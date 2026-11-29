@@ -130,7 +130,7 @@ grpcurl -plaintext -d '{}' 127.0.0.1:19067 cash.z.wallet.sdk.rpc.CompactTxStream
 
 * [Zinder GitHub 저장소](https://github.com/ZcashFoundation/zinder)
 * [Zinder 릴리스](https://github.com/ZcashFoundation/zinder/releases) 및 [변경 기록](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Zinder란 무엇이며 무엇이 아닌가](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [VM에 배포하기](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) 및 [지갑 서비스 이미지](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md) 운영 안내서
+* [Zinder의 작동 방식](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md)에 배포하기 및 [VM에 배포하기](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **마지막 업데이트:** 2026년 11월

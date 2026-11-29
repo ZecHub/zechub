@@ -1,4 +1,4 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_Viewing_Keys.md" target="_blank">
+<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_View_Keys.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
@@ -10,9 +10,9 @@ El destinatario siempre descifra la nota entrante con su propia clave de visuali
 
 ## En resumen
 
-- Una OVK controla únicamente quién puede recuperar el texto sin formato saliente de un pago blindado [shielded payment].
-- Las billeteras eligen entre tres políticas: **Remitente** (recuperación normal con la UFVK de la cuenta), **Personalizada** (recuperación con una clave que proporcionas) o **Descartar** (nadie puede recuperar el texto sin formato saliente desde la red).
-- Incluso con Descartar o una OVK personalizada, un titular de UFVK todavía ve qué notas se gastaron y puede calcular el importe neto que salió de la cuenta.
+- Una OVK controla únicamente quién puede recuperar el texto plano saliente de un pago blindado.
+- Las billeteras eligen entre tres políticas: **Remitente** (recuperación normal con la UFVK de la cuenta), **Personalizada** (recuperación con una clave que proporcionas) o **Discard** (nadie puede recuperar el texto plano saliente desde la red).
+- Incluso con Discard o una OVK personalizada, un titular de UFVK todavía ve qué notas se gastaron y puede calcular el importe neto que salió de la cuenta.
 - La única forma fiable de mantener un importe invisible para una UFVK concreta es garantizar que las notas nunca pertenecieron a esa cuenta (cuenta separada o billetera separada).
 - Las tres políticas ya existen en `zcash_client_backend`; casi todas las billeteras actuales usan únicamente la política predeterminada de Remitente.
 
@@ -26,7 +26,7 @@ Las billeteras creadas sobre `zcash_client_backend` seleccionan una `OvkPolicy` 
 |--------|----------------------|----------------------------------------------|
 | **Remitente** (predeterminada) | Cifrados con la OVK normal de la cuenta | La Unified Full Viewing Key de la cuenta remitente |
 | **Personalizada** | Cifrados con la(s) clave(s) que proporcionas | Quien posea la(s) clave(s) proporcionada(s) |
-| **Descartar** | No se utiliza ninguna OVK (`ovk = ⊥`) | Nadie (ni siquiera el remitente) |
+| **Discard** | No se utiliza ninguna OVK (`ovk = ⊥`) | Nadie (ni siquiera el remitente) |
 
 Un constructor práctico crea una política `Custom` a partir de un único valor de 32 bytes para que tanto la OVK externa como la interna sean la misma clave.
 
@@ -40,18 +40,18 @@ Consulta la documentación de [OvkPolicy](https://zcash.github.io/librustzcash/r
 
 **Personalizada** te permite dar a un tercero (auditor, procesador de pagos, sistema de recibos o dispositivo separado) la capacidad de descifrar pagos salientes específicos sin darle la clave de visualización completa. También puedes usar una clave efímera que descartas después de la transacción, o usar claves diferentes para distintas contrapartes para que ninguna clave individual vea todos los pagos salientes.
 
-**Descartar** significa que la billetera remitente no puede recuperar el texto sin formato saliente desde la red. Esto es útil cuando deseas minimizar lo que se puede recuperar si la UFVK se ve comprometida posteriormente, o cuando deliberadamente no deseas un registro on-chain que la OVK de la cuenta pueda abrir.
+**Discard** significa que la billetera remitente no puede recuperar el texto sin formato saliente desde la red. Esto es útil cuando deseas minimizar lo que se puede recuperar si la UFVK se ve comprometida posteriormente, o cuando deliberadamente no deseas un registro on-chain que la OVK de la cuenta pueda abrir.
 
 ## Lo que todavía ve un titular de UFVK
 
-Incluso cuando se usa Descartar o una OVK personalizada, un titular de la UFVK de la cuenta todavía puede:
+Incluso cuando se usa Discard o una OVK personalizada, un titular de la UFVK de la cuenta todavía puede:
 
 - Detectar cuáles de las notas de la cuenta se gastaron (mediante anuladores).
 - Conocer los valores de esas notas de entrada.
 - Recuperar cualquier nota de cambio (están cifradas con la clave de visualización entrante interna, no con una OVK).
 - Por lo tanto, calcular el importe neto que salió de la cuenta.
 
-Lo que no es visible son las direcciones individuales de los destinatarios, la división del importe y los memos. La documentación de `WalletWrite` advierte que los datos sobre transacciones creadas con Descartar (o una OVK personalizada aleatoria) no se pueden recuperar a partir de datos de la red si se pierde el registro local.
+Lo que no es visible son las direcciones individuales de los destinatarios, la división del importe y los memos. La documentación de `WalletWrite` advierte que los datos sobre transacciones creadas con Discard (o una OVK personalizada aleatoria) no se pueden recuperar a partir de datos de la red si se pierde el registro local.
 
 ## Mantener importes fuera de una UFVK concreta
 
@@ -71,8 +71,8 @@ Casi todas las billeteras de producción usan únicamente la política predeterm
 
 Las posibles opciones futuras incluyen:
 
-- Una opción por transacción que permita al usuario elegir Personalizada o Descartar para un único pago.
-- Un modo permanente de Descartar (la restauración de la semilla mostraría entonces solo salidas netas).
+- Una opción por transacción que permite al usuario elegir Personalizada o Discard para un único pago.
+- Un modo permanente de Discard (la restauración de la semilla mostraría entonces solo salidas netas).
 - OVKs personalizadas para la divulgación selectiva de pagos individuales (más ligera que una divulgación de pago [ZIP 311](https://zips.z.cash/zip-0311) completa).
 - El uso continuado de separación de cuentas o billeteras para un aislamiento más fuerte.
 

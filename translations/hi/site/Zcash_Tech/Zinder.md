@@ -130,7 +130,7 @@ grpcurl -plaintext -d '{}' 127.0.0.1:19067 cash.z.wallet.sdk.rpc.CompactTxStream
 
 * [Zinder GitHub रिपॉज़िटरी](https://github.com/ZcashFoundation/zinder)
 * [Zinder रिलीज़](https://github.com/ZcashFoundation/zinder/releases) और [चेंजलॉग](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Zinder क्या है और क्या नहीं](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [VM पर डिप्लॉय करना](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) और [वॉलेट-सेवा इमेज](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md) रनबुक
+* [Zinder कैसे काम करता है](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Zinder का डिप्लॉयमेंट](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) और [VM पर डिप्लॉयमेंट](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **आखिरी अपडेट:** नवंबर 2026

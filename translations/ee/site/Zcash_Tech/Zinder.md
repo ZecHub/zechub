@@ -1,6 +1,6 @@
 # Zinder Indexer
 
-Zinder nye self-hosted Zcash indexer si wowɔ le Rust me eye Zcash Foundatione wò do go. Etsɔ ɖoɖonu la xle zi ɖeka tso Zebra alo Zakura full node, etsɔe ɖoɖo ɖeka me, eye wòna ɖoɖo ma na gakotokuwo, applicationwo kple explorerwo geɖe ɖe ɣeyiɣi ɖeka me. Light wallet siwo li la ate ŋu akpɔe to lightwalletd-compatible adapter dzi.
+Zinder nye dzikpɔlawo ƒe Zcash indexer si wowɔ le Rust me eye Zcash Foundatione do go. Exle ɖoɖonu la zi ɖeka tso Zebra alo Zakura ɣaɣla dzesi ŋɔŋlɔ blibo me, edzra eƒe nukpɔkpɔ ɖeka si sɔ ɖe nɔnɔ ɖeka me, eye wòna nukpɔkpɔ ma na gakotokuwo, dɔwɔƒewo kple explorerwo geɖe ɖe ɣeyiɣi ɖeka me. Gakotoku fɔfɔe siwo li la ate ŋu akpɔe to lightwalletd-compatible adapter dzi.
 
 > **Zinder nye alpha.** Eƒe README ŋlɔ be native API, lightwalletd ƒe compatibility surface, storage layoutwo kple deployment topology atrɔ, eye tagged release menye stability promise o. Ɖo version siwo le wo ŋu kplikplikpli, eye bu be breaking upgradewo ava.
 
@@ -128,9 +128,9 @@ Tso runbook si zãa wallet serving me:
 
 ## Afikae nyeate ŋu anya nu bubuwo?
 
-* [Zinder GitHub repository](https://github.com/ZcashFoundation/zinder)
-* [Zinder releases](https://github.com/ZcashFoundation/zinder/releases) kple [changelog](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [What Zinder is and is not](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [Deploying on a VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) kple [wallet-serving image](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md) runbooks
+* [Zinder GitHub nudzraƒe](https://github.com/ZcashFoundation/zinder)
+* [Zinder tatawo](https://github.com/ZcashFoundation/zinder/releases) kple [tɔtrɔwo ƒe agbalẽ](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
+* [Aleke Zinder wɔ dɔ](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Dɔwɔwɔ Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) kple [dɔwɔwɔ le VM dzi](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Wotsɔe trɔ mlɔetɔ:** November 2026
