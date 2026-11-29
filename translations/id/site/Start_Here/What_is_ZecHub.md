@@ -6,7 +6,7 @@
 # Apa itu ZecHub?
 ---
 
-ZecHub adalah pusat edukasi terdesentralisasi untuk Zcash. Tujuan dari [ZecHub](http://zechub.xyz) adalah untuk menyediakan platform edukasi di mana anggota komunitas dapat bekerja sama dalam membuat, memvalidasi, dan mempromosikan konten yang mendukung ekosistem Zcash. Kami melakukan ini melalui beberapa mekanisme.
+ZecHub adalah pusat edukasi terdesentralisasi untuk Zcash. Tujuan dari [ZecHub](https://zechub.wiki) adalah untuk menyediakan platform edukasi di mana anggota komunitas dapat bekerja sama dalam membuat, memvalidasi, dan mempromosikan konten yang mendukung ekosistem Zcash. Kami melakukan ini melalui beberapa mekanisme.
 
 1. [Tutorials](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Wiki-docs](https://zechub.wiki/)

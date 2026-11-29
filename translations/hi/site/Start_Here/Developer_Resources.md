@@ -90,6 +90,8 @@ TAZ प्राप्त करना कठिन हिस्सा है, �
 
 [Arti](https://docs.rs/arti/latest/arti/) Tor का Rust इम्प्लीमेंटेशन है, जिसका उपयोग zcash_client_backend वॉलेट ट्रैफ़िक को रूट करने के लिए करता है। स्वयं चलाए जा रहे नोड से कनेक्ट करने के लिए [Tailscale](https://github.com/tailscale/tailscale) का ज़िक्र आता है। [warp2](https://github.com/hhanh00/warp2) Hanh द्वारा बनाया गया एक तेज़ सिंक इम्प्लीमेंटेशन है, हालाँकि इसे 2023 के बाद से अपडेट नहीं किया गया है।
 
+यदि आप एआई कोडिंग एजेंट (AI coding agent) के साथ निर्माण करते हैं, [Zcash एजेंट स्किल्स](/guides/zcash-agent-skills) में Zcash Labs' zcash-skills शामिल हैं: वर्तमान स्टैक (Zakura, Ironwood, लाइट क्लाइंट (light clients), zcash.js) पर नोट, जिन्हें एजेंट कोड लिखने से पहले पढ़ता है। उनकी सत्यापित तिथियों को नेटवर्क अपग्रेड (network upgrade) पृष्ठों के विरुद्ध जाँचें।
+
 ## समुदाय और कार्यक्रम
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) वह जगह है जहाँ प्रोटोकॉल और वॉलेट विकास पर चर्चा होती है, और [Zcash सामुदायिक फ़ोरम](https://forum.zcashcommunity.com/) पर लंबे प्रस्ताव और सहायता थ्रेड होते हैं।

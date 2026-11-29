@@ -64,7 +64,7 @@ Fig 2: un grafico che mostra la pool Orchard fino al 29 ottobre 2025, prima dell
 
 <br/>
 
-La pool schermata Orchard è stata attivata il 31 maggio 2022 come parte dell’aggiornamento di rete NU5. Orchard ha introdotto un nuovo protocollo schermato che ha eliminato la necessità di un trusted setup ed è diventata la pool schermata principale usata dagli indirizzi unificati (UA).
+La pool schermata Orchard è stata attivata il 31 maggio 2022 come parte dell’aggiornamento di rete NU5. Orchard ha introdotto un nuovo [protocollo schermato](/zcash-tech/orchard) che ha eliminato la necessità di un trusted setup ed è diventata la pool schermata principale usata dagli indirizzi unificati (UA).
 
 Orchard ha migliorato significativamente usabilità, efficienza e privacy riducendo la perdita di metadati delle transazioni e introducendo un modello di transazione più flessibile basato su Action anziché sui tradizionali input e output schermati.
 
