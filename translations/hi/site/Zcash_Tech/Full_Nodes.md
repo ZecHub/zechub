@@ -137,6 +137,7 @@ zcashd शील्डेड coinbase में माइनिंग भी स
 - [लाइटवॉलेट नोड](/zcash-tech/lightwallet-nodes) - वे सर्वर जिनसे लाइट वॉलेट क्वेरी करते हैं
 - [Zaino](/zcash-tech/zaino) - Rust इंडेक्सर जो लाइट वॉलेट को सेवा देता है
 - [Zinder](/zcash-tech/zinder) - Zcash Foundation का Zebra और Zakura के लिए अल्फ़ा इंडेक्सर
+- [NixOS पर Zcash सेवाओं का संचालन](/guides/zcash-nixos) - zcash.nix के साथ सैंडबॉक्स्ड NixOS सेवाओं के रूप में Zebra, Zakura और इंडेक्सर
 - [Zcash वॉलेट सिंकिंग](/zcash-tech/zcash-wallet-syncing) - सिंकिंग इस तरह क्यों काम करती है
 
 ## आगे की जानकारी

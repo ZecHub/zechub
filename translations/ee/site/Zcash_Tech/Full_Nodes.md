@@ -132,12 +132,13 @@ Esia hã naa mɔ be zazãla bubuwo nakplɔ ɖe wò ɣaɣla dzesi ŋɔŋlɔ ƒe .
 
 ## Axawo Siwo Kplɔe Ɖo
 
-- [Zebra Ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) - ɖo, wɔ configuration, eye nàwɔ ɣaɣla dzesi ŋɔŋlɔ si woda aɖaŋu la ƒe dɔ
-- [Zakura Ɣaɣla dzesi ŋɔŋlɔ](/zcash-tech/zakura-node) - ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔwɔ evelia, si wotso tso Zebra me
-- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - serverwo siwo light gakotokuwo bia nu tso
+- [Zebra Ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) - Ɖo, wɔ configuration, eye nàwɔ ɣaɣla dzesi ŋɔŋlɔ si woda aɖaŋu la ƒe dɔ
+- [Zakura Ɣaɣla dzesi ŋɔŋlɔ](/zcash-tech/zakura-node) - Ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔwɔ evelia, si wotso tso Zebra me
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - Serverwo siwo light gakotokuwo bia nu tso
 - [Zaino](/zcash-tech/zaino) - Rust indexer si subɔa light gakotokuwo
 - [Zinder](/zcash-tech/zinder) - Zcash Foundation ƒe alpha indexer na Zebra kple Zakura
-- [Zcash Gakotoku ƒe Syncing](/zcash-tech/zcash-wallet-syncing) - nu si ta syncing wɔa dɔ ale
+- [Wɔ Zcash ƒe dɔwɔƒewo le NixOS dzi](/guides/zcash-nixos) - Zebra, Zakura kple indexerwo abe NixOS dɔwɔƒe siwo wode le sandbox me kple zcash.nix ene
+- [Zcash Gakotoku ƒe Syncing](/zcash-tech/zcash-wallet-syncing) - Nu si ta syncing wɔa dɔ ale
 
 ## Nusɔsrɔ̃ Kpeɖeŋu
 

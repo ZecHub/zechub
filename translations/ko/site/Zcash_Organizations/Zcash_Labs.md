@@ -190,6 +190,12 @@ Zcash Labs의 역할은 Zcash 기술과 실제 도입에 필요한 요건을 잇
 
 ---
 
+## 개발자 도구
+
+Zcash Labs은 **[GitHub](https://github.com/zcashlabs)**에서 오픈 소스 개발자 도구(open-source developer tooling)도 공개합니다. 여기에는 TypeScript/JavaScript SDK인 **zcash.js**([Zcash JS 개발자 가이드](/guides/zcash-js) 참조), 노드, 라이트 지갑 서버, 대시보드 및 파우셋을 갖춘 일회용 Regtest 환경인 **Thus Spoke Zakura**([Akash의 Thus Spoke Zakura](/guides/thus-spoke-zakura-akash) 참조), 그리고 AI 코딩 에이전트에 Zcash의 프로토콜, 라이브러리 및 도구에 관한 최신 지식을 제공하는 에이전트 스킬 모음인 **zcash-skills**([Zcash 에이전트 스킬](/guides/zcash-agent-skills) 참조)이 포함됩니다.
+
+---
+
 ## 개발 방향
 
 조직을 대중에게 소개할 당시 Zcash Labs은 아직 발표하지 않은 추가 프로젝트와 통합 작업이 진행 중이라고 밝혔습니다. 각 프로젝트가 공개 준비를 마치는 대로 관련 정보를 점진적으로 발표할 계획입니다.

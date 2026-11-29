@@ -64,7 +64,7 @@ ____
 
 <br/>
 
-Orchard 屏蔽池于 2022 年 5 月 31 日作为 NU5 网络升级的一部分启用。Orchard 引入了一种新的屏蔽协议，消除了可信设置 [trusted setup] 的需要，并成为统一地址（UA）使用的主要屏蔽 pool。
+Orchard 屏蔽池于 2022 年 5 月 31 日作为 NU5 网络升级的一部分启用。Orchard 引入了一种新的 [屏蔽协议](/zcash-tech/orchard) [shielded protocol]，消除了对可信设置的需求，并成为统一地址（UA）使用的主要屏蔽 pool。
 
 Orchard 通过减少交易元数据泄露，并引入基于 Action 而非传统屏蔽输入和输出的更灵活交易模型，显著改善了易用性、效率和隐私。
 

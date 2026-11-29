@@ -132,12 +132,13 @@ Isso tem a vantagem adicional de permitir que outros usuários se conectem de fo
 
 ## Páginas relacionadas
 
-- [Nó integral Zebra](/zcash-tech/zebra-full-node) - instale, configure e execute o nó recomendado
-- [Nó Zakura](/zcash-tech/zakura-node) - a segunda implementação de nó, derivada de um fork do Zebra
+- [Zebra Nó integral](/zcash-tech/zebra-full-node) - instale, configure e execute o nó recomendado
+- [Zakura Nó](/zcash-tech/zakura-node) - a segunda implementação de nó, derivada de um fork do Zebra
 - [Nós de carteiras leves](/zcash-tech/lightwallet-nodes) - os servidores consultados pelas carteiras leves
 - [Zaino](/zcash-tech/zaino) - o indexador do Rust que atende carteiras leves
 - [Zinder](/zcash-tech/zinder) - o indexador alfa do Zcash Foundation para Zebra e Zakura
-- [ZcashSincronização de carteiras ](/zcash-tech/zcash-wallet-syncing) - por que a sincronização funciona do jeito que funciona
+- [Executando serviços Zcash no NixOS](/guides/zcash-nixos) - Zebra, Zakura e os indexadores como serviços NixOS isolados com zcash.nix
+- [Zcash Sincronização de carteiras](/zcash-tech/zcash-wallet-syncing) - por que a sincronização funciona do jeito que funciona
 
 ## Para saber mais
 

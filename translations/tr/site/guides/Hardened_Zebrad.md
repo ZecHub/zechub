@@ -1,7 +1,8 @@
 # Güvenliği Sıkılaştırılmış Zebra Tam Düğümü
 
 - Ayrı bir ayrıcalıksız kullanıcı + çekirdek seviyesinde systemd sandboxing (Docker ile aynı izolasyon).  
-- RPC yalnızca localhost için, güvenli çerez kimlik doğrulama (varsayılan ve önerilen).
+- RPC yalnızca localhost için, güvenli çerez kimlik doğrulama (varsayılan ve önerilen).  
+- NixOS’ta [zcash.nix](/guides/zcash-nixos), birkaç satırlık yapılandırmayla benzer şekilde sandboxed bir `zebrad` hizmeti kurar.
 
 
 ---

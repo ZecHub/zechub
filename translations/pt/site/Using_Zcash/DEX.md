@@ -118,3 +118,12 @@ ___
 
 - Site: https://zcashto.cash/
 - Descrição: Saque não custodiante de ZEC para moeda fiduciária via Peer. Envie ZEC blindado e receba os valores em apps de pagamento do dia a dia, como Venmo, Cash App, Revolut, Zelle, Chime e Monzo, em mais de 100 regiões. Não é necessário ter conta em uma CEX; o escrow é concluído após a prova do pagamento em moeda fiduciária.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Site: https://unpair.xyz
+- Descrição: Faça a conversão de qualquer ativo por outro pelo pool blindado da Zcash. Escolha quem mantém o ZEC entre os dois saltos: uma carteira de uso único no seu navegador, o servidor da Unpair ou sua própria carteira Zcash. Sem conta. Código aberto.

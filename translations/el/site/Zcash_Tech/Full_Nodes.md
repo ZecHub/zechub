@@ -137,6 +137,7 @@
 - [Κόμβοι Lightwallet](/zcash-tech/lightwallet-nodes) - οι διακομιστές που ερωτούν τα light wallets
 - [Zaino](/zcash-tech/zaino) - ο indexer Rust που εξυπηρετεί light wallets
 - [Zinder](/zcash-tech/zinder) - ο alpha indexer του Zcash Foundation για τα Zebra και Zakura
+- [Εκτέλεση υπηρεσιών Zcash στο NixOS](/guides/zcash-nixos) - Zebra, Zakura και οι indexers ως υπηρεσίες NixOS σε sandbox με το zcash.nix
 - [Συγχρονισμός πορτοφολιού Zcash](/zcash-tech/zcash-wallet-syncing) - γιατί ο συγχρονισμός λειτουργεί με αυτόν τον τρόπο
 
 ## Περαιτέρω μάθηση

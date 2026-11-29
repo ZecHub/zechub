@@ -2,6 +2,7 @@
 
 - Utilise un utilisateur dédié non privilégié et le sandboxing systemd au niveau du noyau (même isolation que Docker).  
 - Le RPC est accessible uniquement en localhost avec une authentification sécurisée par cookie (par défaut et recommandée).  
+- Sur NixOS, [zcash.nix](/guides/zcash-nixos) configure un service `zebrad` doté d’un sandboxing similaire à partir de quelques lignes de configuration.
 
 
 ---

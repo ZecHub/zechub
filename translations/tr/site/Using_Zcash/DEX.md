@@ -118,3 +118,12 @@ ___
 
 - Web sitesi: https://zcashto.cash/
 - Açıklama: Peer aracılığıyla gözetimsiz ZEC-fiat nakde çevirme. Korumalı ZEC gönderin ve 100’den fazla bölgede Venmo, Cash App, Revolut, Zelle, Chime ve Monzo gibi günlük ödeme uygulamaları üzerinden ödeme alın. Merkezi borsa hesabı gerekmez; emanet, fiat ödeme kanıtından sonra tamamlanır.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Web sitesi: https://unpair.xyz
+- Açıklama: Herhangi bir varlığı (asset), Zcash’nin korumalı havuzu (shielded pool) üzerinden başka bir varlıkla takas edin (swap). İki adım arasındaki ZEC’yi kimin elinde tutacağını seçin: tarayıcınızdaki tek kullanımlık bir cüzdan, Unpair sunucusu veya kendi Zcash cüzdanınız. Hesap gerekmez. Açık kaynaklıdır.

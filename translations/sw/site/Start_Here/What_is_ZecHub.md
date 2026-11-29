@@ -6,7 +6,7 @@
 # ZecHub ni nini?
 ---
 
-ZecHub ni kitovu cha elimu kilichogatuliwa [decentralized] kwa ajili ya Zcash. Lengo la [ZecHub](http://zechub.xyz) ni kutoa jukwaa la elimu ambapo wanajamii wanaweza kushirikiana katika kuunda, kuthibitisha na kukuza maudhui yanayounga mkono mfumo ikolojia wa Zcash. Tunafanya hivyo kupitia mbinu chache.
+ZecHub ni kitovu cha elimu kilichogatuliwa [decentralized] kwa ajili ya Zcash. Lengo la [ZecHub](https://zechub.wiki) ni kutoa jukwaa la elimu ambapo wanajamii wanaweza kushirikiana katika kuunda, kuthibitisha na kukuza maudhui yanayounga mkono mfumo ikolojia wa Zcash. Tunafanya hivyo kupitia mbinu chache.
 
 1. [Tutorials](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Wiki-docs](https://zechub.wiki/)

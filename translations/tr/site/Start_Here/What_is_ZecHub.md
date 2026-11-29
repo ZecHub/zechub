@@ -6,7 +6,7 @@
 # ZecHub nedir?
 ---
 
-ZecHub, Zcash için merkeziyetsiz bir eğitim merkezidir. [ZecHub](http://zechub.xyz)'ın amacı, topluluk üyelerinin Zcash ekosistemini destekleyen içerikler oluşturmak, doğrulamak ve tanıtmak için birlikte çalışabileceği bir eğitim platformu sunmaktır. Bunu birkaç mekanizma aracılığıyla yapıyoruz.
+ZecHub, Zcash için merkeziyetsiz bir eğitim merkezidir. [ZecHub](https://zechub.wiki) amacı, topluluk üyelerinin Zcash ekosistemini destekleyen içerikler oluşturmak, doğrulamak ve tanıtmak için birlikte çalışabileceği bir eğitim platformu sunmaktır. Bunu birkaç mekanizma aracılığıyla yapıyoruz.
 
 1. [Eğitimler](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Wiki belgeleri](https://zechub.wiki/)

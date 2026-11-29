@@ -24,7 +24,7 @@
 
 ## 배포 대상
 
-다음과 같은 풀 zcashd 노드입니다.
+처음 작성되었을 때 이 가이드는 다음을 수행하는 zcashd 노드를 배포했습니다(이 방법은 더 이상 작동하지 않습니다. 상단의 안내를 참조하세요):
 
 -> Zcash 블록체인 전체를 동기화합니다(메인넷은 350GB 이상, 테스트넷은 약 40GB).
 
@@ -46,7 +46,7 @@
 
 -> zcashd의 지갑은 [Zallet](/using-zcash/zallet-quick-reference-guide)로 대체되었습니다.
 
--> 지갑 기능이나 특정 RPC API가 필요하다면 zcashd를 사용하세요.
+-> 지갑 기능에는 [Zallet](/using-zcash/zallet-quick-reference-guide)를 사용하고, 노드 RPC에는 [Zebra](/guides/akash-network-zebra)를 사용하세요. 새 zcashd 노드는 배포하지 마세요.
 
 
 ### **중요: Akash의 포트 매핑**
