@@ -97,9 +97,11 @@ Daha fazlasını okuyun: [ZIP 209: Menzil Dışı Zincir Değer Havuzu Bakiyeler
 
 ---
 
-## Gelecekteki İyileştirmeler
+## Bir İşlemin Neleri Ortaya Çıkardığını Önizleme
 
-ECC ekibi, `zcashd` içinde (`z_sendmany` yerine geçecek) yeni RPC yöntemleri üzerinde çalışıyor; bunlar, kullanıcıların önerilen bir işlemi gizlilik özelliklerine göre önizlemesine ve kabul/reddetmesine olanak tanıyacak.
+Bu başlık yazıldığında, o zamanki ECC ekibi (şimdi ZODL olan, Zashi cüzdanı artık Zodl olan Zcash Open Development Lab) kullanıcıların önerilen bir işlemi önizlemesine ve gizlilik özelliklerine göre kabul veya reddetmesine olanak tanıyacak yeni `zcashd` RPC yöntemleri planlıyordu. Uygulamada `zcashd`, [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html) üzerinde politikanın izin verdiğinden fazlasını açığa çıkaracak tüm gönderimleri reddeden bir `privacyPolicy` bağımsız değişkeni kazandı (varsayılan değer `FullPrivacy`). `zcashd` ise 18 Temmuz 2026'da [kullanım ömrünün sonuna](https://zcash.github.io/zcash/user/end-of-life.html) ulaştı ve artık çalışmıyor.
+
+Yerine geçen cüzdanı (wallet), [Zallet](https://github.com/zcash/zallet) (beta sürümünde), aynı politika değerlerini korur. [RPC başvurusu](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) ayrıca, işlem (transaction) oluşturan ve ihtiyaç duyduğu asgari gizlilik (privacy) politikasını bildiren `pczt_create` ile yalnızca çağıranın bu politikayı kabul ettiğini onaylamasının ardından imzalayan `pczt_sign` öğelerini de açıklar. Bunlar birlikte, ileti dizisinin tarif ettiği önce önizleme, ardından kabul etme akışını sağlar.
 
 ---
 

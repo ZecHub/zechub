@@ -62,6 +62,10 @@ Piattaforma di coinvolgimento e ricompense della community progettata per le com
 Dashboard dei finanziamenti incentrata sulla community, progettata per semplificare la scoperta, il monitoraggio e la revisione dei finanziamenti di Zcash. Riunisce in un unico luogo richieste di finanziamento, traguardi, budget, discussioni e analisi, recuperando dati in tempo reale dal repository Zcash Community Grants di GitHub. La piattaforma mira a offrire un'esperienza più chiara e intuitiva a candidati, membri del comitato e revisori della community.  
 [Visita](https://zgrantshub.com/)
 
+### ZEC Guide
+Guida gratuita per principianti, in inglese semplice, a Zcash: cos'è ZEC, portafogli, acquisto, schermatura e tipi di indirizzi. Indipendente e non ufficiale. Non affiliata a ECC né a Zcash Foundation.  
+[Visita](https://zec.guide/)
+
 ---
 
 ## Portafogli e strumenti di pagamento
@@ -137,6 +141,10 @@ Portafoglio collaborativo e piattaforma di coordinamento che consente a più mem
 ### Pendrake Watch
 Portafoglio desktop di sola visualizzazione progettato per persone e organizzazioni che devono monitorare fondi schermati senza poterli spendere. Supporta il monitoraggio di transazioni e saldi, note Orchard e Sapling, la visualizzazione dei memo, la valutazione storica in valuta fiat, notifiche di transazione, la crittografia del portafoglio e funzionalità di condivisione dello schermo incentrate sulla privacy.  
 [Visita](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Tesoreria collettiva Zcash costruita su FROST. La cassaforte che il tuo gruppo apre insieme — la chiave nasce divisa tra i membri e non viene mai assemblata. Ogni pagamento richiede le firme del quorum. Privata all'esterno, trasparente all'interno. Prima locale, senza telemetria, vero ZEC su mainnet, open source.  
+[Visita](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Messenger incentrato sulla privacy che collega le chat di ZEC ai pagamenti nel m
 ### Zentat
 Estensione del browser che converte in tempo reale i prezzi in valuta fiat in ZEC mentre navighi sul web.  
 [Visita](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Piattaforma di confessioni anonime alimentata dalla privacy di Zcash.  
-[Visita](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Casella di posta elettronica usa e getta pagata con ZEC schermati.  

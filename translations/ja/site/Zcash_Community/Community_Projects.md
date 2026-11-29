@@ -62,6 +62,10 @@ Zcashコミュニティ、Web3プロジェクト、Web2組織向けに設計さ�
 Zcash助成金がどのように発見、追跡、レビューされるかを簡素化するために設計された、コミュニティ重視の助成金ダッシュボード（dashboard）です。Zcash Community GrantsのGitHubリポジトリからライブデータを取得し、助成金申請、マイルストーン、予算、議論、分析を1か所に集約します。このプラットフォームは、申請者、委員会メンバー、コミュニティレビュアーにとって、より明確で使いやすい体験を提供することを目指しています。  
 [訪問](https://zgrantshub.com/)
 
+### ZEC ガイド（Guide）
+Zcashの初心者向け無料・平易な英語ガイドです。ZECとは何か、ウォレット（Wallet）、購入（buying）、シールド化（shielding）、アドレス（address）の種類を解説します。独立した非公式のガイドです。ECCまたはZcash Foundationとは提携していません。  
+[訪問する](https://zec.guide/)
+
 ---
 
 ## ウォレットと支払いツール
@@ -137,6 +141,10 @@ ZECの送信、受信、スワップ（swap）をサポートする、マルチ�
 ### Pendrake Watch
 支出能力を持たずにシールドされた資金を監視する必要がある個人および組織向けに設計された、閲覧専用デスクトップウォレットです。トランザクションと残高の監視、OrchardおよびSaplingノート、メモ（memo）の閲覧、履歴上の法定通貨評価、トランザクション通知、ウォレット暗号化（encryption）、プライバシー重視の画面共有機能をサポートします。  
 [訪問](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+FROST上に構築された、共同のZcashトレジャリー（treasury）です。グループで一緒に開く保管庫であり、キー（key）はメンバー間で分割された状態で生成され、決して組み立てられません。すべての支払い（payment）には、定足数（quorum）の署名（signature）が必要です。外部にはプライベート、内部には公開型です。ローカルファーストで、テレメトリーはなく、メインネット（mainnet）上で実際のZECを提供し、オープンソースです。  
+[訪問](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ ZECチャットを現実世界の支払いに接続する、プライバシー�
 ### Zentat
 ウェブ閲覧中に法定通貨価格をリアルタイムでZECに換算するブラウザ拡張機能です。  
 [訪問](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Zcashのプライバシーを活用する匿名告白プラットフォームです。  
-[訪問](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 シールドされたZECで支払う使い捨てメール受信箱です。  

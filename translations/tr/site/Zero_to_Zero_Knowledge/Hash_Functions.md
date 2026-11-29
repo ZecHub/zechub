@@ -78,7 +78,7 @@ Zcash **Sapling** ve **Orchard** shielded pool'larında, **Note Commitment Tree*
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash (Zcash Madenciliği)
-**Equihash**, Zcash madenciliğinde kullanılan hash algoritmasıdır. Ayrıca Komodo ve Horizen gibi ağlar tarafından da kullanılır.
+**Equihash**, Zcash madenciliğinde kullanılan hash algoritmasıdır. Ayrıca Komodo ve Horizen gibi ağlar tarafından da kullanılır. Bulmacanın nasıl çalıştığını ve Zcash’in onu nasıl kullandığını öğrenmek için [Equihash](/zcash-tech/equihash)’ya bakın.
 
 **Equihash: Genelleştirilmiş Doğum Günü Problemine Dayalı Asimetrik İş Kanıtı** (Biryukov ve Khovratovich): https://eprint.iacr.org/2015/946
 

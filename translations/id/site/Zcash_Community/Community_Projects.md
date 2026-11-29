@@ -62,6 +62,10 @@ Platform keterlibatan dan penghargaan komunitas yang dirancang untuk komunitas Z
 Dashboard hibah berfokus komunitas yang dirancang untuk menyederhanakan cara hibah Zcash ditemukan, dilacak, dan ditinjau. Platform ini menyatukan pengajuan hibah, tonggak pencapaian, anggaran, diskusi, dan analitik di satu tempat dengan mengambil data langsung dari repositori Zcash Community Grants GitHub. Platform ini bertujuan menyediakan pengalaman yang lebih jelas dan ramah pengguna bagi pemohon, anggota komite, dan peninjau komunitas.  
 [Kunjungi](https://zgrantshub.com/)
 
+### Panduan ZEC
+Panduan pemula gratis dengan bahasa Inggris sederhana untuk Zcash: apa itu ZEC, dompet, membeli, melindungi, dan jenis alamat. Independen dan tidak resmi. Tidak berafiliasi dengan ECC atau Zcash Foundation.  
+[Kunjungi](https://zec.guide/)
+
 ---
 
 ## Dompet dan Alat Pembayaran
@@ -137,6 +141,10 @@ Platform dompet dan koordinasi kolaboratif yang memungkinkan beberapa anggota ti
 ### Pendrake Watch
 Dompet desktop khusus pantau yang dirancang untuk individu dan organisasi yang perlu memantau dana terlindungi tanpa kemampuan membelanjakannya. Mendukung pemantauan transaksi dan saldo, catatan Orchard dan Sapling, melihat memo, valuasi fiat historis, notifikasi transaksi, enkripsi dompet, dan fitur berbagi layar yang berfokus pada privasi.  
 [Kunjungi](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Treasury kolektif Zcash yang dibangun di atas FROST. Brankas yang dibuka bersama oleh grup Anda — kuncinya lahir terpisah di antara anggota Anda dan tidak pernah dirakit. Setiap pembayaran memerlukan tanda tangan dari kuorum Anda. Privat di luar, transparan di dalam. Mengutamakan lokal, tanpa telemetri, ZEC nyata di mainnet, open source.  
+[Kunjungi](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Messenger yang mengutamakan privasi dan menghubungkan chat ZEC dengan pembayaran
 ### Zentat
 Ekstensi browser yang mengonversi harga mata uang fiat ke ZEC secara waktu nyata saat Anda menjelajahi web.  
 [Kunjungi](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Platform pengakuan anonim yang didukung oleh privasi Zcash.  
-[Kunjungi](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Kotak masuk email sekali pakai yang dibayar dengan ZEC terlindungi.  
