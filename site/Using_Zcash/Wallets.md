@@ -5,7 +5,7 @@
 - Source Code: https://github.com/zodl-inc
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Keystone | Ledger | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Keystone | Ledger | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Book | CrossPay | Flexa Payments | NEAR Intents | Offline Signing | Payment Request | Shielded Memo | Spend before Sync | TEX Address | Tor Support | Voting | OHTTP
 - NU7: Compatible
@@ -297,12 +297,12 @@
 
 ---
 
-## [Safepal](https://safepal.com)
-![logo](/content-images/wallets/safepal.webp "Safepal")
+## [SafePal](https://safepal.com)
+![logo](/content-images/wallets/safepal.webp "SafePal")
 - Source Code: https://github.com/SafePalWallet/safepal-app
 - Devices: Mobile | Web
 - Operating System: Android | iOS | Browser
-- Wallet Support: Seed Phrase | Hardware | Ledger | Safepal
+- Wallet Support: Seed Phrase | Hardware | Ledger | SafePal
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Not Ready
@@ -345,10 +345,10 @@
 - Features: Gift Cards | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support | Voting
 - NU7: Compatible
 - Source: Open Source
-  
+
 ---
 
-## [Noir wallet](https://www.zknoir.com/)
+## [Noir](https://www.zknoir.com/)
 ![logo](/content-images/wallets/noir-wallet.webp "Noir")
 - Source Code: https://github.com/NoirWallet/noir-wallet
 - Devices: Web | Desktop
@@ -438,7 +438,7 @@
 - Pools: Transparent | Sapling
 - Features: AI Agent (MCP) | CipherPay | Command Line Interface | Multisig - FROST | NEAR Intents | Payment Request | Shielded Memo | Testnet Support
 - NU7: Not Ready
-- Stage: Beta 
+- Stage: Beta
 - Source: Open Source
 
 ---
@@ -496,7 +496,7 @@
 ---
 
 ## [Laurel](https://laurel.cash/)
-![logo](/content-images/wallets/Laurel.webp "Laurel Wallet") 
+![logo](/content-images/wallets/Laurel.webp "Laurel Wallet")
 - Source Code: https://github.com/laurel-cash/laurel
 - Devices: Mobile
 - Operating System: Android | Windows | Linux
@@ -504,13 +504,13 @@
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup
 - NU7: Not Ready
-- Stage: Beta 
+- Stage: Beta
 - Source: Open Source
 
 ---
 
 ## [Veylor](https://veylor.cash/)
-![logo](/content-images/wallets/Veylor.webp "Veylor Wallet") 
+![logo](/content-images/wallets/Veylor.webp "Veylor Wallet")
 - Source Code: https://github.com/ChinmayGopal931/vizor-fork
 - Devices: Mobile
 - Operating System: iOS | Android
@@ -563,9 +563,9 @@
 - Stage: Beta
 - Source: Open Source
 
-  ---
+---
 
-  ## [Pendrake Watch](https://pendrake.app/)
+## [Pendrake Watch](https://pendrake.app/)
 ![logo](/content-images/wallets/pendrake.webp "Pendrake Watch")
 - Source Code: https://github.com/auzum197/pendrake-watch
 - Devices: Desktop
