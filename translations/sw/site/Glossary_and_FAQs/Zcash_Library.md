@@ -87,10 +87,10 @@ Faharasa pana ya istilahi, dhana, na rasilimali muhimu zinazohusiana na Zcash. H
 | Istilahi | Ufafanuzi |
 |------|-----------|
 | Index | Fahirisi ya ZCX ya CoinDesk inawakilisha kiwango cha bei ya papo hapo kinacholingana na USD kwa wakati halisi kwa Zcash. [Fahirisi ya Bei](https://www.coindesk.com/indices/zcx/) |
-| Integrations | Unaweza kukubali malipo ya Zcash kupitia watoa huduma kadhaa wa wahusika wa tatu. [Wachakataji wa Malipo](https://z.cash/zcash-for-business/) |
-| Interactive Proof System | Mashine dhahania inayoiga ukokotoaji kama ubadilishanaji wa jumbe kati ya pande mbili: Mthibitishaji [Prover] na Kihakiki [Verifier]. |
+| Integrations | Unaweza kukubali malipo [payments] ya Zcash kupitia watoa huduma kadhaa wa wahusika wa tatu. [Wachakataji wa Malipo](/using-zcash/payment-processors) |
+| Interactive Proof System | Mashine dhahania inayoiga ukokotoaji kama ubadilishanaji wa jumbe kati ya pande mbili: Mtoa thibitisho [Prover] na Kihakiki [Verifier]. |
 | Investment | Chaguo kadhaa za kifedha zinapatikana kwa wawekezaji wa taasisi au ofisi za familia wanaotaka kupata ufikiaji wa Zcash. [Orodha kamili](https://z.cash/investors/) |
-| Ironwood | Uboreshaji wa mtandao wa NU6.3, unaotumika kwenye mainnet tangu block 3,428,143 tarehe 28 Julai 2026. Ironwood huongeza bwawa jipya la faragha lililojengwa juu ya saketi iliyosahihishwa ya Orchard na hufunga bwawa asili la Orchard, ili mtu yeyote aweze kuthibitisha kwamba ugavi unaozunguka ni wa kweli. Kanuni zake za makubaliano zimebainishwa katika [ZIP 258](https://zips.z.cash/zip-0258). [Ironwood](/zcash-tech/ironwood) |
+| Ironwood | Uboreshaji wa mtandao [Network upgrade] wa NU6.3, unaotumika kwenye mainnet tangu block 3,428,143 tarehe 28 Julai 2026. Ironwood huongeza bwawa jipya la faragha [shielded pool] lililojengwa juu ya saketi iliyosahihishwa ya Orchard na hufunga bwawa asili la Orchard, ili mtu yeyote aweze kuthibitisha kwamba ugavi unaozunguka ni wa kweli. Kanuni zake za makubaliano [consensus] zimebainishwa katika [ZIP 258](https://zips.z.cash/zip-0258). [Ironwood](/zcash-tech/ironwood) |
 
 ## J
 

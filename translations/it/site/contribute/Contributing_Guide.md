@@ -125,7 +125,7 @@ Le pagine locali curate sotto `translations/<locale>/site/` vengono monitorate r
 
 #### Wiki ZecHub - modifica a un documento esistente
 
-A volte le informazioni nei documenti non sono del tutto precise. Va bene così. È per questo che li rendiamo open source![Schermata di verifica in 2 passaggi]Se trovi qualcosa che richiede una modifica in un wiki-doc, vai al piè di pagina del documento, che contiene un link alla sua pagina GitHub, e suggerisci una modifica tramite una PR.
+A volte le informazioni nella documentazione non sono del tutto precise. Va bene così. È per questo che la rendiamo open source! Se trovi qualcosa che richiede una modifica in un documento wiki, vai al piè di pagina del documento, che contiene un link alla sua pagina GitHub, e suggerisci una modifica tramite una PR.
 
 #### Wiki ZecHub - link non funzionante corretto
 
