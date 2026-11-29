@@ -57,7 +57,7 @@
 - Source Code: https://github.com/EdgeApp/edge-react-gui
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase | Unified Address
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | ZNS Names
 - NU7: Compatible
@@ -70,7 +70,7 @@
 - Source Code: https://github.com/horizontalsystems/unstoppable-wallet-android
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase | Unified Address
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: CrossPay | Multi Coin | Spend before Sync | Swaps | ZNS Names
 - NU7: Compatible
@@ -188,7 +188,7 @@
 - Source Code: https://github.com/ZcashCommunityGrants/WebZjs
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Unified Address
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard
 - Features: Multi Coin
 - NU7: Not Verified
@@ -201,7 +201,7 @@
 - Source Code: https://github.com/zucchini-wallet/z-interface
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Unified Address
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Swaps | ZNS Names | X Tipping
 - NU7: Compatible
@@ -227,7 +227,7 @@
 - Source Code: https://github.com/RunOnFlux/ssp-wallet
 - Devices: Mobile | Web
 - Operating System: Android | iOS | Browser
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin | Multisig
 - NU7: Compatible
@@ -240,7 +240,7 @@
 - Source Code: https://github.com/trustwallet/wallet-core/releases
 - Devices: Mobile | Web
 - Operating System: Android | iOS | Browser
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Not Ready
@@ -252,7 +252,7 @@
 ![logo](/content-images/wallets/exodus.webp "Exodus")
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Hardware | Trezor
+- Wallet Support: Seed Phrase | Hardware | Trezor | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin | Swaps
 - NU7: Not Ready
@@ -264,7 +264,7 @@
 ![logo](/content-images/wallets/coinomi.webp "Coinomi")
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Not Ready
@@ -302,7 +302,7 @@
 - Source Code: https://github.com/SafePalWallet/safepal-app
 - Devices: Mobile | Web | Hardware
 - Operating System: Android | iOS | Browser
-- Wallet Support: Seed Phrase | Hardware | Ledger | SafePal
+- Wallet Support: Seed Phrase | Hardware | Ledger | SafePal | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Not Ready
@@ -327,7 +327,7 @@
 - Source Code: https://github.com/vultisig
 - Devices: Mobile | Desktop | Web
 - Operating System: Android | iOS | Windows | Linux | macOS | Browser
-- Wallet Support: MPC Vault
+- Wallet Support: MPC Vault | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Compatible
@@ -366,7 +366,7 @@
 - Source Code: https://github.com/steemleo/leodex-shielded
 - Devices: Mobile | Desktop | Web
 - Operating System: iOS | Windows | Linux | macOS | Browser
-- Wallet Support: Seed Phrase | Unified Address
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: Multi Coin | NEAR Intents
 - NU7: Compatible
@@ -379,7 +379,7 @@
 - Source Code: https://github.com/ZLabcash/zapp
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood | RAILGUN (0zkUSDC)
 - Features: Fiat Off-ramp | Messenger | NEAR Intents | P2P Payments | P2P Trading | Shielded Memo | Tor Support | Voting
 - NU7: Compatible
@@ -461,7 +461,7 @@
 - Source Code: https://github.com/gemwalletcom/wallet
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Compatible
@@ -473,7 +473,7 @@
 ![logo](/content-images/wallets/freedom-wallet.webp "Freedom Wallet")
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin | Swaps
 - NU7: Not Ready
@@ -575,4 +575,4 @@
 - Features: Background Sync | Transaction Notifications | Transaction History | Memo Viewing | Balance Chart | Passphrase Protection
 - NU7: Not Verified
 - Stage: Beta
-- Source: Open Source
+- Source: Open Sourc
