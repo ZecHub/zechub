@@ -605,9 +605,9 @@
 
 ---
 
-## [Shapeshift](https://shapeshift.com/)
- ![logo](/content-images/wallets/Shapeshift.webp "Shapeshift")
- - Source Code: https://github.com/shapeshift/web
+## [ShapeShift](https://shapeshift.com/)
+ ![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
+ - Source Code: https://github.com/ShapeShift/web
  - Devices: Web | Mobile
  - Operating System: Web Browser | Android | iOS
  - Wallet Support: Self-Custodial Wallet | Hardware Wallet Integration
