@@ -137,6 +137,7 @@ zcashd는 거래정보 보호 코인베이스 채굴도 지원합니다. 채굴�
 - [경량 지갑 노드](/zcash-tech/lightwallet-nodes) - 경량 지갑이 조회하는 서버
 - [Zaino](/zcash-tech/zaino) - 경량 지갑에 서비스를 제공하는 Rust 인덱서
 - [Zinder](/zcash-tech/zinder) - Zcash Foundation의 Zebra 및 Zakura용 알파 인덱서
+- [NixOS에서 Zcash 서비스 실행](/guides/zcash-nixos) - zcash.nix를 사용하여 Zebra, Zakura 및 인덱서를 샌드박스 처리된 NixOS 서비스로 실행
 - [Zcash 지갑 동기화](/zcash-tech/zcash-wallet-syncing) - 동기화가 이러한 방식으로 작동하는 이유
 
 ## 더 알아보기

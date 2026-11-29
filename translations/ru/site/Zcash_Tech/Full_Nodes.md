@@ -137,6 +137,7 @@ zcashd также позволяет майнить на экранирован�
 - [Узлы Lightwallet](/zcash-tech/lightwallet-nodes) — серверы, к которым обращаются лёгкие кошельки
 - [Zaino](/zcash-tech/zaino) — индексатор на Rust, обслуживающий лёгкие кошельки
 - [Zinder](/zcash-tech/zinder) — альфа-версия индексатора Zcash Foundation для Zebra и Zakura
+- [Запуск служб Zcash на NixOS](/guides/zcash-nixos) — Zebra, Zakura и индексаторы в качестве изолированных служб NixOS с zcash.nix
 - [Zcash Синхронизация кошелька](/zcash-tech/zcash-wallet-syncing) — почему синхронизация работает именно так
 
 ## Дополнительные материалы
