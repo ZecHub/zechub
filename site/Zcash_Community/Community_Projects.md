@@ -62,6 +62,10 @@ Community engagement and rewards platform designed for Zcash communities, Web3 p
 Community-focused grants dashboard designed to simplify how Zcash grants are discovered, tracked, and reviewed. It brings grant applications, milestones, budgets, discussions, and analytics into one place by pulling live data from the Zcash Community Grants GitHub repository. The platform aims to provide a clearer and more user-friendly experience for applicants, committee members, and community reviewers.  
 [Visit](https://zgrantshub.com/)
 
+### ZEC Guide
+Free, plain-English beginner guide to Zcash: what ZEC is, wallets, buying, shielding, and address types. Independent and unofficial. Not affiliated with ECC or the Zcash Foundation.  
+[Visit](https://zec.guide/)
+
 ---
 
 ## Wallets and Payment Tools
@@ -138,6 +142,11 @@ A collaborative wallet and coordination platform that allows multiple team membe
 A watch-only desktop wallet designed for individuals and organizations that need to monitor shielded funds without having the ability to spend them. It supports transaction and balance monitoring, Orchard and Sapling notes, memo viewing, historical fiat valuation, transaction notifications, wallet encryption, and privacy-focused screen-sharing features.  
 [Visit](https://github.com/auzum197/pendrake-watch)
 
+### Konclave
+Collective Zcash treasury built on FROST. The vault your group opens together — the key is born split across your members and never assembled. Every payment needs your quorum's signatures. Private outside, transparent inside. Local-first, no telemetry, real ZEC on mainnet, open source.  
+[Visit](https://www.konclave.xyz)
+
+
 ---
 
 ## Explorers, Data, and Network Dashboards
@@ -166,7 +175,7 @@ Browser-based Zcash Unified Address parser for inspecting Unified Addresses.
 Global map of businesses and locations that accept Zcash.  
 [Visit](https://zecmap.com/)
 
-### ZECping
+### zecping
 Tool to check gRPC response times of Zcash lightwalletd nodes.  
 [Visit](https://github.com/zecrocks/zecping)
 
@@ -215,10 +224,6 @@ Privacy-first messenger that connects ZEC chats to real-world payments.
 Browser extension that converts fiat currency prices to ZEC in real time as you browse the web.  
 [Visit](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
 
-### Shielded Wall
-Anonymous confession platform powered by Zcash privacy.  
-[Visit](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
-
 ### Ztrash
 Disposable email inbox paid for with shielded ZEC.  
 [Visit](https://ztrash.com/)
@@ -263,6 +268,10 @@ Threshold signature scheme (FROST) work being advanced for broader adoption in t
 ### MonteZcret Benchmark
 Open-source performance-testing project that evaluates different methods of synchronizing Zcash blockchain data.  
 [Visit](https://github.com/openkoder/benchmarks_zcash/)
+
+### AppliedZcash
+Patterns for Zcash developers to build apps from shielded notes, memos, and keys with live demos.  
+[Visit](https://appliedzcash.com/)
 
 ---
 

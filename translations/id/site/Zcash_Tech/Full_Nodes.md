@@ -137,6 +137,7 @@ Hal ini memiliki keuntungan tambahan yaitu memungkinkan pengguna lain untuk terh
 - [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - server yang dikueri oleh light wallet
 - [Zaino](/zcash-tech/zaino) - indexer Rust yang melayani light wallet
 - [Zinder](/zcash-tech/zinder) - indexer alfa milik Zcash Foundation untuk Zebra dan Zakura
+- [Menjalankan Layanan Zcash di NixOS](/guides/zcash-nixos) - Zebra, Zakura, dan indexer sebagai layanan NixOS yang disandbox dengan zcash.nix
 - [Zcash Sinkronisasi Dompet](/zcash-tech/zcash-wallet-syncing) - alasan sinkronisasi bekerja dengan cara tersebut
 
 ## Pembelajaran Lebih Lanjut

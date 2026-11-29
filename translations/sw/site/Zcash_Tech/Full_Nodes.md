@@ -137,6 +137,7 @@ Hii ina faida ya ziada ya kuwaruhusu watumiaji wengine kuunganisha kwa faragha k
 - [Node za Lightwallet](/zcash-tech/lightwallet-nodes) - seva ambazo pochi nyepesi huuliza
 - [Zaino](/zcash-tech/zaino) - kiorodheshi cha Rust kinachohudumia pochi nyepesi
 - [Zinder](/zcash-tech/zinder) - kiorodheshi cha majaribio cha Zcash Foundation kwa ajili ya Zebra na Zakura
+- [Kuendesha Huduma za Zcash kwenye NixOS](/guides/zcash-nixos) - Zebra, Zakura na viorodheshi kama huduma za NixOS zilizowekwa katika mazingira yaliyotengwa kwa zcash.nix
 - [Zcash Usawazishaji wa pochi](/zcash-tech/zcash-wallet-syncing) - kwa nini usawazishaji hufanya kazi jinsi unavyofanya
 
 ## Kujifunza Zaidi

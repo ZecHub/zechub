@@ -64,7 +64,7 @@ Fig. 2 : Graphique montrant le pool Orchard jusqu’au 29 octobre 2025, avant l�
 
 <br/>
 
-Le pool protégé Orchard a été activé le 31 mai 2022 dans le cadre de la mise à niveau du réseau NU5. Orchard a introduit un nouveau protocole protégé qui a supprimé le besoin d’une configuration de confiance et est devenu le pool protégé principal utilisé par les adresses unifiées (UA).
+Le pool protégé Orchard a été activé le 31 mai 2022 dans le cadre de la mise à niveau du réseau NU5. Orchard a introduit un nouveau [protocole protégé](/zcash-tech/orchard) qui a supprimé le besoin d’une configuration de confiance et est devenu le pool protégé principal utilisé par les adresses unifiées (UA).
 
 Orchard a considérablement amélioré la facilité d’utilisation, l’efficacité et la confidentialité en réduisant les fuites de métadonnées des transactions et en introduisant un modèle de transaction plus flexible, fondé sur des Actions plutôt que sur les entrées et sorties protégées traditionnelles.
 

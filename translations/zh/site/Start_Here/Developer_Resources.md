@@ -90,6 +90,8 @@ zcashd 将钱包与节点捆绑在一起。该钱包已不复存在，[Zallet](h
 
 [Arti](https://docs.rs/arti/latest/arti/) 是 Tor 的 Rust 实现，被 zcash_client_backend 用于路由钱包流量。[Tailscale](https://github.com/tailscale/tailscale) 用于连接您自己运行的节点。[warp2](https://github.com/hhanh00/warp2) 是 Hanh 的快速同步实现，但自 2023 年以来未更新。
 
+如果您使用 AI 编程代理 [AI coding agent] 进行开发，[Zcash Agent Skills](/guides/zcash-agent-skills)涵盖了 Zcash Labs 的 zcash-skills：代理在编写代码前会阅读有关当前技术栈 [current stack]（Zakura、Ironwood、轻客户端 [light clients]、zcash.js）的说明。请根据网络升级 [network upgrade] 页面核对其验证日期。
+
 ## 社区和活动
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) 是讨论协议和钱包开发的地方，[Zcash Community Forum](https://forum.zcashcommunity.com/) 承载较长的提案和支持帖子。

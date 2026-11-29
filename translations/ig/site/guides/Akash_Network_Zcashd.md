@@ -24,7 +24,7 @@ Ntuziaka maka inyefe full node zcashd Zcash (mmejuputa Electric Coin Co) site na
 
 ## Ihe Ị Na-enye
 
-Full node zcashd nke ga-eme:
+Dịka e dere ya na mbụ, ntuziaka a wepụtara node zcashd nke ga-eme ihe ndị a (nke a anaghị arụ ọrụ ọzọ, lee ọkwa dị n'elu):
 
 -> Mekọrịta blockchain Zcash dum (350GB+ maka mainnet, ~ 40GB maka testnet)
 
@@ -46,7 +46,7 @@ Full node zcashd nke ga-eme:
 
 -> E-akpa ego zcashd ejirila [Zallet](/using-zcash/zallet-quick-reference-guide) dochie
 
--> Jiri zcashd ma ọ bụrụ na ị chọrọ ọrụ e-akpa ego ma ọ bụ API RPC pụrụ iche
+-> Maka ọrụ e-akpa ego jiri [Zallet](/using-zcash/zallet-quick-reference-guide), ma maka node RPC jiri [Zebra](/guides/akash-network-zebra). Etinyela node ọhụrụ zcashd n'ọrụ
 
 
 ### **Dị Mkpa: Nhazi Ọdụ ụgbọ mmiri na Akash**

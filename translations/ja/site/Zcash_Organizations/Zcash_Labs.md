@@ -190,6 +190,12 @@ Zcash Labsの役割は、Zcashの技術と実用的な採用ニーズをつな�
 
 ---
 
+## 開発者ツール
+
+Zcash Labsは、**[GitHub](https://github.com/zcashlabs)**でオープンソースのdeveloperツール（tools）も公開しています。これには、TypeScript/JavaScript SDKである**zcash.js**（[Zcash JS Developer Guide](/guides/zcash-js)をご覧ください）、ノード、ライトウォレット（Wallet）サーバー、ダッシュボード（dashboard）、フォーセット（faucet）を備えた使い捨てのRegtest環境である**かく語りき Zakura**（[Akash](/guides/thus-spoke-zakura-akash)上の「かく語りき Zakura」をご覧ください）、そしてAIコーディングエージェントにZcashのプロトコル、ライブラリ、ツールに関する最新知識を提供するエージェントスキルのセットである**zcash-skills**（[Zcash Agent Skills](/guides/zcash-agent-skills)をご覧ください）が含まれます。
+
+---
+
 ## 開発の方向性
 
 この組織が一般に紹介された際、Zcash Labsは、追加のプロジェクトや統合が進行中であるものの、まだ発表されていないと述べました。この作業に関する情報は、各プロジェクトが紹介できる準備が整い次第、段階的に公開される予定です。
