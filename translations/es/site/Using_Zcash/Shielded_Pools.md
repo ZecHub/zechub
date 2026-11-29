@@ -64,7 +64,7 @@ Fig. 2: Un gráfico que muestra el pool Orchard hasta el 29 de octubre de 2025, 
 
 <br/>
 
-El pool blindado Orchard se activó el 31 de mayo de 2022 como parte de la actualización de red NU5. Orchard introdujo un nuevo protocolo blindado que eliminó la necesidad de una configuración confiable y se convirtió en el pool blindado principal utilizado por las direcciones unificadas (UA).
+El pool blindado Orchard se activó el 31 de mayo de 2022 como parte de la actualización de red NU5. Orchard introdujo un nuevo [protocolo blindado](/zcash-tech/orchard) que eliminó la necesidad de una configuración confiable y se convirtió en el pool blindado principal utilizado por las direcciones unificadas (UA).
 
 Orchard mejoró significativamente la usabilidad, la eficiencia y la privacidad al reducir la filtración de metadatos de transacciones e introducir un modelo de transacción más flexible basado en Actions en lugar de entradas y salidas blindadas tradicionales.
 
