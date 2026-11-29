@@ -2,6 +2,7 @@
 
 - Usa un usuario dedicado sin privilegios y aislamiento de systemd a nivel del kernel (el mismo aislamiento que Docker).  
 - RPC solo en localhost con autenticación mediante cookie segura (opción predeterminada y recomendada).  
+- En NixOS, [zcash.nix](/guides/zcash-nixos) configura un servicio `zebrad` con aislamiento similar a partir de unas pocas líneas de configuración.
 
 
 ---

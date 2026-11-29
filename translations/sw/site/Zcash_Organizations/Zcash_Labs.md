@@ -190,6 +190,12 @@ Iwapo modeli yao itafanikiwa, Zcash Labs inaweza kuwa mfano wa jinsi shirika hur
 
 ---
 
+## Vifaa vya Wasanidi Programu
+
+Zcash Labs pia huchapisha vifaa vya wasanidi programu vya programu huria [open-source developer tooling] kwenye **[GitHub](https://github.com/zcashlabs)**. Hivi vinajumuisha **zcash.js**, SDK ya TypeScript/JavaScript (tazama [ZcashMwongozo wa Msanidi Programu wa JS](/guides/zcash-js)); **Thus Spoke Zakura**, mazingira ya muda ya Regtest yenye node, seva ya pochi nyepesi, dashibodi na chanzo cha sarafu za bure (tazama [Thus Spoke Zakura kwenye Akash](/guides/thus-spoke-zakura-akash)); na **zcash-skills**, seti ya ujuzi wa mawakala [agent skills] unaowapa mawakala wa AI wa kuandika msimbo maarifa ya sasa kuhusu itifaki, maktaba na vifaa vya Zcash (tazama [ZcashUjuzi wa Mawakala](/guides/zcash-agent-skills)).
+
+---
+
 ## Maelekezo ya Uundaji
 
 Shirika lilipotambulishwa kwa umma, Zcash Labs ilisema kuwa kulikuwa na miradi na miunganisho mingine inayoendelea lakini ambayo haikuwa imetangazwa bado. Taarifa kuhusu kazi hii zinapangwa kutolewa hatua kwa hatua kadiri kila mradi unavyokuwa tayari kutambulishwa.
