@@ -90,6 +90,8 @@ TAZの入手は厄介な部分です。古いドキュメントからリンク�
 
 [Arti](https://docs.rs/arti/latest/arti/)はTorのRust実装であり、zcash_client_backendがウォレットトラフィックのルーティングに使用します。[Tailscale](https://github.com/tailscale/tailscale)は、自身で実行しているノードへの接続に用いられます。[warp2](https://github.com/hhanh00/warp2)はHanh氏による高速同期実装ですが、2023年以降更新されていません。
 
+AIコーディングエージェントで構築する場合、[Zcash Agent Skills](/guides/zcash-agent-skills)はZcash Labs' zcash-skillsを対象としています。これは、エージェントがコードを書く前に読む、現行スタックに関するノート（Zakura、Ironwood、ライトクライアント（light clients）、zcash.js）です。検証済みの日付をネットワークアップグレード（network upgrade）ページと照合してください。
+
 ## コミュニティとイベント
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK)ではプロトコルおよびウォレットの開発が議論され、[Zcash Community Forum](https://forum.zcashcommunity.com/)ではより長い提案やサポートスレッドが扱われています。

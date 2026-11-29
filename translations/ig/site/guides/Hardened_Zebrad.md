@@ -2,6 +2,7 @@
 
 - Ọ na-eji onye ọrụ pụrụ iche na-enweghị ikike yana nchekwa systemd nke ọkwa kernel (otu nkewa na Docker).  
 - RPC na-anabata naanị localhost, na-eji nkwenye cookie echedoro (nke ndabara ma bụrụkwa nke a tụrụ aro).  
+- Na NixOS, [zcash.nix](/guides/zcash-nixos) na-eji ahịrị nhazi ole na ole ahazi ọrụ `zebrad` nke etinyere n'otu ụdị nchekwa ahụ.
 
 
 ---

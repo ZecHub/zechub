@@ -90,6 +90,8 @@ TAZ를 얻는 일은 까다롭습니다. 이전 문서에 링크된 파우셋이
 
 [Arti](https://docs.rs/arti/latest/arti/)는 Tor의 Rust 구현으로, zcash_client_backend가 지갑 트래픽을 라우팅하는 데 사용합니다. 직접 실행하는 노드에 연결할 때는 [Tailscale](https://github.com/tailscale/tailscale)도 언급됩니다. [warp2](https://github.com/hhanh00/warp2)는 Hanh가 만든 빠른 동기화 구현이지만, 2023년 이후 업데이트되지 않았습니다.
 
+AI 코딩 에이전트로 구축한다면, [Zcash 에이전트 스킬(Agent Skills)](/guides/zcash-agent-skills)에는 Zcash Labs' zcash-skills가 포함되어 있습니다: 에이전트가 코드를 작성하기 전에 읽는 현재 스택(Zakura, Ironwood, 라이트 클라이언트(light clients), zcash.js)에 관한 노트입니다. 검증된 날짜를 네트워크 업그레이드 페이지와 대조해 확인하십시오.
+
 ## 커뮤니티 및 행사
 
 프로토콜과 지갑 개발에 관한 논의는 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK)에서 이루어지며, [Zcash 커뮤니티 포럼](https://forum.zcashcommunity.com/)에는 긴 제안과 지원 관련 토론이 올라옵니다.

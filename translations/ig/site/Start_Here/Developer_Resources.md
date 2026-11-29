@@ -90,6 +90,8 @@ Inweta TAZ bụ akụkụ siri ike, n'ihi na faucets ejikọrọ na akwụkwọ 
 
 [Arti](https://docs.rs/arti/latest/arti/) bụ mmejuputa Rust nke Tor, nke zcash_client_backend ji eziga okporo ụzọ e-akpa ego. [Tailscale](https://github.com/tailscale/tailscale) na-apụta maka ijikọta na node ị na-agba n'onwe gị. [warp2](https://github.com/hhanh00/warp2) bụ mmejuputa sync ngwa ngwa nke Hanh, n'agbanyeghị na emelitebeghị ya kemgbe 2023.
 
+Ọ bụrụ na ị na-ewu ihe site n’aka onye nnọchi anya AI maka ide koodu [AI coding agent], [Zcash Nkà Onye Nnọchi Anya](/guides/zcash-agent-skills) na-ekpuchi Zcash Labs' zcash-skills: ndetu gbasara nhazi teknụzụ dị ugbu a [current stack] (Zakura, Ironwood, light clients, zcash.js) nke onye nnọchi anya ahụ na-agụ tupu o dee koodu. Lelee ụbọchị ha e kwadoro megide ibe network upgrade.
+
 ## Obodo na mmemme
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) bụ ebe a na-atụle mmepe protocol na e-akpa ego, ebe [Zcash Community Forum](https://forum.zcashcommunity.com/) na-eburu atụmatụ ogologo na eriri nkwado.

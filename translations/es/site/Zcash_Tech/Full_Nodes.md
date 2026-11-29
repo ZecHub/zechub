@@ -137,6 +137,7 @@ Esto tiene la ventaja adicional de permitir que otros usuarios se conecten de fo
 - [Nodos de billeteras ligeras](/zcash-tech/lightwallet-nodes) - los servidores que consultan las billeteras ligeras
 - [Zaino](/zcash-tech/zaino) - el indexador Rust que sirve a las billeteras ligeras
 - [Zinder](/zcash-tech/zinder) - el indexador alfa de Zcash Foundation para Zebra y Zakura
+- [Ejecutar servicios Zcash en NixOS](/guides/zcash-nixos) - Zebra, Zakura y los indexadores como servicios de NixOS aislados con zcash.nix
 - [Zcash Sincronización de billeteras](/zcash-tech/zcash-wallet-syncing) - por qué la sincronización funciona de esta manera
 
 ## Aprendizaje adicional
