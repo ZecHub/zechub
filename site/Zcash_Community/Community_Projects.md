@@ -66,9 +66,6 @@ Community-focused grants dashboard designed to simplify how Zcash grants are dis
 Free, plain-English beginner guide to Zcash: what ZEC is, wallets, buying, shielding, and address types. Independent and unofficial. Not affiliated with ECC or the Zcash Foundation.  
 [Visit](https://zec.guide/)
 
-
-
-
 ---
 
 ## Wallets and Payment Tools
