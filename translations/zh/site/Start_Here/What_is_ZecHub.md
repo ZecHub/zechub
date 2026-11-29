@@ -6,7 +6,7 @@
 # 什么是 ZecHub？
 ---
 
-ZecHub 是面向 Zcash 的去中心化[decentralized]教育枢纽[education hub]。[ZecHub](http://zechub.xyz) 的目标是提供一个教育平台[educational platform]，让社区成员能够共同创建、验证和推广支持 Zcash 生态系统的内容。我们通过几种机制实现这一目标。
+ZecHub 是面向 Zcash 的去中心化[decentralized]教育枢纽[education hub]。[ZecHub](https://zechub.wiki) 的目标是提供一个教育平台[educational platform]，让社区成员能够共同创建、验证和推广支持 Zcash 生态系统的内容。我们通过几种机制实现这一目标。
 
 1. [教程Tutorials](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Wiki 文档Wiki-docs](https://zechub.wiki/)

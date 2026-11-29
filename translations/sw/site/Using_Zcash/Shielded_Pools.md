@@ -64,7 +64,7 @@ Kielelezo 2: Chati inayoonyesha bwawa la Orchard hadi 29 Oktoba 2025, kabla ya I
 
 <br/>
 
-Bwawa la Faragha la Orchard liliamilishwa tarehe 31 Mei 2022 kama sehemu ya uboreshaji wa mtandao wa NU5. Orchard ilianzisha itifaki mpya ya faragha iliyoondoa hitaji la usanidi unaoaminika [trusted setup] na ikawa bwawa kuu la faragha linalotumiwa na Unified Addresses (UAs).
+Bwawa la Faragha la Orchard liliamilishwa tarehe 31 Mei 2022 kama sehemu ya uboreshaji wa mtandao wa NU5. Orchard ilianzisha [itifaki mpya ya faragha](/zcash-tech/orchard) iliyoondoa hitaji la usanidi unaoaminika na ikawa bwawa kuu la faragha linalotumiwa na Unified Addresses (UAs).
 
 Orchard iliboresha kwa kiasi kikubwa urahisi wa matumizi, ufanisi, na faragha kwa kupunguza uvujaji wa metadata ya miamala na kuanzisha modeli ya miamala inayonyumbulika zaidi inayotegemea Actions badala ya pembejeo na matokeo ya jadi ya faragha.
 

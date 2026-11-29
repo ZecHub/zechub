@@ -6,7 +6,7 @@
 # Cos'è ZecHub?
 ---
 
-ZecHub è un hub educativo decentralizzato dedicato a Zcash. L'obiettivo di [ZecHub](http://zechub.xyz) è fornire una piattaforma educativa dove i membri della comunità possano collaborare alla creazione, validazione e promozione di contenuti a supporto dell'ecosistema di Zcash. Lo facciamo attraverso diversi strumenti.
+ZecHub è un hub educativo decentralizzato dedicato a Zcash. L'obiettivo di [ZecHub](https://zechub.wiki) è fornire una piattaforma educativa dove i membri della comunità possano collaborare alla creazione, validazione e promozione di contenuti a supporto dell'ecosistema di Zcash. Lo facciamo attraverso alcuni meccanismi.
 
 1. [Tutorial](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Wiki-docs](https://zechub.wiki/)
