@@ -64,7 +64,7 @@ ____
 
 <br/>
 
-Orchard Korumalı Havuzu, NU5 ağ yükseltmesinin bir parçası olarak 31 Mayıs 2022'de etkinleştirildi. Orchard, güvene dayalı kurulum ihtiyacını ortadan kaldıran yeni bir korumalı protokol sundu ve Birleşik Adresler (UA) tarafından kullanılan birincil korumalı havuz hâline geldi.
+Orchard Korumalı Havuzu, NU5 ağ yükseltmesinin bir parçası olarak 31 Mayıs 2022'de etkinleştirildi. Orchard, güvene dayalı kurulum ihtiyacını ortadan kaldıran yeni bir [korumalı protokol](/zcash-tech/orchard) sundu ve Birleşik Adresler (UA) tarafından kullanılan birincil korumalı havuz hâline geldi.
 
 Orchard, işlem meta verilerinin sızmasını azaltarak ve geleneksel korumalı girdi ve çıktılar yerine Action'lara dayanan daha esnek bir işlem modeli sunarak kullanılabilirliği, verimliliği ve gizliliği önemli ölçüde iyileştirdi.
 

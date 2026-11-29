@@ -62,7 +62,7 @@ ____
 
 <br/>
 
-Pool terlindungi Orchard diaktifkan pada 31 Mei 2022 sebagai bagian dari peningkatan jaringan NU5. Orchard memperkenalkan protokol terlindungi baru yang menghilangkan kebutuhan akan trusted setup dan menjadi pool terlindungi utama yang digunakan oleh Unified Addresses (UAs).
+Pool terlindungi Orchard diaktifkan pada 31 Mei 2022 sebagai bagian dari peningkatan jaringan NU5. Orchard memperkenalkan [protokol terlindungi](/zcash-tech/orchard) baru yang menghilangkan kebutuhan akan trusted setup dan menjadi pool terlindungi utama yang digunakan oleh Unified Addresses (UAs).
 
 Orchard secara signifikan meningkatkan kegunaan, efisiensi, dan privasi dengan mengurangi kebocoran metadata transaksi dan memperkenalkan model transaksi yang lebih fleksibel berdasarkan Action alih-alih input dan output terlindungi tradisional.
 

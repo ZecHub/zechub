@@ -24,7 +24,7 @@ Guía para desplegar un nodo completo [full node] zcashd Zcash (implementación 
 
 ## Lo Que Estás Desplegando
 
-Un nodo completo zcashd que:
+Tal como se escribió originalmente, esta guía desplegaba un nodo zcashd que iba a hacer lo siguiente (esto ya no funciona; consulta el aviso de la parte superior):
 
 -> Sincronizará toda la blockchain [blockchain] Zcash (más de 350 GB para mainnet, ~ 40 GB para testnet)
 
@@ -46,7 +46,7 @@ Un nodo completo zcashd que:
 
 -> La billetera [wallet] de zcashd ha sido reemplazada por [Zallet](/using-zcash/zallet-quick-reference-guide)
 
--> Usa zcashd si necesitas funcionalidades de billetera o API RPC específicas
+-> Para funcionalidades de billetera, usa [Zallet](/using-zcash/zallet-quick-reference-guide), y para RPC de nodo, usa [Zebra](/guides/akash-network-zebra). No despliegues un nuevo nodo zcashd
 
 
 ### **Importante: Mapeo de Puertos en Akash**

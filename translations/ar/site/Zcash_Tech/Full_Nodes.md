@@ -137,6 +137,7 @@ Zakura هو عقدة كاملة ثانية متوافقة مع الإجماع، 
 - [عقد المحافظ الخفيفة](/zcash-tech/lightwallet-nodes) - الخوادم التي تستعلم منها المحافظ الخفيفة
 - [Zaino](/zcash-tech/zaino) - المفهرس Rust الذي يخدم المحافظ الخفيفة
 - [Zinder](/zcash-tech/zinder) - المفهرس التجريبي لـ Zcash Foundation الخاص بـ Zebra وZakura
+- [تشغيل خدمات Zcash على NixOS](/guides/zcash-nixos) - Zebra وZakura والمفهرسات بوصفها خدمات NixOS معزولة باستخدام zcash.nix
 - [Zcash مزامنة المحفظة](/zcash-tech/zcash-wallet-syncing) - سبب عمل المزامنة بهذه الطريقة
 
 ## تعلّم المزيد

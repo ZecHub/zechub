@@ -90,6 +90,8 @@ Testnet یک زنجیرهٔ جداگانه با کوین‌های بدون ار�
 
 [Arti](https://docs.rs/arti/latest/arti/) پیاده‌سازی Rust از Tor است که zcash_client_backend از آن برای مسیریابی ترافیک کیف‌پول استفاده می‌کند. [Tailscale](https://github.com/tailscale/tailscale) برای اتصال به نودی که خودتان اجرا می‌کنید مطرح می‌شود. [warp2](https://github.com/hhanh00/warp2) یک پیاده‌سازی همگام‌سازی سریع از Hanh است، هرچند از سال 2023 به‌روزرسانی نشده است.
 
+اگر با یک عامل کدنویسی AI توسعه می‌دهید، [Zcash Agent Skills](/guides/zcash-agent-skills) Zcash Labs' zcash-skills را پوشش می‌دهد: یادداشت‌هایی دربارهٔ پشتهٔ فعلی (Zakura، Ironwood، کلاینت‌های سبک، zcash.js) که عامل پیش از نوشتن کد می‌خواند. تاریخ‌های تأییدشدهٔ آن‌ها را با صفحات ارتقای شبکه بررسی کنید.
+
 ## کامیونیتی و رویدادها
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) جایی است که توسعهٔ پروتکل و کیف‌پول در آن بحث می‌شود و [انجمن کامیونیتی Zcash](https://forum.zcashcommunity.com/) میزبان پیشنهادهای مفصل‌تر و رشته‌های پشتیبانی است.
