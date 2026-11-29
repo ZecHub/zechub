@@ -19,7 +19,7 @@
 - Status: Deprecated | Dropped Zcash support after the NU6.3 Ironwood upgrade (2026). The author's successor wallet is Zkool.
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling
 - Features: Address Book | Address Rotation | Cold Storage | Payment Request | Pool Transfer | Shielded Memo | TEX Address | WarpSync
 - Source: Open Source
@@ -83,7 +83,7 @@
 - Status: Deprecated
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard
 - Features: Address Book | Address Check | Address Rotation | Automatic Shielding | Payment Request | Shielded Memo | TEX Address | Testnet Support
 - Source: Closed Source
@@ -163,7 +163,7 @@
 - Status: Deprecated | End-of-life on 18 July 2026: it halts before NU6.3 and cannot follow the network. Use Zallet with a Zebra node.
 - Devices: Desktop
 - Operating System: Linux
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Full Node
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Full Node | Self-Custodial
 - Pools: Transparent | Sapling
 - Features: Address Rotation | Command Line Interface | RPC Interface | Shielded Memo | Testnet Support
 - Source: Open Source
@@ -405,7 +405,7 @@
 ![logo](/content-images/wallets/zend-zcash-wallet.webp "Zend:Zcash Wallet")
 - Devices: Mobile
 - Operating System: iOS
-- Wallet Support: Passkey | Unified Address
+- Wallet Support: Passkey | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling
 - Features: No KYC | Shielded Memo
 - NU7: Not Ready
@@ -434,7 +434,7 @@
 - Source Code: https://github.com/atmospherelabs-dev/zipher-app
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling
 - Features: AI Agent (MCP) | CipherPay | Command Line Interface | Multisig - FROST | NEAR Intents | Payment Request | Shielded Memo | Testnet Support
 - NU7: Not Ready
@@ -528,7 +528,7 @@
 - Source Code: https://github.com/Kubudak90/Zcash-wallet
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Unified Address
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: Address Rotation | Pool Transfer | Reproducible Build | Shielded Memo
 - NU7: Compatible
