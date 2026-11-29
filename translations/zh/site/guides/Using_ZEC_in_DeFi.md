@@ -120,11 +120,9 @@ Solana 封装 ZEC 通过兼容 Solana 网络标准的资产表示形式，使 Zc
 
 ## Templar Protocol
 
-[Templar Protocol](https://www.templarfi.org/) 是一个专注于开发保护隐私金融解决方案的 DeFi 协议。
+[Templar Protocol](https://app.templarfi.org/) 是部署在 NEAR 上的超额抵押借贷协议。每个市场都是一个隔离且不可变的智能合约 [smart contract]，将一种抵押资产与一种借入资产配对。存放在其他链 [chain] 上的抵押品通过 [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview) 到达 NEAR。
 
-通过将 DeFi 概念与 blockchain 隐私技术相结合，Templar Protocol 旨在创建既保持开放又能保护用户敏感数据的金融应用。
-
-对于 Zcash 生态系统而言，这种方法与基于零知识技术开发保护隐私金融的愿景一致。隐私技术与 DeFi 的结合，使创建更安全、更私密且更以用户为中心的金融服务成为可能。
+对于Zcash生态系统，Templar列出了一个市场，该市场接受ZEC（通过NEAR Intents）作为抵押品，以在 Stellar 上借入USDC。这使ZEC持有者无需出售其头寸即可借款。在使用前，请查看[Templar风险参数](https://docs.templarfi.org/guide/risk-parameters.html)中的当前抵押率和预言机来源，并注意如果抵押品价值下跌，借贷头寸可能会被清算。
 
 在此了解更多：[Templar Protocol 了解](https://docs.templarfi.org/guide/)
 

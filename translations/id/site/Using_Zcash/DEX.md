@@ -119,3 +119,13 @@ ___
 - Website: https://zcashto.cash/
 - Deskripsi: Penarikan non-kustodial dari ZEC ke uang fiat melalui Peer. Kirim ZEC terlindungi dan terima pembayaran di aplikasi pembayaran sehari-hari seperti Venmo, Cash App, Revolut, Zelle, Chime, dan Monzo di lebih dari 100 wilayah geografis. Tidak memerlukan akun CEX; escrow selesai setelah adanya proof pembayaran fiat.
 
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Situs web: https://unpair.xyz
+- Deskripsi: Tukar aset apa pun dengan aset lain melalui pool terlindungi milik Zcash. Pilih siapa yang menyimpan ZEC di antara dua lompatan: dompet sekali pakai di browser kamu, server Unpair, atau dompet Zcash milikmu sendiri. Tanpa akun. Sumber terbuka.
+

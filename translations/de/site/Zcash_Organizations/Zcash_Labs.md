@@ -190,6 +190,12 @@ Falls sein Modell erfolgreich ist, könnte Zcash Labs als Beispiel dafür dienen
 
 ---
 
+## Entwicklerwerkzeuge
+
+Zcash Labs veröffentlicht außerdem Open-Source-Entwicklerwerkzeuge auf **[GitHub](https://github.com/zcashlabs)**. Dazu gehören **zcash.js**, ein TypeScript/JavaScript SDK (siehe den [Zcash JS-Entwicklerleitfaden](/guides/zcash-js)); **Thus Spoke Zakura**, eine temporäre Regtest-Umgebung mit einem Knoten, Light-Wallet-Server, Dashboard und Faucet (siehe [Thus Spoke Zakura auf Akash](/guides/thus-spoke-zakura-akash)); sowie **zcash-skills**, eine Sammlung von Agent-Skills, die KI-Coding-Agenten aktuelles Wissen über das Protokoll, die Bibliotheken und Werkzeuge von Zcash vermitteln (siehe [Zcash Agent Skills](/guides/zcash-agent-skills)).
+
+---
+
 ## Entwicklungsrichtungen
 
 Bei der öffentlichen Vorstellung der Organisation erklärte Zcash Labs, dass weitere Projekte und Integrationen in Arbeit seien, aber noch nicht angekündigt wurden. Informationen zu dieser Arbeit sollen schrittweise veröffentlicht werden, sobald jedes Projekt zur Vorstellung bereit ist.
