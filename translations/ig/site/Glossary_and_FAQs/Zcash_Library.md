@@ -87,7 +87,7 @@ Nkowa okwu zuru oke nke isiokwu, echiche, na akụrụngwa ndị metụtara Zcas
 | Okwu | Nkọwa |
 |------|-----------|
 | Index | Ndekọ ZCX nke CoinDesk na-anọchite ọnụego spot n'ezie, hà na USD, maka Zcash. [Ndekọ Ọnụahịa](https://www.coindesk.com/indices/zcx/) |
-| Integrations | Ị nwere ike ịnakwere Kwụọ ụhwọ Zcash site n'aka ọtụtụ ndị na-eweta ọrụ nke atọ. [Ndị na-ahazi Kwụọ ụhwọ](https://z.cash/zcash-for-business/) |
+| Integrations | Ị nwere ike ịnakwere Kwụọ ụhwọ Zcash site n'aka ọtụtụ ndị na-eweta ọrụ nke atọ. [Ndị na-ahazi Kwụọ ụhwọ](/using-zcash/payment-processors) |
 | Interactive Proof System | Igwe na-adịghị ahụ anya nke na-egosipụta mgbakọ dịka mgbanwe ozi n'etiti akụkụ abụọ: Onye na-egosi na Onye na-enyocha. |
 | Investment | Ọtụtụ nhọrọ ego dị maka ndị itinye ego ụlọọrụ ma ọ bụ ụlọọrụ ezinụlọ chọrọ inweta ikpughe na Zcash. [Ndepụta zuru ezu](https://z.cash/investors/) |
 | Ironwood | Network upgrade NU6.3, nke dị ndụ na mainnet kemgbe block 3,428,143 na 28 Julaị 2026. Ironwood na-agbakwunye pool ọhụrụ nke e chebere echebe ewuru n'elu circuit Orchard edoziworo ma mechie pool mbụ Orchard, ka onye ọ bụla nwee ike ịlele na supply na-ekesa bụ eziokwu. A kọwara iwu consensus ya na [ZIP 258](https://zips.z.cash/zip-0258). [Ironwood](/zcash-tech/ironwood) |

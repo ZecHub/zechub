@@ -125,11 +125,11 @@ Locale ƒe axawo siwo wotia le `translations/<locale>/site/` te la, wowɔ woƒe 
 
 #### ZecHub Wiki - tɔtrɔ ɖe doc si li xoxo ŋu
 
-Ɣeaɖewo la, nyawo si le míaƒe docs me menye pɛpɛe o. Esia le nyuie! Eya tae míetsɔ wo wɔ open-source! Ne èkpɔ nu aɖe si hiã be woatrɔe le wiki-doc aɖe me la, yi ɖe doc la ƒe teƒe mamlea (si ƒe kadodo yi ɖe eƒe GitHub axa dzi) eye nàsuggest tɔtrɔa to PR dzi.
+Ɣeaɖewo la, nyawo si le míaƒe docs me menye pɛpɛe o. Esia le nyuie! Eya tae míetsɔ wo wɔ open-source! Ne èkpɔ nu aɖe si hiã be woatrɔe le wiki-doc aɖe me la, yi ɖe doc la ƒe teƒe mamlea (si ƒe kadodo yi ɖe eƒe GitHub axa dzi) eye nàɖo tɔtrɔa ƒe susu to PR dzi.
 
 #### ZecHub Wiki - kadodo si gbã la wowɔe ɖo
 
-Ne èkpɔ be kadodo aɖe gbã, alo be nu vevi aɖe meŋlɔ nyuie o, yi ɖe doc la ƒe teƒe mamlea (si ƒe kadodo yi ɖe eƒe GitHub axa dzi) eye nàsuggest tɔtrɔa to PR dzi.
+Ne èkpɔ be kadodo aɖe gbã, alo be nu vevi aɖe meŋlɔ nyuie o, taflatse yi ɖe doc la ƒe teƒe mamlea (si ƒe kadodo yi ɖe eƒe GitHub axa dzi) eye nàɖo tɔtrɔa ɖa to PR dzi.
 
 #### Nyadzɔdzɔgbalẽ - edition yeye
 
