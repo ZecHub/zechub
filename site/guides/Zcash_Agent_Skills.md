@@ -1,19 +1,19 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Zcash_Agent_Skills.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+<img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zcash Agent Skills: Current Zcash Knowledge for AI Coding Agents
 
 [zcash-skills](https://github.com/zcashlabs/zcash-skills) is an open-source set of agent skills published by [Zcash Labs](/zcash-organizations/zcash-labs). A skill is a `SKILL.md` file that an AI coding agent reads before it works on a task, with longer reference notes beside it. This set exists because most models learned an older Zcash: in its own words, "`zcashd` is deprecated, the Orchard pool was sealed at NU6.3 in favor of Ironwood, and the dev stack is Zakura + lightwalletd/Zaino + the `librustzcash`/`zakura-*` crates."
 
-This page summarises what the skills cover, how to install them and how far to trust them. It follows the repository as of November 15, 2026 (last change November 5, 2026). The project's [README](https://github.com/zcashlabs/zcash-skills#readme) is the reference.
+This page summarises what the skills cover, how to install them and how far to trust them. It follows the repository as of late November 2026 (skills last verified 26 November 2026). The project's [README](https://github.com/zcashlabs/zcash-skills#readme) is the reference.
 
 ## TL;DR
 
 - **14 skills in two groups.** Eight general ones (wallets, payments, light clients, protocol rules, the Zakura node, the zcash.js SDK, Sprout migration, and a router that picks the right one) and six for working inside the [Thus Spoke Zakura](https://github.com/zcashlabs/thus-spoke-zakura) Regtest stack.
 - **Install the whole folder.** The skills link to each other, so copying only some of them breaks the routing.
 - **Facts are tracked in one table.** Version- and date-sensitive claims live in [`docs/versioned-facts.md`](https://github.com/zcashlabs/zcash-skills/blob/add-initial-skills/docs/versioned-facts.md), and a checker plus a nightly job flag skill text that disagrees with it.
-- **Check dates before you rely on them.** The facts table was last verified in October 2026 and still lists NU6.3 as the deployed upgrade and NU7 as a draft. NU7 activated on Mainnet at block 3,543,405 on November 6, 2026 (see [NU7](/zcash-tech/nu7)).
+- **Check dates before you rely on them.** The skills repo last verified its facts on 26 November 2026 and now correctly records that NU7 is live. NU7 activated on Mainnet at block 3,543,405 on 6 November 2026 (see [NU7](/zcash-tech/nu7)). Image tags and package versions can still drift; re-check anything height- or version-related.
 - **MIT licensed.** The default branch is `add-initial-skills`, not `main`.
 
 ## The skills
@@ -53,7 +53,7 @@ To try the skills against a real stack, run [Thus Spoke Zakura](https://github.c
 
 Claims that go stale, such as upgrade heights, branch IDs, image tags and package versions, are kept in one table, `docs/versioned-facts.md`, each with a value, a "verified" date and a source. `python3 docs/check-facts.py` reports any skill text that contradicts the table, and `--upstream` also compares the table against the upstream sources it names. A nightly drift workflow fails on either kind of mismatch. Since November 5, 2026 the checker accepts GitHub sources only from official Zcash organisations.
 
-This catches skill text that disagrees with the table, but not a table that has fallen behind the network. As of November 15, 2026 the table still describes NU7 as a draft with a November 5 activation target, and pins the Thus Spoke Zakura node image at `zakuracore/zakura:1.7.0`, while Zakura has since released 1.8.x. Check anything height-, version- or upgrade-related against the [NU7](/zcash-tech/nu7), [Zakura Node](/zcash-tech/zakura-node) and [Network Upgrades](/start-here/network-upgrades) pages or the ZIPs before you act on it.
+This catches skill text that disagrees with the table, but not a table that has fallen behind the network. The skills repo last verified its facts on 26 November 2026 and now records that NU7 is live on Mainnet. Earlier snapshots of the table still described NU7 as a draft and pinned the Thus Spoke Zakura node image at `zakuracore/zakura:1.7.0` (Zakura has since released 1.8.x). Check anything height-, version- or upgrade-related against the [NU7](/zcash-tech/nu7), [Zakura Node](/zcash-tech/zakura-node) and [Network Upgrades](/start-here/network-upgrades) pages or the ZIPs before you act on it.
 
 ## Evaluations
 
