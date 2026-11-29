@@ -62,6 +62,13 @@ Community engagement and rewards platform designed for Zcash communities, Web3 p
 Community-focused grants dashboard designed to simplify how Zcash grants are discovered, tracked, and reviewed. It brings grant applications, milestones, budgets, discussions, and analytics into one place by pulling live data from the Zcash Community Grants GitHub repository. The platform aims to provide a clearer and more user-friendly experience for applicants, committee members, and community reviewers.  
 [Visit](https://zgrantshub.com/)
 
+### ZEC Guide
+Free, plain-English beginner guide to Zcash: what ZEC is, wallets, buying, shielding, and address types. Independent and unofficial. Not affiliated with ECC or the Zcash Foundation.  
+[Visit](https://zec.guide/)
+
+
+
+
 ---
 
 ## Wallets and Payment Tools
