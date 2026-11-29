@@ -122,7 +122,7 @@
 - Source Code: https://code.vergara.tech/Vergara_Tech/zenith
 - Devices: Desktop
 - Operating System: Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Full Node
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Full Node | Self-Custodial
 - Pools: Transparent | Sapling
 - Features: Address Book | RPC Interface | Shielded Memo | Testnet Support
 - NU7: Not Ready
@@ -135,7 +135,7 @@
 - Source Code: https://github.com/zingolabs/zingolib
 - Devices: Desktop
 - Operating System: Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: Command Line Interface | PepperSync | Shielded Memo | Testnet Support
 - NU7: Compatible
@@ -148,7 +148,7 @@
 - Source Code: https://github.com/zcash/zallet
 - Devices: Desktop
 - Operating System: Linux | macOS
-- Wallet Support: Seed Phrase | Unified Address | Full Node | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address | Full Node | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: RPC Interface | Shielded Memo | Testnet Support
 - Stage: Beta
@@ -276,7 +276,7 @@
 ![logo](/content-images/wallets/keystone.webp "Keystone")
 - Source Code: https://github.com/KeystoneHQ/keystone3-firmware/releases
 - Devices: Hardware
-- Wallet Support: Hardware | Keystone | Unified Address
+- Wallet Support: Hardware | Keystone | Unified Address | Self-Custodial
 - Pools: Transparent | Orchard | Ironwood
 - Features: Multi Coin | Voting
 - NU7: Compatible
@@ -289,7 +289,7 @@
 - Source Code: https://github.com/LedgerHQ/app-zcash
 - Devices: Hardware
 - Operating System: Windows | macOS | Linux | Android | iOS
-- Wallet Support: Hardware | Ledger
+- Wallet Support: Hardware | Ledger | Self-Custodial
 - Pools: Transparent | Ironwood
 - Features: Multi Coin
 - NU7: Compatible
@@ -314,7 +314,7 @@
 ![logo](/content-images/wallets/trezor.webp "Trezor")
 - Source Code: https://github.com/trezor/trezor-firmware
 - Devices: Hardware
-- Wallet Support: Hardware | Trezor
+- Wallet Support: Hardware | Trezor | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Not Ready
@@ -393,7 +393,7 @@
 - Source Code: https://github.com/zecrocks/zecd
 - Devices: Desktop
 - Operating System: Linux
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Encrypted Backup | RPC Interface | Shielded Memo
 - NU7: Compatible
@@ -448,7 +448,7 @@
 - Source Code: https://github.com/sovright/argos
 - Devices: Desktop
 - Operating System: Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Spending Key | Private Key | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Spending Key | Private Key | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sprout | Sapling | Orchard | Ironwood
 - Features: Command Line Interface | Shielded Memo | Testnet Support | Wallet Recovery
 - NU7: Compatible
@@ -542,7 +542,7 @@
 - Source Code: https://github.com/0xOucan/leekwallet-zcash
 - Devices: Mobile | Desktop | Web | Hardware
 - Operating System: Android | Windows | Linux | macOS | Browser
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Leek
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Leek | Self-Custodial
 - Pools: Transparent | Orchard | Ironwood
 - Features: Address Check | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support
 - NU7: Not Verified
@@ -575,4 +575,4 @@
 - Features: Background Sync | Transaction Notifications | Transaction History | Memo Viewing | Balance Chart | Passphrase Protection
 - NU7: Not Verified
 - Stage: Beta
-- Source: Open Sourc
+- Source: Open Source
