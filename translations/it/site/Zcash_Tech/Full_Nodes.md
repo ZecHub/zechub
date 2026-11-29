@@ -137,6 +137,7 @@ Ciò offre l'ulteriore vantaggio di consentire ad altri utenti di collegarsi pri
 - [Nodi Lightwallet](/zcash-tech/lightwallet-nodes) - i server interrogati dai portafogli leggeri
 - [Zaino](/zcash-tech/zaino) - l'indicizzatore Rust che serve i portafogli leggeri
 - [Zinder](/zcash-tech/zinder) - l'indicizzatore alpha di Zcash Foundation per Zebra e Zakura
+- [Esecuzione dei servizi Zcash su NixOS](/guides/zcash-nixos) - Zebra, Zakura e gli indicizzatori come servizi NixOS in sandbox con zcash.nix
 - [Zcash Sincronizzazione del portafoglio](/zcash-tech/zcash-wallet-syncing) - perché la sincronizzazione funziona in questo modo
 
 ## Per approfondire

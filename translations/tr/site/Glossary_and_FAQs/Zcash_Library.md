@@ -87,7 +87,7 @@ Zcash ile ilgili temel terimlerin, kavramların ve kaynakların kapsamlı bir s�
 | Terim | Tanım |
 |------|-----------|
 | Index | CoinDesk ZCX Endeksi, Zcash için ABD dolarına eşdeğer, gerçek zamanlı bir spot kuru gösterir. [Fiyat Endeksi](https://www.coindesk.com/indices/zcx/) |
-| Integrations | Zcash ödemelerini çeşitli üçüncü taraf sağlayıcılar aracılığıyla kabul edebilirsiniz. [Ödeme İşlemcileri](https://z.cash/zcash-for-business/) |
+| Integrations | Zcash ödemelerini çeşitli üçüncü taraf sağlayıcılar aracılığıyla kabul edebilirsiniz. [Ödeme İşlemcileri](/using-zcash/payment-processors) |
 | Interactive Proof System | Hesaplamayı bir İspatçı ile bir Doğrulayıcı arasındaki mesaj alışverişi olarak modelleyen soyut bir makine. |
 | Investment | Zcash'a yatırım yapmak isteyen kurumsal yatırımcılar veya aile ofisleri için çeşitli finansal seçenekler mevcuttur. [Tam liste](https://z.cash/investors/) |
 | Ironwood | Ana ağda 28 Temmuz 2026'da 3.428.143. bloktan beri etkin olan NU6.3 ağ yükseltmesi. Ironwood, düzeltilmiş Orchard devresi üzerine kurulu yeni bir korumalı havuz ekler ve orijinal Orchard havuzunu mühürler; böylece herkes dolaşımdaki arzın doğru olduğunu denetleyebilir. Konsensüs kuralları [ZIP 258](https://zips.z.cash/zip-0258) içinde belirtilmiştir. [Ironwood](/zcash-tech/ironwood) |

@@ -87,7 +87,7 @@ Un glossario completo di termini chiave, concetti e risorse relativi a Zcash. Qu
 | Termine | Definizione |
 |------|-----------|
 | Index | Lo ZCX Index di CoinDesk rappresenta un tasso spot in tempo reale, equivalente in USD, per Zcash. [Indice dei prezzi](https://www.coindesk.com/indices/zcx/) |
-| Integrations | Puoi accettare pagamenti in Zcash tramite diversi fornitori di terze parti. [Processori di pagamento](https://z.cash/zcash-for-business/) |
+| Integrations | Puoi accettare pagamenti in Zcash tramite diversi fornitori di terze parti. [Processori di pagamento](/using-zcash/payment-processors) |
 | Interactive Proof System | Una macchina astratta che modella il calcolo come uno scambio di messaggi tra due parti: un Prover e un Verifier. |
 | Investment | Diverse opzioni finanziarie sono disponibili per investitori istituzionali o family office che vogliono ottenere esposizione a Zcash. [Elenco completo](https://z.cash/investors/) |
 | Ironwood | L'aggiornamento di rete NU6.3, attivo sulla mainnet dal blocco 3.428.143 del 28 luglio 2026. Ironwood aggiunge una nuova pool schermata costruita sul circuito Orchard corretto e sigilla la pool originale Orchard, così che chiunque possa verificare che l'offerta circolante sia onesta. Le sue regole di consenso sono specificate in [ZIP 258](https://zips.z.cash/zip-0258). [Ironwood](/zcash-tech/ironwood) |

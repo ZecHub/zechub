@@ -137,6 +137,7 @@ zcashd також уможливлює майнінг до екрановано�
 - [Вузли легких гаманців](/zcash-tech/lightwallet-nodes) - сервери, до яких звертаються легкі гаманці
 - [Zaino](/zcash-tech/zaino) - індексатор Rust, що обслуговує легкі гаманці
 - [Zinder](/zcash-tech/zinder) - альфа-індексатор Zcash Foundation для Zebra і Zakura
+- [Запуск служб Zcash на NixOS](/guides/zcash-nixos) - Zebra, Zakura та індексатори як ізольовані служби NixOS за допомогою zcash.nix
 - [Zcash Синхронізація гаманця](/zcash-tech/zcash-wallet-syncing) - чому синхронізація працює саме так
 
 ## Подальше навчання

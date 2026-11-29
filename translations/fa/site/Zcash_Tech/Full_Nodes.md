@@ -137,6 +137,7 @@ zcashd همچنین استخراج به coinbase محافظت‌شده را مم
 - [نودهای Lightwallet](/zcash-tech/lightwallet-nodes) - سرورهایی که کیف‌پول‌های سبک از آن‌ها پرس‌وجو می‌کنند
 - [Zaino](/zcash-tech/zaino) - ایندکسر Rust که به کیف‌پول‌های سبک خدمات ارائه می‌دهد
 - [Zinder](/zcash-tech/zinder) - ایندکسر آلفای Zcash Foundation برای Zebra و Zakura
+- [اجرای سرویس‌های Zcash در NixOS](/guides/zcash-nixos) - Zebra، Zakura و ایندکسرها به‌عنوان سرویس‌های NixOS سندباکس‌شده با zcash.nix
 - [همگام‌سازی کیف‌پول Zcash](/zcash-tech/zcash-wallet-syncing) - چرا همگام‌سازی به این شکل کار می‌کند
 
 ## یادگیری بیشتر
