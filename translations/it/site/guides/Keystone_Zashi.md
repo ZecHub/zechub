@@ -9,6 +9,7 @@
 ## In breve
 
 * Keystone 3 Pro (o Keystone 3) con il firmware Cypherpunk funziona come dispositivo di firma air-gapped per Zodl, così ZEC schermati possono restare in cold storage.
+* Dall'aggiornamento NU7 (5 novembre 2026), Keystone richiede il firmware **3.2.2 o successivo** per firmare le transazioni Zcash. Se lo hai configurato prima, aggiorna il dispositivo prima del prossimo invio.
 * Prima di iniziare: batteria oltre il 20%, cavo USB (o scheda MicroSD FAT32) per aggiornare il firmware e app Zodl sul telefono.
 * Verifica prima il dispositivo sul sito web di Keystone. In questo modo controlli che non sia stato manomesso durante il trasporto.
 * Crea il portafoglio su Keystone e annota offline la frase mnemonica di 24 parole. Non viene mai inserita in Zodl.
@@ -20,6 +21,8 @@
 Un portafoglio hardware conserva le tue chiavi di spesa su un dispositivo separato che non si connette mai a internet. Keystone è air-gapped: comunica con il telefono solo tramite codici QR, non via Bluetooth o USB.
 
 In questa configurazione, Zodl è il lato "di osservazione". Si sincronizza con la rete di Zcash, mostra il tuo saldo schermato e prepara le transazioni. Keystone conserva la frase mnemonica e firma. Un telefono compromesso può vedere il tuo saldo, ma non può trasferire fondi senza la tua approvazione su Keystone.
+
+Aggiornare l'app sul telefono non è sufficiente dopo un aggiornamento di rete: anche Keystone deve firmare per uno specifico aggiornamento. Dopo l'attivazione di NU7 il 5 novembre 2026, gli utenti hanno segnalato che i loro Keystone non potevano più firmare transazioni Zcash ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Il firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 novembre 2026, Web3 e Cypherpunk) ha risolto il problema spostando il codice Zcash del dispositivo nelle librerie della release NU7. Il firmware Cypherpunk dispone inoltre della verifica degli indirizzi schermati Zcash dalla versione 3.1.4 (ottobre 2026): il dispositivo controlla se un indirizzo unificato appartiene al proprio portafoglio.
 
 I passaggi seguenti illustrano come preparare il dispositivo, verificarlo, aggiornare il firmware, creare il portafoglio e connetterlo a Zodl.
 
@@ -70,35 +73,35 @@ Configura l'app Zodl sul tuo dispositivo mobile.
   - Inserisci questo codice sul sito web per completare la procedura di verifica.
 
 - **Aggiornamento del firmware:**
+  - Per Zcash, installa la versione 3.2.2 o successiva. I firmware meno recenti non possono firmare transazioni da NU7 (vedi sopra).
   - Aggiornamento tramite scheda MicroSD
-    - Assicurati che il tuo portafoglio Keystone abbia almeno il 20% di carica.
-    - Inserisci la scheda SD nel computer e formattala come FAT32.
-    - Scarica l'ultima versione del firmware Cypherpunk dalla pagina di aggiornamento del firmware di [Keystone](https://keyst.one/firmware) e salva il file keystone3.bin nella directory principale della scheda MicroSD.
-    - Inserisci nel portafoglio Keystone la scheda SD con il firmware.
-    - Apri l'opzione "Aggiorna" sul portafoglio Keystone, poi segui le istruzioni sullo schermo per avviare l'aggiornamento.
+    - Assicurati che il tuo portafoglio Keystone abbia almeno il 20% di carica della batteria.
+    - Inserisci la scheda SD nel tuo computer e formattala come FAT32.
+    - Scarica l'ultima versione del firmware Cypherpunk dalla pagina di aggiornamento del firmware [Keystone](https://keyst.one/firmware) e salva il file keystone3.bin nella directory principale della scheda MicroSD.
+    - Inserisci la scheda SD con il firmware nel tuo portafoglio Keystone.
+    - Accedi all'opzione "Aggiorna" sul tuo portafoglio Keystone, quindi segui le istruzioni sullo schermo per avviare il processo di aggiornamento.
   - **Aggiornamento tramite cavo USB**
-    - Se la versione del firmware è precedente alla 1.0.4, prima dovrai eseguire l'aggiornamento iniziale tramite una scheda MicroSD, poi potrai procedere con gli aggiornamenti USB.
-    - Assicurati che il tuo portafoglio Keystone abbia almeno il 20% di carica.
-    - Tocca Tramite USB e usa il cavo USB per collegare il portafoglio Keystone al computer. Tocca [Approva] per autorizzare l'accesso USB al portafoglio Keystone, altrimenti potrebbe consentire solo la ricarica.
-    - Apri il browser web del computer e vai alla pagina di aggiornamento del firmware di [Keystone](https://keyst.one/firmware)
-    - Nella pagina di aggiornamento, fai clic sul pulsante Installa aggiornamento e segui le istruzioni per installare il firmware più recente.
-- **Crea il portafoglio:**
-    - Password sicura: scegli un PIN o una password robusta per proteggere il portafoglio.
-    - Dai un nome al portafoglio (facoltativo): puoi assegnare un nome al portafoglio per identificarlo facilmente oppure saltare questo passaggio.
-    - Seleziona Crea nuovo portafoglio se è la prima volta che ne configuri uno.
-    - Il dispositivo genererà una frase mnemonica di 24 parole.
-    - Annotala e conservala al sicuro.
-    - Conferma la frase mnemonica verificando che le parole siano nell'ordine corretto, come mostrato sullo schermo.
-- **Connetti il portafoglio Zodl + Keystone:**
+    - Se la versione del tuo firmware è precedente alla 1.0.4, dovrai eseguire l'aggiornamento iniziale usando una scheda MicroSD prima di poter procedere con gli aggiornamenti via USB.
+    - Assicurati che il tuo portafoglio Keystone abbia almeno il 20% di carica della batteria.
+    - Tocca "via USB" e usa il cavo USB per collegare il tuo portafoglio Keystone al computer. Tocca [Approve] per concedere al tuo portafoglio Keystone l'accesso USB, poiché altrimenti potrebbe consentire solo la ricarica.
+    - Apri il browser web del tuo computer e vai alla pagina di aggiornamento del firmware [Keystone](https://keyst.one/firmware)
+    - Nella pagina di aggiornamento, fai clic sul pulsante "Installa aggiornamento" e segui le istruzioni fornite per installare il firmware più recente.
+- **Crea portafoglio:**
+    - Password sicura: scegli un PIN o una password robusta per proteggere il tuo portafoglio.
+    - Dai un nome al tuo portafoglio (facoltativo): facoltativamente, assegna un nome al tuo portafoglio per identificarlo facilmente oppure salta questo passaggio.
+    - Seleziona "Crea nuovo portafoglio" se stai configurando un portafoglio per la prima volta.
+    - Il tuo dispositivo genererà una frase mnemonica di 24 parole.
+    - Annota questa frase mnemonica e conservala in modo sicuro.
+    - Conferma la frase mnemonica verificando le parole nell'ordine corretto mostrato sullo schermo.
+- **Collega il portafoglio Zodl + Keystone:**
     - Sul dispositivo Keystone: tocca … nella pagina principale
-    - Tocca Connetti portafoglio software e scegli Zodl. Apparirà il codice QR per connetterti a Zodl.
+    - Tocca "Collega portafoglio software" e scegli Zodl. Verrà visualizzato il codice QR per collegarti a Zodl.
     - Nell'app Zodl: tocca il menu a discesa Zodl (in alto a sinistra dello schermo)
-    - Tocca Connetti portafoglio hardware
-    - Tocca Pronto per la scansione
-    - Scansiona il codice QR mostrato sul dispositivo Keystone
-    - Nell'app Zodl: conferma il portafoglio Keystone toccando l'account visualizzato
-    - Tocca Connetti in fondo allo schermo
-
+    - Tocca "Collega portafoglio hardware"
+    - Tocca "Pronto per la scansione"
+    - Scansiona il codice QR visualizzato sul dispositivo Keystone
+    - Nell'app Zodl: conferma l'account del portafoglio Keystone toccando l'account visualizzato
+    - Tocca "Collega" nella parte inferiore dello schermo
 
 ## Ulteriore assistenza
 

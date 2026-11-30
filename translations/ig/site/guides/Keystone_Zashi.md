@@ -9,6 +9,7 @@
 ## TL;DR
 
 * Keystone 3 Pro (ma ọ bụ Keystone 3) nke nwere firmware Cypherpunk na-arụ ọrụ dị ka ngwaọrụ binye aka na-adịghị ejikọta na ịntanetị maka Zodl; ya mere, ZEC nke e chebere echebe nwere ike ịnọ n'ebe nchekwa oyi.
+* Kemgbe network upgrade NU7 (5 Novemba 2026), Keystone chọrọ firmware **3.2.2 ma ọ bụ nke ka ọhụrụ** iji binye aka na Azụmahia Zcash. Ọ bụrụ na ị haziri ya tupu oge ahụ, melite ngwaọrụ ahụ tupu izipu gị ọzọ.
 * Tupu ịmalite: chajịa batrị ka ọ gafee 20%, nwee eriri USB (ma ọ bụ kaadị MicroSD FAT32) maka imelite firmware, ma tinye ngwa Zodl na ekwentị gị.
 * Buru ụzọ nyochaa ngwaọrụ ahụ na webụsaịtị Keystone. Nke a na-enyocha na e metụtaghị ya n'ụzọ njem.
 * Mepụta e-akpa ego (wallet) na Keystone ma detuo Mkpuru mgbake (seed phrase) nke nwere mkpụrụokwu 24 n'ebe na-anọghị n'ịntanetị. Ọ gaghị abanye na Zodl.
@@ -20,6 +21,8 @@
 Hardware wallet na-edobe igodo ego (spending keys) gị na ngwaọrụ dị iche nke na-adịghị ejikọta na ịntanetị ma ọlị. Keystone anaghị ejikọta na ịntanetị: ọ na-ekwurịta okwu na ekwentị gị naanị site na koodu QR, ọ bụghị Bluetooth ma ọ bụ USB.
 
 N'ime nhazi a, Zodl bụ akụkụ “nlele”. Ọ na-emekọrịta na netwọk Zcash, na-egosi ego gị nke e chebere echebe ma na-akwadebe Azụmahịa. Keystone na-ejide Mkpuru mgbake ma na-abịanye aka. Ekwentị e mebiri nwere ike ịhụ ego gị, ma ọ pụghị ịbugharị ego na-enweghị nkwenye na Keystone.
+
+Imelite app ekwentị ezughị ezu mgbe network upgrade gachara: Keystone na-abịanyekwa aka maka upgrade kpọmkwem. Mgbe NU7 rụpụtara ọrụ na 5 Nọvemba 2026, ndị ọrụ kọrọ na Keystone ha enweghịzi ike ịbịanye aka na Azụmahia Zcash ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 Nọvemba 2026, Web3 na Cypherpunk) doziri nke a site n'ịkwaga koodu Zcash nke ngwaọrụ ahụ gaa n'ọbá akwụkwọ mwepụta NU7. Firmware Cypherpunk enwekwala nkwenye Adreesị akpa ego nke e chebere echebe Zcash kemgbe 3.1.4 (Ọktoba 2026): ngwaọrụ ahụ na-enyocha ma Adreesị akpa ego jikọtara ọnụ ọ̀ bụ nke e-akpa ego ya.
 
 Nzọụkwụ ndị dị n'okpuru na-akọwa otu esi akwadebe ngwaọrụ, nyochaa ya, imelite firmware, mepụta e-akpa ego ma jikọta ya na Zodl.
 
@@ -70,35 +73,35 @@ Nhazi ngwa Zodl na ngwaọrụ mkpanaka gị.
   - Tinye koodu a na webụsaịtị iji mechaa usoro nyocha ahụ.
 
 - **Mmelite Firmware:**
-  - Mmelite site na kaadị MicroSD
+  - Maka Zcash, wụnye 3.2.2 ma ọ bụ nke ka ọhụrụ. Firmware ndị ochie enweghị ike ịbịanye aka na Azụmahia kemgbe NU7 (lee n'elu).
+  - Melite site na kaadị MicroSD
     - Gbaa mbọ hụ na e-akpa ego Keystone gị nwere opekata mpe 20% chajị batrị.
-    - Tinye kaadị SD n'ime kọmputa gị ma hazie ya ka ọ bụrụ FAT32.
-    - Budata ụdị firmware Cypherpunk kachasị ọhụrụ site na [Keystone Mmelite Firmware](https://keyst.one/firmware) ma chekwaa faịlụ keystone3.bin na folda mgbọrọgwụ kaadị MicroSD gị.
-    - Tinye kaadị SD nwere firmware n'ime e-akpa ego Keystone gị.
-    - Họrọ nhọrọ "Nkwalite" na e-akpa ego Keystone gị, ma soro ntuziaka dị na ihuenyo ka ịmalite usoro mmelite ahụ.
-  - **Mmelite site na Eriri USB**
-    - Ọ bụrụ na ụdị firmware gị erughị 1.0.4, ị ga-ebu ụzọ jiri kaadị MicroSD mee mmelite mbụ tupu i nwee ike ịga n'ihu na mmelite USB.
+    - Tinye kaadị SD n'ime kọmputa gị ma hazie ya dịka FAT32.
+    - Budata ụdị firmware Cypherpunk kachasị ọhụrụ site na ibe Mmelite Firmware [Keystone](https://keyst.one/firmware) ma chekwaa faịlụ keystone3.bin n'akụkụ mgbọrọgwụ nke kaadị MicroSD gị.
+    - Tinye kaadị SD nwere firmware ahụ n'ime e-akpa ego Keystone gị.
+    - Nweta nhọrọ "Upgrade" n'e-akpa ego Keystone gị, wee soro ntuziaka dị na ihuenyo iji bido usoro mmelite ahụ.
+  - **Melite site na Eriri USB**
+    - Ọ bụrụ na ụdị firmware gị dị n'okpuru 1.0.4, ị ga-eji kaadị MicroSD mee mmelite mbụ tupu i nwee ike ịga n'ihu na mmelite USB.
     - Gbaa mbọ hụ na e-akpa ego Keystone gị nwere opekata mpe 20% chajị batrị.
-    - Pịa Site na USB ma jiri eriri USB jikọọ e-akpa ego Keystone gị na kọmputa gị. Pịa [Kwado] iji nye e-akpa ego Keystone gị ohere USB, n'ihi na ma ọ bụghị ya ọ nwere ike ikwe ka chajị naanị.
-    - Mepee ihe nchọgharị weebụ nke kọmputa gị ma gaa na [Keystone peeji Mmelite Firmware](https://keyst.one/firmware)
-    - Na peeji mmelite, pịa bọtịnụ Wụnye Mmelite ma soro ntuziaka e nyere iji wụnye firmware kachasị ọhụrụ.
-- **Mepụta E-akpa Ego:**
-    - Paswọọdụ Echekwara: Họrọ PIN ma ọ bụ paswọọdụ siri ike iji chebe e-akpa ego gị.
-    - Nye E-akpa Ego Gị Aha (Ọ Bụ Nhọrọ): Ọ bụrụ na ịchọrọ, nye e-akpa ego gị aha ka ọ dị mfe ịmata, ma ọ bụ wụfee nzọụkwụ a.
-    - Họrọ Mepụta E-akpa Ego Ọhụrụ ma ọ bụrụ na nke a bụ nke mbụ ị na-ahazi e-akpa ego.
-    - Ngwaọrụ gị ga-emepụta Mkpuru mgbake nke nwere mkpụrụokwu 24.
-    - Detuo Mkpuru mgbake a ma chekwaa ya nke ọma.
-    - Kwenye Mkpuru mgbake site n'ịlele na mkpụrụokwu ndị ahụ nọ n'usoro ziri ezi dịka e gosiri na ihuenyo.
-- **Jikọọ Zodl + E-akpa Ego Keystone:**
-    - Na ngwaọrụ Keystone: Pịa … na peeji mbụ
-    - Pịa Jikọọ E-akpa Ego Ngwanrọ ma họrọ Zodl. Koodu QR iji jikọọ na Zodl ga-apụta.
-    - N'ime Ngwa Zodl: Pịa menu wedata Zodl (n'elu aka ekpe ihuenyo)
-    - Pịa Jikọọ Hardware Wallet
-    - Pịa Njikere Iji Nyochaa
-    - Nyochaa koodu QR e gosiri na Ngwaọrụ Keystone
-    - N'ime Ngwa Zodl: Kwenye Akaụntụ E-akpa Ego Keystone site n'ịpị akaụntụ e gosiri
-    - Pịa Jikọọ n'okpuru ihuenyo
-
+    - Kpatụ via USB ma jiri eriri USB jikọọ e-akpa ego Keystone gị na kọmputa gị. Kpatụ [Approve] iji nye e-akpa ego Keystone gị ohere USB, n'ihi na ma ọ bụghị ya, ọ nwere ike ikwe naanị ka a chajịa ya.
+    - Mepee ihe nchọgharị weebụ kọmputa gị gaa na ibe Mmelite Firmware [Keystone](https://keyst.one/firmware)
+    - Na ibe mmelite ahụ, pịa bọtịnụ Install Update ma soro ntuziaka e nyere iji wụnye firmware kachasị ọhụrụ.
+- **Mepụta e-akpa ego:**
+    - Okwuntughe Nche: Họrọ PIN ma ọ bụ okwuntughe siri ike iji chebe e-akpa ego gị.
+    - Kpọọ e-akpa ego Gị Aha (Nhọrọ): Ọ bụrụ na ịchọrọ, nye e-akpa ego gị aha maka ịchọpụta ya n'ụzọ dị mfe ma ọ bụ mafere nzọụkwụ a.
+    - Họrọ Create New Wallet ma ọ bụrụ na ị na-ahazi e-akpa ego maka oge mbụ.
+    - Ngwaọrụ gị ga-emepụta Mkpuru mgbake nwere mkpụrụokwu 24.
+    - Detuo Mkpuru mgbake a ma chekwaa ya n'enweghị nsogbu.
+    - Kwenye Mkpuru mgbake ahụ site n'ịchọpụta mkpụrụokwu ndị ahụ n'usoro ziri ezi dịka e gosiri na ihuenyo.
+- **Jikọọ e-akpa ego Zodl + Keystone:**
+    - N'ọrụ ngwaọrụ Keystone: Kpatụ … na ibe isi
+    - Kpatụ Connect Software Wallet ma họrọ Zodl. Koodu QR maka ijikọ na Zodl ga-apụta.
+    - N'ime ngwa Zodl: Kpatụ ndọpụta Zodl (n'elu aka ekpe nke ihuenyo)
+    - Kpatụ Connect Hardware Wallet
+    - Kpatụ Ready to Scan
+    - Nyochaa QR egosiri na ngwaọrụ Keystone
+    - N'ime ngwa Zodl: Kwenye Akaụntụ e-akpa ego Keystone site n'ịpị akaụntụ e gosiri
+    - Kpatụ Connect n'ala ihuenyo
 
 ## Enyemaka Ndị Ọzọ
 
