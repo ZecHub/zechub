@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "Το Devtool του Zcash",
   "guides/Zcash_Improvement_Proposals.md": "Προτάσεις βελτίωσης Zcash",
   "guides/Zcash_Js.md": "Οδηγός προγραμματιστή JS για το Zcash",
+  "guides/Zcash_NixOS.md": "Εκτέλεση υπηρεσιών Zcash σε NixOS (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "Πρακτικός οδηγός: κόμβος RPC του Zcash και ευρετηρίαση blockchain",
   "guides/Zcash_Stack.md": "Zcash Stack: Εκτέλεση διακομιστή Light Wallet σε Kubernetes ή Docker",
   "guides/Zenith_Installation.md": "Zenith GUI εγκατάσταση πορτοφολιού πλήρους κόμβου",

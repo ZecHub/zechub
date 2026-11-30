@@ -101,7 +101,7 @@ __اتحادیه‌ی اروپا: CBDC منطقه‌ی یورو__
 
 برای شما که به قلمرو ناشناخته‌ی CBDCها قدم می‌گذارید، منابع به قطب‌نمای شما تبدیل می‌شوند.
 1. بانک تسویه‌ی بین‌المللی ([BIS](https://www.bis.org/search?keywords=cbdc))
-2. صندوق بین‌المللی پول ([IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. صندوق بین‌المللی پول ([IMF](https://www.imf.org/en/about))
 3. مقالات پژوهشی ([مقاله](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. نشریات علمی ([نشریه](https://www.bis.org/publ/work976.pdf))
 5. مقاله‌ی C.E.I  ([مقاله](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

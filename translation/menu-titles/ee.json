@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "Zcash Devtool",
   "guides/Zcash_Improvement_Proposals.md": "Zcash ƒe nuɖoɖo ƒe ɖeɖe gbedasiwo",
   "guides/Zcash_Js.md": "Zcash JS Mɔ̃ ƒe ɖoɖoŋlɔla ƒe Kplɔɖeŋu",
+  "guides/Zcash_NixOS.md": "Tsitsitsi Zcash ƒe Dɔwɔwɔwo le NixOS dzi (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "Mɔfiame Si Wɔa Dɔ Kple: Zcash Node RPC kple Blockchain Ƒe Nudzodzro",
   "guides/Zcash_Stack.md": "Zcash Stack: Ɖo Light Wallet Server ɖe Kubernetes alo Docker dzi",
   "guides/Zenith_Installation.md": "Zenith GUI ɣaɣla dzesi ŋɔŋlɔ blibo [full node] gakotoku [wallet] ƒe ɖoɖo",

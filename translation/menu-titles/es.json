@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "El Devtool de Zcash",
   "guides/Zcash_Improvement_Proposals.md": "Propuestas de mejora de Zcash",
   "guides/Zcash_Js.md": "Guía del desarrollador [Developer Guide] de Zcash JS",
+  "guides/Zcash_NixOS.md": "Ejecutar servicios de Zcash en NixOS (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "Guía práctica: RPC de nodo Zcash e indexación de blockchain",
   "guides/Zcash_Stack.md": "Zcash Stack: Ejecutar un servidor de billetera ligera en Kubernetes o Docker",
   "guides/Zenith_Installation.md": "Instalación de la billetera [Wallet] GUI de nodo completo [Full Node] Zenith",

@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "O Zcash Devtool",
   "guides/Zcash_Improvement_Proposals.md": "Propostas de melhoria do Zcash",
   "guides/Zcash_Js.md": "Guia do desenvolvedor Zcash JS",
+  "guides/Zcash_NixOS.md": "Executando serviços Zcash no NixOS (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "Guia prático: RPC de nó Zcash e indexação da blockchain",
   "guides/Zcash_Stack.md": "Zcash Stack: Execute um servidor de light wallet no Kubernetes ou no Docker",
   "guides/Zenith_Installation.md": "Instalação da carteira de nó integral com interface gráfica Zenith",

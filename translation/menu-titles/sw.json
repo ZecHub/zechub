@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "Devtool ya Zcash",
   "guides/Zcash_Improvement_Proposals.md": "Mapendekezo ya Uboreshaji ya Zcash",
   "guides/Zcash_Js.md": "Mwongozo wa msanidi programu [developer] wa Zcash JS",
+  "guides/Zcash_NixOS.md": "Kuendesha Huduma za Zcash kwenye NixOS (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "Mwongozo wa Vitendo: Zcash Node RPC na Uorodheshaji wa Blockchain",
   "guides/Zcash_Stack.md": "Zcash Stack: Endesha Seva ya Pochi Nyepesi kwenye Kubernetes au Docker",
   "guides/Zenith_Installation.md": "Usakinishaji wa pochi [wallet] ya full node ya Zenith GUI",
