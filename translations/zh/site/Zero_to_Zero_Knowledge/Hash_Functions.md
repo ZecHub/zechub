@@ -77,8 +77,8 @@ Merkle 树是**密码学 commitment 方案**的一个示例。树根被视为一
 
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
-#### 5. Equihash（Zcash 挖矿 [Mining]）
-**Equihash** 是用于挖矿 Zcash 的哈希算法。它也被 Komodo 和 Horizen 等网络使用。
+#### 5. Equihash（Zcash 挖矿）
+**Equihash** 是用于挖矿 Zcash 的哈希算法。它也被 Komodo 和 Horizen 等网络使用。有关该谜题的工作原理以及 Zcash 如何使用它，请参阅 [Equihash](/zcash-tech/equihash)。
 
 **Equihash：基于广义生日问题的非对称工作量证明**（Biryukov 和 Khovratovich）：https://eprint.iacr.org/2015/946
 
