@@ -2027,11 +2027,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -3796,16 +3796,16 @@
       "tool": "codex/gpt-6-luna+ar-outputfix-20261119",
       "edited": false
     },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
+    "Zcash_Tech/Orchard.md": {
+      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Zcash_Tech/Orchard.md": {
-      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
@@ -3983,11 +3983,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -4015,11 +4015,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -5752,14 +5752,6 @@
       "tool": "codex/gpt-6-luna+handfix",
       "edited": false
     },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
@@ -5770,6 +5762,14 @@
     },
     "Zcash_Tech/Orchard.md": {
       "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
@@ -5947,10 +5947,10 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
+      "mode": "diff",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -5979,11 +5979,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -7716,14 +7716,6 @@
       "tool": "codex/gpt-6-luna+recovered+handfix",
       "edited": false
     },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
@@ -7734,6 +7726,14 @@
     },
     "Zcash_Tech/Orchard.md": {
       "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
@@ -8824,11 +8824,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "861d6584cc8095af8af59e1f11508992e35f7c40",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+panos-b3",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/selective-disclosure-zcash.md": {
@@ -8912,11 +8912,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "tutorials/shieldedNewsletter/mynewsletter.md": {
@@ -9680,16 +9680,16 @@
       "tool": "codex/gpt-6-luna+handfix",
       "edited": false
     },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
+    "Zcash_Tech/Orchard.md": {
+      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Zcash_Tech/Orchard.md": {
-      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
@@ -10204,10 +10204,10 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "b93280ad2cd1f16f760f35e63397484b1f6dbad2",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
+      "mode": "diff",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -11533,11 +11533,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Tech/Crosslink_Protocol.md": {
@@ -11636,16 +11636,16 @@
       "tool": "codex/gpt-6-luna+handfix",
       "edited": false
     },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
+    "Zcash_Tech/Orchard.md": {
+      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Zcash_Tech/Orchard.md": {
-      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
@@ -11911,11 +11911,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "70bdb66f8d28e7cab98f94e70574063f98ba79c4",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
@@ -13177,11 +13177,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "dac28ed9af9c88bd1e1c0299e66eedd9aa2465ff",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Using_Zcash/Non-Custodial_Exchanges.md": {
@@ -13592,16 +13592,16 @@
       "tool": "codex/gpt-6-luna+handfix",
       "edited": false
     },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
+    "Zcash_Tech/Orchard.md": {
+      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Zcash_Tech/Orchard.md": {
-      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
@@ -13779,11 +13779,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "f8737fff643c5975f260dd14f0461859bb1a85f8",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -13811,11 +13811,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "e24f6c936c7f08dff3b49530603cf77b5914fd8c",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+glossary-v2",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -15548,16 +15548,16 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
+    "Zcash_Tech/Orchard.md": {
+      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Zcash_Tech/Orchard.md": {
-      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
@@ -15735,11 +15735,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "563a4dd4c4f310d955ca7eaf2af9fbca18038022",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -15767,11 +15767,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "54af391c3921b9ca2701a451763d2051ba73bc3d",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -17683,11 +17683,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "google/gemma-4-26b-a4b+handfix",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -17715,11 +17715,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -19953,10 +19953,10 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
+      "mode": "diff",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -21290,11 +21290,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Start_Here/Developer_Resources.md": {
@@ -21580,11 +21580,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+itreview+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -21612,11 +21612,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5+altpass",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -24129,11 +24129,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
@@ -24201,10 +24201,10 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
+      "mode": "diff",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -25476,11 +25476,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -25508,11 +25508,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+handfix+glossary-v2",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -26894,11 +26894,12 @@
     },
     "guides/Keystone_Zashi.md": {
       "src": "sha256:66326380079c79f13720ce91497886edbcb08d562643709f112e5367af09f5ba",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
-      "edited": false
+      "tool": "codex/gpt-6-luna+harness-fixpass",
+      "edited": false,
+      "dst": "sha256:9b6e49b0f9c06909956cb55372a9a8afa894f0b06bbae2d194b863d7871871f3"
     },
     "guides/Ledger_Shielded_ZEC.md": {
       "src": "sha256:313130b37ce9e05277bdcd8b1546d872bd30e80caf462670c8fcd2908289438f",
@@ -27423,11 +27424,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "3720eb234f11ceefcc6fda98da47b6e4491585c0",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -27455,11 +27456,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "56ec3d73ce3b3a0b4ffeca21fca7ea6ba052811c",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+glossary-v3",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -28841,11 +28842,12 @@
     },
     "guides/Keystone_Zashi.md": {
       "src": "sha256:66326380079c79f13720ce91497886edbcb08d562643709f112e5367af09f5ba",
-      "src_commit": "cb60b87e791c43d155c750645759be541d04bb6d",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
-      "edited": false
+      "tool": "codex/gpt-6-luna+harness-fixpass",
+      "edited": false,
+      "dst": "sha256:8a7390ca97b9fb0cbd369b096998d46d0bfc4d04f0e0d034d5ea00b63d926613"
     },
     "guides/Ledger_Shielded_ZEC.md": {
       "src": "sha256:313130b37ce9e05277bdcd8b1546d872bd30e80caf462670c8fcd2908289438f",
@@ -29370,11 +29372,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -29402,11 +29404,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -30788,11 +30790,12 @@
     },
     "guides/Keystone_Zashi.md": {
       "src": "sha256:66326380079c79f13720ce91497886edbcb08d562643709f112e5367af09f5ba",
-      "src_commit": "b372b0f96aabed5468fc21a6daac7eaacdc1b1f1",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
+      "tool": "codex/gpt-6-luna+harness-fixpass",
+      "edited": false,
+      "dst": "sha256:bb8f5ae6a7a9ff82340f39b63c9b5b9617429ad0bd8688a262a3e44b84976179"
     },
     "guides/Ledger_Shielded_ZEC.md": {
       "src": "sha256:313130b37ce9e05277bdcd8b1546d872bd30e80caf462670c8fcd2908289438f",
@@ -31317,10 +31320,10 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "9dbb4fcc0af8ed485eed72ec4f0257473436345a",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
+      "mode": "diff",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -31349,11 +31352,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -32751,11 +32754,12 @@
     },
     "guides/Keystone_Zashi.md": {
       "src": "sha256:66326380079c79f13720ce91497886edbcb08d562643709f112e5367af09f5ba",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
+      "tool": "codex/gpt-6-luna+harness-fixpass",
+      "edited": false,
+      "dst": "sha256:bebca3e7d042de289b47118d207256eec73e62ffec26b91dccbd2fd90e33767f"
     },
     "guides/Ledger_Shielded_ZEC.md": {
       "src": "sha256:313130b37ce9e05277bdcd8b1546d872bd30e80caf462670c8fcd2908289438f",
@@ -33264,11 +33268,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+linkrepair+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -33296,11 +33300,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
-      "tool": "openai/gpt-6-luna+handfix",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -34682,11 +34686,12 @@
     },
     "guides/Keystone_Zashi.md": {
       "src": "sha256:66326380079c79f13720ce91497886edbcb08d562643709f112e5367af09f5ba",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna+handfix",
-      "edited": false
+      "tool": "codex/gpt-6-luna+harness-fixpass",
+      "edited": false,
+      "dst": "sha256:2e61854467d4f64c6870bf08a41a847ee021fb829128bfe71fab69ebab8c4bd2"
     },
     "guides/Ledger_Shielded_ZEC.md": {
       "src": "sha256:313130b37ce9e05277bdcd8b1546d872bd30e80caf462670c8fcd2908289438f",
@@ -35211,11 +35216,11 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+linkrepair+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/Social_Media_Data_Collection.md": {
@@ -35243,11 +35248,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/confidentiality-compared.md": {
@@ -36630,11 +36635,12 @@
     },
     "guides/Keystone_Zashi.md": {
       "src": "sha256:66326380079c79f13720ce91497886edbcb08d562643709f112e5367af09f5ba",
-      "src_commit": "b372b0f96aabed5468fc21a6daac7eaacdc1b1f1",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
+      "tool": "codex/gpt-6-luna+harness-fixpass",
+      "edited": false,
+      "dst": "sha256:9f6c6dabfb0426fca3e9fe4850669c45f485659aaf47ce0e3904c37e284c780d"
     },
     "guides/Ledger_Shielded_ZEC.md": {
       "src": "sha256:313130b37ce9e05277bdcd8b1546d872bd30e80caf462670c8fcd2908289438f",
@@ -39010,12 +39016,13 @@
       "edited": false
     },
     "guides/Keystone_Zashi.md": {
-      "src": "sha256:66326380079c79f13720ce91497886edbcb08d562643709f112e5367af09f5ba",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:247049a3ea21c982527c8a98fffa6e587dca1dafcd308bf17206c65e817d157b",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-6-luna",
-      "edited": false
+      "edited": false,
+      "dst": "sha256:b8c67d9e70c067026305bae8b72f3460945f37e44d0c008ad025d4a2d39a20fc"
     },
     "guides/Maya_Protocol.md": {
       "src": "sha256:fc48f17ffff9c4cc8a0a389249c214f1cffb1b75857700dccf7e355d4c63294b",
@@ -39354,10 +39361,10 @@
       "edited": false
     },
     "Research/Navigating_the_Central_Bank_Digital_Currency.md": {
-      "src": "sha256:4a0a6ef239eca35aca8a814139c2612e7789e395cb23412ec946d533e1db66ac",
-      "src_commit": "bb47d6d60a303b4718f16c94989a58c641817e1f",
+      "src": "sha256:6836f6b97f081a0481a31bfe9443ce9bcf1c99a77814cea26e2cc9ee91476ec7",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
-      "mode": "full",
+      "mode": "diff",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -39466,11 +39473,11 @@
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
-      "src": "sha256:b63073bac9cf295a9c5be7ffa3573d108721ebffc641f30eb5039a624c3fd66f",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:81c896240ac53e5f414478148d8a947f4da0b86db7b7ee8a692d6f8f65a4250f",
+      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
       "engine": "llm",
       "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Start_Here/Development_Fund.md": {
