@@ -228,7 +228,6 @@
   "guides/Zcash_Devtool.md": "Zcash 개발 도구",
   "guides/Zcash_Improvement_Proposals.md": "Zcash 개선 제안",
   "guides/Zcash_Js.md": "Zcash JS 개발자 가이드",
-  "guides/Zcash_NixOS.md": "NixOS에서 Zcash 서비스 실행하기 (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "실전 가이드: Zcash 노드 RPC 및 블록체인 인덱싱",
   "guides/Zcash_Stack.md": "Zcash Stack: Kubernetes 또는 Docker에서 라이트 지갑 서버 실행하기",
   "guides/Zenith_Installation.md": "Zenith GUI 풀 노드 지갑 설치",
