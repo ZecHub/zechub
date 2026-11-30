@@ -78,7 +78,7 @@ Zcash के **Sapling** और **Orchard** शील्डेड (shielded) प
 ![SHA256 ब्लॉक आरेख](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash (Zcash माइनिंग)
-**Equihash** वह हैशिंग एल्गोरिदम है जिसका उपयोग Zcash की माइनिंग (mining) में होता है। Komodo और Horizen जैसे नेटवर्क भी इसका उपयोग करते हैं।
+**Equihash** वह हैशिंग एल्गोरिदम है जिसका उपयोग Zcash की माइनिंग (mining) में होता है। Komodo और Horizen जैसे नेटवर्क भी इसका उपयोग करते हैं। यह जानने के लिए कि पहेली कैसे काम करती है और Zcash इसका उपयोग कैसे करता है, [Equihash](/zcash-tech/equihash) देखें।
 
 **Equihash: जनरलाइज़्ड बर्थडे प्रॉब्लम पर आधारित असिमेट्रिक प्रूफ (proof)-ऑफ़-वर्क** (Biryukov और Khovratovich): https://eprint.iacr.org/2015/946
 

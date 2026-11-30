@@ -62,6 +62,10 @@ Plateforme d'engagement communautaire et de récompenses conçue pour les commun
 Tableau de bord communautaire des subventions conçu pour simplifier la découverte, le suivi et l'évaluation des subventions Zcash. Il réunit en un seul endroit les demandes de subvention, les jalons, les budgets, les discussions et les statistiques, en récupérant des données en temps réel depuis le dépôt GitHub de Zcash Community Grants. La plateforme vise à offrir une expérience plus claire et plus conviviale aux candidats, aux membres du comité et aux évaluateurs de la communauté.  
 [Visiter](https://zgrantshub.com/)
 
+### Guide ZEC
+Guide gratuit pour débutants, rédigé en langage clair, sur Zcash : ce qu’est ZEC, les portefeuilles, l’achat, la protection et les types d’adresses. Indépendant et non officiel. Non affilié à ECC ni à Zcash Foundation.  
+[Visiter](https://zec.guide/)
+
 ---
 
 ## Portefeuilles et outils de paiement
@@ -137,6 +141,10 @@ Portefeuille collaboratif et plateforme de coordination qui permet à plusieurs 
 ### Pendrake Watch
 Portefeuille de bureau en lecture seule, conçu pour les particuliers et les organisations qui doivent surveiller des fonds protégés sans pouvoir les dépenser. Il prend en charge le suivi des transactions et des soldes, les notes Orchard et Sapling, l'affichage des mémos, la valorisation historique en monnaie fiduciaire, les notifications de transactions, le chiffrement du portefeuille et des fonctions de partage d'écran respectueuses de la confidentialité.  
 [Visiter](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Trésorerie collective Zcash construite sur FROST. Le coffre que votre groupe ouvre ensemble — la clé naît répartie entre vos membres et n’est jamais reconstituée. Chaque paiement nécessite les signatures de votre quorum. Privée à l’extérieur, transparente à l’intérieur. Priorité au local, sans télémétrie, véritable ZEC sur le réseau principal, open source.  
+[Visiter](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Messagerie qui fait passer la confidentialité en premier et relie les conversat
 ### Zentat
 Extension de navigateur qui convertit en temps réel les prix en monnaie fiduciaire en ZEC pendant que vous naviguez sur le web.  
 [Visiter](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Plateforme de confessions anonymes reposant sur la confidentialité de Zcash.  
-[Visiter](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Boîte de réception e-mail jetable, payée en ZEC protégés.  

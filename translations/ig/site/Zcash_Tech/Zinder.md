@@ -130,7 +130,7 @@ Dị ka akwụkwọ usoro ọrụ maka inye e-akpa ego si kwuo:
 
 * Ebe nchekwa koodu [Zinder GitHub](https://github.com/ZcashFoundation/zinder)
 * Ntụhapụ [Zinder](https://github.com/ZcashFoundation/zinder/releases) na [ndekọ mgbanwe](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Ihe Zinder bụ na ihe ọ na-abụghị](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [Itinye ya na VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) na akwụkwọ usoro ọrụ [onyonyo na-enye e-akpa ego](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Otu Zinder si arụ ọrụ](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Itinye Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) n'ọrụ na [itinye ya na VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Emelitere ikpeazụ:** November 2026

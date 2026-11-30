@@ -62,6 +62,10 @@ Plattform für Community-Engagement und Belohnungen, konzipiert für Zcash-Commu
 Community-orientiertes Grants-Dashboard, das vereinfachen soll, wie Zcash-Förderungen entdeckt, verfolgt und geprüft werden. Es bündelt Förderanträge, Meilensteine, Budgets, Diskussionen und Analysen an einem Ort, indem es Live-Daten aus dem Zcash Community Grants-GitHub-Repository abruft. Die Plattform soll Antragstellern, Ausschussmitgliedern und Community-Prüfern eine klarere und nutzerfreundlichere Erfahrung bieten.  
 [Besuchen](https://zgrantshub.com/)
 
+### ZEC-Leitfaden
+Kostenloser, leicht verständlicher Einsteigerleitfaden zu Zcash: Was ZEC ist, Wallets, Kaufen, Shielding und Adresstypen. Unabhängig und inoffiziell. Nicht verbunden mit ECC oder der Zcash Foundation.  
+[Besuchen](https://zec.guide/)
+
 ---
 
 ## Wallets und Zahlungstools
@@ -137,6 +141,10 @@ Kollaborative Wallet- und Koordinationsplattform, mit der mehrere Teammitglieder
 ### Pendrake Watch
 Eine reine Beobachtungs-Desktop-Wallet für Einzelpersonen und Organisationen, die abgeschirmte Mittel überwachen müssen, ohne sie ausgeben zu können. Sie unterstützt die Überwachung von Transaktionen und Salden, Orchard- und Sapling-Notes, das Anzeigen von Memos, historische Fiat-Bewertung, Transaktionsbenachrichtigungen, Wallet-Verschlüsselung und datenschutzorientierte Funktionen für Bildschirmfreigaben.  
 [Besuchen](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Kollektive Zcash-Treasury, aufgebaut auf FROST. Der Tresor, den eure Gruppe gemeinsam eröffnet — der Schlüssel entsteht aufgeteilt unter euren Mitgliedern und wird niemals zusammengesetzt. Jede Zahlung benötigt die Signaturen eures Quorums. Nach außen privat, nach innen transparent. Lokal zuerst, keine Telemetrie, echtes ZEC im Mainnet, Open Source.  
+[Besuchen](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Datenschutzorientierter Messenger, der ZEC-Chats mit Zahlungen in der realen Wel
 ### Zentat
 Browser-Erweiterung, die Fiat-Währungspreise beim Surfen im Web in Echtzeit in ZEC umrechnet.  
 [Besuchen](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Anonyme Geständnisplattform, die von Zcash-Datenschutz angetrieben wird.  
-[Besuchen](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Wegwerf-E-Mail-Postfach, das mit abgeschirmten ZEC bezahlt wird.  

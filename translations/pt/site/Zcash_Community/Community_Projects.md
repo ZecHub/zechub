@@ -62,6 +62,10 @@ Plataforma de engajamento e recompensas criada para comunidades do Zcash, projet
 Painel de subsídios voltado para a comunidade, criado para simplificar a forma como os subsídios do Zcash são descobertos, acompanhados e avaliados. Ele reúne em um só lugar pedidos de subsídio, marcos, orçamentos, discussões e análises, puxando dados em tempo real do repositório Zcash Community Grants GitHub. A plataforma busca oferecer uma experiência mais clara e fácil de usar para os candidatos, os membros do comitê e os avaliadores da comunidade.  
 [Visitar](https://zgrantshub.com/)
 
+### Guia ZEC
+Guia gratuito para iniciantes, em linguagem simples, sobre Zcash: o que é ZEC, carteiras, compra, blindagem e tipos de endereço. Independente e não oficial. Não afiliado à ECC nem à Zcash Foundation.  
+[Visite](https://zec.guide/)
+
 ---
 
 ## Carteiras e ferramentas de pagamento
@@ -137,6 +141,10 @@ Uma plataforma colaborativa de carteira e coordenação que permite que vários 
 ### Pendrake Watch
 Uma carteira de desktop somente para visualização, criada para pessoas e organizações que precisam monitorar fundos blindados sem poder gastá-los. Oferece monitoramento de transações e saldos, notes do Orchard e do Sapling, visualização de memorandos, avaliação histórica em moeda fiduciária, notificações de transações, criptografia da carteira e recursos de compartilhamento de tela com foco em privacidade.  
 [Visitar](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Tesouro coletivo Zcash construído no FROST. O cofre que seu grupo abre junto — a chave nasce dividida entre seus membros e nunca é reunida. Cada pagamento exige as assinaturas do seu quórum. Privado por fora, transparente por dentro. Local primeiro, sem telemetria, ZEC real na mainnet, código aberto.  
+[Visite](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Mensageiro que prioriza a privacidade e conecta conversas do ZEC a pagamentos do
 ### Zentat
 Extensão de navegador que converte preços em moeda fiduciária para ZEC em tempo real enquanto você navega na web.  
 [Visitar](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Plataforma de confissões anônimas com a privacidade do Zcash.  
-[Visitar](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Caixa de e-mail descartável paga com ZEC blindado.  

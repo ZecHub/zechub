@@ -62,6 +62,10 @@
 以社区为中心的拨款仪表板 [dashboard]，旨在简化 Zcash 拨款的发现、跟踪和审查流程。它通过从 Zcash Community Grants GitHub 仓库提取实时数据，将拨款申请、里程碑、预算、讨论和分析汇集于一处。该平台旨在为申请人、委员会成员和社区审查者提供更清晰、更易用的体验。  
 [访问](https://zgrantshub.com/)
 
+### ZEC 指南
+面向Zcash的免费、通俗英语入门指南：介绍ZEC是什么、钱包[wallets]、购买、屏蔽[shielding]以及地址[address]类型。独立且非官方。与ECC或Zcash Foundation无关联。  
+[访问](https://zec.guide/)
+
 ---
 
 ## 钱包与支付工具
@@ -137,6 +141,10 @@ YWallet 的继任者。支持当前的屏蔽池 Ironwood。
 ### Pendrake Watch
 专为需要监控屏蔽资金但不具备支出能力的个人和组织设计的只读桌面钱包。支持交易和余额监控、Orchard 与 Sapling notes、备忘录 [memo] 查看、历史法币估值、交易通知、钱包加密 [encryption]，以及注重隐私的屏幕共享功能。  
 [访问](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+基于 FROST 构建的集体 Zcash 金库 [treasury]。由你的团队共同开启的保险库——密钥从诞生起就分散在成员间，永不聚合。每笔支付 [payment] 都需要达到法定人数的签名。对外私密，对内透明。本地优先，无遥测，真正的 ZEC 已在主网上线，开源。  
+[访问](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Zcash 生态系统中以隐私为先的市场。支付直接结算，平台绝�
 ### Zentat
 浏览网页时，实时将法币价格转换为 ZEC 的浏览器扩展。  
 [访问](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-由 Zcash 隐私驱动的匿名告白平台。  
-[访问](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 使用屏蔽 ZEC 支付的一次性电子邮件收件箱。  

@@ -128,9 +128,9 @@ Dal runbook di servizio ai portafogli:
 
 ## Dove posso saperne di più?
 
-* [repository GitHub Zinder](https://github.com/ZcashFoundation/zinder)
-* [release Zinder](https://github.com/ZcashFoundation/zinder/releases) e [changelog](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Cosa Zinder è e cosa non è](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* Runbook [Deploying on a VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) e [wallet-serving image](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Zinder GitHub repository](https://github.com/ZcashFoundation/zinder)
+* [Zinder release](https://github.com/ZcashFoundation/zinder/releases) e [changelog](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
+* [Come funziona Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Distribuzione di Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) e [distribuzione su una VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Ultimo aggiornamento:** novembre 2026

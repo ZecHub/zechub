@@ -62,6 +62,10 @@ Zcash 커뮤니티, Web3 프로젝트 및 Web2 조직을 위한 커뮤니티 참
 Zcash 개발 지원금을 더 쉽게 찾고, 진행 상황을 추적하고, 검토할 수 있도록 설계된 커뮤니티 중심 대시보드입니다. Zcash Community Grants GitHub 저장소에서 실시간 데이터를 가져와 개발 지원금 신청, 마일스톤, 예산, 토론 및 분석 정보를 한곳에 모읍니다. 이 플랫폼은 신청자, 위원회 구성원 및 커뮤니티 검토자에게 더 명확하고 사용하기 편리한 경험을 제공하는 것을 목표로 합니다.  
 [방문](https://zgrantshub.com/)
 
+### ZEC 가이드
+Zcash에 관한 무료의 쉬운 영어 초보자 안내서: ZEC가 무엇인지, 지갑, 구매, 거래정보 보호 처리 및 주소 유형을 설명합니다. 독립적으로 제작되었으며 비공식 자료입니다. ECC 또는 Zcash Foundation와 관련이 없습니다.  
+[방문하기](https://zec.guide/)
+
 ---
 
 ## 지갑 및 결제 도구
@@ -137,6 +141,10 @@ ZEC의 송수신과 스왑을 지원하는 멀티체인 오픈 소스 자기수�
 ### Pendrake Watch
 자금을 사용할 수는 없지만 거래정보 보호 자금을 모니터링해야 하는 개인과 조직을 위해 설계된 데스크톱 읽기 전용 지갑입니다. 거래 및 잔액 모니터링, Orchard 및 Sapling 노트, 메모 보기, 과거 법정화폐 가치 평가, 거래 알림, 지갑 암호화 및 프라이버시 중심 화면 공유 기능을 지원합니다.  
 [방문](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+FROST를 기반으로 구축된 Collective Zcash 공동 기금(treasury)입니다. 그룹이 함께 여는 금고로, 키는 구성원들 사이에 분할된 상태로 생성되며 절대 하나로 조합되지 않습니다. 모든 결제에는 정족수의 서명이 필요합니다. 외부에는 비공개이고, 내부에는 투명합니다. 로컬 우선, 텔레메트리 없음, 메인넷의 실제 ZEC, 오픈 소스입니다.  
+[방문](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ ZEC 채팅을 실물 결제와 연결하는 프라이버시 중심 메신저입�
 ### Zentat
 웹을 탐색하는 동안 법정화폐 가격을 ZEC으로 실시간 변환해 주는 브라우저 확장 프로그램입니다.  
 [방문](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Zcash 프라이버시 기술을 기반으로 하는 익명 고백 플랫폼입니다.  
-[방문](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 거래정보 보호 ZEC으로 결제하는 일회용 이메일 받은 편지함입니다.  

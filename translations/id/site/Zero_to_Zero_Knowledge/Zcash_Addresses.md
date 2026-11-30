@@ -97,9 +97,11 @@ Baca selengkapnya: [ZIP 209: Melarang Saldo Pool Nilai Rantai di Luar Jangkauan]
 
 ---
 
-## Peningkatan di Masa Depan
+## Pratinjau Informasi yang Diungkapkan oleh Transaksi
 
-Tim ECC sedang mengerjakan metode RPC baru di `zcashd` (menggantikan `z_sendmany`) yang akan memungkinkan pengguna untuk meninjau serta menerima/menolak sebuah transaksi yang diusulkan berdasarkan karakteristik privasinya.
+Pada saat utas ini ditulis, tim ECC saat itu (kini ZODL, Open Development Lab Zcash, yang dompet Zashi-nya kini adalah Zodl) merencanakan metode RPC `zcashd` baru yang akan memungkinkan pengguna untuk meninjau transaksi yang diusulkan serta menerima atau menolaknya berdasarkan karakteristik privasinya. Dalam praktiknya, `zcashd` memperoleh argumen `privacyPolicy` pada [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), yang menolak setiap pengiriman yang akan mengungkapkan lebih banyak daripada yang diizinkan oleh kebijakan (nilai defaultnya adalah `FullPrivacy`). `zcashd` sendiri mencapai [akhir masa pakai](https://zcash.github.io/zcash/user/end-of-life.html) pada 18 Juli 2026 dan tidak lagi berjalan.
+
+Dompet penggantinya, [Zallet](https://github.com/zcash/zallet) (dalam beta), mempertahankan nilai kebijakan yang sama. [Referensi RPC](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md)-nya juga menjelaskan `pczt_create`, yang membangun transaksi dan melaporkan kebijakan privasi minimum yang diperlukannya, serta `pczt_sign`, yang hanya menandatangani setelah pemanggil menyetujui kebijakan tersebut. Bersama-sama, keduanya menyediakan alur pratinjau-lalu-terima yang dijelaskan dalam utas tersebut.
 
 ---
 
