@@ -3818,6 +3818,30 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "de": {
@@ -5279,11 +5303,11 @@
       "edited": false
     },
     "contribute/Contributing_Guide.md": {
-      "src": "sha256:505e09ee91fa06780ac39513bf493ea7917cb4f1f66b41050837a99436ff6440",
-      "src_commit": "8a2839e166263d5316bd6216c0c9fa4a1c7e3a16",
+      "src": "sha256:6ecdc421ff20fbf67147c8893d5a6f41259331ee473ba68fb3914adc3935ae06",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "contribute/Help_build_ZecHub.md": {
@@ -5777,6 +5801,30 @@
     "guides/Zcash_NixOS.md": {
       "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -7744,6 +7792,30 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "el": {
@@ -9703,6 +9775,30 @@
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -11670,6 +11766,22 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "fa": {
@@ -13629,6 +13741,22 @@
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -15596,6 +15724,30 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "hi": {
@@ -17555,6 +17707,30 @@
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "0c76bcf2281862c161e974b5752fdaac494f4f82",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -19523,6 +19699,30 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "ig": {
@@ -21482,6 +21682,22 @@
     "Zcash_Tech/Orchard.md": {
       "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
       "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -23450,6 +23666,30 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "ja": {
@@ -25405,6 +25645,30 @@
       "mode": "full",
       "tool": "nearai/openai/gpt-6-luna",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "ko": {
@@ -27356,6 +27620,30 @@
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "5e010993383601ece835e692b9b70da52dca01a6",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -29323,6 +29611,30 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "ru": {
@@ -31282,6 +31594,30 @@
     "Zcash_Tech/Orchard.md": {
       "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
       "src_commit": "5e010993383601ece835e692b9b70da52dca01a6",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -33249,6 +33585,30 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "tr": {
@@ -35212,6 +35572,30 @@
       "engine": "llm",
       "tool": "nearai/openai/gpt-6-luna+v2fold",
       "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     }
   },
   "uk": {
@@ -37172,6 +37556,30 @@
     "Zcash_Tech/Orchard.md": {
       "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
       "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -40994,6 +41402,30 @@
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
