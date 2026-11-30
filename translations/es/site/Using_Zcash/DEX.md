@@ -32,7 +32,7 @@ ___
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
 
 - Sitio web: https://github.com/firoorg/FiroDEX-Desktop
-- Descripción: Swaps descentralizados sin necesidad de confianza mediante swaps atómicos con FiroDEX!.
+- Descripción: Aplicación de escritorio para swaps atómicos. Ya no se mantiene: Firo ha archivado el repositorio FiroDEX-Desktop y su última versión es la 0.8.2-beta (febrero de 2025).
 
 ___
 
@@ -118,3 +118,12 @@ ___
 
 - Sitio web: https://zcashto.cash/
 - Descripción: Retiro de efectivo de ZEC a moneda fiduciaria sin custodia mediante Peer. Envía ZEC blindado [shielded] y recibe pagos en aplicaciones de pago cotidianas como Venmo, Cash App, Revolut, Zelle, Chime y Monzo en más de 100 regiones geográficas. No se requiere una cuenta CEX; el depósito en garantía se completa tras la prueba [proof] de pago fiduciario.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Sitio web: https://unpair.xyz
+- Descripción: Cambia cualquier activo por otro a través del pool blindado de Zcash. Elige quién custodia los ZEC entre los dos saltos: una billetera de un solo uso en tu navegador, el servidor de Unpair o tu propia hardware wallet Zcash. Sin cuenta. Código abierto.

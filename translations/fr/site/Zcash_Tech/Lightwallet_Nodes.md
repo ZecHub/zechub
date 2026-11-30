@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Lightwallet_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Modifier la page"/>
 </a>
 
 
@@ -7,18 +7,18 @@
 
 ## En bref
 
-* La plupart des gens utilisent Zcash au moyen d'un portefeuille léger, qui ne télécharge pas toute la blockchain. Il communique plutôt avec un serveur qui a déjà fait ce travail.
-* Deux logiciels servent aujourd'hui les portefeuilles légers : **lightwalletd**, le service d'origine écrit en Go, et **Zaino**, un indexeur plus récent écrit en Rust.
+* La plupart des gens utilisent Zcash au moyen d'un client léger, qui ne télécharge pas toute la blockchain. Il communique plutôt avec un serveur qui a déjà fait ce travail.
+* Trois logiciels servent couramment les clients légers aujourd'hui : **lightwalletd** (version d'origine, en Go), **Zaino** (indexeur en Rust) et ztreamer (indexeur Rust à hautes performances de Zcash Labs, qui alimente le réseau public fastz.cash).
 * Vos clés ne quittent jamais votre appareil, et le serveur ne peut ni dépenser vos fonds ni lire les montants et les mémos des transactions entièrement protégées.
-* Ce que le serveur est bien placé pour connaître, c'est votre adresse IP et le moment de votre activité : les transactions protégées protègent ce qui figure sur la blockchain, pas votre connexion au serveur.
+* Ce que le serveur est bien placé pour connaître, c'est votre adresse IP et le moment de votre activité — les transactions protégées protègent ce qui figure sur la blockchain, pas votre connexion au serveur.
 * Tor supprime l'identifiant que constitue l'adresse IP. Il est disponible dans les portefeuilles construits sur `zcash_client_backend` et, dans ZODL, il s'agit d'une option des « Paramètres avancés ».
-* Vous pouvez changer le serveur utilisé par votre portefeuille ou faire tourner le vôtre : lightwalletd et Zaino sont tous deux open source.
+* Vous pouvez changer le serveur utilisé par votre portefeuille ou faire tourner le vôtre — lightwalletd, Zaino et ztreamer sont tous open source.
 
 ## Explication principale
 
 La plupart des gens utilisent Zcash au moyen d'un portefeuille léger, qui ne télécharge pas toute la blockchain. Il communique plutôt avec un serveur qui a déjà fait ce travail. Cette page explique ce que sont ces serveurs, ce qu'ils peuvent voir ou non à votre sujet, comment faire passer votre connexion par Tor et comment changer le serveur utilisé par votre portefeuille.
 
-Deux logiciels servent aujourd'hui les portefeuilles légers. **lightwalletd** est le service d'origine, écrit en Go. **Zaino** est un indexeur plus récent écrit en Rust, développé dans le cadre des travaux visant à abandonner zcashd.
+Trois logiciels servent couramment les portefeuilles légers aujourd'hui. **lightwalletd** est le service d'origine, écrit en Go. **Zaino** est un indexeur plus récent écrit en Rust, développé dans le cadre des travaux visant à abandonner zcashd. **ztreamer** est un indexeur Rust hautes performances de Zcash Labs qui alimente le réseau public fastz.cash.
 
 ### Ce que fait un serveur de portefeuilles légers
 
@@ -36,7 +36,7 @@ Votre portefeuille effectue toujours localement le travail confidentiel. Il cons
 
 C'est sur ce point qu'il est facile de se tromper. Vos clés ne quittent jamais votre appareil, mais cela ne signifie pas que le serveur n'apprend rien sur vous.
 
-La référence en la matière est le Zcashmodèle de menace des applications de portefeuille [](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html), qui mérite d'être lu en entier si ce sujet vous importe. Il décrit plusieurs types d'adversaires. Celui qui compte pour cette page est un adversaire capable d'observer le trafic entre votre portefeuille et Internet, ainsi qu'entre le serveur et Internet. La personne qui exploite le serveur occupe forcément une partie de cette position, puisque votre portefeuille se connecte directement à elle.
+La référence en la matière est le modèle de menace des applications de portefeuille [Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html), qui mérite d’être lu en entier si ce sujet vous importe. Il décrit plusieurs types d’adversaires. Celui qui compte pour cette page est un adversaire capable d’observer le trafic entre votre portefeuille et Internet, ainsi qu’entre le serveur et Internet. La personne qui exploite le serveur occupe forcément une partie de cette position, puisque votre portefeuille se connecte directement à elle.
 
 Commençons par ce qui est protégé. Face à tous les adversaires du modèle, y compris celui qui a compromis le serveur, celui-ci « ne peut obtenir aucun élément des clés cryptographiques de l'utilisateur (clés de dépense, clés pour lecture seule, phrase de récupération, etc.) », ne peut pas voler vos fonds et ne peut pas vous amener à envoyer des fonds que vous n'aviez pas l'intention d'envoyer. Les montants et les mémos des transactions entièrement protégées restent chiffrés.
 
@@ -81,31 +81,44 @@ Deux réserves. Tor masque votre IP au serveur, mais ne change rien à ce que le
 
 [Zaino](/zcash-tech/zaino) est un indexeur écrit en Rust par l'équipe Zingo, conçu pour remplacer lightwalletd dans le cadre des travaux visant à abandonner zcashd. Il sert les clients légers, les clients complets et les explorateurs de blocs, en lisant les données de la chaîne détenues par « un validateur complet Zebra ou zcashd ».
 
-Il est en développement actif, et la version 0.8.0 est sortie en août 2026. Il vise à rester rétrocompatible avec lightwalletd dans la mesure du possible, afin que les portefeuilles puissent s'y connecter sans être réécrits.
+Il est en développement actif, et la version 0.10.1 est sortie en septembre 2026. Il vise à rester rétrocompatible avec lightwalletd dans la mesure du possible, afin que les portefeuilles puissent s'y connecter sans être réécrits.
 
 Zaino dispose de sa propre page avec des schémas d'architecture. Cette page ne traite donc que de son rôle de serveur de portefeuilles légers.
 
+### ztreamer et fastz.cash
+
+[ztreamer](https://github.com/zcashlabs/ztreamer) est un serveur de portefeuille léger et un indexeur Zcash haute performance, écrit en Rust par Zcash Labs. Il est conçu pour offrir une faible latence et un débit élevé, et alimente le réseau public d’indexeurs [fastz.cash](https://forum.zcashcommunity.com/t/announcing-fastz-cash-rpc-by-zcash-labs/59478) (annoncé le 19 novembre 2026).
+
+fastz.cash exploite des serveurs périphériques régionaux (actuellement à Francfort, Londres, en Virginie, en Oregon, à São Paulo, à Singapour et à Osaka). Chaque région dispose de son propre nœud complet et de son index ztreamer local. Le protocole TLS se termine au niveau du nœud. Le temps médian mesuré jusqu’à la première réponse pour un appel GetLatestBlock était d’environ 35 ms dans le monde entier. La synchronisation par plages de blocs serait jusqu’à ~3× plus rapide que celle des lightwalletd récents, avec un faible encombrement de l’index (~18 Go), ce qui facilite l’ajout de sites périphériques.
+
+Statut et point d’accès le plus proche : [status.fastz.cash](https://status.fastz.cash).
+
+**Note sur la confidentialité :** fastz.cash exécute également le service wallet-pir de Valar Group. Les utilisateurs de Vizor peuvent l’utiliser dès aujourd’hui pour effectuer des requêtes de synchronisation privées qui réduisent les métadonnées apprises par le serveur sur les notes ou les plages demandées. Il s’agit d’une couche de confidentialité supplémentaire qui s’ajoute au modèle de menace habituel des portefeuilles légers décrit ci-dessus ; elle ne remplace pas Tor ni le choix de l’opérateur.
+
+Ztreamer est open source et peut être exécuté de manière autonome (nœud Zakura intégré ou en mode distant). Comme lightwalletd et Zaino, il sert le protocole des portefeuilles légers via gRPC. Son développement est actif et il se positionne à la fois comme une infrastructure de production et comme un terrain d’expérimentation pour les futures améliorations du protocole des portefeuilles légers.
+
 ### Faire tourner votre propre serveur
 
-L'option la plus sûre consiste à être votre propre exploitant, ce qui élimine entièrement la question de la confiance. Les deux serveurs sont open source : [lightwalletd](https://github.com/zcash/lightwalletd) en Go et [Zaino](https://github.com/zingolabs/zaino) en Rust. Tous deux lisent les données d'un validateur complet, vous aurez donc aussi besoin de [Zebra](/zcash-tech/zebra-full-node).
+L’option la plus sûre consiste à exploiter votre propre serveur, ce qui élimine entièrement la question de la confiance. Les trois serveurs sont open source : [lightwalletd](https://github.com/zcash/lightwalletd) en Go, [Zaino](https://github.com/zingolabs/zaino) en Rust, et [ztreamer](https://github.com/zcashlabs/ztreamer) en Rust. Ils lisent les données d’un nœud complet, vous aurez donc aussi besoin de [Zebra](/zcash-tech/zebra-full-node) ou de Zakura. Les serveurs zec.rocks sont déployés avec [Zcash Stack](/guides/zcash-stack), un chart Helm open source et un kit Compose Docker qui exécute Zebra et lightwalletd ensemble.
 
 ## Implications pratiques
 
 ### Liste des serveurs
 
-Le tableau de bord [hosh.zec.rocks](https://hosh.zec.rocks/zec) suit les serveurs publics et leur état de santé. C'est là qu'il faut vérifier ce qui fonctionne réellement. [status.zec.rocks](https://status.zec.rocks/) indique l'état des services.
+Le tableau de bord de [hosh.zec.rocks](https://hosh.zec.rocks/zec) suit les serveurs publics et leur état de santé : c’est là que vous pouvez vérifier ceux qui sont réellement en ligne. [status.zec.rocks](https://status.zec.rocks/) affiche l’état des services. Pour le réseau fastz.cash, consultez [status.fastz.cash](https://status.fastz.cash).
 
 Serveurs répertoriés sur ce tableau de bord au moment de la rédaction :
 
 | Serveur | Remarques |
 |:--|:--|
-| zec.rocks:443 | Des points d'accès régionaux sont répertoriés à côté : na.zec.rocks, eu.zec.rocks, ap.zec.rocks et sa.zec.rocks |
+| zec.rocks:443 | Les points de terminaison régionaux sont répertoriés à ses côtés sur na.zec.rocks, eu.zec.rocks, ap.zec.rocks et sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Sur le domaine de Cake Wallet |
-| zec.0xrpc.io:443 | Exploité par 0xRPC, qui propose des points d'accès publics gratuits pour un certain nombre de chaînes et sollicite des dons pour couvrir sa capacité |
-| zaino.unsafe.zec.rocks:443 | Une instance Zaino. Notez le nom d'hôte et considérez-la comme expérimentale |
-| testnet.zec.rocks:443 | Testnet, avec une instance testnet Zaino répertoriée à l'adresse zaino.testnet.unsafe.zec.rocks |
+| zec.0xrpc.io:443 | Géré par 0xRPC, qui propose des points de terminaison publics gratuits pour plusieurs chaînes et demande des dons pour couvrir sa capacité |
+| zaino.unsafe.zec.rocks:443 | Une instance de Zaino. Notez le nom d’hôte et considérez-la comme expérimentale |
+| testnet.zec.rocks:443 | Testnet, avec une instance de testnet Zaino répertoriée à zaino.testnet.unsafe.zec.rocks |
+| rpc.fastz.cash | Réseau ztreamer public géré par Zcash Labs. Consultez status.fastz.cash pour connaître les points de terminaison régionaux et l’état du réseau. |
 
-Consultez le tableau de bord plutôt que de vous fier à cette liste. Les exploitants vont et viennent, et une page comme celle-ci vieillit.
+Consultez les tableaux de bord plutôt que de vous fier à cette liste. Les opérateurs vont et viennent, et une page comme celle-ci vieillit.
 
 ### Changer le serveur de votre portefeuille
 
@@ -117,11 +130,9 @@ Les chemins de menu ci-dessous étaient corrects lors de la mise à jour de cett
 
 Anciennement Zashi. Touchez la roue dentée en haut à droite, puis « Paramètres avancés ». Tor se trouve sur le même écran. ZODL propose également un raccourci « Changer de serveur » lorsqu'un échec de synchronisation est dû à un serveur obsolète.
 
-#### Ywallet
+#### Zkool
 
-Touchez la roue dentée en haut à droite, puis l'onglet Zcash.
-
-![Paramètres du serveur Ywallet](/content-images/b0a2910b-dbdf-4292-8e69-af5a386aa183-f51f098d19.webp)
+Le successeur de Ywallet, créé par le même développeur (Ywallet lui-même n’est plus maintenu et ne peut plus suivre le réseau après Ironwood). Touchez l’icône en forme d’engrenage (Ouvrir les paramètres) en haut de l’écran des comptes, puis le champ Serveur de nœud léger. Le bouton de liste à côté permet de choisir parmi les serveurs connus, et le sélecteur Direct / Tor / Nym / Proxy situé en dessous définit la façon dont le portefeuille se connecte.
 
 #### Zingo
 
@@ -145,7 +156,7 @@ Ces captures d'écran ont été prises en mars 2025, et les applications ont pub
 
 **Supposer que Tor efface toute trace**. Tor masque votre IP au serveur, mais ne change rien à ce que le serveur apprend des requêtes que vous effectuez, et il ajoute de la latence à la synchronisation.
 
-**Se fier à une liste de serveurs publiée sur une page de wiki**. Les exploitants vont et viennent. Consultez [hosh.zec.rocks](https://hosh.zec.rocks/zec) pour savoir ce qui fonctionne réellement avant de connecter votre portefeuille à quoi que ce soit.
+**Faire confiance à une liste de serveurs sur une page wiki**. Les opérateurs vont et viennent. Vérifiez [hosh.zec.rocks](https://hosh.zec.rocks/zec) et [status.fastz.cash](https://status.fastz.cash) pour savoir ce qui fonctionne réellement avant d’utiliser votre portefeuille.
 
 ## Résumé
 
@@ -153,10 +164,12 @@ Les portefeuilles légers vous donnent accès au pool protégé sans l'espace di
 
 ## Pages connexes
 
-- [Qui peut voir votre paiement Zcash](/start-here/who-can-see-your-zcash-payment) : la même question, vue au niveau débutant.
-- [Ce qu'un explorateur de blocs peut voir](/zcash-tech/what-a-block-explorer-can-see) : ce qui est visible on-chain, par opposition à ce qui l'est au niveau du serveur.
-- [Zaino](/zcash-tech/zaino) : schémas d'architecture et rôle plus large de l'indexeur Rust.
-- [Nœud complet Zebra](/zcash-tech/zebra-full-node) : le validateur dont un serveur de portefeuilles légers lit les données.
-- [Synchronisation du portefeuille Zcash](/zcash-tech/zcash-wallet-syncing) : comment votre portefeuille traite les blocs compacts envoyés par un serveur.
+- [Qui peut voir votre Zcash paiement](/start-here/who-can-see-your-zcash-payment) — une présentation pour débutants de la même question.
+- [Ce qu’un explorateur de blocs peut voir](/zcash-tech/what-a-block-explorer-can-see) — ce qui est visible on-chain, par opposition à ce qui est visible au niveau du serveur.
+- [Zaino](/zcash-tech/zaino) — les schémas d’architecture et le rôle plus large de l’indexeur Rust.
+- [Zinder](/zcash-tech/zinder) — l’indexeur alpha de Zcash Foundation, qui dessert les portefeuilles légers via un adaptateur compatible avec lightwalletd.
+- [Zebra nœud complet](/zcash-tech/zebra-full-node) — le validateur depuis lequel le serveur de portefeuille léger lit les données.
+- [Zcash synchronisation du portefeuille](/zcash-tech/zcash-wallet-syncing) — comment votre portefeuille traite les blocs compacts envoyés par un serveur.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — un indexeur Rust haute performance utilisé par le réseau fastz.cash.
 
-**Dernière mise à jour :** août 2026
+**Dernière mise à jour :** novembre 2026

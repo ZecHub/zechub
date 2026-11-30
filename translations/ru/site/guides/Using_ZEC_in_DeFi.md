@@ -69,7 +69,7 @@ Maya Protocol интегрировал Zcash для повышения свое�
 
 Совместимость — критически важный компонент развития DeFi, поскольку она позволяет активам конкретного блокчейна участвовать в кросссетевой цифровой экономике. 
 
-Подробнее: [ZenRock Bridge Подробнее](https://docs.zenrocklabs.io/)
+Подробнее: [ZenRock Bridge Подробнее](https://github.com/Zenrock-Foundation/zrchain/tree/main/docs)
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe width="560" height="315" src="https://www.youtube.com/embed/GUczWBmO74M?si=fzuxS1HzshFqxNHc" title="ZR Talks Ep.10: сооснователи ZenRock Адитья Даве и Джек Кревитт обсуждают Zcash на Solana." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -120,11 +120,9 @@ Wrapped ZEC от Solana позволяет использовать Zcash в э�
 
 ## Протокол Templar
 
-[Templar Protocol](https://www.templarfi.org/) — это DeFi-протокол, ориентированный на разработку финансовых решений с сохранением конфиденциальности.
+[Templar Protocol](https://app.templarfi.org/) — это протокол сверхобеспеченного кредитования в сети NEAR. Каждый рынок — изолированный, неизменяемый смарт-контракт, объединяющий один залоговый актив с одним активом для заимствования. Залог, находящийся в других цепочках, поступает в NEAR через [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-Объединяя концепции DeFi с технологией конфиденциальности блокчейна, Templar Protocol стремится создавать финансовые приложения, которые остаются открытыми, защищая при этом чувствительные данные пользователей.
-
-Для экосистемы Zcash этот подход соответствует видению развития финансов с сохранением конфиденциальности на основе технологии нулевого разглашения. Интеграция технологии конфиденциальности с DeFi позволяет создавать финансовые сервисы, которые являются более безопасными, приватными и ориентированными на пользователя.
+Для экосистемы Zcash Templar предлагает рынок, принимающий ZEC (через NEAR Intents) в качестве залога для заимствования USDC в Stellar. Это позволяет держателям ZEC брать займы под свою позицию, не продавая её. Перед использованием проверьте текущие коэффициенты залога и источники оракулов в параметрах риска [Templar](https://docs.templarfi.org/guide/risk-parameters.html) и учтите, что позиции кредитования могут быть ликвидированы при падении стоимости залога.
 
 Подробнее: [Templar Protocol Подробнее](https://docs.templarfi.org/guide/)
 

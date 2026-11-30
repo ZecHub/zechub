@@ -5,10 +5,9 @@
 - Source Code: https://github.com/zodl-inc
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Keystone | Ledger | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Address Book | CrossPay | Flexa Payments | NEAR Intents | Payment Request | Shielded Memo | Spend before Sync | TEX Address | Tor Support | Voting
-- Nym Mixnet: Supported
+- Features: Address Book | CrossPay | Flexa Payments | NEAR Intents | Offline Signing | Payment Request | Shielded Memo | Spend before Sync | TEX Address | Tor Support | Voting | OHTTP
 - NU7: Compatible
 - Source: Open Source
 
@@ -29,8 +28,8 @@
 
 ## [Dizzy](https://forum.zcashcommunity.com/t/dizzy-wallet-a-dedicated-zcash-wallet-for-discord/43988)
 ![logo](/content-images/wallets/dizzy.webp "Dizzy")
-- Devices: Mobile | Desktop
-- Operating System: Android | iOS | Windows | Linux | macOS
+- Devices: Mobile | Desktop | Web
+- Operating System: Android | iOS | Windows | Linux | macOS | Browser
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Sapling | Orchard | Ironwood
 - Features: Discord Bot
@@ -44,9 +43,9 @@
 - Source Code: https://github.com/zingolabs/zingo-mobile
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
-- Features: Address Book | Financial Insights | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support
+- Features: Address Book | Financial Insights | Batch Payments | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support
 - Nym Mixnet: Supported
 - NU7: Compatible
 - Source: Open Source
@@ -73,7 +72,7 @@
 - Operating System: Android | iOS
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: CrossPay | Multi Coin | Spend before Sync | Swaps
+- Features: CrossPay | Multi Coin | Spend before Sync | Swaps | ZNS Names
 - NU7: Compatible
 - Source: Open Source
 
@@ -96,9 +95,9 @@
 - Source Code: https://github.com/hhanh00/zkool2
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Address Rotation | Encrypted Backup | FROST Multisig | Multi Account | Offline Signing | Shielded Memo | Testnet Support | Tor Support | Voting
+- Features: Address Rotation | Batch Payments | Encrypted Backup | Multisig - FROST | Multi Account | Offline Signing | Shielded Memo | Testnet Support | Tor Support | Voting
 - Nym Mixnet: Supported
 - NU7: Compatible
 - Source: Open Source
@@ -110,9 +109,9 @@
 - Source Code: https://github.com/cake-tech/cake_wallet
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Address Book | Address Rotation | Automatic Shielding | Multi Coin | Shielded Memo | Swaps | Tor Support
+- Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
 - NU7: Compatible
 - Source: Open Source
 
@@ -149,7 +148,7 @@
 - Source Code: https://github.com/zcash/zallet
 - Devices: Desktop
 - Operating System: Linux | macOS
-- Wallet Support: Seed Phrase | Unified Address | Full Node
+- Wallet Support: Seed Phrase | Unified Address | Full Node | 24-Word Seed Phrase
 - Pools: Transparent | Sapling | Ironwood
 - Features: RPC Interface | Shielded Memo | Testnet Support
 - Stage: Beta
@@ -174,9 +173,9 @@
 ## [Brave](https://brave.com/wallet/)
 ![logo](/content-images/wallets/brave.webp "Brave")
 - Source Code: https://github.com/brave/brave-core
-- Devices: Web
-- Operating System: Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Unified Address
+- Devices: Mobile | Desktop
+- Operating System: Android | iOS | Windows | Linux | macOS
+- Wallet Support: Seed Phrase | Unified Address | 12-Word Seed Phrase
 - Pools: Transparent | Ironwood
 - Features: Shielded Memo | Testnet Support
 - NU7: Not Ready
@@ -212,13 +211,14 @@
 
 ## [Zillions](https://zillions.money/)
 ![logo](/content-images/wallets/zillions.webp "Zillions")
+- Source Code: https://github.com/anoma/zillions
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Unified Address | Hardware
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
-- Features: Multi Account | Payment Links | Pool Transfer | Shielded Memo
+- Features: Multi Account | Payment Request | Pool Transfer | Shielded Memo
 - NU7: Compatible
-- Source: Closed Source
+- Source: Open Source
 
 ---
 
@@ -252,7 +252,7 @@
 ![logo](/content-images/wallets/exodus.webp "Exodus")
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Hardware
+- Wallet Support: Seed Phrase | Hardware | Trezor
 - Pools: Transparent
 - Features: Multi Coin | Swaps
 - NU7: Not Ready
@@ -262,8 +262,8 @@
 
 ## [Coinomi](https://www.coinomi.com/)
 ![logo](/content-images/wallets/coinomi.webp "Coinomi")
-- Devices: Mobile
-- Operating System: Android | iOS
+- Devices: Mobile | Desktop
+- Operating System: Android | iOS | Windows | Linux | macOS
 - Wallet Support: Seed Phrase
 - Pools: Transparent
 - Features: Multi Coin
@@ -276,7 +276,7 @@
 ![logo](/content-images/wallets/keystone.webp "Keystone")
 - Source Code: https://github.com/KeystoneHQ/keystone3-firmware/releases
 - Devices: Hardware
-- Wallet Support: Hardware | Unified Address
+- Wallet Support: Hardware | Keystone | Unified Address
 - Pools: Transparent | Orchard | Ironwood
 - Features: Multi Coin | Voting
 - NU7: Compatible
@@ -286,10 +286,10 @@
 
 ## [Ledger](https://www.ledger.com/coin/wallet/zcash)
 ![logo](/content-images/wallets/ledger.webp "Ledger")
-- Source Code: https://github.com/Zondax/ledger-zcash
+- Source Code: https://github.com/LedgerHQ/app-zcash
 - Devices: Hardware
 - Operating System: Windows | macOS | Linux | Android | iOS
-- Wallet Support: Hardware
+- Wallet Support: Hardware | Ledger
 - Pools: Transparent | Ironwood
 - Features: Multi Coin
 - NU7: Compatible
@@ -297,12 +297,12 @@
 
 ---
 
-## [Safepal](https://safepal.com)
-![logo](/content-images/wallets/safepal.webp "Safepal")
+## [SafePal](https://safepal.com)
+![logo](/content-images/wallets/safepal.webp "SafePal")
 - Source Code: https://github.com/SafePalWallet/safepal-app
-- Devices: Mobile | Web
+- Devices: Mobile | Web | Hardware
 - Operating System: Android | iOS | Browser
-- Wallet Support: Seed Phrase | Hardware
+- Wallet Support: Seed Phrase | Hardware | Ledger | SafePal
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Not Ready
@@ -312,20 +312,20 @@
 
 ## [Trezor](https://trezor.io/learn/supported-assets/other-cryptocurrencies/zcash-what-it-is-and-how-it-works-with-trezor)
 ![logo](/content-images/wallets/trezor.webp "Trezor")
-- Source Code: https://github.com/orgs/trezor
+- Source Code: https://github.com/trezor/trezor-firmware
 - Devices: Hardware
-- Wallet Support: Hardware
+- Wallet Support: Hardware | Trezor
 - Pools: Transparent
 - Features: Multi Coin
 - NU7: Not Ready
-- Source: Closed Source
+- Source: Open Source
 
 ---
 
 ## [Vultisig](https://vultisig.com)
 ![logo](/content-images/wallets/vultisig.webp "Vultisig")
 - Source Code: https://github.com/vultisig
-- Devices: Web | Mobile | Desktop
+- Devices: Mobile | Desktop | Web
 - Operating System: Android | iOS | Windows | Linux | macOS | Browser
 - Wallet Support: MPC Vault
 - Pools: Transparent
@@ -338,22 +338,22 @@
 ## [Vizor](https://vizor.cash/)
 ![logo](/content-images/wallets/vizor.webp "Vizor")
 - Source Code: https://github.com/chainapsis/vizor-wallet
-- Devices: Desktop | Mobile
+- Devices: Mobile | Desktop
 - Operating System: Windows | macOS | Linux | Android | iOS
-- Wallet Support: Seed Phrase | Unified Address | Hardware
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Gift Cards | NEAR Intents | Shielded Memo | Testnet Support | Voting
+- Features: Gift Cards | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support | Voting
 - NU7: Compatible
 - Source: Open Source
-  
+
 ---
 
-## [Noir wallet](https://www.zknoir.com/)
+## [Noir](https://www.zknoir.com/)
 ![logo](/content-images/wallets/noir-wallet.webp "Noir")
 - Source Code: https://github.com/NoirWallet/noir-wallet
-- Devices: Web | Desktop
+- Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Unified Address | Hardware
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: DApp Connections | Lending & Borrowing | Swaps | ZNS Names | Voting
 - NU7: Compatible
@@ -364,8 +364,8 @@
 ## [LeoDex](https://leodex.io/)
 ![logo](/content-images/wallets/leodex.webp "LeoDex")
 - Source Code: https://github.com/steemleo/leodex-shielded
-- Devices: Desktop | Web
-- Operating System: Windows | Linux | macOS | Browser
+- Devices: Mobile | Desktop | Web
+- Operating System: iOS | Windows | Linux | macOS | Browser
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Ironwood
 - Features: Multi Coin | NEAR Intents
@@ -379,10 +379,11 @@
 - Source Code: https://github.com/ZLabcash/zapp
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood | RAILGUN (0zkUSDC)
 - Features: Fiat Off-ramp | Messenger | NEAR Intents | P2P Payments | P2P Trading | Shielded Memo | Tor Support | Voting
 - NU7: Compatible
+- Stage: Beta
 - Source: Open Source
 
 ---
@@ -416,9 +417,9 @@
 ## [Nozy Wallet](https://www.nozywallet.com/)
 ![logo](/content-images/wallets/nozy-wallet.webp "Nozy Wallet")
 - Source Code: https://github.com/LEONINE-DAO/Nozy-wallet
-- Devices: Desktop | Web
-- Operating System: Windows | Linux | macOS | Browser
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node
+- Devices: Mobile | Desktop | Web
+- Operating System: iOS | Windows | Linux | macOS | Browser
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node | 24-Word Seed Phrase | Self-Custodial
 - Pools: Ironwood
 - Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export
 - Nym Mixnet: Supported
@@ -435,9 +436,9 @@
 - Operating System: Android | iOS | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling
-- Features: AI Agent (MCP) | CipherPay | Command Line Interface | FROST Multisig | NEAR Intents | Payment Request | Shielded Memo | Testnet Support
+- Features: AI Agent (MCP) | CipherPay | Command Line Interface | Multisig - FROST | NEAR Intents | Payment Request | Shielded Memo | Testnet Support
 - NU7: Not Ready
-- Stage: Beta 
+- Stage: Beta
 - Source: Open Source
 
 ---
@@ -447,7 +448,7 @@
 - Source Code: https://github.com/sovright/argos
 - Devices: Desktop
 - Operating System: Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Spending Key | Private Key
+- Wallet Support: Seed Phrase | Spending Key | Private Key | 24-Word Seed Phrase
 - Pools: Transparent | Sprout | Sapling | Orchard | Ironwood
 - Features: Command Line Interface | Shielded Memo | Testnet Support | Wallet Recovery
 - NU7: Compatible
@@ -470,8 +471,8 @@
 
 ## [Freedom Wallet](https://www.freedomwallet.com/)
 ![logo](/content-images/wallets/freedom-wallet.webp "Freedom Wallet")
-- Devices: Mobile
-- Operating System: Android | iOS
+- Devices: Mobile | Desktop
+- Operating System: Android | iOS | Windows | Linux | macOS
 - Wallet Support: Seed Phrase
 - Pools: Transparent
 - Features: Multi Coin | Swaps
@@ -485,38 +486,37 @@
 - Source Code: https://github.com/rotkonetworks/zafu/
 - Devices: Web
 - Operating System: Windows | macOS | Linux
-- Wallet Support: Seed Phrase | Wallet Import | Viewing Keys | Cold Signing
+- Wallet Support: Seed Phrase | Wallet Import | Viewing Keys | Cold Signing | Self-Custodial | Unified Address | Hardware | Keystone | 24-Word Seed Phrase | 12-Word Seed Phrase
 - Pools: Transparent | Orchard | Ironwood | Penumbra Shielded
-- Features: Multi Coin | Shielded Transactions | Shielded USDC | Swaps | FROST Multisig | Messenger | NEAR Intents | Offline Signing | Payment Links | Pool Transfer | QR Payments
+- Features: Address Book | Automatic Shielding | Cross-Chain Bridge | DApp Connections | Encrypted Backup | Fiat Off-ramp | Multi Account | Multi Coin | Shielded Memo | Shielded Transactions | Shielded USDC | Swaps | Multisig - FROST | Messenger | NEAR Intents | Offline Signing | Payment Request | Pool Transfer | QR Payments | Reproducible Build | TEX Address | Testnet Support | Voting
 - Nym Mixnet: Supported
+- NU7: Compatible
+- Source: Open Source
+
+---
+
+## [Laurel](https://laurel.cash/)
+![logo](/content-images/wallets/Laurel.webp "Laurel Wallet")
+- Source Code: https://github.com/laurel-cash/laurel
+- Devices: Mobile | Desktop
+- Operating System: Android | Windows | Linux
+- Wallet Support: 24-Word Seed Phrase | Wallet Import | Offline Signing | Viewing Keys | Self-Custodial
+- Pools: Transparent | Sapling | Orchard | Ironwood
+- Features: Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup
 - NU7: Not Ready
 - Stage: Beta
 - Source: Open Source
 
 ---
 
-## [Laurel](https://laurel.cash/)
-![logo](/content-images/wallets/Laurel.webp "Laurel Wallet") 
-- Source Code: https://github.com/laurel-cash/laurel
-- Devices: Mobile
-- Operating System: Android | Windows | Linux
-- Wallet Support: 24-Word Seed Phrase | Wallet Import | Offline Signing | Viewing Keys
-- Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Self-Custodial | Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup
-- NU7: Not Ready
-- Stage: Beta 
-- Source: Open Source
-
----
-
 ## [Veylor](https://veylor.cash/)
-![logo](/content-images/wallets/Veylor.webp "Veylor Wallet") 
+![logo](/content-images/wallets/Veylor.webp "Veylor Wallet")
 - Source Code: https://github.com/ChinmayGopal931/vizor-fork
-- Devices: Mobile
-- Operating System: iOS | Android
-- Wallet Support: Seed Phrase | Self-Custody | Keystone | Ledger
+- Devices: Mobile | Desktop
+- Operating System: iOS | Android | Linux
+- Wallet Support: Seed Phrase | Self-Custodial | Keystone | Ledger | 24-Word Seed Phrase
 - Pools: Transparent | Sapling | Orchard | RAILGUN (0zkUSDC)
-- Features: Shielded Transactions | Shielded USDC | Atomic Swaps | Cross-Chain Bridge | Hardware | Voting
+- Features: Shielded Transactions | Shielded USDC | Atomic Swaps | Cross-Chain Bridge | Voting
 - NU7: Not Ready
 - Stage: Beta
 - Source: Open Source
@@ -540,9 +540,9 @@
 ## [Leek](https://zcash.leekwallet.xyz/)
 ![logo](/content-images/wallets/leek.webp "Leek")
 - Source Code: https://github.com/0xOucan/leekwallet-zcash
-- Devices: Hardware | Mobile | Desktop
-- Operating System: Android | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware
+- Devices: Mobile | Desktop | Web | Hardware
+- Operating System: Android | Windows | Linux | macOS | Browser
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Leek
 - Pools: Transparent | Orchard | Ironwood
 - Features: Address Check | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support
 - NU7: Not Verified
@@ -550,3 +550,68 @@
 - Source: Open Source
 
 ---
+
+## [Zecky](https://zecky.app/)
+![logo](/content-images/wallets/zecky.webp "Zecky")
+- Source Code: https://github.com/zecky-app
+- Devices: Mobile | Desktop
+- Operating System: iOS | macOS | Windows | Android (In Development)
+- Wallet Support: Self-Custodial | Full Node | Watch-only Monitoring | Offline Signing
+- Pools: Transparent | Sapling | Orchard
+- Features: Local Node Support | Secure Enclave | Tor Support | Security Key Support
+- NU7: Compatible
+- Stage: Beta
+- Source: Open Source
+
+---
+
+## [Pendrake Watch](https://pendrake.app/)
+![logo](/content-images/wallets/pendrake.webp "Pendrake Watch")
+- Source Code: https://github.com/auzum197/pendrake-watch
+- Devices: Desktop
+- Operating System: Linux | macOS | Windows
+- Wallet Support: Unified Full Viewing Key (UFVK) | Watch-only Wallet
+- Pools: Sapling | Orchard | Ironwood
+- Features: Background Sync | Transaction Notifications | Transaction History | Memo Viewing | Balance Chart | Passphrase Protection
+- NU7: Ready
+- Stage: Beta
+- Source: Open Source
+
+---
+
+ ## [Cupcake Wallet](https://cupcakewallet.com/)
+ ![logo](/content-images/wallets/Cupcake Wallet.webp "Cupcake Wallet")
+ - Source Code: https://github.com/cake-tech/cupcake
+ - Devices: Mobile | Hardware
+ - Operating System: Android | iOS
+ - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing
+ - Pools: Transparent | Sapling | Orchard | Ironwood
+ - Features: Self-Custodial | Air-Gapped Signing | Shielded Transactions | On-Demand Shielding | QR Code Communication | Offline Private Key Storage
+ - NU7: Ready
+ - Source: Open Source
+
+---
+
+## [Wizard Wallet](https://wizardwallet.app/)
+ ![logo](/content-images/wallets/Wizard Wallet.webp "Wizard Wallet")
+ - Devices: Mobile | Desktop
+ - Operating System: Android | iOS | macOS
+ - Wallet Support: 24-Word Recovery Phrase | Self-Custodial | Secure Key Storage
+ - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
+ - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
+ - NU7: Not Verified
+ - Stage: Beta
+ - Source: Closed Source
+
+---
+
+## [ShapeShift](https://shapeshift.com/)
+ ![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
+ - Source Code: https://github.com/ShapeShift/web
+ - Devices: Web | Mobile
+ - Operating System: Web Browser | Android | iOS
+ - Wallet Support: Self-Custodial Wallet | Hardware Wallet Integration
+ - Pools: Transparent | Shielded (Sapling)
+ - Features: Self-Custodial | Multi-Chain | Decentralized Exchange (DEX) | Cross-Chain Swaps | ZEC Support | Shielded Transactions
+ - NU7: Not Verified
+ - Source: Open Source

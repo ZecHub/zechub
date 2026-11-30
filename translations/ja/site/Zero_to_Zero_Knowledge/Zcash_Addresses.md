@@ -97,9 +97,11 @@ Dairaがアンカー位置について説明します（zcon3）：
 
 ---
 
-## 今後の改善
+## トランザクション（Transaction）で何が明らかになるかをプレビューする
 
-ECCチームは、`zcashd`（`z_sendmany`を置き換えるもの）の新しいRPCメソッドに取り組んでいます。これによりユーザーは、プライバシー特性に基づいて提案されたトランザクションをプレビューし、承認または拒否できるようになります。
+このスレッドが書かれた時点では、当時のECCチーム（現在はZODLであり、Zcash Open Development Lab、そのZashiウォレットは現在Zodlです）は、ユーザーが提案されたトランザクション（transaction）をプレビューし、そのプライバシー（privacy）特性に基づいて承認または拒否できるようにする新しい`zcashd` RPCメソッドを計画していました。実際には、`zcashd`には[`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html)の`privacyPolicy`引数が追加され、ポリシー（policy）が許可する以上の情報を公開する送信を拒否します（デフォルトは`FullPrivacy`です）。`zcashd`自体は、2026年7月18日に[サポート終了](https://zcash.github.io/zcash/user/end-of-life.html)を迎え、現在は動作しません。
+
+後継ウォレット（replacement wallet）である[Zallet](https://github.com/zcash/zallet)（ベータ版）は、同じポリシー値を維持しています。[RPCリファレンス](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md)では、トランザクション（transaction）を構築し、必要となる最小限のプライバシーポリシー（privacy policy）を報告する`pczt_create`と、呼び出し元がそのポリシーを確認した後にのみ署名する`pczt_sign`についても説明しています。これらにより、そのスレッドで説明された「プレビューしてから承認する」フローが実現します。
 
 ---
 

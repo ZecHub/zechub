@@ -64,7 +64,7 @@ Fig. 2: Un gráfico que muestra el pool Orchard hasta el 29 de octubre de 2025, 
 
 <br/>
 
-El pool blindado Orchard se activó el 31 de mayo de 2022 como parte de la actualización de red NU5. Orchard introdujo un nuevo protocolo blindado que eliminó la necesidad de una configuración confiable y se convirtió en el pool blindado principal utilizado por las direcciones unificadas (UA).
+El pool blindado Orchard se activó el 31 de mayo de 2022 como parte de la actualización de red NU5. Orchard introdujo un nuevo [protocolo blindado](/zcash-tech/orchard) que eliminó la necesidad de una configuración confiable y se convirtió en el pool blindado principal utilizado por las direcciones unificadas (UA).
 
 Orchard mejoró significativamente la usabilidad, la eficiencia y la privacidad al reducir la filtración de metadatos de transacciones e introducir un modelo de transacción más flexible basado en Actions en lugar de entradas y salidas blindadas tradicionales.
 
@@ -90,7 +90,7 @@ Zcash Sapling permite a los usuarios realizar transacciones privadas en solo uno
 
 El blindaje de transacciones mejora la privacidad, haciendo imposible que terceros vinculen transacciones y determinen la cantidad de ZEC que se transfiere. Sapling también mejora la usabilidad al reducir los requisitos computacionales para generar transacciones privadas, haciéndolas más accesibles para los usuarios.
 
-Las direcciones de billetera Sapling comienzan con «zs», y esto puede observarse en todas las billeteras blindadas Zcash compatibles (Zkool, billetera Zingo, Nighthawk, etc.), que tienen direcciones Sapling integradas. Zcash Sapling representa un avance significativo en tecnología en cuanto a la privacidad y eficiencia de las transacciones, lo que convierte a Zcash en una criptomoneda práctica y efectiva para los usuarios que valoran la privacidad y la seguridad.
+Las direcciones de billetera Sapling comienzan con «zs», y esto puede observarse en todas las billeteras blindadas Zcash compatibles (Zkool, billetera Zingo, etc.), que tienen direcciones Sapling integradas. Zcash Sapling representa un avance significativo en tecnología en cuanto a la privacidad y eficiencia de las transacciones, lo que convierte a Zcash en una criptomoneda práctica y efectiva para los usuarios que valoran la privacidad y la seguridad.
 
 ____
 

@@ -90,6 +90,8 @@
 
 Το [Arti](https://docs.rs/arti/latest/arti/) είναι η υλοποίηση Rust του Tor, που χρησιμοποιείται από το zcash_client_backend για τη δρομολόγηση της κίνησης του πορτοφολιού. Το [Tailscale](https://github.com/tailscale/tailscale) αναφέρεται για τη σύνδεση με έναν κόμβο που εκτελείς εσύ. Το [warp2](https://github.com/hhanh00/warp2) είναι μια υλοποίηση γρήγορου συγχρονισμού από τον Hanh, αν και δεν έχει ενημερωθεί από το 2023.
 
+Αν αναπτύσσεις με έναν agent προγραμματισμού AI, [Zcash Agent Skills](/guides/zcash-agent-skills) καλύπτει τις zcash-skills του Zcash Labs: σημειώσεις για την τρέχουσα στοίβα (Zakura, Ironwood, light clients, zcash.js), τις οποίες ο agent διαβάζει πριν γράψει κώδικα. Έλεγξε τις επαληθευμένες ημερομηνίες τους σε αντιπαραβολή με τις σελίδες αναβαθμίσεων δικτύου.
+
 ## Κοινότητα και εκδηλώσεις
 
 Το [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) είναι το μέρος όπου συζητείται η ανάπτυξη πρωτοκόλλου και πορτοφολιού, ενώ το [Φόρουμ της κοινότητας Zcash](https://forum.zcashcommunity.com/) φιλοξενεί εκτενέστερες προτάσεις και νήματα υποστήριξης.

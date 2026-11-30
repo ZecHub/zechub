@@ -31,11 +31,11 @@ Un glossaire complet des termes, concepts et ressources clés liés à Zcash. Ce
 | Terme | Définition |
 |------|-----------|
 | Canopy | La 5e mise à niveau majeure du réseau de Zcash. [Plus d'infos](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#canopy) |
-| Commitment Scheme | Permet à la partie qui s'engage de s'engager sur un polynôme au moyen d'une courte chaîne de caractères. Un vérificateur peut ensuite utiliser cette chaîne pour confirmer les évaluations annoncées du polynôme engagé. Ce schéma permet de réduire les coûts de communication dans le protocole Zcash. |
+| Commitment Scheme | Permet à une partie de s’engager sur un polynôme au moyen d’une courte chaîne de caractères qu’un vérificateur peut utiliser pour confirmer les évaluations annoncées du polynôme engagé. Utile pour réduire les coûts de communication dans le protocole Zcash. |
 | Community | [Le forum communautaire officiel de Zcash](https://forum.zcashcommunity.com) / [Communauté Zcash sur Discord](https://discord.com/channels/669694001464737815/669694001921654794) / [R&D Zcash sur Discord](https://discord.com/invite/6AK7keWFaK) / [Reddit](https://www.reddit.com/r/zec/) / [Telegram](https://t.me/Zcash_Community) / [Twitter](https://x.com/zcash) |
-| Crosslink | Un modèle de consensus hybride proposé, qui ferait fonctionner une preuve d'enjeu en parallèle de la preuve de travail actuelle de Zcash. Shielded Labs dirige les travaux et maintient un prototype dans le dépôt `zebra-crosslink`. Crosslink ne fait pas encore partie de Zcash. [Protocole Crosslink](/zcash-tech/crosslink-protocol) |
-| CrossPay | Une fonctionnalité du portefeuille ZODL qui vous permet de dépenser des ZEC protégés pendant que le destinataire est payé dans l'actif et sur la chaîne de son choix. Le paiement passe par NEAR Intents plutôt que par un exchange centralisé. |
-| Cypherpunk Zero | Un univers créatif et un projet collaboratif réunissant ECC, l'illustrateur Stranger Wolf, Mighty Jaxx et des partenaires sélectionnés de l'écosystème. [Réseaux sociaux de Cypherpunk Zero](https://x.com/cypherpunkZero) / [Collection OpenSea](https://opensea.io/collection/cypherpunk-zero) |
+| Crosslink | Un modèle de consensus hybride proposé, qui ferait fonctionner le staking en parallèle de la preuve de travail actuelle de Zcash. Shielded Labs dirige les travaux et exploite un réseau de test, le Feature Net, à partir du dépôt `crosslink_monolith`. L’ancien dépôt prototype `zebra-crosslink` a été retiré en novembre 2026. Crosslink ne fait pas partie de Zcash aujourd’hui. [Crosslink protocole](/zcash-tech/crosslink-protocol) |
+| CrossPay | Une fonctionnalité du portefeuille ZODL qui vous permet de dépenser des ZEC protégées pendant que le destinataire est payé dans l’actif et sur la chaîne de son choix, en passant par NEAR Intents plutôt que par un exchange centralisé. |
+| Cypherpunk Zero | Un univers créatif et un projet collaboratif réunissant ECC, l’illustrateur Stranger Wolf, Mighty Jaxx et des partenaires sélectionnés de l’écosystème. [Réseaux sociaux de Cypherpunk Zero](https://x.com/cypherpunkZero) / [Collection OpenSea](https://opensea.io/collection/cypherpunk-zero) |
 
 ## D
 
@@ -87,7 +87,7 @@ Un glossaire complet des termes, concepts et ressources clés liés à Zcash. Ce
 | Terme | Définition |
 |------|-----------|
 | Index | L'indice ZCX de CoinDesk donne en temps réel le cours au comptant de Zcash en équivalent USD. [Indice de prix](https://www.coindesk.com/indices/zcx/) |
-| Integrations | Vous pouvez accepter des paiements en Zcash par l'intermédiaire de plusieurs prestataires tiers. [Processeurs de paiement](https://z.cash/zcash-for-business/) |
+| Integrations | Vous pouvez accepter des paiements en Zcash par l'intermédiaire de plusieurs prestataires tiers. [Processeurs de paiement](/using-zcash/payment-processors) |
 | Interactive Proof System | Une machine abstraite qui modélise le calcul comme un échange de messages entre deux parties : un prouveur et un vérificateur. |
 | Investment | Plusieurs options financières s'offrent aux investisseurs institutionnels et aux family offices qui souhaitent s'exposer à Zcash. [Liste complète](https://z.cash/investors/) |
 | Ironwood | La mise à niveau du réseau NU6.3, active sur le mainnet depuis le bloc 3 428 143, le 28 juillet 2026. Ironwood ajoute un nouveau pool protégé fondé sur le circuit Orchard corrigé et scelle le pool Orchard d'origine. Chacun peut ainsi vérifier que l'offre en circulation est honnête. Ses règles de consensus sont spécifiées dans [ZIP 258](https://zips.z.cash/zip-0258). [Ironwood](/zcash-tech/ironwood) |

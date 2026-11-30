@@ -2,12 +2,12 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Zã Zã Le DeFi Me
+# Zã Zcash le DeFi me
 
 
 ## NEAR Intents 
 
-Zcash kple NEAR Intents wɔ woƒe kadodo, eye esia na zãlawo ŋu wɔnate ŋu awɔ ɖɔli ɖɔli na Zcash (ZEC) kple altcoin bɔbɔe bubuwo, siwo me Bitcoin, Solana, NEAR, kple XRP hã le, ne woɖe adzɔ aɖeke o. Kadodo sia nye NEAR Protocol ƒe dɔwɔwɔ be wòawɔ AI bot siwo wɔ dɔ ɖokuiwo kple siwo ate ŋu aɖe woƒe nyateƒe afia ƒe nudzraɖoɖo; esia hã na vi Zcash to AI si wozã na fexexe ƒe mɔwo me. Zcash zãlawo ate ŋu age ɖe mɔ̃ŋlɔ ƒe dɔwɔwɔwo kple [DeFi dɔwɔwɔwo siwo lolo wu](https://nym.com/blog/what-is-defi) me fifia, eye woƒe ɣaɣla nanɔ anyi to [NEAR Intents](https://app.near-intents.org) me.
+Zcash kple NEAR Intents wɔ ƒo, eye esia na zãlawo ŋu wɔnate ŋu aɖɔli Zcash (ZEC) kple altcoin vovovowo, siwo dometɔe nye Bitcoin, Solana, NEAR, kple XRP, esi womexena adzɔ o. Ƒoƒoɖeɖe sia nye NEAR Protocol ƒe dɔwɔwɔ si le dzodzro be woatu AI bot siwo ate ŋu awɔ dɔ le wo ŋutɔ dzi eye woate ŋu ada wɔn ƒe nyateƒe ɖe go ƒe nudzraɖoɖo, si hã kplɔ vi na Zcash to AI ƒe ŋusẽ me fexexe mɔwo ƒe nɔnɔ me. Zcash zãlawo ate ŋu azã mɔ̃ŋlɔ ƒe dɔwɔwɔ [smart contract] kple [DeFi ƒe dɔwɔwɔwo](https://nym.com/blog/what-is-defi) fifia, esi wokpɔa wɔn ƒe ɣaɣla [privacy] dzi to [NEAR Intents](https://app.near-intents.org).
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -24,7 +24,7 @@ Zcash kple NEAR Intents wɔ woƒe kadodo, eye esia na zãlawo ŋu wɔnate ŋu aw
 
 ## Maya Protocol 
 
-Maya Protocol wɔ kadodo kple Zcash be wòakpe eƒe ha nuɖo agni, tsitsitsi ƒe asime, kple gaɖoɖo ƒe ɣaɣla ŋu. Kadodo sia na Zcash zãlawo ŋu woate ŋu akpɔ ha nuɖo agni me ɖɔli ɖɔli ƒe vi, si na wɔn gaɖoɖo ƒe mɔ bɔbɔe kple tsitsitsi ƒe asime geɖe, eye ɣaɣla nanɔ anyi. Srɔ̃ Nu Geɖe: [https://www.mayaprotocol.com/blog-maya-academy/zcash-integrates-maya](https://www.mayaprotocol.com/blog-maya-academy/zcash-integrates-maya)
+Maya Protocol wɔ Zcash ƒo be wòakpe ɖe eƒe ha nuɖo agni [decentralized], tsiƒoƒo, kple gaɖoɖo [transaction] ƒe ɣaɣla dzi. Ƒoƒoɖeɖe sia na Zcash zãlawo ŋu wɔnate ŋu akpɔ vi tso ha nuɖo agni ƒe ɖɔli ɖɔli [swap] me, esi wònaa wɔn nɔnɔŋutinya kple tsiƒoƒo gã, eye wòlé ɣaɣla ɖe asi. Srɔ̃ Nu Geɖe: [https://www.mayaprotocol.com/blog-maya-academy/zcash-integrates-maya](https://www.mayaprotocol.com/blog-maya-academy/zcash-integrates-maya)
 
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
@@ -39,37 +39,37 @@ Maya Protocol wɔ kadodo kple Zcash be wòakpe eƒe ha nuɖo agni, tsitsitsi ƒe
 </div>
 
 
-**Dide**: Eŋu hã be nàtsɔ ETH sia si le asiwò xoxo la ato ga ƒe lẽ dzi ayi ɣaɣla me ale be wòanye Shielded Zcash ne nàzã "Release" Tab la eye nàde wò Transparent gaɖoƒe ƒe dzesi. Emegbe la, àte ŋu azã 'Autoshield' le wò mobil/desktop gakotoku me. Be dɔwɔwɔ sia nanɔ ɣaɣla me la, woda asi le eŋu be mèwɔ ɖɔli ɖɔli tso ZEC > ETH eye nàgaɖɔli tso ETH > ZEC o. 
+**Nudzɔdzɔ [Note]**: Éate ŋu hã be nàtsɔ ETH ɖe sia si le asiwò xoxo ava ɣaɣla teƒe abe ɣaɣla Zcash ene to "Release" Tab la zazã kple wò nuwo ƒe ʋuʋuɖi [transparent] gaɖoƒe ƒe dzesi [address] ŋlɔlɔ me. Emegbe la, àte ŋu azã 'Autoshield' le wò mobile/desktop gakotoku [wallet] me. Be dɔwɔƒe sia nanɔ ɣaɣla la, woɖe aɖaŋu be mègawɔ ɖɔli ɖɔli tso ZEC > ETH eye nàtrɔ ava tso ETH > ZEC o. 
 
 ---
 
 ## Kamino
 
-[Kamino](https://kamino.com/earn/lend) nye DeFi protocol gãtɔ aɖe le Solana ƒe nuƒoƒo me, eye wònaa dɔwɔwɔwo abe fiaɖeɖe, fiaɖeɖe ƒe xɔxɔ, tsitsitsi ƒe asime ƒe dzraƒe, kple tsitsitsi ƒe asime ƒe dɔdzikpɔ kpɔŋu ƒe dɔwɔwɔ. To kadodo kple Solana ƒe nuƒoƒo me la, Zcash (ZEC) zãlawo ate ŋu azã Solana-dzi Wrapped ZEC ƒe nunɔamesiwo be woakpɔ kadodo kple DeFi dɔwɔwɔ vovovowo.
+[Kamino](https://kamino.com/earn/lend) nye DeFi protocol siwo kplɔa ŋgɔ ɖeka le Solana ƒe nɔnɔme, eye wònaa dɔwɔwɔwo abe fiaɖeɖe ga, ga ƒe ŋutso, tsiƒoƒo ƒe kplɔƒe, kple tsiƒoƒo ƒe dzikpɔkpɔ si wowɔ le eya ŋutɔ dzi ene. To ƒoƒoɖeɖe kple Solana ƒe nɔnɔme me la, Zcash (ZEC) zãlawo ate ŋu azã Solana-dzi Wrapped ZEC ƒe nunana siwo wɔnɔ ɖe DeFi ƒe dɔwɔwɔ vovovowo me.
 
-Ne zãla zã Solana Wrapped ZEC la, eate ŋu age ɖe Kamino ƒe Earn kple Lending ƒe nɔnɔmewo me; esia na ZEC ŋu wozãe abe nunɔamesi si wɔa dɔ ene to ha nuɖo agni me tsitsitsi ƒe asime nana kple fiaɖeɖe ƒe mɔwo me. Esia tsɔ Zcash ƒe dɔwɔwɔ tso fexexe ƒe nunɔamesi ɣaɣla ko va eme ɖe nunɔamesi si ate ŋu anɔ ha nuɖo agni me ga ƒe dɔwɔwɔwo me.
+Ne zãlawo zã Solana Wrapped ZEC la, wɔnate ŋu azã Kamino ƒe Earn kple Lending dɔwɔwɔwo, si naa ZEC zu nunana si ate ŋu awɔ dɔ to ha nuɖo agni ƒe tsiƒoƒo nana kple fiaɖeɖe ga ƒe mɔwo me. Esia hãe Zcash ƒe dɔwɔwɔ tso fexexe ƒe nunana ɣaɣla tɔ ko va zu nunana si ate ŋu awɔ dɔ le ha nuɖo agni ƒe ga ƒe dɔwɔwɔwo me.
 
-Kadodo kple Kamino na mɔ Zcash be wòage ɖe Solana DeFi ƒe nuƒoƒo me, afi si gaɖoɖowo do ŋu, adzɔwo le sue, eye mɔ̃ŋlɔ ƒe dɔwɔwɔ-dzi ga ƒe dɔwɔwɔ geɖe le.
+Ƒoƒoɖeɖe kple Kamino ʋu mɔ na Zcash be wòage ɖe Solana DeFi ƒe nɔnɔme me, afi si gaɖoɖowo doa le tsɔtsɔm, adzɔwo me le sue, eye mɔ̃ŋlɔ ƒe dɔwɔwɔ-dzi ga ƒe dɔwɔwɔ geɖewo le.
 
 Srɔ̃ Nu Geɖe: [Kamino Srɔ̃](https://kamino.com/docs/learn/guides)
 
 
-> Kpɔ fiaɖeɖe si ZEC wɔa ɖasee le Solana dzi. Zcash Market le Kamino dzi ƒe asime ɖo $2M wu, eye esia na ZEC ƒe dzilawo kpɔ mɔ ɖe USDC ƒe tsitsitsi ƒe asime ŋu le $ZEC ŋuti le asiɖeƒe si woɖe tɔxɛ na blibo, si @AllezLabs wɔ.
+> Kpɔ credit si ZEC ɖe megbe le Solana dzi. Zcash ƒe Asime le Kamino dzi do ɖe $2M wu, eye esia na ZEC ƒe dzilawo ŋu wɔnate ŋu akpɔ USDC ƒe tsiƒoƒo ɖe $ZEC ŋu le asime si woɖe ɖe eya ŋutɔ ƒe teƒe me, si @AllezLabs wɔ ɖo.
 >
 > — [Kamino le X dzi](https://x.com/kamino/status/2098485250816946322)
 
 
 ---
 
-## ZenRock Ga Ƒe Lẽ
+## ZenRock Ga ƒe lẽ [Bridge]
 
-[ZenRock Ga ƒe Lẽ](https://zenrocklabs.io/) naa blockchain gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dome dɔwɔwɔ ƒe mɔ si na nunɔamesiwo ƒe tsɔtsɔ le networkwo dome le dedie kple dɔwɔwɔ nyuie me.
+[ZenRock Ga ƒe lẽ](https://zenrocklabs.io/) naa gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] dome ƒe wɔwɔ ƒe xɔseɖeɖe, si naa nunanawo ƒe didi ava le networkwo dome le dedie kple dzidzedze me.
 
-Le Zcash ƒe nyateƒe me la, ga ƒe lẽ ƒe mɔwo abe ZenRock ene na ZEC ƒe nunɔamesiwo wɔ kadodo kple blockchain nuƒoƒo bubuwo siwo dea asi mɔ̃ŋlɔ ƒe dɔwɔwɔwo kple DeFi dɔwɔwɔwo ŋu. Esia na zãlawo ŋu woate ŋu atsɔ Zcash ƒe asixɔxɔ ayi network vovovowo me, eye woƒe nunɔamesiwo ƒe zãzã ƒe mɔ bɔbɔe manɔ vuvɔ o.
+Le Zcash ƒe nɔnɔme me la, ga ƒe lẽ ƒe mɔwo abe ZenRock ene na ZEC ƒe nunanawo ŋu wɔnate ŋu akaka ɖe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe nɔnɔme bubuwo siwo dea mɔ̃ŋlɔ ƒe dɔwɔwɔ kple DeFi dɔwɔwɔwo asi. Esia naa zãlawo ŋu wɔnate ŋu atsɔ Zcash ƒe asixɔxɔ ava network vovovowo me, eye womagblẽ wɔn ƒe nɔnɔŋutinya le ale si wɔnazu wɔn ƒe nunanawo o.
 
-Networkwo dome dɔwɔwɔ nye akpa vevi aɖe le DeFi ƒe ŋgɔyiyi me elabena ena nunɔamesiwo si tso blockchain aɖe dzi la ŋu woate ŋu anɔ digital ga ƒe dɔwɔwɔ si le network geɖe dome me. 
+Networkwo dome ƒe wɔwɔ ɖeka nye akpa vevi le DeFi ƒe ŋgɔyiyi me, elabena ena nunana siwo tso gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu aɖe dzi la ŋu wɔnate ŋu awɔ dɔ le networkwo dome digital ga ƒe nɔnɔme me. 
 
-Srɔ̃ Nu Geɖe Le : [ZenRock Ga ƒe Lẽ Srɔ̃](https://docs.zenrocklabs.io/)
+Srɔ̃ Nu Geɖe Le: [ZenRock Ga ƒe lẽ Srɔ̃](https://github.com/Zenrock-Foundation/zrchain/tree/main/docs)
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe width="560" height="315" src="https://www.youtube.com/embed/GUczWBmO74M?si=fzuxS1HzshFqxNHc" title="ZR Talks Ep.10, ZenRock co-founders Aditya Dave and Jack Krevitt discuss Zcash on Solana." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -77,20 +77,20 @@ Srɔ̃ Nu Geɖe Le : [ZenRock Ga ƒe Lẽ Srɔ̃](https://docs.zenrocklabs.io/)
 
 ---
 
-## Solana Wrapped ZEC Ƒe Nuƒoƒo (Meteora, Orca, kple Raydium)
+## Solana Wrapped ZEC ƒe Nɔnɔme (Meteora, Orca, kple Raydium)
 
-Solana Wrapped ZEC na mɔ woazã Zcash le Solana ƒe nuƒoƒo me to nunɔamesi ƒe teƒenɔla si sɔ kple Solana network ƒe se wɔwɔ me.
+Solana Wrapped ZEC na Zcash ŋu wòate ŋu azã le Solana ƒe nɔnɔme me to nunana ƒe nɔnɔme si sɔ kple Solana network ƒe dzidzenu me.
 
-Kple Wrapped ZEC la, zãlawo ate ŋu akpɔ kadodo kple DeFi protocol vovovowo abe:
+Kple Wrapped ZEC la, zãlawo ate ŋu awɔ dɔ kple DeFi protocol vovovowo abe:
 
-- Tsitsitsi ƒe asime ƒe gaƒuƒoƒowo
-- Ha nuɖo agni me gatrɔƒewo (DEX)
-- Ƒevi ƒe nɔƒe ƒe agbledede
-- Asime ƒe asixɔxɔ si wɔa dɔ ɖokuiwo
+- Tsiƒoƒo gaƒuƒoƒo [pool]wo
+- Ha nuɖo agni ƒe gatrɔƒe [exchange]wo (DEX)
+- Vi ƒe agbledede
+- Asime wɔwɔ si wɔa dɔ le eya ŋutɔ dzi
 
-Protocolwo abe [Meteora](https://www.meteora.ag/), [Orca](https://www.orca.so/), kple [Raydium](https://raydium.io/swap/?inputMint=sol&outputMint=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) naa tsitsitsi ƒe asime ƒe nudzraɖoɖo si na ZEC ŋu wòate ŋu anɔ asitsɔtsɔ kple tsitsitsi ƒe asime nana ƒe dɔwɔwɔwo me.
+Protocolwo abe [Meteora](https://www.meteora.ag/), [Orca](https://www.orca.so/), kple [Raydium](https://raydium.io/swap/?inputMint=sol&outputMint=4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) ene naa tsiƒoƒo ƒe nudzraɖoɖo si naa ZEC ŋu wòate ŋu awɔ asitsotso kple tsiƒoƒo nana ƒe dɔwo.
 
-Kadodo sia tsɔ Zcash ƒe ɣaɣla ƒe nyuiwo kple Solana network ƒe dodzɔ kple dɔwɔwɔ nyui wɔ ɖekae, eye wòwɔ zã nyawo yeye na nunɔamesi ɣaɣlawo le DeFi ƒe nuƒoƒo yeye me.
+Ƒoƒoɖeɖe sia ƒoa Zcash ƒe ɣaɣla ƒe viwo kple Solana network ƒe tsɔtsɔm kple dzidzedze, eye wòwɔ zã nyawo [use case] yeye na nunana ɣaɣla siwo le DeFi ƒe nɔnɔme yeye me.
 
 Srɔ̃ Nu Geɖe Le: <br /> 1. [Meteora Srɔ̃](https://docs.meteora.ag/get-started). <br />
                2. [Orca Srɔ̃](https://docs.orca.so/developers/overview). <br />
@@ -100,43 +100,41 @@ Srɔ̃ Nu Geɖe Le: <br /> 1. [Meteora Srɔ̃](https://docs.meteora.ag/get-start
 
 ## THORChain / THORSwap
 
-[THORChain](https://thorchain.org/) nye ɖoɖonu geɖe dome tsitsitsi ƒe asime protocol si na zãlawo ŋu woate ŋu awɔ nunɔamesi dzidzɔwo ƒe ɖɔli ɖɔli tso blockchain vovovowo dzi ne wometsɔ wrapped token ble o.
+[THORChain](https://thorchain.org/) nye ɖoɖonu geɖe dome [cross-chain] ƒe tsiƒoƒo protocol si naa zãlawo ŋu wɔnate ŋu atrɔ nunana siwo tso gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu vovovowo dzi, eye wometsɔ wrapped token ble o.
 
-To [THORChain](https://thorchain.org/) kple [THORSwap](https://thorswap.finance/) me la, zãlawo ate ŋu awɔ nunɔamesiwo ƒe ɖɔli ɖɔli le blockchainwo dome, si Zcash (ZEC) hã le eme. Kadodo sia na Zcash kpɔ mɔ tẽtẽ ɖe ha nuɖo agni me tsitsitsi ƒe asime ŋu to THORChain network la me, eye esia na zãlawo ŋu woate ŋu awɔ nunɔamesi dzidzɔwo ƒe nɔnɔwo ɖe asi ne wometsɔ tɔtrɔƒe ƒe mediatɔwo ble o.
+To [THORChain](https://thorchain.org/) kple [THORSwap](https://thorswap.finance/) me la, zãlawo ate ŋu atrɔ nunanawo le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo dome, siwo dometɔe nye Zcash (ZEC). Ƒoƒoɖeɖe sia na Zcash mɔ tẽ be wòakpɔ ha nuɖo agni ƒe tsiƒoƒo to THORChain network la me, eye ena zãlawo ŋu wɔnate ŋu alé nunana siwo tso dzi ƒe nɔnɔme me, esi womahiã be woazã ha nuɖo agni teƒe wɔlawo o.
 
-Kple ZEC gaƒuƒoƒo ƒe gɔmedzedze le [THORChain](https://thorchain.org/) dzi la, [THORChain](https://thorchain.org/) network la dea asi zãzã faa Zcash ƒe tsitsitsi ƒe asime dɔwɔwɔwo ŋu fifia. [THORChain](https://thorchain.org/) ɣaɣla dzesi ŋɔŋlɔwo ate ŋu akpɔ Zcash blockchain la dzi eye woana nudzraɖoɖo na ɖoɖonu geɖe dome asitsɔtsɔ le ZEC kple blockchain ƒe nunɔamesi bubuwo dome.
+Kple ZEC gaƒuƒoƒo le [THORChain](https://thorchain.org/) dzi ƒe gbedodo me la, [THORChain](https://thorchain.org/) network la dea zãzã faa [permissionless] Zcash ƒe tsiƒoƒo dɔwo asi fifia. [THORChain](https://thorchain.org/) ɣaɣla dzesi ŋɔŋlɔ [node]wo ate ŋu akpɔ Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la dzi eye woana nudzraɖoɖo na ɖoɖonu geɖe dome ƒe asitsotso le ZEC kple gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe nunana bubuwo dome.
 
-Kadodo sia naa vi geɖe na Zcash ƒe nuƒoƒo:
+Ƒoƒoɖeɖe sia naa vi geɖewo na Zcash ƒe nɔnɔme:
 
-- Mɔ ɖe blockchainwo dome tsitsitsi ƒe asime ŋu;
-- ZEC ƒe asitsɔtsɔ si metsɔ tɔtrɔƒe gãwo ƒe tše o;
-- Networkwo dome dɔwɔwɔ nyui kple blockchain ƒe nunɔamesi bubuwo;
-- ZEC ƒe zãzã si lolo wu le ɖoɖonu geɖe ƒe DeFi nuƒoƒo me.
+- Mɔ si ava ɖo gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo dome ƒe tsiƒoƒo gbɔ;
+- ZEC ƒe asitsotso esi wometsɔ ha nuɖo agni ƒe gatrɔƒewo o;
+- Network bubuwo ƒe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu nunanawo kple wɔwɔ ƒe akpeɖeŋu si wu enu;
+- ZEC ƒe zãzã ƒe kekeli le ɖoɖonu geɖe ƒe DeFi nɔnɔme me.
 
-Srɔ̃ Nu Geɖe Le: <br /> 1. [THORChain Nukuŋutɔ](https://thorchain.org/vision) <br />
+Srɔ̃ Nu Geɖe Le: <br /> 1. [THORChain Nufiame](https://thorchain.org/vision) <br />
                2. [THORSwap Srɔ̃](https://docs.thorswap.finance/thorswap)
 
 ---
 
 ## Templar Protocol
 
-[Templar Protocol](https://www.templarfi.org/) nye DeFi protocol si ɖo eŋu ɖe ga ƒe dɔwɔwɔ ƒe çözɔwo siwo kpɔa ɣaɣla dzi.
+[Templar Protocol](https://app.templarfi.org/) nye fiaɖeɖe ga ƒe protocol si le NEAR dzi, afi si woɖe asi ƒe nunana geɖe ɖe agbe. Asime sia kple sia nye mɔ̃ŋlɔ ƒe dɔwɔwɔ si woɖe ɖe eya ŋutɔ ƒe teƒe, si mesesa o, eye wòƒoa asi ƒe nunana ɖeka kple ga ƒe nunana ɖeka. Asi ƒe nunana siwo le ɖoɖonu bubuwo dzi la va ɖo NEAR gbɔ to [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview) me.
 
-To DeFi ƒe nuxexlẽwo kple blockchain ɣaɣla ƒe mɔ̃ ƒe wɔwɔ ɖeka me la, Templar Protocol di be wòawɔ ga ƒe dɔwɔwɔwo siwo manɔ kluvu o, eye woakpɔ zãlawo ƒe nyatakakawo siwo le vevi ŋu.
+Na Zcash ƒe nɔnɔme la, Templar ɖea asime aɖe fia si xɔa ZEC (to NEAR Intents me) abe asi ƒe nunana ene be woakpe USDC le Stellar dzi. Esia naa ZEC ƒe dzilawo ŋu wɔnate ŋu akpe ga ɖe wɔn ƒe nɔnɔme ŋu, esi wometsɔa ewo oa. Kpɔ asi ƒe nunana ƒe dzidzenu siwo le fifia kple oracle ƒe teƒewo le [Templar afɔku ƒe dzidzenuwo](https://docs.templarfi.org/guide/risk-parameters.html) me hafi nàzãe, eye nàɖo ŋku edzi be woate ŋu atsɔ fiaɖeɖe ga ƒe nɔnɔmewo aɖe ɖa ne asi ƒe nunana ƒe asixɔxɔ ge ɖe anyi.
 
-Na Zcash ƒe nuƒoƒo la, mɔ sia sɔ kple nukuŋutɔ be woawɔ ga ƒe dɔwɔwɔ si kpɔa ɣaɣla dzi to zero-knowledge mɔ̃ la me. Ɣaɣla ƒe mɔ̃ ƒe kadodo kple DeFi na woawɔ ga ƒe dɔwɔwɔwo siwo le dedie wu, le ɣaɣla me wu, eye woɖo eŋu na zãla wu.
-
-Srɔ̃ Nu Geɖe Le : [Templar Protocol Srɔ̃](https://docs.templarfi.org/guide/)
+Srɔ̃ Nu Geɖe Le: [Templar Protocol Srɔ̃](https://docs.templarfi.org/guide/)
 
 ---
 
-## cbZEC Zã Zã Le DeFi Base Dzi
+## Zã cbZEC le DeFi Base dzi
 
-cbZEC tsɔ Zcash ƒe tsitsitsi ƒe asime va Base ƒe nuƒoƒo me to mɔ si na ZEC zãlawo ŋu woate ŋu akpɔ kadodo kple ha nuɖo agni me ga ƒe dɔwɔwɔ (DeFi) dɔwɔwɔ vovovowo ne womate ɖe ŋgɔ le Zcash ƒe nuƒoƒo me o.
+cbZEC tsɔ Zcash ƒe tsiƒoƒo vɛ Base ƒe nɔnɔme me to ZEC zãlawo ƒe mɔ na wɔnawɔ dɔ kple ha nuɖo agni ƒe ga ƒe dɔwɔwɔ (DeFi) vovovowo, esi womagblẽ wɔn ƒe nɔnɔme le Zcash ƒe nɔnɔme me o.
 
-To [Base network](https://www.base.org/) la me, cbZEC nye ZEC ƒe teƒenɔla si wozãa le Ethereum Layer-2 ƒe nɔnɔme me. Esia na zãlawo ŋu woate ŋu awɔ nunɔamesiwo ƒe ɖɔli ɖɔli, ana tsitsitsi ƒe asime, akpɔ mɔ ɖe fiaɖeɖe ƒe asiwo ŋu, eye woazã DeFi ƒe dɔwɔwɔ vovovowo kple gaɖoɖo adzɔ si le sue wu kple ɖeɖekpɔ si le kaba wu ne woatsɔe asɔ kple Ethereum network gã la.
+To [Base network](https://www.base.org/) la me, cbZEC le abe ZEC ƒe nɔnɔme ene si woate ŋu azã le Ethereum Layer-2 ƒe nɔnɔme me. Esia naa zãlawo ŋu wɔnate ŋu atrɔ nunanawo, ana tsiƒoƒo, azã fiaɖeɖe ga ƒe asimewo, eye woazã DeFi ƒe dɔwɔwɔ vovovowo kple gaɖoɖo ƒe adzɔ siwo me le sue kple kpɔɖeŋu siwo doa le tsɔtsɔm wu Ethereum network gãtɔ.
 
-[Kadodo la](https://x.com/base/status/2094848959986409953?s=20) si le cbZEC dome kple Base DeFi ƒe platform vovovowo la tsɔ Zcash ƒe dɔwɔwɔ tso fexexe ƒe nunɔamesi ko va eme ɖe nunɔamesi si wozãa le ha nuɖo agni me ga ƒe dɔwɔwɔ geɖe me.
+[Ƒoƒoɖeɖe](https://x.com/base/status/2094848959986409953?s=20) cbZEC ƒe gege ɖe Base DeFi ƒe dɔwɔƒe vovovowo me hãe Zcash ƒe dɔwɔwɔ tso fexexe ƒe nunana ko va zu nunana si woate ŋu azã le ha nuɖo agni ƒe ga ƒe dɔwɔwɔ geɖewo me.
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   
@@ -144,59 +142,59 @@ To [Base network](https://www.base.org/) la me, cbZEC nye ZEC ƒe teƒenɔla si 
 
 </div>
 
-DeFi platformwo si le Base dzi eye woɖea asi cbZEC ŋu lae nye esiwo gbɔ:
+DeFi ƒe dɔwɔƒe siwo le Base dzi eye wokplɔ cbZEC ƒe listetee le ete la 
 
 ---
 
 ### Aerodrome Slipstream
 
-[Aerodrome Slipstream](https://aerodrome.finance/) nye tsitsitsi ƒe asime ƒe gaƒuƒoƒo gãtɔ aɖe le Base network la dzi. Aerodrome zãa ve(3,3) model si tsɔa escrow ƒe ɖoɖoɖo ƒe mɔwo kple tsitsitsi ƒe asime ƒe dzidzeme wɔa ɖekae be wòawɔ asiƒoƒo si wɔa dɔ nyuie.
+[Aerodrome Slipstream](https://aerodrome.finance/) nye tsiƒoƒo gaƒuƒoƒo gãtɔwo dometɔ ɖeka le Base network la dzi. Aerodrome zãa ve(3,3) model si ƒoa escrow ƒe akɔta kple tsiƒoƒo ƒe dzidziwo be wòawɔ asime si le dɔ wɔm nyuie.
 
-Aerodrome Slipstream ƒo ɖe tsitsitsi ƒe asime si woƒo ƒu ɖe teƒe aɖe ŋu la ƒe nuxexlẽ ŋu, abe Uniswap V3 ene, eye esia na tsitsitsi ƒe asime ƒe nanelawo ŋu woate ŋu aɖo asixɔxɔ ƒe fetoŋu aɖe be woazã ga nyuie wu.
+Aerodrome Slipstream tsɔ tsiƒoƒo si woƒo ɖe teƒe aɖe me ƒe nɔnɔme vɛ, si sɔ kple Uniswap V3, eye ena tsiƒoƒo nanalawo ŋu wɔnate ŋu aɖo asi le asixɔxɔ ƒe teƒe aɖe me be woate ŋu azã ga nyuie wu.
 
-Kple cbZEC ƒe tše la, zãlawo ate ŋu:
+Kple cbZEC ƒe kplɔɖeŋu la, zãlawo ate ŋu:
 
-- Awɔ cbZEC ƒe ɖɔli ɖɔli na nunɔamesi bubuwo le Base network la dzi.
-- Ana cbZEC ƒe tsitsitsi ƒe asime be woakpɔ gaɖoɖo ƒe adzɔwo.
-- Anɔ Base ƒe tsitsitsi ƒe asime ƒe nuƒoƒo vevi me.
+- Aɖɔli cbZEC kple nunana bubuwo le Base network la dzi.
+- Ana cbZEC ƒe tsiƒoƒo be woakpɔ gaɖoɖo ƒe adzɔwo.
+- Awɔ dɔ le Base ƒe tsiƒoƒo ƒe nɔnɔme gãtɔ me.
 
-Kadodo sia wɔ Aerodrome wòzu mɔ vevitɔ aɖe si Zcash zãlawo zãa be woage ɖe Base DeFi asiƒoƒo me.
+Ƒoƒoɖeɖe sia wɔ Aerodrome zu mɔ vevi siwo to Zcash zãlawo va ɖo Base DeFi asime gbɔ.
 
-Srɔ̃ Nu Geɖe : [Aerodrome Slipstream](https://aerodrome.finance/swap?from=0x833589fcd6edb6e08f4c7c32d4f71b54bda02913&to=0xb2000000000000000000008501b13360000cb2ec&chain0=8453&chain1=8453)
+Srɔ̃ Nu Geɖe: [Aerodrome Slipstream](https://aerodrome.finance/swap?from=0x833589fcd6edb6e08f4c7c32d4f71b54bda02913&to=0xb2000000000000000000008501b13360000cb2ec&chain0=8453&chain1=8453)
 
 ---
 
 ### Uniswap V3 (Base)
 
-[Uniswap V3](https://app.uniswap.org/?intro=true) nye ha nuɖo agni me gatrɔƒe protocol gãtɔ aɖe si zãa asiƒoƒe si wɔa dɔ ɖokuiwo (AMM) ƒe model.
+[Uniswap V3](https://app.uniswap.org/?intro=true) nye ha nuɖo agni ƒe gatrɔƒe protocol gãtɔwo dometɔ ɖeka si zãa asime wɔla si wɔa dɔ le eya ŋutɔ dzi (AMM) ƒe model.
 
-Le Base network la dzi la, Uniswap V3 naa tsitsitsi ƒe asime si woƒo ƒu ɖe teƒe aɖe ŋu la ƒe ɖoɖo, si na tsitsitsi ƒe asime ƒe nanelawo ŋu woate ŋu aɖo ga wɔnɔƒe le asixɔxɔ ƒe fetoŋu aɖe me.
+Le Base network la dzi la, Uniswap V3 naa tsiƒoƒo ƒe nɔnɔme si woƒo ɖe teƒe aɖe me, si naa tsiƒoƒo nanalawo ŋu wɔnate ŋu aɖo ga le asixɔxɔ ƒe teƒe aɖe me.
 
-cbZEC ƒe tše le Uniswap V3 Base dzi la na zãlawo ŋu woate ŋu:
+cbZEC ƒe kplɔɖeŋu le Uniswap V3 Base dzi na zãlawo ŋu wɔnate ŋu:
 
-- Awɔ cbZEC ƒe asitsɔtsɔ le zãzã faa me.
-- Ana tsitsitsi ƒe asime na cbZEC ƒe pairwo.
-- Akpɔ mɔ ɖe tsitsitsi ƒe asime ƒe nudzraɖoɖo si DeFi dɔwɔwɔ geɖe zãa ŋu.
+- Awɔ cbZEC ƒe asitsotso le zãzã faa me.
+- Ana tsiƒoƒo na cbZEC ƒe pairwo.
+- Aɖo tsiƒoƒo ƒe nudzraɖoɖo si DeFi dɔwɔƒe geɖewo zãa gbɔ.
 
-Tsitsitsi ƒe asime si woƒo ƒu ɖe teƒe aɖe ŋu ƒe model la na woazã ga nyuie wu ne woatsɔe asɔ kple AMM ƒe model xoxowo.
+Tsiƒoƒo si woƒo ɖe teƒe aɖe me ƒe model la wɔa ga ƒe zãzã nyuie wu AMM ƒe model xoxowo.
 
-Srɔ̃ Nu Geɖe : [Uniswap V3](https://app.uniswap.org/swap)
+Srɔ̃ Nu Geɖe: [Uniswap V3](https://app.uniswap.org/swap)
 
 ---
 
 ### Uniswap V4 (Base)
 
-[Uniswap V4](https://app.uniswap.org/?intro=true) nye Uniswap protocol la ƒe generation yeye, si tsɔ "hooks"-dzi nudzraɖoɖo va.
+[Uniswap V4](https://app.uniswap.org/?intro=true) nye Uniswap protocol la ƒe dzidzime ƒe ha, si tsɔ “hooks”-dzi nudzraɖoɖo vɛ.
 
-Hooks na mɔ̃ ƒe ɖoɖoŋlɔlawo ŋu woate ŋu awɔ dɔwɔwɔ bubuwo le tsitsitsi ƒe asime ƒe gaƒuƒoƒowo me, abe asitsɔtsɔ ƒe aɖaŋu si wɔa dɔ ɖokuiwo, adzɔ ƒe mɔ si woɖo ɖokuiwo, kple gaƒuƒoƒo ƒe logic si woate ŋu atrɔ ene.
+Hooks na mɔ̃ ƒe ɖoɖoŋlɔla [developer]wo ŋu wɔnate ŋu awɔ dɔwɔwɔ bubuwo le tsiƒoƒo gaƒuƒoƒowo me, abe asitsotso ƒe mɔ siwo wɔa dɔ le ewo ŋutɔ dzi, adzɔ ƒe mɔ siwo woate ŋu atrɔ, kple gaƒuƒoƒo ƒe logic si woate ŋu atrɔ ene.
 
-Na cbZEC la, kadodo kple Uniswap V4 naa mɔ na:
+Na cbZEC la, ƒoƒoɖeɖe kple Uniswap V4 ʋu mɔ na:
 
-- Tsitsitsi ƒe asime ƒe gaƒuƒoƒowo siwo ƒe mɔwo lolo wu.
-- DeFi ƒe aɖaŋu siwo le xaxa wu.
-- Kadodo kple ha nuɖo agni me ga ƒe dɔwɔwɔ ƒe applicationwo siwo le generation yeye me.
+- Tsiƒoƒo gaƒuƒoƒowo kple mɔ siwo le nɔnɔŋutinya wu.
+- DeFi ƒe mɔ siwo ƒe nɔnɔwo kɔ wu.
+- Ƒoƒoɖeɖe kple ha nuɖo agni ƒe ga ƒe dɔwɔwɔ ƒe dɔwɔƒe yeyewo.
 
-Uniswap V4 naa teƒe si woate ŋu aɖo ɖokuiwo wu na nunɔamesi abe cbZEC ene be woatsi anyi le Base ƒe nuƒoƒo me.
+Uniswap V4 naa teƒe si woate ŋu atrɔ wu na nunana abe cbZEC ene be woawɔ dɔ nyuie le Base ƒe nɔnɔme me.
 
 Srɔ̃ Nu Geɖe:[Uniswap V4](https://app.uniswap.org/swap)
 
@@ -204,17 +202,17 @@ Srɔ̃ Nu Geɖe:[Uniswap V4](https://app.uniswap.org/swap)
 
 ### Hydrex Integral
 
-[Hydrex Integral](https://www.hydrex.fi/) nye ha nuɖo agni me gatrɔƒe platform si ɖo eŋu ɖe gaɖoɖo ƒe mɔdziɖoɖo ƒe nyuiwɔwɔ ŋu.
+[Hydrex Integral](https://www.hydrex.fi/) nye ha nuɖo agni ƒe gatrɔƒe dɔwɔƒe si dzɔa ŋu le gaɖoɖo ƒe mɔ ƒe nyuitɔɖeɖe dzi.
 
-Platform la kpea ŋu zãlawo kpɔa ɖɔli ɖɔli ƒe dɔwɔwɔ si nyo wu to tsitsitsi ƒe asime ƒe teƒe siwo nyo wu la didi me.
+Dɔwɔƒe la kpe ɖe zãlawo ŋu be woakpɔ ɖɔli ɖɔli ƒe wɔwɔ si le nyuie wu to tsiƒoƒo ƒe teƒe nyuitɔwo didi me.
 
-Kple cbZEC ƒe tše la, zãlawo ate ŋu:
+Kple cbZEC ƒe kplɔɖeŋu la, zãlawo ate ŋu:
 
-- Awɔ cbZEC ƒe ɖɔli ɖɔli na Base ƒe nunɔamesi bubuwo.
-- Akpɔ asitsɔtsɔ ƒe asixɔxɔ si nyo wu.
-- Akpɔ mɔ ɖe tsitsitsi ƒe asime ƒe teƒe vovovowo ŋu to interface ɖeka me.
+- Aɖɔli cbZEC kple Base ƒe nunana bubuwo.
+- Akpɔ asitsotso ƒe asixɔxɔ siwo nyo wu.
+- Aɖo tsiƒoƒo ƒe teƒe vovovowo gbɔ to interface ɖeka ko me.
 
-Hydrex lɔ̃ mɔ ɖe cbZEC ŋu to asitsɔtsɔ ƒe dɔwɔwɔ ƒe fafa wɔwɔ le Base ƒe nuƒoƒo me.
+Hydrex hã mɔ si woato akpɔ cbZEC gbɔ to asitsotso ƒe dɔwɔwɔ ƒe fɔfɔe wɔwɔ me le Base ƒe nɔnɔme me.
 
 Srɔ̃ Nu Geɖe: [Hydrex Integral](https://www.hydrex.fi/swap?inputCurrency=0xb2000000000000000000008501b13360000cb2ec&outputCurrency=0x833589fcd6edb6e08f4c7c32d4f71b54bda02913&tokenIn=0x833589fcd6edb6e08f4c7c32d4f71b54bda02913&tokenOut=0xb2000000000000000000008501b13360000cb2ec)
 
@@ -222,17 +220,17 @@ Srɔ̃ Nu Geɖe: [Hydrex Integral](https://www.hydrex.fi/swap?inputCurrency=0xb2
 
 ### Curve (Base)
 
-[Curve Finance](https://www.curve.finance/dex/base/swap) nye ha nuɖo agni me gatrɔƒe si woɖo na nunɔamesiwo siwo ƒe nɔnɔwo sɔ gbeɖeka ƒe asitsɔtsɔ, eye wozãa AMM mɔ si woɖo be wòanɔ vuvɔ le asixɔxɔ ƒe tututu ŋu.
+[Curve Finance](https://www.curve.finance/dex/base/swap) nye ha nuɖo agni ƒe gatrɔƒe si woɖo be woawɔ asitsotso na nunana siwo ƒe nɔnɔme sɔ kple AMM ƒe mɔ si woɖo be wòana asixɔxɔ ƒe akɔtso nɔ anyi.
 
-Le Base network la dzi la, Curve naa tsitsitsi ƒe asime ƒe nudzraɖoɖo si DeFi ƒe nunɔamesi vovovowo ate ŋu azã.
+Le Base network la dzi la, Curve naa tsiƒoƒo ƒe nudzraɖoɖo si DeFi ƒe nunana vovovowo ate ŋu azã.
 
-cbZEC ƒe kadodo kple Curve na:
+cbZEC kple Curve ƒe ƒoƒoɖeɖe naa:
 
-- Nunɔamesi ƒe ɖɔli ɖɔli kple asixɔxɔ ƒe tututu sue.
-- Tsitsitsi ƒe asime nana si wɔa dɔ nyuie wu.
-- cbZEC ƒe asiƒoƒo si le eteƒe wu ƒe ŋgɔyiyi.
+- Nunana ƒe ɖɔli ɖɔli kple asixɔxɔ ƒe akɔtso si me le sue.
+- Tsiƒoƒo ƒe nana si wɔa dɔ nyuie wu.
+- cbZEC ƒe asime si le dzidzeme wu ƒe tutu.
 
-Curve kpea ŋu wòdo cbZEC ƒe tsitsitsi ƒe asime ŋu le Base DeFi ƒe nuƒoƒo me.
+Curve kpe ɖe cbZEC ƒe tsiƒoƒo ŋu be wòanɔ anyi le Base DeFi ƒe nɔnɔme me.
 
 Srɔ̃ Nu Geɖe: [Curve (Base)](https://www.curve.finance/dex/base/pools/0xDEcb02dbB077a21C91CA122B97FeC756c1bBbB04)
 
@@ -240,17 +238,17 @@ Srɔ̃ Nu Geɖe: [Curve (Base)](https://www.curve.finance/dex/base/pools/0xDEcb0
 
 ### DZap
 
-[DZap](https://www.dzap.io/) nye DeFi aggregator platform si naa mɔ bɔbɔe ɖe asitsɔtsɔ ƒe dɔwɔwɔ vovovowo kple digital nunɔamesi ƒe dɔdzikpɔ kpɔŋu ŋu.
+[DZap](https://www.dzap.io/) nye DeFi ƒe ƒuƒoƒe dɔwɔƒe si naa mɔ bɔbɔe va ɖo asitsotso ƒe dɔwo kple digital nunana ƒe dzikpɔkpɔ vovovowo gbɔ.
 
-Kple [cbZEC ƒe tše](https://x.com/dzap_io/status/2095199808177021031?s=20) la, zãlawo ate ŋu awɔ gaɖoɖowo ne womatrɔ platform le ha nuɖo agni me gatrɔƒewo dome o.
+Kple [cbZEC ƒe kplɔɖeŋu](https://x.com/dzap_io/status/2095199808177021031?s=20) la, zãlawo ate ŋu awɔ gaɖoɖowo esi womahiã be woatrɔ le ha nuɖo agni ƒe gatrɔƒe dɔwɔƒewo dome o.
 
-Nɔnɔme siwo le eme:
+Dɔwɔwɔ siwo le mɔ:
 
-- Wɔ cbZEC ƒe ɖɔli ɖɔli to tsitsitsi ƒe asime ƒe ƒuƒoƒo me.
-- Mɔ ɖe asitsɔtsɔ ƒe teƒe vovovowo ŋu.
-- Gaɖoɖo ƒe nɔnɔme si le bɔbɔe na zãlawo.
+- Aɖɔli cbZEC to tsiƒoƒo ƒe ƒuƒoƒo me.
+- Aɖo asitsotso ƒe teƒe vovovowo gbɔ.
+- Gaɖoɖo ƒe nɔnɔme si le bɔbɔe wu na zãlawo.
 
-DZap ƒe kadodo kpea ŋu wòhaya cbZEC ƒe zãzã ŋu to mɔ bɔbɔe nana DeFi zãlawo.
+DZap ƒe ƒoƒoɖeɖe kpe ɖe cbZEC ƒe zãzã ŋu be wòakeke to mɔ bɔbɔe nana DeFi zãlawo me.
 
 Srɔ̃ Nu Geɖe: [Dzap](https://app.dzap.io/trade?fromChain=8453&fromToken=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913&toChain=8453&toToken=0xB2000000000000000000008501b13360000cb2EC)
 
@@ -258,17 +256,17 @@ Srɔ̃ Nu Geɖe: [Dzap](https://app.dzap.io/trade?fromChain=8453&fromToken=0x833
 
 ### Clearstar cbAssets Vault le Morpho dzi
 
-[Morpho](https://markets.morpho.org/fixed) nye ha nuɖo agni me fiaɖeɖe protocol si naa fiaɖeɖe ƒe asiƒoƒe si zãa ga nyuie ŋutɔ.
+[Morpho](https://markets.morpho.org/fixed) nye ha nuɖo agni ƒe fiaɖeɖe ga ƒe protocol si naa fiaɖeɖe ga ƒe asime si zãa ga nyuie ŋutɔ.
 
-[Clearstar Labs](https://clearstar.xyz) tsɔ cbAssets Vault va to Morpho me, eye esia na nunɔamesi abe cbZEC ene ŋu woate ŋu azãe le fiaɖeɖe ƒe asiƒoƒe me.
+[Clearstar Labs](https://clearstar.xyz) tsɔ cbAssets Vault vɛ to Morpho me, eye esia na nunana abe cbZEC ene ŋu wòate ŋu awɔ dɔ le fiaɖeɖe ga ƒe asime me.
 
-To dzraƒe sia me la, zãlawo ate ŋu:
+To vault sia me la, zãlawo ate ŋu:
 
-- Ana cbZEC abe fiaɖeɖe ƒe tsitsitsi ƒe asime ene.
-- Akpɔ vi tso fiaɖeɖe ƒe dɔwɔwɔwo me.
-- Azã cbZEC abe ha nuɖo agni me fiaɖeɖe ƒe asiƒoƒe ƒe akpa ene.
+- Ana cbZEC abe fiaɖeɖe ga ƒe tsiƒoƒo ene.
+- Akpɔ vi tso fiaɖeɖe ga ƒe dɔwo me.
+- Azã cbZEC abe ha nuɖo agni ƒe credit asime ƒe akpa ene.
 
-[Kadodo sia](https://x.com/ClearstarLabs/status/2102035274096361747?s=20) nye afɔɖeɖe gã aɖe elabena ewɔ cbZEC wòzu nunɔamesi si wɔa dɔ le DeFi ƒe nuƒoƒo me, menye asitsɔtsɔ ƒe nunɔamesi ko o.
+[Ƒoƒoɖeɖe sia](https://x.com/ClearstarLabs/status/2102035274096361747?s=20) nye afɔ vevi aɖe elabena wòwɔ cbZEC menye asitsotso ƒe nunana ko o, ke boŋ wòzu nunana si le dɔ wɔm le DeFi ƒe nɔnɔme me.
 
 Srɔ̃ Nu Geɖe: [Clearstar cbAssets Vault le Morpho](https://app.morpho.org/base/variable/0xe458a501c1103ca3b256f2bcb45d223263fb34b6349d82675494ce3a94ce1327/usdc-cbzec)
 
@@ -276,17 +274,17 @@ Srɔ̃ Nu Geɖe: [Clearstar cbAssets Vault le Morpho](https://app.morpho.org/bas
 
 ### Bankr
 
-[Bankr](https://bankr.bot/terminal) nye crypto ƒe asitsɔtsɔ platform si tsɔa AI mɔ̃ kple DeFi ŋu mɔ wɔa ɖekae.
+[Bankr](https://bankr.bot/terminal) nye crypto ƒe asitsotso dɔwɔƒe si ƒoa AI ƒe teknolojia kple DeFi ƒe zãzã ƒo.
 
-[Kple cbZEC ƒe tše](https://x.com/bankrbot/status/2094853589546258776?s=20) la, zãlawo ate ŋu awɔ cbZEC ƒe asitsɔtsɔ to interface si le bɔbɔe wu me.
+[Kple cbZEC ƒe kplɔɖeŋu](https://x.com/bankrbot/status/2094853589546258776?s=20) la, zãlawo ate ŋu awɔ cbZEC ƒe asitsotso to interface si le bɔbɔe wu me.
 
-Nɔnɔme veviwo:
+Dɔwɔwɔ gãwo:
 
-- AI si kpea ŋu na asitsɔtsɔ.
-- Ɖɔli ɖɔli ƒe dɔwɔwɔ bɔbɔe.
-- Mɔ tẽtẽ ɖe Base asiƒoƒo ŋu.
+- AI ƒe ŋusẽ me asitsotso.
+- Ɖɔli ɖɔli ƒe wɔwɔ bɔbɔe.
+- Mɔ tẽ si ava ɖo Base asime gbɔ.
 
-Bankr kpea ŋu zãla yeyeawo kple ame siwo xɔ se ŋutɔ hã akpɔ kadodo kple cbZEC ne womakpe ɖe DeFi ƒe dɔwɔwɔ xaxawo me o.
+Bankr kpe ɖe zãla yeye kple zãla siwo wɔnɔa nunya ŋu ŋutɔ ŋu be woawɔ dɔ kple cbZEC esi womahiã be woato DeFi ƒe dɔwɔwɔ siwo kɔ wu o.
 
 Srɔ̃ Nu Geɖe: [Bankr](https://bankr.bot/terminal/trade?in=0x833589fcd6edb6e08f4c7c32d4f71b54bda02913&out=0xb2000000000000000000008501b13360000cb2ec&chain=base)
 
@@ -294,17 +292,17 @@ Srɔ̃ Nu Geɖe: [Bankr](https://bankr.bot/terminal/trade?in=0x833589fcd6edb6e08
 
 ### Matcha
 
-[Matcha](https://matcha.xyz/) nye ha nuɖo agni me gatrɔƒe ƒe aggregator si zãa 0x Protocol ƒe mɔ̃ be wòadi asixɔxɔ siwo nyo wu tso tsitsitsi ƒe asime ƒe teƒe vovovowo me.
+[Matcha](https://matcha.xyz/) nye ha nuɖo agni ƒe gatrɔƒe ƒuƒoƒe si zãa 0x Protocol ƒe teknolojia be wòadi asixɔxɔ nyuitɔwo tso tsiƒoƒo ƒe teƒe vovovowo me.
 
-[Kple cbZEC ƒe tše](https://x.com/matchaxyz/status/2094870175313281203?s=20) la, Matcha na zãlawo ŋu woate ŋu akpɔ ɖɔli ɖɔli ƒe nɔnɔme si wɔa dɔ nyuie wu.
+[Kple cbZEC ƒe kplɔɖeŋu](https://x.com/matchaxyz/status/2094870175313281203?s=20) la, Matcha na zãlawo ŋu wɔnate ŋu akpɔ ɖɔli ɖɔli ƒe nɔnɔme si le dɔ wɔm nyuie wu.
 
-Vi siwo tso Matcha ƒe zãzã me:
+Vi siwo le Matcha ƒe zãzã me:
 
-- Tsitsitsi ƒe asime ƒe teƒe vovovowo ƒe ƒuƒoƒo.
-- Gaɖoɖo ƒe asixɔxɔ ƒe nyuiwɔwɔ.
-- Eɖea hiãhiã be woakpɔ gaƒuƒoƒowo ɖokuiwo dzi la ɖa.
+- Tsiƒoƒo ƒe teƒe vovovowo ƒe ƒuƒoƒo.
+- Gaɖoɖo ƒe asixɔxɔ ƒe nyuitɔɖeɖe.
+- Wònɔa na hiã be woanɔ gaƒuƒoƒowo dim le asi me o.
 
-Kadodo sia hãya cbZEC ƒe mɔ ɖe DeFi asitsɔtsɔ ƒe network si lolo wu ŋu.
+Ƒoƒoɖeɖe sia hã cbZEC ƒe mɔ si va ɖo DeFi asitsotso ƒe network gã wu gbɔ.
 
 Srɔ̃ Nu Geɖe: [Matcha](https://matcha.xyz/swap/base/0xb2000000000000000000008501b13360000cb2ec?buyAddress=0xb2000000000000000000008501b13360000cb2ec&buyChain=8453&sellAddress=0x833589fcd6edb6e08f4c7c32d4f71b54bda02913&sellChain=8453)
 
@@ -312,17 +310,17 @@ Srɔ̃ Nu Geɖe: [Matcha](https://matcha.xyz/swap/base/0xb2000000000000000000008
 
 ### Banana Gun
 
-[Banana Gun](https://bananagun.io/) nye bot-dzi asitsɔtsɔ platform si na zãlawo ŋu woate ŋu awɔ crypto gaɖoɖowo to Telegram me.
+[Banana Gun](https://bananagun.io/) nye bot-dzi asitsotso dɔwɔƒe si naa zãlawo ŋu wɔnate ŋu awɔ crypto gaɖoɖowo to Telegram me.
 
-[Kple cbZEC ƒe tše](https://x.com/bananagun/status/2094898512676991129?s=20) la, zãlawo ate ŋu akpɔ mɔ ɖe cbZEC ƒe asitsɔtsɔ ŋu to ɖoɖo si wɔa dɔ ɖokuiwo me.
+[Kple cbZEC ƒe kplɔɖeŋu](https://x.com/bananagun/status/2094898512676991129?s=20) la, zãlawo ate ŋu azã cbZEC ƒe asitsotso to system si wɔa dɔ le eya ŋutɔ dzi me.
 
-Nɔnɔme:
+Dɔwɔwɔwo:
 
-- Token ƒe ɖɔli ɖɔli kaba.
-- Asitsɔtsɔ si wɔa dɔ ɖokuiwo.
-- Kadodo kple Telegram-dzi asitsɔtsɔ ƒe hatowo.
+- Token ƒe ɖɔli ɖɔli si doa le tsɔtsɔm.
+- Asitsotso si wɔa dɔ le eya ŋutɔ dzi.
+- Ƒoƒoɖeɖe kple Telegram-dzi asitsotso ƒe hadomewo.
 
-Banana Gun ƒe kadodo tsɔ cbZEC va ɖe zãlawo siwo zãa asitsɔtsɔ ƒe dɔwɔnu siwo wɔa dɔ ɖokuiwo la gbɔ.
+Banana Gun ƒe ƒoƒoɖeɖe tsɔ cbZEC va te ɖe zãla siwo zãa asitsotso ƒe dɔwɔnu [tools] siwo wɔa dɔ le ewo ŋutɔ dzi ƒe gbɔ.
 
 Srɔ̃ Nu Geɖe: [Banana Gun](https://pro.bananagun.io/app)
 
@@ -330,47 +328,48 @@ Srɔ̃ Nu Geɖe: [Banana Gun](https://pro.bananagun.io/app)
 
 ### Bitget Gakotoku
 
-[Bitget Gakotoku](https://web3.bitget.com/) nye ɖoɖonu geɖe ƒe Web3 gakotoku si naa nunɔamesi ƒe dzraɖo, token ƒe ɖɔli ɖɔli, kple mɔ ɖe ha nuɖo agni me ga ƒe dɔwɔwɔ (DeFi) dɔwɔwɔwo ŋu.
+[Bitget Wallet](https://web3.bitget.com/) nye ɖoɖonu geɖe ƒe Web3 gakotoku si naa nunana ƒe dzraɖoɖo, token ƒe ɖɔli ɖɔli, kple ha nuɖo agni ƒe ga ƒe dɔwɔwɔ (DeFi) ƒe dɔwɔƒewo gbɔ mɔ.
 
-[Kple cbZEC ƒe tše](https://x.com/BitgetWallet/status/2095375820772815248?s=20) la, zãlawo ate ŋu:
+[Kple cbZEC ƒe kplɔɖeŋu](https://x.com/BitgetWallet/status/2095375820772815248?s=20) la, zãlawo ate ŋu:
 
 - Adzra cbZEC ɖo.
-- Awɔ ɖɔli ɖɔli tẽtẽ to gakotoku la me.
-- Akpɔ mɔ ɖe DeFi Base dɔwɔwɔ la ŋu.
+- Awɔ ɖɔli ɖɔli tẽ to gakotoku la me.
+- Aɖo DeFi Base ƒe dɔwɔƒe gbɔ.
 
-Kadodo sia hãya cbZEC ƒe mɔ ɖe Web3 zãlawo siwo le xexea me katã ŋu.
+Ƒoƒoɖeɖe sia hã cbZEC ƒe didi va ɖo Web3 zãlawo gbɔ le xexeame katã.
 
-Srɔ̃ Nu Geɖe: [Bitget Gakotoku](https://web3.bitget.com/)
+Srɔ̃ Nu Geɖe: [Bitget Wallet](https://web3.bitget.com/)
 
 
 ---
 
 ## Innovation le Zcash DeFi ŋu 
 
-**Layer 1 Ƒe Ŋuɖoɖo**
+**Layer 1 Ƒe Kɔkɔe**
 
-Wole mɔwo tom fifia be woana DeFi dɔwɔwɔwo le Zcash ƒe nuƒoƒo me to Layer 1 si le afima xoxo la me. Esia ate ŋu ava eme ne woawɔ contract ƒe dɔwɔwɔwo akpa gãtɔ le ɖoɖonu me o kple sequencer aɖe, eye woawɔ dɔwɔwɔ mawo ƒe ɖaseɖigbalɛ le ɖoɖonu dzi. Wo wɔ esia ƒe version aɖe kple JP Morgan le wɔn enterprise blockchain la ŋu. Tso NU5 me la, mɔ aɖe (TZE) le afima be woatsɔ extension ƒe nɔnɔme sia akpe ɖe Zcash ŋu. 
+Fifia la, wole mɔwo kpɔm be woana DeFi dɔwɔƒewo awɔ dɔ le Zcash ƒe nɔnɔme me to Layer 1 si le mɔ me. Esia ate ŋu awɔ ne wowɔ contract ƒe dɔwo katã gbɔtɔ le ɖoɖonu godo kple sequencer, eye woawɔ dɔwɔwɔ mawo ƒe kpeɖeŋu le ɖoɖonu dzi. Wo wɔ esia ƒe ha aɖe kple JP Morgan le woƒe enterprise blockchain la dzi. Tso NU5 dzi la, mɔ aɖe le (TZE) be woatsɔ extension ƒe ƒome sia kpe ɖe Zcash ŋu. 
 
 **zkEVM**
 
-Esia atsɔ programmability dzidzɔ ava Zcash gbɔ kple virtual machine si sɔ kple EVM eye wòɖea asi zero-knowledge ɖaseɖigbalɛ ƒe akɔnta wɔwɔ ŋu. Esia ana Zcash ŋu wòate ŋu akpɔ ŋgɔyiyi to mɔ̃ ƒe ɖoɖoŋlɔla ƒe hat si lolo wu me, eye wòana ɣaɣla ƒe dɔwɔwɔwo kple token ƒe nuƒoƒo nanɔ anyi. Esia atsɔe asɔ kple L2 ɣaɣla ƒe ŋuɖoɖowo siwo le afima xoxo.
+Esia atsɔ programmability si tso eya ŋutɔ me vɛ na Zcash kple EVM-compatible virtual machine si dea zero-knowledge ɖaseɖigbalɛ [proof] ƒe akɔntabubu asi. Esia ana Zcash ŋu wòate ŋu adze edzi to mɔ̃ ƒe ɖoɖoŋlɔla hadome si le vovovome wu me, eye wòatu ɣaɣla ƒe dɔwɔƒe kple token ƒe nɔnɔme aɖe. Esia awɔe wòasɔ kple L2 ƒe ɣaɣla ƒe kɔkɔe bubu siwo le mɔ me.
 
-Proof-of-Stake ƒe nudzodzro kple Cosmos Interblockchain Communication Protocol ƒe nudzodzro ƒe yiɖeɖe le ECC ƒe asi. Wole afɔɖeɖe siwo gbɔna kpɔm kple Ethereum Merge ƒe dzɔdzɔ le PoS me kple nuxaxa siwo ate ŋu ava eme. 
+Nunyasrɔ̃m si yina edzi le Proof-of-Stake kple Cosmos Interblockchain Communication Protocol ŋu la, ECC le kplɔm. Wole afɔ siwo kplɔe ɖo kpɔm kple Ethereum Merge ƒe dzidzedze le PoS dzi, kple kuxi sia kple sia si ate ŋu ava. 
 
 **ZSA/UDA's**
 
-Zcash Shielded Assets / User Defined Assets ƒe ŋgɔyiyi nɔ edzi kple hat aɖe si ɖo eŋu ƒe kpekpeɖeŋu. Le NU5 protocol ƒe upgrade la megbe la, woɖo teƒe si le vovototo aɖe ko kple wòva eme. Mɔwo si na ɖoɖonu geɖe dome ga ƒe lẽ si me mɔɖeɖe le o kple si le ɣaɣla me na nunɔamesi siawo be woawɔ dɔ ɖekae la le dɔ wɔm fifia. Ƒoɖoɖo aɖe le Zcon3 ƒe presentation sia ŋu le afisia.
+Zcash Shielded Assets / User Defined Assets le mɔɖa dzi kple hadome si woɖo ɖe dɔ sia ta ƒe kpekpeɖeŋu. Le NU5 protocol ƒe upgrade megbe la, wonɔ te ɖe eƒe ʋavaɖo ŋu tsɔ wu. Mɔ siwo ate ŋu ana nunana siawo ƒe ɖoɖonu geɖe dome ga ƒe lẽ nanɔ zãzã faa kple ɣaɣla, si naa wɔnate ŋu awɔ dɔ kple wo nɔewo la, le dɔwɔwɔ me fifia. Ƒome sia ŋu ƒe Zcon3 presentation ƒe link le ete la. 
 
-### Nusiwo woana:
 
-[Zcon3 Ɖoɖonu Geɖe Dome Ƒe Tsɔtsɔ Ʌaɣla](https://youtu.be/vCvMk2-CJN8)
+### Nuɖoɖowo:
 
-[Zcon3 QEDIT Ƒe Presentation Le Defi Ŋu](https://youtu.be/EGjcYhovty0) / [Nuŋlɔɖeƒe](https://miro.com/app/board/uXjVOhuveHo=/)
+[Zcon3 Ɣaɣla Ɖoɖonu Geɖe Dome Ƒe Didiewo](https://youtu.be/vCvMk2-CJN8)
 
-[Ian Miers Le ZSA's Kple Stablecoins Ŋu](https://www.youtube.com/watch?v=hJMWE3zLIcs)
+[Zcon3 QEDIT ƒe Presentation le Defi ŋu](https://youtu.be/EGjcYhovty0) / [Drawing Board](https://miro.com/app/board/uXjVOhuveHo=/)
 
-[Proof-of-Stake Ƒe Nudzodzro](https://electriccoin.co/blog/proof-of-stake-research-overview-1/)
+[Ian Miers le ZSA's kple Stablecoins ŋu](https://www.youtube.com/watch?v=hJMWE3zLIcs)
+
+[Proof-of-Stake Nunyasrɔ̃m](https://electriccoin.co/blog/proof-of-stake-research-overview-1/)
 
 __
 
-Nyui si Zcash le, si makpɔ ŋu ayɔ le mɔ̃ŋlɔ ƒe dɔwɔwɔ ƒe platform bubu siwo le afima la ŋu o, nye be eƒe Layer 1 le ɣaɣla me le dzidzɔe. Esia ɖea nyatakaka ƒe fɔfɔ ƒe mɔ katã ɖa ne wozã Layer 2 ƒe dɔwɔwɔ aɖeke. Esia na application ƒe layer si le bɔbɔe le gɔmedzedze me kple si le dedie wu, si ate ŋu ade asi nyatakaka ŋu mɔɖeɖe wɔwɔ bɔbɔe wu.
+Vi si me maku o si Zcash le ɖe smart contract ƒe dɔwɔƒe bubu siwo le mɔ me katã ŋu la nye eƒe Layer 1 si ƒe nɔnɔme nye ɣaɣla tso dzɔdzɔe me. Esia ɖea nyadzɔdzɔ ƒe dodokpɔ katã ɖa le Layer 2 ƒe dɔwɔƒe sia kple sia ƒe zãzã me. Esia naa dɔwɔƒe ƒe layer si le bɔbɔe wu le gɔmeɖeɖe me eye wòle dedie wu, si ate ŋu ana mɔ ɖe nyadzɔdzɔ ŋu ƒe zãzã me bɔbɔe wu.

@@ -64,7 +64,7 @@ ____
 
 <br/>
 
-Orchard 屏蔽池于 2022 年 5 月 31 日作为 NU5 网络升级的一部分启用。Orchard 引入了一种新的屏蔽协议，消除了可信设置 [trusted setup] 的需要，并成为统一地址（UA）使用的主要屏蔽 pool。
+Orchard 屏蔽池于 2022 年 5 月 31 日作为 NU5 网络升级的一部分启用。Orchard 引入了一种新的 [屏蔽协议](/zcash-tech/orchard) [shielded protocol]，消除了对可信设置的需求，并成为统一地址（UA）使用的主要屏蔽 pool。
 
 Orchard 通过减少交易元数据泄露，并引入基于 Action 而非传统屏蔽输入和输出的更灵活交易模型，显著改善了易用性、效率和隐私。
 
@@ -90,7 +90,7 @@ ____
 
 交易屏蔽增强了隐私，使第三方无法关联交易并确定正在转移的 ZEC 数量。Sapling 还通过降低生成私密交易的计算需求来改善易用性，使其更易于用户使用。
 
-Sapling 钱包地址以 "zs" 开头，这可在所有受支持的 Zcash 屏蔽钱包（Zkool、Zingo Wallet、Nighthawk 等）中观察到，它们内置了 Sapling 地址。Zcash Sapling 在交易隐私和效率方面代表着技术上的重大进展，使 Zcash 成为重视隐私和安全用户实用且有效的加密货币。
+Sapling 钱包地址以 "zs" 开头，这可在所有受支持的 Zcash 屏蔽钱包（Zkool、Zingo Wallet 等）中观察到，它们内置了 Sapling 地址。Zcash Sapling 在交易隐私和效率方面代表着技术上的重大进展，使 Zcash 成为重视隐私和安全的用户实用且有效的加密货币。
 
 ____
 

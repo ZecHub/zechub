@@ -69,7 +69,7 @@ Maya Protocol برای تقویت عدم تمرکز، نقدینگی و حریم
 
 تعامل‌پذیری یک جزء حیاتی در توسعه DeFi است، زیرا به دارایی‌های یک بلاک‌چین مشخص امکان می‌دهد در یک اقتصاد دیجیتال میان‌شبکه‌ای مشارکت کنند. 
 
-بیشتر بدانید در: [آموزش پل ZenRock](https://docs.zenrocklabs.io/)
+بیشتر بدانید در: [آموزش پل ZenRock](https://github.com/Zenrock-Foundation/zrchain/tree/main/docs)
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe width="560" height="315" src="https://www.youtube.com/embed/GUczWBmO74M?si=fzuxS1HzshFqxNHc" title="ZR Talks Ep.10, ZenRock co-founders Aditya Dave and Jack Krevitt discuss Zcash on Solana." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -120,11 +120,9 @@ Solana Wrapped ZEC امکان استفاده از Zcash را در اکوسیست
 
 ## Templar Protocol
 
-[Templar Protocol](https://www.templarfi.org/) یک پروتکل DeFi است که بر توسعه راهکارهای مالی حافظ حریم خصوصی تمرکز دارد.
+[Templar Protocol](https://app.templarfi.org/) یک پروتکل وام‌دهی با وثیقه‌گذاری بیش‌ازحد روی NEAR است. هر بازار یک قرارداد هوشمند ایزوله و تغییرناپذیر است که یک دارایی وثیقه را با یک دارایی استقراضی جفت می‌کند. وثیقه نگه‌داری‌شده روی سایر زنجیره‌ها از طریق [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview) به NEAR می‌رسد.
 
-Templar Protocol با ترکیب مفاهیم DeFi با فناوری حریم خصوصی بلاک‌چین، قصد دارد اپلیکیشن‌های مالی‌ای ایجاد کند که باز باقی بمانند و در عین حال از داده‌های حساس کاربران محافظت کنند.
-
-برای اکوسیستم Zcash، این رویکرد با چشم‌انداز توسعه امور مالی حافظ حریم خصوصی مبتنی بر فناوری دانش صفر همسو است. ادغام فناوری حریم خصوصی با DeFi امکان ایجاد خدمات مالی امن‌تر، خصوصی‌تر و کاربرمحورتر را فراهم می‌کند.
+برای اکوسیستم Zcash، Templar بازاری را فهرست می‌کند که ZEC را (از طریق NEAR Intents) به‌عنوان وثیقه برای قرض‌گرفتن USDC در Stellar می‌پذیرد. این به دارندگان ZEC امکان می‌دهد بدون فروش موقعیت خود، در برابر آن وام بگیرند. پیش از استفاده، نسبت‌های فعلی وثیقه و منابع اوراکل را در پارامترهای ریسک [Templar](https://docs.templarfi.org/guide/risk-parameters.html) بررسی کنید و توجه داشته باشید که اگر ارزش وثیقه کاهش یابد، ممکن است موقعیت‌های وام‌دهی نقد شوند.
 
 بیشتر بدانید در: [آموزش Templar Protocol](https://docs.templarfi.org/guide/)
 

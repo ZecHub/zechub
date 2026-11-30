@@ -32,7 +32,7 @@ ___
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
 
 - Website: https://github.com/firoorg/FiroDEX-Desktop
-- Deskripsi: Swap terdesentralisasi tanpa perlu kepercayaan menggunakan atomic swap dengan FiroDEX!.
+- Deskripsi: Aplikasi desktop atomic swap. Tidak lagi dipelihara: Firo telah mengarsipkan repositori FiroDEX-Desktop, dan rilis terakhirnya adalah 0.8.2-beta (Februari 2025).
 
 ___
 
@@ -118,4 +118,14 @@ ___
 
 - Website: https://zcashto.cash/
 - Deskripsi: Penarikan non-kustodial dari ZEC ke uang fiat melalui Peer. Kirim ZEC terlindungi dan terima pembayaran di aplikasi pembayaran sehari-hari seperti Venmo, Cash App, Revolut, Zelle, Chime, dan Monzo di lebih dari 100 wilayah geografis. Tidak memerlukan akun CEX; escrow selesai setelah adanya proof pembayaran fiat.
+
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Situs web: https://unpair.xyz
+- Deskripsi: Tukar aset apa pun dengan aset lain melalui pool terlindungi milik Zcash. Pilih siapa yang menyimpan ZEC di antara dua lompatan: dompet sekali pakai di browser kamu, server Unpair, atau dompet Zcash milikmu sendiri. Tanpa akun. Sumber terbuka.
 

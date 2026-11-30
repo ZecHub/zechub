@@ -33,7 +33,7 @@
 | Canopy | پنجمین ارتقای اصلی شبکه برای Zcash. [اطلاعات بیشتر](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#canopy) |
 | Commitment Scheme | به متعهد امکان می‌دهد با یک رشته کوتاه به یک چندجمله‌ای متعهد شود؛ تأییدکننده می‌تواند از این رشته برای تأیید ارزیابی‌های ادعاشده از چندجمله‌ای متعهدشده استفاده کند. این طرح برای کاهش هزینه‌های ارتباطی در پروتکل Zcash مفید است. |
 | Community | [انجمن رسمی کامیونیتی Zcash](https://forum.zcashcommunity.com) / [کامیونیتی Zcash در Discord](https://discord.com/channels/669694001464737815/669694001921654794) / [تحقیق و توسعه Zcash در Discord](https://discord.com/invite/6AK7keWFaK) / [Reddit](https://www.reddit.com/r/zec/) / [Telegram](https://t.me/Zcash_Community) / [Twitter](https://x.com/zcash) |
-| Crosslink | یک طراحی اجماع ترکیبی پیشنهادی که اثبات سهام را در کنار اثبات کار فعلی Zcash اجرا می‌کند. Shielded Labs این کار را رهبری می‌کند و یک نمونه اولیه را در مخزن `zebra-crosslink` نگه می‌دارد. Crosslink در حال حاضر بخشی از Zcash نیست. [پروتکل Crosslink](/zcash-tech/crosslink-protocol) |
+| Crosslink | یک طراحی اجماع ترکیبی پیشنهادی که اثبات سهام را در کنار اثبات کار فعلی Zcash اجرا می‌کند. Shielded Labs این کار را رهبری می‌کند و از مخزن `crosslink_monolith` یک شبکه آزمایشی به نام Feature Net اجرا می‌کند. مخزن نمونه اولیه پیشین `zebra-crosslink` در نوامبر 2026 بازنشسته شد. Crosslink در حال حاضر بخشی از Zcash نیست. [پروتکل Crosslink](/zcash-tech/crosslink-protocol) |
 | CrossPay | قابلیتی در کیف‌پول ZODL که به شما امکان می‌دهد ZEC محافظت‌شده خرج کنید، در حالی که گیرنده با دارایی و زنجیره‌ای که ترجیح می‌دهد پرداخت را دریافت می‌کند؛ این پرداخت به‌جای یک صرافی متمرکز از طریق NEAR Intents مسیریابی می‌شود. |
 | Cypherpunk Zero | یک جهان خلاقانه و تلاشی مشترک میان ECC، تصویرگر Stranger Wolf، Mighty Jaxx و شرکای منتخب اکوسیستم. [شبکه‌های اجتماعی Cypherpunk Zero](https://x.com/cypherpunkZero) / [کلکسیون OpenSea](https://opensea.io/collection/cypherpunk-zero) |
 
@@ -87,7 +87,7 @@
 | اصطلاح | تعریف |
 |------|-----------|
 | Index | شاخص ZCX متعلق به CoinDesk نرخ لحظه‌ای Zcash را به‌صورت بلادرنگ و معادل دلار آمریکا نشان می‌دهد. [شاخص قیمت](https://www.coindesk.com/indices/zcx/) |
-| Integrations | شما می‌توانید پرداخت‌های Zcash را از طریق تعدادی ارائه‌دهنده شخص ثالث بپذیرید. [پردازشگرهای پرداخت](https://z.cash/zcash-for-business/) |
+| Integrations | شما می‌توانید پرداخت‌های Zcash را از طریق تعدادی ارائه‌دهنده شخص ثالث بپذیرید. [پردازشگرهای پرداخت](/using-zcash/payment-processors) |
 | Interactive Proof System | یک ماشین انتزاعی که محاسبات را به‌صورت تبادل پیام میان دو طرف مدل می‌کند: یک اثبات‌کننده و یک تأییدکننده. |
 | Investment | تعدادی گزینه مالی برای سرمایه‌گذاران نهادی یا دفاتر خانوادگی که می‌خواهند در معرض Zcash قرار گیرند در دسترس است. [فهرست کامل](https://z.cash/investors/) |
 | Ironwood | ارتقای شبکه NU6.3 که از بلوک 3,428,143 در 28 جولای 2026 روی شبکه اصلی فعال است. Ironwood یک استخر محافظت‌شده جدید مبتنی بر مدار اصلاح‌شده Orchard اضافه می‌کند و استخر اصلی Orchard را مهر و موم می‌کند تا هر کسی بتواند بررسی کند که عرضه در گردش صادقانه است. قواعد اجماع آن در [ZIP 258](https://zips.z.cash/zip-0258) مشخص شده است. [Ironwood](/zcash-tech/ironwood) |
