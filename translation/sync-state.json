@@ -25693,14 +25693,6 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
-    },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "f8d5bbb84ff00e23786c5d9abf416fac43b19afb",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
     }
   },
   "ko": {
@@ -27676,14 +27668,6 @@
     "guides/Zcash_Agent_Skills.md": {
       "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
       "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "f8d5bbb84ff00e23786c5d9abf416fac43b19afb",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -31650,14 +31634,6 @@
     "Start_Here/Fungibility_Explained_Simply.md": {
       "src": "sha256:48c2304b51dbcac1074bdf05e387d656352410c3615d299dbccfadbb47622979",
       "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
-    "guides/Zcash_Agent_Skills.md": {
-      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
-      "src_commit": "f8d5bbb84ff00e23786c5d9abf416fac43b19afb",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
