@@ -24438,14 +24438,6 @@
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Using_Zcash/Zcash_Mining_Guide.md": {
-      "src": "sha256:102bfed796f607e30848db85123c2ec84676fb4d42f1cda7d69f4157d2f5181d",
-      "src_commit": "28b474b29f5ff79dd6bdf65b2c3e68d6c5db945b",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "Using_Zcash/Unified_Addresses.md": {
       "src": "sha256:d1da03c191599324c760e29f01c266cf328d503d27421fef9e2a760c956500fd",
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
