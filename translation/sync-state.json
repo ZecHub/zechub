@@ -24438,14 +24438,6 @@
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Using_Zcash/Zcash_Mining_Guide.md": {
-      "src": "sha256:99664b757f70a21870a38891ecf656ed2fdaf86f6c0b980402d0ef86f97fb05b",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
-    },
     "Using_Zcash/Unified_Addresses.md": {
       "src": "sha256:d1da03c191599324c760e29f01c266cf328d503d27421fef9e2a760c956500fd",
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
@@ -25692,6 +25684,14 @@
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Using_Zcash/Zcash_Mining_Guide.md": {
+      "src": "sha256:99664b757f70a21870a38891ecf656ed2fdaf86f6c0b980402d0ef86f97fb05b",
+      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-6-luna",
       "edited": false
     }
   },
