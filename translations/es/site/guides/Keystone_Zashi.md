@@ -9,6 +9,7 @@
 ## En resumen
 
 * Keystone 3 Pro (o Keystone 3) con el firmware Cypherpunk funciona como dispositivo de firma aislado de la red para Zodl, de modo que ZEC blindados pueden permanecer en almacenamiento en frío.
+* Desde la actualización NU7 (5 de noviembre de 2026), Keystone necesita el firmware **3.2.2 o posterior** para firmar transacciones Zcash. Si lo configuraste antes de esa fecha, actualiza el dispositivo antes de tu próximo envío.
 * Antes de empezar: batería por encima del 20 %, el cable USB (o una tarjeta MicroSD FAT32) para actualizar el firmware y la aplicación Zodl en tu teléfono.
 * Verifica primero el dispositivo en el sitio web de Keystone. Así comprobarás que no fue manipulado durante el transporte.
 * Crea la billetera en el dispositivo Keystone y anota fuera de línea la frase semilla de 24 palabras. Nunca se introduce en Zodl.
@@ -20,6 +21,8 @@
 Una hardware wallet mantiene tus claves de gasto en un dispositivo separado que nunca se conecta a internet. Keystone está aislado de la red: se comunica con tu teléfono solo mediante códigos QR, no por Bluetooth ni USB.
 
 En esta configuración, Zodl es el lado de «observación». Se sincroniza con la red Zcash, muestra tu saldo blindado y prepara transacciones. Keystone guarda la frase semilla y firma. Un teléfono comprometido puede ver tu saldo, pero no puede mover fondos sin aprobación en Keystone.
+
+Actualizar la aplicación del teléfono no basta después de una actualización de red: Keystone también firma para una actualización específica. Tras la activación de NU7 el 5 de noviembre de 2026, los usuarios informaron de que sus Keystone ya no podían firmar transacciones Zcash ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). El firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 de noviembre de 2026, Web3 y Cypherpunk) solucionó este problema trasladando el código Zcash del dispositivo a las bibliotecas de la versión NU7. El firmware Cypherpunk también cuenta con verificación de direcciones blindadas de Zcash desde la versión 3.1.4 (octubre de 2026): el dispositivo comprueba si una dirección unificada pertenece a su propia billetera.
 
 Los pasos siguientes explican cómo preparar el dispositivo, verificarlo, actualizar el firmware, crear la billetera y conectarla a Zodl.
 
@@ -69,36 +72,36 @@ Configura la aplicación Zodl en tu dispositivo móvil.
   - Aparecerá un código de verificación en la pantalla de tu Keystone.
   - Introduce este código en el sitio web para completar el proceso de verificación.
 
-- **Actualización del firmware:**
-  - Actualizar mediante tarjeta MicroSD
-    - Asegúrate de que tu billetera Keystone tenga al menos un 20 % de batería.
-    - Inserta la tarjeta SD en tu computadora y formatéala como FAT32.
-    - Descarga la versión más reciente del firmware Cypherpunk desde la página de actualización del firmware de [Keystone](https://keyst.one/firmware) y guarda el archivo keystone3.bin en la raíz de la tarjeta MicroSD.
-    - Inserta en tu billetera Keystone la tarjeta SD que contiene el firmware.
-    - Abre la opción «Actualizar» en tu billetera Keystone y sigue las instrucciones en pantalla para iniciar el proceso de actualización.
-  - **Actualizar mediante cable USB**
-    - Si la versión de tu firmware es anterior a la 1.0.4, primero tendrás que realizar la actualización inicial con una tarjeta MicroSD para poder continuar con las actualizaciones por USB.
-    - Asegúrate de que tu billetera Keystone tenga al menos un 20 % de batería.
-    - Toca «mediante USB» y usa el cable USB para conectar tu billetera Keystone a la computadora. Toca [Aprobar] para conceder acceso USB a tu billetera Keystone; de lo contrario, quizá solo permita la carga.
-    - Abre el navegador web de tu computadora y ve a la página de actualización del firmware de [Keystone](https://keyst.one/firmware)
-    - En la página de actualización, haz clic en el botón «Instalar actualización» y sigue las instrucciones para instalar el firmware más reciente.
-- **Crear una billetera:**
-    - Contraseña segura: Elige un PIN o una contraseña segura para proteger tu billetera.
-    - Ponle un nombre a tu billetera (opcional): Puedes asignarle un nombre para identificarla fácilmente o saltarte este paso.
-    - Selecciona «Crear billetera nueva» si estás configurando una billetera por primera vez.
+- **Actualización de firmware:**
+  - Para Zcash, instala la versión 3.2.2 o posterior. Las versiones anteriores de firmware no pueden firmar transacciones desde NU7 (consulta arriba).
+  - Actualización mediante tarjeta MicroSD
+    - Asegúrate de que tu billetera Keystone tenga al menos un 20% de batería.
+    - Inserta la tarjeta SD en tu ordenador y formatéala como FAT32.
+    - Descarga la versión más reciente del firmware Cypherpunk desde la página de actualización de firmware de [Keystone](https://keyst.one/firmware) y guarda el archivo keystone3.bin en la raíz de tu tarjeta MicroSD.
+    - Coloca la tarjeta SD con el firmware en tu billetera Keystone.
+    - Accede a la opción «Upgrade» en tu billetera Keystone y sigue las instrucciones en pantalla para iniciar el proceso de actualización.
+  - **Actualización mediante cable USB**
+    - Si tu versión de firmware es anterior a la 1.0.4, deberás realizar la actualización inicial mediante una tarjeta MicroSD antes de poder continuar con las actualizaciones por USB.
+    - Asegúrate de que tu billetera Keystone tenga al menos un 20% de batería.
+    - Pulsa «via USB» y utiliza el cable USB para conectar tu billetera Keystone a tu ordenador. Pulsa [Aprobar] para conceder acceso USB a tu billetera Keystone, ya que de lo contrario podría permitir únicamente la carga.
+    - Abre el navegador web de tu ordenador y ve a la página de actualización de firmware de [Keystone](https://keyst.one/firmware)
+    - En la página de actualización, haz clic en el botón «Install Update» y sigue las instrucciones proporcionadas para instalar el firmware más reciente.
+- **Crear billetera:**
+    - Contraseña segura: Elige un PIN o contraseña sólidos para proteger tu billetera.
+    - Nombra tu billetera (opcional): Si lo deseas, asigna un nombre a tu billetera para identificarla fácilmente u omite este paso.
+    - Selecciona «Create New Wallet» si estás configurando una billetera por primera vez.
     - Tu dispositivo generará una frase semilla de 24 palabras.
-    - Anota esta frase semilla y guárdala en un lugar seguro.
-    - Confirma la frase semilla verificando que las palabras estén en el orden correcto, tal como aparecen en la pantalla.
-- **Conectar Zodl + billetera Keystone:**
-    - En el dispositivo Keystone: Toca … en la página principal.
-    - Toca «Conectar billetera de software» y elige Zodl. Aparecerá el código QR para conectarla a Zodl.
-    - En la aplicación Zodl: Toca el menú desplegable Zodl (en la esquina superior izquierda de la pantalla).
-    - Toca «Conectar hardware wallet».
-    - Toca «Listo para escanear».
-    - Escanea el código QR que aparece en el dispositivo Keystone.
-    - En la aplicación Zodl: Confirma la cuenta de la billetera Keystone tocando la cuenta que aparece.
-    - Toca «Conectar» en la parte inferior de la pantalla.
-
+    - Anota esta frase semilla y guárdala de forma segura.
+    - Confirma la frase semilla verificando las palabras en el orden correcto que se muestra en pantalla.
+- **Conectar la billetera Zodl + Keystone:**
+    - En el dispositivo Keystone: Pulsa … en la página principal.
+    - Pulsa «Connect Software Wallet» y elige Zodl. Aparecerá el código QR para conectarte a Zodl.
+    - En la aplicación Zodl: Pulsa el menú desplegable Zodl (en la parte superior izquierda de la pantalla).
+    - Pulsa «Connect Hardware Wallet».
+    - Pulsa «Ready to Scan».
+    - Escanea el código QR mostrado en el dispositivo Keystone.
+    - En la aplicación Zodl: Confirma la cuenta de la billetera Keystone pulsando la cuenta mostrada.
+    - Pulsa «Connect» en la parte inferior de la pantalla.
 
 ## Ayuda adicional
 

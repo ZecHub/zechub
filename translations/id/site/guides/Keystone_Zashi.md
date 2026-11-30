@@ -9,6 +9,7 @@
 ## TL;DR
 
 * Keystone 3 Pro (atau Keystone 3) dengan firmware Cypherpunk berfungsi sebagai penanda tangan air gap untuk Zodl, sehingga ZEC terlindungi dapat disimpan dalam penyimpanan dingin.
+* Sejak peningkatan NU7 (5 November 2026), Keystone memerlukan firmware **3.2.2 atau versi lebih baru** untuk menandatangani transaksi Zcash. Jika kamu menyiapkannya sebelum itu, perbarui perangkat sebelum pengiriman berikutnya.
 * Sebelum memulai: pastikan baterai di atas 20%, siapkan kabel USB (atau kartu MicroSD FAT32) untuk pembaruan firmware, dan aplikasi Zodl di ponselmu.
 * Verifikasi perangkat di situs web Keystone terlebih dahulu. Ini memastikan perangkat tidak diutak-atik selama pengiriman.
 * Buat dompet di Keystone dan catat frasa pemulihan 24 kata secara luring. Frasa ini tidak pernah dimasukkan ke Zodl.
@@ -20,6 +21,8 @@
 Dompet hardware menyimpan spending key-mu di perangkat terpisah yang tidak pernah terhubung ke internet. Keystone menggunakan air gap: perangkat ini berkomunikasi dengan ponselmu hanya melalui kode QR, bukan Bluetooth atau USB.
 
 Dalam pengaturan ini, Zodl berfungsi sebagai sisi "watch". Aplikasi ini menyinkronkan dengan jaringan Zcash, menampilkan saldo terlindungimu, dan menyiapkan transaksi. Keystone menyimpan frasa pemulihan dan menandatangani transaksi. Ponsel yang disusupi dapat melihat saldomu, tetapi tidak dapat memindahkan dana tanpa persetujuan di Keystone.
+
+Memperbarui aplikasi ponsel saja tidak cukup setelah peningkatan jaringan: Keystone juga menandatangani untuk peningkatan tertentu. Setelah NU7 diaktifkan pada 5 November 2026, pengguna melaporkan bahwa Keystone mereka tidak lagi dapat menandatangani transaksi Zcash ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 November 2026, Web3 dan Cypherpunk) memperbaiki masalah ini dengan memindahkan kode Zcash perangkat ke pustaka rilis NU7. Firmware Cypherpunk juga telah memiliki verifikasi alamat terlindungi Zcash sejak 3.1.4 (Oktober 2026): perangkat memeriksa apakah alamat terpadu merupakan milik dompetnya sendiri.
 
 Langkah-langkah di bawah ini mencakup persiapan perangkat, verifikasi, pembaruan firmware, pembuatan dompet, dan menghubungkannya ke Zodl.
 
@@ -70,35 +73,35 @@ Penyiapan aplikasi Zodl di perangkat selulermu.
   - Masukkan kode ini di situs web untuk menyelesaikan proses verifikasi.
 
 - **Pembaruan Firmware:**
+  - Untuk Zcash, instal versi 3.2.2 atau yang lebih baru. Firmware lama tidak dapat menandatangani transaksi sejak NU7 (lihat di atas).
   - Perbarui melalui kartu MicroSD
-    - Pastikan baterai dompet Keystone terisi setidaknya 20%.
-    - Masukkan kartu SD ke komputer dan format sebagai FAT32.
-    - Unduh versi firmware Cypherpunk terbaru dari halaman Pembaruan Firmware [Keystone](https://keyst.one/firmware) dan simpan file keystone3.bin di direktori utama kartu MicroSD.
-    - Masukkan kartu SD berisi firmware ke dompet Keystone.
-    - Buka opsi "Upgrade" di dompet Keystone, lalu ikuti petunjuk di layar untuk memulai proses pembaruan.
+    - Pastikan dompet Keystone kamu memiliki daya baterai minimal 20%.
+    - Masukkan kartu SD ke komputer kamu dan format sebagai FAT32.
+    - Unduh versi firmware Cypherpunk terbaru dari halaman Pembaruan Firmware [Keystone](https://keyst.one/firmware) dan simpan file keystone3.bin ke direktori utama kartu MicroSD kamu.
+    - Masukkan kartu SD yang berisi firmware ke dalam dompet Keystone kamu.
+    - Akses opsi "Upgrade" pada dompet Keystone kamu, lalu ikuti petunjuk di layar untuk memulai proses pembaruan.
   - **Perbarui melalui Kabel USB**
-    - Jika versi firmware-mu di bawah 1.0.4, kamu perlu melakukan pembaruan awal menggunakan kartu MicroSD sebelum dapat melanjutkan pembaruan melalui USB.
-    - Pastikan baterai dompet Keystone terisi setidaknya 20%.
-    - Ketuk via USB dan gunakan kabel USB untuk menghubungkan dompet Keystone ke komputer. Ketuk [Approve] untuk memberikan akses USB kepada dompet Keystone, karena jika tidak, perangkat mungkin hanya mengizinkan pengisian daya.
-    - Buka browser web di komputer dan kunjungi halaman Pembaruan Firmware [Keystone](https://keyst.one/firmware)
-    - Di halaman pembaruan, klik tombol Install Update dan ikuti petunjuk yang diberikan untuk memasang firmware terbaru.
+    - Jika versi firmware kamu di bawah 1.0.4, kamu harus melakukan pembaruan awal menggunakan kartu MicroSD sebelum dapat melanjutkan pembaruan melalui USB.
+    - Pastikan dompet Keystone kamu memiliki daya baterai minimal 20%.
+    - Ketuk pembaruan melalui USB dan gunakan kabel USB untuk menghubungkan dompet Keystone kamu ke komputer. Ketuk [Setujui] untuk memberikan akses USB kepada dompet Keystone kamu, karena jika tidak, perangkat mungkin hanya mengizinkan pengisian daya.
+    - Buka browser web di komputer kamu dan buka halaman Pembaruan Firmware [Keystone](https://keyst.one/firmware)
+    - Di halaman pembaruan, klik tombol Install Update dan ikuti petunjuk yang tersedia untuk menginstal firmware terbaru.
 - **Buat Dompet:**
-    - Kata Sandi Aman: Pilih PIN atau kata sandi yang kuat untuk melindungi dompetmu.
-    - Beri Nama Dompetmu (Opsional): Kamu dapat memberi nama dompet agar mudah dikenali atau melewati langkah ini.
-    - Pilih Create New Wallet jika kamu baru pertama kali menyiapkan dompet.
-    - Perangkatmu akan membuat frasa pemulihan 24 kata.
+    - Password Aman: Pilih PIN atau password yang kuat untuk melindungi dompet kamu.
+    - Beri Nama Dompet Kamu (Opsional): Jika diinginkan, beri nama dompet kamu agar mudah dikenali atau lewati langkah ini.
+    - Pilih Create New Wallet jika kamu menyiapkan dompet untuk pertama kalinya.
+    - Perangkat kamu akan menghasilkan frasa pemulihan 24 kata.
     - Catat frasa pemulihan ini dan simpan dengan aman.
-    - Konfirmasikan frasa pemulihan dengan memverifikasi urutan kata yang benar seperti yang ditampilkan di layar.
+    - Konfirmasikan frasa pemulihan dengan memverifikasi kata-kata dalam urutan yang benar seperti yang ditampilkan di layar.
 - **Hubungkan Dompet Zodl + Keystone:**
-    - Di perangkat Keystone: Ketuk … di halaman utama
-    - Ketuk Connect Software Wallet dan pilih Zodl. Kode QR untuk terhubung ke Zodl akan muncul.
-    - Di aplikasi Zodl: Ketuk dropdown Zodl (kiri atas layar)
+    - Pada perangkat Keystone: Ketuk … di halaman utama
+    - Ketuk Connect Software Wallet dan pilih Zodl. Kode QR untuk koneksi ke Zodl akan muncul.
+    - Di Aplikasi Zodl: Ketuk dropdown Zodl (di kiri atas layar)
     - Ketuk Connect Hardware Wallet
     - Ketuk Ready to Scan
-    - Pindai kode QR yang ditampilkan di Perangkat Keystone
-    - Di aplikasi Zodl: Konfirmasikan akun dompet Keystone dengan mengetuk akun yang ditampilkan
+    - Pindai QR yang ditampilkan pada Perangkat Keystone
+    - Di Aplikasi Zodl: Konfirmasikan Akun Dompet Keystone dengan mengetuk akun yang ditampilkan
     - Ketuk Connect di bagian bawah layar
-
 
 ## Bantuan Tambahan
 

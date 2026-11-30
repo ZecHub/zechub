@@ -9,6 +9,7 @@
 ## Kurzfassung
 
 * Keystone 3 Pro (oder Keystone 3) mit der Cypherpunk-Firmware funktioniert als Offline-Signer für Zodl, sodass geschützte ZEC im Cold Storage bleiben können.
+* Seit dem NU7-Upgrade (5. November 2026) benötigt Keystone die Firmware **3.2.2 oder neuer**, um Zcash-Transaktionen zu signieren. Wenn du es davor eingerichtet hast, aktualisiere das Gerät vor deiner nächsten Überweisung.
 * Vor dem Start: Akku-Ladestand über 20 %, das USB-Kabel (oder eine FAT32 MicroSD-Karte) für Firmware-Updates und die Zodl App auf deinem Smartphone.
 * Überprüfe das Gerät zuerst auf der Website von Keystone. So stellst du sicher, dass es während des Transports nicht manipuliert wurde.
 * Erstelle die Wallet auf dem Keystone und notiere die Seed-Phrase mit 24 Wörtern offline. Sie wird niemals in Zodl eingegeben.
@@ -20,6 +21,8 @@
 Eine Hardware-Wallet bewahrt deine Ausgabeschlüssel auf einem separaten Gerät auf, das nie mit dem Internet verbunden ist. Keystone ist offline: Die Kommunikation mit deinem Smartphone erfolgt ausschließlich über QR-Codes, nicht über Bluetooth oder USB.
 
 In dieser Konfiguration übernimmt Zodl die Rolle der „Watch“-Wallet. Sie synchronisiert sich mit dem Zcash-Netzwerk, zeigt dein geschütztes Guthaben an und bereitet Transaktionen vor. Das Keystone verwahrt die Seed-Phrase und signiert. Ein kompromittiertes Smartphone kann dein Guthaben sehen, aber ohne Genehmigung auf dem Keystone keine Gelder bewegen.
+
+Nach einem Netzwerk-Upgrade reicht es nicht aus, die Telefon-App zu aktualisieren: Die Keystone signiert ebenfalls für ein bestimmtes Upgrade. Nachdem NU7 am 5. November 2026 aktiviert wurde, berichteten Nutzer, dass ihre Keystone keine Zcash-Transaktionen mehr signieren konnte ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11. November 2026, Web3 und Cypherpunk) behob dies, indem der Zcash-Code des Geräts in die Release-Bibliotheken von NU7 verschoben wurde. Die Cypherpunk-Firmware unterstützt seit 3.1.4 (Oktober 2026) auch die Verifizierung von abgeschirmten Zcash-Adressen: Das Gerät prüft, ob eine einheitliche Adresse zu seiner eigenen Wallet gehört.
 
 Die folgenden Schritte behandeln die Vorbereitung des Geräts, seine Überprüfung, das Firmware-Update, die Erstellung der Wallet und ihre Verbindung mit Zodl.
 
@@ -70,35 +73,35 @@ Richte die Zodl App auf deinem Mobilgerät ein.
   - Gib diesen Code auf der Website ein, um die Überprüfung abzuschließen.
 
 - **Firmware-Update:**
-  - Update per MicroSD-Karte
-    - Stelle sicher, dass deine Keystone Wallet mindestens 20 % Akkuladung hat.
-    - Lege die SD-Karte in deinen Computer ein und formatiere sie als FAT32.
-    - Lade die neueste Version der Cypherpunk-Firmware von der Seite [Keystone Firmware-Update](https://keyst.one/firmware) herunter und speichere die Datei keystone3.bin im Stammverzeichnis deiner MicroSD-Karte.
-    - Lege die SD-Karte mit der Firmware in deine Keystone Wallet ein.
-    - Öffne auf deiner Keystone Wallet die Option „Upgrade“ und folge dann den Anweisungen auf dem Bildschirm, um das Update zu starten.
-  - **Update per USB-Kabel**
-    - Wenn deine Firmware-Version älter als 1.0.4 ist, musst du zuerst ein Update per MicroSD-Karte durchführen, bevor du USB-Updates nutzen kannst.
-    - Stelle sicher, dass deine Keystone Wallet mindestens 20 % Akkuladung hat.
-    - Tippe auf „Per USB“ und verbinde deine Keystone Wallet mit dem USB-Kabel mit deinem Computer. Tippe auf [Approve], um deiner Keystone Wallet USB-Zugriff zu gewähren, da sie andernfalls möglicherweise nur geladen wird.
-    - Öffne den Webbrowser deines Computers und rufe die Seite [Keystone Firmware-Update](https://keyst.one/firmware) auf.
-    - Klicke auf der Update-Seite auf die Schaltfläche „Install Update“ und folge den Anweisungen, um die neueste Firmware zu installieren.
+  - Installieren Sie für Zcash Version 3.2.2 oder höher. Ältere Firmware kann seit NU7 keine Transaktionen signieren (siehe oben).
+  - Update über MicroSD-Karte
+    - Stellen Sie sicher, dass Ihr Keystone Wallet mindestens zu 20 % aufgeladen ist.
+    - Legen Sie die SD-Karte in Ihren Computer ein und formatieren Sie sie als FAT32.
+    - Laden Sie die neueste Cypherpunk Firmware-Version von der [Keystone Firmware-Update-Seite](https://keyst.one/firmware) herunter und speichern Sie die Datei keystone3.bin im Stammverzeichnis Ihrer MicroSD-Karte.
+    - Legen Sie die SD-Karte mit der Firmware in Ihr Keystone Wallet ein.
+    - Rufen Sie auf Ihrem Keystone Wallet die Option „Upgrade“ auf und folgen Sie anschließend den Anweisungen auf dem Bildschirm, um den Updatevorgang zu starten.
+  - **Update über USB-Kabel**
+    - Wenn Ihre Firmware-Version niedriger als 1.0.4 ist, müssen Sie das erste Update über eine MicroSD-Karte durchführen, bevor Sie mit USB-Updates fortfahren können.
+    - Stellen Sie sicher, dass Ihr Keystone Wallet mindestens zu 20 % aufgeladen ist.
+    - Tippen Sie auf „via USB“ und verbinden Sie Ihr Keystone Wallet über das USB-Kabel mit Ihrem Computer. Tippen Sie auf [Approve], um Ihrem Keystone Wallet USB-Zugriff zu gewähren, da es andernfalls möglicherweise nur das Aufladen zulässt.
+    - Öffnen Sie den Webbrowser Ihres Computers und rufen Sie die [Keystone Firmware-Update-Seite](https://keyst.one/firmware) auf.
+    - Klicken Sie auf der Update-Seite auf die Schaltfläche „Install Update“ und folgen Sie den Anweisungen, um die neueste Firmware zu installieren.
 - **Wallet erstellen:**
-    - Sicheres Passwort: Wähle eine starke PIN oder ein sicheres Passwort, um deine Wallet zu schützen.
-    - Wallet benennen (optional): Gib deiner Wallet optional einen Namen, damit du sie leicht wiedererkennst, oder überspringe diesen Schritt.
-    - Wähle „Create New Wallet“, wenn du zum ersten Mal eine Wallet einrichtest.
-    - Dein Gerät erstellt eine Seed-Phrase mit 24 Wörtern.
-    - Notiere diese Seed-Phrase und bewahre sie sicher auf.
-    - Bestätige die Seed-Phrase, indem du die Wörter in der richtigen Reihenfolge überprüfst, wie sie auf dem Bildschirm angezeigt werden.
+    - Sicheres Passwort: Wählen Sie eine starke PIN oder ein Passwort, um Ihr Wallet zu schützen.
+    - Benennen Sie Ihr Wallet (optional): Geben Sie Ihrem Wallet optional einen Namen zur leichteren Identifizierung oder überspringen Sie diesen Schritt.
+    - Wählen Sie „Create New Wallet“, wenn Sie zum ersten Mal ein Wallet einrichten.
+    - Ihr Gerät erstellt eine Seed-Phrase mit 24 Wörtern.
+    - Schreiben Sie diese Seed-Phrase auf und bewahren Sie sie sicher auf.
+    - Bestätigen Sie die Seed-Phrase, indem Sie die Wörter in der auf dem Bildschirm angezeigten richtigen Reihenfolge überprüfen.
 - **Zodl + Keystone Wallet verbinden:**
-    - Auf dem Keystone-Gerät: Tippe auf der Hauptseite auf …
-    - Tippe auf „Software-Wallet verbinden“ und wähle Zodl. Der QR-Code für die Verbindung mit Zodl wird angezeigt.
-    - In der Zodl App: Tippe auf das Dropdown-Menü Zodl (oben links auf dem Bildschirm).
-    - Tippe auf „Hardware-Wallet verbinden“.
-    - Tippe auf „Bereit zum Scannen“.
-    - Scanne den auf dem Keystone-Gerät angezeigten QR-Code.
-    - In der Zodl App: Bestätige das Keystone-Wallet-Konto, indem du auf das angezeigte Konto tippst.
-    - Tippe unten auf dem Bildschirm auf „Verbinden“.
-
+    - Auf dem Keystone Gerät: Tippen Sie auf der Hauptseite auf …
+    - Tippen Sie auf „Connect Software Wallet“ und wählen Sie Zodl. Der QR-Code für die Verbindung mit Zodl wird angezeigt.
+    - In der Zodl App: Tippen Sie auf das Zodl Dropdown-Menü (oben links auf dem Bildschirm).
+    - Tippen Sie auf „Connect Hardware Wallet“.
+    - Tippen Sie auf „Ready to Scan“.
+    - Scannen Sie den auf dem Keystone Gerät angezeigten QR-Code.
+    - In der Zodl App: Bestätigen Sie das Keystone Wallet-Konto, indem Sie auf das angezeigte Konto tippen.
+    - Tippen Sie unten auf dem Bildschirm auf „Connect“.
 
 ## Weitere Hilfe
 
