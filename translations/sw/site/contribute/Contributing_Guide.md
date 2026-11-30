@@ -129,7 +129,7 @@ Wakati mwingine taarifa zetu katika nyaraka si sahihi kabisa. Hilo ni sawa. Ndiy
 
 #### Wiki ya ZecHub - kiungo kilichovunjika kimerekebishwa
 
-Ukigundua kuwa kiungo kimevunjika, au jambo muhimu limeandikwa vibaya, tafadhali nenda kwenye kijachini cha nyaraka (kinachounganisha kwenye ukurasa wake wa GitHub) na upendekeze mabadiliko kupitia PR.
+Ukigundua kuwa kiungo kimevunjika au jambo muhimu limeandikwa vibaya, tafadhali nenda kwenye kijachini cha nyaraka (kinachounganisha kwenye ukurasa wake wa GitHub) na upendekeze mabadiliko kupitia PR.
 
 #### Jarida la habari - toleo jipya
 

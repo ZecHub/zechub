@@ -2,37 +2,37 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Keystone Zodl (tsã la, woyɔe be Zashi) Zazã Ƒe Mɔfiame
+# Keystone Zodl (formerly Zashi) Ƒe Zãŋuɖoɖo
 
-> Nàde ZEC ɣaɣla ƒe ga le ɣeƒe dzadzraƒe me: Ɖe Keystone asikplɔwo dzra mɔ kple Zodl app (tsã la, Zashi, wotrɔ ŋkɔ nɛ le February 2026) eye nàtsɔ QR code asi ƒo gaɖoɖowo.
+> Dzra ɣaɣla ZEC ɖe dzo me: Ƒo asikplɔwo dzra mɔ Keystone kple Zodl app (formerly Zashi, wotrɔ ŋkɔ le February 2026) eye nàɖo gaɖoɖowo ŋuti kple QR code.
 
-## Nya Veviwo ƒe Kpui
+## TL;DR
 
-* Keystone 3 Pro (alo Keystone 3) si kplɔ Cypherpunk firmware la ate ŋu anɔ abe dzesi ƒoƒo si me mɔ aɖeke menɔ o na Zodl ene, ale be ZEC ɣaɣla ƒe ga nɔ ɣeƒe dzadzraƒe me.
-* Tso NU7 ƒe mɔ̃ ƒe sewo trɔtrɔ dzi (5 November 2026), Keystone hia firmware **3.2.2 alo esi wu ema** be wòate ŋu aɖe asi ɖe Zcash gaɖoɖowo te. Ne wòɖo eƒe ɖoɖo hafi va yi la, trɔ mɔ na mɔdziƒo hafi nàdɔ ga zi si gbɔna.
-* Hafi nàdze egɔme: battery si le 20% wu, USB cable (alo FAT32 MicroSD card) na firmware ƒe tɔtrɔ, kple Zodl app le wò telefon dzi.
-* Ɖe mɔdziƒo la ƒe nyateƒenyenye kpɔ le Keystone ƒe website dzi tsã. Esia doa kpe ɖe eŋu be woate ŋu akpɔe be womeda asi ɖe eŋu le mɔ me o.
-* Wòawɔ gakotoku la le Keystone dzi eye nàŋlɔ gadzraɖoɖi nya ƒe nya 24 le internet me o. Wometsɔe de Zodl me o.
-* Ɖo ƒome: Le Keystone dzi la, zi "..." > Connect Software Wallet > Zodl, eye le Zodl me la, zi Connect Hardware Wallet eye nàscan QR la.
-* Zodl wɔa gaɖoɖo ɖe sia ɖe; wòɖea asi ɖe eŋu eye wòtsɔa asi ƒoa eŋu le Keystone ƒe screen dzi to QR codewo ƒe scan na ɖoɖo me.
+* Keystone 3 Pro (alo Keystone 3) si le Cypherpunk firmware ŋu la wɔa dɔ abe signer si me internet mele o ene na Zodl, ale be ɣaɣla ZEC ate ŋu anɔ dzo me.
+* Le NU7 upgrade (5 November 2026) megbe la, Keystone hiã firmware **3.2.2 alo si wu** be wòate ŋu aɖo Zcash gaɖoɖowo ŋuti. Ne èɖo eɖoɖo do ŋgɔ na esia la, trɔ device la ƒe firmware hafi nàɖo ga ɖe teƒe bubu.
+* Hafi nàdze egɔme: battery nɔ anyi wu 20%, USB cable (alo FAT32 MicroSD card) be woatrɔ firmware, kple Zodl app le wò phone dzi.
+* Do device la kpɔ ɖe Keystone ƒe website gbã. Esia lé ŋku ɖe edzi be wometsɔe ƒo fu o esi wòle mɔ dzi.
+* Wɔ gakotoku la le Keystone dzi eye ŋlɔ gadzraɖoɖi nya 24 la ɖe agbalẽ dzi, le internet godo. Mewɔa ɖe Zodl me ɖo o.
+* Ƒo: le Keystone dzi zi "..." > Connect Software Wallet > Zodl, emegbe le Zodl dzi zi Connect Hardware Wallet eye nàscan QR code la.
+* Zodl wɔa gaɖoɖo ɖesiaɖe; wòeɖe mɔ na eya eye nàɖo eŋuti kple wò asikplɔwo dzra mɔ Keystone ƒe screen dzi, to QR codewo scan ɖeɖe me.
 
-## Nya Ƒe Gɔmedzedze
+## Nu Gɔmeɖeɖe Si Hiã
 
-Asikplɔwo dzra mɔ dea wò gazazãsafuiwo le mɔdziƒo bubu aɖe dzi si mekpena internet gbɔ gbeɖe o. Keystone menɔ mɔ aɖeke me o: Ewɔa nu kple wò telefon to QR codewo ko, menye to Bluetooth alo USB o.
+Asikplɔwo dzra mɔ (hardware wallet) dzra wò gazazãsafuiwo ɖe device bɔbɔe si me internet mekpɔa o dzi. Keystone me internet mele o: efɔ̃a wò phone kple QR codewo ko, menye Bluetooth alo USB o.
 
-Le ɖoɖo sia me la, Zodl nye "kpɔɖeŋu" ƒe akpa. Ewɔa sync kple Zcash network, fiaa wò ɣaɣla ƒe balance eye wòdzra gaɖoɖowo ɖo. Keystone lɔa gadzraɖoɖi nya la eye wòtsɔa asi ƒoa nuwo. Telefon si woŋu ŋu adze egɔme ate ŋu akpɔ wò balance, gake mate ŋu aɖe ga o ne womede asi ɖe eŋu le Keystone dzi o.
+Le eɖoɖo sia me, Zodl nye "watch" ƒe akpa. Eƒoa ɖoɖo kple Zcash network, eɖea wò ɣaɣla balance fia eye wòɖo gaɖoɖowo ɖo. Keystone dzra gadzraɖoɖi nya la eye wòɖoa eŋuti. Ne wofɔ wò phone ŋu la, woate ŋu akpɔ wò balance, gake womate ŋu atsɔ ga aɖe teƒe bubu ne womeɖe mɔ le Keystone dzi o.
 
-Telefon ƒe app ƒe tɔtrɔ ɖeka meɖe o le network upgrade megbe: Keystone hã tsɔa asi ƒoa nu na upgrade aɖe si tututu. Le NU7 dze egɔme le 5 November 2026 megbe la, zazãlawo gblɔ be wɔnɔ Keystone mate ŋu aɖe asi ɖe Zcash gaɖoɖowo te o ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 November 2026, Web3 kple Cypherpunk) ɖɔe ɖe eŋu to mɔdziƒo la ƒe Zcash code ƒe tsitreɖoɖo ɖe NU7 release libraries me. Cypherpunk firmware hã kpɔa Zcash ɣaɣla gaɖoƒe ƒe nyateƒenyenye tso 3.1.4 (October 2026): Mɔdziƒo la kpɔa be unified address la tso eya ŋutɔ ƒe gakotoku me.
+Phone app la trɔtrɔ ko mesɔ na mɔ̃ ƒe sewo trɔtrɔ o: Keystone hã ɖoa eŋuti na mɔ̃ trɔtrɔ ɖeka. Esi NU7 ɖo egɔme le 5 November 2026 la, amewo gblɔ be woKeystone megate ŋu aɖo Zcash gaɖoɖowo ŋuti o ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 November 2026, Web3 kple Cypherpunk) wɔ esia ɖoɖo, to device la ƒe Zcash code ƒuƒu ɖe NU7 ƒe release libraries me. Cypherpunk firmware la hã wɔ ɣaɣla gaɖoƒe ƒe dzesi ŋu kpɔkpɔ Zcash tso 3.1.4 (October 2026) me: device la kpɔa ne gaɖoƒe ɖeka si wotsɔ wɔe kple gaɖoƒe bubuwo la nye eya ŋutɔ ƒe gakotoku tɔ.
 
-Afɔ siwo gbɔna la ƒoa nu tso mɔdziƒo ƒe dzadzraɖoɖo, eƒe nyateƒenyenye kpɔkpɔ, firmware ƒe tɔtrɔ, gakotoku ƒe wɔwɔ, kple eƒe kadodo ɖe Zodl ŋu.
+Nu siwo kplɔe ɖo la ɖea ale si wòakplɔ device la ɖo, akpɔe ɖe eŋu, atrɔ firmware la, awɔ gakotoku la eye aɖoe kple Zodl.
 
-## Kpɔɖeŋu
+## Ŋkuɖoɖo
 
-Twitter Mɔfiame:  => [Zodl (tsã la, woyɔe be Zashi) x Keystone Asikplɔwo dzra mɔ ƒe Kadodo Twitter Mɔfiame](https://x.com/zashi_app/status/1869793574880973144) 
+Twitter Zãŋuɖoɖo:  => [Zodl (formerly Zashi) x Keystone Hardware Wallet Integration Twitter Zãŋuɖoɖo](https://x.com/zashi_app/status/1869793574880973144) 
 
-Kadodo sia fia tɔtrɔ gã aɖe le Zcash ƒe bɔbɔe me, elabena ewɔe be ɣaɣla ƒe ZEC nɔ ɣeƒe dzadzraƒe me. Zcash ƒe hãƒome la kpɔa nu sesẽwo kple asikplɔwo dzra mɔ ƒe platform bubuwo le tsã me, gake Keystone do go abe hadɔwɔ ƒe hãlɔ̃ aɖe si di be yeatu mɔxexe ƒe sewo eye wòawɔ nunana kple Electric Coin Company ene. Keystone ƒe team xɔ ZCG ga ƒe kpekpeɖeŋu be wòakpe ɖe woƒe dɔ ƒe akpa ŋu.
+Nɔnɔmeɖoɖo sia trɔa ale si wòate ŋu azã Zcash eye wòɖea mɔ be woatsɔ ɣaɣla ZEC adzra ɖe dzo me. Zcash ƒe hame la do kuxi kple hardware wallet platform bubuwo le blema, gake Keystone va zu dɔwɔha si di be yeakɔ dɔ kple amewo, akɔ ɖe ŋgɔ eye awɔ nu yeyewo kple Electric Coin Company. Keystone ƒe dɔwɔlaawo xɔ ZCG ga ƒe kpekpeɖeŋu be woakpe ɖe woƒe dɔwɔwɔ ƒe akpa ŋu.
 
-## Keystone X Zodl Mɔfiafia
+## Keystone X Zodl Ƒe Nufiafiame
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -46,62 +46,64 @@ Kadodo sia fia tɔtrɔ gã aɖe le Zcash ƒe bɔbɔe me, elabena ewɔe be ɣaɣl
 </div>
     
 
-## Dzadzraɖoɖo
-[Ƒle & Xɔ Wò Keystone 3 Pro alo Keystone 3](https://keyst.one) 
+## Kplɔ Ŋgɔ
+[Ɖe Wò Keystone 3 Pro alo Keystone 3](https://keyst.one) 
 
-Battery ƒe Nɔnɔme: Kpɔ be wò keystone mɔdziƒo la ƒe battery le 20% wu.
+Battery Ƒe Nɔnɔme: Kpɔ egbɔ be wò keystone device la ƒe battery nɔ anyi wu 20%.
 
-USB Cable alo SD Card:
+USB Cable Alo SD Card:
 
-- USB cable na firmware ƒe Tɔtrɔ (wotsɔe ɖe eme).
-- Micro SD card (si meka 1 TB o) na tɔtrɔwo (nàƒle eya ŋutɔ).
+- USB cable na firmware trɔtrɔ (wotsɔe kpe ɖe eŋu).
+- Micro SD card (si ƒe lolome mesɔ wu 1 TB) na upgradewo (kɔe le asi).
 
-Mɔ na Keystones official website na ƒe Nyateƒenyenye Kpɔkpɔ kple Firmware ƒe Tɔtrɔ.
+Ŋuɖoɖo ɖe Keystones official website dzi na device kpɔkpɔ kple firmware trɔtrɔ.
 
 Zodl app ƒe ɖoɖo le wò mobile device dzi.
 
-## [Afɔ Ɖe Afɔ Ƒe Mɔfiame(Keystone Mɔdziƒo)](https://keyst.one/get-started) 
+## [Ɖoɖoɖo Ƒe Mɔɖeɖe(Keystone Device)](https://keyst.one/get-started) 
 
 
-**Tia Wò Gbegbɔgblɔ**
+**Tia Wò Gbe**
 
-- **Mɔdziƒo ƒe Nyateƒenyenye Kpɔkpɔ (to QR dzi):** Mɔdziƒo ƒe nyateƒenyenye kpɔkpɔ nye nu vevi na be woakpɔ nu siwo ate ŋu ava tso mɔdziƒo ƒe tsɔtsɔ me, woatsi supply chain ƒe aʋawɔwɔwo, eye woakpɔ firmware si wode ɖo la ƒe dedienyenye.
-  - Yi Mɔdziƒo ƒe Nyateƒenyenye Kpɔkpɔ ƒe axa dzi le Keystone ƒe website dzi.
-  - Zi Scan QR Code le official website la dzi.
-  - Tsɔ wò Keystone camera scan QR code si fia le website la dzi.
-  - Nyateƒenyenye ƒe code aɖe ava le wò Keystone ƒe screen dzi.
-  - Ŋlɔ code sia ɖe website la dzi be nàwu nyateƒenyenye kpɔkpɔ ƒe dɔ la nu.
+- **Device Ƒe Ŋuɖoɖo (to QR nu):** Device ƒe ŋuɖoɖo hiã ŋutɔ be woanya nu si ate ŋu adze eŋu le transport me, woakpɔ mɔ siwo to dzraɖoƒe kple dɔwɔwɔ ƒe akpaawo me va, eye woaka ɖe egbɔ be firmware si woɖo ɖe eŋu la le dedie.
+  - Yi ɖe Device Verification page le Keystone website dzi.
+  - Zi Scan QR Code le official website dzi.
+  - Zã wò Keystone ƒe camera be nàscan QR code si le website la dzi.
+  - Wò Keystone screen dzi ava kɔ verification code.
+  - Ɖo code sia ɖe website la dzi be nàwu verification ƒe mɔ la nu.
 
-- **Firmware ƒe Tɔtrɔ:**
-  - Na Zcash, de 3.2.2 alo esi wu ema. Firmware tsitsitɔwo mate ŋu aɖe asi ɖe gaɖoɖowo te tso NU7 (kpɔ nu si le dzi la).
-  - Trɔe to MicroSD card dzi
-    - Kpɔ be wò Keystone gakotoku ƒe battery ƒe charge le 20% wu.
-    - De SD card la ɖe wò computer me eye nàformat e be FAT32.
-    - Ɖe Cypherpunk firmware ƒe version yeye kekeake la ƒe download tso [Keystone Firmware Update ƒe axa](https://keyst.one/firmware) dzi eye nàde keystone3.bin file la ɖe wò MicroSD card ƒe gɔmedzeƒe.
-    - De SD card si firmware la le la ɖe wò Keystone gakotoku me.
-    - Va "Upgrade" ƒe tiatia gbɔ le wò Keystone gakotoku me, eye nàdze screen dzi ƒe mɔfiamewo yome be nàdzo update ƒe dɔ la gɔme.
-  - **Trɔe To USB Cable Dzi**
-    - Ne wò firmware ƒe version le 1.0.4 te la, ele be nàwɔ tɔtrɔ gbãtɔ la kple MicroSD card hafi nàte ŋu ayɔ USB tɔtrɔwo.
-    - Kpɔ be wò Keystone gakotoku ƒe battery ƒe charge le 20% wu.
-    - Zi via USB eye nàtsɔ USB cable la akɔ wò Keystone gakotoku ɖe wò computer ŋu. Zi [Approve] be nàna wò Keystone gakotoku mɔ na USB, elabena ne menye nenema o la, ate ŋu ana mɔ na charge ko.
-    - Ʋu wò computer ƒe web browser eye nàyi [Keystone Firmware Update ƒe axa](https://keyst.one/firmware) dzi
-    - Le update ƒe axa la dzi, zi Install Update ƒe button eye nàdze mɔfiame siwo wotsɔe na la yome be nàde firmware yeye kekeake la ɖo.
+- **Firmware Ƒe Trɔtrɔ:**
+  - Na Zcash, ɖo 3.2.2 alo si wu. Firmware xoxo megate ŋu aɖo gaɖoɖowo ŋuti le NU7 megbe o (kpɔ etame).
+  - Trɔ to MicroSD card nu
+    - Kpɔ egbɔ be wò Keystone wallet ƒe battery ƒe agbɔsɔsɔ li wu 20%.
+    - Ɖe SD card la ɖe wò computer me eye nàtsɔ FAT32 wɔe.
+    - Ɖe Cypherpunk firmware ƒe version yeyetɔ tso [Keystone Firmware Update page](https://keyst.one/firmware) eye nàdzra keystone3.bin file la ɖe wò MicroSD card ƒe gbãtɔ me.
+    - Ɖe SD card si firmware le edzi la ɖe wò Keystone wallet me.
+    - Ɣe "Upgrade" mɔtiɖoɖo le wò Keystone wallet dzi, emegbe zã nuŋlɔɖi siwo le screen dzi be nàdze update ƒe mɔ la gɔme.
+  - **Trɔ to USB Cable nu**
+    - Ne wò firmware ƒe version le 1.0.4 te la, ele be nàwɔ gbãtɔ trɔtrɔ la kple MicroSD card hafi nàte ŋu awɔ USB updatewo.
+    - Kpɔ egbɔ be wò Keystone wallet ƒe battery ƒe agbɔsɔsɔ li wu 20%.
+    - Zi via USB eye zã USB cable be nàƒo wò Keystone wallet kple wò computer. Zi [Approve] be nàɖe mɔ na wò Keystone wallet be wòazã USB; ne mèwɔe o la, ate ŋu aɖe mɔ na battery ɖeka be wòaxɔ agbɔ.
+    - Ɣe wò computer ƒe web browser eye nàyi ɖe [Keystone Firmware Update page](https://keyst.one/firmware)
+    - Le update page la dzi, zi Install Update button eye zã nuŋlɔɖi siwo woɖo na wò la be nàɖo firmware yeyetɔ la.
+
 - **Wɔ Gakotoku:**
-    - Dedienyenye ƒe Nyaƒo: Tia PIN alo nyaƒo sesẽ aɖe be nàdzra wò gakotoku.
-    - Na Wò Gakotoku Ŋkɔ (Ne Wòdi): Ne wòdi la, na wò gakotoku ŋkɔ aɖe na be wòanyae bɔbɔe, alo nàto afɔ sia gbɔ.
-    - Tia Create New Wallet ne wòle gakotoku ƒe ɖoɖo wɔm zi gbãtɔ.
-    - Wò mɔdziƒo la awɔ gadzraɖoɖi nya ƒe nya 24.
-    - Ŋlɔ gadzraɖoɖi nya sia ɖe agbalẽ dzi eye nàdzrae ɖe teƒe dedie aɖe.
-    - Ɖe gadzraɖoɖi nya la ƒe nyateƒenyenye kpɔ to nyaawo ƒe kɔkɔme si le screen la dzi ƒe kpɔkpɔ me.
-- **Ɖo Zodl + Keystone Gakotoku Ƒome:**
-    - Le Keystone mɔdziƒo la dzi: Zi … le axa gã la dzi
-    - Zi Connect Software Wallet eye nàtia Zodl. QR code na kadodo ɖe Zodl ŋu ava.
-    - Le Zodl App me: Zi Zodl dropdown (le screen ƒe mia gome)
+    - Password Si Li Ŋusẽ: Tia PIN alo password si li ŋusẽ be wòakpɔ wò gakotoku ta.
+    - De Wò Gakotoku Ŋkɔ (Wòatia): Ne èdi la, de ŋkɔ na wò gakotoku be nàte ŋu anya eyome nyuie alo nàtso ɖe megbe.
+    - Tia Create New Wallet ne nye wò ŋkɔ gbãtɔ be nèle gakotoku ɖoɖo me.
+    - Wò device la awɔ gadzraɖoɖi nya 24.
+    - Ŋlɔ gadzraɖoɖi nya sia eye nàdzrae ɖe dedie.
+    - Ɖo gadzraɖoɖi nya la ƒe nyawo ɖe edzi, eye nàkpɔ egbɔ be woɖo wo ɖe nyateƒe le eƒe order si le screen dzi.
+
+- **Ƒo Zodl + Keystone Wallet:**
+    - Le Keystone device dzi: Zi … le axa siwo wòɖe la ƒe page dzi
+    - Zi Connect Software Wallet eye nàtia Zodl. QR code si wotsɔ wɔa nɔnɔmeɖoɖo kple Zodl la aɖe eɖokui fia.
+    - Le Zodl App me: Zi Zodl dropdown (screen ƒe axa dzi kɔkɔe)
     - Zi Connect Hardware Wallet
     - Zi Ready to Scan
-    - Scan QR si le Keystone Mɔdziƒo la dzi
-    - Le Zodl App me: Ɖe Keystone Gakotoku ƒe Account ƒe nyateƒenyenye kpɔ to account si fia la ƒe zizi me
-    - Zi Connect le screen ƒe anyigba gome
+    - Scan QR si le Keystone Device dzi
+    - Le Zodl App me: Ɖo Keystone Wallet ƒe Account ŋu kple zi account si wòɖe fia la
+    - Zi Connect le screen la ƒe anyigba dzi
 
 
 ## Kpekpeɖeŋu Bubu
