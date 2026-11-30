@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "Zcash Geliştirici Aracı",
   "guides/Zcash_Improvement_Proposals.md": "Zcash İyileştirme Önerileri",
   "guides/Zcash_Js.md": "Zcash JS Geliştirici Rehberi",
+  "guides/Zcash_NixOS.md": "NixOS Üzerinde Zcash Hizmetlerini Çalıştırma (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "Uygulamalı Rehber: Zcash Düğüm RPC ve Blokzincir Dizine Ekleme",
   "guides/Zcash_Stack.md": "Zcash Stack: Kubernetes veya Docker üzerinde bir Hafif Cüzdan Sunucusu çalıştırma",
   "guides/Zenith_Installation.md": "Zenith Grafik Arayüzlü Tam Düğüm Cüzdanı Kurulumu",

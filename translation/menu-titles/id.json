@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "Devtool Zcash",
   "guides/Zcash_Improvement_Proposals.md": "Proposal Peningkatan Zcash",
   "guides/Zcash_Js.md": "Panduan Developer Zcash JS",
+  "guides/Zcash_NixOS.md": "Menjalankan Layanan Zcash di NixOS (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "Panduan Praktis: Node RPC dan Pengindeksan Blockchain Zcash",
   "guides/Zcash_Stack.md": "Zcash Stack: Menjalankan Server Light Wallet di Kubernetes atau Docker",
   "guides/Zenith_Installation.md": "Instalasi Dompet Full Node GUI Zenith",

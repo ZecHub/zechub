@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "Devtool для Zcash",
   "guides/Zcash_Improvement_Proposals.md": "Предложения по улучшению Zcash",
   "guides/Zcash_Js.md": "Руководство разработчика Zcash JS",
+  "guides/Zcash_NixOS.md": "Запуск сервисов Zcash на NixOS (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "Практическое руководство: RPC узла Zcash и индексирование блокчейна",
   "guides/Zcash_Stack.md": "Zcash Stack: Запуск сервера лёгкого кошелька на Kubernetes или Docker",
   "guides/Zenith_Installation.md": "Установка GUI-кошелька Zenith с полным узлом",

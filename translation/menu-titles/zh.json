@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "Zcash 开发工具 [Devtool]",
   "guides/Zcash_Improvement_Proposals.md": "Zcash 改进提案 (Improvement Proposals)",
   "guides/Zcash_Js.md": "Zcash JS 开发者指南",
+  "guides/Zcash_NixOS.md": "在 NixOS 上运行 Zcash 服务 (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "实用指南：Zcash 节点 [Node] RPC 和 blockchain 索引",
   "guides/Zcash_Stack.md": "Zcash Stack：在 Kubernetes 或 Docker 上运行轻钱包服务器",
   "guides/Zenith_Installation.md": "Zenith GUI 全节点钱包 [wallet] 安装",

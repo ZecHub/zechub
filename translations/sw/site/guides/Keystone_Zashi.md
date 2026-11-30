@@ -9,10 +9,11 @@
 ## Kwa Ufupi
 
 * Keystone 3 Pro (au Keystone 3) yenye programu dhibiti ya Cypherpunk hufanya kazi kama kifaa cha kutia sahihi kisichounganishwa na mtandao kwa ajili ya Zodl, hivyo ZEC za faragha zinaweza kubaki kwenye hifadhi baridi.
+* Tangu uboreshaji wa NU7 (5 Novemba 2026), Keystone inahitaji programu dhibiti **3.2.2 au toleo la baadaye** ili kutia sahihi miamala ya Zcash. Ikiwa uliisanidi kabla ya hapo, sasisha kifaa kabla ya utumaji wako ujao.
 * Kabla ya kuanza: chaji ya betri iwe zaidi ya 20%, kebo ya USB (au kadi ya MicroSD ya FAT32) kwa masasisho ya programu dhibiti, na programu ya Zodl kwenye simu yako.
 * Thibitisha kifaa kwenye tovuti ya Keystone kwanza. Hii hukagua kama kifaa kilichezewa wakati wa usafirishaji.
 * Unda pochi kwenye Keystone na uandike maneno 24 ya kurejesha pochi nje ya mtandao. Hayaingii kamwe kwenye Zodl.
-* Unganisha: kwenye Keystone gusa “...” > Unganisha Pochi ya Programu > Zodl, kisha kwenye Zodl gusa Unganisha Pochi ya Vifaa na uchanganue msimbo wa QR.
+* Unganisha: kwenye Keystone gusa “...” > Connect Software Wallet > Zodl, kisha kwenye Zodl gusa Connect Hardware Wallet na uchanganue msimbo wa QR.
 * Zodl huunda kila muamala; unaidhinisha na kutia sahihi kwenye skrini ya Keystone kwa kuchanganua misimbo ya QR huku ukibadilishana kati ya vifaa.
 
 ## Maelezo ya Msingi
@@ -20,6 +21,8 @@
 hardware wallet huhifadhi funguo zako za kutumia pesa kwenye kifaa tofauti ambacho hakiunganishwi kamwe na intaneti. Keystone hakijaunganishwa na mtandao: huwasiliana na simu yako kupitia misimbo ya QR pekee, si Bluetooth au USB.
 
 Katika usanidi huu Zodl ni upande wa “kutazama”. Husawazisha data na mtandao wa Zcash, huonyesha salio lako la faragha na huandaa miamala. Keystone huhifadhi maneno ya kurejesha pochi na kutia sahihi. Simu iliyoathiriwa inaweza kuona salio lako, lakini haiwezi kuhamisha fedha bila idhini kwenye Keystone.
+
+Kusasisha programu ya simu pekee haitoshi baada ya uboreshaji wa mtandao [network upgrade]: Keystone pia hutia saini kwa ajili ya uboreshaji mahususi. Baada ya NU7 kuamilishwa tarehe 5 Novemba 2026, watumiaji waliripoti kwamba Keystone zao hazingeweza tena kutia saini miamala [transactions] ya Zcash ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Programu dhibiti [firmware] [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 Novemba 2026, Web3 na Cypherpunk) ilitatua tatizo hili kwa kuhamisha msimbo wa Zcash wa kifaa hadi kwenye maktaba za toleo la NU7. Programu dhibiti ya Cypherpunk pia imekuwa na uthibitishaji wa anwani ya faragha [shielded address verification] ya Zcash tangu 3.1.4 (Oktoba 2026): kifaa hukagua iwapo anwani iliyounganishwa ni ya pochi yake yenyewe.
 
 Hatua zilizo hapa chini zinaeleza jinsi ya kuandaa kifaa, kukithibitisha, kusasisha programu dhibiti, kuunda pochi na kuiunganisha na Zodl.
 
@@ -69,36 +72,36 @@ Usanidi wa programu ya Zodl kwenye kifaa chako cha mkononi.
   - Msimbo wa uthibitishaji utaonekana kwenye skrini ya Keystone yako.
   - Weka msimbo huu kwenye tovuti ili kukamilisha mchakato wa uthibitishaji.
 
-- **Usasishaji wa Programu Dhibiti:**
+- **Sasisho la programu dhibiti [Firmware Update]:**
+  - Kwa Zcash, sakinisha 3.2.2 au toleo la baadaye. Programu dhibiti za zamani haziwezi kutia saini miamala [transactions] tangu NU7 (tazama hapo juu).
   - Sasisha kupitia kadi ya MicroSD
-    - Hakikisha pochi yako ya Keystone ina chaji ya betri ya angalau 20%.
-    - Ingiza kadi ya SD kwenye kompyuta yako na uifomati kama FAT32.
-    - Pakua toleo la hivi punde la programu dhibiti ya Cypherpunk kutoka ukurasa wa [Keystone Usasishaji wa Programu Dhibiti](https://keyst.one/firmware) na uhifadhi faili ya keystone3.bin kwenye saraka kuu ya kadi yako ya MicroSD.
+    - Hakikisha pochi yako ya Keystone ina angalau chaji ya betri ya 20%.
+    - Weka kadi ya SD kwenye kompyuta yako na uiundie muundo wa FAT32.
+    - Pakua toleo la hivi karibuni la programu dhibiti ya Cypherpunk kutoka ukurasa wa Sasisho la programu dhibiti wa [Keystone](https://keyst.one/firmware) na uhifadhi faili la keystone3.bin kwenye mzizi wa kadi yako ya MicroSD.
     - Weka kadi ya SD yenye programu dhibiti kwenye pochi yako ya Keystone.
-    - Fungua chaguo la “Boresha” kwenye pochi yako ya Keystone, kisha ufuate maagizo kwenye skrini ili kuanzisha mchakato wa kusasisha.
+    - Fikia chaguo la “Boresha” kwenye pochi yako ya Keystone, kisha fuata maelekezo kwenye skrini ili kuanzisha mchakato wa kusasisha.
   - **Sasisha kupitia Kebo ya USB**
-    - Ikiwa toleo lako la programu dhibiti ni la chini ya 1.0.4, utahitaji kufanya usasishaji wa kwanza kwa kutumia kadi ya MicroSD kabla ya kuendelea na masasisho kupitia USB.
-    - Hakikisha pochi yako ya Keystone ina chaji ya betri ya angalau 20%.
-    - Gusa Kupitia USB na utumie kebo ya USB kuunganisha pochi yako ya Keystone kwenye kompyuta yako. Gusa [Idhinisha] ili kuipa pochi yako ya Keystone ruhusa ya kufikia USB; vinginevyo, huenda ikaruhusu kuchaji pekee.
-    - Fungua kivinjari cha wavuti cha kompyuta yako na uende kwenye ukurasa wa [Keystone Usasishaji wa Programu Dhibiti](https://keyst.one/firmware)
-    - Kwenye ukurasa wa usasishaji, bofya kitufe cha Sakinisha Usasishaji na ufuate maagizo yaliyotolewa ili kusakinisha programu dhibiti ya hivi punde.
+    - Ikiwa toleo lako la programu dhibiti liko chini ya 1.0.4, utahitaji kufanya sasisho la awali kwa kutumia kadi ya MicroSD kabla ya kuendelea na masasisho ya USB.
+    - Hakikisha pochi yako ya Keystone ina angalau chaji ya betri ya 20%.
+    - Gusa kupitia USB na utumie kebo ya USB kuunganisha pochi yako ya Keystone kwenye kompyuta yako. Gusa [Approve] ili kuipa pochi yako ya Keystone ufikiaji wa USB, kwani vinginevyo huenda ikaruhusu kuchaji pekee.
+    - Fungua kivinjari cha wavuti cha kompyuta yako na uende kwenye ukurasa wa Sasisho la programu dhibiti wa [Keystone](https://keyst.one/firmware)
+    - Kwenye ukurasa wa sasisho, bofya kitufe cha Sakinisha Sasisho na ufuate maelekezo yaliyotolewa ili kusakinisha programu dhibiti ya hivi karibuni.
 - **Unda Pochi:**
     - Nenosiri Salama: Chagua PIN au nenosiri thabiti ili kulinda pochi yako.
-    - Ipe Pochi Yako Jina (Si Lazima): Unaweza kuipa pochi yako jina ili kuitambua kwa urahisi, au kuruka hatua hii.
+    - Ipe Pochi Yako Jina (Hiari): Kwa hiari, ipe pochi yako jina kwa utambulisho rahisi au ruka hatua hii.
     - Chagua Unda Pochi Mpya ikiwa unaweka pochi kwa mara ya kwanza.
-    - Kifaa chako kitatengeneza maneno 24 ya kurejesha pochi.
-    - Yaandike maneno haya na uyahifadhi mahali salama.
-    - Thibitisha maneno ya kurejesha pochi kwa kukagua maneno kwa mpangilio sahihi kama yanavyoonyeshwa kwenye skrini.
-- **Unganisha Pochi za Zodl + Keystone:**
+    - Kifaa chako kitatengeneza maneno 24 ya kurejesha pochi [seed phrase].
+    - Andika maneno haya ya kurejesha pochi na uyahifadhi kwa usalama.
+    - Thibitisha maneno ya kurejesha pochi kwa kuhakiki maneno katika mpangilio sahihi kama yanavyoonyeshwa kwenye skrini.
+- **Unganisha Pochi ya Zodl + Keystone:**
     - Kwenye kifaa cha Keystone: Gusa … kwenye ukurasa mkuu
-    - Gusa Unganisha Pochi ya Programu na uchague Zodl. Msimbo wa QR wa kuunganisha na Zodl utaonekana.
-    - Kwenye programu ya Zodl: Gusa menyu kunjuzi ya Zodl (juu kushoto mwa skrini)
-    - Gusa Unganisha Pochi ya Vifaa
+    - Gusa Unganisha Pochi ya Programu na uchague Zodl. Msimbo wa QR [QR code] wa kuunganisha kwenye Zodl utaonekana.
+    - Katika Programu ya Zodl: Gusa menyu kunjuzi ya Zodl (juu kushoto mwa skrini)
+    - Gusa Unganisha hardware wallet
     - Gusa Tayari Kuchanganua
     - Changanua msimbo wa QR unaoonyeshwa kwenye Kifaa cha Keystone
-    - Kwenye programu ya Zodl: Thibitisha Akaunti ya Pochi ya Keystone kwa kugusa akaunti inayoonyeshwa
+    - Katika Programu ya Zodl: Thibitisha Akaunti ya Pochi ya Keystone kwa kugusa akaunti inayoonyeshwa
     - Gusa Unganisha chini ya skrini
-
 
 ## Msaada Zaidi
 

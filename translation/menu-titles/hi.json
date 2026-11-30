@@ -228,6 +228,7 @@
   "guides/Zcash_Devtool.md": "Zcash Devtool",
   "guides/Zcash_Improvement_Proposals.md": "Zcash सुधार प्रस्ताव (Improvement Proposals)",
   "guides/Zcash_Js.md": "Zcash JS डेवलपर गाइड",
+  "guides/Zcash_NixOS.md": "NixOS पर Zcash सेवाओं का संचालन (zcash.nix)",
   "guides/Zcash_Node_RPC_and_Indexing.md": "व्यावहारिक गाइड: Zcash नोड RPC और ब्लॉकचेन इंडेक्सिंग",
   "guides/Zcash_Stack.md": "Zcash Stack: Kubernetes या Docker पर लाइट वॉलेट सर्वर चलाना",
   "guides/Zenith_Installation.md": "Zenith GUI फुल नोड वॉलेट (full node wallet) इंस्टॉलेशन",
