@@ -35193,7 +35193,7 @@
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
       "mode": "full",
-      "engine": "nearai/openai/gpt-6-luna",
+      "engine": "llm",
       "tool": "nearai/openai/gpt-6-luna+v2fold",
       "edited": false
     }
