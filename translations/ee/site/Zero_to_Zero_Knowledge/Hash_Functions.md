@@ -77,7 +77,7 @@ Le Zcash **Sapling** kple **Orchard** ɣaɣla gaƒuƒoƒowo me la, wozãna **Did
 
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
-#### 5. Equihash (Zcash Nukuku)
+#### 5. Equihash (Zcash nukuku)
 **Equihash** nye hash wɔwɔ ƒe algorithm si wozãna le Zcash nukuku me. Wozãnae hã le networkwo abe Komodo kple Horizen ene me. Kpɔ [Equihash](/zcash-tech/equihash) be nànya ale si puzzle la wɔna kple ale si Zcash zãnae.
 
 **Equihash: Asymmetric Proof-of-Work Based on the Generalized Birthday Problem** (Biryukov kple Khovratovich): https://eprint.iacr.org/2015/946
