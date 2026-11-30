@@ -229,7 +229,6 @@
   "guides/Zcash_Devtool.md": "Zcash 開発ツール（Devtool）",
   "guides/Zcash_Improvement_Proposals.md": "Zcash 改善提案",
   "guides/Zcash_Js.md": "Zcash JS デベロッパーガイド",
-  "guides/Zcash_NixOS.md": "NixOSでZcashサービスを実行する（zcash.nix）",
   "guides/Zcash_Node_RPC_and_Indexing.md": "実践ガイド：Zcash ノード（Node）RPCとブロックチェーン（Blockchain）インデックス作成",
   "guides/Zcash_Stack.md": "Zcash Stack：KubernetesまたはDockerでライトウォレットサーバーを実行する",
   "guides/Zenith_Installation.md": "Zenith GUI フルノード（Full Node）ウォレット（Wallet）のインストール",
