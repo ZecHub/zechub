@@ -2591,7 +2591,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -3207,7 +3207,7 @@
       "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "tool": "claude-opus-5-5+handfix+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -4529,7 +4529,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -5145,7 +5145,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -5233,7 +5233,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+termrepair",
+      "tool": "codex/gpt-5.6-terra+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
@@ -6467,7 +6467,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -7075,7 +7075,7 @@
       "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -9005,7 +9005,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/ZCAP.md": {
@@ -9357,7 +9357,7 @@
       "src_commit": "861d6584cc8095af8af59e1f11508992e35f7c40",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+panos-b3",
+      "tool": "codex/gpt-5.6-terra+panos-b3+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -10623,7 +10623,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -11247,7 +11247,7 @@
       "src_commit": "f816bc30071307cc5a928515e39f842d3677d748",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -12673,7 +12673,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Tech/Zallet.md": {
@@ -12849,7 +12849,7 @@
       "src_commit": "68b2b53512d47a0fa6aa8a75d04adfc9c1663ed2",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "tool": "claude-opus-5-5+handfix+linkrepair",
       "edited": false
     },
     "Using_Zcash/Buying_ZEC.md": {
@@ -14219,7 +14219,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -14835,7 +14835,7 @@
       "src_commit": "6d6087f8a5cace89aa418af61dfd6e9b6ff39d3b",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "tool": "claude-opus-5-5+handfix+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -16157,7 +16157,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -16773,7 +16773,7 @@
       "src_commit": "62987e751c871d3d9bd565a6e0465349e15a5b4b",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "tool": "claude-opus-5-5+handfix+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -18095,7 +18095,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -18711,7 +18711,7 @@
       "src_commit": "3336a9152b64b4e8894a412cd8de9a2263b90a77",
       "engine": "llm",
       "mode": "full",
-      "tool": "google/gemma-4-26b-a4b+termrepair",
+      "tool": "google/gemma-4-26b-a4b+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -18799,7 +18799,7 @@
       "src_commit": "3336a9152b64b4e8894a412cd8de9a2263b90a77",
       "engine": "llm",
       "mode": "full",
-      "tool": "google/gemma-4-26b-a4b+termrepair",
+      "tool": "google/gemma-4-26b-a4b+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
@@ -20265,7 +20265,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -20865,7 +20865,7 @@
       "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -21971,7 +21971,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -22587,7 +22587,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+itreview+handfix",
+      "tool": "codex/gpt-5.6-terra+itreview+handfix+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -22675,7 +22675,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+itglossary+itreview+handfix",
+      "tool": "codex/gpt-5.6-terra+itglossary+itreview+handfix+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
@@ -23189,7 +23189,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Links.md": {
@@ -24365,7 +24365,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Mnemonic_Seed_Phrases.md": {
@@ -25847,7 +25847,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -27785,7 +27785,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -29723,7 +29723,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -30339,7 +30339,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+termrepair",
+      "tool": "codex/gpt-5.6-terra+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -30427,7 +30427,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+termrepair",
+      "tool": "codex/gpt-5.6-terra+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
@@ -31661,7 +31661,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -33599,7 +33599,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -34215,7 +34215,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+termrepair",
+      "tool": "codex/gpt-5.6-terra+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -34303,7 +34303,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+termrepair",
+      "tool": "codex/gpt-5.6-terra+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
@@ -35537,7 +35537,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -36153,7 +36153,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+termrepair",
+      "tool": "codex/gpt-5.6-terra+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -36241,7 +36241,7 @@
       "src_commit": "1e1f347c9da81e5eaa75536b7cbf86de53a6fd46",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+termrepair",
+      "tool": "codex/gpt-5.6-terra+termrepair+linkrepair",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
@@ -39581,7 +39581,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
