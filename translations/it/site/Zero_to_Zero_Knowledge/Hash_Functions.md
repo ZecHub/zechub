@@ -78,7 +78,7 @@ Nelle pool schermate **Sapling** e **Orchard** di Zcash, il **Note Commitment Tr
 ![Diagramma a blocchi di SHA256](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash (mining di Zcash)
-**Equihash** è l'algoritmo di hashing usato nel mining di Zcash. È usato anche da reti come Komodo e Horizen. Vedi [Equihash](/zcash-tech/equihash) per scoprire come funziona il puzzle e come Zcash lo utilizza.
+**Equihash** è l'algoritmo di hashing usato nel mining di Zcash. È usato anche da reti come Komodo e Horizen. Consulta [Equihash](/zcash-tech/equihash) per scoprire come funziona il puzzle e come Zcash lo utilizza.
 
 **Equihash: Proof-of-Work asimmetrico basato sul problema generalizzato del compleanno** (Biryukov e Khovratovich): https://eprint.iacr.org/2015/946
 
