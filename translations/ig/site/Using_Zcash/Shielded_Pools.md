@@ -64,7 +64,7 @@ ____
 
 <br/>
 
-E mere ka Pool E Chebere Echebe Orchard rụọ ọrụ na Mee 31, 2022 dị ka akụkụ nke network upgrade NU5. Orchard webatara protocol ọhụrụ e chebere echebe nke wepụrụ mkpa trusted setup ma ghọọ pool e chebere echebe bụ isi Adreesị Jikọtara Ọnụ (UA) na-eji.
+E mere ka pool nke e chebere echebe Orchard rụọ ọrụ na Mee 31, 2022 dị ka akụkụ nke network upgrade NU5. Orchard webatara [protocol nke e chebere echebe](/zcash-tech/orchard) ọhụrụ nke wepụrụ mkpa trusted setup ma ghọọ pool nke e chebere echebe bụ isi Adreesị Jikọtara Ọnụ (UA) na-eji.
 
 Orchard mere ka ịdị mfe iji, arụmọrụ, na Nzuzo ka mma nke ukwuu site n'ibelata mwepụta metadata Azụmahia na iwebata ụdị Azụmahia na-agbanwe agbanwe karị nke dabere na Actions kama ntinye na mmepụta e chebere echebe ọdịnala.
 

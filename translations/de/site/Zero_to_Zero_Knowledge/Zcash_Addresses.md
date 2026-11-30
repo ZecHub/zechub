@@ -97,9 +97,11 @@ Mehr dazu: [ZIP 209: Salden des Chain Value Pool außerhalb des zulässigen Bere
 
 ---
 
-## Zukünftige Verbesserungen
+## Vorschau dessen, was eine Transaktion offenlegt
 
-Das ECC-Team arbeitet an neuen RPC-Methoden in `zcashd` (als Ersatz für `z_sendmany`), mit denen Nutzer eine vorgeschlagene Transaktion anhand ihrer Privatsphäre-Eigenschaften vorab ansehen und annehmen/ablehnen können.
+Als dieser Thread verfasst wurde, plante das damalige ECC-Team (heute ZODL, das Zcash Open Development Lab, dessen Zashi-Wallet heute Zodl ist) neue `zcashd`-RPC-Methoden, mit denen Nutzer eine vorgeschlagene Transaktion vorab ansehen und sie anhand ihrer Privatsphäre-Eigenschaften annehmen oder ablehnen könnten. In der Praxis erhielt `zcashd` ein `privacyPolicy`-Argument bei [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), das jede Sendung verweigert, die mehr offenlegen würde, als die Richtlinie erlaubt (standardmäßig ist dies `FullPrivacy`). `zcashd` selbst erreichte am 18. Juli 2026 sein [Ende der Lebensdauer](https://zcash.github.io/zcash/user/end-of-life.html) und läuft nicht mehr.
+
+Seine Ersatz-Wallet, [Zallet](https://github.com/zcash/zallet) (in Beta), behält dieselben Richtlinienwerte bei. Seine [RPC-Referenz](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) beschreibt auch `pczt_create`, das eine Transaktion erstellt und die minimale benötigte Datenschutzrichtlinie meldet, und `pczt_sign`, das erst signiert, sobald der Aufrufer diese Richtlinie bestätigt hat. Zusammen ermöglichen sie den im Thread beschriebenen Ablauf „Vorschau, dann Akzeptanz“.
 
 ---
 

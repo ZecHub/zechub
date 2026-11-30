@@ -62,6 +62,10 @@ Zcash toplulukları, Web3 projeleri ve Web2 kuruluşları için tasarlanmış to
 Zcash hibelerinin bulunmasını, takip edilmesini ve incelenmesini kolaylaştırmak için tasarlanmış, topluluk odaklı hibe panosu. Zcash Community Grants GitHub deposundan canlı veri çekerek hibe başvurularını, kilometre taşlarını, bütçeleri, tartışmaları ve analizleri tek bir yerde toplar. Platform; başvuru sahipleri, komite üyeleri ve topluluk inceleyicileri için daha açık ve kullanıcı dostu bir deneyim sunmayı amaçlar.  
 [Ziyaret et](https://zgrantshub.com/)
 
+### ZEC Rehberi
+Zcash için ücretsiz, sade İngilizce başlangıç rehberi: ZEC nedir, cüzdanlar (wallet), satın alma, korumaya alma (shielding) ve adres türleri. Bağımsız ve resmî değildir. ECC veya Zcash Foundation ile bağlantılı değildir.  
+[Ziyaret edin](https://zec.guide/)
+
 ---
 
 ## Cüzdanlar ve Ödeme Araçları
@@ -137,6 +141,10 @@ Birden fazla ekip üyesinin korumalı Zcash fonlarını birlikte yönetmesine ol
 ### Pendrake Watch
 Harcama yetkisi olmadan korumalı fonları izlemek zorunda olan kişiler ve kuruluşlar için tasarlanmış yalnızca izleme özellikli masaüstü cüzdanı. İşlem ve bakiye izleme, Orchard ve Sapling notları, memo görüntüleme, geçmişe dönük fiat değerleme, işlem bildirimleri, cüzdan şifreleme ve gizlilik odaklı ekran paylaşımı özelliklerini destekler.  
 [Ziyaret et](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+FROST üzerinde oluşturulmuş kolektif bir Zcash hazinesi. Grubunuzun birlikte açtığı kasa — anahtar üyeleriniz arasında bölünmüş olarak doğar ve asla bir araya getirilmez. Her ödeme, yeter sayınızın imzalarını gerektirir. Dışarıya karşı gizli, içeride şeffaf. Yerel öncelikli, telemetri yok, ana ağda gerçek ZEC, açık kaynaklı.  
+[Ziyaret edin](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ ZEC sohbetlerini gerçek dünya ödemelerine bağlayan, gizlilik öncelikli mesa
 ### Zentat
 Web'de gezinirken fiat para birimi fiyatlarını gerçek zamanlı olarak ZEC'e dönüştüren tarayıcı eklentisi.  
 [Ziyaret et](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Zcash gizliliğiyle desteklenen anonim itiraf platformu.  
-[Ziyaret et](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Korumalı ZEC ile ödenen tek kullanımlık e-posta gelen kutusu.  

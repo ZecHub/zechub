@@ -62,6 +62,10 @@ Jukwaa la ushirikishaji na zawadi za jumuiya lililoundwa kwa jumuiya za Zcash, m
 Dashibodi (dashboard) ya ruzuku inayolenga jumuiya, iliyoundwa kurahisisha jinsi ruzuku za Zcash zinavyogunduliwa, kufuatiliwa, na kukaguliwa. Inakusanya maombi ya ruzuku, hatua muhimu, bajeti, mijadala, na uchanganuzi mahali pamoja kwa kuvuta data ya moja kwa moja kutoka hazina ya Zcash Community Grants GitHub. Jukwaa linalenga kutoa uzoefu ulio wazi zaidi na rafiki kwa watumiaji kwa waombaji, wanachama wa kamati, na wakaguzi wa jumuiya.  
 [Tembelea](https://zgrantshub.com/)
 
+### Mwongozo wa ZEC
+Mwongozo wa bure, ulioandikwa kwa Kiingereza rahisi kwa wanaoanza kuhusu Zcash: ZEC ni nini, pochi [wallets], kununua, kulinda faragha [shielding], na aina za anwani. Ni huru na si rasmi. Hauhusiani na ECC au Zcash Foundation.  
+[Tembelea](https://zec.guide/)
+
 ---
 
 ## Pochi na Vifaa vya Malipo
@@ -137,6 +141,10 @@ Pochi shirikishi na jukwaa la uratibu linaloruhusu wanachama wengi wa timu kusim
 ### Pendrake Watch
 Pochi ya eneo-kazi ya kutazama pekee, iliyoundwa kwa watu binafsi na mashirika yanayohitaji kufuatilia fedha za faragha bila uwezo wa kuzitumia. Inasaidia ufuatiliaji wa miamala na salio, madokezo ya Orchard na Sapling, utazamaji wa jumbe [memo], tathmini ya kihistoria ya fiat, arifa za miamala, usimbaji fiche [encryption] wa pochi, na vipengele vya kushiriki skrini vinavyolenga faragha.  
 [Tembelea](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Hazina ya pamoja ya Zcash iliyojengwa juu ya FROST. Kisanduku cha kuhifadhia ambacho kikundi chako hufungua pamoja — ufunguo huundwa ukiwa umegawanywa miongoni mwa wanachama wako na hauunganishwi kamwe. Kila malipo [payment] yanahitaji sahihi za akidi yako. Ya faragha kwa nje, ya uwazi kwa ndani. Hutanguliza matumizi ya ndani, haina telemetry, ZEC halisi kwenye mainnet, chanzo huria.  
+[Tembelea](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Mjumbe anayoweka faragha mbele, anayeunganisha mazungumzo ya ZEC na malipo ya ul
 ### Zentat
 Kiendelezi cha kivinjari kinachobadilisha bei za sarafu za fiat kuwa ZEC kwa wakati halisi unapovinjari wavuti.  
 [Tembelea](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Jukwaa la maungamo lisilomtambulisha mtumiaji linalotumia faragha ya Zcash.  
-[Tembelea](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Kikasha cha barua pepe cha matumizi ya muda mfupi kinacholipiwa kwa ZEC za faragha.  

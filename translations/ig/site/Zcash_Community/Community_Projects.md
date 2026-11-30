@@ -62,6 +62,10 @@ Ikpo okwu maka itinye obodo n'ọrụ na inye ụgwọ ọrụ, e mere ya maka o
 Dashboard ikike [grants dashboard] lekwasịrị anya n'obodo, e mere iji mee ka ụzọ e si achọpụta, soro, ma nyochaa ikike Zcash dị mfe. Ọ na-achịkọta arịrịọ ikike, ihe dị ịrịba ama, mmefu ego, mkparịta ụka, na nyocha n'otu ebe site n'ịdọpụta data dị ndụ site na ebe nchekwa Zcash Community Grants GitHub. Ikpo okwu a chọrọ inye ahụmịhe doro anya ma dị mfe iji maka ndị na-achọ itinye akwụkwọ, ndị òtù kọmitii, na ndị nleba anya obodo.  
 [Gaa leta](https://zgrantshub.com/)
 
+### ZEC Nduzi
+Nduzi efu maka ndị mbido, nke edere n'Bekee dị mfe banyere Zcash: ihe ZEC bụ, e-akpa ego [wallets], ịzụ, ichebe echebe [shielding], na ụdị Adreesị akpa ego [address types]. Ọ nọọrọ onwe ya, ọ bụghịkwa nke gọọmentị. Ọ nweghị mmekọrịta na ECC ma ọ bụ Zcash Foundation.  
+[Gaa leta](https://zec.guide/)
+
 ---
 
 ## E-akpa Ego na Ngwá Ọrụ Kwụọ Ụhwọ
@@ -137,6 +141,10 @@ E-akpa ego mmekọrịta na ikpo okwu nhazi nke na-enye ọtụtụ ndị òtù 
 ### Pendrake Watch
 E-akpa ego desktop maka ilele naanị, e mere maka ndị mmadụ n'otu n'otu na òtù chọrọ ileba ego e chebere echebe anya na-enweghị ikike imefu ya. Ọ na-akwado nlekota Azụmahia na nguzozi, note Orchard na Sapling, ile memo [memo] anya, ọnụ ahịa fiat n'oge gara aga, ọkwa Azụmahia, Nzobe ederede [encryption] e-akpa ego, na atụmatụ ikesa ihuenyo lekwasịrị anya na Nzuzo.  
 [Gaa leta](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Ebe nchekwa ego [treasury] ọnụ nke Zcash, nke e wuru na FROST. Ọ bụ nchekwa ego nke otu unu mepere ọnụ — a na-ekewa igodo ahụ n'etiti ndị otu unu, a naghịkwa achịkọta ya ọnụ. Kwụọ ụhwọ [payment] ọ bụla chọrọ signature nke quorum unu. Nzuzo [privacy] n’èzí, Oha [transparent] n’ime. Nke na-ebute mpaghara ụzọ, enweghị telemetry, ZEC n’ezie na mainnet, na open source.  
+[Gaa Leta](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Onye ozi nke Nzuzo na-ebute ụzọ, na-ejikọta nkata ZEC na Kwụọ ụhwọ
 ### Zentat
 Mgbatị nchọgharị nke na-atụgharị ọnụahịa ego fiat gaa ZEC n'oge dị adị mgbe ị na-achọgharị weebụ.  
 [Gaa leta](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Ikpo okwu nkwupụta na-amaghị onye dere ya nke Nzuzo Zcash kwadoro.  
-[Gaa leta](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Igbe mbata email nwaoge, nke e ji ZEC e chebere echebe kwụọ ụgwọ.  

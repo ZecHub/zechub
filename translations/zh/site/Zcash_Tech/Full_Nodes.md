@@ -137,6 +137,7 @@ zcashd 还支持挖矿至屏蔽 coinbase。矿工和挖矿 pool 可以选择默�
 - [轻钱包节点](/zcash-tech/lightwallet-nodes) - 轻钱包查询的服务器
 - [Zaino](/zcash-tech/zaino) - 为轻钱包提供服务的Rust索引器
 - [Zinder](/zcash-tech/zinder) - Zcash Foundation 的Zebra和Zakura alpha 索引器
+- [在 NixOS 上运行Zcash服务](/guides/zcash-nixos) - 使用 zcash.nix 将Zebra、Zakura和索引器作为沙盒化 NixOS 服务运行
 - [Zcash 钱包同步](/zcash-tech/zcash-wallet-syncing) - 同步为何以这种方式运作
 
 ## 延伸学习

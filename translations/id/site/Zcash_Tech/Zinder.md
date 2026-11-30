@@ -130,7 +130,7 @@ Berdasarkan panduan operasional penyajian dompet:
 
 * Repositori [Zinder GitHub](https://github.com/ZcashFoundation/zinder)
 * Rilis [Zinder](https://github.com/ZcashFoundation/zinder/releases) dan [changelog](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Apa itu Zinder dan apa yang bukan](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* Panduan operasional [Deploying on a VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) dan [wallet-serving image](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Cara kerja Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Menerapkan Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) dan [menerapkan di VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Terakhir diperbarui:** November 2026

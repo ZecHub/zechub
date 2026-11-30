@@ -24,7 +24,7 @@ Guide pour déployer un nœud complet zcashd Zcash (implémentation Electric Coi
 
 ## Ce que vous déployez
 
-Un nœud complet zcashd qui va :
+Tel qu’il était rédigé à l’origine, ce guide déployait un nœud zcashd qui devait faire ce qui suit (cela ne fonctionne plus, consultez l’avis en haut de page) :
 
 -> Synchroniser l'intégralité de la blockchain Zcash (plus de 350 Go pour le mainnet, environ 40 Go pour le testnet)
 
@@ -46,7 +46,7 @@ Un nœud complet zcashd qui va :
 
 -> Le portefeuille de zcashd a été remplacé par [Zallet](/using-zcash/zallet-quick-reference-guide)
 
--> Utilisez zcashd si vous avez besoin des fonctionnalités de portefeuille ou d'API RPC spécifiques
+-> Pour les fonctionnalités de portefeuille, utilisez [Zallet](/using-zcash/zallet-quick-reference-guide), et pour le RPC de nœud, utilisez [Zebra](/guides/akash-network-zebra). Ne déployez pas un nouveau nœud zcashd
 
 
 ### **Important : la redirection des ports sur Akash**

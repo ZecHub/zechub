@@ -62,6 +62,10 @@ Hame ƒe akpaɖeɖe kple fetu nana ƒe platform si woɖe ɖe Zcash hamewo, Web3 
 Ga ƒe kpekpeɖeŋu [grant] ƒe ɖoɖowo ƒuƒopé [dashboard] sia nye hame la tɔ. Wowɔe be wòana Zcash ga ƒe kpekpeɖeŋuwo didi, woƒe yome kpɔkpɔ, kple woƒe nudzodzro nanɔ bɔbɔe. Eƒoa ga ƒe kpekpeɖeŋu ƒe biabiawo, dɔa ƒe afɔɖoƒewo, ga ƒe ɖoɖowo, dzeɖoɖowo, kple nyatakakawo ƒe dzodzro nu ƒu ɖe teƒe ɖeka. Ewɔa esia to nyatakaka yeyewo xɔxɔ tso Zcash Community Grants GitHub repository la me. Platform la ƒe taɖodzinue nye be wòana nɔnɔme si me kɔ wu eye zãlawo zãna bɔbɔe la ame siwo bia ga, komiti ƒe hametɔwo, kple hame la ƒe nudzodzrolawo.  
 [Yi nàkpɔe](https://zgrantshub.com/)
 
+### ZEC Mɔfiame [Guide]
+Mɔfiame bliboa, si woŋlɔ le Yevugbe bɔbɔe me, na amedzadzrawo tso Zcash ŋu: nu si ZEC nye, gakotoku [wallets], ale si woaƒle, ɣaɣla [shielding], kple gaɖoƒe ƒe dzesi ƒe ƒomeviwo. Etsi tso eɖokui ŋu eye menye ECC alo Zcash Foundation ƒe habɔbɔ o.  
+[Yi aɖe](https://zec.guide/)
+
 ---
 
 ## Gakotokuwo Kple Fexexe [Payment] Ƒe Dɔwɔnuwo
@@ -137,6 +141,10 @@ Gakotoku kple dɔwɔwɔ ƒe ƒoƒoƒe si nana team ƒe memewo geɖe kpɔa ɣaɣl
 ### Pendrake Watch
 Desktop gakotoku si kpɔna ko, si woɖo na amewo kple habɔbɔwo si hiã be woakpɔ ɣaɣla gaewo dzi, gake womate ŋu aɖe wo o. Ekpe ɖe gaɖoɖo kple balance ƒe kpɔkpɔ, Orchard kple Sapling didienuwo, nya kpui [memo] ƒe kpɔkpɔ, fiat ƒe asixɔxɔ le blema, gaɖoɖo ƒe nyalɛɖiwo, gakotoku ƒe ɣaɣlaŋlɔŋlɔ [encryption], kple screen-sharing ƒe nuteƒe siwo tsɔ ɣaɣla de gbã.  
 [Yi nàkpɔ](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Hame ƒe Zcash gadzraɖoƒe [treasury] si wotu ɖe FROST dzi. Nudzraƒe si miaƒe ha ʋu ɖeɖe la — wodzi kplɔƒe la wɔe le mia dome, eye wometsɔe ƒo ƒu kpɔ o. Fexexe [payment] ɖe sia ɖe hia miaƒe amewo ƒe asidede agbalẽ te [signatures]. Le gota ɣaɣla [private] me, ke le eme la, nuwo ƒe ʋuʋuɖi [transparent]. Eƒe gɔmedzedze le teƒe, telemetry mele o, ZEC vavã le mainnet dzi, eye wòƒe aƒetɔ ƒe nuŋlɔɖi le ʋuʋuɖi me.  
+[Yi aɖakpɔ](https://www.konclave.xyz)
 
 ---
 
@@ -214,10 +222,6 @@ Messenger si tsɔ ɣaɣla de gbã, si ƒoa ZEC ƒe chatwo kple xexeme vavã ƒe 
 ### Zentat
 Browser extension si trɔa fiat currency ƒe asixɔxɔwo ɖe ZEC me le esi ma esi la, esi nèle web la kpɔm.  
 [Yi nàkpɔ](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
-
-### Shielded Wall
-Nya si wome nya ame si ƒo eƒe confession o ƒe platform, si Zcash ɣaɣla ŋusẽ wɔna.  
-[Yi nàkpɔ](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
 
 ### Ztrash
 Email ƒe inbox si woate ŋu azã tegbee, si wofea axɔe kple ɣaɣla ZEC.  

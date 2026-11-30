@@ -130,7 +130,7 @@ Kutoka kwenye mwongozo wa kuendesha huduma ya pochi:
 
 * Hifadhi ya [Zinder ya GitHub](https://github.com/ZcashFoundation/zinder)
 * Matoleo ya [Zinder](https://github.com/ZcashFoundation/zinder/releases) na [kumbukumbu ya mabadiliko](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Zinder ni nini na si nini](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [Kuweka kwenye VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) na miongozo ya kuendesha [picha ya huduma ya pochi](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Jinsi Zinder inavyofanya kazi](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Kuweka Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) na [kuweka kwenye VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Ilisasishwa mwisho:** Novemba 2026
