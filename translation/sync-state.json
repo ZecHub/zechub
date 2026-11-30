@@ -7731,14 +7731,6 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
-    },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
     }
   },
   "el": {
@@ -25296,14 +25288,6 @@
       "mode": "full",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
     }
   },
   "ko": {
@@ -27243,14 +27227,6 @@
       "engine": "llm",
       "mode": "full",
       "tool": "nearai/openai/gpt-6-luna+glossary-v2",
-      "edited": false
-    },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
       "edited": false
     }
   },
