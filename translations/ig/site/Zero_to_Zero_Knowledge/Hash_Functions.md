@@ -77,8 +77,8 @@ N'ime pool ndị e chebere echebe nke Zcash **Sapling** & **Orchard**, a na-eji 
 
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
-#### 5. Equihash (Ịgwụputa Zcash)
-**Equihash** bụ algọridim hashing a na-eji n'ịgwụputa Zcash. Netwọk dịka Komodo & Horizen na-ejikwa ya. Lee [Equihash](/zcash-tech/equihash) maka otu mgbagwoju anya [puzzle] si arụ ọrụ na otu Zcash si eji ya.
+#### 5. Equihash (Zcash ịgwụputa)
+**Equihash** bụ algọridim hashing a na-eji n'ịgwọpụta Zcash. Netwọk dịka Komodo & Horizen na-ejikwa ya. Lee [Equihash](/zcash-tech/equihash) maka otu mgbagwoju anya [puzzle] si arụ ọrụ na otu Zcash si eji ya.
 
 **Equihash: Asymmetric Proof-of-Work Based on the Generalized Birthday Problem** (Biryukov and Khovratovich): https://eprint.iacr.org/2015/946
 

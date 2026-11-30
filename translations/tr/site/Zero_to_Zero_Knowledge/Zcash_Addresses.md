@@ -1,35 +1,35 @@
-# Zero to Zero Knowledge: Transparent vs Shielded İşlemler ve Unified Address
+# Zero to Zero Knowledge: Şeffaf (Transparent) ve Korumalı (Shielded) İşlemler (Transactions) ile Birleşik Adresler (Unified Addresses)
 
 **Seri:** Zero to Zero Knowledge
 
-Zcash hakkında ilk kez bilgi ediniyorsanız, kullanılabilen iki tür işlem olduğunu göreceksiniz: **Transparent** ve **Shielded**.  
+Zcash hakkında ilk kez bilgi ediniyorsanız, kullanılabilecek iki tür işlem olduğunu göreceksiniz: **Şeffaf** ve **Korumalı**.  
 
-Bugün bunları öğrenecek ve #Zcash ekosistemindeki yeni özelliklerden biri olan **Unified Address** konusunu ele alacağız.
+Bugün bunları öğrenecek ve #Zcash ekosistemindeki yeni özelliklerden biri olan **Birleşik Adresler**i ele alacağız.
 
 ---
 
-## Transparent vs Shielded İşlemler
+## Şeffaf ve Korumalı İşlemler
 
-- **Transparent İşlemler** **t-addresses** kullanır (Base58 kodlu). Her şey herkese açık şekilde görünür - tıpkı Bitcoin gibi.  
-- **Shielded İşlemler** **Sapling** veya **Orchard** havuzları için kodlanmış adresleri kullanır. Bunlar, sıfır bilgi ispatları kullanarak göndereni, alıcıyı ve miktarı gizler.
+- **Şeffaf İşlemler**, **t-adresleri** (Base58 kodlu) kullanır. Bitcoin’de olduğu gibi her şey herkese açıktır.  
+- **Korumalı İşlemler**, **Sapling** veya **Orchard** havuzları için kodlanmış adresleri kullanır. Bunlar, sıfır bilgi kanıtları kullanarak göndericiyi, alıcıyı ve tutarı gizler.
 
-**Shielded Transaction**, Sapling/Orchard havuzları için kodlanmış adresler içeren her türlü işlemi ifade eder.
+**Korumalı İşlem**, Sapling/Orchard havuzları için kodlanmış adreslere sahip herhangi bir işlemi ifade eder.
 
 ![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
 
-**Unified Addresses (UA'lar)**, shielded veya transparent işlemleri tek bir adres altında **birleştirmek** için tasarlanmıştır.
+**Birleşik Adresler (UA’ler)**, korumalı veya şeffaf işlemleri tek bir adres altında **birleştirmek** için tasarlanmıştır.
 
 ---
 
-## Zcash'teki Adres Türleri
+## Zcash İçindeki Adres Türleri
 
-Kullanımda olan 3 adres türü vardır:
+Kullanımda olan 3 tür adres vardır:
 
-1. **(T) Transparent** – Base58  
+1. **(T) Şeffaf** – Base58  
 2. **(Z) Sapling** – Bech32  
-3. **(UA) Unified Address** – Bech32m  
+3. **(UA) Birleşik Adres** – Bech32m  
 
-Karakter sayısı (ve dolayısıyla QR kod boyutu) her türde artar.
+Karakter sayısı (ve dolayısıyla QR kodunun boyutu) her türde artar.
 
 ![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
 
@@ -37,44 +37,44 @@ Karakter sayısı (ve dolayısıyla QR kod boyutu) her türde artar.
 
 ---
 
-## Unified Address Nasıl Çalışır
+## Birleşik Adresler Nasıl Çalışır?
 
-Adresler ve anahtarlar bir bayt dizisi olarak kodlanır (**Raw Encoding**).  
-Bir **Receiver Encoding**, belirli bir protokol kullanarak bir varlığı transfer etmek için gerekli tüm bilgileri içerir.
+Adresler ve anahtarlar, bir bayt dizisi olarak kodlanır (**Ham Kodlama (Raw Encoding)**).  
+Bir **Alıcı Kodlaması (Receiver Encoding)**, belirli bir protokol kullanılarak bir varlığın aktarılması için gereken tüm bilgileri içerir.
 
-Bir Unified Address'in raw encoding'i, alıcıların encoding'lerinin (typecode, length, addr) birleşimidir:
+Bir Birleşik Adresin ham kodlaması, alıcıların kodlamalarının (tür kodu, uzunluk, adres) birleşimidir:
 
 - UA: `0x03`  
 - Sapling: `0x02`  
-- Transparent: `0x01`  
+- Şeffaf: `0x01`  
 
-**Önemli**: Her UA içinde **en az bir shielded ödeme adresi** bulunmalıdır. (Sprout adresleri, Canopy yükseltmesinden sonra artık desteklenmiyor.)
+**Önemli**: Her UA’de **en az bir korumalı ödeme adresi** bulunmalıdır. (Sprout adresleri, Canopy yükseltmesinden sonra artık desteklenmemektedir.)
 
 ![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
 
-Tam spesifikasyon: **[ZIP-316: Unified Addresses](https://zips.z.cash/zip-0316)**
+Tam özellik: **[ZIP-316: Birleşik Adresler](https://zips.z.cash/zip-0316)**
 
 ---
 
-## Unified Address'in Faydaları
+## Birleşik Adreslerin Avantajları
 
-- **Borsalar için daha kolay** - Artık shielded yatırma/çekme işlemlerini daha güvenli şekilde destekleyebilirler.  
-- **Geleceğe dayanıklı** - Yeni shielded havuzlar, cüzdanları bozmadan eklenebilir.  
-- **Varsayılan olarak Shielded** - Her UA en az bir shielded adres içerir, bu nedenle gizlilik her zaman kullanılabilir.
+- **Borsalar için daha kolay** - Artık korumalı yatırma/çekme işlemlerini daha güvenli biçimde destekleyebilirler.  
+- **Geleceğe hazır** - Yeni korumalı havuzlar, cüzdanları bozmadan eklenebilir.  
+- **Varsayılan Olarak Korumalı (Shielded-by-Default)** - Her UA en az bir korumalı adres içerdiğinden, gizlilik her zaman kullanılabilir.
 
-Bu, daha fazla ZEC'in shielded havuza taşınmasına şimdiden yardımcı olan temel bir değişimdir.
+Bu, daha fazla ZEC değerinin korumalı havuza taşınmasına şimdiden yardımcı olan temel bir değişimdir.
 
 ---
 
-## Orchard İşlemleri ve Actions
+## Orchard İşlemleri ve Eylemler
 
-Orchard, **Actions** adı verilen yeni bir kavramı tanıttı:
+Orchard, **Eylemler (Actions)** adlı yeni bir kavram sundu:
 
-- Bir işlemdeki tüm Actions için **tek bir anchor** kullanarak metadata sızıntısını azaltırlar.  
-- (V4) Spend + Output alanlarını tek bir değer taahhüdünde birleştirirler.  
-- Bu, Halo2 ispat sisteminde performans optimizasyonlarını mümkün kılar.
+- Bir işlemdeki tüm Eylemler için **tek bir bağlantı noktası** kullanarak meta veri sızıntısını azaltırlar.  
+- (V4) Harcama + Çıktı alanlarını tek bir değer kriptografik taahhüdünde birleştirirler.  
+- Bu, Halo2 kanıt sisteminin performans optimizasyonlarını mümkün kılar.
 
-Daira, Anchor konumlarını açıklıyor (zcon3):
+Daira, bağlantı noktası konumlarını açıklıyor (zcon3):
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -89,33 +89,33 @@ Daira, Anchor konumlarını açıklıyor (zcon3):
 
 ---
 
-## Value Balance ve Gizlilik
+## Değer Bakiyesi ve Gizlilik
 
-Bazı durumlarda (ör. havuzlar arası işlemler) miktarlar dışarıdan bir gözlemci tarafından görülebilir. Ancak `valueBalanceSapling` ve `valueBalanceOrchard`, shielded havuzlardaki toplam ZEC'i kanıtlamak ve sahteciliği önlemek için **homomorphic commitments** kullanır.
+Bazı durumlarda (ör. havuzlar arası işlemler) tutarlar dışarıdaki bir gözlemci tarafından görülebilir. Ancak `valueBalanceSapling` ve `valueBalanceOrchard`, korumalı havuzlardaki toplam ZEC değerini kanıtlamak ve sahteciliği önlemek için **homomorfik kriptografik taahhütler** kullanır.
 
-Daha fazlasını okuyun: [ZIP 209: Menzil Dışı Zincir Değer Havuzu Bakiyelerini Yasaklama](https://zips.z.cash/zip-0209)
-
----
-
-## Bir İşlemin Neleri Ortaya Çıkardığını Önizleme
-
-Bu başlık yazıldığında, o zamanki ECC ekibi (şimdi ZODL olan, Zashi cüzdanı artık Zodl olan Zcash Open Development Lab) kullanıcıların önerilen bir işlemi önizlemesine ve gizlilik özelliklerine göre kabul veya reddetmesine olanak tanıyacak yeni `zcashd` RPC yöntemleri planlıyordu. Uygulamada `zcashd`, [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html) üzerinde politikanın izin verdiğinden fazlasını açığa çıkaracak tüm gönderimleri reddeden bir `privacyPolicy` bağımsız değişkeni kazandı (varsayılan değer `FullPrivacy`). `zcashd` ise 18 Temmuz 2026'da [kullanım ömrünün sonuna](https://zcash.github.io/zcash/user/end-of-life.html) ulaştı ve artık çalışmıyor.
-
-Yerine geçen cüzdanı (wallet), [Zallet](https://github.com/zcash/zallet) (beta sürümünde), aynı politika değerlerini korur. [RPC başvurusu](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) ayrıca, işlem (transaction) oluşturan ve ihtiyaç duyduğu asgari gizlilik (privacy) politikasını bildiren `pczt_create` ile yalnızca çağıranın bu politikayı kabul ettiğini onaylamasının ardından imzalayan `pczt_sign` öğelerini de açıklar. Bunlar birlikte, ileti dizisinin tarif ettiği önce önizleme, ardından kabul etme akışını sağlar.
+Daha fazlasını okuyun: [ZIP 209: Aralık Dışı Zincir Değer Havuzu Bakiyelerini Yasaklama](https://zips.z.cash/zip-0209)
 
 ---
 
-## Tavsiye
+## Bir İşlemin Neleri Açığa Çıkardığını Önceden Görmek
 
-Bu ileti dizisi, başlangıçta gönder tuşuna basmadan önce gösterdiği işlem planı nedeniyle **YWallet**'a yönlendiriyordu. YWallet artık bakımı yapılmıyor ve Ironwood için güncellenmeyecek; dolayısıyla artık zinciri takip edemiyor. Bunun yerine [Cüzdanlar](https://zechub.wiki/wallets) sayfasından bakımı yapılan bir cüzdan seçin ve işleminiz gönderilmeden önce neleri açığa çıkaracağını size bildiren bir cüzdanı tercih edin.
+Bu başlık yazıldığında, dönemin ECC ekibi (şimdi ZODL, Zcash Açık Geliştirme Laboratuvarı; Zashi cüzdanı ise artık Zodl) kullanıcıların önerilen bir işlemi önizlemesine ve gizlilik özelliklerine göre kabul veya reddetmesine olanak tanıyacak yeni `zcashd` RPC yöntemleri planlıyordu. Uygulamada `zcashd`, [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html) üzerinde, politikanın izin verdiğinden daha fazlasını açığa çıkaracak tüm gönderimleri reddeden bir `privacyPolicy` bağımsız değişkeni kazandı (varsayılan değer `FullPrivacy`’dir). `zcashd` ise 18 Temmuz 2026’da [kullanım ömrünün sonuna](https://zcash.github.io/zcash/user/end-of-life.html) ulaştı ve artık çalışmıyor.
 
-İşlem gizliliği üzerine harika makale: https://medium.com/@hanh.huynh/
+Yerine geçen cüzdan olan [Zallet](https://github.com/zcash/zallet) (beta sürümünde), aynı politika değerlerini korur. [RPC başvurusu](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) ayrıca bir işlem oluşturan ve gerektirdiği asgari gizlilik politikasını bildiren `pczt_create` ile yalnızca çağıran taraf bu politikayı kabul ettikten sonra imzalayan `pczt_sign` öğelerini de açıklar. Birlikte, başlığın tarif ettiği önizle-ve-sonra-kabul-et akışını sağlarlar.
 
 ---
 
-**ZecHub (@ZecHub) tarafından hazırlanan orijinal flood**  
+## Öneri
+
+Bu başlık başlangıçta, göndermeden önce gösterdiği işlem planı nedeniyle **YWallet** cüzdanını işaret ediyordu. YWallet artık bakımı yapılmıyor ve Ironwood için güncellenmeyecek; bu nedenle Zinciri artık takip edemiyor. Bunun yerine [Cüzdanlar](https://zechub.wiki/wallets) sayfasından bakımı sürdürülen bir cüzdan seçin ve işlem gönderilmeden önce neleri açığa çıkaracağını bildiren bir cüzdanı tercih edin.
+
+İşlem gizliliği hakkında harika makale: https://medium.com/@hanh.huynh/
+
+---
+
+**ZecHub (@ZecHub) tarafından yazılan özgün başlık**  
 https://x.com/ZecHub/status/1628498645627666432
 
 ---
 
-*Bu sayfa, ZecHub wiki için orijinal Zero to Zero Knowledge flood'undan derlenmiştir.*
+*Bu sayfa, ZecHub wiki’si için özgün Zero to Zero Knowledge başlığından derlenmiştir.*
