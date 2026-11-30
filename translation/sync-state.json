@@ -25389,14 +25389,6 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
-    },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "13650986b96f5b3d761ed2b71a562cde13fd0866",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
     }
   },
   "ko": {
@@ -27348,14 +27340,6 @@
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
       "src_commit": "5e010993383601ece835e692b9b70da52dca01a6",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
-    "guides/Zcash_NixOS.md": {
-      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
-      "src_commit": "13650986b96f5b3d761ed2b71a562cde13fd0866",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
@@ -35203,6 +35187,12 @@
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Tech/Equihash.md": {
+      "dst": "sha256:f91f4577b476fc88e74de1899561c17894c2faffbfdbc33cdd8dd49148822d3a",
+      "tool": "nearai/openai/gpt-6-luna+v2fold",
+      "src_commit": "13650986b",
       "edited": false
     }
   },
