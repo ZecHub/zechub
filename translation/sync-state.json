@@ -27686,7 +27686,8 @@
       "engine": "llm",
       "edited": false,
       "src": "sha256:7a72b2e1fedcd1c5073475a7f9fb5b03d420a57ab781c1ef4f8f962397171931",
-      "tool": "codex/gpt-6-sol"
+      "tool": "codex/gpt-6-sol",
+      "src_commit": "aee9db982ed4cd3db732d4d8684380baf122dcf3"
     }
   },
   "pt": {
@@ -31659,7 +31660,8 @@
       "engine": "llm",
       "edited": false,
       "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
-      "tool": "codex/gpt-6-sol"
+      "tool": "codex/gpt-6-sol",
+      "src_commit": "6fd5b9c5cd9ca6171c747c6126963be6d6e8f057"
     }
   },
   "sw": {
@@ -37620,7 +37622,8 @@
       "engine": "llm",
       "edited": false,
       "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
-      "tool": "codex/gpt-6-sol"
+      "tool": "codex/gpt-6-sol",
+      "src_commit": "6fd5b9c5cd9ca6171c747c6126963be6d6e8f057"
     }
   },
   "yo": {
