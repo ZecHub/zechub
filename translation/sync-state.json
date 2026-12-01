@@ -3388,11 +3388,11 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix+ar-adoption-20261119",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -5375,10 +5375,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -7354,10 +7354,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -8676,10 +8676,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -9935,10 +9935,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -12378,11 +12378,11 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "6096e7fe57a6da9fc1d4ddf784839c51bdf879cb",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Using_Zcash/Solana_ZEC_to_Shielded.md": {
@@ -15310,11 +15310,11 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "7526d221329fa11a94b7a033ff7b2d0ad5513da4",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -17297,11 +17297,11 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "028e1d4c6556e67a3f1c27de397a94f1e58208ca",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -19285,10 +19285,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -19871,10 +19871,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -23260,11 +23260,11 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "f18a621cfdc530bef85a46f6d41750561d30ab8f",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -24631,10 +24631,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -27226,11 +27226,11 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -29205,11 +29205,11 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "656a926011c6af63aedb8120ec7e34987965412e",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -33187,10 +33187,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -35158,11 +35158,11 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "hermes/openai-codex/gpt-5.6-luna+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -39583,10 +39583,10 @@
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
-      "src": "sha256:c0b042f478f739b1a5a06333b969d1b532b1ee676b88ef947518a939d1fd5e3d",
-      "src_commit": "d18bd9cf5cec6f68ad3d309a281f8e84ee374ecf",
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
