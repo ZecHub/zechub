@@ -201,7 +201,7 @@
   "guides/Akash_Network_Zcashd.md": "Akash पर Console के माध्यम से zcashd की डिप्लॉयमेंट",
   "guides/Akash_Network_Zebra.md": "Akash Network पर Zebra चलाने का तरीका",
   "guides/Avalanche_RedBridge.md": "Zcash Avalanche RedBridge",
-  "guides/BTCPayServer_Zcash_Plugin.md": "Zcash सपोर्ट के साथ BTCPay Server: पूर्ण इंस्टॉलेशन और इंटीग्रेशन गाइड",
+  "guides/BTCPayServer_Zcash_Plugin.md": "BTCPay Server के साथ Zcash समर्थन: पूर्ण इंस्टॉलेशन और एकीकरण गाइड",
   "guides/Blockchain_Explorers.md": "ब्लॉकचेन एक्सप्लोरर",
   "guides/Brave_Wallet_Guide.md": "Brave Wallet के साथ शील्डेड (shielded) Zcash (ZEC) कैसे भेजें और प्राप्त करें: चरण-दर-चरण गोपनीयता (privacy) गाइड",
   "guides/Crosslink_Feature_Net.md": "Crosslink Feature Net में भागीदारी",

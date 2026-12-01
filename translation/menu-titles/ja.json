@@ -201,7 +201,7 @@
   "guides/Akash_Network_Zcashd.md": "Akash Console を介して zcashd をデプロイする",
   "guides/Akash_Network_Zebra.md": "Akash NetworkでZebraを実行する方法",
   "guides/Avalanche_RedBridge.md": "Zcash Avalanche RedBridge",
-  "guides/BTCPayServer_Zcash_Plugin.md": "BTCPay Server と Zcash サポート：完全なインストールおよび統合ガイド",
+  "guides/BTCPayServer_Zcash_Plugin.md": "BTCPay ServerをZcashサポートとともに利用する方法：完全なインストールおよび統合ガイド",
   "guides/Blockchain_Explorers.md": "ブロックチェーンエクスプローラー",
   "guides/Brave_Wallet_Guide.md": "Zcash（ZEC）をBrave Walletでシールドされた（Shielded）状態で送受信する方法：ステップバイステップのプライバシー（Privacy）ガイド",
   "guides/Crosslink_Feature_Net.md": "Crosslink Feature Netに参加する",

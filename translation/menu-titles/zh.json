@@ -201,7 +201,7 @@
   "guides/Akash_Network_Zcashd.md": "通过 Console 将 zcashd 部署到 Akash",
   "guides/Akash_Network_Zebra.md": "如何在 Akash Network 上运行 Zebra",
   "guides/Avalanche_RedBridge.md": "Zcash Avalanche RedBridge",
-  "guides/BTCPayServer_Zcash_Plugin.md": "BTCPay Server 与 Zcash 支持：完整安装与集成指南",
+  "guides/BTCPayServer_Zcash_Plugin.md": "在 Zcash 支持下使用 BTCPay Server：完整安装与集成指南",
   "guides/Blockchain_Explorers.md": "区块链浏览器",
   "guides/Brave_Wallet_Guide.md": "如何使用 Brave Wallet 发送和接收屏蔽[shielded] Zcash (ZEC)：分步隐私[privacy]指南",
   "guides/Crosslink_Feature_Net.md": "加入 Crosslink Feature Net",
