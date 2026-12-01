@@ -89,7 +89,7 @@ services.zcash.zaino.mainnet = {
 
 ## 知っておきたいオプション
 
-* **`services.zcash.binaryCache.enable`**は、`cypherpunktech.cachix.org`を代替取得元として追加します。これを使わない場合、Zebraだけでもコンパイルに30分以上かかることがあります。Nixが信頼していないユーザーの場合、flake自体の`nixConfig`は通知なく無視されるため、モジュールは`nix.settings`を通じて追加します。デフォルトでは無効なので、モジュールをインポートするだけで信頼の起点が追加されることはありません。
+* **`services.zcash.binaryCache.enable`**は、`cypherpunktech.cachix.org`を代替取得元として追加します。これを使わない場合、Zebraだけでもコンパイルに長時間かかることがあります。Nixが信頼していないユーザーの場合、flake自体の`nixConfig`は通知なく無視されるため、モジュールは`nix.settings`を通じて追加します。デフォルトでは無効なので、モジュールをインポートするだけで信頼の起点が追加されることはありません。
 * **`zakura.<name>.snapshot.enable`**は、ジェネシスから同期する代わりに、公開されたチェーン（chain）状態のスナップショットを復元します。この方法で復元したノードは、スナップショットに含まれる履歴について公開者を信頼します。ネットワークから同期するノードは、その履歴を検証します。ダウンロードしたファイルは展開前に状態ディレクトリの隣に置かれるため、ディスクには一時的に両方を保存する空き容量が必要です。
 * **`zakura.<name>.watchdog.enable`**は、実行中でもチェーンへの追従が止まったノードを再起動します。`/ready`のヘルスエンドポイントを定期的に確認するため、`settings.health.listen_addr`の設定が必要です。また、ノードが1度準備完了になってから動作するため、ジェネシスから同期中のノードが繰り返し再起動されることはありません。`watchdog.stallAfter`（デフォルトは1800秒）で、`/ready`の失敗が何秒続いたら動作するかを設定します。
 * **`services.zcash.zallet.acceptBetaRisk`**を`true`に設定しない限り、Zalletモジュールはビルドされません。Zalletは支出鍵（spending key）を保持するベータ版ソフトウェアであり、開発元は多額の資金に使用しないよう勧めています。
