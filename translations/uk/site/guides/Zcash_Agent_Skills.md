@@ -72,9 +72,9 @@ cp -r skills/* .agents/skills/     # per-project, Devin-compatible agents
 ## Пов’язані сторінки
 
 - [Zcash Labs](/zcash-organizations/zcash-labs): організація, яка створила ці навички, zcash.js і Thus Spoke Zakura.
-- [ZcashПосібник розробника JS](/guides/zcash-js): SDK, який охоплює навичка `zcashjs`.
+- [Посібник розробника Zcash JS](/guides/zcash-js): SDK, який охоплює навичка `zcashjs`.
 - [Thus Spoke Zakura на Akash](/guides/thus-spoke-zakura-akash): розміщення стеку Regtest, описаного в навичках `ths-*`.
-- [ZakuraВузол](/zcash-tech/zakura-node): повний вузол, який охоплює навичка `zakura`.
+- [Вузол Zakura](/zcash-tech/zakura-node): повний вузол, який охоплює навичка `zakura`.
 - [Ресурси для розробників](/start-here/developer-resources): ширший огляд інструментів розробника Zcash.
 
 ## Ресурси
