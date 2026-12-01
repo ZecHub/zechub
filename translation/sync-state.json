@@ -27680,6 +27680,13 @@
       "mode": "full",
       "tool": "codex/gpt-6-sol",
       "edited": false
+    },
+    "Zcash_Tech/Lightwallet_Nodes.md": {
+      "mode": "full",
+      "engine": "llm",
+      "edited": false,
+      "src": "sha256:7a72b2e1fedcd1c5073475a7f9fb5b03d420a57ab781c1ef4f8f962397171931",
+      "tool": "codex/gpt-6-sol"
     }
   },
   "pt": {
@@ -31646,6 +31653,13 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "mode": "full",
+      "engine": "llm",
+      "edited": false,
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "tool": "codex/gpt-6-sol"
     }
   },
   "sw": {
@@ -37600,6 +37614,13 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "mode": "full",
+      "engine": "llm",
+      "edited": false,
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "tool": "codex/gpt-6-sol"
     }
   },
   "yo": {
