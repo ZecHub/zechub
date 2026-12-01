@@ -89,7 +89,7 @@ services.zcash.zaino.mainnet = {
 
 ## 알아둘 만한 옵션
 
-* **`services.zcash.binaryCache.enable`**은(는) `cypherpunktech.cachix.org`을(를) substituter로 추가합니다. 이를 사용하지 않으면 Zebra만 컴파일하는 데도 30분 이상 걸릴 수 있습니다. 이 모듈은 Nix가 신뢰하지 않는 사용자의 경우 flake 자체의 `nixConfig`이(가) 조용히 무시되므로 `nix.settings`을(를) 통해 이를 추가합니다. 기본적으로 꺼져 있으므로 모듈을 가져온다고 해서 자체적으로 신뢰 루트가 추가되지는 않습니다.
+* **`services.zcash.binaryCache.enable`**은(는) `cypherpunktech.cachix.org`을(를) substituter로 추가합니다. 이를 사용하지 않으면 Zebra만 컴파일하는 데도 매우 오래 걸릴 수 있습니다. 이 모듈은 Nix가 신뢰하지 않는 사용자의 경우 flake 자체의 `nixConfig`이(가) 조용히 무시되므로 `nix.settings`을(를) 통해 이를 추가합니다. 기본적으로 꺼져 있으므로 모듈을 가져온다고 해서 자체적으로 신뢰 루트가 추가되지는 않습니다.
 * **`zakura.<name>.snapshot.enable`**은(는) 제네시스부터 동기화하는 대신 공개된 체인 상태 스냅샷을 복원합니다. 이 방식으로 복원된 노드는 해당 스냅샷에 포함된 이력에 대해 스냅샷 게시자를 신뢰하며, 네트워크에서 동기화하는 노드는 이를 검증합니다. 다운로드는 압축을 풀기 전에 상태 옆에 위치하므로 디스크에는 한 번에 둘 다를 위한 공간이 필요합니다.
 * **`zakura.<name>.watchdog.enable`**은(는) 실행 중이지만 체인을 더 이상 추적하지 않는 노드를 재시작합니다. `/ready` 상태 엔드포인트를 폴링하므로 `settings.health.listen_addr`을 설정해야 하며, 노드가 한 번 준비된 후에만 동작하므로 제네시스부터 동기화하는 노드가 반복 재시작되지는 않습니다. `watchdog.stallAfter`(기본값 1800초)은 `/ready`이(가) 먼저 실패해야 하는 시간을 설정합니다.
 * **`services.zcash.zallet.acceptBetaRisk`**은(는) Zallet 모듈이 빌드되기 전에 `true`으로 설정해야 합니다. Zallet은(는) spending key를 보관하는 베타 소프트웨어이며, 업스트림은 상당한 규모의 자금에 사용하지 말 것을 권고합니다.
