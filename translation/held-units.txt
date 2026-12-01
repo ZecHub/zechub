@@ -1,9 +1,1 @@
-# Permanent holds — locale + page path (under site/). Never synced.
-# Deterministic gate offenders (invented/altered numbers) and deliberate holds.
-ee guides/Zcash_NixOS.md
-ja guides/Zcash_NixOS.md
-ko guides/Zcash_NixOS.md
-ko Zcash_Tech/Lightwallet_Nodes.md
-ru Using_Zcash/Zcash_Mining_Guide.md
-ru guides/Zcash_Agent_Skills.md
-uk guides/Zcash_Agent_Skills.md
+# (holds cleared 2026-12-01: numeric masking now prevents digit inventions at the source)
