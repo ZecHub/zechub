@@ -190,6 +190,12 @@ Modelleri başarılı olursa Zcash Labs, bağımsız bir kuruluşun coinholder t
 
 ---
 
+## Geliştirici Araçları
+
+Zcash Labs ayrıca **[GitHub](https://github.com/zcashlabs)** üzerinde açık kaynaklı geliştirici araçları yayımlar. Buna, bir TypeScript/JavaScript SDK'sı olan **zcash.js** ([Zcash JS Geliştirici Rehberi'ne](/guides/zcash-js) bakın); düğüm, hafif cüzdan sunucusu, gösterge paneli ve faucet içeren geçici bir Regtest ortamı olan **Thus Spoke Zakura** ([Akash üzerindeki Zakura Thus Spoke ](/guides/thus-spoke-zakura-akash)'a bakın); ve yapay zekâ kodlama aracılarına Zcash'in protokolü, kütüphaneleri ve araçları hakkında güncel bilgi sağlayan bir aracı becerileri kümesi olan **zcash-skills** ([Zcash Agent Skills](/guides/zcash-agent-skills)'e bakın) dahildir.
+
+---
+
 ## Gelişim Yönleri
 
 Kuruluş kamuoyuna tanıtıldığında Zcash Labs, üzerinde çalışılan ancak henüz duyurulmamış ek projeler ve entegrasyonlar bulunduğunu belirtti. Bu çalışmalara ilişkin bilgilerin, her proje tanıtılmaya hazır oldukça kademeli olarak yayımlanması planlanmaktadır.

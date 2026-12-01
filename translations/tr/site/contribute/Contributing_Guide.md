@@ -125,7 +125,7 @@ Not: ZecHub Global sayfa çeviri oran sınırı haftada 10 sayfadır.
 
 #### ZecHub Wiki - mevcut bir dokümanda düzenleme
 
-Bazen dokümanlardaki bilgilerimiz tam olarak doğru olmayabilir. Sorun değil. Bu yüzden onları açık kaynaklı yapıyoruz! Bir wiki dokümanında değişiklik gerektiren bir şey bulursanız lütfen dokümanın alt bilgisine gidin (GitHub sayfasına bağlantı verir) ve PR aracılığıyla bir değişiklik önerin.
+Dokümanlardaki bilgilerimiz bazen tam olarak doğru olmayabilir. Sorun değil. Bu yüzden onları açık kaynaklı yapıyoruz! Bir wiki dokümanında değişiklik gerektiren bir şey bulursanız lütfen dokümanın alt bilgisine gidin (GitHub sayfasına bağlantı verir) ve PR aracılığıyla bir değişiklik önerin.
 
 #### ZecHub Wiki - düzeltilen bozuk bağlantı
 

@@ -32,7 +32,7 @@ ___
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
 
 - Website: https://github.com/firoorg/FiroDEX-Desktop
-- Beschreibung: Vertrauenslose dezentrale Swaps mittels Atomic Swaps mit FiroDEX!.
+- Beschreibung: Desktop-App für Atomic Swaps. Wird nicht mehr gepflegt: Firo hat das Repository FiroDEX-Desktop archiviert; die letzte Version ist 0.8.2-beta (Februar 2025).
 
 ___
 
@@ -118,3 +118,12 @@ ___
 
 - Website: https://zcashto.cash/
 - Beschreibung: Nicht-verwahrender ZEC-zu-Fiat-Auszahlungsservice über Peer. Sende abgeschirmte ZEC und erhalte Auszahlungen in alltäglichen Zahlungs-Apps wie Venmo, Cash App, Revolut, Zelle, Chime und Monzo in mehr als 100 Regionen. Kein CEX-Konto erforderlich; die Treuhand wird nach Nachweis der Fiat-Zahlung abgeschlossen.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Website: https://unpair.xyz
+- Beschreibung: Tausche beliebige Assets über den Shielded Pool von Zcash gegen andere. Wähle, wer die ZEC zwischen den beiden Schritten verwahrt: eine Einmal-Wallet in deinem Browser, der Server von Unpair oder deine eigene Zcash Wallet. Kein Konto. Open Source.

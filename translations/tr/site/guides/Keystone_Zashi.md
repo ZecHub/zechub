@@ -1,16 +1,44 @@
-# Keystone Zashi Kullanım Kılavuzu
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/Keystone_Zashi.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+</a>
 
-Twitter Rehberi:  => [Zashi x Keystone Donanım Cüzdanı Entegrasyonu Twitter Rehberi](https://x.com/zashi_app/status/1869793574880973144) 
+# Keystone Zodl (önceden Zashi) Kullanım Kılavuzu
 
-Bu entegrasyon, korumalı ZEC için soğuk depolamayı mümkün kılarak Zcash kullanılabilirliğinde önemli bir evrime işaret ediyor. Zcash topluluğu geçmişte diğer donanım cüzdanı platformlarıyla aksaklıklar yaşadı, ancak Keystone sınırları zorlamaya ve Electric Coin Company ile birlikte yenilik yapmaya istekli, iş birliğine açık bir ortak olarak öne çıktı. Keystone ekibi, çalışmanın kendi tarafını finanse etmek için bir ZCG hibesi aldı.
+> Korumalı ZEC varlıklarınızı soğuk depolamada tutun: Keystone donanım cüzdanını Zodl uygulamasıyla eşleştirin (önceden Zashi olarak biliniyordu, Şubat 2026'da yeniden markalandı) ve işlemleri QR koduyla imzalayın.
 
-## Keystone X Zashi Eğitimi
+## Kısaca
+
+* Keystone 3 Pro (veya Keystone 3), Cypherpunk ürün yazılımıyla Zodl için çevrimdışı imzalayıcı olarak çalışır; böylece korumalı ZEC varlıklar soğuk depolamada kalabilir.
+* NU7 ağ yükseltmesinden (5 Kasım 2026) bu yana Keystone cihazının Zcash işlemlerini imzalayabilmesi için **3.2.2 veya daha yeni** ürün yazılımı gerekir. Cihazı bu tarihten önce kurduysanız, bir sonraki gönderiminizden önce güncelleyin.
+* Başlamadan önce: pil seviyesi %20'nin üzerinde olmalı; ürün yazılımı güncellemeleri için USB kablosunu (veya FAT32 MicroSD kartını) ve telefonunuzda Zodl uygulamasını hazır bulundurun.
+* Cihazı önce Keystone web sitesinde doğrulayın. Bu, cihazın taşıma sırasında kurcalanmadığını kontrol eder.
+* Cüzdanı Keystone üzerinde oluşturun ve 24 kelimelik kurtarma ifadesini çevrimdışı olarak not edin. Bu ifade hiçbir zaman Zodl'a girilmez.
+* Bağlanmak için: Keystone üzerinde "..." > Yazılım Cüzdanını Bağla > Zodl seçeneklerine dokunun; ardından Zodl içinde Donanım Cüzdanını Bağla seçeneğine dokunup QR kodunu tarayın.
+* Zodl her işlemi oluşturur; siz işlemi onaylar ve QR kodlarını karşılıklı tarayarak Keystone ekranında imzalarsınız.
+
+## Temel Açıklama
+
+Donanım cüzdanı, harcama anahtarlarınızı internete hiç bağlanmayan ayrı bir cihazda tutar. Keystone çevrimdışı çalışır: telefonunuzla yalnızca QR kodları üzerinden iletişim kurar; Bluetooth veya USB kullanmaz.
+
+Bu düzende Zodl “izleme” tarafıdır. Zcash ağıyla eşitlenir, korumalı bakiyenizi gösterir ve işlemleri hazırlar. Keystone kurtarma ifadesini saklar ve işlemleri imzalar. Güvenliği ihlal edilmiş bir telefon bakiyenizi görebilir; ancak Keystone üzerinde onay verilmeden fonlarınızı hareket ettiremez.
+
+Ağ yükseltmesinden sonra telefon uygulamasını güncellemek yeterli olmaz: Keystone da belirli bir ağ yükseltmesi için imza atacak şekilde güncellenmelidir. NU7 5 Kasım 2026'da etkinleştirildikten sonra kullanıcılar, Keystone cihazlarının artık Zcash işlemlerini imzalayamadığını bildirdi ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Ürün yazılımı [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 Kasım 2026, Web3 ve Cypherpunk), cihazın Zcash kodunu NU7 sürüm kitaplıklarına taşıyarak bu sorunu giderdi. Cypherpunk ürün yazılımında ayrıca 3.1.4 sürümünden (Ekim 2026) bu yana Zcash korumalı adres doğrulaması bulunuyor: cihaz, birleşik bir adresin kendi cüzdanına ait olup olmadığını kontrol ediyor.
+
+Aşağıdaki adımlar, cihazı hazırlama, doğrulama, ürün yazılımını güncelleme, cüzdanı oluşturma ve Zodl'e bağlama süreçlerini kapsar.
+
+## Genel Bakış
+
+Twitter Kılavuzu:  => [Zodl (önceden Zashi) x Keystone Donanım Cüzdanı Entegrasyonu Twitter Kılavuzu](https://x.com/zashi_app/status/1869793574880973144) 
+
+Bu entegrasyon, korumalı ZEC varlıkların soğuk depolamada tutulmasını sağlayarak Zcash kullanım kolaylığında önemli bir gelişme sunuyor. Zcash topluluğu geçmişte diğer donanım cüzdanı platformlarında aksaklıklarla karşılaştı; ancak Keystone, sınırları zorlamak ve Electric Coin Company ile birlikte yenilik yapmak isteyen işbirlikçi bir ortak olarak öne çıktı. Keystone ekibi, kendi çalışmalarını desteklemek için ZCG hibesi aldı.
+
+## Keystone X Zodl Eğitimi
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/ktYf7josJKM"
-    title="Keystone X Zashi Tutorial"
+    title="Keystone X Zodl Eğitimi"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -19,59 +47,61 @@ Bu entegrasyon, korumalı ZEC için soğuk depolamayı mümkün kılarak Zcash k
     
 
 ## Hazırlık
-[Keystone 3 Pro veya Keystone 3'ünüzü Sipariş Edin ve Teslim Alın](https://keyst.one) 
+[Keystone 3 Pro veya Keystone 3 Sipariş Edin ve Teslim Alın](https://keyst.one) 
 
 Pil Seviyesi: Keystone cihazınızın pil seviyesinin %20'nin üzerinde olduğundan emin olun.
 
 USB Kablosu veya SD Kart:
 
-- Firmware güncellemesi için USB kablosu (dahil).
-- Yükseltmeler için Micro SD kart (1 TB'den küçük) (ayrıca satın alınır).
+- Ürün yazılımı güncellemesi için USB kablosu (kutuda bulunur).
+- Yükseltmeler için Micro SD kart (1 TB'dan küçük; ayrıca satın alınır).
 
-Doğrulama ve Firmware Güncellemesi için Keystone'un resmî web sitesine erişim.
+Doğrulama ve ürün yazılımı güncellemesi için Keystone'un resmi web sitesine erişim.
 
-Mobil cihazınızda Zashi uygulamasının kurulumu.
+Mobil cihazınıza Zodl uygulamasını kurun.
 
 ## [Adım Adım Kılavuz (Keystone Cihazı)](https://keyst.one/get-started) 
 
 
-**Dilinizi Seçin**
--Cihaz Doğrulaması (QR ile): Cihaz Doğrulaması, taşıma sırasında olası müdahaleleri tespit etmek, tedarik zinciri saldırılarını önlemek ve kurulu firmware'in güvenliğini sağlamak için kritik öneme sahiptir.
-  - Keystone web sitesindeki Cihaz Doğrulaması sayfasını ziyaret edin.
-  - Resmî web sitesinde QR Kodunu Tara seçeneğine tıklayın.
-  - Web sitesinde gösterilen QR kodunu taramak için Keystone kameranızı kullanın.
-  - Keystone ekranınızda bir doğrulama kodu görünecektir.
-  - Doğrulama sürecini tamamlamak için bu kodu web sitesine girin.
+**Dil Seçimi**
 
-- **Firmware Güncellemesi:**
-  - MicroSD kart ile güncelleme
-    - Keystone cüzdanınızın en az %20 pil şarjına sahip olduğundan emin olun.
+- **Cihaz Doğrulama (QR ile):** Cihaz doğrulaması, taşıma sırasında olası müdahaleleri tespit etmek, tedarik zinciri saldırılarını önlemek ve yüklü ürün yazılımının güvenliğini sağlamak açısından kritik öneme sahiptir.
+  - Keystone web sitesindeki Cihaz Doğrulama sayfasını ziyaret edin.
+  - Resmi web sitesinde QR Kodunu Tara'ya tıklayın.
+  - Web sitesinde gösterilen QR kodunu taramak için Keystone kamerasını kullanın.
+  - Keystone ekranında bir doğrulama kodu görünür.
+  - Doğrulama işlemini tamamlamak için bu kodu web sitesine girin.
+
+- **Ürün Yazılımı Güncellemesi:**
+  - Zcash için 3.2.2 veya daha yeni bir sürümü yükleyin. Eski ürün yazılımları, NU7'den bu yana işlemleri imzalayamıyor (yukarıya bakın).
+  - MicroSD kartıyla güncelleme
+    - Keystone cüzdanınızın pilinin en az %20 dolu olduğundan emin olun.
     - SD kartı bilgisayarınıza takın ve FAT32 olarak biçimlendirin.
-    - En güncel Cypherpunk firmware sürümünü [Keystone Firmware Güncelleme sayfasından](https://keyst.one/firmware) indirin ve keystone3.bin dosyasını MicroSD kartınızın kök dizinine kaydedin.
-    - Firmware yüklü SD kartı Keystone cüzdanınıza yerleştirin.
-    - Keystone cüzdanınızda "Upgrade" seçeneğine erişin, ardından güncelleme sürecini başlatmak için ekrandaki talimatları izleyin.
-  - **USB Kablosu ile Güncelleme**
-    - Firmware sürümünüz 1.0.4'ün altındaysa, USB güncellemelerine geçmeden önce ilk güncellemeyi bir MicroSD kart kullanarak yapmanız gerekir.
-    - Keystone cüzdanınızın en az %20 pil şarjına sahip olduğundan emin olun.
-    - via USB seçeneğine dokunun ve USB kablosunu kullanarak Keystone cüzdanınızı bilgisayarınıza bağlayın. Keystone cüzdanınıza USB erişimi vermek için [Approve] seçeneğine dokunun; aksi takdirde yalnızca şarja izin verebilir.
-    - Bilgisayarınızın web tarayıcısını açın ve [Keystone Firmware Güncelleme sayfasına](https://keyst.one/firmware) gidin
-    - Güncelleme sayfasında Install Update düğmesine tıklayın ve en güncel firmware'i yüklemek için verilen talimatları izleyin.
-- **Cüzdan Oluşturun:**
+    - En yeni Cypherpunk ürün yazılımı sürümünü [Keystone Ürün Yazılımı Güncellemesi sayfasından](https://keyst.one/firmware) indirin ve keystone3.bin dosyasını MicroSD kartınızın kök dizinine kaydedin.
+    - Ürün yazılımının bulunduğu SD kartı Keystone cüzdanınıza takın.
+    - Keystone cüzdanınızdaki “Yükselt” seçeneğine gidin ve güncelleme işlemini başlatmak için ekrandaki talimatları izleyin.
+  - **USB Kablosuyla Güncelleme**
+    - Ürün yazılımı sürümünüz 1.0.4'ün altındaysa, USB güncellemelerine geçmeden önce MicroSD kartıyla ilk güncellemeyi yapmanız gerekir.
+    - Keystone cüzdanınızın pilinin en az %20 dolu olduğundan emin olun.
+    - USB üzerinden seçeneğine dokunun ve USB kablosuyla Keystone cüzdanınızı bilgisayarınıza bağlayın. [Onayla] seçeneğine dokunarak Keystone cüzdanınıza USB erişim izni verin; aksi takdirde cihaz yalnızca şarj etmeye izin verebilir.
+    - Bilgisayarınızın web tarayıcısını açıp [Keystone Ürün Yazılımı Güncellemesi sayfasına](https://keyst.one/firmware) gidin.
+    - Güncelleme sayfasında Güncellemeyi Yükle düğmesine tıklayın ve en yeni ürün yazılımını yüklemek için verilen talimatları izleyin.
+- **Cüzdan Oluşturma:**
     - Güvenli Parola: Cüzdanınızı korumak için güçlü bir PIN veya parola seçin.
-    - Cüzdanınıza İsim Verin (İsteğe Bağlı): Kolay tanınması için isteğe bağlı olarak cüzdanınıza bir ad verin veya bu adımı atlayın.
-    - İlk kez bir cüzdan kuruyorsanız Create New Wallet seçeneğini seçin.
-    - Cihazınız 24 kelimelik bir seed phrase oluşturacaktır.
-    - Bu seed phrase'i yazın ve güvenli bir şekilde saklayın.
-    - Ekranda gösterildiği şekilde kelimeleri doğru sırayla doğrulayarak seed phrase'i onaylayın.
-- **Zashi + Keystone Cüzdanını Bağlayın:**
-    - Keystone cihazında: Ana sayfada … öğesine dokunun
-    - Connect Software Wallet seçeneğine dokunun ve Zashi'yi seçin. Zashi'ye bağlantı için QR kodu görünecektir.
-    - Zashi Uygulamasında: zashi açılır menüsüne dokunun (ekranın sol üstü)
-    - Connect Hardware Wallet seçeneğine dokunun
-    - Ready to Scan seçeneğine dokunun
-    - Keystone Cihazında gösterilen QR kodunu tarayın
-    - Zashi Uygulamasında: Gösterilen hesaba dokunarak Keystone Cüzdan Hesabını onaylayın
-    - Ekranın altındaki Connect seçeneğine dokunun
+    - Cüzdanınıza Ad Verin (İsteğe Bağlı): Kolayca tanıyabilmek için cüzdanınıza isteğe bağlı olarak bir ad verin veya bu adımı atlayın.
+    - İlk kez cüzdan kuruyorsanız Yeni Cüzdan Oluştur'u seçin.
+    - Cihazınız 24 kelimelik bir kurtarma ifadesi oluşturur.
+    - Bu kurtarma ifadesini not edip güvenli bir yerde saklayın.
+    - Ekranda gösterilen kelimeleri doğru sırayla doğrulayarak kurtarma ifadesini onaylayın.
+- **Zodl + Keystone Cüzdanını Bağlama:**
+    - Keystone cihazında: Ana sayfada … seçeneğine dokunun.
+    - Yazılım Cüzdanını Bağla'ya dokunup Zodl seçeneğini seçin. Zodl ile bağlantı için QR kodu görünür.
+    - Zodl uygulamasında: Zodl açılır menüsüne (ekranın sol üstünde) dokunun.
+    - Donanım Cüzdanını Bağla'ya dokunun.
+    - Taramaya Hazır'a dokunun.
+    - Keystone cihazında gösterilen QR kodunu tarayın.
+    - Zodl uygulamasında: Görüntülenen hesaba dokunarak Keystone cüzdan hesabını onaylayın.
+    - Ekranın altındaki Bağlan'a dokunun.
 
 
 ## Ek Yardım
@@ -80,7 +110,7 @@ Mobil cihazınızda Zashi uygulamasının kurulumu.
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Jr6LqtD1W0s"
-    title="Connect Keystone Hardware Wallet to Zashi"
+    title="Keystone Donanım Cüzdanını Zodl'e Bağlama"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -92,7 +122,7 @@ Mobil cihazınızda Zashi uygulamasının kurulumu.
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/t_OHb1KqrRg"
-    title="Sign an Outgoing Transaction with Keystone"
+    title="Giden Bir İşlemi Keystone ile İmzalama"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

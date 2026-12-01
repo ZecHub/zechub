@@ -1,16 +1,44 @@
-# Keystone Zashi User Guide
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/Keystone_Zashi.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
 
-Twitter Guide:  => [Zashi x Keystone Hardware Wallet Integration Twitter Guide](https://x.com/zashi_app/status/1869793574880973144) 
+# Keystone Zodl (formerly Zashi) User Guide
+
+> Keep shielded ZEC in cold storage: pair a Keystone hardware wallet with the Zodl app (formerly Zashi, rebranded in February 2026) and sign transactions by QR code.
+
+## TL;DR
+
+* Keystone 3 Pro (or Keystone 3) with the Cypherpunk firmware works as an air-gapped signer for Zodl, so shielded ZEC can stay in cold storage.
+* Since the NU7 upgrade (5 November 2026), the Keystone needs firmware **3.2.2 or later** to sign Zcash transactions. If you set it up before then, update the device before your next send.
+* Before you start: battery above 20%, the USB cable (or a FAT32 MicroSD card) for firmware updates, and the Zodl app on your phone.
+* Verify the device on Keystone's website first. This checks that it was not tampered with in transit.
+* Create the wallet on the Keystone and write down the 24-word seed phrase offline. It never goes into Zodl.
+* Connect: on Keystone tap "..." > Connect Software Wallet > Zodl, then in Zodl tap Connect Hardware Wallet and scan the QR.
+* Zodl builds each transaction; you approve and sign it on the Keystone screen by scanning QR codes back and forth.
+
+## Core Explanation
+
+A hardware wallet keeps your spending keys on a separate device that never touches the internet. Keystone is air-gapped: it talks to your phone only through QR codes, not Bluetooth or USB.
+
+In this setup Zodl is the "watch" side. It syncs with the Zcash network, shows your shielded balance and prepares transactions. The Keystone holds the seed phrase and signs. A compromised phone can see your balance, but it cannot move funds without approval on the Keystone.
+
+Updating the phone app is not enough after a network upgrade: the Keystone signs for a specific upgrade too. After NU7 activated on 5 November 2026, users reported that their Keystone could no longer sign Zcash transactions ([keystone3-firmware#2325](https://github.com/KeystoneHQ/keystone3-firmware/issues/2325)). Firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 November 2026, Web3 and Cypherpunk) fixed this by moving the device's Zcash code to the NU7 release libraries. The Cypherpunk firmware has also had Zcash shielded address verification since 3.1.4 (October 2026): the device checks whether a unified address belongs to its own wallet.
+
+The steps below cover preparing the device, verifying it, updating the firmware, creating the wallet and connecting it to Zodl.
+
+## Overview
+
+Twitter Guide:  => [Zodl (formerly Zashi) x Keystone Hardware Wallet Integration Twitter Guide](https://x.com/zashi_app/status/1869793574880973144) 
 
 This integration marks a significant evolution in Zcash usability by enabling cold storage of shielded ZEC. The Zcash community has faced setbacks with other hardware wallet platforms in the past, but Keystone emerged as a collaborative partner willing to push boundaries and innovate alongside the Electric Coin Company. The Keystone team received a ZCG grant to fuel their side of the work.
 
-## Keystone X Zashi Tutorial
+## Keystone X Zodl Tutorial
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/ktYf7josJKM"
-    title="Keystone X Zashi Tutorial"
+    title="Keystone X Zodl Tutorial"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -30,13 +58,14 @@ USB Cable or SD Card:
 
 Access to Keystones official website for Verification and Firmware Update.
 
-Zashi app setup on your mobile device.
+Zodl app setup on your mobile device.
 
 ## [Step by Step Guide(Keystone Device)](https://keyst.one/get-started) 
 
 
 **Choose Your Language**
--Device Verification(via QR): Device Verification is crucial to detect potential contamination during transportation, prevent supply chain attacks, and ensure the safety of installed firmware.
+
+- **Device Verification (via QR):** Device Verification is crucial to detect potential contamination during transportation, prevent supply chain attacks, and ensure the safety of installed firmware.
   - Visit the Device Verification page on the Keystone website.
   - Click on Scan QR Code on the official website.
   - Use your Keystone camera to scan the QR code shown on the website.
@@ -44,6 +73,7 @@ Zashi app setup on your mobile device.
   - Enter this code on the website to complete the verification process.
 
 - **Firmware Update:**
+  - For Zcash, install 3.2.2 or later. Older firmware can't sign transactions since NU7 (see above).
   - Update via MicroSD card
     - Make sure your Keystone wallet has at least 20% battery charge.
     - Insert the SD card into your computer and format it as FAT32.
@@ -63,14 +93,14 @@ Zashi app setup on your mobile device.
     - Your device will generate a 24 word seed phrase.
     - Write down this seed phrase and store it securely.
     - Confirm the seed phrase by verifying the words in the correct order as displayed on the screen.
-- **Connect Zashi + Keystone Wallet:**
+- **Connect Zodl + Keystone Wallet:**
     - On the Keystone device: Tap … on the main page
-    - Tap Connect Software Wallet and choose Zashi. The QR code for connection to Zashi will appear.
-    - In Zashi App: Tap zashi dropdown (top left of screen)
+    - Tap Connect Software Wallet and choose Zodl. The QR code for connection to Zodl will appear.
+    - In Zodl App: Tap Zodl dropdown (top left of screen)
     - Tap Connect Hardware Wallet
     - Tap Ready to Scan
     - Scan the QR displayed on Keystone Device
-    - In Zashi App: Confirm Keystone Wallet Account by tapping displayed account
+    - In Zodl App: Confirm Keystone Wallet Account by tapping displayed account
     - Tap Connect on bottom of screen
 
 
@@ -80,7 +110,7 @@ Zashi app setup on your mobile device.
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Jr6LqtD1W0s"
-    title="Connect Keystone Hardware Wallet to Zashi"
+    title="Connect Keystone Hardware Wallet to Zodl"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

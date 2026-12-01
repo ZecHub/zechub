@@ -4,65 +4,89 @@
 
 # Sprout
 
-> Zcash, 28 Ekim 2016'da Sprout shielded pool ile başlatıldı.
+> Zcash, 28 Ekim 2016'da Sprout korumalı havuzuyla kullanıma sunuldu.
 
-> **Uyarı:** NU7 etkinleştiğinde Sprout havuzunda hâlâ bulunan ZEC harcanamaz hâle getirir (ana ağ etkinleştirme yüksekliği 3.543.405, hedef tarih 5 Kasım 2026; bkz. [ZIP 259](https://zips.z.cash/zip-0259)). Sprout fonlarınız varsa [Fonların kurtarılması](../using-zcash/recovering-funds) bölümünü okuyun ve önce bunları taşıyın.
+> **Uyarı:** NU7, 6 Kasım 2026'da (UTC; bkz. [ZIP 259](https://zips.z.cash/zip-0259)) 3.543.405 blok yüksekliğinde ana ağda etkinleştirildi. O tarihten bu yana, Sprout havuzunda kalan ZEC harcanamaz; çünkü 4. sürüm işlemler artık geçerli değildir (ZIP 2003). Kurtarma seçeneklerinin arka planı için [Fonları Kurtarma](../using-zcash/recovering-funds) sayfasını okuyun.
 
-Buradan çıkaracağınız ana fikir: Sprout, Zcash'in başladığı yerdir; özel, doğrulanabilir paranın canlı bir blok zincirinde ilk kez çalıştığı andır.
+## Kısaca
 
-Sprout, Zcash ağının orijinal başlangıcıdır; daha sonraki bir [ağ yükseltmesi](../start-here/network-upgrades) değildir. 28 Ekim 2016'da genesis bloğunda canlıya geçti. Sprout'u tanımlayan numaralı bir ZIP yoktur: ZIP süreci daha sonra Overwinter ile başladı, bu yüzden Sprout, orijinal Zcash Protocol Specification ve üzerine inşa edildiği Zerocash yapısı tarafından tanımlanır. Zooko Wilcox liderliğindeki [Electric Coin Company](../zcash-organizations/electric-coin-company) (o zamanki adıyla Zerocoin Electric Coin Company) bunu geliştirdi ve kullanıma sundu. Sprout, ilk pratik zk-SNARK shielded işlemlerini ve orijinal shielded pool'u tanıttı; böylece insanlar ZEC göndereni, alıcısı ve miktarı gizliyken gönderebilirken ağ da bakiyelerin toplamının tuttuğunu kontrol etmeye devam edebildi. İsim, ekibin büyümesini beklediği genç, filizlenen bir zinciri simgeliyordu.
+* Sprout, 28 Ekim 2016'da başlangıç bloğundan bu yana canlı olan Zcash'i başlattı.
+* İlk pratik zk-SNARK korumalı işlemleri (shielded transactions) sundu: Gönderen, alıcı ve tutar gizli kalır ve ağ işlemi doğrulayabilir.
+* Açık parametreleri (public parameters), herhangi bir katılımcının gizli parçasını yok etmesi hâlinde güvenli kalan altı kişilik bir kurulum olan Ceremony'den geldi.
+* Sprout, sonraki her ağ yükseltmesi (network upgrade) için temel oluşturur. ZIP 200, kurallarını konsensüs (consensus) dal kimliği 0 olarak etiketler.
+* NU7'ten beri, Sprout havuzunda kalan ZEC harcanamaz. Paralar yakılmadı. Bkz. [Fonların geri alınması](/using-zcash/recovering-funds).
 
-Bu neden önemlidir? Sprout'tan önceki her açık blok zinciri ödemelerinizi gözler önüne seriyordu: herkes kimin kime ne kadar ödediğini görebiliyordu. Sprout, bu ayrıntıları gizleyip aynı zamanda kimsenin hile yapmadığını kanıtlayan ilk canlı, izinsiz ağdı. Bu, sıradan finansal mahremiyet için önemlidir; yani nakitte ya da başkasının okuyamadığı bir banka ekstresinde beklediğiniz türden mahremiyet. Ayrıca güçlü zincir üstü gizliliğin yalnızca kâğıt üzerindeki bir tasarımın ötesinde, pratikte çalışabileceğini de kanıtladı. Bunu mümkün kılan trusted-setup Ceremony, daha sonraki kriptografi çalışmaları için bir referans noktası oldu ve Sprout ile sunulan yavaş, bellek açısından ağır ispat sistemi, ekibi iki yıl sonra Sapling'i geliştirmeye iten şeyin tam olarak kendisiydi.
+## Temel Açıklama
 
-## İlk shielded pool
+Öğrenecekleriniz: Zcash'ın başladığı yer Sprout'tır; özel ve doğrulanabilir paranın canlı bir blokzincirde çalıştığı ilk örnektir.
 
-Sprout iki tür adres oluşturdu. Transparent adresler (t-addresses) Bitcoin gibi çalışır; ayrıntılar herkese açık defterde görünür. Shielded adresler (z-addresses) fonları Sprout [shielded pool](../using-zcash/shielded-pools) içine gönderir; burada gönderen, alıcı ve miktar gizli kalır. İşin püf noktası [zk-SNARKs](../zcash-tech/zk-snarks) yani bir işlemin ayrıntıların hiçbirini açıklamadan, çift harcama olmadığını ve bakiyelerin tuttuğunu gösteren sıfır bilgi ispatlarıdır. Sprout, bunun canlı bir kripto para sisteminde üretim ortamında ilk kez çalıştırılmasıydı.
+Sprout, Zcash ağının daha sonraki bir [ağ yükseltmesi](../start-here/network-upgrades) değil, ilk kez kullanıma sunulmasıdır. 28 Ekim 2016'da başlangıç bloğuyla birlikte yayına girdi. Numaralandırılmış hiçbir ZIP, Sprout'ı tanımlamaz: ZIP süreci daha sonra Overwinter ile başladı; bu nedenle Sprout, ilk Zcash Protokol Belirtimi ve üzerine inşa edildiği Zerocash yapısıyla tanımlanır. Zooko Wilcox liderliğindeki [Electric Coin Company](../zcash-organizations/electric-coin-company) (o zamanlar Zerocoin Electric Coin Company), sistemi geliştirip kullanıma sundu. Sprout, ilk pratik zk-SNARK korumalı işlemleri ve özgün korumalı havuzu tanıttı; böylece ağ bakiyelerin tutarlı olduğunu doğrulamaya devam ederken kişiler, gönderen, alıcı ve tutar gizli kalacak şekilde ZEC gönderebildi. İsim, ekibin büyümesini beklediği genç ve filizlenen bir Zincir'e işaret ediyordu.
 
-![Transparent işlemler göndereni, alıcıyı ve miktarı açığa çıkarırken, Sprout shielded işlemleri üçünü de gizler ama yine de doğrulanabilir kalır](/content-images/sprout-shielded-vs-transparent-61d3b1980c.webp)
+Bunun önemi. Sprout'dan önceki her açık blokzincir ödemelerinizi herkesin görebileceği şekilde sergiliyordu: herkes kimin kime ne kadar ödediğini görebilirdi. Sprout, bu ayrıntıları gizleyip yine de kimsenin hile yapmadığını kanıtlayan ilk canlı, izin gerektirmeyen ağdı. Bu, nakitten ya da başkalarının okuyamadığı bir banka ekstresinden beklediğiniz türden olağan finansal gizlilik için önemlidir. Ayrıca güçlü zincir üstü gizliliğin, kâğıt üzerindeki bir tasarımın ötesinde, pratikte işe yarayabileceğini de kanıtladı. Bunu mümkün kılan güvene dayalı kurulum Seremonisi, sonraki kriptografi çalışmaları için bir referans noktası hâline geldi; Sprout ile birlikte sunulan yavaş ve bellek yoğun kanıtlama sistemi ise ekibi tam da iki yıl sonra Sapling'ı geliştirmeye itti.
 
-## Ceremony
+### İlk korumalı havuz [First shielded pool]
 
-Sprout'taki zk-SNARKs için bir dizi açık parametre gerekiyordu ve bunların güvenli biçimde üretilmesi Ceremony adı verilen tek seferlik bir kurulum gerektiriyordu. Birbirinden uzak, ayrı konumlardaki altı katılımcı, toxic waste denilen gizli birer parça üretti. Eğer biri bu parçaların tamamını yeniden bir araya getirebilseydi, yoktan ZEC üretebilirdi. Tasarım bu riski basit bir kurala dönüştürdü: en az bir katılımcı kendi parçasını yok ettiği sürece tam sır hiçbir zaman yeniden oluşturulamazdı, böylece sahte ZEC üretmek imkânsız kalırdı. Kamuya açık olarak adı bilinen katılımcılar arasında Zooko Wilcox, Andrew Miller, Peter Van Valkenburgh, Peter Todd ve NCC Group'tan Derek Hinch bulunur. Bir katılımcı anonim kalmayı seçti.
+Sprout iki tür adres oluşturdu. Şeffaf adresler (t-adresleri), ayrıntıların herkese açık defterde görülebildiği Bitcoin gibi çalışır. Korumalı adresler (z-adresleri), fonları gönderenin, alıcının ve tutarın gizli kaldığı Sprout [korumalı havuz](../using-zcash/shielded-pools) içine gönderir. Bunun yöntemi [zk-SNARKs](../zcash-tech/zk-snarks): Bir işlemin geçerli olduğunu, çift harcama olmadığını ve bakiyelerin tutarlı olduğunu, hiçbir ayrıntıyı açığa çıkarmadan gösteren sıfır bilgi kanıtlarıdır. Sprout, bunun canlı bir kripto para üzerinde üretim ortamında çalıştığı ilk örnekti.
 
-![Ceremony: altı katılımcı özel parçalar üretir, ardından toxic waste'i yok eder ve geriye yalnızca herkese açık Sprout parametreleri kalır](/content-images/sprout-ceremony-flow-ae16f6282a.webp)
+![Şeffaf işlemler göndereni, alıcıyı ve tutarı açığa çıkarırken Sprout korumalı işlemleri üçünü de gizler ancak doğrulanabilir kalır](/content-images/sprout-shielded-vs-transparent-61d3b1980c.webp)
 
-## Köken
+### Tören
 
-Sprout, sonraki her değişikliğin üzerine inşa edildiği temel çizgidir. Overwinter ile ağ yükseltme mekanizması geldiğinde, orijinal kuralları consensus branch id 0 olarak etiketledi; bu basitçe henüz hiçbir yükseltmenin uygulanmadığı anlamına gelir. O zamandan beri gelen her şey (Overwinter, Sapling, Blossom, Heartwood, Canopy, NU5, NU6 ve sonrası) Sprout'un başlattığı zincirin üzerine oturur. Başlangıç, 28 Ekim'deki bir genesis için Ağustos 2016'da duyuruldu, Ceremony önceki haftalarda gerçekleştirildi ve genesis bloğunun sabit kodlanmış zaman damgası 28 Ekim 2016, 07:56 UTC olarak okunur.
+Sprout içindeki zk-SNARKs bir dizi açık parametreye ihtiyaç duyuyordu ve bunları güvenli biçimde oluşturmak, Seremoni adı verilen tek seferlik bir kurulum gerektiriyordu. Birbirinden uzakta ve ayrı konumlarda bulunan altı katılımcının her biri, zehirli atık adı verilen gizli bir parça oluşturdu. Herhangi biri tüm parçaları yeniden bir araya getirebilseydi, yoktan ZEC oluşturabilirdi. Tasarım, bu riski basit bir kurala dönüştürdü: Katılımcılardan en az biri kendi parçasını yok ettiği sürece, gizli anahtarın tamamı asla yeniden oluşturulamazdı; böylece sahtecilik imkânsız kalıyordu. Adları kamuya açıklanan katılımcılar arasında Zooko Wilcox, Andrew Miller, Peter Van Valkenburgh, Peter Todd ve NCC Group'tan Derek Hinch bulunuyor. Bir katılımcı anonim kalmayı tercih etti.
 
-![Ağustos 2016 duyurusundan parametre Ceremony'sine ve 28 Ekim 2016'daki Sprout başlangıcına uzanan zaman çizelgesi](/content-images/sprout-timeline-348766352a.webp)
+![Seremoni: altı katılımcı gizli parçalar oluşturur, ardından zehirli atığı yok eder; geriye yalnızca Sprout'ın açık parametreleri kalır](/content-images/sprout-ceremony-flow-ae16f6282a.webp)
 
-## Sözlük
+### Kökeni
 
-| Terim | Düz anlamı |
+Sprout, daha sonraki her değişikliğin üzerine inşa edildiği temeldir. Ağ yükseltmesi mekanizması Overwinter ile geldiğinde, özgün kuralları konsensüs dalı kimliği 0 olarak etiketledi; bu, henüz hiçbir yükseltmenin uygulanmadığı anlamına gelir. O zamandan beri her şey (Overwinter, Sapling, Blossom, Heartwood, Canopy, NU5, NU6 ve sonrası) Sprout'ın başlattığı Zincir üzerinde yer alır. Lansman, 28 Ekim'deki genesis blok için Ağustos 2016'da duyuruldu; Seremoni önceki haftalarda gerçekleştirildi ve genesis bloğunun sabit kodlanmış zaman damgası 28 Ekim 2016, 07:56 UTC olarak belirtilmiştir.
+
+![Ağustos 2016 duyurusundan parametre Seremonisi üzerinden 28 Ekim 2016 Sprout lansmanına kadar zaman çizelgesi](/content-images/sprout-timeline-348766352a.webp)
+
+## Görsel / Analoji
+
+Sprout cam duvarlı ilk postane gibi çalışır. Herkes mektupların girip çıktığını izleyebilir ve herkes her pulun ücretinin ödendiğini kontrol edebilir. Hiç kimse zarfların üzerindeki isimleri okuyamaz veya içindekileri göremez.
+
+Seremoni, altı parçaya kesilip farklı şehirlerdeki altı kişiye verilen bir ana pul kalıbı gibi çalışır. İş bittiğinde her kişi kendi parçasını eritir. Tek bir parça bile kaybolursa, hiç kimse kalıbı yeniden oluşturup sahte pullar basamaz.
+
+## Yaygın Hatalar
+
+- **Sprout'ı bir ağ yükseltmesi (network upgrade) olarak adlandırmak.** Sprout, lansmanın kendisidir. 0. bloktan (block) bu yana aktiftir, dolayısıyla etkinleştirme yüksekliği yoktur.
+- **Bir Sprout ZIP aramak.** ZIP süreci daha sonra Overwinter ile başladı. Sprout, Zcash Protokol Spesifikasyonu ve Zerocash yapısıyla açıklanır.
+- **Altı Ceremony katılımcısının tümüne güvenmeniz gerektiğini düşünmek.** Kendi parçasını yok eden tek bir dürüst katılımcı, sahte ZEC oluşturulmasını engellemeye yeterlidir.
+- **Cüzdanınızın bugün Sprout havuzunu kullandığını varsaymak.** Çoğu cüzdan, Sapling ile başlayan daha yeni korumalı havuzları kullanır.
+- **NU7 sonrasında Sprout içinden ZEC çıkarmayı beklemek.** Sürüm 4 işlemler artık geçerli değildir; bu nedenle Sprout fonları mevcut ağda harcanamaz.
+
+## Sözlükçe
+
+| Terim | Sade dille anlamı |
 |---|---|
-| zk-SNARK | Göndereni, alıcıyı veya miktarı açıklamadan bir işlemin geçerli olduğunu gösteren bir sıfır bilgi ispatı |
-| Shielded pool | Zcash'in miktarların ve tarafların gizlendiği özel tarafı. Sprout pool ilk olandı |
-| z-address and t-address | z-address shielded'dır ve ayrıntıları gizli tutar. t-address transparent'tır ve ayrıntıları herkese açık defterde gösterir |
-| The Ceremony | Sprout'un herkese açık parametrelerini üreten ve ardından toxic waste'i ortadan kaldıran 2016 tarihli çok taraflı kurulum |
-| Toxic waste | ZEC'in sahte şekilde üretilememesi için yok edilmesi gereken Ceremony'deki gizli anahtar parçaları |
-| Consensus branch id 0 | Sprout kurallarının etiketi; herhangi bir ağ yükseltmesinden önceki temel durumu ifade eder |
+| zk-SNARK | Göndereni, alıcıyı veya tutarı açığa çıkarmadan bir işlemin geçerli olduğunu gösteren sıfır bilgi kanıtı |
+| Shielded pool | Tutarların ve tarafların gizli olduğu Zcash'ın özel bölümü. Sprout havuzu ilkti |
+| z-address and t-address | z-adresi korumalıdır ve ayrıntıları gizli tutar. t-adresi şeffaftır ve ayrıntıları herkese açık defterde gösterir |
+| The Ceremony | Sprout'ın açık parametrelerini oluşturup ardından zehirli atığı ortadan kaldıran 2016'daki çok taraflı kurulum |
+| Toxic waste | ZEC'ın taklit edilememesi için yok edilmesi gereken Seremoni'deki gizli anahtar parçaları |
+| Consensus branch id 0 | Sprout'ın kuralları için kullanılan etiket; herhangi bir ağ yükseltmesinden önceki temel sürümü ifade eder |
 
 ## SSS
 
-Sprout bugün benim ZEC'imi ya da gizliliğimi değiştiriyor mu? Hayır. Sprout tarihtir; ZEC'inizin üzerinde yaşadığı zinciri başlatan açılıştır. Bugünkü coin'leriniz ve gizliliğiniz, Sprout hakkında yapmanız gereken bir şeye değil, şu anda kullandığınız cüzdana ve shielded pool'a bağlıdır.
+Sprout benim ZEC’ımı ya da bugün gizliliğimi değiştirir mi? Hayır. Sprout tarihtir; ZEC’ınızın üzerinde bulunduğu Zincir’i başlatan lansmandır. Bugünkü coinleriniz ve gizliliğiniz, Sprout hakkında yapmanız gereken herhangi bir şeye değil, şu anda kullandığınız cüzdana ve korumalı havuza bağlıdır.
 
-Sprout için neden bir ZIP numarası yok? ZIP süreci daha sonra, Overwinter yükseltmesiyle başladı. Sprout, dayandığı Zcash Protocol Specification ve Zerocash yapısı tarafından tanımlanan orijinal başlangıçtır. ZIP 200, Sprout'tan yalnızca geriye dönük olarak, herhangi bir yükseltmeden önceki temel çizgi olan consensus branch id 0 şeklinde söz eder.
+ZIP için neden Sprout numarası yok? ZIP süreci, Overwinter ağ yükseltmesiyle (network upgrade) daha sonra başladı. Sprout, Zcash Protokol Spesifikasyonu ve temel aldığı Zerocash yapısında açıklanan ilk lansmandır. ZIP 200, Sprout'dan yalnızca geriye dönük olarak, herhangi bir yükseltmeden önceki temel çizgi olan konsensüs dal kimliği 0 şeklinde bahseder.
 
-Ceremony'deki altı kişiye güvenmem gerekiyor muydu? Kurulum, yalnızca birinin dürüst olması yeterli olacak şekilde tasarlanmıştı. Her biri gizli bir parça tuttu ve tek bir katılımcı bile kendi parçasını yok ettiği sürece tam sır yeniden oluşturulamaz, kimse de sahte ZEC üretemezdi. Beş katılımcı kamuya açık olarak adlandırıldı ve biri anonim kaldı.
+Törendeki altı kişiye güvenmem gerekli miydi? Kurulum, yalnızca birinin dürüst olması yeterli olacak şekilde tasarlanmıştı. Her biri gizli bir parça tutuyordu ve tek bir katılımcı bile kendi parçasını yok ettiği sürece, tam sır asla yeniden oluşturulamaz ve hiç kimse ZEC sahteleyemezdi. Beş katılımcının adı kamuoyuna açıklandı ve biri anonim kaldı.
 
-Sprout pool şu anda cüzdanımın kullandığı pool mu? Muhtemelen değil. Sprout ilk shielded pool'du, ancak Sapling gibi sonraki yükseltmeler daha hızlı bir shielded tasarım sundu ve bugün çoğu cüzdan daha yeni pool'ları kullanıyor. Sprout hâlâ önemlidir çünkü özel, doğrulanabilir işlemlerin canlı bir ağda çalışabileceğini kanıtlayan çalışma oydu.
+Sprout havuzu, cüzdanımın bugün kullandığı havuz mu? Muhtemelen değil. Sprout ilk korumalı havuzdu; ancak Sapling gibi sonraki yükseltmeler daha hızlı bir korumalı tasarım getirdi ve günümüzde çoğu cüzdan daha yeni havuzları kullanıyor. Sprout, özel ve doğrulanabilir işlemlerin canlı bir ağda çalışabileceğini kanıtlayan çalışma olarak önemini koruyor.
 
-Sprout'u Bitcoin'den farklı kılan neydi? Bitcoin, her ödemeyi miktarların ve adreslerin görünür olduğu herkese açık bir deftere koyar. Sprout, göndereni, alıcıyı ve miktarı gizleyen ama yine de ağın işlemin geçerli olduğunu doğrulamasına izin veren shielded işlemler ekledi. Transparent adresleri de korudu; yani iki tarz da aynı zincirde birlikte yaşar.
+Sprout'ı Bitcoin'den farklı kılan neydi? Bitcoin her ödemeyi, tutarların ve adreslerin görülebildiği herkese açık bir deftere yazar. Sprout, göndereni, alıcıyı ve tutarı gizleyen, ancak yine de ağın işlemin geçerli olduğunu doğrulamasına olanak tanıyan korumalı işlemler ekledi. Şeffaf adresleri de korudu; böylece her iki yöntem de aynı Zincir'de yer alıyor.
 
-## Bilginizi test edin
+## Bilginizi sınayın
 
-Sprout'a sık sık etkinleştirme yüksekliği olan bir ağ yükseltmesi denir. Bu neden tam olarak doğru değildir?
+Sprout genellikle etkinleştirme yüksekliği olan bir ağ yükseltmesi olarak anılır. Bu neden tam olarak doğru değildir?
 
 <details>
-<summary>Cevap</summary>
+<summary>Yanıt</summary>
 
-Sprout, daha sonraki bir yükseltme değil, Zcash'in orijinal başlangıcıdır. 28 Ekim 2016'da genesis bloğundan (blok 0) beri aktiftir, dolayısıyla işaret edilecek bir etkinleştirme yüksekliği yoktur. Ağ yükseltme mekanizması daha sonra geldi ve Sprout kurallarını consensus branch id 0, yani herhangi bir yükseltmeden önceki temel çizgi olarak etiketledi.
+Sprout, Zcash'in daha sonraki bir yükseltmesi değil, özgün lansmanıdır. 28 Ekim 2016'daki başlangıç bloğundan (genesis block) (blok 0) beri aktiftir; dolayısıyla işaret edilebilecek bir etkinleştirme yüksekliği yoktur. Ağ yükseltmesi (network upgrade) mekanizması daha sonra geldi ve Sprout'in kurallarını, herhangi bir yükseltmeden önceki temel çizgi olan konsensüs (consensus) dal kimliği 0 olarak etiketledi.
 </details>
 
 ### Kaynaklar
@@ -71,21 +95,30 @@ Sprout, daha sonraki bir yükseltme değil, Zcash'in orijinal başlangıcıdır.
 
 [Zcash ağ yükseltmeleri](https://z.cash/upgrade/)
 
-[Electric Coin Company: Zcash Sprout başlangıcı](https://electriccoin.co/blog/zcash-sprout-launch/)
+[Electric Coin Company: Zcash Sprout lansmanı](https://electriccoin.co/blog/zcash-sprout-launch/)
 
-[Electric Coin Company: Ceremony'nin Tasarımı](https://electriccoin.co/blog/the-design-of-the-ceremony/)
+[Electric Coin Company: Seremoni'nin Tasarımı](https://electriccoin.co/blog/the-design-of-the-ceremony/)
 
-### Ayrıca bakınız
+### Ayrıca bkz.
 
-[Shielded Pools](../using-zcash/shielded-pools)
+[Korumalı Havuzlar](../using-zcash/shielded-pools)
 
 [zk-SNARKs](../zcash-tech/zk-snarks)
 
 [Zcash Ağ Yükseltmeleri](../start-here/network-upgrades)
 
-[ZEC ve Zcash nedir](../start-here/what-is-zec-and-zcash)
+[ZEC nedir ve Zcash](../start-here/what-is-zec-and-zcash)
 
 [Electric Coin Company](../zcash-organizations/electric-coin-company)
+
+## İlgili Sayfalar
+
+- [Overwinter](/zcash-tech/overwinter): Sprout sonrasındaki ilk ağ yükseltmesi (network upgrade).
+- [Sapling](/zcash-tech/sapling): Sprout sonrasında gelen daha hızlı korumalı (shielded) tasarım.
+- [zk-SNARKs](/zcash-tech/zk-snarks): Sprout işlemlerini (transactions) gizli ve doğrulanabilir kılan kanıtlar (proofs).
+- [Korumalı Havuzlar](/using-zcash/shielded-pools): Sprout havuzunun (pool) günümüzde kullanılan havuzlarla nasıl karşılaştırıldığı.
+- [NU7](/zcash-tech/nu7): Sprout havuzundan harcamayı sonlandıran ağ yükseltmesi.
+- [Fonların Kurtarılması](/using-zcash/recovering-funds): Eski bakiyelere yönelik seçenekler hakkında bilgi.
 
 ---
 

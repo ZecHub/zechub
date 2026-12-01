@@ -6,7 +6,7 @@
 # ZecHubとは何ですか？
 ---
 
-ZecHubは、Zcashのための分散型教育ハブです。[ZecHub](http://zechub.xyz)の目標は、コミュニティのメンバーが協力して、Zcashエコシステムを支援するコンテンツを作成、検証、促進できる教育プラットフォームを提供することです。これをいくつかの仕組みを通じて実現しています。
+ZecHubは、Zcashのための分散型教育ハブです。[ZecHub](https://zechub.wiki)の目標は、コミュニティのメンバーが協力して、Zcashエコシステムを支援するコンテンツを作成、検証、促進できる教育プラットフォームを提供することです。これをいくつかの仕組みを通じて実現しています。
 
 1. [チュートリアル](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Wikiドキュメント](https://zechub.wiki/)

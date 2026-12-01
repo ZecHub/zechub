@@ -64,7 +64,7 @@ Kielelezo 2: Chati inayoonyesha bwawa la Orchard hadi 29 Oktoba 2025, kabla ya I
 
 <br/>
 
-Bwawa la Faragha la Orchard liliamilishwa tarehe 31 Mei 2022 kama sehemu ya uboreshaji wa mtandao wa NU5. Orchard ilianzisha itifaki mpya ya faragha iliyoondoa hitaji la usanidi unaoaminika [trusted setup] na ikawa bwawa kuu la faragha linalotumiwa na Unified Addresses (UAs).
+Bwawa la Faragha la Orchard liliamilishwa tarehe 31 Mei 2022 kama sehemu ya uboreshaji wa mtandao wa NU5. Orchard ilianzisha [itifaki mpya ya faragha](/zcash-tech/orchard) iliyoondoa hitaji la usanidi unaoaminika na ikawa bwawa kuu la faragha linalotumiwa na Unified Addresses (UAs).
 
 Orchard iliboresha kwa kiasi kikubwa urahisi wa matumizi, ufanisi, na faragha kwa kupunguza uvujaji wa metadata ya miamala na kuanzisha modeli ya miamala inayonyumbulika zaidi inayotegemea Actions badala ya pembejeo na matokeo ya jadi ya faragha.
 
@@ -90,7 +90,7 @@ Zcash Sapling huwawezesha watumiaji kutekeleza miamala ya faragha katika sekunde
 
 Kuficha muamala huimarisha faragha, na kufanya isiwezekane kwa wahusika wengine kuunganisha miamala na kubaini kiasi cha ZEC kinachohamishwa. Sapling pia huboresha urahisi wa matumizi kwa kupunguza mahitaji ya kihesabu ya kutengeneza miamala ya faragha, na hivyo kuifanya ipatikane zaidi kwa watumiaji.
 
-Anwani za pochi ya Sapling huanza kwa "zs" na hili linaweza kuonekana katika Pochi zote za Faragha za Zcash zinazoungwa mkono (Zkool, Pochi ya Zingo, Nighthawk n.k.) ambazo zina anwani za Sapling zilizojengewa ndani. Zcash Sapling inawakilisha maendeleo makubwa ya kiteknolojia katika faragha na ufanisi wa miamala, jambo linalofanya Zcash kuwa sarafu ya kidijitali ya vitendo na yenye ufanisi kwa watumiaji wanaothamini faragha na usalama.
+Anwani za pochi ya Sapling huanza kwa “zs” na hili linaweza kuonekana katika Pochi zote za Faragha za Zcash zinazoungwa mkono (Zkool, Pochi ya Zingo n.k.) ambazo zina anwani za Sapling zilizojengewa ndani. Zcash Sapling inawakilisha maendeleo makubwa ya kiteknolojia katika faragha na ufanisi wa miamala, jambo linalofanya Zcash kuwa sarafu ya kidijitali ya vitendo na yenye ufanisi kwa watumiaji wanaothamini faragha na usalama.
 
 ____
 

@@ -32,7 +32,7 @@ ___
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
 
 - ウェブサイト: https://github.com/firoorg/FiroDEX-Desktop
-- 説明: FiroDEX!によるアトミックスワップを用いた、信頼不要の分散型スワップです。
+- 説明: アトミックスワップ用のデスクトップアプリです。現在はメンテナンスされていません。FiroがFiroDEX-Desktopリポジトリをアーカイブしており、最終リリースは0.8.2-beta（2025年2月）です。
 
 ___
 
@@ -118,3 +118,12 @@ ___
 
 - ウェブサイト: https://zcashto.cash/
 - 説明: Peerを介した、非カストディアルのZECから法定通貨への現金化です。シールドされた（shielded）ZECを送信し、100以上の地域でVenmo、Cash App、Revolut、Zelle、Chime、Monzoなどの日常的な支払いアプリで払い出しを受け取れます。CEXアカウントは不要です。エスクローは、法定通貨の支払いのCorrected from 証明 per reviewer request.後に完了します。
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- ウェブサイト: https://unpair.xyz
+- 説明: Zcashのシールドされたプールを通じて、任意の資産を別の資産にスワップできます。2つのホップ間でZECを保持する主体を選択できます: ブラウザ内の使い捨てウォレット、Unpairのサーバー、またはご自身のZcashウォレットです。アカウントは不要です。オープンソースです。

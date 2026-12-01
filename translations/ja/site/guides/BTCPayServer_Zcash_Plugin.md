@@ -1,912 +1,280 @@
-# BTCPay Server と Zcash サポート：完全なインストールおよび統合ガイド
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/BTCPayServer_Zcash_Plugin.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
 
-BTCPay Server を使用すると、オンラインビジネスは仲介者やカストディアンを介さずに、暗号資産による支払いを直接受け取れます。このガイドでは、Zcash のシールドされた支払いをネイティブにサポートする BTCPay Server の完全なセットアップ手順を説明します。
+# BTCPay ServerをZcashサポートとともに利用する方法：完全なインストールおよび統合ガイド
 
-> このドキュメントでは、BTCPay Server インスタンスへの Zcash の統合に焦点を当てます。  
-> **フルノード（Zebra）** と **lightwalletd ベースのセットアップ** の両方をサポートします。
+BTCPay Serverでは、加盟店が請求書を作成し、管理下にあるウォレットへ直接ZECを受け取れます。Zcashプラグインは、ビューイングキーを通じて各ストアを個別の受取アカウントに接続するため、支出に必要な鍵を保持せずに支払いを検出できます。
 
----
+このガイドでは、**2026年11月30日**にリリースされた**Zcashプラグイン 2.0.0**と、公式のDockerデプロイメントを扱います。バージョン2.0では、複数のストアウォレット、ZkoolGraphQLバックエンド、およびメンプール通知が追加されています。宣言されている最小BTCPay Serverバージョンは**2.3.7**です。[リリースノート](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0)および[プラグイン要件](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/ZCashPlugin.cs)を参照してください。
+
+> 古いプラグインですでにZECを受け入れていますか？プラグインまたはウォレットサービスを変更する前に、[既存ストアのアップグレード](#upgrading-an-existing-store)を読んでください。以前のグローバルウォレットは、独立したストアウォレットへ自動変換されません。
+
+<a id="table-of-contents"></a>
 
 ## 目次
 
-- [BTCPay Server と Zcash を使用する理由](#why-use-btcpay-server-with-zcash)
-- [BTCPay Server の仕組み](#how-btcpay-server-works)
-- [資金はどこに保管されますか？秘密鍵は誰が管理しますか？](#where-are-funds-stored-who-controls-the-private-keys)
-- [Zcash を受け取るための BTCPay Server のセットアップ方法](#how-to-set-up-btcpay-server-for-accepting-zcash)
-  - [Zcash サポートを備えた BTCPay Server のデプロイ](#deploying-btcpay-server-with-zcash-support)
-  - [独自の Zcash フルノード（Zebra + lightwalletd）の実行](#running-your-own-zcash-full-node)
-  - [外部 lightwalletd ノードへの接続（カスタム設定）](#connecting-to-an-external-lightwalletd-node)
-  - [Cloudflare Tunnel を使用した自宅での BTCPay Server のホスティング](#hosting-btcpay-server-at-home-with-cloudflare-tunnel)
-- [BTCPay Server ウェブインターフェースでの Zcash プラグインの設定](#configuring-the-zcash-plugin-in-the-btcpay-server-web-interface)
-- [ウェブサイトへの BTCPay Server の統合](#integrating-btcpay-server-with-your-website)
-  - [API 統合](#api-integration)
-    - [API キーの生成](#generating-an-api-key)
-    - [例：API 経由での請求書作成](#example-creating-an-invoice-via-api)
-    - [Webhook のセットアップ](#setting-up-a-webhook-optional)
-  - [CMS 統合](#cms-integration)
-  - [支払いボタンまたは Iframe](#payment-button-or-iframe-no-cms-or-api-needed)
-- [結論](#conclusion)
-- [リソース](#resources)
+- [プライバシーと資金の管理](#privacy-and-control-of-funds)
+- [BTCPay ServerをZcashでインストールする](#installing-btcpay-server-with-zcash)
+- [lightwalletd接続を選択する](#choosing-a-lightwalletd-connection)
+- [ストアウォレットを接続する](#connecting-a-store-wallet)
+- [既存ストアをアップグレードする](#upgrading-an-existing-store)
+- [支払いをテストする](#testing-a-payment)
+- [ウェブサイトを接続する](#connecting-your-website)
+- [自宅でホスティングする](#hosting-at-home)
+- [ドキュメント](#documentation)
 
+<a id="why-use-btcpay-server-with-zcash"></a>
 
----
+## プライバシーと資金の管理
 
-## BTCPay Server と Zcash を使用する理由
+完全にシールドされた（shielded）Zcash支払いは、送信者、受取人、および送金額を公開ブロックチェーンの観測者から隠します。トランザクション（transaction）は引き続きブロックチェーン上に存在し、手数料（fee）などの情報は公開されたままです。公開型（transparent）アドレスを伴う支払いでは、その公開型側の情報が露出します。[Zcashトランザクションの構造](https://zodl.com/anatomy-of-zcash/)を参照してください。
 
-オンラインコマースで暗号資産を受け入れるケースは増えています。高速で、グローバルに利用でき、銀行なしで機能します。これは販売者と顧客の双方にとって有益です。しかし、多くの人が見落としている重要な点があります。
+シールド化しても、顧客が店舗へ提供する情報は除去されません。加盟店は注文と支払いの詳細を引き続き把握し、チェックアウトサーバーおよびそのウェブトラフィックを処理するサービスも独自の可視性を持ちます。支払いデータだけでなく、顧客記録も保護してください。
 
-注文時、顧客は通常、氏名、配送先住所、電話番号などの個人情報を提供します。Bitcoin、Ethereum、または Ethereum や Tron 上のステーブルコインなど、パブリックなブロックチェーンを使用して支払いを行う場合、トランザクションは恒久的に分析可能な状態で公開されます。
+<a id="how-btcpay-server-works"></a>
 
-注文内容を知らなくても、誰でも次のことができます。
+プラグイン2.0では、支払いの経路は次のとおりです。
 
-- いつ、いくら支払われたかを確認できます。  
-- 資金の送信元と送金先を追跡できます。  
-- 相関点が少しでもあれば（たとえば、漏洩したメールアドレスや配送先名）、暗号資産アドレスを実在の人物に結び付けられます。  
+1. ウェブサイトがBTCPay Serverに請求書の作成を依頼します。
+2. プラグインが、ストアの監視専用Zkoolアカウントから受取アドレスを要求します。
+3. Zkoolが、公開またはセルフホスト型の`lightwalletd`サービスから提供されるZcashデータをスキャンします。
+4. BTCPayが支払いを追跡し、確認設定に従って請求書を更新します。
+5. ウェブサイトが通知を受信するか、APIを通じて請求書を確認します。
 
-これは、1回の購入によって顧客の金融履歴全体が明らかになる可能性があることを意味します。
+<a id="where-are-funds-stored-who-controls-the-private-keys"></a>
 
-逆方向にも同じことが当てはまります。販売者のアドレスが一度でもオンチェーンに現れた場合、その販売者は情報公開のリスクにさらされます。競合他社や第三者の観測者は、支払い量、サプライヤーの活動、事業フローの構造を追跡できます。
+支出用ウォレットとそのシードフレーズ（seed phrase）は、サーバーから分離して保管してください。BTCPayには**統合Full Viewing Key（UFVK）**のみをインポートします。ビューイングキー（viewing key）はウォレット情報を明らかにしますが、支出を承認することはできません。ただし依然として機密です。これを取得した人は、そのキーが対象とする活動を調べられます。
 
-### BTCPay Server と Zcash の組み合わせで、この問題を解決できます。
+各ストアには、それぞれ異なるZcashアカウントが必要です。複数のストアでホストのZkoolサービスを共有できますが、ホスト管理者はそれらの支払い情報を確認できます。これは共有サービス内でストアアカウントを分離するものであり、サーバー運営者から秘匿するものではありません。[プラグインREADME](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration)では、この構成を説明しています。
 
+支出鍵（spending key）をサーバーから隔離すると、盗まれたビューイングキーで既存資金が支出されることを防げます。ただし、チェックアウトが侵害されても無害になるわけではありません。ウェブサイトを制御する攻撃者は、今後の顧客に表示するアドレスを置き換えられる可能性があります。
 
-BTCPay Server は、暗号資産による支払いを受け取るための無料かつ分散型システムです。  
-支払い仲介業者ではなく、資金を保有しません。すべての支払いは販売者のウォレット（Wallet）に直接送られます。  
-これは個人用ウォレットでも、組織内のマルチシグ設定でも構いません。
+<a id="how-to-set-up-btcpay-server-for-accepting-zcash"></a>
+<a id="deploying-btcpay-server-with-zcash-support"></a>
+<a id="preparing-your-server"></a>
 
-サーバーは次のような調整作業を処理します。
+## BTCPay ServerをZcashでインストールする
 
-- 各注文に固有のアドレスを生成します。  
-- 支払いを受信した時点を追跡し、注文に関連付けます。  
-- 領収書と通知を発行します。  
-- 顧客向けの支払いインターフェースを提供します。  
+### ホストを準備する
 
-すべてはストア所有者の管理下で実行され、第三者サービスに依存しません。
+サポート対象のLinuxホスト、管理者シェルアクセス、ドメイン、およびBTCPayのデータベースとウォレットデータ用の永続ストレージを用意してください。プラグインと互換性のある最新のBTCPayリリースを使用してください。以下の公開HTTPS構成では、ドメインをホストに向け、BTCPayのポートおよびファイアウォール要件に従ってください。オペレーティングシステムの前提条件とDockerのインストールについては、[公式Dockerデプロイメント手順](https://docs.btcpayserver.org/Docker/installation/)に従ってください。
 
-Zcash は、ゼロ知識proof に基づいて構築された暗号資産です。完全にプライベートなトランザクションモデルをサポートします。  
-シールドされたアドレス（以下、単に「アドレス」と呼びます）を使用する場合、送信者、受信者、トランザクション金額はブロックチェーン上に公開されません。
+デフォルトのZcash構成では、公開`lightwalletd`サービスを使用し、完全なZcashノードをダウンロードしません。独自のZebraノードを実行するには、大幅に多くのメモリとディスク容量が必要です。そのホストのサイジングには、最新の[Zebra要件](https://zebra.zfnd.org/user/requirements.html)を使用してください。
 
-オンラインストアにとって、これは次のことを意味します。
+### 新しいサーバーをインストールする
 
-- 購入者は金融履歴を公開せずに支払いを完了できます。  
-- 販売者は、アドレス、販売量、またはトランザクション構造を公開せずに支払いを受け取れます。  
-- 外部の観測者は、支払いを注文や顧客データに関連付けることができません。  
+BTCPayのDocker手順で説明されている管理者シェルで、以下を実行してください。`btcpay.example.com`は自身のドメインに置き換えてください。
 
-### 実例
-
-ユーザーが注文を行い、支払い方法として Bitcoin または USDT を選択します。  
-ウェブサイトは支払いアドレスを生成し、金額を表示します。  
-支払いが行われると、このアドレスはブロックチェーンに記録され、公開されます。  
-攻撃者は、1件の注文をアドレスに結び付けるだけで、そのトランザクション履歴全体を長期的に把握できます。
-
-では、Zcash で同じ状況を考えてみましょう。  
-BTCPay Server はシールドされたアドレスを生成します。購入者は支払いを送信します。  
-ブロックチェーンの観点では、何も起こりません。分析できる公開データは存在しません。  
-サーバーは確認を受け取り、それを注文に関連付け、プロセスを完了します。
-
-外部の人には、何も起きていないように見えます。  
-すべてのロジックはストアと顧客の間にとどまります。そうあるべきです。
-
-このソリューションは、自動化や使いやすさを損ないません。  
-他の暗号資産の場合と同様に機能しますが、データ漏洩のリスクはありません。
-
-
-
-## BTCPay Server の仕組み
-
-BTCPay Server は、eコマースプラットフォームとブロックチェーンの間で支払い処理を行うブリッジとして機能します。フローは次のとおりです。
-
-1. 顧客がウェブサイトで注文します（例：WooCommerce、Magento、または BTCPay 統合を備えた任意のプラットフォーム）。
-
-2. ストアが BTCPay Server に支払い請求書を要求します。サーバーは、以下を含む固有の請求書を生成します。
-   - 注文金額
-   - カウントダウンタイマー
-   - デフォルトで Orchard（シールドされた）レシーバーを含む Zcash Unified Address（UA）（例：`u1...`）
-
-3. 顧客が支払いページを確認し、提供されたアドレスに ZEC を送信します。
-
-4. BTCPay Server はブロックチェーンを監視し、支払いについて次の項目を確認します。
-   - 期待される金額
-   - 受信アドレス
-   - 請求書のタイムスタンプ
-
-5. トランザクションが検出および確認されると、BTCPay がストアに通知します。
-
-6. 顧客は支払い確認を受け取ります。必要に応じて、サーバーはメールで領収書を送信できます。
-
-このプロセス全体は、仲介者やカストディアンなしで**自動的に**行われます。  
-BTCPay Server は**資金を保有しません**。注文システムを安全かつプライベートにブロックチェーンへ接続するだけです。
-## 資金はどこに保管されますか？秘密鍵は誰が管理しますか？
-
-BTCPay Server はウォレットでは**なく**、秘密鍵を**必要としません**。  
-すべての資金は販売者のウォレットに**直接**送られます。セキュリティは、**ビューイングキー（viewing key）ベースのアーキテクチャ**を使用することで確保されます。
-
-### 仕組み
-
-- **ウォレット（Wallet）は事前に作成されます。**  
-  商人は、ビューイングキー（viewing key）に対応したZcashウォレットを使用します。たとえば、[Zkool](https://github.com/hhanh00/zkool2/)または[Zingo!ウォレット](https://zingolabs.org/)です。  
-  完全なリストは[ZecHub.wiki](https://zechub.wiki/wallets)で確認できます。
-
-- **BTCPay Server はビューイングキーを介して接続します。**  
-  ビューイングキーは**読み取り専用キー**です。受信した支払いを検出し、新しい受信アドレスを生成できますが、  
-  資金を使用することはできません。サーバーはシードフレーズ（seed phrase）や秘密鍵を保管しません。
-
-- **ブロックチェーンデータには `lightwalletd` サーバーを通じてアクセスします。**  
-  `https://zec.rocks` のようなパブリックノードを使用することも、完全な自己主権のために独自の `Zebra + lightwalletd` スタックを実行することもできます。
-
-- **各注文には固有のアドレスが割り当てられます。**  
-  ビューイングキーにより、サーバーは請求書ごとに新しい Zcash シールドされたアドレスを導出でき、  
-  安全な支払い追跡を可能にし、アドレスの再利用を防止します。
-
-- **資金に対する完全な管理権は保持されます。**  
-  サーバーが侵害されても、誰もあなたの資金を盗めません。公開される可能性があるのは支払いメタデータだけです。
-
-この設計では、**インフラストラクチャ**と**資産管理**が分離されています。  
-資金を危険にさらすことなく、BTCPay Server を更新、移行、または再インストールできます。
-
-## Zcash を受け取るための BTCPay Server のセットアップ方法
-
-前のセクションでは、BTCPay Server が Zcash と連携する仕組みと、プライバシーを保護する支払いにとってそれが重要である理由を説明しました。ここからは実際の作業に移ります。
-
-正確なセットアップは、いくつかの要因によって異なります。
-
-- すでに BTCPay Server インスタンスをお持ちですか？
-- パブリック lightwalletd を使用しますか、それとも独自のフルノードを実行しますか？
-- サーバーは VPS 上で実行しますか、それとも自宅で実行しますか？
-
-この章では、最小限のセットアップから完全に自己主権的なデプロイまで、現在利用可能なすべての構成シナリオを扱います。
-
-以下について説明します。
-
-- フルノード（Zebra）を含め、VPS 上でゼロからすべてをデプロイする方法
-- **Cloudflare Tunnel** を使用して IP アドレスを隠したまま、自宅で BTCPay Server を実行する方法
-- BTCPay Server ウェブインターフェース内で Zcash サポートを有効化および設定する方法
-- ウェブサイトまたはオンラインストアに BTCPay を統合する方法
-
-
-## Zcash サポートを備えた BTCPay Server のデプロイ
-
-実際のセットアップに進みましょう。このセクションでは、新しい VPS 上に、または既存のインスタンスへ ZEC サポートを追加して、Zcash サポート付きの BTCPay Server をインストールします。
-
-すでに BTCPay Server を実行している場合（たとえば BTC や Lightning 用）、すべてを再インストールする必要はありません。ZEC プラグインを有効化するだけです。
-
-パブリック `lightwalletd` ノードを使用する最小限のセットアップから、独自のフルノードを使用する完全に自己主権的なインストールまで、さまざまな構成を説明します。  
-最適な選択肢は、サーバーの場所と、外部インフラストラクチャからどの程度独立したいかによって異なります。
-
-> 公式プラグインドキュメント：  
-> [https://github.com/btcpay-zcash/btcpayserver-zcash-plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
->
-> **警告：インスタンスごとに 1 つのウォレット：**  
-> Zcash プラグインは、BTCPay インスタンス内の**すべてのストア**で**1 つの共有ウォレット**を使用します。  
-> 1 つのインスタンスで複数の独立したストアをホストする場合、それらは同じ Zcash ウォレットを共有します。  
-> 厳格なウォレット分離が必要な場合は、別々のインスタンスを使用してください。
-
----
-
-### 推奨 VPS 構成
-
-インストール前に、以下を用意してください。
-
-- **Ubuntu 22.04+** を搭載した VPS
-- DNS 経由でサーバーの IP アドレスを指すドメイン名
-- `git`、`docker`、および `docker-compose` がインストールされていること
-- サーバーへの SSH アクセス
-
----
-
-## サーバーの準備（非表示部分）
-
-<details>
-  <summary>クリックして展開</summary>
-
-Zcash サポート付きで BTCPay Server をデプロイするには、以下が必要です。
-
-### 1. Ubuntu 22.04 以降を搭載した VPS
-
-**Ubuntu Server 22.04 LTS** の最小インストールを使用することを推奨します。  
-専用 IP アドレスを提供する任意の VPS プロバイダーを使用できます。  
-
-**最小要件**：  
-- CPU コア 2 個  
-- RAM 4 GB  
-- ディスク容量 40 GB  
-
-このセットアップは、Zcash に lightwalletd を使用する場合に十分です。  
-**フル Zcash ノード**を実行する場合は、**少なくとも 300 GB** の空きディスク容量が必要です。
-
----
-
-### 2. サーバーを指すドメイン名
-
-DNS プロバイダーのダッシュボードで、VPS の IP アドレスを指すサブドメイン用の `A` レコード  
-（例：`btcpay.example.com`）を作成します。  
-
-このドメインは、ブラウザから BTCPay Server にアクセスするため、  
-および Let's Encrypt を通じて**無料の SSL 証明書**を自動生成するために使用されます。
-
----
-
-### 3. サーバーへの SSH アクセス
-
-BTCPay Server をインストールするには、SSH 経由で VPS に接続する必要があります。  
-ターミナルから以下を実行します。
-
-`ssh root@YOUR_SERVER_IP`
-
-macOS、Linux、または Windows 上の WSL を使用している場合、SSH はすでにターミナルで利用できます。
-通常の Windows では、**PuTTY** のような SSH クライアントを使用してください。
-
----
-
-### 4. Git、Docker、および Docker Compose のインストール
-
-SSH 経由で接続したら、システムパッケージを更新し、必要なコンポーネントをインストールします。
-
-```
-sudo apt update && sudo apt upgrade -y
-sudo apt install git curl docker.io docker-compose-plugin -y
-sudo systemctl enable docker
-```
-
-> Ubuntu 22.04 以降では、APT の `docker-compose` は非推奨です。
-> 推奨パッケージは `docker-compose-plugin` で、`docker compose` コマンドを提供します（ダッシュではなくスペースである点に注意してください）。
-
-これで、サーバー環境は BTCPay Server をインストールする準備が整いました。
-
-</details>
-
----
-
-### ステップ 1：リポジトリをクローンする
-
-作業ディレクトリを作成し、BTCPay Server Docker デプロイをダウンロードします。
-
-```
-mkdir BTCPayServer
-cd BTCPayServer
+```bash
+mkdir -p ~/BTCPayServer
+cd ~/BTCPayServer
 git clone https://github.com/btcpayserver/btcpayserver-docker
 cd btcpayserver-docker
-```
 
----
-
-### ステップ 2：環境変数をエクスポートする
-
-`btcpay.example.com` を実際のドメインに置き換えます。
-
-```
 export BTCPAY_HOST="btcpay.example.com"
 export NBITCOIN_NETWORK="mainnet"
-export BTCPAYGEN_CRYPTO1="btc"
-export BTCPAYGEN_CRYPTO2="zec"
-export BTCPAYGEN_REVERSEPROXY="nginx"
+export BTCPAYGEN_CRYPTO1="zec"
 export BTCPAYGEN_LIGHTNING="none"
-```
+export BTCPAYGEN_REVERSEPROXY="nginx"
 
-> 後で Monero または Litecoin を追加する予定がある場合は、今ここで含めることができます。
-
-```
-export BTCPAYGEN_CRYPTO3="ltc"
-export BTCPAYGEN_CRYPTO4="xmr"
-```
-
-適切な変数をエクスポートしてセットアップスクリプトを再実行すれば、いつでも新しいコインを追加できます。
-
-`. ./btcpay-setup.sh -i`
-
-このガイドでは、**Zcash のみ**に焦点を当てます。
-
----
-
-### ステップ 3：インストーラーを実行する
-
-セットアップスクリプトを実行して、サーバーをビルドおよび起動します。
-
-`. ./btcpay-setup.sh -i`
-
-スクリプトは依存関係をインストールし、`docker-compose.yml` を生成し、サービスを起動して、`systemd` を設定します。
-所要時間は約 5 分です。
-
-完了すると、BTCPay Server インスタンスは次の場所で利用できます。
-
-`https://btcpay.example.com`
-
-> 既存のインストールを変更する場合（たとえば ZEC を追加する場合）は、新しい設定でサーバーを停止して再起動してください。
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-btcpay-down.sh
 . ./btcpay-setup.sh -i
 ```
 
-次に、BTCPay Server ウェブインターフェースで Zcash を設定するため、次のセクションに進んでください。
+この例ではZECを有効にします。Bitcoinも受け入れるには、セットアップを実行する前に`export BTCPAYGEN_CRYPTO2="btc"`を実行し、追加ノードのためのリソースを確保してください。既存のインストールでは、有効な通貨やその他の設定を維持してください。未使用の`BTCPAYGEN_CRYPTO`スロットにZECを追加します。
 
-## 自身の Zcash フルノードを実行する
+**公式`btcpayserver/btcpayserver-docker`リポジトリ**を使用してください。現在の[Zcashフラグメント](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml)は、ZkoolGraphQLを実行します。`btcpay-zcash`フォークの`feat/zec`ブランチを使用する古い手順は、以前のウォレットバックエンドを説明しています。
 
-公開 `lightwalletd` ノードに依存したくない場合は、同じサーバーに lightwalletd とともに独自のフル Zcash ノードをデプロイできます。  
-これにより、**完全な自律性**が得られます。外部依存も信頼も必要ありません。
+HTTPSアドレスを開き、最初のアカウントを速やかに登録してください。そのアカウントがサーバー管理者になります。ストアを作成し、**Plugins → Plugin Directory**を開いて**Zcash**をインストールします。[プラグインディレクトリエントリ](https://plugin-builder.btcpayserver.org/public/plugins/zcash-plugin)に記載されているとおり、選択したパッケージが**2.0.0**であることを確認し、求められたらBTCPayを再起動してください。**Plugins → Installed Plugins**で結果を確認します。
 
----
+### ウォレットサービスを確認する
 
-### ステップ1: 十分なディスク容量を確保する
+現在のDockerフラグメントは、以下のBTCPay設定を提供します。
 
-フル Zcash ノード（Zebra + lightwalletd）は、現在 **300 GB以上** のディスク容量を必要とし、その容量は増え続けています。
-
-内訳:
-
-- Zebra ブロックチェーン（Blockchain）データベース: 約260〜270 GB
-- lightwalletd インデックス作成: 約15〜20 GB
-
-#### 推奨ストレージ:
-
-- サーバーを Zcash 支払いのみに使用する場合は **400 GB以上**
-- サーバーで BTCPay Server、PostgreSQL、Nginx なども実行する場合は **800 GB以上**
-
-> 特にデータを定期的にプルーニングする予定がない場合は、容量 **1 TB** のSSD/NVMeディスクを使用するのが理想的です。
-
----
-
-### ステップ2: 環境変数を設定する
-
-フルノード構成を有効にするには、以下を環境設定に追加します。
-
+```text
+BTCPAY_ZEC_WALLET_BACKEND_TYPE=ZkoolGraphQL
+BTCPAY_ZEC_WALLET_GRAPHQL_URI=http://zkool_graphql:8000/graphql
 ```
+
+GraphQLエンドポイントは、公開チェックアウトエンドポイントではなくウォレット管理サービスです。デフォルトのフラグメントでは、Dockerネットワーク内の認証なしアクセスを許可し、ポート8000をホストへ公開しません。アクセスは信頼できるサービスに限定してください。専用の受取データベースを使用し、支出用ウォレットサービスを接続しないでください。
+
+別管理のJWT認証済みZkoolサービスについては、プラグインが`BTCPAY_ZEC_WALLET_GRAPHQL_TOKEN`をサポートしています。接続を保護し、[構成リファレンス](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration)で説明されているとおりにトークンの有効期限を管理してください。
+
+## lightwalletd接続を選択する
+
+### デフォルトの公開サービスを使用する
+
+標準の`zcash`フラグメントは、`--lwd-url https://zec.rocks:443`を使用してZkoolを開始します。追加のフラグメントは不要です。可用性と同期は、自身のホストだけでなく、そのサービスにも依存します。
+
+<a id="connecting-to-an-external-lightwalletd-node"></a>
+
+### 別のサービスに接続する
+
+カスタマイズする前に、現在のZcashフラグメントをコピーしてください。
+
+```bash
+cd ~/BTCPayServer/btcpayserver-docker
+cp docker-compose-generator/docker-fragments/zcash.yml \
+   docker-compose-generator/docker-fragments/zcash-external.custom.yml
+```
+
+`zcash-external.custom.yml`で、`--lwd-url`の直後にあるURLを、選択した`lightwalletd`エンドポイントへ変更してください。Zkoolサービス、ボリューム、およびBTCPayのGraphQL設定はファイル内に保持してください。公開ネットワーク経由の接続ではTLSを使用してください。
+
+それ以外にカスタマイズしていないデプロイメントでは、以下で選択します。
+
+```bash
+export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash;zcash-fullnode"
+export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-external.custom"
+. ./btcpay-setup.sh -i
+```
+
+すでに他のオプションのフラグメントを使用している場合は、それらをセミコロン区切りのリストに保持し、競合するZcash選択を削除してください。`ZCASH_LIGHTWALLETD`という名前の`.env`エントリは、現在のフラグメントではエンドポイントを変更しません。
+
+<a id="running-your-own-zcash-full-node"></a>
+
+### 独自のノードを実行する
+
+公式デプロイメントには、Zebra、`lightwalletd`、およびZkoolを含む[Zcashフルノード（full node）フラグメント](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml)も含まれます。有効にする前に、現在のイメージ、リソース要件、および構成を確認してください。他のオプションのフラグメントがない構成では、以下で選択します。
+
+```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash"
 export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-fullnode"
-```
-
-これにより `zcash-fullnode` フラグメントが含まれ、BTCPay Server 内で `zebrad` と `lightwalletd` の両方が起動されます。
-
----
-
-### ステップ3: インストーラーを再実行する
-
-`. ./btcpay-setup.sh -i`
-
-スクリプトは以下を実行します。
-
-* Zebra および lightwalletd 用の Docker イメージをダウンロードします
-* BTCPayスタック内にサービスをセットアップします
-* Zcash プラグインを**ローカルの** `lightwalletd` インスタンスにリンクします
-
-> **ブロックチェーン全体の同期には数日かかる場合があります**。特に低リソースのVPSサーバーではそうなります。
-> 同期が完了するまで、シールドされた（Shielded）支払いは利用できません。
-
-
-## 外部 lightwalletd ノードへの接続
-
-ほとんどの場合、完全な自律性は必要ありません。また、加盟店はフル Zcash ノードの実行に時間やディスク容量を費やしたくない場合があります。  
-デフォルトでは、BTCPay Server は公開 `lightwalletd` ノードに接続し、ブロックチェーン全体をダウンロードせずにシールドされた支払いを処理します。
-
-デフォルトのエンドポイントは次のとおりです。
-
-`https://zec.rocks:443`
-
-ただし、BTCPay Server を設定して、次のような**任意の外部 `lightwalletd` ノード**に接続できます。
-
-`https://lightwalletd.example:443`
-
-このセクションでは、**カスタム Docker フラグメント**を使用する方法を説明します。
-
-> すべての環境変数を含む完全な構成例は、[plugin repository](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml) で確認できます。  
-> 以下の手順では、最小限の動作するセットアップを示します。
-
----
-
-### ステップ1: カスタム Docker フラグメントを作成する
-
-BTCPayServerプロジェクトディレクトリで、カスタムフラグメントファイルを作成します。
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-mkdir -p docker-compose-generator/docker-fragments
-nano docker-compose-generator/docker-fragments/zcash-lightwalletd.custom.yml
-```
-
-以下の内容を追加します。
-
-```
-exclusive:
-- zcash
-```
-
-`exclusive` ディレクティブにより、同じラベル（この場合は `zcash`）を持つフラグメントは一度に1つだけ有効にできます。
-これにより構成の競合を防ぎます。たとえば、`zcash-fullnode` フラグメントと、このカスタム外部 `lightwalletd` フラグメントを同時に実行することはできません。
-これを `exclusive: zcash` としてマークすると、BTCPay Server はデフォルトの `zcash-fullnode` コンテナと内部 `lightwalletd` コンテナを自動的に無効化し、独自の外部ノードに接続できるようにします。
-
----
-
-### ステップ2: 環境変数を設定する
-
-ターミナルで次を実行します。
-
-```
-export BTCPAYGEN_EXCLUDE_FRAGMENTS="$BTCPAYGEN_EXCLUDE_FRAGMENTS;zcash"
-export BTCPAYGEN_ADDITIONAL_FRAGMENTS="$BTCPAYGEN_ADDITIONAL_FRAGMENTS;zcash-lightwalletd.custom"
-```
-
----
-
-### ステップ3: 外部ノードのアドレスを定義する
-
-`.env` ファイルを開きます。
-
-`nano .env`
-
-以下の行を追加し、URLを選択したエンドポイントに置き換えます。
-
-`ZCASH_LIGHTWALLETD=https://lightwalletd.example:443`
-
-次のいずれかを使用できます。
-
-* `https://zec.rocks:443` のような**公開ノード**
-* BTCPay Server とは別にデプロイした、自身でホストするノード
-
-> 外部 `lightwalletd` が利用不能または過負荷になった場合、シールドされた支払いは失敗します。
-> 重要なサービスには、**安定して実績のあるエンドポイント**（デフォルトの `zec.rocks` など）を選択してください。
-
-> `lightwalletd` をセルフホストしたいですか？
-> [Zebra リポジトリ](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml) の `docker-compose.lwd.yml` を使用できます。
-> **警告:** このセットアップは公式に文書化されておらず、手動でのTLS設定、ポートフォワーディング、ファイアウォール設定が必要です。上級ユーザーにのみ推奨します。
-
----
-
-### ステップ4: インストーラーを再実行する
-
-`. ./btcpay-setup.sh -i`
-
-BTCPay Server はカスタム構成を適用し、指定した `lightwalletd` ノードに接続します。
-
-以後、Zcash プラグインは、シールドされたトランザクション（Transaction）の処理にその外部エンドポイントを使用します。
-
-
-## Cloudflare Tunnelを使用して自宅で BTCPay Server をホストする
-
-静的IPアドレスがないRaspberry Pi 5などのホームデバイスやローカルサーバーで BTCPay Server をホストしながら、Zcash 支払いを受け付けたいですか？  
-**Cloudflare Tunnel** を使用すれば、インスタンスを安全にインターネットへ公開できます。
-
-この方法ではポートフォワーディングを回避し、実際のIPアドレスを公開から隠しつつ、HTTPS経由でサーバーにアクセス可能な状態を維持できます。
-
-また、暗号資産による支払いがビジネスの中核ではなく任意の機能である場合に理想的な、**VPSをレンタルするコストの回避**にも役立ちます。
-
----
-
-### ステップ1: Cloudflare Tunnelをインストールする
-
-1. [cloudflare.com](https://www.cloudflare.com) でアカウントを作成し、ドメインを追加します。
-2. **ホームサーバー**で、Cloudflareの公式パッケージリポジトリを使用してCloudflare Tunnelをインストールします。
-
-```bash
-sudo mkdir -p --mode=0755 /usr/share/keyrings
-curl -fsSL https://pkg.cloudflare.com/cloudflare-main.gpg | sudo tee /usr/share/keyrings/cloudflare-main.gpg >/dev/null
-echo "deb [signed-by=/usr/share/keyrings/cloudflare-main.gpg] https://pkg.cloudflare.com/cloudflared any main" | sudo tee /etc/apt/sources.list.d/cloudflared.list
-sudo apt update
-sudo apt install cloudflared
-```
-
-`apt install cloudflared` が失敗する場合は、代わりに該当する `.deb` をインストールします。
-
-```bash
-# Raspberry Pi / ARM64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-```bash
-# x86_64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-3. Cloudflareで認証します。
-
-`cloudflared tunnel login`
-
-このコマンドによりブラウザーウィンドウが開きます。ログインして、ドメインへのアクセスを承認してください。
-Cloudflareは、トークンを含む `credentials` ファイルをサーバー上に自動作成します。
-
-4. 新しいトンネルを作成します（名前は `btcpay` など任意です）。
-
-`cloudflared tunnel create btcpay`
-
-これにより、トンネルIDと認証情報を含む `btcpay.json` ファイルが生成されます。次のステップで必要になります。
-
----
-
-### ステップ2: トンネル構成ファイルを作成する
-
-構成ディレクトリが存在しない場合は作成し、構成ファイルを開きます。
-
-```
-sudo mkdir -p /etc/cloudflared
-sudo nano /etc/cloudflared/config.yml
-```
-
-以下の構成を貼り付けます。
-
-```
-tunnel: btcpay    # your tunnel name
-credentials-file: /root/.cloudflared/btcpay.json
-
-ingress:
-  - hostname: btcpay.example.com      # your domain
-    service: http://127.0.0.1:80
-  - service: http_status:404
-```
-
-#### 説明:
-
-* `tunnel` - 先ほど作成したトンネルの名前
-* `credentials-file` - `cloudflared tunnel login` 中に生成されたトークンファイルへのパス
-* `hostname` - Cloudflareに登録したドメイン（例: `btcpay.example.com`）
-* `service` - BTCPay Server のローカルアドレス（通常、Nginxでは `http://127.0.0.1:80`）
-
-> CloudflareはホームIPを公開することなく、トラフィックを安全にローカルサーバーへプロキシします。
-
-
-### ステップ3: トンネル用のDNSレコードを追加する
-
-トンネルの作成後、Cloudflareは通常、ドメイン用の **CNAME DNSレコードを自動的に追加**します。次のようになります。
-
-`btcpay.example.com -> <UUID>.cfargotunnel.com`
-
-自動的に表示されない場合は、手動で追加します。
-
-1. [Cloudflare Dashboard](https://dash.cloudflare.com/) に移動します
-2. **DNS** セクションに移動します
-3. 新しいCNAMEレコードを追加します:
-   - **名前**: `btcpay`
-   - **ターゲット**: `<UUID>.cfargotunnel.com`  
-     正確な値は、`btcpay.json` ファイル内、または次のコマンドを実行して確認できます。
-     
-     `cloudflared tunnel list`
-     
-   - **プロキシステータス**: 有効（オレンジ色の雲）
-
-> このレコードにより、`btcpay.example.com` へのすべてのリクエストはCloudflare Tunnelを経由してルーティングされ、実際のIPアドレスが公開から隠されます。
-
----
-
-### ステップ4: システム起動時にトンネルを有効にする
-
-起動時にトンネルを自動実行するには、システムサービスとしてインストールします。
-
-`sudo cloudflared service install`
-
-次に、サービスを有効化して起動します。
-
-```
-sudo systemctl enable cloudflared
-sudo systemctl start cloudflared
-```
-
-ステータスを確認します。
-
-`sudo systemctl status cloudflared`
-
-`Active: active (running)` のようなメッセージと、`btcpay.example.com` がオンラインであることの確認が表示されるはずです。
-
-> 以後、トンネルは再起動のたびに自動的に開始され、BTCPay Server はポートフォワーディングも実際のIPの公開もなしに公開アクセス可能になります。
-
----
-
-### ステップ5: BTCPay Server のセットアップを完了する
-
-初めて BTCPay Server をインストールする場合は、セットアップスクリプトを実行する前にドメインを設定します。
-
-`export BTCPAY_HOST="btcpay.example.com"`
-
-これにより、**Nginx構成**および**SSL証明書**の生成時に正しいドメインが使用されます。
-
-BTCPay Server がすでにインストール済みで、トンネルを追加するだけの場合は次を実行します。
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
 . ./btcpay-setup.sh -i
 ```
 
-セットアップによって構成が再生成され、新しいドメインが適用されます。
-これで、次の場所からサーバーにアクセスできるようになります。
+既存ホスト上では、無関係なフラグメント選択を維持してください。支払いを受け入れる前に、ノードと受取ウォレットの両方が同期するまで待機してください。ノードRPC、`lightwalletd`、およびウォレット管理インターフェースは非公開にしてください。バンドルされたローカル接続は暗号化されていません。信頼できるホストネットワークの外部へ`lightwalletd`を公開する場合は、[本番環境ガイダンス](https://github.com/zcash/lightwalletd#production-usage)に従ってください。
 
-`https://btcpay.example.com`
+<a id="configuring-the-zcash-plugin-in-the-btcpay-server-web-interface"></a>
 
-> 公開 `lightwalletd` を使用しているか、独自のフルノードを使用しているかは、トンネルに影響しません。
-> 重要なのは、BTCPay Server がローカルで `127.0.0.1:80` をリッスンしていることだけです。
+## ストアウォレットを接続する
 
+1. 支出用ウォレットで、このストア用の固有の受取アカウントを作成し、その復旧情報をバックアップしてください。そのアカウントの**UFVK**をエクスポートできるウォレットを使用してください。
+2. BTCPayで正しいストアを選択し、**Wallets → ZEC**を開いてください。キーのインポートにはストアを変更する権限が必要です。
+3. UFVKを貼り付けます。メインネットのUFVKは`uview1`で始まります。シードフレーズ、支出鍵、通常の支払いアドレス、または従来の単独Saplingビューイングキーを入力しないでください。
+4. **Birth Height**を指定する場合は、アカウントの最初の活動時点以前のブロック高を使用してください。新規作成したアカウントでは、最初の支払いを受け取る前にチェーン高を記録してください。既存アカウントでは、以前の支払いがスキャンに含まれるよう、元の誕生時点またはそれより前の高を使用してください。
+5. **Add account**をクリックしてキーをインポートします。受取アカウントが表示されたら、**Enabled**を選択し、確認ポリシーを選んで、**Save**をクリックしてください。顧客向け請求書を発行する前に、同期を待ってください。
 
-## BTCPay Server Webインターフェースで Zcash プラグインを構成する
+たとえばZkoolでは、ストアのアカウントを開き、アカウントメニューから**Backup**を選択し、**Viewing Keys**ページで**Full**を選択します。受信専用キーではなく、統合フルビューイングキーをコピーしてください。[Zkoolのキーエクスポート手順](https://hhanh00.github.io/zkool2/recipe/account.html#show-keys)を参照してください。
 
-> **複数ストア構成に関する重要事項:**  
-> ここで構成する Zcash ウォレット（Wallet）は、インスタンス全体で**グローバル**です。個別のBTCPayインスタンスを実行しない限り、すべてのストアでこのウォレットが使用されます。
+プラグインは受取アカウントがこのストアに属することを確認し、すでに別の場所に割り当てられた重複する受取キーを拒否します。独立したストアには異なるアカウントを使用してください。[ウォレットセットアップ実装](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/Controllers/ZcashLikeStoreController.cs)を参照してください。
 
-BTCPay Server インスタンスを正常にデプロイした後、管理者Webインターフェースから基本構成をいくつか実行する必要があります。  
-公式ドキュメントには英語で完全な手順が記載されていますが、ここでは必須の手順を説明し、Zcash プラグインの構成に特に焦点を当てます。
+バージョン2.0では、マイニングされる前の支払いを検出できます。ZEC設定には、**Zero Confirmation**オプション、確認済み支払いオプション、およびカスタム確認しきい値が含まれます。マイニングを待つ構成では、**At Least One**またはそれ以上のしきい値を選択してください。ゼロ確認決済とは、ブロックに含まれる前に支払いを受け入れることです。フルフィルメントポリシーに合致する場合にのみ有効にしてください。
 
----
+## 既存ストアをアップグレードする
 
-### ステップ1: Webインターフェースにログインする
+[2.0.0リリースノート](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0)では、既存の運営者に対し、ZEC支払いを無効化し、既存の請求書を期限切れにしてから、新しいウォレットとビューイングキーへ切り替えるよう指示しています。[移行ドキュメント](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#upgrading-to-20)では、従来の`walletd`インストールと、すでにZkoolを使用しているストアを区別しています。
 
-次のアドレスでインスタンスにアクセスします。
+従来のインストールの場合：
 
-`[https://btcpay.example.com](https://btcpay.example.com)`
+1. 新しいZEC請求書の作成を停止してください。未処理の請求書を完了または期限切れにし、その支払いを照合してください。
+2. BTCPayのPostgreSQLデータベースと対応するウォレットデータを一緒にバックアップしてください。遅延支払いに備え、古いウォレットとその支出鍵のバックアップを利用可能な状態にしてください。復元したコピーでアップグレードをテストしてください。
+3. プラグインを**2.0.0**へ更新し、公式Dockerデプロイメントで`btcpay-update.sh`を実行して新しいウォレットフラグメントを取得してください。カスタムフラグメントを使用している場合は、その構成も更新してください。
+4. 新しい受取アカウントを作成してください。既存のBTCPayストアを再利用する場合は、**Wallets → ZEC**で新しいUFVKをインポートする前に、以下の説明に従って古いZEC構成を消去してください。
+5. 新しい請求書をテストし、その後、未払い注文の代替請求書を発行して、ZECチェックアウトを再開してください。
 
-- 管理者ログイン名とパスワードを入力します。
-- 初めてログインする場合は、アカウントの作成を求められます。
-- 最初に登録したアカウントには、自動的に管理者権限が割り当てられます。
+古いZEC構成が残るストアを再利用するには、文書化されているGreenfield操作は`DELETE /api/v1/stores/{storeId}/payment-methods/ZEC-CHAIN`です。切り替え準備を完了した後にこれを使用し、その後で新しいキーをインポートしてください。これは請求書履歴を保持したまま、ストアの支払い方法設定を削除します。通常のインストール手順ではなく、移行操作です。
 
----
+古いアドレスに送られた支払いは、引き続き以前のウォレットに届きます。そこで照合してください。プラグインをアップグレードしても、古いアドレスのリダイレクトや資金移転は行われません。
 
-### ステップ2: Zcash プラグインをインストールする
+すでにプレリリース版Zkoolバックエンドを使用しているストアでは、READMEの個別手順に従ってください。受取データベースとストア／アカウントIDを保持してください。検証済みのインポートではアドレスを保持できますが、古いアカウント番号とラベルだけでは、そのアカウントが監視専用としてインポートされたことを証明するには不十分です。ロールバックする場合は、対応するデータベース、ウォレットデータ、およびプラグインをまとめて復元してください。
 
-1. メインメニューで次に移動します。
+<a id="test-your-zec-payment-flow"></a>
 
-`Plugins -> Browse Plugins`
+## 支払いをテストする
 
-2. **Zcash（ZEC）**プラグインを見つけます。必要に応じて検索バーを使用してください。
-3. **Install** をクリックして確認します。
+**ZEC**で少額の請求書を作成し、別のウォレットから支払ってください。金額とアドレス、受取ウォレットに表示される支払い、および最終的なBTCPay請求書の状態を確認してください。
 
-> サーバー構成時に有効にした他のアルトコインについても、この手順を繰り返してください。
+確認済み支払いポリシーでは、通常、支払いが検出されると請求書は**New**から**Processing**へ移行し、必要な確認しきい値に達すると**Settled**へ移行します。視覚的なチェックアウトアニメーションは、請求書状態を確認する代わりにはなりません。ゼロ確認決済が有効な場合、**Settled**自体はブロックへの含有を証明しません。
 
-インストール後、**Restart Server** をクリックして、有効なプラグインを含むインターフェースを再読み込みします。
+顧客注文を接続する前に、統合が期限切れ請求書、部分支払い、および重複通知をどのように処理するかも確認してください。フルフィルメント前に、注文を請求書と照合し、支払い例外を確認してください。[BTCPay請求書ドキュメント](https://docs.btcpayserver.org/Users/invoices/)を参照してください。
 
+<a id="integrating-btcpay-server-with-your-website"></a>
 
-### ステップ3: Viewing Key を介してウォレットを接続する
+## ウェブサイトを接続する
 
-プラグインをインストールすると、設定メニューに新しい **Zcash** セクションが表示されます。
+<a id="api-integration"></a>
+<a id="generating-an-api-key"></a>
 
-1. 次に移動します。
+### Greenfield API
 
-`Zcash -> Settings`
+請求書を作成および閲覧できる、ストアスコープのAPIキーを作成してください。バックエンドに保管してください。ブラウザのJavaScriptや公開ページには配置しないでください。統合で必要な場合にのみ、他の権限を追加してください。
 
-2. **Unified Full Viewing Key（UFVK）**を貼り付けます。BTCPayは請求書ごとにUnified Addressを導出し、受信したシールドされた支払いを検出します。
+<a id="example-creating-an-invoice-via-api"></a>
 
-> **注:** レガシー Sapling ビューイングキー（Viewing Key）もサポートされていますが、Orchard/Unified Addressを使用するには **UFVK** を指定する必要があります。
+請求書リクエストを次へ送信してください。
 
-
-   形式例:
-
-`uview184syv9wftwngkay8d...`
-
-3. Block heightフィールドに値を入力します
-
-* **新しいウォレット（新しいシードフレーズ（Seed Phrase））で初めてセットアップする場合:** 現在の Zcash ブロック（Block）高を入力します（3xpl.com/zcashで確認できます）。これにより初回スキャンが高速化されます。
-* **同じサーバーで、レガシー Sapling 専用セットアップからUnified Address / Orchard に移行する場合:** このフィールドは空白のままにします。
-* **同じウォレット/UFVKでストアを新しいサーバーへ移行する場合:** 任意で誕生高を入力します。これはストアで最初に支払い済みとなった注文のおおよその高です（3xplで注文日と照合してスキャン範囲を絞り込みます）。不明な場合は空白のままにします。
-
-> まだすべてのウォレットが **Unified Full Viewing Key（UFVK）** のエクスポートに対応しているわけではありません。  
-> 推奨オプション:  
-> – [**Zkool**](https://github.com/hhanh00/zkool2/)  
-> – [**Zingo! Wallet（PC版）**](https://zingolabs.org/)  
-> どちらのアプリでも、バックアップ/エクスポートセクションにあるUFVKエクスポートを探してください。
-
-これらのキーは**自動アドレスローテーション**をサポートしており、次を意味します。
-- 各顧客には**固有の**支払いアドレスが割り当てられます
-- **単一の統合された**残高を確認できます
-
-より幅広い互換性リストは、[ZecHub -> ウォレット](https://zechub.wiki/wallets) で確認できます。
-
-すべてのフィールドを入力したら、**Save** をクリックします。
-
----
-
-### ZEC 支払いフローをテストする
-
-おめでとうございます。Zcash ウォレットが BTCPay Server に接続されました。
-
-テストを実行しましょう。
-
-1. 次に移動します。
-
-`Invoices -> Create New`
-
-2. ZEC で少額のテスト請求書を生成します。
-3. **別のウォレット**（BTCPayに接続したウォレットではないもの）から資金を送信します。
-4. トランザクションが検出されると、請求書ページに視覚的なお祝いの表示が出ます。
-5. 請求書ステータスが **Paid** に変わることを確認します。
-
-すべて正常に動作すれば、APIまたはCMSプラグインを使って、ウェブサイトに ZEC 支払いを統合する準備は完了です。
-
-
-
-## BTCPay Server をウェブサイトに統合する
-
-Zcash ウォレットを BTCPay Server に接続すると、支払いシステムをウェブサイトに統合できます。  
-直接APIにアクセスする方法から、人気のCMSプラットフォーム向けのすぐに使えるプラグインまで、いくつかの方法があります。
-
----
-
-### 統合オプション
-
-- **API統合**  
-  カスタム構築のウェブサイト、またはCMSを使用しないシステムに最適です。  
-  請求書の作成、支払いの追跡、通知を、独自のインターフェースとロジック内で完全に制御できます。  
-  基本的なプログラミング知識が必要なため、この作業はdeveloperに任せるのが最適です。
-
-- **CMSプラグイン**  
-  **WooCommerce**、**PrestaShop** などのプラットフォームで利用できます。  
-  これらのプラグインを使用すれば、コーディングなしで数分以内に支払いを受け付けられます。
-
-- **支払いボタンまたはIframe**  
-  最も簡単な方法です。  
-  寄付リンクまたはチェックアウトウィジェットを埋め込みたいだけのランディングページ、個人ウェブサイト、あらゆるサイトに最適です。
-
----
-
-### API統合
-
-カスタムプラットフォームを使用している場合、またはCMSをまったく使用していない場合は、APIが最適な選択肢です。  
-請求書の作成、ステータスの追跡、通知の受信を行え、ユーザー体験を完全に制御できます。
-
-> 注: 一部のCMSプラグインも内部でAPIを使用しているため、統合方法にかかわらず、APIキーの作成が多くの場合**最初に必要な手順**です。
-
-次のステップ: ストア用のAPIキーを生成し、[Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/) を使用して統合を構築します。
-
-
-### APIキーを生成する
-
-BTCPay Server をウェブサイトまたはアプリに統合するには、APIキーを生成する必要があります。
-
-1. BTCPay Server にログインし、**ユーザーメニュー**（右上隅）を開きます
-2. **API Keys** に移動します
-3. **Create a new API key** をクリックします
-4. キーの名前を入力します
-5. **Permissions** セクションで、次を有効にします:
-   - `Can create invoice`
-   - `Can view invoice`
-   - *(任意)* `Can modify store settings` - ストアレベルの管理が必要な場合のみ
-
-6. **Generate** をクリックします。個人用APIキーが表示されるので、コピーして安全に保管してください。
-
-> このキーにより、ストアの請求書へアクセスできます。  
-> 公開したり、クライアント側のコードに公開したり**しないでください**。
-
----
-
-### 例: API経由で請求書を作成する
-
-**エンドポイント:**
-
-```
+```http
 POST /api/v1/stores/{storeId}/invoices
 Authorization: token {apiKey}
 Content-Type: application/json
 ```
 
-**リクエスト本文:**
+例：
 
-```
+```json
 {
-  "amount": 5,
+  "amount": "0.01",
   "currency": "ZEC",
+  "metadata": {
+    "orderId": "order-123"
+  },
   "checkout": {
-    "speedPolicy": "HighSpeed",
-    "paymentMethods": ["Zcash"]
+    "paymentMethods": ["ZEC-CHAIN"]
   }
 }
 ```
 
-**レスポンス:**
+`ZEC-CHAIN`はプラグインの支払い方法IDです。応答には**`id`**と**`checkoutLink`**が含まれます。注文に対して請求書IDを保存し、そのチェックアウトリンクへ顧客を送ってください。新しい注文ごとに新しい請求書を作成してください。完了済みまたは期限切れの請求書を恒久的な支払いボタンとして使用しないでください。[Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/Invoices_CreateInvoice)を参照してください。
 
-次を含むJSONオブジェクトを受け取ります。
+<a id="setting-up-a-webhook-optional"></a>
 
-* `invoiceId`
-* ウェブサイトに埋め込む、または顧客に送信できる支払いURL
+### 支払い通知
 
-完全なドキュメント:
-[Greenfield API – Create Invoice](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/CreateInvoice)
+ストア設定でWebhookを追加し、バックエンドが請求書イベントを受信できるようにしてください。信頼性の高いポーリング統合では、APIを通じて請求書ステータスを読み取ることもできます。
 
----
+Webhook統合の場合：
 
-### Webhookを設定する（任意）
+- Webhookシークレットと元のリクエスト本文の`HMAC-SHA256`を使用して、`BTCPay-Sig`ヘッダーを検証してください。
+- 注文を二重にフルフィルメントしないよう、繰り返し配信を処理してください。
+- フルフィルメント前に、`InvoiceSettled`を使用して請求書、想定注文、金額、通貨、および支払い例外を検証してください。検出イベントだけでは不十分です。
+- 支払い処理をブラウザのリダイレクトから独立させてください。顧客はチェックアウトページを閉じる可能性があります。
 
-請求書のステータスが変更されたとき（例: 支払いを受け取ったとき）にリアルタイム通知を受け取るには、次の手順を実行します。
+[Greenfield統合ガイド](https://docs.btcpayserver.org/Developers/api/)では、請求書イベントおよびWebhook処理を扱っています。
 
-1. ストア設定 -> **Webhooks** に移動します
-2. BTCPay Server からの `POST` リクエストを処理するバックエンドエンドポイントのURLを追加します
-3. 請求書が支払い済みまたは期限切れになると、BTCPayが自動的に通知を送信します
+<a id="cms-integration"></a>
 
-Webhookペイロードと再試行ロジックについては、[official webhook documentation](https://docs.btcpayserver.org/FAQ/General/#how-to-create-a-webhook-) で説明されています。
+### WooCommerce
 
-> さまざまなプログラミング言語向けの統合例は、BTCPayドキュメントおよび GitHub リポジトリで利用できます。
+維持管理されている**BTCPay Server for WooCommerce V2**統合を使用してください。WordPressで、**WooCommerce → Settings → BTCPay Settings**を開き、接続ウィザードに従ってください。認可フローにより、統合に必要なAPIキーとWebhookが作成されます。その後、**WooCommerce → Settings → Payments**でゲートウェイを有効にしてください。
 
+接続先BTCPayストアでZECを有効にし、テスト注文を行って、支払いによってWooCommerce注文ステータスが意図どおりに変わることを確認してください。[公式WooCommerce V2ガイド](https://docs.btcpayserver.org/WooCommerce/)に従ってください。
 
+<a id="payment-button-or-iframe-no-cms-or-api-needed"></a>
 
-### CMS統合
+### ボタンと簡易ショップ
 
-BTCPay Server は、人気のコンテンツ管理システム（CMS）向けのプラグインをサポートしています。  
-最も成熟して広く使用されている統合は **WordPress + WooCommerce** であり、コードを書かずに ZEC 支払いを簡単に受け付けられます。
+静的ウェブサイトまたは寄付ページでは、BTCPayで生成した**Pay Button**または**Point of Sale**アプリを使用してください。これらは支払い用の請求書を作成します。ボタンの場合は、**Plugins → Pay Button**を開き、指示に従ってストアの公開請求書作成を有効にし、生成されたフォームをコピーしてください。ストアでZECを有効にして、ボタンまたはアプリリンクをテストしてください。
 
----
+通常の`/i/{invoiceId}`リンクは1つの請求書に属します。その支払いのためにその顧客へ送信できますが、すべての訪問者が再利用できるチェックアウトではありません。[Payment Button](https://docs.btcpayserver.org/Apps/#payment-button)および[Point of Sale](https://docs.btcpayserver.org/Apps/#point-of-sale-app)を参照してください。
 
-#### WooCommerce（WordPress）
+<a id="hosting-btcpay-server-at-home-with-cloudflare-tunnel"></a>
 
-BTCPay Server は WooCommerce 用のプラグインを公式にサポートしています。
+## 自宅でホスティングする
 
-統合手順:
+顧客が支払う際に利用可能な状態を保てるなら、BTCPayは自宅サーバーで実行できます。Cloudflare Tunnelを使用すれば、受信ポートフォワーディングなしでウェブインターフェースに到達可能にできます。Dockerスタックに合うデプロイメントについては、[BTCPay Cloudflare Tunnel手順](https://docs.btcpayserver.org/Docker/cloudflare-tunnel/)に従ってください。
 
-1. WordPressプラグインディレクトリまたは GitHub から、**BTCPay for WooCommerce** プラグインをインストールします。
-2. WordPress管理パネルで次に移動します。
+手動管理のトンネルでは、`cloudflared tunnel login`がアカウント証明書を作成し、`cloudflared tunnel create`がトンネルの`<UUID>.json`認証情報ファイルを作成します。構成には実際のファイルパスを使用し、DNSルートを明示的に作成してください。これらは異なる認証情報と手順です。Cloudflareの[ローカルトンネルガイド](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/do-more-with-tunnels/local-management/create-local-tunnel/)を参照してください。
 
-`WooCommerce -> Settings -> Payments`
+Cloudflareは、ウェブサイトのHTTPSトラフィックの仲介者になります。トンネルは通常の訪問者からオリジンアドレスを隠せますが、Cloudflareに対してチェックアウトを匿名化するものではありません。BTCPayのウェブインターフェースはトンネル経由で公開し、ZkoolGraphQLエンドポイントまたはノードRPCは公開しないでください。
 
-3. リストから **BTCPay** を見つけ、**Set up** をクリックします
-4. BTCPay Server URLを入力し、認可手順に従います  
-   （APIキーの自動生成を推奨します）
-5. 支払い方法を有効にして、設定を保存します
+<a id="conclusion"></a>
+<a id="resources"></a>
 
-> 詳細な手順、ビデオチュートリアル、トラブルシューティングガイドは、プラグインのドキュメントで確認できます。
+## ドキュメント
 
-BTCPayドキュメントの同じセクションには、他のCMS統合オプションも記載されています。
-
----
-
-### 支払いボタンまたはIframe（CMSもAPIも不要）
-
-CMSを使用せず、APIも使いたくない場合、ZEC 支払いを受け付ける最も簡単な方法は、**支払いリンクまたはウィジェットをウェブサイトに直接埋め込むこと**です。
-
-この方法は次の場合に最適です。
-
-- ランディングページ
-- ポートフォリオサイト
-- ブログまたは静的ページ
-- バックエンドサーバーを持たないプロジェクト
-
----
-
-#### オプション1: 支払いボタン（リンク）
-
-1. BTCPay Server で、**Invoices** セクションから手動で請求書を作成します
-2. 次のような支払いリンクをコピーします。
-
-`[https://btcpay.example.com/i/abc123](https://btcpay.example.com/i/abc123)`
-
-3. リンクをHTMLに追加します。
-
-```
-<a href="https://btcpay.example.com/i/abc123" target="_blank">
-  Pay with ZEC
-</a>
-```
-
----
-
-#### オプション2: 埋め込み請求書（Iframe）
-
-請求書をサイト上に直接表示するには、iframeを使用します。
-
-`<iframe src="https://btcpay.example.com/i/abc123" width="600" height="350" frameborder="0"></iframe>`
-
-> ボタンまたはiframeコンテナは、サイトのデザインに合わせてスタイル設定できます。BTCPay Server では請求書ページの柔軟なテーマ設定が可能です。
-
-## 結論
-
-このガイドは長かったですが、ZcashによるBTCPay Server支払い（payments）の統合に関する基礎的な側面のみを扱っています。
-
-BTCPay Serverのインターフェース（interface）は、ここで紹介したものよりはるかに多くの機能を提供しています。幸い、UIはロシア語を含む複数の言語で利用できるため、さらに探索し試してみることが容易です。
-
-BTCPayは非常に柔軟なツール（tool）です。次のことができます。
-
-* 単一のインスタンス上で複数の独立したストアをホストする
-* 注文の閲覧のみから完全な管理者権限まで、チームメンバー向けにカスタムの役割と権限を定義する
-* 独自のドメインとブランディングを使用する
-* ウェブフック、フォールバックウォレット、さらにはTorアクセスを設定する
-* 税金ルール、割引コード、チェックアウトページのカスタマイズ、支払い方法の制限などの高度な設定を構成する
-
-BTCPayは、中央集権型の支払いプロバイダーに代わるオープンソースの選択肢として構築されました。仲介者なしでプライベートなZEC支払いを受け入れたい場合、このプラットフォームは間違いなく注目に値します。
-
-BTCPayエコシステムを探索し、支払いを真に自分自身のものにするうえでの成功をお祈りします。
-
-## リソース
-
-* [BTCPay Server 公式ウェブサイト](https://btcpayserver.org/)
-* [BTCPayよくある質問](https://docs.btcpayserver.org/FAQ/)
-* [BTCPay Server GitHubリポジトリ](https://github.com/btcpayserver/btcpayserver)
-* [BTCPay Server メインネットデモ](https://mainnet.demo.btcpayserver.org/login?ReturnUrl=%2F)
-* [Zcash BTCPay用プラグイン（GitHub）](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-* [Zcash プラグインインストールガイド](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/installation.md)
-* [カスタムzcash-lightwalletd.custom.ymlの例](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml)
-* [lightwalletd Docker Composeファイル（Zebra）](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml)
-* [BTCPay APIキーのドキュメント（Greenfield API）](https://docs.btcpayserver.org/API/Greenfield/v1/#tag/API-Keys)
-* [Cloudflareトンネルを作成する](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/get-started/create-remote-tunnel/)
-* [Zcash ウォレット互換性リスト（ZecHub）](https://zechub.wiki/wallets)
-* [Zebra + lightwalletdをRaspberry Pi 5で使用する（ZecHub）](https://free2z.com/ZecHub/zpage/zcash-101-zebra-lightwalletd-sync-journal-on-raspberry-pi-5)
+- [Zcashプラグイン2.0.0リリース](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0)
+- [プラグイン構成と移行](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0)
+- [公式BTCPay Dockerデプロイメント](https://github.com/btcpayserver/btcpayserver-docker)
+- [現在のZcashDockerフラグメント](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml)
+- [Greenfield APIリファレンス](https://docs.btcpayserver.org/API/Greenfield/v1/)
+- [BTCPayのバックアップと復元](https://docs.btcpayserver.org/Docker/backup-restore/)

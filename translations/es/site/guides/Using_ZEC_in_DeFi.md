@@ -69,7 +69,7 @@ En el contexto de Zcash, las tecnologías de puente como ZenRock permiten que lo
 
 La interoperabilidad es un componente crítico en el desarrollo de DeFi porque permite que los activos de una blockchain específica participen en una economía digital entre redes. 
 
-Más información en: [ZenRock Bridge Aprender](https://docs.zenrocklabs.io/)
+Más información en: [ZenRock Bridge Aprender](https://github.com/Zenrock-Foundation/zrchain/tree/main/docs)
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe width="560" height="315" src="https://www.youtube.com/embed/GUczWBmO74M?si=fzuxS1HzshFqxNHc" title="ZR Talks Ep.10, ZenRock co-founders Aditya Dave and Jack Krevitt discuss Zcash on Solana." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -120,11 +120,9 @@ Más información en: <br /> 1. [THORChain Visión](https://thorchain.org/vision
 
 ## Protocolo Templar
 
-El protocolo [Templar](https://www.templarfi.org/) es un protocolo DeFi centrado en el desarrollo de soluciones financieras que preservan la privacidad.
+[Templar Protocol](https://app.templarfi.org/) es un protocolo de préstamos con sobrecolateralización en NEAR. Cada mercado es un contrato inteligente aislado e inmutable que empareja un activo de garantía con un activo de préstamo. Las garantías mantenidas en otras cadenas llegan a NEAR a través de [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-Al combinar conceptos DeFi con tecnología de privacidad blockchain, el protocolo Templar tiene como objetivo crear aplicaciones financieras que permanezcan abiertas mientras protegen los datos sensibles de los usuarios.
-
-Para el ecosistema Zcash, este enfoque se alinea con la visión de desarrollar finanzas que preserven la privacidad basadas en tecnología zero-knowledge. La integración de la tecnología de privacidad con DeFi permite crear servicios financieros más seguros, privados y orientados al usuario.
+Para el ecosistema Zcash, Templar enumera un mercado que acepta ZEC (a través de NEAR Intents) como garantía para pedir prestado USDC en Stellar. Esto permite a los titulares de ZEC obtener préstamos respaldados por su posición sin venderla. Consulta los ratios de garantía actuales y las fuentes de oráculos en los [Templarparámetros de riesgo](https://docs.templarfi.org/guide/risk-parameters.html) antes de utilizarlo, y ten en cuenta que las posiciones de préstamo pueden liquidarse si el valor de la garantía baja.
 
 Más información en: [Templar Protocol Aprender](https://docs.templarfi.org/guide/)
 

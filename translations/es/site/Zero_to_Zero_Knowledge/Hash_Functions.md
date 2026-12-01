@@ -78,7 +78,7 @@ En los pools blindados **Sapling** y **Orchard** de Zcash, el **Árbol de compro
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash (minado de Zcash)
-**Equihash** es el algoritmo de hashing utilizado en el minado de Zcash. También lo utilizan redes como Komodo y Horizen.
+**Equihash** es el algoritmo de hashing utilizado en el minado de Zcash. También lo utilizan redes como Komodo y Horizen. Consulta [Equihash](/zcash-tech/equihash) para saber cómo funciona el rompecabezas y cómo lo utiliza Zcash.
 
 **Equihash: Prueba de trabajo asimétrica basada en el problema generalizado del cumpleaños** (Biryukov y Khovratovich): https://eprint.iacr.org/2015/946
 

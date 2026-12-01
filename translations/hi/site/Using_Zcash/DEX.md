@@ -32,7 +32,7 @@ ___
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
 
 - वेबसाइट: https://github.com/firoorg/FiroDEX-Desktop
-- विवरण: FiroDEX के साथ एटॉमिक स्वैप का उपयोग करके ट्रस्टलेस डिसेंट्रलाइज़्ड स्वैप!
+- विवरण: एटॉमिक-स्वैप डेस्कटॉप ऐप। अब इसका रखरखाव नहीं किया जाता: Firo ने FiroDEX-Desktop रिपॉज़िटरी को आर्काइव कर दिया है, और इसका अंतिम रिलीज़ 0.8.2-beta (फ़रवरी 2025) है।
 
 ___
 
@@ -118,3 +118,12 @@ ___
 
 - वेबसाइट: https://zcashto.cash/
 - विवरण: Peer के माध्यम से नॉन-कस्टोडियल ZEC-से-फ़िएट कैश आउट। शील्डेड (shielded) ZEC भेजें और 100+ भौगोलिक क्षेत्रों में Venmo, Cash App, Revolut, Zelle, Chime और Monzo जैसे रोज़मर्रा के भुगतान ऐप में भुगतान प्राप्त करें। किसी CEX खाते की आवश्यकता नहीं है; फ़िएट भुगतान के प्रूफ (proof) के बाद एस्क्रो पूरा हो जाता है।
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- वेबसाइट (Website): https://unpair.xyz
+- विवरण (Description): Zcash के शील्डेड (shielded) पूल (pool) के माध्यम से किसी भी एसेट (asset) को दूसरे एसेट के लिए स्वैप (swap) करें। दो हॉप (hops) के बीच ZEC को कौन रखेगा, चुनें: आपके ब्राउज़र (browser) में एक बार उपयोग होने वाला वॉलेट (wallet), Unpair का सर्वर (server), या आपका अपना Zcash वॉलेट। कोई खाता नहीं। ओपन सोर्स (Open source)।

@@ -32,7 +32,7 @@ ___
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
 
 - Ιστότοπος: https://github.com/firoorg/FiroDEX-Desktop
-- Περιγραφή: Αποκεντρωμένα swaps χωρίς εμπιστοσύνη, χρησιμοποιώντας atomic swaps με το FiroDEX!.
+- Περιγραφή: Εφαρμογή desktop για atomic swap. Δεν συντηρείται πλέον: Το Firo έχει αρχειοθετήσει το αποθετήριο FiroDEX-Desktop και η τελευταία έκδοσή του είναι η 0.8.2-beta (Φεβρουάριος 2025).
 
 ___
 
@@ -118,3 +118,12 @@ ___
 
 - Ιστότοπος: https://zcashto.cash/
 - Περιγραφή: Non-custodial μετατροπή ZEC σε fiat με ανάληψη μετρητών μέσω του Peer. Στείλε θωρακισμένα ZEC και λάβε πληρωμές σε καθημερινές εφαρμογές πληρωμών όπως Venmo, Cash App, Revolut, Zelle, Chime και Monzo σε περισσότερες από 100 γεωγραφικές περιοχές. Δεν απαιτείται λογαριασμός CEX· η μεσεγγύηση ολοκληρώνεται μετά την απόδειξη πληρωμής σε fiat.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Ιστότοπος: https://unpair.xyz
+- Περιγραφή: Κάνε swap οποιουδήποτε asset με άλλο μέσω του θωρακισμένου pool του Zcash. Επίλεξε ποιος κρατά το ZEC μεταξύ των δύο hops: ένα πορτοφόλι μίας χρήσης στο πρόγραμμα περιήγησής σου, ο διακομιστής του Unpair ή το δικό σου πορτοφόλι Zcash. Χωρίς λογαριασμό. Ανοιχτού κώδικα.
