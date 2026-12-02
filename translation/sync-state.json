@@ -2267,11 +2267,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "5507f62d4f1fd1d2e9b54374e8716ba2c8d5cb71",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -2283,11 +2283,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "5507f62d4f1fd1d2e9b54374e8716ba2c8d5cb71",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+handfix+ar-adoption-20261119",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -3841,6 +3841,14 @@
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "5507f62d4f1fd1d2e9b54374e8716ba2c8d5cb71",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     }
   },
