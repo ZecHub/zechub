@@ -2,9 +2,9 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   Asikplɔ-dzralá [Custodial] Gatrɔƒewo [Exchanges]
+# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   Asikplɔ-dzraláwo ƒe gatrɔƒewo
 
-Ironwood nye ɣaɣla [shielded] gaƒuƒoƒo [pool] si va kple mɔ̃ ƒe sewo trɔtrɔ [network upgrade] le July 2026 me. Gatrɔƒewo siwo wɔa dɔ kple nuwo ƒe ʋuʋuɖi [transparent] t-gaɖoƒe ƒe dzesiwo ko la, wometsɔa eya o, eyata woŋlɔ be mele bubu o. Afisi gatrɔƒe aɖe wɔa dɔ kple ɣaɣla gaɖoƒe ƒe dzesiwo gake meɖe fia be gaƒuƒoƒo kae wozã o la, woŋlɔe nenema le fli la dzi le nu hãhã teƒe.
+Ironwood nye gaƒuƒoƒo si wòva le July 2026 mɔ̃ ƒe sewo trɔtrɔ me. Gatrɔƒewo siwo wɔa nu kple nuwo ƒe ʋuʋuɖi t-addresswo ko mekpɔe kpɔ o, eye woɖe asi le wo ŋu be menye wo ƒe dɔ o. Ne gatrɔƒe aɖe wɔa nu kple ɣaɣla addresswo gake megblɔ gaƒuƒoƒo si wòzãna o la, ŋɔŋlɔa gblɔ esia, eye megbugbɔe le susu me o.
 
 ---
 
@@ -14,11 +14,11 @@ Ironwood nye ɣaɣla [shielded] gaƒuƒoƒo [pool] si va kple mɔ̃ ƒe sewo tr�
     <img src="/content-images/_unavailable.svg" alt="AltQuick Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
-- Ɖɔliwo: ZEC/BTC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi
-- Deposit Ɣeyiɣi: Abe aɖabaƒoƒo 30 ene (kpeɖodzi 24)
-- Ironwood: Mehiã o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ɖeɖeko
+- Website: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
+- Pairwo: ZEC/BTC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi
+- Gaɖoɖo ƒe ɣeyiɣi: Ƒe abe ŋkekeƒe 10 (nyatakakawo ƒe ɖoɖo 24)
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___
 
 ### [Backpack](https://backpack.exchange)
@@ -27,11 +27,11 @@ ___
     <img src="/content-images/_unavailable.svg" alt="Backpack Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [Backpack](https://backpack.exchange)
-- Ɖɔliwo: ZEC/USDC | ZEC-PERP
-- Wodoa alɔ: Deposit kple withdrawal woƒe mɔ le dzɔdzɔm. Womeɖe gaɖoƒe ƒe dzesi ƒomeviwo fia o
-- Deposit Ɣeyiɣi: Womɛ nya o
-- Ironwood: Womɛ nya o
+- Website: [Backpack](https://backpack.exchange)
+- Pairwo: ZEC/USDC | ZEC-PERP
+- Esi wɔa dɔa: Deposits kple withdrawals siaa tu, gaɖoƒe ƒe dzesi ƒomeviwo meŋɔ o
+- Gaɖoɖo ƒe ɣeyiɣi: Meŋɔ o
+- Ironwood: Meŋɔ o
 ___
 
 ### [Binance](https://binance.com)
@@ -40,11 +40,11 @@ ___
     <img src="/content-images/_unavailable.svg" alt="Binance Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [Binance](https://binance.com)
-- Ɖɔliwo: ALL/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi (TEX Address Deposit)
-- Deposit Ɣeyiɣi: Minuten 20
-- Ironwood: Mele bubu o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko
+- Website: [Binance](https://binance.com)
+- Pairwo: ALL/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi (TEX ƒe gaɖoƒe ƒe dzesi ŋu gaɖoɖo)
+- Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 10
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___
 
 ### [BitcoinVN](https://bitcoinvn.io)
@@ -53,11 +53,11 @@ ___
     <img src="/content-images/_unavailable.svg" alt="BitcoinVN Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [BitcoinVN](https://bitcoinvn.io)
-- Ɖɔliwo: BTC/ZEC, ETH/ZEC, USDT/ZEC, XMR/ZEC, LTC/ZEC, DASH/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi | Ɣaɣla (z-address Deposit & Withdrawal)
-- Deposit Ɣeyiɣi: Enumake (asikplɔ-dzralá menye ɖɔli ɖɔli [swap])
-- Ironwood: Womɛ nya o
+- Website: [BitcoinVN](https://bitcoinvn.io)
+- Pairwo: BTC/ZEC, ETH/ZEC, USDT/ZEC, XMR/ZEC, LTC/ZEC, DASH/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi | ɣaɣla (z-address ŋu gaɖoɖo kple gaɖiɖi)
+- Gaɖoɖo ƒe ɣeyiɣi: Enumake (swap si asikplɔ-dzralá menye o)
+- Ironwood: Meŋɔ o
 ___
 
 ### [Bitfinex](https://bitfinex.com)
@@ -66,11 +66,11 @@ ___
     <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Bitfinex_Logo_light.svg" alt="Bitfinex Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [Bitfinex](https://bitfinex.com)
-- Ɖɔliwo: ALL/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi
-- Deposit Ɣeyiɣi: Minuten 25 
-- Ironwood: Mele bubu o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko
+- Website: [Bitfinex](https://bitfinex.com)
+- Pairwo: ALL/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi
+- Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 9
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___
 
 ### [Coinbase](https://coinbase.com)
@@ -79,11 +79,11 @@ ___
     <img src="/content-images/coinbase-8643659341.webp" alt="" width="200" height="100"/>
 </a>
 
-- Websaɖe: [Coinbase](https://coinbase.com)
-- Ɖɔliwo: ALL/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi
-- Deposit Ɣeyiɣi: Minuten 150
-- Ironwood: Mele bubu o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko
+- Website: [Coinbase](https://coinbase.com)
+- Pairwo: ALL/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi
+- Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 26
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___
 
  ### [Gemini](https://gemini.com)
@@ -92,11 +92,11 @@ ___
     <img src="/content-images/Gemini-Symbol-ddd31ee98b.webp" alt="Gemini Custodian Exchange Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [Gemini](https://gemini.com)
-- Ɖɔliwo: ALL/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi | Ɣaɣla kple unified withdrawals, Orchard tso November 2025 dzi
-- Deposit Ɣeyiɣi: Minuten 50 
-- Ironwood: Ɣaɣla withdrawals le dzɔdzɔm, womɛ gaƒuƒoƒo aɖe fia o
+- Website: [Gemini](https://gemini.com)
+- Pairwo: ALL/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi | ɣaɣla kple unified withdrawals, Orchard tso November 2025
+- Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 10
+- Ironwood: Wɔnɛa ɣaɣla withdrawals, gaƒuƒoƒo ŋkɔ meŋɔ o
 ___
 
 ### [HTX](https://www.htx.com)
@@ -105,13 +105,12 @@ ___
     <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [HTX](https://www.htx.com) (kplɔ Huobi)
-- Ɖɔliwo: ALL/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi
-- Nɔnɔme: ZEC wodeƒe kple ɖeɖe le susu me fifia (abe ale si HTX ƒe API dzɔdzɔtɔ̃ kãtɔ, November 2026 ene); spot trading gale ŋlɔ
-- Deposit Ɣeyiɣi: Minuten 35 
-- Ironwood: Mele bubu o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko
-
+- Website: [HTX](https://www.htx.com) (ŋkekeawo Huobi)
+- Pairwo: ALL/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi
+- Nɔnɔme: ZEC deposits kple withdrawals ɖe asi le mɔ dzi fifia (le HTX public API ƒe nyatakakawo nu, November 2026); spot trading la kpɔa ɖe asi
+- Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 12
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___
 
 ### [Kraken](https://kraken.com)
@@ -120,11 +119,11 @@ ___
     <img src="/content-images/kraken-logo-7407ab477f.webp" alt="Kraken Promotional" width="200" height="100"/>
 </a>
 
-- Websaɖe: [Kraken](https://kraken.com)
-- Ɖɔliwo: ALL/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi
-- Deposit Ɣeyiɣi: Minuten 60
-- Ironwood: Mele bubu o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko
+- Website: [Kraken](https://kraken.com)
+- Pairwo: ALL/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi
+- Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 21
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___
 
 ### [KuCoin](https://kucoin.com)
@@ -133,24 +132,24 @@ ___
     <img src="/content-images/kucoin-ee0c21f9fd.svg" alt="KuCoin Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [KuCoin](https://kucoin.com)
-- Ɖɔliwo: ALL/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi
-- Deposit Ɣeyiɣi: Minuten 20 
-- Ironwood: Mele bubu o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko
+- Website: [KuCoin](https://kucoin.com)
+- Pairwo: ALL/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi
+- Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 7
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___
 
-## [OKX (tsã woyɔe be OKEx)](https://www.okx.com)
+## [OKX (ŋkekeawo OKEx)](https://www.okx.com)
 
 <a href="https://www.okx.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (shown under its former OKEx branding)" width="200" height="100"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (wòle eƒe ŋkɔ OKEx ƒe branding te)" width="200" height="100"/>
 </a>
 
-- Websaɖe: [OKX](https://www.okx.com)
-- Ɖɔliwo: ALL/ZEC
-- Wodoa alɔ: Nuwo ƒe ʋuʋuɖi
-- Deposit Ɣeyiɣi: Minuten 25 
-- Ironwood: Mele bubu o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko
+- Website: [OKX](https://www.okx.com)
+- Pairwo: ALL/ZEC
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi
+- Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 9
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___
 
 ### [Robinhood](https://robinhood.com)
@@ -159,9 +158,9 @@ ___
     <img src="/content-images/IMG-5725-7f964c1fdb.webp" alt="Robinhood Logo" width="200" height="100"/>
 </a>
 
-- Websaɖe: [Robinhood](https://robinhood.com)
-- Ɖɔliwo: USD/ZEC | EUR/ZEC
-- Wodoa alɔ: Withdrawal wo ko ɖe nuwo ƒe ʋuʋuɖi t-gaɖoƒe ƒe dzesiwo dzi. ZEC deposit wo mele mɔ o
-- Deposit Ɣeyiɣi: Deposit wo mele mɔ o
-- Ironwood: Mele bubu o, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko
+- Website: [Robinhood](https://robinhood.com)
+- Pairwo: USD/ZEC | EUR/ZEC
+- Esi wɔa dɔa: Wɔɖea ga ɖo nuwo ƒe ʋuʋuɖi t-addresswo ko. Wo meɖea ZEC deposits o
+- Gaɖoɖo ƒe ɣeyiɣi: Womeɖea deposits o
+- Ironwood: Edze o, address nuwo ƒe ʋuʋuɖi ko
 ___

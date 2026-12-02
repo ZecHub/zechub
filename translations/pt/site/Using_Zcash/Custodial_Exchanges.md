@@ -17,7 +17,7 @@ Ironwood é a pool blindada que chegou com a atualização da rede de julho de 2
 - Site: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - Pares: ZEC/BTC
 - Suporta: Transparente
-- Tempo de depósito: Cerca de 30 minutos (24 confirmações)
+- Tempo de depósito: Cerca de 10 minutos (24 confirmações)
 - Ironwood: Não aplicável, apenas endereços transparentes
 ___
 
@@ -43,7 +43,7 @@ ___
 - Site: [Binance](https://binance.com)
 - Pares: TODOS/ZEC
 - Suporta: Transparente (depósito em endereço TEX)
-- Tempo de depósito: 20 minutos
+- Tempo de depósito: 10 minutos
 - Ironwood: Não aplicável, apenas endereços transparentes
 ___
 
@@ -69,9 +69,8 @@ ___
 - Site: [Bitfinex](https://bitfinex.com)
 - Pares: TODOS/ZEC
 - Suporta: Transparente
-- Tempo de depósito: 25 minutos 
+- Tempo de depósito: 9 minutos
 - Ironwood: Não aplicável, apenas endereços transparentes
-___
 
 ### [Coinbase](https://coinbase.com)
 
@@ -82,7 +81,7 @@ ___
 - Site: [Coinbase](https://coinbase.com)
 - Pares: TODOS/ZEC
 - Suporta: Transparente
-- Tempo de depósito: 150 minutos
+- Tempo de depósito: 26 minutos
 - Ironwood: Não aplicável, apenas endereços transparentes
 ___
 
@@ -95,9 +94,8 @@ ___
 - Site: [Gemini](https://gemini.com)
 - Pares: TODOS/ZEC
 - Suporta: Transparente | Saques blindados e unificados, Orchard desde novembro de 2025
-- Tempo de depósito: 50 minutos 
+- Tempo de depósito: 10 minutos
 - Ironwood: Saques blindados suportados, pool não informada
-___
 
 ### [HTX](https://www.htx.com)
 
@@ -109,7 +107,7 @@ ___
 - Pares: TODOS/ZEC
 - Suporta: Transparente
 - Status: Depósitos e saques de ZEC atualmente suspensos (segundo a API pública da HTX, novembro de 2026); negociação à vista ainda listada
-- Tempo de depósito: 35 minutos 
+- Tempo de depósito: 12 minutos 
 - Ironwood: Não aplicável, apenas endereços transparentes
 ___
 
@@ -122,9 +120,8 @@ ___
 - Site: [Kraken](https://kraken.com)
 - Pares: TODOS/ZEC
 - Suporta: Transparente
-- Tempo de depósito: 60 minutos
+- Tempo de depósito: 21 minutos
 - Ironwood: Não aplicável, apenas endereços transparentes
-___
 
 ### [KuCoin](https://kucoin.com)
 
@@ -135,9 +132,8 @@ ___
 - Site: [KuCoin](https://kucoin.com)
 - Pares: TODOS/ZEC
 - Suporta: Transparente
-- Tempo de depósito: 20 minutos 
+- Tempo de depósito: 7 minutos
 - Ironwood: Não aplicável, apenas endereços transparentes
-___
 
 ## [OKX (antiga OKEx)](https://www.okx.com)
 
@@ -148,7 +144,7 @@ ___
 - Site: [OKX](https://www.okx.com)
 - Pares: TODOS/ZEC
 - Suporta: Transparente
-- Tempo de depósito: 25 minutos 
+- Tempo de depósito: 9 minutos
 - Ironwood: Não aplicável, apenas endereços transparentes
 ___
 

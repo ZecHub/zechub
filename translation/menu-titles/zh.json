@@ -230,6 +230,7 @@
   "guides/Visualizing_the_Zcash_Network.md": "可视化 Zcash 网络",
   "guides/Ywallet_FROST_Demo.md": "Ywallet FROST 演示",
   "guides/Zcash_Agent_Skills.md": "Zcash Agent Skills：面向 AI 编码代理的最新 Zcash 知识",
+  "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": "使用 Cupcake 和 LeekWallet进行 Zcash 冷存储",
   "guides/Zcash_Devtool.md": "Zcash 开发工具 [Devtool]",
   "guides/Zcash_Improvement_Proposals.md": "Zcash 改进提案 (Improvement Proposals)",
   "guides/Zcash_Js.md": "Zcash JS 开发者指南",
