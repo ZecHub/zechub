@@ -608,9 +608,9 @@
 ## [ShapeShift](https://shapeshift.com/)
  ![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
  - Source Code: https://github.com/ShapeShift/web
- - Devices: Web | Mobile
- - Operating System: Web Browser | Android | iOS
- - Wallet Support: Self-Custodial Wallet | Hardware Wallet Integration
+ - Devices: Mobile | Web
+ - Operating System: Android | iOS | Browser
+ - Wallet Support: Self-Custodial | Hardware
  - Pools: Transparent | Shielded (Sapling)
  - Features: Self-Custodial | Multi-Chain | Decentralized Exchange (DEX) | Cross-Chain Swaps | ZEC Support | Shielded Transactions
  - NU7: Not Verified
