@@ -580,7 +580,7 @@
 ---
 
  ## [Cupcake Wallet](https://cupcakewallet.com/)
- ![logo](/content-images/wallets/Cupcake Wallet.webp "Cupcake Wallet")
+ ![logo](/content-images/wallets/cupcake-wallet.webp "Cupcake Wallet")
  - Source Code: https://github.com/cake-tech/cupcake
  - Devices: Mobile | Hardware
  - Operating System: Android | iOS
@@ -593,7 +593,7 @@
 ---
 
 ## [Wizard Wallet](https://wizardwallet.app/)
- ![logo](/content-images/wallets/Wizard Wallet.webp "Wizard Wallet")
+ ![logo](/content-images/wallets/wizard-wallet.webp "Wizard Wallet")
  - Devices: Mobile | Desktop
  - Operating System: Android | iOS | macOS
  - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
