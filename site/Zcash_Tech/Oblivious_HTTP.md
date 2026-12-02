@@ -6,7 +6,7 @@ Oblivious HTTP (OHTTP) is an IETF standard ([RFC 9458](https://www.rfc-editor.or
 
 * A light wallet server can't read your shielded transactions, but it sees your IP address and when you are active (see [Lightwallet Nodes](/zcash-tech/lightwallet-nodes)). OHTTP removes the IP address from that picture.
 * Your wallet encrypts each request to the **gateway** and sends it through a **relay**. The relay sees your IP but can't read the request. The gateway reads the request but only sees the relay's address.
-* Your privacy depends on the relay and gateway operators not combining their records. ZODL's design has the relay run by an independent operator.
+* Your privacy depends on the relay and gateway operators not combining their records. ZODL's design has the relays run by independent operators, and since 3.22.0 the app shows Private as active only when every relay it may use is on its independent list.
 * In ZODL for Android, **Private** (OHTTP) is the default connection mode. **Public** and **Manual** are the alternatives, and Tor is still available.
 * It covers the wallet's own server requests, exchange rates, swaps and Flexa's API calls. It does not cover custom servers, Flexa's web pages and images, or links you open.
 
@@ -21,8 +21,10 @@ Until now the main way to remove it was Tor. OHTTP is a second way, built into t
 ZODL's OHTTP setup has three hops:
 
 ```
-Wallet  →  Relay (independent operator)  →  OHTTP gateway (ZODL)  →  lightwalletd → Zebra
+Wallet  →  Relay (one of several independent operators)  →  OHTTP gateway (ZODL)  →  lightwalletd → Zebra
 ```
+
+Since ZODL for Android 3.22.0 (November 30), each request goes through one of several independent relays, picked using relay weights that ZODL signs. The list of relays that count as independent comes from ZODL's shared app configuration (app-config 1.2.0, the same list the iOS app uses) rather than being written into the app. If that list is missing or malformed, the app treats no relay as independent and doesn't offer Private.
 
 1. The wallet fetches the gateway's public key configuration and checks its signature (an Ed25519-signed envelope, pinned in the app). It fetches it through the relay, with a DNS-over-HTTPS lookup as the fallback.
 2. It encodes the request as Binary HTTP ([RFC 9292](https://www.rfc-editor.org/rfc/rfc9292.html)) and seals it with HPKE ([RFC 9180](https://www.rfc-editor.org/rfc/rfc9180.html)) to the gateway's key.
@@ -92,6 +94,6 @@ Neither one hides what you ask for from whoever answers the request. That is the
 
 * [RFC 9458: Oblivious HTTP](https://www.rfc-editor.org/rfc/rfc9458.html)
 * [zodl-ohttp repository](https://github.com/zodl-inc/zodl-ohttp) and its [architecture document](https://github.com/zodl-inc/zodl-ohttp/blob/main/docs/architecture.md)
-* [ZODL for Android changelog](https://github.com/zodl-inc/zodl-android/blob/main/CHANGELOG.md) (3.20.0)
+* [ZODL for Android changelog](https://github.com/zodl-inc/zodl-android/blob/main/CHANGELOG.md) (3.20.0, 3.22.0)
 
 **Last updated:** November 2026
