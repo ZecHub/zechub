@@ -584,7 +584,7 @@
  - Source Code: https://github.com/cake-tech/cupcake
  - Devices: Mobile | Hardware
  - Operating System: Android | iOS
- - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing
+ - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing | Self-Custodial
  - Pools: Transparent | Sapling | Orchard | Ironwood
  - Features: Self-Custodial | Air-Gapped Signing | Shielded Transactions | On-Demand Shielding | QR Code Communication | Offline Private Key Storage
  - NU7: Ready
@@ -596,7 +596,7 @@
  ![logo](/content-images/wallets/Wizard Wallet.webp "Wizard Wallet")
  - Devices: Mobile | Desktop
  - Operating System: Android | iOS | macOS
- - Wallet Support: 24-Word Recovery Phrase | Self-Custodial | Secure Key Storage
+ - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
  - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
  - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
  - NU7: Not Verified
