@@ -65,3 +65,4 @@ Coin
 # 2026-11-17.
 Console
 MicroSD
+Time
