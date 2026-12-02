@@ -579,10 +579,10 @@
 
 ---
 
- ## [Cupcake Wallet](https://cupcakewallet.com/)
- ![logo](/content-images/wallets/cupcake-wallet.webp "Cupcake Wallet")
+## [Cupcake Wallet](https://cupcakewallet.com/)
+![logo](/content-images/wallets/cupcake-wallet.webp "Cupcake Wallet")
  - Source Code: https://github.com/cake-tech/cupcake
- - Devices: Mobile | Hardware
+- Devices: Mobile | Hardware
  - Operating System: Android | iOS
  - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing | Self-Custodial
  - Pools: Transparent | Sapling | Orchard | Ironwood
@@ -593,8 +593,8 @@
 ---
 
 ## [Wizard Wallet](https://wizardwallet.app/)
- ![logo](/content-images/wallets/wizard-wallet.webp "Wizard Wallet")
- - Devices: Mobile | Desktop
+![logo](/content-images/wallets/wizard-wallet.webp "Wizard Wallet")
+- Devices: Mobile | Desktop
  - Operating System: Android | iOS | macOS
  - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
  - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
