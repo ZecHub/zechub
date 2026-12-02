@@ -4270,11 +4270,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -5829,6 +5829,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "ee": {
@@ -6257,11 +6265,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+handfix",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -9012,11 +9020,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -9028,11 +9036,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -9803,6 +9811,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "es": {
@@ -10567,11 +10583,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna+es-review-followup+es-review-followup-fix",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/FROST_and_Viewing_Keys_Zcash_Dash_Interop.md": {
@@ -10591,11 +10607,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+handfix",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -11790,6 +11806,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "fa": {
@@ -11858,11 +11882,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "3876b57a2717f660dde975a788c6040b07388322",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Memos.md": {
@@ -12218,11 +12242,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "3e7d8fd97cca61094248e8cda98967a3773ebed8",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
@@ -13777,6 +13801,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "fr": {
@@ -14189,11 +14221,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "20cb6427599f11f55ade213465530332767078dd",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -14205,11 +14237,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "6d6087f8a5cace89aa418af61dfd6e9b6ff39d3b",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+glossary-v2",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -15764,6 +15796,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "hi": {
@@ -16176,11 +16216,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -16192,11 +16232,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -17751,6 +17791,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "id": {
@@ -18163,11 +18211,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -18179,11 +18227,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -19739,6 +19787,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "ig": {
@@ -20487,11 +20543,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+handfix",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -21504,11 +21560,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Solswap.md": {
@@ -21725,6 +21781,14 @@
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     }
   },
@@ -22138,11 +22202,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -22154,11 +22218,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -23714,6 +23778,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "ja": {
@@ -24359,11 +24431,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+handfix",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Faucets.md": {
@@ -24415,11 +24487,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Mobile_Top_Ups.md": {
@@ -25701,6 +25773,14 @@
       "mode": "full",
       "tool": "codex/gpt-6-sol",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "ko": {
@@ -26113,11 +26193,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -26129,11 +26209,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -27688,6 +27768,14 @@
       "src": "sha256:7a72b2e1fedcd1c5073475a7f9fb5b03d420a57ab781c1ef4f8f962397171931",
       "tool": "codex/gpt-6-sol",
       "src_commit": "aee9db982ed4cd3db732d4d8684380baf122dcf3"
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "pt": {
@@ -28100,11 +28188,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "84dfe93ac0abdb98ffb96b34fce23d1522fa12fe",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -28116,11 +28204,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "c1730e239e6cfcc1a8f19fdf240ea90dbad8a4f9",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+glossary-v3",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -29675,6 +29763,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "ru": {
@@ -30087,11 +30183,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -30103,11 +30199,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -31662,6 +31758,14 @@
       "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
       "tool": "codex/gpt-6-sol",
       "src_commit": "6fd5b9c5cd9ca6171c747c6126963be6d6e8f057"
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "sw": {
@@ -32074,11 +32178,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -32090,11 +32194,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -33649,6 +33753,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "tr": {
@@ -34077,11 +34189,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
-      "mode": "full",
-      "tool": "openai/gpt-6-luna+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -35636,6 +35748,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "uk": {
@@ -36048,11 +36168,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -36064,11 +36184,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -37624,6 +37744,14 @@
       "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
       "tool": "codex/gpt-6-sol",
       "src_commit": "6fd5b9c5cd9ca6171c747c6126963be6d6e8f057"
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
+      "edited": false
     }
   },
   "yo": {
@@ -40223,11 +40351,11 @@
       "edited": false
     },
     "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:93c1a939f712d5fc802de0f729195d1e7f235900f5112665e75a366642dce31c",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
@@ -40239,11 +40367,11 @@
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:0cd19ea2ab0f1222b6787e9464d20472542ecb1075262495e13e88c4c1d025d3",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -41469,6 +41597,14 @@
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     }
   }
