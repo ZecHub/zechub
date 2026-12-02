@@ -50,13 +50,15 @@ Building Zebra requires Rust, libclang, and a C++ compiler.
 
 ### Install and Start
 
-On x86_64 or aarch64 Linux with glibc 2.34 or newer (Ubuntu 22.04+, Debian 12+, RHEL 9+, Amazon Linux 2023), you can skip the build dependencies and install a signed pre-built binary:
+On x86_64 or aarch64 Linux with glibc 2.34 or newer (Ubuntu 22.04+, Debian 12+, RHEL 9+, Amazon Linux 2023), you can skip the build dependencies and use a pre-built binary. Most GitHub releases from v6.0.0 on attach `zebrad-<version>-<target>.tar.gz` archives, a `SHA256SUMS` file signed with Cosign, and a Sigstore build-provenance attestation for each archive. To check the signature and the attestation before you run `zebrad`, follow [Pre-built binaries](https://zebra.zfnd.org/user/install.html#pre-built-binaries) in the Zebra Book.
+
+`cargo binstall` installs the same archive, but it does not check the signature or the attestation:
 
 ```
 cargo binstall zebrad
 ```
 
-The same binaries are attached to every GitHub release as `zebrad-<version>-<target>.tar.gz`, each with a SHA-256 checksum, a Sigstore build-provenance attestation and a Cosign signature. On older platforms, use the Docker image or build from source.
+Since Zebra 7.2.0, `cargo binstall zebrad` no longer falls back to third-party QuickInstall builds when a release has no archive for your platform. It builds from source instead, which needs the build dependencies above. On older platforms, use the Docker image or build from source.
 
 To build from source, get the code and build the release binary:
 
@@ -97,7 +99,7 @@ Installation guide: [zebra.zfnd.org/user/install.html](https://zebra.zfnd.org/us
 
 ### Custom Build Features
 
-  - Extend Zebra's functionality with additional Cargo features such as Prometheus metrics, Sentry monitoring, experimental Elasticsearch support, and more.
+  - Extend Zebra's functionality with additional Cargo features such as Prometheus metrics, Sentry monitoring, OpenTelemetry tracing, and more.
 
   - Combine multiple features by listing them as parameters of the `--features` flag during installation.
 
