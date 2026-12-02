@@ -97,9 +97,11 @@ Xlẽ nu geɖe: [ZIP 209: Mègana Chain Value Pool Balances Siwo Doa Dzidzɔ Tso
 
 ---
 
-## Ɣeyiɣi Si Gbɔna Ƒe Ɖeɖeɖewo
+## Nusi gaɖoɖo [transaction] ɖea fia ƒe ŋgɔkpɔkpɔ
 
-ECC ƒe team la le RPC mɔnu yeye aɖewo wɔm le `zcashd` me (si ɖe `z_sendmany` teƒe) si ana be zãlawo nakpɔ gaɖoɖo si wodo ɖaɖa daɖi, eye woaxɔe alo woagbe edzi le eƒe ɣaɣla ƒe nɔnɔwo nu.
+Le ɣeyiɣi si woŋlɔ thread sia me la, ECC ƒe team si nɔ anyi ɣemaɣi (azɔe nye ZODL, Zcash Open Development Lab, si ƒe Zashi gakotoku [wallet] azɔ nye Zodl) ɖo eɖokui be yewoaɖe `zcashd` RPC mɔnu yeye aɖewo, si ana be zãlawo nakpɔ gaɖoɖo [transaction] si wodo ɖaɖa daɖi, eye woaxɔe alo woagbe edzi le eƒe ɣaɣla [privacy] ƒe nɔnɔwo nu. Le wɔnɛ la me, `zcashd` xɔ `privacyPolicy` argument le [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html) dzi, si gba fexexe ɖe sia ɖe si aɖe nu geɖe wu ale si policy la ɖe mɔe (si wotsɔna le gɔmedzedze me nye `FullPrivacy`). `zcashd` ŋutɔ va ɖo eƒe [agbeƒe ƒe nuwuwu](https://zcash.github.io/zcash/user/end-of-life.html) le July 18, 2026, eye megaƒo du o.
+
+Eƒe gakotoku [wallet] si woɖo ɖe ete, [Zallet](https://github.com/zcash/zallet) (le beta me), le dzidzedze ƒe asinyeawo dom ɖe asi. Eƒe [RPC ƒe nusi wogblɔ le eme](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) hã ƒo nu tso `pczt_create`, si wɔa gaɖoɖo [transaction] eye wògblɔa ɣaɣla [privacy] ƒe dzidzedze ƒe ɖoɖo si le vevie wu si wòhiã, kple `pczt_sign`, si dea asi le eŋu ne ame si yɔe la de dzesi be wòse ɖoɖo ma vɔ. Wo katã wɔnɛ be ɖoɖo si me woɖea ŋku ɖe nu gbã hafi wodea asi le eŋu la, abe alɔɖeɖe ma ƒe kaɖi la gblɔe ene.
 
 ---
 

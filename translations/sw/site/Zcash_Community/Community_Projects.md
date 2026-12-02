@@ -1,21 +1,21 @@
-# Miradi ya Jumuiya
+# Miradi ya Jamii
 
-Gundua vifaa [tools], pochi [wallets], programu tumizi, maktaba, na mipango ya mfumo ikolojia iliyojengwa na jumuiya ya Zcash na mfumo mpana wa ikolojia wa maarifa sifuri [zero-knowledge].
+Gundua vifaa, pochi, programu, maktaba, na mipango ya mfumo ikolojia iliyojengwa na jamii ya Zcash na mfumo mpana wa ikolojia wa maarifa sifuri [zero-knowledge].
 
 ---
 
-## Elimu, Vyombo vya Habari, na Jumuiya
+## Elimu, Vyombo vya Habari, na Jamii
 
 ### My First Zcash
-Kitabu kazi cha elimu kilichoundwa na jumuiya ya kimataifa ya Zcash.  
+Kitabu cha kazi cha elimu kilichoundwa na jamii ya kimataifa ya Zcash.  
 [Tembelea](https://github.com/massadoptionorg/My-First-Zcash)
 
 ### ZECPublish
-Mitandao ya kijamii inayotumia blockchain ya Zcash na inayokinza udhibiti. Inajumuisha saraka ya watumiaji wa Zcash na ubao wa ujumbe usiojulikana.  
-(Tovuti kwa sasa haipatikani tangu Septemba 2026.)
+Mitandao ya kijamii inayokinza udhibiti, inayoendeshwa na blockchain ya Zcash. Inajumuisha orodha ya watumiaji wa Zcash na ubao wa ujumbe usiojulikana.  
+(Tovuti haipatikani kwa sasa tangu Septemba 2026.)
 
 ### ZK Radio
-Kituo cha redio mtandaoni cha kuarifu, kuelimisha, na kuburudisha jumuiya ya Zcash. Kimetengenezwa na Zcash en Español na ZKAV Club.  
+Kituo cha redio mtandaoni cha kuhabarisha, kuelimisha, na kuburudisha jamii ya Zcash. Kimeundwa na Zcash en Español na ZKAV Club.  
 [Tembelea](https://zcashesp.com/zk-radio/)
 
 ### ZShieldHer
@@ -23,11 +23,11 @@ Tovuti ya elimu ya Zcash kwa waathirika wa ukatili wa nyumbani.
 [Tembelea](https://zshieldher.com/)
 
 ### ZecForge
-Jukwaa la watayarishi la mfumo ikolojia wa Zcash linalolenga kuwaingiza watumiaji wapya, maendeleo ya watayarishi, na usambazaji wa maudhui.  
+Kituo cha watayarishi kwa mfumo ikolojia wa Zcash kinacholenga kuwaingiza washiriki wapya, maendeleo ya watayarishi, na usambazaji wa maudhui.  
 [Tembelea](https://x.com/zec_forge)
 
 ### Mfululizo wa Video wa Mastering Zcash
-Mfululizo wa kina wa elimu unaohusu teknolojia ya Zcash, kriptografia, uchumi, na utawala [governance].  
+Mfululizo wa kina wa elimu unaohusu teknolojia ya Zcash, kriptografia, uchumi, na utawala.  
 [Tembelea](https://www.youtube.com/watch?v=YWUzh_VtrR8)
 
 ### Zcast
@@ -35,75 +35,79 @@ Podikasti ya Zcash kwa lugha ya Kihispania yenye masasisho ya hivi karibuni ya m
 [Tembelea](https://www.youtube.com/@ZcastEsp)
 
 ### Zero-knowledge Audiovisual Club (ZKAV)
-Muungano wa sauti na taswira unaotanguliza faragha, unaofundisha, kushirikiana kuunda, na kutoa msaada wa hiari wa AV kwa matukio ya jumuiya za teknolojia huria na zilizogatuliwa [decentralized].  
+Muungano wa sauti na picha unaotanguliza faragha, unaotoa mafunzo, kushirikiana kuunda, na msaada wa hiari wa AV kwa matukio ya jumuiya za teknolojia za chanzo huria na zilizogatuliwa.  
 [Tembelea](https://zkav.club/)
 
 ### Shule ya Mtandao ya Zcash
-Maudhui ya elimu yaliyopangwa kwa watumiaji wapya na wasanidi programu [developers] wa Zcash.  
+Maudhui ya elimu yaliyopangwa kwa watumiaji wapya na wasanidi programu wa Zcash.  
 [Jukwaa](https://forum.zcashcommunity.com/t/zcash-network-school/55269)
 
 ### Zectastic
-Tovuti shirikishi yenye michezo yenye mada ya Zcash na matukio ya moja kwa moja ya jumuiya.  
+Tovuti shirikishi yenye michezo yenye mandhari ya Zcash na matukio ya moja kwa moja ya jamii.  
 [Tembelea](https://zectastic.com/)
 
-### Programu Tumizi ya ZEC
-Programu tumizi ya simu inayokusanya habari za ZEC, shughuli za jumuiya, taarifa za mtandao, pochi, masoko ya kubadilishana sarafu [exchanges], na rasilimali za mfumo ikolojia mahali pamoja.  
+### Programu ya ZEC
+Programu ya simu inayokusanya habari za ZEC, shughuli za jamii, taarifa za mtandao, pochi, masoko ya kubadilishana sarafu, na rasilimali za mfumo ikolojia mahali pamoja.  
 [Jukwaa](https://forum.zcashcommunity.com/t/zec-app-is-coming-soon/56605)
 
-### Jumuiya ya PGPZ
-Kitovu cha jumuiya cha Pretty Good Policy for Zcash (PGPZ), mpango wa sera wa Washington D.C. unaolenga pesa za kidijitali zinazohifadhi faragha, uzingatiaji wa vitendo, na nafasi ya Zcash katika maslahi ya umma.  
+### Jamii ya PGPZ
+Kitovu cha jamii cha Pretty Good Policy for Zcash (PGPZ), mpango wa sera wa Washington D.C. unaolenga fedha za kidijitali zinazohifadhi faragha, uzingatiaji wa vitendo, na nafasi ya Zcash katika maslahi ya umma.  
 [Tembelea](https://community.pgpz.org/)
 
 ### Gleyo
-Jukwaa la ushirikishaji na zawadi za jumuiya lililoundwa kwa jumuiya za Zcash, miradi ya Web3, na mashirika ya Web2. Linasaidia jumuiya kuwaingiza na kuwashirikisha wanachama kupitia misheni, gumzo, na zawadi, huku likiwawezesha watumiaji kupata na kutoa ZEC za faragha.  
+Jukwaa la ushirikishwaji wa jamii na zawadi lililoundwa kwa jamii za Zcash, miradi ya Web3, na mashirika ya Web2. Husaidia jamii kuwaingiza na kuwashirikisha wanachama kupitia majukumu, gumzo, na zawadi, huku likiruhusu watumiaji kupata na kutoa ZEC za faragha.  
 [Tembelea](https://gleyo.app/)
 
 ### Kitovu cha Ruzuku cha Zcash
-Dashibodi (dashboard) ya ruzuku inayolenga jumuiya, iliyoundwa kurahisisha jinsi ruzuku za Zcash zinavyogunduliwa, kufuatiliwa, na kukaguliwa. Inakusanya maombi ya ruzuku, hatua muhimu, bajeti, mijadala, na uchanganuzi mahali pamoja kwa kuvuta data ya moja kwa moja kutoka hazina ya Zcash Community Grants GitHub. Jukwaa linalenga kutoa uzoefu ulio wazi zaidi na rafiki kwa watumiaji kwa waombaji, wanachama wa kamati, na wakaguzi wa jumuiya.  
+Dashibodi ya ruzuku inayolenga jamii, iliyoundwa kurahisisha jinsi ruzuku za Zcash zinavyogunduliwa, kufuatiliwa, na kukaguliwa. Huleta maombi ya ruzuku, hatua muhimu, bajeti, majadiliano, na uchanganuzi mahali pamoja kwa kuvuta data ya moja kwa moja kutoka hazina ya Zcash Community Grants GitHub. Jukwaa linalenga kutoa uzoefu ulio wazi zaidi na rahisi kutumia kwa waombaji, wajumbe wa kamati, na wakaguzi wa jamii.  
 [Tembelea](https://zgrantshub.com/)
+
+### Mwongozo wa ZEC
+Mwongozo wa bure wa wanaoanza kuhusu Zcash kwa Kiingereza rahisi: ZEC ni nini, pochi, ununuzi, kuweka katika bwawa la faragha, na aina za anwani. Ni huru na sio rasmi. Hauhusiani na ECC wala Zcash Foundation.  
+[Tembelea](https://zec.guide/)
 
 ---
 
 ## Pochi na Vifaa vya Malipo
 
 ### CipherPay
-Malipo ya faragha kwa mtandao. Isiyohifadhiwa na mtu mwingine [non-custodial], bila KYC. Wafanyabiashara hupokea ZEC moja kwa moja kwenye anwani za faragha [shielded addresses].  
+Malipo ya faragha [private payments] kwa intaneti. Haihifadhiwi na mtu mwingine, haina KYC. Wauzaji hupokea ZEC moja kwa moja katika anwani za faragha.  
 [Tembelea](https://www.cipherpay.app/en)
 
 ### eZcash
-Pochi ya Zcash yenye vipengele kamili, rahisi kutumia, na ya mifumo mingi, yenye msaada wa kujikinga kiotomatiki.  
+Pochi ya Zcash ya mifumo mingi, yenye vipengele kamili na rahisi kutumia, yenye usaidizi wa kujikinga kiotomatiki.  
 [Tembelea](https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App)
 
 ### Pochi ya Nozy
-Pochi ya Zcash inayotanguliza Orchard, iliyoundwa kwa zebrad na lightwalletd. Inasaidia kutuma na kupokea kwa faragha kabisa, usimamizi salama wa funguo za ndani, na madokezo ya Ironwood (NU6.3) pamoja na uhamishaji kutoka Orchard hadi Ironwood. Anwani za uwazi [transparent addresses] hukataliwa katika mifumo ya malipo inayomkabili mtumiaji.  
+Pochi ya Zcash inayotanguliza Orchard, iliyoundwa kwa zebrad na lightwalletd. Inasaidia kutuma na kupokea kwa faragha kamili, usimamizi salama wa funguo za ndani, madokezo ya Ironwood (NU6.3), na uhamishaji kutoka Orchard hadi Ironwood. Anwani za uwazi zinakataliwa katika mchakato wa malipo unaomkabili mtumiaji.  
 [Tembelea](https://github.com/LEONINE-DAO/Nozy-wallet)
 
 ### Overpay.com
-Lango la malipo linalowawezesha watumiaji kutumia ZEC za faragha kwa ununuzi wa ulimwengu halisi (kwa sasa liko katika alpha).  
+Lango la malipo linalowaruhusu watumiaji kutumia ZEC za faragha katika manunuzi ya ulimwengu halisi (kwa sasa liko katika alpha).  
 [Tembelea](https://overpay.com)
 
 ### ZcashToCash
-ZcashToCash (zcashto.cash) — ZEC kwenda Cash App, Chime, Monzo, Revolut, Venmo, au Zelle kupitia Peer. ZEC hubadilishwa kuwa USDC (NEAR), kisha agizo la Peer kwenye Base huachilia USDC baada ya mpokeaji kuthibitisha malipo ya fiat. Mpokeaji huona jina la mtumiaji la programu tumizi ya malipo. Si CEX, wala si ZEC inayoshikiliwa katika escrow.  
+ZcashToCash (zcashto.cash) — ZEC hadi Cash App, Chime, Monzo, Revolut, Venmo, au Zelle kupitia Peer. ZEC hubadilishwa kuwa USDC (NEAR), kisha oda ya Peer kwenye Base hutoa USDC baada ya mpokeaji kuthibitisha malipo ya fiat. Mpokeaji huona jina la mtumiaji la programu ya malipo. Si CEX, wala si ZEC inayoshikiliwa kama dhamana.  
 [Tembelea](https://zcashto.cash/)
 
 ### Pochi ya Zafu
-Pochi huria ya faragha ya Zcash na Penumbra. Kiendelezi cha kivinjari chenye uthibitishaji wa upande wa mteja, usanifu wa light client uliothibitishwa, utiaji sahihi wa baridi, multisig ya FROST, na hakuna ufunguo wa kutazama [viewing key] unaoondoka kwenye kifaa.  
+Pochi ya faragha ya chanzo huria kwa Zcash na Penumbra. Kiendelezi cha kivinjari chenye uthibitishaji wa upande wa mteja, usanifu wa light client uliothibitishwa, utiaji sahihi wa nje ya mtandao, multisig ya FROST, na hakuna ufunguo wa kutazama unaoondoka kwenye kifaa.  
 [Tembelea](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
 
 ### ZGo
-Daftari la fedha la Zcash linalowawezesha wauzaji na wafanyabiashara kupokea malipo ya Zcash.  
+Daftari la Zcash linalowawezesha wachuuzi na wafanyabiashara kukubali malipo ya Zcash.  
 [Tembelea](https://zgo.cash)
 
 ### Zimppy
-Itifaki ya Malipo ya Mashine (MPP) ya Zcash. Imeundwa kwa mawakala wa AI na mitiririko ya kazi otomatiki ya mashine-kwa-mashine. Inasaidia malipo ya Orchard ya faragha kabisa.  
+Itifaki ya Malipo ya Mashine (MPP) kwa Zcash. Imeundwa kwa mawakala wa AI na michakato ya kiotomatiki ya mashine-kwa-mashine. Inasaidia malipo ya Orchard yaliyo ya faragha kamili.  
 [Tembelea](https://zimppy.xyz/)
 
 ### Pochi ya Dizzy
-Boti ya Discord inayotoa ufikiaji usio na vikwazo na salama wa miamala ya Zcash.  
+Boti ya Discord inayotoa ufikiaji rahisi na salama wa miamala ya Zcash.  
 [Tembelea](https://forum.zcashcommunity.com/t/dizzy-wallet-a-dedicated-zcash-wallet-for-discord/43988)
 
 ### ZODL
-Pochi kuu ya Zcash kutoka ZODL (awali Zashi). Inapatikana kwenye iOS na Android. Inasaidia ZEC za faragha na upigaji kura wa wenye sarafu wa NU7.  
+Pochi kuu ya Zcash kutoka ZODL (zamani Zashi). Inapatikana kwenye iOS na Android. Inasaidia ZEC za faragha na upigaji kura wa wamiliki wa sarafu wa NU7.  
 [Tembelea](https://zodl.com/)
 
 ### Pochi ya Noir
@@ -111,83 +115,88 @@ Pochi ya Zcash inayolenga faragha, iliyoundwa kwa miamala rahisi na ya faragha y
 [Jukwaa](https://forum.zcashcommunity.com/t/first-look-at-noir-wallet/55667)
 
 ### ZecVault
-Pochi ya akiba inayotegemea malengo, iliyojengwa juu ya miamala ya Zcash ya faragha.  
+Pochi ya akiba inayotegemea malengo, iliyojengwa juu ya miamala ya faragha ya Zcash.  
 [Jukwaa](https://forum.zcashcommunity.com/t/zecvault-a-goal-based-savings-wallet-built-on-zcash-shielded-transactions/55464)
 
 ### Zkool
-Mrithi wa YWallet. Inasaidia Ironwood, bwawa la sasa la faragha [shielded pool].  
+Mrithi wa YWallet. Inasaidia Ironwood, bwawa la faragha la sasa.  
 [Jukwaa](https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139)
 
 ### MonteZecret
-Pochi ya majaribio, nyepesi ya eneo-kazi ya Zcash iliyoandikwa kwa Rust.  
+Pochi ya majaribio, nyepesi ya eneo-kazi kwa Zcash, iliyoandikwa kwa Rust.  
 [Jukwaa](https://forum.zcashcommunity.com/t/montezecret-a-desktop-wallet-for-zcash-in-rust-instead-of-tweets/56164)
 
 ### Gem Wallet
-Pochi ya minyororo mingi, huria, na ya kujihifadhi inayosaidia kutuma, kupokea, na kubadilisha ZEC.  
+Pochi ya chanzo huria, ya minyororo mingi, inayojihifadhi yenyewe, inayosaidia kutuma, kupokea, na kubadilisha ZEC.  
 [Tembelea](https://gemwallet.com/)
 
 ### TIPZ
-Jukwaa la vidokezo la moja kwa moja lisilohifadhiwa na mtu mwingine ambapo kila kidokezo hufika kama ZEC ya faragha. Linaunga mkono njia za kuingiza fedha za cross-chain kupitia NEAR Intents.  
+Jukwaa la moja kwa moja lisilohifadhiwa na mtu mwingine la kutoa zawadi, ambapo kila zawadi hufika kama ZEC ya faragha. Linasaidia njia za kuingia cross-chain kupitia NEAR Intents.  
 [Tembelea](https://tipz.cash/)
 
 ### CYZE
-Pochi shirikishi na jukwaa la uratibu linaloruhusu wanachama wengi wa timu kusimamia pamoja fedha za Zcash za faragha. Linatumia sahihi za kizingiti za FROST, likiwezesha makundi kuidhinisha kwa pamoja miamala ya Orchard bila kumpa mshiriki mmoja udhibiti kamili wa pochi.  
+Pochi shirikishi na jukwaa la uratibu linaloruhusu wanatimu wengi kusimamia fedha za Zcash za faragha pamoja. Linatumia sahihi za kizingiti za FROST, likiwezesha vikundi kuidhinisha miamala ya Orchard kwa pamoja bila kumpa mshiriki mmoja udhibiti kamili wa pochi.  
 [Tembelea](https://github.com/JustShieldMe/Cyze)
 
 ### Pendrake Watch
-Pochi ya eneo-kazi ya kutazama pekee, iliyoundwa kwa watu binafsi na mashirika yanayohitaji kufuatilia fedha za faragha bila uwezo wa kuzitumia. Inasaidia ufuatiliaji wa miamala na salio, madokezo ya Orchard na Sapling, utazamaji wa jumbe [memo], tathmini ya kihistoria ya fiat, arifa za miamala, usimbaji fiche [encryption] wa pochi, na vipengele vya kushiriki skrini vinavyolenga faragha.  
+Pochi ya eneo-kazi ya kutazama pekee, iliyoundwa kwa watu binafsi na mashirika yanayohitaji kufuatilia fedha za faragha bila kuwa na uwezo wa kuzitumia. Inasaidia ufuatiliaji wa miamala na salio, madokezo ya Orchard na Sapling, kutazama ujumbe, tathmini ya kihistoria ya fiat, arifa za miamala, usimbaji fiche wa pochi, na vipengele vya kushiriki skrini vinavyolenga faragha.  
 [Tembelea](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+Hazina ya pamoja ya Zcash iliyojengwa juu ya FROST. Sehemu salama ambayo kikundi chako hufungua pamoja — ufunguo huzaliwa ukiwa umegawanywa kati ya wanachama wako na haukusanywi kamwe. Kila malipo huhitaji sahihi za idadi yako ya kutosha. Ni ya faragha kwa nje, ya uwazi kwa ndani. Inatanguliza matumizi ya ndani, haina telemetry, ina ZEC halisi kwenye mainnet, na ni chanzo huria.  
+[Tembelea](https://www.konclave.xyz)
+
 
 ---
 
 ## Vivinjari, Data, na Dashibodi za Mtandao
 
 ### ZecBlock
-Kivinjari cha blockchain cha Zcash kinachotanguliza faragha (awali CipherScan). Kimejengwa kwa Next.js 15, TypeScript, na Rust/WASM. Utafutaji hauvujishi metadata ya hoja. Kiolesura kilichojengwa upya chenye ukurasa wa nyumbani unaoweza kubinafsishwa, maswali na majibu ya mnyororo [chain] (beta), chati zinazoweza kushirikiwa, na zaidi.  
+Kivinjari cha blockchain ya Zcash kinachotanguliza faragha (zamani CipherScan). Kimejengwa kwa Next.js 15, TypeScript, na Rust/WASM. Utafutaji hauvuji metadata ya hoja. Kiolesura kilichojengwa upya kina ukurasa wa nyumbani unaoweza kubinafsishwa, maswali na majibu ya mnyororo (beta), chati zinazoweza kushirikiwa, na zaidi.  
 [Tembelea](https://zecblock.com/)
 
 ### Exblo
-Kivinjari cha block kilichoundwa kwa kupima miamala kwenye Testnet ya Zcash.  
+Kivinjari cha block kilichoundwa kujaribu miamala kwenye Testnet ya Zcash.  
 [Tembelea](https://web.archive.org/web/20241206041317/https://testnet.exblo.app/)
 
 ### OpenZcash
-Dashibodi ya uwazi ya umma ya Dev Fund ya Zcash, ikijumuisha uhasibu wa ruzuku wa ZCG na FPF, Lockbox, utawala, na utoaji wa fedha.  
+Dashibodi ya uwazi wa umma kwa Dev Fund ya Zcash, ikijumuisha uhasibu wa ruzuku za ZCG na FPF, Lockbox, utawala, na utoaji wa fedha.  
 [Tembelea](https://openzcash.org/)
 
 ### Kivinjari cha Block cha Zcash
-Kivinjari cha block cha kina cha Zcash kutoka Nighthawk Apps.  
+Kivinjari cha block cha Zcash chenye maelezo kamili kutoka Nighthawk Apps.  
 [Tembelea](https://mainnet.zcashexplorer.app/)
 
 ### Zcash.Space
-Kichanganuzi cha Unified Address cha Zcash kinachotumia kivinjari kwa ajili ya kuchunguza Unified Addresses.  
+Kichanganuzi cha Unified Address cha Zcash kinachotegemea kivinjari, kwa ajili ya kukagua Unified Addresses.  
 [Tembelea](https://zcash.space/)
 
 ### ZecMap
 Ramani ya kimataifa ya biashara na maeneo yanayokubali Zcash.  
 [Tembelea](https://zecmap.com/)
 
-### ZECping
-Kifaa cha kuangalia muda wa majibu ya gRPC wa node za Zcash lightwalletd.  
+### zecping
+Kifaa cha kukagua nyakati za majibu ya gRPC za node za Zcash lightwalletd.  
 [Tembelea](https://github.com/zecrocks/zecping)
 
 ### ZecStats
-Dashibodi ya takwimu za mtandao wa Zcash za wakati halisi na vipimo vya ulinzi wa faragha.  
+Dashibodi ya takwimu za wakati halisi za mtandao wa Zcash na vipimo vya kuweka katika bwawa la faragha.  
 [Tembelea](https://zecstats.com)
 
 ### ZecZcash
-Tovuti huru ya data, vifaa, na utafiti wa Zcash. Inajumuisha kivinjari, vifaa vya soko na kupunguzwa kwa nusu [halving], miongozo ya pochi, na habari za mfumo ikolojia. Haihusiani na ECC wala Zcash Foundation.  
+Tovuti huru ya data, vifaa, na utafiti wa Zcash. Inajumuisha kivinjari, vifaa vya soko na kupunguzwa kwa nusu, miongozo ya pochi, na habari za mfumo ikolojia. Haihusiani na ECC wala Zcash Foundation.  
 [Tembelea](https://zeczcash.com/)
 
 ### zecprice
-Kifaa cha kufuatilia na vipimo vya data kwa utendaji wa bei ya soko wa Zcash.  
+Kifaa cha kufuatilia na vipimo vya data kwa utendaji wa bei ya soko la Zcash.  
 [Tembelea](https://zecprice.com)
 
 ### Zlink
-Saraka ya kupata viungo, vifaa, na taarifa kuhusu mfumo ikolojia wa Zcash.  
+Orodha ya kupata viungo, vifaa, na taarifa kuhusu mfumo ikolojia wa Zcash.  
 [Tembelea](https://web.archive.org/web/20250309010146/https://zlink.click/)
 
 ### Zecmarket
-Soko linalotanguliza faragha la mfumo ikolojia wa Zcash. Malipo hukamilishwa moja kwa moja, na jukwaa halishikilii kamwe fedha zako.  
+Soko linalotanguliza faragha katika mfumo ikolojia wa Zcash. Malipo hutatuliwa moja kwa moja, na jukwaa halishikilii fedha zako kamwe.  
 [Tembelea](https://zecmarket.org/)
 
 ### Zecsite
@@ -196,7 +205,7 @@ Tovuti tuli inayolenga faragha, inayokusanya habari, takwimu, na maudhui ya elim
 [Jukwaa](https://free2z.cash/zCat/zpage/zecsite-static-javascript-free-website-generator-in-java-for-zcash-news)
 
 ### ZEC-OS
-Kiolesura cha eneo-kazi cha mtindo wa retro kinachounganisha vifaa na taarifa mbalimbali za mfumo ikolojia wa Zcash katika programu tumizi moja. Kinajumuisha kivinjari cha blockchain, kitazamaji cha mempool, takwimu za mtandao, chati za kihistoria, taarifa za bwawa la faragha, vifaa vya uchimbaji [mining], kisimbuzi cha Unified Address, kikokotoo, michezo, terminal, na huduma nyinginezo.  
+Kiolesura cha eneo-kazi chenye mtindo wa zamani kinachounganisha vifaa na taarifa mbalimbali za mfumo ikolojia wa Zcash katika programu moja. Kinajumuisha kivinjari cha blockchain, kitazamaji cha mempool, takwimu za mtandao, chati za kihistoria, taarifa za bwawa la faragha, vifaa vya uchimbaji, kisimbuzi cha Unified Address, kikokotoo, michezo, terminal, na vifaa vingine.  
 [Tembelea](https://www.zec-os.com/)
 
 ---
@@ -204,88 +213,88 @@ Kiolesura cha eneo-kazi cha mtindo wa retro kinachounganisha vifaa na taarifa mb
 ## Utambulisho, Majina, na Uzoefu wa Mtumiaji
 
 ### ZcashNames
-Majina yanayosomeka kwa binadamu kwa anwani za faragha za Zcash (kwa mfano, `alice.zec` hutafsiriwa kuwa Unified Address).  
+Majina yanayosomeka na binadamu kwa anwani za faragha za Zcash (kwa mfano, `alice.zec` hutatuliwa kuwa Unified Address).  
 [Tembelea](https://www.zcashnames.com/)
 
 ### Zapp / JustZappIt
-Mjumbe anayoweka faragha mbele, anayeunganisha mazungumzo ya ZEC na malipo ya ulimwengu halisi.  
+Mjumbe unaotanguliza faragha unaounganisha mazungumzo ya ZEC na malipo ya ulimwengu halisi.  
 [Tembelea](https://www.justzappit.xyz/)
 
 ### Zentat
 Kiendelezi cha kivinjari kinachobadilisha bei za sarafu za fiat kuwa ZEC kwa wakati halisi unapovinjari wavuti.  
 [Tembelea](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
 
-### Shielded Wall
-Jukwaa la maungamo lisilomtambulisha mtumiaji linalotumia faragha ya Zcash.  
-[Tembelea](https://web.archive.org/web/20260823052743/https://shieldedwall.org/)
-
 ### Ztrash
-Kikasha cha barua pepe cha matumizi ya muda mfupi kinacholipiwa kwa ZEC za faragha.  
+Kikasha cha barua pepe cha muda kinacholipiwa kwa ZEC za faragha.  
 [Tembelea](https://ztrash.com/)
 
 ### LiveZEC
-Jukwaa la vidokezo linalolenga faragha kwa watangazaji wa moja kwa moja, linalowawezesha watazamaji kutuma ZEC za faragha moja kwa moja kwenye pochi ya mtangazaji inayojihifadhi.  
+Jukwaa la zawadi kwa watangazaji wa moja kwa moja linalolenga faragha, linalowawezesha watazamaji kutuma ZEC za faragha moja kwa moja kwenye pochi ya mtangazaji inayojihifadhi yenyewe.  
 [Tembelea](https://zec.live/)
 
 ### ZecLedger
-Kifaa cha kufuatilia fedha na uhasibu kinachohifadhi faragha kwa Zcash. Kinaunganisha dashibodi ya umma ya data ya mtandao wa uwazi na uhasibu wa ndani wa faragha unaotumia funguo za kutazama bila kuzifichua, kikisaidia watumiaji kufuatilia salio, historia ya miamala, msingi wa gharama, na hatimaye upangaji wa bajeti na ripoti zilizo tayari kwa kodi huku kikiweka fedha zao salama na za faragha.  
+Kifaa cha kufuatilia fedha na uhasibu kinachohifadhi faragha kwa Zcash. Kinaunganisha dashibodi ya umma ya data ya mtandao wa uwazi na uhasibu wa ndani wa faragha unaotumia funguo za kutazama bila kuzifichua, kikisaidia watumiaji kufuatilia salio, historia ya miamala, msingi wa gharama, na hatimaye bajeti na ripoti zilizo tayari kwa kodi huku fedha zao zikibaki salama na za faragha.  
 [Tembelea](https://zecledger-web.vercel.app/)
 
-### Uthibitishaji kwa ZcashMe
-Mfumo wa uthibitishaji unaolenga faragha unaotumia miamala ya Zcash ya faragha kama utaratibu wa kuingia. Watumiaji huchanganua msimbo wa QR na kutuma muamala mdogo wa uthibitishaji. Hazina ya msimbo imehifadhiwa kwenye kumbukumbu na kusomwa pekee, kwa hiyo mradi hauendelezwi tena.  
+### Uthibitishaji kwa kutumia ZcashMe
+Mfumo wa uthibitishaji unaolenga faragha unaotumia miamala ya Zcash ya faragha kama utaratibu wa kuingia. Watumiaji huchanganua msimbo wa QR na kutuma muamala mdogo wa uthibitishaji. Hazina imehifadhiwa kwenye kumbukumbu (ya kusoma pekee), kwa hivyo mradi hautunzwe tena.  
 [Tembelea](https://github.com/zcashme/zns-login)
 
 ---
 
-## Msanidi Programu, Upimaji, na Miundombinu
+## Wasanidi Programu, Majaribio, na Miundombinu
 
 ### Ztreamer
-Kitekelezaji kilichoboreshwa sana cha huria cha indexer ya Zcash na itifaki ya lightwallet (CompactTxStreamer), kinachoungwa mkono na node ya Zakura iliyopachikwa. Huendesha node + indexer + seva ya pochi katika mchakato mmoja (ztreamerd); kinaunga mkono gRPC na P2P v2 ya Zakura. Uorodheshaji wa haraka wa kihistoria na utoaji wenye muda mdogo wa kusubiri kwa pochi nyepesi.  
+Kiorodheshi cha Zcash cha chanzo huria kilichoboreshwa sana na utekelezaji wa lightwallet-protocol (CompactTxStreamer), unaoungwa mkono na node ya Zakura iliyopachikwa. Huendesha node + kiorodheshi + seva ya pochi katika mchakato mmoja (ztreamerd); inasaidia gRPC na P2P ya Zakura v2. Hutoa uorodheshaji wa haraka wa kihistoria na huduma yenye muda mdogo wa kusubiri kwa pochi nyepesi.  
 [Tembelea](https://github.com/zcashlabs/ztreamer)  
 [Crate](https://crates.io/crates/ztreamer-indexer)
 
 ### Ziggurat
-Kifurushi cha majaribio ya mtandao kwa wasanidi programu wa zcashd na Zebra. Kinajumuisha kitambazaji cha Zcash.  
+Kifurushi cha majaribio ya mtandao kwa wasanidi programu wa zcashd na Zebra. Kinajumuisha kitambaa cha Zcash.  
 [Tembelea](https://github.com/equilibriumco/ziggurat-zcash)
 
 ### ZecDev
-Kifurushi cha vifaa kinachotanguliza Linux, kinachoanzisha mtandao wa regtest wa Zebra wenye chanzo cha sarafu za bure [faucet], vianzio vya Unified Address, na lightwalletd au Zaino, pamoja na Actions za GitHub zinazoweza kutumika tena kwa mitiririko ya mwanzo-hadi-mwisho ya faragha.  
+Zana inayotanguliza Linux, inayoanzisha mtandao wa regtest wa Zebra wenye chanzo cha sarafu za bure, vielelezo vya Unified Address, na lightwalletd au Zaino, pamoja na Actions za GitHub zinazoweza kutumika tena kwa mtiririko wa mwisho hadi mwisho wa faragha.  
 [Tembelea](https://github.com/zecdev)
 
 ### Miundombinu ya Fuzzing Inayoongozwa na Coverage ya Zebra
-Upimaji wa kimfumo wa vipengele vya uchanganuzi, mtandao, na kriptografia vya Zebra dhidi ya ingizo lenye muundo mbovu.  
+Upimaji wa kimfumo wa vipengele vya uchanganuzi, mitandao, na kriptografia vya Zebra dhidi ya ingizo lenye muundo mbaya.  
 [Jukwaa](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/234)
 
 ### FROST
-Kazi ya mpango wa sahihi za kizingiti (FROST) inayosukumwa mbele kwa ajili ya matumizi mapana katika mfumo ikolojia wa Zcash.  
+Kazi ya mpango wa sahihi za kizingiti (FROST) inayoendelezwa ili kupitishwa kwa upana zaidi katika mfumo ikolojia wa Zcash.  
 [Tasnifu](https://eprint.iacr.org/2020/852)
 
 ### MonteZcret Benchmark
-Mradi huria wa upimaji wa utendaji unaotathmini mbinu tofauti za kusawazisha data ya blockchain ya Zcash.  
+Mradi wa chanzo huria wa upimaji wa utendaji unaotathmini mbinu tofauti za kusawazisha data ya blockchain ya Zcash.  
 [Tembelea](https://github.com/openkoder/benchmarks_zcash/)
+
+### AppliedZcash
+Miundo kwa wasanidi programu wa Zcash ya kujenga programu kutoka madokezo ya faragha, jumbe, na funguo, yenye maonyesho ya moja kwa moja.  
+[Tembelea](https://appliedzcash.com/)
 
 ---
 
-## Programu Panazotumia Zcash
+## Programu Pana Zinazotumia Zcash
 
 ### aftok
-Muundo wa ushirika na wa kupanga biashara kutoka chini kwenda juu, uliojengwa juu ya Zcash.  
+Muundo wa shirika la biashara la ushirika, kutoka chini kwenda juu, uliojengwa juu ya Zcash.  
 [Tembelea](https://aftok.com)
 
 ### ZK Global Credit
-Miundombinu ya mikopo na upigaji kura ya asili ya Zcash kwa selective disclosure, utayari wa kukamilisha malipo, sifa ya kuvuka mipaka, na utawala wa faragha.  
+Miundombinu ya mikopo na upigaji kura asilia wa Zcash kwa selective disclosure, utayari wa utatuzi, sifa ya kuvuka mipaka, na utawala wa faragha.  
 [Tembelea](https://zkglobalcredit.tech/)
 
 ### Free2Z
-Kifaa cha kuunda maudhui bila kujulikana na michango ya faragha kinachotumia Zcash.  
+Kifaa cha kuunda maudhui bila kujulikana na michango ya faragha kinachoendeshwa na Zcash.  
 [Tembelea](https://free2z.cash)
 
 ### Rhea Finance
-Lango la Zcash linalotoa pochi ya kivinjari na ufikiaji wa DeFi wa cross-chain.  
+Lango la Zcash linalotoa pochi ya kivinjari na ufikiaji wa DeFi cross-chain.  
 [Jukwaa](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073)
 
 ### BazaarSwap
-DEX ya asili ya Zcash inayoleta ZEC za faragha katika DeFi ya Web3 kupitia WalletConnect.  
+DEX asilia ya Zcash inayoleta ZEC za faragha katika DeFi ya Web3 kupitia WalletConnect.  
 [Jukwaa](https://forum.zcashcommunity.com/t/introducing-bazaarswap-bringing-zec-to-web3-defi/55479)
 
 ### DCRDEX
@@ -293,19 +302,19 @@ Soko la kubadilishana sarafu lililogatuliwa la Decred linalosaidia Zcash.
 [Tembelea](https://dex.decred.org)
 
 ### Brave Wallet
-Pochi ya kivinjari yenye msaada wa Zcash.  
+Pochi ya kivinjari yenye usaidizi wa Zcash.  
 [Tembelea](https://brave.com/wallet/)
 
 ### Nano-GPT
-Jukwaa la AI linalotoa ufikiaji wa miundo mingi bora ya AI huku likisaidia malipo ya sarafu za kripto, ikijumuisha Zcash.  
+Jukwaa la AI linalotoa ufikiaji wa miundo mingi bora ya AI huku likisaidia malipo ya sarafu za kidijitali, ikijumuisha Zcash.  
 [Tembelea](https://nano-gpt.com/conversation/new)
 
 ### zk.poker
-Jukwaa la poker la rika-kwa-rika linalounganisha usimbaji fiche wa mwanzo-hadi-mwisho, poker ya kiakili, na teknolojia ya faragha ya Zcash. Limeundwa ili mwendeshaji asihitaji kujua kadi za wachezaji wala kushikilia moja kwa moja fedha za kamari.  
+Jukwaa la poker la mtu-kwa-mtu linalounganisha usimbaji fiche wa mwisho hadi mwisho, mental poker, na teknolojia ya faragha ya Zcash. Limeundwa ili mwendeshaji asihitaji kujua kadi za wachezaji wala kushikilia moja kwa moja fedha za kamari.  
 [Tembelea](https://zkbtc.org/)
 
 ### ZKöy
-Mchezo wa sherehe wa mtindo wa Werewolf kwa vikundi vilivyo katika chumba kimoja. Wachezaji hujiunga kupitia simu zao; kila chaguo la usiku na kila kura hufungwa kama ujumbe wa faragha (shielded memo) kwenye testnet ya Zcash. Mchezo unapoisha, seed, salt na ufunguo wa kutazama (viewing key) hufichuliwa ili mtu yeyote aweze kuthibitisha matokeo on-chain.  
+Mchezo wa sherehe wa mtindo wa Werewolf kwa vikundi vilivyomo katika chumba kimoja. Wachezaji hujiunga kupitia simu zao; kila uchaguzi na kura ya usiku hufungwa kama ujumbe wa faragha kwenye testnet ya Zcash, na mchezo unapokwisha, seed, salt, na ufunguo wa kutazama hufichuliwa ili yeyote aweze kukagua matokeo on-chain.  
 [Tembelea](https://zkoy.fun)
 
 ---
@@ -313,9 +322,9 @@ Mchezo wa sherehe wa mtindo wa Werewolf kwa vikundi vilivyo katika chumba kimoja
 ## Mashirika na Maabara
 
 ### Shielded Labs
-Shirika huru la msaada wa Zcash linalofadhiliwa kwa michango na lenye makao Uswisi. Ni shirika la kwanza katika mfumo ikolojia ambalo halijawahi kupokea ufadhili kutoka Development Fund au zawadi za block.  
+Shirika huru la msaada wa Zcash lenye makao Uswisi, linalofadhiliwa na michango. Ni shirika la kwanza katika mfumo ikolojia ambalo halijawahi kupokea ufadhili wa Development Fund au thawabu za block.  
 [Tembelea](https://shieldedlabs.net/)
 
 ### Cypherpunk
-Kampuni inayojitolea kwa faragha, kujitawala, na maadili ya cypherpunk. Hutengeneza vifaa kwa watu binafsi wanaohitaji kulinda maisha yao ya kidijitali.  
+Kampuni inayojitolea kwa faragha, kujitawala, na maadili ya cypherpunk. Hutengeneza vifaa kwa watu wanaohitaji kulinda maisha yao ya kidijitali.  
 [Tembelea](https://cypherpunk.com/)

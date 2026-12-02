@@ -97,9 +97,11 @@ Daira가 앵커 위치를 설명합니다(zcon3).
 
 ---
 
-## 향후 개선 사항
+## 거래에서 공개되는 정보 미리 보기
 
-ECC 팀은 `zcashd`에서 새로운 RPC 메서드를 개발하고 있습니다(`z_sendmany` 대체). 이를 통해 사용자는 제안된 거래의 프라이버시 특성을 바탕으로 거래를 미리 확인하고 수락하거나 거부할 수 있게 됩니다.
+이 스레드가 작성되었을 당시 당시의 ECC 팀(현재는 ZODL, Zcash Open Development Lab이며, 이들의 Zashi 지갑은 현재 Zodl)은 사용자가 제안된 거래를 미리 확인하고 프라이버시(privacy) 특성에 따라 수락하거나 거부할 수 있도록 하는 새로운 `zcashd` RPC 메서드를 계획했습니다. 실제로 `zcashd`는 [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html)에 `privacyPolicy` 인수를 추가했으며, 이는 정책이 허용하는 범위를 초과하여 정보를 드러내는 모든 전송을 거부합니다(기본값은 `FullPrivacy`입니다). `zcashd` 자체는 2026년 7월 18일에 [수명 종료](https://zcash.github.io/zcash/user/end-of-life.html)에 도달했으며 더 이상 실행되지 않습니다.
+
+이를 대체한 지갑, [Zallet](https://github.com/zcash/zallet)(베타)는 동일한 정책 값을 유지합니다. [RPC 레퍼런스](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md)에도 거래를 구성하고 필요한 최소 프라이버시 정책을 보고하는 `pczt_create`와 호출자가 해당 정책을 확인한 후에만 서명하는 `pczt_sign`가 설명되어 있습니다. 이들을 함께 사용하면 해당 스레드에서 설명한 미리 보기 후 수락 흐름을 구현할 수 있습니다.
 
 ---
 

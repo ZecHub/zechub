@@ -118,3 +118,12 @@ ___
 
 - Weebụsaịtị: https://zcashto.cash/
 - Nkọwa: Iwepụta ego ZEC gaa fiat na-enweghị Onye nlekota site na Peer. Ziga ZEC nke e chebere echebe ma nata ego a kwụrụ na ngwa Kwụọ ụhwọ kwa ụbọchị dịka Venmo, Cash App, Revolut, Zelle, Chime, na Monzo gafee mpaghara karịrị 100. Ọ dịghị mkpa akaụntụ CEX; escrow na-emecha mgbe proof nke Kwụọ ụhwọ fiat gasịrị.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Weebụsaịtị: https://unpair.xyz
+- Nkọwa: Gbanwee akụ ọ bụla maka nke ọzọ site na pool nke e chebere echebe nke Zcash. Họrọ onye ga-edobe ZEC n'etiti nzọụkwụ abụọ ahụ: e-akpa ego eji otu ugboro n’ihe nchọgharị gị, sava nke Unpair, ma ọ bụ e-akpa ego Zcash nke gị. Enweghị akaụntụ. Mmalite mepere emepe.

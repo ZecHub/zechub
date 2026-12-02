@@ -128,9 +128,9 @@ Según la guía de operaciones para servir billeteras:
 
 ## ¿Dónde puedo obtener más información?
 
-* Repositorio de GitHub [Zinder](https://github.com/ZcashFoundation/zinder)
-* Versiones [Zinder](https://github.com/ZcashFoundation/zinder/releases) y [registro de cambios](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Qué es Zinder y qué no es](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [Implementación en una VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) y guías de ejecución de la [imagen para servir billeteras](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Zinder Repositorio de GitHub](https://github.com/ZcashFoundation/zinder)
+* [Zinder Versiones](https://github.com/ZcashFoundation/zinder/releases) y [registro de cambios](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
+* [Cómo funciona Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Implementación de Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) y [implementación en una VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Última actualización:** noviembre de 2026

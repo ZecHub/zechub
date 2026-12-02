@@ -97,9 +97,11 @@ Gụkwuo: [ZIP 209: Machibido Ntụle Uru Pool Chain Nke Anọghị n'Udi](https
 
 ---
 
-## Mmelite N'ọdịnihu
+## Ilegharị Anya Ihe Azụmahia Na-ekpughe
 
-Otu ECC na-arụ ọrụ na ụzọ RPC ọhụrụ na `zcashd` (nke ga-anọchi `z_sendmany`) nke ga-eme ka ndị ọrụ nwee ike ịhụ tupu oge eruo ma nabata/jụ Azụmahia a tụrụ aro dabere na njirimara Nzuzo ya.
+Mgbe e dere eriri mkparịta ụka a, otu ECC nke oge ahụ (nke bụzi ZODL, Zcash Open Development Lab, nke e-akpa ego [wallet] Zashi ya bụzi Zodl) zubere ụzọ RPC ọhụrụ nke `zcashd` ga-eme ka ndị ọrụ nwee ike hụ Azụmahia [transaction] a tụrụ aro tupu oge eruo ma nabata ma ọ bụ jụ ya dabere na njirimara Nzuzo [privacy] ya. N’ezie, `zcashd` nwetara paramita [argument] `privacyPolicy` na [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), nke na-ajụ izipu ọ bụla ga-ekpughe karịa ihe iwu [policy] na-ekwe (ndabara bụ `FullPrivacy`). `zcashd` n’onwe ya rutere [njedebe nke ndụ](https://zcash.github.io/zcash/user/end-of-life.html) ya na 18 Julaị 2026 ma ọ naghịzi arụ ọrụ.
+
+E-akpa ego [wallet] nnọchi ya, [Zallet](https://github.com/zcash/zallet) (nọ na beta), na-edobe otu ụkpụrụ policy ahụ. Ntụaka [RPC reference](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) ya na-akọwakwa `pczt_create`, nke na-ewu Azụmahia [transaction] ma na-akọwa ụkpụrụ Nzuzo [privacy] kacha nta ọ chọrọ, na `pczt_sign`, nke na-etinye mbinye aka naanị mgbe onye kpọrọ ya kwadoro ụkpụrụ ahụ. Ọnụ, ha na-enye usoro ibu ụzọ lelee, mesịa nakwere nke eriri mkparịta ụka ahụ kọwara.
 
 ---
 

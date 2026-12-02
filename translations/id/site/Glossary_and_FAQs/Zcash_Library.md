@@ -87,7 +87,7 @@ Glosarium komprehensif mengenai istilah kunci, konsep, dan sumber daya yang terk
 | Istilah | Definisi |
 |------|-----------|
 | Index | Indeks ZCX dari CoinDesk mewakili kurs spot real-time yang setara dengan USD untuk Zcash. [Indeks Harga](https://www.coindesk.com/indices/zcx/) |
-| Integrations | Anda dapat menerima pembayaran Zcash melalui sejumlah penyedia pihak ketiga. [Pemroses Pembayaran](https://z.cash/zcash-for-business/) |
+| Integrations | Anda dapat menerima pembayaran Zcash melalui sejumlah penyedia pihak ketiga. [Pemroses Pembayaran](/using-zcash/payment-processors) |
 | Interactive Proof System | Sebuah mesin abstrak yang memodelkan komputasi sebagai pertukaran pesan antara dua pihak: Prover dan Verifier. |
 | Investment | Sejumlah opsi finansial tersedia bagi investor institusional atau family office yang ingin mendapatkan eksposur terhadap Zcash. [Daftar lengkap](https://z.cash/investors/) |
 | Ironwood | Peningkatan jaringan NU6.3, aktif di mainnet sejak blok 3,428,143 pada 28 Juli 2026. Ironwood menambahkan pool terlindungi baru yang dibangun pada sirkuit Orchard yang telah dikoreksi dan menutup pool Orchard asli, sehingga siapa pun dapat memeriksa bahwa pasokan yang beredar benar. Aturan konsensusnya ditetapkan dalam [ZIP 258](https://zips.z.cash/zip-0258). [Ironwood](/zcash-tech/ironwood) |

@@ -97,9 +97,11 @@ Soma zaidi: [ZIP 209: Kataza Salio la Bwawa la Thamani ya Mnyororo Nje ya Masafa
 
 ---
 
-## Maboresho ya Baadaye
+## Kutazama Mapema Kile Ambacho Muamala Hufichua
 
-Timu ya ECC inafanyia kazi mbinu mpya za RPC katika `zcashd` (ikichukua nafasi ya `z_sendmany`) ambazo zitawawezesha watumiaji kuhakiki mapema na kukubali/kukataa muamala uliopendekezwa kulingana na sifa zake za faragha.
+Wakati makala hii iliandikwa, timu ya wakati huo ya ECC (sasa ZODL, Maabara ya Maendeleo Huria ya Zcash, ambayo pochi yake ya Zashi sasa ni Zodl) ilipanga mbinu mpya za RPC za `zcashd` ambazo zingewawezesha watumiaji kuhakiki mapema muamala uliopendekezwa na kuukubali au kuukataa kulingana na sifa zake za faragha [privacy]. Kwa vitendo, `zcashd` ilipata hoja ya `privacyPolicy` kwenye [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), ambayo hukataa utumaji wowote ambao ungefichua zaidi ya sera inavyoruhusu (chaguo-msingi ni `FullPrivacy`). `zcashd` yenyewe ilifikia [mwisho wa maisha](https://zcash.github.io/zcash/user/end-of-life.html) tarehe 18 Julai 2026 na haifanyi kazi tena.
+
+Pochi [wallet] yake mbadala, [Zallet](https://github.com/zcash/zallet) (katika beta), inadumisha vigezo vilevile vya sera. Marejeleo yake ya RPC [RPC reference](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) pia yanaeleza `pczt_create`, ambayo huunda muamala [transaction] na kuripoti sera ya chini zaidi ya faragha [privacy policy] inayohitaji, na `pczt_sign`, ambayo hutia sahihi tu baada ya mpigaji kuthibitisha kuwa ametambua sera hiyo. Kwa pamoja, hutoa utiririshaji wa kazi wa kukagua kwanza kisha kukubali ambao mjadala ulieleza.
 
 ---
 

@@ -97,9 +97,11 @@ Daira 解释锚点位置（zcon3）：
 
 ---
 
-## 未来改进
+## 预览交易 [transaction] 会揭示什么
 
-ECC 团队正在 `zcashd` 中开发新的 RPC 方法（取代 `z_sendmany`），让用户能够根据提议交易的隐私特征预览并接受/拒绝该交易。
+在撰写本主题时，当时的 ECC 团队（现为 ZODL，即 Zcash 开放开发实验室，其 Zashi 钱包现为 Zodl）计划推出新的 `zcashd` RPC 方法，让用户能够预览提议的交易，并根据其隐私特征接受或拒绝该交易。实际上，`zcashd` 在 [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html) 上新增了一个 `privacyPolicy` 参数，该参数会拒绝任何披露的信息超过策略允许范围的发送操作（默认值为 `FullPrivacy`）。`zcashd` 本身于 2026 年 7 月 18 日达到其 [生命周期终止](https://zcash.github.io/zcash/user/end-of-life.html)，且不再运行。
+
+其替代钱包[wallet] [Zallet](https://github.com/zcash/zallet)（测试版）保留了相同的策略值。其 [RPC 参考文档](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md)还描述了`pczt_create`，它会构建一笔交易[transaction]并报告所需的最低隐私[privacy]策略；以及`pczt_sign`，它仅在调用方确认该策略后才签名。这些内容共同提供了该讨论串所述的“先预览、后接受”流程。
 
 ---
 
