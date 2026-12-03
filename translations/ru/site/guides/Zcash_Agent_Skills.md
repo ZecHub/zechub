@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Zcash_Agent_Skills.md" target="_blank">
-<img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+<img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Навыки агента Zcash: актуальные знания об Zcash для ИИ-агентов, работающих с кодом

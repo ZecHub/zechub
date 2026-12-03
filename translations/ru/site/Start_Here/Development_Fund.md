@@ -28,8 +28,8 @@
 |---|---|---|
 | С 2016 по 2020 год | **Вознаграждение основателей.** Выплачивалось основателям Zcash, ранним инвесторам, сотрудникам и Zcash Foundation до первого халвинга | 20% на вознаграждение основателей |
 | С ноября 2020 по ноябрь 2024 года | **Фонд развития**, созданный [Canopy](/zcash-tech/canopy) ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% Major Grants (позднее Zcash Community Grants) |
-| С ноября 2024 по ноябрь 2025 года | **Lockbox**, созданный [NU6](/zcash-tech/nu6) ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% в Deferred Dev Fund Lockbox, где средства хранились, пока сообщество не решит, как их использовать |
-| С ноября 2025 года по настоящее время | **Управление держателями монет**, установленное [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% в Coinholder-Controlled Fund, начальный капитал которого составили средства из Lockbox |
+| С ноября 2024 по ноябрь 2025 года | **Заблокированный резерв (Lockbox)**, созданный [NU6](/zcash-tech/nu6) ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% в резерв отложенного финансирования развития (Deferred Dev Fund Lockbox), где средства хранились, пока сообщество не решит, как их использовать |
+| С ноября 2025 года по настоящее время | **Управление держателями монет**, установленное [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% в фонд под управлением держателей монет (Coinholder-Controlled Fund), начальный капитал которого составили средства из заблокированного резерва (Lockbox) |
 
 Во всех периодах майнеры получали оставшиеся 80%.
 

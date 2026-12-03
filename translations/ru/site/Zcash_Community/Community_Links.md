@@ -21,7 +21,7 @@
 - [Zcash Foundation](https://discord.gg/na6QZNd) - Обновления фонда и вопросы управления
 - [ZecHub DAO](https://discord.gg/zcash) - Участники сообщества DAO
 
-### <span translate="no" class="notranslate">Mastodon / Decentralized Social</span>
+### <span translate="no" class="notranslate">Mastodon / Децентрализованные социальные сети</span>
 
 - [ZecHub.Social](https://zechub.social/public/local) - Экземпляр Mastodon для сообщества Zcash
 - [Bluesky @zcashesp.bsky.social](https://bsky.app/profile/zcashesp.bsky.social) - Zcash en Espanol в Bluesky (перешли с X после блокировки аккаунта)
@@ -73,8 +73,8 @@ Zcash имеет активное глобальное присутствие в
 
 ## Ресурсы
 
-- [ZcashСайт сообщества](https://www.zcashcommunity.com/)
-- [ZecHubВики](https://zechub.wiki)
-- [ZcashЦентр грантов](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [ZcashГлобальные амбассадоры](https://zechub.wiki/zcash-community/zcash-global-ambassadors) — обзор программы в этой вики (zcashambassadors.com недоступен)
+- [Сайт сообщества Zcash](https://www.zcashcommunity.com/)
+- [Вики ZecHub](https://zechub.wiki)
+- [Центр грантов Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
+- [Глобальные амбассадоры Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) — обзор программы в этой вики (zcashambassadors.com недоступен)
 - [ZEC Bounties](https://bounties.zechub.wiki/)

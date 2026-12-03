@@ -1,4 +1,4 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Принимайте приватные пожертвования в ZEC как некоммерческая организация в США
+# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="Значок финансов"/> Принимайте приватные пожертвования в ZEC как некоммерческая организация в США
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
@@ -18,7 +18,7 @@
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это?
 
 - Благотворительные организации США категории 501(c)(3), церкви и общественные группы, которые хотят принимать ZEC
 - Казначеи, бухгалтеры и члены совета директоров, настраивающие приём криптовалютных пожертвований
@@ -28,7 +28,7 @@
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Проблема
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок предупреждения"/> Проблема
 
 Большинство сервисов криптовалютных пожертвований для благотворительных организаций США предоставляют прозрачный адрес или конвертируют для вас пожертвование через такой адрес. На прозрачном адресе любой может увидеть каждое пожертвование, его сумму и ваш баланс. Донор, который намеренно жертвует приватно, теряет эту приватность в момент поступления пожертвования.
 
@@ -36,7 +36,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Что остаётся конфиденциальным, а что нет
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок замка"/> Что остаётся конфиденциальным, а что нет
 
 | | Защищённое пожертвование на ваш защищённый адрес |
 |---|---|
@@ -47,7 +47,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Что вам понадобится
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Что вам понадобится
 
 - Политика приёма пожертвований, утверждённая вашим советом директоров и охватывающая криптовалюту
 - [кошелёк](/using-zcash/wallets) с защищёнными адресами, контролируемый организацией
@@ -56,7 +56,7 @@
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Пошаговое руководство
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Пошаговое руководство
 
 ### Шаг 1: Определите свою политику
 
@@ -68,7 +68,7 @@
 ### Шаг 2: Настройте кошелёк, который контролирует организация
 
 - Создайте кошелёк на устройстве организации, а не на личном телефоне.
-- Храните seed-фразу офлайн у двух должностных лиц, каждое из которых может получить к ней доступ.
+- Храните сид-фразу офлайн у двух должностных лиц, каждое из которых может получить к ней доступ.
 - Для совместного контроля см. [Управление приватным фондом сообщества](/zcash-use-cases/private-community-treasury).
 
 ### Шаг 3: Опубликуйте защищённый адрес
@@ -97,7 +97,7 @@ IRS считает ZEC имуществом ([Notice 2014-21](https://www.irs.go
 
 Донор должен получить его до подачи налоговой декларации ([Publication 526](https://www.irs.gov/pub/irs-pdf/p526.pdf)). Организации обычно отправляют его до 31 января следующего года; проще всего отправить его сразу.
 
-### Шаг 6: Подпишите Form 8283 для пожертвований свыше $5,000
+### Шаг 6: Подпишите форму 8283 для пожертвований свыше $5,000
 
 Если донор заявляет сумму более $5,000, ему требуется квалифицированная оценка. Криптовалюта не считается ценной бумагой, торгуемой на публичном рынке, поэтому требование оценки распространяется на неё ([Publication 526](https://www.irs.gov/pub/irs-pdf/p526.pdf), [CCA 202302012](https://www.irs.gov/pub/irs-wd/202302012.pdf)). Донор предоставляет вам [Form 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf), а вы подписываете часть получателя пожертвования в разделе B. Ваша подпись подтверждает, что вы получили ZEC в указанную дату; она не подтверждает оценку донора ([IRS FAQ, Q36](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
 
@@ -113,7 +113,7 @@ IRS считает ZEC имуществом ([Notice 2014-21](https://www.irs.go
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Анонимные доноры: что они могут и не могут заявить
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Анонимные доноры: что они могут и не могут заявить
 
 - Приватность от общественности — не то же самое, что анонимность для вас. Донор может пожертвовать приватно и при этом указать свой email в поле мемо, чтобы получить квитанцию.
 - Донор, который остаётся для вас анонимным, не может получить подтверждение, поэтому не может вычесть одно пожертвование на сумму $250 или больше.
@@ -124,7 +124,7 @@ IRS считает ZEC имуществом ([Notice 2014-21](https://www.irs.go
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Распространённые ошибки, которых следует избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Распространённые ошибки, которых следует избегать
 
 - Хранение пожертвований в личном кошельке сотрудника
 - Публикация прозрачного адреса или адреса депозита на бирже в качестве адреса для пожертвований
@@ -134,7 +134,7 @@ IRS считает ZEC имуществом ([Notice 2014-21](https://www.irs.go
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Результат
 
 Вы можете:
 - Принимать ZEC, не раскрывая своих доноров или баланс
@@ -155,7 +155,7 @@ IRS считает ZEC имуществом ([Notice 2014-21](https://www.irs.go
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Связанные материалы
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Связанные материалы
 
 - [Получение пожертвований приватно](/zcash-use-cases/receive-donations-privately) — та же идея для физических лиц
 - [Ведение учёта с защищёнными ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) — мемо и ключи просмотра для вашего учёта

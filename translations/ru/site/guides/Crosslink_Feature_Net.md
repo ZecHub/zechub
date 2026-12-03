@@ -165,7 +165,7 @@ $env:ZEBRA_MINING__INTERNAL_MINER_THREADS = "4"
 
 В нижней правой части приложения есть кнопка **Receive cTAZ**. В исходном коде версии 14 одно нажатие отправляет 0,5 cTAZ из кошелька крана в ваш кошелёк ([сумма](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3073), [отправка](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L5018-L5021)). Кран — это один кошелёк, который есть в каждой копии приложения ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3579-L3583)), а вкладка **Faucet Wallet** показывает его баланс.
 
-Кнопка отключена, если у крана нет более 5,01 cTAZ в экранированных монетах ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L3975-L3989)). На вкладке учитываются и добытые краном монеты, а они становятся экранированными только партиями ровно по 10 cTAZ плюс комиссия ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L4880-L4884)), поэтому вкладка может показывать много средств, пока кнопка остаётся серой. В этом запуске она оставалась серой 8 и 9 октября, а при наведении показывала «The faucet is mining more funds.», хотя вкладка отображала 14,74695 cTAZ.
+Кнопка отключена, если у крана нет более 5,01 cTAZ в защищённых монетах ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L3975-L3989)). На вкладке учитываются и добытые краном монеты, а они становятся защищёнными только партиями ровно по 10 cTAZ плюс комиссия ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L4880-L4884)), поэтому вкладка может показывать много средств, пока кнопка остаётся серой. В этом запуске она оставалась серой 8 и 9 октября, а при наведении показывала «The faucet is mining more funds.», хотя вкладка отображала 14,74695 cTAZ.
 
 **Когда кнопка серая, обратитесь к собственному узлу.** У узла есть метод запроса крана, `requestfaucetdonation` ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L314-L315)), к которому не применяется правило кнопки о 5,01 cTAZ. Подставьте свой адрес вместо `YOUR_ADDRESS` (это поле `address` из `wallet_spendable_funds` ниже):
 
@@ -214,7 +214,7 @@ Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'applicat
 }
 ```
 
-Суммы указаны в затоши: 100 000 000 составляют один cTAZ. Экранированным монетам нужны 3 подтверждения, прежде чем они станут доступными для траты ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L621-L634)). Монеты от крана и других участников поступают в `spendable_zats`. Добытые монеты прозрачны, поэтому поступают в `unshielded_zats` ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L4659)).
+Суммы указаны в затоши: 100 000 000 составляют один cTAZ. Защищённым монетам нужны 3 подтверждения, прежде чем они станут доступными для траты ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L621-L634)). Монеты от крана и других участников поступают в `spendable_zats`. Добытые монеты прозрачны, поэтому поступают в `unshielded_zats` ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L4659)).
 
 Через один блок после второго стейка в этом запуске остаток баланса отображался в разделе `pending_zats`. Несколькими блоками позже он снова стал доступен для траты.
 
@@ -421,7 +421,7 @@ http://127.0.0.1:8232
 
 **Стейкинг в последние минуты окна.** Правило проверяется относительно блока, включающего вашу транзакцию ([источник](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-consensus/src/transaction.rs#L941-L953)), поэтому стейк должен быть добыт до закрытия окна, а не просто отправлен.
 
-**Ожидание, что вы намайнитe свой стейк.** Четырёхпоточный майнер CPU на Intel Core i5-8350U не нашёл блока с 8 по 9 октября. Получите первые cTAZ из крана или от другого участника.
+**Ожидание, что вы намайните свой стейк.** Четырёхпоточный майнер CPU на Intel Core i5-8350U не нашёл блока с 8 по 9 октября. Получите первые cTAZ из крана или от другого участника.
 
 **Повторное нажатие, потому что казалось, будто ничего не произошло.** Каждое нажатие на сумму создаёт новый заблокированный стейк. Сначала проверьте историю кошелька или `wallet_staking_positions`.
 
@@ -436,8 +436,8 @@ http://127.0.0.1:8232
 - [Crosslink Protocol](/zcash-tech/crosslink-protocol) — проект, который тестирует эта сеть
 - [Shielded Labs](/zcash-organizations/shielded-labs) — команда, стоящая за Crosslink
 - [Verifying Zcash Releases](/guides/verifying-zcash-releases) — что контрольная сумма доказывает и чего не доказывает
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — узел, на котором построено приложение Feature Net
-- [Zcash Testnet](/using-zcash/testnet) — обычная тестовая сеть Zcash, которая является другой сетью
+- [Полный узел Zebra](/zcash-tech/zebra-full-node) — узел, на котором построено приложение Feature Net
+- [Тестовая сеть Zcash](/using-zcash/testnet) — обычная тестовая сеть Zcash, которая является другой сетью
 
 ## Источники
 

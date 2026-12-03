@@ -1,4 +1,4 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Куда пожертвовать ZEC
+# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="Значок финансов"/> Куда пожертвовать ZEC
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
@@ -16,7 +16,7 @@
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это?
 
 - Владельцы ZEC, которые хотят поддержать важное для них дело
 - Доноры, желающие сохранить конфиденциальность своего пожертвования
@@ -26,7 +26,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Защищённый или прозрачный: почему это важно
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок замка"/> Защищённый или прозрачный: почему это важно
 
 Когда вы отправляете ZEC из защищённого кошелька на **защищённый** адрес, сумма, отправитель и получатель остаются конфиденциальными.
 
@@ -36,30 +36,30 @@
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Некоммерческие организации, принимающие защищённый ZEC
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Некоммерческие организации, принимающие защищённый ZEC
 
 | Организация | Чем занимается | Страница пожертвований | Адрес | Примечания |
 |---|---|---|---|---|
-| Zcash Foundation | Некоммерческая организация США, создающая инфраструктуру Zcash, например Zebra и FROST | [Форма пожертвования](https://www.jotform.com/form/251874383638065) | Защищённый (Unified) | Указывает, что является организацией 501(c)(3), а пожертвования в ZEC дают право на налоговый вычет. Если вам нужна квитанция, форма запрашивает дату, сумму и стоимость в USD |
-| Mothers Against Cruel Sentencing | Группа из США, выступающая против несправедливых тюремных сроков | [Пожертвовать](https://mothersagainstcruelsentencing.org/donate/) | Защищённый (Unified) | Указывает, что является организацией 501(c)(3), а пожертвования дают право на налоговый вычет |
-| ZecHub | Образовательный центр сообщества, создавшего эту вики | [Пожертвовать](https://zechub.wiki/donation) | Защищённый (Unified) | Налоговый статус не указан |
-| Open Privacy Research Society | Канадская некоммерческая организация, создавшая приватный мессенджер Cwtch | [Пожертвовать](https://openprivacy.ca/donate/) | Защищённый (Sapling) | Канадское общество; указывает, что пожертвования не подлежат налоговому вычету. Адрес — Sapling, а не Unified |
+| Zcash Foundation | Некоммерческая организация США, создающая инфраструктуру Zcash, например Zebra и FROST | [Форма пожертвования](https://www.jotform.com/form/251874383638065) | Защищённый (унифицированный адрес) | Указывает, что является организацией 501(c)(3), а пожертвования в ZEC дают право на налоговый вычет. Если вам нужна квитанция, форма запрашивает дату, сумму и стоимость в USD |
+| Mothers Against Cruel Sentencing | Группа из США, выступающая против несправедливых тюремных сроков | [Пожертвовать](https://mothersagainstcruelsentencing.org/donate/) | Защищённый (унифицированный адрес) | Указывает, что является организацией 501(c)(3), а пожертвования дают право на налоговый вычет |
+| ZecHub | Образовательный центр сообщества, создавшего эту вики | [Пожертвовать](https://zechub.wiki/donation) | Защищённый (унифицированный адрес) | Налоговый статус не указан |
+| Open Privacy Research Society | Канадская некоммерческая организация, создавшая приватный мессенджер Cwtch | [Пожертвовать](https://openprivacy.ca/donate/) | Защищённый (Sapling) | Канадское общество; указывает, что пожертвования не подлежат налоговому вычету. Адрес — Sapling, а не унифицированный адрес |
 | Shielded Labs | Швейцарская организация, финансируемая пожертвованиями и работающая над протоколом Zcash | [Контактная форма](https://shieldedlabs.net/contact/) | Защищённый | На её сайте нет адреса, и доноров просят связаться с организацией. Адреса были опубликованы на [форуме в 2023 году](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855); подтвердите их у организации перед отправкой |
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Некоммерческие организации, принимающие только прозрачный ZEC
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Некоммерческие организации, принимающие только прозрачный ZEC
 
 | Организация | Чем занимается | Страница пожертвований | Примечания |
 |---|---|---|---|
-| Electronic Frontier Foundation (EFF) | Некоммерческая организация США по защите цифровых гражданских свобод | [Другие способы пожертвовать](https://www.eff.org/pages/other-ways-give-and-donor-support) (раздел Cryptocoin Donations) | Указывает, что не может предоставлять налоговые подтверждения, подарки или членство за криптовалютные пожертвования |
+| Electronic Frontier Foundation (EFF) | Некоммерческая организация США по защите цифровых гражданских свобод | [Другие способы пожертвовать](https://www.eff.org/pages/other-ways-give-and-donor-support) (раздел «Пожертвования криптовалютой» — Cryptocoin Donations) | Указывает, что не может предоставлять налоговые подтверждения, подарки или членство за криптовалютные пожертвования |
 | Freedom of the Press Foundation | Некоммерческая организация США, защищающая журналистов; создатель SecureDrop | [Криптовалюта](https://freedom.press/donate/cryptocurrency/) | Свяжитесь с организацией до пожертвования, если вам нужна налоговая квитанция |
 | Проект Tor | Некоммерческая организация США, создавшая Tor и браузер Tor | [Криптовалюта](https://donate.torproject.org/cryptocurrency/) | Указывает, что является организацией 501(c)(3). Для получения квитанции отправьте ей по электронной почте сведения о транзакции после пожертвования. Опция BTCPay принимает BTC, поэтому используйте адрес ZEC |
 | Internet Archive | Некоммерческая цифровая библиотека США, где размещена Wayback Machine | [Криптовалюта](https://archive.org/donate/cryptocurrency/) | На странице о криптовалюте нет инструкций по получению квитанции |
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Платформы для пожертвований
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Платформы для пожертвований
 
 Платформы принимают ZEC от имени многих благотворительных организаций, обычно конвертируют его в доллары и отправляют вам квитанцию. Это простой способ пожертвовать ZEC благотворительной организации, которая сама не хранит криптовалюту. Ни одна из них не заявляет, что принимает защищённый ZEC, поэтому, вероятно, вам придётся отправлять средства с прозрачного адреса или на него.
 
@@ -71,7 +71,7 @@
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Как пожертвовать
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Как пожертвовать
 
 1. Выберите организацию выше и откройте её страницу пожертвований
 2. Скопируйте адрес ZEC с этой страницы, а не из этой вики или со скриншота
@@ -81,7 +81,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Распространённые ошибки, которых следует избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Распространённые ошибки, которых следует избегать
 
 - Копирование адреса из сообщения на форуме, социальных сетей или старого скриншота вместо страницы самой организации
 - Отправка средств с биржи, которая может связать пожертвование с вашим аккаунтом
@@ -90,7 +90,7 @@
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Результат
 
 Вы можете:
 - Найти важное дело, принимающее ZEC
@@ -108,7 +108,7 @@
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Похожие материалы
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Похожие материалы
 
 - [Приём приватных пожертвований некоммерческой организацией в США](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit) — те же пожертвования со стороны благотворительной организации
 - [Получение пожертвований конфиденциально](/zcash-use-cases/receive-donations-privately) — для частных лиц и создателей контента

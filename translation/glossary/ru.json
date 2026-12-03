@@ -1707,9 +1707,9 @@
       "context": "UI labels: navigation.guidesSubmenu.zenithInstallation, menuLabels.Zenith Installation"
     },
     "Zero Knowledge vs Decoy Systems": {
-      "target": "Нулевое разглашение и системы с маскирующими входами",
+      "target": "Доказательства с нулевым разглашением и системы с выходами-приманками",
       "forms": [
-        "Нулевое разглашение и системы с маскирующими входами"
+        "Доказательства с нулевым разглашением и системы с выходами-приманками"
       ],
       "applies_to": "ui",
       "status": "draft",
@@ -1717,7 +1717,7 @@
       "reviewed_at": null,
       "source": "test-fixtures/menus-review-ru.md",
       "context": "UI labels: navigation.guidesSubmenu.zeroKnowledgeVsDecoys, menuLabels.Zero Knowledge vs Decoy Systems",
-      "notes": "The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. This compares privacy mechanisms. Ring decoys are real unrelated outputs used to hide the spent output, not fake funds or invalid coins."
+      "notes": "The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. This compares privacy mechanisms. Ring decoys are real unrelated outputs used to hide the spent output, not fake funds or invalid coins. The author selected this Russian title on 2026-12-03; it describes decoys as outputs, not fabricated money."
     },
     "Overview": {
       "target": "Обзор",
@@ -1965,9 +1965,9 @@
       "context": "UI labels: menuLabels.Zcon Vozes Archive"
     },
     "Zero-Knowledge vs Decoys": {
-      "target": "Нулевое разглашение и системы с маскирующими входами",
+      "target": "Доказательства с нулевым разглашением и системы с выходами-приманками",
       "forms": [
-        "Нулевое разглашение и системы с маскирующими входами"
+        "Доказательства с нулевым разглашением и системы с выходами-приманками"
       ],
       "applies_to": "ui",
       "status": "draft",
@@ -1975,7 +1975,7 @@
       "reviewed_at": null,
       "source": "test-fixtures/menus-review-ru.md",
       "context": "UI labels: menuLabels.Zero-Knowledge vs Decoys",
-      "notes": "The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems."
+      "notes": "The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. The author selected this Russian title on 2026-12-03; it describes decoys as outputs, not fabricated money."
     },
     "Custodial Exchanges": {
       "target": "Кастодиальные биржи",
@@ -3431,6 +3431,19 @@
       "reviewed_at": null,
       "source": "test-fixtures/menus-review-ru.md",
       "context": "UI labels: frontend.accessible.Sections"
+    },
+    "Testnet": {
+      "target": "Тестовая сеть",
+      "forms": [
+        "Тестовая сеть"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Testnet, navigation.usingZcash.testnet",
+      "notes": "A generic network environment, not a product or protected proper name. Added during the 2026-12-03 ordinary-term pass; independent approval remains pending."
     }
   }
 }

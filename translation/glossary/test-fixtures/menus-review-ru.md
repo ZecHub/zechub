@@ -96,7 +96,7 @@ No conflicts.
 | 68 | navigation.guidesSubmenu.zcashImprovementProposals | Zcash Improvement Proposals | Zcash Improvement Proposals | Предложения по улучшению Zcash | Review rationale: Translate the generic process name consistently with the page label; preserve Zcash and explain ZIP in the article. |
 | 69 | navigation.guidesSubmenu.zingolibAndZainoTutorial | Zingolib and Zaino Tutorial | Учебник по Zingolib и Zaino | Руководство по Zingolib и Zaino | Review rationale: This is a practical tutorial, not a textbook; match the corresponding page label. |
 | 70 | navigation.guidesSubmenu.zenithInstallation | Zenith Installation | Установка Zenith | OK |  |
-| 71 | navigation.guidesSubmenu.zeroKnowledgeVsDecoys | Zero Knowledge vs Decoy Systems | Нулевое разглашение против систем-обманок | Нулевое разглашение и системы с маскирующими входами | Review rationale: The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. |
+| 71 | navigation.guidesSubmenu.zeroKnowledgeVsDecoys | Zero Knowledge vs Decoy Systems | Нулевое разглашение против систем-обманок | Доказательства с нулевым разглашением и системы с выходами-приманками | Review rationale: The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. |
 | 72 | navigation.overview | Overview | Обзор | OK |  |
 | 73 | navigation.shop | Shop | Магазин | OK |  |
 
@@ -174,7 +174,7 @@ No conflicts.
 | 67 | menuLabels.Zcon Archive | Zcon Archive | Архив Zcon | OK |  |
 | 68 | menuLabels.Zcon Vozes Archive | Zcon Vozes Archive | Архив Zcon Vozes | OK |  |
 | 69 | menuLabels.Zenith Installation | Zenith Installation | Установка Zenith | OK |  |
-| 70 | menuLabels.Zero-Knowledge vs Decoys | Zero-Knowledge vs Decoys | Нулевое разглашение против приманок | Нулевое разглашение и системы с маскирующими входами | Review rationale: The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. |
+| 70 | menuLabels.Zero-Knowledge vs Decoys | Zero-Knowledge vs Decoys | Нулевое разглашение против приманок | Доказательства с нулевым разглашением и системы с выходами-приманками | Review rationale: The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. |
 | 71 | menuLabels.Zgo Payment Processor | Zgo Payment Processor | Платёжный процессор Zgo | Платёжный сервис ZGo | Review rationale: The guide concerns accepting payments through ZGo; use its canonical capitalization and the shared payment-service term. |
 | 72 | menuLabels.Zingolib and Zaino Tutorial | Zingolib and Zaino Tutorial | Руководство по Zingolib и Zaino | OK |  |
 | 73 | menuLabels.Zkool Multisig | Zkool Multisig | Мультиподпись Zkool | Мультиподпись в Zkool | Review rationale: The guide explains multisignature operation inside the Zkool wallet; translate the generic feature. |
@@ -226,7 +226,7 @@ No conflicts.
 | 174 | menuLabels.Ecosystem | Ecosystem | Экосистема | Экосистема | OK | Context (not reviewer answer): Current website/dictionary rendering (not native-approved). |
 | 175 | menuLabels.Raspberry Pi Zcashd Node | Raspberry Pi Zcashd Node | Узел Zcashd на Raspberry Pi | Узел Zcashd на Raspberry Pi | Узел zcashd на Raspberry Pi | Context (not reviewer answer): Current website/dictionary rendering (not native-approved). Review rationale: Keep the daemon name in its canonical lowercase spelling; Raspberry Pi is the host device. |
 | 176 | menuLabels.Raspberry Pi Zebra Node | Raspberry Pi Zebra Node | Узел Zebra на Raspberry Pi | Узел Zebra на Raspberry Pi | OK | Context (not reviewer answer): Current website/dictionary rendering (not native-approved). |
-| 177 | menuLabels.Zero Knowledge vs Decoy Systems | Zero Knowledge vs Decoy Systems | Нулевое разглашение против систем-приманок | Нулевое разглашение против систем-приманок | Нулевое разглашение и системы с маскирующими входами | Context (not reviewer answer): Current website/dictionary rendering (not native-approved). Review rationale: This compares privacy mechanisms. Ring decoys are real unrelated outputs used to hide the spent output, not fake funds or invalid coins. |
+| 177 | menuLabels.Zero Knowledge vs Decoy Systems | Zero Knowledge vs Decoy Systems | Нулевое разглашение против систем-приманок | Нулевое разглашение против систем-приманок | Доказательства с нулевым разглашением и системы с выходами-приманками | Context (not reviewer answer): Current website/dictionary rendering (not native-approved). Review rationale: This compares privacy mechanisms. Ring decoys are real unrelated outputs used to hide the spent output, not fake funds or invalid coins. |
 | 178 | menuLabels.Organizations | Organizations | Организации | Организации | OK | Context (not reviewer answer): Current website/dictionary rendering (not native-approved). |
 | 179 | menuLabels.Zallet Quick Reference Guide | Zallet Quick Reference Guide | Zallet Quick Reference Guide | Zallet Quick Reference Guide | Краткий справочник по Zallet | Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed. Review rationale: Translate the document type while retaining the product name Zallet. |
 | 180 | menuLabels.Spend Zcash | Spend Zcash | Потратить Zcash | Потратить Zcash | OK | Context (not reviewer answer): Current website/dictionary rendering (not native-approved). |
@@ -366,3 +366,12 @@ No conflicts.
 ## Historical row continuity
 
 Existing name-only or removed-key rows are retained so older reviewer references are not lost. Full protected names remain English; retaining their historical rows does not add them to the review scope.
+
+## Additional ordinary-term decisions — 3 December 2026
+
+These two locations were omitted from the original 306 rows because the frontend exporter treated Testnet as a retained-English jargon label. Testnet is a generic network environment, not a protected proper name. These are additional AI-assisted proposals; no independent native approval is claimed. Existing row IDs and historical source columns above are preserved.
+
+| # | ID | English | Russian | ✅ Confirmed | Notes |
+|---:|---|---|---|---|---|
+| 307 | menuLabels.Testnet | Testnet | Testnet | Тестовая сеть | Translate the generic network environment; retain actual network and command identifiers where needed. |
+| 308 | navigation.usingZcash.testnet | Testnet | Testnet | Тестовая сеть | Same network environment as the corresponding menuLabels entry. |

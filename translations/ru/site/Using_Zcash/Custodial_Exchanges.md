@@ -1,10 +1,10 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Custodial_Exchanges.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
-# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   Кастодиальные биржи
+# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Иллюстрация" width="50"/>   Кастодиальные биржи
 
-Ironwood — это экранированный пул, появившийся с обновлением сети в июле 2026 года. Биржи, работающие только с прозрачными t-адресами, никогда с ним не взаимодействуют, поэтому для них указано «неприменимо». Если биржа поддерживает экранированные адреса, но не сообщает, какой пул использует, это указано в строке без предположений.
+Ironwood — это защищённый пул, появившийся с обновлением сети в июле 2026 года. Биржи, работающие только с прозрачными t-адресами, никогда с ним не взаимодействуют, поэтому для них указано «неприменимо». Если биржа поддерживает защищённые адреса, но не сообщает, какой пул использует, это указано в строке без предположений.
 
 ---
 
@@ -24,7 +24,7 @@ ___
 ### [Backpack](https://backpack.exchange)
 
 <a href="https://backpack.exchange">
-    <img src="/content-images/_unavailable.svg" alt="Backpack Logo" width="200" height="100"/>
+    <img src="/content-images/_unavailable.svg" alt="Логотип Backpack" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [Backpack](https://backpack.exchange)
@@ -37,7 +37,7 @@ ___
 ### [Binance](https://binance.com)
 
 <a href="https://binance.com">
-    <img src="/content-images/_unavailable.svg" alt="Binance Logo" width="200" height="100"/>
+    <img src="/content-images/_unavailable.svg" alt="Логотип Binance" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [Binance](https://binance.com)
@@ -49,12 +49,12 @@ ___
 ### [BitcoinVN](https://bitcoinvn.io)
 
 <a href="https://bitcoinvn.io">
-    <img src="/content-images/_unavailable.svg" alt="BitcoinVN Logo" width="200" height="100"/>
+    <img src="/content-images/_unavailable.svg" alt="Логотип BitcoinVN" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [BitcoinVN](https://bitcoinvn.io)
 - Пары: BTC/ZEC, ETH/ZEC, USDT/ZEC, XMR/ZEC, LTC/ZEC, DASH/ZEC
-- Поддержка: Прозрачные | Экранированные (ввод и вывод на z-адреса)
+- Поддержка: Прозрачные | Защищённые (ввод и вывод на z-адреса)
 - Время зачисления: Мгновенно (некостодиальный обмен)
 - Ironwood: Не указано
 ___
@@ -62,7 +62,7 @@ ___
 ### [Bitfinex](https://bitfinex.com)
 
 <a href="https://bitfinex.com">
-    <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Bitfinex_Logo_light.svg" alt="Bitfinex Logo" width="200" height="100"/>
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Bitfinex_Logo_light.svg" alt="Логотип Bitfinex" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [Bitfinex](https://bitfinex.com)
@@ -86,20 +86,20 @@ ___
  ### [Gemini](https://gemini.com)
 
 <a href="https://gemini.com">
-    <img src="/content-images/Gemini-Symbol-ddd31ee98b.webp" alt="Gemini Custodian Exchange Logo" width="200" height="100"/>
+    <img src="/content-images/Gemini-Symbol-ddd31ee98b.webp" alt="Логотип Gemini Custodian Exchange" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [Gemini](https://gemini.com)
 - Пары: ALL/ZEC
-- Поддержка: Прозрачные | Экранированные и унифицированные выводы, Orchard с ноября 2025
+- Поддержка: Прозрачные | Защищённые и унифицированные выводы, Orchard с ноября 2025
 - Время зачисления: 10 минут
-- Ironwood: Поддерживается вывод на экранированные адреса, пул не указан
+- Ironwood: Поддерживается вывод на защищённые адреса, пул не указан
 ___
 
 ### [HTX](https://www.htx.com)
 
 <a href="https://www.htx.com">
-    <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Logo" width="200" height="100"/>
+    <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Логотип Huobi" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [HTX](https://www.htx.com) (ранее Huobi)
@@ -113,7 +113,7 @@ ___
 ### [Kraken](https://kraken.com)
 
 <a href="https://kraken.com">
-    <img src="/content-images/kraken-logo-7407ab477f.webp" alt="Kraken Promotional" width="200" height="100"/>
+    <img src="/content-images/kraken-logo-7407ab477f.webp" alt="Рекламное изображение Kraken" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [Kraken](https://kraken.com)
@@ -125,7 +125,7 @@ ___
 ### [KuCoin](https://kucoin.com)
 
 <a href="https://kucoin.com">
-    <img src="/content-images/kucoin-ee0c21f9fd.svg" alt="KuCoin Logo" width="200" height="100"/>
+    <img src="/content-images/kucoin-ee0c21f9fd.svg" alt="Логотип KuCoin" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [KuCoin](https://kucoin.com)
@@ -137,7 +137,7 @@ ___
 ## [OKX (ранее OKEx)](https://www.okx.com)
 
 <a href="https://www.okx.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (shown under its former OKEx branding)" width="200" height="100"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="Логотип OKX под прежним названием OKEx" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [OKX](https://www.okx.com)
@@ -150,7 +150,7 @@ ___
 ### [Robinhood](https://robinhood.com)
 
 <a href="https://robinhood.com">
-    <img src="/content-images/IMG-5725-7f964c1fdb.webp" alt="Robinhood Logo" width="200" height="100"/>
+    <img src="/content-images/IMG-5725-7f964c1fdb.webp" alt="Логотип Robinhood" width="200" height="100"/>
 </a>
 
 - Веб-сайт: [Robinhood](https://robinhood.com)

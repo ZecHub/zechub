@@ -1,4 +1,4 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Пожертвуйте ZEC и получите налоговый вычет в США
+# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="Значок финансов"/> Пожертвуйте ZEC и получите налоговый вычет в США
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
@@ -18,7 +18,7 @@
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это?
 
 - Для налогоплательщиков США, желающих пожертвовать ZEC благотворительной организации
 - Для жертвователей, которые хотят, чтобы их пожертвование оставалось приватным в блокчейне, и при этом получить вычет
@@ -27,7 +27,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Приватно в блокчейне, известно благотворительной организации
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок замка"/> Приватно в блокчейне, известно благотворительной организации
 
 Защищённое пожертвование скрывает сумму, ваш адрес и баланс благотворительной организации из публичного реестра. Налоговый вычет — это иной вид конфиденциальности: для любого пожертвования от $250 благотворительная организация должна знать, кто вы, чтобы направить вам подтверждение, а при сумме свыше $5,000 и оценщик, и благотворительная организация подписывают вашу Form 8283.
 
@@ -35,7 +35,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Что вам понадобится
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Что вам понадобится
 
 - Защищённый кошелёк с ZEC, которые вы пожертвуете
 - Запись о том, когда вы получили эти ZEC и сколько за них заплатили
@@ -43,7 +43,7 @@
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Пошаговое руководство
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Пошаговое руководство
 
 ### Шаг 1: Проверьте, как долго вы владеете ZEC
 
@@ -70,7 +70,7 @@
 
 Для каждого отдельного пожертвования от $250 необходимо своевременное письменное подтверждение от благотворительной организации. В нём описываются переданные вами ZEC, но не указывается их стоимость. Оно должно быть у вас к дате подачи декларации либо к сроку подачи с учётом продлений — в зависимости от того, что наступит раньше ([Publication 526](https://www.irs.gov/pub/irs-pdf/p526.pdf)).
 
-### Шаг 6: Заполните Form 8283
+### Шаг 6: Заполните форму 8283
 
 - **Свыше $500 и до $5,000:** заполните раздел A [Form 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf)
 - **Свыше $5,000:** заполните раздел B. Вам потребуется квалифицированная оценка от квалифицированного оценщика, а благотворительная организация подпишет форму. Для этого правила криптовалюта не является публично торгуемой ценной бумагой, поэтому оценка требуется, хотя у ZEC есть рыночная цена ([Publication 526](https://www.irs.gov/pub/irs-pdf/p526.pdf), [CCA 202302012](https://www.irs.gov/pub/irs-wd/202302012.pdf)). В [Publication 561](https://www.irs.gov/pub/irs-pdf/p561.pdf) объясняется, что считается квалифицированной оценкой и когда она должна быть проведена
@@ -81,7 +81,7 @@
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Если вы не ведёте постатейный учёт вычетов
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Если вы не ведёте постатейный учёт вычетов
 
 Начиная с налогового 2026 года, люди, не ведущие постатейный учёт вычетов, могут вычесть до $1,000 благотворительных пожертвований ($2,000 для супругов, подающих совместную декларацию). Этот вычет распространяется только на денежные средства. Неденежные пожертвования, такие как ZEC, не подходят ([IRS: положения One Big Beautiful Bill](https://www.irs.gov/newsroom/one-big-beautiful-bill-provisions)).
 
@@ -89,7 +89,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Распространённые ошибки, которых следует избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Распространённые ошибки, которых следует избегать
 
 - Сначала продать ZEC и пожертвовать доллары, что может означать уплату налога на прирост капитала, которого можно было избежать
 - Пожертвовать ZEC, которым вы владели год или меньше, и вычесть его полную рыночную стоимость
@@ -99,7 +99,7 @@
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Результат
 
 Вы можете:
 - Приватно пожертвовать ZEC в блокчейне
@@ -119,7 +119,7 @@
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Связанные материалы
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Связанные материалы
 
 - [Куда пожертвовать ZEC](/zcash-use-cases/where-to-donate-zec) — некоммерческие организации, принимающие ZEC, и то, что они сообщают о подтверждениях
 - [Приём приватных пожертвований некоммерческой организацией США](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit) — то же пожертвование со стороны благотворительной организации

@@ -1,4 +1,4 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> Оплачивайте AI-сервисы приватно с помощью защищённых ZEC
+# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Значок разработчика"/> Оплачивайте AI-сервисы приватно с помощью защищённых ZEC
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
@@ -16,7 +16,7 @@
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это?
 
 - Для всех, кто не хочет, чтобы подписка на AI была привязана к их имени
 - Для разработчиков, оплачивающих инференс без корпоративной карты
@@ -25,7 +25,7 @@
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Проблема
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок предупреждения"/> Проблема
 
 Обычно оплата AI означает карту, email и аккаунт. Это привязывает каждый ваш запрос к вашему официальному имени, и платёжный процессор тоже это видит.
 
@@ -33,7 +33,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Почему Zcash?
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок замка"/> Почему Zcash?
 
 Защищённый платёж скрывает отправителя, получателя и сумму. Сервис получает оплату, и никто, кто наблюдает за блокчейном, не узнает, кто заплатил и сколько.
 
@@ -41,7 +41,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Что вам понадобится
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Что вам понадобится
 
 - ZEC на **защищённом** балансе
 - Кошелёк, который умеет отправлять на унифицированный адрес. В этом руководстве используется **Noir Wallet**, расширение для браузера, поэтому весь процесс проходит в одном окне. Zkool и Zodl работают так же
@@ -51,7 +51,7 @@
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Маршрут 1: Оплата NanoGPT напрямую
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Маршрут 1: Оплата NanoGPT напрямую
 
 [NanoGPT](https://nano-gpt.com/) даёт доступ к 200+ моделям, включая GPT, Claude, Gemini и модели для генерации изображений, и нативно принимает ZEC.
 
@@ -99,7 +99,7 @@
 
 <br/>
 
-## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> Маршрут 2: Сервисы, которые не принимают ZEC
+## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отправки"/> Маршрут 2: Сервисы, которые не принимают ZEC
 
 Большинство AI-сервисов не принимают ZEC. **Venice.ai** и **OpenRouter** принимают вместо этого USDC, а OpenRouter позволяет выбрать, в какой сети будет проведена оплата.
 
@@ -116,13 +116,13 @@
 
 <br/>
 
-## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Что раскрывается на каждом этапе
+## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок предупреждения"/> Что раскрывается на каждом этапе
 
 Именно эту часть большинство руководств пропускает.
 
 | Что происходит | Что узнаёт сервис | Что попадает в блокчейн |
 |---|---|---|
-| Просмотр и отправка запросов | Ничего. Нет аккаунта, нет email | Ничего |
+| Просмотр и отправка запросов | Ничего. Нет аккаунта, нет электронной почты | Ничего |
 | Выдаётся адрес для пополнения | Ничего | Ничего |
 | Вы платите **из Sapling** | Адрес пополнения, который вы использовали | Ничего. Защищённый перевод на защищённый адрес |
 | Вы платите **из Ironwood** | То же самое | **Сумма и высота блока** |
@@ -141,7 +141,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Распространённые ошибки, которых стоит избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Распространённые ошибки, которых стоит избегать
 
 - Пополнять баланс до сохранения токена входа, а потом очищать cookie
 - Отправлять ровно минимальную сумму перевода и недополучать один цент
@@ -151,7 +151,7 @@
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Результат
 
 Вы можете:
 
@@ -161,7 +161,7 @@
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Связанные материалы
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Связанные материалы
 
 - [Ironwood](/zcash-tech/ironwood) - почему изменился пул, в котором находятся ваши средства
 - [Турникет](/zcash-tech/the-turnstile) - что становится публичным, когда средства пересекают границы пулов
@@ -170,7 +170,7 @@
 
 <br/>
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Прогресс
+## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок прогресса"/> Прогресс
 
 **Шаг 1 из 1**
 

@@ -1,4 +1,4 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="community icon"/> Проведите кампанию по сбору средств в ZEC
+# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Значок сообщества"/> Проведите кампанию по сбору средств в ZEC
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
@@ -15,7 +15,7 @@
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это?
 
 - Для групп сообщества, проектов с открытым исходным кодом и авторов, собирающих средства на одну цель
 - Для некоммерческих организаций, проводящих сбор в конце года или экстренный сбор средств в ZEC
@@ -25,7 +25,7 @@
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Проблема
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок предупреждения"/> Проблема
 
 Большинство криптовалютных сборов используют прозрачный адрес, чтобы жертвователи могли наблюдать за ростом общей суммы. Но при этом видны каждое пожертвование, его сумма, время поступления и дальнейшее движение средств. Жертвователи, намеренно делающие пожертвования конфиденциально, теряют эту конфиденциальность, а после кампании любой может отслеживать средства.
 
@@ -33,13 +33,13 @@
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Почему Zcash?
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок замка"/> Почему Zcash?
 
 С защищёнными ZEC каждое пожертвование остаётся конфиденциальным в блокчейне, а вы решаете, что показывать: общую сумму, индикатор прогресса или доступ только для чтения проверяющему. Жертвователи могут добавить сообщение в [поле мемо](/using-zcash/memos), а вы можете поблагодарить их, не раскрывая другим, кто сделал пожертвование.
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Что вам потребуется
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Что вам потребуется
 
 - Защищённый [кошелёк](/wallets), в котором можно создать отдельный аккаунт
 - Страница кампании: сайт, публикация в социальных сетях или ветка на форуме
@@ -47,7 +47,7 @@
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Пошаговое руководство
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Пошаговое руководство
 
 ### Шаг 1: Определите цель и правила
 
@@ -102,7 +102,7 @@
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Распространённые ошибки, которых следует избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Распространённые ошибки, которых следует избегать
 
 - Проведение кампании через ваш повседневный аккаунт кошелька
 - Публикация ключа просмотра, раскрывающая сумму и мемо каждого жертвователя
@@ -112,7 +112,7 @@
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Результат
 
 Вы можете:
 - Собирать ZEC на чётко определённую цель, при этом каждое пожертвование остаётся конфиденциальным в блокчейне
@@ -121,7 +121,7 @@
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Связанные материалы
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Связанные материалы
 
 - [Получайте пожертвования конфиденциально](/zcash-use-cases/receive-donations-privately) — постоянные пожертвования без кампании
 - [Управление приватным фондом сообщества](/zcash-use-cases/private-community-treasury) — роли и одобрения для общих средств

@@ -1,4 +1,4 @@
-# <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" alt="lock icon"/> Вход с помощью Zcash
+# <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" alt="Значок замка"/> Вход с помощью Zcash
 
 <span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Средний уровень - 7 мин</span>
 
@@ -11,7 +11,7 @@
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это?
 
 - Для разработчиков, которые хотят реализовать вход без пароля без сбора персональных данных
 - Для пользователей, которые не хотят оставлять адрес электронной почты на каждом сайте
@@ -19,7 +19,7 @@
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Проблема
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок предупреждения"/> Проблема
 
 Большинство способов входа что-то раскрывают:
 
@@ -31,7 +31,7 @@
 
 <br/>
 
-## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="spark icon"/> Почему Zcash?
+## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок искры"/> Почему Zcash?
 
 Zcash отделяет *доказательство контроля* от *раскрытия финансовой информации*:
 
@@ -41,7 +41,7 @@ Zcash отделяет *доказательство контроля* от *р�
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Как это работает
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Как это работает
 
 Появились два подхода. Оба заканчиваются тем, что приложение получает для вас стабильный идентификатор и не использует пароль.
 
@@ -67,7 +67,7 @@ Zcash отделяет *доказательство контроля* от *р�
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Компромиссы
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Компромиссы
 
 Стоит понять их до того, как вы начнёте это использовать или полагаться на него.
 
@@ -87,7 +87,7 @@ Zcash отделяет *доказательство контроля* от *р�
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Распространённые ошибки, которых стоит избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Распространённые ошибки, которых стоит избегать
 
 - Повторное использование проверочного кода. Каждый код должен быть одноразовым и быстро истекать, иначе перехваченный код можно будет использовать повторно
 - Просить пользователей отправлять значимую сумму для входа. Платёж — это доказательство, поэтому сумма должна быть символической
@@ -97,20 +97,20 @@ Zcash отделяет *доказательство контроля* от *р�
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Проекты, изучающие этот подход
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Проекты, изучающие этот подход
 
 Они были созданы для трека **Zcash Login** на [ZecHub Hackathon 3.0](https://zechub.wiki/hackathon). Это скорее эксперименты, чем готовые продукты, и они показывают, насколько по-разному можно реализовать одну и ту же идею.
 
 - **ZecAuth** - протокол подключения кошелька для Zcash, по духу похожий на то, что WalletConnect делает в других экосистемах. Приложение показывает QR-код или ссылку `zecauth://`, содержащую проверочное сообщение вместе с запрашиваемыми возможностями, такими как вход, платёжные запросы или доступ на просмотр. Ни транзакции, ни комиссии, ни взаимодействия с цепочкой. Вместе с кодом поставляется письменная спецификация протокола
 - **ZShield** - превращает защищённый адрес в W3C DID и идентичность OpenID Connect. Браузер генерирует пару ключей, сервер выдаёт nonce через интерфейс в стиле ZIP 304, кошелёк подписывает его, а сервер возвращает JWT. Поскольку результат совместим с OIDC, существующие приложения могут использовать его без специальной интеграции
 - **ZecPass** - доказывает владение через подписанное мемо и построен так, что приложение вообще не узнаёт адрес пользователя. Он выводит хеш с областью действия приложения для использования в качестве стабильного идентификатора, делает проверочные сообщения одноразовыми и ограниченными по времени и поставляется с готовой React-кнопкой и библиотекой проверки для Node
-- **Portal** - вход путём отправки защищённой транзакции с одноразовым кодом в мемо, работающий в mainnet. Тот же поток используется для разблокировки платного контента и для отправки или получения денег по ссылке
+- **Portal** - вход путём отправки защищённой транзакции с одноразовым кодом в мемо, работающий в основной сети. Тот же поток используется для разблокировки платного контента и для отправки или получения денег по ссылке
 - **ZcashMe** - использует защищённый платёж как доказательство идентичности и сосредоточен на разрыве между десктопом и мобильными устройствами, чтобы вход на ноутбуке не требовал расширения браузера
-- **ZBooks** - инструмент для бухгалтерии и выплат, который рассматривает вход с помощью Zcash как переиспользуемый примитив аутентификации, а не как сам продукт, и считывает данные казначейства через Unified Full Viewing Key
+- **ZBooks** - инструмент для бухгалтерии и выплат, который рассматривает вход с помощью Zcash как переиспользуемый примитив аутентификации, а не как сам продукт, и считывает данные казначейства через Unified Full Viewing Key (унифицированный полный ключ просмотра)
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Связанные страницы
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Связанные страницы
 
 - [Сообщения (memo)](/using-zcash/memos) - как работают зашифрованные мемо и как код для входа передаётся внутри них
 - [Ключи просмотра](/zcash-tech/viewing-keys) - предоставление доступа только на чтение без передачи права тратить средства

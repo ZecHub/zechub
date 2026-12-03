@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Buying_ZEC.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 
@@ -43,7 +43,7 @@ flyp.me — это криптовалютная биржа без регистр
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Avweu5V9QRc"
-    title="Coinbase + Zodl: Buy Zcash & Shield Instantly"
+    title="Coinbase и Zodl: покупка Zcash и мгновенный перевод в защищённый пул"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -55,19 +55,19 @@ flyp.me — это криптовалютная биржа без регистр
 Эти биржи поддерживают вывод на прозрачные адреса. Это означает, что при выводе ZEC в свой кошелёк вам нужно отправить его на ваш прозрачный адрес, то есть на ваш публичный адрес ZEC.
 Нажмите [здесь](https://zechub.wiki/using-zcash/non-custodial-exchanges), чтобы узнать подробнее.
 
-![dex](/content-images/bfe2e9cf-2def-4593-b790-152e14b23da3-f94f97c7e6.webp)
+![Децентрализованная биржа](/content-images/bfe2e9cf-2def-4593-b790-152e14b23da3-f94f97c7e6.webp)
 
 
 Когда вы делаете это, мы рекомендуем использовать один из следующих [кошельков](https://zechub.wiki/wallets). 
 
-![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
+![Мобильное устройство](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
 
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/6IIRRZ17Q74"
-    title="Reviewing all Zcash Shielded Wallets"
+    title="Обзор всех кошельков Zcash с поддержкой защищённых транзакций"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

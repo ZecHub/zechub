@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zcash_Wallet_Syncing.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Синхронизация кошельков Zcash
@@ -42,7 +42,7 @@ Warp Sync может обрабатывать тысячи блоков в се�
 
 > Здесь Warp Sync описан как техника синхронизации. Сам Ywallet больше не поддерживается и не будет обновлён для Ironwood, поэтому сегодня это не тот кошелёк, который стоит устанавливать.
 
-### Spend-before-sync
+### Расходование средств до синхронизации
 
 Spend-before-sync — новая функция в Zcash Mobile Wallet SDK V2, которая позволяет пользователям мгновенно тратить средства при открытии кошелька, не дожидаясь полной синхронизации. Эта функция ускоряет определение доступного для траты баланса кошелька и улучшает пользовательский опыт.
 
