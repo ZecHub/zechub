@@ -41544,6 +41544,14 @@
       "mode": "full",
       "tool": "codex/gpt-6-luna",
       "edited": false
+    },
+    "Start_Here/Developer_Resources.md": {
+      "src": "sha256:29b36e4761544fc8a5415561355be2a3d2f2ea58c97ff85a31407e3e3f909296",
+      "src_commit": "3420e0c82afae5cd2e4236acecb9e9238aadc98f",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
     }
   }
 }
