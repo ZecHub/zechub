@@ -30837,6 +30837,86 @@
       "mode": "full",
       "tool": "codex/gpt-6-luna",
       "edited": false
+    },
+    "guides/Crosslink_Feature_Net.md": {
+      "src": "sha256:b4a991a1fc913026df30fcfdeb2c51b3edb6c167daaea8892888ce6eb94ca764",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
+      "src": "sha256:ea1c844c157c2a48ec361711ca2d80659bb333013a0839f02ac843dc5ad6e4b0",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "Privacy_Tools/Nym_Zcash_Anonymity.md": {
+      "src": "sha256:f3d7580064f0f736744c6a0f163875b510eb92810c9c41df5bcc5d2b5fe22395",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "Research/Namada_Privacy_and_Best_Practices.md": {
+      "src": "sha256:3c4aaec08ea34f21c58c47a75e2cc4027b7ee6ae02bbff0fde027d351a581a58",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "Research/What_25_Second_Blocks_Actually_Change.md": {
+      "src": "sha256:fe42860de172ec2d653fb9f765177f0b9f6ba17a967e1d9f4adc69201161f694",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "Using_Zcash/Memos.md": {
+      "src": "sha256:a8939fd76d4e177341b6737d82fb404f07759b91137fbbf6e313f8cd428f84e8",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "Zcash_Tech/Crosslink_Protocol.md": {
+      "src": "sha256:725164ab20dda365ae214d8261a33685621ed149d62130828e2d09b602e5148d",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "Zcash_Tech/Orchard.md": {
+      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
+    },
+    "Zcash_Tech/Zaino.md": {
+      "src": "sha256:eccb3144f0f26aea5268fd8bd32d0e5b57443fb3c364537c07a8405ff05e190e",
+      "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6.2-sol",
+      "edited": false
     }
   },
   "sw": {
