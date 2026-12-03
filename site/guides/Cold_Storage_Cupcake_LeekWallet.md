@@ -26,7 +26,7 @@ Cupcake incorporates several features designed to protect users' privacy:
 
 Although Cupcake introduces several privacy benefits, there are a few limitations worth understanding before using it:
 
-- **Viewing key access;** Cake Wallet can see your full balance and transaction history through the viewing key. This means you should also take precautions to protect the phone running Cake Wallet, not just the offline signer.
+- **Viewing Key access;** Cake Wallet can see your full balance and transaction history through the viewing key. This means you should also take precautions to protect the phone running Cake Wallet, not just the offline signer.
 
 - **Transparent transactions;** Funds sent to a Public (transparent) address remain visible on the blockchain until they are shielded. With Cupcake, shielding is a manual process because every shielding transaction requires your signature.
 
@@ -133,7 +133,7 @@ LeekWallet Zcash incorporates several features designed to protect sensitive wal
 
 - **Air-gapped communication;** Users can transfer transaction data through QR codes or an SD card, allowing the board to operate without connecting to cables or wireless communication channels.
 
-- **Viewing key control;** The board does not automatically share viewing keys. Instead, it asks the user for permission through a "Share view key?" prompt before releasing one. An online wallet can then be connected by scanning the viewing key QR code displayed by the board.
+- **Viewing Key control;** The board does not automatically share viewing keys. Instead, it asks the user for permission through a "Share view key?" prompt before releasing one. An online wallet can then be connected by scanning the viewing key QR code displayed by the board.
 
 - **Network protection;** The board is configured for either Mainnet or Testnet and rejects transaction requests intended for the other network. This helps prevent transactions from being signed on an unintended network.
 
