@@ -65,6 +65,763 @@
       ],
       "reviewed_at": "2026-10-10",
       "source": "prompt_head_ru.txt"
+    },
+    "wallet": {
+      "target": "кошелёк",
+      "forms": [
+        "кошелёк"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard Russian cryptocurrency term; the wallet manages keys, not physical coins."
+    },
+    "shielded": {
+      "target": "защищённый",
+      "forms": [
+        "защищённый",
+        "защищённая",
+        "защищённое",
+        "защищённые",
+        "защищённого",
+        "защищённой",
+        "защищённых",
+        "защищённым",
+        "защищёнными",
+        "защищённую",
+        "защищённом",
+        "защищённому"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "User selected «защищённый» for consistency across Zcash addresses, transactions, pools and assets; encrypted remains «зашифрованный». «Экранированный» is a contextual alternative, not a universally wrong term.",
+      "context": "Zcash shielded transactions, addresses, pools and assets; encrypted is зашифрованный. The author explicitly selected this convention; independent native and technical review remains pending."
+    },
+    "transaction": {
+      "target": "транзакция",
+      "forms": [
+        "транзакция"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard Russian blockchain term; do not replace it with payment where a transaction also has non-payment effects."
+    },
+    "address": {
+      "target": "адрес",
+      "forms": [
+        "адрес"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "The cryptocurrency destination identifier, not a postal address. Preserve address strings verbatim."
+    },
+    "privacy": {
+      "target": "приватность",
+      "forms": [
+        "приватность"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Consistent umbrella term for financial privacy; «конфиденциальность» remains valid when the sentence specifically concerns confidential information."
+    },
+    "pool": {
+      "target": "пул",
+      "forms": [
+        "пул"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established Russian borrowing; distinguish shielded value pools from mining pools in context."
+    },
+    "block": {
+      "target": "блок",
+      "forms": [
+        "блок"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard blockchain term. The verb meaning prevent or stop is a separate sense."
+    },
+    "payment": {
+      "target": "платёж",
+      "forms": [
+        "платёж"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard Russian term for paying or transferring value; use «ё» consistently."
+    },
+    "proof": {
+      "target": "доказательство",
+      "forms": [
+        "доказательство"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard cryptographic term; expand to «доказательство с нулевым разглашением» only when that property is actually stated."
+    },
+    "chain": {
+      "target": "цепочка",
+      "forms": [
+        "цепочка"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Acceptable in established blockchain context; introduce it as «цепочка блоков» where the standalone word would be unclear."
+    },
+    "transparent": {
+      "target": "прозрачный",
+      "forms": [
+        "прозрачный"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established Zcash contrast with shielded; it describes public transaction data, not physical transparency."
+    },
+    "note": {
+      "target": "note",
+      "forms": [
+        "note"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Retain the protocol object name and explain it on first use as a shielded record of value. Do not confuse it with memo messages or ordinary notes.",
+      "keep_english": true,
+      "context": "Protocol note: a shielded record of value. Introduce as note (защищённая запись о сумме). Translate ordinary written notes normally; memo is a separate message field."
+    },
+    "encryption": {
+      "target": "шифрование",
+      "forms": [
+        "шифрование"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard cryptographic term; zero-knowledge proofs and encryption have different roles."
+    },
+    "blockchain": {
+      "target": "блокчейн",
+      "forms": [
+        "блокчейн"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established Cyrillic borrowing; leaving this common term in English makes Russian prose unnecessarily uneven."
+    },
+    "exchange": {
+      "target": "биржа",
+      "forms": [
+        "биржа"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "This row means a cryptocurrency trading venue. «Обменный пункт» describes a narrower exchange service and is not the general equivalent."
+    },
+    "signature": {
+      "target": "подпись",
+      "forms": [
+        "подпись"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Correct cryptographic term; use «цифровая подпись» at first mention if the context does not make it clear."
+    },
+    "custodial": {
+      "target": "кастодиальный",
+      "forms": [
+        "кастодиальный"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established crypto term; explain third-party control of keys for beginners. Negated compounds need separate grammatical forms."
+    },
+    "memo": {
+      "target": "мемо",
+      "forms": [
+        "мемо"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Use the established field name in Cyrillic for technical prose; the explanatory menu label can be «Сообщения (memo)». Preserve the exact memo identifier in code."
+    },
+    "mining": {
+      "target": "майнинг",
+      "forms": [
+        "майнинг"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established Russian cryptocurrency term; preserve mining software names and code."
+    },
+    "commitment": {
+      "target": "коммитмент",
+      "forms": [
+        "коммитмент"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Acceptable specialist borrowing for a cryptographic commitment; explain its binding and hiding properties rather than translating it as a personal promise."
+    },
+    "fee": {
+      "target": "комиссия",
+      "forms": [
+        "комиссия"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard Russian term for a transaction fee."
+    },
+    "zero-knowledge": {
+      "target": "с нулевым разглашением",
+      "forms": [
+        "с нулевым разглашением",
+        "нулевое разглашение",
+        "нулевого разглашения"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Use the established cryptographic construction, for example «доказательство с нулевым разглашением». Standalone headings may require «нулевое разглашение».",
+      "inflection": "Use с нулевым разглашением in доказательство с нулевым разглашением; use нулевое разглашение as a standalone concept, inflecting as required."
+    },
+    "grant": {
+      "target": "грант",
+      "forms": [
+        "грант"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established term for project or contributor funding; preserve the programme name Zcash Community Grants."
+    },
+    "tools": {
+      "target": "инструменты",
+      "forms": [
+        "инструменты"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Natural term for software tools and services in this context."
+    },
+    "viewing-key": {
+      "target": "ключ просмотра",
+      "forms": [
+        "ключ просмотра"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Translate the generic lowercase concept. The protected spellings Viewing Key, Full Viewing Key and Incoming Viewing Key require a maintainer policy decision; do not globally reject them.",
+      "context": "Translate generic lowercase viewing key as ключ просмотра. Preserve protected capitalised Viewing Key / Viewing Keys and add a Russian explanation; this draft does not change the global protected-name policy."
+    },
+    "swap": {
+      "target": "своп",
+      "forms": [
+        "своп"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established specialist term; a plain-language action label may say «обмен», while the financial operation is a «своп»."
+    },
+    "token": {
+      "target": "токен",
+      "forms": [
+        "токен"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established Russian term; preserve ticker symbols and token names."
+    },
+    "consensus": {
+      "target": "консенсус",
+      "forms": [
+        "консенсус"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard distributed-systems term for agreement on valid chain state."
+    },
+    "staking": {
+      "target": "стейкинг",
+      "forms": [
+        "стейкинг"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established Russian term. Apply it to the relevant PoS system or Crosslink proposal; its presence does not mean Zcash mainnet currently offers staking.",
+      "context": "When discussing Zcash, this terminology describes proposed Crosslink / its feature net unless the source explicitly states otherwise; do not imply activated mainnet proof of stake."
+    },
+    "decentralized": {
+      "target": "децентрализованный",
+      "forms": [
+        "децентрализованный"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Correct technical adjective; grammatical endings must agree with the Russian noun."
+    },
+    "network-upgrade": {
+      "target": "обновление сети",
+      "forms": [
+        "обновление сети"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Natural established Zcash term; preserve NU identifiers exactly and distinguish an upgrade from a routine wallet update."
+    },
+    "developer": {
+      "target": "разработчик",
+      "forms": [
+        "разработчик"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "This means a software developer. «Застройщик» is a real-estate developer and is the wrong sense here."
+    },
+    "full-node": {
+      "target": "полный узел",
+      "forms": [
+        "полный узел"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard technical term for a node that independently validates the blockchain."
+    },
+    "on-chain": {
+      "target": "ончейн",
+      "forms": [
+        "ончейн"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Common Russian crypto borrowing; «в блокчейне» can be used in explanatory prose. Off-chain requires its own opposite form."
+    },
+    "governance": {
+      "target": "управление",
+      "forms": [
+        "управление"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Means community and protocol decision-making, not the government of a country."
+    },
+    "turnstile": {
+      "target": "турникет",
+      "forms": [
+        "турникет"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Acceptable established Zcash metaphor; introduce the mechanism as «турникет (turnstile)» with a value-pool accounting explanation."
+    },
+    "spending-key": {
+      "target": "ключ расходования",
+      "forms": [
+        "ключ расходования"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "This is the secret authority to spend funds; it is distinct from a viewing key. Preserve spending-key identifiers in code."
+    },
+    "miner": {
+      "target": "майнер",
+      "forms": [
+        "майнер"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established term for a mining participant or machine; clarify the intended sense where necessary."
+    },
+    "nullifier": {
+      "target": "nullifier",
+      "forms": [
+        "nullifier"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Retain the protocol identifier and explain it as a marker preventing repeated spending of a note. A literal everyday translation would obscure its cryptographic role.",
+      "keep_english": true,
+      "context": "Protocol nullifier: a unique spent-note marker preventing double spending. Explain in Russian on first use."
+    },
+    "hardware-wallet": {
+      "target": "аппаратный кошелёк",
+      "forms": [
+        "аппаратный кошелёк"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard Russian term for a dedicated device that manages private keys and signs transactions."
+    },
+    "bridge": {
+      "target": "мост",
+      "forms": [
+        "мост"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established cryptocurrency term for a service connecting different blockchains."
+    },
+    "halving": {
+      "target": "халвинг",
+      "forms": [
+        "халвинг"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established term; more precisely it halves scheduled block subsidy, not transaction fees.",
+      "context": "The scheduled block subsidy halves; transaction fees are separate from that subsidy."
+    },
+    "finalizer": {
+      "target": "финализатор",
+      "forms": [
+        "финализатор"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Precise transliteration of the Crosslink role; this is not a sports finalist. State the proposal or test-network context when describing operation.",
+      "context": "When discussing Zcash, this terminology describes proposed Crosslink / its feature net unless the source explicitly states otherwise; do not imply activated mainnet proof of stake."
+    },
+    "newsletter": {
+      "target": "дайджест",
+      "forms": [
+        "дайджест"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Suitable for the ZecHub news digest. «Рассылка» is appropriate only when specifically discussing email distribution or subscribing."
+    },
+    "trusted-setup": {
+      "target": "доверенная настройка",
+      "forms": [
+        "доверенная настройка"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established cryptographic rendering; explain the setup ceremony at first use. Do not imply that Halo 2 requires such a ceremony.",
+      "context": "Proof-system parameter ceremony where applicable (Sprout/Sapling); do not imply Halo 2 requires a trusted setup."
+    },
+    "bond": {
+      "target": "заблокированный стейк",
+      "forms": [
+        "заблокированный стейк"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "In the stated Crosslink context this is committed stake, not a debt security. Actions such as bonding and unbonding need their own verbal forms.",
+      "context": "When discussing Zcash, this terminology describes proposed Crosslink / its feature net unless the source explicitly states otherwise; do not imply activated mainnet proof of stake."
+    },
+    "scaling": {
+      "target": "масштабирование",
+      "forms": [
+        "масштабирование"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Correct technical term for increasing capacity; not image resizing in this context."
+    },
+    "faucet": {
+      "target": "кран",
+      "forms": [
+        "кран"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established cryptocurrency term for a service distributing small amounts of coins; explain testnet versus mainnet coins when relevant."
+    },
+    "seed-phrase": {
+      "target": "сид-фраза",
+      "forms": [
+        "сид-фраза"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Common Russian wallet term; introduce as «фраза восстановления (сид-фраза)» for beginners. Preserve example words and never request a real recovery phrase."
+    },
+    "dashboard": {
+      "target": "панель статистики",
+      "forms": [
+        "панель статистики"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "The ZecHub dashboard presents network figures and charts; «панель управления» misleadingly suggests administrative controls. Short navigation label: «Статистика»."
+    },
+    "cross-chain": {
+      "target": "межблокчейновый",
+      "forms": [
+        "межблокчейновый"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Explicitly refers to interactions between blockchains. «Межсетевой» can be confused with ordinary network infrastructure; «кроссчейн» remains an acceptable specialist alternative."
+    },
+    "use-case": {
+      "target": "сценарий использования",
+      "forms": [
+        "сценарий использования"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Natural established term for a practical application; not a software execution case."
+    },
+    "smart-contract": {
+      "target": "смарт-контракт",
+      "forms": [
+        "смарт-контракт"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Established Russian cryptocurrency term; preserve names and code, and do not imply arbitrary smart contracts exist on Zcash merely because the wiki explains them."
+    },
+    "light-client": {
+      "target": "лёгкий клиент",
+      "forms": [
+        "лёгкий клиент"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Standard technical term; lighter data requirements do not automatically mean no verification or absolute trust in a server."
+    },
+    "selective-disclosure": {
+      "target": "выборочное раскрытие информации",
+      "forms": [
+        "выборочное раскрытие информации"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Adds the object so the term is understandable out of context; the scope of revealed data depends on the mechanism and viewing-key type."
+    },
+    "treasury": {
+      "target": "казна",
+      "forms": [
+        "казна"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "The stated meaning is the community funds themselves. «Казначейство» is appropriate for the institution or management function, not as a mandatory replacement for the money."
+    },
+    "top-up": {
+      "target": "пополнение",
+      "forms": [
+        "пополнение"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Correct for adding prepaid mobile or account credit; qualify «баланса» or «мобильного счёта» when the object is not otherwise evident."
+    },
+    "permissionless": {
+      "target": "не требующий разрешения",
+      "forms": [
+        "не требующий разрешения"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Means participation does not require an approving intermediary; «без разрешения» can wrongly suggest unauthorised or illicit conduct."
+    },
+    "unlinkable": {
+      "target": "несвязываемый",
+      "forms": [
+        "несвязываемый"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Acceptable specialist adjective; plain prose can explain «невозможно связать друг с другом» within the stated threat model, without claiming all metadata is hidden."
+    },
+    "brand": {
+      "target": "бренд",
+      "forms": [
+        "бренд"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Correct for the brand identity; do not substitute the narrower legal term «товарный знак»."
+    },
+    "visualizer": {
+      "target": "визуализатор",
+      "forms": [
+        "визуализатор"
+      ],
+      "applies_to": "both",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/glossary-review-ru.md",
+      "notes": "Names the tool. «Визуализация» names the process or its output, and «иллюстратор» is a different role."
     }
   },
   "changelog": [
@@ -84,5 +841,2609 @@
       "phrases": [],
       "summary": "Gate only (not sent to the model): abbreviations written with a full stop, so the sentence-boundary gate stops reading them as sentence ends (e.g. \"см. …\")."
     }
-  ]
+  ],
+  "phrases": {
+    "Wallets": {
+      "target": "Кошельки",
+      "forms": [
+        "Кошельки"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.wallets, navigation.usingZcash.wallets, menuLabels.Wallets"
+    },
+    "Guides": {
+      "target": "Руководства",
+      "forms": [
+        "Руководства"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guides, menuLabels.Guides, exploreMenu.Guides"
+    },
+    "Tutorials": {
+      "target": "Учебные материалы",
+      "forms": [
+        "Учебные материалы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.tutorials, menuLabels.Tutorials, exploreMenu.Tutorials",
+      "notes": "Match the other Tutorials labels and distinguish this section from Guides (Руководства)."
+    },
+    "Governance": {
+      "target": "Управление",
+      "forms": [
+        "Управление"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.governance, menuLabels.Governance",
+      "notes": "Governance means community decision-making and funding, not a national government."
+    },
+    "Visualizer": {
+      "target": "Визуализатор",
+      "forms": [
+        "Визуализатор"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.visualizer, menuLabels.Visualizer, frontend.drawer.Visualizer",
+      "notes": "This is a data-visualization tool, not an illustrator or an illustration app."
+    },
+    "DAO": {
+      "target": "DAO",
+      "forms": [
+        "DAO"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.dao, menuLabels.DAO",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation."
+    },
+    "Newsletter": {
+      "target": "Дайджест",
+      "forms": [
+        "Дайджест"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.newsletter, menuLabels.Newsletter",
+      "notes": "The link opens the ZecHub news digest on Substack; use one concise label in all menus."
+    },
+    "Donate": {
+      "target": "Пожертвовать",
+      "forms": [
+        "Пожертвовать"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.donate"
+    },
+    "Explore": {
+      "target": "Все разделы",
+      "forms": [
+        "Все разделы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.explore, sideMenu.explore, frontend.drawer.Explore",
+      "notes": "The link opens the /explore directory of wiki sections, not a research exercise. This opens the section catalogue; use the same label as the Explore navigation entry. This opens the section catalogue; align the label with the desktop and side navigation."
+    },
+    "Developers": {
+      "target": "Разработчики",
+      "forms": [
+        "Разработчики"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.developers, menuLabels.Developers"
+    },
+    "Community": {
+      "target": "Сообщество",
+      "forms": [
+        "Сообщество"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.community, menuLabels.Community"
+    },
+    "Contribute": {
+      "target": "Внести вклад",
+      "forms": [
+        "Внести вклад"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.contribute, menuLabels.Contribute, exploreMenu.Contribute"
+    },
+    "Dashboard": {
+      "target": "Статистика",
+      "forms": [
+        "Статистика"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.dashboard, frontend.drawer.Dashboard",
+      "notes": "This is an analytics dashboard showing ecosystem and network data, not an administration console. This navigation item opens public metrics, not an administration panel."
+    },
+    "More": {
+      "target": "Ещё",
+      "forms": [
+        "Ещё"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.more, menuLabels.More"
+    },
+    "Use Zcash": {
+      "target": "Использование Zcash",
+      "forms": [
+        "Использование Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.label, menuLabels.Use Zcash",
+      "notes": "This names a section of practical usage guides and matches the corresponding submenu label. This is a section heading, so use the same noun phrase as the corresponding category."
+    },
+    "Buying ZEC": {
+      "target": "Покупка ZEC",
+      "forms": [
+        "Покупка ZEC"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.buyingZec, menuLabels.Buying ZEC"
+    },
+    "Faucets": {
+      "target": "Краны",
+      "forms": [
+        "Краны"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.faucets, menuLabels.Faucets"
+    },
+    "Exchanges": {
+      "target": "Биржи",
+      "forms": [
+        "Биржи"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.exchanges, menuLabels.Exchanges"
+    },
+    "Block Explorers": {
+      "target": "Обозреватели блоков",
+      "forms": [
+        "Обозреватели блоков"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.blockExplorers, menuLabels.Block Explorers"
+    },
+    "Shielded Pools": {
+      "target": "Защищённые пулы",
+      "forms": [
+        "Защищённые пулы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.shieldedPools, menuLabels.Shielded Pools",
+      "notes": "Shielded refers specifically to Zcash transaction privacy, not to a guarantee of general wallet or investment security. Translate the generic privacy-pool term consistently with the navigation label; names such as Orchard stay English."
+    },
+    "Transparent Exchange Addresses": {
+      "target": "Прозрачные адреса бирж",
+      "forms": [
+        "Прозрачные адреса бирж"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.transparentExchangeAddresses, menuLabels.Transparent Exchange Addresses",
+      "notes": "These are public transparent-chain addresses used by exchanges, not addresses verified or endorsed by ZecHub."
+    },
+    "Transactions": {
+      "target": "Транзакции",
+      "forms": [
+        "Транзакции"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.transactions, menuLabels.Transactions"
+    },
+    "Memos": {
+      "target": "Сообщения (memo)",
+      "forms": [
+        "Сообщения (memo)"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.memos, menuLabels.Memos",
+      "notes": "Use an explanatory reader-facing label for memo messages attached to shielded outputs; the underlying memo field can also contain non-text data."
+    },
+    "Mobile Top Ups": {
+      "target": "Пополнение телефона",
+      "forms": [
+        "Пополнение телефона"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.mobileTopUps, menuLabels.Mobile Top Ups",
+      "notes": "The page covers topping up a prepaid mobile balance; this is a natural concise Russian label."
+    },
+    "Payment Request URIs": {
+      "target": "URI запросов на оплату",
+      "forms": [
+        "URI запросов на оплату"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.paymentRequestUris, menuLabels.Payment Request URIs"
+    },
+    "Payment Processors": {
+      "target": "Платёжные сервисы",
+      "forms": [
+        "Платёжные сервисы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.paymentProcessors, menuLabels.Payment Processors",
+      "notes": "These services help merchants accept payments; the plain Russian label avoids a hardware-like calque."
+    },
+    "Recovering Funds": {
+      "target": "Восстановление доступа к средствам",
+      "forms": [
+        "Восстановление доступа к средствам"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.recoveringFunds, menuLabels.Recovering Funds",
+      "notes": "The guide covers wallet/key recovery and access to funds, not a refund or reversal of a payment."
+    },
+    "Tools": {
+      "target": "Инструменты",
+      "forms": [
+        "Инструменты"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.tools, menuLabels.Tools, frontend.readingNextGroup.Tools"
+    },
+    "Use Cases": {
+      "target": "Сценарии использования",
+      "forms": [
+        "Сценарии использования"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCases, menuLabels.Use Cases"
+    },
+    "Start Here": {
+      "target": "Начните здесь",
+      "forms": [
+        "Начните здесь"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.startHere, menuLabels.Start Here, exploreMenu.Start Here"
+    },
+    "Accept Payments": {
+      "target": "Приём платежей",
+      "forms": [
+        "Приём платежей"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.acceptPayments, menuLabels.Accept Payments",
+      "notes": "This is a guide section for merchants accepting payments; use one noun-phrase label in both menus."
+    },
+    "Freelance Privacy": {
+      "target": "Приватность для фрилансеров",
+      "forms": [
+        "Приватность для фрилансеров"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.freelancePrivacy, menuLabels.Freelance Privacy",
+      "notes": "Use privacy terminology consistently across menu entries; the original wording is a valid contextual alternative. The guide explains protecting freelancers' financial privacy; translate the remaining English and align the privacy term."
+    },
+    "Journalist Privacy": {
+      "target": "Приватность для журналистов",
+      "forms": [
+        "Приватность для журналистов"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.journalistPrivacy, menuLabels.Journalist Privacy",
+      "notes": "Align privacy terminology with the glossary and other entries; this particular source row is semantically acceptable. Journalist means a person working in journalism, not a journal, log or magazine."
+    },
+    "Keeping Records": {
+      "target": "Учёт операций",
+      "forms": [
+        "Учёт операций"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.keepingRecords, menuLabels.Keeping Records",
+      "notes": "The article is about financial records, invoices, income and spending, rather than generic note-taking."
+    },
+    "Private Community Treasury": {
+      "target": "Приватная казна сообщества",
+      "forms": [
+        "Приватная казна сообщества"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.privateCommunityTreasury, menuLabels.Private Community Treasury",
+      "notes": "Treasury means shared community funds, while private refers to financial privacy, not private ownership."
+    },
+    "Donations": {
+      "target": "Пожертвования",
+      "forms": [
+        "Пожертвования"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.donations, menuLabels.Donations"
+    },
+    "Send Money Privately": {
+      "target": "Приватные переводы",
+      "forms": [
+        "Приватные переводы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.usingZcash.useCasesSubmenu.sendMoneyPrivately, menuLabels.Send Money Privately",
+      "notes": "A concise section title for sending money while protecting financial privacy."
+    },
+    "Ecosystem": {
+      "target": "Экосистема",
+      "forms": [
+        "Экосистема"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.label, menuLabels.Ecosystem"
+    },
+    "Community Blogs": {
+      "target": "Блоги сообщества",
+      "forms": [
+        "Блоги сообщества"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.communityBlogs, menuLabels.Community Blogs"
+    },
+    "Community Links": {
+      "target": "Ссылки сообщества",
+      "forms": [
+        "Ссылки сообщества"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.communityLinks, menuLabels.Community Links"
+    },
+    "Community Forum": {
+      "target": "Форум сообщества",
+      "forms": [
+        "Форум сообщества"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.communityForum, menuLabels.Community Forum"
+    },
+    "Community Projects": {
+      "target": "Проекты сообщества",
+      "forms": [
+        "Проекты сообщества"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.communityProjects, menuLabels.Community Projects"
+    },
+    "Zcash Media": {
+      "target": "Медиа Zcash",
+      "forms": [
+        "Медиа Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.zcashMedia, menuLabels.Zcash Media"
+    },
+    "Zcash Podcasts": {
+      "target": "Подкасты Zcash",
+      "forms": [
+        "Подкасты Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.zcashPodcasts, menuLabels.Zcash Podcasts"
+    },
+    "Zcash Ecosystem Security": {
+      "target": "Безопасность экосистемы Zcash",
+      "forms": [
+        "Безопасность экосистемы Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.ecosystemSecurity, menuLabels.Zcash Ecosystem Security"
+    },
+    "Cypherpunk Zero NFT": {
+      "target": "Cypherpunk Zero NFT",
+      "forms": [
+        "Cypherpunk Zero NFT"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.cypherpunkZeroNFT, menuLabels.Cypherpunk Zero NFT",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation."
+    },
+    "Zcon Archive": {
+      "target": "Архив Zcon",
+      "forms": [
+        "Архив Zcon"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.zcashCommunity.zconArchive, menuLabels.Zcon Archive"
+    },
+    "Organizations": {
+      "target": "Организации",
+      "forms": [
+        "Организации"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.organizations.label, menuLabels.Organizations"
+    },
+    "Brand": {
+      "target": "Бренд",
+      "forms": [
+        "Бренд"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.organizations.brand, menuLabels.Brand"
+    },
+    "CoinHolder Directed Retroactive Grants": {
+      "target": "Ретроактивные гранты по решению держателей ZEC",
+      "forms": [
+        "Ретроактивные гранты по решению держателей ZEC"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.organizations.coinholderDirectedRetroactiveGrants, menuLabels.CoinHolder Directed Retroactive Grants",
+      "notes": "Coinholders are ZEC holders who decide grant awards; CoinHolder is not the name of an organization. Coinholders decide the allocation; CoinHolder is not an organization or a product directing the grants."
+    },
+    "Zgo Payment Processor": {
+      "target": "Платёжный сервис ZGo",
+      "forms": [
+        "Платёжный сервис ZGo"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.zgoPaymentProcessor, menuLabels.Zgo Payment Processor",
+      "notes": "The guide concerns accepting payments through ZGo; use its canonical capitalization and the shared payment-service term."
+    },
+    "Free2z Live": {
+      "target": "Прямые трансляции на Free2Z",
+      "forms": [
+        "Прямые трансляции на Free2Z"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.free2zLive, menuLabels.Free2z Live",
+      "notes": "The linked guide covers livestreaming on Free2Z. Live is a descriptive feature label, not a separately protected brand; use canonical Free2Z spelling."
+    },
+    "Nym VPN": {
+      "target": "Nym VPN",
+      "forms": [
+        "Nym VPN"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.nymVpn, menuLabels.Nym VPN",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation."
+    },
+    "Using ZEC in DeFi": {
+      "target": "Использование ZEC в DeFi",
+      "forms": [
+        "Использование ZEC в DeFi"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.usingZecInDefi, menuLabels.Using ZEC in DeFi"
+    },
+    "Using ZEC Privately": {
+      "target": "Приватное использование ZEC",
+      "forms": [
+        "Приватное использование ZEC"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.usingZecPrivately, menuLabels.Using ZEC Privately"
+    },
+    "Raspberry Pi Zcashd Node": {
+      "target": "Узел zcashd на Raspberry Pi",
+      "forms": [
+        "Узел zcashd на Raspberry Pi"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.raspberryPiZcashdNode, menuLabels.Raspberry Pi Zcashd Node",
+      "notes": "zcashd is the node software and Raspberry Pi is the computer it runs on; preserve the executable spelling. Keep the daemon name in its canonical lowercase spelling; Raspberry Pi is the host device."
+    },
+    "Raspberry pi5 Zebra Lightwalletd Zingo": {
+      "target": "Zebra, lightwalletd и Zingo на Raspberry Pi 5",
+      "forms": [
+        "Zebra, lightwalletd и Zingo на Raspberry Pi 5"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.raspberryPi5ZebraLightwalletdZingo",
+      "notes": "Name the software running on the Raspberry Pi and preserve lightwalletd's canonical lowercase spelling."
+    },
+    "Raspberry Pi Zebra Node": {
+      "target": "Узел Zebra на Raspberry Pi",
+      "forms": [
+        "Узел Zebra на Raspberry Pi"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.raspberryPiZebraNode, menuLabels.Raspberry Pi Zebra Node",
+      "notes": "Zebra is the node software running on Raspberry Pi, not part of the computer's name."
+    },
+    "Akash Network": {
+      "target": "Akash Network",
+      "forms": [
+        "Akash Network"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.akashNetwork",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation."
+    },
+    "Avalanche RedBridge": {
+      "target": "Avalanche RedBridge",
+      "forms": [
+        "Avalanche RedBridge"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.avalancheRedbridge, menuLabels.Avalanche RedBridge",
+      "notes": "Retain the product/program label or established acronym in English; this historical name-only row does not require translation."
+    },
+    "Zkool Multisig": {
+      "target": "Мультиподпись в Zkool",
+      "forms": [
+        "Мультиподпись в Zkool"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.zkoolMultisig, menuLabels.Zkool Multisig",
+      "notes": "The guide explains multisignature operation inside the Zkool wallet; translate the generic feature."
+    },
+    "Ywallet FROST Demo": {
+      "target": "Демонстрация FROST в YWallet",
+      "forms": [
+        "Демонстрация FROST в YWallet"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.ywalletFrostDemo, menuLabels.Ywallet FROST Demo",
+      "notes": "This demonstrates FROST in the YWallet application; keep the protocol name and normalize the product capitalization."
+    },
+    "Blockchain Explorers": {
+      "target": "Обозреватели блокчейна",
+      "forms": [
+        "Обозреватели блокчейна"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.blockchainExplorers, menuLabels.Blockchain Explorers"
+    },
+    "BTCPayServer Plugin": {
+      "target": "Плагин для BTCPay Server",
+      "forms": [
+        "Плагин для BTCPay Server"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.btcPayServerPlugin",
+      "notes": "Use the official product spelling BTCPay Server and make the plugin relationship explicit."
+    },
+    "Visualizing the Zcash Network": {
+      "target": "Визуализация сети Zcash",
+      "forms": [
+        "Визуализация сети Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.visualizingZcashNetwork, menuLabels.Visualizing the Zcash Network"
+    },
+    "Visualizing Zcash Addresses": {
+      "target": "Визуализация адресов Zcash",
+      "forms": [
+        "Визуализация адресов Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.visualizingZcashAddresses, menuLabels.Visualizing Zcash Addresses"
+    },
+    "Zcash Improvement Proposals": {
+      "target": "Предложения по улучшению Zcash",
+      "forms": [
+        "Предложения по улучшению Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.zcashImprovementProposals, menuLabels.Zcash Improvement Proposals",
+      "notes": "Translate the generic process name consistently with the page label; preserve Zcash and explain ZIP in the article."
+    },
+    "Zingolib and Zaino Tutorial": {
+      "target": "Руководство по Zingolib и Zaino",
+      "forms": [
+        "Руководство по Zingolib и Zaino"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.zingolibAndZainoTutorial, menuLabels.Zingolib and Zaino Tutorial",
+      "notes": "This is a practical tutorial, not a textbook; match the corresponding page label."
+    },
+    "Zenith Installation": {
+      "target": "Установка Zenith",
+      "forms": [
+        "Установка Zenith"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.zenithInstallation, menuLabels.Zenith Installation"
+    },
+    "Zero Knowledge vs Decoy Systems": {
+      "target": "Доказательства с нулевым разглашением и системы с выходами-приманками",
+      "forms": [
+        "Доказательства с нулевым разглашением и системы с выходами-приманками"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.guidesSubmenu.zeroKnowledgeVsDecoys, menuLabels.Zero Knowledge vs Decoy Systems",
+      "notes": "The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. This compares privacy mechanisms. Ring decoys are real unrelated outputs used to hide the spent output, not fake funds or invalid coins. The author selected this Russian title on 2026-12-03; it describes decoys as outputs, not fabricated money."
+    },
+    "Overview": {
+      "target": "Обзор",
+      "forms": [
+        "Обзор"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.overview, frontend.series.Overview"
+    },
+    "Shop": {
+      "target": "Магазин",
+      "forms": [
+        "Магазин"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.shop"
+    },
+    "Zebra on Akash": {
+      "target": "Zebra в сети Akash",
+      "forms": [
+        "Zebra в сети Akash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Akash Network Zebra",
+      "notes": "The guide runs a Zebra node on Akash; the original proposal is an untranslated word sequence."
+    },
+    "BTCPayServer Zcash Plugin": {
+      "target": "Плагин Zcash для BTCPay Server",
+      "forms": [
+        "Плагин Zcash для BTCPay Server"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.BTCPayServer Zcash Plugin",
+      "notes": "Use the canonical BTCPay Server product name with its space."
+    },
+    "Extras": {
+      "target": "Дополнительно",
+      "forms": [
+        "Дополнительно"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Extras"
+    },
+    "How to Participate": {
+      "target": "Как участвовать",
+      "forms": [
+        "Как участвовать"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.How to Participate"
+    },
+    "Podcast": {
+      "target": "Подкаст",
+      "forms": [
+        "Подкаст"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Podcast"
+    },
+    "Zebra + Zallet on Raspberry Pi 4": {
+      "target": "Zebra и Zallet на Raspberry Pi 4",
+      "forms": [
+        "Zebra и Zallet на Raspberry Pi 4"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Raspberry Pi 4 Full Node, menuLabels.Zebra + Zallet on Raspberry Pi 4",
+      "notes": "The current English display explicitly names Zebra and Zallet; the old Russian label omits both applications. The updated English title explicitly covers both Zebra and Zallet; the old generic node label omits the wallet."
+    },
+    "Zebra on Raspberry Pi 4": {
+      "target": "Узел Zebra на Raspberry Pi 4",
+      "forms": [
+        "Узел Zebra на Raspberry Pi 4"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Raspberry pi 4 Zebra Node"
+    },
+    "Zebra stack on Raspberry Pi 5": {
+      "target": "Zebra, lightwalletd и Zingo на Raspberry Pi 5",
+      "forms": [
+        "Zebra, lightwalletd и Zingo на Raspberry Pi 5"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Raspberry pi5 Zebra Lightwalletd Zingo",
+      "notes": "The stack consists of these named programs running on Raspberry Pi 5; match the legacy navigation label and preserve the product names."
+    },
+    "Research": {
+      "target": "Исследования",
+      "forms": [
+        "Исследования"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Research, exploreMenu.Research"
+    },
+    "Sitemap": {
+      "target": "Карта сайта",
+      "forms": [
+        "Карта сайта"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Sitemap"
+    },
+    "Store": {
+      "target": "Магазин",
+      "forms": [
+        "Магазин"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Store"
+    },
+    "Using Zcash": {
+      "target": "Использование Zcash",
+      "forms": [
+        "Использование Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Using Zcash, exploreMenu.Using Zcash"
+    },
+    "Visual Identity": {
+      "target": "Фирменный стиль",
+      "forms": [
+        "Фирменный стиль"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Visual Identity",
+      "notes": "This section contains visual branding assets and guidelines; this is the natural Russian design term."
+    },
+    "ZIPs & Grants": {
+      "target": "ZIP и гранты",
+      "forms": [
+        "ZIP и гранты"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.ZIPs & Grants"
+    },
+    "Zcash Community": {
+      "target": "Сообщество Zcash",
+      "forms": [
+        "Сообщество Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Community, exploreMenu.Zcash Community"
+    },
+    "Zcash Governance": {
+      "target": "Управление Zcash",
+      "forms": [
+        "Управление Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Governance"
+    },
+    "Zcash Organizations": {
+      "target": "Организации Zcash",
+      "forms": [
+        "Организации Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Organizations, exploreMenu.Zcash Organizations"
+    },
+    "Zcon Vozes Archive": {
+      "target": "Архив Zcon Vozes",
+      "forms": [
+        "Архив Zcon Vozes"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcon Vozes Archive"
+    },
+    "Zero-Knowledge vs Decoys": {
+      "target": "Доказательства с нулевым разглашением и системы с выходами-приманками",
+      "forms": [
+        "Доказательства с нулевым разглашением и системы с выходами-приманками"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zero-Knowledge vs Decoys",
+      "notes": "The article compares zero-knowledge proofs with decoy-based transaction privacy. Decoys are real unrelated outputs included to obscure which output is actually spent; they are not fabricated money or deceptive systems. The author selected this Russian title on 2026-12-03; it describes decoys as outputs, not fabricated money."
+    },
+    "Custodial Exchanges": {
+      "target": "Кастодиальные биржи",
+      "forms": [
+        "Кастодиальные биржи"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Custodial Exchanges",
+      "notes": "Custodial means the exchange controls the keys while holding customer funds."
+    },
+    "Zcash Use Cases": {
+      "target": "Сценарии использования Zcash",
+      "forms": [
+        "Сценарии использования Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Use Cases"
+    },
+    "Zcash Tech": {
+      "target": "Технологии Zcash",
+      "forms": [
+        "Технологии Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Tech, exploreMenu.Zcash Tech"
+    },
+    "Privacy Tools": {
+      "target": "Инструменты приватности",
+      "forms": [
+        "Инструменты приватности"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Privacy Tools, exploreMenu.Privacy Tools",
+      "notes": "Use the same privacy terminology as the rest of the Russian Zcash interface."
+    },
+    "Glossary & FAQ's": {
+      "target": "Глоссарий и частые вопросы",
+      "forms": [
+        "Глоссарий и частые вопросы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Glossary & FAQ's",
+      "notes": "Translate FAQs naturally, remove the stray English apostrophe, and keep the menu label concise."
+    },
+    "Pay for AI": {
+      "target": "Оплата ИИ-сервисов",
+      "forms": [
+        "Оплата ИИ-сервисов"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Pay for AI",
+      "notes": "The destination is about paying for AI services with ZEC, not buying artificial intelligence itself."
+    },
+    "Community Building": {
+      "target": "Развитие сообщества",
+      "forms": [
+        "Развитие сообщества"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Community Building",
+      "notes": "Community building means developing and supporting the community, not construction."
+    },
+    "Nym Mixnet Wallet Setup": {
+      "target": "Настройка кошелька для микснета Nym",
+      "forms": [
+        "Настройка кошелька для микснета Nym"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Nym Mixnet Wallet Setup",
+      "notes": "The guide configures Zcash wallet traffic through the Nym mixnet; it does not set up a Nym-token wallet."
+    },
+    "Full Explore": {
+      "target": "Все разделы",
+      "forms": [
+        "Все разделы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: exploreMenu.Full Explore",
+      "notes": "The link opens the /explore directory of wiki sections, not a research exercise."
+    },
+    "Glossary & FAQs": {
+      "target": "Глоссарий и частые вопросы",
+      "forms": [
+        "Глоссарий и частые вопросы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: exploreMenu.Glossary & FAQs",
+      "notes": "Use the same concise label as the equivalent menu entry; the original full Russian rendering is also correct."
+    },
+    "For Forks & Maintainers": {
+      "target": "Для авторов форков и сопровождающих",
+      "forms": [
+        "Для авторов форков и сопровождающих"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: exploreMenu.For Forks & Maintainers",
+      "notes": "The section is addressed to people creating or maintaining repository forks, not to the forks themselves."
+    },
+    "Fork zechub-wiki": {
+      "target": "Форк zechub-wiki",
+      "forms": [
+        "Форк zechub-wiki"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: exploreMenu.Fork zechub-wiki",
+      "notes": "The link opens the upstream GitHub repository where a fork can be created; retaining «Форк» avoids implying the click itself creates one."
+    },
+    "Fork zechub": {
+      "target": "Форк zechub",
+      "forms": [
+        "Форк zechub"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: exploreMenu.Fork zechub",
+      "notes": "The link opens the upstream GitHub repository where a fork can be created; retaining «Форк» avoids implying the click itself creates one."
+    },
+    "Navigation": {
+      "target": "Навигация",
+      "forms": [
+        "Навигация"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: sideMenu.navigation"
+    },
+    "Zallet Quick Reference Guide": {
+      "target": "Краткий справочник по Zallet",
+      "forms": [
+        "Краткий справочник по Zallet"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zallet Quick Reference Guide",
+      "notes": "Translate the document type while retaining the product name Zallet."
+    },
+    "Spend Zcash": {
+      "target": "Потратить Zcash",
+      "forms": [
+        "Потратить Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Spend Zcash"
+    },
+    "Places to Spend ZEC": {
+      "target": "Где потратить ZEC",
+      "forms": [
+        "Где потратить ZEC"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Places to Spend ZEC"
+    },
+    "Free2Z Livestreaming": {
+      "target": "Прямые трансляции на Free2Z",
+      "forms": [
+        "Прямые трансляции на Free2Z"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Free2Z Livestreaming",
+      "notes": "Free2Z is the platform used for livestreaming; the Russian phrase needs a natural word order and preposition."
+    },
+    "Hardened Zebrad": {
+      "target": "Усиление защиты zebrad",
+      "forms": [
+        "Усиление защиты zebrad"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Hardened Zebrad",
+      "notes": "The guide hardens node deployment with permissions and sandboxing; this is not a different shielded protocol or product."
+    },
+    "Migration Guide Zcashd To Zebrad Zallet": {
+      "target": "Переход с zcashd на zebrad и Zallet",
+      "forms": [
+        "Переход с zcashd на zebrad и Zallet"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Migration Guide Zcashd To Zebrad Zallet",
+      "notes": "The migration replaces one application with a node and a wallet; name both destinations and use canonical daemon casing."
+    },
+    "My First Zcash Workbook": {
+      "target": "Рабочая тетрадь My First Zcash",
+      "forms": [
+        "Рабочая тетрадь My First Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.My First Zcash Workbook",
+      "notes": "My First Zcash is the workbook title, not a claim that this is the reader's first workbook."
+    },
+    "Verifying Zcash Releases": {
+      "target": "Проверка релизов Zcash",
+      "forms": [
+        "Проверка релизов Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Verifying Zcash Releases"
+    },
+    "Viewing Key Transaction Export": {
+      "target": "Экспорт истории транзакций с ключом просмотра (Viewing Key)",
+      "forms": [
+        "Экспорт истории транзакций с ключом просмотра (Viewing Key)"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Viewing Key Transaction Export",
+      "notes": "The key is used to read and export history; it is not a kind of transaction. Retain the currently protected English term in parentheses."
+    },
+    "Brave Wallet Guide": {
+      "target": "Руководство по Brave Wallet",
+      "forms": [
+        "Руководство по Brave Wallet"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Brave Wallet Guide"
+    },
+    "Akash Network Zcashd": {
+      "target": "zcashd в сети Akash",
+      "forms": [
+        "zcashd в сети Akash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Akash Network Zcashd",
+      "notes": "This is deployment of the zcashd daemon on Akash, not a single product name."
+    },
+    "Browse all Use Zcash": {
+      "target": "Всё об использовании Zcash",
+      "forms": [
+        "Всё об использовании Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Browse all Use Zcash"
+    },
+    "More orgs": {
+      "target": "Другие организации",
+      "forms": [
+        "Другие организации"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.More orgs"
+    },
+    "Browse all Guides": {
+      "target": "Все руководства",
+      "forms": [
+        "Все руководства"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Browse all Guides"
+    },
+    "Data": {
+      "target": "Данные",
+      "forms": [
+        "Данные"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Data",
+      "notes": "This is a generic section label, not a protected name."
+    },
+    "Network": {
+      "target": "Сеть",
+      "forms": [
+        "Сеть"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Network"
+    },
+    "Ecosystem Dashboard": {
+      "target": "Статистика экосистемы",
+      "forms": [
+        "Статистика экосистемы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Ecosystem Dashboard",
+      "notes": "The page displays ecosystem metrics rather than administrative controls; align with Dashboard as Статистика."
+    },
+    "Protocol Parameters": {
+      "target": "Параметры протокола",
+      "forms": [
+        "Параметры протокола"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Protocol Parameters",
+      "notes": "Translate the ordinary technical label."
+    },
+    "All Visualizers": {
+      "target": "Все визуализаторы",
+      "forms": [
+        "Все визуализаторы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.All Visualizers",
+      "notes": "These are tools for displaying data; use the agreed visualizer terminology."
+    },
+    "Network & Infrastructure": {
+      "target": "Сеть и инфраструктура",
+      "forms": [
+        "Сеть и инфраструктура"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Network & Infrastructure"
+    },
+    "Value Pools": {
+      "target": "Пулы средств",
+      "forms": [
+        "Пулы средств"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Value Pools",
+      "notes": "These are Zcash accounting pools, including transparent and shielded value, not liquidity or mining pools."
+    },
+    "zk-SNARK Proofs": {
+      "target": "Доказательства zk-SNARK",
+      "forms": [
+        "Доказательства zk-SNARK"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.zk-SNARK Proofs",
+      "notes": "Translate the generic noun proof and preserve the cryptographic scheme name."
+    },
+    "Consensus": {
+      "target": "Консенсус",
+      "forms": [
+        "Консенсус"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Consensus"
+    },
+    "Hash Function": {
+      "target": "Хеш-функция",
+      "forms": [
+        "Хеш-функция"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Hash Function",
+      "notes": "Use the established Russian cryptography term."
+    },
+    "Zcash Keys": {
+      "target": "Ключи Zcash",
+      "forms": [
+        "Ключи Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Keys"
+    },
+    "Learn Zcash": {
+      "target": "Изучить Zcash",
+      "forms": [
+        "Изучить Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Learn Zcash"
+    },
+    "Zcash Basics": {
+      "target": "Основы Zcash",
+      "forms": [
+        "Основы Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Basics",
+      "notes": "Translate the beginner topic label as requested by the reviewer."
+    },
+    "Who Can See Your Payment?": {
+      "target": "Кто может видеть ваш платёж?",
+      "forms": [
+        "Кто может видеть ваш платёж?"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Who Can See Your Payment?",
+      "notes": "Retain the beginner-facing word payment and the question form, as requested by the reviewer."
+    },
+    "New User Guide": {
+      "target": "Руководство для новых пользователей",
+      "forms": [
+        "Руководство для новых пользователей"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.New User Guide"
+    },
+    "Monetary Policy": {
+      "target": "Денежная политика",
+      "forms": [
+        "Денежная политика"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Monetary Policy",
+      "notes": "This concerns currency issuance and supply rules, not a payment policy."
+    },
+    "How Zcash Is Organized": {
+      "target": "Как организована экосистема Zcash",
+      "forms": [
+        "Как организована экосистема Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.How Zcash Is Organized",
+      "notes": "The article describes organizations and responsibilities, not the mechanics of the protocol."
+    },
+    "Zcash Evolution": {
+      "target": "Развитие Zcash",
+      "forms": [
+        "Развитие Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Evolution",
+      "notes": "Translate the evolution of the project and protocol naturally."
+    },
+    "Crosslink Protocol": {
+      "target": "Протокол Crosslink",
+      "forms": [
+        "Протокол Crosslink"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Crosslink Protocol",
+      "notes": "Translate the generic noun and retain Crosslink as the protocol name."
+    },
+    "Project Tachyon": {
+      "target": "Проект Tachyon",
+      "forms": [
+        "Проект Tachyon"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Project Tachyon",
+      "notes": "Translate the generic project label while retaining Tachyon."
+    },
+    "Zcash Library": {
+      "target": "Справочник Zcash",
+      "forms": [
+        "Справочник Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zcash Library",
+      "notes": "The linked page is an alphabetical glossary of terms and resources, not a software library."
+    },
+    "FAQ": {
+      "target": "Частые вопросы",
+      "forms": [
+        "Частые вопросы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.FAQ",
+      "notes": "Use a short Russian label for a frequently asked questions page."
+    },
+    "Full Nodes": {
+      "target": "Полные узлы",
+      "forms": [
+        "Полные узлы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Full Nodes",
+      "notes": "Use the established node terminology, consistent with the glossary."
+    },
+    "Zakura Node": {
+      "target": "Узел Zakura",
+      "forms": [
+        "Узел Zakura"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zakura Node",
+      "notes": "Translate the generic noun node while retaining the implementation name."
+    },
+    "Zakura on Akash": {
+      "target": "Zakura в сети Akash",
+      "forms": [
+        "Zakura в сети Akash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Zakura on Akash",
+      "notes": "This describes deployment on Akash; retain both product names."
+    },
+    "Chain State Explorer": {
+      "target": "Обозреватель состояния блокчейна",
+      "forms": [
+        "Обозреватель состояния блокчейна"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Chain State Explorer",
+      "notes": "The tool exposes chain state; this is a generic function label rather than a protected brand."
+    },
+    "Network Upgrades": {
+      "target": "Обновления сети",
+      "forms": [
+        "Обновления сети"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Network Upgrades"
+    },
+    "Unified Addresses": {
+      "target": "Унифицированные адреса",
+      "forms": [
+        "Унифицированные адреса"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Unified Addresses",
+      "notes": "Use the Zcash address-type terminology; unified is not the same as a shared address."
+    },
+    "Viewing Keys": {
+      "target": "Ключи просмотра (Viewing Keys)",
+      "forms": [
+        "Ключи просмотра (Viewing Keys)"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Viewing Keys",
+      "notes": "These keys allow inspection without spending; retain the currently protected English term in parentheses."
+    },
+    "FROST Threshold Signatures": {
+      "target": "Пороговые подписи FROST",
+      "forms": [
+        "Пороговые подписи FROST"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.FROST Threshold Signatures",
+      "notes": "Threshold signatures are cryptographic signatures requiring a threshold of participants; preserve FROST."
+    },
+    "Shielded Assets (ZSAs)": {
+      "target": "Защищённые активы (ZSA)",
+      "forms": [
+        "Защищённые активы (ZSA)"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Shielded Assets (ZSAs)",
+      "notes": "Translate the asset type consistently with shielded pools; do not carry the English plural suffix into the Russian acronym."
+    },
+    "Post-Quantum Security": {
+      "target": "Постквантовая безопасность",
+      "forms": [
+        "Постквантовая безопасность"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Post-Quantum Security",
+      "notes": "Use the established Russian term for security against quantum adversaries."
+    },
+    "Browse all Learn Zcash": {
+      "target": "Все материалы о Zcash",
+      "forms": [
+        "Все материалы о Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Browse all Learn Zcash"
+    },
+    "Browse all Ecosystem": {
+      "target": "Вся экосистема",
+      "forms": [
+        "Вся экосистема"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Browse all Ecosystem"
+    },
+    "Browse all articles": {
+      "target": "Все статьи",
+      "forms": [
+        "Все статьи"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Browse all articles"
+    },
+    "Continue reading": {
+      "target": "Продолжить чтение",
+      "forms": [
+        "Продолжить чтение"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: sideMenu.continueReading.heading"
+    },
+    "Previous": {
+      "target": "Назад",
+      "forms": [
+        "Назад"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: sideMenu.continueReading.previous"
+    },
+    "Next": {
+      "target": "Далее",
+      "forms": [
+        "Далее"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: sideMenu.continueReading.next"
+    },
+    "Next step": {
+      "target": "Следующий шаг",
+      "forms": [
+        "Следующий шаг"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: sideMenu.continueReading.nextStep"
+    },
+    "Language": {
+      "target": "Язык",
+      "forms": [
+        "Язык"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: common.language"
+    },
+    "Search": {
+      "target": "Поиск",
+      "forms": [
+        "Поиск"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: common.search"
+    },
+    "Close": {
+      "target": "Закрыть",
+      "forms": [
+        "Закрыть"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: common.close"
+    },
+    "Search languages": {
+      "target": "Поиск языков",
+      "forms": [
+        "Поиск языков"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: common.languageSearch"
+    },
+    "Suggested": {
+      "target": "Рекомендуемые",
+      "forms": [
+        "Рекомендуемые"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: common.languageSuggested"
+    },
+    "All languages": {
+      "target": "Все языки",
+      "forms": [
+        "Все языки"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: common.languageAll"
+    },
+    "No language found": {
+      "target": "Язык не найден",
+      "forms": [
+        "Язык не найден"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: common.languageNone"
+    },
+    "Start here": {
+      "target": "Начните здесь",
+      "forms": [
+        "Начните здесь"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Start here"
+    },
+    "How Zcash works": {
+      "target": "Как работает Zcash",
+      "forms": [
+        "Как работает Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.How Zcash works"
+    },
+    "Go deeper": {
+      "target": "Узнать больше",
+      "forms": [
+        "Узнать больше"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Go deeper"
+    },
+    "Visualize": {
+      "target": "Визуализации",
+      "forms": [
+        "Визуализации"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Visualize"
+    },
+    "Reference": {
+      "target": "Справочник",
+      "forms": [
+        "Справочник"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Reference"
+    },
+    "Get started": {
+      "target": "Начать",
+      "forms": [
+        "Начать"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Get started"
+    },
+    "Spend & pay": {
+      "target": "Покупки и платежи",
+      "forms": [
+        "Покупки и платежи"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Spend & pay"
+    },
+    "Understand": {
+      "target": "Разобраться",
+      "forms": [
+        "Разобраться"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Understand, frontend.readingNextGroup.Understand"
+    },
+    "Media & events": {
+      "target": "Медиа и мероприятия",
+      "forms": [
+        "Медиа и мероприятия"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Media & events"
+    },
+    "Organizations & governance": {
+      "target": "Организации и управление",
+      "forms": [
+        "Организации и управление"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Organizations & governance"
+    },
+    "Live data": {
+      "target": "Данные в реальном времени",
+      "forms": [
+        "Данные в реальном времени"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Live data"
+    },
+    "Protocol": {
+      "target": "Протокол",
+      "forms": [
+        "Протокол"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Protocol"
+    },
+    "Cryptography": {
+      "target": "Криптография",
+      "forms": [
+        "Криптография"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Cryptography"
+    },
+    "Addresses & assets": {
+      "target": "Адреса и активы",
+      "forms": [
+        "Адреса и активы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Addresses & assets"
+    },
+    "Run a node": {
+      "target": "Запустить узел",
+      "forms": [
+        "Запустить узел"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Run a node, frontend.readingNextGroup.Run a node",
+      "notes": "Use узел consistently with the glossary and other node labels."
+    },
+    "Upgrade & verify": {
+      "target": "Обновление и проверка",
+      "forms": [
+        "Обновление и проверка"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Upgrade & verify"
+    },
+    "Wallets & signing": {
+      "target": "Кошельки и подписание транзакций",
+      "forms": [
+        "Кошельки и подписание транзакций"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Wallets & signing",
+      "notes": "Signing is an action performed with wallets; specify what is signed instead of using an isolated signature noun."
+    },
+    "Privacy & networks": {
+      "target": "Приватность и сети",
+      "forms": [
+        "Приватность и сети"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Privacy & networks",
+      "notes": "Use the same privacy term as the corresponding section and glossary."
+    },
+    "Payments & creators": {
+      "target": "Платежи и авторы",
+      "forms": [
+        "Платежи и авторы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Payments & creators"
+    },
+    "DeFi & swaps": {
+      "target": "DeFi и обмены",
+      "forms": [
+        "DeFi и обмены"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.DeFi & swaps"
+    },
+    "Developer tools": {
+      "target": "Инструменты разработчика",
+      "forms": [
+        "Инструменты разработчика"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Developer tools, frontend.readingNextGroup.Developer tools"
+    },
+    "Getting started": {
+      "target": "Начало работы",
+      "forms": [
+        "Начало работы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Getting started"
+    },
+    "Wallets and hardware": {
+      "target": "Программные и аппаратные кошельки",
+      "forms": [
+        "Программные и аппаратные кошельки"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Wallets and hardware, menuLabels.Wallets and hardware",
+      "notes": "The reading group covers wallet apps together with Keystone and Ledger hardware wallets, not general computing equipment."
+    },
+    "Privacy": {
+      "target": "Приватность",
+      "forms": [
+        "Приватность"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Privacy, menuLabels.Privacy",
+      "notes": "Translate the generic concept consistently with the Zcash glossary."
+    },
+    "Payments and DeFi": {
+      "target": "Платежи и DeFi",
+      "forms": [
+        "Платежи и DeFi"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Payments and DeFi, menuLabels.Payments and DeFi"
+    },
+    "Deploy on Akash": {
+      "target": "Развёртывание на Akash",
+      "forms": [
+        "Развёртывание на Akash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Deploy on Akash, menuLabels.Deploy on Akash"
+    },
+    "Explore the network": {
+      "target": "Исследовать сеть",
+      "forms": [
+        "Исследовать сеть"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Explore the network, menuLabels.Explore the network"
+    },
+    "Media": {
+      "target": "Медиа",
+      "forms": [
+        "Медиа"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Media, menuLabels.Media"
+    },
+    "Understand Zcash": {
+      "target": "Понять Zcash",
+      "forms": [
+        "Понять Zcash"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Understand Zcash, menuLabels.Understand Zcash"
+    },
+    "ZecHub and resources": {
+      "target": "ZecHub и ресурсы",
+      "forms": [
+        "ZecHub и ресурсы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.ZecHub and resources, menuLabels.ZecHub and resources"
+    },
+    "Swaps and exchanges": {
+      "target": "Обмены и биржи",
+      "forms": [
+        "Обмены и биржи"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Swaps and exchanges, menuLabels.Swaps and exchanges"
+    },
+    "Pay and get paid": {
+      "target": "Платить и принимать платежи",
+      "forms": [
+        "Платить и принимать платежи"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Pay and get paid, menuLabels.Pay and get paid",
+      "notes": "The receiving side is accepting payments; this is the natural paired Russian action label."
+    },
+    "Mining": {
+      "target": "Майнинг",
+      "forms": [
+        "Майнинг"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Mining, menuLabels.Mining",
+      "notes": "Use the established Russian cryptocurrency term."
+    },
+    "Governance and security": {
+      "target": "Управление и безопасность",
+      "forms": [
+        "Управление и безопасность"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Governance and security, menuLabels.Governance and security"
+    },
+    "Calls and events": {
+      "target": "Встречи и мероприятия",
+      "forms": [
+        "Встречи и мероприятия"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.readingNextGroup.Calls and events, menuLabels.Calls and events"
+    },
+    "Builders": {
+      "target": "Разработчики",
+      "forms": [
+        "Разработчики"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.drawer.Builders"
+    },
+    "Bounties": {
+      "target": "Задания за вознаграждение",
+      "forms": [
+        "Задания за вознаграждение"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.drawer.Bounties",
+      "notes": "This programme pays for community contributions; the plain Russian label does not imply only bug bounties."
+    },
+    "Pages": {
+      "target": "Страницы",
+      "forms": [
+        "Страницы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.drawer.Pages"
+    },
+    "Preferences": {
+      "target": "Настройки",
+      "forms": [
+        "Настройки"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: navigation.preferences"
+    },
+    "Open menu": {
+      "target": "Открыть меню",
+      "forms": [
+        "Открыть меню"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.accessible.Open menu"
+    },
+    "Close menu": {
+      "target": "Закрыть меню",
+      "forms": [
+        "Закрыть меню"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.accessible.Close menu"
+    },
+    "Toggle theme": {
+      "target": "Сменить тему",
+      "forms": [
+        "Сменить тему"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.accessible.Toggle theme"
+    },
+    "Sections": {
+      "target": "Разделы",
+      "forms": [
+        "Разделы"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: frontend.accessible.Sections"
+    },
+    "Testnet": {
+      "target": "Тестовая сеть",
+      "forms": [
+        "Тестовая сеть"
+      ],
+      "applies_to": "ui",
+      "status": "draft",
+      "reviewed_by": [],
+      "reviewed_at": null,
+      "source": "test-fixtures/menus-review-ru.md",
+      "context": "UI labels: menuLabels.Testnet, navigation.usingZcash.testnet",
+      "notes": "A generic network environment, not a product or protected proper name. Added during the 2026-12-03 ordinary-term pass; independent approval remains pending."
+    }
+  }
 }
