@@ -230,6 +230,7 @@
   "guides/Visualizing_the_Zcash_Network.md": "Візуалізація мережі Zcash",
   "guides/Ywallet_FROST_Demo.md": "Демонстрація FROST у Ywallet",
   "guides/Zcash_Agent_Skills.md": "Навички агентів Zcash: актуальні знання про Zcash для ШІ-агентів із програмування",
+  "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": "Холодне зберігання Zcash за допомогою Cupcake та LeekWallet",
   "guides/Zcash_Devtool.md": "Інструмент розробника Zcash",
   "guides/Zcash_Improvement_Proposals.md": "Пропозиції щодо вдосконалення Zcash",
   "guides/Zcash_Js.md": "Посібник розробника Zcash JS",
