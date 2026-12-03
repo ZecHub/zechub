@@ -29797,6 +29797,1046 @@
       "mode": "full",
       "tool": "codex/gpt-6-luna",
       "edited": false
+    },
+    "contribute/Contributing_Guide.md": {
+      "src": "sha256:6ecdc421ff20fbf67147c8893d5a6f41259331ee473ba68fb3914adc3935ae06",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "contribute/Help_build_ZecHub.md": {
+      "src": "sha256:5994429293062715b89b917441e1e9304dbd0ca94ad7b65d036e12d6a827aefd",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "contribute/Style_Guide.md": {
+      "src": "sha256:33312e32ba1d638e8584d034339ccff94161377cf6209469a82186d25df23d1e",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "contribute/ZecHub_DAO.md": {
+      "src": "sha256:7b2f73c14db0232e3515ec223a626b323e55ae089fc00ff85e11e2f4c5d771e0",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "contribute/ZecWeekly_Newsletter.md": {
+      "src": "sha256:ba85f66e3d915fd93c0e7bfb49823b0e7a54d6e49cc9f13733dfd8ab26ba63f1",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "footer.md": {
+      "src": "sha256:f7e165105823b3f3208c0437c212b71799a67e0d9fb112ba0b568e8190feaf0b",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Glossary_and_FAQs/FAQ.md": {
+      "src": "sha256:315780d1aa30b27b77b28c579b127a0c394ea1650eddf517431188e3cd15dce9",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Glossary_and_FAQs/Gallery.md": {
+      "src": "sha256:5486fc9ed9afb332e7287dec81b5bc41178679448cc4aa67d16b89f52a5d07ea",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Akash_Network_Zakura.md": {
+      "src": "sha256:61dacd54fd568c6f34b311f206e4bd6e99f183c11c3c1ed58927d2a09c7b0f8a",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Blockchain_Explorers.md": {
+      "src": "sha256:577301ffa61ee5c1e6f85036fdb964769134d204f7835150310376ced733c1a1",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/BTCPayServer_Zcash_Plugin.md": {
+      "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Free2z_Live.md": {
+      "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Free2Z_Livestreaming.md": {
+      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Hardened_Zebrad.md": {
+      "src": "sha256:3c93d2258b34d03ce1b40c67c50d12b01993a47a451fd122707db6ed6dde9a53",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Keystone_Zashi.md": {
+      "src": "sha256:2120351290dbf68a5632244f14852e2a87c2df668f4d51919e315a7896e51dce",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Mining_and_Staking_Privacy.md": {
+      "src": "sha256:eb2b5496ed81ed5dc21f84faa4f49b6da4f509ed0d839deeca316d3cc4840368",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Nym_Mixnet_Wallet_Setup.md": {
+      "src": "sha256:fe89705656865a4e45c13eabae528db31fa4de3745a90440175e73e42a1b11af",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Nym_VPN.md": {
+      "src": "sha256:464cbe5fe5cc5126a9ecc0696c0c37604b3de704df34e21a76a84b9fe49f5b22",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md": {
+      "src": "sha256:67fe70053b917411080fe1898fb381b417509ccd9edd32e8bf51db0b9e46ed1d",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Akash.md": {
+      "src": "sha256:2c3ebc4b8ac69248ec131836e65a0720d8f4f6127fefdc37a1ea530bc1965b72",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Using_ZEC_in_DeFi.md": {
+      "src": "sha256:4db9c0878f6acec34ebdd45ca1097bad1b8b8b54feb7baa156a7dace92cab081",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Using_ZEC_Privately.md": {
+      "src": "sha256:6698a98d157797e2120c9d1c43bd8b2ca5f6faa57895543005e2a524f99b3c41",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Visualizing_Zcash_Addresses.md": {
+      "src": "sha256:157b1fa310ca068c6ab7c7ab431e8835ffdca2fe5a54c4815f2745c986f83b70",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Ywallet_FROST_Demo.md": {
+      "src": "sha256:8b6b33cf99df0d8cd50c78bdb177bd1d4c61c5ed6ef37b3f404dc828126edd49",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Zcash_Improvement_Proposals.md": {
+      "src": "sha256:7d636ea542042e8dd83d28d0157830a8ab6b675b5082a627f6ae7cdbc9ce0f04",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Zcash_Js.md": {
+      "src": "sha256:8d87ddbb580e85508d6f9adf263cb046d05b24e75dab8706c8004c0e1eab7120",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Zcash_Node_RPC_and_Indexing.md": {
+      "src": "sha256:461e334cd360eced8f178791c2dd8f3b797f82d6eb6100abcb56be44ece9672d",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Zcash_Stack.md": {
+      "src": "sha256:6ba618ad013d31da7bfe562ceab1fc90e5592672ac0a93015a6788f093af147c",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Zenith_Installation.md": {
+      "src": "sha256:adefa035df069abcb35f9b8b081e9a77fdb86b14ef5a8c1af7bf930d213aa980",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "guides/Zingolib_and_Zaino_Tutorial.md": {
+      "src": "sha256:ad8d2c48c2407da1e9eda121b0b77a33d446d0c1ccd4908d653840e380288ea8",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Privacy_Tools/GrapheneOS.md": {
+      "src": "sha256:aa1bcb9fb0e34b4aec8e0719167283204a77e8c4d3107ceca1145aabe03eaed7",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Privacy_Tools/Penumbra.md": {
+      "src": "sha256:598ee6479c43c4da6ae64461a062d87fc59a82f802dc08860268d0adf29487cc",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Privacy_Tools/PGP_Encryption.md": {
+      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Privacy_Tools/Tor_and_I2P.md": {
+      "src": "sha256:c92ebe75df05f986ded5d380951bbbabccfd988eb386644e0106b0344f769bba",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Research/FROST_and_Viewing_Keys_Zcash_Dash_Interop.md": {
+      "src": "sha256:559ff3a50c2701df6f753dcfb3a7ffc4e0783874d3e23afee7c039eb1bc0e69b",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Research/Grayscale_Zcash_ETF_ZCSH.md": {
+      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Research/Track_Early_Onchain_And_Social_Signals_for_Zcash.md": {
+      "src": "sha256:4ccdb0f583f9b10343e546e7e614423c04359ee6eb96ca6a9aa2700b0d675f65",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
+      "src": "sha256:177569144bd17edcc567db62b7a9880e350fdae986c937ff025f7734dd1180c8",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Research/zcash-formal-verification-series/article-1/article-1-the-orchard-bug.md": {
+      "src": "sha256:97fb8d9bab07584f79fa06022874f8c369c4cd273858ea3e788ac59470701632",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
+      "src": "sha256:24163b640e74fc08912ec824481f02a8a4afe3fb7e2ef49da7a2a332935a9234",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
+      "src": "sha256:015aa91b033d3cb12ad216980f3c344ed9c67cf7fe9f7b37ad41c2860e311d94",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
+      "src": "sha256:fd83aeb5b3f9e403696fb361032c7e63d1f2aa656878d3d5770dc8ddba05f35d",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Developer_Resources.md": {
+      "src": "sha256:29b36e4761544fc8a5415561355be2a3d2f2ea58c97ff85a31407e3e3f909296",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Development_Fund.md": {
+      "src": "sha256:628aa0394033f04b15dc73aa588dacc95ac7e98da7f4ad8da1fdeb2e9ab1409d",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:8db43305653612356792e3560f77aa0e56fc69bd92c2e00f8d6f18e2167f138e",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/How_Zcash_Is_Organized.md": {
+      "src": "sha256:672ff5fe61f10bf013e0c234c3bc7d2ae6cb615d33fa8a2c09d194ee5c1c54f3",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Network_Upgrades.md": {
+      "src": "sha256:6dd2514e26a673cde9a09ea795cd0eafea66e4828f3e85c42cb2a5a716698405",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/New_User_Guide.md": {
+      "src": "sha256:2ea8cbfd2e388528f9f593018505287c831c42de482b65c47f5f86501a8d5d23",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Using_This_Wiki.md": {
+      "src": "sha256:e8b531d805c241309f27c17a9e1f0c114cf8dfab212461e4fbdc72736c9e3cfc",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/What_is_ZecHub.md": {
+      "src": "sha256:2a1465b4f2b03dfd18e9621c03e99427507d8c3f3281cc1f40f062b487f28135",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Zcash_Monetary_Policy.md": {
+      "src": "sha256:2fc0eec9477df13bb831f7c210a1e58ad97c845ba479442bb9843e4a382c5498",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Zcash_Resources.md": {
+      "src": "sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/ZEC_Use_Cases.md": {
+      "src": "sha256:7e7737bdba999ac0cbcaae880be1370f6d7d6d319a5212d90f591a12e60e386c",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "tutorials/shieldedNewsletter/readme.md": {
+      "src": "sha256:bcf8cd91eebeeb1f4fc7b919e5dbb2671e8ddfdb0d8c7fc1a7f1d8f255d28fed",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "tutorials/zenithserver/zenithBeta.md": {
+      "src": "sha256:154e804dc56310cbfbb39e76c1c65d481020e23944738bd6899818091dd9b31d",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Buying_ZEC.md": {
+      "src": "sha256:f58956760188d880de73c4c9a9168c3ef22bd7a4183338c553c3741388fb9aae",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Custodial_Exchanges.md": {
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Encifher_Swaps.md": {
+      "src": "sha256:6ad1c15eb17cede950b61a01a690d2885fe9a42209e53c58901331f570192c5a",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Faucets.md": {
+      "src": "sha256:673e79ba99c1380bbe0e6bc69ed256962da794e849e7010604a5fe2df171d06c",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Mobile_Top_Ups.md": {
+      "src": "sha256:4036be5900fcdb4438fef185cc50be40abc325107360166f2ffa49c3bbdd301f",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Shielded_Newsletter.md": {
+      "src": "sha256:6e78c89271558cb8a3fa2ab066176530a17d56d1c45984b23a4824c3155ebeb1",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Shielded_Pools.md": {
+      "src": "sha256:0820756ee8c4762134e106c16def3243c10dfcb22c54aa2416e6492ead17a6de",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Solana_ZEC_to_Shielded.md": {
+      "src": "sha256:050693739c8a0489de004350a0f35b7b1429a95c7d2ed93eb582f01d7abca236",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Solswap.md": {
+      "src": "sha256:fc28e141a2fe401deabfc42dad62986aaec44fe2096d5b3497a349e207b2ec07",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Testnet.md": {
+      "src": "sha256:9914e6470099a19f638ff7cb74f78e357b5af8338d02dc849ab703bead137502",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Transactions.md": {
+      "src": "sha256:8c453d89f6a99331b401cf54b98b16f0dcff0d2465c3cbc347f18ba1d455dba8",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Using_Zcash/Zecmap.md": {
+      "src": "sha256:d35824d8db5365a54047c834037fd0879582446f561f6fbe88157307bbe02d22",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Community/Arborist_Calls.md": {
+      "src": "sha256:cbce58ff4ad568b1a9e5938e1fc3b82e84102af93388ca734f8cbe8306856498",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Community/Cypherpunk_Zero_NFT.md": {
+      "src": "sha256:cd5585136013a213910d5ed1951e23ef46d8ce507976bd9350545fc60c797488",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Community/Zcash_Global_Ambassadors.md": {
+      "src": "sha256:829c5065cf94cd4c43b9dae0d8de9ed68b90d53c036a2b066a92ddb349609099",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Community/Zcash_Governance.md": {
+      "src": "sha256:120c615165f99ae9914b5418df9c30a672e49383584b4a59466968797626a6d7",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Community/ZFAV_Club/Guides/Github_With_IPFS.md": {
+      "src": "sha256:5fcb667443f13abd677a5042d84c20a3c4feac2cf068a572199c4d866bab5758",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Organizations/CoinHolder_Directed_Retroactive_Grants.md": {
+      "src": "sha256:8a00191f79d189375113f2f1988f9b750da3b7cad90326e20ced77d1353d719d",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Organizations/Financial_Privacy_Foundation.md": {
+      "src": "sha256:bd70fa067636e3773cd73089f61c9c8b577655d6e4c88be80c67c9653a10099a",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Organizations/Shielded_Labs.md": {
+      "src": "sha256:a174e965621dabd5d0249a8a326b000d0c62944a1a7fcbe1370d618a2b215c29",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Organizations/Sovright.md": {
+      "src": "sha256:83d796c95e107fc2b14413c5c72310c0ae4baba386bd04d6e33ee27c7ebfb047",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Organizations/Zcash_Community_Grants.md": {
+      "src": "sha256:1211aa35260da5fe75855fb7dba5a62b685b85567e1cc2cc5bcf6d57fc6f3c29",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Organizations/Zcash_Labs.md": {
+      "src": "sha256:0f66ef7e468443263fdbd5758c26e611c264eff9235069ab6e2afa8c00d05d9b",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Organizations/Zingo_Labs.md": {
+      "src": "sha256:e01375a8e42a84a0b5823a8349b1753e5c218fb4dc4e40d14a7d7de66f8e9cef",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Blossom.md": {
+      "src": "sha256:d15a72a065868ad5b8be824eeb41343fa902d5000d96e66bec2f30ec14ab6ac4",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Detecting_Shielded_Payments.md": {
+      "src": "sha256:5690a2db9d11520fdafaf4031cce424727b29ae233196a8a84bc3be8b836d8c1",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Equihash.md": {
+      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Full_Nodes.md": {
+      "src": "sha256:54b1e6adcda444c6653f3cb1c98c6e6507dbabe2f1bad45c04b835621914b64d",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Heartwood.md": {
+      "src": "sha256:37560cda46db5dfc3a617bd3fe5233d0deb22727e10ed347758857bd630f48ce",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Indexer_Benchmark_Zaino_vs_Ztreamer.md": {
+      "src": "sha256:9b6ecb8781eca577a5a5dca9fbd853a17c5610fa8b69e429cbd8ae4b299aa865",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Ironwood.md": {
+      "src": "sha256:d68d57060641145517cccca5fde504952e5f0efb0e51fb0107df46594bf80bbb",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Is_Zcash_Post_Quantum.md": {
+      "src": "sha256:b7cef34f811b9358b0301b77c1175f295c99dc92fb7ef4a0c97a5031ca1b5cd3",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Network_Sustainability_Mechanism.md": {
+      "src": "sha256:3d5bbd48f16169265801fa4193946ce8a4962162a3f9334c79814d2aea761ddb",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/NU5.md": {
+      "src": "sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/NU6_2.md": {
+      "src": "sha256:2f2d159320474fdedeef25d61c8032fe4312fa03d506bc845231d78c821c0446",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/NU6.md": {
+      "src": "sha256:575fd4f36769329ff1e99172882150ff466a743d29356c4ae1de71fb3e1bf28e",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/NU7.md": {
+      "src": "sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Outgoing_View_Keys.md": {
+      "src": "sha256:90119ac63ec7bd1d4b84cedec9f45e088b0ca8b9c0d4d06de95a326494d751f6",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Post_Quantum_Security.md": {
+      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Sapling.md": {
+      "src": "sha256:445b72b4f7f6c5146d4fed1d1c90d4eff29343fe19dfbfc28e5fff44199e9d42",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Shielded_Coinholder_Voting.md": {
+      "src": "sha256:8dc9e5c5ab4e39899ef3ad8c4b41002a4e07a9d4eb1c6da01d801adc23302b18",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Shielded_Cold_Signing.md": {
+      "src": "sha256:a0ba6e5a699218d5226a94c2577c74fb0ce5aa77b19233729e0bd4e818b35d60",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Sprout.md": {
+      "src": "sha256:0632a7ca215b206d8e8d72c8a823decdf9d9295944f241079bed47a7d614aa01",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/The_Turnstile.md": {
+      "src": "sha256:4c6896c5e9ebb2b452a0cbd94e566c8ebacfd97efd32fae88e8aeff923ab8722",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Unified_Addresses.md": {
+      "src": "sha256:08cedb24084bad50e46b09cd6a69ca059f363ad562767d52f0af49b270e2bc93",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Viewing_Keys.md": {
+      "src": "sha256:4639f21a38fb92dd2b922a3ab4dc9f99f8b5c23dcb0f21acbba9d90308328c03",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/What_a_Block_Explorer_Can_See.md": {
+      "src": "sha256:0aac3ad919f2d88009abb1d41dddfd3045fdb24d83dcf5a45b84db05d5d4f59b",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Z3_Stack.md": {
+      "src": "sha256:dc76e18b5fe0cf655f56321b99e5aa25b532175c4cbcfb975a00e149bfd0918e",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Zallet.md": {
+      "src": "sha256:464cfd5705a59c1b07c813a01f3760febb04843f90c78bdc91068c4a02eddd72",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Zcash_Shielded_Assets.md": {
+      "src": "sha256:a87c689c7e9d70784f00d23c942d9cdb89ea133e4cd94df1e0532eebb9c08519",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Zinder.md": {
+      "src": "sha256:73023fdc4d6232f74b3cf1f8a2368383cb78d14cd555dc2bccf5de1c91557d49",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/About.md": {
+      "src": "sha256:7959fd32aad5443112ccf0d692b39b577f0c2a42d8dcd3b3cc4fc2edababac32",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
+      "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
+      "src": "sha256:5b7e4d0f6d395177aad7d30a86169d9580860924cc9f0f9f453dfe37066f79b2",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Donate_ZEC_And_Claim_A_US_Tax_Deduction.md": {
+      "src": "sha256:2bbb453e6d8419d2ba893a9032556ec1701c5e34dc895a28a863a8725c30f5b9",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Freelance_Privacy_Setup.md": {
+      "src": "sha256:fa405011b2b5b03209788e11f69776616f6e5b4fa8e5ff808de265f1cfbc2162",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Journalist_Privacy_Setup.md": {
+      "src": "sha256:ad46089704b529f2826bdba3776f96d3770fdc17f1e6da79910bccf1ce96a0ed",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Keeping_Records_With_Shielded_ZEC.md": {
+      "src": "sha256:93753e8df1bbbdeeece8814429910e7dd704671ffb52051d5bc590b62ec8560b",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Private_Community_Treasury.md": {
+      "src": "sha256:7b965bae7a3f84769265a4b6601d6cb911cd8b6720423215554e8be4ceeb966a",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Receive_Donations_Privately.md": {
+      "src": "sha256:bae1400406d515cb6784dca6fedd2fcd2937cd59b487f8876271fefdace57654",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Run_A_ZEC_Fundraising_Campaign.md": {
+      "src": "sha256:ff4e65b72ab486d7dc066cf4bc0e22d218d74e021e30516f7d997646f50e0002",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Send_Money_Without_Linking_Identity.md": {
+      "src": "sha256:99d8456eed01ce9446cef428619ededfe14b7856d4435a86ec8567cf184040bf",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Where_To_Donate_ZEC.md": {
+      "src": "sha256:45d7f6a6946f7d534acadcea2b9e1e006ea5e6c038d51d3f02538064cb22b6a3",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zero_to_Zero_Knowledge/Podcasts/Shielded_Transaction_Podcast.md": {
+      "src": "sha256:d64ff0e39835fe65f72c0c909774766afe7ffc1e62aade44b5e37a052d01feb7",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zero_to_Zero_Knowledge/Podcasts/The_Zcash_Podcast.md": {
+      "src": "sha256:bbfbc9c663010bbe4c3e0361f583fb0a28790c41ce9af6214cbf99bf9cf87d77",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zero_to_Zero_Knowledge/Podcasts/The_ZK_Podcast.md": {
+      "src": "sha256:df4dc337478adc27ab8aa8cd8e55ce642bbad1e40c546ddff0aa3e18a159ab5c",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zero_to_Zero_Knowledge/Zcash_Addresses.md": {
+      "src": "sha256:6da1f972342269eadb9c239a570a2ab8c38531a0241f2094a22560bbd6d244ab",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
+      "src": "sha256:f2bca220cfc8b824b4d9f940e1543965a9d91d75645a1105d242766e01b9b8ae",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "ZFAV_Club/Guides_for_Creators.md": {
+      "src": "sha256:9af81e5145ad88ffff42a6330f98e94601526e94c85406e2a81dd21510f03156",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "ZFAV_Club/Guides_for_Creators/IPFS_File_Sharing.md": {
+      "src": "sha256:05e47698344ae05e3f7e71fbacb02abbc0e8c1a7236be305bff29639d79bc04f",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "ZFAV_Club/Guides_for_Creators/Livestream_Setup.md": {
+      "src": "sha256:b2d4171aae3f5b9f5c65612f3bc7a5e555773a6aaee6c40f926a9b1d6fe4d933",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "ZFAV_Club/Guides_for_Creators/Serve_Github_Repo_with_IPFS.md": {
+      "src": "sha256:f8795b67b9c59b6119c77b37a8f67eb894c6d18f5b9884ed24adeee583312259",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
     }
   },
   "sw": {
