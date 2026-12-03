@@ -85,6 +85,8 @@ It is under active development, with version 0.10.1 released in September 2026. 
 
 Zaino has its own page with architecture diagrams, so this page only covers its role as a light wallet server.
 
+In November 2026 Zingo Labs released [Zingod](/zcash-tech/zingod), its successor. Zingod 1.0.0 replaces Zaino 0.10, serves the same lightwalletd-compatible gRPC service, and can fail over between several Zebra or Zakura validators.
+
 ### ztreamer and fastz.cash
 
 [ztreamer](https://github.com/zcashlabs/ztreamer) is a high-performance Zcash indexer and light-wallet server written in Rust by Zcash Labs. It is designed for low latency and high throughput, and it powers the public [fastz.cash](https://forum.zcashcommunity.com/t/announcing-fastz-cash-rpc-by-zcash-labs/59478) indexer network (announced 19 November 2026).
@@ -167,6 +169,7 @@ Light wallets give you the shielded pool without the disk space, which is a good
 - [Who Can See Your Zcash Payment](/start-here/who-can-see-your-zcash-payment) — the beginner-level view of the same question.
 - [What a Block Explorer Can See](/zcash-tech/what-a-block-explorer-can-see) — what is visible on-chain, as opposed to at the server.
 - [Zaino](/zcash-tech/zaino) — architecture diagrams and the wider role of the Rust indexer.
+- [Zingod](/zcash-tech/zingod) — Zingo Labs' successor to Zaino, with several-validator failover and index snapshots.
 - [Zinder](/zcash-tech/zinder) — the Zcash Foundation's alpha indexer, which serves light wallets through a lightwalletd-compatible adapter.
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — the validator a light wallet server reads from.
 - [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — how the compact blocks a server sends are processed by your wallet.

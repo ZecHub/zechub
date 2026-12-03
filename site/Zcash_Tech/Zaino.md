@@ -4,6 +4,8 @@
 
 # Zaino Indexer
 
+> **Zaino has a successor: [Zingod](/zcash-tech/zingod).** Zingo Labs released Zingod 1.0.0 on November 7, 2026 as the replacement for Zaino 0.10. Its migration guide says it is a new daemon, not an upgrade: it reads nothing from a Zaino install, so a move means a fresh setup. Zaino's last release is 0.10.1 (September 2026). The Z3 stack's `indexer` profile still runs a Zaino image (`zainod` 0.6.0) as of December 3, 2026.
+
 ## TL;DR
 
 * **Zebra** validates the Zcash chain.
@@ -101,6 +103,7 @@ Zaino exposes two kinds of network services. The gRPC service is the lightwallet
 
 ## Related Pages
 
+- [Zingod](/zcash-tech/zingod): Zingo Labs' successor to Zaino, and how to migrate.
 - [Lightwallet Nodes](/zcash-tech/lightwallet-nodes): the servers light wallets connect to, lightwalletd and Zaino, and how to switch between them.
 - [Zinder](/zcash-tech/zinder), another Rust indexer, from the Zcash Foundation (alpha)
 - [Zebra Full Node](/zcash-tech/zebra-full-node): the node Zaino reads its chain data from.
