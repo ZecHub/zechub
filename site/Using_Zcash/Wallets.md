@@ -499,12 +499,11 @@
 ![logo](/content-images/wallets/Laurel.webp "Laurel Wallet")
 - Source Code: https://github.com/laurel-cash/laurel
 - Devices: Mobile | Desktop
-- Operating System: Android | Windows | Linux
-- Wallet Support: 24-Word Seed Phrase | Wallet Import | Offline Signing | Viewing Keys | Self-Custodial
+- Operating System: Android | Windows
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup
+- Features: Address Book | Batch Payments | Payment Request | Pool Transfer | Shielded Memo | TEX Address
 - NU7: Not Ready
-- Stage: Beta
 - Source: Open Source
 
 ---
