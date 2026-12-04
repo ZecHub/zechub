@@ -2,27 +2,27 @@
 
 # Блоги сообщества
 
-Участники сообщества ведут множество отличных блогов о Zcash, конфиденциальности, криптовалюте и связанных темах.
+Участники сообщества ведут немало отличных блогов о Zcash, приватности, криптовалютах и смежных темах.
 
-Вот некоторые из активных:
+Вот некоторые из блогов, которые продолжают выходить:
 
-| Блог / Автор              | Описание                                                   | Ссылка |
-|---------------------------|------------------------------------------------------------|--------|
-| How Zcash works           | Создайте рабочую модель Zcash                              | [Перейти ->](https://community.pgpz.org/zec-shelf/how-zcash-works.html#top) |
-| Max Desalle               | Освоение Zcash                                             | [Перейти ->](https://maxdesalle.com/mastering-zcash/) |
-| Mike Rosulek              | Радость криптографии                                       | [Перейти ->](https://joyofcryptography.com/) |
-| James Katz                | Личные статьи и размышления о Zcash и конфиденциальности   | [Перейти ->](https://free2z.cash/James_Katz/) |
-| Thumbs' Update            | Регулярные обновления экосистемы и аналитические заметки   | [Перейти ->](https://thumbsup.substack.com) |
-| roomatemusing             | Размышления и контент сообщества                           | [Перейти ->](https://free2z.cash/roommatemusing) |
-| NerdBank Blog             | Технический блог, посвящённый разработке и инструментам Zcash | [Перейти ->](https://blog.nerdbank.net/) |
-| ZecMec                    | Статьи о Zcash на Medium                                   | [Перейти ->](https://zecmec21.medium.com/) |
-| Naomi Brockwell (NBTV)    | Известные интервью и материалы о конфиденциальности        | [Перейти ->](https://naomibrockwell.com/highprofileinterviews) |
-| Sqribbles                 | Креативный контент о Zcash, создаваемый сообществом        | [Перейти ->](https://free2z.cash/sqribbles) |
-| Str4d                     | Технические статьи от основного разработчика Zcash         | [Перейти ->](https://words.str4d.xyz/) |
-| CipherScan Weekly         | Еженедельные публикации с аналитикой блокчейна Zcash       | [Перейти ->](https://zecblock.com/) |
-| Zcash Shielded News       | Еженедельный дайджест новостей о конфиденциальности и экосистеме | [Перейти ->](https://zechub.substack.com/) |
-| ZecHub DAO Blog           | Статьи и образовательные материалы от сообщества ZecHub DAO | [Перейти ->](https://zechub.wiki) |
+| Блог / автор              | Описание                                              | Ссылка |
+|----------------------------|----------------------------------------------------------|------|
+| Как работает Zcash            | Соберите рабочую модель Zcash                           | [Перейти ->](https://community.pgpz.org/zec-shelf/how-zcash-works.html#top) |
+| Max Desalle                | Осваиваем Zcash                                          | [Перейти ->](https://maxdesalle.com/mastering-zcash/) |
+| Mike Rosulek               | Радость криптографии                                  | [Перейти ->](https://joyofcryptography.com/) |
+| James Katz                 | Личные заметки и размышления о Zcash и приватности      | [Перейти ->](https://free2z.cash/James_Katz/) |
+| Новости от Thumbs             | Регулярные новости и обзоры экосистемы                   | [Перейти ->](https://thumbsup.substack.com) |
+| roomatemusing              | Размышления и материалы о сообществе                            | [Перейти ->](https://free2z.cash/roommatemusing) |
+| Блог NerdBank              | Технический блог о разработке и инструментах Zcash    | [Перейти ->](https://blog.nerdbank.net/) |
+| ZecMec                     | Статьи о Zcash на Medium                         | [Перейти ->](https://zecmec21.medium.com/) |
+| Naomi Brockwell (NBTV)     | Резонансные интервью и материалы о приватности           | [Перейти ->](https://naomibrockwell.com/highprofileinterviews) |
+| Sqribbles                  | Творческие материалы о Zcash, созданные при участии сообщества              | [Перейти ->](https://free2z.cash/sqribbles) |
+| Str4d                      | Технические статьи от разработчика ядра Zcash             | [Перейти ->](https://words.str4d.xyz/) |
+| Еженедельник CipherScan          | Еженедельные публикации с аналитикой блокчейна Zcash    | [Перейти ->](https://zecblock.com/) |
+| Защищённые новости Zcash        | Еженедельный дайджест новостей о приватности и экосистеме                 | [Перейти ->](https://zechub.substack.com/) |
+| Блог DAO ZecHub            | Статьи и образовательные материалы от сообщества DAO ZecHub | [Перейти ->](https://zechub.wiki) |
 
 ---
 
-Вот несколько блогов, присланных участниками сообщества. Если вы хотите, чтобы ZecHub разместил один из ваших постов в блоге или добавил сюда ваш блог, пожалуйста, создайте Pull Request с подробностями!
+Вот несколько блогов, предложенных участниками сообщества. Если вы хотите, чтобы ZecHub представил одну из ваших публикаций или добавил сюда ваш блог, создайте запрос на слияние (Pull Request) и укажите в нём подробности!
