@@ -141,3 +141,12 @@ ___
 
 - Weebụsaịtị: https://leodex.io/
 - Nkọwa: Mgbawe cross-chain na-enweghị akaụntụ na-enweghị KYC. Zipu BTC, ETH na ndị ọzọ site na e-akpa ego ọ bụla, exchange ma ọ bụ nchekwa oyi gaa na Adreesị akpa ego [address] nkwụnye ego otu oge ma nata ZEC — njikọ e-akpa ego adịghị mkpa.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Weebụsaịtị: https://ghostswap.io/zcash-exchange/
+- Nkọwa: Mee Mgbawe ZEC na ihe karịrị 1,600+ mkpụrụ ego, gụnyere BTC, ETH, USDT na XMR. Ịmalite Mgbawe achọghị akaụntụ, email ma ọ bụ ibunye ID, mkpụrụ ego ahụ ga-aga ozugbo na e-akpa ego nke gị. Enwere mirror onion Tor.

@@ -125,11 +125,11 @@ A na-enyocha ibe mpaghara ahọpụtara n'okpuru `translations/<locale>/site/` m
 
 #### Wiki ZecHub - mmezi na doc dị adị
 
-Mgbe ụfọdụ, ozi anyị dị na docs adịghị ezughị oke. Nke ahụ dị mma. Ọ bụ ya mere anyị ji mee ka ha bụrụ open-source! Ọ bụrụ na ịchọta ihe chọrọ mgbanwe na wiki-doc, biko gaa na footer nke doc ahụ (nke jikọtara na ibe GitHub ya) ma tụọ aro mgbanwe site na PR.
+Mgbe ụfọdụ, ozi anyị dị na docs anaghị abụcha nke ziri ezi. Nke ahụ dị mma. Ọ bụ ya mere anyị ji mee ka ha bụrụ open-source! Ọ bụrụ na ịchọta ihe chọrọ mgbanwe na wiki-doc, biko gaa na footer nke doc ahụ (nke jikọtara na ibe GitHub ya) ma tụọ aro mgbanwe site na PR.
 
 #### Wiki ZecHub - edozi njikọ mebiri emebi
 
-Ọ bụrụ na ịchọpụta na njikọ emebiela, ma ọ bụ na asụpeghị ihe dị mkpa nke ọma, biko gaa na footer nke doc ahụ (nke jikọtara na ibe GitHub ya) ma tụọ aro mgbanwe ahụ site na PR.
+Ọ bụrụ na ịchọpụta na njikọ emebiela, ma ọ bụ na e dehiere ihe dị mkpa, biko gaa na footer nke doc ahụ (nke jikọtara na ibe GitHub ya) ma tụọ aro mgbanwe ahụ site na PR.
 
 #### Akwụkwọ Akụkọ - mbipụta ọhụrụ
 

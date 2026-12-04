@@ -64,7 +64,7 @@ Abb. 2: Ein Diagramm, das den Orchard-Pool bis zum 29. Oktober 2025 zeigt, vor d
 
 <br/>
 
-Der Orchard Shielded Pool wurde am 31. Mai 2022 als Teil des Netzwerk-Upgrades NU5 aktiviert. Orchard führte ein neues shielded Protokoll ein, das die Notwendigkeit eines Trusted Setup beseitigte und zum primären Shielded Pool wurde, der von Unified Addresses (UAs) verwendet wird.
+Der Orchard Shielded Pool wurde am 31. Mai 2022 als Teil des Netzwerk-Upgrades NU5 aktiviert. Orchard führte ein neues [shielded Protokoll](/zcash-tech/orchard) ein, das die Notwendigkeit eines Trusted Setup beseitigte und zum primären Shielded Pool wurde, der von Unified Addresses (UAs) verwendet wird.
 
 Orchard verbesserte Benutzerfreundlichkeit, Effizienz und Privatsphäre erheblich, indem das Durchsickern von Transaktions-Metadaten reduziert und ein flexibleres Transaktionsmodell eingeführt wurde, das auf Actions statt auf traditionellen shielded Inputs und Outputs basiert.
 

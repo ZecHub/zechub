@@ -90,6 +90,8 @@ zcashd містив гаманець разом із вузлом. Цей гам
 
 [Arti](https://docs.rs/arti/latest/arti/) — це реалізація Tor мовою Rust, яку zcash_client_backend використовує для маршрутизації трафіку гаманця. [Tailscale](https://github.com/tailscale/tailscale) згадується для підключення до вузла, який ви запускаєте самостійно. [warp2](https://github.com/hhanh00/warp2) — це швидка реалізація синхронізації від Hanh, хоча її не оновлювали з 2023 року.
 
+Якщо ви розробляєте за допомогою агента ШІ для програмування, [Zcash Agent Skills](/guides/zcash-agent-skills) охоплює Zcash Labs' zcash-skills: нотатки про поточний стек (Zakura, Ironwood, легкі клієнти, zcash.js), які агент читає перед написанням коду. Звірте їхні перевірені дати зі сторінками оновлень мережі.
+
 ## Спільнота та події
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) — це місце обговорення розробки протоколу та гаманців, а [Форум спільноти Zcash](https://forum.zcashcommunity.com/) містить детальніші пропозиції й теми підтримки.

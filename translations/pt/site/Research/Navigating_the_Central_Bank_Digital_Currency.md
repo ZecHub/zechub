@@ -101,7 +101,7 @@ A inclusão financeira, outrora um farol de esperança, enfrenta as sombras de u
 
 Para quem se aventura no território desconhecido das CBDCs, os recursos se tornam sua bússola.
 1. O Banco de Compensações Internacionais ([BIS](https://www.bis.org/search?keywords=cbdc))
-2. O Fundo Monetário Internacional ([FMI](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. O Fundo Monetário Internacional ([IMF](https://www.imf.org/en/about))
 3. Artigos de pesquisa ([artigo](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. Revistas acadêmicas ([revista](https://www.bis.org/publ/work976.pdf))
 5. Artigo do C.E.I  ([Artigo](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

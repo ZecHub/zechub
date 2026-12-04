@@ -137,6 +137,7 @@ zcashdは、シールドされたコインベースへのマイニングも可�
 - [ライトウォレットノード](/zcash-tech/lightwallet-nodes) - ライトウォレットが照会するサーバー
 - [Zaino](/zcash-tech/zaino) - ライトウォレットにサービスを提供するRustインデクサー
 - [Zinder](/zcash-tech/zinder) - Zcash FoundationのZebraおよびZakura向けアルファ版インデクサー
+- [NixOS上でのZcashサービスの実行](/guides/zcash-nixos) - zcash.nixでZebra、Zakura、およびインデクサーをサンドボックス化されたNixOSサービスとして実行
 - [Zcash ウォレット同期](/zcash-tech/zcash-wallet-syncing) - 同期がこのように機能する理由
 
 ## さらに学ぶ

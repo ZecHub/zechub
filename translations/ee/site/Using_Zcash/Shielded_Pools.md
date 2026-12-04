@@ -64,7 +64,7 @@ Nɔnɔmetata 2: Nɔnɔmetata aɖe si fia Orchard ƒe gaƒuƒoƒo va se ɖe dzome
 
 <br/>
 
-Wòdze Orchard Ɣaɣla ƒe Gaƒuƒoƒo ƒe dɔ wɔwɔ gɔme le dama 31, 2022 abe NU5 mɔ̃ ƒe sewo trɔtrɔ ƒe akpa ene. Orchard va kple ɣaɣla ƒe protocol yeye si ɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted setup] ƒe hiahiã ɖa, eye wòzu ɣaɣla ƒe gaƒuƒoƒo vevitɔ si Unified Addresses (UAs) zãna.
+Orchard ɣaɣla ƒe gaƒuƒoƒo ƒe dɔ wɔwɔ dze egɔme le dama 31, 2022 abe NU5 mɔ̃ ƒe sewo trɔtrɔ ƒe akpa ene. Orchard va kple [ɣaɣla ƒe protocol](/zcash-tech/orchard) yeye si ɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted setup] ƒe hiahiã ɖa, eye wòzu ɣaɣla ƒe gaƒuƒoƒo vevitɔ si Unified Addresses (UAs) zãna.
 
 Orchard na zãzã bɔbɔe, dɔwɔwɔ ƒe ŋusẽ, kple ɣaɣla nɔ nyuie ŋutɔ, esi wògbɔ gaɖoɖo ƒe metadata ƒe ɖeɖefia dzi, eye wòva kple gaɖoɖo ƒe ɖoɖo bɔbɔe wu si tu ɖe Actions dzi le teƒe si woatu ɖe ɣaɣla ƒe input kple output blemawo dzi.
 

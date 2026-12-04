@@ -97,9 +97,11 @@ Lee más: [ZIP 209: Prohibir balances de pool de valor de cadena fuera de rango]
 
 ---
 
-## Mejoras futuras
+## Previsualizar qué revela una transacción
 
-El equipo de ECC está trabajando en nuevos métodos RPC en `zcashd` (que reemplazan a `z_sendmany`) que permitirán a los usuarios previsualizar y aceptar/rechazar una transacción propuesta según sus características de privacidad.
+Cuando se redactó este hilo, el entonces equipo de ECC (ahora ZODL, el Open Development Lab de Zcash, cuya billetera Zashi ahora es Zodl) planeaba nuevos métodos RPC de `zcashd` que permitirían a los usuarios previsualizar una transacción propuesta y aceptarla o rechazarla según sus características de privacidad. En la práctica, `zcashd` incorporó un argumento `privacyPolicy` en [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), que rechaza cualquier envío que revele más de lo que permite la política (el valor predeterminado es `FullPrivacy`). `zcashd` alcanzó su [fin de vida](https://zcash.github.io/zcash/user/end-of-life.html) el 18 de julio de 2026 y ya no se ejecuta.
+
+Su billetera de reemplazo, [Zallet](https://github.com/zcash/zallet) (en beta), mantiene los mismos valores de política. Su [referencia RPC](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) también describe `pczt_create`, que construye una transacción e informa la política mínima de privacidad que necesita, y `pczt_sign`, que solo firma una vez que quien llama ha reconocido esa política. En conjunto, ofrecen el flujo de previsualización y posterior aceptación que describía el hilo.
 
 ---
 

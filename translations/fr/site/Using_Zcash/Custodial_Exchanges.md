@@ -17,9 +17,8 @@ Ironwood est le pool protégé arrivé avec la mise à niveau du réseau de juil
 - Site web : [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - Paires : ZEC/BTC
 - Prise en charge : Transparente
-- Délai de dépôt : Environ 30 minutes (24 confirmations)
+- Délai de dépôt : Environ 10 minutes (24 confirmations)
 - Ironwood : Non applicable, adresses transparentes uniquement
-___
 
 ### [Backpack](https://backpack.exchange)
 
@@ -43,7 +42,7 @@ ___
 - Site web : [Binance](https://binance.com)
 - Paires : ALL/ZEC
 - Prise en charge : Transparente (dépôt sur adresse TEX)
-- Délai de dépôt : 20 minutes
+- Délai de dépôt : 10 minutes
 - Ironwood : Non applicable, adresses transparentes uniquement
 ___
 
@@ -69,9 +68,8 @@ ___
 - Site web : [Bitfinex](https://bitfinex.com)
 - Paires : ALL/ZEC
 - Prise en charge : Transparente
-- Délai de dépôt : 25 minutes 
+- Délai de dépôt : 9 minutes
 - Ironwood : Non applicable, adresses transparentes uniquement
-___
 
 ### [Coinbase](https://coinbase.com)
 
@@ -81,8 +79,8 @@ ___
 
 - Site web : [Coinbase](https://coinbase.com)
 - Paires : ALL/ZEC
-- Prise en charge : Transparente
-- Délai de dépôt : 150 minutes
+- Prise en charge : Transparent
+- Délai de dépôt : 26 minutes
 - Ironwood : Non applicable, adresses transparentes uniquement
 ___
 
@@ -94,10 +92,9 @@ ___
 
 - Site web : [Gemini](https://gemini.com)
 - Paires : ALL/ZEC
-- Prise en charge : Transparente | Retraits protégés et unifiés, Orchard depuis novembre 2025
-- Délai de dépôt : 50 minutes 
+- Prise en charge : Transparent | Retraits protégés et unifiés, Orchard depuis novembre 2025
+- Délai de dépôt : 10 minutes
 - Ironwood : Retraits protégés pris en charge, pool non précisé
-___
 
 ### [HTX](https://www.htx.com)
 
@@ -109,7 +106,7 @@ ___
 - Paires : ALL/ZEC
 - Prise en charge : Transparente
 - Statut : Dépôts et retraits de ZEC actuellement suspendus (selon l'API publique de HTX, novembre 2026) ; le trading au comptant est toujours proposé
-- Délai de dépôt : 35 minutes 
+- Délai de dépôt : 12 minutes
 - Ironwood : Non applicable, adresses transparentes uniquement
 ___
 
@@ -122,9 +119,8 @@ ___
 - Site web : [Kraken](https://kraken.com)
 - Paires : ALL/ZEC
 - Prise en charge : Transparente
-- Délai de dépôt : 60 minutes
+- Délai de dépôt : 21 minutes
 - Ironwood : Non applicable, adresses transparentes uniquement
-___
 
 ### [KuCoin](https://kucoin.com)
 
@@ -135,9 +131,8 @@ ___
 - Site web : [KuCoin](https://kucoin.com)
 - Paires : ALL/ZEC
 - Prise en charge : Transparente
-- Délai de dépôt : 20 minutes 
+- Délai de dépôt : 7 minutes
 - Ironwood : Non applicable, adresses transparentes uniquement
-___
 
 ## [OKX (anciennement OKEx)](https://www.okx.com)
 
@@ -148,7 +143,7 @@ ___
 - Site web : [OKX](https://www.okx.com)
 - Paires : ALL/ZEC
 - Prise en charge : Transparente
-- Délai de dépôt : 25 minutes 
+- Délai de dépôt : 9 minutes
 - Ironwood : Non applicable, adresses transparentes uniquement
 ___
 

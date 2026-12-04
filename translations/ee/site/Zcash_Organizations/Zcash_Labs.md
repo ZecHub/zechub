@@ -6,227 +6,233 @@
 
 ---
 
-**Zcash Labs** nye ɖokuibɔbɔ ƒe habɔbɔ si ɖo ŋku ɖe **Zcash** kple e digital asset, **ZEC**, ƒe vavã me dɔwɔwɔ, tsɔtsɔ kple zazã ŋu. Zcash Labs doa asi ɖe asi kple asitsɔƒewo, habɔbɔwo, mɔ̃ ƒe ɖoɖoŋlɔlawo [developer], kple ɖokuibɔbɔ ƒe dɔwɔwɔwo siwo di be woazã Zcash ƒe teknoloji le nuƒoƒowo, subɔsubɔwo, fexexe [payment] ƒe ɖoɖowo, alo application siwo woate ŋu azã le xexeame ƒe nɔnɔwo me.
+**Zcash Labs** nye ɖoɖo si tsitre ɖe eɖokui ŋu, eye wòƒe ta gã nye be wòawɔ **Zcash** kple eƒe digital asset, **ZEC**, ƒe wɔwɔ kple woƒe tsɔtsɔ kple dzidzɔ. Zcash Labs doa alɔ kpekpeɖeŋu asi na asitsɔƒewo, ɖoɖowo, mɔ̃ ƒe ɖoɖoŋlɔlawo, kple dɔwɔwɔ siwo tsitre ɖe wo ŋu eye wo di be woazã Zcash ƒe teknoloji le nuwɔwɔwo, subɔsubɔwo, fexexe ƒe ɖoɖowo, alo application siwo woate ŋu azã le agbe vavã me.
 
-Zcash Labs tsɔ eɖokui dea ɖe eme abe **go to market** ƒe habɔbɔ na Zcash ene. Le **go to market** ƒe nɔnɔ me la, esia fia be woadoa asi le Zcash ƒe teknoloji ƒe tsɔtsɔ tso teknikál ŋutinya siwo li xoxo yi dɔwɔwɔwo siwo asitsɔƒewo kple zazãlawo ate ŋu azã me. Be woawɔ ta sia ava eme la, Zcash Labs ƒoa aɖaŋuɖoɖo, solution engineering, teknikál tsɔtsɔ, infrastructure dɔwɔwɔ, nuƒoƒo dzikpɔkpɔ, gã ƒe kpekpeɖeŋu [grant] na dɔwɔwɔ gɔmedzedze, ga ƒe underwriting, kple hãƒoƒo ƒe nudzɔdzɔ ɖe mɔ ɖeka me si ɖo ŋku ɖe nuƒoƒowo ƒe gododo kple xexeame me zazã ŋu.
+Zcash Labs ƒo eɖokui ɖe **go to market** ƒe ɖoɖo na Zcash. Le **go to market** ƒe nɔnɔme me la, esia fia be woakpe ɖe ŋu ahena Zcash ƒe teknoloji nadzo tso teknikɔ nu siwo li xoxo la yi wɔwɔwo me siwo asitsɔƒewo kple zazãlawo ate ŋu azã. Be woava ŋu aɖo ta sia ŋu la, Zcash Labs ƒoa aɖaŋuɖoɖo, solution engineering, teknikɔ ƒe tsɔtsɔ ɖekae, infrastructure ƒe dɔwɔwɔ, product management, ga ƒe kpekpeɖeŋu le gɔmedzedze ƒe akpa, financial underwriting, kple co-marketing ƒu ɖe mɔ ɖeka si ƒo ɖe product ƒeɖe go kple zãzã le agbe vavã me ŋu.
 
-Zcash Labs gblɔ be habɔbɔa nye ɖokuibɔbɔ tɔ, eye wometsɔa eɖokui kple **Zcash Foundation** ƒo ɖekae o. Ɖokuibɔbɔ ƒe nɔnɔ sia na Zcash Labs ate ŋu adecide le eɖokui ƒe ŋkume be dɔwɔwɔ, tsɔtsɔ, kple infrastructure kae wòdi be yeadoa asi ɖe asi kplii, tsɔ zɔnuwo kple ga siwo le habɔbɔa ƒe kpɔɖeŋu te.
-
----
-
-## Gɔmedzedze ƒe nyateƒe
-
-Woɖe Zcash Labs fia na amewo to e official website dzi le **August 6, 2026**. Le **August 12, 2026** la, Zcash Labs tsɔ e dɔwɔwɔwo va ɖe community la ŋkume to Zcash Community Forum dzi le gbeɖeɖe si ƒe tanyae nye **Announcing Zcash Labs A Zcash Go To Market Company**.
-
-Eya ta be woɖe gbeƒãɖeɖea fia le August 2026 me hã la, Zcash Labs gblɔ be e dɔwɔwɔwo dzɔna hafi gbeƒãɖeɖe ma va do. Zcash Labs nɔ dɔ wɔm kple dɔwɔwɔwo siwo zã Zcash, eye wònɔ kpekpem ɖe development ƒe mɔ dzi hafi woɖe Zcash Labs ƒe nyenye fia na amehawo katã. Nuɖoɖo gɔmedzedze aɖe si woɖe fia na amewo emegbe nye eƒe kpɔɖeŋu le **zcashtocash** ƒe development me.
-
-Zcash Labs ƒe gododo kplɔa ɖo ɖe hiahiã si nye be woagblẽ teƒe si le Zcash ƒe teknoloji si li kple asitsɔƒeawo alo mɔ̃ ƒe ɖoɖoŋlɔlawo ƒe nuteŋu be woazãe dome. Asitsɔƒe aɖe ate ŋu akpɔ hiahiã si sɔ kple Zcash, gake menya teknoloji si hiã, mɔ si woato atsɔe, alo infrastructure si woazã o hafi. Le ɣeyiɣi ma ke me la, dɔwɔwɔ yeye aɖe ate ŋu akpɔ susu nyui, gake wòhia teknikál kpekpeɖeŋu, nuƒoƒo dzikpɔkpɔ, gã ƒe kapital, alo kpekpeɖeŋu be wòanɔ production ƒe teƒe. Zcash Labs wɔa dɔ le teƒe ma, tsɔ kpekpeɖeŋu si tsɔ asitsɔƒeawo kple mɔ̃ ƒe ɖoɖoŋlɔlawo ƒe hiahiãwo sɔ kple **Zcash** ƒe teknoloji.
-
-Zcash Labs ƒe mɔa dzea egɔme kple habɔbɔ aɖe ƒe kuxi alo hiahiãwo ƒe se. Ne wose hiahiã mawo vɔ la, Zcash Labs kpɔa be Zcash nye teknoloji si sɔa. Ne wosɔ kple wo nɔewo la, Zcash Labs kpe ɖe asi be woaɖo teknikál mɔ si woate ŋu azã atsɔ atu tsɔtsɔa. Akpa sia ate ŋu aɖe Zcash ƒe teknoloji siwo li ƒe tiatia, architecture ƒe tata, infrastructure ƒe hiahiãwo ƒe ɖoɖo, kple component bubuwo ƒe development ne solution siwo li mekpe ɖe eŋu o.
-
-Kple mɔ sia la, Zcash Labs ate ŋu anɔ eme tso gɔmedzedze ƒe nuƒoƒo tso zã nyawo [use case] ŋu va se ɖe system si le dɔ wɔm vavãe. Esia wòaɖo Zcash Labs ƒe nɔƒe abe ɖokuibɔbɔ ƒe habɔbɔ le Zcash ecosystem me si doa go to market ene, elabena e dɔwɔwɔ menɔa plan alo teknikál development ko dzi o, ke boŋ wòɖe mɔ si wɔa be solutionwo ava zazã le xexeame me hã.
+Zcash Labs gblɔ be ɖoɖoa tsitre ɖe eɖokui ŋu eye mele kadodo aɖeke le eple **Zcash Foundation** o. Tsitreɖoɖo si tsitre ɖe eɖokui ŋu sia na Zcash Labs ate ŋu atia eɖokui ƒe mɔ nu tso project, tsɔtsɔ ɖekae, kple infrastructure siwo wòdi be yeakpe ɖe ŋu, eye wòazã nunɔamesiwo kple ga si ɖoɖoa kpɔa ŋu.
 
 ---
 
-## Zcash Labs ƒe Ta Vevi
+## Gɔmedzedze ƒe nyawo
 
-Zcash Labs ƒe ta vevitɔe nye be wòana Zcash ƒe zazã nakeke ava amehawo dome, to kpekpeɖeŋu si service builders ate ŋu azã enumake. Wotsɔ mɔ vevi geɖewo nyaa ta sia: kpekpe ɖe asitsɔƒewo kple habɔbɔwo ŋu be woaɖo be Zcash sɔ na woƒe hiahiãwo hã, kpekpe le teknikál tsɔtsɔ ƒe mɔ me, infrastructure ƒe kpekpeɖeŋu, kple gã ƒe kpekpeɖeŋu na dɔwɔwɔwo siwo ate ŋu akeke Zcash ƒe zazã.
+Woɖe Zcash Labs fia na amewo to eƒe official website dzi le **August 6, 2026**. Le **August 12, 2026** la, Zcash Labs na woawɔ nyanya na jamii la to Zcash Community Forum dzi le nyadzɔdzɔ si ƒe tanya nye **Announcing Zcash Labs A Zcash Go To Market Company** me.
 
-Zcash Labs di be wòakeke dɔwɔwɔwo ƒe xexlẽme siwo zã Zcash menye ko o, ke boŋ wòana mɔ ƒe nu xɔxɔ nava bɔbɔ na ame siwo mekɔ teknikál numanya kpɔ o hã. Eya ta, woɖea mɔ bliboa aɖe si dzea egɔme kple aɖaŋuɖoɖo, eye strategy ƒe tata, teknikál dɔwɔwɔ, kple ne wokpɔ be dɔwɔwɔa le dzidzɔ ge la, gã ƒe kpekpeɖeŋu kplɔe ɖo.
+Hã nenye be woɖe nyadzɔdzɔ fia na amewo le August 2026 me hã la, Zcash Labs gblɔ be eƒe dɔwo dzea yina hafi nyadzɔdzɔ sia va do go. Zcash Labs nɔa dɔ wɔm kple project siwo zãa Zcash, eye wòkpena ɖe development ƒe dɔwɔwɔ ŋu hafi woɖe Zcash Labs ƒe dzesi fia na amewo katã. Ɖeka si wòwɔ le gɔmedzedze me, eye woɖe fia na amewo emegbe la, nye eƒe dɔwɔwɔ le **zcashtocash** ƒe development me.
 
----
+Zcash Labs ƒe dzedze va le kadodo kple hiãhiã si nye be woaɖe didime le Zcash ƒe teknoloji si li kple asitsɔƒewo alo mɔ̃ ƒe ɖoɖoŋlɔlawo ƒe ŋutete be woazãe. Asitsɔƒe aɖe ate ŋu akpɔ hiãhiã si sɔ kple Zcash, gake menya teknoloji si hiã, ale si woaɖekaee, alo infrastructure si woazã o. Le ɣeyiɣi ma ke me la, project yeyee aɖe ate ŋu akpɔ susu nyui, gake wòahiã teknikɔ ƒe kpekpeɖeŋu, product management, seed capital, alo kpekpeɖeŋu be wòava se production ƒe nɔƒe. Zcash Labs wɔa dɔ le teƒe sia, eye wònaa kpekpeɖeŋu si ƒoa asitsɔƒe kple mɔ̃ ƒe ɖoɖoŋlɔla ƒe hiãhiãwo kple **Zcash** ƒe teknoloji ɖe ɖeka.
 
-## Zcash Labs ƒe Dɔwɔwɔ Teƒe Veviwo
+Zcash Labs ƒe mɔdzedze nye be woase ɖoɖo aɖe ƒe kuxi alo hiãhiãwo gɔme. Ne woese hiãhiã mawo gɔme vɔ la, Zcash Labs kpɔa be Zcash nye teknoloji si sɔa. Ne wosɔ kple wo nɔewo la, Zcash Labs kpena ɖe wo ŋu be woatia teknikɔ ƒe mɔ si woate ŋu azã atu tsɔtsɔ ɖekae. Akpa sia ate ŋu akpɔ Zcash ƒe teknoloji siwo li ƒe tiatia, architecture ƒe ɖoɖo, infrastructure ƒe hiãhiãwo ƒe tata, kple component bubuwo ƒe wɔwɔ ne solution siwo li la mede eme o.
 
-Le e **[official website](https://zcashlabs.org/)** nu la, Zcash Labs bu mɔ vevi ene si woato ado asi ɖe Zcash ƒe zazã ŋu. Gbãtɔ, wònaa aɖaŋu kple nuxlɔ̃ame be woakpɔ be Zcash sɔ kple habɔbɔ aɖe ƒe asitsɔƒe alo dɔwɔwɔ ƒe hiahiãwo hã. Evelia, woanaa teknikál kpekpeɖeŋu kple dɔwɔwɔ ƒe solutionwo na habɔbɔwo siwo le Zcash ƒe tsɔtsɔ wɔm fifia, alo siwo le ɖoɖo wɔm be woatsɔe. Etɔlia, wo maa gã ƒe kpekpeɖeŋu na dɔwɔwɔ gɔmedzedze, eye woakpe ɖe asi le hãƒoƒo ƒe nudzɔdzɔ ŋu be dɔwɔwɔwo nakpɔ amehawo si sɔ. Enelia, wo zãa “coinholder retroactive grants” ƒe mɔ, si me woaɖoa project ƒe fiƒiawo do ŋgɔ, eye emegbe woaɖia fɔfɔ tso coinholder-wo ƒe ga ƒe kpekpeɖeŋu ƒe mɔ nu.
-
-Le gbeɖeɖe aɖe si tso **[Zcash Community Forum](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)** la, woɖe habɔbɔa ƒe gɔmedzedze ƒe dɔ ŋu ɖe edzi wu abe Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe tsɔtsɔ na asitsɔƒewo kple habɔbɔwo, ɖokuibɔbɔ ƒe infrastructure subɔsubɔwo ƒe dɔwɔwɔ, kple kpekpeɖeŋu na dɔwɔwɔ yeye siwo kekea Zcash ƒe vavã me zazã ene. Nuxlɔ̃ame sia fia be Zcash Labs wɔa dɔ le teknikál development, hãƒe ƒe hiahiãwo, kple ecosystem ƒe nukeke dome.
+Le mɔ sia nu la, Zcash Labs ate ŋu anɔ dɔa me tso nyamedzodzro gbãtɔ tso zã nyawo ŋu va se system si wɔa dɔ vavã. Esia nye Zcash Labs ƒe tsitreɖoɖo ƒe gɔmeɖoƒe abe ɖoɖo si tsitre ɖe eɖokui ŋu le Zcash ƒe ecosystem me si yia market me ene, elabena eƒe dɔ menɔa planning alo teknikɔ ƒe development ko o, ke boŋ wòxɔa mɔ si me woatsɔ solutionwo ayi zãzã le agbe vavã me.
 
 ---
 
-## Ale Si Zcash Labs Wɔa Dɔ Kple Hãƒoƒewo Kple Zazã ƒe Ame Siwo Ate Ŋu Anye
+## Zcash Labs ƒe Ta Gãtɔ
 
-Zcash Labs ɖe dɔwɔwɔ ƒe mɔ bɔbɔ aɖe me. Mɔa dzea egɔme kple ame siwo va gbɔna wo ƒe hiahiãwo ƒe se, eye emegbe woakpɔ vavãe be Zcash sɔ na zã nyawo ma hã. Ne esɔ la, woakpe ɖe asi be woaɖo zazã ƒe flow, teknikál hiahiãwo, kple trade-off alo design ƒe gɔmesese vovovowo siwo hiã be woaɖe ŋku ɖe. Emegbe la, woate ŋu akpe ɖe asi le teknikál solution ƒe tutu me, eye ne ehiã la, akpe ɖe asi le gã ƒe kpekpeɖeŋu kple hãƒoƒo ƒe dɔwɔwɔwo me.
+Zcash Labs ƒe ta gãtɔ nye be wòana Zcash ƒe dzidzɔ naɖe asi kekeake to kpekpeɖeŋu si service ƒe tutula ate ŋu azã enumake. Woɖoe ɖe ta sia ŋu to mɔ vevi aɖewo dzi: kpekpeɖeŋu na asitsɔƒewo kple ɖoɖowo be woaɖo be Zcash sɔ na woƒe hiãhiãwo, kpekpeɖeŋu le teknikɔ ƒe tsɔtsɔ ɖekae ƒe dɔwɔwɔ me, infrastructure ƒe kpekpeɖeŋu nana, kple seed funding nana na project siwo ate ŋu ana Zcash ƒe dzidzɔ akekeake.
 
-Mɔ sia le vevie, elabena dɔwɔwɔ ɖe sia ɖe menye nu si sɔ kple Zcash enumake o. To kpɔɖeŋu ƒe akpa ƒe nɔƒe le gɔmedzedze me la, Zcash Labs wɔa ŋutinya be yeanye implementation ƒe hãƒe si kpɔa nu le vavã me, menye adoption ƒe advocate si mekpɔa eƒe sɔsɔ kple xexeame ƒe hiahiãwo o.
-
----
-
-## Infrastructure Dɔwɔwɔ Tso Zcash Labs
-
-Kpɔe be wònaa kpekpeɖeŋu le third-party ƒe tsɔtsɔwo me hã la, Zcash Labs hã wɔa dɔ kple doa infrastructure si doa asi ɖe mɔxɔxɔ ɖe Zcash network ŋu. Ɣeyiɣi si woɖe e fia na amewo la, habɔbɔa gblɔ be ye wɔa **Shielded Vote Validator** ƒe dɔ, eye wòle subɔsubɔwo dzɔm siwo me **Zcash ɣaɣla dzesi ŋɔŋlɔ blibo [full node]**, **lightwalletd**, kple **RPC** infrastructure le.
-
-ɣaɣla dzesi ŋɔŋlɔ blibowo zãa wo be woakpɔ network la gbɔ tẽ, eye woaɖo gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe data ɖe dzesi. lightwalletd kpea ɖe gakotokuwo [wallet] kple application bɔbɔwo ŋu be woaxɔ data si hiã tso network la me, tanpa be woawɔ gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu bliboa le woƒe teƒe. Le maɣetrɔ nu la, RPC naa mɔ be software siwo le gota nate ŋu anɔ nu ƒom kple blockchain ƒe ɣaɣla dzesi ŋɔŋlɔwo alo subɔsubɔwo.
-
-Infrastructure sia ƒe dɔwɔwɔ kplɔa ɖo tẽ ɖe Zcash Labs ƒe tsɔtsɔ ƒe dɔwɔwɔwo ŋu. Asitsɔƒewo kple mɔ̃ ƒe ɖoɖoŋlɔlawo siwo le Zcash applicationwo tum la hia mɔxɔxɔ si le dzidzedze ɖe network la ŋu. To subɔsubɔ siawo ƒe dɔwɔwɔ le ɖokuibɔbɔ me la, Zcash Labs ate ŋu akeke infrastructure ƒe mɔnu siwo li, eye wòakpɔ numetoto tso teknikál hiahiãwo siwo le tsɔtsɔwo siwo wònaa kpekpeɖeŋu wɔm me.
-
-Zcash Labs hã gblɔ be woado RPC subɔsubɔ bubuwo ɖe eŋu ne eƒe infrastructure nakeke. Esia fia be Zcash Labs ƒe dɔwɔwɔwo menɔ ɖe applicationwo tutu le Zcash ƒe dzi ko o, ke boŋ wònaa teknikál infrastructure si na applicationwo alo project mawo ate ŋu anɔ nu ƒom kple Zcash network la hã.
+Zcash Labs ƒe ta menye be woatsɔ project siwo zãa Zcash ƒe xexlẽme akekeake ko o, ke boŋ woaɖe mɔ ƒe xɔxɔwo na amesiwo mexɔ teknikɔ ƒe nunya dee o. Be woawɔ esia la, wonaa dɔwɔwɔ blibo si dzea egɔme kple aɖaŋuɖoɖo, eye emegbe woawɔ strategy ƒe tata, teknikɔ ƒe wɔwɔ, eye ne woebu project la be wòdo ŋugbe la, woanaa ga ƒe kpekpeɖeŋu.
 
 ---
 
-## Kpekpeɖeŋu Na Zcash Project
+## Zcash Labs ƒe Dɔwɔwɔ Ƒe Akpawo
 
-Zcash Labs doa asi ɖe ɖokuibɔbɔ ƒe dɔwɔwɔwo ŋu siwo wokpɔ be woate ŋu akeke Zcash ƒe zazã. Woate ŋu ana kpekpeɖeŋu tso gɔmedzedze ƒe akpa, esi project aɖe nye susu ko hafi, eye mekpɔ zɔnu blibo siwo hiã be development nadze egɔme o.
+Le eƒe **[official website](https://zcashlabs.org/)** nu la, Zcash Labs ƒoa mɔ vevi ene si me wòkpena ɖe Zcash ƒe zãzã ŋu. Gbãtɔ la, wònaa aɖaŋuɖoɖo kple aɖaŋu si ana woakpɔ be Zcash sɔ kple ɖoɖo aɖe ƒe asitsɔƒe alo dɔwɔwɔ ƒe hiãhiãwo. Evelia la, wonaa teknikɔ ƒe kpekpeɖeŋu kple wɔwɔ ƒe solutionwo na ɖoɖo siwo le Zcash ƒe tsɔtsɔ ɖekae wɔm fifia alo woɖoe ɖe woƒe ɣeyiɣi me. Etɔlia la, wonaa seed grant kple kpekpeɖeŋu le co-marketing ƒe ɖoɖo me, be projectwo nate ŋu ase amesiwo wòle be woase woƒe nyawo. Enelia la, wowɔa “coinholder retroactive grants” ƒe mɔ, si fia be woaɖe project ƒe ga ƒe dzidzɔ le gɔmedzedze me, eye emegbe woadi be woatsɔ ga la atrɔ ava to coinholder-based grant ƒe dɔwɔwɔ dzi.
 
-Le mɔ sia me la, Zcash Labs ate ŋu akpe ɖe asi be woaɖo teknikál mɔ, akpɔ nuƒoƒo ƒe development dzi, aɖo tsɔtsɔ ƒe hiahiãwo, ana infrastructure, eye wòana gã ƒe kpekpeɖeŋu. Ta lae nye be woakpe ɖe team aɖe ŋu be wòatso susu ƒe akpa yi nuƒoƒo si woate ŋu azã.
-
-Le nuƒoƒo na amewo ƒe me le Zcash Community Forum, Zcash Labs gblɔ be gã ƒe kpekpeɖeŋu gɔmedzedze na startup-wo le habɔbɔa ƒe dɔwɔwɔ ƒe akpa gɔmedzedze me la, zãna le **5 va se ɖe 10 ZEC** dome zi geɖe. Ga sia menye teƒe si womeate ŋu age o, elabena Zcash Labs hã kpɔa gã ƒe kpekpeɖeŋu gã wu na tsɔtsɔwo siwo wokpɔ be woƒe strategic value le na Zcash ƒe zazã.
-
-Mɔ sia naa Zcash Labs ate ŋu anɔ dɔ wɔm ɖe ŋgɔ wu le mɔnu siwo wòkpɔ be woanye viɖe ŋu didi me. Zcash Labs mele be yeala ɖe project aɖe nadze ga ƒe kpekpeɖeŋu gɔme hafi yeana kpekpeɖeŋu o, elabena woate ŋu atsɔ Zcash Labs ƒe eya ŋutɔ ƒe kapital aɖe awɔ dɔwo.
+Le nyadzɔdzɔ si tso **[Zcash Community Forum](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)** me nu la, woɖe ɖoɖoa ƒe gɔmedzedze ƒe dɔ veviwo me kekeake abe Zcash blockchain ƒe tsɔtsɔ ɖekae na asitsɔƒewo kple ɖoɖowo, independent infrastructure servicewo ƒe dɔwɔwɔ, kple kpekpeɖeŋu na project yeye siwo kekea Zcash ƒe zãzã vavã ene. Nuxlɔ̃ame sia fia be Zcash Labs wɔa dɔ le teknikɔ ƒe development, market ƒe hiãhiãwo, kple ecosystem ƒe nukeke ƒe ƒoƒoƒe.
 
 ---
 
-## Ga Ƒe Kpekpeɖeŋu Ƒe Model Kple Asitsɔƒe Ƒe Mɔ Tso Zcash Labs
+## Ale Si Zcash Labs Wɔa Dɔ Kple Hadɔwɔlawo Kple Amesiwo Ate Ŋu Azãe
+
+Zcash Labs ɖe dɔwɔwɔ ƒe mɔ bɔbɔe aɖe me. Dɔwɔwɔa dzea egɔme to amesiwo va gbɔ na wo ƒe hiãhiãwo ƒe gɔmesese, eye emegbe woakpɔ eŋu nyateƒe be Zcash sɔ na zã nyawo ma vavã hã. Ne esɔ la, wokpena ɖe wo ŋu be woatata zãzã ƒe mɔ, teknikɔ ƒe hiãhiãwo, kple trade-off alo design ƒe nufiafia vovovowo siwo wòle be woabu. Emegbe la, woate ŋu akpe ɖe wo ŋu le teknikɔ ƒe solution ƒe tutu me, eye afi si wòsɔ la, woakpe ɖe wo ŋu le ga ƒe kpekpeɖeŋu kple co-marketing ƒe dɔwo me.
+
+Mɔ sia le vevie elabena project sia project menya be wòsɔ na Zcash tɔxɛ o. To be woɖo assessment ƒe akpa le gɔmedzedze me la, Zcash Labs di be yeanye implementation hadɔwɔla si kpɔa nu le nɔnɔme vavã me, eye menye dzidzɔ ƒe adzɔla ko si mekpɔa be nusi sɔ kple agbe vavã ƒe hiãhiãwo o.
+
+---
+
+## Infrastructure Ƒe Dɔwɔwɔ Si Zcash Labs Wɔa
+
+Kpɔ ɖe third-party ƒe tsɔtsɔ ɖekae ƒe kpekpeɖeŋu ŋu la, Zcash Labs hã wɔa dɔ kple tu infrastructure si kpena ɖe mɔxɔxɔ yi Zcash network ŋu. Esi woɖe ɖoɖoa fia na amewo la, wògblɔ be yewɔa **Shielded Vote Validator** ƒe dɔ, eye wòle service siwo me **Zcash full node**, **lightwalletd**, kple **RPC** le ƒoƒom.
+
+Full nodewo zãa be woaɖeka woɖokui kple network la tẽ eye woakpɔ blockchain ƒe data ɖa. lightwalletd kpena ɖe gakotokuwo kple application fafa siwo mele blockchain blibo la wɔm le woƒe teƒe me o, be woaxɔ data si hiã tso network la me. Le esime ma me la, RPC naa mɔ be software si tso gota nakpɔ mɔ awɔ nu kple blockchain nodewo alo servicewo.
+
+Infrastructure sia ƒe dɔwɔwɔ le kadodo tẽ kple Zcash Labs ƒe tsɔtsɔ ɖekae ƒe dɔwo. Asitsɔƒewo kple mɔ̃ ƒe ɖoɖoŋlɔlawo siwo le Zcash ƒe applicationwo tutum la hiã network la ƒe mɔxɔxɔ si dzi woate ŋu akaka. To service siawo ƒe dɔwɔwɔ le woɖokui ƒe mɔ nu la, Zcash Labs ate ŋu akeke infrastructure ƒe tiatia siwo li, eye wòakpɔ numekpɔkpɔ tso teknikɔ ƒe hiãhiãwo si tsɔtsɔ ɖekae siwo wòkpena ɖe wo ŋu la hiã.
+
+Zcash Labs hã gblɔ be woatu RPC service bubuwo ne eƒe infrastructure ɖea asi akeke. Esia fia be Zcash Labs ƒe dɔwo menɔa application tutu le Zcash dzi ko o, ke boŋ wonaa teknikɔ ƒe infrastructure si ana applicationwo alo projectwo nakpɔ mɔ awɔ nu kple Zcash network la.
+
+---
+
+## Kpekpeɖeŋu Na Zcash Ƒe Project
+
+Zcash Labs doa alɔ kpekpeɖeŋu asi na project siwo tsitre ɖe wo ŋu eye woebu be woate ŋu akeke Zcash ƒe zãzã. Kpekpeɖeŋu ate ŋu adze egɔme tso gɔmedzedze ŋutɔ, esi project aɖe nye susu ko eye menɔ nunɔamesi katã si hiã be development nadze egɔme la o.
+
+Le dɔwɔwɔ sia me la, Zcash Labs ate ŋu akpe ɖe wo ŋu be woatia teknikɔ ƒe mɔ, awɔ product ƒe development ƒe dɔdzikpɔkpɔ, aɖo integration ƒe hiãhiãwo ŋu, ana infrastructure, eye wòana seed funding. Ta la nye be woakpe ɖe team aɖe ŋu be wòatso susu ƒe nɔƒe yi product si woate ŋu azã ƒe nɔƒe.
+
+Le dzeɖoɖo si woɖe fia na amewo le Zcash Community Forum dzi la, Zcash Labs gblɔ be ga ƒe kpekpeɖeŋu gbãtɔ na startupwo le gɔmedzedze ƒe akpa me le ɖoɖoa ƒe dɔwɔwɔ ƒe gɔmedzedze me dzinaa le **5 va se 10 ZEC** me zi geɖe. Ga sia menye se si mesɔna o, elabena Zcash Labs hã bu ga ƒe kpekpeɖeŋu gãwo na integration siwo woebu be woƒe strategic value le Zcash ƒe dzidzɔ na.
+
+Mɔ sia na Zcash Labs ate ŋu anɔ dɔ wɔm kple ŋusẽ geɖe le mɔkpɔkpɔ siwo wòbu be wòanyɔ nu me. Zcash Labs mele be yealé ŋku ɖe project aɖe be wòakpɔ ga ƒe kpekpeɖeŋu hafi yeana kpekpeɖeŋu o, elabena dɔa ƒe akpa aɖewo ate ŋu akpɔ ga tso Zcash Labs ƒe eɖokui ƒe capital me.
+
+---
+
+## Ga Ƒe Kpekpeɖeŋu Ƒe Model Kple Asitsɔƒe Ƒe Mɔ Si Zcash Labs Zãa
 
 ---
 
 ### Ga Ƒe Kpekpeɖeŋu Ƒe Model
 
-Zcash Labs ƒe nɔnɔ vevitɔ aɖee nye eƒe **upfront funding** ƒe model ƒe zazã. Le mɔ sia te la, habɔbɔa ate ŋu atsɔ eya ŋutɔ ƒe kapital adze projectwo ƒe ga ŋgɔ, ale be team aɖe mele be yeala ɖe ga ƒe kpekpeɖeŋu ƒe mɔ nadze vɔ hafi yeadze nuƒoƒo ƒe development gɔme o.
+Ɖeka le Zcash Labs ƒe nɔnɔme veviwo me nye eƒe **upfront funding** model ƒe zãzã. Le mɔ sia nu la, ɖoɖoa ate ŋu atsɔ eɖokui ƒe capital ado ga asi projectwo me do ŋgɔ, ale be team aɖe mele be woalé ŋku ɖe grant ƒe dɔwɔwɔ ƒe nuwuwu hafi woade product ƒe development gɔme o.
 
-Woate ŋu azã ga ƒe kpekpeɖeŋu sia na project yeye, asitsɔƒeawo kple habɔbɔwo ƒe tsɔtsɔ, infrastructure ƒe development, kple hãƒoƒo ƒe dɔwɔwɔwo. Zcash Labs dea eɖokui ƒe karar le be project aɖe le dzidzɔ ge hã be wòaxɔ gã ƒe kpekpeɖeŋu gɔmedzedze. Esi karar siawo kplɔa ɖo ɖe kapital si habɔbɔa le kpɔɖem la ŋu ta la, Zcash Labs tsɔa ga ƒe gomeɖeɖewo siwo tso tiatia siwo wòwɔ me la ƒe kɔta.
+Woate ŋu azã ga ƒe kpekpeɖeŋu sia na project yeye, asitsɔƒe kple ɖoɖo ƒe integrationwo, infrastructure ƒe development, kple co-marketing ƒe dɔwo. Zcash Labs tia eɖokui ƒe mɔ nu be project aɖe do ŋugbe nam be wòakpɔ gɔmedzedze ƒe ga ƒe kpekpeɖeŋu. Elabena nyametsotso siawo ku ɖe capital si ɖoɖoa kpɔa ŋu la ŋu, Zcash Labs ƒoa ga ƒe nuwɔna si tso tiatia siwo wòwɔ la me.
 
-Ne dɔa vɔ eye wòtsɔ nu aɖe si woate ŋu akpɔ ava la, Zcash Labs ate ŋu atsɔ fiƒiawo siwo wòwɔ la aɖo ɖe **Coinholder Directed Retroactive Grants** ƒe mɔ nu. Eya ta, kapital ƒe nana na builders kple fɔfɔ ƒe karar ƒe wɔwɔ nye mɔ eve vovovo siwo dzɔa le ɣeyiɣi vovovo me.
+Ne wo wu dɔa eye wòwɔ nu si woate ŋu akpɔ ɖa la, Zcash Labs ate ŋu atsɔ ga si woza ɖe dɔa ŋu ayi **Coinholder Directed Retroactive Grants** ƒe mɔ nu. Aleke la, capital ƒe nana na tutula kple nyametsotso tso ga ƒe trɔtrɔ ŋu nye dɔwɔwɔ vovovowo siwo dzɔna le ɣeyiɣi vovovowo me.
 
-Le retroactive grants ƒe mɔ me la, wokpɔa project aɖe ƒe nɔnɔ ne dɔa tsɔ nu aɖe si woate ŋu akpɔ va. Zcash Labs naa ga gbã be wòado asi ɖe development ŋu, eye emegbe wòtsɔ dɔ ma ƒe kutsetsewo dea ɖe ZEC coinholders ƒe ŋkume.
+Le retroactive grants ƒe mɔ nu la, woakpɔ project aɖe ɖa emegbe, ne dɔa wɔ nu si woate ŋu akpɔ ɖa. Zcash Labs nana ga gbãtɔ be wòado alɔ development ŋu, eye emegbe wòtsɔ dɔ ma ƒe nuwɔna yi ZEC coinholderwo gbɔ.
 
-Zcash Labs ɖe eme be fɔfɔ ƒe biabiawo ƒe tae nye be woaɖe fiƒiawo siwo woɖe xɔ vɔ la kple **20 percent markup**. Ga bubu sia nye fɔfɔ na ga ƒe afɔku kple dɔwɔwɔ ƒe dɔ si habɔbɔa wɔ esi wònɔ project la dom asi.
+Zcash Labs ɖe eme be ga ƒe trɔtrɔ ƒe biabiawo ƒe ta nye be woakpɔ ga si woza xoxo kple **20 percent markup**. Ga bubu sia nye fetu na ga ƒe afɔku kple dɔwɔwɔ ƒe dɔ si ɖoɖoa wɔ le project la ƒe kpekpeɖeŋu me.
 
-Le kpɔɖeŋu me, ne Zcash Labs zã **$5,000** ƒe kapital be wòadzɔ project aɖe ƒe ga la, habɔbɔa ate ŋu abiabia **$6,000** le model sia nu. $5,000 la fia gɔmedzedze ƒe fiƒiawo, eye $1,000 la nye 20 percent ƒe fɔfɔ bubu.
+Le kpɔɖeŋu me la, ne Zcash Labs zãa **$5,000** le capital me be wòado ga asi project aɖe me la, ɖoɖoa ate ŋu abia **$6,000** le model sia nu. $5,000 la nye ga ƒe dzidzɔ gbãtɔ, eye $1,000 la nye fetu bubu 20 percent.
 
-Fɔfɔ ƒe biabia siawo mexɔa yɔyɔ enumake o. Coinholders-woe dea karar be dɔ si wòdo va la le vevie hã be wòaxɔ ga. Ne wogbe biabia aɖe la, kapital si woɖe xɔ xoxo la anɔ Zcash Labs ƒe responsibility te.
+Ga ƒe trɔtrɔ ƒe biabia siawo mele be woaɖe asi na wo enumake o. Coinholderwo ƒoa nya be dɔ si wo wɔ la le asixɔxɔ nam be woado ga asi eme hã. Ne woagbe biabia aɖe la, capital si woza xoxo la anɔ Zcash Labs ƒe responsibility me.
 
 ---
 
-### Afɔku Kple Ga Ƒe Underwriting
+### Afɔku Kple Financial Underwriting
 
-Esi fɔfɔ menye nu si wokaka ɖe edzi o ta la, Zcash Labs wɔa dɔ abe **financial underwriter** ene. Le nɔnɔ sia me la, financial underwriter nye ame alo habɔbɔ si di be yeana kapital, eye wòatsɔ ga ƒe manyamanya ƒe afɔku la do ŋgɔ, be project aɖe nava gɔme.
+Esi ga ƒe trɔtrɔ mele be wòanye nu si woɖo ŋu o ta la, Zcash Labs wɔa dɔ abe **financial underwriter** ene. Le nɔnɔme sia me la, financial underwriter nye ame alo ɖoɖo si di be yeana capital eye wòatsɔ ga ƒe makpɔmakpɔ la ado ŋgɔ, be project aɖe nate ŋu adze egɔme.
 
-Builders siwo xɔa kpekpeɖeŋu mele be woatsɔ afɔku bliboa akɔ esi woala ɖe retroactive funding ƒe kutsetsewo o. Woate ŋu axɔ fexexe le dɔ si woɖo ɖe enu nu, eye Zcash Labs atsɔ afɔku la be fiƒia mawo axɔ fɔ emegbe hã.
+Tutula siwo kpɔ kpekpeɖeŋu la mele be woatsɔ afɔku katã le wo ŋu esi woele retroactive funding ƒe nuwɔnawo lalam o. Woate ŋu akpɔ fexexe le dɔ si woɖo ƒo la nu, le esime Zcash Labs xɔa afɔku be ga mawo atrɔ ava emegbe alo mele atrɔ ava o.
 
-Ɖoɖo sia wɔa be Zcash Labs nakpɔa ŋku nyuie ne wòle projectwo tiatim. Zcash Labs hiã be wòabu be nuƒoƒo aɖe ƒe zã nyawo le kɔkɔe hã, wòate ŋu adzɔ hã, wòate ŋu akpɔ zazã hã, eye wònaa viɖe si ZEC holders ate ŋu akpɔ. Ne kpɔɖeŋu sia menye nyateƒe o eye wogbe fɔfɔ la, Zcash Labse kɔa karar ma ƒe ga ƒe gomeɖeɖewo.
+Ɖoɖo sia dea dzidzɔ le Zcash Labs ŋu be wòanɔ agbagba wɔm ne wòle project tiatim. Zcash Labs le be wòabu be product aɖe ƒe zã nyawo le kɔkɔe, be woate ŋu awɔe, be wòate ŋu akpɔ dzidzɔ, eye be wònaa viɖe si ZEC ƒe holderwo ate ŋu akpɔ ɖa. Ne assessment ma mesɔ o eye woagbe ga ƒe trɔtrɔ la, Zcash Labs xɔa ga ƒe nuwɔna tso nyametsotso ma me.
 
 ---
 
 ### Project Ƒe Tiatia Kple Development
 
-Zcash Labs melaa ɖe projectwo nadze wo gbɔ be woabia ga ƒe kpekpeɖeŋu ko o. Zcash Labs hã ate ŋu aɖe kuxi siwo wòkpɔ be wo le vevie, adi teamwo alo mɔ̃ ƒe ɖoɖoŋlɔlawo siwo ate ŋu ana solution, eye emegbe wòana kpekpeɖeŋu ne wokpɔ be mɔ si woɖo la ate ŋu adzɔ.
+Zcash Labs mele be yealé ŋku ɖe projectwo ko be woava gbɔ na ye abi ga ƒe kpekpeɖeŋu o. Zcash Labs hã ate ŋu akpɔ kuxi si wòbu be le vevie, adi teamwo alo mɔ̃ ƒe ɖoɖoŋlɔlawo siwo ate ŋu ana solution, eye emegbe wòana kpekpeɖeŋu ne woabu mɔ si woɖo la be wòate ŋu awɔ dɔ.
 
-Mɔ sia ɖea eɖokui fia le Zcash Labs ƒe **[activity on X](https://x.com/zcashlabs)**. Zcash Labs di solutionwo kpɔ gbeɖeka na bug bounty ƒe kuxi le artificial intelligence ƒe development me, eye wògblɔ be ga le sɔŋ na solutionwo siwo wokpɔ be woate ŋu aɖo kuxia.
+Mɔ sia ƒe nɔnɔme ɖea fia le Zcash Labs ƒe **[activity on X](https://x.com/zcashlabs)** si amewo kpɔa. Zcash Labs kpɔa ɣeyiɣi aɖe le solutionwo dim na bug bounty ƒe kuxi le artificial intelligence ƒe development me, eye wògblɔ be ga ƒe kpekpeɖeŋu le esi na solution siwo woabu be woate ŋu aɖo kuxi la ŋu.
 
-Mɔ sia naa Zcash Labs nɔƒe si le active wu le ecosystem ƒe development me. Zcash Labs ate ŋu aɖe hiahiãwo le gɔmedzedze, aɖo be hiahiã mawo le vevie hã, adi builders si sɔ, eye emegbe wòazã kapital akpe ɖe asi be solutionwo ava implementation ƒe akpa.
+Mɔ sia naa Zcash Labs ƒe teƒe nazu vevi geɖe le ecosystem ƒe development me. Zcash Labs ate ŋu akpɔ hiãhiãwo le gɔmedzedze, aɖo be hiãhiã mawo le vevie hã, akpɔ tutula siwo sɔ, eye emegbe wòazã capital akpe ɖe solutionwo ŋu be woase implementation ƒe nɔƒe.
 
 ---
 
-### Asitsɔƒe Ƒe Mɔ, Equity, Kple Nudzɔdzɔ
+### Asitsɔƒe Ƒe Mɔ, Equity, Kple Nunya Ƒe Aƒetɔnyenye
 
-Zcash Labs ƒe model gɔmedzedze to vovo na venture capital ƒe firm trɔxɔwo. Le nuƒoƒo aɖe me le **[Zcash Community Forum](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)**, Zcash Labs gblɔ be womexɔ equity le projectwo siwo wòdoa asi ɖe asi kplii me o. Zi geɖe la, wo xea team la ƒe fexexe le dɔ si woɖo ɖe enu alo deliverables nu.
+Zcash Labs ƒe gɔmedzedze ƒe model to vovo na venture capital ƒe asitsɔƒewo ƒe mɔ xoxowo. Le dzeɖoɖo si woɖe fia na amewo le **[Zcash Community Forum](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)** dzi la, Zcash Labs gblɔ be mexɔ equity le project siwo wòdo alɔ la me o. Woƒea team la zi geɖe le dɔ si woɖo ƒo alo deliverable siwo woɖo ƒo la nu.
 
-Eya ta, ga ƒe kpekpeɖeŋu ƒe xɔxɔ tso Zcash Labs gbɔ menaa habɔbɔa zu project aɖe ƒe owner aɖe enumake o. Zcash Labs hã gblɔ be equity menye mɔ vevitɔ si wo zãa be woatsɔ projectwo siwo wo doa asi ɖe asi kplii ƒe interests asɔ kple wo tɔ o.
+Aleke la, ga ƒe kpekpeɖeŋu si tso Zcash Labs gbɔ xɔxɔ menaa ɖoɖoa zu project aɖe ƒe aƒetɔ ƒe akpa tɔxɛ o. Zcash Labs hã gblɔ be equity menye mɔ vevi si wo zãa be woaɖe project siwo wo doa alɔ la ƒe dzidzɔwo ɖe woƒe dzidzɔwo kple wo nɔewo o.
 
-Ne Zcash Labs awɔ equity investment le etsɔme la, habɔbɔa gblɔ be equity ma ƒe xɔxɔ ƒe fiƒia mexɔ fɔ le retroactive grant ƒe mɔ me o. Woaɖe nudzɔdzɔ ƒe kpekpeɖeŋu siwo sɔ fia hã ne nɔnɔ ma va dzɔ.
+Ne Zcash Labs awɔ equity investment le etsɔme la, ɖoɖoa gblɔ be ga si woatsɔ axɔ equity ma la matɔ ɖe retroactive grant ƒe mɔ nu o. Woaɖe aƒetɔnyenye ƒe kadodo siwo ku ɖe eŋu la hã afia ne nɔnɔme ma dzɔ.
 
 ## ZcashToCash
 
-**[ZcashToCash](https://zcashto.cash/)** nye dɔwɔnu siwo katã me, enye ɖeka si xexeame nyawo na be wòxɔ kpekpeɖeŋu tso Zcash Labs gbã. Wodze dɔwɔnu sia be wòakpe ɖe ezalawo ŋu woatrɔ ZEC aɖe fia ga me to ametsɔame gaɖoɖowo [transactions] dzi.
+**[ZcashToCash](https://zcashto.cash/)** enye dɔwɔa ƒe projɛktsi gbãtɔwo dometɔ ọkan si wogbɔna be exɔ kpekpeɖeŋu tso Zcash Labs gbɔ. Wodɔ projɛktsi la be wòakpe ɖe zãlawo ŋu woatrɔ ZEC awɔ fiat ga to ame kple ame dome gaɖoɖowo [transactions] me.
 
-zcashtocash zã ƒe nutoɖoɖowo tso **Peer** gbɔ. Wozã ɖoɖo sia be woakpɔ fia ga ƒe fexexewo [payments] ɖa hafi woaɖe ZEC ɖe gaɖoɖo me. Esi woɖe Zcash Labs fia ame sia ame la, subɔsubɔa de **Cash App**, **Chime**, **Monzo**, **Revolut**, **Venmo**, kple **Zelle** kpɔ xoxo.
+zcashtocash zãa **Peer** ƒe nudzraɖoɖowo. Wozãa ɖoɖo sia be woakpɔ fiat fexexewo [payments] ɖa hafi woaɖe ZEC ɖe gaɖoɖo me. Esi wofi Zcash Labs fia ame gbogbo la, dɔwɔa kpɔa **Cash App**, **Chime**, **Monzo**, **Revolut**, **Venmo**, kple **Zelle** xoxo.
 
-Le nyatakaka si woɖe gbe esi woɖe dɔwɔnu la fia me la nu, fexexe ƒe subɔsubɔwo ƒe ƒuƒoƒo sia ate ŋu akpɔ teƒe geografi ƒe nuto 100 wu. Hamea le ɖoɖo wɔm be yeakpɔ fexexe ƒe apps kple nutoa siwo wodea la ƒe xexlẽme la hã dzi.
+Le nyatakaka si wotsɔ va esi wogblɔ projɛktsi la ŋu la, fexexe ƒe dɔwɔƒewo ƒe ƒomevi sia ate ŋu adze anyigba ƒe nutome 100 wu. Hamea hã ɖoe be yeatsɔ fexexe app kple nutome siwo wodea ŋu ava tsɔ akpe ɖe eŋu.
 
-Zcash Labs nɔ dɔ wɔm kple zcashtocash ƒe ha la hafi woɖe dɔwɔnu la gɔme. Eƒe hãɖeɖe me la, wòna ga kple tekniki kple dɔwɔnu ƒe kpɔkpɔ ƒe kpekpeɖeŋu. Eya ta zcashtocash va zu kpɔɖeŋu gbãtɔwo dometɔ ɖeka si fia ale si Zcash Labs ƒoa ga, dɔwɔnu ƒe ŋgɔyiyi, kple dɔwɔwɔ ƒe kpekpeɖeŋu ɖekae le Zcash ƒe dɔwɔnu me.
+Zcash Labs nɔ dɔwɔm kple zcashtocash ƒe hamea hafi projɛktsi la dze egɔme. Eƒe dɔwɔwɔ me la, wotsɔ ga kple teknikal kpekpeɖeŋu, eye wotsɔa kpekpeɖeŋu na nuƒoƒo ƒe dzikpɔkpɔ hã. Eya ta zcashtocash zu kpɔɖeŋu gbãtɔwo dometɔ ọkan si fia ale si Zcash Labs ɖea kapital, nuƒoƒo ƒe ɖoɖo, kple dɔwɔwɔ ƒe kpekpeɖeŋu ƒo ƒu le Zcash projɛktsi me.
 
-Le nya sia me la, Zcash Labs kpe ɖe susu aɖe ŋu wòyi ɖe dɔwɔwɔ me, ena nu siwo hiã le ŋgɔyiyi me, eye wozã nu siwo wode blibo la abe teƒe si dzi woatsɔ abiã ga ƒe ɖeɖe megbe ene.
-
----
-
-## Dɔwɔnu ƒe Kpɔkpɔ
-
-Dɔwɔnu ƒe kpɔkpɔ hã nye kpekpeɖeŋu si Zcash Labs naa dɔwɔnuwo ƒe akpa bubu. Dɔa kpe ɖe ha aɖe ŋu wòade dɔwɔnu ƒe hiãhiãwo gɔme, wòade ŋgɔyiyi ƒe nɔnɔawo ƒe tɔtrɔ, wòawɔ dzidzɔ le ezala ƒe hiãhiãwo kple tekniki ƒe dɔwɔwɔ dome, eye wòana dɔwɔnu la nayina ɖe dɔwɔnu si dzɔ be woaɖe gɔme me.
-
-Dɔ sia ɖoa solutions engineering ƒe dɔa dzi. Solutions engineering le dɔ wɔm tso ale si woatso tekniki ƒe kuxi aɖe gbɔ la ŋu, ke dɔwɔnu ƒe kpɔkpɔ kpe ɖe edzi be ɖoɖo si wowɔ la nasɔ kple dɔwɔnu la ƒe taɖodzinuwo eye wòanɔ ezalawo gbɔ.
-
-Woƒe ƒuƒoƒo na Zcash Labs nɔa dɔ wɔm menye abe software ƒe ŋgɔyiyi ƒe ha ko ene o, ke boŋ abe habɔbɔ aɖe si kpe ɖe dɔwɔnu aɖe ŋu wòato mɔ tso susu aɖe me va se ɖe dɔwɔnu si wɔa dɔ blibo me ene.
+Le nya sia me la, Zcash Labs kpe ɖe susu aɖe ŋu wòva zu nuteƒe dɔwɔwɔ, na nu siwo hia le dɔwɔa ƒe ɖoɖo me, eye wozã dɔwɔa ƒe nu si wowu la be wòanye gɔmeɖeɖe ƒe xexlẽƒe be woabia ga ƒe trɔtrɔ megbe.
 
 ---
 
-## Ƒome Ƒe Asitsɔtsɔ
+## Nuƒoƒo Ƒe Dzikpɔkpɔ
 
-Zcash Labs hã naa **ƒome ƒe asitsɔtsɔ** na dɔwɔnu aɖewo. Ƒome ƒe asitsɔtsɔ nye asitsɔtsɔ ƒe dɔ si wodea ɖekae be wòakpe ɖe dɔwɔnu siwo li xoxo ŋu woanɔ ezala siwo dze eŋu gbɔ.
+Nuƒoƒo ƒe dzikpɔkpɔ nye kpekpeɖeŋu si Zcash Labs naa projɛktsiwo ƒe akpa bubu. Dɔ sia kpe ɖe ha aɖe ŋu wòatia nuƒoƒo ƒe hiahiãwo, wòaɖo nudzɔdzɔ ƒe ŋgɔgbeɖoɖowo, wòaɖe ame siwo zãa nu la ƒe hiahiã kple teknikal dɔwɔwɔ ƒe teƒe ƒe mama dome, eye wòana projɛktsi la nayi ŋgɔ va se ɖe nuƒoƒo siwoate ŋu ado goe ƒe teƒe.
 
-Dɔ sia nye go-to-market ƒe mɔnu la ƒe akpa, elabena dɔwɔnu aɖe ƒe dzidzedze menɔa software la ƒe ŋutinya be wòawɔ dɔ ko dzi o. Dɔwɔnu aɖe hã hia be wòaxɔ mɔ ɖe amewo gbɔ, ame siwo dze eŋu nadi, eye mɔ nanɔ eŋu be woazãe le xexeame.
+Dɔa ƒe nɔnɔme sia kpe ɖe solution engineering ŋu. Solution engineering dea dzeside ale si woasɔ teknikal kuxi aɖe, ke nuƒoƒo ƒe dzikpɔkpɔ kpe ɖe eŋu be ɖoɖo si wowɔ la awɔ ɖeka kple nuƒoƒo la ƒe taɖodzinuwo eye wòanɔ zãlawo gbɔ.
 
-To ƒome ƒe asitsɔtsɔ ƒe kpekpeɖeŋu tsɔtsɔ de eƒe kpekpeɖeŋu ƒe mɔnu me la, Zcash Labs ate ŋu ayi edzi akpɔ dɔa dzi hã esi tekniki ƒe ŋgɔyiyi ƒe akpa wu enu. Habɔbɔa ate ŋu akpe ɖe dɔwɔnuwo ŋu woatso tso ŋgɔyiyi ƒe akpa me ayi zãzã ƒe akpa me.
-
----
-
-## ZEC Kple Kɔin ƒe Nɔlawo ƒe Kadodo
-
-Le Zcash Labs ƒe mɔnu me la, habɔbɔa kple ZEC ƒe kɔin ƒe nɔlawo wɔnɔnu vovovowo. Zcash Labs dea ɖe edzi be yeadi be yeatsɔ afɔɖeɖe si le ga ƒe nana na dɔwɔnu aɖe me la, ke kɔin ƒe nɔlawo dea ɖe edzi be nu siwo wodea la dze be woaɖe ga na wo megbe hã.
-
-Mãmã sia na ŋgɔyiyi dzɔa gɔme ne kɔin ƒe nɔlawo meda asi ɖa o. Zcash Labs ate ŋu awɔ ŋutɔ ƒe asitsɔtsɔwo tso eme ŋutɔ ƒe kpɔkpɔwo nu eye wòazã eƒe ga awɔ dɔa. Ne nu siwo woate ŋu akpɔ ɖa li la, kɔin ƒe nɔlawo kpɔ mɔ be woakpɔe be dɔa na asixɔxɔ de.
-
-Le mɔ sia nu la, kɔin ƒe nɔlawo mede dɔwɔnu siwo Zcash Labs ate ŋu adze gɔme la o. Wodea ɖe edzi be dɔ si wowu la dze be woaɖe ga na wo to ga ƒe ɖeɖe megbe ƒe mɔnu la dzi.
+Evea ƒe ƒoƒo ɖeka na Zcash Labs mate ŋu awɔ dɔ abe software ɖoɖo ƒe ha ko ene o, ke boŋ abe habɔbɔ aɖe si kpe ɖe projɛktsi aɖe ŋu wòato mɔ la me tso susu me va se ɖe nuƒoƒo si wɔa dɔ blibo.
 
 ---
 
-## Zcash Labs Ƒe Ɖokui Ƒe Tɔtrɔ
+## Ƒomekpe Ƒe Asitsatsi
 
-Zcash Labs gblɔa na ame sia ame be enye **habɔbɔ si tsitre le eɖokui ŋu** eye menye **Zcash Foundation** ƒe akpa o. Zcash Labs wɔa tsɔtsɔ tso dɔwɔnu siwo woakpe ɖe ŋu la ŋu, eye ga siwo wozãa la le habɔbɔa ƒe kpɔkpɔ te.
+Zcash Labs hã naa **co-marketing** na projɛktsi aɖewo. Co-marketing nye asitsatsi ƒe dɔ siwo wowɔ ɖekae, eye woɖoe be wòakpe ɖe nuƒoƒo siwo li xoxo ŋu woava se ɖe zãla siwo dze eŋu gbɔ.
 
-Eya ta Zcash Labs menɔa dɔ wɔm abe komiti si maa ga si le Zcash Foundation ƒe asi ene o. Kadodo kple hamea ƒe ga ƒe mɔnu la va dzɔa esi dɔa wu enu, esi habɔbɔa ate ŋu aɖo ga ƒe ɖeɖe megbe ƒe biabia ɖe kɔin ƒe nɔlawo ŋu.
+Dɔ sia le go-to-market ƒe mɔnu me elabena ɖeka koe menya be software aɖe wɔa dɔ tsitotsito o mewɔa be integration aɖe ava dzɔ o. Nuƒoƒo aɖe hia be woamae, zãla siwo dze eŋu nakpɔe, eye mɔ nanɔ eŋu be woava xɔe le nutoa me.
 
-Ɖoɖo sia na Zcash Labs wɔa dɔ ɖe eɖokui ŋu ne wòtia dɔwɔnuwo eye wòle mɔ yeye wo dom, esi wòxɔa ga ƒe nya ƒe ŋuɖoɖo tso ZEC ƒe nɔlawo gbɔ tso dɔ si wowu la ŋu.
-
----
-
-## Zcash Labs Ƒe Hiãhiã Le Ecosystem Me
-
-Woate ŋu ase Zcash Labs ƒe dɔ gɔme abe ga ƒe lẽ [bridge] si le Zcash ƒe teknolojia kple zãzã ƒe hiãhiã siwo le wɔnɔa me dome ene. Blockchain, gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu, ƒe dɔwɔnu geɖewo wɔnɔa teknologia sesĩe, gake wokpɔa kuxi le zãzã gã ƒe kpɔkpɔ me, elabena kadodo ƒe glɔɖiwo li, tekniki ƒe kpekpeɖeŋu menɔ o, alo ga gbãtɔ ƒe nya menya o. Zcash Labs di be wòaɖo teƒe ma ƒe ƒome to aɖaŋutɔ ƒe ƒuƒoƒo si me advice, dɔwɔwɔ, nutoɖoɖo, kple ga ƒe nana le.
-
-Ne woƒe mɔnu sia dze edzi la, Zcash Labs ate ŋu anye kpɔɖeŋu na ale si habɔbɔ si tsitre le eɖokui ŋu ate ŋu ana Zcash ƒe zãzã nadze edzi to dzidzedze ƒe nu siwo kɔin ƒe nɔlawo ƒe hamea kpɔa ɖa tẽ. Eya ta Zcash Labs le vevie menye abe subɔsubɔ ƒe nɛla ko ene o, ke boŋ abe habɔbɔ ƒe dodokpɔ le Zcash ecosystem ƒe ga ƒe nana kple dzidzi me hã.
+To co-marketing ƒe tsatsam ɖe eƒe kpekpeɖeŋu ƒe mɔnu me la, Zcash Labs ate ŋu anɔ dɔwɔm hã ne teknikal ɖoɖo ƒe akpa la wu vɔ. Habɔbɔa ate ŋu akpe ɖe projɛktsiwo ŋu woatso ɖoɖo ƒe akpa me ayi xɔxɔ ƒe akpa me.
 
 ---
 
-## Ŋgɔyiyi Ƒe Mɔwo
+## Kadodo Kple ZEC Coinholders
 
-Esi woɖe habɔbɔa fia ame sia ame la, Zcash Labs gblɔ be dɔwɔnu kple kadodo bubuwo le dɔ me, gake woɖe wo gbe haɖe o. Woɖoe be woaɖe nyatakaka tso dɔ sia ŋu ɖe eme vievie ne dɔwɔnu sia sia le dzadzraɖo be woaɖe eƒe nya gɔme.
+Le Zcash Labs ƒe mɔnu me la, habɔbɔa kple ZEC coinholders wɔnɔ teƒe vovovo. Zcash Labs tia be yeadi be yetsɔ kapital na projɛktsi aɖe hena afɔku si le eme, ke coinholders tia be nu siwo wodzɔ ɖe eme la dze be woatsɔ ga atrɔ na wo megbe.
 
-Le nutoɖoɖo ƒe akpa me la, Zcash Labs hã ɖoe be yeakaka subɔsubɔ siwo li la me to RPCs bubuwo ƒe nana. Le ga ƒe nana ƒe akpa me la, habɔbɔa dze egɔme kple ga ƒe kpekpeɖeŋu [grants] suewo, esi wòle kpɔm ale si kɔin ƒe nɔlawo ƒoa nu ɖe ga ƒe ɖeɖe megbe ƒe biabiawo ŋu.
+Mama vovototo sia na nudzɔdzɔ ate ŋu adze egɔme ne coinholders da asi ɖe eŋu gbã hafi o. Zcash Labs ate ŋu atsɔ eƒe ameŋu me kpɔkpɔwo awɔ tsitotsito, eye wòatsɔ eƒe kapital awɔ dɔa. Ne nu siwo wòate ŋu akpɔ ɖa li la, coinholders ƒe mɔ le be woakpɔ be dɔa na asixɔxɔ si sɔa.
 
-Ne mɔnu sia dze edzi la, Zcash Labs ate ŋu akaka ga si wotsɔa wɔa dɔ la me eye wòatsɔ afɔɖeɖe le dɔwɔnu gãwo alo kadodo gãwo me. Ŋgɔyiyi siawo ate ŋu akpɔ kpekpeɖeŋu na asiwo, dɔwɔƒe yeyewo, nutoɖoɖowo, kple subɔsubɔwo siwo zãa Zcash.
-
-Le **[August 2026](https://x.com/ZcashLabs/status/2087561557253267919?s=20)** me la, Zcash Labs gale eme ƒe dɔwɔwo ƒe gɔmedzedze ƒe akpa me ko, eyata dɔwɔnuwo, kadodowo, kple nutoɖoɖowo ƒe xexlẽme gale dzidzim.
+Le mɔ sia nu la, coinholders metia projɛktsi siwo Zcash Labs ate ŋu adze egɔme o. Wotia be dɔ si wowu la dze be woatrɔ ga na wo to ga ƒe kpekpeɖeŋu ƒe trɔtrɔ megbe ƒe mɔnu me.
 
 ---
 
-## Ame Ƒe Kadodo
+## Zcash Labs Ƒe Ɖokui Nɔnɔ
 
-Zcash Labs zãa **[zcashlabs.org](https://zcashlabs.org/)** abe eƒe nyatakaka ƒe aƒe gã ene be wòagblɔ eƒe subɔsubɔwo, ga ƒe nana ƒe mɔnu, dɔwɔnuwo, kple habɔbɔ ƒe ŋgɔyiyiwo ƒe nya. Nyatakaka si le eme geɖe tso eƒe ga ƒe nana ƒe mɔnu ŋu hã le axa si ŋu woŋlɔ tso ga ƒe nana ƒe mɔnu ŋu kple habɔbɔ ƒe gbeɖeɖe ƒe nyatiwo me.
+Zcash Labs gblɔ fia ame be enye **habɔbɔ si wɔa dɔ le eɖokui ŋu** eye wometsɔe kple **Zcash Foundation** ƒo ɖeka o. Zcash Labs wɔa ɖoɖo tso projɛktsi siwo wòakpe ɖe eŋu ŋu, eye ga siwo wozãa la le habɔbɔa ƒe dzikpɔkpɔ te.
 
-Zcash Labs hã zãa **[Zcash Community Forum](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)** be wòakpɔ nya kple hamea tso ale si habɔbɔa wɔa dɔ la ŋu. Gbeɖeɖe ƒe threadwo naa gɔmesese bubu tso ga ƒe kpekpeɖeŋu gbãtɔ ƒe lolome, ga ƒe ƒoɖoɖo, ga ƒe ɖeɖe megbe ƒe afɔɖeɖe, equity ƒe mɔnu, kple ɖoɖowo be woakaka dɔwo me ne mɔnu sia xɔ kpekpeɖeŋu la ŋu.
+Eya ta Zcash Labs menye komiti si maa ga si le Zcash Foundation ƒe asi me o. Kadodo kple nutoa ƒe ga ƒe kpekpeɖeŋu ƒe mɔnu la dzɔa le dɔa vɔ megbe, esi habɔbɔa ate ŋu abia coinholders be woatrɔ ga na ye megbe.
 
-Le social media dzi la, habɔbɔa zãa **[@ZcashLabs](https://x.com/zcashlabs)** konto le X dzi be wòaɖe ŋgɔyiyiwo, dɔwɔnuwo, ga ƒe nana ƒe mɔwo, kple ɖoɖo ƒe hiãhiã siwo wobia be wòle vevie na Zcash la gɔme.
-
----
-
-## Ƒome Ƒe Nuxɔxɔ
-
-**Zcash Labs nye habɔbɔ si tsitre le eɖokui ŋu, si le dɔ wɔm ɖe Zcash ƒe go-to-market ƒe mɔnu, kadodo, kple zãzã wɔnɔa ŋu.** Zcash Labs kpe ɖe asiwo, habɔbɔwo, mɔ̃ ƒe ɖoɖoŋlawo [developers], kple dɔwɔnu siwo tsitre le woɖokui ŋu ŋu be woazã Zcash ƒe teknolojia atso dɔwɔnuwo, subɔsubɔwo, kple nutoɖoɖowo siwo woate ŋu azã le xexeame wɔ.
-
-Zcash Labs ƒe mɔnu la ƒoa tekniki ƒe nunya kple ga ƒe nana ɖekae. Habɔbɔa ate ŋu akpe ɖe kadodowo ƒe ɖoɖo kple tutu ŋu, wòana nutoɖoɖo, wòakpɔ dɔwɔnu ƒe ŋgɔyiyi dzi, eye wòazã eɖokui ƒe ga akpe ɖe dɔa ŋu hafi wòaxɔ ga ƒe ɖeɖe megbe.
-
-Ne dɔwɔnu aɖe dea nu si le asixɔxɔ me la, Zcash Labs ate ŋu aɖo ga ƒe ɖeɖe ƒe biabia to Coinholder Directed Retroactive Grants ƒe mɔnu la dzi, kple 20 percent ƒe ga bubu si woɖe kpe ɖe edzi abe fetu na afɔɖeɖe kple dɔwɔwɔ ƒe ga zãzã ene. Ne womexɔ biabia la o la, ga ƒe afɔɖeɖe la nɔa Zcash Labs gbɔ.
-
-To mɔnu sia dzi la, Zcash Labs di be wòawɔ mɔ si tso hiãhiã alo susu aɖe me yi ɖe Zcash ƒe dɔwɔwɔ si wɔa dɔ blibo eye woate ŋu azãe la me la nadze tẽ.
+Ɖoɖo sia na Zcash Labs ate ŋu awɔ dɔ le eɖokui ŋu ne wòtia projɛktsiwo eye wòle mɔ yeyewo kpɔm, ke wògaxɔa ga ƒe nuɖoɖo tso ZEC ƒe holderwo gbɔ tso dɔ si wowu la ŋu.
 
 ---
 
-## Nudzodzro
+## Zcash Labs Ƒe Xɔasi Le Ecosystem Me
+
+Woate ŋu ase Zcash Labs ƒe dɔ me abe ga ƒe lẽ [bridge] si le Zcash ƒe teknolozi kple xɔxɔ ƒe hiahiãwo dome ene. Blockchain [gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu] projɛktsi geɖewo ƒe teknolozi sesẽ, gake womete ŋu kpɔ xɔxɔ si de teƒe gbogbo o, elabena integration ƒe glãwo li, teknikal kpekpeɖeŋu mekpe o, alo ga gbãtɔ ƒe nuɖoɖo meka ɖe eme o. Zcash Labs di be yeatsyɔ teƒe ma to consulting, dɔwɔwɔ, nudzraɖoɖo, kple ga ƒe kpekpeɖeŋu siwo wɔa dɔ kaba ƒe ƒoƒo me.
+
+Ne woƒe mɔnu la dzɔ la, Zcash Labs ate ŋu azu kpɔɖeŋu na ale si habɔbɔ si wɔa dɔ le eɖokui ŋu ate ŋu akɔ Zcash ƒe xɔxɔ ŋgɔ to dzidzedze siwo tsɔa coinholders ƒe nutoa ƒe kpɔkpɔ ɖe eŋu tẽ. Eya ta Zcash Labs xɔ asi menye abe dɔwɔƒe ko ene o, ke boŋ abe habɔbɔ ƒe dodokpɔ le Zcash ecosystem ƒe ga nana kple tsitsi me.
+
+---
+
+## Mɔ̃ Ƒe Ɖoɖoŋlɔla Ƒe Dɔwɔnu [Developer Tools]
+
+Zcash Labs hã ɖea open-source mɔ̃ ƒe ɖoɖoŋlɔla ƒe dɔwɔnuwɔwo ɖe **[GitHub](https://github.com/zcashlabs)** dzi. Esia kplɔa **zcash.js**, TypeScript/JavaScript SDK (kpɔ [Zcash JS Developer Guide](/guides/zcash-js)); **Thus Spoke Zakura**, Regtest ƒe nɔnɔme si woate ŋu atɔ ɖa, eye ɣaɣla dzesi ŋɔŋlɔ [node], light wallet server, ɖoɖowo ƒuƒopé [dashboard] kple ga suewo nanaƒe [faucet] le eme (kpɔ [Thus Spoke Zakura le Akash](/guides/thus-spoke-zakura-akash) dzi); kple **zcash-skills**, agent ƒe aɖaŋuwo ƒe ƒuƒo si naa AI coding agents nyanya yeyee tso Zcash ƒe protocol, libraries kple dɔwɔnuwo [tools] ŋu (kpɔ [Zcash Agent Skills](/guides/zcash-agent-skills)).
+
+---
+
+## Nudzɔdzɔ Ƒe Mɔwo
+
+Esi wofi habɔbɔa fia ame la, Zcash Labs gblɔ be projɛktsi kple integration bubuwo le dɔwɔm, gake womede gbeƒã wo haɖe o. Woɖoe be woaɖe nyatakaka tso dɔ sia ŋu ɖe go bɔbɔe ne projɛktsi sia kple sia ƒe gbeƒãɖeɖe ƒe ɣeyiɣi va.
+
+Le nudzraɖoɖo ƒe akpa me la, Zcash Labs ɖoe hã be yeakɔ dɔwɔƒe siwo li la to RPC bubuwo nana. Le ga nana ƒe akpa me la, habɔbɔa dzea egɔme kple ga ƒe kpekpeɖeŋu [grant] suewo, eye wòle kpɔm be aleke coinholders wɔa nu na ga ƒe trɔtrɔ megbe ƒe biawo.
+
+Ne mɔnu sia xɔ mɔ la, Zcash Labs ate ŋu akɔ kapital si wotsɔa dɔwɔm eye wòatsɔ afɔku akpe ɖe projɛktsi alo integration gãwo ŋu. Nudzɔdzɔ siawo ate ŋu akplɔ kpekpeɖeŋu na asitsalawo, startupwo, nudzraɖoɖo, kple dɔwɔƒe bubu siwo zãa Zcash.
+
+Le **[August 2026](https://x.com/ZcashLabs/status/2087561557253267919?s=20)** me la, Zcash Labs gale eƒe dɔwɔwɔ fia ame ƒe gɔmedzedze ƒe akpa me, eyata projɛktsi, integration, kple nudzraɖoɖo ƒe xexlẽme gale tsitsim.
+
+---
+
+## Ame Gbɔ Ƒe Nyaɖeɖe
+
+Zcash Labs zãa **[zcashlabs.org](https://zcashlabs.org/)** abe eƒe website vevi be wòatsɔ aɖe eƒe dɔwɔƒe, ga nana ƒe mɔnu, projɛktsiwo, kple habɔbɔ ƒe nudzɔdzɔwo me. Nyatakaka si le eme tsitotsito tso eƒe ga nana ƒe mɔnu ŋu hã le axa si wowɔ tɔxɛ na ga nana ƒe mɔnu kple habɔbɔ ƒe gbeƒãɖeɖe ƒe nuŋlɔwo me.
+
+Zcash Labs hã zãa **[Zcash Community Forum](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)** be wòakɔ nu kple nutoa tso ale si habɔbɔa wɔa dɔ ene ŋu. Gbeƒãɖeɖe ƒe threadwo naa nyatakaka bubu tso ga ƒe kpekpeɖeŋu gbãtɔwo ƒe lolome, ga ƒe underwriting, ga trɔtrɔ megbe ƒe afɔkuwo, equity ŋu ƒe mɔnu, kple ɖoɖowo be woakɔ dɔwɔwɔwo ne mɔnu la xɔ kpekpeɖeŋu.
+
+Le social media dzi la, habɔbɔa zãa **[@ZcashLabs](https://x.com/zcashlabs)** account le X dzi be wòade yeyewonyawo, projɛktsiwo, ga nana ƒe mɔnuwo, kple ɖoɖo ƒe hiahiãwo siwo wobu be wodze na Zcash ɖe go.
+
+---
+
+## Nuxlẽme
+
+**Zcash Labs nye habɔbɔ si wɔa dɔ le eɖokui ŋu, si dea dzeside Zcash ƒe go-to-market ƒe mɔnu, integration, kple nutoa me xɔxɔ ŋu.** Zcash Labs kpe ɖe asitsalawo, habɔbɔwo, mɔ̃ ƒe ɖoɖoŋlɔlawo, kple projɛktsi siwo wɔa dɔ le woɖokui ŋu ŋu be woazã Zcash ƒe teknolozi atu nuƒoƒo, dɔwɔƒe, kple nudzraɖoɖo siwo ate ŋu azã le nutoa me.
+
+Zcash Labs ƒe mɔnu ƒoa teknikal aɖaŋu kple ga nana ƒo ɖeka. Habɔbɔa ate ŋu akpe ɖe integrationwo ƒe tata kple tutu ŋu, ana nudzraɖoɖo, kpɔ nuƒoƒo ƒe ɖoɖo dzi, eye wòatsɔ eɖokui ƒe kapital akpe ɖe dɔa ŋu hafi wòaxɔ ga trɔtrɔ megbe.
+
+Ne projɛktsi aɖe wɔ nu si xɔ asi la, Zcash Labs ate ŋu abia ga ƒe trɔtrɔ to Coinholder Directed Retroactive Grants ƒe mɔnu me, eye wotsɔ 20 percent kpe ɖe eŋu abe afɔku kple dɔwɔwɔ ƒe fifiwo ƒe fetu ene. Ne wobu bia la gbɔ o la, ga ƒe afɔku la anɔ Zcash Labs ƒe asi.
+
+To mɔnu sia me la, Zcash Labs di be yeawɔ mɔ si le tẽ wu tso hiahiã alo susu aɖe me va se ɖe Zcash ƒe dɔwɔwɔ si wɔa dɔ blibo eye woate ŋu azã.
+
+---
+
+## Nyaƒoƒowo
 
 [Zcash Labs](https://zcashlabs.org/)
 
-[Gbeɖeɖe tso Zcash Labs ŋu: Zcash Go-to-Market ƒe Hɔ̃](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)
+[Zcash Labs ƒe Gbeƒãɖeɖe: Zcash Go-to-Market Company](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)
 
 [Zcash Labs le X dzi](https://x.com/zcashlabs)
 

@@ -130,7 +130,7 @@ grpcurl -plaintext -d '{}' 127.0.0.1:19067 cash.z.wallet.sdk.rpc.CompactTxStream
 
 * [Zinder GitHub 仓库](https://github.com/ZcashFoundation/zinder)
 * [Zinder 版本发布](https://github.com/ZcashFoundation/zinder/releases) 和 [变更日志](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [什么是 Zinder，什么不是](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [在虚拟机上部署](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) 和 [钱包服务镜像](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)运行手册
+* [Zinder 的工作原理](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [部署 Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) 和 [在虚拟机上部署](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **最后更新：** 2026 年 11 月

@@ -118,3 +118,12 @@ ___
 
 - Sito web: https://zcashto.cash/
 - Descrizione: Conversione non-custodial da ZEC a valuta fiat tramite Peer. Invia ZEC schermati e ricevi pagamenti in app di pagamento quotidiane come Venmo, Cash App, Revolut, Zelle, Chime e Monzo in oltre 100 aree geografiche. Non è richiesto alcun account CEX; l'escrow si completa dopo la prova del pagamento in valuta fiat.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Sito web: https://unpair.xyz
+- Descrizione: Scambia qualsiasi asset con un altro attraverso la pool schermata di Zcash. Scegli chi detiene ZEC tra i due passaggi: un portafoglio monouso nel tuo browser, il server di Unpair oppure il tuo portafoglio Zcash. Nessun account. Open source.

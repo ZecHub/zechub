@@ -1,24 +1,24 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Custodial_Exchanges.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
 </a>
 
-# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   Exchanges custodios [Custodial Exchanges]
+# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Texto alternativo" width="50"/>   Exchanges en custodia
 
-Ironwood es el pool blindado [shielded pool] que llegó con la actualización de red [network upgrade] de julio de 2026. Los exchanges que solo manejan direcciones t transparentes [transparent t-addresses] nunca interactúan con él, por lo que se marcan como no aplicable. Cuando un exchange sí maneja direcciones blindadas pero no ha indicado qué pool utiliza, la línea lo indica en lugar de hacer suposiciones.
+Ironwood es el pool blindado que llegó con la actualización de red de julio de 2026. Los exchanges que solo manejan direcciones t transparentes nunca interactúan con él, por lo que se indican como no aplicables. Cuando un exchange sí admite direcciones blindadas, pero no ha especificado qué pool usa, se indica así en lugar de hacer suposiciones.
 
 ---
 
 ### [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 
 <a href="https://altquick.com/market/zcash-bitcoin/">
-    <img src="/content-images/_unavailable.svg" alt="Logo de AltQuick" width="200" height="100"/>
+    <img src="/content-images/_unavailable.svg" alt="AltQuick Logo" width="200" height="100"/>
 </a>
 
 - Sitio web: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - Pares: ZEC/BTC
-- Admite: Transparente
-- Tiempo de depósito: Unos 30 minutos (24 confirmaciones)
-- Ironwood: No aplica, solo direcciones transparentes
+- Compatibilidad: Transparent
+- Tiempo de depósito: Unos 10 minutos (24 confirmaciones)
+- Ironwood: No aplicable, solo direcciones transparentes
 ___
 
 ### [Backpack](https://backpack.exchange)
@@ -29,7 +29,7 @@ ___
 
 - Sitio web: [Backpack](https://backpack.exchange)
 - Pares: ZEC/USDC | ZEC-PERP
-- Admite: Depósitos y retiros habilitados. Tipos de dirección no especificados
+- Compatibilidad: Depósitos y retiros habilitados. No se especifican los tipos de dirección
 - Tiempo de depósito: No especificado
 - Ironwood: No especificado
 ___
@@ -41,9 +41,9 @@ ___
 </a>
 
 - Sitio web: [Binance](https://binance.com)
-- Pares: TODOS/ZEC
-- Admite: Transparente [Transparent] (depósito a dirección TEX)
-- Tiempo de depósito: 20 minutos
+- Pares: ALL/ZEC
+- Compatibilidad: Transparent (depósitos en direcciones TEX)
+- Tiempo de depósito: 10 minutos
 - Ironwood: No aplicable, solo direcciones transparentes
 ___
 
@@ -55,7 +55,7 @@ ___
 
 - Sitio web: [BitcoinVN](https://bitcoinvn.io)
 - Pares: BTC/ZEC, ETH/ZEC, USDT/ZEC, XMR/ZEC, LTC/ZEC, DASH/ZEC
-- Admite: Transparente | Blindado (depósito y retiro a dirección z)
+- Compatibilidad: Transparent | Blindado (depósitos y retiros en direcciones z)
 - Tiempo de depósito: Instantáneo (swap sin custodia)
 - Ironwood: No especificado
 ___
@@ -67,9 +67,9 @@ ___
 </a>
 
 - Sitio web: [Bitfinex](https://bitfinex.com)
-- Pares: TODOS/ZEC
-- Admite: Transparente
-- Tiempo de depósito: 25 minutos 
+- Pares: ALL/ZEC
+- Compatibilidad: Transparent
+- Tiempo de depósito: 9 minutos
 - Ironwood: No aplicable, solo direcciones transparentes
 ___
 
@@ -80,23 +80,23 @@ ___
 </a>
 
 - Sitio web: [Coinbase](https://coinbase.com)
-- Pares: TODOS/ZEC
-- Admite: Transparente
-- Tiempo de depósito: 150 minutos
+- Pares: ALL/ZEC
+- Compatibilidad: Transparent
+- Tiempo de depósito: 26 minutos
 - Ironwood: No aplicable, solo direcciones transparentes
 ___
 
  ### [Gemini](https://gemini.com)
 
 <a href="https://gemini.com">
-    <img src="/content-images/Gemini-Symbol-ddd31ee98b.webp" alt="Gemini Logo de exchange custodio" width="200" height="100"/>
+    <img src="/content-images/Gemini-Symbol-ddd31ee98b.webp" alt="Gemini Logotipo de exchange en custodia" width="200" height="100"/>
 </a>
 
 - Sitio web: [Gemini](https://gemini.com)
-- Pares: TODOS/ZEC
-- Admite: Retiros transparentes | blindados y unificados, Orchard desde noviembre de 2025
-- Tiempo de depósito: 50 minutos 
-- Ironwood: Retiros blindados admitidos, pool no especificado
+- Pares: ALL/ZEC
+- Compatibilidad: Transparent | Retiros blindados y unificados; Orchard desde noviembre de 2025
+- Tiempo de depósito: 10 minutos
+- Ironwood: Se admiten retiros blindados, pero no se especifica el pool
 ___
 
 ### [HTX](https://www.htx.com)
@@ -105,13 +105,12 @@ ___
     <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Logo" width="200" height="100"/>
 </a>
 
-- Sitio web: [HTX](https://www.htx.com) (anteriormente Huobi)
-- Pares: TODOS/ZEC
-- Admite: Transparente
-- Estado: ZEC depósitos y retiros suspendidos actualmente (según la API pública de HTX, noviembre de 2026); el trading al contado sigue apareciendo
-- Tiempo de depósito: 35 minutos 
+- Sitio web: [HTX](https://www.htx.com) (antes Huobi)
+- Pares: ALL/ZEC
+- Compatibilidad: Transparent
+- Estado: ZEC Los depósitos y retiros están suspendidos actualmente (según la API pública de HTX, noviembre de 2026); el trading al contado sigue apareciendo en la lista
+- Tiempo de depósito: 12 minutos
 - Ironwood: No aplicable, solo direcciones transparentes
-
 ___
 
 ### [Kraken](https://kraken.com)
@@ -121,9 +120,9 @@ ___
 </a>
 
 - Sitio web: [Kraken](https://kraken.com)
-- Pares: TODOS/ZEC
-- Admite: Transparente
-- Tiempo de depósito: 60 minutos
+- Pares: ALL/ZEC
+- Compatibilidad: Transparent
+- Tiempo de depósito: 21 minutos
 - Ironwood: No aplicable, solo direcciones transparentes
 ___
 
@@ -134,22 +133,22 @@ ___
 </a>
 
 - Sitio web: [KuCoin](https://kucoin.com)
-- Pares: TODOS/ZEC
-- Admite: Transparente
-- Tiempo de depósito: 20 minutos 
+- Pares: ALL/ZEC
+- Compatibilidad: Transparent
+- Tiempo de depósito: 7 minutos
 - Ironwood: No aplicable, solo direcciones transparentes
 ___
 
-## [OKX (anteriormente OKEx)](https://www.okx.com)
+## [OKX (antes OKEx)](https://www.okx.com)
 
 <a href="https://www.okx.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (mostrado bajo su anterior marca OKEx)" width="200" height="100"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logotipo (mostrado con la marca que usaba anteriormente, OKEx)" width="200" height="100"/>
 </a>
 
 - Sitio web: [OKX](https://www.okx.com)
-- Pares: TODOS/ZEC
-- Admite: Transparente
-- Tiempo de depósito: 25 minutos 
+- Pares: ALL/ZEC
+- Compatibilidad: Transparent
+- Tiempo de depósito: 9 minutos
 - Ironwood: No aplicable, solo direcciones transparentes
 ___
 
@@ -161,7 +160,7 @@ ___
 
 - Sitio web: [Robinhood](https://robinhood.com)
 - Pares: USD/ZEC | EUR/ZEC
-- Admite: Retiros únicamente a direcciones t transparentes. No se admiten depósitos de ZEC
-- Tiempo de depósito: Depósitos no admitidos
+- Compatibilidad: Retiros solo a direcciones t transparentes. No se admiten depósitos de ZEC
+- Tiempo de depósito: No se admiten depósitos
 - Ironwood: No aplicable, solo direcciones transparentes
 ___

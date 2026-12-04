@@ -118,3 +118,12 @@ ___
 
 - 웹사이트: https://zcashto.cash/
 - 설명: Peer를 통한 비수탁형 ZEC-법정화폐 현금화 서비스입니다. 거래정보 보호 ZEC을 보내고 Venmo, Cash App, Revolut, Zelle, Chime 및 Monzo와 같은 일상 결제 앱으로 100개가 넘는 지역에서 대금을 받을 수 있습니다. 중앙화 거래소 계정이 필요하지 않으며, 법정화폐 결제 증명이 확인되면 에스크로가 완료됩니다.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- 웹사이트: https://unpair.xyz
+- 설명: Zcash의 거래정보 보호 구역을 통해 어떤 자산(asset)이든 다른 자산으로 스왑(swap)하세요. 두 홉(hop) 사이에서 ZEC을 보관할 주체를 선택하세요: 브라우저의 일회용 지갑, Unpair의 서버 또는 자신의 Zcash 지갑입니다. 계정(account)이 필요 없습니다. 오픈 소스(open source)입니다.

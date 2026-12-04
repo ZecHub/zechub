@@ -128,9 +128,9 @@ Laut dem Runbook für den Wallet-Betrieb:
 
 ## Wo erfahre ich mehr?
 
-* [Zinder-Repository](https://github.com/ZcashFoundation/zinder) von GitHub
+* [Zinder-Repository von GitHub](https://github.com/ZcashFoundation/zinder)
 * [Zinder-Releases](https://github.com/ZcashFoundation/zinder/releases) und [Änderungsprotokoll](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Was Zinder ist und was nicht](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [Bereitstellung auf einer VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) und Runbooks für [-Images zur Bereitstellung von Wallets](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Wie Zinder funktioniert](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Bereitstellung von Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) und [Bereitstellung auf einer VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Zuletzt aktualisiert:** November 2026
