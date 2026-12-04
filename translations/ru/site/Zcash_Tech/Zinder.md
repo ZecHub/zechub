@@ -124,7 +124,7 @@ grpcurl -plaintext -d '{}' 127.0.0.1:19067 cash.z.wallet.sdk.rpc.CompactTxStream
 * [Zaino](/zcash-tech/zaino) — индексатор Zingo Labs Rust
 * [Сравнение индексаторов: Zaino и Ztreamer](/zcash-tech/indexer-benchmark-zaino-vs-ztreamer)
 * [Стек Z3](/zcash-tech/z3-stack) — Zebra + Zallet, конфигурация узла, используемая в руководстве по быстрому запуску Zinder
-* [Zebra Полный узел](/zcash-tech/zebra-full-node) и узел [Zakura](/zcash-tech/zakura-node) — два узла, сертифицированных Zinder
+* [Полный узел Zebra](/zcash-tech/zebra-full-node) и узел [Zakura](/zcash-tech/zakura-node) — два узла, сертифицированных Zinder
 
 ## Где узнать больше?
 

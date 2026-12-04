@@ -105,7 +105,7 @@ Sapling последовало за Overwinter — обновлением июн
 - [Защищённые пулы](../using-zcash/shielded-pools)
 - [Ключи просмотра](../zcash-tech/viewing-keys)
 - [zk-SNARKs](../zcash-tech/zk-snarks)
-- [Zcash Обновления сети](../start-here/network-upgrades)
+- [Обновления сети Zcash](../start-here/network-upgrades)
 - [Кошельки](../using-zcash/wallets)
 - [Electric Coin Company](../zcash-organizations/electric-coin-company)
 

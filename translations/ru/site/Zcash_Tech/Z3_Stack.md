@@ -212,7 +212,7 @@ docker compose --env-file .env.mainnet --profile monitoring up -d
 
 ## Связанные страницы
 
-* [Zebra Полный узел](/zcash-tech/zebra-full-node) — узел консенсуса, который использует Z3
+* [Полный узел Zebra](/zcash-tech/zebra-full-node) — узел консенсуса, который использует Z3
 * [Zaino](/zcash-tech/zaino) — необязательный профиль индексатора
 * [Полные узлы](/zcash-tech/full-nodes) — Zebra, Zakura и выведенный из эксплуатации zcashd
 * [Узлы лёгких кошельков](/zcash-tech/lightwallet-nodes) — с чем взаимодействуют лёгкие клиенты

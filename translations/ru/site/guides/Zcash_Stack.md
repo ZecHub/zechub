@@ -126,7 +126,7 @@ docker compose logs --follow
 ## Связанные страницы
 
 - [Zcash Узлы Lightwallet](/zcash-tech/lightwallet-nodes): какие данные видны серверу лёгкого кошелька, а какие нет, и список публичных серверов.
-- [Zebra Полный узел](/zcash-tech/zebra-full-node): узел-валидатор, который запускается в этом стеке.
+- [Полный узел Zebra](/zcash-tech/zebra-full-node): узел-валидатор, который запускается в этом стеке.
 - [Zakura Узел](/zcash-tech/zakura-node): форк Zebra, который может запускать чарт.
 - [Zaino](/zcash-tech/zaino): индексатор Rust.
 - [zecd](/zcash-tech/zecd): сервер кошелька, который можно добавить с помощью чарта.

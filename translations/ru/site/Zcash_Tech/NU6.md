@@ -122,7 +122,7 @@ NU6 создало блокировку отложенного фонда раз
 
 ### См. также
 
-[Zcash Обновления сети](../start-here/network-upgrades)
+[Обновления сети Zcash](../start-here/network-upgrades)
 
 [Фонд развития](../start-here/development-fund)
 

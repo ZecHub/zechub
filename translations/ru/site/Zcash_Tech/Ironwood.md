@@ -119,7 +119,7 @@ NU6.2 защитил схему Orchard для всех новых транза�
 
 ### См. также
 
-[Zcash Обновления сети](../start-here/network-upgrades)
+[Обновления сети Zcash](../start-here/network-upgrades)
 
 [Защищённые пулы](../using-zcash/shielded-pools)
 

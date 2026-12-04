@@ -105,7 +105,7 @@ Sprout — первоначальный запуск Zcash, а не более �
 
 [zk-SNARKs](../zcash-tech/zk-snarks)
 
-[Zcash Обновления сети](../start-here/network-upgrades)
+[Обновления сети Zcash](../start-here/network-upgrades)
 
 [Что такое ZEC и Zcash](../start-here/what-is-zec-and-zcash)
 

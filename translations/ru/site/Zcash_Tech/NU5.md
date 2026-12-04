@@ -127,7 +127,7 @@ Orchard основан на доказательной системе Halo 2, к
 
 ### См. также
 
-[Zcash Обновления сети](../start-here/network-upgrades)
+[Обновления сети Zcash](../start-here/network-upgrades)
 
 [Защищённые пулы](../using-zcash/shielded-pools)
 

@@ -106,7 +106,7 @@ Blossom позволило блокам Zcash появляться пример�
 
 ### См. также
 
-[Zcash Обновления сети](../start-here/network-upgrades)
+[Обновления сети Zcash](../start-here/network-upgrades)
 
 [Zcash Денежная политика](../start-here/zcash-monetary-policy)
 
