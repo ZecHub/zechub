@@ -43,10 +43,12 @@ You will need to intall 3 things for this to work correctly. I also recommend sc
 ```
 git clone https://github.com/ZcashFoundation/zebra.git
 cd zebra
-cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
+cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.2.0 zebrad
 ```
 
-Use Zebra 7.0.0 or newer: NU7 activated on Mainnet at block 3,543,405, and older `zebrad` versions can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
+Use Zebra 7.0.0 or newer (7.2.0 also fixes three peer denial-of-service issues): NU7 activated on Mainnet at block 3,543,405, and older `zebrad` versions can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
+
+Every Zebra release stops itself on Mainnet at an end-of-support height: 7.2.0 (1 December 2026) halts after block 3,684,728, around 17 December 2026, and 7.1.0 around 10 December. Before following this guide, take the newest tag from [Zebra's releases](https://github.com/ZcashFoundation/zebra/releases), and upgrade again before your release's height: zebrad logs "Zebra release is supported until block N" every hour.
 
  
 *optional* (create a screen session for zebrad)
