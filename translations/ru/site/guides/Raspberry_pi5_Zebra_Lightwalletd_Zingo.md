@@ -4,13 +4,13 @@
 
 # RPi5 Zebra lightwalletd с Zingo
 
-## Видеоруководство
+## Видеоинструкция
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/FfH5jiX8pT0"
-    title="Использование узла Zcash Zebra с lightwalletd: РУКОВОДСТВО"
+    title="Использование узла Zcash Zebra с lightwalletd: ИНСТРУКЦИЯ"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -25,13 +25,13 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 sudo apt install libclang-dev clang pkg-config openssl protobuf-compiler npm
 ```
 
-## Сборка Zebra
+## Компиляция Zebra
 
-[GitHub Zebra](https://github.com/ZcashFoundation/zebra)
+[Zebra GitHub](https://github.com/ZcashFoundation/zebra)
 
 * `time cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad`
 
-Используйте Zebra версии 7.0.0 или новее. NU7 активирован в Mainnet на блоке 3,543,405, и более старые версии `zebrad` не могут следовать цепочке выше этого блока ([примечания к выпуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Для Zebra 7 требуется Rust версии 1.91 или новее (`rustup update`).
+Используйте Zebra 7.0.0 или новее. NU7 активировали в Mainnet на блоке 3,543,405, а более старые версии `zebrad` не могут следовать за цепочкой выше этой высоты ([примечания к выпуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Для Zebra 7 требуется Rust 1.91 или новее (`rustup update`).
 
 ## Настройка zebrad.toml
 
@@ -45,7 +45,7 @@ sudo apt install libclang-dev clang pkg-config openssl protobuf-compiler npm
 
 * `zebrad start`
 
-## Сборка lightwalletd
+## Компиляция lightwalletd
 
 * установите go
 
@@ -67,7 +67,7 @@ export PATH=$PATH:~/go/bin
 
 ## Синхронизация lightwalletd
 
-* обратите внимание на изменение `data-dir`
+* обратите внимание на изменение data-dir
 
   `lightwalletd --zcash-conf-path ~/.config/zcash.conf --data-dir /media/zebra5/zebra/.cache/lightwalletd --log-file /dev/stdout --no-tls-very-insecure`
 
@@ -80,7 +80,7 @@ export PATH=$PATH:~/go/bin
  sudo apt update
  sudo apt install nodejs
 ```
-Если у вас возникнут ошибки, [здесь](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04) описаны альтернативные способы установки NodeJS.
+Если возникнут ошибки, [здесь](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-22-04) приведены альтернативные способы установки NodeJS.
 
 ## Установка Yarn
 
@@ -100,8 +100,8 @@ yarn dist:linux
 
 ## Запуск Zingo-PC
 
-* Можно использовать appimage или бинарный файл в распакованной папке
-* Наслаждайтесь! :)
+* Можно использовать appimage или бинарный файл из распакованной папки
+* Приятного пользования! :)
 
 # Источники
 

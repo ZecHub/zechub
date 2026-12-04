@@ -1,45 +1,143 @@
-#
-# "OPSEC" (operational security) and "DVPN" (decentralized VPN) are generic
-# "Unsigned" is part of a paper title in link text ("256-bit Unsigned
-# --- 2026-10-14, clearing the brand holds and the brand-drift findings ---------
-# 2026-11-17.
-# Akash's web app, but the wiki uses "console" as an ordinary word far more
-# Crosslink_Protocol; the concept renders descriptively in translations.
-# From the quoted "Feature Net" on Crosslink_Protocol; the full name is
-# Integers"); "Evolution" alone is Dash's chain only after "Dash", and the
-# Left unprotected by decision: Japanese, Korean and Chinese pages write it in
-# Like Bitcoin, left unprotected: Japanese and Korean pages write it in the
-# NOT a brand that engines must keep verbatim, and say why.
 # Names scripts/brand-candidates.mjs must not propose for protected-terms.json.
-# Names the detector flags on Privacy_Tools/GrapheneOS.md, Privacy_Tools/Tor_and_I2P.md
+#
 # One name per line, matched case-insensitively. "#" starts a comment at the
-# Ordinary English word, capitalised only in a document title (IRS Publication 1771).
-# Ordinary English word; the names that contain it (Electric Coin Company, Coin Metrics) are protected whole.
-# Ordinary words the detector flags on Research/FROST_and_Viewing_Keys_Zcash_Dash_Interop.md:
-# Part of the ZIP 233 title "Network Sustainability Mechanism"; an ordinary
-# Rust "crate", not a product name.
-# The community, not an organisation: the wiki writes it in prose ("ask the
-# The generic crypto-press word; the site name "Altcoin Buzz" is protected.
-# The generic term, lowercase "address" (Glossary heading). Translations use the
-# The historical-adjective half of "Byzantine Fault Tolerance" on
-# The maths word, and part of the product name "Hydrex Integral" (Hydrex is
-# Zcash Community") and translations rightly localise "Community". Only the
-# and Zcash_Tech/Halo.md (standardized 2026-10-21), decided 2026-10-22:
-# crates.io link text in Community_Projects (Ztreamer indexer); an ordinary
-# decision on 2026-09-24.
-# full name "Dash Evolution" is protected. Decided 2026-10-11.
-# grants body, "Zcash Community Grants", is protected. Left unprotected by
-# is protected. 2026-10-13.
-# its glossary. Listed 2026-10-23 so the brand hold stops waiting for it.
-# local term (it: indirizzo unificato); only the capitalised name "Unified Address"
-# often; "MicroSD" is the card format (mostly written "microSD"). Decided
-# protected). 2026-10-14.
-# protected, and a bare capitalised "Net" is not a name.
 # start of a line or after a space. Add a name here only after deciding it is
-# terms, not brands; translations may localise them.
-# the usual local script (ビットコイン, 비트코인, 比特币), and each language follows
-# usual local script (イーサリアム, 이더리움).
+# NOT a brand that engines must keep verbatim, and say why.
+
+# The community, not an organisation: the wiki writes it in prose ("ask the
+# Zcash Community") and translations rightly localise "Community". Only the
+# grants body, "Zcash Community Grants", is protected. Left unprotected by
+# decision on 2026-09-24.
+Zcash Community
+
+# Ordinary words the detector flags on Research/FROST_and_Viewing_Keys_Zcash_Dash_Interop.md:
+# "Unsigned" is part of a paper title in link text ("256-bit Unsigned
+# Integers"); "Evolution" alone is Dash's chain only after "Dash", and the
+# full name "Dash Evolution" is protected. Decided 2026-10-11.
+Unsigned
+Evolution
+
+# Part of the ZIP 233 title "Network Sustainability Mechanism"; an ordinary
 # word that translations render with the mechanism's description. 2026-10-13.
+Sustainability
+
+# The generic term, lowercase "address" (Glossary heading). Translations use the
+# local term (it: indirizzo unificato); only the capitalised name "Unified Address"
+# is protected. 2026-10-13.
+Unified address
+
+# --- 2026-10-14, clearing the brand holds and the brand-drift findings ---------
+# crates.io link text in Community_Projects (Ztreamer indexer); an ordinary
+# Rust "crate", not a product name.
+Crate
+# The maths word, and part of the product name "Hydrex Integral" (Hydrex is
+# protected). 2026-10-14.
+Integral
+# The generic crypto-press word; the site name "Altcoin Buzz" is protected.
+Altcoin
+# From the quoted "Feature Net" on Crosslink_Protocol; the full name is
+# protected, and a bare capitalised "Net" is not a name.
+Net
+# The historical-adjective half of "Byzantine Fault Tolerance" on
+# Crosslink_Protocol; the concept renders descriptively in translations.
+Byzantine
+
+# Names the detector flags on Privacy_Tools/GrapheneOS.md, Privacy_Tools/Tor_and_I2P.md
+# and Zcash_Tech/Halo.md (standardized 2026-10-21), decided 2026-10-22:
+# "OPSEC" (operational security) and "DVPN" (decentralized VPN) are generic
+# terms, not brands; translations may localise them.
+OPSEC
+DVPN
+# Left unprotected by decision: Japanese, Korean and Chinese pages write it in
+# the usual local script (ビットコイン, 비트코인, 比特币), and each language follows
+# its glossary. Listed 2026-10-23 so the brand hold stops waiting for it.
+Bitcoin
+# Like Bitcoin, left unprotected: Japanese and Korean pages write it in the
+# usual local script (イーサリアム, 이더리움).
+Ethereum
+# Ordinary English word, capitalised only in a document title (IRS Publication 1771).
+Charitable
+# Ordinary English word; the names that contain it (Electric Coin Company, Coin Metrics) are protected whole.
+Coin
+
+# Akash's web app, but the wiki uses "console" as an ordinary word far more
+# often; "MicroSD" is the card format (mostly written "microSD"). Decided
+# 2026-11-17.
+Console
+MicroSD
+Time
+AdjyLeak
+Advisories
+AlwaysOnTime
+Anabelle
+AnnaRRose
+Asgardex
+Attribution-ShareAlike
+Axum
+Blaze
+Bob
+Brasil
+Brazilian
+Brazilians
+Chelsea
+Chidi
+Club
+Color
+CYZE
+Dev
+Directors
+EDVE
+Espanol
+FeliZidad
+GorBrit
+Grants
+Guille
+GuilleAngeris
+Hornby
+Impermanent
+Inter
+InternalH
+IOPs
+Juan
+Karin
+Lean
+Light Shield
+LiveZEC
+Marta
+Maximalist
+Maximalism
+Merge
+Michae2xl
+MonteZcret
+Morros
+Nightcafe Creator
+Ojha
+Olaboye
+Pandya
+Papamanthou
+Playlist
+Pretty Good
+RobmarEscool
+Sean
+Senior
+Sheila
+Sub-500ms
+Taylor
+Valenzuela
+Vozes
+Washington
+Waterloo
+Western
+Westrich
+Xcelencia
+Zcasher
+ZcashEsp
+ZcashMe
+Zero to
+ZookoEnZcast
+
+# --- Hausa pilot (PR #2942): ordinary English words and random IDs surfaced by the
+# candidate detector on the 10 Start_Here pages, reviewed with @mamudiinsi. -----------
 AK7keWFaK
 APIs
 ASLFF28ePj7P5TvtMG
@@ -50,7 +148,6 @@ After
 Agent
 All
 Alongside
-Altcoin
 And
 Another
 Anti-inflationary
@@ -63,7 +160,6 @@ Bank
 Based
 Basics
 Bench
-Bitcoin
 Bitcoin's
 Block
 Book
@@ -75,36 +171,29 @@ Built
 But
 Buy
 Buying
-Byzantine
 CEO
 Case
 Cases
 Cash
 Celebs
-Charitable
 Check
 Choose
 Client
-Coin
 Common
 Community
 Company
 Compare
 Consensus
-Console
 Contribute
 Contributor
 Contributors
 Court
-Crate
 Create
 Cryptographic
 DAO
-DVPN
 Dates
 December
 Deferred
-Dev
 Developer
 Development
 Digest
@@ -123,9 +212,7 @@ Encodings
 Encrypted
 England
 English
-Ethereum
 Every
-Evolution
 Exchanges
 Explained
 Fatal
@@ -149,7 +236,6 @@ General
 Getting
 Global
 Got
-Grants
 Great
 Group
 Guide
@@ -164,7 +250,6 @@ Holding
 How
 IIRRZ17Q74
 Instantly
-Integral
 It's
 Its
 J1Nr1VL5dGU
@@ -199,7 +284,6 @@ Mechanism
 Media
 Memo
 Messaging
-MicroSD
 Mobile
 Model
 Money
@@ -207,7 +291,6 @@ More
 Most
 NSM
 Name
-Net
 Network
 New
 Newcomers
@@ -216,7 +299,6 @@ Nobody
 Nodes
 Nothing
 November
-OPSEC
 October
 Once
 One
@@ -279,7 +361,6 @@ Store
 Strangers
 Sun
 Surveillance
-Sustainability
 Teams
 Testnet
 That
@@ -290,7 +371,6 @@ There's
 They
 This
 Threat
-Time
 Timeline
 Tips
 Today
@@ -306,9 +386,7 @@ USTREAS
 UTC
 Understand
 Understanding
-Unified address
 Unlike
-Unsigned
 Upgrade
 Upgrades
 Use
@@ -339,7 +417,6 @@ YDTyV39a4
 You
 Z-Z
 ZIPs
-Zcash Community
 Zcash's
 Zcash-logo-1-26747e0dd3
 ZecHub's

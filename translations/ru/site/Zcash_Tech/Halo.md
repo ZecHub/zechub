@@ -132,7 +132,7 @@ Electric Coin Company заключила соглашение с Protocol Labs, 
 - [Halo (научная статья)](https://eprint.iacr.org/2019/1021.pdf) — исходная публикация
 - [Ironwood](/zcash-tech/ironwood) и [Турникет](/zcash-tech/the-turnstile) — как экранированные пулы мигрируют при выводе старых из эксплуатации
 - [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — расширение, которому полезны рекурсивные доказательства
-- [Zebra Полный узел](/zcash-tech/zebra-full-node) — реализация узла, проверяющая доказательства в цепочке
+- [Полный узел Zebra](/zcash-tech/zebra-full-node) — реализация узла, проверяющая доказательства в цепочке
 
 ## Дополнительное изучение
 

@@ -2,32 +2,32 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
-# Помогите развивать ZecHub 
+# Помогите создать ZecHub 
 
-Если вы являетесь участником сообщества Zcash и хотите внести вклад в развитие ZecHub, есть несколько особенно полезных способов помочь.
+Если вы участник сообщества Zcash и хотите помочь создать ZecHub, вот несколько способов внести большой вклад.
 
-Отбирайте ссылки для новостной рассылки и добавляйте их на GitHub-страницу рассылки: -> [Нажмите здесь, чтобы увидеть инструкции](https://github.com/ZecHub/zechub/blob/main/site/contribute/ZecWeekly_Newsletter.md)
+Подбирайте ссылки для дайджеста и добавляйте их на страницу дайджеста GitHub: -> [Нажмите здесь, чтобы узнать, как это сделать](https://github.com/ZecHub/zechub/blob/main/site/contribute/ZecWeekly_Newsletter.md)
 
-Проверяйте факты в документации wiki, предлагайте правки и новые страницы в GitHub
+Проверяйте факты в документации вики, предлагайте правки и новые страницы в GitHub
 
-Создавайте видеоконтент в следующих категориях:
+Создавайте видеоматериалы в следующих категориях:
 ```
 * Zcash explainer videos
 * Zcash wallet guide/tutorials
 * Third-party application demos
 ```
 
-Создавайте дизайн-материалы, такие как постеры/графика/анимации, для экосистемы Zcash и Privacy 
+Создавайте такие материалы, как плакаты, графику и анимацию, для экосистемы Zcash и приватности
 
-Переводите любые из существующих страниц wiki.
+Переводите любые существующие страницы вики.
 
 Сообщайте об ошибках
 
 ### Вознаграждения
 
-Суммы не фиксируются в ZEC. Используйте [политику определения размеров вознаграждений](https://bounties.zechub.wiki/docs/bounty-amounts): выберите диапазон в USD для соответствующего вида работ, конвертируйте по спотовому курсу и укажите ZEC на доске. Эта политика является источником истины.
+Суммы в ZEC не фиксированы. Используйте [политику размеров вознаграждений](https://bounties.zechub.wiki/docs/bounty-amounts): выберите интервал в долларах США для соответствующего объёма работы, пересчитайте сумму по текущему курсу и укажите ZEC на доске. Эта политика является первоисточником.
 
-Рабочий процесс участников и виды работ: [Участие в ZecHub](https://zechub.wiki/contribute/contributing-guide).
+Порядок работы участников и типы задач: [Вклад в ZecHub](https://zechub.wiki/contribute/contributing-guide).
 
 Обзор платформы:
 
@@ -35,14 +35,14 @@
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="Объяснение ZecBounties | Зарабатывайте ZEC, внося вклад"
+    title="ZecBounties: объяснение | Зарабатывайте ZEC, внося вклад"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-Мы публикуем открытые задачи в [ZEC Bounties](https://bounties.zechub.wiki/). Там же можно предлагать вознаграждения. Слияние PR не означает, что вознаграждение одобрено или выплачено.
+Мы публикуем открытые задачи на [ZEC Bounties](https://bounties.zechub.wiki/). Там же можно предлагать вознаграждения. Слияние PR не означает, что вознаграждение одобрено или выплачено.
 
 ![zecbounties](/content-images/0e4f5109-c0c9-4a0a-8d71-8172e36b9726-1a94469edf.webp)
 
@@ -50,15 +50,17 @@
 
 [ZEC Bounties](https://bounties.zechub.wiki/)
 
-[GitHub Issues ZecHub](https://github.com/ZecHub/zechub/issues)
+[ZecHub GitHub Issues](https://github.com/ZecHub/zechub/issues)
 
-[GitHub Issues ZecHub-Wiki](https://github.com/ZecHub/zechub-wiki/issues)
+[ZecHub-Wiki GitHub Issues](https://github.com/ZecHub/zechub-wiki/issues)
 
-Если вы хотите помочь другими способами, напишите ZecHub ([@ZecHub](https://twitter.com/zechub)) в Twitter или присоединяйтесь к нашему [Discord](https://discord.gg/zcash).
+
+
+Если вы хотели бы помочь и другими способами, напишите ZecHub ([@ZecHub](https://twitter.com/zechub)) в Twitter или присоединитесь к нашей [Discord](https://discord.gg/zcash).
 
 ____
 
-**Для осуществления выплат ZecHub требует, чтобы все участники заполнили форму декларации, указав своё имя и Shielded:**
+**Для выплаты вознаграждений ZecHub все участники должны заполнить форму декларации, указав своё имя и адрес для защищённых средств:**
 
 **( Zcash | Namada | Penumbra | Ycash ) адрес**
 
