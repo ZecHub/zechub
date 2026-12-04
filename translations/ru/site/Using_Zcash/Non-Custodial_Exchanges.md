@@ -122,6 +122,6 @@ NEAR Intents также [проверяет интегрированные по�
 - [Унифицированные адреса](/using-zcash/unified-addresses): адрес `u1`, который большинство кошельков предоставляют для получения ZEC.
 - [Solana ZEC в защищённый пул](/using-zcash/solana-zec-to-shielded): перевод ZEC из Solana на защищённый адрес.
 - [Использование ZEC приватно](/guides/using-zec-privately): что делать с вашими ZEC после их поступления.
-- [Кто может видеть ваш платёж в Zcash](/start-here/who-can-see-your-zcash-payment): что остаётся видимым для каждой стороны платежа.
+- [Кто может видеть ваш Zcash Payment](/start-here/who-can-see-your-zcash-payment): что остаётся видимым для каждой стороны платежа.
 
 **Последнее обновление:** октябрь 2026

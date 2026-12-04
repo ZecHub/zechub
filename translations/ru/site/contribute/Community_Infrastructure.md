@@ -22,7 +22,7 @@
 
 - [Настройка Zebrad в Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Объяснение платёжных запросов Zcash (видео)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Requests Explained (видео)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [Спецификация ZIP-321](https://zips.z.cash/zip-0321)
 

@@ -30123,7 +30123,7 @@
       "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+verbatim-columns+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+verbatim-columns+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Research/zcash-formal-verification-series/article-1/article-1-the-orchard-bug.md": {
@@ -30155,7 +30155,7 @@
       "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
       "engine": "llm",
       "mode": "full",
-      "tool": "gpt-5.4+codex-ru-editorial-2026-12-03",
+      "tool": "gpt-5.4+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Start_Here/Developer_Resources.md": {
@@ -30435,7 +30435,7 @@
       "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Zcash_Organizations/Zcash_Labs.md": {
@@ -30555,7 +30555,7 @@
       "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Zcash_Tech/Outgoing_View_Keys.md": {
@@ -30908,7 +30908,7 @@
       "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Zcash_Tech/Zaino.md": {
@@ -30924,7 +30924,7 @@
       "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
@@ -31148,7 +31148,7 @@
       "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Using_Zcash/Recovering_Funds.md": {
@@ -31172,7 +31172,7 @@
       "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-02+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-02+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Using_Zcash/Zallet_Quick_Reference_Guide.md": {
@@ -31316,7 +31316,7 @@
       "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
       "engine": "llm",
       "mode": "full",
-      "tool": "gpt-5.4+codex-ru-editorial-2026-12-03",
+      "tool": "gpt-5.4+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Zcash_Tech/Lightwallet_Nodes.md": {
@@ -31324,7 +31324,7 @@
       "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna+a11ylabel+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-6-luna+a11ylabel+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Zcash_Tech/NU6_1.md": {
@@ -31452,7 +31452,7 @@
       "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+namefix+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+namefix+codex-ru-editorial-2026-12-03+handfix",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Podcasts/The_z2z_Podcast.md": {

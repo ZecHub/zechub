@@ -164,7 +164,7 @@ ztreamer — это программное обеспечение с откры�
 
 ## Связанные страницы
 
-- [Кто может видеть ваш Zcash платёж](/start-here/who-can-see-your-zcash-payment) — вводный взгляд на тот же вопрос.
+- [Кто может видеть ваш Zcash Payment](/start-here/who-can-see-your-zcash-payment) — вводный взгляд на тот же вопрос.
 - [Что может увидеть обозреватель блоков](/zcash-tech/what-a-block-explorer-can-see) — что видно в блокчейне, в отличие от данных на сервере.
 - [Zaino](/zcash-tech/zaino) — схемы архитектуры и более широкая роль индексатора Rust.
 - [Zinder](/zcash-tech/zinder) — альфа-индексатор Zcash Foundation, который обслуживает лёгкие кошельки через адаптер, совместимый с lightwalletd.
