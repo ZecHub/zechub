@@ -74,7 +74,7 @@ __Швеция: E-Krona__
 
 __Европейский союз: CBDC еврозоны__
 
-![Еврозона](https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_European_Central_Bank.svg)
+![Eurozone](https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_European_Central_Bank.svg)
 
 Наше путешествие завершается в мозаике государств, образующих Европейский союз, где CBDC еврозоны стремится не дополнять наличные деньги, а прокладывать путь контроля и конформизма в мрачном финансовом ландшафте.
 

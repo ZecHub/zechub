@@ -52,7 +52,7 @@ SDL одинаковый. Два веб-интерфейса Akash различ�
 
 **Оплата через веб-интерфейс (Console)**
 
-[![Развёртывание через консоль Akash](https://raw.githubusercontent.com/akash-network/console/refs/heads/main/apps/deploy-web/public/images/deploy-with-akash-btn.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-thus-spoke-zakura)
+[![Развёртывание в Akash Console](https://raw.githubusercontent.com/akash-network/console/refs/heads/main/apps/deploy-web/public/images/deploy-with-akash-btn.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-thus-spoke-zakura)
 
 **Нативные платежи Akash через Keplr (Air)**
 
