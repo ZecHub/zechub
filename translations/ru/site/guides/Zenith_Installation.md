@@ -1,12 +1,12 @@
-# Установка графического кошелька для полного узла Zenith  
+# Установка GUI-кошелька Zenith с полным узлом  
 
-## Видеоинструкция
+## Видеоруководство
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/zu8nvr4FlXE"
-    title="Установка и демонстрация графического кошелька для полного узла Zenith"
+    title="Установка и демонстрация кошелька полного узла Zenith"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -43,7 +43,7 @@
 
 > cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
 
-Используйте Zebra 7.0.0 или новее: NU7 активировано в Mainnet на блоке 3,543,405, а более старые версии `zebrad` не могут следовать за цепочкой после этой высоты ([заметки к выпуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Указанная ниже версия Zenith (0.7.2.0-beta) устарела: на момент написания новейшая версия — 0.13.0.0-beta (июнь 2026, поддержка NU6.2). Перед использованием в Mainnet проверьте [выпуски Zenith](https://code.vergara.tech/Vergara_Tech/zenith/releases) и выберите версию с поддержкой NU7.
+Используйте Zebra версии 7.0.0 или новее: NU7 активирован в основной сети на блоке 3,543,405, и более старые версии `zebrad` не могут следовать за цепочкой после этой высоты ([примечания к выпуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Версия Zenith ниже (0.7.2.0-beta) устарела: на момент написания последней была версия 0.13.0.0-beta (июнь 2026 года, поддержка NU6.2). Перед использованием в основной сети проверьте [Zenith выпуски](https://code.vergara.tech/Vergara_Tech/zenith/releases) и выберите версию с поддержкой NU7.
 
 > zebrad generate -o ~/.config/zebrad.toml
 
@@ -54,7 +54,7 @@
 
 > listen_addr = "127.0.0.1:8232"
 
-#### автоматическое использование нескольких потоков процессора
+#### автоматически использовать несколько потоков CPU
 
 parallel_cpu_threads = 0
 
@@ -62,7 +62,7 @@ enable_cookie_auth = false
 
 ## Установка Zenith
 
-**Скачайте tar.gz и распакуйте в домашний каталог**
+**Скачайте tar.gz и распакуйте его в свой домашний каталог**
 
 > wget https://code.vergara.tech/Vergara_Tech/zenith/archive/0.7.2.0-beta.tar.gz
 
@@ -90,15 +90,15 @@ enable_cookie_auth = false
 > source ~/.bashrc
 
 
-### Настройка исходного кода для aarch64
+### Настройка исходников для aarch64
 
 > nano configure
 
-**замените triple на "aarch64-unknown-linux-gnu" в обеих строках.**
+**измените triple на: "aarch64-unknown-linux-gnu" в обеих строках.**
 
 > nano Setup.hs
  
- **Измените Setup.hs в каталогах zcash-haskell и zenith**
+ **Измените Setup.hs как в папке zcash-haskell, так и в папке zenith**
 
 ### Компиляция 
 
@@ -121,9 +121,9 @@ enable_cookie_auth = false
 
 ### Настройка zenith.cfg
 
-nodeUser = ваше_имя_пользователя
+nodeUser = yourusername
 
-nodePwd = суперСекретныйПароль
+nodePwd = superSecret
 
 nodePort = 8234
 
@@ -144,18 +144,18 @@ zebraPort = 8232
   
 > sudo raspi-config
 
-  **перейдите в раздел Advanced и выберите opengl => GL (Full KMS)**
+  **перейдите в advance и выберите opengl => GL (Full KMS)**
 
-  **перезагрузите систему**
+  **перезагрузитесь**
 
 
 
 ## Запуск zenith
 
  ./zenith gui
- или
+ or
  ./zenith tui
- или
+ or
  ./zenithserver
 
 ## RPC

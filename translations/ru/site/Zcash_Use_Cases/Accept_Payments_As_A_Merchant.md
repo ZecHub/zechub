@@ -1,139 +1,130 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Принимайте платежи как продавец с помощью Zcash
+# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="Значок финансов"/> Принимайте платежи в качестве продавца с использованием Zcash
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Начальный уровень — 5 мин
+  Для начинающих - 5 мин
 </span>
 
 ## Кратко
 
-- Принимайте платежи на защищённый адрес
-- Не раскрывайте данные о транзакциях клиентов
-- Используйте мемо или офчейн-системы для отслеживания заказов
-- Сохраняйте приватность доходов бизнеса
+- Принимайте платежи с использованием защищённого адреса
+- Избегайте раскрытия данных транзакций клиентов
+- Используйте мемо или системы вне цепочки для отслеживания заказов
+- Сохраняйте конфиденциальность доходов бизнеса
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Для кого это?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок пользователя"/> Для кого это предназначено?
 
-- Интернет-продавцы
-- Поставщики услуг
-- Малый бизнес
-- Магазины, принимающие криптовалюту
+- Онлайн-продавцы
+- Предоставители услуг
+- Малые предприятия
+- Магазины, дружественные к криптовалютам
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Проблема
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок предупреждения"/> Проблема
 
-При традиционных криптовалютных платежах раскрываются:
-- Покупательское поведение клиентов
+Традиционные криптовалютные платежи раскрывают:
+- Поведение покупателей
 - Доходы продавца
-- История транзакций
+- Историю транзакций
 
 Это приводит к:
 - Потере приватности клиентов
-- Утечке конкурентной информации
-- Финансовой прозрачности, которая может быть нежелательной
+- Раскрытию коммерческой информации конкурентам
+- Финансовой прозрачности, которую вы не хотите
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Почему Zcash?
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Почему Zcash?
 
-Zcash обеспечивает:
-- Приватные платежи клиентов
-- Конфиденциальное отслеживание доходов
-- Защиту деловой активности
-
-
-<br/>
-
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Что понадобится
-
-- Zcash-кошелёк, поддерживающий защищённые транзакции
-- Простой процесс оплаты (ручной или интегрированный)
-- Необязательно: система отслеживания заказов
-
+Zcash позволяет:
+- Принимать приватные платежи от клиентов
+- Конфиденциально отслеживать доходы
+- Защищать бизнес-деятельность
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Пошаговое руководство
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок набора инструментов"/> Что вам нужно
 
-### Шаг 1: Настройте адрес для платежей
+- Кошелёк Zcash, поддерживающий защищённые транзакции
+- Простой процесс оплаты (вручную или интегрированный)
+- Опционально: система отслеживания заказов
 
-- Создайте защищённый адрес (z-адрес)
+<br/>
+
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок шага"/> Пошаговое руководство
+
+### Шаг 1: Создайте адрес для оплаты
+
+- Сгенерируйте защищённый (z) адрес
 - Используйте его для получения платежей
 
-
-### Шаг 2: Покажите инструкции по оплате
+### Шаг 2: Отобразите инструкции по оплате
 
 Для каждой транзакции:
 - Покажите свой z-адрес
 - Укажите сумму платежа
-- При желании добавьте ссылку на мемо
+- При необходимости укажите код для поля мемо
 
 ### Шаг 3: Отслеживайте заказы
 
 Используйте:
 - Мемо (например, номер заказа)
-- Или офчейн-отслеживание (база данных, электронная таблица)
-
+- Или отслеживание вне цепочки (база данных, таблица)
 
 Пример:
-- Заказ №4821
+- Заказ #4821
 
+### Шаг 4: Подтвердите оплату
 
-### Шаг 4: Подтвердите платёж
+- Наблюдайте за поступающими защищёнными транзакциями
+- Сопоставьте мемо или сумму с заказом
 
-- Отслеживайте входящие защищённые транзакции
-- Сопоставляйте мемо или сумму с заказом
+### Шаг 5: Сохраняйте гигиену приватности
 
-
-### Шаг 5: Соблюдайте правила приватности
-
-- По возможности не используйте повторно публично известные адреса
+- Избегайте повторного использования адресов в публичном доступе, если это возможно
 - Не раскрывайте историю транзакций
-- При необходимости используйте отдельные кошельки для разных подразделений бизнеса
-
+- Разделяйте кошельки для разных подразделений бизнеса при необходимости
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Распространённые ошибки
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок отмены"/> Ошибки, которых стоит избегать
 
-- Использование прозрачных адресов для платежей  
+- Использование прозрачных адресов для оплаты  
 - Публикация доказательств транзакций  
-- Связывание личности клиента с данными блокчейна  
-- Отсутствие надлежащего учёта платежей  
-
+- Связывание личности клиента с данными блокчейна
+- Неправильное отслеживание платежей  
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="Значок завершения"/> Результат
 
-Вы сможете:
-- Приватно принимать платежи
+Вы можете:
+- Принимать платежи в приватной форме
 - Защищать своих клиентов
 - Сохранять конфиденциальность данных бизнеса
 
-
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Связанные материалы
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок ссылки"/> Связанные материалы
 
 
 - [Кошельки](/wallets)
-- [Кто может видеть ваш Zcash платёж](/start-here/who-can-see-your-zcash-payment)
+- [Кто может видеть ваш платёж в Zcash](/start-here/who-can-see-your-zcash-payment)
 
 <br/>
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Прогресс
+## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="Значок прогресса"/> Прогресс
 
 **Шаг 4 из 6**
 
-Теперь вы можете организовать приватные платежи для бизнеса.
+Теперь вы можете запускать приватные потоки оплаты для бизнеса.
 
 <br/>
 
 ## Следующий шаг
 
-- [Создайте приватную казну сообщества](/zcash-use-cases/private-community-treasury)
+- [Запустите приватный фонд сообщества](/zcash-use-cases/private-community-treasury)
 <br/>

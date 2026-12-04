@@ -1,126 +1,119 @@
-# <img src="/content-images/journalist-host-profession-interview-svg-2eb63ae5c9.svg" width="24" height="24" alt="Значок журналиста"/> Настройка приватности журналиста с Zcash
+# <img src="/content-images/journalist-host-profession-interview-svg-2eb63ae5c9.svg" width="24" height="24" alt="Иконка журналиста"/> Настройка приватности для журналистов с использованием Zcash
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Начальный уровень — 7 мин
+  Для начинающих - 7 мин
 </span>
 
 ## Кратко
 
 - Используйте защищённые адреса для всех транзакций
-- Никогда не раскрывайте публично личность владельца кошелька
-- Защищайте источники, избегая отслеживаемых платежей
-- Осторожно используйте мемо для безопасной связи
+- Никогда не раскрывайте публично, кому принадлежит кошелёк
+- Защитите источники, избегая отслеживаемых платежей
+- Осторожно используйте мемо для безопасной коммуникации
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="значок пользователя"/> Для кого это?
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="иконка пользователя"/> Для кого это?
 
 - Журналисты
-- Следователи
+- Расследователи
 - Активисты
-- Люди из группы высокого риска, работающие с конфиденциальными платежами
-
+- Люди, совершающие конфиденциальные платежи в условиях повышенного риска
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="значок предупреждения"/> Проблема
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="иконка предупреждения"/> Проблема
 
-Журналисты сталкиваются со следующими угрозами:
-- Наблюдение
-- Риск раскрытия источников
-- Финансовое отслеживание со стороны противников
+Журналисты сталкиваются с:
+- Наблюдением
+- Рисками раскрытия источников
+- Финансовым отслеживанием со стороны противников
 
-Использование прозрачной криптовалюты может раскрыть:
+Использование прозрачных криптовалют может раскрыть:
 - Кто заплатил вам
-- Кому заплатили вы
+- Кому вы заплатили
 - Когда и сколько
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="значок набора инструментов"/> Почему Zcash?
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="иконка инструментов"/> Почему Zcash?
 
-
-Zcash обеспечивает:
-- Надёжную финансовую приватность
-- Защиту конфиденциальных транзакций
-- Снижение риска связать журналистов с источниками
+Zcash предоставляет:
+- Надёжную защиту финансовой приватности
+- Защиту для чувствительных транзакций
+- Уменьшение риска связи журналистов с источниками
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="значок набора инструментов"/> Что понадобится
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="иконка инструментов"/> Что вам нужно
 
-- Кошелёк Zcash с поддержкой защищённых адресов
-- Защищённый канал связи (вне блокчейна)
+- Кошелек Zcash с поддержкой защищённых адресов
+- Безопасный канал коммуникации (вне блокчейна)
 - Операционная дисциплина
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="значок шага"/> Пошаговое руководство
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="иконка шага"/> Пошаговое руководство
 
+### Шаг 1: Создайте отдельный кошелек
 
-### Шаг 1: Создайте отдельный кошелёк
-
-- Используйте этот кошелёк только для конфиденциальной работы
-- Не смешивайте транзакции с личными
+- Используйте кошелек только для чувствительной работы
+- Не смешивайте с личными транзакциями
 
 ### Шаг 2: Используйте только защищённые адреса
 
-- Всегда проводите транзакции с помощью z-адресов
-- Полностью избегайте прозрачных транзакций
-
+- Всегда используйте z-адреса для транзакций
+- Повсеместно избегайте прозрачных транзакций
 
 ### Шаг 3: Защитите платежи источникам
 
 Если вы платите источникам:
 - Используйте защищённые транзакции (z → z)
-- Избегайте предсказуемых временных закономерностей
+- Избегайте предсказуемых временных паттернов
 - Не используйте адреса повторно
-
 
 ### Шаг 4: Осторожно используйте мемо
 
-- НЕ указывайте конфиденциальную информацию в мемо
+- НЕ включайте чувствительную информацию в мемо
 - При необходимости используйте нейтральные или условные обозначения
 
+### Шаг 5: Сохраняйте операционную безопасность
 
-### Шаг 5: Соблюдайте операционную безопасность
-
-- Не связывайте кошелёк со своей личностью
+- Избегайте связи кошелька с вашей личностью
 - Не подтверждайте транзакции публично
-- Используйте отдельные каналы для связи
-
+- Используйте отдельные каналы для коммуникации
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="значок отмены"/> Типичные ошибки, которых следует избегать
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="иконка отмены"/> Общие ошибки, которых стоит избегать
 
 - Использование прозрачных адресов  
-- Повторное использование адресов для разных источников  
-- Включение конфиденциальных данных в мемо  
-- Связывание кошелька с публичной личностью  
+- Повторное использование адресов между источниками  
+- Включение чувствительных данных в мемо
+- Связь кошелька с публично известной личностью
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="значок выполнения"/> Результат
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="иконка выполнения"/> Результат
 
-Вы сможете:
-- Защищать свои источники
-- Снижать риски наблюдения
-- Сохранять финансовую приватность при выполнении конфиденциальной работы
+Вы можете:
+- Защитить своих источников
+- Снизить риски наблюдения
+- Сохранить финансовую приватность в чувствительной работе
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="значок звеньев цепи"/> Связанные материалы
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="иконка связей"/> Связанные статьи
 
-- [Кто может видеть ваш Zcash платёж](/start-here/who-can-see-your-zcash-payment)
-- [Отправляйте деньги, не раскрывая свою личность](/zcash-use-cases/send-money-without-linking-identity)
+- [Кто может видеть ваш платёж в Zcash](/start-here/who-can-see-your-zcash-payment)
+- [Отправляйте деньги без привязки к идентичности](/zcash-use-cases/send-money-without-linking-identity)
 
  <br/>
 
-## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="значок празднования"/> Завершение
+## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="иконка празднования"/> Завершение
 
-**Шаг 6 из 6 — выполнен**
+**Шаг 6 из 6 — завершен**
 
 Вы достигли самого продвинутого уровня использования Zcash.
 
@@ -134,7 +127,7 @@ Zcash обеспечивает:
 ## Что дальше?
 
 - [Перейти на главную страницу](/)
-- [Изучить пути для разработчиков](/developers)
+- [Исследовать пути разработчика](/developers)
 - [Внести вклад в ZecHub](/contribute/help-build-zechub)
 
 <br/>
