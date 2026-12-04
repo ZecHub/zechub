@@ -15822,6 +15822,88 @@
       "edited": false
     }
   },
+  "ha": {
+    "Start_Here/How_Zcash_Is_Organized.md": {
+      "src": "sha256:672ff5fe61f10bf013e0c234c3bc7d2ae6cb615d33fa8a2c09d194ee5c1c54f3",
+      "src_commit": "dddfed664d4d1b96a86355175de109554a6274ba",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Network_Upgrades.md": {
+      "src": "sha256:6dd2514e26a673cde9a09ea795cd0eafea66e4828f3e85c42cb2a5a716698405",
+      "src_commit": "dddfed664d4d1b96a86355175de109554a6274ba",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/New_User_Guide.md": {
+      "src": "sha256:2ea8cbfd2e388528f9f593018505287c831c42de482b65c47f5f86501a8d5d23",
+      "src_commit": "dddfed664d4d1b96a86355175de109554a6274ba",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Using_This_Wiki.md": {
+      "src": "sha256:e8b531d805c241309f27c17a9e1f0c114cf8dfab212461e4fbdc72736c9e3cfc",
+      "src_commit": "dddfed664d4d1b96a86355175de109554a6274ba",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/What_is_ZEC_and_Zcash.md": {
+      "src": "sha256:1e47a4cb6c6674b0b408d41507ea8dc28968de7aded43c88d19d68ac36f05e7b",
+      "src_commit": "dddfed664d4d1b96a86355175de109554a6274ba",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/What_is_ZecHub.md": {
+      "src": "sha256:2a1465b4f2b03dfd18e9621c03e99427507d8c3f3281cc1f40f062b487f28135",
+      "src_commit": "dddfed664d4d1b96a86355175de109554a6274ba",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Zcash_Resources.md": {
+      "src": "sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53",
+      "src_commit": "dddfed664d4d1b96a86355175de109554a6274ba",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/ZEC_Use_Cases.md": {
+      "src": "sha256:7e7737bdba999ac0cbcaae880be1370f6d7d6d319a5212d90f591a12e60e386c",
+      "src_commit": "dddfed664d4d1b96a86355175de109554a6274ba",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:8db43305653612356792e3560f77aa0e56fc69bd92c2e00f8d6f18e2167f138e",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna+handfix",
+      "edited": false
+    },
+    "Start_Here/Developer_Resources.md": {
+      "src": "sha256:29b36e4761544fc8a5415561355be2a3d2f2ea58c97ff85a31407e3e3f909296",
+      "src_commit": "3420e0c82afae5cd2e4236acecb9e9238aadc98f",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    }
+  },
   "hi": {
     "Glossary_and_FAQs/FAQ.md": {
       "src": "sha256:315780d1aa30b27b77b28c579b127a0c394ea1650eddf517431188e3cd15dce9",
