@@ -24,7 +24,7 @@ An API and test-app that exposes zcash functionality for app consumption. Zingol
 [Zingod](/zcash-tech/zingod) is the Zingo team's current Zcash indexer, written in Rust. Version 1.0.0 (November 7, 2026) replaced Zaino 0.10. It follows the chain from one or more trusted Zebra or Zakura validators, builds its own indexes, and serves light wallets over the lightwalletd-compatible gRPC service. Documentation is in the [Zingod book](https://zingolabs.github.io/zingod/).
 
 ### Zaino Indexer ([GitHub](https://github.com/zingolabs/zaino))
-Zaino is a Rust indexer for the Zcash blockchain, developed by the Zingo team. It is the indexer in the [Z3 stack](/zcash-tech/z3-stack): it indexes chain data from a [Zebra](/zcash-tech/zebra-full-node) validator and serves wallets, explorers, and other clients. It is the successor path to lightwalletd.
+Zaino is a Rust indexer for the Zcash blockchain, developed by the Zingo team through version 0.10. Since November 2026 its lead developer maintains it at Umbriel Systems ([umbriel-sys/zaino](https://github.com/umbriel-sys/zaino)); the Zingo team's own indexer is now Zingod. It is the indexer in the [Z3 stack](/zcash-tech/z3-stack): it indexes chain data from a [Zebra](/zcash-tech/zebra-full-node) validator and serves wallets, explorers, and other clients. It is the successor path to lightwalletd.
 
 Zaino offers essential features for both light clients, such as wallets and applications that do not require the full blockchain history, and full clients or wallets. It also supports block explorers, granting access to both the finalized blockchain and the non-finalized best chain and mempool managed by a Zebra full validator.
 
