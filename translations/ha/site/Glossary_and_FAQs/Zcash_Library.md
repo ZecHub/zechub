@@ -64,7 +64,7 @@ Cikakken kundin kalmomi ne da ke bayani kan muhimman kalmomi, ra'ayoyi da albark
 |------|-----------|
 | Fiat-Shamir | Wata dabara ce ta mayar da proof na hulɗar sanin abu zuwa tabbacin dijital da aka gina a kansa. Ta wannan hanya, ana iya tabbatar wa jama'a da wani abu (misali, sanin wani sirri) ba tare da bayyana bayanan da ke ƙasa ba. |
 | Formal Verification | Tabbatarwa ce ta lissafi cewa tsarin yana aiki daidai yadda aka fayyace shi, maimakon dogaro da gwaji kaɗai. Masu bayar da gudummawa daga zkSecurity da Ironwood sun tabbatar da da'irar Action ta ZODL ta wannan hanya ta amfani da na'urar tabbatar da ka'idojin Lean, domin nuna cewa babu kurakuran da za su lalata ingancin tabbatarwar. |
-| Founders Reward | Ladan waɗanda suka kafa yana wakiltar kashi 20 cikin 100 na jimillar ladan tubalin bayanai. Ana cire shi daga darajar kowane tubalin bayanai, sannan a rarraba shi a bayyane ga jama'a domin ciyar da haɓaka da bunƙasar yarjejeniyar gaba. |
+| Founders Reward | Ladan waɗanda suka kafa yana wakiltar kashi 20% na jimillar ladan tubalin bayanai. Ana cire shi daga darajar kowane tubalin bayanai, sannan a rarraba shi a bayyane ga jama'a domin ciyar da haɓaka da bunƙasar yarjejeniyar gaba. |
 | Free2Z | Kayan aiki ne na wallafa abun ciki ba tare da bayyana suna ba da bayar da gudummawa cikin sirri, wanda Zcash ke ƙarfafawa. [Free2Z](https://free2z.com) |
 | FROST | Tsarin sa hannun ƙofa na Flexible Round-Optimized Schnorr ne. [Takardar Bincike](https://eprint.iacr.org/2020/852) |
 

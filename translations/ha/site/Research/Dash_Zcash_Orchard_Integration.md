@@ -130,7 +130,7 @@ Ya ƙara da cewa …Orchard buɗaɗɗen lamba ne kuma ya balaga; haɗa shi ya fi
 
 ### Faɗaɗa Tsarin Ayyuka
 
-Ana fitar da crate na Orchard ƙarƙashin lasisin buɗaɗɗen lamba na MIT da Apache 2. Kowane haɗin da wani aiki ya yi yana faɗaɗa yawan masu amfani da tubalan ɓoye bayanai na Zcash, yana ƙara yawan masu habbaka manhaja da suka saba da lambar, kuma yana iya haifar da gyare-gyare ga asalin lambar da za su amfani Zcash kansa.
+Ana fitar da crate na Orchard ƙarƙashin lasisin buɗaɗɗen lamba na MIT da Apache 2.0. Kowane haɗin da wani aiki ya yi yana faɗaɗa yawan masu amfani da tubalan ɓoye bayanai na Zcash, yana ƙara yawan masu habbaka manhaja da suka saba da lambar, kuma yana iya haifar da gyare-gyare ga asalin lambar da za su amfani Zcash kansa.
 
 ### Amincewa Tsakanin Blockchain Daban-daban
 

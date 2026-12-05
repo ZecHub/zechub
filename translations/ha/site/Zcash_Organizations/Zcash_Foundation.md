@@ -20,7 +20,7 @@ Zcash Foundation tana aiwatar da manufar alamar kasuwanci ta [Zcash](https://zfn
 
 ## Tsarin Ƙungiya
 
-Zcash Foundation wata [ƙungiyar agaji](https://projects.propublica.org/nonprofits/organizations/820707962) ce mai zaman kanta, marar riba, kuma ba ta biyan haraji a matsayin [ƙungiyar agaji](https://zfnd.org/#:~:text=Committed%20to%20Transparency). Baya ga [Ƙungiyar](https://zfnd.org/#:~:text=Our%20Team), tana da Hukumar [Gudanarwa](https://zfnd.org/#:~:text=Board%20of%20Directors), kuma tana sauƙaƙa zaɓukan tsarin tafiyar da mulkin al’umma ta hanyar kada ƙuri’a ta ZcashKwamitin Ba da Shawara na Al’ummar [](https://zfnd.org/zcash-community-advisory-panel/).
+Zcash Foundation wata [ƙungiyar agaji ta 501(c)(3)](https://projects.propublica.org/nonprofits/organizations/820707962) ce mai zaman kanta, marar riba, kuma ba ta biyan haraji a matsayin [ƙungiyar agaji](https://zfnd.org/#:~:text=Committed%20to%20Transparency). Baya ga [Ƙungiyar](https://zfnd.org/#:~:text=Our%20Team), tana da Hukumar [Gudanarwa](https://zfnd.org/#:~:text=Board%20of%20Directors), kuma tana sauƙaƙa zaɓukan tsarin tafiyar da mulkin al’umma ta hanyar kada ƙuri’a ta ZcashKwamitin Ba da Shawara na Al’ummar [](https://zfnd.org/zcash-community-advisory-panel/).
 
 ## Kuɗaɗen Tallafi
 

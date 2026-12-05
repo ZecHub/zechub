@@ -60,7 +60,7 @@ Canopy ta kuma fara dakatar da amfani da Sprout, pool mafi tsufa mai kariya ta s
 
 ## Misalin kwatanci
 
-Canopy kamar lokacin da lokacin da wanda ya kafa kamfani ke karɓar albashi ya ƙare, kundin tsarin mulki kuma ya fara aiki ne: daga wannan tubalin bayanai, an ware kuɗi 20 daga kowace kuɗi 100 da network ke ƙirƙira don kula da shi, sannan a raba su tsakanin sassa uku da kashi 35/25/40. A lokaci guda, an rufe tsohon ma'ajiyar kaya (Sprout) ga sababbin kayayyaki — kowa na iya karɓar kayansa, amma ba a ƙara saka sabbi.
+Canopy kamar lokacin da lokacin da wanda ya kafa kamfani ke karɓar albashi ya ƙare, kundin tsarin mulki kuma ya fara aiki ne: daga wannan tubalin bayanai, an ware kashi 20% na ladan block ɗaya da network ke ƙirƙira don kula da shi, sannan a raba su tsakanin sassa uku da kashi 35/25/40. A lokaci guda, an rufe tsohon ma'ajiyar kaya (Sprout) ga sababbin kayayyaki — kowa na iya karɓar kayansa, amma ba a ƙara saka sabbi.
 
 ## Cikakken Bayani
 

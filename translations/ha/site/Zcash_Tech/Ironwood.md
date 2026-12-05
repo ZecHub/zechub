@@ -108,9 +108,9 @@ Ta tsarin daidaita kudin shiga da fita. Ana ƙidaya kowane tsabar kuɗi da ya fi
 
 [ZIP 258: Aiwatar da Sabuntawar Dokokin Cibiyar Sadarwar NU6.3](https://zips.z.cash/zip-0258)
 
-[ZIP 257: Aiwatar da Matakin Wucin Gadi na Rage Rauni da Sabuntawar Dokokin Cibiyar Sadarwar OrchardNU6.2](https://zips.z.cash/zip-0257)
+[ZIP 257: Aiwatar da Matakin Wucin Gadi na Rage Rauni da Sabuntawar Dokokin Cibiyar Sadarwar Orchard NU6.2](https://zips.z.cash/zip-0257)
 
-[ZIP 2005: IronwoodFarfaɗowar Kudi Bayan Zuwan Kwamfutocin Quantum](https://zips.z.cash/zip-2005)
+[ZIP 2005: Ironwood Farfaɗowar Kudi Bayan Zuwan Kwamfutocin Quantum](https://zips.z.cash/zip-2005)
 
 [ZIP 229: Tsarin Mu'amalar Kudi na Sigar 6](https://zips.z.cash/zip-0229)
 
