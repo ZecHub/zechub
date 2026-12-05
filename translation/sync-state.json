@@ -17750,6 +17750,22 @@
       "mode": "full",
       "tool": "codex/gpt-6-luna",
       "edited": false
+    },
+    "Zcash_Tech/Ironwood.md": {
+      "src": "sha256:d68d57060641145517cccca5fde504952e5f0efb0e51fb0107df46594bf80bbb",
+      "src_commit": "90612fab6bf21ac43df79cac5bcf3f884b459390",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Run_A_ZEC_Fundraising_Campaign.md": {
+      "src": "sha256:ff4e65b72ab486d7dc066cf4bc0e22d218d74e021e30516f7d997646f50e0002",
+      "src_commit": "90612fab6bf21ac43df79cac5bcf3f884b459390",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
     }
   },
   "hi": {
