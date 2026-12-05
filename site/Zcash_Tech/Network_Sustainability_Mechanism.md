@@ -32,6 +32,23 @@ Think of a savings jar next to the till. Every time a block is mined, 60% of the
 - No transaction field is needed. Every node computes the amount from the fees it already validates, and [ZIP 236](https://zips.z.cash/zip-0236) makes the coinbase transaction claim exactly what the miner is owed, so a miner can neither remove less nor claim more.
 - Scale: ZIP 235 estimated, from pre-NU7 traffic, about 370 ZEC of fees a year, so roughly 222 ZEC a year removed. Fees are small next to the block subsidy today, which is why the authors expected little impact on miners.
 
+### Check the first NU7 block
+
+At Mainnet height **3,543,405**, the scheduled subsidy was 0.52083333 ZEC. The explorer shows 0.45953334 ZEC in coinbase outputs and a 0.51903333 ZEC increase in issued supply. You can reconcile all three figures using the block's fees and funding streams. One ZEC is 100,000,000 zatoshi. [Block summary](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| What happened in this block | Zatoshi |
+| --- | ---: |
+| Fees paid by the six non-coinbase transactions | 300,000 |
+| Fees added to the NSM balance (60%) | 180,000 |
+| Fees paid to the miner (the remaining 40%) | 120,000 |
+| First coinbase output, the miner's 41,666,668 subsidy share plus its fees | 41,786,668 |
+| Second coinbase output, the Zcash Community Grants funding stream | 4,166,666 |
+| Subsidy credited to the development-fund lockbox | 6,249,999 |
+
+The two outputs add up to **45,953,334 zatoshi**. The lockbox accrues separately in consensus state. The block issued 52,083,333 new zatoshi and removed 180,000 zatoshi of fees already in circulation. Issued supply therefore rose by **51,903,333 zatoshi**. [Coinbase outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) and [funding-stream rules](https://zips.z.cash/zip-0214)
+
+To check the result, open the decoded block and find `chainSupply.valueDeltaZat`. The `lockbox` entry in `valuePools` gives the lockbox increase in `valueDeltaZat`. For comparison, block 3,620,000 contained only its coinbase transaction. It had zero fees, and its issued supply rose by the full 52,083,333 zatoshi. [Decoded activation block](https://api.blockchair.com/zcash/raw/block/3543405) and [decoded zero-fee block](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## How reissuance works (ZIP 237)
 
 - **The balance.** `NSMValueBalance` starts at 368.58445520 ZEC (36,858,445,520 zatoshi) at NU7 activation. Each block adds what ZIP 235 removed and subtracts what was reissued. A block that would make the balance negative is invalid.
