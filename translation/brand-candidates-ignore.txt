@@ -420,3 +420,7 @@ ZIPs
 Zcash's
 Zcash-logo-1-26747e0dd3
 ZecHub's
+
+# full-ha window (2026-12-05): lowercase variant of protected "Zcash Payment"
+Zcash payment
+Zcash payments
