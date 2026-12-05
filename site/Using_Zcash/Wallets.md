@@ -175,7 +175,7 @@
 - Source Code: https://github.com/brave/brave-core
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Unified Address | 12-Word Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Ledger | Trezor | 12-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Ironwood
 - Features: Shielded Memo | Testnet Support
 - NU7: Not Ready
@@ -514,7 +514,7 @@
 - Source Code: https://github.com/ChinmayGopal931/vizor-fork
 - Devices: Mobile | Desktop
 - Operating System: iOS | Android | Linux
-- Wallet Support: Seed Phrase | Self-Custodial | Keystone | Ledger | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Self-Custodial | Hardware | Keystone | Ledger | 24-Word Seed Phrase
 - Pools: Transparent | Sapling | Orchard | RAILGUN (0zkUSDC)
 - Features: Shielded Transactions | Shielded USDC | Atomic Swaps | Cross-Chain Bridge | Voting
 - NU7: Not Ready
