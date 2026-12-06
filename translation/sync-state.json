@@ -41733,14 +41733,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "Zcash_Tech/Lightwallet_Nodes.md": {
-      "src": "sha256:83228f801d78097123d20c50a11b1313c864dec3cecb39ffe8a49c66c1283e61",
-      "src_commit": "a7088bd66279fea1abde028ad0771c7f833074e7",
-      "engine": "nllb",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
-    },
     "guides/Zenith_Installation.md": {
       "src": "sha256:b8ce5a333e1bbeb218af13f80941b366a0bee4172f8be2235d4591d7257586c0",
       "src_commit": "fd0376b581bd0ee289bbb635db12a73197ace6a7",
