@@ -1,913 +1,280 @@
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/BTCPayServer_Zcash_Plugin.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
+
 # BTCPay Server dengan Dukungan Zcash: Panduan Instalasi dan Integrasi Lengkap
 
-BTCPay Server memungkinkan bisnis online untuk menerima pembayaran cryptocurrency secara langsung, tanpa perantara atau kustodial. Panduan ini akan membimbing kamu melalui proses lengkap pengaturan BTCPay Server dengan dukungan asli untuk pembayaran terlindungi Zcash.
+BTCPay Server memungkinkan merchant membuat invoice dan menerima ZEC langsung ke dompet yang mereka kendalikan. Plugin Zcash menghubungkan setiap toko ke akun penerima terpisah melalui viewing key, sehingga server pembayaran dapat mendeteksi pembayaran tanpa menyimpan key yang diperlukan untuk membelanjakannya.
 
-> Dokumentasi ini berfokus pada pengintegrasian Zcash ke dalam instansi BTCPay Server kamu.  
-> Ini mendukung setup **full node (Zebra)** maupun **setup berbasis lightwalletd**.
+Panduan ini membahas **plugin Zcash 2.0.0**, yang dirilis pada **30 November 2026**, serta deployment Docker resmi. Versi 2.0 menambahkan beberapa dompet toko, backend Zkool GraphQL, dan notifikasi mempool. Versi minimum BTCPay Server yang dinyatakan adalah **2.3.7**. Lihat [catatan rilis](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0) dan [persyaratan plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/ZCashPlugin.cs).
 
----
+> Sudah menerima ZEC dengan plugin yang lebih lama? Baca [Memutakhirkan toko yang sudah ada](#upgrading-an-existing-store) sebelum mengubah plugin atau layanan dompet. Dompet global lama tidak otomatis dikonversi menjadi dompet toko yang independen.
+
+<a id="table-of-contents"></a>
 
 ## Daftar Isi
 
-- [Mengapa Menggunakan BTCPay Server dengan Zcash](#why-use-btcpay-server-with-zcash)
-- [Cara Kerja BTCPay Server](#how-btcpay-server-works)
-- [Di Mana Dana Disimpan? Siapa yang Mengontrol Private Key?](#where-are-funds-stored-who-controls-the-private-keys)
-- [Cara Menyiapkan BTCPay Server untuk Menerima Zcash](#how-to-set-up-btcpay-server-for-accepting-zcash)
-  - [Menerapkan BTCPay Server dengan Dukungan Zcash](#deploying-btcpay-server-with-zcash-support)
-  - [Menjalankan Zcash Full Node Milik Kamu Sendiri (Zebra + lightwalletd)](#running-your-own-zcash-full-node)
-  - [Menghubungkan ke lightwalletd Node Eksternal (Konfigurasi Kustom)](#connecting-to-an-external-lightwalletd-node)
-  - [Menghosting BTCPay Server di Rumah dengan Cloudflare Tunnel](#hosting-btcpay-server-at-home-with-cloudflare-tunnel)
-- [Mengonfigurasi Plugin Zcash di Antarmuka Web BTCPay Server](#configuring-the-zcash-plugin-in-the-btcpay-server-web-interface)
-- [Mengintegrasikan BTCPay Server dengan Situs Web Kamu](#integrating-btcpay-server-with-your-website)
-  - [Integrasi API](#api-integration)
-    - [Menghasilkan API Key](#generating-an-api-key)
-    - [Contoh: Membuat Invoice via API](#example-creating-an-invoice-via-api)
-    - [Menyiapkan Webhook](#setting-up-a-webhook-optional)
-  - [Integrasi CMS](#cms-integration)
-  - [Tombol Pembayaran atau Iframe](#payment-button-or-iframe-no-cms-or-api-needed)
-- [Kesimpulan](#conclusion)
-- [Sumber Daya](#resources)
+- [Privasi dan kendali dana](#privacy-and-control-of-funds)
+- [Menginstal BTCPay Server dengan Zcash](#installing-btcpay-server-with-zcash)
+- [Memilih koneksi lightwalletd](#choosing-a-lightwalletd-connection)
+- [Menghubungkan dompet toko](#connecting-a-store-wallet)
+- [Memutakhirkan toko yang sudah ada](#upgrading-an-existing-store)
+- [Menguji pembayaran](#testing-a-payment)
+- [Menghubungkan situs web kamu](#connecting-your-website)
+- [Hosting di rumah](#hosting-at-home)
+- [Dokumentasi](#documentation)
 
+<a id="why-use-btcpay-server-with-zcash"></a>
 
----
+## Privasi dan kendali dana
 
-## Mengapa Menggunakan BTCPay Server dengan Zcash
+Pembayaran Zcash yang sepenuhnya terlindungi menyembunyikan pengirim, penerima, dan jumlah yang ditransfer dari pengamat blockchain publik. Transaksi tetap ada di blockchain, dan informasi seperti biayanya tetap bersifat publik. Pembayaran yang melibatkan alamat transparan mengungkapkan informasi pada sisi transparan tersebut. Lihat [Anatomi transaksi Zcash](https://zodl.com/anatomy-of-zcash/).
 
-Perdagangan online semakin banyak menerima cryptocurrency. Ini cepat, global, dan bekerja tanpa bank. Hal ini menguntungkan baik bagi pedagang maupun pelanggan. Namun, ada satu detail penting yang sering diabaikan oleh banyak orang.
+Perlindungan tidak menghapus informasi yang diberikan pelanggan kepada toko. Merchant tetap mengetahui detail pesanan dan pembayaran; server checkout serta layanan apa pun yang menangani lalu lintas webnya juga memiliki visibilitas masing-masing. Lindungi catatan pelanggan serta data pembayaran.
 
-Saat melakukan pemesanan, pelanggan biasanya memberikan informasi pribadi: nama, alamat pengiriman, dan nomor telepon. Jika pembayaran dilakukan menggunakan blockchain publik - seperti Bitcoin, Ethereum, atau stablecoin di Ethereum atau Tron - transaksi tersebut menjadi terlihat secara permanen untuk dianalisis.
+<a id="how-btcpay-server-works"></a>
 
-Siapa pun, bahkan tanpa mengetahui apa yang dipesan, dapat:
+Dalam plugin 2.0, alur pembayaran adalah:
 
-- lihat kapan dan berapa banyak yang dibayarkan
-- telusuri dari mana dana berasal dan ke mana dana tersebut pergi
-- hubungkan alamat cryptocurrency ke orang sungguhan jika terdapat titik korelasi (misalnya, kebocoran email atau nama pengiriman)
+1. Situs web kamu meminta BTCPay Server untuk membuat invoice.
+2. Plugin meminta alamat penerima dari akun Zkool watch-only milik toko.
+3. Zkool memindai data Zcash yang disediakan oleh layanan `lightwalletd` publik atau yang kamu host sendiri.
+4. BTCPay melacak pembayaran dan memperbarui invoice sesuai pengaturan konfirmasinya.
+5. Situs web kamu menerima notifikasi atau memeriksa invoice melalui API.
 
-Ini berarti bahwa satu pembelian saja dapat mengungkap seluruh riwayat keuangan seorang pelanggan.
+<a id="where-are-funds-stored-who-controls-the-private-keys"></a>
 
-Dan hal ini juga berlaku sebaliknya. Jika alamat seorang pedagang pernah muncul di on-chain, mereka akan menjadi terekspos. Kompetitor dan pengamat pihak ketiga dapat melacak volume pembayaran, aktivitas pemasok, dan struktur alur bisnis.
+Pisahkan dompet untuk membelanjakan dana dan frasa pemulihannya dari server. Impor hanya **Unified Full Viewing Key (UFVK)** ke BTCPay. Viewing key mengungkapkan informasi dompet tetapi tidak dapat mengizinkan pengeluaran. Key ini tetap sensitif: siapa pun yang mendapatkannya dapat memeriksa aktivitas yang dicakupnya.
 
-### Kombinasi antara BTCPay Server dan Zcash dapat menyelesaikan ini.
+Setiap toko memerlukan akun Zcash tersendiri. Beberapa toko dapat berbagi layanan Zkool milik host, tetapi administrator host dapat melihat informasi pembayaran mereka. Ini adalah pemisahan antara akun toko dalam layanan bersama, bukan kerahasiaan dari operator server. [README plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration) menjelaskan pengaturan ini.
 
+Menyimpan spending key di luar server melindungi dana yang ada agar tidak dapat dibelanjakan dengan viewing key yang dicuri. Hal ini tidak membuat checkout yang disusupi menjadi tidak berbahaya: penyerang yang mengendalikan situs web dapat mengganti alamat yang ditampilkan kepada pelanggan di masa mendatang.
 
-BTCPay Server adalah sistem gratis dan terdesentralisasi untuk menerima pembayaran cryptocurrency.  
-Ini bukan perantara pembayaran dan tidak menyimpan dana apa pun. Semua pembayaran langsung masuk ke dompet merchant.  
-Ini bisa berupa dompet pribadi atau pengaturan multisig di dalam sebuah organisasi.
+<a id="how-to-set-up-btcpay-server-for-accepting-zcash"></a>
+<a id="deploying-btcpay-server-with-zcash-support"></a>
+<a id="preparing-your-server"></a>
 
-Server menangani tugas-tugas koordinasi:
+## Menginstal BTCPay Server dengan Zcash
 
-- menghasilkan alamat unik untuk setiap pesanan  
-- melacak kapan pembayaran diterima dan menghubungkannya dengan pesanan  
-- menerbitkan tanda terima dan notifikasi  
-- menyediakan antarmuka pembayaran bagi pelanggan
+### Menyiapkan host
 
-Semuanya berjalan di bawah kendali pemilik toko, tanpa bergantung pada layanan pihak ketiga.
+Gunakan host Linux yang didukung, akses shell administratif, domain, dan penyimpanan persisten untuk database BTCPay serta data dompet. Gunakan rilis BTCPay terkini yang kompatibel dengan plugin. Untuk pengaturan HTTPS publik di bawah ini, arahkan domain ke host dan ikuti persyaratan port serta firewall BTCPay. Ikuti [instruksi deployment Docker resmi](https://docs.btcpayserver.org/Docker/installation/) untuk prasyarat sistem operasi dan instalasi Docker.
 
-Zcash adalah mata uang kripto yang dibangun di atas zero-knowledge proofs. Ini mendukung model transaksi yang sepenuhnya privat.  
-Saat menggunakan alamat terlindungi (selanjutnya hanya disebut sebagai "alamat"), pengirim, penerima, dan jumlah transaksi tidak akan terungkap di blockchain.
+Konfigurasi Zcash default menggunakan layanan `lightwalletd` publik dan tidak mengunduh node Zcash penuh. Menjalankan node Zebra sendiri memerlukan memori dan ruang disk yang jauh lebih besar; gunakan [persyaratan Zebra terkini](https://zebra.zfnd.org/user/requirements.html) saat menentukan kapasitas host tersebut.
 
-Bagi toko online, ini berarti:
+### Menginstal server baru
 
-- Pembeli dapat menyelesaikan pembayaran tanpa mengungkap riwayat keuangan mereka
-- Penjual menerima pembayaran tanpa mengekspos alamat, volume penjualan, atau struktur transaksi mereka
-- Tidak ada pengamat eksternal yang dapat menghubungkan pembayaran dengan pesanan atau data pelanggan
+Jalankan perintah berikut di shell administratif yang dijelaskan oleh instruksi Docker BTCPay. Ganti `btcpay.example.com` dengan domain kamu:
 
-### Contoh Praktis
-
-Seorang pengguna membuat pesanan dan memilih Bitcoin atau USDT sebagai metode pembayaran.  
-Situs web menghasilkan alamat pembayaran dan menampilkan jumlahnya.  
-Setelah pembayaran dilakukan, alamat ini disimpan di blockchain dan menjadi publik.  
-Seorang penyerang hanya perlu menghubungkan satu pesanan ke alamat tersebut untuk mendapatkan visibilitas jangka panjang terhadap seluruh riwayat transaksinya.
-
-Sekarang bayangkan situasi yang sama dengan Zcash.  
-BTCPay Server menghasilkan alamat terlindungi. Pembeli mengirimkan pembayaran.  
-Dari perspektif blockchain, tidak ada yang terjadi. Tidak ada data publik untuk dianalisis.  
-Server menerima konfirmasi, menghubungkannya ke pesanan, dan menyelesaikan prosesnya.
-
-Bagi pihak luar mana pun, terlihat seolah-olah tidak ada yang terjadi.  
-Semua logika tetap berada di antara toko dan pelanggan - sebagaimana mestinya.
-
-Solusi ini tidak mengorbankan otomatisasi atau kegunaan.  
-Semuanya bekerja sama seperti pada mata uang kripto lainnya, hanya saja tanpa risiko kebocoran data.
-
-
-
-## Cara Kerja BTCPay Server
-
-BTCPay Server bertindak sebagai jembatan pemrosesan pembayaran antara platform e-commerce kamu dan blockchain. Berikut adalah cara alur kerjanya:
-
-1. **Pelanggan membuat pesanan** di situs web kamu (misalnya WooCommerce, Magento, atau platform apa pun dengan integrasi BTCPay).
-
-2. **Toko meminta invoice pembayaran** dari BTCPay Server. Server menghasilkan invoice unik dengan:
-   - Jumlah pesanan
-   - Timer hitung mundur
-   - Sebuah Zcash Unified Address (UA) - misal, `u1...` - yang secara default menyertakan penerima Orchard terlindungi.
-
-3. **Pelanggan melihat halaman pembayaran** dan mengirim ZEC ke alamat yang telah disediakan.
-
-4. **BTCPay Server memantau blockchain**, memeriksa pembayaran terhadap:
-   - Jumlah yang diharapkan
-   - Alamat penerima
-   - Timestamp invoice
-
-5. **Setelah transaksi terdeteksi dan dikonfirmasi**, BTCPay akan memberi tahu toko tersebut.
-
-6. **Pelanggan menerima konfirmasi pembayaran.** Secara opsional, server dapat mengirimkan tanda terima melalui email.
-
-Seluruh proses ini terjadi secara **otomatis**, tanpa perantara atau kustodial.  
-BTCPay Server **tidak menyimpan dana apa pun** - ia hanya menghubungkan sistem pesanan ke blockchain secara aman dan privat.
-## Di Mana Dana Disimpan? Siapa yang Mengontrol Private Keys?
-
-BTCPay Server **bukan** sebuah dompet dan **tidak memerlukan private keys**.  
-Semua dana dikirimkan **secara langsung** ke dompet merchant. Keamanan dipastikan dengan menggunakan **arsitektur berbasis viewing key**.
-
-### Cara Kerjanya
-
-- **Dompet dibuat sebelumnya.**  
-  Merchant menggunakan dompet Zcash yang mendukung viewing key - seperti [Zkool](https://github.com/hhanh00/zkool2/) atau Wallet[Zingo!](https://zingolabs.org/).  
-  Daftar lengkap tersedia di [ZecHub.wiki](https://zechub.wiki/wallets).
-
-- **BTCPay Server terhubung melalui viewing key.**  
-  Viewing key adalah **kunci read-only**: kunci ini dapat mendeteksi pembayaran masuk dan menghasilkan alamat penerima baru,  
-  tetapi tidak dapat membelanjakan dana. Server tidak menyimpan frasa pemulihan atau private key.
-
-- **Data blockchain diakses melalui server `lightwalletd`.**  
-  Kamu dapat menggunakan node publik seperti `https://zec.rocks`, atau menjalankan stack `Zebra + lightwalletd` milikmu sendiri untuk kedaulatan penuh.
-
-- **Setiap pesanan mendapatkan alamat unik.**  
-  Viewing key memungkinkan server untuk menurunkan alamat terlindungi Zcash baru untuk setiap faktur,  
-  sehingga pelacakan pembayaran yang aman dapat dilakukan dan penggunaan ulang alamat dapat dicegah.
-
-- **Kamu memegang kendali penuh atas dana tersebut.**  
-  Bahkan jika server disusupi, tidak ada yang bisa mencuri uangmu - hanya metadata pembayaran yang mungkin terekspos.
-
-Desain ini memisahkan **infrastruktur** dari **kontrol aset**.  
-Kamu dapat memperbarui, melakukan migrasi, atau menginstal ulang BTCPay Server tanpa menempatkan dana apa pun dalam risiko.
-
-## Cara Menyiapkan BTCPay Server untuk Menerima Zcash
-
-Di bagian sebelumnya, kami telah menjelaskan bagaimana BTCPay Server bekerja dengan Zcash dan mengapa hal ini penting untuk pembayaran yang menjaga privasi. Sekarang saatnya untuk mempraktikkannya secara langsung.
-
-Pengaturan persis kamu akan bergantung pada beberapa faktor:
-
-- Apakah kamu sudah memiliki instansi BTCPay Server?
-- Apakah kamu ingin menggunakan lightwalletd publik atau menjalankan full node milikmu sendiri?
-- Apakah server akan dijalankan di VPS atau di rumah?
-
-Bab ini mencakup semua skenario konfigurasi saat ini - mulai dari pengaturan minimal hingga penerapan yang sepenuhnya berdaulat.
-
-Kita akan membahas hal-hal berikut:
-
-- Cara melakukan deployment semuanya dari awal di VPS, termasuk full node (Zebra)
-- Cara menjalankan BTCPay Server di rumah sambil menyembunyikan IP kamu menggunakan **Cloudflare Tunnel**
-- Cara mengaktifkan dan mengonfigurasi dukungan Zcash di dalam antarmuka web BTCPay Server
-- Cara mengintegrasikan BTCPay dengan situs web atau toko online kamu
-
-
-## Menjalankan BTCPay Server dengan Dukungan Zcash
-
-Mari kita lanjut ke pengaturan yang sebenarnya. Di bagian ini, kita akan menginstal BTCPay Server dengan dukungan Zcash - baik pada VPS baru atau dengan menambahkan dukungan ZEC ke instance yang sudah ada.
-
-Jika kamu sudah menjalankan BTCPay Server (misalnya untuk BTC atau Lightning), kamu tidak perlu menginstal ulang semuanya - cukup aktifkan plugin ZEC.
-
-Kami akan memandu kamu melalui berbagai konfigurasi, mulai dari pengaturan minimal menggunakan `lightwalletd` node publik hingga instalasi yang sepenuhnya berdaulat dengan full node milikmu sendiri.  
-Opsi terbaik bergantung pada lokasi server kamu dan seberapa besar kemandirian yang kamu inginkan dari infrastruktur eksternal.
-
-> Dokumentasi plugin resmi:  
-> [https://github.com/btcpay-zcash/btcpayserver-zcash-plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
->
-> **Peringatan - satu dompet per instance:**  
-> Plugin Zcash menggunakan **satu dompet bersama** di **semua store** dalam instance BTCPay.  
-> Jika kamu menjalankan beberapa store independen pada satu instance, mereka akan berbagi dompet Zcash yang sama.  
-> Gunakan instance terpisah jika kamu membutuhkan isolasi dompet yang ketat.
-
----
-
-### Konfigurasi VPS yang Direkomendasikan
-
-Sebelum melakukan instalasi, pastikan kamu sudah memiliki:
-
-- Sebuah VPS dengan **Ubuntu 22.04+**
-- Nama domain yang mengarah ke alamat IP server kamu (melalui DNS)
-- `git`, `docker`, dan `docker-compose` sudah terinstal
-- Akses SSH ke server
-
----
-
-## Menyiapkan Server Kamu (bagian tersembunyi)
-
-<details>
-  <summary>Klik untuk memperluas</summary>
-
-Untuk menyebarkan BTCPay Server dengan dukungan Zcash, kamu akan membutuhkan hal-hal berikut:
-
-### 1. VPS dengan Ubuntu 22.04 atau yang lebih baru
-
-Kami menyarankan penggunaan instalasi minimal dari **Ubuntu Server 22.04 LTS**.  
-Penyedia VPS apa pun yang menawarkan alamat IP khusus akan dapat digunakan.
-
-**Persyaratan minimum**:  
-- 2 core CPU  
-- 4 GB RAM  
-- 40 GB ruang disk
-
-Pengaturan ini sudah cukup jika kamu menggunakan lightwalletd untuk Zcash.  
-Jika kamu berencana menjalankan **node full Zcash**, kamu akan membutuhkan **setidaknya 300 GB** ruang disk kosong.
-
----
-
-### 2. Nama domain yang mengarah ke server kamu
-
-Di dashboard penyedia DNS kamu, buatlah sebuah record `A` untuk subdomain (misalnya `btcpay.example.com`) yang mengarah ke alamat IP VPS kamu.
-
-Domain ini akan digunakan untuk mengakses BTCPay Server dari browser  
-dan untuk membuat **sertifikat SSL gratis** secara otomatis melalui Let's Encrypt.
-
----
-
-### 3. Akses SSH ke server
-
-Untuk menginstal BTCPay Server, kamu harus terhubung ke VPS milikmu melalui SSH.  
-Dari terminal kamu, jalankan:
-
-`ssh root@YOUR_SERVER_IP`
-
-Jika kamu menggunakan macOS, Linux, atau WSL di Windows, SSH sudah tersedia di terminal.
-Pada Windows biasa, gunakan klien SSH seperti **PuTTY**.
-
----
-
-### 4. Instal Git, Docker, dan Docker Compose
-
-Setelah terhubung melalui SSH, perbarui paket sistem kamu dan instal komponen yang diperlukan:
-
-```
-sudo apt update && sudo apt upgrade -y
-sudo apt install git curl docker.io docker-compose-plugin -y
-sudo systemctl enable docker
-```
-
-> Pada Ubuntu 22.04 dan yang lebih baru, `docker-compose` dari APT sudah usang.
-> Paket yang direkomendasikan adalah `docker-compose-plugin`, yang menyediakan perintah `docker compose` (perhatikan penggunaan spasi alih-alih tanda hubung).
-
-Lingkungan server kamu sekarang sudah siap untuk menginstal BTCPay Server.
-
-</details>
-
----
-
-### Langkah 1: Klon Repositori
-
-Buat direktori kerja dan unduh deployment Docker BTCPay Server:
-
-```
-mkdir BTCPayServer
-cd BTCPayServer
+```bash
+mkdir -p ~/BTCPayServer
+cd ~/BTCPayServer
 git clone https://github.com/btcpayserver/btcpayserver-docker
 cd btcpayserver-docker
-```
 
----
-
-### Langkah 2: Ekspor Variabel Lingkungan
-
-Ganti `btcpay.example.com` dengan domain kamu yang sebenarnya:
-
-```
 export BTCPAY_HOST="btcpay.example.com"
 export NBITCOIN_NETWORK="mainnet"
-export BTCPAYGEN_CRYPTO1="btc"
-export BTCPAYGEN_CRYPTO2="zec"
-export BTCPAYGEN_REVERSEPROXY="nginx"
+export BTCPAYGEN_CRYPTO1="zec"
 export BTCPAYGEN_LIGHTNING="none"
-```
+export BTCPAYGEN_REVERSEPROXY="nginx"
 
-> Jika kamu berencana untuk menambahkan Monero atau Litecoin nanti, kamu bisa menyertakannya sekarang:
-
-```
-export BTCPAYGEN_CRYPTO3="ltc"
-export BTCPAYGEN_CRYPTO4="xmr"
-```
-
-Kamu dapat menambahkan koin baru kapan saja dengan mengekspor variabel yang sesuai dan menjalankan ulang skrip setup:
-
-`. ./btcpay-setup.sh -i`
-
-Untuk panduan ini, kita hanya akan fokus pada **Zcash**.
-
----
-
-### Langkah 3: Jalankan Installer
-
-Jalankan skrip pengaturan untuk membangun dan meluncurkan server:
-
-`. ./btcpay-setup.sh -i`
-
-Skrip ini akan menginstal dependensi, membuat `docker-compose.yml`, memulai layanan, dan mengonfigurasi `systemd`.
-Proses ini memakan waktu sekitar 5 menit.
-
-Setelah selesai, instansi BTCPay Server kamu akan tersedia di:
-
-`https://btcpay.example.com`
-
-> Jika kamu sedang memodifikasi instalasi yang sudah ada (misalnya menambahkan ZEC), pastikan untuk menghentikan dan memulai ulang server dengan pengaturan baru:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-btcpay-down.sh
 . ./btcpay-setup.sh -i
 ```
 
-Kemudian lanjutkan ke bagian berikutnya untuk mengonfigurasi Zcash di antarmuka web BTCPay Server.
+Contoh ini mengaktifkan ZEC. Untuk menerima Bitcoin juga, jalankan `export BTCPAYGEN_CRYPTO2="btc"` sebelum menjalankan setup dan siapkan kapasitas untuk node tambahan. Pada instalasi yang sudah ada, pertahankan mata uang yang diaktifkan dan pengaturan lainnya; tambahkan ZEC pada slot `BTCPAYGEN_CRYPTO` yang belum digunakan.
 
+Gunakan **repository `btcpayserver/btcpayserver-docker` resmi**. Fragmen [Zcash terkini](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml) menjalankan Zkool GraphQL. Instruksi lama yang menggunakan branch `feat/zec` dari fork `btcpay-zcash` menjelaskan backend dompet sebelumnya.
 
+Buka alamat HTTPS kamu dan segera daftarkan akun pertama; akun tersebut menjadi administrator server. Buat toko, lalu buka **Plugins → Plugin Directory** dan instal **Zcash**. Pastikan paket yang dipilih adalah **2.0.0**, sebagaimana tercantum dalam [entri direktori plugin](https://plugin-builder.btcpayserver.org/public/plugins/zcash-plugin), lalu mulai ulang BTCPay saat diminta. Periksa hasilnya di **Plugins → Installed Plugins**.
 
-## Menjalankan Zcash Full Node Milikmu Sendiri
+### Memeriksa layanan dompet
 
-Jika kamu lebih memilih untuk **tidak** bergantung pada node `lightwalletd` publik, kamu dapat menjalankan full Zcash node milikmu sendiri bersama dengan lightwalletd di server yang sama.  
-Ini memberimu **otonomi penuh** - tanpa ketergantungan eksternal, tidak memerlukan kepercayaan.
+Fragmen Docker terkini menyediakan pengaturan BTCPay berikut:
 
----
-
-### Langkah 1: Pastikan Ruang Disk Mencukupi
-
-Sebuah full node Zcash lengkap (Zebra + lightwalletd) saat ini membutuhkan **300+ GB** ruang disk, dan ukurannya terus bertambah.
-
-Rincian:
-
-- Database blockchain Zebra: ~260-270 GB
-- Pengindeksan lightwalletd: ~15-20 GB
-
-#### Penyimpanan yang direkomendasikan:
-
-- **400 GB+** jika server digunakan **hanya** untuk pembayaran Zcash
-- **800 GB+** jika server juga menjalankan BTCPay Server, PostgreSQL, Nginx, dll.
-
-> Idealnya gunakan disk SSD/NVMe dengan **kapasitas 1 TB**, terutama jika kamu tidak berencana untuk melakukan pruning data secara rutin.
-
----
-
-### Langkah 2: Atur Variabel Lingkungan
-
-Tambahkan hal berikut ke pengaturan lingkungan kamu untuk mengaktifkan konfigurasi full node:
-
+```text
+BTCPAY_ZEC_WALLET_BACKEND_TYPE=ZkoolGraphQL
+BTCPAY_ZEC_WALLET_GRAPHQL_URI=http://zkool_graphql:8000/graphql
 ```
+
+Endpoint GraphQL adalah layanan manajemen dompet, bukan endpoint checkout publik. Fragmen default mengizinkan akses tanpa autentikasi di dalam jaringan Docker dan tidak memublikasikan port 8000 ke host. Batasi akses hanya untuk layanan tepercaya. Gunakan database penerima khusus; jangan hubungkan layanan dompet untuk membelanjakan dana.
+
+Untuk layanan Zkool yang dikelola secara terpisah dan diautentikasi dengan JWT, plugin mendukung `BTCPAY_ZEC_WALLET_GRAPHQL_TOKEN`. Lindungi koneksi dan kelola masa berlaku token sebagaimana dijelaskan dalam [referensi konfigurasi](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration).
+
+## Memilih koneksi lightwalletd
+
+### Menggunakan layanan publik default
+
+Fragmen `zcash` standar memulai Zkool dengan `--lwd-url https://zec.rocks:443`. Tidak diperlukan fragmen tambahan. Ketersediaan dan sinkronisasi bergantung pada layanan tersebut serta host kamu sendiri.
+
+<a id="connecting-to-an-external-lightwalletd-node"></a>
+
+### Menghubungkan ke layanan lain
+
+Salin fragmen Zcash terkini sebelum menyesuaikannya:
+
+```bash
+cd ~/BTCPayServer/btcpayserver-docker
+cp docker-compose-generator/docker-fragments/zcash.yml \
+   docker-compose-generator/docker-fragments/zcash-external.custom.yml
+```
+
+Dalam `zcash-external.custom.yml`, ubah URL tepat setelah `--lwd-url` menjadi endpoint `lightwalletd` pilihan kamu. Pertahankan layanan Zkool, volume, dan pengaturan GraphQL BTCPay dalam file tersebut. Gunakan TLS untuk koneksi melalui jaringan publik.
+
+Untuk deployment yang selain itu tidak disesuaikan, pilih dengan:
+
+```bash
+export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash;zcash-fullnode"
+export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-external.custom"
+. ./btcpay-setup.sh -i
+```
+
+Jika kamu sudah menggunakan fragmen opsional lain, pertahankan fragmen tersebut dalam daftar yang dipisahkan titik koma dan hapus pilihan Zcash yang bertentangan. Entri `.env` bernama `ZCASH_LIGHTWALLETD` tidak mengubah endpoint dalam fragmen saat ini.
+
+<a id="running-your-own-zcash-full-node"></a>
+
+### Menjalankan node sendiri
+
+Deployment resmi juga menyertakan [fragmen full node Zcash](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml) yang berisi Zebra, `lightwalletd`, dan Zkool. Tinjau image, kebutuhan sumber daya, dan konfigurasinya saat ini sebelum mengaktifkannya. Dalam konfigurasi tanpa fragmen opsional lain, pilih dengan:
+
+```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash"
 export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-fullnode"
-```
-
-Ini akan mencakup fragmen `zcash-fullnode`, yang menjalankan `zebrad` dan `lightwalletd` di dalam BTCPay Server.
-
----
-
-### Langkah 3: Jalankan Kembali Installer
-
-`. ./btcpay-setup.sh -i`
-
-Skrip ini akan:
-
-* Unduh image Docker untuk Zebra dan lightwalletd
-* Siapkan layanan di dalam stack BTCPay
-* Hubungkan plugin Zcash ke instance `lightwalletd` **lokal**
-
-> **Sinkronisasi blockchain secara penuh mungkin memakan waktu beberapa hari**, terutama pada server VPS dengan sumber daya rendah.
-> Sebelum sinkronisasi selesai, pembayaran terlindungi tidak akan tersedia.
-
-
-## Menghubungkan ke Node lightwalletd Eksternal
-
-Dalam kebanyakan kasus, otonomi penuh tidak diperlukan - dan merchant mungkin tidak ingin menghabiskan waktu dan ruang disk untuk menjalankan Zcash full node.  
-Secara default, BTCPay Server terhubung ke `lightwalletd` node publik untuk menangani pembayaran terlindungi tanpa perlu mengunduh seluruh blockchain.
-
-Endpoint default adalah:
-
-`https://zec.rocks:443`
-
-Namun, kamu dapat mengonfigurasi BTCPay Server untuk terhubung ke **node `lightwalletd` eksternal apa pun**, seperti:
-
-`https://lightwalletd.example:443`
-
-Bagian ini menunjukkan cara melakukannya menggunakan **fragmen Docker kustom**.
-
-> Contoh konfigurasi lengkap dengan semua variabel lingkungan tersedia di repositori [plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml).  
-> Langkah-langkah di bawah ini menunjukkan pengaturan kerja minimal.
-
----
-
-### Langkah 1: Buat Fragmen Docker Kustom
-
-Di dalam direktori proyek BTCPayServer kamu, buatlah sebuah file fragmen kustom:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-mkdir -p docker-compose-generator/docker-fragments
-nano docker-compose-generator/docker-fragments/zcash-lightwalletd.custom.yml
-```
-
-Tambahkan konten berikut:
-
-```
-exclusive:
-- zcash
-```
-
-Direktif `exclusive` memastikan bahwa hanya satu fragmen dengan label yang sama (`zcash` dalam hal ini) yang dapat aktif pada satu waktu.
-Ini mencegah konflik konfigurasi - sebagai contoh, kamu tidak dapat menjalankan fragmen `zcash-fullnode` dan fragmen eksternal kustom `lightwalletd` ini secara bersamaan.
-Dengan menandainya sebagai `exclusive: zcash`, BTCPay Server akan secara otomatis menonaktifkan kontainer default `zcash-fullnode` dan `lightwalletd` internal, sehingga memungkinkan kamu untuk terhubung ke node eksternal milikmu sendiri sebagai gantinya.
-
----
-
-### Langkah 2: Atur Variabel Lingkungan
-
-Di terminal:
-
-```
-export BTCPAYGEN_EXCLUDE_FRAGMENTS="$BTCPAYGEN_EXCLUDE_FRAGMENTS;zcash"
-export BTCPAYGEN_ADDITIONAL_FRAGMENTS="$BTCPAYGEN_ADDITIONAL_FRAGMENTS;zcash-lightwalletd.custom"
-```
-
----
-
-### Langkah 3: Tentukan Alamat Node Eksternal
-
-Buka berkas `.env` kamu:
-
-`nano .env`
-
-Tambahkan baris berikut, ganti URL dengan endpoint pilihanmu:
-
-`ZCASH_LIGHTWALLETD=https://lightwalletd.example:443`
-
-Kamu dapat menggunakan:
-
-* Sebuah **node publik**, seperti `https://zec.rocks:443`
-* Node milikmu sendiri yang di-host secara mandiri, yang diterapkan terpisah dari BTCPay Server
-
-> Jika `lightwalletd` eksternal tidak tersedia atau kelebihan beban, pembayaran terlindungi akan gagal.
-> Untuk layanan kritis, pilihlah **endpoint yang stabil dan terbukti** (seperti `zec.rocks` default).
-
-> Ingin melakukan self-host `lightwalletd`?
-> Kamu dapat menggunakan `docker-compose.lwd.yml` dari repositori [Zebra](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml).
-> **Peringatan:** Pengaturan ini tidak didokumentasikan secara resmi dan memerlukan pengaturan TLS manual, port forwarding, serta konfigurasi firewall - hanya direkomendasikan untuk pengguna tingkat lanjut.
-
----
-
-### Langkah 4: Jalankan Kembali Installer
-
-`. ./btcpay-setup.sh -i`
-
-BTCPay Server akan menerapkan konfigurasi kustom kamu dan terhubung ke `lightwalletd` node yang ditentukan.
-
-Mulai sekarang, plugin Zcash akan menggunakan endpoint eksternal tersebut untuk menangani transaksi terlindungi.
-
-
-## Menjalankan BTCPay Server di Rumah dengan Cloudflare Tunnel
-
-Ingin menerima pembayaran Zcash sambil menjalankan BTCPay Server pada perangkat rumah — seperti Raspberry Pi 5 atau server lokal lainnya **tanpa IP statis**?  
-Kamu dapat mengekspos instans kamu ke internet secara aman menggunakan **Cloudflare Tunnel**.
-
-Metode ini menghindari port forwarding dan menyembunyikan alamat IP asli kamu dari publik - sambil tetap menjaga server kamu dapat diakses melalui HTTPS.
-
-Ini juga membantu kamu **menghindari biaya menyewa VPS**, yang sangat ideal jika pembayaran cryptocurrency hanyalah fitur opsional dan bukan inti dari bisnis kamu.
-
----
-
-### Langkah 1: Instal Cloudflare Tunnel
-
-1. Buat akun di [cloudflare.com](https://www.cloudflare.com) dan tambahkan domain kamu.
-2. Pada **home server** kamu, instal Cloudflare Tunnel menggunakan repositori paket resmi Cloudflare:
-
-```bash
-sudo mkdir -p --mode=0755 /usr/share/keyrings
-curl -fsSL https://pkg.cloudflare.com/cloudflare-main.gpg | sudo tee /usr/share/keyrings/cloudflare-main.gpg >/dev/null
-echo "deb [signed-by=/usr/share/keyrings/cloudflare-main.gpg] https://pkg.cloudflare.com/cloudflared any main" | sudo tee /etc/apt/sources.list.d/cloudflared.list
-sudo apt update
-sudo apt install cloudflared
-```
-
-Jika `apt install cloudflared` gagal, instal `.deb` yang sesuai sebagai gantinya:
-
-```bash
-# Raspberry Pi / ARM64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-```bash
-# x86_64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-3. Autentikasi dengan Cloudflare:
-
-`cloudflared tunnel login`
-
-Perintah ini akan membuka jendela browser. Masuklah dan berikan otorisasi akses ke domain kamu.
-Cloudflare akan secara otomatis membuat file `credentials` dengan sebuah token di server kamu.
-
-4. Buat tunnel baru (kamu bisa menamainya `btcpay` atau apa pun):
-
-`cloudflared tunnel create btcpay`
-
-Ini menghasilkan berkas `btcpay.json` yang berisi ID tunnel dan kredensial - kamu akan membutuhkannya di langkah berikutnya.
-
----
-
-### Langkah 2: Membuat File Konfigurasi Tunnel
-
-Buat direktori konfigurasi (jika belum ada) dan buka berkas konfigurasi:
-
-```
-sudo mkdir -p /etc/cloudflared
-sudo nano /etc/cloudflared/config.yml
-```
-
-Tempelkan konfigurasi berikut:
-
-```
-tunnel: btcpay    # your tunnel name
-credentials-file: /root/.cloudflared/btcpay.json
-
-ingress:
-  - hostname: btcpay.example.com      # your domain
-    service: http://127.0.0.1:80
-  - service: http_status:404
-```
-
-#### Penjelasan:
-
-* `tunnel` - nama tunnel yang kamu buat sebelumnya
-* `credentials-file` - jalur ke file token yang dihasilkan selama `cloudflared tunnel login`
-* `hostname` - domain kamu yang terdaftar di Cloudflare (misalnya `btcpay.example.com`)
-* `service` - alamat lokal dari BTCPay Server kamu (biasanya `http://127.0.0.1:80` untuk Nginx)
-
-> Cloudflare akan memproksi lalu lintas secara aman ke server lokal kamu, tanpa mengekspos IP rumah kamu.
-
-
-### Langkah 3: Tambahkan Rekaman DNS untuk Tunnel Kamu
-
-Setelah membuat tunnel, Cloudflare biasanya akan **menambahkan record DNS CNAME secara otomatis** untuk domain kamu. Hasilnya akan terlihat seperti ini:
-
-`btcpay.example.com -> <UUID>.cfargotunnel.com`
-
-Jika tidak muncul secara otomatis, tambahkan secara manual:
-
-1. Buka [Cloudflare Dashboard](https://dash.cloudflare.com/) kamu
-2. Navigasi ke bagian **DNS**
-3. Tambahkan record CNAME baru:
-   - **Name**: `btcpay`
-   - **Target**: `<UUID>.cfargotunnel.com`  
-     Kamu dapat menemukan nilai tepatnya di file `btcpay.json` kamu atau dengan menjalankan:
-     
-`cloudflared tunnel list`
-     
-- **Status proxy**: Aktif (awan oranye)
-
-> Rekaman ini memastikan bahwa semua permintaan ke `btcpay.example.com` diarahkan melalui Cloudflare Tunnel, menyembunyikan alamat IP asli kamu dari publik.
-
----
-
-### Langkah 4: Aktifkan Tunnel saat Startup Sistem
-
-Agar tunnel dapat berjalan secara otomatis saat booting, instal sebagai layanan sistem:
-
-`sudo cloudflared service install`
-
-Kemudian aktifkan dan jalankan layanannya:
-
-```
-sudo systemctl enable cloudflared
-sudo systemctl start cloudflared
-```
-
-Periksa status:
-
-`sudo systemctl status cloudflared`
-
-Kamu akan melihat pesan seperti `Active: active (running)` dan konfirmasi bahwa `btcpay.example.com` sedang online.
-
-> Mulai sekarang, tunnel akan berjalan secara otomatis pada setiap reboot, dan BTCPay Server kamu akan dapat diakses secara publik - tanpa port forwarding dan tanpa mengekspos IP asli kamu.
-
----
-
-### Langkah 5: Menyelesaikan Pengaturan BTCPay Server
-
-Jika kamu hendak menginstal BTCPay Server untuk pertama kalinya, atur domain kamu sebelum menjalankan skrip pengaturan:
-
-`export BTCPAY_HOST="btcpay.example.com"`
-
-Ini memastikan domain yang benar digunakan saat membuat **konfigurasi Nginx** dan **sertifikat SSL**.
-
-Jika BTCPay Server sudah terinstal dan kamu hanya menambahkan tunnel-nya:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
 . ./btcpay-setup.sh -i
 ```
 
-Pengaturan ini akan membuat ulang konfigurasi dan menerapkan domain baru.
-Sekarang kamu seharusnya sudah bisa mengakses server kamu di:
+Pertahankan pilihan fragmen yang tidak terkait pada host yang sudah ada. Tunggu hingga node dan dompet penerima selesai sinkron sebelum menerima pembayaran. Jaga RPC node, `lightwalletd`, dan antarmuka manajemen dompet tetap privat; koneksi lokal bawaan tidak terenkripsi. Jika kamu mengekspos `lightwalletd` di luar jaringan host tepercaya, ikuti [panduan produksi](https://github.com/zcash/lightwalletd#production-usage).
 
-`https://btcpay.example.com`
+<a id="configuring-the-zcash-plugin-in-the-btcpay-server-web-interface"></a>
 
-> Baik kamu menggunakan `lightwalletd` publik atau full node milikmu sendiri, hal ini tidak memengaruhi tunnel.
-> Yang terpenting adalah BTCPay Server sedang mendengarkan pada `127.0.0.1:80` secara lokal.
+## Menghubungkan dompet toko
 
+1. Dalam dompet untuk membelanjakan dana, buat akun penerima terpisah untuk toko ini dan cadangkan informasi pemulihannya. Gunakan dompet yang dapat mengekspor **UFVK** untuk akun tersebut.
+2. Pilih toko yang benar di BTCPay, lalu buka **Wallets → ZEC**. Mengimpor key memerlukan izin untuk mengubah toko.
+3. Tempel UFVK. UFVK mainnet dimulai dengan `uview1`. Jangan masukkan frasa pemulihan, spending key, alamat pembayaran biasa, atau viewing key Sapling mandiri lama.
+4. Jika kamu memberikan **Birth Height**, gunakan tinggi blok pada atau sebelum aktivitas pertama akun tersebut. Untuk akun yang baru dibuat, catat tinggi chain sebelum menerima pembayaran pertamanya. Untuk akun yang sudah ada, gunakan birthday aslinya atau tinggi yang lebih awal agar pembayaran sebelumnya disertakan dalam pemindaian.
+5. Klik **Add account** untuk mengimpor key. Setelah akun penerima ditampilkan, pilih **Enabled**, pilih kebijakan konfirmasi, lalu klik **Save**. Tunggu sinkronisasi sebelum menerbitkan invoice pelanggan.
 
-## Mengonfigurasi Plugin Zcash di Antarmuka Web BTCPay Server
+Misalnya, dalam Zkool, buka akun toko, pilih **Backup** dari menu akun, lalu pilih **Full** pada halaman **Viewing Keys**. Salin unified full viewing key, bukan key khusus incoming. Lihat [instruksi ekspor key Zkool](https://hhanh00.github.io/zkool2/recipe/account.html#show-keys).
 
-> **Penting untuk pengaturan multi-store:**  
-> Dompet Zcash yang dikonfigurasi di sini bersifat **global** untuk instansi tersebut. Semua store akan menggunakan dompet ini kecuali jika kamu menjalankan instansi BTCPay yang terpisah.
+Plugin memeriksa bahwa akun penerima milik toko ini dan menolak receiving key yang tumpang tindih dan sudah ditetapkan di tempat lain. Gunakan akun terpisah untuk toko independen. Lihat [implementasi penyiapan dompet](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/Controllers/ZcashLikeStoreController.cs).
 
-Setelah berhasil menyebarkan instance BTCPay Server milikmu, kamu perlu melakukan beberapa konfigurasi dasar melalui antarmuka web admin.  
-Dokumentasi resmi menyediakan instruksi lengkap dalam bahasa Inggris - di sini, kita akan membahas langkah-langkah penting dan fokus secara khusus pada konfigurasi plugin Zcash.
+Versi 2.0 dapat mendeteksi pembayaran sebelum ditambang. Pengaturan ZEC mencakup opsi **Zero Confirmation**, opsi pembayaran terkonfirmasi, dan ambang konfirmasi kustom. Untuk pengaturan yang menunggu penambangan, pilih **At Least One** atau ambang yang lebih tinggi. Penyelesaian tanpa konfirmasi berarti menerima pembayaran sebelum dimasukkan ke dalam blok; aktifkan hanya jika sesuai dengan kebijakan pemenuhan kamu.
 
----
+## Memutakhirkan toko yang sudah ada
 
-### Langkah 1: Login ke Antarmuka Web
+[Catatan rilis 2.0.0](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0) menginstruksikan operator yang sudah ada untuk menonaktifkan pembayaran ZEC, membiarkan invoice yang ada kedaluwarsa, dan beralih ke dompet serta viewing key baru. [Dokumentasi migrasi](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#upgrading-to-20) membedakan instalasi `walletd` lama dari toko yang sudah menggunakan Zkool.
 
-Kunjungi instansi kamu di:
+Untuk instalasi lama:
 
-`[https://btcpay.example.com](https://btcpay.example.com)`
+1. Hentikan pembuatan invoice ZEC baru. Biarkan invoice yang belum selesai diselesaikan atau kedaluwarsa, lalu rekonsiliasi pembayarannya.
+2. Cadangkan database PostgreSQL BTCPay dan data dompet yang cocok secara bersamaan. Simpan dompet lama dan cadangan spending key-nya untuk pembayaran terlambat. Uji pemutakhiran pada salinan yang dipulihkan.
+3. Perbarui plugin ke **2.0.0** dan jalankan `btcpay-update.sh` dalam deployment Docker resmi untuk mendapatkan fragmen dompet baru. Jika kamu menggunakan fragmen kustom, perbarui konfigurasi tersebut juga.
+4. Buat akun penerima baru. Jika menggunakan kembali toko BTCPay yang sudah ada, hapus konfigurasi ZEC lamanya seperti dijelaskan di bawah sebelum mengimpor UFVK baru di **Wallets → ZEC**.
+5. Uji invoice baru, lalu terbitkan invoice pengganti untuk pesanan yang belum dibayar dan buka kembali checkout ZEC.
 
-- Masukkan login dan kata sandi administrator kamu.
-- Jika ini adalah pertama kalinya kamu masuk, kamu akan diminta untuk membuat akun.
-- Akun pertama yang kamu daftarkan akan secara otomatis diberikan hak istimewa admin.
+Untuk menggunakan kembali toko yang masih memiliki konfigurasi ZEC lama, operasi Greenfield yang didokumentasikan adalah `DELETE /api/v1/stores/{storeId}/payment-methods/ZEC-CHAIN`. Gunakan setelah menyelesaikan persiapan peralihan, lalu impor key baru. Operasi ini menghapus pengaturan metode pembayaran toko sambil mempertahankan riwayat invoice. Ini adalah tindakan migrasi, bukan langkah instalasi biasa.
 
----
+Pembayaran yang dikirim ke alamat lama tetap masuk ke dompet sebelumnya. Rekonsiliasi di sana; pemutakhiran plugin tidak mengalihkan alamat lama atau mentransfer dana.
 
-### Langkah 2: Instal Plugin Zcash
+Untuk toko yang sudah menggunakan backend Zkool prarilis, ikuti instruksi terpisah dalam README: pertahankan database penerima serta identitas toko/akun. Impor yang terverifikasi dapat mempertahankan alamatnya, sedangkan nomor dan label akun lama saja tidak cukup untuk membuktikan bahwa akun tersebut diimpor sebagai watch-only. Pulihkan database, data dompet, dan plugin yang cocok secara bersamaan jika kamu melakukan rollback.
 
-1. Di menu utama, buka:
+<a id="test-your-zec-payment-flow"></a>
 
-`Plugins -> Browse Plugins`
+## Menguji pembayaran
 
-2. Temukan plugin **Zcash (ZEC)**. Gunakan bilah pencarian jika perlu.
-3. Klik **Install** dan konfirmasi.
+Buat invoice kecil di **ZEC** dan bayar dari dompet lain. Periksa jumlah dan alamat, pembayaran yang ditampilkan dalam dompet penerima, serta status akhir invoice BTCPay.
 
-> Ulangi proses ini untuk altcoin lain apa pun yang kamu aktifkan selama konfigurasi server.
+Dengan kebijakan pembayaran terkonfirmasi, invoice biasanya berpindah dari **New** ke **Processing** saat pembayaran terdeteksi, lalu ke **Settled** saat ambang konfirmasi yang diperlukan tercapai. Animasi checkout visual bukan pengganti untuk memeriksa status invoice. Jika penyelesaian tanpa konfirmasi diaktifkan, **Settled** sendiri tidak membuktikan bahwa pembayaran telah dimasukkan ke dalam blok.
 
-Setelah instalasi, klik **Restart Server** untuk memuat ulang antarmuka dengan plugin yang aktif.
+Sebelum menghubungkan pesanan pelanggan, periksa juga cara integrasi kamu menangani invoice kedaluwarsa, pembayaran sebagian, dan notifikasi duplikat. Cocokkan pesanan dengan invoice-nya dan periksa pengecualian pembayaran sebelum pemenuhan. Lihat [dokumentasi invoice BTCPay](https://docs.btcpayserver.org/Users/invoices/).
 
+<a id="integrating-btcpay-server-with-your-website"></a>
 
-### Langkah 3: Hubungkan Dompet Kamu melalui Viewing Key
+## Menghubungkan situs web kamu
 
-Setelah menginstal plugin, bagian **Zcash** baru akan muncul di menu pengaturan.
+<a id="api-integration"></a>
+<a id="generating-an-api-key"></a>
 
-1. Buka:
+### Greenfield API
 
-`Zcash -> Settings`
+Buat API key dengan cakupan toko yang dapat membuat dan melihat invoice. Simpan di backend kamu. Jangan letakkan dalam JavaScript browser atau halaman publik. Tambahkan izin lain hanya jika integrasi memerlukannya.
 
-2. Tempelkan **Unified Full Viewing Key (UFVK)** kamu - BTCPay akan menurunkan Unified Address untuk setiap invoice dan mendeteksi pembayaran terlindungi yang masuk.
+<a id="example-creating-an-invoice-via-api"></a>
 
-> **Catatan:** viewing key Sapling lama didukung, tetapi untuk menggunakan Alamat Orchard/Unified, kamu harus menyediakan **UFVK**.
+Kirim permintaan invoice ke:
 
-
-   Contoh format:
-
-`uview184syv9wftwngkay8d...`
-
-3. Masukkan nilai pada kolom tinggi blok (Block height)
-
-* **Pengaturan pertama kali dengan dompet baru (frasa pemulihan baru):** masukkan tinggi blok Zcash saat ini (kamu dapat mengeceknya di 3xpl.com/zcash) - ini akan mempercepat pemindaian awal.
-* **Migrasi pada server yang sama dari pengaturan lama yang hanya menggunakan Sapling ke Unified Addresses / Orchard:** biarkan kolom ini kosong.
-* **Memindahkan store kamu ke server baru dengan dompet/UFVK yang sama:** secara opsional masukkan birth height - perkiraan tinggi dari pesanan berbayar pertama di store kamu (sesuaikan dengan tanggal pesanan di 3xpl untuk mempersempit pemindaian). Jika tidak yakin, biarkan kosong.
-
-> Belum semua dompet mendukung ekspor **Unified Full Viewing Key (UFVK)**.  
-> Opsi yang direkomendasikan:  
-> – [**Zkool**](https://github.com/hhanh00/zkool2/)  
-> – [**Zingo! Wallet (versi untuk PC)**](https://zingolabs.org/)  
-> Di kedua aplikasi tersebut, cari ekspor UFVK di bagian backup/ekspor.
-
-Kunci-kunci ini mendukung **rotasi alamat otomatis**, yang berarti:
-- Setiap pelanggan mendapatkan alamat pembayaran yang **unik**
-- Kamu melihat saldo yang **tunggal dan terpadu**
-
-Kamu dapat menemukan daftar kompatibilitas yang lebih luas di [ZecHub -> Dompet](https://zechub.wiki/wallets).
-
-Setelah semua kolom diisi, klik **Simpan**.
-
----
-
-### Uji Alur Pembayaran ZEC Kamu
-
-Selamat - dompet Zcash kamu sekarang telah terhubung ke BTCPay Server.
-
-Mari kita jalankan sebuah pengujian:
-
-1. Buka:
-
-`Invoices -> Create New`
-
-2. Buat invoice uji coba untuk jumlah kecil di ZEC.
-3. Kirim dana dari **dompet yang berbeda** (bukan dompet yang terhubung ke BTCPay).
-4. Setelah transaksi terdeteksi, halaman invoice akan menampilkan perayaan visual.
-5. Pastikan status invoice berubah menjadi **Paid**.
-
-Jika semuanya berfungsi dengan baik - kamu sudah siap untuk mengintegrasikan pembayaran ZEC ke dalam situs web kamu menggunakan API atau plugin CMS.
-
-
-
-## Mengintegrasikan BTCPay Server dengan Situs Web Kamu
-
-Setelah dompet Zcash kamu terhubung ke BTCPay Server, kamu dapat mengintegrasikan sistem pembayaran ke dalam situs web kamu.  
-Ada beberapa cara untuk melakukan ini - mulai dari akses API langsung hingga plugin siap pakai untuk platform CMS populer.
-
----
-
-### Opsi Integrasi
-
-- **Integrasi API**  
-  Ideal untuk situs web atau sistem buatan sendiri tanpa CMS.  
-  Memberikan kamu kontrol penuh atas pembuatan invoice, pelacakan pembayaran, dan notifikasi - semuanya di dalam antarmuka dan logika milikmu sendiri.  
-  Memerlukan pengetahuan pemrograman dasar, jadi tugas ini paling baik ditangani oleh developer kamu.
-
-- **Plugin CMS**  
-  Tersedia untuk platform seperti **WooCommerce**, **PrestaShop**, dan lainnya.  
-  Plugin ini memungkinkan kamu menerima pembayaran hanya dalam beberapa menit - tanpa perlu coding.
-
-- **Tombol Pembayaran atau Iframe**  
-  Metode termudah.  
-  Sangat cocok untuk landing page, situs web pribadi, atau situs apa pun di mana kamu hanya ingin menyematkan tautan donasi atau widget checkout.
-
----
-
-### Integrasi API
-
-Jika kamu menggunakan platform kustom (atau tanpa CMS sama sekali), API adalah opsi terbaik.  
-Ini memberimu fleksibilitas penuh: kamu dapat membuat invoice, melacak statusnya, menerima notifikasi, dan mengontrol pengalaman pengguna sepenuhnya.
-
-> Catatan: Bahkan beberapa plugin CMS menggunakan API di balik layar, jadi membuat kunci API sering kali menjadi **langkah pertama yang diperlukan**, terlepas dari metode integrasi yang kamu gunakan.
-
-Langkah berikutnya: buat kunci API untuk tokomu dan mulailah menggunakan [Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/) untuk membangun integrasimu.
-
-
-### Membuat API Key
-
-Untuk mengintegrasikan BTCPay Server dengan situs web atau aplikasi kamu, kamu perlu membuat kunci API.
-
-1. Masuk ke BTCPay Server dan buka **menu pengguna** (pojok kanan atas)
-2. Buka **API Keys**
-3. Klik **Create a new API key**
-4. Masukkan nama untuk kunci kamu
-5. Di bagian **Permissions**, aktifkan:
-   - `Can create invoice`
-   - `Can view invoice`
-   - *(Opsional)* `Can modify store settings` - hanya jika kamu membutuhkan manajemen tingkat toko
-
-6. Klik **Generate**. API key pribadi kamu akan ditampilkan - salin dan simpan dengan aman.
-
-> Kunci ini memberikan akses ke faktur toko kamu.  
-> **Jangan** membagikannya secara publik atau mengeksposnya dalam kode sisi klien.
-
----
-
-### Contoh: Membuat Invoice melalui API
-
-**Endpoint:**
-
-```
+```http
 POST /api/v1/stores/{storeId}/invoices
 Authorization: token {apiKey}
 Content-Type: application/json
 ```
 
-**Body permintaan:**
+Contoh:
 
-```
+```json
 {
-  "amount": 5,
+  "amount": "0.01",
   "currency": "ZEC",
+  "metadata": {
+    "orderId": "order-123"
+  },
   "checkout": {
-    "speedPolicy": "HighSpeed",
-    "paymentMethods": ["Zcash"]
+    "paymentMethods": ["ZEC-CHAIN"]
   }
 }
 ```
 
-**Response:**
+`ZEC-CHAIN` adalah pengenal metode pembayaran plugin. Respons mencakup **`id`** dan **`checkoutLink`**. Simpan ID invoice terhadap pesanan dan arahkan pelanggan ke tautan checkout tersebut. Buat invoice baru untuk setiap pesanan baru; jangan gunakan satu invoice yang sudah selesai atau kedaluwarsa sebagai tombol pembayaran permanen. Lihat [Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/Invoices_CreateInvoice).
 
-Kamu akan menerima objek JSON dengan:
+<a id="setting-up-a-webhook-optional"></a>
 
-* `invoiceId`
-* Sebuah URL pembayaran yang dapat kamu sematkan di situs webmu atau kirimkan ke pelanggan
+### Notifikasi pembayaran
 
-Lihat dokumentasi lengkap:
-[Greenfield API – Buat Invoice](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/CreateInvoice)
+Tambahkan webhook dalam pengaturan toko agar backend kamu menerima peristiwa invoice. Integrasi polling yang andal juga dapat membaca status invoice melalui API.
 
----
+Untuk integrasi webhook:
 
-### Menyiapkan Webhook (Opsional)
+- Verifikasi header `BTCPay-Sig` menggunakan secret webhook dan `HMAC-SHA256` dari isi permintaan asli.
+- Tangani pengiriman berulang tanpa memenuhi pesanan dua kali.
+- Gunakan `InvoiceSettled` dan verifikasi invoice, pesanan yang diharapkan, jumlah, mata uang, serta pengecualian pembayaran sebelum pemenuhan. Peristiwa deteksi saja tidak cukup.
+- Pisahkan pemrosesan pembayaran dari pengalihan browser; pelanggan dapat menutup halaman checkout.
 
-Untuk menerima notifikasi waktu nyata saat status faktur berubah (misalnya, saat pembayaran diterima):
+[Panduan integrasi Greenfield](https://docs.btcpayserver.org/Developers/api/) membahas peristiwa invoice dan penanganan webhook.
 
-1. Buka pengaturan toko kamu -> **Webhooks**
-2. Tambahkan URL dari endpoint backend kamu yang akan menangani permintaan `POST` dari BTCPay Server
-3. BTCPay akan secara otomatis mengirimkan notifikasi saat sebuah invoice telah dibayar atau kedaluwarsa
+<a id="cms-integration"></a>
 
-Payload webhook dan logika pengulangan dijelaskan dalam [dokumentasi webhook resmi](https://docs.btcpayserver.org/FAQ/General/#how-to-create-a-webhook-).
+### WooCommerce
 
-> Contoh integrasi tersedia untuk berbagai bahasa pemrograman di dokumentasi BTCPay dan repositori GitHub.
+Gunakan integrasi **BTCPay Server untuk WooCommerce V2** yang dikelola. Dalam WordPress, buka **WooCommerce → Settings → BTCPay Settings** dan ikuti wizard koneksinya. Alur otorisasi membuat API key dan webhook yang diperlukan oleh integrasi. Kemudian aktifkan gateway di **WooCommerce → Settings → Payments**.
 
+Aktifkan ZEC di toko BTCPay yang terhubung, lalu buat pesanan uji dan verifikasi bahwa pembayaran mengubah status pesanan WooCommerce sebagaimana dimaksud. Ikuti [panduan resmi WooCommerce V2](https://docs.btcpayserver.org/WooCommerce/).
 
+<a id="payment-button-or-iframe-no-cms-or-api-needed"></a>
 
-### Integrasi CMS
+### Tombol dan toko sederhana
 
-BTCPay Server mendukung plugin untuk sistem manajemen konten (CMS) yang populer.  
-Integrasi yang paling matang dan banyak digunakan adalah dengan **WordPress + WooCommerce**, sehingga memudahkan kamu untuk menerima pembayaran ZEC **tanpa perlu menulis kode**.
+Untuk situs web statis atau halaman donasi, gunakan **Pay Button** BTCPay yang dihasilkan atau aplikasi **Point of Sale**. Keduanya membuat invoice untuk pembayaran. Untuk tombol, buka **Plugins → Pay Button**, aktifkan pembuatan invoice publik untuk toko sesuai instruksi, lalu salin formulir yang dihasilkan. Uji tombol atau tautan aplikasi dengan ZEC yang diaktifkan di toko.
 
----
+Tautan `/i/{invoiceId}` biasa terkait dengan satu invoice. Tautan tersebut dapat dikirim kepada pelanggan untuk pembayaran itu, tetapi bukan checkout yang dapat digunakan kembali untuk setiap pengunjung. Lihat [Payment Button](https://docs.btcpayserver.org/Apps/#payment-button) dan [Point of Sale](https://docs.btcpayserver.org/Apps/#point-of-sale-app).
 
-#### WooCommerce (WordPress)
+<a id="hosting-btcpay-server-at-home-with-cloudflare-tunnel"></a>
 
-BTCPay Server secara resmi mendukung plugin untuk WooCommerce.
+## Hosting di rumah
 
-Langkah-langkah untuk integrasi:
+BTCPay dapat berjalan pada server rumah jika tetap tersedia saat pelanggan membayar. Tunnel Cloudflare dapat membuat antarmuka web dapat dijangkau tanpa port forwarding masuk. Ikuti [instruksi Tunnel Cloudflare BTCPay](https://docs.btcpayserver.org/Docker/cloudflare-tunnel/) untuk deployment yang sesuai dengan stack Docker.
 
-1. Instal plugin **BTCPay untuk WooCommerce** dari direktori plugin WordPress atau dari GitHub.
-2. Di panel admin WordPress kamu, buka:
+Untuk tunnel yang dikelola secara manual, `cloudflared tunnel login` membuat sertifikat akun; `cloudflared tunnel create` membuat file kredensial `<UUID>.json` tunnel. Gunakan jalur file aktual tersebut dalam konfigurasi dan buat rute DNS secara eksplisit. Keduanya merupakan kredensial dan langkah yang berbeda; lihat Cloudflarepanduan tunnel lokal [](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/do-more-with-tunnels/local-management/create-local-tunnel/).
 
-`WooCommerce -> Settings -> Payments`
+Cloudflare menjadi perantara untuk lalu lintas HTTPS situs web. Tunnel dapat menyembunyikan alamat asal dari pengunjung biasa, tetapi tidak membuat checkout anonim bagi Cloudflare. Ekspos antarmuka web BTCPay melalui tunnel, bukan endpoint Zkool GraphQL atau RPC node.
 
-3. Temukan **BTCPay** dalam daftar dan klik **Set up**
-4. Masukkan URL BTCPay Server kamu dan ikuti instruksi otorisasi  
-   (generasi API key otomatis sangat disarankan)
-5. Aktifkan metode pembayaran dan simpan pengaturan kamu
+<a id="conclusion"></a>
+<a id="resources"></a>
 
-> Instruksi mendetail, tutorial video, dan panduan pemecahan masalah tersedia di dokumentasi plugin.
+## Dokumentasi
 
-Kamu juga akan menemukan opsi integrasi CMS lainnya di bagian yang sama pada dokumentasi BTCPay tersebut.
-
----
-
-### Tombol Pembayaran atau Iframe (Tanpa Perlu CMS atau API)
-
-Jika kamu tidak menggunakan CMS dan tidak ingin bekerja dengan API, cara termudah untuk menerima pembayaran ZEC adalah dengan **menyematkan tautan pembayaran atau widget** secara langsung di situs web kamu.
-
-Metode ini sangat ideal untuk:
-
-- Halaman landas
-- Situs portofolio
-- Blog atau halaman statis
-- Proyek tanpa server backend
-
----
-
-#### Opsi 1: Tombol Pembayaran (Tautan)
-
-1. Di BTCPay Server, buat invoice secara manual di bagian **Invoices**
-2. Salin tautan pembayaran, contoh:
-
-`[https://btcpay.example.com/i/abc123](https://btcpay.example.com/i/abc123)`
-
-3. Tambahkan tautan ke HTML kamu:
-
-```
-<a href="https://btcpay.example.com/i/abc123" target="_blank">
-  Pay with ZEC
-</a>
-```
-
----
-
-#### Opsi 2: Invoice Tersemat (Iframe)
-
-Untuk menampilkan invoice secara langsung di situs kamu, gunakan iframe:
-
-`<iframe src="https://btcpay.example.com/i/abc123" width="600" height="350" frameborder="0"></iframe>`
-
-> Kamu dapat menyesuaikan gaya tombol atau kontainer iframe agar sesuai dengan desain situsmu - BTCPay Server memungkinkan penyesuaian tema yang fleksibel pada halaman invoice.
-
-## Kesimpulan
-
-Panduan ini memang panjang - tetapi ini hanya mencakup aspek-aspek mendasar dari integrasi pembayaran Zcash dengan BTCPay Server.
-
-Antarmuka BTCPay Server menawarkan jauh lebih banyak fungsionalitas daripada yang telah kami tunjukkan di sini. Beruntungnya, UI ini tersedia dalam berbagai bahasa (termasuk Rusia), sehingga memudahkan kamu untuk menjelajah dan bereksperimen lebih jauh.
-
-BTCPay adalah alat yang sangat fleksibel. Kamu dapat:
-
-* Host beberapa toko independen pada satu instance tunggal
-* Tentukan peran dan izin khusus untuk anggota tim - mulai dari hanya melihat pesanan hingga admin penuh
-* Gunakan domain dan branding milikmu sendiri
-* Atur webhook, dompet fallback, dan bahkan akses Tor
-* Konfigurasikan pengaturan lanjutan seperti aturan pajak, kode diskon, kustomisasi halaman checkout, pembatasan metode pembayaran, dan banyak lagi
-
-BTCPay dibangun sebagai alternatif sumber terbuka untuk penyedia pembayaran terpusat. Jika kamu ingin menerima pembayaran ZEC yang privat tanpa perantara, platform ini sangat layak untuk kamu perhatikan.
-
-Kami mendoakan kesuksesanmu dalam menjelajahi ekosistem BTCPay dan membuat pembayaranmu benar-benar menjadi milikmu sendiri.
-
-## Sumber Daya
-
-* [BTCPay Server Situs Web Resmi](https://btcpayserver.org/)
-* [FAQ BTCPay](https://docs.btcpayserver.org/FAQ/)
-* [BTCPay Server Repositori GitHub](https://github.com/btcpayserver/btcpayserver)
-* [BTCPay Server Demo Mainnet](https://mainnet.demo.btcpayserver.org/login?ReturnUrl=%2F)
-* [Zcash Plugin untuk BTCPay (GitHub)](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-* [Zcash Panduan Instalasi Plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/installation.md)
-* [Contoh zcash-lightwalletd.custom.yml Kustom](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml)
-* [File Docker Compose lightwalletd (Zebra)](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml)
-* [Dokumentasi API Key BTCPay (Greenfield API)](https://docs.btcpayserver.org/API/Greenfield/v1/#tag/API-Keys)
-* [Membuat Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/get-started/create-remote-tunnel/)
-* [Zcash Daftar Kompatibilitas Dompet (ZecHub)](https://zechub.wiki/wallets)
-* [Zebra + lightwalletd pada Raspberry Pi 5 (ZecHub)](https://free2z.com/ZecHub/zpage/zcash-101-zebra-lightwalletd-sync-journal-on-raspberry-pi-5)
+- [Rilis plugin Zcash 2.0.0](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0)
+- [Konfigurasi dan migrasi plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0)
+- [Deployment Docker BTCPay resmi](https://github.com/btcpayserver/btcpayserver-docker)
+- [Fragmen Zcash Docker terkini](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml)
+- [Referensi Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/)
+- [Pencadangan dan pemulihan BTCPay](https://docs.btcpayserver.org/Docker/backup-restore/)

@@ -77,7 +77,7 @@
 
 ![نمودار بلوکی SHA256](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
-#### 5. Equihash (استخراج Zcash)
+#### 5. Equihash (Zcash استخراج)
 **Equihash** الگوریتم هشی است که در استخراج Zcash به کار می‌رود. شبکه‌هایی مانند Komodo و Horizen نیز از آن استفاده می‌کنند. برای آشنایی با نحوهٔ کار معما و اینکه Zcash چگونه از آن استفاده می‌کند، به [Equihash](/zcash-tech/equihash) مراجعه کنید.
 
 **Equihash: اثبات کار نامتقارن مبتنی بر مسئله‌ی تعمیم‌یافته‌ی روز تولد** (Biryukov و Khovratovich): https://eprint.iacr.org/2015/946

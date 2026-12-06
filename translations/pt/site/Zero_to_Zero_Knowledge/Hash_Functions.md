@@ -78,7 +78,7 @@ O **SHA256** é um exemplo de "hash de assinatura" usado para garantir a imutabi
 ![Diagrama de blocos do SHA256](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash (mineração do Zcash)
-O **Equihash** é o algoritmo de hash usado na mineração do Zcash. Ele também é usado por redes como Komodo e Horizen.
+O **Equihash** é o algoritmo de hash usado na mineração do Zcash. Ele também é usado por redes como Komodo e Horizen. Veja [Equihash](/zcash-tech/equihash) para saber como o quebra-cabeça funciona e como Zcash o usa.
 
 **Equihash: Asymmetric Proof-of-Work Based on the Generalized Birthday Problem** (Biryukov e Khovratovich): https://eprint.iacr.org/2015/946
 

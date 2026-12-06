@@ -29,7 +29,7 @@ Zero to Zero Knowledge возвращается с новой темой!
 - Транзакции обрабатываются внутри безопасных изолированных областей.  
 - Данные расшифровываются **только внутри TEE**.
 
-Это отличается от Zcash, который использует **нулевые доказательства знания** для обеспечения приватности. В Zcash защищенные транзакции публикуются и проверяются в открытом виде без раскрытия дополнительных данных сети. Активы Zcash Shielded следуют тому же принципу.
+Это отличается от Zcash, который использует **доказательства с нулевым разглашением** для обеспечения приватности. В Zcash защищенные транзакции публикуются и проверяются в открытом виде без раскрытия дополнительных данных сети. Защищённые активы Zcash следуют тому же принципу.
 
 ![Диаграмма TEE Secret Network](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
 
@@ -83,9 +83,9 @@ https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerabilit
 
 ---
 
-## TEE в сетях Proof-of-Stake
+## TEE в сетях с доказательством доли владения (PoS)
 
-Многие блокчейны на основе Proof-of-Stake (включая Secret и Oasis) используют **Tendermint** в качестве своего фреймворка консенсуса.
+Многие блокчейны на основе доказательства доли владения (Proof-of-Stake) (включая Secret и Oasis) используют **Tendermint** в качестве своего фреймворка консенсуса.
 
 Для валидаторов PoS:
 - Ключи должны управляться безопасно и никогда не отображаться в виде обычного текста.  
@@ -98,9 +98,9 @@ https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerabilit
 
 ---
 
-## Исследования Zcash по переходу на Proof-of-Stake
+## Исследования Zcash по переходу на доказательство доли владения (PoS)
 
-Zcash активно исследует миграцию на Proof-of-Stake.
+Zcash активно исследует миграцию на доказательство доли владения (Proof-of-Stake).
 
 - Прочитайте исследования: https://electriccoin.co/blog/zcash-proof-of-stake-research/  
 - Посмотрите этот сегмент из звонка сообщества Zcash Foundation, объясняющего различные дизайны PoS и их влияние на приватность:
@@ -109,7 +109,7 @@ Zcash активно исследует миграцию на Proof-of-Stake.
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="PoS designs"
+    title="Варианты архитектуры доказательства доли владения (PoS)"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

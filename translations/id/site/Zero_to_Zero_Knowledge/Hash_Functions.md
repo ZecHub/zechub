@@ -78,7 +78,7 @@ Dalam pool terlindungi Zcash **Sapling** & **Orchard**, **Note Commitment Tree**
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash (Penambangan Zcash)
-**Equihash** adalah algoritma hashing yang digunakan dalam penambangan Zcash. Algoritma ini juga digunakan oleh jaringan seperti Komodo & Horizen. Lihat [Equihash](/zcash-tech/equihash) untuk mengetahui cara kerja puzzle tersebut dan cara Zcash menggunakannya.
+**Equihash** adalah algoritma hashing yang digunakan dalam penambangan Zcash. Algoritma ini juga digunakan oleh jaringan seperti Komodo & Horizen. Lihat [Equihash](/zcash-tech/equihash) untuk memahami cara kerja teka-teki tersebut dan bagaimana Zcash menggunakannya.
 
 **Equihash: Asymmetric Proof-of-Work Berdasarkan Generalized Birthday Problem** (Biryukov dan Khovratovich): https://eprint.iacr.org/2015/946
 

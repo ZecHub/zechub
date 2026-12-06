@@ -232,6 +232,7 @@ guides/Visualizing_Zcash_Addresses.md
 guides/Visualizing_the_Zcash_Network.md
 guides/Ywallet_FROST_Demo.md
 guides/Zcash_Agent_Skills.md
+guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md
 guides/Zcash_Devtool.md
 guides/Zcash_Improvement_Proposals.md
 guides/Zcash_Js.md

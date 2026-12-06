@@ -78,7 +78,7 @@ Zcashの**Sapling**および**Orchard**シールドされたプールでは、**
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash（Zcashマイニング）
-**Equihash**は、Zcashのマイニングで使用されるハッシュ化アルゴリズムです。KomodoやHorizenなどのネットワークでも使用されています。パズルの仕組みと、Zcashがそれをどのように使用するかについては、[Equihash](/zcash-tech/equihash)を参照してください。
+**Equihash**は、Zcashのマイニングで使用されるハッシュ化アルゴリズムです。KomodoやHorizenなどのネットワークでも使用されています。パズルの仕組みと、Zcashがどのように利用しているかについては、[Equihash](/zcash-tech/equihash)を参照してください。
 
 **Equihash: 一般化誕生日問題に基づく非対称プルーフ・オブ・ワーク**（Biryukov and Khovratovich）: https://eprint.iacr.org/2015/946
 

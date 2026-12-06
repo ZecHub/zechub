@@ -1,5 +1,5 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Zcon_Vozes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 Ниже представлена подборка большинства материалов, связанных с Zcon Vozes, в одном удобном для поиска месте.
@@ -38,7 +38,7 @@ Zcon Vozes — это ежегодная конференция, организ�
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=PYJQbHyhQCgHncp7&amp;list=PLez2pAhViAI1S5fJwhJa9g91x3io4NLTz"
-    title="Zcon2 Playlist"
+    title="Список видеозаписей Zcon2"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

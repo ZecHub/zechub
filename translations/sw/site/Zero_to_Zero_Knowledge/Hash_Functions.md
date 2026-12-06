@@ -78,7 +78,7 @@ Katika mabwawa ya faragha ya **Sapling** na **Orchard** ya Zcash, **Mti wa Commi
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash (Uchimbaji wa Zcash)
-**Equihash** ni algoriti ya hash inayotumika katika uchimbaji [mining] wa Zcash. Pia hutumiwa na mitandao kama Komodo na Horizen.
+**Equihash** ni algoriti ya hash inayotumika katika uchimbaji wa Zcash. Pia hutumiwa na mitandao kama Komodo na Horizen. Tazama [Equihash](/zcash-tech/equihash) ili kujua jinsi fumbo linavyofanya kazi na jinsi Zcash inavyolitumia.
 
 **Equihash: Uthibitisho wa Kazi Usio Linganifu Unaotegemea Tatizo la Jumla la Siku ya Kuzaliwa** (Biryukov na Khovratovich): https://eprint.iacr.org/2015/946
 
