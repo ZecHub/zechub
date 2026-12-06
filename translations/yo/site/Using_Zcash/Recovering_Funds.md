@@ -18,19 +18,17 @@
 
 Ó ṣeé ṣe kí a gbé ZEC tí ó ti pamọ́ tẹ́lẹ̀ lọ sí ibòmíràn gẹ́gẹ́ bí apá kan nínú ìgbàpadà. Ọ̀nà náà sinmi lórí adágún tí ó ní ààbò lọ́wọ́lọ́wọ́.
 
-> **NU7 ni a gbero fun Oṣu kọkanla ọjọ 5, ọdun 2026.** Ni kete ti o ba ti ṣiṣẹ, ipa ọna iṣipopada lọwọlọwọ lati inu adagun Sprout atijọ yoo da iṣẹ duro.
+> **NU7 ti ṣiṣẹ́ lórí Mainnet ní Oṣù kọkànlá 6, 2026 (UTC), ní Búlọ́ọ̀kù 3,543,405.** Ó dí àwọn Ìṣípò Owó ẹ̀dà 4 lọ́wọ́ ([ZIP 2003](https://zips.z.cash/zip-2003)), àwọn owó Sprout sì lè ná nínú àwọn Ìṣípò Owó ẹ̀dà 4 nìkan, nítorí náà ipa ọ̀nà ìṣípò owó láti inú Púùlù Sprout àtijọ́ kò ṣiṣẹ́ mọ́.
 >
-> Tí o bá ṣì ní ZEC nínú adágún Sprout, gbé e lọ sí i kí a tó ṣe àtúnṣe náà. Lẹ́yìn ìṣiṣẹ́, àwọn irinṣẹ́ tó wà tẹ́lẹ̀ kò ní lè gbé owó Sprout lọ sí Sapling, àwọn àdírẹ́sì tó hàn gbangba, tàbí ibi tí a lè lọ sí mọ́.
->
-> Tí o bá ń wo ojú ìwé yìí **lẹ́yìn tí NU7** bá ti ṣiṣẹ́, **A ó dì Sprout nínú yìnyín** títí tí ọ̀nà ìgbàpadà ọjọ́ iwájú yóò fi wà, èyí tí a kò gbèrò lọ́wọ́lọ́wọ́.
+> **Sprout ti di dídì sínú yìnyín báyìí.** Àwọn irinṣẹ́ tó wà tẹ́lẹ̀ kò lè gbé àwọn owó Sprout lọ sí Sapling, Àwọn Àdírẹ́sì tó hàn gbangba, tàbí ibi tí a lè lọ sí mìíràn mọ́. ZIP 2003 kò jó àwọn owó Sprout, ó sì ṣí ààyè sílẹ̀ fún ọ̀nà ìgbàpadà ọjọ́ iwájú, ṣùgbọ́n kò sí ètò fún irú ọ̀nà bẹ́ẹ̀ lọ́wọ́lọ́wọ́. Tí o bá ní àwọn kọ́kọ́rọ́ Sprout, pa wọ́n mọ́ dáadáa.
 
 ## Ìdáhùn ní ojú ìwé kan
 
-| Owó rẹ wà ní | Ipa ọ̀nà ìrìnàjò | Kí ni láti ṣe |
+| Owó rẹ wà ní | Ipa ọ̀nà ìṣípò | Kí ni láti ṣe |
 | --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** | If you have `wallet.dat` tàbí kọ́kọ́rọ́ ìnáwó Sprout kan ṣoṣo, gbìyànjú ọ̀nà ìgbàpadà Argos lọ́wọ́lọ́wọ́ ní àkọ́kọ́. Tí Argos kò bá yẹ, lo ọ̀nà ẹ̀gbẹ́ tí ó ti pẹ́ nínú ìtọ́sọ́nà pápá náà. Sprout gbọ́dọ̀ kọ́kọ́ balẹ̀ sí Sapling, lẹ́yìn náà gbéra lọ sí Ironwood. Ọ̀nà yìí jẹ́ èyí tí ó gba àkókò nítorí NU7. |
-| **Sapling** | **Sapling → Ironwood** | A ko nilo agbegbe imularada Sprout. Lo apamọwọ lọwọlọwọ ti o le gba pada tabi na owo kan pato rẹ ki o si kọ awọn iṣowo Ironwood. Atilẹyin Ironwood nikan ko fihan atilẹyin imularada Sapling atijọ. |
-| **Orchard** | **Orchard → Ironwood** | Orchard jẹ́ àbájáde nìkan. Lo ìṣàn ìrìn-àjò Orchard-sí-Ironwood tí a ṣe sínú àpò owó tí ó báramu lọ́wọ́lọ́wọ́. Wo [Awọn owo ti a gba pada ati adagun Ironwood](#recovered-funds-and-the-ironwood-pool). |
+| **Sprout** | **Sprout → Sapling → Ironwood** | Tí o bá ní `wallet.dat` tàbí kọ́kọ́rọ́ ìnáwó Sprout kan ṣoṣo, kọ́kọ́ gbìyànjú ọ̀nà ìgbàpadà Argos lọ́wọ́lọ́wọ́. Tí Argos kò bá yẹ, lo ọ̀nà sidecar àtijọ́ nínú ìtọ́sọ́nà pápá kíkún. Sprout gbọ́dọ̀ kọ́kọ́ dé Sapling, lẹ́yìn náà kí ó tẹ̀síwájú sí Ironwood. Láti ìgbà tí NU7 ti ṣiṣẹ́ (Búlọ́ọ̀kù 3,543,405), a kò lè gbé owó Sprout lórí Mainnet; wo àkọsílẹ̀ tó wà lókè. |
+| **Sapling** | **Sapling → Ironwood** | A kò nílò àyíká ìgbàpadà Sprout. Lo Àpò Owó òde òní kan tó lè gba àkọọ́lẹ̀ Sapling pàtó rẹ padà tàbí ná owó inú rẹ, tó sì lè kọ àwọn Ìṣípò Owó Ironwood. Àtìlẹ́yìn Ironwood nìkan kò fi hàn pé àtìlẹ́yìn ìgbàpadà fún Sapling àtijọ́ wà. |
+| **Orchard** | **Orchard → Ironwood** | Orchard jẹ́ fún jíjáde nìkan. Lo ìṣàn ìṣípò Orchard sí Ironwood tí a ṣe sínú Àpò Owó òde òní tó bá mu. Wo [Àwọn owó tí a gba padà àti Púùlù Ironwood](#recovered-funds-and-the-ironwood-pool). |
 
 ### Ìṣàn ìpinnu ìbéèrè márùn-ún
 
@@ -173,7 +171,7 @@ Níwọ́n ìgbà tí ìgbéga Ironwood (NU6.3) ti ṣiṣẹ́ ní ọjọ́ ke
 
 Tí owó tí o rí gbà bá wà ní Orchard, gbé wọn lọ sí Ironwood nípa lílo ìṣípòpadà **àpò owó lọ́wọ́lọ́wọ́**. Orchard yóò jáde lẹ́yìn NU6.3 nìkan.
 
-Zkool 6.30.0 wà lọ́wọ́lọ́wọ́ ní ọjọ́ kejìdínlógún oṣù kẹsàn-án ọdún 2026, ó sì ń ṣètìlẹ́yìn fún Ironwood. Apẹrẹ ìṣíkiri rẹ̀ dá lórí ìpamọ́ ṣùgbọ́n kì í ṣe ohun kan náà bí wíwá ìbámu ZIP 318. Àwọn àpò ìṣúra míìrán lè lo ìṣíkiri ìṣíkiri ìpele ZIP 318. Tẹ̀lé ìbòjú ìṣíkiri ìṣíkiri ìpele àpò ìṣúra tí a fi sori ẹ̀rọ náà kí o sì ṣe àkọsílẹ̀ ìtúsílẹ̀ dípò kí o ṣe àgbékalẹ̀ iye tàbí ìṣètò ọwọ́.
+Zkool 6.37.0 wà lọ́wọ́lọ́wọ́ ní oṣù kọkànlá 12, 2026, ó sì ń ṣe àtìlẹ́yìn fún Ironwood. Lo 6.35.0 tàbí èyí tó tuntun jù: àwọn ẹ̀dà àtijọ́ kò mọ ibi gíga ìmúṣiṣẹ́ Mainnet ti NU7 (búlọ́ọ̀kù 3,543,405), nítorí náà wọ́n ń kọ àwọn ìṣípò Owó fún àwọn òfin ṣáájú NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Apẹrẹ ìṣíkiri rẹ̀ dá lórí Àṣírí, ṣùgbọ́n èyí kò túmọ̀ sí pé ó ní ìbámu pẹ̀lú ZIP 318. Àwọn Àpò Owó mìíràn tó wà lọ́wọ́lọ́wọ́ lè lo ìṣíkiri onípele irú ZIP 318. Tẹ̀lé ojú ìṣíkiri àti àwọn àkọsílẹ̀ ìtújáde tó wà lọ́wọ́lọ́wọ́ nínú Àpò Owó tí a fi sórí ẹ̀rọ rẹ, dípò kí o dá iye tàbí ìṣètò àkókò kan sílẹ̀ fúnra rẹ.
 
 Ìṣípòpadà onípele kan le lo ọpọlọpọ awọn iṣowo, nitorinaa apapọ owo naa le ga ju gbigbe lọ ni ẹẹkan lọ.
 
