@@ -725,7 +725,7 @@
       "src_commit": "5af2d71ddf210b6397ff9a8dd3c9504fb0595b31",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static",
+      "tool": "gt-static+linkrepair+handlefix",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -789,7 +789,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "gt-static+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -2591,7 +2591,7 @@
       "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "tool": "claude-opus-5-5+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -2655,7 +2655,7 @@
       "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "tool": "claude-opus-5-5+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -4586,7 +4586,7 @@
       "src_commit": "9344f91e0f2c2a1b12e44ab100f9f1a2d5b5345c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -4650,7 +4650,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -6581,7 +6581,7 @@
       "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -6645,7 +6645,7 @@
       "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -8576,7 +8576,7 @@
       "src_commit": "861d6584cc8095af8af59e1f11508992e35f7c40",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+panos-b3",
+      "tool": "codex/gpt-5.6-terra+handfix+panos-b3+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -8640,7 +8640,7 @@
       "src_commit": "eaa2c902ebfcd9c6b965430907983c8fae0a0f45",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+panos-b3",
+      "tool": "codex/gpt-5.6-terra+handfix+panos-b3+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -10571,7 +10571,7 @@
       "src_commit": "e929ccc0f887a914d451ae9900904a5e2cb2f8e2",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -10635,7 +10635,7 @@
       "src_commit": "e929ccc0f887a914d451ae9900904a5e2cb2f8e2",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -12566,7 +12566,7 @@
       "src_commit": "68b2b53512d47a0fa6aa8a75d04adfc9c1663ed2",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -12630,7 +12630,7 @@
       "src_commit": "ead5d0e19ccb124d261d837266aa8e8be489b493",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -14561,7 +14561,7 @@
       "src_commit": "4cceaa831a035a9b8eede0fd32c177b172dba7eb",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -14625,7 +14625,7 @@
       "src_commit": "c21e6ba9681771f7160a29f30304a9003e97995d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -16556,7 +16556,7 @@
       "src_commit": "2dea2e6ef9b4d05b4eb5953a2bea18d9c041438b",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -16620,7 +16620,7 @@
       "src_commit": "cfb9fc05a14af17f6dd7ccd9d6f89d59fc580c77",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -18550,7 +18550,7 @@
       "src_commit": "cca6aa730e3c31445247f751ecc471ed605ea73b",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -18614,7 +18614,7 @@
       "src_commit": "dca8ee1c343583fced8894ba09c2c7915e9c455a",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -20545,7 +20545,7 @@
       "src_commit": "3336a9152b64b4e8894a412cd8de9a2263b90a77",
       "engine": "llm",
       "mode": "full",
-      "tool": "google/gemma-4-26b-a4b+termfix+replyfix",
+      "tool": "google/gemma-4-26b-a4b+termfix+replyfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -20609,7 +20609,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "llm",
       "mode": "full",
-      "tool": "google/gemma-4-26b-a4b+termfix+handfix",
+      "tool": "google/gemma-4-26b-a4b+termfix+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -22541,7 +22541,7 @@
       "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -22605,7 +22605,7 @@
       "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -24536,7 +24536,7 @@
       "src_commit": "9344f91e0f2c2a1b12e44ab100f9f1a2d5b5345c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+itglossary+itreview",
+      "tool": "codex/gpt-5.6-terra+itglossary+itreview+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -24600,7 +24600,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+itglossary+itreview+handfix+itdizcash",
+      "tool": "codex/gpt-5.6-terra+itglossary+itreview+handfix+itdizcash+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -26532,7 +26532,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen/gpt-5.6-terra",
+      "tool": "codex-regen/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -26596,7 +26596,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -28527,7 +28527,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2+termrepair+handfix",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+termrepair+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -28591,7 +28591,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -30522,7 +30522,7 @@
       "src_commit": "9e5352a4a13a772ba819ef8077ac05eb38dd0ce5",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -30586,7 +30586,7 @@
       "src_commit": "6ec5bbce39366136fdbe17c120421a706ec8e7dd",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "claude-opus-5-5+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -32517,7 +32517,7 @@
       "src_commit": "9344f91e0f2c2a1b12e44ab100f9f1a2d5b5345c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -32581,7 +32581,7 @@
       "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+codex-ru-editorial-2026-12-03",
+      "tool": "codex/gpt-5.6-terra+handfix+codex-ru-editorial-2026-12-03+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -34512,7 +34512,7 @@
       "src_commit": "9dbb4fcc0af8ed485eed72ec4f0257473436345a",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -34576,7 +34576,7 @@
       "src_commit": "9dbb4fcc0af8ed485eed72ec4f0257473436345a",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -36507,7 +36507,7 @@
       "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna",
+      "tool": "openai/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -36571,7 +36571,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -38502,7 +38502,7 @@
       "src_commit": "9344f91e0f2c2a1b12e44ab100f9f1a2d5b5345c",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -38566,7 +38566,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -40490,7 +40490,7 @@
       "src_commit": "5af2d71ddf210b6397ff9a8dd3c9504fb0595b31",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static",
+      "tool": "gt-static+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -40554,7 +40554,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "gt-static+handfix+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -42484,7 +42484,7 @@
       "src_commit": "2aa876575f4889bb11f59dd426b8dd7357643c17",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -42548,7 +42548,7 @@
       "src_commit": "2aa876575f4889bb11f59dd426b8dd7357643c17",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
