@@ -40494,11 +40494,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:a3863afe5ffdba52afa943be71cd73aa18c0e9d2c8608ef554abf557b9ab5ca8",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
-      "engine": "gt",
+      "src": "sha256:369a320f29ab5ad2e725fc505515816ab9961b0a500132bd0a0e09a3c9cc7c5d",
+      "src_commit": "55276473c32ad771ef601be69f3c4cf972f1c718",
+      "engine": "llm",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -40910,11 +40910,11 @@
       "edited": false
     },
     "Zcash_Tech/Sprout.md": {
-      "src": "sha256:779ab561f793688ec06d13234d66f2a34730367604095fabc1c36925014b904e",
-      "src_commit": "45bf9bad053e2227c25d8ab4aef19c0f22792bc3",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+handfix",
+      "src": "sha256:0632a7ca215b206d8e8d72c8a823decdf9d9295944f241079bed47a7d614aa01",
+      "src_commit": "55276473c32ad771ef601be69f3c4cf972f1c718",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Tech/The_Turnstile.md": {
@@ -41720,6 +41720,22 @@
     "Zcash_Tech/Network_Sustainability_Mechanism.md": {
       "src": "sha256:3d5bbd48f16169265801fa4193946ce8a4962162a3f9334c79814d2aea761ddb",
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Tech/Orchard.md": {
+      "src": "sha256:6342e039562f0a553e727883e9cf92b890d4a6a39179ef1ae6e32adf3ef9057c",
+      "src_commit": "55276473c32ad771ef601be69f3c4cf972f1c718",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_NixOS.md": {
+      "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
+      "src_commit": "55276473c32ad771ef601be69f3c4cf972f1c718",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
