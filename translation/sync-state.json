@@ -12562,11 +12562,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Links.md": {
-      "src": "sha256:17d692db6a39abf60fa0b0259387bfa81f2b10489956c6fd518a03788f96a669",
-      "src_commit": "68b2b53512d47a0fa6aa8a75d04adfc9c1663ed2",
+      "src": "sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b",
+      "src_commit": "9c93f7d0faacd5f671eb192dde9a4cb2b2c95e81",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+linkrepair",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
