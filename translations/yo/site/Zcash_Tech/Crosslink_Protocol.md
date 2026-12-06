@@ -6,12 +6,13 @@
 
 ## TL;DR
 
-* Àmúlò Crosslink jẹ àbá tí a ṣe fún ìpele Proof-of-Work/Proof- of Stake (PoW/PoS) ti Zcash. Ó so PoW pọ̀ pẹlú ìlànà Byzantine Fault Tolerance (BFT), èyí tó ń mú kí ìdánilójú pé ó di òpin báwọn ìgbà tí PoW tàbí PoS wà nípamọ́ láìséwu.
-* Hybrid PoS ṣafihan awọn notaries ti o ṣe idaniloju awọn bulọọki da lori ZEC  ni ibẹrẹ iduro, nigbamii yan da lori zEC.
-* Crosslink ni ifọkansi lati pese awọn iwe-iṣowo meji: ** iforukọsilẹ ti o pari (LOG_fin)** fun aabo yiyi pada, ati pe ** ile-iṣẹ idaduro kekere (LO G ba) ** eyiti o faagun rẹ nipasẹ ko ju * L* bulọọki lọ.
-* A **Awọn ipo aabo** activates ti o ba awọn pari ledger falls sile nipa diẹ ẹ sii ju *L* bulọọki: PoW tesiwaju, ṣugbọn ọrọ-aje ise pauses titi oro ni won yanju.
-* Ni akoko, awọn olutọtọ PoS yoo gba ipin ti n dagba sii ninu ẹsan, dinku owo-ori awọn oniwakiri PoW; ilana naa ṣafihan awọn ayipada laiyara.
-* Àkọsílẹ̀ náà ni Shielded Labs ń ṣe, pẹlú ìwé ìrìnnà fún dídípò Crosslink 2* sínú alágbàṣe Zebra ti Zcash.
+* Ìlànà Crosslink jẹ́ àbá fún ìpele Proof-of-Work/Proof-of-Stake (PoW/PoS) alápapọ̀ ti Zcash. Ó so PoW pọ̀ mọ́ ìlànà Byzantine Fault Tolerance (BFT), èyí tó ń mú kí ìparí tó dájú wà níwọ̀n ìgbà tí PoW tàbí PoS bá ṣì ní ààbò.
+* Hybrid PoS ń mú àwọn notaries wá, tí wọ́n ń fìdí àwọn búlọ́ọ̀kù múlẹ̀ lórí ZEC tí a ti fi sílẹ̀ gẹ́gẹ́ bí ìdókòwò — èyí tí ó dúró ṣinṣin ní ìbẹ̀rẹ̀, tí a sì máa ń yan nígbà tó bá yá lórí ZEC tí a ti fi sílẹ̀ gẹ́gẹ́ bí ìdókòwò.
+* Crosslink fẹ́ pèsè àwọn ìwé àkọsílẹ̀ méjì: **ìwé àkọsílẹ̀ tí a ti parí (LOG_fin)** fún ààbò lòdì sí yíyípadà sẹ́yìn, àti **ìwé àkọsílẹ̀ tí ó ní àkókò ìdúró kékeré (LOG_ba)** tí ó ń tẹ̀síwájú láti inú rẹ̀ pẹ̀lú kò ju *L* búlọ́ọ̀kù lọ.
+* **Ipo Ààbò** máa ń ṣiṣẹ́ bí ìwé àkọsílẹ̀ tí a ti parí bá lọ sẹ́yìn ju *L* búlọ́ọ̀kù lọ: PoW ń bá a lọ, ṣùgbọ́n àwọn ìṣe ọrọ̀-ajé máa ń dáwọ́ dúró títí tí a ó fi yanjú ọ̀ràn náà.
+* Bí àkókò ti ń lọ, àwọn olùfọwọ́sí PoS yóò gba ìpín tó ń pọ̀ sí i nínú àwọn ẹ̀bùn, èyí tó ń dín owó tí àwọn miners PoW ń rí kù; ìlànà náà ń mú àwọn ìyípadà wá díẹ̀díẹ̀.
+* Shielded Labs ló ń ṣe àgbékalẹ̀ ìlànà náà, pẹ̀lú ètò àkókò fún fífi Crosslink 2* sínú oníbàárà Zebra ti Zcash.
+* Crosslink kò ṣiṣẹ́ lórí mainnet Zcash. Ó ń ṣiṣẹ́ lórí Feature Net ti Shielded Labs, èyí tó jẹ́ nẹ́tíwọ́ọ̀kì ìdánwò tí ẹnikẹ́ni lè darapọ̀ mọ́. Wo “Ibi tí Crosslink wà” ní ìsàlẹ̀.
 
 ## Àlàyé Ìpilẹ̀ṣẹ̀
 
@@ -81,7 +82,7 @@ Crosslink ṣe àgbéyẹ̀wò àwọn ewu tó jẹ mọ́ ìwé àkọsílẹ̀
 
 ### Àwọn Àlàyé Ìmọ̀ Iṣé́ àti Bí Wọ́n Ṣe Ń Ṣiṣẹ́ Lára Rèé
 
-Àdéhùn Crosslink ni a ti n ṣe idagbasoke ati gbe jade nipasẹ Shielded Labs ni ifowosowopo pẹlu awọn alabaṣepọ eto-aye pataki bi Zodl. Imuse ilana naa pẹlu:
+Àdéhùn Crosslink ni a ń ṣe ìdàgbàsókè rẹ̀ tí a sì ń gbé e sí iṣẹ́ ní ìfọwọ́sowọ́pọ̀ pẹ̀lú Shielded Labs àti àwọn alábàáṣiṣẹ́ pàtàkì nínú ètò àyíká bíi ZODL. Ìmúlò àdéhùn náà ní:
 
 * Ṣiṣeto awọn ilana idaduro ailewu fun awọn olukopa PoS.
 * Ṣiṣatunṣe eto ẹsan lati ṣe iwontunwonsi awọn idilọwọ laarin awọn oniwakiri ati awọn ti o ni ipa.
@@ -90,7 +91,20 @@ Crosslink ṣe àgbéyẹ̀wò àwọn ewu tó jẹ mọ́ ìwé àkọsílẹ̀
 * Àlàyé Ìṣiṣẹ́: Ifilọlẹ̀ Crosslink gba àtúnṣe sí ìlànà ìfohùnmọ̀sọ̀rọ Zcash, títí kan yíyan ètò pínpín ìpín àti títún àwọn òfin àdéhùn nẹtiwọki ṣe láti ṣètìléyìn fún àmúlùmálà èrò orí.
 * Ifilọlẹ ni ipele: A yoo ṣe ilana naa ni awọn ipo lati rii daju iduroṣinṣin nẹtiwọki ati adaṣe agbegbe. Awọn ipele akọkọ fojusi lori imuse imọ-ẹrọ, atẹle nipasẹ iṣọpọ ijọba fun yiyan awọn notaries.
 
-O le ṣawari awọn alaye imọ-ẹrọ ati tọpinpin ilọsiwaju rẹ nipasẹ Awọn ọna kika Iṣakoso. [ìpamọ́ zebra-crosslink lórí GitHub](https://github.com/ShieldedLabs/zebra-crosslink) àti pé, [Ìwé Àwọn Ẹranko Zebra-Crosslink Book](https://shieldedlabs.github.io/zebra-crosslink/).
+Àwòkọ́ṣe àkọ́kọ́ àti àkọsílẹ̀ rẹ̀ wà nínú [ibi ìpamọ́ zebra-crosslink lórí GitHub](https://github.com/ShieldedLabs/zebra-crosslink), tí a dáwọ́ dúró ní 12Oṣù kọkànlá 2026, àti [Ìwé zebra-crosslink](https://shieldedlabs.github.io/zebra-crosslink/). A ṣàlàyé iṣẹ́ tó ń lọ lọ́wọ́ nínú apá tó kàn.
+
+### Ibi tí Crosslink wà
+
+Crosslink ṣì jẹ́ àbá. FAQ Shielded Labs ti [Crosslink ](https://shieldedlabs.net/crosslink-faq/) sọ pé ó “ní láti tẹ̀lé ìlànà Ìṣàkóso Zcash déédéé” kí ó tó lè ṣiṣẹ́ lórí mainnet.
+
+Ohun tó wà lónìí ni **Feature Net**: Nẹ́tíwọ́ọ̀kì ìdánwò tí Shielded Labs ń ṣiṣẹ́, pẹ̀lú owó ìdánwò tirẹ̀, cTAZ, níbi tí ẹnikẹ́ni ti lè ṣe mining, staking, kí ó sì ṣiṣẹ́ finalizer. [Ẹ̀dà 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14), tí a tú síta ní 1 Oṣù Kẹ̀wá 2026, bẹ̀rẹ̀ gẹ́gẹ́ bí proof-of-work lásán, ó sì mú Crosslink ṣiṣẹ́ ní ìpele: staking láti Búlọ́ọ̀kù 20,736, àkójọ àkọ́kọ́ ti àwọn finalizer tí a mú ní Búlọ́ọ̀kù 34,560, àti ìpinnu BFT tó dájú láti Búlọ́ọ̀kù 36,288 ([orisun](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/bft.rs#L546-L555)). Àwọn ẹ̀dà tó tẹ̀ lé e máa ń ṣe ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì kan náà: [ẹ̀dà 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) ní gíga PoW 55,296, [ẹ̀dà 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 Oṣù Kọkànlá 2026) ní gíga 165,000, àti [ẹ̀dà 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 Oṣù Kọkànlá 2026) ní Búlọ́ọ̀kù 189,000. Láti ìbẹ̀rẹ̀ pẹ̀lú [ẹ̀dà 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16), ẹ̀dà kọ̀ọ̀kan máa ń dá iṣẹ́ dúró ní ọ̀sẹ̀ 2 lẹ́yìn tí a bá tú u síta, nítorí náà máa lo [ẹ̀dà tuntun jùlọ](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest).
+
+Àwọn ohun méjì lórí ojú-ewé yìí ti yípadà láti ìgbà tí a ti kọ ọ́.
+
+* **Ipa tí a pè ní notary níbí ni a ń pè ní finalizer** nínú sọfitiwia àti àwọn àkọsílẹ̀ ìtúsílẹ̀ Shielded Labs. Àwọn tó ń ṣe staking máa ń fi owó wọn lé finalizer lọ́wọ́, àwọn finalizer tí staking wọn pọ̀ jù sì máa ń dìbò láti fìdí àwọn búlọ́ọ̀kù múlẹ̀.
+* **Kóòdù náà ti yí ibi padà.** A ti dá ibi ìpamọ́ zebra-crosslink tí a mẹ́nuba lókè dúró ní 12 Oṣù kọkànlá 2026, README rẹ̀ sì ti ń tọ́ka sí ojúewé [Shielded Labs' Crosslink](https://shieldedlabs.net/crosslink) báyìí. Àwọn ìtújáde Feature Net ti ń wá láti [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases), a sì ti kọ àpẹẹrẹ rẹ̀ sínú ìwé [Crosslink](https://shieldedlabs.github.io/crosslink_book/).
+
+Láti dán án wò fúnra rẹ, tẹ̀lé ìtọ́sọ́nà [Crosslink Feature Net](/guides/crosslink-feature-net). Láti wo Nẹ́tíwọ́ọ̀kì láìṣiṣẹ́ ohunkóhun, ṣí taabu Crosslink lórí [ZecHub Àwọn Irinṣẹ́](https://zechub.wiki/tools?tool=crosslink).
 
 ## Àwọn Ohun Tó Lè Yọrí sí Lóòótọ́
 
@@ -121,16 +135,17 @@ Crosslink mọ ipa ipilẹ ti awọn oniwakiri PoW ni idagbasoke Zcash lakoko ig
 
 ## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
 
-- [Zebra Ìkànnì Pípéye](/zcash-tech/zebra-full-node)  oníbàárà tí a ń gbèrò láti kó Crosslink 2* jọ.
-- [Àwọn Ìkànnì Pípéye](/zcash-tech/full-nodes)  bi awọn nodu ṣe jẹrisi ofin ifọkanbalẹ loni, ṣaaju eyikeyi iyipada igbẹkẹle idapọmọra.
-- [Àwọn Àtúnṣe sí Ìpínlẹ̀ Nẹ́tàkì](/start-here/network-upgrades)  bí àwọn àyípadà ìlànà ìfohùnṣòótọ́ ṣe dé sí ẹ̀ka Zcash.
-- [Ìṣèlú owó Zcash](/start-here/zcash-monetary-policy)  ìmúra èrè àdìpò tí Crosslink yóò pín.
+- [Crosslink Feature Net](/guides/crosslink-feature-net) — Fi ohun èlò kọ̀ǹpútà orí tábìlì Feature Net sí ẹ̀rọ rẹ, ṣe staking sí finalizer, kí o sì ṣàyẹ̀wò ipò rẹ.
+- [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node) — oníbàárà tí Crosslink 2* gbero láti ṣàkópọ̀ sínú.
+- [Nódù Kíkún](/zcash-tech/full-nodes) — bí àwọn nódù ṣe ń fọwọ́sí àwọn òfin Ìfohùnṣọ̀kan lónìí, kí àyípadà Ìfohùnṣọ̀kan onípọ̀là èyíkéyìí tó wáyé.
+- [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades) — bí àwọn àyípadà òfin Ìfohùnṣọ̀kan ṣe ń dé sí nẹ́tíwọ́ọ̀kì Zcash.
+- [Zcash Ìlànà Owó](/start-here/zcash-monetary-policy) — ètò èrè Búlọ́ọ̀kù tí Crosslink yóò pín káàkiri.
 
 ## Àwọn Owó Àfikún
 
-- Àwọn ìlàlóye láti ọ̀dọ́: [Àjọ Ìgbìmọ̀ Zcash - Àwọn ìjíròrò lórí Crosslink](https://forum.zcashcommunity.com)
-- Àwọn àtúnṣe tí ó wà nípamọ́: [Electric Coin Company Blog](https://electriccoin.co)
-- Ìfojúsọ́nà sí ìmúgbòòrò: [Ìdí tí PoS Àdàpọ̀ ṣe pàtàkì fún Zcash](https://forum.zcashcommunity.com)
+- Ìjíròrò àwùjọ: [Crosslink: Feature Net tí a ń san èrè fún, lórí Zcash Fọ́ọ̀mù Àwùjọ](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
+- Àwọn ìmúdójúìwọ̀n òṣìṣẹ́: [Crosslink ní Shielded Labs](https://shieldedlabs.net/crosslink/) àti àwọn ìtújáde [Feature Net](https://github.com/ShieldedLabs/crosslink_monolith/releases)
+- Ìtọ́kasí àpẹẹrẹ: [Ìwé Crosslink](https://shieldedlabs.github.io/crosslink_book/)
 
   Àlàyé:
 

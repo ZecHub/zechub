@@ -57,8 +57,8 @@ Gẹ́gẹ́ bí a ti sọ ní apá ìṣe tó dára jùlọ, a gbani nímọ̀r
 
 - 2GB ti iranti ọfẹ ati 32GB ti aaye ibi ipamọ ọfẹ.
 - Okùn USB (A tabi C)
-- Ẹ̀rọ Ìṣiṣẹ́ Tí A Ṣe Àtìlẹ́yìn: Windows 10, Windows 11, macOS Big Sur (11-13), Arch Linux, Debian (10-12), Ubuntu (22.04, 22.10 àti 23.04), ChromeOS, GrapheneOS, Google Android (ilé ìpamọ́ Pixel OS)
-- Àwọn ẹ̀rọ alágbékalẹ̀ tí a ṣe àtìlẹ́yìn: Chromium (kò sí lábẹ́ àtìlẹ́yìn Ubuntu), Vanadium (GrapheneOS), Google Chrome, Microsoft Edge, Brave Browser.
+- Lo ẹ̀rọ ìṣiṣẹ́ agbalejo tí a ṣe àtìlẹ́yìn àti ẹ̀rọ aṣàwákiri tó ń ṣiṣẹ́ pẹ̀lú àtìlẹ́yìn WebUSB. Ṣàyẹ̀wò [àwọn ohun tí WebUSBàtìlẹ́yìn](https://grapheneos.org/install/web#prerequisites) òṣìṣẹ́ nílò lọ́wọ́lọ́wọ́ fún àwọn ẹ̀yà tí a ṣe àtìlẹ́yìn àti àwọn ìdíwọ́ ìṣètò ẹ̀rọ aṣàwákiri; a kò ṣe àtìlẹ́yìn òṣìṣẹ́ fún àwọn ẹ̀rọ ìṣiṣẹ́ àtijọ́ tí àkókò ìtìlẹ́yìn wọn ti parí.
+- Olùgbéjáde lórí ayélujára tún lè ṣiṣẹ́ láti inú ẹ̀rọ Android tí a ṣe àtìlẹ́yìn, ChromeOS tàbí GrapheneOS. Tẹ̀lé àwọn àlàyé pàtó fún ẹ̀rọ aṣàwákiri nínú ìtọ́sọ́nà òṣìṣẹ́ dípò gbígbà pé gbogbo àkójọpọ̀ Chromium ló ń ṣe àtìlẹ́yìn WebUSB.
 
 Ṣayẹwo Itọsọna fifi sori ẹrọ nipasẹ ọna asopọ ni isalẹ ki o tẹle ilana fifi sori ẹrọ
 
@@ -66,10 +66,10 @@ Gẹ́gẹ́ bí a ti sọ ní apá ìṣe tó dára jùlọ, a gbani nímọ̀r
 
 **Fifi sori ẹrọ laini aṣẹ** A ko ṣeduro fifi sori ẹrọ laini aṣẹ fun awọn olumulo ti ko ni itọsọna imọ-ẹrọ ati pe awọn irinṣẹ ati awọn orisun isalẹ nilo fun Fifi sori ẹrọ laini aṣẹ;
 
-- O yẹ ki o ni o kere ju 2GB ti iranti ọfẹ ati 32GB ti aaye ibi ipamọ ọfẹ
-- Okùn USB (A tabi C)
-- Ẹ̀rọ Ìṣiṣẹ́ Tí A Tẹ́wọ́gbà Windows 10 Windows 11 macOS Big Sur (11) macOS Monterey (12) macOS Ventura (13) Arch Linux Debian 10 (buster) Debian 11 (bullseye) Debian 12 (bookworm) Ubuntu 20.04 LTS Ubuntu 22.04 LTS Ubuntu 22.10 Ubuntu 23.04
-- Olùfi sori ẹrọ wẹẹbu lati Android, ChromeOS tabi GrapheneOS
+- O yẹ kí o ní ó kéré tán 2GB ti ìrántí ọ̀fẹ́ àti 32GB ti àyè ìpamọ́ ọ̀fẹ́
+- Okùn USB (A tàbí C)
+- Lo ètò ìṣiṣẹ́ kọ̀mpútà àlejò tí [àwọn ohun tí a nílò lọ́wọ́lọ́wọ́ fún ìlà àṣẹ](https://grapheneos.org/install/cli#prerequisites) ń ṣe àtìlẹ́yìn fún, kí o sì tẹ̀lé ìtọ́sọ́nà yẹn fún àwọn irinṣẹ́ tí a nílò.
+- Àwọn kọ̀mpútà àlejò Android, ChromeOS àti GrapheneOS yẹ kí wọ́n lo olùfi sori ẹrọ wẹẹbu; a kò ṣe àkójọ wọn gẹ́gẹ́ bí àwọn kọ̀mpútà àlejò tí a ṣe àtìlẹ́yìn fún fífi sori ẹrọ nípasẹ̀ ìlà àṣẹ.
 
 Ṣayẹwo Itọsọna fifi sori ẹrọ nipasẹ ọna asopọ ni isalẹ ki o tẹle ilana fifi sori ẹrọ 
 
@@ -89,7 +89,7 @@ Gẹ́gẹ́ bí a ti sọ ní apá ìṣe tó dára jùlọ, a gbani nímọ̀r
 
 **Ibojú Títìpa Ààbò** Lo ibojú títìpa ààbò, bíi PIN, ọ̀rọ̀ìpamọ́, tàbí ìfọwọ́sowọ́pọ̀ bíẹ́kítírìkì, láti dènà wíwọlé láìgbàṣẹ.
 
-**Yẹra fún lílo ẹ̀rọ Android rẹ** Yẹra fún lílo bootloader tàbí ṣíṣí bootloader náà, nítorí èyí lè dín ààbò ẹ̀rọ náà kù.
+**Tún Tì Bootloader Lẹ́yìn Fífi Sọ́fítíwè Sílẹ̀** Ìlànà fífi sori ẹrọ òṣìṣẹ́ nílò [ṣíṣi bootloader fún ìgbà díẹ̀](https://grapheneos.org/install/web#unlocking-the-bootloader) láti fi GrapheneOS ṣe àtúnkọ, lẹ́yìn náà [tì í padà kí o tó lò ó](https://grapheneos.org/install/web#locking-the-bootloader) láti mú kí ìbẹ̀rẹ̀ ẹ̀rọ tí a ti ṣàyẹ̀wò ṣiṣẹ́ ní kíkún. Ṣíṣi àti títì í padà máa ń pa gbogbo dátà olùlò rẹ́, nítorí náà ṣe àfikún dátà rẹ kí o tó bẹ̀rẹ̀, kí o sì tẹ̀lé àwọn ìgbésẹ̀ òṣìṣẹ́ ní ìtòlẹ́sẹẹsẹ. Má ṣe root ẹ̀rọ ìṣiṣẹ́ tí a fi sí ẹ̀rọ náà.
 
 **Ṣàyẹ̀wò Àwọn Orísun Ohun Èlò** Ṣàyẹ̀wò òótọ́ àwọn ohun èlò àti àwọn orísun wọn láti yẹra fún fífi software búburú sílẹ̀.
 
