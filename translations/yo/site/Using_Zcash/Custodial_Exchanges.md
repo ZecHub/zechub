@@ -8,6 +8,18 @@ Ironwood ni adágún ààbò tó dé pẹ̀lú àtúnṣe nẹ́tíwọ́ọ̀k�
 
 ---
 
+### [AltQuick](https://altquick.com/market/zcash-bitcoin/)
+
+<a href="https://altquick.com/market/zcash-bitcoin/">
+    <img src="/content-images/_unavailable.svg" alt="AltQuick Logo" width="200" height="100"/>
+</a>
+
+- Ojú òpó wẹ́ẹ̀bù: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
+- Àwọn méjì: ZEC/BTC
+- Àwọn Àtìlẹ́yìn: Gbangba
+- Àkókò Ìfipamọ́: Nǹkan bíi 10 ìṣẹ́jú (àwọn ìjẹ́rìísí 24)
+- Ironwood: Kò bá mu, Àdírẹ́sì Gbangba nìkan
+
 ### [Backpack](https://backpack.exchange)
 
 <a href="https://backpack.exchange">
@@ -27,12 +39,11 @@ ___
     <img src="/content-images/_unavailable.svg" alt="Binance Logo" width="200" height="100"/>
 </a>
 
-- Oju opo wẹẹbu: [Binance](https://binance.com)
+- Ojú òpó wẹ́ẹ̀bù: [Binance](https://binance.com)
 - Àwọn méjì-méjì: GBOGBO/ZEC
-- Àwọn Àtìlẹ́yìn: Àfihàn (Àdírẹ́sì TEX)
-- Akoko Idogo: 20 iṣẹju
-- Ironwood: Ko wulo, awọn adirẹsi ti o han gbangba nikan
-___
+- Àwọn Àtìlẹ́yìn: Gbangba (Ìfipamọ́ Àdírẹ́sì TEX)
+- Àkókò Ìfipamọ́: 10 ìṣẹ́jú
+- Ironwood: Kò kan, àwọn àdírẹ́sì Gbangba nìkan
 
 ### [BitcoinVN](https://bitcoinvn.io)
 
@@ -53,12 +64,11 @@ ___
     <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Bitfinex_Logo_light.svg" alt="Bitfinex Logo" width="200" height="100"/>
 </a>
 
-- Oju opo wẹẹbu: [Bitfinex](https://bitfinex.com)
+- Ojú opo wẹẹbù: [Bitfinex](https://bitfinex.com)
 - Àwọn méjì-méjì: GBOGBO/ZEC
-- Awọn atilẹyin: Alailẹgbẹ
-- Àkókò Ìdókòwò: Ìṣẹ́jú 25 
-- Ironwood: Ko wulo, awọn adirẹsi ti o han gbangba nikan
-___
+- Ó ṣe àtìlẹ́yìn fún: Gbangba (Transparent)
+- Àkókò ìfipamọ́: 9 ìṣẹ́jú
+- Ironwood: Kò wúlò, Àdírẹ́sì Kírípítò Gbangba nìkan
 
 ### [Coinbase](https://coinbase.com)
 
@@ -68,10 +78,9 @@ ___
 
 - Oju opo wẹẹbu: [Coinbase](https://coinbase.com)
 - Àwọn méjì-méjì: GBOGBO/ZEC
-- Awọn atilẹyin: Alailẹgbẹ
-- Akoko Idogo: Awọn iṣẹju 150
-- Ironwood: Ko wulo, awọn adirẹsi ti o han gbangba nikan
-___
+- Àwọn Àtìlẹ́yìn: Gbangba
+- Àkókò Ìdókòwò: 26 ìṣẹ́jú
+- Ironwood: Kò kan, Àdírẹ́sì Kírípítò Gbangba nìkan
 
  ### [Gemini](https://gemini.com)
 
@@ -79,25 +88,24 @@ ___
     <img src="/content-images/Gemini-Symbol-ddd31ee98b.webp" alt="Gemini Custodian Exchange Logo" width="200" height="100"/>
 </a>
 
-- Oju opo wẹẹbu: [Gemini](https://gemini.com)
+- Ojú òpó wẹ́ẹ̀bù: [Gemini](https://gemini.com)
 - Àwọn méjì-méjì: GBOGBO/ZEC
-- Àwọn Àtìlẹ́yìn: Àfihàn | Àwọn ìyọkúrò tí a dáàbò bò àti tí a ṣọ̀kan, Orchard láti oṣù kọkànlá ọdún 2025
-- Àkókò Ìdókòwò: Ìṣẹ́jú 50 
-- Ironwood: Awọn yiyọkuro ti a daabobo ni atilẹyin, adagun-odo ko sọ
-___
+- Àwọn ohun tí ó ṣe àtìlẹ́yìn fún: Gbangba | Tí a dáàbò bò àti àwọn ìyọkúrò tó wà ní ìṣọ̀kan, Orchard láti oṣù kọkànlá 2025
+- Àkókò ìdókòwò: 10 ìṣẹ́jú
+- Ironwood: Àwọn ìyọkúrò Tí a dáàbò bò ní àtìlẹ́yìn, a kò sọ Púùlù náà di mímọ̀
 
-### [Huobi](https://huobi.com)
+### [HTX](https://www.htx.com)
 
-<a href="https://huobi.com">
-    <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Logo" width="200" height="100"/>
+<a href="https://www.htx.com">
+    <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Àmì ìṣòwò (Logo)" width="200" height="100"/>
 </a>
 
-- Oju opo wẹẹbu: [Huobi](https://huobi.com)
+- Oju opo wẹẹbu: [HTX](https://www.htx.com) (tẹ́lẹ̀ rí Huobi)
 - Àwọn méjì-méjì: GBOGBO/ZEC
-- Awọn atilẹyin: Alailẹgbẹ
-- Àkókò Ìdókòwò: Ìṣẹ́jú 35 
-- Ironwood: Ko wulo, awọn adirẹsi ti o han gbangba nikan
-___
+- Àwọn ohun tí ó ṣe àtìlẹ́yìn fún: Gbangba
+- Ipò: ZEC àwọn ìdókòwò àti ìyọkúrò owó ti dá dúró fún ìsinsìnyí (gẹ́gẹ́ bí API gbogbogbò HTX, oṣù kọkànlá 2026); a ṣì ṣe àkójọ ìṣòwò spot
+- Àkókò Ìdókòwò: 12 ìṣẹ́jú
+- Ironwood: Kò kan, Àdírẹ́sì Gbangba nìkan
 
 ### [Kraken](https://kraken.com)
 
@@ -105,11 +113,11 @@ ___
     <img src="/content-images/kraken-logo-7407ab477f.webp" alt="Kraken Promotional" width="200" height="100"/>
 </a>
 
-- Oju opo wẹẹbu: [Kraken](https://kraken.com)
+- Ojú-òpó wẹ́ẹ̀bù: [Kraken](https://kraken.com)
 - Àwọn méjì-méjì: GBOGBO/ZEC
-- Awọn atilẹyin: Alailẹgbẹ
-- Akoko Idogo: Awọn iṣẹju 60
-- Ironwood: Ko wulo, awọn adirẹsi ti o han gbangba nikan
+- Àwọn ohun tó ṣe àtìlẹ́yìn: Gbangba
+- Àkókò Ìfipamọ́: 21 ìṣẹ́jú
+- Ironwood: Kò wúlò, Àdírẹ́sì Gbangba nìkan
 ___
 
 ### [KuCoin](https://kucoin.com)
@@ -118,12 +126,11 @@ ___
     <img src="/content-images/kucoin-ee0c21f9fd.svg" alt="KuCoin Logo" width="200" height="100"/>
 </a>
 
-- Oju opo wẹẹbu: [KuCoin](https://kucoin.com)
+- Ojú òpó wẹ́ẹ̀bù: [KuCoin](https://kucoin.com)
 - Àwọn méjì-méjì: GBOGBO/ZEC
-- Awọn atilẹyin: Alailẹgbẹ
-- Àkókò Ìfipamọ́: Ìṣẹ́jú 20 
-- Ironwood: Ko wulo, awọn adirẹsi ti o han gbangba nikan
-___
+- Ohun tó ń ṣe àtìlẹ́yìn fún: Gbangba
+- Àkókò Ìdókòwò: 7 ìṣẹ́jú
+- Ironwood: Kò wúlò, Àdírẹ́sì Gbangba nìkan
 
 ## [OKX (tí a mọ̀ sí OKEx tẹ́lẹ̀)](https://www.okx.com)
 
@@ -131,11 +138,11 @@ ___
     <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (shown under its former OKEx branding)" width="200" height="100"/>
 </a>
 
-- Oju opo wẹẹbu: [OKX](https://www.okx.com)
-- Àwọn méjì-méjì: GBOGBO/ZEC
-- Awọn atilẹyin: Alailẹgbẹ
-- Àkókò Ìdókòwò: Ìṣẹ́jú 25 
-- Ironwood: Ko wulo, awọn adirẹsi ti o han gbangba nikan
+- Ojú Òpó Wẹ́ẹ̀bù: [OKX](https://www.okx.com)
+- Àwọn Méjì: GBOGBO/ZEC
+- Àwọn Àtìlẹ́yìn: Gbangba
+- Àkókò Ìdókòwò: 9 ìṣẹ́jú
+- Ironwood: Kò kan, Àwọn Àdírẹ́sì Gbangba nìkan
 ___
 
 ### [Robinhood](https://robinhood.com)

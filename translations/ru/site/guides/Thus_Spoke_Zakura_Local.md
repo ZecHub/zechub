@@ -2,7 +2,7 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
-# Thus Spoke Zakura (THS) — локальная разработка в Regtest
+# Thus Spoke Zakura (THS) — локальная разработка в тестовой сети regtest
 
 Thus Spoke Zakura (`ths`) — это одноразовая среда **Regtest** на базе Zcash, в которой работают Zakura, lightwalletd и панель управления с поддержкой кошелька. Это самый быстрый способ тестировать кошельки, приложения и поведение протокола (включая NU7) на своём компьютере.
 

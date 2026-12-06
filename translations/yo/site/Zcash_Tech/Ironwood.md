@@ -135,4 +135,4 @@ Láti inú ìsàlẹ̀ títì. Gbogbo owó tí ó jáde kúrò ní adágún Orch
 
 ---
 
-Ẹ̀rọ: [Àtòjọ Àwọn Ìmúdàgbàsókè Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades) · Ti tẹlẹ: [NU6.2](../zcash-tech/nu6-2)
+Ẹ̀rọ: [Àtọ́ka Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades) · Èyí tó ṣáájú: [NU6.2](../zcash-tech/nu6-2) · Èyí tó tẹ̀lé: [NU7](../zcash-tech/nu7)

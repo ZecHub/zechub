@@ -38,11 +38,11 @@ Nínú Namada, a kà àwọn ohun èlò ààbò sí ohun tí kì í ṣe ti ara 
 
 ## Iṣowo Awọn Ohun-ini Idaabobo
 
-Nígbà tí ó bá kan àwọn ìgbesẹ̀ tí a dáàbò bo, yálà ó ní àmì Ethereum tí a kò lè fi pamọ́ (NFT), ATOM, tàbí NAM, wọn kò ṣeé yà sọ́tọ̀ kúrò lára ara wọn. Èyí túmọ̀ sí wípé àwọn ohun èlò ìpamọ́ ìpamọ́ tí MASP (Modified Accumulator Sapling Protocol) pèsè, ẹ̀yà tí a ti mú dara sí i ti Zcash Sapling Circuit, kan ní ọ̀nà kan náà fún gbogbo onírúurú ohun ìní. Circuit MASP jẹ́ kí gbogbo ohun ìní nínú ètò Namada pín irú ohun èlò ààbò kan náà. Ọ̀nà yìí ń rí i dájú pé àwọn ìdánilójú ìpamọ́ kò pín láàárín àwọn ohun ìní ẹnìkọ̀ọ̀kan. Láìka iye ìṣòwò tí ó ní í ṣe pẹ̀lú ohun ìní kan pàtó sí, ààbò ìpamọ́ náà dúró ṣinṣin àti òmìnira.
+MASP ([Multi-Asset Tí a dáàbò bò Púùlù](https://docs.namada.net/users/shielded-accounts)) ń fa Zcash’s Sapling circuit gbòòrò láti ṣe àtìlẹ́yìn fún àwọn ìgbésẹ̀ tí a dáàbò bò ti àwọn dúkìá ìbílẹ̀ àti àwọn tí kì í ṣe ìbílẹ̀. Pípin Púùlù kan náà kò túmọ̀ sí pé Àṣírí ò dá lórí bí a ṣe ń lo dúkìá kan. Àkọsílẹ̀ Namada ṣàlàyé pé àwọn dúkìá irú kan náà ń pín anonymity set kan, àti pé àwọn àpẹẹrẹ gbígbé dúkìá wọ inú ààbò àti yíyọ ọ́ kúrò ní gbangba ṣì lè ṣí ìpilẹ̀ṣẹ̀ dúkìá kan payá.
 
 ![Shielded Assets Transaction Diagram](/content-images/image-1-512c639d56.webp)
 
-Nípa sísopọ̀ àwọn ohun ìní tí a dáàbò bo pọ̀ mọ́ra, Namada rí i dájú pé a ń gbé ìpamọ́ náà ró ní ìbámu pẹ̀lú gbogbo ohun ìní, láìka irú ohun ìní pàtó tí ó wà nínú ìfipamọ́ sí. Ọ̀nà yìí ń gbé ìlànà ìpamọ́ tí ó sopọ̀ mọ́ra lárugẹ nínú ìlànà náà, ó sì ń mú kí ìpamọ́ àwọn ìṣòwò tí ó ní í ṣe pẹ̀lú Ethereum NFTs, ATOM, NAM, àti àwọn ohun ìní mìíràn tí a ń ṣètìlẹ́yìn pọ̀ sí i. Namada tún ń jẹ́ kí ìfipamọ́ àwọn ohun ìní tí a lè fúnni àti èyí tí a kò lè fúnni ní lílo zk-SNARKs, ó sì ń rí i dájú pé ìpamọ́ wà fún àwọn ohun ìní ìbílẹ̀ àti èyí tí kì í ṣe ti ìbílẹ̀ gẹ́gẹ́ bí a ṣe ń ṣe lórí Zcash.
+Fún àpẹẹrẹ, bí àkọọlẹ̀ kan ṣoṣo bá dáàbò bo BTC tí ó sì yọ ọ́ sí àkọọlẹ̀ kan náà nígbà tó bá yá, a lè so àwọn ibi ìwọlé àti ìjáde gbogbogbòò wọ̀nyẹn pọ̀ mọ́ra, kódà bí owó náà bá ti rìn ní ìkọ̀kọ̀ nínú MASP. Bí àwọn àkọọlẹ̀ púpọ̀ bá dáàbò bo BTC, ó ṣeé ṣe kí ìyọkúrò owó tó wáyé lẹ́yìn náà jẹ́ ti èyíkéyìí nínú àwọn àkọọlẹ̀ wọ̀nyẹn. Ìkópa tó bá yẹ àti àpẹẹrẹ Ìṣípò Owó (transaction) ló ṣe pàtàkì; bí Púùlù (pool) tí a pín pọ̀ ṣe tóbi nìkan kò ṣe ìdánilójú pé ohun ìní kọ̀ọ̀kan yóò ní Àṣírí kan náà.
 
 ## Awọn idiyele ti o kere si ati awọn iṣowo iyara
 

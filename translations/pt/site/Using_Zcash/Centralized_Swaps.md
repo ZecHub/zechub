@@ -141,3 +141,12 @@ ___
 
 - Site: https://leodex.io/
 - Descrição: Conversões cross-chain sem conta e sem KYC. Envie BTC, ETH e outros de qualquer carteira, corretora ou cold storage para um endereço de depósito de uso único e receba ZEC — sem precisar conectar uma carteira.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Site: https://ghostswap.io/zcash-exchange/
+- Descrição: Faça conversões de ZEC com mais de 1,600 moedas, incluindo BTC, ETH, USDT e XMR. Para iniciar uma conversão, você não precisa de conta, e-mail nem enviar um documento de identidade, e as moedas vão direto para sua própria carteira. Há um espelho onion Tor disponível.

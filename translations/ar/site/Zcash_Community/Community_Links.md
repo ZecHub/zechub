@@ -73,8 +73,8 @@
 
 ## الموارد
 
-- [موقع مجتمع Zcash](https://www.zcashcommunity.com/)
-- [ويكي ZecHub](https://zechub.wiki)
-- [مركز منح Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [سفراء Zcash العالميون](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - نظرة عامة على البرنامج في هذا الويكي (موقع zcashambassadors.com غير متاح حاليًا)
+- [Zcash موقع المجتمع](https://www.zcashcommunity.com/)
+- [ZecHub ويكي](https://zechub.wiki)
+- [Zcash مركز المنح](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
+- [Zcash السفراء العالميون](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - نظرة عامة على البرنامج في هذا الويكي
 - [ZEC Bounties](https://bounties.zechub.wiki/)

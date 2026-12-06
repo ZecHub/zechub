@@ -14,7 +14,7 @@
 
 ## Àlàyé Ìpilẹ̀ṣẹ̀
 
-Zingo 2.0 is the latest version of the Zingo! wallet, a lightweight, open-source wallet built for the Zcash community. The star of this release is Pepper Sync, a major upgrade that completely rethinks how wallets connect with the blockchain.
+Zingo 2.0 ni ìtújáde Zingo! Àpò Owó, Àpò Owó fẹ́ẹ́rẹ́, orísun-ṣíṣí tí a kọ́ fún àwùjọ Zcash, tí ó ṣe ìfilọ́lẹ̀ Pepper Sync, ìgbéga pàtàkì kan tí ó tún ọ̀nà tí Àpò Owó ṣe ń so mọ́ blockchain ṣe pátápátá. Àwọn ìtújáde tó tẹ̀ lé e ṣì ní Pepper Sync: ìtújáde alágbèéká lọ́wọ́lọ́wọ́, [Zingo 3.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324) (Oṣù Kẹ̀wá 31, 2026), fi àtìlẹ́yìn NU7 kún un, ó sì ní swap tí a ṣe sínú rẹ̀.
 
 Ni igba atijọ, isọdọkan le rilara irora ti o lọra pupọ, aṣiṣe-ara ẹni, ati awọn orisun agbara, nigbakan fi ipa mu awọn olumulo lati tun bẹrẹ lati ibẹrẹ. Pepper Sync yipada gbogbo iyẹn. O jẹ ki iṣọkan yara sii, rọọrun, igbẹkẹle diẹ sii, ati ibeere kekere lori ẹrọ rẹ, lakoko fifipamọ ni kikun asiri ti awọn iṣowo aabo.
 
@@ -93,11 +93,11 @@ Nípa mímú ìrírí àpò owó sunwọ̀n sí i, Pepper Sync ń fún gbogbo è
 
 ### Bẹrẹ: gbígbé pẹlú Zingo 2.0
 
-1. Ṣe igbasilẹ Iwe-owo naa - Gba ẹya ti o tọ lati oju-iwe [Zingo GitHub fifunni](https://github.com/zingolabs/zingolib)
-2. Ṣeto apamọwọ rẹ - ṣẹda tuntun kan tabi mu pada lati inu gbolohun ọrọ irugbin ti o wa tẹlẹ. [Zingo 2.0 pẹlu Zingo Labs](https://www.youtube.com/watch?v=FREwMzf_LlM)
-3. Jẹ ki Pepper Sync Ṣiṣẹ - Wo awọn afihan ilọsiwaju bi imudojuiwọn apamọwọ rẹ. [Pepper Synch Run](https://x.com/ZingoLabs/status/1961871338441724191)
-4. Bẹrẹ Lilo Zcash - Fi ati gba awọn ohun elo ti o ni aabo ZEC lẹsẹkẹsẹ bi isọdọkan ba pari.
-5. Rọ́ra nípa àwọn ìkórìíra - Bí app bá ti pa tàbí tí àjápò ba já, Pepper Sync yóò tún padà bẹ̀rẹ̀ nídàá.
+1. Ṣe igbasilẹ Àpò Owó - Gba ẹ̀dà tó tọ́ láti [zingolabs.org](https://zingolabs.org/) tàbí àwọn ojú ìwé ìtújáde GitHub fún [mobile](https://github.com/zingolabs/zingo-mobile/releases) àti [desktop](https://github.com/zingolabs/zingo-pc/releases)
+2. Ṣètò Àpò Owó rẹ - Ṣẹ̀dá tuntun tàbí mú èyí tó ti ní padà bọ̀ láti inú Ọ̀rọ̀ Ìmúpadàbọ̀. [Zingo 2.0 pẹ̀lú Zingo Labs](https://www.youtube.com/watch?v=FREwMzf_LlM)
+3. Jẹ́ kí Pepper Ìṣọ̀kan ṣiṣẹ́ - Wo àwọn àmì ìlọsíwájú bí Àpò Owó rẹ ṣe ń ṣe àfikún tuntun. [Pepper Ṣíṣiṣẹ́ Ìṣọ̀kan](https://x.com/ZingoLabs/status/1961871338441724191)
+4. Bẹ̀rẹ̀ sí í lo Zcash - Fi àti gba ZEC tí a dáàbò bò ní kété tí ìṣọ̀kan bá parí.
+5. Má ṣe ṣàníyàn nípa ìdádúró - Bí app bá ti pa tàbí àsopọ̀ bá já, Pepper Ìṣọ̀kan yóò tún bẹ̀rẹ̀ fúnra rẹ̀.
 
 ## Àwọn Àṣìṣe Tó Máa Ń Ṣẹlẹ̀ Lóde Òní
 

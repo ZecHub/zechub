@@ -148,13 +148,13 @@ Láti ṣe SNARK kan tí a lè lò fún àwọn àyíká gbogbogbòò, àwọn o
 
 **Awọn oriṣi eto iṣaaju-ṣiṣe**:
 
-Ìṣètò Gbẹ́kẹ̀lé fún àyíká kọ̀ọ̀kan - A ń ṣiṣẹ́ lẹ́ẹ̀kan fún àyíká kọ̀ọ̀kan. Ó jẹ́ ìyàtọ̀ sí àyíká kan àti pé àìròtẹ́lẹ̀ ìkọ̀kọ̀ (Wọ́n ń tọ́ka sí Okùn Ìtọ́kasí Àpapọ̀) gbọ́dọ̀ wà ní ìkọ̀kọ̀ + kí ó parẹ́. 
+trusted setup fún àyíká kọ̀ọ̀kan - Ṣe é lọ́tọ̀ fún àyíká kọ̀ọ̀kan. Okùn Ìtọ́kasí Àpapọ̀ (common reference string, CRS) tó jáde ní àwọn pàrámítà gbogbogbòò tí àwọn tó ń ṣe proofs àti àwọn tó ń ṣàyẹ̀wò wọn ń lò. Ohun èlò ìṣètò àárín tó jẹ́ àṣírí (“ìdọ̀tí olóró”) ni a gbọ́dọ̀ pa mọ́ ní ìkọ̀kọ̀, kí a sì pa run; kì í ṣe CRS. ECC’s [àlàyé nípa pàrámítà gbogbogbòò](https://zodl.com/snark-parameters/) ṣe ìyàtọ̀ sáàárín àwọn méjèèjì.
 
-Ìṣètò tí a fi ẹ̀sùn kàn nínú ọ̀nà yìí túmọ̀ sí pé ẹlẹ́rìí èké lè fi ẹ̀rí hàn pé àwọn ọ̀rọ̀ èké ni. 
+Tí a bá pa ohun èlò ìṣètò aṣírí tí a nílò mọ́ tàbí tí a tún rí i, ẹlẹ́rìí aláìṣòótọ́ lè lè ṣe proofs ti àwọn gbólóhùn èké. Nínú ayẹyẹ MPC, ààbò lè dá lórí ó kéré tán alábàáṣiṣẹ́pọ̀ kan tí ó ń tẹ̀lé ìlànà tí ó sì ń pa àfikún aṣírí rẹ̀ run.
 
-Ìṣètò tí a gbẹ́kẹ̀lé ṣùgbọ́n tí gbogbogbòò - Ó gbọ́dọ̀ ṣiṣẹ́ ìṣètò tí a gbẹ́kẹ̀lé lẹ́ẹ̀kan ṣoṣo, ó sì lè ṣe àgbékalẹ̀ ọ̀pọ̀ àwọn iyika tẹ́lẹ̀. 
+trusted setup tí a gbẹ́kẹ̀lé ṣùgbọ́n tí ó jẹ́ ti gbogbo ènìyàn - trusted setup kan ṣoṣo máa ń mú àwọn pàrámítà jáde tí a lè lò láti rí àwọn kọ́kọ́rọ́ ìfìdí múlẹ̀ àti ìjẹ́rìí gbà fún ọ̀pọ̀lọpọ̀ àwọn iyika, ní ààlà ìwọ̀n tí a gbà láàyè. Èyí ṣì dá lórí àròsọ pé a pa àṣírí run; “ti gbogbo ènìyàn” kò túmọ̀ sí Gbangba.
 
-Eto ti o han gbangba (Ko si Eto ti a gbẹkẹle) - Algorithm ti a ṣe ṣaaju iṣẹ naa ko lo eyikeyi aṣiri laileto rara. 
+Ìṣètò Gbangba (láìsí trusted setup) - A lè ṣe àwọn pàrámítà gbogbogbò láìsí ọ̀nà ìkọ̀kọ̀ ìṣètò tí a gbọ́dọ̀ gbẹ́kẹ̀ lé ẹnì kan láti pa run. Èyí kò túmọ̀ sí pé ṣíṣe proof kò lo ìṣẹ̀lẹ̀ àìròtẹ́lẹ̀ tàbí pé ètò náà kò ní àwọn pàrámítà gbogbogbò. [Halo 2 ìwé](https://zcash.github.io/halo2/background/pc-ipa.html#setup) fúnni ní àpẹẹrẹ àwọn pàrámítà ẹgbẹ́ gbogbogbò.
 
 
 **Àwọn oríṣiríṣi àwọn ìkọ́lé tí a lè fi SNARK ṣe**:
@@ -222,9 +222,9 @@ ____
 
 ## Àwọn ojú ìwé tó jọra
 
-- [Àwọn Adágún Tí A Dáàbò Bo](/using-zcash/shielded-pools) — Báwo ni a ṣe ń lo zk-SNARKs nínú àwọn adágún iye Zcash
-- [Halo](/zcash-tech/halo) — Eto zk-SNARK Zcash's ti o yọkuro awọn eto ti a gbẹkẹle
-- [Ààbò Lẹ́yìn-Ìwọ̀n-Owó ní Zcash](/zcash-tech/post-quantum-security) - Bawo ni awọn ewu kuatomu ojo iwaju ṣe ni ibatan si cryptography Zcash
-- [Àwọn Ohun Ìní tí a fi ààbò Zcash ṣe](/zcash-tech/zcash-shielded-assets) — ZSAs tí a kọ́ lórí ìmọ̀-ẹ̀rọ zk-SNARK
-- [Kí ni ZEC àti Zcash](/start-here/what-is-zec-and-zcash) — Ifihan si Zcash ati awoṣe ikọkọ rẹ
-- [Ta ló lè rí ìsanwó Zcash rẹ?](/start-here/who-can-see-your-zcash-payment) — Kí ni ó máa ń wà ní gbangba, àti ohun tí ó máa ń pamọ́ sí
+- [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools) — Báwo ni a ṣe ń lo zk-SNARKs nínú àwọn Púùlù iye Zcash
+- [Halo](/zcash-tech/halo) — Ètò zk-SNARK ti Zcash tó mú trusted setups kúrò
+- [Ààbò Lẹ́yìn Ìṣirò Kuatomu ní Zcash](/zcash-tech/post-quantum-security) - Bí àwọn ewu kuatomu ọjọ́ iwájú ṣe ní í ṣe pẹ̀lú cryptography Zcash
+- [Zcash Àwọn Ohun-ìní Shielded](/zcash-tech/zcash-shielded-assets) — ZSAs tí a kọ́ lórí ìmọ̀-ẹ̀rọ zk-SNARK
+- [Kí ni ZEC àti Zcash](/start-here/what-is-zec-and-zcash) — Ìfáàrò sí Zcash àti àwòṣe Àṣírí rẹ̀
+- [Ta ló lè rí Zcash Payment rẹ?](/start-here/who-can-see-your-zcash-payment) — Kí ló máa ń hàn gbangba, àti ohun tí ìdáàbò bò máa ń fi pamọ́

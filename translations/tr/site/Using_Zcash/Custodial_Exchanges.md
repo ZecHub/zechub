@@ -17,7 +17,7 @@ Ironwood, Temmuz 2026 ağ yükseltmesiyle gelen korumalı havuzdur. Yalnızca ş
 - Web sitesi: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - İşlem çiftleri: ZEC/BTC
 - Desteklenenler: Şeffaf
-- Yatırma süresi: Yaklaşık 30 dakika (24 onay)
+- Yatırma süresi: Yaklaşık 10 dakika (24 onay)
 - Ironwood: Uygulanamaz, yalnızca şeffaf adresler
 ___
 
@@ -43,9 +43,8 @@ ___
 - Web sitesi: [Binance](https://binance.com)
 - İşlem çiftleri: ALL/ZEC
 - Desteklenenler: Şeffaf (TEX adresi yatırma)
-- Yatırma süresi: 20 dakika
+- Yatırma süresi: 10 dakika
 - Ironwood: Uygulanamaz, yalnızca şeffaf adresler
-___
 
 ### [BitcoinVN](https://bitcoinvn.io)
 
@@ -69,9 +68,8 @@ ___
 - Web sitesi: [Bitfinex](https://bitfinex.com)
 - İşlem çiftleri: ALL/ZEC
 - Desteklenenler: Şeffaf
-- Yatırma süresi: 25 dakika
+- Yatırma süresi: 9 dakika
 - Ironwood: Uygulanamaz, yalnızca şeffaf adresler
-___
 
 ### [Coinbase](https://coinbase.com)
 
@@ -82,9 +80,8 @@ ___
 - Web sitesi: [Coinbase](https://coinbase.com)
 - İşlem çiftleri: ALL/ZEC
 - Desteklenenler: Şeffaf
-- Yatırma süresi: 150 dakika
+- Yatırma süresi: 26 dakika
 - Ironwood: Uygulanamaz, yalnızca şeffaf adresler
-___
 
  ### [Gemini](https://gemini.com)
 
@@ -95,9 +92,8 @@ ___
 - Web sitesi: [Gemini](https://gemini.com)
 - İşlem çiftleri: ALL/ZEC
 - Desteklenenler: Şeffaf | Korumalı ve birleşik çekimler, Kasım 2025'ten beri Orchard
-- Yatırma süresi: 50 dakika
+- Yatırma süresi: 10 dakika
 - Ironwood: Korumalı çekimler destekleniyor, havuz belirtilmemiş
-___
 
 ### [HTX](https://www.htx.com)
 
@@ -109,7 +105,7 @@ ___
 - İşlem çiftleri: ALL/ZEC
 - Desteklenenler: Şeffaf
 - Durum: ZEC yatırma ve çekme işlemleri şu anda askıya alınmış durumda (HTX herkese açık API'sine göre, Kasım 2026); spot işlemler hâlâ listeleniyor
-- Yatırma süresi: 35 dakika
+- Yatırma süresi: 12 dakika
 - Ironwood: Uygulanamaz, yalnızca şeffaf adresler
 ___
 
@@ -122,9 +118,8 @@ ___
 - Web sitesi: [Kraken](https://kraken.com)
 - İşlem çiftleri: ALL/ZEC
 - Desteklenenler: Şeffaf
-- Yatırma süresi: 60 dakika
+- Yatırma süresi: 21 dakika
 - Ironwood: Uygulanamaz, yalnızca şeffaf adresler
-___
 
 ### [KuCoin](https://kucoin.com)
 
@@ -135,9 +130,8 @@ ___
 - Web sitesi: [KuCoin](https://kucoin.com)
 - İşlem çiftleri: ALL/ZEC
 - Desteklenenler: Şeffaf
-- Yatırma süresi: 20 dakika
+- Yatırma süresi: 7 dakika
 - Ironwood: Uygulanamaz, yalnızca şeffaf adresler
-___
 
 ## [OKX (eski adıyla OKEx)](https://www.okx.com)
 
@@ -148,9 +142,8 @@ ___
 - Web sitesi: [OKX](https://www.okx.com)
 - İşlem çiftleri: ALL/ZEC
 - Desteklenenler: Şeffaf
-- Yatırma süresi: 25 dakika
+- Yatırma süresi: 9 dakika
 - Ironwood: Uygulanamaz, yalnızca şeffaf adresler
-___
 
 ### [Robinhood](https://robinhood.com)
 

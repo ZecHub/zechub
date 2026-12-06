@@ -17,7 +17,7 @@ Ironwood is the shielded pool that arrived with the July 2026 network upgrade. E
 - Website: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - Pairs: ZEC/BTC
 - Supports: Transparent
-- Deposit Time: About 30 minutes (24 confirmations)
+- Deposit Time: About 10 minutes (24 confirmations)
 - Ironwood: Not applicable, transparent addresses only
 ___
 
@@ -43,7 +43,7 @@ ___
 - Website: [Binance](https://binance.com)
 - Pairs: ALL/ZEC
 - Supports: Transparent (TEX Address Deposit)
-- Deposit Time: 20 minutes
+- Deposit Time: 10 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
 
@@ -69,7 +69,7 @@ ___
 - Website: [Bitfinex](https://bitfinex.com)
 - Pairs: ALL/ZEC
 - Supports: Transparent
-- Deposit Time: 25 Minutes 
+- Deposit Time: 9 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
 
@@ -82,7 +82,7 @@ ___
 - Website: [Coinbase](https://coinbase.com)
 - Pairs: ALL/ZEC
 - Supports: Transparent
-- Deposit Time: 150 minutes
+- Deposit Time: 26 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
 
@@ -95,7 +95,7 @@ ___
 - Website: [Gemini](https://gemini.com)
 - Pairs: ALL/ZEC
 - Supports: Transparent | Shielded and unified withdrawals, Orchard since November 2025
-- Deposit Time: 50 Minutes 
+- Deposit Time: 10 minutes
 - Ironwood: Shielded withdrawals supported, pool not stated
 ___
 
@@ -109,7 +109,7 @@ ___
 - Pairs: ALL/ZEC
 - Supports: Transparent
 - Status: ZEC deposits and withdrawals currently suspended (per HTX public API, November 2026); spot trading still listed
-- Deposit Time: 35 Minutes 
+- Deposit Time: 12 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
 
@@ -122,7 +122,7 @@ ___
 - Website: [Kraken](https://kraken.com)
 - Pairs: ALL/ZEC
 - Supports: Transparent
-- Deposit Time: 60 minutes
+- Deposit Time: 21 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
 
@@ -135,7 +135,7 @@ ___
 - Website: [KuCoin](https://kucoin.com)
 - Pairs: ALL/ZEC
 - Supports: Transparent
-- Deposit Time: 20 Minutes 
+- Deposit Time: 7 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
 
@@ -148,7 +148,7 @@ ___
 - Website: [OKX](https://www.okx.com)
 - Pairs: ALL/ZEC
 - Supports: Transparent
-- Deposit Time: 25 Minutes 
+- Deposit Time: 9 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
 
