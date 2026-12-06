@@ -94,7 +94,7 @@ Nípa ṣíṣiṣẹ́ gbogbo nọ́mbà kan, o ń ran lọ́wọ́ láti mú k
 
 Èyí ń ran lọ́wọ́ láti dènà ìṣàkóso ọ̀tá àti láti jẹ́ kí nẹ́tíwọ́ọ̀kì náà le koko sí àwọn irú ìdàrúdàpọ̀ kan.
 
-Àwọn olùfúnni DNS fi àkójọ àwọn nódù mìíràn tí a lè gbẹ́kẹ̀lé hàn nípasẹ̀ olupin tí a ṣe sínú rẹ̀. Èyí ń jẹ́ kí àwọn Ìṣípò Owó tàn káàkiri Nẹ́tíwọ́ọ̀kì náà. Àwọn olùfúnni DNS ti Zcash Foundation ń ṣiṣẹ́ [Zeeder](https://github.com/ZcashFoundation/zeeder), olùfúnni DNS kan tí a kọ sí Rust tó rọ́pò dnsseeder rẹ̀ tí ó dá lórí CoreDNS. A ń tẹ àwọn àwòrán rẹ̀ jáde gẹ́gẹ́ bí `zfnd/zeeder`; a ń fẹ̀yìn tì orúkọ `zfnd/dnsseeder` àtijọ́ lọ́wọ́lọ́wọ́.
+Àwọn olùfúnni DNS fi àkójọ àwọn nódù mìíràn tí a lè gbẹ́kẹ̀lé hàn nípasẹ̀ olupin tí a ṣe sínú rẹ̀. Èyí ń jẹ́ kí àwọn Ìṣípò Owó tàn káàkiri Nẹ́tíwọ́ọ̀kì náà. Àwọn olùfúnni DNS ti Zcash Foundation ń ṣiṣẹ́ [Zeeder](https://github.com/ZcashFoundation/zeeder), olùfúnni DNS tí a kọ ní Rust tó rọ́pò dnsseeder tí ó dá lórí CoreDNS rẹ̀. Àwọn àwòrán rẹ̀ ni a tẹ̀ jáde gẹ́gẹ́ bí `zfnd/zeeder`; wọ́n ń yọ orúkọ `zfnd/dnsseeder` àgbà náà kúrò ní lílò.
 
 ### Àwọn Ìṣirò Nẹ́tíwọ́ọ̀kì
 
@@ -102,7 +102,7 @@ Nípa ṣíṣiṣẹ́ gbogbo nọ́mbà kan, o ń ran lọ́wọ́ láti mú k
 
 [Olùṣàwárí Àkọsílẹ̀ Zcash](https://mainnet.zcashexplorer.app)
 
-[Coin Metrics dátà Nẹ́tíwọ́ọ̀kì](https://docs.coinmetrics.io/network-data/network-data-overview) — Ìwé-àkọsílẹ̀ mɛ́tíríkì àti àwọn ìjápọ̀ sí ìbòmọ́lẹ̀ ohun ìní lọ́wọ́lọ́wọ́.
+[Coin Metrics dátà Nẹ́tíwọ́ọ̀kì](https://docs.coinmetrics.io/network-data/network-data-overview) — Ìwé àkọsílẹ̀ mẹ́tíríkì àti àwọn ìjápọ̀ sí ìbòrí ohun-ìní lọwọlọwọ.
 
 O tun le ṣe alabapin si idagbasoke nẹtiwọọki naa nipa ṣiṣe awọn idanwo tabi daba awọn ilọsiwaju tuntun ati pese awọn wiwọn.
 
@@ -132,13 +132,13 @@ Lilo node tirẹ tun ngbanilaaye lati sopọ mọ nẹtiwọọki nipasẹ [Tor]
 
 ## Àwọn ojú ìwé tó jọra
 
-- [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node) - Fi sori ẹrọ, túnto, kí o sì ṣiṣẹ́ nódù tí a ṣeduro
-- [Zakura Nódù](/zcash-tech/zakura-node) - Ìmúṣẹ́ nódù kejì, tí a yà láti Zebra
-- [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes) - Àwọn olupèsè tí Àwọn Àpò Owó Ìmọ́lẹ̀ ń béèrè lọ́wọ́
-- [Zaino](/zcash-tech/zaino) - Olùṣàtọ́ka Rust tí ń sin Àwọn Àpò Owó Ìmọ́lẹ̀
-- [Zinder](/zcash-tech/zinder) - Olùṣàtọ́ka alpha ti Zcash Foundation fún Zebra àti Zakura
-- [Ṣíṣiṣẹ́ Àwọn Iṣẹ́ Zcash lórí NixOS](/guides/zcash-nixos) - Zebra, Zakura àti àwọn olùṣàtọ́ka gẹ́gẹ́ bí àwọn iṣẹ́ NixOS sandboxed pẹ̀lú zcash.nix
-- [Zcash Ìṣiṣẹ́pọ̀ Àpò Owó](/zcash-tech/zcash-wallet-syncing) - Ìdí tí ìṣiṣẹ́pọ̀ fi ń ṣiṣẹ́ bí ó ṣe ń ṣiṣẹ́
+- [Zebra Nódù Kíkún (Full Node)](/zcash-tech/zebra-full-node) - Fi sori ẹrọ, túnto, kí o sì ṣiṣẹ́ nódù tí a ṣeduro
+- [Zakura Nódù](/zcash-tech/zakura-node) - Ìmúṣe nódù kejì, tí a yà sí ẹ̀ka láti Zebra
+- [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes) - Àwọn olupin tí Àpò Owó Ìmọ́lẹ̀ ń béèrè lọ́wọ́
+- [Zaino](/zcash-tech/zaino) - Atọ́kà Rust tí ń pèsè iṣẹ́ fún Àpò Owó Ìmọ́lẹ̀
+- [Zinder](/zcash-tech/zinder) - Atọ́kà alpha ti Zcash Foundation fún Zebra àti Zakura
+- [Ṣíṣe Zcash Àwọn iṣẹ́ lórí NixOS](/guides/zcash-nixos) - Zebra, Zakura àti àwọn atọ́kà gẹ́gẹ́ bí àwọn iṣẹ́ NixOS tí a yà sọ́tọ̀ nínú sandbox pẹ̀lú zcash.nix
+- [Zcash Ìmúṣiṣẹ́pọ̀ Àpò Owó (Wallet Syncing)](/zcash-tech/zcash-wallet-syncing) - Ìdí tí ìmúṣiṣẹ́pọ̀ fi ń ṣiṣẹ́ bí ó ṣe ń ṣiṣẹ́
 
 ## Ẹ̀kọ́ Síwájú
 

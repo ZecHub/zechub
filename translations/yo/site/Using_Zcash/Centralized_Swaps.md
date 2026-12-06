@@ -2,19 +2,19 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Àwọn Pẹpẹ Ìyípadà Àárín Gbùngbùn
+# Àwọn Pẹpẹ Swap Ti A Ṣàkóso Láti Àárín
 
-ZecHub kò fọwọ́ sí iṣẹ́ pàṣípààrọ̀ pàtó kan, jọ̀wọ́ ṣe ìwádìí tìrẹ.
+ZecHub Kò fọwọ́sí iṣẹ́ Ilé paṣípààrọ̀ kan pàtó; jọ̀wọ́ ṣe ìwádìí tirẹ.
 
-Olúkúlùkù `###` Àkọlé ìsàlẹ̀ yìí jẹ́ káàdì kan lórí https://zechub.wiki/using-zcash/centralizedswaps.
-Fi kún, ṣàtúnṣe, tàbí yọ ìdènà kan kúrò níbí; wiki náà gbé e láti inú fáìlì yìí.
+Àkọlé `###` kọ̀ọ̀kan tó wà nísàlẹ̀ jẹ́ káàdì kan lórí https://zechub.wiki/using-zcash/centralizedswaps.
+Ṣàfikún, ṣàtúnṣe, tàbí yọ Búlọ́ọ̀kù (block) kan kúrò níbí; wiki náà máa gbà á láti inú fáìlì yìí.
 
 ### LetsExchange
 
 <img src="/content-images/1500x500-1-9d3b008870.webp" alt="LetsExchange" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://letsexchange.io/
-- Àpèjúwe: Ibùdó ìpàṣípààrọ̀ owó crypto pẹ̀lú àwọn owó crypto tó ju 4,500 lọ, owó tó jinlẹ̀, àwọn ìyípadà onípele-ẹ̀yà, lórí àti síta, DEX, àwọn ìṣòwò tó yára àti tó ní ààbò.
+- Ojú-òpó ayelujara: https://letsexchange.io/
+- Àpejuwe: Ibùdó Ilé paṣípààrọ̀ kírípítò pẹ̀lú àwọn cryptocurrency tó lé 4,500, ìṣàn owó jinlẹ̀, àwọn swap cross-chain, on- & off-ramp, DEX, àti àwọn Ìṣípò Owó (transaction) tó yára tí ó sì ní ààbò.
 
 ___
 
@@ -22,8 +22,8 @@ ___
 
 <img src="/nearintents.png" alt="NEAR Intents" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://app.near-intents.org/
-- Àpèjúwe: Pààrọ̀ kíákíá pẹ̀lú ìrànlọ́wọ́ NEAR. Ṣe ìfowópamọ́, tà, pààrọ̀ pẹ̀lú TRUMP, MELANIA, BERA àti àwọn àwòrán míràn tó gbajúmọ̀
+- Ojú-òpó ayelujara: https://app.near-intents.org/
+- Àpejuwe: Ilé paṣípààrọ̀ yára pẹ̀lú ìtìlẹ́yìn NEAR. Ṣe ìfiowópamọ́, tà, swap, pẹ̀lú àwọn TRUMP, MELANIA, BERA tó gbajúmọ̀ àti àwọn meme mìíràn.
 
 ___
 
@@ -31,8 +31,8 @@ ___
 
 <img src="/content-images/shapeshift-27053ae96b.webp" alt="ShapeShift" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://private.shapeshift.com/
-- Àpèjúwe: Àpò owó rẹ. Ohun èlò kan. Àǹfààní Àìlópin · Ṣòwò Bitcoin, Ethereum àti àwọn mìíràn pẹ̀lú àwọn owó tó dára jùlọ láàrín àwọn DEX àti àwọn olùkójọpọ̀ tó ga jùlọ
+- Ojú-òpó ayelujara: https://private.shapeshift.com/
+- Àpejuwe: Àpò Owó rẹ. App kan. Àǹfààní àìlópin · Ṣòwò Bitcoin, Ethereum, àti púpọ̀ sí i ní àwọn iye tó dára jù lọ káàkiri àwọn DEX àti àwọn aggregator aṣáájú.
 
 ___
 
@@ -40,8 +40,8 @@ ___
 
 <img src="/stealth_ex.png" alt="Stealth EX" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://stealthex.io/
-- Àpèjúwe: StealthEX jẹ́ pàṣípààrọ̀ owó ìtanràn lẹ́sẹ̀kẹsẹ̀ fún àwọn pàṣípààrọ̀ owó tí iṣẹ́ wọn kò ní àkọsílẹ̀, tí kò sì ní tọ́jú owó àwọn olùlò sí orí ìtàkùn náà. StealthEX ni ibi tí ó dára jùlọ láti ra owó ìtanràn ...
+- Ojú-òpó ayelujara: https://stealthex.io/
+- Àpejuwe: StealthEX Jẹ́ Ilé paṣípààrọ̀ cryptocurrency lẹ́sẹ̀kẹsẹ̀ fún àwọn swap àìlópin, tí iṣẹ́ rẹ̀ kò nílò ìforúkọsílẹ̀, tí kò sì tọ́jú owó àwọn aṣàmúlò lórí pẹpẹ náà. StealthEX Jẹ́ ibi tó dára jù lọ láti ra cryptocurrency.
 
 ___
 
@@ -49,8 +49,8 @@ ___
 
 <img src="/changelly.png" alt="Changelly" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://changelly.com/
-- Àpèjúwe: Changelly jẹ́ pàṣípààrọ̀ owó crypto tí a mọ̀ dáadáa fún owó tí ó kéré sí i ní ilé-iṣẹ́ náà, tí ó tó 0.25% lórí àwọn pàṣípààrọ̀ owó crypto. Ó tún bá ìtumọ̀ pàṣípààrọ̀ owó crypto tí ó wọ́pọ̀ jùlọ mu.
+- Ojú-òpó ayelujara: https://changelly.com/
+- Àpejuwe: Changelly Jẹ́ Ilé paṣípààrọ̀ coin kírípítò tó ń ṣiṣẹ́ lẹ́sẹ̀kẹsẹ̀, tí a mọ̀ dáadáa fún Owó Nẹ́tíwọ́ọ̀kì tó kéré jù nínú ilé-iṣẹ́ náà, tó lè dé 0.25% lórí àwọn Ilé paṣípààrọ̀ kírípítò. Ó tún bá ìtumọ̀ Ilé paṣípààrọ̀ kírípítò tó rọrùn jù lọ mu.
 
 ___
 
@@ -58,8 +58,8 @@ ___
 
 <img src="/flyp.me.png" alt="flyp.me" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://flyp.me/en/#/
-- Àpèjúwe: A bí flyp.me accountless parchment àti FYP Token láti dáàbò bo ìpamọ́, láti gbé ìpínkiri lárugẹ, láti ṣètìlẹ́yìn fún nini ilẹ̀ àti láti gbé àwùjọ tí ó gbàgbọ́ nínú ìfohùnṣọ̀kan lárugẹ.
+- Ojú-òpó ayelujara: https://flyp.me/en/#/
+- Àpejuwe: Ilé paṣípààrọ̀ flyp.me tí kò nílò àkọọ́lẹ̀ àti FYP Token ni a dá láti dáàbò bo Àṣírí (privacy), gbé decentralisation lárugẹ, ṣe ìtìlẹ́yìn fún ìní tí àwọn ènìyàn ìpìlẹ̀ ní, àti láti mú àwùjọ kan tí ó gba Ìfohùnṣọ̀kan (consensus) gbọ́ dàgbà.
 
 ___
 
@@ -67,17 +67,17 @@ ___
 
 <img src="/exolix.png" alt="Exolix" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://exolix.com
-- Apejuwe: Ṣe paṣipaarọ 1311+ crypto lẹsẹkẹsẹ, pẹlu oṣuwọn ti o dara julọ ati laisi iforukọsilẹ
+- Ojú-òpó ayelujara: https://exolix.com
+- Àpejuwe: Ṣe paṣípààrọ̀ cryptocurrency tó lé 1311 lẹ́sẹ̀kẹsẹ̀, ní iye tó dára jù lọ àti láìsí ìforúkọsílẹ̀.
 
 ___
 
-### Trocodor
+### Trocador
 
-<img src="/Trocodor.png" alt="Trocodor" width="200" height="100"/>
+<img src="/Trocodor.png" alt="Trocador" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://trocador.app/
-- Àpèjúwe: Ṣíṣòwò owó Krypto láìsí orúkọ. Kíákíá. Ààbò. Kò sí iṣẹ́ ìjọba. Àwọn káàdì Débíìtì tí a ti san tẹ́lẹ̀ wà.
+- Ojú-òpó ayelujara: https://trocador.app/
+- Àpejuwe: Ṣòwò Cryptocurrency láìfihàn ẹni. Yára. Ààbò. Kò sí ìṣàkóso ìwé. Àwọn káàdì debit tí a ti sanwó fún wà.
 
 ___
 
@@ -85,8 +85,8 @@ ___
 
 <img src="/DCRDEX.jpg" alt="Bison Wallet" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://dex.decred.org/
-- Àpèjúwe: Ṣíṣòwò owó crypto peer si peer. Kò sí owó ìṣòwò. Kò sí KYC. Decentralized Exchange tí Decred Project kọ́.
+- Ojú-òpó ayelujara: https://dex.decred.org/
+- Àpejuwe: Ṣòwò kírípítò láàárín ẹni sí ẹni. Kò sí Owó Nẹ́tíwọ́ọ̀kì ìṣòwò. Kò sí KYC. Ilé paṣípààrọ̀ Aláìní Olùṣàkóso Àárín tí Decred Project kọ́.
 
 ___
 
@@ -94,8 +94,8 @@ ___
 
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://github.com/firoorg/FiroDEX-Desktop
-- Àpèjúwe: Àwọn ìyípadà tí kò ṣeé gbẹ́kẹ̀lé nípa lílo àwọn ìyípadà atomiki pẹ̀lú FiroDEX!.
+- Ojú-òpó ayelujara: https://github.com/firoorg/FiroDEX-Desktop
+- Àpejuwe: App desktop atomic-swap. A kò tún ń bójú tó ọ́ mọ́: Firo ti pa repository FiroDEX-Desktop mọ́ sínú archive, àti ìtúsílẹ̀ ìkẹyìn rẹ̀ jẹ́ 0.8.2-beta (Oṣù Kínní 2025).
 
 ___
 
@@ -103,8 +103,8 @@ ___
 
 <img src="/Changenow.png" alt="Changenow" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://changenow.io/?from=usdterc20&to=zec
-- Àpèjúwe: Pàṣípààrọ̀ Kríktórì WEB 3 Láìlópin – Rọrùn, Yára, Láìsí Ààbò.
+- Ojú-òpó ayelujara: https://changenow.io/?from=usdterc20&to=zec
+- Àpejuwe: Ilé paṣípààrọ̀ Crypto WEB àìlópin 3 – Rọrùn, Yára, Láìsí Olùtọ́jú.
 
 ___
 
@@ -112,8 +112,8 @@ ___
 
 <img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://ff.io
-- Àpèjúwe: Ìpàṣípààrọ̀ owó aládàáni lẹ́sẹ̀kẹsẹ̀ pẹ̀lú Lightning Network.
+- Ojú-òpó ayelujara: https://ff.io
+- Àpejuwe: Ilé paṣípààrọ̀ cryptocurrency lẹ́sẹ̀kẹsẹ̀, aládàáṣiṣẹ́ pátápátá, pẹ̀lú Lightning Network.
 
 ___
 
@@ -121,8 +121,8 @@ ___
 
 <img src="/xchange.png" alt="Xchange" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://xchange.me/
-- Àpèjúwe: Pàṣípààrọ̀ owó ìforúkọsílẹ̀ aláìlórúkọ, ó rọrùn, ó ṣeé gbẹ́kẹ̀lé, AlwaysOnTime àti láìsí ìforúkọsílẹ̀ kankan. Dígí Tor tí a yà sọ́tọ̀ wà.
+- Ojú-òpó ayelujara: https://xchange.me/
+- Àpejuwe: Ilé paṣípààrọ̀ Cryptocurrency tí kò fi ẹni hàn, olówó poku, tí a lè fọkàn tán, AlwaysOnTime, àti láìsí ìforúkọsílẹ̀ kankan. Mirror Tor ìyàsọ́tọ̀ wà.
 
 ___
 
@@ -130,8 +130,8 @@ ___
 
 <img src="/Bitcoinvn.png" alt="BitcoinVN" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://bitcoinvn.io/?deposit=xmr&settle=zec/
-- Àpèjúwe: Ìpàṣípààrọ̀ Bitcoin àti Cryptocurrency lẹ́sẹ̀kẹsẹ̀ ní Vietnam. Ra, ta tàbí pààrọ̀ láàrín dúkìá 80 pẹ̀lú VND, BTC, XMR, USDT, ETH, BCH, SOL
+- Ojú-òpó ayelujara: https://bitcoinvn.io/?deposit=xmr&settle=zec/
+- Àpejuwe: Ilé paṣípààrọ̀ Bitcoin & Cryptocurrency lẹ́sẹ̀kẹsẹ̀ ní Vietnam. Rà, tà, tàbí swap láàárín àwọn asset 80, pẹ̀lú VND, BTC, XMR, USDT, ETH, BCH, SOL.
 
 ___
 
@@ -139,6 +139,14 @@ ___
 
 <img src="/leodex-logo.png" alt="LeoDex" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://leodex.io/
-- Àpèjúwe: Àwọn ìyípadà Crosschain láìsí àkọọ́lẹ̀ àti KYC. Fi BTC, ETH àti àwọn mìíràn ránṣẹ́ láti inú àpò owó, pàṣípààrọ̀ tàbí ibi ìpamọ́ tútù sí àdírẹ́sì ìdókòwò lẹ́ẹ̀kan ṣoṣo kí o sì gba ZEC — kò sí ìsopọ̀ àpò owó tí a nílò.
+- Ojú-òpó ayelujara: https://leodex.io/
+- Àpejuwe: Àwọn swap cross-chain láìsí àkọọ́lẹ̀ àti láìsí KYC. Fi BTC, ETH àti púpọ̀ sí i ránṣẹ́ láti Àpò Owó èyíkéyìí, Ilé paṣípààrọ̀, tàbí cold storage sí Àdírẹ́sì Kírípítò ìfiowópamọ́ ìgbà kan, kí o sì gba ZEC — kò nílò ìsopọ̀ Àpò Owó.
 
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Ojú-òpó ayelujara: https://ghostswap.io/zcash-exchange/
+- Àpejuwe: Ṣe swap ZEC pẹ̀lú àwọn coin tó lé 1,600, pẹ̀lú BTC, ETH, USDT àti XMR. Bibẹ̀rẹ̀ swap kò nílò àkọọ́lẹ̀, email tàbí ìgbéṣọ ID, àwọn coin náà sì máa lọ tààrà sí Àpò Owó tirẹ. Mirror onion Tor wà.

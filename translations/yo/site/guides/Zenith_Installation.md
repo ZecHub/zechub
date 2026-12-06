@@ -1,6 +1,6 @@
-# Fifi sori ẹrọ apamọwọ Node kikun ti Zenith GUI 
+# Fifi GUI Àpò Owó Nódù Kíkún Zenith Sórí Ẹrọ  
 
-## Ìdánilẹ́kọ̀ọ́ fídíò
+## Ìtọ́sọ́nà Fídíò
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -27,40 +27,42 @@
   />
 </div>
 
-## Fi Haskell sori ẹrọ
+## Fi Haskell Sórí Ẹrọ
 
-> ìyípadà --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
-
-
-## Fi Ipata sori ẹrọ
-
-> ìyípadà --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+> curl --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
 
 
-## Fi Zebra sori ẹrọ
+## Fi Rust Sórí Ẹrọ
 
-> sudo apt fi sori ẹrọ libclang-dev
+> curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
-> fifi sori ẹrọ ẹru --git https://github.com/ZcashFoundation/zebra --tag v2.1.0 zebrad
 
-> zebrad ṣe ipilẹṣẹ -o ~/.config/zebrad.toml
+## Fi Zebra Sórí Ẹrọ
+
+> sudo apt install libclang-dev
+
+> cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
+
+Lo Zebra 7.0.0 tàbí tuntun jù bẹ́ẹ̀ lọ: NU7 ti ṣiṣẹ́ lórí Nẹ́tíwọ́ọ̀kì Àkọ́kọ́ (Mainnet) ní Búlọ́ọ̀kù (block) 3,543,405, àwọn ẹ̀yà `zebrad` àgbà sì kò lè tẹ̀lé chain kọjá gíga náà ([àwọn àkọsílẹ̀ ìtújáde](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Ẹ̀yà Zenith tí ó wà nísàlẹ̀ (0.7.2.0-beta) ti gbó: ìtújáde tuntun jù lọ ní àkókò tí a kọ èyí ni 0.13.0.0-beta (Oṣù Kẹfà 2026, ìtìlẹ́yìn NU6.2). Ṣàyẹ̀wò [Zenith's releases](https://code.vergara.tech/Vergara_Tech/zenith/releases) fún èyí tí ó ń ṣètìlẹ́yìn fún NU7 kí o tó lò ó lórí Mainnet.
+
+> zebrad generate -o ~/.config/zebrad.toml
 
 > nano ~/.config/zebrad.toml
 
 
-#### tẹ́tí sí àwọn ìbéèrè RPC lórí localhost
+#### Fetí sí àwọn ìbéèrè RPC lórí localhost
 
 > listen_addr = "127.0.0.1:8232"
 
-#### lo ọpọlọpọ awọn okun CPU laifọwọyi
+#### Lọ́wọ́lọ́wọ́ lo ọ̀pọ̀ fọ́nrán CPU
 
 parallel_cpu_threads = 0
 
-enable_cookie_auth = èké
+enable_cookie_auth = false
 
-## Fi Zenith sori ẹrọ
+## Fi Zenith Sórí Ẹrọ
 
-**Ṣe igbasilẹ tar.gz ki o si ṣii sinu itọsọna ile rẹ**
+**Ṣe ìgbàsílẹ̀ tar.gz kí o sì tú un sínú àkójọ ìlú rẹ**
 
 > wget https://code.vergara.tech/Vergara_Tech/zenith/archive/0.7.2.0-beta.tar.gz
 
@@ -73,84 +75,84 @@ enable_cookie_auth = èké
 > git clone https://code.vergara.tech/Vergara_Tech/zcash-haskell.git
 
 
-### Awọn igbẹkẹle Fi sori ẹrọ
+### Fi Àwọn Ohun Èlò Ìgbẹ́kẹ̀lé Sórí Ẹrọ
 
-> sudo apt fi sori ẹrọ libssl-dev libgmp-dev libsecp256k1-dev libtinfo-dev libsdl2-dev libfreetype-dev libglew-dev gdk-pixbuf-tests raspi-config
+> sudo apt install libssl-dev libgmp-dev libsecp256k1-dev libtinfo-dev libsdl2-dev libfreetype-dev libglew-dev gdk-pixbuf-tests raspi-config
   
-> fifi sori ẹrọ ẹru-c
+> cargo install cargo-c
 
-> fifi sori ẹrọ akopọ c2hs
+> stack install c2hs
 
-> àpò ìtọ́sọ́nà ~/.bashrc
+> mousepad ~/.bashrc
 
 > export PATH="/home/zebra5/.local/bin:$PATH"
 
-> orísun ~/.bashrc
+> source ~/.bashrc
 
 
-### Ṣatunṣe orisun fun aarch64
+### Ṣàtúnṣe orísun fún aarch64
 
-> iṣeto nano
+> nano configure
 
-**Yipo mẹta si: "aarch64-unknown-linux-gnu" lori awọn ila mejeeji.**
+**Yí triple padà sí: "aarch64-unknown-linux-gnu" lórí àwọn ìlà méjèèjì.**
 
-> Setup nano.hs
+> nano Setup.hs
  
- **Ṣe àtúnṣe Setup.hs nínú fódà zcash-haskell àti fódà zenith**
+ **Ṣàtúnṣe Setup.hs nínú folda zcash-haskell àti folda zenith méjèèjì**
 
-### Ṣe ìkójọpọ̀ 
+### Ṣàkójọpọ̀ 
 
 - ./configure
 
-- Ilé ọkọ̀ akérò
+- cabal build
 
 - mkdir ~/Zenith
 
 - cd ~/Zenith
 
-- awọn ohun-ini mkdir 
+- mkdir assets  
 
-- cp ~/zenith/dist-newstyle/build/aarch64-linux/ghc-9.6.5/zenith-0.7.2.0/kọ́/zenith/zenith ~/Zenith
+- cp ~/zenith/dist-newstyle/build/aarch64-linux/ghc-9.6.5/zenith-0.7.2.0/build/zenith/zenith ~/Zenith
 
 - cp ~/zenith/zenith.cfg ~/Zenith
 
-- cp -r ~/zenith/dúkìá ~/Zenith/dúkìá
+- cp -r ~/zenith/assets ~/Zenith/assets
 
 
-### Ṣe àtúnṣe zenith.cfg
+### Ṣàtúnṣe zenith.cfg
 
-nodeUser = orúkọ olùlò rẹ
+nodeUser = yourusername
 
 nodePwd = superSecret
 
-ibudo node = 8234
+nodePort = 8234
 
-dbFáìlìOrúkọ = zenith.db
+dbFileName = zenith.db
 
-ZebraHost = 127.0.0.1
+zebraHost = 127.0.0.1
 
-Àpótí zebra = 8232
+zebraPort = 8232
 
 
 > cd ~/Zenith
 
-## Ìṣètò Raspi
+## Raspi-config
 
-> [ṣe igbasilẹ idanwo gldriver tuntun](https://archive.raspberrypi.org/debian/pool/main/g/gldriver-test/)
+> [ṣe ìgbàsílẹ̀ gldriver-test tuntun jù lọ](https://archive.raspberrypi.org/debian/pool/main/g/gldriver-test/)
   
 > sudo dpkg - gldriver-test_0.15_all.deb
   
 > sudo raspi-config
 
-  **lọ sí advance kí o sì yan opengl => GL (KMS Kíkún)**
+  **Lọ sí advance kí o sì yan opengl => GL (Full KMS)**
 
-  **atunbere**
+  **Tun bẹ̀rẹ̀**
 
 
 
-## Sáré zenith
+## Ṣíṣiṣẹ́ zenith
 
- ./gui zenith
+ ./zenith gui
  or
  ./zenith tui
  or
@@ -158,6 +160,4 @@ ZebraHost = 127.0.0.1
 
 ## Àwọn RPC
 
-[báwo ni a ṣe le](https://github.com/ZecHub/zechub/blob/main/site/tutorials/zenithserver/zenithBeta.md)
-
-
+[howto](https://github.com/ZecHub/zechub/blob/main/site/tutorials/zenithserver/zenithBeta.md)

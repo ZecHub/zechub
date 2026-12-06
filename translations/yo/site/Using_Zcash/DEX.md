@@ -1,20 +1,20 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/DEX.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ìwé"/>
 </a>
 
-# Àwọn Pàṣípààrọ̀ Tí A Ṣẹ̀dá Kò sí Ààlà
+# Pẹpẹ Pàṣípààrọ̀ Aláìní Olùṣàkóso Àárín
 
-ZecHub kò fọwọ́ sí iṣẹ́ ìyípadà owó pàtó kan, jọ̀wọ́ ṣe ìwádìí tìrẹ.
+ZecHub Kò fọwọ́sí iṣẹ́ Pẹpẹ Pàṣípààrọ̀ Aláìní Olùṣàkóso Àárín kan pàtó, jọ̀wọ́ ṣe ìwádìí tirẹ.
 
-Olúkúlùkù `###` Àkọlé ìsàlẹ̀ yìí jẹ́ káàdì kan lórí https://zechub.wiki/dex.
-Fi kún, ṣàtúnṣe, tàbí yọ ìdènà kan kúrò níbí; wiki náà gbé e láti inú fáìlì yìí.
+Àkọlé `###` kọ̀ọ̀kan ní ìsàlẹ̀ jẹ́ káàdì kan lórí https://zechub.wiki/dex.
+Ṣàfikún, ṣàtúnṣe, tàbí yọ Búlọ́ọ̀kù kan kúrò níbí; wiki náà máa gbà á láti inú fáìlì yìí.
 
 ### NEAR Intents
 
 <img src="/nearintents.png" alt="NEAR Intents" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://near.com/
-- Àpèjúwe: Pààrọ̀ kíákíá pẹ̀lú ìrànlọ́wọ́ NEAR. Ṣe ìfowópamọ́, tà, pààrọ̀ pẹ̀lú TRUMP, MELANIA, BERA àti àwọn àwòrán míràn tó gbajúmọ̀
+- Ojúlé: https://near.com/
+- Àpèjúwe: Ilé paṣípààrọ̀ tó yára pẹ̀lú àtìlẹ́yìn NEAR. Ṣe ìdókòwò, tà, swap, títí kan àwọn TRUMP, MELANIA, BERA tó gbajúmọ̀ àti àwọn meme mìíràn
 
 ___
 
@@ -22,8 +22,8 @@ ___
 
 <img src="/nativeswap.png" alt="Nativeswap" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://nativeswap.io/
-- Àpèjúwe: Ìṣòwò Àgbélébùú Ìbílẹ̀ Láìsí Ìdènà nípasẹ̀ Maya Protocol. Ṣòwò taara lórí ẹ̀wọ̀n láìsí àwọn afárá tàbí àwọn àmì tí a fi wé - gbádùn owó ìnáwó kékeré ilé iṣẹ́ àti ìṣàkóso dúkìá pípé.
+- Ojúlé: https://nativeswap.io/
+- Àpèjúwe: Ìṣòwò Cross-Chain Ìbílẹ̀ Láìsí Ìdènà nípasẹ̀ Maya Protocol. Ṣe ìṣòwò taara on-chain láìsí afárá blockchain tàbí token tí a dì mọ́ - gbádùn Owó Nẹ́tíwọ́ọ̀kì tó kéré nínú ilé-iṣẹ́ náà àti ìṣàkóso dúkìá pátápátá.
 
 ___
 
@@ -31,8 +31,8 @@ ___
 
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://github.com/firoorg/FiroDEX-Desktop
-- Àpèjúwe: Àwọn ìyípadà tí kò ṣeé gbẹ́kẹ̀lé nípa lílo àwọn ìyípadà atomiki pẹ̀lú FiroDEX!.
+- Ojúlé: https://github.com/firoorg/FiroDEX-Desktop
+- Àpèjúwe: Ètò desktop atomic-swap. A kò tún ń bójú tó ọ́: Firo ti fi ibi ìpamọ́ FiroDEX-Desktop sínú archive, ìtúsílẹ̀ rẹ̀ tó gbẹ̀yìn sì jẹ́ 0.8.2-beta (Oṣù Kínní 2025).
 
 ___
 
@@ -40,8 +40,8 @@ ___
 
 <img src="/leodex-logo.png" alt="LeoDex" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://leodex.io
-- Àpèjúwe: Crosschain ń yípadà sínú àti jáde láti ZEC, tí a ń yípadà kọjá THORChain, Maya Protocol, Chainflip, NEAR Intents, Relay àti Rango. Kò sí àkọọ́lẹ̀, kò sí KYC, àti pé kò sí ìsopọ̀ àpò owó tí a nílò lórí àwọn ipa ọ̀nà tí a ń ṣe àtìlẹ́yìn.
+- Ojúlé: https://leodex.io
+- Àpèjúwe: Àwọn swap crosschain sínú àti jáde láti ZEC, tí a darí kọjá THORChain, Maya Protocol, Chainflip, NEAR Intents, Relay àti Rango. Kò sí àkọọ́lẹ̀, kò sí KYC, kò sì nílò ìsopọ̀ Àpò Owó lórí àwọn ọ̀nà tí a ṣe àtìlẹ́yìn fún.
 
 ___
 
@@ -49,8 +49,8 @@ ___
 
 <img src="/bisonwallet-logo.png" alt="Bison Wallet" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://dex.decred.org/
-- Àpèjúwe: Ṣíṣòwò crypto peer-to-peer. Kò sí owó ìtajà. Kò sí KYC.
+- Ojúlé: https://dex.decred.org/
+- Àpèjúwe: Ṣe ìṣòwò crypto láàrin ẹlẹgbẹ́ sí ẹlẹgbẹ́. Kò sí Owó Nẹ́tíwọ́ọ̀kì ìṣòwò. Kò sí KYC.
 
 ___
 
@@ -58,8 +58,8 @@ ___
 
 <img src="/thorswapLogo.png" alt="THORSwap" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://app.thorswap.finance/
-- Àpèjúwe: DEX oní-ẹ̀rọ agbélébùú tí THORChain, èyí tí ó ń jẹ́ kí àwọn ìyípadà ìbílẹ̀ láàrín Bitcoin, Ethereum, àti àwọn dúkìá pàtàkì mìíràn láìsí àwọn àmì tí a fi wé.
+- Ojúlé: https://app.thorswap.finance/
+- Àpèjúwe: DEX cross-chain tí THORChain ń ṣiṣẹ́ fún, tí ó ń jẹ́ kí swap ìbílẹ̀ wáyé láàrin Bitcoin, Ethereum, àti àwọn dúkìá pàtàkì mìíràn láìsí àwọn token tí a dì mọ́.
 
 ___
 
@@ -67,17 +67,17 @@ ___
 
 <img src="/routerProtocolLogo.png" alt="Router Protocol" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://www.routerprotocol.com/
-- Àpèjúwe: Ìpele gbigbe omi onípele-ẹ̀yà tí ó gba ààyè láti gbé ohun ìní àti ìgbesẹ̀ dátà láìsí ìṣòro láàrín ọ̀pọ̀lọpọ̀ blockchain.
+- Ojúlé: https://www.routerprotocol.com/
+- Àpèjúwe: Ìpele ìrìnnà liquidity cross-chain tí ó ń jẹ́ kí ìgbéṣíwájú dúkìá àti dátà láìsí ìdíwọ̀n láàrin ọ̀pọ̀ blockchain.
 
 ___
 
-### Ẹgbẹ́
+### Peer
 
 <img src="/peer-logo.jpg" alt="Peer" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://peer.xyz/
-- Àpèjúwe: Pààrọ̀-ọ̀rẹ́-sí-ẹgbẹ́ tí a pín sípò tí ó ń jẹ́ kí àwọn ìṣòwò crypto tààrà pẹ̀lú ìpamọ́ àti ìṣàkóso olùlò tí a mú sunwọ̀n síi.
+- Ojúlé: https://peer.xyz/
+- Àpèjúwe: Pẹpẹ Pàṣípààrọ̀ Aláìní Olùṣàkóso Àárín láàrin ẹlẹgbẹ́ sí ẹlẹgbẹ́ tí ó ń jẹ́ kí Ìṣípò Owó crypto taara wáyé pẹ̀lú Àṣírí tí a mú dara síi àti ìṣàkóso olùlò.
 
 ___
 
@@ -85,8 +85,8 @@ ___
 
 <img src="/rocketx-logo.jpg" alt="RocketX" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://rocketx.exchange/
-- Àpèjúwe: Aládàpọ̀ DEX tó ń mú kí àwọn ìyípadà onípele-ẹ̀gbẹ́ kọjá oríṣiríṣi blockchain pẹ̀lú ọ̀nà ìdarí tó dára jùlọ àti àwọn owó ìdíje.
+- Ojúlé: https://rocketx.exchange/
+- Àpèjúwe: Alákójọpọ̀ DEX arabara tí ó ń jẹ́ kí àwọn swap cross-chain wáyé kọjá ọ̀pọ̀ blockchain pẹ̀lú ìdarí ọ̀nà tó dára jù àti àwọn oṣùwọ̀n tó lè díje.
 
 ___
 
@@ -94,8 +94,8 @@ ___
 
 <img src="/thorchain-logo.jpg" alt="THORChain" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://swap.thorchain.org/
-- Àpèjúwe: Pípàṣípààrọ̀ ẹ̀wọ̀n ìpele 1 tí a pín sí méjì. Pa dúkìá ìbílẹ̀ bíi ZEC, BTC, àti ETH tààrà láìsí àwọn afárá, àwọn àmì tí a fi wé, tàbí àwọn alárinà.
+- Ojúlé: https://swap.thorchain.org/
+- Àpèjúwe: Pẹpẹ Pàṣípààrọ̀ cross-chain Layer 1 Aláìní Olùṣàkóso Àárín. Ṣe swap àwọn dúkìá ìbílẹ̀ bí ZEC, BTC, àti ETH taara láìsí afárá blockchain, àwọn token tí a dì mọ́, tàbí alárinà.
 
 ___
 
@@ -103,8 +103,8 @@ ___
 
 <img src="/loofta-logo.svg" alt="Loofta" width="200" height="100"/>
 
-- Oju opo wẹẹbu: https://loofta.xyz/
-- Àpèjúwe: Ìsanwó àdáni tí kìí ṣe ti ilé ìpamọ́ àti ìyípadà. Fi kọ̀ǹpútà ránṣẹ́ kí o sì gba owó ìpamọ́ ní ìkọ̀kọ̀ ní gbogbo ẹ̀wọ̀n, pẹ̀lú Zcash gẹ́gẹ́ bí ìpele ìforúkọsílẹ̀ fún ìpamọ́ ìnáwó tí ó dára síi.
+- Ojúlé: https://loofta.xyz/
+- Àpèjúwe: Pẹpẹ Ìsanwó àti swap Àṣírí tí kì í ṣe Olùtọ́jú. Firanṣẹ́ àti gba crypto ní àṣírí kọjá àwọn chain, pẹ̀lú Zcash gẹ́gẹ́ bí ìpele ìmúṣẹ fún Àṣírí ìnáwó tó dára síi.
 
 
 ___
@@ -112,10 +112,20 @@ ___
 
 ### ZcashToCash
 
-<img width="1774" height="887" alt="ChatGPT Image Sep 22, 2026, 08_27_53 PM" src="/content-images/3f7aa1a6-3646-442b-8f66-1ef8988051ba-3ddc295461.webp" />
+<img width="1774" height="887" alt="ChatGPT Àwòrán Oṣù Kẹsán 22, 2026, 08_27_53 PM" src="/content-images/3f7aa1a6-3646-442b-8f66-1ef8988051ba-3ddc295461.webp" />
 
 
 
-- Oju opo wẹẹbu: https://zcashto.cash/
-- Àpèjúwe: Owó tí kìí ṣe ti ZEC-to-fiat láti ọwọ́ Peer. Fi ZEC tí a dáàbò bo ránṣẹ́ kí o sì gba owó ìsanwó nínú àwọn àpù ìsanwó ojoojúmọ́ bíi Venmo, Cash App, Revolut, Zelle, Chime, àti Monzo káàkiri àwọn agbègbè tó lé ní 100+. Kò sí àkọọ́lẹ̀ CEX tí a nílò; escrow parí lẹ́yìn ẹ̀rí ìsanwó fiat.
+- Ojúlé: https://zcashto.cash/
+- Àpèjúwe: Ìyípadà ZEC sí fiat tí kì í ṣe Olùtọ́jú nípasẹ̀ Peer. Firanṣẹ́ ZEC tí a dáàbò bò, kí o sì gba ìsanwó nínú àwọn app Ìsanwó ojoojúmọ́ bí Venmo, Cash App, Revolut, Zelle, Chime, àti Monzo kọjá àwọn agbègbè 100+. Kò nílò àkọọ́lẹ̀ CEX; escrow máa parí lẹ́yìn proof ti Ìsanwó fiat.
 
+
+___
+
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Ojúlé: https://unpair.xyz
+- Àpèjúwe: Ṣe swap dúkìá èyíkéyìí fún omíì nípasẹ̀ Púùlù tí a dáàbò bò ti Zcash. Yan ẹni tí ó ń di ZEC mú láàrin ìfo méjì náà: Àpò Owó ìgbàkan nínú browser rẹ, server Unpair, tàbí Àpò Owó Zcash tirẹ. Kò sí àkọọ́lẹ̀. Orísun ṣíṣí.
