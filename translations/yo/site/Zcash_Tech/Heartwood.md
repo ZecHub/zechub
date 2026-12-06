@@ -1,94 +1,124 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Heartwood.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ewé"/>
 </a>
 
 # Heartwood
 
-> Heartwood lọ laaye lori Zcash mainnet ni bulọọki 903,000 (Oṣù Keje 16, 2020 UTC).
+> Heartwood bẹ̀rẹ̀ iṣẹ́ lórí mainnet Zcash ní Búlọ́ọ̀kù 903,000 (Oṣù July 16, 2020 UTC).
 
-Ohun tí ẹ ó mú lọ: bí Heartwood ṣe jẹ́ kí àwọn oníṣẹ́-ìwakùsà gba èrè ìdìpọ̀ wọn ní tààràtà sínú àdírésì ààbò, àti bó ti sọ ìdánilójú iṣẹ Zcash di èyí tó ṣeé ṣayẹwo fún àwọn òǹrajà aláìnípọn.
+Ohun tí o máa kọ́: bí Heartwood ṣe jẹ́ kí àwọn miner gba èrè Búlọ́ọ̀kù wọn tààrà sínú àwọn Àdírẹ́sì Kírípítò Tí a dáàbò bò, àti bí ó ṣe mú kí àwọn light client lè ṣàyẹ̀wò proof-of-work ti Zcash.
 
-Heartwood jẹ Zcash kan. [àtúnṣe síra ẹ̀rọ](../start-here/network-upgrades), a iforukọsilẹ-bi ofin lile ti awọn oniwe-deployment wa ni apejuwe ninu [ZIP 250 - Àwọn èèyàn tó ń gbé nílùú.](https://zips.z.cash/zip-0250)O ṣe awọn ayipada ẹya meji: [ZIP 213](https://zips.z.cash/zip-0213) (Shielded Coinbase) àti [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood je Zcash ká kẹrin pataki nẹtiwọki igbesoke, ati awọn ti o ni papọ atilẹyin nipasẹ awọn [Electric Coin Company](../zcash-organizations/electric-coin-company) àti àwọn [Zcash Foundation](../zcash-organizations/zcash-foundation)Bíi gbogbo àtúnṣe Zcash, ó dá idì ẹ̀ka ìfẹnukò tuntun kan sílẹ̀, àmì tí ń fúnni ní ìdáàbòbò ìdáná méjì-méjì kí àdéhùn tó bá wà lábẹ́ òfin titun má lè ṣe padà nínú ọgbà àtijọ́ náà.
+Heartwood jẹ́ Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì Zcash [network upgrade](../start-here/network-upgrades), ìyípadà hard fork sí àwọn òfin Ìfohùnṣọ̀kan tí a ṣàlàyé ìfìsí rẹ̀ nínú [ZIP 250](https://zips.z.cash/zip-0250). Ó kó àwọn àyípadà ẹ̀yà ara méjì jọ: [ZIP 213](https://zips.z.cash/zip-0213) (Coinbase Tí a dáàbò bò) àti [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood ni Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì pàtàkì kẹrin ti Zcash, àwọn [Electric Coin Company](../zcash-organizations/electric-coin-company) àti [Zcash Foundation](../zcash-organizations/zcash-foundation) sì jọ ṣe àtìlẹ́yìn fún un. Bí gbogbo Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì Zcash míì ṣe rí, ó gbé branch id Ìfohùnṣọ̀kan tuntun kalẹ̀, àmì kan tó ń dáàbò bo ìṣípò owó lọ́nà méjèèjì kí a má bàa tún ṣe ìṣípò owó kan tí a ṣe lábẹ́ àwọn òfin tuntun lórí chain àtijọ́, àti bẹ́ẹ̀ náà ní ìdakeji.
 
-Ìwọ̀nba nǹkan bí ẹgbẹ̀rún lọ́nà àádọ́rùn-ún ó lé méje 903,000 ni Heartwood máa ń fi ṣiṣẹ́, kì í ṣe àkókò tí a yàn kalẹ̀ fún ìṣẹ́jú kan. Nítorí náà, wákàtí pàtó tó o rí lórí tábìlì lè yàtọ̀ díẹ̀ láti ibì kan sí òmíràn.
+Heartwood máa ṣiṣẹ́ ní gíga Búlọ́ọ̀kù pàtó kan (903,000), kì í ṣe ní àkókò aago pàtó kan, nítorí náà ìṣẹ́jú pàtó tí o rí lórí Pẹpẹ Àfihàn lè yàtọ̀ díẹ̀ láti ibì kan sí òmíràn. Búlọ́ọ̀kù náà àti àkókò náà jẹ́ ọ̀kan náà.
 
-Why this matters. Miners earn newly minted ZEC every time they mine a block. Before Heartwood, that income had to land in a transparent address, which is public. Anyone could watch how much a miner earned and where the coins went next. Heartwood let that reward go straight into a shielded address instead, so a miner's pay can stay private. It also made it possible for lightweight wallets and other chains to check Zcash's proof-of-work without downloading the whole chain.
+Ìdí tí èyí fi ṣe pàtàkì. Àwọn miner ń gba ZEC tí a ṣẹ̀ṣẹ̀ dá ní gbogbo ìgbà tí wọ́n bá ṣe mining Búlọ́ọ̀kù kan. Ṣáájú Heartwood, owó tí wọ́n ń rí gbọ́dọ̀ wọ Àdírẹ́sì Gbangba kan, èyí tó ṣí sí gbogbo ènìyàn. Ẹnikẹ́ni lè wo iye tí miner kan rí àti ibi tí owó náà lọ lẹ́yìn náà. Heartwood jẹ́ kí èrè náà wọ Àdírẹ́sì Kírípítò Tí a dáàbò bò tààrà dípò bẹ́ẹ̀, kí owó tí miner ń rí lè wà ní Àṣírí. Ó tún mú kí ó ṣeé ṣe fún àwọn Àpò Owó fẹ́ẹ́rẹ́ àti àwọn chain míì láti ṣàyẹ̀wò proof-of-work ti Zcash láì gba gbogbo chain sílẹ̀.
 
-## Àpótí owó tí a fi ààbò ṣe
+## Coinbase Tí a dáàbò bò
 
-The coinbase transaction is the special transaction that pays out a block reward. Before Heartwood, its outputs had to be transparent, so a miner's freshly minted ZEC always started life in a public address. Heartwood changed the consensus rules so that, in the words of ZIP 213, coinbase transactions may contain Sapling outputs. In plain terms, miners can now receive rewards directly into shielded Sapling addresses. Transparent coinbase outputs are still supported, so this is a new option, not a forced change.
+Ìṣípò Owó coinbase ni ìṣípò owó pàtàkì tó ń san èrè Búlọ́ọ̀kù. Ṣáájú Heartwood, àwọn ohun tí ó ń jáde gbọ́dọ̀ jẹ́ Gbangba, nítorí náà ZEC tí a ṣẹ̀ṣẹ̀ dá fún miner máa ń bẹ̀rẹ̀ ní Àdírẹ́sì Gbangba. Heartwood yí àwọn òfin Ìfohùnṣọ̀kan padà kí, gẹ́gẹ́ bí ọ̀rọ̀ ZIP 213, àwọn ìṣípò owó coinbase lè ní àwọn ohun tí ó jáde Sapling. Ní ọ̀rọ̀ tó rọrùn, àwọn miner lè gba èrè tààrà sínú àwọn Àdírẹ́sì Sapling Tí a dáàbò bò báyìí. Àwọn ohun tí ó jáde láti inú coinbase Gbangba ṣì jẹ́ àtìlẹ́yìn, nítorí náà èyí jẹ́ àṣàyàn tuntun, kì í ṣe ìyípadà tí a fipá múni ṣe.
 
 ![Before Heartwood a miner's block reward had to go to a transparent public address. After Heartwood coinbase transactions may contain Sapling outputs, so the reward can go straight to a shielded address](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
 
-## Why Sapling first
+## Ìdí tí Sapling fi kọ́kọ́ wá
 
-Shielded coinbase targets Sapling outputs specifically, and there is a reason for that. ZIP 213 explains that the Sapling upgrade brought architectural changes and performance improvements that made shielding funds directly in the coinbase transaction feasible. The original Sprout shielded pool was too resource-intensive to shield right in the coinbase. Sapling's more efficient proving system and note format made it practical. Sapling had itself extended the older rule that barred shielded coinbase outputs so that the rule also covered Sapling outputs, and Heartwood relaxes that rule to permit them. It is a good example of how Zcash upgrades build on each other: one upgrade's plumbing becomes the foundation for the next.
+Coinbase Tí a dáàbò bò dojúkọ àwọn ohun tí ó jáde ti Sapling ní pàtó, ìdí sì wà fún èyí. ZIP 213 ṣàlàyé pé Ìmúdójúìwọ̀n Sapling mú àwọn àyípadà ìṣètò àti ìmúdára iṣẹ́ wá, èyí tó mú kí ó ṣeé ṣe láti dáàbò bo owó tààrà nínú ìṣípò owó coinbase. Púùlù Tí a dáàbò bò ti Sprout ìpilẹ̀ nílò ohun èlò kọ̀ǹpútà púpọ̀ jù láti dáàbò bo owó ní tààrà nínú coinbase. Ètò ṣíṣe proof tó ṣiṣẹ́ dáadáa sí i àti ìrísí Ẹyọ-owó ti Sapling mú kí ó ṣeé ṣe. Sapling fúnra rẹ̀ ti fẹ̀ sí òfin àtijọ́ tó fòfin de àwọn ohun tí ó jáde láti coinbase Tí a dáàbò bò, kí òfin náà tún kan àwọn ohun tí ó jáde láti Sapling, Heartwood sì tú òfin náà sílẹ̀ láti gba wọn láàyè. Èyí jẹ́ àpẹẹrẹ tó dára bí àwọn Ìmúdójúìwọ̀n Zcash ṣe ń gbé ara wọn ró: ètò iṣẹ́ ìpìlẹ̀ ìmúdójúìwọ̀n kan di ìpìlẹ̀ fún èyí tó tẹ̀lé e.
 
-## FlyClient (ì í ì ë ¤)
+## FlyClient
 
-Heartwood also changed what a block header commits to. The header field previously named hashFinalSaplingRoot was repurposed and renamed to hashLightClientRoot. It now commits to the root of a Merkle Mountain Range (MMR), a running structure built over the header data and metadata of prior blocks, such as timestamps, difficulty targets, Sapling roots, accumulated work, and transaction counts. That commitment lets a light client, or an outside chain, verify Zcash's proof-of-work using a small proof whose size grows only logarithmically with the length of the chain. The payoff is better light-client wallets and easier third-party and cross-chain integration, because a client no longer has to download every block to trust the work behind the chain.
+Heartwood tún yí ohun tí akọ́lé Búlọ́ọ̀kù ń ṣe commitment sí padà. A tún lo pápá akọ́lé tí orúkọ rẹ̀ jẹ́ hashFinalSaplingRoot tẹ́lẹ̀, a sì fún un ní orúkọ hashLightClientRoot. Ní báyìí ó ń ṣe commitment sí gbòǹgbò Merkle Mountain Range (MMR), ètò tó ń kó àwọn dátà àti metadata akọ́lé àwọn Búlọ́ọ̀kù àtijọ́ jọ lọ́wọ́lọ́wọ́, bí àkókò, àwọn ibi-afẹ́de ìṣòro, àwọn gbòǹgbò Sapling, iṣẹ́ tí a kó jọ, àti iye àwọn ìṣípò owó. Commitment yẹn jẹ́ kí light client tàbí chain òde lè ṣàyẹ̀wò proof-of-work ti Zcash pẹ̀lú proof kékeré kan tí ìwọ̀n rẹ̀ ń pọ̀ sí i ní ìbámu pẹ̀lú logarithm ti gígùn chain náà. Èyí ń mú kí àwọn Àpò Owó light client dára sí i, ó sì ń mú kí ìsopọ̀ pẹ̀lú àwọn olùdàgbàsókè ẹ̀kẹta àti cross-chain rọrùn sí i, nítorí pé client kò tún nílò láti gba gbogbo Búlọ́ọ̀kù sílẹ̀ kí ó tó lè gbẹ́kẹ̀ lé iṣẹ́ tó wà lẹ́yìn chain náà.
 
 ![FlyClient flow: each block's header data is committed into a Merkle Mountain Range root (hashLightClientRoot), which lets a light client verify proof-of-work with a small logarithmic-size proof](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
 
-## Ibi ti Heartwood ba wa
+## Ibi tí Heartwood wà
 
-Heartwood is one step in a run of Zcash upgrades, each adding a piece the next one relies on. Overwinter and Sapling arrived in 2018, Blossom in 2019, and Heartwood in 2020 at block 903,000. Canopy followed later in 2020 at block 1,046,400. Sapling is the key link in this chain for Heartwood: its efficient shielded-transaction machinery was the technical precondition that made shielded coinbase possible.
+Heartwood jẹ́ ìgbésẹ̀ kan nínú ọ̀wọ́ àwọn Ìmúdójúìwọ̀n Zcash, tí ọ̀kọ̀ọ̀kan ń fi apá kan kún un tí èyí tó tẹ̀lé e nílò. Overwinter àti Sapling dé ní 2018, Blossom sì dé ní 2019, àti Heartwood dé ní 2020 ní Búlọ́ọ̀kù 903,000. Canopy tẹ̀lé e lẹ́yìn náà ní 2020 ní Búlọ́ọ̀kù 1,046,400. Sapling ni ìjápọ̀ pàtàkì nínú chain yìí fún Heartwood: ẹ̀rọ rẹ̀ tó ń bójú tó Ìṣípò Owó Tí a dáàbò bò lọ́nà tó dára ni ohun èlò ìmọ̀ ẹ̀rọ tó ṣáájú, tó mú kí coinbase Tí a dáàbò bò ṣeé ṣe.
 
 ![Timeline of Zcash upgrades: Overwinter and Sapling in 2018, Blossom in 2019, and Heartwood in 2020](/content-images/heartwood-timeline-99bc79b6e9.webp)
 
-## Àkójọ àwọn ọ̀rọ̀
+## Ní ṣókí
 
-| Àkókò ìgba | Ìtumọ̀ Gẹ̀ẹ́sì lásán |
+- Heartwood bẹ̀rẹ̀ iṣẹ́ ní Búlọ́ọ̀kù mainnet 903,000 (Oṣù July 16, 2020 UTC), ZIP 250 ló sì gbé e kalẹ̀ pẹ̀lú branch id Ìfohùnṣọ̀kan tuntun fún ààbò ìṣípò owó lọ́nà méjèèjì.
+- ZIP 213 (Coinbase Tí a dáàbò bò): àwọn ìṣípò owó coinbase lè ní àwọn ohun tí ó jáde Sapling, kí àwọn miner lè gba èrè Búlọ́ọ̀kù tààrà sínú Àdírẹ́sì Kírípítò Tí a dáàbò bò.
+- ZIP 221 (FlyClient): hashLightClientRoot inú akọ́lé náà ń ṣe commitment sí Merkle Mountain Range, èyí tó ń jẹ́ kí àwọn light client ṣàyẹ̀wò proof-of-work pẹ̀lú àwọn proof tí ìwọ̀n wọn ń pọ̀ sí i ní ìbámu pẹ̀lú logarithm.
+- Àwọn ohun tí ó jáde láti inú coinbase Gbangba ṣì jẹ́ àtìlẹ́yìn pátápátá — coinbase Tí a dáàbò bò jẹ́ àṣàyàn tuntun, kì í ṣe ohun tí a fipá múni ṣe.
+- Ìfìsí máa ń ṣẹlẹ̀ ní gíga Búlọ́ọ̀kù, kì í ṣe ní àkókò aago, nítorí náà ìṣẹ́jú pàtó náà yàtọ̀ láàárín àwọn Pẹpẹ Àfihàn àti àwọn agbègbè àkókò.
+
+## Àlàyé Pàtàkì
+
+Ṣáájú Heartwood, ZEC tí a ṣẹ̀ṣẹ̀ dá fún miner gbọ́dọ̀ bẹ̀rẹ̀ ní Àdírẹ́sì Gbangba, nítorí náà ẹnikẹ́ni lè wo owó tí miner ń rí kí ó sì tọpa ibi tí ó lọ. ZIP 213 tú òfin Ìfohùnṣọ̀kan náà sílẹ̀ kí ìṣípò owó coinbase lè san àwọn ohun tí ó jáde Sapling, kí owó tí miner ń rí lè wà ní Àṣírí láti ìṣẹ́jú àkọ́kọ́ gan-an tí ó ti wà. Ó dojúkọ Sapling ní pàtó nítorí pé iṣẹ́ ṣíṣe proof tó dára ti Sapling mú kí ó ṣeé ṣe láti dáàbò bo owó nínú coinbase; proof wúwo ti Sprout kò ṣeé lò níbẹ̀.
+
+ZIP 221 tún lo pápá akọ́lé hashFinalSaplingRoot gẹ́gẹ́ bí hashLightClientRoot. Ní báyìí ó ń ṣe commitment sí Merkle Mountain Range tí a kọ́ lórí dátà akọ́lé àwọn Búlọ́ọ̀kù àtijọ́ — àkókò, àwọn ibi-afẹ́de ìṣòro, àwọn gbòǹgbò Sapling, iṣẹ́ tí a kó jọ, àti iye àwọn ìṣípò owó. Nígbà náà, light client tàbí chain míì lè ṣàyẹ̀wò proof-of-work ti Zcash pẹ̀lú proof kékeré dípò gbígba gbogbo Búlọ́ọ̀kù sílẹ̀.
+
+## Àfiwé Àwòrán
+
+Ṣáájú: Wọ́n máa ń kọ owó ọjọ́-ìsanwó gbogbo miner sórí pátákó ìkéde gbogbo ènìyàn — iye owó àti ipa ọ̀nà rẹ̀ ṣeé kà fún ẹnikẹ́ni. Lẹ́yìn náà: Ọjọ́-ìsanwó lè dé sínú àpò ìwé tí a fi èdìdì dì. Bákan náà, Búlọ́ọ̀kù tuntun kọ̀ọ̀kan ń gbé èdìdì epo kékeré kan tí ó ṣàkójọ gbogbo Búlọ́ọ̀kù tó wà ṣáájú rẹ̀, kí àjèjì lè fìdí gbogbo chain iṣẹ́ múlẹ̀ ní ojú kan dípò kíkà gbogbo ojú-ewé.
+
+## Ìwádìí Jinlẹ̀
+
+Ìyípadà òfin náà ní ìtàn kan: Sapling ti fẹ̀ sí ìdènà ìpilẹ̀ lórí coinbase Tí a dáàbò bò kí ó tún kan àwọn ohun tí ó jáde láti Sapling, Heartwood sì gbé ìdènà náà kúrò kí ó lè gba wọn láàyè — àpẹẹrẹ tó mọ́ kedere bí ètò iṣẹ́ ìpìlẹ̀ ìmúdójúìwọ̀n kan ṣe di ìpìlẹ̀ fún ìmúdójúìwọ̀n tó tẹ̀lé e. Commitment MMR ń mú Àpò Owó fẹ́ẹ́rẹ́ àti ìsopọ̀ cross-chain dára sí i, níbi tí ṣíṣe àyẹ̀wò iṣẹ́ Zcash ti nílò kí a gba gbogbo chain sílẹ̀ tẹ́lẹ̀. Branch id Ìfohùnṣọ̀kan tí a fi kún un nígbà ìfìsí ń dáàbò bo ìṣípò owó lọ́nà méjèèjì: a kò lè tún ṣe ìṣípò owó tí a ṣe lábẹ́ àwọn òfin tuntun lórí chain àtijọ́, bẹ́ẹ̀ náà sì ni ní ìdakeji.
+
+## Àṣìṣe Tí Ó Wọ́pọ̀
+
+- **Ríronú pé coinbase Tí a dáàbò bò di ohun tí a gbọ́dọ̀ lò.** Àwọn ohun tí ó jáde láti inú coinbase Gbangba ṣì wúlò; àwọn miner ló ń yan.
+- **Ríronú pé Sprout lè gba coinbase Tí a dáàbò bò.** Àwọn ohun tí ó jáde láti Sapling nìkan ni a gbà láàyè — ṣíṣe proof ti Sprout nílò ohun èlò kọ̀ǹpútà púpọ̀ jù.
+- **Gbígbàgbọ́ pé FlyClient mú àìní Nódù Kíkún kúrò.** Ó ń ṣe ìránṣẹ́ fún àwọn light client àti àwọn olùṣàyẹ̀wò cross-chain; àwọn Nódù Kíkún ṣì ń mú kí Nẹ́tíwọ́ọ̀kì dúró ṣinṣin.
+- **Wíwá àkókò aago ìfìsí pàtó kan.** A ṣàlàyé ìfìsí ní Búlọ́ọ̀kù 903,000, nítorí náà ìṣẹ́jú gangan lórí aago yàtọ̀.
+- **Dídà hashLightClientRoot pọ̀ mọ́ hashFinalSaplingRoot àtijọ́.** A tún lo pápá kan náà, a sì fún un ní orúkọ tuntun.
+
+## Ìtumọ̀ Àwọn Ọ̀rọ̀
+
+| Ọ̀rọ̀ | Ìtumọ̀ Rọrùn |
 |---|---|
-| Network upgrade (NU) | Àyípadà tí a ṣètò sí àwọn òfin ìfohùnṣọ̀kan Zcash's, tí a mú ṣiṣẹ́ ní gíga bulọ́ọ̀kì tí a ṣètò |
-| Coinbase transaction | Iṣowo pataki ni bulọọki kọọkan ti o san ere bulọọki naa |
-| Shielded Sapling address | Irú àdírẹ́sì Zcash ìkọ̀kọ̀ tí Sapling ṣe àgbékalẹ̀ rẹ̀ |
-| Shielded coinbase | Àyípadà Heartwood tí ó jẹ́ kí a san àwọn èrè ìdènà sí àwọn àdírẹ́sì Sapling tí a dáàbò bò |
-| FlyClient | Ọ̀nà kan tí ó jẹ́ kí àwọn oníbàárà ìmọ́lẹ̀ ṣàyẹ̀wò ẹ̀rí iṣẹ́ pẹ̀lú àwọn ẹ̀rí kékeré |
-| Merkle Mountain Range (MMR) | Àkópọ̀ tó ń lọ lọ́wọ́ lórí àwọn búlọ́ọ̀kì tó ti kọjá tí àkọlé búlọ́ọ̀kì náà fi hàn |
-| Consensus branch id | Àmì tí ó ń ṣàfihàn àwọn òfin ìgbéga tí ìṣòwò kan ń tẹ̀lé, tí a lò fún ààbò àtúnṣe |
+| Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì (NU) | Ìyípadà tí a ṣètò papọ̀ sí àwọn òfin Ìfohùnṣọ̀kan ti Zcash, tí a ń fi sí iṣẹ́ ní gíga Búlọ́ọ̀kù pàtó kan |
+| Ìṣípò Owó Coinbase | Ìṣípò owó pàtàkì inú Búlọ́ọ̀kù kọ̀ọ̀kan tó ń san èrè Búlọ́ọ̀kù |
+| Àdírẹ́sì Sapling Tí a dáàbò bò | Irú Àdírẹ́sì Zcash aládani tí Ìmúdójúìwọ̀n Sapling ṣe àgbékalẹ̀ |
+| Coinbase Tí a dáàbò bò | Ìyípadà Heartwood tó jẹ́ kí a san àwọn èrè Búlọ́ọ̀kù sínú àwọn Àdírẹ́sì Sapling Tí a dáàbò bò |
+| FlyClient | Ọ̀nà kan tó jẹ́ kí àwọn light client ṣàyẹ̀wò proof-of-work pẹ̀lú àwọn proof kéékèèké |
+| Merkle Mountain Range (MMR) | Àkójọpọ̀ àkótán tó ń lọ lọ́wọ́lọ́wọ́ ti àwọn Búlọ́ọ̀kù àtijọ́, tí akọ́lé Búlọ́ọ̀kù ń ṣe commitment sí |
+| Branch id Ìfohùnṣọ̀kan | Àmì tó ń tọ́ka sí àwọn òfin ìmúdójúìwọ̀n tí ìṣípò owó kan tẹ̀lé, tí a sì ń lò fún ààbò lòdì sí ṣíṣe ìṣípò owó lẹ́ẹ̀mejì |
 
-## Àwọn ìbéèrè tí a sábà máa ń béèrè
+## Àwọn Ìbéèrè Tí A Ń Béèrè
 
-Does Heartwood change my ZEC or my privacy? No. Heartwood did not touch your existing funds. It added the option for miners to receive rewards into shielded addresses and improved support for light clients. Your own balances and shielded transactions are unaffected.
+Ṣé Heartwood yí ZEC mi tàbí Àṣírí mi padà? Rárá. Heartwood kò kan àwọn owó tó ti wà lọ́wọ́ rẹ tẹ́lẹ̀. Ó fi àṣàyàn kún un fún àwọn miner láti gba èrè sínú àwọn Àdírẹ́sì Kírípítò Tí a dáàbò bò, ó sì mú ìtìlẹ́yìn fún àwọn light client dára sí i. Àwọn ìwọ̀ntúnwọ̀nsì rẹ àti àwọn ìṣípò owó Tí a dáàbò bò rẹ kò kan.
 
-Kí ni coinbase? coinbase ni ìṣòwò tí ó ń san èrè block kan. Heartwood jẹ́ kí èrè náà lọ sí àdírẹ́sì Sapling tí a dáàbò bo dípò èyí tí ó ṣe kedere, kí owó tí àwọn awakùsà ń rí lè wà ní ìkọ̀kọ̀.
+Kí ni coinbase Tí a dáàbò bò? Coinbase ni ìṣípò owó tó ń san èrè Búlọ́ọ̀kù. Heartwood jẹ́ kí èrè náà wọ Àdírẹ́sì Sapling Tí a dáàbò bò dípò Àdírẹ́sì Gbangba, kí owó tí miner ń rí lè wà ní Àṣírí.
 
-Ṣe awọn oniwakiri gbọdọ gba ẹsan ti a fi pamọ bayi? Rara. Aṣayan iṣakoso owo-owo ni o jẹ aṣayan. Awọn abajade ṣiṣi iwe ifowopamọ ṣi wa ni atilẹyin, nitorinaa awọn miners le yan boya.
+Ṣé àwọn miner gbọ́dọ̀ gba èrè Tí a dáàbò bò báyìí? Rárá. Coinbase Tí a dáàbò bò jẹ́ àṣàyàn. Àwọn ohun tí ó jáde láti inú coinbase Gbangba ṣì jẹ́ àtìlẹ́yìn, nítorí náà àwọn miner lè yan èyíkéyìí nínú méjèèjì.
 
-Kí ló dé tí ìkànnì owó-ìṣírò tó ní ààbò fi ń lo Sapling dípò àwọn ẹ̀rọ ìgbàlódé ti Sprout? Nítorí pé ọ̀nà ìṣètò Sapling ṣe é gbéṣẹ́ dáadáa, èyí sì jẹ́ kí ó ṣeéṣe láti máa dáàbò bo ohun kan tààràtà nínú ilé ìdánimọ̀. Ẹ̀rọ iṣọra àtijọ́ náà ni Sparrow kò lè ṣe bẹ́ẹ̀ nítorí ọ̀ràn rẹpẹtẹ nǹkan lòdì sí i.
+Kí nìdí tí coinbase Tí a dáàbò bò fi ń lo Sapling dípò Púùlù Sprout àtijọ́? Nítorí pé àwòrán tó ṣiṣẹ́ dáadáa sí i ti Sapling mú kí ó ṣeé ṣe láti dáàbò bo owó tààrà nínú coinbase. Púùlù Sprout àtijọ́ nílò ohun èlò kọ̀ǹpútà púpọ̀ jù láti ṣe é.
 
-What changed for light clients? The block header now commits to a Merkle Mountain Range over past blocks through the hashLightClientRoot field. That lets light clients and other chains verify Zcash's proof-of-work with small, logarithmic-size proofs instead of the whole chain.
+Kí ló yí padà fún àwọn light client? Ní báyìí, akọ́lé Búlọ́ọ̀kù ń ṣe commitment sí Merkle Mountain Range lórí àwọn Búlọ́ọ̀kù àtijọ́ nípasẹ̀ pápá hashLightClientRoot. Èyí jẹ́ kí àwọn light client àti àwọn chain míì ṣàyẹ̀wò proof-of-work ti Zcash pẹ̀lú àwọn proof kéékèèké tí ìwọ̀n wọn ń pọ̀ sí i ní ìbámu pẹ̀lú logarithm dípò gbogbo chain náà.
 
-## Wádìí òye rẹ wò
+## Ṣàyẹ̀wò Òye Rẹ
 
-Ṣáájú Heartwood, kí ló dé tí owó ìtanràn tó san fún awakùsà kan fi hàn ní gbangba, àti ohun wo ni Heartwood yí padà?
+Ṣáájú Heartwood, kí ló dé tí èrè Búlọ́ọ̀kù tí a san fún miner fi máa ń hàn ní gbangba, kí sì ni Heartwood yí padà?
 
 <details>
-<summary>Answer</summary>
+<summary>Ìdáhùn</summary>
 
-Coinbase outputs had to be transparent, so a miner's newly minted reward always landed in a public transparent address that anyone could inspect. Heartwood changed the consensus rules (ZIP 213) so that coinbase transactions may contain Sapling outputs, letting miners receive their rewards directly into shielded addresses.
+Àwọn ohun tí ó jáde láti Coinbase gbọ́dọ̀ jẹ́ Gbangba, nítorí náà èrè tuntun tí a dá fún miner máa ń wọ Àdírẹ́sì Gbangba tí ẹnikẹ́ni lè yẹ̀ wò. Heartwood yí àwọn òfin Ìfohùnṣọ̀kan padà (ZIP 213) kí àwọn ìṣípò owó coinbase lè ní àwọn ohun tí ó jáde Sapling, kí àwọn miner lè gba èrè wọn tààrà sínú àwọn Àdírẹ́sì Kírípítò Tí a dáàbò bò.
 </details>
 
-### Àwọn Owó-ìṣúnná owó
+### Àwọn Ohun Èlò
 
-[ZIP 250: Ìmúgbòòrò ti Àtúnṣe Nẹtiwọọki Heartwood](https://zips.z.cash/zip-0250)
+[ZIP 250: Ìfìsí Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì Heartwood](https://zips.z.cash/zip-0250)
 
-[ZIP 213: Coinbase tí a fi ààbò bo](https://zips.z.cash/zip-0213)
+[ZIP 213: Coinbase Tí a dáàbò bò](https://zips.z.cash/zip-0213)
 
-[ZIP 221: FlyClient - Àwọn Àtúnṣe-ìpín Ìfohùnwọ̀nsọ́pọ̀ (consensus)](https://zips.z.cash/zip-0221)
+[ZIP 221: FlyClient - Àwọn Àyípadà Ìpele Ìfohùnṣọ̀kan](https://zips.z.cash/zip-0221)
 
-[Àtúnṣe sípínlẹ̀ Heartwood](https://z.cash/upgrade/heartwood/)
+[Heartwood Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](https://z.cash/upgrade/heartwood/)
 
-### Ẹ tún wo:
+### Wo Èyí Pẹ̀lú
 
-[Àwọn Àtúnṣe sí Ìpínlẹ̀ Zcash](../start-here/network-upgrades)
+[Zcash Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades)
 
-[Àwọn Erékùṣù Tó Ń Wà Níbi Ààbò](../using-zcash/shielded-pools)
+[Àwọn Púùlù Tí a dáàbò bò](../using-zcash/shielded-pools)
 
-[Àwọn àpamọ́ owó](../using-zcash/wallets)
+[Àwọn Àpò Owó](../using-zcash/wallets)
 
-[àwọn ohun èlò tí wọ́n ń pè ní zk-SNARKs](../zcash-tech/zk-snarks)
+[zk-SNARKs](../zcash-tech/zk-snarks)
 
 [Electric Coin Company](../zcash-organizations/electric-coin-company)
 
@@ -96,4 +126,12 @@ Coinbase outputs had to be transparent, so a miner's newly minted reward always 
 
 ---
 
-Àtòjọ: [Atọka Awọn igbesoke Nẹtiwọki](../start-here/network-upgrades) · Àwọn tó ṣáájú: [Blossom](../zcash-tech/blossom) · Àtúnṣe: [Canopy](../zcash-tech/canopy)
+## Àwọn Ojú-ewé Tó Jọmọ́
+
+- [Sapling](./Sapling.md) — ẹ̀rọ tó ń ṣiṣẹ́ dáadáa tó mú kí coinbase Tí a dáàbò bò ṣeé ṣe
+- [Canopy](./Canopy.md) — ìmúdójúìwọ̀n tó tẹ̀lé e nínú ọ̀wọ́ náà
+- [Àwọn Nódù Kíkún](./Full_Nodes.md) — ohun tí àyẹ̀wò kíkún ṣì ń pèsè
+- [Ohun Tí Olùṣàwárí Búlọ́ọ̀kù Lè Rí](./What_a_Block_Explorer_Can_See.md) — ohun tí coinbase Gbangba àti Tí a dáàbò bò ń ṣí payá
+
+
+Ọ̀wọ́: Àtọ́ka [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades) · Ti Ṣáájú: [Blossom](../zcash-tech/blossom) · Tó Tẹ̀lé: [Canopy](../zcash-tech/canopy)

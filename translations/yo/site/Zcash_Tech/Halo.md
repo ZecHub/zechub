@@ -1,148 +1,148 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Halo.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojúewé"/>
 </a>
 
 # Halo
 
-## TL;DR
+## Ní ṣókí
 
-Halo jẹ́ ètò ìṣàfihàn ìmọ̀-ayé tí kò ṣeé gbẹ́kẹ̀lé, tí a tún ń pè ní ZKP (ZKP) tí Sean Bowe ṣe àwárí ní Electric Coin Co. Ó mú àìní fún ètò ìṣàfihàn tí a gbẹ́kẹ̀lé kúrò, ó sì mú kí ìṣàfihàn ẹ̀rí ìṣàfihàn tí ó ṣeé gbára lé ṣiṣẹ́, èyí tí ó jẹ́ ìpìlẹ̀ ìṣípayá àti ìlànà ààbò Zcash's lọ́wọ́lọ́wọ́.
+Halo jẹ́ ètò ẹ̀rí zero-knowledge (ZKP) àtúnṣe tí kò nílò ìgbẹ́kẹ̀lé, tí Sean Bowe ṣàwárí ní Electric Coin Co. Ó mú àìní trusted setup kúrò, ó sì mú kí àkópọ̀ proof àtúnṣe ṣeé lò ní iṣe, èyí sì ni ìpìlẹ̀ fún ètò ìmúgbòòrò àti ààbò lọ́wọ́lọ́wọ́ ti Zcash.
 
-- **Kí ni:** ìkọ́lé zk-SNARK pẹ̀lú àtúnṣe tó gbéṣẹ́ àti ayẹyẹ ìṣètò tí a gbẹ́kẹ̀lé.
-- **Kí ló dé tí ó fi ṣe pàtàkì:** Adágún tí wọ́n fi ààbò bo Zcash's Orchard, tí wọ́n fi NU5 ṣiṣẹ́ ní ọdún 2022, ń ṣiṣẹ́ lórí Halo 2 — ìṣètò ìwádìí yìí.
-- **Ohun pàtàkì:** kò sí "egbin olóró" láti inú àwọn ayẹyẹ ìṣètò, àti àwọn ẹ̀rí tí ó lè jẹ́rìí sí àwọn ẹ̀rí mìíràn tí kò lópin.
-- **Iṣẹ-aṣẹ:** Halo 2 jẹ́ orísun ṣíṣí sílẹ̀ lábẹ́ [MIT àti Apache 2.0](https://github.com/zcash/halo2#readme), nítorí náà ẹnikẹ́ni nínú ètò àyíká náà lè kọ́lé lórí rẹ̀.
+- **Ohun tí ó jẹ́:** ìkọ́lé zk-SNARK tó ní àtúnṣe tó gbéṣẹ́, tí kò sì nílò ayẹyẹ trusted setup.
+- **Ìdí tí ó fi ṣe pàtàkì:** Púùlù Tí a dáàbò bò ti Zcash Orchard, tí a mú ṣiṣẹ́ pẹ̀lú NU5 ní 2022, ń ṣiṣẹ́ lórí Halo 2 — ìmúṣẹ ìwádìí yìí fún lílò gidi.
+- **Ànímọ́ pàtàkì:** kò sí “ìdọ̀tí olóró” láti inú ayẹyẹ ìṣètò, àwọn proof sì lè jẹ́rìí sí iye proof mìíràn tí kò ní ààlà tó ṣeé lò.
+- **Ìwé-àṣẹ:** Halo 2 jẹ́ orísun ṣíṣí lábẹ́ [MIT àti Apache 2.0](https://github.com/zcash/halo2#readme), nítorí náà ẹnikẹ́ni nínú àgbègbè yìí lè kọ́ lé e lórí.
 
 ---
 
 ## Àlàyé Pàtàkì
 
-Halo jẹ́ ètò ìdánilójú àìgbẹ́kẹ̀lé, tí a tún ṣe àtúnṣe sí òdo tí Sean Bowe ṣe àwárí ní Electric Coin Co. Ó mú ètò tí a gbẹ́kẹ̀lé kúrò, ó sì fún Zcash blockchain ní àǹfààní láti ṣe àtúnṣe sí i. Halo ni ètò ìdánilójú àìlódo àkọ́kọ́ tí ó ṣiṣẹ́ dáadáa tí ó sì ń ṣe àtúnṣe sí i — tí a kà sí ìtẹ̀síwájú ìmọ̀ sáyẹ́ǹsì.
+Halo jẹ́ ètò ẹ̀rí zero-knowledge àtúnṣe tí kò nílò ìgbẹ́kẹ̀lé, tí Sean Bowe ṣàwárí ní Electric Coin Co. Ó mú trusted setup kúrò, ó sì mú kí blockchain Zcash lè gbé ẹrù pọ̀ sí i. Halo ni ètò ẹ̀rí zero-knowledge àkọ́kọ́ tó gbéṣẹ́ tí ó sì tún ṣe àtúnṣe — ọ̀pọ̀ ènìyàn sì kà á sí ìlọsíwájú sáyẹ́ǹsì tó tóbi.
 
 ![halo](/content-images/_unavailable.svg "halo")
 
-### Awọn ẹya meji naa
+### Àwọn apá méjì náà
 
-- **Ètò Ìbáṣepọ̀ Onírúurú.** Ó fún olùdásílẹ̀ láyè láti ṣe àdéhùn sí onírúurú pẹ̀lú okùn kúkúrú kan tí olùdásílẹ̀ lè lò láti fìdí àwọn àyẹ̀wò tí a sọ pé ó jẹ́ ti onírúurú náà múlẹ̀.
-- **Ẹ̀rí Ìbáṣepọ̀ Polynomial Interactive Oracle.** Olùdánilójú náà béèrè lọ́wọ́ olùdánilójú (algorithm kan) láti ṣí gbogbo àwọn ìlérí ní àwọn ibi tí ó yàn, nípa lílo ètò ìfọwọ́sowọ́pọ̀ polynomial, kí ó sì ṣàyẹ̀wò bóyá ìdánilójú náà jẹ́ òótọ́ láàárín wọn.
+- **Ètò Ìfọwọ́sí Polynomial Kúkúrú.** Ó jẹ́ kí ẹni tó ń ṣe commitment lè ṣe commitment sí polynomial kan pẹ̀lú ọ̀rọ̀ kúkúrú tí verifier lè lò láti jẹ́rìí sí àwọn ìṣírò tí a sọ pé a rí nínú polynomial tí a ṣe commitment sí.
+- **Ẹ̀rí Oracle Ìbánisọ̀rọ̀ Polynomial.** Verifier béèrè lọ́wọ́ prover (algoridimu kan) láti ṣí gbogbo commitment ní àwọn ojúami tó yàn, nípa lílo ètò ìfọwọ́sí polynomial, ó sì ṣàyẹ̀wò pé ìdọ́gba náà tọ́ láàárín wọn.
 
-### Ko si eto ti o gbẹkẹle
+### Kò sí trusted setup
 
-zk-SNARKs gbẹ́kẹ̀lé okùn ìtọ́kasí kan tí a wọ́pọ̀ (CRS) gẹ́gẹ́ bí pàrámítà gbogbogbò fún ìfìdí múlẹ̀ àti ìfìdí múlẹ̀. Ẹgbẹ́ tí a gbẹ́kẹ̀lé gbọ́dọ̀ ṣẹ̀dá CRS yìí ṣáájú. Títí di àìpẹ́ yìí, àwọn ìṣirò onípele-pupọ tí ó ní ààbò (MPC) — gẹ́gẹ́ bí àwọn tí nẹ́tíwọ́ọ̀kì Aztec àti Zcash ń ṣe — jẹ́ pàtàkì láti dín ewu tí ó wà ní àkókò yìí kù [ayẹyẹ iṣeto ti a gbẹkẹle](https://zkproof.org/2021/06/30/setup-ceremonies/amp/).
+Àwọn ìkọ́lé zk-SNARK kan, bí Groth16, nílò trusted setup láti ṣẹ̀dá àwọn pàrámítà gbogbogbòò wọn, èyí tí a sábà máa ń pè ní common reference string (CRS). A pín CRS náà pẹ̀lú àwọn prover àti verifier; kì í ṣe àṣírí tí a gbọ́dọ̀ pa run. A gbọ́dọ̀ sọ ohun àárín àṣírí (“ìdọ̀tí olóró”) tí trusted setup irú èyí mú jáde nù. Ìṣírò aláàárín ọ̀pọ̀ ẹgbẹ́ tó ní ààbò lè pín ìgbẹ́kẹ̀lé náà: ayẹyẹ náà ní ààbò bí ó bá kéré tán olùkópa kan bá tẹ̀lé ìlànà náà tí ó sì pa àfikún àṣírí rẹ̀ run. Wo ECC [àlàyé nípa àwọn pàrámítà gbogbogbòò àti ìdọ̀tí olóró](https://zodl.com/snark-parameters/).
 
-Àwọn adágún Sprout àti Sapling tí Zcash's ti dáàbò bo tẹ́lẹ̀ lo àwọn ètò BCTV14 àti Groth16 zk tí wọ́n ń fi hàn. Bó tilẹ̀ jẹ́ pé àwọn wọ̀nyí ní ààbò, wọ́n ní àwọn ààlà: wọn kò pọ̀ tó nítorí pé wọ́n so mọ́ ìlò kan ṣoṣo, “ẹ̀gbin olóró” (àṣẹ́kù ohun èlò ìkọ̀kọ̀ tí a ṣẹ̀dá nígbà ayẹyẹ ìbílẹ̀) lè máa bá a lọ, àti pé ìgbẹ́kẹ̀lé kan wà (bó tilẹ̀ jẹ́ pé ìṣẹ́jú díẹ̀) nínú ríronú pé ayẹyẹ náà jẹ́ èyí tí ó ṣeé gbà.
+Àwọn Púùlù Tí a dáàbò bò àtijọ́ ti Zcash Sprout àti Sapling lo àwọn ètò proof tó nílò trusted setup, BCTV14 àti Groth16 ní ọ̀kọ̀ọ̀kan. Àwọn pàrámítà gbogbogbòò wọn ṣì wà fún ṣíṣe proof àti ìmúdájú. Àníyàn náà ni bóyá a pa ohun èlò setup àṣírí mọ́, èyí tó lè jẹ́ kí a ṣe proof èké; fífi CRS fúnra rẹ̀ jáde jẹ́ ohun tí a retí, kò sì tú ohun èlò àṣírí náà síta.
 
-Halo yọ eto ti a gbẹkẹle kuro nipa fifi ọpọlọpọ awọn ipo iṣoro lile papọ nigbagbogbo lori awọn iyipo ti awọn ila elliptic, ki awọn ẹri iṣiro le ṣee lo lati ronu nipa ara wọn ni imunadoko (amortization ti a fi sinu ara). Ipa ẹgbẹ kan ni pe okun itọkasi ti a ṣeto (jade ti ayẹyẹ kan) di igbesoke, ti o mu ki awọn ohun elo bii awọn adehun ọlọgbọn ṣiṣẹ.
+Halo so àkópọ̀ proof àtúnṣe pọ̀ mọ́ ètò ìfọwọ́sí polynomial tó dá lórí àríyànjiyàn ọjà inú. Àwọn pàrámítà gbogbogbòò rẹ̀ kò nílò ayẹyẹ trusted setup tàbí pípa trapdoor setup àṣírí run. Ìwé [Halo 2 ṣàlàyé àwọn pàrámítà ẹgbẹ́ gbogbogbòò wọ̀nyí](https://zcash.github.io/halo2/background/pc-ipa.html#setup). Èyí yàtọ̀ sí mímú kí structured reference string tí ayẹyẹ kan ṣe ṣeé ṣe láti ṣe àtúnṣe sí.
 
-Halo fún àwọn olùlò ní ìdánilójú pàtàkì méjì nípa ààbò ètò ìdánilójú ìmọ̀-òdo ńlá. Àkọ́kọ́, ó jẹ́ kí àwọn olùlò fihàn pé kò sí ẹnikẹ́ni tí ó ní ipa nínú ayẹyẹ ìbílẹ̀ tí ó dá ìlẹ̀kùn ìkọ̀kọ̀ láti ṣe àwọn ìṣòwò jìbìtì. Èkejì, ó fún àwọn olùlò láyè láti fihàn pé ètò náà ti wà ní ààbò ní àkókò kan, kódà bí ó tilẹ̀ ti ṣe àwọn àtúnṣe àti àyípadà.
+Yíyọ ohun tí setup yìí nílò kúrò ń mú àìní gbígbẹ́kẹ̀lé nínú pípa ohun èlò àṣírí ti ayẹyẹ run kúrò fún àwọn proof Halo. Kò fi hàn pé ayẹyẹ Sprout tàbí Sapling àtijọ́ kò ní ìbàjẹ́, bẹ́ẹ̀ ni kò jẹ́rìí pé gbogbo àtúnṣe protocol tó tẹ̀ lé yóò ní ààbò. Àwọn proof àtúnṣe jẹ́rìí sí àwọn ìṣirò tí a fi sínú àwọn circuit wọn, lábẹ́ àwọn àròsọ ètò proof náà. Àwọn circuit àti ìmúṣẹ tó tọ́ ṣì ṣe pàtàkì; ECC [Halo 2àlàyé ìmúṣẹ](https://zodl.com/technical-explainer-halo-on-zcash/) ṣàkíyèsí ní pàtó ewu àwọn àṣìṣe tuntun tàbí àbùkù ìṣètò.
 
-[Olùṣàlàyé Sean Bowe's ní Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
-
----
-
-## Ìwòran / Àfiwé
-
-### Ẹ̀wọ̀n notary náà
-
-Ronú nípa zk-SNARK déédé gẹ́gẹ́ bí ìwé àkọsílẹ̀ tí a fi ìwé àṣẹ kọ: sítóòmù kan, ìjẹ́rìí kan, tí a ti ṣe tán. Wàyí o, fojú inú wò ó pé o nílò láti fihàn pé àkójọpọ̀ àwọn ìwé ẹgbẹ̀rún mẹ́wàá jẹ́ òótọ́. Láìsí ìyípadà, olùdánilójú yóò ní láti ṣàyẹ̀wò gbogbo sítóòmù.
-
-Halo yí gbogbo ìwé tí a ti fìdí rẹ̀ múlẹ̀ sí sím̀pù lórí ìwé *tókàn*, títí gbogbo àkójọpọ̀ náà yóò fi wó lulẹ̀ sí ìwé kan ṣoṣo pẹ̀lú sím̀pù kan ṣoṣo. Ṣíṣàyẹ̀wò ìwé tó kẹ́yìn tó láti gbẹ́kẹ̀lé gbogbo ẹ̀wọ̀n náà — àti ní pàtàkì, akọ̀wé Halo's (ẹ̀rọ ìfìdí múlẹ̀) ń ṣe sím̀pù tirẹ̀ láìsí pé ó nílò àṣẹ láti òde láti fi èdìdì rẹ̀ lélẹ̀.
-
-### Kí ló dé tí yíyọ ètò ìgbẹ́kẹ̀lé kúrò ṣe pàtàkì
-
-Nínú àwọn ètò àtijọ́, “èdì” (CRS) wá láti inú ayẹyẹ kan. Àwọn olùkópa ní láti pa ohun èlò àárín run, gbogbo ènìyàn sì ní láti gbẹ́kẹ̀lé pé wọ́n ṣe bẹ́ẹ̀. Ìṣirò nìkan ló ń ṣe èdìdì Halo's: kò sí ohun tí a lè pa run, kò sí ohun tí a lè yọ́ jáde, kò sì sí ayẹyẹ tí a lè gbẹ́kẹ̀lé.
+[Sean Boweàlàyé rẹ̀ ní Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
 
 ---
 
-## Jíjìn Jìnnìjìnnì
+## Àwòrán / Àfiwé
 
-### Àwọn ẹ̀rí tó ń tẹ̀lé e
+### Ẹ̀wọ̀n akọ̀wé ìjẹ́rìí
 
-Àkójọ ẹ̀rí ìyípadà ń jẹ́ kí ẹ̀rí kan ṣoṣo jẹ́rìí sí ìtọ́sọ́nà àwọn ẹ̀rí mìíràn tí kò ní ààlà, tí ó ń fúnni ní ọ̀pọ̀lọpọ̀ ìṣirò (àti ìwífún). Èyí jẹ́ apá pàtàkì fún ìlọ́po, nítorí pé ó ń jẹ́ kí nẹ́tíwọ́ọ̀kì náà fẹ̀ sí i ní ìpele ní ìpele kan nígbà tí àwọn àpò àwọn olùkópa ṣì lè gbẹ́kẹ̀lé ìdúróṣinṣin ti ìyókù nẹ́tíwọ́ọ̀kì náà.
+Rò ó pé zk-SNARK déédéé dà bí ìwé tí akọ̀wé ìjẹ́rìí fọwọ́ sí: àmì kan, ìmúdájú kan, ó tán. Ṣùgbọ́n wá rò pé o ní láti fi hàn pé òkìtì ìwé ẹgbẹ̀rún mẹ́wàá jẹ́ ojúlówó. Bí kò bá sí àtúnṣe, verifier yóò ní láti ṣàyẹ̀wò gbogbo àmì.
 
-Kí Halo, ṣíṣe àtúnṣe ìdánilójú ìṣàfihàn nílò owó ìṣirò ńlá àti ètò ìgbẹ́kẹ̀lé. Ọ̀kan lára àwọn àwárí pàtàkì ni ọ̀nà kan tí a ń pè ní **amortization tí a fi ṣe àkójọpọ̀**: ìṣàfihàn ìṣàtúnṣe nípa lílo ètò ìfọwọ́sowọ́pọ̀ onípele-pupọ kan tí ó dá lórí àríyànjiyàn ọjà inú, tí ó ń mú iṣẹ́ sunwọ̀n sí i nígbà tí ó ń yẹra fún ètò ìgbẹ́kẹ̀lé náà.
+Halo sọ ìwé kọ̀ọ̀kan tí a ti fìdí rẹ̀ múlẹ̀ di àmì lórí ìwé *tó tẹ̀ lé e*, títí gbogbo òkìtì náà yóò fi di ìwé kan ṣoṣo pẹ̀lú àmì kan ṣoṣo. Ṣíṣàyẹ̀wò ìwé ìkẹyìn tó láti gbẹ́kẹ̀lé gbogbo ẹ̀wọ̀n náà — ohun pàtàkì sì ni pé akọ̀wé ìjẹ́rìí ti Halo (ètò proof) ń ṣe àwọn àmì fúnra rẹ̀ láì nílò aláṣẹ òde láti ṣètò èdìdì rẹ̀.
 
-Àwọn [ìwé Halo](https://eprint.iacr.org/2019/1021.pdf) Ó ṣàlàyé ètò ìfọwọ́sowọ́pọ̀ onípele yìí ní kíkún, ó sì ṣàwárí pé ọ̀nà ìṣọ̀kan tuntun kan wà nínú rẹ̀. Ọ̀nà náà gba ọ̀pọ̀lọpọ̀ ẹ̀rí tí a ṣẹ̀dá láti jẹ́rìí sí ní kíákíá bíi fífún ẹ̀rí kan ṣoṣo ní ẹ̀rí. Fúnra rẹ̀, èyí ti fúnni ní àyípadà tó dára jù sí àwọn zk-SNARKs ìṣáájú tí a lò nínú Zcash.
+### Ìdí tí yíyọ trusted setup kúrò fi ṣe pàtàkì
+
+Nínú àwọn ètò trusted setup àtijọ́, “èdìdì” gbogbogbòò (CRS) máa ń wá láti inú ayẹyẹ kan. Àwọn olùkópa gbọ́dọ̀ pa ohun àárín àṣírí wọn run, kí wọ́n sì pa àwọn pàrámítà gbogbogbòò mọ́. Halo yẹra fún ayẹyẹ yẹn àti trapdoor setup àṣírí rẹ̀. Èyí kò mú àìní ààbò fún àwọn spending key àwọn olùlò kúrò, bẹ́ẹ̀ ni kò mú àìní ṣíṣàyẹ̀wò àwọn àròsọ àti ìmúṣẹ ètò proof náà kúrò.
+
+---
+
+## Ìwádìí Jinlẹ̀
+
+### Àwọn proof àtúnṣe
+
+Àkópọ̀ proof àtúnṣe ń jẹ́ kí proof kan ṣoṣo lè jẹ́rìí pé iye proof mìíràn tí kò ní ààlà tó ṣeé lò tọ́, èyí sì ń díwọ̀n iye ìṣirò ńlá (àti ìsọfúnni). Èyí jẹ́ apá pàtàkì fún ìmúgbòòrò, nítorí ó ń jẹ́ kí nẹ́tíwọ́ọ̀kì náà lè gbòòrò ní ọ̀nà petele nígbà tí àwọn ẹgbẹ́ kéékèèké ti àwọn olùkópa ṣì lè gbẹ́kẹ̀lé pé ìyókù nẹ́tíwọ́ọ̀kì náà ní ìdúróṣinṣin.
+
+Ṣáájú Halo, ṣíṣe àkópọ̀ proof àtúnṣe nílò ìṣirò tó gbowó gan-an àti trusted setup. Ọ̀kan lára àwọn àwárí pàtàkì ni ọgbọ́n kan tí a pè ní **ìpínná iye ìṣirò tí a tún lò**: àkópọ̀ àtúnṣe nípa lílo ètò ìfọwọ́sí polynomial tó dá lórí àríyànjiyàn ọjà inú, èyí tó mú iṣẹ́ rẹ̀ sunwọ̀n sí i lọ́pọ̀lọpọ̀ tí ó sì yẹra fún trusted setup.
+
+Ìwé [Halo](https://eprint.iacr.org/2019/1021.pdf) ṣàlàyé ètò ìfọwọ́sí polynomial yìí ní kíkún, ó sì ṣàwárí pé ọ̀nà tuntun kan wà láti kó àwọn proof jọ nínú rẹ̀. Ọ̀nà náà jẹ́ kí a lè fìdí iye proof ńlá tí a ṣẹ̀dá lọ́tọ̀ọ̀tọ̀ múlẹ̀, ó sì fẹ́rẹ̀ẹ́ yára bíi ṣíṣàyẹ̀wò proof kan ṣoṣo. Èyí nìkan ti fúnni ní àfidípò tó dára ju zk-SNARKs àtijọ́ tí a lò nínú Zcash.
 
 ### Halo 2
 
-Halo 2 jẹ́ ìgbésẹ̀ zk-SNARK tó ní agbára gíga tí a kọ sínú Rust èyí tó mú kí àìní fún ètò tó ṣeé gbẹ́kẹ̀lé kúrò nígbà tí ó ń ṣètò ìpele fún ìyípadà nínú Zcash.
+Halo 2 jẹ́ ìmúṣẹ zk-SNARK tó ní iṣẹ́ gíga, tí a kọ ní Rust, tó mú àìní trusted setup kúrò, tó sì tún ṣètò ìpìlẹ̀ fún ìmúgbòòrò nínú Zcash.
 
 <a href="">
     <img src="/content-images/Halo-puzzle-03-1024x517-e034023d10.webp" alt="" width="500" height="300"/>
 </a>
 
-Ó ní ìṣàkójọpọ̀ ọ̀nà tí a ń pè ní **ìṣètò ìkójọ**. Ìṣètò yìí fi bí ìṣàkójọpọ̀ onípele ṣe ń ṣiṣẹ́ hàn: nípa fífi àwọn ẹ̀rí kún ohun tí a ń pè ní **àkójọpọ̀**, níbi tí ẹ̀rí kọ̀ọ̀kan ti jẹ́rìí nípa ipò ìṣètòpọ̀ tẹ́lẹ̀, gbogbo ẹ̀rí ìṣáájú ni a lè ṣàyẹ̀wò (nípasẹ̀ ìfàsẹ́yìn) nípa ṣíṣàyẹ̀wò ipò ìṣètòpọ̀ lọ́wọ́lọ́wọ́.
+Ó ní àkópọ̀ gbígbòòrò ti ọ̀nà náà, tí a ń pè ní **ètò àkójọ**. Ìlànà ìṣètò yìí fi hàn bí ìpínná iye ìṣirò tí a tún lò ṣe ń ṣiṣẹ́ ní tòótọ́: nípa fífi proof kún ohun kan tí a ń pè ní **akójọ**, níbi tí proof kọ̀ọ̀kan ti ń ronú lórí ipò akójọ tó ti wà tẹ́lẹ̀, a lè ṣàyẹ̀wò gbogbo proof àtijọ́ (nípa ìfìdímúlẹ̀ lẹ́sẹẹsẹ) nípa ṣíṣàyẹ̀wò ipò akójọ lọ́wọ́lọ́wọ́ nìkan.
 
 <a href="">
     <img src="/content-images/l4HrYgE-1ea7bc32f7.webp" alt="" width="500" height="300"/>
 </a>
 
-Ní ìfiwéra, ọ̀pọ̀lọpọ̀ àwọn ẹgbẹ́ mìíràn ń ṣàwárí àwọn IOP Polynomial tí ó gbéṣẹ́ ju Sonic lọ (tí a lò nínú Halo 1), bíi Marlin. Èyí tí ó gbéṣẹ́ jùlọ nínú àwọn ìlànà wọ̀nyí ni PLONK, èyí tí ó fúnni ní ìyípadà ńlá nínú ṣíṣe àgbékalẹ̀ àwọn ìgbésẹ̀ tí ó gbéṣẹ́ tí ó da lórí àwọn àìní pàtó fún ìlò àti pé ó fúnni ní àkókò ìdánilójú tí ó dára jù 5× ju Sonic lọ.
+Lẹ́sẹ̀ kan náà, ọ̀pọ̀ ẹgbẹ́ mìíràn ń ṣàwárí Polynomial IOP tó gbéṣẹ́ ju Sonic lọ (èyí tí a lò nínú Halo 1), bíi Marlin. Ètò tó gbéṣẹ́ jù lọ nínú àwọn protocol wọ̀nyí ni PLONK, tó fúnni ní òmìnira ńlá láti ṣe àwọn ìmúṣẹ tó gbéṣẹ́ ní ìbámu pẹ̀lú àìní ìṣàkóso kọ̀ọ̀kan, tó sì ń fúnni ní àkókò prover tó dára sí i ní ìlọ́po 5 ju Sonic lọ.
 
 [Àkótán PLONK](https://www.youtube.com/watch?v=P1JeN30RdwQ)
 
-### Halo ninu eto-ẹkọ ti o gbooro julọ
+### Halo nínú àgbègbè tó gbòòrò
 
-Electric Coin Company ṣe àdéhùn pẹ̀lú Protocol Labs, Filecoin Foundation, àti Ethereum Foundation láti ṣe àwárí Halo R&D, pẹ̀lú bí a ṣe lè lo ìmọ̀-ẹ̀rọ náà nínú àwọn nẹ́tíwọ́ọ̀kì wọn. Àdéhùn náà ní èrò láti pèsè ìtóbi tó dára jù, ìbáṣepọ̀, àti ìpamọ́ káàkiri àwọn ètò-ẹ̀dá ayé àti fún Web 3.0.
+Electric Coin Company bá Protocol Labs, Filecoin Foundation, àti Ethereum Foundation ṣe àdéhùn láti ṣèwádìí nípa Halo R&D, títí kan bí a ṣe lè lo ìmọ̀ ẹ̀rọ náà nínú àwọn nẹ́tíwọ́ọ̀kì wọn. Àdéhùn náà fẹ́ láti mú ìmúgbòòrò, ìbáṣiṣẹ́pọ̀ àti Àṣírí sunwọ̀n sí i káàkiri àwọn àgbègbè, àti fún Web 3.0.
 
-Ni afikun, Halo 2 wa labẹ ọkọ ofurufu naa [Àwọn ìwé-àṣẹ orísun ṣíṣí sílẹ̀ MIT àti Apache 2.0](https://github.com/zcash/halo2#readme), èyí túmọ̀ sí wípé ẹnikẹ́ni nínú ètò àyíká ayé lè kọ́ pẹ̀lú ètò ìṣàfihàn.
+Ní àfikún, Halo 2 wà lábẹ́ àwọn ìwé-àṣẹ orísun ṣíṣí [MIT àti Apache 2.0](https://github.com/zcash/halo2#readme), èyí túmọ̀ sí pé ẹnikẹ́ni nínú àgbègbè náà lè fi ètò proof náà kọ́ nǹkan.
 
-**Filecoin.** Láti ìgbà tí wọ́n ti gbé e kalẹ̀, wọ́n ti gba ìkàwé halo2 nínú àwọn iṣẹ́ bíi zkEVM, wọ́n sì lè so Halo 2 pọ̀ mọ́ ètò ìdánilójú fún Ẹ̀rọ Filecoin Virtual. Filecoin nílò ọ̀pọ̀lọpọ̀ ẹ̀rí tó gbowó lórí àkókò àyè àti ẹ̀rí ìṣẹ̀dá; Halo 2 ṣe pàtàkì nínú fífún lílo ààyè pọ̀ àti fífún nẹ́tíwọ́ọ̀kì náà ní ìwọ̀n tó dára jù. [Fidio Filecoin Foundation pẹlu Zooko](https://www.youtube.com/watch?v=t4XOdagc9xw). Yoo tun ṣe anfaani fun awọn eto-aye mejeeji ti a ba le ṣe awọn sisanwo ibi ipamọ Filecoin ni ZEC, ti o funni ni ikọkọ kanna fun awọn rira ibi ipamọ ti o wa ninu awọn gbigbe aabo Zcash - pẹlu fifi ẹnọ kọ awọn faili ni ibi ipamọ Filecoin ati atilẹyin fun awọn alabara alagbeka ti o so media mọ akọsilẹ ti a fi pamọ Zcash. [ECC × Ìfiranṣẹ́ bulọọgi Filecoin](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)
+**Filecoin.** Láti ìgbà tí a ti mú un ṣiṣẹ́, àwọn iṣẹ́ akanṣe bí zkEVM ti gba ilé-ìkàwé halo2 wọlé, ó sì ṣeé ṣe kí Halo 2 wọ inú ètò proof fún Ẹ̀rọ Ìṣiṣẹ́ Filecoin. Filecoin nílò ọ̀pọ̀ proof tó gbowó nípa ààyè-àkókò àti proof ẹ̀dà; Halo 2 ṣe pàtàkì fún dídín lílo ààyè kù àti mímú kí nẹ́tíwọ́ọ̀kì náà lè gbòòrò sí i. Fídíò [Filecoin Foundation pẹ̀lú Zooko](https://www.youtube.com/watch?v=t4XOdagc9xw). Àwọn àgbègbè méjèèjì yóò tún jàǹfààní bí a bá lè sanwó ibi ìpamọ́ Filecoin ní ZEC, kí rírà ibi ìpamọ́ lè ní Àṣírí kan náà bí àwọn ìfiránṣẹ́ owó Tí a dáàbò bò ti Zcash — pẹ̀lú fífi àwọn fáìlì sínú ibi ìpamọ́ Filecoin pamọ́ àti ṣíṣe àtìlẹ́yìn fún àwọn oníbàárà fóònù alágbèéká tó so fáìlì àwòrán mọ́ Ọ̀rọ̀ Ìfiránṣẹ́ tí a ti ṣe ìṣàmìpamọ́ ti Zcash. Àpilẹ̀kọ bulọọgi [ECC × Filecoin](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)
 
-**Ethereum.** Ẹ̀rí Halo 2 fún Ìṣiṣẹ́ Ìdádúró Verifiable (VDF) tó gbéṣẹ́ ni wọ́n ń ṣe. VDF jẹ́ ìpìlẹ̀ ìkọ̀kọ̀ pẹ̀lú ọ̀pọ̀lọpọ̀ àwọn ọ̀ràn lílo tó ṣeé ṣe, títí kan àìròtẹ́lẹ̀ fún àwọn àdéhùn ọlọ́gbọ́n àti ìdìbò olórí nínú Proof of Stake. ECC, Filecoin Foundation, Protocol Labs, àti Ethereum Foundation náà ń ṣiṣẹ́ pẹ̀lú [SupraNational](https://www.supranational.net/), olùtajà kan tí ó jẹ́ ògbóǹtarìgì nínú ìkọ̀kọ̀ ohun èlò tí ó yára sí i, fún ìdàgbàsókè GPU àti ASIC ti VDF [Ẹgbẹ́ Ìpamọ́ àti Ìwádìí Ìwọ̀n-ẹ̀rọ](https://appliedzkp.org/) ń ṣe ìwádìí àwọn ọ̀nà afikún tí àwọn ẹ̀rí Halo 2 lè gbà mú ìpamọ́ àti ìyípadà tó pọ̀ sí i fún Ethereum sunwọ̀n síi.
+**Ethereum.** A ń ṣe proof Halo 2 fún Verifiable Delay Function (VDF) tó gbéṣẹ́. VDF jẹ́ ohun ìpìlẹ̀ cryptography tó ní ọ̀pọ̀ àpẹẹrẹ lílò, títí kan ṣíṣe randomness fún smart contract àti yíyan adarí nínú Proof of Stake. ECC, Filecoin Foundation, Protocol Labs, àti Ethereum Foundation tún ń ṣiṣẹ́ pẹ̀lú [SupraNational](https://www.supranational.net/), olùpèsè tó mọ̀ nípa cryptography tí ohun èlò kọ̀ǹpútà ń mú yára, fún ìdàgbàsókè GPU àti ASIC tó ṣeé ṣe fún VDF. Ẹgbẹ́ [Ìwádìí Àṣírí àti Ìmúgbòòrò](https://appliedzkp.org/) ń ṣèwádìí àwọn ọ̀nà míì tí proof Halo 2 lè gbà mú Àṣírí àti ìmúgbòòrò Ethereum sunwọ̀n sí i.
 
-### Awọn iṣẹ akanṣe miiran ti o nlo Halo
+### Àwọn iṣẹ́ akanṣe mìíràn tó ń lo Halo
 
-- [Anoma](https://anoma.net/blog/hash-functions-in-plonkup) — ìlànà ìyípadà atomiki multichain kan tí ó ń dáàbò bo ìpamọ́
-- [Orbis](https://docs.orbisprotocol.com/orbis/technology/halo-2) — L2 zkRollup kan lori Cardano
-- [DarkFi](https://dark.fi/book/arch/arch.html) — blockchain L1 zkEVM ikọkọ kan
-- [Yi lọ kiri](https://scroll.mirror.xyz/nDAbJbSIJdQIWqp9kn8J0MVS4s6pYBwHmK7keidQs-k) - ohun L2 zkRollup lori Ethereum
+- [Anoma](https://anoma.net/blog/hash-functions-in-plonkup) — protocol swap multichain aládàáṣe tó ń dáàbò bo Àṣírí
+- [Orbis](https://docs.orbisprotocol.com/orbis/technology/halo-2) — zkRollup L2 lórí Cardano
+- [DarkFi](https://dark.fi/book/arch/arch.html) — blockchain zkEVM L1 aládàáni
+- [Scroll](https://scroll.mirror.xyz/nDAbJbSIJdQIWqp9kn8J0MVS4s6pYBwHmK7keidQs-k) — zkRollup L2 lórí Ethereum
 
 ---
 
-## Àwọn Àbájáde Tó Wúlò
+## Ìtumọ̀ fún Lílò Gidi
 
 **Fún Zcash fúnra rẹ̀**
 
-- Adágún tí wọ́n fi ààbò Orchard ṣe, tí wọ́n fi NU5, ni wọ́n fi ṣe ètò ìdánilójú tuntun yìí lórí nẹ́tíwọ́ọ̀kì Zcash. A ṣe àkóso rẹ̀ pẹ̀lú irú àwòrán kan náà tí wọ́n lò láàárín Sprout àti Sapling, pẹ̀lú èrò láti fi àwọn adágún tí wọ́n ti dáàbò bò tẹ́lẹ̀ sílẹ̀ díẹ̀díẹ̀.
-- Lẹ́yìn NU5 (ààrin ọdún 2022), ìṣọ̀kan àwọn ẹ̀rí ìyípadà di ohun tó ṣeé ṣe, ọ̀pọ̀lọpọ̀ àtúnṣe ìpamọ́ sì wá pẹ̀lú rẹ̀ — pàápàá jùlọ ìfìhàn 'Ìgbésẹ̀' tí ó rọ́pò àwọn ohun tí a fi sínú/àwọn ohun tí ó jáde, èyí tí ó dín iye metadata ìṣòwò kù.
-- Yíyọ àwọn ètò ìgbẹ́kẹ̀lé kúrò nínú ewu ètò kan tí ìbá ti jẹ́ pé a gbọ́dọ̀ tún ṣe fún gbogbo ìgbéga ìlànà pàtàkì.
+- Púùlù Tí a dáàbò bò Orchard, tí a mú ṣiṣẹ́ pẹ̀lú NU5, ni ìmúṣẹ ètò proof tuntun yìí lórí nẹ́tíwọ́ọ̀kì Zcash. Apẹrẹ turnstile kan náà tí a lò láàárín Sprout àti Sapling ló ń ṣọ́ ọ, pẹ̀lú èrò láti yọ àwọn Púùlù Tí a dáàbò bò àtijọ́ kúrò díẹ̀díẹ̀.
+- Lẹ́yìn NU5 (àárín ọdún 2022), ó ṣeé ṣe láti so proof àtúnṣe pọ̀ mọ́ ètò náà, àwọn àfikún Àṣírí mélòó kan sì wá pẹ̀lú rẹ̀ — pàtàkì jù lọ ni ìmúlẹ̀ “Actions” dípò àwọn ohun èlò àbáwọlé/àbájáde, èyí tó dín iye metadata Ìṣípò Owó kù.
+- Yíyọ trusted setup kúrò ń mú ewu ètò tó lè tún ṣẹlẹ̀ ní gbogbo ìgbéga protocol pàtàkì kúrò.
 
-**Fun awọn onimu ati awọn oniṣẹ**
+**Fún àwọn tó ní owó àti àwọn tó ń ṣiṣẹ́ nẹ́tíwọ́ọ̀kì**
 
-- Àkójọpọ̀ ẹ̀rí ìṣàtúnṣe ní agbára láti fún ìṣírò àìlópin ní ìwọ̀n àìlópin, ṣíṣẹ̀dá àwọn ètò tí a lè ṣàyẹ̀wò, àti mímú agbára Layer 1 sunwọ̀n síi fún àwọn olùṣiṣẹ́ ní gbogbo node — tí ó bá àwọn ìfàgùn bíi Zcash Shielded Assets àti àwọn àwòrán ìgbà pípẹ́ Zcash's mu.
+- Àkópọ̀ proof àtúnṣe lè díwọ̀n iye ìṣirò tí kò ní ààlà, ṣẹ̀dá àwọn ètò pínpín tó ṣeé ṣàyẹ̀wò, àti mú agbára Layer 1 sunwọ̀n sí i fún àwọn olùṣiṣẹ́ Nódù Kíkún — èyí ṣe pàtàkì fún àwọn àfikún bíi Shielded Assets Zcash àti àwọn ètò ìgbà pípẹ́ ti Zcash.
 
 ---
 
-## Àwọn Àṣìṣe Tó Wọ́pọ̀
+## Àṣìṣe Tó Wọ́pọ̀
 
-| Ìgbàgbọ́ gbogbogbò | Kí ni ó jẹ́ gan-an? |
+| Ìgbàgbọ́ tí ó wọ́pọ̀ | Ohun tó jẹ́ òtítọ́ |
 | --- | --- |
-| "Halo jẹ́ àtúnṣe ọjọ́ iwájú tí Zcash ń dúró dè." | Orchard, ti o wa laaye lori mainnet lati NU5 (2022), ti n ṣiṣẹ tẹlẹ lori Halo 2. |
-| "Ko si eto ti a gbẹkẹle tumọ si pe ko si awọn paramita rara." | Halo ṣì ń lo àwọn pàrámítà tí a ṣètò; ìyàtọ̀ náà ni pé wọn kò ní egbin olóró kankan, wọ́n sì lè ṣẹ̀dá àti ṣe àtúnṣe láìsí àwọn olùkópa nínú ayẹyẹ náà tí wọ́n gbọ́dọ̀ gbẹ́kẹ̀lé. |
-| "Halo 2 àti ìwé Halo jẹ́ ohun kan náà." | Àwọn [iwe](https://eprint.iacr.org/2019/1021.pdf) ṣàlàyé ètò ìfọwọ́sowọ́pọ̀ onípele-pupọ àti ìṣàtúnṣe àfikún; Halo 2 ni ìṣelọ́pọ́ Rust pẹ̀lú ètò ìkójọpọ̀ àti ìṣirò PLONKish. |
-| "Recursion n ran lọwọ nikan pẹlu iṣipopada iṣeduro bulọọki." | Recursion tún ń so ìṣírò ìpele ìṣiṣẹ́ pọ̀ — wo àwọn ẹ̀rí Filecoin's nípa àkókò spacetime/replication àti iṣẹ́ VDF fún Ethereum. |
+| “Halo jẹ́ ìgbéga ọjọ́ iwájú tí Zcash ń dúró de.” | Orchard, tó ti ń ṣiṣẹ́ lórí mainnet láti NU5 (2022), ti ń ṣiṣẹ́ lórí Halo 2. |
+| “Bí kò bá sí trusted setup, kò sí pàrámítà kankan.” | Halo ṣì ń lo àwọn pàrámítà gbogbogbòò. Wọn kò nílò ayẹyẹ tí àwọn olùkópa ti gbọ́dọ̀ ṣeé gbẹ́kẹ̀ lé pé wọn yóò pa ohun èlò setup àṣírí run. |
+| “Halo 2 àti ìwé Halo jẹ́ ohun kan náà.” | Ìwé [](https://eprint.iacr.org/2019/1021.pdf) ṣàlàyé ètò ìfọwọ́sí polynomial àti ìpínná iye ìṣirò tí a tún lò; Halo 2 ni ìmúṣẹ Rust fún lílò gidi, tó ní ètò àkójọ àti ìṣètò ìṣirò PLONKish. |
+| “Àtúnṣe ń ran ìmúgbòòrò ìmúdájú Búlọ́ọ̀kù lọ́wọ́ nìkan.” | Àtúnṣe tún ń díwọ̀n ìṣirò ní ìpele àpùlikéṣọ̀nù — wo proof ààyè-àkókò/ẹ̀dà ti Filecoin àti iṣẹ́ VDF fún Ethereum. |
 
 ---
 
-## Àwọn ojú ìwé tó jọra
+## Àwọn Ojúewé Tó Jọmọ́
 
-- [zk-SNARKs](/zcash-tech/zk-snarks) — ẹ̀ka ìmọ̀-ẹ̀rọ gbogbogbò Halo jẹ́ ti
+- [zk-SNARKs](/zcash-tech/zk-snarks) — ẹ̀ka ìmọ̀ ẹ̀rọ gbogbogbòò tí Halo jẹ́ ara rẹ̀
 - [Halo (ìwé ìwádìí)](https://eprint.iacr.org/2019/1021.pdf) — ìtẹ̀jáde àtilẹ̀wá
-- [Ironwood](/zcash-tech/ironwood) àti [Ìyípadà náà](/zcash-tech/the-turnstile) — bí àwọn adágún adágún tí a dáàbò bo ṣe ń ṣí lọ nígbà tí àwọn àgbàlagbà bá fẹ̀yìntì
-- [Àwọn Ohun Ìní tí a fi ààbò Zcash ṣe](/zcash-tech/zcash-shielded-assets) — itẹsiwaju kan ti o ni anfani lati awọn ẹri loorekoore
-- [Kún Node Àmì Zebra](/zcash-tech/zebra-full-node) — imuse node ti o jẹrisi awọn ẹri lori pq
+- [Ironwood](/zcash-tech/ironwood) àti [The Turnstile](/zcash-tech/the-turnstile) — bí àwọn Púùlù Tí a dáàbò bò ṣe ń ṣí lọ sí omíràn nígbà tí a ń yọ àwọn àtijọ́ kúrò
+- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — àfikún kan tó jàǹfààní láti inú proof àtúnṣe
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — ìmúṣẹ nódù tó ń fìdí proof lórí chain múlẹ̀
 
 ## Ẹ̀kọ́ Síwájú
 
-- [Ifihan si ZKP ati Halo 2 - Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
-- [Halo 2 pẹ̀lú Daira & Str4d — ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
-- [Bulọọgi alaye imọ-ẹrọ](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
-- [Ifihan Agbegbe Halo 2 — Ying Tong @ Zcon3](https://www.youtube.com/watch?v=JJi2TT2Ahp0)
+- [Ìfihàn sí ZKP àti Halo 2 — Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
+- [Halo 2 pẹ̀lú Daira àti Str4d — ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
+- [Àlàyé ìmọ̀ ẹ̀rọ lórí blog](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
+- [Halo 2 Ìfihàn Àwùjọ — Ying Tong @ Zcon3](https://www.youtube.com/watch?v=JJi2TT2Ahp0)
 
-**Ìwé àkọsílẹ̀**
+**Ìwé Àkọsílẹ̀**
 
-- [Awọn orisun Halo 2](https://github.com/mhchia/awesome-halo2)
-- [Àwọn ìwé Halo 2](https://zcash.github.io/halo2/)
+- [Halo 2 àwọn ohun èlò](https://github.com/mhchia/awesome-halo2)
+- [Halo 2 àwọn ìwé ìtọ́sọ́nà](https://zcash.github.io/halo2/)
 - [Halo 2 GitHub](https://github.com/zcash/halo2)

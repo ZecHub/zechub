@@ -13,6 +13,8 @@ Zingo Lab Cyan ń ṣiṣẹ́ gẹ́gẹ́ bí Dabobo DAO. A máa ń kó owó w
 
 Ọ̀kan lára àwọn ohun pàtàkì ti Zingo! ni agbára rẹ̀ láti lo pápá Memo láti fúnni ní òye tó ṣeyebíye nípa àwọn ìṣòwò rẹ.
 
+Zingo 3.0 fún ẹ̀rọ alágbèéká (Oṣù Kẹwàá 31, 2026) ṣe àtìlẹ́yìn fún NU7, ó sì fi àwọn swap cross-chain tí a ṣe sínú rẹ̀ kún un nípasẹ̀ SwapKit. Ohun èlò PC ti ní àwọn swap SwapKit láti ìgbà ẹ̀dà 2.0.26, ó sì ti ń ṣe àtìlẹ́yìn fún NU7 Mainnet láti 2.0.27.
+
 Zingo! wà fún àwọn ẹ̀rọ alágbèéká àti àwọn kọ̀ǹpútà alágbèéká. O máa rí gbogbo àwọn ìgbàsílẹ̀ rẹ [Nibi](https://zingolabs.org/)
 
 ### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
