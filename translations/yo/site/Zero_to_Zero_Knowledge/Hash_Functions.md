@@ -77,8 +77,8 @@ Nínú àwọn adágún Zcash **Sapling** àti **Orchard** tí wọ́n ní ààb
 
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
-#### 5. Equihash (Zcash)
-**Equihash** ni algoridimu hashing tí a lò nínú wíwakùsà Zcash. Àwọn nẹ́tíwọ́ọ̀kì bíi Komodo & Horizen tún ń lò ó.
+#### 5. Equihash (Zcash Mining)
+**Equihash** ni algoridimu hashing tí a lò nínú mining Zcash. Àwọn Nẹ́tíwọ́ọ̀kì bíi Komodo & Horizen tún ń lò ó. Wo [Equihash](/zcash-tech/equihash) láti mọ bí àlọ́ náà ṣe ń ṣiṣẹ́ àti bí Zcash ṣe ń lò ó.
 
 **Equihash: Ẹ̀rí Iṣẹ́ Àìdọ́gba Tí Ó Dá Lórí Ìṣòro Ọjọ́ Ìbí Gbogbogbò** (Biryukov àti Khovratovich): https://eprint.iacr.org/2015/946
 

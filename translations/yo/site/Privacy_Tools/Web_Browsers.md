@@ -7,7 +7,7 @@
 
 1. **Brave:** Ọ̀kan lára àwọn aṣàwákiri tó gbajúmọ̀ jùlọ àti tó ní ààbò jùlọ lórí ọjà lónìí. Ó ń dí àwọn ìpolówó àti àwọn olùtọpa ìpamọ́ tí ó lè fa ìpamọ́. Ó ń dí ìpamọ́ data ẹni-kẹta. 
 
-2. **Mulvad:** Ẹ̀rọ lilọ kiri ayelujara kan tí ó da lórí ìpamọ́ ni a ṣe ní ìfọwọ́sowọ́pọ̀ láàárín Mullvad VPN àti Tor Project. A ṣe é láti dín ìtọ́pinpin àti ìtẹ̀lé ìka kù
+2. **Mullvad:** Ẹ̀rọ aṣàwákiri wẹ́ẹ̀bù tí ó dojúkọ Àṣírí (privacy) ni a ṣe ní ìfọwọ́sowọ́pọ̀ láàárín Mullvad VPN àti Tor Project. A ṣe é láti dín ìtọpinpin àti ìdámọ̀ ìka kù
 
 3. **Tor:** Ẹ̀rọ aṣàwákiri yìí ń dí àwọn afikún bíi Flash, RealPlayer, QuickTime, àti àwọn mìíràn: a lè lò wọ́n láti fi àdírẹ́sì IP rẹ hàn. A kò gbà ọ́ nímọ̀ràn láti fi àwọn afikún tàbí afikún sínú ẹ̀rọ aṣàwákiri Tor
 
