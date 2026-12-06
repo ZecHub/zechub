@@ -63,7 +63,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 36 | navigation.usingZcash.useCasesSubmenu.privateCommunityTreasury | Private Community Treasury | Ìkáwọ́ Ìpínlẹ̀ Àdáni | Ìṣúra Àwùjọ Ìkọ̀kọ̀ | "Ìkáwọ́ Ìpínlẹ̀ Àdáni" means "Self-Custody" (also "Sovereign Control", "Private Custody", or "Personal Custody") in English which doesn't really aligns with the description here. It's best we go with "Ìṣúra Àwùjọ Ìkọ̀kọ̀" |
 | 37 | navigation.usingZcash.useCasesSubmenu.donations | Donations | Àwọn Ẹ̀bùn | Àwọn Ìtọrẹ | "Àwọn Ẹ̀bùn" means gifts while "Àwọn Ìtọrẹ" means donation |
 | 38 | navigation.usingZcash.useCasesSubmenu.sendMoneyPrivately | Send Money Privately | Fi Owó Ránṣẹ́ Láìsí Ẹnì Kan Tó Mọ | Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀ | Both statements are both correct but it's preferable to go with the one with lesser word usage which makes "Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀" more preferrable |
-| 39 | navigation.zcashCommunity.label | Ecosystem | Àwọn ohun abẹ̀mí | Ètò Àyíká | Steward 12-05: aligned with menuLabels row (Ètò Àyíká). | Header bar: keep it short | Àwọn ohun abẹ̀mí" literally means "Living Things" |
+| 39 | navigation.zcashCommunity.label | Ecosystem | Àwọn ohun abẹ̀mí | Ètò Àyíká | Steward 12-05: aligned with menuLabels row (Ètò Àyíká).; Header bar: keep it short; Àwọn ohun abẹ̀mí" literally means "Living Things" |
 | 40 | navigation.zcashCommunity.communityBlogs | Community Blogs | Àwọn Ìkànnì Àwùjọ | Àwọn Búlọ́ọ̀gì Àwùjọ | It's best we adopt loanword for "Blog" as " Búlọ́ọ̀gì" which makes it better fit for the translation. |
 | 41 | navigation.zcashCommunity.communityLinks | Community Links | Àwọn Ìjápọ̀ Àjọ | Àwọn Ìjápọ̀ Àwùjọ | It's "Àwùjọ" and not "Àjọ" because "Àjọ" means "svaings/thrift" while "Àwùjọ" means "community" |
 | 42 | navigation.zcashCommunity.communityForum | Community Forum | Àjọ Ìparapọ̀ | Pẹpẹ Ìjíròrò Àwùjọ | "Àjọ Ìparapọ̀" means Union/ Coalition / Alliance which is completely different from what is required here. As for the word "Pẹpẹ Ìjíròrò Àwùjọ" it simply means "Community Discussion Forum" which is still more in accordance with what we need. |
@@ -73,7 +73,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 46 | navigation.zcashCommunity.ecosystemSecurity | Zcash Ecosystem Security | Ààbò Ìpínlẹ̀ Ọ̀rọ̀-ayé Zcash | Ààbò Ètò Àyíká Zcash | "Ààbò Ètò Àyíká Zcash" is more preferable |
 | 47 | navigation.zcashCommunity.cypherpunkZeroNFT | Cypherpunk Zero NFT | Cypherpunk Zero NFT | keep English | Keep English |
 | 48 | navigation.zcashCommunity.zconArchive | Zcon Archive | Àpamọ́ Zcon | Àká Ìpamọ́ Zcon | "Àká Ìpamọ́ Zcon" is still more preferable |
-| 49 | navigation.organizations.label | Organizations | Àwọn àjọ | Àwọn àjọ | Header bar: keep it short \| "Àwọn Àjọ" is okay to use here |
+| 49 | navigation.organizations.label | Organizations | Àwọn àjọ | Àwọn Àjọ | Header bar: keep it short; "Àwọn Àjọ" is okay to use here; Steward: matched menuLabels spelling. |
 | 50 | navigation.organizations.brand | Brand | Àmì ọ̀pá | Bíráńdì | It's preferable to use the loanword. |
 | 51 | navigation.organizations.coinholderDirectedRetroactiveGrants | CoinHolder Directed Retroactive Grants | Awọn Ẹbun Ipadà Sẹ́yìn tí CoinHolder Darí | Àwọn Owó Ìtìlẹ́yìn Àtẹ̀yìnwá Tí Àwọn Olùní Owó Kírípítò Ṣàkóso | "Àwọn Owó Ìtìlẹ́yìn Àtẹ̀yìnwá Tí Àwọn Olùní Owó Kírípítò Ṣàkóso" is still preferable |
 | 52 | navigation.guidesSubmenu.zgoPaymentProcessor | Zgo Payment Processor | Olùṣiṣẹ́ Ìsanwó Zgo | Olùṣètò Ìsanwó Zgo | "Olùṣètò Ìsanwó Zgo" is more preferable but "keep English' if " Zgo Payment Processor" is the company/organization name. |
@@ -186,10 +186,10 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 81 | menuLabels.Use Zcash | Use Zcash | Lo Zcash | Lo Zcash | Okay [returned sheet 12-05] |
 | 82 | menuLabels.Block Explorers | Block Explorers | Awọn Aṣàwákiri Bulọọki | Àwọn Aṣàwárí Búlọ́ọ̀kù | okay [returned sheet 12-05] |
 | 83 | menuLabels.Ecosystem | Ecosystem | Eto ilolupo | Ètò Àyíká | Okay [returned sheet 12-05] |
-| 84 | menuLabels.Raspberry Pi Zcashd Node | Raspberry Pi Zcashd Node | Noodu Raspberry Pi Zcashd | Nódù Raspberry Pi Zcashd | Steward 12-05: aligned with navigation row (Nódù loanword, reviewer's own rule). | Keep English [returned sheet 12-05] |
-| 85 | menuLabels.Raspberry Pi Zebra Node | Raspberry Pi Zebra Node | Noodu Zebra Raspberry Pi | Nódù Raspberry Pi Zebra | Steward 12-05: aligned with navigation row (Nódù loanword, reviewer's own rule). | Keep English [returned sheet 12-05] |
+| 84 | menuLabels.Raspberry Pi Zcashd Node | Raspberry Pi Zcashd Node | Noodu Raspberry Pi Zcashd | Nódù Raspberry Pi Zcashd | Steward 12-05: aligned with navigation row (Nódù loanword, reviewer's own rule).; Keep English [returned sheet 12-05] |
+| 85 | menuLabels.Raspberry Pi Zebra Node | Raspberry Pi Zebra Node | Noodu Zebra Raspberry Pi | Nódù Raspberry Pi Zebra | Steward 12-05: aligned with navigation row (Nódù loanword, reviewer's own rule).; Keep English [returned sheet 12-05] |
 | 86 | menuLabels.Zero Knowledge vs Decoy Systems | Zero Knowledge vs Decoy Systems | Ìmọ̀ Odo vs Àwọn Ètò Ẹ̀tàn | Zero Knowledge vs Decoy Systems | Keep English [returned sheet 12-05] |
-| 87 | menuLabels.Organizations | Organizations | Àwọn àjọ | Àwọn Àjọ | Steward 12-05: spacing aligned with navigation row. | ok [returned sheet 12-05] |
+| 87 | menuLabels.Organizations | Organizations | Àwọn àjọ | Àwọn Àjọ | Steward 12-05: spacing aligned with navigation row.; ok [returned sheet 12-05] |
 | 88 | menuLabels.Zallet Quick Reference Guide | Zallet Quick Reference Guide | Zallet Quick Reference Guide | Ìtọ́sọ́nà Ìtọ́kasí Kíákíá fún Zallet | ok [returned sheet 12-05] |
 | 89 | menuLabels.Spend Zcash | Spend Zcash | Na Zcash lọwọ | Ná Zcash | ok [returned sheet 12-05] |
 | 90 | menuLabels.Places to Spend ZEC | Places to Spend ZEC | Àwọn ibi láti ná ZEC | Àwọn Ibi Tí O Lè Ná ZEC | ok [returned sheet 12-05] |
@@ -201,9 +201,9 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 96 | menuLabels.Viewing Key Transaction Export | Viewing Key Transaction Export | Gbigbejade Iṣowo Viewing Key | Gbigbé Àkọsílẹ̀ Àwọn Ìdúnàádúrà Jáde nípa Lílo Kọ́kọ́rọ́ Ìwòran | ok [returned sheet 12-05] |
 | 97 | menuLabels.Brave Wallet Guide | Brave Wallet Guide | Ìtọ́sọ́nà Brave Wallet | Ìtọ́sọ́nà fún Lílo Brave Wallet | ok [returned sheet 12-05] |
 | 98 | menuLabels.Akash Network Zcashd | Akash Network Zcashd | Nẹtiwọki Akash Zcashd | Akash Network Zcashd | Keep English [returned sheet 12-05] |
-| 99 | menuLabels.CoinHolder Directed Retroactive Grants | CoinHolder Directed Retroactive Grants | Awọn Ẹbun Ipadà Sẹ́yìn tí CoinHolder Darí | Àwọn Owó Ìtìlẹ́yìn Àtẹ̀yìnwá Tí Àwọn Olùní Owó Kírípítò Ṣàkóso | Steward 12-05: spacing aligned with navigation row. | ok [returned sheet 12-05] |
+| 99 | menuLabels.CoinHolder Directed Retroactive Grants | CoinHolder Directed Retroactive Grants | Awọn Ẹbun Ipadà Sẹ́yìn tí CoinHolder Darí | Àwọn Owó Ìtìlẹ́yìn Àtẹ̀yìnwá Tí Àwọn Olùní Owó Kírípítò Ṣàkóso | Steward 12-05: spacing aligned with navigation row.; ok [returned sheet 12-05] |
 | 100 | menuLabels.Browse all Use Zcash | Browse all Use Zcash | Browse all Use Zcash | Ṣàwárí GbogboỌ̀nà Láti Lo Zcash | ok [returned sheet 12-05] |
-| 101 | menuLabels.More orgs | More orgs | More orgs | Àwọn ÀjọMíràn | ok [returned sheet 12-05] |
+| 101 | menuLabels.More orgs | More orgs | More orgs | Àwọn Àjọ Míràn | ok [returned sheet 12-05]; Steward: restored spacing from returned-sheet render. |
 | 102 | menuLabels.Browse all Guides | Browse all Guides | Browse all Guides | Ṣàwárí Gbogbo Àwọn Ìtọ́sọ́nà | ok [returned sheet 12-05] |
 | 103 | menuLabels.Data | Data | Data | Data | Keep english [returned sheet 12-05] |
 | 104 | menuLabels.Network | Network | Network | Nẹ́tíwọ́ọ̀kì | ok [returned sheet 12-05] |
