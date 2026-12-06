@@ -40357,14 +40357,6 @@
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Using_Zcash/Zcash_Mining_Pools.md": {
-      "src": "sha256:665920e0717520c93d267afd0efad10da6a879fb050ae60a8f3def52fb08fa1c",
-      "src_commit": "2781262b8b0821e6e353cc4657c308945762a358",
-      "engine": "nllb",
-      "mode": "full",
-      "tool": "nllb-200-3.3B+linkrepoint+gloss-restore+termrepair+linkrepair",
-      "edited": false
-    },
     "Using_Zcash/Zecmap.md": {
       "src": "sha256:d35824d8db5365a54047c834037fd0879582446f561f6fbe88157307bbe02d22",
       "src_commit": "6bf61545802a69166d802910b29e73604c2d0ef5",
@@ -40539,14 +40531,6 @@
       "engine": "nllb",
       "mode": "full",
       "tool": "nllb-200-3.3B+brand-restore+jsx-restore+prose-retranslate",
-      "edited": false
-    },
-    "Zcash_Community/Zcash_Global_Ambassadors.md": {
-      "src": "sha256:829c5065cf94cd4c43b9dae0d8de9ed68b90d53c036a2b066a92ddb349609099",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -40742,10 +40726,10 @@
       "edited": false
     },
     "Zcash_Tech/Full_Nodes.md": {
-      "src": "sha256:e72f7615ddd8b4814907d208f9b2185757a9f101e2c0bfadaeb4df15dee81cf9",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
-      "engine": "gt",
-      "mode": "full",
+      "src": "sha256:54b1e6adcda444c6653f3cb1c98c6e6507dbabe2f1bad45c04b835621914b64d",
+      "src_commit": "fbe0efd67a550e9043de23e3f52f76512647a887",
+      "engine": "llm",
+      "mode": "diff",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -41717,28 +41701,60 @@
       "tool": "nllb-200-3.3B",
       "edited": false
     },
-    "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:e36cd5ee5fe3dc538ac600e9c568f7ccc0abea79a0614cc06938b9fd83e3262d",
-      "src_commit": "1fb7c9979e868c00cb5bc2268e3814a6dc4abb98",
-      "engine": "gt",
+    "guides/Zenith_Installation.md": {
+      "src": "sha256:adefa035df069abcb35f9b8b081e9a77fdb86b14ef5a8c1af7bf930d213aa980",
+      "src_commit": "fbe0efd67a550e9043de23e3f52f76512647a887",
+      "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Using_Zcash/Centralized_Swaps.md": {
+      "src": "sha256:7195ba9ed2ab751903bd3cac5361f96dd90f30039fa7417e796c0e71cddcbfa4",
+      "src_commit": "fbe0efd67a550e9043de23e3f52f76512647a887",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
-      "src": "sha256:7b4f2913bec4611d782fe369ce64287a97d2961882741d04d38b6931a6e531d1",
-      "src_commit": "68450941240e759b6bf6dd82c0a7f9da5f948e43",
-      "engine": "gt",
+      "src": "sha256:a49d2475e3b5f51e1ca4918120bf0501f093f236f0e35848dbcfcbe3819dcf68",
+      "src_commit": "fbe0efd67a550e9043de23e3f52f76512647a887",
+      "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "guides/Zenith_Installation.md": {
-      "src": "sha256:b8ce5a333e1bbeb218af13f80941b366a0bee4172f8be2235d4591d7257586c0",
-      "src_commit": "fd0376b581bd0ee289bbb635db12a73197ace6a7",
-      "engine": "gt",
+    "Zcash_Community/Zcash_Global_Ambassadors.md": {
+      "src": "sha256:74cd00acb8f28e7f453ecd35da7b188597d228bfd98865cc8648a56923bdcc3b",
+      "src_commit": "fbe0efd67a550e9043de23e3f52f76512647a887",
+      "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Tech/Lightwallet_Nodes.md": {
+      "src": "sha256:7a72b2e1fedcd1c5073475a7f9fb5b03d420a57ab781c1ef4f8f962397171931",
+      "src_commit": "fbe0efd67a550e9043de23e3f52f76512647a887",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Tech/Equihash.md": {
+      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
+      "src_commit": "0e52ec13c091a4d9e0b4edd35e72c57e3e50a3d8",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-sol+handfix",
+      "edited": false
+    },
+    "Using_Zcash/Zcash_Mining_Pools.md": {
+      "src": "sha256:ebab99675dab70888cccf135f7185a2aca3b8711090d1c99e9b207d286c330da",
+      "src_commit": "0e52ec13c091a4d9e0b4edd35e72c57e3e50a3d8",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-sol",
       "edited": false
     }
   },
