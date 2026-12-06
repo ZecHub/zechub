@@ -87,7 +87,7 @@
 | 术语 | 定义 |
 |------|-----------|
 | Index | CoinDesk 的 ZCX 指数代表 Zcash 的实时美元等值现货汇率。[价格指数](https://www.coindesk.com/indices/zcx/) |
-| Integrations | 你可以通过多个第三方服务商接受 Zcash 支付。[支付处理商](https://z.cash/zcash-for-business/) |
+| Integrations | 你可以通过多个第三方服务商接受 Zcash 支付。[支付处理商](/using-zcash/payment-processors) |
 | Interactive Proof System | 一种抽象机器，将计算建模为证明者和验证者两方之间的信息交换。 |
 | Investment | 希望获得 Zcash 敞口的机构投资者或家族办公室可选择多种金融方案。[完整列表](https://z.cash/investors/) |
 | Ironwood | 网络升级 NU6.3，自 2026 年 7 月 28 日起在主网上线，始于区块 3,428,143。Ironwood 引入了基于已修正 Orchard 电路的新屏蔽 pool，并封存原始 Orchard pool，使任何人都能核查流通供应量是否真实。其共识规则详见 [ZIP 258](https://zips.z.cash/zip-0258)。[Ironwood](/zcash-tech/ironwood) |

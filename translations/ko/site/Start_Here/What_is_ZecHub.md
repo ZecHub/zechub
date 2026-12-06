@@ -6,7 +6,7 @@
 # ZecHub란 무엇인가요?
 ---
 
-ZecHub는 Zcash을 위한 탈중앙화 교육 허브입니다. [ZecHub](http://zechub.xyz)의 목표는 커뮤니티 구성원들이 Zcash 생태계를 뒷받침하는 콘텐츠를 함께 만들고, 검증하고, 홍보할 수 있는 교육 플랫폼을 제공하는 것입니다. 이를 위해 몇 가지 방식을 활용합니다.
+ZecHub는 Zcash을 위한 탈중앙화 교육 허브입니다. [ZecHub](https://zechub.wiki)의 목표는 커뮤니티 구성원들이 Zcash 생태계를 뒷받침하는 콘텐츠를 함께 만들고, 검증하고, 홍보할 수 있는 교육 플랫폼을 제공하는 것입니다. 이를 위해 몇 가지 방식을 활용합니다.
 
 1. [튜토리얼](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [위키 문서](https://zechub.wiki/)

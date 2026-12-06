@@ -130,7 +130,7 @@ grpcurl -plaintext -d '{}' 127.0.0.1:19067 cash.z.wallet.sdk.rpc.CompactTxStream
 
 * Αποθετήριο GitHub του [Zinder](https://github.com/ZcashFoundation/zinder)
 * Εκδόσεις [Zinder](https://github.com/ZcashFoundation/zinder/releases) και αρχείο αλλαγών [](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* Τι είναι και τι δεν είναι το [Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* Οδηγοί λειτουργίας [Ανάπτυξη σε VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) και [εικόνα εξυπηρέτησης πορτοφολιών](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Πώς λειτουργεί το Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Ανάπτυξη Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) και [ανάπτυξη σε VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Τελευταία ενημέρωση:** Νοέμβριος 2026

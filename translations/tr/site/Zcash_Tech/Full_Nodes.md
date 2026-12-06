@@ -137,6 +137,7 @@ Bunun ek bir avantajı, diğer kullanıcıların düğümünüze özel olarak .o
 - [Hafif Cüzdan Düğümleri](/zcash-tech/lightwallet-nodes) - hafif cüzdanların sorguladığı sunucular
 - [Zaino](/zcash-tech/zaino) - hafif cüzdanlara hizmet veren Rust dizinleyicisi
 - [Zinder](/zcash-tech/zinder) - Zcash Foundation'in Zebra ve Zakura için alfa dizinleyicisi
+- [NixOS'ta Zcash Hizmetlerini Çalıştırma](/guides/zcash-nixos) - zcash.nix ile korumalı alana alınmış NixOS hizmetleri olarak Zebra, Zakura ve dizinleyiciler
 - [Zcash Cüzdan Eşitleme](/zcash-tech/zcash-wallet-syncing) - eşitlemenin neden bu şekilde çalıştığı
 
 ## Daha Fazla Bilgi

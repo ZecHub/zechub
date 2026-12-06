@@ -190,6 +190,12 @@ Jika model mereka berhasil, Zcash Labs dapat menjadi contoh bagaimana sebuah org
 
 ---
 
+## Alat Developer
+
+Zcash Labs juga menerbitkan alat developer open-source di **[GitHub](https://github.com/zcashlabs)**. Ini mencakup **zcash.js**, sebuah SDK TypeScript/JavaScript (lihat [ZcashPanduan Developer JS](/guides/zcash-js)); **Thus Spoke Zakura**, lingkungan Regtest sekali pakai dengan node, server dompet ringan, dashboard, dan faucet (lihat [Thus Spoke Zakura di Akash](/guides/thus-spoke-zakura-akash)); serta **zcash-skills**, sekumpulan keterampilan agen yang memberi agen coding AI pengetahuan terkini tentang protokol, pustaka, dan alat Zcash (lihat [ZcashKeterampilan Agen](/guides/zcash-agent-skills)).
+
+---
+
 ## Petunjuk Pengembangan
 
 Saat organisasi ini diperkenalkan kepada publik, Zcash Labs menyatakan bahwa terdapat proyek dan integrasi tambahan yang sedang dikerjakan namun belum diumumkan. Informasi mengenai pekerjaan ini direncanakan untuk dirilis secara bertahap saat setiap proyek siap untuk diperkenalkan.

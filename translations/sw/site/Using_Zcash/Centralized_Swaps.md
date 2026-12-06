@@ -141,3 +141,12 @@ ___
 
 - Tovuti: https://leodex.io/
 - Maelezo: Ubadilishaji cross-chain bila akaunti na bila KYC. Tuma BTC, ETH na zaidi kutoka pochi yoyote, soko la kubadilishana sarafu, au hifadhi baridi hadi anwani ya amana ya matumizi mara moja na upokee ZEC — hakuna muunganisho wa pochi unaohitajika.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Tovuti: https://ghostswap.io/zcash-exchange/
+- Maelezo: Badilisha ZEC kwa kutumia sarafu 1,600+, zikiwemo BTC, ETH, USDT na XMR. Huhitaji akaunti, barua pepe au kupakia kitambulisho ili kuanzisha ubadilishaji, na sarafu huenda moja kwa moja kwenye pochi yako binafsi. Kioo cha onion cha Tor kinapatikana.

@@ -1,7 +1,8 @@
 # Hardened Zebra ɣaɣla dzesi ŋɔŋlɔ blibo
 
 - Ɗe ame si mekpɔ dɔwɔwɔ ŋusẽ o kple kernel-level systemd sandboxing (nɔnɔƒe ɖeɖe ka ene kple Docker).  
-- RPC le localhost ko dzi, eye wòtsɔ secure cookie auth (default kple Recommended) wòwɔa dɔ.  
+- RPC le localhost ko dzi, eye wòtsɔ secure cookie auth (default kple recommended) wòwɔa dɔ.  
+- Le NixOS dzi, [zcash.nix](/guides/zcash-nixos) ɖoa `zebrad` service si wowɔ sandbox na aleke wòle lae to ɖoɖowɔwɔ fli aɖewo dzi.
 
 
 ---

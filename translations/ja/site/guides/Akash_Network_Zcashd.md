@@ -24,7 +24,7 @@ zcashd Zcash フルノード（Electric Coin Co 実装）を [Akash Console](htt
 
 ## デプロイするもの
 
-以下を行うフル zcashd ノードです。
+当初、このガイドでは以下を行う zcashd ノードをデプロイしていました（これは現在機能しません。冒頭のお知らせをご覧ください）。
 
 -> Zcash ブロックチェーン（Blockchain）全体を同期します（メインネットでは350GB以上、テストネットでは約40GB）
 
@@ -46,7 +46,7 @@ zcashd Zcash フルノード（Electric Coin Co 実装）を [Akash Console](htt
 
 -> zcashd のウォレット（Wallet）は [Zallet](/using-zcash/zallet-quick-reference-guide) に置き換えられています
 
--> ウォレット機能または特定の RPC API が必要な場合は、zcashd を使用してください
+-> ウォレット機能には[Zallet](/using-zcash/zallet-quick-reference-guide)を使用し、ノード RPC には[Zebra](/guides/akash-network-zebra)を使用してください。新しいzcashdノードはデプロイしないでください
 
 
 ### **重要: Akash におけるポートマッピング**

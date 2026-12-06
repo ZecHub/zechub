@@ -1,901 +1,280 @@
-# BTCPay Server na nkwado Zcash: Nduzi zuru ezu maka ntinye na njikọta
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/BTCPayServer_Zcash_Plugin.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
+</a>
 
-BTCPay Server na-enye azụmahịa n'ịntanetị ohere ịnakwere Kwụọ ụhwọ cryptocurrency ozugbo, na-enweghị ndị etiti ma ọ bụ ndị na-elekọta ego. Nduzi a na-akọwa usoro zuru ezu iji hazie BTCPay Server na nkwado ala maka Kwụọ ụhwọ nke e chebere echebe Zcash.
+# BTCPay Server nwere nkwado Zcash: Nduzi zuru ezu maka ntinye na njikọta
 
-> Akwụkwọ a lekwasịrị anya na ijikọta Zcash n'ime instance BTCPay Server gị.  
-> Ọ na-akwado ma nhazi **full node (Zebra)** na nke dabere na **lightwalletd**.
+BTCPay Server na-enye onye ahịa ohere ịmepụta akwụkwọ ọnụahịa ma nabata ZEC ozugbo n'ime e-akpa ego [wallet] ha na-achịkwa. Plugin Zcash na-ejikọta ụlọ ahịa ọ bụla na akaụntụ nnata dị iche site na viewing key, ka sava ịkwụ ụgwọ nwee ike ịchọpụta Kwụọ ụhwọ [payment] na-enweghị ijide igodo ndị a chọrọ iji mefuo ha.
 
----
+Nduzi a na-ekpuchi **plugin Zcash 2.0.0**, ewepụtara na **30 Nọvemba 2026**, yana ntinye Docker gọọmentị. Ụdị 2.0 na-agbakwunye e-akpa ego ọtụtụ ụlọ ahịa, backend Zkool GraphQL, na ọkwa mempool. Ụdị BTCPay Server kacha nta ekwupụtara ya bụ **2.3.7**. Lee [ndetu mwepụta](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0) na [ihe plugin chọrọ](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/ZCashPlugin.cs).
 
-## Tebụl ọdịnaya
+> Ị na-anabatala ZEC site na plugin ochie? Gụọ [Ịkwalite ụlọ ahịa dị adị](#upgrading-an-existing-store) tupu ịgbanwe plugin ma ọ bụ ọrụ e-akpa ego. Agbanweghị e-akpa ego zuru ụwa ọnụ ochie ahụ ozugbo ka ọ bụrụ e-akpa ego ụlọ ahịa nọọrọ onwe ha.
 
-- [Gịnị mere a ga-eji BTCPay Server na Zcash](#why-use-btcpay-server-with-zcash)
-- [Otu BTCPay Server si arụ ọrụ](#how-btcpay-server-works)
-- [Ebee ka e debe ego? Ònye na-achịkwa mkpịsị igodo nzuzo?](#where-are-funds-stored-who-controls-the-private-keys)
-- [Otu esi ahazi BTCPay Server iji nakwere Zcash](#how-to-set-up-btcpay-server-for-accepting-zcash)
-  - [Ịwụnye BTCPay Server na nkwado Zcash](#deploying-btcpay-server-with-zcash-support)
-  - [Ịgba full node Zcash nke gị (Zebra + lightwalletd)](#running-your-own-zcash-full-node)
-  - [Ijikọọ na node lightwalletd dị n'èzí (nhazi omenala)](#connecting-to-an-external-lightwalletd-node)
-  - [Ịnabata BTCPay Server n'ụlọ site na Cloudflare Tunnel](#hosting-btcpay-server-at-home-with-cloudflare-tunnel)
-- [Ịhazi plugin Zcash n'ime web interface BTCPay Server](#configuring-the-zcash-plugin-in-the-btcpay-server-web-interface)
-- [Ijikọta BTCPay Server na weebụsaịtị gị](#integrating-btcpay-server-with-your-website)
-  - [Njikọta API](#api-integration)
-    - [Ịmepụta API Key](#generating-an-api-key)
-    - [Ọmụmatụ: Ịmepụta invoice site na API](#example-creating-an-invoice-via-api)
-    - [Ịhazi webhook](#setting-up-a-webhook-optional)
-  - [Njikọta CMS](#cms-integration)
-  - [Bọtịnụ Kwụọ ụhwọ ma ọ bụ Iframe](#payment-button-or-iframe-no-cms-or-api-needed)
-- [Mmechi](#conclusion)
-- [Akụrụngwa](#resources)
+<a id="table-of-contents"></a>
 
+## Ọdịnaya
 
----
+- [Nzuzo na njikwa ego](#privacy-and-control-of-funds)
+- [Ịwụnye BTCPay Server na Zcash](#installing-btcpay-server-with-zcash)
+- [Ịhọrọ njikọ lightwalletd](#choosing-a-lightwalletd-connection)
+- [Ijikọ e-akpa ego ụlọ ahịa](#connecting-a-store-wallet)
+- [Ịkwalite ụlọ ahịa dị adị](#upgrading-an-existing-store)
+- [Ịnwale Kwụọ ụhwọ](#testing-a-payment)
+- [Ijikọ weebụsaịtị gị](#connecting-your-website)
+- [Ịnabata n'ụlọ](#hosting-at-home)
+- [Akwụkwọ ntụaka](#documentation)
 
-## Gịnị mere a ga-eji BTCPay Server na Zcash
+<a id="why-use-btcpay-server-with-zcash"></a>
 
-Azụmahịa n'ịntanetị na-anabata cryptocurrency nke ukwuu ugbu a. Ọ dị ngwa, ọ na-arụ ọrụ n'ụwa niile, ọ dịghịkwa achọ ụlọ akụ. Nke a na-abara ma ndị ahịa na ndị na-azụ ahịa uru. Ma e nwere nkọwa dị mkpa ọtụtụ mmadụ na-eleghara anya.
+## Nzuzo na njikwa ego
 
-Mgbe ị na-enye iwu, onye ahịa na-enyekarị ozi nke ya: aha, adreesị mbupu, na nọmba ekwentị. Ọ bụrụ na ejiri blockchain ọha kwụọ ụgwọ — dịka Bitcoin, Ethereum, ma ọ bụ stablecoin dị na Ethereum ma ọ bụ Tron — Azụmahia ahụ ga-adịgide ka mmadụ nwee ike ịhụ ya ma nyochaa ya.
+Kwụọ ụhwọ Zcash nke e chebere echebe [shielded] n'ụzọ zuru ezu na-ezobe onye zitere, onye nata, na ego ebufere n'aka ndị na-ekiri blockchain [blockchain] ọha. Azụmahia [transaction] ahụ ka dị na blockchain, ma ozi dịka ugwo [fee] ya ka bụ nke ọha. Kwụọ ụhwọ metụtara Adreesị akpa ego Oha [transparent] na-ekpughe ozi n'akụkụ Oha ahụ. Lee [Nhazi Azụmahia Zcash](https://zodl.com/anatomy-of-zcash/).
 
-Onye ọ bụla, ọbụna na-enweghị ịma ihe e nyere iwu, nwere ike:
+Ichebe echebe anaghị ewepụ ozi onye ahịa na-enye ụlọ ahịa. Onye ahịa ka maara nkọwa iwu na Kwụọ ụhwọ; sava nkwụghachi na ọrụ ọ bụla na-ahụ maka okporo ụzọ weebụ ya nwekwara ọhụhụ nke ha. Chebe ndekọ ndị ahịa yana data Kwụọ ụhwọ.
 
-- ịhụ mgbe na ego ole a kwụrụ  
-- soro ebe ego si na ebe ọ gara  
-- jikọta Adreesị akpa ego cryptocurrency na ezigbo mmadụ ma ọ bụrụ na e nwere ebe njikọ ọ bụla (dịka ọmụmaatụ, email ma ọ bụ aha mbupu furu efu)
+<a id="how-btcpay-server-works"></a>
 
-Nke a pụtara na otu ịzụta nwere ike ikpughe akụkọ ego onye ahịa dum.
+Na plugin 2.0, ụzọ Kwụọ ụhwọ bụ:
 
-Ọ na-arụkwa ọrụ n'ụzọ ọzọ. Ọ bụrụ na Adreesị akpa ego onye na-ere ahịa apụtala na chain, a na-ekpughe ya. Ndị asọmpi na ndị na-ekiri ihe ndị ọzọ nwere ike iso olu Kwụọ ụhwọ, ọrụ ndị na-eweta ngwaahịa, na nhazi nke usoro azụmahịa.
+1. Weebụsaịtị gị na-arịọ BTCPay Server ka ọ mepụta akwụkwọ ọnụahịa.
+2. Plugin ahụ na-arịọ Adreesị akpa ego nnata n'aka akaụntụ Zkool nke ụlọ ahịa nke naanị nlele.
+3. Zkool na-enyocha data Zcash nke ọrụ `lightwalletd` ọha ma ọ bụ nke ị nabatara n'onwe gị nyere.
+4. BTCPay na-esochi Kwụọ ụhwọ ma na-emelite akwụkwọ ọnụahịa dịka ntọala nkwenye ya si dị.
+5. Weebụsaịtị gị na-enweta ọkwa ma ọ bụ na-enyocha akwụkwọ ọnụahịa ahụ site na API.
 
-### Njikọ nke BTCPay Server na Zcash nwere ike idozi nke a.
+<a id="where-are-funds-stored-who-controls-the-private-keys"></a>
 
+Debe e-akpa ego mmefu na Mkpuru mgbake [seed phrase] ya iche na sava ahụ. Bubata naanị **Unified Full Viewing Key (UFVK)** n'ime BTCPay. Viewing key na-ekpughe ozi e-akpa ego mana ọ pụghị inye ikike mmefu. Ọ ka nwere mmetụta: onye nwetara ya nwere ike inyocha ọrụ ọ kpuchiri.
 
-BTCPay Server bụ usoro n'efu na decentralized maka ịnata Kwụọ ụhwọ cryptocurrency.  
-Ọ bụghị onye etiti Kwụọ ụhwọ, ọ dịghịkwa ejide ego ọ bụla. Kwụọ ụhwọ niile na-aga ozugbo n'e-akpa ego onye na-ere ahịa.  
-Nke a nwere ike ịbụ e-akpa ego nkeonwe ma ọ bụ nhazi multisig n'ime otu nzukọ.
+Ụlọ ahịa ọ bụla chọrọ akaụntụ Zcash pụrụ iche nke ya. Ọtụtụ ụlọ ahịa nwere ike ịkekọrịta ọrụ Zkool nke onye nabatara, mana onye nchịkwa onye nabatara ahụ nwere ike ịhụ ozi Kwụọ ụhwọ ha. Nke a bụ nkewa n'etiti akaụntụ ụlọ ahịa n'ime ọrụ ekekọrịtara, ọ bụghị izo ezo n'aka onye na-arụ sava ahụ. [README plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration) na-akọwa nhazi a.
 
-Sava ahụ na-arụ ọrụ nhazi ndị a:
+Idebe Igodo ego [spending key] n'èzí sava ahụ na-echebe ego dị adị ka e wee ghara iji viewing key ezuru ezuo mefuo ya. Ọ naghị eme nkwụghachi e mebiri emebi ka ọ ghara imerụ ahụ: onye mwakpo na-achịkwa weebụsaịtị nwere ike dochie Adreesị akpa ego e gosiri ndị ahịa n'ọdịnihu.
 
-- na-emepụta Adreesị akpa ego pụrụ iche maka iwu ọ bụla  
-- na-enyocha mgbe a natara Kwụọ ụhwọ ma jikọta ya na iwu ahụ  
-- na-ewepụta nnata na ọkwa  
-- na-enye onye ahịa interface Kwụọ ụhwọ  
+<a id="how-to-set-up-btcpay-server-for-accepting-zcash"></a>
+<a id="deploying-btcpay-server-with-zcash-support"></a>
+<a id="preparing-your-server"></a>
 
-Ihe niile na-agba n'okpuru nchịkwa onye nwe ụlọ ahịa, na-enweghị ịdabere n'ọrụ ndị ọzọ.
+## Ịwụnye BTCPay Server na Zcash
 
-Zcash bụ cryptocurrency e wuru na zero-knowledge proofs. Ọ na-akwado ụdị Azụmahia nke Nzuzo zuru oke.  
-Mgbe ejiri Adreesị akpa ego nke e chebere echebe (nke a ga-akpọ naanị “Adreesị akpa ego” n'azụ ebe a), a naghị ekpughe onye zitere ego, onye natara ya, na ego Azụmahia ahụ na blockchain.
+### Kwadebe onye nabatara
 
-Maka ụlọ ahịa n'ịntanetị, nke a pụtara:
+Jiri onye nabatara Linux akwadoro, ohere shell nchịkwa, domain, na nchekwa na-adịgide adịgide maka nchekwa data BTCPay na data e-akpa ego. Jiri mwepụta BTCPay dị ugbu a dakọtara na plugin ahụ. Maka nhazi HTTPS ọha dị n'okpuru, tụọ domain ahụ aka n'ebe onye nabatara nọ ma soro ihe BTCPay chọrọ maka port na firewall. Soro [ntuziaka ntinye Docker gọọmentị](https://docs.btcpayserver.org/Docker/installation/) maka ihe sistemụ arụmọrụ chọrọ tupu oge eruo na ntinye Docker.
 
-- Onye zụrụ ihe nwere ike mezue Kwụọ ụhwọ n'ekpugheghị akụkọ ego ya  
-- Onye na-ere ihe na-anata Kwụọ ụhwọ n'ekpugheghị Adreesị akpa ego ya, olu ahịa ya, ma ọ bụ nhazi Azụmahia ya  
-- Ọ nweghị onye na-ekiri ihe n'èzí nwere ike ijikọta Kwụọ ụhwọ ahụ na iwu ahụ ma ọ bụ na data onye ahịa
+Nhazi ndabara Zcash na-eji ọrụ `lightwalletd` ọha, ọ naghị ebudata full node [full node] Zcash. Ịrụ node [node] Zebra nke gị chọrọ ebe nchekwa na ohere diski karịrị akarị; jiri [ihe Zebra chọrọ ugbu a](https://zebra.zfnd.org/user/requirements.html) mgbe ị na-ekpebi oke onye nabatara ahụ.
 
-### Ọmụmatụ bara uru
+### Wụnye sava ọhụrụ
 
-Onye ọrụ na-enye iwu wee họrọ Bitcoin ma ọ bụ USDT dị ka usoro Kwụọ ụhwọ.  
-Weebụsaịtị ahụ na-emepụta Adreesị akpa ego Kwụọ ụhwọ ma gosi ego ahụ.  
-Mgbe emechara Kwụọ ụhwọ, a na-echekwa Adreesị akpa ego a na blockchain ma ọ bụrụ nke ọha.  
-Onye mwakpo chọrọ naanị ijikọta otu iwu na Adreesị akpa ego ahụ iji nwee ike ịhụ akụkọ Azụmahia ya dum ogologo oge.
+Gbaa ihe ndị a n'ime shell nchịkwa akọwara na ntuziaka Docker BTCPay. Dochie `btcpay.example.com` na domain gị:
 
-Ugbu a, chee otu ọnọdụ ahụ n'echiche na Zcash.  
-BTCPay Server na-emepụta Adreesị akpa ego nke e chebere echebe. Onye zụrụ ihe na-eziga Kwụọ ụhwọ ahụ.  
-N'anya blockchain, ọ dịghị ihe na-eme. Ọ nweghị data ọha a ga-enyocha.  
-Sava ahụ na-anata nkwenye, jikọta ya na iwu ahụ, ma mezue usoro ahụ.
-
-Nye onye ọ bụla nọ n'èzí, ọ dị ka ọ nweghị ihe mere.  
-Echiche niile na-anọgide n'etiti ụlọ ahịa na onye ahịa — dịka o kwesiri ịdị.
-
-Ngwọta a anaghị emebi automation ma ọ bụ mfe iji ya.  
-Ihe niile na-arụ ọrụ dịka cryptocurrency ndị ọzọ, naanị na-enweghị ihe ize ndụ nke ntapu data.
-
-
-
-## Otu BTCPay Server si arụ ọrụ
-
-BTCPay Server na-arụ ọrụ dịka bridge nhazi Kwụọ ụhwọ n'etiti platform e-commerce gị na blockchain. Nke a bụ otu usoro ahụ si arụ ọrụ:
-
-1. **Onye ahịa na-enye iwu** na weebụsaịtị gị (dịka ọmụmaatụ WooCommerce, Magento, ma ọ bụ platform ọ bụla nwere njikọta BTCPay).
-
-2. **Ụlọ ahịa ahụ na-arịọ invoice Kwụọ ụhwọ** n'aka BTCPay Server. Sava ahụ na-emepụta invoice pụrụ iche nke nwere:
-   - Ego iwu ahụ
-   - Timer ọgụgụ ala
-   - Unified Address (UA) Zcash — dịka ọmụmaatụ, `u1...` — nke gụnyere receiver Orchard (nke e chebere echebe) na ndabara.
-
-3. **Onye ahịa ahụ na-ahụ ibe Kwụọ ụhwọ** wee ziga ZEC na Adreesị akpa ego e nyere.
-
-4. **BTCPay Server na-enyocha blockchain**, na-enyocha Kwụọ ụhwọ ahụ megide:
-   - Ego a tụrụ anya ya
-   - Adreesị akpa ego nnata
-   - Oge e kere invoice ahụ
-
-5. **Ozugbo achọpụtara ma kwadoro Azụmahia ahụ**, BTCPay na-agwa ụlọ ahịa ahụ.
-
-6. **Onye ahịa ahụ na-anata nkwenye Kwụọ ụhwọ.** Ọ bụrụ na achọrọ, sava ahụ nwere ike iziga nnata site na email.
-
-Usoro a dum na-eme **na-akpaghị aka**, na-enweghị ndị etiti ma ọ bụ ndị na-elekọta ego.  
-BTCPay Server **anaghị ejide ego ọ bụla** — ọ na-ejikọta naanị usoro iwu na blockchain n'enweghị nsogbu na n'ụzọ Nzuzo.
-## Ebee ka e debe ego? Ònye na-achịkwa mkpịsị igodo nzuzo?
-
-BTCPay Server **abụghị** e-akpa ego, ọ **dịghịkwa achọ mkpịsị igodo nzuzo**.  
-Ego niile na-aga **ozugbo** n'e-akpa ego onye na-ere ahịa. A na-echekwa nchekwa site n'iji **ụlọ nrụpụta dabere na viewing key**.
-
-### Otu ọ si arụ ọrụ
-
-- **A na-emepụta e-akpa ego tupu oge eruo.**  
-  Onye na-ere ahịa na-eji e-akpa ego Zcash na-akwado viewing key — dịka [Zkool](https://github.com/hhanh00/zkool2/) ma ọ bụ [Zingo! Wallet](https://zingolabs.org/).  
-  Ndepụta zuru oke dị na [ZecHub.wiki](https://zechub.wiki/wallets).
-
-- **BTCPay Server na-ejikọ site na viewing key.**  
-  Viewing key bụ **mkpịsị igodo naanị maka ịgụ**: ọ nwere ike ịchọpụta Kwụọ ụhwọ na-abata ma mepụta Adreesị akpa ego nnata ọhụrụ,  
-  mana ọ nweghị ike imefu ego. Sava ahụ anaghị echekwa Mkpuru mgbake ma ọ bụ mkpịsị igodo nzuzo.
-
-- **A na-enweta data blockchain site na sava `lightwalletd`.**  
-  Ị nwere ike iji node ọha dịka `https://zec.rocks`, ma ọ bụ gbaa stack `Zebra + lightwalletd` nke gị maka ọbụbụeze zuru oke.
-
-- **Iwu ọ bụla na-enweta Adreesị akpa ego pụrụ iche.**  
-  Viewing key na-enye sava ahụ ohere ịmepụta Adreesị akpa ego Zcash nke e chebere echebe ọhụrụ maka invoice ọ bụla,  
-  na-eme ka nleba Kwụọ ụhwọ dị nchebe ma gbochie iji Adreesị akpa ego ọzọ.
-
-- **Ị na-edobe nchịkwa zuru oke n'elu ego ahụ.**  
-  Ọ bụrụgodị na e mebiri sava ahụ, ọ nweghị onye nwere ike izuru ego gị — naanị metadata Kwụọ ụhwọ ka a pụrụ ikpughe.
-
-Nhazi a na-ekewa **infrastructure** na **nchịkwa akụ**.  
-Ị nwere ike imelite, kwaga, ma ọ bụ tinyegharịa BTCPay Server n'itinyeghị ego ọ bụla n'ihe ize ndụ.
-
-## Otu esi ahazi BTCPay Server iji nakwere Zcash
-
-N'akụkụ ndị gara aga, anyị kọwara otu BTCPay Server si arụ ọrụ na Zcash na ihe mere o ji dị mkpa maka Kwụọ ụhwọ na-echekwa Nzuzo. Ugbu a ọ bụ oge ịmalite ime ya n'onwe gị.
-
-Nhazi gị kpọmkwem ga-adabere n'ọtụtụ ihe:
-
-- Ị nwere instance BTCPay Server ugbua?
-- Ị chọrọ iji lightwalletd ọha ma ọ bụ gbaa full node nke gị?
-- Sava ahụ ọ̀ ga-agba na VPS ma ọ bụ n'ụlọ?
-
-Isiakwụkwọ a na-ekpuchi ọnọdụ nhazi niile ugbu a — site na nhazi kacha nta ruo na deployments nwere ọbụbụeze zuru oke.
-
-Anyị ga-agafe ihe ndị a:
-
-- Otu esi ewụnye ihe niile site na mmalite na VPS, gụnyere full node (Zebra)
-- Otu esi agba BTCPay Server n'ụlọ ma zoo IP gị site na iji **Cloudflare Tunnel**
-- Otu esi eme ka nkwado Zcash rụọ ọrụ ma hazie ya n'ime web interface BTCPay Server
-- Otu esi ejikọta BTCPay na weebụsaịtị gị ma ọ bụ ụlọ ahịa n'ịntanetị
-
-
-## Ịwụnye BTCPay Server na nkwado Zcash
-
-Ka anyị gaa n'ihu na nhazi n'ezie. N'akụkụ a, anyị ga-etinye BTCPay Server na nkwado Zcash — ma na VPS ọhụrụ ma ọ bụ site n'ịgbakwunye nkwado ZEC na instance dị adị.
-
-Ọ bụrụ na ị nweela BTCPay Server na-agba (dịka ọmụmaatụ maka BTC ma ọ bụ Lightning), ịkwesighi itinyegharịa ihe niile — naanị mee ka plugin ZEC rụọ ọrụ.
-
-Anyị ga-agafe nhazi dị iche iche, site na nhazi kacha nta na-eji node `lightwalletd` ọha ruo na ntinye nwere ọbụbụeze zuru oke na full node nke gị.  
-Nhọrọ kacha mma dabere na ebe sava gị dị na ole nnwere onwe ị chọrọ n'aka infrastructure dị n'èzí.
-
-> Akwụkwọ plugin gọọmenti:  
-> [https://github.com/btcpay-zcash/btcpayserver-zcash-plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
->
-> **Ịdọ aka ná ntị — otu e-akpa ego maka instance ọ bụla:**  
-> Plugin Zcash na-eji **otu e-akpa ego e kesara** n'ofe **ụlọ ahịa niile** na instance BTCPay.  
-> Ọ bụrụ na ị nabata ọtụtụ ụlọ ahịa onwe ha na otu instance, ha ga-ekekọrịta otu e-akpa ego Zcash.  
-> Jiri instance dị iche iche ma ọ bụrụ na ịchọrọ nkewapụ e-akpa ego siri ike.
-
----
-
-### Nhazi VPS akwadoro
-
-Tupu itinye ya, gbaa mbọ hụ na i nwere:
-
-- VPS nwere **Ubuntu 22.04+**
-- Aha domain na-atụ aka na Adreesị IP sava gị (site na DNS)
-- `git`, `docker`, na `docker-compose` etinyere
-- Ikike SSH ịbanye na sava
-
----
-
-## Ịkwadebe sava gị (akụkụ zoro ezo)
-
-<details>
-  <summary>Pịa ka ịgbasa</summary>
-
-Iji ewụnye BTCPay Server na nkwado Zcash, ị ga-achọ ihe ndị a:
-
-### 1. VPS nwere Ubuntu 22.04 ma ọ bụ nke ọhụrụ
-
-Anyị na-akwado iji ntinye kacha nta nke **Ubuntu Server 22.04 LTS**.  
-Onye na-eweta VPS ọ bụla na-enye Adreesị IP pụrụ iche ga-arụ ọrụ.  
-
-**Ihe kacha nta achọrọ**:  
-- CPU cores 2  
-- RAM 4 GB  
-- Oghere diski 40 GB  
-
-Nhazi a ezuola ma ọ bụrụ na ị na-eji lightwalletd maka Zcash.  
-Ọ bụrụ na ị bu n'obi ịgba **full node Zcash**, ị ga-achọ **opekata mpe 300 GB** nke ohere diski efu.
-
----
-
-### 2. Aha domain na-atụ aka na sava gị
-
-Na dashboard onye na-eweta DNS gị, mepụta record `A` maka subdomain  
-(dịka ọmụmaatụ, `btcpay.example.com`) nke na-atụ aka na Adreesị IP VPS gị.  
-
-A ga-eji domain a nweta BTCPay Server site na browser  
-nakwa iji mepụta **SSL certificate n'efu** na-akpaghị aka site na Let's Encrypt.
-
----
-
-### 3. Ikike SSH ịbanye na sava
-
-Iji tinye BTCPay Server, ị ga-ejikọrịrị na VPS gị site na SSH.  
-Site na terminal gị, gbaa:
-
-`ssh root@YOUR_SERVER_IP`
-
-Ọ bụrụ na ị na-eji macOS, Linux, ma ọ bụ WSL na Windows, SSH adịlarị na terminal.
-Na Windows nkịtị, jiri SSH client dịka **PuTTY**.
-
----
-
-### 4. Tinye Git, Docker, na Docker Compose
-
-Ozugbo ejikọrọ site na SSH, melite packages sistemụ gị ma tinye akụkụ ndị achọrọ:
-
-```
-sudo apt update && sudo apt upgrade -y
-sudo apt install git curl docker.io docker-compose-plugin -y
-sudo systemctl enable docker
-```
-
-> Na Ubuntu 22.04 na nke ọhụrụ, `docker-compose` sitere na APT adịghịzi akwado.
-> Package akwadoro bụ `docker-compose-plugin`, nke na-enye iwu `docker compose` (rịba ama oghere kama dash).
-
-Ebe sava gị dịla njikere ugbu a maka itinye BTCPay Server.
-
-</details>
-
----
-
-### Nzọụkwụ 1: Clone Repository
-
-Mepụta working directory ma budata deployment BTCPay Server Docker:
-
-```
-mkdir BTCPayServer
-cd BTCPayServer
+```bash
+mkdir -p ~/BTCPayServer
+cd ~/BTCPayServer
 git clone https://github.com/btcpayserver/btcpayserver-docker
 cd btcpayserver-docker
-```
 
----
-
-### Nzọụkwụ 2: Mbupụ mgbanwe gburugburu
-
-Dochie `btcpay.example.com` na domain gị n'ezie:
-
-```
 export BTCPAY_HOST="btcpay.example.com"
 export NBITCOIN_NETWORK="mainnet"
-export BTCPAYGEN_CRYPTO1="btc"
-export BTCPAYGEN_CRYPTO2="zec"
-export BTCPAYGEN_REVERSEPROXY="nginx"
+export BTCPAYGEN_CRYPTO1="zec"
 export BTCPAYGEN_LIGHTNING="none"
-```
+export BTCPAYGEN_REVERSEPROXY="nginx"
 
-> Ọ bụrụ na ị bu n'obi itinye Monero ma ọ bụ Litecoin ma emechaa, ị nwere ike itinye ha ugbu a:
-
-```
-export BTCPAYGEN_CRYPTO3="ltc"
-export BTCPAYGEN_CRYPTO4="xmr"
-```
-
-Ị nwere ike itinye coins ọhụrụ oge ọ bụla site n'ịbupụ mgbanwe kwesịrị ekwesị ma gbaa script nhazi ahụ ọzọ:
-
-`. ./btcpay-setup.sh -i`
-
-Maka nduzi a, anyị ga-elekwasị anya naanị na **Zcash**.
-
----
-
-### Nzọụkwụ 3: Gbaa installer
-
-Gbaa script nhazi ahụ iji wuo ma malite sava ahụ:
-
-`. ./btcpay-setup.sh -i`
-
-Script ahụ ga-etinye dependencies, mepụta `docker-compose.yml`, malite services, ma hazie `systemd`.
-Nke a na-ewe ihe dị ka nkeji 5.
-
-Ozugbo emechara, instance BTCPay Server gị ga-adị na:
-
-`https://btcpay.example.com`
-
-> Ọ bụrụ na ị na-agbanwe ntinye dị adị (dịka ọmụmaatụ, na-agbakwunye ZEC), gbaa mbọ kwụsị ma malite sava ahụ ọzọ site na settings ọhụrụ:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-btcpay-down.sh
 . ./btcpay-setup.sh -i
 ```
 
-Mgbe ahụ gaa n'akụkụ na-esote iji hazie Zcash n'ime web interface BTCPay Server.
+Ihe atụ a na-eme ka ZEC rụọ ọrụ. Iji nabata Bitcoin kwa, gbaa `export BTCPAYGEN_CRYPTO2="btc"` tupu ịgba nhazi ma hazie maka node agbakwunyere. N'ihe nrụnye dị adị, chekwaa ego arụnyere na ntọala ndị ọzọ; gbakwunye ZEC n'oghere `BTCPAYGEN_CRYPTO` anaghị eji.
 
-## Ịgba Zcash Full Node Nke Gị Onwe Gị
+Jiri **ebe nchekwa `btcpayserver/btcpayserver-docker` gọọmentị**. Iberibe [Zcash ya ugbu a](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml) na-agba Zkool GraphQL. Ntuziaka ochie na-eji alaka `feat/zec` nke fork `btcpay-zcash` na-akọwa backend e-akpa ego gara aga.
 
-Ọ bụrụ na ị họrọ **ịghara** ịdabere na node `lightwalletd` ọha, ị nwere ike ibunye full node Zcash nke gị tinyere lightwalletd n'otu sava ahụ.  
-Nke a na-enye gị **nnwere onwe zuru ezu** - enweghị ndabere mpụga, ọ nweghị ntụkwasị obi a chọrọ.
+Mepee Adreesị akpa ego HTTPS gị ma debanye aha akaụntụ mbụ ngwa ngwa; ọ ga-abụ onye nchịkwa sava ahụ. Mepụta ụlọ ahịa, mezie **Plugins → Plugin Directory** ma wụnye **Zcash**. Gosi na ngwugwu ahọpụtara bụ **2.0.0**, dịka edepụtara na [ntinye ndekọ plugin](https://plugin-builder.btcpayserver.org/public/plugins/zcash-plugin), ma malitegharịa BTCPay mgbe a gwara gị. Lelee nsonaazụ n'okpuru **Plugins → Installed Plugins**.
 
----
+### Lelee ọrụ e-akpa ego
 
-### Nzọụkwụ 1: Gbaa Mbọ na E Nwere Oghere Disk Zuru Ezu
+Iberibe Docker ugbu a na-enye ntọala BTCPay ndị a:
 
-Full node Zcash (Zebra + lightwalletd) chọrọ ugbu a **300+ GB** nke oghere disk, ọ ka na-etokwa.
-
-Nkọwa:
-
-- Ebe nchekwa data blockchain Zebra: ~260-270 GB
-- Ịdepụta ndeksi lightwalletd: ~15-20 GB
-
-#### Ebe nchekwa akwadoro:
-
-- **400 GB+** ma ọ bụrụ na a na-eji sava ahụ **naanị** maka Kwụọ ụgwọ Zcash
-- **800 GB+** ma ọ bụrụ na sava ahụ na-agbakwa BTCPay Server, PostgreSQL, Nginx, wdg.
-
-> Ọ ka mma iji SSD/NVMe disk nke nwere **ikike 1 TB**, karịsịa ma ọ bụrụ na ị naghị eme atụmatụ ihichapụ data ochie mgbe niile.
-
----
-
-### Nzọụkwụ 2: Tọọ Mgbanwe Gburugburu
-
-Tinye ihe ndị a na nhazi gburugburu gị iji mee ka nhazi full node rụọ ọrụ:
-
+```text
+BTCPAY_ZEC_WALLET_BACKEND_TYPE=ZkoolGraphQL
+BTCPAY_ZEC_WALLET_GRAPHQL_URI=http://zkool_graphql:8000/graphql
 ```
+
+Endpoint GraphQL bụ ọrụ njikwa e-akpa ego, ọ bụghị endpoint nkwụghachi ọha. Iberibe ndabara na-ekwe ohere na-enweghị nyocha n'ime netwọk Docker ma anaghị ebipụta port 8000 n'ebe onye nabatara nọ. Debe ohere naanị n'ọrụ ndị ntụkwasị obi. Jiri nchekwa data nnata raara onwe ya nye; ejikọtala ọrụ e-akpa ego mmefu.
+
+Maka ọrụ Zkool a na-achịkwa iche, nke JWT na-enyocha, plugin ahụ na-akwado `BTCPAY_ZEC_WALLET_GRAPHQL_TOKEN`. Chebe njikọ ahụ ma jikwaa njedebe token dịka akọwara na [ntụaka nhazi](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration).
+
+## Ịhọrọ njikọ lightwalletd
+
+### Jiri ọrụ ọha ndabara
+
+Iberibe `zcash` ọkọlọtọ na-amalite Zkool na `--lwd-url https://zec.rocks:443`. Ọ dịghị iberibe ọzọ achọrọ. Ịdị na mmekọrịta oge dabere n'ọrụ ahụ yana onye nabatara gị.
+
+<a id="connecting-to-an-external-lightwalletd-node"></a>
+
+### Jikọọ na ọrụ ọzọ
+
+Detuo iberibe Zcash ugbu a tupu ịhazi ya:
+
+```bash
+cd ~/BTCPayServer/btcpayserver-docker
+cp docker-compose-generator/docker-fragments/zcash.yml \
+   docker-compose-generator/docker-fragments/zcash-external.custom.yml
+```
+
+Na `zcash-external.custom.yml`, gbanwee URL ozugbo na-esote `--lwd-url` ka ọ bụrụ endpoint `lightwalletd` ị họpụtara. Debe ọrụ Zkool, volumes, na ntọala BTCPay GraphQL n'ime faịlụ ahụ. Jiri TLS maka njikọ n'elu netwọk ọha.
+
+Maka ntinye na-enweghị nhazi ọzọ, họrọ ya site na:
+
+```bash
+export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash;zcash-fullnode"
+export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-external.custom"
+. ./btcpay-setup.sh -i
+```
+
+Ọ bụrụ na ị jilarị iberibe nhọrọ ndị ọzọ, jigide ha n'ime ndepụta semicolon-kewara wee wepụ nhọrọ Zcash na-emegide ibe ha. Ntinye `.env` akpọrọ `ZCASH_LIGHTWALLETD` anaghị agbanwe endpoint n'iberibe ugbu a.
+
+<a id="running-your-own-zcash-full-node"></a>
+
+### Gbaa node nke gị
+
+Ntinye gọọmentị nwekwara iberibe full node [Zcash](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml) nke nwere Zebra, `lightwalletd`, na Zkool. Nyochaa onyonyo ya dị ugbu a, ihe akụrụngwa chọrọ, na nhazi tupu ime ka ọ rụọ ọrụ. N'ime nhazi na-enweghị iberibe nhọrọ ndị ọzọ, họrọ ya site na:
+
+```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash"
 export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-fullnode"
-```
-
-Nke a ga-agụnye iberibe `zcash-fullnode`, nke na-amalite ma `zebrad` na `lightwalletd` n'ime BTCPay Server.
-
----
-
-### Nzọụkwụ 3: Gbaa Onye Wụnye Ya Ọzọ
-
-`. ./btcpay-setup.sh -i`
-
-Skript ahụ ga-eme:
-
-* Budata onyonyo Docker maka Zebra na lightwalletd
-* Hazie ọrụ ndị dị n'ime BTCPay stack
-* Jikọọ plugin Zcash na ihe atụ `lightwalletd` **nke mpaghara**
-
-> **Mmekọrịta blockchain zuru ezu nwere ike iwe ọtụtụ ụbọchị**, karịsịa na sava VPS nwere obere akụrụngwa.
-> Ruo mgbe mmekọrịta gwụchara, Kwụọ ụhwọ nke e chebere echebe agaghị adị.
-
-## Ijikọ na Node lightwalletd Mpụga
-
-N'ọtụtụ ọnọdụ, nnwere onwe zuru ezu adịghị mkpa - ndị ahịa nwekwara ike ha achọghị itinye oge na oghere disk n'ịgba full node Zcash.  
-Site na ndabara, BTCPay Server na-ejikọ na node `lightwalletd` ọha iji jikwaa Kwụọ ụhwọ nke e chebere echebe n'ebughị blockchain niile.
-
-Endpoint ndabara bụ:
-
-`https://zec.rocks:443`
-
-Otú ọ dị, ị nwere ike ịhazi BTCPay Server ka ọ jikọọ na **node `lightwalletd` mpụga ọ bụla**, dịka:
-
-`https://lightwalletd.example:443`
-
-Akụkụ a na-egosi otu esi eme nke ahụ site na iji **iberibe Docker omenala**.
-
-> Ihe atụ nhazi zuru ezu nwere mgbanwe gburugburu niile dị na ebe nchekwa plugin [](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml).  
-> Nzọụkwụ ndị dị n'okpuru na-egosi nhazi kacha nta na-arụ ọrụ.
-
----
-
-### Nzọụkwụ 1: Mepụta Iberibe Docker Omenala
-
-N'ime ndekọ ọrụ BTCPayServer gị, mepụta faịlụ iberibe omenala:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-mkdir -p docker-compose-generator/docker-fragments
-nano docker-compose-generator/docker-fragments/zcash-lightwalletd.custom.yml
-```
-
-Tinye ọdịnaya ndị a:
-
-```
-exclusive:
-- zcash
-```
-
-Ntụziaka `exclusive` na-ahụ na naanị otu iberibe nwere otu akara (`zcash` n'ọnọdụ a) nwere ike ịrụ ọrụ n'otu oge.
-Nke a na-egbochi esemokwu nhazi - dịka ọmụmaatụ, ị gaghị agba ma iberibe `zcash-fullnode` na iberibe `lightwalletd` mpụga omenala a n'otu oge.
-Site n'ịka ya dị ka `exclusive: zcash`, BTCPay Server ga-eme ka containers ndabara `zcash-fullnode` na nke ime `lightwalletd` kwụsị na-akpaghị aka, na-enye gị ohere ijikọ na node mpụga nke gị kama.
-
----
-
-### Nzọụkwụ 2: Tọọ Mgbanwe Gburugburu
-
-N'ime terminal:
-
-```
-export BTCPAYGEN_EXCLUDE_FRAGMENTS="$BTCPAYGEN_EXCLUDE_FRAGMENTS;zcash"
-export BTCPAYGEN_ADDITIONAL_FRAGMENTS="$BTCPAYGEN_ADDITIONAL_FRAGMENTS;zcash-lightwalletd.custom"
-```
-
----
-
-### Nzọụkwụ 3: Kọwaa Adreesị Node Mpụga
-
-Mepee faịlụ `.env` gị:
-
-`nano .env`
-
-Tinye ahịrị ndị a, dochie URL ahụ na endpoint ị họrọ:
-
-`ZCASH_LIGHTWALLETD=https://lightwalletd.example:443`
-
-Ị nwere ike iji:
-
-* **Node ọha**, dịka `https://zec.rocks:443`
-* Node nke gị ị nabatara n'onwe gị, ebunyere iche na BTCPay Server
-
-> Ọ bụrụ na `lightwalletd` mpụga adịghịzi ma ọ bụ buru oke ibu, Kwụọ ụhgwọ nke e chebere echebe ga-ada.
-> Maka ọrụ ndị dị mkpa, họrọ **endpoint kwụsiri ike ma nwalegoro** (dịka ndabara `zec.rocks`).
-
-> Ị chọrọ ịnabatara `lightwalletd` n'onwe gị?
-> Ị nwere ike iji `docker-compose.lwd.yml` sitere na ebe nchekwa [Zebra](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml).
-> **Ịdọ aka ná ntị:** Edebeghị nhazi a n'akwụkwọ n'ụzọ gọọmenti, ọ na-achọkwa nhazi TLS nke aka, ibugharị port, na nhazi firewall - akwadoro ya naanị maka ndị ọrụ dị elu.
-
----
-
-### Nzọụkwụ 4: Gbaa Onye Wụnye Ya Ọzọ
-
-`. ./btcpay-setup.sh -i`
-
-BTCPay Server ga-etinye nhazi omenala gị n'ọrụ ma jikọọ na node `lightwalletd` akọwapụtara.
-
-Site ugbu a gaa n'ihu, plugin Zcash ga-eji endpoint mpụga ahụ jikwaa Azụmahia nke e chebere echebe.
-
-## Ịnabata BTCPay Server N'ụlọ Site na Cloudflare Tunnel
-
-Ị chọrọ ịnara Kwụọ ụhgwọ Zcash mgbe ị na-anabata BTCPay Server na ngwaọrụ ụlọ - dịka Raspberry Pi 5 ma ọ bụ sava mpaghara ọ bụla **na-enweghị static IP**?  
-Ị nwere ike ikpughe ihe atụ gị n'ịntanetị n'enweghị nsogbu site na iji **Cloudflare Tunnel**.
-
-Usoro a na-ezere ibugharị port ma na-ezochi ezigbo adreesị IP gị n'aka ọha - ebe sava gị ka na-adị site na HTTPS.
-
-Ọ na-enyekwa gị aka **izere ụgwọ ịgbazite VPS**, nke dị mma ma ọ bụrụ na Kwụọ ụhgwọ cryptocurrency bụ nhọrọ kama ịbụ isi azụmahịa gị.
-
----
-
-### Nzọụkwụ 1: Wụnye Cloudflare Tunnel
-
-1. Mepụta akaụntụ na [cloudflare.com](https://www.cloudflare.com) ma tinye domain gị.
-2. Na **sava ụlọ** gị, wụnye Cloudflare Tunnel site na ebe nchekwa package gọọmenti Cloudflare:
-
-```bash
-sudo mkdir -p --mode=0755 /usr/share/keyrings
-curl -fsSL https://pkg.cloudflare.com/cloudflare-main.gpg | sudo tee /usr/share/keyrings/cloudflare-main.gpg >/dev/null
-echo "deb [signed-by=/usr/share/keyrings/cloudflare-main.gpg] https://pkg.cloudflare.com/cloudflared any main" | sudo tee /etc/apt/sources.list.d/cloudflared.list
-sudo apt update
-sudo apt install cloudflared
-```
-
-Ọ bụrụ na `apt install cloudflared` ada, wụnye `.deb` kwekọrọ kama:
-
-```bash
-# Raspberry Pi / ARM64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-```bash
-# x86_64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-3. Jiri Cloudflare nyochaa njirimara:
-
-`cloudflared tunnel login`
-
-Iwu a ga-emepe windo nchọgharị. Banye ma nye ikike ịnweta domain gị.
-Cloudflare ga-emepụta faịlụ `credentials` nwere token na sava gị na-akpaghị aka.
-
-4. Mepụta tunnel ọhụrụ (ị nwere ike ịkpọ ya `btcpay` ma ọ bụ aha ọ bụla ọzọ):
-
-`cloudflared tunnel create btcpay`
-
-Nke a na-emepụta faịlụ `btcpay.json` nwere ID tunnel na nzere - ị ga-achọ ya na nzọụkwụ na-esote.
-
----
-
-### Nzọụkwụ 2: Mepụta Faịlụ Nhazi Tunnel
-
-Mepụta ndekọ nhazi ahụ (ma ọ bụrụ na ọ dịbeghị) ma mepee faịlụ config:
-
-```
-sudo mkdir -p /etc/cloudflared
-sudo nano /etc/cloudflared/config.yml
-```
-
-Mado nhazi ndị a:
-
-```
-tunnel: btcpay    # your tunnel name
-credentials-file: /root/.cloudflared/btcpay.json
-
-ingress:
-  - hostname: btcpay.example.com      # your domain
-    service: http://127.0.0.1:80
-  - service: http_status:404
-```
-
-#### Nkọwa:
-
-* `tunnel` - aha tunnel ị mepụtara na mbụ
-* `credentials-file` - ụzọ faịlụ token e mepụtara n'oge `cloudflared tunnel login`
-* `hostname` - domain gị edebanyere na Cloudflare (dịka ọmụmaatụ, `btcpay.example.com`)
-* `service` - adreesị mpaghara nke BTCPay Server gị (na-abụkarị `http://127.0.0.1:80` maka Nginx)
-
-> Cloudflare ga-ebufe okporo ụzọ n'enweghị nsogbu gaa na sava mpaghara gị, na-ekpugheghị IP ụlọ gị.
-
-### Nzọụkwụ 3: Tinye DNS Record Maka Tunnel Gị
-
-Mgbe emepụtara tunnel ahụ, Cloudflare ga-adịkarị **tinye CNAME DNS record na-akpaghị aka** maka domain gị. Ọ kwesịrị ịdị ka nke a:
-
-`btcpay.example.com -> <UUID>.cfargotunnel.com`
-
-Ọ bụrụ na ọ pụtaghịghị na-akpaghị aka, tinye ya n'aka:
-
-1. Gaa na [Cloudflare Dashboard](https://dash.cloudflare.com/) gị
-2. Gaa na ngalaba **DNS**
-3. Tinye CNAME record ọhụrụ:
-   - **Aha**: `btcpay`
-   - **Ebe e lekwasịrị anya**: `<UUID>.cfargotunnel.com`  
-     Ị nwere ike ịchọta uru kpọmkwem n'ime faịlụ `btcpay.json` gị ma ọ bụ site n'ịgba:
-     
-     `cloudflared tunnel list`
-     
-   - **Ọnọdụ proxy**: Enyere ọrụ (igwe ojii oroma)
-
-> Record a na-ahụ na arịrịọ niile gaa na `btcpay.example.com` na-agafe Cloudflare Tunnel, na-ezochi ezigbo adreesị IP gị n'aka ọha.
-
----
-
-### Nzọụkwụ 4: Mee Ka Tunnel Rụọ Ọrụ Mgbe Sistem Bidoro
-
-Iji mee ka tunnel na-agba na-akpaghị aka mgbe sistem bidoro, wụnye ya dị ka ọrụ sistem:
-
-`sudo cloudflared service install`
-
-Wee mee ka ọrụ ahụ rụọ ọrụ ma malite ya:
-
-```
-sudo systemctl enable cloudflared
-sudo systemctl start cloudflared
-```
-
-Lelee ọnọdụ:
-
-`sudo systemctl status cloudflared`
-
-Ị kwesịrị ịhụ ozi dịka `Active: active (running)` na nkwenye na `btcpay.example.com` nọ n'ịntanetị.
-
-> Site ugbu a gaa n'ihu, tunnel ga-amalite na-akpaghị aka n'oge reboot ọ bụla, BTCPay Server gị ga-adịkwa n'ihu ọha - na-enweghị ibugharị port na-ekpugheghị ezigbo IP gị.
-
----
-
-### Nzọụkwụ 5: Mechaa Nhazi BTCPay Server
-
-Ọ bụrụ na ị na-achọ ịwụnye BTCPay Server maka oge mbụ, tọọ domain gị tupu ịgba skript nhazi:
-
-`export BTCPAY_HOST="btcpay.example.com"`
-
-Nke a na-ahụ na a na-eji domain ziri ezi mgbe a na-emepụta **nhazi Nginx** na **asambodo SSL**.
-
-Ọ bụrụ na arụnyelarị BTCPay Server ma ị na-agbakwunye tunnel naanị:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
 . ./btcpay-setup.sh -i
 ```
 
-Nhazi ahụ ga-emepụta configs ọzọ ma tinye domain ọhụrụ n'ọrụ.
-Ị ga-enwe ike ịnweta sava gị ugbu a na:
+Jigide nhọrọ iberibe na-enweghị njikọ n'ebe onye nabatara dị adị. Chere ka node na e-akpa ego nnata mekọrịta tupu ịnakwere Kwụọ ụhwọ. Debe node RPC, `lightwalletd`, na interface njikwa e-akpa ego ka ha bụrụ nke nzuzo; njikọ mpaghara ejikọtara anaghị ezoro ezo. Ọ bụrụ na i kpughee `lightwalletd` gafee netwọk onye nabatara a tụkwasịrị obi, soro [ntuziaka mmepụta](https://github.com/zcash/lightwalletd#production-usage) ya.
 
-`https://btcpay.example.com`
+<a id="configuring-the-zcash-plugin-in-the-btcpay-server-web-interface"></a>
 
-> Ma ị na-eji `lightwalletd` ọha ma ọ bụ full node nke gị, nke a anaghị emetụta tunnel.
-> Ihe naanị dị mkpa bụ na BTCPay Server na-ege ntị na `127.0.0.1:80` n'ime mpaghara.
+## Ijikọ e-akpa ego ụlọ ahịa
 
-## Ịhazi Plugin Zcash na Web Interface BTCPay Server
+1. N'ime e-akpa ego mmefu gị, mepụta akaụntụ nnata pụrụ iche maka ụlọ ahịa a ma kwadoo ozi mgbake ya. Jiri e-akpa ego nwere ike ibupụ **UFVK** maka akaụntụ ahụ.
+2. Họrọ ụlọ ahịa ziri ezi na BTCPay, mezie **Wallets → ZEC**. Ibubata igodo chọrọ ikikere ịgbanwe ụlọ ahịa ahụ.
+3. Tapawa UFVK. UFVK mainnet na-amalite na `uview1`. Etinyela Mkpuru mgbake, Igodo ego, Adreesị akpa ego Kwụọ ụhwọ nkịtị, ma ọ bụ viewing key Sapling kwụụrụ onwe ya ochie.
+4. Ọ bụrụ na ịnye **Birth Height**, jiri ogo block dị na ma ọ bụ tupu ọrụ mbụ akaụntụ ahụ. Maka akaụntụ emepụtara ọhụrụ, detuo ogo chain [chain] tupu ịnata Kwụọ ụhwọ mbụ ya. Maka akaụntụ dị adị, jiri ụbọchị ọmụmụ mbụ ya ma ọ bụ ogo mbụ ka e wee tinye Kwụọ ụhwọ ndị gara aga na nyocha ahụ.
+5. Pịa **Add account** iji bubata igodo ahụ. Ozugbo egosiri akaụntụ nnata, họrọ **Enabled**, họrọ iwu nkwenye, ma pịa **Save**. Chere maka mmekọrịta tupu iwepụta akwụkwọ ọnụahịa ndị ahịa.
 
-> **Ihe dị mkpa maka nhazi ọtụtụ ụlọ ahịa:**  
-> E-akpa ego Zcash a haziri ebe a bụ nke **ụwa niile** maka ihe atụ ahụ. Ụlọ ahịa niile ga-eji e-akpa ego a, ma ọ bụrụ na ị naghị agba ihe atụ BTCPay dị iche iche.
+Dịka ọmụmaatụ, na Zkool, mepee akaụntụ ụlọ ahịa, họrọ **Backup** n'ime menu akaụntụ, ma họrọ **Full** n'ibe **Viewing Keys**. Detuo unified full viewing key, ọ bụghị igodo naanị-nbata. Lee [ntuziaka mbupụ igodo Zkool](https://hhanh00.github.io/zkool2/recipe/account.html#show-keys).
 
-Mgbe ị bunyere ihe atụ BTCPay Server gị nke ọma, ị ga-achọ ime nhazi ụfọdụ dị mkpa site na admin web interface.  
-Akwụkwọ gọọmenti na-enye ntụziaka zuru ezu n'asụsụ Bekee - ebe a, anyị ga-agafe nzọụkwụ ndị dị mkpa ma lekwasị anya kpọmkwem n'ịhazi plugin Zcash.
+Plugin ahụ na-enyocha na akaụntụ nnata bụ nke ụlọ ahịa a ma jụ igodo nnata ndị yitere nke ekenyelarị ebe ọzọ. Jiri akaụntụ dị iche maka ụlọ ahịa nọọrọ onwe ha. Lee [mmejuputa nhazi e-akpa ego](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/Controllers/ZcashLikeStoreController.cs).
 
----
+Ụdị 2.0 nwere ike ịchọpụta Kwụọ ụhwọ tupu a gwuputa ha. Ntọala ZEC ya gụnyere nhọrọ **Zero Confirmation**, nhọrọ Kwụọ ụhwọ ekwenyere, na oke nkwenye omenala. Maka nhazi na-eche ịgwụputa [mining], họrọ **At Least One** ma ọ bụ oke dị elu. Idozi na-enweghị nkwenye pụtara ịnakwere Kwụọ ụhwọ tupu etinye ya na block [block]; mee ya ka ọ rụọ ọrụ naanị mgbe nke ahụ dabara na iwu mmezu gị.
 
-### Nzọụkwụ 1: Banye na Web Interface
+## Ịkwalite ụlọ ahịa dị adị
 
-Gaa na ihe atụ gị na:
+[ndetu mwepụta 2.0.0](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0) na-agwa ndị na-arụ ọrụ dị adị ka ha kwụsị Kwụọ ụhwọ ZEC, hapụ akwụkwọ ọnụahịa dị adị ka ha kubie ume, wee gbanwee gaa na e-akpa ego ọhụrụ na viewing key ọhụrụ. [akwụkwọ mbugharị](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#upgrading-to-20) na-ekewa nrụnye `walletd` ochie na ụlọ ahịa jirila Zkool.
 
-`[https://btcpay.example.com](https://btcpay.example.com)`
+Maka nrụnye ochie:
 
-- Tinye nbanye onye nchịkwa na paswọọdụ gị.
-- Ọ bụrụ na nke a bụ oge mbụ ị na-abanye, a ga-agwa gị ka ịmepụta akaụntụ.
-- Akaụntụ mbụ ị debanyere aha ga-enweta ikike onye nchịkwa na-akpaghị aka.
+1. Kwụsị ịmepụta akwụkwọ ọnụahịa ZEC ọhụrụ. Hapụ akwụkwọ ọnụahịa na-eche ka ha mechaa ma ọ bụ kubie ume, ma mezie Kwụọ ụhwọ ha.
+2. Kwadoo nchekwa data PostgreSQL BTCPay na data e-akpa ego dakọtara ọnụ. Debe e-akpa ego ochie na nkwado Igodo ego ya maka Kwụọ ụhwọ oge gara aga. Nwale nkwalite ahụ n'elu mbipụta eweghachiri.
+3. Melite plugin ahụ ka ọ bụrụ **2.0.0** ma gbaa `btcpay-update.sh` n'ime ntinye Docker gọọmentị iji nweta iberibe e-akpa ego ọhụrụ. Ọ bụrụ na ị na-eji iberibe omenala, melite nhazi ahụkwa.
+4. Mepụta akaụntụ nnata ọhụrụ. Ọ bụrụ na i ji ụlọ ahịa BTCPay dị adị ọzọ, hichapụ nhazi ZEC ochie ya dịka akọwara n'okpuru tupu ibubata UFVK ọhụrụ n'okpuru **Wallets → ZEC**.
+5. Nwale akwụkwọ ọnụahịa ọhụrụ, wee wepụta akwụkwọ ọnụahịa dochie maka iwu a na-akwụghị ụgwọ ma meghee nkwụghachi ZEC ọzọ.
 
----
+Iji jiri ụlọ ahịa ka nwere nhazi ZEC ochie mee ihe ọzọ, ọrụ Greenfield edepụtara bụ `DELETE /api/v1/stores/{storeId}/payment-methods/ZEC-CHAIN`. Jiri ya mgbe i mechara nkwadebe mgbanwe, wee bubata igodo ọhụrụ. Ọ na-ewepụ ntọala usoro Kwụọ ụhwọ nke ụlọ ahịa ahụ ma chekwaa akụkọ akwụkwọ ọnụahịa. Nke a bụ omume mbugharị, ọ bụghị nzọụkwụ nrụnye nkịtị.
 
-### Nzọụkwụ 2: Wụnye Plugin Zcash
+Kwụọ ụhgwọ ezigara na Adreesị akpa ego ochie ka na-eru e-akpa ego gara aga. Mezie ya ebe ahụ; ịkwalite plugin anaghị atụgharị Adreesị akpa ego ochie ma ọ bụ nyefee ego.
 
-1. Na menu isi, gaa na:
+Maka ụlọ ahịa jirila backend Zkool nke tupu mwepụta, soro ntuziaka README pụrụ iche: chekwaa nchekwa data nnata na njirimara ụlọ ahịa/akaụntụ. Mbubata ekwenyesiri ike nwere ike ijigide Adreesị akpa ego ha, ebe nọmba akaụntụ ochie na label naanị ezughị iji gosi na ebubatara akaụntụ ahụ dịka nke naanị nlele. Weghachite nchekwa data, data e-akpa ego, na plugin dakọtara ọnụ ma ọ bụrụ na ị laghachi azụ.
 
-`Plugins -> Browse Plugins`
+<a id="test-your-zec-payment-flow"></a>
 
-2. Chọta plugin **Zcash (ZEC)**. Jiri ogwe ọchụchọ ma ọ bụrụ na ọ dị mkpa.
-3. Pịa **Wụnye** ma kwado.
+## Ịnwale Kwụọ ụhgwọ
 
-> Tinyegharịa usoro a maka altcoins ọ bụla ọzọ ị mere ka ọ rụọ ọrụ n'oge nhazi sava.
+Mepụta obere akwụkwọ ọnụahịa na **ZEC** ma kwụọ ya site na e-akpa ego ọzọ. Lelee ego na Adreesị akpa ego, Kwụọ ụhgwọ egosiri n'ime e-akpa ego nnata, na ọnọdụ akwụkwọ ọnụahịa BTCPay ikpeazụ.
 
-Mgbe echichi gasịrị, pịa **Malitegharia Sava** iji bulite interface ahụ ọzọ na plugins na-arụ ọrụ.
+Site n'iwu Kwụọ ụhgwọ ekwenyere, akwụkwọ ọnụahịa na-esikarị na **New** gaa **Processing** mgbe achọpụtara Kwụọ ụhgwọ, wee gaa **Settled** mgbe e ruru oke nkwenye a chọrọ. Ihe ngosi mmegharị nkwụghachi anaghị anọchi anya ịlele ọnọdụ akwụkwọ ọnụahịa. Ọ bụrụ na agbanyere idozi na-enweghị nkwenye, **Settled** n'onwe ya anaghị egosi na etinyela ya na block.
 
-### Nzọụkwụ 3: Jikọọ E-akpa Ego Gị Site na Viewing Key
+Tupu ijikọ iwu ndị ahịa, leleekwa ka njikọta gị si ejikwa akwụkwọ ọnụahịa kubiri ume, Kwụọ ụhgwọ akụkụ, na ọkwa ugboro ugboro. Jikọta iwu ahụ na akwụkwọ ọnụahịa ya ma lelee ihe pụrụ iche Kwụọ ụhgwọ tupu mmezu. Lee [akwụkwọ BTCPay banyere akwụkwọ ọnụahịa](https://docs.btcpayserver.org/Users/invoices/).
 
-Mgbe ị wụnyesịrị plugin ahụ, ngalaba **Zcash** ọhụrụ ga-apụta na menu ntọala.
+<a id="integrating-btcpay-server-with-your-website"></a>
 
-1. Gaa na:
+## Ijikọ weebụsaịtị gị
 
-`Zcash -> Settings`
+<a id="api-integration"></a>
+<a id="generating-an-api-key"></a>
 
-2. Mado **Unified Full Viewing Key (UFVK)** gị - BTCPay ga-enweta Unified Address maka invoice ọ bụla ma chọpụta Kwụọ ụhgwọ nke e chebere echebe na-abata.
+### Greenfield API
 
-> **Rịba ama:** A na-akwado viewing key Sapling ochie, mana iji Orchard/Unified Addresses, ị ga-enye **UFVK**.
+Mepụta igodo API nke ụlọ ahịa kpọmkwem nke nwere ike ịmepụta ma hụ akwụkwọ ọnụahịa. Debe ya na backend gị. Etinyela ya n'ime JavaScript ihe nchọgharị ma ọ bụ ibe ọha. Tinye ikikere ndị ọzọ naanị mgbe njikọta ahụ chọrọ ha.
 
-   Ụdị ihe atụ:
+<a id="example-creating-an-invoice-via-api"></a>
 
-`uview184syv9wftwngkay8d...`
+Ziga arịrịọ akwụkwọ ọnụahịa gaa na:
 
-3. Tinye uru n'ọhịa Block height
-
-* **Nhazi oge mbụ nwere e-akpa ego ọhụrụ (Mkpuru mgbake ọhụrụ):** tinye ogo block Zcash ugbu a (ị nwere ike ịlele ya na 3xpl.com/zcash) - nke a na-eme ka nyocha mbụ dị ngwa.
-* **Ịkwaga n'otu sava site na nhazi ochie naanị Sapling gaa na Unified Addresses / Orchard:** hapụ oghere a ka ọ ghara inwe ihe.
-* **Ịkwaga ụlọ ahịa gị gaa na sava ọhụrụ nwere otu e-akpa ego/UFVK ahụ:** nhọrọ, tinye ogo ọmụmụ - ogo dị nso nke iwu mbụ a kwụrụ n'ụlọ ahịa gị (daba ụbọchị iwu ahụ na 3xpl iji mee ka nyocha ahụ dị warara). Ọ bụrụ na ị maghị, hapụ ya ka ọ ghara inwe ihe.
-
-> Ọ bụghị e-akpa ego niile na-akwado mbupụ **Unified Full Viewing Key (UFVK)** ugbu a.  
-> Nhọrọ akwadoro:  
-> – [**Zkool**](https://github.com/hhanh00/zkool2/)  
-> – [**Zingo! Wallet (ụdị maka PC)**](https://zingolabs.org/)  
-> N'ime ngwa abụọ ahụ, chọọ mbupụ UFVK na ngalaba backup/mbupụ.
-
-Igodo ndị a na-akwado **mgbanwe adreesị na-akpaghị aka**, nke pụtara:
-- Onye ahịa ọ bụla na-enweta adreesị Kwụọ ụhgwọ **pụrụ iche**
-- Ị na-ahụ otu nguzozi **jikọtara ọnụ**
-
-Ị nwere ike ịchọta ndepụta ndakọrịta sara mbara na [ZecHub -> Wallets](https://zechub.wiki/wallets).
-
-Ozugbo juputara n'ọhịa niile, pịa **Chekwaa**.
-
----
-
-### Nwale Usoro Kwụọ Ụgwọ ZEC Gị
-
-Ekele - e-akpa ego Zcash gị ejikọọla na BTCPay Server.
-
-Ka anyị mee nnwale:
-
-1. Gaa na:
-
-`Invoices -> Create New`
-
-2. Mepụta invoice nnwale maka obere ego na ZEC.
-3. Zipu ego site na **e-akpa ego ọzọ** (ọ bụghị nke ejikọrọ na BTCPay).
-4. Ozugbo achọpụtara Azụmahia ahụ, ibe invoice ga-egosi emume a na-ahụ anya.
-5. Kwenye na ọnọdụ invoice gbanwere gaa na **Akwụla**.
-
-Ọ bụrụ na ihe niile arụ ọrụ - ị dịla njikere itinye Kwụọ ụhgwọ ZEC na weebụsaịtị gị site na API ma ọ bụ plugins CMS.
-
-## Ịjikọ BTCPay Server na Weebụsaịtị Gị
-
-Ozugbo ejikọrọ e-akpa ego Zcash gị na BTCPay Server, ị nwere ike ijikọ sistem Kwụọ ụhgwọ ahụ na weebụsaịtị gị.  
-E nwere ụzọ dị iche iche isi mee nke a - site na ịnweta API kpọmkwem ruo plugins dị njikere iji maka CMS ndị a ma ama.
-
----
-
-### Nhọrọ Njikọ
-
-- **Njikọ API**  
-  Dị mma maka weebụsaịtị ma ọ bụ sistem e wuru n'onwe ha na-enweghị CMS.  
-  Ọ na-enye gị njikwa zuru ezu n'ịmepụta invoice, nleba anya Kwụọ ụhgwọ, na ozi - niile n'ime interface na ezi uche nke gị.  
-  Ọ chọrọ ihe ọmụma mmemme bụ isi, ya mere onye mmepụta gị kacha mma ijikwa ọrụ a.
-
-- **Plugins CMS**  
-  Dị maka ikpo okwu dịka **WooCommerce**, **PrestaShop**, na ndị ọzọ.  
-  Plugins ndị a na-enye gị ohere ịnata Kwụọ ụhgwọ n'ime nkeji ole na ole - enweghị ide koodu achọrọ.
-
-- **Bọtịnụ Kwụọ Ụgwọ ma ọ bụ Iframe**  
-  Usoro kacha mfe.  
-  Zuru oke maka landing pages, weebụsaịtị nkeonwe, ma ọ bụ saịtị ọ bụla ebe naanị ihe ịchọrọ bụ itinye njikọ onyinye ma ọ bụ widget checkout.
-
----
-
-### Njikọ API
-
-Ọ bụrụ na ị na-eji ikpo okwu omenala (ma ọ bụ enweghị CMS ma ọlị), API bụ nhọrọ kacha mma.  
-Ọ na-enye gị mgbanwe zuru ezu: ị nwere ike ịmepụta invoices, soro ọnọdụ ha, nata ozi, ma jikwaa ahụmịhe onye ọrụ n'ụzọ zuru ezu.
-
-> Rịba ama: Ọbụna ụfọdụ plugins CMS na-eji API n'ime ya, ya mere ịmepụta API key na-abụkarị **nzọụkwụ mbụ achọrọ**, n'agbanyeghị usoro njikọ gị.
-
-Nzọụkwụ ọzọ: mepụta API key maka ụlọ ahịa gị wee malite iji [Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/) wuo njikọ gị.
-
-### Ịmepụta API Key
-
-Iji jikọọ BTCPay Server na weebụsaịtị ma ọ bụ ngwa gị, ị ga-achọ ịmepụta API key.
-
-1. Banye na BTCPay Server ma mepee **menu onye ọrụ** (akụkụ elu aka nri)
-2. Gaa na **API Keys**
-3. Pịa **Mepụta API key ọhụrụ**
-4. Tinye aha maka key gị
-5. Na ngalaba **Ikike**, mee ka ndị a rụọ ọrụ:
-   - `Can create invoice`
-   - `Can view invoice`
-   - *(Nhọrọ)* `Can modify store settings` - naanị ma ọ bụrụ na ịchọrọ njikwa n'ọkwa ụlọ ahịa
-
-6. Pịa **Mepụta**. API key nke gị ga-apụta - detuo ya ma debe ya n'enweghị nsogbu.
-
-> Key a na-enye ohere ịnweta invoices ụlọ ahịa gị.  
-> **Ekekọrịtala** ya n'ihu ọha ma ọ bụ kpughee ya na koodu akụkụ onye ahịa.
-
----
-
-### Ihe Atụ: Ịmepụta Invoice Site na API
-
-**Endpoint:**
-
-```
+```http
 POST /api/v1/stores/{storeId}/invoices
 Authorization: token {apiKey}
 Content-Type: application/json
 ```
 
-**Arịrịọ body:**
+Dịka ọmụmaatụ:
 
-```
+```json
 {
-  "amount": 5,
+  "amount": "0.01",
   "currency": "ZEC",
+  "metadata": {
+    "orderId": "order-123"
+  },
   "checkout": {
-    "speedPolicy": "HighSpeed",
-    "paymentMethods": ["Zcash"]
+    "paymentMethods": ["ZEC-CHAIN"]
   }
 }
 ```
 
-**Nzaghachi:**
+`ZEC-CHAIN` bụ njirimara usoro Kwụọ ụhgwọ plugin ahụ. Nzaghachi ahụ gụnyere **`id`** na **`checkoutLink`**. Chekwaa ID akwụkwọ ọnụahịa megide iwu ahụ ma zigara onye ahịa njikọ nkwụghachi ahụ. Mepụta akwụkwọ ọnụahịa ọhụrụ maka iwu ọhụrụ ọ bụla; ejila otu akwụkwọ ọnụahịa emechara ma ọ bụ kubiri ume dịka bọtịnụ Kwụọ ụhgwọ na-adịgide adịgide. Lee [Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/Invoices_CreateInvoice).
 
-Ị ga-enweta JSON object nwere:
+<a id="setting-up-a-webhook-optional"></a>
 
-* `invoiceId`
-* URL Kwụọ ụhgwọ nke ị nwere ike itinye na weebụsaịtị gị ma ọ bụ ziga onye ahịa
+### Ọkwa Kwụọ ụhgwọ
 
-Lee akwụkwọ zuru ezu:
-[Greenfield API – Mepụta Invoice](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/CreateInvoice)
+Tinye webhook n'ime ntọala ụlọ ahịa ka backend gị nata ihe omume akwụkwọ ọnụahịa. Njikọta polling a pụrụ ịdabere na ya nwekwara ike ịgụ ọnọdụ akwụkwọ ọnụahịa site na API.
 
----
+Maka njikọta webhook:
 
-### Ịtọlite Webhook (Nhọrọ)
+- Nyochaa header `BTCPay-Sig` site na iji nzuzo webhook na `HMAC-SHA256` nke ahụ arịrịọ mbụ.
+- Jikwaa nnyefe ugboro ugboro n'emezughị iwu ugboro abụọ.
+- Jiri `InvoiceSettled` ma nyochaa akwụkwọ ọnụahịa, iwu a tụrụ anya ya, ego, ụdị ego, na ihe pụrụ iche Kwụọ ụhgwọ tupu mmezu. Ihe omume nchọpụta naanị ezughị.
+- Debe nhazi Kwụọ ụhgwọ n'adabereghị na ntụgharị ihe nchọgharị; onye ahịa nwere ike imechi ibe nkwụghachi.
 
-Iji nata ozi ozugbo mgbe ọnọdụ invoice gbanwere (dịka mgbe anabatara Kwụọ ụhgwọ):
+[ntuziaka njikọta Greenfield](https://docs.btcpayserver.org/Developers/api/) na-ekpuchi ihe omume akwụkwọ ọnụahịa na njikwa webhook.
 
-1. Gaa na ntọala ụlọ ahịa gị -> **Webhooks**
-2. Tinye URL endpoint backend gị nke ga-ejikwa arịrịọ `POST` sitere na BTCPay Server
-3. BTCPay ga-eziga ozi na-akpaghị aka mgbe akwụghachiri invoice ma ọ bụ mgbe ọ gwụchara
+<a id="cms-integration"></a>
 
-A kọwara webhook payloads na retry logic n'ime akwụkwọ webhook gọọmenti [](https://docs.btcpayserver.org/FAQ/General/#how-to-create-a-webhook-).
+### WooCommerce
 
-> Ihe atụ njikọ dị maka asụsụ mmemme dị iche iche na docs BTCPay na ebe nchekwa GitHub.
+Jiri njikọta **BTCPay Server maka WooCommerce V2** a na-elekọta. Na WordPress, mepee **WooCommerce → Settings → BTCPay Settings** ma soro ọkachamara njikọ ya. Usoro ikike na-emepụta igodo API na webhook njikọta ahụ chọrọ. Mgbe ahụ mee gateway ahụ ka ọ rụọ ọrụ n'okpuru **WooCommerce → Settings → Payments**.
 
-### Njikọ CMS
+Mee ZEC ka ọ rụọ ọrụ n'ime ụlọ ahịa BTCPay ejikọrọ, wee nye iwu nnwale ma nyochaa na Kwụọ ụhgwọ na-agbanwe ọnọdụ iwu WooCommerce dịka i bu n'obi. Soro [ntuziaka WooCommerce V2 gọọmentị](https://docs.btcpayserver.org/WooCommerce/).
 
-BTCPay Server na-akwado plugins maka sistem njikwa ọdịnaya (CMS) ndị a ma ama.  
-Njikọ toro eto ma jiri ọtụtụ bụ nke **WordPress + WooCommerce**, na-eme ka ọ dị mfe ịnara Kwụọ ụhgwọ ZEC **n'edoghị koodu**.
+<a id="payment-button-or-iframe-no-cms-or-api-needed"></a>
 
----
+### Bọtịnụ na ụlọ ahịa dị mfe
 
-#### WooCommerce (WordPress)
+Maka weebụsaịtị kwụ ọtọ ma ọ bụ ibe onyinye, jiri **Pay Button** BTCPay mepụtara ma ọ bụ ngwa **Point of Sale**. Ndị a na-emepụta akwụkwọ ọnụahịa maka Kwụọ ụhgwọ. Maka bọtịnụ, mepee **Plugins → Pay Button**, mee ka imepụta akwụkwọ ọnụahịa ọha maka ụlọ ahịa rụọ ọrụ dịka enyere ntụziaka, ma detuo fọm emepụtara. Jiri ZEC arụnyere n'ime ụlọ ahịa nwalee bọtịnụ ma ọ bụ njikọ ngwa.
 
-BTCPay Server na-akwado plugin maka WooCommerce n'ụzọ gọọmenti.
+Njikọ `/i/{invoiceId}` nkịtị bụ nke otu akwụkwọ ọnụahịa. Enwere ike iziga ya onye ahịa ahụ maka Kwụọ ụhgwọ ahụ, mana ọ bụghị nkwụghachi a pụrụ iji ọzọ maka onye ọbịa ọ bụla. Lee [Bọtịnụ Kwụọ ụhgwọ](https://docs.btcpayserver.org/Apps/#payment-button) na [Ebe ire ahịa](https://docs.btcpayserver.org/Apps/#point-of-sale-app).
 
-Nzọụkwụ iji jikọọ:
+<a id="hosting-btcpay-server-at-home-with-cloudflare-tunnel"></a>
 
-1. Wụnye plugin **BTCPay maka WooCommerce** site na ndekọ plugin WordPress ma ọ bụ site na GitHub.
-2. Na panel nchịkwa WordPress gị, gaa na:
+## Ịnabata n'ụlọ
 
-`WooCommerce -> Settings -> Payments`
+BTCPay nwere ike ịrụ ọrụ na sava ụlọ ma ọ bụrụ na ọ na-adị mgbe ndị ahịa na-akwụ ụgwọ. Tunnel Cloudflare nwere ike ime ka interface weebụ ruo mmadụ n'enweghị mbufe port nbata. Soro [ntuziaka Tunnel Cloudflare BTCPay](https://docs.btcpayserver.org/Docker/cloudflare-tunnel/) maka ntinye dabara na stack Docker.
 
-3. Chọta **BTCPay** na ndepụta ma pịa **Hazie**
-4. Tinye URL BTCPay Server gị ma soro ntụziaka ikikere  
-   (a na-akwado ịmepụta API key na-akpaghị aka)
-5. Mee ka usoro Kwụọ ụhgwọ rụọ ọrụ ma chekwaa ntọala gị
+Maka tunnel ejiri aka na-achịkwa, `cloudflared tunnel login` na-emepụta asambodo akaụntụ; `cloudflared tunnel create` na-emepụta faịlụ nzere `<UUID>.json` tunnel. Jiri ụzọ faịlụ ahụ n'ezie n'ime nhazi ahụ ma mepụta ụzọ DNS n'ụzọ doro anya. Ndị a bụ nzere na nzọụkwụ dị iche; lee Cloudflarentuziaka tunnel mpaghara [](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/do-more-with-tunnels/local-management/create-local-tunnel/).
 
-> Ntụziaka zuru ezu, nkuzi vidio, na nduzi nchọpụta nsogbu dị na akwụkwọ plugin.
+Cloudflare na-aghọ onye etiti maka okporo ụzọ HTTPS weebụsaịtị. Tunnel nwere ike izochi Adreesị akpa ego mbido n'aka ndị ọbịa nkịtị, mana ọ naghị eme ka nkwụghachi bụrụ nke amaghị aha nye Cloudflare. Kpughee interface weebụ BTCPay site na tunnel, ọ bụghị endpoint Zkool GraphQL ma ọ bụ node RPC.
 
-Ị ga-ahụkwa nhọrọ njikọ CMS ndị ọzọ n'otu ngalaba ahụ nke docs BTCPay.
+<a id="conclusion"></a>
+<a id="resources"></a>
 
----
+## Akwụkwọ ntụaka
 
-### Bọtịnụ Kwụọ Ụgwọ ma ọ bụ Iframe (Enweghị CMS ma ọ bụ API Achọrọ)
-
-Ọ bụrụ na ị naghị eji CMS ma ị chọghị ịrụ ọrụ na APIs, ụzọ kachasị mfe isi nata Kwụọ ụhgwọ ZEC bụ **itinye njikọ Kwụọ ụhgwọ ma ọ bụ widget** ozugbo na weebụsaịtị gị.
-
-Usoro a dị mma maka:
-
-- Landing pages
-- Saịtị portfolio
-- Blọgụ ma ọ bụ ibe static
-- Ọrụ na-enweghị sava backend
-
----
-
-#### Nhọrọ 1: Bọtịnụ Kwụọ Ụgwọ (Njikọ)
-
-1. Na BTCPay Server, jiri aka mepụta invoice na ngalaba **Invoices**
-2. Detuo njikọ Kwụọ ụhgwọ, dịka ọmụmaatụ:
-
-`[https://btcpay.example.com/i/abc123](https://btcpay.example.com/i/abc123)`
-
-3. Tinye njikọ ahụ na HTML gị:
-
-```
-<a href="https://btcpay.example.com/i/abc123" target="_blank">
-  Pay with ZEC
-</a>
-```
-
----
-
-#### Nhọrọ 2: Invoice Etinyere (Iframe)
-
-Iji gosipụta invoice ozugbo na saịtị gị, jiri iframe:
-
-`<iframe src="https://btcpay.example.com/i/abc123" width="600" height="350" frameborder="0"></iframe>`
-
-> Ị nwere ike ihazi bọtịnụ ahụ ma ọ bụ iframe container ka ọ daba na nhazi saịtị gị - BTCPay Server na-enye ohere nhazi theme mgbanwe nke ibe invoice.
-
-## Mmechi
-
-Nduzi a dị ogologo - mana ọ na-ekpuchi naanị akụkụ ntọala nke ijikọ Kwụọ ụhwọ [payments] Zcash na BTCPay Server.
-
-Interface BTCPay Server na-enye ọtụtụ ọrụ karịa ihe anyị gosiri ebe a. Ọ dabara nke ọma, UI dị n'asụsụ dị iche iche (gụnyere Russian), nke na-eme ka ọ dị mfe inyocha ma nwalee ihe ndị ọzọ.
-
-BTCPay bụ ngwá ọrụ na-agbanwe agbanwe nke ukwuu. Ị nwere ike:
-
-* Ịnabata ọtụtụ ụlọ ahịa nọọrọ onwe ha n'otu instance
-* Kọwaa ọrụ na ikike omenala maka ndị otu - site n'ile iwu anya naanị ruo n'ọrụ admin zuru ezu
-* Jiri domains na branding nke gị
-* Hazie webhooks, e-akpa ego ndabere, na ọbụna ohere Tor
-* Hazie ntọala dị elu dịka iwu ụtụ isi, koodu mbelata, nhazi peeji checkout, mgbochi usoro Kwụọ ụhwọ, na ndị ọzọ
-
-E wuru BTCPay dịka nhọrọ open-source dochie ndị na-enye Kwụọ ụhwọ centralized. Ọ bụrụ na ị na-achọ ịnakwere Kwụọ ụhwọ nke onwe ZEC na-enweghị ndị etiti, ikpo okwu a kwesịrị n'ezie ka ị lebara ya anya.
-
-Anyị na-achọ ka ị nwee ihe ịga nke ọma n'ịchọpụta ecosystem BTCPay na ime ka Kwụọ ụhwọ gị bụrụ nke gị n'ezie.
-
-## Akụrụngwa
-
-* [BTCPay ServerWeebụsaịtị Gọọmentị](https://btcpayserver.org/)
-* [Ajụjụ a na-ajụkarị gbasara BTCPay](https://docs.btcpayserver.org/FAQ/)
-* [BTCPay Server Ebe nchekwa GitHub](https://github.com/btcpayserver/btcpayserver)
-* [BTCPay Server Ngosipụta Mainnet](https://mainnet.demo.btcpayserver.org/login?ReturnUrl=%2F)
-* [Zcash Plugin maka BTCPay (GitHub)](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-* [Zcash Nduzi ntinye Plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/installation.md)
-* [Ọmụmatụ zcash-lightwalletd.custom.yml omenala](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml)
-* [lightwalletd Faịlụ Compose Docker (Zebra)](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml)
-* [Akwụkwọ API Key BTCPay (Greenfield API)](https://docs.btcpayserver.org/API/Greenfield/v1/#tag/API-Keys)
-* [Mepụta Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/get-started/create-remote-tunnel/)
-* [Zcash Ndepụta ndakọrịta e-akpa ego (ZecHub)](https://zechub.wiki/wallets)
-* [Zebra + lightwalletd na Raspberry Pi 5 (ZecHub)](https://free2z.com/ZecHub/zpage/zcash-101-zebra-lightwalletd-sync-journal-on-raspberry-pi-5)
+- [Mwepụta plugin Zcash 2.0.0](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0)
+- [Nhazi na mbugharị plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0)
+- [Ntinye Docker BTCPay gọọmentị](https://github.com/btcpayserver/btcpayserver-docker)
+- [Iberibe Zcash Docker dị ugbu a](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml)
+- [Ntụaka Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/)
+- [Nkwado na iweghachite BTCPay](https://docs.btcpayserver.org/Docker/backup-restore/)

@@ -130,7 +130,7 @@ D’après le guide d’exploitation de service de portefeuilles :
 
 * Dépôt [Zinder GitHub](https://github.com/ZcashFoundation/zinder)
 * Versions [Zinder](https://github.com/ZcashFoundation/zinder/releases) et [journal des modifications](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Ce qu’est et ce que n’est pas Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* Guides d’exploitation [Déploiement sur une VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) et [image de service de portefeuilles](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Fonctionnement de Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Déploiement de Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) et [déploiement sur une VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Dernière mise à jour :** novembre 2026

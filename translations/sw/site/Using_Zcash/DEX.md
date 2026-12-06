@@ -118,3 +118,12 @@ ___
 
 - Tovuti: https://zcashto.cash/
 - Maelezo: Utoaji wa fedha taslimu kutoka ZEC hadi fedha fiat usiohifadhiwa na mtu mwingine kupitia Peer. Tuma ZEC ya faragha [shielded] na upokee malipo katika programu za malipo za kila siku kama Venmo, Cash App, Revolut, Zelle, Chime, na Monzo katika maeneo zaidi ya 100. Hakuna akaunti ya CEX inayohitajika; escrow hukamilika baada ya thibitisho [proof] la malipo ya fiat.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Tovuti: https://unpair.xyz
+- Maelezo: Badilisha [Swap] mali yoyote kwa nyingine kupitia bwawa la faragha [shielded pool] la Zcash. Chagua ni nani anayeshikilia ZEC kati ya hatua mbili: pochi [wallet] ya matumizi ya mara moja katika kivinjari chako, seva ya Unpair, au pochi yako mwenyewe ya Zcash. Hakuna akaunti. Chanzo huria [Open source].

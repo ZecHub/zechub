@@ -118,3 +118,12 @@ ___
 
 - Site web : https://zcashto.cash/
 - Description : Conversion non dépositaire de ZEC en monnaie fiduciaire via Peer. Envoyez des ZEC protégés et recevez les versements dans des applications de paiement courantes comme Venmo, Cash App, Revolut, Zelle, Chime et Monzo, dans plus de 100 zones géographiques. Aucun compte sur un CEX requis ; le séquestre est libéré après la preuve du paiement en monnaie fiduciaire.
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- Site web : https://unpair.xyz
+- Description : Échangez n’importe quel actif contre un autre via le pool protégé de Zcash. Choisissez qui détient les ZEC entre les deux sauts : un portefeuille à usage unique dans votre navigateur, le serveur de Unpair ou votre propre portefeuille Zcash. Aucun compte. Open source.

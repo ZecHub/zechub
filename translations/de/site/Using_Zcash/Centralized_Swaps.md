@@ -141,3 +141,12 @@ ___
 
 - Website: https://leodex.io/
 - Beschreibung: Cross-Chain-Swaps ohne Konto und ohne KYC. Sende BTC, ETH und mehr aus jeder Wallet, Exchange oder Cold Storage an eine einmalige Einzahlungsadresse und erhalte ZEC — keine Wallet-Verbindung erforderlich.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Webseite: https://ghostswap.io/zcash-exchange/
+- Beschreibung: Tausche ZEC gegen 1,600+ Coins, darunter BTC, ETH, USDT und XMR. Für den Start eines Swaps sind weder ein Konto noch eine E-Mail-Adresse oder das Hochladen eines Ausweisdokuments erforderlich, und die Coins gehen direkt an deine eigene Wallet. Ein Tor-Onion-Mirror ist verfügbar.

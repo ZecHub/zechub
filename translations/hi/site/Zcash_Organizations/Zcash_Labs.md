@@ -190,6 +190,12 @@ Zcash Labs की भूमिका को Zcash तकनीक और अप�
 
 ---
 
+## डेवलपर उपकरण
+
+Zcash Labs भी **[GitHub](https://github.com/zcashlabs)** पर ओपन-सोर्स डेवलपर उपकरण (open-source developer tooling) प्रकाशित करता है। इसमें **zcash.js**, एक TypeScript/JavaScript SDK ([Zcash JS डेवलपर गाइड](/guides/zcash-js) देखें); **Thus Spoke Zakura**, नोड, लाइट वॉलेट सर्वर, डैशबोर्ड और फॉसेट वाला एक अस्थायी Regtest परिवेश ([Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash) देखें); और **zcash-skills**, एजेंट कौशलों का एक सेट है जो AI कोडिंग एजेंटों को Zcash के प्रोटोकॉल, लाइब्रेरी और उपकरणों का नवीनतम ज्ञान प्रदान करता है ([Zcash एजेंट कौशल](/guides/zcash-agent-skills) देखें)।
+
+---
+
 ## विकास की दिशाएँ
 
 जब संगठन को जनता के सामने पेश किया गया, तब Zcash Labs ने कहा था कि अतिरिक्त परियोजनाओं और इंटीग्रेशन पर काम चल रहा है, जिनकी अभी घोषणा नहीं की गई है। इस कार्य से संबंधित जानकारी धीरे-धीरे जारी करने की योजना है, जैसे-जैसे प्रत्येक परियोजना पेश किए जाने के लिए तैयार होगी।

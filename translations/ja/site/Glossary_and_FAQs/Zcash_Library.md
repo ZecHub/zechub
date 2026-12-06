@@ -87,7 +87,7 @@ Zcashに関連する主要な用語、概念、リソースを網羅した用語
 | 用語 | 定義 |
 |------|-----------|
 | Index | CoinDeskのZCXインデックスは、Zcashの米ドル相当のリアルタイムスポットレートを示します。[価格インデックス](https://www.coindesk.com/indices/zcx/) |
-| Integrations | 多数のサードパーティプロバイダーを通じて、Zcashによる支払いを受け付けることができます。[決済処理事業者](https://z.cash/zcash-for-business/) |
+| Integrations | 多数のサードパーティプロバイダーを通じて、Zcashによる支払いを受け付けることができます。[決済処理事業者](/using-zcash/payment-processors) |
 | Interactive Proof System | 2者間、すなわち証明者と検証者のメッセージ交換として計算をモデル化する抽象機械です。 |
 | Investment | Zcashへのエクスポージャーを得たい機関投資家またはファミリーオフィスには、多数の金融オプションが利用可能です。[完全な一覧](https://z.cash/investors/) |
 | Ironwood | ネットワークアップグレードNU6.3であり、2026年7月28日からブロック3,428,143でメインネット上で稼働しています。Ironwoodは、修正済みのOrchard回路に基づく新しいシールドされたプールを追加し、元のOrchardプールを封鎖するため、誰でも流通供給量が正しいことを確認できます。そのコンセンサスルールは[ZIP 258](https://zips.z.cash/zip-0258)で規定されています。[Ironwood](/zcash-tech/ironwood) |

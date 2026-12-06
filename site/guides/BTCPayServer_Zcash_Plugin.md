@@ -1,914 +1,280 @@
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/BTCPayServer_Zcash_Plugin.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
+
 # BTCPay Server with Zcash Support: Full Installation and Integration Guide
 
-BTCPay Server allows online businesses to accept cryptocurrency payments directly, without intermediaries or custodians. This guide walks you through the complete process of setting up BTCPay Server with native support for Zcash shielded payments.
+BTCPay Server lets a merchant create invoices and accept ZEC directly into a wallet they control. The Zcash plugin connects each store to a separate receiving account through a viewing key, so the payment server can detect payments without holding the keys needed to spend them.
 
-> This documentation focuses on integrating Zcash into your BTCPay Server instance.  
-> It supports both **full node (Zebra)** and **lightwalletd-based setups**.
+This guide covers **Zcash plugin 2.0.0**, released on **30 November 2026**, and the official Docker deployment. Version 2.0 adds multiple store wallets, a Zkool GraphQL backend, and mempool notifications. Its declared minimum BTCPay Server version is **2.3.7**. See the [release notes](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0) and [plugin requirements](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/ZCashPlugin.cs).
 
----
+> Already accepting ZEC with an older plugin? Read [Upgrading an existing store](#upgrading-an-existing-store) before changing the plugin or wallet service. The old global wallet is not automatically converted into independent store wallets.
 
-## Table of Contents
+<a id="table-of-contents"></a>
 
-- [Why Use BTCPay Server with Zcash](#why-use-btcpay-server-with-zcash)
-- [How BTCPay Server Works](#how-btcpay-server-works)
-- [Where Are Funds Stored? Who Controls the Private Keys?](#where-are-funds-stored-who-controls-the-private-keys)
-- [How to Set Up BTCPay Server for Accepting Zcash](#how-to-set-up-btcpay-server-for-accepting-zcash)
-  - [Deploying BTCPay Server with Zcash Support](#deploying-btcpay-server-with-zcash-support)
-  - [Running Your Own Zcash Full Node (Zebra + lightwalletd)](#running-your-own-zcash-full-node)
-  - [Connecting to an External lightwalletd Node (Custom Configuration)](#connecting-to-an-external-lightwalletd-node)
-  - [Hosting BTCPay Server at Home with Cloudflare Tunnel](#hosting-btcpay-server-at-home-with-cloudflare-tunnel)
-- [Configuring the Zcash Plugin in the BTCPay Server Web Interface](#configuring-the-zcash-plugin-in-the-btcpay-server-web-interface)
-- [Integrating BTCPay Server with Your Website](#integrating-btcpay-server-with-your-website)
-  - [API Integration](#api-integration)
-    - [Generating an API Key](#generating-an-api-key)
-    - [Example: Creating an Invoice via API](#example-creating-an-invoice-via-api)
-    - [Setting Up a Webhook](#setting-up-a-webhook-optional)
-  - [CMS Integration](#cms-integration)
-  - [Payment Button or Iframe](#payment-button-or-iframe-no-cms-or-api-needed)
-- [Conclusion](#conclusion)
-- [Resources](#resources)
+## Contents
 
+- [Privacy and control of funds](#privacy-and-control-of-funds)
+- [Installing BTCPay Server with Zcash](#installing-btcpay-server-with-zcash)
+- [Choosing a lightwalletd connection](#choosing-a-lightwalletd-connection)
+- [Connecting a store wallet](#connecting-a-store-wallet)
+- [Upgrading an existing store](#upgrading-an-existing-store)
+- [Testing a payment](#testing-a-payment)
+- [Connecting your website](#connecting-your-website)
+- [Hosting at home](#hosting-at-home)
+- [Documentation](#documentation)
 
----
+<a id="why-use-btcpay-server-with-zcash"></a>
 
-## Why Use BTCPay Server with Zcash
+## Privacy and control of funds
 
-Online commerce increasingly accepts cryptocurrency. It's fast, global, and works without banks. This benefits both merchants and customers. But there's an important detail that many overlook.
+A fully shielded Zcash payment hides the sender, recipient, and transferred amount from public blockchain observers. The transaction still exists on the blockchain, and information such as its fee remains public. A payment involving a transparent address exposes information on that transparent side. See [Anatomy of a Zcash transaction](https://zodl.com/anatomy-of-zcash/).
 
-When placing an order, the customer typically provides personal information: name, shipping address, and phone number. If the payment is made using a public blockchain - such as Bitcoin, Ethereum, or stablecoins on Ethereum or Tron - the transaction becomes permanently visible for analysis.
+Shielding does not remove the information a customer gives a shop. The merchant still knows the order and payment details; the checkout server and any services handling its web traffic also have their own visibility. Protect customer records as well as payment data.
 
-Anyone, even without knowing what was ordered, can:
+<a id="how-btcpay-server-works"></a>
 
-- see when and how much was paid  
-- trace where the funds came from and where they went  
-- link a cryptocurrency address to a real person if there's any point of correlation (for example, a leaked email or shipping name)
+In plugin 2.0, the payment path is:
 
-This means that a single purchase may reveal a customer's entire financial history.
+1. Your website asks BTCPay Server to create an invoice.
+2. The plugin requests a receiving address from the store's watch-only Zkool account.
+3. Zkool scans Zcash data supplied by a public or self-hosted `lightwalletd` service.
+4. BTCPay tracks the payment and updates the invoice according to its confirmation settings.
+5. Your website receives a notification or checks the invoice through the API.
 
-And it works the other way as well. If a merchant's address has ever appeared on-chain, they become exposed. Competitors and third-party observers can track payment volumes, supplier activity, and the structure of business flows.
+<a id="where-are-funds-stored-who-controls-the-private-keys"></a>
 
-### The combination of BTCPay Server and Zcash can solve this.
+Keep the spending wallet and its seed phrase separate from the server. Import only the **Unified Full Viewing Key (UFVK)** into BTCPay. A viewing key reveals wallet information but cannot authorize spending. It is still sensitive: someone who obtains it can inspect the activity it covers.
 
+Each store needs its own distinct Zcash account. Multiple stores can share the host's Zkool service, but the host administrator can see their payment information. This is separation between store accounts within a shared service, not secrecy from the server operator. The [plugin README](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration) describes this arrangement.
 
-BTCPay Server is a free and decentralized system for receiving cryptocurrency payments.  
-It is not a payment intermediary and does not hold any funds. All payments go directly to the merchant's wallet.  
-This can be a personal wallet or a multisig setup within an organization.
+Keeping spending keys off the server protects existing funds from being spent with a stolen viewing key. It does not make a compromised checkout harmless: an attacker controlling the website could replace the address shown to future customers.
 
-The server handles coordination tasks:
+<a id="how-to-set-up-btcpay-server-for-accepting-zcash"></a>
+<a id="deploying-btcpay-server-with-zcash-support"></a>
+<a id="preparing-your-server"></a>
 
-- generates a unique address for each order  
-- tracks when payment is received and links it to the order  
-- issues receipts and notifications  
-- provides a payment interface for the customer  
+## Installing BTCPay Server with Zcash
 
-Everything runs under the control of the store owner, without relying on third-party services.
+### Prepare the host
 
-Zcash is a cryptocurrency built on zero-knowledge proofs. It supports a fully private transaction model.  
-When using shielded addresses (hereafter simply called “addresses”), the sender, the recipient, and the transaction amount are not revealed on the blockchain.
+Use a supported Linux host, administrative shell access, a domain, and persistent storage for BTCPay's database and wallet data. Use a current BTCPay release compatible with the plugin. For the public HTTPS setup below, point the domain at the host and follow BTCPay's port and firewall requirements. Follow the [official Docker deployment instructions](https://docs.btcpayserver.org/Docker/installation/) for operating-system prerequisites and installation of Docker.
 
-For online stores, this means:
+The default Zcash configuration uses a public `lightwalletd` service and does not download a full Zcash node. Running your own Zebra node needs substantially more memory and disk space; use the current [Zebra requirements](https://zebra.zfnd.org/user/requirements.html) when sizing that host.
 
-- The buyer can complete the payment without revealing their financial history  
-- The seller receives payment without exposing their address, sales volume, or transaction structure  
-- No external observer can link the payment to the order or to customer data
+### Install a new server
 
-### Practical Example
+Run the following in the administrative shell described by the BTCPay Docker instructions. Replace `btcpay.example.com` with your domain:
 
-A user places an order and selects Bitcoin or USDT as the payment method.  
-The website generates a payment address and displays the amount.  
-After the payment is made, this address is stored on the blockchain and becomes public.  
-An attacker only needs to link one order to the address to gain long-term visibility into its entire transaction history.
-
-Now imagine the same situation with Zcash.  
-BTCPay Server generates a shielded address. The buyer sends the payment.  
-From the blockchain's perspective, nothing happens. There is no public data to analyze.  
-The server receives confirmation, links it to the order, and completes the process.
-
-For any outsider, it looks like nothing occurred.  
-All logic remains between the store and the customer - as it should.
-
-This solution doesn't compromise automation or usability.  
-Everything works the same as with other cryptocurrencies, just without the risk of data leaks.
-
-
-
-## How BTCPay Server Works
-
-BTCPay Server acts as a payment processing bridge between your e-commerce platform and the blockchain. Here's how the flow works:
-
-1. **The customer places an order** on your website (e.g. WooCommerce, Magento, or any platform with BTCPay integration).
-
-2. **The store requests a payment invoice** from BTCPay Server. The server generates a unique invoice with:
-   - The order amount
-   - A countdown timer
-   - A Zcash Unified Address (UA) - e.g., `u1...` - which includes an Orchard (shielded) receiver by default.
-
-3. **The customer sees the payment page** and sends ZEC to the provided address.
-
-4. **BTCPay Server monitors the blockchain**, checking the payment against:
-   - The expected amount
-   - The receiving address
-   - The invoice timestamp
-
-5. **Once the transaction is detected and confirmed**, BTCPay notifies the store.
-
-6. **The customer receives a payment confirmation.** Optionally, the server can send a receipt via email.
-
-This entire process happens **automatically**, with no intermediaries or custodians.  
-BTCPay Server does **not hold any funds** - it simply connects the order system to the blockchain securely and privately.
-## Where Are Funds Stored? Who Controls the Private Keys?
-
-BTCPay Server is **not** a wallet and does **not require private keys**.  
-All funds go **directly** to the merchant's wallet. Security is ensured by using a **viewing key-based architecture**.
-
-### How It Works
-
-- **The wallet is created in advance.**  
-  The merchant uses a Zcash wallet that supports viewing keys - such as [Zkool](https://github.com/hhanh00/zkool2/) or [Zingo! Wallet](https://zingolabs.org/).  
-  A full list is available at [ZecHub.wiki](https://zechub.wiki/wallets).
-
-- **BTCPay Server connects via a viewing key.**  
-  A viewing key is a **read-only key**: it can detect incoming payments and generate new receiving addresses,  
-  but it cannot spend funds. The server does not store seed phrases or private keys.
-
-- **Blockchain data is accessed through a `lightwalletd` server.**  
-  You can use a public node like `https://zec.rocks`, or run your own `Zebra + lightwalletd` stack for full sovereignty.
-
-- **Each order gets a unique address.**  
-  Viewing keys allow the server to derive new Zcash shielded addresses for every invoice,  
-  enabling secure payment tracking and preventing address reuse.
-
-- **You retain full control over the funds.**  
-  Even if the server is compromised, no one can steal your money - only payment metadata could be exposed.
-
-This design separates **infrastructure** from **asset control**.  
-You can update, migrate, or reinstall BTCPay Server without putting any funds at risk.
-
-## How to Set Up BTCPay Server for Accepting Zcash
-
-In the previous sections, we explained how BTCPay Server works with Zcash and why it matters for privacy-preserving payments. Now it's time to get hands-on.
-
-Your exact setup will depend on several factors:
-
-- Do you already have a BTCPay Server instance?
-- Do you want to use a public lightwalletd or run your own full node?
-- Will the server run on a VPS or at home?
-
-This chapter covers all current configuration scenarios - from minimal setups to fully sovereign deployments.
-
-We'll walk through the following:
-
-- How to deploy everything from scratch on a VPS, including the full node (Zebra)
-- How to run BTCPay Server at home while keeping your IP hidden using **Cloudflare Tunnel**
-- How to enable and configure Zcash support inside the BTCPay Server web interface
-- How to integrate BTCPay with your website or online store
-
-
-## Deploying BTCPay Server with Zcash Support
-
-Let's move on to the actual setup. In this section, we'll install BTCPay Server with Zcash support - either on a fresh VPS or by adding ZEC support to an existing instance.
-
-If you already have BTCPay Server running (e.g. for BTC or Lightning), you don't need to reinstall everything - just enable the ZEC plugin.
-
-We'll walk through various configurations, from minimal setups using a public `lightwalletd` node to fully sovereign installations with your own full node.  
-The best option depends on your server location and how much independence you want from external infrastructure.
-
-> Official plugin documentation:  
-> [https://github.com/btcpay-zcash/btcpayserver-zcash-plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
->
-> **Warning - one wallet per instance:**  
-> The Zcash plugin uses **one shared wallet** across **all stores** in the BTCPay instance.  
-> If you host multiple independent stores on one instance, they will share the same Zcash wallet.  
-> Use separate instances if you need strict wallet isolation.
-
----
-
-### Recommended VPS Configuration
-
-Before installing, make sure you have:
-
-- A VPS with **Ubuntu 22.04+**
-- A domain name pointing to your server's IP address (via DNS)
-- `git`, `docker`, and `docker-compose` installed
-- SSH access to the server
-
----
-
-## Preparing Your Server (hidden part)
-
-<details>
-  <summary>Click to expand</summary>
-
-To deploy BTCPay Server with Zcash support, you will need the following:
-
-### 1. VPS with Ubuntu 22.04 or newer
-
-We recommend using a minimal installation of **Ubuntu Server 22.04 LTS**.  
-Any VPS provider that offers a dedicated IP address will work.  
-
-**Minimum requirements**:  
-- 2 CPU cores  
-- 4 GB RAM  
-- 40 GB disk space  
-
-This setup is sufficient if you're using lightwalletd for Zcash.  
-If you plan to run a **full Zcash node**, you'll need **at least 300 GB** of free disk space.
-
----
-
-### 2. Domain name pointing to your server
-
-In your DNS provider's dashboard, create an `A` record for a subdomain  
-(e.g. `btcpay.example.com`) that points to your VPS IP address.  
-
-This domain will be used to access BTCPay Server from the browser  
-and to automatically generate a **free SSL certificate** via Let's Encrypt.
-
----
-
-### 3. SSH access to the server
-
-To install BTCPay Server, you must connect to your VPS via SSH.  
-From your terminal, run:
-
-`ssh root@YOUR_SERVER_IP`
-
-If you use macOS, Linux, or WSL on Windows, SSH is already available in the terminal.
-On plain Windows, use an SSH client like **PuTTY**.
-
----
-
-### 4. Install Git, Docker, and Docker Compose
-
-Once connected via SSH, update your system packages and install the required components:
-
-```
-sudo apt update && sudo apt upgrade -y
-sudo apt install git curl docker.io docker-compose-plugin -y
-sudo systemctl enable docker
-```
-
-> On Ubuntu 22.04 and newer, `docker-compose` from APT is deprecated.
-> The recommended package is `docker-compose-plugin`, which provides the `docker compose` command (note the space instead of a dash).
-
-Your server environment is now ready for installing BTCPay Server.
-
-</details>
-
----
-
-### Step 1: Clone the Repository
-
-Create a working directory and download the BTCPay Server Docker deployment:
-
-```
-mkdir BTCPayServer
-cd BTCPayServer
+```bash
+mkdir -p ~/BTCPayServer
+cd ~/BTCPayServer
 git clone https://github.com/btcpayserver/btcpayserver-docker
 cd btcpayserver-docker
-```
 
----
-
-### Step 2: Export Environment Variables
-
-Replace `btcpay.example.com` with your actual domain:
-
-```
 export BTCPAY_HOST="btcpay.example.com"
 export NBITCOIN_NETWORK="mainnet"
-export BTCPAYGEN_CRYPTO1="btc"
-export BTCPAYGEN_CRYPTO2="zec"
-export BTCPAYGEN_REVERSEPROXY="nginx"
+export BTCPAYGEN_CRYPTO1="zec"
 export BTCPAYGEN_LIGHTNING="none"
-```
+export BTCPAYGEN_REVERSEPROXY="nginx"
 
-> If you plan to add Monero or Litecoin later, you can include them now:
-
-```
-export BTCPAYGEN_CRYPTO3="ltc"
-export BTCPAYGEN_CRYPTO4="xmr"
-```
-
-You can add new coins at any time by exporting the appropriate variables and rerunning the setup script:
-
-`. ./btcpay-setup.sh -i`
-
-For this guide, we'll focus on **Zcash only**.
-
----
-
-### Step 3: Run the Installer
-
-Run the setup script to build and launch the server:
-
-`. ./btcpay-setup.sh -i`
-
-The script will install dependencies, generate the `docker-compose.yml`, start services, and configure `systemd`.
-This takes about 5 minutes.
-
-Once complete, your BTCPay Server instance will be available at:
-
-`https://btcpay.example.com`
-
-> If you're modifying an existing installation (e.g. adding ZEC), be sure to stop and restart the server with new settings:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-btcpay-down.sh
 . ./btcpay-setup.sh -i
 ```
 
-Then proceed to the next section to configure Zcash in the BTCPay Server web interface.
+This example enables ZEC. To accept Bitcoin too, run `export BTCPAYGEN_CRYPTO2="btc"` before running setup and budget for the additional node. On an existing installation, preserve its enabled currencies and other settings; add ZEC in an unused `BTCPAYGEN_CRYPTO` slot.
 
+Use the **official `btcpayserver/btcpayserver-docker` repository**. Its current [Zcash fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml) runs Zkool GraphQL. Older instructions that use the `btcpay-zcash` fork's `feat/zec` branch describe the previous wallet backend.
 
+Open your HTTPS address and register the first account promptly; it becomes the server administrator. Create a store, then open **Plugins → Plugin Directory** and install **Zcash**. Confirm that the selected package is **2.0.0**, as listed in the [plugin directory entry](https://plugin-builder.btcpayserver.org/public/plugins/zcash-plugin), and restart BTCPay when prompted. Check the result under **Plugins → Installed Plugins**.
 
-## Running Your Own Zcash Full Node
+### Check the wallet service
 
-If you prefer **not** to rely on public `lightwalletd` nodes, you can deploy your own full Zcash node along with lightwalletd on the same server.  
-This gives you **full autonomy** - no external dependencies, no trust required.
+The current Docker fragment provides these BTCPay settings:
 
----
-
-### Step 1: Ensure Sufficient Disk Space
-
-A full Zcash node (Zebra + lightwalletd) currently requires **300+ GB** of disk space, and it continues to grow.
-
-Breakdown:
-
-- The Zebra blockchain database: ~260-270 GB
-- lightwalletd indexing: ~15-20 GB
-
-#### Recommended storage:
-
-- **400 GB+** if the server is used **only** for Zcash payments
-- **800 GB+** if the server also runs BTCPay Server, PostgreSQL, Nginx, etc.
-
-> Ideally use an SSD/NVMe disk with **1 TB capacity**, especially if you don't plan to prune data regularly.
-
----
-
-### Step 2: Set Environment Variables
-
-Append the following to your environment setup to activate the full node configuration:
-
+```text
+BTCPAY_ZEC_WALLET_BACKEND_TYPE=ZkoolGraphQL
+BTCPAY_ZEC_WALLET_GRAPHQL_URI=http://zkool_graphql:8000/graphql
 ```
+
+The GraphQL endpoint is a wallet-management service, not a public checkout endpoint. The default fragment permits unauthenticated access inside the Docker network and does not publish port 8000 to the host. Keep access limited to trusted services. Use a dedicated receiving database; do not attach a spending-wallet service.
+
+For a separately managed, JWT-authenticated Zkool service, the plugin supports `BTCPAY_ZEC_WALLET_GRAPHQL_TOKEN`. Protect the connection and manage token expiry as described in the [configuration reference](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration).
+
+## Choosing a lightwalletd connection
+
+### Use the default public service
+
+The standard `zcash` fragment starts Zkool with `--lwd-url https://zec.rocks:443`. No extra fragment is needed. Availability and synchronization depend on that service as well as your own host.
+
+<a id="connecting-to-an-external-lightwalletd-node"></a>
+
+### Connect to another service
+
+Copy the current Zcash fragment before customizing it:
+
+```bash
+cd ~/BTCPayServer/btcpayserver-docker
+cp docker-compose-generator/docker-fragments/zcash.yml \
+   docker-compose-generator/docker-fragments/zcash-external.custom.yml
+```
+
+In `zcash-external.custom.yml`, change the URL immediately after `--lwd-url` to your chosen `lightwalletd` endpoint. Keep the Zkool service, volumes, and BTCPay GraphQL settings in the file. Use TLS for a connection over a public network.
+
+For an otherwise uncustomized deployment, select it with:
+
+```bash
+export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash;zcash-fullnode"
+export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-external.custom"
+. ./btcpay-setup.sh -i
+```
+
+If you already use other optional fragments, retain them in the semicolon-separated lists and remove conflicting Zcash selections. A `.env` entry named `ZCASH_LIGHTWALLETD` does not change the endpoint in the current fragment.
+
+<a id="running-your-own-zcash-full-node"></a>
+
+### Run your own node
+
+The official deployment also includes a [Zcash full-node fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml) containing Zebra, `lightwalletd`, and Zkool. Review its current images, resource requirements, and configuration before enabling it. In a configuration without other optional fragments, select it with:
+
+```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash"
 export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-fullnode"
-```
-
-This will include the `zcash-fullnode` fragment, which launches both `zebrad` and `lightwalletd` inside BTCPay Server.
-
----
-
-### Step 3: Re-run the Installer
-
-`. ./btcpay-setup.sh -i`
-
-The script will:
-
-* Download the Docker images for Zebra and lightwalletd
-* Set up the services inside the BTCPay stack
-* Link the Zcash plugin to the **local** `lightwalletd` instance
-
-> **Full blockchain sync may take several days**, especially on low-resource VPS servers.
-> Until synchronization completes, shielded payments will not be available.
-
-
-## Connecting to an External lightwalletd Node
-
-In most cases, full autonomy isn't required - and merchants may not want to spend time and disk space running a full Zcash node.  
-By default, BTCPay Server connects to a public `lightwalletd` node to handle shielded payments without downloading the entire blockchain.
-
-The default endpoint is:
-
-`https://zec.rocks:443`
-
-However, you can configure BTCPay Server to connect to **any external `lightwalletd` node**, such as:
-
-`https://lightwalletd.example:443`
-
-This section shows how to do that using a **custom Docker fragment**.
-
-> A complete config example with all environment variables is available in the [plugin repository](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml).  
-> The steps below show a minimal working setup.
-
----
-
-### Step 1: Create a Custom Docker Fragment
-
-In your BTCPayServer project directory, create a custom fragment file:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-mkdir -p docker-compose-generator/docker-fragments
-nano docker-compose-generator/docker-fragments/zcash-lightwalletd.custom.yml
-```
-
-Add the following content:
-
-```
-exclusive:
-- zcash
-```
-
-The `exclusive` directive ensures that only one fragment with the same label (`zcash` in this case) can be active at a time.
-This prevents configuration conflicts - for example, you cannot run both the `zcash-fullnode` fragment and this custom external `lightwalletd` fragment simultaneously.
-By marking it as `exclusive: zcash`, BTCPay Server will automatically disable the default `zcash-fullnode` and internal `lightwalletd` containers, allowing you to connect to your own external node instead.
-
----
-
-### Step 2: Set Environment Variables
-
-In the terminal:
-
-```
-export BTCPAYGEN_EXCLUDE_FRAGMENTS="$BTCPAYGEN_EXCLUDE_FRAGMENTS;zcash"
-export BTCPAYGEN_ADDITIONAL_FRAGMENTS="$BTCPAYGEN_ADDITIONAL_FRAGMENTS;zcash-lightwalletd.custom"
-```
-
----
-
-### Step 3: Define the External Node Address
-
-Open your `.env` file:
-
-`nano .env`
-
-Add the following line, replacing the URL with your chosen endpoint:
-
-`ZCASH_LIGHTWALLETD=https://lightwalletd.example:443`
-
-You can use:
-
-* A **public node**, such as `https://zec.rocks:443`
-* Your own self-hosted node, deployed separately from BTCPay Server
-
-> If the external `lightwalletd` becomes unavailable or overloaded, shielded payments will fail.
-> For critical services, choose a **stable and proven endpoint** (like the default `zec.rocks`).
-
-> Want to self-host `lightwalletd`?
-> You can use the `docker-compose.lwd.yml` from the [Zebra repository](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml).
-> **Warning:** This setup is not officially documented and requires manual TLS setup, port forwarding, and firewall configuration - recommended for advanced users only.
-
----
-
-### Step 4: Re-run the Installer
-
-`. ./btcpay-setup.sh -i`
-
-BTCPay Server will apply your custom config and connect to the specified `lightwalletd` node.
-
-From now on, the Zcash plugin will use that external endpoint for handling shielded transactions.
-
-
-## Hosting BTCPay Server at Home with Cloudflare Tunnel
-
-Want to accept Zcash payments while hosting BTCPay Server on a home device - like a Raspberry Pi 5 or any local server **without a static IP**?  
-You can securely expose your instance to the internet using **Cloudflare Tunnel**.
-
-This method avoids port forwarding and hides your real IP address from the public - while keeping your server accessible over HTTPS.
-
-It also helps you **avoid the cost of renting a VPS**, which is ideal if cryptocurrency payments are an optional feature rather than the core of your business.
-
----
-
-### Step 1: Install Cloudflare Tunnel
-
-1. Create an account at [cloudflare.com](https://www.cloudflare.com) and add your domain.
-2. On your **home server**, install Cloudflare Tunnel using Cloudflare's official package repository:
-
-```bash
-sudo mkdir -p --mode=0755 /usr/share/keyrings
-curl -fsSL https://pkg.cloudflare.com/cloudflare-main.gpg | sudo tee /usr/share/keyrings/cloudflare-main.gpg >/dev/null
-echo "deb [signed-by=/usr/share/keyrings/cloudflare-main.gpg] https://pkg.cloudflare.com/cloudflared any main" | sudo tee /etc/apt/sources.list.d/cloudflared.list
-sudo apt update
-sudo apt install cloudflared
-```
-
-If `apt install cloudflared` fails, install the matching `.deb` instead:
-
-```bash
-# Raspberry Pi / ARM64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-```bash
-# x86_64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-3. Authenticate with Cloudflare:
-
-`cloudflared tunnel login`
-
-This command will open a browser window. Log in and authorize access to your domain.
-Cloudflare will automatically create a `credentials` file with a token on your server.
-
-4. Create a new tunnel (you can name it `btcpay` or anything else):
-
-`cloudflared tunnel create btcpay`
-
-This generates a `btcpay.json` file containing the tunnel ID and credentials - you'll need it in the next step.
-
----
-
-### Step 2: Create Tunnel Configuration File
-
-Create the configuration directory (if it doesn't exist) and open the config file:
-
-```
-sudo mkdir -p /etc/cloudflared
-sudo nano /etc/cloudflared/config.yml
-```
-
-Paste the following configuration:
-
-```
-tunnel: btcpay    # your tunnel name
-credentials-file: /root/.cloudflared/btcpay.json
-
-ingress:
-  - hostname: btcpay.example.com      # your domain
-    service: http://127.0.0.1:80
-  - service: http_status:404
-```
-
-#### Explanation:
-
-* `tunnel` - name of the tunnel you created earlier
-* `credentials-file` - path to the token file generated during `cloudflared tunnel login`
-* `hostname` - your domain registered with Cloudflare (e.g. `btcpay.example.com`)
-* `service` - local address of your BTCPay Server (usually `http://127.0.0.1:80` for Nginx)
-
-> Cloudflare will proxy traffic securely to your local server, without exposing your home IP.
-
-
-### Step 3: Add a DNS Record for Your Tunnel
-
-After creating the tunnel, Cloudflare will usually **automatically add a CNAME DNS record** for your domain. It should look like this:
-
-`btcpay.example.com -> <UUID>.cfargotunnel.com`
-
-If it doesn't appear automatically, add it manually:
-
-1. Go to your [Cloudflare Dashboard](https://dash.cloudflare.com/)
-2. Navigate to the **DNS** section
-3. Add a new CNAME record:
-   - **Name**: `btcpay`
-   - **Target**: `<UUID>.cfargotunnel.com`  
-     You can find the exact value in your `btcpay.json` file or by running:
-     
-     `cloudflared tunnel list`
-     
-   - **Proxy status**: Enabled (orange cloud)
-
-> This record ensures that all requests to `btcpay.example.com` are routed through the Cloudflare Tunnel, hiding your real IP address from the public.
-
----
-
-### Step 4: Enable Tunnel on System Startup
-
-To make the tunnel run automatically at boot, install it as a system service:
-
-`sudo cloudflared service install`
-
-Then enable and start the service:
-
-```
-sudo systemctl enable cloudflared
-sudo systemctl start cloudflared
-```
-
-Check the status:
-
-`sudo systemctl status cloudflared`
-
-You should see a message like `Active: active (running)` and confirmation that `btcpay.example.com` is online.
-
-> From now on, the tunnel will start automatically on every reboot, and your BTCPay Server will be publicly accessible - without port forwarding and without exposing your real IP.
-
----
-
-### Step 5: Finalize BTCPay Server Setup
-
-If you're about to install BTCPay Server for the first time, set your domain before running the setup script:
-
-`export BTCPAY_HOST="btcpay.example.com"`
-
-This ensures the correct domain is used when generating the **Nginx configuration** and **SSL certificates**.
-
-If BTCPay Server is already installed and you're just adding the tunnel:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
 . ./btcpay-setup.sh -i
 ```
 
-The setup will regenerate configs and apply the new domain.
-You should now be able to access your server at:
+Retain unrelated fragment selections on an existing host. Wait for both the node and the receiving wallet to synchronize before accepting payments. Keep the node RPC, `lightwalletd`, and wallet-management interfaces private; the bundled local connection is unencrypted. If you expose `lightwalletd` beyond the trusted host network, follow its [production guidance](https://github.com/zcash/lightwalletd#production-usage).
 
-`https://btcpay.example.com`
+<a id="configuring-the-zcash-plugin-in-the-btcpay-server-web-interface"></a>
 
-> Whether you're using a public `lightwalletd` or your own full node, this does not affect the tunnel.
-> All that matters is that BTCPay Server is listening on `127.0.0.1:80` locally.
+## Connecting a store wallet
 
+1. In your spending wallet, create a distinct receiving account for this store and back up its recovery information. Use a wallet that can export a **UFVK** for that account.
+2. Select the correct store in BTCPay, then open **Wallets → ZEC**. Importing the key requires permission to modify the store.
+3. Paste the UFVK. A mainnet UFVK begins with `uview1`. Do not enter a seed phrase, spending key, ordinary payment address, or legacy standalone Sapling viewing key.
+4. If you supply **Birth Height**, use a block height at or before the account's first activity. For a freshly created account, record the chain height before receiving its first payment. For an existing account, use its original birthday or an earlier height so earlier payments are included in the scan.
+5. Click **Add account** to import the key. Once the receiving account is shown, select **Enabled**, choose the confirmation policy, and click **Save**. Wait for synchronization before issuing customer invoices.
 
-## Configuring the Zcash Plugin in the BTCPay Server Web Interface
+For example, in Zkool, open the store's account, choose **Backup** from the account menu, and select **Full** on the **Viewing Keys** page. Copy the unified full viewing key, not the incoming-only key. See [Zkool's key export instructions](https://hhanh00.github.io/zkool2/recipe/account.html#show-keys).
 
-> **Important for multi-store setups:**  
-> The Zcash wallet configured here is **global** to the instance. All stores will use this wallet unless you run separate BTCPay instances.
+The plugin checks that the receiving account belongs to this store and rejects overlapping receiving keys already assigned elsewhere. Use distinct accounts for independent stores. See the [wallet setup implementation](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/Controllers/ZcashLikeStoreController.cs).
 
-After successfully deploying your BTCPay Server instance, you'll need to perform some basic configuration via the admin web interface.  
-The official documentation provides full instructions in English - here, we'll walk through the essential steps and focus specifically on configuring the Zcash plugin.
+Version 2.0 can detect payments before they are mined. Its ZEC settings include a **Zero Confirmation** option, confirmed-payment options, and a custom confirmation threshold. For a setup that waits for mining, select **At Least One** or a higher threshold. Zero-confirmation settlement means accepting a payment before inclusion in a block; enable it only when that matches your fulfilment policy.
 
----
+## Upgrading an existing store
 
-### Step 1: Log in to the Web Interface
+The [2.0.0 release notes](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0) instruct existing operators to disable ZEC payments, let existing invoices expire, and switch to a new wallet and viewing key. The [migration documentation](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#upgrading-to-20) distinguishes legacy `walletd` installations from stores already using Zkool.
 
-Visit your instance at:
+For a legacy installation:
 
-`[https://btcpay.example.com](https://btcpay.example.com)`
+1. Stop creating new ZEC invoices. Let outstanding invoices finish or expire and reconcile their payments.
+2. Back up the BTCPay PostgreSQL database and matching wallet data together. Keep the old wallet and its spending-key backup available for late payments. Test the upgrade on a restored copy.
+3. Update the plugin to **2.0.0** and run `btcpay-update.sh` in the official Docker deployment to obtain the new wallet fragment. If you use a custom fragment, update that configuration too.
+4. Create a fresh receiving account. If reusing an existing BTCPay store, clear its old ZEC configuration as described below before importing the new UFVK under **Wallets → ZEC**.
+5. Test a new invoice, then issue replacement invoices for unpaid orders and reopen ZEC checkout.
 
-- Enter your administrator login and password.
-- If this is your first time logging in, you'll be prompted to create an account.
-- The first account you register will automatically be assigned admin privileges.
+To reuse a store that still has the old ZEC configuration, the documented Greenfield operation is `DELETE /api/v1/stores/{storeId}/payment-methods/ZEC-CHAIN`. Use it after completing the cutover preparations, then import the new key. It removes the store's payment-method setting while preserving invoice history. This is a migration action, not a normal installation step.
 
----
+A payment sent to an old address still reaches the previous wallet. Reconcile it there; upgrading the plugin does not redirect old addresses or transfer funds.
 
-### Step 2: Install the Zcash Plugin
+For stores already using a prerelease Zkool backend, follow the README's separate instructions: preserve the receiving database and the store/account identity. Verified imports can retain their addresses, while an old account number and label alone are insufficient to prove that the account was imported as watch-only. Restore the matching database, wallet data, and plugin together if you roll back.
 
-1. In the main menu, go to:
+<a id="test-your-zec-payment-flow"></a>
 
-`Plugins -> Browse Plugins`
+## Testing a payment
 
-2. Locate the **Zcash (ZEC)** plugin. Use the search bar if needed.
-3. Click **Install** and confirm.
+Create a small invoice in **ZEC** and pay it from a different wallet. Check the amount and address, the payment shown in the receiving wallet, and the final BTCPay invoice state.
 
-> Repeat this process for any other altcoins you enabled during server configuration.
+With a confirmed-payment policy, an invoice normally moves from **New** to **Processing** when payment is detected, then to **Settled** when the required confirmation threshold is reached. A visual checkout animation is not a substitute for checking the invoice state. If zero-confirmation settlement is enabled, **Settled** does not itself prove inclusion in a block.
 
-After installation, click **Restart Server** to reload the interface with the active plugins.
+Before connecting customer orders, also check how your integration handles an expired invoice, a partial payment, and duplicate notifications. Match the order to its invoice and check payment exceptions before fulfilment. See the [BTCPay invoice documentation](https://docs.btcpayserver.org/Users/invoices/).
 
+<a id="integrating-btcpay-server-with-your-website"></a>
 
-### Step 3: Connect Your Wallet via Viewing Key
+## Connecting your website
 
-After installing the plugin, a new **Zcash** section will appear in the settings menu.
+<a id="api-integration"></a>
+<a id="generating-an-api-key"></a>
 
-1. Go to:
+### Greenfield API
 
-`Zcash -> Settings`
+Create a store-scoped API key that can create and view invoices. Keep it on your backend. Do not put it into browser JavaScript or a public page. Add other permissions only when the integration needs them.
 
-2. Paste your **Unified Full Viewing Key (UFVK)** - BTCPay will derive a Unified Address for each invoice and detect incoming shielded payments.
+<a id="example-creating-an-invoice-via-api"></a>
 
-> **Note:** Legacy Sapling viewing keys are supported, but to use Orchard/Unified Addresses you should provide a **UFVK**.
+Send an invoice request to:
 
-
-   Example format:
-
-`uview184syv9wftwngkay8d...`
-
-3. Enter a value in the Block height field
-
-* **First-time setup with a new wallet (new seed phrase):** enter the current Zcash block height (you can check it at 3xpl.com/zcash) - this speeds up initial scanning.
-* **Migrating on the same server from a legacy Sapling-only setup to Unified Addresses / Orchard:** leave this field empty.
-* **Moving your store to a new server with the same wallet/UFVK:** optionally enter the birth height - an approximate height of your store's first paid order (match the order date on 3xpl to narrow the scan). If unsure, leave it empty.
-
-> Not all wallets support **Unified Full Viewing Key (UFVK)** export yet.  
-> Recommended options:  
-> – [**Zkool**](https://github.com/hhanh00/zkool2/)  
-> – [**Zingo! Wallet (version for PC)**](https://zingolabs.org/)  
-> In both apps, look for UFVK export in the backup/export section.
-
-These keys support **automatic address rotation**, meaning:
-- Every customer gets a **unique** payment address
-- You see a **single, unified** balance
-
-You can find a broader compatibility list on [ZecHub -> Wallets](https://zechub.wiki/wallets).
-
-Once all fields are filled out, click **Save**.
-
----
-
-### Test Your ZEC Payment Flow
-
-Congratulations - your Zcash wallet is now connected to BTCPay Server.
-
-Let's run a test:
-
-1. Go to:
-
-`Invoices -> Create New`
-
-2. Generate a test invoice for a small amount in ZEC.
-3. Send funds from **a different wallet** (not the one connected to BTCPay).
-4. Once the transaction is detected, the invoice page will display a visual celebration.
-5. Confirm that the invoice status changes to **Paid**.
-
-If everything works - you're ready to integrate ZEC payments into your website using the API or CMS plugins.
-
-
-
-## Integrating BTCPay Server with Your Website
-
-Once your Zcash wallet is connected to BTCPay Server, you can integrate the payment system into your website.  
-There are several ways to do this - from direct API access to ready-to-use plugins for popular CMS platforms.
-
----
-
-### Integration Options
-
-- **API Integration**  
-  Ideal for custom-built websites or systems without a CMS.  
-  Gives you full control over invoice creation, payment tracking, and notifications - all within your own interface and logic.  
-  Requires basic programming knowledge, so this task is best handled by your developer.
-
-- **CMS Plugins**  
-  Available for platforms like **WooCommerce**, **PrestaShop**, and others.  
-  These plugins allow you to accept payments in just a few minutes - no coding required.
-
-- **Payment Button or Iframe**  
-  The simplest method.  
-  Perfect for landing pages, personal websites, or any site where you just want to embed a donation link or checkout widget.
-
----
-
-### API Integration
-
-If you're using a custom platform (or no CMS at all), the API is the best option.  
-It gives you complete flexibility: you can create invoices, track their status, receive notifications, and fully control the user experience.
-
-> Note: Even some CMS plugins use the API under the hood, so creating an API key is often the **first required step**, regardless of your integration method.
-
-Next step: generate an API key for your store and start using the [Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/) to build your integration.
-
-
-### Generating an API Key
-
-To integrate BTCPay Server with your website or app, you'll need to generate an API key.
-
-1. Log in to BTCPay Server and open the **user menu** (top-right corner)
-2. Go to **API Keys**
-3. Click **Create a new API key**
-4. Enter a name for your key
-5. In the **Permissions** section, enable:
-   - `Can create invoice`
-   - `Can view invoice`
-   - *(Optional)* `Can modify store settings` - only if you need store-level management
-
-6. Click **Generate**. Your personal API key will be displayed - copy and store it securely.
-
-> This key grants access to your store's invoices.  
-> Do **not** share it publicly or expose it in client-side code.
-
----
-
-### Example: Creating an Invoice via API
-
-**Endpoint:**
-
-```
+```http
 POST /api/v1/stores/{storeId}/invoices
 Authorization: token {apiKey}
 Content-Type: application/json
 ```
 
-**Request body:**
+For example:
 
-```
+```json
 {
-  "amount": 5,
+  "amount": "0.01",
   "currency": "ZEC",
+  "metadata": {
+    "orderId": "order-123"
+  },
   "checkout": {
-    "speedPolicy": "HighSpeed",
-    "paymentMethods": ["Zcash"]
+    "paymentMethods": ["ZEC-CHAIN"]
   }
 }
 ```
 
-**Response:**
+`ZEC-CHAIN` is the plugin's payment-method identifier. The response includes **`id`** and **`checkoutLink`**. Save the invoice ID against the order and send the customer to that checkout link. Create a new invoice for each new order; do not use one completed or expired invoice as a permanent payment button. See the [Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/Invoices_CreateInvoice).
 
-You'll receive a JSON object with:
+<a id="setting-up-a-webhook-optional"></a>
 
-* `invoiceId`
-* A payment URL that you can embed on your website or send to the customer
+### Payment notifications
 
-See full documentation:
-[Greenfield API – Create Invoice](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/CreateInvoice)
+Add a webhook in the store settings so your backend receives invoice events. A reliable polling integration can also read invoice status through the API.
 
----
+For a webhook integration:
 
-### Setting Up a Webhook (Optional)
+- Verify the `BTCPay-Sig` header using the webhook secret and `HMAC-SHA256` of the original request body.
+- Handle repeated deliveries without fulfilling an order twice.
+- Use `InvoiceSettled` and verify the invoice, expected order, amount, currency, and payment exceptions before fulfilment. A detection event alone is insufficient.
+- Keep payment processing independent of the browser redirect; the customer may close the checkout page.
 
-To receive real-time notifications when invoice statuses change (e.g. when a payment is received):
+The [Greenfield integration guide](https://docs.btcpayserver.org/Developers/api/) covers invoice events and webhook handling.
 
-1. Go to your store settings -> **Webhooks**
-2. Add the URL of your backend endpoint that will handle `POST` requests from BTCPay Server
-3. BTCPay will automatically send notifications when an invoice is paid or expires
+<a id="cms-integration"></a>
 
-Webhook payloads and retry logic are described in the [official webhook documentation](https://docs.btcpayserver.org/FAQ/General/#how-to-create-a-webhook-).
+### WooCommerce
 
-> Example integrations are available for various programming languages in the BTCPay docs and GitHub repositories.
+Use the maintained **BTCPay Server for WooCommerce V2** integration. In WordPress, open **WooCommerce → Settings → BTCPay Settings** and follow its connection wizard. The authorization flow creates the API key and webhook required by the integration. Then enable the gateway under **WooCommerce → Settings → Payments**.
 
+Enable ZEC in the connected BTCPay store, then place a test order and verify that the payment changes the WooCommerce order status as intended. Follow the [official WooCommerce V2 guide](https://docs.btcpayserver.org/WooCommerce/).
 
+<a id="payment-button-or-iframe-no-cms-or-api-needed"></a>
 
-### CMS Integration
+### Buttons and simple shops
 
-BTCPay Server supports plugins for popular content management systems (CMS).  
-The most mature and widely used integration is with **WordPress + WooCommerce**, making it easy to accept ZEC payments **without writing code**.
+For a static website or a donation page, use BTCPay's generated **Pay Button** or a **Point of Sale** app. These create invoices for payments. For a button, open **Plugins → Pay Button**, enable public invoice creation for the store as instructed, and copy the generated form. Test the button or app link with ZEC enabled in the store.
 
----
+An ordinary `/i/{invoiceId}` link belongs to one invoice. It can be sent to that customer for that payment, but it is not a reusable checkout for every visitor. See [Payment Button](https://docs.btcpayserver.org/Apps/#payment-button) and [Point of Sale](https://docs.btcpayserver.org/Apps/#point-of-sale-app).
 
-#### WooCommerce (WordPress)
+<a id="hosting-btcpay-server-at-home-with-cloudflare-tunnel"></a>
 
-BTCPay Server officially supports a plugin for WooCommerce.
+## Hosting at home
 
-Steps to integrate:
+BTCPay can run on a home server if it stays available when customers pay. A Cloudflare Tunnel can make the web interface reachable without inbound port forwarding. Follow the [BTCPay Cloudflare Tunnel instructions](https://docs.btcpayserver.org/Docker/cloudflare-tunnel/) for a deployment that matches the Docker stack.
 
-1. Install the **BTCPay for WooCommerce** plugin from the WordPress plugin directory or from GitHub.
-2. In your WordPress admin panel, go to:
+For a manually managed tunnel, `cloudflared tunnel login` creates an account certificate; `cloudflared tunnel create` creates the tunnel's `<UUID>.json` credentials file. Use that actual file path in the configuration and create the DNS route explicitly. These are different credentials and steps; see Cloudflare's [local tunnel guide](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/do-more-with-tunnels/local-management/create-local-tunnel/).
 
-`WooCommerce -> Settings -> Payments`
+Cloudflare becomes an intermediary for the website's HTTPS traffic. A tunnel can conceal the origin address from ordinary visitors, but it does not make the checkout anonymous to Cloudflare. Expose the BTCPay web interface through the tunnel, not the Zkool GraphQL endpoint or node RPC.
 
-3. Find **BTCPay** in the list and click **Set up**
-4. Enter your BTCPay Server URL and follow the authorization instructions  
-   (automatic API key generation is recommended)
-5. Enable the payment method and save your settings
+<a id="conclusion"></a>
+<a id="resources"></a>
 
-> Detailed instructions, video tutorials, and troubleshooting guides are available in the plugin documentation.
+## Documentation
 
-You'll also find other CMS integration options in that same section of the BTCPay docs.
-
----
-
-### Payment Button or Iframe (No CMS or API Needed)
-
-If you don't use a CMS and don't want to work with APIs, the easiest way to accept ZEC payments is to **embed a payment link or widget** directly on your website.
-
-This method is ideal for:
-
-- Landing pages
-- Portfolio sites
-- Blogs or static pages
-- Projects without a backend server
-
----
-
-#### Option 1: Payment Button (Link)
-
-1. In BTCPay Server, manually create an invoice in the **Invoices** section
-2. Copy the payment link, e.g.:
-
-`[https://btcpay.example.com/i/abc123](https://btcpay.example.com/i/abc123)`
-
-3. Add the link to your HTML:
-
-```
-<a href="https://btcpay.example.com/i/abc123" target="_blank">
-  Pay with ZEC
-</a>
-```
-
----
-
-#### Option 2: Embedded Invoice (Iframe)
-
-To display the invoice directly on your site, use an iframe:
-
-`<iframe src="https://btcpay.example.com/i/abc123" width="600" height="350" frameborder="0"></iframe>`
-
-> You can style the button or iframe container to match your site's design - BTCPay Server allows flexible theming of the invoice page.
-
-## Conclusion
-
-This guide was long - but it only covers the foundational aspects of integrating Zcash payments with BTCPay Server.
-
-The BTCPay Server interface offers far more functionality than we've shown here. Luckily, the UI is available in multiple languages (including Russian), making it easy to explore and experiment further.
-
-BTCPay is a highly flexible tool. You can:
-
-* Host multiple independent stores on a single instance
-* Define custom roles and permissions for team members - from order view-only to full admin
-* Use your own domains and branding
-* Set up webhooks, fallback wallets, and even Tor access
-* Configure advanced settings such as tax rules, discount codes, checkout page customization, payment method restrictions, and more
-
-BTCPay was built as an open-source alternative to centralized payment providers. If you're looking to accept private ZEC payments with no intermediaries, this platform is absolutely worth your attention.
-
-We wish you success exploring the BTCPay ecosystem and making your payments truly yours.
-
-## Resources
-
-* [BTCPay Server Official Website](https://btcpayserver.org/)
-* [BTCPay FAQ](https://docs.btcpayserver.org/FAQ/)
-* [BTCPay Server GitHub Repository](https://github.com/btcpayserver/btcpayserver)
-* [BTCPay Server Mainnet Demo](https://mainnet.demo.btcpayserver.org/login?ReturnUrl=%2F)
-* [Zcash Plugin for BTCPay (GitHub)](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-* [Zcash Plugin Installation Guide](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/installation.md)
-* [Custom zcash-lightwalletd.custom.yml Example](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml)
-* [lightwalletd Docker Compose File (Zebra)](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml)
-* [BTCPay API Key Docs (Greenfield API)](https://docs.btcpayserver.org/API/Greenfield/v1/#tag/API-Keys)
-* [Create a Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/get-started/create-remote-tunnel/)
-* [Zcash Wallet Compatibility List (ZecHub)](https://zechub.wiki/wallets)
-* [Zebra + lightwalletd on Raspberry Pi 5 (ZecHub)](https://free2z.com/ZecHub/zpage/zcash-101-zebra-lightwalletd-sync-journal-on-raspberry-pi-5)
+- [Zcash plugin 2.0.0 release](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0)
+- [Plugin configuration and migration](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0)
+- [Official BTCPay Docker deployment](https://github.com/btcpayserver/btcpayserver-docker)
+- [Current Zcash Docker fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml)
+- [Greenfield API reference](https://docs.btcpayserver.org/API/Greenfield/v1/)
+- [BTCPay backup and restore](https://docs.btcpayserver.org/Docker/backup-restore/)

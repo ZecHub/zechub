@@ -77,8 +77,8 @@ Zcash **Sapling** 및 **Orchard** 거래정보 보호 구역에서는 **노트 �
 
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
-#### 5. Equihash(Zcash 채굴)
-**Equihash**은 Zcash 채굴에 사용되는 해싱 알고리즘입니다. Komodo 및 Horizen과 같은 네트워크에서도 사용됩니다.
+#### 5. Equihash (Zcash 채굴)
+**Equihash**은 Zcash 채굴에 사용되는 해싱 알고리즘입니다. Komodo 및 Horizen과 같은 네트워크에서도 사용됩니다. 퍼즐이 작동하는 방식과 Zcash이 이를 사용하는 방식을 알아보려면 [Equihash](/zcash-tech/equihash)를 참조하세요.
 
 **Equihash: 일반화된 생일 문제에 기반한 비대칭 작업 증명**(Biryukov and Khovratovich): https://eprint.iacr.org/2015/946
 

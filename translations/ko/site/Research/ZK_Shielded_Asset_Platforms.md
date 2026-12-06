@@ -11,15 +11,15 @@ published: 2024-01-12
 
 
 
-**[Firn Protocol](https://web.archive.org/web/20240616051603/https://app.firn.cash/)**: Firn은 계정 기반 모델을 사용하는 최초의 영지식 프라이버시 플랫폼이며, 이더리움 기반 체인에 유연하고 플러그인 방식으로 적용할 수 있는 프라이버시를 제공합니다. 영지식 증명(zero-knowledge proof)을 사용해 Firn은 이더리움 및 이더리움 기반 L2 사용자에게 안전하고 효율적인 자금 프라이버시를 제공합니다. **작동 방식**
-Firn을 사용하려면 프로토콜에 ETH를 예치합니다. Firn 잔액이 있으면 다른 Firn 사용자에게 자금을 비공개로 전송하거나 Uniswap 같은 다른 프로토콜을 이용할 수 있습니다. 네트워크로 자금을 비공개 출금할 수도 있습니다. Firn은 모든 ETH 출금에 0.79%의 소액 수수료를 부과합니다. 이 수수료는 Firn 토큰 보유자에게 비례하여 분배됩니다 - [Whitepaper](https://web.archive.org/web/20250617111826/https://firn.cash/whitepaper.pdf) 
+**[Firn 프로토콜](https://web.archive.org/web/20240616051603/https://app.firn.cash/)**: Firn은 계정 기반 모델을 사용하는 최초의 영지식 프라이버시(zero-knowledge privacy) 플랫폼이며, 이더리움 기반 체인에 플러그인 방식으로 적용할 수 있는 유연한 프라이버시를 도입합니다. 영지식 증명을 사용해 Firn은 이더리움 및 이더리움 기반 L2 사용자에게 안전하고 효율적인 자금 프라이버시를 제공합니다. **작동 방식**
+Firn을 사용하려면 프로토콜에 ETH를 예치합니다. Firn 잔액이 있으면 다른 Firn 사용자에게 자금을 비공개로 전송하거나 Uniswap 같은 다른 프로토콜을 이용할 수 있습니다. 네트워크로 자금을 비공개 출금할 수도 있습니다. Firn은 모든 ETH 출금에 0.79%의 소액 수수료를 부과합니다. 이 수수료는 Firn 토큰 보유자에게 비례하여 분배됩니다 - [Whitepaper](https://web.archive.org/web/20250617111826/https://firn.cash/whitepaper.pdf)
 
 
 **[RAILGUN](https://railgun.org/):** 레이어 1 스마트 컨트랙트인 RAILGUN은 이더리움, 폴리곤, Binance Smart Chain, 아비트럼을 기반으로 하는 프라이빗 전송 및 디파이 인프라입니다.
 비커스터디형 RAILGUN 지갑을 설정하고 원하는 0zk 주소에 ERC-20 토큰을 거래정보 보호 상태로 전환하세요. 거래정보 보호 상태로 전환하면 토큰, 잔액, 거래가 암호화됩니다 - [Whitepaper](https://docs.railgun.org/wiki) 
 
 
-**[StarkEX](https://starkware.co/starkex/):** 이더리움 메인넷에서 운영되는 레이어 2 scaling 엔진입니다. 거래를 오프체인에서 일괄 처리한 다음 StarEX 서비스로 전송합니다. StarEX는 거래를 검증하고 관련 잔액을 업데이트하며, 거래의 유효성에 기반해 STARK 증명을 생성합니다. 온체인 검증자 스마트 컨트랙트가 STARK 증명을 수신하고 검증합니다 - [Whitepaper](https://docs.starkware.co/starkex-v4/)
+**[StarkEX](https://starkware.co/starkex/):** 이더리움 메인넷에서 운영되는 레이어 2 scaling 엔진입니다. 거래를 오프체인에서 일괄 처리한 다음 StarkEX 서비스로 전송합니다. StarkEX는 거래를 검증하고 관련 잔액을 업데이트하며, 거래의 유효성에 기반해 STARK 증명을 생성합니다. 온체인 검증자 스마트 컨트랙트가 STARK 증명을 수신하고 검증합니다 - [백서](https://docs.starkware.co/starkex-v4/)
 
 
 **[Manta Network](https://www.manta.network/):** 웹 3, 디파이 등을 위한 온체인 프라이버시입니다. 가장 빠른 ZK L1 체인인 Manta Atlantic은 규정을 준수하는 온체인 프라이버시와 신원 확인을 통해 웹3에 프로그래밍 가능한 프라이버시를 제공합니다. $MANTA의 고정 공급량은 1,000,000,000개이며 인플레이션 일정은 없습니다. $MANTA 토큰은 상환되는 즉시 자동으로 소각됩니다 - [Whitepaper](https://docs.manta.network/) 
@@ -27,12 +27,12 @@ Firn을 사용하려면 프로토콜에 ETH를 예치합니다. Firn 잔액이 �
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/):** Boltz는 레이어 2 솔루션입니다. Boltz는 프라이버시를 최우선으로 하는 비커스터디형 비트코인 거래소로, Liquid 및 Lightning Network 같은 비트코인의 여러 레이어를 연결하는 브릿지 역할을 합니다. Boltz를 사용하면 비트코인을 레이어 간에 원활하게 스왑할 수 있습니다. Boltz 스왑은 비커스터디 방식이므로, 스왑 과정 전체에서 사용자는 자신의 비트코인을 항상 직접 통제할 수 있습니다 [Whitepaper](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocol은 Secret Network에 구축된 프라이버시 보호형 디파이 애플리케이션의 레이어 2 모음입니다. 주요 애플리케이션으로는 스테이블코인, 거버넌스, 위임 지분, 스테이킹 파생상품, 보험, 합성 자산, 대출, DEX 등이 있습니다 - [Whitepaper]
+**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocol은 Secret Network에 구축된 프라이버시 보호형 디파이 애플리케이션의 레이어 2 모음입니다. 주요 애플리케이션으로는 스테이블코인, 거버넌스, 위임 지분, 스테이킹 파생상품, 보험, 합성 자산, 대출, DEX 등이 있습니다 - [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**: 온체인 데이터를 보호하고 규정을 준수하는 디파이 접근을 가능하게 하는 영지식 크로스프로토콜 레이어입니다. **작동 방식** 자산을 Panther에 예치해 zAssets라고 하는 1:1 담보형 거래정보 보호 자산을 사용하세요. 여러 종류의 자산을 Panther Pools에 보관하면서 영지식 증명으로 온체인 데이터를 보호할 수 있습니다. 서로 다른 가치와 아이디어, 메커니즘을 제시하는 레이어 1 및 2 블록체인이 많습니다. Panther는 그중 하나가 모든 것을 차지할 것으로 기대하는 대신, 블록체인들을 비공개로 연결하는 인프라를 구축합니다. - [Whitepaper](https://docs.pantherprotocol.io/) 
 
 
-**[Sienna Network](https://web.archive.org/web/20260725175130/https://sienna.network/)**: Sienna.network는 Secret Network 체인의 스왑 및 대출 컨트랙트와 상호작용할 수 있는, 프라이버시를 최우선으로 하는 탈중앙화 오픈 소스 프런트엔드입니다. 다른 사용자가 빌릴 수 있도록 secret 토큰을 제공해 수익을 얻거나, 담보를 제공하고 토큰을 빌릴 수 있습니다. 출시 예정 시장에는 sBTC, sETH, sSCRT, sXMR, sLUNA, sUST, sUSDT, sUSDC 등이 있습니다. Sienna Network(레이어 2 프로토콜)가 개발되었습니다. SiennaLend는 프라이버시를 유지하면서 여러 블록체인 생태계에서 프라이빗 대출을 지원하는 최초의 프라이빗 대출 프로토콜입니다. 무허가 방식이며 가입 요건이나 예치 한도가 없고, 계정을 동결할 중앙화된 주체도 없습니다. Sienna 거버넌스 토큰을 통해 운영됩니다 - **자산 스왑**: 가능 - [Whitepaper](https://web.archive.org/web/20251208112713/https://sienna.network/whitepaper/) - ![Sienna Logo](/content-images/1-51y4R6V7JALmXtG_ZAsdcw-76d7d91c7a.webp)
+**[Sienna 네트워크](https://sienna.network/)**: Sienna.network는 Secret Network 체인에서 스왑(swap) 및 대출 컨트랙트와 상호작용할 수 있는, 프라이버시(privacy)를 최우선으로 하는 탈중앙화(decentralized) 오픈 소스 프런트엔드입니다. 다른 사용자가 빌릴 수 있도록 secret 토큰을 제공해 수익을 얻거나, 담보를 제공하고 토큰을 빌릴 수 있습니다. 출시 예정 시장에는 sBTC, sETH, sSCRT, sXMR, sLUNA, sUST, sUSDT, sUSDC 등이 있습니다. Sienna 네트워크(레이어 2 프로토콜)가 개발되었습니다. SiennaLend는 프라이버시를 유지하면서 여러 블록체인 생태계에서 프라이빗 대출을 지원하는 최초의 프라이빗 대출 프로토콜입니다. 무허가 방식이며 가입 요건이나 예치 한도가 없고, 계정을 동결할 중앙화된 주체도 없습니다. Sienna 거버넌스 토큰을 통해 운영됩니다 - **자산 스왑**: 가능 - [백서](https://web.archive.org/web/20251208112713/https://sienna.network/whitepaper/) - ![Sienna Logo](/content-images/1-51y4R6V7JALmXtG_ZAsdcw-76d7d91c7a.webp)
 ***
 
 
