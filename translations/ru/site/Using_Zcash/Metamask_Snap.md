@@ -66,7 +66,7 @@ MetaMask теперь поддерживает **защищённые Zcash (ZEC
       Store data on your device
    ```
 
-![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+![Установка расширения Zcash Snap](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
 
 ---
@@ -84,7 +84,7 @@ MetaMask теперь поддерживает **защищённые Zcash (ZEC
 -  Block Explorer URL: https://bscscan.com
 ```
 Это позволит отображать сведения о сети и ссылки на обозреватель блоков.
-![Add-a-custom-Net....](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
+![Добавление пользовательской сети](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
 
 Для **основной сети Zcash**:
 ```markdown
@@ -101,13 +101,13 @@ MetaMask теперь поддерживает **защищённые Zcash (ZEC
 1. Перейдите на [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).  
 2. Нажмите **Connect MetaMask Snap**.  
 
-![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+![Веб-кошелёк Zcash](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
 3. Подтвердите подключение.  
 4. Просмотрите сводку аккаунта Zcash, в том числе:
    - Унифицированные адреса и прозрачный адрес
 
-![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
+![Обзор счёта с унифицированным адресом](/content-images/r17c_Mhdel-f4963826d5.webp)
 
 
 5. Дождитесь завершения синхронизации.
@@ -122,7 +122,7 @@ MetaMask теперь поддерживает **защищённые Zcash (ZEC
 > **Обмен ETH -> ZEC** — воспользуйтесь такими сервисами, как **LeoDex**, и отправьте средства на защищённый адрес.  
 > **Вывод с биржи** — выведите купленные ZEC на свой защищённый адрес WebZjs.  
 
-![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
+![Обмен в LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
 
 > => Для **полной приватности** используйте защищённые адреса (z).
@@ -137,7 +137,7 @@ MetaMask теперь поддерживает **защищённые Zcash (ZEC
    - Shielded recipient address  
    - Amount
 ```
-   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
+   ![Перевод средств](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
 4. Подтвердите транзакцию в MetaMask (подпишите транзакцию).  
 5. После подтверждения полученные средства появятся в WebZjs.
@@ -171,7 +171,7 @@ MetaMask теперь поддерживает **защищённые Zcash (ZEC
    Transparent Address
 ``` 
 
-![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+![Компоненты адреса](/content-images/SyPR2f2_gg-3907c5bf58.webp)
 
 
 

@@ -76,5 +76,5 @@ Zcash memiliki kehadiran global yang aktif di X. Akun utama untuk diikuti:
 - Situs Web Komunitas [Zcash](https://www.zcashcommunity.com/)
 - Wiki [ZecHub](https://zechub.wiki)
 - Grants Hub [Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- Global Ambassadors [Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - ringkasan program pada wiki ini (zcashambassadors.com sedang offline)
+- Global Ambassadors [Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - ringkasan program pada wiki ini
 - [ZEC Bounties](https://bounties.zechub.wiki/)

@@ -50,17 +50,17 @@ Ti o ba ti wa ni gbigbe ohun tẹlẹ iṣeto kọja, ZecHub ní a [itọsọna 
 
 Pupọ ninu iṣẹ apamọwọ naa waye ni awọn apoti Rust labẹ [librustzcash](https://github.com/zcash/librustzcash), ti awọn SDK alagbeka ati ọpọlọpọ awọn apamọwọ tabili kọ lori. Kọọkan apoti ni a ṣe akọsilẹ lori [àwọn ìwé ìwádìí.rs](https://docs.rs).
 
-| Àpótí | Kí ni ó jẹ́ fún |
+| Àpótí | Ohun tí ó jẹ́ fún |
 |:--|:--|
-| zcash_client_backend | "Awọn API fun ṣiṣẹda awọn alabara ina Zcash ti a daabobo", pẹlu amuṣiṣẹpọ ati ikole iṣowo |
-| zcash_client_sqlite | "Oníbàárà ìmọ́lẹ̀ Zcash tí ó dá lórí SQLite", ìpele ìpamọ́ fún ohun tí a sọ lókè yìí |
-| zcash_keys | "Zcash àti ìṣàkóso àdírẹ́sì" |
-| zcash_primitives | "Àwọn ìṣẹ̀dá ipata ti àwọn ìpìlẹ̀ Zcash " |
-| zcash_protocol | "Zcash àti àwọn irú iye" |
-| orchard | "Ìlànà ìṣòwò tí a dáàbò bo Orchard " |
-| sapling-crypto | "Ìkàwé Cryptographic fún Zcash Sapling" |
-| pczt | "Àwọn irinṣẹ́ fún ṣíṣiṣẹ́ pẹ̀lú àwọn ìṣòwò Zcash tí a ṣẹ̀dá díẹ̀", tí a lò fún ìfọwọ́sowọ́pọ̀ ẹ̀rọ àti ìfọwọ́sowọ́pọ̀ ẹ̀rọ púpọ̀ |
-| zip321 | Àwọn URI ìbéèrè ìsanwó, gẹ́gẹ́ bí a ti sọ nínú ZIP 321 |
+| zcash_client_backend | "Àwọn API fún ṣíṣẹ̀dá light client Zcash tí a dáàbò bò", pẹ̀lú ìmúṣiṣẹpọ̀ àti ṣíṣẹ̀dá Ìṣípò Owó |
+| zcash_client_sqlite | "Light client Zcash tí ó dá lórí SQLite", ìpele ìpamọ́ fún èyí tó wà lókè |
+| zcash_keys | "Ìṣàkóso kọ́kọ́rọ́ àti Àdírẹ́sì Kírípítò Zcash" |
+| zcash_primitives | "Àwọn ìmúṣẹ́ Rust Rust ti àwọn ìpìlẹ̀ Zcash" |
+| zcash_protocol | "Àwọn déédéé nẹ́tíwọ́ọ̀kì ìlànà àti àwọn irú iye Zcash" |
+| orchard | "Ìlànà Ìṣípò Owó tí a dáàbò bò Orchard" |
+| sapling-crypto | "Ilé-ìkàwé Kíríptógíràfì fún Zcash Sapling" |
+| pczt | "Àwọn Irinṣẹ́ fún ṣíṣiṣẹ́ pẹ̀lú àwọn Ìṣípò Owó Zcash tí a ṣẹ̀dá lápá kan", tí a lò fún ìfọwọ́sí pẹ̀lú ẹ̀rọ ìpamọ́ àti ọ̀pọ̀ ẹ̀rọ |
+| zip321 | Àwọn URI ìbéèrè Ìsanwó, gẹ́gẹ́ bí a ti sọ nínú ZIP 321 |
 
 Fun alagbeka, awọn ti o ni agbara. [Android SDK (ìpèsè ìmúṣẹ)](https://github.com/zcash/zcash-android-wallet-sdk) àti àwọn [iOS SDK (ì í ì ë°)](https://github.com/zcash/zcash-swift-wallet-sdk) wọ́n máa ń pe ibi ìpamọ̀ iOS ní ZcashLightClientKit, nítorí náà àwọn ojúewé àti àpilẹ̀kọ tí ó ti pẹ́ lo orúkọ yẹn.
 
@@ -88,7 +88,9 @@ Ti o ba jẹ tuntun si awọn blockchains ni gbogbogbo, [Mímọ Bitcoin Lọ́n�
 
 ## Àwọn irinṣẹ́ mìíràn tí àwọn olùdàgbà ti mẹnuba
 
-[Àwọn ẹ̀ka:](https://docs.rs/arti/latest/arti/) jẹ́ ìmúṣẹ Rust ti Tor, tí zcash_client_backend ń lò láti darí àpò owó. [Àlàfo ìrù](https://github.com/tailscale/tailscale) ó máa ń yọ láti so mọ́ ìkànnì kan tí ìwọ fúnra rẹ ti ṣètò. [ì2 í 'ì ¬í °ë¦¬](https://github.com/hhanh00/warp2) jẹ́ ìmúṣẹ àpapọ̀ yíyára kánkán tí Hanh ṣe, bí ó tilẹ̀ jẹ pé a kò tíì mú un ṣẹ láti ọdún 2023.
+[Arti](https://docs.rs/arti/latest/arti/) jẹ́ ìmúṣẹ Rust ti Tor, tí zcash_client_backend ń lò láti darí ìrìnàjò Àpò Owó. [Tailscale](https://github.com/tailscale/tailscale) máa ń wá sí ọkàn nígbà tí a bá fẹ́ sopọ̀ mọ́ nódù tí ìwọ fúnra rẹ ń ṣiṣẹ́. [warp2](https://github.com/hhanh00/warp2) jẹ́ ìmúṣẹ ìmúṣiṣẹpọ̀ yíyára tí Hanh ṣe, bí ó tilẹ̀ jẹ́ pé a kò tíì ṣe àtúnṣe sí i láti 2023.
+
+Bí o bá ń kọ́ pẹ̀lú aṣojú kóòdù AI, [Zcash Agent Skills](/guides/zcash-agent-skills) bo Zcash Labs' zcash-skills: àwọn àkọsílẹ̀ nípa stack tó wà lọ́wọ́lọ́wọ́ (Zakura, Ironwood, light clients, zcash.js) tí aṣojú náà máa ń kà kí ó tó kọ kóòdù. Ṣàyẹ̀wò àwọn ọjọ́ tí a ti fìdí múlẹ̀ wọn ní ìfiwéra pẹ̀lú àwọn ojú-ewé Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì.
 
 ## Ìjọ àti àwọn ìṣẹ̀lẹ̀
 

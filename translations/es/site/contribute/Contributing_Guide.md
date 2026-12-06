@@ -125,7 +125,7 @@ Las páginas de idiomas seleccionados bajo `translations/<locale>/site/` se rast
 
 #### ZecHub Wiki - edición de un documento existente
 
-A veces nuestra información en los documentos no es del todo precisa. No pasa nada. ¡Por eso los hacemos de código abierto! Si encuentras algo que necesita un cambio en un wiki-doc, ve al pie del documento, que enlaza a su página de GitHub, y sugiere un cambio mediante una PR.
+A veces la información de nuestros documentos no es del todo precisa. No pasa nada. ¡Por eso los hacemos de código abierto! Si encuentras algo que haya que cambiar en un wiki-doc, ve al pie del documento, que enlaza a su página de GitHub, y sugiere el cambio mediante una PR.
 
 #### ZecHub Wiki - enlace roto corregido
 

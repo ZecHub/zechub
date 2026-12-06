@@ -14,11 +14,11 @@ Fún bí a ṣe lè mú ìwé ìròyìn náà wá-`zcashd` stack up (Zebra + Zal
 
 ## TL;DR
 
-* **JSON-RPC** ni bí àwọn olùṣiṣẹ́ àti àwọn àpò owó ṣe ń béèrè lọ́wọ́ àpò owó nípa ìwọ́ntúnwọ̀nsí ẹ̀wọ̀n, àwọn ẹgbẹ́, àti (nínú iṣẹ́ àpò owó). Ní Z3, Zebra ń ṣiṣẹ́ àpò RPC; Zallet ń ṣiṣẹ́ àpò RPC.
-* **Regtest** ni ibi tó tọ́ láti kọ́ àwọn ìpè náà. Rpc-router Z3 wà lórí `http://127.0.0.1:8181` gba `zebra` / `zebra` àti síwájú àwọn ọ̀nà nódù sí àwọn ọ̀nà Zebra àti àwọn ọ̀nà àpò owó sí Zallet.
-* **Mainnet àti testnet** lo àṣẹ ìjẹ́wọ́ kúkì lórí Zebra. Má ṣe da orúkọ olùlò/ọ̀rọ̀ ìpamọ́ regtest kọ sí ojú òpó gbogbogbò.
-* **Ṣíṣe àtọ́ka** jẹ́ iṣẹ́ tó yàtọ̀ sí ìfọwọ́sowọ́pọ̀. Zebra ń fìdí múlẹ̀. [Zaino](/zcash-tech/zaino) (Z3 `--profile indexer`) ń ṣiṣẹ́ fún gRPC lightwalletd-compatible. [Ztreamer](https://github.com/distractedm1nd/ztreamer) jẹ́ ẹ̀rọ ìtọ́kasí Zakura-backed; kì í ṣe ohun tí Z3 ń gbé jáde.
-* Atọka iyan ti Zaino JSON-RPC ati Zebra's gRPC wa fun loopback tabi nẹtiwọọki ti o gbẹkẹle. Maṣe fi wọn han laisi idaniloju lori intanẹẹti gbogbogbo.
+* **JSON-RPC** ni bí àwọn olùṣiṣẹ́ àti àwọn Àpò Owó ṣe ń béèrè lọ́wọ́ nódù nípa ibi tí chain dé, àwọn ẹlẹgbẹ́, àti (nínú ìlànà Àpò Owó) àwọn ìwọ́ntúnwọ̀nsí. Ní Z3, Zebra ń pèsè RPC nódù; Zallet ń pèsè RPC Àpò Owó.
+* **Regtest** ni ibi tó tọ́ láti kọ́ àwọn ìpè náà. rpc-router Z3 lórí `http://127.0.0.1:8181` gba `zebra` / `zebra`, ó sì ń darí àwọn ọ̀nà nódù sí Zebra, àti àwọn ọ̀nà Àpò Owó sí Zallet.
+* **Mainnet àti testnet** lo ìjẹ́rìísí kúkì lórí Zebra. Má ṣe da orúkọ olùlò/ọ̀rọ̀ìpamọ́ regtest kọ sórí nódù gbogbogbò.
+* **Ṣíṣe àtọ́ka** jẹ́ iṣẹ́ tó yàtọ̀ sí ìfọwọ́sí. Zebra ń fìdí múlẹ̀. [Zaino](/zcash-tech/zaino) (Z3 `--profile indexer`) ń pèsè gRPC tó bá lightwalletd mu. [Ztreamer](https://github.com/zcashlabs/ztreamer) jẹ́ ẹ̀rọ ìtọ́kasí tí Zakura ń ṣe àtìlẹ́yìn fún; kì í ṣe ohun tí Z3 ń pèsè.
+* Zaino JSON-RPC àti gRPC ẹ̀rọ ìtọ́kasí àṣàyàn ti Zebra wà fún ìbánisọ̀rọ̀ inú ẹ̀rọ kan náà tàbí nẹ́tíwọ́ọ̀kì tí a gbẹ́kẹ̀ lé. Má ṣe ṣí wọn síta lórí Íńtánẹ́ẹ̀tì gbogbogbò láìsí ìjẹ́rìísí.
 
 ---
 
@@ -116,9 +116,10 @@ Zaino gRPC jẹ́ plaintext h2c lórí gbogbo àwọn nẹ́tíwọ́ọ̀kì. D
 
 ### Àwọn atọ́ka mìíràn (kì í ṣe Z3)
 
-* **lightwalletd** — olupin compact-block atijọ. O si tun wa ni ipo ni igbo; Zaino ni ipa-ọna fun ipa yii.
-* **Ztreamer** — atọ́ka Zakura-backed àti `CompactTxStreamer` Ìmúṣẹ. Kìí ṣe iṣẹ́ Z3. Wo [Ibi ipamọ Ztreamer](https://github.com/distractedm1nd/ztreamer).
-* **Zebra `rpc.indexer_listen_addr`** — olutẹtisi gRPC yiyan *ninu* Zebra. Z3 ko nilo rẹ ati pe ko ṣe atẹjade rẹ si olugbalejo naa.
+* **lightwalletd** — olupin compact-block àtijọ́. Ó ṣì ń ṣiṣẹ́ káàkiri; Zaino ni ọ̀nà arọ́pò fún ipa yìí.
+* **Ztreamer** — atọ́ka tí Zakura ń ṣe àtìlẹ́yìn fún àti ìmúṣẹ `CompactTxStreamer`. Kì í ṣe iṣẹ́ Z3. Wo ibi ìpamọ́ [Ztreamer](https://github.com/zcashlabs/ztreamer).
+* **Zinder** — atọ́ka fún Zcash Foundation (ìpele alpha). Ó ń ka láti inú Zebra ìpamọ́ tàbí nódù Zakura, ó sì ń pèsè API gRPC `WalletQuery` tirẹ̀ àti ohun ìbámu `CompactTxStreamer` pẹ̀lú lightwalletd. Ìtọ́sọ́nà ìbẹ̀rẹ̀ kíákíá rẹ̀ ń ṣiṣẹ́ lẹ́gbẹ̀ẹ́ nódù Z3, ṣùgbọ́n kì í ṣe iṣẹ́ Z3. Wo [Zinder](/zcash-tech/zinder).
+* **Zebra `rpc.indexer_listen_addr`** — olùgbọ́ gRPC àṣàyàn *nínú* Zebra. Z3 kò nílò rẹ̀, kò sì tẹ̀ ẹ́ jáde sí olùgbàlejò.
 
 ---
 
@@ -140,22 +141,23 @@ Zaino gRPC jẹ́ plaintext h2c lórí gbogbo àwọn nẹ́tíwọ́ọ̀kì. D
 
 ## Àwọn ojú ìwé tó jọra
 
-* [Ìdìpọ̀ Z3](/zcash-tech/z3-stack) - fi sori ẹrọ, awọn ebute oko oju omi, awọn iwọn didun, bata ipele meji
-* [Zaino](/zcash-tech/zaino) - ipa atọka ati awọn akọsilẹ oniṣẹ
+* [Ìdìpọ̀ Z3](/zcash-tech/z3-stack) — fi sori ẹrọ, àwọn ebute oko oju omi, àwọn ìwọ̀n didun, ìbẹ̀rẹ̀ ní ìpele méjì
+* [Zaino](/zcash-tech/zaino) — ipa atọ́ka àti àwọn àkọsílẹ̀ oniṣẹ́
 * [Àwọn Nódù Kíkún](/zcash-tech/full-nodes)
-* [Kún Node Àmì Zebra](/zcash-tech/zebra-full-node)
+* [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node)
 * [Àwọn Nódù Àpò Ìmọ́lẹ̀](/zcash-tech/lightwallet-nodes)
+* [Zcash Stack](/guides/zcash-stack) — Zebra + lightwalletd (tàbí Zaino) lórí Kubernetes tàbí Docker Compose
 * [Ìtọ́sọ́nà Ìṣípòpadà: zcashd sí Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
-* [Ìkẹ́kọ̀ọ́ Zingolib àti Zaino](/guides/zingolib-and-zaino-tutorial)
+* [Zingolib àti Zaino Ìkẹ́kọ̀ọ́](/guides/zingolib-and-zaino-tutorial)
 
 ## Àwọn ohun àlùmọ́nì
 
 * [Ibi ipamọ Z3](https://github.com/ZcashFoundation/z3)
 * [Ìwé oúnjẹ ìṣàyẹ̀wò Z3 (ìdìpọ̀ / grpcurl)](https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md)
-* [Awọn ibeere ti a maa n beere nigbagbogbo nipa Z3](https://github.com/ZcashFoundation/z3/blob/main/docs/faq.md)
+* [Àwọn ìbéèrè tí a sábà máa ń béèrè nípa Z3](https://github.com/ZcashFoundation/z3/blob/main/docs/faq.md)
 * [Zebra](https://zebra.zfnd.org/)
 * [Zaino](https://github.com/zingolabs/zaino)
-* [Zallet Book](https://zcash.github.io/zallet/)
-* [Ztreamer](https://github.com/distractedm1nd/ztreamer)
+* [Zallet Ìwé](https://zcash.github.io/zallet/)
+* [Ztreamer](https://github.com/zcashlabs/ztreamer)
 
 **Ìmúdàgba ìkẹyìn:** Oṣù Kẹsàn 2026

@@ -141,3 +141,12 @@ ___
 
 - Ιστότοπος: https://leodex.io/
 - Περιγραφή: Crosschain swaps χωρίς λογαριασμό και χωρίς KYC. Στείλε BTC, ETH και άλλα από οποιοδήποτε πορτοφόλι, ανταλλακτήριο ή cold storage σε μία διεύθυνση κατάθεσης μίας χρήσης και λάβε ZEC — δεν απαιτείται σύνδεση πορτοφολιού.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Ιστότοπος: https://ghostswap.io/zcash-exchange/
+- Περιγραφή: Κάνε swap ZEC με πάνω από 1,600 νομίσματα, όπως BTC, ETH, USDT και XMR. Για να ξεκινήσεις ένα swap, δεν χρειάζεσαι λογαριασμό, email ή να ανεβάσεις ταυτότητα, και τα νομίσματα πηγαίνουν απευθείας στο δικό σου πορτοφόλι. Διατίθεται mirror onion του Tor.

@@ -3,28 +3,28 @@
 </a>
 
 
-# Как пользоваться этой Wiki
+# Как пользоваться этой вики
 
-Некоторая информация здесь может показаться сложной. Мы понимаем! Здесь действительно много информации. Ниже приведено простое пошаговое руководство, которое поможет вам понять, как ориентироваться в wiki.
+Некоторая информация может показаться сложной. Мы понимаем! Здесь очень много сведений. Вот простое пошаговое руководство, которое поможет сориентироваться в вики.
 
-## Новичок в Zcash
+## Вы только начинаете знакомиться с Zcash
 
-Если вы только знакомитесь с Zcash, это отличное место, чтобы быстро разобраться в теме. Первое, что вам стоит сделать, — ознакомиться со следующими страницами:
+Если вы только начинаете знакомиться с Zcash, здесь вы сможете быстро освоиться. Для начала загляните на эти страницы:
 
-[Руководство для новых пользователей Zcash](https://zechub.wiki/start-here/new-user-guide#content)
+[Zcash Руководство для новых пользователей](https://zechub.wiki/start-here/new-user-guide#content)
 
-[Ресурсы по Zcash](https://zechub.wiki/start-here/zcash-resources#content)
+[Zcash Ресурсы](https://zechub.wiki/start-here/zcash-resources#content)
 
-[Основы Zcash](https://zechub.wiki/start-here/what-is-zec-and-zcash#content)
+[Zcash Основы](https://zechub.wiki/start-here/what-is-zec-and-zcash#content)
 
-## Готовы использовать Zcash
+## Готовы пользоваться Zcash
 
-После того как вы прочитаете вводные документы и связанные с ними материалы, ознакомьтесь с [Использованием ZEC](https://zechub.wiki/guides/using-zec-privately#content) и видео из раздела [Учебные материалы](https://youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O&si=4vleWUbCGbNJu1-M), чтобы познакомиться с использованием ZEC.
+Прочитав вводные материалы и связанные с ними ресурсы, посмотрите видео [Использование ZEC](https://zechub.wiki/guides/using-zec-privately#content) и [Учебные материалы](https://youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O&si=4vleWUbCGbNJu1-M), чтобы узнать, как пользоваться ZEC.
 
 ## Я участник сообщества Zcash
 
-Если вы участник сообщества, это замечательно! Лучший способ оставаться в курсе событий — следить за еженедельной рассылкой [Zcash Ecosystem Digest](https://zechub.substack.com/s/zcash-ecosystem-digest) и подписаться на все аккаунты из [Списка страниц сообщества Zcash](https://zechub.wiki/zcash-community/community-links#content).
+Если вы участник сообщества — замечательно! Чтобы быть в курсе событий, подписывайтесь на еженедельный дайджест [Zcash дайджест экосистемы](https://zechub.substack.com/s/zcash-ecosystem-digest) и следите за всеми аккаунтами из [Списка страниц сообщества Zcash](https://zechub.wiki/zcash-community/community-links#content).
 
 ## Я хочу внести вклад в ZecHub
 
-Отлично! Пожалуйста, прочитайте [Что такое ZecHub](https://zechub.wiki/start-here/what-is-zechub#content), а затем ознакомьтесь с [Помогите развивать ZecHub](https://zechub.wiki/contribute/help-build-zechub), чтобы узнать, как внести свой вклад.
+Отлично! Прочитайте [Что такое ZecHub](https://zechub.wiki/start-here/what-is-zechub#content), а затем загляните в раздел [Помощь в развитии ZecHub](https://zechub.wiki/contribute/help-build-zechub), чтобы узнать, как внести свой вклад.

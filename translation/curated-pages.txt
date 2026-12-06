@@ -39,6 +39,7 @@ Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md
 Research/zcash-foundations-series/article-6/article-6-shielded-protocol.md
 Start_Here/Developer_Resources.md
 Start_Here/Development_Fund.md
+Start_Here/Fungibility_Explained_Simply.md
 Start_Here/How_Zcash_Is_Organized.md
 Start_Here/Network_Upgrades.md
 Start_Here/New_User_Guide.md
@@ -135,6 +136,7 @@ Zcash_Tech/Blossom.md
 Zcash_Tech/Canopy.md
 Zcash_Tech/Crosslink_Protocol.md
 Zcash_Tech/Detecting_Shielded_Payments.md
+Zcash_Tech/Equihash.md
 Zcash_Tech/FROST.md
 Zcash_Tech/FROST_Threshold_Custody.md
 Zcash_Tech/Full_Nodes.md
@@ -150,6 +152,7 @@ Zcash_Tech/NU6_1.md
 Zcash_Tech/NU6_2.md
 Zcash_Tech/NU7.md
 Zcash_Tech/Network_Sustainability_Mechanism.md
+Zcash_Tech/Orchard.md
 Zcash_Tech/Outgoing_View_Keys.md
 Zcash_Tech/Overwinter.md
 Zcash_Tech/Payment_Disclosures.md
@@ -220,6 +223,7 @@ guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md
 guides/Raspberry_pi_4_Zebra_Node.md
 guides/ShapeShift_Zcash.md
 guides/Thus_Spoke_Zakura_Akash.md
+guides/Thus_Spoke_Zakura_Local.md
 guides/Using_ZEC_Privately.md
 guides/Using_ZEC_in_DeFi.md
 guides/Verifying_Zcash_Releases.md
@@ -227,9 +231,12 @@ guides/Viewing_Key_Transaction_Export.md
 guides/Visualizing_Zcash_Addresses.md
 guides/Visualizing_the_Zcash_Network.md
 guides/Ywallet_FROST_Demo.md
+guides/Zcash_Agent_Skills.md
+guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md
 guides/Zcash_Devtool.md
 guides/Zcash_Improvement_Proposals.md
 guides/Zcash_Js.md
+guides/Zcash_NixOS.md
 guides/Zcash_Node_RPC_and_Indexing.md
 guides/Zcash_Stack.md
 guides/Zenith_Installation.md

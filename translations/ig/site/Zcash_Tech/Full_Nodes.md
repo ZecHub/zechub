@@ -137,6 +137,7 @@ Nke a nwekwara uru ọzọ nke ikwe ka ndị ọrụ ndị ọzọ jikọọ na 
 - [Node Lightwallet](/zcash-tech/lightwallet-nodes) - sava ndị e-akpa ego ọkụ na-ajụ ase
 - [Zaino](/zcash-tech/zaino) - indexer Rust nke na-ejere e-akpa ego ọkụ ozi
 - [Zinder](/zcash-tech/zinder) - indexer alpha nke Zcash Foundation maka Zebra na Zakura
+- [Ịgba Ọrụ Zcash na NixOS](/guides/zcash-nixos) - Zebra, Zakura na ndị indexer dị ka ọrụ NixOS e mechiri n'ime sandbox site na zcash.nix
 - [Zcash Mmekọrịta e-akpa ego](/zcash-tech/zcash-wallet-syncing) - ihe mere mmekọrịta ji arụ ọrụ otu a
 
 ## Mmụta Ọzọ

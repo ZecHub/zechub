@@ -1,0 +1,10 @@
+# Pages whose SERVED English is a frontend editorial rewrite (zechub-wiki
+# src/lib/pageOverrides/, gated locale===default), so the raw English here
+# differs from what EN visitors read. Translations of these pages are aligned
+# to the served rewrite, so parity gates must compare numbers/terms against
+# the rewrite, not the raw source. Until the gates resolve the rewrite text,
+# listed pages get parity findings downgraded to warnings (garbled-digit and
+# invented-token rules still block).
+#
+# Generated from the frontend repo: grep slug gates in page.tsx.
+Zcash_Tech/Crosslink_Protocol.md

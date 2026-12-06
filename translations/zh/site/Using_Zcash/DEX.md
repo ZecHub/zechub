@@ -118,3 +118,12 @@ ___
 
 - 网站：https://zcashto.cash/
 - 描述：通过 Peer 进行非托管的 ZEC 至法币提现。发送屏蔽的 ZEC，即可在 Venmo、Cash App、Revolut、Zelle、Chime 和 Monzo 等日常支付应用中，于 100 多个地区获得付款。无需 CEX 账户；法币支付证明完成后，托管即告完成。
+
+___
+
+### Unpair
+
+<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+
+- 网站：https://unpair.xyz
+- 描述：通过Zcash的屏蔽 pool 将任何资产兑换（swap）为另一种资产。在两次跳转之间选择由谁持有ZEC：浏览器中的一次性钱包、Unpair的服务器，或您自己的Zcash钱包。无需账户。开源。

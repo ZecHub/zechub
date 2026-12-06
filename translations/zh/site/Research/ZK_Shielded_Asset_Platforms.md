@@ -11,15 +11,15 @@ published: 2024-01-12
 
 
 
-**[Firn Protocol](https://web.archive.org/web/20240616051603/https://app.firn.cash/)**：Firn 是首个基于账户模型的零知识隐私[privacy]平台，并为基于 Ethereum 的链引入可插拔、灵活的隐私。利用零知识证明[zero-knowledge proofs]，Firn 为 Ethereum 和基于 Ethereum 的 L2 用户提供安全、高效的资金隐私。**它如何运作？**
-要使用 Firn，请将 ETH 存入该协议。拥有 Firn 余额后，您可以将资金私密地转给其他 Firn 用户，或与其他协议互动，例如 Uniswap。您还可以将资金私密地提回网络。Firn 对所有 ETH 提款收取 0.79% 的小额手续费[fee]。这些手续费按比例分配给 Firn Token 持有者 - [白皮书](https://web.archive.org/web/20250617111826/https://firn.cash/whitepaper.pdf) 
+**[Firn Protocol](https://web.archive.org/web/20240616051603/https://app.firn.cash/)**：Firn 是首个基于账户模型的零知识[zero-knowledge]隐私[privacy]平台，并为基于 Ethereum 的链引入可插拔、灵活的隐私。利用零知识证明[proof]，Firn 为 Ethereum 和基于 Ethereum 的 L2 用户提供安全、高效的资金隐私。**它如何运作？**
+要使用 Firn，请将 ETH 存入该协议。拥有 Firn 余额后，您可以将资金私密地转给其他 Firn 用户，或与其他协议互动，例如 Uniswap。您还可以将资金私密地提回网络。Firn 对所有 ETH 提款收取 0.79% 的小额手续费[fee]。这些手续费按比例分配给 Firn Token 持有者 - [白皮书](https://web.archive.org/web/20250617111826/https://firn.cash/whitepaper.pdf)
 
 
 **[RAILGUN](https://railgun.org/)：** 作为第 1 层智能合约[smart contract]，RAILGUN 是依托 Ethereum、Polygon、Binance Smart Chain 和 Arbitrum 而存在的私密转账和 DeFi 基础设施。
 设置您的非托管[custodial] RAILGUN Wallet，将任意 ERC-20 代币[token]屏蔽[shielded]至您选择的 0zk 地址[address]。屏蔽后，代币、余额和交易[transaction]都会被加密[encryption] - [白皮书](https://docs.railgun.org/wiki) 
 
 
-**[StarkEX](https://starkware.co/starkex/)：** 一个已在 Ethereum 主网上线的第 2 层扩容[scaling]引擎。交易在链下批量处理并发送至 StarEX 服务。StarEX 验证交易并更新相关余额；它会基于交易的有效性生成 STARK 证明。链上验证器智能合约接收并验证 STARK 证明 - [白皮书](https://docs.starkware.co/starkex-v4/)
+**[StarkEX](https://starkware.co/starkex/)：** 一个已在 Ethereum 主网上线的第 2 层扩容 [scalability] 引擎。交易在链下批量处理并发送至 StarkEX 服务。StarkEX 验证交易并更新相关余额；它会基于交易的有效性生成 STARK 证明。链上验证器智能合约接收并验证 STARK 证明 - [白皮书](https://docs.starkware.co/starkex-v4/)
 
 
 **[Manta Network](https://www.manta.network/)：** 面向 Web 3、DeFi 等领域的链上[on-chain]隐私。作为最快的 ZK L1 链，Manta Atlantic 通过合规的链上隐私和身份功能，为 web3 带来可编程隐私。$MANTA 的固定供应量为 1,000,000,000，没有通胀计划。$MANTA 代币将在赎回后自动销毁 - [白皮书](https://docs.manta.network/) 
@@ -27,12 +27,12 @@ published: 2024-01-12
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/)：** Boltz 是一个第 2 层解决方案。Boltz 是一个以隐私优先、非托管的 bitcoin 交易所[exchange]，旨在桥接[bridge] Bitcoin 的不同层，例如 liquid 和 lightning network。借助 Boltz，用户可以在各层之间无缝兑换[swap]其 bitcoin。Boltz 兑换是非托管的，这意味着用户在整个兑换流程中始终可以完全掌控自己的 bitcoin [白皮书](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**：Shade Protocol 是构建在 Secret Network 上、由互相关联的隐私保护 DeFi 应用组成的第 2 层阵列。这些关键应用包括稳定币、治理[governance]、bond、质押[staking]衍生品、保险、合成资产、借贷、DEX 等 - [白皮书]
+**[ShadeProtocol](https://shadeprotocol.io/)**：Shade Protocol 是构建在 Secret Network 上、由互相关联的隐私保护 DeFi 应用组成的第 2 层阵列。这些关键应用包括稳定币、治理[白皮书](https://docs.shadeprotocol.io/shade-protocol)、bond、质押[staking]衍生品、保险、合成资产、借贷、DEX 等。
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**：一个零知识跨协议层，用于保护您的链上数据并实现合规的 DeFi 访问。**它如何运作？** 将您的资产存入 Panther，以使用名为 zAssets 的 1:1 抵押屏蔽资产。将多种资产类型存储在 Panther Pools 中，同时利用零知识证明保护您的链上数据。许多第 1 层和第 2 层 blockchain 都提出了不同的价值、理念和机制，Panther 创建了可私密连接它们的基础设施，而不是期待其中一个接管一切。- [白皮书](https://docs.pantherprotocol.io/) 
 
 
-**[Sienna Network](https://web.archive.org/web/20260725175130/https://sienna.network/)：** Sienna.network 是一个以隐私优先、去中心化[decentralized]的开源前端，您可以在其中与 Secret Network 链上的兑换和借贷合约互动。通过提供秘密代币供他人借入来赚取收益，或提供抵押品借入代币。即将上线的市场包括 sBTC、sETH、sSCRT、sXMR、sLUNA、sUST、sUSDT、sUSDC 等。Sienna Network（第 2 层协议）已开发完成。SiennaLend 是首个私密借贷协议，可在维护您隐私的同时，为多个 blockchain 生态系统提供私密借贷。它无需许可[permissionless]，无需注册，对存款没有限制，没有可冻结您账户的中心化方，并由 Sienna 治理代币管理 - **资产兑换**：是 - [白皮书](https://web.archive.org/web/20251208112713/https://sienna.network/whitepaper/) - ![Sienna Logo](/content-images/1-51y4R6V7JALmXtG_ZAsdcw-76d7d91c7a.webp)
+**[Sienna Network](https://sienna.network/)**：Sienna.network 是一个以隐私[privacy]为先、去中心化[decentralized]的开源前端，您可以在其中与 Secret Network 链上的兑换[swap]和借贷合约互动。通过提供秘密代币供他人借入来赚取收益，或提供抵押品借入代币。即将上线的市场包括 sBTC、sETH、sSCRT、sXMR、sLUNA、sUST、sUSDT、sUSDC 等。Sienna Network（第 2 层协议）已开发完成。SiennaLend 是首个私密借贷协议，可在维护您隐私的同时，为多个 blockchain 生态系统提供私密借贷。它无需许可[permissionless]，无需注册，对存款没有限制，没有可冻结您账户的中心化方，并由 Sienna 治理[governance]代币管理 - **资产兑换**：是 - [白皮书](https://web.archive.org/web/20251208112713/https://sienna.network/whitepaper/) - ![Sienna Logo](/content-images/1-51y4R6V7JALmXtG_ZAsdcw-76d7d91c7a.webp)
 ***
 
 

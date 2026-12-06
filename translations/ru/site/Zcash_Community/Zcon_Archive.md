@@ -1,5 +1,5 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Zcon_Archive.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 Ниже собрана большая часть медиа, связанных с Zcon, в одном удобном для поиска месте.
@@ -17,7 +17,7 @@ Zcon0 была нашей первой ежегодной конференцие
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=LSWQXFdGUkKVg4EQ&amp;list=PL40dyJ0UYTLK507afWUMgzUYeh-i4qQWS"
-    title="Zcon0 Playlist"
+    title="Список видеозаписей Zcon0"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -35,7 +35,7 @@ Zcon0 была нашей первой ежегодной конференцие
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=9OVMGx-9GW_0ADw6&amp;list=PL40dyJ0UYTLLjPZaKjdhMoCNanb77_Ztj"
-    title="Zcon1 Playlist"
+    title="Список видеозаписей Zcon1"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -53,7 +53,7 @@ Zcon2 прошла во вторник, 8 июня, и в среду, 9 июня
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=f5dbKWQYi8uUwyp1&amp;list=PL40dyJ0UYTLLa68H9ibpiSZqeevqKizg4"
-    title="Zcon2 Playlist"
+    title="Список видеозаписей Zcon2"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -71,7 +71,7 @@ Zcon3 прошла в Лас-Вегасе с 7 по 9 августа 2022 год
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=Th6bxLipUFXM0EGj&amp;list=PL40dyJ0UYTLJm-Cl7ez3UXp8R4IuUNDfb"
-    title="Zcon3 Playlist"
+    title="Список видеозаписей Zcon3"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -90,7 +90,7 @@ Zcon3 прошла в Лас-Вегасе с 7 по 9 августа 2022 год
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=M8RwBEgu3hSRrR_C&amp;list=PL40dyJ0UYTLII7oQRQmNOFf0d2iKT35tL"
-    title="Zcon4 Playlist"
+    title="Список видеозаписей Zcon4"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -107,7 +107,7 @@ ZconV прошла 6–10 мая 2024 года. ZconV была виртуаль�
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=1M-vTsYjCEtq7_jo&amp;list=PL40dyJ0UYTLJ41e2uSOJItvbW1YVR49aR"
-    title="ZconV Playlist"
+    title="Список видеозаписей ZconV"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -125,7 +125,7 @@ ZconVI прошла 4–7 марта 2025 года. ZconVI была виртуа
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=YTXE18wOOqQY44lA&amp;list=PL40dyJ0UYTLIIhRk8vu2hkPL_q7OWO7wk"
-    title="ZconVI Playlist"
+    title="Список видеозаписей ZconVI"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

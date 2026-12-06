@@ -64,7 +64,7 @@ ____
 
 <br/>
 
-Wọ́n ṣiṣẹ́ Orchard Shielded Pool ní ọjọ́ 31 oṣù karùn-ún ọdún 2022 gẹ́gẹ́ bí apá kan nínú àtúnṣe nẹ́tíwọ́ọ̀kì NU5. Orchard ṣe àgbékalẹ̀ ìlànà tuntun kan tí ó mú àìní fún ètò tí a gbẹ́kẹ̀lé kúrò, ó sì di adágún ààbò àkọ́kọ́ tí àwọn Unified Addresses (UAs) ń lò.
+Wọ́n ṣiṣẹ́ Orchard Shielded Pool ní ọjọ́ 31, 2022 gẹ́gẹ́ bí apá kan nínú Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì NU5. Orchard ṣe àgbékalẹ̀ [Tí a dáàbò bò shielded protocol](/zcash-tech/orchard) tuntun kan tó mú àìní fún trusted setup kúrò, ó sì di Púùlù tí a dáàbò bò àkọ́kọ́ tí Unified Addresses (UAs) ń lò.
 
 Orchard mu ilo lilo, ṣiṣe, ati ikọkọ dara si ni pataki nipa idinku jijo metadata iṣowo ati iṣafihan awoṣe iṣowo ti o rọrun diẹ sii ti o da lori Awọn iṣe dipo awọn igbewọle ati awọn abajade ti a daabobo ibile.
 
@@ -90,7 +90,7 @@ Zcash Sapling n fun awọn olumulo laaye lati ṣe awọn iṣowo ikọkọ ni a
 
 Idaabobo iṣowo mu ki ikọkọ pọ si, ti o jẹ ki o ko ṣeeṣe fun awọn ẹgbẹ kẹta lati so awọn iṣowo pọ mọ ki o si pinnu iye ZEC ti a n gbe. Sapling tun mu lilo dara si nipa idinku awọn ibeere iṣiro fun ṣiṣẹda awọn iṣowo ikọkọ nipa ṣiṣe o rọrun si awọn olumulo.
 
-Àdírẹ́sì àpò ìpamọ́ Sapling bẹ̀rẹ̀ pẹ̀lú "zs" àti pé a lè rí èyí nínú gbogbo Zcash Shielded Wallet tí a ṣe àtìlẹ́yìn rẹ̀ (Zkool, Zingo Wallet, Nighthawk àti bẹ́ẹ̀ bẹ́ẹ̀ lọ) tí ó ní àdírẹ́sì Sapling tí a kọ́ sínú rẹ̀. Zcash Sapling dúró fún ìdàgbàsókè pàtàkì nínú ìmọ̀ ẹ̀rọ nígbà tí ó bá kan ìpamọ́ àti ìṣedéédé àwọn ìṣòwò tí ó mú kí Zcash jẹ́ owó ìpamọ́ tí ó wúlò tí ó sì gbéṣẹ́ fún àwọn olùlò tí wọ́n mọrírì ìpamọ́ àti ààbò.
+Àdírẹ́sì Àpò Owó Sapling bẹ̀rẹ̀ pẹ̀lú "zs" àti pé a lè rí èyí nínú gbogbo Zcash Shielded Wallet tí a ṣe àtìlẹ́yìn rẹ̀ (Zkool, Zingo Wallet àti bẹ́ẹ̀ bẹ́ẹ̀ lọ) tí ó ní àwọn àdírẹ́sì Sapling tí a kọ́ sínú rẹ̀. Zcash Sapling dúró fún ìdàgbàsókè pàtàkì nínú ìmọ̀ ẹ̀rọ nípa Àṣírí àti ìṣedéédé Ìṣípò Owó, èyí tó mú kí Zcash jẹ́ owó ìpamọ́ tó wúlò tí ó sì gbéṣẹ́ fún àwọn olùlò tí wọ́n mọrírì Àṣírí àti ààbò.
 
 ____
 

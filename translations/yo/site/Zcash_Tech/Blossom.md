@@ -10,7 +10,19 @@ Ohun tí ẹ óo mú lọ: bí Blossom ṣe jẹ́ kí àwọn ìdìpò Zcash d�
 
 Blossom jẹ Zcash kan. [àtúnṣe síra ẹ̀rọ](../start-here/network-upgrades)A ṣe àtúnṣe rẹ̀. [ZIP 206 Àwọn ojúewé wọ̀nyí jápọ̀:](https://zips.z.cash/zip-0206), ati awọn oniwe-ori ifọkanbalẹ ayipada ti wa ni apejuwe ninu [ZIP 208 ìyẹn àwọn tó ń gbé nílùú](https://zips.z.cash/zip-0208). Blossom was a scalability upgrade: it shortened the target time between blocks from 150 seconds to 75 seconds, so blocks arrive about twice as often. The Electric Coin Company led and announced Blossom.
 
-ìdí tí èyí fi ṣe pàtàkì. nígbàtí o bá rán ZEC, ìwọ dúró fún nẹ́tàkì láti fìdí rẹ̀ múlẹ̀ nínú àdìpọ̀ kan. bí àwọn àdàkọ kò bá lọra, ìwọ duro pẹ́ sí i. ṣáájú Blossom, a retí kí á dábùú tuntun ní nǹkan bíi 150 ìṣẹ́júkôjì. Blossam gé iye náà sókè sí ìdá méjì, ó di 75 ìsẹ́jú-ìkẹta, nítorí náà ìdánilójú máa ń tètè dé àti pé ẹrùàwò yìí lè gbé ọ̀pọ̀lọpọ̀ àdéhùn sínú àkókò tó dọgba. Ó ṣe é láìdá ZEC tàbí yí àsìkò dídabọ̀ padà lóòrèkóórè.
+Ìdí tí èyí fi ṣe pàtàkì. Nígbà tí o bá fi ZEC ránṣẹ́, o máa ń dúró de Nẹ́tíwọ́ọ̀kì láti fìdí rẹ̀ múlẹ̀ nínú Búlọ́ọ̀kù kan. Tí àwọn Búlọ́ọ̀kù bá ń lọ díẹ̀díẹ̀, o máa ń dúró pẹ́ sí i. Ṣáájú Blossom, a retí Búlọ́ọ̀kù tuntun ní nǹkan bí gbogbo 150 ìṣẹ́jú-àáyá. Blossom dín àkókò tí a fẹ́ràn kù sí ìdajì, ó di 75 ìṣẹ́jú-àáyá, nítorí náà àwọn ìmúdájú máa ń yára dé, chain náà sì lè gbé Ìṣípò Owó púpọ̀ sí i láàárín àkókò kan náà. Ó ṣe èyí láìṣẹ̀dá ZEC púpọ̀ sí i tàbí yí àsìkò àwọn halving ọjọ́ iwájú padà. (NU7, tí a mú ṣiṣẹ́ ní Oṣù kọkànlá 2026, tún dín àkókò tí a fẹ́ràn kù sí 25 ìṣẹ́jú-àáyá lẹ́yìn náà lábẹ́ [ZIP 218](https://zips.z.cash/zip-0218), nípa lílo ọ̀nà kan náà.)
+
+## Àkótán ní ṣókí (TL;DR)
+
+- Blossom jẹ́ Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì kẹta ti Zcash, ó sì bẹ̀rẹ̀ ṣiṣẹ́ ní búlọ́ọ̀kù mainnet 653,600 (Oṣù Kejìlá 11, 2019 UTC). ZIP 206 ni ó gbé e jáde, pẹ̀lú àyípadà pàtàkì rẹ̀ nínú ZIP 208.
+- Ó dín àárín àkókò tí a fẹ́ kí ó wà láàárín búlọ́ọ̀kù kù láti ìṣẹ́jú-àáyá 150 sí ìṣẹ́jú-àáyá 75 — àwọn búlọ́ọ̀kù máa ń dé ní ìlọ́po méjì, nítorí náà àwọn ìmúdájú àkọ́kọ́ máa ń tètè dé, agbára ìṣiṣẹ́pọ̀ sì fẹ́rẹ̀ẹ́ di ìlọ́po méjì.
+- Láti jẹ́ kí ìpèsè owó tuntun dúró ṣinṣin, ó gé èrè fún búlọ́ọ̀kù kọ̀ọ̀kan sí ìdajì, ó sì sọ àárín halving di ìlọ́po méjì, láti búlọ́ọ̀kù 840,000 sí búlọ́ọ̀kù 1,680,000.
+- Àpapọ̀ ZEC tí a dá jáde fún àkókò kọ̀ọ̀kan àti àkókò gidi tí àwọn halving ọjọ́ iwájú yóò ṣẹlẹ̀ kò yí padà.
+- Ìyípadà alágbára méjèèjì ni; gbogbo nódù gbọ́dọ̀ ṣe ìmúdójúìwọ̀n láti má bàa kúrò lórí chain.
+
+## Àfiwéra Àwòrán (Visual analogy)
+
+Blossom jẹ́ nẹ́tíwọ́ọ̀kì bọ́ọ̀sì kan tó ń sọ iye ìgbà tí wọ́n ń lọ di ìlọ́po méjì. Àwọn bọ́ọ̀sì máa ń dé ní gbogbo ìṣẹ́jú-àáyá 75 dípò gbogbo 150, nítorí náà o máa ń dúró fún àkókò tó dín ní ìdajì (ìmúdájú yára sí i), nẹ́tíwọ́ọ̀kì náà sì máa ń gbé àwọn arìnrìn-àjò tó jẹ́ ìlọ́po méjì (agbára gbigbe). Láti jẹ́ kí owó oṣù àwọn awakọ̀ náà wà bákan náà, a dín owó tí awakọ̀ kọ̀ọ̀kan ń gbà fún ìrìn-àjò kọ̀ọ̀kan kù sí ìdajì — àpapọ̀ owó oṣù ṣì jẹ́ bákan náà, ó kàn ń san jáde ní gbogbo ìrìn-àjò tó jẹ́ ìlọ́po méjì.
 
 ## Àwọn ìdìpọ̀ tó yára jùlọ
 
@@ -36,6 +48,14 @@ Blossom je iyipada ti o ni ifọkanbalẹ meji, eyi tumọ si pe gbogbo node gb�
 ## Ibi Tí Blossom Ti Wà
 
 Blossom je Zcash's third network upgrade. O tẹle Overwinter ati Sapling, o si wa niwaju Heartwood and Canopy. Ko dabi Sapling , eyi ti o tun ṣe atunṣe cryptography ipamọ Zcash, Blossum fojusi lori iwọn ati iyara. Iṣẹ akọkọ rẹ jẹ akoko pipin, kii ṣe awọn ẹya aṣiri tuntun.
+
+## Àṣìṣe Tó Wọ́pọ̀
+
+- **Rírò pé àwọn búlọ́ọ̀kù tó yára túmọ̀ sí ZEC púpọ̀ sí i.** Dídín ẹ̀san fún búlọ́ọ̀kù kọ̀ọ̀kan sí ìdajì nígbà tí a ńlọ́po ìwọ̀n búlọ́ọ̀kù mú kí ìtújáde náà dúró gẹ́gẹ́ bí ó ti rí fún ẹyọ àkókò kọ̀ọ̀kan.
+- **Lílérò pé halving máa ṣẹlẹ̀ ṣáájú ní àkókò gidi.** Àárín àkókò halving di ìlọ́po méjì, láti 840,000 sí 1,680,000 búlọ́ọ̀kù, nítorí náà ọjọ́ halving ní àkókò gidi kò yí.
+- **Kíkà “75 seconds” bí ìdánilójú.** Àfojúsùn proof-of-work ni; àárín àkókò gidi láàárín àwọn búlọ́ọ̀kù máa ń yàtọ̀ sí i.
+- **Ìgbàgbọ́ pé Blossom jẹ́ Ìmúdójúìwọ̀n Àṣírí.** Iṣẹ́ rẹ̀ ni àkókò búlọ́ọ̀kù àti ìmúgbòòrò agbára nẹ́tíwọ́ọ̀kì — kò yí cryptography padà, ní ìyàtọ̀ sí Sapling.
+- **Rírò pé àwọn tó ń ṣiṣẹ́ nódù lè foju kọ ọ́.** Blossom jẹ́ ìyípadà Ìfohùnṣọ̀kan alágbèéká méjì; nódù tí a kò ṣe ìmúdójúìwọ̀n sí máa yapa kúrò nínú nẹ́tíwọ́ọ̀kì.
 
 ## Àkójọ àwọn ọ̀rọ̀
 
@@ -95,5 +115,12 @@ Nítorí pé Blossom tún dín èrè tí wọ́n ń san fún ọ̀kọ̀ọ̀kan
 [NU6.1](../zcash-tech/nu6-1)
 
 ---
+
+## Àwọn Ojúewé Tí Ó Jọmọ́
+
+- [Sapling](./Sapling.md) — Ìmúdójúìwọ̀n tó ṣáájú (ìkọ́kọ́ ìkọ̀kọ̀, kì í ṣe àkókò)
+- [Heartwood](./Heartwood.md) — Ìmúdójúìwọ̀n tó kàn nínú ìtẹ̀lé náà
+- [Nódù Kíkún](./Full_Nodes.md) — ohun tó wà nínú ṣíṣiṣẹ́ nódù nípasẹ̀ àwọn ìmúdójúìwọ̀n tó di dandan
+- [Àtòjọ Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades) — gbogbo ìtẹ̀lé àkókò àwọn ìmúdójúìwọ̀n
 
 Àtòjọ: [Atọka Awọn igbesoke Nẹtiwọki](../start-here/network-upgrades) · Àwọn tó ṣáájú: [Sapling](../zcash-tech/sapling) · Àtúnṣe: [Heartwood](../zcash-tech/heartwood)

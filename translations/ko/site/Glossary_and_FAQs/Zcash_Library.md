@@ -87,7 +87,7 @@ Zcash와 관련된 주요 용어, 개념 및 자료를 망라한 용어집입니
 | 용어 | 정의 |
 |------|-----------|
 | Index | CoinDesk의 ZCX 지수는 Zcash의 실시간 미국 달러 환산 현물 가격을 나타냅니다. [가격 지수](https://www.coindesk.com/indices/zcx/) |
-| Integrations | 여러 제3자 제공업체를 통해 Zcash 결제를 받을 수 있습니다. [결제 지원 서비스](https://z.cash/zcash-for-business/) |
+| Integrations | 여러 제3자 제공업체를 통해 Zcash 결제를 받을 수 있습니다. [결제 지원 서비스](/using-zcash/payment-processors) |
 | Interactive Proof System | 계산을 증명자와 검증자, 두 당사자 간 메시지 교환으로 모델링하는 추상 기계입니다. |
 | Investment | Zcash에 투자하기를 원하는 기관 투자자나 패밀리 오피스는 다양한 금융 투자 상품을 이용할 수 있습니다. [전체 목록](https://z.cash/investors/) |
 | Ironwood | 네트워크 업그레이드 NU6.3은 2026년 7월 28일 블록 높이 3,428,143부터 메인넷에서 운영 중입니다. Ironwood는 수정된 Orchard 회로를 기반으로 하는 새로운 거래정보 보호 구역을 추가하고 기존 Orchard 구역을 봉인하여, 누구나 유통량이 정직한지 확인할 수 있게 합니다. 합의 규칙은 [ZIP 258](https://zips.z.cash/zip-0258)에 명시되어 있습니다. [Ironwood](/zcash-tech/ironwood) |

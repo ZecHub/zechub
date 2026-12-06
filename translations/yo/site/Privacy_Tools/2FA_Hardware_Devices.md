@@ -8,7 +8,7 @@ Data security and privacy are critical concerns for individuals and businesses a
 
 A hardware security key is a physical device used for two-factor authentication (2FA) to protect your accounts and devices. It works in conjunction with your username and password to ensure that only authorized users can access your accounts and data.
 
-Àwọn kókó wọ̀nyí ni wọ́n ṣe láti ṣiṣẹ́ pẹ̀lú orúkọ aṣàmúlò àti ọ̀rọ̀-ìfipamọ́ rẹ láti rí i dájú pé àwọn oníṣẹ́ tí ó wà lábẹ́ àṣẹ nìkan ló lè wọlé sí àwọn àkọọ́lẹ̀ àti ìwífún rẹ.
+Àwọn kókó wọ̀nyí ni a ṣe láti ṣiṣẹ́ papọ̀ pẹ̀lú orúkọ aṣàmúlò àti ọ̀rọ̀ aṣínà rẹ láti rí i dájú pé àwọn aṣàmúlò tí a fún ní àṣẹ nìkan ló lè wọlé sí àwọn àkọọ́lẹ̀ àti dátà rẹ. Wọ́n wà ní onírúurú ìrísí bíi àwọn ẹ̀rọ ìpamọ́ USB, káàdì NFC tàbí àwọn ẹ̀rọ Bluetooth.
 
 ![Àpẹẹrẹ Àkọlé Ààbò Ẹ̀rọ](/content-images/1dff66a4-d8e6-483f-9a1e-065d3974d665-a4c6c73e00.webp)
 
@@ -20,7 +20,7 @@ Pẹlu awọn bọtini aabo ohun elo bi YubiKey, o kan fi bọtini ohun elo sinu
 
 ## Àwọn àǹfààní wo ló wà nínú lílo kọ́kọ́rọ́ ààbò ohun èlò?
 
-Hardware security keys offer several advantages over traditional password-based authentication methods. They are much more difficult to attack than passwords, which can easily be compromised through brute force, social engineering or phishing attacks. Security keys generate a unique code each time they are used, making it nearly impossible for attackers to predict or replicate the code. They are also easy to use and configure and do not require any additional software or drivers to be installed on your device.
+Nígbà tí a bá lo FIDO U2F tàbí FIDO2/WebAuthn, kọ́kọ́rọ́ ààbò ẹ̀rọ máa ń fìdí ìjẹ́rìí múlẹ̀ nípa fífi ìpèníjà tuntun fọwọ́ sí, dípò kí ó ṣe kóòdù kan tí ìwọ yóò tẹ̀. Iṣẹ́ náà máa ń tọ́jú kọ́kọ́rọ́ gbogbogbòò, nígbà tí kọ́kọ́rọ́ àdáni máa ń dúró lórí ohun èlò ìjẹ́rìí. A máa ń so àwọn ẹ̀rí ìjẹ́rìí mọ́ iṣẹ́ náà, aṣàwákiri sì máa ń ṣàyẹ̀wò ìdánimọ̀ ẹni tó ń béèrè ìjẹ́rìí láti dènà ìkọlù ìtanijẹ. Àwọn àǹfààní wọ̀nyí kan ìjẹ́rìí FIDO, kì í ṣe gbogbo ọ̀nà tí kọ́kọ́rọ́ onípele púpọ̀ lè ṣe àtìlẹ́yìn fún. Ṣàyẹ̀wò pé iṣẹ́ rẹ, aṣàwákiri, ẹ̀rọ àti irú ìsopọ̀ rẹ ṣe àtìlẹ́yìn fún ọ̀nà tí o fẹ́ lò. Wo [Yubico ìfááràWebAuthn rẹ̀](https://developers.yubico.com/WebAuthn/) àti ìtọ́sọ́nà Olùdàgbàsókè Sọ́fítíwè [FIDO2/WebAuthn](https://developers.yubico.com/WebAuthn/WebAuthn_Developer_Guide/).
 
 ## Ṣé àwọn kókó ààbò ohun èlò kòṣeémánìí bá gbogbo ẹ̀rọ àti ètò ìṣiṣẹ́ mu?
 

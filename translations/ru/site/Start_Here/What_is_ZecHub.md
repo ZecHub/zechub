@@ -6,7 +6,7 @@
 # Что такое ZecHub?
 ---
 
-ZecHub — это децентрализованный образовательный хаб для Zcash. Цель [ZecHub](http://zechub.xyz) — предоставить образовательную платформу, на которой участники сообщества могут совместно создавать, проверять и продвигать контент, поддерживающий экосистему Zcash. Мы делаем это с помощью нескольких механизмов.
+ZecHub — это децентрализованный образовательный хаб для Zcash. Цель [ZecHub](https://zechub.wiki) — предоставить образовательную платформу, на которой участники сообщества могут совместно создавать, проверять и продвигать контент, поддерживающий экосистему Zcash. Мы делаем это с помощью нескольких механизмов.
 
 1. [Руководства](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Wiki-документация](https://zechub.wiki/)
@@ -31,7 +31,7 @@ ZecHub — это децентрализованный образователь�
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/8eYDTyV39a4"
-    title="How to Contribute to ZecHub!"
+    title="Как внести вклад в ZecHub"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

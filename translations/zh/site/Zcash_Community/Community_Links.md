@@ -76,5 +76,5 @@ Zcash 在 X 上拥有活跃的全球影响力。值得关注的主要账号：
 - [Zcash 社区网站](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Zcash 资助中心](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash 全球大使](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - 本 Wiki 上的项目概览（zcashambassadors.com 已下线）
+- [Zcash 全球大使](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - 本 Wiki 上的项目概览
 - [ZEC Bounties](https://bounties.zechub.wiki/)

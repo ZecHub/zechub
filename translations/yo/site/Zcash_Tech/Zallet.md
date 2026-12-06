@@ -12,15 +12,16 @@ Zallet wà ní báyìí nínú **beta**. A kò tíì ṣe àtúnyẹ̀wò rẹ́
 
 ## TL;DR
 
-- Zallet jẹ́ àpò owó RPC tí ó ní gbogbo ìkànnì nínú, kì í ṣe àpò-ìwé alágbèéká tó rọrùn láti lò àti kì í sì í ṣe òpó onífúnra.
-- Ó rọ́pò àpamọ̀ owó ìdajì ti `zcashd`. ìdajì àpò náà ni [Zebra](Zebra_Full_Node.md) or [Zakura](Zakura_Node.md).
-- A kọ ọ ni **Rust**, MIT / Apache-2.0 ti o jẹ iwe-aṣẹ meji, ṣetọju rẹ ninu [zcash/zallet: ì í ë ¤ì 'ë¦¬í ¬](https://github.com/zcash/zallet).
-- Àtúnṣe tí a tẹ̀ jáde kẹ́yìn ní òpin oṣù August 2026: **v0.1.0-beta.3**.
-- Awọn ibaraẹnisọrọ si data okun nipasẹ ọkan ninu awọn backends meji: ** zebra-ipinlẹ** (taara) `ReadStateService` ti o lodi si agbegbe kan `zebrad`) tàbí ** Zaino**.
-- Ṣafihan a **zcashd-ṣe ibamu JSON-RPC** subset. Diẹ ninu awọn ọna ti o yipada; diẹ ninu wọn ni a yọ kuro lori idi.
-- Key ohun elo ti wa ni nigbagbogbo encrypted pẹlu **age**. idunadura itan, adirẹsi, ati wiwo bọtini joko ninu awọn mọ sinu `wallet.db`.
-- Ó ń fi ìdìpọ̀ méjì ránṣẹ́ sínú àpamọ̀ kan tí a fọwọ́ sí: `zallet` (ìdásílẹ̀), `zallet-zebra`, àti `zallet-zaino`.
-- Àwọn ìwé-ìwé ìjọba: [Ìwé Zallet](https://zcash.github.io/zallet/).
+- Zallet jẹ́ Àpò Owó RPC Nódù Kíkún, kì í ṣe Àpò Owó light client alágbèéká tàbí nódù Ìfohùnṣọ̀kan.
+- Ó rọ́pò apá Àpò Owó ti `zcashd`. Apá nódù náà ni [Zebra](Zebra_Full_Node.md) tàbí [Zakura](Zakura_Node.md).
+- A kọ ọ ní **Rust**, ó sì ní ìwé-aṣẹ méjì, MIT / Apache-2.0; a sì ń tọ́jú rẹ̀ nínú [zcash/zallet](https://github.com/zcash/zallet).
+- Ẹ̀dà tuntun tí a tẹ̀ jáde: **v0.1.0-beta.4** (2 Oṣù Kọkànlá 2026). Ó tẹ̀ lé [NU7](NU7.md), ó sì nílò `zebrad` **7.0.0 tàbí tuntun jù**.
+- Ó ka dátà chain nípasẹ̀ ẹ̀yìn kan ṣoṣo, **zebra**: `ReadStateService` lòdì sí àkójọ-ipò ti `zebrad` kan tó wà lórí kọ̀mpútà agbègbè kan náà, pẹ̀lú JSON-RPC ti Zebra. A yọ ẹ̀yìn Zaino kúrò ní v0.1.0-beta.4.
+- Ó ṣí àkójọpọ̀ JSON-RPC tó bá **zcashd** mu. Àwọn ọ̀nà kan yí padà; a sì mọ̀ọ́mọ̀ fi àwọn mìíràn sílẹ̀.
+- A máa ń fi **age** ṣe ìṣàmìpamọ́ ohun èlò kọ́kọ́rọ́ ní gbogbo ìgbà. Ìtàn Ìṣípò Owó, Àdírẹ́sì, àti viewing key wà ní gbangba nínú `wallet.db`.
+- Ó pèsè àwọn fáìlì alakomeji méjì nínú àkójọpọ̀ kan tí a fọwọ́ sí: `zallet` (olùfilọ́lẹ̀) àti `zallet-zebra`. **Linux nìkan** ni a lè lò láti mú Àpò Owó bá ọjọ́ mu: kò sí ẹ̀yìn chain tó ń ṣiṣẹ́ lórí macOS tàbí Windows lọ́wọ́lọ́wọ́.
+- `zallet backup` (tuntun nínú beta.4) ya àwòrán-ipò tó dúró ṣinṣin ti Àpò Owó tó ń ṣiṣẹ́ tàbí tí a ti dá dúró.
+- Àwọn ìwé àṣẹ: [Ìwé Zallet Book](https://zcash.github.io/zallet/).
 
 ---
 
@@ -64,17 +65,18 @@ A later stable phase is planned once the intended RPC surface exists. Callers wi
 
 ## Ìṣẹ̀dá ilé-ìkọ́lé
 
-Zallet ti pin kaakiri awọn aaye iṣẹ Cargo mẹta ki awọn ẹhin okun meji le tọpinpin awọn aworan atọka igbẹkẹle oriṣiriṣi.
+Zallet ti pin sí àwọn workspace Cargo kí backend chain kọ̀ọ̀kan lè tọpinpin àwòrán ìgbẹ́kẹ̀lé tirẹ̀. Láti v0.1.0-beta.4 lọ, backend zebra nìkan ni a máa ń pèsè.
 
 ```
 zallet            launcher: reads `backend` in zallet.toml (default "zebra")
-                  and execs zallet-zebra or zallet-zaino
+                  and execs zallet-zebra
 zallet-core       shared wallet: CLI, config, JSON-RPC, SQLite DB, sync
 zallet-zebra      zebra-state backend (ReadStateService + Zebra JSON-RPC)
-zallet-zaino      Zaino indexer backend
 ```
 
-Gbogbo àwọn ìdìpọ̀ méjì mẹ́ta náà ló ń ṣí ojú ọ̀nà kan náà. `wallet.db`. Ẹrọ-ìfilọ́lẹ̀ yan ẹyìn ìpele ní àkókò ìṣiṣẹ́; o kò tún ṣe àtúnṣe láti yí padà.
+Àwọn ìdìpọ̀ méjèèjì ló ń ṣí ojú ọ̀nà kan náà. `wallet.db`. Títí dé v0.1.0-beta.3, ẹyìn-ìpele `zallet-zaino` tún wà. Tí `zallet.toml` rẹ bá sọ pé `backend = "zaino"`, yí i padà sí `backend = "zebra"`. Ìpamọ́ dátà Àpò Owó kò nílò ìṣíkiri, a sì lè pa àpò ìgbàanì `zaino` rẹ́ nínú àkójọ dátà rẹ.
+
+Backend zebra ka ibi ipamọ data ipo `zebrad` taara, nítorí náà ó nílò `zebrad` tí a kọ́ pẹ̀lú ẹ̀yà `indexer` àti àkójọ-ìtọ́sọ́nà ipò rẹ̀ lórí kọ̀ǹpútà agbalejo kan náà. Zallet kan nínú àpótí kan tí ó ń bá `zebrad` kan sọ̀rọ̀ nínú àpótí mìíràn lórí nẹ́tíwọ́ọ̀kì kò ní ìṣètò tí a ṣe àtìlẹ́yìn fún títí backend tí nẹ́tíwọ́ọ̀kì nìkan yóò fi dé ([zallet#900](https://github.com/zcash/zallet/pull/900)).
 
 Ìmúṣẹ tí ó wọ́pọ̀:
 
@@ -82,7 +84,7 @@ Gbogbo àwọn ìdìpọ̀ méjì mẹ́ta náà ló ń ṣí ojú ọ̀nà kan 
 zebrad  (or Zakura)
    │  JSON-RPC / ReadStateService
    ▼
-Zallet  (zallet-zebra or zallet-zaino)
+Zallet  (zallet-zebra)
    │  JSON-RPC on 127.0.0.1
    ▼
 Your application, exchange, faucet, or operator scripts
@@ -90,7 +92,7 @@ Your application, exchange, faucet, or operator scripts
 
 Zallet jẹ́ àpò owó **full-node wallet**: ó ń retí kí a ṣe ìmúṣẹ ojúlé. Kì í se oníṣe tí kò ní òǹkà (light client). fún àwọn àpò wálẹ̀tì àti àwọn sàràpátà alápapọ, wo [Zaino](Zaino.md) àti pé, [Àwọn Ìkànnì Lightwallet Nodes](Lightwallet_Nodes.md).
 
-The Zcash Foundation’s [Z3](https://github.com/ZcashFoundation/z3) ṣe akopọ awọn iṣiṣẹ Zebra + Zallet papọ, pẹlu Zaino ti o ni ominira fun awọn alabara ina ita.
+Zcash Foundation’s stack àkópọ̀ [Z3](https://github.com/ZcashFoundation/z3) ń ṣiṣẹ́ Zebra + Zallet papọ̀, pẹ̀lú Zaino àdádó tí a lè lò fún àwọn light client òde. Àwòrán rẹ̀ tí a dì mọ́lẹ̀ ti wà ṣáájú NU7 àti beta Zallet.4: wo [Z3 Stack](Z3_Stack.md) kí o tó lò ó.
 
 ---
 
@@ -120,7 +122,13 @@ Key ohun elo ti wa ni ** nigbagbogbo** encrypted. nibẹ ni ko si unencrypting m
 - Àwòrán náà lè wà ní ìpamọ́ pẹ̀lú ọ̀rọ̀ àfi-ìmọ̀ (`generate-encryption-identity -p`) Ṣíṣí ọ̀nà pẹlú àwọn ohun èlò tó wà nínú rẹ. `walletpassphrase` RPC; dídì pẹ̀lú `walletlock`.
 - Isonu faili idanimọ tabi ọrọigbaniwọle rẹ jẹ ki awọn bọtini inawo ko le gba pada. Ṣe afẹyinti idaniloju, gbogbo mnemonic, ati (ni lọtọ, ti paroko) eyikeyi `wallet.db` ẹ gba èyí.
 
-Fífi Àdàkọ Ṣe Ohun Míì `wallet.db` nígbà tí Zallet bá ń ṣiṣẹ́ kì í ṣe ààbò. SQLite lè ya ara rẹ̀ sí méjì. fẹ́ràn ètò dídínkù, tàbí dúró fún àṣẹ ìpamọ́-lórí líle lórí ẹ̀rọ alágbèéká kan.
+Ṣíṣe ẹ̀dà `wallet.db` pẹ̀lú ọwọ́ nígbà tí Zallet ń ṣiṣẹ́ kì í ṣe ẹ̀dà ààbò (backup) tó ní ààbò: SQLite lè bàjẹ́. Láti v0.1.0-beta.4 lọ, lo pipaṣẹ (command) [`backup`](https://github.com/zcash/zallet/blob/main/book/src/cli/backup.md):
+
+```bash
+zallet -d /path/to/zallet/datadir backup /path/to/backups/
+```
+
+Ó kọ àwòrán àfikún tí ó bá Ìṣípò Owó mu, tí a sì ti ṣàyẹ̀wò ìdúróṣinṣin rẹ̀, láti inú Àpò Owó tí ń ṣiṣẹ́ tàbí tí a ti dá dúró. Tí o bá fún un ní àkójọ fáìlì kan, yóò pe fáìlì náà ní `zallet-wallet-backup-<UTC time>.db`, kò sì ní kọ fáìlì tó ti wà tẹ́lẹ̀ kọ. Yóò jáwọ́ pẹ̀lú ìkìlọ̀ lẹ́yìn ìṣẹ́jú mẹ́wàá tí àwọn ìkọ̀wé Àpò Owó tó ń lọ lọ́wọ́ (fún àpẹẹrẹ, nígbà ìṣọ̀kan àkọ́kọ́) bá ń mú kí ẹ̀dà náà bẹ̀rẹ̀ láti ìbẹ̀rẹ̀ léraléra: tún gbìyànjú lẹ́yìn náà tàbí dá Àpò Owó dúró kọ́kọ́. Àfikún náà kò ní fáìlì ìdánimọ̀ age nínú. Ṣe àfikún fáìlì yẹn lẹ́ẹ̀kan, kí o sì tọ́jú rẹ̀ lọ́tọ̀ sí àwọn àfikún dátà ìpamọ́, nítorí ẹnikẹ́ni tó bá ní àwọn méjèèjì lè tú àwọn kọ́kọ́rọ́ náà.
 
 ---
 
@@ -141,14 +149,14 @@ Awọn ọna ti a fi silẹ ni imọran pẹlu: `createrawtransaction`, `fundraw
 
 ## Bí a ṣe bẹ̀rẹ̀ sí í ṣiṣẹ́.
 
-Awọn ọna fifi sori ẹrọ osise (awọn apoti Debian, Docker, awọn ifunni tu silẹ) wa ninu iwe-aṣẹ. [ìwé tó ń ṣàlàyé bí wọ́n ṣe máa fi síbi ìtòlẹ́sẹẹsẹ.](https://zcash.github.io/zallet/guide/installation/index.html). Àwọn àpamọ́ ìfilò sílẹ̀ ni a pè ní `zallet-<version>-<arch>.tar.gz` ati ki o ni gbogbo awọn mẹta alakomeji.
+Àwọn ọ̀nà ìfìmọ́lẹ̀ ìjọba (àwọn package Debian, Docker, àwọn fáìlì ìtújáde alakomeji) wà nínú [ìtọ́sọ́nà ìfìmọ́lẹ̀](https://zcash.github.io/zallet/guide/installation/index.html). Orúkọ àwọn àkójọ ìtújáde ni `zallet-v<version>-linux-<amd64|arm64>.tar.gz`, wọ́n sì ní `zallet` àti `zallet-zebra` nínú. Àwọn àwòrán Docker ni a ń tẹ̀ jáde gẹ́gẹ́ bí `zodlinc/zallet`.
 
 Ìṣàn owó tuntun tí ó kéré jùlọ:
 
 ```bash
 # data directory; default is $HOME/.zallet
 zallet -d /path/to/zallet/datadir example-config > /path/to/zallet/datadir/zallet.toml
-# edit zallet.toml: network, backend, indexer / read-state, rpc.bind
+# edit zallet.toml: network, indexer.validator_address, [indexer.read_state_service], rpc.bind
 
 zallet -d /path/to/zallet/datadir generate-encryption-identity
 zallet -d /path/to/zallet/datadir init-wallet-encryption
@@ -157,9 +165,9 @@ zallet -d /path/to/zallet/datadir confirm-backup
 zallet -d /path/to/zallet/datadir start
 ```
 
-Àmì ojúewé `[indexer]` ní ilé ìtura kan tó wà ládùúgbò rẹ. `zebrad` JSON-RPC endpoint. The zebra backend also wants `[indexer.read_state_service]` àti a. `zebrad` a ṣe pẹlu ẹya-ara indexer ki Zallet le ka ipo pq taara.
+Darí `[indexer]` sí ibi ìpẹ̀kun JSON-RPC ti agbègbè fún `zebrad` pẹ̀lú `validator_address`. Ó pọndandan, kò sì ní localhost gẹ́gẹ́ bí ààyò. Backend zebra tún nílò `[indexer.read_state_service]` àti `zebrad` 7.0.0 tàbí èyí tó tuntun jù, tí a ṣe pẹ̀lú ẹ̀yà `indexer`, tí àkójọ ipò rẹ̀ wà lórí host kan náà, kí Zallet lè ka ipò chain tààrà. `indexer.db_path` ṣe àtòjọ backend Zaino tí a ti yọ kúrò nìkan: a kọbi ara sí i báyìí, a sì fi ìkìlọ̀ hàn.
 
-A le kọ awọn aworan ti o tunṣe pẹlu: [Ìpele X](https://codeberg.org/stagex/stagex/) (Docker 25+, ìpamọ́ àwòrán containerd, GNU Make).
+A lè kọ àwọn àwòrán tí a lè tún ṣe pẹ̀lú [StageX](https://codeberg.org/stagex/stagex/) (Docker 25+, ibi ìpamọ́ àwòrán containerd, GNU Make).
 
 ---
 
@@ -182,13 +190,13 @@ zallet migrate-zcashd-wallet --zcashd-datadir /path/to/zcashd/datadir
 
 ## Bawo ni Zallet ṣe jẹ ibatan si sọfitiwia miiran
 
-| | Zallet | zecd | Zashi / ZODL / YWallet | Zebra / Zakura | Zaino |
-|--|--------|------|------------------------|----------------|-------|
-| Kí ni ó jẹ́ | Àpò RPC tó ní gbogbo kókó | Olùpèsè àpò owó tí a dáàbò bo-akọkọ | Àwọn àpò owó olùlò ìkẹyìn | Nọ́ńbà ìfohùnṣọ̀kan | Rírọ́pò atọ́ka / lightwalletd |
-| Rọpo | `zcashd` àpò owó | Kì í ṣe ìforúkọsílẹ̀ `zcashd` ẹda oniye | Àwọn àpù fóònù/kọ̀ǹpútà alágbèéká | `zcashd` nodu | `lightwalletd` |
-| O nilo asopọ agbegbe kan | Bẹ́ẹ̀ni | Bẹ́ẹ̀ni (Zebra ní àdáni) | Rárá (oníbàárà tó rọrùn) | Ó *ni* nọ́ńbà náà | Bẹ́ẹ̀ni |
-| ibamu RPC zcashd | A ṣe apẹrẹ bi ipa ọna ibamu | Àwọn kékeré tí a yàn nìkan | N/A | Ipo ibamu apakan / Zakura | API oriṣiriṣi |
-| Àwòṣe àbò | Oniṣẹ naa di awọn bọtini mu ninu `wallet.db` | Olùpèsè tí a lè gbà irúgbìn padà | Awọn bọtini ẹrọ olumulo | Ko si apamọwọ | Ko si awọn bọtini |
+| | Zallet | zecd | ZODL (Zashi) / Zingo / Zkool | Zebra / Zakura | Zaino |
+|--|--------|------|------------------------------|----------------|-------|
+| Ohun tó jẹ́ | Àpò Owó RPC ti Nódù Kíkún | Sẹ́fà olupin tí a dáàbò bò láti ìbẹ̀rẹ̀ | Àpò Owó àwọn olùlò ìkẹyìn | Nódù Ìfohùnṣọ̀kan | Atọ́ka / àropò lightwalletd |
+| Ohun tó rọ́pò | Àpò Owó `zcashd` | Kì í ṣe àdàkọ `zcashd` tí a lè fi sípò lójúkan | Àwọn app alágbèéká/kọ̀ǹpútà | Nódù `zcashd` | `lightwalletd` |
+| Ṣé ó nílò nódù agbègbè | Béẹ̀ni | Béẹ̀ni (Zebra ní ìbẹ̀rẹ̀) | Rárá (light client) | Ó jẹ́ nódù náà | Béẹ̀ni |
+| Ìbáramu RPC zcashd | A ṣe é gẹ́gẹ́ bí ọ̀nà ìbáramu | Apá kékeré tí a yàn nìkan | Kò kan | Apá kan / ipò ìbáramu Zakura | API tó yàtọ̀ |
+| Àwòṣe ìtọ́jú | Olùṣiṣẹ́ di àwọn kọ́kọ́rọ́ mú nínú `wallet.db` | Olupin tí a lè gba padà pẹ̀lú irúgbìn | Àwọn kọ́kọ́rọ́ ẹ̀rọ aṣàmúlò | Kò sí Àpò Owó | Kò sí kọ́kọ́rọ́ |
 
 Zallet and **zecd** can both sit in front of Zebra. Pick Zallet when you need the `z_*` àpòòwé ojú àti ìyípadà ipa ọ̀nà láti inú `wallet.dat`. Yan zecd nigbati o ba fẹ olupin ti a fi bo-akọkọ ti o jẹ * ko* ni gbangba kan `zcashd` àdàkọ.
 
@@ -198,21 +206,22 @@ O wa ọja onibara ti o ya sọtọ ni awọn ile itaja. [zallet.io ì í ë ¤�
 
 ## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
 
-- [Àwọn Ìkànnì Pípéye](Full_Nodes.md)  Zebra, Zakura àti àwọn tó ti fẹ̀yìn tì lẹ́nu iṣẹ́ `zcashd` ìsọ̀rí
-- [Zebra Ìkànnì Pípéye](Zebra_Full_Node.md) — the node Zallet’s default backend reads
-- [Ìkànnì Zakura](Zakura_Node.md)  àtúnṣe ìmúṣẹ àwọn kókó mìíràn
-- [Zaino](Zaino.md)  Àwòrán-ìmọ̀ràn àti ààrò oníṣe alágbèéká ìmọ́lẹ̀ (light client server)
-- [zecd (ìpínlẹ̀)](ZECD.md)  àdàkọ mìíràn-ìpèsè apamọwọ lórí librustzcash
-- [Ìṣètò Ọ̀rọ̀-ìpamọ́ Zcash Wallet](Zcash_Wallet_Syncing.md)  bí àwọn àpò-ìpamọ́ ṣe ń ṣàyẹ̀wò ẹrù ìnájà náà
-- [Àwọn Kókó Ìwòran](Viewing_Keys.md)
+- [Àwọn Nódù Kíkún](Full_Nodes.md) — Zebra, Zakura, àti nódù `zcashd` tí a ti fẹ̀yìntì
+- [Zebra Nódù Kíkún](Zebra_Full_Node.md) — àwọn ìwé ìkà tí ẹ̀rọ nódù Zallet máa ń kà láìyípadà
+- [Zakura Nódù](Zakura_Node.md) — nódù ìfọwọ́sí àfidípò
+- [Zaino](Zaino.md) — ẹ̀rọ atọ́ka àti olupin light-client (kò tún jẹ́ ẹ̀rọ ẹ̀yìn Zallet láti ìgbà beta.4)
+- [Z3 Stack](Z3_Stack.md) — àkójọpọ̀ Zebra + Zallet
+- [zecd](ZECD.md) — àwòrán apèsè Àpò Owó míì lórí librustzcash
+- [Zcash Ṣíṣe Àpò Owó Báṣepọ̀](Zcash_Wallet_Syncing.md) — bí àwọn Àpò Owó Tí a dáàbò bò ṣe ń ṣàyẹ̀wò chain
+- [Viewing Keys](Viewing_Keys.md)
 
 ## Àwọn Owó-ìṣúnná owó
 
-- [Ìwé Zallet](https://zcash.github.io/zallet/)
+- [ÌwéZallet ](https://zcash.github.io/zallet/)
 - [zcash/zallet lórí GitHub](https://github.com/zcash/zallet)
-- [Àwọn ìfilọ́lẹ̀](https://github.com/zcash/zallet/releases)
-- [JSON-RPC yípò sí ìtumọ̀ tí ó ti yípo.](https://zcash.github.io/zallet/zcashd/json_rpc.html)
-- [Atọka gbigbe ZecHub](/guides/migration-guide-zcashd-to-zebrad-zallet)
-- [ZecHub Raspberry Pi guide (Zebra + Zallet) àtúnṣe _ àtúnṣe àmìọ̀rọ̀](/guides/raspberry-pi-4-full-node)
-- [Z3 (Zebra + Zallet ṣe akopọ)](https://github.com/ZcashFoundation/z3)
-- [Zcash R&D Discord ì í ë ¤ì 'ë¦¬í ¬ê° êμ¬ì§ .](https://discord.gg/xpzPR53xtU) — `#wallet-dev`
+- [Àwọn Ìtújáde](https://github.com/zcash/zallet/releases) · [v0.1.0-beta.4 àkọsílẹ̀ àwọn àyípadà](https://github.com/zcash/zallet/blob/v0.1.0-beta.4/CHANGELOG.md)
+- [Àwọn ìtumọ̀ JSON-RPC tí a yí padà](https://zcash.github.io/zallet/zcashd/json_rpc.html)
+- [ZecHub ìtọ́sọ́nà ìṣípadà](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [ZecHub Raspberry ìtọ́sọ́nà Pi (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [Z3 (Zebra + Zallet àkójọpọ̀ compose)](https://github.com/ZcashFoundation/z3)
+- [Zcash Ìwádìí àti Ìdàgbàsókè Discord](https://discord.gg/xpzPR53xtU) — `#wallet-dev`

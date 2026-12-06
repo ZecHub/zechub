@@ -14,7 +14,7 @@ NU5 (Ìgbéga Nẹ́tíwọ́ọ̀kì 5) ni Zcash kẹfà [igbesoke nẹtiwọ�
 
 ## Eto ti o gbẹkẹle
 
-Orchard ni ilana aabo ti a ṣe agbekalẹ nipasẹ NU5, ti a ṣalaye ni [ZIP 224](https://zips.z.cash/zip-0224). A kọ́ ọ lórí ètò ìṣàfihàn Halo 2, èyí tí ó ń lo ọ̀nà kan tí a ń pè ní PLONKish arithmetization lórí Pallas àti Vesta curve cycle. Èrè tó wúlò rọrùn: Halo 2 kò nílò ètò tí a gbẹ́kẹ̀lé àti kò sí okùn ìtọ́kasí tí a ṣètò, nítorí náà kò sí pàrámítà ìkọ̀kọ̀ tí a lè lò lọ́nà tí kò tọ́.
+[Orchard](../zcash-tech/orchard) ni ilana tí a dáàbò bò tí NU5 ṣe àgbékalẹ̀ rẹ̀, tí a ṣàlàyé rẹ̀ nínú [ZIP 224](https://zips.z.cash/zip-0224). A gbé e ka ètò ìṣàfihàn Halo 2, èyí tó ń lo ọ̀nà kan tí a ń pè ní PLONKish arithmetization lórí Pallas àti Vesta curve cycle. Àǹfààní rẹ̀ rọrùn: Halo 2 kò nílò trusted setup tàbí okùn ìtọ́kasí tí a ṣètò, nítorí náà kò sí pàrámítà ìkọ̀kọ̀ kankan tí a lè lò lọ́nà àìtọ́.
 
 Sprout àti Sapling gbára lé ètò ìgbẹ́kẹ̀lé kan. Àwùjọ àwọn ènìyàn kan ṣe ayẹyẹ kan láti kọ́ àwọn pàrámítà adágún kọ̀ọ̀kan, gbogbo ènìyàn sì ní láti gbẹ́kẹ̀ lé pé ó kéré tán ọ̀kan nínú wọn ba apá àṣírí wọn jẹ́. Orchard mú èrò yẹn kúrò. Àwọn adágún àtijọ́ ṣì wà lẹ́yìn NU5, nítorí náà ìdánilójú àìsí ìṣètò kan owó tí o ní nínú adágún Orchard.
 
@@ -44,6 +44,36 @@ Kí NU5, adágún kọ̀ọ̀kan ní irú àdírẹ́sì tirẹ̀, olùránṣ�
 ## Ibi ti NU5 joko
 
 NU5 tẹ̀lé àwọn àtúnṣe Zcash's tẹ́lẹ̀: Overwinter, Sapling, Blossom, Heartwood, àti Canopy. Ó ṣiṣẹ́ lórí mainnet ní ọjọ́ kọkànlélọ́gbọ̀n oṣù karùn-ún ọdún 2022. A yan ìyípo ìlà ìyípadà Orchard's nítorí pé ó ń ṣe àtìlẹ́yìn fún recursion, èyí tí ó jẹ́ ìpìlẹ̀ fún iṣẹ́ ìyípadà lẹ́yìn náà. NU5 ni ó ṣáájú ìlà àtúnṣe NU6 àti NU6.x, èyí tí a kọ́ sórí adágún Orchard tí ó sì tún un ṣe lẹ́yìn náà.
+
+## Àkótán Kúkúrú
+
+- NU5 ṣiṣẹ́ lórí mainnet ní Búlọ́ọ̀kù 1,687,104 (May 31, 2022 UTC) — ìmúdójúìwọ̀n kíríptógíràfì tó tóbi jù lọ fún Zcash láti ìgbà Sapling, tí ZIP fi síta 252.
+- Ó ṣe ìfilọ́lẹ̀ Púùlù Tí a dáàbò bò ti Orchard, Púùlù Zcash àkọ́kọ́ tí a kọ́ lórí Halo 2 — ètò ìṣàfihàn kan tí kò nílò trusted setup rárá.
+- Ó mú Àdírẹ́sì Àpapọ̀ (Unified Address) àti àwọn kọ́kọ́rọ́ wíwo àpapọ̀ jáde (ZIP 316): ọ̀rọ̀ àdírẹ́sì kan ṣoṣo tí ó lè kó àwọn olùgbà jọ fún ọ̀pọ̀ Púùlù.
+- Ó gbé àwọn Ìṣípò Owó sí ìrísí ẹ̀dà 5 (ZIP 225) ó sì mú kí àwọn ID Ìṣípò Owó má ṣe ṣeé yípadà (ZIP 244).
+- Orchard ń ṣiṣẹ́ lórí àkójọpọ̀ ìyípo Pallas/Vesta, èyí tó ṣe àtìlẹ́yìn fún proofs àtúnṣe — ìpìlẹ̀ fún iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì ọjọ́ iwájú àti ìlà NU6.x.
+
+## Àlàyé Pàtàkì (Core Explanation)
+
+Ìṣòro trusted setup: Sprout (2016) àti Sapling (2018) kọ̀ọ̀kan nílò ayẹyẹ ẹẹkanṣoṣo láti ṣe àwọn pàámítà àṣírí, ààbò sì sinmi lórí ó kéré tán olùkópa kan tó pa àjákù tirẹ̀ run. Tí gbogbo àwọn olùkópa bá ti fi àṣírí pa ẹ̀dà mọ́, ó ṣeé ṣe kí a ṣe ZEC èké. Orchard mú àfojúsùn yẹn kúrò pátápátá: Halo 2 kò lo trusted setup tàbí okùn ìtọ́kasí tí a ṣètò, nítorí náà kò sí àṣírí kankan tí a lè lò lọ́nà àìtọ́ láéláé.
+
+NU5 kó àwọn àyípadà Ìfohùnṣọ̀kan mélòó kan jọ, wọ́n sì mú wọn ṣiṣẹ́ papọ̀: Púùlù Orchard (ZIP 224), ọ̀nà ìṣètò Ìṣípò Owó ti ẹ̀dà 5 (ZIP 225), Àwọn Àdírẹ́sì Àpapọ̀ (ZIP 316), àìṣeéyípadà ID Ìṣípò Owó (ZIP 244), àwọn ìṣàfihàn ojú-ọ̀nà Jubjub tó tẹ̀lé ìlànà (ZIP 216), àti ìfiránṣẹ́ láti ẹlẹgbẹ́ sí ẹlẹgbẹ́ ti àwọn Ìṣípò Owó v5 (ZIP 239). Ó tún ṣe àtúnṣe ZIPs 32, 203, 209, 212, 213, 221, àti 401 láti ṣe àfikún Púùlù tuntun náà.
+
+## Àfiwé Àwòrán (Visual analogy)
+
+Àwọn Púùlù àtijọ́ dà bí àwọn àpótí ìpamọ́ tí a ṣe àkópọ̀ nọ́mbà ìṣí wọn níbi ayẹyẹ ẹgbẹ́ kan ṣoṣo — o gbẹ́kẹ̀ lé pé gbogbo àwọn tó kópa fọ ẹ̀dà tiwọn rẹ́. Orchard jẹ́ àpótí ìpamọ́ tí títì rẹ̀ tún ń ṣàyẹ̀wò ara rẹ̀ ní gbogbo ìgbà tí a bá lò ó: kò sí ayẹyẹ kankan, kò sí àṣírí àkọ́kọ́, kò sí ohun kankan tí ẹnikẹ́ni lè ti pamọ́. Àwọn Àdírẹ́sì Àpapọ̀ jẹ́ káàdì ìṣòwò tó ṣàkọsílẹ̀ gbogbo ẹnu ọ̀nà — Gbangba, Sapling, Orchard — ẹni tó bá wá sì yan ilẹ̀kùn tó lè ṣí gan-an.
+
+## Ìwádìí Jinlẹ̀
+
+Halo 2 ń lo ìṣirò PLONKish lórí ìyípo àwọn ìlà Pallas àti Vesta — ìyẹn ni àwọn ìlà méjì tó bá ara wọn mu fún pairing, èyí sì ló mú kí ìpadàbọ̀ (recursion) ṣeé ṣe: proofs tó ń jẹ́rìí sí àwọn proof míì. Ìpadàbọ̀ yìí ni ìpìlẹ̀ tí iṣẹ́ ìmúgbòòrò agbára nẹ́tíwọ́ọ̀kì tó tẹ̀ lé ti Zcash gbé lé. Ìṣètò Ìṣípò Owó v5 ya àwọn agbègbè Gbangba, Sapling, àti Orchard sọ́tọ̀, ó sì yọ àwọn pápá Sprout kúrò; ìṣètò Ìṣípò Owó ẹ̀dà 4 àtijọ́ ṣì wúlò lẹ́yìn ìmúṣiṣẹ́. ZIP 244 tún ń ṣe ìṣirò ID Ìṣípò Owó láti inú ohun tí Ìṣípò Owó kan ṣe, kì í ṣe láti inú proofs àti Àmì-ìfọwọ́sí Kíríptógíràfì tó fún un láṣẹ, èyí sì ń dí àwọn ọ̀nà ìyípadà rẹ̀ lọ́nà àìtọ́.
+
+## Àṣìṣe Tí Ó Wọpọ̀
+
+- **Líronú pé NU5 mú trusted setup kúrò fún gbogbo Púùlù.** Orchard nìkan ni kò nílò ayẹyẹ; àwọn pàrámítà Sapling ṣì wà, nítorí náà ìlérí àìsí trusted setup kan àwọn owó tí a tọ́jú sínú Orchard.
+- **Ríronú pé àwọn Àdírẹ́sì Kírípítò àtijọ́ tàbí Àpò Owó kò ṣiṣẹ́ mọ́.** NU5 fi àwọn àṣàyàn kún un; àwọn irú Àdírẹ́sì Kírípítò fún Púùlù kọ̀ọ̀kan àti ọ̀nà Ìṣípò Owó v4 ṣì wúlò.
+- **Dídàrú Orchard mọ́ Halo 2.** Orchard ni ìlànà/Púùlù tí a dáàbò bò; Halo 2 ni ètò ìfìdí-ẹ̀rí tí ó ń ṣiṣẹ́ lé lórí.
+- **Ríronú pé Unified Addresses nìkan ni irú Àdírẹ́sì Kírípítò tó wà.** Wọ́n jẹ́ ọ̀nà àfikún tí o lè lò nígbà tí Àpò Owó rẹ bá ṣe àtìlẹ́yìn fún wọn.
+- **Gbígbàgbọ́ pé NU5 yí ìpínpín owó tuntun tàbí Àṣírí tó ti wà tẹ́lẹ̀ padà.** Ó fi Púùlù kan àti àwọn ọ̀nà kún un; ZEC tó ti wà tẹ́lẹ̀ àti Àṣírí rẹ̀ kò yí padà.
 
 ## Ìwé Àlàyé
 
@@ -109,5 +139,14 @@ A kọ́ Orchard sórí ètò ìṣàfihàn Halo 2, èyí tí kò nílò ìṣè
 [NU6.1](../zcash-tech/nu6-1)
 
 ---
+
+## Àwọn Ojú-ìwé Tó Jọmọ́
+
+- [Orchard](./Orchard.md) — bí protocol tí a dáàbò bò NU5 tí a ṣe àgbékalẹ̀ ṣe ń ṣiṣẹ́
+- [Halo](./Halo.md) — ètò ìfìdímúlẹ̀ tí kò nílò trusted setup tó wà lẹ́yìn Orchard
+- [Unified Addresses](./Unified_Addresses.md) — àlàyé jinlẹ̀ nípa bí ZIP 316 ṣe ń ṣiṣẹ́ pẹ̀lú àwọn Àdírẹ́sì Kírípítò
+- [Sapling](./Sapling.md) — Púùlù tí a dáàbò bò tó ti wà tẹ́lẹ̀, tí ó ṣì ní í ṣe pẹ̀lú ayẹyẹ rẹ̀
+- [NU6](./NU6.md) — Ìmúdójúìwọ̀n tó ń bọ̀, tí a gbé ka Púùlù Orchard
+- [zk_SNARKS](./zk_SNARKS.md) — ìmọ̀ ẹ̀rọ zero-knowledge tó wà ní ìpìlẹ̀ rẹ̀
 
 Ẹ̀rọ: [Àtòjọ Àwọn Ìmúdàgbàsókè Nẹ́tíwọ́ọ̀kì](../start-here/network-upgrades) · Ti tẹlẹ: [Canopy](../zcash-tech/canopy) · Itele: [NU6](../zcash-tech/nu6)
