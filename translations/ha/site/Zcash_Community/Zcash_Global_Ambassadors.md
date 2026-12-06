@@ -16,8 +16,6 @@ Shirin Jakadun Duniya yana gano ’yan al’umma da ke bayar da gudummawa mai in
 
 Jakadu suna da ’yancin tsara ayyukan da suke so, ta yadda za su iya daidaita wayar da kai da yanayin yankinsu.
 
-## [Shafin Yanar Gizon Jakadun Duniya](https://web.archive.org/web/20240413194338/https://zcashambassadors.com/)
-
 ## Al’ummomin Jakadu Masu Aiki (2026)
 
 | Yanki | Al’umma | Babban Aiki |

@@ -16,8 +16,6 @@ Mmemme Ndị Nnọchiteanya Ụwa Nile na-achọpụta ndị otu obodo na-enye o
 
 Ndị nnọchiteanya nwere nnwere onwe okike maka ọrụ ha na-eme atụmatụ, nke na-enye ha ohere ime ka iru mmadụ dabara na ọnọdụ mpaghara ha.
 
-## [Weebụsaịtị Ndị Nnọchiteanya Ụwa Nile](https://web.archive.org/web/20240413194338/https://zcashambassadors.com/)
-
 ## Obodo Ndị Nnọchiteanya Na-arụ Ọrụ (2026)
 
 | Mpaghara | Obodo | Isi Ọrụ |

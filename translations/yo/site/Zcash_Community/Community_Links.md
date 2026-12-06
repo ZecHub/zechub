@@ -76,5 +76,5 @@ Zcash ní ìfarahàn kárí ayé tó ń ṣiṣẹ́ lórí X. Àwọn àkọọ
 - [Oju opo wẹẹbu Agbegbe Zcash](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Ibùdó Ìrànlọ́wọ́ Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Àwọn Aṣojú Àgbáyé Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Àkótán ètò lórí wiki yìí (zcashambassadors.com kò sí lórí ayélujára)
+- [Àwọn Aṣojú Àgbáyé Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Àkótán ètò lórí wiki yìí
 - [ZEC Bounties](https://bounties.zechub.wiki/)
