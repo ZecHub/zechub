@@ -16,8 +16,6 @@ O Programa de Embaixadores Globais identifica membros da comunidade que fazem co
 
 Os embaixadores têm liberdade criativa sobre as atividades que planejam, o que lhes permite adaptar a divulgação ao seu contexto local.
 
-## [Site dos embaixadores globais](https://web.archive.org/web/20240413194338/https://zcashambassadors.com/)
-
 ## Comunidades de embaixadores ativas (2026)
 
 | Região | Comunidade | Atividade principal |

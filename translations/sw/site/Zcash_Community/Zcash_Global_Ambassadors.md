@@ -16,8 +16,6 @@ Programu ya Mabalozi wa Kimataifa hutambua wanajamii wanaotoa michango ya ubora 
 
 Mabalozi wana uhuru wa ubunifu kuhusu shughuli wanazopanga, unaowawezesha kurekebisha mawasiliano kulingana na muktadha wa maeneo yao.
 
-## [Tovuti ya Mabalozi wa Kimataifa](https://web.archive.org/web/20240413194338/https://zcashambassadors.com/)
-
 ## Jamii za Mabalozi Zinazofanya Kazi (2026)
 
 | Eneo | Jamii | Shughuli Muhimu |
