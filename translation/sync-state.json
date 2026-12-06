@@ -40357,14 +40357,6 @@
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "Using_Zcash/Zcash_Mining_Pools.md": {
-      "src": "sha256:665920e0717520c93d267afd0efad10da6a879fb050ae60a8f3def52fb08fa1c",
-      "src_commit": "2781262b8b0821e6e353cc4657c308945762a358",
-      "engine": "nllb",
-      "mode": "full",
-      "tool": "nllb-200-3.3B+linkrepoint+gloss-restore+termrepair+linkrepair",
-      "edited": false
-    },
     "Using_Zcash/Zecmap.md": {
       "src": "sha256:d35824d8db5365a54047c834037fd0879582446f561f6fbe88157307bbe02d22",
       "src_commit": "6bf61545802a69166d802910b29e73604c2d0ef5",
