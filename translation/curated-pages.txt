@@ -132,6 +132,7 @@ Zero_to_Zero_Knowledge/TEEs.md
 Zero_to_Zero_Knowledge/Zcash_Addresses.md
 Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md
 Zcash_Tech/Blossom.md
+Zcash_Tech/Bonsai.md
 Zcash_Tech/Canopy.md
 Zcash_Tech/Crosslink_Protocol.md
 Zcash_Tech/Detecting_Shielded_Payments.md
