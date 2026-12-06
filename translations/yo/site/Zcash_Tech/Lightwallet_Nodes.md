@@ -3,160 +3,173 @@
 </a>
 
 
-# Àwọn Nódù Zcash Lightwallet
+# Zcash Àwọn Nódù Lightwallet
 
-## TL;DR
+## Ní Kúkúrú
 
-* Ọpọlọpọ eniyan lo Zcash nipasẹ apamọwọ ina, eyi ti ko ṣe igbasilẹ gbogbo blockchain. Dipo, o ba olupin kan sọrọ ti o ti ṣe iṣẹ yẹn tẹlẹ.
-* Awọn ẹya sọfitiwia meji lo awọn apamọwọ ina loni: ** lightwalletd, iṣẹ atilẹba ti a kọ ni Go, ati Zaino**, itọka tuntun kan ti a ṣe ni Rust.
-* Àwọn kókó rẹ kò ní kúrò nínú ẹ̀rọ, àti pé àwọn sàràkò ò lè ná owó tàbí ka iye tí ó wà lábẹ́ ìsòwò tó ni ààbò.
-* Ohun tí àwọn server ń rí kókó rẹ̀ nínú ni IP address àti àkókò ìgbòkègbodò ẹ  Àwọn ìnáwó tó ní ààbò máa n dáàbò bo ohun tó wà lórí blockchain, kì í ṣe asopọ yín sí servers.
-* Tor yọ idamo IP kuro; o wa ninu awọn apamọwọ ti a ṣe lori rẹ. `zcash_client_backend`, ati ni ZODL o jẹ iṣeto ninu Awọn eto to ti ni ilọsiwaju.
-* O le yi serveri ti apamọwọ rẹ nlo pada, tabi ṣiṣe tirẹ  lightwalletd ati Zaino jẹ orisun ṣiṣi.
+* Ọ̀pọ̀ ènìyàn máa ń lo Zcash nípasẹ̀ light client, èyí tí kò gba gbogbo blockchain sílẹ̀. Dípò bẹ́ẹ̀, ó máa ń bá olupèsè kan tí ó ti ṣe iṣẹ́ náà sọ̀rọ̀.
+* Àwọn ètò Sọ́fítíwè mẹ́ta ló wọ́pọ̀ láti máa sin àwọn light client lónìí: **lightwalletd** (èyí àkọ́kọ́, Go), **Zaino** (indexer Rust), àti **ztreamer** (indexer Rust alágbára láti ọ̀dọ̀ Zcash Labs tó ń mú Nẹ́tíwọ́ọ̀kì fastz.cash gbogbogbò ṣiṣẹ́).
+* Àwọn kọ́kọ́rọ́ rẹ kì í fi ẹ̀rọ rẹ sílẹ̀, olupèsè náà kò sì lè ná owó rẹ tàbí ka iye àti Ọ̀rọ̀ Ìfiránṣẹ́ nínú àwọn Ìṣípò Owó Tí a dáàbò bò pátápátá.
+* Ohun tí olupèsè náà lè mọ̀ dáadáa ni Àdírẹ́sì IP rẹ àti àkókò ìṣiṣẹ́ rẹ — àwọn Ìṣípò Owó Tí a dáàbò bò ń dáàbò bo ohun tó ń ṣẹlẹ̀ lórí blockchain, kì í ṣe ìsopọ̀ rẹ pẹ̀lú olupèsè náà.
+* Tor máa ń yọ ìdánimọ̀ IP kúrò; ó wà nínú àwọn Àpò Owó tí a kọ́ lórí `zcash_client_backend`, àti nínú ZODL ó jẹ́ ìṣètò kan nínú Advanced Settings.
+* O lè yí olupèsè tí Àpò Owó rẹ ń lò padà, tàbí kí o ṣiṣẹ́ tirẹ — lightwalletd, Zaino, àti ztreamer jẹ́ open source gbogbo wọn.
 
-## Àlàyé Ìpilẹ̀ṣẹ̀
+## Àlàyé Pàtàkì
 
-Most people use Zcash through a light wallet, which does not download the whole blockchain. Instead, it talks to a server that has already done that work. This page explains what those servers are, what they can and cannot see about you, how to route your connection over Tor, and how to change the server your wallet uses.
+Ọ̀pọ̀ ènìyàn máa ń lo Zcash nípasẹ̀ light client, èyí tí kò gba gbogbo blockchain sílẹ̀. Dípò bẹ́ẹ̀, ó máa ń bá olupèsè kan tí ó ti ṣe iṣẹ́ náà sọ̀rọ̀. Ojúewé yìí ṣàlàyé ohun tí àwọn olupèsè wọ̀nyẹn jẹ́, ohun tí wọ́n lè rí àti ohun tí wọn kò lè rí nípa rẹ, bí o ṣe lè darí ìsopọ̀ rẹ kọjá Tor, àti bí o ṣe lè yí olupèsè tí Àpò Owó rẹ ń lò padà.
 
-Two pieces of software serve light wallets today. **lightwalletd** is the original service, written in Go. **Zaino** is a newer indexer written in Rust, built as part of the zcashd deprecation work.
+Àwọn ètò Sọ́fítíwè mẹ́ta ló wọ́pọ̀ láti máa sin àwọn light client lónìí. **lightwalletd** ni iṣẹ́ àkọ́kọ́, a sì kọ ọ́ nínú Go. **Zaino** jẹ́ indexer tuntun tí a kọ sínú Rust, tí a kọ́ gẹ́gẹ́ bí ara iṣẹ́ ìfagilé zcashd. **ztreamer** jẹ́ indexer Rust alágbára láti ọ̀dọ̀ Zcash Labs tó ń mú Nẹ́tíwọ́ọ̀kì fastz.cash gbogbogbò ṣiṣẹ́.
 
-### Ohun tí àpamọ́ owó kékeré ń ṣe
+### Ohun tí olupèsè light client ń ṣe
 
-Olùpèsè àpò owó tí ó rọ̀rọ̀ ńgbé láàrin àpò rẹ àti Zcash blockchain, tó sì fún un ní ìran ti kò gba agbára láti lo òpó-ìkànnì náà. Ó ṣe nǹkan mẹ́ta fún ọ.
+Olupèsè light client máa ń dúró láàárín Àpò Owó rẹ àti blockchain Zcash, ó sì ń fún un ní ìwòye chain tó fi bandiwidi ṣọ́ọ̀ṣì. Ó ń ṣe ohun mẹ́ta fún ọ.
 
-Dípò kí ó máa fi gbogbo àlàfo ránṣẹ́, ńṣe ló ń fi ìwé kékeré kan tí wọ́n kọ nǹkan tó yẹ kó wà nínú rẹ̀ ránṣẹ́ sí pópó láti lè mọ iye owó téèyàn bá san sórí àdírẹ́sì wọn. Ó tún lè mọ̀ bóyá àwọn èèyàn ti náwó lórí ẹyọ owó náà tàbí kò ṣe bẹ́ẹ̀, á sì sọ fún ẹni tó rí i pé òun lo owó yẹn.
+Ó ń pèsè àwọn Búlọ́ọ̀kù kékeré. Dípò gbogbo Búlọ́ọ̀kù, ó máa ń fi ìrísí kékeré ránṣẹ́ tó ní ohun tí Àpò Owó nílò nìkan láti rí Ìsanwó kan sí Àdírẹ́sì Kírípítò Tí a dáàbò bò rẹ, rí lílò àwọn Ẹyọ-owó rẹ, àti mú àwọn ẹlẹ́rìí rẹ dọ̀tun.
 
-Ó máa ń ṣe àtúnṣe àwọn ìnáwó rẹ. Nígbà tí o bá fi ránṣẹ́, pọ́ò̀lù ẹ á gbé owó náà lọ sí sẹẹfù tó ti parí rèé, èyí yóò sì tún sọ fún gbogbo ayélujára pé kí wọ́n wá rí i.
+Ó ń darí àwọn Ìṣípò Owó rẹ. Nígbà tí o bá ránṣẹ́, Àpò Owó rẹ máa ń fi Ìṣípò Owó tí ó parí fún olupèsè náà, èyí tó máa ń gbé e kalẹ̀ sí Nẹ́tíwọ́ọ̀kì.
 
-Ó ń dáhùn àwọn ìbéèrè tí ó wà ní ìsopọ̀, bíi bí o ṣe ga tó àti iye owó ti àpò rẹ nílò.
+Ó ń dáhùn àwọn ìbéèrè chain, bíi gíga lọ́wọ́lọ́wọ́ àti ìwífún Owó Nẹ́tíwọ́ọ̀kì tí Àpò Owó rẹ nílò.
 
-Àpò rẹ ṣì ń ṣe iṣẹ́ ìkọ̀ǹkò-ara ẹni ní àdúgbò. Ó máa ń gbé kókó ọ, ó máa ń tú àwọn ìwé kíkà láti wá àkọsílẹ̀ ẹ wò, àti pé yóò kọ ìṣòwò sí orí ẹrọ yín tí á sì fọwọ́ sí i lórí rèé.
+Àpò Owó rẹ ṣì máa ń ṣe iṣẹ́ àṣírí ní agbègbè ẹ̀rọ rẹ. Ó ń pa àwọn kọ́kọ́rọ́ rẹ mọ́, ó ń gbìyànjú-ṣí Ìṣàmìpamọ́ àwọn Búlọ́ọ̀kù láti rí àwọn Ẹyọ-owó rẹ, ó sì ń kọ́ àti fọwọ́ sí àwọn Ìṣípò Owó lórí ẹ̀rọ rẹ.
 
-### Ohun tí olùpèsè lè rí àti ohun tí kò le rí
+### Ohun tí olupèsè lè rí àti ohun tí kò lè rí
 
-Eyi ni apa ti o rọrun lati ṣe aṣiṣe. Awọn bọtini rẹ ko fi ẹrọ rẹ silẹ, ṣugbọn iyẹn kii ṣe kanna bi olupin naa ko kọ nkankan nipa rẹ.
+Èyí ni apá tí ó rọrùn láti ṣàṣìṣe nípa rẹ̀. Àwọn kọ́kọ́rọ́ rẹ kì í fi ẹ̀rọ rẹ sílẹ̀, ṣùgbọ́n èyí kò túmọ̀ sí pé olupèsè náà kò kọ́ ohunkóhun nípa rẹ.
 
-Àkọlé tó wà níbí yìí ni: [Àpẹẹrẹ ìparun ohun elo àpò Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html), which is worth reading in full if you care about this. It sets out several kinds of adversary. The one that matters for this page is an adversary who can watch traffic between your wallet and the internet, and between the server and the internet. Whoever runs the server is inherently in part of that position, because your wallet connects to them directly.
+Ìtọ́kasí níbí ni àwòkọ́ṣe ewu ètò Àpò Owó [Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html), tó yẹ kí o ka ní kíkún bí o bá bìkítà nípa èyí. Ó ṣàlàyé onírúurú alátakò. Ẹni tó ṣe pàtàkì fún ojúewé yìí ni alátakò kan tó lè wo ìrìnàjò dátà láàárín Àpò Owó rẹ àti Íńtánẹ́ẹ̀tì, àti láàárín olupèsè náà àti Íńtánẹ́ẹ̀tì. Ẹnikẹ́ni tó ń ṣiṣẹ́ olupèsè náà wà ní apá kan irú ipò yẹn ní ti ara, nítorí Àpò Owó rẹ ń sopọ̀ mọ́ wọn tààrà.
 
-Start with what is protected. Against every adversary in the model, including one who has compromised the server, it "can't learn any of the user's cryptographic key material (spending keys, viewing keys, seed phrase, etc.)", cannot steal your funds, and cannot make you send funds you did not intend to send. The amounts and memos inside fully shielded transactions stay encrypted.
+Bẹ̀rẹ̀ pẹ̀lú ohun tí a dáàbò bò. Lódì sí gbogbo alátakò nínú àwòkọ́ṣe náà, pẹ̀lú ẹni tó ti gba olupèsè náà, kò “lè kọ́ ohunkóhun nípa ohun èlò kọ́kọ́rọ́ kírípítò olùlò náà (spending keys, viewing keys, Ọ̀rọ̀ Ìmúpadàbọ̀, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ)”, kò lè jí owó rẹ, kò sì lè mú ọ rán owó tí o kò fẹ́ rán. Àwọn iye àti Ọ̀rọ̀ Ìfiránṣẹ́ inú àwọn Ìṣípò Owó Tí a dáàbò bò pátápátá máa ń wà ní Ìṣàmìpamọ́.
 
-Àwọn ohun tí a kò dáàbò bò ni àwọn nǹkan wọ̀nyí. Àpẹẹrẹ ìparun náà ṣe àkọsílẹ̀ wọn gẹ́gẹ́ bí àìlera tó mọ sí ọta-ìjàpá:
+Lẹ́yìn náà, ohun tí a kò dáàbò bò wà. Àwòkọ́ṣe ewu náà ṣe àkójọ àwọn wọ̀nyí gẹ́gẹ́ bí àìlera tí a mọ̀ lódì sí alátakò tó ń ṣàkíyèsí ìrìnàjò dátà:
 
-| Àìlera | Bawo |
+| Àìlera | Báwo |
 |:--|:--|
-| Sísọ ẹni tí o jẹ́ | "Ẹlẹ́ta mọ àdírẹ́sì IP olùlò, èyí tí ó lè mú wọn dé ibi tí olùlò náà wà gan-an" |
-| Ní ṣókí, sọ ibi tí o wà | Wiwa IP rẹ soke "ninu ibi ipamọ data agbegbe lati ṣe iṣiro ipo wọn" |
-| Sọ èyí àti ìgbà tí o fi ránṣẹ́ tàbí tí o gba ìṣòwò tí a dáàbò bò | Fífiránṣẹ́ “ń lo bandwidth púpọ̀ sí i, èyí tí a lè rí bí ó tilẹ̀ jẹ́ pé ìsopọ̀ náà jẹ́ ti ìkọ̀kọ̀”. Àwòṣe náà sọ pé iṣẹ́ fífiránṣẹ́ àti gbígbà ni a lè rí fún olupin náà fúnra rẹ̀ |
-| Kíkà iye àwọn ìṣòwò tí o ti ṣe lórí àkókò | Awọn ilana bandwidth kanna, ti a ṣe akiyesi lori akoko pipẹ |
-| Ṣíṣàyẹ̀wò àwọn ìlànà ìsanwó tó ń ṣẹlẹ̀ déédéé | Ṣíṣàkíyèsí nígbà tí ìgbòkègbodò bá ṣẹlẹ̀ |
-| Ṣíṣàyẹ̀wò bóyá àdírẹ́sì kan jẹ́ tìrẹ | Ẹlẹ́ta kan tí ó ti mọ àdírẹ́sì kan tẹ́lẹ̀ “lè fi owó ránṣẹ́ sí àdírẹ́sì náà kí ó sì ṣọ́ra láti rí i bóyá àwọn ìpele ìlọ́po púpọ̀ wà” láti inú àpò owó rẹ tí ó ń mú un wá |
+| Mímọ ẹni tí o jẹ́ | “Alátakò náà mọ Àdírẹ́sì IP olùlò, èyí tó lè mú wọn dé ìdánimọ̀ gidi olùlò náà” |
+| Mímọ ibi tí o wà ní ìwọ̀n kan | Wíwá IP rẹ “nínú database geolocation láti fojú díwọ̀n ibi tí wọ́n wà” |
+| Mímọ pé àti ìgbà tí o rán tàbí gba Ìṣípò Owó Tí a dáàbò bò | Ríránṣẹ́ “ń lo bandiwidi púpọ̀ síi, èyí tó hàn bó tilẹ̀ jẹ́ pé ìsopọ̀ náà wà ní Ìṣàmìpamọ́”. Àwòkọ́ṣe náà ṣàkíyèsí pé ìṣe rírán àti gbígbà hàn sí olupèsè fúnra rẹ̀ |
+| Kíkà iye Ìṣípò Owó tí o ti ṣe bí àkókò ṣe ń lọ | Àwọn àpẹẹrẹ bandiwidi kan náà, tí a ṣàkíyèsí fún àkókò pípẹ́ |
+| Rírí àwọn àpẹẹrẹ Ìsanwó tó máa ń tún ṣẹlẹ̀ | Ṣíṣàkíyèsí ìgbà tí ìṣiṣẹ́ ń ṣẹlẹ̀ |
+| Ṣíṣe àfihàn bóyá Àdírẹ́sì kan jẹ́ tirẹ | Alátakò tó ti mọ Àdírẹ́sì kan tẹ́lẹ̀ “lè rán owó sí Àdírẹ́sì yẹn kí ó sì wo bóyá ìwọ̀n bandiwidi máa ga” láti Àpò Owó rẹ nígbà tó ń gbà á |
 
-Awoṣe naa tun ṣe akiyesi pe ọran ti o wọpọ gba "ibasepo igbẹkẹle laarin olumulo ati oniṣẹ olupin lightwalletd".
+Àwòkọ́ṣe náà tún ṣàkíyèsí pé ọ̀ràn lásán máa ń ro “ìbáṣepọ̀ ìgbẹ́kẹ̀lé láàárín olùlò àti olùṣiṣẹ́ olupèsè lightwalletd”.
 
-nítorí náà, àlàyé tí ó ṣe kedere ni pé. àwọn ohun èlò ìpamọ́ owó kò lè náwó rẹ àti kó ka iye tàbí àkọsílẹ̀ nínú ètò ìdánwò ìṣójútó ẹ. èyí tó dára láti mọ ní íńtánẹ́ẹ̀tì yín (IP address) àti àkókò ìgbòkègbodò yín, nǹkan méjì yìí pa pọ̀ sì le sọ púpọ̀ nípa ẹnì kan. ìlànà ìdánwọlé ń dáàbò bo gbogbo ohun tó wà lórí kọǹpútà alágbèéká. wọn kì í fi ìbátan yín sí ìránṣẹ́ pamọ́ fúnra wọn. bí o bá rí i pé òótọ́ lohun táwọn èèyàn ti máa ń sọ fún ọ nígbà míì, kí ló dé? a tún wá gbé e yẹ wò báyìí: ṣé wàá fẹ́ káwọn oníṣòwò wọ̀nyí gba irú ìwé ìròyìn bẹ́ẹ̣ jáde láìjẹ́ pé ìwọ gan-an lòun
+Nítorí náà, àkótán òtítọ́ ni èyí. Olupèsè light client kò lè ná owó rẹ, kò sì lè ka iye tàbí Ọ̀rọ̀ Ìfiránṣẹ́ nínú àwọn Ìṣípò Owó Tí a dáàbò bò rẹ. Ohun tí ó wà ní ipò rere láti mọ̀ ni Àdírẹ́sì IP rẹ àti àkókò ìṣiṣẹ́ rẹ, àwọn méjèèjì wọ̀nyẹn sì lè sọ púpọ̀ nípa ènìyàn. Àwọn Ìṣípò Owó Tí a dáàbò bò ń dáàbò bo ohun tó ń ṣẹlẹ̀ lórí blockchain. Wọn kò fi ìsopọ̀ rẹ mọ́ olupèsè náà pamọ́ fúnra wọn.
 
-## Ìran / Àfiwé
+## Àwòrán / Àpẹẹrẹ
 
-Think of a public library that holds every newspaper ever printed. A full node is a reader who takes home the entire archive. A light wallet is a reader who asks the librarian for a daily digest instead — a thin sheet carrying just enough to spot whether anything concerns them.
+Ronú nípa ilé-ìkàwé gbogbogbò kan tó ní gbogbo ìwé ìròyìn tí a ti tẹ jáde rí. Nódù Kíkún jẹ́ òǹkàwé tó gbé gbogbo àkójọpọ̀ náà lọ sí ilé. Light client jẹ́ òǹkàwé tó béèrè lọ́wọ́ olùṣọ́ ilé-ìkàwé fún àkótán ojoojúmọ́ dípò rẹ̀ — bébà tín-ínrín tó ní ohun tó kàn tó láti rí bóyá ohunkóhun kan kan òun.
 
-Àkójọ náà ti di títì: olùtọ́jú ìwé á kó o jọ láì lè ka àwọn ohun tó ṣe pàtàkì sí ọ, ìwọ yóò sì ṣí i nílé pẹ̀lú kọǹpútà rẹ. Èyí ni àpamọ́ ìdìpọ̀ tí a fi ń ṣii rèé, àti wípé ìṣípayá-ẹ̀rọ lórí ẹ̀rọ rẹ ló wà fún ìdánwò.
+A ti dì àkótán náà: olùṣọ́ ilé-ìkàwé máa ń kó o jọ láì lè ka àwọn nǹkan wo ló ṣe pàtàkì fún ọ, ìwọ sì máa ń ṣí i nílé pẹ̀lú kọ́kọ́rọ́ rẹ. Ìyẹn ni Búlọ́ọ̀kù kékeré, ṣíṣí náà sì ni gbígbìyànjú-ṣí Ìṣàmìpamọ́ lórí ẹ̀rọ rẹ.
 
-ṣùgbọ́n olùkọ́ ìwé ṣì rí ẹni tó wọlé, ìgbà wo ni ó dé àti bí ìdìpọ̀ náà ṣe díjú tó. ìyẹn ni àdírésì IP àti àkókò tí a lè fi wò ọ láti orí àtẹ láìka bó ti dì dáadáa sí. tor dàbí kí o rán oníṣẹ́ kan lọ láìsí orúkọ: òṣìṣẹ́ ilé-ìwé ń fúnni ní ìdìpọ̀ kan náà, àmọ́ kò mọ ibi tí yóò máa tọ́ sí mó.
+Ṣùgbọ́n olùṣọ́ ilé-ìkàwé náà ṣì ń rí òǹkàwé wo ló wọlé, ní àkókò wo, àti bí àpò tí wọ́n gbé jáde ṣe tóbi tó. Ìyẹn ni Àdírẹ́sì IP àti àkókò — ó hàn láti ibi ìtẹ̀, láìka bí a ti dì àpò ìfìwéránṣẹ́ náà dáadáa. Tor dà bí rírán aṣojú ìfìwéránṣẹ́ aláìlórúkọ: olùṣọ́ ilé-ìkàwé náà ṣì fi àpò kan náà lé e lọ́wọ́, ṣùgbọ́n kò mọ ẹni tí ilé rẹ̀ jẹ́ mọ́.
 
-## Wọlé Lọ Jìnnà
+## Ìwádìí Jinlẹ̀
 
-### Ṣíṣe ìyípòsókè lórí Tor
+### Dídarí kọjá Tor
 
-Tor máa ń tú ìjápọ̀ tó wà láàárín IP address rẹ àti àpòòwò ẹrù, èyí tí ó mú ìdánimọ́ lílágbára jùlọ kúrò nínú tábìlì lókè.
+Tor máa ń ya ìsopọ̀ láàárín Àdírẹ́sì IP rẹ àti ìrìnàjò dátà Àpò Owó rẹ, èyí tó yọ ìdánimọ̀ tó lágbára jù lọ nínú tábìlì òkè kúrò.
 
-Atilẹyin wa ninu awọn ile-ikawe Rust ti ọpọlọpọ awọn apamọwọ Zcash kọ lori. zcash_client_backend pẹlu modulu Tor kan ti a ṣe sori rẹ [Àwọn ẹ̀ka:](https://tpo.pages.torproject.net/core/arti/), ìmúṣẹ Rust ti Tor, kí apamọwọ lè darí àpapọ̀-ìṣàmúlò àti wíwo iye owó nípasẹ̀ Tor láì fi oníṣe Tor tó yàtọ̀ ránṣé́.
+Àtìlẹ́yìn wà nínú àwọn library Rust tí ọ̀pọ̀ Àpò Owó Zcash kọ́ lórí wọn. zcash_client_backend ní module Tor kan tí a kọ́ lórí [Arti](https://tpo.pages.torproject.net/core/arti/), ìmúlò Rust ti Tor, nítorí náà Àpò Owó lè darí ìmúṣiṣẹ́pọ̀, ìtànkálẹ̀ Ìṣípò Owó, àti ìwá owó kọjá Tor láì fi client Tor ọ̀tọ̀ sínú rẹ.
 
-The Zaino developers make the same argument, citing the threat model directly: there is "a need to use anonymous transport protocols (such as Nym or Tor) to obfuscate clients' identities from Zcash's indexing servers".
+Àwọn Olùdàgbàsókè Sọ́fítíwè Zaino sọ ohun kan náà, wọ́n sì tọ́ka sí àwòkọ́ṣe ewu náà tààrà: “ìbéèrè wà láti lo àwọn protocol ìrìnàjò aláìlórúkọ (bíi Nym tàbí Tor) láti fi ìdánimọ̀ àwọn client pamọ́ kúrò lọ́dọ̀ àwọn olupèsè atọ́ka Zcash”.
 
-Ni **ZODL**, Tor jẹ eto ninu Awọn Eto to ti ni ilọsiwaju. awọn apamọwọ ká Tu akọsilẹ itọkasi olumulo si ọwọ asopọ mode "plus enable Tor in Advanced Settings" bi wọn ba "fẹ lati din metadata ifihan", ati app nfunni lati tan lori Tọọ ṣaaju ki o to mu pada a apamọwọ , eyi ti o jẹ akoko kan titun IP yoo bibẹkọ ti wa ni so fun gbogbo apamọwọ itan .
+Nínú **ZODL**, Tor jẹ́ ìṣètò kan nínú Advanced Settings. Àwọn àkọsílẹ̀ ìtúsílẹ̀ Àpò Owó náà tọ́ka àwọn olùlò sí ipo ìsopọ̀ pẹ̀lú ọwọ́ “pẹ̀lú mímú Tor ṣiṣẹ́ nínú Advanced Settings” bí wọ́n bá “fẹ́ dín ìfihàn metadata kù”, app náà sì ń fún ọ láàyè láti tan Tor kí o tó dá Àpò Owó kan padà, èyí tó jẹ́ àkókò tí IP tuntun lè ti so mọ́ gbogbo ìtàn Àpò Owó kan bí bẹ́ẹ̀ kọ́.
 
-Awọn ifitonileti meji. Tor fi IP rẹ pamọ lati ọdọ olupin, ṣugbọn ko yi ohun ti olupin naa kọ ẹkọ lati awọn ibeere ti o ṣe pada. Ati fifiranṣẹ alubosa n ṣafikun akoko idaduro, nitorinaa isọdọkan gba to gun ju bẹ lọ. Ṣiṣiṣẹ olupin tirẹ yago fun ibeere igbẹkẹle ni ọna miiran, nitori lẹhinna oniṣẹ jẹ iwọ.
+Ìkìlọ̀ méjì. Tor máa ń fi IP rẹ pamọ́ kúrò lọ́dọ̀ olupèsè, ṣùgbọ́n kò yí ohun tí olupèsè ń mọ̀ láti inú àwọn ìbéèrè tí o ń ṣe padà. Ìdarí onion sì máa ń mú ìdádúró wá, nítorí náà ìmúṣiṣẹ́pọ̀ máa ń gba àkókò pípẹ́. Ṣíṣiṣẹ́ olupèsè tirẹ ń yanju ìbéèrè ìgbẹ́kẹ̀lé lọ́nà mìíràn, nítorí ìwọ ni olùṣiṣẹ́ náà nígbà náà.
 
-### Zaino, olùṣàmúlò Ìdàrọ́jẹ̀
+### Zaino, indexer Rust
 
-[Zaino](/zcash-tech/zaino) jẹ́ àtòjọ tí a kọ ní Rust láti ọwọ̀ ẹgbẹ Zingo, ti a ṣe lati rọpo lightwalletd gẹ́gẹ́ bí apá kan iṣẹ́ ìmúdi zcashd. Ó ń ṣiṣẹ́ fún àwọn oníṣe-òwò kékeré, àti olùwádìí àwárí ìdínà (block explorer), kíkà data ẹ̀ka tó wà lábẹ́ "yálà Zebra tàbí aláyẹsẹ zcashd".
+[Zaino](/zcash-tech/zaino) jẹ́ indexer tí a kọ sínú Rust láti ọ̀dọ̀ ẹgbẹ́ Zingo, tí a kọ́ láti rọ́pò lightwalletd gẹ́gẹ́ bí ara iṣẹ́ ìfagilé zcashd. Ó ń sin àwọn light client, àwọn client kíkún, àti àwọn aṣàwárí Búlọ́ọ̀kù, nípa kíkà dátà chain tí “boya Zebra tàbí olùfìdímúlẹ̀ kíkún zcashd” ń pa mọ́.
 
-O ti wa ni labẹ idagbasoke lọwọlọwọ, pẹlu ẹya 0.8.0 tu silẹ ni Oṣu Kẹjọ ọdun 2026. o n ṣe ifọkansi lati duro pada ibaramu pẹlu lightwalletd nibiti o ba ṣeeṣe, nitorinaa awọn apamọwọ le tọka si rẹ laisi kikọ lẹẹkansii.
+Ó wà lábẹ́ ìdàgbàsókè tó ń lọ, pẹ̀lú ẹ̀yà 0.10.1 tí a tú jáde ní September 2026. Ó ń fẹ́ wà ní ìbámu sẹ́yìn pẹ̀lú lightwalletd níbi tó bá ṣeé ṣe, kí àwọn Àpò Owó lè tọ́ka sí i láì ní láti tún kọ́ wọn.
 
-Zaino ní ojúewé tirẹ̀ pẹlú àwọn àwòrán ìṣẹ́ ọnà, nítorí náà ojúewè yìí nìkan ni ó bo ipa rẹ gẹ́gẹ́ bí olùpèsè àpò owó tí kò lágbára.
+Zaino ní ojúewé tirẹ̀ pẹ̀lú àwọn àwòrán ìlànà ìṣọ̀kan, nítorí náà ojúewé yìí ń bo ipa rẹ̀ gẹ́gẹ́ bí olupèsè light client nìkan.
 
-### Wàá máa dá bójú tó ara rẹ.
+### ztreamer àti fastz.cash
 
-Aṣayan ti o lagbara julọ ni lati jẹ oniṣẹ tirẹ, eyiti o yọ ibeere igbẹkẹle kuro patapata. Awọn olupin mejeeji wa orisun ṣiṣi: [lightwalletd](https://github.com/zcash/lightwalletd) ní Go àti [Zaino](https://github.com/zingolabs/zaino) Ni Rust. Mejeeji ka lati kan ni kikun validator, ki o yoo tun fẹ [Zebra](/zcash-tech/zebra-full-node).
+[ztreamer](https://github.com/zcashlabs/ztreamer) jẹ́ indexer Zcash alágbára àti olupèsè light client tí a kọ sínú Rust láti ọ̀dọ̀ Zcash Labs. A ṣe é fún ìdádúró kékèké àti ìwọ̀n ìṣiṣẹ́ gíga, ó sì ń mú Nẹ́tíwọ́ọ̀kì atọ́ka [fastz.cash](https://forum.zcashcommunity.com/t/announcing-fastz-cash-rpc-by-zcash-labs/59478) gbogbogbò ṣiṣẹ́ (a kéde rẹ̀ ní 19 November 2026).
 
-## Àwọn Ohun Tó Lè Yọrí sí Lóòótọ́
+fastz.cash máa ń ṣiṣẹ́ àwọn olupèsè edge agbègbè (ní báyìí Frankfurt, London, Virginia, Oregon, São Paulo, Singapore, àti Osaka). Agbègbè kọ̀ọ̀kan ní nódù kíkún tirẹ̀ àti atọ́ka ztreamer agbègbè. TLS máa ń parí ní nódù náà. Àkókò àárín tí a wọn sí ìdáhùn àkọ́kọ́ fún ìpè GetLatestBlock jẹ́ nǹkan bí 35 ms kárí ayé. A ròyìn ìmúṣiṣẹ́pọ̀ ààlà Búlọ́ọ̀kù pé ó tó ~3× yára ju lightwalletd tuntun lọ, pẹ̀lú ipò atọ́ka kékeré (~18 GB) tó mú kí fífi àwọn ibi edge síi ṣeé ṣe.
 
-### Àtòjọ àwọn sẹẹfù
+Ipò àti endpoint tó súnmọ́ jù: [status.fastz.cash](https://status.fastz.cash).
 
-Àwọn ohun tó ń ṣẹlẹ̀: [hosh.zec.rocks (ìyẹn àwọn òkúta)](https://hosh.zec.rocks/zec) dashboard ń tọpinpin àwọn ààrò gbogbo ènìyàn àti ìlera wọn, ó sì jẹ́ ibi láti ṣayẹwo ohun tí o wà nídìí rẹ̀. [status.zec.rocks (ì í ì ë§)](https://status.zec.rocks/) ó fi ipò iṣẹ́ hàn.
+**Àkíyèsí Àṣírí:** fastz.cash tún ń ṣiṣẹ́ iṣẹ́ Àpò Owó-pir ti Valar Group. Àwọn olùlò Vizor lè lò ó lónìí fún àwọn ìbéèrè ìmúṣiṣẹ́pọ̀ àṣírí tí ń dín metadata tí olupèsè máa ń kọ́ nípa àwọn Ẹyọ-owó tàbí ààlà tí a ń béèrè kù. Èyí jẹ́ àfikún ìpele Àṣírí lórí àwòkọ́ṣe ewu light client àṣà tí a ṣàlàyé lókè; kò rọ́pò Tor tàbí yíyan olùṣiṣẹ́.
 
-Àwọn àkànṣe ìsọfúnni tí ó wà nínú àkọsílẹ̀ náà ní àkókò ti a kọ ọ́:
+ztreamer jẹ́ open source, a sì lè ṣiṣẹ́ ẹ lọ́tọ̀ (nódù Zakura tí a fi sínú rẹ̀ tàbí ipo jíjìnnà). Bí lightwalletd àti Zaino, ó ń sin protocol light client lórí gRPC. Ó wà lábẹ́ ìdàgbàsókè tó ń lọ, a sì gbé e kalẹ̀ gẹ́gẹ́ bí amáyédẹrùn production àti ibi ìdánwò fún àwọn ìmúgbòòrò protocol light client ọjọ́ iwájú.
 
-| Olùpèsè | Àwọn Àkíyèsí |
+### Ṣíṣiṣẹ́ tirẹ
+
+Àṣàyàn tó lágbára jù lọ ni láti jẹ́ olùṣiṣẹ́ tirẹ, èyí tó yọ ìbéèrè ìgbẹ́kẹ̀lé kúrò pátápátá. Gbogbo olupèsè mẹ́ta jẹ́ open source: [lightwalletd](https://github.com/zcash/lightwalletd) nínú Go, [Zaino](https://github.com/zingolabs/zaino) nínú Rust, àti [ztreamer](https://github.com/zcashlabs/ztreamer) nínú Rust. Wọ́n máa ń ka láti ọ̀dọ̀ olùfìdímúlẹ̀ kíkún, nítorí náà ìwọ yóò tún fẹ́ [Zebra](/zcash-tech/zebra-full-node) tàbí Zakura. Àwọn olupèsè zec.rocks ni a gbé kalẹ̀ pẹ̀lú [Zcash Stack](/guides/zcash-stack), Helm chart open-source àti Compose kit Docker tó ń ṣiṣẹ́ Zebra àti lightwalletd papọ̀.
+
+## Àwọn Ìtumọ̀ Lọ́nà Ìṣe
+
+### Àtòkọ olupèsè
+
+Pẹpẹ Àfihàn [hosh.zec.rocks](https://hosh.zec.rocks/zec) máa ń tọ́pa àwọn olupèsè gbogbogbò àti ìlera wọn, ó sì ni ibi láti ṣàyẹ̀wò ohun tó ń ṣiṣẹ́ ní tòótọ́. [status.zec.rocks](https://status.zec.rocks/) ń fi ipò iṣẹ́ hàn. Fún Nẹ́tíwọ́ọ̀kì fastz.cash, wo [status.fastz.cash](https://status.fastz.cash).
+
+Àwọn olupèsè tó wà nínú Pẹpẹ Àfihàn yẹn ní àkókò tí a kọ̀wé:
+
+| Olupèsè | Àwọn àkọsílẹ̀ |
 |:--|:--|
-| zec.rocks:443 | A ṣe àkójọ àwọn ìparí agbègbè pẹ̀lú rẹ̀ ní na.zec.rocks, eu.zec.rocks, ap.zec.rocks àti sa.zec.rocks |
-| zec-node.cakewallet.com:443 | Lórí àpò ìpamọ́ Cake Wallet |
-| zec.0xrpc.io:443 | 0xRPC, èyí tó ń fúnni ní àwọn ẹ̀wọ̀n tó ń tà gbogbo ènìyàn lọ́fẹ̀ẹ́, tó sì ń béèrè fún àwọn ẹ̀bùn láti bo agbára wọn |
-| zaino.unsafe.zec.rocks:443 | Àpẹẹrẹ Zaino kan. Ṣàkíyèsí orúkọ olùgbàlejò, ṣe é gẹ́gẹ́ bí àṣàrò lórí ìwádìí |
-| testnet.zec.rocks:443 | Testnet, pẹ̀lú àpẹẹrẹ Zaino testnet tí a kọ sí zaino.testnet.unsafe.zec.rocks |
+| zec.rocks:443 | Àwọn endpoint agbègbè wà lẹ́gbẹ̀ẹ́ rẹ̀ ní na.zec.rocks, eu.zec.rocks, ap.zec.rocks àti sa.zec.rocks |
+| zec-node.cakewallet.com:443 | Ó wà lórí domain Cake Wallet |
+| zec.0xrpc.io:443 | 0xRPC ló ń ṣiṣẹ́ ẹ, tí ó ń pèsè endpoints gbogbogbò ọ̀fẹ́ fún ọ̀pọ̀ chain, tí ó sì ń béèrè ìfẹ̀tọ́rẹ́ láti bo agbára |
+| zaino.unsafe.zec.rocks:443 | Instance Zaino ni. Ṣàkíyèsí hostname náà, kí o sì ka a sí adánwò |
+| testnet.zec.rocks:443 | Testnet, pẹ̀lú instance testnet Zaino tí a ṣe àkójọ rẹ̀ ní zaino.testnet.unsafe.zec.rocks |
+| rpc.fastz.cash | Nẹ́tíwọ́ọ̀kì ztreamer gbogbogbò láti ọ̀dọ̀ Zcash Labs. Ṣàyẹ̀wò status.fastz.cash fún àwọn endpoint agbègbè àti ìlera. |
 
-Ṣayẹwo ibi ìsọfúnni dípò kí o fọkàn tán ìwé àkọsílẹ̀ yìí. Àwọn oníṣẹ́ ń wá, àwọn sì máa lọ, ojúewé bíi èyí á sì di arúgbó.
+Ṣàyẹ̀wò àwọn Pẹpẹ Àfihàn dípò kí o gbẹ́kẹ̀ lé àtòkọ yìí. Àwọn olùṣiṣẹ́ máa ń wá, wọ́n sì máa ń lọ, ojúewé bí èyí sì máa ń dàgbà.
 
-### Yíyípòsò sí àwọn ààrọ̀ nínú apamọwọ rẹ
+### Yíyí olupèsè padà nínú Àpò Owó rẹ
 
-Worth doing if you want to pick an operator you trust, spread activity across operators, or point at your own.
+Ó tọ́ sí ṣíṣe bí o bá fẹ́ yan olùṣiṣẹ́ tí o gbẹ́kẹ̀ lé, tàn ìṣiṣẹ́ sí ọ̀pọ̀ olùṣiṣẹ́, tàbí tọ́ka sí tirẹ.
 
-Àwọn ojúewé ìtòlẹ́sẹẹsẹ nísàlè yìí tọ̀nà nígbà tí a ṣe àtúnṣe sí ojúewè, ṣùgbọ́n àwọn agbójútó apamọwọ ń ṣí lọ. Nítorí náà wo wọn gẹ́gẹ́ bí ìmọ̀ràn dípò ọ̀nà tó tòótọ́. Wá fún Àyípadà Ìpèsè tàbí yíyàn aṣàmúlò-ìránisẹ́ kan.
+Àwọn ọ̀nà menu nísàlẹ̀ tọ́ nígbà tí a ṣe àtúnṣe ojúewé yìí, ṣùgbọ́n ìrísí Àpò Owó máa ń yí padà, nítorí náà ka wọn sí àmì dípò ọ̀nà gangan. Wá Advanced Settings tàbí àṣàyàn olupèsè.
 
 #### ZODL
 
-ZODL tun nfunni ni ọna asopọ olupin Switch nigbati ikuna isọdọkan ba ṣẹlẹ nitori pe olupin ti kọja ọjọ.
+Tẹ́lẹ̀ rí ni Zashi. Aami cog ní igun òkè ọ̀tún, lẹ́yìn náà Advanced Settings. Tor wà lórí ojúewé kan náà. ZODL tún ń pèsè ọ̀nà abuja Switch server nígbà tí ìkùnà ìmúṣiṣẹ́pọ̀ bá ṣẹlẹ̀ nítorí olupèsè náà ti gbó.
 
-#### Ywallet
+#### Zkool
 
-Ìlànà tó wà ní igun òkè ọ̀tún, àti ìlà Zcash.
-
-![Ywallet server settings](/content-images/b0a2910b-dbdf-4292-8e69-af5a386aa183-f51f098d19.webp)
+Arọ́pò Ywallet, láti ọ̀dọ̀ Olùdàgbàsókè Sọ́fítíwè kan náà (Ywallet fúnra rẹ̀ kò sí lábẹ́ ìtọ́jú mọ́, kò sì lè tẹ̀lé Nẹ́tíwọ́ọ̀kì lẹ́yìn Ironwood). Aami gear (Open Settings) ní òkè ojúewé accounts, lẹ́yìn náà pápá Light Node Server. Bọ́tìnì àtòkọ lẹ́gbẹ̀ẹ́ rẹ̀ máa ń yan lára àwọn olupèsè tí a mọ̀, ìyípadà Direct / Tor / Nym / Proxy tó wà nísàlẹ̀ rẹ sì máa ń ṣètò bí Àpò Owó ṣe ń sopọ̀.
 
 #### Zingo
 
-Àtòjọ hamburger ní igun òsì òkè, lẹ́yìn náà Àwọn àyípadà, lẹ́yìn náà lọ sí ìsàlẹ̀.
+Menu hamburger ní igun òkè òsì, lẹ́yìn náà Settings, lẹ́yìn náà yi sí ìsàlẹ̀.
 
 ![Zingo server settings](/content-images/ea8f7672-e644-41a5-a422-db131740404a-2626f5fa79.webp)
 
 #### eZcash
 
-Àtòjọ hamburger ní igun òsì òkè, lẹ́yìn náà Ìṣètò, lẹ́yìn náà Gíga.
+Menu hamburger ní igun òkè òsì, lẹ́yìn náà Settings, lẹ́yìn náà Advanced.
 
 ![eZcash server settings](/content-images/655c0172-61a0-4322-b8cf-4eee4bb53b51-0b93df2e71.webp)
 
-Àwọn àwòrán náà ni wọ́n ya ní March 2025, àwọn ohun èlò sì ti fi àtúnṣe ránṣẹ́ látìgbà yẹn, nítorí náà ìpéè lè yí padà.
+A ya àwọn screenshot wọ̀nyẹn ní March 2025, àwọn app náà sì ti tu àwọn ẹ̀yà tuntun jáde látìgbà yẹn, nítorí náà àwọn bọ́tìnì lè ti yí ipò padà.
 
-## Àwọn Àṣìṣe Tó Máa Ń Ṣẹlẹ̀ Lóde Òní
+## Àwọn Àṣìṣe Tó Wọ́pọ̀
 
-**rírò pé àwọn ààrán lè ka ìsàmúlò rẹ**. Kò le ṣe bẹ́ẹ̀ o. Àwọn kókó ọ̀rọ̀ yín wà lórí ẹ̀rọ, àti iye owó àtàwọn ìwé ìrántí inú ètò ìdásílẹ̀ tí ó ní dídíjú pátápátá ń jẹ́ kí wọ́n pa mọ́  kódà lòdì sí alátakò tó ti fi ohun èlò náà pamọ́.
+**Rírò pé olupèsè lè ka àwọn Ìṣípò Owó rẹ**. Kò lè ṣe bẹ́ẹ̀. Àwọn kọ́kọ́rọ́ rẹ máa ń wà lórí ẹ̀rọ rẹ, iye àti Ọ̀rọ̀ Ìfiránṣẹ́ nínú àwọn Ìṣípò Owó Tí a dáàbò bò pátápátá sì máa ń wà ní Ìṣàmìpamọ́ — àní lódì sí alátakò tó ti gba olupèsè náà.
 
-**Ka "ìpamọ́" gẹ́gẹ́ bíi "isopọ̀ tí a kò mọ orúkọ rẹ**. àwọn ìnáwó ààbò ń dáàbò bo ohun tó wà nínú ẹyọ-àkọsílẹ̀ náà IP adirẹsi yín àti àkókò ìgbésè yín jẹ́ òdìkejì, ète yìí gan an ni sàrù rí.
+**Kíkà “shielded” gẹ́gẹ́ bí “ìsopọ̀ aláìlórúkọ”**. Àwọn Ìṣípò Owó Tí a dáàbò bò ń dáàbò bo ohun tó ń ṣẹlẹ̀ lórí blockchain. Àdírẹ́sì IP rẹ àti àkókò ìṣiṣẹ́ rẹ jẹ́ ìpele ọ̀tọ̀, ìpele yẹn gan-an sì ni ohun tí olupèsè ń rí.
 
-**Ti o ba ro pe Tor yọ gbogbo ami**. Tor fi IP rẹ pamọ lati ọdọ olupin, ṣugbọn ko yi ohun ti olupin naa kọ ẹkọ lati awọn ibeere ti o ṣe pada, ati pe o ṣafikun akoko idaduro si isopọmọ.
+**Rírò pé Tor máa ń yọ gbogbo àpẹẹrẹ kúrò**. Tor máa ń fi IP rẹ pamọ́ kúrò lọ́dọ̀ olupèsè, ṣùgbọ́n kò yí ohun tí olupèsè ń mọ̀ láti inú àwọn ìbéèrè tí o ń ṣe padà, ó sì ń fi ìdádúró kún ìmúṣiṣẹ́pọ̀.
 
-**Gbígbé orúkọ àwọn sàrù lórí ojúewé wiki kan kalẹ̀** Àwọn oníṣẹ́ ń wá, wọ́n sì ń lọ. Ṣayẹwo [hosh.zec.rocks (ìyẹn àwọn òkúta)](https://hosh.zec.rocks/zec) fún ohun tó ń lọ ní tòótọ́ kí o to fi àpò rẹ sí ohunkóhun.
+**Gbigbẹ́kẹ̀lé àtòkọ olupèsè lórí ojúewé wiki**. Àwọn olùṣiṣẹ́ máa ń wá, wọ́n sì máa ń lọ. Ṣàyẹ̀wò [hosh.zec.rocks](https://hosh.zec.rocks/zec) àti [status.fastz.cash](https://status.fastz.cash) fún ohun tó ń ṣiṣẹ́ ní tòótọ́ kí o tó tọ́ka Àpò Owó rẹ sí ohunkóhun.
 
-## Àkópọ̀ rèé:
+## Àkótán
 
-Light wallets give you the shielded pool without the disk space, which is a good trade. Just be clear about what you are trading. The server cannot take your funds or read your shielded amounts, but it is well placed to see your IP address and when you transact. Route over Tor, choose your operator deliberately, or run your own.
+Àwọn light client fún ọ ní Púùlù Tí a dáàbò bò láìsí ààyè disk, èyí sì jẹ́ paṣípààrọ̀ rere. Kàn mọ ohun tí o ń pàṣípààrọ̀. Olupèsè kò lè gba owó rẹ tàbí ka iye Tí a dáàbò bò rẹ, ṣùgbọ́n ó wà ní ipò rere láti rí Àdírẹ́sì IP rẹ àti ìgbà tí o ṣe Ìṣípò Owó. Darí kọjá Tor, yan olùṣiṣẹ́ rẹ pẹ̀lú ìmọ̀, tàbí ṣiṣẹ́ tirẹ.
 
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
+## Àwọn Ojúewé Tó Ní Í Ṣe Pẹ̀lú
 
-- [Àwọn wo ló lè rí owó tí o bá san lórí Zcash?](/start-here/who-can-see-your-zcash-payment)  ojú ìwòye tí àwọn tó ṣẹ̀ṣẹ̀ ń kópa nínú ìdánwò náà fi wo ìbéèrè kan náà.
-- [Ohun Tí Ẹni Tó Ń Ṣàyẹ̀wò Àlàfo Lè Rí](/zcash-tech/what-a-block-explorer-can-see)  ohun ti o han lori-agbelebu, bi idakeji si ni olupin.
-- [Zaino](/zcash-tech/zaino)  awọn aworan apẹrẹ ati ipa ti o gbooro sii ti olutọpa Rust.
-- [Zebra Ìkànnì Pípéye](/zcash-tech/zebra-full-node)  Olùmúṣẹ tí àwọn àkáǹtì owó-ìpamọ́ ń kà láti inú rẹ̀.
-- [Ìṣètò Ọ̀rọ̀-ìpamọ́ Zcash Wallet](/zcash-tech/zcash-wallet-syncing)  bí àwọn ìdìpọ̀ tí a ṣe ní àpapọ̀ ti séréfò ránṣẹ́ ni wó n gbà láti inú pópó rẹ.
+- [Ta Ní Ó Lè Rí Zcash Payment](/start-here/who-can-see-your-zcash-payment) — ìwòye fún olùbẹ̀rẹ̀ nípa ìbéèrè kan náà.
+- [Ohun Tí Aṣàwárí Búlọ́ọ̀kù Lè Rí](/zcash-tech/what-a-block-explorer-can-see) — ohun tó hàn on-chain, ní ìyàtọ̀ sí ohun tó hàn níbi olupèsè.
+- [Zaino](/zcash-tech/zaino) — àwọn àwòrán ìlànà ìṣọ̀kan àti ipa gbòòrò ti indexer Rust.
+- [Zinder](/zcash-tech/zinder) — indexer alpha ti Zcash Foundation, tó ń sin àwọn light client nípasẹ̀ adapter tó bára mu pẹ̀lú lightwalletd.
+- [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node) — olùfìdímúlẹ̀ tí olupèsè light client máa ń kà láti ọ̀dọ̀ rẹ.
+- [Zcash Ìmúṣiṣẹ́pọ̀ Àpò Owó](/zcash-tech/zcash-wallet-syncing) — bí Àpò Owó rẹ ṣe ń ṣiṣẹ́ àwọn Búlọ́ọ̀kù kékeré tí olupèsè máa ń rán.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — indexer Rust alágbára tí Nẹ́tíwọ́ọ̀kì fastz.cash ń lò.
 
-** Àtúnṣe ìkẹyìn:** August 2026
+**Ìgbà ìtúnṣe tó ṣẹ̀ṣẹ̀ jù:** November 2026
