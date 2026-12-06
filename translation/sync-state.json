@@ -36503,11 +36503,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Links.md": {
-      "src": "sha256:17d692db6a39abf60fa0b0259387bfa81f2b10489956c6fd518a03788f96a669",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b",
+      "src_commit": "aebc093889f3334e1a1b21fe2c45a795c981970d",
       "engine": "llm",
-      "mode": "full",
-      "tool": "openai/gpt-6-luna+linkrepair",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
