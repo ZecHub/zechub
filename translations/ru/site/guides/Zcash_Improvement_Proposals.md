@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Zcash_Improvement_Proposals.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Предложения по улучшению Zcash
@@ -34,9 +34,9 @@
 
 > Черновик: [Прозрачные расширения Zcash](https://zips.z.cash/zip-0222)
 
-> Черновик: [Передача и сжигание экранированных активов Zcash](https://zips.z.cash/zip-0226)
+> Черновик: [Передача и сжигание защищённых активов Zcash](https://zips.z.cash/zip-0226)
 
-> Черновик: [Выпуск экранированных активов Zcash](https://zips.z.cash/zip-0227)
+> Черновик: [Выпуск защищённых активов Zcash](https://zips.z.cash/zip-0227)
 
 > Отозван: [Отозванный формат транзакций версии 6](https://zips.z.cash/zip-0230) — заменён ZIP 229, который теперь определяет транзакции версии 6. См. список NU6.3 ниже.
 
@@ -48,7 +48,7 @@
 
 > Черновик: [Протокол лёгкого клиента для обнаружения платежей](https://zips.z.cash/zip-0307)
 
-> Черновик: [Свойства безопасности Viewing Key в Sapling](https://zips.z.cash/zip-0310)
+> Черновик: [Свойства безопасности ключей просмотра в Sapling](https://zips.z.cash/zip-0310)
 
 > Активен: [Определение типа адреса, на который средства можно отправлять только с прозрачных адресов](https://zips.z.cash/zip-0320)
 

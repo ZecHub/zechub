@@ -45,7 +45,7 @@ O tun le ra Zcash peer-to-peer tabi ra nipasẹ iwakusa.
 
 <div className="rounded-2xl border border-border bg-card p-5 my-4">
 
-Zcash jẹ́ àdáni ju Bitcoin tàbí Ethereum lọ. Ó ní àkókò dídílọ́ kíákíá (àáyá 75), owó tí ó rẹlẹ̀, àti àwọn àtúnṣe déédéé.
+Zcash ní Àṣírí púpọ̀ sí i ní ìpìlẹ̀ ju Bitcoin tàbí Ethereum lọ. Ó ní àkókò Búlọ́ọ̀kù (block) kíákíá (25 àáyà láti ìgbà tí NU7 ti ṣiṣẹ́ ní Oṣù kọkànlá 2026, tí ó dín kù láti 75 àáyà), Owó Nẹ́tíwọ́ọ̀kì tí ó rẹlẹ̀, àti àwọn ìmúdójúìwọ̀n déédéé.
 
 Àwọn olùlò le yan láàrin àwọn ìṣòwò **Transparent** tàbí **Shielded**. Fún ìwífún síi, wo [Ètò Àyíká Tí A Dáàbòbò](https://electriccoin.co/blog/shielded-ecosystem).
 
@@ -70,7 +70,7 @@ A kọ àwọn ìpinnu sínú ìlànà tí a sì fọwọ́ sí lórí ẹ̀wọ
 
 Kíkà àkọ́kọ́ [ìtọ́sọ́nà wa láti dènà àwọn olùṣàwárí](/guides/blockchain-explorers)Lẹ́yìn náà, ṣàyẹ̀wò [Olùṣàwárí Àkọsílẹ̀ Zcash](https://mainnet.zcashexplorer.app).
 
-Awọn iṣowo naa yoo pari lẹhin iṣẹju 25 (awọn bulọọki 20) ati pe a yoo da owo pada laifọwọyi.
+Kò sí àkókò ìparí tí a ti pinnu tẹ́lẹ̀ ti 25 ìṣẹ́jú tàbí aago ìdápadà owó aládàáṣe. Ṣàyẹ̀wò ìpele ìparí tí Àpò Owó rẹ kọ sílẹ̀ àti bóyá a ti ṣe mining ìsanwó àkọ́kọ́. Tí ó bá parí láìjẹ́ pé a ṣe mining rẹ̀, kò tíì parí lórí on-chain; ìparí kò dá Ìṣípò Owó ìdápadà sílẹ̀. Jẹ́ kí Àpò Owó náà mu ìsọfúnni tuntun wọlé kí o tó tẹ̀lé ìtọ́sọ́nà rẹ̀ fún gbígbìyànjú lẹ́ẹ̀kan sí i. Wo [ìṣòro Ìṣípò Owó](/using-zcash/transactions#troubleshooting-stuck-transactions) àti [ZIP 203](https://zips.z.cash/zip-0203).
 
 **Àwọn ìdí tó wọ́pọ̀ tí ìṣòwò kan lè má fi hàn:**
 

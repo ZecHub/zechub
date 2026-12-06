@@ -30,8 +30,6 @@
 - Zaino gba ọ laaye lati wọle si zebrad tabi zcashd 
 - Fully synced zebrad is source of truth (no more wallets here!)
 
-
-
 ## Iṣẹ́-ṣiṣe
 
 O yoo nilo lati intall 3 ohun fun yi lati ṣiṣẹ daradara. Mo tun so iboju tabi nkankan iru lati ran pẹlu iboju isakoso
@@ -43,10 +41,11 @@ O yoo nilo lati intall 3 ohun fun yi lati ṣiṣẹ daradara. Mo tun so iboju t
 ```
 git clone https://github.com/ZcashFoundation/zebra.git
 cd zebra
-cargo install --git https://github.com/ZcashFoundation/zebra --tag v2.0.1 zebrad
+cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
 ```
 
- 
+Lo Zebra 7.0.0 tàbí èyí tó ṣẹ̀ṣẹ̀ jáde jù: NU7 bẹ̀rẹ̀ iṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù 3,543,405, àwọn ẹ̀yà `zebrad` àtijọ́ kò sì lè tẹ̀lé chain kọjá gíga yẹn ([àwọn àkọsílẹ̀ ìtújáde](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
+
 *optional* (create a screen session for zebrad)
 
 ```

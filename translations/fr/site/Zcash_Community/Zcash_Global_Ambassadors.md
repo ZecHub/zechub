@@ -16,8 +16,6 @@ Le programme des ambassadeurs mondiaux repère les membres de la communauté qui
 
 Les ambassadeurs disposent d'une liberté créative sur les activités qu'ils organisent, ce qui leur permet d'adapter leurs actions de sensibilisation à leur contexte local.
 
-## [Site web des ambassadeurs mondiaux](https://web.archive.org/web/20240413194338/https://zcashambassadors.com/)
-
 ## Communautés d'ambassadeurs actives (2026)
 
 | Région | Communauté | Activité principale |

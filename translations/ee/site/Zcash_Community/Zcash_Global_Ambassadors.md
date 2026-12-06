@@ -16,8 +16,6 @@ Dukɔwo Katã ƒe Dɔdɔla Ƒe Dɔwɔwɔ ƒe Kpɔɖeŋu la di hadome ƒe tɔwo s
 
 Dɔdɔlawo ƒe ablɔɖe le woƒe ŋutɔ ƒe nudzɔdzɔ si woɖoa ɖeɖo ŋu, si na woate ŋu atrɔa ameɖoɖo la be wòanɔ te ɖe woƒe nutome ƒe nɔnɔme ŋu.
 
-## [Dukɔwo Katã ƒe Dɔdɔla Ƒe Website](https://web.archive.org/web/20240413194338/https://zcashambassadors.com/)
-
 ## Dɔdɔla Ƒe Hadome Siwo Le Dɔ Wɔm Fifia (2026)
 
 | Nutome | Hadome | Dɔ Vevi |

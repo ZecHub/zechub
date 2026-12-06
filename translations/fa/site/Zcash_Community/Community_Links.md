@@ -76,5 +76,5 @@ Zcash حضور جهانی فعالی در X دارد. حساب‌های کلید
 - [وب‌سایت کامیونیتی Zcash](https://www.zcashcommunity.com/)
 - [ویکی ZecHub](https://zechub.wiki)
 - [مرکز گرنت‌های Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [سفیران جهانی Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - مروری بر برنامه در همین ویکی (zcashambassadors.com آفلاین است)
+- [سفیران جهانی Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - مروری بر برنامه در همین ویکی
 - [ZEC Bounties](https://bounties.zechub.wiki/)

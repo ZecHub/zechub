@@ -1,5 +1,5 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Zcash_Global_Ambassadors.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Глобальные амбассадоры Zcash
@@ -15,8 +15,6 @@
 - Представляет Zcash на криптоконференциях и мероприятиях сообщества
 
 Амбассадоры имеют творческую свободу в выборе планируемых мероприятий, что позволяет им адаптировать работу с аудиторией к местному контексту.
-
-## [Сайт глобальных амбассадоров](https://web.archive.org/web/20240413194338/https://zcashambassadors.com/)
 
 ## Активные сообщества амбассадоров (2026)
 
