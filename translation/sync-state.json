@@ -40181,14 +40181,6 @@
       "tool": "nllb-200-3.3B+linkrepair+jsx-restore+gloss-restore+image-restore+handfix",
       "edited": false
     },
-    "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:e36cd5ee5fe3dc538ac600e9c568f7ccc0abea79a0614cc06938b9fd83e3262d",
-      "src_commit": "1fb7c9979e868c00cb5bc2268e3814a6dc4abb98",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "Using_Zcash/Creators_and_Tips.md": {
       "src": "sha256:34a687e5f0740bc26333a57fb65625168fcb4eabe22dc0df8277f8a74162458a",
       "src_commit": "b17ac4673559794b4f8ee0c9d6fb26a076a5a95f",
@@ -40202,14 +40194,6 @@
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
-    "Using_Zcash/DEX.md": {
-      "src": "sha256:7b4f2913bec4611d782fe369ce64287a97d2961882741d04d38b6931a6e531d1",
-      "src_commit": "68450941240e759b6bf6dd82c0a7f9da5f948e43",
-      "engine": "gt",
-      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -40802,14 +40786,6 @@
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
-    "Zcash_Tech/Lightwallet_Nodes.md": {
-      "src": "sha256:83228f801d78097123d20c50a11b1313c864dec3cecb39ffe8a49c66c1283e61",
-      "src_commit": "a7088bd66279fea1abde028ad0771c7f833074e7",
-      "engine": "nllb",
-      "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
@@ -41673,14 +41649,6 @@
       "src": "sha256:6ba618ad013d31da7bfe562ceab1fc90e5592672ac0a93015a6788f093af147c",
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
-    "guides/Zenith_Installation.md": {
-      "src": "sha256:b8ce5a333e1bbeb218af13f80941b366a0bee4172f8be2235d4591d7257586c0",
-      "src_commit": "fd0376b581bd0ee289bbb635db12a73197ace6a7",
-      "engine": "gt",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
