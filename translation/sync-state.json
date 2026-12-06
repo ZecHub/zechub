@@ -40186,7 +40186,7 @@
       "src_commit": "1fb7c9979e868c00cb5bc2268e3814a6dc4abb98",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Using_Zcash/Creators_and_Tips.md": {
