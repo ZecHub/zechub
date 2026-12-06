@@ -41748,6 +41748,14 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-sol+handfix",
       "edited": false
+    },
+    "Using_Zcash/Zcash_Mining_Pools.md": {
+      "src": "sha256:ebab99675dab70888cccf135f7185a2aca3b8711090d1c99e9b207d286c330da",
+      "src_commit": "0e52ec13c091a4d9e0b4edd35e72c57e3e50a3d8",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-sol",
+      "edited": false
     }
   },
   "zh": {
