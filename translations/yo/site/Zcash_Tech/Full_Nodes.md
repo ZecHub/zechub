@@ -102,7 +102,7 @@ Nípa ṣíṣiṣẹ́ gbogbo nọ́mbà kan, o ń ran lọ́wọ́ láti mú k
 
 [Olùṣàwárí Àkọsílẹ̀ Zcash](https://mainnet.zcashexplorer.app)
 
-[Coin Metrics dátà Nẹ́tíwọ́ọ̀kì](https://docs.coinmetrics.io/network-data/network-data-overview) — Ìwé àkọsílẹ̀ mẹ́tíríkì àti àwọn ìjápọ̀ sí ìbòrí ohun-ìní lọwọlọwọ.
+[Coin Metrics Dátà Nẹ́tíwọ́ọ̀kì](https://docs.coinmetrics.io/network-data/network-data-overview) — Ìwé àkọsílẹ̀ métríkì àti àwọn ìjápọ̀ sí àwọn ohun-ìní tí a bo lọ́wọ́lọ́wọ́.
 
 O tun le ṣe alabapin si idagbasoke nẹtiwọọki naa nipa ṣiṣe awọn idanwo tabi daba awọn ilọsiwaju tuntun ati pese awọn wiwọn.
 
@@ -132,12 +132,12 @@ Lilo node tirẹ tun ngbanilaaye lati sopọ mọ nẹtiwọọki nipasẹ [Tor]
 
 ## Àwọn ojú ìwé tó jọra
 
-- [Zebra Nódù Kíkún (Full Node)](/zcash-tech/zebra-full-node) - Fi sori ẹrọ, túnto, kí o sì ṣiṣẹ́ nódù tí a ṣeduro
+- [Zebra Nódù Kíkún (Full Node)](/zcash-tech/zebra-full-node) - Fi sori ẹrọ, túnto, kí o sì ṣiṣẹ́ nódù tí a dámọ̀ràn
 - [Zakura Nódù](/zcash-tech/zakura-node) - Ìmúṣe nódù kejì, tí a yà sí ẹ̀ka láti Zebra
 - [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes) - Àwọn olupin tí Àpò Owó Ìmọ́lẹ̀ ń béèrè lọ́wọ́
 - [Zaino](/zcash-tech/zaino) - Atọ́kà Rust tí ń pèsè iṣẹ́ fún Àpò Owó Ìmọ́lẹ̀
 - [Zinder](/zcash-tech/zinder) - Atọ́kà alpha ti Zcash Foundation fún Zebra àti Zakura
-- [Ṣíṣe Zcash Àwọn iṣẹ́ lórí NixOS](/guides/zcash-nixos) - Zebra, Zakura àti àwọn atọ́kà gẹ́gẹ́ bí àwọn iṣẹ́ NixOS tí a yà sọ́tọ̀ nínú sandbox pẹ̀lú zcash.nix
+- [Ṣíṣiṣẹ́ àwọn Iṣẹ́ Zcash lórí NixOS](/guides/zcash-nixos) - Zebra, Zakura àti àwọn atọ́kà gẹ́gẹ́ bí àwọn iṣẹ́ NixOS tí a ya sọ́tọ̀ nínú sandbox pẹ̀lú zcash.nix
 - [Zcash Ìmúṣiṣẹ́pọ̀ Àpò Owó (Wallet Syncing)](/zcash-tech/zcash-wallet-syncing) - Ìdí tí ìmúṣiṣẹ́pọ̀ fi ń ṣiṣẹ́ bí ó ṣe ń ṣiṣẹ́
 
 ## Ẹ̀kọ́ Síwájú

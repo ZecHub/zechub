@@ -40541,14 +40541,6 @@
       "tool": "nllb-200-3.3B+brand-restore+jsx-restore+prose-retranslate",
       "edited": false
     },
-    "Zcash_Community/Zcash_Global_Ambassadors.md": {
-      "src": "sha256:829c5065cf94cd4c43b9dae0d8de9ed68b90d53c036a2b066a92ddb349609099",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
-    },
     "Zcash_Community/Zcash_Governance.md": {
       "src": "sha256:120c615165f99ae9914b5418df9c30a672e49383584b4a59466968797626a6d7",
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
@@ -41715,30 +41707,6 @@
       "engine": "nllb",
       "mode": "seed",
       "tool": "nllb-200-3.3B",
-      "edited": false
-    },
-    "Using_Zcash/Centralized_Swaps.md": {
-      "src": "sha256:e36cd5ee5fe3dc538ac600e9c568f7ccc0abea79a0614cc06938b9fd83e3262d",
-      "src_commit": "1fb7c9979e868c00cb5bc2268e3814a6dc4abb98",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
-    },
-    "Using_Zcash/DEX.md": {
-      "src": "sha256:7b4f2913bec4611d782fe369ce64287a97d2961882741d04d38b6931a6e531d1",
-      "src_commit": "68450941240e759b6bf6dd82c0a7f9da5f948e43",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
-    },
-    "guides/Zenith_Installation.md": {
-      "src": "sha256:b8ce5a333e1bbeb218af13f80941b366a0bee4172f8be2235d4591d7257586c0",
-      "src_commit": "fd0376b581bd0ee289bbb635db12a73197ace6a7",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
       "edited": false
     }
   },
