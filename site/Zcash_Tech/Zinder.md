@@ -28,7 +28,7 @@ Zinder's documentation is direct about when it is the right choice: it is strong
 
 ## How it is built
 
-Zinder is framed as a core plus plugins. The core reads the chain from a node once, builds the canonical index, and keeps that index correct as new blocks arrive (including through reorgs). Everything that talks to a wallet, explorer or other application is a plugin that reads from the same index: the lightwalletd plugin speaks `CompactTxStreamer`, the native `WalletQuery` API offers richer capabilities, and optional explorer / Cipherscan plugins serve additional surfaces. Any number of plugins can share the one index.
+Zinder is framed as a core plus plugins. The core reads the chain from a node once, builds the canonical index, and keeps that index correct as new blocks arrive (including through reorgs). Everything that talks to a wallet, explorer or other application is a plugin that reads from the same index: the lightwalletd plugin speaks `CompactTxStreamer`, the native `WalletQuery` API offers richer capabilities, and optional explorer / CipherScan plugins serve additional surfaces. Any number of plugins can share the one index.
 
 Zinder splits the work into separate processes, each with one job:
 
