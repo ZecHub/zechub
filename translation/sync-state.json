@@ -40978,7 +40978,7 @@
       "src_commit": "6ae44f812db74fd21e83fcb66ce903e0be08d52c",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Tech/What_a_Block_Explorer_Can_See.md": {
