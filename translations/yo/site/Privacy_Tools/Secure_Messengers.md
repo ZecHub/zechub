@@ -21,7 +21,7 @@ Bí dátà ṣe ń rìn kiri lórí àwọn olupin tàbí ìkànnì ayélujára,
 
 **Zcash Encrypted Memos**
 
-Àwọn àpò owó Zcash Desktop & Mobile ní ẹ̀yà ara tí a kọ́ sínú rẹ̀ tí ó ń jẹ́ kí àwọn olùlò fi àwọn ìránṣẹ́ tí a fi àmì sí pẹ̀lú àwọn ìṣòwò tí a fi ààbò ìkọ̀kọ̀ ránṣẹ́. Ìwọ̀n àkọsílẹ̀/ìránṣẹ́ lè gùn tó 512 baiti fún ìṣòwò kọ̀ọ̀kan pẹ̀lú owó ìṣòwò tí ó kéré sí 1 US senti. Nítorí ọ̀nà tí a gbà ń rí àwọn ìṣòwò ìpamọ́ àti àkókò dídínà nẹ́tíwọ́ọ̀kì náà, àwọn ìránṣẹ́ lè gba tó ìṣẹ́jú kan tàbí jù bẹ́ẹ̀ lọ láti gbà. 
+Zcash Àwọn Àpò Owó tó ṣe àtìlẹ́yìn fún Ọ̀rọ̀ Ìfiránṣẹ́ Tí a dáàbò bò jẹ́ kí àwọn olùlò so àwọn ìránṣẹ́ tí a fi Ìṣàmìpamọ́ ránṣẹ́ mọ́ Ìsanwó Tí a dáàbò bò. Àbájáde Tí a dáàbò bò kọ̀ọ̀kan ní pápá Ọ̀rọ̀ Ìfiránṣẹ́ tirẹ̀ tó tó 512 baiti; èyí kì í ṣe ìwọ̀n 512 baiti kan ṣoṣo fún gbogbo Ìṣípò Owó. Wo [Àwọn Ọ̀rọ̀ Ìfiránṣẹ́](/using-zcash/memos) fún ọ̀nà ìkọ̀wé àti àtìlẹ́yìn Àpò Owó. A ń san Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó ní ZEC, àti pé [ZIP 317](https://zips.z.cash/zip-0317) ṣàlàyé Owó Nẹ́tíwọ́ọ̀kì àṣà kan tó dá lórí bí Ìṣípò Owó ṣe díjú tó. Iye owó náà ní dọ́là Amẹ́ríkà tún máa ń yí padà pẹ̀lú ìwọ̀n pàṣípààrọ̀ ZEC, nítorí náà kò sí ìdánilójú pé Owó Nẹ́tíwọ́ọ̀kì yóò kéré sí 1 sẹ́ǹtì Amẹ́ríkà. Ṣàyẹ̀wò iye Owó Nẹ́tíwọ́ọ̀kì tí Àpò Owó fi hàn kí o tó fi ránṣẹ́. Gbígba ìránṣẹ́ sinmi lórí bí Ìṣípò Owó ṣe tàn ká, ìlànà ìmúdájú àti mímú ìsọfúnni Àpò Owó olùgbà bá tuntun; kì í ṣe ìfọ̀rọ̀wérọ̀ lẹ́sẹ̀kẹsẹ̀.
 
 Gbìyànjú rẹ̀: https://z.cash/wallets 
 

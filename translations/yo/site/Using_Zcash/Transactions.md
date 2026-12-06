@@ -1,28 +1,28 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Transactions.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ìwé"/>
 </a>
 
 
-# Awọn iṣowo
+# Ìṣípò Owó
 
-ZEC jẹ́ ohun ìní oní-nọ́ńbà tí a ń lò fún ìsanwó, tí ó ní àwọn ẹ̀yà ìpamọ́ tó lágbára tí ó mú kí ó yẹ fún onírúurú ìṣòwò bíi sísanwó fún àwọn ọ̀rẹ́, ṣíṣe àwọn ohun tí a ń rà, tàbí fífi owó ṣètọrẹ. Láti mú kí ìpamọ́ àti ààbò pọ̀ sí i, ó ṣe pàtàkì láti mọ bí onírúurú ìṣòwò ṣe ń ṣiṣẹ́ láàárín Zcash.
+ZEC jẹ́ dúkìá oní-nọ́ńbà tí a ń lò káàkiri fún ìsanwó, ó sì ní àwọn ẹ̀yà àṣírí tó lágbára tó mú kó yẹ fún onírúurú ìṣípò owó bíi fífi owó ránṣẹ́ sí àwọn ọ̀rẹ́, ríra nǹkan, tàbí fífi ẹ̀bùn ṣètọrẹ. Láti mú àṣírí àti ààbò pọ̀ sí i, ó ṣe pàtàkì láti lóye bí onírúurú irú ìṣípò owó ṣe ń ṣiṣẹ́ nínú Zcash.
 
-## TL;DR
+## Ní ṣókí
 
-- Zcash ṣe atilẹyin fun iru iṣowo meji: **aabo**, eyiti o tọju awọn alaye ni ikọkọ, ati **ṣiyemeji**, eyiti o ṣe igbasilẹ wọn ni gbangba.
-- Àwọn àdírẹ́sì tí a dáàbò bo bẹ̀rẹ̀ pẹ̀lú `u` or `z`Àwọn àdírẹ́sì tí ó ṣe kedere bẹ̀rẹ̀ pẹ̀lú `t` kí o sì máa hùwà bí àdírẹ́sì Bitcoin.
-- Yíyàn rẹ ni lórí gbogbo ìsanwó. Ìpamọ́ ni àṣàyàn tí Zcash fún ọ, kì í ṣe ètò tí ẹlòmíràn yóò pinnu fún ọ.
-- Fífà kúrò nínú pàṣípààrọ̀ ni ibi tí àwọn ènìyàn ti ń pàdánù ìpamọ́. Tí pàṣípààrọ̀ náà bá ń ṣètìlẹ́yìn fún yíyọ owó tí ó hàn gbangba nìkan, dáàbò bo owó náà fúnra rẹ nígbà tí wọ́n bá dé.
-- Awọn idiyele tẹle [ZIP 317](https://zips.z.cash/zip-0317) àti pé ó ń pọ̀ sí i pẹ̀lú ìwọ̀n ìṣòwò náà. Àwọn àpò ìfowópamọ́ tí wọ́n ṣì ń fi owó àlàfo àtijọ́ ránṣẹ́ lè mú kí ìṣòwò wọn pẹ́.
-- Pupọ julọ awọn iṣowo Zcash ni opin ipari labẹ [ZIP 203](https://zips.z.cash/zip-0203)Tí ìṣòwò kan bá parí kí a tó mú un jáde, kò lè jẹ́rìí sí i lẹ́yìn tí ó bá ti parí, ó sì lè nílò láti tún fi ránṣẹ́.
+- Zcash ń ṣe àtìlẹ́yìn fún irú ìṣípò owó 2: **Tí a dáàbò bò**, tó ń pa àwọn àlàyé mọ́ ní àṣírí, àti **Gbangba**, tó ń kọ wọ́n sílẹ̀ ní gbangba.
+- Àwọn àdírẹ́sì tí a dáàbò bò máa ń bẹ̀rẹ̀ pẹ̀lú `u` tàbí `z`. Àwọn àdírẹ́sì Gbangba máa ń bẹ̀rẹ̀ pẹ̀lú `t`, wọ́n sì ń ṣiṣẹ́ bíi àdírẹ́sì Bitcoin.
+- Ìwọ ni yóò yan lórí gbogbo ìsanwó. Àṣírí jẹ́ àṣàyàn tí Zcash fún ọ, kì í ṣe ètò tí ẹlòmíràn pinnu fún ọ.
+- Yíyọ owó kúrò ní Pẹpẹ Pàṣípààrọ̀ ni ibi tí àwọn ènìyàn ti sábà máa ń pàdánù àṣírí jù lọ. Tí Pẹpẹ Pàṣípààrọ̀ náà bá ń ṣe àtìlẹ́yìn fún yíyọ owó Gbangba nìkan, dáàbò bo owó náà fúnra rẹ lẹ́yìn tí ó bá dé.
+- Owó Nẹ́tíwọ́ọ̀kì ń tẹ̀lé [ZIP 317](https://zips.z.cash/zip-0317), ó sì ń pọ̀ sí i gẹ́gẹ́ bí ìṣípò owó ṣe tóbi tó. Àwọn Àpò Owó tí wọ́n ṣì ń fi owó ìdí kan ṣoṣo àtijọ́ ránṣẹ́ lè rí i pé ìṣípò owó wọn ń pẹ́.
+- Ọ̀pọ̀lọpọ̀ ìṣípò owó Zcash ní gíga ìparí tó kéré sí [ZIP 203](https://zips.z.cash/zip-0203). Tí ìṣípò owó bá parí kí a tó ṣe mining rẹ̀, kò lè fìdí múlẹ̀ lẹ́yìn gíga ìparí yẹn, ó sì lè nílò láti tún ránṣẹ́.
 
-## Awọn Iṣowo Ti a Daabo Bo
+## Àwọn Ìṣípò Owó Tí A Dáàbò Bò
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/bZM3o_eIovU"
-    title="Zcash Explained: Zcash Shielded Transactions"
+    title="Zcash Àlàyé: Àwọn Ìṣípò Owó Tí Zcash Dáàbò Bò"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -31,157 +31,193 @@ ZEC jẹ́ ohun ìní oní-nọ́ńbà tí a ń lò fún ìsanwó, tí ó ní à
 
 ---
 
-Àwọn ìṣòwò ààbò máa ń wáyé nígbà tí o bá gbé ZEC sínú àpò ààbò rẹ. Àdírẹ́sì àpò ààbò rẹ bẹ̀rẹ̀ pẹ̀lú `u` or `z`Nígbà tí o bá ń fi àwọn ìṣòwò tí a dáàbò bo ránṣẹ́, ìwọ àti àwọn ènìyàn tí o bá ń bá ṣe ìṣòwò le pa ìpamọ́ mọ́ tí kò ṣeé ṣe lórí àwọn nẹ́tíwọ́ọ̀kì ìsanwó gbogbogbòò.
+Àwọn ìṣípò owó tí a dáàbò bò máa ń ṣẹlẹ̀ nígbà tí o bá kó ZEC sínú àpò owó rẹ tí a dáàbò bò. Àdírẹ́sì àpò owó rẹ tí a dáàbò bò máa ń bẹ̀rẹ̀ pẹ̀lú `u` tàbí `z`. Nígbà tí o bá ń fi àwọn ìṣípò owó tí a dáàbò bò ránṣẹ́, ìwọ àti àwọn ènìyàn tí o bá ń ṣòwò pẹ̀lú lè pa àṣírí mọ́ dé ìwọ̀n tí kò ṣeé ṣe lórí àwọn nẹ́tíwọ́ọ̀kì ìsanwó tí gbogbo nǹkan ti hàn gbangba láti ìbẹ̀rẹ̀.
 
-Fífi ìṣòwò ààbò ránṣẹ́ rọrùn jùlọ nígbà tí o bá lo àpò owó tí ó ń ṣe àtìlẹ́yìn fún nẹ́tíwọ́ọ̀kì Zcash lọ́wọ́lọ́wọ́ àti àwọn adágún tí a fi ààbò pamọ́ lọ́wọ́lọ́wọ́. Kí o tó gbẹ́kẹ̀lé àpò owó fún ìpamọ́, ṣàyẹ̀wò bóyá ó ń ṣe àtìlẹ́yìn fún fífiránṣẹ́ ààbò, gbígbà ààbò, àti adágún tí o fẹ́ lò. Nígbà tí o bá ń yọ ZEC kúrò nínú pàṣípààrọ̀ kan, ṣàyẹ̀wò bóyá pàṣípààrọ̀ náà ń ṣe àtìlẹ́yìn fún yíyọ owó ààbò tàbí yíyọ owó gbangba. Tí ó bá ṣe àtìlẹ́yìn fún yíyọ owó gbangba nìkan, gbé owó náà sínú àpò owó tí a fi ààbò pamọ́ lẹ́yìn tí wọ́n bá dé.
+Ó rọrùn jù láti fi ìṣípò owó tí a dáàbò bò ránṣẹ́ nígbà tí o bá lo àpò owó tó ń ṣe àtìlẹ́yìn fún nẹ́tíwọ́ọ̀kì Zcash tó wà lọ́wọ́lọ́wọ́ àti àwọn Púùlù tí a dáàbò bò tó wà lọ́wọ́lọ́wọ́. Kí o tó gbẹ́kẹ̀ lé àpò owó kan fún àṣírí, ṣàyẹ̀wò bóyá ó ń ṣe àtìlẹ́yìn fún fífi owó tí a dáàbò bò ránṣẹ́, gbígba owó tí a dáàbò bò, àti Púùlù tí o fẹ́ lò. Nígbà tí o bá ń yọ ZEC kúrò ní Pẹpẹ Pàṣípààrọ̀ kan, ṣàyẹ̀wò bóyá Pẹpẹ Pàṣípààrọ̀ náà ń ṣe àtìlẹ́yìn fún yíyọ owó tí a dáàbò bò tàbí Gbangba. Tí ó bá ń ṣe àtìlẹ́yìn fún yíyọ owó Gbangba nìkan, kó owó náà sínú àpò owó tó lè dáàbò bo owó lẹ́yìn tí ó bá dé.
 
-Lílo àwọn ìṣòwò tí a dáàbò bo láti fi ránṣẹ́ àti gba owó ni ọ̀nà tí ó dára jùlọ láti pa ìpamọ́ mọ́ àti láti dín ewu jíjáde dátà ìsanwó kù.
+Lílo àwọn ìṣípò owó tí a dáàbò bò láti fi ránṣẹ́ àti gba owó ni ọ̀nà tó dára jù láti pa àṣírí mọ́ àti láti dín ewu jíjáde dátà ìsanwó kù.
 
-## Awọn Iṣowo Ti o han gbangba
+## Àwọn Ìṣípò Owó Gbangba
 
-Àwọn ìṣòwò tí ó hàn gbangba ń ṣiṣẹ́ bákan náà pẹ̀lú àwọn ìṣòwò Bitcoin. Àwọn àlàyé ìṣòwò náà hàn gbangba lórí blockchain, títí kan àwọn àdírẹ́sì tí ó hàn gbangba àti àwọn iye tí ó hàn gbangba. Àwọn ìṣòwò tí ó hàn gbangba gbọ́dọ̀ yẹra fún nígbà tí ìpamọ́ bá jẹ́ pàtàkì.
+Àwọn ìṣípò owó Gbangba ń ṣiṣẹ́ bí àwọn ìṣípò owó Bitcoin. Àwọn àlàyé ìṣípò owó hàn gbangba lórí blockchain, títí kan àwọn àdírẹ́sì Gbangba àti iye owó Gbangba. Ó yẹ kí a yẹra fún àwọn ìṣípò owó Gbangba nígbà tí àṣírí bá ṣe pàtàkì.
 
-Àwọn àdírẹ́sì tí ó hàn gbangba ṣì wúlò ní àwọn ipò kan, pàápàá jùlọ nígbà tí pàṣípààrọ̀ tàbí iṣẹ́ kan kò bá ṣe àtìlẹ́yìn fún àwọn àdírẹ́sì tí a dáàbò bò. Tí o bá gba ZEC sí àdírẹ́sì tí ó hàn gbangba, ronú nípa dídáàbòbò rẹ̀ kí o tó ṣe ìsanwó lẹ́yìn náà.
+Àwọn àdírẹ́sì Gbangba ṣì wúlò ní àwọn ipò kan, pàápàá jù lọ nígbà tí Pẹpẹ Pàṣípààrọ̀ tàbí iṣẹ́ kan kò bá ṣe àtìlẹ́yìn fún àwọn àdírẹ́sì tí a dáàbò bò. Tí o bá gba ZEC sí àdírẹ́sì Gbangba, ronú láti dáàbò bo ó kí o tó ṣe àwọn ìsanwó míì.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/R-krX1UpsIg"
-    title="Learn Zcash shielded wallets!"
+    title="Kọ́ nípa àwọn àpò owó tí Zcash dáàbò bò!"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-## Ọ̀nà Tó Rọrùn Láti Fọ́ Àwòrán Rẹ̀
+## Ọ̀nà Rọrùn Láti Fojú inú Wo Ó
 
-Ìṣòwò tí ó ṣe kedere jẹ́ káàdì ìfìwéránṣẹ́. Ẹni tí ó ń fi ránṣẹ́ sí wa yóò fi ránṣẹ́, ṣùgbọ́n ẹnikẹ́ni tí ó bá ṣe é ní ọ̀nà lè ka ìránṣẹ́ náà, kí ó wo ẹni tí ó fi ránṣẹ́, kí ó sì mọ ẹni tí ó gbà á.
+Ìṣípò owó Gbangba dà bí káàdì ìfìwéránṣẹ́. Olùfìwéránṣẹ́ máa ń fi í dé, ṣùgbọ́n ẹnikẹ́ni tó bá fọwọ́ kan án ní ọ̀nà lè ka ìfiránṣẹ́ náà, rí ẹni tó fi ránṣẹ́ àti ẹni tó gbà á.
 
-Ìṣòwò tí a fi ààbò pamọ́ jẹ́ àpò ìwé tí a fi èdìdì dì. Ilé iṣẹ́ ìfìwéránṣẹ́ ṣì ń jẹ́rìí sí i pé lẹ́tà gidi tí ó ní owó ìfìwéránṣẹ́ gidi kan ń kọjá nínú ètò náà, kò sì sí ẹni tí ó lè ṣe àfọwọ́kọ tàbí fi lẹ́tà kan náà ránṣẹ́ nígbà méjì. Ohun tí àpò ìwé náà wà nínú rẹ̀ dúró láàrín olùránṣẹ́ àti olùgbà.
+Ìṣípò owó tí a dáàbò bò dà bí àpò ìwé tí a fi èdìdì dì. Iṣẹ́ ìfìwéránṣẹ́ ṣì ń jẹ́rìí pé lẹ́tà gidi kan tí a san owó ìfìwéránṣẹ́ gidi fún ti gba ọ̀nà rẹ̀ kọjá ètò náà, kò sì sí ẹni tó lè ṣe èké kan tàbí fi lẹ́tà kan náà ránṣẹ́ lẹ́ẹ̀mejì. Ohun tó wà nínú àpò ìwé náà máa ń wà láàárín olùránṣẹ́ àti olùgbà.
 
-Apá pàtàkì ni pé Zcash yóò jẹ́ kí o yan èyí tí o fẹ́ fi ránṣẹ́, ìsanwó nípasẹ̀ ìsanwó.
+Ohun pàtàkì ni pé Zcash jẹ́ kí o pinnu èyí tó yẹ kí o fi ránṣẹ́, ìsanwó kọ̀ọ̀kan lọ́tọ̀ọ̀tọ̀.
 
-## Awọn Owo Zcash
+## Owó Nẹ́tíwọ́ọ̀kì Zcash
 
-Zcash kò lo àwọn ẹ̀rọ gáàsì bíi Ethereum. A máa ń san owó ìṣòwò Zcash ní ZEC, tí a sábà máa ń wọn ní **zatoshis**. ZEC kan dọ́gba pẹ̀lú 100,000,000 zatoshis.
+Jẹ́ kí àpò owó rẹ ṣe ìṣirò owó Nẹ́tíwọ́ọ̀kì, kí o sì ṣàyẹ̀wò rẹ̀ kí o tó fi ránṣẹ́. A máa ń san Owó Nẹ́tíwọ́ọ̀kì ní ZEC: **1 ZEC = 100,000,000 zatoshis**. Owó Nẹ́tíwọ́ọ̀kì ní dọ́là Amẹ́ríkà tún sinmi lórí oṣùwọ̀n pàṣípààrọ̀ ZEC.
 
-[ZIP 317](https://zips.z.cash/zip-0317) Ó ṣàlàyé ọ̀nà ìnáwó ìbílẹ̀ kan tí ó ń wọ̀n pẹ̀lú ìṣòro ìṣòwò. Dípò gbogbo ìṣòwò tí ó ń lo owó 1,000-zatoshi àtijọ́, owó ìbílẹ̀ náà dá lórí "àwọn ìṣe ọgbọ́n" bíi àwọn ohun tí a fi sínú, àwọn àbájáde, àti àwọn ìṣe tí a dáàbò bò. Àwọn ìṣòwò tí ó rọrùn sábà máa ń bẹ̀rẹ̀ ní nǹkan bí 10,000 zatoshis, tàbí 0.0001 ZEC, àti àwọn ìṣòwò tí ó díjú síi lè nílò púpọ̀ sí i.
+### Ìdí tí àwọn ìsanwó 2 fi lè ní Owó Nẹ́tíwọ́ọ̀kì tó yàtọ̀
 
-Nínú ọ̀pọ̀lọpọ̀ àwọn àpò owó tí a ń lò lọ́wọ́lọ́wọ́, àwọn olùlò kò gbọdọ̀ ṣírò owó ZIP 317 pẹ̀lú ọwọ́. Àpò owó náà yẹ kí ó yan owó tí ó yẹ láìfọwọ́sí. Tí àpò owó bá ṣì ń lo owó tí a fi pamọ́ tẹ́lẹ̀ tàbí tí ó jẹ́ kí o ṣètò owó tí ó kéré sí owó ZIP 317, ìṣòwò náà lè pẹ́, kí ó dín ìforúkọsílẹ̀ rẹ̀ kù, kí ó dín àwọn nódù kù, tàbí kí ó kùnà láti fi ránṣẹ́ lọ́nà tí ó ṣeé gbẹ́kẹ̀lé.
+[ZIP 317](https://zips.z.cash/zip-0317#fee-calculation) ń ṣe ìṣirò Owó Nẹ́tíwọ́ọ̀kì àṣà láti inú **àwọn ìṣe òye**, dípò ìpín ogorun kan lára iye tí a fi ránṣẹ́:
 
-## Ṣíṣe àtúnṣe sí àwọn ìṣòwò tí ó dí
+```text
+fee in zatoshis = marginal fee × max(2, logical actions)
+```
 
-Iṣòwò Zcash kì í ṣe ìparí nítorí pé ó hàn nínú àpò owó rẹ nìkan. Ó di ìparí fún lílò lápapọ̀ lẹ́yìn tí a bá ti yọ́ ọ sínú bulọ́ọ̀kì kan tí ó sì gba ìjẹ́rìí tó tó fún ipò rẹ. Àwọn pàṣípààrọ̀ àti iṣẹ́ lè nílò ìjẹ́rìí tó pọ̀ ju àpò owó tí a fi hàn láìsí àyípadà lọ.
+Àwọn ìṣe òye ń díwọ̀n àwọn èròjà ìṣípò owó. Fún àpẹẹrẹ, ìṣípò owó Orchard nìkan máa ń lo iye àwọn ìṣe Orchard rẹ̀; ìṣípò owó Sapling nìkan máa ń lo èyí tó pọ̀ jù láàárín iye àwọn ìṣe ìnáwó àti ti àbájáde. A máa ń so àwọn àfikún láti inú àwọn Púùlù ọ̀tọ̀ọ̀tọ̀ pọ̀. Àwọn èròjà Gbangba máa ń lo ìṣirò tó dá lórí ìwọ̀n. Wo ZIP 317 fún àgbékalẹ̀ ìṣirò pípé, títí kan Ironwood àti Sprout àtijọ́.
 
-Lo igi ipinnu yii ṣaaju ki o to tun fi ranṣẹ:
+Nítorí náà, lílo ọ̀pọ̀ Ẹyọ-owó kéékèèké tí a gbà tàbí lílo ọ̀pọ̀ Púùlù lè ná ju ìsanwó tó rọrùn lọ tó ní iye kan náà. Iye àwọn olùgbà nìkan kò tó láti ṣe ìṣirò Owó Nẹ́tíwọ́ọ̀kì: owó ìyípadà àti àfikún ìwọ̀n tún ṣe pàtàkì.
 
-1. **Ṣé àpò owó rẹ fi àmì ìdánimọ̀ ìṣòwò hàn?**
-   - Tí kò bá rí bẹ́ẹ̀, àpò náà lè má tíì ṣẹ̀dá tàbí gbé ìdúnàádúrà náà jáde. Ṣàyẹ̀wò ipò ìṣọ̀kan, ìsopọ̀ ìkànnì ayélujára, ẹ̀yà àpò náà, àti èyíkéyìí ìránṣẹ́ àṣìṣe àpò náà.
-   - Tí ó bá jẹ́ bẹ́ẹ̀ni, daakọ ID ìṣòwò náà kí o sì tẹ̀síwájú.
-2. **Ṣé ìṣòwò náà jẹ́rìí sí ní ìpele kan?**
-   - Tí ó bá jẹ́ bẹ́ẹ̀ni, dúró de iye àwọn ìjẹ́rìí tí àpò owó rẹ, pàṣípààrọ̀ rẹ, oníṣòwò rẹ, tàbí iṣẹ́ rẹ nílò.
+Àwọn àpẹẹrẹ wọ̀nyí bẹ̀rẹ̀ pẹ̀lú iye àwọn ìṣe òye tí a ti ṣírò tẹ́lẹ̀:
+
+| Àwọn ìṣe òye | Ní 5,000 zatoshis fún ìṣe kọ̀ọ̀kan | Ní 1,000 zatoshis fún ìṣe kọ̀ọ̀kan |
+| --- | --- | --- |
+| 2 | 10,000 zatoshis / 0.0001 ZEC | 2,000 zatoshis / 0.00002 ZEC |
+| 3 | 15,000 zatoshis / 0.00015 ZEC | 3,000 zatoshis / 0.00003 ZEC |
+| 10 | 50,000 zatoshis / 0.0005 ZEC | 10,000 zatoshis / 0.0001 ZEC |
+
+### Owó Nẹ́tíwọ́ọ̀kì àfikún wo ni ó kan
+
+**A ṣàyẹ̀wò rẹ̀ ní 11 Oṣù Kọkànlá 2026:** ZIP 317 ṣe àkójọ àtúnṣe 2 àti [ZIP 2009](https://zips.z.cash/zip-2009) gẹ́gẹ́ bí ohun tí a dábàá. Ṣáájú àtúnṣe 2, Owó Nẹ́tíwọ́ọ̀kì àfikún jẹ́ 5,000 zatoshis. Àtúnṣe 2 sọ pé kí ó jẹ́ 1,000, èyí tó mú kí iye tó kéré jù jẹ́ zatoshi 2,000 dípò 10,000.
+
+Àbá náà sọ gíga Mainnet **3,590,000**, tí a retí ní àyíká 19 Oṣù Kọkànlá 2026, àti gíga Testnet **4,465,026**. Ìṣírò ọjọ́ kàlẹ́ńdà kì í ṣe ohun tó ń pinnu ìmúṣiṣẹ́. Fún àwọn àpò owó, gíga tó ṣe pàtàkì ni ti Búlọ́ọ̀kù tí a retí pé a óò ṣe mining ìṣípò owó náà sínú rẹ̀; àwọn nódù máa ń lo gíga Búlọ́ọ̀kù tó tẹ̀lé. Ṣàyẹ̀wò àwọn ìlànà tó wà ní ìjápọ̀ àti ìtọ́sọ́nà ìtúsílẹ̀ àpò owó rẹ bí ìfọwọ́sí ṣe ń yí padà.
+
+Má ṣe fi ọwọ́ mú owó tó kéré jù náà ṣiṣẹ́ nítorí pé àbá tàbí ìtúsílẹ̀ sọ̀fítíwè mẹ́nu kàn án. ZIP 2009 béèrè pé kí àwọn nódù gbé ìlànà ìfìwéránṣẹ́ tuntun jáde kí àwọn àpò owó tó gba owó Nẹ́tíwọ́ọ̀kì náà; àwọn nódù tó ń lo àwọn pàrámítà àtijọ́ lè kọ̀ láti fi ìṣípò owó tó ní Owó Nẹ́tíwọ́ọ̀kì kékeré náà ránṣẹ́. Testnet àti Mainnet tún ní àwọn gíga ìmúṣiṣẹ́ ọ̀tọ̀ọ̀tọ̀.
+
+### Tí ìṣírò bá dà bíi pé kò tọ́
+
+Ṣàyẹ̀wò pé àpò owó rẹ ti wà lọ́wọ́lọ́wọ́ àti pé ó ti ṣiṣẹ́ ìmúṣiṣẹ́pọ̀. Ṣe àfiwé Owó Nẹ́tíwọ́ọ̀kì rẹ̀ pẹ̀lú owó tí iṣẹ́ ìfìwéránṣẹ́ ń gba fún yíyọ owó, lọ́tọ̀ọ̀tọ̀: àfojúsùn owó iṣẹ́ kì í ṣe àgbékalẹ̀ ìṣirò ZIP 317. Fún ìsanwó tó ń dúró de ìmúdájú, tẹ̀lé [àwọn ìgbésẹ̀ ìtọ́jú ìṣòro ní ìsàlẹ̀](#troubleshooting-stuck-transactions) kí o tó tún ránṣẹ́.
+
+ZIP 317 jẹ́ ìlànà àpò owó àti nódù, kì í ṣe òfin Ìfohùnṣọ̀kan tó béèrè owó pàtó yìí. Sísan Owó Nẹ́tíwọ́ọ̀kì àṣà máa ń mú kí ó túbọ̀ bá ìfìwéránṣẹ́ mu; kò ṣèlérí àkókò ìmúdájú.
+
+## Bí A Ṣe Lè Tọ́jú Àwọn Ìṣípò Owó Tí Ó Di
+
+Ìṣípò owó Zcash kò tíì jẹ́ ìkẹyìn nítorí pé ó hàn nínú àpò owó rẹ. Ó máa ń jẹ́ ìkẹyìn fún lílò déédéé lẹ́yìn tí a bá ti ṣe mining rẹ̀ sínú Búlọ́ọ̀kù kan, tí ó sì ti gba àwọn ìmúdájú tó tó fún ipò rẹ. Àwọn Pẹpẹ Pàṣípààrọ̀ àti iṣẹ́ lè béèrè ìmúdájú púpọ̀ ju èyí tí àpò owó bá ń fi hàn lọ́ṣetẹ̀.
+
+Ìparí jẹ́ **gíga Búlọ́ọ̀kù**, kì í ṣe ìkànsí àkókò tó dúró. Fún ìsanwó déédéé tí gíga ìparí rẹ̀ kì í ṣe 0, gíga yẹn ni Búlọ́ọ̀kù ìkẹyìn tí a lè ṣe mining rẹ̀ sínú. Fún àpẹẹrẹ, a lè fi ìsanwó tó parí ní gíga 3539 sínú Búlọ́ọ̀kù 3539; Búlọ́ọ̀kù 3540 ti pẹ́ jù. Gíga ìparí 0 túmọ̀ sí pé kò sí ìparí fún ìsanwó déédéé. Wo [ZIP 203](https://zips.z.cash/zip-0203).
+
+Àwọn àkókò àfọwọ́ṣe kì í ṣe àkókò ìkẹyìn fún gbogbo ènìyàn. ZIP 203 sọ pé kí ó jẹ́ Búlọ́ọ̀kù 40 lẹ́yìn Blossom, tó tó ìṣẹ́jú 50 ní àfojúsùn àárín Búlọ́ọ̀kù ìṣẹ́jú-àáyá 75. Láti ìgbà tí NU7 ti bẹ̀rẹ̀ sí í ṣiṣẹ́ ní Oṣù Kọkànlá 6, 2026 (Búlọ́ọ̀kù 3,543,405), àfojúsùn àárín Búlọ́ọ̀kù jẹ́ ìṣẹ́jú-àáyá 25, ZIP 218 sì dámọ̀ràn àfọwọ́ṣe Búlọ́ọ̀kù 120, èyí tó ṣì tó ìṣẹ́jú 50 ní àfojúsùn ([ZIP 218](https://zips.z.cash/zip-0218)). Ètò àpò owó àti ọ̀nà ìmúṣẹ̀ lè yàtọ̀, àárín àkókò gidi láàárín àwọn Búlọ́ọ̀kù sì lè yí padà. Ṣàyẹ̀wò gíga ìparí ìṣípò owó pàtó dípò kí o lo àkókò láti pinnu ìgbà tí o tún máa ránṣẹ́.
+
+Ìparí kò yí ìsanwó tí a ti ṣe mining rẹ̀ padà, bẹ́ẹ̀ ni kò dá ìṣípò owó ìsanpadà sílẹ̀. Tí ìṣípò owó àkọ́kọ́ bá parí láìjẹ́ pé a ṣe mining rẹ̀, kò parí ìsanwó on-chain rí. Àpò owó rẹ lè nílò láti ṣe ìmúṣiṣẹ́pọ̀ kí ó tó tún fi owó tó so mọ́ ọn hàn pé a lè ná.
+
+Lo àwòrán ìpinnu yìí kí o tó tún ránṣẹ́:
+
+1. **Ṣé àpò owó rẹ ń fi ID ìṣípò owó kan hàn?**
+   - Tí kò bá rí bẹ́ẹ̀, ó lè jẹ́ pé àpò owó náà kò tíì dá ìṣípò owó náà sílẹ̀ tàbí tán ká a síta. Ṣàyẹ̀wò ipò ìmúṣiṣẹ́pọ̀, ìsopọ̀ Íńtánẹ́ẹ̀tì, ẹ̀dà àpò owó, àti ìfiránṣẹ́ àṣìṣe èyíkéyìí.
+   - Tí ó bá rí bẹ́ẹ̀, ṣe àdàkọ ID ìṣípò owó náà kí o sì tẹ̀síwájú.
+2. **Ṣé ìṣípò owó náà ti fìdí múlẹ̀ nínú Búlọ́ọ̀kù kan?**
+   - Tí ó bá rí bẹ́ẹ̀, dúró de iye ìmúdájú tí àpò owó, Pẹpẹ Pàṣípààrọ̀, oníṣòwò, tàbí iṣẹ́ rẹ béèrè.
    - Tí kò bá rí bẹ́ẹ̀, tẹ̀síwájú.
-3. **Ṣé ìṣòwò náà ti dé òpin rẹ̀?**
-   - Tí kò bá rí bẹ́ẹ̀, má ṣe fi owó náà ránṣẹ́ pẹ̀lú ọwọ́. Ìṣòwò àkọ́kọ́ náà lè jẹ́rìí sí i.
-   - Tí ó bá jẹ́ bẹ́ẹ̀ni, a kò le ṣe ìwakùsà náà lẹ́yìn tí ó bá ti parí. Àpò owó rẹ lè sàmì sí i pé ó ti parí tàbí ó ti kùnà, o sì lè nílò láti ṣẹ̀dá ìṣòwò tuntun kan.
-4. **Ṣé ìṣòwò náà ń farahàn lórí olupin kan tàbí olùṣàwárí ṣùgbọ́n kìí ṣe òmíràn?**
-   - Wo èyí gẹ́gẹ́ bí ìṣòro rírí nẹ́tíwọ́ọ̀kì, kìí ṣe ẹ̀rí pé ìṣòwò náà kùnà. Oríṣiríṣi nódù lè ní oríṣiríṣi ìran memberpool.
-   - Dúró, tún àpò owó rẹ ṣe, tàbí kí o yípadà sí olupin mìíràn tí a gbẹ́kẹ̀lé tí àpò owó rẹ bá gbà bẹ́ẹ̀.
-5. **Ṣé ìṣòwò náà parẹ́ lẹ́yìn tí a ti fi hàn pé a ti jẹ́rìí rẹ̀?**
-   - Atunṣe pq kukuru kan le yọ iṣowo kuro ninu pq ti o dara julọ fun igba diẹ.
-   - Dúró fún àwọn bulọọki míràn. Tí ìṣòwò náà bá padà, tẹ̀síwájú láti dúró de àwọn ìjẹ́rìí. Tí kò bá padà dé tí ó sì parí lẹ́yìn náà, ṣẹ̀dá ìṣòwò tuntun kan.
-6. **Ṣé àpò owó náà ń béèrè pé kí o tún fi ránṣẹ́?**
-   - Tẹ̀lé ìtọ́sọ́nà lọ́wọ́lọ́wọ́ ti àpò owó náà lẹ́yìn tí o bá ti ṣàyẹ̀wò pé ìṣòwò tí ó ti kọjá ti parí, ó ti kùnà, tàbí kò wúlò mọ́.
-   - Tí o bá ní iyèméjì, béèrè ìrànlọ́wọ́ kí o tó tún fi ránṣẹ́.
+3. **Ǹjẹ́ ìṣípò owó tí a kò tíì ṣe mining rẹ̀ ti kọjá gíga ìparí rẹ̀ tí kì í ṣe 0?**
+   - Tí kò bá rí bẹ́ẹ̀, má ṣe tún ìsanwó kan náà ránṣẹ́ pẹ̀lú ọwọ́ síbẹ̀. Ó ṣì ṣeé ṣe kí ìṣípò owó àkọ́kọ́ fìdí múlẹ̀.
+   - Tí ó bá rí bẹ́ẹ̀, jẹ́ kí àpò owó ṣe ìmúṣiṣẹ́pọ̀, kí o sì fìdí rẹ̀ múlẹ̀ pé a kò ṣe mining ìṣípò owó àkọ́kọ́ náà ní gíga yẹn tàbí ṣáájú rẹ̀. Lẹ́yìn náà, tẹ̀lé ìtọ́sọ́nà àpò owó fún ṣíṣẹ̀dá ìṣípò owó àrọ́pò bí ó bá yẹ.
+4. **Ǹjẹ́ ìṣípò owó náà hàn lórí server kan tàbí olùwádìí Búlọ́ọ̀kù kan ṣùgbọ́n kò hàn lórí òmíràn?**
+   - Ka èyí sí ìṣòro hànṣí ojú nẹ́tíwọ́ọ̀kì, kì í ṣe ẹ̀rí pé ìṣípò owó náà kùnà. Àwọn nódù ọ̀tọ̀ọ̀tọ̀ lè ní àwọn àwòye mempool tó yàtọ̀.
+   - Dúró, tún ṣe ìmúṣiṣẹ́pọ̀ àpò owó rẹ, tàbí yí padà sí server míì tí o gbẹ́kẹ̀ lé tí àpò owó rẹ bá ń ṣe àtìlẹ́yìn fún ìyẹn.
+5. **Ǹjẹ́ ìṣípò owó náà pòórá lẹ́yìn tó ti hàn pé ó fìdí múlẹ̀?**
+   - Àtúnṣètò chain kúkúrú lè mú ìṣípò owó kúrò nínú chain tó dára jù fún ìgbà díẹ̀.
+   - Dúró de àwọn Búlọ́ọ̀kù míì. Tí ìṣípò owó náà bá tún farahàn, tẹ̀síwájú dúró de ìmúdájú. Tí kò bá tún farahàn, tí ó sì parí lẹ́yìn náà, dá ìṣípò owó tuntun sílẹ̀.
+6. **Ǹjẹ́ àpò owó náà ń sọ fún ọ pé kí o tún ránṣẹ́?**
+   - Tẹ̀lé ìtọ́sọ́nà àpò owó tó wà lọ́wọ́lọ́wọ́ kìkì lẹ́yìn tí o bá ṣàyẹ̀wò pé ìṣípò owó tó ṣáájú ti parí, kùnà, tàbí kò bófin mu mọ́.
+   - Tí o kò bá dájú, béèrè lọ́wọ́ ẹgbẹ́ ìrànlọ́wọ́ kí o tó tún ránṣẹ́.
 
-## Ó ń dúró dè é, ó ti parí, ó ti jáde, ó sì ti tún ṣe àtúntò
+## Ohun Tí Ìṣípò Owó Ṣì Ń Dúró De, Tí Ó Parí, Tí A Sọ Dànù, àti Tí A Ṣètò Chain Tún
 
-- **Nduro** tumọ si pe a ti ṣẹda iṣowo naa tabi ti a ti gbe jade ṣugbọn a ko tii wakọ sinu bulọọki kan.
-- **Píparí** túmọ̀ sí wípé gíga ìparí ìṣòwò náà ti kọjá. Lábẹ́ ZIP 203, a kò le wa ìṣòwò tí ó ní gíga ìparí lẹ́yìn gíga yẹn.
-- **Ti a ti fi silẹ** tumọ si pe ọkan tabi diẹ sii awọn nodule ko ni pa iṣowo naa mọ ninu mempool wọn. Eyi le ṣẹlẹ nitori opin, awọn idiyele kekere, eto imulo mempool, ihuwasi atunbere, tabi awọn iyatọ relay.
-- **Ti a ti tunto** tumọ si bulọọki kan ti o ni idunadura naa tẹlẹ ko si lara ẹwọn ti o dara julọ mọ. A le tun wa iṣowo naa nigbamii, tabi o le pada si ipo ti o n duro de ti o ba tun wulo.
+- **Ń dúró de** túmọ̀ sí pé a ti dá ìṣípò owó náà sílẹ̀ tàbí tán ká a síta, ṣùgbọ́n a kò tíì ṣe mining rẹ̀ sínú Búlọ́ọ̀kù kan.
+- **Ti parí** túmọ̀ sí pé gíga ìparí ìṣípò owó náà ti kọjá. Lábẹ́ ZIP 203, kò ṣeé ṣe láti ṣe mining ìṣípò owó kan tó ní gíga ìparí lẹ́yìn gíga yẹn.
+- **A sọ dànù** túmọ̀ sí pé nódù kan tàbí jù bẹ́ẹ̀ lọ kò tún pa ìṣípò owó náà mọ́ nínú mempool wọn. Èyí lè ṣẹlẹ̀ nítorí ìparí, Owó Nẹ́tíwọ́ọ̀kì kékeré, ìlànà mempool, bí nódù ṣe ń ṣiṣẹ́ lẹ́yìn ìbẹ̀rẹ̀ tuntun, tàbí ìyàtọ̀ ìfìwéránṣẹ́.
+- **A ṣètò chain tún** túmọ̀ sí pé Búlọ́ọ̀kù tó ní ìṣípò owó náà tẹ́lẹ̀ kò sí nínú chain tó dára jù mọ́. A lè tún ṣe mining ìṣípò owó náà lẹ́yìn náà, tàbí ó lè padà sí ipò dídúró de bí ó bá ṣì bófin mu.
 
-## Nígbà Tí Kò Yẹ Kí A Tún Fi Ránṣẹ́
+## Ìgbà Tí O Kò Yẹ Kí O Tún Ránṣẹ́
 
-Má ṣe tún fi ránṣẹ́ lẹ́sẹ̀kẹsẹ̀ nítorí pé ìṣòwò kan ń dúró dè é, ó lọ́ra, tàbí ó sọnù láti ọ̀dọ̀ olùwádìí kan. Fífiránṣẹ́ ní kùtùkùtù lè fa ìdàrúdàpọ̀, àti, ní ìbámu pẹ̀lú bí àpò owó náà ṣe ń ṣe ìsanwó tuntun, ó lè ṣe ewu láti san owó lẹ́ẹ̀mejì.
+Má ṣe tún ránṣẹ́ lẹ́sẹ̀kẹsẹ̀ nítorí pé ìṣípò owó kan ń dúró de, ń lọ díẹ̀díẹ̀, tàbí kò hàn lórí olùwádìí Búlọ́ọ̀kù kan. Títún ránṣẹ́ ní kùtùkùtù lè dá ìdàrúdàpọ̀ sílẹ̀, ó sì lè fa ewu sísan lẹ́ẹ̀mejì, ó sinmi lórí bí àpò owó ṣe dá ìsanwó tuntun náà sílẹ̀.
 
-Duro tabi gba atilẹyin akọkọ nigbati:
+Dúró tàbí gba ìrànlọ́wọ́ kọ́kọ́ nígbà tí:
 
-- Ìṣòwò náà ní ìdánimọ̀ ìṣòwò kan, kò sì tíì parí.
-- Olùpèsè kan fi hàn nígbà tí ẹlòmíràn kò fi hàn.
-- Wọ́n ṣẹ̀ṣẹ̀ gbẹ́ ẹ jáde, àmọ́ wọ́n pàdánù àwọn ìdánilójú lẹ́yìn àtúntò tó ṣeé ṣe.
-- Iṣẹ́ gbígbà kò tíì parí kíkà àwọn ìjẹ́rìí.
-- Àpò owó rẹ ṣì ń ṣiṣẹ́ pọ̀.
+- Ìṣípò owó náà ní ID ìṣípò owó, tí kò sì tíì parí.
+- Server kan ń fi í hàn, èkejì kò sì fi í hàn.
+- A ṣe mining rẹ̀ láìpẹ́ yìí, ṣùgbọ́n ó pàdánù ìmúdájú lẹ́yìn àtúnṣètò tó ṣeé ṣe.
+- Iṣẹ́ tó ń gbà owó náà kò tíì parí kíkà ìmúdájú.
+- Àpò owó rẹ ṣì ń ṣe ìmúṣiṣẹ́pọ̀.
 
-Ó sábà máa ń jẹ́ ààbò láti tún fi ránṣẹ́ lẹ́yìn tí àpò owó náà bá ti fi hàn kedere pé ìṣòwò náà ti parí tàbí ó ti kùnà, tàbí lẹ́yìn tí ìtìlẹ́yìn bá ti jẹ́rìí sí i pé ìṣòwò àkọ́kọ́ kò le jẹ́rìí sí i.
+Ó sábà máa ń dáàbò bo jù láti tún ránṣẹ́ kìkì lẹ́yìn tí àpò owó bá ti fi hàn kedere pé ìṣípò owó náà ti parí tàbí kùnà, tàbí lẹ́yìn tí ẹgbẹ́ ìrànlọ́wọ́ bá fìdí rẹ̀ múlẹ̀ pé ìṣípò owó àkọ́kọ́ kò lè fìdí múlẹ̀.
 
-## Àwọn Ṣíṣàyẹ̀wò Ààbò-Ìpamọ́
+## Àwọn Àyẹ̀wò Tó Pa Àṣírí Mọ́
 
-O le ṣayẹwo ipo iṣowo ipilẹ laisi ifihan alaye diẹ sii ju iwulo lọ:
+O lè ṣàyẹ̀wò ipò ìṣípò owó ìpìlẹ̀ láìfihàn àlàyé tó pọ̀ ju bó ṣe yẹ lọ:
 
-- Ṣàyẹ̀wò bóyá àpò owó rẹ ti ṣẹ̀pọ̀ pátápátá.
-- Ṣàyẹ̀wò bóyá àpù àpò owó náà ti di tuntun.
-- Ṣàyẹ̀wò bóyá ìṣòwò náà ní ID ìṣòwò kan.
-- Ṣàyẹ̀wò bóyá ìṣòwò náà ti jẹ́rìí sí i, ó ń dúró dè é, ó ti parí, tàbí ó kùnà.
-- Ṣàyẹ̀wò gíga bulọọki lọ́wọ́lọ́wọ́ kí o sì fi wéra pẹ̀lú gíga ìparí ìṣòwò náà tí àpò owó rẹ bá fi hàn.
-- Fún àwọn ìṣòwò tí ó ṣe kedere, olùwádìí bulọọki kan lè fi ìṣòwò gbogbogbòò, àdírẹ́sì, àwọn ìníyelórí, àti àwọn ìjẹ́rìí hàn.
-- Fún àwọn ìṣòwò tí a dáàbò bo, olùṣàwárí block kan lè fihàn pé ìṣòwò kan wà, ṣùgbọ́n kò le fi olùránṣẹ́ tí a dáàbò bo, olùgbà, iye owó, tàbí àkọsílẹ̀ ìrántí hàn.
+- Ṣàyẹ̀wò bóyá àpò owó rẹ ti parí ìmúṣiṣẹ́pọ̀.
+- Ṣàyẹ̀wò bóyá àpò ìṣàfilọ́lẹ̀ náà wà lọ́wọ́lọ́wọ́.
+- Ṣàyẹ̀wò bóyá ìṣípò owó náà ní ID ìṣípò owó.
+- Ṣàyẹ̀wò bóyá ìṣípò owó náà ti fìdí múlẹ̀, ń dúró de, ti parí, tàbí kùnà.
+- Ṣàyẹ̀wò gíga Búlọ́ọ̀kù lọ́wọ́lọ́wọ́, kí o sì fi wé gíga ìparí ìṣípò owó náà tí àpò owó rẹ bá ń fi í hàn.
+- Fún àwọn ìṣípò owó Gbangba, olùwádìí Búlọ́ọ̀kù lè fi ìṣípò owó gbogbogbòò náà, àwọn àdírẹ́sì, àwọn iye owó, àti àwọn ìmúdájú hàn.
+- Fún àwọn ìṣípò owó tí a dáàbò bò, olùwádìí Búlọ́ọ̀kù lè fi hàn pé ìṣípò owó kan wà, ṣùgbọ́n kò lè fi olùránṣẹ́, olùgbà, iye owó, tàbí àlàyé Ọ̀rọ̀ Ìfiránṣẹ́ tí a dáàbò bò hàn.
 
-## Àwọn Ohun Tí Kò Yẹ Kí A Pín Ní Gbangba
+## Ohun Tí O Kò Yẹ Kí O Pín Ní Gbangba
 
-Má ṣe fi àwọn wọ̀nyí síta ní ìfọ̀rọ̀wérọ̀ gbogbogbòò, lórí ìkànnì àwùjọ, tàbí lórí ìtọ́pinpin ìṣòro:
+Má ṣe fi àwọn nǹkan wọ̀nyí ránṣẹ́ sí ìjíròrò gbogbogbòò, ayélujára àjọṣepọ̀, tàbí ibi ìtọ́pa ọ̀ràn:
 
-- Gbólóhùn irugbin tàbí gbólóhùn ìgbàpadà
-- Kọ́kọ́rọ́ ìnáwó, kọ́kọ́rọ́ ìkọ̀kọ̀, tàbí àfikún àpò owó
+- Ọ̀rọ̀ Ìmúpadàbọ̀ tàbí ọ̀rọ̀ ìmúpadàbọ̀sípò
+- spending key, private key, tàbí àfikún àpò owó
 - Full Viewing Key
-- Àwọn àwòrán tí ó ń fi ìwọ̀nba owó hàn, àdírẹ́sì kíkún, àkọsílẹ̀, àwọn kódù QR, tàbí àwọn àlàyé àkọọ́lẹ̀ pàṣípààrọ̀
-- Àwọn ìwé ìdánimọ̀ ara ẹni tàbí àwọn àkọsílẹ̀ ìgbàpadà àkọọ́lẹ̀
+- Àwòrán ojú kọ̀ǹpútà tó fi àwọn ìwọ̀ntúnwọ̀nsì owó, àwọn àdírẹ́sì kíkún, àwọn Ọ̀rọ̀ Ìfiránṣẹ́, àwọn kóòdù QR, tàbí àlàyé àkọọ́lẹ̀ Pẹpẹ Pàṣípààrọ̀ hàn
+- Àwọn ìwé ìdánimọ̀ ara ẹni tàbí àkọsílẹ̀ ìmúpadàbọ̀ àkọọ́lẹ̀
 
-Nọ́mbà ìdánimọ̀ ìṣòwò kan wà ní gbogbogbòò lórí ẹ̀wọ̀n náà, ṣùgbọ́n ó ṣì lè so ìbéèrè ìrànlọ́wọ́ rẹ pọ̀ mọ́ ìdánimọ̀ rẹ. Tí ìpamọ́ bá ṣe pàtàkì, pín in pẹ̀lú ikanni ìrànlọ́wọ́ tí a gbẹ́kẹ̀lé nìkan.
+ID ìṣípò owó jẹ́ ohun gbogbo ènìyàn lè rí lórí chain, ṣùgbọ́n ó ṣì lè so ìbéèrè ìrànlọ́wọ́ rẹ pọ̀ mọ́ ìdánimọ̀ rẹ. Tí àṣírí bá ṣe pàtàkì, pín í kìkì pẹ̀lú ọ̀nà ìrànlọ́wọ́ tó ṣeé gbẹ́kẹ̀ lé.
 
-## Àwọn Ẹgbẹ́ Àtìlẹ́yìn Tí Ó Nílò
+## Ohun Tí Àwọn Ẹgbẹ́ Ìrànlọ́wọ́ Nílò
 
-Nígbà tí o bá ń béèrè fún ìrànlọ́wọ́ láti ọwọ́ àpò owó, pàṣípààrọ̀, tàbí ìrànlọ́wọ́ iṣẹ́, pín àwọn ìwífún tó wúlò díẹ̀ nìkan:
+Nígbà tí o bá ń béèrè ìrànlọ́wọ́ lọ́wọ́ ẹgbẹ́ àpò owó, Pẹpẹ Pàṣípààrọ̀, tàbí iṣẹ́, pín ìwífún tó kéré jù tí ó ṣì wúlò:
 
-- Àpò owó tàbí orúkọ iṣẹ́
-- Ẹ̀yà àpù àti ètò ìṣiṣẹ́
-- Yálà ìṣòwò náà jẹ́ ààbò, kedere, tàbí láàrín àwọn àdírẹ́sì ààbò àti kedere
-- ID Iṣowo, ti o ba ni itunu lati pin rẹ
-- Àkókò tó súnmọ́ tí a fi ránṣẹ́
-- Bóyá àpò owó náà ti ṣẹ̀pọ̀ pátápátá
-- Ipo lọwọlọwọ ti a fihan nipasẹ apamọwọ
-- Ifiranṣẹ aṣiṣe gangan, pẹlu data ikọkọ ti a ti yọ kuro
-- Àwòrán ìṣàfihàn pẹ̀lú àwọn ìwọ̀n ìwọ́ntúnwọ́nsí, àdírẹ́sì, àkọsílẹ̀, àti àwọn àlàyé àkọọ́lẹ̀ tí a fi pamọ́
+- Orúkọ àpò owó tàbí iṣẹ́
+- Ẹ̀dà àpò ìṣàfilọ́lẹ̀ àti ètò ìṣiṣẹ́
+- Bóyá ìṣípò owó náà jẹ́ èyí tí a dáàbò bò, Gbangba, tàbí láàárín àwọn àdírẹ́sì tí a dáàbò bò àti Gbangba
+- ID ìṣípò owó, tí o bá fẹ́ pín í
+- Àkókò tí o fi ránṣẹ́ ní ìsúnmọ́
+- Bóyá àpò owó náà ti parí ìmúṣiṣẹ́pọ̀
+- Ipò lọ́wọ́lọ́wọ́ tí àpò owó fi hàn
+- Ìfiránṣẹ́ àṣìṣe gan-an, lẹ́yìn tí o bá ti yọ dátà àṣírí kúrò
+- Àwòrán ojú kọ̀ǹpútà tí a fi àwọn ìwọ̀ntúnwọ̀nsì owó, àwọn àdírẹ́sì, àwọn Ọ̀rọ̀ Ìfiránṣẹ́, àti àlàyé àkọọ́lẹ̀ pamọ́
 
-Àwọn ẹgbẹ́ ìrànlọ́wọ́ kò nílò gbólóhùn ọ̀rọ̀ rẹ, kọ́kọ́rọ́ ìnáwó, kọ́kọ́rọ́ àdáni, tàbí kọ́kọ́rọ́ ìwojú gbogbo.
+Àwọn ẹgbẹ́ ìrànlọ́wọ́ kò nílò Ọ̀rọ̀ Ìmúpadàbọ̀ rẹ, spending key, private key, tàbí full viewing key.
 
-## Àwọn Àṣìṣe Tó Wọ́pọ̀
+## Àwọn Àṣìṣe Tí Ó Wọ́pọ̀
 
-- **Mo gbà pé gbogbo àkójọ àpò owó ZEC lè fi ránṣẹ́ ní ìkọ̀kọ̀.** Ọ̀pọ̀lọpọ̀ àpò owó oní-owó ló ń ṣe àtìlẹ́yìn fún apá tí ó ṣe kedere ti Zcash nìkan. Ṣàyẹ̀wò àwọn adágún tí àpò owó náà ń ṣe àtìlẹ́yìn fún kí o tó gbẹ́kẹ̀lé e fún ìpamọ́. [Àwọn Àpò Ìpamọ́](https://zechub.wiki/using-zcash/wallets) ojú ìwé yìí ni a ṣe àkójọ fún àṣàyàn kọ̀ọ̀kan.
-- **Yíyọ owó náà sí àdírẹ́sì tí ó ṣe kedere tí a sì fi owó náà sílẹ̀ níbẹ̀.** Yíyọ owó náà fúnra rẹ̀ jẹ́ ti gbogbo ènìyàn, gbogbo ìgbésẹ̀ tí ó tẹ̀lé e láti àdírẹ́sì náà yóò sì máa wà ní gbangba pẹ̀lú. Dáàbò bo owó náà nígbà tí wọ́n bá dé.
-- **Ṣíṣe àṣírí gẹ́gẹ́ bí ohun tí o bá tan lẹ́ẹ̀kan.** Ìṣòwò kọ̀ọ̀kan jẹ́ àṣàyàn ọ̀tọ̀ọ̀tọ̀. Fífiránṣẹ́ láìsí ààbò lónìí kò yí ìsanwó tí o ṣe ní ọ̀sẹ̀ tó kọjá padà.
-- **Lílo àdírẹ́sì tó ṣe kedere fún ohun gbogbo.** Nítorí pé iṣẹ́ tó ṣe kedere hàn gbangba, àdírẹ́sì kan tó tún lò máa ń so àwọn ìsanwó pọ̀ díẹ̀díẹ̀ tí kò ní ìdí láti so mọ́ ara wọn.
-- **Fífiránṣẹ́ pẹ̀lú owó àìsanwó tí ó ti gbó.** Àwọn àpò tí kò tíì gba ZIP 317 lè máa fi owó àìsanwó tí ó ti gbó ránṣẹ́, èyí tí ó lè mú kí ìṣòwò kan má ṣe jẹ́ èyí tí a ti fìdí rẹ̀ múlẹ̀.
-- **Ṣíṣe àtúnṣe kí ó tó parí.** Ìṣòwò tí ó ń dúró dè lè jẹ́rìí sí i títí yóò fi parí. Ṣàyẹ̀wò ipò ìparí kí o tó ṣẹ̀dá ìsanwó mìíràn.
+- **Rírò pé gbogbo àpò owó tó ń ṣàkójọ ZEC lè fi ránṣẹ́ ní àṣírí.** Ọ̀pọ̀ àpò owó onírúurú owó ń ṣe àtìlẹ́yìn fún apá Gbangba ti Zcash nìkan. Ṣàyẹ̀wò àwọn Púùlù tí àpò owó ń ṣe àtìlẹ́yìn fún kí o tó gbẹ́kẹ̀ lé e fún àṣírí. Ojú-ìwé [Àwọn Àpò Owó](https://zechub.wiki/using-zcash/wallets) ṣe àkójọ èyí fún àṣàyàn kọ̀ọ̀kan.
+- **Yíyọ owó sí àdírẹ́sì Gbangba àti fífi owó náà síbẹ̀.** Yíyọ owó náà fúnra rẹ̀ hàn gbangba, gbogbo ìṣíkiri tó tẹ̀lé láti àdírẹ́sì yẹn náà sì máa hàn gbangba. Dáàbò bo owó náà lẹ́yìn tí ó bá dé.
+- **Rírò pé àṣírí jẹ́ ohun tí o lè tan sílẹ̀ lẹ́ẹ̀kan ṣoṣo.** Ìṣípò owó kọ̀ọ̀kan jẹ́ àṣàyàn lọ́tọ̀. Ríránṣẹ́ ní ọ̀nà tí a dáàbò bò lónìí kò lè mú ìsanwó Gbangba tí o ṣe lọ́sẹ̀ tó kọjá sẹ́yìn.
+- **Títún àdírẹ́sì Gbangba kan náà lò fún ohun gbogbo.** Nítorí pé ìṣe Gbangba máa ń hàn títí láé, àdírẹ́sì kan tí a tún lò máa ń so àwọn ìsanwó tí kò yẹ kí wọ́n ní ìbáṣepọ̀ pọ̀ díẹ̀díẹ̀.
+- **Ríránṣẹ́ pẹ̀lú Owó Nẹ́tíwọ́ọ̀kì àfọwọ́ṣe tó ti gbọ́.** Àwọn àpò owó tí kò tíì gba ZIP 317 lè ṣì fi Owó Nẹ́tíwọ́ọ̀kì ìdí kan ṣoṣo àtijọ́ ránṣẹ́, èyí tó lè mú kí ìṣípò owó dúró láìfìdí múlẹ̀.
+- **Títún ránṣẹ́ kí ìparí tó dé.** Ìṣípò owó tó ń dúró de ṣì lè fìdí múlẹ̀ títí yóò fi parí. Ṣàyẹ̀wò ipò ìparí kí o tó dá ìsanwó míì sílẹ̀.
 
 ## Àkíyèsí
 
-Jọ̀wọ́ ẹ kíyèsí pé ọ̀nà tó dára jùlọ láti lo ZEC ni láti lo àwọn ìṣòwò tí a dáàbò bo nígbàkúgbà tí olùránṣẹ́, olùgbà, àpò owó, àti iṣẹ́ bá ń ṣe ìrànlọ́wọ́ fún wọn. Àwọn àpò owó àti pàṣípààrọ̀ kan ń ṣe ìrànlọ́wọ́ fún [awọn adirẹsi ti a ṣọkan](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/#:~:text=The%20unified%20address%20(UA)%20is, láàrin%20the%20broader%20Zcash%20ecosystem.), èyí tí ó lè so ọ̀pọ̀lọpọ̀ irú olugba Zcash pọ̀ sínú àdírẹ́sì kan.
+Jọ̀wọ́ kíyèsí pé ọ̀nà tó dáàbò bo jù láti lo ZEC ni lílo àwọn ìṣípò owó tí a dáàbò bò nígbàkúgbà tí olùránṣẹ́, olùgbà, àpò owó, àti iṣẹ́ bá lè ṣe àtìlẹ́yìn fún wọn. Àwọn àpò owó àti Pẹpẹ Pàṣípààrọ̀ kan ń ṣe àtìlẹ́yìn fún [àwọn àdírẹ́sì ìṣọ̀kan](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/#:~:text=The%20unified%20address%20(UA)%20is,within%20the%20broader%20Zcash%20ecosystem.), èyí tó lè so ọ̀pọ̀ oríṣi olùgbà Zcash pọ̀ sínú àdírẹ́sì kan.
 
-## Àwọn ohun àlùmọ́nì
+## Àwọn Ohun Èlò Ìtọ́kasí
 
-- [ZIP 203: Ipari Iṣowo naa](https://zips.z.cash/zip-0203)
-- [ZIP 317: Ọ̀nà Ìṣípò Owó Ìgbésẹ̀ tó péye](https://zips.z.cash/zip-0317)
-- [Àwọn ZIP Zcash](https://zips.z.cash/)
+- [ZIP 203: Ìparí Ìṣípò Owó](https://zips.z.cash/zip-0203)
+- [ZIP 317: Ọ̀nà Ìsanwó Owó Nẹ́tíwọ́ọ̀kì Gẹ́gẹ́ Bí Ìpín Ìṣípò](https://zips.z.cash/zip-0317)
+- [Zcash ZIPs](https://zips.z.cash/)
 
-## Àwọn ojú ìwé tó jọra
+## Àwọn Ojú-ìwé Tó Jọra
 
-- [Àwọn Àpò Ìpamọ́](/using-zcash/wallets) - àwọn àpò wo ló ń ṣe àtìlẹ́yìn fún fífiránṣẹ́ ààbò, àti èyí tí ó hàn gbangba nìkan
-- [Àwọn ìṣípayá ìsanwó](/zcash-tech/payment-disclosures) - bawo ni oluranṣẹ ṣe le fi awọn alaye ti a yan ti isanwo aabo kan han
-- [Àwọn Adágún Tí A Dáàbò Bo](/using-zcash/shielded-pools) - Sapling ati Orchard, awọn adagun-odo ti awọn owo aabo rẹ ngbe ninu
-- [Àwọn Àkọsílẹ̀](/using-zcash/memos) - awọn ifiranṣẹ ti a fi pamọ ti o le rin irin-ajo pẹlu iṣowo aabo kan
-- [Àwọn Àdírẹ́sì Pàṣípààrọ̀ Títọ́](/using-zcash/transparent-exchange-addresses) - Awọn adirẹsi TEX ati idi ti awọn paṣipaarọ fi nlo wọn
-- [Àwọn Pípàṣípààrọ̀ Ààbò](/using-zcash/custodial-exchanges) - eyi ti awọn paṣipaarọ ṣe atilẹyin fun awọn yiyọkuro aabo
+- [Àwọn Àpò Owó](/using-zcash/wallets) - àwọn àpò owó wo ni ń ṣe àtìlẹ́yìn fún fífi owó tí a dáàbò bò ránṣẹ́, àti èwo ni Gbangba nìkan
+- [Àwọn Ìfihàn Ìsanwó](/zcash-tech/payment-disclosures) - bí olùránṣẹ́ ṣe lè fi ẹ̀rí àwọn àlàyé tí a yàn ti ìsanwó kan tí a dáàbò bò hàn
+- [Àwọn Púùlù Tí A Dáàbò Bò](/using-zcash/shielded-pools) - Sapling àti Orchard, àwọn Púùlù tí owó rẹ tí a dáàbò bò wà nínú
+- [Àwọn Ọ̀rọ̀ Ìfiránṣẹ́](/using-zcash/memos) - àwọn ìfiránṣẹ́ tí a ṣàmìpamọ́ tí ó lè rìn pẹ̀lú ìṣípò owó tí a dáàbò bò
+- [Àwọn Àdírẹ́sì Pẹpẹ Pàṣípààrọ̀ Gbangba](/using-zcash/transparent-exchange-addresses) - àwọn àdírẹ́sì TEX àti ìdí tí àwọn Pẹpẹ Pàṣípààrọ̀ fi ń lò wọ́n
+- [Àwọn Pẹpẹ Pàṣípààrọ̀ Olùtọ́jú](/using-zcash/custodial-exchanges) - àwọn Pẹpẹ Pàṣípààrọ̀ wo ni ń ṣe àtìlẹ́yìn fún yíyọ owó tí a dáàbò bò
 
-## Ìyípadà ZEC sí ZAT
+## ZEC sí Olùyípadà ZAT

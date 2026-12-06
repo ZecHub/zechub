@@ -1,4 +1,29 @@
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/Ledger_Shielded_ZEC.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
+
 # Itọsọna Olumulo ZEC ti a fi Ledger ṣe aabo
+
+> Pa mọ́, gba, kí o sì fi ZEC ìkọ̀kọ̀ (Tí a dáàbò bò) ránṣẹ́ pẹ̀lú hardware wallet Ledger rẹ ní Ledger Wallet Desktop.
+
+## Àkótán Kúkúrú
+
+* Láti 23 Oṣù Kẹsàn-án 2026, Ledger Àpò Owó Desktop ti ń ṣe àtìlẹ́yìn fún ZEC tí a dáàbò bò. Àkáǹtì Zcash kan ní ìwọ̀ntúnwọ̀nsì Gbangba àti ìwọ̀ntúnwọ̀nsì àdáni nínú Púùlù Ironwood.
+* Lórí kọ̀ǹpútà nìkan lọ́wọ́lọ́wọ́. A ti kéde pé àtìlẹ́yìn fún fóònù alágbèéká ń bọ̀ láìpẹ́.
+* O nílò Nano S Plus, Nano X, Stax tàbí Flex (kì í ṣe Nano S àtilẹ̀wá), Ledger Àpò Owó Desktop 4.21+ àti àpù Zcash tuntun jù lọ.
+* Tẹ **Jẹ́ kí a dáàbò bò** lẹ́ẹ̀kan: Ledger rẹ máa kó viewing key jáde kí àpù kọ̀ǹpútà lè rí owó àdáni rẹ. spending key kì í jáde kúrò nínú ẹ̀rọ náà láéláé.
+* Gba owó sí Àdírẹ́sì Kírípítò àdáni (u1...) nígbà tó bá ṣeé ṣe. Gbigbe ZEC láti inú ìwọ̀ntúnwọ̀nsì Gbangba rẹ sí èyí àdáni máa ń ṣiṣẹ́, ṣùgbọ́n ó so àwọn méjèèjì pọ̀.
+* A máa ń ṣàyẹ̀wò gbogbo ìfiránṣẹ́ owó, a sì máa ń fọwọ́ sí i lójú ìbòjú Ledger. Ṣàyẹ̀wò àwọn Àdírẹ́sì Kírípítò níbẹ̀, lẹ́tà kọ̀ọ̀kan.
+
+## Àlàyé Pàtàkì (Core Explanation)
+
+Zcash ní oríṣi ìwọ̀ntúnwọ̀nsì méjì. ZEC Gbangba (Àdírẹ́sì t1) ń ṣiṣẹ́ bí Bitcoin: iye owó àti Àdírẹ́sì Kírípítò jẹ́ ohun tí gbogbo ènìyàn lè rí. ZEC Tí a dáàbò bò wà nínú Púùlù tí a dáàbò bò, níbi tí a ti ṣe Ìṣàmìpamọ́ olùránṣẹ́, olùgbà àti iye owó lórí-chain.
+
+Ledger ń pa spending key rẹ mọ́ sínú ẹ̀rọ hardware. Láti fi ìwọ̀n owó àdáni hàn, Àpò Owó Wallet Desktop nílò Ledger Unified Full Viewing Key (UFVK). Ẹ̀rọ náà máa ń kó ọ jáde lẹ́ẹ̀kan, ètò lórí kọ̀ǹpútà sì máa ń lò ó láti ṣàyẹ̀wò blockchain fún àwọn Ẹyọ-owó Tí a dáàbò bò rẹ. viewing key lè rí ìtàn Ìṣípò Owó Tí a dáàbò bò rẹ, ṣùgbọ́n kò lè ná owó, nítorí náà tọ́jú rẹ̀ gẹ́gẹ́ bí àlàyé àdáni.
+
+Àwọn ìgbésẹ̀ tó wà ní ìsàlẹ̀ yìí ṣàlàyé fífi ohun èlò Zcash sí i, fífi àkọọ́lẹ̀ kún un, ṣíṣe ìwọ̀ntúnwọ̀nsì àṣírí ṣiṣẹ́, gbígba owó, dídáàbò bo ZEC Gbangba àti fífi owó ránṣẹ́ láti inú ìwọ̀ntúnwọ̀nsì àṣírí.
+
+## Àkópọ̀
 
 Ní ọjọ́ 23 oṣù kẹsàn-án ọdún 2026, Ledger fi ZEC tí a fi ààbò ìbílẹ̀ ṣe kún Ledger Wallet Desktop. Àkọọ́lẹ̀ Zcash kan báyìí ní ìwọ́ntúnwọ̀nsì tí ó ṣe kedere àti ìwọ́ntúnwọ̀nsì ìkọ̀kọ̀ nínú adágún Ironwood Zcash's. Àwọn kọ́kọ́rọ́ ìkọ̀kọ̀ rẹ dúró lórí Ledger, gbogbo ìṣòwò ni a sì ń ṣe àtúnyẹ̀wò àti ìfọwọ́sowọ́pọ̀ lórí ẹ̀rọ náà.
 

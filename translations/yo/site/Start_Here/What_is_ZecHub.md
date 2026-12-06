@@ -6,7 +6,7 @@
 # Kí ni ZecHub?
 ---
 
-ZecHub jẹ a decentralized eko hub fun Zcash. Awọn ìlépa ti [ZecHub](http://zechub.xyz) ni lati pese pẹpẹ ẹkọ nibi ti awọn ọmọ ẹgbẹ agbegbe le ṣiṣẹ papọ lori ṣiṣe, idanimọ ati igbega akoonu ti o ṣe atilẹyin ilolupo eda abemi Zcash. A ṣe eyi nipasẹ diẹ ninu awọn ilana kan.
+ZecHub jẹ́ ibùdó ẹ̀kọ́ Aláìní Olùṣàkóso Àárín (decentralized) fún Zcash. Ète [ZecHub](https://zechub.wiki) ni láti pèsè pèpéle ẹ̀kọ́ níbi tí àwọn ọmọ ẹgbẹ́ àwùjọ ti lè ṣiṣẹ́ pọ̀ láti dá akoonu sílẹ̀, ṣàyẹ̀wò rẹ̀, àti gbé e lárugẹ, èyí tí ó ṣe àtìlẹ́yìn fún ètò àyíká Zcash. A ń ṣe èyí nípasẹ̀ àwọn ọ̀nà díẹ̀.
 
 1. [Àwọn ìdánilẹ́kọ̀ọ́](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Àwọn ìwé-ìwé Wiki](https://zechub.wiki/)
