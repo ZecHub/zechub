@@ -63,7 +63,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 36 | navigation.usingZcash.useCasesSubmenu.privateCommunityTreasury | Private Community Treasury | Ìkáwọ́ Ìpínlẹ̀ Àdáni | Ìṣúra Àwùjọ Ìkọ̀kọ̀ | "Ìkáwọ́ Ìpínlẹ̀ Àdáni" means "Self-Custody" (also "Sovereign Control", "Private Custody", or "Personal Custody") in English which doesn't really aligns with the description here. It's best we go with "Ìṣúra Àwùjọ Ìkọ̀kọ̀" |
 | 37 | navigation.usingZcash.useCasesSubmenu.donations | Donations | Àwọn Ẹ̀bùn | Àwọn Ìtọrẹ | "Àwọn Ẹ̀bùn" means gifts while "Àwọn Ìtọrẹ" means donation |
 | 38 | navigation.usingZcash.useCasesSubmenu.sendMoneyPrivately | Send Money Privately | Fi Owó Ránṣẹ́ Láìsí Ẹnì Kan Tó Mọ | Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀ | Both statements are both correct but it's preferable to go with the one with lesser word usage which makes "Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀" more preferrable |
-| 39 | navigation.zcashCommunity.label | Ecosystem | Àwọn ohun abẹ̀mí | Ètò àyíká | Header bar: keep it short \| Àwọn ohun abẹ̀mí" literally means "Living Things" |
+| 39 | navigation.zcashCommunity.label | Ecosystem | Àwọn ohun abẹ̀mí | Ètò Àyíká | Steward 12-05: aligned with menuLabels row (Ètò Àyíká). | Header bar: keep it short | Àwọn ohun abẹ̀mí" literally means "Living Things" |
 | 40 | navigation.zcashCommunity.communityBlogs | Community Blogs | Àwọn Ìkànnì Àwùjọ | Àwọn Búlọ́ọ̀gì Àwùjọ | It's best we adopt loanword for "Blog" as " Búlọ́ọ̀gì" which makes it better fit for the translation. |
 | 41 | navigation.zcashCommunity.communityLinks | Community Links | Àwọn Ìjápọ̀ Àjọ | Àwọn Ìjápọ̀ Àwùjọ | It's "Àwùjọ" and not "Àjọ" because "Àjọ" means "svaings/thrift" while "Àwùjọ" means "community" |
 | 42 | navigation.zcashCommunity.communityForum | Community Forum | Àjọ Ìparapọ̀ | Pẹpẹ Ìjíròrò Àwùjọ | "Àjọ Ìparapọ̀" means Union/ Coalition / Alliance which is completely different from what is required here. As for the word "Pẹpẹ Ìjíròrò Àwùjọ" it simply means "Community Discussion Forum" which is still more in accordance with what we need. |
@@ -104,7 +104,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | # | ID | English | Yoruba | ✅ Confirmed | Notes |
 |---:|---|---|---|---|---|
 | 1 | menuLabels.Accept Payments | Accept Payments | Gba Àwọn Ìsanwó | Gba Àwọn Ìsanwó | Preferrable |
-| 2 | menuLabels.Akash Network Zebra | Zebra on Akash | Akash Network Zebra[àtúnṣe _ àtúnṣe àmìọ̀rọ̀] |  | [Steward: English changed from “Akash Network Zebra” to “Zebra on Akash”; prior review answer was “Nódù Zebra lórí Nẹ́tíwọ́ọ̀kì Akash”. Please reconfirm.] |
+| 2 | menuLabels.Akash Network Zebra | Zebra on Akash | Akash Network Zebra[àtúnṣe _ àtúnṣe àmìọ̀rọ̀] | Zebra lórí Akash | That’s the best Yoruba Translation [returned sheet 12-05] |
 | 3 | menuLabels.BTCPayServer Zcash Plugin | BTCPayServer Zcash Plugin | BTCPayServer Zcash Àfikún | Àfikún Ètò BTCPayServer | "Àfikún Ètò BTCPayServer" is still more preferable |
 | 4 | menuLabels.Blockchain Explorers | Blockchain Explorers | Àwọn Olùwádìí Blockchain | Àwọn Ẹ̀rọ Ìṣàwárí Blockchain | "Àwọn Ẹ̀rọ Ìṣàwárí Blockchain" is still more preferable |
 | 5 | menuLabels.Brand | Brand | Àmì ọ̀pá | Bíráńdì | It's preferable to use the loanword |
@@ -136,9 +136,9 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 31 | menuLabels.Payment Request URIs | Payment Request URIs | Àwọn URI fún Ìbéèrè fún Ìsanwó | Àwọn URI Ìbéèrè Ìsanwó | "Àwọn URI Ìbéèrè Ìsanwó" is more shorter and preferable |
 | 32 | menuLabels.Podcast | Podcast | Àwọn ìsọfúnni | Pọ́díkásì | Use Loanword |
 | 33 | menuLabels.Private Community Treasury | Private Community Treasury | Ìkáwọ́ Ìpínlẹ̀ Àdáni | Ìṣúra Àwùjọ Ìkọ̀kọ̀ | "Ìkáwọ́ Ìpínlẹ̀ Àdáni" means "Self-Custody" (also "Sovereign Control", "Private Custody", or "Personal Custody") in English which doesn't really aligns with the description here. It's best we go with "Ìṣúra Àwùjọ Ìkọ̀kọ̀" |
-| 34 | menuLabels.Raspberry Pi 4 Full Node | Zebra + Zallet on Raspberry Pi 4 | Raspberry Pi 4 Full Node (ì í ì ì ì ë ¤) |  | [Steward: English changed from “Raspberry Pi 4 Full Node” to “Zebra + Zallet on Raspberry Pi 4”; prior review answer was “Nódù Kíkún Raspberry Pi 4”. Please reconfirm.] |
-| 35 | menuLabels.Raspberry pi 4 Zebra Node | Zebra on Raspberry Pi 4 | Raspberry pi 4 Zebra Node (ìkànnì ìkànnì tí wọ́n ń pè ní Zebra) |  | [Steward: English changed from “Raspberry pi 4 Zebra Node” to “Zebra on Raspberry Pi 4”; prior review answer was “Nódù Zebra Raspberry Pi 4”. Please reconfirm.] |
-| 36 | menuLabels.Raspberry pi5 Zebra Lightwalletd Zingo | Zebra stack on Raspberry Pi 5 | Raspberry pi5 Zebra Lightwalletd Zingo ì í ì ì ë ¤ì ' ì ì í êμ¬ë§¤í ì ì ' ë ¤. |  | [Steward: English changed from “Raspberry pi5 Zebra Lightwalletd Zingo” to “Zebra stack on Raspberry Pi 5”; prior review answer was “Raspberry pi5 Zebra Lightwalletd Zingo”. Please reconfirm.] |
+| 34 | menuLabels.Raspberry Pi 4 Full Node | Zebra + Zallet on Raspberry Pi 4 | Raspberry Pi 4 Full Node (ì í ì ì ì ë ¤) | Zebra+Zallet lórí Raspberry Pi 4 | The “+” sign can mean “and” in some contexts which can be translated to “àti” in Yoruba Language but the “+” signshouldn’t betampered withprovided itmeansa code name or file, then it’s best translated as“Zebra+Zallet lórí Raspberry Pi 4“ [returned sheet 12-05] |
+| 35 | menuLabels.Raspberry pi 4 Zebra Node | Zebra on Raspberry Pi 4 | Raspberry pi 4 Zebra Node (ìkànnì ìkànnì tí wọ́n ń pè ní Zebra) | Zebra lóríRaspberry Pi 4 | Okay [returned sheet 12-05] |
+| 36 | menuLabels.Raspberry pi5 Zebra Lightwalletd Zingo | Zebra stack on Raspberry Pi 5 | Raspberry pi5 Zebra Lightwalletd Zingo ì í ì ì ë ¤ì ' ì ì í êμ¬ë§¤í ì ì ' ë ¤. | Stacki Zebra lórí Raspberry Pi 5 | Loanword “Stacki” was used [returned sheet 12-05] |
 | 37 | menuLabels.Recovering Funds | Recovering Funds | Gbígba Owó Pa Dà | Gbígbà Owó Padà | We can use either "Gbígbà Owó Padà" or "Ìgbàpadà Owó" |
 | 38 | menuLabels.Research | Research | Ìwádìí | Ìwádìí | Well Translated |
 | 39 | menuLabels.Send Money Privately | Send Money Privately | Fi Owó Ránṣẹ́ Láìsí Ẹnì Kan Tó Mọ | Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀ | Both statements are both correct but it's preferable to go with the one with lesser word usage which makes "Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀" more preferrable |
@@ -183,64 +183,64 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 78 | menuLabels.Pay for AI | Pay for AI | Sanwó fún AI | Sanwó fún AI | Well translated |
 | 79 | menuLabels.Community Building | Community Building | Community Building | Ìdàgbàsókè Àwùjọ | We can also use word like "Ìkọ́jọpọ̀ Àwùjọ" |
 | 80 | menuLabels.Nym Mixnet Wallet Setup | Nym Mixnet Wallet Setup | Nym Mixnet Wallet Setup | Ìṣètò Àpò Owó Nym Mixnet | We can also have it as "Ìṣètò Àpamọ́wọ́ Nym Mixnet". Remember wallet can be "Àpamọ́wọ́" or "Àpò Owó" |
-| 81 | menuLabels.Use Zcash | Use Zcash | Lo Zcash |  | [Steward: added since PR #2835; please review and confirm.] |
-| 82 | menuLabels.Block Explorers | Block Explorers | Awọn Aṣàwákiri Bulọọki |  | [Steward: added since PR #2835; please review and confirm.] |
-| 83 | menuLabels.Ecosystem | Ecosystem | Eto ilolupo |  | [Steward: added since PR #2835; please review and confirm.] |
-| 84 | menuLabels.Raspberry Pi Zcashd Node | Raspberry Pi Zcashd Node | Noodu Raspberry Pi Zcashd |  | [Steward: added since PR #2835; please review and confirm.] |
-| 85 | menuLabels.Raspberry Pi Zebra Node | Raspberry Pi Zebra Node | Noodu Zebra Raspberry Pi |  | [Steward: added since PR #2835; please review and confirm.] |
-| 86 | menuLabels.Zero Knowledge vs Decoy Systems | Zero Knowledge vs Decoy Systems | Ìmọ̀ Odo vs Àwọn Ètò Ẹ̀tàn |  | [Steward: added since PR #2835; please review and confirm.] |
-| 87 | menuLabels.Organizations | Organizations | Àwọn àjọ |  | [Steward: added since PR #2835; please review and confirm.] |
-| 88 | menuLabels.Zallet Quick Reference Guide | Zallet Quick Reference Guide | Zallet Quick Reference Guide |  | [Steward: added since PR #2835; please review and confirm.] |
-| 89 | menuLabels.Spend Zcash | Spend Zcash | Na Zcash lọwọ |  | [Steward: added since PR #2835; please review and confirm.] |
-| 90 | menuLabels.Places to Spend ZEC | Places to Spend ZEC | Àwọn ibi láti ná ZEC |  | [Steward: added since PR #2835; please review and confirm.] |
-| 91 | menuLabels.Free2Z Livestreaming | Free2Z Livestreaming | Free2Z igbohunsafefe taara |  | [Steward: added since PR #2835; please review and confirm.] |
-| 92 | menuLabels.Hardened Zebrad | Hardened Zebrad | Zebrad tí a ti mú kí ó lágbára |  | [Steward: added since PR #2835; please review and confirm.] |
-| 93 | menuLabels.Migration Guide Zcashd To Zebrad Zallet | Migration Guide Zcashd To Zebrad Zallet | Ìtọ́sọ́nà Ìṣíkiri Zcashd sí Zebrad Zallet |  | [Steward: added since PR #2835; please review and confirm.] |
-| 94 | menuLabels.My First Zcash Workbook | My First Zcash Workbook | Ìwé iṣẹ́ Zcash àkọ́kọ́ mi |  | [Steward: added since PR #2835; please review and confirm.] |
-| 95 | menuLabels.Verifying Zcash Releases | Verifying Zcash Releases | Ṣíṣe àyẹ̀wò àwọn ìtújáde Zcash |  | [Steward: added since PR #2835; please review and confirm.] |
-| 96 | menuLabels.Viewing Key Transaction Export | Viewing Key Transaction Export | Gbigbejade Iṣowo Viewing Key |  | [Steward: added since PR #2835; please review and confirm.] |
-| 97 | menuLabels.Brave Wallet Guide | Brave Wallet Guide | Ìtọ́sọ́nà Brave Wallet |  | [Steward: added since PR #2835; please review and confirm.] |
-| 98 | menuLabels.Akash Network Zcashd | Akash Network Zcashd | Nẹtiwọki Akash Zcashd |  | [Steward: added since PR #2835; please review and confirm.] |
-| 99 | menuLabels.CoinHolder Directed Retroactive Grants | CoinHolder Directed Retroactive Grants | Awọn Ẹbun Ipadà Sẹ́yìn tí CoinHolder Darí |  | [Steward: added since PR #2835; please review and confirm.] |
-| 100 | menuLabels.Browse all Use Zcash | Browse all Use Zcash | Browse all Use Zcash |  | [Steward: added since PR #2835; please review and confirm.] |
-| 101 | menuLabels.More orgs | More orgs | More orgs |  | [Steward: added since PR #2835; please review and confirm.] |
-| 102 | menuLabels.Browse all Guides | Browse all Guides | Browse all Guides |  | [Steward: added since PR #2835; please review and confirm.] |
-| 103 | menuLabels.Data | Data | Data |  | [Steward: added since PR #2835; please review and confirm.] |
-| 104 | menuLabels.Network | Network | Network |  | [Steward: added since PR #2835; please review and confirm.] |
-| 105 | menuLabels.Ecosystem Dashboard | Ecosystem Dashboard | Ecosystem Dashboard |  | [Steward: added since PR #2835; please review and confirm.] |
-| 106 | menuLabels.Protocol Parameters | Protocol Parameters | Protocol Parameters |  | [Steward: added since PR #2835; please review and confirm.] |
-| 107 | menuLabels.All Visualizers | All Visualizers | All Visualizers |  | [Steward: added since PR #2835; please review and confirm.] |
-| 108 | menuLabels.Network & Infrastructure | Network & Infrastructure | Network & Infrastructure |  | [Steward: added since PR #2835; please review and confirm.] |
-| 109 | menuLabels.Value Pools | Value Pools | Value Pools |  | [Steward: added since PR #2835; please review and confirm.] |
-| 110 | menuLabels.zk-SNARK Proofs | zk-SNARK Proofs | zk-SNARK Proofs |  | [Steward: added since PR #2835; please review and confirm.] |
-| 111 | menuLabels.Consensus | Consensus | Consensus |  | [Steward: added since PR #2835; please review and confirm.] |
-| 112 | menuLabels.Hash Function | Hash Function | Hash Function |  | [Steward: added since PR #2835; please review and confirm.] |
-| 113 | menuLabels.Zcash Keys | Zcash Keys | Zcash Keys |  | [Steward: added since PR #2835; please review and confirm.] |
-| 114 | menuLabels.Learn Zcash | Learn Zcash | Learn Zcash |  | [Steward: added since PR #2835; please review and confirm.] |
-| 115 | menuLabels.Zcash Basics | Zcash Basics | Zcash Basics |  | [Steward: added since PR #2835; please review and confirm.] |
-| 116 | menuLabels.Who Can See Your Payment? | Who Can See Your Payment? | Who Can See Your Payment? |  | [Steward: added since PR #2835; please review and confirm.] |
-| 117 | menuLabels.New User Guide | New User Guide | New User Guide |  | [Steward: added since PR #2835; please review and confirm.] |
-| 118 | menuLabels.Monetary Policy | Monetary Policy | Monetary Policy |  | [Steward: added since PR #2835; please review and confirm.] |
-| 119 | menuLabels.How Zcash Is Organized | How Zcash Is Organized | How Zcash Is Organized |  | [Steward: added since PR #2835; please review and confirm.] |
-| 120 | menuLabels.Zcash Evolution | Zcash Evolution | Zcash Evolution |  | [Steward: added since PR #2835; please review and confirm.] |
-| 121 | menuLabels.Crosslink Protocol | Crosslink Protocol | Crosslink Protocol |  | [Steward: added since PR #2835; please review and confirm.] |
-| 122 | menuLabels.Project Tachyon | Project Tachyon | Project Tachyon |  | [Steward: added since PR #2835; please review and confirm.] |
-| 123 | menuLabels.Zcash Library | Zcash Library | Zcash Library |  | [Steward: added since PR #2835; please review and confirm.] |
-| 124 | menuLabels.FAQ | FAQ | FAQ |  | [Steward: added since PR #2835; please review and confirm.] |
-| 125 | menuLabels.Full Nodes | Full Nodes | Full Nodes |  | [Steward: added since PR #2835; please review and confirm.] |
-| 126 | menuLabels.Zebra + Zallet on Raspberry Pi 4 | Zebra + Zallet on Raspberry Pi 4 | Zebra + Zallet on Raspberry Pi 4 |  | [Steward: added since PR #2835; please review and confirm.] |
-| 127 | menuLabels.Zakura Node | Zakura Node | Zakura Node |  | [Steward: added since PR #2835; please review and confirm.] |
-| 128 | menuLabels.Zakura on Akash | Zakura on Akash | Zakura on Akash |  | [Steward: added since PR #2835; please review and confirm.] |
-| 129 | menuLabels.Chain State Explorer | Chain State Explorer | Chain State Explorer |  | [Steward: added since PR #2835; please review and confirm.] |
-| 130 | menuLabels.Network Upgrades | Network Upgrades | Network Upgrades |  | [Steward: added since PR #2835; please review and confirm.] |
-| 131 | menuLabels.Unified Addresses | Unified Addresses | Unified Addresses |  | [Steward: added since PR #2835; please review and confirm.] |
-| 132 | menuLabels.Viewing Keys | Viewing Keys | Viewing Keys |  | [Steward: added since PR #2835; please review and confirm.] |
-| 133 | menuLabels.FROST Threshold Signatures | FROST Threshold Signatures | FROST Threshold Signatures |  | [Steward: added since PR #2835; please review and confirm.] |
-| 134 | menuLabels.Shielded Assets (ZSAs) | Shielded Assets (ZSAs) | Shielded Assets (ZSAs) |  | [Steward: added since PR #2835; please review and confirm.] |
-| 135 | menuLabels.Post-Quantum Security | Post-Quantum Security | Post-Quantum Security |  | [Steward: added since PR #2835; please review and confirm.] |
-| 136 | menuLabels.Browse all Learn Zcash | Browse all Learn Zcash | Browse all Learn Zcash |  | [Steward: added since PR #2835; please review and confirm.] |
-| 137 | menuLabels.Browse all Ecosystem | Browse all Ecosystem | Browse all Ecosystem |  | [Steward: added since PR #2835; please review and confirm.] |
-| 138 | menuLabels.Browse all articles | Browse all articles | Browse all articles |  | [Steward: added since PR #2835; please review and confirm.] |
+| 81 | menuLabels.Use Zcash | Use Zcash | Lo Zcash | Lo Zcash | Okay [returned sheet 12-05] |
+| 82 | menuLabels.Block Explorers | Block Explorers | Awọn Aṣàwákiri Bulọọki | Àwọn Aṣàwárí Búlọ́ọ̀kù | okay [returned sheet 12-05] |
+| 83 | menuLabels.Ecosystem | Ecosystem | Eto ilolupo | Ètò Àyíká | Okay [returned sheet 12-05] |
+| 84 | menuLabels.Raspberry Pi Zcashd Node | Raspberry Pi Zcashd Node | Noodu Raspberry Pi Zcashd | Nódù Raspberry Pi Zcashd | Steward 12-05: aligned with navigation row (Nódù loanword, reviewer's own rule). | Keep English [returned sheet 12-05] |
+| 85 | menuLabels.Raspberry Pi Zebra Node | Raspberry Pi Zebra Node | Noodu Zebra Raspberry Pi | Nódù Raspberry Pi Zebra | Steward 12-05: aligned with navigation row (Nódù loanword, reviewer's own rule). | Keep English [returned sheet 12-05] |
+| 86 | menuLabels.Zero Knowledge vs Decoy Systems | Zero Knowledge vs Decoy Systems | Ìmọ̀ Odo vs Àwọn Ètò Ẹ̀tàn | Zero Knowledge vs Decoy Systems | Keep English [returned sheet 12-05] |
+| 87 | menuLabels.Organizations | Organizations | Àwọn àjọ | Àwọn Àjọ | Steward 12-05: spacing aligned with navigation row. | ok [returned sheet 12-05] |
+| 88 | menuLabels.Zallet Quick Reference Guide | Zallet Quick Reference Guide | Zallet Quick Reference Guide | Ìtọ́sọ́nà Ìtọ́kasí Kíákíá fún Zallet | ok [returned sheet 12-05] |
+| 89 | menuLabels.Spend Zcash | Spend Zcash | Na Zcash lọwọ | Ná Zcash | ok [returned sheet 12-05] |
+| 90 | menuLabels.Places to Spend ZEC | Places to Spend ZEC | Àwọn ibi láti ná ZEC | Àwọn Ibi Tí O Lè Ná ZEC | ok [returned sheet 12-05] |
+| 91 | menuLabels.Free2Z Livestreaming | Free2Z Livestreaming | Free2Z igbohunsafefe taara | Free2Z Livestreaming | Keep English [returned sheet 12-05] |
+| 92 | menuLabels.Hardened Zebrad | Hardened Zebrad | Zebrad tí a ti mú kí ó lágbára | Hardened Zebrad | Keep English [returned sheet 12-05] |
+| 93 | menuLabels.Migration Guide Zcashd To Zebrad Zallet | Migration Guide Zcashd To Zebrad Zallet | Ìtọ́sọ́nà Ìṣíkiri Zcashd sí Zebrad Zallet | Ìtọ́sọ́nà Ìyípadà láti Zcashd sí ZebradZallet | ok [returned sheet 12-05] |
+| 94 | menuLabels.My First Zcash Workbook | My First Zcash Workbook | Ìwé iṣẹ́ Zcash àkọ́kọ́ mi | Ìwé Ìdánilẹ́kọ̀ọ́ Zcash Àkọ́kọ́ Mi | ok [returned sheet 12-05] |
+| 95 | menuLabels.Verifying Zcash Releases | Verifying Zcash Releases | Ṣíṣe àyẹ̀wò àwọn ìtújáde Zcash | Ṣíṣe Ìmúdájú ÀwọnẸ̀yà Zcash Tuntun | ok [returned sheet 12-05] |
+| 96 | menuLabels.Viewing Key Transaction Export | Viewing Key Transaction Export | Gbigbejade Iṣowo Viewing Key | Gbigbé Àkọsílẹ̀ Àwọn Ìdúnàádúrà Jáde nípa Lílo Kọ́kọ́rọ́ Ìwòran | ok [returned sheet 12-05] |
+| 97 | menuLabels.Brave Wallet Guide | Brave Wallet Guide | Ìtọ́sọ́nà Brave Wallet | Ìtọ́sọ́nà fún Lílo Brave Wallet | ok [returned sheet 12-05] |
+| 98 | menuLabels.Akash Network Zcashd | Akash Network Zcashd | Nẹtiwọki Akash Zcashd | Akash Network Zcashd | Keep English [returned sheet 12-05] |
+| 99 | menuLabels.CoinHolder Directed Retroactive Grants | CoinHolder Directed Retroactive Grants | Awọn Ẹbun Ipadà Sẹ́yìn tí CoinHolder Darí | Àwọn Owó Ìtìlẹ́yìn Àtẹ̀yìnwá Tí Àwọn Olùní Owó Kírípítò Ṣàkóso | Steward 12-05: spacing aligned with navigation row. | ok [returned sheet 12-05] |
+| 100 | menuLabels.Browse all Use Zcash | Browse all Use Zcash | Browse all Use Zcash | Ṣàwárí GbogboỌ̀nà Láti Lo Zcash | ok [returned sheet 12-05] |
+| 101 | menuLabels.More orgs | More orgs | More orgs | Àwọn ÀjọMíràn | ok [returned sheet 12-05] |
+| 102 | menuLabels.Browse all Guides | Browse all Guides | Browse all Guides | Ṣàwárí Gbogbo Àwọn Ìtọ́sọ́nà | ok [returned sheet 12-05] |
+| 103 | menuLabels.Data | Data | Data | Data | Keep english [returned sheet 12-05] |
+| 104 | menuLabels.Network | Network | Network | Nẹ́tíwọ́ọ̀kì | ok [returned sheet 12-05] |
+| 105 | menuLabels.Ecosystem Dashboard | Ecosystem Dashboard | Ecosystem Dashboard | Dasibọdu Ètò Àyíká | “Dasibọdu= Dashboard” and “ÈtòÀyíká” = “Ecosystem” [returned sheet 12-05] |
+| 106 | menuLabels.Protocol Parameters | Protocol Parameters | Protocol Parameters | Òṣùwọ̀n Púrótọ́kọ̀ọ̀lù | ok [returned sheet 12-05] |
+| 107 | menuLabels.All Visualizers | All Visualizers | All Visualizers | Gbogbo Àwọn Irinṣẹ́ Àfihàn | ok [returned sheet 12-05] |
+| 108 | menuLabels.Network & Infrastructure | Network & Infrastructure | Network & Infrastructure | Nẹ́tíwọ́ọ̀kì àti Àwọn Amáyédẹrùn | ok [returned sheet 12-05] |
+| 109 | menuLabels.Value Pools | Value Pools | Value Pools | Àwọn Púùlù Ìníyelórí | Loandword “Púùlù” = “Pool” [returned sheet 12-05] |
+| 110 | menuLabels.zk-SNARK Proofs | zk-SNARK Proofs | zk-SNARK Proofs | zk-SNARK Proofs | Keep English [returned sheet 12-05] |
+| 111 | menuLabels.Consensus | Consensus | Consensus | Ìfohùnṣọ̀kan | ok [returned sheet 12-05] |
+| 112 | menuLabels.Hash Function | Hash Function | Hash Function | Hash Function | Keep English (No idea) [returned sheet 12-05] |
+| 113 | menuLabels.Zcash Keys | Zcash Keys | Zcash Keys | Àwọn Kọ́kọ́rọ́ Zcash | ok [returned sheet 12-05] |
+| 114 | menuLabels.Learn Zcash | Learn Zcash | Learn Zcash | Kọ́ Nípa Zcash | ok [returned sheet 12-05] |
+| 115 | menuLabels.Zcash Basics | Zcash Basics | Zcash Basics | Àwọn Ìpìlẹ̀ Zcash | ok [returned sheet 12-05] |
+| 116 | menuLabels.Who Can See Your Payment? | Who Can See Your Payment? | Who Can See Your Payment? | Ta Ló Lè Rí Ìsanwó Rẹ? | ok [returned sheet 12-05] |
+| 117 | menuLabels.New User Guide | New User Guide | New User Guide | Ìtọ́sọ́nà fún Àwọn Olùlò Tuntun | ok [returned sheet 12-05] |
+| 118 | menuLabels.Monetary Policy | Monetary Policy | Monetary Policy | Ètò Ìṣàkóso Owó | ok [returned sheet 12-05] |
+| 119 | menuLabels.How Zcash Is Organized | How Zcash Is Organized | How Zcash Is Organized | Bí A Ṣe Ṣètò Zcash | ok [returned sheet 12-05] |
+| 120 | menuLabels.Zcash Evolution | Zcash Evolution | Zcash Evolution | Ìdàgbàsókè Zcash | ok [returned sheet 12-05] |
+| 121 | menuLabels.Crosslink Protocol | Crosslink Protocol | Crosslink Protocol | Crosslink Protocol | Keep English [returned sheet 12-05] |
+| 122 | menuLabels.Project Tachyon | Project Tachyon | Project Tachyon | Project Tachyon | Keep English [returned sheet 12-05] |
+| 123 | menuLabels.Zcash Library | Zcash Library | Zcash Library | Ilé-Ìkàwé Zcash | ok [returned sheet 12-05] |
+| 124 | menuLabels.FAQ | FAQ | FAQ | FAQ | Keep English [returned sheet 12-05] |
+| 125 | menuLabels.Full Nodes | Full Nodes | Full Nodes | Àwọn Nódù Kíkún | ok [returned sheet 12-05] |
+| 126 | menuLabels.Zebra + Zallet on Raspberry Pi 4 | Zebra + Zallet on Raspberry Pi 4 | Zebra + Zallet on Raspberry Pi 4 | Zebra+Zallet lórí Raspberry Pi 4 | ok [returned sheet 12-05] |
+| 127 | menuLabels.Zakura Node | Zakura Node | Zakura Node | NódùZakura | ok [returned sheet 12-05] |
+| 128 | menuLabels.Zakura on Akash | Zakura on Akash | Zakura on Akash | ZakuralóríAkash | ok [returned sheet 12-05] |
+| 129 | menuLabels.Chain State Explorer | Chain State Explorer | Chain State Explorer | Irinṣẹ́ Àyẹ̀wò Ipò Blockchain | ok [returned sheet 12-05] |
+| 130 | menuLabels.Network Upgrades | Network Upgrades | Network Upgrades | Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì | ok [returned sheet 12-05] |
+| 131 | menuLabels.Unified Addresses | Unified Addresses | Unified Addresses | Àwọn Àdírẹ́sì Àpapọ̀ | ok [returned sheet 12-05] |
+| 132 | menuLabels.Viewing Keys | Viewing Keys | Viewing Keys | Àwọn Kọ́kọ́rọ́ Ìwòran | ok [returned sheet 12-05] |
+| 133 | menuLabels.FROST Threshold Signatures | FROST Threshold Signatures | FROST Threshold Signatures | Àwọn Ìfọwọ́sí Ààlà FROST | ok [returned sheet 12-05] |
+| 134 | menuLabels.Shielded Assets (ZSAs) | Shielded Assets (ZSAs) | Shielded Assets (ZSAs) | Àwọn Dúkìá Tí a Dáàbò Bo ní Ìkọ̀kọ̀ (ZSAs) | ok [returned sheet 12-05] |
+| 135 | menuLabels.Post-Quantum Security | Post-Quantum Security | Post-Quantum Security | Ààbò Lẹ́yìn-Kuántọ̀mù | Loandword“Lẹ́yìn-Kuántọ̀mù” was adopted for “Post Quantum” [returned sheet 12-05] |
+| 136 | menuLabels.Browse all Learn Zcash | Browse all Learn Zcash | Browse all Learn Zcash | Ṣàwárí Gbogbo Abala Ìkẹ́kọ̀ọ́ Zcash | ok [returned sheet 12-05] |
+| 137 | menuLabels.Browse all Ecosystem | Browse all Ecosystem | Browse all Ecosystem | Ṣàwárí Gbogbo Ẹ̀ka Ètò Àyíká | ok [returned sheet 12-05] |
+| 138 | menuLabels.Browse all articles | Browse all articles | Browse all articles | Ṣàwárí Gbogbo Àwọn Àpilẹ̀kọ | ok [returned sheet 12-05] |
 
 ## Yellow coin menu (bottom right)
 (`exploreMenu`: 15 labels)
@@ -270,20 +270,20 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 |---:|---|---|---|---|---|
 | 1 | sideMenu.navigation | Navigation | Ìtọ́sọ́nà | Ìtọ́sọ́nà | "Ìtọ́sọ́nà" is more preferable |
 | 2 | sideMenu.explore | Explore | Ṣàwárí | Ṣàwárí | Well Translated |
-| 3 | sideMenu.continueReading.heading | Continue reading | Continue reading |  | [Steward: added since PR #2835; please review and confirm.] |
-| 4 | sideMenu.continueReading.previous | Previous | Previous |  | [Steward: added since PR #2835; please review and confirm.] |
-| 5 | sideMenu.continueReading.next | Next | Next |  | [Steward: added since PR #2835; please review and confirm.] |
-| 6 | sideMenu.continueReading.nextStep | Next step | Next step |  | [Steward: added since PR #2835; please review and confirm.] |
+| 3 | sideMenu.continueReading.heading | Continue reading | Continue reading | Tẹ̀síwájú Nínú Kíkà | ok [returned sheet 12-05] |
+| 4 | sideMenu.continueReading.previous | Previous | Previous | Tẹ́lẹ̀ | ok [returned sheet 12-05] |
+| 5 | sideMenu.continueReading.next | Next | Next | Tó Kàn | ok [returned sheet 12-05] |
+| 6 | sideMenu.continueReading.nextStep | Next step | Next step | Ìgbésẹ̀ Tó Kàn | ok [returned sheet 12-05] |
 
 ## Language menu and search buttons
 (`common`: 7 labels)
 
 | # | ID | English | Yoruba | ✅ Confirmed | Notes |
 |---:|---|---|---|---|---|
-| 1 | common.language | Language | Èdè |  | [Steward: added since PR #2835; please review and confirm.] |
-| 2 | common.search | Search | Wíwá kiri |  | [Steward: added since PR #2835; please review and confirm.] |
-| 3 | common.close | Close | Pa dé |  | [Steward: added since PR #2835; please review and confirm.] |
-| 4 | common.languageSearch | Search languages | Ṣe àwárí àwọn èdè |  | [Steward: added since PR #2835; please review and confirm.] |
-| 5 | common.languageSuggested | Suggested | A dámọ̀ràn |  | [Steward: added since PR #2835; please review and confirm.] |
-| 6 | common.languageAll | All languages | Gbogbo awọn ede |  | [Steward: added since PR #2835; please review and confirm.] |
-| 7 | common.languageNone | No language found | A ko ri ede kankan |  | [Steward: added since PR #2835; please review and confirm.] |
+| 1 | common.language | Language | Èdè | Èdè | ok [returned sheet 12-05] |
+| 2 | common.search | Search | Wíwá kiri | Ṣàwárí | The Yoruba word"Ṣàwárí"can be used for “Explore"or"Discover"or"Search". [returned sheet 12-05] |
+| 3 | common.close | Close | Pa dé | Pa dé | The Yoruba word “Pa dé”is more sutable. We can also have another Yoruba word like “Tì” which also means to “lock” or “close” but “Padé“isstill more preferable in this context. [returned sheet 12-05] |
+| 4 | common.languageSearch | Search languages | Ṣe àwárí àwọn èdè | Ṣàwárí Àwọn Èdè | ok [returned sheet 12-05] |
+| 5 | common.languageSuggested | Suggested | A dámọ̀ràn | Àbá | ok [returned sheet 12-05] |
+| 6 | common.languageAll | All languages | Gbogbo awọn ede | Gbogbo Èdè | ok [returned sheet 12-05] |
+| 7 | common.languageNone | No language found | A ko ri ede kankan | A kò rí èdè kankan | ok [returned sheet 12-05] |
