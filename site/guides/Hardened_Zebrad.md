@@ -123,6 +123,37 @@ sudo systemctl daemon-reload
 
 Zebra writes a new cookie each time it starts, readable only by the `zebra` user (mode 600), and deletes it when it stops. Read it with `sudo`, as below. Don't add an `ExecStartPost=` line that changes the cookie's mode: it can run before zebrad has written the cookie, and a failed `ExecStartPost=` command stops the service.
 
+## Keep zebrad upgraded: every release stops itself
+
+Each Zebra release has an end-of-support height on Mainnet. For its last 4 days, zebrad logs `Your Zebra release is too old and it will stop running`. Once the chain passes that height, zebrad halts with a `Zebra refuses to run` panic about 10 seconds after every start. `Restart=on-failure` can't get past this: the service keeps restarting into the same halt until you install a newer release.
+
+| Release | Stops on Mainnet |
+|---------|------------------|
+| [7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) (22 October 2026) | after block 3,684,728, around 17 December 2026 |
+| [7.1.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.1.0) (16 November 2026) | around 10 December 2026 |
+| [7.2.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0) (1 December 2026) | after block 3,684,728, around 17 December 2026 |
+
+So a node that moved to 7.1.0 stops a week before one still on 7.0.0. These dates come from each release's `end_of_support.rs` and release notes (checked 2 December 2026). 7.2.0 also fixes three ways a peer could stall a node's sync or crash it, so the Zebra team asks every node operator to upgrade. Testnet nodes don't halt.
+
+zebrad logs the height it runs until once an hour, so you can check your own node:
+
+```
+journalctl -u zebrad --since "-2h" | grep -E "supported until block|stop running at block"
+```
+
+To upgrade, build the new release, then stop the service before replacing the binary (copying over a running binary fails with "Text file busy"):
+
+```
+rustup update
+cargo install --locked --force zebrad
+sudo systemctl stop zebrad
+sudo cp ~/.cargo/bin/zebrad /usr/local/bin/zebrad
+sudo chown root:root /usr/local/bin/zebrad
+sudo chmod 755 /usr/local/bin/zebrad
+sudo systemctl start zebrad
+zebrad --version
+```
+
 ## Daily Usage - Single-Command Workflow
 
 | Action                  | Command                                      | Notes |
