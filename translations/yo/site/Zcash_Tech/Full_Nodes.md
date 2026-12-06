@@ -94,7 +94,7 @@ Nípa ṣíṣiṣẹ́ gbogbo nọ́mbà kan, o ń ran lọ́wọ́ láti mú k
 
 Èyí ń ran lọ́wọ́ láti dènà ìṣàkóso ọ̀tá àti láti jẹ́ kí nẹ́tíwọ́ọ̀kì náà le koko sí àwọn irú ìdàrúdàpọ̀ kan.
 
-Àwọn olùfúnni DNS fi àkójọ àwọn nódù mìíràn tí a lè gbẹ́kẹ̀lé hàn nípasẹ̀ olupin tí a ṣe sínú rẹ̀. Èyí ń jẹ́ kí àwọn Ìṣípò Owó tàn káàkiri Nẹ́tíwọ́ọ̀kì náà. Àwọn olùfúnni DNS ti Zcash Foundation ń ṣiṣẹ́ [Zeeder](https://github.com/ZcashFoundation/zeeder), olùfúnni DNS tí a kọ ní Rust tó rọ́pò dnsseeder tí ó dá lórí CoreDNS rẹ̀. Àwọn àwòrán rẹ̀ ni a tẹ̀ jáde gẹ́gẹ́ bí `zfnd/zeeder`; wọ́n ń yọ orúkọ `zfnd/dnsseeder` àgbà náà kúrò ní lílò.
+Àwọn olùfúnni DNS fi àkójọ àwọn nódù mìíràn tí a lè gbẹ́kẹ̀lé hàn nípasẹ̀ olupin tí a ṣe sínú rẹ̀. Èyí ń jẹ́ kí àwọn Ìṣípò Owó tàn káàkiri Nẹ́tíwọ́ọ̀kì náà. Àwọn olùfúnni DNS ti Zcash Foundation ń ṣiṣẹ́ [Zeeder](https://github.com/ZcashFoundation/zeeder), olùfúnni DNS tí a kọ ní Rust tó rọ́pò dnsseeder tí ó dá lórí CoreDNS rẹ̀. Àwọn àwòrán rẹ̀ ni a tẹ̀ jáde gẹ́gẹ́ bí `zfnd/zeeder`; orúkọ `zfnd/dnsseeder` àtijọ́ náà ń jáde ní lílò.
 
 ### Àwọn Ìṣirò Nẹ́tíwọ́ọ̀kì
 
