@@ -41342,11 +41342,11 @@
       "edited": false
     },
     "guides/Crosslink_Feature_Net.md": {
-      "src": "sha256:cfb3579385f3f96fa2d3199d13f3955404bf1d45d1f60e6b76732f008ea64086",
-      "src_commit": "6ae44f812db74fd21e83fcb66ce903e0be08d52c",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+handfix",
+      "src": "sha256:b4a991a1fc913026df30fcfdeb2c51b3edb6c167daaea8892888ce6eb94ca764",
+      "src_commit": "6f129d6ab63bf6abe7ae13d7cffb2ddcfa99d7b0",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Free2Z_Livestreaming.md": {
@@ -41736,6 +41736,14 @@
     "guides/Zcash_NixOS.md": {
       "src": "sha256:5bd21cd168904d8f93145d68ca2583387886b942e7eb4c2927356899fbfc6e7e",
       "src_commit": "55276473c32ad771ef601be69f3c4cf972f1c718",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Run_A_ZEC_Fundraising_Campaign.md": {
+      "src": "sha256:ff4e65b72ab486d7dc066cf4bc0e22d218d74e021e30516f7d997646f50e0002",
+      "src_commit": "6f129d6ab63bf6abe7ae13d7cffb2ddcfa99d7b0",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
