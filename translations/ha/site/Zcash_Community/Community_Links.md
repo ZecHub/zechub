@@ -75,6 +75,6 @@ Zcash na da gagarumar kasancewa a duniya a X. Ga muhimman asusun da za ku iya bi
 
 - [Zcash Shafin yanar gizon al'umma](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
-- [Zcash Cibiyar tallafi](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
+- [Zcash Cibiyar tallafin kudi](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
 - [Zcash Jakadun Duniya](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Bayanin shirin a wannan wiki
 - [ZEC Bounties](https://bounties.zechub.wiki/)
