@@ -39822,11 +39822,11 @@
       "edited": false
     },
     "Privacy_Tools/GrapheneOS.md": {
-      "src": "sha256:80710a658629d87273ce578082f17124926b917e0fa9ffcfab994c63a83cfdb1",
-      "src_commit": "45bf9bad053e2227c25d8ab4aef19c0f22792bc3",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static",
+      "src": "sha256:aa1bcb9fb0e34b4aec8e0719167283204a77e8c4d3107ceca1145aabe03eaed7",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Privacy_Tools/Namada_Protocol.md": {
@@ -39862,11 +39862,11 @@
       "edited": false
     },
     "Privacy_Tools/Secure_Messengers.md": {
-      "src": "sha256:5a1144a7e71b7e82be05d489872f3d3e8117bef9667693861bdfae06faa1431e",
-      "src_commit": "8a2839e166263d5316bd6216c0c9fa4a1c7e3a16",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static",
+      "src": "sha256:b51972742bad5fc01cb471e18b9f729be805e6ac364c66ee5581c82ad9c1d626",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -39958,11 +39958,11 @@
       "edited": false
     },
     "Research/What_25_Second_Blocks_Actually_Change.md": {
-      "src": "sha256:91f4a8bb0da41bd6cf4fcbe6be189351c0aada633aa0753ae75c7806a620037e",
-      "src_commit": "6ae44f812db74fd21e83fcb66ce903e0be08d52c",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static",
+      "src": "sha256:fe42860de172ec2d653fb9f765177f0b9f6ba17a967e1d9f4adc69201161f694",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Research/ZK_Shielded_Asset_Platforms.md": {
@@ -40230,11 +40230,11 @@
       "edited": false
     },
     "Using_Zcash/Metamask_Snap.md": {
-      "src": "sha256:a2aaef577258aa54dd82db9874d0e04a079171c7ca9654a70593fffaf8f1f6fd",
-      "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
-      "engine": "gt",
+      "src": "sha256:a7bf3063fd468e2bbc4337c42c141fbb80e39a65862a1e92ed73f140770ce102",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Using_Zcash/Mobile_Top_Ups.md": {
@@ -40286,11 +40286,11 @@
       "edited": false
     },
     "Using_Zcash/Shielded_Pools.md": {
-      "src": "sha256:a76e6af3f1e9409005fe6edc47b2df45361e4f0c29c711e77c626aa2b7d82f84",
-      "src_commit": "6ae44f812db74fd21e83fcb66ce903e0be08d52c",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+handfix",
+      "src": "sha256:0820756ee8c4762134e106c16def3243c10dfcb22c54aa2416e6492ead17a6de",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Using_Zcash/Solana_ZEC_to_Shielded.md": {
@@ -40526,11 +40526,11 @@
       "edited": false
     },
     "Zcash_Community/ZFAV_Club/Guides/Website_On_IPFS.md": {
-      "src": "sha256:91c94c8143a8c17e9ae391edc2e2da15f61a63a6df46aee36630c41e67abc800",
-      "src_commit": "fd4274d9da6248ee64200935954158b1df671b46",
-      "engine": "nllb",
-      "mode": "seed",
-      "tool": "nllb-200-3.3B",
+      "src": "sha256:0f420b2c3eac86a8497436e4d44086dbcaf376c91ed1a45d75141d4a7301f052",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Zcash_Ecosystem_Security.md": {
@@ -40702,11 +40702,11 @@
       "edited": false
     },
     "Zcash_Tech/Blossom.md": {
-      "src": "sha256:71b30876f53bce7747855fec114eaa6f8e4673eb6b95bc7da4b3acf0893166ea",
-      "src_commit": "54589f386caf9c657b85a0541e5503dfd25be1fb",
-      "engine": "nllb",
-      "mode": "full",
-      "tool": "nllb-200-3.3B+gloss-restore+prose-retranslate+table-rebuild+verbatim-columns",
+      "src": "sha256:d15a72a065868ad5b8be824eeb41343fa902d5000d96e66bec2f30ec14ab6ac4",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Tech/Canopy.md": {
@@ -40774,11 +40774,11 @@
       "edited": false
     },
     "Zcash_Tech/Ironwood.md": {
-      "src": "sha256:a0db636cfc7c45103d9b8f5dcc5d2d10f30e6cf16056461ac37be1de9193b40c",
-      "src_commit": "6ae44f812db74fd21e83fcb66ce903e0be08d52c",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+handfix",
+      "src": "sha256:d68d57060641145517cccca5fde504952e5f0efb0e51fb0107df46594bf80bbb",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Tech/Is_Zcash_Post_Quantum.md": {
@@ -40814,11 +40814,11 @@
       "edited": false
     },
     "Zcash_Tech/NU6_1.md": {
-      "src": "sha256:eff5943eebcafc1a6ddfdd4fcef1aa9ff6a0012582056fefd28d37319c030f36",
-      "src_commit": "54589f386caf9c657b85a0541e5503dfd25be1fb",
-      "engine": "nllb",
-      "mode": "full",
-      "tool": "nllb-200-3.3B+table-rebuild+verbatim-columns",
+      "src": "sha256:33a367e4e3c9bab7d5d48dc7154f052bf595f3e38e0cc0fa26e577ac0c6cee1e",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Tech/NU6_2.md": {
@@ -40870,11 +40870,11 @@
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
-      "src": "sha256:46adbceb98909457df39dd616c02232ba6670216b2c75e83179a0fe985bd8672",
-      "src_commit": "db0af74c5294ef0fb3ebf3b47d308a4426eace68",
-      "engine": "nllb",
+      "src": "sha256:7f7183039c68d2ccfc4928d90dc72def34ed9e85216a29d69e023a315d33f2fc",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
       "mode": "full",
-      "tool": "nllb-200-3.3B",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Tech/Project_Tachyon.md": {
@@ -40990,11 +40990,11 @@
       "edited": false
     },
     "Zcash_Tech/Zallet.md": {
-      "src": "sha256:77bd37c9239d284999283646a638368ec97e1d588a27dd789470b2a90ff82bc6",
-      "src_commit": "77643fa2540176b0c4f1a64214e8b6fd911d796d",
-      "engine": "nllb",
-      "mode": "full",
-      "tool": "nllb-200-3.3B+table-rebuild+handfix",
+      "src": "sha256:464cfd5705a59c1b07c813a01f3760febb04843f90c78bdc91068c4a02eddd72",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Tech/Zcash_Shielded_Assets.md": {
@@ -41246,11 +41246,11 @@
       "edited": false
     },
     "contribute/Contributing_Guide.md": {
-      "src": "sha256:505e09ee91fa06780ac39513bf493ea7917cb4f1f66b41050837a99436ff6440",
-      "src_commit": "1016455f585ca46eda1781a8114b34dcd0028942",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+handfix",
+      "src": "sha256:6ecdc421ff20fbf67147c8893d5a6f41259331ee473ba68fb3914adc3935ae06",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "contribute/Help_build_ZecHub.md": {
@@ -41310,11 +41310,11 @@
       "edited": false
     },
     "guides/Avalanche_RedBridge.md": {
-      "src": "sha256:04f2e255018d1fd2894c5e988005cdbe45a6d294cc2f95667f5754c3ca589856",
-      "src_commit": "fd0376b581bd0ee289bbb635db12a73197ace6a7",
-      "engine": "gt",
+      "src": "sha256:cb34c115b6c5ffc09e8f4243b1f1ebd54594b065d7b50b77a1a146ac9097ebb0",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
@@ -41374,11 +41374,11 @@
       "edited": false
     },
     "guides/Keystone_Zashi.md": {
-      "src": "sha256:15b7c09661a203c63219c5a4858db18a8e6fffa339f92fcfb2bd38fbe2ac37b9",
-      "src_commit": "7811f6891f5fc8fb8c95bb618af29ca60e709274",
-      "engine": "nllb",
-      "mode": "seed",
-      "tool": "nllb-200-3.3B+linkrepair+jsx-restore",
+      "src": "sha256:2120351290dbf68a5632244f14852e2a87c2df668f4d51919e315a7896e51dce",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Ledger_Shielded_ZEC.md": {
@@ -41446,11 +41446,11 @@
       "edited": false
     },
     "guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md": {
-      "src": "sha256:53f77ab4f79ee80ce2328775dcf06979842889e69594bb598a662a9a12d0e3b8",
-      "src_commit": "1016455f585ca46eda1781a8114b34dcd0028942",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+handfix",
+      "src": "sha256:67fe70053b917411080fe1898fb381b417509ccd9edd32e8bf51db0b9e46ed1d",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Raspberry_pi_4_Zebra_Node.md": {
@@ -41478,11 +41478,11 @@
       "edited": false
     },
     "guides/Using_ZEC_in_DeFi.md": {
-      "src": "sha256:d2037d456b142ce5b69998702440cb495589656b425072d939065eb0cfb9ffeb",
-      "src_commit": "29f23e4038b2325e28039c352c5ce5d674b40be5",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+handfix",
+      "src": "sha256:4db9c0878f6acec34ebdd45ca1097bad1b8b8b54feb7baa156a7dace92cab081",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Verifying_Zcash_Releases.md": {
@@ -41619,6 +41619,110 @@
       "engine": "nllb",
       "mode": "seed",
       "tool": "nllb-200-3.3B",
+      "edited": false
+    },
+    "guides/Akash_Network_Zakura.md": {
+      "src": "sha256:61dacd54fd568c6f34b311f206e4bd6e99f183c11c3c1ed58927d2a09c7b0f8a",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Js.md": {
+      "src": "sha256:8d87ddbb580e85508d6f9adf263cb046d05b24e75dab8706c8004c0e1eab7120",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Tech/Zinder.md": {
+      "src": "sha256:73023fdc4d6232f74b3cf1f8a2368383cb78d14cd555dc2bccf5de1c91557d49",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Akash.md": {
+      "src": "sha256:2c3ebc4b8ac69248ec131836e65a0720d8f4f6127fefdc37a1ea530bc1965b72",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Tech/NU7.md": {
+      "src": "sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Thus_Spoke_Zakura_Local.md": {
+      "src": "sha256:cb5e38af4e724832b7d7e884d1d6ce3c5e9e9bc3120c158747dd1580ba334777",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Agent_Skills.md": {
+      "src": "sha256:e790dc34d6a05481aacca30ab43e26137c9c2c55ac84d6ffee6e14e9fbff32ae",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Tech/Detecting_Shielded_Payments.md": {
+      "src": "sha256:5690a2db9d11520fdafaf4031cce424727b29ae233196a8a84bc3be8b836d8c1",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Tech/Network_Sustainability_Mechanism.md": {
+      "src": "sha256:3d5bbd48f16169265801fa4193946ce8a4962162a3f9334c79814d2aea761ddb",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Cold_Storage_Cupcake_LeekWallet.md": {
+      "src": "sha256:656d7f77a2a1aba8594c963cea1dc0844a6fdca1db31c56c1dbb95bf11ad0e3c",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "guides/Zcash_Stack.md": {
+      "src": "sha256:6ba618ad013d31da7bfe562ceab1fc90e5592672ac0a93015a6788f093af147c",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Start_Here/Fungibility_Explained_Simply.md": {
+      "src": "sha256:8db43305653612356792e3560f77aa0e56fc69bd92c2e00f8d6f18e2167f138e",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
+    },
+    "Zcash_Use_Cases/Donate_ZEC_And_Claim_A_US_Tax_Deduction.md": {
+      "src": "sha256:2bbb453e6d8419d2ba893a9032556ec1701c5e34dc895a28a863a8725c30f5b9",
+      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     }
   },
