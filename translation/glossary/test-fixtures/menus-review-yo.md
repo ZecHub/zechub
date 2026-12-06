@@ -43,9 +43,9 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 16 | navigation.usingZcash.buyingZec | Buying ZEC | Rírà ZEC | Rírà ZEC | Buying ZEC is  Rírà ZEC |
 | 17 | navigation.usingZcash.faucets | Faucets | Awọn faucets | keep English | keep English |
 | 18 | navigation.usingZcash.wallets | Wallets | Àwọn pọ́ọ̀sì | Àwọn Àpò Owó | Zcash Wallets; [Steward consistency: the parent menu already establishes Zcash; use the same short rendering as the other Wallets labels.] |
-| 19 | navigation.usingZcash.exchanges | Exchanges | Ìpàdé | Ilé paṣípààrọ̀ | Ilé paṣípààrọ̀ is more okay |
+| 19 | navigation.usingZcash.exchanges | Exchanges | Ìpàdé | Ilé Pẹpẹ Pàṣípààrọ̀ | Reviewer 12-05: exchanges = Pẹpẹ Pàṣípààrọ̀. Ilé paṣípààrọ̀ is more okay |
 | 20 | navigation.usingZcash.blockExplorers | Block Explorers | Àwọn Olùwádìí Àpáàdì | Àwọn Aṣàwárí Búlọ́ọ̀kù | "Aṣàwárí" means "Explorer" while "Búlọ́ọ̀kù" means "Block". Combining this gives "Àwọn Aṣàwárí Búlọ́ọ̀kù" |
-| 21 | navigation.usingZcash.shieldedPools | Shielded Pools | Àwọn Erékùṣù Tí Wọ́n Fi Ààbò Bo | Púùlù Aláàbò | It's better to treat this as a Yoruba loanword |
+| 21 | navigation.usingZcash.shieldedPools | Shielded Pools | Àwọn Erékùṣù Tí Wọ́n Fi Ààbò Bo | Púùlù Tí a dáàbò bò | Reviewer 12-05: shielded = Tí a dáàbò bò in all contexts. It's better to treat this as a Yoruba loanword |
 | 22 | navigation.usingZcash.transparentExchangeAddresses | Transparent Exchange Addresses | Àwọn Adirẹsi Àdásílẹ̀ | Àdírẹ́sì Gbangba | "Àdírẹ́sì Gbangba" means "Public/transparent Address" and this best fit in the description |
 | 23 | navigation.usingZcash.transactions | Transactions | Àwọn Àdéhùn | Àwọn Ìṣípò Owó | "Àwọn Àdéhùn" means "Promises" which doesn't fit into the description. "Ìṣípò Owó" can be used in this case. |
 | 24 | navigation.usingZcash.memos | Memos | Àwọn ìwé ìrántí | Àwọn Ọ̀rọ̀ Ìfiránṣẹ́ | "Àwọn ìwé ìrántí" is related to "note of remembrance". It's best we make use of "Àwọn Ọ̀rọ̀ Ìfiránṣẹ́" |
@@ -54,7 +54,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 27 | navigation.usingZcash.paymentProcessors | Payment Processors | Awọn Oluṣakoso Isanwo | Àwọn Olùṣètò Ìsanwó | Àwọn Olùṣètò Ìsanwó is more prefferable |
 | 28 | navigation.usingZcash.recoveringFunds | Recovering Funds | Gbígba Owó Pa Dà | Gbígbà Owó Padà | We can use either "Gbígbà Owó Padà" or "Ìgbàpadà Owó" |
 | 29 | navigation.usingZcash.tools | Tools | Àwọn irinṣẹ́ | Àwọn irinṣẹ́ | Àwọn irinṣẹ́ or "Ohun èlò" can be used. |
-| 30 | navigation.usingZcash.useCases | Use Cases | Lo Àwọn Àkọsílẹ̀ | Àwọn Àpẹẹrẹ lílò | The word "Use Cases" can be translated as Àwọn "Àpẹẹrẹ lílò" or "Àwọn Ọ̀nà Ìlò" |
+| 30 | navigation.usingZcash.useCases | Use Cases | Lo Àwọn Àkọsílẹ̀ | Àwọn Àpẹẹrẹ Ìlò | Reviewer 12-05: Use Cases = Àpẹẹrẹ Ìlò. The word "Use Cases" can be translated as Àwọn "Àpẹẹrẹ lílò" or "Àwọn Ọ̀nà Ìlò" |
 | 31 | navigation.usingZcash.useCasesSubmenu.startHere | Start Here | Bẹ̀rẹ̀ Níbí | Bẹ̀rẹ̀ Níbí | "Bẹ̀rẹ̀ Níbí" means "Start here" |
 | 32 | navigation.usingZcash.useCasesSubmenu.acceptPayments | Accept Payments | Gba Àwọn Ìsanwó | Gba Àwọn Ìsanwó | "Gba Àwọn Ìsanwó" means receive or accept payments. |
 | 33 | navigation.usingZcash.useCasesSubmenu.freelancePrivacy | Freelance Privacy | Ìpamọ́ Ọ̀rọ̀ Òmìnira | Ìpamọ́ fún Iṣẹ́ Aládàáni | If you want something short, it's preferable to go with "Ìpamọ́ Iṣẹ́ Aládàáni" but if we were to consider more appropriate text, the yoruba word would have been "Ààbò Ìpamọ́ fún Àwọn Òṣìṣẹ́ Aládàáni” which means "Privacy Protection for Freelancers" |
@@ -90,7 +90,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 63 | navigation.guidesSubmenu.blockchainExplorers | Blockchain Explorers | Àwọn Olùwádìí Blockchain | Àwọn Ẹ̀rọ Ìṣàwárí Blockchain | "Àwọn Ẹ̀rọ Ìṣàwárí Blockchain" still more preferable |
 | 64 | navigation.guidesSubmenu.btcPayServerPlugin | BTCPayServer Plugin | BTCPayServer Àwòrán-ìdílé | Àfikún Ètò BTCPayServer | "Àfikún Ètò BTCPayServer" still more preferable or you can also make use of "Púlọ́gìnì BTCPayServer" if you prefer using the loanword |
 | 65 | navigation.guidesSubmenu.visualizingZcashNetwork | Visualizing the Zcash Network | Ṣíṣe àwòrán Ìpínlẹ̀ Zcash | Ṣíṣe Àfihàn Nẹ́tíwọ́ọ̀kì Zcash | "Ṣíṣe Àfihàn Nẹ́tíwọ́ọ̀kì Zcash" still preferable |
-| 66 | navigation.guidesSubmenu.visualizingZcashAddresses | Visualizing Zcash Addresses | Fífi ojú wo àwọn Adirẹsi Zcash | Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash | "Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash" is more preferable |
+| 66 | navigation.guidesSubmenu.visualizingZcashAddresses | Visualizing Zcash Addresses | Fífi ojú wo àwọn Adirẹsi Zcash | Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash(À) | Reviewer 12-05: Visualizing Zcash Addresses uses Àdírẹ́sì Zcash(À). "Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash" is more preferable |
 | 67 | navigation.guidesSubmenu.zcashImprovementProposals | Zcash Improvement Proposals | Àwọn Àbá fún Àtúnṣe Zcash | Àwọn Àbá Ìmúdàgbàsókè Zcash | They are both correct but "Àwọn Àbá Ìmúdàgbàsókè Zcash" is more preferable |
 | 68 | navigation.guidesSubmenu.zingolibAndZainoTutorial | Zingolib and Zaino Tutorial | Zingolib àti Zaino Tutorial | Ẹ̀kọ́ Ìtọ́nisọ́nà nípa Zingolib àti Zaino | "Ẹ̀kọ́ Ìtọ́nisọ́nà nípa Zingolib àti Zaino" more preferable |
 | 69 | navigation.guidesSubmenu.zenithInstallation | Zenith Installation | Ìfipèsè Zenith | Fífi Zenith Sórí Ẹ̀rọ | "Fífi Zenith Sórí Ẹ̀rọ" is more preferable |
@@ -142,7 +142,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 37 | menuLabels.Recovering Funds | Recovering Funds | Gbígba Owó Pa Dà | Gbígbà Owó Padà | We can use either "Gbígbà Owó Padà" or "Ìgbàpadà Owó" |
 | 38 | menuLabels.Research | Research | Ìwádìí | Ìwádìí | Well Translated |
 | 39 | menuLabels.Send Money Privately | Send Money Privately | Fi Owó Ránṣẹ́ Láìsí Ẹnì Kan Tó Mọ | Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀ | Both statements are both correct but it's preferable to go with the one with lesser word usage which makes "Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀" more preferrable |
-| 40 | menuLabels.Shielded Pools | Shielded Pools | Àwọn Erékùṣù Tí Wọ́n Fi Ààbò Bo | Púùlù Aláàbò | It's better to treat this as a Yoruba loanword |
+| 40 | menuLabels.Shielded Pools | Shielded Pools | Àwọn Erékùṣù Tí Wọ́n Fi Ààbò Bo | Púùlù Tí a dáàbò bò | Reviewer 12-05: shielded = Tí a dáàbò bò in all contexts. It's better to treat this as a Yoruba loanword |
 | 41 | menuLabels.Sitemap | Sitemap | Àwòrán ojúlé | Àwòrán Ìtọ́sọ́nà Ojú-Òpó | "Àwòrán Ìtọ́sọ́nà Ojú-Òpó" is more preferable |
 | 42 | menuLabels.Start Here | Start Here | Bẹ̀rẹ̀ Níbí | Bẹ̀rẹ̀ Níbí | Well Translated |
 | 43 | menuLabels.Store | Store | Ìpamọ́ | Ilé-Ìtajà | Reviewer asked for context. This is the ZecHub merchandise shop at zechub.store; reusing the reviewer-preferred wording from "Shop". |
@@ -150,13 +150,13 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 45 | menuLabels.Transactions | Transactions | Àwọn Àdéhùn | Àwọn Ìṣípò Owó | Àwọn Àdéhùn" means "Promises" which doesn't fit into the description. "Ìṣípò Owó" can be used in this case. |
 | 46 | menuLabels.Transparent Exchange Addresses | Transparent Exchange Addresses | Àwọn Adirẹsi Àdásílẹ̀ | Àdírẹ́sì Gbangba | Àdírẹ́sì Gbangba" means "Public/transparent Address" and this best fit in the description |
 | 47 | menuLabels.Tutorials | Tutorials | Àwọn ẹ̀kọ́ | Àwọn ẹ̀kọ́ | Well translated |
-| 48 | menuLabels.Use Cases | Use Cases | Lo Àwọn Àkọsílẹ̀ | Àwọn Àpẹẹrẹ lílò | The word "Use Cases" can be translated as Àwọn "Àpẹẹrẹ lílò" or "Àwọn Ọ̀nà Ìlò" |
+| 48 | menuLabels.Use Cases | Use Cases | Lo Àwọn Àkọsílẹ̀ | Àwọn Àpẹẹrẹ Ìlò | Reviewer 12-05: Use Cases = Àpẹẹrẹ Ìlò. The word "Use Cases" can be translated as Àwọn "Àpẹẹrẹ lílò" or "Àwọn Ọ̀nà Ìlò" |
 | 49 | menuLabels.Using ZEC Privately | Using ZEC Privately | Lílo ZEC ní Ìkọ̀kọ̀ | Lílo ZEC ní Ìkọ̀kọ̀ | Well translated |
 | 50 | menuLabels.Using ZEC in DeFi | Using ZEC in DeFi | Lílo ZEC nínú DeFi | Lílo ZEC nínú DeFi | Well translated |
 | 51 | menuLabels.Using Zcash | Using Zcash | Lílo Zcash | Lílo Zcash | Well translated |
 | 52 | menuLabels.Visual Identity | Visual Identity | Àwòrán Ìdánimọ̀ | Ìdánimọ̀ Ojú-Ìwòran | They are both correct |
 | 53 | menuLabels.Visualizer | Visualizer | Àwòrán-ìwòye | Irinṣẹ́ Àfihàn | It's best we make use of "Irinṣẹ́ Àfihàn" because "Àwòrán-ìwòye" is more like "diagram" or "Visual Representation of something" |
-| 54 | menuLabels.Visualizing Zcash Addresses | Visualizing Zcash Addresses | Fífi ojú wo àwọn Adirẹsi Zcash | Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash | "Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash" is more preferable |
+| 54 | menuLabels.Visualizing Zcash Addresses | Visualizing Zcash Addresses | Fífi ojú wo àwọn Adirẹsi Zcash | Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash(À) | Reviewer 12-05. "Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash" is more preferable |
 | 55 | menuLabels.Visualizing the Zcash Network | Visualizing the Zcash Network | Ṣíṣe àwòrán Ìpínlẹ̀ Zcash | Ṣíṣe Àfihàn Nẹ́tíwọ́ọ̀kì Zcash | "Ṣíṣe Àfihàn Nẹ́tíwọ́ọ̀kì Zcash" still preferable |
 | 56 | menuLabels.Wallets | Wallets | Àwọn pọ́ọ̀sì | Àwọn Àpò Owó | "Àwọn Àpò Owó" is preferable. We can also have words like "Àwọn Àpamọ́wọ́" |
 | 57 | menuLabels.Ywallet FROST Demo | Ywallet FROST Demo | Ywallet FROST Àwòṣe | Àfihàn FROST Lórí Ywallet | "Àfihàn FROST Lórí Ywallet" is still okay |
@@ -178,7 +178,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 73 | menuLabels.Custodial Exchanges | Custodial Exchanges | Àwọn Ìpàdé Àdánwò | Àwọn Pẹpẹ Pàṣípààrọ̀ Olùtọ́jú Owó | " Àwọn Ìpàdé Àdánwò" is out of the context here as it means Trial Meetings / Test Sessions" |
 | 74 | menuLabels.Zcash Use Cases | Zcash Use Cases | Àwọn Àpẹẹrẹ Ìlò Zcash | Àwọn Àpẹẹrẹ Ìlò Zcash | Still Preferable |
 | 75 | menuLabels.Zcash Tech | Zcash Tech | Zcash Tech | Ìmọ̀-Ẹ̀rọ Zcash | "Ìmọ̀-Ẹ̀rọ Zcash" translates to Zcash Technology |
-| 76 | menuLabels.Privacy Tools | Privacy Tools | Àwọn irinṣẹ Ìpamọ́ | Àwọn Irinṣẹ́ Ààbò Àṣírí | Both forms are understandable; reviewer prefers “Àwọn Irinṣẹ́ Ààbò Àṣírí”. Ìpamọ́ and Àṣírí are related in this context. |
+| 76 | menuLabels.Privacy Tools | Privacy Tools | Àwọn irinṣẹ Ìpamọ́ | Àwọn Irinṣẹ́ fún Ààbò Àṣírí | Reviewer 12-05: option B for both Privacy Tools rows. Both forms are understandable; reviewer prefers “Àwọn Irinṣẹ́ Ààbò Àṣírí”. Ìpamọ́ and Àṣírí are related in this context. |
 | 77 | menuLabels.Glossary & FAQ's | Glossary & FAQ's | Àkójọ ọ̀rọ̀ àti àwọn ìbéèrè tí a sábà máa ń béèrè | Àkójọ Ọ̀rọ̀ Ìtumọ̀ àti Àwọn Ìbéèrè Tó Wọ́pọ̀ | Both translations are correct but i prefer going with the one with shorter words which is "Àkójọ Ọ̀rọ̀ Ìtumọ̀ àti Àwọn Ìbéèrè Tó Wọ́pọ̀" |
 | 78 | menuLabels.Pay for AI | Pay for AI | Sanwó fún AI | Sanwó fún AI | Well translated |
 | 79 | menuLabels.Community Building | Community Building | Community Building | Ìdàgbàsókè Àwùjọ | We can also use word like "Ìkọ́jọpọ̀ Àwùjọ" |
@@ -255,7 +255,7 @@ Rows marked "Header bar: keep it short" sit side by side in the desktop header b
 | 6 | exploreMenu.Zcash Tech | Zcash Tech | Zcash Tech | Ìmọ̀-Ẹ̀rọ Zcash | "Ìmọ̀-Ẹ̀rọ Zcash" means Zcash Technologyy |
 | 7 | exploreMenu.Zcash Organizations | Zcash Organizations | Àwọn àjọ Zcash | Àwọn Àjọ Zcash | Well Translated \| [Steward normalization: capitalization aligned with the reviewer’s explicit form.] |
 | 8 | exploreMenu.Zcash Community | Zcash Community | Ìjọ Zcash | Àwùjọ Zcash | "Àwùjọ Zcash" is more okay |
-| 9 | exploreMenu.Privacy Tools | Privacy Tools | Àwọn irinṣẹ Ìpamọ́ | Àwọn Irinṣẹ́ fun Ààbò Àṣírí | "Àwọn Irinṣẹ́ fun Ààbò Àṣírí" is preferable |
+| 9 | exploreMenu.Privacy Tools | Privacy Tools | Àwọn irinṣẹ Ìpamọ́ | Àwọn Irinṣẹ́ fún Ààbò Àṣírí | Reviewer 12-05: option B + fún spelling. "Àwọn Irinṣẹ́ fun Ààbò Àṣírí" is preferable |
 | 10 | exploreMenu.Research | Research | Ìwádìí | Ìwádìí | Well Translated |
 | 11 | exploreMenu.Glossary & FAQs | Glossary & FAQs | Àkójọ ọ̀rọ̀ àti FAQs | Àkójọ Ọ̀rọ̀ Ìtumọ̀ àti Àwọn Ìbéèrè Tó Wọ́pọ̀ | Both translations are correct but i prefer going with the one with shorter words which is "Àkójọ Ọ̀rọ̀ Ìtumọ̀ àti Àwọn Ìbéèrè Tó Wọ́pọ̀" |
 | 12 | exploreMenu.Contribute | Contribute | Ṣètìlẹyìn | Ṣe àfikún | "Ṣe àfikún" is more preferable |
