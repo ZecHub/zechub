@@ -41682,7 +41682,7 @@
       "src_commit": "fd0376b581bd0ee289bbb635db12a73197ace6a7",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "guides/Zero-Knowledge_vs_Decoys.md": {
