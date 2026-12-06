@@ -142,3 +142,13 @@ ___
 - Website: https://leodex.io/
 - Deskripsi: Swap crosschain tanpa akun dan tanpa KYC. Kirim BTC, ETH, dan lainnya dari dompet, exchange, atau cold storage mana pun ke alamat deposit satu kali pakai dan terima ZEC — tidak memerlukan koneksi dompet.
 
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Situs web: https://ghostswap.io/zcash-exchange/
+- Deskripsi: Swap ZEC dengan lebih dari 1,600 koin, termasuk BTC, ETH, USDT dan XMR. Untuk memulai swap, kamu tidak perlu membuat akun, memberikan email, atau mengunggah identitas, dan koinnya langsung masuk ke dompetmu sendiri. Tersedia mirror onion Tor.
+

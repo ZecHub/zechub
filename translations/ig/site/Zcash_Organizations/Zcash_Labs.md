@@ -190,6 +190,12 @@ Enwere ike ịghọta ọrụ Zcash Labs dịka bridge [bridge] n'etiti teknụz
 
 ---
 
+## Ngwá ọrụ Onye mmepụta
+
+Zcash Labs na-ebipụtakwa ngwá ọrụ mepere emepe nke onye mmepụta [open-source developer tooling] na **[GitHub](https://github.com/zcashlabs)**. Nke a gụnyere **zcash.js**, SDK TypeScript/JavaScript (lee [Zcash Nduzi Onye Mmepụta JS](/guides/zcash-js)); **Thus Spoke Zakura**, gburugburu Regtest a pụrụ ihichapụ nke nwere node, sava e-akpa ego dị ọkụ [light wallet server], dashboard na faucet (lee [Thus Spoke Zakura na Akash](/guides/thus-spoke-zakura-akash)); na **zcash-skills**, otu nchịkọta nka ndị nnọchi anya [agent skills] nke na-enye ndị nnọchi anya AI na-ede koodu ihe ọmụma dị ugbu a banyere protocol, ọba akwụkwọ [libraries] na ngwá ọrụ nke Zcash (lee [Zcash Nka Ndị Nnọchi Anya](/guides/zcash-agent-skills)).
+
+---
+
 ## Ụzọ Maka Mmepe
 
 Mgbe e webatara nzukọ ahụ n'ihu ọha, Zcash Labs kwuru na e nwere ọrụ na njikọta ndị ọzọ a na-arụ mana a kabeghị mara ọkwa ha. A na-ezube iwepụta ozi gbasara ọrụ a nwayọọ nwayọọ ka ọrụ ọ bụla dị njikere ka e webata ya.

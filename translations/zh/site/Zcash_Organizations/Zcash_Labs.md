@@ -190,6 +190,12 @@ Zcash Labs 的角色可以理解为连接 Zcash 技术与实际采用需求的�
 
 ---
 
+## 开发者工具 [Developer Tools]
+
+Zcash Labs 还在 **[GitHub](https://github.com/zcashlabs)** 上发布开源开发者工具 [developer tooling]。其中包括 **zcash.js**，一个 TypeScript/JavaScript SDK（参见 [Zcash JS 开发者指南](/guides/zcash-js)）；**Thus Spoke Zakura**，一个包含节点、轻钱包服务器、仪表板和水龙头的一次性 Regtest 环境（参见 [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash)）；以及 **zcash-skills**，一组为 AI 编程代理提供关于 Zcash 协议、库和工具最新知识的代理技能（参见 [Zcash 代理技能](/guides/zcash-agent-skills)）。
+
+---
+
 ## 发展方向
 
 该组织向公众推出时，Zcash Labs 表示还有其他项目和集成正在进行，但尚未公布。有关这些工作的资讯计划在各项目准备好推出时逐步发布。

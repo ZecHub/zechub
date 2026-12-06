@@ -90,6 +90,8 @@ Jika kamu baru mengenal blockchain secara umum, [Mastering Bitcoin](https://gith
 
 [Arti](https://docs.rs/arti/latest/arti/) adalah implementasi Rust dari Tor, yang digunakan oleh zcash_client_backend untuk mengarahkan lalu lintas dompet. [Tailscale](https://github.com/tailscale/tailscale) muncul sebagai opsi untuk terhubung ke node yang kamu jalankan sendiri. [warp2](https://github.com/hhanh00/warp2) adalah implementasi sinkronisasi cepat oleh Hanh, meskipun belum diperbarui sejak 2023.
 
+Jika kamu membangun dengan agen coding AI, [Zcash Agent Skills](/guides/zcash-agent-skills) mencakup Zcash Labs' zcash-skills: catatan tentang stack saat ini (Zakura, Ironwood, light client, zcash.js) yang dibaca agen sebelum menulis kode. Periksa tanggal verifikasinya dibandingkan dengan halaman peningkatan jaringan.
+
 ## Komunitas dan acara
 
 R&D [Zcash Discord](https://discord.gg/6AK7keWFaK) adalah tempat diskusi pengembangan protokol dan dompet, dan [Zcash Community Forum](https://forum.zcashcommunity.com/) berisi proposal yang lebih panjang serta thread dukungan.

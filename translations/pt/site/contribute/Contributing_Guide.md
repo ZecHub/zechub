@@ -125,11 +125,11 @@ As páginas de idioma curadas em `translations/<locale>/site/` são acompanhadas
 
 #### Wiki do ZecHub: edição de um documento existente
 
-Às vezes, as informações da nossa documentação não estão totalmente corretas. Tudo bem. É por isso que a mantemos como código aberto! Se você encontrar algo que precisa ser alterado em um documento da wiki, vá até o rodapé do documento (que leva à sua página no GitHub) e sugira uma alteração por meio de um PR.
+Às vezes, as informações da nossa documentação não estão totalmente corretas. Tudo bem. É por isso que a mantemos como código aberto! Se você encontrar algo que precisa ser alterado em um documento da wiki, vá até o rodapé do documento (que leva à página de GitHub) e sugira uma alteração por meio de um PR.
 
 #### Wiki do ZecHub: link quebrado corrigido
 
-Se você encontrar um link quebrado ou algo importante escrito errado, vá até o rodapé do documento (que leva à sua página no GitHub) e sugira a alteração por meio de um PR.
+Se você encontrar um link quebrado ou algo importante escrito incorretamente, vá até o rodapé do documento (que leva à sua página no GitHub) e sugira a alteração por meio de um PR.
 
 #### Newsletter: nova edição
 

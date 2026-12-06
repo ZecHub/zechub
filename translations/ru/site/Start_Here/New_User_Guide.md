@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/New_User_Guide.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Руководство для нового пользователя Zcash
@@ -7,9 +7,9 @@
 ## Кратко
 
 - **Купите ZEC** на поддерживаемой бирже (Gemini, BitcoinVN и т. д.)
-- **Настройте shielded-кошелёк** (рекомендуются Zodl, Zingo или Zkool)
-- **Выведите** свои ZEC с биржи в ваш shielded-кошелёк
-- **Отправьте shielded-транзакцию** — ваш первый приватный платёж в Zcash
+- **Настройте защищённый кошелёк** (рекомендуются Zodl, Zingo или Zkool)
+- **Выведите** свои ZEC с биржи в ваш защищённый кошелёк
+- **Отправьте защищённую транзакцию** — ваш первый приватный платёж в Zcash
 - **Присоединяйтесь к сообществу** на форуме или в Discord
 
 ---
@@ -36,15 +36,15 @@
 
 В этой [статье объясняется](https://www.ledger.com/academy/not-your-keys-not-your-coins-why-it-matters), почему важно хранить *ZEC* в кошельке. 
 
-Мы рекомендуем использовать [shielded-кошелёк](https://zechub.wiki/wallets), потому что именно такие кошельки обеспечивают функции приватности, которые делают *ZEC* уникальным. 
+Мы рекомендуем использовать [защищённый кошелёк](https://zechub.wiki/wallets), потому что именно такие кошельки обеспечивают функции приватности, которые делают *ZEC* уникальным.
 
-Вот видео с обзором современных shielded-кошельков:
+Вот видео с обзором современных защищённых кошельков:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/6IIRRZ17Q74"
-    title="Zcash Shielded Wallets Explained"
+    title="Как устроены кошельки Zcash с поддержкой защищённых транзакций"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -65,7 +65,7 @@
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Avweu5V9QRc"
-    title="Coinbase + Zashi: Buy Zcash & Shield Instantly"
+    title="Coinbase и Zashi: покупка Zcash и мгновенный перевод в защищённый пул"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -75,15 +75,15 @@
 
 ---
 
-**Отправьте shielded-транзакцию**
+**Отправьте защищённую транзакцию**
 
-После того как вы внесли немного ZEC в свой кошелёк, вы готовы отправить полностью shielded, приватную транзакцию. Shielded-транзакция — это перевод ZEC, который полностью защищает приватность каждого участника. Вот несколько полезных советов по использованию shielded ZEC.
+После того как вы внесли немного ZEC в свой кошелёк, вы готовы отправить полностью защищённую, приватную транзакцию. Защищённая транзакция — это перевод ZEC, который полностью защищает приватность каждого участника. Вот несколько полезных советов по использованию защищённых ZEC.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/tEfQaYPV0UE"
-    title="Useful Tips when using Zcash 🔒"
+    title="Полезные советы по использованию Zcash 🔒"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -109,7 +109,7 @@
 ## Связанные страницы
 
 - [Что такое ZEC и Zcash](/start-here/what-is-zec-and-zcash) — Разберитесь в основах, прежде чем начинать
-- [Покупка ZEC](/using-zcash/buying-zec) — Полный список бирж, поддерживающих shielded-вывод
+- [Покупка ZEC](/using-zcash/buying-zec) — Полный список бирж, поддерживающих защищённый вывод
 - [Кошельки](/using-zcash/wallets) — Сравните все кошельки Zcash по функциям и платформам
-- [Shielded-пулы](/using-zcash/shielded-pools) — Узнайте, почему shielded-транзакции важны
+- [Защищённые пулы](/using-zcash/shielded-pools) — Узнайте, почему защищённые транзакции важны
 - [Транзакции](/using-zcash/transactions) — Как отправлять и получать ZEC приватно

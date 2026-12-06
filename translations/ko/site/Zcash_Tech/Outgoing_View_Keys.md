@@ -1,5 +1,5 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_Viewing_Keys.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="페이지 편집"/>
+<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_View_Keys.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # 발신 viewing key(OVK)

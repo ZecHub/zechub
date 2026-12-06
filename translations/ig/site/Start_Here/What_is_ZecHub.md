@@ -6,7 +6,7 @@
 # Gịnị bụ ZecHub?
 ---
 
-ZecHub bụ ọdụ mmụta decentralized maka Zcash. Ebumnuche nke [ZecHub](http://zechub.xyz) bụ ịnye ikpo okwu mmụta ebe ndị otu obodo nwere ike ịrụkọ ọrụ n'ịmepụta, ịkwado izi ezi, na ịkwalite ọdịnaya nke na-akwado usoro gburugburu ebe obibi [ecosystem] nke Zcash. Anyị na-eme nke a site n’ụfọdụ usoro.
+ZecHub bụ ọdụ mmụta decentralized maka Zcash. Ebumnuche nke [ZecHub](https://zechub.wiki) bụ ịnye ikpo okwu mmụta ebe ndị otu obodo nwere ike ịrụkọ ọrụ n'ịmepụta, ịkwado izi ezi, na ịkwalite ọdịnaya nke na-akwado usoro gburugburu ebe obibi [ecosystem] nke Zcash. Anyị na-eme nke a site n’ụfọdụ usoro.
 
 1. [Nkuzi](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Akwụkwọ wiki](https://zechub.wiki/)

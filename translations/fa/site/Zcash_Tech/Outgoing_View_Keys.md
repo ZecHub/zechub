@@ -1,4 +1,4 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_Viewing_Keys.md" target="_blank">
+<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_View_Keys.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
@@ -30,7 +30,7 @@
 
 یک سازنده کمکی، سیاست `Custom` را از یک مقدار 32 بایتی واحد ایجاد می‌کند تا OVK خارجی و داخلی هر دو یک کلید باشند.
 
-![مقایسهٔ سیاست‌های کلید مشاهدهٔ خروجی](/content-images/ovk-policies.webp)
+![Outgoing Viewing Key policy comparison](/content-images/ovk-policies.webp)
 
 به [مستندات OvkPolicy](https://zcash.github.io/librustzcash/rustdoc/latest/zcash_client_backend/wallet/enum.OvkPolicy.html) و [ZIP 310](https://zips.z.cash/zip-0310) مراجعه کنید.
 

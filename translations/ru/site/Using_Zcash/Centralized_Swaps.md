@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Centralized_Swaps.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Централизованные платформы для обмена
@@ -141,3 +141,12 @@ ___
 
 - Веб-сайт: https://leodex.io/
 - Описание: Кроссчейн-свопы без аккаунта и KYC. Отправляйте BTC, ETH и другие активы из любого кошелька, биржи или холодного хранилища на одноразовый адрес для депозита и получайте ZEC — подключение кошелька не требуется.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Сайт: https://ghostswap.io/zcash-exchange/
+- Описание: Обменивайте ZEC на более чем 1,600 монет, включая BTC, ETH, USDT и XMR. Для начала обмена не нужны аккаунт, электронная почта или загрузка удостоверения личности, а монеты поступают прямо на ваш кошелёк. Доступно Tor onion-зеркало.

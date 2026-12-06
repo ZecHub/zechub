@@ -1,4 +1,4 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_Viewing_Keys.md" target="_blank">
+<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Outgoing_View_Keys.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
@@ -30,7 +30,7 @@ I portafogli basati su `zcash_client_backend` selezionano un `OvkPolicy` quando 
 
 Un costruttore di comodità crea una politica `Custom` a partire da un singolo valore di 32 byte, così che sia l'OVK esterno che quello interno siano la stessa chiave.
 
-![Confronto tra le politiche delle chiavi di visualizzazione in uscita](/content-images/ovk-policies.webp)
+![Outgoing Viewing Key policy comparison](/content-images/ovk-policies.webp)
 
 Consulta la documentazione [OvkPolicy](https://zcash.github.io/librustzcash/rustdoc/latest/zcash_client_backend/wallet/enum.OvkPolicy.html) e [ZIP 310](https://zips.z.cash/zip-0310).
 

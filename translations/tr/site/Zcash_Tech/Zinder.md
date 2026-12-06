@@ -130,7 +130,7 @@ Cüzdan hizmeti çalıştırma kılavuzuna göre:
 
 * [Zinder GitHub deposu](https://github.com/ZcashFoundation/zinder)
 * [Zinder sürümleri](https://github.com/ZcashFoundation/zinder/releases) ve [değişiklik günlüğü](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [Zinder nedir, ne değildir](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* [Bir VM’ye dağıtım](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) ve [cüzdan hizmeti imajı](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md) çalıştırma kılavuzları
+* [Zinder nasıl çalışır](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) dağıtımı ve [bir VM’ye dağıtım](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Son güncelleme:** Kasım 2026

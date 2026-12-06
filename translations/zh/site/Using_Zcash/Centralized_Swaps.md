@@ -141,3 +141,12 @@ ___
 
 - 网站：https://leodex.io/
 - 描述：无需账户且无需 KYC 的跨链兑换。将任意钱包、交易所或冷存储中的 BTC、ETH 等资产发送至一次性充值地址[address]，即可接收 ZEC ——无需连接钱包。
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- 网站：https://ghostswap.io/zcash-exchange/
+- 描述：使用 ZEC 兑换 1,600+ 种币，包括 BTC、ETH、USDT 和 XMR。发起兑换无需账户、邮箱或上传身份证件，币会直接转入你自己的钱包。一种 Tor onion 镜像可用。

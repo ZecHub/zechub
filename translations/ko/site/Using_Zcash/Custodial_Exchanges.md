@@ -17,7 +17,7 @@ Ironwood는 2026년 7월 네트워크 업그레이드와 함께 도입된 거래
 - 웹사이트: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - 거래 쌍: ZEC/BTC
 - 지원: 투명
-- 입금 시간: 약 30분(확인 24회)
+- 입금 시간: 약 10분(확인 24회)
 - Ironwood: 해당 없음, 투명 주소만 지원
 ___
 
@@ -43,7 +43,7 @@ ___
 - 웹사이트: [Binance](https://binance.com)
 - 거래 쌍: ALL/ZEC
 - 지원: 투명(TEX 주소 입금)
-- 입금 시간: 20분
+- 입금 시간: 10분
 - Ironwood: 해당 없음, 투명 주소만 지원
 ___
 
@@ -69,9 +69,8 @@ ___
 - 웹사이트: [Bitfinex](https://bitfinex.com)
 - 거래 쌍: ALL/ZEC
 - 지원: 투명
-- 입금 시간: 25분 
+- 입금 시간: 9분
 - Ironwood: 해당 없음, 투명 주소만 지원
-___
 
 ### [Coinbase](https://coinbase.com)
 
@@ -82,7 +81,7 @@ ___
 - 웹사이트: [Coinbase](https://coinbase.com)
 - 거래 쌍: ALL/ZEC
 - 지원: 투명
-- 입금 시간: 150분
+- 입금 시간: 26분
 - Ironwood: 해당 없음, 투명 주소만 지원
 ___
 
@@ -94,10 +93,9 @@ ___
 
 - 웹사이트: [Gemini](https://gemini.com)
 - 거래 쌍: ALL/ZEC
-- 지원: 투명 | 거래정보 보호 및 통합 출금, 2025년 11월부터 Orchard
-- 입금 시간: 50분 
+- 지원: 투명 | 거래정보 보호 및 통합 출금, Orchard 2025년 11월부터
+- 입금 시간: 10분 
 - Ironwood: 거래정보 보호 출금 지원, 구역은 명시되지 않음
-___
 
 ### [HTX](https://www.htx.com)
 
@@ -105,11 +103,11 @@ ___
     <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Logo" width="200" height="100"/>
 </a>
 
-- 웹사이트: [HTX](https://www.htx.com)(이전 이름: Huobi)
+- 웹사이트: [HTX](https://www.htx.com) (이전 이름: Huobi)
 - 거래 쌍: ALL/ZEC
 - 지원: 투명
 - 상태: ZEC 입금 및 출금이 현재 중단됨(2026년 11월 HTX 공개 API 기준). 현물 거래는 계속 등록되어 있음
-- 입금 시간: 35분 
+- 입금 시간: 12분
 - Ironwood: 해당 없음, 투명 주소만 지원
 ___
 
@@ -122,9 +120,8 @@ ___
 - 웹사이트: [Kraken](https://kraken.com)
 - 거래 쌍: ALL/ZEC
 - 지원: 투명
-- 입금 시간: 60분
+- 입금 시간: 21분
 - Ironwood: 해당 없음, 투명 주소만 지원
-___
 
 ### [KuCoin](https://kucoin.com)
 
@@ -135,9 +132,8 @@ ___
 - 웹사이트: [KuCoin](https://kucoin.com)
 - 거래 쌍: ALL/ZEC
 - 지원: 투명
-- 입금 시간: 20분 
+- 입금 시간: 7분
 - Ironwood: 해당 없음, 투명 주소만 지원
-___
 
 ## [OKX(이전 이름: OKEx)](https://www.okx.com)
 
@@ -148,9 +144,8 @@ ___
 - 웹사이트: [OKX](https://www.okx.com)
 - 거래 쌍: ALL/ZEC
 - 지원: 투명
-- 입금 시간: 25분 
+- 입금 시간: 9분
 - Ironwood: 해당 없음, 투명 주소만 지원
-___
 
 ### [Robinhood](https://robinhood.com)
 

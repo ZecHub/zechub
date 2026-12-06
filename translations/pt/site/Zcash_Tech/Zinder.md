@@ -128,9 +128,9 @@ De acordo com o manual de operação do serviço de carteiras:
 
 ## Onde posso saber mais?
 
-* Repositório [Zinder GitHub](https://github.com/ZcashFoundation/zinder)
-* Versões [Zinder](https://github.com/ZcashFoundation/zinder/releases) e [changelog](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
-* [O que Zinder é e não é](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/indexer-wallet-boundary.md)
-* Guias de operação: [Implantação em uma VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md) e [imagem para serviço de carteiras](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-wallet-serving.md)
+* [Zinder GitHub repositório](https://github.com/ZcashFoundation/zinder)
+* [Zinder lançamentos](https://github.com/ZcashFoundation/zinder/releases) e [changelog](https://github.com/ZcashFoundation/zinder/blob/main/CHANGELOG.md)
+* [Como Zinder funciona](https://github.com/ZcashFoundation/zinder/blob/main/docs/architecture/overview.md)
+* [Implantando Zinder](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying.md) e [implantando em uma VM](https://github.com/ZcashFoundation/zinder/blob/main/docs/runbooks/deploying-on-a-vm.md)
 
 **Última atualização:** novembro de 2026

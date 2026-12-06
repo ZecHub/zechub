@@ -6,7 +6,7 @@
 # Nu ka nye ZecHub?
 ---
 
-ZecHub nye ha nuɖo agni [decentralized] srɔ̃ƒe na Zcash ƒe nusrɔ̃. [ZecHub](http://zechub.xyz) ƒe taɖodzinu nye be wòana nusrɔ̃ƒe aɖe, afi si habɔbɔa ƒe amewo ate ŋu awɔ dɔ ɖekae le em be woawɔ nyawo, akpɔe ɖa, eye woado ŋgɔ na nyawo si doa alɔ Zcash ƒe habɔbɔa. Míewɔ esia to mɔ aɖewo dzi.
+ZecHub nye ha nuɖo agni nusrɔ̃ƒe na Zcash. [ZecHub](https://zechub.wiki) ƒe taɖodzinu nye be wòana nusrɔ̃ƒe aɖe, afi si habɔbɔa ƒe amewo ate ŋu awɔ dɔ ɖekae le em be woawɔ nyawo, akpɔe ɖa, eye woado ŋgɔ na nyawo si doa alɔ Zcash ƒe habɔbɔa. Míewɔ esia to mɔ aɖewo dzi.
 
 1. [Nufiafiawo](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
 2. [Wiki-dokumentewo](https://zechub.wiki/)

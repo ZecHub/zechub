@@ -60,12 +60,12 @@
 
 ![Integrity Hashing example](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
 
-#### 2. マークルツリー（ハッシュツリー）
-**ハッシュツリー**または**マークルツリー**は、データブロックの暗号学的ハッシュでラベル付けされた枝とリーフノードで構成されます。
+#### 2. Merkleツリー（ハッシュツリー）
+**ハッシュツリー**または**Merkleツリー**は、データブロックの暗号学的ハッシュでラベル付けされた枝とリーフノードで構成されます。
 
 ![Merkle Tree diagram](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
 
-マークルツリーは、**暗号学的コミットメント方式**の一例です。ツリーのルートはコミットメントとみなされ、リーフノードは元のコミットメントの一部であることがプルーフされます。
+Merkleツリーは、**暗号学的コミットメント方式**の一例です。ツリーのルートはコミットメントとみなされ、リーフノードは元のコミットメントの一部であることがプルーフされます。
 
 これらはP2Pネットワークに保存または転送されるデータを検証し、ピアから受信したデータが改変されていないことを保証します。
 
@@ -78,7 +78,7 @@ Zcashの**Sapling**および**Orchard**シールドされたプールでは、**
 ![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash（Zcashマイニング）
-**Equihash**は、Zcashのマイニングで使用されるハッシュ化アルゴリズムです。KomodoやHorizenなどのネットワークでも使用されています。
+**Equihash**は、Zcashのマイニングで使用されるハッシュ化アルゴリズムです。KomodoやHorizenなどのネットワークでも使用されています。パズルの仕組みと、Zcashがどのように利用しているかについては、[Equihash](/zcash-tech/equihash)を参照してください。
 
 **Equihash: 一般化誕生日問題に基づく非対称プルーフ・オブ・ワーク**（Biryukov and Khovratovich）: https://eprint.iacr.org/2015/946
 

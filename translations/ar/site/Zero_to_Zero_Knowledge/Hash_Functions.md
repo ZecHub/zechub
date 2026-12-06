@@ -78,7 +78,7 @@
 ![مخطط كتلي لـ SHA256](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
 
 #### 5. Equihash (تعدين Zcash)
-**Equihash** هي خوارزمية التجزئة المستخدمة في تعدين Zcash. كما تستخدمها شبكات مثل Komodo و Horizen.
+**Equihash** هي خوارزمية التجزئة المستخدمة في تعدين Zcash. كما تستخدمها شبكات مثل Komodo و Horizen. اطّلع على [Equihash](/zcash-tech/equihash) لمعرفة كيفية عمل اللغز وكيف تستخدمه Zcash.
 
 **Equihash: إثبات العمل (Proof-of-Work) غير المتماثل القائم على مسألة عيد الميلاد المعمّمة** (Biryukov و Khovratovich): https://eprint.iacr.org/2015/946
 

@@ -90,6 +90,8 @@ Ikiwa wewe ni mpya kwa blockchain kwa ujumla, [Mastering Bitcoin](https://github
 
 [Arti](https://docs.rs/arti/latest/arti/) ni utekelezaji wa Rust wa Tor, unaotumiwa na zcash_client_backend kuelekeza trafiki ya pochi. [Tailscale](https://github.com/tailscale/tailscale) hutajwa kwa kuunganisha kwenye node unayoendesha mwenyewe. [warp2](https://github.com/hhanh00/warp2) ni utekelezaji wa usawazishaji wa haraka wa Hanh, ingawa haujasasishwa tangu 2023.
 
+Ikiwa unaunda kwa kutumia wakala wa uandishi wa msimbo wa AI, [Zcash Ujuzi wa Wakala](/guides/zcash-agent-skills) unaeleza Zcash Labs' zcash-skills: madokezo kuhusu mkusanyiko wa sasa (Zakura, Ironwood, light clients, zcash.js) ambayo wakala husoma kabla ya kuandika msimbo. Linganisha tarehe zao zilizoidhinishwa na kurasa za maboresho ya mtandao.
+
 ## Jamii na matukio
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) ni mahali ambapo maendeleo ya itifaki na pochi hujadiliwa, na [Jukwaa la Jamii la Zcash](https://forum.zcashcommunity.com/) hubeba mapendekezo marefu na mijadala ya usaidizi.

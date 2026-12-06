@@ -137,6 +137,7 @@ Dies bietet den zusätzlichen Vorteil, dass andere Nutzer sich privat mit der .o
 - [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes) - die Server, die Light Wallets abfragen
 - [Zaino](/zcash-tech/zaino) - der Rust-Indexer, der Light Wallets bereitstellt
 - [Zinder](/zcash-tech/zinder) - der Alpha-Indexer von Zcash Foundation für Zebra und Zakura
+- [Ausführen von Zcash-Diensten auf NixOS](/guides/zcash-nixos) - Zebra, Zakura und die Indexer als sandboxed NixOS-Dienste mit zcash.nix
 - [Zcash Wallet-Synchronisierung](/zcash-tech/zcash-wallet-syncing) - warum die Synchronisierung so funktioniert
 
 ## Weiterführendes Lernen
