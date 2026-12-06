@@ -10800,10 +10800,10 @@
     },
     "Zcash_Tech/Crosslink_Protocol.md": {
       "src": "sha256:725164ab20dda365ae214d8261a33685621ed149d62130828e2d09b602e5148d",
-      "src_commit": "96997b74365c698cf8321e819ae4fb113fa7a256",
+      "src_commit": "504a55afedbe84a240b5c614903175c25b491d01",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "mode": "full",
+      "tool": "openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Detecting_Shielded_Payments.md": {
@@ -24765,10 +24765,10 @@
     },
     "Zcash_Tech/Crosslink_Protocol.md": {
       "src": "sha256:725164ab20dda365ae214d8261a33685621ed149d62130828e2d09b602e5148d",
-      "src_commit": "96997b74365c698cf8321e819ae4fb113fa7a256",
+      "src_commit": "504a55afedbe84a240b5c614903175c25b491d01",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "mode": "full",
+      "tool": "openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Detecting_Shielded_Payments.md": {
@@ -30751,10 +30751,10 @@
     },
     "Zcash_Tech/Crosslink_Protocol.md": {
       "src": "sha256:725164ab20dda365ae214d8261a33685621ed149d62130828e2d09b602e5148d",
-      "src_commit": "96997b74365c698cf8321e819ae4fb113fa7a256",
+      "src_commit": "504a55afedbe84a240b5c614903175c25b491d01",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "mode": "full",
+      "tool": "openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Detecting_Shielded_Payments.md": {
