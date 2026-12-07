@@ -3,29 +3,39 @@
 </a>
 
 
-# Navegadores web
 
-1. **Brave:** Um dos navegadores mais conhecidos e seguros do mercado atualmente. Ele bloqueia anúncios e rastreadores que invadem a privacidade. Ele bloqueia o armazenamento de dados de terceiros. 
+# Navegadores da Web
 
-2. **Mullvad:** Um navegador web focado em privacidade, desenvolvido em colaboração entre a Mullvad VPN e o Tor Project. Ele foi criado para minimizar o rastreamento e o *fingerprinting*
+Seu navegador vê tudo o que você faz online e também é o lugar mais fácil para os sites rastrearem você. Esta página compara três navegadores com foco em privacidade, lista o que verificar ao escolher um e explica como Zcash se encaixa.
 
-3. **Tor:** Este navegador bloqueia plugins como Flash, RealPlayer, QuickTime e outros, que podem ser manipulados para revelar o seu endereço IP. Não recomendamos instalar complementos ou plugins adicionais no Tor Browser
+## Comparação de três opções
 
+| Navegador | Indicado para | O que faz |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Uso diário | Bloqueia anúncios invasivos à privacidade, rastreadores e armazenamento de dados por terceiros. Inclui uma carteira de criptomoedas integrada com suporte a Zcash. |
+| [Navegador Mullvad](https://mullvad.net/en/browser) | Reduzir o rastreamento e a impressão digital do navegador | Desenvolvido pela Mullvad VPN em conjunto com o Tor Project. Usa o design antirrastreamento por impressão digital do Tor Browser, mas não usa a rede Tor, então foi feito para ser usado em conjunto com uma VPN. |
+| [Navegador Tor](https://www.torproject.org/download/) | Anonimato | Envia seu tráfego pela rede Tor, que oculta seu endereço IP dos sites que você visita. |
 
-## Quais são as considerações de segurança ao escolher um navegador web?
+No Tor Browser, não instale complementos nem plug-ins adicionais. Eles podem mudar a forma como seu navegador é exibido para um site, o que facilita que você seja identificado, e alguns podem vazar seu endereço IP real. Para saber mais sobre Tor, consulte [Tor e I2P](/privacy-tools/tor-and-i2p). Em um telefone, o navegador vem com o sistema operacional; consulte [GrapheneOS](/privacy-tools/grapheneos).
 
-Ao escolher um navegador web, há algumas coisas a ter em mente: vulnerabilidades e falhas de segurança costumam ser descobertas com frequência. Alguns navegadores são rastreáveis de alguma forma, mas existem navegadores que permitem aos usuários navegar anonimamente, como o [Tor browser](https://download.torproject.org/), por exemplo. 
+## O que procurar em um navegador
 
-**Fingerprinting**: Se você quer manter privadas informações como os softwares instalados na sua máquina, a configuração de hardware e outras, procure um navegador web que ofereça o recurso de resistência ao *fingerprinting*. 
+- **Resistência à impressão digital.** Os sites podem identificar você com base no seu software, hardware e configurações. Prefira um navegador que faça os usuários parecerem iguais ou limite o que os sites podem ler.
+- **HTTPS em todos os lugares.** O HTTPS criptografa a conexão, para que as pessoas na rede não possam ler o conteúdo nem ver quais páginas ou cookies você usa. Escolha um navegador que possa forçar o uso de HTTPS e avisar quando um site não oferecer suporte a ele.
+- **Bloqueio de rastreadores e cookies.** Muitas páginas contêm rastreadores de terceiros ocultos que leem e gravam cookies para acompanhar você em diferentes sites. Escolha um navegador que os bloqueie.
+- **Proteção contra rastreamento entre sites.** Quando você clica em um link, os recursos do navegador podem informar ao segundo site de onde você veio. Escolha um navegador que impeça os sites de compartilhar dados de rastreamento dessa forma.
+- **Extensões com cautela.** As extensões podem criar brechas de segurança. Instale-as apenas de uma fonte confiável e mantenha a lista curta.
+- **Atualizações.** Vulnerabilidades em navegadores são encontradas regularmente, então mantenha seu navegador atualizado.
 
-**Teste de HTTPS**: Outra consideração de segurança a observar ao escolher um navegador web é o protocolo HTTPS, que ajuda a criptografar a conexão com o site e oculta cookies, URLs e outros tipos de metadados sensíveis. Com o HTTPS, a conexão é criptografada e nenhum terceiro na rede consegue ler o conteúdo transferido entre o servidor e o seu navegador. 
+## Brave e Zcash
 
-**Proteção contra cookies de rastreamento**: Além disso, uma grande parte das páginas da web contém rastreadores ocultos de terceiros; esses rastreadores leem e gravam cookies no seu navegador. Esses cookies podem representar ameaças maliciosas, porque podem ser usados para rastrear a sua navegação entre sites; para evitar esse rastreamento, escolha um navegador web que bloqueie cookies de navegação desconhecidos.
+Brave Wallet é a carteira integrada ao navegador Brave e oferece suporte a Zcash protegido. De acordo com o [anúncio](https://brave.com/blog/shielded-zcash/) de Brave, as transações protegidas chegaram à versão para desktop em abril de 2025, com a versão 1.77, e foi anunciado que Android e iOS chegariam posteriormente. Brave Wallet também oferece suporte a trocas entre blockchains que incluem Zcash por meio de NEAR Intents.
 
-**Teste de navegação**: À medida que você navega de uma página web para outra, encontrará muitos links (alguns são links internos, enquanto outros apontam para outro site). Quando você clica nesses links, certas APIs do navegador permitem que o primeiro site se comunique com o segundo. Para resolver isso, escolha um navegador web que impeça os sites de compartilhar dados de rastreamento quando você clica em um link. Ao escolher o navegador que você acha que pode atender às suas necessidades, certifique-se de que ele ofereça recursos robustos de privacidade e recursos essenciais, como bloqueadores de anúncios integrados, entre outros. Além disso, muitos desses navegadores web suportam extensões e complementos, e às vezes essas extensões podem representar riscos de segurança; por isso, instale sempre essas extensões a partir de um ecossistema seguro ou de fontes confiáveis.
- 
-## Integração do Brave Browser com a carteira Zcash
+Usuários relataram algumas limitações no Fórum da Comunidade Zcash em agosto de 2025, e elas podem ter mudado desde então: ao restaurar uma carteira usando sua frase-semente, apenas os fundos transparentes eram recuperados; só era permitida uma conta protegida; e não era possível enviar de um endereço protegido para um endereço transparente ([publicação no fórum](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). Leia o [Guia da Brave Wallet](/guides/brave-wallet-guide) e verifique a situação atual antes de manter fundos nela.
 
-O navegador Brave está abrindo caminho para o ecossistema web3. Como? Mais de 2 milhões de domínios unstoppable agora podem ser usados para exibir sites descentralizados. Com os robustos recursos de segurança dos navegadores Brave, as pessoas podem explorar a internet sem serem rastreadas. Brave e Zcash estão unindo forças para trazer novas ferramentas de privacidade ao ecossistema Web3. Para maiores benefícios, o Brave se integraria rapidamente ao protocolo Zcash por meio da carteira de criptomoedas integrada do Brave para revolucionar as transações de criptomoedas. Essa integração permitiria aos usuários armazenar, enviar e receber ZEC com muita facilidade e segurança, além de outras criptomoedas. A colaboração entre o navegador web Brave e o Zcash realmente mudaria o jogo, pois os usuários terão maior controle sobre a sua atividade de Web3. 
+## Páginas relacionadas
 
-Outro fato interessante sobre a integração entre o navegador Brave e o Zcash é o recurso de mensagens privadas e descentralizadas; Brave, ECC e a equipe da Filecoin Foundation estão abrindo caminho para um recurso baseado em privacidade no navegador Brave. Essa colaboração busca oferecer mensagens privadas e transmissão de mídia por meio do protocolo Zcash. Aqui, o Interplanetary File System (IPFS) terá um papel essencial ao oferecer capacidade de armazenamento seguro para o conteúdo criptografado.
+- [Tor e I2P](/privacy-tools/tor-and-i2p)
+- [VPN e dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Mensageiros seguros](/privacy-tools/secure-messengers)

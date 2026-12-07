@@ -3,28 +3,140 @@
 </a>
 
 
-# Usare questa wiki
+# Usare questo wiki
 
-Alcune cose potrebbero sembrare opprimenti. Lo capiamo![Schermata di verifica in 2 passaggi]C'è molta informazione qui. Ecco una semplice guida passo-passo che evidenzia come navigare la wiki.
 
-## Nuovo a Zcash
+Questo wiki contiene molte informazioni. Questa pagina spiega da dove iniziare, cosa contiene ciascuna parte del wiki e come trovare rapidamente una pagina.
 
-Se sei nuovo a Zcash, questo è un ottimo posto per aggiornarti. La prima cosa che dovresti fare è consultare queste pagine:
+## Da dove iniziare
 
-[Guida per nuovi utenti di Zcash](https://zechub.wiki/start-here/new-user-guide#content)
+<div className="my-6 grid gap-4 md:grid-cols-2">
 
-[Risorse su Zcash](https://zechub.wiki/start-here/zcash-resources#content)
+<div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
 
-[Le basi di Zcash](https://zechub.wiki/start-here/what-is-zec-and-zcash#content)
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">First steps</p>
 
-## Pronto a usare Zcash
+**I am new to Zcash**
 
-Dopo aver letto i documenti introduttivi e le risorse ad essi associate, dai un'occhiata alla guida [Usare ZEC](https://zechub.wiki/guides/using-zec-privately#content) e ai video [Tutorial](https://youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O&si=4vleWUbCGbNJu1-M) per familiarizzare con l'uso di ZEC.
+Get up to speed on the basics before you handle any funds.
 
-## Sono un membro della comunità di Zcash
+- 0: a first walkthrough
+- 1: where to keep learning
+- 2: what ZEC and Zcash are
 
-Se sei un membro della comunità, fantastico![Schermata di verifica in 2 passaggi]La cosa migliore che puoi fare per rimanere aggiornato è seguire la newsletter settimanale [Zcash Ecosystem Digest](https://zechub.substack.com/s/zcash-ecosystem-digest) e tutti gli account elencati nella [Lista delle pagine della comunità di Zcash](https://zechub.wiki/zcash-community/community-links#content).
+</div>
 
-## Voglio contribuire a ZecHub
+<div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
 
-Ottimo![Schermata di verifica in 2 passaggi]Leggi [Cos'è ZecHub](https://zechub.wiki/start-here/what-is-zechub#content) e poi consulta [Aiuta a costruire ZecHub](https://zechub.wiki/contribute/help-build-zechub) per scoprire come contribuire.
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Hands on</p>
+
+**I am ready to use Zcash**
+
+Once you have read the intro pages, learn how to hold, send and receive ZEC.
+
+- 3: step-by-step shielded use
+- 4: video walkthroughs of using ZEC
+
+</div>
+
+<div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
+
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Community</p>
+
+**I am a Zcash community member**
+
+The best way to stay current is to follow the newsletter and the community accounts.
+
+- 5: the weekly newsletter
+- 6: accounts worth following
+
+</div>
+
+<div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
+
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Contribute</p>
+
+**I want to contribute to ZecHub**
+
+Learn what ZecHub is, then see how you can help build it.
+
+- 7: the mission and the projects
+- 8: ways to help and how rewards work
+
+</div>
+
+</div>
+
+## Come è organizzato il wiki
+
+<div className="hidden md:block">
+
+| Tab | What you will find |
+| --- | --- |
+| **Learn Zcash** | Concepts and background: what Zcash is, how privacy works, monetary policy, network upgrades and the research behind them |
+| **Use Zcash** | Practical use: wallets, buying ZEC, exchanges, spending, shielded pools, memos and mining |
+| **Ecosystem** | The people and projects around Zcash: organizations, community links, calls, media and events |
+| **Guides** | Step-by-step walkthroughs: running a node, wallet setup, payments, DeFi and developer tools |
+| **Network** | Live data and tools: the ecosystem dashboard, chain state explorer, protocol parameters and visualizers |
+| **DAO** | How ZecHub makes funding decisions and how to take part |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
+
+**Learn Zcash**
+
+Concepts and background: what Zcash is, how privacy works, monetary policy, network upgrades and the research behind them.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
+
+**Use Zcash**
+
+Practical use: wallets, buying ZEC, exchanges, spending, shielded pools, memos and mining.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
+
+**Ecosystem**
+
+The people and projects around Zcash: organizations, community links, calls, media and events.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
+
+**Guides**
+
+Step-by-step walkthroughs: running a node, wallet setup, payments, DeFi and developer tools.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
+
+**Network**
+
+Live data and tools: the ecosystem dashboard, chain state explorer, protocol parameters and visualizers.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
+
+**DAO**
+
+How ZecHub makes funding decisions and how to take part.
+
+</div>
+
+</div>
+
+## Trovare ciò che ti serve
+
+- **Ricerca:** il pulsante di ricerca nella barra superiore ti permette di raggiungere direttamente una pagina.
+- **Sfogliare tutti gli articoli:** ogni scheda del menu termina con questo pulsante. Apre la sezione con un menu laterale che elenca tutti gli articoli al suo interno.
+- **Mappa del sito:** la [Mappa del sito](/sitemap) elenca tutte le pagine del wiki, con un filtro per restringere i risultati.
+- **Lingua:** il selettore della lingua nella barra superiore imposta il wiki nella tua lingua, se è disponibile una traduzione.

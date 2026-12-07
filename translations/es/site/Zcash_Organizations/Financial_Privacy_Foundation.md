@@ -1,40 +1,69 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Financial_Privacy_Foundation.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
-</a>
+# Financial Privacy Foundation
 
-# Fundación de Privacidad [Privacy] Financiera (FPF)
-![FPF](/content-images/FPFgrants-226bdea4bb.webp)
+La **Financial Privacy Foundation (FPF)** es una organización independiente sin fines de lucro con sede en las Islas Caimán. Realiza el trabajo legal, financiero y administrativo para Zcash equipos que no tienen una empresa propia, y recibe y desembolsa el dinero para [Subvenciones de la comunidad de Zcash](/zcash-organizations/zcash-community-grants).
 
-## Acerca de FPF
-La Fundación de Privacidad Financiera (FPF) es una organización sin fines de lucro constituida en las Islas Caimán. El objetivo principal de FPF es educar y empoderar a individuos y comunidades para que tomen el control de su privacidad y seguridad financieras. FPF también se compromete a promover un sistema financiero justo y equitativo que respete la privacidad personal. La actividad principal de FPF relacionada con la privacidad financiera es proporcionar a individuos y comunidades información, recursos y apoyo para proteger y optimizar su privacidad financiera. El Fondo de Privacidad Financiera (FPF) está creando actualmente un programa de subvenciones [grant] titulado FPF X FPF.
+<OrgLinks items='[{"label": "Website", "href": "https://www.financialprivacyfoundation.org"}, {"label": "Grants", "href": "https://www.financialprivacyfoundation.org/grants"}]' />
 
-## Información sobre FPF X FPF
+## Qué hace FPF
 
- FPF X FPF trata sobre el primer programa experimental de subvenciones de FPF, el Fondo de Privacidad Financiera (FPF x FPF). El programa financiará proyectos de ingeniería dentro del ecosistema Zcash que estén próximos a completarse, o proyectos que contribuyan inmediatamente al ecosistema y puedan completarse dentro de los límites de tiempo y financiación especificados. FPF X FPF se lanza con fondos muy limitados para perfeccionar el proceso de financiación de subvenciones y espera lanzar futuras rondas. 
+| Función | Qué hace FPF | Fundamento |
+|---|---|---|
+| Zcash Community Grants | Recibe y administra el 8% del subsidio por bloque reservado para ZCG y paga subvenciones y hitos | [ZIP 1015](https://zips.z.cash/zip-1015) y [ZIP 1016](https://zips.z.cash/zip-1016) |
+| Subvenciones retroactivas dirigidas por los titulares de monedas | Gestiona el proceso de solicitud: presentaciones, informes, un resumen antes de cada votación y verificaciones KYC | [Programa de subvenciones retroactivas](/zcash-organizations/coinholder-directed-retroactive-grants) |
+| Servicios administrativos para los equipos de Zcash | Proporciona servicios legales, financieros y administrativos para que los equipos no constituidos puedan centrarse en desarrollar | [Informe de FPF del primer trimestre de 2026](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722) |
 
+## Zcash Community Grants
 
-## [Programa de recompensas FPF x ZecHub - Publicación de blog](https://www.financialprivacyfoundation.org/post/partnership-announcement-zechub)
+ZIP 1015 establece las obligaciones de FPF para el flujo de financiación de ZCG, y ZIP 1016 mantiene el flujo del 8% bajo las mismas reglas una vez que vence el flujo original. Es una sociedad limitada por garantía constituida en las Islas Caimán. En virtud de ZIP, FPF:
 
-## Detalles del programa FPF X FPF 
+- recibe y administra los fondos de ZCG y solo puede gastarlos en subvenciones y en gastos razonablemente relacionados con la gestión de ZCG, no en sus propias operaciones;
+- registra los fondos como fondos restringidos y lleva cuentas separadas para ellos;
+- administra la compensación de los miembros del Comité ZCG;
+- publica el panel de control de ZCG, las actas de las reuniones, los informes trimestrales y anuales, y un informe financiero anual;
+- debe explorar la posibilidad de convertir ZCG en una organización independiente si resulta económicamente viable.
 
-FPF X FPF tiene varios detalles en su programa, que son:
+El Comité ZCG toma las decisiones de financiación. Son definitivas y no necesitan la aprobación de la junta directiva de FPF, pero FPF puede vetar una decisión que infrinja la legislación de las Islas Caimán o sus obligaciones de presentación de informes. El flujo de ZCG continúa hasta el tercer halving de Zcash. Consulta [Subvenciones de la comunidad de Zcash](/zcash-organizations/zcash-community-grants) para saber cómo presentar una solicitud.
 
-- Importe del fondo: Hasta 50.000 USD
-- Solicitud máxima: 25.000 USD
-- Requisitos KYC: Ninguno
-- Tipo de proyecto: Solo se considerarán proyectos de ingeniería que puedan beneficiar directamente al ecosistema Zcash y puedan completarse por completo.
-- Pago [payment]: Tras la finalización exitosa del proyecto
-- Fecha de lanzamiento: 18 de marzo de 2024
+## Subvenciones retroactivas
 
-## Proceso de solicitud de subvención 
+FPF también administra [Programa de subvenciones retroactivas dirigido por los titulares de monedas](/zcash-organizations/coinholder-directed-retroactive-grants). Se encarga de las presentaciones y los informes, publica un resumen de cada ronda antes de que los titulares de ZEC voten y realiza verificaciones KYC antes de los pagos superiores a USD 50,000. Los titulares de ZEC deciden qué subvenciones reciben financiación.
 
-El proceso de solicitud de subvención de FPF X FPF incluye varios pasos. Primero, los solicitantes deben solicitar la subvención mediante el formulario seguro proporcionado. Luego, FPF revisará la elegibilidad de la solicitud y los solicitantes serán notificados de su estado dentro de los 5 días naturales posteriores a la fecha límite de solicitud. Después, un comité de revisión ad hoc revisará y decidirá sobre la concesión de la subvención dentro de los 20 días naturales posteriores a la fecha límite de presentación. Los detalles de las subvenciones concedidas se publicarán en el sitio web de FPF para garantizar la transparencia y la rendición de cuentas.
+## Informes
 
-## Más información sobre FPF X FPF 
+FPF publica informes trimestrales en el Zcash Community Forum. Su informe del Q1 de 2026 incluyó:
 
-Puede consultarse más información sobre FPF X FPF en el sitio web del Fondo de Privacidad Financiera (FPF) [aquí](https://www.financialprivacyfoundation.org/grants) y, si aún tienes curiosidad sobre el programa FPF X FPF, puedes visitar el documento de preguntas frecuentes aquí: [Preguntas frecuentes](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_16b6c85b5eb645c9847536d2fdb72434.pdf). 
+- 14 subvenciones y acuerdos con contratistas independientes aprobados durante el trimestre, con alrededor de USD 650,000 en nuevas subvenciones aprobadas;
+- 68 presentaciones recibidas y 62 hitos pagados;
+- un estudio de viabilidad sobre la conversión de ZCG en una organización independiente, tal como solicita a FPF ZIP 1015. El estudio determinó que una Fundación ZCG independiente era viable, pero que se esperaba que los costos administrativos aumentaran entre un 50 y un 70 por ciento. FPF recomendó mantener el modelo actual y volver a evaluarlo cerca del halving de 2028.
 
-Si te interesa convertirte en revisor voluntario para esta ronda del programa FPF X FPF, visita este [enlace](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_679a364148984518be3b728cf1df04d8.pdf). Para más preguntas sobre el Programa de Subvenciones FPF X FPF, puedes consultar directamente enviando un correo electrónico a [FPF](mailto:info@financialprivacyfoundation.org).
+Lee el [Informe del primer trimestre de 2026 y suplementos](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722) completo en el foro.
 
-## Recursos 
-[Fondo de Privacidad Financiera](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_679a364148984518be3b728cf1df04d8.pdf)
+## Programa de subvenciones FPF x FPF (2024)
+
+FPF lanzó un programa experimental de subvenciones el 18 de marzo de 2024, llamado FPF x FPF, con fondos muy limitados para poder perfeccionar su proceso de subvenciones. Financió proyectos de ingeniería que benefician al ecosistema Zcash y que podían completarse íntegramente dentro de los límites del programa.
+
+| Detalle | FPF x FPF (ronda de 2024) |
+|---|---|
+| Financiación total | Hasta USD 50,000 |
+| Solicitud máxima | USD 25,000 |
+| KYC | Ninguno |
+| Pago | Al completar el proyecto con éxito |
+
+Se informó a los solicitantes si cumplían los requisitos dentro de los 5 días naturales posteriores a la fecha límite, y un comité de revisión ad hoc decidió las adjudicaciones dentro de los 20 días naturales. Esto describe la ronda de 2024. Consulta [página de subvenciones de FPF](https://www.financialprivacyfoundation.org/grants) para conocer el estado de cualquier programa y [Anuncio de recompensas de FPF y ZecHub](https://www.financialprivacyfoundation.org/post/partnership-announcement-zechub) para ver la colaboración con ZecHub.
+
+## Contacto
+
+Las preguntas sobre los programas de FPF se pueden enviar a info@financialprivacyfoundation.org.
+
+## Páginas relacionadas
+
+- [Subvenciones comunitarias de Zcash](/zcash-organizations/zcash-community-grants): el programa de subvenciones que administra FPF
+- [Subvenciones retroactivas dirigidas por los titulares de monedas](/zcash-organizations/coinholder-directed-retroactive-grants): subvenciones para trabajos completados, decididas por los titulares de ZEC
+- [Fondo de Desarrollo](/start-here/development-fund): cómo las recompensas por bloque han financiado el desarrollo de Zcash
+- [Resumen de la financiación y la gobernanza de Zcash](/zcash-community/zcash-governance): quién financia y gobierna Zcash actualmente
+
+## Fuentes
+
+- [ZIP 1015: Asignación del subsidio por bloque para la financiación no directa del desarrollo](https://zips.z.cash/zip-1015) y [ZIP 1016](https://zips.z.cash/zip-1016)
+- [Informe del primer trimestre de FPF + suplementos](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722), Zcash Community Forum
+- [Convocatoria de propuestas: Programa de subvenciones retroactivas dirigido por los titulares de monedas, tercer trimestre](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885)
