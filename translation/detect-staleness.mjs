@@ -50,6 +50,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { hashPage } from "./lib/normalize-hash.mjs";
+import { parseVerifiedNoops } from "./lib/verified-noops.mjs";
 import { slugForPage, snapshotFileName } from "./lib/override-snapshot.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
@@ -112,6 +113,17 @@ const curatedSet = new Set(curatedList);
 const manifest = JSON.parse(
   readFileSync(join(root, "translation/sync-state.json"), "utf8"),
 );
+// verified-noops.txt, parsed once: the hand-authored exemption list check-
+// invariants already honours. The detector honours the same statements, or a
+// provenance-lagged pair (steward hand-edits EN + translations in one commit,
+// a28c40fea 2026-12-07; #2990 recorded the exception) is re-flagged stale
+// forever even after the invariant gate has accepted it.
+const verifiedNoops = (() => {
+  const abs = join(root, "translation/verified-noops.txt");
+  if (!existsSync(abs)) return new Map();
+  const { entries } = parseVerifiedNoops(readFileSync(abs, "utf8"));
+  return entries;
+})();
 const locales = Object.keys(manifest).sort();
 
 // Signals that an English change is safety-critical. Deliberately broad: a
@@ -263,6 +275,22 @@ for (const page of [...allPages].sort()) {
 
     const served = servedEnglishFor(page, entry);
     if (entry.src !== src.hash) {
+      // verified-noops.txt exemption (mirrors check-invariants): a human-written
+      // line naming THIS English hash and THIS translation hash records that the
+      // committed translation was verified already correct for the new English.
+      // Hash-pinned both ways: either side changing invalidates the line and the
+      // pair is flagged again. listed.src is compared against the CURRENT English
+      // hash (the English the line says was verified), entry.src being the old
+      // stamp is the very lag the line settles. edited:true pages stay excluded,
+      // same rule as the invariant gate — a deliberate hold must not be settled
+      // by a listing.
+      const listed = verifiedNoops.get(`${loc}/${page}`);
+      const currentTranslationHash = hasFile
+        ? hashPage(readFileSync(join(root, "translations", loc, "site", page), "utf8"))
+        : null;
+      if (listed && listed.src === src.hash && listed.translation === currentTranslationHash && entry.edited === false) {
+        continue;
+      }
       const basis = judgeSeverity(page, src.text, entry.src_commit);
       findings.push({
         locale: loc, page, status: "stale", engine: entry.engine,
