@@ -30,9 +30,9 @@ Get up to speed on the basics before you handle any funds.
 
 <p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Hands on</p>
 
-**I am ready to use Zcash**
+**Estou pronto para usar Zcash**
 
-Once you have read the intro pages, learn how to hold, send and receive ZEC.
+Depois de ler as páginas de introdução, aprenda a guardar, enviar e receber ZEC.
 
 - 3: step-by-step shielded use
 - 4: video walkthroughs of using ZEC
