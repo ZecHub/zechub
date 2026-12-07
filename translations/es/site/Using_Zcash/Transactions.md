@@ -1,28 +1,41 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Transactions.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 
 # Transacciones
 
-ZEC es un activo digital ampliamente utilizado para pagos, que ofrece sólidas funciones de privacidad [privacy] que lo hacen adecuado para diversas transacciones, como pagar a amigos, realizar compras o hacer donaciones. Para maximizar la privacidad y la seguridad, es esencial comprender cómo funcionan los distintos tipos de transacciones dentro de Zcash.
+ZEC es un activo digital ampliamente utilizado para realizar pagos, con sólidas funciones de privacidad que lo hacen adecuado para diversas transacciones, como pagar a amigos, hacer compras o donar. Para maximizar la privacidad y la seguridad, es esencial comprender cómo funcionan los distintos tipos de transacciones en Zcash.
 
-## TL;DR
+## En resumen
 
-- Zcash admite dos tipos de transacción: **blindada [shielded]**, que mantiene los detalles privados, y **transparente [transparent]**, que los registra públicamente.
-- Las direcciones [addresses] blindadas comienzan con `u` o `z`. Las direcciones transparentes comienzan con `t` y se comportan de forma muy similar a una dirección de Bitcoin.
-- La elección es tuya en cada pago [payment]. La privacidad es una opción que Zcash te ofrece, no una configuración que otra persona decide por ti.
-- Retirar fondos de un exchange es el caso más común en el que las personas pierden privacidad. Si el exchange solo admite retiros transparentes, blinda los fondos tú mismo una vez que lleguen.
-- Las tarifas [fees] siguen [ZIP 317](https://zips.z.cash/zip-0317) y aumentan con el tamaño de la transacción. Las billeteras [wallets] que todavía envían la antigua tarifa fija pueden ver sus transacciones retrasadas.
-- La mayoría de las transacciones de Zcash tienen una altura de expiración conforme a [ZIP 203](https://zips.z.cash/zip-0203). Si una transacción expira antes de ser minada, no puede confirmarse después de esa altura de expiración y podría necesitar enviarse nuevamente.
+- Zcash admite dos tipos de transacciones: **protegidas**, que mantienen privados los detalles, y **transparentes**, que los registran públicamente.
+- Las direcciones protegidas comienzan con `u` o `z`. Las direcciones transparentes comienzan con `t` y funcionan de forma muy similar a una dirección de Bitcoin.
+- En cada pago, la elección es tuya. La privacidad es una opción que Zcash te ofrece, no un ajuste que alguien más decide por ti.
+- Retirar fondos de un exchange es el momento más habitual en que la gente pierde privacidad. Si el exchange solo admite retiros transparentes, protege los fondos por tu cuenta una vez que lleguen.
+- Las comisiones siguen [ZIP 317](https://zips.z.cash/zip-0317) y aumentan según el tamaño de la transacción. Las billeteras que aún envían la antigua comisión fija pueden sufrir retrasos en sus transacciones.
+- La mayoría de las transacciones de Zcash tienen una altura de expiración inferior a [ZIP 203](https://zips.z.cash/zip-0203). Si una transacción expira antes de minarse, no puede confirmarse después de esa altura de expiración y quizá haya que volver a enviarla.
 
-## Transacciones blindadas
+## Cuatro tipos de pago
+
+Todas las transacciones de Zcash payment pertenecen a uno de cuatro tipos. Lo que cualquier persona que observe la cadena puede ver depende del tipo que envíes.
+
+| Tipo | Ruta | Visible en la cadena |
+| --- | --- | --- |
+| Protegida | De protegida a protegida | Nada sobre el remitente, el destinatario ni el monto |
+| Protección | De transparente a protegida | El remitente y el monto |
+| Desprotección | De protegida a transparente | El destinatario y el monto |
+| Transparente | De transparente a transparente | El remitente, el destinatario y el monto |
+
+El monto es visible siempre que los fondos pasan entre el lado transparente y el protegido, porque la red tiene que contabilizar el valor que entra en el pool protegido o sale de él. Los memos solo existen en pagos que llegan a una dirección protegida, y están cifrados.
+
+## Transacciones protegidas
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/bZM3o_eIovU"
-    title="Zcash explicado: transacciones blindadas de Zcash"
+    title="Zcash Explained: Zcash Shielded Transactions"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -31,193 +44,200 @@ ZEC es un activo digital ampliamente utilizado para pagos, que ofrece sólidas f
 
 ---
 
-Las transacciones blindadas ocurren cuando mueves ZEC a tu billetera blindada. La dirección de tu billetera blindada comienza con `u` o `z`. Al enviar transacciones blindadas, tú y las personas con quienes realizas transacciones pueden mantener un nivel de privacidad que no es posible en redes de pago públicas por defecto.
+Una transacción protegida mueve ZEC entre direcciones protegidas. Las direcciones protegidas empiezan con `u` (unificada) o `z` (Sapling). Al enviar transacciones protegidas, tú y las personas con quienes realizas transacciones pueden mantener un nivel de privacidad que no es posible en las redes de pago donde todo es público por defecto.
 
-Enviar una transacción blindada es más sencillo cuando usas una billetera que admite la red actual de Zcash y los pools blindados actuales. Antes de confiar en una billetera para preservar la privacidad, comprueba si admite envíos blindados, recepciones blindadas y el pool que planeas usar. Al retirar ZEC de un exchange, comprueba si el exchange admite retiros blindados o transparentes. Si solo admite retiros transparentes, mueve los fondos a una billetera compatible con transacciones blindadas después de que lleguen.
+Enviar una transacción protegida es más sencillo si usas una billetera compatible con los pools protegidos que quieres utilizar. Antes de confiar en una billetera para proteger tu privacidad, comprueba si admite el envío y la recepción de fondos protegidos, así como el pool que quieres utilizar. Al retirar ZEC de un exchange, comprueba si admite retiros protegidos o transparentes. Si solo admite retiros transparentes, traslada los fondos a una billetera compatible con fondos protegidos una vez que lleguen.
 
-Usar transacciones blindadas para enviar y recibir fondos es la mejor manera de preservar la privacidad y reducir el riesgo de filtrar datos de pagos.
-
+Usar transacciones protegidas para enviar y recibir fondos es la mejor manera de preservar la privacidad y reducir el riesgo de filtrar datos de pago.
 ## Transacciones transparentes
 
-Las transacciones transparentes funcionan de forma similar a las transacciones de Bitcoin. Los detalles de las transacciones son públicamente visibles en la blockchain, incluidas las direcciones y los valores transparentes. Las transacciones transparentes deben evitarse cuando la privacidad sea una prioridad.
+Las transacciones transparentes funcionan de forma similar a las transacciones de Bitcoin. Los detalles de las transacciones son visibles públicamente en la blockchain, incluidas las direcciones transparentes y los valores transparentes. Se deben evitar las transacciones transparentes cuando la privacidad es prioritaria.
 
-Las direcciones transparentes siguen siendo útiles en algunas situaciones, especialmente cuando un exchange o servicio no admite direcciones blindadas. Si recibes ZEC en una dirección transparente, considera blindarlo antes de realizar pagos posteriores.
+Las direcciones transparentes siguen siendo útiles en algunas situaciones, especialmente cuando un exchange o servicio no admite direcciones protegidas. Si recibes ZEC en una dirección transparente, considera protegerlo antes de realizar pagos posteriores.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/R-krX1UpsIg"
-    title="¡Aprende sobre las billeteras blindadas de Zcash!"
+    title="Learn Zcash shielded wallets!"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-## Una forma sencilla de imaginarlo
+## Una forma sencilla de visualizarlo
 
-Una transacción transparente es una postal. El cartero la entrega, pero cualquiera que la manipule en el camino puede leer el mensaje, ver quién la envió y ver quién la recibe.
+Una transacción transparente es como una postal. El cartero la entrega, pero cualquiera que la manipule por el camino puede leer el mensaje, ver quién la envió y quién la recibe.
 
-Una transacción blindada es un sobre sellado. El servicio postal sigue confirmando que una carta real con franqueo real pasó por el sistema, y nadie puede falsificar una ni enviar la misma carta dos veces. Lo que contiene el sobre permanece entre el remitente y el destinatario.
+Una transacción protegida es como un sobre sellado. El servicio postal sigue confirmando que una carta real con franqueo real pasó por el sistema, y nadie puede falsificar una ni enviar la misma carta dos veces. El contenido del sobre queda entre el remitente y el destinatario.
 
-La parte importante es que Zcash te permite decidir cuál enviar, pago por pago.
+Lo importante es que Zcash te permite decidir cuál enviar, pago por pago.
 
-## Tarifas de Zcash
+## Enviar un pago protegido
 
-Deja que tu billetera calcule la tarifa de red y revísala antes de enviar. Las tarifas se pagan en ZEC: **1 ZEC = 100.000.000 zatoshis**. Una tarifa en dólares estadounidenses también depende del tipo de cambio de ZEC.
+Las pantallas exactas varían según la cartera, pero los pasos son los mismos:
 
-### Por qué dos pagos pueden tener tarifas diferentes
+1. **Comprueba que tu cartera esté sincronizada** y actualizada.
+2. **Pega o escanea la dirección del destinatario.** Una dirección unificada o protegida mantiene la privacidad del pago. Una dirección transparente hace que sea un pago de desprotección.
+3. **Introduce el importe** y, si quieres, una nota cifrada.
+4. **Revisa la comisión.** La cartera la calcula por ti.
+5. **Envía** y luego observa el estado hasta que se confirme la transacción.
 
-[ZIP 317](https://zips.z.cash/zip-0317#fee-calculation) calcula la tarifa convencional a partir de **acciones lógicas** (logical actions), en lugar de un porcentaje del monto enviado:
+Para tu primer pago, envía un importe pequeño y confirma que llegó antes de enviar más.
+
+## Zcash Comisiones
+
+Deja que tu cartera calcule la comisión de red y revísala antes de enviar. Las comisiones se pagan en ZEC: **1 ZEC = 100,000,000 zatoshis**. La comisión en dólares estadounidenses también depende del tipo de cambio de ZEC.
+
+### Por qué dos pagos pueden tener comisiones diferentes
+
+[ZIP 317](https://zips.z.cash/zip-0317#fee-calculation) calcula la comisión convencional a partir de las **acciones lógicas**, en lugar de aplicar un porcentaje al importe enviado:
 
 ```text
 fee in zatoshis = marginal fee × max(2, logical actions)
 ```
 
-Las acciones lógicas miden los componentes de una transacción. Por ejemplo, una transacción solo de Orchard usa su número de acciones Orchard; una transacción solo de Sapling usa el mayor entre su número de gastos y de salidas. Las contribuciones de distintos pools se suman. Los componentes transparentes usan un cálculo basado en el tamaño. Consulta ZIP 317 para ver la fórmula completa, incluidos Ironwood y Sprout heredado.
+Las acciones lógicas miden los componentes de la transacción. Por ejemplo, una transacción solo de Orchard utiliza su número de acciones de Orchard; una transacción solo de Sapling utiliza el mayor de sus recuentos de gastos y salidas. Se suman las contribuciones de distintos pools. Los componentes transparentes usan un cálculo basado en el tamaño. Consulta ZIP 317 para ver la fórmula completa, incluidos Ironwood y el Sprout heredado.
 
-Por lo tanto, gastar muchas notas [notes] pequeñas recibidas o usar varios pools puede costar más que un pago más sencillo del mismo valor. El número de destinatarios por sí solo no sirve como calculadora de tarifas: el cambio y el relleno [padding] también influyen.
+Por lo tanto, gastar muchas notas pequeñas recibidas o usar varios pools puede costar más que un pago más sencillo del mismo valor. El número de destinatarios por sí solo no permite calcular la comisión: también influyen el cambio y el relleno.
 
-Estos ejemplos parten de un recuento de acciones lógicas [logical-action count] ya calculado:
+Estos ejemplos parten de un recuento de acciones lógicas ya calculado:
 
-| Acciones lógicas | A 5.000 zatoshis por acción | A 1.000 zatoshis por acción |
+| Acciones lógicas | A 5,000 zatoshis por acción | A 1,000 zatoshis por acción |
 | --- | --- | --- |
-| 2 | 10.000 zatoshis / 0,0001 ZEC | 2.000 zatoshis / 0,00002 ZEC |
-| 3 | 15.000 zatoshis / 0,00015 ZEC | 3.000 zatoshis / 0,00003 ZEC |
-| 10 | 50.000 zatoshis / 0,0005 ZEC | 10.000 zatoshis / 0,0001 ZEC |
+| 2 | 10,000 zatoshis / 0.0001 ZEC | 2,000 zatoshis / 0.00002 ZEC |
+| 3 | 15,000 zatoshis / 0.00015 ZEC | 3,000 zatoshis / 0.00003 ZEC |
+| 10 | 50,000 zatoshis / 0.0005 ZEC | 10,000 zatoshis / 0.0001 ZEC |
 
-### Qué tarifa marginal se aplica
+### Qué comisión marginal se aplica
 
-**Verificado el 11 de noviembre de 2026:** ZIP 317 indica la revisión 2 y [ZIP 2009](https://zips.z.cash/zip-2009) como propuestos. Antes de la revisión 2, la tarifa marginal es de 5000 zatoshis. La revisión 2 establece 1000, lo que da un mínimo de 2000 zatoshis en lugar de 10 000.
+**Verificado el 11 de noviembre de 2026:** ZIP 317 incluye la revisión 2 y [ZIP 2009](https://zips.z.cash/zip-2009) como propuestas. Antes de la revisión 2, la comisión marginal es de 5,000 zatoshis. La revisión 2 especifica 1,000, lo que establece un mínimo de 2,000 zatoshis en lugar de 10,000.
 
-La propuesta especifica la altura de Mainnet **3.590.000**, prevista aproximadamente para el 19 de noviembre de 2026, y la altura de Testnet **4.465.026**. Una estimación de calendario no es la condición de activación. Para las billeteras, la altura relevante es la del bloque en el que se espera que se mine la transacción; los nodos usan la altura del siguiente bloque. Vuelve a consultar las especificaciones enlazadas y las indicaciones de versión de tu billetera a medida que cambie el despliegue.
+La propuesta especifica la altura **3,590,000** de Mainnet, prevista para alrededor del 19 de noviembre de 2026, y la altura **4,465,026** de Testnet. Una estimación basada en el calendario no es la condición de activación. Para las carteras, la altura relevante es la del bloque en el que se espera minar la transacción; los nodos usan la altura del siguiente bloque. Vuelve a consultar las especificaciones enlazadas y las indicaciones de lanzamiento de tu cartera a medida que avance el despliegue.
 
-No fuerces manualmente la tarifa más baja solo porque una propuesta o una versión de software la mencione. ZIP 2009 exige que los nodos implementen la nueva política de retransmisión antes de que las billeteras adopten la tarifa; los nodos que usan los parámetros antiguos pueden negarse a retransmitir la transacción con la tarifa más baja. Testnet y Mainnet también tienen alturas de activación diferentes.
+No fuerces manualmente la comisión más baja solo porque una propuesta o una versión de software la mencione. ZIP 2009 exige que los nodos distribuyan la nueva política de retransmisión antes de que las carteras adopten la comisión; los nodos que usen los parámetros antiguos pueden negarse a retransmitir la transacción con la comisión más baja. Testnet y Mainnet también tienen alturas de activación diferentes.
 
 ### Si la estimación parece incorrecta
 
-Comprueba que tu billetera esté actualizada y sincronizada. Compara por separado su tarifa de red con el cargo por retiro del servicio que envía: una cotización del servicio no es la fórmula ZIP 317. Para un pago pendiente, sigue los [pasos de solución de problemas que aparecen a continuación](#troubleshooting-stuck-transactions) antes de volver a enviar.
+Comprueba que tu cartera esté actualizada y sincronizada. Compara por separado su comisión de red con el cargo por retiro del servicio desde el que envías: el importe indicado por un servicio no es la fórmula de ZIP 317. Para un pago pendiente, usa [pasos de resolución de problemas a continuación](#troubleshooting-stuck-transactions) antes de volver a enviarlo.
 
-ZIP 317 es una política de billeteras y nodos, no una regla de consenso que exija esta tarifa exacta. Pagar la tarifa convencional mejora la compatibilidad de retransmisión; no garantiza un tiempo de confirmación.
+ZIP 317 es una política para carteras y nodos, no una regla de consenso que exija esta comisión exacta. Pagar la comisión convencional mejora la compatibilidad de retransmisión; no garantiza un tiempo de confirmación.
+## Solución de problemas con transacciones atascadas
 
-## Solución de problemas de transacciones atascadas
+Una transacción Zcash no es definitiva solo porque aparezca en tu cartera. Se vuelve definitiva para el uso habitual después de minarse en un bloque y recibir suficientes confirmaciones para tu situación. Los exchanges y servicios pueden requerir más confirmaciones de las que muestra una cartera de forma predeterminada.
 
-Una transacción de Zcash no es definitiva solo porque aparezca en tu billetera. Se vuelve definitiva para el uso habitual después de ser minada en un bloque [block] y recibir suficientes confirmaciones para tu situación. Los exchanges y servicios pueden requerir más confirmaciones de las que una billetera muestra por defecto.
+El vencimiento es una **altura de bloque**, no una cuenta regresiva fija. Para un pago ordinario con una altura de vencimiento distinta de cero, esa altura es el último bloque en el que se puede minar. Por ejemplo, un pago que vence en la altura 3539 puede incluirse en el bloque 3539; el bloque 3540 es demasiado tarde. Una altura de vencimiento de 0 significa que un pago ordinario no vence. Consulta [ZIP 203](https://zips.z.cash/zip-0203).
 
-La expiración es una **altura de bloque** (block height), no una cuenta regresiva fija. Para un pago ordinario con una altura de expiración distinta de cero, esa altura es el último bloque en el que puede ser minado. Por ejemplo, un pago que expira en la altura 3539 puede incluirse en el bloque 3539; el bloque 3540 ya es demasiado tarde. Una altura de expiración de 0 significa que un pago ordinario no tiene expiración. Consulta [ZIP 203](https://zips.z.cash/zip-0203).
+Los valores predeterminados no son plazos universales. ZIP 203 especificó 40 bloques después de Blossom, aproximadamente 50 minutos con un intervalo objetivo de 75 segundos. Desde que NU7 se activó el 6 de noviembre de 2026 (bloque 3,543,405), el intervalo objetivo es de 25 segundos y ZIP 218 recomienda un valor predeterminado de 120 bloques, que sigue siendo aproximadamente 50 minutos ([ZIP 218](https://zips.z.cash/zip-0218)). La configuración y las implementaciones de las carteras pueden variar, y los intervalos reales entre bloques también. Comprueba la altura de vencimiento de la transacción concreta en vez de calcular cuándo reenviarla.
 
-Los valores predeterminados no son plazos universales. El ZIP 203 especificaba 40 bloques después de Blossom, aproximadamente 50 minutos con un espaciado objetivo de 75 segundos. Desde que NU7 se activó el 6 de noviembre de 2026 (bloque 3.543.405), el espaciado objetivo es de 25 segundos y ZIP 218 recomienda un valor predeterminado de 120 bloques, que sigue siendo aproximadamente 50 minutos ([ZIP 218](https://zips.z.cash/zip-0218)). La configuración y las implementaciones de las billeteras pueden variar, y los intervalos reales entre bloques cambian. Comprueba la altura de expiración de la transacción concreta en lugar de calcular cuándo reenviarla.
+El vencimiento no revierte un pago que ya se haya minado ni crea una transacción de reembolso. Si la transacción original venció sin minarse, nunca se liquidó en la cadena. Es posible que tu cartera tenga que sincronizarse antes de volver a mostrar los fondos correspondientes como disponibles para gastar.
 
-La expiración no revierte un pago ya minado ni crea una transacción de reembolso. Si la original expiró sin haber sido minada, nunca se liquidó on-chain. Es posible que tu billetera necesite sincronizarse antes de volver a mostrar los fondos asociados como disponibles para gastar.
+Sigue este árbol de decisiones antes de reenviar:
 
-Usa este árbol de decisiones antes de reenviar:
-
-1. **¿Tu billetera muestra un ID de transacción?**
-   - Si no, es posible que la billetera aún no haya creado o transmitido la transacción. Revisa el estado de sincronización, la conexión a internet, la versión de la billetera y cualquier mensaje de error de la billetera.
-   - Si es así, copia el ID de transacción y continúa.
+1. **¿Tu cartera muestra un ID de transacción?**
+   - Si no, es posible que la cartera todavía no haya creado ni transmitido la transacción. Comprueba el estado de sincronización, la conexión a internet, la versión de la cartera y cualquier mensaje de error de la cartera.
+   - Si sí, copia el ID de transacción y continúa.
 2. **¿La transacción está confirmada en un bloque?**
-   - Si es así, espera el número de confirmaciones que exija tu billetera, exchange, comercio o servicio.
+   - Si sí, espera a que se alcance el número de confirmaciones requerido por tu cartera, exchange, comerciante o servicio.
    - Si no, continúa.
-3. **¿La transacción no minada ha superado su altura de expiración distinta de cero?**
+3. **¿La transacción no minada ya superó su altura de vencimiento distinta de cero?**
    - Si no, no reenvíes manualmente el mismo pago todavía. La transacción original aún podría confirmarse.
-   - Si es así, deja que la billetera se sincronice y verifica que la original no se haya minado en esa altura o antes. Luego sigue las indicaciones de la billetera para crear una transacción de reemplazo si es necesario.
-4. **¿La transacción aparece en un servidor o explorador pero no en otro?**
-   - Trátalo como un problema de visibilidad en la red, no como una prueba de que la transacción falló. Distintos nodos pueden tener vistas diferentes de la mempool.
-   - Espera, vuelve a sincronizar tu billetera o cambia a otro servidor de confianza si tu billetera lo permite.
+   - Si sí, deja que la cartera se sincronice y verifica que la transacción original no se haya minado en esa altura o antes. Luego, si es necesario, sigue las indicaciones de la cartera para crear una transacción de reemplazo.
+4. **¿La transacción aparece en un servidor o explorador, pero no en otro?**
+   - Considéralo un problema de visibilidad de la red, no una prueba de que la transacción haya fallado. Distintos nodos pueden tener vistas diferentes del mempool.
+   - Espera, vuelve a sincronizar tu cartera o cambia a otro servidor de confianza si tu cartera lo permite.
 5. **¿La transacción desapareció después de aparecer como confirmada?**
-   - Una breve reorganización de la red puede eliminar temporalmente una transacción de la cadena principal.
-   - Espera a que se generen más bloques. Si la transacción vuelve a aparecer, sigue esperando las confirmaciones. Si no vuelve y más tarde expira, crea una nueva transacción.
-6. **¿La billetera te pide que reenvíes?**
-   - Sigue las indicaciones actuales de la billetera solo después de comprobar que la transacción anterior ha expirado, ha fallado o ya no es válida.
-   - Si tienes dudas, consulta al soporte antes de volver a enviar.
+   - Una reorganización breve de la cadena puede quitar temporalmente una transacción de la cadena principal.
+   - Espera a que se generen más bloques. Si la transacción vuelve a aparecer, sigue esperando las confirmaciones. Si no vuelve a aparecer y vence más adelante, crea una transacción nueva.
+6. **¿La cartera te pide que reenvíes la transacción?**
+   - Sigue las indicaciones actuales de la cartera solo después de comprobar que la transacción anterior venció, falló o ya no es válida.
+   - Si no tienes certeza, consulta al equipo de soporte antes de volver a enviar.
+## Pendiente, vencida, descartada y afectada por una reorganización
 
-## Pendientes, expiradas, descartadas y reorganizadas
+- **Pendiente** significa que la transacción se ha creado o difundido, pero aún no se ha minado en un bloque.
+- **Vencida** significa que ha pasado la altura de vencimiento de la transacción. Según ZIP 203, una transacción con una altura de vencimiento no puede minarse después de esa altura.
+- **Descartada** significa que uno o más nodos ya no mantienen la transacción en su mempool. Esto puede ocurrir por vencimiento, comisiones bajas, políticas de la mempool, el comportamiento al reiniciar o diferencias en la retransmisión.
+- **Afectada por una reorganización** significa que un bloque que contenía anteriormente la transacción ya no forma parte de la mejor cadena. La transacción podría volver a minarse más adelante, o podría volver a estar pendiente si sigue siendo válida.
 
-- **Pendiente** significa que la transacción se ha creado o difundido, pero aún no ha sido minada en un bloque.
-- **Expirada** significa que la altura de expiración de la transacción ha pasado. Conforme a ZIP 203, una transacción con una altura de expiración no puede ser minada después de esa altura.
-- **Descartada** significa que uno o más nodos ya no conservan la transacción en su mempool. Esto puede ocurrir debido a la expiración, tarifas bajas, políticas del mempool, comportamiento tras reinicios o diferencias de retransmisión.
-- **Reorganizada** significa que un bloque que contenía previamente la transacción ya no forma parte de la mejor cadena. La transacción puede ser minada nuevamente más adelante o puede volver a estar pendiente si sigue siendo válida.
+## Cuándo no volver a enviar
 
-## Cuándo no reenviar
+No vuelvas a enviar de inmediato solo porque una transacción esté pendiente, tarde mucho o no aparezca en un explorador. Volver a enviarla demasiado pronto puede causar confusión y, dependiendo de cómo la billetera genere el nuevo pago, podría existir el riesgo de pagar dos veces.
 
-No reenvíes inmediatamente solo porque una transacción esté pendiente, sea lenta o falte en un explorador. Reenviar demasiado pronto puede causar confusión y, según cómo la billetera construya el nuevo pago, podría implicar el riesgo de pagar dos veces.
+Espera o solicita ayuda primero cuando:
 
-Espera u obtén asistencia primero cuando:
+- La transacción tiene un ID de transacción y no ha vencido.
+- Un servidor la muestra y otro no.
+- Se minó hace poco, pero perdió confirmaciones después de una posible reorganización.
+- El servicio receptor aún no ha terminado de contar las confirmaciones.
+- Tu billetera todavía se está sincronizando.
 
-- La transacción tiene un ID de transacción y no ha expirado.
-- Un servidor la muestra mientras que otro no.
-- Fue minada recientemente, pero perdió confirmaciones después de una posible reorganización.
-- El servicio receptor no ha terminado de contar las confirmaciones.
-- Tu billetera aún se está sincronizando.
+Por lo general, es más seguro volver a enviar solo después de que la billetera marque claramente la transacción como vencida o fallida, o después de que el equipo de soporte confirme que la transacción original no puede confirmarse.
 
-Normalmente es más seguro reenviar solo después de que la billetera marque claramente la transacción como expirada o fallida, o después de que el soporte confirme que la transacción original no puede confirmarse.
-
-## Comprobaciones seguras para la privacidad
+## Comprobaciones que protegen la privacidad
 
 Puedes comprobar el estado básico de una transacción sin exponer más información de la necesaria:
 
-- Comprueba si tu billetera está completamente sincronizada.
-- Comprueba si la aplicación de billetera está actualizada.
+- Comprueba si tu billetera está totalmente sincronizada.
+- Comprueba si la aplicación de la billetera está actualizada.
 - Comprueba si la transacción tiene un ID de transacción.
-- Comprueba si la transacción está confirmada, pendiente, expirada o fallida.
-- Comprueba la altura actual del bloque y compárala con la altura de expiración de la transacción si tu billetera la muestra.
-- Para las transacciones transparentes, un explorador de bloques puede mostrar la transacción pública, las direcciones, los valores y las confirmaciones.
-- Para las transacciones blindadas, un explorador de bloques puede mostrar que existe una transacción, pero no puede mostrar el remitente, destinatario, importe ni detalles del memo blindados.
-
+- Comprueba si la transacción está confirmada, pendiente, vencida o fallida.
+- Comprueba la altura actual del bloque y compárala con la altura de vencimiento de la transacción, si tu billetera la muestra.
+- En el caso de las transacciones transparentes, un explorador de bloques puede mostrar la transacción pública, las direcciones, los valores y las confirmaciones.
+- En el caso de las transacciones protegidas, un explorador de bloques puede mostrar que existe una transacción, pero no puede mostrar los detalles protegidos del remitente, el destinatario, el importe o la nota.
 ## Qué no compartir públicamente
 
-Nunca publiques lo siguiente en un chat público, redes sociales o un rastreador de incidencias:
+Nunca publiques lo siguiente en un chat público, redes sociales o un sistema de seguimiento de incidencias:
 
-- Frase semilla [seed phrase] o frase de recuperación
-- Claves de gasto [spending key], clave privada o copia de seguridad de la billetera
+- Frase semilla o frase de recuperación
+- Clave de gasto, clave privada o copia de seguridad de la cartera
 - Full Viewing Key
-- Capturas de pantalla que muestren saldos, direcciones completas, memos, códigos QR o detalles de cuentas de exchange
-- Documentos de identidad personales o registros de recuperación de cuentas
+- Capturas de pantalla que muestren saldos, direcciones completas, memos, códigos QR o datos de cuentas de exchanges
+- Documentos de identidad personal o registros de recuperación de cuentas
 
-Un ID de transacción es público en la red, pero aún puede vincular tu pregunta de soporte con tu identidad. Si la privacidad es importante, compártelo únicamente con un canal de soporte de confianza.
+El ID de una transacción es público en la cadena, pero aun así puede vincular tu consulta de soporte con tu identidad. Si la privacidad es importante, compártelo solo con un canal de soporte de confianza.
 
-## Qué necesitan los equipos de soporte
+## Qué necesita el equipo de soporte
 
-Al pedir ayuda al soporte de una billetera, exchange o servicio, comparte solo la información útil mínima:
+Cuando solicites ayuda al equipo de soporte de una cartera, un exchange o un servicio, comparte solo la información útil mínima:
 
-- Nombre de la billetera o servicio
+- Nombre de la cartera o del servicio
 - Versión de la aplicación y sistema operativo
 - Si la transacción es blindada, transparente o entre direcciones blindadas y transparentes
-- ID de transacción, si te sientes cómodo compartiéndolo
-- Hora aproximada de envío
-- Si la billetera está completamente sincronizada
-- Estado actual mostrado por la billetera
-- Mensaje de error exacto, con los datos privados eliminados
-- Captura de pantalla con saldos, direcciones, memos y detalles de cuenta ocultos
+- ID de la transacción, si te sientes cómodo compartiéndolo
+- Hora aproximada del envío
+- Si la cartera está completamente sincronizada
+- Estado actual que muestra la cartera
+- Mensaje de error exacto, sin los datos privados
+- Captura de pantalla con los saldos, las direcciones, los memos y los datos de la cuenta ocultos
 
-Los equipos de soporte no necesitan tu frase semilla, claves de gasto, clave privada ni claves de visualización completas.
+Los equipos de soporte no necesitan tu frase semilla, clave de gasto, clave privada ni clave de visualización completa.
 
 ## Errores comunes
 
-- **Suponer que cualquier billetera que incluya ZEC puede enviarlo de forma privada.** Varias billeteras multidivisa solo admiten el lado transparente de Zcash. Comprueba los pools compatibles con la billetera antes de depender de ella para preservar la privacidad. La página [Billeteras](https://zechub.wiki/using-zcash/wallets) enumera esto para cada opción.
-- **Retirar a una dirección transparente y dejar allí los fondos.** El retiro en sí es público, y cada movimiento posterior desde esa dirección también seguirá siendo público. Blinda los fondos una vez que lleguen.
-- **Tratar la privacidad como algo que activas una sola vez.** Cada transacción es una elección separada. Enviar una transacción blindada hoy no deshace un pago transparente que realizaste la semana pasada.
-- **Reutilizar una dirección transparente para todo.** Debido a que la actividad transparente es permanentemente visible, una única dirección reutilizada vincula gradualmente pagos que no tenían motivo para estar conectados.
-- **Enviar con una tarifa predeterminada desactualizada.** Las billeteras que no han adoptado ZIP 317 aún pueden enviar la antigua tarifa fija, lo que puede dejar una transacción sin confirmar.
-- **Reenviar antes de la expiración.** Una transacción pendiente aún puede confirmarse hasta que expire. Comprueba el estado de expiración antes de crear otro pago.
-
+- **Suponer que cualquier cartera que incluya ZEC puede enviarlo de forma privada.** Algunas carteras multicoin solo admiten el lado transparente de Zcash. Comprueba los pools admitidos por la cartera antes de confiar en ella para proteger tu privacidad. La página [Carteras](https://zechub.wiki/using-zcash/wallets) lo indica para cada opción.
+- **Retirar fondos a una dirección transparente y dejarlos allí.** El retiro en sí es público, y todos los movimientos posteriores desde esa dirección también permanecen públicos. Protege los fondos una vez que lleguen.
+- **Tratar la privacidad como algo que se activa una sola vez.** Cada transacción es una decisión independiente. Enviar fondos mediante una transacción blindada hoy no deshace un pago transparente que hiciste la semana pasada.
+- **Reutilizar una dirección transparente para todo.** Como la actividad transparente es visible de forma permanente, una sola dirección reutilizada acaba vinculando pagos que no tenían ningún motivo para estar relacionados.
+- **Enviar con una comisión predeterminada desactualizada.** Las carteras que no han adoptado ZIP 317 pueden seguir enviando la antigua comisión fija, lo que puede dejar una transacción sin confirmar.
+- **Volver a enviar antes del vencimiento.** Una transacción pendiente aún puede confirmarse hasta que venza. Comprueba el estado de vencimiento antes de crear otro pago.
 ## Nota
 
-Ten en cuenta que la forma más segura de utilizar ZEC es usar transacciones blindadas siempre que el remitente, el destinatario, la billetera y el servicio las admitan. Algunas billeteras y exchanges admiten [direcciones unificadas](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/#:~:text=The%20unified%20address%20(UA)%20is,within%20the%20broader%20Zcash%20ecosystem.), que pueden combinar múltiples tipos de receptores de Zcash en una sola dirección.
+Ten en cuenta que la forma más segura de usar ZEC es utilizar transacciones protegidas siempre que el remitente, el destinatario, la cartera y el servicio las admitan. Algunas carteras y plataformas de intercambio admiten [direcciones unificadas](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/#:~:text=The%20unified%20address%20(UA)%20is,within%20the%20broader%20Zcash%20ecosystem.), que pueden combinar varios tipos de receptores Zcash en una sola dirección.
 
 ## Recursos
 
 - [ZIP 203: Expiración de transacciones](https://zips.z.cash/zip-0203)
-- [ZIP 317: Mecanismo proporcional de tarifas de transferencia](https://zips.z.cash/zip-0317)
-- [Zcash ZIPs](https://zips.z.cash/)
+- [ZIP 317: Mecanismo de comisión de transferencia proporcional](https://zips.z.cash/zip-0317)
+- [ZIPs de Zcash](https://zips.z.cash/)
 
 ## Páginas relacionadas
 
-- [Billeteras](/using-zcash/wallets) - qué billeteras admiten envíos blindados y cuáles son solo transparentes
-- [Divulgaciones de pago](/zcash-tech/payment-disclosures) - cómo un remitente puede demostrar detalles seleccionados de un pago blindado
-- [Pools blindados](/using-zcash/shielded-pools) - Sapling y Orchard, los pools en los que viven tus fondos blindados
-- [Memos](/using-zcash/memos) - mensajes cifrados que pueden viajar con una transacción blindada
-- [Direcciones transparentes de exchanges](/using-zcash/transparent-exchange-addresses) - direcciones TEX y por qué los exchanges las usan
-- [Exchanges custodios](/using-zcash/custodial-exchanges) - qué exchanges admiten retiros blindados
+- [Carteras](/using-zcash/wallets) - qué carteras admiten los envíos protegidos y cuáles solo admiten los transparentes
+- [Divulgaciones de pagos](/zcash-tech/payment-disclosures) - cómo puede un remitente demostrar detalles seleccionados de un pago protegido
+- [Pools blindados](/using-zcash/shielded-pools) - Sapling y Orchard, los pools donde se encuentran tus fondos protegidos
+- [Notas](/using-zcash/memos) - mensajes cifrados que pueden acompañar una transacción protegida
+- [Direcciones transparentes de exchanges](/using-zcash/transparent-exchange-addresses) - direcciones TEX y por qué las plataformas de intercambio las usan
+- [Casas de cambio custodiales](/using-zcash/custodial-exchanges) - qué plataformas de intercambio admiten retiros protegidos
 
-## Conversor de ZEC a ZAT
+## Convertidor de ZEC a ZAT

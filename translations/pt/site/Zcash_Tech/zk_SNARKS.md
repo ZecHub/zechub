@@ -2,229 +2,163 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# ZKP & ZK-SNARKS
+# zk-SNARKs
 
-## TL;DR
+Uma zk-SNARK é uma prova curta de que uma afirmação é verdadeira. Qualquer pessoa pode verificá-la rapidamente, e ela não revela nada além de que a afirmação é válida. Zcash usa essas provas para que a rede possa verificar uma transação protegida sem saber quem a enviou, quem a recebeu ou quanto foi transferido.
 
-- **zk-SNARKs** = argumentos de conhecimento sucintos e não interativos de conhecimento zero
-- Eles permitem que uma parte **prove que sabe algo** sem revelar a própria informação
-- Zcash usa zk-SNARKs para provar que uma transação é válida (valores corretos, entradas não gastas) **sem revelar remetente, destinatário ou valor**
-- "Sucinto" significa que a prova é minúscula e rápida de verificar, mesmo para afirmações complexas
-- O pool Orchard usa o Halo 2, um sistema zk-SNARK que **não exige configuração confiável**
+## Em resumo
+
+- **zk-SNARK** significa Argumento de Conhecimento Sucinto, Não Interativo e de Conhecimento Zero.
+- Permite provar que você sabe algo sem revelar o que sabe. “Sucinto” significa que a prova é pequena e rápida de verificar.
+- Em Zcash, a prova mostra que uma transação protegida é válida (as moedas existem, você pode gastá-las e os valores estão equilibrados) sem revelar os detalhes.
+- Cada pool Zcash tem seu próprio sistema de provas. Sprout começou com BCTV14, e Sapling usa Groth16; ambos exigem uma configuração confiável. Orchard usa Halo 2, que não exige nenhuma.
+- Um sistema de provas ainda pode conter erros. Em 2026, foi encontrada e corrigida uma restrição ausente no circuito Orchard; Orchard está limitado a gastos desde Ironwood (NU6.3).
 
 ---
 
-## O que é uma prova?
+## Visual / Analogia
 
-As provas são a base de toda a matemática. Uma prova é uma afirmação ou teorema que você está tentando provar e a sequência de deduções feitas para declarar que o teorema foi provado. Por exemplo, a afirmação de que a soma de todos os ângulos de um triângulo é 180° pode ser verificada de forma independente por qualquer pessoa (o verificador).
+### O Sudoku resolvido
 
-**Provas** 
+Digamos que você afirme ter resolvido um Sudoku muito difícil. Você poderia mostrar a grade preenchida, mas então o verificador aprenderia sua solução e poderia copiá-la. Uma prova de conhecimento zero é como entregar ao verificador um recibo curto que o convence de que existe uma solução válida, enquanto a grade em si permanece oculta.
 
-Provador ---> Faz a afirmação ---> Verificador escolhe ---> Aceita/Rejeita 
+As provas reais são matemáticas, não feitas em papel, mas a ideia é a mesma. A rede Zcash é o verificador, e a “solução” são os dados privados da sua transação.
 
-(Tanto o provador quanto o verificador são algoritmos)
+## O que a prova demonstra em uma transação Zcash
 
-Na ciência da computação, o termo para provas verificáveis de forma eficiente é provas NP. Essas provas curtas podem ser verificadas em tempo polinomial. A ideia geral é: "Existe uma solução para um teorema e ela é passada ao verificador para que ele a confira"
+Quando você envia ZEC protegidos, sua carteira cria uma prova no seu dispositivo e a anexa à transação. Cada nó verifica a prova, que os convence de que:
 
+- as moedas que você gasta existem no pool,
+- você está autorizado a gastá-las,
+- as mesmas moedas não são gastas duas vezes,
+- os valores de entrada e saída estão equilibrados.
 
-<a href="">
-    <img width="853" height="396" alt="NPlanguage1" src="/content-images/d25345cf-e958-4ce2-b01d-f4e7f2db9551-1ac56e56d7.webp" alt="" width="600" height="400"/>
-</a>
+Os nós não aprendem nenhum dos detalhes subjacentes. A prova não é criptografia: o conteúdo de um pagamento, incluindo seu memorando, é criptografado separadamente para o destinatário.
 
+## Prode sistemas por pool
 
-Em uma linguagem NP, duas condições devem ser satisfeitas: 
+| Pool | Prodo sistema | Configuração confiável |
+|--|--|--|
+| Sprout | BCTV14 no lançamento, Groth16 posteriormente | Sim, de uma cerimônia de 2016 |
+| Sapling | Groth16 | Sim, de uma cerimônia multipartidária |
+| Orchard | Halo 2 | Não |
+| Ironwood | Usa o protocolo Orchard ([ZIP 258](https://zips.z.cash/zip-0258)) | Consulte a página [Pau-ferro](/zcash-tech/ironwood) |
 
-Completude: afirmações verdadeiras serão aceitas pelo verificador (permite que provadores honestos cheguem à verificação)
+Uma configuração confiável produz aleatoriedade secreta que precisa ser destruída. Se alguém a guardasse, poderia forjar provas, ou seja, criar moedas do nada. Isso não revelaria os dados privados de ninguém. Halo 2 eliminou essa dependência, que é o principal motivo pelo qual Orchard foi criado com base nele. Sprout é um pool legado; consulte [Sprout](/zcash-tech/sprout) e [Sapling](/zcash-tech/sapling) para ver os designs mais antigos.
 
-Correção: afirmações falsas não terão provas (para qualquer estratégia de um provador desonesto, ele não conseguirá provar a correção de uma afirmação incorreta).
+### O que aconteceu em 2026
 
+A ausência de uma configuração confiável não significa ausência de erros. Em maio de 2026, pesquisadores encontraram uma restrição ausente no circuito Orchard (CVE-2026-54496), que, em teoria, poderia permitir que um provador desonesto forjasse uma prova. [NU6.2](/zcash-tech/nu6-2) corrigiu o problema, e não há relatos de evidências de exploração. Mais tarde, [Ironwood (NU6.3)](/zcash-tech/ironwood) tornou Orchard limitado a gastos. Em julho de 2026, a zkSecurity publicou uma [auditoria do código fixo do Orchard](https://reports.zksecurity.xyz/reports/zcash-orchard/) (orchard 0.14.0 e halo2_gadgets 0.5.0), encomendada pela Fundação Tachyon. O relatório afirma que suas descobertas não afetam a segurança do protocolo Orchard implantado. A página [Halo](/zcash-tech/halo) apresenta a cronologia completa.
+## Erros comuns
 
-### Provas interativas e probabilísticas
+| Crença comum | O que acontece de fato |
+|--|--|
+| "Uma zk-SNARK torna privada toda transação Zcash." | A prova protege as transações blindadas. Uma transação que envolve um endereço transparente ainda revela essas partes. |
+| "Todos os pools Zcash usam as mesmas provas." | Sprout começou com BCTV14, Sapling usa Groth16 e Orchard usa Halo 2. |
+| "Sem uma configuração confiável, o sistema não pode ter bugs." | Isso remove apenas um risco. O bug de circuito de Orchard de 2026 mostra que os circuitos ainda podem ter falhas. |
+| "A prova é o que oculta meu pagamento." | A prova demonstra a validade. O conteúdo do pagamento é ocultado pela criptografia e pelo projeto da nota. |
+| "Uma prova de conhecimento zero pode ser revertida para recuperar os dados." | Ela é construída de modo a não revelar nada além da veracidade da afirmação. |
 
-**Interação**: em vez de apenas ler a prova, o verificador interage com o provador, trocando mensagens ao longo de várias rodadas.
+---
 
-**Aleatoriedade**: as solicitações do verificador ao provador são aleatórias, e o provador deve ser capaz de responder corretamente a cada uma delas. 
+## Aprofundamento: como funcionam zk-SNARKs
 
+As seções abaixo abordam a teoria por trás das provas. Você não precisa delas para usar Zcash.
 
-<a href="">
- <img width="855" height="399" alt="IPmodel1" src="/content-images/1542be12-d3fd-4934-8413-0d16f95b8d10-58bfcb4059.webp" alt="" width="600" height="400"/>
-</a>
+### Proovas que podem ser verificadas rapidamente
 
+Uma prova é uma afirmação acompanhada de uma sequência de passos que permite a qualquer pessoa confirmar que ela é verdadeira. A matemática funciona assim: qualquer pessoa pode verificar de forma independente que os ângulos de um triângulo somam 180 graus, desempenhando o papel de verificador. Na criptografia, tanto o provador quanto o verificador são algoritmos.
 
-Usando interação e aleatoriedade em conjunto, é possível provar uma afirmação a um verificador cego em tempo polinomial probabilístico (PPT). 
+A ciência da computação chama de **provas NP** as provas que podem ser verificadas de forma eficiente. A ideia é que existe uma solução, e o provador a entrega para que o verificador a confira em tempo polinomial. Um sistema de provas desse tipo tem duas propriedades:
 
-As provas interativas conseguem verificar de forma eficiente mais do que as provas NP?
+- **Completude:** uma afirmação verdadeira tem uma prova, e um provador honesto consegue fazer com que ela seja aceita.
+- **Solidez:** uma afirmação falsa não tem prova. Nenhum provador desonesto consegue convencer o verificador de algo falso.
 
-Provas NP vs. provas IP:
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/zk-np-proof.svg" alt="A prover sends a witness w for a claim x to a verifier, who runs a check and accepts or rejects" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-|  Afirmação   |    NP     | IP    |
-|--------------|-----------|--------|
-|    NP        |  sim      |  sim   |
-|    CO-NP     |  não      |  sim   |
-|    #P        |  não      |  sim   |
-|    PSPACE    |  não      |  sim   |
+### Interação e aleatoriedade
 
+Em vez de ler uma única prova, o verificador pode conversar com o provador ao longo de várias rodadas. As perguntas do verificador são aleatórias, então o provador precisa ser capaz de responder corretamente a todas as perguntas possíveis. Com interação e aleatoriedade em conjunto, um verificador que executa apenas em tempo polinomial probabilístico pode ser convencido de afirmações que uma única prova NP não poderia estabelecer de forma eficiente.
 
-NP - Existe uma solução para uma afirmação
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/zk-interactive-proof.svg" alt="A prover and a verifier exchange several rounds of answers and questions, then the verifier accepts or rejects" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-CO-NP - Provar que não existem soluções para uma afirmação
+| Tipo de afirmação | Significado | Uma prova NP | Prova interativa |
+|--|--|--|--|
+| NP | Existe uma solução | Sim | Sim |
+| co-NP | Não existe solução | Não se acredita ser possível | Sim |
+| #P | Contar quantas soluções existem | Não se acredita ser possível | Sim |
+| PSPACE | Afirmações alternadas | Não se acredita ser possível | Sim |
 
-#P - Contar quantas soluções existem para uma afirmação
+### O que significa conhecimento zero
 
-PSPACE  - Provar uma alternância de diferentes afirmações
+Um protocolo é de conhecimento zero se o verificador não aprende nada com a interação além do fato de que a afirmação é verdadeira. O que o verificador poderia calcular depois, já poderia calcular antes: as rodadas de mensagens não aumentaram seu poder.
 
-### O que é conhecimento zero?
+Os criptógrafos formalizam isso com um **simulador**, um algoritmo que não conhece o segredo, mas ainda consegue produzir transcrições que parecem uma conversa real entre provador e verificador. As duas visões, real e simulada, são **computacionalmente indistinguíveis** se nenhum algoritmo eficiente que receba muitas amostras conseguir distingui-las melhor do que por adivinhação. Em outras palavras, a probabilidade de escolher a correta continua sendo 1/2, mais uma quantidade pequena demais para importar.
 
-O que um verificador consegue calcular depois de uma interação é idêntico ao que ele conseguiria provar antes dela. A interação ao longo de várias rodadas entre o provador e o verificador não aumentou o poder computacional do verificador.
+Os protocolos interativos são mais úteis quando há um único verificador, como um auditor fiscal em uma prova de conhecimento zero de impostos.
 
-**O Paradigm da simulação**
+### O que é um SNARK?
 
-Esse experimento está presente em toda a criptografia. Ele apresenta uma "visão real" e uma "visão simulada". 
+Um **SNARK** é um argumento sucinto não interativo de conhecimento: uma prova curta de que uma afirmação é verdadeira, rápida de verificar e enviada em uma única mensagem do provador ao verificador, que então aceita ou rejeita. Um **zk-SNARK** acrescenta conhecimento zero, de modo que a prova não revela nada sobre os dados secretos.
 
-Visão real: todos os históricos possíveis de interações entre o provador e o verificador (P,V)
+Por exemplo, a afirmação "Eu conheço uma mensagem m tal que SHA256(m) é igual a um determinado valor" pode ser provada sem revelar m.
 
-Visão simulada: o verificador simula todas as interações possíveis entre o provador e o verificador 
+### De um cálculo a uma prova
 
-<a href="">
-    <img width="850" height="397" alt="simulation1" src="/content-images/0e68649d-a231-44d8-a76a-25a307f68b9e-ba1f0027cf.webp"  alt="" width="600" height="400"/>
-</a>
+Um SNARK começa transformando a afirmação em um problema de **polinômios**. Um polinômio é uma soma de termos compostos por constantes, variáveis e expoentes de variáveis, como 3x² + 8x + 17. O próprio cálculo é escrito como um **circuito aritmético**: um grafo acíclico direcionado em que cada nó realiza uma adição ou multiplicação, como um circuito booleano transporta bits em seus fios, mas com números em vez disso.
 
-Um distinguidor de tempo polinomial tenta determinar se está olhando para a visão real ou para a simulada e solicita repetidamente uma amostra de ambas.
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/zk-arithmetic-circuit.svg" alt="An arithmetic circuit: inputs a and b feed an addition gate, whose output and input c feed a multiplication gate that outputs c times a plus b" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Diz-se que as duas visões são "computacionalmente indistinguíveis" se, para todos os algoritmos/estratégias de distinção, mesmo depois de receber um número polinomial de amostras da visão real ou da simulada, a probabilidade é >1/2. 
+Neste exemplo, o provador quer convencer o verificador de que conhece valores para a, b e c que satisfazem o circuito.
 
-**Argumentos de conhecimento de conhecimento zero**
+1. **Compromissos.** O provador coloca todos os valores do circuito, privados e públicos, em um compromisso. Um compromisso oculta suas entradas usando uma função cuja saída não pode ser revertida. Uma função hash como SHA-256 é um exemplo do que um esquema de compromisso pode usar. O provador envia os compromissos ao verificador, que não consegue recuperar os valores originais a partir deles, e então demonstra conhecer o valor em cada nó.
+2. **Não interação.** A transformação Fiat-Shamir elimina a troca de mensagens. O provador gera os desafios aleatórios que o verificador teria enviado executando uma função hash criptográfica, que atua como um oráculo aleatório. O provador pode então enviar uma única mensagem para o verificador conferir.
+3. **Blocos de construção para circuitos gerais.** Um SNARK para qualquer circuito precisa de dois elementos. Um *esquema de compromisso funcional* permite que o provador assuma um compromisso com um polinômio usando uma string curta, que o verificador pode usar para confirmar avaliações declaradas desse polinômio. Um *oráculo interativo polinomial* permite que o verificador peça ao provador que abra os compromissos nos pontos que escolher e verifica se a identidade vale entre eles.
 
-Um protocolo interativo (P,V) é de conhecimento zero se existir um simulador (algoritmo) tal que, para todo verificador de tempo polinomial probabilístico (quando o teorema é correto), as distribuições de probabilidade que distinguem a visão real da simulada sejam computacionalmente indistinguíveis. 
+### Configuração
 
-Os protocolos interativos são úteis quando há um único verificador. Um exemplo seria um auditor fiscal em um aplicativo de "prova de impostos" de conhecimento zero.
+Um procedimento de configuração ajuda o verificador resumindo um circuito e produzindo parâmetros públicos. Há três tipos:
 
-## O que é um SNARK?
+| Configuração | Como funciona | Exemplos |
+|--|--|--|
+| Configuração confiável por circuito | Executada uma vez para cada circuito. A aleatoriedade secreta (a string de referência comum) deve ser mantida em segredo e destruída. Se alguém a guardar, um provador desonesto poderá provar afirmações falsas. | [Groth16](https://eprint.iacr.org/2016/260) |
+| Configuração confiável, mas universal | A configuração confiável é executada apenas uma vez e pode então ser usada para pré-processar muitos circuitos. | [Sonic](https://www.youtube.com/watch?v=oTRAg6Km1os), [Marlin](https://www.youtube.com/watch?v=bJDLf8KLdL0), [PLONK](https://eprint.iacr.org/2019/953) |
+| Configuração transparente (sem configuração confiável) | O pré-processamento não usa nenhuma aleatoriedade secreta. | [ESCURO](https://eprint.iacr.org/2019/1229), [Halo](https://eprint.iacr.org/archive/2019/1021/20200218:011907), [STARK](https://www.youtube.com/watch?v=wFZ_YIetK1o) |
 
-**Argumento de conhecimento sucinto e não interativo**
+Groth16 tem provas muito curtas que podem ser verificadas rapidamente, mas requer uma configuração confiável. Os sistemas transparentes dispensam uma configuração confiável, ao custo de provas um pouco mais longas ou de um provador que pode levar mais tempo para ser executado.
 
-Definição ampla: uma prova sucinta de que uma afirmação é verdadeira. A prova deve ser curta e rápida de verificar. Nos SNARKs, uma única mensagem é enviada do provador ao verificador. O verificador pode então escolher aceitar ou rejeitar. 
+SNARKs são úteis quando muitos verificadores precisam conferir a mesma prova, como em uma blockchain como Zcash: os nós validadores não precisam interagir com o provador em várias rodadas para cada prova.
 
-exemplo de afirmação: "Eu conheço uma mensagem (m) tal que SHA256(m)=0"
+## Como zk-SNARKs são usados em Zcash?
 
-Em um zk-SNARK, a prova não revela nada sobre a mensagem (m).
+As provas de conhecimento zero impõem um comportamento honesto em um protocolo sem revelar nenhuma informação. Zcash é uma blockchain pública, então todos os nós precisam poder verificar as regras. As provas permitem que os nós verifiquem se uma transação privada segue as regras de consenso sem saber mais nada sobre ela.
 
-**Polinômios**: somas de termos que contêm uma constante (como 1, 2, 3), variáveis (como x, y, z) e expoentes de variáveis (como x², y³). 
+[Vídeo explicativo](https://www.youtube.com/watch?v=Kx4cIkCY2EA): nesta palestra, Ariel Gabizon descreve a árvore de compromissos de notas de Zcash, a avaliação cega de polinômios e os desafios ocultos homomorficamente, além de como são implementados na rede.
 
-exemplo: "3x² + 8x + 17"
+Leia [Livro do Halo 2](https://zcash.github.io/halo2/index.html) para saber mais.
 
-**Circuito aritmético**: um modelo para calcular polinômios. De forma mais geral, pode ser definido como um grafo acíclico direcionado em que, em cada nó do grafo, é executada uma operação aritmética. O circuito é composto por portas de adição, portas de multiplicação e algumas portas constantes. Da mesma forma que os circuitos booleanos transportam bits nos fios, os circuitos aritméticos transportam números inteiros.
+---
 
+## Para aprender mais
 
-<a href="">
-<img width="785" height="368" alt="circuit1" src="/content-images/be1de1d6-60d3-4fd1-b9a2-5094c65d696f-dbd3177247.webp" alt="" width="300" height="200"/>
-</a>
-
-Neste exemplo, o provador quer convencer o verificador de que conhece uma solução para o circuito aritmético.  
-
-**Compromissos**: para isso, o provador coloca todos os valores (privados e públicos) associados ao circuito em um compromisso. Os compromissos ocultam suas entradas usando uma função cuja saída é irreversível.
-
-O Sha256 é um exemplo de função hash que pode ser usada em um esquema de compromisso.
-
-Depois que o provador se compromete com os valores, os compromissos são enviados ao verificador (com a confiança de que ele não consegue descobrir nenhum dos valores originais). O provador pode então demonstrar ao verificador o conhecimento de cada um dos valores nos nós do grafo. 
-
-**Transformada de Fiat-Shamir**
-
-Para tornar o protocolo *não interativo*, o provador gera a aleatoriedade (usada para o desafio oculto) em nome do verificador usando uma função hash criptográfica. Isso é conhecido como oráculo aleatório. O provador pode então enviar uma única mensagem ao verificador, que pode verificar se ela está correta. 
-
-Para formar um SNARK que possa ser usado para circuitos genéricos, são necessários dois elementos:
-
-Esquema de compromisso funcional: permite que quem se compromete faça um compromisso com um polinômio por meio de uma string curta, que pode ser usada por um verificador para confirmar as avaliações declaradas do polinômio comprometido.
-
-Oráculo interativo polinomial: o verificador pede ao provador (algoritmo) que abra todos os compromissos em vários pontos de sua escolha, usando o esquema de compromisso polinomial, e verifica se a identidade se mantém verdadeira entre eles.
-
-**Configuração**
-
-Os procedimentos de configuração ajudam o verificador ao resumir um circuito e gerar parâmetros públicos. 
-
-<a href="">
-<img width="845" height="398" alt="setup1" src="/content-images/c41212ca-b5e9-4ac8-8695-be612c45a679-80a6a87752.webp" alt="" width="600" height="300"/>
-</a>
-
-**Tipos de configuração de pré-processamento**:
-
-Configuração confiável por circuito - Executada separadamente para cada circuito. A string de referência comum (CRS) resultante contém parâmetros públicos usados por provadores e verificadores. É o material secreto intermediário da configuração ("lixo tóxico"), e não a CRS, que deve ser mantido em segredo e destruído. A [explicação sobre os parâmetros públicos](https://zodl.com/snark-parameters/) do ECC distingue os dois.
-
-Se o material secreto de configuração necessário for retido ou recuperado, um provador desonesto pode conseguir produzir provas de afirmações falsas. Em uma cerimônia MPC, a segurança pode depender de pelo menos um participante seguir o protocolo e destruir sua contribuição secreta.
-
-Configuração confiável, mas universal - Uma única configuração confiável produz parâmetros que podem ser usados para derivar chaves de prova e de verificação para vários circuitos dentro dos limites de tamanho suportados. Isso ainda envolve uma suposição de destruição do segredo; universal não significa transparente.
-
-Configuração transparente (sem configuração confiável) - Os parâmetros públicos podem ser gerados sem uma armadilha secreta de configuração que alguém precise ser confiável para destruir. Isso não significa que a geração de provas não use aleatoriedade ou que o sistema não tenha parâmetros públicos. O [livro do Halo 2](https://zcash.github.io/halo2/background/pc-ipa.html#setup) dá um exemplo de parâmetros públicos de grupo.
-
-
-**Tipos de construções de provas SNARK**:
-
-[Groth16](https://eprint.iacr.org/2016/260): exige configuração confiável, mas tem provas muito curtas que podem ser verificadas rapidamente.
-
-[Sonic](https://www.youtube.com/watch?v=oTRAg6Km1os)/[Marlin](https://www.youtube.com/watch?v=bJDLf8KLdL0)/[PLONK](https://eprint.iacr.org/2019/953): configuração confiável universal.
-
-[DARK](https://eprint.iacr.org/2019/1229)/[Halo](https://eprint.iacr.org/archive/2019/1021/20200218:011907)/[STARK](https://www.youtube.com/watch?v=wFZ_YIetK1o): sem configuração confiável, mas produzem provas um pouco mais longas ou podem levar mais tempo para o provador executar. 
-
-Os SNARKs são úteis quando são necessários vários verificadores, como em uma blockchain como o Zcash ou em um zk-Rollup como o [Aztec](https://docs.aztec.network), para que vários nós validadores não precisem interagir ao longo de várias rodadas com cada prova. 
-
-## Como os zk-SNARK são implementados no Zcash?
-
-De modo geral, as provas de conhecimento zero são uma ferramenta para garantir um comportamento honesto em protocolos sem revelar nenhuma informação. 
-
-O Zcash é uma blockchain pública que viabiliza transações privadas. Os zk-SNARK são usados para provar que uma transação privada é válida segundo as regras de consenso da rede, sem revelar nenhum outro detalhe sobre a transação. 
-
-[Vídeo explicativo](https://www.youtube.com/watch?v=Kx4cIkCY2EA) - Nesta palestra, Ariel Gabizon descreve a árvore de compromissos de notes do Zcash, a avaliação polinomial cega e os desafios homomorficamente ocultos, e como eles são implementados na rede. 
-
-Leia o [livro do Halo2](https://zcash.github.io/halo2/index.html) para mais informações.
-
-## Outras aplicações de conhecimento zero 
-
-zk-SNARKs oferecem várias vantagens em uma variedade de aplicações diferentes. Vamos ver alguns exemplos.
-
-**Escalabilidade**: é alcançada por meio da "terceirização da computação". Não há uma necessidade estrita de conhecimento zero para que uma chain L1 verifique o trabalho de um serviço off-chain. As transações não são necessariamente privadas em uma zk-EVM.
-
-A vantagem de um serviço de Rollup baseado em provas (zk-Rollup) é processar um lote de centenas/milhares de transações, e a L1 consegue verificar uma prova sucinta de que todas as transações foram processadas corretamente, aumentando a vazão de transações da rede por um fator de 100 ou 1000.
-
-<a href="">
-  <img width="606" height="336" alt="zkvm1" src="/content-images/a3cbb5c9-8767-4b34-9fcb-868ca421838f-d69b264b5b.webp" width="600" height="300"/>
-</a>
-
-
-**Interoperabilidade**: é alcançada em uma ponte zk "bloqueando" ativos em uma chain de origem e provando à chain de destino que os ativos foram bloqueados (prova de consenso).
-
-**Conformidade**: projetos como o [Espresso](https://www.espressosys.com/blog/decentralizing-rollups-announcing-the-espresso-sequencer) conseguem provar que uma transação privada está em conformidade com as leis bancárias locais sem revelar os detalhes da transação. 
-
-**Combate à desinformação**: entre vários exemplos fora do universo da blockchain e das criptomoedas, está o uso da geração de provas em imagens processadas por veículos de notícias e de mídia, para permitir que os espectadores verifiquem de forma independente a origem de uma imagem e todas as operações realizadas nela. https://medium.com/@boneh/using-zk-proofs-to-fight-disinformation-17e7d57fe52f
-
-
-____
-
-
-Para saber mais: 
-
-[Bibliografia de conhecimento zero - a16z Crypto](https://a16zcrypto.com/zero-knowledge-canon/)
-
-[zkSNARKs com Hanh Huynh Huu](https://www.youtube.com/watch?v=zXF-BDohZjk)
-
-[Zcash: Halo 2 e SNARKs sem configurações confiáveis - Sean Bowe no Dystopia labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
-
-[Provas de conhecimento zero com Avi Wigderson - Numberphile](https://youtu.be/5ovdoxnfFVc)
-
-[Provas interativas de conhecimento zero - artigo da Chainlink](https://blog.chain.link/interactive-zero-knowledge-proofs/)
-
-[Aula 1: introdução e história das ZKP - zklearning.org](https://www.youtube.com/watch?v=uchjTIlPzFo)
-
-[Explicação simples dos circuitos aritméticos - Medium](https://medium.com/web3studio/simple-explanations-of-arithmetic-circuits-and-zero-knowledge-proofs-806e59a79785)
-
-[A escalabilidade é chata, a privacidade está morta: provas ZK, para que servem?](https://www.youtube.com/watch?v=AX7eAzfSB6w)
+- [Auditoria do Zcash: Orchard (zkSecurity, julho de 2026)](https://reports.zksecurity.xyz/reports/zcash-orchard/)
+- [Bibliografia de Conhecimento Zero - a16z Crypto](https://a16zcrypto.com/zero-knowledge-canon/)
+- [zkSNARKs com Hanh Huynh Huu](https://www.youtube.com/watch?v=zXF-BDohZjk)
+- [Zcash: Halo 2 e SNARKs sem configurações confiáveis - Sean Bowe no Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+- [Provas de conhecimento zero com Avi Wigderson - Numberphile](https://youtu.be/5ovdoxnfFVc)
+- [Provas Interativas de Conhecimento Zero - artigo da Chainlink](https://blog.chain.link/interactive-zero-knowledge-proofs/)
+- [Aula 1: Introdução e História das ZKP - zklearning.org](https://www.youtube.com/watch?v=uchjTIlPzFo)
+- [Explicação Simples de Circuitos Aritméticos - Medium](https://medium.com/web3studio/simple-explanations-of-arithmetic-circuits-and-zero-knowledge-proofs-806e59a79785)
+- [A escalabilidade é entediante, a privacidade está morta: provas de conhecimento zero, para que servem?](https://www.youtube.com/watch?v=AX7eAzfSB6w)
 
 ---
 
 ## Páginas relacionadas
 
-- [Pools blindados](/using-zcash/shielded-pools) — Como os zk-SNARKs são usados nos pools de valor Zcash
-- [Halo](/zcash-tech/halo) — O sistema zk-SNARK do Zcash que elimina as configurações confiáveis
-- [Segurança pós-quântica no Zcash](/zcash-tech/post-quantum-security) - Como os futuros riscos quânticos se relacionam com a criptografia Zcash
-- [Ativos blindados do Zcash](/zcash-tech/zcash-shielded-assets) — ZSAs construídos com a tecnologia zk-SNARK
-- [O que é o ZEC e o Zcash](/start-here/what-is-zec-and-zcash) — Introdução ao Zcash e ao seu modelo de privacidade
-- [Quem pode ver o seu pagamento em Zcash?](/start-here/who-can-see-your-zcash-payment) — O que permanece público e o que a blindagem oculta
+- [Halo](/zcash-tech/halo) - o sistema de provas por trás de Orchard, sem configuração confiável
+- [Pools blindados](/using-zcash/shielded-pools) - como os pools usam essas provas
+- [Ironwood](/zcash-tech/ironwood) - por que Orchard agora serve apenas para gastos
+- [Sapling](/zcash-tech/sapling) - o pool Groth16 e sua cerimônia de configuração
+- [Segurança pós-quântica no Zcash](/zcash-tech/post-quantum-security) - como os riscos quânticos futuros se relacionam com a criptografia Zcash
+- [Ativos Protegidos do Zcash](/zcash-tech/zcash-shielded-assets) - ativos propostos sobre o protocolo Orchard
+- [Quem pode ver seu pagamento em Zcash?](/start-here/who-can-see-your-zcash-payment) - o que permanece público e o que a proteção oculta
