@@ -1,140 +1,75 @@
-# <img src="/content-images/journalist-host-profession-interview-svg-2eb63ae5c9.svg" width="24" height="24" alt="Journalist icon"/> Configuración de privacidad [Privacy] para periodistas con Zcash
+# Configuración de privacidad para periodistas con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Principiante - 7 min
-</span>
+<span>Intermedio - 8 min</span>
 
-## TL;DR
+Realiza y recibe pagos por trabajo delicado sin dejar un registro público de quién pagó a quién, cuándo y cuánto. Esta guía está dirigida a periodistas, investigadores, activistas y cualquier otra persona cuyos pagos puedan revelar una fuente o un proyecto.
 
-- Utiliza direcciones [addresses] blindadas [shielded] para todas las transacciones [transactions]
-- Nunca expongas públicamente la identidad de la billetera [wallet]
-- Protege las fuentes evitando pagos [payments] rastreables
-- Utiliza los memos [memos] con cuidado para una comunicación segura
+> El Zcash protegido oculta los detalles de los pagos en la cadena de bloques. No oculta quién eres en la red, qué sabe de ti un exchange ni qué hay en tu dispositivo. Lee las limitaciones a continuación antes de confiar en ello.
 
-<br/>
+## Por qué las criptomonedas transparentes son arriesgadas para el trabajo delicado
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> ¿Para quién es esto?
+En una cadena de bloques transparente, cualquiera que conozca una de tus direcciones puede seguir el dinero: quién te pagó, a quién pagaste, cuándo y cuánto. Para un periodista, esto puede señalarle a un adversario una fuente, un colaborador independiente o un cliente. Las transacciones protegidas Zcash payments cifran al remitente, al destinatario y el monto, de modo que quien observe la cadena no pueda averiguar nada de eso.
 
-- Periodistas
-- Investigadores
-- Activistas
-- Personas de alto riesgo que gestionan pagos sensibles
+## De qué no te protege el uso de direcciones protegidas
 
+- **Tu ubicación en la red.** Tu billetera se conecta a un servidor para sincronizarse, que puede ver tu dirección IP. Considera enrutar tu billetera a través de Tor o de una VPN de confianza.
+- **Tu cuenta de exchange.** Un exchange que verifica tu identidad sabe cuándo retiras o depositas ZEC y por qué monto.
+- **Tu dispositivo.** Cualquiera que tenga acceso a tu teléfono o computadora desbloqueados, o a tu frase de recuperación, puede ver tu billetera.
+- **Lo que dices fuera de la cadena.** Publicar información sobre un pago o confirmarlo públicamente te vincula con él.
 
-<br/>
+## Qué necesitas
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> El problema
+- Una billetera compatible con el uso protegido de Zcash. Consulta [directorio de billeteras](/wallets).
+- Un canal de comunicación seguro fuera de la cadena de bloques, como una aplicación de mensajería con cifrado de extremo a extremo.
+- Un dispositivo protegido con un código de acceso seguro y una copia de seguridad cifrada de tu frase de recuperación.
 
-Los periodistas enfrentan:
-- Vigilancia
-- Riesgos de exposición de fuentes
-- Rastreo financiero por parte de adversarios
+## Cómo configurarlo
 
-El uso de criptomonedas transparentes [transparent] puede revelar:
-- Quién te pagó
-- A quién pagaste
-- Cuándo y cuánto
+### Paso 1: Usa una billetera exclusiva
 
-<br/>
+Usa una billetera solo para el trabajo delicado. No la mezcles con tus gastos personales ni transfieras fondos entre ella y billeteras vinculadas a tu nombre.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> ¿Por qué Zcash?
+### Paso 2: Realiza transacciones solo con direcciones protegidas
 
+Usa una dirección unificada con un receptor protegido y envía de una dirección protegida a otra. Una transacción transparente en cualquiera de los extremos expone el monto en la cadena pública.
 
-Zcash proporciona:
-- Sólida privacidad financiera
-- Protección para transacciones sensibles
-- Menor riesgo de vincular a periodistas con sus fuentes
+### Paso 3: Paga a tus fuentes con cuidado
 
-<br/>
+- Envía fondos desde tu saldo protegido a la dirección protegida de la fuente.
+- Usa una dirección nueva para cada persona, para que no se puedan vincular los pagos entre sí.
+- Evita horarios y montos regulares que puedan reconocerse más adelante.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Lo que necesitas
+### Paso 4: Mantén neutrales las notas
 
-- Una billetera Zcash con soporte para transacciones blindadas
-- Un canal de comunicación seguro (fuera de la blockchain)
-- Disciplina operativa
+Las notas están cifradas, pero cualquiera que tenga la billetera del destinatario o su clave de visualización puede leerlas. Nunca incluyas nombres, ubicaciones ni detalles delicados en una nota. Si necesitas una referencia, usa una neutral.
 
-<br/>
+### Paso 5: Aplica buenas prácticas de seguridad operacional
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guía paso a paso
+- No vincules tu identidad a la billetera: no incluyas ningún nombre, correo electrónico ni alias asociado a la dirección.
+- No confirmes ni comentes los pagos en público.
+- Acuerda los detalles del pago mediante tu canal seguro, no a través de la cadena de bloques.
+- Haz una copia de seguridad de tu frase de recuperación sin conexión y guárdala lejos de tus dispositivos.
 
+## Errores comunes que debes evitar
 
-### Paso 1: Crea una billetera exclusiva
+- **Usar direcciones transparentes.** Los montos y el historial se hacen públicos.
+- **Reutilizar una misma dirección para varias fuentes.** Eso vincula esos pagos entre sí.
+- **Incluir datos delicados en las notas.** Cualquiera que tenga acceso a la billetera puede leerlas.
+- **Vincular la billetera a tu identidad pública.** Una sola publicación pública puede anular tu privacidad.
+- **Transferir fondos a la billetera directamente desde un exchange que verificó tu identidad.** El exchange puede ver a dónde fue el dinero.
 
-- Utiliza una billetera solo para trabajo sensible
-- No la mezcles con transacciones personales
+## Relacionado
 
-### Paso 2: Utiliza solo direcciones blindadas
+- [Quién puede ver tu pago de Zcash](/start-here/who-can-see-your-zcash-payment)
+- [Enviar dinero sin vincular la identidad](/zcash-use-cases/send-money-without-linking-identity)
+- [Billeteras](/wallets)
 
-- Realiza siempre transacciones con direcciones z
-- Evita por completo las transacciones transparentes
+## Progreso
 
+**Paso 8 de 8**
 
-### Paso 3: Protege los pagos a las fuentes
+Has completado el recorrido recomendado y sabes cómo usar Zcash de forma privada en situaciones reales.
 
-Si pagas a fuentes:
-- Utiliza transacciones blindadas (z → z)
-- Evita patrones de tiempo predecibles
-- No reutilices direcciones
+## Siguiente paso
 
-
-### Paso 4: Ten cuidado con los memos
-
-- NO incluyas información sensible en los memos
-- Utiliza referencias neutrales o codificadas si es necesario
-
-
-### Paso 5: Mantén la seguridad operativa
-
-- Evita vincular la billetera con tu identidad
-- No confirmes públicamente las transacciones
-- Utiliza canales separados para la comunicación
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errores comunes que debes evitar
-
-- Utilizar direcciones transparentes  
-- Reutilizar direcciones entre fuentes  
-- Incluir datos sensibles en los memos  
-- Vincular la billetera con la identidad pública  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Puedes:
-- Proteger tus fuentes
-- Reducir los riesgos de vigilancia
-- Mantener la privacidad financiera en trabajos sensibles
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Relacionado
-
-- [Quién puede ver tu pago Zcash](/start-here/who-can-see-your-zcash-payment)
-- [Envía dinero sin vincular tu identidad](/zcash-use-cases/send-money-without-linking-identity)
-
- <br/>
-
-## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="celebration icon"/> Finalización
-
-**Paso 6 de 6 — Completado**
-
-Has alcanzado el nivel más avanzado de uso de Zcash.
-
-Ahora comprendes:
-- Transacciones privadas
-- Protección de identidad
-- Seguridad operativa
-
-<br/> 
-
-## ¿Qué sigue?
-
-- [Ir a la página de inicio](/)
-- [Explorar rutas para desarrolladores developer](/developers)
-- [Contribuir a ZecHub](/contribute/help-build-zechub)
-
-<br/>
+- [Explora todos los casos de uso](/zcash-use-cases/about)
