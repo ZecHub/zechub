@@ -1,160 +1,182 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/NU7.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Modifica la pagina"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # NU7
 
-> NU7 è stato attivato su Zcash Mainnet al blocco 3,543,405 il 6 novembre 2026 (02:34 UTC; la sera del 5 novembre nei fusi orari statunitensi) ed è attivo da allora.
+NU7 è stata attivata su Zcash Mainnet al blocco 3,543,405 il November 6, 2026 (02:34 UTC; la sera del November 5 nei fusi orari degli Stati Uniti) ed è attiva da allora.
 
-Cosa scoprirai: cosa è cambiato con NU7 (blocchi più rapidi, limiti alle azioni schermate, riciclo delle commissioni, fine delle transazioni di versione 4), cosa è rimasto invariato e cosa hanno dovuto fare gli operatori dei nodi, i portafogli, gli exchange e i miner.
+> **Resoconto storico.** Questa pagina descrive NU7 com’era al momento della sua attivazione, il November 6, 2026. Gli aggiornamenti successivi della rete potrebbero aver modificato queste regole. Per lo stato attuale, consulta [Aggiornamenti della rete](/start-here/network-upgrades).
 
-NU7 è un Zcash aggiornamento di rete [](../start-here/network-upgrades), distribuito con [ZIP 259](https://zips.z.cash/zip-0259). Ha ridotto da 75 a 25 secondi l'intervallo tra i blocchi, limitato il numero di azioni schermate contenute in un blocco, iniziato a togliere dalla circolazione il 60% delle commissioni di transazione affinché possano essere reimmesse in circolazione per i miner futuri e reso non valide le transazioni di versione 4, dismettendo così la vecchia pool Sprout. Non ha introdotto un nuovo formato di transazione. Il suo ID del ramo di consenso è `0x77190ad9`.
-
-Perché è importante. Prima di NU7, aspettavi in media 75 secondi per una prima conferma: troppo per una cassa, un deposito su un exchange o uno scambio cross-chain. NU7 ha ridotto l'attesa a circa 25 secondi senza creare più ZEC: la ricompensa per blocco è stata ridotta a un terzo, quindi l'emissione giornaliera è rimasta invariata. È anche il primo aggiornamento che introduce un meccanismo pensato per finanziare la sicurezza della rete dopo la riduzione delle ricompense per blocco.
-
-Se non conosci ancora Zcash, inizia da [Che cos'è ZEC e Zcash](../start-here/what-is-zec-and-zcash) e [Pool schermate](../using-zcash/shielded-pools), poi torna qui.
+NU7 è un Zcash [aggiornamento della rete](../start-here/network-upgrades), distribuito da [ZIP 259](https://zips.z.cash/zip-0259). Ha ridotto l’intervallo tra i blocchi da 75 secondi a 25 secondi, ha limitato il numero di azioni schermate contenute in un singolo blocco, ha iniziato a rimuovere dalla circolazione il 60% delle commissioni di transazione affinché possa essere riemesso ai miner in futuro e ha reso non valide le transazioni di versione 4, dismettendo così il vecchio pool Sprout. Non ha introdotto un nuovo formato di transazione. Il suo ID del ramo di consenso è `0x77190ad9`.
 
 ## In breve
 
-In parole semplici: ora i blocchi arrivano ogni 25 secondi, la quantità di nuovi ZEC al giorno resta invariata, una parte di ogni commissione viene accantonata per i miner futuri e la vecchia pool Sprout è stata chiusa.
+| | |
+|---|---|
+| **Attivazione** | Blocco 3,543,405 di Mainnet, November 6, 2026, 02:34 UTC. Testnet: blocco 4,465,026, October 4, 2026 |
+| **Distribuito da** | [ZIP 259](https://zips.z.cash/zip-0259) |
+| **ID del ramo di consenso** | 77190ad9 |
+| **Modifiche principali** | Blocchi da 25 secondi ([ZIP 218](https://zips.z.cash/zip-0218)), limiti alle azioni schermate, il Network Sustainability Mechanism ([ZIP 235](https://zips.z.cash/zip-0235), [ZIP 237](https://zips.z.cash/zip-0237)), transazioni di versione 4 non consentite ([ZIP 2003](https://zips.z.cash/zip-2003)) |
+| **Sussidio per blocco** | 0.52083333 ZEC per blocco, in calo da 1.5625. Vengono comunque emessi circa 1,800 ZEC al giorno |
+| **Commissioni** | Il 60% delle commissioni di ogni blocco esce dalla circolazione e viene riemesso ai miner a partire dal blocco 8,939,664 (previsto intorno a February 2031) |
+| **Sprout** | Non spendibile, perché solo le transazioni di versione 4 possono spenderlo |
+| **Software** | Zebra 7.0.0 o versioni successive. Non esiste una release di zcashd con supporto a NU7 |
 
-- **Blocchi ogni 25 secondi** ([ZIP 218](https://zips.z.cash/zip-0218)): la prima conferma arriva in circa 25 secondi invece di 75. Il sussidio per blocco è sceso da 1.5625 a 0.52083333 ZEC, quindi vengono ancora emessi circa 1,800 ZEC al giorno.
-- **Limiti alle azioni schermate** (ZIP 218): al massimo 330 azioni schermate per blocco tra tutte le pool, con limiti per ciascuna pool, per mantenere i costi di convalida dei blocchi nel caso peggiore e di sincronizzazione dei portafogli al di sotto dei livelli precedenti.
-- **Meccanismo di sostenibilità della rete** ([ZIP 235](https://zips.z.cash/zip-0235) + [ZIP 237](https://zips.z.cash/zip-0237)): il 60% delle commissioni di transazione di ogni blocco esce dalla circolazione e viene reimmesso in circolazione per i miner in seguito, a partire dal blocco 8,939,664 (previsto intorno a febbraio 2031). Il limite massimo di 21 milioni resta invariato.
-- **Le transazioni di versione 4 non sono valide** ([ZIP 2003](https://zips.z.cash/zip-2003)): i portafogli devono creare transazioni v5 o v6. Sprout può essere spesa solo con v4, quindi i fondi ancora in Sprout sono ora congelati.
-- **Software**: [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) e le versioni successive seguono NU7. Non esiste una release `zcashd` con supporto per NU7.
+## Perché è importante
 
+Prima di NU7, aspettavi in media 75 secondi per la prima conferma: troppo per una cassa, un deposito su un exchange o uno scambio cross-chain. NU7 ha ridotto l’attesa a circa 25 secondi senza emettere più ZEC: la ricompensa per blocco è stata ridotta a un terzo, quindi l’emissione giornaliera è rimasta invariata. È anche il primo aggiornamento che introduce un meccanismo pensato per finanziare la sicurezza della rete dopo la riduzione delle ricompense per blocco.
+
+Se non conosci ancora Zcash, inizia con [Che cosa sono ZEC e Zcash?](../start-here/what-is-zec-and-zcash) e [Pool schermati](../using-zcash/shielded-pools), poi torna qui.
 ## Analogia visiva
 
-Immagina la chain come una linea ferroviaria. Prima di NU7 partiva un treno ogni 75 secondi e poteva trasportare tanti passeggeri quanti ne entravano in 2 MB. Con NU7 parte un treno ogni 25 secondi, si paga ciascun conducente con un terzo della vecchia tariffa, così il totale giornaliero resta invariato, e si limita il numero dei passeggeri più pesanti (le azioni schermate) che possono salire su un treno, in modo che nessun treno richieda troppo tempo per i controlli.
+Immagina la chain come una linea ferroviaria. Prima di NU7 partiva un treno ogni 75 secondi e poteva trasportare tanti passeggeri quanti ne entravano in 2 MB. NU7 fa partire un treno ogni 25 secondi, paga a ciascun macchinista un terzo della vecchia tariffa, così il totale giornaliero resta invariato, e pone un limite al numero di passeggeri più pesanti (azioni schermate) che possono salire su un treno, così nessun singolo treno richiede troppo tempo per essere verificato.
 
-![NU7 in quattro pannelli: i blocchi sono tre volte più veloci e la quantità giornaliera di nuovi ZEC resta invariata; il 60% delle commissioni va in una riserva pubblica per le ricompense a partire dal 2031; non è più possibile spendere dal vecchio pool Sprout del 2016; il 98,9% degli ZEC che hanno votato ha scelto di mantenere gli halving](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-four-changes.png)
+![NU7 in quattro pannelli: i blocchi sono tre volte più veloci e i nuovi ZEC al giorno restano invariati; il 60% delle commissioni confluisce in una riserva pubblica per le ricompense a partire dal 2031; il pool Sprout legacy del 2016 non può più essere speso; il 98,9% degli ZEC votanti ha scelto di mantenere i dimezzamenti](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-four-changes.png)
 
 ## Cosa è cambiato con NU7
 
-### Intervallo obiettivo tra i blocchi di 25 secondi (ZIP 218)
+### Intervallo target dei blocchi di 25 secondi (ZIP 218)
 
-- Ora l'algoritmo di aggiustamento della difficoltà punta a un blocco ogni **25 secondi** invece che ogni 75, perciò i blocchi arrivano con una frequenza tripla.
-- Il sussidio per blocco è stato diviso per tre: **0.52083333 ZEC** per blocco nell'attuale periodo di halving (prima era 1.5625 ZEC). L'emissione giornaliera resta di circa 1,800 ZEC (3,456 blocchi al giorno invece di 1,152).
-- Gli halving continuano ad avvenire ogni quattro anni. Poiché i blocchi sono più rapidi, il prossimo halving è stato spostato al blocco **6,132,390**, previsto verso la fine di novembre 2028 con intervalli di 25 secondi (ZIP 259).
-- La finestra di calcolo della difficoltà è passata da 17 a **102 blocchi**, così l'aggiustamento considera ancora un intervallo di tempo simile.
-- La scadenza predefinita delle transazioni è passata da 40 a **120 blocchi**, mantenendosi intorno ai 50 minuti.
+- L’algoritmo di adeguamento della difficoltà ora mira a un blocco ogni **25 secondi** invece che ogni 75, quindi i blocchi arrivano con una frequenza tre volte maggiore.
+- Il sussidio per blocco è stato diviso per tre: **0.52083333 ZEC** per blocco nell’attuale periodo di halving (era 1.5625 ZEC). L’emissione giornaliera resta di circa 1,800 ZEC (3,456 blocchi al giorno invece di 1,152).
+- Gli halving continuano ad avvenire ogni quattro anni. Poiché i blocchi sono più rapidi, il prossimo halving è stato spostato al blocco **6,132,390**, previsto verso la fine di novembre 2028 con un intervallo di 25 secondi (ZIP 259).
+- La finestra di calcolo della media della difficoltà è passata da 17 a **102 blocchi**, così l’adeguamento continua a considerare un intervallo di tempo simile.
+- La scadenza predefinita delle transazioni è passata da 40 a **120 blocchi**, mantenendola a circa 50 minuti.
 
 ### Limiti alle azioni schermate (ZIP 218)
 
-Ora ogni blocco ha un budget condiviso e limiti per ciascuna pool:
+Ogni blocco ha ora un budget condiviso e limiti massimi per pool:
 
 | Limite | Per blocco |
 |---|---|
-| Tutte le azioni schermate tra le pool | 330 |
+| Tutte le azioni schermate tra i pool | 330 |
 | Azioni Orchard | 330 |
 | Azioni Ironwood | 330 |
 | Input + output Sapling | 300 |
-| Sprout JoinSplits | non consentiti |
+| Sprout JoinSplits | nessuna consentita |
 
-Prima di NU7, un blocco completo da 2 MB poteva contenere circa 617 azioni Orchard o Ironwood, oppure circa 2,107 output Sapling, senza limiti per ciascuna pool. ZIP 218 stabilisce i nuovi limiti affinché, anche con blocchi tre volte più frequenti, il carico massimo per i nodi e per la sincronizzazione dei portafogli sia inferiore a prima (per esempio, la larghezza di banda massima per la sincronizzazione schermata dei light client scende da circa 271 a 169 MB al giorno), mentre il throughput del protocollo Orchard più che raddoppia (da circa 2.9 a 6.6 transazioni al secondo per transazioni con 2 azioni).
+Prima di NU7, un blocco pieno da 2 MB poteva contenere circa 617 azioni Orchard o Ironwood, oppure circa 2,107 output Sapling, senza limiti per pool. ZIP 218 imposta i nuovi limiti massimi affinché, anche con un numero di blocchi tre volte maggiore, il caso peggiore per i nodi e per la sincronizzazione dei wallet sia inferiore rispetto a prima (per esempio, la larghezza di banda massima per la sincronizzazione schermata dei light client scende da circa 271 a 169 MB al giorno), mentre il throughput del protocollo Orchard più che raddoppia (da circa 2.9 a 6.6 transazioni al secondo per transazioni con 2 azioni).
 
 ### Meccanismo di sostenibilità della rete (ZIP 235 + ZIP 237)
 
-- **Rimozione delle commissioni (ZIP 235):** il 60% delle commissioni di transazione di ogni blocco viene tolto dalla circolazione; il restante 40% va al miner come prima. A differenza di un burn, le ZEC rimosse vengono tracciate così da poter essere emesse di nuovo in seguito.
-- **Reimmissione in circolazione (ZIP 237):** le ZEC rimosse sono conservate in uno stato di consenso pubblico chiamato NSM Value Balance. È stato alimentato inizialmente a NU7 con il valore che i miner avevano lasciato non riscosso in passato. A partire dal blocco **8,939,664** (previsto intorno a febbraio 2031), ogni blocco emette una quota fissa di quel saldo, in aggiunta al normale programma di halving.
-- Il limite massimo dell'offerta non aumenta. Quando il saldo è pari a zero, l'emissione segue esattamente il vecchio programma di halving.
-- NU7 **non** ha attivato [ZIP 233](https://zips.z.cash/zip-0233) (rimozione volontaria da parte degli utenti) né [ZIP 234](https://zips.z.cash/zip-0234) (sostituzione degli halving con una curva graduale). Nei sondaggi tra i detentori di ZEC è stato scelto il progetto che mantiene gli halving in ZIP 237.
-- I dettagli numerici (il saldo iniziale di 368.58 ZEC, la quota di reimmissione per blocco e il motivo per cui inizia al blocco 8,939,664) sono nella pagina [Meccanismo di sostenibilità della rete](./Network_Sustainability_Mechanism.md).
+- **Rimozione delle commissioni (ZIP 235):** il 60% delle commissioni di transazione in ogni blocco viene rimosso dalla circolazione; il restante 40% va al miner come prima. A differenza di un burn, i ZEC rimossi vengono registrati in modo da poter essere riemessi in seguito.
+- **Riemissione (ZIP 237):** i ZEC rimossi vengono conservati nello stato di consenso pubblico chiamato NSM Value Balance. È stato inizializzato a NU7 con il valore che i miner non avevano richiesto in passato. Dal blocco **8,939,664** (previsto intorno a febbraio 2031), ogni blocco emette una quota fissa di tale saldo, in aggiunta al normale programma di halving.
+- Il limite massimo dell’offerta non aumenta. Quando il saldo è zero, l’emissione segue esattamente il vecchio programma di halving.
+- NU7 **non** ha implementato [ZIP 233](https://zips.z.cash/zip-0233) (rimozione volontaria da parte degli utenti) né [ZIP 234](https://zips.z.cash/zip-0234) (sostituzione degli halving con una curva graduale). I sondaggi tra i detentori di coin hanno scelto il design che mantiene gli halving in ZIP 237.
+- I numeri (il seed di 368.58 ZEC, la frazione di riemissione per blocco, il motivo per cui inizia al blocco 8,939,664) sono nella pagina [Meccanismo di sostenibilità della rete](./Network_Sustainability_Mechanism.md).
 
 ### Transazioni di versione 4 non consentite (ZIP 2003)
 
-- Da NU7 in poi, tutte le transazioni di versione 4 non sono valide: non solo i trasferimenti Sprout, ma anche le transazioni solo trasparenti e quelle Sapling create nel formato v4. Le transazioni di versione 5 (NU5) e di versione 6 ([Ironwood](../zcash-tech/ironwood)) restano invariate.
-- I trasferimenti Sprout esistono solo nel formato v4, quindi non è più possibile spendere dalla pool [Sprout](../zcash-tech/sprout). Vedi [Recuperare i fondi](../using-zcash/recovering-funds).
+- Da NU7 in poi, tutte le transazioni di versione 4 sono non valide: non solo i trasferimenti Sprout, ma anche le transazioni solo trasparenti e quelle Sapling create nel formato v4. Le transazioni di versione 5 (NU5) e di versione 6 ([Ironwood](../zcash-tech/ironwood)) non cambiano.
+- I trasferimenti Sprout esistono solo nel formato v4, quindi il pool [Sprout](../zcash-tech/sprout) non può più essere speso. Vedi [Recupero dei fondi](../using-zcash/recovering-funds).
 
-### Modifiche minori
+### Elementi minori
 
-- Revisioni alle regole del fondo per lo sviluppo per adattarne i flussi di finanziamento ai blocchi da 25 secondi ([ZIP 207](https://zips.z.cash/zip-0207) revisione 2, [ZIP 214](https://zips.z.cash/zip-0214) revisione 3) e aggiornamento di un elenco di indirizzi dei flussi di finanziamento ([ZIP 2008](https://zips.z.cash/zip-2008)).
-- I nodi NU7 annunciano la versione di protocollo di rete **170190** su Mainnet e disconnettono i peer meno recenti dopo l'attivazione.
-
+- Revisioni delle regole del fondo di sviluppo affinché i flussi di finanziamento funzionino con blocchi da 25 secondi ([ZIP 207](https://zips.z.cash/zip-0207) Revisione 2, [ZIP 214](https://zips.z.cash/zip-0214) Revisione 3) e aggiornamento dell’elenco di indirizzi dei flussi di finanziamento ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- I nodi NU7 annunciano la versione del protocollo di rete **170190** su Mainnet e disconnettono i peer più vecchi dopo l’attivazione.
 ## Cosa non ha fatto NU7
 
-- **Nessun nuovo formato di transazione.** NU7 ha evitato deliberatamente un'altra migrazione di portafogli e parser subito dopo che Ironwood aveva introdotto le transazioni v6.
-- **Nessuna modifica al limite massimo dell'offerta o al ritmo degli halving quadriennali.**
-- **Nessuna modifica alla maturità della coinbase.** Le monete ottenute con il mining devono ancora attendere 100 blocchi prima di poter essere spese (ora circa 42 minuti invece di circa 2 ore).
-- **Nessuna nuova pool schermata.** Ironwood (NU6.3) resta la pool più recente; Orchard consente ancora solo di spendere, come avviene da Ironwood.
+- **Nessun nuovo formato di transazione.** NU7 ha deliberatamente evitato un’altra migrazione di wallet e parser subito dopo che Ironwood ha introdotto le transazioni v6.
+- **Nessuna modifica al limite massimo di offerta o al ritmo del dimezzamento quadriennale.**
+- **Nessuna modifica alla maturazione della coinbase.** Le monete minate hanno ancora bisogno di 100 blocchi prima di poter essere spese (ora circa 42 minuti invece di circa 2 ore).
+- **Nessun nuovo pool schermato.** Ironwood (NU6.3) resta il pool più recente; Orchard resta utilizzabile solo per la spesa, come avviene da Ironwood.
 
 ## Cosa doveva fare ciascun gruppo
 
-- **Operatori dei nodi:** esegui [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) o una versione successiva. Zebra 7 sposta il database dal formato v28 al formato v29 al primo avvio e Zebra 6.x non può leggere v29, quindi fai un backup di `state/v28` prima di aggiornare. `zcashd` non ha una release NU7 (la più recente è la 6.20.0, di giugno 2026); la guida alla migrazione delle API del libro Zebra [zcashd](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html) indica come sostituire ogni RPC `zcashd` con Zebra, [Zallet](../zcash-tech/zallet) o un suo sostituto. Vedi [Full node](../zcash-tech/full-nodes) e la guida [rafforzata per Zebra](../guides/hardened-zebrad).
-- **Portafogli:** smetti di creare transazioni v4, usa la scadenza predefinita di 120 blocchi, mantieni la profondità di ancoraggio di 3 blocchi (ora circa 1.25 minuti) e rispetta i limiti alle azioni per blocco. Una transazione che da sola supera un limite non potrà mai essere inclusa nel mining.
-- **Exchange e servizi di pagamento:** ora una conferma richiede 25 secondi, quindi lo stesso numero di conferme copre un terzo del tempo. Ricontrolla il numero di conferme dei depositi in base al tempo e al livello di sicurezza che desideri davvero, invece di mantenere per abitudine il vecchio numero.
-- **Miner e pool:** il software di mining e i template devono usare il nuovo sussidio, la ripartizione delle commissioni e i limiti alle azioni; i blocchi creati secondo le vecchie regole vengono rifiutati.
+- **Operatori dei nodi:** eseguire [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) o una versione successiva. Zebra 7 migra il database dal formato v28 al v29 al primo avvio, e Zebra 6.x non può leggere v29, quindi fai un backup di `state/v28` prima di aggiornare. `zcashd` non ha una release NU7 (la sua ultima release è la 6.20.0, di giugno 2026); la [Guida alla migrazione dell’API di zcashd](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html) del libro Zebra associa ogni RPC di `zcashd` a Zebra, [Zallet](../zcash-tech/zallet) o al suo sostituto. Consulta [Nodi completi](../zcash-tech/full-nodes) e il [Guida a Zebra con hardening](../guides/hardened-zebrad).
+- **Wallet:** smettere di creare transazioni v4, usare la scadenza predefinita di 120 blocchi, mantenere la profondità di ancoraggio di 3 blocchi (ora circa 1.25 minuti) e rispettare i limiti di azioni per blocco. Una transazione che da sola supera un limite non potrà mai essere minata.
+- **Utenti di hardware wallet:** anche il dispositivo di firma deve supportare NU7, non solo l’app su telefono o desktop. Keystone non poteva firmare transazioni Zcash dopo l’attivazione, fino al firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 novembre 2026); consulta il [Guida a Keystone](../guides/keystone-zashi).
+- **Exchange e servizi di pagamento:** una conferma ora richiede 25 secondi, quindi lo stesso numero di conferme copre un terzo del tempo. Ricontrolla il numero di conferme richieste per i depositi in base al tempo e al livello di sicurezza che desideri davvero, invece di mantenere per abitudine il vecchio numero.
+- **Minatori e pool:** il software di mining e i template devono usare il nuovo sussidio, la ripartizione delle commissioni e i limiti di azioni; i blocchi creati secondo le vecchie regole vengono rifiutati.
 
 ## Errori comuni
 
-- **"Il mio vecchio nodo è ancora in funzione, quindi va tutto bene."** Solo per NU7, ZIP 259 ha derogato alla regola abituale per cui il software precedente all'aggiornamento si arresta prima dell'attivazione. Un nodo Zebra 6.x o un nodo `zcashd` può restare online seguendo le vecchie regole e scollegarsi senza che te ne accorga dalla chain reale. Controlla che il tuo nodo segnali un'altezza superiore a 3,543,405 e che corrisponda a un block explorer.
-- **"Blocchi più rapidi significano che viene emesso più ZEC."** No. Il sussidio per blocco è sceso a un terzo, quindi l'emissione giornaliera è invariata.
-- **"Il 60% delle commissioni viene bruciato per sempre."** No. Viene tolto dalla circolazione e poi reimmesso in circolazione per i miner tramite il NSM; il limite massimo dell'offerta resta invariato.
-- **"La modifica a v4 riguarda solo gli utenti Sprout."** Qualsiasi portafoglio o script che continuava a creare transazioni v4, comprese quelle solo trasparenti e quelle Sapling, ha smesso di funzionare. Le transazioni v4 in attesa sono diventate non valide al momento dell'attivazione e firmarle di nuovo non basta a renderle valide.
-- **"Le impostazioni basate sul numero di blocchi restano invariate."** Tutto ciò che si misura in blocchi (conferme, scadenze, tempi di blocco e timeout) ora scorre tre volte più rapidamente in tempo reale.
-
+- **«Il mio vecchio nodo è ancora in esecuzione, quindi va tutto bene.»** Solo per NU7, ZIP 259 ha derogato alla regola abituale per cui il software precedente all’aggiornamento si arresta da solo prima dell’attivazione. Un nodo Zebra 6.x o `zcashd` può restare online con le vecchie regole e finire silenziosamente fuori dalla chain reale. Controlla che il nodo segnali un’altezza superiore a 3,543,405 e corrispondente a quella di un block explorer.
+- **«Blocchi più rapidi significano che viene emesso più ZEC.»** No. Il sussidio per blocco è sceso a un terzo, quindi l’emissione giornaliera è invariata.
+- **«Il 60% delle commissioni viene bruciato per sempre.»** No. Viene rimosso e successivamente riemesso ai minatori dal NSM; il limite massimo di offerta è invariato.
+- **«La modifica alle v4 riguarda solo gli utenti di Sprout.»** Qualsiasi wallet o script che continuava a produrre transazioni v4, comprese quelle solo trasparenti e quelle Sapling, ha smesso di funzionare. Le transazioni v4 in sospeso sono diventate non valide all’attivazione e firmarle di nuovo non basta a renderle valide.
+- **«Le impostazioni basate sul conteggio dei blocchi restano valide.»** Tutto ciò che viene misurato in blocchi (conferme, scadenze, tempi di blocco, timeout) ora scorre tre volte più rapidamente in tempo reale.
 ## Glossario
 
 | Termine | Significato in parole semplici |
 |---|---|
-| Block target spacing | Il tempo medio tra blocchi a cui punta l'algoritmo di aggiustamento della difficoltà: 25 secondi da NU7 |
-| Block subsidy | I nuovi ZEC creati in ogni blocco, ripartiti tra il miner e i flussi del fondo per lo sviluppo |
-| Shielded action | Un'unità di lavoro schermato in una transazione (un'azione Orchard o Ironwood oppure un input o output Sapling) |
-| Network Sustainability Mechanism (NSM) | Le regole che tolgono dalla circolazione una parte delle commissioni e la reimmettono in circolazione per i miner futuri |
-| NSM Value Balance | Il saldo progressivo pubblico degli ZEC tolti dalla circolazione e in attesa di essere reimmessi |
-| Version 4 transaction | Il formato di transazione di Sapling, reso non valido da NU7; v5 e v6 restano validi |
-| Consensus branch ID | Il numero che identifica un insieme di regole di consenso; le firme lo includono, quindi una transazione firmata secondo le vecchie regole non è valida secondo le nuove |
+| Intervallo obiettivo tra i blocchi | Il tempo medio tra i blocchi a cui mira l’algoritmo di aggiustamento della difficoltà: 25 secondi da NU7 |
+| Sussidio del blocco | I nuovi ZEC creati in ogni blocco, ripartiti tra il miner e i flussi del fondo per lo sviluppo |
+| Azione schermata | Un’unità di lavoro schermato in una transazione (un’azione Orchard o Ironwood, oppure un input o un output Sapling) |
+| Meccanismo di sostenibilità della rete (NSM) | Le regole che prelevano una parte delle commissioni dalla circolazione e la riassegnano ai miner futuri |
+| Saldo del valore NSM | Il totale progressivo pubblico di ZEC rimosso dalla circolazione e in attesa di essere riassegnato |
+| Transazione Versione 4 | Il formato di transazione di Sapling, reso non valido da NU7; v5 e v6 restano validi |
+| ID del ramo di consenso | Il numero che identifica un insieme di regole di consenso; le firme lo includono, quindi una transazione firmata secondo le vecchie regole non è valida secondo quelle nuove |
 
 ## Domande frequenti
 
-**Quando è stato attivato NU7?** Al blocco 3,543,405 di Mainnet il 6 novembre 2026 alle 02:34 UTC. Testnet è stato attivato prima, al blocco 4,465,026 il 4 ottobre 2026.
+<FaqItem q="When did NU7 activate?">
 
-**La ricompensa per blocco è cambiata?** Per blocco, sì: 0.52083333 ZEC invece di 1.5625 ZEC. Al giorno, no: circa 1,800 ZEC in entrambi i casi.
+Al blocco 3,543,405 di Mainnet, il 6 novembre 2026 alle 02:34 UTC. Testnet è stata attivata prima, al blocco 4,465,026 il 4 ottobre 2026.
 
-**Il mio Sprout ZEC è andato perso?** Non può più essere spostato, perché le transazioni Sprout richiedono v4 e ora non sono più valide. Vedi [Recuperare i fondi](../using-zcash/recovering-funds) per sapere cosa significa in pratica.
+</FaqItem>
 
-**Mi serve un nuovo portafoglio?** Ti serve una versione del portafoglio che supporti NU7. La pagina ZecHub[Portafogli](../using-zcash/wallets) mostra quali portafogli sono compatibili con NU7.
+<FaqItem q="Did the block reward change?">
 
-**Quando inizia la reimmissione delle commissioni?** Al blocco 8,939,664 di Mainnet, previsto intorno a febbraio 2031 se i blocchi mantengono una media di 25 secondi.
+Per blocco, sì: 0.52083333 ZEC invece di 1.5625 ZEC. Al giorno, no: circa 1,800 ZEC in entrambi i casi.
 
-**Perché NU7 ha rinunciato a un nuovo formato di transazione?** Per evitare ai portafogli e ai parser una seconda migrazione subito dopo il formato v6 di Ironwood e perché la ripartizione delle commissioni viene calcolata per blocco, quindi non serviva un nuovo campo nella transazione.
+</FaqItem>
+
+<FaqItem q="Is my Sprout ZEC gone?">
+
+Non possono più essere spesi, perché le spese di Sprout richiedono transazioni v4, che ora non sono valide. Vedi [Recupero dei fondi](../using-zcash/recovering-funds) per sapere cosa significa in pratica.
+
+</FaqItem>
+
+<FaqItem q="Do I need a new wallet?">
+
+Serve una versione del portafoglio che supporti NU7. La pagina ZecHub ([Portafogli](../using-zcash/wallets)) mostra quali portafogli sono compatibili con NU7.
+
+</FaqItem>
+
+<FaqItem q="When does fee reissuance start?">
+
+Al blocco 8,939,664 su Mainnet, previsto intorno a febbraio 2031 se i blocchi mantengono una media di 25 secondi.
+
+</FaqItem>
+
+<FaqItem q="Why did NU7 skip a new transaction format?">
+
+Per evitare ai portafogli e ai parser una seconda migrazione subito dopo il formato v6 di Ironwood, e perché la ripartizione delle commissioni viene calcolata per blocco, quindi non serviva alcun nuovo campo nella transazione.
+
+</FaqItem>
 
 ## Verifica la tua comprensione
 
-1. Perché l'emissione giornaliera di ZEC resta invariata dopo NU7?
-2. Che cosa succede al 60% delle commissioni tolte dalla circolazione?
+1. Perché l’emissione giornaliera di ZEC resta invariata dopo NU7?
+2. Che cosa succede al 60% delle commissioni rimosso dalla circolazione?
 3. Perché i fondi Sprout non possono essere spesi dopo NU7?
-4. Perché un nodo che non è mai stato aggiornato è particolarmente rischioso con questo aggiornamento?
+4. Perché in questo aggiornamento un nodo che non è mai stato aggiornato è particolarmente rischioso?
 
-Risposte: (1) il sussidio per blocco è stato ridotto a un terzo, mentre i blocchi sono diventati tre volte più frequenti; (2) confluiscono nel NSM Value Balance e vengono reimmessi in circolazione per i miner a partire dal blocco 8,939,664; (3) le transazioni Sprout esistono solo nel formato v4, che NU7 ha reso non valido; (4) ZIP 259 ha disattivato l'arresto automatico, quindi un vecchio nodo può continuare a funzionare sulla chain sbagliata.
+**Risposte:** (1) il sussidio per blocco è stato ridotto a un terzo, mentre i blocchi sono diventati tre volte più frequenti; (2) confluiscono nel saldo del valore NSM e vengono riassegnati ai miner a partire dal blocco 8,939,664; (3) le spese Sprout esistono solo nel formato v4, che NU7 ha reso non valido; (4) ZIP 259 ha disattivato lo spegnimento automatico, quindi un nodo obsoleto può continuare a funzionare sulla catena sbagliata.
+## Risorse
 
-### Risorse
-
-[ZIP 259: distribuzione dell'aggiornamento di rete NU7](https://zips.z.cash/zip-0259)
-
-[ZIP 218: intervallo obiettivo tra i blocchi di 25 secondi](https://zips.z.cash/zip-0218)
-
-[ZIP 235: rimozione dalla circolazione del 60% delle commissioni di transazione](https://zips.z.cash/zip-0235)
-
-[ZIP 237: meccanismo di sostenibilità della rete: emissione che mantiene gli halving](https://zips.z.cash/zip-0237)
-
-[ZIP 2003: divieto delle transazioni di versione 4](https://zips.z.cash/zip-2003)
-
-[Zebra note di rilascio della versione 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
-
-[Zcash forum della community: NU7 cronologia](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
+- [ZIP 259: Implementazione dell’aggiornamento della rete NU7](https://zips.z.cash/zip-0259)
+- [ZIP 218: intervallo target di 25 secondi tra i blocchi](https://zips.z.cash/zip-0218)
+- [ZIP 235: Rimuovere il 60% delle commissioni di transazione dalla circolazione](https://zips.z.cash/zip-0235)
+- [ZIP 237: Meccanismo di sostenibilità della rete: emissione che preserva i dimezzamenti](https://zips.z.cash/zip-0237)
+- [ZIP 2003: Vietare le transazioni di versione 4](https://zips.z.cash/zip-2003)
+- [Note di rilascio di Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
+- [Forum della comunità Zcash: cronologia di NU7](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
 
 ## Pagine correlate
 
 | Pagina | Perché è correlata |
 |---|---|
-| [Ironwood](./Ironwood.md) | l'aggiornamento precedente della serie, che ha introdotto le transazioni v6 |
-| [Cosa cambia davvero con i blocchi ogni 25 secondi](../research/what-25-second-blocks-actually-change) | un approfondimento sulla maggiore velocità dei blocchi |
-| [Meccanismo di sostenibilità della rete](./Network_Sustainability_Mechanism.md) | come funzionano, con i relativi numeri, la rimozione e la reimmissione in circolazione delle commissioni dopo l'attivazione di NU7 |
-| [Sprout](./Sprout.md) | la pool NU7 dismessa |
-| [Recuperare i fondi](../using-zcash/recovering-funds) | cosa comporta il congelamento di Sprout per i vecchi fondi |
-| [Transazioni](../using-zcash/transactions) | scadenze e conferme dopo NU7 |
+| [Ironwood](./Ironwood.md) | l’aggiornamento precedente della serie, che ha introdotto le transazioni v6 |
+| [Cosa cambiano davvero i blocchi da 25 secondi](../research/what-25-second-blocks-actually-change) | un approfondimento sul tempo di blocco più breve |
+| [Meccanismo di sostenibilità della rete](./Network_Sustainability_Mechanism.md) | come hanno funzionato l’attivazione della rimozione delle commissioni e della riemissione NU7, con i numeri |
+| [Sprout](./Sprout.md) | il pool NU7 dismesso |
+| [Recupero dei fondi](../using-zcash/recovering-funds) | cosa comporta il congelamento Sprout per i fondi più vecchi |
+| [Transazioni](../using-zcash/transactions) | scadenza e conferme dopo NU7 |
+
+---
 
 ---
 

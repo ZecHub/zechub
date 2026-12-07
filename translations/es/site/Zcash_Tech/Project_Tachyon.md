@@ -4,133 +4,125 @@
 
 # Proyecto Tachyon
 
-## Resumen
+<FaqGlance items='[{"label":"Status","text":"Proposal in development. Not activated, and not part of NU7 (active since Nov 6, 2026)"},{"label":"Author","text":"Sean Bowe, first published April 2, 2025","href":"https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/"},{"label":"Goal","text":"Wallet sync that follows your activity, not the size of the chain"},{"label":"Long-term target","text":"More than 50,000 private payments per second"}]' />
 
-- Tachyon es un rediseño propuesto de la forma en que las billeteras [wallets] de Zcash encuentran y gastan fondos blindados [shielded], concebido para permitir que la red crezca hasta cantidades muy grandes de usuarios
-- Hoy, una billetera debe intentar descifrar una gran parte de la blockchain para descubrir qué pagos son suyos, y esa es la principal razón por la que la sincronización blindada se siente lenta
-- Tachyon sustituye eso por la **sincronización inconsciente [oblivious synchronization]**, de modo que una billetera obtiene lo que necesita sin escanearlo todo y sin decirle a un servidor qué partes quería
-- También traslada los detalles de pago fuera de la blockchain y a la propia solicitud de pago, lo que simplifica el protocolo pero desplaza la responsabilidad a las billeteras
-- Es una propuesta, publicada por primera vez en abril de 2025. **No forma parte de NU7** y **no se ha implementado**, y requiere un esfuerzo de ingeniería de la escala de la actualización [upgrade] Sapling
+## En resumen
 
-<br/>
-
-## Para quién es esto
-
-- Cualquiera que haya visto sincronizarse una billetera blindada y se haya preguntado por qué tarda tanto
-- Recién llegados que siguen viendo mencionado Tachyon junto a la escalabilidad [scaling] de NU7 y Zcash
-- Lectores que quieren primero la idea y después la criptografía
-
-<br/>
+- Hoy, una billetera protegida tiene que intentar descifrar una gran parte de la cadena de bloques para encontrar sus propios pagos. Esta es la principal razón por la que la sincronización de fondos protegidos es lenta.
+- Tachyon lo reemplaza con **sincronización obliviosa**: la billetera obtiene lo que necesita sin escanearlo todo y sin revelar a un servidor qué partes solicitó.
+- También traslada los detalles del pago de la cadena de bloques a la propia solicitud de pago, lo que simplifica el protocolo y hace que las billeteras tengan más responsabilidades.
+- Es una propuesta, no una función ya implementada, y requiere un esfuerzo de ingeniería de una escala similar a la de la actualización Sapling.
 
 ## El problema que resuelve Tachyon
 
-Zcash oculta para quién es un pago. Ese es todo el propósito, y crea un problema incómodo: si nadie puede saber a quién pertenece un pago, ¿cómo encuentra la tuya tu propia billetera?
+Zcash oculta para quién es un pago. Ese es precisamente el objetivo, pero plantea un problema incómodo: si nadie puede saber a quién pertenece un pago, ¿cómo encuentra tu propia billetera los tuyos?
 
-En Bitcoin esto es fácil. Las direcciones [addresses] son públicas, así que una billetera puede preguntar a un servidor «¿qué se envió a esta dirección?» y obtener una respuesta. Una billetera de Zcash no puede hacer esa pregunta, porque hacerla revelaría exactamente aquello que el pool blindado está diseñado para ocultar.
+En Bitcoin, esto es fácil. Las direcciones son públicas, así que una billetera puede preguntarle a un servidor «¿qué se envió a esta dirección?» y obtener una respuesta. Una billetera Zcash no puede hacer esa pregunta, porque al hacerlo revelaría exactamente lo que el conjunto protegido está diseñado para ocultar.
 
-Por lo tanto, Zcash hace algo diferente. El remitente cifra los detalles del pago y los introduce dentro de la propia transacción [transaction]. Después, tu billetera procesa las transacciones de la cadena [chain] e intenta descifrar cada una. Casi todos los intentos fallan. Los pocos que tienen éxito son tus pagos. Esto se llama **descifrado de prueba [trial decryption]**, y es privado, correcto y lento.
+Por eso, Zcash hace algo distinto. El remitente cifra los detalles del pago y los incluye en la propia transacción. Tu billetera recorre entonces las transacciones de la cadena e intenta descifrarlas una por una. Casi todos los intentos fallan; los pocos que tienen éxito corresponden a tus pagos. Esto se llama **descifrado por prueba**. Es privado y correcto, pero lento.
 
-![Today a Zcash wallet downloads every shielded transaction and tries to decrypt each one, with almost every attempt failing, to find the few payments that belong to it](/content-images/tachyon-scanning-today.svg)
+![Hoy, una cartera de Zcash descarga todas las transacciones protegidas e intenta descifrar cada una, aunque casi todos los intentos fallan, para encontrar los pocos pagos que le pertenecen.](/content-images/tachyon-scanning-today.svg)
 
-El inconveniente es de qué depende el trabajo. El esfuerzo que realiza tu billetera está determinado por el tamaño de la cadena, no por cuántos pagos has recibido realmente. Alguien que nunca ha recibido un solo pago realiza casi tanto trabajo como alguien que los recibe a diario. A medida que Zcash crece, eso empeora para todos. En palabras de la propuesta, «simplemente no escala».
-
-<br/>
+El problema es de qué depende el trabajo. El esfuerzo que hace tu billetera depende del tamaño de la cadena, no de cuántos pagos recibiste. Alguien que nunca ha recibido un pago hace casi tanto trabajo como alguien que los recibe a diario. A medida que crece Zcash, esto empeora para todos. En palabras de la propuesta, «simplemente no escala».
 
 ## Qué cambia Tachyon
 
-Tachyon ataca el problema desde su raíz: deja de usar la blockchain como canal de entrega de secretos de pago.
+Tachyon aborda el problema desde su raíz: deja de usar la cadena de bloques como canal de entrega de los secretos de pago.
 
-En su lugar, los detalles que necesitas viajan con la propia solicitud de pago, fuera de banda. Una solicitud de pago, un URI o un código QR transporta la información que antes se cifraba en la transacción. Sean Bowe describe esto como adoptar por primera vez los **pagos fuera de banda [out-of-band payments]** en un protocolo blindado de Zcash.
+En cambio, los detalles que necesitas se transmiten junto con la propia solicitud de pago, por otro canal. Una solicitud de pago, un URI o un código QR contiene la información que antes se cifraba en la transacción. Sean Bowe describe esto como la adopción, por primera vez, de **pagos fuera de banda** en un protocolo protegido de Zcash. Cuando la cadena deja de llevar esa información, tu billetera ya no tiene motivo para buscarla y desaparece el problema del descifrado por prueba.
 
-Una vez que la cadena ya no transporta esa información, tu billetera ya no tiene motivo para buscarla, y el problema del descifrado de prueba desaparece.
+Tu billetera todavía necesita conocer el estado actual de la cadena para poder gastar. Esa es la segunda parte del diseño, la **sincronización obliviosa**: una forma de que la billetera obtenga los datos específicos que necesita sin revelar al servidor cuáles solicitó.
 
-Sin embargo, tu billetera todavía necesita conocer el estado actual de la cadena para gastar. Esa es la segunda mitad del diseño, la **sincronización inconsciente**: una forma de que una billetera obtenga las cosas específicas que necesita sin revelar al servidor qué cosas solicitó.
-
-![With Tachyon the sender passes payment details to the recipient out of band, and the wallet uses oblivious synchronization to retrieve only the data it needs instead of scanning the whole chain](/content-images/tachyon-oblivious-sync.svg)
-
-<br/>
-
+![Con Tachyon, el remitente envía los detalles del pago al destinatario por un canal externo, y la billetera usa sincronización obliviosa para recuperar solo los datos que necesita, en lugar de escanear toda la cadena.](/content-images/tachyon-oblivious-sync.svg)
 ## Qué significaría para alguien que usa una billetera
 
-- **La sincronización deja de crecer con la cadena.** El tiempo que tu billetera dedicaría a ponerse al día seguiría tu propia actividad en lugar del tamaño de Zcash.
-- **Los pagos se parecen más a entregarle una factura a alguien.** La solicitud de pago lleva lo que necesita el destinatario, por lo que el intercambio entre remitente y destinatario importa más que hoy.
-- **Las billeteras asumen más responsabilidad.** Debido a que la cadena ya no conserva una copia cifrada de tus detalles de pago, perder los datos de tu billetera importa más. La copia de seguridad y la recuperación pasan de ser una característica del protocolo a algo que el software de billetera debe hacer bien.
-- **Algunas piezas conocidas se trasladan o desaparecen.** Tachyon elimina del protocolo central la diversificación de claves, las claves de visualización [viewing keys] y las direcciones de pago, dejándolas en la capa de billetera. Esta es una de las partes más importantes de la propuesta y todavía se está analizando.
+- **La sincronización dejaría de crecer junto con la cadena.** El tiempo que tu billetera dedica a ponerse al día dependería de tu propia actividad, en lugar del tamaño de Zcash.
+- **Los pagos se parecerían más a entregarle un billete a alguien.** La solicitud de pago incluiría lo que necesita el destinatario, por lo que el intercambio entre quien envía y quien recibe sería más importante que hoy.
+- **Las billeteras asumirían más responsabilidad.** Como la cadena ya no conserva una copia cifrada de los detalles de tus pagos, perder los datos de tu billetera tendría más importancia. La copia de seguridad y la recuperación dejarían de ser una función del protocolo y pasarían a ser algo que el software de la billetera debe resolver correctamente.
+- **Algunos elementos conocidos cambiarían de lugar.** Tachyon saca la diversificación de claves, las claves de visualización y las direcciones de pago del protocolo central y las deja en la capa de la billetera. Esta es una de las partes más trascendentales de la propuesta y aún se está definiendo.
 
-<br/>
+## Qué ha ocurrido desde la propuesta
 
-## Una mirada más detallada para lectores técnicos
+| Fecha | Evento |
+|---|---|
+| 2 de abril de 2025 | Sean Bowe publica la propuesta, [Tachyon: Escalando Zcash con sincronización oblivua](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) |
+| 15 de mayo de 2025 | Un seguimiento, [Tachyacción a distancia](https://seanbowe.com/blog/tachyaction-at-a-distance/), analiza las implicaciones para el consenso y el protocolo |
+| julio de 2026 | Se publica [Zakura](/zcash-tech/zakura-node), un nodo completo creado conjuntamente por el equipo de Tachyon y Valar Group |
+| 17 de septiembre de 2026 | El alcance acordado para NU7 no incluye Tachyon ([ZIP 259](https://zips.z.cash/zip-0259)) |
+| 28 de septiembre de 2026 | Udon, un componente desarrollado inicialmente para Tachyon, se publica en Zakura Common, una biblioteca de criptografía compartida ([CoinDesk](https://www.coindesk.com/tech/2026/09/29/zcash-s-faster-private-payment-code-is-being-rebuilt-for-its-bigger-scaling-plan)) |
+| 6 de noviembre de 2026 | NU7 se activa en el bloque 3,543,405 con bloques objetivo de 25 segundos, sin un nuevo formato de transacción ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)) |
 
-Tachyon se describe como un cambio compatible de forma inversa para el protocolo Orchard. Podría implementarse ya sea como una actualización del pool Orchard existente o como un pool blindado independiente al que se llega mediante un [turnstile](https://zechub.wiki/zcash-tech/the-turnstile), el mismo mecanismo que utilizó Zcash para Ironwood. La elección afecta la implementación, no el diseño.
+El informe de CoinDesk sobre la publicación de Udon es cuidadoso al hablar de sus límites: señala que Udon no demuestra la velocidad de Tachyon y que la actualización aún requiere más desarrollo y una revisión de seguridad antes de que pudiera considerarse para su activación. El mismo informe indica que el objetivo a largo plazo fijado por Sean Bowe y Dev Ojha es superar los 50,000 pagos privados por segundo.
 
-Conserva varias cosas de Orchard: la rerandomización de claves RedPallas, los compromisos [commitments] de valor homomórficos y las firmas de vinculación, así como la estructura de claves particionada que permite a un dispositivo delegar la generación de pruebas sin ceder la autoridad de gasto.
+Según un resumen de BigGo Finance sobre las declaraciones de Bowe y Ojha —una fuente secundaria—, el plan tiene tres partes: pruebas recursivas, para que un nodo verifique una prueba por bloque en lugar de una por cada transacción protegida; la compresión del conjunto de nullificadores; y la recuperación privada de información, para que las billeteras encuentren sus pagos sin revelar cuáles son. Tómese esto como una descripción de la intención, no como una especificación.
+## Un análisis más detallado para lectores técnicos
 
-El trabajo de escalabilidad se apoya en los **datos portadores de pruebas [proof-carrying data]**, una técnica en la que los datos viajan junto a una prueba de su propia corrección, de modo que combinarlos con otros datos portadores de pruebas produce algo que hereda y amplía esas pruebas. Esto permite comprimir una gran cantidad de trabajo verificado en algo pequeño y rápido de comprobar. Halo, descubierto por el equipo detrás de Zcash, fue lo que hizo que los datos portadores de pruebas fueran lo bastante prácticos para desarrollarlos.
+Tachyon se describe como un cambio compatible hacia atrás en el protocolo Orchard. Podría implementarse como una actualización del pool Orchard existente o como un pool blindado separado al que se accede mediante un [torniquete](/zcash-tech/the-turnstile), el mismo mecanismo que Zcash usó para Ironwood. La elección afecta a la implementación, no al diseño.
 
-La tercera vertiente son los **agregados de transacciones blindadas [shielded transaction aggregates]**, que cambian cómo se comunican los cambios de estado blindado y tienen efectos posteriores en cómo funciona la firma.
+Conserva varias cosas de Orchard: la rerandomización de claves RedPallas, los compromisos de valor homomórficos y las firmas de vinculación, así como la estructura de claves particionada que permite que un dispositivo delegue la generación de pruebas sin ceder la autoridad de gasto.
 
-<br/>
+El trabajo de escalabilidad se basa en **datos portadores de pruebas**, una técnica en la que los datos viajan junto con una prueba de su propia corrección, de modo que al combinarlos con otros datos portadores de pruebas se produce algo que hereda y amplía esas pruebas. Esto permite comprimir una gran cantidad de trabajo verificado en algo pequeño y rápido de comprobar. Halo, descubierto por el equipo detrás de Zcash, hizo que los datos portadores de pruebas fueran lo bastante prácticos como para poder usarlos como base.
 
-## Estado del trabajo
+La tercera línea son los **agregados de transacciones blindadas**, que cambian la forma en que se comunican los cambios en el estado blindado y tienen efectos secundarios en el funcionamiento de la firma.
 
-Tachyon es una **propuesta, no una característica implementada**. Se publicó en abril de 2025, y una publicación de seguimiento en mayo de 2025 analizó las implicaciones para el consenso. Se nombró como candidato para NU7, la siguiente actualización después de Ironwood, pero el alcance de NU7 acordado el 17 de septiembre de 2026 no lo incluye: [ZIP 259](https://zips.z.cash/zip-0259) enumera lo que implementa NU7, y el anuncio del [foro](https://forum.zcashcommunity.com/t/nu7-timeline/57655) dice que no aparece ningún formato de transacción nuevo en él. No se ha establecido ninguna fecha de activación para Tachyon.
+## Estado actual del trabajo
 
-El propio autor lo presenta como un plan viable en lugar de una investigación especulativa, pero que necesita un esfuerzo de ingeniería comparable al de Sapling, con algunas preguntas más difíciles deliberadamente dejadas para más adelante.
+Tachyon es una **propuesta, no una funcionalidad ya implementada**. Se la nombró como candidata para NU7, pero NU7 está ahora en marcha y contiene algo distinto: bloques objetivo de 25 segundos, una nueva distribución de las comisiones por transacción y el fin de las transacciones de versión 4. No se ha fijado una fecha de activación para Tachyon, y su autor describe la propuesta como un plan viable que requiere un esfuerzo de ingeniería comparable al de Sapling, con algunas preguntas más difíciles dejadas deliberadamente para más adelante.
 
-El trabajo relacionado ya es visible. [Zakura](https://zechub.wiki/zcash-tech/zakura-node), un nodo completo [full node] publicado en julio de 2026, es un esfuerzo conjunto entre Project Tachyon y Valar Group, y adelanta algunos de estos cambios a nivel de red. La investigación sobre [recuperación privada de información](https://zechub.wiki/zcash-tech/private-information-retrieval) apunta al mismo cuello de botella de escaneo desde otro ángulo.
-
-<br/>
+Ya hay avances relacionados que son visibles. [Zakura](/zcash-tech/zakura-node) ofrece una vista previa de algunos de los cambios a nivel de red, y la investigación de [recuperación de información privada](/zcash-tech/private-information-retrieval) busca abordar el mismo cuello de botella en el escaneo desde otro ángulo.
 
 ## Ideas erróneas comunes
 
-- **Tachyon no está activo.** Ninguna billetera lo usa hoy, y ninguna actualización lo ha activado.
-- **Tachyon no es lo mismo que Ironwood.** Ironwood se activó en julio de 2026 y abordó el pool Orchard y el turnstile. Tachyon es una propuesta independiente y posterior sobre escalabilidad.
-- **Tachyon no es una reducción de privacidad.** El objetivo es mantener la indistinguibilidad del libro mayor mientras se elimina el coste de escalabilidad, no intercambiar privacidad por velocidad.
-- **La verificación de zk-SNARK nunca fue el cuello de botella.** La propuesta deja claro que la parte lenta es cómo las billeteras descubren y coordinan el estado, no el coste de comprobar las pruebas.
-- **Tachyon no está en NU7.** En algún momento fue nombrado como candidato, pero el alcance acordado en septiembre de 2026 cubre bloques de 25 segundos, reciclaje de tarifas y el fin de las transacciones de versión 4, sin ningún formato de transacción nuevo ([ZIP 259](https://zips.z.cash/zip-0259)).
-
-<br/>
-
+- **Tachyon no está activo.** Ningún monedero lo usa hoy y ninguna actualización lo ha activado.
+- **Tachyon no forma parte de NU7.** NU7 se activó el 6 de noviembre de 2026 sin incluirlo. Abarca bloques más cortos, el reciclaje de comisiones y el fin de las transacciones de versión 4.
+- **Tachyon no es lo mismo que Ironwood.** Ironwood se activó en julio de 2026 y se ocupó del pool Orchard y del torniquete. Tachyon es una propuesta posterior e independiente sobre escalabilidad.
+- **Tachyon no reduce la privacidad.** El objetivo es mantener la indistinguibilidad del libro mayor y eliminar el costo de escalabilidad, no sacrificar privacidad a cambio de velocidad.
+- **La verificación de zk-SNARK nunca fue el cuello de botella.** La propuesta deja claro que la parte lenta es cómo los monederos descubren y coordinan el estado, no el costo de comprobar las pruebas.
+- **Udon no es Tachyon.** Es un componente creado para Tachyon y publicado anticipadamente dentro del software compartido. No activa nada en la red.
 ## Glosario
 
 | Término | Significado |
 |---|---|
-| Trial decryption | Intentar descifrar las transacciones una por una para encontrar las dirigidas a ti |
-| In-band secret distribution | Introducir el secreto de pago dentro de la transacción en la blockchain, como hace Zcash hoy |
-| Out-of-band payment | Transmitir los detalles de pago directamente entre remitente y destinatario en lugar de a través de la cadena |
-| Oblivious synchronization | Obtener los datos de la cadena que necesita una billetera sin revelar qué datos se solicitaron |
-| Proof-carrying data (PCD) | Datos que viajan con una prueba de su propia corrección, de modo que las pruebas pueden combinarse y comprimirse |
-| Shielded transaction aggregate | La forma de Tachyon de agrupar cambios de estado blindado, cambiando cómo se comunican y firman |
-| ledger indistinguishability | La propiedad de que las transacciones blindadas no pueden distinguirse unas de otras |
-
-<br/>
+| Descifrado de prueba | Intentar descifrar las transacciones una por una para encontrar las dirigidas a ti |
+| Distribución de secretos en banda | Incluir el secreto de pago dentro de la transacción en la cadena de bloques, como hace hoy Zcash |
+| Pago fuera de banda | Pasar los detalles del pago directamente entre el remitente y el destinatario, en lugar de hacerlo a través de la cadena |
+| Sincronización opaca | Obtener los datos de la cadena que necesita una billetera sin revelar qué datos se solicitaron |
+| Datos portadores de Pro (PCD) | Datos que viajan con una prueba de su propia corrección, de modo que las pruebas se puedan combinar y comprimir |
+| Agregado de transacciones protegidas | La forma de Tachyon de agrupar los cambios de estado protegidos, modificando cómo se comunican y firman |
+| Indistinguibilidad de Ledger | La propiedad por la que no se puede distinguir unas transacciones protegidas de otras |
 
 ## Preguntas frecuentes
 
-**¿Esto hará que mi billetera se sincronice más rápido?** Ese es el objetivo. El tiempo de sincronización seguiría tu propia actividad en lugar del tamaño de la cadena. Aún no se ha implementado nada, por lo que todavía no hay una cifra medida que citar.
+<FaqItem q="Will this make my wallet sync faster?">
+Ese es el objetivo. El tiempo de sincronización dependería de tu propia actividad, en lugar del tamaño de la cadena. Aún no se ha publicado nada, así que todavía no hay una cifra medida que se pueda citar.
+</FaqItem>
 
-**¿Debo hacer algo ahora?** No. Tachyon es una propuesta. Si se adopta, llegaría mediante una actualización de red [network upgrade] con el aviso habitual.
+<FaqItem q="Do I need to do anything now?">
+No. Tachyon es una propuesta. Si se adopta, llegaría mediante una actualización de la red con el aviso habitual.
+</FaqItem>
 
-**¿Eliminar las claves de visualización significa perder la capacidad de compartir acceso de lectura?** La propuesta traslada esa capacidad fuera del protocolo central y a la capa de billetera. Cómo se verá eso en la práctica es una de las preguntas abiertas.
+<FaqItem q="Does removing viewing keys mean losing the ability to share read access?">
+La propuesta traslada esa capacidad del protocolo central a la capa de la billetera. Cómo se vería esto en la práctica es una de las preguntas aún abiertas.
+</FaqItem>
 
-**¿Está mi dinero en riesgo si se implementa Tachyon?** La implementación usaría una actualización Orchard o un turnstile, ambos diseñados para que el valor se mueva bajo reglas de contabilidad pública. La página de Ironwood explica cómo funciona un turnstile.
-
-<br/>
+<FaqItem q="Is my money at risk if Tachyon ships?">
+La implementación utilizaría una actualización de Orchard o un torniquete; ambos están diseñados para que el valor se mueva bajo reglas de contabilidad pública. La página [Ironwood](/zcash-tech/ironwood) explica cómo se utiliza un torniquete.
+</FaqItem>
 
 ## Páginas relacionadas
 
-- [Recuperación privada de información](https://zechub.wiki/zcash-tech/private-information-retrieval) - otro enfoque para el mismo cuello de botella de escaneo de billeteras
-- [Zakura Nodo](https://zechub.wiki/zcash-tech/zakura-node) - un nodo construido en parte a partir del esfuerzo de ingeniería de Tachyon
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) - la actualización que se activó en julio de 2026, a menudo confundida con Tachyon
-- [El Turnstile](https://zechub.wiki/zcash-tech/the-turnstile) - el mecanismo que Tachyon podría usar si se implementa como su propio pool
-- [Seguridad poscuántica](https://zechub.wiki/zcash-tech/post-quantum-security) - dónde se sitúa Tachyon junto al trabajo de protocolo a más largo plazo
-- [Cómo se organiza Zcash](https://zechub.wiki/start-here/how-zcash-is-organized) - quién está realizando este trabajo y cómo encaja el ecosistema
-
-<br/>
+- [Recuperación de información privada](/zcash-tech/private-information-retrieval) - otro enfoque para el mismo cuello de botella del escaneo de billeteras
+- [Nodo Zakura](/zcash-tech/zakura-node) - un nodo desarrollado conjuntamente por el equipo de Tachyon y Valar Group
+- [Ironwood](/zcash-tech/ironwood) - la actualización que se activó en julio de 2026, que a menudo se confunde con Tachyon
+- [El torniquete](/zcash-tech/the-turnstile) - el mecanismo que podría usar Tachyon si se implementara como su propio pool
+- [Seguridad poscuántica](/zcash-tech/post-quantum-security) - trabajo de protocolo a más largo plazo
+- [Cómo está organizado Zcash](/start-here/how-zcash-is-organized) - quién está realizando este trabajo y cómo encaja el ecosistema
 
 ## Recursos
 
-- [Tachyon: Escalando Zcash con sincronización inconsciente](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) - Sean Bowe, 2 de abril de 2025, la propuesta original
-- [Tachyaction a distancia](https://seanbowe.com/blog/tachyaction-at-a-distance/) - Sean Bowe, 15 de mayo de 2025, implicaciones de consenso y protocolo, escrito para desarrolladores de protocolos
-- [El blog de Sean Bowe](https://seanbowe.com/blog/) - donde se publica la serie Tachyon
+- [Tachyon: Escalando Zcash con sincronización obliviosa](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) - Sean Bowe, 2 de abril de 2025, la propuesta original
+- [Acción taquiónica a distancia](https://seanbowe.com/blog/tachyaction-at-a-distance/) - Sean Bowe, 15 de mayo de 2025, implicaciones para el consenso y el protocolo
+- [Blog de Sean Bowe](https://seanbowe.com/blog/) - dónde se publica la serie Tachyon
 - [tachyon.z.cash](https://tachyon.z.cash/) - sitio del proyecto
+- [CoinDesk, 29 de septiembre de 2026](https://www.coindesk.com/tech/2026/09/29/zcash-s-faster-private-payment-code-is-being-rebuilt-for-its-bigger-scaling-plan) - Udon lanzado en Zakura Common
+- [CoinDesk, 6 de noviembre de 2026](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments) - NU7 entra en funcionamiento

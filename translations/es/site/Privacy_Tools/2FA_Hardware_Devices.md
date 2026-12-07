@@ -1,98 +1,129 @@
-[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/2FA_Hardware_Devices.md)
+[![Editar página](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/2FA_Hardware_Devices.md)
 
-# Dispositivos físicos de 2FA [2FA Hardware Devices]
+# Dispositivos de hardware para 2FA
 
-La seguridad de los datos [Data security] y la privacidad [privacy] son preocupaciones fundamentales tanto para las personas como para las empresas. Los ciberataques y las filtraciones de datos son cada vez más comunes, y es esencial adoptar medidas proactivas para proteger los datos sensibles y mantener tu privacidad. Una de estas medidas consiste en utilizar llaves de seguridad físicas [hardware security keys], que proporcionan una capa adicional de protección para tus dispositivos y datos.
+La seguridad y la privacidad de los datos son preocupaciones fundamentales tanto para las personas como para las empresas. Los ciberataques y las filtraciones de datos son cada vez más comunes, y es esencial tomar medidas proactivas para proteger los datos confidenciales y mantener la privacidad. Una de esas medidas es usar llaves de seguridad de hardware, que proporcionan una capa adicional de protección para resguardar tus dispositivos y datos.
 
-## ¿Qué son las llaves de seguridad físicas?
+## Qué es una llave de hardware
 
-Una llave de seguridad física [hardware security key] es un dispositivo físico utilizado para la autenticación de dos factores (2FA) con el fin de proteger tus cuentas y dispositivos. Funciona junto con tu nombre de usuario y contraseña para garantizar que solo los usuarios autorizados puedan acceder a tus cuentas y datos.
+Una llave de seguridad de hardware es un dispositivo físico que se usa para la autenticación de dos factores (2FA) y proteger tus cuentas y dispositivos. Funciona junto con tu nombre de usuario y contraseña para garantizar que solo los usuarios autorizados puedan acceder a tus cuentas y datos.
 
-Estas llaves están diseñadas para funcionar junto con tu nombre de usuario y contraseña para garantizar que solo los usuarios autorizados puedan acceder a tus cuentas y datos. Se presentan en diversos formatos, como memorias USB, tarjetas NFC o dispositivos Bluetooth.
+Se presentan en distintos formatos, como memorias USB, tarjetas NFC o dispositivos Bluetooth.
 
-![Hardware Security Key Example](/content-images/1dff66a4-d8e6-483f-9a1e-065d3974d665-a4c6c73e00.webp)
+![Ejemplo de clave de seguridad de hardware](/content-images/1dff66a4-d8e6-483f-9a1e-065d3974d665-a4c6c73e00.webp)
 
-## Cómo funciona una llave de seguridad física
+## Cómo funciona
 
-Debes habilitar 2FA mediante llaves de seguridad físicas en el sitio web o plataforma que admita esta tecnología, por ejemplo, los exchanges Binance y Coinbase.
+Debes habilitar la 2FA mediante llaves de seguridad de hardware en el sitio web o la plataforma que admita esta tecnología, por ejemplo, los exchanges Binance y Coinbase.
 
-Con llaves de seguridad físicas como la YubiKey, simplemente conectas la llave física al puerto USB o Type-C de tu ordenador de escritorio/portátil o smartphone, y la llave completa la verificación por ti.
+Con llaves de seguridad de hardware como la YubiKey, solo tienes que conectar la llave al puerto USB o Type-C de tu computadora de escritorio/portátil o teléfono inteligente, y la llave completa la verificación por ti.
 
-## ¿Cuáles son los beneficios de utilizar una llave de seguridad física?
+## Por qué usar una
 
-Cuando se utiliza con FIDO U2F o FIDO2/WebAuthn, una llave de seguridad física se autentica firmando un desafío nuevo, en lugar de generar un código para que lo escribas. El servicio conserva una clave pública, mientras que la clave privada permanece en el autenticador. Las credenciales se limitan al servicio, y el navegador verifica la identidad de la parte de confianza para resistir el phishing. Estas ventajas describen la autenticación FIDO, no todos los métodos que puede admitir una llave multiprotocolo. Comprueba que tu servicio, navegador, dispositivo y tipo de conexión admitan el método que pretendes utilizar. Consulta la introducción de [Yubico WebAuthn](https://developers.yubico.com/WebAuthn/) y la guía para desarrolladores de [FIDO2/WebAuthn](https://developers.yubico.com/WebAuthn/WebAuthn_Developer_Guide/).
+Cuando se usa con FIDO U2F o FIDO2/WebAuthn, una llave de seguridad de hardware autentica firmando un desafío nuevo, en vez de generar un código que tengas que escribir. El servicio conserva una clave pública, mientras que la clave privada permanece en el autenticador. Las credenciales están vinculadas al servicio, y el navegador comprueba la identidad de la parte que confía para resistir el phishing. Estas ventajas describen la autenticación FIDO, no todos los métodos que puede admitir una llave multiprotocolo. Comprueba que el servicio, el navegador, el dispositivo y el tipo de conexión admitan el método que quieres usar. Consulta [Introducción de Yubico a WebAuthn](https://developers.yubico.com/WebAuthn/) y [Guía para desarrolladores de FIDO2/WebAuthn](https://developers.yubico.com/WebAuthn/WebAuthn_Developer_Guide/).
 
-## ¿Son compatibles las llaves de seguridad físicas con todos los dispositivos y sistemas operativos?
+## Antes de comprar
 
-No, las llaves de seguridad físicas se presentan en muchos formatos y pueden no ser compatibles con todos los dispositivos y sistemas operativos. Antes de comprar una llave, asegúrate de que sea compatible con tu dispositivo y sistema operativo.
+### Compatibilidad
 
-![Hardware Security Key Form Factors](/content-images/a830c435-ad20-4183-b381-475afe1089b3-5537cd7388.webp)
+No, las llaves de seguridad de hardware se presentan en muchos formatos y podrían no ser compatibles con todos los dispositivos y sistemas operativos. Antes de comprar una llave, asegúrate de que sea compatible con tu dispositivo y sistema operativo.
 
-## ¿Puede utilizarse una llave de seguridad física con varias cuentas?
+![Factores de forma de las llaves de seguridad de hardware](/content-images/a830c435-ad20-4183-b381-475afe1089b3-5537cd7388.webp)
 
-Sí, una sola llave de seguridad física puede utilizarse para proteger varias cuentas en diferentes sitios web y servicios.
+### Una llave, muchas cuentas
 
-## ¿Qué sucede si pierdo mi llave de seguridad física?
+Sí, puedes usar una sola llave de seguridad de hardware para proteger varias cuentas en distintos sitios web y servicios.
 
-Si pierdes tu llave de seguridad física, corres el riesgo de que tus cuentas queden bloqueadas. Se recomienda tener una llave de respaldo o un método de autenticación alternativo para evitar este escenario.
+### Si pierdes la llave
 
-## Ejemplos de hardware 2FA
+Si pierdes la llave de seguridad de hardware, corres el riesgo de que bloqueen tus cuentas. Se recomienda tener una llave de respaldo o un método de autenticación alternativo para evitar esta situación.
 
-Estos son algunos ejemplos de hardware 2FA disponibles en el mercado.
+## Comparación de tres llaves
 
-**Yubico YubiKey 5 NFC**
+Aquí tienes algunos ejemplos de hardware para 2FA disponibles en el mercado.
+
+| Llave | Conexión | Estándares | Conviene saber |
+| --- | --- | --- | --- |
+| Yubico YubiKey 5 NFC | USB-A (USB-C con adaptador) o NFC | FIDO U2F y muchos servicios | Compacta, resistente e impermeable |
+| Thetis Fido U2F | USB, diseño plegable | FIDO Solo U2F | La mejor relación calidad-precio; no admite Bluetooth, UAF ni OTP |
+| CryptoTrust OnlyKey | USB con teclado integrado | FIDO2 U2F, Yubico OTP, TOTP | Almacena 24 cuentas OTP, contraseñas y nombres de usuario; la interfaz es poco práctica |
+
+### Yubico YubiKey 5 NFC
 
 ![Yubico YubiKey 5 NFC](/content-images/bf1ac95e-7277-4559-b5ef-63117b66971b-3aa542aba7.webp)
 
-Fabricada por Yubico, codesarrollador del estándar abierto de autenticación FIDO U2F utilizado por muchas llaves de seguridad, la YubiKey 5 NFC está en buenas manos para proteger tus dispositivos. Como su nombre indica, funciona mediante USB A (o USB C utilizando un adaptador) o NFC.  
-Ofrece compatibilidad inmediata con muchos servicios, incluidos Google Chrome, Facebook, Dropbox, LastPass, 1Password y más. La YubiKey 5 es compacta, resistente y ligera; incluso es impermeable.  
-Puedes configurar la YubiKey como un segundo factor U2F sin problemas siguiendo las instrucciones del servicio e insertando la llave en la ranura USB cuando se te solicite. Tocar o pulsar el círculo dorado de la llave registrará tu llave, por lo que la próxima vez que inicies sesión solo tendrás que introducir la contraseña, insertar la llave y tocarla.
+Fabricada por Yubico, codesarrolladora del estándar abierto de autenticación FIDO U2F que utilizan muchas llaves de seguridad, la YubiKey 5 NFC está en buenas manos para proteger tus dispositivos. Como su nombre indica, funciona mediante USB A (o USB C con un adaptador) o NFC.
 
-**Llave de seguridad Thetis Fido U2F**
+Ofrece compatibilidad inmediata con muchos servicios, entre ellos Google Chrome, Facebook, Dropbox, LastPass, 1Password y otros. La YubiKey 5 es compacta, resistente y ligera, e incluso es impermeable.
 
-![Thetis Fido U2F Security Key](/content-images/b83e42e5-bba6-4175-ad6c-d64972ef54ef-a2ef17a10d.webp)
+Puedes configurar la YubiKey como segundo factor U2F sin problemas siguiendo las instrucciones del servicio e insertando la llave en la ranura USB cuando se te solicite. Al tocar o presionar el círculo dorado de la llave, esta quedará registrada. Así, la próxima vez que inicies sesión, solo tienes que introducir la contraseña, conectar la llave y tocarla.
 
-Si buscas la mejor relación calidad-precio en una llave de seguridad, este modelo de Thetis debería estar en tu lista. No incluye Bluetooth (está disponible en un modelo más caro) y solo admite el estándar FIDO U2F, por lo que no cuenta con compatibilidad con UAF ni OTP. Sin embargo, proporcionará acceso seguro a sitios web si utilizas Chrome u Opera como navegador en Windows, macOS o Linux.  
-Convenientemente, esta asequible llave de seguridad cuenta con un diseño plegable compacto y una carcasa giratoria de aluminio que evita que el conector quede expuesto a posibles daños durante el transporte. Viene en tres colores atractivos: negro, dorado y plateado.  
-La carcasa de plástico se siente resistente y relativamente duradera, pero deberás evitar colocarla junto a objetos pesados en tu bolsa. El orificio de la llave no es lo suficientemente grande, por lo que tendrás opciones limitadas para colocar llaveros o cordones.
+### Llave de seguridad Thetis Fido U2F
 
-**CryptoTrust OnlyKey**
+![Llave de seguridad U2F FIDO de Thetis](/content-images/b83e42e5-bba6-4175-ad6c-d64972ef54ef-a2ef17a10d.webp)
+
+Si buscas una llave de seguridad con la mejor relación calidad-precio, deberías considerar este modelo de Thetis. No tiene Bluetooth integrado (está disponible en un modelo más caro) y solo admite el estándar FIDO U2F, por lo que no es compatible con UAF ni OTP. Sin embargo, te permitirá acceder de forma segura a sitios web si usas Chrome u Opera como navegador en Windows, macOS o Linux.
+
+Esta asequible llave de seguridad cuenta con un práctico diseño plegable y una carcasa de aluminio giratoria que evita que el conector quede expuesto a posibles daños durante el transporte. Está disponible en tres atractivos colores: negro, dorado y plateado.
+
+La carcasa de plástico parece sólida y relativamente resistente, pero conviene evitar guardarla junto a objetos pesados en el bolso. El orificio de la llave no es lo bastante grande, así que tendrás pocas opciones para engancharle llaveros o cordones.
+
+### CryptoTrust OnlyKey
 
 ![CryptoTrust OnlyKey](/content-images/13be6ecc-227e-498c-8a36-6d52c023cd78-06e3e924dc.webp)
 
-Como su nombre indica, OnlyKey cuenta con algunas funciones ingeniosas de las que carecen sus competidores. Gracias a un teclado integrado que puede eludir los registradores de pulsaciones que llegan a los ordenadores, puede mantener seguras las cuentas en línea si un ordenador o sitio web se ve comprometido. Admite varios métodos de 2FA, incluidos FIDO 2 U2F, Yubico OTP y TOTP.  
-Aunque no es el mejor gestor de contraseñas para usos convencionales, OnlyKey puede almacenar 24 cuentas OTP, 24 contraseñas y 24 nombres de usuario/URL en una sola llave. Esta función resulta muy práctica si no te interesa memorizar varias contraseñas y quieres que la llave se encargue de ello.  
-Ofrece funciones como copia de seguridad cifrada, autodestrucción (que borra el dispositivo tras un determinado número de intentos incorrectos) y la capacidad de actualizar el firmware para acceder a nuevas funciones. Como desventaja, su interfaz de usuario dista mucho de ser ideal.
+Como su nombre indica, OnlyKey tiene algunas funciones útiles de las que carecen sus competidoras. Gracias a un teclado integrado que puede eludir los registradores de pulsaciones que logran instalarse en las computadoras, puede mantener seguras las cuentas en línea si una computadora o un sitio web se ven comprometidos. Admite varios métodos de 2FA, entre ellos FIDO 2 U2F, Yubico OTP y TOTP.
 
-## Vinculación de tu llave física de 2FA con tu cuenta de Google
+Aunque no es el mejor gestor de contraseñas para usos generales, OnlyKey puede almacenar 24 cuentas OTP, 24 contraseñas y 24 nombres de usuario/URL en una sola llave. Esta función es muy práctica si no te interesa memorizar varias contraseñas y quieres que la llave se encargue de ello.
 
-Ahora que sabes qué son las llaves físicas de 2FA y cómo funcionan, aquí tienes cómo conectar tu llave a tu cuenta de Google.
+Ofrece funciones como copias de seguridad cifradas, autodestrucción (que borra el dispositivo tras cierto número de intentos incorrectos) y la posibilidad de actualizar el firmware para acceder a nuevas funciones. Por otro lado, su interfaz de usuario dista mucho de ser ideal.
 
-**Paso 1**  
-Inicia sesión en tu cuenta de Gmail y haz clic en **Gestionar tu cuenta de Google**
+## Añadir una llave a tu cuenta de Google
 
-![Google Account - Manage Account](/content-images/995fc955-791a-4456-9218-7e5964da48b5-31c64640b2.webp)
+Ahora que sabes qué son las llaves de hardware para 2FA y cómo funcionan, aquí tienes los pasos para conectar tu llave a tu cuenta de Google.
 
-**Paso 2**  
-Haz clic en **Seguridad**
+<PointList>
 
-![Google Security Settings](/content-images/246db235-6596-41ff-bd7a-f8ee4f80962b-340193c2c3.webp)
+<PointItem n="1" title="Log into your Gmail account and click on Manage Your Google Account">
 
-**Paso 3**  
-Haz clic en **Verificación en dos pasos**
+![Cuenta de Google - Administrar cuenta](/content-images/995fc955-791a-4456-9218-7e5964da48b5-31c64640b2.webp)
 
-![2-Step Verification Screen](/content-images/19cd202a-1a70-47e6-a02a-aa24f6e199fa-a9fcb911ce.webp)
+</PointItem>
 
-**Paso 4**  
-Selecciona **Mostrar más opciones**
+<PointItem n="2" title="Click on Security">
 
-![Show More Options](/content-images/2ade9531-1cf6-48e8-b9a8-178d41a4cd30-b1e9ea1400.webp)
+![Configuración de seguridad de Google](/content-images/246db235-6596-41ff-bd7a-f8ee4f80962b-340193c2c3.webp)
 
-**Paso 5**  
-Ahora selecciona **Llave de seguridad** y luego haz clic en **Avanzado**
+</PointItem>
 
-**Paso 6**  
-Conecta tu llave de seguridad 2FA
+<PointItem n="3" title="Click on 2-Step Verification">
 
-**Paso 7**  
-Escribe el nombre que quieras para el dispositivo y haz clic en **Listo**
+![Pantalla de verificación en dos pasos](/content-images/19cd202a-1a70-47e6-a02a-aa24f6e199fa-a9fcb911ce.webp)
+
+</PointItem>
+
+<PointItem n="4" title="Select Show More Options">
+
+![Mostrar más opciones](/content-images/2ade9531-1cf6-48e8-b9a8-178d41a4cd30-b1e9ea1400.webp)
+
+</PointItem>
+
+<PointItem n="5" title="Now select Security Key and then click on Advance">
+
+
+
+</PointItem>
+
+<PointItem n="6" title="Connect your 2FA security key">
+
+
+
+</PointItem>
+
+<PointItem n="7" title="Write the name you want for the device and click Done">
+
+
+
+</PointItem>
+
+</PointList>

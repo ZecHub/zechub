@@ -17,6 +17,17 @@
 //             remains; the translation must be DELETED (the frontend prefers
 //             translations over English, so an orphan serves stale content
 //             forever). Rename reconciliation is left to the operator agent.
+//   override-drift        -- override page whose SERVED-English snapshot changed
+//             since the translation was synced against it, even though raw EN
+//             is unchanged. Visitors read the rewrite, not raw EN.
+//   override-snapshot-missing -- override page with no snapshot file although
+//             the frontend checkout IS present; raw comparison undecidable.
+//   override-unbaselined  -- override page whose sync-state entry predates
+//             served-hash baselines; informational until the next sync pins.
+//   override-map-drift    -- sync-state has an entry for a mapped override
+//             page, but that mapping disagrees with the pinned slug map
+//             (e.g. identity flag stale after a frontend edit). Reported, not
+//             silently compared raw.
 // Plus, informationally:
 //   uncurated — a non-global page exists in site/ but is not in the curated
 //               list (candidate to add). A page deliberately served in English
@@ -39,8 +50,53 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
 import { hashPage } from "./lib/normalize-hash.mjs";
+import { slugForPage, snapshotFileName } from "./lib/override-snapshot.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
+
+// Frontend checkout with served-en-snapshot/ (shallow-cloned by the workflow;
+// optional locally -- without it, override pages fall back to raw-EN verdicts
+// and are marked so in the report).
+const WIKI_FRONTEND = process.env.WIKI_FRONTEND_DIR
+  ? fileURLToPath(new URL(process.env.WIKI_FRONTEND_DIR, import.meta.url))
+  : "/home/runner/work/zechub/zechub/wiki-frontend";
+const snapshotDir = join(WIKI_FRONTEND, "served-en-snapshot");
+// "Checkout present" = the frontend repo dir itself exists (clone succeeded),
+// NOT the snapshot dir: a renamed/deleted served-en-snapshot/ inside a present
+// checkout must be reported, not silently treated as checkout-free.
+const checkoutPresent = existsSync(WIKI_FRONTEND);
+const snapshotsAvailable = existsSync(snapshotDir);
+
+// Override pages: SERVED English is a frontend rewrite, so translations must
+// be compared against the snapshot, not raw site/<page>.md. Entries marked
+// { identity: true } are rewrites whose guard bails -- served == raw -- so the
+// ordinary raw comparison is correct for them.
+const overrideMap = JSON.parse(
+  readFileSync(join(root, "translation/override-slug-map.json"), "utf8"),
+);
+
+function servedEnglishFor(page, entry) {
+  const mapped = overrideMap[page];
+  if (!mapped) return { kind: "raw" };
+  if (typeof mapped === "object" && mapped.identity) {
+    // Identity = rewrite guard bails at MAP-CREATION time. If the frontend
+    // later edits the rewrite so it fires, raw comparison would silently hide
+    // real drift — so a stale identity flag must be visible, not trusted.
+    if (typeof entry.served_hash === "string" && entry.served_hash !== entry.src) {
+      // A previous sync recorded served != raw: identity flag is stale.
+      return { kind: "map-drift" };
+    }
+    return { kind: "identity" };
+  }
+  if (!checkoutPresent) return { kind: "raw-fallback" };
+  const slug = typeof mapped === "object" ? mapped.slug : mapped;
+  const snapshotFile = join(snapshotDir, snapshotFileName(slug));
+  if (existsSync(snapshotFile)) {
+    return { kind: "snapshot", file: snapshotFile, text: readFileSync(snapshotFile, "utf8") };
+  }
+  // Checkout present but snapshot absent: undecidable, must be visible.
+  return { kind: "snapshot-missing" };
+}
 
 function arg(name) {
   const i = process.argv.indexOf(name);
@@ -205,6 +261,7 @@ for (const page of [...allPages].sort()) {
       continue;
     }
 
+    const served = servedEnglishFor(page, entry);
     if (entry.src !== src.hash) {
       const basis = judgeSeverity(page, src.text, entry.src_commit);
       findings.push({
@@ -212,8 +269,48 @@ for (const page of [...allPages].sort()) {
         highSeverity: basis !== null, severityBasis: basis,
         sinceCommit: entry.src_commit,
       });
+      // Raw ALSO changed: for snapshot-based override pages that does NOT make
+      // raw the verdict — the translation was synced against the rewrite, so
+      // fall through to the served comparison as well (both may report).
+      if (served.kind === "raw" || served.kind === "identity" || served.kind === "raw-fallback") continue;
+    } else if (served.kind === "raw") {
+      // Non-override page, raw fresh: no finding.
+      continue;
     }
-    // else fresh — not recorded as a finding.
+
+    // For override pages the comparison target is the SERVED
+    // English snapshot: raw-vs-translation equality says nothing about what
+    // visitors actually read. Drift = snapshot changed since the translation
+    // was synced against it (entry.served_hash, recorded by the sync step).
+    if (served.kind === "snapshot") {
+      const servedHash = hashPage(served.text);
+      if (entry.served_hash === undefined) {
+        findings.push({
+          locale: loc, page, status: "override-unbaselined", engine: entry.engine,
+          highSeverity: false, severityBasis: null, sinceCommit: entry.src_commit,
+        });
+      } else if (entry.served_hash !== servedHash) {
+        findings.push({
+          locale: loc, page, status: "override-drift", engine: entry.engine,
+          highSeverity: false, severityBasis: "served-english-changed", sinceCommit: entry.src_commit,
+        });
+      }
+    } else if (served.kind === "snapshot-missing") {
+      // Checkout exists but this snapshot does not: undecidable, visible.
+      findings.push({
+        locale: loc, page, status: "override-snapshot-missing", engine: entry.engine,
+        highSeverity: false, severityBasis: null, sinceCommit: entry.src_commit,
+      });
+    } else if (served.kind === "raw-fallback") {
+      // Checkout-free run: raw comparison above is all we have (notice printed).
+    } else if (served.kind === "map-drift") {
+      findings.push({
+        locale: loc, page, status: "override-map-drift", engine: entry.engine,
+        highSeverity: false, severityBasis: "identity-flag-vs-baseline", sinceCommit: entry.src_commit,
+      });
+    }
+    // identity pages and non-override pages: raw comparison above is the
+    // verdict; fresh is not recorded as a finding.
   }
 }
 
@@ -235,13 +332,13 @@ const uncurated = walkSourcePages().filter((p) => !curatedSet.has(p) && !english
 
 // ---- summarize ------------------------------------------------------------
 
-const byStatus = { stale: 0, missing: 0, orphan: 0, decurated: 0 };
+const byStatus = { stale: 0, missing: 0, orphan: 0, decurated: 0, "override-drift": 0, "override-snapshot-missing": 0, "override-unbaselined": 0, "override-map-drift": 0 };
 const highSev = findings.filter((f) => f.highSeverity);
 for (const f of findings) byStatus[f.status] = (byStatus[f.status] ?? 0) + 1;
 
 const perLocale = {};
 for (const loc of locales) {
-  perLocale[loc] = { stale: 0, missing: 0, orphan: 0, decurated: 0, highSeverity: 0 };
+  perLocale[loc] = { stale: 0, missing: 0, orphan: 0, decurated: 0, "override-drift": 0, "override-snapshot-missing": 0, "override-unbaselined": 0, "override-map-drift": 0, highSeverity: 0 };
 }
 for (const f of findings) {
   if (perLocale[f.locale][f.status] === undefined) perLocale[f.locale][f.status] = 0;
@@ -251,14 +348,25 @@ for (const f of findings) {
 
 const totalCurated = curatedList.length;
 const totalPairs = totalCurated * locales.length;
-const clean = byStatus.stale === 0 && byStatus.missing === 0 && byStatus.orphan === 0 && byStatus.decurated === 0;
+const clean = byStatus.stale === 0 && byStatus.missing === 0 && byStatus.orphan === 0 && byStatus.decurated === 0
+  && (byStatus["override-drift"] ?? 0) === 0 && (byStatus["override-snapshot-missing"] ?? 0) === 0 && (byStatus["override-map-drift"] ?? 0) === 0;
 
+const coverageUnavailable = checkoutPresent && !snapshotsAvailable;
+// Frontend provenance: which upstream revision the snapshot checkout is at,
+// recorded in the JSON report for reproducibility.
+const frontendSha = (() => {
+  try {
+    return execFileSync("git", ["rev-parse", "HEAD"], { cwd: WIKI_FRONTEND, encoding: "utf8" }).trim();
+  } catch { return null; }
+})();
 const report = {
+  coverageUnavailable,
   generatedAgainstCommit: (() => {
     try {
       return execFileSync("git", ["rev-parse", "HEAD"], { cwd: root, encoding: "utf8" }).trim();
     } catch { return null; }
   })(),
+  frontendCheckout: checkoutPresent ? { dir: WIKI_FRONTEND, head: frontendSha, snapshotDirPresent: snapshotsAvailable } : null,
   totals: { curatedPages: totalCurated, locales: locales.length, pairs: totalPairs, ...byStatus, highSeverity: highSev.length },
   perLocale,
   uncuratedSourcePages: uncurated,
@@ -275,13 +383,17 @@ if (mdOut) writeFileSync(mdOut, renderMarkdown(report));
 
 // human stdout summary
 console.log(`Curated: ${totalCurated} pages × ${locales.length} locales = ${totalPairs} pairs`);
-console.log(`stale=${byStatus.stale} missing=${byStatus.missing} orphan=${byStatus.orphan} decurated=${byStatus.decurated} high-severity=${highSev.length}`);
-if (clean) console.log("Tree is clean — every curated page is fresh in every locale.");
+console.log(`stale=${byStatus.stale} missing=${byStatus.missing} orphan=${byStatus.orphan} decurated=${byStatus.decurated} override-drift=${byStatus["override-drift"] ?? 0} override-snapshot-missing=${byStatus["override-snapshot-missing"] ?? 0} override-unbaselined=${byStatus["override-unbaselined"] ?? 0} high-severity=${highSev.length}`);
+if (!checkoutPresent) console.log("(served-EN checkout not found -- override pages judged on raw EN only)");
+else if (!snapshotsAvailable) console.log("(WARNING: checkout present but served-en-snapshot/ missing -- coverage unavailable for override pages)");
+const unbaselined = byStatus["override-unbaselined"] ?? 0;
+if (clean && (unbaselined > 0 || coverageUnavailable)) console.log(`No actionable findings, but freshness NOT fully verified: ${unbaselined} override pair(s) lack a served baseline${coverageUnavailable ? "; served-EN coverage unavailable" : ""}.`);
+else if (clean) console.log("Tree is clean — every curated page is fresh in every locale.");
 else {
   for (const loc of locales) {
     const s = perLocale[loc];
-    if (s.stale || s.missing || s.orphan || s.decurated) {
-      console.log(`  ${loc}: stale=${s.stale} missing=${s.missing} orphan=${s.orphan} decurated=${s.decurated}` + (s.highSeverity ? ` HIGH-SEVERITY=${s.highSeverity}` : ""));
+    if (s.stale || s.missing || s.orphan || s.decurated || s["override-drift"] || s["override-snapshot-missing"] || s["override-map-drift"]) {
+      console.log(`  ${loc}: stale=${s.stale} missing=${s.missing} orphan=${s.orphan} decurated=${s.decurated} override-drift=${s["override-drift"]} override-snapshot-missing=${s["override-snapshot-missing"]} map-drift=${s["override-map-drift"] ?? 0}` + (s.highSeverity ? ` HIGH-SEVERITY=${s.highSeverity}` : ""));
     }
   }
 }
@@ -298,16 +410,23 @@ process.exit(0);
 function renderMarkdown(r) {
   const marker = "<!-- translation-staleness-dashboard -->";
   const t = r.totals;
-  const clean = t.stale === 0 && t.missing === 0 && t.orphan === 0 && (t.decurated ?? 0) === 0;
+  const clean = t.stale === 0 && t.missing === 0 && t.orphan === 0 && (t.decurated ?? 0) === 0
+    && (t["override-drift"] ?? 0) === 0 && (t["override-snapshot-missing"] ?? 0) === 0 && (t["override-map-drift"] ?? 0) === 0;
+  const unbaselined = t["override-unbaselined"] ?? 0;
+  const coverageUnavailable = r.coverageUnavailable === true;
   let md = `${marker}\n# 🌐 Translation staleness dashboard\n\n`;
   md += `_Auto-generated by \`translation/detect-staleness.mjs\`. Do not edit by hand — edits are overwritten._\n\n`;
   if (r.generatedAgainstCommit) md += `Against \`${r.generatedAgainstCommit.slice(0, 12)}\` · ${t.curatedPages} curated pages × ${t.locales} locales.\n\n`;
+  if (coverageUnavailable) md += `⚠️ **Served-EN coverage unavailable** — the frontend checkout is present but its \`served-en-snapshot/\` is missing; override pages were judged on raw EN only.\n\n`;
   const nUncurated = r.uncuratedSourcePages.length;
   if (clean) {
-    // "Nothing to sync" was true and misleading at the same time: a page that was
-    // never curated cannot be stale or missing, so the dashboard read all-clear
-    // while six English pages sat untranslated for three weeks. State both facts.
-    md += `✅ **All ${t.pairs} curated (page × locale) pairs are fresh.** Nothing to sync.\n\n`;
+    // Shared verdict with stdout: only claim full freshness when nothing is
+    // actionable AND no verification gaps remain.
+    if (unbaselined > 0 || coverageUnavailable) {
+      md += `✅ **No actionable findings**, but freshness is NOT fully verified: ${unbaselined} override pair(s) lack a served baseline${coverageUnavailable ? " and served-EN coverage is unavailable" : ""}.\n\n`;
+    } else {
+      md += `✅ **All ${t.pairs} curated (page × locale) pairs are fresh.** Nothing to sync.\n\n`;
+    }
     if (nUncurated) {
       md += `⚠️ **${nUncurated} English page(s) are not curated**, so they are invisible to `;
       md += `every count above — untranslated, and not reported as missing. See below.\n`;
@@ -319,8 +438,8 @@ function renderMarkdown(r) {
   // It was already rendered — as the LAST section, under a details list that can
   // run to hundreds of rows — so it was technically visible and never seen. A
   // number in the first screenful is the whole fix.
-  md += `| | stale | missing | orphan | decurated | uncurated | high-severity |\n|---|---:|---:|---:|---:|---:|---:|\n`;
-  md += `| **total** | ${t.stale} | ${t.missing} | ${t.orphan} | ${t.decurated ?? 0} | ${nUncurated} | ${t.highSeverity} |\n\n`;
+  md += `| | stale | missing | orphan | decurated | override-drift | snapshot-missing | map-drift | unbaselined | uncurated | high-severity |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n`;
+  md += `| **total** | ${t.stale} | ${t.missing} | ${t.orphan} | ${t.decurated ?? 0} | ${t["override-drift"] ?? 0} | ${t["override-snapshot-missing"] ?? 0} | ${t["override-map-drift"] ?? 0} | ${t["override-unbaselined"] ?? 0} | ${nUncurated} | ${t.highSeverity} |\n\n`;
   if (nUncurated) {
     md += `> ⚠️ **${nUncurated} uncurated English page(s)** — untranslated in all ${t.locales} locales and `;
     md += `counted in none of the columns above, because a page that was never curated cannot be `;
@@ -333,13 +452,15 @@ function renderMarkdown(r) {
     }
     md += `\n`;
   }
-  md += `## Per-locale\n\n| locale | stale | missing | orphan | decurated |\n|---|---:|---:|---:|---:|\n`;
+  md += `## Per-locale\n\n| locale | stale | missing | orphan | decurated | override-drift | snapshot-missing | map-drift |\n|---|---:|---:|---:|---:|---:|---:|---:|\n`;
   for (const loc of Object.keys(r.perLocale).sort()) {
     const s = r.perLocale[loc];
-    if (s.stale || s.missing || s.orphan || s.decurated) md += `| ${loc} | ${s.stale} | ${s.missing} | ${s.orphan} | ${s.decurated ?? 0} |\n`;
+    if (s.stale || s.missing || s.orphan || s.decurated || s["override-drift"] || s["override-snapshot-missing"] || s["override-map-drift"]) {
+      md += `| ${loc} | ${s.stale} | ${s.missing} | ${s.orphan} | ${s.decurated ?? 0} | ${s["override-drift"]} | ${s["override-snapshot-missing"]} | ${s["override-map-drift"] ?? 0} |\n`;
+    }
   }
   md += `\n## Details\n\n`;
-  for (const status of ["stale", "orphan", "decurated", "missing"]) {
+  for (const status of ["stale", "override-drift", "override-snapshot-missing", "override-map-drift", "orphan", "decurated", "missing", "override-unbaselined"]) {
     const rows = r.findings.filter((f) => f.status === status);
     if (!rows.length) continue;
     md += `### ${status} (${rows.length})\n\n`;

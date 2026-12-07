@@ -4,148 +4,160 @@
 
 # Canopy
 
-> O Canopy entrou em operação na mainnet do Zcash no bloco 1.046.400 (18 de novembro de 2020 UTC).
+Canopy entrou em operação na mainnet de Zcash no bloco 1,046,400 (18 de novembro de 2020 UTC).
 
-O que você vai aprender: como o Zcash continuou financiando o próprio desenvolvimento depois do fim da recompensa dos fundadores, e como o Canopy estabeleceu a divisão de recursos sobre a qual as atualizações posteriores ainda se baseiam.
+> **Registro histórico.** Esta página descreve Canopy como era quando foi ativado em 18 de novembro de 2020. Atualizações posteriores da rede podem ter alterado essas regras. Para ver o estado atual, consulte [Atualizações da Rede](/start-here/network-upgrades).
 
-O Canopy é a quinta atualização da rede do Zcash, também chamada de Network Upgrade 4 (NU4). Ele é implantado pela [ZIP 251](https://zips.z.cash/zip-0251) e foi ativado no bloco 1.046.400 da mainnet em 18 de novembro de 2020 (UTC), no mesmo momento do primeiro halving da recompensa de bloco do Zcash. O Canopy foi principalmente uma atualização de governança e monetária. Ele encerrou a recompensa original dos fundadores e criou o novo Fundo de Desenvolvimento do Zcash, que paga a Electric Coin Company, a Zcash Foundation e beneficiários independentes de subsídios. A política por trás desse fundo resultou de um longo processo de governança da comunidade em 2019.
+Canopy é a quinta atualização de rede de Zcash, também chamada de Network Upgrade 4 (NU4). Ela foi implantada por [ZIP 251](https://zips.z.cash/zip-0251) e ativada no bloco 1,046,400 da mainnet em 18 de novembro de 2020 (UTC), no mesmo momento em que ocorreu a primeira redução pela metade da recompensa por bloco de Zcash. Canopy foi principalmente uma atualização de governança e monetária. Ela encerrou a recompensa original dos fundadores e iniciou o novo Fundo de Desenvolvimento de Zcash, que paga Electric Coin Company, Zcash Foundation e beneficiários independentes de subsídios. A política por trás desse fundo surgiu de um longo processo de governança comunitária em 2019.
 
-Por que isso importa. O Zcash financia o próprio desenvolvimento com as recompensas de bloco, porque não há nenhuma empresa por trás dele. A recompensa dos fundadores, que pagou pelos primeiros anos, estava programada para terminar no primeiro halving. O Canopy foi o substituto: ele direcionou uma parcela fixa de cada recompensa de bloco para um Fundo de Desenvolvimento e definiu quem a recebe. Esse modelo foi aprimorado por atualizações posteriores, até o [NU6.1](../zcash-tech/nu6-1).
+## Resumo
 
-![Antes do Canopy, a recompensa dos fundadores financiava o desenvolvimento e terminaria no primeiro halving. Depois do Canopy, o Development Fund recebe 20 por cento de cada recompensa de bloco e vai até o segundo halving, em 2024](/content-images/canopy-founders-to-devfund-010676e799.webp)
+| | |
+|---|---|
+| **Ativação** | Bloco 1,046,400 da mainnet, 18 de novembro de 2020 (UTC) |
+| **Também chamada de** | Network Upgrade 4 (NU4), a quinta atualização de rede de Zcash |
+| **Implantada por** | [ZIP 251](https://zips.z.cash/zip-0251) |
+| **Principal mudança** | Recompensa dos fundadores substituída pelo Fundo de Desenvolvimento |
+| **Parcela do fundo** | 20% de cada recompensa por bloco; os mineradores ficam com 80% |
+| **Divisão do fundo** | 35% Bootstrap (ECC), 25% Zcash Foundation, 40% para subsídios principais |
+| **Pool Sprout** | Nenhum novo valor pode ser adicionado a partir deste bloco. Desde NU7 (6 de novembro de 2026), ZEC que ainda estiver nele não pode ser gasto |
 
-## O fundo de desenvolvimento
+## Por que isso importa
 
-O Canopy encerrou a recompensa original dos fundadores e a substituiu pelo Fundo de Desenvolvimento do Zcash. A mudança ocorreu no mesmo bloco do primeiro halving do Zcash, quando a recompensa de bloco caiu de 6,25 ZEC para 3,125 ZEC. Assim, os mineradores viram sua recompensa ser cortada pela metade no mesmo dia em que uma nova fatia dessa recompensa menor começou a ir para o desenvolvimento.
+Zcash financia seu próprio desenvolvimento com as recompensas por bloco, pois não tem uma empresa por trás. A recompensa dos fundadores, que financiou seus primeiros anos, estava programada para terminar na primeira redução pela metade. Canopy foi a substituta: ela destinou uma parcela fixa de cada recompensa por bloco a um Fundo de Desenvolvimento e definiu quem o recebe. Esse modelo foi aprimorado por atualizações posteriores, até [NU6.1](/zcash-tech/nu6-1).
 
-O fundo foi programado para durar quatro anos, desde esse primeiro halving em novembro de 2020 até o segundo halving em 2024. A política acordada foi registrada como [ZIP 1014](https://zips.z.cash/zip-1014). O mecanismo de consenso que efetivamente movimenta o dinheiro é o mecanismo de fluxos de financiamento: a [ZIP 207](https://zips.z.cash/zip-0207) introduziu a forma geral de direcionar parte do subsídio de bloco a destinatários definidos, e a [ZIP 214](https://zips.z.cash/zip-0214) estabeleceu as regras específicas e os endereços dos destinatários do Fundo de Desenvolvimento.
+![Antes da Canopy, a recompensa dos fundadores financiava o desenvolvimento e estava programada para terminar no primeiro halving. Após a Canopy, o Fundo de Desenvolvimento recebe 20% de cada recompensa de bloco e segue até o segundo halving, em 2024.](/content-images/canopy-founders-to-devfund-010676e799.webp)
 
+## O Fundo de Desenvolvimento
+
+Canopy encerrou a recompensa original dos fundadores e a substituiu pelo Fundo de Desenvolvimento de Zcash. A mudança ocorreu no mesmo bloco da primeira redução pela metade de Zcash, quando a recompensa por bloco caiu de 6.25 ZEC para 3.125 ZEC. Assim, os mineradores viram sua recompensa ser reduzida pela metade no mesmo dia em que uma nova parcela dessa recompensa menor começou a ser destinada ao desenvolvimento.
+
+O fundo foi definido para durar quatro anos, desde essa primeira redução pela metade, em novembro de 2020, até a segunda redução pela metade, em 2024. A política acordada foi documentada como [ZIP 1014](https://zips.z.cash/zip-1014). O mecanismo de consenso que efetivamente transfere o dinheiro é o mecanismo de fluxo de financiamento: [ZIP 207](https://zips.z.cash/zip-0207) introduziu a forma geral de direcionar parte do subsídio por bloco a destinatários definidos, e [ZIP 214](https://zips.z.cash/zip-0214) estabeleceu as regras específicas e os endereços dos destinatários do Fundo de Desenvolvimento.
 ## Como o dinheiro é dividido
 
-O Fundo de Desenvolvimento fica com 20 por cento de cada recompensa de bloco. Os mineradores ficam com os outros 80 por cento. Esses 20 por cento são então divididos em três partes, conforme a ZIP 1014.
+O Fundo de Desenvolvimento recebe 20 por cento de cada recompensa por bloco. Os mineradores ficam com os outros 80 por cento. Esses 20 por cento são então divididos de três maneiras, seguindo ZIP 1014.
 
-1. 35 por cento para o Bootstrap Project, a organização controladora da Electric Coin Company.
-2. 25 por cento para a Zcash Foundation.
-3. 40 por cento para os Major Grants, que financiam trabalhos independentes e são administrados pela Zcash Foundation. Os Major Grants depois se tornaram a Zcash Community Grants (ZCG).
+1. 35 por cento para o Bootstrap Projeto, a organização-mãe do Electric Coin Company.
+2. 25 por cento para o Zcash Foundation.
+3. 40 por cento para o Major Grants, que financia trabalho independente e é administrado pelo Zcash Foundation. Mais tarde, o Major Grants tornou-se Zcash Community Grants (ZCG).
 
-Medidas em relação à recompensa de bloco inteira, e não apenas ao fundo, essas parcelas correspondem a 7 por cento para a Electric Coin Company, 5 por cento para a Zcash Foundation e 8 por cento para os Major Grants. As duas formas de descrever são os mesmos números.
+Considerando a recompensa total do bloco, em vez de apenas o fundo, essas parcelas correspondem a 7 por cento para o Electric Coin Company, 5 por cento para o Zcash Foundation e 8 por cento para o Major Grants. As duas maneiras de descrever isso representam os mesmos números.
 
-![O Development Fund corresponde a 20 por cento de cada recompensa de bloco, dividido em 35 por cento para a Bootstrap e a Electric Coin Company, 25 por cento para a Zcash Foundation e 40 por cento para Major Grants](/content-images/canopy-dev-fund-split-005bf6f2dd.webp)
+![O Fundo de Desenvolvimento corresponde a 20% de cada recompensa de bloco, divididos em 35% para a Bootstrap e a Electric Coin Company, 25% para a Zcash Foundation e 40% para os Major Grants](/content-images/canopy-dev-fund-split-005bf6f2dd.webp)
 
-## A mudança no pool Sprout
+## A mudança no Sprout pool
 
-O Canopy também começou a aposentar o pool blindado mais antigo. O Sprout foi o primeiro pool blindado do Zcash, e o Canopy começou a desativá-lo gradualmente por meio da [ZIP 211](https://zips.z.cash/zip-0211).
+Canopy também começou a descontinuar o pool blindado mais antigo. Sprout foi o primeiro pool blindado do Zcash, e Canopy começou a desativá-lo gradualmente por meio de [ZIP 211](https://zips.z.cash/zip-0211).
 
-A partir do momento em que o Canopy foi ativado, nenhum valor novo pode ser adicionado ao pool Sprout. Em termos técnicos, o campo vpub_old de toda JoinSplit deve ser zero. Os fundos que já estão no Sprout ainda podem ser sacados, então ninguém fica bloqueado, mas o pool só pode diminuir daqui em diante. Esse é um primeiro passo rumo à eventual descontinuação do pool legado Sprout em favor de pools blindados mais novos.
+A partir do momento em que Canopy foi ativado, nenhum valor novo pode ser adicionado ao pool Sprout. Em termos técnicos, o campo vpub_old de cada JoinSplit deve ser zero. Os fundos que já estão em Sprout ainda podem ser retirados, então ninguém fica sem acesso, mas o pool só pode diminuir daqui em diante. Este foi um primeiro passo para descontinuar o pool legado Sprout em favor de pools blindados mais novos. Mais tarde, NU7 tornou impossível gastar ZEC que ainda estava em Sprout; consulte [Sprout](/zcash-tech/sprout).
 
-![Antes do Canopy, valores podiam tanto entrar quanto sair do pool Sprout. Depois do Canopy, nenhum valor novo pode entrar, mas os saques continuam permitidos](/content-images/canopy-sprout-pool-f5166aa049.webp)
+![Antes do Canopy, o valor podia tanto entrar quanto sair do pool Sprout. Após o Canopy, nenhum novo valor pode entrar, mas os saques ainda são permitidos.](/content-images/canopy-sprout-pool-f5166aa049.webp)
 
 ## Os extras técnicos
 
-Junto com as mudanças no financiamento, o Canopy trouxe duas ZIPs técnicas menores. A [ZIP 212](https://zips.z.cash/zip-0212) mudou a forma como um destinatário deriva o segredo efêmero do Sapling, derivando-o a partir do texto simples da note. A [ZIP 215](https://zips.z.cash/zip-0215) estabeleceu regras explícitas para validar assinaturas Ed25519, para que todos os nós concordem exatamente sobre quais assinaturas são válidas.
+Junto com as mudanças no financiamento, Canopy trouxe duas alterações técnicas menores ZIPs. [ZIP 212](https://zips.z.cash/zip-0212) mudou a maneira como um destinatário deriva o segredo efêmero Sapling, derivando-o do texto simples da nota. [ZIP 215](https://zips.z.cash/zip-0215) estabeleceu regras explícitas para validar assinaturas Ed25519, para que todos os nós concordem exatamente sobre quais assinaturas são válidas.
 
-## TL;DR
+## Explicação central
 
-- O Canopy (NU4) foi ativado no bloco 1.046.400 da mainnet (18 de novembro de 2020 UTC), o mesmo bloco do primeiro halving do Zcash, que cortou a recompensa de bloco de 6,25 para 3,125 ZEC.
-- Ele aposentou a recompensa dos fundadores e criou o Fundo de Desenvolvimento do Zcash: 20% de cada recompensa de bloco por quatro anos, até o segundo halving em 2024 (política da ZIP 1014; mecanismo das ZIP 207/214).
-- Os 20% do fundo são divididos em 35% para a Bootstrap (Electric Coin Company), 25% para a Zcash Foundation e 40% para os Major Grants, depois conhecidos como Zcash Community Grants.
-- Ele fechou o pool Sprout para novos valores (ZIP 211): nenhum depósito novo pode entrar, mas os saques continuam funcionando.
-- Duas ZIPs técnicas vieram junto: a ZIP 212 (segredo efêmero do Sapling derivado do texto simples da note) e a ZIP 215 (regras explícitas de validação Ed25519).
+Zcash financia seu próprio desenvolvimento com recompensas por bloco porque nenhuma empresa o respalda. A recompensa dos fundadores cobriu os primeiros anos e estava programada para terminar no primeiro halving, então era preciso haver uma substituta antes desse prazo. Canopy foi essa substituta: ZIP 207 introduziu o mecanismo geral de fluxo de financiamento, que direciona parte do subsídio de bloco para endereços de destinatários definidos, e ZIP 214 estabeleceu as regras e os endereços específicos do Fundo de Desenvolvimento. Consideradas em relação à recompensa total, em vez de apenas ao fundo, as parcelas são 7% ECC, 5% Zcash Foundation e 8% para o Major Grants — os mesmos números descritos de duas maneiras.
 
-## Explicação principal
-
-O Zcash financia o próprio desenvolvimento com as recompensas de bloco porque não há nenhuma empresa por trás dele. A recompensa dos fundadores cobriu os primeiros anos e estava programada para terminar no primeiro halving, então era preciso ter um substituto antes desse prazo. O Canopy foi esse substituto: a ZIP 207 introduziu o mecanismo geral de fluxos de financiamento, que direciona parte do subsídio de bloco a endereços de destinatários definidos, e a ZIP 214 estabeleceu as regras e os endereços específicos do Fundo de Desenvolvimento. Medidas em relação à recompensa inteira, e não apenas ao fundo, as parcelas são 7% para a ECC, 5% para a Zcash Foundation e 8% para os Major Grants: os mesmos números descritos de duas formas.
-
-O Canopy também começou a aposentar o Sprout, o pool blindado mais antigo do Zcash: a partir da ativação, o campo vpub_old de toda JoinSplit deve ser zero, então o valor pode sair do Sprout, mas nunca voltar a entrar.
-
+Canopy também começou a descontinuar Sprout, o pool blindado mais antigo do Zcash: a partir da ativação, o campo vpub_old de cada JoinSplit deve ser zero, então o valor pode sair de Sprout, mas nunca voltar a entrar.
 ## Analogia visual
 
-O Canopy é o momento em que termina a fase de salário dos fundadores de uma startup e uma constituição assume o controle: a partir daquele bloco, 20 centavos de cada dólar que a rede emite são reservados para manutenção e divididos na proporção 35/25/40 entre três departamentos. Ao mesmo tempo, o armazém legado (Sprout) é lacrado para novos armazenamentos: qualquer pessoa ainda pode retirar suas mercadorias, mas nada novo entra.
+Canopy é o momento em que termina a fase de salários dos fundadores de uma startup e uma constituição assume o controle: a partir desse bloco, 20 centavos de cada dólar emitido pela rede são destinados à manutenção e distribuídos em proporções de 35/25/40 entre três departamentos. Ao mesmo tempo, o antigo armazém (Sprout) é fechado para novos depósitos — qualquer pessoa ainda pode retirar seus bens, mas nada novo pode entrar.
 
 ## Aprofundamento
 
-O fluxo de financiamento é garantido pelo consenso, não pela confiança: os nós rejeitam blocos cuja coinbase não paga aos destinatários definidos as parcelas definidas. O Canopy foi propositalmente ativado no bloco do halving, de modo que os mineradores viram a recompensa ser cortada pela metade no mesmo momento em que uma nova fatia dessa recompensa menor começou a ir para o desenvolvimento. A ZIP 212 mudou a forma como o segredo efêmero do Sapling é derivado (a partir do texto simples da note), e a ZIP 215 estabeleceu regras explícitas de aceitação Ed25519 para que todos os nós validem as assinaturas de forma idêntica: pequenas mudanças que eliminaram classes inteiras de ambiguidade de consenso.
+O fluxo de financiamento é imposto pelo consenso, não pela confiança: os nós rejeitam blocos cuja coinbase não pague aos destinatários definidos as respectivas parcelas definidas. Canopy foi deliberadamente ativado no bloco do halving, então os mineradores viram a recompensa ser reduzida pela metade no mesmo momento em que uma nova parcela dessa recompensa menor começou a ser destinada ao desenvolvimento. ZIP 212 alterou a forma como o segredo efêmero de Sapling é derivado (a partir do texto simples da nota), e ZIP 215 documentou regras explícitas de aceitação de Ed25519 para que todos os nós validem as assinaturas da mesma forma — pequenas mudanças que eliminaram classes inteiras de ambiguidades de consenso.
 
 ## Erros comuns
 
-- **Pensar que o Canopy é o próprio halving.** Eles compartilharam o mesmo bloco de ativação, mas são mudanças separadas: a ZIP 251 (Canopy) versus o cronograma de emissão.
-- **Entender os 20% como tirados da nova parcela dos mineradores.** Os mineradores ficaram com 80%; o fundo fica com 20% da recompensa de bloco.
-- **Supor que os fundos no Sprout foram congelados ou destruídos.** Os saques continuam possíveis; apenas os novos depósitos foram interrompidos.
-- **Tratar "35/25/40 do fundo" e "7/5/8 da recompensa" como divisões diferentes.** São os mesmos números medidos em relação a bases diferentes.
-- **Chamar o Canopy de atualização criptográfica.** Ele foi principalmente uma questão de governança e política monetária; as ZIPs técnicas foram ajustes menores.
+- **Achar que Canopy é o próprio halving.** Eles compartilharam um bloco de ativação, mas são mudanças distintas: ZIP 251 (Canopy) versus o cronograma de emissão.
+- **Interpretar os 20% como uma parcela retirada da nova parte dos mineradores.** Os mineradores ficaram com 80%; o fundo recebe 20% da recompensa do bloco.
+- **Supor que os fundos de Sprout foram congelados ou destruídos.** Os saques continuam possíveis — apenas os novos depósitos foram interrompidos.
+- **Tratar “35/25/40 do fundo” e “7/5/8 da recompensa” como divisões diferentes.** São os mesmos números, medidos em relação a bases diferentes.
+- **Chamar Canopy de atualização de criptografia.** Foi principalmente uma mudança de governança e política monetária; as ZIPs técnicas foram ajustes menores.
 
 
 ## Glossário
 
 | Termo | Significado em linguagem simples |
 |---|---|
-| Founders reward | O modelo de financiamento original que pagou pelo desenvolvimento inicial do Zcash, programado para terminar no primeiro halving |
-| Development Fund | A parcela de 20 por cento de cada recompensa de bloco que o Canopy direcionou para o desenvolvimento, válida até o segundo halving |
-| Block reward (subsidy) | Os novos ZEC criados e pagos à medida que cada bloco é minerado |
-| Halving | O evento programado em que a recompensa de bloco é cortada pela metade |
-| Funding stream | O mecanismo de consenso (ZIP 207) que direciona parte do subsídio de bloco a endereços de destinatários definidos |
-| Sprout pool | O pool blindado original do Zcash, que deixou de aceitar novos valores com o Canopy |
-
+| Recompensa dos fundadores | O modelo de financiamento original que pagava pelo desenvolvimento inicial de Zcash, com término previsto no primeiro halving |
+| Fundo de Desenvolvimento | A parcela de 20 por cento de cada recompensa de bloco que Canopy destinou ao desenvolvimento, vigente até o segundo halving |
+| Recompensa do bloco (subsídio) | Os novos ZEC criados e pagos a cada bloco minerado |
+| Halving | O evento programado em que a recompensa do bloco é reduzida pela metade |
+| Fluxo de financiamento | O mecanismo de consenso (ZIP 207) que direciona parte do subsídio do bloco para endereços de destinatários definidos |
+| Pool de Sprout | O pool blindado original de Zcash, no qual Canopy deixou de aceitar novos valores |
 ## Perguntas frequentes
 
-O Canopy muda meus ZEC ou minha privacidade? Não. O Canopy trata de como o desenvolvimento é financiado, além de algumas regras técnicas. Seus saldos e suas transações blindadas não são afetados.
+<FaqItem q="Does Canopy change my ZEC or my privacy?">
 
-O Canopy cortou a recompensa de bloco? O Canopy foi ativado no mesmo bloco do primeiro halving do Zcash, que cortou a recompensa de 6,25 ZEC para 3,125 ZEC. O halving faz parte da política monetária do Zcash. O papel do Canopy foi decidir como uma parcela dessa recompensa menor seria usada.
+Não. Canopy trata de como o desenvolvimento é financiado, além de algumas regras técnicas. Seus saldos e suas transações protegidas não são afetados.
 
-Para que serve o Fundo de Desenvolvimento? Ele financia as pessoas que constroem o Zcash. O dinheiro vai para a Electric Coin Company (por meio do Bootstrap Project), para a Zcash Foundation e para os Major Grants, que apoiam trabalhos independentes.
+</FaqItem>
 
-Ainda posso usar fundos no pool Sprout? Sim. Você ainda pode sacar os fundos que já estão no Sprout. Você só não pode adicionar novos valores a ele depois do Canopy.
+<FaqItem q="Did Canopy cut the block reward?">
 
-O Fundo de Desenvolvimento é permanente? Não. Ele foi programado para durar quatro anos, do primeiro halving em novembro de 2020 até o segundo halving em 2024, dando à comunidade tempo para ver como ele funciona antes de revisá-lo.
+Canopy foi ativado no mesmo bloco do primeiro halving de Zcash, que reduziu a recompensa de 6.25 ZEC para 3.125 ZEC. O halving faz parte da política monetária de Zcash. A função de Canopy era decidir como uma parte dessa recompensa menor seria usada.
 
-Qual é a relação do Canopy com o NU6 e o NU6.1? O Canopy estabeleceu a divisão do financiamento em três partes e o mecanismo de fluxos de financiamento. Atualizações posteriores, incluindo o NU6 e o NU6.1, revisaram e reformularam o Fundo de Desenvolvimento construído sobre essa base.
+</FaqItem>
 
-## Teste seu entendimento
+<FaqItem q="What is the Development Fund for?">
 
-O Canopy foi ativado exatamente no mesmo bloco do primeiro halving do Zcash. Por que esse momento foi escolhido, e o que teria acontecido com o financiamento do desenvolvimento sem o Canopy?
+Ele financia as pessoas que desenvolvem Zcash. O dinheiro vai para Electric Coin Company (por meio do Bootstrap Projeto), para Zcash Foundation e para Major Grants, que apoia trabalhos independentes.
 
-<details>
-<summary>Resposta</summary>
+</FaqItem>
 
-A recompensa original dos fundadores estava programada para terminar no primeiro halving. Sem o Canopy, toda a recompensa de bloco, menor depois do halving, teria ido para os mineradores, sem deixar nenhum financiamento do desenvolvimento no nível do protocolo. O Canopy substituiu a recompensa dos fundadores pelo Fundo de Desenvolvimento exatamente nesse bloco, para que o financiamento continuasse sem interrupção.
-</details>
+<FaqItem q="Can I still use funds in the Sprout pool?">
 
-### Recursos
+Não mais. Depois de Canopy, ainda era possível retirar fundos que já estavam em Sprout, mas não adicionar novos valores. NU7 foi ativado em November 6, 2026 e rejeita transações da versão 4, o único formato que pode gastar Sprout, então o que restou em ZEC agora não pode ser gasto. Consulte [Sprout](/zcash-tech/sprout).
 
-[ZIP 251: Implantação da atualização da rede Canopy](https://zips.z.cash/zip-0251)
+</FaqItem>
 
-[ZIP 1014: Criação de um fundo de desenvolvimento para a ECC, a ZF e os Major Grants](https://zips.z.cash/zip-1014)
+<FaqItem q="Is the Development Fund permanent?">
 
-[ZIP 207: Fluxos de financiamento](https://zips.z.cash/zip-0207)
+Não. Ele foi definido para durar quatro anos, do primeiro halving em November 2020 até o segundo halving em 2024, dando à comunidade tempo para ver como funciona antes de reconsiderá-lo.
 
-[ZIP 214: Regras de consenso para um fundo de desenvolvimento do Zcash](https://zips.z.cash/zip-0214)
+</FaqItem>
 
-[ZIP 211: Desativação da adição de novos valores ao pool de valor da chain Sprout](https://zips.z.cash/zip-0211)
+<FaqItem q="How does Canopy relate to NU6 and NU6.1?">
 
-[Atualização da rede Canopy](https://z.cash/upgrade/canopy/)
+Canopy estabeleceu a divisão do financiamento em três partes e a estrutura dos fluxos de financiamento. Atualizações posteriores, incluindo NU6 e NU6.1, reexaminaram e remodelaram o Fundo de Desenvolvimento construído sobre essa base.
 
-### Veja também
+</FaqItem>
 
-[Atualizações da rede do Zcash](../start-here/network-upgrades)
+## Teste seus conhecimentos
 
-[Fundo de desenvolvimento](../start-here/development-fund)
+**Canopy foi ativado exatamente no mesmo bloco do primeiro halving de Zcash. Por que esse momento foi escolhido e o que teria acontecido com o financiamento do desenvolvimento sem Canopy?**
 
-[Política monetária do Zcash](../start-here/zcash-monetary-policy)
+A recompensa original dos fundadores estava programada para terminar no primeiro halving. Sem Canopy, toda a recompensa menor por bloco após o halving teria ido para os mineradores, sem deixar financiamento para o desenvolvimento em nível de protocolo. Canopy substituiu a recompensa dos fundadores pelo Fundo de Desenvolvimento exatamente nesse bloco, garantindo a continuidade do financiamento, sem interrupção.
 
-[Pools blindados](../using-zcash/shielded-pools)
+## Recursos
 
-[NU6.1](../zcash-tech/nu6-1)
+- [ZIP 251: Implantação da Atualização da Rede Canopy](https://zips.z.cash/zip-0251)
+- [ZIP 1014: Estabelecimento de um fundo de desenvolvimento para ECC, ZF e grandes subsídios](https://zips.z.cash/zip-1014)
+- [ZIP 207: Fluxos de financiamento](https://zips.z.cash/zip-0207)
+- [ZIP 214: Regras de consenso para um Fundo de Desenvolvimento do Zcash](https://zips.z.cash/zip-0214)
+- [ZIP 211: Desativando a Adição de Novo Valor ao Pool de Valor da Cadeia Sprout](https://zips.z.cash/zip-0211)
+- [Atualização da Rede Canopy](https://z.cash/upgrade/canopy/)
 
-[Governança do Zcash](../zcash-community/zcash-governance)
+## Veja também
 
----
+- [Atualizações da rede Zcash](/start-here/network-upgrades)
+- [Fundo de Desenvolvimento](/start-here/development-fund)
+- [Política Monetária do Zcash](/start-here/zcash-monetary-policy)
+- [Pools protegidos](/using-zcash/shielded-pools)
+- [NU6.1](/zcash-tech/nu6-1)
+- [Governança do Zcash](/zcash-community/zcash-governance)
 
 ## Páginas relacionadas
 
-- [Sprout](./Sprout.md): o pool que o Canopy fechou para novos depósitos
-- [Heartwood](./Heartwood.md): a atualização anterior da série
-- [NU5](./NU5.md): a próxima atualização, que lançou o Orchard
-- [NU6.1](./NU6_1.md): o aprimoramento mais recente do financiamento do desenvolvimento
+- [Sprout](./Sprout.md) — o pool Canopy foi fechado para novos depósitos
+- [Heartwood](./Heartwood.md) — a atualização anterior da série
+- [NU5](./NU5.md) — a próxima atualização, que lançou Orchard
+- [NU6.1](./NU6_1.md) — o refinamento mais recente do financiamento do desenvolvimento
 
+---
 
-Série: [Índice das atualizações da rede](../start-here/network-upgrades) · Anterior: [Heartwood](../zcash-tech/heartwood) · Próxima: [NU5](../zcash-tech/nu5)
+Série: [Índice de atualizações da rede](/start-here/network-upgrades) · Anterior: [Heartwood](/zcash-tech/heartwood) · Próxima: [NU5](/zcash-tech/nu5)

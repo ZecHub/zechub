@@ -1,140 +1,76 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Journalist icon"/>  Gestiona una tesorería comunitaria privada [Private Community Treasury] con Zcash
+# Gestiona una tesorería comunitaria privada con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Intermedio - 7 min
-</span>
+<span>Intermedio - 7 min</span>
 
-## En resumen
+Mantén y gasta fondos compartidos sin publicar tu saldo, tu historial de gastos ni quiénes forman parte del equipo. Esta guía está dirigida a DAO, programas de subvenciones, equipos de código abierto y otros grupos que gestionan dinero en conjunto.
 
-- Usa direcciones blindadas [shielded] para mantener fondos compartidos
-- Limita la visibilidad de los saldos y las transacciones [transactions]
-- Separa las funciones operativas de la identidad pública
-- Usa memos para la rendición de cuentas interna
+## Por qué una tesorería pública es un riesgo
 
-<br/>
+En una cadena de bloques transparente, cualquiera puede consultar el saldo de una tesorería, cada pago que realiza y, a menudo, quiénes están detrás. Esto expone los fondos a posibles ataques, presiona decisiones que deberían tomarse internamente y revela tu estrategia a cualquiera que esté observando.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> ¿Para quién es esto?
+Una tesorería blindada mantiene privados el saldo, los pagos y las contrapartes, mientras que los miembros pueden exigir responsabilidades al grupo mediante registros que ustedes decidan compartir.
 
-- DAOs y comunidades
-- Programas de subvenciones [grant programs]
-- Equipos de código abierto
-- Colectivos cripto
-  
+## Lo que necesitas
 
-<br/>
+- Una billetera compatible con Zcash blindado, idealmente una con firma de umbral o multifirma para que ninguna persona controle los fondos por sí sola. Consulta [directorio de carteras](/wallets).
+- Reglas internas claras sobre quién puede solicitar, aprobar y enviar pagos.
+- Un lugar compartido para los registros de la tesorería, como una hoja de cálculo que mantenga el grupo.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> El problema
+## Cómo configurarla
 
-Los fondos comunitarios en blockchains públicas exponen:
-- El saldo total de la tesorería
-- El historial de gastos
-- Las identidades de los contribuyentes
+### Paso 1: Decide quién controla los fondos
 
-Esto crea riesgos:
-- Ataques dirigidos a los fondos
-- Conflictos internos debido a la presión por la transparencia [transparency]
-- Pérdida de privacidad estratégica [strategic privacy]
+Que una sola persona tenga la única clave constituye un punto único de fallo, tanto por pérdida como por presiones. Para fondos compartidos, es preferible una billetera que permita que varias personas aprueben un pago, como las billeteras con FROST soporte multifirma. Si empiezan con una sola persona a cargo de la tesorería, déjenlo por escrito y planifiquen pasar a un control compartido.
 
-<br/>
+### Paso 2: Crea la dirección de la tesorería
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> ¿Por qué Zcash?
+Crea una billetera dedicada y genera una dirección unificada con un receptor blindado. Guarda la frase de recuperación fuera de línea y asegúrate de que al menos dos miembros de confianza sepan dónde está.
 
-Zcash permite a las comunidades:
-- Mantener fondos de forma privada
-- Ejecutar transacciones sin exponer detalles
-- Mantener la rendición de cuentas interna sin exposición pública
-
-<br/>
-
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Lo que necesitas
-
-- Una billetera [wallet] Zcash (o varias billeteras para separar funciones)
-- Procesos internos claros para gestionar fondos
-- Opcional: documentación compartida para el seguimiento
-
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guía paso a paso
-
-### Paso 1: Crea una dirección de tesorería blindada
-
-- Genera una **z-address** para la tesorería
-- Esta se convierte en la cuenta principal para mantener fondos
-
-
-### Paso 2: Define las funciones
+### Paso 3: Define los roles
 
 Separa las responsabilidades:
-- Tesorero (controla los fondos)
-- Contribuyentes (solicitan gastos)
-- Revisores (aprueban internamente)
 
-Evita vincular estas funciones con identidades públicas.
+- **Tesorero:** controla los fondos y envía los pagos aprobados
+- **Colaboradores:** solicitan gastos
+- **Revisores:** aprueban las solicitudes dentro del grupo
 
+Asocia estos roles con seudónimos o nombres internos, no con identidades públicas.
 
+### Paso 4: Recibe fondos de forma privada
 
-### Paso 3: Recibe fondos de forma privada
+Publica la dirección blindada y pide a los colaboradores que envíen fondos desde billeteras blindadas. Si un colaborador envía fondos desde una dirección transparente, expone su parte del pago.
 
-- Acepta contribuciones mediante la dirección blindada
-- Anima a los contribuyentes a enviar desde billeteras blindadas
+### Paso 5: Registra internamente cada movimiento
 
+Usa memos junto con un registro fuera de la cadena. Un memo como «Subvención #12 - Pago al desarrollador» vincula cada pago con una decisión. Cada mes, concilia la billetera con tu registro.
 
+### Paso 6: Paga de forma privada
 
-### Paso 4: Registra las transacciones internamente
+Una vez aprobado el pago, envíalo desde el saldo blindado a la dirección blindada del destinatario. No anuncies los montos ni los destinatarios en canales públicos.
 
-Usa:
-- Memos de la billetera
-- Registros off-chain (p. ej., documentos compartidos)
+### Paso 7: Informa a los miembros sin revelar la tesorería
 
-Memo de ejemplo: 
- - Subvención n.º 12 - Pago al desarrollador [Developer Payment]
+Comparte resúmenes periódicos de ingresos y gastos. Si los miembros o auditores necesitan verificar las cifras, dales una [clave de visualización](/zcash-tech/viewing-keys), que muestra la actividad, pero no permite gastar los fondos.
 
+## Errores comunes que debes evitar
 
+- **Usar una dirección transparente para la tesorería.** El saldo y el historial se hacen públicos.
+- **Publicar el saldo o la dirección junto al nombre de un miembro del equipo.** Vincula la tesorería con personas concretas.
+- **Dar la única clave a una persona.** Una pérdida, una presión o una disputa pueden congelar los fondos.
+- **Omitir el registro interno.** Privado no significa que no se lleve un seguimiento.
 
-### Paso 5: Ejecuta pagos de forma privada
+## Relacionado
 
-- Envía fondos mediante transacciones blindadas (z → z)
-- Evita exponer públicamente las identidades de los destinatarios
+- [Quién puede ver tu pago de Zcash](/start-here/who-can-see-your-zcash-payment)
+- [Enviar dinero sin vincular la identidad](/zcash-use-cases/send-money-without-linking-identity)
+- [Llevar registros con ZEC protegido](/zcash-use-cases/keeping-records-with-shielded-zec)
 
-<br/>
+## Progreso
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errores comunes que debes evitar
-
-- Usar direcciones transparentes [transparent] para la tesorería  
-- Publicar los saldos de las billeteras  
-- No registrar las transacciones internamente  
-- Vincular la dirección de la tesorería con personas identificables  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Tu comunidad puede:
-- Gestionar fondos de forma segura
-- Proteger a contribuyentes y destinatarios
-- Operar sin exponer la estrategia financiera
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Relacionado
-
-- [Quién puede ver tu pago Zcash](/start-here/who-can-see-your-zcash-payment)
-- [Envía dinero sin vincular tu identidad](/zcash-use-cases/send-money-without-linking-identity)
- 
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progreso
-
-**Paso 5 de 6**
+**Paso 5 de 8**
 
 Entiendes cómo gestionar fondos compartidos de forma privada.
 
- <br/>
-
 ## Siguiente paso
 
-- [Configuración de privacidad para periodistas](/zcash-use-cases/journalist-privacy-setup)
+- [Aceptar donaciones privadas como organización sin fines de lucro de EE. UU.](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)

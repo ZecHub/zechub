@@ -1,56 +1,58 @@
-[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
+[![Editar página](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
 # Mensageiros seguros
 
-## Criptografia de ponta a ponta
+Um mensageiro seguro mantém o conteúdo de uma conversa legível apenas para as pessoas que participam dela. Esta página explica o que a criptografia de ponta a ponta (E2EE) oferece, quais são seus limites e quatro maneiras de trocar mensagens com privacidade, incluindo o envio de mensagens criptografadas com o próprio Zcash.
 
-No contexto dos mensageiros seguros, a criptografia de ponta a ponta é um método de segurança que mantém uma conversa protegida. Enquanto as mensagens viajam de um dispositivo para outro, ninguém, nem mesmo o aplicativo de comunicação de onde você está enviando a mensagem, nem terceiros, conseguirá ler as mensagens. Além disso, muitos provedores de serviços de mensagens inovadores e conhecidos, como Facebook, Whatsapp e Zoom, já estão aproveitando a tecnologia de criptografia de ponta a ponta. 
+## O que a criptografia de ponta a ponta faz
 
-## Por que a E2EE é necessária?
+Com E2EE, as mensagens são criptografadas no dispositivo do remetente e descriptografadas apenas no do destinatário. O provedor do aplicativo e qualquer pessoa que monitore a rede podem transmitir a mensagem, mas não podem lê-la.
 
-Para maiores benefícios, a tecnologia de criptografia de ponta a ponta tem um papel fundamental em situações em que a segurança de dados é necessária, incluindo, entre outros, os setores financeiro, de comunicação e de saúde. Ela permite que as organizações cumpram facilmente regulamentações de privacidade e segurança de dados, bem como leis.
+- **Privacidade.** Somente o destinatário pretendido pode ler o conteúdo, nem mesmo a empresa que opera o serviço.
+- **Segurança.** Os dados interceptados permanecem ilegíveis durante a transmissão e nos servidores do provedor, a menos que alguém tenha as chaves.
+- **Controle.** Você decide quem guarda suas mensagens, arquivos e chaves.
 
-**Privacidade de dados**: Com a criptografia de ponta a ponta, apenas o destinatário pretendido de uma mensagem ou dado pode acessá-lo e descriptografá-lo. Isso significa que nem mesmo o provedor do serviço de mensagens, como Facebook e WhatsApp, consegue ler o conteúdo. Esse nível profundo de privacidade de dados é importante para usuários e organizações que não querem que informações sensíveis sejam divulgadas, sejam elas transações financeiras, comunicações empresariais ou conversas privadas, protegendo-as contra acesso não autorizado.
+> **Conheça os limites.** A E2EE protege o conteúdo, não tudo o que o cerca. Dependendo do aplicativo, o provedor ainda pode ver quem conversa com quem, quando e de onde. Ela também não protege um telefone que já foi comprometido nem mensagens salvas em um backup desprotegido. Escolha um aplicativo pelo que ele oculta, não apenas pela palavra "criptografado".
 
-**Segurança de dados**: Esse alto nível de tecnologia permite proteger os dados contra possíveis vazamentos, mesmo enquanto estão em trânsito ou armazenados.
-À medida que os dados trafegam por servidores ou pela internet, ficam expostos a muitos fatores que os tornam vulneráveis à interceptação por acesso não autorizado, como hackers. Com a tecnologia de criptografia de ponta a ponta, os dados transmitidos podem ser interceptados, mas permanecem ilegíveis desde que quem os intercepta não tenha a chave de criptografia do remetente ou do destinatário. Isso pode reduzir o nível de vazamentos de dados, garantindo ao mesmo tempo que as comunicações de indivíduos e organizações sejam mantidas seguras.
+## Comparação das opções
 
-**Confiança e controle do usuário**: Com a criptografia de ponta a ponta, indivíduos e organizações podem se comunicar livremente, pois sabem que suas mensagens, arquivos e outras informações sensíveis estão protegidos contra acesso não autorizado. Da mesma forma, a tecnologia ajuda a proteger indivíduos e organizações contra o alcance e a vigilância governamentais.
+| Opção | Conta necessária | Para que serve | O que é importante saber |
+| --- | --- | --- | --- |
+| Memós criptografados do Zcash | Uma carteira Zcash | Notas privadas curtas enviadas com um pagamento protegido | 512 bytes por transação, pequena taxa, entrega leva pelo menos um bloco |
+| Signal | Número de telefone para se registrar | Conversas e chamadas privadas do dia a dia | Gratuito; nomes de usuário permitem evitar compartilhar seu número com os contatos |
+| Bison Relay | Nenhuma | Mensagens sem contas, com metadados mínimos | Cada mensagem enviada é paga individualmente pela Decred Lightning Network |
+| Session | Nenhuma (sem telefone ou e-mail) | Conversas com metadados mínimos e roteamento em cebola | Problemas de financiamento em 2026; veja a observação abaixo |
 
-### Alguns mensageiros seguros populares
+## Memós criptografados do Zcash
 
-**Memorandos criptografados do Zcash**
-
-Carteiras do Zcash que suportam memorandos blindados permitem que os usuários anexem mensagens criptografadas a pagamentos blindados. Cada saída blindada tem seu próprio campo de memorando de 512 bytes; não se trata de um limite único de 512 bytes para a transação inteira. Consulte [Memorandos](/using-zcash/memos) para ver o formato do texto e o suporte das carteiras. As taxas de transação são pagas em ZEC, e o [ZIP 317](https://zips.z.cash/zip-0317) define uma taxa convencional que depende da complexidade da transação. O custo em dólares americanos também varia com a cotação do ZEC, portanto uma taxa abaixo de 1 centavo de dólar não é garantida. Confira a cotação da taxa na carteira antes de enviar. A entrega da mensagem depende da propagação da transação, da política de confirmação e da sincronização da carteira do destinatário; não é um chat instantâneo.
-
-Experimente: https://z.cash/wallets 
+As carteiras desktop e móveis Zcash podem enviar uma mensagem criptografada junto com uma transação protegida. O memo pode ter até 512 bytes, e a taxa é inferior a um centavo de dólar. Devido à forma como as transações protegidas são detectadas e à frequência com que os blocos são produzidos, uma mensagem pode levar um minuto ou mais para chegar.
 
 ![Memorandos criptografados do Zcash](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-**Aplicativo Signal**
+Obtenha uma carteira em [z.cash/carteiras](https://z.cash/wallets).
 
-![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
+## Signal
 
-O mensageiro privado Signal é um aplicativo de mensagens seguro com privacidade de dados em seu nível máximo. O aplicativo Signal é gratuito e fácil de usar, e os usuários não precisam de nenhuma experiência prévia. O Signal tem uma tecnologia de criptografia de ponta a ponta que garante que sua comunicação seja totalmente privada. Quem deseja enviar mensagens privadas com segurança deve considerar usar o aplicativo Signal, pois ele reduzirá drasticamente tanto suas vulnerabilidades de cibersegurança quanto sua pegada de dados.
+O Signal é um mensageiro gratuito e fácil de usar, com criptografia de ponta a ponta. Não é preciso ter experiência prévia, e é uma boa opção padrão para a maioria das pessoas que querem conversas e chamadas privadas.
 
-Experimente: [https://signal.org/download/](https://signal.org/download/)
+![Aplicativo Signal](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-**BisonRelay**
+[Baixar o Signal](https://signal.org/download/)
+
+## Bison Relay
+
+O Bison Relay foi lançado em 2022 e não exige contas. Cada mensagem enviada e recebida é paga individualmente pela Decred Lightning Network. O objetivo é eliminar as contas, manter os metadados no mínimo e dificultar a censura.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-O aplicativo Bison Relay foi lançado em 2022. O Bison Relay não depende de os usuários terem contas, algo incrível! Nele, cada mensagem enviada e recebida é paga individualmente pela Decred Lightning Network. O único objetivo deste aplicativo é eliminar completamente a necessidade de contas, minimizando os metadados. Além disso, o Bison Relay acabou com a forma como a censura costuma ser implementada. 
+[Baixar Bison Relay](https://bisonrelay.org/download)
 
-Experimente: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**Aplicativo Session**
+O Session é um mensageiro criptografado de ponta a ponta desenvolvido para minimizar metadados sensíveis. Você cria uma conta sem número de telefone ou endereço de e-mail, e as mensagens trafegam por uma rede com roteamento em cebola, para que nenhum servidor central veja seu endereço IP junto com suas mensagens.
 
-![Session App](/content-images/logo-black-9e799f2b06.webp)
+![Aplicativo Session](/content-images/logo-black-9e799f2b06.webp)
 
-Se você ainda não conhece o aplicativo Session, não se preocupe! Aqui vai uma prévia: o Session é um dos mensageiros com criptografia de ponta a ponta que disputam espaço no mercado. O aplicativo foi criado para minimizar metadados sensíveis. O Session foi projetado para pessoas que querem privacidade absoluta e liberdade de qualquer forma de vigilância. No Session, os usuários podem criar uma conta sem número de telefone ou endereço de e-mail, o que significa que ela é completamente anônima. Os usuários podem enviar mensagens com segurança pela rede sem deixar rastros, então não há nada para vazar.
+> **Status.** Em abril de 2026, a Session Technology Foundation informou que seus funcionários remunerados haviam parado de trabalhar e que as doações cobririam apenas os serviços essenciais até 8 de julho de 2026, deixando a manutenção do aplicativo a cargo de voluntários ([É FOSS](https://itsfoss.com/news/session-call-for-donations/)). Em outubro de 2026, publicou a especificação do Protocolo v2, que adiciona sigilo futuro e criptografia pós-quântica, mas a v2 ainda não havia sido totalmente lançada ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Verifique o status atual do projeto antes de confiar nele.
 
-Experimente: [https://getsession.org](https://getsession.org)
-
-## Resumo
-
-A criptografia de ponta a ponta é importante porque promove uma proteção robusta da privacidade, reforça a segurança dos dados em sua essência e permite que os usuários tenham controle total sobre suas próprias informações enquanto elas trafegam por redes e dispositivos, respondendo assim a preocupações críticas da era digital.
+[Obter sessão](https://getsession.org)
