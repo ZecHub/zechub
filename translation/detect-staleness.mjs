@@ -78,8 +78,6 @@ const overrideMap = JSON.parse(
 function servedEnglishFor(page, entry) {
   const mapped = overrideMap[page];
   if (!mapped) return { kind: "raw" };
-  // Frontend provenance: which upstream revision the snapshot checkout is at,
-  // recorded in the JSON report for reproducibility.
   if (typeof mapped === "object" && mapped.identity) {
     // Identity = rewrite guard bails at MAP-CREATION time. If the frontend
     // later edits the rewrite so it fires, raw comparison would silently hide
@@ -354,6 +352,8 @@ const clean = byStatus.stale === 0 && byStatus.missing === 0 && byStatus.orphan 
   && (byStatus["override-drift"] ?? 0) === 0 && (byStatus["override-snapshot-missing"] ?? 0) === 0 && (byStatus["override-map-drift"] ?? 0) === 0;
 
 const coverageUnavailable = checkoutPresent && !snapshotsAvailable;
+// Frontend provenance: which upstream revision the snapshot checkout is at,
+// recorded in the JSON report for reproducibility.
 const frontendSha = (() => {
   try {
     return execFileSync("git", ["rev-parse", "HEAD"], { cwd: WIKI_FRONTEND, encoding: "utf8" }).trim();
@@ -393,7 +393,7 @@ else {
   for (const loc of locales) {
     const s = perLocale[loc];
     if (s.stale || s.missing || s.orphan || s.decurated || s["override-drift"] || s["override-snapshot-missing"] || s["override-map-drift"]) {
-      console.log(`  ${loc}: stale=${s.stale} missing=${s.missing} orphan=${s.orphan} decurated=${s.decurated} override-drift=${s["override-drift"]} override-snapshot-missing=${s["override-snapshot-missing"]}` + (s.highSeverity ? ` HIGH-SEVERITY=${s.highSeverity}` : ""));
+      console.log(`  ${loc}: stale=${s.stale} missing=${s.missing} orphan=${s.orphan} decurated=${s.decurated} override-drift=${s["override-drift"]} override-snapshot-missing=${s["override-snapshot-missing"]} map-drift=${s["override-map-drift"] ?? 0}` + (s.highSeverity ? ` HIGH-SEVERITY=${s.highSeverity}` : ""));
     }
   }
 }
@@ -438,8 +438,8 @@ function renderMarkdown(r) {
   // It was already rendered — as the LAST section, under a details list that can
   // run to hundreds of rows — so it was technically visible and never seen. A
   // number in the first screenful is the whole fix.
-  md += `| | stale | missing | orphan | decurated | override-drift | snapshot-missing | unbaselined | uncurated | high-severity |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n`;
-  md += `| **total** | ${t.stale} | ${t.missing} | ${t.orphan} | ${t.decurated ?? 0} | ${t["override-drift"] ?? 0} | ${t["override-snapshot-missing"] ?? 0} | ${t["override-unbaselined"] ?? 0} | ${nUncurated} | ${t.highSeverity} |\n\n`;
+  md += `| | stale | missing | orphan | decurated | override-drift | snapshot-missing | map-drift | unbaselined | uncurated | high-severity |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n`;
+  md += `| **total** | ${t.stale} | ${t.missing} | ${t.orphan} | ${t.decurated ?? 0} | ${t["override-drift"] ?? 0} | ${t["override-snapshot-missing"] ?? 0} | ${t["override-map-drift"] ?? 0} | ${t["override-unbaselined"] ?? 0} | ${nUncurated} | ${t.highSeverity} |\n\n`;
   if (nUncurated) {
     md += `> ⚠️ **${nUncurated} uncurated English page(s)** — untranslated in all ${t.locales} locales and `;
     md += `counted in none of the columns above, because a page that was never curated cannot be `;
@@ -452,11 +452,11 @@ function renderMarkdown(r) {
     }
     md += `\n`;
   }
-  md += `## Per-locale\n\n| locale | stale | missing | orphan | decurated | override-drift | snapshot-missing |\n|---|---:|---:|---:|---:|---:|---:|\n`;
+  md += `## Per-locale\n\n| locale | stale | missing | orphan | decurated | override-drift | snapshot-missing | map-drift |\n|---|---:|---:|---:|---:|---:|---:|---:|\n`;
   for (const loc of Object.keys(r.perLocale).sort()) {
     const s = r.perLocale[loc];
     if (s.stale || s.missing || s.orphan || s.decurated || s["override-drift"] || s["override-snapshot-missing"] || s["override-map-drift"]) {
-      md += `| ${loc} | ${s.stale} | ${s.missing} | ${s.orphan} | ${s.decurated ?? 0} | ${s["override-drift"]} | ${s["override-snapshot-missing"]} |\n`;
+      md += `| ${loc} | ${s.stale} | ${s.missing} | ${s.orphan} | ${s.decurated ?? 0} | ${s["override-drift"]} | ${s["override-snapshot-missing"]} | ${s["override-map-drift"] ?? 0} |\n`;
     }
   }
   md += `\n## Details\n\n`;
