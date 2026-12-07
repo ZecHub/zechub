@@ -1,98 +1,129 @@
-[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/2FA_Hardware_Devices.md)
+[![Modifica pagina](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/2FA_Hardware_Devices.md)
 
 # Dispositivi hardware 2FA
 
-La sicurezza dei dati e la privacy sono una preoccupazione fondamentale sia per i singoli che per le aziende. Gli attacchi informatici e le violazioni dei dati sono sempre più comuni, ed è essenziale adottare misure proattive per proteggere i dati sensibili e mantenere la tua privacy. Una di queste misure è l'uso di chiavi di sicurezza hardware, che forniscono un ulteriore livello di protezione per proteggere i tuoi dispositivi e i tuoi dati.
+La sicurezza dei dati e la privacy sono questioni fondamentali sia per le persone che per le aziende. Gli attacchi informatici e le violazioni dei dati sono sempre più frequenti ed è essenziale adottare misure proattive per proteggere i dati sensibili e tutelare la propria privacy. Una di queste misure consiste nell'utilizzare chiavi di sicurezza hardware, che forniscono un ulteriore livello di protezione per i dispositivi e i dati.
 
-## Che cosa sono le chiavi di sicurezza hardware?
+## Cos'è una chiave hardware
 
-Una chiave di sicurezza hardware è un dispositivo fisico usato per l'autenticazione a due fattori (2FA) per proteggere i tuoi account e dispositivi. Funziona insieme al tuo nome utente e alla tua password per garantire che solo gli utenti autorizzati possano accedere ai tuoi account e ai tuoi dati.
+Una chiave di sicurezza hardware è un dispositivo fisico utilizzato per l'autenticazione a due fattori (2FA), che protegge i tuoi account e dispositivi. Funziona insieme al nome utente e alla password per garantire che solo gli utenti autorizzati possano accedere ai tuoi account e dati.
 
-Queste chiavi sono progettate per funzionare insieme al tuo nome utente e alla tua password per garantire che solo gli utenti autorizzati possano accedere ai tuoi account e ai tuoi dati. Sono disponibili in diverse forme, come pen drive, schede NFC o dispositivi Bluetooth.
+Sono disponibili in varie forme, come chiavette USB, schede NFC o dispositivi Bluetooth.
 
 ![Esempio di chiave di sicurezza hardware](/content-images/1dff66a4-d8e6-483f-9a1e-065d3974d665-a4c6c73e00.webp)
 
-## Come funziona una chiave di sicurezza hardware
+## Come funziona
 
-Devi attivare il 2FA tramite chiavi di sicurezza hardware sul sito web o sulla piattaforma che supporta questa tecnologia, ad esempio gli exchange Binance e Coinbase.
+Devi attivare la 2FA tramite chiavi di sicurezza hardware sul sito web o sulla piattaforma che supporta questa tecnologia, ad esempio gli exchange Binance e Coinbase.
 
-Con chiavi di sicurezza hardware come la YubiKey, basta inserire la chiave hardware nella porta USB o Type-C del tuo desktop/laptop o smartphone, e la chiave completa la verifica per te.
+Con chiavi di sicurezza hardware come YubiKey, basta inserire la chiave hardware nella porta USB o Type-C del computer desktop/portatile o dello smartphone: la chiave completerà la verifica per te.
 
-## Quali sono i vantaggi dell'uso di una chiave di sicurezza hardware?
+## Perché usarne una
 
-Quando viene usata con FIDO U2F oppure FIDO2/WebAuthn, una chiave di sicurezza hardware esegue l'autenticazione firmando una nuova sfida, invece di generare un codice da digitare. Il servizio conserva una chiave pubblica, mentre la chiave privata rimane sull'autenticatore. Le credenziali sono limitate al servizio, e il browser verifica l'identità della relying party per resistere al phishing. Questi vantaggi descrivono l'autenticazione FIDO, non tutti i metodi che una chiave multi-protocollo può supportare. Verifica che il tuo servizio, browser, dispositivo e tipo di connessione supportino il metodo che intendi usare. Consulta [l'introduzione WebAuthn di Yubico](https://developers.yubico.com/WebAuthn/) e [la guida per sviluppatori FIDO2/WebAuthn](https://developers.yubico.com/WebAuthn/WebAuthn_Developer_Guide/).
+Se utilizzata con FIDO U2F o FIDO2/WebAuthn, una chiave di sicurezza hardware autentica firmando una nuova challenge, anziché generare un codice da digitare. Il servizio conserva una chiave pubblica, mentre la chiave privata rimane sull'autenticatore. Le credenziali sono circoscritte al servizio e il browser verifica l'identità della parte richiedente per contrastare il phishing. Questi vantaggi descrivono l'autenticazione FIDO, non tutti i metodi supportati da una chiave multi-protocollo. Verifica che il servizio, il browser, il dispositivo e il tipo di connessione supportino il metodo che intendi utilizzare. Vedi [Introduzione di Yubico a WebAuthn](https://developers.yubico.com/WebAuthn/) e [Guida per sviluppatori FIDO2/WebAuthn](https://developers.yubico.com/WebAuthn/WebAuthn_Developer_Guide/).
 
-## Le chiavi di sicurezza hardware sono compatibili con tutti i dispositivi e sistemi operativi?
+## Prima dell'acquisto
 
-No, le chiavi di sicurezza hardware esistono in molti formati e potrebbero non essere compatibili con tutti i dispositivi e sistemi operativi. Prima di acquistare una chiave, assicurati che sia compatibile con il tuo dispositivo e sistema operativo.
+### Compatibilità
 
-![Fattori di forma delle chiavi di sicurezza hardware](/content-images/a830c435-ad20-4183-b381-475afe1089b3-5537cd7388.webp)
+No, le chiavi di sicurezza hardware sono disponibili in molti formati e potrebbero non essere compatibili con tutti i dispositivi e sistemi operativi. Prima di acquistare una chiave, assicurati che sia compatibile con il tuo dispositivo e sistema operativo.
 
-## Si può usare una chiave di sicurezza hardware con più account?
+![Formati delle chiavi di sicurezza hardware](/content-images/a830c435-ad20-4183-b381-475afe1089b3-5537cd7388.webp)
 
-Sì, una singola chiave di sicurezza hardware può essere usata per proteggere più account su diversi siti web e servizi.
+### Una chiave, molti account
 
-## Cosa succede se perdo la mia chiave di sicurezza hardware?
+Sì, una singola chiave di sicurezza hardware può essere utilizzata per proteggere più account su diversi siti web e servizi.
 
-Se perdi la chiave di sicurezza hardware, rischi di trovarti con gli account bloccati. Si consiglia di avere una chiave di backup o un metodo di autenticazione alternativo per evitare questa situazione.
+### Se perdi la chiave
 
-## Esempi di hardware 2FA
+Se perdi la chiave di sicurezza hardware, rischi di non poter più accedere ai tuoi account. È consigliabile avere una chiave di riserva o un metodo di autenticazione alternativo per evitare questa situazione.
 
-Ecco alcuni esempi di hardware 2FA disponibili sul mercato.
+## Confronto tra tre chiavi
 
-**Yubico YubiKey 5 NFC**
+Ecco alcuni esempi di dispositivi hardware 2FA disponibili sul mercato.
+
+| Chiave | Connessione | Standard | Da sapere |
+| --- | --- | --- | --- |
+| Yubico YubiKey 5 NFC | USB-A (USB-C con adattatore) o NFC | FIDO U2F e molti servizi | Compatta, resistente e impermeabile |
+| Thetis Fido U2F | USB, design pieghevole | Solo FIDO U2F | Miglior rapporto qualità-prezzo; niente Bluetooth, UAF o OTP |
+| CryptoTrust OnlyKey | USB con tastierino integrato | FIDO2 U2F, Yubico OTP, TOTP | Memorizza 24 account OTP, password e nomi utente; l'interfaccia è poco pratica |
+
+### Yubico YubiKey 5 NFC
 
 ![Yubico YubiKey 5 NFC](/content-images/bf1ac95e-7277-4559-b5ef-63117b66971b-3aa542aba7.webp)
 
-Prodotta da Yubico, co-sviluppatrice dello standard di autenticazione aperto FIDO U2F usato da molte chiavi di sicurezza, la YubiKey 5 NFC è una scelta affidabile per proteggere i tuoi dispositivi. Come suggerisce il nome, funziona tramite USB A (o USB C con un adattatore) o NFC.  
-Offre una compatibilità immediata con molti servizi, tra cui Google Chrome, Facebook, Dropbox, LastPass, 1Password e altri. La YubiKey 5 è compatta, resistente e leggera - ed è persino impermeabile.  
-Puoi configurare la YubiKey come secondo fattore U2F senza problemi seguendo le istruzioni del servizio e inserendo la chiave nello slot USB quando richiesto. Toccando o premendo il cerchio dorato sulla chiave la registri, così al prossimo accesso ti basterà inserire la password, inserire la chiave e toccarla.
+Prodotta da Yubico, co-sviluppatrice dello standard di autenticazione aperto FIDO U2F utilizzato da molte chiavi di sicurezza, la YubiKey 5 NFC è una scelta sicura per proteggere i tuoi dispositivi. Come suggerisce il nome, funziona tramite USB A (o USB C con un adattatore) oppure NFC.
 
-**Thetis Fido U2F Security Key**
+È compatibile fin da subito con molti servizi, tra cui Google Chrome, Facebook, Dropbox, LastPass, 1Password e altri. La YubiKey 5 è compatta, resistente e leggera; è anche impermeabile.
 
-![Chiave di sicurezza Thetis Fido U2F](/content-images/b83e42e5-bba6-4175-ad6c-d64972ef54ef-a2ef17a10d.webp)
+Puoi configurare la YubiKey come secondo fattore U2F senza problemi, seguendo le istruzioni del servizio e inserendo la chiave nella porta USB quando richiesto. Toccare o premere il cerchio dorato sulla chiave la registrerà: la volta successiva che accederai, inserisci la password, collega la chiave e toccala.
 
-Se cerchi il miglior rapporto qualità-prezzo in una chiave di sicurezza, questo modello di Thetis dovrebbe essere nella tua lista. Non ha il Bluetooth a bordo (disponibile su un modello più costoso) e supporta solo lo standard FIDO U2F, quindi non c'è compatibilità con UAF o OTP. Tuttavia, garantirà un accesso sicuro ai siti web se usi Chrome o Opera come browser su Windows, macOS o Linux.  
-Comodamente, questa chiave di sicurezza economica presenta un design pieghevole compatto con una custodia in alluminio girevole che evita che il connettore sia esposto a potenziali danni durante il trasporto. È disponibile in tre colori attraenti: nero, oro e argento.  
-La custodia in plastica sembra solida e relativamente durevole, ma è meglio evitare di metterla nella borsa con oggetti pesanti. Il foro sulla chiave non è abbastanza grande, quindi avrai opzioni limitate per attaccare portachiavi o laccetti.
+### Chiave di sicurezza Thetis Fido U2F
 
-**CryptoTrust OnlyKey**
+![Thetis Fido U2F, chiave di sicurezza](/content-images/b83e42e5-bba6-4175-ad6c-d64972ef54ef-a2ef17a10d.webp)
+
+Se cerchi una chiave di sicurezza conveniente, questo modello Thetis dovrebbe essere tra le tue opzioni. Non ha Bluetooth integrato (disponibile su un modello più costoso) e supporta solo lo standard FIDO U2F, quindi non è compatibile con UAF o OTP. Tuttavia, permette di accedere in modo sicuro ai siti web se utilizzi Chrome o Opera come browser su Windows, macOS o Linux.
+
+Questa chiave di sicurezza economica ha un pratico design compatto e pieghevole, con un involucro in alluminio rotante che protegge il connettore da eventuali danni durante il trasporto. È disponibile in tre colori accattivanti: nero, oro e argento.
+
+L'involucro in plastica è solido e relativamente resistente, ma è meglio evitare di metterla nella borsa insieme a oggetti pesanti. Il foro sulla chiave è piccolo, quindi le possibilità di attaccarvi portachiavi o cordini sono limitate.
+
+### CryptoTrust OnlyKey
 
 ![CryptoTrust OnlyKey](/content-images/13be6ecc-227e-498c-8a36-6d52c023cd78-06e3e924dc.webp)
 
-Come suggerisce il nome, OnlyKey ha alcune funzionalità ingegnose che mancano ai concorrenti. Grazie a una tastiera integrata in grado di aggirare i keylogger che finiscono sui computer, può mantenere al sicuro gli account online se un computer o un sito web viene compromesso. Supporta più metodi di 2FA, tra cui FIDO 2 U2F, Yubico OTP e TOTP.  
-Anche se non è il miglior gestore di password per gli usi più comuni, OnlyKey può memorizzare 24 account OTP, 24 password e 24 nomi utente/URL su un'unica chiave. Questa funzionalità è piuttosto comoda se non hai voglia di memorizzare più password e vuoi che sia la chiave a occuparsene per te.  
-Offre funzionalità come il backup crittografato, l'autodistruzione (che cancella il dispositivo dopo un certo numero di tentativi errati) e la possibilità di aggiornare il firmware per accedere a nuove funzionalità. Sul lato negativo, la sua interfaccia utente è tutt'altro che ideale.
+Come suggerisce il nome, OnlyKey offre alcune interessanti funzionalità che mancano alle alternative. Grazie al tastierino integrato, che può aggirare i keylogger installati sui computer, protegge gli account online anche se un computer o un sito web viene compromesso. Supporta vari metodi 2FA, tra cui FIDO 2 U2F, Yubico OTP e TOTP.
 
-## Associazione della chiave hardware 2FA al tuo account Google
+Sebbene non sia il miglior gestore di password per un uso comune, OnlyKey può memorizzare su una singola chiave 24 account OTP, 24 password e 24 nomi utente/URL. Questa funzionalità è molto utile se non vuoi ricordare molte password e preferisci affidare questo compito alla chiave.
+
+Offre funzionalità come il backup crittografato, l'autodistruzione (che cancella il dispositivo dopo un determinato numero di tentativi errati) e la possibilità di aggiornare il firmware per accedere a nuove funzionalità. Il lato negativo è che la sua interfaccia utente è tutt'altro che ideale.
+
+## Aggiungere una chiave al tuo account Google
 
 Ora che sai cosa sono le chiavi hardware 2FA e come funzionano, ecco come collegare la tua chiave al tuo account Google.
 
-**Passo 1**  
-Accedi al tuo account Gmail e clicca su **Gestisci il tuo Account Google**
+<PointList>
+
+<PointItem n="1" title="Log into your Gmail account and click on Manage Your Google Account">
 
 ![Account Google - Gestisci account](/content-images/995fc955-791a-4456-9218-7e5964da48b5-31c64640b2.webp)
 
-**Passo 2**  
-Clicca su **Sicurezza**
+</PointItem>
+
+<PointItem n="2" title="Click on Security">
 
 ![Impostazioni di sicurezza di Google](/content-images/246db235-6596-41ff-bd7a-f8ee4f80962b-340193c2c3.webp)
 
-**Passo 3**  
-Clicca su **Verifica in due passaggi**
+</PointItem>
 
-![2-Step Verification Screen](/content-images/19cd202a-1a70-47e6-a02a-aa24f6e199fa-a9fcb911ce.webp)
+<PointItem n="3" title="Click on 2-Step Verification">
 
-**Passo 4**  
-Seleziona **Mostra altre opzioni**
+![Schermata di verifica in due passaggi](/content-images/19cd202a-1a70-47e6-a02a-aa24f6e199fa-a9fcb911ce.webp)
 
-![Mostra più opzioni](/content-images/2ade9531-1cf6-48e8-b9a8-178d41a4cd30-b1e9ea1400.webp)
+</PointItem>
 
-**Passo 5**  
-Ora seleziona **Chiave di sicurezza** e poi clicca su **Avanzate**
+<PointItem n="4" title="Select Show More Options">
 
-**Passo 6**  
-Collega la tua chiave di sicurezza 2FA
+![Mostra altre opzioni](/content-images/2ade9531-1cf6-48e8-b9a8-178d41a4cd30-b1e9ea1400.webp)
 
-**Passo 7**  
-Scrivi il nome che vuoi dare al dispositivo e clicca su **Fine**
+</PointItem>
+
+<PointItem n="5" title="Now select Security Key and then click on Advance">
+
+
+
+</PointItem>
+
+<PointItem n="6" title="Connect your 2FA security key">
+
+
+
+</PointItem>
+
+<PointItem n="7" title="Write the name you want for the device and click Done">
+
+
+
+</PointItem>
+
+</PointList>

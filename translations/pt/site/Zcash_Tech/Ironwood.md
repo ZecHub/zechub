@@ -4,134 +4,157 @@
 
 # Ironwood
 
-> O Ironwood foi ativado na mainnet do Zcash no bloco 3.428.143, em 28 de julho de 2026 UTC, e está em funcionamento desde então.
+Ironwood foi ativado na Zcash da rede principal no bloco 3,428,143 em 28 de julho de 2026 UTC, e está em operação desde então.
 
-O que você vai aprender: o que o Ironwood muda, por que um bug em dinheiro oculto é grave e como a catraca permite que qualquer pessoa confirme que nenhum ZEC foi falsificado.
+> **Atualização atual.** As ferramentas de migração de carteiras ainda estão mudando, então siga as orientações da sua própria carteira.
 
-O Ironwood é uma Zcash [atualização da rede](../start-here/network-upgrades), formalmente NU6.3, que introduz um novo pool blindado de mesmo nome. Um [pool blindado](../using-zcash/shielded-pools) é o conjunto de fundos cujos valores e proprietários permanecem ocultos pela [criptografia de conhecimento zero](../zcash-tech/zk-snarks). O Ironwood existe para conter e auditar um bug de solidez encontrado no pool blindado Orchard existente, e para dar à comunidade uma forma mais robusta de verificar que a oferta total de ZEC é honesta. Suas regras de consenso estão especificadas na [ZIP 258](https://zips.z.cash/zip-0258).
+Ironwood é um Zcash [atualização da rede](../start-here/network-upgrades), formalmente NU6.3, que introduz um novo pool protegido com o mesmo nome. Um [pool protegido](../using-zcash/shielded-pools) é o conjunto de fundos cujos valores e proprietários permanecem ocultos por [criptografia de conhecimento zero](../zcash-tech/zk-snarks). Ironwood existe para conter e auditar um bug de solidez encontrado no pool protegido Orchard existente, e para oferecer à comunidade uma forma mais robusta de verificar que a oferta total de ZEC é legítima. Suas regras de consenso estão especificadas em [ZIP 258](https://zips.z.cash/zip-0258).
 
-Por que isso importa. Com dinheiro transparente, como o Bitcoin, qualquer pessoa pode verificar que nenhuma moeda foi falsificada lendo o registro público. O dinheiro blindado oculta os valores, então não dá para simplesmente olhar. Em vez disso, a própria criptografia precisa garantir que ninguém possa criar dinheiro em segredo. O Ironwood importa porque foi encontrado um bug nessa garantia para o pool Orchard. A atualização fecha essa brecha e dá a qualquer pessoa uma forma de confirmar que a oferta total de ZEC continua honesta.
+## Em resumo
 
-É novo no Zcash? Comece por [O que é ZEC e Zcash](../start-here/what-is-zec-and-zcash) e [Pools blindados](../using-zcash/shielded-pools), e depois volte aqui.
+| | |
+|---|---|
+| **Ativado** | Bloco 3,428,143 da rede principal, 28 de julho de 2026 (UTC) |
+| **Nome formal** | NU6.3, especificado em [ZIP 258](https://zips.z.cash/zip-0258) |
+| **Novo pool** | Ironwood, com a mesma estrutura de destinatários que Orchard, para que os endereços existentes possam direcionar fundos para ele |
+| **Orchard** | Somente para gastos: o valor pode sair dele, mas nenhum valor novo pode entrar |
+| **Notas** | As notas de Ironwood usam um formato recuperável por computação quântica ([ZIP 2005](https://zips.z.cash/zip-2005)) |
+| **Motivo** | Um bug de solidez no circuito Orchard, encontrado no fim de maio de 2026 (CVE-2026-54496) e corrigido em NU6.2 |
+| **Exploração** | Não há evidências de que tenha sido explorado, nem de alteração na oferta total |
+| **Transferência de valor** | Gradual. O valor que passa de Orchard para Ironwood é público |
+
+## Por que isso importa
+
+Com dinheiro transparente como o Bitcoin, qualquer pessoa pode verificar se nenhuma moeda foi falsificada lendo o registro público. O dinheiro protegido oculta os valores, então não é possível simplesmente olhar. Em vez disso, a própria criptografia precisa garantir que ninguém possa criar dinheiro em segredo. Ironwood é importante porque foi encontrado um bug nessa garantia para o pool Orchard. A atualização fecha essa brecha e permite que qualquer pessoa confirme que a oferta total de ZEC continua legítima.
+
+É novo no Zcash? Comece por [O que são ZEC e Zcash](../start-here/what-is-zec-and-zcash) e [Pools blindados](../using-zcash/shielded-pools) e depois volte aqui.
 
 ![Fluxo de migração de valor do Ironwood: o valor sai do pool Orchard, passa pelo ponto de controle da catraca e entra no novo pool Ironwood](/content-images/ironwood-flow-8af7a58b99.webp)
 
-## Por que o Ironwood foi necessário
+## Por que Ironwood foi necessário
 
-No final de maio de 2026, o pesquisador de segurança independente Taylor Hornby, durante uma auditoria de protocolo para [Shielded Labs](../zcash-organizations/shielded-labs), divulgou de forma responsável um bug de solidez no pool blindado Orchard. O Orchard era, na época, o pool blindado mais recente do Zcash, e a falha estava em uma parte de curva elíptica do seu circuito de conhecimento zero, que usa o sistema de provas [Halo](../zcash-tech/halo) 2.
+No fim de maio de 2026, o pesquisador independente de segurança Taylor Hornby, durante uma auditoria de protocolo para [Shielded Labs](../zcash-organizations/shielded-labs), divulgou de forma responsável um bug de solidez no pool protegido Orchard. Orchard era o pool protegido mais recente do Zcash na época, e a falha estava numa parte de curva elíptica do seu circuito de conhecimento zero, que usa o sistema de prova [Halo](../zcash-tech/halo) 2.
 
-1. Um bug de solidez significa que a matemática que prova que uma transação é válida não garante isso totalmente.
-2. Em teoria, um invasor poderia ter usado a falha para forjar valor inválido dentro do pool Orchard e gastar fundos que não eram realmente dele, sem deixar nenhum rastro que um nó comum detectaria.
-3. A catraca do Zcash ainda limitava quanto valor poderia sair do Orchard, então a oferta total não podia ser inflada, mas a própria criptografia do pool já não garantia que cada moeda oculta dentro dele fosse real.
+1. Um bug de solidez significa que a matemática que prova que uma transação é válida não oferece uma garantia completa.
+2. Em teoria, um invasor poderia ter usado a falha para falsificar valor inválido dentro do pool Orchard e gastar fundos que não eram realmente seus, sem deixar nenhum rastro que um nó comum detectaria.
+3. A catraca de Zcash ainda limitava o valor que poderia sair de Orchard, de modo que a oferta total não poderia ser inflada, mas a própria criptografia do pool já não garantia que todas as moedas ocultas nele fossem reais.
 
-![O bug explicado: uma transação recebe 5 ZEC de entrada, mas a prova defeituosa ainda é aceita quando saem 7 ZEC, criando 2 ZEC do nada](/content-images/ironwood-bug-8f689d6f61.webp)
+![O bug explicado: uma transação coloca 5 ZEC, mas a prova defeituosa ainda é aceita quando saem 7 ZEC, criando 2 ZEC do nada](/content-images/ironwood-bug-8f689d6f61.webp)
 
-Os números acima são uma representação simplificada. A falha real estava em uma parte específica da matemática do circuito, não em uma contagem literal de moedas entrando e saindo. O ponto a reter é apenas que um bug de solidez pode permitir que valor seja criado dentro do pool sem ser detectado.
+Os números acima são uma representação simplificada. A falha real estava numa parte específica da matemática do circuito, não numa contagem literal de moedas entrando e saindo. O ponto a reter é apenas que um bug de solidez pode permitir que valor seja criado dentro do pool sem ser detectado.
 
-É importante destacar que não há evidência de que o bug tenha sido explorado, nenhuma evidência de impacto nos fundos dos usuários e nenhuma evidência de que a oferta total de ZEC tenha mudado. Ele foi encontrado por meio de pesquisa de segurança e corrigido antes de qualquer dano conhecido.
-
+É importante destacar que não há evidências de que o bug tenha sido explorado, de impacto sobre os fundos dos usuários ou de que a oferta total de ZEC tenha mudado. Ele foi encontrado por meio de pesquisa de segurança e corrigido antes de qualquer dano conhecido.
 ## A resposta
 
-A comunidade do Zcash lançou as correções em etapas, e não todas de uma vez.
+A comunidade Zcash lançou correções em etapas, em vez de todas de uma vez.
 
-![Linha do tempo da resposta Ironwood: o bug do Orchard é encontrado em maio de 2026, o pool é pausado em junho de 2026, o circuito é corrigido no NU6.2 e o Ironwood foi ativado no bloco 3,428,143 em 28 de julho de 2026](/content-images/ironwood-timeline-36243f0cd7.webp)
+![Cronologia da resposta ao Ironwood: a falha do Orchard é descoberta em maio de 2026, o pool é pausado em junho de 2026, o circuito é corrigido no NU6.2, e o Ironwood foi ativado no bloco 3.428.143 em 28 de julho de 2026](/content-images/ironwood-timeline-36243f0cd7.webp)
 
-1. No início de junho de 2026, uma medida temporária desativou o pool Orchard enquanto uma correção completa era preparada.
-2. A atualização NU6.2 corrigiu o próprio circuito do Orchard, fechando a vulnerabilidade de solidez subjacente.
-3. A atualização NU6.3, o Ironwood, introduz um novo pool blindado e um ponto de verificação público para que o valor possa sair do antigo pool Orchard sob auditoria completa.
+1. Em 2 de junho de 2026, um soft fork de emergência desativou temporariamente as transações Orchard enquanto uma correção completa era preparada.
+2. Em 3 de junho, o hard fork NU6.2 corrigiu o próprio circuito Orchard, eliminando a vulnerabilidade de solidez subjacente.
+3. A atualização NU6.3, Ironwood, introduz um novo pool blindado e um ponto de verificação público para que o valor possa sair do antigo pool Orchard sob auditoria completa.
 
-![A correção no NU6.2: a prova corrigida exige que as entradas sejam iguais às saídas, então uma saída válida de 5 ZEC é aceita, enquanto uma tentativa de gerar uma saída de 7 ZEC é rejeitada](/content-images/ironwood-fix-bb4f70ddc9.webp)
+![A correção no NU6.2: a prova corrigida exige que as entradas sejam iguais às saídas, portanto uma saída válida de 5 ZEC é aceita, enquanto uma tentativa de saída de 7 ZEC é rejeitada](/content-images/ironwood-fix-bb4f70ddc9.webp)
 
 ## O que o pool Ironwood faz
 
-O NU6.2 protegeu o circuito do Orchard para todas as novas transações, mas o valor criado sob as regras antigas ainda está no pool Orchard. O Ironwood dá a esse valor um destino limpo e uma forma de auditá-lo enquanto ele se move.
+NU6.2 protegeu o circuito Orchard para todas as novas transações, mas o valor criado sob as regras antigas ainda está no pool Orchard. Ironwood oferece a esse valor um destino adequado e uma forma de auditá-lo durante a movimentação.
 
-O pool Ironwood é o pool de valor blindado criado pela NU6.3 no bloco 3.428.143. Ele é construído sobre o circuito corrigido e usa um formato de note recuperável contra ataques quânticos (um design que permite recuperar os fundos caso [computadores quânticos](../zcash-tech/post-quantum-security) um dia quebrem a criptografia atual), definido na [ZIP 2005](https://zips.z.cash/zip-2005).
+O pool Ironwood é o pool de valor blindado criado por NU6.3 no bloco 3,428,143. Ele se baseia no circuito corrigido e usa um formato de nota recuperável em caso de ataque quântico (uma medida de compatibilidade futura: se [computadores quânticos](../zcash-tech/post-quantum-security) algum dia quebrar a criptografia de curva elíptica atual, isso permitirá que a rede verifique se uma nota recuperada corresponde a uma nota real, e não a uma falsificada. Isso não torna os gastos seguros no cenário pós-quântico, e o próprio processo de recuperação ainda não foi definido), definido em [ZIP 2005](https://zips.z.cash/zip-2005).
 
-1. Após a ativação, o antigo pool Orchard passa a ser somente de gasto, então nenhum valor novo pode entrar nele.
-2. O valor recém-blindado passa a ir para o Ironwood.
-3. Dentro do Ironwood, o ZEC blindado mantém a privacidade que oculta remetente, destinatário e valor. Mover ZEC do Orchard para o Ironwood revela o valor movido.
+1. Após a ativação, o antigo pool Orchard passa a permitir somente gastos, de modo que nenhum novo valor pode entrar nele.
+2. Em vez disso, o valor recém-blindado passa a fluir para Ironwood.
+3. Dentro de Ironwood, as transações blindadas ZEC preservam a privacidade que oculta o remetente, o destinatário e o valor. A movimentação de ZEC de Orchard para Ironwood mostra o valor movimentado.
 
 ## A catraca
 
-A ideia central do Ironwood é a catraca, um ponto de verificação contábil pelo qual toda moeda precisa passar ao sair do antigo pool Orchard para o Ironwood.
+A ideia central de Ironwood é a catraca, um ponto de verificação contábil pelo qual toda moeda deve passar ao se mover do antigo pool Orchard para Ironwood.
 
-> Uma catraca faz pelo dinheiro oculto o que uma porta de vidro faz por um cofre de banco. Você continua sem ver o que há dentro, mas pode contar exatamente o que entra e o que sai.
+> Uma catraca faz pelo dinheiro oculto o que uma porta de vidro faz pelo cofre de um banco. Você ainda não consegue ver o interior, mas pode contar exatamente o que entra e o que sai.
 
-1. Os fundos que saem do Orchard são contados em um ponto de verificação público antes de entrarem no Ironwood.
-2. Isso permite que qualquer pessoa audite quanto ZEC migra, reforçando a confiança na oferta circulante real.
-3. Se algum ZEC falsificado tivesse sido criado por meio do bug anterior, é nessa contabilidade da migração que ele apareceria.
+1. Os fundos que saem de Orchard são contabilizados em um ponto público de verificação antes de entrarem em Ironwood.
+2. Isso permite que qualquer pessoa audite quanto ZEC é migrado, reforçando a confiança na oferta circulante real.
+3. Se algum ZEC falsificado tivesse sido criado por meio do bug anterior, ele apareceria nessa contabilidade da migração.
 
-Catracas não são novidade no Zcash. A rede já as usou antes, nas fronteiras entre os pools Sprout, Sapling e Orchard, para que o valor que se move entre pools continue auditável e nenhum pool possa liberar mais do que legitimamente entrou nele.
+As catracas não são novidade para Zcash. A rede já as usou antes, nos limites entre os pools Sprout, Sapling e Orchard, para que o valor movimentado entre pools continue auditável e nenhum pool possa liberar mais do que recebeu legitimamente.
 
-As regras de consenso mantêm todos os pools de valor, incluindo o Ironwood, dentro do limite máximo de dinheiro da rede, de modo que os saldos dos pools nunca podem ficar negativos.
-
+As regras de consenso também exigem que o saldo de valor de Orchard nunca fique negativo, o que impede a entrada de novo valor nele.
 ## O que os usuários precisam fazer
 
-As carteiras e os softwares de nó cuidam da maior parte disso automaticamente, mas a mudança prática é simples: com o tempo, mova seus saldos blindados do antigo pool Orchard pela catraca para o pool Ironwood. Cada movimentação mostra seu valor na blockchain, por isso as carteiras que seguem a [ZIP 318](https://zips.z.cash/zip-0318) dividem esse valor em quantias padronizadas e as enviam ao longo do tempo. Siga as orientações do provedor da sua carteira e mantenha seu software em uma versão com suporte.
+As carteiras e o software de nó cuidam da maior parte disso automaticamente, mas a mudança prática é simples: ao longo do tempo, transfira os fundos blindados do antigo pool Orchard, passando pela catraca, para o pool Ironwood. Cada transferência mostra seu valor na blockchain. Algumas carteiras, como Cake Wallet, dividem o saldo em valores arredondados e distribuem as transferências ao longo do tempo para dificultar a associação entre elas. Siga as orientações do seu provedor de carteira e mantenha seu software em uma versão com suporte.
 
 ## Glossário
 
 | Termo | Significado em linguagem simples |
 |---|---|
-| Shielded pool | O conjunto de fundos cujos valores e proprietários são ocultados pela criptografia de conhecimento zero |
-| Soundness bug | Uma falha que permite que uma transação inválida passe na verificação da prova como se fosse válida |
-| Turnstile | Um ponto de verificação público que conta o valor que se move entre pools para que a oferta continue auditável |
-| Spend-only | Um pool do qual você pode gastar, mas ao qual não pode adicionar novo valor |
-| Network upgrade (NU) | Uma mudança coordenada nas regras de consenso do Zcash, ativada em uma altura de bloco definida |
-| Quantum-recoverable note | Um formato de note projetado para que os fundos possam ser recuperados caso computadores quânticos um dia quebrem a criptografia atual |
+| Pool blindado | O conjunto de fundos cujos valores e proprietários ficam ocultos pela criptografia de conhecimento zero |
+| Bug de solidez | Uma falha que permite que uma transação inválida passe pela verificação da prova como se fosse válida |
+| Catraca | Um ponto de controle público que contabiliza o valor que se move entre pools para que a oferta permaneça auditável |
+| Somente para gastos | Um pool do qual você pode gastar, mas ao qual não pode adicionar novo valor |
+| Atualização de rede (NU) | Uma alteração coordenada nas regras de consenso da Zcash, ativada em uma altura de bloco definida |
+| Nota recuperável por computador quântico | Um formato de nota que permite que a rede verifique posteriormente notas recuperadas em relação a notas reais, caso computadores quânticos quebrem a criptografia atual. O processo de recuperação ainda não foi definido |
 
 ## Perguntas frequentes
 
-Meu ZEC foi afetado? Não. Não há evidência de que o bug tenha sido usado, nenhum impacto nos fundos dos usuários e nenhuma mudança na oferta total.
+<FaqItem q="Was my ZEC affected?">
 
-Preciso fazer alguma coisa? Mantenha sua carteira e seu software de nó em uma versão com suporte. Gastar fundos do Orchard os move para o Ironwood, e o valor que atravessa é público. Algumas carteiras oferecem uma migração que envia quantias padronizadas ao longo do tempo, para que seu saldo seja mais difícil de vincular. Siga as orientações do provedor da sua carteira.
+Não. Não há evidências de que o bug tenha sido usado, nenhum impacto sobre os fundos dos usuários e nenhuma alteração na oferta total.
 
-O Zcash continua privado? Sim. Os pagamentos dentro do Ironwood ocultam remetente, destinatário e valor, assim como os pagamentos no Orchard. O valor que se move entre pools, como do Orchard para o Ironwood, é público. Esta atualização trata da integridade da oferta.
+</FaqItem>
 
-O bug chegou a ser explorado? Não há evidência de que tenha sido. Ele foi encontrado por meio de pesquisa de segurança, divulgado de forma responsável e corrigido antes de qualquer dano conhecido.
+<FaqItem q="Do I need to do anything?">
 
-O que acontece com o antigo pool Orchard? Ele passa a ser somente de gasto. Nenhum valor novo pode entrar nele, e o valor existente vai para o Ironwood pela catraca, onde a migração é auditada publicamente.
+Mantenha sua carteira e o software de nó em uma versão com suporte. Gastar fundos de Orchard os transfere para Ironwood, e o valor transferido é público. Algumas carteiras oferecem uma migração que envia valores padrão ao longo do tempo, dificultando a associação com seu saldo. Siga as orientações do seu provedor de carteira.
 
-## Teste seu entendimento
+</FaqItem>
 
-Se o ZEC dentro dos pools blindados fica oculto, como alguém pode confirmar que o bug do Orchard não inflou secretamente a oferta total?
+<FaqItem q="Can I leave my ZEC in Orchard?">
 
-<details>
-<summary>Resposta</summary>
+Os fundos em Orchard continuam sendo seus e podem sair dele quando você gasta, mas nenhum novo valor pode entrar. As fontes consultadas para esta página não indicam um prazo para a migração; por isso, consulte as orientações da sua carteira.
 
-Pela catraca. Cada moeda que sai do antigo pool Orchard é contada em um ponto de verificação público ao entrar no Ironwood. Se tentasse sair mais valor do que entrou legitimamente, a contabilidade não fecharia, então qualquer moeda falsificada que o bug pudesse ter criado apareceria nesse portão.
-</details>
+</FaqItem>
 
-### Recursos
+<FaqItem q="Is Zcash still private?">
 
-[ZIP 258: Implantação da atualização da rede NU6.3](https://zips.z.cash/zip-0258)
+Sim. Os pagamentos dentro de Ironwood ocultam o remetente, o destinatário e o valor, assim como os pagamentos de Orchard. O valor que se move entre pools, por exemplo, de Orchard para Ironwood, é público. Esta atualização diz respeito à integridade da oferta.
 
-[ZIP 257: Implantação da mitigação temporária de vulnerabilidade do Orchard e da atualização da rede NU6.2](https://zips.z.cash/zip-0257)
+</FaqItem>
 
-[ZIP 2005: Recuperabilidade quântica do Ironwood](https://zips.z.cash/zip-2005)
+<FaqItem q="Was the bug ever exploited?">
 
-[ZIP 229: Formato de transação versão 6](https://zips.z.cash/zip-0229)
+Não há evidências de que tenha sido. Foi descoberta por meio de pesquisas de segurança, divulgada de forma responsável e corrigida antes de qualquer dano conhecido.
 
-[ZIP 318: Migração do Orchard para o Ironwood](https://zips.z.cash/zip-0318)
+</FaqItem>
 
-[Ironwood: Um novo pool blindado para o Zcash](https://zodl.com/ironwood-a-new-shielded-pool-for-zcash/)
+<FaqItem q="What happens to the old Orchard pool?">
 
-### Veja também
+Ele passa a ser somente para gastos. Nenhum novo valor pode entrar nele, e o valor existente é transferido para Ironwood pela catraca, onde a migração é auditada publicamente.
 
-[Atualizações da rede do Zcash](../start-here/network-upgrades)
+</FaqItem>
+## Verifique sua compreensão
 
-[Pools blindados](../using-zcash/shielded-pools)
+**Se os ZEC dentro dos pools protegidos ficam ocultos, como alguém pode confirmar que o bug Orchard não inflou secretamente a oferta total?**
 
-[Halo](../zcash-tech/halo)
+Por meio da catraca. Toda moeda que sai do antigo pool Orchard é contabilizada em um ponto de verificação público ao entrar em Ironwood. Se tentasse sair mais valor do que entrou legitimamente, a contabilidade não fecharia, então qualquer moeda falsificada que o bug pudesse ter criado apareceria nesse ponto de saída.
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+## Recursos
 
-[Segurança pós-quântica](../zcash-tech/post-quantum-security)
+- [ZIP 258: Implantação da atualização de rede NU6.3](https://zips.z.cash/zip-0258)
+- [ZIP 257: Implantação da Mitigação Temporária de Vulnerabilidade do Orchard e da Atualização de Rede NU6.2](https://zips.z.cash/zip-0257)
+- [ZIP 2005: Recuperabilidade quântica do Ironwood](https://zips.z.cash/zip-2005)
+- [Documentação do Ironwood](https://zcash.github.io/ironwood/)
+- [ZIP 229: Formato de transação da versão 6](https://zips.z.cash/zip-0229)
+- [Ironwood: Um Novo Pool Protegido para Zcash](https://zodl.com/ironwood-a-new-shielded-pool-for-zcash/)
 
-[Shielded Labs](../zcash-organizations/shielded-labs)
+## Veja também
 
-[O que é ZEC e Zcash](../start-here/what-is-zec-and-zcash)
+- [Atualizações da Rede Zcash](../start-here/network-upgrades)
+- [Pools protegidos](../using-zcash/shielded-pools)
+- [Halo](../zcash-tech/halo)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Segurança pós-quântica](../zcash-tech/post-quantum-security)
+- [Shielded Labs](../zcash-organizations/shielded-labs)
+- [O que são ZEC e Zcash](../start-here/what-is-zec-and-zcash)
 
 ---
 
