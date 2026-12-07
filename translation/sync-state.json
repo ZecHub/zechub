@@ -5961,11 +5961,11 @@
       "edited": false
     },
     "Privacy_Tools/Secure_Messengers.md": {
-      "src": "sha256:b51972742bad5fc01cb471e18b9f729be805e6ac364c66ee5581c82ad9c1d626",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src": "sha256:02bebe376d2d8c9fbd4553e71c07155c450100d2b75cce2ddcc3351d1100aa0f",
+      "src_commit": "97726f2580204919576ad67b79dd088bc597b611",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "claude-opus-5-5",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -22722,11 +22722,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Links.md": {
-      "src": "sha256:17d692db6a39abf60fa0b0259387bfa81f2b10489956c6fd518a03788f96a669",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src": "sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b",
+      "src_commit": "97726f2580204919576ad67b79dd088bc597b611",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+linkrepair",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -36314,11 +36314,11 @@
       "edited": false
     },
     "Privacy_Tools/Secure_Messengers.md": {
-      "src": "sha256:b51972742bad5fc01cb471e18b9f729be805e6ac364c66ee5581c82ad9c1d626",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:02bebe376d2d8c9fbd4553e71c07155c450100d2b75cce2ddcc3351d1100aa0f",
+      "src_commit": "97726f2580204919576ad67b79dd088bc597b611",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna+altfix",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -40321,11 +40321,11 @@
       "edited": false
     },
     "Privacy_Tools/Secure_Messengers.md": {
-      "src": "sha256:b51972742bad5fc01cb471e18b9f729be805e6ac364c66ee5581c82ad9c1d626",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "src": "sha256:02bebe376d2d8c9fbd4553e71c07155c450100d2b75cce2ddcc3351d1100aa0f",
+      "src_commit": "66ed5b2bad0139307f13304cc20152b18b919b27",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -40353,11 +40353,11 @@
       "edited": false
     },
     "Privacy_Tools/Web_Browsers.md": {
-      "src": "sha256:9e1b08d119a2743bcbed92ad8efdf5ef7f294040c1f7311d6b10c5087752cce7",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "src": "sha256:38e97f7615b63b92fc2623abe9d40dd9543f86216cf97a7c9a701219f8bbca9c",
+      "src_commit": "97726f2580204919576ad67b79dd088bc597b611",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Dash_Zcash_Orchard_Integration.md": {
@@ -42214,6 +42214,14 @@
       "engine": "nllb",
       "mode": "seed",
       "tool": "nllb-200-3.3B",
+      "edited": false
+    },
+    "Zcash_Tech/Bonsai.md": {
+      "src": "sha256:d9ac92f62c0e7906fbc8b8d2c2b467ae7796b73d2e3bcab4f947336687178ecf",
+      "src_commit": "97726f2580204919576ad67b79dd088bc597b611",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     }
   },
