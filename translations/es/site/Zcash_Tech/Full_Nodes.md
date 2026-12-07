@@ -2,146 +2,86 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Nodos completos [Full Nodes]
+# Nodos completos
 
-## TL;DR
+Un nodo completo conserva una copia íntegra de la cadena de bloques de Zcash y comprueba cada bloque y transacción nuevos según las reglas de consenso. Si ejecutas tu propio nodo, verificas la cadena por tu cuenta en lugar de confiar en el servidor de otra persona.
 
-- Un nodo completo mantiene una copia completa de la blockchain Zcash y verifica cada nuevo bloque y transacción [transaction] conforme a las reglas de consenso [consensus].
-- Zebra (`zebrad`) es el nodo que se debe instalar actualmente. Zakura es una segunda implementación, bifurcada de Zebra.
-- zcashd está retirado. Su detención de fin de soporte [End-of-Support] se alcanzó el 18 de julio de 2026 a la altura de bloque 3417100, y esos nodos ya no se inician.
-- El nodo y la billetera [wallet] ahora son programas independientes. [Zallet](https://github.com/zcash/zallet) se ejecuta con un nodo y guarda las claves.
-- Ejecutar tu propio nodo te proporciona verificación independiente y elimina la necesidad de confiar en el servidor de otra persona.
+## De un vistazo
 
-## Explicación principal
+<FaqGlance items='[{"label":"Zebra · Recommended","text":"Zcash Foundation, written in Rust. Independent implementation. Wallet is separate (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · Alternative","text":"Valar Group with Project Tachyon. Consensus-compatible fork of Zebra, wallet separate.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · Retired","text":"Electric Coin Company. Original implementation with the wallet built in. Halted on 18 July 2026.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
 
-Un nodo completo es software que ejecuta una copia completa de la blockchain de una criptomoneda, lo que te da acceso a las funciones del protocolo.
+> **Cuál usar:** instala Zebra (`zebrad`) hoy mismo. zcashd ya no está disponible: alcanzó su límite de fin de soporte el 18 de julio de 2026, a la altura de bloque 3417100, y esos nodos ya no se inician. El nodo y la billetera son ahora programas separados, y Zallet se ejecuta conectado a un nodo y guarda las claves.
 
-Mantiene un registro completo de cada transacción que ha ocurrido desde el génesis y, por lo tanto, puede verificar la validez de las nuevas transacciones y bloques que se añaden a la blockchain.
+## Sincronización y requisitos
 
-## Implementaciones de nodos
+| | Zebra | Zakura |
+|---|---|---|
+| **Versión más reciente** | 7.0.0 (30 Oct 2026) | 1.8.3 (5 Nov 2026) |
+| **Sincronización inicial** | Desde el bloque génesis; unas 20 horas según la comparación del propio Zakura | Unas 5x más rápido, según Zakura |
+| **Inicio rápido** | Ninguno | Instantáneas de la cadena: archivo en unos 37 minutos, podada en menos de 2 minutos |
+| **Disco (red principal)** | Unos 300 GB y en aumento | Unos 11 GB con una instantánea podada |
+| **Hardware** | Se recomiendan 4 núcleos y 16 GB de RAM (mínimo 2 núcleos y 4 GB) | Consulta [Descargar guía](https://zakura.com/download/) |
+| **Puertos** | 8233 para la red principal, 18233 para la red de pruebas | Los mismos puertos de protocolo |
+| **Más información** | [Nodo completo de Zebra](/zcash-tech/zebra-full-node) | [Nodo Zakura](/zcash-tech/zakura-node) |
+
+Las velocidades de sincronización y los tiempos de las instantáneas de Zakura son cifras del propio proyecto, no de pruebas independientes.
+
+> **Actualización de NU7:** NU7 se activó en la red principal el 6 de noviembre de 2026, a la altura de bloque 3,543,405, y Zebra 7.0.0 es compatible con ello. Los nodos de la red principal deben ejecutar una versión compatible con NU7 para seguir la cadena de consenso. Zebra 7 también actualiza su base de datos del formato v28 al v29 en el primer inicio, sin volver a sincronizar, pero Zebra 6.x no puede leer v29, así que volver a una versión anterior requiere una sincronización completa. Haz una copia de seguridad del directorio `state/v28` antes de actualizar. Consulta [Lanzamientos de Zebra](https://github.com/ZcashFoundation/zebra/releases) para ver la versión actual.
+
+## Qué hace un nodo completo
+
+Un nodo completo ejecuta una copia íntegra de una cadena de bloques y te da acceso a las funciones del protocolo. Conserva un registro completo de todas las transacciones desde el bloque génesis, por lo que puede verificar la validez de las nuevas transacciones y los nuevos bloques a medida que se añaden.
+
+## Las implementaciones
 
 ### Zebra
 
-Zebra es una implementación independiente y lista para producción de un nodo completo del protocolo Zcash, creada por Zcash Foundation y escrita en Rust. Puesto que zcashd está retirado, Zebra (`zebrad`) es el nodo completo recomendado para nuevos despliegues.
+Zebra es un nodo completo independiente, listo para producción, creado por Zcash Foundation y escrito en Rust. Valida bloques y transacciones, participa en la red entre pares y ofrece una interfaz RPC para las aplicaciones.
 
-Zebra valida bloques y transacciones, participa en la red peer-to-peer y expone una interfaz RPC para aplicaciones. La billetera es ahora un componente independiente: [Zallet](https://github.com/zcash/zallet) se ejecuta con un nodo Zebra y gestiona las claves y los saldos. Esto sustituye a zcashd, que agrupaba el nodo y la billetera en un único proceso.
+La billetera es un componente independiente: [Zallet](https://github.com/zcash/zallet) se ejecuta conectado a un nodo Zebra y gestiona las claves y los saldos. Esto reemplaza a zcashd, que incluía el nodo y la billetera en un mismo proceso.
 
-Para servir billeteras ligeras blindadas [shielded], el nodo se ejecuta junto a un indexador, ya sea el consolidado [lightwalletd](https://github.com/zcash/lightwalletd) o el más reciente [Zaino](https://zechub.wiki/zcash-tech/zaino).
+Para ofrecer servicio a las billeteras ligeras protegidas, el nodo se ejecuta junto a un indexador: el ya establecido [lightwalletd](https://github.com/zcash/lightwalletd) o el más reciente [Zaino](/zcash-tech/zaino).
 
-Asegúrate de leer el libro Zebra para obtener instrucciones de configuración, y únete al servidor de I+D Discord para recibir soporte.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[El libro de Zebra](https://zebra.zfnd.org)
-
-Consulta [Zebra Nodo completo](/zcash-tech/zebra-full-node) para conocer los pasos de instalación, la configuración y los requisitos de hardware.
+- [GitHub](https://github.com/ZcashFoundation/zebra/)
+- [El libro de Zebra](https://zebra.zfnd.org), para instrucciones de configuración
+- [Nodo completo Zebra](/zcash-tech/zebra-full-node): pasos de instalación, configuración y requisitos de hardware
 
 ### Zakura
 
-Zakura es un segundo nodo completo compatible con el consenso, bifurcado de Zebra y desarrollado por Valar Group junto con el proyecto Tachyon. Sigue las mismas reglas del protocolo y añade sincronización más rápida, poda de bloques y una capa de compatibilidad RPC zcashd. Consulta [Zakura Nodo](/zcash-tech/zakura-node).
+Zakura es un segundo nodo completo compatible con el consenso, derivado de Zebra y desarrollado por Valar Group junto con el proyecto Proyecto Tachyon. Sigue las mismas reglas del protocolo y añade una sincronización más rápida, poda de bloques y una capa de compatibilidad RPC de zcashd. Consulta [Nodo Zakura](/zcash-tech/zakura-node).
 
 ### zcashd (retirado)
 
-> **Nota:** zcashd ha sido retirado. Electric Coin Company [anunció la descontinuación](https://z.cash/support/zcashd-deprecation/), y la detención automática de fin de soporte se alcanzó el 18 de julio de 2026 a la altura de bloque 3417100. Todos los nodos zcashd 6.20.0 sin modificar se apagaron a esa altura y se niegan a reiniciarse, y el software no es compatible con NU6.3. Utiliza Zebra. Si tienes una billetera zcashd `wallet.dat`, sigue la [Guía de migración: zcashd a zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **zcashd ha sido retirado.** El Electric Coin Company [anunció la obsolescencia](https://z.cash/support/zcashd-deprecation/). El límite de fin de soporte automático se alcanzó el 18 de julio de 2026, a la altura de bloque 3417100: todos los nodos zcashd 6.20.0 sin modificar se apagaron a esa altura y no se reinician, y el software no es compatible con NU6.3. Usa Zebra. Si tienes un zcashd `wallet.dat`, sigue las instrucciones de [Guía de migración: de zcashd a zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd fue la implementación original de nodo completo para Zcash, desarrollada y mantenida por Electric Coin Company. Las instrucciones de compilación siguientes se conservan como referencia y para los operadores que migran desde zcashd.
+zcashd fue el nodo completo original de Zcash, desarrollado y mantenido por Electric Coin Company, y exponía sus funciones a las aplicaciones mediante una interfaz RPC. [lightwalletd](https://github.com/zcash/lightwalletd) es un ejemplo de una aplicación construida sobre un nodo completo para que los desarrolladores puedan ofrecer billeteras ligeras protegidas y adaptadas a dispositivos móviles sin comunicarse directamente con el nodo. Referencia: [El libro de zcashd](https://zcash.github.io/zcash/).
 
-zcashd expone un conjunto de API mediante su interfaz RPC. Estas API proporcionan funciones que permiten a las aplicaciones externas interactuar con el nodo.
+## Por qué ejecutar tu propio nodo
 
-[lightwalletd](https://github.com/zcash/lightwalletd) es un ejemplo de una aplicación que utiliza un nodo completo para permitir a los desarrolladores crear y mantener billeteras ligeras blindadas compatibles con dispositivos móviles sin tener que interactuar directamente con zcashd.
-
-[Lista completa de comandos RPC compatibles](https://zcash.github.io/rpc/)
-
-[El libro de zcashd](https://zcash.github.io/zcash/)
-
-#### Iniciar un nodo (Linux)
-
-- Instalar dependencias
-
-      sudo apt update
-
-      sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- Clonar la última versión, seleccionarla, configurar y compilar:
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- Sincronizar la blockchain (puede tardar varias horas)
-
-    Para iniciar el nodo, ejecuta:
-
-      ./src/zcashd
-
-- Las claves privadas se almacenan en ~/.zcash/wallet.dat
-
-[Guía para zcashd en Raspberry Pi](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## Implicaciones prácticas
-
-### La red
-
-Al ejecutar un nodo completo, ayudas a fortalecer la red Zcash al apoyar su descentralización [decentralization].
-
-Esto ayuda a prevenir el control adversario y a mantener la red resiliente ante algunas formas de interrupción.
-
-Los seeders DNS exponen una lista de otros nodos fiables mediante un servidor integrado. Esto permite que las transacciones se propaguen por toda la red. Los seeders de Zcash Foundation ejecutan [Zeeder](https://github.com/ZcashFoundation/zeeder), un seeder DNS escrito en Rust que reemplazó su dnsseeder basado en CoreDNS. Sus imágenes se publican como `zfnd/zeeder`; el nombre anterior `zfnd/dnsseeder` se está retirando.
-
-### Estadísticas de la red
-
-Estas son plataformas de ejemplo que permiten acceder a datos de la red Zcash:
-
-[Zcash Explorador de bloques](https://mainnet.zcashexplorer.app)
-
-[Coin Metrics datos de red](https://docs.coinmetrics.io/network-data/network-data-overview) — documentación de métricas y enlaces a la cobertura actual de activos.
-
-También puedes contribuir al desarrollo de la red ejecutando pruebas o proponiendo nuevas mejoras y proporcionando métricas.
-
-### Minado [Mining]
-
-Los mineros [Miners] requieren nodos completos para acceder a todas las RPC relacionadas con el minado, como getblocktemplate y getmininginfo.
-
-zcashd también permite minar a coinbase blindado. Los mineros y los pools de minado tienen la opción de minar directamente para acumular ZEC blindado en una dirección z de forma predeterminada.
-
-Lee [La guía de minado](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) o únete a la página del foro de la comunidad para [Zcash Mineros](https://forum.zcashcommunity.com/c/mining/13).
-
-### Privacidad [Privacy]
-
-Ejecutar un nodo completo te permite verificar de forma independiente todas las transacciones y los bloques de la red Zcash.
-
-Ejecutar un nodo completo evita algunos riesgos de privacidad asociados con el uso de servicios de terceros para verificar transacciones en tu nombre.
-
-Utilizar tu propio nodo también permite conectarte a la red mediante [Tor](https://zcash.github.io/zcash/user/tor.html).
-Esto tiene la ventaja adicional de permitir que otros usuarios se conecten de forma privada a la dirección .onion de tu nodo.
+- **Salud de la red.** Cada nodo contribuye a la descentralización, ayuda a prevenir el control por parte de actores maliciosos y mantiene la resiliencia de la red ante algunas formas de interrupción. Los servidores semilla DNS publican una lista de nodos confiables para que las transacciones puedan propagarse.
+- **Verificación independiente.** Compruebas por tu cuenta cada transacción y bloque, lo que evita algunos riesgos para la privacidad asociados con el uso de un servicio de terceros para que verifique en tu lugar.
+- **Conexiones privadas.** Tu propio nodo puede conectarse a la red mediante [Tor](https://zcash.github.io/zcash/user/tor.html), y otros usuarios pueden entonces acceder a tu nodo de forma privada mediante su dirección .onion.
+- **Minería.** Los mineros necesitan un nodo completo para los RPC de minería, como `getblocktemplate` y `getmininginfo`. Consulta [La guía de minería](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) o la página del Foro de la Comunidad para [Mineros de Zcash](https://forum.zcashcommunity.com/c/mining/13).
+- **Datos de la red.** Plataformas de ejemplo: [Explorador de bloques de Zcash](https://mainnet.zcashexplorer.app) y [Coin Metrics](https://docs.coinmetrics.io/info/assets/zec). También puedes colaborar ejecutando pruebas, proponiendo mejoras y proporcionando métricas.
 
 ## Errores comunes
 
-- Compilar zcashd siguiendo las instrucciones anteriores y esperar un nodo funcional. Esos binarios se detienen a la altura de descontinuación.
-- Ejecutar un nodo y asumir que tu billetera móvil ahora lo utiliza. Una billetera ligera continúa comunicándose con el servidor que tenga configurado hasta que la dirijas al tuyo. Consulta [Nodos de billeteras ligeras](/zcash-tech/lightwallet-nodes).
-- Ejecutar solo `zebrad` y esperar que se conecten las billeteras ligeras. El nodo necesita un indexador junto a él, ya sea lightwalletd o [Zaino](/zcash-tech/zaino).
-- Buscar RPC de billetera en el nodo. Las claves y los saldos se trasladaron a Zallet.
+- Compilar o instalar zcashd y esperar que funcione como nodo. zcashd se detuvo al alcanzar la altura de obsolescencia y no se reiniciará.
+- Ejecutar un nodo y suponer que tu billetera móvil ahora lo usa. Una billetera ligera sigue comunicándose con el servidor que tenga configurado hasta que la configures para usar el tuyo. Consulta [Nodos de billetera ligera](/zcash-tech/lightwallet-nodes).
+- Ejecutar solo `zebrad` y esperar que las billeteras ligeras se conecten. El nodo necesita un indexador junto a él, ya sea lightwalletd o [Zaino](/zcash-tech/zaino).
+- Buscar los RPC de la billetera en el nodo. Las claves y los saldos se trasladaron a Zallet.
 
 ## Páginas relacionadas
 
-- [Zebra Nodo completo](/zcash-tech/zebra-full-node) - instalar, configurar y ejecutar el nodo recomendado
-- [Zakura Nodo](/zcash-tech/zakura-node) - la segunda implementación de nodo, bifurcada de Zebra
-- [Nodos de billeteras ligeras](/zcash-tech/lightwallet-nodes) - los servidores que consultan las billeteras ligeras
-- [Zaino](/zcash-tech/zaino) - el indexador Rust que sirve a las billeteras ligeras
+- [Nodo completo de Zebra](/zcash-tech/zebra-full-node) - instalar, configurar y ejecutar el nodo recomendado
+- [Nodo Zakura](/zcash-tech/zakura-node) - la segunda implementación del nodo, derivada de Zebra
+- [Nodos de billetera ligera](/zcash-tech/lightwallet-nodes) - los servidores que consultan las billeteras ligeras
+- [Zaino](/zcash-tech/zaino) - el indexador Rust que ofrece servicio a las billeteras ligeras
 - [Zinder](/zcash-tech/zinder) - el indexador alfa de Zcash Foundation para Zebra y Zakura
-- [Ejecutar servicios Zcash en NixOS](/guides/zcash-nixos) - Zebra, Zakura y los indexadores como servicios de NixOS aislados con zcash.nix
-- [Zcash Sincronización de billeteras](/zcash-tech/zcash-wallet-syncing) - por qué la sincronización funciona de esta manera
+- [Ejecutar servicios de Zcash en NixOS](/guides/zcash-nixos) - Zebra, Zakura y los indexadores como servicios NixOS aislados con zcash.nix
+- [Sincronización de la billetera Zcash](/zcash-tech/zcash-wallet-syncing) - por qué la sincronización funciona como lo hace
 
-## Aprendizaje adicional
+## Para profundizar
 
-Lee [Documentación de soporte](https://zcash.readthedocs.io/en/latest/)
-
-Únete a nuestro servidor [Discord](https://discord.gg/zcash) o contáctanos en [X](https://X.com/ZecHub)
+- [Documentación de soporte](https://zcash.readthedocs.io/en/latest/)
+- [Servidor de Discord](https://discord.gg/zcash), o ponte en contacto mediante [X](https://X.com/ZecHub)
