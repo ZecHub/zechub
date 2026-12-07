@@ -76,5 +76,5 @@ Zcash nwere ọnụnọ zuru ụwa ọnụ na-arụsi ọrụ ike na X. Akaụnt
 - [Zcash Weebụsaịtị Obodo](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Zcash Ebe Ikike](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash Ndị Nnọchiteanya Ụwa Ọnụ](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - nkọwa mmemme na wiki a
+- [Zcash Ndị Nnọchiteanya Ụwa Ọnụ](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - nchịkọta mmemme na wiki a
 - [ZEC Bounties](https://bounties.zechub.wiki/)
