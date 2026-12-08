@@ -1,58 +1,44 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Arborist_Calls.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="ページを編集"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Arborist Calls
 
-Zcash Arborist Callsは、ネットワークアップグレード（network upgrade）の計画、コンセンサス（consensus）ノード（node）の実装作業、ウォレット（wallet）およびインフラストラクチャの依存関係、プロトコル研究に焦点を当てた定期的なプロトコル開発会議です。
+Arborist Callsは、Zcash Foundationが主催する定期的なプロトコル（protocol）開発ミーティングです。ネットワークアップグレード（network upgrade）の計画、コンセンサス（consensus）ノード（node）の実装作業、ウォレット（wallet）やインフラストラクチャー（infrastructure）の依存関係、プロトコルの研究に重点を置いています。誰でも議論を追うことができ、すべてのミーティングが記録されています。
 
-公式のArborist Callsページは、Zcash Foundationによって管理されています。
+<LinkButton href="/arborist-calls" label="Search the call archive" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)****
+<OrgLinks items='[{"label":"Foundation page","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting notes","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube playlist","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community forum","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    通話アーカイブを検索
-  </a>
-</p>
+## ミーティングで扱う内容
+
+- ネットワークアップグレードの計画と展開の調整
+- コンセンサスノードの実装に関する課題
+- ウォレット、SDK、ライトウォレットのインフラストラクチャーに関する依存関係
+- プロトコルの研究と公開提案
+
+## 録画
+
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Recordings from the Zcash Foundation channel" compact="true" />
 
 ## 参加方法
 
-通話は、異なる地域の貢献者が参加できるよう、2つの定期的な時間帯を交互に使用します。現在のカレンダーファイルとZoomリンクについては、公式のZcash Foundationページをご利用ください。
+さまざまな地域の貢献者が参加できるよう、ミーティングは2つの定期的な時間帯を交互に設定しています。そのうちの1つは**15:00 UTC**です。カレンダーファイル、登録、ミーティングリンクの最新情報は[Zcash FoundationのArborist Callsページ](https://zfnd.org/arborist-calls/)で確認してください。これらのリンクは変更される場合があります。
 
-- **15:00 UTC**の時間帯
+## 議事録とアジェンダ
 
-会議リンクは変更される場合があるため、登録リンク、カレンダーファイル、会議へのアクセスについてはFoundationのページが正確な情報源です。
+- [アーボリストノート](https://github.com/ZcashCommunityGrants/arboretum-notes)：詳細なアジェンダと議事録
+- [Arborist Callsアーカイブ](/arborist-calls)：このWikiに掲載されたすべてのミーティングと議事録の検索可能な一覧
+- [Zcashアーボリストコールのプレイリスト](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)：YouTubeの録画
 
-## ノート、議題、録画
-
-- 完全な議題と議事録：[arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- このウィキの検索可能なアーカイブ：[Arborist Callsアーカイブ](/arborist-calls)
-- 最近の録画：[Zcash Arborist Callプレイリスト](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Zcashの研究開発に関する議論：[Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- 長文形式の議論：[Zcashコミュニティフォーラム](https://forum.zcashcommunity.com/)
-
-## 参加すべき人
-
-Arborist Callsは、以下の人々に役立ちます。
+## 参加対象者
 
 - プロトコルエンジニアと研究者
-- ノード、ウォレット、SDK、lightwalletインフラストラクチャのdeveloper
-- コンセンサス、ネットワークアップグレード、またはプロトコル依存関係に関わる作業を行う助成金（grant）の受給者
-- 技術的な意思決定を公開の場で追いたいコミュニティメンバー
+- ノード、ウォレット、SDK、ライトウォレットのインフラストラクチャーに携わるデベロッパー
+- コンセンサス、ネットワークアップグレード、またはプロトコルの依存関係に関わる活動を行う助成金（grant）受給者
+- 公開の場での技術的な意思決定を追いたいコミュニティメンバー
 
-## プレイリスト
+## 議論に参加する
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Callプレイリスト"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash研究開発Discord](https://discord.gg/xpzPR53xtU)
+- [Zcashコミュニティフォーラム](https://forum.zcashcommunity.com/)での長文の議論
