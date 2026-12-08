@@ -26207,11 +26207,13 @@
     },
     "Privacy_Tools/PGP_Encryption.md": {
       "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src_commit": "5d2b1b2b043ae78d8faeff550b5025a6865e705d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
+      "served_slug": "privacy-tools/pgp-encryption"
     },
     "Privacy_Tools/Penumbra.md": {
       "src": "sha256:598ee6479c43c4da6ae64461a062d87fc59a82f802dc08860268d0adf29487cc",
@@ -26243,11 +26245,13 @@
     },
     "Privacy_Tools/Tor_and_I2P.md": {
       "src": "sha256:c92ebe75df05f986ded5d380951bbbabccfd988eb386644e0106b0344f769bba",
-      "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
+      "src_commit": "5d2b1b2b043ae78d8faeff550b5025a6865e705d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:f301574b71fef5f7d2cf4b59d8de8913ca8b3a15e18983fd74ca5f4c16bfbb23",
+      "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
       "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
@@ -28147,11 +28151,13 @@
     },
     "guides/Zcash_Improvement_Proposals.md": {
       "src": "sha256:7d636ea542042e8dd83d28d0157830a8ab6b675b5082a627f6ae7cdbc9ce0f04",
-      "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
+      "src_commit": "5d2b1b2b043ae78d8faeff550b5025a6865e705d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:0ba17abe79d5ec0e4135fb313d1e0dd45bc579a99ffa9b595e157966ba434415",
+      "served_slug": "guides/zcash-improvement-proposals"
     },
     "guides/Zcash_Js.md": {
       "src": "sha256:8d87ddbb580e85508d6f9adf263cb046d05b24e75dab8706c8004c0e1eab7120",
