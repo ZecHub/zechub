@@ -4,55 +4,41 @@
 
 # Arborist Calls
 
-Οι Zcash Arborist Calls είναι επαναλαμβανόμενες συναντήσεις ανάπτυξης πρωτοκόλλου που εστιάζουν στον σχεδιασμό αναβαθμίσεων δικτύου, στην εργασία υλοποίησης κόμβων συναίνεσης, στις εξαρτήσεις πορτοφολιών και υποδομών, καθώς και στην έρευνα πρωτοκόλλου.
+Arborist Calls είναι επαναλαμβανόμενες συναντήσεις ανάπτυξης πρωτοκόλλου που φιλοξενούνται από το Zcash Foundation. Εστιάζουν στον σχεδιασμό αναβαθμίσεων δικτύου, στις εργασίες υλοποίησης κόμβων συναίνεσης, στις εξαρτήσεις πορτοφολιών και υποδομών, καθώς και στην έρευνα πρωτοκόλλου. Οποιοσδήποτε μπορεί να παρακολουθήσει τη συζήτηση και κάθε κλήση καταγράφεται.
 
-Η επίσημη σελίδα του Arborist Calls συντηρείται από το Zcash Foundation:
+<LinkButton href="/arborist-calls" label="Αναζήτηση στο αρχείο των κλήσεων" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)****
+<OrgLinks items='[{"label":"Σελίδα του Foundation","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting σημειώσεις","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube λίστα αναπαραγωγής","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community φόρουμ","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Αναζήτησε στο αρχείο των κλήσεων
-  </a>
-</p>
+## Τι καλύπτουν οι κλήσεις
+
+- Σχεδιασμός αναβαθμίσεων δικτύου και υλικοτεχνικός σχεδιασμός της ανάπτυξής τους
+- Ζητήματα υλοποίησης κόμβων συναίνεσης
+- Εξαρτήσεις υποδομών για πορτοφόλια, SDK και lightwallet
+- Έρευνα πρωτοκόλλου και ανοιχτές προτάσεις
+
+## Ηχογραφήσεις
+
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Ηχογραφήσεις από το κανάλι Zcash Foundation" compact="true" />
 
 ## Πώς να συμμετάσχεις
 
-Οι κλήσεις εναλλάσσονται μεταξύ δύο επαναλαμβανόμενων ωρών, ώστε να μπορούν να συμμετέχουν συνεισφέροντες από διαφορετικές περιοχές. Χρησιμοποίησε την επίσημη σελίδα του Zcash Foundation για τα τρέχοντα αρχεία ημερολογίου και τους συνδέσμους Zoom:
+Οι κλήσεις εναλλάσσονται ανάμεσα σε δύο τακτικές ώρες, ώστε να μπορούν να συμμετέχουν συνεισφέροντες από διαφορετικές περιοχές. Η μία από αυτές γίνεται στις **15:00 UTC**. Η σελίδα Arborist Calls του [Zcash Foundation](https://zfnd.org/arborist-calls/) είναι η επίσημη πηγή για τα αρχεία ημερολογίου, τις εγγραφές και τους συνδέσμους των συναντήσεων, καθώς αυτοί οι σύνδεσμοι μπορεί να αλλάξουν.
 
-- **15:00 UTC** ώρα
+## Σημειώσεις και ημερήσιες διατάξεις
 
-Η σελίδα του Foundation είναι η έγκυρη πηγή για συνδέσμους εγγραφής, αρχεία ημερολογίου και πρόσβαση στις συναντήσεις, επειδή οι σύνδεσμοι των συναντήσεων μπορεί να αλλάξουν.
+- [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes): πλήρεις ημερήσιες διατάξεις και πρακτικά
+- [Arborist Calls αρχείο](/arborist-calls): κατάλογος με δυνατότητα αναζήτησης όλων των κλήσεων σε αυτό το wiki, μαζί με τις σημειώσεις τους
+- [Zcash λίστα αναπαραγωγής Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): ηχογραφήσεις στο YouTube
 
-## Σημειώσεις, ατζέντες και εγγραφές
+## Ποιοι πρέπει να συμμετέχουν
 
-- Πλήρεις ατζέντες και πρακτικά: [σημειώσεις arboretum](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Αρχείο με δυνατότητα αναζήτησης σε αυτό το wiki: [Arborist Calls αρχείο](/arborist-calls)
-- Πρόσφατες εγγραφές: [λίστα αναπαραγωγής του Zcash για τις κλήσεις Arborist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Συζήτηση Έρευνας και Ανάπτυξης του Zcash: [Έρευνα και Ανάπτυξη Discord Zcash](https://discord.gg/xpzPR53xtU)
-- Εκτενής συζήτηση: [Φόρουμ κοινότητας Zcash](https://forum.zcashcommunity.com/)
+- Μηχανικοί πρωτοκόλλου και ερευνητές
+- Προγραμματιστές υποδομών κόμβων, πορτοφολιών, SDK και lightwallet
+- Αποδέκτες επιχορηγήσεων των οποίων το έργο σχετίζεται με τη συναίνεση, τις αναβαθμίσεις δικτύου ή τις εξαρτήσεις πρωτοκόλλου
+- Μέλη της κοινότητας που θέλουν να παρακολουθούν τη λήψη τεχνικών αποφάσεων δημόσια
 
-## Ποιοι πρέπει να συμμετάσχουν
+## Συμμετοχή στη συζήτηση
 
-Οι Arborist Calls είναι χρήσιμες για:
-
-- Μηχανικούς και ερευνητές πρωτοκόλλου
-- Προγραμματιστές κόμβων, πορτοφολιών, SDK και υποδομών lightwallet
-- Αποδέκτες επιχορηγήσεων των οποίων η εργασία αφορά τη συναίνεση, αναβαθμίσεις δικτύου ή εξαρτήσεις πρωτοκόλλου
-- Μέλη της κοινότητας που θέλουν να παρακολουθούν δημόσια τη λήψη τεχνικών αποφάσεων
-
-## Λίστα αναπαραγωγής
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash Κοινοτικό φόρουμ](https://forum.zcashcommunity.com/) για συζητήσεις εκτενούς μορφής
