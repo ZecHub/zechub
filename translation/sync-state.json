@@ -35820,11 +35820,13 @@
     },
     "Zcash_Use_Cases/Sign_in_With_Zcash.md": {
       "src": "sha256:c991b5f313e30be2bb7858f614bf86fe3ddeb79fc63eccc645c7da1b75650b55",
-      "src_commit": "9dbb4fcc0af8ed485eed72ec4f0257473436345a",
+      "src_commit": "ebce33988e5fca7f31826823d0f8974ba661c825",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:387399e6239040585a758487687d0fbb8a0957d76dbd3595e6247d4010ad3b64",
+      "served_slug": "zcash-use-cases/sign-in-with-zcash"
     },
     "Zcash_Use_Cases/Where_To_Donate_ZEC.md": {
       "src": "sha256:45d7f6a6946f7d534acadcea2b9e1e006ea5e6c038d51d3f02538064cb22b6a3",
