@@ -28150,11 +28150,13 @@
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
       "src": "sha256:c13a3922a4d3368d43e44b7eabccaf186935c0ac1f6e458f6fad14244aeb0120",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src_commit": "7e08767b37b3bad809da6f8b1bd5242f615e7245",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+handfix+glossary-v2",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:359b90dd4ac83e95999799b3a96acaa97b8c29a4b5d5e1e5e3d51f66fc92437b",
+      "served_slug": "glossary-and-faqs/zechub-hackathon-builders-guide"
     },
     "Privacy_Tools/2FA_Hardware_Devices.md": {
       "src": "sha256:e66a3ad3414eccbb0fd5da6933448090eba89944e1336eb384d2e3bc5309ae11",
