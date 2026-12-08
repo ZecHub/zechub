@@ -6,15 +6,14 @@
 
 > Send a markdown note to a list of shielded addresses as Zcash memos, using Zallet. The recipient list and the note stay off transparent addresses.
 
-A shielded newsletter is a series of shielded transactions. Each output pays a tiny amount to a recipient Unified Address and carries the next slice of the note in the memo field. Zallet builds and sends those transactions. Zebra and Zaino only provide chain data.
+A shielded newsletter is a series of shielded transactions. Each output pays a tiny amount to a recipient Unified Address and carries the next slice of the note in the memo field. Zallet builds and sends those transactions. Zebra only provides chain data.
 
-The scripts live in [`site/tutorials/shieldedNewsletter`](https://github.com/ZecHub/zechub/tree/main/site/tutorials/shieldedNewsletter). They were written for an early Zallet and are not safe to run as-is against the current release. This page is the updated procedure. Checked against Zallet `v0.1.0-beta.3` and the Zallet book as of 7 October 2026.
+The scripts live in [`site/tutorials/shieldedNewsletter`](https://github.com/ZecHub/zechub/tree/main/site/tutorials/shieldedNewsletter). They were written for an early Zallet and are not safe to run as-is against the current release. This page is the updated procedure. Checked against Zallet `v0.1.0-beta.4`, Zebra `7.3.0` and the Zallet book as of 8 December 2026.
 
 ## What you need
 
-- Zebra fully synced, with RPC bound to localhost.
-- Zaino synced against that Zebra node.
-- Zallet `v0.1.0-beta.3` or newer, wallet build, with its RPC bound to localhost. The book lists `z_sendmany` as implemented. A numeric fee is rejected: if you pass `fee`, it must be `null`, because Zallet always uses the ZIP 317 fee.
+- Zebra fully synced on the same machine, with RPC bound to localhost. Zallet `v0.1.0-beta.4` reads Zebra's state directly and no longer uses Zaino. That needs `zebrad` built with the `indexer` feature (`cargo build --release -p zebrad --features indexer` in the Zebra repo; the release binaries and Docker images do not include it) and `indexer_listen_addr = "127.0.0.1:8230"` in the `[rpc]` section of `zebrad.toml`.
+- Zallet `v0.1.0-beta.4` or newer, wallet build, with its RPC bound to localhost. The book lists `z_sendmany` as implemented. A numeric fee is rejected: if you pass `fee`, it must be `null`, because Zallet always uses the ZIP 317 fee.
 - A funded account whose Unified Address can spend shielded funds.
 - Recipient Unified Addresses. A memo on a transparent address is an error.
 
@@ -22,15 +21,46 @@ Do not put a funded address or a cookie in the wiki or in a committed script. Th
 
 ## Configure Zallet
 
-Generate a config with the Zallet that you are running, then point it at Zebra and Zaino. The sample in the old tutorial uses `as_of_version = "0.0.0"` and a personal home path. Treat that file as a snapshot, not a template.
+Generate a config with the Zallet that you are running, then point it at Zebra. The sample in the old tutorial uses `as_of_version = "0.0.0"` and a personal home path. Treat that file as a snapshot, not a template. There is no `zallet init` command.
 
 ```bash
-zallet init
-zallet -c ~/.zallet/zallet.toml start
-zallet -c ~/.zallet/zallet.toml rpc help
+mkdir -p ~/.zallet
+zallet example-config --this-is-beta-code-and-you-will-need-to-recreate-the-example-later
 ```
 
-`rpc help` must list `z_sendmany`, `z_getoperationstatus`, and `z_getoperationresult`. Bind RPC to `127.0.0.1` only.
+In `~/.zallet/zallet.toml`, uncomment and set these lines. The paths are Zebra's default cache directory; use your own home path.
+
+```toml
+[indexer]
+validator_address = "127.0.0.1:8232"
+validator_cookie_path = "/home/<username>/.cache/zebra/.cookie"
+
+[indexer.read_state_service]
+grpc_address = "127.0.0.1:8230"
+zebra_state_path = "/home/<username>/.cache/zebra"
+
+[rpc]
+bind = ["127.0.0.1:28232"]
+```
+
+Then set up wallet encryption and a seed, and start Zallet. `start` keeps running, so leave it in its own terminal.
+
+```bash
+zallet -c ~/.zallet/zallet.toml generate-encryption-identity
+zallet -c ~/.zallet/zallet.toml init-wallet-encryption
+zallet -c ~/.zallet/zallet.toml generate-mnemonic
+zallet -c ~/.zallet/zallet.toml start
+```
+
+A new mnemonic must be backed up before Zallet will create an account or address from it. Until you export it and run `zallet confirm-backup` (see the [Zallet book](https://zcash.github.io/zallet/cli/confirm-backup.html)), `z_getnewaccount` fails with "Please acknowledge that you have backed up the wallet's emergency recovery phrase".
+
+In another terminal, check that the wallet is up and synced. `wallet_tip` should match `node_tip`.
+
+```bash
+zallet -c ~/.zallet/zallet.toml rpc getwalletstatus
+```
+
+`rpc help` lists methods without contacting the wallet, so it does not show that Zallet is running. Bind RPC to `127.0.0.1` only.
 
 ## Recipient list
 
@@ -47,10 +77,12 @@ u1...
 
 Fee is omitted. Zallet computes ZIP 317. Do not pass a number.
 
+Every parameter to `zallet rpc` must be valid JSON, so the sending address needs its own double quotes. A bare `u1...` is rejected with `Invalid parameter` before anything is sent.
+
 ```bash
 MEMO_HEX=$(printf '%s' "$NOTE" | xxd -p -c 9999)
 zallet -c ~/.zallet/zallet.toml rpc z_sendmany \
-  "$FROM_UA" \
+  "\"$FROM_UA\"" \
   "[{\"address\":\"$TO_UA\",\"amount\":0.0001,\"memo\":\"$MEMO_HEX\"}]"
 ```
 
@@ -60,12 +92,11 @@ Privacy policy defaults to `FullPrivacy`. That is the right default for a shield
 
 ## Script defects
 
-These are in the tree as of 8 October 2026. Do not run `shieldNewsletter.sh` until they are fixed.
+These are in the tree as of 8 December 2026. Do not run `shieldNewsletter.sh` until they are fixed.
 
-- `[[ bytesInFile -lt 512 ]]` is missing `$`. The single-memo branch never runs.
 - The chunk loop stores hex, then `hex2ascii` decodes it, then `txBuilderFromFile.sh` encodes it again. The last chunk is not flushed unless a later line overflows 512. A long line is not split. It is sent whole and can exceed the 512-byte memo.
-- `txBuilderFromFile.sh` calls `./zallet rpc` with no config path, and expects the binary in the current directory. Use `zallet -c <config> rpc`.
-- `toCurl.sh` talks to Zebra on port 8232 with a cookie, and calls `getinfo` and `sendmany`. Zallet does not provide `sendmany`. The mine-wait loop also uses `[[ chainHeight -gt temp ]]` without `$`, so it does not wait.
+- `txBuilderFromFile.sh` runs Zallet as `sudo -u zebra /usr/local/bin/zallet -d /var/lib/zallet -c /var/lib/zallet/zallet.toml`. Change the user and paths to match your install.
+- `toCurl.sh` talks to Zebra on port 8232 with a cookie, and calls `getinfo` and `sendmany`. Zallet does not provide `sendmany`. The mine-wait loop calls `toCurl.sh` without `./`, so unless the script is on your `PATH` the call fails and the loop never ends.
 - `z_gettotalbalance 0 true` is passed as extra positional arguments. Check `rpc help z_gettotalbalance` on the binary you run before using that call.
 - Each chunk sends `0.0001` ZEC to every recipient. The ZIP 317 fee is on top. A long note to many addresses spends more than the dust amounts.
 
