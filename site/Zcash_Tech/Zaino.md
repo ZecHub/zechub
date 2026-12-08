@@ -87,6 +87,8 @@ docker compose --env-file .env.<network> --profile indexer up -d
 
 Run the normal Z3 setup first and wait for Zebra to sync before starting dependent services on mainnet or testnet.
 
+> **Mainnet, December 2026: Z3's default Zebra pin predates NU7.** Z3's `docker-compose.yml` still pins `zfnd/zebra:6.2.3`, and its `indexer` profile runs `zainod` 0.6.0. [NU7](/zcash-tech/nu7) activated on Mainnet at block 3,543,405 on 6 November 2026, and Zebra releases before 7.0.0 do not have that activation height, so they cannot follow Mainnet past it. Set `Z3_ZEBRA_IMAGE` to the newest [Zebra release](https://github.com/ZcashFoundation/zebra/releases) before you start the stack, and check that your Zaino release supports NU7 and Zebra 7. Each Zebra release halts on Mainnet at its end-of-support height, a few days to a few weeks after it ships, so upgrade Zebra whenever a new release comes out. See [Z3 Stack](/zcash-tech/z3-stack).
+
 Zaino exposes two kinds of network services. The gRPC service is the lightwallet-facing API. The JSON-RPC service is intended for loopback or trusted private networks unless an external layer provides protection. Do not expose an unauthenticated or unencrypted JSON-RPC endpoint to the public internet.
 
 ## Common Mistakes
