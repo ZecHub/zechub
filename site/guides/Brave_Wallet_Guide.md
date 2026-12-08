@@ -8,7 +8,7 @@ Brave Wallet is a secure, native crypto wallet built directly into the Brave bro
 
 Zcash is one of the only cryptocurrencies offering privacy by default with shielded transactions.
 
-Brave Wallet now supports Orchard shielded ZEC, enabling private transactions without third-party software.
+Brave Wallet supports shielded ZEC, enabling private transactions without third-party software. Current Brave versions send shielded ZEC into the [Ironwood](/zcash-tech/ironwood) pool, which replaced Orchard for new shielded funds at the NU6.3 upgrade (block 3,428,143, July 28, 2026). Funds still in the old Orchard pool stay spendable, but when they move into Ironwood the amount that crosses is public.
 
 Users can now send/receive ZEC without revealing balances or metadata - all within the Brave browser.
 
@@ -83,13 +83,13 @@ Users can now send/receive ZEC without revealing balances or metadata - all with
 
 1. Select ZEC -> Send
 
-2. Paste the recipient's Unified Address or shielded address
+2. Paste the recipient's Unified Address (u1...). For a shielded send it must contain an Orchard receiver; Brave does not accept Sapling (zs...) addresses. A transparent (t1...) address also works, but that payment is public
 
 3. Enter amount
 
 4. Confirm the transaction details
 
-5. Click Send - funds are now transferred privately, using the Orchard pool
+5. Click Send - funds are now transferred privately, using the Ironwood pool
 
 
 ![img4](/content-images/Internet_20250808_172118_4-e6df0f7fe2.webp)
@@ -103,7 +103,7 @@ Here's an explanation for each Zcash address type:
 
 **t-addr (t1...)** - Transparent addresses work like Bitcoin addresses, meaning transactions are public on the blockchain. They are easier to use with non-Zcash wallets but do not provide privacy.
 
-**z-addr (zs...)** - Shielded addresses use Zcash's privacy tech (Sprout/Sapling) to hide the sender, receiver, and amount. Only view keys or the owner can reveal details.
+**z-addr (zs...)** - Sapling shielded addresses hide the sender, receiver, and amount. Only view keys or the owner can reveal details. (The older Sprout pool used zc... addresses.) Brave Wallet cannot send to a zs... address; ask the recipient for a Unified Address.
 
 **UA (u... or QR)** - Unified Addresses combine multiple address types (transparent, shielded, Orchard) into one. This allows maximum compatibility while preferring privacy where possible.
 
