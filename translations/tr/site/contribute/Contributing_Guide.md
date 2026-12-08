@@ -2,19 +2,16 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# ZecHub'ye Katkıda Bulunma
-
-ZecHub, insanların Zcash hakkında bilgi edinmesine yardımcı olur. Bu sayfayı okuyorsanız, katkıda bulunmayı düşündüğünüz için gerçekten çok heyecanlıyız! Yaptığınız her katkı [zechub.wiki](https://www.zechub.wiki/) ve diğer ZecHub sosyal medya hesaplarında yer alacaktır.
-
-### Yeni katkıda bulunanlar
-
-ZecHub hakkında genel bir bakış edinmek için [README](https://github.com/ZecHub/zechub/blob/main/README.md) dosyasını okuyun.
+# ZecHub Katkıda Bulunma
 
 
-### Başlarken
+## Kısaca
 
-ZecHub, topluluk katkılarını yönetmek için GitHub kullanır. GitHub konusunda yeniyseniz endişelenmeyin! ZecHub topluluğuna katkıda bulunan biri olarak nasıl yer alabileceğinizi açıklayacağız. Kabul edilen katkılar için korumalı ZEC cinsinden bahşiş ödüyoruz. Ödül miktarları ZEC içinde sabit değildir — [Ödüller nasıl belirlenir](#how-rewards-are-set) bölümüne bakın. Bu kılavuzda; issue açmaktan pull request (PR) oluşturmaya, incelemeden PR'yi birleştirmeye kadar katkı iş akışına genel bakış edineceksiniz.
-
+- ZecHub, insanların Zcash hakkında bilgi edinmesine yardımcı olur. Katkılar [zechub.wiki](https://zechub.wiki/) sitesinde ve ZecHub sosyal kanallarında yayımlanır.
+- Wiki sayfaları yazabilir veya düzeltebilir, sayfaları çevirebilir, bülten yazabilir, videolar hazırlayabilir, grafikler tasarlayabilir ya da araçlar geliştirebilirsiniz.
+- Kabul edilen çalışmalar için korumalı (shielded) ZEC cinsinden bahşiş verilir. Tutar sabit bir ZEC fiyatına göre değil, [ödül tutarları politikasına](https://bounties.zechub.wiki/docs/bounty-amounts) göre belirlenir.
+- Çalışmalar GitHub üzerinde yürütülür: Bir issue veya pull request (PR) açarsınız, ardından bir bakım sorumlusu inceler.
+- Başlamadan önce [stil kılavuzunu](/contribute/style-guide) izleyin ve [topluluk bağlantılarına](/zcash-community/community-links) katılın.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -27,66 +24,49 @@ ZecHub, topluluk katkılarını yönetmek için GitHub kullanır. GitHub konusun
   />
 </div>
 
+## Nasıl katkıda bulunabilirsiniz
 
-### Sohbete katılın
+1. **Sohbete katılın.** [Discord](https://discord.gg/zcash) kanalına katılın, forumu ve diğer kanalları [topluluk bağlantılarında](/zcash-community/community-links) bulun ve üzerinde çalışmak istediklerinizi paylaşın.
+2. **Genel bakışa göz atın.** [README](https://github.com/ZecHub/zechub/blob/main/README.md), projenin nasıl düzenlendiğini açıklar.
+3. **Bir görev seçin.** [ZEC Bounties](https://bounties.zechub.wiki/), [ZecHub issue'ları](https://github.com/ZecHub/zechub/issues) veya [ZecHub-Wiki issue'ları](https://github.com/ZecHub/zechub-wiki/issues) arasından açık işleri inceleyin ya da kendi fikrinizi önerin.
+4. **Değişikliğinizi yapıp PR açın.** [stil kılavuzunu](/contribute/style-guide) izleyin. Yapısal bir örnek olarak aynı bölümdeki mevcut bir sayfayı kullanın.
+5. **İncelemelere yanıt verin.** PR hazır olduğunda bir bakım sorumlusu PR'ı birleştirir veya PR üzerinde düzenlemeler önerir. Bir incelemeciye ihtiyacınız varsa [Discord](https://discord.gg/zcash) üzerindeki #zechub kanalında sorun.
 
-Öncelikle [topluluk bağlantılarımızdaki](https://zechub.wiki/zcash-community/community-links) sohbete katılın.
+GitHub konusunda yeniyseniz yukarıdaki video, issue açmaktan PR'ı birleştirmeye kadar iş akışını adım adım gösterir.
 
-### Stil Kılavuzları
+## Katkıda bulunabilecekleriniz
 
-ZecHub'ye yapılan her katkı, [ZecHub stil kılavuzuna](https://zechub.wiki/contribute/style-guide) uymalıdır. Buna wiki'ler, dokümanlar ve sosyal medya içerikleri dahildir.
+| Katkı | Açıklama | Başlangıç |
+| --- | --- | --- |
+| Geliştirme çalışması | Wiki, cüzdanlar veya uygulamalar gibi Zcash ekosisteminin geliştirilmesine yardımcı olan onaylı çalışmalar | [ZEC Bounties](https://bounties.zechub.wiki/) üzerinden bir görev seçin veya görev önerin |
+| Wiki: yeni sayfa | Zcash, ZEC kullanım alanları, yeni kullanıcı kılavuzları, topluluk ve ekosistem ile gizlilik araçları hakkında eğitim materyalleri | Wiki'de eksik konuları kontrol edin, ardından depoya PR açın |
+| Wiki: çeviri | Mevcut bir sayfayı kendi dilinize çevirin | [çeviri eşitleme notlarına](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) bakın |
+| Wiki: düzenleme veya düzeltme | Güncelliğini yitirmiş bir ifadeyi, yazım hatasını veya bozuk bağlantıyı düzeltin | Sayfanın altındaki düzenleme bağlantısını kullanıp PR gönderin |
+| Bülten: yeni sayı | Haftalık ekosistem bültenini yazın | [Discord](https://discord.gg/zcash) üzerindeki #zecweekly kanalında editörlere mesaj gönderin, ardından [bülten talimatlarını](/contribute/zecweekly-newsletter) izleyin |
+| Bülten: çeviri | Bülteni kendi dilinize çevirin | Ekibe dili ve yayımlayacağınız kanalı bildirin |
+| Video eğitimleri | Zcash uygulamaları hakkında eğitimler | zechub/tutorials deposuna PR açın veya videoyu [Discord](https://discord.gg/zcash) üzerindeki #video-content kanalına gönderin |
+| Podcast veya program | Haber programı, podcast ya da söyleşi | Fikrinizi [Discord](https://discord.gg/zcash) üzerindeki #video-content kanalında açıklayın. Daha büyük ödüller için DAO önerisi gerekir |
+| Yaratıcı gönderiler | Kısa videolar, GIF'ler, memeler, küçük resimler | Stil kılavuzuna uyun ve [Discord](https://discord.gg/zcash) üzerindeki #design kanalında sorun |
 
-### Katkıda bulunma yolları
+Başka bir fikriniz mi var? [Discord](https://discord.gg/zcash) üzerindeki #general kanalında ekibe anlatın; DAO bu fikri destekleyip desteklemeyeceğine karar verebilir.
 
-ZecHub, Zcash kullanıcıları ve geliştiricileri için destek ve kaynak sağlamayı amaçlayan, topluluk odaklı bir projedir. Haftalık bültenimiz için yazarak, bilgi tabanımıza katkıda bulunarak veya geliştirme projelerinde yardımcı olarak ZecHub'ye dahil olmanın birçok yolu vardır.
+## Wiki sayfaları
 
-Bunlar, ZecHub'nin şu anda kabul ettiği katkı türleridir:
+Wiki şu konuları kapsar:
 
-### Ödüller nasıl belirlenir
+- Zcash ve ilgili teknolojiler
+- ZEC kullanım alanları
+- Yeni kullanıcı kılavuzları
+- Zcash topluluğu ve ekosistemi
+- Gizlilik ekosistemi ve araçları
 
-Bahşişler korumalı ZEC cinsinden ödenir. Aşağıdaki başlıklarda önceden yer alan ZEC sayıları, eski bir ZEC/USD kurundaki geçmiş anlık görüntülerdi. Bunları güncel oranlar olarak değerlendirmeyin.
+Bir sayfa yazarken veya değiştirirken [stil kılavuzunu](/contribute/style-guide) izleyin: Kısaca bölümüyle başlayın, iddialarınızı kaynaklandırın ve güncelliğini yitirebilecek “en yeni” veya “son güncelleme” gibi ifadelerden kaçının.
 
-Bir miktar nasıl seçilir:
+Wiki sayfalarının çevirileri, kaynak karma değeri manifestiyle İngilizce kaynaklarına göre izlenir. [çeviri eşitleme notlarında](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) güncelliğini yitirmiş çevirilerin tespiti, eşitleme iş akışı ve korunan terimlerin doğrulanması ele alınır. ZecHub Global çeviri hız sınırı haftada 10 sayfadır.
 
-1. Çalışmayı [ödül miktarları politikasındaki](https://bounties.zechub.wiki/docs/bounty-amounts) bir USD aralığıyla eşleştirin.
-2. Bu aralık içinde bir hedef seçin — otomatik olarak en üst değeri değil.
-3. Herkese açık bir ZEC/USD spot fiyatından dönüşüm yapın ve ödül için ZEC girin:
+## Video eğitimleri
 
-```
-zec_to_enter = usd_target / zec_usd_spot
-```
-
-4 ondalık basamağa yuvarlayın. Politika dosyası tek doğruluk kaynağıdır. Bu sayfa ile o dosya çelişirse politika geçerlidir.
-
-Ücretli çalışmalar [ZEC Bounties](https://bounties.zechub.wiki/) üzerinde listelenir.
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="ZecBounties Explained | Earn ZEC by Contributing"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-Birbirinden farklı üç durum:
-
-1. **Birleştirildi** — PR depoya kabul edildi.
-2. **Ödül onaylandı** — bir sponsor veya DAO, bir ödül borçlu olunduğunu ve miktarını kabul eder.
-3. **Ödendi** — ZEC korumalı Unified Address adresinize ulaşır.
-
-Bir katkının birleştirilmesi tek başına ödülü onaylamaz. Onaylanmış bir ödül, tamamlanmış ödeme değildir.
-
-#### Geliştirme Çalışması
-
-Zcash ekosisteminin oluşturulmasına yardımcı olan tüm onaylanmış geliştirme çalışmaları. Buna wiki'miz, yeni cüzdanlar veya düşünebileceğiniz herhangi bir uygulama dahil olabilir.
-
-#### Zcash Eğitimleri (video)
-
-Aşağıda örnek bir eğitim bulabilirsiniz:
-
+Zcash uygulamaları hakkında eğitim videoları memnuniyetle karşılanır. Bir video ölçütleri karşılıyorsa ZecHub videoyu yayımlar ve size bahşiş verir. İşte bir örnek:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -99,70 +79,51 @@ Aşağıda örnek bir eğitim bulabilirsiniz:
   />
 </div>
 
-Zcash uygulamaları hakkında eğitimler oluşturup paylaşın ve ödül kazanın. zechub/tutorials için PR gönderin veya videoyu Discord içindeki #video-content kanalına yollayın. Video ölçütlerimizi karşılıyorsa paylaşır ve size bahşiş veririz.
+## Ödüller
 
-#### ZecHub Wiki - yayımlanan yeni wiki sayfası
+Bahşişler korumalı ZEC cinsinden ödenir. Ödül sabit bir ZEC tutarı değildir.
 
-Wiki sitemiz, Zcash eğitim materyallerini kolay ve anlaşılır bir formatta sunar. Zcash, canlı bir topluluğa sahip çok gelişmiş bir teknolojidir; bu nedenle oluşturmamız gereken daha fazla dokümantasyon var. Amacımız şu konularda dokümantasyon oluşturmaktır:
+1. **Çalışmayı**, [ödül tutarları politikasındaki](https://bounties.zechub.wiki/docs/bounty-amounts) bir ABD doları aralığıyla eşleştirin.
+2. **Bu aralık içinde** bir hedef tutar seçin. Bu tutar otomatik olarak en yüksek tutar olmaz.
+3. **Dönüştürün:** Herkese açık anlık ZEC/ABD doları fiyatını kullanıp ödül için ZEC tutarını girin.
 
 ```
-- Zcash and its related technologies
-- ZEC (Zcash currency) Use cases
-- New User Guides
-- Zcash Community and Ecosystem
-- Privacy Ecosystem & Tools
+zec_to_enter = usd_target / zec_usd_spot
 ```
 
-Bunlar oldukça geniş alanlardır, dolayısıyla üzerinde çalışılacak çok şey vardır. İlham almak isterseniz mevcut [wiki-docs sitemize](https://zechub.wiki/) göz atın ve nelerin eksik olduğunu görün. Ne yazmak istediğinizi belirledikten sonra değişikliklerinizi yapmaya başlayın ve ZecHub deposuna nasıl PR göndereceğinizi öğrenin. Tüm dokümanlarımız bu depoda oluşturulur ve korunur. Bir wiki sayfası yazarken [ZecHub stil kılavuzunu](https://zechub.wiki/contribute/style-guide) izleyin ve yapısal referans olarak aynı bölümdeki mevcut bir sayfayı kullanın. PR gönderdikten sonra lütfen Discord'un #zechub bölümünde @dismad, @squirrel veya @vito'ya mesaj gönderin; PR'nizi inceleyip siteye eklenmeye hazırsa birleştireceklerdir. Birleştirilirse dokümanı ZecHub web sitesine ekleyeceklerdir. Doküman hazır değilse PR içinde size düzenleme önerilerinde bulunacaklardır.
+4 ondalık basamağa yuvarlayın. Politika dosyası esas alınacak kaynaktır. Bu sayfa ile dosyadaki bilgiler çelişirse politika geçerlidir. Ücretli çalışmalar [ZEC Bounties](https://bounties.zechub.wiki/) üzerinde listelenir.
 
-#### ZecHub Wiki - çevrilmiş wiki sayfası
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
+    title="ZecBounties Explained | Earn ZEC by Contributing"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
 
-ZecHub'nin amacı, Zcash topluluğundaki herkesin katkıda bulunabileceği açık kaynaklı bir eğitim merkezi sağlamaktır. Merkezin en büyük başarılarından biri, topluluk üyelerinin ZecHub materyallerini kendi yerel dillerine çevirdiğini görmektir.
+Bu 3 durum birbirinden farklıdır:
 
-Not: ZecHub Global sayfa çeviri oran sınırı haftada 10 sayfadır.
+1. **Birleştirildi.** PR depoya kabul edilir.
+2. **Ödül onaylandı.** Bir sponsor veya DAO ödül ödenmesi gerektiğini ve tutarını kabul eder.
+3. **Ödendi.** ZEC, korumalı birleşik adresinize ulaşır.
 
-`translations/<locale>/site/` altındaki seçilmiş yerel sayfalar, kaynak karması manifesti aracılığıyla İngilizce kaynaklarıyla karşılaştırılır. Güncelliğini yitirme tespiti, senkronizasyon iş akışı ve korunan terimlerin doğrulanması için [translation/README-sync.md](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) dosyasına bakın.
+Bir katkının birleştirilmesi tek başına ödül onayı anlamına gelmez; ödülün onaylanması da ödemenin tamamlandığı anlamına gelmez.
 
-#### ZecHub Wiki - mevcut bir dokümanda düzenleme
+Ödeme almak için adınızı ve korumalı bir adresi içeren katkıda bulunan beyan formunu doldurun. Form için [ZecHub](/contribute/help-build-zechub) sayfasına bakın.
 
-Dokümanlardaki bilgilerimiz bazen tam olarak doğru olmayabilir. Sorun değil. Bu yüzden onları açık kaynaklı yapıyoruz! Bir wiki dokümanında değişiklik gerektiren bir şey bulursanız lütfen dokümanın alt bilgisine gidin (GitHub sayfasına bağlantı verir) ve PR aracılığıyla bir değişiklik önerin.
+## Sık yapılan hatalar
 
-#### ZecHub Wiki - düzeltilen bozuk bağlantı
+- **Sormadan işe başlamak.** Aynı sayfada iki kişinin çalışmasını önlemek için yazmayı planladığınız şeyi [Discord](https://discord.gg/zcash) üzerinde paylaşın.
+- **Değişebilecek ayrıntıları kopyalamak.** Sürümleri veya tutarları kopyalayıp yapıştırmak yerine resmi kaynağa bağlantı verin.
+- **Birleştirilen PR'ın ödendiğini varsaymak.** Yukarıdaki 3 durumu kontrol edin.
+- **Stil kılavuzunu atlamak.** İncelemeciler sizden değişiklik yapmanızı isteyecektir.
 
-Bir bağlantının bozuk olduğunu veya önemli bir şeyin yanlış yazıldığını fark ederseniz lütfen dokümanın alt bilgisine gidin (GitHub sayfasına bağlantı verir) ve PR aracılığıyla değişikliği önerin.
+## İlgili sayfalar
 
-#### Bülten - yeni sayı
-
-Ekosistemin haftalık bültenini hazırlıyoruz. Bu, dahil olmanın çok kolay bir yoludur! Bülten her cuma veya cumartesi yayımlanır. Bir bülten yazmak istiyorsanız, haber vermek için Discord içindeki #zecweekly bölümünde @squirrel'a mesaj gönderin.
-
-Bunu yaptıktan sonra [bu deponun bülten bölümüne](/newsletter/newsletterbasics.md) giderek bültenin yeni bir sayısını oluşturmak için pull request gönderebilirsiniz. Lütfen bu [şablonda](/newsletter/newslettertemplate.md) kullanılan biçimi izleyin.
-
-Bunu yaptıktan sonra @squirrel veya (Discord içinde) bültenin yeni sayısının hazır olduğunu görecek, inceleyecek ve ardından depoya birleştirecektir. Birleştirildikten sonra içeriği alıp Substack üzerinden paylaşacaklardır.
-
-#### Bülten - çeviri
-
-Şu anda İspanyolca, Portekizce ve Rusça sayılarımız var. Çevrilmiş sürümler kendi sosyal medya hesaplarında paylaşılır ve ZecHub sosyal medya aracılığıyla bunları elimizden geldiğince yaygınlaştırmaya çalışırız.
-
-Bülteni yerel dilinize çevirmek istiyorsanız, yayını koordine edebilmemiz için hangi kanaldan paylaşacağınızı ve bülteni hangi dilde yayımlayacağınızı bize bildirin.
-
-#### Podcast - ZecHub sosyal medya hesaplarında yayımlanan bölüm
-
-Bir haber programı, podcast, Twitter konuşması veya başka bir video/ses içeriği için fikriniz var mı? Discord içindeki #video-content kanalında bize söyleyin, konuşalım.
-
-Bu tür içeriklerin ödülleri biraz daha büyüktür; bu nedenle harcama onaylanmadan önce ZecHub DAO'suna bir teklif sunulması gerekir.
-
-#### Yaratıcı sosyal medya gönderileri
-
-Sosyal medyamız için yeni ve ilgi çekici içerikler istiyoruz. Kısa videolar, GIF'ler, memler ve diğer yaratıcı gönderiler, [ZecHub stil kılavuzuyla](https://zechub.wiki/contribute/style-guide) eşleştiğinde kabul edilir. Ödül miktarı [ödül miktarları politikasını](https://bounties.zechub.wiki/docs/bounty-amounts) izler.
-
-Bültenimiz ve podcast'imiz için küçük görseller de tasarlayabilirsiniz. Tasarım yeteneğiniz varsa Discord içindeki #design kanalında bize mesaj gönderin.
-
-#### Başka fikirleriniz mi var? Bize bildirin!
-
-Başka bir öneriniz var mı? Discord içindeki #general kanalında bize söyleyin. Bunu tartışabilir ve ZecHub DAO'sunun destekleyip desteklemeyeceğini görebiliriz.
-
-### Bitirmek için
-
-Sektörün en saygın protokollerinden birine katkıda bulunmaya başlamaktan lütfen çekinmeyin. Bu, Zcash'ye dahil olmanın harika bir yoludur. Katkıda bulunma hakkında herhangi bir sorunuz varsa lütfen [Discord](#join-the-conversation) üzerinden bize bildirin.
-
-Teşekkürler!
+- [Stil kılavuzu](/contribute/style-guide): ZecHub için nasıl yazılır
+- [ZecHub](/contribute/help-build-zechub): Yardımcı olmanın diğer yolları ve katkıda bulunanlar formu
+- [ZecHub DAO](/contribute/zechub-dao): Fonlama kararlarının nasıl alındığı
+- [Topluluk bağlantıları](/zcash-community/community-links): Discord, forum ve diğer kanallar
