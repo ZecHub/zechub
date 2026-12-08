@@ -15986,11 +15986,13 @@
   "ha": {
     "Glossary_and_FAQs/FAQ.md": {
       "src": "sha256:315780d1aa30b27b77b28c579b127a0c394ea1650eddf517431188e3cd15dce9",
-      "src_commit": "cfb9fc05a14af17f6dd7ccd9d6f89d59fc580c77",
+      "src_commit": "8ddaa2e2ea99e9c3eb21cb6e69e3cf267f203ee6",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-6-luna",
-      "edited": false
+      "edited": false,
+      "served_hash": "sha256:a218b02ebb67c8462ac9a216cb607c47665f2354d14e891f59a7a2e685583800",
+      "served_slug": "glossary-and-faqs/faq"
     },
     "Glossary_and_FAQs/Gallery.md": {
       "src": "sha256:5486fc9ed9afb332e7287dec81b5bc41178679448cc4aa67d16b89f52a5d07ea",
