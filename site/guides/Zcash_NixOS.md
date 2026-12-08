@@ -16,19 +16,21 @@
 
 ## What it packages
 
-Versions pinned on `main` as of 18 November 2026. The project bumps them as upstream releases land (on 17 November alone: Zebra 7.1.0, Zakura 1.8.9, Zinder 0.16.4), so check [`packages/`](https://github.com/cypherpunktech/zcash.nix/tree/main/packages) for the current pins.
+Versions pinned on `main` as of 8 December 2026. The project bumps them as upstream releases land, so check [`packages/`](https://github.com/cypherpunktech/zcash.nix/tree/main/packages) for the current pins.
 
 | Package | What it is | Pinned | Binaries |
 | --- | --- | --- | --- |
-| `zakura` | [Zakura](/zcash-tech/zakura-node) full node | 1.8.9 | `zakurad`, `zakura-prune-state`, `zakura-rollback-state` |
-| `zebra` | The Zcash Foundation's [Zebra](/zcash-tech/zebra-full-node) node | 7.1.0 | `zebrad` |
+| `zakura` | [Zakura](/zcash-tech/zakura-node) full node | 1.9.0 | `zakurad`, `zakura-prune-state`, `zakura-rollback-state` |
+| `zebra` | The Zcash Foundation's [Zebra](/zcash-tech/zebra-full-node) node | 7.2.0 | `zebrad` |
 | `zaino` | Zingo Labs' indexer and light-wallet server ([Zaino](/zcash-tech/zaino)) | 0.10.2 | `zainod` |
-| `zinder` | The Zcash Foundation's alpha indexer ([Zinder](/zcash-tech/zinder)) | 0.16.4 | `zinder-ingest`, `zinder-projector`, `zinder-query`, `zinder-compat-lightwalletd` |
-| `ztreamer` | Light-wallet server with an embedded Zakura node | unstable snapshot (17 November 2026) | `ztreamerd` |
-| `lightwalletd` | The Go light-client server ([Lightwallet Nodes](/zcash-tech/lightwallet-nodes)) | 0.6.1 | `lightwalletd` |
+| `zinder` | The Zcash Foundation's alpha indexer ([Zinder](/zcash-tech/zinder)) | 0.17.0 | `zinder-ingest`, `zinder-projector`, `zinder-query`, `zinder-compat-lightwalletd` |
+| `ztreamer` | Light-wallet server with an embedded Zakura node | unstable snapshot (7 December 2026) | `ztreamerd` |
+| `lightwalletd` | The Go light-client server ([Lightwallet Nodes](/zcash-tech/lightwallet-nodes)) | 0.6.3 | `lightwalletd` |
 | `lightwalletd-rs` | A Rust light-client server | 0.2.0 | `lightwalletd-rs` |
 | `zallet` | The RPC wallet that replaces zcashd's wallet | 0.1.0-beta.3 | `zallet` |
 | `zpay` | Payments facilitator for x402 and MPP | unstable snapshot (21 July 2026) | `zpay-runtime`, `zspend-runtime` |
+
+> **Pinned node releases stop on Mainnet.** Each Zebra and Zakura release halts on Mainnet at its end-of-support height, a few days to a few weeks after it ships. When a new [Zebra](https://github.com/ZcashFoundation/zebra/releases) or [Zakura](https://github.com/zakura-core/zakura/releases) release comes out, check that [`packages/`](https://github.com/cypherpunktech/zcash.nix/tree/main/packages) has picked it up, then run `nix flake update zcash-nix` and rebuild. The `zallet` package is still on 0.1.0-beta.3, which predates [NU7](/zcash-tech/nu7). Zallet follows NU7 from [v0.1.0-beta.4](https://github.com/zcash/zallet/releases/tag/v0.1.0-beta.4), so don't run the packaged Zallet on Mainnet until it reaches that version.
 
 There is no zcashd package: zcashd is retired (see [Full Nodes](/zcash-tech/full-nodes)).
 
