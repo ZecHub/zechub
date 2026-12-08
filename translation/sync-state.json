@@ -35724,11 +35724,13 @@
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
       "src": "sha256:5b7e4d0f6d395177aad7d30a86169d9580860924cc9f0f9f453dfe37066f79b2",
-      "src_commit": "b1eb2f5a4ba62c739a4c5dd9ee85500743e442e0",
+      "src_commit": "8c0ef3156c8496bb76c7025cb282d7a63a051164",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:4ae03aca7e9aaa67063f7348736182875dca13319a411ba99beb66bdcb827620",
+      "served_slug": "zcash-use-cases/accept-private-donations-as-a-us-nonprofit"
     },
     "Zcash_Use_Cases/Donate_ZEC_And_Claim_A_US_Tax_Deduction.md": {
       "src": "sha256:2bbb453e6d8419d2ba893a9032556ec1701c5e34dc895a28a863a8725c30f5b9",
@@ -35780,19 +35782,23 @@
     },
     "Zcash_Use_Cases/Private_Community_Treasury.md": {
       "src": "sha256:7b965bae7a3f84769265a4b6601d6cb911cd8b6720423215554e8be4ceeb966a",
-      "src_commit": "b1eb2f5a4ba62c739a4c5dd9ee85500743e442e0",
+      "src_commit": "8c0ef3156c8496bb76c7025cb282d7a63a051164",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:402e8bcdb7d87cfecc36d790810ca58ac7470bd24bf1a9292026d91267c2a597",
+      "served_slug": "zcash-use-cases/private-community-treasury"
     },
     "Zcash_Use_Cases/Receive_Donations_Privately.md": {
       "src": "sha256:bae1400406d515cb6784dca6fedd2fcd2937cd59b487f8876271fefdace57654",
-      "src_commit": "b1eb2f5a4ba62c739a4c5dd9ee85500743e442e0",
+      "src_commit": "8c0ef3156c8496bb76c7025cb282d7a63a051164",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:49cee95e2cd036c5a1473f94adec5731c43eb3f4eb9fe967180ac6a27913d7b4",
+      "served_slug": "zcash-use-cases/receive-donations-privately"
     },
     "Zcash_Use_Cases/Run_A_ZEC_Fundraising_Campaign.md": {
       "src": "sha256:ff4e65b72ab486d7dc066cf4bc0e22d218d74e021e30516f7d997646f50e0002",
