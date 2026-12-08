@@ -9979,11 +9979,13 @@
     },
     "Privacy_Tools/Secure_Messengers.md": {
       "src": "sha256:02bebe376d2d8c9fbd4553e71c07155c450100d2b75cce2ddcc3351d1100aa0f",
-      "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
+      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:c47b30a252f96741c0560fabfb799078ad785955f1be48c3bdc907254866717d",
+      "served_slug": "privacy-tools/secure-messengers"
     },
     "Privacy_Tools/Shade_Protocol.md": {
       "src": "sha256:438fd4d57d941a1cb51bd61f1340fccae99ed2acd811bc5035a8f48f124716d2",
@@ -10014,11 +10016,13 @@
     },
     "Privacy_Tools/Web_Browsers.md": {
       "src": "sha256:38e97f7615b63b92fc2623abe9d40dd9543f86216cf97a7c9a701219f8bbca9c",
-      "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
+      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:9d617040fb7b063f5676c234e180277e1ac249f03e87bc724649c988326ec2c2",
+      "served_slug": "privacy-tools/web-browsers"
     },
     "Research/Dash_Zcash_Orchard_Integration.md": {
       "src": "sha256:9349c41f4f5fd2f1ebc48f76dee9c3a67b3d6647469bde9219ef94e48258bc3e",
