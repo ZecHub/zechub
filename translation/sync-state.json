@@ -7328,11 +7328,13 @@
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
       "src": "sha256:5b7e4d0f6d395177aad7d30a86169d9580860924cc9f0f9f453dfe37066f79b2",
-      "src_commit": "c9913ba0882b6e6420fd5016f24ece80c3e2ac22",
+      "src_commit": "46a3e548fcd305ce166be9c33ab772e759136fd5",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:4ae03aca7e9aaa67063f7348736182875dca13319a411ba99beb66bdcb827620",
+      "served_slug": "zcash-use-cases/accept-private-donations-as-a-us-nonprofit"
     },
     "Zcash_Use_Cases/Donate_ZEC_And_Claim_A_US_Tax_Deduction.md": {
       "src": "sha256:2bbb453e6d8419d2ba893a9032556ec1701c5e34dc895a28a863a8725c30f5b9",
