@@ -7168,20 +7168,23 @@
     },
     "Zcash_Tech/Shielded_Cold_Signing.md": {
       "src": "sha256:a0ba6e5a699218d5226a94c2577c74fb0ce5aa77b19233729e0bd4e818b35d60",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src_commit": "c1e9507fc050b9b5d6fe743be93ef8fc82325af0",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-6-luna",
-      "edited": false
+      "edited": false,
+      "served_hash": "sha256:5d3325f7e51d59f2b01e038fd80489ae605ecc586564c9ef98a891268f51bbc2",
+      "served_slug": "zcash-tech/shielded-cold-signing"
     },
     "Zcash_Tech/Sprout.md": {
       "src": "sha256:0632a7ca215b206d8e8d72c8a823decdf9d9295944f241079bed47a7d614aa01",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src_commit": "c1e9507fc050b9b5d6fe743be93ef8fc82325af0",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-sol parallel-shard v2",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
       "edited": false,
-      "dst": "sha256:9f454a68fce270eea46b5d8cbe6a972bd1d490ae6b4f10b3bc6a9eff692fa1ad"
+      "served_hash": "sha256:13de47e599decaa80c97dc74e1fd4fad3004fee8b57ab3c36b5bde66515c18bb",
+      "served_slug": "zcash-tech/sprout"
     },
     "Zcash_Tech/The_Turnstile.md": {
       "src": "sha256:4c6896c5e9ebb2b452a0cbd94e566c8ebacfd97efd32fae88e8aeff923ab8722",
@@ -7513,11 +7516,13 @@
     },
     "Zero_to_Zero_Knowledge/TEEs.md": {
       "src": "sha256:d598fd7822f027403e6e3ffe8826a187c21696405a2342b91d55f36bad60ac88",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src_commit": "c1e9507fc050b9b5d6fe743be93ef8fc82325af0",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:bce7c1f2caf2c370524dc66cd3484cf3b46190d990b1e99c25bf33dc99dfbcb1",
+      "served_slug": "zero-to-zero-knowledge/tees"
     },
     "Zero_to_Zero_Knowledge/Zcash_Addresses.md": {
       "src": "sha256:6da1f972342269eadb9c239a570a2ab8c38531a0241f2094a22560bbd6d244ab",
