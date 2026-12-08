@@ -220,7 +220,7 @@
   "guides/Nym_VPN.md": "Nym VPN",
   "guides/Raspberry_Pi_4_Full_Node.md": "اجرای فول‌نود روی Raspberry Pi 4 (Zebra + Zallet)",
   "guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md": "Zebra lightwalletd روی RPi5 با Zingo",
-  "guides/Raspberry_pi_4_Zebra_Node.md": "Raspberry راهنمای Pi 4 برای اجرای Zebra",
+  "guides/Raspberry_pi_4_Zebra_Node.md": "راهنمای Raspberry Pi 4 برای اجرای Zebra",
   "guides/ShapeShift_Zcash.md": "ShapeShift و Zcash: معاملات غیرمتمرکز با اولویت حریم خصوصی",
   "guides/Thus_Spoke_Zakura_Akash.md": "چنین گفت Zakura روی Akash (Regtest)",
   "guides/Thus_Spoke_Zakura_Local.md": "Thus Spoke Zakura (THS) — توسعه محلی Regtest",
