@@ -41446,11 +41446,13 @@
     },
     "Zcash_Tech/NU7.md": {
       "src": "sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "src_commit": "513865484dd68b83b99638438c69850a19a63b42",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:6d0eb44409bd1a7d76319a9043e68764870c826b642e25dcddf566639fa3a4f7",
+      "served_slug": "zcash-tech/nu7"
     },
     "Zcash_Tech/Network_Sustainability_Mechanism.md": {
       "src": "sha256:3d5bbd48f16169265801fa4193946ce8a4962162a3f9334c79814d2aea761ddb",
@@ -41494,11 +41496,13 @@
     },
     "Zcash_Tech/Pepper_Sync.md": {
       "src": "sha256:ed956e0d11fcc81af5438d809f70335d86628224d19f991aa2186cea8f8fa76a",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "src_commit": "513865484dd68b83b99638438c69850a19a63b42",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:855998cb36132aa6d2206794343f9a64f768d76d8a739404cfa57c39bfb2ebd7",
+      "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
       "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
