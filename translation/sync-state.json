@@ -29521,11 +29521,13 @@
     },
     "Zcash_Tech/Zakura_Node.md": {
       "src": "sha256:858858e3ed124f1b00473dd2f75b7a93bf8878fd9666ed111415bc33945310fc",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src_commit": "a16c08b62c6bb2287bae40cdd8f87ac513c4e198",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:efcc3b09af68f412027d9c5e3017b1e1f76a8b3a36149c4f6cd6d813e86476d2",
+      "served_slug": "zcash-tech/zakura-node"
     },
     "Zcash_Tech/Zallet.md": {
       "src": "sha256:464cfd5705a59c1b07c813a01f3760febb04843f90c78bdc91068c4a02eddd72",
@@ -29747,11 +29749,13 @@
     },
     "Zero_to_Zero_Knowledge/Mnemonic_Seed_Phrases.md": {
       "src": "sha256:fd6725efaa2568b252c585661c3f7ccbe4491d9f0f23c8378dfa3a4310752f94",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src_commit": "a16c08b62c6bb2287bae40cdd8f87ac513c4e198",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:2e7f8d3fe33020b60344221f0640db187108861e8014b17e854dd95610e0227e",
+      "served_slug": "zero-to-zero-knowledge/mnemonic-seed-phrases"
     },
     "Zero_to_Zero_Knowledge/Podcasts/Podcasts.md": {
       "src": "sha256:0a816b3611fc9633514a5d3946ba00f63521d6ce7140da8bd96084564ada5c32",
@@ -29821,11 +29825,13 @@
     },
     "Zero_to_Zero_Knowledge/Zcash_Addresses.md": {
       "src": "sha256:6da1f972342269eadb9c239a570a2ab8c38531a0241f2094a22560bbd6d244ab",
-      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
+      "src_commit": "a16c08b62c6bb2287bae40cdd8f87ac513c4e198",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:37117e045401de207903d57b4519040ecc7de568a67721ba230c50139d3866f8",
+      "served_slug": "zero-to-zero-knowledge/zcash-addresses"
     },
     "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
       "src": "sha256:f2bca220cfc8b824b4d9f940e1543965a9d91d75645a1105d242766e01b9b8ae",
