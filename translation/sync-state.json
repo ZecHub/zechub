@@ -23305,11 +23305,13 @@
     },
     "Zcash_Tech/Shielded_Coinholder_Voting.md": {
       "src": "sha256:8dc9e5c5ab4e39899ef3ad8c4b41002a4e07a9d4eb1c6da01d801adc23302b18",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src_commit": "d9cda056e3dd9c2432ae06b084a45d83873311c2",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:e6acd8a2612c85dfa0e6c14f0cd61f44e94aa9f34dd73ba3f3943ea694857060",
+      "served_slug": "zcash-tech/shielded-coinholder-voting"
     },
     "Zcash_Tech/Shielded_Cold_Signing.md": {
       "src": "sha256:a0ba6e5a699218d5226a94c2577c74fb0ce5aa77b19233729e0bd4e818b35d60",
@@ -23628,11 +23630,13 @@
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
       "src": "sha256:ee54fd0aba2a03a90910174e90fed831e0493f7242b5a23b3307d87ade99633d",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src_commit": "d9cda056e3dd9c2432ae06b084a45d83873311c2",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:2b6be049d18dc770f04585817fa7578c794c1f0097d3186e3e2c109305061743",
+      "served_slug": "zero-to-zero-knowledge/lelantus"
     },
     "Zero_to_Zero_Knowledge/Mnemonic_Seed_Phrases.md": {
       "src": "sha256:fd6725efaa2568b252c585661c3f7ccbe4491d9f0f23c8378dfa3a4310752f94",
