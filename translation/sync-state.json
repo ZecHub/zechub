@@ -14109,11 +14109,13 @@
     },
     "Privacy_Tools/Shade_Protocol.md": {
       "src": "sha256:438fd4d57d941a1cb51bd61f1340fccae99ed2acd811bc5035a8f48f124716d2",
-      "src_commit": "30a3c1446684a173a6c8ddd691a9e0f8f7b9dda4",
+      "src_commit": "92692f9cdf11d9474dbb3db6e7cb8e9947ba5b46",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:bcd9c2611e001edcdd6b737810b708aebd115e81d246e82a71a8d66639e5bcf2",
+      "served_slug": "privacy-tools/shade-protocol"
     },
     "Privacy_Tools/Tor_and_I2P.md": {
       "src": "sha256:c92ebe75df05f986ded5d380951bbbabccfd988eb386644e0106b0344f769bba",
