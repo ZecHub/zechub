@@ -6788,11 +6788,13 @@
     },
     "Zcash_Organizations/Electric_Coin_Company.md": {
       "src": "sha256:49a1ddaa2a10431f5528fe322a21dd095aa0f16c38dc1ca4bbfabfbcc2db5f2d",
-      "src_commit": "07787fa757e24df03458bca7d68cc9eb4cc3b298",
+      "src_commit": "66800e4800f914d78e3fcffe824ba44e19935547",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen+handfix",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:e7ab2aa3c67d8d80fd1afc4384ea581cbda2f88c1ed1e3ab0136e9c95e19fc1d",
+      "served_slug": "zcash-organizations/electric-coin-company"
     },
     "Zcash_Organizations/Financial_Privacy_Foundation.md": {
       "src": "sha256:bd70fa067636e3773cd73089f61c9c8b577655d6e4c88be80c67c9653a10099a",
