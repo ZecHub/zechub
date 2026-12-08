@@ -1,16 +1,16 @@
-# Arti: Rust içinde Tor istemcisi
+# Arti: Rust içindeki Tor istemcisi
 
-Arti, Rust içindeki Tor istemcisinin Tor Projesi tarafından yeniden yazılmış hâlidir. Modüler, gömülebilir ve üretime hazır olacak şekilde tasarlanmıştır; C uygulamasıyla aynı anonimlik protokollerini kullanır ve dilin bellek güvenliğinden (memory safety) yararlanır.
+Arti, Tor Projesi’nin Rust dilinde Tor istemcisinin yeniden yazımıdır. Modüler, gömülebilir ve üretime hazır olacak şekilde tasarlanmıştır; C uygulamasıyla aynı anonimlik protokollerini ve dilin sağladığı bellek güvenliğini (memory safety) sunar.
 
-> **Durum.** [Tor Projesi duyurusuna](https://blog.torproject.org/arti_2_6_0_released/) göre en son sürüm, Arti 2.6.0'dır (1 Eylül 2026). Tıkanıklık denetimi (congestion control) ve Counter Galois Onion Şifrelemesi artık her zaman etkindir. Arti uygulamasını **aktarıcı** olarak çalıştırma özelliği hâlâ geliştirme aşamasındadır; dolayısıyla şu anda yalnızca istemci olarak kullanılabilir. **Resmî olarak önceden derlenmiş ikili dosyalar yoktur**: Aşağıda açıklandığı gibi, kaynak kodundan kendiniz derlemeniz gerekir.
+> **Durum.** En son sürüm, [Tor Project duyurusuna](https://blog.torproject.org/arti_2_6_0_released/) göre Arti 2.6.0'dır (1 Eylül 2026). Tıkanıklık denetimi ve Counter Galois Onion şifrelemesi artık her zaman açıktır. Arti'i **röle** olarak çalıştırma özelliği hâlâ geliştirme aşamasındadır; dolayısıyla şu an yalnızca istemci olarak kullanılabilir. **Resmî, önceden derlenmiş ikili dosyalar yoktur**: Aşağıda açıklandığı gibi kaynak koddan derlemeniz gerekir.
 
-## Arti uygulamasını SOCKS vekil sunucusu (SOCKS proxy) olarak kurup çalıştırma
+## Arti'i SOCKS proxy'si olarak kurup çalıştırma
 
 <PointList>
 
-<PointItem n="1" title="Rust uygulamasını kurun">
+<PointItem n="1" title="Rust'i yükleyin">
 
-[Rust web sitesinden](https://www.rust-lang.org/) çalışan bir Rust araç zinciri (toolchain) kurun (Windows üzerinde [rustup](https://rustup.rs/) ve Visual Studio Build Tools kullanın), ardından kurulumun çalıştığını denetleyin:
+[Rust web sitesinden](https://www.rust-lang.org/) çalışan bir Rust araç zinciri yükleyin (Windows üzerinde [rustup](https://rustup.rs/) ve Visual Studio Build Tools'u kullanın), ardından çalıştığını doğrulayın:
 
 ```sh
 rustc --version
@@ -37,38 +37,38 @@ cargo build -p arti --release
 
 </PointItem>
 
-<PointItem n="4" title="SOCKS vekil sunucusunu başlatın">
+<PointItem n="4" title="SOCKS proxy'sini başlatın">
 
 ```sh
 ./target/release/arti proxy -p 9150
 ```
 
-Bu komut, Arti uygulamasını 9150 numaralı bağlantı noktasında SOCKS5 vekil sunucusu olarak başlatır. Bu, Tor Browser'ın kullandığı bağlantı noktasıyla aynıdır.
+Bu komut, Arti'i 9150 numaralı bağlantı noktasında SOCKS5 proxy'si olarak başlatır. Bu, Tor Browser'ın kullandığı bağlantı noktasıyla aynıdır.
 
 </PointItem>
 
-<PointItem n="5" title="Uygulamalarınızı bu sunucuya yönlendirin">
+<PointItem n="5" title="Uygulamalarınızı proxy'ye yönlendirin">
 
-Tarayıcınızın veya başka bir uygulamanın vekil sunucu ayarlarında SOCKS5 vekil sunucusunu `localhost:9150` olarak ayarlayın. Ardından, bu uygulamanın trafiği Tor ağından geçer.
+Tarayıcınızın veya başka bir uygulamanın proxy ayarlarında, SOCKS5 proxy'sini `localhost:9150` olarak ayarlayın. Ardından bu uygulamanın trafiği Tor ağından geçer.
 
 </PointItem>
 
 </PointList>
 
-## Nasıl çalışır?
+## Birlikte nasıl çalışırlar
 
 ```plaintext
 [Application] --(SOCKS5)--> [Arti SOCKS proxy] --(Tor protocol)--> [Tor network]
 ```
 
-Uygulama, SOCKS5 üzerinden Arti ile iletişim kurar; Arti ise Tor ağıyla iletişim kurar. Böylece giden trafiğiniz anonimleştirilir.
+Uygulama, SOCKS5 üzerinden Arti ile iletişim kurar; Arti ise Tor ağıyla iletişim kurarak giden trafiğinizin anonimleştirilmesini sağlar.
 
 ## Katkıda bulunun
 
-Kod, [Arti GitLab deposunda](https://gitlab.torproject.org/tpo/core/arti) bulunur. Kod tabanı hâlâ değişmekte olduğundan, yeni özellikler eklendikçe yeniden düzenlemeler yapılmasını bekleyin.
+Kod, [Arti GitLab deposunda](https://gitlab.torproject.org/tpo/core/arti) bulunur. Kod tabanı hâlâ değişmektedir; yeni özellikler eklendikçe yeniden düzenlemeler yapılmasını bekleyin.
 
-1. GitLab üzerinde deponun bir çatallamasını oluşturun (hesap gerekir).
-2. `_name_` yerine GitLab kullanıcı adınızı yazarak çatalladığınız depoyu uzak depo olarak ekleyin:
+1. GitLab üzerinde depoyu çatallayın (bir hesabınızın olması gerekir).
+2. `_name_` yerine GitLab kullanıcı adınızı yazarak çatallanmış deponuzu uzak depo olarak ekleyin:
 
    ```sh
    git remote add _name_ git@gitlab.torproject.org:_name_/arti.git
@@ -76,6 +76,6 @@ Kod, [Arti GitLab deposunda](https://gitlab.torproject.org/tpo/core/arti) bulunu
    git push _name_ main
    ```
 
-3. `https://gitlab.torproject.org/_name_/arti/-/merge_requests` adresinde çatalladığınız depodan bir birleştirme isteği açın.
+3. `https://gitlab.torproject.org/_name_/arti/-/merge_requests` adresinde çatallanmış deponuzdan bir birleştirme isteği açın.
 
-İnceleme sırasında yeniden tabanlama (rebase) ve squash işlemleri yapmak yerine yeni commit'ler ekleyin; gerekirse `fixup!` veya `squash!` commit'leri kullanın. Böylece bunlar daha sonra otomatik olarak birleştirilebilir.
+İnceleme sırasında yeniden taban oluşturup değişiklikleri birleştirmek yerine yeni commit'ler ekleyin; daha sonra otomatik olarak birleştirilebilmeleri için gerekirse `fixup!` veya `squash!` commit'lerini kullanın.

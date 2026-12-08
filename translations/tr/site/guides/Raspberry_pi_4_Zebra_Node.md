@@ -2,10 +2,10 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Raspberry Pi 4’te Zebra Çalıştırma Kılavuzu
+# Raspberry Pi 4’te Zebra Çalıştırma Rehberi
 
-Bu kılavuzun yerini başka bir kılavuz almıştır. Adımları artık Zebra kurulumuyla uyuşmuyor: Zebra, zcash.conf dosyası yerine zebrad generate komutuyla oluşturduğunuz bir TOML yapılandırma dosyasını okur.
+Bu rehberin yerini yenisi almıştır. Rehberdeki adımlar artık Zebra kurulumuyla uyuşmuyor: Zebra, bir zcash.conf dosyası yerine zebrad generate komutuyla oluşturduğunuz bir TOML yapılandırma dosyasını okur.
 
-Bunun yerine güncel tutulan kılavuzu kullanın: [Bir Raspberry Pi 4’te Tam Düğüm (full node) Çalıştırma (Zebra + Zallet)](/guides/raspberry-pi-4-full-node).
+Bunun yerine güncel tutulan kılavuzu kullanın: [Raspberry Pi 4’te tam düğüm çalıştırma (Zebra + Zallet)](/guides/raspberry-pi-4-full-node).
 
-Zebra hakkında gereksinimler, yapılandırma ve portlar dahil bilgi için [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) sayfasına bakın.
+Zebra hakkında gereksinimler, yapılandırma ve bağlantı noktaları da dahil olmak üzere bilgi için [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) sayfasına bakın.
