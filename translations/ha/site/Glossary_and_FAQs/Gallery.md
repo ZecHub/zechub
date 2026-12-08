@@ -1,7 +1,5 @@
-# Zcash Gidan Hotunan Fuskokin Allo
+# Zcash Taskar Hotunan Bangon Allo
 
-[Bayanan Zane](/glossary-and-faqs/gallery/infographics)
+Hotunan bangon allo Zcash kyauta don kwamfutarku, kowannensu hoto ne mai girman 1920 × 1080. Zaɓi ɗaya don ganin samfotinsa da sauke fayil ɗin cikakken girma.
 
 <Gallery />
-
----
