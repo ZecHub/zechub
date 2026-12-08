@@ -190,6 +190,12 @@ Ti awoṣe wọn ba ṣaṣeyọri, Zcash Labs le ṣiṣẹ bi apẹẹrẹ ti 
 
 ---
 
+## Àwọn Irinṣẹ́ Olùdàgbàsókè Sọ́fítíwè
+
+Zcash Labs tún ń tẹ àwọn irinṣẹ́ Olùdàgbàsókè Sọ́fítíwè orísun-ṣíṣí jáde lórí **[GitHub](https://github.com/zcashlabs)**. Èyí ní **zcash.js**, SDK TypeScript/JavaScript kan (wo [Zcash Ìtọ́sọ́nà Olùdàgbàsókè JS](/guides/zcash-js)); **Thus Spoke Zakura**, àyíká Regtest tí a lè sọ nù, tó ní nódù kan, server Àpò Owó fẹ́ẹ́rẹ́, Pẹpẹ Àfihàn àti faucet (wo [Thus Spoke Zakura lórí Akash](/guides/thus-spoke-zakura-akash)); àti **zcash-skills**, àkójọpọ̀ àwọn ọgbọ́n aṣojú tó ń fún àwọn aṣojú kódì AI ní ìmọ̀ tuntun nípa ìlànà, àwọn ibi ìkàwé àti àwọn irinṣẹ́ Zcash (wo [Zcash Àwọn Ọgbọ́n Aṣojú](/guides/zcash-agent-skills)).
+
+---
+
 ## Àwọn Ọ̀nà Tó Yẹ Ká Máa Tẹ̀ Síwájú
 
 Nigba ti agbari naa ni a ṣe si gbangba, Zcash Labs sọ pe awọn iṣẹ afikun ati iṣọpọ wa ninu awọn iṣẹ ṣugbọn ko tii kede. Alaye nipa iṣẹ yii ni o ngbero lati tu silẹ laiyara bi gbogbo ise akanṣe ti ṣetan lati gbekalẹ.

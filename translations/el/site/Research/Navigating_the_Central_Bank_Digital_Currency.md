@@ -101,7 +101,7 @@ __Ευρωπαϊκή Ένωση: CBDC της Ευρωζώνης__
 
 Για όσους τολμούν να εισέλθουν στην αχαρτογράφητη επικράτεια των CBDC, οι πόροι γίνονται η πυξίδα σου.
 1. Η Τράπεζα Διεθνών Διακανονισμών ([BIS](https://www.bis.org/search?keywords=cbdc))
-2. Το Διεθνές Νομισματικό Ταμείο ([IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. Το Διεθνές Νομισματικό Ταμείο ([IMF](https://www.imf.org/en/about))
 3. Ερευνητικές εργασίες ([paper](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. Ακαδημαϊκά περιοδικά ([journal](https://www.bis.org/publ/work976.pdf))
 5. Άρθρο του C.E.I ([Article](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

@@ -76,5 +76,5 @@ Zcash le X dzi le xexea me katã. Account vevi siwo nàkplɔe nye:
 - [Zcash Hame ƒe Website](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Zcash Ga ƒe Kpekpeɖeŋu ƒe Teƒe](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash Xexea ƒe Amadɔlawo](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - program ƒe nyatakaka le wiki sia dzi (zcashambassadors.com mele internet dzi o)
+- [Zcash Xexea ƒe Amadɔlawo](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Program ƒe nyatakaka le wiki sia dzi
 - [ZEC Bounties](https://bounties.zechub.wiki/)

@@ -5,16 +5,29 @@
 
 # Transazioni
 
-ZEC è un asset digitale ampiamente utilizzato per i pagamenti e offre solide funzionalità di privacy che lo rendono adatto a varie transazioni, come pagare amici, effettuare acquisti o fare donazioni. Per massimizzare privacy e sicurezza, è essenziale comprendere come funzionano i diversi tipi di transazioni all'interno di Zcash.
+ZEC è un asset digitale ampiamente utilizzato per i pagamenti, con solide funzionalità di privacy che lo rendono adatto a diverse transazioni, come pagare gli amici, fare acquisti o effettuare donazioni. Per massimizzare privacy e sicurezza, è essenziale capire come funzionano i diversi tipi di transazione all’interno di Zcash.
 
 ## In breve
 
 - Zcash supporta due tipi di transazione: **schermate**, che mantengono privati i dettagli, e **trasparenti**, che li registrano pubblicamente.
-- Gli indirizzi schermati iniziano con `u` o `z`. Gli indirizzi trasparenti iniziano con `t` e si comportano in modo molto simile a un indirizzo Bitcoin.
-- La scelta spetta a te per ogni pagamento. La privacy è un'opzione che Zcash ti offre, non un'impostazione che qualcun altro decide per te.
-- Il prelievo da un exchange è il caso più comune in cui le persone perdono privacy. Se l'exchange supporta solo prelievi trasparenti, proteggi tu stesso i fondi una volta ricevuti.
-- Le commissioni seguono [ZIP 317](https://zips.z.cash/zip-0317) e aumentano con le dimensioni della transazione. I portafogli che inviano ancora la vecchia commissione fissa possono vedere le proprie transazioni ritardate.
-- La maggior parte delle transazioni di Zcash ha un'altezza di scadenza ai sensi di [ZIP 203](https://zips.z.cash/zip-0203). Se una transazione scade prima di essere inclusa in un blocco, non può essere confermata dopo quell'altezza di scadenza e potrebbe dover essere inviata nuovamente.
+- Gli indirizzi schermati iniziano con `u` o `z`. Gli indirizzi trasparenti iniziano con `t` e funzionano in modo molto simile a un indirizzo Bitcoin.
+- A ogni pagamento, la scelta spetta a te. La privacy è un’opzione che Zcash ti offre, non un’impostazione che qualcun altro decide per te.
+- I prelievi da un exchange sono il caso più comune in cui si perde privacy. Se l’exchange supporta solo prelievi trasparenti, schermare i fondi spetta a te una volta ricevuti.
+- Le commissioni seguono [ZIP 317](https://zips.z.cash/zip-0317) e aumentano con le dimensioni della transazione. Le transazioni inviate da wallet che usano ancora la vecchia commissione fissa possono subire ritardi.
+- La maggior parte delle transazioni di Zcash ha un’altezza di scadenza inferiore a [ZIP 203](https://zips.z.cash/zip-0203). Se una transazione scade prima di essere minata, non può essere confermata dopo tale altezza di scadenza e potrebbe essere necessario inviarla di nuovo.
+
+## Quattro tipi di pagamento
+
+Ogni Zcash payment rientra in uno di quattro tipi. Ciò che è visibile a chiunque osservi la blockchain dipende dal tipo di transazione che invii.
+
+| Tipo | Percorso | Visibile sulla blockchain |
+| --- | --- | --- |
+| Schermata | Da schermato a schermato | Nulla su mittente, destinatario o importo |
+| Schermatura | Da trasparente a schermato | Mittente e importo |
+| Deschermatura | Da schermato a trasparente | Destinatario e importo |
+| Trasparente | Da trasparente a trasparente | Mittente, destinatario e importo |
+
+L’importo è visibile ogni volta che i fondi passano tra il lato trasparente e quello schermato, perché la rete deve contabilizzare il valore che entra o esce dal pool schermato. I memo esistono solo nei pagamenti che raggiungono un indirizzo schermato e sono crittografati.
 
 ## Transazioni schermate
 
@@ -31,17 +44,16 @@ ZEC è un asset digitale ampiamente utilizzato per i pagamenti e offre solide fu
 
 ---
 
-Le transazioni schermate avvengono quando sposti ZEC nel tuo portafoglio schermato. L'indirizzo del tuo portafoglio schermato inizia con `u` o `z`. Quando invii transazioni schermate, tu e le persone con cui effettui transazioni potete mantenere un livello di privacy impossibile sulle reti di pagamento pubbliche per impostazione predefinita.
+Una transazione schermata trasferisce ZEC tra indirizzi schermati. Gli indirizzi schermati iniziano con `u` (unified) o `z` (Sapling). Quando invii transazioni schermate, tu e le persone con cui effettui transazioni potete mantenere un livello di privacy impossibile sulle reti di pagamento pubbliche per impostazione predefinita.
 
-Inviare una transazione schermata è più semplice quando utilizzi un portafoglio che supporta l'attuale rete di Zcash e le attuali pool schermate. Prima di affidarti a un portafoglio per la privacy, verifica se supporta l'invio schermato, la ricezione schermata e la pool che intendi utilizzare. Quando prelevi ZEC da un exchange, verifica se l'exchange supporta prelievi schermati o trasparenti. Se supporta solo prelievi trasparenti, sposta i fondi in un portafoglio in grado di gestire transazioni schermate dopo averli ricevuti.
+Inviare una transazione schermata è più semplice se usi un wallet che supporta i pool schermati che intendi utilizzare. Prima di affidarti a un wallet per la privacy, verifica che supporti l’invio schermato, la ricezione schermata e il pool che intendi utilizzare. Quando prelevi ZEC da un exchange, verifica se l’exchange supporta prelievi schermati o trasparenti. Se supporta solo prelievi trasparenti, trasferisci i fondi in un wallet che supporta i pool schermati una volta ricevuti.
 
-Utilizzare transazioni schermate per inviare e ricevere fondi è il modo migliore per preservare la privacy e ridurre il rischio di divulgare dati di pagamento.
-
+Usare transazioni schermate per inviare e ricevere fondi è il modo migliore per preservare la privacy e ridurre il rischio di divulgare dati di pagamento.
 ## Transazioni trasparenti
 
-Le transazioni trasparenti funzionano in modo simile alle transazioni Bitcoin. I dettagli delle transazioni sono pubblicamente visibili sulla blockchain, inclusi indirizzi e valori trasparenti. Le transazioni trasparenti dovrebbero essere evitate quando la privacy è una priorità.
+Le transazioni trasparenti funzionano in modo simile alle transazioni Bitcoin. I dettagli delle transazioni sono visibili pubblicamente sulla blockchain, compresi gli indirizzi trasparenti e i valori trasparenti. È consigliabile evitare le transazioni trasparenti quando la privacy è una priorità.
 
-Gli indirizzi trasparenti sono comunque utili in alcune situazioni, soprattutto quando un exchange o un servizio non supporta gli indirizzi schermati. Se ricevi ZEC a un indirizzo trasparente, considera di schermarlo prima di effettuare pagamenti successivi.
+Gli indirizzi trasparenti sono comunque utili in alcune situazioni, soprattutto quando un exchange o un servizio non supporta gli indirizzi schermati. Se ricevi ZEC a un indirizzo trasparente, valuta di schermarlo prima di effettuare pagamenti successivi.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -56,168 +68,176 @@ Gli indirizzi trasparenti sono comunque utili in alcune situazioni, soprattutto 
 
 ## Un modo semplice per immaginarlo
 
-Una transazione trasparente è una cartolina. Il postino la consegna, ma chiunque la maneggi lungo il percorso può leggere il messaggio, vedere chi l'ha inviata e chi la riceve.
+Una transazione trasparente è come una cartolina. Il postino la consegna, ma chiunque la maneggi durante il tragitto può leggere il messaggio, vedere chi l'ha inviata e vedere chi la riceve.
 
-Una transazione schermata è una busta sigillata. Il servizio postale conferma comunque che una lettera reale con affrancatura reale è passata attraverso il sistema e nessuno può contraffarne una o inviare la stessa lettera due volte. Ciò che contiene la busta resta tra mittente e destinatario.
+Una transazione schermata è come una busta sigillata. Il servizio postale conferma comunque che una vera lettera, affrancata con un vero francobollo, è passata attraverso il sistema, e nessuno può falsificarla o inviare due volte la stessa lettera. Il contenuto della busta rimane privato tra mittente e destinatario.
 
-La parte importante è che Zcash ti permette di decidere quale inviare, pagamento per pagamento.
+L'aspetto importante è che Zcash ti permette di decidere quale inviare, pagamento per pagamento.
 
-## Commissioni Zcash
+## Invio di un pagamento schermato
 
-Lascia che il tuo portafoglio calcoli la commissione di rete e controllala prima di inviare. Le commissioni vengono pagate in ZEC: **1 ZEC = 100.000.000 zatoshis**. Una commissione in dollari statunitensi dipende anche dal tasso di cambio di ZEC.
+Le schermate esatte variano a seconda del wallet, ma i passaggi sono gli stessi:
+
+1. **Verifica che il tuo wallet sia sincronizzato** e aggiornato.
+2. **Incolla o scansiona l'indirizzo del destinatario.** Un indirizzo unificato o schermato mantiene privato il pagamento. Un indirizzo trasparente lo rende un pagamento di deschermatura.
+3. **Inserisci l'importo** e, se vuoi, un memo crittografato.
+4. **Controlla la commissione.** Il wallet la calcola per te.
+5. **Invia**, poi controlla lo stato finché la transazione non viene confermata.
+
+Per il primo pagamento, invia un piccolo importo e verifica che sia arrivato prima di inviarne altro.
+
+## Commissioni di Zcash
+
+Lascia che sia il tuo wallet a calcolare la commissione di rete e controllala prima dell'invio. Le commissioni si pagano in ZEC: **1 ZEC = 100,000,000 zatoshi**. Una commissione espressa in dollari statunitensi dipende anche dal tasso di cambio di ZEC.
 
 ### Perché due pagamenti possono avere commissioni diverse
 
-[ZIP 317](https://zips.z.cash/zip-0317#fee-calculation) calcola la commissione convenzionale in base alle **azioni logiche** e non come percentuale dell'importo inviato:
+[ZIP 317](https://zips.z.cash/zip-0317#fee-calculation) calcola la commissione convenzionale in base alle **azioni logiche**, anziché come percentuale dell'importo inviato:
 
 ```text
 fee in zatoshis = marginal fee × max(2, logical actions)
 ```
 
-Le azioni logiche misurano i componenti di una transazione. Per esempio, una transazione solo Orchard usa il numero delle sue azioni Orchard; una transazione solo Sapling usa il valore maggiore tra il numero di spese e quello di output. I contributi delle diverse pool vengono sommati. I componenti trasparenti usano un calcolo basato sulla dimensione. Consulta la ZIP 317 per la formula completa, inclusi Ironwood e Sprout legacy.
+Le azioni logiche misurano i componenti della transazione. Per esempio, una transazione composta solo da Orchard usa il numero di azioni Orchard; una transazione composta solo da Sapling usa il valore maggiore tra il numero di spese e quello di output. I contributi dei diversi pool si sommano. I componenti trasparenti vengono calcolati in base alle dimensioni. Consulta ZIP 317 per la formula completa, che include Ironwood e i Sprout legacy.
 
-Spendere molte piccole note ricevute o usare diverse pool può quindi costare più di un pagamento più semplice dello stesso valore. Il solo numero di destinatari non basta per calcolare la commissione: contano anche il resto e il padding.
+Di conseguenza, spendere molte piccole note ricevute o usare più pool può costare più di un pagamento più semplice dello stesso valore. Il solo numero di destinatari non basta per calcolare la commissione: contano anche il resto e il padding.
 
 Questi esempi partono da un numero di azioni logiche già calcolato:
 
-| Azioni logiche | A 5.000 zatoshi per azione | A 1.000 zatoshi per azione |
+| Azioni logiche | A 5,000 zatoshi per azione | A 1,000 zatoshi per azione |
 | --- | --- | --- |
-| 2 | 10.000 zatoshi / 0,0001 ZEC | 2.000 zatoshi / 0,00002 ZEC |
-| 3 | 15.000 zatoshi / 0,00015 ZEC | 3.000 zatoshi / 0,00003 ZEC |
-| 10 | 50.000 zatoshi / 0,0005 ZEC | 10.000 zatoshi / 0,0001 ZEC |
+| 2 | 10,000 zatoshi / 0.0001 ZEC | 2,000 zatoshi / 0.00002 ZEC |
+| 3 | 15,000 zatoshi / 0.00015 ZEC | 3,000 zatoshi / 0.00003 ZEC |
+| 10 | 50,000 zatoshi / 0.0005 ZEC | 10,000 zatoshi / 0.0001 ZEC |
 
 ### Quale commissione marginale si applica
 
-**Verificato l'11 novembre 2026:** ZIP 317 elenca la revisione 2 e [ZIP 2009](https://zips.z.cash/zip-2009) come proposte. Prima della revisione 2, la commissione marginale è di 5.000 zatoshi. La revisione 2 la fissa a 1.000, con un minimo di 2.000 zatoshi anziché 10.000.
+**Verificato l'11 novembre 2026:** ZIP 317 elenca la revisione 2 e [ZIP 2009](https://zips.z.cash/zip-2009) come proposte. Prima della revisione 2, la commissione marginale è di 5,000 zatoshi. La revisione 2 ne specifica 1,000, fissando un minimo di 2,000 zatoshi invece di 10,000.
 
-La proposta specifica l'altezza **3.590.000** su Mainnet, prevista intorno al 19 novembre 2026, e l'altezza **4.465.026** su Testnet. Una stima basata sul calendario non è la condizione di attivazione. Per i portafogli, l'altezza rilevante è quella del blocco in cui si prevede che la transazione venga minata; i nodi usano l'altezza del blocco successivo. Ricontrolla le specifiche collegate e le indicazioni sulle versioni del tuo portafoglio man mano che il deployment cambia.
+La proposta specifica l'altezza **3,590,000** per Mainnet, prevista intorno al 19 novembre 2026, e l'altezza **4,465,026** per Testnet. Una stima basata sul calendario non è la condizione di attivazione. Per i wallet, l'altezza pertinente è quella del blocco in cui si prevede che la transazione venga minata; i nodi usano l'altezza del blocco successivo. Ricontrolla le specifiche collegate e le indicazioni sulla versione del tuo wallet man mano che procede la distribuzione.
 
-Non forzare manualmente la commissione più bassa solo perché una proposta o una nuova versione del software ne parla. La ZIP 2009 richiede che i nodi adottino la nuova policy di inoltro prima che i portafogli applichino la nuova commissione. I nodi che usano i vecchi parametri possono rifiutarsi di inoltrare la transazione con la commissione più bassa. Inoltre Testnet e Mainnet hanno altezze di attivazione diverse.
+Non forzare manualmente la commissione più bassa solo perché una proposta o una versione software la menziona. ZIP 2009 richiede che i nodi distribuiscano la nuova policy di relay prima che i wallet adottino la commissione; i nodi che usano i parametri precedenti possono rifiutarsi di inoltrare la transazione con commissione più bassa. Anche Testnet e Mainnet hanno altezze di attivazione diverse.
 
-### Se la stima sembra sbagliata
+### Se la stima sembra errata
 
-Verifica che il tuo portafoglio sia aggiornato e sincronizzato. Confronta separatamente la commissione di rete del portafoglio con il costo di prelievo del servizio da cui invii: il preventivo di un servizio non è la formula ZIP 317. Per un pagamento in sospeso, segui i [passaggi di risoluzione dei problemi qui sotto](#troubleshooting-stuck-transactions) prima di inviare di nuovo.
+Verifica che il tuo wallet sia aggiornato e sincronizzato. Confronta separatamente la sua commissione di rete con l'addebito per il prelievo applicato dal servizio di invio: il preventivo del servizio non è la formula di ZIP 317. Per un pagamento in sospeso, usa [passaggi per la risoluzione dei problemi riportati di seguito](#troubleshooting-stuck-transactions) prima di inviarlo di nuovo.
 
-ZIP 317 è una policy dei portafogli e dei nodi, non una regola di consenso che impone esattamente questa commissione. Pagare la commissione convenzionale migliora la compatibilità con l'inoltro delle transazioni, ma non garantisce un tempo di conferma.
+ZIP 317 è una policy per wallet e nodi, non una regola di consenso che impone questa commissione esatta. Pagare la commissione convenzionale migliora la compatibilità con il relay, ma non garantisce un tempo di conferma.
+## Risoluzione dei problemi relativi alle transazioni bloccate
 
-## Risoluzione dei problemi delle transazioni bloccate
+Una transazione Zcash non è definitiva solo perché appare nel tuo portafoglio. Diventa definitiva per l’uso normale dopo essere stata inclusa in un blocco e aver ricevuto un numero sufficiente di conferme per la tua situazione. Gli exchange e i servizi possono richiedere più conferme di quelle mostrate per impostazione predefinita da un portafoglio.
 
-Una transazione di Zcash non è definitiva solo perché appare nel tuo portafoglio. Diventa definitiva per l'uso ordinario dopo essere stata inclusa in un blocco e aver ricevuto un numero sufficiente di conferme per la tua situazione. Gli exchange e i servizi possono richiedere più conferme di quelle mostrate dal portafoglio per impostazione predefinita.
+La scadenza è un’**altezza del blocco**, non un conto alla rovescia fisso. Per un pagamento ordinario con un’altezza di scadenza diversa da zero, tale altezza è l’ultimo blocco in cui può essere incluso. Per esempio, un pagamento che scade all’altezza 3539 può essere incluso nel blocco 3539; il blocco 3540 è troppo tardi. Un’altezza di scadenza pari a 0 significa che un pagamento ordinario non ha scadenza. Vedi [ZIP 203](https://zips.z.cash/zip-0203).
 
-La scadenza è un'**altezza di blocco**, non un conto alla rovescia fisso. Per un pagamento ordinario con un'altezza di scadenza diversa da zero, quell'altezza è l'ultimo blocco in cui può essere minato. Per esempio, un pagamento che scade all'altezza 3539 può essere incluso nel blocco 3539, mentre il blocco 3540 è troppo tardi. Un'altezza di scadenza pari a 0 significa che il pagamento ordinario non ha scadenza. Vedi [ZIP 203](https://zips.z.cash/zip-0203).
+Le impostazioni predefinite non sono scadenze universali. ZIP 203 specificava 40 blocchi dopo Blossom, circa 50 minuti con un intervallo obiettivo di 75 secondi. Da quando NU7 è stato attivato il 6 novembre 2026 (blocco 3,543,405), l’intervallo obiettivo è di 25 secondi e ZIP 218 raccomanda un valore predefinito di 120 blocchi, che corrisponde comunque a circa 50 minuti ([ZIP 218](https://zips.z.cash/zip-0218)). Le impostazioni dei portafogli e le implementazioni possono variare, e gli intervalli effettivi tra i blocchi sono variabili. Controlla l’altezza di scadenza della transazione specifica invece di basarti sui tempi per inviarla nuovamente.
 
-I valori predefiniti non sono scadenze universali. ZIP 203 specificava 40 blocchi dopo Blossom, circa 50 minuti con un intervallo obiettivo di 75 secondi. Da quando NU7 è stato attivato il 6 novembre 2026 (blocco 3.543.405), l'intervallo obiettivo è di 25 secondi e ZIP 218 raccomanda un valore predefinito di 120 blocchi, che corrispondono comunque a circa 50 minuti ([ZIP 218](https://zips.z.cash/zip-0218)). Le impostazioni e le implementazioni dei portafogli possono variare, e anche gli intervalli effettivi tra i blocchi cambiano. Invece di calcolare i tempi per un nuovo invio, controlla l'altezza di scadenza della transazione specifica.
+La scadenza non annulla un pagamento già incluso in un blocco e non crea una transazione di rimborso. Se la transazione originale è scaduta senza essere stata inclusa in un blocco, non è mai stata regolata on-chain. Potrebbe essere necessario che il portafoglio si sincronizzi prima di mostrare nuovamente i fondi associati come spendibili.
 
-La scadenza non annulla un pagamento già minato né crea una transazione di rimborso. Se la transazione originale è scaduta senza essere minata, non è mai stata regolata on-chain. Il tuo portafoglio potrebbe dover eseguire la sincronizzazione prima di mostrare di nuovo come spendibili i fondi associati.
+Prima di inviare nuovamente, segui questo albero decisionale:
 
-Utilizza questo albero decisionale prima di inviare nuovamente:
-
-1. **Il tuo portafoglio mostra un ID della transazione?**
-   - Se no, il portafoglio potrebbe non aver ancora creato o trasmesso la transazione. Controlla lo stato della sincronizzazione, la connessione a internet, la versione del portafoglio ed eventuali messaggi di errore del portafoglio.
-   - Se sì, copia l'ID della transazione e continua.
+1. **Il tuo portafoglio mostra un ID transazione?**
+   - Se no, il portafoglio potrebbe non aver ancora creato o trasmesso la transazione. Controlla lo stato di sincronizzazione, la connessione a Internet, la versione del portafoglio e gli eventuali messaggi di errore del portafoglio.
+   - Se sì, copia l’ID transazione e continua.
 2. **La transazione è confermata in un blocco?**
    - Se sì, attendi il numero di conferme richiesto dal tuo portafoglio, exchange, commerciante o servizio.
    - Se no, continua.
-3. **La transazione non minata ha superato la sua altezza di scadenza diversa da zero?**
-   - Se no, non inviare ancora manualmente di nuovo lo stesso pagamento. La transazione originale potrebbe ancora essere confermata.
-   - Se sì, lascia sincronizzare il portafoglio e verifica che la transazione originale non sia stata minata a quell'altezza o prima. Poi segui le indicazioni del portafoglio per creare una transazione sostitutiva, se necessario.
-4. **La transazione compare su un server o un explorer ma non su un altro?**
-   - Consideralo un problema di visibilità nella rete, non una prova che la transazione sia fallita. Nodi diversi possono avere visioni diverse della mempool.
-   - Attendi, risincronizza il tuo portafoglio o passa a un altro server affidabile, se il tuo portafoglio lo consente.
+3. **La transazione non inclusa in un blocco ha superato la sua altezza di scadenza diversa da zero?**
+   - Se no, non inviare ancora manualmente lo stesso pagamento. La transazione originale potrebbe essere ancora confermata.
+   - Se sì, lascia che il portafoglio si sincronizzi e verifica che la transazione originale non sia stata inclusa in un blocco a quell’altezza o prima. Poi segui le indicazioni del portafoglio per creare una sostituzione, se necessario.
+4. **La transazione appare su un server o explorer ma non su un altro?**
+   - Consideralo un problema di visibilità sulla rete, non una prova che la transazione non sia riuscita. Nodi diversi possono avere visualizzazioni diverse della mempool.
+   - Attendi, sincronizza nuovamente il portafoglio o passa a un altro server affidabile, se il portafoglio lo consente.
 5. **La transazione è scomparsa dopo essere apparsa come confermata?**
    - Una breve riorganizzazione della chain può rimuovere temporaneamente una transazione dalla chain migliore.
    - Attendi altri blocchi. Se la transazione ricompare, continua ad attendere le conferme. Se non ricompare e in seguito scade, crea una nuova transazione.
-6. **Il portafoglio ti chiede di inviare di nuovo?**
-   - Segui le indicazioni attuali del portafoglio solo dopo aver verificato che la transazione precedente sia scaduta, fallita o non più valida.
-   - Se non sei sicuro, chiedi all'assistenza prima di inviare di nuovo.
+6. **Il portafoglio ti chiede di inviare nuovamente la transazione?**
+   - Segui le indicazioni attuali del portafoglio solo dopo aver verificato che la transazione precedente sia scaduta, non sia riuscita o non sia più valida.
+   - Se hai dubbi, chiedi assistenza prima di inviare di nuovo.
+## In sospeso, scadute, eliminate e rimosse da una riorganizzazione
 
-## In attesa, scadute, scartate e riorganizzate
+- **In sospeso** significa che la transazione è stata creata o trasmessa, ma non è ancora stata inclusa in un blocco.
+- **Scaduta** significa che l’altezza di scadenza della transazione è stata superata. In base a ZIP 203, una transazione con un’altezza di scadenza non può essere inclusa in un blocco dopo tale altezza.
+- **Eliminata** significa che uno o più nodi non conservano più la transazione nella propria mempool. Può accadere per scadenza, commissioni basse, criteri della mempool, comportamento al riavvio o differenze di inoltro.
+- **Rimossa da una riorganizzazione** significa che un blocco che in precedenza conteneva la transazione non fa più parte della catena migliore. La transazione potrebbe essere inclusa di nuovo in un blocco in seguito oppure tornare in sospeso, se è ancora valida.
 
-- **In attesa** significa che la transazione è stata creata o trasmessa ma non è ancora stata inclusa in un blocco.
-- **Scaduta** significa che l'altezza di scadenza della transazione è stata superata. Ai sensi di ZIP 203, una transazione con un'altezza di scadenza non può essere inclusa in un blocco dopo tale altezza.
-- **Scartata** significa che uno o più nodi non mantengono più la transazione nella loro mempool. Ciò può accadere a causa della scadenza, di commissioni basse, della politica della mempool, del comportamento al riavvio o di differenze nell'inoltro.
-- **Riorganizzata** significa che un blocco che in precedenza conteneva la transazione non fa più parte della chain migliore. La transazione potrebbe essere inclusa nuovamente in un blocco in seguito, oppure potrebbe tornare in attesa se è ancora valida.
+## Quando non reinviare
 
-## Quando non inviare nuovamente
-
-Non inviare nuovamente subito solo perché una transazione è in attesa, lenta o assente da un explorer. Inviare nuovamente troppo presto può causare confusione e, a seconda di come il portafoglio costruisce il nuovo pagamento, potrebbe comportare il rischio di pagare due volte.
+Non reinviare immediatamente solo perché una transazione è in sospeso, lenta o assente da un explorer. Reinviarla troppo presto può creare confusione e, a seconda di come il wallet crea il nuovo pagamento, potrebbe comportare il rischio di pagare due volte.
 
 Attendi o chiedi prima assistenza quando:
 
 - La transazione ha un ID transazione e non è scaduta.
-- Un server la mostra mentre un altro no.
-- È stata inclusa recentemente in un blocco ma ha perso conferme dopo una possibile riorganizzazione.
-- Il servizio ricevente non ha terminato di conteggiare le conferme.
-- Il tuo portafoglio è ancora in fase di sincronizzazione.
+- Un server la mostra, mentre un altro no.
+- È stata inclusa di recente in un blocco, ma ha perso conferme dopo una possibile riorganizzazione.
+- Il servizio ricevente non ha ancora terminato il conteggio delle conferme.
+- Il wallet è ancora in fase di sincronizzazione.
 
-In genere è più sicuro inviare nuovamente solo dopo che il portafoglio contrassegna chiaramente la transazione come scaduta o non riuscita, oppure dopo che l'assistenza conferma che la transazione originale non può essere confermata.
+Di solito è più sicuro reinviare solo dopo che il wallet indica chiaramente che la transazione è scaduta o non è riuscita, oppure dopo che l’assistenza ha confermato che la transazione originale non può essere confermata.
 
-## Verifiche sicure per la privacy
+## Verifiche che tutelano la privacy
 
-Puoi controllare lo stato di base della transazione senza esporre più informazioni del necessario:
+Puoi verificare lo stato di base della transazione senza esporre più informazioni del necessario:
 
-- Verifica che il tuo portafoglio sia completamente sincronizzato.
-- Verifica che l'app del portafoglio sia aggiornata.
-- Verifica che la transazione disponga di un ID transazione.
-- Verifica se la transazione è confermata, in attesa, scaduta o non riuscita.
-- Verifica l'altezza attuale del blocco e confrontala con l'altezza di scadenza della transazione, se il tuo portafoglio la mostra.
-- Per le transazioni trasparenti, un block explorer può mostrare la transazione pubblica, gli indirizzi, i valori e le conferme.
-- Per le transazioni schermate, un block explorer può mostrare che una transazione esiste, ma non può mostrare mittente, destinatario, importo o dettagli del memo schermati.
-
+- Verifica che il wallet sia completamente sincronizzato.
+- Verifica che l’app del wallet sia aggiornata.
+- Verifica che la transazione abbia un ID transazione.
+- Verifica se la transazione è confermata, in sospeso, scaduta o non riuscita.
+- Verifica l’altezza del blocco attuale e confrontala con l’altezza di scadenza della transazione, se il wallet la mostra.
+- Per le transazioni trasparenti, un explorer dei blocchi può mostrare la transazione pubblica, gli indirizzi, gli importi e le conferme.
+- Per le transazioni schermate, un explorer dei blocchi può mostrare che esiste una transazione, ma non può mostrare i dettagli del mittente schermato, del destinatario, dell’importo o del memo.
 ## Cosa non condividere pubblicamente
 
-Non pubblicare mai questi elementi in chat pubbliche, sui social media o in un issue tracker:
+Non pubblicare mai questi dati nelle chat pubbliche, sui social media o in un tracker dei problemi:
 
 - Frase seed o frase di recupero
 - Chiave di spesa, chiave privata o backup del portafoglio
 - Full Viewing Key
-- Screenshot che mostrano saldi, indirizzi completi, memo, codici QR o dettagli dell'account dell'exchange
-- Documenti di identità personali o registri di recupero dell'account
+- Screenshot che mostrano saldi, indirizzi completi, memo, codici QR o dettagli dell'account sull'exchange
+- Documenti di identità o registri di recupero dell'account
 
-Un ID transazione è pubblico sulla chain, ma può comunque collegare la tua richiesta di assistenza alla tua identità. Se la privacy è importante, condividilo solo tramite un canale di assistenza affidabile.
+Un ID transazione è pubblico sulla blockchain, ma può comunque collegare la tua richiesta di assistenza alla tua identità. Se la privacy è importante, condividilo solo tramite un canale di assistenza fidato.
 
-## Cosa serve ai team di assistenza
+## Di cosa hanno bisogno i team di assistenza
 
-Quando chiedi aiuto all'assistenza di un portafoglio, exchange o servizio, condividi solo le informazioni minime utili:
+Quando chiedi aiuto all'assistenza di un portafoglio, di un exchange o di un servizio, condividi solo le informazioni strettamente necessarie:
 
 - Nome del portafoglio o del servizio
 - Versione dell'app e sistema operativo
-- Se la transazione è schermata, trasparente oppure tra indirizzi schermati e trasparenti
-- ID transazione, se ti senti a tuo agio nel condividerlo
+- Se la transazione è schermata, trasparente o tra indirizzi schermati e trasparenti
+- ID transazione, se ti senti a tuo agio a condividerlo
 - Ora approssimativa dell'invio
 - Se il portafoglio è completamente sincronizzato
 - Stato attuale mostrato dal portafoglio
-- Messaggio di errore esatto, con i dati privati rimossi
+- Messaggio di errore esatto, rimuovendo i dati privati
 - Screenshot con saldi, indirizzi, memo e dettagli dell'account nascosti
 
-I team di assistenza non hanno bisogno della tua frase mnemonica, chiave di spesa, chiave privata o chiavi di visualizzazione complete.
+I team di assistenza non hanno bisogno della tua frase seed, chiave di spesa, chiave privata o chiave di visualizzazione completa.
 
 ## Errori comuni
 
-- **Supporre che qualsiasi portafoglio che elenchi ZEC possa inviarlo privatamente.** Diversi portafogli multi-valuta supportano solo il lato trasparente di Zcash. Verifica le pool supportate dal portafoglio prima di affidarti a esso per la privacy. La pagina [Portafogli](https://zechub.wiki/using-zcash/wallets) elenca queste informazioni per ciascuna opzione.
-- **Prelevare verso un indirizzo trasparente e lasciare lì i fondi.** Il prelievo stesso è pubblico e ogni movimento successivo da quell'indirizzo resta anch'esso pubblico. Scherma i fondi una volta ricevuti.
-- **Considerare la privacy come qualcosa che attivi una sola volta.** Ogni transazione è una scelta separata. Inviare schermato oggi non annulla un pagamento trasparente effettuato la scorsa settimana.
-- **Riutilizzare un indirizzo trasparente per tutto.** Poiché l'attività trasparente è visibile in modo permanente, un singolo indirizzo riutilizzato collega gradualmente pagamenti che non avevano motivo di essere connessi.
-- **Inviare con una commissione predefinita obsoleta.** I portafogli che non hanno adottato ZIP 317 potrebbero ancora inviare la vecchia commissione fissa, lasciando una transazione senza conferma.
-- **Inviare nuovamente prima della scadenza.** Una transazione in attesa può ancora essere confermata fino alla sua scadenza. Verifica lo stato di scadenza prima di creare un altro pagamento.
-
+- **Supporre che qualsiasi portafoglio che supporta ZEC possa inviarlo in modo privato.** Alcuni portafogli multi-coin supportano solo il lato trasparente di Zcash. Verifica i pool supportati dal portafoglio prima di affidarti a esso per la privacy. La pagina [Portafogli](https://zechub.wiki/using-zcash/wallets) elenca questa informazione per ciascuna opzione.
+- **Prelevare verso un indirizzo trasparente e lasciare lì i fondi.** Il prelievo stesso è pubblico e anche ogni movimento successivo da quell'indirizzo rimane pubblico. Scherma i fondi non appena arrivano.
+- **Considerare la privacy come qualcosa da attivare una volta sola.** Ogni transazione è una scelta separata. Inviare fondi in modo schermato oggi non annulla un pagamento trasparente effettuato la settimana scorsa.
+- **Riutilizzare un indirizzo trasparente per tutto.** Poiché l'attività trasparente è visibile in modo permanente, un singolo indirizzo riutilizzato finisce per collegare pagamenti che non avevano motivo di essere associati.
+- **Inviare con una commissione predefinita obsoleta.** I portafogli che non hanno adottato ZIP 317 potrebbero ancora inviare la vecchia commissione fissa, lasciando una transazione in attesa di conferma.
+- **Inviare di nuovo prima della scadenza.** Una transazione in sospeso può ancora essere confermata fino alla scadenza. Controlla lo stato della scadenza prima di creare un altro pagamento.
 ## Nota
 
-Tieni presente che il modo più sicuro per utilizzare ZEC è usare transazioni schermate ogniqualvolta mittente, destinatario, portafoglio e servizio le supportino tutti. Alcuni portafogli ed exchange supportano gli [indirizzi unificati](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/#:~:text=The%20unified%20address%20(UA)%20is,within%20the%20broader%20Zcash%20ecosystem.), che possono combinare più tipi di destinatario di Zcash in un unico indirizzo.
+Tieni presente che il modo più sicuro di usare ZEC è utilizzare transazioni schermate ogni volta che il mittente, il destinatario, il wallet e il servizio le supportano tutti. Alcuni wallet ed exchange supportano [indirizzi unificati](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/#:~:text=The%20unified%20address%20(UA)%20is,within%20the%20broader%20Zcash%20ecosystem.), che possono combinare più tipi di destinatari Zcash in un unico indirizzo.
 
 ## Risorse
 
 - [ZIP 203: Scadenza delle transazioni](https://zips.z.cash/zip-0203)
-- [ZIP 317: Meccanismo di commissione proporzionale per i trasferimenti](https://zips.z.cash/zip-0317)
+- [ZIP 317: Meccanismo proporzionale delle commissioni di trasferimento](https://zips.z.cash/zip-0317)
 - [ZIP di Zcash](https://zips.z.cash/)
 
 ## Pagine correlate
 
-- [Portafogli](/using-zcash/wallets) - quali portafogli supportano l'invio schermato e quali sono solo trasparenti
-- [Dichiarazioni di pagamento](/zcash-tech/payment-disclosures) - come un mittente può dimostrare dettagli selezionati di un pagamento schermato
-- [Pool schermate](/using-zcash/shielded-pools) - Sapling e Orchard, le pool in cui risiedono i tuoi fondi schermati
+- [Portafogli](/using-zcash/wallets) - quali wallet supportano l’invio schermato e quali supportano solo transazioni trasparenti
+- [Divulgazioni dei pagamenti](/zcash-tech/payment-disclosures) - come un mittente può dimostrare dettagli selezionati di un pagamento schermato
+- [Pool schermati](/using-zcash/shielded-pools) - Sapling e Orchard, i pool in cui si trovano i tuoi fondi schermati
 - [Memo](/using-zcash/memos) - messaggi cifrati che possono accompagnare una transazione schermata
-- [Indirizzi trasparenti degli exchange](/using-zcash/transparent-exchange-addresses) - indirizzi TEX e perché gli exchange li utilizzano
-- [Exchange custodial](/using-zcash/custodial-exchanges) - quali exchange supportano prelievi schermati
+- [Indirizzi degli exchange trasparenti](/using-zcash/transparent-exchange-addresses) - indirizzi TEX e perché gli exchange li usano
+- [Exchange con custodia](/using-zcash/custodial-exchanges) - quali exchange supportano i prelievi schermati
 
 ## Convertitore da ZEC a ZAT

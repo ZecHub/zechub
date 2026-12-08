@@ -1,148 +1,90 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Halo.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Halo
 
+Halo es una forma de demostrar que un cálculo se realizó correctamente sin revelar los datos que hay detrás y sin una ceremonia secreta para configurar el sistema. Sean Bowe lo descubrió en Electric Coin Company, y su implementación para producción, Halo 2, es el sistema de pruebas del pool protegido de Zcash's Orchard.
+
 ## En resumen
 
-Halo es un sistema de pruebas zero-knowledge (ZKP) sin confianza [trustless] y recursivo, descubierto por Sean Bowe en Electric Coin Co. Elimina la necesidad de una configuración confiable [trusted setup] y hace práctica la composición recursiva de pruebas, que es la base de la actual hoja de ruta de escalabilidad y seguridad de Zcash.
+- Halo es un sistema de pruebas de conocimiento cero (zk-SNARK) que no requiere una configuración de confianza y admite recursión.
+- Sean Bowe lo descubrió ([Artículo de Halo](https://eprint.iacr.org/2019/1021.pdf)); Halo 2 es la implementación de Rust.
+- Zcash usa Halo 2 en el pool Orchard, activado con NU5 el 31 de mayo de 2022 (solo para gastar desde Ironwood, NU6.3).
+- Código abierto bajo [MIT y Apache 2.0](https://github.com/zcash/halo2#readme).
 
-- **Qué es:** una construcción zk-SNARK con recursión eficiente y sin ceremonia de configuración confiable.
-- **Por qué importa:** el pool blindado [shielded pool] Orchard de Zcash, activado con NU5 en 2022, funciona con Halo 2, la implementación en producción de esta investigación.
-- **Propiedad clave:** no hay «residuos tóxicos» de las ceremonias de configuración, y las pruebas pueden dar fe de una cantidad prácticamente ilimitada de otras pruebas.
-- **Licencias:** Halo 2 es de código abierto bajo [MIT y Apache 2.0](https://github.com/zcash/halo2#readme), por lo que cualquiera en el ecosistema puede desarrollar sobre él.
+## Qué ocurrió en 2026
 
----
+Halo 2 tuvo su primer incidente de seguridad grave en 2026. El 29 de mayo, investigadores encontraron un error de solidez en el circuito Orchard: faltaba una restricción en el componente que realiza la multiplicación escalar de base variable (CVE-2026-54496). En teoría, permitía que un probador deshonesto falsificara una prueba aparentemente válida, lo que podría haber creado o robado valor dentro del pool Orchard. El error existía desde que NU5 se activó en 2022. No hay pruebas de que se haya explotado.
 
-## Explicación principal
+- **2 de junio:** una bifurcación suave de emergencia pausó las transacciones de Orchard.
+- **3 de junio:** [NU6.2](/zcash-tech/nu6-2) corrigió el circuito (`halo2_gadgets` 0.5.0 y `orchard` 0.14.0) y volvió a habilitar Orchard.
+- **28 de julio:** [Ironwood (NU6.3)](/zcash-tech/ironwood) añadió un nuevo pool y Orchard pasó a ser solo para gastar.
 
-Halo es un sistema de pruebas zero-knowledge sin confianza y recursivo, descubierto por Sean Bowe en Electric Coin Co. Elimina la configuración confiable y permite una mayor escalabilidad de la blockchain Zcash. Halo fue el primer sistema de pruebas zero-knowledge que fue a la vez eficiente y recursivo, ampliamente considerado un avance científico.
+El aviso publicado describe la falta de una restricción en un componente del circuito. También señala que el daño estuvo limitado por el torniquete, que establece un límite a la cantidad de valor que puede salir de un pool. En julio de 2026, zkSecurity publicó una [auditoría del código corregido](https://reports.zksecurity.xyz/reports/zcash-orchard/) (orchard 0.14.0 y halo2_gadgets 0.5.0), encargada por la Fundación Tachyon, y su informe indica que sus hallazgos no afectan la seguridad del protocolo Orchard desplegado.
 
-![halo](/content-images/_unavailable.svg "halo")
+## Por qué importa Halo
 
-### Los dos componentes
+### Sin configuración de confianza
 
-- **Esquema sucinto de compromiso polinómico.** Permite a quien realiza un compromiso comprometerse con un polinomio mediante una cadena corta que un verificador puede utilizar para confirmar las evaluaciones declaradas del polinomio comprometido.
-- **Prueba de oráculo interactivo polinómico.** El verificador pide al demostrador (un algoritmo) que abra todos los compromisos en puntos de su elección, utilizando el esquema de compromiso polinómico, y comprueba que la identidad se cumpla entre ellos.
+Los pools Zcash anteriores usaban sistemas de pruebas (BCTV14 para Sprout, Groth16 para Sapling) que requerían una ceremonia única para crear parámetros públicos. Si alguien hubiera conservado el secreto que hay detrás de esos parámetros, los «residuos tóxicos», podría falsificar pruebas. Las ceremonias se llevaron a cabo con cuidado, pero aun así exigían que todos confiaran en que el secreto se había destruido.
 
-### Sin configuración confiable
+Halo elimina ese paso. No hay ceremonia ni secreto, así que no hay nada que destruir ni riesgo que volver a asumir en la siguiente actualización.
 
-Algunas construcciones zk-SNARK, como Groth16, requieren una configuración confiable [trusted setup] para generar sus parámetros públicos [public parameters], a menudo llamados cadena de referencia común (CRS). La CRS se comparte con demostradores y verificadores; no es el secreto que debe destruirse. El material intermedio secreto («residuos tóxicos») producido por dicha configuración debe descartarse. Un cálculo seguro multipartito [secure multi-party computation] puede distribuir esa confianza: la ceremonia es segura si al menos un participante sigue el protocolo y destruye su contribución secreta. Consulte ECC y su [explicación de los parámetros públicos y los residuos tóxicos](https://zodl.com/snark-parameters/).
+### Recursión
 
-Los anteriores pools blindados [shielded pools] Sprout y Sapling de Zcash utilizaban sistemas de prueba con configuración confiable [trusted setup], BCTV14 y Groth16, respectivamente. Sus parámetros públicos siguen disponibles para la generación de pruebas y la verificación. La preocupación es si se retuvo material secreto de la configuración, lo que podría permitir pruebas falsas; publicar el propio CRS es lo esperable y no revela ese material secreto.
+La composición recursiva de pruebas significa que una prueba puede avalar otras pruebas, de modo que una gran cantidad de trabajo verificado se reduce a una prueba pequeña que se verifica rápidamente. Antes de Halo, esto requería una configuración de confianza o muchos cálculos.
 
-Halo combina la composición recursiva de pruebas con un esquema de compromiso polinómico basado en un argumento de producto interno. Sus parámetros públicos no requieren una ceremonia de configuración confiable ni la destrucción de una trapdoor secreta de configuración. El libro [Halo 2 describe estos parámetros públicos de grupo](https://zcash.github.io/halo2/background/pc-ipa.html#setup). Esto es diferente de hacer actualizable una cadena de referencia estructurada generada mediante una ceremonia.
+La técnica clave de Halo es la **amortización anidada**: colapsa repetidamente varias instancias de problemas difíciles a lo largo de ciclos de curvas elípticas, para que las pruebas puedan razonar sobre sí mismas de forma eficiente.
 
-Eliminar este requisito de configuración [setup requirement] evita depender de la destrucción del material secreto de la ceremonia para las pruebas de Halo. No demuestra que una ceremonia anterior de Sprout o Sapling no estuviera comprometida, ni certifica que todos los cambios posteriores del protocolo sean seguros. Las pruebas recursivas [recursive proofs] avalan los cálculos codificados en sus circuitos, bajo los supuestos del sistema de pruebas. Los circuitos y las implementaciones correctos siguen siendo importantes; el explicador del despliegue 2 de ECC de [Halo](https://zodl.com/technical-explainer-halo-on-zcash/) señala explícitamente el riesgo de nuevos errores o fallos de diseño.
+Una forma de imaginarlo: cada nuevo sello certifica la pila de sellos que tiene debajo, así que basta con verificar el último para confiar en toda la pila.
 
-[La explicación de Sean Bowe en Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+## Cómo funciona Halo 2
 
----
+Halo 2 convierte la idea de Halo en una biblioteca práctica de Rust, compuesta por tres partes:
 
-## Visual / Analogía
+1. **Un esquema de compromiso polinómico** (el argumento de producto interno). Permite que un probador se comprometa con un polinomio mediante un valor breve y, más adelante, demuestre cuál es el resultado del polinomio en los puntos que el verificador elija.
+2. **Un sistema de pruebas al estilo PLONK.** Ofrece a los diseñadores mucha flexibilidad para crear implementaciones eficientes según las necesidades de una aplicación.
+3. **Un esquema de acumulación.** Cada nueva prueba se añade a un objeto llamado acumulador, y cada adición razona sobre el estado anterior. Verificar el acumulador actual verifica entonces todas las pruebas anteriores por inducción.
 
-### La cadena de notarios
+![El rompecabezas de Halo: cómo las pruebas repetidas se reducen a una sola](/content-images/Halo-puzzle-03-1024x517-e034023d10.webp)
 
-Piensa en una zk-SNARK normal como un documento notariado: un sello, una verificación y listo. Ahora imagina que necesitas demostrar que una pila de diez mil documentos es auténtica. Sin recursión, un verificador tendría que comprobar cada sello.
+![Acumulación: cada nueva prueba se pliega en el acumulador que contiene todas las verificaciones anteriores](/content-images/l4HrYgE-1ea7bc32f7.webp)
 
-Halo convierte cada documento verificado en un sello en el documento *siguiente*, hasta que toda la pila se reduce a un único documento con un único sello. Comprobar el último documento basta para confiar en toda la cadena y, de forma crucial, el notario de Halo (el sistema de demostración) fabrica sus propios sellos sin necesitar nunca una autoridad externa que configure su sello.
+## Dónde se usa Halo
 
-### Por qué importa eliminar la configuración confiable
+**Zcash.** El pool protegido de Orchard usa Halo 2. [Proyecto Tachyon](/zcash-tech/project-tachyon) se basa en datos que llevan pruebas, una técnica que la recursión de Halo hizo práctica, para escalar la verificación.
 
-En los sistemas anteriores con configuración confiable [trusted setup], el «sello» público (la CRS) procedía de una ceremonia. Los participantes debían destruir su material intermedio secreto mientras mantenían disponibles los parámetros públicos. Halo evita esa ceremonia y su puerta trasera secreta de configuración. Esto no elimina la necesidad de proteger las claves de gasto [spending keys] de los usuarios ni de comprobar los supuestos y la implementación del sistema de pruebas.
-
----
-
-## Análisis detallado
-
-### Pruebas recursivas
-
-La composición recursiva de pruebas permite que una sola prueba dé fe de la corrección de una cantidad prácticamente ilimitada de otras pruebas, comprimiendo una gran cantidad de computación (e información). Es un componente esencial para la escalabilidad, porque permite que la red escale horizontalmente mientras grupos de participantes todavía pueden confiar en la integridad del resto de la red.
-
-Antes de Halo, lograr la composición recursiva de pruebas requería un gran gasto computacional y una configuración confiable. Uno de los principales descubrimientos fue una técnica denominada **amortización anidada**: composición recursiva mediante un esquema de compromiso polinómico basado en el argumento de producto interno, que mejora masivamente el rendimiento mientras evita la configuración confiable.
-
-El documento [Halo](https://eprint.iacr.org/2019/1021.pdf) describe plenamente este esquema de compromiso polinómico y descubrió que existía dentro de él una nueva técnica de agregación. La técnica permite verificar un gran número de pruebas creadas independientemente casi tan rápido como se verifica una sola prueba. Por sí sola, ya ofrecía una alternativa mejor al anterior zk-SNARKs utilizado en Zcash.
-
-### Halo 2
-
-Halo 2 es una implementación zk-SNARK de alto rendimiento escrita en Rust que elimina la necesidad de una configuración confiable, a la vez que prepara el terreno para la escalabilidad en Zcash.
-
-<a href="">
-    <img src="/content-images/Halo-puzzle-03-1024x517-e034023d10.webp" alt="" width="500" height="300"/>
-</a>
-
-Incluye una generalización del enfoque denominada **esquema de acumulación**. Esta formalización revela cómo funciona realmente la amortización anidada: al añadir pruebas a un objeto llamado **acumulador**, donde cada prueba razona sobre el estado anterior del acumulador, todas las pruebas anteriores pueden comprobarse (por inducción) simplemente comprobando el estado actual del acumulador.
-
-<a href="">
-    <img src="/content-images/l4HrYgE-1ea7bc32f7.webp" alt="" width="500" height="300"/>
-</a>
-
-En paralelo, muchos otros equipos estaban descubriendo IOP polinómicos más eficientes que Sonic (utilizado en Halo 1), como Marlin. El más eficiente de estos protocolos es PLONK, que ofrece una enorme flexibilidad para diseñar implementaciones eficientes basadas en necesidades específicas de la aplicación y proporciona un tiempo de demostrador 5× mejor que Sonic.
-
-[Descripción general de PLONK](https://www.youtube.com/watch?v=P1JeN30RdwQ)
-
-### Halo en el ecosistema más amplio
-
-Electric Coin Company celebró un acuerdo con Protocol Labs, la Fundación Filecoin y la Ethereum Foundation para explorar I+D de Halo, incluido cómo podría utilizarse la tecnología en sus respectivas redes. El acuerdo busca proporcionar una mejor escalabilidad, interoperabilidad y privacidad entre ecosistemas y para Web 3.0.
-
-Además, Halo 2 está bajo las [licencias de código abierto MIT y Apache 2.0](https://github.com/zcash/halo2#readme), lo que significa que cualquiera en el ecosistema puede desarrollar con el sistema de demostración.
-
-**Filecoin.** Desde su implementación, la biblioteca halo2 ha sido adoptada en proyectos como zkEVM, y existe una posible integración de Halo 2 en el sistema de pruebas para la Máquina Virtual Filecoin. Filecoin requiere numerosas y costosas pruebas de espacio-tiempo y pruebas de replicación; Halo 2 es fundamental para comprimir el uso de espacio y escalar mejor la red. [FilecoinVídeo de la Fundación con Zooko](https://www.youtube.com/watch?v=t4XOdagc9xw). Ambos ecosistemas también se beneficiarían si los pagos de almacenamiento Filecoin pudieran realizarse en ZEC, otorgando la misma privacidad a las compras de almacenamiento que existe en las transferencias blindadas Zcash, incluido el cifrado de archivos en el almacenamiento Filecoin y el soporte para clientes móviles que adjunten contenido multimedia a un memo cifrado Zcash. [ECC × FilecoinPublicación del blog](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)
-
-**Ethereum.** Se está desarrollando una prueba Halo 2 para una Función de Retardo Verificable (VDF) eficiente. Una VDF es una primitiva criptográfica con muchos casos de uso potenciales, incluida la aleatoriedad de propósito general para contratos inteligentes y la elección de líderes en Proof of Stake. ECC, la Fundación Filecoin, Protocol Labs y la Ethereum Foundation también están trabajando con [SupraNational](https://www.supranational.net/), un proveedor especializado en criptografía acelerada por hardware, para el posible desarrollo mediante GPU y ASIC de la VDF. El grupo [Privacy and Scaling Explorations](https://appliedzkp.org/) está investigando formas adicionales en que las pruebas Halo 2 pueden mejorar la privacidad y la escalabilidad de Ethereum.
-
-### Otros proyectos que utilizan Halo
-
-- [Anoma](https://anoma.net/blog/hash-functions-in-plonkup) — un protocolo de swap atómico multichain que preserva la privacidad
-- [Orbis](https://docs.orbisprotocol.com/orbis/technology/halo-2) — un zkRollup L2 en Cardano
-- [DarkFi](https://dark.fi/book/arch/arch.html) — una blockchain zkEVM L1 privada
-- [Scroll](https://scroll.mirror.xyz/nDAbJbSIJdQIWqp9kn8J0MVS4s6pYBwHmK7keidQs-k) — un zkRollup L2 en Ethereum
-
----
-
-## Implicaciones prácticas
-
-**Para Zcash mismo**
-
-- El pool blindado Orchard, activado con NU5, es la implementación de este nuevo sistema de pruebas en la red Zcash. Está protegido por el mismo diseño turnstile utilizado entre Sprout y Sapling, con la intención de retirar gradualmente los pools blindados más antiguos.
-- Tras NU5 (mediados de 2022), la integración de pruebas recursivas se volvió posible, y llegaron varias mejoras de privacidad, en particular la introducción de «Acciones» que sustituyen entradas/salidas, lo que reduce la cantidad de metadatos de las transacciones.
-- Eliminar las configuraciones confiables elimina un riesgo sistémico que, de otro modo, tendría que repetirse en cada actualización importante del protocolo.
-
-**Para titulares y operadores**
-
-- La composición recursiva de pruebas tiene el potencial de comprimir cantidades ilimitadas de computación, crear sistemas distribuidos auditables y mejorar la capacidad de la Capa 1 para los operadores de nodos completos, algo relevante para extensiones como los Shielded Assets de Zcash y los diseños a más largo plazo de Zcash.
-
----
+**Otros proyectos.** Halo 2 es de código abierto bajo MIT y Apache 2.0, así que cualquiera puede desarrollarlo. En 2021, Electric Coin Company anunció un acuerdo con Protocol Labs, la Fundación Filecoin y la Ethereum Foundation para explorar la investigación y el desarrollo de Halo ([anuncio](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)). Esta página no enumera qué proyectos lo usan actualmente.
 
 ## Errores comunes
 
-| Creencia común | Lo que realmente ocurre |
+| Creencia común | Lo que ocurre en realidad |
 | --- | --- |
-| «Halo es una futura actualización que Zcash está esperando». | Orchard, activo en mainnet desde NU5 (2022), ya funciona con Halo 2. |
-| «Sin configuración confiable significa que no hay parámetros en absoluto». | Halo todavía utiliza parámetros públicos. No requieren una ceremonia en la que se deba confiar en que los participantes destruyan el material secreto de configuración. |
-| «Halo 2 y el documento Halo son lo mismo». | El [documento](https://eprint.iacr.org/2019/1021.pdf) describe el esquema de compromiso polinómico y la amortización anidada; Halo 2 es la implementación Rust en producción con un esquema de acumulación y aritmetización PLONKish. |
-| «La recursión solo ayuda a escalar la verificación de bloques». | La recursión también comprime la computación a nivel de aplicación; consulta las pruebas de espacio-tiempo/replicación de Filecoin y el trabajo de VDF para Ethereum. |
-
----
+| «Halo es una actualización futura que Zcash está esperando». | Orchard funciona con Halo 2 desde NU5 en 2022. |
+| «El error de Orchard de 2026 era una falla del propio Halo». | El aviso describe la falta de una restricción en un componente del circuito Orchard. Se corrigió en NU6.2 y no hay pruebas de que se haya explotado. |
+| «Halo 2 y el artículo de Halo son lo mismo». | El artículo describe la amortización anidada. Halo 2 es la implementación de Rust, con un esquema de acumulación y aritmética al estilo PLONK. |
 
 ## Páginas relacionadas
 
-- [zk-SNARKs](/zcash-tech/zk-snarks) — la categoría tecnológica general a la que pertenece Halo
-- [Halo (documento de investigación)](https://eprint.iacr.org/2019/1021.pdf) — la publicación original
-- [Ironwood](/zcash-tech/ironwood) y [El Turnstile](/zcash-tech/the-turnstile) — cómo migran los pools blindados mientras se retiran los más antiguos
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — una extensión que se beneficia de las pruebas recursivas
-- [Zebra Nodo completo](/zcash-tech/zebra-full-node) — la implementación de nodo que valida pruebas en la red
+- [zk-SNARKs](/zcash-tech/zk-snarks): la tecnología general a la que pertenece Halo
+- [NU6.2](/zcash-tech/nu6-2) y [Ironwood](/zcash-tech/ironwood): la corrección y el nuevo pool tras el error de Orchard
+- [El torniquete](/zcash-tech/the-turnstile): cómo se mueve el valor entre pools bajo auditoría
+- [Proyecto Tachyon](/zcash-tech/project-tachyon): trabajo de escalabilidad basado en datos que llevan pruebas
+- [Activos protegidos de Zcash](/zcash-tech/zcash-shielded-assets): una extensión de Orchard
 
-## Más información
+## Para profundizar
 
-- [Una introducción a ZKP y Halo 2 — Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
-- [Halo 2 con Daira y Str4d — ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
-- [Blog explicativo técnico](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
-- [Halo 2 Community Showcase — Ying Tong @ Zcon3](https://www.youtube.com/watch?v=JJi2TT2Ahp0)
+- [Explicación técnica: Halo en Zcash](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
+- [Explicación de Sean Bowe en Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+- [Una introducción a ZKP y Halo 2, Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
+- [Halo 2 con Daira y str4d, ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
+- [Descripción general de PLONK](https://www.youtube.com/watch?v=P1JeN30RdwQ)
 
 **Documentación**
 
+- [El libro de Halo 2](https://zcash.github.io/halo2/)
+- [Halo 2 en GitHub](https://github.com/zcash/halo2)
 - [Recursos de Halo 2](https://github.com/mhchia/awesome-halo2)
-- [Documentación de Halo 2](https://zcash.github.io/halo2/)
-- [Halo 2 GitHub](https://github.com/zcash/halo2)
+- [Aviso de seguridad GHSA-2x4w-pxqw-58v9](https://github.com/zcash/orchard/releases/tag/0.14.0), en las notas de la versión orchard 0.14.0
+- [Auditoría de Zcash: Orchard](https://reports.zksecurity.xyz/reports/zcash-orchard/), zkSecurity, julio de 2026

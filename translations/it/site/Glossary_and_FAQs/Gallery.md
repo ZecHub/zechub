@@ -1,7 +1,5 @@
-# Zcash Galleria di sfondi
+# Galleria degli sfondi Zcash
 
-[Infografiche](/glossary-and-faqs/gallery/infographics)
+Sfondi Zcash gratuiti per il desktop, ciascuno con una risoluzione di 1920 × 1080 pixel. Selezionane uno per visualizzarne l’anteprima e scaricare il file a dimensioni originali.
 
 <Gallery />
-
----

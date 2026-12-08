@@ -11,15 +11,15 @@ published: 2024-01-12
 
 
 
-**[Firn Protocol](https://web.archive.org/web/20240616051603/https://app.firn.cash/)**: Firnは、アカウントベースモデルにおける史上初のゼロ知識プライバシープラットフォームであり、Ethereumベースのチェーンにプラグイン可能で柔軟なプライバシーを導入しています。ゼロ知識プルーフ（zero-knowledge proofs）を用いて、FirnはEthereumおよびEthereumベースのL2のユーザーに安全かつ効率的な資金プライバシーを提供します。**仕組みは？**
-Firnを使用するには、ETHをプロトコルへ預け入れます。Firnの残高を取得すると、他のFirnユーザーへ資金を非公開で送金したり、Uniswapのような他のプロトコルを利用したりできます。また、資金をネットワークへ非公開で引き出すこともできます。Firnは、すべてのETH引き出しに0.79%の少額手数料を課します。これらの手数料は、Firn Tokenの保有者に比例して分配されます - [ホワイトペーパー](https://web.archive.org/web/20250617111826/https://firn.cash/whitepaper.pdf) 
+**[Firnプロトコル（Protocol）](https://web.archive.org/web/20240616051603/https://app.firn.cash/)**: Firnは、アカウントベースモデルにおける史上初のゼロ知識（zero-knowledge）プライバシー（privacy）プラットフォームであり、Ethereumベースのチェーンにプラグイン可能で柔軟なプライバシーを導入しています。ゼロ知識プルーフ（proofs）を用いて、FirnはEthereumおよびEthereumベースのL2のユーザーに安全かつ効率的な資金プライバシーを提供します。**仕組みは？**
+Firnを使用するには、ETHをプロトコルへ預け入れます。Firnの残高を取得すると、他のFirnユーザーへ資金を非公開で送金したり、Uniswapのような他のプロトコルを利用したりできます。また、資金をネットワークへ非公開で引き出すこともできます。Firnは、すべてのETH引き出しに0.79%の少額手数料を課します。これらの手数料は、Firnトークンの保有者に比例して分配されます - [ホワイトペーパー](https://web.archive.org/web/20250617111826/https://firn.cash/whitepaper.pdf)
 
 
 **[RAILGUN](https://railgun.org/):** レイヤー1スマートコントラクトとして、RAILGUNはEthereum、Polygon、Binance Smart Chain、Arbitrumに依存する、プライベート送金およびDeFiインフラストラクチャとして存在します。
 ノンカストディアルのRAILGUN Walletをセットアップし、任意のERC-20トークンを任意の0zkアドレスへシールドしてください。シールドされると、トークン、残高、トランザクションは暗号化されます - [ホワイトペーパー](https://docs.railgun.org/wiki) 
 
 
-**[StarkEX](https://starkware.co/starkex/):** Ethereumメインネットで稼働するレイヤー2スケーラビリティエンジンです。トランザクションはオフチェーンでバッチ処理され、StarEXサービスへ送信されます。StarEXはトランザクションを検証し、関連する残高を更新します。また、トランザクションの有効性に基づくSTARKプルーフを生成します。オンチェーンの検証用スマートコントラクトがSTARKプルーフを受信して検証します - [ホワイトペーパー](https://docs.starkware.co/starkex-v4/)
+**[StarkEX](https://starkware.co/starkex/):** Ethereumメインネットで稼働するレイヤー2（Layer-2）スケーラビリティエンジンです。トランザクションはオフチェーンでバッチ処理され、StarkEXサービスへ送信されます。StarkEXはトランザクションを検証し、関連する残高を更新します。また、トランザクションの有効性に基づくSTARK proofを生成します。オンチェーンの検証用スマートコントラクトがSTARK proofを受信して検証します - [ホワイトペーパー](https://docs.starkware.co/starkex-v4/)
 
 
 **[Manta Network](https://www.manta.network/):** Web 3、DeFiなどのためのオンチェーンプライバシーです。最速のZK L1チェーンであるManta Atlanticは、準拠したオンチェーンプライバシーとアイデンティティを通じて、プログラム可能なプライバシーをweb3にもたらします。$MANTAの供給量は1,000,000,000に固定され、インフレスケジュールはありません。$MANTAトークンは、償還されると直ちに自動的にバーンされます - [ホワイトペーパー](https://docs.manta.network/) 
@@ -27,12 +27,12 @@ Firnを使用するには、ETHをプロトコルへ預け入れます。Firnの
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/):** Boltzはレイヤー2ソリューションです。Boltzは、liquidやlightning networkなどBitcoinの異なるレイヤーをブリッジするために構築された、プライバシー優先のノンカストディアルBitcoin取引所です。Boltzにより、ユーザーはレイヤー間でBitcoinをシームレスにスワップできます。Boltzスワップはノンカストディアルであり、ユーザーはスワップの全過程を通じて常にBitcoinを完全に管理できます [ホワイトペーパー](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocolは、Secret Network上に構築された、相互接続されたプライバシー保護DeFiアプリケーション群のレイヤー2です。主なアプリケーションには、ステーブルコイン、ガバナンス、ボンド、ステーキングデリバティブ、保険、シンセティック、レンディング、DEXなどがあります - [ホワイトペーパー]
+**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocolは、Secret Network上に構築された、相互接続されたプライバシー保護DeFiアプリケーション群のレイヤー2です。主なアプリケーションには、ステーブルコイン、ガバナンス、ボンド、ステーキングデリバティブ、保険、シンセティック、レンディング、DEXなどがあります - [ホワイトペーパー](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**: オンチェーンデータを保護し、準拠したDeFiアクセスを可能にするゼロ知識クロスプロトコルレイヤーです。**仕組みは？** Pantherへアセットを預け入れることで、zAssetsと呼ばれる1:1担保付きシールドされたアセットを使用できます。複数のアセットタイプをPanther Poolsに保管しながら、ゼロ知識プルーフでオンチェーンデータを保護します。異なる価値、アイデア、メカニズムを提案する多くのレイヤー1および2ブロックチェーンが存在する中で、Pantherは、いずれか1つがすべてを支配することを期待するのではなく、それらをプライベートに接続するインフラストラクチャを構築しています。- [ホワイトペーパー](https://docs.pantherprotocol.io/) 
 
 
-**[Sienna Network](https://web.archive.org/web/20260725175130/https://sienna.network/)**: Sienna.networkは、Secret Networkチェーン上のスワップおよびレンディングコントラクトと対話できる、プライバシー優先の分散型オープンソースフロントエンドです。他者が借りるためのsecretトークンを提供して利回りを得ることも、担保を提供してトークンを借りることもできます。開始されるマーケットは、sBTC、sETH、sSCRT、sXMR、sLUNA、sUST、sUSDT、sUSDCなどです。Sienna Network（レイヤー2プロトコル）が開発されました。SiennaLendは、プライバシーを維持しながら複数のブロックチェーンエコシステムにプライベートレンディングを可能にする最初のプライベートレンディングプロトコルです。パーミッションレスで、サインアップ要件、預け入れ上限、アカウントを凍結できる中央集権的な主体はなく、Siennaガバナンストークンによって統治されています - **アセットスワップ**: はい - [ホワイトペーパー](https://web.archive.org/web/20251208112713/https://sienna.network/whitepaper/) - ![Sienna Logo](/content-images/1-51y4R6V7JALmXtG_ZAsdcw-76d7d91c7a.webp)
+**[Sienna Network](https://sienna.network/)**: Sienna.networkは、Secret Networkチェーン上のスワップおよびレンディングコントラクトと対話できる、プライバシー優先の分散型オープンソースフロントエンドです。他者が借りるためのsecretトークンを提供して利回りを得ることも、担保を提供してトークンを借りることもできます。開始されるマーケットは、sBTC、sETH、sSCRT、sXMR、sLUNA、sUST、sUSDT、sUSDCなどです。Sienna Network（レイヤー2プロトコル）が開発されました。SiennaLendは、プライバシーを維持しながら複数のブロックチェーンエコシステムにプライベートレンディングを可能にする最初のプライベートレンディングプロトコルです。パーミッションレスで、サインアップ要件、預け入れ上限、アカウントを凍結できる中央集権的な主体はなく、Siennaガバナンストークンによって統治されています - **アセットスワップ**: はい - [ホワイトペーパー](https://web.archive.org/web/20251208112713/https://sienna.network/whitepaper/) - ![Sienna Logo](/content-images/1-51y4R6V7JALmXtG_ZAsdcw-76d7d91c7a.webp)
 ***
 
 

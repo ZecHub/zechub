@@ -2,43 +2,96 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Guida per i nuovi utenti di Zcash
+# Zcash Guida per i nuovi utenti
 
-## In sintesi
 
-- **Acquista ZEC** su un exchange supportato (Gemini, BitcoinVN, ecc.)
-- **Configura un portafoglio schermato** (consigliati: Zodl, Zingo o Zkool)
-- **Preleva** il tuo ZEC dall'exchange al tuo portafoglio schermato
-- **Invia una transazione schermata** — il tuo primo pagamento privato su Zcash
-- **Unisciti alla comunità** sul forum o su Discord
+È la prima volta che usi Zcash? Questa guida ti accompagna da zero fino al tuo primo pagamento privato. È pensata per chi non ha mai posseduto ZEC, e ogni passaggio rimanda a una pagina più approfondita per quando vorrai saperne di più.
 
----
+## Il percorso in breve
 
-Sei nuovo su Zcash? Questa guida ti accompagnerà nell'onboarding come utente di Zcash e detentore di *ZEC*.
+<div className="hidden md:block">
 
----
+| Step | What you do | Why it matters |
+| --- | --- | --- |
+| 1. Buy ZEC | Get ZEC from an exchange or swap service | You need the coin to use the network |
+| 2. Set up a wallet | Install a shielded wallet and back up its seed phrase | You hold the keys, not the exchange |
+| 3. Withdraw | Send your ZEC from the exchange to your wallet | Your coins are now under your control |
+| 4. Send a payment | Make a small shielded transaction | You confirm that everything works |
+| 5. Join the community | Ask questions on the forum or Discord | You get help from other users |
 
-**Acquista ZEC**
+</div>
 
-Per utilizzare la rete di Zcash, devi acquistare la sua valuta, *ZEC*.
+<div className="md:hidden my-4 space-y-3">
 
-Il modo più semplice per ottenere ZEC è [acquistarlo su Gemini](https://www.gemini.com/prices/zcash) o su [uno di questi exchange](https://zechub.wiki/using-zcash/custodial-exchanges).
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Una nota importante: non è necessario acquistare 1 *ZEC* intero.
+**1. Buy ZEC**
 
-*ZEC* è divisibile, e puoi iniziare acquistando anche solo una piccola frazione della moneta.
+Get ZEC from an exchange or swap service
 
----
+*Why it matters:* You need the coin to use the network
 
-**Configura un portafoglio**
+</div>
 
-Dopo aver acquistato del *ZEC*, potresti volerlo trasferire su un portafoglio di Zcash.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Questo [articolo spiega](https://www.ledger.com/academy/not-your-keys-not-your-coins-why-it-matters) perché è importante custodire il proprio *ZEC* in un portafoglio.
+**2. Set up a wallet**
 
-Ti consigliamo di usare un [portafoglio schermato](https://zechub.wiki/wallets) perché questi portafogli offrono le funzionalità di privacy che rendono *ZEC* unico.
+Install a shielded wallet and back up its seed phrase
 
-Ecco un video che illustra i moderni portafogli schermati:
+*Why it matters:* You hold the keys, not the exchange
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**3. Withdraw**
+
+Send your ZEC from the exchange to your wallet
+
+*Why it matters:* Your coins are now under your control
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**4. Send a payment**
+
+Make a small shielded transaction
+
+*Why it matters:* You confirm that everything works
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**5. Join the community**
+
+Ask questions on the forum or Discord
+
+*Why it matters:* You get help from other users
+
+</div>
+
+</div>
+
+Non è necessario acquistare un intero ZEC. ZEC è divisibile, quindi puoi iniziare con una frazione.
+
+## 1. Acquistare ZEC
+
+Per usare la rete Zcash, ti serve la sua valuta, ZEC. Scegli un exchange dall'[elenco degli exchange](/using-zcash/custodial-exchanges) oppure consulta [Acquistare ZEC](/using-zcash/buying-zec) per i servizi di swap e altri modi per ottenerla.
+
+I paesi supportati, le commissioni e le opzioni di prelievo variano a seconda del servizio e cambiano nel tempo, quindi controlla il sito del servizio prima di acquistare. Inizia con una piccola somma.
+
+## 2. Configurare un wallet
+
+Un exchange custodisce le tue monete per te. Un wallet che controlli tu le custodisce personalmente: per questo si dice «not your keys, not your coins». Questo [articolo di Ledger](https://www.ledger.com/academy/not-your-keys-not-your-coins-why-it-matters) spiega il concetto.
+
+Scegli un **wallet schermato**, perché i wallet schermati ti offrono la privacy che contraddistingue ZEC. La pagina [Portafogli](/using-zcash/wallets) li confronta tutti per dispositivo, funzionalità e stato. Ecco alcune buone opzioni da cui iniziare:
+
+![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
+
+Questo video illustra i wallet schermati:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -51,15 +104,56 @@ Ecco un video che illustra i moderni portafogli schermati:
   />
 </div>
 
+### Eseguire il backup della frase seed
 
+Quando il wallet ti chiede di eseguire il backup della **frase seed**, trascrivila su carta e conservala offline.
 
----
+- Chiunque abbia la frase può impossessarsi dei tuoi fondi e nessuno può recuperarla per te.
+- Non condividerla mai e non salvarla mai come screenshot o in una nota sul cloud.
+- Prima di versare denaro nel wallet, verifica che la frase che hai trascritto sia corretta.
 
-**Preleva ZEC**
+## 3. Prelevare ZEC sul tuo wallet
 
-Dopo aver creato il tuo portafoglio, dovrai prelevare il tuo ZEC su di esso.
+Apri il wallet, copia il suo indirizzo di ricezione e incollalo nel modulo di prelievo dell'exchange. Prima di confermare, controlla i primi e gli ultimi caratteri dell'indirizzo.
 
-Ecco un tutorial su come farlo.
+L'indirizzo che usi determina quanto è privato il prelievo:
+
+<div className="hidden md:block">
+
+| Address | What it is | What to do |
+| --- | --- | --- |
+| Shielded or unified | Hides the receiver and the amount on-chain | Use it whenever the exchange accepts it |
+| Transparent | Public, like a Bitcoin address | Use it only if the exchange requires it, then shield the funds from inside your wallet after they arrive |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Shielded or unified**
+
+Hides the receiver and the amount on-chain
+
+*What to do:* Use it whenever the exchange accepts it
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Transparent**
+
+Public, like a Bitcoin address
+
+*What to do:* Use it only if the exchange requires it, then shield the funds from inside your wallet after they arrive
+
+</div>
+
+</div>
+
+Inizia con un piccolo prelievo, attendi che arrivi e poi invia il resto.
+
+Questo video mostra i passaggi. Usa il nome precedente del wallet, Zashi, che ora si chiama ZODL.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -72,44 +166,42 @@ Ecco un tutorial su come farlo.
   />
 </div>
 
+## 4. Inviare una transazione schermata
 
----
-
-**Invia una transazione schermata**
-
-Dopo aver depositato dello ZEC nel tuo portafoglio, sei pronto per inviare una transazione completamente schermata e privata. Una transazione schermata è uno scambio di ZEC che tutela pienamente la privacy di ciascun partecipante. Ecco alcuni consigli utili quando usi ZEC schermato.
+Una volta che ZEC è nel tuo wallet, puoi inviare un pagamento schermato. Una transazione schermata nasconde il mittente, il destinatario e l'importo. Inizia con una piccola somma di prova, verifica che sia arrivata e poi inviane di più ingenti. La pagina [Transazioni](/using-zcash/transactions) spiega come funzionano l'invio e la ricezione.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/tEfQaYPV0UE"
-    title="Useful Tips when using Zcash 🔒"
+    title="Useful Tips when using Zcash"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
----
+## 5. Unirsi alla community
 
-**Unisciti al forum**
+Il [Forum della community di Zcash](https://forum.zcashcommunity.com/) è il luogo in cui la community discute di tutto ciò che riguarda Zcash; c'è anche un [Server Discord](https://discord.gg/zcash). Le conversazioni possono diventare tecniche, ma i nuovi arrivati sono i benvenuti e fare domande va benissimo.
 
-Il Forum della Comunità Zcash è il luogo in cui i membri della comunità discutono di tutto ciò che riguarda Zcash. Abbiamo anche un server Discord.
+## Errori comuni
 
-[Forum della Comunità Zcash](https://forum.zcashcommunity.com/) | [Zcash Global](https://discord.gg/zcash).
+- **Lasciare ZEC sull'exchange.** L'exchange custodisce le chiavi. Preleva i fondi sul tuo wallet.
+- **Perdere la frase seed.** Senza di essa non è possibile recuperare i fondi. Non condividerla mai e non salvarla come screenshot.
+- **Inviare un primo pagamento ingente.** Invia prima una piccola somma e verifica che sia arrivata.
+- **Inviare per sbaglio a un indirizzo trasparente.** I pagamenti trasparenti sono pubblici. Quando vuoi mantenere la privacy, usa un indirizzo schermato o unificato.
+- **Lasciare fondi su un indirizzo trasparente.** Schermali appena arrivano.
 
-La comunità è appassionata e molto accogliente con i nuovi arrivati. A volte le conversazioni possono essere tecniche, ma non preoccuparti![Schermata di verifica in 2 passaggi]Se hai una domanda, puoi sempre chiederla.
+## Cosa imparare dopo
 
-<a href="">
-    <img width="auto" height="200" alt="zcash-logo-horizontal-transparent" src="/content-images/c1d40441-4336-4754-b3bf-5a746b19a9d5-6d2eca6cbf.webp" />
-</a>
-
----
+- [Nozioni di base su Zcash](/start-here/what-is-zec-and-zcash): cosa sono ZEC e Zcash, prima di iniziare
+- [Pool schermati](/using-zcash/shielded-pools): perché le transazioni schermate sono importanti
+- [Indirizzi unificati](/zcash-tech/unified-addresses): un unico indirizzo per più tipi di destinatario
+- [Chiavi di visualizzazione](/zcash-tech/viewing-keys): condividere la cronologia delle transazioni senza rinunciare al controllo dei fondi
 
 ## Pagine correlate
 
-- [Cos'è ZEC e Zcash](/start-here/what-is-zec-and-zcash) — Comprendi le basi prima di iniziare
-- [Acquistare ZEC](/using-zcash/buying-zec) — Elenco completo degli exchange che supportano i prelievi schermati
-- [Portafogli](/using-zcash/wallets) — Confronta tutti i portafogli di Zcash per funzionalità e piattaforma
-- [Pool schermate](/using-zcash/shielded-pools) — Scopri perché le transazioni schermate sono importanti
-- [Transazioni](/using-zcash/transactions) — Come inviare e ricevere ZEC in modo privato
+- [Acquistare ZEC](/using-zcash/buying-zec): modi per ottenere ZEC
+- [Portafogli](/using-zcash/wallets): confrontare tutti i wallet Zcash per funzionalità e piattaforma
+- [Transazioni](/using-zcash/transactions): come inviare e ricevere ZEC in privato

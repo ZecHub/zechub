@@ -1,75 +1,73 @@
 # Zcash Avalanche RedBridge
 
-Afara Zcash Avalanche RedBridge jẹ́ afárá tí kò ní ìṣọ̀kan tí ó ń jẹ́ kí ìbáṣepọ̀ wà láàárín àwọn blockchain Zcash (ZEC) àti Avalanche (AVAX). A ṣe afárá yìí láti mú kí ìgbésẹ̀ ZEC sí blockchain Avalanche rọrùn, nípa lílo agbára gíga, owó tí ó kéré, àti àwọn ìlànà ìfohùnṣọ̀kan àyíká ti Avalanche nígbàtí ó ń pa àwọn ànímọ́ ìpamọ́ ti Zcash mọ́.
+Zcash Avalanche RedBridge jẹ́ afárá blockchain aláìní olùṣàkóso àárín tí ó mú kí ìbáramu ṣiṣẹ́ láàárín blockchain Zcash (ZEC) àti Avalanche (AVAX). A ṣe afárá yìí láti mú kí gbigbe ZEC lọ sí blockchain Avalanche rọrùn láìsí ìdádúró, nípa lílo agbára ìgbéjáde gíga, Owó Nẹ́tíwọ́ọ̀kì kékeré àti àwọn ọ̀nà Ìfohùnṣọ̀kan tó bá àyíká mu ti Avalanche, nígbà tí ó ń pa àwọn ẹ̀yà Àṣírí ti Zcash mọ́.
 
-RedBridge ṣe atilẹyin fun ọpọlọpọ awọn ọran lilo, pẹlu isuna ti a ko le ṣe adehun laarin awọn oniwun (DeFi), awọn iṣowo aladani, ati pinpin oloomi, ti o fun awọn oniwun Zcash ni agbara lati wọle si eto-aye Avalanche ti o gbooro sii. A n ṣiṣẹ afárá yii nipasẹ awọn nodes ti a ko le ṣe adehun ati oracle kan, ti a mọ si **ZavaX**, eyiti o rii daju pe gbigbe data ti o gbẹkẹle ati iṣeduro idiyele laarin Zcash ati Avalanche.
+RedBridge ṣe àtìlẹ́yìn fún oríṣiríṣi Àpẹẹrẹ Ìlò, títí kan ìnáwó aláìní olùṣàkóso àárín tó ń ṣiṣẹ́ kọjá chain (DeFi), àwọn Ìṣípò Owó aládàáni àti pínpín owó tó ṣeé lò, èyí tó ń fún àwọn olùní Zcash ní àǹfààní tó gbòòrò sí i láti wọ inú ètò Avalanche. Àkójọpọ̀ àwọn nódù aláìní olùṣàkóso àárín àti oracle kan, tí a mọ̀ sí **ZavaX**, ló ń ṣiṣẹ́ afárá yìí; ó sì ń rí i dájú pé gbigbe dátà àti ìjẹ́rìí iye owó láàárín Zcash àti Avalanche ṣeé gbẹ́kẹ̀ lé.
 
-### Àwọn Ohun Pàtàkì
+### Àwọn Ẹ̀yà Pàtàkì
 
-Ìpamọ́ Ìpamọ́ Àjọṣepọ̀: Ó fún àwọn olùlò Zcash láyè láti tọ́jú ìpamọ́ nígbà tí wọ́n ń lo àwọn ohun èlò DeFi lórí Avalanche.
-Oracle ZavaX ti a ti pin sipo: O n so eto oracle pọ lati rii daju pe data idiyele ZEC/AVAX peye, ti o fun laaye awọn iṣẹ iyipo ti ko ni igbẹkẹle.
-Ó ṣeé yípadà àti Ó rọrùn láti lò: Ó ń lo àwòṣe ìfohùnṣọ̀kan Avalanches, ó ń pèsè àwọn ìṣòwò kíákíá pẹ̀lú ipa díẹ̀ lórí àyíká.
-Àtìlẹ́yìn fún DeFi àti DApps: Àwọn tó ní Zcash lè kópa nínú onírúurú ìpèsè DeFi lórí Avalanche láìsí àbùkù lórí ìpamọ́.
+Ìbáramu Tó Ń Pa Àṣírí Mọ́: Ó jẹ́ kí àwọn olùlò Zcash pa Àṣírí wọn mọ́ nígbà tí wọ́n ń lo àwọn ohun èlò DeFi lórí Avalanche.
+Oracle Aláìní Olùṣàkóso Àárín ZavaX: Ó so ètò oracle pọ̀ mọ́ ọn láti rí i dájú pé dátà iye owó ZEC/AVAX péye, èyí tó ń jẹ́ kí iṣẹ́ cross-chain má nílò ìgbẹ́kẹ̀lé.
+Ó Lè Tẹ̀síwájú, Ó Sì Ń Bá Àyíká Mu: Ó ń lo àwòṣe Ìfohùnṣọ̀kan Avalanche, èyí tó ń pèsè àwọn Ìṣípò Owó tó yára pẹ̀lú ipa kékeré lórí àyíká.
+Àtìlẹ́yìn fún DeFi àti DApps: Àwọn olùní Zcash lè kópa báyìí nínú oríṣiríṣi pèẹpẹ DeFi lórí Avalanche láìfi Àṣírí wọn rú.
 
-### Àwọn Ẹ̀rọ Ìmọ̀-ẹ̀rọ
+### Àwọn Èròjà Ìmọ̀-ẹ̀rọ
 
-**ZavaX Oracle ti a ti pin sipo**
-Àpèjúwe: Oracle ZavaX ṣe pàtàkì sí afárá náà, ó ń pèsè àwọn oúnjẹ ìdókòwò crosschain àti pé ó ń jẹ́ kí àwọn ZEC sí AVAX tí kò ṣeé gbẹ́kẹ̀lé yípadà.
-[Ọna asopọ si Oracle](https://zavax-oracle.red.dev)
+**ZavaX Oracle Aláìní Olùṣàkóso Àárín**
+Àpèjúwe: ZavaX Oracle ṣe pàtàkì sí afárá náà, ó ń pèsè ìṣàn iye owó cross-chain, ó sì ń mú kí ìyípadà ZEC sí AVAX ṣeé ṣe láìní ìgbẹ́kẹ̀lé.
+[Ọ̀nà asopọ̀ sí Oracle](https://zavax-oracle.red.dev)
 
-**Àdéhùn Afárá Àgbélébùú**
-Àpèjúwe: Àgbékalẹ̀ àdéhùn ọlọ́gbọ́n tó ń ṣe àtìlẹ́yìn fún afárá Zcash Avalanche, bí a ṣe ń bójútó àwọn owó ìdókòwò, àwọn ìyípadà, àti àwọn ìyọkúrò owó ti ZEC.
+**Àdéhùn Afárá Cross-chain**
+Àpèjúwe: Àwòrán smart contract tó ń ṣe àtìlẹ́yìn fún afárá Zcash Avalanche, tó ń bójú tó fífi ZEC sílẹ̀, yíyípadà wọn àti yíyọ wọn.
 
-**Ìṣọ̀kan Fẹ́ẹ̀lì Ìpamọ́**
-Àpèjúwe: Ó ń rí i dájú pé àwọn ohun èlò ìpamọ́ Zcash wà ní ìpamọ́ jálẹ̀ ìlànà ìdènà, èyí sì ń jẹ́ kí àwọn ìṣòwò ìkọkọ aládàáni wà ní ìkọ̀kọ̀.
+**Ìsopọ̀ Pẹ̀lú Ìpele Àṣírí**
+Àpèjúwe: Ó ń rí i dájú pé àwọn ẹ̀yà Àṣírí Zcash wà bó ṣe yẹ jálẹ̀ gbogbo ìlànà gbigbe kọjá afárá, ó sì ń mú kí àwọn Ìṣípò Owó cross-chain aládàáni ṣeé ṣe.
 
-## Àwọn ohun tí a fi ránṣẹ́ àti ìwé àkọsílẹ̀
+## Àwọn Ohun Tí A Ó Pèsè àti Ìwé Ìtọ́kasí
 
-**Afara Subnet Zcash Elastic lori Igun Ofurufu**: [Ìdámọ̀ràn fún Iṣẹ́ Àfikún](https://zcashgrants.org/gallery/25215916-53ea-4041-a3b2-6d00c487917d/36243580/)
-Àwọn ohun pàtàkì tí a ti ṣe àgbékalẹ̀ àti àwọn ohun èlò ìmọ̀-ẹ̀rọ fún iṣẹ́ àgbékalẹ̀ Zcash Avalanche RedBridge nìyí:
+**Afárá Elastic Subnet Zcash lórí Avalanche**: [Àbá Owó Ìtìlẹ́yìn](https://forum.zcashcommunity.com/t/zcash-elastic-subnet-bridge-on-avalanche/44220)
+Àwọn ohun pàtàkì tí a ó pèsè àti àwọn ohun èlò ìmọ̀-ẹ̀rọ tí a parí fún iṣẹ́ akanṣe Zcash Avalanche RedBridge nìyí:
 
-A le fi jiṣẹ 1.1: PoC àkọ́kọ́ tí ó ṣe àtìlẹ́yìn fún ìbéèrè fún àwọn ìṣòwò Zcash láti inú testnet Avalanche subnet pẹ̀lú CLI kan, tí a tẹ̀ jáde lórí GitHub àti pẹ̀lú kan ṣoṣo node subnet lórí Avalanche testnet. https://github.com/red-dev-inc/zavax-oracle
+Ohun tí a ó pèsè 1.1: PoC àkọ́kọ́ tí ó ṣe àtìlẹ́yìn fún ṣíṣe ìbéèrè nípa àwọn Ìṣípò Owó Zcash testnet láti inú subnet Avalanche testnet pẹ̀lú CLI, tí a tẹ̀ jáde lórí GitHub, pẹ̀lú subnet nódù kan lórí testnet Avalanche. https://github.com/red-dev-inc/redbridge-oracle
 
-Ifijiṣẹ 2.1: [Àwọn ilé](https://github.com/red-dev-inc/zavax-bridge/tree/main/Architecture)
+Ohun tí a ó pèsè 2.1: [Àwòrán Ìṣètò](https://github.com/red-dev-inc/red-bridge/tree/main/Architecture)
 
 
-### Àkókò Àṣeyọrí 3 Oṣù Kẹta Ọjọ́ 31, Ọdún 2024
+### Ìpele 3 Oṣù Kẹta 31, 2024
 
-A ti pari 3.1 ti a fi ranṣẹ, o si n ṣe afihan itupalẹ wa lori gbigba FROST lori BLS fun awọn ibuwọlu ala ni afara ZavaX. Iyipada yii lo awọn ile-ikawe ti a ṣe ayẹwo lati Zcash Foundation ati pe o mu ki iṣọpọ ati aabo dara si. https://github.com/ZcashFoundation/frost
+Ohun tí a ó pèsè 3.1 ti parí; ó ṣàfihàn ìtúpalẹ̀ wa lórí lílo FROST dípò BLS fún àwọn Ìfọwọ́sí Ààlà nínú afárá ZavaX. Ìyípadà yìí lo àwọn ibi ìkàwé tí Zcash Foundation ti ṣàyẹ̀wò, ó sì mú kí ìṣọ̀kan àti ààbò sunwọ̀n sí i. https://github.com/ZcashFoundation/frost
 
-Apẹrẹ 3.2 UX ati UI ti a le fi ranṣẹ fun GUI ti pari, ti a ṣe alaye awọn ilọsiwaju aabo wa fun subnet ZavaX Oracle, ti a ṣe atilẹyin nipasẹ awọn abajade idanwo titẹ. Fun awọn alaye diẹ sii, pẹlu iṣeto olupin ati awọn abajade idanwo [Ìdánwò Ààbò](https://github.com/red-dev-inc/zavax-oracle/blob/main/security/deployment-notes.md)
-[Ìròyìn Ìṣàyẹ̀wò](https://github.com/red-dev-inc/zavax-oracle/blob/main/security/pen-testing-report-2024-09.md)
-Ni afikun, ẹgbẹ naa yi orukọ pada lati ZavaX si redbridge wọn si yi aami staking wa pada lati ZAX si RBR.
+Ohun tí a ó pèsè 3.2: Àwòrán UX àti UI fún GUI ti parí; ó ṣe àlàyé àwọn àfikún ààbò wa fún subnet ZavaX Oracle, èyí tí àwọn àbájáde ìdánwò ìwọlé fi lẹ́yìn. Fún àlàyé sí i, pẹ̀lú ìṣètò olupin àti àbájáde ìdánwò [Àyẹ̀wò Ààbò](https://github.com/red-dev-inc/redbridge-oracle/blob/main/security/deployment-notes.md)
+[Ìròyìn Àyẹ̀wò](https://github.com/red-dev-inc/redbridge-oracle/blob/main/security/pen-testing-report-2024-09.md)
+Síwájú sí i, ẹgbẹ́ náà tún sọ orúkọ wọn láti ZavaX sí redbridge, wọ́n sì ń yí token staking wọn padà láti ZAX sí RBR.
 
-### Àkókò Àṣeyọrí 4 Oṣù Kẹrin Ọgbọ̀n, Ọdún 2024
-A le fi jiṣẹ 4.1 Ifisilẹ iṣẹ ṣiṣe ni kikun si awọn idanwo Zcash ati Avalanche, pẹlu Subnet afọwọsi 3, pẹlu atilẹyin CLI
+### Ìpele 4 Oṣù Kẹrin 30, 2024
+Ohun tí a ó pèsè 4.1: Gbigbé iṣẹ́ tó péye kalẹ̀ lórí testnet Zcash àti Avalanche, pẹ̀lú Subnet olùfọwọ́sí 3, àti àtìlẹ́yìn CLI
 
-### Àkókò Àṣeyọrí 5 Oṣù Karùn-ún 31, 2024
-GUI 5.1 ti a le fi jiṣẹ: isopọpọ afara sinu Core tabi Webapp
+### Ìpele 5 Oṣù Karùn-ún 31, 2024
+Ohun tí a ó pèsè 5.1: GUI: ṣíṣe àfikún afárá sínú Core tàbí Webapp
 
-Àkókò Àṣeyọrí 6 Okudu Kẹfà 30, 2024
-Ifijiṣẹ 6.1 Aṣeyọri iwe-ẹri ayẹwo sọfitiwia
-A le fi jiṣẹ 6.2 Atẹjade koodu orisun ti a ṣe ayẹwo si ibi ipamọ GitHub gbogbogbo kan
+Ìpele 6 Oṣù Kẹfà 30, 2024
+Ohun tí a ó pèsè 6.1: Ṣíṣe àṣeyọrí nínú àyẹ̀wò sọ́fítíwè
+Ohun tí a ó pèsè 6.2: Títẹ̀jáde kóòdù orísun tí a ṣàyẹ̀wò sí ibi ìpamọ́ GitHub gbogbogbòò
 
-Wo ni [ibi ipamọ GitHub](https://github.com/red-dev-inc/zavax-bridge/tree/main/Architecture)
+Wò ó yíká ibi ìpamọ́ [GitHub](https://github.com/red-dev-inc/red-bridge/tree/main/Architecture)
   
-Fun awọn alaye imọ-ẹrọ diẹ sii, a gba awọn olumulo niyanju lati ṣe atunyẹwo ibi ipamọ ati awọn iwe aṣẹ fun iṣẹ akanṣe RedBridge lati [ṣe àwárí](https://zcashgrants.org/gallery/25215916-53ea-4041-a3b2-6d00c487917d/36243580/) awọn pato isọdọkan, awọn ilana idanwo, ati awọn ilana aabo.
+Fún àlàyé ìmọ̀-ẹ̀rọ sí i, a gba àwọn olùlò níyànjú láti ṣàyẹ̀wò ibi ìpamọ́ àti ìwé ìtọ́kasí iṣẹ́ akanṣe RedBridge láti [ṣàwárí](https://github.com/red-dev-inc/red-bridge) àwọn àlàyé pàtó nípa ìṣọ̀kan, àwọn ètò ìdánwò àti àwọn ìlànà ààbò.
 
 
 ![img1](/content-images/b8c5d267-1711-458a-8a32-1df9d56fae8a-a93ff66932.webp)
 
 
-* Àwọn ohun tí a fi ránṣẹ́: 
-Ní ìdá kìíní ọdún 2025, ẹgbẹ́ náà kéde ìfilọ́lẹ̀ [red·bridge demo website](https://redbridge-demo.red.dev/index.html), níbi tí ẹnikẹ́ni ti lè dán ìrírí olùlò wò, fúnni ní ìdáhùn, àti dámọ̀ràn àwọn àtúnṣe. Ó tún ń ṣiṣẹ́ gẹ́gẹ́ bí ọ̀nà tí ó rọrùn láti fi àwọn ènìyàn tí kì í ṣe onímọ̀-ẹ̀rọ hàn sí iṣẹ́ náà.
+* Àwọn Ohun Tí A Ó Pèsè: 
+Ní Q1 2025, ẹgbẹ́ náà kéde ìfilọ́lẹ̀ ojú òpó wẹ́ẹ̀bù àfihàn [red·bridge](https://redbridge-demo.red.dev/index.html), níbi tí ẹnikẹ́ni ti lè dán ìrírí olùlò wò, fúnni ní àbá àti dábàá àtúnṣe. Ó tún jẹ́ ọ̀nà rọrùn láti ṣàlàyé iṣẹ́ akanṣe náà fún àwọn tí kì í ṣe onímọ̀-ẹ̀rọ.
 
-* Àwọn ẹgbẹ́ náà lo Zebra fún àtúnṣe ìkẹyìn ti red·bridge. Láti dán an wò, wọ́n ṣe àtúnṣe méjì lára àwọn nódù mẹ́ta nínú ìdánwò blockchain wọn, ZavaX Oracle, èyí tí ó ń ṣiṣẹ́ lórí Fuji testnet ti Avalanche. Wọ́n ṣe àtúnṣe nódù ìkẹyìn ní àṣeyọrí, nísinsìnyí [Oracle Zavax](https://web.archive.org/web/20260823181644/https://zavax-oracle.red.dev/) Ó ń ṣiṣẹ́ lórí Zebra báyìí!
+* Ẹgbẹ́ náà lo Zebra fún ẹ̀dà ìkẹyìn ti red·bridge. Láti dán an wò, wọ́n ṣe àgbékalẹ̀ ẹ̀dà tuntun sí méjì lára àwọn nódù mẹ́ta nínú blockchain ìdánwò wọn, ZavaX Oracle, tó ń ṣiṣẹ́ lórí Fuji testnet ti Avalanche. Wọ́n ṣe àgbékalẹ̀ ẹ̀dà tuntun sí nódù ìkẹyìn láìṣòro; báyìí [ZavaX Oracle](https://web.archive.org/web/20260823181644/https://zavax-oracle.red.dev/) ń ṣiṣẹ́ lórí Zebra!
 
-* Ní ìdá kìíní ọdún 2025, wọ́n ṣe àmì sí ojú òpó wẹ́ẹ̀bù red.bridge láti fúnni ní àwòrán mẹ́rin láti pupa, Dark, Light, àti Zebra ní ìyàtọ̀ sí àtúnṣe àkọ́kọ́, èyí tí ó jẹ́ pupa.
+* Ní Q1 ti 2025, a kọ́ ojú òpó wẹ́ẹ̀bù red.bridge láti pèsè àwòran mẹ́rin: pupa, Dúdú, Fẹ́ẹ̀rẹ́ àti Zebra, dípò ẹ̀dà àkọ́kọ́ tí ó jẹ́ pupa.
 
-* Kókó mìíràn ni pé ẹgbẹ́ náà yóò mú kí red·bridge L1 ṣiṣẹ́ lórí Avalanche mainnet ní oṣù Kejìlá ọdún 2025. Ní àkọ́kọ́, yóò ṣiṣẹ́ gẹ́gẹ́ bí ohun ìjìnlẹ̀ fún Zcash blockchain àti lẹ́yìn náà, láìpẹ́, fún Bitcoin pẹ̀lú. Nínú èyí, ìbéèrè kọ̀ọ̀kan yóò ná 0.001 AVAX nínú àmì gaasi. Ìkọ́lé yìí yóò jẹ́ kí èyíkéyìí L1 tàbí àdéhùn smart lórí Avalanche béèrè fún ìnáwó lórí dátà láti ọ̀dọ̀ Zcash àti Bitcoin ní ọ̀nà tí kò ní ìwọ́n.
+* Ohun mìíràn ni pé ẹgbẹ́ náà yóò mú L1 red·bridge ṣiṣẹ́ lórí mainnet Avalanche ní Oṣù Kejìlá 2025. Ní ìbẹ̀rẹ̀, yóò ṣiṣẹ́ gẹ́gẹ́ bí oracle fún blockchain Zcash, lẹ́yìn náà, láìpẹ́, yóò ṣiṣẹ́ fún Bitcoin pẹ̀lú. Níbi tí ìbéèrè kọ̀ọ̀kan yóò ti ná 0.001 AVAX gẹ́gẹ́ bí token gaasi. Ìkọ́lé yìí yóò jẹ́ kí L1 tàbí smart contract èyíkéyìí lórí Avalanche lè béèrè dátà láti Zcash àti Bitcoin ní ọ̀nà aláìní olùṣàkóso àárín, láìná owó púpọ̀.
 
-* Ní ìpele kejì, ẹgbẹ́ náà fi àmì-ẹ̀yẹ ACP-77 (tí a mọ̀ sí Avalanche9000) sílẹ̀ sí Avalanche Foundation láti mú kí ìṣiṣẹ́ red.bridge guard kan wà ní ìṣáájú kí ó sì rọrùn fún gbogbo ènìyàn. Ní àkọ́kọ́, àwọn olùdásílẹ̀ nílò láti pín nǹkan bí 2000 AVAX; síbẹ̀síbẹ̀, pẹ̀lú owó Avalanche9000, àwọn olùdásílẹ̀ nílò AVAX kan (oṣù kan). Ní àfikún, àmì-ẹ̀yẹ yìí tún parí ètò láti lo ìmúṣẹ FROST ti ZF, èyí tí ó fún Guardian kọ̀ọ̀kan ní ìpín ìfọwọ́sowọ́pọ̀ fún ìṣàkóso ààbò, pípínpín ti àpò ìfọṣọ.
+* Ní Q2, ẹgbẹ́ náà fi ACP-77 ìpele kan (tí a mọ̀ sí Avalanche9000) ránṣẹ́ sí Foundation Avalanche láti jẹ́ kí gbogbo ènìyàn lè ṣiṣẹ́ olùṣọ́ red.bridge ní ìṣáájú àti pẹ̀lú iye owó tó rọrùn sí i. Ní ìbẹ̀rẹ̀, àwọn olùfọwọ́sí nílò láti fi nǹkan bíi 2000 AVAX sínú staking; ṣùgbọ́n, pẹ̀lú Avalanche9000costs, àwọn olùfọwọ́sí nílò 1 AVAX péré (oṣù). Síwájú sí i, ìpele yìí tún parí ètò lílo ìmúṣẹ FROST ti ZF, èyí tó ń fún Olùṣọ́ kọ̀ọ̀kan ní ìpín ìfọwọ́sí fún ìṣàkóso ààbò afárá Àpò Owó ní ọ̀nà pínpín.
 
-* Ní ìpele kìíní àti ìpele kejì ọdún 2026, red.bridge yóò gba àmì RBR (tí a mọ̀ sí ZAX tẹ́lẹ̀) fún àwọn ọmọ ẹgbẹ́ Zcash àti Avalanche. Gẹ́gẹ́ bí olùdásílẹ̀ red.dev ti sọ, wọn yóò gbàlejò testnet kan tí a fún ní ìṣírí níbi tí àwọn olùlò yóò ti ní àǹfààní láti jèrè RBR nígbà tí wọ́n bá ń ṣe àyẹ̀wò afárá náà.
-
-
+* Ní Q1 àti Q2 ti 2026, red.bridge yóò ṣe ìfọ́ndọ̀ token RBR rẹ̀ (tí a ń pè ní ZAX tẹ́lẹ̀) fún àwọn ọmọ ẹgbẹ́ àwùjọ Zcash àti Avalanche. Gẹ́gẹ́ bí olùdásílẹ̀ red.dev ti sọ, wọ́n yóò ṣètò testnet oníṣírí tó máa fún àwọn olùlò ní àǹfààní láti jèrè RBR nígbà tí wọ́n ń ṣèrànwọ́ láti dán afárá náà wò.

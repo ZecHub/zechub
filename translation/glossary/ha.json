@@ -1,0 +1,2277 @@
+{
+  "locale": "ha",
+  "version": 2,
+  "meta": {
+    "language_name": "Hausa",
+    "native_name": "Hausa",
+    "engine": "gt",
+    "script": "Latn",
+    "dir": "ltr",
+    "language_lead": [
+      "@mamudiinsi"
+    ],
+    "last_review": "2026-12-03"
+  },
+  "style": {
+    "register": {
+      "default": "ku",
+      "ui": "ku",
+      "text": {
+        "ku": "Use respectful ku consistently in tutorials and technical pages."
+      }
+    },
+    "numerals": "western",
+    "decimal_separator": ".",
+    "quotes": "“…”",
+    "writing_rules": [
+      "Do not use a full stop after abbreviations unless required by an established style or name.",
+      "Capitalise a kept English term when it appears at the beginning of a sentence.",
+      "Show the English term in brackets the first time it appears on a page."
+    ],
+    "capitalise_kept_english_at_sentence_start": true,
+    "english_in_brackets": "first-use"
+  },
+  "terms": {
+    "wallet": {
+      "target": "wallet",
+      "keep_english": true,
+      "forms": [
+        "wallet",
+        "wallets",
+        "Wallet",
+        "Wallets"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Hausa crypto users commonly use the word wallet",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-1"
+    },
+    "shielded": {
+      "target": "Mai kariya ta sirri",
+      "forms": [
+        "Mai kariya ta sirri"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It means transaction details are protected from public view",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-2",
+      "context": "In prose \"Mai kariya ta sirri\". In \"Shielded Pools\" the compound is \"Rukunin ZEC masu kariya ta sirri\" (Mahmud, 2026-12-03)."
+    },
+    "transaction": {
+      "target": "mu'amalar kudi",
+      "forms": [
+        "mu'amalar kudi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A transfer of coins between users recorded on the blockchain.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-3"
+    },
+    "privacy": {
+      "target": "sirrin kudi",
+      "forms": [
+        "sirrin kudi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Keeps financial information hidden from others",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-5",
+      "context": "In prose \"sirrin kudi\" (financial privacy). Person/role compounds Freelance/Journalist Privacy and Privacy Tools use \"sirri\" forms: \"Sirrin masu aikin kai\", \"Sirrin 'yan jarida\", \"Kayan aikin kare sirri\" (Mahmud confirmed deliberate, 2026-12-03)."
+    },
+    "pool": {
+      "target": "pool",
+      "keep_english": true,
+      "forms": [
+        "pool",
+        "pools",
+        "Pool",
+        "Pools"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Pool is the commonly used technical term in Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-6",
+      "context": "A pool in general: \"pool\". The menu compound Shielded Pools is \"Rukunin ZEC masu kariya ta sirri\" (Mahmud, 2026-12-03)."
+    },
+    "proof": {
+      "target": "proof",
+      "keep_english": true,
+      "forms": [
+        "proof",
+        "proofs",
+        "Proof",
+        "Proofs"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Proof is a common cryptographic term in Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-10"
+    },
+    "transparent": {
+      "target": "bayyane ga jama'a",
+      "forms": [
+        "bayyane ga jama'a"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Addresses and transaction amounts are publicly visible.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-12",
+      "context": "In prose \"bayyane ga jama'a\". In the compound Transparent Exchange Addresses: \"Adireshoshin musayar kuɗi na bayyane\" (Mahmud, 2026-12-03)."
+    },
+    "exchange": {
+      "target": "dandali na cinikin kudaden dijital",
+      "forms": [
+        "dandali na cinikin kudaden dijital"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A platform where people buy, sell and trade cryptocurrencies.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-16",
+      "context": "An exchange platform: \"dandali na cinikin kudaden dijital\". In compounds Custodial/Transparent Exchange: \"Dandalan musayar kuɗi ...\" forms (Mahmud, 2026-12-03)."
+    },
+    "memo": {
+      "target": "sakon sirri",
+      "forms": [
+        "sakon sirri"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A private message sent with a shielded transaction.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-19"
+    },
+    "viewing-key": {
+      "target": "viewing key",
+      "keep_english": true,
+      "forms": [
+        "viewing key",
+        "viewing keys",
+        "view key",
+        "view keys"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A Zcash key that allows someone to view wallet transactions without spending the funds.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-26"
+    },
+    "fee": {
+      "target": "kudin sarrafa mu'amalar",
+      "forms": [
+        "kudin sarrafa mu'amalar"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The amount paid to the network to process a transaction",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-22"
+    },
+    "swap": {
+      "target": "swap",
+      "keep_english": true,
+      "forms": [
+        "swap",
+        "swaps",
+        "Swap",
+        "Swaps",
+        "swapping",
+        "swapped"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Swap is a commonly used crypto term for exchanging one cryptocurrency directly for another.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-27"
+    },
+    "custodial": {
+      "target": "ajiyar da kamfani dake kula da ita",
+      "forms": [
+        "ajiyar da kamfani dake kula da ita"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The company holds the user's private keys on their behalf.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-18",
+      "context": "In prose \"ajiyar da kamfani dake kula da ita\". In Custodial Exchanges the compound is \"Dandalan musayar kuɗi masu kula da kadarori\" (Mahmud, 2026-12-03)."
+    },
+    "zero-knowledge": {
+      "target": "zero-knowledge",
+      "keep_english": true,
+      "forms": [
+        "zero-knowledge",
+        "Zero-knowledge",
+        "Zero-Knowledge",
+        "zero knowledge",
+        "Zero Knowledge"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Zero-knowledge is a specific cryptography term used in Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-23"
+    },
+    "network-upgrade": {
+      "target": "sabunta dokokin Zcash",
+      "forms": [
+        "sabunta dokokin Zcash"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A planned update to Zcash rules that all nodes must adopt at a specified block height.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-32"
+    },
+    "mining": {
+      "target": "hakar kudaden dijital",
+      "forms": [
+        "hakar kudaden dijital"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Adds new blocks to the blockchain and earns mining rewards.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-20"
+    },
+    "miner": {
+      "target": "Mai hakar ma'adinan crypto",
+      "forms": [
+        "Mai hakar ma'adinan crypto"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A person or machine that performs cryptocurrency mining.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-39"
+    },
+    "turnstile": {
+      "target": "tsarin daidaita kudin shiga da fita",
+      "forms": [
+        "tsarin daidaita kudin shiga da fita"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A Zcash mechanism that ensures the total coins leaving a pool never exceed the total coins that entered it.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-37"
+    },
+    "spending-key": {
+      "target": "maballin kashe kudi",
+      "forms": [
+        "maballin kashe kudi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The secret key that authorises spending cryptocurrency. Anyone who possesses it can control the funds.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-38"
+    },
+    "seed-phrase": {
+      "target": "jumlolin dawowa da wallet",
+      "forms": [
+        "jumlolin dawowa da wallet"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A sequence of 12 to 24 words used to back up and restore a cryptocurrency wallet.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-50"
+    },
+    "light-client": {
+      "target": "wallet Mai sauki",
+      "forms": [
+        "wallet Mai sauki"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Wallet software that does not download the entire blockchain but retrieves the required data from a server.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-55"
+    },
+    "token": {
+      "target": "kaddarar dijital",
+      "forms": [
+        "kaddarar dijital"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A digital asset created on an existing blockchain, rather than the blockchain's own native coin.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-28"
+    },
+    "faucet": {
+      "target": "gidan rabon kudin gwaji",
+      "forms": [
+        "gidan rabon kudin gwaji"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A website that gives users small amounts of cryptocurrency, often test coins, for free.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-49"
+    },
+    "developer": {
+      "target": "mai habbaka manhaja",
+      "forms": [
+        "mai habbaka manhaja"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A person who writes or builds software, usually for Zcash or a Zcash wallet.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-33"
+    },
+    "dashboard": {
+      "target": "shafin takaitaccen bayanai",
+      "forms": [
+        "shafin takaitaccen bayanai"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A page that displays important figures, statistics and charts together for quick viewing.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-51"
+    },
+    "visualizer": {
+      "target": "mai zana hotan bayanai",
+      "forms": [
+        "mai zana hotan bayanai"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A tool that turns Zcash network or address data into visual representations, such as charts or diagrams.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-62"
+    },
+    "use-case": {
+      "target": "amfanin aikace aikace",
+      "forms": [
+        "amfanin aikace aikace"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A specific way people use Zcash, such as making payments, donations or keeping records.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-53",
+      "context": "In prose \"amfanin aikace aikace\". The menu label Use Cases is \"Amfanin Zcash\" (Mahmud, 2026-12-03)."
+    },
+    "brand": {
+      "target": "alamar kasuwanci",
+      "forms": [
+        "alamar kasuwanci"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Refers to ZecHub or Zcash visual identity, including logos, colours and design materials, not a legal trademark.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-61"
+    },
+    "treasury": {
+      "target": "taskar kudin al'umma",
+      "forms": [
+        "taskar kudin al'umma",
+        "taskar kuɗin al'umma"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Funds held by a community or organisation to support shared projects and activities.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-57"
+    },
+    "top-up": {
+      "target": "Kara kudi",
+      "forms": [
+        "Kara kudi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Adding credit to a prepaid phone or account using ZEC as payment.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-58",
+      "context": "A top-up in general: \"Kara kudi\". The menu label Mobile Top Ups is \"Cajin wayar hannu\" (Mahmud, 2026-12-03)."
+    },
+    "tools": {
+      "target": "kayan aikin software",
+      "forms": [
+        "kayan aikin software"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Software or services used to perform specific tasks.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-25",
+      "context": "Tools in general / standalone menu entry: \"kayan aikin software\". In Privacy Tools: \"Kayan aikin kare sirri\" (Mahmud confirmed deliberate, 2026-12-03)."
+    },
+    "newsletter": {
+      "target": "jariar labarai",
+      "forms": [
+        "jariar labarai"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A regular email or post that brings together ZecHub and Zcash news and updates.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-45"
+    },
+    "address": {
+      "target": "adireshin karbar kudi",
+      "forms": [
+        "adireshin karbar kudi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Used to identify where crypto is sent or received",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-4",
+      "context": "A single receive address: \"adireshin karbar kudi\". In plural/menu compounds Transparent Exchange Addresses and Visualizing Zcash Addresses: \"adireshoshin\" short form (Mahmud, 2026-12-03)."
+    },
+    "block": {
+      "target": "tubalin bayanai",
+      "forms": [
+        "tubalin bayanai"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Contains recorded transactions on the blockchain",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-7",
+      "context": "A block of the chain: \"tubalin bayanai\". In Block Explorers: \"Masu binciken block\" (Mahmud, 2026-12-03)."
+    },
+    "blockchain": {
+      "target": "sarkar tubalan",
+      "forms": [
+        "sarkar tubalan"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Blocks linked together to record transactions.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-15",
+      "context": "The blockchain: \"sarkar tubalan\". In Blockchain Explorers: \"Masu binciken blockchain\" (Mahmud, 2026-12-03)."
+    },
+    "signature": {
+      "target": "tabbacin dijital",
+      "forms": [
+        "tabbacin dijital"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Confirms that the key holder approved a transaction or message.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-17"
+    },
+    "commitment": {
+      "target": "commitment",
+      "keep_english": true,
+      "forms": [
+        "commitment",
+        "Commitment",
+        "commitments",
+        "Commitments"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Commitment is a specific cryptographic term in Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-21"
+    },
+    "nullifier": {
+      "target": "alamar hana sake kudi",
+      "forms": [
+        "alamar hana sake kudi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A unique value published when a shielded note is spent to prevent the same note from being spent twice without revealing which note was used.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-40"
+    },
+    "note": {
+      "target": "Kimar kudi ta sirri",
+      "forms": [
+        "Kimar kudi ta sirri"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Represents a private amount of ZEC held by a shielded address.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-13"
+    },
+    "trusted-setup": {
+      "target": "taron kafa amintattun ma'aunai",
+      "forms": [
+        "taron kafa amintattun ma'aunai"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A one-time ceremony that generates public parameters for a proof system. The secret created during the ceremony must be destroyed.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-46"
+    },
+    "consensus": {
+      "target": "yarjejeniyar nodes",
+      "forms": [
+        "yarjejeniyar nodes"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The process through which blockchain nodes agree on the valid state of the blockchain",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-29"
+    },
+    "governance": {
+      "target": "tsarin tafiyar da mulki",
+      "forms": [
+        "tsarin tafiyar da mulki"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The system that determines how decisions about Zcash funding, upgrades and other matters are made, and who makes them.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-36"
+    },
+    "grant": {
+      "target": "tallafin kudi",
+      "forms": [
+        "tallafin kudi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Funding provided to support a project or contributor.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-24",
+      "context": "A grant: \"tallafin kudi\". ZIPs & Grants label: \"ZIPs da Tallafi\"; CoinHolder Directed Retroactive Grants: \"Tallafin da masu riƙe da ZEC ke zaɓa bayan kammala aiki\" (Mahmud, 2026-12-03)."
+    },
+    "halving": {
+      "target": "rage ladan toshe da rabi",
+      "forms": [
+        "rage ladan toshe da rabi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A scheduled event that reduces the block reward by half, approximately every four years.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-43"
+    },
+    "staking": {
+      "target": "kulle kudin crypto domin samun lada",
+      "forms": [
+        "kulle kudin crypto domin samun lada"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Locking cryptocurrency to help secure a Proof-of-Stake network and earn rewards. The locked amount is called a stake.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-30"
+    },
+    "finalizer": {
+      "target": "mai tabbatar da karshe",
+      "forms": [
+        "mai tabbatar da karshe"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A participant in Zcash's proof-of-stake layer who votes to make blocks final. Stakers can delegate to a finalizer.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-44"
+    },
+    "bond": {
+      "target": "kaddarar crypto da aka kulle",
+      "forms": [
+        "kaddarar crypto da aka kulle"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Stake locked and delegated to a finalizer for a specified period. Unbonding releases the locked funds.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-47"
+    },
+    "encryption": {
+      "target": "rufaffen bayanai",
+      "forms": [
+        "rufaffen bayanai"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Makes data readable only to someone with the correct key.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-14"
+    },
+    "decentralized": {
+      "target": "rarraba iko",
+      "forms": [
+        "rarraba iko"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A system managed by many independent participants rather than one company or central server.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-31"
+    },
+    "bridge": {
+      "target": "gadar musayar kadarorin Blockchain",
+      "forms": [
+        "gadar musayar kadarorin Blockchain"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A service that transfers digital assets between two different blockchains",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-42"
+    },
+    "payment": {
+      "target": "biyan kudi",
+      "forms": [
+        "biyan kudi",
+        "biyan kuɗi"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Sending coins to pay someone.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-8",
+      "context": "Payment: \"biyan kudi\". Product name Zgo Payment Processor stays English (Mahmud, 2026-12-03)."
+    },
+    "smart-contract": {
+      "target": "kwangilar dijital Mai sarrafa kanta",
+      "forms": [
+        "kwangilar dijital Mai sarrafa kanta"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A program stored on a blockchain that automatically executes when its predefined conditions are met.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-54"
+    },
+    "unlinkable": {
+      "target": "baza'a iya danganta su da juna ba",
+      "forms": [
+        "baza'a iya danganta su da juna ba"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Means two transactions or items cannot be linked to the same person by an observer.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-60"
+    },
+    "permissionless": {
+      "target": "ba tare da izini ba",
+      "forms": [
+        "ba tare da izini ba"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Allows anyone to participate or use the system without requesting approval from a central authority.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-59"
+    },
+    "scaling": {
+      "target": "Kara karfin sarrafa mu'amaloli",
+      "forms": [
+        "Kara karfin sarrafa mu'amaloli"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Increasing the number of transactions a blockchain network can process.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-48"
+    },
+    "selective-disclosure": {
+      "target": "bayyana zababbun bayanai",
+      "forms": [
+        "bayyana zababbun bayanai"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Allows someone to share selected transaction details with a specific person while keeping the remaining details private.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-56"
+    },
+    "hardware-wallet": {
+      "target": "wallet na na'urar ajiya",
+      "forms": [
+        "wallet na na'urar ajiya"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A physical device that stores cryptocurrency keys offline and signs transactions",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "glossary-review-ha.md#terms-41"
+    },
+    "node": {
+      "applies_to": "both",
+      "target": "node",
+      "keep_english": true,
+      "forms": [
+        "node",
+        "Node"
+      ],
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 1-5)",
+      "notes": "Keep English in both contexts; kumburi does not convey the technical meaning.",
+      "context": "Standalone and inside compounds: keep English \"node\" / \"full node\" (Mahmud, 2026-12-03: do not translate as kumburi)."
+    },
+    "full-node": {
+      "applies_to": "both",
+      "target": "full node",
+      "keep_english": true,
+      "forms": [
+        "full node",
+        "Full node"
+      ],
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 1-5)",
+      "notes": "Keep English; do not translate node as kumburi.",
+      "context": "Keep English \"full node\" (Mahmud, 2026-12-03)."
+    },
+    "chain": {
+      "applies_to": "both",
+      "target": "chain",
+      "keep_english": true,
+      "forms": [
+        "chain",
+        "Chain"
+      ],
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 1-5)",
+      "notes": "Keep English standalone; compounds use blockchain forms.",
+      "context": "Keep English \"chain\" standalone; on-chain / cross-chain use \"a kan blockchain\" / \"tsakanin blockchain daban-daban\" (Mahmud, 2026-12-03)."
+    },
+    "on-chain": {
+      "applies_to": "both",
+      "target": "a kan blockchain",
+      "keep_english": false,
+      "forms": [
+        "a kan blockchain"
+      ],
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 1-5)",
+      "notes": "Per Mahmud: a kan blockchain.",
+      "context": "Fixed term: \"a kan blockchain\" (Mahmud, 2026-12-03)."
+    },
+    "cross-chain": {
+      "applies_to": "both",
+      "target": "tsakanin blockchain daban-daban",
+      "keep_english": false,
+      "forms": [
+        "tsakanin blockchain daban-daban"
+      ],
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 1-5)",
+      "notes": "Per Mahmud: tsakanin blockchain daban-daban.",
+      "context": "Fixed term: \"tsakanin blockchain daban-daban\" (Mahmud, 2026-12-03)."
+    }
+  },
+  "phrases": {
+    "Accept Payments": {
+      "applies_to": "ui",
+      "target": "Karɓar biyan kuɗi",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed."
+    },
+    "Akash Network": {
+      "target": "Akash Network",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Akash Network is a project name.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-60"
+    },
+    "Akash Network Zebra": {
+      "target": "Akash Network Zebra",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Akash Network and Zebra are specific project and technology names.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-2"
+    },
+    "Brand": {
+      "target": "Alamar kasuwanci",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to the identity associated with an organization or product.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-50"
+    },
+    "BTCPayServer Plugin": {
+      "target": "BTCPayServer Plugin",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "BTCPayServer is a product name and Plugin is a familiar software term.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-65"
+    },
+    "BTCPayServer Zcash Plugin": {
+      "target": "BTCPayServer Zcash Plugin",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "BTCPayServer is a product name, and Plugin is a common software term.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-4"
+    },
+    "Buying ZEC": {
+      "target": "Siyan ZEC",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A concise Hausa translation for purchasing ZEC. A short Hausa translation for purchasing ZEC.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-16"
+    },
+    "Community": {
+      "target": "Al'umma",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A Hausa translation referring to a group of people with shared interests.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-11"
+    },
+    "Community Blogs": {
+      "target": "Shafukan yanar gizon al'umma",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to blog posts published by members of the Zcash community. Refers to blog posts published by members of the community.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-40"
+    },
+    "Community Building": {
+      "target": "Gina al'umma",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to activities that help grow and strengthen a community.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-80"
+    },
+    "Community Forum": {
+      "target": "Dandalin tattaunawar al'umma",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to an online space where community members discuss topics.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-42"
+    },
+    "Community Links": {
+      "target": "Hanyoyin haɗin al'umma",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to useful links related to the Zcash community. Refers to useful links related to the community.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-41"
+    },
+    "Community Projects": {
+      "target": "Ayyukan al'umma",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to projects created or managed by the Zcash community. Refers to projects created or managed by community members.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-43"
+    },
+    "Contribute": {
+      "target": "Ba da gudummawa",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to supporting a project through useful contributions.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-12"
+    },
+    "Cypherpunk Zero NFT": {
+      "target": "Cypherpunk Zero NFT",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Cypherpunk Zero NFT is a specific project name.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-47"
+    },
+    "DAO": {
+      "target": "DAO",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "DAO is an established technical term in decentralized communities.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-6"
+    },
+    "Dashboard": {
+      "target": "Shafin taƙaitaccen bayani",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to a page displaying key information in one place.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-13"
+    },
+    "Developers": {
+      "target": "Masu haɓakawa",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to people who build and improve software.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-10"
+    },
+    "Donate": {
+      "target": "Ba da tallafi",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to giving financial support to a project or organization.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-8"
+    },
+    "Donations": {
+      "target": "Gudummawa",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to money or resources given to support a cause or project.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-37"
+    },
+    "Ecosystem": {
+      "target": "Duniyar Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to the network of projects, tools, users and services connected to Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-39"
+    },
+    "Extras": {
+      "target": "Ƙarin abubuwa",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to additional content or features.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-18"
+    },
+    "Faucets": {
+      "target": "Wuraren samun ZEC kyauta",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to platforms that distribute small amounts of ZEC for free.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-17"
+    },
+    "For Forks & Maintainers": {
+      "target": "Ga masu ƙirƙirar fork da masu kula da shi",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to people who create project forks and maintain them.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#exploreMenu-13"
+    },
+    "Fork zechub": {
+      "target": "Fork zechub",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "zechub is a repository name, and Fork is a technical GitHub action.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#exploreMenu-15"
+    },
+    "Fork zechub-wiki": {
+      "target": "Fork zechub-wiki",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "zechub-wiki is a repository name, and Fork is a technical GitHub action.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#exploreMenu-14"
+    },
+    "Free2z Live": {
+      "target": "Free2z Live",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Free2z Live is a specific service name.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-53"
+    },
+    "Glossary & FAQ's": {
+      "target": "Ma'anar kalmomi da tambayoyin da ake yawan yi",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to explanations of terms and frequently asked questions.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-78"
+    },
+    "Glossary & FAQs": {
+      "target": "Ma'anar kalmomi da tambayoyin da ake yawan yi",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to explanations of terms and frequently asked questions.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#exploreMenu-11"
+    },
+    "Governance": {
+      "target": "Tsarin tafiyar da mulki",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to how decisions and rules are managed in a decentralized project. Refers to how decisions and rules are managed in a project.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-4"
+    },
+    "Guides": {
+      "target": "Jagorori",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A short Hausa translation for guides that help users understand a topic. Refers to instructional resources that help users understand a topic. Refers to resources that guide users through different topics.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-2"
+    },
+    "How to Participate": {
+      "target": "Yadda ake shiga",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A short translation explaining how users can take part.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-24"
+    },
+    "Keeping Records": {
+      "target": "Adana bayanai",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to storing and maintaining important records.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-35"
+    },
+    "Memos": {
+      "target": "Saƙonnin da aka haɗa",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to short messages attached to Zcash transactions.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-24"
+    },
+    "More": {
+      "target": "Ƙari",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A short menu label for additional options or content.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-14"
+    },
+    "Navigation": {
+      "target": "Kewayawa",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A concise Hausa term for navigating between website sections.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#sideMenu-1"
+    },
+    "Newsletter": {
+      "target": "Jaridar labarai",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to regular news and updates shared with subscribers.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-7"
+    },
+    "Nym Mixnet Wallet Setup": {
+      "target": "Saita Wallet na Nym Mixnet",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to configuring a wallet for use with the Nym Mixnet.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-81"
+    },
+    "Nym VPN": {
+      "target": "Nym VPN",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Nym VPN is a product name.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-54"
+    },
+    "Organizations": {
+      "target": "Ƙungiyoyi",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A Hausa translation referring to groups or institutions.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-49"
+    },
+    "Overview": {
+      "target": "Taƙaitaccen bayani",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A short label for a general summary of a topic.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-72"
+    },
+    "Pay for AI": {
+      "target": "Biyan kuɗi don AI",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to paying for artificial intelligence services.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-79"
+    },
+    "Payment Processors": {
+      "applies_to": "ui",
+      "target": "Masu sarrafa biyan kuɗi",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed."
+    },
+    "Payment Request URIs": {
+      "applies_to": "ui",
+      "target": "Adireshin neman biyan kuɗi",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed."
+    },
+    "Podcast": {
+      "target": "Podcast",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Podcast is a commonly used term, so keeping it in English maintains clarity.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-33"
+    },
+    "Private Community Treasury": {
+      "applies_to": "ui",
+      "target": "Taskar kuɗin al'umma ta sirri",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed; standardize spelling kuɗin with ɗ."
+    },
+    "Raspberry Pi 4 Full Node": {
+      "target": "Raspberry Pi 4 Full Node",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Raspberry Pi 4 and Full Node are established technical terms.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-35"
+    },
+    "Raspberry pi 4 Zebra Node": {
+      "target": "Raspberry pi 4 Zebra Node",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Raspberry Pi 4 and Zebra are technical names.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-36"
+    },
+    "Raspberry Pi Zcashd Node": {
+      "target": "Raspberry Pi Zcashd Node",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Raspberry Pi and Zcashd are technical names that should remain unchanged.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-57"
+    },
+    "Raspberry Pi Zebra Node": {
+      "target": "Raspberry Pi Zebra Node",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Raspberry Pi and Zebra are technical names.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-59"
+    },
+    "Raspberry pi5 Zebra Lightwalletd Zingo": {
+      "target": "Raspberry pi5 Zebra Lightwalletd Zingo",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Raspberry Pi 5, Zebra, Lightwalletd and Zingo are technical names.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-58"
+    },
+    "Recovering Funds": {
+      "target": "Maido da kuɗaɗe",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to restoring access to funds in a wallet.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-28"
+    },
+    "Research": {
+      "target": "Bincike",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A short Hausa translation for research and investigation.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-39"
+    },
+    "Send Money Privately": {
+      "target": "Aika kuɗi cikin sirri",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to sending money while keeping transaction details private.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-38"
+    },
+    "Shop": {
+      "target": "Shago",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A short Hausa translation for a place where products are offered for sale.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-73"
+    },
+    "Sitemap": {
+      "target": "Taswirar shafi",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to a structured overview of the pages on a website.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-42"
+    },
+    "Start Here": {
+      "target": "Fara daga nan",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A short menu label directing users to the starting point.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-31"
+    },
+    "Store": {
+      "target": "Shago",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A short Hausa translation for a place where products are sold.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-44"
+    },
+    "Tools": {
+      "target": "Kayan aiki",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to tools and resources that help users perform tasks.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-29"
+    },
+    "Transactions": {
+      "target": "Mu'amaloli",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to transfers or exchanges recorded on the blockchain.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-23"
+    },
+    "Tutorials": {
+      "target": "Koyarwa",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "A concise Hausa term for instructional content.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-3"
+    },
+    "Use Zcash": {
+      "target": "Amfani da Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to ways people can use Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-15"
+    },
+    "Using Zcash": {
+      "target": "Amfani da Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to ways people can use Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-52"
+    },
+    "Using ZEC in DeFi": {
+      "target": "Amfani da ZEC a DeFi",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to using ZEC in decentralized finance services.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-55"
+    },
+    "Using ZEC Privately": {
+      "target": "Amfani da ZEC cikin sirri",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to using ZEC while protecting transaction privacy.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-56"
+    },
+    "Visual Identity": {
+      "target": "Siffar gani ta alama",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to the visual elements that identify a brand or organization.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-53"
+    },
+    "Visualizer": {
+      "target": "Mai nuna bayanai",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to a tool that displays information visually.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-5"
+    },
+    "Visualizing the Zcash Network": {
+      "target": "Nuna tsarin sadarwar Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to displaying the structure and connections of the Zcash network.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-66"
+    },
+    "Wallets": {
+      "target": "Wallets",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Wallet is a commonly used term in Hausa crypto communities. Wallet is a commonly used term in cryptocurrency.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-1"
+    },
+    "Ywallet FROST Demo": {
+      "target": "Ywallet FROST Demo",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Ywallet and FROST are technical names.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-63"
+    },
+    "Zcash Community": {
+      "target": "Al'ummar Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to people connected through the Zcash community.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-60"
+    },
+    "Zcash Ecosystem Security": {
+      "target": "Tsaron duniyar Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to security across Zcash projects, tools and services.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-46"
+    },
+    "Zcash Governance": {
+      "target": "Tsarin tafiyar da mulkin Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to how decisions and rules are managed within Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-62"
+    },
+    "Zcash Improvement Proposals": {
+      "target": "Shawarwarin inganta Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to proposals for improving the Zcash protocol and ecosystem.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-68"
+    },
+    "Zcash Media": {
+      "target": "Kafofin watsa labarai na Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to media content and publications about Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-44"
+    },
+    "Zcash Organizations": {
+      "target": "Ƙungiyoyin Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to organizations connected to the Zcash ecosystem.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-65"
+    },
+    "Zcash Podcasts": {
+      "target": "Zcash Podcasts",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Podcast is a commonly used term, so keeping it in English maintains clarity.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-45"
+    },
+    "Zcash Tech": {
+      "target": "Fasahar Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to the technology behind Zcash.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-76"
+    },
+    "Zcon Archive": {
+      "target": "Rumbun tarihin Zcon",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to an archive of past Zcon events and related materials.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-48"
+    },
+    "Zcon Vozes Archive": {
+      "target": "Zcon Vozes Archive",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Zcon Vozes is a specific archive name.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-68"
+    },
+    "Zenith Installation": {
+      "target": "Shigar da Zenith",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to the process of installing Zenith software.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-70"
+    },
+    "Zero Knowledge vs Decoy Systems": {
+      "target": "Zero Knowledge da tsarin ɓatar da bayanai",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to a comparison between zero-knowledge technology and decoy systems.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-71"
+    },
+    "Zero-Knowledge vs Decoys": {
+      "target": "Zero-Knowledge da tsarin ɓatar da bayanai",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Refers to a comparison between zero-knowledge technology and decoy systems.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#menuLabels-70"
+    },
+    "Zingolib and Zaino Tutorial": {
+      "target": "Zingolib and Zaino Tutorial",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Zingolib and Zaino are technical project names.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-69"
+    },
+    "Zkool Multisig": {
+      "target": "Zkool Multisig",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Zkool is a product name, and Multisig is an established technical term.",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-02",
+      "source": "menus-review-ha.md#navigation-62"
+    },
+    "Use Cases": {
+      "applies_to": "ui",
+      "target": "Amfanin Zcash",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Mahmud: use Amfanin Zcash for the menu label (resolves nav#30 vs menuLabels#49 disagreement)."
+    },
+    "Shielded Pools": {
+      "applies_to": "ui",
+      "target": "Rukunin ZEC masu kariya ta sirri",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Mahmud revision: Rukunin ZEC masu kariya ta sirri.",
+      "context": "Menu compound only: \"Rukunin ZEC masu kariya ta sirri\" (Mahmud, 2026-12-03)."
+    },
+    "Transparent Exchange Addresses": {
+      "applies_to": "ui",
+      "target": "Adireshoshin musayar kuɗi na bayyane",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed.",
+      "context": "Menu compound only (Mahmud, 2026-12-03)."
+    },
+    "Visualizing Zcash Addresses": {
+      "applies_to": "ui",
+      "target": "Nuna adireshoshin Zcash",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Mahmud confirmed; spelling adireshoshin kept consistent with Transparent Exchange Addresses (his reply wrote adiresoshin).",
+      "context": "Menu compound only (Mahmud, 2026-12-03)."
+    },
+    "Freelance Privacy": {
+      "applies_to": "ui",
+      "target": "Sirrin masu aikin kai",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Deliberate distinction, confirmed.",
+      "context": "Role-specific privacy, deliberate split from sirrin kudi (Mahmud, 2026-12-03)."
+    },
+    "Journalist Privacy": {
+      "applies_to": "ui",
+      "target": "Sirrin 'yan jarida",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Deliberate distinction, confirmed.",
+      "context": "Role-specific privacy, deliberate split from sirrin kudi (Mahmud, 2026-12-03)."
+    },
+    "Privacy Tools": {
+      "applies_to": "ui",
+      "target": "Kayan aikin kare sirri",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Deliberate distinction, confirmed.",
+      "context": "Section label, deliberate split from sirrin kudi (Mahmud, 2026-12-03)."
+    },
+    "Block Explorers": {
+      "applies_to": "ui",
+      "target": "Masu binciken block",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Mahmud: Masu binciken block for Block Explorers.",
+      "context": "Menu label uses English loanword \"block\" (Mahmud, 2026-12-03)."
+    },
+    "Blockchain Explorers": {
+      "applies_to": "ui",
+      "target": "Masu binciken blockchain",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed.",
+      "context": "Menu label uses loanword \"blockchain\" (Mahmud, 2026-12-03)."
+    },
+    "Zgo Payment Processor": {
+      "applies_to": "ui",
+      "target": "Zgo Payment Processor",
+      "keep_english": true,
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Zgo product name kept in English.",
+      "context": "Product name, kept fully English (Mahmud, 2026-12-03)."
+    },
+    "Exchanges": {
+      "applies_to": "ui",
+      "target": "Dandalan musayar kuɗaɗen dijital",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed; both kuɗaɗen/kuɗi acceptable in their contexts.",
+      "context": "Standalone menu entry: \"Dandalan musayar kuɗaɗen dijital\". Inside Custodial Exchanges: \"Dandalan musayar kuɗi masu kula da kadarori\" (Mahmud: both acceptable in their contexts)."
+    },
+    "Custodial Exchanges": {
+      "applies_to": "ui",
+      "target": "Dandalan musayar kuɗi masu kula da kadarori",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed.",
+      "context": "Compound: \"Dandalan musayar kuɗi masu kula da kadarori\"; standalone Exchanges differs (Mahmud: both acceptable in context)."
+    },
+    "ZIPs & Grants": {
+      "applies_to": "ui",
+      "target": "ZIPs da Tallafi",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Mahmud: translate Grants as Tallafi, keep ZIPs English; combined label ZIPs da Tallafi.",
+      "context": "Combined label: \"ZIPs da Tallafi\" - ZIPs English, Grants = Tallafi (Mahmud, 2026-12-03)."
+    },
+    "Mobile Top Ups": {
+      "applies_to": "ui",
+      "target": "Cajin wayar hannu",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed.",
+      "context": "Menu label for adding phone credit: \"Cajin wayar hannu\"; a top-up in general is \"Kara kudi\" (Mahmud, 2026-12-03)."
+    },
+    "Explore": {
+      "applies_to": "ui",
+      "target": "Bincika",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed.",
+      "context": "Standalone: \"Bincika\". Inside Full Explore: \"Cikakken bincike\" (Mahmud confirmed)."
+    },
+    "Full Explore": {
+      "applies_to": "ui",
+      "target": "Cikakken bincike",
+      "status": "approved",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "reviewed_at": "2026-12-03",
+      "source": "FOLLOW-UP-ha-Mahmud (Mahmud answers 6-17)",
+      "notes": "Confirmed.",
+      "context": "Compound: \"Cikakken bincike\"; standalone Explore is \"Bincika\" (Mahmud confirmed)."
+    }
+  },
+  "changelog": [
+    {
+      "version": 1,
+      "date": "2026-12-02",
+      "terms": [
+        "address",
+        "block",
+        "blockchain",
+        "bond",
+        "brand",
+        "bridge",
+        "commitment",
+        "consensus",
+        "custodial",
+        "dashboard",
+        "decentralized",
+        "developer",
+        "encryption",
+        "exchange",
+        "faucet",
+        "fee",
+        "finalizer",
+        "governance",
+        "grant",
+        "halving",
+        "hardware-wallet",
+        "light-client",
+        "memo",
+        "miner",
+        "mining",
+        "network-upgrade",
+        "newsletter",
+        "note",
+        "nullifier",
+        "payment",
+        "permissionless",
+        "pool",
+        "privacy",
+        "proof",
+        "scaling",
+        "seed-phrase",
+        "selective-disclosure",
+        "shielded",
+        "signature",
+        "smart-contract",
+        "spending-key",
+        "staking",
+        "swap",
+        "token",
+        "tools",
+        "top-up",
+        "transaction",
+        "transparent",
+        "treasury",
+        "trusted-setup",
+        "turnstile",
+        "unlinkable",
+        "use-case",
+        "viewing-key",
+        "visualizer",
+        "wallet",
+        "zero-knowledge"
+      ],
+      "phrases": [
+        "Accept Payments",
+        "Akash Network",
+        "Akash Network Zebra",
+        "BTCPayServer Plugin",
+        "BTCPayServer Zcash Plugin",
+        "Brand",
+        "Buying ZEC",
+        "Community",
+        "Community Blogs",
+        "Community Building",
+        "Community Forum",
+        "Community Links",
+        "Community Projects",
+        "Contribute",
+        "Cypherpunk Zero NFT",
+        "DAO",
+        "Dashboard",
+        "Developers",
+        "Donate",
+        "Donations",
+        "Ecosystem",
+        "Extras",
+        "Faucets",
+        "For Forks & Maintainers",
+        "Fork zechub",
+        "Fork zechub-wiki",
+        "Free2z Live",
+        "Glossary & FAQ's",
+        "Glossary & FAQs",
+        "Governance",
+        "Guides",
+        "How to Participate",
+        "Keeping Records",
+        "Memos",
+        "More",
+        "Navigation",
+        "Newsletter",
+        "Nym Mixnet Wallet Setup",
+        "Nym VPN",
+        "Organizations",
+        "Overview",
+        "Pay for AI",
+        "Payment Processors",
+        "Payment Request URIs",
+        "Podcast",
+        "Private Community Treasury",
+        "Raspberry Pi 4 Full Node",
+        "Raspberry Pi Zcashd Node",
+        "Raspberry Pi Zebra Node",
+        "Raspberry pi 4 Zebra Node",
+        "Raspberry pi5 Zebra Lightwalletd Zingo",
+        "Recovering Funds",
+        "Research",
+        "Send Money Privately",
+        "Shop",
+        "Sitemap",
+        "Start Here",
+        "Store",
+        "Tools",
+        "Transactions",
+        "Tutorials",
+        "Use Zcash",
+        "Using ZEC Privately",
+        "Using ZEC in DeFi",
+        "Using Zcash",
+        "Visual Identity",
+        "Visualizer",
+        "Visualizing the Zcash Network",
+        "Wallets",
+        "Ywallet FROST Demo",
+        "Zcash Community",
+        "Zcash Ecosystem Security",
+        "Zcash Governance",
+        "Zcash Improvement Proposals",
+        "Zcash Media",
+        "Zcash Organizations",
+        "Zcash Podcasts",
+        "Zcash Tech",
+        "Zcon Archive",
+        "Zcon Vozes Archive",
+        "Zenith Installation",
+        "Zero Knowledge vs Decoy Systems",
+        "Zero-Knowledge vs Decoys",
+        "Zingolib and Zaino Tutorial",
+        "Zkool Multisig"
+      ],
+      "summary": "Imported unambiguous Hausa glossary and menu decisions reviewed by @mamudiinsi; unresolved decisions remain in the source reviews."
+    },
+    {
+      "date": "2026-12-03",
+      "by": "@bloxster",
+      "reviewed_by": [
+        "@mamudiinsi"
+      ],
+      "summary": "Follow-up review: added 5 pending glossary terms (node, full-node, chain, on-chain, cross-chain) and resolved all 18 flagged menu-label conflicts + 2 style questions per Mahmud's answers.",
+      "version": 2
+    }
+  ]
+}
