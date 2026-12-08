@@ -7899,11 +7899,13 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src_commit": "18884e78077fbc6962c61aed9ec694272986c2d0",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
       "src": "sha256:c13a3922a4d3368d43e44b7eabccaf186935c0ac1f6e458f6fad14244aeb0120",
