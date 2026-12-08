@@ -106,7 +106,15 @@ The release notes link a [video of the Windows install](https://www.youtube.com/
 
 The app keeps its data in a cache folder: `%LOCALAPPDATA%\zebra` on Windows, `~/.cache/zebra` on Linux and `~/Library/Caches/zebra` on macOS, according to the release notes.
 
-**Keep the secret to yourself.** That folder holds a file named `secret.seed`. The app creates it on first start ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L280-L305)) and derives your wallet and your finalizer identity from it ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L625-L626)). The app also has a **Copy Seed** button that puts the same secret on your clipboard. Whoever has either controls your wallet. Never paste them into a chat, a forum post or a screenshot.
+**Keep the secret to yourself.** The app creates a file named `secret.seed` on first start ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L280-L305)) and derives your wallet and your finalizer identity from it ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L625-L626)). Up to version 19 that file sat in the cache folder above. Since [version 20](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20) (2 December 2026) it is kept outside the cache, so deleting the cache no longer deletes your keys ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v20/zebra-crosslink/zebrad/src/seed.rs#L29-L48)):
+
+- Windows: `%LOCALAPPDATA%\crosslink\crosslink_featurenet_20261001\secret.seed`
+- Linux: `~/.local/share/crosslink/crosslink_featurenet_20261001/secret.seed`
+- macOS: `~/Library/Application Support/crosslink/crosslink_featurenet_20261001/secret.seed`
+
+The app also has a **Copy Seed** button that puts the same secret on your clipboard. Whoever has either controls your wallet. Never paste them into a chat, a forum post or a screenshot.
+
+**Upgrading from version 19 or older:** version 20 won't start while your seed is still in the cache folder. It stops with "seed migration required". Close the app, back up the old `secret.seed`, then run the new file once with `migrate-seed`, for example `.\zebra-crosslink_v20_win32.exe migrate-seed` on Windows. It copies the seed to the new place, checks the copy, and only then deletes the old one. It also renames the chain folder inside the cache from `crosslink_featurenet_20260929_staking3d` to `crosslink_featurenet_20261001`, so nothing has to sync again ([release notes](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20)). Back up the seed at its new place too.
 
 ### How to tell you are synced
 
