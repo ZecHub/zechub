@@ -2,10 +2,10 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Raspberry Kplɔɖeŋu na Pi 4 si wòazãna Zebra
+# Raspberry Pi 4 si wòawɔna ŋu Afã na Ɖoɖo Zebra
 
-Wòɖo kplɔɖeŋu bubu ɖe kplɔɖeŋu sia te. Afɔɖeɖe siwo le eme la meɖo ɖe ale si wòle ɖoɖo na Zebra fifia o: Zebra xlẽa TOML ɖoɖoɖeɖe ƒe faɛl si wòawɔ kple zebrad generate ɖoɖo, eye menye zcash.conf faɛl o.
+Wotrɔ afã sia ɖe afã yeye ŋu. Eƒe mɔfiamewo mele ɖoɖo si wogblɔna be Zebra nye la nu o: Zebra xɔa TOML ɖoɖo-ŋɔŋlɔ si wò wɔna kple zebrad generate ɖoɖo, eye menye zcash.conf ɖoɖo-ŋɔŋlɔ o.
 
-Zã kplɔɖeŋu si woyea ɖo ŋudɔ na la: [Ŋuɖo ɣaɣla dzesi ŋɔŋlɔ blibo ɖe Raspberry Pi 4 dzi (Zebra + Zallet)](/guides/raspberry-pi-4-full-node).
+Zã afã si wowɔna dɔ le edzi la: [Ɖo ɣaɣla dzesi ŋɔŋlɔ blibo [full node] ɖe Raspberry Pi 4 dzi (Zebra + Zallet)](/guides/raspberry-pi-4-full-node).
 
-Ne èdi nuŋɔŋlɔ tso Zebra ŋutɔ ŋu, si ƒo xlã nu siwo hiã, ɖoɖo, kple ports la, kpɔ [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node).
+Ne èdi nya geɖe tso Zebra ŋutɔ ŋu, eƒe ɖoɖo ƒe nya siwo wòhiã, ɖoɖo kple ports hã la, kpɔ [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node).

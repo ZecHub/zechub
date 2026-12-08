@@ -1,31 +1,31 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
-# Nuɖoɖoŋlɔ̃ɖi Siwo Le Dedie
+# Mɔ̃ɖeɖe ƒe Nyatakakadzraɖo
 
-Nuɖoɖoŋlɔ̃ɖi si le dedie la na ame siwo le nyaƒoƒo la me ko se nya siwo wogblɔ. Axadze sia ɖe eŋu be nuŋlɔŋlɔ ɣaɣlaŋlɔŋlɔ tso nuɖoɖo ƒe dɔme va se ɖe nuwuwu (end-to-end encryption) (E2EE) ana wò, afi si wòawɔ, eye ale si wòate ŋu aɖo nya ɣaɣla me, siwo dome ɖe nya siwo wòatsɔ Zcash ŋutɔ aɖo.
+Mɔ̃ɖeɖe ƒe nyatakakadzraɖo deka na be nudzɔdzɔa ƒe nyaŋuŋlɔ̃wo nanye nu si ame siwo le nudzɔdzɔa me ko ate ŋu axlẽ. Axa sia ɖe nu si ɣeɖeɣiɖeɣi ƒe ɣaɣlaŋlɔŋlɔ (end-to-end encryption, E2EE) le na wò la ŋu, afi si wòwɔna le nuwuwu, kple mɔ 4 siwo dzi wò ate ŋu azã atsɔ aƒo nu le ɣaɣla me, siwo dometɔ ɖeka nye nyatakakadzraɖo siwo wòwɔ ɣaɣlaŋlɔŋlɔ kple Zcash ŋutɔ.
 
-## Nu si nuŋlɔŋlɔ ɣaɣlaŋlɔŋlɔ tso nuɖoɖo ƒe dɔme va se ɖe nuwuwu wɔna
+## Nu si ɣeɖeɣiɖeɣi ƒe ɣaɣlaŋlɔŋlɔ wɔna
 
-Ne E2EE li la, wotsɔ nuŋlɔŋlɔ ɣaɣlaŋlɔŋlɔ le nuŋlɔla ƒe mɔ̃ dzi, eye woɖea ɣaɣlaŋlɔŋlɔ la ɖa le nuxɔla ƒe mɔ̃ ko dzi. Dɔwɔƒe si wòtsɔa app la wɔ, kple ame sia ame si le dzɔdzɔ la ŋu la, ate ŋu atsɔ nya la ayi, gake womate ŋu axlẽe o.
+Ne E2EE le dɔ wɔm la, woɣaɣlaŋlɔŋlɔ nyatakakawo le nuŋlɔɖela ƒe mɔ̃ dzi, eye woɖe ɣaɣlaŋlɔŋlɔa ɖa ko le nuŋlɔɖela ƒe mɔ̃ dzi. App la ƒe dɔwɔha kple ame sia ame si le anyigba dzi ƒe kadodoa ŋu kpɔm ate ŋu atsɔ nyatakakawo ayi, gake womate ŋu axlẽ wo o.
 
-- **ɣaɣla [privacy].** Nuxɔla si wòdi la ko ate ŋu axlẽ nya la, gɔ̃ hã menye dɔwɔƒe si tsɔa dɔwɔƒe la wɔ la o.
-- **Dedie.** Nya siwo xɔ̃ ɖe mɔ la gale xexlẽm o le mɔ dzi kple dɔwɔƒe la ƒe serverwo dzi, ne ame aɖeke mekpɔ kpeɖeŋuwo o.
-- **Ŋusẽ ɖuɖu.** Wòe ɖoa ame siwo nɔa wò nyaŋlɔɖi, faɛlwo kple kpeɖeŋuwo si.
+- **ɣaɣla.** Nuŋlɔɖela si wòdi la ko ate ŋu axlẽ nyaŋuŋlɔ̃a, eye dɔwɔha si wɔa dɔa hã mate ŋu axlẽe o.
+- **Dedienɔnɔ.** Data si woɖo ɖe mɔ̃ dzi la mele axlẽm o le mɔzɔzɔ me kple le dɔwɔha ƒe serverwo dzi, negbe ame aɖe si le kɔkɔwo asi.
+- **Dɔdzikpɔkpɔ.** Wòe tia ame siwo anya wò nyatakakawo, faɛlwo kple kɔkɔwo.
 
-> **De dzesii le teƒe siwo me wòawɔ o.** E2EE dea nyaŋlɔɖi la ɣaɣla me, gake menye nu sia nu si le eŋu o. Dɔwɔƒe la ate ŋu akpɔ ame siwo le nyaƒom kple ame siwo, ɣeyiɣi si wole nyaƒom, kple teƒe si wole le, ɖe app la ŋuti. Emeɖea fɔ̃ɖoɖo ɖe fon si wogblẽ va se ɖe nu o, alo nyaŋlɔɖi si wode ɖe backup si mele dedie o la me. Tia app ɖe nu si wòɣla ta, menye ɖe nya "ɣaɣlaŋlɔŋlɔ" ko ta o.
+> **Menya nu si wòwɔna ƒe mɔtatawo.** E2EE ɖoa nyaŋuŋlɔ̃a ko ɣaɣla me, menye nu sia nu si le eŋu o. Dɔwɔha la ate ŋu akpɔ ame si ɖoa nu kple ame si, ɣe si wowɔe kple afi si wowɔe, le app la nu. Emeɖoa fɔn aɖe si wowɔe ɖe gbegblẽ me alo nyatakakawo si woɖo ɣaɣlaŋlɔŋlɔ me o la hã ɣaɣla me o. Tia app la ɖe nu si wò ɣaɣlana ŋu, menye ɖe nya "ɣaɣlaŋlɔŋlɔ" ko ŋu o.
 
-## Mɔnuwo ƒe ɖoɖo
+## Mɔ siwo wòate ŋu atsɔ awɔe ƒe nyatakaka
 
-| Mɔnu | Account hiaa | Nu si wòle nyuie na | Nu si wòle be wòanya |
+| Mɔ | Akɔnta hiã | Nu si wò nyo na | Nu si wòle be wòanya |
 | --- | --- | --- | --- |
-| Zcash nya kpui ɣaɣlaŋlɔŋlɔwo | Zcash gakotoku | Nya kpui siwo ɣaɣla, siwo wòɖoa kple fexexe ɣaɣla [shielded] | 512 bytes le gaɖoɖo [transaction] ɖeka me, adzɔ [fee] sue, eye nya la viana ɣeyiɣi si me gaɖoɖowo ƒuƒoƒe [block] aɖeka aɖo |
-| Signal | Telefon nɔmba hiaa be woaŋlɔ wò ɖe eme | Ŋkeke sia ŋkeke ƒe nyaƒoƒo kple wòwɔwɔ si ɣaɣla | Dziɖuɖu mele o; ŋkɔ siwo wòtia na wò ɖe mɔ na be nàɖo wò telefon nɔmba fia nuxɔlawo o |
-| Bison Relay | Ehia account o | Nyaŋlɔɖi siwo me account mele o, eye metadata si wòtsɔna le sue | Wotsɔa adzɔ ɖe nyaŋlɔɖi ɖesiaɖe si wòɖo kple si woxɔ le Decred Lightning Network dzi |
-| Session | Ehia account o (telefon alo email mele o) | Nyaƒoƒo si me metadata sue, eye wòzãa onion routing | Dɔmedzoe le ga si wòle be wòatsɔ akpɔe le 2026; kpɔ nya si le afisia la le egɔme |
+| Zcash ƒe nyatakakadzraɖo siwo woɣaɣlaŋlɔŋlɔ | Zcash ƒe gakotoku | Nya kpui siwo ɣaɣla, woɖo kple fexexe si ɣaɣla | Byte 512 le gaɖoɖo ɖeka me, adzɔ sue, wòle be gaɖoɖowo ƒuƒoƒe ɖeka nava do ŋgɔ hafi wòatsɔe |
+| Signal | Fɔn ƒe xexlẽdzesi hia be wò atsɔ aɖo ŋkɔ | Gbe sia gbe ƒe nudzɔdzɔ ɣaɣla kple kaɖodo | Enye esime; ŋkɔ si wòatsɔ aɖo ŋkɔ la na be wò nàte ŋu aɖe wò fɔn ƒe xexlẽdzesi ɖe asi na wò nudzɔdzɔviwo |
+| Bison Relay | Akɔnta aɖeke menye nu hia o | Nyatakakadzraɖo si me akɔntawo mele o, kple nyatakaka siwo le eŋu la sue | Wole fexexe ɖe nyatakakadzraɖo ɖe sia ɖe ta le Decred Lightning Network dzi |
+| Session | Akɔnta aɖeke menye nu hia o (fɔn alo email menye nu hia o) | Nudzɔdzɔ kple nyatakaka siwo le eŋu sue kple onion routing | Gakɔxɔxɔ le 2026 me; kpɔ nya kpui si le ete la |
 
-## Zcash nya kpui ɣaɣlaŋlɔŋlɔwo
+## Zcash ƒe nyatakakadzraɖo siwo woɣaɣlaŋlɔŋlɔ
 
-Zcash gakotoku siwo zãna le desktop kple mobile dzi ate ŋu aɖo nya ɣaɣlaŋlɔŋlɔ kple gaɖoɖo ɣaɣla [shielded] aɖeka. Nya kpui la ate ŋu anɔ 512 bytes gbɔ, eye adzɔ la le US cent ɖeka te. Le ale si wotsɔa kpɔa gaɖoɖo ɣaɣla la kple gaɖoɖowo ƒuƒoƒe siwo wòwɔna zi geɖe ta la, nya aɖe ate ŋu aɖo ɣeyiɣi si le miniti ɖeka alo edzɔ wu.
+Zcash ƒe desktop kple mɔ̃ɖeɖe gakotokuwo ate ŋu aɖo nyatakaka si woɣaɣlaŋlɔŋlɔ kple gaɖoɖo si ɣaɣla. Nya kpui la ate ŋu axɔ byte 512, eye adzɔa le US cent ɖeka te. Le gaɖoɖo siwo ɣaɣla ŋuti dodokpɔ kple gaɖoɖowo ƒuƒoƒe siwo wozãna ƒe ɣeyiɣi ta la, nyatakaka aɖe ate ŋu axɔ ɣeɖeɣi ɖeka alo wu be wòava.
 
 ![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
@@ -33,26 +33,26 @@ Xɔ gakotoku le [z.cash/wallets](https://z.cash/wallets).
 
 ## Signal
 
-Signal nye nuɖoɖoŋlɔ̃ɖi si wòzãna bɔbɔe, eye dziɖuɖu mele eŋu o; wòzãa nuŋlɔŋlɔ ɣaɣlaŋlɔŋlɔ tso nuɖoɖo ƒe dɔme va se ɖe nuwuwu. Ehiaa be nànya nu siwo do ŋgɔ o, eye ele nyuie na ame geɖe siwo di nyaƒoƒo kple wòwɔwɔ ɣaɣla.
+Signal nye nyatakakadzraɖo si wòzãna bɔbɔe, eye wòna ɣeɖeɣiɖeɣi ƒe ɣaɣlaŋlɔŋlɔ. Menye nu hia be wòanya nu le ŋgɔ o, eye wòɖo ɖe ame geɖe siwo di be yewoƒo nu kple yewoƒo ka ɣaɣla me la nu nyuie.
 
 ![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-[Ɖe Signal ɖe eme](https://signal.org/download/)
+[Download Signal](https://signal.org/download/)
 
 ## Bison Relay
 
-Wodɔ Bison Relay ɖa le 2022, eye account aɖeke mehia o. Wotsɔa adzɔ ɖe nyaŋlɔɖi ɖesiaɖe si wòɖo kple si woxɔ la ŋu, ɖeka ɖeka, le Decred Lightning Network dzi. Taɖodzinu lae nye be woaɖe accountwo ɖa, eye metadata la anɔ sue ŋutɔ, eye woana be woate ŋu aɖo kplɔ̃ ɖe nyaŋlɔɖi la ŋu bɔbɔe o.
+Woɖe Bison Relay ɖe go le 2022 me, eye akɔnta aɖeke menye nu hia o. Wole fexexe ɖe nyatakakadzraɖo ɖe sia ɖe si woɖo kple si woxɔ ɖe sia ɖe ta le Decred Lightning Network dzi. Eƒe taɖodzinu nye be wò axe akɔntawo ɖa, eye wòakpɔ egbɔ be nyatakakawo siwo le eŋu la susuma sue, eye wòawɔ be wòaxɔ sesẽ be woaɖe nudzodzro ɖe eŋu.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-[Ɖe Bison Relay ɖe eme](https://bisonrelay.org/download)
+[Download Bison Relay](https://bisonrelay.org/download)
 
 ## Session
 
-Session nye nuɖoɖoŋlɔ̃ɖi si wotsɔ nuŋlɔŋlɔ ɣaɣlaŋlɔŋlɔ tso nuɖoɖo ƒe dɔme va se ɖe nuwuwu wɔ, be metadata si le vevie la anɔ sue. Wòawɔ account ne telefon nɔmba alo email mehiã o, eye nyaŋlɔɖiwo zɔna le onion routing ƒe mɔ dzi, ale be server si le ɖekae la makpɔ wò IP address kple wò nyaŋlɔɖiwo ɖe ɖeka o.
+Session nye nyatakakadzraɖo si wotsɔ ɖe ɣeɖeɣiɖeɣi ƒe ɣaɣlaŋlɔŋlɔ dzi, eye wòwɔ be nyatakakawo siwo le eŋu la susuma sue. Wòwɔ akɔnta aɖe ne wò mele fɔn ƒe xexlẽdzesi alo email ƒe adrɛs zãm o, eye nyatakakawo zɔna le onion-routed network dzi, ale be server aɖeke si le mɔ dzi la mate ŋu akpɔ wò IP address kple wò nyatakakawo ɖe ɖeka o.
 
 ![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-> **Nɔnɔme.** Le April 2026 me la, Session Technology Foundation gblɔ be dɔwɔla siwo woxɔa asi na la megawɔa dɔ o, eye dɔdɔa ƒe nunana koe ate ŋu akpɔ dɔ siwo hia vevie va se ɖe July 8, 2026, ale be amedzro siwo le dɔwɔm la koe le be woakpɔ app la ŋu ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). Le October 2026 me la, wotsɔ Protocol v2 ƒe ɖoɖoŋlɔɖi ɖe go, si tsɔa nuŋlɔŋlɔ si kple ɣeyiɣi me wogate ŋu wɔa nu le ŋgɔme, kple nuŋlɔŋlɔ ɣaɣlaŋlɔŋlɔ si le post-quantum; gake v2 meɖo ɖe eme bliboe haɖe o ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Kpɔ dɔwɔƒe la ƒe nɔnɔme fifia hafi nàde asi ɖe eŋu.
+> **Nɔnɔme.** Le 2026 ƒe April me la, Session Technology Foundation gblɔ be eƒe dɔwɔha si woxɔna fexexe la megawɔa dɔ o, eye nunanawo ko ate ŋu aɖe dɔwɔnu vevitɔwo dzi vase ɖe 2026 ƒe July 8, eye ale wòɖe app la ɖe asi na dɔwɔlawo ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). Le 2026 ƒe October me la, wotsɔ Protocol v2 ƒe nɔnɔmetata ɖe go, si tsɔ forward secrecy kple post-quantum encryption kpe ɖe eŋu, gake v2 mewu dɔwɔwɔ o ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Gbugbɔ kpɔ dɔwɔha la ƒe nɔnɔme fifia hafi nàɖo ŋu ɖe eŋu.
 
-[Xɔ Session](https://getsession.org)
+[Get Session](https://getsession.org)
