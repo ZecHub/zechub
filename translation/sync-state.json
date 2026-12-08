@@ -9463,27 +9463,33 @@
     },
     "contribute/Contributing_Guide.md": {
       "src": "sha256:6ecdc421ff20fbf67147c8893d5a6f41259331ee473ba68fb3914adc3935ae06",
-      "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "src_commit": "8e760fb2722218fac63371aff3c0a88007a4328f",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:2c1c2e612be7ce065a5a0eeb101452abf9867396a4bde14d46bfe01dd51c0dc8",
+      "served_slug": "contribute/contributing-guide"
     },
     "contribute/Help_build_ZecHub.md": {
       "src": "sha256:5994429293062715b89b917441e1e9304dbd0ca94ad7b65d036e12d6a827aefd",
-      "src_commit": "861d6584cc8095af8af59e1f11508992e35f7c40",
+      "src_commit": "8e760fb2722218fac63371aff3c0a88007a4328f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+panos-b3",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:2f8e4110c917191aa282b71ba30e638a4741a97b5e8569f46933fb1db07612eb",
+      "served_slug": "contribute/help-build-zechub"
     },
     "contribute/Style_Guide.md": {
       "src": "sha256:33312e32ba1d638e8584d034339ccff94161377cf6209469a82186d25df23d1e",
-      "src_commit": "eaa2c902ebfcd9c6b965430907983c8fae0a0f45",
+      "src_commit": "8e760fb2722218fac63371aff3c0a88007a4328f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+panos-b3",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:90d77a9e0746ed7dc631cbe2394073c6a0b756aa897c167720d7d14903232d53",
+      "served_slug": "contribute/style-guide"
     },
     "contribute/ZecHub_DAO.md": {
       "src": "sha256:7b2f73c14db0232e3515ec223a626b323e55ae089fc00ff85e11e2f4c5d771e0",
