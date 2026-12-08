@@ -15222,7 +15222,7 @@
       "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+repair",
       "edited": false,
       "served_hash": "sha256:55fead3ba2d00e7161d9f95a82ca19b6790c417a1f30fdc5797f332a3a9d4402",
       "served_slug": "zcash-tech/private-information-retrieval"
