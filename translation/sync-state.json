@@ -8533,11 +8533,13 @@
     },
     "Using_Zcash/Zcash_Mining_Guide.md": {
       "src": "sha256:102bfed796f607e30848db85123c2ec84676fb4d42f1cda7d69f4157d2f5181d",
-      "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
+      "src_commit": "5c16bb57fadf73a441a3a27093407c4eca800d01",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:202aa29c4f0c1b7bfa25dc46515571082d1bdb7c68284d83e5a4bfda3fbb3747",
+      "served_slug": "using-zcash/zcash-mining-guide"
     },
     "Using_Zcash/Zcash_Mining_Pools.md": {
       "src": "sha256:d74fa627cbee45bd4922f6bb88972967d9bb3a89cb1e1cc1720d888699e0465d",
@@ -9005,11 +9007,13 @@
     },
     "Zcash_Tech/Ironwood.md": {
       "src": "sha256:d68d57060641145517cccca5fde504952e5f0efb0e51fb0107df46594bf80bbb",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src_commit": "5c16bb57fadf73a441a3a27093407c4eca800d01",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-6-luna",
-      "edited": false
+      "edited": false,
+      "served_hash": "sha256:dd3acc3d3b951b936f6fd097d5064a86ceccc68d1a6f3084aa2494de8a1d6a6c",
+      "served_slug": "zcash-tech/ironwood"
     },
     "Zcash_Tech/Is_Zcash_Post_Quantum.md": {
       "src": "sha256:b7cef34f811b9358b0301b77c1175f295c99dc92fb7ef4a0c97a5031ca1b5cd3",
@@ -9039,11 +9043,13 @@
     },
     "Zcash_Tech/NU6.md": {
       "src": "sha256:575fd4f36769329ff1e99172882150ff466a743d29356c4ae1de71fb3e1bf28e",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src_commit": "5c16bb57fadf73a441a3a27093407c4eca800d01",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "claude-opus-5-5",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:2d1d07901d5a4bbfdddc62ed397565eed5b1f1237356cd74b71f1c01920f0bdc",
+      "served_slug": "zcash-tech/nu6"
     },
     "Zcash_Tech/NU6_1.md": {
       "src": "sha256:33a367e4e3c9bab7d5d48dc7154f052bf595f3e38e0cc0fa26e577ac0c6cee1e",
