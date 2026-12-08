@@ -97,7 +97,15 @@ function termRegExp(term) {
   // Word-boundary match so short terms don't false-positive inside other
   // words (e.g. "mining" must not match "deter*mining*"; "chain" is still
   // satisfied by "block*chain*" only via the standalone token's boundaries).
-  const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  // Separator-flexible: a space or hyphen inside a term matches either, so
+  // "ZIP 32" and "ZIP-32" are one reference (mask_spans.py and check_terms.py
+  // in the sync tooling apply the same rule). Only the separator flexes;
+  // everything else stays exact.
+  const escaped = [...term]
+    .map((ch) => (ch === " " || ch === "-"
+      ? "[-\\s]"                                   // space ≡ hyphen: one reference, two shapes
+      : ch.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")))
+    .join("");
   const re = new RegExp(`(?<![A-Za-z0-9])${escaped}(?![A-Za-z0-9])`);
   reCache.set(term, re);
   return re;
