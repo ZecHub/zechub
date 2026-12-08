@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> Configuration de la confidentialité pour les freelances avec Zcash
+# Configuration de confidentialité pour les travailleurs indépendants avec Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Débutant - 6 min
-</span>
+<span>Débutant - 6 min</span>
 
-## En bref
+Recevez des paiements en ZEC sans publier vos revenus, la liste de vos clients ou l’historique de vos paiements. Sur une blockchain transparente, toute personne qui découvre votre adresse peut voir ces trois éléments. Avec les paiements protégés, seuls vous et la personne qui vous paie voyez les détails.
 
-- Recevez des paiements via des adresses protégées
-- Séparez vos identités selon les clients (si nécessaire)
-- Utilisez les mémos pour votre suivi interne
-- Gardez vos revenus confidentiels
+Ce guide s’adresse aux travailleurs indépendants, aux prestataires et aux travailleurs à distance qui sont payés en cryptomonnaies et souhaitent préserver la confidentialité de leurs finances.
 
+## Pourquoi la confidentialité est importante lorsque vous facturez en cryptomonnaies
 
-<br/>
+Une adresse publique fonctionne comme un registre ouvert. Un client, un concurrent ou un inconnu peut savoir combien vous gagnez, quels clients vous paient et à quelle fréquence. Cela affaiblit votre position lorsque vous négociez vos tarifs et lie votre vie professionnelle à l’historique de votre portefeuille.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> À qui s'adresse ce guide ?
+Les Zcash payments protégés dissimulent l’expéditeur, le destinataire et le montant, afin que chaque client ne voie que le paiement qu’il a effectué.
 
-- Aux freelances et aux prestataires indépendants
-- Aux télétravailleurs payés en cryptomonnaie
-- Aux professionnels soucieux de leur confidentialité
+## Ce dont vous avez besoin
 
-<br/>
+- Un portefeuille prenant en charge les Zcash protégés et les mémos. Consultez le [répertoire des portefeuilles](/wallets).
+- Une compréhension de base des adresses protégées et unifiées. Le [guide des adresses](/using-zcash/unified-addresses) vous explique tout.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Le problème
+## Comment vous faire payer
 
-Les freelances qui utilisent des cryptomonnaies publiques exposent :
-- Leurs revenus
-- Leurs clients
-- Leur historique financier
+### Étape 1 : Créez une adresse de réception protégée
 
-Cela peut entraîner :
-- Une perte de pouvoir de négociation
-- Des risques pour la confidentialité
-- Une visibilité indésirable
-  
+Générez une adresse unifiée qui comprend un récepteur protégé. Si votre portefeuille peut créer plusieurs adresses à partir du même compte, créez-en une pour chaque client.
 
-<br/>
+### Étape 2 : Partagez-la en privé
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Pourquoi Zcash ?
+Envoyez l’adresse à votre client dans votre facture ou par message direct. Ne la publiez pas sur votre portfolio, vos profils sur les réseaux sociaux ou dans un chat public, car elle serait alors associée à votre nom.
 
-Zcash vous permet de :
-- Recevoir des paiements de manière confidentielle
-- Masquer vos gains
-- Protéger vos relations avec vos clients
+### Étape 3 : Convenez du montant
 
-<br/>
+ZEC connaît des fluctuations de prix ; convenez donc du montant avant d’établir votre facture. Fixez un prix dans votre devise habituelle, indiquez sur la facture le montant en ZEC correspondant à la date de facturation et précisez le taux de change utilisé.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ce dont vous avez besoin
+### Étape 4 : Suivez les paiements avec des mémos
 
-- Un portefeuille Zcash compatible avec les mémos
-- Des notions de base sur les adresses protégées
+Demandez à votre client d’inscrire le numéro de facture dans le mémo. Le mémo est chiffré : seuls vous et le client pouvez le lire. Les mémos sont facultatifs pour l’expéditeur ; associez donc également les paiements à l’adresse du client et au montant.
 
+### Étape 5 : Séparez vos clients
 
-<br/>
+Utilisez une adresse différente pour chaque client. Si certains clients ne doivent pas être associés les uns aux autres, attribuez-leur des portefeuilles distincts. Ainsi, vos clients ne connaissent pas l’existence les uns des autres et vos dossiers restent bien organisés.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guide étape par étape
+### Étape 6 : Tenez vos registres
 
-### Étape 1 : créez une adresse de paiement
+Les paiements que vous recevez constituent généralement des revenus, et vous pouvez devoir payer des impôts dans votre pays. Notez la date de chaque paiement, le montant en ZEC et sa valeur à ce moment-là. Une clé pour lecture seule donne à votre comptable un accès en lecture seule à vos paiements entrants et ne lui permet pas de dépenser vos fonds. Consultez [Comment tenir vos registres avec les paiements protégés en ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) pour savoir comment la configurer.
 
-Générez une adresse protégée (z).
+## Erreurs courantes à éviter
 
-Facultativement :
-- Utilisez des adresses différentes pour chaque client
+- **Recevoir des fonds sur une adresse transparente.** Les montants et l’historique deviennent publics.
+- **Utiliser une seule adresse pour tous vos clients.** Cela les associe les uns aux autres et rend les paiements plus difficiles à distinguer.
+- **Publier votre adresse à côté de votre nom.** N’importe qui peut alors vous associer à cette adresse.
+- **Omettre la référence de facture.** Sans elle, il est difficile d’associer les paiements au travail que vous avez effectué.
+- **Oublier vos registres.** La confidentialité ne signifie pas que les paiements ne sont pas suivis ; vous devez tout de même tenir des comptes exacts.
 
-
-### Étape 2 : communiquez l'adresse à votre client
-
-Envoyez votre adresse z directement à votre client.
-
-Évitez :
-- De la publier publiquement si ce n'est pas nécessaire
-
-### Étape 3 : utilisez les mémos pour le suivi
-
-Lorsque vous recevez des paiements :
-- Demandez à vos clients d'inclure un mémo (p. ex. un numéro de facture)
-
-Cela vous aide à :
-- Suivre les paiements sans exposer de données publiquement
-
-
-### Étape 4 : maintenez la séparation des identités
-
-Si nécessaire :
-- Utilisez des portefeuilles ou des adresses distincts pour chaque client
-- Évitez de relier vos identités entre elles
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Erreurs courantes à éviter
-
-- Utiliser des adresses transparentes pour les paiements  
-- Réutiliser la même adresse pour tous les clients  
-- Relier publiquement votre portefeuille à votre identité  
-- Ne pas suivre les paiements (ce qui crée de la confusion)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Résultat
-
-Vous pouvez :
-- Recevoir des paiements de manière confidentielle
-- Protéger les données relatives à vos revenus
-- Conserver votre flexibilité professionnelle
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Voir aussi
+## Articles connexes
 
 - [Portefeuilles](/wallets)
+- [Comment tenir vos registres avec les paiements protégés en ZEC](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [Qui peut voir vos Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Progression
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progression
+**Étape 3 sur 8**
 
-**Étape 3 sur 6**
-
-Vous savez maintenant comment recevoir vos revenus de manière confidentielle.
-
-<br/>
+Vous savez maintenant comment recevoir des revenus en toute confidentialité.
 
 ## Étape suivante
 
 - [Accepter des paiements en tant que commerçant](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
