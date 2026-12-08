@@ -1,232 +1,178 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash 支付处理器 [Payment Processors]
+# Zcash Payment处理器
 
-以并排方式比较商家接受 ZEC 的途径。除于 **2026 年 11 月 1 日** 添加的 Zcash Payment Service 外，每一项均已于 **2026 年 7 月 29 日** 根据服务提供商自身网站和 API 核查。
+作为商家接受 ZEC 的 8 种方式，横向对比。我们已于 **2026 年 7 月 29 日**对照各服务提供商的官网和 API 逐一核实。隐私[privacy]币的支持情况经常变化，因此集成前请先在服务提供商的网站上确认。
 
-对隐私 [privacy] 资产的支持经常变化，因此每一行均标有各自的核实日期。如果您在数月后阅读此页面，请在集成前查看服务提供商的网站。
+## 该选哪一种
 
-<div class="processor-table">
+如果最看重隐私和控制权，请使用 **BTCPay Server**、自行托管的 **CipherPay**，或者 **Zcash Payment Service**（如果你愿意为网站添加少量代码）。这 3 种方式都支持屏蔽[shielded]交易、采用开源软件，而且不会代你持有资金。
 
-| 支付处理商 [Processor] | 托管 [Custody] | 屏蔽 [Shielded] ZEC | 自托管 [Self-host] | 商家手续费 | 地区 / KYC | 已核实 |
-|:--|:--|:--|:--|:--|:--|:--|
-| [CipherPay](https://www.cipherpay.app) | 非托管 | 是，通过统一地址使用 Orchard | 是，开源 | 每笔支付 1%，自托管则免费 | 无 KYC，未说明地区 | 2026-07-29 |
-| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | 非托管，仅 viewing key | 是，仅屏蔽（Sapling、Orchard、UA） | 是，开源 | 无，仅支付网络手续费 | 全球，无 KYC | 2026-07-29 |
-| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | 非托管，仅限入站 viewing key | 是，仅屏蔽（Sapling 和 Orchard） | 是，仅限自托管，开源 | 无，仅支付网络手续费 | 无账户，无 KYC | 2026-11-01 |
-| [ZGo](https://zgo.cash/) | 非托管 | 是，Sapling 和 Orchard | 否，托管服务 | 预付会话，未公布价格 | 未说明无 KYC，未说明地区 | 2026-07-29 |
-| [Flexa](https://flexa.co/) | 客户自托管，商家以法币结算 | 客户使用屏蔽资金支付，未记录收款方信息 | 否 | 每笔支付 1% | 美国及 37 个 SEPA 国家，未确认 ZEC 在欧盟的情况 | 2026-07-29 |
-| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | 默认非托管 | 否，仅透明地址 | 否 | 0.5%，或兑换时 1% | 除法律禁止地区外全球可用，开始时无需 KYC | 2026-07-29 |
-| [Plisio — 支付已暂停](https://plisio.net/) | 尽管其营销宣传如此，仍为托管 | 未记录 | 否 | API 0.5%，白标 1.5% | 收款无需 KYC | 2026-07-29 |
-| [Binance Pay](https://pay.binance.com/en) | 托管，链下 [off-chain] | 否，拒绝屏蔽存款 | 否 | 钱包之间免费，付款 0.8% | 受地理限制，ZEC 已在法国、西班牙、意大利和波兰下架 | 2026-07-29 |
+如果要在实体店而非网上收款，请使用 **Flexa**。
 
-</div>
+如果可以接受透明交易，请使用托管式支付网关 **NOWPayments**。**Plisio**已暂停支付（详情见下方条目中的带日期通知），因此目前不要选择它。
 
-### 各列含义
+值得再次提醒的一点：只支持透明交易的处理器会在 blockchain 上公布每笔支付的金额和地址。使用任何托管式非托管处理器时，你都需要交出 viewing key，因此即使公司无法动用资金，也能看到你的支付记录。只有自行托管才能避免这一点。
 
-**托管**是指处理器是否持有您的 ZEC。非托管意味着资金会进入由您控制的钱包 [wallet]。
+**ZGo服务警告，2026 年 7 月 29 日。** 检查此页面时，api.zgo.cash 上的 ZGo后端在所有端点都返回了 HTTP 503。该项目并未被弃用，其维护者本月仍活跃于社区，但在依赖该服务前，请确认服务正在运行。
 
-**屏蔽 ZEC**是指您是否可以收款至屏蔽 pool [pool]。仅透明意味着金额和地址会公开显示在 blockchain [blockchain] 上。
+## 选项对比
 
-**自托管**是指您是否可以自行运行软件，而无需由公司居中参与。
+[[processors:W3sibmFtZSI6IkNpcGhlclBheSIsImhyZWYiOiJodHRwczovL3d3dy5jaXBoZXJwYXkuYXBwIiwiYW5jaG9yIjoiY2lwaGVycGF5Iiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsIl0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIE9yY2hhcmQgdmlhIFVuaWZpZWQgQWRkcmVzc2VzIl0sWyJTZWxmLWhvc3QiLCJZZXMsIG9wZW4gc291cmNlIl0sWyJNZXJjaGFudCBmZWUiLCIxJSBwZXIgcGF5bWVudCwgZnJlZSBpZiBzZWxmLWhvc3RlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQywgcmVnaW9ucyBub3Qgc3RhdGVkIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2NpcGhlcnBheS1tYXJrLnBuZyIsImluaXRpYWwiOiJDIn0seyJuYW1lIjoiQlRDUGF5IFNlcnZlciIsImhyZWYiOiJodHRwczovL2dpdGh1Yi5jb20vYnRjcGF5LXpjYXNoL2J0Y3BheXNlcnZlci16Y2FzaC1wbHVnaW4iLCJhbmNob3IiOiJidGNwYXktc2VydmVyIiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsLCB2aWV3IGtleSBvbmx5Il0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIHNoaWVsZGVkIG9ubHkgKFNhcGxpbmcsIE9yY2hhcmQsIFVBKSJdLFsiU2VsZi1ob3N0IiwiWWVzLCBvcGVuIHNvdXJjZSJdLFsiTWVyY2hhbnQgZmVlIiwiTm9uZSwgeW91IHBheSBuZXR3b3JrIGZlZXMgb25seSJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCwgbm8gS1lDIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2J0Y3BheS1tYXJrLnBuZyIsImluaXRpYWwiOiJCIn0seyJuYW1lIjoiWmNhc2ggUGF5bWVudCBTZXJ2aWNlIiwiaHJlZiI6Imh0dHBzOi8vZ2l0aHViLmNvbS9uZXJkY2FzaC96Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJhbmNob3IiOiJ6Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJzdGF0dXMiOiJzaGllbGRlZCIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgWkVDIiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwsIGluY29taW5nIHZpZXcga2V5IG9ubHkiXSxbIlNoaWVsZGVkIFpFQyIsIlllcywgc2hpZWxkZWQgb25seSAoU2FwbGluZyBhbmQgT3JjaGFyZCkiXSxbIlNlbGYtaG9zdCIsIlllcywgc2VsZi1ob3N0ZWQgb25seSwgb3BlbiBzb3VyY2UiXSxbIk1lcmNoYW50IGZlZSIsIk5vbmUsIHlvdSBwYXkgbmV0d29yayBmZWVzIG9ubHkiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBhY2NvdW50LCBubyBLWUMiXV0sInZlcmlmaWVkIjoiMjAyNi0xMS0wMSIsImxvZ28iOiIiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IlpHbyIsImhyZWYiOiJodHRwczovL3pnby5jYXNoLyIsImFuY2hvciI6InpnbyIsInN0YXR1cyI6InNoaWVsZGVkIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBTYXBsaW5nIGFuZCBPcmNoYXJkIl0sWyJTZWxmLWhvc3QiLCJObywgaG9zdGVkIHNlcnZpY2UiXSxbIk1lcmNoYW50IGZlZSIsIlByZXBhaWQgc2Vzc2lvbiwgcHJpY2Ugbm90IHB1Ymxpc2hlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyBzdGF0ZWQsIHJlZ2lvbnMgbm90IHN0YXRlZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy96Z28tcHJwMi00OTc2NzkwMzliLndlYnAiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IkZsZXhhIiwiaHJlZiI6Imh0dHBzOi8vZmxleGEuY28vIiwiYW5jaG9yIjoiZmxleGEiLCJzdGF0dXMiOiJ1bmNsZWFyIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCB1bmNsZWFyIiwicm93cyI6W1siQ3VzdG9keSIsIkN1c3RvbWVyIHNlbGYtY3VzdG9keSwgbWVyY2hhbnQgc2V0dGxlcyBpbiBmaWF0Il0sWyJTaGllbGRlZCBaRUMiLCJDdXN0b21lciBzcGVuZHMgc2hpZWxkZWQsIHJlY2VpdmluZyBzaWRlIG5vdCBkb2N1bWVudGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiMSUgcGVyIHBheW1lbnQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJVUyBhbmQgMzcgU0VQQSBjb3VudHJpZXMsIFpFQyBpbiBFVSB1bmNvbmZpcm1lZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9mbGV4YS1tYXJrLnBuZyIsImluaXRpYWwiOiJGIn0seyJuYW1lIjoiTk9XUGF5bWVudHMiLCJocmVmIjoiaHR0cHM6Ly9ub3dwYXltZW50cy5pby9zdXBwb3J0ZWQtY29pbnMvemNhc2gtcGF5bWVudHMiLCJhbmNob3IiOiJub3dwYXltZW50cyIsInN0YXR1cyI6InRyYW5zcGFyZW50Iiwic3RhdHVzTGFiZWwiOiJUcmFuc3BhcmVudCBvbmx5Iiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwgYnkgZGVmYXVsdCJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHRyYW5zcGFyZW50IGFkZHJlc3Mgb25seSJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUsIG9yIDElIHdpdGggY29udmVyc2lvbiJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCBleGNlcHQgd2hlcmUgcHJvaGliaXRlZCwgbm8gS1lDIHRvIHN0YXJ0Il1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6Ik4ifSx7Im5hbWUiOiJQbGlzaW8g4oCUIHBheW1lbnRzIHN1c3BlbmRlZCIsImhyZWYiOiJodHRwczovL3BsaXNpby5uZXQvIiwiYW5jaG9yIjoicGxpc2lvLXBheW1lbnRzLXN1c3BlbmRlZCIsInN0YXR1cyI6InVuY2xlYXIiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIHVuY2xlYXIiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBkZXNwaXRlIG1hcmtldGluZyJdLFsiU2hpZWxkZWQgWkVDIiwiTm90IGRvY3VtZW50ZWQiXSxbIlNlbGYtaG9zdCIsIk5vIl0sWyJNZXJjaGFudCBmZWUiLCIwLjUlIEFQSSwgMS41JSB3aGl0ZSBsYWJlbCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyB0byByZWNlaXZlIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6IlAifSx7Im5hbWUiOiJCaW5hbmNlIFBheSIsImhyZWYiOiJodHRwczovL3BheS5iaW5hbmNlLmNvbS9lbiIsImFuY2hvciI6ImJpbmFuY2UtcGF5Iiwic3RhdHVzIjoidHJhbnNwYXJlbnQiLCJzdGF0dXNMYWJlbCI6IlRyYW5zcGFyZW50IG9ubHkiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBvZmYtY2hhaW4iXSxbIlNoaWVsZGVkIFpFQyIsIk5vLCBzaGllbGRlZCBkZXBvc2l0cyByZWplY3RlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIkZyZWUgd2FsbGV0IHRvIHdhbGxldCwgMC44JSBwYXlvdXRzIl0sWyJSZWdpb25zIC8gS1lDIiwiR2VvLXJlc3RyaWN0ZWQsIFpFQyBkZWxpc3RlZCBpbiBGUiwgRVMsIElULCBQTCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9iaW5hbmNlcGF5LW1hcmsucG5nIiwiaW5pdGlhbCI6IkIifV0=]]
 
-**商家手续费**不包括 Zcash 网络手续费，无论何种情况都需要有人支付这些费用。
+### 如何阅读卡片
 
-如果服务提供商未公布某项信息，条目会写明"未说明"或"未记录"，而非猜测。这并不等同于"否"。
+- **托管情况**指处理器是否持有你的 ZEC。非托管意味着资金会进入由你控制的钱包[wallet]。
+- **屏蔽[shielded] ZEC**指是否可以将款项存入屏蔽 pool。仅支持透明交易则意味着金额和地址会公开在 blockchain 上。
+- **自行托管**指你是否可以自己运行软件，不经过任何中间公司。
+- **商家手续费[fee]**不包括 Zcash 网络手续费，任何情况下都需要有人支付这笔费用。
 
-### 该选择哪一个
+如果服务提供商没有公布某项信息，条目会注明"未说明"或"未记录"，而不会猜测。这并不等同于"没有"。
 
-如需最高程度的隐私和控制权，请使用 **BTCPay Server**、自行托管的 **CipherPay**，或者如果您能在网站中添加少量代码，则使用 **Zcash Payment Service**。三者均支持屏蔽、开源，且不会为您持有资金。
+## [CipherPay](https://www.cipherpay.app)
 
-如需在商店而非线上收款，请使用 **Flexa**。
+*只需几分钟即可接受 Zcash，非托管，不收集买家数据，没有中间人。*
 
-如需接受透明支付的托管网关，请使用 **NOWPayments**。**Plisio** 已暂停支付（请参阅下方条目中的带日期通知），因此暂时不要选择它。
+你需要向 CipherPay提供一个仅可查看的密钥，因此款项会直接进入你自己的钱包，而且它不会持有资金。每张发票都会使用一个全新的地址。
 
-有一个值得重申的注意事项：仅支持透明交易的处理器会在 blockchain 上公布每笔支付的金额和地址。任何托管的非托管处理器都会要求您交出 viewing key，因此公司虽然无法花费您的资金，却能看到您的支付。自托管是避免这一点的唯一方式。
+仅支持 Orchard。不支持 Sapling或透明交易，尽管代码仓库的 README 提到了 Sapling。
 
-<div class="processor-note">
+每笔支付收取 1% 的费用；如果自行运行，则完全免费。整个软件都是开源的，可作为 Rust二进制文件搭配 SQLite 使用，也可作为 Docker镜像运行。不需要 KYC，买家也无需注册账户。
 
-**ZGo 服务警告，2026 年 7 月 29 日。** 在检查此页面期间，位于 api.zgo.cash 的 ZGo 后端在每个端点均返回 HTTP 503。该项目并未被弃置，且其维护者本月仍活跃于社区；但在依赖该服务前，请确认其正在运行。
+集成方式包括 Shopify、WooCommerce、REST API、托管式结账、支付链接和线下 QR 码。
 
-</div>
+有两点需要权衡。该服务于 2026 年 2 月推出，尚未发布安全审计报告。托管服务会由运营方持有你的 viewing key，因此运营方可以查看你的支付记录。自行托管则可以避免这一点。屏蔽支付也是不可撤销的，因此退款时买家需要向你提供一个地址。
 
----
+**上次核实：**2026-07-29
 
-## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="CipherPay 标志" class="processor-logo" />
-- **支持类型**：屏蔽（Orchard，通过统一地址）
-- **描述**：数分钟内接受 Zcash，非托管，无买家数据，无中间方。
-- **URL**：[CipherPay](https://www.cipherpay.app)
-<img src="/content-images/cipherpay-mark.png" alt="CipherPay 标志" width="200" hidden />
+## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 
-您向 CipherPay 提供仅查看密钥，因此支付会直接进入您自己的钱包，它绝不会持有资金。它会为每张发票使用一个新地址。
+*BTCPay Server是一款开源、自行托管的加密货币支付处理器。*
 
-仅支持 Orchard。不支持 Sapling 或透明交易，尽管仓库 README 提到了 Sapling。
+在资金托管方面，这是最稳妥的选择。它的钱包后端仅可查看，不持有助记词或密钥，因此即使服务器遭到入侵，也无法动用你的资金。
 
-每笔支付收费 1%；若自行运行，则完全免费。整个项目均为开源，可作为 Rust 二进制文件配合 SQLite 运行，或作为 Docker 镜像运行。无需 KYC，买家也无需账户。
+仅支持屏蔽交易，涵盖 Sapling、Orchard和统一地址。不提供透明地址作为备用选项，因此不要指望能使用这类地址。
 
-集成涵盖 Shopify、WooCommerce、REST API、托管结账、支付链接和线下 QR。
+安装时需要使用 feat/zec 分支上的 btcpay-zcash Docker分支，以及从 Zkool或 Zingo等钱包导出的 viewing key。默认情况下，它会连接到远程 lightwalletd；你也可以自行运行 Zebra和 lightwalletd。
 
-有两点需要权衡。它于 2026 年 2 月推出，且没有已公布的安全审计。托管层级中，运营方会持有您的 viewing key，因此可以看到您的支付。自托管可以消除这一点。屏蔽支付同样是最终完成的，因此退款需要买家向您提供一个地址。
+需要注意一个限制：该插件会在同一个实例的所有商店中使用一个 Zcash钱包，因此不要在共享服务器上运行。开发者正在开发按商店区分的钱包功能。
 
-**最后核实：** 2026-07-29
+软件本身不收费。你只需支付 Zcash网络手续费以及托管费用。
 
----
-
-## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="BTCPay Server 标志" class="processor-logo" />
-- **支持类型**：仅屏蔽（Sapling、Orchard、统一地址）
-- **描述**：BTCPay Server 是一个开源、自托管的加密货币支付处理器。
-- **URL**：[BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-<img src="/content-images/btcpay-mark.png" alt="BTCPay Server 标志" width="200" hidden />
-
-这是托管方面最强的选择。其钱包后端仅供查看，不持有种子或私钥，因此即使服务器遭入侵，也无法花费您的资金。
-
-仅支持屏蔽交易，涵盖 Sapling、Orchard 和统一地址。没有透明备用方案，因此请勿将其纳入计划。
-
-安装时，您需要 feat/zec 分支上的 btcpay-zcash Docker fork，以及从 Zkool 或 Zingo 等钱包导出的 viewing key。默认情况下，它会连接远程 lightwalletd；您也可以自行运行 Zebra 和 lightwalletd。
-
-有一项限制需要注意：该插件会为实例中的每个商店使用同一个 Zcash 钱包，因此请勿在共享服务器上运行它。目前正在开发每个商店独立的钱包。
-
-软件本身不收费。您支付 Zcash 网络手续费以及任何托管成本。
-
-**最后核实：** 2026-07-29
-
----
+**上次核实：**2026-07-29
 
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
-- **支持类型**：仅屏蔽（Sapling 和 Orchard）
-- **描述**：一款面向在线商家的免费、自托管 Zcash 支付处理器，可作为 Docker 容器运行，或作为 Rust crate 嵌入。
-- **URL**：[Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-由 Andrew Arnott 构建的免费开源（MIT）支付处理器 [processor]，他已经在自己的应用中将其用于真实支付 [payments]。
+*面向线上商家的免费、自行托管 Zcash payment处理器，可作为 Docker容器运行，也可作为 Rust crate 嵌入。*
 
-它只持有一个传入的 viewing key（UIVK）。它可以看到支付到账，但无法花费这些资金，因此即使服务器遭到入侵，也无法转移您的资金。该密钥保留在您自己的服务器上，因此任何公司也无法看到您的支付。
+这是一款免费开源（MIT）的处理器，由 Andrew Arnott 开发。他已经在自己的应用中用它处理真实支付。
 
-每次结账都会获得一个新的统一地址，其中包含 Sapling 和 Orchard 接收器，且没有透明接收器。支付会直接进入您自己的钱包。
+它只会持有一个传入 viewing key（UIVK）。它可以查看款项到账，但不能动用资金，因此即使服务器遭到入侵，也无法转移你的资金。密钥保存在你自己的服务器上，因此也没有公司能查看你的支付记录。
 
-没有手续费 [fee]、没有账户，也没有使用计量。您支付 Zcash 网络手续费和托管费用。
+每次结账都会生成一个全新的统一地址，其中包含 Sapling和 Orchard接收者，不含透明接收者。款项会直接进入你自己的钱包。
 
-它仅支持自行托管 [self-hosted]：一个 Docker 容器 [container]，或者是在您已运行的应用中使用的一个 Rust crate。它从您选择的 lightwalletd 服务器读取链 [chain]，因此您不需要全节点 [full node]。
+没有手续费、账户或用量限制。你只需支付 Zcash网络手续费和托管费用。
 
-设置需要编写代码，而不是安装插件。结账时，你的网站会向服务请求支付地址（payment address）和 QR 码，服务则会通过签名 webhook 在款项到账时通知你的网站。JavaScript 和 TypeScript 后端均有 npm 客户端，还有一个可供参考的开源 [演示商店](https://github.com/nerdcash/zcash-payment-demo-store)。没有 Shopify 或 WooCommerce 插件，因此你需要能控制网站代码，或者有一名能控制代码的开发者。
+只能自行托管：可以运行一个 Docker容器，或在你已运行的应用中使用一个 Rust crate。它会从你指定的 lightwalletd服务器读取链[chain]数据，因此不需要全节点[full node]。
 
-需要权衡的事项。它很新：代码库于 2026 年 6 月启动，npm 客户端版本为 0.1，尚无已标记的发布版本，也没有已发布的安全审计。其 API 没有自身的登录机制，因此请将其置于私有网络中，绝不要向互联网开放。并且与任何屏蔽支付 [shielded payment] 一样，退款需要买家向您提供一个地址。
+设置需要编写代码，而非安装插件。结账时，网站会向服务请求一个支付地址和 QR 码；款项到账后，服务会通过带签名的 webhook 通知网站。JavaScript和 TypeScript后端可以使用 npm 客户端，也可以参考开源的 [示例商店](https://github.com/nerdcash/zcash-payment-demo-store)。目前没有 Shopify或 WooCommerce插件，因此你需要能够控制网站代码，或者请一位可以修改代码的开发者帮忙。
 
-**最后验证：** 2026-11-01
+需要权衡的事项：这是一个新项目，代码仓库于 2026 年 6 月创建，npm 客户端版本为 0.1，尚无正式发布版本，也没有公开的安全审计报告。其 API 没有内置登录功能，因此请将它放在私有网络中，切勿向互联网开放。和任何屏蔽支付一样，退款时买家需要向你提供一个地址。
 
----
+**上次核实：**2026-11-01
 
-## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo 标志" class="processor-logo" />
-- **支持类型**：屏蔽（Sapling 和 Orchard）
-- **描述**：ZGo 是一个电子支付平台，直接从您的客户流向您，不涉及第三方。
-- **URL**：[ZGo](https://zgo.cash/)
-<img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo 标志" width="200" hidden />
+## [ZGo](https://zgo.cash/)
 
-这是一个可在浏览器中运行的收银台，因此笔记本电脑、平板电脑或手机都可成为结账终端。它还提供 WooCommerce 插件和 REST API。它由 Vergara Technologies 构建，并由 Zcash Community Grants 拨款资助，其中包括从 zcashd 迁移至 Zebra。
+*ZGo是一种电子支付平台，让客户可以直接向你付款，无需第三方介入。*
 
-资金直接从客户流向您的钱包，中间没有任何人参与。
+这是一个在浏览器中运行的收银台，笔记本电脑、平板电脑或手机都可以用来结账。此外还提供 WooCommerce插件和 REST API。它由 Vergara Technologies 开发，并由 Zcash Community Grants提供资金支持，其中包括从 zcashd迁移到 Zebra的工作。
 
-支持屏蔽交易，通过统一地址涵盖 Sapling 和 Orchard，并遵循 ZIP 321。没有当前来源表明它处理透明地址，因此本页面不再声称它支持透明地址。
+资金会从客户直接进入你的钱包，中间没有任何人经手。
 
-您实际上无法自行托管它。ZGo 会为您运行 Zcash 基础设施，且未发布部署指南。源代码在维护者自身的 Git 服务器上公开，不过人们通常找到的 GitLab 副本是一个过时的 2022 年镜像。
+支持屏蔽交易，涵盖 Sapling和 Orchard，通过统一地址收款，并遵循 ZIP 321。目前没有资料表明它支持透明地址，因此本页面不再声称它支持透明地址。
 
-它也并非免费。ZGo 出售预付会话，WooCommerce 需要 Pro 会话，但价格页面目前无法访问，因此这里不提供具体金额。
+你无法真正自行托管。ZGo会为你运行 Zcash基础设施，也没有发布部署指南。源代码公开在维护者自己的 Git 服务器上，不过大家通常能找到的 GitLab副本只是一个过时的 2022 年镜像。
 
-**最后核实：** 2026-07-29
+它也不是免费的。ZGo出售预付时段，使用 WooCommerce需要 Pro 时段；但其定价页面目前无法访问，因此这里不列出具体价格。
 
----
+**上次核实：**2026-07-29
 
-## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="Flexa 标志" class="processor-logo" />
-- **支持类型**：客户使用屏蔽资金支付，未记录收款方信息
-- **描述**：Flexa 是一个支付网络，让客户可通过自托管钱包在零售地点使用包括 Zcash 在内的数字资产。
-- **URL**：[Flexa](https://flexa.co/)
-<img src="/content-images/flexa-mark.png" alt="Flexa 标志" width="200" hidden />
+## [Flexa](https://flexa.co/)
 
-Flexa 不是结账网关，因此它不能替代此处其他服务。客户会打开如 Zodl 等启用了 Flexa 的钱包，展示一次性代码，然后由商店扫描。没有 ZEC 发票，也没有电子商务插件。
+*Flexa是一个支付网络，客户可以使用自托管钱包，在零售店消费包括 Zcash在内的数字资产。*
 
-客户会一直保留自己的币，直到支付的那一刻。作为商家的您永远不会收到 ZEC。Flexa 会以您选择的货币与您结算，因此加密货币部分由其处理。
+Flexa不是结账网关，不能替代这里介绍的其他选项。客户打开支持 Flexa的钱包（例如 Zodl），出示一次性代码，再由商店扫描。这里没有 ZEC发票，也没有电商插件。
 
-Flexa 自己的公告将 Zcash 集成描述为使用屏蔽 ZEC 进行支付。Flexa 所接收的地址类型从未在任何地方公布。
+客户在付款前始终自行保管币。作为商家，你不会收到 ZEC。Flexa会按你选择的货币向你结算，因此加密货币相关流程由他们处理。
 
-每笔支付的手续费为 1%，兑换和托管均不另行收费。
+Flexa自己的公告称，Zcash集成支持使用屏蔽 ZEC付款。Flexa实际接收款项时使用哪种地址类型，目前没有任何公开信息。
 
-它适用于美国，并自 2026 年 7 月起适用于 37 个 SEPA 国家和地区。未说明 ZEC 是否尤其可在欧洲使用。
+每笔支付的手续费为 1%，包含兑换和托管服务，不另收费。
 
-**最后核实：** 2026-07-29
+该服务在美国可用；自 2026 年 7 月起，也在 37 个 SEPA国家和地区提供。ZEC是否可以在欧洲消费，目前没有说明。
 
----
+**上次核实：**2026-07-29
 
-## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments 标志" class="processor-logo processor-logo-wide" />
-- **支持类型**：仅透明
-- **描述**：NOWPayments 是一个加密货币支付网关，使商家能够轻松接受 Zcash 支付和捐赠。
-- **URL**：[NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
-<img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments 标志" width="200" hidden />
+## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 
-不支持屏蔽交易。其文档要求您为 Zcash 设置透明地址，而 ZEC 是唯一被其以这种方式特别指出的币种。您收到的每笔支付都会公开显示在 blockchain 上。
+*NOWPayments是一个加密货币支付网关，让商家能够轻松接受 Zcash payments和捐款。*
 
-默认非托管。其常见问题说明其不会存储资金，也绝不持有私钥。它提供可选的托管余额，因此如果您需要确认，请检查账户设置。
+不支持屏蔽交易。其文档要求你为 Zcash设置一个透明地址，而 ZEC是他们唯一特别指出需要这样设置的币种。你收到的每笔支付都会公开在 blockchain 上。
 
-直接支付的手续费为 0.5%；多币种、固定汇率或"由用户支付手续费"的支付为 1%，另加网络手续费。
+默认情况下为非托管模式。他们的常见问题说明不会存储资金，也不会持有私钥。平台提供可选的托管余额；如果你需要确认资金托管方式，请检查账户设置。
 
-除法律禁止的地区外，全球均可使用。您无需 KYC 即可开始接受加密货币，仅在提取法币时需要 KYC。
+直接支付的手续费为 0.5%；多币种、固定汇率或"由用户支付手续费"的支付，手续费为 1%，此外还需支付网络手续费。
 
-**最后核实：** 2026-07-29
+除法律禁止的地区外，全球均可使用。开始接受加密货币无需 KYC，只有提现法币时才需要。
 
----
+**上次核实：**2026-07-29
 
-## [Plisio](https://plisio.net/) <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
+## [Plisio](https://plisio.net/)
 
-> **支付暂停 — 已于 2026 年 11 月 12 日核查。** Plisio 的 [主页](https://plisio.net/)称，在开展恢复工作期间，转入和转出支付暂时暂停。发送资金前请向提供商确认。其 Zcash 专属页面目前返回 404；这并不能证明 ZEC 已被下架。以下手续费 [fee]、托管 [custody] 和地址 [address] 支持详情最后于 2026 年 7 月 29 日审查，尚未重新验证。
+*Plisio是一个曾列出支持 Zcash的加密货币支付网关。目前已暂停处理支付；请参阅上方带日期的通知。*
 
-- **支持类型**：透明 [Transparent]（未记录）
-- **描述**：Plisio 是一家已列出 Zcash 支持的加密货币支付网关。目前支付处理已暂停；请参阅上方带日期的通知。
-- **URL**：[Plisio](https://plisio.net/)
-<img src="/content-images/plisio-wordmark.png" alt="Plisio 徽标" width="200" hidden />
+> **支付已暂停——2026 年 11 月 12 日核实。** Plisio的[主页](https://plisio.net/)称，恢复工作正在进行，期间暂时暂停了收款和付款。转入资金前请向服务提供商确认。其专门介绍 Zcash的页面目前返回 404；这并不能证明 ZEC已被下架。下方列出的手续费、托管方式和地址支持详情最后一次核实是在 2026 年 7 月 29 日，之后尚未重新核实。
 
-应将其视为托管服务。Plisio 的营销宣传称其为非托管，但其自身帮助页面描述了平台所持余额、冷存储和提取流程。无法确认其非托管声明。
+请将其视为托管服务。Plisio的宣传材料称其为非托管服务，但其自有帮助页面描述了平台持有的余额、冷存储和提现流程。我们无法确认其非托管这一说法。
 
-Plisio 从未说明它使用哪种 Zcash 地址类型，因此在有人另行确认前，应假定为透明地址。
+Plisio从未说明会使用哪些 Zcash地址类型，因此在有人确认之前，请假定它只支持透明地址。
 
-钱包免费，网关和 API 收费 0.5%，白标收费 1.5%。白标是其托管服务的重新品牌化，而非自托管。
+钱包免费，网关和 API 收取 0.5% 的费用，白标服务收取 1.5%。白标服务只是对其托管服务重新贴牌，并非自行托管。
 
-您无需 KYC 即可收款，且未公布受限制国家列表。
+收款无需 KYC，且平台没有公布受限国家名单。
 
-**最后核实：** 2026-07-29
+**上次核实：**2026-07-29
 
----
+## [Binance Pay](https://pay.binance.com/en)
 
-## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="Binance Pay 标志" class="processor-logo" />
-- **支持类型**：仅透明，拒绝屏蔽存款
-- **描述**：Binance Pay 是一个支持 Zcash 支付的加密货币支付平台。
-- **URL**：[Binance Pay](https://pay.binance.com/en)
-<img src="/content-images/binancepay-mark.png" alt="Binance Pay 标志" width="200" hidden />
+*Binance Pay 是一个支持 Zcash payments的加密货币支付平台。*
 
-Binance 会拒绝从屏蔽地址发送的 ZEC。这种拒绝正是创建 TEX 地址的原因。
+Binance会拒绝来自屏蔽地址的 ZEC。这种拒绝正是创建 TEX 地址的原因。
 
-它完全是托管的。支付会在 Binance Pay 钱包之间链下转移，并且您需要经过验证的 Binance 账户。
+该服务完全采用托管模式。款项会在 Binance Pay 钱包之间进行链下转移，你需要一个经过验证的 Binance账户。
 
-钱包之间的转账免费，商家付款收费 0.8%，上限为 5 USD，而 Mini Program 商家收费 1%。
+钱包间转账免费，商家提现手续费为 0.8%，最高 5 USD；小程序商家则需支付 1%。
 
-在依赖它之前，请先检查您所在地的可用性。Binance Pay 不向某些国家和行业提供服务，ZEC 自 2023 年起已对法国、西班牙、意大利和波兰的用户下架，且在 MiCA 监管下，EEA 的服务已受到干扰。
+使用前请确认你所在地区是否可以使用该服务。Binance Pay 在部分国家和行业不可用，ZEC自 2023 年起已对法国、西班牙、意大利和波兰的用户下架；根据 MiCA 规定，该服务在 EEA 的运营也受到影响。
 
-**最后核实：** 2026-07-29
+**上次核实：**2026-07-29
 
----
+## 不再接受 ZEC
 
-### 不再接受 ZEC
+这两家服务提供商此前都曾列在此处。我们于 2026 年 7 月 29 日检查了两家提供商各自的实时币种列表，发现两者都已不再支持 Zcash。
 
-这两项此前均列于此处。已于 2026 年 7 月 29 日检查每个服务提供商自身的实时币种列表，Zcash 已从两者中消失。
+**CoinPayments**的 v2 币种列表、旧版列表和实时币种 API 中都没有列出 ZEC，其 Zcash文章现在也会重定向到主页。
 
-**CoinPayments** 未在其 v2 币种列表、旧版列表或实时货币 API 中列出 ZEC，且其 Zcash 文章现会重定向至首页。
+**CoinGate**的支持币种页面和公开 API 中都没有列出 ZEC。该服务没有宣布下架，因此下架原因和日期均不清楚。
 
-**CoinGate** 未在其支持货币页面或公开 API 中列出 ZEC。未宣布下架，因此原因和日期未知。
+如果它们恢复支持 Zcash，请在重新添加时更新为最新的核实日期。
 
-若任一方重新支持 Zcash，请以新的核实日期将其重新添加。
+## 确保本页面信息准确
 
-### 保持本页面准确
+隐私币的支持情况时常变化，因此本页面的信息是否准确取决于最近一次核实的结果。审核时请：
 
-隐私币支持情况不断变化，因此本页面的可靠性仅取决于上次检查。当您审核时：
-
-1. 检查服务提供商自身的货币列表或 API。上述被移除的两个处理器的第三方列表均已过时。
-2. 检查支持哪些 Zcash 地址类型。"支持 Zcash"通常仅指透明地址。
-3. 更新表格及该服务提供商章节中的核实日期。
+1. 检查服务提供商自己的币种列表或 API。上文移除的两家处理器，其第三方列表都已过时。
+2. 检查支持哪些 Zcash地址类型。"支持 Zcash"通常只表示支持透明地址。
+3. 更新表格和对应服务提供商条目中的核实日期。
