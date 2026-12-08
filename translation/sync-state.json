@@ -23017,11 +23017,13 @@
     },
     "Zcash_Organizations/Zcash_Labs.md": {
       "src": "sha256:0f66ef7e468443263fdbd5758c26e611c264eff9235069ab6e2afa8c00d05d9b",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
+      "src_commit": "ec432ca3666a58291a66d9ef3ca40dd15d632aea",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:4f6835387ab650f61f313684106e1b1388f442c75fb67a3b1c19a5aaa8cdadec",
+      "served_slug": "zcash-organizations/zcash-labs"
     },
     "Zcash_Organizations/Zingo_Labs.md": {
       "src": "sha256:e01375a8e42a84a0b5823a8349b1753e5c218fb4dc4e40d14a7d7de66f8e9cef",
@@ -23081,11 +23083,13 @@
     },
     "Zcash_Tech/FROST.md": {
       "src": "sha256:0635dbff4df6054a68f744e7b3755c02af81a1238837b9057dad7727625e08d0",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src_commit": "ec432ca3666a58291a66d9ef3ca40dd15d632aea",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:60661a91b805eda57737a92e4f1759ea18e4639ff9c88af8a654033f4e9f9b65",
+      "served_slug": "zcash-tech/frost"
     },
     "Zcash_Tech/FROST_Threshold_Custody.md": {
       "src": "sha256:71def870efb2880419ca219af71fc5fac96a7ea5eec0fa4c834afe91ecde75c0",
@@ -23119,11 +23123,13 @@
     },
     "Zcash_Tech/Heartwood.md": {
       "src": "sha256:37560cda46db5dfc3a617bd3fe5233d0deb22727e10ed347758857bd630f48ce",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src_commit": "ec432ca3666a58291a66d9ef3ca40dd15d632aea",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "claude-opus-5-5",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:c1fad22a1fe6647c81f78ea3884c20a0ef8a9c5e528ac561ea005aee7b14c426",
+      "served_slug": "zcash-tech/heartwood"
     },
     "Zcash_Tech/Indexer_Benchmark_Zaino_vs_Ztreamer.md": {
       "src": "sha256:9b6ecb8781eca577a5a5dca9fbd853a17c5610fa8b69e429cbd8ae4b299aa865",
