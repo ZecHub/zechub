@@ -1,115 +1,207 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/New_User_Guide.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Panduan Pengguna Baru Zcash
+# Zcash Panduan Pengguna Baru
 
-## Ringkasan Singkat
 
-- **Beli ZEC** di exchange yang didukung (Gemini, BitcoinVN, dll.)
-- **Siapkan dompet terlindungi** (disarankan Zodl, Zingo, atau Zkool)
-- **Tarik** ZEC kamu dari exchange ke dompet terlindungi kamu
-- **Kirim transaksi terlindungi** — pembayaran privat pertama kamu di Zcash
-- **Bergabunglah dengan komunitas** di forum atau Discord
+Baru mengenal Zcash? Panduan ini akan membawamu dari nol hingga melakukan pembayaran privat pertamamu. Panduan ini ditulis untuk orang yang belum pernah memiliki ZEC, dan setiap langkah menyertakan tautan ke halaman yang lebih mendalam jika kamu ingin mengetahui detail selengkapnya.
 
----
+## Langkah-langkah secara ringkas
 
-Baru mengenal Zcash? Panduan ini akan membimbing kamu melalui proses onboarding sebagai pengguna Zcash dan pemegang *ZEC*.
+<div className="hidden md:block">
 
----
+| Langkah | Yang kamu lakukan | Mengapa ini penting |
+| --- | --- | --- |
+| 1. Beli ZEC | Dapatkan ZEC dari exchange atau layanan swap | Kamu memerlukan koin ini untuk menggunakan jaringan |
+| 2. Siapkan dompet | Pasang dompet terlindungi dan cadangkan frasa pemulihannya | Kamu memegang kuncinya, bukan exchange |
+| 3. Tarik dana | Kirim ZEC milikmu dari exchange ke dompetmu | Kini koinmu berada dalam kendalimu |
+| 4. Kirim pembayaran | Lakukan transaksi terlindungi dalam jumlah kecil | Kamu memastikan semuanya berfungsi |
+| 5. Bergabung dengan komunitas | Ajukan pertanyaan di forum atau Discord | Kamu bisa mendapat bantuan dari pengguna lain |
 
-**Beli ZEC**
+</div>
 
-Untuk menggunakan jaringan Zcash, kamu perlu membeli mata uangnya, *ZEC*.
+<div className="md:hidden my-4 space-y-3">
 
-Cara termudah untuk mendapatkan ZEC adalah dengan [membelinya di Gemini](https://www.gemini.com/prices/zcash) atau [exchange mana pun dari daftar ini](https://zechub.wiki/using-zcash/custodial-exchanges).
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Satu catatan penting adalah kamu tidak perlu membeli 1 ZEC utuh.
+**1. Beli ZEC**
 
-*ZEC* dapat dibagi, dan kamu bisa mulai dengan membeli hanya sebagian kecil dari koin tersebut.
+Dapatkan ZEC dari exchange atau layanan swap
 
----
+*Mengapa ini penting:* Kamu memerlukan koin ini untuk menggunakan jaringan
 
-**Siapkan dompet**
+</div>
 
-Setelah kamu membeli beberapa *ZEC*, kamu mungkin ingin memindahkannya ke dompet Zcash.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-[Artikel ini](https://www.ledger.com/academy/not-your-keys-not-your-coins-why-it-matters) menjelaskan mengapa menyimpan *ZEC* di dalam dompet itu penting.
+**2. Siapkan dompet**
 
-Kami menyarankan penggunaan [dompet terlindungi](https://zechub.wiki/wallets) karena dompet ini menyediakan fitur privasi yang membuat *ZEC* unik.
+Pasang dompet terlindungi dan cadangkan frasa pemulihannya
 
-Berikut adalah video ulasan mengenai dompet terlindungi modern:
+*Mengapa ini penting:* Kamu memegang kuncinya, bukan exchange
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**3. Tarik dana**
+
+Kirim ZEC milikmu dari exchange ke dompetmu
+
+*Mengapa ini penting:* Kini koinmu berada dalam kendalimu
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**4. Kirim pembayaran**
+
+Lakukan transaksi terlindungi dalam jumlah kecil
+
+*Mengapa ini penting:* Kamu memastikan semuanya berfungsi
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**5. Bergabung dengan komunitas**
+
+Ajukan pertanyaan di forum atau Discord
+
+*Mengapa ini penting:* Kamu bisa mendapat bantuan dari pengguna lain
+
+</div>
+
+</div>
+
+Kamu tidak perlu membeli ZEC utuh. ZEC dapat dibagi, jadi kamu bisa memulai dengan sebagian kecil.
+
+## 1. Beli ZEC
+
+Untuk menggunakan jaringan Zcash, kamu memerlukan mata uangnya, ZEC. Pilih exchange dari [daftar exchange](/using-zcash/custodial-exchanges), atau lihat [Cara membeli ZEC](/using-zcash/buying-zec) untuk layanan swap dan cara lain mendapatkannya.
+
+Negara yang didukung, biaya, dan opsi penarikan berbeda-beda di setiap layanan dan dapat berubah seiring waktu, jadi periksa situs layanan tersebut sebelum membeli. Mulailah dengan jumlah kecil.
+
+## 2. Siapkan dompet
+
+Exchange menyimpan koinmu untukmu. Dompet yang kamu kendalikan menyimpan koinmu sendiri. Itulah sebabnya orang mengatakan, "Bukan kuncimu, bukan koinmu." [artikel dari Ledger](https://www.ledger.com/academy/not-your-keys-not-your-coins-why-it-matters) ini menjelaskan gagasan tersebut.
+
+Pilih **dompet terlindungi**, karena dompet terlindungi memberimu privasi yang membuat ZEC berbeda. Halaman [Dompet](/using-zcash/wallets) membandingkan semuanya berdasarkan perangkat, fitur, dan status. Berikut beberapa pilihan yang bagus untuk memulai:
+
+![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
+
+Video ini mengulas dompet terlindungi:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/6IIRRZ17Q74"
-    title="Penjelasan tentang Dompet Terlindungi Zcash"
+    title="Zcash Shielded Wallets Explained"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
+### Cadangkan frasa pemulihan
 
+Saat dompet memintamu mencadangkan **frasa pemulihan**, tulis frasa tersebut di kertas dan simpan secara luring.
 
----
+- Siapa pun yang memiliki frasa itu dapat mengambil danamu, dan tidak ada yang bisa memulihkannya untukmu.
+- Jangan pernah membagikannya, dan jangan pernah menyimpannya sebagai tangkapan layar atau di catatan cloud.
+- Pastikan frasa yang kamu tulis sudah benar sebelum memasukkan uang ke dompet.
 
-**Tarik ZEC**
+## 3. Tarik ZEC ke dompetmu
 
-Setelah kamu membuat dompetmu, kamu perlu menarik ZEC milikmu ke dompet tersebut.
+Buka dompetmu, salin alamat penerimaannya, lalu tempelkan ke formulir penarikan exchange. Periksa karakter pertama dan terakhir alamat tersebut sebelum mengonfirmasi.
 
-Berikut adalah tutorial tentang cara melakukannya.
+Alamat yang kamu gunakan menentukan seberapa privat penarikan tersebut:
+
+<div className="hidden md:block">
+
+| Alamat | Kegunaannya | Yang perlu dilakukan |
+| --- | --- | --- |
+| Terlindungi atau terpadu | Menyembunyikan penerima dan jumlah transaksi di blockchain | Gunakan setiap kali exchange menerimanya |
+| Transparan | Bersifat publik, seperti alamat Bitcoin | Gunakan hanya jika exchange mengharuskannya, lalu lindungi dana melalui dompetmu setelah dana diterima |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Terlindungi atau terpadu**
+
+Menyembunyikan penerima dan jumlah transaksi di blockchain
+
+*Yang perlu dilakukan:* Gunakan setiap kali exchange menerimanya
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Transparan**
+
+Bersifat publik, seperti alamat Bitcoin
+
+*Yang perlu dilakukan:* Gunakan hanya jika exchange mengharuskannya, lalu lindungi dana melalui dompetmu setelah dana diterima
+
+</div>
+
+</div>
+
+Mulailah dengan penarikan kecil, tunggu sampai dana diterima, lalu kirim sisanya.
+
+Video ini menunjukkan langkah-langkahnya. Video ini menggunakan nama dompet sebelumnya, Zashi, yang kini bernama ZODL.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Avweu5V9QRc"
-    title="Coinbase + Zashi: Beli Zcash & Lindungi Secara Instan"
+    title="Coinbase + Zashi: Buy Zcash & Shield Instantly"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
+## 4. Kirim transaksi terlindungi
 
----
-
-**Kirim transaksi terlindungi**
-
-Setelah kamu menyetorkan sejumlah ZEC ke dalam dompetmu, kamu sudah siap untuk mengirim transaksi pribadi yang sepenuhnya terlindungi. Transaksi terlindungi adalah pertukaran ZEC yang melindungi privasi setiap partisipan secara penuh. Berikut adalah beberapa tips berguna saat menggunakan ZEC terlindungi.
+Setelah ZEC berada di dompetmu, kamu bisa mengirim pembayaran terlindungi. Transaksi terlindungi menyembunyikan pengirim, penerima, dan jumlahnya. Mulailah dengan jumlah uji coba yang kecil, pastikan dana sudah diterima, lalu kirim jumlah yang lebih besar. Halaman [Transaksi](/using-zcash/transactions) menjelaskan cara kerja pengiriman dan penerimaan.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/tEfQaYPV0UE"
-    title="Tips Berguna saat menggunakan Zcash 🔒"
+    title="Useful Tips when using Zcash"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
----
+## 5. Bergabung dengan komunitas
 
-**Bergabunglah dengan forum**
+[Zcash Forum Komunitas](https://forum.zcashcommunity.com/) adalah tempat komunitas membahas segala hal tentang Zcash, dan tersedia juga server [Discord](https://discord.gg/zcash). Percakapannya bisa bersifat teknis, tetapi pendatang baru tetap disambut dan kamu boleh bertanya.
 
-Forum Komunitas Zcash adalah tempat di mana anggota komunitas Zcash mendiskusikan segala hal yang berkaitan dengan Zcash. Kami juga memiliki server Discord.
+## Kesalahan umum
 
-[Forum Komunitas Zcash](https://forum.zcashcommunity.com/) | [Zcash Global](https://discord.gg/zcash).
+- **Membiarkan ZEC di exchange.** Exchange memegang kuncinya. Tarik dana ke dompetmu sendiri.
+- **Kehilangan frasa pemulihan.** Tanpanya, dana tidak dapat dipulihkan. Jangan pernah membagikan atau menyimpannya sebagai tangkapan layar.
+- **Mengirim pembayaran pertama dalam jumlah besar.** Kirim jumlah kecil terlebih dahulu dan pastikan dana sudah diterima.
+- **Tidak sengaja mengirim ke alamat transparan.** Pembayaran transparan bersifat publik. Gunakan alamat terlindungi atau terpadu jika kamu menginginkan privasi.
+- **Membiarkan dana di alamat transparan.** Lindungi dana begitu diterima.
 
-Komunitasnya penuh semangat dan sangat ramah kepada anggota baru. Terkadang percakapan bisa menjadi teknis, tetapi jangan khawatir! Jika kamu memiliki pertanyaan, kamu bisa bertanya.
+## Hal yang bisa dipelajari selanjutnya
 
-<a href="">
-    <img width="auto" height="200" alt="zcash-logo-horizontal-transparent" src="/content-images/c1d40441-4336-4754-b3bf-5a746b19a9d5-6d2eca6cbf.webp" />
-</a>
+- [Dasar-dasar Zcash](/start-here/what-is-zec-and-zcash): apa itu ZEC dan Zcash, sebelum kamu mulai
+- [Pool Terlindungi](/using-zcash/shielded-pools): mengapa transaksi terlindungi itu penting
+- [Alamat Terpadu](/zcash-tech/unified-addresses): satu alamat untuk beberapa jenis penerima
+- [Viewing Key](/zcash-tech/viewing-keys): bagikan riwayat transaksi tanpa kehilangan kendali atas penggunaan dana
 
----
+## Halaman terkait
 
-## Halaman Terkait
-
-- [Apa itu ZEC dan Zcash](/start-here/what-is-zec-and-zcash) — Pahami dasar-dasarnya sebelum kamu memulai
-- [Membeli ZEC](/using-zcash/buying-zec) — Daftar lengkap exchange yang mendukung penarikan terlindungi
-- [Dompet](/using-zcash/wallets) — Bandingkan semua dompet Zcash berdasarkan fitur dan platform
-- [Pool Terlindungi](/using-zcash/shielded-pools) — Pelajari mengapa transaksi terlindungi itu penting
-- [Transaksi](/using-zcash/transactions) — Cara mengirim dan menerima ZEC secara privat
+- [Cara membeli ZEC](/using-zcash/buying-zec): cara mendapatkan ZEC
+- [Dompet](/using-zcash/wallets): bandingkan semua dompet Zcash berdasarkan fitur dan platform
+- [Transaksi](/using-zcash/transactions): cara mengirim dan menerima ZEC secara privat
