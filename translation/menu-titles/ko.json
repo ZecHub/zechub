@@ -8,7 +8,7 @@
   "Privacy_Tools/Arti_Tor.md": "Arti: Rust의 Tor 클라이언트",
   "Privacy_Tools/GrapheneOS.md": "GrapheneOS",
   "Privacy_Tools/Namada_Protocol.md": "Namada 프로토콜",
-  "Privacy_Tools/Nym_Zcash_Anonymity.md": "Nym 믹스넷 익명성: Zcash",
+  "Privacy_Tools/Nym_Zcash_Anonymity.md": "Nym 믹스넷으로 구현하는 Zcash 익명성",
   "Privacy_Tools/PGP_Encryption.md": "Pretty Good Privacy (PGP)",
   "Privacy_Tools/Penumbra.md": "Penumbra",
   "Privacy_Tools/Secure_Messengers.md": "보안 메신저",
