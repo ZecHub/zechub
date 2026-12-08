@@ -22496,7 +22496,7 @@
       "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+repair",
       "edited": false,
       "served_hash": "sha256:033e52704d1ecfea463e4d4ebd3477276d3dc707df44453807065ac127bec607",
       "served_slug": "using-zcash/metamask-snap"
@@ -23198,7 +23198,7 @@
       "src_commit": "97b00dd3a5923113ec9140efad84e62b80400b3b",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+repair",
       "edited": false,
       "served_hash": "sha256:55fead3ba2d00e7161d9f95a82ca19b6790c417a1f30fdc5797f332a3a9d4402",
       "served_slug": "zcash-tech/private-information-retrieval"
@@ -23324,7 +23324,7 @@
       "src_commit": "97b00dd3a5923113ec9140efad84e62b80400b3b",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+repair",
       "edited": false,
       "served_hash": "sha256:efcc3b09af68f412027d9c5e3017b1e1f76a8b3a36149c4f6cd6d813e86476d2",
       "served_slug": "zcash-tech/zakura-node"
@@ -24180,6 +24180,22 @@
       "edited": false,
       "served_hash": "sha256:5d3325f7e51d59f2b01e038fd80489ae605ecc586564c9ef98a891268f51bbc2",
       "served_slug": "zcash-tech/shielded-cold-signing"
+    },
+    "Zcash_Organizations/Obscura_Labs.md": {
+      "src": "sha256:0d2c244d28c55e4fc97dda9999e83c1d87d092f5be1824c3a8be8de33be0f684",
+      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
+    },
+    "Zcash_Tech/Halo.md": {
+      "src": "sha256:04871aa83983c8b5ea0b3126cf489b9d19584403b702958ff6c655cad4060e06",
+      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false
     }
   },
   "it": {
