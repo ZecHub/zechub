@@ -3158,11 +3158,13 @@
     },
     "Zcash_Tech/Sapling.md": {
       "src": "sha256:445b72b4f7f6c5146d4fed1d1c90d4eff29343fe19dfbfc28e5fff44199e9d42",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
+      "src_commit": "d3938f70e97031bf2399ac805ef01fa867601d67",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:edd9e5ba761ad8d4d91dba7370ba65a18943b7766f122b4da8b69bd9407f9833",
+      "served_slug": "zcash-tech/sapling"
     },
     "Zcash_Tech/Shielded_Coinholder_Voting.md": {
       "src": "sha256:8dc9e5c5ab4e39899ef3ad8c4b41002a4e07a9d4eb1c6da01d801adc23302b18",
