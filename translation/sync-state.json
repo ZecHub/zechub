@@ -22375,11 +22375,13 @@
     },
     "Start_Here/New_User_Guide.md": {
       "src": "sha256:2ea8cbfd2e388528f9f593018505287c831c42de482b65c47f5f86501a8d5d23",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src_commit": "c3d92a8752936765eec5d5f6e6fc08c9441d48b6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:e16347b383df83d85b66ad01b743161df1843e23535b5807b04e7f04d83a7ad8",
+      "served_slug": "start-here/new-user-guide"
     },
     "Start_Here/Using_This_Wiki.md": {
       "src": "sha256:e8b531d805c241309f27c17a9e1f0c114cf8dfab212461e4fbdc72736c9e3cfc",
