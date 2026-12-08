@@ -23325,12 +23325,13 @@
     },
     "Zcash_Tech/Sprout.md": {
       "src": "sha256:0632a7ca215b206d8e8d72c8a823decdf9d9295944f241079bed47a7d614aa01",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src_commit": "4b7cf82b8dc4bc46d00a64e1adbaf90cae52793b",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-sol parallel-shard v2",
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
       "edited": false,
-      "dst": "sha256:d24910d62f8bc578e9bf5c72e67e441f2b5644d47f7751246532489e7bccedd4"
+      "served_hash": "sha256:13de47e599decaa80c97dc74e1fd4fad3004fee8b57ab3c36b5bde66515c18bb",
+      "served_slug": "zcash-tech/sprout"
     },
     "Zcash_Tech/The_Turnstile.md": {
       "src": "sha256:4c6896c5e9ebb2b452a0cbd94e566c8ebacfd97efd32fae88e8aeff923ab8722",
