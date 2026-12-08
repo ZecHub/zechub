@@ -1,120 +1,107 @@
-# <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" alt="lock icon"/> Ge ɖe eme kple Zcash
+# <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" alt="lock icon"/> De nɔ eme kple Zcash
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Ɖe titina - 7 miniti</span>
+<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Intermediate - 7 min</span>
 
-## TL;DR
+De wò akɔnta me ne èɖe afia be gaɖoƒe ƒe dzesi (address) Zcash le asiwò, eye menye password zazã o. Elabena gaɖoƒe ƒe dzesi ɣaɣla (shielded) ɣla gaɖoƒe ƒe dzesi ƒe sɔli kple ŋkɔdzi, wò nusiwo ŋu ɖaseɖiɖi mele ɖe wò ga nu o. Mɔ̃ eve le zã ge ɖi egbe: asidede agbalẽ te na nyabiase, alo ɣaɣla fexexe ɖoɖo kple kɔde le nya kpui me. Mɔ̃ la le edzi yim ko, mele ɖoɖo si wòwo de asi me la o, eye dɔwɔwɔwo mewɔa dɔ kple wo nɔewo o.
 
-- Ge ɖe eme to ɖaseɖiɖe be nèkpɔ ɖe Zcash gaɖoƒe ƒe dzesi [address] dzi, le nyagbeɖeɖe [password] zãzã teƒe
-- Ɖoɖo eve le zãm: **kafukafu ƒe dzesi asidede** loo **ɣaɣla [shielded] fexexe [payment] ɖeka si me kɔd le nya kpui [memo] me**
-- Esi ɣaɣla gaɖoƒe ƒe dzesiwo ɣla balans kple ŋutinya, ɖaseɖiɖe be nèkpɔ ɖe wo dzi maaɖe wo ƒe gaɖoɖowo fia o
-- Nuɖoɖo sia nye yɔyɔ. Mɔɖoɖo si woɖo kple ame blibo hã menɔ o, eye dɔwɔɖoɖowo mate ŋu wɔ dɔ kple wo nɔewo o
+Ŋuɖoɖo sia le mɔ̃ ƒe ɖoɖoŋlɔlawo siwo di be woade ge tanpa password eye womazãa amewo ƒe nyatakaka siwo le wo ŋu o, kple zãlawo siwo medina be woatsɔ email ƒe gaɖoƒe ƒe dzesi na site ɖesiaɖe o.
 
-<br/>
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Nya si wòle
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ame kawoe wotu esia na?
+Mɔ̃ geɖewo siwo wozãna ɖo geɖe ɖe go:
 
-- Mɔ̃ ƒe ɖoɖoŋlɔlawo [developers] siwo di be woage ɖe eme manɔ nyagbeɖeɖe wɔ o, eye woaƒo ame ƒe nyatakakawo o
-- Zãlawo siwo madi be woatsɔ email gaɖoƒe ƒe dzesi ade asi na nyatakakadzraƒe sia kple sia
-- Ame sia ame si di be yeage ɖe eme manye be wòakɔ yeƒe gaɖoɖo ƒe ŋutinya kple akɔnt o
+- **Password kple email** wɔa akɔnta si kɔ wò ŋkɔ kple wò, eye wo evea katã dea dɔme le nyatakaka siwo wotso le dɔmedzoe me
+- **Social sign-in** ɖea afia ŋkɔkɔɖola la teƒe ɖesiaɖe si nèdea ge kple ɣe si nèwɔe
+- **Gakotoku de ge le ɖoɖonu siwo nye nuwo ƒe ʋuʋuɖi dzi** nyo wu ale si wòle teƒe. Gakotoku ka ɖe site ŋu la ate ŋu aɖo wò ga sɔli blibo kple gaɖoɖowo ƒe ŋkɔdzi na site la, eye wòagbe anyi ɖaa
 
-<br/>
-
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Kuxi La
-
-Ge ɖe eme ƒe mɔ geɖewo ɖea nu aɖe fia:
-
-- **Nyagbeɖeɖe kple email** wɔa akɔnt si wòakɔ kple wòame nyenye, eye wo evea kata dzua le nyatakaka fɔfɔ ƒe xɔlɔwo me
-- **Hadome geɖeɖe** gblɔa na ame si naa wòame nyenye ƒe dɔwɔla be afi kae nègea ɖe eme kple ɣe ka
-- **Gakotoku [wallet] geɖeɖe le ɖoɖonu siwo ƒe nuwo ƒe ʋuʋuɖi [transparent] me** vɔ̃ wu ale si wòɖe le. Gakotoku kadodo ate ŋu ana nyatakakadzraƒea nakpɔ wòƒe balans blibo kple gaɖoɖo [transaction] ƒe ŋutinya, le tegbee
-
-Zi geɖe la, nèle tiatia wɔm le bɔbɔe kple nyatakaka ɖe fia dome.
+Zi geɖe la, wòle be nàtia dzodzro alo nyatakaka ɖe go.
 
 <br/>
 
 ## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="spark icon"/> Nu ka ta Zcash?
 
-Zcash maɖe *ɖaseɖiɖe be nèkpɔ ɖe nu dzi* tso *wòƒe gaɖoɖowo ƒe ɖe fia* gbɔ:
+Zcash maɖe *ɖaseɖiɖi be wò le eŋu dzi* kple *wò ga ƒe nyatakaka ɖe go* ɖe mɔ̃ vovovo me o:
 
-- **Ɣaɣla gaɖoƒe ƒe dzesiwo** ɣla balanswo kple gaɖoɖo ƒe ŋutinya, ale be ɖaseɖiɖe be nèkpɔ ɖe ɖeka dzi megblɔ naneke tso nu si nèkpɔ ɖe e dzi o
-- **Ɣaɣlaŋlɔŋlɔ [encryption] me nya kpuiwo** ate ŋu atsɔ geɖeɖe ƒe kɔd si woazã zi ɖeka koe ayi le gaɖoɖo me le ɣaɣla me
-- **Nukpɔsafui [viewing key]wo** naa mɔ na nyatakaka tɔxɛ ɣaɣla [selective disclosure], ale be app aɖe nakpɔ nu si wòhia koe, eye wòagakpɔ nu bubu aɖeke o
-
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Ale Si Wòwɔ Dɔe
-
-Mɔ eve do go. Wo evea kata wɔe be app la nakpɔ wò ƒe dzesi si le te ɖe mɔɖa dzi, eye nyagbeɖeɖe manɔ e si o.
-
-### Mɔ 1: De kafukafu ƒe dzesi asi
-
-1. App la wɔ kafukafu nyuitɔ si woazã zi ɖeka koe
-2. Wò gakotoku de asidede agbalẽ te [signature] na kafukafu ma kple safui si le wò gaɖoƒe ƒe dzesi megbe
-3. App la kpɔ asidede agbalẽ te la ɖa, eye wòna nège ɖe eme
-
-Wonyaa naneke ɖe go o, eyata adzɔ [fee] aɖeke menɔ o eye mele naxɔ gaɖoɖowo ƒuƒoƒe [block] aɖeke ŋɔŋlɔm o. Ɖoɖoɖo si ku ɖe eŋu la nye [ZIP 304, Sapling Gaɖoƒe ƒe Dzesi ƒe Asidede Agbalẽ Te](https://zips.z.cash/zip-0304), si gale nuŋlɔɖi koe, eyata gakotoku ƒe kpekpeɖeŋu na mesaj ƒe asidede agbalẽ te vovoa.
-
-### Mɔ 2: Ɖe eɖe fia kple ɣaɣla fexexe
-
-1. App la wɔ kɔd si woazã zi ɖeka koe eye wòfia fexexe ƒe biabia
-2. Nèdo ɣaɣla gaɖoɖo sue aɖe kple kɔd la le nya kpui me
-3. App la léa ŋku ɖe nya kpui la ŋu, etsɔa kɔd la sɔa nu, eye wòna nège ɖe eme
-
-Esia wɔ dɔ kple gakotokuwo siwo tše nya kpuiwo kpɔ egbe xoxo, si nye woƒe akpa gãtɔ. Nu si wòaxɔ ɖe eteƒe lae nye be network ƒe adzɔ le eŋu eye nèle kpekpem ɖe dzesiɖeɖe ŋu.
-
-### Ale si woaɣla gaɖoƒe ƒe dzesi
-
-App aɖe mele be wòadzra wò gaɖoƒe ƒe dzesi ɖo be wòate ŋu ade dzesi wò o. Dɔwɔɖoɖo aɖewo tsɔa eƒe hash ƒoa nu kple nusi woɖo ɖe app ma tɔxɛ, ale be nyatakakadzraƒe sia kple sia nakpɔ dzesi vovo, si le te ɖe mɔɖa dzi, na zãla ɖeka. Esia kpɔa mɔ na nyatakakadzraƒewo be woasɔ woƒe nyatakakawo ɖe wo nɔewo gbɔ be woakɔ wòƒe akɔntwo o.
+- **Gaɖoƒe ƒe dzesi ɣaɣla** ɣla ga sɔli kple gaɖoɖowo ƒe ŋkɔdzi, ale be wò ɖaseɖiɖi be wò le eŋu la mele wò nusi siwo le asiwò ŋu nyatakaka ɖe go o
+- **Nya kpui ɣaɣla** ate ŋu atsɔ kɔde si wozãna zi ɖeka ko la ɣla le gaɖoɖo me
+- **Nukpɔsafui** na mɔ be nàɖe nyatakaka tɔxɛ ɣaɣla, ale be app ate ŋu aɖo nukpɔkpɔ ŋu be yeakpɔ nusi ko wòhiã, eye menye bubu o
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Nu siwo Wòele Be Nàtsɔ Atsɔ
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Ale Si Ewɔna
 
-Ewɔ be nàse egɔme hafi nàtu nu ɖe eŋu alo nàɖo ŋku edzi.
+Mɔ̃ eve siwo dze agbagba le teƒe. Wo evea katã wɔa nu ale be app la xɔa dzesi si wòzãna ɖaa na wò, eye password mele eme o.
 
-| | Kafukafu si wode asi | Ɣaɣla fexexe |
+### Mɔ̃ 1: De asidede agbalẽ te na nyabiase
+
+1. App la wɔa nyabiase kɔde si wòwɔna le alea, eye wozãna zi ɖeka ko
+2. Wò gakotoku de asidede agbalẽ te na nyabiase la kple kɔde si le wò gaɖoƒe ƒe dzesi ŋu
+3. App la kpɔa asidede agbalẽ te la, eye wòde wò ge
+
+Womaɖo nyatakaka ɖe ɖoɖonu la dzi o, eya ta adzɔ mele o, eye mele be nàlɔ gaɖoɖowo ƒuƒoƒe o. Nyatakaka siwo hiã la le [ZIP 304, Sapling Address Signatures](https://zips.z.cash/zip-0304) me; eganɔ draft ŋu, eya ta gakotokuwo ƒe mɔ siwo wɔa agbalẽ ƒe asidede la trɔna.
+
+### Mɔ̃ 2: ɖe afia kple ɣaɣla fexexe
+
+1. App la wɔa kɔde si wozãna zi ɖeka ko, eye wòɖea fexexe ƒe biabia fia
+2. Wòɖoa ɣaɣla gaɖoɖo sue ɖe kɔde la kple nya kpui me
+3. App la léa nya kpui la ŋu, tsɔa kɔde la sɔe, eye wòde wò ge
+
+Esia wɔa dɔ kple gakotoku siwo xɔa nya kpuiwo fifia, eye sɔti la le wo dome. Nusi wòtsɔna ɖe goe nye be adzɔ le ɖoɖonu la dzi, eye nàlɔ nu ɖe eme vase ɖe woɖo ɖaseɖiɖi.
+
+### Wɔ gaɖoƒe ƒe dzesi la ɣaɣla
+
+App la mehiã be wòatsɔ wò gaɖoƒe ƒe dzesi ade eme be yeanya wò o. Dɔwɔwɔ ɖewo tsɔa dzesi la ƒu ƒe dɔwɔnu tɔxɛ na app la, ale be site ɖesiaɖe kpɔa dzesi si trɔna, ke wòle ɖe ɖoɖo me na zãla ma ke. Esia hea mɔ ɖe sitewo si be woatsɔ wo ƒe nyatakaka sɔe be woakpɔ wò akɔnta gbɔ.
+
+<br/>
+
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Nusiwo wòle be nàbu ŋu
+
+Wòhiã be nàse nu siawo gɔme hafi nàwɔ dɔ kple wo alo nàɖo ŋu ɖe wo ŋu.
+
+| | Nyabiase si wode asidede agbalẽ te na | ɣaɣla fexexe |
 |---|---|---|
-| Xexlẽ | Bliboa | Network ƒe adzɔ le geɖeɖe sia kple sia ŋu |
-| Kabakaba | Tete | Ele kpekpem ɖe dzesiɖeɖe ŋu |
-| Gakotoku ƒe kpekpeɖeŋu | Suesue, ZIP 304 nye nuŋlɔɖi | Gã, nya kpuiwo koe wòhia |
-| Eɖoa nu ɖe ɖoɖonu me | Ao | Ɛ̃, gaɖoɖo aɖe li |
+| Ga ƒe ɖoɖo | Mawu | Adzɔ le ɖoɖonu la dzi le geɖoɖo ɖesiaɖe |
+| Dzodzro | Enumake | Wòle be nàlɔ nu ɖe eme vase ɖe woɖo ɖaseɖiɖi |
+| Gakotoku ƒe mɔ | Sue, ZIP 304 nye draft | Sɔti, nya kpuiwo koe hiã |
+| Ɖo ɖoɖonu ƒe ŋɔŋlɔ | Ao | Ɛ̃, gaɖoɖo le eme |
 
-Ƒomevi ƒe nuƒoƒowo:
+Nusiwo wòle be nàbu ŋu kple mɔ evea:
 
-- **Akɔnt gbugbɔxɔxɔ mele mɔ gbãtɔ me o.** Safui ƒe bu-bubu fia be akɔnt la bu, negbe app la ɖo mɔ aɖe na gbugbɔxɔxɔ
-- **Gaɖoƒe ƒe dzesi zãzã atsɔ akɔ wò.** Gaɖoƒe ƒe dzesi ɖeka zãzã le nyatakakadzraƒe geɖe me agbugbɔ wɔ ŋkuɖiɖi ƒe kuxi la, si tae app tɔxɛ ƒe dzesiwo le vevie
-- **Mɔɖoɖo si woɖo kple ame blibo mele o.** Dɔwɔa sia kple sia ƒe eya tɔ ƒe ɖoɖo li, eyata geɖeɖe si wotu na ɖeka mate ŋu awɔ dɔ kple bubu o
-- **Menye ame manya ƒe nɔnɔ le eɖokui me o.** Eɣla wòƒe gaɖoɖowo na app la, gake app la ate ŋu akpɔ wò ƒe nɔnɔ me nyuie to nu si nèwɔ ne nège eme vɔ la dzi
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Vodada Siwo Wòele Be Nànɔ Gbɔ Na Wo
-
-- Mègazã kafukafu ƒe kɔd ɖeka zi eve o. Kɔd sia kple sia nale be woazã zi ɖeka koe eye wòawɔ dɔ va seƒoƒo me kaba, ne menye nenema o, woate ŋu agbugbɔ azã kɔd si woɖe le mɔ me
-- Mèbia be zãlawo nado ga gã aɖe be woage ɖe eme o. Fexexe la nye ɖaseɖigbalɛ [proof], eyata gaƒoƒo la nale be wòanye sue ŋutɔ
-- Mègadzra gaɖoƒe ƒe dzesi gɔmeɖeɖe la ɖo ne app tɔxɛ ƒe dzesi ate ŋu awɔ dɔ ma kee
-- Mèbu be mesaj ƒe asidede agbalẽ te wɔ dɔ le afi sia kple sia o. Kpɔ gakotoku siwo wò zãlawo le vavã la ɖa
-- Mègabu nya kpui be enye nusiawo ɣla le eme vɔ megbe o. Eɖea fia be dɔwɔla la wɔ nu, menye nyagbeɖeɖe o
+- **Womede akɔnta ŋu gɔmeɖeɖe o.** Kɔde la bu la, akɔnta la hia, ne app la mewɔ mɔ̃ aɖe si woate ŋu azã atsɔ aɖe akɔnta la o
+- **Gaɖoƒe ƒe dzesi zazã gaɖe ate ŋu akɔ wò.** Zã gaɖoƒe ƒe dzesi ma le site geɖewo dzi la, wòagbugbɔ tracking ƒe nya la va; eya ta app ƒe dzesi tɔxɛwo hiã
+- **Womeɖo ɖoɖo aɖe dzi o.** Dɔwɔɖoɖo ɖesiaɖe le eƒe mɔ̃, eya ta geɖoɖo si wòwɔ na ɖeka la mewɔa dɔ kple bubu o
+- **Eya koe mewɔa be nànya ɖeke o.** Eɣla wò ga ƒe nyatakaka le app la gbɔ, gake app la ate ŋu agblɔ nu le wò ŋu le nu si nèwɔna le eme la ŋuti
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Dɔwɔɖoɖo Siwo Le Esia Ɖom Kpɔ
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Nu siwo wòle be nàdzudzɔ
 
-Wotu esiawo na **Zcash Geɖeɖe** ƒe mɔkplɔkplɔ le [ZecHub Hackathon 3.0](https://zechub.wiki/hackathon) me. Wo nye dodokpɔwo le nuwɔwɔ siwo wòwu enu teƒe, eye woɖea fia ale si woate ŋu atu susu ɖeka ke le mɔ vovovowo nu.
-
-- **ZecAuth** - gakotoku kadodo ƒe mɔɖoɖo na Zcash, le nusi WalletConnect wɔ le afi bubuwo me ƒe mɔ nu. App la fia QR kɔd loo `zecauth://` kadodo si tsɔ kafukafu kple nusiwo katã wòle biam, abe geɖeɖe, fexexe ƒe biabiawo, loo nukpɔ ƒe mɔ ene. Gaɖoɖo aɖeke mele o, adzɔ aɖeke mele o, ɖoɖonu me dɔwɔwɔ aɖeke mele o. Wòtsɔ mɔɖoɖo ƒe agbalẽŋlɔŋlɔ ɖeka kpe ɖe kɔd la ŋu
-- **ZShield** - ewɔ ɣaɣla gaɖoƒe ƒe dzesi be wòanye W3C DID kple OpenID Connect ame ƒe dzesi. Browser la wɔ safui eve, server la naa nonce to ZIP 304 ƒe mɔ me, gakotoku la de asidede agbalẽ te nɛ, eye server la trɔa JWT la na. Esi nu si do go la sɔ kple OIDC, app siwo li xoxo ate ŋu azãe manɔ mɔkadodo tɔxɛ aɖe wɔ o
-- **ZecPass** - eɖea gaɖoƒe ƒe dzesi ƒe nɔnyi ɖe fia to nya kpui si wode asi me, eye wotu e be app la maganya zãla la ƒe gaɖoƒe ƒe dzesi kpɔ o. Ewɔa hash si wòakɔ ɖe app ma tɔxɛ, be wòanye dzesi si le te ɖe mɔɖa dzi, ewɔa kafukafuwo be woazã wo zi ɖeka koe eye woanɔ ɣeyiɣi ƒe se me, eye wòtsɔ React button si woate ŋu aɖo ɖe eme kple Node ƒe ɖaseɖiɖe ƒe library ɖe asi
-- **Portal** - geɖeɖe to ɣaɣla gaɖoɖo ɖoɖe kple kɔd si woazã zi ɖeka koe le nya kpui me, esi le mainnet dzi. Woazã akpɔɖeŋu ma ke hã be woaʋu kɔntɛnt si wòhiã fexexe, kple be woaɖo loo woaxɔ ga tso kadodo aɖe me
-- **ZcashMe** - ezãa ɣaɣla fexexe abe ame ƒe dzesi ƒe ɖaseɖigbalɛ ene, eye wòtsɔ ŋku dea desktop kple mobile ƒe vovototo ŋu, ale be geɖeɖe le laptop dzi magblɔ be browser ƒe extension wòhiã o
-- **ZBooks** - akɔnt xexlẽ kple gaɖoɖo dɔwɔnu si kpɔa geɖeɖe kple Zcash abe auth ƒe mɔnu si woate ŋu azã zi geɖe ene, menye dɔwɔnu la ŋutɔ ene o, eye wòxlẽa gadzraɖoƒe [treasury] ƒe nyatakakawo to Unified Full Viewing Key me
+- Megazã kɔde ma zi eve o. Wòle be kɔde ɖesiaɖe nazã zi ɖeka ko, eye wòanu enumake, ne menye nenema o la, woate ŋu agbugbɔ azã kɔde si woɖe asi le o
+- Megabia zãlawo be woɖo ga si sɔ ŋu be woade ge o. Fexexe la nye ɖaseɖiɖi, eya ta ga la ele be wòasue ŋutɔ
+- Megatsɔ gaɖoƒe ƒe dzesi blibo la ade eme, ne app ƒe dzesi tɔxɛ ate ŋu awɔ dɔ ma ke
+- Megabu be agbalẽ ƒe asidede te la wɔa dɔ le teƒe ɖesiaɖe o. Ɖo kpɔ ɖe gakotoku siwo wòzãlawo xɔ la ŋu
+- Megabu be nya kpui la nɔa ɣaɣla me ne wòde gaɖoɖo la me vɔ la o. Eɖea afia be ame si dɔe la wɔ dɔ, menye password o
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Axawo siwo ƒo ƒu kple esia
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Dɔwɔnu Siwo Le Esia Dzi Ŋu
 
-- [Nya kpuiwo](/using-zcash/memos) - ale si ɣaɣlaŋlɔŋlɔ me nya kpuiwo wɔa dɔ, kple ale si geɖeɖe ƒe kɔd doa mɔ le wo dometɔ ɖeka me
-- [Nukpɔsafuiwo](/zcash-tech/viewing-keys) - xexlẽ mɔ ko nana manɔ fexexe ƒe ŋusẽ naɖe asi o
-- [Nuŋlɔŋlɔ Dzadzra Kple Ɣaɣla ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) - nyatakaka tɔxɛ ɣaɣla ƒe susu ma ke, si woɖo ɖe akɔnt xexlẽ ŋu
-- [Do Ga Manɔ Ame ƒe Dzesi Akɔ O](/zcash-use-cases/send-money-without-linking-identity) - nu ka ta gaɖoƒe ƒe dzesi zãzã gbã ɣaɣla [privacy] ŋu
+Wɔ dɔwɔnu siawo na **Zcash Login** track le [ZecHub Hackathon 3.0](https://zechub.wiki/hackathon) me. Wotsɔ wo wɔe be woakpɔ ale si woate ŋu awɔe, menye nu siwo wowɔ va yi na zãzã o; eye woɖea afia ale si mɔ̃ ɖeka ma wòate ŋu awɔe le mɔ vovovowo me.
+
+- **ZecAuth** - gakotoku kɔkɔɖe mɔ si wòwɔna na Zcash, eye eƒe mɔ sɔ kple nusi WalletConnect wɔna le teƒe bubu. App la ɖea QR code alo `zecauth://` link si kɔa nyabiase kple dɔwɔnu siwo ebia, abe geɖoɖo, fexexe ƒe biabia, alo nukpɔkpɔ didi ene. Gaɖoɖo mele o, adzɔ mele o, ɖoɖonu la me dɔ mele o. Wotsɔ ɖoɖoŋlɔ si wowɔ ɖe agbalẽ me la kple code la de eme
+- **ZShield** - trɔa ɣaɣla gaɖoƒe ƒe dzesi wòzu W3C DID kple OpenID Connect identity. Browser la wɔa kɔde evewo, server la tsɔ nonce ɖo le ZIP 304 style interface dzi, gakotoku la de eŋu asidede agbalẽ te, eye server la tsɔ JWT deɖe le. Elabena eƒe nuwuwu nye OIDC compatible, app siwo li xoxo ate ŋu azãe, eye mehiã be woawɔ integration tɔxɛ o
+- **ZecPass** - ɖea afia be gaɖoƒe ƒe dzesi la le amesiame si, kple nya kpui si wode asidede agbalẽ te na; wowɔe ale be app la meganya zãla la ƒe gaɖoƒe ƒe dzesi o. Ewɔa hash si kɔ ɖe app la ŋu be yeazãe abe dzesi si me trɔna o ene, eɖoa kɔdewo ɖeka zãɖeɖe ko kple ɣeyiɣi si wòle be wozã wo me, eye eƒo React button si wòate ŋu atsɔ aɖo anyi enumake kple Node verification library
+- **Portal** - geɖoɖo kple ɣaɣla gaɖoɖo si kɔde si wozãna zi ɖeka ko le nya kpui me, eye wòle mainnet dzi. Wozãa mɔ ma ke atsɔ aɖe fexexe tɔxɛwo ɖa, eye wòatsɔ alo axɔ ga tso link me
+- **ZcashMe** - zãa ɣaɣla fexexe abe ɖaseɖiɖi be gaɖoƒe ƒe dzesi la nye wò tɔ ene, eye eɖoa ŋku ɖe desktop kple mobile dome ƒe gɔmeɖeɖe ŋu, ale be geɖoɖo le laptop dzi mehiã browser extension o
+- **ZBooks** - akɔnta kple gaɖoɖo dɔwɔnu si bua geɖoɖo kple Zcash abe auth dɔwɔnu si wòate ŋu azã agbugbɔ ene, menye dɔwɔnu la ŋutɔ o, eye exɔa gadzraɖoƒe ƒe nyatakaka to Unified Full Viewing Key dzi
+
+<br/>
+
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Nyatakaka bubu si kɔ ɖe esia ŋu
+
+- [Nya kpuiwo](/using-zcash/memos) - ale si nya kpui ɣaɣla wɔa dɔ, kple ale si geɖoɖo kɔde zɔa le wo dom
+- [Nukpɔsafui](/zcash-tech/viewing-keys) - na mɔ be woakpɔ nu ko, eye wòtsɔa gaɖoɖo ŋusẽ na ame o
+- [Akpɔ Ŋɔŋlɔwo Kple ɣaɣla ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) - nyatakaka tɔxɛ ɣaɣla si le mɔ ma ke dzi, si wozã le akɔntaɖoɖo ŋu
+- [Ɖo Ga Ɖe Ame Si Ŋu Woanya Wò O](/zcash-use-cases/send-money-without-linking-identity) - nu ka ta gaɖoƒe ƒe dzesi zazã gaɖe trɔa ɣaɣla ɖe go
 
 <br/>

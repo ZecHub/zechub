@@ -2,157 +2,215 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# FROST & Ɖoɖoƒe ƒe Kpɔɖeŋu na ɣaɣla ZEC
+# FROST kple Tɔtrɔ Dzi Asikplɔɖeɖe [Threshold Custody] na ɣaɣla [shielded] ZEC
 
-> Ne nàkpɔ FROST protocol ƒe cryptographic nyatakakawo katã la, kpɔ [FROST teknikal axa](FROST.md).
+FROST Tɔtrɔ dzi asikplɔɖeɖe tso eme zã geɖe le Zcash ƒe nyaɖoɖowo me, gake nya sia ƒe gɔmeɖeɖe menye bɔbɔe ɖe asi me ɣesiaɣi o. Page sia ɖe egɔme, ɣe ka me wò hiã, nuwo siwo wò le na, kple dɔwɔnu siwo doa eŋu fifia la ŋu. Ne èdi nu tso cryptography si le eƒe megbe la ŋu, kpɔ [FROST technical page](/zcash-tech/frost).
 
-FROST threshold custody gava le Zcash ƒe wɔnawo me zi geɖe — eyae nye track si xɔ tsɔn wu le ZecHub Hackathon 2026 — gake wometsɔa nyateƒe sia gblɔna ɖe ame bubuwo nu dzɔdzɔe o. Axa sia ɖe esime wònye, esime nèhĩãe vavã, eƒe ƒomeviwo, kple dɔwɔnu siwo de asi le eŋu egbe la fia.
+## Ɣeka me nàzã tɔtrɔ dzi asikplɔɖeɖe?
 
----
+Tɔtrɔ dzi asikplɔɖeɖe nyo ne **fui ɖeka alo ame ɖeka ƒe bu-bu mehiã be ga la bu o**.
 
-## Nyatakaka kpui
+| Nɔnɔme | Aleke tɔtrɔ dzi asikplɔɖeɖe doa kpekpeɖeŋu |
+|-----------|----------------------------|
+| **DAO alo dɔwɔha ƒe treasury** | Admin ɖeka mate ŋu atsɔ ga la ɖe eɖokui si o; wòle be wòanye ɖekakpui |
+| **Gatrɔƒe alo asikplɔla** | Ema fui ƒe ŋusẽ le dedzidzeƒe alo dɔwɔla geɖe dome |
+| **Ŋutɔ ƒe cold storage (kple ƒome veviwo)** | 2-of-3 wò kple ƒomea me tɔ eve — ne èku alo ègabu ŋuɖoɖo la, ga la mabu o |
+| **Escrow** | Nuƒla, nudzrala, kple nya ƒe ʋɔnudrɔ̃la siaa liƒo ɖeka; ga la do le esi ame eve ɖiɖi |
+| **Ga ƒe kpekpeɖeŋu si sɔ ŋutɔ wò do** | ZCG ƒe nɔnɔme: wòle be fɔli ɖeka menye o, gake fɔli geɖe siwo le mɔ vovovo dzi nàtsɔ ŋu do ŋgɔ hafi wòado ga |
+| **Mɔ̃ ƒe ɖoɖoŋlɔla ƒe fui ƒe kpɔkpɔ** | Zãna ƒe nyɔnu/ŋutsu ƒe aʋawɔwɔ dzi — engineer ɖeka mate ŋu ato protocol ƒe ga o |
 
-- **FROST** na ame siwo lée kɔkɔe me la wɔa ɣaɣla Zcash gaɖoƒe ƒe dzikpɔkpɔ ɖekae, eye ame aɖeke meɖea asi ɖe private key blibo la ŋu o.
-- **t-of-n** threshold fia be: ele be ame t nadze asi ɖekae be woatsɔ ga; ame t-1 alo ame siwo sɔe kple esia le eme o mate ŋu aɖe ga la ɖeka o.
-- Gaɖoɖowo nɔa abe ɣaɣla gaɖoɖo bubu siawo ene — ɖoɖonu dzi ƒe dzesi aɖeke menye be wozã threshold signing o.
-- Esia to vovo ŋutɔ na nuwo ƒe ʋuʋuɖi multisig (si le ɖoɖonu dzi kple si Zcash de asi le eŋu xoxo) — FROST wɔa dɔ le ɣaɣla gaƒuƒoƒo me.
-- Ewɔa dɔ nyuie na DAOwo, gatrɔƒewo, asikplɔ-dzralá ƒe subɔsubɔwo, hadede ƒe gaɖoɖowo, kple team ƒe gadzraɖoƒewo — afi sia afi si key ƒe vɔ̃ɖi ƒe teƒe ɖeka menyo o.
-
----
+Ɖewohĩ **mehiã** tɔtrɔ dzi asikplɔɖeɖe o ne gakotoku si nèkpɔ ɖe wò ŋutɔ ƒe asi me le, ga suewo alo nɔnɔme si me dɔwɔwɔ ƒe kpekpeɖeŋu ƒe kuxiwo wu ŋusẽ ƒe agbɔsɔsɔ la.
 
 ## Nu kae nye FROST le gbe bɔbɔe me?
 
-Bu be business ƒe hadɔwɔla etɔ lée kɔkɔe ƒe akpa ɖe sia ɖe. Be woatsɔ ga tso woƒe gakotoku me la, ele be ame eve le etɔa dome nadze asi ɖekae. Gaɖoɖo si dze eme la nɔa abe ame ɖeka ƒe dɔdɔɖoɖo sia tɔgbi ene — nukpɔla aɖeke mate ŋu akpɔ tso gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la me be ame geɖewo wɔ dɔ le eŋu o.
+Bu egɔme be dɔwɔha ƒe hatsotso etɔ̃ siaa liƒo fui ƒe akpa ɖeka. Be woatsɔ ga tso woƒe gakotoku si woma la me, ame etɔ̃a me ame eve ko wòle be woɖiɖi, eye woatsɔ woƒe asidede agbalẽ te. Gaɖoɖo si wòdo la le abe gaɖoɖo si ame ɖeka ɖoɖo ene — nukpɔla aɖeke mate ŋu anya tso gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu me be ame geɖe de eme o.
 
-FROST (**Flexible Round-Optimized Schnorr Threshold Signatures**) nye cryptographic protocol si na esia dzɔ le ɣaɣla Zcash ta. Chelsea Komlo (University of Waterloo / Zcash Foundation) kple Ian Goldberg wɔe.
+FROST (**Flexible Round-Optimized Schnorr Threshold Signatures**) nye cryptographic protocol si wɔa nu sia te ŋu na ɣaɣla Zcash. Chelsea Komlo (University of Waterloo / Zcash Foundation) kple Ian Goldberg wɔe.
 
-Eƒe nɔnɔme veviwoe nye:
+Fiafia ƒe nɔnɔme veviwo:
 
-- **Threshold**: ele be t-of-n ƒe ame siwo dzena asi la koe woakpɔe ɖe eme (abe 2-of-3, 3-of-5 ene)
-- **Ɣaɣla**: ewɔa dɔ le Orchard ɣaɣla gaƒuƒoƒo me — ga ƒe home, dɔla, kple xɔla nɔa ɣaɣla
-- **Mele vovototo o**: asidede agbalẽ te mamlɛtɔ la nɔa abe Zcash ɣaɣla gaɖoɖo bubu sia tɔgbi ene
-- **Menyɛ asikplɔ-dzralá o**: ame ɖeka aɖeke melé key blibo la o — hakɛ coordinator gɔ̃ hã mele eŋu o
+- **Tɔtrɔ dzi:** t-of-n fɔliwo koe wòle be woade asi (e.g. 2-of-3, 3-of-5)
+- **ɣaɣla:** Wòwɔa dɔ le Orchard ɣaɣla gaƒuƒoƒo me — ga ƒe lolome, ame si dɔ ga, kple ame si xɔe la katã le ɣaɣla me
+- **Womate ŋu akpɔ dɔme o:** Asidede agbalẽ te mamlɛa le abe Zcash ɣaɣla gaɖoɖo bubu ene
+- **Asikplɔ-dzralá menye o:** Ame ɖeka pɛ mekplɔ fui blibo la zi ɖeka o — coordinator hã menye o
 
----
+## Aleke wòvɔ̃na tso nuwo ƒe ʋuʋuɖi multisig ŋu
 
-## Ɣe ka wòle be nàzã threshold custody?
+Zcash kplɔ nuwo ƒe ʋuʋuɖi multisig ɖoɖo xoxo — fui geɖe hiã be woatsɔ ga tso t-address me. Gake nuwo ƒe ʋuʋuɖi multisig le ɣaɣla ƒe ga vevi aɖe: **multisig ƒe ɖoɖo, public keys blibo, kple fɔli blibo wòle gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi**.
 
-Threshold custody sɔ na wò ne **key ɖeka alo ame ɖeka ƒe vɔ̃ɖi mele be wòaga ƒe vɔ̃ɖi o**.
+FROST wòɖo kuxia sia ŋu to dɔwɔwɔ le ɣaɣla gaƒuƒoƒo me:
 
-| Nɔnɔme | Nu ka ta threshold custody kpena ɖeŋu |
-|-----------|----------------------------|
-| **DAO alo team ƒe gadzraɖoƒe** | Admin ɖeka mate ŋu aɖe ga la ɖeka o; ehiã gbegbɔgblɔ ɖi |
-| **Gatrɔƒe alo asikplɔ-dzralá** | Ema key ƒe vɔ̃ɖi ma le dedie ƒe teƒewo alo dɔwɔlawo dome |
-| **Ame ŋutɔ ƒe cold storage (kple ƒometɔ siwo nèka ɖe dzi)** | 2-of-3 le iwọ kple ƒometɔ eve dome — ne ku alo mègakpɔ mɔ aɖe o la, ga la magbu o |
-| **Escrow** | Nudzɔla, nuƒlela, kple ame si wɔa dzodzro ƒe ɖeɖe lée akpa ɖe sia ɖe; ga la doa go ne ame eve wɔ ɖekae |
-| **Ga ƒe kpekpeɖeŋu si xɔ asi ƒe mama** | ZCG ƒe mɔnu: ele be ame siwo le woawo ŋutɔ ƒe mɔnu la nadze asi geɖe hafi woadze ga |
-| **Mɔ̃ ƒe ɖoɖoŋlɔla ƒe key dzikpɔkpɔ** | Kpɔa ame si le eme ƒe vɔ̃ɖi ŋu — engineer ɖeka mate ŋu aɖe protocol ƒe ga ɖeka o |
+<div className="hidden md:block">
 
-Ɖewohĩ be **mè**hiã threshold custody na ame ŋutɔ ƒe gakotoku si wò dzra ɖeka, ga suewo, alo nɔnɔme si me hadede ƒe dɔ sesẽ la ƒe kpekpeɖeŋu dze wu vɔ̃ɖi ƒe ɖeɖe la o.
-
----
-
-## Aleke wòto vovo na nuwo ƒe ʋuʋuɖi multisig?
-
-Zcash de asi le nuwo ƒe ʋuʋuɖi multisig ŋu xoxo — key geɖe siwo hia be woatsɔ ga tso t-address me. Gake nuwo ƒe ʋuʋuɖi multisig wɔa ɣaɣla ƒe ga sesẽ aɖe: **multisig ƒe ɖoɖo, public keywo katã, kple ame siwo dzena asi katã le ɖoɖonu dzi kɔ**.
-
-FROST ɖe fia na esia to dɔwɔwɔ le ɣaɣla gaƒuƒoƒo me:
-
-| | Nuwo ƒe ʋuʋuɖi multisig | FROST threshold (ɣaɣla) |
+| | Nuwo ƒe ʋuʋuɖi multisig | FROST tɔtrɔ dzi (ɣaɣla) |
 |--|---------------------|--------------------------|
-| Gaƒuƒoƒo | Nuwo ƒe ʋuʋuɖi (ame katã ƒe) | Orchard (ɣaɣla) |
-| Ame siwo dzena asi le ɖoɖonu dzi kɔ | Ẽ — public keywo katã ɖea go | Ao — mele vovototo na ame ɖeka ƒe gaɖoɖo o |
-| Ga ƒe homewo le kɔ | Ẽ | Ao |
-| Hadede hia | Ɖoɖonu dzi ƒe script | Ɖoɖonu me tɔ o ƒe nyawo ƒe mama |
-| Ɣaɣla | Aɖeke mele o | Ɣaɣla blibo |
+| Gaƒuƒoƒo | Nuwo ƒe ʋuʋuɖi (ame katã kpɔna) | Orchard (ɣaɣla) |
+| Fɔliwo le ɖoɖonu dzi | Ee — public keys blibo wòle amedzro | Ao — wòle abe ame ɖeka ƒe sɔsɔ ene |
+| Ga ƒe lolome wòle | Ee | Ao |
+| Kpekpeɖeŋu si wòhiã | ɖoɖonu dzi script | ɖoɖonu dzi xexlẽme ƒe ɣeyiɣi |
+| ɣaɣla | Meli o | ɣaɣla blibo |
 
----
+</div>
 
-## Ƒomeviwo kple mɔxɔɖewo
+<div className="md:hidden my-4 space-y-3">
 
-FROST xɔ ŋusẽ, gake eƒe ƒomevi vavãwo le esi wòle be nàse egɔme hafi nàzãe:
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Hadede ƒe dɔ sesẽ
-Ele be ame siwo dzena asi la nɔ internet dzi ɖekae (alo ɖe eŋu vovo sue) be woawɔ signing ƒe round. Ne wòƒe t signers le gaƒoƒo ƒe ɣeyiɣi vovowo me alo woƒe kadodo menyo o la, ga tsɔtsɔ hia hadede si gakotoku si wòle ɖeka me mele o.
+**Gaƒuƒoƒo**
 
-### Menye signing o ne quorum mele o
-Ne key lélawo ƒe hã ɖe o mekpɔa mɔ o (wodɔ, wole mɔ dzi, alo wometsɔ nu ɖo eŋu o) la, womate ŋu atsɔ ga la le ɣeyiɣi ma me o. Tia wòƒe threshold kple share ƒe xexlẽ nyuie — 2-of-3 ƒe te sesẽ wu 2-of-2.
+Nuwo ƒe ʋuʋuɖi multisig: Nuwo ƒe ʋuʋuɖi (ame katã kpɔna)
 
-### Key wɔwɔ ƒe kɔnu
-FROST ƒe ɖoɖo hia distributed key generation (DKG) ƒe kɔnu, afi si ame n katã le internet dzi ɖekae. Esia nye nu si wowɔa zi ɖeka koe, gake ele be woawɔe kple dzidzɔ — ne wowɔ vɔ̃ ɖe ame aɖe ŋu le DKG me la, dedie la ƒe ŋusẽ agbɔ.
+FROST tɔtrɔ dzi (ɣaɣla): Orchard (ɣaɣla)
 
-### Dɔwɔnuwo mele ƒe kuku me ha
-FROST na ɣaɣla Zcash ye nyɛ yeye. IETF standard (draft-irtf-cfrg-frost) xɔ ɖe edzi, gake gakotoku ƒe hadede sue. Ðo ŋku edzi be ɖeɖewɔwɔ aɖewo anɔ anyi ne wotsɔe sɔ kple gakotoku si lée key ɖeka.
+</div>
 
-### Gbugbɔxɔxɔ ƒe sesẽ
-Shard ɖeka ƒe vɔ̃ɖi menye xexeame ƒe nuwuwu o (esia tae threshold la le), gake ele be woaŋlɔ gbugbɔxɔxɔ ƒe ɖoɖo ɖe ŋgɔ. Ame kae lé backupwo? Nu kae ava dzɔ ne shard eve bu ɖekae?
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
----
+**Fɔliwo le ɖoɖonu dzi**
 
-## Ame kae le FROST wɔm le Zcash kple?
+Nuwo ƒe ʋuʋuɖi multisig: Ee — public keys blibo wòle amedzro
 
-### Zcash Foundation — frost.zfnd.org
-Zcash Foundation ɖo FROST ƒe dɔwɔwɔ si le dɔ wɔm kple demo site aɖe. Esia nye reference implementation si woza na dodokpɔ kple mɔ̃ ƒe ɖoɖo.
+FROST tɔtrɔ dzi (ɣaɣla): Ao — wòle abe ame ɖeka ƒe sɔsɔ ene
 
-### Ywallet FROST Demo
-Ywallet kpɔ FROST demo integration le gɔmedzedze, si woɖe fia le [Ywallet FROST Demo ƒe mɔfiame](/guides/Ywallet_FROST_Demo) me. Ywallet womagadze edzi o eye womawɔ update na Ironwood o, eyata xlẽ mɔfiame la abe gɔmesese ƒe nu ene, menye nu si nàƒu du egbe o. Zkool, si tso mɔ̃ ƒe ɖoɖoŋlɔla ma ke gbɔ, nye successor siwo dzra ɖe edzi eye wòŋlɔ FROST multisig ɖe eƒe nɔnɔmewo dome.
+</div>
 
-### ZecHub Hackathon 2026 — FROST Track ƒe Dɔwo
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-FROST track nye si wɔa dzidzime wu le ZecHub Hackathon 2026. Dɔ siwo dze ŋgɔe nye:
+**Ga ƒe lolome wòle**
 
-- **ZecVault** — 2-of-3 ɣaɣla escrow si wowɔ settlement le mainnet (FROST threshold)
-- **Steward** — threshold custody na ɣaɣla Zcash kple UX si tsɔ ɖe gbugbɔxɔxɔ ŋu
+Nuwo ƒe ʋuʋuɖi multisig: Ee
 
-### Coinbase
-Coinbase wɔ FROST ƒe production implementation na woƒe threshold signing systemwo (na Bitcoin), kple tɔtrɔwo siwo tsɔ preprocessing stage la ɖa eye woma aggregator ƒe dɔ la na ame katã. Woƒe nuteƒewɔwɔ ɖea FROST ƒe dedie ƒe ɖoɖo ŋu le production ƒe scale dzi.
+FROST tɔtrɔ dzi (ɣaɣla): Ao
 
----
+</div>
 
-## Aleke signing ƒe session aɖe wɔa dɔ (wogblɔe bɔbɔe)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. **Ɖoɖo (zi ɖeka):** Ame n katã wɔ distributed key generation (DKG) ƒe kɔnu. Ame ɖe sia ɖe xɔ private shard; wotsɔa shared public key ɖea eme. Ame aɖeke menya private key blibo la o.
+**Kpekpeɖeŋu si wòhiã**
 
-2. **Ɖo signers ƒe nuwo ɖekae:** Ne wòle be woatsɔ ga la, coordinator (si ate ŋu anye signer aɖe) xɔa commitmentwo tso ame t siwo di be woadzɔ asi la gbɔ.
+Nuwo ƒe ʋuʋuɖi multisig: ɖoɖonu dzi script
 
-3. **Round 1:** Signer siwo le eme ɖe sia ɖe wɔa nonce eye wòɖea commitment aɖe (si nye ame katã ƒe, eye menye nyatakaka kɔdzɔdzɔ aɖeke o) go.
+FROST tɔtrɔ dzi (ɣaɣla): ɖoɖonu dzi xexlẽme ƒe ɣeyiɣi
 
-4. **Round 2:** Signer siwo le eme ɖe sia ɖe tsɔa woƒe private shard wɔa woƒe asidede agbalẽ te ƒe akpa eye wòɖea go.
+</div>
 
-5. **Ƒuƒoƒo:** Coordinator la tsɔa t ƒe asidede agbalẽ te ƒe akpawo ƒoa ɖekae tu aɖe me — Schnorr ƒe asidede agbalẽ te mamlɛtɔ aɖe — si mele vovototo na ame ɖeka ƒe asidede agbalẽ te le ɖoɖonu dzi o.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. **Broadcast:** Woaɖea gaɖoɖo la ɖe Zcash network la dzi abe ale si wozãna ene.
+**ɣaɣla**
 
-Ne signer aɖe ɖo asidede agbalẽ te ƒe akpa vɔ̃ aɖe ɖa la, protocol la kpɔa eya eye wòtso eme (woɖea eya ɖa tso session siwo gbɔna me). Hadedea wɔa dɔ ɖoɖonu me tɔ o — gaɖoɖo mamlɛtɔ koe blockchain la kpɔa.
+Nuwo ƒe ʋuʋuɖi multisig: Meli o
 
----
+FROST tɔtrɔ dzi (ɣaɣla): ɣaɣla blibo
 
-## Wòƒe threshold ƒe parameterwo ƒe tiatia
+</div>
 
-| Ɖoɖo | Te sesẽ | Vɔ̃ɖi |
+</div>
+
+## Aleke asidede agbalẽ te ƒe sesia wɔna
+
+1. **Ɖoɖo (zi ɖeka):** Ame n bliboawo wɔ Distributed Key Generation (DKG) ceremony. Ame sia ame xɔ fui ƒe akpa; woɖoa public key si woma. Ame aɖeke menya private key blibo la o.
+
+2. **Ɖo fɔliwo:** Ne wòhiã be woasɔ ga, coordinator (si ate ŋu anye fɔliwo dometɔ ɖeka) ƒoa adzɔgbeɖeɖe tso ame t siwo lɔ̃ be yeado asidede agbalẽ te.
+
+3. **Round 1:** Fɔli siwo dea eme siaa wɔa nonce eye wòɖo adzɔgbeɖeɖe (ame katã kpɔna, menye asixɔxɔ o).
+
+4. **Round 2:** Fɔli siwo dea eme siaa wɔa woƒe asidede agbalẽ te ƒe akpa to woƒe private shard zãzã me, eye wòɖoa eŋu.
+
+5. **Ɖoƒoƒo:** Coordinator la ƒoa asidede agbalẽ te ƒe akpa tawo nu va wòwɔ asidede agbalẽ te Schnorr ɖeka — wòle gaɖoɖonu dzi abe ame ɖeka ƒe asidede agbalẽ te ene.
+
+6. **Dzra ɖe ame katã si:** Wòɖoa gaɖoɖo la ɖe Zcash ɖoɖonu dzi abe alesi wòwɔna ene.
+
+Ne fɔli aɖe ɖo asidede agbalẽ te ƒe akpa si menyo o, protocol la de asi na eya, eye wòtsɔa nuwɔwɔa ɖe megbe (wòna wòle sesiwo siwo ava va yi la me o). Wòwɔa kpekpeɖeŋu le ɖoɖonu dzi o — gaɖoɖonu la kpɔa gaɖoɖo mamlɛ ko.
+
+## Aleke nàti tɔtrɔ dziɖoɖo
+
+| Ɖoɖo | Dzidzedze | Ŋusẽ |
 |-------|-----------|------|
-| 1-of-1 | Te sesẽ aɖeke mele o — vɔ̃ɖi ƒe teƒe ɖeka | Key ƒe vɔ̃ɖi = ga ƒe vɔ̃ɖi tegbee |
-| 2-of-2 | Ele be signer eve katã nanɔ anyi — vɔ̃ɖi ƒe mɔxɔɖe mele o | Ame ɖeka si mele o = ga si tsi |
-| 2-of-3 | Shard ɖeka ate ŋu abu alo manɔ anyi o | Dedie ƒe ŋusẽ meɖe wu 3-of-5 o |
-| 3-of-5 | Shard eve ate ŋu abu; dedie sesẽ | Hadede ƒe dɔ sesẽ geɖe |
-| 3-of-7 | Institution ƒe grade; wòte ŋu tsɔ vɔ̃ɖi eve | Hadede ƒe asixɔxɔ xɔ asi |
+| 1-of-1 | Dzidzedze mele o — nu ɖeka pɛ tea ŋu | Fui bu = bu tegbetegbe |
+| 2-of-2 | Fɔli eve siaa wòle be wòli — nuwɔwɔ dzi meɖe asi le o | Ame ɖeka mekpɔa ŋu o = ga si mewɔa dɔ o |
+| 2-of-3 | Fui ƒe akpa ɖeka ate ŋu abu alo mate ŋu akpɔ o | Ŋusẽ sue wu 3-of-5 |
+| 3-of-5 | Fui ƒe akpa eve ate ŋu abu; ŋusẽ kɔkɔe | Kpekpeɖeŋu ƒe kpekpeɖeŋu geɖe |
+| 3-of-7 | Ziɖaŋudɔ ƒe kɔkɔme; wòate ŋu aɖu fuɖeɖe eve | Kpekpeɖeŋu ƒe ga vevi |
 
-Gɔmedzedze nyui na team geɖe: **2-of-3** (te sesẽ, hadede sue) alo **3-of-5** (institution ƒe mɔnu, dedie sesẽ).
+Gɔmeɖoɖo si wòate ŋu adze egɔme na dɔwɔha geɖe: **2-of-3** (dzidzedze, kpekpeɖeŋu sue) alo **3-of-5** (ziɖaŋudɔ, ŋusẽ kɔkɔe).
 
----
+## Nu siwo wòle be nàɖo ŋku dzi kple mɔkpɔkpɔ
 
-## Axawo siwo kplɔe ɖo
+- **Kpekpeɖeŋu ƒe kpekpeɖeŋu.** Wòle be fɔliwo nakpɔ ŋu le ɣeyiɣi ɖeka me (alo ƒe ŋkekeɖeka ƒe ɣeyiɣi me) be woawɔ asidede agbalẽ te ƒe round. Ne wò fɔli tawo le ɣeyiɣi ƒe zãdzraƒe vovovo me alo woƒe connection mekpɔa ŋu o, asɔsɔ hiã kple wò, si mehiã na gakotoku si ame ɖeka kplɔ o.
+- **Asidede agbalẽ te mawɔa dɔ o ne quorum meli o.** Ne fui ƒe alɔ̃kplɔlawo geɖe mate ŋu akpɔ o (dɔléle, mɔzɔzɔ, ŋuɖoɖo mele o), womeate ŋu asɔ ga le ɣeyiɣi kpui aɖe me o. Tia tɔtrɔ dzi kple akpa ƒe xexlẽme nyuie — 2-of-3 dzidzedze wu 2-of-2.
+- **Fui wɔwɔ ceremony.** FROST ƒe ɖoɖo hiã be distributed key generation (DKG) ceremony, si me ame n bliboawo le online ɖe ɣeyiɣi ɖeka me. Wòwɔna zi ɖeka ko, gake wòle be woawɔe kple dzidzedze — ne woɖu ame aɖewo ƒe ŋusẽ le DKG me, ŋusẽ la gbɔdzɔ.
+- **Dɔwɔnuwo le ɖoɖo wɔ geɖe.** FROST na ɣaɣla Zcash yeye vie. FROST nye ɖoɖoŋlɔ si woŋlɔ ɖe go ([RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), June 2024), gake gakotokuwo ƒe kpekpeɖeŋu sue. Bu ɖe ŋu be kuxi suewo ava ɖe eme wu gakotoku si zãna fui ɖeka.
+- **Atsɔtrɔ ƒe kuxi.** Fui ƒe akpa bu-bu menye xexeme ƒe nuwuwu o (eya nye tɔtrɔ dzi ƒe viɖe), gake wòle be woŋlɔ atsɔtrɔ ƒe ɖoɖowo do ŋgɔ. Ame kae kplɔ backupwo? Nu kae adzɔ ne fui ƒe akpa eve bu le ɣeyiɣi ɖeka me?
 
-- [FROST — Technical Deep Dive](FROST.md) — protocol la ƒe cryptographic nyatakakawo (DKG, signing ƒe roundwo, dedie ƒe ɖaseɖigbalɛwo)
-- [Ywallet FROST Demo ƒe Mɔfiame](/guides/Ywallet_FROST_Demo) — gɔmesese, Ywallet womagadze edzi o
-- [Nukpɔsafuiwo](Viewing_Keys.md) — xexlẽ ko ƒe mɔ na ɣaɣla gaɖoƒewo (si kplɔ threshold custody ɖo)
-- [Zcash Ɣaɣla Assetwo](Zcash_Shielded_Assets.md) — FROST hã nye infrastructure vevi na ZSA ƒe issuance
+## Ame kae zãna FROST
 
-## Nuƒoƒowo
+<div className="hidden md:block">
 
-- [FROST ƒe research paper (Komlo & Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
-- [IETF FROST ƒe draft standard (draft-irtf-cfrg-frost)](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/)
-- [Zcash Foundation FROST ƒe implementation](https://frost.zfnd.org)
-- [Chelsea Komlo — Nu kae nye Threshold Signatures? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
-- [Coinbase — Threshold Digital Signatures](https://www.coinbase.com/blog/threshold-digital-signatures)
-- [ROAST — Robust Async Schnorr Threshold Signatures (Blockstream)](https://eprint.iacr.org/2022/550.pdf)
+| Project | Nu kae wòanye | Nu ka ta nàzãe |
+| --- | --- | --- |
+| **[ZF FROST dɔwɔnuwo](https://frost.zfnd.org)** | Rust implementations siwo wɔ [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) la, siwo Zcash Foundation kpɔa dzi, eye woŋlɔe ɖe ZF FROST Book me. | Gɔmeɖoɖo implementation na nu wɔwɔ kple teszt |
+| **[Zkool](https://hhanh00.github.io/zkool2)** | Multisig ɣaɣla account siwo wɔ ɖe FROST dzi, kple distributed key generation, eye coordinator ƒe ɖoƒe ɖeka meli o. Eya nye Ywallet ƒe edziedzi ƒe nusrɔ̃ si wòkplɔna. Kpɔ [Zkool multisig ɖoɖoɖo](/guides/zkool-multisig). | Multisig zãzã kple gakotoku |
+| **[Ywallet FROST demo](/guides/ywallet-frost-demo)** | FROST ƒe kpekpeɖeŋu xoxo. Womekplɔa Ywallet dzi fifia o, eye womaɖo eŋu na Ironwood o. | Nunya tso ŋgɔ ko |
+| **Coinbase (le Zcash gbɔ)** | Production FROST implementation na woƒe tɔtrɔ dzi asidede agbalẽ te ƒe ɖoɖo, na Bitcoin, si me preprocessing ƒe akpa la woɖe, eye aggregator ƒe dɔdeasi la woma le amesiame dome. | Kpɔɖeŋu be ɖoɖo sia wòwɔa dɔ le production kɔkɔme |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[ZF FROST dɔwɔnuwo](https://frost.zfnd.org)**
+
+Rust implementations siwo wɔ [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) la, siwo Zcash Foundation kpɔa dzi, eye woŋlɔe ɖe ZF FROST Book me.
+
+*Gɔmeɖoɖo implementation na nu wɔwɔ kple teszt.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zkool](https://hhanh00.github.io/zkool2)**
+
+Multisig ɣaɣla account siwo wɔ ɖe FROST dzi, kple distributed key generation, eye coordinator ƒe ɖoƒe ɖeka meli o. Eya nye Ywallet ƒe edziedzi ƒe nusrɔ̃ si wòkplɔna. Kpɔ [Zkool multisig ɖoɖoɖo](/guides/zkool-multisig).
+
+*Multisig zãzã kple gakotoku.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Ywallet FROST demo](/guides/ywallet-frost-demo)**
+
+FROST ƒe kpekpeɖeŋu xoxo. Womekplɔa Ywallet dzi fifia o, eye womaɖo eŋu na Ironwood o.
+
+*Nunya tso ŋgɔ ko.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Coinbase (le Zcash gbɔ)**
+
+Production FROST implementation na woƒe tɔtrɔ dzi asidede agbalẽ te ƒe ɖoɖo, na Bitcoin, si me preprocessing ƒe akpa la woɖe, eye aggregator ƒe dɔdeasi la woma le amesiame dome.
+
+*Kpɔɖeŋu be ɖoɖo sia wòwɔa dɔ le production kɔkɔme.*
+
+</div>
+
+</div>
+
+## Page bubu siwo wòwɔ ɖeka
+
+- [FROST, nu meɖoɖoŋu technical](/zcash-tech/frost): protocol la ŋutɔ (DKG, asidede agbalẽ te ƒe rounds, ŋusẽ ɖaseɖigbalɛwo).
+- [Ywallet FROST Demo ɖoɖoɖo](/guides/ywallet-frost-demo): ŋgɔmetata ko, womekplɔa Ywallet dzi fifia o.
+- [Viewing Keys](/zcash-tech/viewing-keys): gaɖoƒe ƒe dzesi ɣaɣla ŋu nuxlẽ ko, si kpe ɖe tɔtrɔ dzi asikplɔɖeɖe ŋu.
+- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets): FROST hã nye fui ƒe ŋuʋaʋã vevi na ZSA ƒe ɖoɖo.
+
+## Nuŋlɔɖiwo
+
+- [FROST research paper (Komlo & Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
+- [RFC 9591: FROST Protocol (IETF, June 2024)](https://www.rfc-editor.org/rfc/rfc9591.html)
+- [Zcash Foundation FROST implementation](https://frost.zfnd.org)
+- [Chelsea Komlo — Tɔtrɔ Dzi Asidede Agbalẽ Te Nye Nu Ka? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
+- [Coinbase — Tɔtrɔ Dzi Digital Asidede Agbalẽ Te](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [ROAST — Robust Async Schnorr Tɔtrɔ Dzi Asidede Agbalẽ Te (Blockstream)](https://eprint.iacr.org/2022/550.pdf)
