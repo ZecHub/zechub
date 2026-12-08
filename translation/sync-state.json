@@ -19991,11 +19991,13 @@
   "id": {
     "Glossary_and_FAQs/FAQ.md": {
       "src": "sha256:315780d1aa30b27b77b28c579b127a0c394ea1650eddf517431188e3cd15dce9",
-      "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
+      "src_commit": "0a48ce86c76f92748c8a44191381aad5e0046c1b",
       "engine": "llm",
-      "mode": "diff",
+      "mode": "full",
       "tool": "codex/gpt-6-luna",
-      "edited": false
+      "edited": false,
+      "served_hash": "sha256:a218b02ebb67c8462ac9a216cb607c47665f2354d14e891f59a7a2e685583800",
+      "served_slug": "glossary-and-faqs/faq"
     },
     "Glossary_and_FAQs/Gallery.md": {
       "src": "sha256:5486fc9ed9afb332e7287dec81b5bc41178679448cc4aa67d16b89f52a5d07ea",
@@ -20117,11 +20119,13 @@
     },
     "Privacy_Tools/Shade_Protocol.md": {
       "src": "sha256:438fd4d57d941a1cb51bd61f1340fccae99ed2acd811bc5035a8f48f124716d2",
-      "src_commit": "33f1c0fde7f53a8c2cb9259f6c9af3d1acc1162d",
+      "src_commit": "0a48ce86c76f92748c8a44191381aad5e0046c1b",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:bcd9c2611e001edcdd6b737810b708aebd115e81d246e82a71a8d66639e5bcf2",
+      "served_slug": "privacy-tools/shade-protocol"
     },
     "Privacy_Tools/Tor_and_I2P.md": {
       "src": "sha256:c92ebe75df05f986ded5d380951bbbabccfd988eb386644e0106b0344f769bba",
