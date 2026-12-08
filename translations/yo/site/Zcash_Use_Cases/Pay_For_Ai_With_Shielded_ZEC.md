@@ -1,185 +1,144 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> Pay for AI Services Privately with Shielded ZEC
+# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> Sanwó fún àwọn Iṣẹ́ AI ní Ọ̀nà Àṣírí pẹ̀lú ZEC Tí a dáàbò bò
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Àkóbá fún àwọn tó ń ṣe ìdánwò - Ìṣẹ́jú mẹ́wàá.
+  Olùbẹ̀rẹ̀ - ìṣẹ́jú 10
 </span>
 
 
-## TL;DR
+NanoGPT gba ZEC Tí a dáàbò bò ní tààrà, láìsí àkáǹtì tàbí ímeèlì, àti pé CrossPay jẹ́ kí o sanwó fún àwọn iṣẹ́ tí kò gba ZEC rárá. Ìtọ́sọ́nà yìí ṣàlàyé àwọn ọ̀nà méjèèjì àti ohun tí ọ̀kọ̀ọ̀kan ń ṣí payá lórí chain.
 
-- **NanoGPT** gba ZEC tí a fi ààbò ṣe ní tààràtà, láìsí àkọọ́lẹ̀ àti láì sí ímeèlì kankan.
-- Ìpín ìsàlẹ̀ ni $0.10 kí o lè fi àyẹwò rẹ wo owó tó wà ní ẹrù náà.
-- Owó náà yóò dé ní nǹkan bí ** 30 ìṣẹ́jú**, nígbà tí ó bá ti jẹrisi àkọkọ.
-- Fun awọn iṣẹ ti ko gba ZEC, lo ** CrossPay** lati na ZEC to ni aabo ati pe wọn sanwo ni USDC.
-- What ends up on chain depends on **which pool your ZEC is in**, and the screen never tells you
+Sísanwó fún AI pẹ̀lú káàdì so gbogbo ìbéèrè tí o kọ mọ́ ìdánimọ̀ òfin rẹ, olùṣiṣẹ́ ìsanwó náà náà sì rí i. Sísanwó láti inú ZEC Tí a dáàbò bò máa ń yẹra fún èyí. Ó wúlò fún ẹnikẹ́ni tí kò fẹ́ kí wọ́n so ìforúkọsílẹ̀ AI mọ́ orúkọ rẹ, àwọn Olùdàgbàsókè Sọ́fítíwè tí ń sanwó fún ìṣirò àbájáde láìlo káàdì ilé-iṣẹ́, àti àwọn ènìyàn ní àwọn orílẹ̀-èdè tí ìsanwó káàdì sí àwọn iṣẹ́ AI ti kùnà.
 
-<br/>
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Kí nìdí tí Zcash fi yẹ kí o lò?
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Who is this for?
+Ìsanwó Tí a dáàbò bò máa ń fi ẹni tó fi ránṣẹ́, ẹni tó gbà á àti iye rẹ̀ pamọ́. A sanwó fún iṣẹ́ náà, kò sì sí ẹni tó ń ṣọ́ chain tó lè mọ ẹni tó sanwó tàbí iye tó san.
 
-- Ẹnikẹni ti kò bá fẹ́ kí wọ́n so orúkọ AI mọ́ orúkọ wọn.
-- Àwọn olùdásílẹ̀ tí wọ́n ń sanwó fún ìparọ́ láìní káàdì àjọ kan.
-- Àwọn ènìyàn ní àwọn orílẹ̀-èdè tí owó orí káàdì sí iṣẹ́ AI kùnà
-- Ẹnikẹni ti o yoo fẹ ko fi soke ohun imeeli lati gbiyanju a awoṣe
+Èyí máa ń rí bẹ́ẹ̀ bí o bá sanwó **láti inú** owó Tí a dáàbò bò. Ojú-ewé yìí ṣàlàyé ní pàtó ìgbà tí ó rí bẹ́ẹ̀ àti ìgbà tí kò rí bẹ́ẹ̀.
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> The Problem
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ohun Tí O Nílò
 
-Owó tí a ń san fún AI sábà máa ń túmọ̀ sí káàdì, imeeli àti àkọọ́lẹ̀ kan tó so gbogbo ohun téèyàn kọ mọ́ ẹni rẹ lábẹ́ òfin. Ẹnìkan náà sì tún lè rí i.
+- ZEC nínú ìwọ̀ntúnwọ̀nsì Tí a dáàbò bò
+- Àpò Owó kan tó lè fi ránṣẹ́ sí àdírẹ́sì ìṣọ̀kan kan. Ìrìnàjò yìí lo **Àpò Owó Noir**, àfikún ẹ̀rọ aṣàwárí kan, kí gbogbo ìgbésẹ̀ lè wà nínú fèrèsé kan ṣoṣo. Zkool àti Zodl ń ṣiṣẹ́ bákan náà
+- Nǹkan bí $1 láti tẹ̀lé àwọn ìgbésẹ̀ náà
 
-Crypto ni ó yẹ kí o ṣatunṣe èyí, ṣùgbọ́n ọ̀pọ̀lọpọ̀ àwọn ìwé tó ń darí àbá tí kò bágbà mu. Àwọn iṣẹ́ yí ohun ti wọ́n gbà padà, àti ìlàlóye kan táa kọ ní ọdún sẹ́yìn yóò rán yín lọ síbi òpópónà tí kì í ṣiṣẹ́ mọ́.
-
-<br/>
-
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Why Zcash?
-
-A shielded payment hides the sender, the receiver and the amount. The service gets paid, and nobody watching the chain learns who paid or how much.
-
-Ojúewé yìí ṣe pàtó nípa ìgbà tí ó bá dúró àti nígbà tó kò ní dúró.
+> **Ṣé o ń bọ̀ láti Ilé paṣípààrọ̀ kan?** Ọ̀pọ̀ Ilé paṣípààrọ̀, títí kan Binance, máa ń yọ ZEC sí àwọn àdírẹ́sì Gbangba nìkan, wọn kì yóò sì gba àdírẹ́sì `u1...` gẹ́gẹ́ bí ibi tí a ó ti fi ránṣẹ́. Yọ owó sí àdírẹ́sì Gbangba tìrẹ kọ́kọ́, dáàbò bò ó nínú Àpò Owó rẹ, lẹ́yìn náà sanwó láti inú ìwọ̀ntúnwọ̀nsì Tí a dáàbò bò.
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> What You Need
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Ọ̀nà 1: Sanwó NanoGPT ní tààrà
 
-- ZEC nínú ìdìbò tí a fi ààbò bo **.
-- A apamọwọ ti o le firanṣẹ si a unified adirẹsi. yi walkthrough nlo ** Noir Wallet**, kan aṣàwákiri itẹsiwaju, ki gbogbo sisan maa wa ni ọkan window. Zkool ati Zodl ṣiṣẹ ọna kanna
-- Nǹkan bí dọ́là kan láti máa bá wọn lọ.
+[NanoGPT](https://nano-gpt.com/) fún ọ ní àwòṣe tó ju 200 lọ, títí kan GPT, Claude, Gemini àti àwọn àwòṣe àwòrán, ó sì gba ZEC láti ìbẹ̀rẹ̀.
 
-> **Ti o wa lati paṣipaarọ kan?** Ọpọlọpọ awọn paṣiparọ, pẹlu Binance, nikan yọ ZEC kuro si awọn adirẹsi **transparent*, wọn kii yoo gba owo-ori ti ko ni idiyele. `u1...` O ni lati yọ owo naa kuro lọ si adirẹsi rẹ, o fi pamọ sinu apo-owo rẹ ki o sanwo lori idaduro ti a ṣe.
+### Ìgbésẹ̀ 1: Ṣí i. Kò sí ìforúkọsílẹ̀
 
-<br/>
+Lọ sí nano-gpt.com kí o sì bẹ̀rẹ̀ sí í lò ó. Gbogbo ìgbà lílò jẹ́ aláìdánimọ̀ láti ìbẹ̀rẹ̀, ohun èlò náà fúnra rẹ̀ sì sọ bẹ́ẹ̀: *“O ti ń lo NanoGPT ní ọ̀nà àṣírí tẹ́lẹ̀.”* Kò sí àkáǹtì láti ṣẹ̀dá tàbí ímeèlì láti fi fún wọn.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Route 1: Pay NanoGPT directly
+### Ìgbésẹ̀ 2: Fi token ìwọlé pamọ́ kọ́kọ́
 
-[NanoGPT ì í ë ¤ì 'í ¬](https://nano-gpt.com/) o fun ọ ni awọn awoṣe 200+, pẹlu GPT, Claude, Gemini ati awọn awoṣi aworan, ati pe o gba ZEC abinibi.
+Kí o tó fi owó sínú rẹ̀, ṣí **Settings** kí o sì ṣẹ̀dá token ìwọlé kan, lẹ́yìn náà fi í pamọ́ sí ibi tó ní ààbò.
 
-### Ìgbésẹ̀ 1: Ṣí i. Kò sí ìforúkọsílẹ̀ kankan
+> **Ìgbésẹ̀ yìí ń dáàbò bo owó rẹ.** Ìwọ̀ntúnwọ̀nsì aláìdánimọ̀ máa ń wà nínú dátà agbègbè ẹ̀rọ aṣàwárí rẹ. Tí o bá pa cookies rẹ́ láìsí token tí o ti fipamọ́, ìwọ̀ntúnwọ̀nsì náà á sọnù, kò sì ní sí àkáǹtì láti gba á padà. Ṣe èyí kí o tó fi owó síbẹ̀, kì í ṣe lẹ́yìn náà.
 
-Lọ si nano-gpt.com ki o bẹrẹ lilo rẹ. Gbogbo igba jẹ aimọ nipa aiyipada ati ohun elo naa sọ bẹ funrararẹ: * "O ti nlo NanoGPT ni ikọkọ".* Ko si iroyin lati ṣẹda tabi imeeli lati fi silẹ.
+### Ìgbésẹ̀ 3: Fi owó kún ìwọ̀ntúnwọ̀nsì
 
-### Igbesẹ 2: Fi àmì ìforúkọsílẹ̀ pamọ́ ní àkọkọ́.
-
-Ṣaaju ki o to fi owo sinu, ṣii **Awọn eto** ati ṣẹda ami-iwọle kan, lẹhinna tọju rẹ ni ibi ailewu.
-
-> **Igbesẹ yii n dáàbò bo owó rẹ.** Àìmọye ìsọfúnni tí kò mọ̀ ń gbé inú data àdúgbò aṣàwákiri rẹ. Pa àwọn kuki rẹ láìsí àmì ìṣàmúlò kan tó ti wà nípamọ́, àti pé iye náà á sì lọ láìní àkọsílẹ̀ láti gbà padà. Ṣe èyí kí o to fi sípò, kì í ṣe lẹ́yìn ìgbà yẹn.
-
-### Ìgbésè 3: Fi ìyókù kún un.
-
-Open **Balance**, choose **Custom**, and enter an amount. The minimum is **$0.10** and the maximum is $5,000. NanoGPT tells you what it buys, around 12 GPT 5.5 prompts or 18 images for $1.
+Ṣí **Balance**, yan **Custom**, kí o sì tẹ iye owó kan sí i. Kéré jù lọ ni **$0.10**, ìwọ̀n tó pọ̀ jù lọ sì jẹ́ $5,000. NanoGPT sọ ohun tí owó náà lè rà fún ọ, bí ìbéèrè GPT 5.5 12 tàbí àwòrán 18 fún $1.
 
 ![NanoGPT add balance screen showing the custom amount and the ten cent minimum](/content-images/nanogpt-add-balance-acc74a4e6d.webp)
 
-### Igbesẹ 4: Yan Zcash
+### Ìgbésẹ̀ 4: Yan Zcash
 
-Yan **Owo oni-nọmba**, lẹhinna **Zcash** lati inu ẹrọ naa.
+Yan **Digital currencies**, lẹ́yìn náà yan **Zcash** láti inú àkójọ náà.
 
-O ó gba kóòdì QR, àdírẹ́sì ìsanwó àti iye tí o kò ní gbà láti fi owó ránṣẹ́ nínú ZEC fún iye tóo yàn. Iye náà ni a mọ̀ sí àkókò tí ojú-ewé bá ń gbé e wọlé.
+Iwọ yóò rí kódù QR kan, àdírẹ́sì ìsanwó kan, àti **ìwọ̀n kéré jù lọ fún ìgbéwọlé owó** ní ZEC fún iye tí o yàn. A ṣírò iye yẹn ní àkókò tí ojú-ewé náà ṣí.
 
 ![NanoGPT Zcash deposit screen with the QR code, unified address and transfer minimum](/content-images/nanogpt-zec-deposit-bd1980d2f7.webp)
 
-### Ìgbésẹ̀ 5: Fi àpò owó rẹ ránṣẹ́.
+### Ìgbésẹ̀ 5: Fi ránṣẹ́ láti inú Àpò Owó rẹ
 
-Copy the address into your wallet, enter the amount, and send. The network fee is about **0.00015 ZEC**.
+Da àdírẹ́sì náà kọ, lẹ̀ mọ́ inú Àpò Owó rẹ, tẹ iye owó náà, kí o sì fi ránṣẹ́. Owó Nẹ́tíwọ́ọ̀kì náà tó **0.00015 ZEC**.
 
-> ** Fi diẹ sii ju kere.** Awọn agbasọ ni owo nigbati awọn oju-iwe fifuye ati ZEC gbigbe ṣaaju ki o to rẹ idunadura jẹrisi. Fifiranṣẹ gangan ti o kere julọ ibalẹ ** $ 0.99** dipo $ 1.00 ninu idanwo. Firanṣẹ kekere kan lori ilẹ $ 1.17 fun orukọ kanna $ 1, nitori NanoGPT ṣe igbasilẹ ohun ti o firanṣẹ gaan.
+> **Fi díẹ̀ ju ìwọ̀n tó kéré jù lọ lọ ránṣẹ́.** A ṣírò iye náà nígbà tí ojú-ewé náà ṣí, ZEC sì lè yí padà kí Ìṣípò Owó rẹ tó jẹ́rìí. Nígbà ìdánwò, fífi ìwọ̀n tó kéré jù lọ gan-an ránṣẹ́ mú kí $0.99 dé dípò $1.00. Fífi díẹ̀ kún un mú kí $1.17 dé fún iye orúkọ kan náà, nítorí NanoGPT máa ń fi iye tí o ránṣẹ́ gan-an kún ìwọ̀ntúnwọ̀nsì rẹ.
 
 ![Noir Wallet send screen with the NanoGPT address pasted in and the network fee shown](/content-images/noir-send-6380a5f4ef.webp)
 
-### Ìgbésẹ̀ 6: Dúró fún nǹkan bí ọ̀sẹ̀ mẹ́ta.
+### Ìgbésẹ̀ 6: Dúró fún nǹkan bí ìṣẹ́jú-àáyá 30
 
-NanoGPT máa ń fi àròpọ̀ owó náà sí ìpamọ́ nígbà tí ẹ bá kọ̀kọ́ fọwọ́sí, nítorí bẹ́ẹ̀ kò dìgbà tẹ́ ẹ bá dúró fún gbogbo ìgbà mẹ́ta.
+Àpò Owó rẹ yóò fi Ìṣípò Owó náà hàn gẹ́gẹ́ bí ó ti ń dúró de ìjẹ́rìí, lẹ́yìn náà gẹ́gẹ́ bí a ti ń jẹ́rìí sí i. NanoGPT máa ń fi ìwọ̀ntúnwọ̀nsì kún un lẹ́yìn **ìjẹ́rìí àkọ́kọ́**, nítorí náà o kò nílò láti dúró de gbogbo ìjẹ́rìí mẹ́ta.
 
 ![Wallet confirmation showing the amount sent and the transaction hash](/content-images/noir-sent-2d476e94b9.webp)
 
-Owó tó ṣẹ́ kù á wá yọjú, wàá sì lè ná an lójú ẹsẹ̀.
+Ìwọ̀ntúnwọ̀nsì náà yóò hàn, o sì lè lò ó lẹ́sẹ̀kẹsẹ̀.
 
 ![NanoGPT balance page showing the credited amount and deposit history](/content-images/nanogpt-balance-0b0c0c86ba.webp)
 
 <br/>
 
-## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> Route 2: Services that do not take ZEC
+## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> Ọ̀nà 2: Àwọn iṣẹ́ tí kò gba ZEC
 
-Pupọ awọn iṣẹ AI ko gba ZEC. ** Venice.ai** ati ** OpenRouter ** mejeeji mu USDC dipo, ati pe OpenRooter jẹ ki o yan eyiti ẹwọn ti iṣayẹwo naa ba wa lori rẹ.
+Ọ̀pọ̀ iṣẹ́ AI kò gba ZEC. **Venice.ai** àti **OpenRouter** gba USDC dípò rẹ̀, OpenRouter sì jẹ́ kí o yan chain tí ìsanwó nígbà ìparí rí lórí.
 
-Fun awọn ti, lo ** CrossPay** ni [Zodl (ì í ì)](/zcash-organizations/zodl)O lo ZEC ti o ni aabo ati pe a san owo fun olugba ninu dukia wọn beere, ṣe nipasẹ NEAR Intents laisi paṣipaarọ aringbungbun ati laisi KYC.
+Fún àwọn wọ̀nyí, lo **CrossPay** nínú [Zodl](/zcash-organizations/zodl). O máa ná ZEC Tí a dáàbò bò, a ó sì sanwó fún olùgbà náà ní dúkìá tí wọ́n béèrè fún, tí a ó sì darí láti ọ̀dọ̀ NEAR Intents láìlo Ilé paṣípààrọ̀ àárín gbùngbùn tàbí KYC.
 
-1. Gba adirẹsi isanwo iṣẹ ati dukia ati pq ti o reti, fun apẹẹrẹ USDC lori Base
-2. Ṣii Zodl ki o si yan ** CrossPay**
-3. Tẹ adirẹsi yẹn, yan ohun-ini ti iṣẹ naa fẹ, ki o si tẹ iye naa sinu rẹ.
-4. Fi àlàfo rẹ tí ó wà ní ìhámọ́ra ránṣẹ́.
+1. Gba àdírẹ́sì ìsanwó iṣẹ́ náà àti dúkìá àti chain tí ó retí, fún àpẹẹrẹ USDC lórí Base
+2. Ṣí Zodl kí o sì yan **CrossPay**
+3. Tẹ àdírẹ́sì náà, yan dúkìá tí iṣẹ́ náà fẹ́, kí o sì tẹ iye owó náà
+4. Fi ránṣẹ́ láti inú ìwọ̀ntúnwọ̀nsì Tí a dáàbò bò rẹ
 
-ZEC rẹ fi ààbò sílẹ̀. Iṣẹ́ náà rí owó USDC tí ó wọlé dé kò sì mọ̀ pé ZEC ni a ti bẹ̀rẹ̀ é.
+ZEC rẹ kúrò ní apá Tí a dáàbò bò. Iṣẹ́ náà rí ìsanwó USDC lásán tí ń dé, kò sì mọ̀ pé ó bẹ̀rẹ̀ gẹ́gẹ́ bí ZEC.
 
-> Ẹsẹ ìyípadà jẹ́ wíwo lórí ẹ̀ka ibi tí a ti ń lọ, nítorí náà owó USDC fúnra rẹ̀ ni ó wà fún gbogbo ènìyàn bí iye owo yòókù. Ohun tó dúró ní ìdákọ́ńkọ́ ni ẹgbẹ Zcash àti àárín àwọn méjèèjì.
+> Apá swap náà hàn lórí chain ibi tí a ń rán owó sí, nítorí náà ìsanwó USDC fúnra rẹ̀ hàn gbangba bí ìsanwó USDC èyíkéyìí. Ohun tí ó wà ní ìkọ̀kọ̀ ni apá Zcash àti ìsopọ̀ láàárín àwọn méjèèjì.
 
 <br/>
 
-## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> What is revealed at each step
+## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Ohun tí a ń ṣí payá ní ìgbésẹ̀ kọ̀ọ̀kan
 
-Èyí ni apá tí ọ̀pọ̀ jù lọ àwọn tó ń ṣamọ̀nà èèyàn kì í kà.
+Èyí ni apá tí ọ̀pọ̀ ìtọ́sọ́nà máa ń fo kọjá.
 
-| Ki ni o sele | Ohun tí iṣẹ́ ìsìn náà ń kọ́ | Kini o n lọ lori pq |
+| Ohun tó ṣẹlẹ̀ | Ohun tí iṣẹ́ náà mọ̀ | Ohun tó wà lórí chain |
 |---|---|---|
-| Wiwa kiri ati titọkasi | Kò sí ohunkóhun. Kò sí àkọọ́lẹ̀, kò sí ìmeeli | Ko si nkankan |
-| A ti fi adirẹsi idogo kan silẹ | Ko si nkankan | Ko si nkankan |
-| O sanwo **lati Sapling** | Àdírẹ́sì ìdókòwò tí o lò | Kò sí ohunkóhun. A dáàbò bò ó |
-| O sanwo **lati Ironwood** | Bákan náà | **Iye ati giga bulọọki naa** |
-| O sanwo **lati adiresi ti o han gbangba** | Bákan náà | Iye ati adirẹsi T rẹ |
-| Èyíkéyìí nínú àwọn tí a sọ lókè yìí | IP rẹ, ayafi ti o ba lo Tor tabi VPN kan | Ko ṣiṣẹ fun |
+| Ṣíṣàwárí àti béèrè ìbéèrè | Kò sí nǹkan. Kò sí àkáǹtì, kò sí ímeèlì | Kò sí nǹkan |
+| A pèsè àdírẹ́sì ìfipamọ́ owó | Kò sí nǹkan | Kò sí nǹkan |
+| O sanwó **láti inú Sapling** | Àdírẹ́sì ìfipamọ́ owó tí o lò | Kò sí nǹkan. Láti inú apá Tí a dáàbò bò sí apá Tí a dáàbò bò |
+| O sanwó **láti inú Ironwood** | Bákan náà | **Iye owó àti gíga Búlọ́ọ̀kù** |
+| O sanwó **láti inú àdírẹ́sì Gbangba** | Bákan náà | Iye owó àti àdírẹ́sì t rẹ |
+| Èyíkéyìí nínú àwọn tó wà lókè yìí | IP rẹ, àyàfi tí o bá lo Tor tàbí VPN | Kò kan |
 
-### Ìdí tí odò náà fi ṣe pàtàkì
+### Ìdí tí Púùlù fi ṣe pàtàkì
 
-Adirẹsi ìpamọ́ NanoGPT jẹ adirẹti iṣọkan. Ṣiṣatunkọ ọkan ti a fun ni Oṣu Kẹjọ ọdun 2026 fihan awọn olugba meji gangan: **Sapling** ati **Orchard**.
+Àdírẹ́sì ìfipamọ́ owó NanoGPT jẹ́ àdírẹ́sì ìṣọ̀kan. Tí a bá tú èyí tí a pèsè ní Oṣù Kẹjọ 2026, ó fi àwọn olùgbà méjì péré hàn: **Sapling** àti **Orchard**.
 
-Láti ìgbà tí àwọn [Ironwood](/zcash-tech/ironwood) àtúnṣe tí a ṣe ní 28 July 2026, Orchard jẹ́ ìnáwó nìkan àti pé kò sí iye tuntun tó lè wọlé. Èyí fi **Sapling sílẹ̀ gẹ́gẹ́ bí ẹni kan ṣoṣo tí owó-ìsanti le dé inú rẹ**.
+Níwọ̀n bí ìgbéga [Ironwood](/zcash-tech/ironwood) ti bẹ̀rẹ̀ sí í ṣiṣẹ́ ní ọjọ́ 28 Oṣù Keje 2026, Orchard jẹ́ fún lílò owó jáde nìkan, kò sì sí iye tuntun tó lè wọ inú rẹ̀. Èyí túmọ̀ sí pé **Sapling nìkan ni olùgbà tí ìsanwó lè dé sí gan-an**.
 
-Nitorina ti ZEC rẹ ba wa ni Sapling, owo sisan jẹ Sapling si Sapling ati pe ko si nkankan nipa rẹ. Ṣugbọn bi o ba ti lọ si Ironwood, sanwo n gbe iye kọja aala adagun kan, ati [àgbá yípo náà](/zcash-tech/the-turnstile) ó máa ń tẹ iye àti gíga rẹ̀ jáde bó tilẹ̀ jẹ́ pé ẹni tó rán an àtẹni tí ó gbà á kò ní mọ.
+Nítorí náà, bí ZEC rẹ bá ti wà nínú Sapling tẹ́lẹ̀, ìsanwó náà máa ń jẹ́ Sapling sí Sapling, kò sì sí ohun kankan nípa rẹ̀ tó hàn gbangba. Ṣùgbọ́n bí o bá ti gbé owó rẹ lọ sí Ironwood, sísanwó máa ń gbé iye kọjá ààlà Púùlù kan, [turnstile](/zcash-tech/the-turnstile) sì máa ń ṣe àfihàn iye owó àti gíga Búlọ́ọ̀kù, bí ó tilẹ̀ jẹ́ pé ẹni tó fi ránṣẹ́ àti ẹni tó gbà á ṣì wà ní ìkọ̀kọ̀.
 
-Àwọn ìrí náà dàbí ara wọn ní ọ̀nà méjèèjì. Ṣíṣe àfikún owó Sapling fún àwọn sisanwó ni ọ̀nà tí ó rọrùn jùlọ láti yanjú rẹ̀.
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Common Mistakes to Avoid
-
-- Ṣíṣírò owó kí o tó fi àmì ìforúkọsílẹ̀ pamọ́, lẹ́yìn náà kóo fọ àwọn kuki kúrò.
-- Fífi iye tí ó kéré jù lọ ránṣẹ́ àti wíwá owó kan tó kù.
-- Gbiyanju lati yọkuro taara lati paṣipaarọ kan si a `u1...` àdírẹ́sì
-- Ti o ba ro pe owo naa jẹ ikọkọ laisi ṣayẹwo eyi ti adagun-odo ti o lo lati ọdọ rẹ
-- Sanwo lori kan deede asopọ nigbati gbogbo ojuami ti a ko ba wa ni idanimọ
+Àwọn ojú ìbòjú náà jọ ara wọn ní ọ̀nà méjèèjì. Ṣíṣàkóso ìwọ̀ntúnwọ̀nsì Sapling kékeré kan fún àwọn ìsanwó ni ọ̀nà tó rọrùn jù láti yanjú èyí.
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Result
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Àwọn Àṣìṣe Tí O Yẹ Kí O Yàgò Fún
 
-O lè:
-
-- Lo awọn awoṣe AI ti o ni aala laisi akọọlẹ kan, imeeli tabi kaadi kan
-- San ni ZEC ti a fi ààbò bo ati mọ gangan ohun tí ó ṣe àti èyí tí kò pamọ́
-- Wá àwọn iṣẹ́ tí kò tíì gbọ́ nípa Zcash rí, nípasẹ̀ CrossPay.
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Related
-
-- [Ironwood](/zcash-tech/ironwood) - ìdí tí àpò owó rẹ fi yí padà.
-- [Òpó Ìrísí Iṣẹ́ Ọwọ́ Náà](/zcash-tech/the-turnstile) - ohun tó di ti gbogbo ènìyàn nígbà tí iye bá kọjá àwọn ìsọ̀rí-ìpínlẹ̀ (pool)
-- [Àwọn àpamọ́ owó](/using-zcash/wallets) - àwọn pọ́ọ̀sì wo ni wọ́n ń lò?
-- [ZODL](/zcash-organizations/zodl) - àpò owó tó wà lẹ́yìn CrossPay.
+- Fífi owó síbẹ̀ kí o tó fi token ìwọlé pamọ́, lẹ́yìn náà kí o pa cookies rẹ́
+- Fífi ìwọ̀n tó kéré jù lọ fún ìgbéwọlé ránṣẹ́ gan-an, kí owó tó dé sì kéré ní sẹ́ǹtì kan
+- Gbígbìyànjú láti yọ owó tààrà láti Ilé paṣípààrọ̀ sí àdírẹ́sì `u1...` kan
+- Rírò pé ìsanwó náà wà ní ìkọ̀kọ̀ láìṣàyẹ̀wò Púùlù tí o ti ná owó láti inú rẹ̀
+- Sísanwó lórí ìsopọ̀ déédéé nígbà tí gbogbo ète rẹ̀ jẹ́ láti má jẹ́ kí a dá ọ mọ̀
 
 <br/>
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progress
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Àwọn Ohun Tó Jọmọ́
 
-** Ìgbésè 1 nínú ì1**
-
-O ti sanwó fún iṣẹ́ AI pẹ̀lú ZEC tí ó ní ààbò o sì mọ ohun tó fi hàn.
+- [Ironwood](/zcash-tech/ironwood) - ìdí tí Púùlù tí owó rẹ wà nínú rẹ̀ fi yí padà
+- [Turnstile](/zcash-tech/the-turnstile) - ohun tó máa ń hàn gbangba nígbà tí iye bá kọjá láàárín àwọn Púùlù
+- [Àwọn Àpò Owó](/using-zcash/wallets) - àwọn Àpò Owó wo ni a ń tọ́jú
+- [ZODL](/zcash-organizations/zodl) - Àpò Owó tó wà lẹ́yìn CrossPay
 
 <br/>
 
-## Ìgbésẹ̀ Tó Ń Bọ̀
+## Ìgbésẹ̀ Tó Kàn
 
-- [Fi Owó Ránṣẹ́ Láìjẹ́ Pé Ìwọ Ni Ẹni Náà](/zcash-use-cases/send-money-without-linking-identity)
+- [Fi Owó Ránṣẹ́ Láì So Ìdánimọ̀ Mọ́ Ọ](/zcash-use-cases/send-money-without-linking-identity)
 
 <br/>

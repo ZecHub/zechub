@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Receive Donations Privately with Zcash
+# Gba Ẹ̀bùn ní Àṣírí pẹ̀lú Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Olùbẹ̀rẹ̀ - ìṣẹ́jú 5
-</span>
+<span>Alákọ̀ọ́bẹ̀rẹ̀ - ìṣẹ́jú 5</span>
 
+Gba àwọn ẹ̀bùn láìjẹ́ kí o tẹ ìwọ̀ntúnwọ̀nsì rẹ, àwọn olùtìlẹ́yìn rẹ tàbí ìtàn rẹ jáde. Lórí ọ̀pọ̀lọpọ̀ blockchain, ẹnikẹ́ni tó bá rí Àdírẹ́sì (address) rẹ lè ka gbogbo wọn mẹ́tẹ̀ẹ̀ta. Àdírẹ́sì Tí a dáàbò bò (shielded) Zcash máa ń pa wọ́n mọ́ ní àṣírí. Ìtọ́sọ́nà yìí wà fún àwọn olùdá àkóónú, àwọn olùkópa nínú iṣẹ́ orísun-ìmọ̀, àwọn àwùjọ àti ẹnikẹ́ni tó ń wá ìtìlẹ́yìn lórí ayélujára.
 
-## TL;DR
+## Ìdí tí àwọn ẹ̀bùn Tí a dáàbò bò fi ṣe pàtàkì
 
-- Lo àdírẹ́sì **tí a fi ààbò (z) ṣe**
-- Má ṣe pín àdírẹ́sì tó ṣe kedere (t) ní gbangba láé
-- Gba awọn olufunni niyanju lati fi ranṣẹ lati awọn apamọwọ ti a daabobo
-- Yẹra fún sísopọ̀ ìdánimọ̀ rẹ mọ́ àwọn ìṣòwò
+Àdírẹ́sì ẹ̀bùn gbogbogbò máa ń ṣí ìwọ̀ntúnwọ̀nsì rẹ, ẹni tó fi owó ránṣẹ́ sí ọ àti gbogbo Ìsanwó (payment) tí o ti gbà rí payá. Èyí máa ń fi àwọn olùtìlẹ́yìn rẹ hàn gbangba, ó sì lè fa àkíyèsí àbójútó tàbí ìkọlù sí wọn.
 
-<br/>
+Àwọn Ìṣípò Owó (transaction) Tí a dáàbò bò Zcash máa ń fi ẹni tó fi ránṣẹ́, ẹni tó gbà á àti iye owó pamọ́, kí o lè gba ìtìlẹ́yìn láìṣí àwòrán ìbáṣepọ̀ owó rẹ payá.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Who is this for?
-- Àwọn olùdásílẹ̀ ń gba àwọn ẹ̀bùn
-- Àwọn olùkópa orísun ṣíṣí sílẹ̀
-- Àwọn agbègbè ń kó owó jọ
-- Ẹnikẹni ti o ba fẹ atilẹyin owo ikọkọ
+## Ohun tí O Nílò
 
-<br/>
+- Àpò Owó (wallet) tó ń ṣe àtìlẹ́yìn fún àwọn Àdírẹ́sì Tí a dáàbò bò, bíi Zodl tàbí Zingo!. Wo [àkójọ Àpò Owó](/wallets) fún àwọn mìíràn.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> The Problem
+## Bí o ṣe lè gba àwọn ẹ̀bùn
 
-Pupọ julọ awọn owo oni-nọmba n ṣafihan ohun gbogbo:
-- Ìwọ̀n owó àpò rẹ
-- Ta ló fi owó ránṣẹ́ sí ọ
-- Gbogbo ìtàn ìṣòwò rẹ
+### Ìgbésẹ̀ 1: Ṣẹ̀dá Àdírẹ́sì Tí a dáàbò bò
 
-Èyí ń fa àwọn ewu tó le koko:
-- Pípàdánù ìpamọ́ owó
-- Àfojúsùn tàbí ìṣọ́ra
-- Ifihan gbangba ti awọn olurannileti
+Ṣí Àpò Owó rẹ kí o sì ṣẹ̀dá Àdírẹ́sì ìṣọ̀kan kan tó ní olùgbà Tí a dáàbò bò. Àwọn Àdírẹ́sì ìṣọ̀kan máa ń bẹ̀rẹ̀ pẹ̀lú `u1`. Àwọn Àdírẹ́sì àtijọ́ Tí a dáàbò bò tó bẹ̀rẹ̀ pẹ̀lú `zs` ṣì ń ṣiṣẹ́, ṣùgbọ́n àwọn Àpò Owó tuntun máa ń lo Àdírẹ́sì ìṣọ̀kan.
 
-<br/>
+### Ìgbésẹ̀ 2: Tẹ Àdírẹ́sì Tí a dáàbò bò nìkan jáde
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Why Zcash?
+Fi í sí ojú-òpó wẹ́ẹ̀bù rẹ, àwọn profaili àwùjọ rẹ àti ojú-ìwé ẹ̀bùn rẹ, gẹ́gẹ́ bí ọ̀rọ̀ àti kóòdù QR. Má ṣe tẹ Àdírẹ́sì Gbangba jáde láé, èyí tó máa ń bẹ̀rẹ̀ pẹ̀lú `t1` tàbí `t3`. Àwọn Àdírẹ́sì Gbangba máa ń fi gbogbo Ìsanwó tí o bá gbà hàn.
 
-Awọn iṣowo ti a daabobo Zcash tọju:
-- Àdírẹ́sì olùránṣẹ́
-- Àdírẹ́sì olùgbà
-- Iye iṣowo naa
+### Ìgbésẹ̀ 3: Sọ fún àwọn olùfúnni ní ẹ̀bùn bí wọ́n ṣe lè fi ránṣẹ́
 
-Èyí á jẹ́ kí o lè gba owó **láìsí pé o fi àwòrán ìnáwó rẹ hàn**.
+Béèrè lọ́wọ́ àwọn olùtìlẹ́yìn pé kí wọ́n fi owó ránṣẹ́ láti inú Àpò Owó Tí a dáàbò bò. Olùfúnni ní ẹ̀bùn tó bá fi owó ránṣẹ́ láti Àdírẹ́sì Gbangba máa ṣí Àdírẹ́sì tirẹ̀ àti iye owó payá, bí ó tilẹ̀ jẹ́ pé ìwọ̀ntúnwọ̀nsì rẹ ṣì wà ní àṣírí. Tí o bá lè ṣe é, fi àkíyèsí kúkúrú kan kún ojú-ìwé rẹ, nítorí àwọn Pẹpẹ Pàṣípààrọ̀ kan máa ń yọ ZEC kúrò sí àwọn Àdírẹ́sì Gbangba nìkan.
 
-<br/>
+### Ìgbésẹ̀ 4: Pe àwọn olùfúnni ní ẹ̀bùn láti fi Ọ̀rọ̀ Ìfiránṣẹ́ àṣàyàn kún un
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> What You Need
+Àwọn olùfúnni ní ẹ̀bùn lè so Ọ̀rọ̀ Ìfiránṣẹ́ tí a ṣàmìpamọ́ mọ́ Ìsanwó Tí a dáàbò bò, bíi orúkọ tàbí ìfiránṣẹ́. Sọ pé èyí jẹ́ àṣàyàn àti pé ìwọ nìkan ló lè kà á.
 
-- Àpò Zcash kan tí ó ń ṣe àtìlẹ́yìn fún àwọn àdírẹ́sì tí a dáàbò bò:
-  - Zodl
-  - Zingo!
-  - Àwọn àpò owó míràn tí a lè ṣe àtìlẹ́yìn
+### Ìgbésẹ̀ 5: Ya Àdírẹ́sì rẹ sọ́tọ̀ kúrò lọ́dọ̀ ìdánimọ̀ rẹ
 
-<br/>
+Má ṣe fi Àdírẹ́sì náà sí ẹ̀gbẹ́ àwọn kúlẹ̀kúlẹ̀ ara ẹni tí o fẹ́ ya sọ́tọ̀. Lo Àdírẹ́sì ọ̀tọ̀ fún àwọn iṣẹ́ akanṣe tàbí àwùjọ tí kò ní í ṣe pẹ̀lú ara wọn, kí ẹgbẹ́ kan ti àwọn olùfúnni ní ẹ̀bùn má bàa ní ìsopọ̀ pẹ̀lú òmíràn.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Step-by-Step Guide
+## Àṣìṣe Àpapọ̀ Tí O Yẹ Kí O Ṣọ́ra fún
 
-### Igbesẹ 1: Ṣẹda Adirẹsi Abojuto
-Ṣí àpò owó rẹ kí o sì ṣe àdírẹ́sì **z**.
-Èyí sábà máa ń bẹ̀rẹ̀ pẹ̀lú: `zs...`
+- **Pínpín Àdírẹ́sì Gbangba.** Gbogbo Ìsanwó tí o bá gbà yóò di gbangba.
+- **Gbigbe Àdírẹ́sì náà sí ẹ̀gbẹ́ ìdánimọ̀ ara ẹni rẹ.** Èyí máa ń jẹ́ kí ẹnikẹ́ni lè so ọ mọ́ Àpò Owó náà.
+- **Lílo Àdírẹ́sì kan náà fún àwọn ohun ìdí ọ̀tọ̀ọ̀tọ̀.** Èyí máa ń so àwọn olùgbọ́ wọ̀nyẹn pọ̀.
+- **Kíkà àwọn olùfúnni ní ẹ̀bùn tó fi owó ránṣẹ́ láti Àdírẹ́sì Gbangba sí.** Ìdá kan ti Ìsanwó wọn máa ń hàn gbangba, nítorí náà sọ fún àwọn olùfúnni ní ẹ̀bùn bí wọ́n ṣe lè fi owó ránṣẹ́ ní ọ̀nà Tí a dáàbò bò.
 
+## Ohun Tó Jọra
 
-### Igbesẹ 2: Pin adirẹsi Idaabobo Rẹ Nikan
+- [Ohun Tí Olùṣàwárí Búlọ́ọ̀kù Lè Rí](/zcash-tech/what-a-block-explorer-can-see)
+- [Àwọn Àpò Owó](/wallets)
+- [Gba Àwọn Ẹ̀bùn Àṣírí gẹ́gẹ́ bí Ẹgbẹ́ Aláìléèrè ti Amẹ́ríkà](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-- Ṣe àtẹ̀jáde àdírẹ́sì z rẹ ní:
-  - Oju opo wẹẹbu
-  - Àwọn ìkànnì àwùjọ
-  - Àwọn ojú ìwé ẹ̀bùn
+## Ìlọsíwájú
 
-**Má ṣe pín àdírẹ́sì tí ó ṣe kedere (t) fún ẹnikẹ́ni.**
+**Ìgbésẹ̀ 1 nínú 8**
 
-### Igbesẹ 3: Ṣàmójútó Àwọn Olùfúnni (Àṣàyàn ṣùgbọ́n a ṣeduro rẹ̀)
+O ti kọ́ bí o ṣe lè gba owó ní àṣírí.
 
-Gba awọn olufunni niyanju lati:
-- Lo awọn apamọwọ ti o ṣe atilẹyin fun awọn iṣowo aabo
-- Firánṣẹ́ láti inú àwọn adágún tí a dáàbò bò (kì í ṣe kedere)
+## Ìgbésẹ̀ Tó Kàn
 
-### Igbesẹ 4: Ṣetọju Ipamọ Ipilẹ
-
-- Yẹra fún àtúnlo àdírẹ́sì kan náà káàkiri àwọn ìdámọ̀ tí kò bá ara wọn mu
-- Má ṣe so àdírẹ́sì rẹ pọ̀ mọ́ ìdánimọ̀ ara ẹni ní gbangba àyàfi tí ó bá jẹ́ dandan
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Common Mistakes to Avoid
-
-- Pínpín àdírẹ́sì tí ó ṣe kedere (t) 
-- Fi àpò owó rẹ ránṣẹ́ pẹ̀lú ìdánimọ̀ ara ẹni 
-- Gbigba owo lati awọn orisun ti o han gbangba laisi aabo 
-- Lílo àdírẹ́sì kan náà ní ọ̀pọ̀lọpọ̀ ibi 
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Result
-
-O le:
-- Gba awọn ẹbun ni ikọkọ
-- Dabobo awọn alatilẹyin rẹ
-- Yẹra fún fífi ìṣípayá ìgbòkègbodò ìnáwó rẹ hàn
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Related
-
-- [Ohun tí Olùṣàwárí Àkọsílẹ̀ lè rí](/zcash-tech/what-a-block-explorer-can-see)
-- [Àwọn Àpò Ìpamọ́](/wallets)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progress
-
-**Igbese 1 ninu 6**
-
-O ti kọ́ bí a ṣe ń gba owó ní ìkọ̀kọ̀.
-
-<br/>
-
-## Igbese to nbo
-
-Tẹ̀síwájú ìrìnàjò rẹ:
-
-- [Fi owo ranṣẹ laisi asopọ idanimọ](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Fi Owó Ránṣẹ́ LáìSo Ìdánimọ̀ Pọ̀](/zcash-use-cases/send-money-without-linking-identity)
