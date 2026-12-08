@@ -1,16 +1,16 @@
 # Arti: عميل Tor في Rust
 
-Arti هو إعادة كتابة مشروع Tor لعميل Tor في Rust. صُمّم ليكون معياريًا وقابلًا للتضمين وجاهزًا للاستخدام في الإنتاج، مع بروتوكولات إخفاء الهوية نفسها الموجودة في التنفيذ بلغة C، والاستفادة من أمان الذاكرة الذي توفره اللغة.
+Arti هو إعادة كتابة مشروع Tor لعميل Tor في Rust. وقد صُمم ليكون معياريًا وقابلًا للتضمين وجاهزًا للاستخدام في بيئات الإنتاج، مع بروتوكولات إخفاء الهوية نفسها المستخدمة في تطبيق C، وأمان الذاكرة الذي توفره اللغة.
 
-> **الحالة.** أحدث إصدار هو Arti 2.6.0 (1 سبتمبر 2026)، وفقًا لإعلان مشروع [Tor](https://blog.torproject.org/arti_2_6_0_released/). أصبح التحكم في الازدحام وتشفير (encryption) Counter Galois Onion مفعّلين دائمًا الآن. لا يزال تشغيل Arti كـ **مرحّل** قيد التطوير، لذا فهو اليوم عميل فقط. **لا توجد ملفات ثنائية رسمية جاهزة مسبقًا**: عليك بناؤه من المصدر، كما هو موضح أدناه.
+> **الحالة.** أحدث إصدار هو Arti 2.6.0 (1 سبتمبر 2026)، وفقًا لإعلان مشروع [Tor](https://blog.torproject.org/arti_2_6_0_released/). أصبح التحكم في الازدحام وتشفير Counter Galois Onion مفعّلين دائمًا الآن. لا يزال تشغيل Arti بصفته **مرحلًا** قيد التطوير، لذا فهو اليوم عميل فقط. **لا توجد ملفات ثنائية رسمية مُعدّة مسبقًا**: عليك بناؤه من المصدر، كما هو موضح أدناه.
 
 ## تثبيت Arti وتشغيله كوكيل SOCKS
 
 <PointList>
 
-<PointItem n="1" title="Install Rust">
+<PointItem n="1" title="تثبيت Rust">
 
-ثبّت سلسلة أدوات Rust صالحة للعمل من موقع [Rust](https://www.rust-lang.org/) (على Windows، استخدم [rustup](https://rustup.rs/) وأدوات إنشاء Visual Studio)، ثم تحقّق من عملها:
+ثبّت سلسلة أدوات Rust عاملة من موقع [Rust](https://www.rust-lang.org/) (على Windows، استخدم [rustup](https://rustup.rs/) وأدوات بناء Visual Studio)، ثم تحقّق منها:
 
 ```sh
 rustc --version
@@ -18,7 +18,7 @@ rustc --version
 
 </PointItem>
 
-<PointItem n="2" title="Clone the Arti repository">
+<PointItem n="2" title="استنساخ مستودع Arti">
 
 ```sh
 git clone https://gitlab.torproject.org/tpo/core/arti.git
@@ -27,7 +27,7 @@ cd arti
 
 </PointItem>
 
-<PointItem n="3" title="Build the binary">
+<PointItem n="3" title="بناء الملف الثنائي">
 
 ```sh
 cargo build -p arti --release
@@ -37,38 +37,38 @@ cargo build -p arti --release
 
 </PointItem>
 
-<PointItem n="4" title="Start the SOCKS proxy">
+<PointItem n="4" title="بدء وكيل SOCKS">
 
 ```sh
 ./target/release/arti proxy -p 9150
 ```
 
-يبدأ هذا تشغيل Arti كوكيل SOCKS5 على المنفذ 9150، وهو المنفذ نفسه الذي يستخدمه متصفح Tor.
+يؤدي هذا إلى تشغيل Arti كوكيل SOCKS5 على المنفذ 9150، وهو المنفذ نفسه الذي يستخدمه متصفح Tor.
 
 </PointItem>
 
-<PointItem n="5" title="Point your applications at it">
+<PointItem n="5" title="توجيه تطبيقاتك إليه">
 
-في إعدادات الوكيل في متصفحك أو أي تطبيق آخر، اضبط وكيل SOCKS5 على `localhost:9150`. بعد ذلك، تمر حركة مرور ذلك التطبيق عبر شبكة Tor.
+في إعدادات الوكيل في متصفحك أو أي تطبيق آخر، عيّن وكيل SOCKS5 إلى `localhost:9150`. وعندها تمر حركة مرور ذلك التطبيق عبر شبكة Tor.
 
 </PointItem>
 
 </PointList>
 
-## كيف يعمل معًا
+## كيف يعمل
 
 ```plaintext
 [Application] --(SOCKS5)--> [Arti SOCKS proxy] --(Tor protocol)--> [Tor network]
 ```
 
-يتصل التطبيق بـ Arti عبر SOCKS5، ويتصل Arti بشبكة Tor، وهكذا تُخفى هوية حركة مرورك أثناء خروجها.
+يتصل التطبيق بـ Arti عبر SOCKS5، ويتصل Arti بشبكة Tor، وبذلك تُخفى هوية حركة مرورك أثناء خروجها.
 
-## ساهم
+## المساهمة
 
-يوجد الكود في مستودع [Arti GitLab](https://gitlab.torproject.org/tpo/core/arti). لا تزال قاعدة الكود تتغير، لذا توقّع إعادة هيكلتها مع إضافة الميزات.
+يوجد الكود في مستودع [Arti GitLab](https://gitlab.torproject.org/tpo/core/arti). لا تزال قاعدة الكود تتغير، لذا توقّع إعادة هيكلة مع إضافة الميزات.
 
-1. أنشئ نسخة متفرعة من المستودع على GitLab (تحتاج إلى حساب).
-2. أضف نسختك المتفرعة كمستودع بعيد، واستبدل `_name_` باسم المستخدم الخاص بك على GitLab:
+1. أنشئ تفرعًا للمستودع على GitLab (ستحتاج إلى حساب).
+2. أضف تفرعك كمستودع بعيد، واستبدل `_name_` باسم مستخدمك على GitLab:
 
    ```sh
    git remote add _name_ git@gitlab.torproject.org:_name_/arti.git
@@ -76,6 +76,6 @@ cargo build -p arti --release
    git push _name_ main
    ```
 
-3. افتح طلب دمج من نسختك المتفرعة على `https://gitlab.torproject.org/_name_/arti/-/merge_requests`.
+3. افتح طلب دمج من تفرعك على `https://gitlab.torproject.org/_name_/arti/-/merge_requests`.
 
-أثناء المراجعة، أضف التزامات جديدة بدلًا من إعادة الأساس ودمج الالتزامات؛ واستخدم التزامات `fixup!` أو `squash!` عند الحاجة، كي يتسنى دمجها تلقائيًا لاحقًا.
+أثناء المراجعة، أضف التزامات جديدة بدلًا من إعادة تأسيس التغييرات ودمجها في التزام واحد؛ واستخدم التزامات `fixup!` أو `squash!` عند الحاجة كي يمكن دمجها تلقائيًا لاحقًا.
