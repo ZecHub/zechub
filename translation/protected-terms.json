@@ -721,6 +721,11 @@
     "Zingolib",
     "zingolib",
     "ZIP",
+    "ZIP 302",
+    "ZIP 316",
+    "ZIP 317",
+    "ZIP 32",
+    "ZIP 321",
     "ZIP-302",
     "ZIP-316",
     "ZIP-317",
@@ -758,6 +763,26 @@
     [
       "Electric Coin Company",
       "Electric Coin Co"
+    ],
+    [
+      "ZIP-32",
+      "ZIP 32"
+    ],
+    [
+      "ZIP-316",
+      "ZIP 316"
+    ],
+    [
+      "ZIP-317",
+      "ZIP 317"
+    ],
+    [
+      "ZIP-302",
+      "ZIP 302"
+    ],
+    [
+      "ZIP-321",
+      "ZIP 321"
     ]
   ]
 }
