@@ -7273,11 +7273,13 @@
     },
     "Zcash_Tech/Zcash_Wallet_Syncing.md": {
       "src": "sha256:633cb169d7ad54a48df52c891706eb140a00917d9b235857daac9cd00d423da8",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src_commit": "e96e69bf9f8b7aadad031297cb3c5961505b5101",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:4d05ebac6a01b1fc6e6e9d64b5d65f64eea84efc904ee5909087e4a9075d307b",
+      "served_slug": "zcash-tech/zcash-wallet-syncing"
     },
     "Zcash_Tech/Zebra_Full_Node.md": {
       "src": "sha256:70fe1aa67bf5f4a852d19b46856c2445b6425c7e212ef849d49c5decd0b6f431",
@@ -7313,11 +7315,13 @@
     },
     "Zcash_Use_Cases/Accept_Payments_As_A_Merchant.md": {
       "src": "sha256:3412280067c0b1fd0327da21ae94632943c238e56a350cca62986902b4d522e3",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src_commit": "e96e69bf9f8b7aadad031297cb3c5961505b5101",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:176a64c4733960b31e90cde255f2844be63285ae69ba624ddb44e2806b4b639d",
+      "served_slug": "zcash-use-cases/accept-payments-as-a-merchant"
     },
     "Zcash_Use_Cases/Accept_Private_Donations_As_A_US_Nonprofit.md": {
       "src": "sha256:5b7e4d0f6d395177aad7d30a86169d9580860924cc9f0f9f453dfe37066f79b2",
@@ -7345,11 +7349,13 @@
     },
     "Zcash_Use_Cases/Journalist_Privacy_Setup.md": {
       "src": "sha256:ad46089704b529f2826bdba3776f96d3770fdc17f1e6da79910bccf1ce96a0ed",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src_commit": "e96e69bf9f8b7aadad031297cb3c5961505b5101",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:157a0767a377758495de9b0887913549ef8f6cc7a832a9b2fc0bf46121734f2c",
+      "served_slug": "zcash-use-cases/journalist-privacy-setup"
     },
     "Zcash_Use_Cases/Keeping_Records_With_Shielded_ZEC.md": {
       "src": "sha256:93753e8df1bbbdeeece8814429910e7dd704671ffb52051d5bc590b62ec8560b",
@@ -7417,11 +7423,13 @@
     },
     "Zero_to_Zero_Knowledge/Cryptonote.md": {
       "src": "sha256:175acb740afec85ef271283e0a32d7617d09ebc65dfa40df5b0557e5ab614e0b",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src_commit": "e96e69bf9f8b7aadad031297cb3c5961505b5101",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:7c3509009495fe311592d447046d85cfdc0283e0a2346b63f0c116ccbc8653b7",
+      "served_slug": "zero-to-zero-knowledge/cryptonote"
     },
     "Zero_to_Zero_Knowledge/Hash_Functions.md": {
       "src": "sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6",
@@ -7513,19 +7521,23 @@
     },
     "Zero_to_Zero_Knowledge/Zcash_Addresses.md": {
       "src": "sha256:6da1f972342269eadb9c239a570a2ab8c38531a0241f2094a22560bbd6d244ab",
-      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
+      "src_commit": "e96e69bf9f8b7aadad031297cb3c5961505b5101",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "mode": "full",
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:37117e045401de207903d57b4519040ecc7de568a67721ba230c50139d3866f8",
+      "served_slug": "zero-to-zero-knowledge/zcash-addresses"
     },
     "Zero_to_Zero_Knowledge/Zero_to_Zero-knowledge.md": {
       "src": "sha256:f2bca220cfc8b824b4d9f940e1543965a9d91d75645a1105d242766e01b9b8ae",
-      "src_commit": "83186b848cc383c2f7ef3d931e419b16b9f35b17",
+      "src_commit": "e96e69bf9f8b7aadad031297cb3c5961505b5101",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen+handfix",
-      "edited": false
+      "tool": "codex/gpt-6-luna",
+      "edited": false,
+      "served_hash": "sha256:10211fd27c41e44bfc8c4789a91cc7f672cac8a667ef1082cb108f4684473394",
+      "served_slug": "zero-to-zero-knowledge/zero-to-zero-knowledge"
     },
     "contribute/Community_Infrastructure.md": {
       "src": "sha256:9a12d99d3a652d834bbeb2ab51009686470173c2bbcc37171e62c48b28019c4f",
