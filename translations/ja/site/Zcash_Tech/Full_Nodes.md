@@ -1,147 +1,87 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Full_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="ページを編集"/>
 </a>
 
 # フルノード（Full Nodes）
 
-## 要約（TL;DR）
+フルノードはZcashブロックチェーンの完全なコピーを保持し、新しいブロックとトランザクションがコンセンサスルールに従っているかをすべて確認します。自分でフルノードを運用すれば、他人のサーバーを信頼するのではなく、自分でチェーンを検証できます。
 
-- フルノードは、Zcashのブロックチェーン（blockchain）の完全なコピーを保持し、すべての新しいブロック（block）とトランザクション（transaction）をコンセンサス（consensus）ルールに照らして検証します。
-- Zebra（`zebrad`）は、現在インストールすべきノード（node）です。Zakuraは、Zebraからフォークされた2番目の実装です。
-- zcashdは廃止されました。サポート終了時の停止は2026年7月18日、ブロック高3417100で実行され、これらのノードはもう起動しません。
-- ノードとウォレット（wallet）は現在別個のプログラムです。[Zallet](https://github.com/zcash/zallet)はノードに対して動作し、鍵を保持します。
-- 自身のノードを実行すると、独立して検証でき、他者のサーバーを信頼する必要がなくなります。
+## 概要
 
-## 基本的な説明
+<FaqGlance items='[{"label":"Zebra · 推奨","text":"Zcash Foundation（Rustで記述）。独立した実装です。ウォレットは別のプログラムです（Zallet）。","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · 代替","text":"Project Tachyonとともに開発されたValar Groupです。Zebraのコンセンサス互換フォークで、ウォレットは別のプログラムです。","href":"/zcash-tech/zakura-node"},{"label":"zcashd · 廃止済み","text":"Electric Coin Company。ウォレットを内蔵したオリジナルの実装です。2026年7月18日に停止しました。","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
 
-フルノードは、暗号資産のブロックチェーンの完全なコピーを実行するソフトウェアであり、プロトコルの機能にアクセスできます。
+> **どれを使うべきか：** 今すぐZebra（`zebrad`）をインストールしてください。zcashdは利用できません。サポート終了による停止は2026年7月18日、ブロック高3417100で発生し、これらのノードは起動しなくなりました。ノードとウォレットは別々のプログラムになり、Zalletはノードに接続して鍵を管理します。
 
-ジェネシス以降に発生したすべてのトランザクションの完全な記録を保持しているため、ブロックチェーンに追加される新しいトランザクションとブロックの有効性を検証できます。
+## 同期と要件
 
-## ノード実装
+| | Zebra | Zakura |
+|---|---|---|
+| **最新リリース** | 7.0.0（2026年10月30日） | 1.8.3（2026年11月5日） |
+| **初回同期** | ジェネシスから、Zakura自身の比較によると約20時間 | Zakuraによると約5倍高速 |
+| **すばやく開始** | なし | チェーンのスナップショット：アーカイブは約37分、プルーニング済みは2分未満 |
+| **ディスク容量（メインネット）** | 約300 GBで、増加中 | プルーニング済みスナップショットで約11 GB |
+| **ハードウェア** | 4コア、16 GB RAMを推奨（最小2コア、4 GB） | [ダウンロードガイド](https://zakura.com/download/)を参照してください |
+| **ポート** | メインネットは8233、テストネットは18233 | 同じプロトコルポート |
+| **詳細** | [Zebraフルノード](/zcash-tech/zebra-full-node) | [Zakuraノード](/zcash-tech/zakura-node) |
+
+Zakuraの同期速度とスナップショットの所要時間は、独立したテスト結果ではなく、プロジェクト自身が公表している数値です。
+
+> **NU7へのアップグレード：** NU7は2026年11月6日、ブロック高3,543,405でメインネット上で有効化され、Zebra 7.0.0はこれをサポートしています。メインネットのノードがコンセンサスチェーンを追跡するには、NU7をサポートするバージョンを実行する必要があります。Zebra 7は初回起動時にデータベースをフォーマットv28からv29に移行します。再同期は不要ですが、Zebra 6.xはv29を読み込めないため、ダウングレードすると全体を再同期する必要があります。アップグレード前に`state/v28`ディレクトリをバックアップしてください。現在のバージョンは[Zebraリリース](https://github.com/ZcashFoundation/zebra/releases)で確認してください。
+
+## フルノードの役割
+
+フルノードはブロックチェーンの完全なコピーを実行し、プロトコルの機能を利用できるようにします。ジェネシス以降のすべてのトランザクションの完全な記録を保持するため、新しいトランザクションやブロックが追加される際に、その有効性を検証できます。
+
+## 実装
 
 ### Zebra
 
-Zebraは、Zcashプロトコルの独立した本番対応フルノード実装であり、Zcash Foundationによって作成され、Rustで記述されています。zcashdは廃止されているため、Zebra（`zebrad`）が新規デプロイメントに推奨されるフルノードです。
+ZebraはZcash Foundationが開発した、独立した本番環境対応のフルノードで、Rustで記述されています。ブロックとトランザクションを検証し、ピアツーピアネットワークに参加し、アプリケーション向けにRPCインターフェースを提供します。
 
-Zebraはブロックとトランザクションを検証し、ピアツーピアネットワークに参加し、アプリケーション向けのRPCインターフェースを公開します。ウォレットは現在別個のコンポーネントです。[Zallet](https://github.com/zcash/zallet)はZebraノードに対して動作し、鍵と残高を処理します。これは、ノードとウォレットを単一のプロセスにまとめていたzcashdに代わるものです。
+ウォレットは別のコンポーネントです。[Zallet](https://github.com/zcash/zallet)はZebraノードに接続し、鍵と残高を管理します。これは、ノードとウォレットを1つのプロセスにまとめていたzcashdに代わるものです。
 
-シールドされた（shielded）ライトウォレットにサービスを提供するため、ノードは、既存の[lightwalletd](https://github.com/zcash/lightwalletd)または新しい[Zaino](https://zechub.wiki/zcash-tech/zaino)のいずれかのインデクサーとともに実行されます。
+シールドされたライトウォレットにサービスを提供するには、ノードをインデクサーと併せて実行します。実績のある[lightwalletd](https://github.com/zcash/lightwalletd)、または新しい[Zaino](/zcash-tech/zaino)を利用できます。
 
-セットアップ手順については必ずZebraのブックを読み、サポートについてはR&D Discordサーバーに参加してください。
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[Zebraのブック](https://zebra.zfnd.org)
-
-インストール手順、設定、ハードウェア要件については、[Zebra フルノード](/zcash-tech/zebra-full-node)を参照してください。
+- [GitHub](https://github.com/ZcashFoundation/zebra/)
+- セットアップ手順については、[Zebraブック](https://zebra.zfnd.org)を参照してください
+- [Zebraフルノード](/zcash-tech/zebra-full-node)：インストール手順、設定、ハードウェア要件
 
 ### Zakura
 
-Zakuraは、Zebraからフォークされ、Valar GroupとProject Tachyonによって開発された、コンセンサス互換の2番目のフルノードです。同じプロトコルルールに従い、より高速な同期、ブロックプルーニング、zcashd RPC互換レイヤーを追加しています。[Zakura ノード](/zcash-tech/zakura-node)を参照してください。
+Zakuraは、Zebraからフォークされ、Valar GroupとProject Tachyonが開発している、2つ目のコンセンサス互換フルノードです。同じプロトコルルールに従い、より高速な同期、ブロックのプルーニング、zcashdRPC互換レイヤーを追加しています。[Zakuraノード](/zcash-tech/zakura-node)を参照してください。
 
-### zcashd（廃止）
+### zcashd（廃止済み）
 
-> **注記：** zcashdは廃止されました。Electric Coin Company [は](https://z.cash/support/zcashd-deprecation/)廃止を発表し、サポート終了時の自動停止は2026年7月18日、ブロック高3417100で実行されました。変更されていないすべてのzcashd 6.20.0ノードはその高で停止し、再起動を拒否します。また、このソフトウェアはNU6.3をサポートしていません。Zebraを使用してください。zcashd `wallet.dat`を保有している場合は、[移行ガイド：zcashdからzebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet)に従ってください。
+> **zcashdは廃止されました。** Electric Coin Company [は廃止を発表しました](https://z.cash/support/zcashd-deprecation/)。サポート終了による自動停止は2026年7月18日、ブロック高3417100で発生しました。変更を加えていないzcashd 6.20.0のノードはすべてそのブロック高でシャットダウンし、再起動を拒否します。また、このソフトウェアはNU6.3をサポートしていません。Zebraを使用してください。zcashd `wallet.dat`をお持ちの場合は、[移行ガイド：zcashdからzebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)に従ってください。
 
-zcashdは、Zcash向けの元のフルノード実装であり、Electric Coin Companyによって開発・保守されていました。以下のビルド手順は、参照用およびzcashdから移行する運用者向けに残されています。
+zcashdはZcashのオリジナルのフルノードで、Electric Coin Companyが開発・保守し、RPCインターフェースを通じてアプリケーションに機能を提供していました。[lightwalletd](https://github.com/zcash/lightwalletd)は、開発者がノードに直接接続せずにモバイル向けのシールドされたライトウォレットを提供できるよう、フルノード上に構築されたアプリケーションの一例です。参考資料：[zcashdブック](https://zcash.github.io/zcash/)。
 
-zcashdは、RPCインターフェースを通じて一連のAPIを公開します。これらのAPIは、外部アプリケーションがノードと対話できる機能を提供します。
+## 自分でノードを運用する理由
 
-[lightwalletd](https://github.com/zcash/lightwalletd)は、Corrected from 開発者 per reviewer request.がzcashdと直接やり取りすることなく、モバイル向けのシールドされたライトウォレットを構築・保守できるよう、フルノードを使用するアプリケーションの例です。
-
-[サポートされているRPCコマンドの完全なリスト](https://zcash.github.io/rpc/)
-
-[zcashdのブック](https://zcash.github.io/zcash/)
-
-#### ノードを起動する（Linux）
-
-- 依存関係をインストールする
-
-      sudo apt update
-
-      sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- 最新リリースをクローンし、チェックアウト、セットアップ、ビルドします。
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- ブロックチェーンを同期する（数時間かかる場合があります）
-
-    ノードを起動するには、次を実行します。
-
-      ./src/zcashd
-
-- 秘密鍵は~/.zcash/wallet.datに保存されます
-
-[Raspberry Pi上のzcashdガイド](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## 実用上の意味
-
-### ネットワーク
-
-フルノードを実行することで、分散型（decentralized）を支援し、zcashネットワークの強化に貢献します。
-
-これは敵対的な支配を防ぎ、ある種の障害に対するネットワークの耐障害性を維持するのに役立ちます。
-
-DNSシーダーは、組み込みサーバーを通じて他の信頼できるノードのリストを公開します。これにより、トランザクションはネットワーク全体に伝播できます。Zcash Foundationのシーダーは[Zeeder](https://github.com/ZcashFoundation/zeeder)を実行しています。これはRustで書かれたDNSシーダーで、CoreDNSベースのdnsseederに取って代わりました。そのイメージは`zfnd/zeeder`として公開されています。以前の`zfnd/dnsseeder`という名前は廃止される予定です。
-
-### ネットワーク統計
-
-以下は、Zcashネットワークデータへのアクセスを提供するプラットフォームの例です。
-
-[Zcash ブロックエクスプローラー](https://mainnet.zcashexplorer.app)
-
-[Coin Metrics ネットワークデータ](https://docs.coinmetrics.io/network-data/network-data-overview) — メトリクスのドキュメントと、現在のアセットカバレッジへのリンクです。
-
-テストの実行、新しい改善案の提案、メトリクスの提供によっても、ネットワークの開発に貢献できます。
-
-### マイニング（Mining）
-
-マイナー（miner）は、getblocktemplateやgetmininginfoなど、マイニングに関連するすべてのRPCにアクセスするためにフルノードを必要とします。
-
-zcashdは、シールドされたコインベースへのマイニングも可能にします。マイナーとマイニングプールは、デフォルトでzアドレスにシールドされたZECを蓄積するため、直接マイニングする選択肢があります。
-
-[マイニングガイド](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html)を読むか、[Zcash マイナー](https://forum.zcashcommunity.com/c/mining/13)のコミュニティフォーラムページに参加してください。
-
-### プライバシー（Privacy）
-
-フルノードを実行すると、Zcashネットワーク上のすべてのトランザクションとブロックを独立して検証できます。
-
-フルノードを実行することで、トランザクションを代わりに検証するために第三者サービスを利用することに伴うプライバシーリスクの一部を回避できます。
-
-自身のノードを使用すると、[Tor](https://zcash.github.io/zcash/user/tor.html)経由でネットワークに接続することもできます。
-これには、他のユーザーがあなたのノードの.onionアドレスへプライベートに接続できるという追加の利点があります。
+- **ネットワークの健全性。** すべてのノードは分散化を支え、敵対的な支配を防ぎ、一部の妨害に対するネットワークの耐性を保つのに役立ちます。DNSシーダーは信頼できるノードの一覧を公開し、トランザクションの伝播を可能にします。
+- **独立した検証。** すべてのトランザクションとブロックを自分で確認できるため、第三者のサービスに検証を任せることで生じるプライバシー上のリスクを一部回避できます。
+- **プライベートな接続。** 自分のノードは[Tor](https://zcash.github.io/zcash/user/tor.html)経由でネットワークに接続でき、他のユーザーは.onionアドレスを通じてプライベートにノードへ接続できます。
+- **マイニング。** マイナーは`getblocktemplate`や`getmininginfo`などのマイニング用RPCを利用するためにフルノードが必要です。[マイニングガイド](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html)、またはコミュニティフォーラムの[Zcashマイナー](https://forum.zcashcommunity.com/c/mining/13)のページを参照してください。
+- **ネットワークデータ。** プラットフォームの例：[Zcashブロックエクスプローラー](https://mainnet.zcashexplorer.app)および[Coin Metrics](https://docs.coinmetrics.io/info/assets/zec)。テストの実行、改善の提案、メトリクスの提供によって協力することもできます。
 
 ## よくある間違い
 
-- 上記の手順でzcashdをビルドし、動作するノードを期待すること。これらのバイナリは廃止高で停止します。
-- ノードを実行しているため、モバイルウォレットが現在それを使用していると考えること。ライトウォレットは、自身のサーバーを指定するまで、設定されているサーバーと通信を続けます。[ライトウォレットノード](/zcash-tech/lightwallet-nodes)を参照してください。
-- `zebrad`のみを実行し、ライトウォレットが接続することを期待すること。ノードには、lightwalletdまたは[Zaino](/zcash-tech/zaino)のいずれかのインデクサーが隣接して必要です。
-- ノード上でウォレットRPCを探すこと。鍵と残高はZalletに移動しました。
+- zcashdをビルドまたはインストールして、動作するノードを期待すること。zcashdは廃止のブロック高で停止しており、再起動しません。
+- ノードを実行しただけで、モバイルウォレットがそのノードを使うと思い込むこと。ライトウォレットは接続先を自分のノードに変更するまで、設定されたサーバーとの通信を続けます。[ライトウォレットノード](/zcash-tech/lightwallet-nodes)を参照してください。
+- `zebrad`だけを実行して、ライトウォレットが接続できると思い込むこと。ノードの隣でインデクサーを実行する必要があります。lightwalletd、または[Zaino](/zcash-tech/zaino)を利用してください。
+- ノードにウォレット用RPCがあると思い込むこと。鍵と残高はZalletに移りました。
 
 ## 関連ページ
 
-- [Zebra フルノード](/zcash-tech/zebra-full-node) - 推奨ノードのインストール、設定、実行
-- [Zakura ノード](/zcash-tech/zakura-node) - Zebraからフォークされた2番目のノード実装
-- [ライトウォレットノード](/zcash-tech/lightwallet-nodes) - ライトウォレットが照会するサーバー
+- [Zebraフルノード](/zcash-tech/zebra-full-node) - 推奨ノードのインストール、設定、実行
+- [Zakuraノード](/zcash-tech/zakura-node) - Zebraからフォークされた2つ目のノード実装
+- [ライトウォレットノード](/zcash-tech/lightwallet-nodes) - ライトウォレットが問い合わせるサーバー
 - [Zaino](/zcash-tech/zaino) - ライトウォレットにサービスを提供するRustインデクサー
 - [Zinder](/zcash-tech/zinder) - Zcash FoundationのZebraおよびZakura向けアルファ版インデクサー
-- [NixOS上でのZcashサービスの実行](/guides/zcash-nixos) - zcash.nixでZebra、Zakura、およびインデクサーをサンドボックス化されたNixOSサービスとして実行
-- [Zcash ウォレット同期](/zcash-tech/zcash-wallet-syncing) - 同期がこのように機能する理由
+- [NixOSでZcashサービスを実行する](/guides/zcash-nixos) - zcash.nixを使い、Zebra、Zakura、インデクサーをサンドボックス化されたNixOSサービスとして実行します
+- [Zcashウォレットの同期](/zcash-tech/zcash-wallet-syncing) - 同期がこのように動作する理由
 
 ## さらに学ぶ
 
-[サポートドキュメント](https://zcash.readthedocs.io/en/latest/)をお読みください。
-
-[Discord サーバー](https://discord.gg/zcash)に参加するか、[X](https://X.com/ZecHub)でお問い合わせください。
+- [サポートドキュメント](https://zcash.readthedocs.io/en/latest/)
+- [Discordサーバー](https://discord.gg/zcash)、または[X](https://X.com/ZecHub)でお問い合わせください

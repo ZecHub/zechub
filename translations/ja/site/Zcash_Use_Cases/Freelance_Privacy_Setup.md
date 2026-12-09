@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> Zcashを使ったフリーランサー向けプライバシー（Privacy）設定
+# Zcashを使ったフリーランサー向けプライバシー（Privacy）設定
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  初心者向け - 6分
-</span>
+<span>初級 - 6分</span>
 
-## 要約
+収入、クライアントの一覧、支払い履歴を公開せずにZECで報酬を受け取りましょう。公開型（transparent）ブロックチェーンでは、あなたのアドレス（address）を知った人なら誰でも、その3つすべてを見ることができます。シールドされた（shielded）支払い（payment）なら、詳細を見られるのはあなたと支払う人だけです。
 
-- シールドされた（shielded）アドレス（addresses）で支払い（payments）を受け取る
-- クライアントごとにアイデンティティを分ける（必要な場合）
-- 内部管理にメモ（memos）を使用する
-- 収入を非公開に保つ
+このガイドは、暗号資産で報酬を受け取り、財務情報をプライベートに保ちたいフリーランサー、請負業者、リモートワーカーを対象としています。
 
+## 暗号資産で請求するときにプライバシーが重要な理由
 
-<br/>
+公開アドレスは、誰でも見られる台帳のようなものです。クライアント、競合他社、見知らぬ人が、あなたの収入や、どのクライアントが支払っているか、支払いの頻度を確認できます。そのため、料金交渉で不利になり、仕事上の活動がウォレット（wallet）の履歴と結び付いてしまいます。
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 対象者
+シールドされたZcash paymentsでは、送信者、受信者、金額が隠されるため、各クライアントに見えるのは自分が行った支払いだけです。
 
-- フリーランサーおよび請負業者
-- 暗号資産で報酬を受け取るリモートワーカー
-- プライバシーを重視する専門職の方
+## 必要なもの
 
-<br/>
+- シールドされたZcashとメモ（memo）に対応したウォレット。[ウォレット一覧](/wallets)をご覧ください。
+- シールドされたアドレスと統合アドレス（unified address）の基本的な知識。[アドレスのガイド](/using-zcash/unified-addresses)で解説しています。
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 問題点
+## 報酬を受け取る方法
 
-公開型（transparent）の暗号資産を使用するフリーランサーは、以下を公開してしまいます。
-- 収入
-- クライアント
-- 財務履歴
+### ステップ1：シールドされた受取用アドレスを作成する
 
-その結果、以下につながる可能性があります。
-- 交渉力の低下
-- プライバシー上のリスク
-- 望まない可視化
-  
+シールドされた受取先を含む統合アドレスを生成します。ウォレットで同じアカウントから複数のアドレスを作成できる場合は、クライアントごとに1つずつ作成します。
 
-<br/>
+### ステップ2：プライベートに共有する
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Zcashを使う理由
+請求書またはダイレクトメッセージで、クライアントにアドレスを送ります。ポートフォリオ、ソーシャルプロフィール、公開チャットには載せないでください。載せると、あなたの名前と結び付いてしまいます。
 
-Zcashを使うと、以下が可能になります。
-- 非公開で支払いを受け取る
-- 収益を隠す
-- クライアントとの関係を保護する
+### ステップ3：金額について合意する
 
-<br/>
+ZECは価格が変動するため、請求書を発行する前に金額を確定します。通常使用している通貨で価格に合意し、請求書に請求日現在の換算後のZEC額を記載して、使用した換算レートも明記します。
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 必要なもの
+### ステップ4：メモで支払いを管理する
 
-- メモ対応のZcashウォレット（wallet）
-- シールドされたアドレスに関する基本的な理解
+クライアントに、メモに請求書番号を記入するよう依頼します。メモは暗号化（encryption）されているため、読めるのはあなたとクライアントだけです。メモの記入は送信者にとって任意なので、クライアントのアドレスと金額でも支払いを照合してください。
 
+### ステップ5：クライアントごとに分ける
 
-<br/>
+クライアントごとに異なるアドレスを使います。一部のクライアント同士の関連を知られたくない場合は、それぞれに別のウォレットを用意します。こうすることで、クライアント同士がお互いの存在を知らずに済み、記録も整理しやすくなります。
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 手順ガイド
+### ステップ6：記録を保管する
 
-### ステップ1: 支払いアドレスを作成する
+受け取った支払いは通常、収入として扱われ、お住まいの国で税金が課される場合があります。各支払いの日付、ZECの金額、その時点での価値を記録してください。ビューイングキー（viewing key）を使うと、会計士に受け取り分の読み取り専用アクセスを付与できます。資金を使うことはできません。設定方法については、[シールドされたZECの記録を保管する](/zcash-use-cases/keeping-records-with-shielded-zec)をご覧ください。
 
-シールドされた（z）アドレスを生成します。
+## よくある間違いとその回避方法
 
-任意で以下を行えます。
-- クライアントごとに異なるアドレスを使用する
+- **公開型アドレスで受け取る。** 金額と履歴が公開されます。
+- **すべてのクライアントに同じアドレスを使う。** クライアント同士が関連付けられ、支払いの区別も難しくなります。
+- **自分の名前と一緒にアドレスを公開する。** 誰でもあなたとアドレスを結び付けられるようになります。
+- **請求書の参照情報を省略する。** 参照情報がないと、受け取った支払いを納品した仕事と照合するのが難しくなります。
+- **記録を忘れる。** プライベートであることは、記録を取らなくてよいという意味ではありません。帳簿をきちんと整えておく必要があります。
 
-
-### ステップ2: クライアントとアドレスを共有する
-
-zアドレスをクライアントに直接送信します。
-
-避けるべきこと:
-- 必要がなければ、公開投稿しない
-
-### ステップ3: 追跡にメモを使用する
-
-支払いを受け取る際は、以下を行います。
-- クライアントにメモ（例: 請求書ID）を含めるよう依頼する
-
-これにより、以下が可能になります。
-- データを公開することなく支払いを追跡する
-
-
-### ステップ4: アイデンティティを分離して維持する
-
-必要に応じて、以下を行います。
-- クライアントごとに別のウォレットまたはアドレスを使用する
-- アイデンティティ同士を関連付けない
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 避けるべきよくある間違い
-
-- 支払いに公開型アドレスを使用する  
-- すべてのクライアントで同じアドレスを再利用する  
-- ウォレットをアイデンティティに公開して関連付ける  
-- 支払いを追跡しない（混乱につながる）
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 結果
-
-以下が可能になります。
-- 非公開で支払いを受け取る
-- 収入データを保護する
-- 専門家としての柔軟性を維持する
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 関連情報
+## 関連項目
 
 - [ウォレット](/wallets)
+- [シールドされたZECの記録を保管する](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [あなたのZcash paymentを見られるのは誰ですか](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## 進捗
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 進捗
+**ステップ3/8**
 
-**6ステップ中のステップ3**
-
-これで、収入を非公開で受け取る方法を理解できました。
-
-<br/>
+これで、収入をプライベートに受け取る方法がわかりました。
 
 ## 次のステップ
 
 - [加盟店として支払いを受け付ける](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>

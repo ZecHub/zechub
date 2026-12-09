@@ -1,66 +1,61 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Namada_Protocol.md)
 
-# Namada Protocol
+# Namadaプロトコル
 
-![Namada Logo](/content-images/logo-2067e2533d.webp)
+Namadaは、インターチェーンに対応し、資産の種類を問わないプライバシーを実現するために構築された、プルーフ・オブ・ステーク（proof-of-stake）方式のレイヤー1ブロックチェーン（blockchain）です。Namadaに到達した資産は、代替可能かどうかを問わず、ZcashのSapling設計を強化したバージョンを採用する、共有のシールドされたプール（shielded pool）を通じて移動できます。
 
-
-## Namadaとは？
+> **ステータス。** Namadaのメインネットは2024年12月にローンチしました。以下で説明するZcashとの提携は、2023年の提案として始まりました。ZEC–NAMのシールドされたエアドロップは、2025年と2026年にZcashコミュニティフォーラムで交わされたスレッドでも、まだ仕様策定中でした。また、Zcash–Namadaブリッジが稼働中であることは確認されていません。どちらかをあてにする前に、[フォーラム](https://forum.zcashcommunity.com)と[namada.net](https://namada.net/blog)を確認してください。
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Wg_WtPdBig0"
-    title="Zcashの解説：Namada-Zcash戦略的提携"
+    title="Zcash Explained: Namada-Zcash Strategic Alliance"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-Namada Protocolは、チェーン間で資産に依存しないプライバシーを提供するために設計された、プルーフ・オブ・ステークのコンセンサスに基づくレイヤー1プラットフォームです。Inter-Blockchain Communication（IBC）プロトコルを通じて、Namadaは高速ファイナリティを備えたチェーンとシームレスに統合され、円滑な相互運用性を実現します。さらに、NamadaはEthereumとのトラストレスな双方向ブリッジを構築し、2つのネットワーク間における安全で信頼性の高い通信を促進します。
+## プライバシーの仕組み
 
-Namadaは、Multi-Asset Shielded Pool（MASP）回路の強化版を実装することで、プライバシーを優先しています。このアップグレード版により、代替可能トークンと非代替可能トークンの両方を含むあらゆる種類の資産が、Zcashとまったく同じ共有シールドされたセットを利用できます。その結果、Namada上で対応資産を転送する行為は、高水準のプライバシーによって識別が困難となり、特徴的なものになります。また、Multi Asset Shielded Pool回路の最新アップデートでは、シールドされたセット報酬が可能になりました。これは、公共財としてのプライバシーを促進するためにリソースを配分する画期的な機能またはインセンティブです。
-
-## Ethereumブリッジ + IBC互換
-
-EthereumブリッジをNamadaへ統合することで、別個のプロトコルは不要となり、Namadaエコシステムの不可欠な一部となります。Namada内のバリデーターは、中核となるNamadaプロトコルとともにブリッジを運用する責任を担います。これらのバリデーターは、資産をNamadaへ転送する際のリレイヤーとしても機能するため、追加のアクターの関与は不要です。一方、資産をEthereumへ転送する場合には、外部の関係者（リレイヤーと呼ばれます）が関与しますが、ブリッジの検証や保護に関する責任は負いません。
-
-![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
-
-Namada Protocolは、Inter-Blockchain Communication（IBC）プロトコルをサポートするあらゆる高速ファイナリティ・チェーンにシームレスに接続することもできます。Ethereumとの相互運用に関しては、Namadaはトラストレスに動作する専用かつ安全なEthereumブリッジを実装しています。このブリッジは、すべてのブリッジ接続にフロー制御を適用し、不正なEthereum転送をスラッシングの罰則につながり得る重大な違反として扱うことで、安全性を優先するよう慎重に設計されています。
-
-## シールドされたセット報酬
-
-最新の[Namada Protocol](https://namada.net/blog/what-is-namada)アップデートでは、シールドされた資産を保有するユーザーは、共有シールドされたセットに積極的に参加するようインセンティブを与えられます。これは、革新的なConvert Circuitを含むようになった更新済みのMASP回路の統合によって可能になります。この新機能を活用し、Namadaはシールドされた資産を保有することで、共有シールドされたセットへ貢献するようユーザーを促します。
-
-Namadaでは、シールドされたセットは非排他的かつ非競合的な公共財と見なされています。これは、より多くの人々がシールドされた転送を利用するほど、各参加者に対するプライバシー保証の水準が向上することを意味します。このプロトコルは、すべてのユーザーのプライバシーを強化するうえで、集団的な採用と参加が重要であることを認識しています。したがって、シールドされた資産を保有し、共有シールドされたセットに貢献するようユーザーにインセンティブを与えることで、Namadaはより強力で堅牢なプライバシー・エコシステムを育成します。
-
-## シールドされた資産のトランザクション
-
-MASP（[Multi-Asset Shielded Pool](https://docs.namada.net/users/shielded-accounts)）は、ZcashのSapling回路を拡張し、ネイティブ資産および非ネイティブ資産のシールドされた転送をサポートします。プール（Pool）を共有しているからといって、プライバシー（Privacy）が資産の利用状況から独立しているわけではありません。Namadaのドキュメントによると、同じ種類の資産は匿名性セットを共有しますが、公開されたシールドおよびアンシールドのパターンから、資産の出所が明らかになる可能性があります。
+Namadaは、Zcash Sapling回路を強化した、**マルチアセット・シールド・プール（Multi-Asset Shielded Pool、MASP）**を採用しています。ETHブリッジ経由のNFT、ATOM、NAMを含む、サポートされているすべての資産が同じシールドされたセットを共有するため、シールドされた送金は、どの資産を移動させる場合も同じように見えます。
 
 ![Shielded Assets Transaction Diagram](/content-images/image-1-512c639d56.webp)
 
-たとえば、1つのアカウントだけがBTCをシールドし、後で同じアカウントに引き出した場合、資金がMASP内でプライベートに移動していたとしても、それらの公開された入口と出口は結び付けられてしまう可能性があります。より多くのアカウントがBTCをシールドしていれば、後の引き出しはそれらのアカウントのいずれに属していてもおかしくありません。重要なのは関連する参加状況とトランザクションのパターンであり、共有プール（Pool）の規模だけでは、すべての資産に同一のプライバシー（Privacy）が保証されるわけではありません。
+- **共有のセット。** プライバシーは資産ごとに分断されません。取引量の少ないトークンも、活発に利用されているトークンと同じ保護を受けられます。また、利用者が増えるほど、全員にとってセットの保護が強化されます。
+- **すべてのトークンにzk-SNARKs。** Namadaは、ネイティブか非ネイティブか、代替可能か非代替可能かを問わず、トークンをzk-SNARKsでプライベートに送金します。ZcashがZECに対して実現しているのと同様です。
+- **シールドされたセットへの報酬。** 更新されたMASP回路には、シールドされた資産を保有する人に報酬を与えるコンバート回路（Convert Circuit）が含まれています。Namadaは、シールドされたセットを、排他的ではなく、他者の利用によって価値が損なわれない公共財として扱い、プライバシーそのものに報酬を支払います。
 
-## 低い手数料と高速トランザクション
+詳しくは、Namadaによる[プロトコルの紹介](https://namada.net/blog/what-is-namada)をご覧ください。
 
-Namadaは、高速なトランザクション速度とファイナリティを実現するために、高速なプルーフ生成と現代的なビザンチン障害耐性（BFT）コンセンサスという2つの重要な要素を組み合わせています。これら2つの機能により、Namadaは、高いスループット能力で知られる著名な支払いネットワークであるVisaに匹敵するトランザクション処理速度を達成できます。高速プルーフ生成とは、ブロックチェーン上のトランザクションの正確性と完全性を検証する暗号学的プルーフを効率的に生成することを指します。高度な技術と最適化を採用することで、Namada Protocolはこれらのプルーフの生成に必要な計算オーバーヘッドを最小限に抑え、迅速なトランザクション検証と確認を実現します。
+## 他のチェーンとの接続
 
-さらに、Namadaは、ネットワーク全体でトランザクションの完全性と合意を保証する現代的なBFTコンセンサス・アルゴリズムを利用します。これらのコンセンサス機構により、Namadaはトランザクションの順序と有効性についてコンセンサスに達し、ファイナリティの強力な保証を提供できます。ファイナリティにより、トランザクションは取り消せないものと見なされ、二重支払いやトランザクションのロールバックのリスクが低減します。Namadaは、スケーラビリティ・ソリューションで知られる別のプロトコルであるAnomaと類似のアプローチを採用しています。Namadaはフラクタル・インスタンスを採用しており、メイン・ブロックチェーン内にネストされたチェーンを作成できます。このフラクタル構造は、負荷を複数のインスタンスに分散することで水平スケーリングを可能にし、ネットワーク全体の容量とパフォーマンスを向上させます。
+- **IBC。** Namadaは、インターブロックチェーン通信プロトコルに対応する、ファイナリティの速いあらゆるチェーンに接続します。
+- **イーサリアムブリッジ。** トラストレスな双方向ブリッジは、独立したシステムではなく、プロトコル自体の一部です。Namadaのバリデーターはコアソフトウェアとともにブリッジを実行し、Namadaへの送金を中継します。イーサリアムへの送金には外部のリレイヤーが使われますが、リレイヤーはブリッジの検証やセキュリティ確保に責任を負いません。
+- **安全性。** ブリッジはすべての接続にフロー制御を適用します。また、不正なイーサリアム送金は違反として扱われ、スラッシングにつながる可能性があります。
 
-## NamadaとZcashの戦略的提携
+![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
 
-[Namada Protocol Blog](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash)で確認できる最近の発表によると、Namada Protocolのチームは、NamadaとZcashの資産、チェーン、コミュニティ間における戦略的提携の提案およびコメント募集（RFC）を発表できることを喜ばしく思っています。
+## 速度と手数料
+
+Namadaは、高速なプルーフ生成と最新のビザンチン・フォールト・トレラント（BFT）コンセンサス（consensus）を組み合わせています。低コストのプルーフによりシールドされた送金を素早く検証でき、BFTコンセンサスによってファイナリティが得られます。トランザクション（transaction）が確定すると取り消せないため、二重支払いやロールバックのリスクがなくなります。プロジェクトによると、これにより手数料（fee）が低く、確認も速くなります。
+
+## NamadaとZcash
+
+戦略的提携に関する[RFC](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash)で、Namadaのチームは、2つの資産、チェーン、コミュニティの間で、次の3つを提案しました。
+
+1. **助成金プール**：ZcashとNamadaの両方に役立つプロジェクトに資金を提供します。
+2. **NAMのエアドロップ**：ZEC保有者に配布します。
+3. **トラストを最小限に抑えたブリッジ**：ZcashとNamadaを接続します。これにより、ZEC保有者（ゾルダー）はNamada上でZECを利用し、さらにこのブリッジを通じて、より広範なCosmosおよびイーサリアムのエコシステムにアクセスできます。
 
 ![Namada-Zcash Strategic Alliance Diagram](/content-images/image-2-68804c60f3.webp)
 
-提案された提携は、3つの主要な要素で構成されています。まず、ZcashとNamadaの両方に利益をもたらすプロジェクトに資金を提供するため、助成金プールが創設されます。次に、NAMトークンのエアドロップがZEC保有者に割り当てられます。最後に、ZcashとNamadaを接続するトラスト最小化ブリッジを構築する計画があります。実装されると、このブリッジにより、Zoldersと呼ばれるZEC保有者は、Namada上で自身のZECを利用できるようになります。さらに、ZoldersはNamadaを通じて、より広範なCosmosおよびEthereumエコシステムへアクセスする機会を得ます。戦略的提携については、[Zcash Community Forum](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372)で詳しく確認できます。
+議論は[Zcashコミュニティフォーラム](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372)で続いています。
 
-## 参考リンク
+## リンク
 
-- [Namada Protocol公式動画](https://www.youtube.com/watch?v=Wg_WtPdBig0)
-- [Namada Protocol公式ウェブサイト](https://namada.net/)
+- [Namadaウェブサイト](https://namada.net/)
 - [Namadaブログ](https://namada.net/blog)
 - [Namadaドキュメント](https://docs.namada.net/)
+- [公式動画：Namada–Zcash戦略的提携](https://www.youtube.com/watch?v=Wg_WtPdBig0)
