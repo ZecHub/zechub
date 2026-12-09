@@ -123,6 +123,7 @@
   "Zcash_Tech/Detecting_Shielded_Payments.md": "शील्डेड भुगतानों का पता लगाना: स्कैनिंग की लागत",
   "Zcash_Tech/Equihash.md": "Equihash",
   "Zcash_Tech/FROST.md": "FROST",
+  "Zcash_Tech/FROST_Escrow.md": "FROST 2 में से 3 एस्क्रो",
   "Zcash_Tech/FROST_Threshold_Custody.md": "FROST और शील्डेड ZEC के लिए थ्रेशोल्ड कस्टडी (Threshold Custody)",
   "Zcash_Tech/Full_Nodes.md": "फुल नोड (Full Nodes)",
   "Zcash_Tech/Halo.md": "Halo",

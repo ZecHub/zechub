@@ -124,6 +124,7 @@
   "Zcash_Tech/Detecting_Shielded_Payments.md": "シールドされた支払いの検出：スキャンにかかるコスト",
   "Zcash_Tech/Equihash.md": "Equihash",
   "Zcash_Tech/FROST.md": "FROST",
+  "Zcash_Tech/FROST_Escrow.md": "FROST 2-of-3 エスクロー",
   "Zcash_Tech/FROST_Threshold_Custody.md": "FROSTとシールドされたZECのための閾値カストディ",
   "Zcash_Tech/Full_Nodes.md": "フルノード（Full Nodes）",
   "Zcash_Tech/Halo.md": "Halo",
