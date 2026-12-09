@@ -1,11 +1,10 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Namada_Protocol.md)
 
-# Usoro Namada
+# Namada Usoro
 
-![Namada Logo](/content-images/logo-2067e2533d.webp)
+Namada bụ blockchain (usoro ndekọ dijitalụ kesara) Layer 1 e wuru maka Nzuzo (privacy) n'etiti chain, n’agbanyeghị ụdị akụ. Enwere ike ibufe akụ ọ bụla ruru Namada, ma ọ̀ bụ nke a pụrụ ịkekọrịta n’ụzọ hà nhata ma ọ bụ na ọ bụghị, site n’otu pool (ebe a na-achịkọta akụ) nke e chebere echebe (shielded) nke na-eji ụdị imewe Sapling nke Zcash emelitere.
 
-
-## Gịnị bụ Namada?
+> **Ọnọdụ.** Netwọk bụ isi (mainnet) nke Namada malitere n’ọnwa Disemba 2024. Njikọ aka ya na Zcash a kọwara n’okpuru malitere dị ka atụmatụ e mere na 2023. A ka na-akọwapụta nkesa token n’efu (airdrop) nke e chebere echebe ZEC–NAM n’ime mkparịta ụka Zcash Community Forum na 2025 na 2026, e kwadokwala na bridge (njikọ n’etiti netwọk) Zcash–Namada amalitela ịrụ ọrụ. Lelee [ọgbakọ](https://forum.zcashcommunity.com) na [namada.net](https://namada.net/blog) tupu ị dabere n’ihe ọ bụla n’ime ha.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -18,49 +17,45 @@
   />
 </div>
 
-Usoro Namada na-arụ ọrụ dịka ikpo okwu Layer 1 nke dabere na consensus proof-of-stake, e mere iji nye Nzuzo [privacy] nke na-adịghị elebara ụdị akụ anya n'etiti chain. Site na protocol Inter-Blockchain Communication (IBC), Namada na-ejikọta nke ọma na chain ndị nwere nkwubi-azụ ngwa ngwa, na-eme ka mmekọrịta dị n'etiti ha dị mfe. Ọzọkwa, Namada na-ewulite bridge ụzọ abụọ a na-atụkwasịghị ntụkwasị obi na Ethereum, nke na-eme ka nkwurịta okwu dị nchebe ma bụrụ nke a pụrụ ịdabere na ya n'etiti netwọk abụọ ahụ.
+## Otu Nzuzo ya si arụ ọrụ
 
-Namada na-ebute Nzuzo ụzọ site n'itinye ụdị circuit Multi-Asset Shielded Pool (MASP) emelitere. Ụdị a kwalitere na-enye ụdị akụ niile, gụnyere token ndị a pụrụ ịgbanwe na ndị a na-apụghị ịgbanwe, ohere iji otu set nke e chebere echebe [shielded] nke ha na Zcash. N'ihi ya, ịnyefe akụ ndị akwadoro na Namada na-adị iche n'ihi na ọ na-esiri ike ịchọpụta ya, n'ihi ọkwa Nzuzo dị elu metụtara ya. Ọzọkwa, mmelite kacha ọhụrụ nke circuit Multi Asset Shielded Pool na-eme ka ụgwọ ọrụ set nke e chebere echebe kwe omume, bụ nke bụ atụmatụ ma ọ bụ mkpali ọhụrụ pụrụ iche nke na-ekesa akụrụngwa iji kwalite Nzuzo dịka ihe ọha na eze bara uru.
-
-## Ethereum Bridge + IBC Kwekọrọ
-
-Ijikọta Ethereum bridge na Namada na-ewepụ mkpa protocol dị iche, ebe ọ na-aghọ akụkụ dị mkpa nke gburugburu obibi Namada. A tụkwasịrị validators nọ n'ime Namada obi ka ha gbaa bridge ahụ yana protocol isi Namada. Validators ndị a na-arụkwa ọrụ dị ka relayers mgbe a na-ebufe akụ na Namada, nke na-eme ka itinye ndị ọzọ ghara ịdị mkpa. N'aka nke ọzọ, mgbe a na-ebufe akụ na Ethereum, ndị ọzọ nọ n'èzí, a maara dịka relayers, na-esonye, n'agbanyeghị na ha enweghị ọrụ ịkwado ma ọ bụ ichekwa bridge ahụ.
-
-![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
-
-Usoro Namada nwekwara ike ijikọ nke ọma na chain ọ bụla nwere nkwubi-azụ ngwa ngwa nke na-akwado protocol Inter-Blockchain Communication (IBC). Mgbe a bịara n'ịmekọrịta na Ethereum, Namada na-etinye Ethereum bridge pụrụ iche ma dị nchebe nke na-arụ ọrụ n'enweghị ntụkwasị obi. E ji nlezianya mepụta bridge a iji bute nchekwa ụzọ site n'ịmanye njikwa usoro maka njikọ bridge niile na site n'ile mbufe Ethereum ọ bụla nwere ntụpọ anya dịka mmejọ dị njọ nke pụrụ ibute ntaramahụhụ slashing.
-
-## Ụgwọ Ọrụ Set Nke E Chebere Echebe
-
-Na mmelite kacha ọhụrụ nke Usoro [Namada](https://namada.net/blog/what-is-namada), a na-enye ndị ọrụ nwere akụ ndị e chebere echebe mkpali ka ha sonye n'ọrụ na set nke e chebere echebe a na-ekekọrịta. Nke a ga-ekwe omume site n'ijikọta circuit MASP emelitere, nke gụnyere ugbu a Convert Circuit ọhụrụ. Site n'iji atụmatụ ọhụrụ a, Namada na-agba ndị ọrụ ume ka ha tinye aka na set nke e chebere echebe a na-ekekọrịta site n'inwe akụ ndị e chebere echebe.
-
-Na Namada, a na-ewere set nke e chebere echebe dịka ihe ọha na eze bara uru nke na-abụghị nke naanị mmadụ nwere ma na-adịghị asọ mpi. Nke a pụtara na ka ọtụtụ mmadụ na-eji mbufe ndị e chebere echebe, ọkwa nkwa Nzuzo na-akawanye mma maka onye ọ bụla sonyere. Protocol ahụ na-amata mkpa nnabata na ntinye aka ọnụ iji kwalite Nzuzo maka ndị ọrụ niile. Ya mere, site n'ịkpali ndị ọrụ ka ha nwee akụ ndị e chebere echebe ma tinye aka na set nke e chebere echebe a na-ekekọrịta, Namada na-akwalite gburugburu obibi Nzuzo siri ike karị ma dịkwa ike.
-
-## Azụmahia Akụ Ndị E Chebere Echebe
-
-MASP ([Multi-Asset Shielded Pool](https://docs.namada.net/users/shielded-accounts)) na-agbatị circuit Sapling nke Zcash ka ọ kwado mbufe ndị e chebere echebe nke akụ sitere n'ime usoro ahụ na akụ ndị si n'èzí. Ịkekọrịta otu pool apụtaghị na Nzuzo anaghị adabere n'otú e si eji akụ. Akwụkwọ nkọwa Namada na-akọwa na akụ ndị nke otu ụdị na-ekekọrịta otu set nke enweghị aha (anonymity set), nakwa na usoro ọha nke ichebe echebe na iwepụ nchebe ka nwere ike ikpughe ebe akụ si bịa.
+Namada na-eji **Multi-Asset Shielded Pool (MASP)**, ụdị sekit Sapling Zcash emelitere. Akụ niile a na-akwado, gụnyere NFT ndị e si ETH-bridge bịa, ATOM na NAM, na-ekerịta otu set e chebere echebe, ya mere mbufe e chebere echebe na-adị ka otu ụdị n’agbanyeghị ihe ọ na-ebufe.
 
 ![Shielded Assets Transaction Diagram](/content-images/image-1-512c639d56.webp)
 
-Dịka ọmụmaatụ, ọ bụrụ na ọ bụ naanị otu akaụntụ na-echebe BTC ma emesịa wepụ ya n'otu akaụntụ ahụ, a ka nwere ike ijikọta ebe ndị ahụ ọha na-ahụ ebe ego si banye na ebe o si pụta, ọ bụrụgodị na ego ahụ gagharịrị na nzuzo n'ime MASP. Mgbe akaụntụ ndị ọzọ na-echebe BTC, mwepụ e mere emesịa nwere ike ịbụ nke otu n'ime akaụntụ ndị ahụ. Ọnụ ọgụgụ ndị na-esonye na usoro Azụmahia metụtara ya dị mkpa; naanị ịdị ukwuu nke pool a na-ekerịta anaghị ekwe nkwa na Nzuzo ga-adị otu ihe ahụ maka akụ ọ bụla.
+- **Otu set a na-ekerịta.** E kewaghị Nzuzo n’etiti akụ dị iche iche. Token (ihe nnọchianya dijitalụ) nke olu azụmahịa ya dị nta na-enweta otu nchebe ahụ nke nke a na-eji nke ukwuu na-enweta, ndị ọrụ ka ukwuu na-emekwa ka set ahụ ka mma maka mmadụ niile.
+- **zk-SNARKs maka token niile.** Namada na-ebufe token ndị sitere n’ime netwọk na ndị si n’èzí, nke a pụrụ ịkekọrịta n’ụzọ hà nhata na ndị a na-apụghị ịkekọrịta otú ahụ, na nzuzo site na zk-SNARKs, dịka Zcash si eme maka ZEC.
+- **Ụgwọ ọrụ maka set e chebere echebe.** Sekit MASP emelitere gụnyere Convert Circuit nke na-enye ndị mmadụ ụgwọ ọrụ maka idebe akụ e chebere echebe. Namada na-ewere set e chebere echebe dị ka akụ ọha mmadụ nke na-abụghị nke naanị otu onye nwe, nke uru ya na-abawanye mgbe ndị ọzọ sonyere, ụgwọ ọrụ ahụ akwụkwa ụgwọ maka Nzuzo dịka otu n’ime uru ya.
 
-## Ugwo Dị Ntakịrị na Azụmahia Ngwa Ngwa
+Gụkwuo n’ime Namada[mmalite gbasara protocol](https://namada.net/blog/what-is-namada) ya.
 
-Namada na-ejikọta ihe abụọ dị mkpa iji nye ọsọ Azụmahia ngwa ngwa na nkwubi-azụ: mmepụta proof ngwa ngwa na consensus Byzantine Fault Tolerant (BFT) nke oge a. Atụmatụ abụọ a na-eme ka Namada rute ogo nhazi Azụmahia yiri nke Visa, netwọk Kwụọ ụhwọ a ma ama nke a maara maka ike ya ịhazigharị nnukwu ọnụọgụ. Mmepụta proof ngwa ngwa na-ezo aka n'ịmepụta proofs cryptographic nke ọma, nke na-akwado izi ezi na iguzosi ike n'ezi ihe nke Azụmahia na Blockchain. Site n'iji usoro dị elu na nkwalite arụmọrụ, Usoro Namada na-ebelata ọrụ mgbakọ dị mkpa iji mepụta proofs ndị a, nke na-ebute nkwado na nkwenye Azụmahia ngwa ngwa.
+## Ijikọ na chain ndị ọzọ
 
-Ọzọkwa, Namada na-eji algọridim consensus BFT nke oge a, nke na-ahụ na Azụmahia dị mma nakwa na e kwekọrịtara na ha n'ofe netwọk. Usoro consensus ndị a na-eme ka Namada nwee ike iru consensus gbasara usoro na izi ezi nke Azụmahia, na-enye nkwa siri ike nke nkwubi-azụ. Site na nkwubi-azụ, a na-ewere Azụmahia dịka ndị a na-apụghị ịtụgharị azụ, na-ebelata ihe ize ndụ nke iji otu ego ugboro abụọ ma ọ bụ ịtụgharị Azụmahia azụ. Namada na-agbaso usoro yiri nke Anoma, protocol ọzọ a maara maka azịza scaling ya. Namada na-anabata fractal instances, nke na-enye ohere ịmepụta chain ndị agbakwunyere n'ime blockchain isi. Ọdịdị fractal a na-eme ka scaling kwụ n'akụkụ kwe omume site n'ikesa ibu ọrụ n'ofe instances ọtụtụ, na-eme ka ikike na arụmọrụ netwọk n'ozuzu ya dịkwuo mma.
+- **IBC.** Namada na-ejikọ na chain ọ bụla na-eme mmechi ngwa ngwa ma na-akwado protocol Inter-Blockchain Communication.
+- **Bridge Ethereum.** Bridge ụzọ abụọ na-enweghị ntụkwasị obi achọrọ bụ akụkụ nke protocol ahụ n’onwe ya, ọ bụghị usoro dị iche. Ndị na-akwado Namada na-arụ ya n’akụkụ sọftụwia bụ isi ma na-arụ ọrụ dị ka ndị na-ebufe ozi maka mbufe na-abanye na Namada. Mbufe gaa Ethereum na-eji ndị na-ebufe ozi si n’èzí, ndị na-enweghị ọrụ ịkwado ma ọ bụ ichekwa bridge ahụ.
+- **Nchekwa.** Bridge ahụ na-amanye njikwa oke mbufe na njikọ ọ bụla, a na-ewerekwa mbufe Ethereum nwere mmejọ dị ka mmebi iwu nke nwere ike ime ka e bepụ akụkụ ego e tinyere n’ọrụ.
 
-## Njikọ Mmasị Atụmatụ nke Namada na Zcash
+![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
 
-Dị ka akwụkwọ e bipụtara n'oge na-adịbeghị anya, nke a pụrụ ịhụ na [Blọọgụ Usoro Namada](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash), otu nọ n'azụ Usoro Namada nwere obi ụtọ iweta atụmatụ na arịrịọ maka nkọwa (RFC) maka njikọ mmasị atụmatụ n'etiti akụ, chain, na obodo Namada na Zcash.
+## Ọsọ na ụgwọ
+
+Namada na-ejikọta imepụta proof ngwa ngwa na consensus (nkwekọrịta n’etiti ndị na-akwado netwọk) Byzantine Fault Tolerant (BFT) nke oge a. Proof ndị dị ọnụ ala na-eme ka ọ dị ngwa inyocha mbufe e chebere echebe, consensus BFT na-emekwa ka mkpebi bụrụ nke ikpeazụ: ozugbo e kwadoro Azụmahia (transaction), a pụghị ịtụgharị ya, nke na-ewepụ ihe ize ndụ nke imefu otu ego ugboro abụọ ma ọ bụ ịlaghachi azụ. Ihe oru ngo ahụ kwuru bụ na nke a na-eweta ugwo dị ala na nkwenye ngwa ngwa.
+
+## Namada na Zcash
+
+N’ime [RFC maka njikọ aka atụmatụ](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash) ya, ndị otu Namada tụrụ aro ihe atọ ga-adị n’etiti akụ, chain na obodo abụọ ahụ:
+
+1. **Pool ikike inye onyinye** iji kwado ọrụ ga-abara ma Zcash ma Namada uru.
+2. **Nkesa NAM n’efu** nye ndị ji ZEC.
+3. **Bridge nwere obere ntụkwasị obi achọrọ** n’etiti Zcash na Namada. Ndị ji ZEC (Zolders) ga-enwe ike iji ZEC na Namada wee si na ya nweta ohere n’ebe gburugburu Cosmos na Ethereum sara mbara dị.
 
 ![Namada-Zcash Strategic Alliance Diagram](/content-images/image-2-68804c60f3.webp)
 
-Njikọ a tụrụ aro gụnyere ihe atọ bụ isi. Nke mbụ, a ga-emepụta pool ikike iji nye ego maka ọrụ ndị na-eweta uru nye Zcash na Namada abụọ ahụ. Nke abụọ, a ga-ekesa airdrop token NAM nye ndị ji ZEC. N'ikpeazụ, e nwere atụmatụ iji guzobe bridge nke na-ebelata ntụkwasị obi nke jikọtara Zcash na Namada. Ozugbo etinyere ya n'ọrụ, bridge a ga-eme ka ndị ji ZEC, a na-akpọ Zolders, jiri ZEC ha na Namada. Ọzọkwa, Zolders ga-enwe ohere ịnweta gburugburu obibi Cosmos ka ukwuu na Ethereum site na Namada. Ị nwere ike ịmụtakwu banyere njikọ mmasị atụmatụ ahụ na [Nzukọ Obodo Zcash](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372)
+Mkparịta ụka na-aga n’ihu na [Zcash Community Forum](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372).
 
-## Njikọ Ntụtụaka
+## Njikọ
 
-- [Vidiyo Gọọmenti Usoro Namada](https://www.youtube.com/watch?v=Wg_WtPdBig0)
-- [Weebụsaịtị Gọọmenti Usoro Namada](https://namada.net/)
-- [Blọọgụ Namada](https://namada.net/blog)
-- [Akwụkwọ Ntuziaka Namada](https://docs.namada.net/)
+- [Namada webụsaịtị](https://namada.net/)
+- [Namada blọgụ](https://namada.net/blog)
+- [Namada akwụkwọ ntuziaka](https://docs.namada.net/)
+- [Vidio gọọmentị: njikọ aka atụmatụ Namada–Zcash](https://www.youtube.com/watch?v=Wg_WtPdBig0)

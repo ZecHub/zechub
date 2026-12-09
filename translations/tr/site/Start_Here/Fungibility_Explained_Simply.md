@@ -90,7 +90,7 @@ Borsadan alınan ZEC çoğu zaman şeffaf bir adrese gelir. Önce onu korumalı 
 
 ## İlgili sayfalar
 
-- [Zcash ödemenizi kim görebilir?](/start-here/who-can-see-your-zcash-payment)
+- [Zcash ödemenizi kim görebilir? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Korumalı havuzlar](/using-zcash/shielded-pools)
 - [Görüntüleme anahtarları](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

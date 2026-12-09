@@ -1,232 +1,178 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Ödeme İşleyicileri
+# Zcash Payment İşlemcileri
 
-Bir işletme olarak ZEC kabul etmenin yolları yan yana karşılaştırılmıştır. **1 Kasım 2026** tarihinde eklenen Zcash Payment Service hariç her kayıt, sağlayıcının kendi sitesi ve API'si üzerinden **29 Temmuz 2026** tarihinde kontrol edilmiştir.
+Tüccar olarak ZEC kabul etmenin yan yana karşılaştırılmış 8 yolu. Her biri, **29 Temmuz 2026** tarihinde sağlayıcının kendi sitesi ve API’si üzerinden kontrol edildi. Gizlilik odaklı coin’lere verilen destek sık sık değişiyor; bu nedenle entegrasyon yapmadan önce sağlayıcının sitesinden doğrulayın.
 
-Gizlilik varlığı desteği sık değişir; bu nedenle her satırın kendi doğrulanma tarihi vardır. Bunu aylar sonra okuyorsanız entegrasyondan önce sağlayıcının sitesini kontrol edin.
+## Hangisini seçmeli
 
-<div class="processor-table">
+En fazla gizlilik ve kontrol için, sitenize biraz kod ekleyebiliyorsanız **BTCPay Server**, kendi sunucunuzda barındırılan **CipherPay** veya **Zcash Payment Service** kullanın. Üçü de korumalı, açık kaynaklıdır ve fonlarınızı ellerinde tutmaz.
 
-| İşleyici | Saklama | Korumalı ZEC | Kendi sunucunda barındırma | Satıcı ücreti | Bölgeler / KYC | Doğrulandı |
-|:--|:--|:--|:--|:--|:--|:--|
-| [CipherPay](https://www.cipherpay.app) | Saklamasız | Evet, Unified Addresses aracılığıyla Orchard | Evet, açık kaynak | Ödeme başına %1, kendi sunucunda barındırılırsa ücretsiz | KYC yok, bölgeler belirtilmemiş | 2026-07-29 |
-| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | Saklamasız, yalnızca görüntüleme anahtarı | Evet, yalnızca korumalı (Sapling, Orchard, UA) | Evet, açık kaynak | Yok, yalnızca ağ ücretlerini ödersiniz | Küresel, KYC yok | 2026-07-29 |
-| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | Saklamasız, yalnızca gelen görüntüleme anahtarı | Evet, yalnızca korumalı (Sapling ve Orchard) | Evet, yalnızca kendi sunucunda barındırma, açık kaynak | Yok, yalnızca ağ ücretlerini ödersiniz | Hesap yok, KYC yok | 2026-11-01 |
-| [ZGo](https://zgo.cash/) | Saklamasız | Evet, Sapling ve Orchard | Hayır, barındırılan hizmet | Ön ödemeli oturum, fiyat yayımlanmamış | KYC belirtilmemiş, bölgeler belirtilmemiş | 2026-07-29 |
-| [Flexa](https://flexa.co/) | Müşteri kendi saklamasını yapar, satıcı itibari para ile tahsil edilir | Müşteri korumalı harcar, alıcı taraf belgelenmemiş | Hayır | Ödeme başına %1 | ABD ve 37 SEPA ülkesi, AB'de ZEC doğrulanmamış | 2026-07-29 |
-| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | Varsayılan olarak saklamasız | Hayır, yalnızca şeffaf adres | Hayır | %0,5 veya dönüşümle %1 | Yasaklanan yerler hariç küresel, başlamak için KYC yok | 2026-07-29 |
-| [Plisio — ödemeler askıya alındı](https://plisio.net/) | Pazarlamaya rağmen saklamalı | Belgelenmemiş | Hayır | %0,5 API, %1,5 white label | Ödeme almak için KYC yok | 2026-07-29 |
-| [Binance Pay](https://pay.binance.com/en) | Saklamalı, zincir dışı | Hayır, korumalı yatırmalar reddedilir | Hayır | Cüzdandan cüzdana ücretsiz, ödemelerde %0,8 | Coğrafi olarak kısıtlı, ZEC FR, ES, IT, PL'de listeden çıkarıldı | 2026-07-29 |
+Çevrimiçi değil de bir mağazada ödeme almak için **Flexa** kullanın.
 
-</div>
+Şeffaf ödemelerin kabul edilebilir olduğu, barındırılan bir ağ geçidi için **NOWPayments** kullanın. **Plisio** ödemeleri askıya aldı (aşağıdaki bölümündeki tarihli bildirime bakın); bu nedenle şimdilik onu tercih etmeyin.
 
-### Sütunların anlamı
+Tekrar vurgulamakta fayda var: Yalnızca şeffaf ödemeleri destekleyen bir işlemci, her ödemenin tutarını ve adresini blokzincirde yayımlar. Ayrıca, gözetimsiz ve barındırılan herhangi bir işlemciye görüntüleme anahtarınızı (viewing key) verdiğinizde şirket, fonlarınızı harcayamasa da ödemelerinizi görebilir. Bundan kaçınmanın tek yolu hizmeti kendi sunucunuzda barındırmaktır.
 
-**Saklama**, işleyicinin ZEC varlıklarınızı elinde tutup tutmadığıdır. Saklamasız olması, varlıkların sizin kontrol ettiğiniz bir cüzdana gitmesi demektir.
+**ZGo hizmet uyarısı, 29 Temmuz 2026.** Sayfa kontrol edilirken api.zgo.cash adresindeki ZGo arka ucu tüm uç noktalarda HTTP 503 hatası verdi. Proje terk edilmiş değil ve projeyi sürdüren kişi bu ay toplulukta etkin oldu; ancak projeye güvenmeden önce hizmetin çalıştığını doğrulayın.
 
-**Korumalı ZEC**, korumalı havuzda ödeme alıp alamayacağınızdır. Yalnızca şeffaf olması, tutarın ve adreslerin blokzincir üzerinde herkese açık olduğu anlamına gelir.
+## Seçenekleri karşılaştırın
 
-**Kendi sunucunda barındırma**, arada bir şirket olmadan yazılımı kendiniz çalıştırıp çalıştıramayacağınızdır.
+[[processors:W3sibmFtZSI6IkNpcGhlclBheSIsImhyZWYiOiJodHRwczovL3d3dy5jaXBoZXJwYXkuYXBwIiwiYW5jaG9yIjoiY2lwaGVycGF5Iiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsIl0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIE9yY2hhcmQgdmlhIFVuaWZpZWQgQWRkcmVzc2VzIl0sWyJTZWxmLWhvc3QiLCJZZXMsIG9wZW4gc291cmNlIl0sWyJNZXJjaGFudCBmZWUiLCIxJSBwZXIgcGF5bWVudCwgZnJlZSBpZiBzZWxmLWhvc3RlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQywgcmVnaW9ucyBub3Qgc3RhdGVkIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2NpcGhlcnBheS1tYXJrLnBuZyIsImluaXRpYWwiOiJDIn0seyJuYW1lIjoiQlRDUGF5IFNlcnZlciIsImhyZWYiOiJodHRwczovL2dpdGh1Yi5jb20vYnRjcGF5LXpjYXNoL2J0Y3BheXNlcnZlci16Y2FzaC1wbHVnaW4iLCJhbmNob3IiOiJidGNwYXktc2VydmVyIiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsLCB2aWV3IGtleSBvbmx5Il0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIHNoaWVsZGVkIG9ubHkgKFNhcGxpbmcsIE9yY2hhcmQsIFVBKSJdLFsiU2VsZi1ob3N0IiwiWWVzLCBvcGVuIHNvdXJjZSJdLFsiTWVyY2hhbnQgZmVlIiwiTm9uZSwgeW91IHBheSBuZXR3b3JrIGZlZXMgb25seSJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCwgbm8gS1lDIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2J0Y3BheS1tYXJrLnBuZyIsImluaXRpYWwiOiJCIn0seyJuYW1lIjoiWmNhc2ggUGF5bWVudCBTZXJ2aWNlIiwiaHJlZiI6Imh0dHBzOi8vZ2l0aHViLmNvbS9uZXJkY2FzaC96Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJhbmNob3IiOiJ6Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJzdGF0dXMiOiJzaGllbGRlZCIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgWkVDIiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwsIGluY29taW5nIHZpZXcga2V5IG9ubHkiXSxbIlNoaWVsZGVkIFpFQyIsIlllcywgc2hpZWxkZWQgb25seSAoU2FwbGluZyBhbmQgT3JjaGFyZCkiXSxbIlNlbGYtaG9zdCIsIlllcywgc2VsZi1ob3N0ZWQgb25seSwgb3BlbiBzb3VyY2UiXSxbIk1lcmNoYW50IGZlZSIsIk5vbmUsIHlvdSBwYXkgbmV0d29yayBmZWVzIG9ubHkiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBhY2NvdW50LCBubyBLWUMiXV0sInZlcmlmaWVkIjoiMjAyNi0xMS0wMSIsImxvZ28iOiIiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IlpHbyIsImhyZWYiOiJodHRwczovL3pnby5jYXNoLyIsImFuY2hvciI6InpnbyIsInN0YXR1cyI6InNoaWVsZGVkIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBTYXBsaW5nIGFuZCBPcmNoYXJkIl0sWyJTZWxmLWhvc3QiLCJObywgaG9zdGVkIHNlcnZpY2UiXSxbIk1lcmNoYW50IGZlZSIsIlByZXBhaWQgc2Vzc2lvbiwgcHJpY2Ugbm90IHB1Ymxpc2hlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyBzdGF0ZWQsIHJlZ2lvbnMgbm90IHN0YXRlZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy96Z28tcHJwMi00OTc2NzkwMzliLndlYnAiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IkZsZXhhIiwiaHJlZiI6Imh0dHBzOi8vZmxleGEuY28vIiwiYW5jaG9yIjoiZmxleGEiLCJzdGF0dXMiOiJ1bmNsZWFyIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCB1bmNsZWFyIiwicm93cyI6W1siQ3VzdG9keSIsIkN1c3RvbWVyIHNlbGYtY3VzdG9keSwgbWVyY2hhbnQgc2V0dGxlcyBpbiBmaWF0Il0sWyJTaGllbGRlZCBaRUMiLCJDdXN0b21lciBzcGVuZHMgc2hpZWxkZWQsIHJlY2VpdmluZyBzaWRlIG5vdCBkb2N1bWVudGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiMSUgcGVyIHBheW1lbnQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJVUyBhbmQgMzcgU0VQQSBjb3VudHJpZXMsIFpFQyBpbiBFVSB1bmNvbmZpcm1lZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9mbGV4YS1tYXJrLnBuZyIsImluaXRpYWwiOiJGIn0seyJuYW1lIjoiTk9XUGF5bWVudHMiLCJocmVmIjoiaHR0cHM6Ly9ub3dwYXltZW50cy5pby9zdXBwb3J0ZWQtY29pbnMvemNhc2gtcGF5bWVudHMiLCJhbmNob3IiOiJub3dwYXltZW50cyIsInN0YXR1cyI6InRyYW5zcGFyZW50Iiwic3RhdHVzTGFiZWwiOiJUcmFuc3BhcmVudCBvbmx5Iiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwgYnkgZGVmYXVsdCJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHRyYW5zcGFyZW50IGFkZHJlc3Mgb25seSJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUsIG9yIDElIHdpdGggY29udmVyc2lvbiJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCBleGNlcHQgd2hlcmUgcHJvaGliaXRlZCwgbm8gS1lDIHRvIHN0YXJ0Il1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6Ik4ifSx7Im5hbWUiOiJQbGlzaW8g4oCUIHBheW1lbnRzIHN1c3BlbmRlZCIsImhyZWYiOiJodHRwczovL3BsaXNpby5uZXQvIiwiYW5jaG9yIjoicGxpc2lvLXBheW1lbnRzLXN1c3BlbmRlZCIsInN0YXR1cyI6InVuY2xlYXIiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIHVuY2xlYXIiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBkZXNwaXRlIG1hcmtldGluZyJdLFsiU2hpZWxkZWQgWkVDIiwiTm90IGRvY3VtZW50ZWQiXSxbIlNlbGYtaG9zdCIsIk5vIl0sWyJNZXJjaGFudCBmZWUiLCIwLjUlIEFQSSwgMS41JSB3aGl0ZSBsYWJlbCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyB0byByZWNlaXZlIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6IlAifSx7Im5hbWUiOiJCaW5hbmNlIFBheSIsImhyZWYiOiJodHRwczovL3BheS5iaW5hbmNlLmNvbS9lbiIsImFuY2hvciI6ImJpbmFuY2UtcGF5Iiwic3RhdHVzIjoidHJhbnNwYXJlbnQiLCJzdGF0dXNMYWJlbCI6IlRyYW5zcGFyZW50IG9ubHkiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBvZmYtY2hhaW4iXSxbIlNoaWVsZGVkIFpFQyIsIk5vLCBzaGllbGRlZCBkZXBvc2l0cyByZWplY3RlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIkZyZWUgd2FsbGV0IHRvIHdhbGxldCwgMC44JSBwYXlvdXRzIl0sWyJSZWdpb25zIC8gS1lDIiwiR2VvLXJlc3RyaWN0ZWQsIFpFQyBkZWxpc3RlZCBpbiBGUiwgRVMsIElULCBQTCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9iaW5hbmNlcGF5LW1hcmsucG5nIiwiaW5pdGlhbCI6IkIifV0=]]
 
-**Satıcı ücreti**, her durumda birinin ödediği Zcash ağ ücretlerini içermez.
+### Kartları nasıl okuyabilirsiniz
 
-Bir sağlayıcı bir şeyi yayımlamadığında, giriş tahminde bulunmak yerine "belirtilmemiş" veya "belgelenmemiş" der. Bu, "hayır" ile aynı şey değildir.
+- **Fonların gözetimi**, işlemcinin ZEC varlıklarınızı elinde tutup tutmadığını belirtir. Gözetimsiz olması, varlıkların kontrol ettiğiniz bir cüzdana aktarılması anlamına gelir.
+- **Korumalı ZEC**, korumalı havuz üzerinden ödeme alıp alamayacağınızı belirtir. Yalnızca şeffaf olması, tutarların ve adreslerin blokzincirde herkese açık olduğu anlamına gelir.
+- **Kendi sunucunuzda barındırma**, yazılımı arada bir şirket olmadan kendiniz çalıştırıp çalıştıramayacağınızı belirtir.
+- **Tüccar ücreti**, her durumda birinin ödediği Zcash ağ ücretlerini kapsamaz.
 
-### Hangisini seçmeli
+Bir sağlayıcı bir bilgiyi yayımlamamışsa tahminde bulunmak yerine ilgili bölümde “belirtilmemiş” veya “belgelenmemiş” yazar. Bu, “yok” anlamına gelmez.
 
-En yüksek gizlilik ve kontrol için kendi sunucunuzda barındırılan **BTCPay Server**, bir **CipherPay** ya da sitenize biraz kod ekleyebiliyorsanız **Zcash Payment Service** kullanın. Üçü de korumalı, açık kaynaklıdır ve sizin adınıza fon tutmaz.
+## [CipherPay](https://www.cipherpay.app)
 
-Çevrim içi yerine mağazada ödeme almak için **Flexa** kullanın.
+*Zcash dakikalar içinde kabul edin; gözetimsiz, alıcı verisi yok, aracı yok.*
 
-Şeffaf ödemelerin kabul edilebilir olduğu, barındırılan bir ağ geçidi için **NOWPayments** kullanın. **Plisio** ödemeleri askıya aldı (aşağıdaki girdisindeki tarihli duyuruya bakın), bu yüzden şimdilik onu tercih etmeyin.
+CipherPay'a yalnızca görüntüleme yetkisi olan bir anahtar verirsiniz; böylece ödemeler doğrudan kendi cüzdanınıza gider ve hizmet hiçbir zaman fon tutmaz. Her fatura için yeni bir adres kullanır.
 
-Tekrarlanmaya değer bir uyarı: yalnızca şeffaf bir işleyici, her ödeme tutarını ve adresini blokzincirde yayımlar. Barındırılan tüm saklamasız işleyicilerde görüntüleme anahtarınızı teslim edersiniz; böylece şirket onları harcayamasa bile ödemelerinizi görebilir. Bundan kaçınmanın tek yolu kendi sunucunuzda barındırmaktır.
+Yalnızca Orchard desteklenir. Depozitolu Sapling veya şeffaf destek yoktur; depodaki README dosyasında Sapling'ten söz edilmesine rağmen durum böyledir.
 
-<div class="processor-note">
+Her ödeme için %1 ücret alınır; hizmeti kendiniz çalıştırırsanız hiçbir ücret ödemezsiniz. Tümüyle açık kaynaklıdır; SQLite ile Rust ikilisi olarak veya Docker imajı olarak kullanılabilir. KYC yoktur ve alıcıların hesap açması gerekmez.
 
-**ZGo hizmet uyarısı, 29 Temmuz 2026.** Bu sayfa kontrol edilirken api.zgo.cash üzerindeki ZGo arka ucu her uç noktada HTTP 503 döndürdü. Proje terk edilmiş değil ve bakım sorumlusu bu ay toplulukta aktifti; ancak güvenmeden önce hizmetin çalıştığını doğrulayın.
+Entegrasyon seçenekleri arasında Shopify, WooCommerce, REST API, barındırılan ödeme sayfası, ödeme bağlantıları ve yüz yüze ödemeler için QR kodu bulunur.
 
-</div>
-
----
-
-## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="CipherPay logosu" class="processor-logo" />
-- **Destek Türü**: Korumalı (Unified Addresses aracılığıyla Orchard)
-- **Açıklama**: Dakikalar içinde Zcash kabul edin; saklamasız, sıfır alıcı verisi, aracı yok.
-- **URL**: [CipherPay](https://www.cipherpay.app)
-<img src="/content-images/cipherpay-mark.png" alt="CipherPay logosu" width="200" hidden />
-
-CipherPay'a yalnızca görüntüleme amaçlı bir anahtar verirsiniz; böylece ödemeler doğrudan kendi cüzdanınıza gider ve asla fon tutmaz. Her fatura için yeni bir adres kullanır.
-
-Yalnızca Orchard. Depo README'sinde Sapling belirtilmesine rağmen Sapling veya şeffaf destek yoktur.
-
-Ödeme başına %1 ücret alır; kendiniz çalıştırırsanız tamamen ücretsizdir. Tüm sistem, SQLite ile bir Rust ikili dosyası veya bir Docker imajı olarak açık kaynaklıdır. KYC yoktur ve alıcıların hesaba ihtiyacı yoktur.
-
-Entegrasyonlar Shopify, WooCommerce, bir REST API, barındırılan ödeme sayfası, ödeme bağlantıları ve yüz yüze QR'ı kapsar.
-
-Değerlendirmeniz gereken iki nokta var. Şubat 2026'da başlatıldı ve yayımlanmış bir güvenlik denetimi yok. Barındırılan katmanda operatör görüntüleme anahtarınızı tutar; dolayısıyla ödemelerinizi görebilir. Kendi sunucunuzda barındırma bunu ortadan kaldırır. Korumalı ödemeler de kesindir; bu nedenle iade için alıcının size bir adres vermesi gerekir.
+Dikkate almanız gereken iki nokta var. Hizmet Şubat 2026'da kullanıma açıldı ve yayımlanmış bir güvenlik denetimi yok. Ayrıca, barındırılan planda hizmeti işleten taraf görüntüleme anahtarınızı elinde tutar ve ödemelerinizi görebilir. Kendi sunucunuzda barındırmanız bunu önler. Korumalı ödemeler geri alınamadığından, iade için alıcının size bir adres vermesi gerekir.
 
 **Son doğrulama:** 2026-07-29
 
----
+## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 
-## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="BTCPay Server logosu" class="processor-logo" />
-- **Destek Türü**: Yalnızca korumalı (Sapling, Orchard, Unified Address)
-- **Açıklama**: BTCPay Server açık kaynaklı, kendi sunucunuzda barındırılan bir kripto para ödeme işleyicisidir.
-- **URL**: [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-<img src="/content-images/btcpay-mark.png" alt="BTCPay Server logosu" width="200" hidden />
+*BTCPay Server açık kaynaklı, kendi sunucunuzda barındırabileceğiniz bir kripto para ödeme işlemcisidir.*
 
-Saklama açısından en güçlü seçenek. Cüzdan arka ucu yalnızca görüntüleme amaçlıdır ve seed ya da gizli anahtar tutmaz; bu nedenle ele geçirilmiş bir sunucu bile paranızı harcayamaz.
+Fonların gözetimi açısından en güçlü seçenek budur. Cüzdan arka ucu yalnızca görüntüleme amaçlıdır ve seed ya da gizli anahtar tutmaz; dolayısıyla sunucu ele geçirilse bile paranız harcanamaz.
 
-Yalnızca korumalıdır; Sapling, Orchard ve Unified Addresses'ı kapsar. Şeffaf bir geri dönüş seçeneği yoktur; dolayısıyla buna göre plan yapmayın.
+Yalnızca korumalı adresleri destekler: Sapling, Orchard ve Birleşik Adresler. Şeffaf bir alternatif yoktur; bu nedenle böyle bir seçeneğe bel bağlamayın.
 
-Kurmak için feat/zec dalındaki btcpay-zcash Docker fork'una ve Zkool ya da Zingo gibi bir cüzdandan dışa aktarılan bir görüntüleme anahtarına ihtiyacınız vardır. Varsayılan olarak uzak bir lightwalletd ile konuşur veya Zebra ve lightwalletd'i kendiniz çalıştırabilirsiniz.
+Kurulum için feat/zec dalındaki btcpay-zcash Docker fork'una ve Zkool ya da Zingo gibi bir cüzdandan dışa aktarılmış görüntüleme anahtarına ihtiyacınız var. Varsayılan olarak uzak bir lightwalletd ile iletişim kurar; dilerseniz Zebra ve lightwalletd'ı kendiniz çalıştırabilirsiniz.
 
-Bilinmesi gereken bir sınırlama: eklenti, bir örnekteki her mağaza için tek bir Zcash cüzdan kullanır; bu nedenle onu paylaşımlı bir sunucuda çalıştırmayın. Mağaza başına cüzdanlar üzerinde çalışılıyor.
+Bilmeniz gereken bir kısıtlama var: Eklenti, bir örnekteki tüm mağazalar için tek bir Zcash cüzdanı kullanır; bu nedenle paylaşımlı bir sunucuda çalıştırmayın. Mağaza başına ayrı cüzdanlar üzerinde çalışılıyor.
 
-Yazılımın kendisi için ücret yoktur. Zcash ağ ücretlerini ve barındırma maliyetlerinizi ödersiniz.
+Yazılımın kendisi için ücret alınmaz. Zcash ağ ücretlerini ve barındırma masraflarınızı ödersiniz.
 
 **Son doğrulama:** 2026-07-29
-
----
 
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
-- **Destek Türü**: Yalnızca korumalı (Sapling ve Orchard)
-- **Açıklama**: Çevrim içi satıcılar için ücretsiz, kendi sunucunuzda barındırılan bir Zcash ödeme işleyicisi; bir Docker container olarak çalışır veya bir Rust crate olarak gömülür.
-- **URL**: [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-Kendi uygulamasında gerçek ödemeler için zaten kullanan Andrew Arnott tarafından geliştirilen ücretsiz, açık kaynaklı (MIT) bir işleyici.
+*Çevrimiçi tüccarlar için ücretsiz, kendi sunucunuzda barındırabileceğiniz bir Zcash payment işlemcisi; Docker kapsayıcısı olarak çalıştırılabilir veya Rust crate'i olarak uygulamaya gömülebilir.*
 
-Yalnızca bir gelen görüntüleme anahtarını (UIVK) tutar. Ödemelerin geldiğini görebilir ancak onları harcayamaz; dolayısıyla ele geçirilmiş bir sunucu bile fonlarınızı hareket ettiremez. Anahtar kendi sunucunuzda kalır, böylece hiçbir şirket de ödemelerinizi göremez.
+Andrew Arnott tarafından geliştirilen ücretsiz, açık kaynaklı (MIT) bir işlemcidir. Arnott, kendi uygulamasında gerçek ödemeler için bu işlemciyi zaten kullanıyor.
 
-Her ödeme sayfası, Sapling ve Orchard alıcıları olan ve şeffaf alıcısı olmayan yeni bir birleşik adres alır. Ödemeler doğrudan kendi cüzdanınıza gider.
+Yalnızca gelen görüntüleme anahtarını (UIVK) tutar. Ödemelerin geldiğini görebilir, ancak harcayamaz; dolayısıyla sunucu ele geçirilse bile fonlarınızı başka yere aktaramaz. Anahtar kendi sunucunuzda kalır; böylece hiçbir şirket ödemelerinizi görmez.
 
-Ücret, hesap veya kullanım sayacı yoktur. Zcash ağ ücretlerini ve barındırma masraflarınızı ödersiniz.
+Her ödeme adımı için Sapling ve Orchard alıcılarını içeren, şeffaf alıcısı olmayan yeni bir Birleşik Adres oluşturulur. Ödemeler doğrudan kendi cüzdanınıza gider.
 
-Yalnızca kendi sunucunuzda barındırılır: bir Docker container ya da zaten çalıştırdığınız bir uygulamanın içindeki bir Rust crate. Zinciri seçtiğiniz bir lightwalletd sunucusundan okur; bu nedenle tam bir düğüme ihtiyacınız yoktur.
+Ücret, hesap veya kullanım ölçümü yoktur. Zcash ağ ücretlerini ve barındırma masraflarınızı ödersiniz.
 
-Kurulumu eklentiyle değil kodla yapılır. Siteniz ödeme sırasında hizmetten bir ödeme adresi ve QR kodu ister; hizmet de imzalı webhook'lar üzerinden para geldiğinde sitenize bildirir. JavaScript ve TypeScript arka uçları için bir npm istemcisi ve örnek alabileceğiniz açık kaynaklı bir [demo mağazası](https://github.com/nerdcash/zcash-payment-demo-store) vardır. Shopify veya WooCommerce eklentisi yoktur; dolayısıyla sitenizin kodunu kontrol etmeniz ya da bunu kontrol eden bir geliştiriciye sahip olmanız gerekir.
+Yalnızca kendi sunucunuzda barındırılabilir: Tek bir Docker kapsayıcısı olarak ya da zaten çalıştırdığınız bir uygulamanın içinde Rust crate'i olarak. Zincir verilerini seçtiğiniz bir lightwalletd sunucusundan okur; bu nedenle tam düğüm çalıştırmanız gerekmez.
 
-Değerlendirilmesi gerekenler. Yenidir: depo Haziran 2026'da başladı, npm istemcisi 0.1 sürümünde, henüz etiketli sürüm yok ve yayımlanmış bir güvenlik denetimi bulunmuyor. API'nin kendi girişi yoktur; bu nedenle onu özel bir ağda tutun ve asla internete açmayın. Her korumalı ödemede olduğu gibi, iade için alıcının size bir adres vermesi gerekir.
+Kurulumu için eklenti değil, kod gerekir. Siteniz ödeme adımında hizmetten bir ödeme adresi ve QR kodu ister; para geldiğinde hizmet, imzalı webhook'lar aracılığıyla sitenize bildirim gönderir. JavaScript ve TypeScript arka uçları için bir npm istemcisi ve örnek alabileceğiniz açık kaynaklı bir [demo mağazası](https://github.com/nerdcash/zcash-payment-demo-store) vardır. Shopify veya WooCommerce eklentisi yoktur; dolayısıyla sitenizin kodunu kontrol edebilmeniz ya da bunu yapabilecek bir geliştiriciyle çalışmanız gerekir.
+
+Dikkate alınması gerekenler: Hizmet yeni; depo Haziran 2026'da açıldı, npm istemcisi 0.1 sürümünde, henüz etiketlenmiş bir sürüm yok ve yayımlanmış bir güvenlik denetimi bulunmuyor. Kendi API'sinde oturum açma özelliği yoktur; bu nedenle hizmeti özel bir ağda tutun ve asla internete açmayın. Ayrıca, her korumalı ödemede olduğu gibi, iade için alıcının size bir adres vermesi gerekir.
 
 **Son doğrulama:** 2026-11-01
 
----
+## [ZGo](https://zgo.cash/)
 
-## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logosu" class="processor-logo" />
-- **Destek Türü**: Korumalı (Sapling ve Orchard)
-- **Açıklama**: ZGo, müşteri ile sizin aranızda doğrudan çalışan, üçüncü taraf içermeyen bir elektronik ödeme platformudur.
-- **URL**: [ZGo](https://zgo.cash/)
-<img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logosu" width="200" hidden />
+*ZGo, üçüncü tarafları aradan çıkararak müşterinizden doğrudan size ödeme yapılmasını sağlayan bir elektronik ödeme platformudur.*
 
-Tarayıcıda çalıştırdığınız bir kasa; böylece dizüstü bilgisayar, tablet ya da telefon ödeme noktasına dönüşür. Ayrıca bir WooCommerce eklentisi ve REST API vardır. Vergara Technologies tarafından geliştirildi ve zcashd'den Zebra'e geçiş de dahil olmak üzere Zcash Community Grants tarafından fonlandı.
+Tarayıcıda çalışan bir kasa uygulamasıdır; böylece bir dizüstü bilgisayar, tablet veya telefon ödeme noktası olarak kullanılabilir. Ayrıca bir WooCommerce eklentisi ve REST API'si vardır. Vergara Technologies tarafından geliştirilen platform, Zcash Community Grants tarafından finanse edilmiştir; zcashd'den Zebra'e geçiş de bu kapsamda desteklenmiştir.
 
 Fonlar, arada kimse olmadan müşteriden doğrudan cüzdanınıza gider.
 
-Unified Addresses üzerinden Sapling ve Orchard'yı kapsayan korumalı desteğe sahiptir ve ZIP 321'i izler. Güncel hiçbir kaynak şeffaf adresleri işlediğini söylemiyor; bu yüzden bu sayfa artık böyle bir iddiada bulunmuyor.
+Korumalı ödemeleri destekler; Birleşik Adresler üzerinden Sapling ve Orchard alıcılarını kapsar ve ZIP 321 ile uyumludur. Güncel kaynaklarda şeffaf adresleri işlediğine dair bilgi yoktur; bu nedenle artık bu sayfada böyle bir iddiada bulunmuyoruz.
 
-Onu gerçekten kendi sunucunuzda barındıramazsınız. ZGo, Zcash altyapısını sizin için çalıştırır ve dağıtım kılavuzu yayımlamaz. Kaynak, bakım sorumlusunun kendi Git sunucusunda herkese açıktır; ancak insanların genelde bulduğu GitLab kopyası eski bir 2022 aynasıdır.
+Bunu gerçekten kendi sunucunuzda barındıramazsınız. ZGo sizin için Zcash altyapısını işletiyor ve herhangi bir dağıtım kılavuzu yayımlamıyor. Kaynak kodu bakımcının kendi Git sunucusunda herkese açık, ancak insanların genellikle bulduğu GitLab kopyası 2022'den kalma eski bir aynadır.
 
-Ücretsiz de değildir. ZGo ön ödemeli oturumlar satar ve WooCommerce için Pro oturumu gerekir; ancak fiyatlandırma sayfasına şu anda ulaşılamadığından burada bir rakam belirtilmemiştir.
-
-**Son doğrulama:** 2026-07-29
-
----
-
-## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="Flexa logosu" class="processor-logo" />
-- **Destek Türü**: Müşteri korumalı harcar, alıcı taraf belgelenmemiş
-- **Açıklama**: Flexa, müşterilerin kendi saklamalı cüzdanlarından perakende noktalarında Zcash dahil dijital varlık harcamasını sağlayan bir ödeme ağıdır.
-- **URL**: [Flexa](https://flexa.co/)
-<img src="/content-images/flexa-mark.png" alt="Flexa logosu" width="200" hidden />
-
-Flexa bir ödeme sayfası ağ geçidi değildir; dolayısıyla burada yer alan diğerlerinin yerine geçmez. Müşteri, Zodl gibi Flexa etkin bir cüzdan açar, tek kullanımlık bir kod gösterir ve mağaza bunu tarar. ZEC faturası veya e-ticaret eklentisi yoktur.
-
-Müşteri, ödeme yaptığı ana kadar kendi coin'lerini tutar. Siz satıcı olarak asla ZEC almazsınız. Flexa, seçtiğiniz para biriminde sizinle tahsilat yapar; dolayısıyla kripto tarafını onlar halleder.
-
-Flexa'ın kendi duyurusu, Zcash entegrasyonunu korumalı ZEC ile ödeme olarak tanımlar. Flexa'in hangi adres türüne ödeme aldığı hiçbir yerde yayımlanmamıştır.
-
-Dönüşüm ve saklama ek ücret olmadan dahil olmak üzere ücret, ödeme başına %1'dir.
-
-ABD'de ve Temmuz 2026'dan beri 37 SEPA ülkesi ve bölgesinde çalışır. Özellikle ZEC'in Avrupa'da harcanıp harcanamayacağı belirtilmemiştir.
+Hizmet ücretsiz de değildir. ZGo ön ödemeli oturumlar satar ve WooCommerce için Pro oturumu gerekir; ancak fiyatlandırma sayfasına şu anda erişilemiyor, bu nedenle burada bir fiyat belirtilmiyor.
 
 **Son doğrulama:** 2026-07-29
 
----
+## [Flexa](https://flexa.co/)
 
-## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments logosu" class="processor-logo processor-logo-wide" />
-- **Destek Türü**: Yalnızca şeffaf
-- **Açıklama**: NOWPayments, satıcıların Zcash ödemelerini ve bağışlarını kolayca kabul etmesini sağlayan bir kripto ödeme ağ geçididir.
-- **URL**: [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
-<img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments logosu" width="200" hidden />
+*Flexa, müşterilerin gözetimsiz bir cüzdandan Zcash dâhil dijital varlıkları perakende satış noktalarında harcamasını sağlayan bir ödeme ağıdır.*
 
-Korumalı destek yoktur. Belgeleri, Zcash için şeffaf bir adres ayarlamanızı söyler ve ZEC bu şekilde özellikle belirttikleri tek coindir. Aldığınız her ödeme blokzincirde herkese açıktır.
+Flexa bir ödeme sayfası ağ geçidi değildir; bu nedenle buradaki diğer seçeneklerin yerine geçmez. Müşteri, Flexa destekli Zodl gibi bir cüzdan açar, tek kullanımlık bir kod gösterir ve mağaza bu kodu tarar. ZEC faturası ya da e-ticaret eklentisi yoktur.
 
-Varsayılan olarak saklamasızdır. SSS'lerinde fon saklamadıklarını ve özel anahtarları asla tutmadıklarını belirtirler. İsteğe bağlı bir saklama bakiyesi vardır; dolayısıyla emin olmanız gerekiyorsa hesap ayarlarınızı kontrol edin.
+Müşteriler ödeme anına kadar kendi coin'lerini ellerinde tutar. Tüccar olarak siz ZEC'ı hiçbir zaman teslim almazsınız. Flexa ödemeyi, seçtiğiniz para biriminde sizinle mutabık hale getirir; böylece kripto tarafını onlar yönetir.
 
-Ücretler, doğrudan bir ödeme için %0,5 veya çok para birimli, sabit oranlı ya da "ücreti kullanıcı öder" ödemeleri için ağ ücretlerine ek olarak %1'dir.
+Flexa'ın kendi duyurusunda Zcash entegrasyonu, korumalı ZEC ile ödeme yapma olanağı olarak tanımlanıyor. Flexa'ın ödemeleri hangi adres türünde aldığı hiçbir yerde yayımlanmamış.
 
-Yasanın yasakladığı yerler hariç küresel olarak kullanılabilir. Kripto kabul etmeye başlamak için KYC'ye değil, yalnızca itibari para çekmek için KYC'ye ihtiyacınız vardır.
+Ücret, dönüştürme ve fonların gözetimi dâhil, her ödeme için %1'dir ve bunlar için ek ücret alınmaz.
+
+Amerika Birleşik Devletleri'nde ve Temmuz 2026'dan beri 37 SEPA ülke ve bölgede kullanılabilir. Özellikle ZEC'ın Avrupa'da harcanıp harcanamayacağı belirtilmemiş.
 
 **Son doğrulama:** 2026-07-29
 
----
+## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 
-## [Plisio](https://plisio.net/) <img src="/content-images/plisio-wordmark.png" alt="Plisio logosu" class="processor-logo processor-logo-wide" />
+*NOWPayments, tüccarların Zcash payments ve bağışları kolayca kabul etmesini sağlayan bir kripto ödeme ağ geçididir.*
 
-> **Ödemeler askıya alındı — 12 Kasım 2026'da kontrol edildi.** Plisio'ın [ana sayfası](https://plisio.net/), geri yükleme çalışmaları sürerken gelen ve giden ödemelerin geçici olarak askıya alındığını belirtiyor. Fon göndermeden önce sağlayıcıyla kontrol edin. Zcash'e özgü sayfası şu anda 404 döndürüyor; bu, ZEC'in listeden çıkarıldığını kanıtlamaz. Aşağıdaki ücret, saklama ve adres desteği ayrıntıları en son 29 Temmuz 2026'da incelendi ve yeniden doğrulanmadı.
+Korumalı ödeme desteği yoktur. Belgelerinde, Zcash için şeffaf bir adres belirlemeniz gerektiği yazıyor ve bu şekilde özellikle belirttikleri tek coin ZEC. Aldığınız her ödeme blokzincirde herkese açıktır.
 
-- **Destek Türü**: Şeffaf (belgelenmemiş)
-- **Açıklama**: Plisio, Zcash desteğini listelemiş bir kripto para ödeme ağ geçididir. Ödeme işleme şu anda askıya alınmıştır; yukarıdaki tarihli bildirime bakın.
-- **URL**: [Plisio](https://plisio.net/)
-<img src="/content-images/plisio-wordmark.png" alt="Plisio logosu" width="200" hidden />
+Varsayılan olarak gözetimsizdir. SSS sayfalarında fonları saklamadıkları ve özel anahtarları hiçbir zaman ellerinde tutmadıkları yazıyor. İsteğe bağlı bir saklama bakiyesi de vardır; bu nedenle emin olmanız gerekiyorsa hesap ayarlarınızı kontrol edin.
 
-Onu saklamalı olarak değerlendirin. Plisio'ın pazarlaması onu saklamasız olarak tanımlar; ancak kendi yardım sayfaları platformda tutulan bakiyeleri, soğuk depolamayı ve para çekme sürecini açıklar. Saklamasız olduğu iddiası doğrulanamadı.
+Doğrudan ödeme için ücret %0,5; çoklu para birimi, sabit kur veya “ücreti kullanıcı öder” ödemeleri için %1'dir. Ağ ücretleri bunlara eklenir.
 
-Plisio, hangi Zcash adres türlerini kullandığını asla söylemez; bu nedenle biri aksini doğrulayana kadar şeffaf olduğunu varsayın.
+Yasaların yasakladığı yerler dışında dünya çapında kullanılabilir. Kripto kabul etmeye başlamak için KYC gerekmez; yalnızca itibari para çekmek için gerekir.
 
-Cüzdan ücretsizdir; ağ geçidi ve API %0,5, White Label ise %1,5 ücret alır. White Label, kendi sunucunuzda barındırma değil, barındırılan hizmetlerinin yeniden markalanmış hâlidir.
+**Son doğrulama:** 2026-07-29
+
+## [Plisio](https://plisio.net/)
+
+*Plisio, Zcash desteğini listelemiş bir kripto para ödeme ağ geçididir. Ödeme işleme şu anda askıya alınmıştır; yukarıdaki tarihli bildirime bakın.*
+
+> **Ödemeler askıya alındı — 12 Kasım 2026'da kontrol edildi.** Plisio'ın [ana sayfasında](https://plisio.net/), hizmetin yeniden devreye alınması için çalışmalar sürerken gelen ve giden ödemelerin geçici olarak askıya alındığı belirtiliyor. Fon göndermeden önce sağlayıcıya danışın. Zcash'e özel sayfa şu anda 404 hatası veriyor; bu durum ZEC'ın listeden çıkarıldığını kanıtlamaz. Aşağıdaki ücret, fonların gözetimi ve adres desteği bilgileri en son 29 Temmuz 2026'da incelendi ve yeniden doğrulanmadı.
+
+Hizmeti gözetimli kabul edin. Plisio'ın pazarlama materyallerinde gözetimsiz olduğu söylense de kendi yardım sayfalarında platformda tutulan bakiyeler, soğuk depolama ve para çekme süreci anlatılıyor. Gözetimsiz olduğu iddiası doğrulanamadı.
+
+Plisio hangi Zcash adres türlerini kullandığını hiçbir zaman belirtmiyor; bu nedenle aksi doğrulanana kadar şeffaf adres kullandığını varsayın.
+
+Cüzdan ücretsizdir; ağ geçidi ve API için %0,5, White Label içinse %1,5 ücret alınır. White Label, kendi sunucunuzda barındırabileceğiniz bir çözüm değil, barındırılan hizmetin yeniden markalanmış hâlidir.
 
 Ödeme almak için KYC gerekmez ve kısıtlı ülkelerin listesi yayımlanmamıştır.
 
 **Son doğrulama:** 2026-07-29
 
----
+## [Binance Pay](https://pay.binance.com/en)
 
-## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="Binance Pay logosu" class="processor-logo" />
-- **Destek Türü**: Yalnızca şeffaf, korumalı yatırmalar reddedilir
-- **Açıklama**: Binance Pay, Zcash ödemelerini destekleyen bir kripto para ödeme platformudur.
-- **URL**: [Binance Pay](https://pay.binance.com/en)
-<img src="/content-images/binancepay-mark.png" alt="Binance Pay logosu" width="200" hidden />
+*Binance Pay, Zcash payments destekleyen bir kripto para ödeme platformudur.*
 
-Binance, korumalı adreslerden gönderilen ZEC'i geri çevirir. Bu ret, TEX adreslerinin oluşturulma nedenidir.
+Binance, korumalı adreslerden gönderilen ZEC ödemelerini reddeder. TEX adreslerinin oluşturulma nedeni de bu ret uygulamasıdır.
 
-Tamamen saklamalıdır. Ödemeler Binance Pay cüzdanları arasında zincir dışı hareket eder ve doğrulanmış bir Binance hesabına ihtiyacınız vardır.
+Tamamen gözetimlidir. Ödemeler, Binance Pay cüzdanları arasında zincir dışında aktarılır ve doğrulanmış bir Binance hesabınızın olması gerekir.
 
-Cüzdandan cüzdana transferler ücretsizdir; satıcı ödemeleri 5 USD ile sınırlı %0,8, Mini Program satıcıları ise %1 öder.
+Cüzdanlar arası transferler ücretsizdir. Tüccar ödemelerinden %0,8 ücret alınır ve bu ücret 5 USD ile sınırlandırılmıştır; Mini Program tüccarları ise %1 öder.
 
-Buna güvenmeden önce bulunduğunuz yerdeki kullanılabilirliği kontrol edin. Binance Pay bazı ülke ve sektörlerde sunulmaz; ZEC 2023'ten beri Fransa, İspanya, İtalya ve Polonya'daki kullanıcılar için listeden çıkarılmıştır ve AEA'daki hizmet MiCA kapsamında aksadı.
+Bu hizmete güvenmeden önce bulunduğunuz yerde kullanılabilir olup olmadığını kontrol edin. Binance Pay bazı ülkelerde ve sektörlerde sunulmuyor; ZEC ise 2023'ten beri Fransa, İspanya, İtalya ve Polonya'daki kullanıcılar için listeden çıkarıldı ve AEA'daki hizmeti MiCA kapsamında kesintiye uğradı.
 
 **Son doğrulama:** 2026-07-29
 
----
+## Artık ZEC kabul etmeyenler
 
-### Artık ZEC kabul etmeyenler
+Bu iki hizmet daha önce burada listeleniyordu. Her iki sağlayıcının da güncel para birimi listesi 29 Temmuz 2026'da kontrol edildi ve ikisinde de Zcash artık yer almıyor.
 
-Bu ikisi daha önce burada listeleniyordu. Her sağlayıcının kendi canlı para birimi listesi 29 Temmuz 2026'da kontrol edildi ve Zcash ikisinden de kaldırılmıştı.
+**CoinPayments**, v2 coin listesinde, eski listesinde veya güncel para birimleri API'sinde ZEC'i listelemiyor; Zcash makalesi de artık ana sayfaya yönlendiriyor.
 
-**CoinPayments**, v2 coin listesinde, eski listesinde veya canlı para birimleri API'sinde ZEC'i listelemiyor; Zcash makalesi artık ana sayfaya yönlendiriyor.
+**CoinGate**, desteklenen para birimleri sayfasında veya herkese açık API'sinde ZEC'i listelemiyor. Listeden çıkarıldığı duyurulmadığından, nedeni ve tarihi bilinmiyor.
 
-**CoinGate**, desteklenen para birimleri sayfasında veya herkese açık API'sinde ZEC'i listelemiyor. Listeden çıkarıldığı duyurulmadığından nedeni ve tarihi bilinmiyor.
+Bunlardan biri Zcash'i yeniden kabul etmeye başlarsa, yeni bir doğrulama tarihiyle tekrar ekleyin.
 
-Herhangi biri Zcash'i geri getirirse, yeni bir doğrulama tarihiyle tekrar ekleyin.
+## Bu sayfanın doğruluğunu korumak
 
-### Bu sayfayı doğru tutmak
+Gizlilik odaklı coin'lere verilen destek sık sık değişir; bu nedenle bu sayfanın doğruluğu en son kontrol edildiği tarihe bağlıdır. Sayfayı gözden geçirirken:
 
-Gizlilik coin'i desteği değişken olduğundan, bu sayfa yalnızca son kontrolü kadar iyidir. İncelerken:
-
-1. Sağlayıcının kendi para birimi listesini veya API'sini kontrol edin. Yukarıda kaldırılan işleyicilerin her ikisi için de üçüncü taraf listeler güncel değildi.
-2. Hangi Zcash adres türlerinin desteklendiğini kontrol edin. "Zcash destekler" genellikle yalnızca şeffaf adresler anlamına gelir.
-3. Doğrulama tarihini tabloda ve o sağlayıcının bölümünde güncelleyin.
+1. Sağlayıcının kendi para birimi listesini veya API'sini kontrol edin. Yukarıda listeden çıkarılan iki işlemci için üçüncü taraf listeleri güncel değildi.
+2. Hangi Zcash adres türlerinin desteklendiğini kontrol edin. “Zcash destekler” ifadesi genellikle yalnızca şeffaf adresleri kasteder.
+3. Tablodaki ve sağlayıcının kendi bölümündeki doğrulama tarihini güncelleyin.

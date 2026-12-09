@@ -1,125 +1,141 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Sprout.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
 </a>
 
 # Sprout
 
-> Zcash malitere na Ọktoba 28, 2016, site na Sprout nke e chebere echebe pool.
+> Zcash malitere ọrụ na October 28, 2016, ya na pool nke e chebere echebe Sprout.
 
-> **Ịdọ aka ná ntị:** NU7 malitere ịrụ ọrụ na mainnet n’ogo 3,543,405 na 6 Nọvemba 2026 (UTC; lee [ZIP 259](https://zips.z.cash/zip-0259)). Kemgbe ahụ, ZEC dị na pool Sprout ka enweghị ike imefu n’ihi na Azụmahia nke ụdị 4 anaghịzi adị irè (ZIP 2003). Maka nkọwa gbasara ụzọ e nwere ike isi weghachite ego, gụọ [Ịweghachi ego](../using-zcash/recovering-funds).
+> **Ịdọ aka ná ntị:** NU7 malitere ọrụ na mainnet n’ogo 3,543,405 na November 6, 2026 (UTC; lee [ZIP 259](https://zips.z.cash/zip-0259)). Kemgbe ahụ, ZEC dị na pool Sprout enweghịzi ike imefu n’ihi na Azụmahia nke ụdị 4 adịghịzi arụ ọrụ (ZIP 2003). Maka nkọwa gbasara ụzọ isi nwetaghachi ego, gụọ [Iweghachite ego](/using-zcash/recovering-funds).
 
-## Na nkenke
+## TL;DR
 
-* Sprout wepụtara Zcash, nke na-arụ ọrụ kemgbe genesis block na Ọktoba 28, 2016.
-* Ọ wepụtara Azụmahia nke e chebere echebe [shielded transactions] mbụ bara uru nke zk-SNARK: a na-ezo onye zitere, onye natara, na ego, netwọk ahụ nwekwara ike nyochaa Azụmahia ahụ.
-* Oke ọha ya sitere na Ceremony, nhazi mmadụ isii nke na-adị nchebe ma ọ bụrụ na ọbụna otu onye so na ya ebibie akụkụ nzuzo ya.
-* Sprout bụ ntọala maka mmelite ọ bụla mechara. ZIP 200 kpọrọ iwu ya consensus branch ID 0.
-* Kemgbe NU7, ZEC fọdụrụ na pool Sprout enweghị ike imefu. A kpọghị mkpụrụ ego ndị ahụ ọkụ. Lee [Iweghachi ego](/using-zcash/recovering-funds).
+* Sprout malitere ọrụ Zcash, ọ na-arụkwa ọrụ kemgbe block mbụ na October 28, 2016.
+* Ọ webatara Azụmahia nke e chebere echebe mbụ bara uru na zk-SNARK: a na-ezo onye zitere ya, onye natara ya na ego ole ọ bụ, netwọk ahụ nwekwara ike ịchọpụta na Azụmahia ahụ ziri ezi.
+* Usoro ọha ya sitere na Emume ahụ, nhazi nke mmadụ isii sonyere na ya, nke na-adịkwa nchebe ma ọ bụrụ na otu onye so na ya ebibie akụkụ nzuzo ya.
+* Sprout bụ ntọala maka network upgrade niile sochirinụ. ZIP 200 kpọrọ iwu ya consensus branch ID 0.
+* Kemgbe NU7, ZEC fọdụrụ na pool Sprout enweghịzi ike imefu. Ebibighị ego ndị ahụ. Lee [Iweghachite ego](/using-zcash/recovering-funds).
 
-## Nkọwa Isiazụ
+## Nkọwa bụ isi
 
-Ihe ị ga-amụta: Sprout bụ ebe Zcash malitere, oge mbụ ego nzuzo [private], nke a pụrụ ịkwado, ji arụ ọrụ na blockchain dị ndụ.
+Ihe ị ga-amụta: Sprout bụ ebe Zcash malitere, nke mbụ e jiri ego nzuzo a pụrụ ịchọpụta na blockchain na-arụ ọrụ.
 
-Sprout bụ mwepụta mbụ nke netwọk Zcash, ọ bụghị [network upgrade](../start-here/network-upgrades) nke mechara. Ọ malitere ịrụ ọrụ na genesis block n’Ọktoba 28, 2016. Ọ nweghị ZIP nwere nọmba nke na-akọwa Sprout: usoro ZIP malitere mgbe e mesịrị na Overwinter, ya mere a kọwara Sprout site na Nkọwapụta Usoro Zcash mbụ na usoro Zerocash nke e wuru ya n’elu ya. [Electric Coin Company](../zcash-organizations/electric-coin-company) (nke bụ Zerocoin Electric Coin Company n’oge ahụ), nke Zooko Wilcox duziri, wuru ma wepụta ya. Sprout webatara Azụmahia nke e chebere echebe [shielded transactions] mbụ bara uru nke zk-SNARK na pool nke e chebere echebe [shielded pool] mbụ, ka ndị mmadụ nwee ike izipu ZEC ebe ezoro onye zitere, onye natara, na ego, ma netwọk ka na-enyocha na ngụkọta itule ha ziri ezi. Aha ahụ gosiri chain na-eto eto nke otu ahụ tụrụ anya na ọ ga-eto.
+Sprout bụ mmalite mbụ nke netwọk Zcash, ọ bụghị [network upgrade](/start-here/network-upgrades) e mere n’oge ọzọ. Ọ malitere ọrụ na block mbụ na October 28, 2016. Ọ dịghị ZIP nwere nọmba na-akọwa Sprout: usoro ZIP malitere mgbe e mesịrị na Overwinter, ya mere a na-akọwa Sprout site na Nkọwapụta Protocol mbụ Zcash na usoro iwu Zerocash e ji wuo ya. Ndị otu [Electric Coin Company](/zcash-organizations/electric-coin-company) (nke a na-akpọ Zerocoin Electric Coin Company n’oge ahụ), nke Zooko Wilcox duziri, bụ ndị wuru ma wepụta ya. Sprout webatara Azụmahia nke e chebere echebe mbụ bara uru na zk-SNARK na pool mbụ e chebere echebe, nke mere ka ndị mmadụ nwee ike izipu ZEC ka a na-ezo onye zitere ya, onye natara ya na ego ole ọ bụ, ebe netwọk ahụ ka na-enyocha na ngụkọta ego ndị ahụ dabara. Aha ahụ gosiri chain na-eto eto nke ka na-eto eto, nke otu ahụ tụrụ anya na ọ ga-etokwa.
 
-Ihe mere nke a ji dị mkpa. Blockchain ọha niile tupu Sprout na-egosi Kwụọ ụhwọ gị n'ihu ọha: onye ọ bụla pụrụ ịhụ onye kwụrụ onye na ego ole. Sprout bụ netwọk permissionless mbụ dị ndụ nke zoro nkọwa ndị ahụ ma ka na-egosi na ọ dịghị onye na-aghọ aghụghọ. Nke a dị mkpa maka Nzuzo ego nkịtị, ụdị Nzuzo ị na-atụ anya n'aka ego nkịtị ma ọ bụ nkwupụta ụlọ akụ onye ọzọ na-enweghị ike ịgụ. Ọ gosikwara na Nzuzo on-chain siri ike pụrụ ịrụ ọrụ n'ezi ndụ, karịa atụmatụ dị na akwụkwọ. Emume trusted setup nke mere ka o kwe omume ghọrọ ebe nrụtụ aka maka ọrụ cryptography ndị mechara, na usoro proof dị nwayọ ma na-achọ ebe nchekwa ukwuu nke Sprout wepụtara bụ kpọmkwem ihe kpaliri ndị otu ahụ iwulite Sapling afọ abụọ ka e mesịrị.
+Ihe mere nke a ji dị mkpa. Tupu Sprout, blockchain ọha niile na-egosi Kwụọ ụhwọ gị n’ihu ọha: onye ọ bụla nwere ike ịhụ onye kwụrụ onye ọzọ ụgwọ na ego ole ọ kwụrụ. Sprout bụ netwọk permissionless mbụ dị ndụ nke zoro nkọwa ndị ahụ, ma ka na-enye proof na ọ dịghị onye na-aghọgbu. Nke a dị mkpa maka Nzuzo ego nkịtị, ụdị Nzuzo ị na-atụ anya inweta site na ego akwụkwọ ma ọ bụ nkwupụta ụlọ akụ nke onye ọzọ na-enweghị ike ịgụ. O gosikwara na Nzuzo siri ike nke on-chain nwere ike ịrụ ọrụ n’eziokwu, ọ bụghị naanị ịbụ atụmatụ dị n’akwụkwọ. Emume trusted setup nke mere ka o kwe omume ghọrọ ihe atụ e ji atụ ọrụ cryptography ndị e mesịrị, usoro proof nke na-eji ebe nchekwa buru ibu ma na-ewe oge Sprout wepụtara bụkwa ihe kpaliri otu ahụ iwulite Sapling afọ abụọ ka e mesịrị.
 
-### Pool mbụ nke e chebere echebe [First shielded pool]
+### Pool mbụ e chebere echebe
 
-Sprout mepụtara ụdị Adreesị akpa ego abụọ. Adreesị Oha (t-addresses) na-arụ ọrụ dịka Bitcoin, ebe nkọwa ya na-apụta ìhè na ledger ọha. Adreesị nke e chebere echebe (z-addresses) na-eziga ego n'ime Sprout [nke e chebere echebe pool](../using-zcash/shielded-pools), ebe onye zitere ya, onye natara ya, na ego ole ka na-ezo. Ihe nzuzo ya bụ [zk-SNARKs](../zcash-tech/zk-snarks), zero-knowledge proofs nke na-ekwe ka Azụmahia gosi na ọ dị irè, na-enweghị mmefu ugboro abụọ na ngụkọta ego ziri ezi, n'ekpugheghị nkọwa ọ bụla. Sprout bụ oge mbụ nke a ji arụ ọrụ n'ahịa na cryptocurrency dị ndụ.
+Sprout kere ụdị Adreesị akpa ego abụọ. Adreesị Oha (t-addresses) na-arụ ọrụ ka nke Bitcoin, ebe nkọwa ya na-apụta n’akwụkwọ ndekọ ọha. Adreesị nke e chebere echebe (z-addresses) na-eziga ego n’ime Sprout [pool nke e chebere echebe](/using-zcash/shielded-pools), ebe a na-ezo onye zitere ego, onye natara ya na ego ole ọ bụ. Ihe na-eme ka nke a kwe omume bụ [zk-SNARKs](/zcash-tech/zk-snarks), proof zero-knowledge nke na-eme ka Azụmahia gosipụta na ọ dị mma, na-enweghị imefu ego ugboro abụọ nakwa na ngụkọta ego dabara, n’agbanyeghị na e kpugheghị nkọwa ọ bụla. Sprout bụ nke mbụ e ji nke a rụọ ọrụ n’ezi ọnọdụ, na cryptocurrency dị ndụ.
 
 ![Transparent transactions expose sender, receiver, and amount, while Sprout shielded transactions hide all three yet stay verifiable](/content-images/sprout-shielded-vs-transparent-61d3b1980c.webp)
 
-### Emume
+### Emume ahụ
 
-zk-SNARKs dị na Sprout chọrọ otu mkpụrụọdụ ọha, ma imepụta ha n'enweghị nsogbu chọrọ nhazi otu ugboro a kpọrọ Emume ahụ. Ndị sonyere isii nọ n'ebe dị iche iche, ndị dị anya n'ebe ibe ha nọ, nke ọ bụla mepụtara mpempe nzuzo a kpọrọ toxic waste. Ọ bụrụ na onye ọ bụla achịkọta mpempe niile ọzọ, ha nwere ike ịmepụta ZEC n'enweghị ihe ọ bụla. Nhazi ahụ gbanwere ihe egwu ahụ ka ọ bụrụ iwu dị mfe: ọ bụrụhaala na opekata mpe otu onye sonyere bibiri mpempe ya, a pụghị iwughachi nzuzo zuru oke, ya mere ime ego adịgboroja agaghị ekwe omume. Ndị sonyere a kpọrọ aha n'ihu ọha gụnyere Zooko Wilcox, Andrew Miller, Peter Van Valkenburgh, Peter Todd, na Derek Hinch nke NCC Group. Otu onye sonyere họọrọ ịnọ n'amaghị aha.
+zk-SNARKs dị na Sprout chọrọ usoro ọha, imepụta ha n’ụzọ dị nchebe chọkwara nhazi otu ugboro a kpọrọ Emume ahụ. Onye ọ bụla n’ime mmadụ isii sonyere, nọ n’ebe dị iche iche ma dị anya, mepụtara otu akụkụ nzuzo a na-akpọ ihe mkpofu na-egbu egbu. Ọ bụrụ na onye ọ bụla achịkọta akụkụ niile ọzọ, ọ ga-enwe ike imepụta ZEC n’efu. Nhazi ahụ mere ka ihe ize ndụ a bụrụ iwu dị mfe: ọ bụrụhaala na opekata mpe otu onye so na ya bibiri akụkụ nke ya, a gaghị enwe ike iwughachi nzuzo ahụ dum, ya mere aghụghọ agaghị ekwe omume. Ndị sonyere a kpọpụtara aha ha n’ihu ọha gụnyere Zooko Wilcox, Andrew Miller, Peter Van Valkenburgh, Peter Todd na Derek Hinch nke NCC Group. Otu onye sonyere họọrọ ịnọ n’amaghị aha.
 
 ![The Ceremony: six participants generate private shards, then destroy the toxic waste, leaving only the public Sprout parameters](/content-images/sprout-ceremony-flow-ae16f6282a.webp)
 
 ### Mmalite
 
-Sprout bụ ntọala nke mgbanwe ọ bụla sochirinụ na-ewukwasị. Mgbe usoro network upgrade bịara na Overwinter, ọ kpọrọ iwu mbụ ahụ consensus branch ID 0, nke pụtara nnọọ na etinyebeghị upgrade ọ bụla. Ihe niile kemgbe ahụ (Overwinter, Sapling, Blossom, Heartwood, Canopy, NU5, NU6, na ihe ndị sochirinụ) dị na chain nke Sprout malitere. A mara ọkwa mmalite ahụ n’ọnwa Ọgọọst 2016 maka genesis n’October 28; Emume ahụ mere n’izu ndị bu ya ụzọ, oge edere kpọmkwem n’ime genesis block na-ekwu October 28, 2016, na 07:56 UTC.
+Sprout bụ ntọala mgbanwe niile sochirinụ dabere na ya. Mgbe usoro network upgrade bịara na Overwinter, o kpọrọ iwu mbụ ahụ consensus branch ID 0, nke pụtara naanị na etinyebeghị upgrade ọ bụla. Ihe niile sochirinụ (Overwinter, Sapling, Blossom, Heartwood, Canopy, NU5, NU6, na ndị ọzọ) dị n’elu chain Sprout malitere. A mara ọkwa mmalite ahụ na August 2016, ka block mbụ pụta na October 28; Emume ahụ mere n’ime izu ndị bu ya ụzọ, oge e debere n’ime koodu block mbụ na-egosikwa October 28, 2016, n’elekere 07:56 UTC.
 
 ![Timeline from the August 2016 announcement through the parameter Ceremony to the October 28, 2016 Sprout launch](/content-images/sprout-timeline-348766352a.webp)
 
-## Nlele anya / Ntụnyere
+## Ihe a na-ahụ anya / Ntụnyere
 
-Sprout na-arụ ọrụ dị ka ụlọ ọrụ nzipu ozi mbụ nke mgbidi ya bụ iko. Onye ọ bụla nwere ike ịhụ ka akwụkwọ ozi si abata ma si apụta, onye ọ bụla nwekwara ike ịlele na akwụụrụ stempu ọ bụla ụgwọ. Ọ dịghị onye nwere ike ịgụ aha ndị dị na envelopu ma ọ bụ hụ ihe dị n'ime.
+Sprout na-arụ ọrụ ka ụlọ ọrụ nzipu ozi mbụ nwere mgbidi enyo. Onye ọ bụla nwere ike ikiri akwụkwọ ozi ka a na-etinye ma na-ewepụta, onye ọ bụla nwekwara ike ịchọpụta na akwụla stampụ ọ bụla. Ọ dịghị onye nwere ike ịgụ aha ndị dị n’elu envelopu ma ọ bụ hụ ihe dị n’ime ya.
 
-Emume ahụ na-arụ ọrụ dịka ebu stampụ ukwu e gbubisịrị ụzọ isii ma nyefee ndị mmadụ isii nọ n'obodo dị iche iche. Onye ọ bụla na-agbazekwa mpempe nke ya mgbe ọrụ ahụ gwụchara. Ọ bụrụ na ọbụna otu mpempe efuo, ọ nweghị onye pụrụ iwughachi ebu ahụ ma bipụta stampụ adịgboroja.
+Emume ahụ dị ka e kewara ihe e ji akpụ stampụ ukwu ụzọ isii, nyezie mmadụ isii bi n’obodo dị iche iche. Onye ọ bụla na-agbaze akụkụ nke ya mgbe ọrụ ahụ gwụchara. Ọ bụrụgodị na otu akụkụ efuo, ọ dịghị onye ga-enwe ike iwughachi ihe ahụ akpụzi stampụ ma bipụta stampụ adịgboroja.
 
-## Mmejọ Ndị A Na-ahụkarị
+## Mmejọ ndị a na-emekarị
 
-- **Ịkpọ Sprout network upgrade.** Sprout bụ mmalite n'onwe ya. Ọ na-arụ ọrụ kemgbe block 0, yabụ na o nweghị ogo mmalite.
-- **Ịchọ Sprout ZIP.** Usoro ZIP malitere mgbe e mesịrị site na Overwinter. A kọwara Sprout site na Nkọwapụta Protocol nke Zcash na nhazi Zerocash.
-- **Iche na ị ghaghị ịtụkwasị ndị isii sonyere na Emume ahụ obi.** Otu onye sonyere eziokwu nke bibiri akụkụ nke ya ezuru iji wepụ proof ZEC e mepụtara aghụghọ.
-- **Iche na e-akpa ego gị na-eji pool Sprout taa.** Ọtụtụ e-akpa ego na-eji pool nke e chebere echebe ọhụrụ malite na Sapling gaa n'ihu.
-- **Ịtụ anya ibupụ ZEC n'ime Sprout mgbe NU7 gasịrị.** Azụmahia ụdị 4 adịkwaghị irè, yabụ enweghị ike imefu ego Sprout na netwọk ugbu a.
+- **Ịkpọ Sprout network upgrade.** Sprout bụ mmalite ahụ n’onwe ya. Ọ na-arụ ọrụ kemgbe block 0, ya mere o nweghị ogo mmalite.
+- **Ịchọ Sprout ZIP.** Usoro ZIP malitere mgbe e mesịrị na Overwinter. A na-akọwa Sprout site na Nkọwapụta Protocol Zcash na usoro iwu Zerocash.
+- **Iche na ị ga-atụkwasị ndị sonyere Emume isii niile obi.** O zuru ezu ma ọ bụrụ na otu onye na-ekwu eziokwu bibie akụkụ nke ya iji gbochie imepụta ZEC n’ụzọ aghụghọ.
+- **Iche na e-akpa ego gị na-eji pool Sprout taa.** Ọtụtụ e-akpa ego na-eji pool ọhụrụ e chebere echebe, malite na Sapling.
+- **Ịtụ anya na ị ga-ebupụ ZEC na Sprout mgbe NU7 gasịrị.** Azụmahia ụdị 4 adịghịzi arụ ọrụ, ya mere enweghị ike imefu ego Sprout na netwọk dị ugbu a.
+
+## Ihe mere Sprout na 2026
+
+Sprout kwụsịrị ịnakwere ego ọhụrụ mgbe [Canopy](/zcash-tech/canopy) malitere ọrụ na 2020. NU7 mechiri ụzọ ikpeazụ e nwere isi jiri mefu ihe fọdụrụ.
+
+1. **September 2026:** na ntuli aka ndị ji mkpụrụ ego NU7, ndị ntuli aka kwadoro ịkwụsị Azụmahia Sprout. Lee [Ịtụ vootu ndị ji mkpụrụ ego e chebere echebe](/zcash-tech/shielded-coinholder-voting).
+2. **November 6, 2026:** NU7 malitere ọrụ na block 3,543,405. Ọ na-ajụ Azụmahia ụdị 4, naanị ụdị Azụmahia nwere ike imefu ego Sprout ([ZIP 2003](https://zips.z.cash/zip-2003)).
+3. **Mgbe nke ahụ gasịrị:** ihe dị ka 12,224 ZEC fọdụrụ na pool, dị ka ZecStats nke [CoinCentral](https://coincentral.com/zcash-nu7-mainnet-activation-sprout-freeze) zoro aka na ya si kwuo. Otu izu tupu mgbe ahụ, ihe dị ka 22,263 ZEC ka fọdụrụ, dị ka [CoinDesk](https://www.coindesk.com/tech/2026/11/05/zcash-is-about-to-freeze-usd16-million-in-its-oldest-privacy-pool) si kwuo.
+
+A pụghị imefu mkpụrụ ego ndị ahụ n’okpuru iwu dị ugbu a, ọbụna onye nwere igodo ziri ezi. Edebeghị ha ọkụ, ha ka dịkwa n’ime mkpokọta ego e wepụtara. ZIP 2003 na-ahapụ ohere ime ka e nwee ike ịnweta ha ọzọ site na upgrade ga-eme n’ọdịnihu, ma dọọ aka ná ntị na o nwere ike ghara ikwe omume ịmalite imefu ha ọzọ. Sean Bowe atụpụtala usoro mgbake nke ndị nwe ya ga-eji proof na ha bụ ndị nwe ego ahụ, bufee ego ahụkwa n’ime pool a na-akwado, ma akwadobeghị usoro mgbake ọ bụla. Adreesị Sprout na-amalite na "zc", nke na-enyere aka mgbe a na-enyocha ndekọ e-akpa ego ochie.
 
 ## Nkọwa okwu
 
-| Okwu | Nkọwa dị mfe n'asụsụ Bekee |
+| Okwu | Ihe ọ pụtara n’asụsụ dị mfe |
 |---|---|
-| zk-SNARK | Zero-knowledge proof nke na-egosi na Azụmahia dị irè n'ekpugheghị onye zitere ya, onye natara ya, ma ọ bụ ego ole |
-| Shielded pool | Akụkụ nzuzo nke Zcash ebe ego ole na ndị metụtara ya zoro ezo. Sprout pool bụ nke mbụ |
-| z-address and t-address | z-address bụ nke e chebere echebe ma na-edobe nkọwa na nzuzo. t-address bụ Oha ma na-egosi nkọwa na ledger ọha |
-| The Ceremony | Nhazi nke ọtụtụ ndị mere na 2016 nke mepụtara mkpụrụọdụ ọha nke Sprout ma mesịa tufuo toxic waste |
-| Toxic waste | Mpempe igodo nzuzo sitere na Emume ahụ a ga-ebibi ka a ghara inwe ike ịmepụta ZEC adịgboroja |
+| zk-SNARK | Proof zero-knowledge nke na-egosi na Azụmahia ziri ezi n’ekpugheghị onye zitere ya, onye natara ya ma ọ bụ ego ole ọ bụ |
+| Pool nke e chebere echebe | Akụkụ nzuzo nke Zcash ebe a na-ezo ego ole na ndị sonyere na ya. Pool Sprout bụ nke mbụ |
+| z-address na t-address | A na-echebe z-address, a na-ezokwa nkọwa ya. t-address bụ Oha, nkọwa ya na-apụtakwa n’akwụkwọ ndekọ ọha |
+| Emume ahụ | Nhazi nke ọtụtụ ndị sonyere na ya na 2016, nke mepụtara usoro ọha Sprout wee tụfuo ihe mkpofu na-egbu egbu |
+| Ihe mkpofu na-egbu egbu | Akụkụ igodo nzuzo sitere na Emume ahụ nke a ga-ebibi ka a ghara imepụta ZEC n’ụzọ aghụghọ |
 | Consensus branch id 0 | Aha e nyere iwu Sprout, nke pụtara ntọala tupu network upgrade ọ bụla |
 
 ## Ajụjụ ndị a na-ajụkarị
 
-Sprout ọ na-agbanwe ZEC m ma ọ bụ Nzuzo m taa? Mba. Sprout bụ akụkọ ihe mere eme, mmalite nke malitere chain e-akpa ego ZEC gị bi n'elu. Ego gị na Nzuzo gị taa dabere na e-akpa ego na nke e chebere echebe pool ị na-eji ugbu a, ọ bụghị n'ihe ọ bụla ị ga-eme gbasara Sprout.
+Sprout ọ na-agbanwe ZEC m ma ọ bụ Nzuzo m taa? Ọ bụ naanị ma ọ bụrụ na ị ka nwere ZEC n’ime pool Sprout. NU7 mere ka ZEC ahụ ghara inwe ike imefu na November 6, 2026. Ọ naghị emetụta ZEC dị na pool ọhụrụ, Nzuzo gị n’ebe ahụkwa dabere na e-akpa ego na pool ị na-eji ugbu a.
 
-Gịnị mere na ọnụọgụ ZIP adịghị maka Sprout? Usoro ZIP bidoro mgbe e mesịrị, ya na nkwalite Overwinter. Sprout bụ mbido mbụ, nke nkọwapụta Usoro Zcash na owuwu Zerocash o dabere na ya kọwara. ZIP 200 kpọtụrụ naanị Sprout mgbe e lechara anya azụ, dịka ID alaka consensus 0, ntọala dị tupu nkwalite ọ bụla.
+Enwere m ike ịweghachite ZEC fọdụrụ na Sprout? Ọ bụghị ugbu a. Akwadobeghị usoro mgbake ọ bụla. ZIP 2003 na-ahapụ ohere iweghachi ohere iji nweta ha site na upgrade ga-eme n’ọdịnihu, ma dọọ aka ná ntị na o nwere ike ọ gaghị eme, Sean Bowe atụpụtawokwa usoro mgbake. Edebeghị mkpụrụ ego ndị ahụ ọkụ.
 
-Ọ dị m mkpa ịtụkwasị ndị mmadụ isii nọ na Emume [Ceremony] ahụ obi? E wuru nhazi [setup] ahụ ka naanị otu n’ime ha kwesịrị ịbụ onye eziokwu. Onye ọ bụla jidere mpempe nzuzo, ma ọ bụrụhaala na otu onye sonyere bibiri nke ya, a pụghị iwughachi nzuzo ahụ dum, ọ dịghịkwa onye pụrụ ịkpụpụta ZEC. A kpọpụtala aha ndị sonyere ise n’ihu ọha, otu onye anọgidekwara na-enweghị aha.
+Gịnị mere na e nweghị nọmba ZIP maka Sprout? Usoro ZIP malitere mgbe e mesịrị, na upgrade Overwinter. Sprout bụ mmalite mbụ, a na-akọwakwa ya na Nkọwapụta Protocol Zcash na usoro iwu Zerocash e ji wuo ya. ZIP 200 kpọtụrụ Sprout naanị mgbe e mesịrị, dịka consensus branch ID 0, ya bụ ntọala tupu upgrade ọ bụla.
 
-Sprout pool ọ bụ nke e-akpa ego m na-eji ugbu a? Eleghị anya ọ bụghị. Sprout bụ nke e chebere echebe pool mbụ, mana upgrades ndị mechara dịka Sapling webatara nhazi nke e chebere echebe ngwa ngwa, ọtụtụ e-akpa ego na-ejikwa pool ọhụrụ taa. Sprout ka dị mkpa dịka ọrụ gosiri na Azụmahia nzuzo, nke a pụrụ ịkwado, nwere ike ịrụ ọrụ na netwọk dị ndụ.
+Ọ dị m mkpa ịtụkwasị mmadụ isii nọ na Emume ahụ obi? E mere nhazi ahụ ka otu onye n’ime ha na-ekwu eziokwu zuo ezuo. Onye ọ bụla nwere otu akụkụ nzuzo, ọ bụrụhaala na otu onye so na ya bibiri nke ya, a gaghị enwe ike iwughachi nzuzo ahụ dum, ọ dịghịkwa onye ga-enwe ike imepụta ZEC n’ụzọ aghụghọ. A kpọpụtala aha mmadụ ise sonyere n’ihu ọha, otu onye ọzọ ahọrọla ịnọ n’amaghị aha.
 
-Gịnị mere Sprout ji dị iche na Bitcoin? Bitcoin na-etinye Kwụọ ụhwọ ọ bụla na ledger ọha ebe ego ole na Adreesị akpa ego pụtara ìhè. Sprout gbakwụnyere Azụmahia nke e chebere echebe nke na-ezo onye zitere ya, onye natara ya, na ego ole, ebe ọ ka na-ekwe netwọk ịkwado na Azụmahia ahụ dị irè. Ọ jigidere Adreesị akpa ego Oha kwa, ya mere ụdị abụọ ahụ bi n'otu chain.
+Pool Sprout ọ bụ nke e-akpa ego m na-eji ugbu a? O yikarịrị ka ọ bụghị. Sprout bụ pool mbụ e chebere echebe, ma upgrades ndị sochirinụ dị ka Sapling webatara usoro nchebe ngwa ngwa, ọtụtụ e-akpa ego na-ejikwa pool ọhụrụ taa. Sprout ka dị mkpa dịka ọrụ gosipụtara na Azụmahia nzuzo nke a pụrụ ịchọpụta nwere ike ịrụ ọrụ na netwọk dị ndụ.
 
-## Nwalee nghọta gị
+Gịnị mere Sprout ji dị iche na Bitcoin? Bitcoin na-etinye Kwụọ ụhwọ niile n’akwụkwọ ndekọ ọha, ebe ego ole na Adreesị akpa ego pụtara ìhè. Sprout gbakwunyere Azụmahia e chebere echebe nke na-ezo onye zitere ya, onye natara ya na ego ole ọ bụ, ma ka na-eme ka netwọk ahụ nwee ike ịchọpụta na Azụmahia ahụ ziri ezi. O dokwara Adreesị Oha, ya mere ụdị abụọ ahụ dị n’otu chain.
 
-A na-akpọkarị Sprout network upgrade nke nwere ogo mmegharị. Gịnị mere nke ahụ ji bụrụ na ọ naghị ezucha oke?
+## Nyochaa nghọta gị
+
+A na-akpọkarị Sprout network upgrade nwere ogo mmalite. Gịnị mere nke a na-ezughị oke?
 
 <details>
 <summary>Azịza</summary>
 
-Sprout bụ mwepụta mbụ nke Zcash, ọ bụghị nkwalite e mere ka e mesịrị. Ọ nọwo na-arụ ọrụ kemgbe genesis block (block 0) na Ọktoba 28, 2016, ya mere enweghị ogo mmalite a ga-atụ aka na ya. Usoro network upgrade bịara ka e mesịrị wee kpọọ iwu Sprout dịka consensus branch ID 0, ntọala tupu nkwalite ọ bụla.
+Sprout bụ mmalite mbụ nke Zcash, ọ bụghị upgrade e mere mgbe e mesịrị. Ọ na-arụ ọrụ kemgbe block mbụ (block 0) na October 28, 2016, ya mere o nweghị ogo mmalite a ga-ezo aka na ya. Usoro network upgrade bịara mgbe e mesịrị, kpọọ iwu Sprout consensus branch ID 0, ya bụ ntọala tupu upgrade ọ bụla.
 </details>
 
-### Akụrụngwa
+### Ihe ndị ọzọ
 
 [ZIP 200: Usoro Network Upgrade](https://zips.z.cash/zip-0200)
 
-[Zcash network upgrades](https://z.cash/upgrade/)
+[Zcash network upgrade](https://z.cash/upgrade/)
 
 [Electric Coin Company: Mmalite Zcash Sprout](https://electriccoin.co/blog/zcash-sprout-launch/)
 
 [Electric Coin Company: Nhazi Emume ahụ](https://electriccoin.co/blog/the-design-of-the-ceremony/)
 
-### Hụ kwa
+[ZIP 2003](https://zips.z.cash/zip-2003)
 
-[Nke e chebere echebe Pools](../using-zcash/shielded-pools)
+[CoinDesk: Zcash na-achọ ịkpọchi $16 nde n’ime pool Nzuzo ya kacha ochie](https://www.coindesk.com/tech/2026/11/05/zcash-is-about-to-freeze-usd16-million-in-its-oldest-privacy-pool)
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+### Lee kwa
 
-[Zcash Network Upgrades](../start-here/network-upgrades)
+[Pool ndị e chebere echebe](/using-zcash/shielded-pools)
 
-[Gịnị bụ ZEC na Zcash](../start-here/what-is-zec-and-zcash)
+[zk-SNARKs](/zcash-tech/zk-snarks)
 
-[Electric Coin Company](../zcash-organizations/electric-coin-company)
+[Zcash Network Upgrade](/start-here/network-upgrades)
 
-## Peeji Ndị Metụtara
+[Gịnị bụ ZEC na Zcash](/start-here/what-is-zec-and-zcash)
 
-- [Overwinter](/zcash-tech/overwinter): network upgrade mbụ mgbe Sprout gachara.
-- [Sapling](/zcash-tech/sapling): nhazi nke e chebere echebe [shielded] nke ọsọ ya ka elu nke soro Sprout.
-- [zk-SNARKs](/zcash-tech/zk-snarks): proof ndị na-eme ka Azụmahia [transaction] nke Sprout bụrụ nke Nzuzo [privacy] ma nwee ike inyocha.
-- [Pools nke e chebere echebe](/using-zcash/shielded-pools): otu pool nke Sprout si atụnyere pool ndị a na-eji taa.
-- [NU7](/zcash-tech/nu7): network upgrade nke kwụsịrị imefu ego site na pool nke Sprout.
-- [Ịnwetaghachi Ego](/using-zcash/recovering-funds): ndabere banyere nhọrọ maka ego fọdụrụ ochie.
+[Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+## Ibe ndị metụtara ya
+
+- [Overwinter](/zcash-tech/overwinter): network upgrade mbụ sochiri Sprout.
+- [Sapling](/zcash-tech/sapling): usoro e chebere echebe dị ngwa karịa nke sochiri Sprout.
+- [zk-SNARKs](/zcash-tech/zk-snarks): proof ndị na-eme ka Azụmahia Sprout bụrụ nke nzuzo ma bụrụkwa nke a pụrụ ịchọpụta.
+- [Pool ndị e chebere echebe](/using-zcash/shielded-pools): otú pool Sprout si dị iche na pool ndị a na-eji taa.
+- [NU7](/zcash-tech/nu7): upgrade kwụsịrị imefu ego na pool Sprout.
+- [Iweghachite ego](/using-zcash/recovering-funds): nkọwa gbasara ụzọ a ga-esi edozi ego ochie fọdụrụ.
 
 ---
 
-Usoro: [Ndepụta Network Upgrades](../start-here/network-upgrades) · Nke na-esote: [Overwinter](../zcash-tech/overwinter)
+Usoro: Ndepụta [Network Upgrade](/start-here/network-upgrades) · Nke na-esote: [Overwinter](/zcash-tech/overwinter)

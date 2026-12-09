@@ -2,187 +2,137 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
 </a>
 
-# Zcash 价值池 [Value Pools]
+# Zcash 价值池
 
 ## TL;DR
 
-- Zcash 目前有 **5 个价值池**：Sprout（旧版）、Sapling、Orchard（仅可支出）、Ironwood以及透明池。
-- **Ironwood** 是当前主要的屏蔽 [shielded] pool，自 2026 年 7 月 28 日 NU6.3 升级以来已启用。
-- **Orchard** 现为**仅可支出**：无法再有新价值进入，其中的现有资金会迁移至 Ironwood。
-- **Sapling**（以 `zs` 开头的 z 地址）仍获广泛支持，并继续保护大量屏蔽的 ZEC。
-- **透明**地址（t...）不提供交易隐私，运行方式与 Bitcoin 类似。
-- **Sprout** 是一个已停止积极使用的旧版屏蔽 pool。
-- 从 Orchard 到 Ironwood 的迁移正在**进行中**，并由 turnstile 公开审计。
-- 为获得最强的隐私保障，用户应在可能的情况下继续优先使用**屏蔽到屏蔽（z → z）**交易。
+- Zcash 有 **5 个价值池 [value pools]**：透明、Sprout、Sapling、Orchard 和 Ironwood。
+- **Ironwood** 是最新的屏蔽池 [shielded pool]。它于 2026 年 7 月 28 日在区块 [block] 3,428,143 随 NU6.3 激活，新的屏蔽价值会进入该池。
+- **Orchard** 是**仅可花费**的：不能再有新的价值进入，已有资金仍可花费，并迁移到 Ironwood。
+- **Sapling**（以 `zs` 开头的地址 [address]）仍可使用，并得到广泛支持。
+- **Sprout** 是 2016 年推出的首个屏蔽池。较新的钱包 [wallet] 主要支持 Sapling 和 Ironwood。
+- **透明**地址（`t...`）的运作方式与 Bitcoin 相同：所有信息都是公开的。
+- 在不同池之间转移价值是公开的，并由 turnstile 统计。隐私性最强的支付 [payment] 始终留在屏蔽池内。
 
+## 什么是价值池？
 
-<br/>
+Zcash 将资金存放在称为**价值池**的独立记账系统中。每个池都有自己的密码学规则和隐私属性。协议会跟踪每个池中的价值，并检查池间的每次转移，因此某个池中的漏洞无法在另一个池中凭空创造代币。
 
-## 了解 Zcash 价值池
+| pool | 隐私 | 说明 |
+| --- | --- | --- |
+| 透明 | 无 | 与 Bitcoin 类似，是公开的。地址以 `t` 开头。 |
+| Sprout | 屏蔽 | 最初的池，于 2016 年 10 月 28 日推出。 |
+| Sapling | 屏蔽 | 于 2018 年 10 月 28 日推出。地址以 `zs` 开头。 |
+| Orchard | 屏蔽 | 于 2022 年 5 月 31 日随 NU5 激活。Ironwood 之后仅可花费。 |
+| Ironwood | 屏蔽 | 于 2026 年 7 月 28 日随 NU6.3 激活。新的屏蔽价值会进入该池。 |
 
-Zcash 将资金划分为称为价值池的不同记账系统。每个 pool 都有自己的密码学规则和隐私属性，同时协议会追踪它们之间流动的总价值。
-
-如今，网络包含 5 个主要价值池：
-
-- 透明池 — 公开且在链上完全可见。
-- Sapling — 第一个被广泛采用的现代屏蔽 pool，仍在使用中。
-- Orchard — 之前主要的屏蔽 pool，现仅可支出。
-- Ironwood — 当前主要的屏蔽 pool，由 NU6.3 引入。
-- Sprout — 于 2016 年随 Zcash 推出的原始屏蔽 pool。
-  
-
-
-随着 Zcash 的发展，可能会引入新的屏蔽 pool，以在保持与现有资金兼容的同时，改善安全性、隐私、易用性和可审计性。
-
-<br/>
+你很少需要自己选择池。**统一地址 [unified address]**（`u1...`）会打包多个接收端，而你的钱包会为每笔支付选择合适的池。
 
 ![img1](/content-images/4ba8cca2-cea5-42d2-8ec2-2122b26f5144-9db37e245e.webp)
-图 1：显示截至 2025 年 10 月 29 日、Ironwood 启用前 3 个屏蔽 pool（Sprout、Sapling 和 Orchard）的图表
+图 1：截至 2025 年 10 月 29 日的 3 个屏蔽池（Sprout、Sapling 和 Orchard），当时 Ironwood 尚未激活
 
-<br/>
+## 各个池
 
-## 屏蔽池
+<h3 id="ironwood" class="text-3xl font-bold my-4">Ironwood</h3>
 
+Ironwood 于 2026 年 7 月 28 日在区块 3,428,143 激活，作为 NU6.3 网络升级 [network upgrade] 的一部分。
 
-1. <h3 id="ironwood" class="text-3xl font-bold my-4">Ironwood Pool</h3>
+它的诞生源于 2026 年 5 月在 Orchard 的证明 [proof] 系统中发现了一个漏洞。没有证据表明该漏洞曾被利用，但这一缺陷意味着仅凭证明无法确保屏蔽供应量是可靠的。网络没有原地修补，而是创建了一个采用修正电路的新池，并通过 turnstile 转移价值，同时公开统计每枚代币。这样的记账方式恢复了屏蔽供应量完全有储备支持的保证。
 
-Ironwood 是当前主要的屏蔽 pool。它于 2026 年 7 月 28 日在区块 3,428,143 处作为 NU6.3 网络升级的一部分启用，新屏蔽价值现存于此处。
+Ironwood 复用了 Orchard 的 Action 模型和 Halo 2 证明，因此在日常使用中表现相同。它有两项新特性：
 
-它之所以存在，是因为 2026 年 5 月在 Orchard 的证明系统中发现了一个漏洞。没有证据表明它曾被利用，但该缺陷意味着仅凭证明无法证实屏蔽供应量的健全性。网络没有就地修补，而是使用经修正的电路创建了新的 pool，并通过一个公开统计每枚硬币的 turnstile 转移价值。该记账机制恢复了屏蔽供应量被完全支持的保障。
+- 交易 [transaction] 使用 v6 格式。
+- Ironwood note 可在 [ZIP 2005](https://zips.z.cash/zip-2005) 下**通过量子计算恢复**：如果未来的量子计算机破解了当今的密码学，链上的记录仍可恢复。这是一种恢复路径，而非抗量子能力，并不适用于较早的池。
 
-Ironwood 复用了 Orchard 的 Action 模型和 Halo 2 证明，因此日常行为相同。新增了两项内容：交易使用 v6 格式，并且 Ironwood note 在 [ZIP 2005](https://zips.z.cash/zip-2005) 下具备**量子可恢复性**，这意味着如果未来的量子计算机破解当今密码学，硬币的链上记录仍可恢复。这是一条恢复路径，而不是量子抗性，并且不适用于较早的 pool。
+你不需要新地址。有关这次升级本身，请参阅 [Ironwood](/zcash-tech/ironwood)。
 
-您不需要新地址。统一地址会捆绑多个接收方，钱包会为您选择正确的 pool。
-
-____
-
-2. <h3 id="orchard" class="text-3xl font-bold my-4">Orchard Pool</h3>
-
+<h3 id="orchard" class="text-3xl font-bold my-4">Orchard</h3>
 
 ![img2](/content-images/a672e001-6dbc-4e76-ab31-0ed7d7d2ff72-93b5a23e5d.webp)
-图 2：显示截至 2025 年 10 月 29 日、Ironwood 启用前 Orchard pool 的图表
+图 2：截至 2025 年 10 月 29 日的 Orchard 池，当时 Ironwood 尚未激活
 
-<br/>
+Orchard 于 2022 年 5 月 31 日随 NU5 网络升级激活。它引入了一种无需可信设置的屏蔽协议，采用 **Actions**，而不是分别处理屏蔽输入和输出，并成为统一地址使用的主要池。
 
-Orchard 屏蔽池于 2022 年 5 月 31 日作为 NU5 网络升级的一部分启用。Orchard 引入了一种新的 [屏蔽协议](/zcash-tech/orchard) [shielded protocol]，消除了对可信设置的需求，并成为统一地址（UA）使用的主要屏蔽 pool。
+Ironwood 激活后，**Orchard 仅可花费**。不能再有新的价值进入。已有资金仍可花费，并通过 turnstile 转移到 Ironwood。钱包会处理转移，大多数钱包还允许你控制转移速度。每次从 Orchard 转出的金额都会显示在 blockchain 上，因此钱包如何拆分金额以及何时转移都会影响隐私。
 
-Orchard 通过减少交易元数据泄露，并引入基于 Action 而非传统屏蔽输入和输出的更灵活交易模型，显著改善了易用性、效率和隐私。
+如果你持有 Orchard 资金，请参阅 [Ironwood](/zcash-tech/ironwood)，了解这次迁移在实际中的影响。
 
-自 Ironwood 升级于 2026 年 7 月 28 日启用后，**Orchard 仅可支出**。新价值无法进入该 pool。已存于其中的资金仍可支出，并正通过 turnstile 迁移至 Ironwood。钱包会为您处理此事，但大多数钱包允许您在一定程度上控制迁移速度。每次从 Orchard 转出的金额都会显示在 blockchain 上，因此钱包如何拆分和安排迁移时间会影响隐私。
-
-如果您持有 Orchard 资金，请参阅 [Ironwood](/zcash-tech/ironwood)，了解迁移在实践中的含义。
-
-____
-
-3. <h3 id="sapling" class="text-3xl font-bold my-4">Sapling Pool</h3>
-
+<h3 id="sapling" class="text-3xl font-bold my-4">Sapling</h3>
 
 ![img3](/content-images/b1c6bb71-9356-45eb-8e4a-19d7cf1790ae-5e3051b082.webp)
-图 3：显示截至 2025 年 10 月 29 日、Ironwood 启用前 Sapling pool 的图表
+图 3：截至 2025 年 10 月 29 日的 Sapling 池，当时 Ironwood 尚未激活
 
-<br/>
+[Sapling](https://z.cash/upgrade/sapling) 于 2018 年 10 月 28 日推出。它让屏蔽交易的创建速度快到足以满足日常使用；相比之下，Sprout 交易创建起来又慢又复杂。
 
-[Zcash Sapling](https://z.cash/upgrade/sapling) 是对 Zcash 协议的一项升级，于 2018 年 10 月 28 日推出。它是对早期版本 Sprout 的重大改进，后者在隐私、效率和易用性方面存在一些限制。 
+Sapling 带来的改进：
 
-部分升级包括提升屏蔽地址的性能、改进 viewing key 以使用户能够查看传入和传出的交易而不暴露用户私钥，以及为硬件钱包在交易签名期间提供独立的零知识密钥。 
+- 创建屏蔽交易的速度大幅提升。
+- 提供 viewing keys，让你可以展示收款和付款活动，而不暴露花费密钥 [spending key]。
+- 提供独立密钥，让硬件钱包 [hardware wallet] 可以为屏蔽交易签名。
 
-与 Sprout 系列所需的较长时间相比，Zcash Sapling 使用户能够在短短数秒内完成私密交易。 
+Sapling 地址以 `zs` 开头。Sapling 不受 Orchard 仅可花费的影响：它仍可接收资金，屏蔽钱包也支持它。
 
-交易屏蔽增强了隐私，使第三方无法关联交易并确定正在转移的 ZEC 数量。Sapling 还通过降低生成私密交易的计算需求来改善易用性，使其更易于用户使用。
-
-Sapling 钱包地址以 "zs" 开头，这可在所有受支持的 Zcash 屏蔽钱包（Zkool、Zingo Wallet 等）中观察到，它们内置了 Sapling 地址。Zcash Sapling 在交易隐私和效率方面代表着技术上的重大进展，使 Zcash 成为重视隐私和安全的用户实用且有效的加密货币。
-
-____
-
-4. <h3 id="sprout" class="text-3xl font-bold my-4">Sprout Pool</h3>
-
+<h3 id="sprout" class="text-3xl font-bold my-4">Sprout</h3>
 
 ![img4](/content-images/956eceed-f4d6-4087-99d0-32a770449dda-a3cc45305e.webp)
-图 4：显示截至 2025 年 10 月 29 日、Ironwood 启用前 Sprout pool 的图表
+图 4：截至 2025 年 10 月 29 日的 Sprout 池，当时 Ironwood 尚未激活
 
-Sprout 是首个推出的开放、无需许可的零知识隐私协议。它于 2016 年 10 月 28 日推出。
+Sprout 是首个开放、无需许可的零知识隐私协议。它于 2016 年 10 月 28 日推出，其地址以 `zc` 开头。这个名称强调当时的软件还很年轻，仍在不断发展。
 
-Sprout 地址以其始终为 "zc" 的前两个字母识别。它被命名为 "Sprout"，主要是为了强调该软件是一个年轻、萌芽中的 blockchain，具有巨大的成长潜力并且开放开发。 
+Sprout 也是 [挖矿缓启动时期](https://electriccoin.co/blog/slow-start-and-mining-ecosystem/) 使用的池，这一时期影响了早期 ZEC 的分配方式。
 
-Sprout 曾被用作 [Zcash 慢启动挖矿](https://electriccoin.co/blog/slow-start-and-mining-ecosystem/) 的早期工具，这带来了 ZEC 的分配以及矿工的区块奖励。 
+随着屏蔽功能的使用日益增多，Sprout 被证明速度较慢，隐私和扩容能力也有限，因此促成了 Sapling 升级。如果你仍持有 Sprout 资金，请使用支持它的钱包，将资金转入较新的池。
 
-随着 Zcash 生态系统不断扩展、屏蔽交易数量增加，人们发现 Zcash Sprout 系列在用户隐私、交易扩容和处理方面变得受限且效率较低。这促成了网络修改和 Sapling 升级。 
-
----
-5. <h3 id="transparent" class="text-3xl font-bold my-4">透明 Pool</h3>
-<br/>
+<h3 id="transparent" class="text-3xl font-bold my-4">透明</h3>
 
 ![img5](/content-images/01de2907-b62d-4421-83d7-ea4908faa828-6f74b724ed.webp)
-图 5：显示截至 2025 年 10 月 29 日、Ironwood 启用前透明 pool 的图表
+图 5：截至 2025 年 10 月 29 日的透明池，当时 Ironwood 尚未激活
 
-<br/>
+透明池没有隐私保护。其地址以 `t` 开头，交易的运作方式与 Bitcoin 相同：支持多重签名，地址公开，发送方、接收方和金额都会显示在 blockchain 上。
 
-Zcash 透明 pool 未屏蔽且不具隐私性。Zcash 上的透明钱包地址以字母 "t" 开头，使用此类地址进行交易的隐私性非常低。
+许多中心化交易所使用透明地址进行 ZEC 充值和提现，因此，凡是涉及这类地址的支付，在对应的一侧都是公开的。与透明交易相比，创建屏蔽交易需要更多计算，因此有些服务仍会选择使用透明地址。
 
-Zcash 中的透明交易与 Bitcoin 交易相似，支持多重签名交易并使用标准公开地址。
+## 在不同池之间转移价值
 
-Zcash 透明地址主要由中心化交易所使用，以确保用户之间发送和接收 ZEC 时具备高度透明度和网络确认。
+| 转移方式 | 名称 | 隐私 |
+| --- | --- | --- |
+| 屏蔽到屏蔽 | z 到 z | 隐私性最强。发送方、接收方和金额都保持隐藏。 |
+| 屏蔽到透明 | 解除屏蔽 | 金额和透明接收方会在链上公开。 |
+| 透明到屏蔽 | 屏蔽 | 透明一侧的信息和转移金额都会公开。 |
+| 透明到透明 | t 到 t | 完全公开。 |
 
-还需注意的是，虽然 Zcash 屏蔽地址在交易期间提供很高的隐私性，但处理交易也需要更多计算资源。因此，一些用户可能会使用透明地址进行不需要同等隐私程度的交易。
+要获得强隐私保护，请将资金保留在屏蔽池中，并尽可能采用屏蔽到屏蔽的方式发送。
 
-<br/>
+## 从 Orchard 迁移到 Ironwood
 
-## Pool 转移推荐做法
+Orchard 不再接受新的存入资金，已有价值会通过 turnstile 转移到 Ironwood。你可以在 [ironwood.live](https://ironwood.live/) 查看总额变化。
 
-在 Zcash 网络上进行交易时，如需考虑高水平隐私，建议您遵循以下做法；
+这对你意味着：
 
-在 Zcash blockchain 上，发生在 "z 到 z" 钱包之间的交易大多是屏蔽的，有时因其产生的高水平隐私而被称为私密交易。这通常是在需要隐私时发送和接收 $ZEC 的最佳且最推荐方式。 
+1. **新的屏蔽活动**会自动进入 Ironwood。你无需采取任何操作。
+2. **已有的 Orchard 资金**需要迁移。支持 Ironwood 的钱包会为你处理，通常会分阶段完成。
+3. **Sapling 不受影响。**只有 Orchard 被封闭。
+4. **turnstile 会统计每次转移**，以此证明沿途没有凭空创造代币。
 
----
+> **关于隐私的一点提醒。** turnstile 会公开池间转移的*金额*和区块高度。发送方和接收方仍然隐藏，但如果金额很特别，就可能被关联到你。因此，钱包会使用标准面额分阶段迁移，而不是一次性转移容易识别的整笔余额。让钱包决定迁移速度，并考虑使用 Tor 或 VPN，避免你的 IP 地址与转移金额相关联。
 
-当您将 ZEC 从 "Z 地址" 发送到 "T 地址" 时，这意味着一种去屏蔽交易。在这种交易中，隐私水平并不总是很高，因为将 ZEC 发送至透明地址会导致部分信息在 blockchain 上可见。当需要高隐私时，通常不建议进行去屏蔽交易。 
+请参阅 [The Turnstile](/zcash-tech/the-turnstile)，了解记账方式。
 
----
+## 常见误区
 
-将 ZEC 从透明地址（T 地址）转移到 Z 地址，称为屏蔽。在这种交易中，与 z-z 交易相比，隐私水平并不总是很高，但在需要隐私时仍建议使用。 
-
----
-
-在 Zcash 网络上，将 ZEC 从一个透明地址（T 地址）发送到另一个透明地址（T 地址）（T-T 交易）与 Bitcoin 交易非常相似，因此 Zcash 上的 T-T 交易始终被称为公开交易，因为发送方和接收方的交易详情都会向公众可见，这使此类交易的隐私水平非常低。 
-
-大多数加密货币中心化交易所在 Zcash blockchain 上进行交易时使用透明地址（"T 地址），但这种类型的交易（T-T）不具有任何隐私属性。
-
-<br/>
-
-## Orchard 至 Ironwood 的迁移
-
-迁移正在进行中。Orchard 已对新存款关闭，仍存于其中的价值正逐笔交易迁移至 Ironwood。您可以在 [ironwood.live](https://ironwood.live/) 查看总额。
-
-这对您意味着什么取决于资金所在位置：
-
-1. **新的屏蔽活动**会自动进入 Ironwood。无需操作。
-2. **现有 Orchard 资金**需要迁移。维护中的钱包会为您处理，通常会分阶段完成而非一次性完成。
-3. **Sapling 不受影响**，并且仍可接收资金。只有 Orchard 被关闭。
-4. **Turnstile 会统计所有内容**在 pool 之间的转移，这证明途中没有凭空创造硬币。
-
-> **有一项值得了解的隐私注意事项。** Turnstile 会公布在 pool 之间转移的*金额*及区块高度。发送方和接收方一如既往地保持隐藏，但独特的金额可能与您关联。这就是为什么钱包会使用标准面额分阶段迁移，而不是将您的余额作为一笔容易识别的大额转移。让您的钱包自行控制节奏，并考虑使用 Tor 或 VPN，以免您的 IP 与所转移金额关联。
-
-请参阅 [Ironwood](/zcash-tech/ironwood) 了解升级本身，并参阅 [The Turnstile](/zcash-tech/the-turnstile) 了解记账机制的运作方式。
-
-<br/>
-
-## 应避免的常见错误
-
-- **从 t 地址发送至 t 地址** — 完全公开，没有隐私。请始终先屏蔽资金。
-- **以为 Orchard 仍可接收资金** — 自 2026 年 7 月 28 日起它仅可支出。价值可以转出，但不能有新价值转入
-- **混淆 Sapling 和统一地址** — Sapling 地址以 `zs` 开头。统一地址以 `u1` 开头并捆绑多个接收方，因此您的支付进入哪个 pool 取决于该地址包含哪些接收方
-- **将资金留在 Sprout pool 中** — Sprout 已弃用多年；请将这些资金转出
-- **期待迁移完全不可见** — 即使发送方和接收方不可见，穿过 turnstile 的金额仍是公开的
-- **假设 t → z（屏蔽）完全私密** — 屏蔽行为本身在链上可见；内容则不可见
-
----
+- **从 t 地址向另一个 t 地址发送。**这会完全公开。请先将资金屏蔽。
+- **以为 Orchard 仍可接收资金。**自 2026 年 7 月 28 日起，它仅可花费。价值可以转出，但不能再转入新价值。
+- **混淆 Sapling 和统一地址。**Sapling 地址以 `zs` 开头。统一地址以 `u1` 开头，并打包多个接收端，因此支付进入哪个池取决于该地址包含哪些接收端。
+- **把资金留在 Sprout。**请将它们转入较新的池。
+- **以为迁移不会被发现。**即使发送方和接收方并不公开，通过 turnstile 转移的金额仍然公开。
+- **以为屏蔽过程完全私密。**屏蔽操作本身会在链上公开。之后在屏蔽池内发生的事情则不会公开。
 
 ## 相关页面
 
-- [Ironwood](/zcash-tech/ironwood) — 创建当前 pool 的升级
-- [The Turnstile](/zcash-tech/the-turnstile) — 如何审计在 pool 之间转移的价值
-- [钱包](/using-zcash/wallets) — 哪些钱包仍在维护且已准备好支持 Ironwood
-- [交易](/using-zcash/transactions) — 如何发送屏蔽交易
-- [购买 ZEC](/using-zcash/buying-zec) — 在 pool 中使用 ZEC 前获取它
-- [zk-SNARKs](/zcash-tech/zk-snarks) — 屏蔽 pool 的密码学基础
-- [什么是 ZEC 和 Zcash](/start-here/what-is-zec-and-zcash) — 关于 Zcash 隐私的背景
+- [Ironwood](/zcash-tech/ironwood)：创建最新池的升级
+- [The Turnstile](/zcash-tech/the-turnstile)：如何审计池间的价值转移
+- [Wallets](/using-zcash/wallets)：哪些钱包支持哪些池
+- [Transactions](/using-zcash/transactions)：如何发送屏蔽交易
+- [购买 ZEC](/using-zcash/buying-zec)：在将 ZEC 用于各个池之前如何获取它
+- [zk-SNARKs](/zcash-tech/zk-snarks)：屏蔽池背后的密码学
+- [Zcash 基础知识](/start-here/what-is-zec-and-zcash)：Zcash 隐私的背景介绍

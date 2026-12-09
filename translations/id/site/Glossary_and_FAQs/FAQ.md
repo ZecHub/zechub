@@ -1,205 +1,148 @@
 # Pertanyaan yang Sering Diajukan
 
-Daftar pertanyaan paling umum tentang Zcash. Untuk pemecahan masalah client Zcash, silakan lihat [panduan pemecahan masalah resmi](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
+Daftar pertanyaan paling umum tentang Zcash. Untuk pemecahan masalah klien Zcash, silakan lihat [panduan pemecahan masalah resmi](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
 
-### Navigasi Cepat
+## Jawaban singkat
 
-<div className="flex flex-wrap gap-2 my-4">
-  <a href="#what-is-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Apa itu Zcash?</a>
-  <a href="#how-can-i-acquire-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Bagaimana cara memperoleh Zcash?</a>
-  <a href="#what-is-the-difference-between-zcash-and-other-cryptocurrencies" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Perbedaan dari cryptocurrency lain?</a>
-  <a href="#how-is-the-zcash-protocol-governed" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Tata kelola protokol?</a>
-  <a href="#where-is-my-transaction" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Di mana transaksi saya?</a>
-  <a href="#is-zcash-really-private" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Apakah Zcash benar-benar privat?</a>
-  <a href="#a-few-common-misconceptions" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Kesalahpahaman umum</a>
-  <a href="#zcashd-stopped-working-what-do-i-run-now" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">zcashd berhenti berfungsi?</a>
-  <a href="#how-do-i-move-my-zcashd-wallet-to-zallet" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Memindahkan dompet saya ke Zallet?</a>
-  <a href="#what-is-ironwood-and-do-i-need-to-do-anything" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Apa itu Ironwood?</a>
-  <a href="#which-full-node-should-i-run" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Full node yang mana?</a>
-  <a href="#where-do-i-look-up-a-term-from-a-release-note" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Mencari istilah?</a>
-</div>
+<FaqGlance items='[{"label":"Buy ZEC","text":"On exchanges, DEXs or swap platforms.","href":"#how-can-i-acquire-zcash"},{"label":"Privacy","text":"Shielded transactions hide sender, amount and recipient.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Retired. Run Zebra, Zaino and Zallet instead.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Live since 28 July 2026. Shielded funds may need to move.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
----
+## Dasar-dasar
 
-## Apa itu Zcash?
+<FaqItem q="What is Zcash?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zcash adalah mata uang digital dengan transaksi yang cepat dan rahasia serta biaya rendah. Privasi adalah fitur utama Zcash. Mata uang ini memelopori penggunaan zero-knowledge proof untuk mengenkripsi semua transaksi.
 
-Zcash adalah mata uang digital dengan transaksi yang cepat, rahasia, dan berbiaya rendah. Privasi adalah fitur utama Zcash. Mata uang ini memelopori penggunaan proof zero-knowledge untuk mengenkripsi seluruh transaksi.
+Tersedia beberapa dompet untuk pembayaran instan, seluler, aman, dan privat: [Wallets](/using-zcash/wallets)
 
-Beberapa dompet tersedia untuk pembayaran instan, seluler, aman, dan privat: [Dompet](/using-zcash/wallets)
+</FaqItem>
 
-</div>
+<FaqItem q="How can I acquire Zcash?">
 
-## Bagaimana cara memperoleh Zcash?
+Anda dapat membeli ZEC di [custodial exchanges](/using-zcash/custodial-exchanges), [DEXs](/using-zcash/dex), atau [centralized swap platforms](/using-zcash/centralized-swaps).
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Anda juga dapat membeli Zcash secara peer-to-peer atau mendapatkannya melalui penambangan.
 
-Anda dapat membeli ZEC di [exchange kustodial](/using-zcash/custodial-exchanges), [DEX](/using-zcash/dex), atau [platform swap terpusat](/using-zcash/centralized-swaps).
+</FaqItem>
 
-Anda juga dapat membeli Zcash secara peer-to-peer atau memperolehnya melalui penambangan.
+<FaqItem q="What is the difference between Zcash and other cryptocurrencies?">
 
-</div>
+Zcash pada dasarnya lebih privat daripada Bitcoin atau Ethereum. Mata uang ini menawarkan waktu blok yang cepat (25 detik sejak NU7 diaktifkan pada November 2026, turun dari 75 detik), biaya rendah, dan peningkatan berkala.
 
-## Apa perbedaan antara Zcash dan cryptocurrency lainnya?
+Pengguna dapat memilih transaksi **Transparan** atau **Terlindungi**. Untuk informasi selengkapnya, lihat [Ekosistem Terlindungi](https://electriccoin.co/blog/shielded-ecosystem).
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+</FaqItem>
 
-Zcash pada dasarnya lebih privat daripada Bitcoin atau Ethereum. Mata uang ini menawarkan waktu blok yang cepat (25 detik sejak NU7 diaktifkan pada November 2026, turun dari 75 detik), biaya rendah, dan peningkatan rutin.
-
-Pengguna dapat memilih antara transaksi **Transparan** atau **Terlindungi**. Untuk informasi lebih lanjut, lihat [Ekosistem Terlindungi](https://electriccoin.co/blog/shielded-ecosystem).
-
-</div>
-
-## Bagaimana protokol Zcash dikelola?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-Protokol dikelola melalui proses **Proposal Peningkatan Zcash (ZIP)**. Siapa pun dapat mengajukan draf ZIP. Draf diperdebatkan oleh komunitas dan diterima atau ditolak oleh editor ZIP:
-
-- [Daira Hopwood](https://twitter.com/feministPLT) (Electric Coin Company)
-- [Deirdre Connolly](https://twitter.com/durumcrustulum) (Zcash Foundation)
-
-Keputusan ditulis ke dalam spesifikasi dan diratifikasi on-chain ketika network mengadopsinya.
-
-</div>
-
-## Di mana Transaksi saya?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-Pertama, bacalah [panduan kami tentang block explorer](/guides/blockchain-explorers). Kemudian periksa [Zcash Block Explorer](https://mainnet.zcashexplorer.app).
-
-Tidak ada masa kedaluwarsa tetap 25 menit atau pengatur waktu pengembalian dana otomatis. Periksa ketinggian kedaluwarsa yang dicatat oleh dompet Anda dan apakah pembayaran asli telah ditambang. Jika kedaluwarsa tanpa ditambang, pembayaran tersebut tidak diselesaikan on-chain; kedaluwarsa tidak membuat transaksi pengembalian dana. Biarkan dompet tersinkronisasi sebelum mengikuti panduan percobaannya kembali. Lihat [pemecahan masalah transaksi](/using-zcash/transactions#troubleshooting-stuck-transactions) dan [ZIP 203](https://zips.z.cash/zip-0203).
-
-**Alasan umum transaksi mungkin tidak muncul:**
-
-- Koneksi terputus
-- Biaya transaksi terlalu rendah
-- Network kelebihan beban
-- Terlalu banyak input transparan (ukuran terlalu besar)
-
-**Kiat agar berhasil:**
-
-- Gunakan koneksi yang stabil
-- Bayar biaya standar (atau lebih tinggi untuk prioritas)
-- Tunggu dan coba lagi nanti
-- Gunakan lebih sedikit input agar transaksi tetap kecil
-
-</div>
-
-## Apakah Zcash benar-benar Privat?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="Is Zcash really Private?">
 
 **Ya.** Zcash mengenkripsi data pengirim, jumlah, dan penerima untuk transaksi terlindungi.
 
 Zcash **tidak**:
 
 - Mengenkripsi transaksi multisignature (integrasi FROST masih tertunda)
-- Melindungi terhadap korelasi dengan transaksi transparan
+- Melindungi dari korelasi dengan transaksi transparan
 - Menyembunyikan alamat IP
 
 Bacaan lebih lanjut: [Ekosistem Terlindungi](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
 
-</div>
+</FaqItem>
 
-## zcashd berhenti berfungsi, apa yang harus saya jalankan sekarang?
+<FaqItem q="How is the Zcash protocol governed?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Protokol ini dikelola melalui proses **Proposal Peningkatan Zcash (ZIP)**. Siapa pun dapat mengajukan draf ZIP. Draf dibahas oleh komunitas dan diterima atau ditolak oleh editor ZIP:
 
-zcashd telah dihentikan. Versi 6.20.0 mematikan dirinya sendiri pada blok 3417100 pada 18 Juli 2026, dan tidak pernah mendukung Ironwood (NU6.3), sehingga tidak ada versi yang lebih baru untuk ditingkatkan.
+- [Daira Hopwood](https://twitter.com/feministPLT) (Electric Coin Company)
+- [Deirdre Connolly](https://twitter.com/durumcrustulum) (Zcash Foundation)
 
-Jalankan stack Z3 sebagai gantinya. Tiga program membagi pekerjaan yang sebelumnya dilakukan sendiri oleh zcashd:
+Keputusan dicatat dalam spesifikasi dan disahkan on-chain saat jaringan menerapkannya.
+
+</FaqItem>
+
+## Mengirim dan menerima
+
+<FaqItem q="Where is my Transaction?">
+
+Pertama, baca [panduan kami tentang penjelajah blok](/guides/blockchain-explorers). Lalu, periksa [Zcash Block Explorer](https://mainnet.zcashexplorer.app).
+
+Tidak ada batas waktu kedaluwarsa tetap selama 25 menit atau hitung mundur pengembalian dana otomatis. Periksa ketinggian kedaluwarsa yang tercatat di dompet Anda dan apakah pembayaran awal telah ditambang. Jika kedaluwarsa tanpa ditambang, pembayaran tersebut tidak diselesaikan on-chain; kedaluwarsa tidak membuat transaksi pengembalian dana. Biarkan dompet melakukan sinkronisasi sebelum mengikuti panduan untuk mencoba kembali. Lihat [pemecahan masalah transaksi](/using-zcash/transactions#troubleshooting-stuck-transactions) dan [ZIP 203](https://zips.z.cash/zip-0203).
+
+**Alasan umum transaksi mungkin tidak muncul:**
+
+- Koneksi terputus
+- Biaya transaksi terlalu rendah
+- Jaringan kelebihan beban
+- Terlalu banyak input transparan (ukurannya terlalu besar)
+
+**Tips agar berhasil:**
+
+- Gunakan koneksi yang stabil
+- Bayar biaya standar (atau lebih tinggi untuk prioritas)
+- Tunggu dan coba lagi nanti
+- Gunakan lebih sedikit input agar ukuran transaksi tetap kecil
+
+</FaqItem>
+
+## Perangkat lunak dan peningkatan
+
+<FaqItem q="zcashd stopped working, what do I run now?">
+
+zcashd sudah dihentikan. Versi 6.20.0 mematikan dirinya sendiri pada blok 3417100 tanggal 18 Juli 2026, dan tidak pernah mendukung Ironwood (NU6.3), jadi tidak ada versi yang lebih baru untuk ditingkatkan.
+
+Sebagai gantinya, jalankan stack Z3. Tiga program membagi tugas yang sebelumnya dilakukan sendiri oleh zcashd:
 
 - **[Zebra](/zcash-tech/zebra-full-node)** memvalidasi chain
 - **[Zaino](/zcash-tech/zaino)** mengindeksnya dan menyediakan data dompet
 - **[Zallet](/zcash-tech/zallet)** menyimpan dana Anda
 
-[Zakura](/zcash-tech/zakura-node) adalah full node alternatif. Program ini juga menjalankan zcashd di atasnya, yang membantu jika perangkat lunak lain masih mengharapkan antarmuka lama.
+[Zakura](/zcash-tech/zakura-node) adalah full node alternatif. Perangkat ini juga menjalankan zcashd di atasnya, yang berguna jika perangkat lunak lain masih mengharapkan antarmuka lama.
 
 Mulailah dengan [panduan migrasi](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-</div>
+</FaqItem>
 
-## Bagaimana cara memindahkan dompet zcashd saya ke Zallet?
+<FaqItem q="How do I move my zcashd wallet to Zallet?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zallet memigrasikan `wallet.dat` yang sudah ada, sehingga dana dan alamat Anda tetap tersimpan.
 
-Zallet memigrasikan `wallet.dat` yang sudah ada, sehingga Anda tetap mempertahankan dana dan alamat Anda.
+Cadangkan `wallet.dat` terlebih dahulu, lalu ikuti [panduan migrasi](/guides/migration-guide-zcashd-to-zebrad-zallet). Simpan cadangan tersebut sampai Anda memastikan saldo di Zallet.
 
-Cadangkan `wallet.dat` terlebih dahulu, lalu ikuti [panduan migrasi](/guides/migration-guide-zcashd-to-zebrad-zallet). Simpan cadangan tersebut hingga Anda telah mengonfirmasi saldo Anda di Zallet.
+[Zalletreferensi cepat](/using-zcash/zallet-quick-reference-guide) mencakup perintah yang digunakan sehari-hari setelah Anda selesai bermigrasi.
 
-Referensi cepat [Zallet](/using-zcash/zallet-quick-reference-guide) mencakup perintah sehari-hari setelah Anda berpindah.
+</FaqItem>
 
-</div>
+<FaqItem q="What is Ironwood, and do I need to do anything?">
 
-## Apa itu Ironwood, dan apakah saya perlu melakukan sesuatu?
+Ironwood adalah peningkatan jaringan NU6.3, yang aktif di mainnet sejak blok 3,428,143 pada 28 Juli 2026. Peningkatan ini menambahkan pool terlindungi yang dibangun berdasarkan circuit yang telah diperbaiki dan menyegel pool [Orchard](/using-zcash/shielded-pools) yang lebih lama, sehingga siapa pun dapat memverifikasi bahwa tidak ada ZEC yang dipalsukan.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+**Jika Anda memiliki dana terlindungi, dana tersebut mungkin perlu dipindahkan.** Nilai hanya dapat keluar dari Orchard melalui [turnstile](/zcash-tech/the-turnstile), dan dompet menangani pemindahan ini pada waktu dan dengan cara yang berbeda-beda. Tanyakan kepada penyedia dompet Anda sebelum memindahkan apa pun secara manual.
 
-Ironwood adalah peningkatan jaringan NU6.3, aktif di mainnet sejak blok 3.428.143 pada 28 Juli 2026. Peningkatan ini menambahkan pool terlindungi yang dibangun pada circuit yang telah diperbaiki dan menutup pool [Orchard](/using-zcash/shielded-pools) yang lebih lama, sehingga siapa pun dapat memverifikasi bahwa tidak ada ZEC yang dipalsukan.
+Baca [Ironwood](/zcash-tech/ironwood) untuk mengetahui perubahan yang terjadi dan alasannya.
 
-**Jika Anda memiliki dana terlindungi, dana tersebut mungkin perlu dipindahkan.** Nilai hanya keluar dari Orchard melalui [turnstile](/zcash-tech/the-turnstile), dan dompet menangani pemindahan tersebut pada waktu serta dengan cara yang berbeda. Tanyakan kepada penyedia dompet Anda sebelum memindahkan apa pun secara manual.
+</FaqItem>
 
-Baca [Ironwood](/zcash-tech/ironwood) untuk mengetahui apa yang berubah dan alasannya.
+<FaqItem q="Which full node should I run?">
 
-</div>
+**[Zebra](/zcash-tech/zebra-full-node)** adalah pengganti langsung untuk zcashd dan node yang digunakan sebagai acuan dalam panduan migrasi. Pilih ini kecuali Anda memiliki alasan untuk tidak menggunakannya.
 
-## Full node yang mana sebaiknya saya jalankan?
+**[Zakura](/zcash-tech/zakura-node)** adalah implementasi kedua yang dirancang untuk skala besar, dengan sinkronisasi yang lebih cepat dan pemangkasan blok bawaan. Pilih ini jika Anda memerlukan fitur tersebut atau bergantung pada perangkat lunak yang masih berkomunikasi dengan zcashd.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Keduanya memvalidasi chain yang sama, jadi ini adalah pilihan operasional, bukan pilihan konsensus.
 
-**[Zebra](/zcash-tech/zebra-full-node)** adalah pengganti langsung untuk zcashd dan node yang diasumsikan oleh panduan migrasi. Pilih ini kecuali Anda memiliki alasan untuk tidak melakukannya.
+</FaqItem>
 
-**[Zakura](/zcash-tech/zakura-node)** adalah implementasi kedua yang ditujukan untuk skala, dengan sinkronisasi lebih cepat dan pemangkasan blok native. Pilih ini jika Anda memerlukannya, atau jika Anda bergantung pada perangkat lunak yang masih berbicara dengan zcashd.
+<FaqItem q="Where do I look up a term from a release note?">
 
-Keduanya memvalidasi chain yang sama, sehingga ini merupakan pilihan operasional, bukan pilihan konsensus.
+Lihat [Zcash Library](/glossary-and-faqs/zcash-library). Sumber ini membahas perangkat lunak node dan dompet, pool terlindungi, serta angka ZIP yang paling sering muncul.
 
-</div>
-
-## Di mana saya mencari istilah dari catatan rilis?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-Lihat [Zcash Library](/glossary-and-faqs/zcash-library). Library tersebut mencakup perangkat lunak node dan dompet, pool terlindungi, serta nomor ZIP yang paling sering muncul.
-
-</div>
+</FaqItem>
 
 ## Beberapa kesalahpahaman umum
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4 overflow-x-auto">
-
-<table className="w-full border-collapse">
-  <thead>
-    <tr className="border-b border-border bg-amber-100 dark:bg-zinc-800">
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Kesalahpahaman</th>
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Jawaban yang Benar</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Apakah Zcash adalah coin yang tersentralisasi?</td>
-      <td className="py-4 px-5 text-foreground">Tidak. Perjanjian merek dagang mencegah Zcash Foundation atau ECC bertindak melawan konsensus komunitas. Tata kelola terbukti terdesentralisasi (lihat [laporan Messari](https://messari.io/report/decentralizing-zcash)). Jajak pendapat komunitas, ZecHub, dan A/V Club Zcash Foundation semuanya memungkinkan partisipasi luas.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Apakah Zcash memiliki backdoor?</td>
-      <td className="py-4 px-5 text-foreground">Tidak. Baik Zcash maupun perangkat lunak kriptografis yang kami buat tidak mengandung backdoor, dan tidak akan pernah mengandungnya.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Apakah Zcash dikendalikan oleh korporasi?</td>
-      <td className="py-4 px-5 text-foreground">Tidak benar. Meskipun kami bermitra dengan perusahaan untuk penelitian, Zcash tetap berkomitmen pada desentralisasi. Berbagai organisasi otonom bekerja sama menuju kustodi mandiri dan hak privasi.</td>
-    </tr>
-    <tr className="hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash memiliki privasi terbatas dibandingkan coin privasi lain</td>
-      <td className="py-4 px-5 text-foreground">Tidak. Privasi bergaya Monero/Grin bergantung pada decoy (yang dapat dikalahkan). Zcash mengenkripsi seluruh data transaksi terlindungi sehingga setiap transaksi dalam pool tidak dapat dibedakan. Lihat [Tidak Cukup Privat?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/).</td>
-    </tr>
-  </tbody>
-</table>
-
-</div>
-
----
+| Kesalahpahaman | Jawaban yang benar |
+| --- | --- |
+| Apakah Zcash adalah koin terpusat? | Tidak. Perjanjian merek dagang mencegah Zcash Foundation atau ECC bertindak bertentangan dengan konsensus komunitas. Tata kelola terbukti terdesentralisasi (lihat [Messari report](https://messari.io/report/decentralizing-zcash)). Jajak pendapat komunitas, ZecHub, dan Zcash Foundation A/V Club semuanya memungkinkan partisipasi luas. |
+| Apakah Zcash memiliki pintu belakang? | Tidak. Baik Zcash maupun perangkat lunak kriptografi apa pun yang kami buat tidak memiliki pintu belakang, dan tidak akan pernah memilikinya. |
+| Apakah Zcash dikendalikan oleh perusahaan? | Tidak benar. Meskipun kami bermitra dengan perusahaan untuk penelitian, Zcash tetap berkomitmen pada desentralisasi. Berbagai organisasi otonom bekerja sama untuk mendukung hak atas penyimpanan mandiri dan privasi. |
+| Zcash memiliki privasi terbatas dibandingkan dengan koin privasi lainnya | Tidak. Privasi bergaya Monero/Grin mengandalkan umpan (yang dapat dikalahkan). Zcash mengenkripsi semua data transaksi terlindungi sehingga setiap transaksi di dalam pool tidak dapat dibedakan. Lihat [Privasi Tidak Cukup?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/). |
 
 **Terakhir diperbarui:** Oktober 2026
 **Ingin berkontribusi?** [Edit halaman ini di GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)

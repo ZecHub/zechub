@@ -1,73 +1,77 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Shielded_Labs.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
-</a>
+# Shielded Labs
 
-# <img src="/content-images/Shielded-labs-shield-white-2-27aef199ae.webp" alt="Shielded Labs logosu" width="50"/> Shielded Labs
+**Shielded Labs** İsviçre merkezli, bağışlarla finanse edilen bağımsız bir kuruluştur ve Zcash için mühendislik ve araştırma kapasitesi sağlar. Belirtilen misyonu, ağın sürdürülebilirliğine, güvenliğine ve ölçeklenebilirliğine odaklanarak insan özgürlüğünü ve kendi egemenliğini güçlendiren, durdurulamaz özel para oluşturmaktır.
 
-[Shielded Labs](https://shieldedlabs.net/), İsviçre merkezli, bağışlarla finanse edilen bağımsız bir Zcash destek kuruluşudur. Misyonu, insan özgürlüğünü ve öz egemenliği güçlendiren, durdurulamaz ve özel bir para birimi oluşturmak; Zcash ağının sürdürülebilirliğini, güvenliğini ve ölçeklenebilirliğini geliştiren çalışmalara odaklanmaktır.
+<OrgLinks items='[{"label": "Website", "href": "https://shieldedlabs.net/"}, {"label": "Projects", "href": "https://shieldedlabs.net/projects/"}, {"label": "Team", "href": "https://shieldedlabs.net/team/"}, {"label": "GitHub", "href": "https://github.com/ShieldedLabs"}]' />
 
-Shielded Labs, Zcash ekosistemine bağımsız mühendislik kapasitesi kazandırır. Electric Coin Company, Zcash Foundation veya Zcash Community Grants bünyesinde değildir ve kendisini, Geliştirme Fonu’ndan veya blok ödüllerinden doğrudan ya da dolaylı fon almamış ilk Zcash ekosistem kuruluşu olarak tanımlar.
+## Genel bakış
 
-## Misyon ve Rol
+| | |
+|---|---|
+| **Merkezi** | İsviçre; İsviçre derneği olarak kurulmuştur |
+| **Finansman** | Zcash sahipleri ve destekçilerinden gelen bağışlar |
+| **Geliştirme Fonu** | Geliştirme Fonu’ndan ve blok ödüllerinden bağımsız olarak faaliyet gösterir |
+| **Diğerleriyle ilişkisi** | Electric Coin Company’ın, Zcash Foundation’ın veya Zcash Community Grants’nin parçası değildir |
+| **Odak noktası** | Tüketici ürünlerinden ziyade protokol araştırması ve mühendisliği |
 
-Shielded Labs, Zcash’yı uzun vadede daha dayanıklı hâle getirebilecek protokol ve altyapı çalışmalarına odaklanır. Kamuya açık materyalleri şu konuları vurgular:
+## Projeler
 
-- İnsan özgürlüğü ve finansal gizlilik
-- Geliştirme Fonu dışında bağımsız finansman
-- ZEC sahiplerine ve coinholder katkılarına saygı
-- Kullanıcı özerkliği ve öz egemenlik
-- Sürdürülebilirlik, güvenlik ve ölçeklenebilirlik için teknik yenilik
-- Diğer Zcash katkıda bulunanlarıyla iş birliği
+| Proje | Açıklama |
+|---|---|
+| [Network Sustainability Mechanism](https://shieldedlabs.net/nsm/) | Zcash’in 21 milyon ZEC arz üst sınırının uzun vadeli sürdürülebilirliğini desteklemek üzere önerilen değişiklikler. Bunlar arasında gönüllü yakımlar, daha yumuşak bir ihraç eğrisi ve ZIP 233, 234 ve 235’te açıklanan ücret yakımı yer alır |
+| [Crosslink](https://shieldedlabs.net/crosslink-faq/) | Zcash’in iş kanıtı (proof-of-work) blok üretimine hisse kanıtı (proof-of-stake) kesinliği ekleyen, önerilen hibrit bir konsensüs (consensus) yükseltmesi. Bkz. [Crosslink Protocol](/zcash-tech/crosslink-protocol) |
+| [Dynamic Fees](https://shieldedlabs.net/fees/) | Karşılaştırılabilir işlemlere dayalı, piyasa tarafından belirlenen işlem ücretleri üzerine çalışmalar |
+| [Zero](https://shieldedlabs.net/zero/) | Borsalar, madencilik havuzları, cüzdan sağlayıcıları ve diğer kuruluşlar için açık kaynaklı Zcash altyapı yazılımı paketi |
+| [Ironwood](https://shieldedlabs.net/ironwood/) | Orchard güvenlik açığının ardından dolaşımdaki arzın doğrulanabilir sağlamlığını yeniden tesis eden ağ yükseltmesi ve yeni korumalı (shielded) havuz |
+| [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) | Zcash için yüksek güvence sunan kuantum sonrası kriptografiye yönelik araştırma ve mühendislik |
 
-Kuruluş; doğrudan mühendislik, kamuya açık araştırma, altyapı desteği ve ekosistem koordinasyonu yoluyla katkıda bulunur. Ayrıca, yönetişim yoklamaları ve coinholder yönlendirmeli finansman için kamuya açık kaynaklar sunarak Zcash topluluğu üyelerinin yönetişim sinyallerine ne zaman ve nasıl katılabileceklerini anlamalarına yardımcı olur.
+Shielded Labs, uzun süredir çalışan altyapı ve kurumsal düzeyde destekle düğüm operatörlerine de destek verir.
 
-## Mevcut Projeler
+## Epoch
 
-Shielded Labs, aktif birkaç proje alanını kamuya açık biçimde listeler:
+Epoch, 1 Ekim 2026’da duyuruldu. Amacı; kuantum bilgisayarlar, yapay zekâ destekli saldırılar ve devlet düzeyindeki hasımlar dâhil olmak üzere saldırganların yetenekleri değiştikçe güvenli kalacak, üretime hazır ve yüksek güvence sunan kriptografi geliştirmektir. Uygulamaların kriptografik tasarımla eşleştiğini göstermek için biçimsel doğrulamadan yararlanır.
 
-- [Ağ Sürdürülebilirliği Mekanizması](https://shieldedlabs.net/nsm/) - 21 milyon ZEC arz sınırını korurken Zcash’ın uzun vadeli güvenlik bütçesini desteklemeyi amaçlayan bir dizi önerilen değişiklik. NSM çalışmaları; gönüllü ZEC yakımlarını, ihracın dengelenmesini ve ZIP 233, 234 ve 235’te açıklanan ücret yakma önerilerini içerir.
-- [Crosslink](https://shieldedlabs.net/crosslink-faq/) - Zcash’ın iş kanıtı blok üretimini hisse kanıtı kesinliğiyle birleştirecek, önerilen hibrit bir konsensüs yükseltmesi. Böylece madenciler blok üretmeye devam ederken ZEC sahipleri de ağın güvenliğini sağlamaya yardımcı olabilir.
-- [Dinamik Ücretler](https://shieldedlabs.net/fees/) - Ağ geliştikçe daha öngörülebilir, kullanıcı dostu ve dayanıklı Zcash işlem ücretleri için araştırma ve araçlar.
-- [Zero](https://shieldedlabs.net/zero/) - Borsalar, madencilik havuzları, cüzdan sağlayıcıları ve Zcash altyapısına dayanan diğer kuruluşlar için desteklenen açık kaynaklı Zcash altyapı yazılımları paketi.
-- [Ironwood](https://shieldedlabs.net/ironwood/) - Orchard sahtecilik açığına yanıt olarak oluşturulan bir Zcash ağ yükseltmesi ve korumalı havuz. Zcash’ın dolaşımdaki arzının doğruluğunun bağımsız biçimde doğrulanabilir hâle gelmesini sağlamayı amaçlar.
-- [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) - Ekim 2026’da duyurulan; Zcash için üretime hazır, yüksek güvenceli kuantum sonrası kriptografi geliştirmeyi ve kritik kriptografik bileşenlerin biçimsel doğrulamasını genişletmeyi amaçlayan bir araştırma ve mühendislik projesi. Proje, gelecekteki bir ağ yükseltmesinin temelini oluşturabilecek, 2027 sonuna kadar üretime hazır bir uygulama geliştirmeyi hedefliyor. Project Tachyon ve ekosistemdeki diğer kuantum sonrası çalışmalarını tamamlar.
+Çalışmaya üç kriptograf liderlik ediyor:
 
-## Epoch ve kriptografi ekibi
+- **Ulrich Haböck**, Baş Kriptograf. Daha önce StarkWare bünyesinde kriptograf, Polygon Labs’ta (Polygon Zero) uygulamalı kriptograf olarak çalıştı.
+- **Luke Edwards**, Kriptografi Mühendisi. Daha önce 2022’den itibaren Aztec’in kriptografi mühendisliği ekibinde görev yaptı ve son olarak teknik liderlik üstlendi.
+- **Suyash Bagad**, Kriptografi Mühendisi. Daha önce Aztec bünyesinde çalıştı; burada Barretenberg kriptografi kütüphanesi ve PLONK kanıt sistemleri ailesi üzerinde çalıştı.
 
-Ekim 2026’da Shielded Labs, Zcash’yı kuantum hesaplama, yapay zekâ destekli saldırılar ve diğer gelişmiş tehditlere karşı geleceğe hazırlamaya yönelik özel bir çalışma olan Epoch’i başlattı. Proje, kuantuma karşı savunmasız kriptografik bileşenleri değiştirmeyi ve protokolün kritik bölümlerine biçimsel doğrulama uygulamayı amaçlıyor.
+1. Aşama araştırma ve tasarımdan oluşur: mevcut araştırmaların taranması, aday yapıların Zcash’in güvenlik ve performans gereksinimlerine göre değerlendirilmesi ve [Project Tachyon](/zcash-tech/project-tachyon) ile diğer çalışmaların koordinasyonunda somut bir kuantum sonrası tasarım önerisi hazırlanması. Hedef, gelecekteki bir ağ yükseltmesinin temelini oluşturabilecek, 2027 sonuna kadar üretime hazır bir uygulama geliştirmektir. Shielded Labs, tasarımın en az 128 bit güvenlik sağlaması, asgari ve iyi anlaşılmış varsayımlara dayanması ve biçimsel olarak doğrulanması gerektiğini belirtiyor.
 
-Epoch, üç kişilik bir kriptografi ekibi tarafından yürütülüyor:
+## Ironwood
 
-- **Ulrich Haböck** – Baş Kriptograf (önceden StarkWare bünyesindeydi; daha önce Polygon Zero’da çalıştı). Sıfır bilgi kanıtları ve kuantum sonrası kriptografi uzmanı; logUp arama argümanının yazarı ve Circle STARKs makalesinin ortak yazarı.
-- **Luke Edwards** – Kriptografi Mühendisi (önceden Aztec kriptografi mühendisliği ekibinin teknik lideriydi). Arizona Üniversitesi’nden Uygulamalı Matematik alanında doktora derecesine sahiptir.
-- **Suyash Bagad** – Kriptografi Mühendisi (önceden Aztec bünyesinde Barretenberg kütüphanesi ve PLONK kanıt sistemleri ailesi üzerinde çalıştı). IIT Bombay’dan BTech ve MTech derecelerine sahiptir; lisansüstü araştırmaları gizliliği koruyan rezerv kanıtlarına odaklandı.
+2026’da, Orchard korumalı havuzunda kritik bir sahtecilik güvenlik açığı, Shielded Labs güvenlik araştırmacısı Taylor Hornby tarafından keşfedildi. Açık, ZODL liderliğinde gerçekleştirilen acil bir ağ yükseltmesiyle giderildi.
 
-1. Aşama, mevcut araştırmaları incelemeye, aday yapıları Zcash güvenlik ve performans gereksinimlerine göre değerlendirmeye ve somut bir kuantum sonrası öneri hazırlamaya odaklanır. Üretime hazır bir uygulamanın 2027 sonuna kadar tamamlanması hedefleniyor.
+Ardından [Ironwood](/zcash-tech/ironwood), dolaşımdaki arz için bağımsız güveni yeniden tesis etti. Düzeltilmiş Orchard devresini kullanan yeni bir korumalı havuz oluşturur ve özgün Orchard havuzunu mühürler; böylece fonlar bu havuzdan yalnızca Zcash’in mevcut turnikesi (turnstile) aracılığıyla çıkabilir. Project Tachyon, Valar Group ve ZODL mimarinin tanımlanmasına yardımcı oldu, konsensüs kurallarını yazdı ve biçimsel doğrulamayı gerçekleştirdi. Zcash Foundation, Ironwood’i Zebra’te uyguladı. Shielded Labs, güvenlik açığının bulunup giderilmesine, çözümün tasarlanıp incelenmesine ve ekosistemin etkinleştirmeye hazırlanmasına katkıda bulundu.
 
-## Ironwood katkısı
+## Yönetişim bilgileri
 
-2026’da Shielded Labs, Orchard sahtecilik açığına ekosistemin verdiği yanıtta önemli bir rol oynadı. Açığı, Shielded Labs güvenlik araştırmacısı Taylor Hornby keşfetti ve Zcash Open Development Lab’a (ZODL) bildirdi. ZODL, diğer Zcash katkıda bulunanlarıyla birlikte acil düzeltmeyi koordine etti.
+Shielded Labs; protokol oylamalarını, ZCAP katılımını, coinholder yönlendirmeli finansmanı ve oylamayı destekleyen cüzdanları izleyen bir [yönetişim sayfası](https://shieldedlabs.net/governance/) yayımlar.
 
-Acil düzeltmenin ardından topluluğun, Zcash’ın dolaşımdaki arzına duyulan bağımsız güveni yeniden tesis edecek bir yönteme ihtiyacı vardı. Ironwood, düzeltilmiş Orchard devresini kullanan yeni bir korumalı havuz oluşturarak ve eski Orchard havuzunu, fonların yalnızca turnike üzerinden çıkabilmesini sağlayacak şekilde mühürleyerek bu ihtiyacı karşıladı. Shielded Labs; Tachyon, Valar Group, ZODL ve Zcash Foundation ile birlikte Ironwood için tasarım, inceleme ve ekosistem hazırlığı çalışmalarını yürüttü.
+Zcash, protokol değişiklikleri için otomatik zincir üstü yönetişim kullanmaz. Oylamalar ve topluluk görüşleri, kabaca uzlaşıya dayalı sürece katkı sağlayan tavsiye niteliğinde sinyallerdir. Shielded Labs’in sayfası, bu sinyallerin izlenmesini ve doğrulanmasını kolaylaştırmayı amaçlar. Bkz. [Shielded Coinholder Voting](/zcash-tech/shielded-coinholder-voting) ve [Funding & Governance Overview](/zcash-community/zcash-governance).
 
-Bu çalışma, Zcash içinde Shielded Labs’nin temel rollerinden birini gösterdi: özgün Zcash geliştirme kuruluşlarının dışında, bağımsız protokol geliştirme ve güvenlik kapasitesi sağlamak.
+## Finansman
 
-## Yönetişim Çalışmaları
+Shielded Labs, bağışlarla finanse edilir. İki bağış kamuoyuna duyurulmuştur:
 
-Shielded Labs, Zcash topluluğu üyeleri için yönetişim bilgileri de yayımlar. Yönetişim sayfası; protokol yönetişimi yoklamalarını, ZCAP katılımını, coinholder yönlendirmeli finansmanı ve desteklenen oylama cüzdanlarını takip eder. Bu, Zcash karar alma süreçlerinin coinholder’lar, ZCAP üyeleri ve daha geniş topluluk katılımcıları tarafından daha kolay izlenmesine yardımcı olur.
+- 20 Ocak 2026’da Tyler ve Cameron Winklevoss, Network Sustainability Mechanism’i, Crosslink’i ve Dynamic Fees’i desteklemek üzere 3.221 ZEC bağışladı; bu miktar o sırada yaklaşık 1,2 milyon ABD doları değerindeydi. Bu, ikinci bağışlarıydı. 2023’te yaptıkları ilk bağış, Crosslink ekibinin kurulmasına katkıda bulundu ([The Block](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492)).
+- 6 Şubat 2026’da Vitalik Buterin, prototip aşamasından sürekli ve teşvikli bir test ağına, oradan da üretime hazır olma aşamasına geçişine yardımcı olmak için Crosslink’ye ikinci bir bağış yaptı.
 
-Zcash, protokol değişiklikleri için otomatik zincir üstü yönetişim kullanmaz. Yoklamalar ve topluluk katkıları, daha geniş kaba konsensüs sürecine girdi sağlayan tavsiye niteliğindeki sinyallerdir. Shielded Labs’in yönetişim çalışmaları, bu sinyalleri daha erişilebilir ve doğrulanabilir hâle getirmeye yardımcı olur.
+## Diğerleriyle çalışma biçimi
+
+Shielded Labs kendi önceliklerini belirler, ZIP sürecini izler ve ZODL ile Zcash Foundation’le yakın çalıştığını belirtir.
+
+## İlgili sayfalar
+
+- [Crosslink Protocol](/zcash-tech/crosslink-protocol): Shielded Labs’in üzerinde çalıştığı hisse kanıtı kesinliği tasarımı
+- [Ironwood](/zcash-tech/ironwood): dolaşımdaki arzı yeniden tesis eden yükseltme
+- [Project Tachyon](/zcash-tech/project-tachyon): Epoch’in koordinasyonunu yürüttüğü ölçeklendirme çalışması
+- [ZODL](/zcash-organizations/zodl) ve [Zcash Foundation](/zcash-organizations/zcash-foundation): Shielded Labs’in birlikte çalıştığı kuruluşlar
+- [Obscura Labs](/zcash-organizations/obscura-labs): duyurusunda desteği için Shielded Labs’e teşekkür eden, Nijerya merkezli bağımsız kuruluş
 
 ## Kaynaklar
 
-- [Shielded Labs web sitesi](https://shieldedlabs.net/)
-- [Shielded Labs projeleri](https://shieldedlabs.net/projects/)
-- [Ağ Sürdürülebilirliği Mekanizması](https://shieldedlabs.net/nsm/)
-- [Crosslink SSS](https://shieldedlabs.net/crosslink-faq/)
-- [Dinamik Ücretler](https://shieldedlabs.net/fees/)
-- [Zero](https://shieldedlabs.net/zero/)
-- [Ironwood](https://shieldedlabs.net/ironwood/)
-- [Epoch: Zcash için geleceğe hazır kriptografi](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
-- [Ekip](https://shieldedlabs.net/team/)
-- [Yönetişim ve yoklamalar](https://shieldedlabs.net/governance/)
-- [Shielded Labs GitHub](https://github.com/ShieldedLabs)
+- [Shielded Labs: projeler](https://shieldedlabs.net/projects/), [Epoch](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/) ve [Ironwood](https://shieldedlabs.net/ironwood/)
+- [Shielded Labs: Bağımsız, ABD merkezli olmayan kuruluş](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855), Zcash Topluluk Forumu
+- [Winklevoss ikizleri, bağımsız Zcash geliştirmesini desteklemek için ZEC 1,2 milyon dolar bağışladı](https://www.theblock.co/news/ecosystems/2026-01-21-winklevoss-twins-donate-1-2m-in-zec-to-back-independent-zcash-development-386492), The Block

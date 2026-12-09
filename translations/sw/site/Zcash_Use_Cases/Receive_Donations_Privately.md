@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Pokea Michango kwa Faragha ukitumia Zcash
+# Pokea Michango kwa Faragha ukitumia Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Anayeanza - Dakika 5
-</span>
+<span>Msingi - dakika 5</span>
 
+Pokea michango bila kuchapisha salio lako, wafadhili wako au historia yako. Kwenye blockchain nyingi, yeyote anayeona anwani yako anaweza kusoma vyote vitatu. Anwani [address] ya faragha [shielded] ya Zcash huziweka kuwa za faragha. Mwongozo huu ni kwa wabunifu, wachangiaji wa programu huria, jamii na yeyote anayekusanya msaada mtandaoni.
 
-## Kwa Ufupi Sana
+## Kwa nini michango ya faragha
 
-- Tumia **anwani ya faragha (shielded) ya (z)**
-- Usishiriki kamwe hadharani anwani ya uwazi (transparent) ya (t)
-- Wahimize wafadhili kutuma kutoka pochi za faragha
-- Epuka kuhusisha utambulisho wako na miamala
+Anwani ya mchango ya uwazi hufichua salio lako, nani alikutumia pesa na kila malipo [payment] uliyowahi kupokea. Hilo huwaweka wafadhili wako mbele ya umma na huvutia ufuatiliaji au kulengwa.
 
-<br/>
+Miamala [transaction] ya faragha ya Zcash huficha mtumaji, mpokeaji na kiasi, hivyo unaweza kupokea msaada bila kufichua mtandao wako wa kifedha.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Hii ni kwa ajili ya nani?
-- Watayarishi wanaopokea michango
-- Wachangiaji wa miradi ya programu huria
-- Jamii zinazokusanya fedha
-- Mtu yeyote anayetaka msaada wa kifedha wa faragha
+## Unachohitaji
 
-<br/>
+- Pochi [wallet] inayoauni anwani za faragha, kama vile Zodl au Zingo!. Tazama [orodha ya pochi](/wallets) kwa maelezo zaidi.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Tatizo
+## Jinsi ya kupokea michango
 
-Sarafu-fiche nyingi hufichua kila kitu:
-- Salio la pochi yako
-- Aliyekutumia fedha
-- Historia yako yote ya miamala (transactions)
+### Hatua ya 1: Tengeneza anwani ya faragha
 
-Hili huleta hatari kubwa:
-- Kupoteza faragha ya kifedha (privacy)
-- Kulengwa au kufuatiliwa
-- Kufichuliwa hadharani kwa wafadhili
+Fungua pochi yako na utengeneze anwani ya umoja yenye mpokeaji wa faragha. Anwani za umoja huanza na `u1`. Anwani za faragha za zamani zinazoanza na `zs` bado zinafanya kazi, lakini pochi mpya hutumia anwani za umoja.
 
-<br/>
+### Hatua ya 2: Chapisha anwani ya faragha pekee
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Kwa nini Zcash?
+Weka kwenye tovuti yako, wasifu wako wa mitandao ya kijamii na ukurasa wako wa michango, kama maandishi na kama msimbo wa QR. Kamwe usichapishe anwani ya uwazi [transparent], ambayo huanza na `t1` au `t3`. Anwani za uwazi huonyesha kila malipo unayopokea.
 
-Miamala ya faragha ya Zcash huficha:
-- Anwani ya mtumaji
-- Anwani ya mpokeaji
-- Kiasi cha muamala
+### Hatua ya 3: Waambie wafadhili jinsi ya kutuma
 
-Hii hukuruhusu kupokea fedha **bila kufichua mtandao wako wa kifedha**.
+Waombe wafadhili watume kutoka pochi ya faragha. Mfadhili anayetuma kutoka anwani ya uwazi hufichua anwani yake mwenyewe na kiasi, ingawa salio lako linabaki kuwa la faragha. Ikiwezekana, ongeza maelezo mafupi kwenye ukurasa wako, kwa sababu masoko mengine ya kubadilishana sarafu [exchange] hutoa ZEC kwa anwani za uwazi pekee.
 
-<br/>
+### Hatua ya 4: Alika ujumbe wa hiari [memo]
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Unachohitaji
+Wafadhili wanaweza kuambatanisha ujumbe uliosimbwa kwenye malipo ya faragha, kwa mfano jina au ujumbe. Eleza kwamba hii ni ya hiari na kwamba ni wewe pekee unayeweza kuusoma.
 
-- Pochi ya Zcash inayotumia anwani za faragha:
-  - Zodl
-  - Zingo!
-  - Pochi nyingine zinazotumika
+### Hatua ya 5: Tenganisha anwani yako na utambulisho wako
 
-<br/>
+Usichapishe anwani hiyo karibu na taarifa binafsi unazotaka kuzitenganisha. Tumia anwani tofauti kwa miradi au jamii zisizohusiana, ili kundi moja la wafadhili lisiweze kuunganishwa na lingine.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Mwongozo wa Hatua kwa Hatua
+## Makosa ya Kawaida ya Kuepuka
 
-### Hatua ya 1: Unda Anwani ya Faragha
-Fungua pochi yako na utengeneze **anwani ya z**.
-Kwa kawaida hii huanza na: `zs...`
+- **Kushiriki anwani ya uwazi.** Malipo yako yote yanayoingia yanakuwa ya umma.
+- **Kuchapisha anwani hiyo karibu na utambulisho wako binafsi.** Humruhusu yeyote kukuunganisha na pochi hiyo.
+- **Kutumia anwani moja tena kwa miradi isiyohusiana.** Huunganisha hadhira hizo pamoja.
+- **Kupuuza wanaotuma kwa uwazi.** Upande wao wa malipo ni wa umma, hivyo waambie wafadhili jinsi ya kutuma kwa faragha.
 
-
-### Hatua ya 2: Shiriki Anwani Yako ya Faragha Pekee
-
-- Chapisha anwani yako ya z kwenye:
-  - Tovuti
-  - Mitandao ya kijamii
-  - Kurasa za michango
-
-**USISHIRIKI anwani ya uwazi ya (t).**
-
-### Hatua ya 3: Waelekeze Wafadhili (Si Lazima Lakini Inapendekezwa)
-
-Wahimize wafadhili:
-- Kutumia pochi zinazotumia miamala ya faragha
-- Kutuma kutoka mabwawa ya faragha (si ya uwazi)
-
-### Hatua ya 4: Dumisha Taratibu za Msingi za Faragha
-
-- Epuka kutumia tena anwani ileile katika utambulisho usiohusiana
-- Usiunganishe hadharani anwani yako na utambulisho binafsi isipokuwa inapohitajika
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Makosa ya Kawaida ya Kuepuka
-
-- Kushiriki anwani ya uwazi ya (t)  
-- Kuchapisha pochi yako pamoja na utambulisho binafsi  
-- Kukubali fedha kutoka vyanzo vya uwazi bila kuzihamisha kwenye faragha  
-- Kutumia tena anwani ileile katika miktadha mingi  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Matokeo
-
-Unaweza:
-- Kupokea michango kwa faragha
-- Kuwalinda wafuasi wako
-- Kuepuka kufichua shughuli zako za kifedha
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Yanayohusiana
+## Yanayohusiana
 
 - [Kile Ambacho Kichunguzi cha Block Kinaweza Kuona](/zcash-tech/what-a-block-explorer-can-see)
 - [Pochi](/wallets)
+- [Pokea Michango ya Faragha kama Shirika Lisilo la Faida la Marekani](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-<br/>
+## Maendeleo
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Maendeleo
-
-**Hatua ya 1 kati ya 6**
+**Hatua ya 1 kati ya 8**
 
 Umejifunza jinsi ya kupokea fedha kwa faragha.
 
-<br/>
-
 ## Hatua Inayofuata
 
-Endelea na safari yako:
-
-- [Tuma Fedha Bila Kuunganisha Utambulisho](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Tuma Pesa Bila Kuunganisha Utambulisho](/zcash-use-cases/send-money-without-linking-identity)

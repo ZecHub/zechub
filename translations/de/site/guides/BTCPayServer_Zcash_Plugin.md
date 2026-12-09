@@ -26,7 +26,7 @@ Dieser Leitfaden behandelt **Zcash-Plugin 2.0.0**, veröffentlicht am **30. Nove
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## Datenschutz und Kontrolle über Guthaben
+## Datenschutz und Kontrolle über Guthaben (Zcash payment)
 
 Eine vollständig abgeschirmte Zcash-Zahlung verbirgt Sender, Empfänger und übertragenen Betrag vor öffentlichen Blockchain-Beobachtern. Die Transaktion existiert weiterhin auf der Blockchain, und Informationen wie ihre Gebühr bleiben öffentlich. Eine Zahlung mit einer transparenten Adresse legt Informationen auf dieser transparenten Seite offen. Siehe [Anatomie einer Zcash-Transaktion](https://zodl.com/anatomy-of-zcash/).
 

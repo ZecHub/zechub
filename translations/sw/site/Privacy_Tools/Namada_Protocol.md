@@ -2,10 +2,9 @@
 
 # Itifaki ya Namada
 
-![Namada Logo](/content-images/logo-2067e2533d.webp)
+Namada ni blockchain ya Tabaka la 1 inayotumia thibitisho (proof) la uwekaji sarafu (proof-of-stake), iliyoundwa kwa ajili ya faragha (privacy) ya mali mbalimbali katika minyororo tofauti. Mali yoyote inayofika Namada, iwe ni ya aina moja au la, inaweza kuhamishwa kupitia bwawa (pool) moja la pamoja la faragha (shielded pool) linalotumia toleo lililoboreshwa la muundo wa Sapling wa Zcash.
 
-
-## Namada ni nini?
+> **Hali.** Mainnet ya Namada ilizinduliwa mnamo Desemba 2024. Muungano na Zcash ulioelezwa hapa chini ulianza kama pendekezo la mwaka 2023. Ugawaji wa NAM wa faragha kati ya ZEC na NAM ulikuwa bado ukifafanuliwa katika mijadala ya Zcash Community Forum mwaka 2025 na 2026, na daraja (bridge) kati ya Zcash na Namada halijathibitishwa kuwa linafanya kazi. Angalia [forum](https://forum.zcashcommunity.com) na [namada.net](https://namada.net/blog) kabla ya kutegemea mojawapo ya mambo hayo.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -18,49 +17,45 @@
   />
 </div>
 
-Itifaki ya Namada hutumika kama jukwaa la Tabaka la 1 linalotegemea makubaliano ya uthibitisho wa kuweka sarafu [proof-of-stake], lililoundwa kutoa faragha isiyojali aina ya mali kati ya minyororo. Kupitia itifaki ya Mawasiliano ya Kati ya Blockchain (IBC), Namada huunganishwa kwa urahisi na minyororo yenye ukamilifu wa haraka, na kuwezesha ushirikiano laini. Aidha, Namada huanzisha daraja la njia mbili lisilohitaji kuaminiana na Ethereum, na kurahisisha mawasiliano salama na yenye kuaminika kati ya mitandao hiyo miwili.
+## Jinsi faragha yake inavyofanya kazi
 
-Namada huipa faragha kipaumbele kwa kutekeleza toleo lililoboreshwa la saketi ya Bwawa la Mali Nyingi za Faragha (MASP). Toleo hili lililoboreshwa huwezesha aina zote za mali, ikiwemo tokeni zinazoweza kubadilishana na zisizoweza kubadilishana, kutumia seti ya pamoja ya faragha sawa kabisa na ile ya Zcash. Kwa sababu hiyo, kitendo cha kuhamisha mali zinazoungwa mkono kwenye Namada huwa tofauti kwa kuwa ni vigumu kutambua kutokana na kiwango cha juu cha faragha kinachohusika. Pia, sasisho la hivi karibuni la saketi ya Bwawa la Mali Nyingi za Faragha huwezesha zawadi za seti ya faragha, ambacho ni kipengele au kichocheo cha msingi kinachotenga rasilimali ili kukuza faragha kama manufaa ya umma.
-
-## Daraja la Ethereum + Linaoendana na IBC
-
-Ujumuishaji wa daraja la Ethereum katika Namada huondoa hitaji la itifaki tofauti, kwa kuwa linakuwa sehemu muhimu ya mfumo wa ikolojia wa Namada. Wathibitishaji ndani ya Namada wanaaminishwa kuendesha daraja pamoja na itifaki msingi ya Namada. Wathibitishaji hawa pia hutumika kama wasambazaji inapohusu kuhamisha mali hadi Namada, hivyo kufanya ushiriki wa wahusika wa ziada usiwe wa lazima. Kwa upande mwingine, wakati wa kuhamisha mali hadi Ethereum, wahusika wa nje wanaojulikana kama wasambazaji huhusika, ingawa hawana jukumu la kuthibitisha au kulinda daraja.
-
-![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
-
-Itifaki ya Namada pia ina uwezo wa kuunganishwa kwa urahisi na mnyororo wowote wenye ukamilifu wa haraka unaounga mkono itifaki ya Mawasiliano ya Kati ya Blockchain (IBC). Inapohusu kushirikiana na Ethereum, Namada hutekeleza daraja maalumu na salama la Ethereum linalofanya kazi bila hitaji la kuaminiana. Daraja hili limeundwa kwa uangalifu ili kutanguliza usalama kwa kutekeleza udhibiti wa mtiririko kwa miunganisho yote ya daraja na kuchukulia uhamisho wowote wenye hitilafu wa Ethereum kama kosa kubwa linaloweza kusababisha adhabu za kupunguzwa kwa hisa.
-
-## Zawadi za Seti ya Faragha
-
-Katika sasisho la hivi karibuni la Itifaki ya [Namada](https://namada.net/blog/what-is-namada), watumiaji wanaoshikilia mali za faragha [shielded assets] wanachochewa kushiriki kikamilifu katika seti ya pamoja ya faragha. Hili linawezekana kupitia ujumuishaji wa saketi iliyosasishwa ya MASP, ambayo sasa inajumuisha Saketi bunifu ya Convert. Kwa kutumia kipengele hiki kipya, Namada huwahimiza watumiaji kuchangia seti ya pamoja ya faragha kwa kushikilia mali za faragha.
-
-Katika Namada, seti ya faragha huchukuliwa kuwa manufaa ya umma yasiyo ya kipekee na yasiyopungua kwa matumizi ya wengine. Hii inamaanisha kwamba kadiri watu wengi wanavyotumia uhamisho wa faragha, kiwango cha dhamana za faragha huimarika kwa kila mshiriki. Itifaki hutambua umuhimu wa utumiaji na ushiriki wa pamoja katika kuimarisha faragha kwa watumiaji wote. Kwa hiyo, kwa kuwachochea watumiaji kushikilia mali za faragha na kuchangia seti ya pamoja ya faragha, Namada hujenga mfumo wa ikolojia wa faragha ulio imara zaidi na thabiti zaidi.
-
-## Muamala wa Mali za Faragha
-
-Kifaa cha MASP ([Bwawa la Faragha la Mali Nyingi](https://docs.namada.net/users/shielded-accounts)) hupanua saketi ya Sapling ya Zcash ili kuwezesha uhamisho wa faragha wa mali asilia na mali zisizo asilia. Kushiriki bwawa (pool) hakumaanishi kwamba faragha haitegemei jinsi mali inavyotumika. Nyaraka za Namada zinaeleza kwamba mali za aina moja hushiriki seti moja ya kutotambulika, na kwamba mifumo ya hadharani ya kuweka mali kwenye faragha na kuiondoa kwenye faragha bado inaweza kufichua asili ya mali.
+Namada hutumia **Bwawa la Faragha la Mali Nyingi (MASP)**, toleo lililoboreshwa la saketi ya Sapling ya Zcash. Kila mali inayotumika, ikiwemo NFT zilizounganishwa kupitia daraja kutoka ETH, ATOM na NAM, hushiriki seti moja ya faragha, kwa hivyo uhamisho wa faragha huonekana sawa bila kujali kinachohamishwa.
 
 ![Shielded Assets Transaction Diagram](/content-images/image-1-512c639d56.webp)
 
-Kwa mfano, ikiwa akaunti moja pekee inaweka BTC kwenye faragha na baadaye kuitoa kwenda kwenye akaunti hiyo hiyo, sehemu hizo za wazi za kuingia na kutoka zinaweza kuhusishwa hata kama fedha zilihamishwa kwa faragha ndani ya MASP. Akaunti nyingi zaidi zinapoweka BTC kwenye faragha, utoaji wa baadaye unaweza kuwa wa akaunti yoyote kati ya hizo. Ushiriki husika na mtindo wa miamala ni muhimu; ukubwa wa bwawa (pool) la pamoja pekee hauhakikishi faragha sawa kwa kila mali.
+- **Seti moja ya pamoja.** Faragha haigawanywi kati ya mali. Tokeni yenye kiwango kidogo cha matumizi hupata ulinzi sawa na ile inayotumika sana, na watumiaji wengi zaidi huifanya seti kuwa bora kwa wote.
+- **zk-SNARKs kwa tokeni zote.** Namada huhamisha tokeni za asili na zisizo za asili, zinazoweza kugawanyika na zisizoweza kugawanyika, kwa faragha kwa kutumia zk-SNARKs, kama Zcash inavyofanya kwa ZEC.
+- **Zawadi za seti ya faragha.** Saketi iliyosasishwa ya MASP inajumuisha Saketi ya Ubadilishaji inayowazawadia watu kwa kushikilia mali za faragha. Namada huchukulia seti ya faragha kama rasilimali ya umma isiyo ya kipekee na isiyopunguza manufaa kwa wengine, na zawadi hizo hulipia faragha kama rasilimali hiyo.
 
-## Ada Ndogo na Miamala ya Haraka
+Soma zaidi katika utangulizi wa itifaki ya Namada: [utangulizi wa itifaki](https://namada.net/blog/what-is-namada).
 
-Namada huunganisha vipengele viwili muhimu ili kutoa kasi ya haraka ya muamala na ukamilifu: uzalishaji wa haraka wa thibitisho na makubaliano ya kisasa ya Ustahimilivu wa Hitilafu za Byzantine (BFT). Vipengele hivi viwili huwezesha Namada kufikia kiwango cha uchakataji wa miamala kinacholingana na Visa, mtandao wa malipo unaojulikana kwa uwezo wake mkubwa wa uchakataji. Uzalishaji wa haraka wa thibitisho hurejelea utengenezaji bora wa mathibitisho ya kifumbo yanayothibitisha usahihi na uadilifu wa miamala kwenye blockchain. Kwa kutumia mbinu za hali ya juu na uboreshaji, Itifaki ya Namada hupunguza mzigo wa kimahesabu unaohitajika kuzalisha mathibitisho haya, na kusababisha uthibitishaji na uhakikisho wa haraka wa miamala.
+## Kuunganisha na minyororo mingine
 
-Aidha, Namada hutumia algoriti za kisasa za makubaliano ya BFT, ambazo huhakikisha uadilifu na makubaliano ya miamala katika mtandao wote. Mbinu hizi za makubaliano huwezesha Namada kufikia makubaliano kuhusu mpangilio na uhalali wa miamala, na kutoa dhamana thabiti ya ukamilifu. Kwa ukamilifu, miamala huchukuliwa kuwa haiwezi kubatilishwa, na kupunguza hatari ya matumizi mara mbili au kurejeshwa kwa muamala. Namada hufuata mbinu inayofanana na Anoma, itifaki nyingine inayojulikana kwa suluhisho zake za kupanua uwezo. Namada hutumia matukio ya fraktali, ambayo huruhusu uundaji wa minyororo iliyowekwa ndani ya blockchain kuu. Muundo huu wa fraktali huwezesha kupanua uwezo kwa mlalo kwa kusambaza mzigo katika matukio mengi, na kuimarisha uwezo na utendaji wa jumla wa mtandao.
+- **IBC.** Namada huunganishwa na mnyororo wowote unaokamilisha miamala haraka na unaotumia itifaki ya Mawasiliano Kati ya Minyororo.
+- **Daraja la Ethereum.** Daraja la njia mbili lisilohitaji kuaminiana ni sehemu ya itifaki yenyewe, badala ya kuwa mfumo tofauti. Waidhinishaji wa Namada huiendesha pamoja na programu kuu na hufanya kazi kama wasambazaji wa miamala inayoingia Namada. Uhamisho kwenda Ethereum hutumia wasambazaji wa nje, ambao hawawajibiki kuthibitisha wala kulinda daraja.
+- **Usalama.** Daraja hudhibiti mtiririko kwenye kila muunganisho, na uhamisho wenye hitilafu kutoka Ethereum huchukuliwa kuwa kosa linaloweza kusababisha kupunguziwa sarafu zilizowekwa dhamana.
 
-## Muungano wa Kimkakati wa Namada na Zcash
+![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
 
-Kulingana na chapisho la hivi karibuni linaloweza kupatikana [kwenye Blogu ya Itifaki ya Namada](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash), timu inayoendesha Itifaki ya Namada inafurahi kuwasilisha pendekezo na ombi la maoni (RFC) kuhusu muungano wa kimkakati kati ya mali, minyororo, na jumuiya za Namada na Zcash.
+## Kasi na ada (fee)
+
+Namada huunganisha uzalishaji wa haraka wa mathibitisho na makubaliano (consensus) ya kisasa ya Uvumilivu wa Makosa ya Byzantine (BFT). Mathibitisho ya gharama nafuu hurahisisha uthibitishaji wa haraka wa miamala ya faragha, na makubaliano ya BFT hutoa ukamilifu: muamala (transaction) unapothibitishwa, hauwezi kutenduliwa, jambo linaloondoa hatari ya matumizi mara mbili au kurejeshwa kwa hali ya awali. Mradi unasema kuwa hili huwezesha ada ndogo na uthibitishaji wa haraka.
+
+## Namada na Zcash
+
+Katika [RFC ya muungano wa kimkakati](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash), timu ya Namada ilipendekeza mambo matatu yanayohusu mali, minyororo na jumuiya hizo mbili:
+
+1. **Bwawa la ruzuku (grant)** la kufadhili miradi inayonufaisha Zcash na Namada.
+2. **Ugawaji wa NAM** kwa wamiliki wa ZEC.
+3. **Daraja linalopunguza utegemezi wa uaminifu** kati ya Zcash na Namada. Wamiliki wa ZEC (Zolders) wangeweza kutumia ZEC kwenye Namada na kupitia hilo kufikia mifumo mipana zaidi ya Cosmos na Ethereum.
 
 ![Namada-Zcash Strategic Alliance Diagram](/content-images/image-2-68804c60f3.webp)
 
-Muungano unaopendekezwa unajumuisha vipengele vitatu vya msingi. Kwanza, kutakuwa na bwawa la ruzuku litakaloundwa kutoa ufadhili kwa miradi inayotoa manufaa kwa Zcash na Namada. Pili, airdrop ya tokeni za NAM itatengwa kwa wamiliki wa ZEC. Mwisho, kuna mpango wa kuanzisha daraja lenye hitaji dogo la kuaminiana linalounganisha Zcash na Namada. Baada ya kutekelezwa, daraja hili litawawezesha wamiliki wa ZEC, wanaoitwa Zolders, kutumia ZEC zao kwenye Namada. Aidha, Zolders watapata fursa ya kufikia mifumo mipana ya ikolojia ya Cosmos na Ethereum kupitia Namada. Unaweza kujifunza zaidi kuhusu muungano wa kimkakati kwenye [Jukwaa la Jumuiya ya Zcash](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372)
+Majadiliano yanaendelea kwenye [Zcash Jukwaa la Jumuiya](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372).
 
-## Viungo vya Marejeleo
+## Viungo
 
-- [Video Rasmi ya Itifaki ya Namada](https://www.youtube.com/watch?v=Wg_WtPdBig0)
-- [Tovuti Rasmi ya Itifaki ya Namada](https://namada.net/)
-- [Blogu ya Namada](https://namada.net/blog)
-- [Nyaraka za Namada](https://docs.namada.net/)
+- [Namada tovuti](https://namada.net/)
+- [Namada blogu](https://namada.net/blog)
+- [Namada nyaraka](https://docs.namada.net/)
+- [Video rasmi: muungano wa kimkakati wa Namada–Zcash](https://www.youtube.com/watch?v=Wg_WtPdBig0)

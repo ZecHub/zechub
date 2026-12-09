@@ -1,205 +1,148 @@
-# Ajụjụ ndị A Na-ajụkarị
+# Ajụjụ A Na-ajụkarị
 
-Ndepụta nke ajụjụ ndị a na-ajụkarị gbasara Zcash. Maka idozi nsogbu nke onye ahịa Zcash, biko lee [ntuziaka gọọmentị maka idozi nsogbu](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
+Ndepụta ajụjụ ndị a na-ajụkarị gbasara Zcash. Maka idozi nsogbu dị na client Zcash, biko lee [ntuziaka gọọmentị maka idozi nsogbu](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
 
-### Ntụgharị Ọsọ
+## Azịza ngwa ngwa
 
-<div className="flex flex-wrap gap-2 my-4">
-  <a href="#what-is-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Gịnị bụ Zcash?</a>
-  <a href="#how-can-i-acquire-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Kedu ka m ga-esi nweta Zcash?</a>
-  <a href="#what-is-the-difference-between-zcash-and-other-cryptocurrencies" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Ọdịiche na ego dijitalụ ndị ọzọ?</a>
-  <a href="#how-is-the-zcash-protocol-governed" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Gọọmentị protocol?</a>
-  <a href="#where-is-my-transaction" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Ebee ka Azụmahia m nọ?</a>
-  <a href="#is-zcash-really-private" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Zcash ọ bụ n'ezie nke nzuzo?</a>
-  <a href="#a-few-common-misconceptions" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Echiche na-ezighị ezi ndị a na-enwekarị</a>
-  <a href="#zcashd-stopped-working-what-do-i-run-now" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">zcashd akwụsịla ịrụ ọrụ?</a>
-  <a href="#how-do-i-move-my-zcashd-wallet-to-zallet" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Bugharịa e-akpa ego m gaa na Zallet?</a>
-  <a href="#what-is-ironwood-and-do-i-need-to-do-anything" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Gịnị bụ Ironwood?</a>
-  <a href="#which-full-node-should-i-run" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Kedu full node?</a>
-  <a href="#where-do-i-look-up-a-term-from-a-release-note" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Chọọ otu okwu?</a>
-</div>
+<FaqGlance items='[{"label":"Zụta ZEC","text":"N’ebe exchange, DEX ma ọ bụ nyiwe Mgbawe dị.","href":"#how-can-i-acquire-zcash"},{"label":"Nzuzo [privacy]","text":"Azụmahia [transaction] nke e chebere echebe [shielded] na-ezobe onye zitere ya, ego ole e zitere na onye natara ya.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Akwụsịla iji ya. Kama nke ahụ, mee Zebra, Zaino na Zallet.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Ọ na-arụ ọrụ kemgbe 28 Julaị 2026. Ego e chebere echebe nwere ike ịdị mkpa ịkwaga.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
----
+## Ihe ndị bụ isi
 
-## Gịnị bụ Zcash?
+<FaqItem q="Gịnị bụ Zcash?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zcash bụ ego dijitalụ nwere Azụmahia ngwa ngwa, nke nzuzo, na ugwo dị ala. Nzuzo bụ atụmatụ bụ isi nke Zcash. Ọ bụ ya butere ụzọ n’iji proof zero-knowledge ezobe Azụmahia niile.
 
-Zcash bụ ego dijitalụ nke nwere Azụmahia [transaction] ngwa ngwa, nke nzuzo, na ugwo [fee] dị ala. Nzuzo [privacy] bụ njirimara bụ isi nke Zcash. Ọ bụ ya bidoro iji proof zero-knowledge [zero-knowledge] zoo Azụmahia niile.
+E nwere ọtụtụ e-akpa ego maka ịkwụ ụgwọ ngwa ngwa, nke ekwentị, echekwara nke ọma, na nke nzuzo: [E-akpa ego](/using-zcash/wallets)
 
-Ọtụtụ e-akpa ego [wallet] dị maka Kwụọ ụhwọ ngwa ngwa, nke mkpanaka, nke nchekwa, na nke nzuzo: [E-akpa ego](/using-zcash/wallets)
+</FaqItem>
 
-</div>
+<FaqItem q="Kedu ka m ga-esi nweta Zcash?">
 
-## Kedu ka m ga-esi nweta Zcash?
+Ị nwere ike ịzụta ZEC na [exchange ndị Onye nlekota](/using-zcash/custodial-exchanges), [DEX](/using-zcash/dex), ma ọ bụ [nyiwe Mgbawe etiti](/using-zcash/centralized-swaps).
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Ị nwekwara ike ịzụta Zcash n’aka onye ọzọ ozugbo ma ọ bụ nweta ya site n’ịgwụputa.
 
-Ị nwere ike ịzụta ZEC na [exchange Onye nlekota](/using-zcash/custodial-exchanges), [DEX](/using-zcash/dex), ma ọ bụ [ikpo okwu Mgbawe etiti](/using-zcash/centralized-swaps).
+</FaqItem>
 
-Ị nwekwara ike ịzụta Zcash n’etiti mmadụ na mmadụ ma ọ bụ nweta ya site n’ịgwọpụta [mining].
+<FaqItem q="Kedu ihe dị iche n’etiti Zcash na ego dijitalụ ndị ọzọ?">
 
-</div>
+Zcash nwere Nzuzo ka ukwuu nke ukwuu karịa Bitcoin ma ọ bụ Ethereum. Ọ na-enye oge block dị ngwa (sekọnd 25 kemgbe e tinyere NU7 n’ọrụ na Nọvemba 2026, nke belatara site na sekọnd 75), ugwo dị ala, na mmelite oge niile.
 
-## Gịnị bụ ọdịiche dị n’etiti Zcash na ego dijitalụ ndị ọzọ?
+Ndị ọrụ nwere ike ịhọrọ n’etiti Azụmahia **Oha [transparent]** ma ọ bụ **nke e chebere echebe**. Maka nkọwa ndị ọzọ, lee [Ecosystem E Chebere Echebe](https://electriccoin.co/blog/shielded-ecosystem).
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+</FaqItem>
 
-Zcash nwere Nzuzo karịa Bitcoin ma ọ bụ Ethereum n’ụzọ bụ isi. Ọ na-enye oge block ngwa ngwa (sekọnd 25 kemgbe NU7 malitere ọrụ na Nọvemba 2026, belatara site na sekọnd 75), ugwo dị ala, na mmelite mgbe niile.
+<FaqItem q="Zcash ọ bụ n’ezie nke Nzuzo?">
 
-Ndị ọrụ nwere ike ịhọrọ n’etiti Azụmahia **Oha [transparent]** ma ọ bụ **nke e chebere echebe [shielded]**. Maka ozi ndị ọzọ, lee [Usoro gburugburu nke e chebere echebe](https://electriccoin.co/blog/shielded-ecosystem).
+**Ee.** Zcash na-ezobe data onye zitere, ego ole e zitere, na onye natara ya n’ime Azụmahia ndị e chebere echebe.
 
-</div>
+Zcash **anaghị**:
 
-## Kedu ka e si achị protocol Zcash?
+- Ezobe Azụmahia ndị nwere ọtụtụ mbinye aka (njikọta FROST ka na-echere)
+- Chebe megide njikọ ya na Azụmahia Oha
+- Zoo Adreesị IP
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Gụkwuo: [Ecosystem E Chebere Echebe](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
 
-A na-achị protocol ahụ site na usoro **Atụmatụ Mmelite Zcash (ZIP)**. Onye ọbụla nwere ike izipu mbipụta mbụ nke ZIP. Ndị obodo na-arụrịta ụka gbasara mbipụta ndị ahụ, ndị ndezi ZIP na-anakwere ma ọ bụ na-ajụ ha:
+</FaqItem>
+
+<FaqItem q="Kedu ka e si achị protocol Zcash?">
+
+A na-achị protocol ahụ site na usoro **Atụmatụ Mmelite Zcash (ZIP)**. Onye ọ bụla nwere ike itinye ZIP nke mbụ. Ndị obodo na-arụrịta ụka gbasara ihe ndị e depụtara, ndị editọ ZIP na-anabatakwa ma ọ bụ jụ ha:
 
 - [Daira Hopwood](https://twitter.com/feministPLT) (Electric Coin Company)
 - [Deirdre Connolly](https://twitter.com/durumcrustulum) (Zcash Foundation)
 
-A na-ede mkpebi n’ime nkọwapụta ahụ ma kwado ha on-chain mgbe network nakweere ha.
+A na-edekọ mkpebi n’ime nkọwa zuru ezu, a na-akwado ha na on-chain mgbe network nakweere ha.
 
-</div>
+</FaqItem>
 
-## Ebee ka Azụmahia m nọ?
+## Izipu na ịnata
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="Ebee ka Azụmahia m dị?">
 
-Buru ụzọ gụọ [ntuziaka anyị gbasara ndị nyocha block](/guides/blockchain-explorers). Mgbe ahụ lelee [Zcash Onye Nchọpụta Block](https://mainnet.zcashexplorer.app).
+Buru ụzọ gụọ [ntuziaka anyị gbasara ndị na-enyocha block](/guides/blockchain-explorers). Mgbe ahụ lelee [Zcash Onye Na-enyocha Block](https://mainnet.zcashexplorer.app).
 
-Enweghị oge ngwụcha nkeji 25 a kapịrị ọnụ ma ọ bụ oge nkwụghachi ego akpaka. Lelee ogo ngwụcha e dekọrọ na e-akpa ego [wallet] gị na ma egwupụtara Kwụọ ụhwọ mbụ. Ọ bụrụ na ọ gwụrụ n'egwupụtaghị ya, emeghị ya na on-chain [on-chain]; ngwụcha anaghị emepụta Azụmahia nkwụghachi ego. Kwe ka e-akpa ego ahụ mekọrịta tupu ị soro ntụziaka ịnwale ọzọ ya. Hụ [nchọpụta nsogbu Azụmahia](/using-zcash/transactions#troubleshooting-stuck-transactions) na [ZIP 203](https://zips.z.cash/zip-0203).
+Ọ dịghị oge ngafe a kapịrị ọnụ nke nkeji 25 ma ọ bụ oge ngụ oge nkwụghachi ego na-eme n’onwe ya. Lelee ịdị elu ngafe nke e dekọrọ na e-akpa ego gị na ma e tinyere ụgwọ mbụ ahụ n’ime mining. Ọ bụrụ na ọ kubie ume tupu e tinye ya n’ime mining, akwụghị ya na on-chain; ngafe oge anaghị emepụta Azụmahia nkwụghachi ego. Kwe ka e-akpa ego gị mekọrịta tupu i soro ntuziaka ya maka ịnwale ọzọ. Lee [idozi nsogbu Azụmahia](/using-zcash/transactions#troubleshooting-stuck-transactions) na [ZIP 203](https://zips.z.cash/zip-0203).
 
-**Ihe ndị a na-ahụkarị mere Azụmahia nwere ike ghara ịpụta:**
+**Ihe ndị a na-emekarị nwere ike ime ka Azụmahia ghara ịpụta:**
 
-- Njikọ ịntanetị kwụsịrị
-- Ugwo Azụmahia dị oke ala
-- Network juputara
-- Ntinye Oha dị ọtụtụ nke ukwuu (ogo ya dị ukwuu)
+- Enweghị njikọ
+- Ugwo Azụmahia dị ala nke ukwuu
+- Network jupụtara n’ọrụ
+- Ndenye Oha karịrị akarị (nha buru oke ibu)
 
-**Ndụmọdụ iji nwee ihe ịga nke ọma:**
+**Ndụmọdụ iji mee ka o gaa nke ọma:**
 
 - Jiri njikọ kwụsiri ike
-- Kwụọ ugwo ọkọlọtọ (ma ọ bụ karịa maka mkpa pụrụ iche)
-- Chere ma gbalịa ọzọ mgbe e mesịrị
-- Jiri ntinye ole na ole mee ka Azụmahia dị ntakịrị
+- Kwụọ ugwo ọkọlọtọ (ma ọ bụ nke ka elu ma ọ bụrụ na ịchọrọ ka e buru ụzọ hazie ya)
+- Chere ma nwaa ọzọ ma emechaa
+- Jiri ndenye ole na ole ka Azụmahia ahụ ghara ibu nnukwu nha
 
-</div>
+</FaqItem>
 
-## Zcash ọ bụ n’ezie nke Nzuzo?
+## Ngwanrọ na mmelite
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="zcashd akwụsịla ịrụ ọrụ, gịnị ka m ga-arụ ugbu a?">
 
-**Ee.** Zcash na-ezo ozi onye zitere, ọnụọgụ ego, na onye natara maka Azụmahia nke e chebere echebe.
+Akwụsịla iji zcashd. Version 6.20.0 kwụsịrị ọrụ n’onwe ya na block 3417100 na 18 Julaị 2026, ọ dịghịkwa mgbe ọ kwadoro Ironwood (NU6.3), ya mere, o nweghị version ọzọ a ga-emelite gaa na ya.
 
-Zcash **anaghị**:
+Kama nke ahụ, rụọ Z3 stack. Mmemme atọ na-ekewa ọrụ ahụ nke zcashd na-arụbu naanị ya:
 
-- Ezo Azụmahia nwere ọtụtụ mbinye aka (njikọta FROST ka na-echere)
-- Echebe megide njikọ ya na Azụmahia Oha
-- Zoo Adreesị IP
+- **[Zebra](/zcash-tech/zebra-full-node)** na-akwado chain ahụ
+- **[Zaino](/zcash-tech/zaino)** na-edepụta ya ma na-eziga data e-akpa ego
+- **[Zallet](/zcash-tech/zallet)** na-edebe ego gị
 
-Ọgụgụ ọzọ: [Usoro gburugburu nke e chebere echebe](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+[Zakura](/zcash-tech/zakura-node) bụ full node ọzọ a pụrụ iji. Ọ na-arụkwa zcashd n’elu ya, nke na-enyere aka ma ọ bụrụ na ngwanrọ ndị ọzọ ka na-atụ anya interface ochie ahụ.
 
-</div>
+Malite na [ntuziaka maka ịkwaga](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-## zcashd akwụsịla ịrụ ọrụ, gịnị ka m ga-agba ugbu a?
+</FaqItem>
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="Kedu ka m ga-esi bugharịa e-akpa ego zcashd m gaa na Zallet?">
 
-zcashd akwụsịla. Mbipụta 6.20.0 mechiri onwe ya na block 3417100 n’ụbọchị 18 Julaị 2026, ọ kwadoghịkwa Ironwood (NU6.3) mgbe ọ bụla, yabụ enweghị mbipụta ọzọ ị ga-emelite gaa na ya.
+Zallet na-ebuga `wallet.dat` dị adị, ya mere ị ga-edobe ego gị na Adreesị gị.
 
-Kama nke ahụ, gbaa stack Z3. Mmemme atọ kewara ọrụ zcashd na-arụbu naanị ya:
+Buru ụzọ chekwaa ndabere nke `wallet.dat`, wee soro [ntuziaka maka ịkwaga](/guides/migration-guide-zcashd-to-zebrad-zallet). Debe ndabere ahụ ruo mgbe i kwadoro ego fọdụrụ na Zallet.
 
-- **[Zebra](/zcash-tech/zebra-full-node)** na-akwado chain
-- **[Zaino](/zcash-tech/zaino)** na-edepụta ya ma na-enye data e-akpa ego
-- **[Zallet](/zcash-tech/zallet)** na-echekwa ego gị
+[Zalletntụaka ngwa ngwa](/using-zcash/zallet-quick-reference-guide) na-akọwa iwu ndị a na-eji kwa ụbọchị mgbe i kwagara.
 
-[Zakura](/zcash-tech/zakura-node) bụ full node ọzọ. Ọ na-agbakwa zcashd n’elu onwe ya, nke na-enyere aka ma ọ bụrụ na sọftụwia ndị ọzọ ka na-atụ anya interface ochie ahụ.
+</FaqItem>
 
-Malite na [ntuziaka mbugharị](/guides/migration-guide-zcashd-to-zebrad-zallet).
+<FaqItem q="Gịnị bụ Ironwood, ọ dịkwa m mkpa ime ihe ọ bụla?">
 
-</div>
+Ironwood bụ network upgrade NU6.3, nke na-arụ ọrụ na mainnet kemgbe block 3,428,143 na 28 Julaị 2026. Ọ na-agbakwunye pool e chebere echebe nke e wuru na circuit e meziri, ma mechie pool [Orchard](/using-zcash/shielded-pools) ochie, ka onye ọ bụla nwee ike ịchọpụta na e mepụtaghị ZEC n’ụzọ aghụghọ.
 
-## Kedu ka m ga-esi bugharịa e-akpa ego zcashd m gaa na Zallet?
+**Ọ bụrụ na ị nwere ego e chebere echebe, o nwere ike ịdị mkpa ka ị bugharịa ya.** Uru na-ahapụ Orchard naanị site na [turnstile](/zcash-tech/the-turnstile), e-akpa ego dị iche iche na-edozi ịkwaga ya n’oge na ụzọ dị iche iche. Jụọ onye na-enye e-akpa ego gị tupu i jiri aka gị bugharịa ihe ọ bụla.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Gụọ [Ironwood](/zcash-tech/ironwood) ka ị mata ihe gbanwere na ihe kpatara ya.
 
-Zallet na-ebuga `wallet.dat` dịbu, yabụ ị na-edobe ego gị na Adreesị akpa ego gị.
+</FaqItem>
 
-Buru ụzọ mepụta ndabere nke `wallet.dat`, sorozie [ntuziaka mbugharị](/guides/migration-guide-zcashd-to-zebrad-zallet). Debe ndabere ahụ ruo mgbe ị kwadoro nguzo ego gị na Zallet.
+<FaqItem q="Kedu full node ka m kwesịrị ịrụ?">
 
-[Zallet ntụaka ngwa ngwa](/using-zcash/zallet-quick-reference-guide) na-ekpuchi iwu ndị a na-eji kwa ụbọchị ozugbo ị gafere.
+**[Zebra](/zcash-tech/zebra-full-node)** bụ nnọchi kpọmkwem nke zcashd, ọ bụkwa node nke ntuziaka maka ịkwaga chere na ị ga-eji. Họrọ ya ma ọ bụrụ na i nweghị ihe mere ị ga-eji họrọ nke ọzọ.
 
-</div>
+**[Zakura](/zcash-tech/zakura-node)** bụ mmejuputa nke abụọ e mere maka ibu ọrụ buru ibu, nke na-emekọrịta ngwa ngwa ma nwee ike ibelata blocks n’ime ya. Họrọ ya ma ọ bụrụ na ihe ndị ahụ dị gị mkpa, ma ọ bụ ọ bụrụ na ị dabere na ngwanrọ ka na-ekwurịta okwu na zcashd.
 
-## Gịnị bụ Ironwood, ọ dịkwa ihe m ga-eme?
+Ha abụọ na-akwado otu chain, ya mere nke a bụ nhọrọ gbasara arụmọrụ, ọ bụghị nke consensus.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+</FaqItem>
 
-Ironwood bụ network upgrade NU6.3, nke dị na mainnet kemgbe block 3,428,143 n’ụbọchị 28 Julaị 2026. Ọ na-agbakwunye pool nke e chebere echebe nke e wuru na circuit e doziri, ma mechie pool [Orchard](/using-zcash/shielded-pools) nke ochie, ka onye ọbụla wee nwee ike ịchọpụta na ọ dịghị ZEC e mepụtara n’ụzọ aghụghọ.
+<FaqItem q="Ebee ka m ga-achọ okwu dị n’akwụkwọ ndekọ mwepụta?">
 
-**Ọ bụrụ na ị jidere ego nke e chebere echebe, ọ pụrụ ịdị mkpa ka a bugharịa ya.** Uru na-apụ na Orchard naanị site na [turnstile](/zcash-tech/the-turnstile), e-akpa ego dị iche iche na-ejikwa mbugharị ahụ n’oge na n’ụzọ dị iche iche. Jụọ onye na-enye gị e-akpa ego tupu iji aka gị bugharịa ihe ọ bụla.
+Lee [Zcash Ụlọ Ọbá Akwụkwọ](/glossary-and-faqs/zcash-library). Ọ na-akọwa ngwanrọ node na e-akpa ego, pool ndị e chebere echebe, na nọmba ZIP ndị a na-ahụkarị.
 
-Gụọ [Ironwood](/zcash-tech/ironwood) maka ihe gbanwere na ihe kpatara ya.
-
-</div>
-
-## Kedu full node ka m kwesịrị ịgba?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-**[Zebra](/zcash-tech/zebra-full-node)** bụ onye nnọchi anya kpọmkwem nke zcashd, bụrụkwa node nke ntụziaka mbugharị na-atụ anya. Họrọ ya ma ọ bụrụ na ịnweghị ihe kpatara ịghara ime ya.
-
-**[Zakura](/zcash-tech/zakura-node)** bụ mmejuputa nke abụọ ezubere maka ọnụ ọgụgụ buru ibu, nwere sync ngwa ngwa na nkwachapụ block nke e wuru n’ime ya. Họrọ ya ma ọ bụrụ na ịchọrọ ihe ndị ahụ, ma ọ bụ ọ bụrụ na ị dabere na sọftụwia ka na-agwa zcashd okwu.
-
-Ha abụọ na-akwado otu chain ahụ, yabụ nke a bụ nhọrọ ọrụ karịa nke consensus.
-
-</div>
-
-## Ebee ka m ga-achọ okwu sitere na ọkwa mbipụta?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-Lee [Zcash Ọbá Akwụkwọ](/glossary-and-faqs/zcash-library). Ọ na-ekpuchi sọftụwia node na e-akpa ego, pool nke e chebere echebe, na nọmba ZIP ndị na-apụta ọtụtụ mgbe.
-
-</div>
+</FaqItem>
 
 ## Echiche na-ezighị ezi ole na ole a na-enwekarị
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4 overflow-x-auto">
-
-<table className="w-full border-collapse">
-  <thead>
-    <tr className="border-b border-border bg-amber-100 dark:bg-zinc-800">
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Echiche na-ezighị ezi</th>
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Azịza ziri ezi</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash ọ bụ ego dijitalụ etiti?</td>
-      <td className="py-4 px-5 text-foreground">Mba. Nkwekọrịta akara azụmahịa na-egbochi Zcash Foundation ma ọ bụ ECC ime ihe megidere consensus obodo. E gosila na Gọọmentị bụ decentralized (lee akụkọ [Messari](https://messari.io/report/decentralizing-zcash)). Ntuli aka obodo, ZecHub, na A/V Club Zcash Foundation niile na-eme ka ọtụtụ mmadụ sonyere.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash ọ nwere ụzọ nzuzo e si abanye?</td>
-      <td className="py-4 px-5 text-foreground">Mba. Ọ bụghị Zcash ma ọ bụ sọftụwia cryptographic ọ bụla anyị wuru nwere ụzọ nzuzo e si abanye, ọ gaghị enwekwa ya mgbe ọ bụla.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Ụlọ ọrụ na-achị Zcash?</td>
-      <td className="py-4 px-5 text-foreground">Nke ahụ ezighi ezi. Ọ bụ ezie na anyị na ụlọ ọrụ na-emekọ ihe maka nyocha, Zcash ka na-agbaso decentralized. Ọtụtụ òtù nwere onwe ha na-arụkọ ọrụ maka njide ego onwe onye na ikike Nzuzo.</td>
-    </tr>
-    <tr className="hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash nwere Nzuzo pere mpe ma e jiri ya tụnyere ego Nzuzo ndị ọzọ</td>
-      <td className="py-4 px-5 text-foreground">Mba. Nzuzo n’ụdị Monero/Grin na-adabere na ihe nduhie (nke a pụrụ imeri). Zcash na-ezo data Azụmahia niile nke e chebere echebe, yabụ Azụmahia ọ bụla dị na pool enweghị ike ịmata ọdịiche ya na nke ọzọ. Lee [Nzuzo ezughị ezu?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/).</td>
-    </tr>
-  </tbody>
-</table>
-
-</div>
-
----
+| Echiche na-ezighị ezi | Azịza ziri ezi |
+| --- | --- |
+| Zcash ọ bụ mkpụrụ ego nke otu etiti na-achị? | Mba. Nkwekọrịta ụghalaahịa na-egbochi Zcash Foundation ma ọ bụ ECC ime ihe megidere consensus ndị obodo. E gosila na Gọọmentị bụ decentralized (lee [Messari akụkọ](https://messari.io/report/decentralizing-zcash)). Ntuli aka ndị obodo, ZecHub, na Zcash Foundation A/V Club na-enye ohere ka ọtụtụ mmadụ sonye. |
+| Zcash nwere ụzọ nzuzo e zoro ezo? | Mba. Ma Zcash ma ọ bụ ngwanrọ cryptographic ọ bụla anyị wuru enweghị ụzọ nzuzo e zoro ezo, ọ gaghịkwa enwe ya ma ọlị. |
+| Otu ụlọ ọrụ ọ na-achị Zcash? | Nke ahụ ezighị ezi. Ọ bụ ezie na anyị na ụlọ ọrụ na-arụkọ ọrụ na nyocha, Zcash ka kwenyesiri ike na decentralized. Ọtụtụ òtù kwụụrụ onwe ha na-arụkọ ọrụ iji kwalite njide onwe onye na ikike Nzuzo. |
+| Nzuzo Zcash dị ntakịrị ma e jiri ya tụnyere mkpụrụ ego Nzuzo ndị ọzọ | Mba. Nzuzo Monero/ụdị Grin na-adabere na ihe na-adọpụ uche (nke a pụrụ imeri). Zcash na-ezobe data Azụmahia niile e chebere echebe, nke mere na a pụghị ịmata ọdịiche dị n’etiti Azụmahia ọ bụla dị na pool. Lee [Nzuzo Hà Adịghị Ezu?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/). |
 
 **Emelitere ikpeazụ:** Ọktoba 2026
-**Ị chọrọ itinye aka?** [Dezie ibe a na GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)
+**Ị chọrọ inye aka?** [Dezie ibe a na GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)
