@@ -123,6 +123,7 @@
   "Zcash_Tech/Detecting_Shielded_Payments.md": "거래정보 보호 결제 감지: 스캔 비용",
   "Zcash_Tech/Equihash.md": "Equihash",
   "Zcash_Tech/FROST.md": "FROST",
+  "Zcash_Tech/FROST_Escrow.md": "FROST 2-of-3 에스크로",
   "Zcash_Tech/FROST_Threshold_Custody.md": "FROST 및 거래정보 보호 ZEC를 위한 임계값 커스터디",
   "Zcash_Tech/Full_Nodes.md": "풀 노드",
   "Zcash_Tech/Halo.md": "Halo",
