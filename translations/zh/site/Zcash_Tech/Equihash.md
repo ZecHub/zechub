@@ -142,7 +142,7 @@ Zcash 区块头沿用 Bitcoin 的布局，并增加一个 commitment 字段、�
 
 **我能用显卡挖 Zcash 吗？**你可以运行 GPU 求解器，但要在同一网络上与 ASIC 竞争。请阅读 [Zcash挖矿指南](/using-zcash/zcash-mining-guide)，并先检查盈利能力。
 
-**Equihash 会影响我的隐私吗？**不会。工作量证明保障区块生成的安全。交易会透露什么信息，取决于它使用的屏蔽池和地址类型；请参阅[谁能看到你的 Zcash 支付](/start-here/who-can-see-your-zcash-payment)。
+**Equihash 会影响我的隐私吗？**不会。工作量证明保障区块生成的安全。交易会透露什么信息，取决于它使用的屏蔽池和地址类型；请参阅[谁能看到你的 Zcash 支付（Zcash payment）](/start-here/who-can-see-your-zcash-payment)。
 
 ## 检验理解
 

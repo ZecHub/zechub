@@ -90,7 +90,7 @@ Zcashには2種類のアドレスがあります。公開型（`t`）アドレ�
 
 ## 関連ページ
 
-- [あなたのZcash支払いは誰に見えるのでしょうか？](/start-here/who-can-see-your-zcash-payment)
+- [あなたのZcash支払い（Zcash payment）は誰に見えるのでしょうか？](/start-here/who-can-see-your-zcash-payment)
 - [シールドプール](/using-zcash/shielded-pools)
 - [ビューイングキー](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

@@ -142,7 +142,7 @@ Madenciler için önemli diğer kurallar:
 
 **Zcash'i ekran kartıyla çıkarabilir miyim?** Bir GPU çözücüsü çalıştırabilirsiniz, ancak aynı ağdaki ASIC'lerle rekabet edersiniz. Önce [Zcash Madencilik Rehberi](/using-zcash/zcash-mining-guide)'ni okuyun ve kârlılığı kontrol edin.
 
-**Equihash gizliliğimi etkiler mi?** Hayır. İş kanıtı blok üretimini güvence altına alır. Bir işlemin neleri açığa çıkardığı, kullandığı korumalı havuzlara ve adres türlerine bağlıdır; bkz. [Ödemenizi kim görebilirZcash ](/start-here/who-can-see-your-zcash-payment).
+**Equihash gizliliğimi etkiler mi?** Hayır. İş kanıtı blok üretimini güvence altına alır. Bir işlemin neleri açığa çıkardığı, kullandığı korumalı havuzlara ve adres türlerine bağlıdır; bkz. [Ödemenizi kim görebilir (Zcash payment)](/start-here/who-can-see-your-zcash-payment).
 
 ## Bilginizi sınayın
 

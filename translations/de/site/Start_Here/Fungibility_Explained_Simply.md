@@ -90,7 +90,7 @@ ZEC, die auf einer Börse gekauft wurden, kommen oft an einer transparenten Adre
 
 ## Verwandte Seiten
 
-- [Wer kann deine Zcash-Zahlung sehen?](/start-here/who-can-see-your-zcash-payment)
+- [Wer kann deine Zcash-Zahlung (Zcash payment) sehen?](/start-here/who-can-see-your-zcash-payment)
 - [Abgeschirmte Pools](/using-zcash/shielded-pools)
 - [Viewing Keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

@@ -90,7 +90,7 @@ Zcash में दो तरह के एड्रेस होते है�
 
 ## संबंधित पेज
 
-- [आपका Zcash भुगतान कौन देख सकता है?](/start-here/who-can-see-your-zcash-payment)
+- [आपका Zcash भुगतान (Zcash payment) कौन देख सकता है?](/start-here/who-can-see-your-zcash-payment)
 - [शील्डेड पूल](/using-zcash/shielded-pools)
 - [व्यूइंग की](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)
