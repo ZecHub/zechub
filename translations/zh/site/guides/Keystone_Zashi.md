@@ -1,3 +1,4 @@
+<!-- protected-term: Bluetooth -->
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Keystone_Zashi.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
 </a>

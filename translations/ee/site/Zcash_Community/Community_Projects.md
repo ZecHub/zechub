@@ -1,3 +1,4 @@
+<!-- protected-term: Konclave -->
 # Hame ƒe Dɔwɔwɔwo
 
 Di dɔwɔnu [tools], gakotoku [wallets], dɔwɔwɔ ƒe mɔnuwo, agbalẽ ƒe haewo, kple ecosystem ƒe ƒoƒoƒowo si Zcash hame la kple zero-knowledge ecosystem gãtɔ la wɔ.
