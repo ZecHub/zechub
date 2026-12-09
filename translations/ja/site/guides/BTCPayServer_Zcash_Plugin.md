@@ -26,7 +26,7 @@ BTCPay Serverでは、加盟店が請求書を作成し、管理下にあるウ�
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## プライバシーと資金の管理
+## プライバシーと資金の管理 (Zcash payment)
 
 完全にシールドされた（shielded）Zcash支払い (Zcash payment)は、送信者、受取人、および送金額を公開ブロックチェーンの観測者から隠します。トランザクション（transaction）は引き続きブロックチェーン上に存在し、手数料（fee）などの情報は公開されたままです。公開型（transparent）アドレスを伴う支払いでは、その公開型側の情報が露出します。[Zcashトランザクションの構造](https://zodl.com/anatomy-of-zcash/)を参照してください。
 

@@ -1,139 +1,81 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Zcash_Foundation.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Zcash Foundation
 
-# <img src="/content-images/image-2024-02-03-165803028-2532c6c3ac.webp" alt="Alt Text" width="50"/>  Zcash Foundation
+La **Zcash Foundation (ZF)** est une organisation à but non lucratif américaine de statut 501(c)(3) qui développe et soutient des logiciels ouverts préservant la confidentialité ainsi que des infrastructures communautaires. Elle maintient **Zebra**, un nœud de consensus Zcash indépendant, et **FROST**, une bibliothèque de signatures à seuil, et anime le comité consultatif communautaire de Zcash (ZCAP) ainsi que des événements communautaires tels que Zcon. Elle travaille aussi au-delà de Zcash, par exemple sur des outils de confidentialité destinés à l'aide humanitaire.
 
-## Déclaration de mission
+<OrgLinks items='[{"label": "Site web", "href": "https://zfnd.org/"}, {"label": "Zebra", "href": "https://zebra.zfnd.org/"}, {"label": "FROST", "href": "https://frost.zfnd.org/"}, {"label": "Rapports de transparence", "href": "https://zfnd.org/category/transparency-reports/"}, {"label": "Faire un don", "href": "https://zfnd.org/#donate"}]' />
 
-Notre objectif à la ZF est de créer des outils qui contribuent à pérenniser les réseaux ouverts, afin de permettre à chacun de protéger sa propre confidentialité selon ses propres conditions. L'essence même de la confidentialité est de pouvoir choisir ce qui est partagé ou non avec les autres. La confidentialité englobe à la fois l'autonomie et le consentement ; elle est essentielle à la dignité humaine et à la bonne continuité de la société civile.
+## En un coup d'œil
 
-## Personnes et équipes
+| | |
+|---|---|
+| **Type** | Organisation à but non lucratif américaine 501(c)(3) dotée d'un conseil d'administration |
+| **Direction** | David Campbell, directeur exécutif, nommé le 20 octobre 2026. Alex Bornstein, qui a dirigé la Fondation à partir de mars 2025, reste dans un rôle de transition jusqu'à fin janvier 2027 |
+| **Logiciels** | Zebra (nœud), FROST (signatures à seuil), Zaino et Zallet dans la pile Z3 |
+| **Communauté** | sondages ZCAP, Zcon, Zcomm, Sommet des développeurs Zcash, appels communautaires |
+| **Autres activités** | Initiative d'aide protégée, qui apporte des outils de confidentialité à l'aide humanitaire |
+| **Financement** | Dons. Elle n'a pas reçu d'argent du Fonds de développement depuis novembre 2024 |
 
-La Zcash Foundation compte environ 12 employés répartis dans le monde entier. Ils se concentrent sur le développement du protocole, la sécurité du protocole, la gouvernance du protocole, le développement de l'infrastructure et la gestion des événements communautaires Zcash. La Zcash Foundation ne se limite pas à travailler sur Zcash et participe donc également au développement de technologies préservant la confidentialité pour l'[aide humanitaire](https://zfnd.org/sai/) et pour le bien public en général.
+## Direction
 
-Les subventions Zcash Foundation offrent à l'écosystème un moyen de financer des projets qui contribuent à l'écosystème de la confidentialité, comme [Zebra](https://zebra.zfnd.org/) (une implémentation de nœud indépendante pour Zcash) et [FROST](https://frost.zfnd.org/), ainsi que [divers](https://www.coindesk.com/tech/2021/06/08/tor-project-receives-670k-from-zcash-open-major-grants-for-coding-language-upgrade/) autres projets par l'intermédiaire du [comité Zcash Community Grants](https://zcashcommunitygrants.org/). 
+Le 20 octobre 2026, le conseil d'administration a nommé **David Campbell** directeur exécutif. Il possède environ trois décennies d'expérience dans la construction et la sécurisation de systèmes : il a fondé la société de sécurité Electric Alchemy, a été PDG fondateur de JumpCloud et a été directeur de la sécurité chez SendGrid jusqu'à son introduction en bourse. Il évolue dans l'écosystème Zcash depuis 2018, d'abord comme conseiller de l'entreprise devenue ECC, puis comme son directeur des opérations pendant quatre ans, et depuis deux ans comme consultant technique de la Fondation. Ses premières priorités déclarées sont de garder Zebra et l'infrastructure de la Fondation rapides, sûres et fiables à mesure que davantage d'équipes partagent la responsabilité de Zcash, et de rendre la confidentialité utilisable pour tout un chacun.
 
-La Fondation organise également la [Zcon](https://zfnd.org/zcon/), une conférence annuelle en présentiel centrée sur l'écosystème Zcash, et soutient des initiatives communautaires locales telles que [Zcon Vozes](https://zfnd.org/zcon-voices/), des [conférences](https://zfnd.org/zcash-dev-summits/) régionales, le Zcash Foundation A/V [Club](https://forum.zcashcommunity.com/t/the-zero-knowledge-audiovisual-club/43733), désormais Zero Knowledge Audio Visual [Club](https://zkav.club/), ainsi que divers autres [appels](https://zfnd.org/arborist-calls/) communautaires ouverts, des [événements](https://zfnd.org/zf-events/#:~:text=Zcomm) communautaires et des [AMA](https://forum.zcashcommunity.com/t/community-call-with-the-zcg-candidates-december-2024/49707).
+Il succède à **Alex Bornstein**, arrivé en 2021 comme directeur des opérations et devenu directeur exécutif en mars 2025. Bornstein a annoncé qu'il quittait son poste et restera jusqu'à fin janvier 2027 pour faciliter la transition.
 
-La Zcash Foundation fait respecter la [politique de marque Zcash](https://zfnd.org/new-zcash-trademark-policy/) conformément aux conditions mises à jour de sa donation par l'Electric Coin Co, ce qui contribue à « protéger la réputation de Zcash, de ses entités associées et de la communauté Zcash » en « identifiant les sources officielles d'information, réduisant ainsi la probabilité d'informations frauduleuses ou incorrectes » et en « identifiant les applications et services officiels, réduisant ainsi la probabilité d'activités frauduleuses ». 
+Le conseil d'administration est présidé par Andrew Miller, et ses membres sont des bénévoles non rémunérés. Consultez la [page de l'équipe](https://zfnd.org/#our-team) de la Fondation pour la liste du personnel.
 
-## Structure organisationnelle
+## Ce qu'elle fait
 
-La Zcash Foundation est un organisme de [bienfaisance](https://zfnd.org/#:~:text=Committed%20to%20Transparency) à but non lucratif, exonéré d'impôts au titre de la section [501(c)(3)](https://projects.propublica.org/nonprofits/organizations/820707962). Outre son [équipe](https://zfnd.org/#:~:text=Our%20Team), elle dispose d'un conseil d'[administration](https://zfnd.org/#:~:text=Board%20of%20Directors) et facilite les élections de gouvernance communautaire en consultant le [comité](https://zfnd.org/zcash-community-advisory-panel/) consultatif de la communauté Zcash.
+- **Zebra.** La Fondation maintient Zebra, écrit en Rust. zcashd a atteint sa fin de vie en juillet 2026, et Zebra est le nœud de la Fondation. Zakura, un nœud basé sur Zebra dirigé par d'autres équipes, est présenté sur sa propre page. Lorsqu'un bug de solidité du circuit de preuve Orchard a été découvert en juin 2026, la Fondation a publié des versions d'urgence Zebra qui ont suspendu les actions Orchard puis activé NU6.2, et elle a mis en œuvre [Ironwood](/zcash-tech/ironwood), la mise à niveau qui a suivi, en Zebra. Voir [Nœud Zakura](/zcash-tech/zakura-node). Voir [Zebra](/zcash-tech/zebra-full-node) et [Nœuds complets](/zcash-tech/full-nodes).
+- **La pile Z3.** Zebra, Zaino (un indexeur et serveur pour clients légers) et Zallet (un portefeuille en ligne de commande) sont destinés à remplacer l'ancien zcashd. Voir [Zaino](/zcash-tech/zaino) pour l'indexeur.
+- **FROST.** Un schéma de signature à seuil qui permet à un groupe de signer sans qu'une seule personne détienne l'intégralité de la clé. La version 3 de FROST a été publiée en 2026. Les objectifs incluent la finalisation de [ZIP 312](https://zips.z.cash/zip-0312), l'intégration de FROST dans zcash-devtool et un protocole de génération de clés distribuée. Voir [FROST](/zcash-tech/frost).
+- **Initiative d'aide protégée.** Des pilotes testés sur le terrain et un accompagnement technique pour aider les organisations humanitaires à utiliser des outils de confidentialité dès la conception, ainsi que des travaux sur une solution d'identité à divulgation nulle de connaissance.
+- **ZCAP.** Le comité consultatif communautaire de Zcash est le mécanisme de sondage de la Fondation. Il sert à élire le comité de [Zcash Community Grants](/zcash-organizations/zcash-community-grants). En 2025, le vote du ZCAP est passé de Helios à Secure Internet Voting, et la première élection organisée de cette manière a connu une participation record. L'élection de juin 2026 pour le comité a réuni 14 candidats, et les deux personnes élues ont pris leurs sièges le 1er juillet.
+- **Actifs communautaires.** En 2026, la Fondation a repris la gestion de l'organisation Zcash GitHub, du domaine z.cash et du compte X @Zcash. ZecHub gère le compte au quotidien dans le cadre d'une subvention pluriannuelle.
+- **Marque déposée.** La Fondation fait respecter la [politique de marque Zcash](https://zfnd.org/new-zcash-trademark-policy/), venue avec le don de la marque par ECC, afin d'aider les gens à distinguer les sources, applications et services officiels des frauduleux.
 
-## Financement
+## Événements
 
-Depuis novembre 2024, la Zcash Foundation ne reçoit plus de financement du [fonds](https://zips.z.cash/zip-1014) de développement Zcash. Le financement de la Fondation provient désormais de [dons](https://www.jotform.com/form/251874383638065) traditionnels, déductibles des impôts. L'utilisation de ses fonds peut être consultée dans ses [rapports de transparence](https://zfnd.org/category/transparency-reports/) trimestriels.
+La Fondation organise Zcon et soutient des événements communautaires. Pour 2026, elle a annoncé :
 
-## Programme Zcash Community Grants
+| Événement | Date et lieu |
+|---|---|
+| Zcomm | 24 mars 2026, en ligne, pour les bâtisseurs de communauté |
+| Sommet des développeurs Zcash | 8 mai 2026, Rome |
+| Zcon7 | du 27 au 29 octobre 2026, Cancún, Mexique, pendant la semaine du dixième anniversaire de Zcash. Les billets étaient gratuits |
 
-<image src="https://zcashcommunitygrants.org/images/logos/yellow/ZCG%20Circle%20Logo-10.png" height="100" width="100" />
-  
-[https://zcashcommunitygrants.org/](https://zcashcommunitygrants.org/)
+Le sommet des développeurs Zcash a débuté à Sofia en 2025 et sa deuxième édition a eu lieu à Rome en mai 2026. Zcon VI en 2025 a eu lieu en ligne.
 
-Ce programme finance des équipes indépendantes afin qu'elles réalisent des travaux de développement majeurs et continus (ou d'autres travaux) qui profitent à l'écosystème Zcash. Les subventions sont attribuées par un comité de cinq personnes élu par le comité consultatif de la communauté Zcash. Les équipes et organisations souhaitant faire progresser la facilité d'utilisation, la sécurité, la confidentialité et l'adoption de Zcash sont vivement encouragées à demander une subvention communautaire Zcash !
+## Arborist Calls
 
+La Fondation organise les Zcash **Arborist Calls**, des réunions récurrentes de développement du protocole consacrées à la planification des mises à niveau du réseau, au travail d'implémentation des nœuds, aux dépendances des portefeuilles et de l'infrastructure et à la recherche sur le protocole. Tout le monde peut y participer. Les appels alternent entre différents créneaux horaires afin que les contributeurs de différentes régions puissent y participer.
 
-## Vidéos Zcash Foundation à la une
-  
-**Tutoriels Zebrad pour Linux**
+- La [page Arborist Calls](https://zfnd.org/arborist-calls/) de la Fondation contient le calendrier et les liens de réunion, qui peuvent changer.
+- Les ordres du jour et les comptes rendus se trouvent dans le dépôt [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes), et les enregistrements dans la [liste de lecture Arborist Call de Zcash](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G).
+- Ce wiki conserve une [archive Arborist Calls interrogeable](/arborist-calls) et une explication sur la [page Arborist Calls](/zcash-community/arborist-calls).
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=SZKFP5eAFDJ0MjJj&amp;list=PL40dyJ0UYTLI671cVldA_DhFSYxNwUJeQ"
-    title="Zebrad for Linux Tutorials"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-    
-**Comment Zcash**
+## Financement et transparence
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=fIbX-UP6HCMET0R2&amp;list=PL40dyJ0UYTLKyRbrz0sVLSWUh6bdVsQE1"
-    title="How to Zcash"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+Jusqu'en novembre 2024, la Fondation recevait une partie du Fonds de développement au titre de la [ZIP 1014](https://zips.z.cash/zip-1014). Elle dépend désormais des dons, et l'utilisation de ses fonds est détaillée dans les [rapports de transparence](https://zfnd.org/category/transparency-reports/) trimestriels. La rétrospective 2025 indique qu'elle a publié des rapports pour chaque trimestre, du quatrième trimestre 2024 au troisième trimestre 2025, et qu'elle détient une note de 4 étoiles de Charity Navigator. Consultez les rapports pour les soldes et les dépenses, car ils changent chaque trimestre.
 
+## Travaux de sécurité
 
-**Zcon Vozes : Brésil 2023**
+En 2025, la Fondation a commandé un audit de Least Authority des changements Zebra NU6.1 et un audit externe des outils client et serveur de FROST. Son rapport du premier trimestre 2026 indiquait que la version 4.3.0 de Zebra corrigeait deux failles critiques, un bug de déni de service à distance et une erreur de consensus qui pouvait permettre une scission de la chaîne. Son rapport du deuxième trimestre indique que sept versions de Zebra ont été publiées, dont des correctifs de sécurité pour 13 problèmes signalés dans le cadre d'une divulgation responsable, et que les binaires des versions publiées sont reproductibles et signés. Si vous exécutez Zebra, lisez toujours les [notes de version](https://github.com/ZcashFoundation/zebra/releases).
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=2h0YZZuRvayZ34Fb&amp;list=PL40dyJ0UYTLJm_hwYzpEPOOafwihL_mIu"
-    title="Zcon Vozes: Brasil 2023"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+## Pages liées
 
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants) : le comité que le ZCAP de la Fondation élit
+- [ZODL](/zcash-organizations/zodl) et [Shielded Labs](/zcash-organizations/shielded-labs) : les organisations avec lesquelles la Fondation travaille
+- [Arborist Calls](/zcash-community/arborist-calls) : les appels protocolaires récurrents de la Fondation
+- [ZK AV Club](/zcash-organizations/zkav) : le groupe de médias communautaire qui a débuté comme club A/V de la Fondation
+- [Ironwood](/zcash-tech/ironwood) : la mise à niveau que la Fondation a mise en œuvre en Zebra
 
-**Membres du conseil d'administration de la Zcash Foundation : Marta Belcher et J.W. Verret**
+## Sources
 
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=-WAPUBOExiYuQsVF&amp;list=PL40dyJ0UYTLI4cD6vfIZ8wt_8mUwPpXkH"
-    title="Zcash Foundation Board of Directors Members: Marta Belcher & J.W. Verret"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-**Arti : appel ZF + ZCG avec le projet Tor**
-
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=x7WXFi3JMGrYVY4l&amp;list=PL40dyJ0UYTLLA3t2bIBqorYsbtnX-kEyq"
-    title="Arti: ZF + ZCG Call w/ the Tor Project"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-
-**Appels communautaires pour les votes ZCAP**
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=3_ccLKMzaNbBUxNm&amp;list=PL40dyJ0UYTLLcfeghHf_2u-2qc26k9GEA"
-    title="Community Calls for ZCAP Votes"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-
-**AMA avec le directeur exécutif de la ZF, Jack Gavigan**
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/S3uGdNEMymI"
-    title="AMA with ZF Executive Director Jack Gavigan"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-## Ressources
-
-[Développement et gouvernance de Zcash](https://z.cash/zcash-development-and-governance/)
+- [Zcash Foundation : rétrospective 2025](https://forum.zcashcommunity.com/t/zcash-foundation-2025-year-in-review/54401), forum communautaire Zcash, janvier 2026
+- [Zcash Foundation 2026 : gestion et innovation](https://forum.zcashcommunity.com/t/zcash-foundation-2026-stewardship-and-innovation/54477), forum communautaire Zcash, janvier 2026
+- [Zcash Foundation nomme David Campbell directeur exécutif](https://zfnd.org/zcash-foundation-names-david-campbell-executive-director/), Zcash Foundation, 20 octobre 2026
+- [Démission de la Zcash Foundation](https://forum.zcashcommunity.com/t/stepping-down-from-the-zcash-foundation/58381), Alex Bornstein, forum communautaire Zcash
+- [Zcash Foundation rapport du deuxième trimestre 2026](https://zfnd.org/wp-content/uploads/2026/08/Zcash-Foundation-Q2-2026-Report.pdf)
+- [Zcash Foundation annonce de nouvelles nominations à la direction](https://zfnd.org/zcash-foundation-announces-new-leadership-appointments/), novembre 2025
+- [Zcash Foundation corrige 2 failles critiques de Zebra et rapporte 817 000 $ de dépenses au premier trimestre](https://news.bitcoin.com/zcash-foundation-patches-2-critical-zebra-flaws-reports-817k-in-q1-spending/), Bitcoin.com
+- [Zcash Foundation](https://zfnd.org/)

@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge: Anımsatıcı Tohum İfadeleri
+# Zero to Zero Knowledge: Anımsatıcı Kurtarma İfadeleri (Mnemonic Seed Phrases)
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Anımsatıcı tohum ifadeleri, kripto paranın en önemli yönlerinden biri olan **öz saklamanın** temelini oluşturur.  
-Bugün, bir tohum ifadesinin nasıl oluşturulduğunu ve cüzdanlarda nasıl kullanıldığını öğreniyoruz.
+Anımsatıcı kurtarma ifadesi, kurtarma ifadesi olarak da adlandırılır ve cüzdanın tüm anahtarlarını türettiği sırrı kodlayan bir kelime listesidir. Bu ifadeye sahip olan kişi fonları kontrol eder; bu nedenle ifade, kendi kendine saklamanın (self-custody) temelidir. Bu sayfada bir ifadenin nasıl oluşturulduğu, anahtarlara ve adreslere nasıl dönüştüğü ve güvenli biçimde nasıl saklanacağı açıklanmaktadır.
 
----
+## Kurtarma ifadesi nedir?
 
-## Anımsatıcı Tohum İfadeleri Nedir?
+Çoğu cüzdan **BIP-39** standardını izler. Bir ifade, entropi (entropy) adı verilen rastgele verilerle başlar. Entropi ne kadar yüksekse ifade o kadar güçlüdür:
 
-Kurtarma ifadeleri, günümüzde kullanılan en yaygın kurtarma ifadesi türü olan **BIP-39** spesifikasyonu tarafından tanımlanır.
+| Entropi | Sağlama toplamı | Kelime sayısı |
+|---|---|---|
+| 128 bit | 4 bit | 12 |
+| 256 bit | 8 bit | 24 |
 
-Kurtarma ifadelerinin oluşturulması **rastgelelik** üretilmesiyle başlar. Daha fazla entropi, daha yüksek güvenlik anlamına gelir. **128 bit** entropi çoğu kullanıcı için yeterli kabul edilir.
+BIP-39, aradaki uzunlukları da tanımlar. Birçok Zcash cüzdanı 24 kelime kullanır; cüzdanınızın hangi uzunlukta bir ifade oluşturduğunu görmek için kontrol edin.
 
-![Tohum ifadesi kavramı](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## 12 kelimelik bir ifade nasıl oluşturulur?
 
-Başlangıç entropisinin uzunluğuna bağlı olarak, kurtarma ifadesi **12 ila 24 kelime** uzunluğunda olur.
+1. **Entropi oluşturun.** Cüzdan, güvenli bir rastgele kaynaktan 128 bit üretir.
+2. **Sağlama toplamı ekleyin.** Entropiyi SHA-256 ile özetler ve özetin ilk 4 bitini ekler. Sağlama toplamı, geri yükleme sırasında cüzdanın yazım hatalarının çoğunu tespit etmesini sağlar.
+3. **11 bitlik gruplara ayırın.** 132 bit (128 + 4), 11 bitlik on iki gruba ayrılır.
+4. **Kelimelere dönüştürün.** Her grup, tam olarak 2.048 kelimeden oluşan BIP-39 kelime listesinden bir kelime seçen, 0 ile 2047 arasında bir sayıdır. Kelime listeleri birçok dilde mevcuttur.
 
----
+Sonuç, yazılıp daha sonra yeniden girilebilen, insanlar tarafından okunabilir bir ifadedir.
 
-## Adım Adım: 12 Kelimelik Bir Tohum İfadesi Nasıl Oluşturulur
+## İfadeden seed’e, seed’den adreslere
 
-### 1. Entropi Üretin
-**128 bit** entropi üreterek başlıyoruz.
+1. **İfadeden seed’e.** BIP-39, PBKDF2 (HMAC-SHA512, 2.048 tur) kullanarak ifadeyi 64 baytlık (512 bitlik) bir seed’e dönüştürür. İsteğe bağlı olarak bir parola eklenebilir; farklı bir parola tamamen farklı bir cüzdan oluşturur.
+2. **Seed’den ana anahtara.** Zcash için ZIP 32, BLAKE2b kullanarak seed’den bir ana anahtar ve Zincir kodu türetir. Zincir kodu, cüzdanın hiyerarşik bir yapıda alt anahtarlar türetmesini sağlar.
+3. **Anahtarlardan adreslere.** Cüzdan, her harcama anahtarından eşleşen görüntüleme anahtarlarını ve ihtiyaç duyduğu sayıda ödeme adresini türetir.
 
-### 2. Sağlama Toplamı Ekleyin
-Entropiyi **SHA256** kullanarak hash'liyoruz. Bu hash'in ilk birkaç biti sağlama toplamı olur.  
-Bu bize entropimiz için benzersiz bir parmak izi verir.
+Anahtar oluşturma deterministiktir: Aynı ifade, her zaman aynı anahtarları aynı sırayla üretir. Herhangi bir uyumlu cüzdanda kurtarmayı mümkün kılan da budur.
 
-![Entropi + Sağlama Toplamı diyagramı](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Zcash'e özgü özellikler
 
-### 3. 11 bitlik parçalara bölün
-Toplam 132 bit (128 entropi + 4 sağlama toplamı), 11 bitlik parçalara ayrılır.
+ZIP 32, Zcash'in korumalı havuzları için hiyerarşik anahtar türetimini tanımlar. Anahtarlar bir ağaç yapısında türetildiğinden, ana seed’i açığa çıkarmadan ağacın bir bölümünde **görüntüleme** ve **harcama** yetkileri ayrı ayrı devredilebilir. Cüzdan, bir harcama anahtarından şunları türetir:
 
-### 4. Kelime Listesine Eşleyin
-Her 11 bitlik dizi ondalık bir sayıya dönüştürülür (0-2047).  
-BIP-39 kelime listeleri tam olarak **2048 kelime** içerir (İngilizce, İspanyolca, Çince vb.).
+- gelen ve giden işlemleri gören bir **tam görüntüleme anahtarı**,
+- yalnızca gelen işlemleri gören bir **gelen görüntüleme anahtarı**,
+- Sapling ve Orchard havuzları için bir dizi **ödeme adresi**.
 
-Bu sayılar, kelime listesindeki karşılık gelen kelimeyi bulmak için kullanılır.
+Cüzdanlar ayrıca, para üstü almak veya şeffaf fonları otomatik olarak korumalı havuza aktarmak gibi kendi işlemleri için *dahili* adresler de türetir. Bu adresler, gönderenlere verdiğiniz adreslerden ayrıdır.
 
-![Kelime eşleme örneği](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## Cüzdanın oluşturulma zamanı
 
-**Sonuç:** Artık güvenli, insanlar tarafından okunabilir 12 kelimelik bir kurtarma ifademiz var!
+Bir Zcash cüzdanının note’larınızı bulmak için blokzinciri taraması gerekir. **Doğum günü yüksekliği (birthday height)**, cüzdanın oluşturulduğu bloktur. Bu bilgiyi ifadeyle birlikte saklayın: Doğru doğum günü yüksekliğiyle geri yükleme, Zincir’in tamamını taramaktan kaçınmanızı sağlar; çok geç bir doğum günü yüksekliğiyle geri yükleme ise fonların gözden kaçmasına yol açabilir.
 
----
+## Kurtarma ifadesini güvenli biçimde saklama
 
-## Kurtarma İfadesinden -> Tohuma -> Ödeme Adreslerine
+- **İfadeyi kâğıda veya metale yazın** ve çevrimdışı olarak birden fazla güvenli yerde saklayın.
+- **İfadeyi asla paylaşmayın**, bir web sitesine yazmayın veya mesajla göndermeyin. Hiçbir cüzdan ekibinin ya da destek görevlisinin bu ifadeye ihtiyacı yoktur.
+- **İfadeyi asla** fotoğrafta, not uygulamasında veya bulut depolama alanında saklamayın.
+- **Yedeklemeyi sınayın:** İfadeye güvenmeden önce, az miktarda fon içeren yeni bir cüzdana geri yükleme yapın.
+- Bir parola kullanıyorsanız **parolayı ayrı olarak koruyun**; parolayı kaybetmek fonları kaybetmek anlamına gelir.
 
-Bir cüzdan, kurtarma ifadesini kullanarak ödeme adresleri ve farklı cüzdan hesapları oluşturmak için anahtarlar üretebilir.
+## Daha fazla okuma
 
-Üretilen anahtarlar **deterministiktir** - aynı girdi her zaman aynı çıktıyı üretir.
-
-### Tohum Üretimi
-Cüzdan tohumu, anımsatıcı ifadeden bir **Anahtar Türetme Fonksiyonu (KDF)** kullanılarak türetilir:
-
-- **Bitcoin**'de: PBKDF2  
-- **Zcash**'te: Blake2b-256/512
-
-Bu, **64 baytlık (512 bit)** bir tohum üretir.
-
-![Tohumdan ana anahtarlara](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Ana Anahtarlar
-Tohum iki adet 32 baytlık diziye ayrılır:
-- **Ana Harcama Anahtarı**
-- **Ana Zincir Kodu**
-
-Bunlar, alt anahtar türetimi için **Hiyerarşik Deterministik (HD) Cüzdanlarda** kullanılır.
-
----
-
-## Zcash'e Özgü Özellikler (ZIP-32)
-
-Zcash'te, **görüntüleme yetkisi** veya **harcama yetkisi**, ana tohum tehlikeye atılmadan alt ağaçlar için bağımsız olarak devredilebilir.
-
-**ZIP-32**, Zcash'in gizlilik özelliklerine uyarlanmış hiyerarşik deterministik anahtar üretim standardını tanımlar.
-
-Bir **Expanded Spending Key**'den şunları türetiriz:
-- Full Viewing Key
-- Incoming Viewing Key
-- Ödeme adresleri kümesi
-
-Farklı türetme mekanizmaları, korumalı havuzlar (Sapling ve Orchard) boyunca göndericilere verilmek için uygun harici adresler üretir.
-
-![Zcash anahtar türetme hiyerarşisi](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash ayrıca, Auto-Shielding gibi cüzdan işlemleri için **dahili adresleri** de destekler.
-
----
-
-## Kaynaklar
-
-- [ZIP-32: Shielded Hierarchical Deterministic Wallets](https://zips.z.cash/zip-0032)  
-- [Zcash Protokol Spesifikasyonu (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Varsayılan olarak korumalı cüzdanlara genel bakış](https://zechub.wiki)
-
----
-
-**ZecHub (@ZecHub) tarafından orijinal ileti dizisi**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*Bu sayfa, ZecHub wiki için orijinal Zero to Zero Knowledge ileti dizisinden derlenmiştir.*
+- [ZIP 32: Korumalı Hiyerarşik Deterministik Cüzdanlar](https://zips.z.cash/zip-0032)
+- [Zcash Protokol Spesifikasyonu](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: Deterministik anahtarlar oluşturmak için anımsatıcı kod](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Fonları kurtarma](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): serinin tamamı

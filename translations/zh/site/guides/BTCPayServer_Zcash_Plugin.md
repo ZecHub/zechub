@@ -26,7 +26,7 @@ BTCPay Server 让商家能够创建发票，并将 ZEC 直接接受到其自行�
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## 隐私 [privacy] 与资金控制
+## 隐私 [privacy] 与资金控制 (Zcash payment)
 
 完全屏蔽 [shielded] 的 Zcash 支付 (Zcash payment)会向公开 blockchain 观察者隐藏发送方、接收方和转账金额。该交易 [transaction] 仍然存在于 blockchain 上，而其手续费 [fee] 等信息仍然公开。涉及透明 [transparent] 地址的支付会暴露透明一侧的信息。请参阅 [Zcash 交易的剖析](https://zodl.com/anatomy-of-zcash/)。
 

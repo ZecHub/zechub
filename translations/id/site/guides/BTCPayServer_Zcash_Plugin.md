@@ -26,7 +26,7 @@ Panduan ini membahas **plugin Zcash 2.0.0**, yang dirilis pada **30 November 202
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## Privasi dan kendali dana
+## Privasi dan kendali dana (Zcash payment)
 
 Pembayaran Zcash yang sepenuhnya terlindungi (Zcash payment) menyembunyikan pengirim, penerima, dan jumlah yang ditransfer dari pengamat blockchain publik. Transaksi tetap ada di blockchain, dan informasi seperti biayanya tetap bersifat publik. Pembayaran yang melibatkan alamat transparan mengungkapkan informasi pada sisi transparan tersebut. Lihat [Anatomi transaksi Zcash](https://zodl.com/anatomy-of-zcash/).
 

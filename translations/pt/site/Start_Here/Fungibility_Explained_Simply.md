@@ -90,7 +90,7 @@ O ZEC comprado em uma corretora muitas vezes chega a um endereço transparente. 
 
 ## Páginas relacionadas
 
-- [Quem pode ver seu pagamento em Zcash?](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
+- [Quem pode ver seu pagamento em Zcash? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Pools blindados](/using-zcash/shielded-pools)
 - [Chaves de visualização](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

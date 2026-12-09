@@ -26,7 +26,7 @@ Nduzi a na-ekpuchi **plugin Zcash 2.0.0**, ewepụtara na **30 Nọvemba 2026**,
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## Nzuzo na njikwa ego
+## Nzuzo na njikwa ego (Zcash payment)
 
 Kwụọ ụhwọ Zcash nke e chebere echebe [shielded] n'ụzọ zuru ezu (Zcash payment) na-ezobe onye zitere, onye nata, na ego ebufere n'aka ndị na-ekiri blockchain [blockchain] ọha. Azụmahia [transaction] ahụ ka dị na blockchain, ma ozi dịka ugwo [fee] ya ka bụ nke ọha. Kwụọ ụhwọ metụtara Adreesị akpa ego Oha [transparent] na-ekpughe ozi n'akụkụ Oha ahụ. Lee [Nhazi Azụmahia Zcash](https://zodl.com/anatomy-of-zcash/).
 

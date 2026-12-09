@@ -138,16 +138,11 @@ ZcashToCash (zcashto.cash) — من ZEC إلى Cash App أو Chime أو Monzo أ
 محفظة سطح مكتب للمشاهدة فقط، مصممة للأفراد والمنظمات التي تحتاج إلى مراقبة الأموال المحمية دون امتلاك القدرة على إنفاقها. تدعم مراقبة المعاملات والأرصدة و notes Orchard وSapling وعرض المذكرات وتقييم العملات الورقية التاريخي وإشعارات المعاملات وتشفير المحفظة وميزات مشاركة الشاشة التي تركز على الخصوصية.  
 [زيارة](https://github.com/auzum197/pendrake-watch)
 
-### Konclave
-Collective Zcash treasury built on FROST. The vault your group opens together — the key is born split across your members and never assembled. Every payment needs your quorum's signatures. Private outside, transparent inside. Local-first, no telemetry, real ZEC on mainnet, open source.  
-[Visit](https://www.konclave.xyz)
-
-
 ---
 
 ## المستكشفات والبيانات ولوحات تحكم الشبكة
 
-### ZecBlock
+### ZecBlock (Konclave)
 مستكشف سلسلة الكتل لـ Zcash يضع الخصوصية أولاً (كان يُعرف سابقاً باسم CipherScan). بُني باستخدام Next.js 15 وTypeScript وRust/WASM. لا تكشف عمليات البحث بيانات الاستعلام الوصفية. واجهة معاد بناؤها تضم صفحة رئيسية قابلة للتخصيص وأسئلة وأجوبة للسلسلة (beta) ورسومًا بيانية قابلة للمشاركة وغير ذلك.  
 [زيارة](https://zecblock.com/)
 

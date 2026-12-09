@@ -2,62 +2,67 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Misingi ya Zcash
-
-## Kwa Ufupi
-
-- **ZEC** ni sarafu ya kidijitali inayotanguliza faragha [privacy], iliyojengwa kwenye blockchain ya Zcash
-- Tofauti na Bitcoin, ZEC inaunga mkono **miamala ya faragha [shielded (private) transactions]** kikamilifu kwa kutumia mathibitisho ya maarifa sifuri [zero-knowledge proofs]
-- Unadhibiti faragha yako ya kifedha: chagua unachotaka kufichua, na kwa nani
-- Zcash ina chanzo huria, haina ruhusa [permissionless], na imegatuliwa [decentralized]
-
----
+# Zcash Misingi
 
 ## ZEC ni nini?
 
+<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameBorder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
 
-<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+ZEC ni sarafu ya kidijitali ya blockchain ya Zcash. Kama Bitcoin, huhifadhiwa na kutumwa bila benki au mpatanishi mwingine. Tofauti na Bitcoin, malipo si lazima yawe ya umma: mtandao unaweza kuyathibitisha bila kujua ni nani aliyemlipa nani au kiasi gani.
 
----
+#### Kwa nini sarafu inayolinda faragha ni muhimu?
 
-ZEC ni sarafu ya kidijitali inayotegemea blockchain ya Zcash. Ni makadirio yaliyo karibu zaidi ya pesa taslimu kwenye wavuti. Ingawa ina vipengele vingi vinavyofanana na Bitcoin, inatatua dosari kubwa zaidi ya Bitcoin kwa kuwawezesha watumiaji kutekeleza miamala ya kifedha ya faragha kikamilifu.
+Kwenye blockchain ya umma kama Bitcoin, kila malipo yanaonekana kwa kila mtu, na mara nyingi anwani zinaweza kuhusishwa na watu halisi. Yeyote anayejua anwani yako anaweza kuona salio lako na historia yako. Kampuni zinazochanganua blockchains hufanya hivi kwa kiwango kikubwa.
 
-#### Kwa nini sarafu ya faragha ni muhimu?
+Fedha taslimu hazifanyi kazi hivyo. Zcash hukuruhusu kuchagua wakati wa kufichua taarifa za kifedha, na watu wa kuzifichulia.
 
-ZEC huwapa watu fursa ya kuhamisha data bila ruhusa. Kuwa na mfumo wa pesa wa rika-kwa-rika usio na ruhusa huwapa watu uwezo wa kuhifadhi thamani, au kufanya miamala na wengine, bila kutegemea taasisi za kati. ZEC huwawezesha watu kuchagua wakati wanapotaka kufichua taarifa kuhusu fedha zao kwa wengine.
+#### Nyenzo
 
-#### Rasilimali
-
-[Sababu ya Zcash na Faragha](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
-
-[Mfumo wa Ikolojia wa Faragha](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
-
-[Mapendekezo ya Faragha ya Zcash](https://z.cash/support/security/privacy-security-recommendations/)
+- [Hoja ya Zcash na Faragha](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
+- [Mfumo Ekolojia wa Faragha](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+- [Zcash Mapendekezo ya Faragha](https://z.cash/support/security/privacy-security-recommendations/)
 
 ## Zcash ni nini?
 
-Zcash ni utekelezaji wa itifaki ya “Zerocash”. Ni daftari la chanzo huria linalotegemea blockchain, lenye mfumo wa hali ya juu wa uthibitishaji wa maarifa sifuri. Kwa kutegemea msimbo wa Bitcoin, lina utaalamu wa kutoa kiwango cha juu zaidi cha faragha kupitia mfumo wake wa uthibitishaji unaohifadhi usiri wa [metadata ya muamala](https://nym.com/blog/what-is-metadata). Kwa msingi wake, Zcash ni umiliki wa data ya faragha unaohamishwa bila ruhusa miamala inapofanywa. 
+Zcash ni blockchain ya chanzo huria inayotekeleza itifaki ya Zerocash, inayotumia mathibitisho ya maarifa sifuri (zk-SNARKs) kulinda metadata ya miamala[](https://nym.com/blog/what-is-metadata). Programu yake ya kwanza ya node ilitokana na msingi wa msimbo wa Bitcoin, na mtandao bado unatumia uthibitisho wa kazi (proof of work) na kikomo cha sarafu milioni 21. Faragha ndiyo tofauti kuu.
 
-#### Kwa nini ni muhimu?
+#### Nyenzo
 
-Zcash inatatua dosari kubwa zaidi ya Bitcoin; umiliki na uhamishaji wa data kwa faragha. Katika ulimwengu ambamo programu za blockchain na sarafu za kidijitali zinakubalika zaidi, miamala yenye utambulisho bandia si chaguo linalofaa tena kulinda faragha ya mtumiaji. Programu za ufuatiliaji zinatumika zaidi kuchanganua miamala ya blockchain.
+- [Misingi](https://z.cash/the-basics/)
+- [Jinsi Inavyofanya Kazi](https://z.cash/technology/)
 
-<a href="">
-    <img src="/content-images/Zcash-logo-1-26747e0dd3.webp" alt="" width="60" height="60"/>
-</a>
+## Ya faragha na ya uwazi
 
-#### Rasilimali
+Zcash ina aina mbili za anwani, na tofauti yake huamua kiasi cha taarifa kinachofichuliwa na malipo.
 
-[Misingi](https://z.cash/the-basics/)
+| | Ya uwazi | Ya faragha |
+|--|--|--|
+| Mtumaji | Hadharani | Imefichwa |
+| Mpokeaji | Hadharani | Imefichwa |
+| Kiasi | Hadharani | Imefichwa |
+| Ujumbe | Hakuna | Dokezo lililosimbwa fiche la hadi baiti 512 |
+| Hufanya kazi kama | Bitcoin | Fedha taslimu |
 
-[Jinsi Inavyofanya Kazi](https://z.cash/technology/)
+Pesa huhifadhiwa katika mabwawa tofauti: bwawa la uwazi na mabwawa ya faragha (Sprout, Sapling, Orchard na Ironwood). Kuhamisha fedha kati ya bwawa la uwazi na bwawa la faragha ni jambo la umma, na kiasi kilichohamishwa pia huonekana. Ni uhamisho unaobaki ndani ya mabwawa ya faragha pekee ambao ni wa faragha kikamilifu. Ukurasa wa [Mabwawa ya Faragha](/using-zcash/shielded-pools) unaeleza kila moja, na [Anwani Zilizounganishwa](/zcash-tech/unified-addresses) unaonyesha jinsi anwani moja inavyoweza kujumuisha mabwawa kadhaa.
+
+## Kufichua kwa masharti yako
+
+Faragha kwenye Zcash si sawa na usiri. Ikiwa mhasibu, mkaguzi au mhusika mwingine anahitaji kuona shughuli zako, unaweza kushiriki [ufunguo wa kutazama](/zcash-tech/viewing-keys). Unatoa ufikiaji wa kusoma pekee kwa akaunti moja na hauwezi kutumika kutumia fedha. Ukishautoa, huwezi kuufuta, kwa hiyo shiriki ufunguo wenye ufikiaji finyu zaidi unaojibu swali.
+
+## Mambo ambayo Zcash haifanyi
+
+- Haikufanyi usijulikane kwa chaguo-msingi. Kutumia anwani ya uwazi, au kuhamisha pesa kuingia na kutoka kwenye mabwawa ya faragha kwa kiasi na nyakati zinazoweza kutambulika, kunaweza kuacha alama.
+- Haifichi kwamba muamala umefanyika, bali huficha tu kilichomo ndani yake.
+- Hailindi kifaa kilichoingiliwa. Hifadhi maneno yako ya kurejesha pochi nje ya mtandao na kwa siri.
 
 ---
 
-## Kurasa Husika
+## Kurasa zinazohusiana
 
-- [Mwongozo wa Mtumiaji Mpya](/start-here/new-user-guide) — Utambulisho wa hatua kwa hatua kwa wamiliki wapya wa ZEC
-- [Pochi](/using-zcash/wallets) — Chagua pochi ya faragha ya kuhifadhi ZEC yako
-- [Kununua ZEC](/using-zcash/buying-zec) — Mahali na jinsi ya kupata ZEC
-- [Mabwawa ya Faragha](/using-zcash/shielded-pools) — Jinsi mabwawa ya Zcash yanavyoweka miamala kuwa ya faragha
-- [zk-SNARKs](/zcash-tech/zk-snarks) — Kriptografia inayosimamia faragha ya Zcash
+- [Mwongozo wa Watumiaji Wapya](/start-here/new-user-guide) - mwongozo wa hatua kwa hatua wa kuwaanzisha wamiliki wapya wa ZEC
+- [Pochi](/using-zcash/wallets) - chagua pochi ya faragha ya kuhifadhia ZEC yako
+- [Kununua ZEC](/using-zcash/buying-zec) - mahali na namna ya kupata ZEC
+- [Mabwawa ya Faragha](/using-zcash/shielded-pools) - jinsi mabwawa ya Zcash yanavyoweka miamala kuwa ya faragha
+- [Anwani Zilizounganishwa](/zcash-tech/unified-addresses) - anwani moja ya mabwawa kadhaa
+- [Funguo za Kutazama](/zcash-tech/viewing-keys) - selective disclosure bila kupoteza udhibiti wa kutumia fedha
+- [zk-SNARKs](/zcash-tech/zk-snarks) - kriptografia iliyo nyuma ya faragha ya Zcash

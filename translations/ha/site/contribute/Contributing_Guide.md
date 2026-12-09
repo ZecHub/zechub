@@ -1,167 +1,129 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/contribute/Contributing_Guide.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Ba da gudummawa ga ZecHub
 
-ZecHub yana taimaka wa mutane su koyi game da Zcash. Idan kuna karanta wannan shafi, muna matuƙar farin ciki da kuna tunanin ba da gudummawa! Duk gudummawar da kuka bayar za ta bayyana a [zechub.wiki](https://www.zechub.wiki/) da sauran kafafen sada zumunta na ZecHub.
 
-### Sabbin masu ba da gudummawa
+## A taƙaice
 
-Don samun cikakken bayani game da ZecHub, ku karanta [README](https://github.com/ZecHub/zechub/blob/main/README.md).
-
-
-### Fara aiki
-
-ZecHub yana amfani da GitHub don tafiyar da gudummawar al'umma. Idan sababbi ne ga GitHub, kada ku damu! Za mu yi bayanin yadda za ku shiga a matsayin masu ba da gudummawar al'umma ga ZecHub. Muna biyan tukuici a cikin ZEC masu kariya ta sirri (shielded) don gudummawar da aka amince da ita. Ba a kayyade adadin tukuici a ZEC — ku duba [Yadda ake ƙayyade tukuici](#how-rewards-are-set). A cikin wannan jagora za ku sami bayyani kan tsarin ba da gudummawa, daga buɗe matsala, ƙirƙirar buƙatar haɗa canje-canje (PR), dubawa, har zuwa haɗa PR.
+- ZecHub na taimaka wa mutane su koyi game da Zcash. Ana wallafa gudummawa a [zechub.wiki](https://zechub.wiki/) da kuma a tashoshin sada zumunta na ZecHub.
+- Kuna iya rubuta ko gyara shafukan wiki, fassara shafuka, rubuta jariar labarai [newsletter], ƙirƙirar bidiyoyi, tsara hotuna ko gina kayan aikin software [tools].
+- Ana ba da tukuicin ayyukan da aka amince da su da ZEC mai kariya ta sirri [shielded]. Adadin yana bin ƙa'idar [adadin tukuicin aiki](https://bounties.zechub.wiki/docs/bounty-amounts), ba farashi tsayayye na ZEC ba.
+- Ana gudanar da aikin a GitHub: ku buɗe rahoton matsala ko buƙatar haɗa canje-canje (PR), sannan mai kula ya duba shi.
+- Ku bi [jagorar salo](/contribute/style-guide) kuma ku shiga [hanyoyin haɗin al'umma](/zcash-community/community-links) kafin ku fara.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/8eYDTyV39a4"
-    title="Yadda ake ba da gudummawa ga ZecHub!"
+    title="How to Contribute to ZecHub!"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
+## Yadda ake ba da gudummawa
 
-### Shiga tattaunawar
+1. **Ku shiga tattaunawar.** Ku shiga [Discord](https://discord.gg/zcash), ku nemo dandalin tattaunawa da sauran tashoshi a cikin [hanyoyin al'umma](/zcash-community/community-links), sannan ku faɗi aikin da kuke son yi.
+2. **Ku karanta taƙaitaccen bayani.** [README](https://github.com/ZecHub/zechub/blob/main/README.md) ya bayyana yadda aka tsara aikin.
+3. **Ku zaɓi aiki.** Ku duba ayyukan da ake buƙatar yi a [ZEC Bounties](https://bounties.zechub.wiki/), batutuwan [ZecHub](https://github.com/ZecHub/zechub/issues) ko batutuwan [ZecHub-Wiki](https://github.com/ZecHub/zechub-wiki/issues), ko ku ba da shawarar naku.
+4. **Ku yi canjin ku kuma ku buɗe PR.** Ku bi [jagorar salo](/contribute/style-guide). Ku yi amfani da shafin da ke cikin sashe ɗaya a matsayin jagorar tsarin rubutu.
+5. **Ku amsa ra'ayoyin masu dubawa.** Mai kula da aikin zai haɗa PR idan ya shirya, ko ya ba da shawarar gyare-gyare a cikin PR. Ku tambaya a tashar #zechub ta [Discord](https://discord.gg/zcash) idan kuna buƙatar mai duba.
 
-Da farko, ku shiga tattaunawar ta hanyar [hanyoyin haɗin al'umma](https://zechub.wiki/zcash-community/community-links).
+Idan kun fara amfani da GitHub, bidiyon da ke sama zai bi da ku ta hanyoyin aiki, daga buɗe batu har zuwa haɗa PR.
 
-### Jagororin salon rubutu
+## Abubuwan da za ku iya bayar da gudummawa
 
-Ya kamata kowace gudummawa ga ZecHub ta bi [ZecHub jagorar salon rubutu](https://zechub.wiki/contribute/style-guide). Wannan ya haɗa da wiki, takardu da abubuwan da ake wallafawa a kafafen sada zumunta.
+| Gudummawa | Menene ita | Yadda za a fara |
+| --- | --- | --- |
+| Aikin haɓaka | Aikin da aka amince da shi wanda ke taimakawa wajen gina tsarin Zcash, kamar wiki, wallets ko manhajoji | Ku zaɓi aiki a [ZEC Bounties](https://bounties.zechub.wiki/) ko ku ba da shawarar wani |
+| Wiki: sabon shafi | Kayan ilmantarwa kan Zcash, amfanin aikace aikace [use cases] na ZEC, jagororin sababbin masu amfani, al'umma da tsarin muhalli, da kayan aikin kare sirri | Ku bincika wiki don gano abin da ya ɓace, sannan ku buɗe PR zuwa ma'ajiyar |
+| Wiki: fassara | Fassara wani shafi da ke akwai zuwa harshenku | Ku duba [bayanan daidaita fassara](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) |
+| Wiki: gyara ko ingantawa | Gyara bayanin da ya tsufa, kuskuren rubutu ko hanyar haɗi da ta lalace | Ku yi amfani da hanyar gyara da ke ƙasan shafin sannan ku aika PR |
+| Jaridar labarai: sabon bugu | Rubuta jaridar labarai ta mako-mako kan tsarin muhalli | Ku aika saƙo ga masu gyara a #zecweekly ta [Discord](https://discord.gg/zcash), sannan ku bi [umarnin jaridar labarai](/contribute/zecweekly-newsletter) |
+| Jaridar labarai: fassara | Fassara jaridar labarai zuwa harshenku | Ku gaya wa ƙungiyar harshen da tashar da za ku wallafa a cikinta |
+| Bidiyon koyarwa | Koyarwa kan manhajojin Zcash | Ku buɗe PR zuwa zechub/tutorials ko ku aika bidiyon a #video-content ta [Discord](https://discord.gg/zcash) |
+| Podcast ko shiri | Shirin labarai, podcast ko jawabi | Ku bayyana ra'ayin a #video-content ta [Discord](https://discord.gg/zcash). Manyan tukuici suna buƙatar shawarar DAO |
+| Saƙonnin kirkira | Gajerun bidiyo, GIF, memes, hotunan bango | Ku bi jagorar salo kuma ku yi tambaya a #design ta [Discord](https://discord.gg/zcash) |
 
-### Hanyoyin da za ku iya ba da gudummawa
+Kuna da wani ra'ayi? Ku gaya wa ƙungiyar a #general ta [Discord](https://discord.gg/zcash), sannan DAO za ta iya yanke shawarar ko za ta tallafa masa.
 
-ZecHub aiki ne da al'umma ke jagoranta, wanda ke da nufin samar da tallafi da albarkatu ga masu amfani da Zcash da masu habbaka manhaja. Akwai hanyoyi da yawa na shiga ZecHub, ciki har da rubuta jariar labarai ta mako-mako, ba da gudummawa ga ma'ajiyar iliminmu, ko taimakawa wajen ayyukan habbaka manhaja.
+## Shafukan Wiki
 
-Waɗannan su ne nau'o'in gudummawar da ZecHub ke karɓa a halin yanzu:
+Wiki ta ƙunshi:
 
-### Yadda ake ƙayyade tukuici
+- Zcash da fasahohin da ke da alaƙa da ita
+- Amfanin aikace aikace na ZEC
+- Jagororin sababbin masu amfani
+- Al'umma da tsarin muhalli na Zcash
+- Tsarin muhalli da kayan aikin sirrin kudi
 
-Ana biyan tukuici a cikin ZEC masu kariya ta sirri. Adadin ZEC da aka taɓa sakawa a kanun sassan da ke ƙasa bayanai ne na tarihi daga wani tsohon farashin musayar ZEC/USD. Kada ku ɗauke su a matsayin farashin yanzu.
+Idan kuna rubuta ko canza shafi, ku bi [jagorar salo](/contribute/style-guide): ku fara da taƙaitaccen bayani, ku kawo madogara ga ikirarin ku, kuma ku guji kalmomi kamar …na baya-bayan nan… ko …an sabunta ta ƙarshe… waɗanda za su tsufa.
 
-Yadda ake zaɓar adadi:
+Ana bin diddigin fassarar shafukan wiki ta hanyar kwatanta ta da tushen Turancinta ta amfani da jerin bayanan hash na tushen. [Bayanan daidaita fassara](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) sun ƙunshi gano tsofaffin fassarori, tsarin daidaitawa da tabbatar da kalmomin da aka keɓe. Ƙimar fassarar gaba ɗaya ta ZecHub ita ce shafuka 10 a kowane mako.
 
-1. Daidaita aikin da wani zangon USD a cikin manufofin [adadin tukuicin gudummawa](https://bounties.zechub.wiki/docs/bounty-amounts).
-2. Zaɓi adadin da ake nufi a cikin wannan zangon — ba lallai sai mafi girma ba.
-3. Yi lissafin musayar bisa farashin kasuwar nan take na ZEC/USD da ake samu a fili, sannan ku shigar da ZEC a kan gudummawar:
+## Bidiyon koyarwa
 
-```
-zec_to_enter = usd_target / zec_usd_spot
-```
-
-Ku zagaye zuwa wurare 4 na goma. Fayil ɗin manufofi shi ne tushen gaskiya guda ɗaya. Idan wannan shafi da fayil ɗin suka saɓa, manufofin ne za a bi.
-
-Ana jera ayyukan da aka biya a [ZEC Bounties](https://bounties.zechub.wiki/).
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="Bayani kan ZecBounties | Samun ZEC ta hanyar ba da gudummawa"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-Matakai uku da ba ɗaya suke ba:
-
-1. **An haɗa** — an amince da PR kuma an shigar da shi cikin ma'ajiyar lambar.
-2. **An amince da tukuici** — mai ɗaukar nauyi ko DAO ya amince cewa akwai tukuicin da za a biya, da adadinsa.
-3. **An biya** — ZEC ya isa ga Unified Address ɗinku mai kariya ta sirri.
-
-Haɗa gudummawa kaɗai ba ya nufin an amince da tukuici. Amincewa da tukuici ba ta nufin an kammala biyan kuɗi.
-
-#### Aikin habbaka manhaja
-
-Duk wani aikin habbaka manhaja da aka amince da shi wanda ke taimakawa wajen gina yanayin Zcash. Wannan na iya haɗawa da wiki ɗinmu, sabbin wallet, ko kowace manhaja da za ku iya tunani.
-
-#### Koyarwar Zcash (bidiyo)
-
-Ga misalin koyarwa a ƙasa:
-
+Ana maraba da bidiyon koyarwa kan manhajojin Zcash. Idan bidiyo ya cika ƙa'idodin, ZecHub za ta wallafa shi kuma ta ba ku tukuici. Ga misali:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/qz4KzDjkqu8"
-    title="Shigar da WSL + Koyarwar Haɗawa/Mu'amalar kudi ta zcashd"
+    title="WSL Install + zcashd Compile/Transaction Tutorial"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-Ku ƙirƙira tare da raba koyarwa kan manhajojin Zcash domin samun tukuici. Ku gabatar da PR zuwa zechub/tutorials ko ku aika bidiyo zuwa tashar #video-content a Discord. Idan bidiyon ya cika ƙa'idojinmu, za mu wallafa shi kuma mu ba ku tukuici.
+## Tukuici
 
-#### ZecHub Wiki - an wallafa sabon shafin wiki
+Ana biyan tukwici da ZEC mai kariya ta sirri. Ladan ba ƙayyadadden adadin ZEC ba.
 
-Shafin wiki ɗinmu yana samar da kayan ilimi na Zcash cikin sauƙin fahimta da karantawa. Zcash fasaha ce mai zurfi sosai, kuma tana da al'umma mai kuzari, don haka har yanzu akwai ƙarin takardu da ya kamata mu gina. Manufarmu ita ce gina takardu kan:
+1. **Ku daidaita aikin** da tazarar dalar Amurka a cikin [manufar adadin tukuicin ayyuka](https://bounties.zechub.wiki/docs/bounty-amounts).
+2. **Ku zaɓi adadin manufa** a cikin wannan tazara. Ba lallai ne ya zama mafi girma ba.
+3. **Ku juya adadin** bisa ga farashin kasuwa na yanzu na ZEC/USD daga bainar jama'a, sannan ku shigar da adadin ZEC a kan tukuicin aikin.
 
 ```
-- Zcash and its related technologies
-- ZEC (Zcash currency) Use cases
-- New User Guides
-- Zcash Community and Ecosystem
-- Privacy Ecosystem & Tools
+zec_to_enter = usd_target / zec_usd_spot
 ```
 
-Waɗannan fannoni ne masu faɗi sosai, don haka akwai ayyuka da yawa da za a iya yi. Idan kuna neman ra'ayi, ku duba [shafin wiki-docs](https://zechub.wiki/) na yanzu ku ga abin da ya ɓace. Da zarar kun yanke shawarar abin da kuke son rubutawa, ku fara yin canje-canjenku kuma ku koyi yadda ake gabatar da PR zuwa ma'ajiyar ZecHub. Ana ƙirƙira da kula da duk takardunmu a wannan ma'ajiya. Ku bi [ZecHub jagorar salon rubutu](https://zechub.wiki/contribute/style-guide) yayin rubuta shafin wiki, kuma ku yi amfani da wani shafi da ke sashe ɗaya a matsayin misalin tsarin rubutu. Bayan kun gabatar da PR, ku aika saƙo ga @dismad, @squirrel, ko @vito a sashen #zechub na discord, za su duba PR ɗinku su haɗa shi idan ya shirya a saka shi a shafin yanar gizon. Idan an haɗa shi, za su ƙara takardar zuwa shafin yanar gizon ZecHub. Idan takardar ba ta shirya ba, za su ba ku shawarwarin gyara a cikin PR.
+Ku zagaye zuwa wurare 4 na goma. Fayil ɗin manufar shi ne tushen gaskiya. Idan wannan shafi da fayil ɗin ba su yi daidai ba, manufar ce za a bi. Ana jera ayyukan da aka biya a [ZEC Bounties](https://bounties.zechub.wiki/).
 
-#### ZecHub Wiki - fassarar shafin wiki
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
+    title="ZecBounties Explained | Earn ZEC by Contributing"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
 
-Manufar ZecHub ita ce samar da cibiyar ilimi mai buɗaɗɗen tushe wadda duk wani mutum a cikin al'ummar Zcash zai iya ba da gudummawa gare ta. Ɗaya daga cikin manyan nasarorin wannan cibiya shi ne ganin membobin al'umma suna fassara kayan ZecHub zuwa yarensu na gida.
+Waɗannan matakai 3 ba ɗaya ba ne:
 
-Lura: Ƙayyadadden adadin fassarar shafukan duniya na ZecHub shi ne shafuka 10 a kowane mako.
+1. **An haɗa.** An karɓi PR a cikin ma'ajiyar.
+2. **An amince da tukuici.** Mai tallafawa ko DAO ya yarda cewa ana bin bashin tukuici, da kuma adadin sa.
+3. **An biya.** ZEC ya isa adireshin karbar kudi mai haɗaka, Mai kariya ta sirri.
 
-Ana bin diddigin shafukan harsunan da aka zaɓa a ƙarƙashin `translations/<locale>/site/` bisa tushensu na Turanci ta amfani da jerin bayanan hash na tushe. Ku duba [translation/README-sync.md](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) don gano abubuwan da suka tsufa, tsarin daidaitawa, da tabbatar da kalmomin da ba a sauyawa.
+Ba a amince da tukuici don gudummawar da aka haɗa kai tsaye saboda an haɗa ta ba, kuma amincewa da tukuici ba yana nufin an kammala biyan kuɗi ba.
 
-#### ZecHub Wiki - gyaran takardar da ta riga ta kasance
+Don karɓar kuɗin da aka biya, ku cika fom ɗin sanarwar mai bayar da gudummawa da sunanku da adireshin karbar kudi [address] Mai kariya ta sirri. Ku duba [Taimaka wajen gina ZecHub](/contribute/help-build-zechub) don samun fom ɗin.
 
-Wani lokaci bayanan da ke cikin takardunmu ba su cika daidai ba. Babu matsala. Wannan shi ne dalilin da ya sa muka sanya su a buɗaɗɗen tushe! Idan kun ga wani abu a cikin takardar wiki-doc da ya kamata a canza, ku je ƙasan takardar (inda akwai hanyar haɗi zuwa shafinta na GitHub) ku ba da shawarar canji ta hanyar PR.
+## Kurakurai da aka saba yi
 
-#### ZecHub Wiki - an gyara hanyar haɗin da ta karye
+- **Fara aiki kafin ku tambaya.** Ku faɗi abin da kuke shirin rubutawa a [Discord](https://discord.gg/zcash) don kada mutane 2 su yi shafi ɗaya.
+- **Kwafa bayanan da ke canzawa.** Ku haɗa da tushen hukuma maimakon liƙa sigogi ko adadi.
+- **Zaton cewa ana biyan PR da aka haɗa.** Ku duba matakai 3 da ke sama.
+- **Yin watsi da jagorar salo.** Masu dubawa za su nemi ku gyara shi.
 
-Idan kun ga cewa hanyar haɗi ta karye, ko an yi kuskuren rubuta wani muhimmin abu, ku je ƙasan takardar (inda akwai hanyar haɗi zuwa shafinta na GitHub) ku ba da shawarar canjin ta hanyar PR.
+## Shafuka masu alaƙa
 
-#### Jariar labarai - sabon bugun
-
-Muna samar da jariar labaran yanayin Zcash ta mako-mako. Wannan hanya ce mai sauƙi sosai ta shiga! Ana fitar da jariar labaran duk ranar Juma'a ko Asabar. Idan kuna son rubuta jariar labarai, ku aika saƙo ga @squirrel a sashen #zecweekly na Discord ku sanar da shi.
-
-Bayan kun yi haka, za ku iya zuwa [sashen jariar labarai na wannan ma'ajiya](/newsletter/newsletterbasics.md) ku gabatar da pull request don ƙirƙirar sabon bugun jariar labarai. Ku bi tsarin da aka yi amfani da shi a cikin wannan [samfuri](/newsletter/newslettertemplate.md).
-
-Bayan kun yi haka, @squirrel ko (a cikin Discord) zai ga cewa sabon bugun jariar labaranku yana nan, sannan za su duba shi su haɗa shi cikin ma'ajiya. Bayan an haɗa shi, za su ɗauki abun ciki su wallafa shi ta Substack.
-
-#### Jariar labarai - fassara
-
-A halin yanzu muna da bugu a Sifaniyanci, Fotigal da Rashanci. Ana wallafa nau'ikan da aka fassara a kafafen sada zumuntarsu, kuma muna ƙoƙarin yaɗa su ta kafar sada zumunta ta ZecHub.
-
-Idan kuna son fassara jariar labaran zuwa harshenku na gida, ku sanar da mu tashar da za ku raba ta da ita da kuma harshen da za ku wallafa jariar labaran da shi, domin mu tsara lokacin fitowarta.
-
-#### Podcast - an wallafa shiri a kafafen sada zumunta na ZecHub
-
-Kuna da ra'ayin shirye-shiryen labarai, podcast, jawabin Twitter, ko wani abu na bidiyo/sauti? Ku sanar da mu a Discord #video-content mu tattauna.
-
-Tukuicin wannan nau'in abun ciki ya ɗan fi girma, don haka sai an gabatar da shawara ga DAO na ZecHub kafin a amince da kashe kuɗin.
-
-#### Saƙonnin kirkira a kafafen sada zumunta
-
-Muna son sabbin abubuwa masu jan hankali don kafafen sada zumuntarmu. Ana karɓar gajerun bidiyo, GIF, memes da sauran saƙonnin kirkira idan sun dace da [ZecHub jagorar salon rubutu](https://zechub.wiki/contribute/style-guide). Ana ƙayyade adadin tukuici bisa manufofin [adadin tukuicin gudummawa](https://bounties.zechub.wiki/docs/bounty-amounts).
-
-Haka kuma za ku iya ƙirƙirar hotunan murfi don jariar labarai da podcast ɗinmu. Idan kuna da ƙwarewar zane, ku aika mana saƙo a #design a Discord.
-
-#### Kuna da wasu ra'ayoyi? Ku sanar da mu!
-
-Kuna da wata shawara? Ku faɗa mana a #general a Discord. Za mu iya tattauna ta mu ga ko DAO na ZecHub zai tallafa mata.
-
-### Kammalawa
-
-Kada ku yi jinkirin fara ba da gudummawa ga ɗaya daga cikin ƙa'idojin masana'antar nan da ake mutuntawa sosai. Wannan babbar hanya ce ta shiga cikin Zcash. Idan kuna da tambayoyi game da ba da gudummawa, ku sanar da mu a [Discord](#join-the-conversation).
-
-Mun gode!
+- [Jagorar salo](/contribute/style-guide): yadda ake rubutu don ZecHub
+- [Taimaka wajen gina ZecHub](/contribute/help-build-zechub): sauran hanyoyin taimakawa da fom ɗin mai bayar da gudummawa
+- [ZecHub DAO](/contribute/zechub-dao): yadda ake yanke shawarar tallafi
+- [Hanyoyin al'umma](/zcash-community/community-links): Discord, dandalin tattaunawa da sauran tashoshi

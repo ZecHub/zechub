@@ -138,16 +138,11 @@ Bot Discord που παρέχει απρόσκοπτη και ασφαλή πρ�
 Πορτοφόλι επιτραπέζιου υπολογιστή μόνο για παρακολούθηση, σχεδιασμένο για άτομα και οργανισμούς που χρειάζεται να παρακολουθούν θωρακισμένα κεφάλαια χωρίς να έχουν τη δυνατότητα να τα ξοδέψουν. Υποστηρίζει παρακολούθηση συναλλαγών και υπολοίπου, notes των Orchard και Sapling, προβολή σημειώσεων, ιστορική αποτίμηση σε fiat, ειδοποιήσεις συναλλαγών, κρυπτογράφηση πορτοφολιού και λειτουργίες κοινής χρήσης οθόνης με έμφαση στην ιδιωτικότητα.  
 [Επίσκεψη](https://github.com/auzum197/pendrake-watch)
 
-### Konclave
-Collective Zcash treasury built on FROST. The vault your group opens together — the key is born split across your members and never assembled. Every payment needs your quorum's signatures. Private outside, transparent inside. Local-first, no telemetry, real ZEC on mainnet, open source.  
-[Visit](https://www.konclave.xyz)
-
-
 ---
 
 ## Explorers, δεδομένα και πίνακες ελέγχου δικτύου
 
-### ZecBlock
+### ZecBlock (Konclave)
 Blockchain explorer Zcash με προτεραιότητα στην ιδιωτικότητα (πρώην CipherScan). Χτισμένο με Next.js 15, TypeScript και Rust/WASM. Οι αναζητήσεις δεν διαρρέουν μεταδεδομένα ερωτημάτων. Ανασχεδιασμένη διεπαφή με προσαρμόσιμη αρχική σελίδα, ερωτήσεις και απαντήσεις για την αλυσίδα (beta), κοινοποιήσιμα διαγράμματα και πολλά άλλα.  
 [Επίσκεψη](https://zecblock.com/)
 
