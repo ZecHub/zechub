@@ -1,66 +1,37 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZecHub.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
-
-
 # ZecHub چیست؟
----
 
-ZecHub یک مرکز آموزشی غیرمتمرکز برای Zcash است. هدف [ZecHub](https://zechub.wiki) فراهم کردن یک پلتفرم آموزشی است که در آن اعضای کامیونیتی بتوانند با همکاری یکدیگر محتوایی را ایجاد، اعتبارسنجی و ترویج کنند که از اکوسیستم Zcash پشتیبانی می‌کند. ما این کار را از طریق چند سازوکار انجام می‌دهیم.
+ZecHub مرکز آموزش متن‌باز Zcash است. با راهنماها، ویدئوها و خبرنامه هفتگی که همگی به‌دست کامیونیتی نوشته و بازبینی شده‌اند، با نحوه کار پول دیجیتال خصوصی آشنا شوید.
 
-1. [آموزش‌ها](https://www.youtube.com/playlist?list=PL6_epn0lASLFF28ePj7P5TvtMG_WE7p3O)
-2. [مستندات ویکی](https://zechub.wiki/)
-3. [یک پادکست با مصاحبه‌هایی با اعضای کامیونیتی](https://www.youtube.com/playlist?list=PL6_epn0lASLHlNCMtUErX8UfaJK6N9K5O).
-4. [یک خبرنامه هفتگی Zcash.](https://zechub.substack.com/)
+[[zechub-cta]]
 
-آموزش‌ها، بلاگ‌های کوتاه و خبرنامه متن‌باز هستند و روی GitHub میزبانی می‌شوند، به این معنا که هر کسی از کامیونیتی می‌تواند در آن‌ها مشارکت کند. هدف از این کار، اطمینان از دقت محتوا و همچنین این است که خود این کانال هیچ نقطه شکست واحدی نداشته باشد.
+[[zechub-stats]]
 
-اگر با Zcash تازه آشنا شده‌اید، از [این راهنما](/start-here/new-user-guide) استفاده کنید.****
+## از کجا شروع کنید
 
-## نحوه ایجاد تغییرات در ZecHub
+[[zechub-paths]]
 
----
+راه‌های بیشتر: [پادکست‌ها](/zcash-community/zcash-podcasts) · [انتخاب کیف‌پول](/wallets) · [خرید ZEC](/using-zcash/buying-zec) · [ZecHub دائو](/dao) · [باونتی‌ها](https://bounties.zechub.wiki/)
 
-1. به [مخزن GitHub متعلق به ZecHub](https://github.com/ZecHub/zechub) بروید
-   
-2. یک حساب GitHub جدید بسازید یا با حساب خود وارد شوید
-   
-3. برای یادگیری نحوه ایجاد یک pull request، این راهنما را دنبال کنید:
+## اول تماشا کنید
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/8eYDTyV39a4"
-    title="How to Contribute to ZecHub!"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+[[zechub-videos]]
 
+## ZecHub چگونه کار می‌کند
 
-## راهنمای مشارکت‌کنندگان
+- **از ابتدا متن‌باز.** هر راهنما در یک مخزن عمومی GitHub قرار دارد؛ بنابراین هرکسی می‌تواند آن را بخواند، اصلاح کند یا ترجمه کند.
+- **بازبینی عمومی.** تغییرات در قالب درخواست‌های ادغام ارسال می‌شوند و سایر اعضا پیش از ادغام آن‌ها را می‌خوانند.
+- **مستقل.** هیچ فرد، شرکت یا سروری به‌تنهایی محتوای سایت را کنترل نمی‌کند و محتوای اسپانسری پذیرفته نمی‌شود.
 
----
+## چگونه مشارکت کنید
 
-برای حفظ ظاهری یکدست در ZecHub، قالبی وجود دارد که شما می‌توانید هنگام افزودن صفحه به مخزن از آن استفاده کنید.
+1. مخزن [ZecHub GitHub را باز کنید](https://github.com/ZecHub/zechub) و وارد شوید یا یک حساب رایگان ایجاد کنید.
+2. تغییرتان را اعمال کنید و آن را به‌صورت یک درخواست ادغام ارسال کنید. ویدئوی آخر بالا مراحل انجام این کار را به شما نشان می‌دهد.
+3. بازبین‌ها تغییر را با توجه به دستورالعمل‌های زیر بررسی و ادغام می‌کنند.
 
-```markdown
-1. All pages should have additional resources (ie. links to z.cash) to support content
-2. No marketing or sponsored content
-3. No inappropriate content.
-```
+**دستورالعمل‌ها:** ادعاها را با منابع اولیه مانند [z.cash](https://z.cash) پشتیبانی کنید، از محتوای بازاریابی و نامناسب پرهیز کنید و از الگوی صفحه در مخزن پیروی کنید.
 
-کمک‌های مالی: [اینجا](https://mainnet.zcashexplorer.app/ua/u17sawf3pdh7z6tsy83vhjd2z7sztpy9y87wyyqz4vqshn3yhch28q3ud3lr0etadl3flz4c9zdrtn9lwlf23vzmjnll97efxzg9h0rjzn9qvhvqr8p3394ysnfhg560xxxc66yxzh8r548myxn3l2qrc9pfrt8nrzhxvlpuuykv7czjsm)
+## از ZecHub حمایت کنید
 
-<a href="https://mainnet.zcashexplorer.app/ua/u17sawf3pdh7z6tsy83vhjd2z7sztpy9y87wyyqz4vqshn3yhch28q3ud3lr0etadl3flz4c9zdrtn9lwlf23vzmjnll97efxzg9h0rjzn9qvhvqr8p3394ysnfhg560xxxc66yxzh8r548myxn3l2qrc9pfrt8nrzhxvlpuuykv7czjsm">
-    <img src="/content-images/image-2023-11-18-141228046-644b4c542d.webp" alt="" width="200" height="200"/>
-</a>
+ZecHub با پشتیبانی مالی کامیونیتی اداره می‌شود. اگر برایتان مفید بوده است، می‌توانید [برای ادامه فعالیت آن کمک مالی کنید](/donation).
 
-
-
-**سلب مسئولیت: ZecHub یک ابتکار کاملاً مستقل و متن‌باز است که توسط اعضای کامیونیتی Zcash بنیان‌گذاری شده است. هیچ‌یک از مطالب موجود در این مخزن GitHub نباید به‌عنوان مشاوره مالی یا سرمایه‌گذاری تلقی شود؛ این مطالب صرفاً جنبه اطلاع‌رسانی دارند.**
-
----
-
-*اگر مایلید مطلبی به این صفحه ویکی اضافه کنید یا ویرایشی برای آن پیشنهاد دهید، لطفاً به [مخزن github ZecHub](https://github.com/ZecHub/zechub) مراجعه کنید و یک pull request ارسال کنید.*
+*ZecHub ابتکاری مستقل و متن‌باز است که اعضایی از کامیونیتی Zcash آن را آغاز کرده‌اند. هیچ‌یک از مطالب این سایت توصیه مالی یا سرمایه‌گذاری نیست.*

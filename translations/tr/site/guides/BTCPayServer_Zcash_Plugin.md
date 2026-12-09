@@ -26,7 +26,7 @@ Bu rehber, **30 Kasım 2026** tarihinde yayımlanan **Zcash eklentisi 2.0.0** s�
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## Gizlilik ve fonların kontrolü
+## Gizlilik ve fonların kontrolü (Zcash payment)
 
 Tam korumalı (shielded) bir Zcash ödemesi, göndereni, alıcıyı ve aktarılan tutarı herkese açık blokzincir (blockchain) gözlemcilerinden gizler. İşlem (transaction) yine de blokzincirde bulunur ve ücreti (fee) gibi bilgiler herkese açık kalır. Şeffaf (transparent) bir adres içeren ödeme, şeffaf taraftaki bilgileri açığa çıkarır. [Bir Zcash işleminin anatomisi](https://zodl.com/anatomy-of-zcash/) bölümüne bakın.
 

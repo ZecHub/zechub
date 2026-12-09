@@ -1,41 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[공식 웹사이트](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs**은 지갑(wallet)과 인프라(infrastructure)를 위한 Zcash 소프트웨어를 개발하는 오픈 소스 팀입니다. 모바일과 데스크톱용 **Zingo** 지갑, **Zingolib** 지갑 라이브러리, 그리고 지갑과 블록 탐색기(block explorer)에 서비스를 제공하는 인덱서(indexer)인 **Zaino**를 개발합니다. 이 인덱서는 Zebra 노드(node)에서 데이터를 제공합니다.
 
-ZingoLabs는 인간의 경험을 향상하는 데 전념하는 선구자들로 이루어진 팀입니다. 기술은 인류에 도움이 되어야 하며, 우리는 서로 동의하는 상호작용을 통해 번영한다고 믿습니다. 이를 가능하게 하는 패턴을 찾아내고 있습니다.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan은 거래정보 보호 DAO로 운영됩니다. 공동 기금에 자금을 보관하며, 모든 구성원은 viewing key를 보유합니다. 구성원들이 제안에 찬성표를 던지면 공동 기금에서 자금을 지출합니다.
+## 한눈에 보기
 
-## 프로젝트
+| | |
+|---|---|
+| **제품** | Zingo 지갑(모바일 및 데스크톱), Zingolib, Zaino, zingo-cli |
+| **기타 프로젝트** | Z3 스택 관련 작업, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **자금 지원** | Zcash Community Grants 및 기타 생태계 자금 지원 |
+| **협력 대상** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Zingo! 지갑 ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Zingo 지갑은 사용하기 쉽게 설계된 모든 기능을 갖춘 Zcash 지갑이지만, 고급 사용자를 위한 일부 고급 기능도 포함합니다. 투명 주소, Sapling 및 Ironwood 풀을 지원하고, 반복 결제를 위한 주소록이 있으며, 다양한 언어로 제공됩니다. Orchard를 지원하고 NU5 형식을 구현한 최초의 지갑입니다.
+## Zingo 지갑
 
-Zingo!의 주요 기능 중 하나는 메모 필드를 사용해 거래에 관한 유용한 정보를 제공하는 것입니다.
+Zingo는 Android, iOS 및 데스크톱에서 사용할 수 있는 Zcash 지갑입니다. Zingolib를 기반으로 개발되었으며, 주소록과 거래정보 보호 메모(shielded memos), 여러 언어를 지원합니다. 다운로드는 [zingolabs.org](https://zingolabs.org/)에서 이용할 수 있습니다.
 
-모바일용 Zingo 3.0(2026년 10월 31일)은 NU7를 지원하고 SwapKit을 통한 크로스체인 스왑 기능을 내장합니다. PC 앱은 2.0.26 버전부터 SwapKit 스왑을, 2.0.27 버전부터 메인넷 NU7 지원을 제공해 왔습니다.
+- **Ironwood.** Zingo는 2026년 7월 28일 네트워크 업그레이드(network upgrade)가 활성화되었을 때 Ironwood 지원을 출시했습니다. 보내는 자금은 Ironwood으로 들어가고, 잔돈은 Orchard에 남습니다. iOS 버전은 Apple의 심사로 출시가 지연되었습니다. Zingo는 해당 버전에 아직 Nym 믹스넷 프라이버시 기능이 포함되지 않았다고 밝혔습니다.
+- **Zingo 3.0(10월 31일).** 모바일 앱에 NU7 지원 기능과 견적, 입금, 실시간 추적 및 내역을 제공하는 스왑 탭이 추가되었으며, SwapKit 익스플로러와 연동되었습니다. 주요 화면도 새롭게 디자인했습니다.
 
-Zingo!은 모바일 기기와 PC에서 사용할 수 있습니다. 모든 다운로드는 [여기](https://zingolabs.org/)에서 찾을 수 있습니다.
+다른 지갑과의 비교는 [지갑 목록](/wallets)을 참고하세요. 앱은 반드시 공식 사이트나 스토어 페이지에서 다운로드하고, 업데이트하기 전에 출시 정보를 확인하세요.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-앱에서 사용할 수 있도록 Zcash 기능을 제공하는 API 및 테스트 앱입니다. Zingolib은 zingo-mobile용 라이브러리와 zingo-cli이라는 명령줄 라이트 지갑 앱을 함께 제공합니다. 이 앱은 [Zaino](/zcash-tech/zaino)과 같은 체인 인덱서와 통신합니다.
+## Zingolib 및 zingo-cli
 
-### Zaino 인덱서 ([GitHub](https://github.com/zingolabs/zaino))
-Zaino는 Zingo 팀이 개발한 Zcash 블록체인용 Rust 인덱서입니다. [Z3 스택](/zcash-tech/z3-stack)의 인덱서로, [Zebra](/zcash-tech/zebra-full-node) 검증자의 체인 데이터를 인덱싱하고 지갑, 블록 탐색기 및 기타 클라이언트에 제공합니다. lightwalletd를 잇는 후속 경로입니다.
+**Zingolib**는 Zingo의 기반이 되는 Rust 라이브러리입니다. 다른 앱에서 지갑 기능을 사용할 수 있게 하며, **zingo-cli**는 Zaino 같은 인덱서와 통신하는 명령줄 라이트 지갑(command-line light wallet)입니다. [Zingolib와 Zaino 튜토리얼](/guides/zingolib-and-zaino-tutorial)을 참고하세요.
 
-Zaino는 전체 블록체인 기록이 필요하지 않은 지갑 및 애플리케이션 같은 라이트 클라이언트와 풀 클라이언트 또는 지갑 모두에 필수적인 기능을 제공합니다. 또한 블록 탐색기도 지원하여, Zebra 풀 검증자가 관리하는 최종 확정 블록체인과 미확정 최적 체인 및 메모리풀 모두에 접근할 수 있게 합니다.
+## Zaino
 
-`zcashd`는 2026년 7월 18일 블록 3,417,100에서 지원 종료로 중단되었으며 Ironwood(NU6.3)을 지원하지 않습니다. Zaino는 Zebra 검증자의 데이터를 읽습니다.
+**Zaino**는 Zcash 블록체인(blockchain)을 위한 Rust 인덱서입니다. [Zebra](/zcash-tech/zebra-full-node) 검증자(validator)에서 체인 데이터를 읽어 지갑, 익스플로러 및 기타 클라이언트에 제공합니다. 여기에는 확정된 체인과 멤풀(mempool)도 포함됩니다. [Z3 스택](/zcash-tech/z3-stack)의 일부이며, lightwalletd를 대체하는 경로입니다. zcashd는 2026년 7월 18일 지원이 종료되었습니다. [Zaino](/zcash-tech/zaino)를 참고하세요.
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+Zaino는 Zcash Community Grants를 통해 자금을 지원받았습니다. 2026년 5월에 제안된 1년 유지보수 개발 지원금은 Zaino가 프로덕션 환경에서 사용할 준비가 될 때까지 2026년 6월에 보류되었습니다. 현재 상태는 프로젝트의 출시 정보를 확인하세요.
 
-Zcash 프로세스를 시작하고 관리하는 유틸리티 모음입니다. 다음 항목의 개발 과정에서 통합 테스트에 사용됩니다.
-- 라이트 클라이언트
-- 인덱서
-- 검증자
+## 기타 프로젝트
 
-목표는 Zebra 같은 핵심 노드(검증자), Zaino 같은 인덱서, zingo-cli 같은 라이트 클라이언트 지갑을 위한 유연하고 견고한 테스트 환경을 제공하는 것입니다.
+| 프로젝트 | 설명 |
+|---|---|
+| Z3 | zcashd를 Zebra, Zaino 및 Zallet로 대체하려는 작업입니다. Zingo 팀은 개발 시간 중 대부분을 이 작업에 쓴다고 합니다Rust |
+| ZeWIF | Blockchain Commons와 함께 개발한 지갑 상호 교환 형식입니다 |
+| ZExCavator | 오래된 지갑 파일을 복구하기 위한 프로젝트로, James Katz가 Zcash Brasil 커뮤니티와 함께 시작했습니다. 현재 진행 중인 작업입니다. 복구 방법은 [자금 복구](/using-zcash/recovering-funds)를 참고하세요 |
+| Chasqui | Zcash 통계를 수집하고 정제하는 프로젝트입니다 |
+| zcash-local-net | 통합 테스트(integration testing)를 위해 Zcash 노드, 인덱서 및 라이트 클라이언트를 시작하고 관리하는 도구입니다 |
 
-기본 스택은 Zebrad, zainod 및 zcash-devtool로 구성됩니다. 레거시 `zcashd` 및 lightwalletd 프로세스는 지원이 중단된 `legacy-stack` 기능을 통해 실행되며, 제거될 예정입니다.
+## 로마 해크페스트
 
-Zcash 체인 데이터(메인넷, 테스트넷 및 regtest용)를 시작하고 캐시하고 불러오는 도구를 제공하는 것 외에도, zcash-local-net은 Zaino의 테스트 스위트에서 Zaino에 호스팅된 Lightwallet RPC 서비스를 테스트하는 데 사용됩니다([Zaino 테스트 문서](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md) 참조).
+2026년 2월에 승인된 Zcash Community Grants 개발 지원금으로 5월 로마에서 열린 2주간의 Zingo Labs 해크페스트 비용을 충당했습니다. 후속 게시물에 따르면, 참가자들은 Nym 믹스넷을 Zingolib에 통합했습니다. 이에 따라 Zingolib 기반 지갑은 Nym를 통해 네트워크로 거래를 전송할 수 있습니다. 참가자들은 Zcash Dev Summit, ZKProof 및 Eurocrypt에도 참석했습니다.
+
+## 관련 페이지
+
+- [Zaino](/zcash-tech/zaino): 인덱서 상세 정보
+- [Z3 스택](/zcash-tech/z3-stack): Zebra, Zaino 및 Zallet
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): Zebra를 유지 관리하고 Zaino에서 Zingo Labs와 협력합니다
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): Zingo Labs 프로젝트에 자금을 지원합니다
+- [자금 복구](/using-zcash/recovering-funds): 오래된 지갑을 위한 도구
+
+## 출처
+
+- [Ironwood, Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833)에서, Zcash 커뮤니티 포럼, 2026년 7월 28일
+- [Zingo 3.0.0 버전 출시](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: 모두가 함께 만드는, 모두를 위한 Zcash](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Zcash 커뮤니티 포럼
+- [Zingo Labs 해크페스트, 개발 지원금 제안서](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602) 및 [Zaino Unchained](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Zcash 커뮤니티 포럼

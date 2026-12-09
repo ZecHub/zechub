@@ -1,58 +1,44 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Arborist_Calls.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
 </a>
 
 # Arborist Calls
 
-Zcash Arborist Calls 是定期举行的协议开发者 [developer] 会议，重点讨论网络升级 [network upgrade] 规划、共识 [consensus] 节点 [node] 实现工作、钱包 [wallet] 与基础设施依赖项，以及协议研究。
+Arborist Calls 是由 Zcash Foundation 主办的定期协议开发会议。会议重点讨论网络升级 (network upgrade) 规划、共识 (consensus) 节点 (node) 实现工作、钱包 (wallet) 和基础设施依赖，以及协议研究。任何人都可以关注讨论，每次会议都会录制。
 
-官方 Arborist Calls 页面由 Zcash Foundation 维护：
+<LinkButton href="/arborist-calls" label="搜索会议存档" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)****
+<OrgLinks items='[{"label":"基金会页面","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting 会议记录","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube 播放列表","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash 研发 Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community 论坛","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    搜索会议存档
-  </a>
-</p>
+## 会议内容
 
-## 如何加入
+- 网络升级规划与部署安排
+- 共识节点实现问题
+- 钱包、SDK 和轻钱包基础设施依赖
+- 协议研究与开放提案
 
-会议在两个定期时段之间交替举行，以便不同地区的贡献者参与。请使用官方 Zcash Foundation 页面获取当前日历文件和 Zoom 链接：
+## 录制视频
 
-- **15:00 UTC** 时段
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Zcash Foundation频道的录制视频" compact="true" />
 
-由于会议链接可能变更，基金会页面是注册链接、日历文件和会议访问方式的权威来源。
+## 如何参加
 
-## Note、议程和录音
+会议在两个固定时段轮流举行，方便不同地区的贡献者参与。其中一个时段是 **15:00 UTC**。[Zcash Foundation的 Arborist Calls 页面](https://zfnd.org/arborist-calls/)是日历文件、注册信息和会议链接的权威来源，因为这些链接可能会变更。
 
-- 完整议程和会议纪要：[arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- 本 wiki 上可搜索的存档：[Arborist Calls 存档](/arborist-calls)
-- 最近的录音：[Zcash Arborist Call 播放列表](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Zcash R&D 讨论：[Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- 长篇讨论：[Zcash Community Forum](https://forum.zcashcommunity.com/)
+## 会议记录与议程
 
-## 谁应该参加
+- [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)：完整议程和会议记录
+- [Arborist Calls存档](/arborist-calls)：本 wiki 上每次会议的可搜索列表及其会议记录
+- [ZcashArborist Call 播放列表](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)：YouTube上的录制视频
 
-Arborist Calls 对以下人群很有帮助：
+## 适合参加的人群
 
 - 协议工程师和研究人员
-- 节点、钱包、SDK 和 lightwallet 基础设施开发者
-- 工作涉及共识、网络升级或协议依赖项的拨款 [grant] 获得者
-- 希望公开关注技术决策过程的社区成员
+- 节点、钱包、SDK 和轻钱包基础设施开发者
+- 工作涉及共识、网络升级或协议依赖的拨款接收方
+- 希望关注公开技术决策过程的社区成员
 
-## 播放列表
+## 参与讨论
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call 播放列表"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash研发 Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash社区论坛](https://forum.zcashcommunity.com/)，进行长篇讨论

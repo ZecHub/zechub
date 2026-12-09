@@ -1,140 +1,76 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Journalist icon"/>  Zcash ile Özel Bir Topluluk Hazinesi Yönetin
+# Zcash ile Özel Bir Topluluk Hazinesi Yönetin
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Orta - 7 dk
-</span>
+<span>Orta Seviye - 7 dakika</span>
 
-## Özet
+Bakiyenizi, harcama geçmişinizi veya ekipte kimlerin olduğunu açıklamadan ortak fonları tutun ve harcayın. Bu kılavuz; DAO’lar, hibe programları, açık kaynak ekipleri ve parayı birlikte yöneten diğer gruplar içindir.
 
-- Ortak fonları korumalı adreslerde tutun
-- Bakiyelerin ve işlemlerin görünürlüğünü sınırlayın
-- Operasyonel rolleri kamusal kimliklerden ayırın
-- İç hesap verebilirlik için memo kullanın
+## Halka açık bir hazine neden risklidir?
 
-<br/>
+Şeffaf (transparent) bir blokzincirde herkes hazinenin bakiyesini, yaptığı her ödemeyi ve çoğu zaman bu hazinenin arkasındaki kişileri görebilir. Bu durum fonların hedef alınmasına davetiye çıkarır, kurum içinde alınması gereken kararlar üzerinde baskı oluşturur ve stratejinizi izleyen herkese açık eder.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Bu kimler için?
+Korumalı (shielded) bir hazine; üyeler, paylaşmayı seçtiğiniz kayıtlar aracılığıyla grubu denetim altında tutabilirken bakiyeyi, ödemeleri ve karşı tarafları gizli tutar.
 
-- DAO'lar ve topluluklar
-- Hibe programları
-- Açık kaynak ekipleri
-- Kripto kolektifleri
-  
+## İhtiyacınız Olanlar
 
-<br/>
+- Korumalı Zcash işlemlerini destekleyen bir cüzdan; tercihen fonların kontrolünün tek bir kişide olmaması için eşik imzasını veya çoklu imzayı (multisig) destekleyen bir cüzdan. [Cüzdan dizinine](/wallets) bakın.
+- Ödemeleri kimin talep edebileceği, onaylayabileceği ve gönderebileceği konusunda net kurallar.
+- Grubun tuttuğu bir e-tablo gibi, hazine kayıtları için ortak bir yer.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Sorun
+## Nasıl kurulur?
 
-Halka açık blokzincirlerdeki topluluk fonları şunları açığa çıkarır:
-- Toplam hazine bakiyesi
-- Harcama geçmişi
-- Katkıda bulunanların kimlikleri
+### Adım 1: Fonları kimin kontrol edeceğine karar verin
 
-Bu, şu riskleri doğurur:
-- Fonların hedef alınması
-- Şeffaflık baskısı nedeniyle iç çatışmalar
-- Stratejik gizliliğin kaybı
+Tek anahtarı tek bir kişinin elinde tutması, anahtarın kaybolması veya kişiye baskı yapılması durumlarında tek bir arıza noktası oluşturur. Ortak fonlar için, birkaç kişinin ödemeyi onaylamasına olanak tanıyan, örneğin FROST çoklu imza desteği sunan cüzdanları tercih edin. Tek bir hazine sorumlusuyla başlarsanız bunu kayda geçirin ve ortak kontrole geçiş yapmayı planlayın.
 
-<br/>
+### Adım 2: Hazine adresini oluşturun
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Neden Zcash?
+Özel bir cüzdan oluşturun ve korumalı bir alıcı içeren birleşik bir adres üretin. Kurtarma ifadesini çevrimdışı saklayın ve en az iki güvenilir üyenin nerede olduğunu bildiğinden emin olun.
 
-Zcash toplulukların şunları yapmasını sağlar:
-- Fonları gizli tutmak
-- Ayrıntıları açığa çıkarmadan işlemler gerçekleştirmek
-- Kamuya açık etmeden iç hesap verebilirliği sürdürmek
-
-<br/>
-
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Gerekenler
-
-- Bir Zcash cüzdanı (veya rolleri ayırmak için birden fazla cüzdan)
-- Fonları yönetmek için açık iç süreçler
-- İsteğe bağlı: takip için ortak belgeler
-
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Adım Adım Kılavuz
-
-### 1. Adım: Korumalı Bir Hazine Adresi Oluşturun
-
-- Hazine için bir **z-address** oluşturun
-- Bu, ana saklama hesabınız olur
-
-
-### 2. Adım: Rolleri Belirleyin
+### Adım 3: Rolleri tanımlayın
 
 Sorumlulukları ayırın:
-- Sayman (fonları kontrol eder)
-- Katkıda bulunanlar (harcama talep eder)
-- İnceleyenler (dahili olarak onaylar)
 
-Bu rolleri kamusal kimliklerle ilişkilendirmekten kaçının.
+- **Hazine sorumlusu:** Fonları kontrol eder ve onaylanan ödemeleri gönderir
+- **Katkıda bulunanlar:** Harcama talep eder
+- **İnceleyenler:** Grup içinde talepleri onaylar
 
+Bu rolleri herkese açık kimliklere değil, takma adlara veya kurum içi adlara bağlayın.
 
+### Adım 4: Fonları gizli biçimde alın
 
-### 3. Adım: Fonları Gizlilik İçinde Alın
+Korumalı adresi paylaşın ve katkıda bulunanlardan korumalı cüzdanlardan gönderim yapmalarını isteyin. Şeffaf bir adresten gönderim yapan katkıda bulunan kişi, ödemenin kendisine ait tarafını açığa çıkarır.
 
-- Katkıları korumalı adres üzerinden kabul edin
-- Katkıda bulunanları korumalı cüzdanlardan gönderim yapmaya teşvik edin
+### Adım 5: Her hareketi kurum içinde kaydedin
 
+Memo’ları ve zincir dışı bir kaydı birlikte kullanın. “Hibe #12 - Geliştirici ödemesi” gibi bir memo, her ödemeyi bir karara bağlar. Cüzdanı her ay kaydınızla mutabık hâle getirin.
 
+### Adım 6: Özel biçimde ödeme yapın
 
-### 4. Adım: İşlemleri Dahili Olarak Takip Edin
+Bir ödeme onaylandıktan sonra, korumalı bakiyeden alıcının korumalı adresine gönderin. Tutarları veya alıcıları herkese açık kanallarda duyurmayın.
 
-Şunları kullanın:
-- Cüzdan memoları
-- Zincir dışı kayıtlar (ör. ortak belgeler)
+### Adım 7: Hazineyi açığa çıkarmadan üyelere rapor verin
 
-Örnek memo: 
- - Hibe #12 - Geliştirici Ödemesi
+Gelir ve harcamalara ilişkin düzenli özetler paylaşın. Üyelerin veya denetçilerin rakamları doğrulaması gerekiyorsa onlara, hareketleri gösteren ancak fon harcayamayan bir [görüntüleme anahtarı](/zcash-tech/viewing-keys) verin.
 
+## Kaçınılması Gereken Yaygın Hatalar
 
+- **Hazine için şeffaf bir adres kullanmak.** Bakiye ve geçmiş herkese açık hâle gelir.
+- **Bakiyeyi veya adresi bir ekip üyesinin adının yanında paylaşmak.** Bu, hazineyi kişilerle ilişkilendirir.
+- **Tek anahtarı tek bir kişiye vermek.** Anahtarın kaybolması, baskı veya bir anlaşmazlık fonları dondurabilir.
+- **Kurum içi kayıt tutmamak.** Gizli olmak, takipsiz olmak anlamına gelmez.
 
-### 5. Adım: Ödemeleri Gizlilik İçinde Gerçekleştirin
+## İlgili İçerikler
 
-- Fonları korumalı işlemler üzerinden gönderin (z → z)
-- Alıcıların kimliklerini kamuya açık etmeyin
+- [Zcash payment bilgilerinizi kimler görebilir?](/start-here/who-can-see-your-zcash-payment)
+- [Kimliğinizi Bağlantılandırmadan Para Gönderin](/zcash-use-cases/send-money-without-linking-identity)
+- [Korumalı ZEC ile kayıt tutma](/zcash-use-cases/keeping-records-with-shielded-zec)
 
-<br/>
+## İlerleme
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kaçınılması Gereken Yaygın Hatalar
+**8 adımın 5. adımı**
 
-- Hazine için şeffaf adresler kullanmak  
-- Cüzdan bakiyelerini kamuya açık yayımlamak  
-- İşlemleri dahili olarak takip etmemek  
-- Hazine adresini kimliği belirlenebilir kişilerle ilişkilendirmek  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Sonuç
-
-Topluluğunuz:
-- Fonları güvenli bir şekilde yönetebilir
-- Katkıda bulunanları ve alıcıları koruyabilir
-- Finansal stratejisini açığa çıkarmadan faaliyet gösterebilir
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> İlgili
-
-- [Zcash ödemenizi kim görebilir?](/start-here/who-can-see-your-zcash-payment)
-- [Kimliğinizi ilişkilendirmeden para gönderin](/zcash-use-cases/send-money-without-linking-identity)
- 
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> İlerleme
-
-**6 adımdan 5'i**
-
-Ortak fonları gizlilik içinde nasıl yöneteceğinizi biliyorsunuz.
-
- <br/>
+Ortak fonları gizli biçimde nasıl yöneteceğinizi öğrendiniz.
 
 ## Sonraki Adım
 
-- [Gazeteciler için Gizlilik Kurulumu](/zcash-use-cases/journalist-privacy-setup)
+- [ABD’de Kâr Amacı Gütmeyen Bir Kuruluş Olarak Özel Bağışları Kabul Edin](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
