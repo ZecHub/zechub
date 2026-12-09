@@ -1,8 +1,3 @@
-<!-- protected-term: Mansfield -->
-<!-- protected-term: Jimmy -->
-<!-- protected-term: Fallon -->
-<!-- protected-term: Brian -->
-<!-- protected-term: Armstrong -->
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Fungibility_Explained_Simply.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>

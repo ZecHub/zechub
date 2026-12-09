@@ -1,4 +1,3 @@
-<!-- protected-term: Avalanche9000costs -->
 # Zcash Avalanche RedBridge
 
 Zcash Avalanche RedBridge, Zcash (ZEC) ve Avalanche (AVAX) blokzincirleri arasında birlikte çalışabilirliği sağlayan merkeziyetsiz bir köprüdür. Bu köprü, Avalanche ağının yüksek işlem kapasitesinden, düşük ücretlerinden ve çevre dostu konsensüs mekanizmalarından yararlanırken Zcash ağının gizlilik odaklı özelliklerini koruyarak ZEC varlıklarının Avalanche blokzincirine sorunsuz aktarılmasını kolaylaştırmak üzere tasarlanmıştır.

@@ -1,4 +1,3 @@
-<!-- protected-term: Pedersen -->
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Orchard.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Редагувати сторінку"/>
 </a>
