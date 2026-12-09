@@ -1,148 +1,172 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/NU6.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Atria axa"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # NU6
 
-> NU6 de dzi le Zcash mainnet dzi le gaɖoɖowo ƒuƒoƒe 2,726,400 (November 23, 2024 UTC).
+NU6 va ɖe mɔ̃a dzi le Zcash mainnet dzi le gaɖoɖowo ƒuƒoƒe 2,726,400 dzi (November 23, 2024 UTC).
 
-Nu si nànyae: Ale si Zcash yina edzi doa ga na eya ŋutɔ ƒe ŋgɔyiyi le fetu ƒe afãmama megbe, nusita wòɖo gaƒeɖeɖe ɖi si wòmenya ale si wòazãe haɖe o, kple ale si wòwɔ ZEC ƒe xexlẽdidime katã zu nu si woate ŋu anya tututu.
+> **Ŋutinya ƒe dzesi.** Axawo ɖe ŋu NU6 abe ale si wò va ɖo te le November 23, 2024 ene. Mɔ̃ ƒe sewo trɔtrɔ siwo va eme le megbe la ate ŋu atrɔ se siawo. Le teƒe si le fifia la, kpɔ [Mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades).
 
-NU6 nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades), si [ZIP 253](https://zips.z.cash/zip-0253) wɔ, eye wòdzra edzi le mainnet dzi le November 2024 me le gaɖoɖowo ƒuƒoƒe 2,726,400. Enye ga ƒe kple [ŋgɔyiyi ƒe gadodo](../start-here/development-fund) ƒe mɔ̃ ƒe sewo trɔtrɔ: Ewɔe be gaƒeɖeɖe si yina le gaɖoɖowo ƒuƒoƒe ƒe fetu me yi ŋgɔyiyi me nanɔ anyi le November 2024 ƒe fetu ƒe afãmama megbe, wòɖo gaƒeɖeɖe le protocol me na emegbe ƒe nɔnɔ si hatsotso la aɖo ŋu, eye wòsẽ ale si woexlẽ ZEC yeye ɖe eme. NU6 kpɔ dzidzɔ le Electric Coin Company kple Zcash Foundation siaa gbɔ.
+NU6 nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades), si [ZIP 253](https://zips.z.cash/zip-0253) ɖo ɖe mɔ̃a dzi, eye wò va ɖo te le mainnet dzi le November 2024 le gaɖoɖowo ƒuƒoƒe 2,726,400 dzi. E nye ga dzi sewo kple [mɔ̃ ƒe ɖoɖoŋlɔ ƒe ga si](../start-here/development-fund) trɔtrɔ: eƒe mɔ̃ va wɔ be gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe afãmama si va le November 2024 megbe la, gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa aɖe nayi mɔ̃ ƒe ɖoɖoŋlɔ ŋu; eɖo ga si wòanye ɖoɖonu me la ɖe teƒe, eye xexemea ate ŋu aɖo eƒe ŋusẽnuwo ɖo le etsɔ; eye wò keke ale si wòle be woabu ZEC yeyewo. NU6 ƒe ŋusẽɖoɖo va tso Electric Coin Company kple Zcash Foundation siaa gbɔ.
 
-Nusita esia le vevie. Woɖo ɖe Zcash ƒe [ŋgɔyiyi ƒe Gaƒuƒoƒo](../zcash-tech/canopy) nu be wòakpɔ nu le November 2024 ƒe fetu ƒe afãmama ŋu, si nye evelia le eƒe ŋutinya me. NU6 wɔe be gadodo ma yi edzi, gake teƒe be wòana ga sia katã na amesiwo woɖo ɖi la, wòɖo eƒe akpa ɖe protocol la me be hatsotso la nate ŋu aɖo ŋu emegbe be alekee woazãe. Ewɔe hã be xexlẽ ƒe vovototo si menɔ gbeɖe o nɔ o, ale be ZEC si anɔ anyi gbeɖeka katã ƒe lolome ate ŋu woanya tututu fifia.
+## Le ɖiɖim
 
-## Kpuie ko (TL;DR)
+| | |
+|---|---|
+| **Dɔ wɔ dzi** | Mainnet gaɖoɖowo ƒuƒoƒe 2,726,400, November 23, 2024 (UTC) |
+| **Ewɔe** | [ZIP 253](https://zips.z.cash/zip-0253) |
+| **Gbegbɔgblɔ ɖi ƒe mɔ dzesi** | c8e71055 |
+| **Mɔ̃ ɖoɖo ƒe ga ƒe kpekpeɖeŋu** | Gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe 20%, ma 8% na Zcash Community Grants kple 12% na Deferred Dev Fund Lockbox ([ZIP 1015](https://zips.z.cash/zip-1015), [ZIP 2001](https://zips.z.cash/zip-2001)) |
+| **Ga ƒe dzesiŋlɔ** | Coinbase ate ŋu adze pɛpɛpɛ, ale be ZEC mate ŋu awu le ŋutifafã me ([ZIP 236](https://zips.z.cash/zip-0236)) |
+| **Eƒe ŋu kpɔɖeŋu** | Electric Coin Company kple Zcash Foundation |
+| **Ete ɖe eƒe teƒe** | NU6.1 ƒe nɔnɔme (ZIP 1016), le November 24, 2025 |
 
-- NU6 dze dɔwɔwɔ gɔme le mainnet (Zcash ƒe ɖoɖonu vevitɔ) dzi le gaɖoɖowo ƒuƒoƒe 2,726,400 (November 23, 2024 UTC), eye ZIP 253 ye ɖo eŋu.
-- Ena gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe 20% yi edzi nɔ yiyim na ŋgɔyiyi le November 2024 ƒe fetu ƒe afãmama megbe: 8% yi na Zcash Community Grants (ZCG), eye 12% yi Ŋgɔyiyi ƒe Gadzraɖoƒe si Wotsɔ Ɖo Hena Emegbe (Deferred Dev Fund Lockbox) yeye la me (ZIP 2001).
-- Gadzraɖoƒe sia nye gadzraɖoƒe si le protocol la ŋutɔ me, eye womeɖo ame si ate ŋu azã ga la o. NU6 gblẽ dziɖuɖu ƒe nyabiase sia ɖi ɖe ɖoɖo nu, eye NU6.1 (2025) ɖo eŋu emegbe.
-- Fifia ZIP 236 bia be coinbase gaɖoɖo (gaɖoɖo gbãtɔ si me nukulawo xɔa woƒe fetu le) ɖesiaɖe ƒe akɔntabubu nadze pɛpɛpɛ. Esia wɔe be nukulawo mate ŋu axɔ ga si sue wu esi dze na wo, eye woatsrɔ̃ ZEC to vodada me o. Ale woate ŋu anya ga si katã ado le etsɔme la pɛpɛpɛ.
-- Gaxɔxɔwo, ɣaɣla, kple gaɖoɖo ƒe sewo metrɔ o: NU6 nye trɔtrɔ si ku ɖe gadodo kple akɔntabubu ŋu.
+## Nu ka ta wò nye nu vevi
 
-## Kpɔɖeŋu si wokpɔna kple ŋku
+Zcash ƒe [Mɔ̃ ƒe ɖoɖoŋlɔ ƒe Ga](../zcash-tech/canopy) nɔ ɖoɖi be wòawu le fetu ƒe afãmama si va le November 2024 la dzi, si nye fetu ƒe afãmama evelia le eƒe ŋutinya me. NU6 ɖe ga sia ɖe edzi, gake le esime wòana ga blibo la na xɔseɖeƒe siwo woɖo ɖi la, eɖo ga ƒe akpa aɖe ɖe ɖoɖonu me, be xexemea ate ŋu aɖo nu si wòawɔ kple eya le etsɔ. Eɖe ga si ƒe ŋuɖoɖo meli o la hã ɖe asi, ale be woate ŋu abu pɛpɛpɛ ga blibo si anye ZEC le mɔ̃a me.
 
-Bu NU6 ŋu abe aƒeme aɖe si nɔ ga tɔxɛ aɖe xem na eƒe xɔtulawo, eye wònya be fexexe ƒe ŋkekea ava wu enu le ɣeyiɣi si woɖo me la ene. Le esi teƒe be NU6 nadzudzɔ fexexe la, emae ma ga la: akpa aɖe yi edzi yina na nutoa me ga ƒe kpekpeɖeŋu ƒe dɔwɔha la, eye akpa bubu yina ƒome ƒe gakɔ aɖe si ƒe ʋuʋudzesi womegaɖe gbeƒã kpɔ o la me. Gakɔ la dzra ga la ɖo vaseɖe esime aƒemetɔwo alɔ̃ ɖe se siwo nu woaʋu gakɔ la le dzi emegbe — ɖekawɔwɔ ma enye NU6.1.
+## Nɔnɔme ƒe ɖoɖo
+
+Bu NU6 abe aƒe aɖe ene, si le ga si wòɖo ɖi na eƒe dɔwɔlawo la nam, eye wònya be gaɖoɖo sia le ɖoɖi be wòawu. Le esime wòagbe fexexe la, NU6 ma ga si wòɖo ɖi la ɖe eve: akpa aɖe nɔa xexemea ƒe ga ƒe kpekpeɖeŋu ƒe komiti si gbɔ, eye akpa evelia nɔa aƒe ƒe dɔga aɖe me, si ƒe dɔwɔwɔ ƒe ɖoɖo aɖeke medze ŋgɔ o. Dɔga la le ga la ɖe te va se ɖe esime aƒe la nadze mɔ ɖe se siwo wòana wòna woaʋu eŋu la ŋu — se siae nye NU6.1.
+
 
 ## Nu si NU6 trɔ
 
-NU6 yi edzi nɔ ɖom gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe 20% na ŋgɔyiyi ƒe gadodo le November 2024 ƒe fetu ƒe afãmama megbe, se si woɖe fia le [ZIP 1015](https://zips.z.cash/zip-1015) me. Wòmama 20% ma me le mɔ eve.
+NU6 ɖe gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe 20% la ɖe mɔ̃ ƒe ɖoɖoŋlɔ ŋu le fetu ƒe afãmama si va le November 2024 megbe hã, si ƒe se woɖo ɖe [ZIP 1015](https://zips.z.cash/zip-1015) me. Ema ga ƒe 20% ma ɖe mɔ eve dzi.
 
-1. Gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe 8% yina na Zcash Community Grants (ZCG), si doa ga na dɔ si hatsotso la wɔ kple dɔ si woewɔ na hatsotso la.
-2. 12% yina ɖe gaƒeɖeɖe yeyee si le protocol me me, si woɖo ɖi na emegbe ƒe zãzã si hatsotso la aɖo ŋu.
+1. Gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe 8% nayi Zcash Community Grants (ZCG), si na dɔwɔwɔ si xexemea wɔna eye wòwɔna na xexemea.
+2. Gaɖoɖowo ƒuƒoƒe ƒe 12% nayi ɖoɖonu me ƒe dɔga yeye aɖe me, si ɖo ɖi na xexemea ƒe dɔwɔwɔ si wòɖo ɖi le etsɔ.
 
-Gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa si susɔ, kple gaɖoɖo ƒe adzɔwo, yina na nukulawo siwo le network la ŋu ɖaa. NU6 trɔ gadodo ƒe ƒliawo kple dev-fund ƒe se siwo nɔ anyi xoxo (ZIP 207 kple ZIP 214) hã be woawɔ ɖeka kple ɖoɖo yeye sia.
+Gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu si susɔ, kple gaɖoɖo ƒe adzɔwo, nayi nukulawo siwo le mɔ̃a ŋu dzɔm la gbɔ. NU6 trɔ ga ƒe mɔ siwo nɔ xoxo kple mɔ̃ ƒe ga ƒe sewo hã (ZIP 207 kple ZIP 214), be woanye ɖoɖo yeye sia nu.
 
 ![NU6 development-fund split: 20 percent of the block subsidy goes to development, with 8 percent to Zcash Community Grants and 12 percent into the Deferred Dev Fund Lockbox](/content-images/nu6-dev-fund-split-08bc73e317.webp)
 
-## Gaƒeɖeɖe si woɖo ɖe emegbe
+## Dɔga si woɖo ɖi
 
-12% ƒe akpa lae nye susu yeye le NU6 me. Teƒe be woaxe ga na ame aɖe ƒe gaɖoƒe ƒe dzesi, woɖo ga ma ɖe gaƒuƒoƒo si le protocol me tẽ, si woyɔ be Deferred Dev Fund Lockbox, eye woɖe fia le [ZIP 2001](https://zips.z.cash/zip-2001) me.
+Ga ƒe 12% ma nye nu yeye si le NU6 me. Le esime woana ga la na gaɖoƒe ƒe dzesi aɖe la, woɖoa ga sia ɖe ɖoɖonu me ƒe gaƒuƒoƒo aɖe me, si woyɔna be Deferred Dev Fund Lockbox, eye woɖo eŋu ɖe [ZIP 2001](https://zips.z.cash/zip-2001) me.
 
-1. Lockbox la nye gadodo ƒe ƒomevi yeye (DEFERRED_POOL), afi si gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe ga yina ɖe protocol la ŋutɔ me, menye ame alo habɔbɔ aɖe gbɔ o.
-2. Network la le exlẽm abe eya ŋutɔ ƒe ɖoɖonu ƒe ga ƒuƒoƒo ƒe nɔnɔ ene, abe ale si wòle ɣaɣla gaƒuƒoƒowo ƒe nɔnɔwo xlem ene.
-3. NU6 wɔ lockbox la le ta me, gake wòde biabia sesẽ la ɖe aƒe: Ame kae dziɖuɖu le ga mawo ŋu, eye alekee woaɖe woaɖa?
+1. Dɔga la nye ga ƒe mɔ yeye aɖe (DEFERRED_POOL), si me ga si tso gaɖoɖowo ƒuƒoƒe ƒe fetu me la doa ɖe ɖoɖonu la ŋutɔ me, menye amewo alo habɔbɔwo gbɔ o.
+2. Mɔ̃a le eŋu ŋku dim abe eyae nye ɖoɖonu ƒe gaƒuƒoƒo ƒe ga si le esime la ene, abe ale si wòle ga si le gaɣaɣlawo me la ŋu ŋku dim ene.
+3. NU6 ɖo dɔga la ɖe te le eƒe didi me, gake wòɖe nya vevi la ɖe megbe: Ame kae ɖu ga sia dzi, eye aleke woaɖe eƒe ga la ɖe go?
 
-Woɖo ŋu biabia ma emegbe to [NU6.1](../zcash-tech/nu6-1) me, si ɖo dziɖuɖu la ɖi: Ewɔ 8% ƒe gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe ƒli si yina na Zcash Community Grants yi edzi, eye wòɖo 12% ƒe ƒli ɖe gaƒuƒoƒo si coin-holderwo le dziɖuɖu le eme, si lockbox la na dze egɔme.
+[NU6.1](../zcash-tech/nu6-1) ɖo nya sia ŋu, eye wòɖo dziɖuɖu ƒe ɖoɖo: eɖe gaɖoɖowo ƒuƒoƒe ƒe 8% ƒe gaɖoɖo la ɖe Zcash Community Grants ŋu, eye wòɖo ga ƒe 12% ɖe ga si ame siwo le sika la si me ŋusẽ le la ƒe gaƒuƒoƒo me, si dɔga la ɖo ɖe te na.
 
-## Agbalẽwo ƒe sɔsɔ
+## Ga ƒe ŋuɖoɖo
 
-NU6 tu xexlẽ ƒe vovototo le ale si woewɔ ZEC yeye me hã, si woɖe fia le [ZIP 236](https://zips.z.cash/zip-0236) me. Coinbase gaɖoɖowo nye gaɖoɖo tɔxɛ siwo le xa gaɖoɖowo ƒuƒoƒe ɖe sia ɖe ƒe ZEC yeye kple adzɔwo.
+NU6 hã ɖe akɔntaɖa ƒe gɔ̃ɖe aɖe ɖa le ale si wòle be woawɔ ZEC yeye la me, si woɖe eme le [ZIP 236](https://zips.z.cash/zip-0236) me. Coinbase gaɖoɖowo nye gaɖoɖo tɔxɛ siwo na gaɖoɖowo ƒuƒoƒe ɖesiaɖe ƒe ZEC yeye kple adzɔwo.
 
-1. Do ŋgɔ na NU6, coinbase gaɖoɖo aɖe mebia be wòadzɔ ga geɖe wu esi wòle eƒe gome o ko. Nukula aɖe ate ŋu adzɔ ga sue wu fetu blibo la, eye esia ato mɔ gbegbe tso ZEC ma.
-2. Le NU6 megbe, coinbase gaɖoɖo aɖe ele be wòasɔ tututu: Ga si yina tsoe katã nanɔ sɔsɔ kple nukula ƒe fetu kple adzɔwo, menɔ geɖe o eye menɔ sue o.
-3. Esi nukulawo mate ŋu agaɖo ga sue wu ale si wòle be woaxɔ eye woato ZEC le vodada me o ta la, ZEC si anɔ anyi gbeɖeka katã ƒe lolome ate ŋu woanya tututu fifia.
+1. Le NU6 ŋgɔ la, coinbase transaction nye be mekpɔ ga si wòle be wòaxɔ la ƒe akpa aɖe wu o. Nukula ate ŋu axɔ gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu blibo ƒe akpa aɖe ko, si kɔ ga si la, eye wòkaka ZEC ma le adzame.
+2. Le NU6 megbe la, coinbase transaction ate ŋu aɖo ɖe te pɛpɛpɛ: eƒe output ƒe ga blibo ƒe nyawo ate ŋu ava sɔ nukula ƒe kpekpeɖeŋu kple adzɔwo, menye wu eye menye sue wu o.
+3. Esia ta la, nukulawo mate ŋu axɔ ga si bubu o eye wòakaka ZEC le vodada me o, ale be woate ŋu abu pɛpɛpɛ ZEC ƒe ga blibo si anye la.
 
 ![Coinbase balancing before and after NU6: before, coinbase could under-claim and burn ZEC so supply was not exactly predictable. After, coinbase must balance exactly so issuance is exactly predictable](/content-images/nu6-coinbase-balance-0fa2394799.webp)
 
-## Ale si gadodo trɔ
+## Ga ƒe mɔ ƒe ɖoɖo siwo trɔ
 
-NU6 nye ta aɖe le ŋutinya didi aɖe me, si gblɔ ale si Zcash doa ga na eya ŋutɔ.
+NU6 nye ŋutinya si wòxɔ akpa ɖeka le ale si Zcash le eya ŋutɔ ƒe ga xɔm la ŋu.
 
-1. Canopy (2020) wu founders reward gɔmedzedze la nu, eye wòwɔ [ŋgɔyiyi ƒe gaƒuƒoƒo](../start-here/development-fund).
-2. NU6 (November 2024) trɔ gadodo ma ɖe ɖoɖo yeye me le fetu ƒe afãmama evelia megbe, eye wòɖo Deferred Dev Fund Lockbox la ɖi, si ɖo ga ƒe akpa aɖe ɖi na emegbe ƒe ga ƒe kpekpeɖeŋu si hatsotso la aɖo ŋu.
-3. NU6.1 (2025) ɖo ŋu biabia si NU6 de ɖe aƒe la, ame siwo le dziɖuɖu le ga si woɖo ɖi la ŋu, to 8% ƒe gaɖoɖowo ƒuƒoƒe ƒe fetu ƒli si yina na Zcash Community Grants yi edzi kple 12% si wòɖo ɖe gaƒuƒoƒo si coin-holderwo le dziɖuɖu le eme, si lockbox la na dze egɔme.
+1. Canopy (2020) wòwu nudzɔla siwo dze egɔme ƒe fetu si wòna, eye wòɖo [mɔ̃ ƒe ɖoɖoŋlɔ ƒe ga](../start-here/development-fund).
+2. NU6 (November 2024) trɔ ga ƒe ɖoɖo sia le fetu ƒe afãmama evelia megbe, eye wòɖo Deferred Dev Fund Lockbox ɖe te, si ɖo ɖi ɖoɖonu me ƒe ga ƒe akpa aɖe na ga ƒe kpekpeɖeŋu si xexemea aɖo ɖi le etsɔ.
+3. NU6.1 (2025) ɖo nya si NU6 ɖe megbe la ŋu: ame kae ɖu ga si woɖo ɖi la dzi? Eɖe gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe 8% ɖe Zcash Community Grants ŋu, eye wòɖo ga ƒe 12% ɖe ga si ame siwo le sika la si me ŋusẽ le la ƒe gaƒuƒoƒo me, si dɔga la ɖo ɖe te na.
 
 ![How Zcash funding evolved: Canopy created the development fund, NU6 set up the lockbox, and NU6.1 set the rules for who controls it](/content-images/nu6-funding-timeline-2427db58c0.webp)
 
-## Vodada Siwo Bɔ
+## Nu siwo wogblɔna na taɖodzinu
 
-- **Susu be NU6 trɔ ga ŋuti ɖoɖo.** Ga ɖeɖe ƒe ɖoɖo kple fetu ƒe afãmama ƒe ɣeyiɣi metrɔ o. NU6 trɔ ame si xɔa kpekpeɖeŋuga la ƒe akpa aɖe, ke metrɔ ZEC yeye agbɔsɔsɔ si woɖena o.
-- **Lockbox la kple habɔbɔ aɖe ƒe gakotoku ƒe tsɔtsɔ ƒo ƒu.** Deferred Dev Fund Lockbox la nye ɖoɖonu ƒe gaƒuƒoƒo si gbegbɔgblɔ ɖi kpɔa egbɔ. Menye gaɖoƒe ƒe dzesi si ame aɖe ate ŋu azã ga tso o.
-- **Susu be NU6.1 kple NU6 nye mɔ̃ ƒe sewo trɔtrɔ ɖeka.** NU6 ɖo gadzraɖoƒe la ɖi. NU6.1 ɖo nya ta ame si akpɔ egbɔ — 8% na ZCG eye 12% na ga si ga tɔwo kpɔa egbɔ.
-- **Xɔse be se si bia be ga la nasɔ pɛpɛpɛ (ZIP 236) trɔa zãlawo ƒe gawo.** Eɖoa liƒo na coinbase gaɖoɖowo, siwo nye ga si woɖena le gaɖoɖowo ƒuƒoƒe ɖesiaɖe me. Meɖoa liƒo na ga si li xoxo alo gaɖoɖo bɔbɔewo o.
-- **Xexlẽ be 20% ƒe akpa si woɖe ɖi na ŋgɔyiyi nye nu yeye.** Ga 20% na ŋgɔyiyi li tso Canopy ke. NU6 yi edzi kpɔe le fetu ƒe afãmama megbe eye wòmae ɖe 8% ZCG / 12% lockbox.
+- **Susuaɖeɖe NU6 trɔ asi le ga ƒe mɔ̃ɖoɖo me.** Ga tsɔtsɔ ƒe ɖoɖo kple fetu ƒe afãmama ƒe ɣeyiɣi mele trɔtrɔ me o; NU6 trɔ ame siwo xɔa kpekpeɖeŋu ƒe akpa aɖe, ke menye ga yeye si woɖea ZEC o.
+- **Susu be lockbox enye foundation ƒe gakotoku.** Deferred Dev Fund Lockbox nye gaƒuƒoƒo si le ɖoɖonu me, eye gbegbɔgblɔ ɖi kplɔna, menye gaɖoƒe ƒe dzesi si ame aɖe ate ŋu axɔ ga tso me o.
+- **Susu be NU6.1 kple NU6 nye mɔ̃ ƒe sewo trɔtrɔ ɖeka.** NU6 wɔ reserve; NU6.1 ɖo ame siwo ɖua dzi le eŋu — 8% na ZCG eye 12% na ga ƒe asi-nutɔwo ƒe gaƒuƒoƒo.
+- **Susu be exact-balance rule (ZIP 236) trɔa dɔmeɖeɖe ƒe ga.** Eɖoa se na coinbase gaɖoɖowo — ga si woɖea le gaɖoɖowo ƒuƒoƒe sia ƒe megbe — menye ga si ame siwo le esi xoxo alo gaɖoɖowo bɔbɔe o.
+- **Susu be mɔ̃ ƒe dɔwɔwɔ ƒe akpa 20% nye nu yeye.** Mɔ̃ ƒe dɔwɔwɔ ƒe ga 20% li tso Canopy; NU6 yi edzi le fetu ƒe afãmama megbe eye wòmae 8% ZCG / 12% lockbox.
+
+## Teƒe si ga ƒe ɖoɖo le fifia
+
+NU6 ƒe maɖoɖo trɔ va yi [NU6.1](/zcash-tech/nu6-1) ƒe ɖoɖo ŋu ([ZIP 1016](https://zips.z.cash/zip-1016)): gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe 8% nayi Zcash Community Grants, eye 12% nayi ga si ame siwo le sika la si me ŋusẽ le la ƒe gaƒuƒoƒo, si dɔga la ɖo ɖe te na. Le NU6.1 axa nu la, se siawo anɔ te va se ɖe fetu ƒe afãmama etɔ̃lia le Zcash me.
+
+Wole ŋgɔdzedze ɖem le ɖoɖo sia ŋu. Le October 2026 me la, ZIP ƒe se yeye aɖe ɖe mɔ na be woatrɔ ga ƒe 8% Zcash Community Grants mɔ la ɖe Network Sustainability Mechanism (ZIP 237) ŋu. Le October 27, 2026 va se ɖe esime la, wonɔ nya sia ŋu dze agbagba, eye woɖe nya aɖeke ɖi o ([Unchained](https://unchainedcrypto.com/zcash-developers-split-over-where-grants-programs-8-block-share-should-go/)).
 
 ## Nyagɔmeɖeɖe
 
-| Nyagɔme | Gɔmesese le English bɔbɔe me |
+| Nyagɔme | Eŋuɖoɖo bɔbɔe |
 |---|---|
-| Block subsidy | ZEC yeye si wowɔ kple gaɖoɖowo ƒuƒoƒe sia ɖe si wonuku |
-| Coinbase transaction | Gaɖoɖo tɔxɛ si le xa gaɖoɖowo ƒuƒoƒe ƒe fetu kple adzɔwo |
-| Deferred Dev Fund Lockbox | Gaƒeɖeɖe si le protocol me, si le ɖe ga ƒe akpa aɖe ɖi na emegbe ƒe zãzã si hatsotso la aɖo ŋu |
-| Zcash Community Grants (ZCG) | Hame aɖe si doa ga na dɔ si Zcash ƒe hatsotso la wɔ kple dɔ si woewɔ na hatsotso la |
-| Consensus branch id | Dzesi si ɣaɣla dzesi ŋɔŋlɔwo zãna be woanya mɔ̃ ƒe sewo trɔtrɔ kae ƒe sewo gaɖoɖowo ƒuƒoƒe aɖe doalɔ̃ |
-| Network upgrade (NU) | Tɔtrɔ si network la katã wɔ ɖekae le Zcash ƒe gbegbɔgblɔ ɖi ƒe sewo me, si woedzrae dzi le gaɖoɖowo ƒuƒoƒe ƒe teƒe si woɖo ɖi me |
+| Gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu | ZEC yeye si wòva le gaɖoɖowo ƒuƒoƒe ɖesiaɖe si nukula |
+| Coinbase transaction | Transaction tɔxɛ si ɖea gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu kple adzɔwo |
+| Deferred Dev Fund Lockbox | Ga ƒe dɔga aɖe le ɖoɖonu me, si ɖo ga ƒe akpa aɖe na nu si xexemea aɖo ɖi le etsɔ |
+| Zcash Community Grants (ZCG) | Komiti aɖe si naa ga ƒe kpekpeɖeŋu na dɔwɔwɔ si xexemea wɔna, eye wòwɔna na Zcash xexeme |
+| Gbegbɔgblɔ ɖi ƒe mɔ̃ ƒe akpa ƒe dzesi | Dzesi siwo ɣaɣla dzesi ŋɔŋlɔwo zãna be woanya mɔ̃ ƒe se si gaɖoɖowo ƒuƒoƒe ƒe sewo dzi la |
+| Mɔ̃ ƒe sewo trɔtrɔ (NU) | Zcash ƒe gbegbɔgblɔ ɖi ƒe sewo trɔtrɔ si xɔsewo wɔ ɖekae, eye wòva ɖo te le gaɖoɖowo ƒuƒoƒe ƒe dziɖoɖo aɖe |
 
-## Biabia si woɖona zi geɖe
+## Nyabiase siwo wogbɔna
 
-Ðe NU6 trɔ nye ZEC alo nye ɣaɣla? Ao. NU6 le ŋgɔyiyi ƒe gadodo kple ale si woexlẽ ga ƒe dodo me ŋu, menye wòƒe gaɖoɖowo alo ɣaɣla ŋu o. Wòƒe ga kple ɣaɣla gaɖoɖowo metrɔ o.
+<FaqItem q="Ɖe NU6 atrɔ ZEC alo ɣaɣla si me?">
 
-Afikae gadodo la tso? Tso gaɖoɖowo ƒuƒoƒe ƒe fetu la me, si nye ZEC yeye si wowɔ ne wonuku gaɖoɖowo ƒuƒoƒowo. Woɖoa 20% ƒe akpa ɖe ŋgɔyiyi me le teƒe be woana wo katã na nukulawo.
+Ao. NU6 ku ɖe ale si woɖea ga na mɔ̃ ƒe ɖoɖoŋlɔ kple ale si woabu ga si wòva me la ŋu, menye wò gaɖoɖowo alo ɣaɣla si me la ŋu o. Wò ga la kple gaɖoɖo siwo ɣaɣla la meatrɔ o.
 
-Nukae lockbox la ƒe ta? Ele ga ƒe akpa aɖe ɖem ɖi le protocol la me be hatsotso la nate ŋu aɖo ŋu emegbe be ale si woazãe. NU6 ɖo gaƒeɖeɖe la ɖi, eye NU6.1 ɖo sewo ɖi na ame siwo le dziɖuɖu le eŋu.
+</FaqItem>
 
-Ðe sɔsɔ-tututu ƒe se la trɔ nye ga? Ao. Ele be gaɖoɖowo ƒuƒoƒe ƒe coinbase gaɖoɖo ɖe sia ɖe na ga tututu ale si wòle be wòana ko. Eku ɖe ga yeye ƒe xexlẽ ŋu, menye nɔnɔ siwo nɔ anyi xoxo ŋu o.
+<FaqItem q="Afi kae ga ƒe kpekpeɖeŋu la tso?">
 
-Nukae ɖe NU6 fia le mɔ̃ ƒe se me? NU6 nye nu si ZIP 253 wɔ, si ɖo eƒe mainnet ƒe didzra dzi le gaɖoɖowo ƒuƒoƒe 2,726,400 kple eƒe consensus branch id. Gbegbe tɔtrɔwo ŋutɔ tso ZIP 236, ZIP 1015, kple ZIP 2001 me, eye woetrɔ ZIP 207 kple ZIP 214 be woawɔ ɖeka kple eŋu.
+Etsɔna tso gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu me, si nye ZEC yeye si woɖena ne wole gaɖoɖowo ƒuƒoƒe nukuku. Woɖea eƒe kpekpeɖeŋu ƒe 20% na mɔ̃ ƒe ɖoɖoŋlɔ, le esime woana eya blibo la na nukulawo o.
 
-Alekee NU6 to vovo le NU6.1 ŋu? NU6 trɔ gadodo ɖe ɖoɖo yeye me, eye wòwɔ lockbox la. NU6.1 ɖo ame siwo le dziɖuɖu le lockbox ƒe gawo ŋu kple ale si woemama akpa si woɖo ɖi la ŋu.
+</FaqItem>
 
-## Do kpe ɖe wò gɔmesese ŋu
+<FaqItem q="Nu ka ta dɔga la le?">
 
-NU6 ɖo Deferred Dev Fund Lockbox la ɖi gake megblɔ ame si le dziɖuɖu le eŋu o. Nusitae mɔ̃ ƒe sewo trɔtrɔ aɖe awɔ gaƒeɖeɖe eye wòade eƒe dziɖuɖu ɖe emegbe?
+Eɖoa ga ƒe akpa aɖe ɖe ɖoɖonu me, ale be xexemea ate ŋu aɖo mɔ le etsɔ ale si wòle be woazãe la ŋu. NU6 ɖo ga ƒe dɔga la ɖe te, eye NU6.1 ɖo se siwo ɖo ame siwo ɖu eŋu la dzi.
 
-<details>
-<summary>Ðoɖo</summary>
+</FaqItem>
 
-Gaƒeɖeɖe la ƒe wɔwɔ na wòzu kplikpli be woaɖo ga ƒe akpa aɖe ɖi le protocol la me le teƒe be woaxe wo na ame siwo woɖo ɖi. Ame siwo le dziɖuɖu le ga mawo ŋu kple ale si woaɖe woaɖa nye dziɖuɖu ƒe biabia si sesẽ wu. NU6 de esia ɖe aƒe le ta me, eye NU6.1 ɖo ŋu: Gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe 8% yina na Zcash Community Grants yi edzi, eye 12% yina ɖe gaƒuƒoƒo si coin-holderwo le dziɖuɖu le eme, si lockbox la na dze egɔme.
-</details>
+<FaqItem q="Ɖe se si ɖoa ga ɖe te pɛpɛpɛ la atrɔ ga si wòle siwò?">
 
-### Nuɖoɖowo
+Ao. Eɖo se ko na gaɖoɖowo ƒuƒoƒe ɖesiaɖe ƒe coinbase transaction be wòana ga si wòle be wòana la pɛpɛpɛ. Eku ɖe ga yeye ƒe ŋuɖoɖo ŋu, menye ga si wòle xoxo ŋu o.
 
-[ZIP 253: NU6 Mɔ̃ ƒe sewo trɔtrɔ](https://zips.z.cash/zip-0253) ƒe didzra dzi
+</FaqItem>
 
-[ZIP 236: Gaɖoɖowo ƒuƒoƒowo ele be woasɔ tututu](https://zips.z.cash/zip-0236)
+<FaqItem q="Nu kae le NU6 gɔme le mɔ̃ me?">
 
-[ZIP 1015: Gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe mama na ŋgɔyiyi ƒe gadodo si menye tẽ o](https://zips.z.cash/zip-1015)
+NU6 ɖo ɖe mɔ̃a dzi to ZIP 253 dzi, si ɖo eƒe mainnet ƒe ɖoɖoɖe le gaɖoɖowo ƒuƒoƒe 2,726,400 dzi, eye wòɖo eƒe gbegbɔgblɔ ɖi ƒe mɔ̃ ƒe akpa ƒe dzesi hã. Gbegbɔgblɔ ɖi ƒe trɔtrɔwo ŋutɔ tso ZIP 236, ZIP 1015, kple ZIP 2001 me, eye woɖo ZIP 207 kple ZIP 214 hã ɖe wo nu.
 
-[ZIP 2001: Lockbox ƒe gadodo ƒliwo](https://zips.z.cash/zip-2001)
+</FaqItem>
 
-[Mɔ̃ ƒe sewo trɔtrɔ 6 (NU6)](https://z.cash/upgrade/nu6/)
+<FaqItem q="Aleke NU6 trɔ tso NU6.1 ŋu?">
 
-### Kpɔ hã
+NU6 trɔ ga ƒe ɖoɖo, eye wòɖo dɔga la ɖe te. NU6.1 ɖo ame siwo ɖu dɔga la ƒe ga dzi kple ale si woama ga si woɖo ɖi la.
 
-[Zcash Mɔ̃ ƒe sewo trɔtrɔwo](../start-here/network-upgrades)
+</FaqItem>
 
-[Ŋgɔyiyi ƒe Gaƒuƒoƒo](../start-here/development-fund)
+## Ɖo ŋku nu si nènya
 
-[Zcash Ga ƒe ɖoɖo](../start-here/zcash-monetary-policy)
+**NU6 ɖo Deferred Dev Fund Lockbox ɖe te, gake megblɔ ame siwo ɖu eŋu o. Nu ka ta mɔ̃ ƒe se yeye aɖe aɖo ga ƒe dɔga ɖe te, eye wòagblẽ eƒe dziɖuɖu ɖe etsɔ?**
 
-[NU6.1](../zcash-tech/nu6-1)
+Ga ƒe dɔga la ɖo ɖe te la, eɖo se be ga ƒe akpa aɖe anɔ ɖoɖonu me, le esime womeanae na xɔseɖeƒe siwo woɖo ɖi la o. Ame siwo ɖu ga sia dzi kple ale si woaɖe eƒe ga la ɖe go la ɖoɖo nye nya si sesẽ wu le dziɖuɖu me. NU6 de eŋu ɖe megbe le eƒe didi me, eye NU6.1 ɖo eŋu: gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe 8% nɔa Zcash Community Grants ŋu, eye 12% nayi ga si ame siwo le sika la si me ŋusẽ le la ƒe gaƒuƒoƒo me, si dɔga la ɖo ɖe te na.
 
-[NU6.2](../zcash-tech/nu6-2)
+## Nunɔamesiwo
 
-[Nukae nye ZEC eye Zcash](../start-here/what-is-zec-and-zcash)
+- [ZIP 253: NU6 Mɔ̃ ƒe sewo trɔtrɔ](https://zips.z.cash/zip-0253) ɖoɖo ɖe mɔ̃a dzi
+- [ZIP 236: Gaɖoɖowo ƒuƒoƒewo ate ŋu aɖo ɖe te pɛpɛpɛ](https://zips.z.cash/zip-0236)
+- [ZIP 1015: Gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe maɖoɖo na mɔ̃ ƒe ɖoɖoŋlɔ si menye gaɖoɖoɖe tẽ o](https://zips.z.cash/zip-1015)
+- [ZIP 2001: Lockbox ƒe ga ƒe mɔwo](https://zips.z.cash/zip-2001)
+- [Mɔ̃ ƒe sewo trɔtrɔ 6 (NU6)](https://z.cash/upgrade/nu6/)
+
+## Kpɔ nu siawo hã
+
+- [Zcash Mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades)
+- [Mɔ̃ ƒe ɖoɖoŋlɔ ƒe Ga](../start-here/development-fund)
+- [Zcash Ga ƒe sewo](../start-here/zcash-monetary-policy)
+- [NU6.1](../zcash-tech/nu6-1)
+- [NU6.2](../zcash-tech/nu6-2)
+- [Nu kae nye ZEC kple Zcash](../start-here/what-is-zec-and-zcash)
+
+## Axawo siwo sɔ kple esia
+
+| Axa | Nu ka ta wò sɔ kple esia |
+|---|---|
+| [Canopy](./Canopy.md) | ɖo mɔ̃ ƒe ɖoɖoŋlɔ ƒe ga si NU6 trɔ |
+| [NU6.1](./NU6_1.md) | ɖo ame siwo ɖu lockbox ƒe ga dzi |
+| [NU6.2](./NU6_2.md) | Orchard ƒe mɔ̃ ƒe sewo trɔtrɔ siwo dze agbagba ɖe gbeɖe ŋu le ŋutinya sia me |
+| [Mɔ̃ ƒe ɖoɖoŋlɔ ƒe Ga](../start-here/development-fund) | Ga ƒe ɖoɖo ƒe ŋutinya si le ga ƒe 20% la megbe |
 
 ---
 
-## Axa Siwo Do Ƒome Kplii
-
-| Axa | Nusita wòku ɖe eŋu |
-|---|---|
-| [Canopy](./Canopy.md) | eya wɔ dɔwɔwɔ ƒe gakpekpeɖeŋunu si NU6 gbugbɔ ɖo ɖoɖo yeye na |
-| [NU6.1](./NU6_1.md) | eya tso nya me le ame si akpɔ ga siwo le gadzraɖoƒe xaxeŋu (lockbox) dzi ŋu |
-| [NU6.2](./NU6_2.md) | Orchard ƒe mɔ̃ ƒe sewo trɔtrɔ si wowɔ kaba tsɔ ɖɔ nu ɖo le ƒuƒoƒo ma ke me |
-| [Dɔwɔwɔ ƒe Gakpekpeɖeŋunu (Development Fund)](../start-here/development-fund) | gakpekpeɖeŋu ƒe ŋutinya si le 20% ƒe akpa la megbe |
-
-Series: [Mɔ̃ ƒe sewo trɔtrɔwo ƒe index](../start-here/network-upgrades) · Do ŋgɔ: [NU5](../zcash-tech/nu5) · Emegbe: [NU6.1](../zcash-tech/nu6-1)
+Ɖoɖo ƒe ŋuɖoɖo: [Mɔ̃ ƒe sewo trɔtrɔ ƒe ŋkɔŋlɔ](../start-here/network-upgrades) · Si va do ŋgɔ: [NU5](../zcash-tech/nu5) · Si kplɔe ɖo: [NU6.1](../zcash-tech/nu6-1)
