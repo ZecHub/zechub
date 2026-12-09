@@ -214,7 +214,7 @@
 - Source Code: https://github.com/anoma/zillions
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Trezor | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: Multi Account | Payment Request | Pool Transfer | Shielded Memo
 - NU7: Compatible
