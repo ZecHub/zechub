@@ -26,7 +26,7 @@ Ce guide couvre le **plugin Zcash 2.0.0**, publié le **30 novembre 2026**, ains
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## Confidentialité et contrôle des fonds
+## Confidentialité et contrôle des fonds (Zcash payment)
 
 Un paiement Zcash (Zcash payment) entièrement protégé masque l’expéditeur, le destinataire et le montant transféré aux observateurs de la blockchain publique. La transaction existe toujours sur la blockchain, et des informations telles que ses frais restent publiques. Un paiement impliquant une adresse transparente expose des informations de ce côté transparent. Consultez [Anatomie d’une transaction Zcash](https://zodl.com/anatomy-of-zcash/).
 
