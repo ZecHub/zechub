@@ -138,6 +138,10 @@ Gakotoku kple dɔwɔwɔ ƒe ƒoƒoƒe si nana team ƒe memewo geɖe kpɔa ɣaɣl
 Desktop gakotoku si kpɔna ko, si woɖo na amewo kple habɔbɔwo si hiã be woakpɔ ɣaɣla gaewo dzi, gake womate ŋu aɖe wo o. Ekpe ɖe gaɖoɖo kple balance ƒe kpɔkpɔ, Orchard kple Sapling didienuwo, nya kpui [memo] ƒe kpɔkpɔ, fiat ƒe asixɔxɔ le blema, gaɖoɖo ƒe nyalɛɖiwo, gakotoku ƒe ɣaɣlaŋlɔŋlɔ [encryption], kple screen-sharing ƒe nuteƒe siwo tsɔ ɣaɣla de gbã.  
 [Yi nàkpɔ](https://github.com/auzum197/pendrake-watch)
 
+### Konclave
+Zcash ƒe collective gadzraɖoƒe [treasury] si woɖo ɖe FROST dzi. Gadzraƒe si miaƒe ƒome ʋu ɖe ɖeka — key la dzia le mia dome ma eye woƒoa eƒu kpɔ o. Fexexe ɖe sia ɖe hiã miaƒe quorum ƒe asidede agbalẽ tewo [signatures]. Eɣaɣla le gota, gake nuwo ƒe ʋuʋuɖi le eme. Local-first, telemetry mele o, ZEC si le mainnet dzi vavã, abɔbɔe-source.  
+[Yi nàkpɔ](https://www.konclave.xyz)
+
 ---
 
 ## Didiƒeawo, Data, Kple Network Ƒe Ɖoɖowo Ƒuƒopéwo
@@ -323,5 +327,3 @@ Zcash ƒe kpekpeɖeŋu ƒe habɔbɔ si tso eɖokui gbɔ, si le Switzerland, eye 
 ### Cypherpunk
 Company si tsɔ eɖokui ɖe ɣaɣla, ame ŋutɔ ƒe dziɖuɖu, kple cypherpunk ƒe nɔnɔwo ŋu. Ewɔa dɔwɔnuwo na amesiwo hiã be woakpɔ woƒe digital agbe ɖa.  
 [Yi nàkpɔ](https://cypherpunk.com/)
-
-*Terminology note: "Konclave"*

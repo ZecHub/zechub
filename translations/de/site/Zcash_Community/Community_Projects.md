@@ -138,6 +138,10 @@ Kollaborative Wallet- und Koordinationsplattform, mit der mehrere Teammitglieder
 Eine reine Beobachtungs-Desktop-Wallet für Einzelpersonen und Organisationen, die abgeschirmte Mittel überwachen müssen, ohne sie ausgeben zu können. Sie unterstützt die Überwachung von Transaktionen und Salden, Orchard- und Sapling-Notes, das Anzeigen von Memos, historische Fiat-Bewertung, Transaktionsbenachrichtigungen, Wallet-Verschlüsselung und datenschutzorientierte Funktionen für Bildschirmfreigaben.  
 [Besuchen](https://github.com/auzum197/pendrake-watch)
 
+### Konclave
+Gemeinsame Zcash-Treasury auf Basis von FROST. Der Tresor, den eure Gruppe gemeinsam eröffnet — der Schlüssel entsteht aufgeteilt unter euren Mitgliedern und wird nie zusammengesetzt. Jede Zahlung benötigt die Signaturen eures Quorums. Nach außen privat, nach innen transparent. Local-first, keine Telemetrie, echte ZEC im Mainnet, Open Source.  
+[Besuchen](https://www.konclave.xyz)
+
 ---
 
 ## Explorer, Daten und Netzwerk-Dashboards
@@ -323,5 +327,3 @@ Unabhängige, durch Spenden finanzierte Zcash-Unterstützungsorganisation mit Si
 ### Cypherpunk
 Unternehmen, das sich Datenschutz, Selbstsouveränität und Cypherpunk-Werten verschrieben hat. Entwickelt Tools für Menschen, die ihr digitales Leben schützen müssen.  
 [Besuchen](https://cypherpunk.com/)
-
-*Terminology note: "Konclave"*
