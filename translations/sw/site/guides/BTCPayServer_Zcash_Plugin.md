@@ -28,7 +28,7 @@ Mwongozo huu unahusu **programu-jalizi ya Zcash 2.0.0**, iliyotolewa **30 Novemb
 
 ## Faragha na udhibiti wa fedha (Zcash payment)
 
-Malipo ya Zcash yaliyo ya faragha kikamilifu huficha mtumaji, mpokeaji, na kiasi kilichohamishwa dhidi ya waangalizi wa blockchain ya umma. Muamala [transaction] bado upo kwenye blockchain, na taarifa kama ada yake hubaki za umma. Malipo yanayohusisha anwani ya uwazi [transparent] hufichua taarifa upande huo wa uwazi. Angalia [Muundo wa muamala wa Zcash](https://zodl.com/anatomy-of-zcash/).
+Malipo ya Zcash yaliyo ya faragha kikamilifu (Zcash payment) huficha mtumaji, mpokeaji, na kiasi kilichohamishwa dhidi ya waangalizi wa blockchain ya umma. Muamala [transaction] bado upo kwenye blockchain, na taarifa kama ada yake hubaki za umma. Malipo yanayohusisha anwani ya uwazi [transparent] hufichua taarifa upande huo wa uwazi. Angalia [Muundo wa muamala wa Zcash](https://zodl.com/anatomy-of-zcash/).
 
 Kuweka faragha hakufuti taarifa anazotoa mteja kwa duka. Mfanyabiashara bado anajua maelezo ya agizo na malipo; seva ya malipo na huduma zozote zinazoshughulikia trafiki yake ya wavuti pia zina mwonekano wao wenyewe. Linda kumbukumbu za wateja pamoja na data ya malipo.
 
