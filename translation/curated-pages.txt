@@ -96,6 +96,7 @@ Zcash_Community/Cypherpunk_Zero_NFT.md
 Zcash_Community/ZCAP.md
 Zcash_Community/ZFAV_Club/Guides/Github_With_IPFS.md
 Zcash_Community/ZFAV_Club/Guides/Website_On_IPFS.md
+Zcash_Community/Zcash_Builder_Activation_Kit.md
 Zcash_Community/Zcash_Ecosystem_Security.md
 Zcash_Community/Zcash_Engineering_Office_Hours.md
 Zcash_Community/Zcash_Global_Ambassadors.md
