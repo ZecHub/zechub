@@ -1,129 +1,63 @@
 # Zero to Zero Knowledge: Usoro Lelantus
 
-**Usoro:** Zero to Zero Knowledge
+**Usoro:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Taa, anyị na-eleba anya na **Lelantus**!
+Lelantus bụ usoro Nzuzo [privacy] e webatara na 2019. Ọ wuru n’elu Zerocoin, Firo (nke a na-akpọbu Zcoin) jikwa ya mee Azụmahia on-chain nke nzuzo. Firo ewepụla Lelantus V1.0 n’ọrụ ma họrọ Spark, nke nọchiri ya. Ibe a na-akọwa echiche dị n’azụ Lelantus, ihe mere Firo ji dochie ya, na otú ha abụọ si tụnyere Zcash.
 
-E wepụtara ya na 2019, usoro a gbadoro ụkwụ na Zerocoin. A na-eji ya na ego **Firo** (nke a na-akpọbu Zcoin) mee ka Azụmahia [transaction] on-chain [on-chain] bụrụ nke nzuzo. Ọ yitere Zcash n’ụfọdụ ụzọ, mana ọ dị nnọọ iche n’ọtụtụ akụkụ.
+## Ọnọdụ
 
-![Lelantus intro](/content-images/Fsk18DgXsAEc0Ob-a8cd9a85d1.webp)
+| Usoro | Ọnọdụ, dị ka Firo si kwuo |
+|---|---|
+| Lelantus V1.0 | Ewepụla ya n’ọrụ. Enweghịzi ike ime mint ọhụrụ. Oge e nyere iji weghachite mkpụrụ ego ndị mmadụ nwere tupu 18 January 2024 mechiri na block 1,223,500, ihe dị ka 20 December 2025. |
+| Spark | Ọ nọ na mainnet kemgbe 18 January 2024. Ọ bụ usoro Azụmahia nke nzuzo nke Firo na-eji taa. |
 
----
+Nkọwa na ụbọchị dị na ọkwa Firo: [Spark dị ugbu a](https://firo.org/2024/01/18/spark-is-live.html) na [Oge iweghachite Lelantus V1.0 na-emechi](https://firo.org/2025/11/28/lelantus-v1-closing.html).
 
-## Ntọala Usoro Zcash na Firo
+## Ebe o si malite
 
-- **Zcash** - Ọ gbadoro ụkwụ na usoro **Zerocash**  
-- **Firo (Zcoin)** - Ọ gbadoro ụkwụ na usoro **Zerocoin**
+Zcash na Firo malitere site n’ntọala dị iche iche. Zcash wuru n’elu usoro **Zerocash** na zk-SNARKs. Firo wuru n’elu **Zerocoin**, usoro Nzuzo ya agbanwewokwa n’usoro ndị a:
 
-![Zerocash vs Zerocoin comparison](/content-images/Fsk2Fk7WcAA81ty-92158edf6b.webp)
+1. **Zerocoin**: nhazi mbụ; e mechara mebie njirimara ya nke na-egosi na ọ ziri ezi.
+2. **Sigma**: wepụrụ trusted setup, ma kwe ka e mepụta naanị mkpụrụ ego nwere ọnụ ahịa ndị a kapịrị ọnụ.
+3. **Lelantus**: wepụrụ ọnụ ahịa ndị a kapịrị ọnụ.
+4. **Spark**: onye nọchiri Lelantus, nwere Adreesị nke ya na nhazi proof nwere akụkụ dị iche iche.
 
----
+## Nsogbu dị na Sigma
 
-## Mmepe nke Usoro Nzuzo [privacy] nke Firo
+Ndị ọrụ Sigma nwere ike ime mint naanị mkpụrụ ego nwere ọnụ ahịa ndị a kapịrị ọnụ. Nke a kewara anonymity set dịka ọnụ ahịa si dị, mee ka set nke ọ bụla dị nta. O meghere ụzọ maka nyocha oge dị n’etiti mint na iweghachi ya ma emechaa, nakwa nsogbu …tainted change…: ọnọdụ a na-ejikọta mgbanwe fọdụrụ na mmefu azụ na ihe ntinye e ji mee ya.
 
-Dị ka Zcash, Firo na-eji Adreesị akpa ego nke e chebere echebe [shielded addresses] eme ka Kwụọ ụgwọ na-enweghị aha kwe omume.
+## Otú Lelantus si kwalite Nzuzo
 
-**Usoro oge:**
-- **Zerocoin** - Agbajiela izi-ezi ya
-- **Sigma** - Usoro ọnụ ego edoziri
-- **Lelantus 1.0** - Enweghị proof nchekwa ziri ezi
+Lelantus na-eme ka ndị ọrụ nwee ike ime mint mkpụrụ ego nke ọnụ ahịa ha chọrọ n’ime otu set buru ibu, nke:
 
-![Protocol evolution](/content-images/Fsk2NdaWAAAKVgH-f84ae27c48.webp)
+- na-ewepụ anonymity set dị iche iche nke ọnụ ahịa ọ bụla,
+- na-ebelata mwakpo nyocha oge dị n’etiti mint na iweghachi,
+- na-ewepụ nsogbu mgbanwe fọdụrụ, n’ihi na iweghachi akụkụ ụfọdụ na-ahapụ ihe fọdụrụ ma zoo ọnụ ahịa ya.
 
----
+## Echiche ndị bụ isi
 
-## Njedebe nke Usoro Sigma
+- **Coin commitments.** Coin commitment bụ commitment e kpuchiri ihe nzuzo ugboro abụọ nke nọmba serial na ọnụ ahịa mkpụrụ ego. Ọ na-arụ ọrụ yiri nke note dị na Zcash. A na-ebipụta ya n’akwụkwọ ndekọ mgbe e mepụtara mkpụrụ ego ahụ.
+- **Basecoin ruo zerocoin.** Ndị ọrụ na-agbanwe n’etiti …basecoin… nke Oha na mkpụrụ ego nkeonwe. Dị ka ọ dị na Zcash, ịhọrọ Azụmahia Oha bụ nhọrọ doro anya.
+- **Proof otu n’ime ọtụtụ.** Ndị a na-eme ka onye na-emefu ego nwee ike igosi na otu commitment n’ime set buru ibu bụ nke ya, nwetakwa ọnụ ahịa ndị dị mkpa iji nyochaa nguzozi, n’ekpugheghị nke ọ bụ na n’enweghị trusted setup. A na-ahụ usoro yiri nke a n’ọrụ nyocha Monero (lee [CryptoNote](/zero-to-zero-knowledge/cryptonote)).
+- **Dandelion++.** Firo na-ezo Adreesị IP nke node na-agbasa Azụmahia. N’oge stem, Azụmahia ahụ na-aga n’aka otu onye ọgbọ a họọrọ n’amaghị ama; n’oge fluff, ọ na-agbanwe gaa n’usoro gossip nkịtị, nke na-eme ka o sie ike ịchọpụta ebe o si malite.
 
-Usoro Σ (Sigma) e ji na nsụgharị mbụ nke Zcoin/Firo nwere nnukwu njedebe: ndị ọrụ nwere ike ịmepụta naanị ọnụ ego edoziri.
+## Spark: onye nọchiri ya
 
-Nke a mepụtara obere òtù amaghị aha ma meghee ụzọ maka mwakpo oge n'etiti ọrụ ịmepụta na ịgbapụta (tinyere nsogbu “mgbanwe emerụrụ emerụ”).
+E mere Spark ka o zoo onye zitere, onye natara na ọnụ ahịa ahụ. Dị ka Firo si kwuo, ọ na-eji usoro proof zero-knowledge nwere akụkụ dị iche iche, nke nke ọ bụla na-ekpuchi otu njirimara kpọmkwem, kama iji otu sekit dị mgbagwoju anya; ọ chọghịkwa trusted setup. Spark nwere ụdị Adreesị nke ya, nke dị iche na Adreesị Firo nke Oha.
 
-![Sigma denominations](/content-images/Fsk2fxfWcAMUBDo-333a8f9df3.webp)
+N’August 2026, Firo kpughere adịghị ike metụtara mmefu Spark nwere ọtụtụ ihe ntinye ma bipụta ụzọ e si belata ihe ize ndụ ahụ. Gụọ [Firoakụkọ ya](https://firo.org/2026/08/13/spark-vulnerability-mitigated.html) maka nkọwa na ọnọdụ ihe ndị sochiri ya, ebe a ka na-edozi okwu ahụ mgbe e bipụtara akụkọ ahụ.
 
----
+## Otú o si tụnyere Zcash
 
-## Otu Lelantus Si Akwalite Nzuzo
+| | Firo (Lelantus, nke bụ Spark ugbu a) | pool ndị nke e chebere echebe nke Zcash |
+|---|---|---|
+| Ntọala | Usoro sitere na Zerocoin | Usoro sitere na Zerocash |
+| Usoro proof | Proof otu n’ime ọtụtụ na proof zero-knowledge ndị ọzọ; enweghị trusted setup | zk-SNARKs (Orchard na-eji Halo 2, na-enweghị trusted setup) |
+| Set a na-ezo n’ime ya | Set buru ibu nke mkpụrụ ego | Note ọ bụla dị na pool nke e chebere echebe |
+| Azụmahia Oha | Nhọrọ, a na-ahọrọ ya n’ụzọ doro anya | Nhọrọ, a na-ahọrọ ya n’ụzọ doro anya |
 
-**Lelantus** na-edozi nsogbu ọnụ ego edoziri site n’ikwe ka e si n’otu nnukwu otu mepụta mkpụrụ ego.
+## Gụkwuo
 
-Uru ndị bụ isi:
-- Ọ na-ewepụ òtù amaghị aha nke ọnụ ego edoziri
-- Ọ na-ebelata mwakpo oge n’etiti ịkụ ọkụ/ịgbapụta
-- Ọ na-ewepụ nsogbu mgbanwe emerụrụ emerụ
-
-**Njedebe**: A na-egbochi nha otu ugbu a na **65,000 mkpụrụ ego**.
-
-![Lelantus advantages](/content-images/Fsk2wK3X0AA6MEe-06f29b3621.webp)
-
----
-
-## Commitment Mkpụrụ Ego
-
-Otu **commitment mkpụrụ ego [coin commitment]** bụ commitment a kpochiri ugboro abụọ nke na-edobe nọmba usoro mkpụrụ ego na uru mkpụrụ ego.
-
-Ndị a na-arụ ọrụ yiri **note** dị na Zcash.
-
-A na-ebipụta ma debe commitment mkpụrụ ego na ledger mgbe e mepụtara mkpụrụ ego ahụ (site na Azụmahia Mint ma ọ bụ Spend).
-
-![Coin commitment diagram](/content-images/Fsk3AWNX0AIHya8-0ed01a73c1.webp)
-
----
-
-## Ụdị Basecoin < - > Zerocoin
-
-Lelantus na-eji ụdị **basecoin < - > zerocoin** oge gboo.
-
-**Njirimara dị mkpa**: Ịgbapụta akụkụ ụfọdụ kwe omume ugbu a ebe a na-ezo akụkụ fọdụrụ na ọnụ ego.
-
-Dị ka Zcash, onye ọrụ ga-ahọrọrịrị Azụmahia Oha [transparent transactions] n’ụzọ doro anya.
-
-![Lelantus flow](/content-images/Fsk3HrjXgAMgqmX-4d727febf5.webp)
-
----
-
-## Proof Otu-n’ime-Ọtụtụ
-
-Lelantus na-eji **Proof Otu-n’ime-Ọtụtụ [One-of-Many Proofs]** wepụta uru ntinye dị mkpa iji gosi nguzozi na-enweghị ikpughe ebe ntinye si bịa — na-enweghịkwa trusted setup.
-
-A na-ejikwa proof ndị a na **Triptych** (a kpọrọ aha ya na eri CryptoNote anyị).
-
-![One-of-Many Proofs](/content-images/Fsk3Z0nWIAAPD4k-b76f087018.webp)
-
----
-
-## Nzuzo Ọkwa Netwọk: Dandelion++
-
-node Firo na-eji otu Network Magic nke Magicbean nke Zcash.
-
-Dị ka Monero, Firo tinyere **Dandelion++** iji gbakwunye Nzuzo site n’izo Adreesị IP nke onye na-agbasa Azụmahia.
-
-**Usoro Dandelion++:**
-- **Oge Stem** - A na-ebufe Azụmahia gaa na otu node enweghị usoro kama ndị ọgbọ niile
-- **Oge Fluff** - A na-amalite ya n’enweghị usoro, mgbe ahụ ọ gbanwee gaa n’ụdị nkwusa nkịtị
-
-Nke a na-eme ka ịchọpụta ebe Azụmahia si bịa site na nyocha netwọk sie ike karịa.
-
-![Dandelion++ explanation](/content-images/Fsk4A8VWcAU84MR-538b054cab.webp)
-
----
-
-## Ọdịnihu: Lelantus-Spark
-
-**Lelantus-Spark** (e mere atụmatụ maka mgbe e mesịrị na 2023) na-ewebata ọkwa abụọ nke nhụta onye ọrụ họọrọ site n’iji **ZIP-32 style derivation** na Adreesị akpa ego dịgasị iche.
-
-Ọ ga-agbakwụnyekwa nkwado maka:
-- Multisig
-- Akụrụngwa Nzuzo Onye Ọrụ Kọwara
-
-Njirimara ndị a kwekọrọ na Shielded Assets nke Zcash.
-
-![Lelantus-Spark announcement](/content-images/Fsk4jXeXsAACQ3h-b53294b16e.webp)
-
----
-
-**Eri mbụ sitere n’aka ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1641902859800150017
-
----
-
-*E chikọtara ibe a site na eri mbụ nke Zero to Zero Knowledge maka wiki ZecHub.*
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): usoro ahụ dum
+- [Pool ndị nke e chebere echebe](/using-zcash/shielded-pools): otú pool Zcash si arụ ọrụ
+- [Teknụzụ Firo](https://firo.org/about/tech/): nkọwa nke Firo n’onwe ya gbasara usoro ya

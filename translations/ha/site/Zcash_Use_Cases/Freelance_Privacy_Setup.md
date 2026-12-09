@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> Kafa Sirri ga Masu Aikin Kai da Zcash
+# Saita Sirrin Kuɗi ga Masu Aikin Kai da Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Mafari - minti 6
-</span>
+<span>Mai farawa - minti 6</span>
 
-## A Taƙaice
+Karɓi kuɗi a cikin ZEC ba tare da bayyana kuɗin shigarku, jerin abokan cinikinku ko tarihin biyan kuɗinku ba. A kan sarkar tubalan bayyane ga jama'a, duk wanda ya san adireshin karɓar kuɗinku zai iya ganin waɗannan abubuwa ukun. Tare da biyan kuɗi masu kariya ta sirri, ku da wanda ya biya ku ne kaɗai za ku ga bayanan.
 
-- Karɓi biyan kuɗi ta amfani da adireshoshin masu kariya ta sirri (shielded)
-- Raba bayanan tantancewa ga kowane abokin ciniki (idan ya zama dole)
-- Yi amfani da sakonnin sirri (memos) don bibiyar bayanai a cikin gida
-- Ka kiyaye samun kuɗinka a sirrance
+Wannan jagorar an tsara ta ne don masu aikin kai, 'yan kwangila da ma'aikatan da ke aiki daga nesa, waɗanda ake biyan su da kuɗin intanet kuma suke son kiyaye sirrin kuɗinsu.
 
+## Dalilin da ya sa sirrin kuɗi yake da muhimmanci idan kuna aika da daftarin biyan kuɗi ta kuɗin intanet
 
-<br/>
+Adireshin karɓar kuɗi na jama'a yana aiki kamar kundin bayanai buɗaɗɗe. Abokin ciniki, mai gasa ko baƙo zai iya karanta nawa kuke samu, waɗanne abokan ciniki ne suke biyan ku da kuma sau nawa. Wannan yana raunana matsayin ku yayin tattauna farashi, kuma yana danganta rayuwar aikinku da tarihin wallet ɗinku.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Waɗannan umarnin na wa ne?
+Biyan kuɗi masu kariya ta sirri na Zcash payments suna ɓoye mai aikawa, mai karɓa da adadin kuɗi, don haka kowane abokin ciniki yana ganin biyan kuɗin da ya yi kawai.
 
-- Masu aikin kai da ƴan kwangila
-- Masu aiki daga nesa da ake biyan su a crypto
-- Kwararru masu kula da sirrin kuɗi
+## Abubuwan da kuke buƙata
 
-<br/>
+- Wallet da ke goyon bayan Zcash masu kariya ta sirri da sakonnin sirri. Duba kundin [wallet](/wallets).
+- Fahimta ta asali game da adireshoshin masu kariya ta sirri da na gama gari. [Jagorar adireshin karɓar kuɗi](/using-zcash/unified-addresses) ta yi bayani a kai.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Matsalar
+## Yadda ake karɓar kuɗi
 
-Masu aikin kai da ke amfani da crypto na jama'a suna fallasa:
-- Kuɗin shigarsu
-- Abokan cinikinsu
-- Tarihin harkokin kuɗinsu
+### Mataki na 1: Ƙirƙiri adireshin karɓar kuɗi mai kariya ta sirri
 
-Wannan na iya jawo:
-- Rasa ƙarfin yin ciniki
-- Barazana ga sirrinsu
-- Fitar da bayanansu ga jama'a ba tare da so ba
-  
+Ƙirƙiri adireshin gama gari wanda ya ƙunshi mai karɓa mai kariya ta sirri. Idan wallet ɗinku zai iya ƙirƙirar adireshoshin karɓar kuɗi da yawa daga asusu ɗaya, ku ƙirƙiri ɗaya ga kowane abokin ciniki.
 
-<br/>
+### Mataki na 2: Raba shi ta hanyar sirri
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Me ya sa Zcash?
+Ku aika adireshin karɓar kuɗin ga abokin cinikinku a cikin daftarin biyan kuɗi ko saƙon kai tsaye. Kada ku wallafa shi a shafin ayyukanku, shafukan sada zumunta ko tattaunawar jama'a, domin hakan zai danganta shi da sunanku.
 
-Zcash yana ba ku damar:
-- Karɓar biyan kuɗi cikin sirri
-- Ɓoye kuɗin shigarku
-- Kare dangantakarku da abokan ciniki
+### Mataki na 3: Amince da adadin kuɗin
 
-<br/>
+ZEC yana canza farashinsa, don haka ku amince da adadin kuɗin kafin aika daftarin biyan kuɗi. Ku amince da farashi a cikin kuɗin da kuka saba amfani da shi, ku bayyana adadin ZEC da ya yi daidai da shi a ranar daftarin biyan kuɗi, sannan ku faɗi farashin musayar kuɗin da kuka yi amfani da shi.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Abubuwan da kuke buƙata
+### Mataki na 4: Bibiyi biyan kuɗi ta amfani da sakonnin sirri
 
-- wallet na Zcash mai goyon bayan sakon sirri
-- Fahimta ta asali game da adireshoshin masu kariya ta sirri
+Ku roƙi abokin ciniki ya saka lambar daftarin biyan kuɗi a cikin sakon sirri. Ana ɓoye sakon sirri, don haka ku da abokin cinikin ne kaɗai za ku iya karanta shi. Mai aikawa zai iya zaɓar kada ya saka sakon sirri, don haka ku kuma daidaita biyan kuɗi ta adireshin abokin ciniki da adadin kuɗin.
 
+### Mataki na 5: Ware abokan ciniki
 
-<br/>
+Ku yi amfani da adireshin karɓar kuɗi daban ga kowane abokin ciniki. Idan akwai abokan cinikin da bai kamata a danganta su da juna ba, ku ba su wallet daban-daban. Hakan zai sa abokan cinikin ba su san da juna ba, kuma zai tsara bayananku.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Jagora mataki-mataki
+### Mataki na 6: Ajiye bayananku
 
-### Mataki na 1: Ƙirƙiri adireshin karɓar biyan kuɗi
+Biyan kuɗin da kuke karɓa yawanci kuɗin shiga ne, kuma kuna iya bin bashin haraji a ƙasarku. Ku adana ranar kowane biyan kuɗi, adadin ZEC da darajarsa a lokacin. Viewing key yana bai wa akawuntanku damar karanta bayanan biyan kuɗin da kuka karɓa kawai, kuma ba zai iya kashe kuɗin ku ba. Duba [Ajiye bayanai tare da ZEC masu kariya ta sirri](/zcash-use-cases/keeping-records-with-shielded-zec) don koyon yadda ake saita shi.
 
-Ƙirƙiri adireshin (z) mai kariya ta sirri.
+## Kurakuran da aka saba yi da ya kamata ku guje musu
 
-Idan kuna so:
-- Yi amfani da adireshoshi daban-daban ga abokan ciniki daban-daban
+- **Karɓar kuɗi zuwa adireshin karɓar kuɗi na bayyane ga jama'a.** Adadin kuɗi da tarihin biyan kuɗi za su zama na jama'a.
+- **Amfani da adireshin karɓar kuɗi guda ɗaya ga dukkan abokan ciniki.** Hakan yana danganta abokan cinikinku da juna kuma yana sa bambance biyan kuɗi ya yi wahala.
+- **Wallafa adireshin karɓar kuɗinku kusa da sunanku.** Duk wanda ya gani zai iya danganta ku da shi.
+- **Tsallake bayanin daftarin biyan kuɗi.** Idan babu shi, zai yi wuya a daidaita biyan kuɗi da aikin da kuka gabatar.
+- **Manta da bayananku.** Sirri ba yana nufin rashin bin diddigi ba; har yanzu kuna buƙatar cikakkun bayanan kuɗi.
 
-
-### Mataki na 2: Raba adireshi da abokin ciniki
-
-Aika adireshin z ɗinku kai tsaye ga abokin ciniki.
-
-Ku guji:
-- Wallafa shi a fili idan ba lallai ba ne
-
-### Mataki na 3: Yi amfani da sakonnin sirri don bibiyar bayanai
-
-Lokacin karɓar biyan kuɗi:
-- Ku nemi abokan ciniki su saka sakon sirri (misali, lambar daftarin kuɗi)
-
-Wannan yana taimaka muku:
-- Bibiyar biyan kuɗi ba tare da fallasa bayanai ga jama'a ba
-
-
-### Mataki na 4: Raba bayanan tantancewa
-
-Idan ya zama dole:
-- Yi amfani da wallet ko adireshi daban ga kowane abokin ciniki
-- Ku guji haɗa bayanan tantancewa da juna
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kurakuran da ya kamata a guje musu
-
-- Amfani da adireshoshin bayyane ga jama'a don biyan kuɗi  
-- Sake amfani da adireshi ɗaya ga duk abokan ciniki  
-- Haɗa wallet da bayanan tantancewa a fili  
-- Rashin bibiyar biyan kuɗi (wanda ke haifar da ruɗani)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Sakamako
-
-Kuna iya:
-- Karɓar biyan kuɗi cikin sirri
-- Kare bayanan kuɗin shigarku
-- Ci gaba da samun sassauci a aikinku
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Masu alaƙa
+## Abubuwan da suka danganci wannan
 
 - [Wallets](/wallets)
+- [Ajiye bayanai tare da ZEC masu kariya ta sirri](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [Wa zai iya ganin Zcash payment ɗinku](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Ci gaba
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Ci gaba
+**Mataki na 3 cikin 8**
 
-**Mataki na 3 cikin 6**
-
-Yanzu kun fahimci yadda ake karɓar kuɗin shiga cikin sirri.
-
-<br/>
+Yanzu kun san yadda ake karɓar kuɗin shiga cikin sirri.
 
 ## Mataki na gaba
 
-- [Karɓar Biyan Kuɗi a Matsayin Ɗan Kasuwa](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
+- [Karɓar Biyan Kuɗi a Matsayin ɗan Kasuwa](/zcash-use-cases/accept-payments-as-a-merchant)

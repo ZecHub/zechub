@@ -1,118 +1,107 @@
-# <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" alt="lock icon"/> Jiri Zcash banye
+# <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" alt="lock icon"/> Banye na Zcash
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Ọkwa etiti - nkeji 7</span>
+<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></spanỌkwa etiti - nkeji 7</span>
 
-## Na nkenke
+Banye site n’ịgosipụta na ị na-achịkwa Zcash Adreesị akpa ego [address], kama iji paswọọdụ. Ebe adreesị nke e chebere echebe [shielded] na-ezochi ego fọdụrụ na akụkọ ihe mere eme, igosi na ị na-achịkwa ya anaghị ekpughe ego gị. E nwere ụzọ abụọ a na-eji ugbu a: ịbinye aka n’ihe ịma aka, ma ọ bụ izipu Kwụọ ụhwo [payment] nke e chebere echebe nwere koodu n’ime memo. Usoro a ka dị ọhụrụ, enweghịkwa ọkọlọtọ akwadoro, mmejuputa dị iche iche anaghịkwa arụkọ ọrụ ọnụ.
 
-- Banye site n'igosi na ị na-achịkwa Adreesị akpa ego [address] nke Zcash, kama iji okwuntughe
-- A na-eji atụmatụ abụọ: **ịbanye signature n'ihe ịma aka**, ma ọ bụ **iziga Kwụọ ụhwọ [payment] nke e chebere echebe [shielded] nwere koodu n'ime memo**
-- N'ihi na Adreesị akpa ego nke e chebere echebe na-ezo ego fọdụrụ na akụkọ Azụmahia [transaction], igosi na ị na-achịkwa ya anaghị ekpughe ego gị
-- Usoro a ka dị n'oge mbụ. Enweghị ọkọlọtọ akwadoro nke ọma, mmejuputa ya anaghị arụkọ ọrụ ọnụ
-
-<br/>
-
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ònye ka nke a bụ maka?
-
-- Ndị onye mmepụta [developer] chọrọ nbanye na-enweghị okwuntughe n'enweghị ịnakọta data onwe onye
-- Ndị ọrụ na-achọghị inye saịtị ọ bụla Adreesị ozi-e ha
-- Onye ọ bụla chọrọ ịbanye n'enweghị ijikọ akụkọ ego ya na akaụntụ
-
-<br/>
+Ntuziaka a bụ maka ndị mmepe [developers] chọrọ nbanye na-enweghị paswọọdụ n’enweghị ịnakọta data nkeonwe, nakwa maka ndị ọrụ na-achọghị inye saịtị ọ bụla adreesị email.
 
 ## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Nsogbu ahụ
 
-Ọtụtụ nhọrọ nbanye na-ekpughe ihe:
+Ọtụtụ ụzọ nbanye na-ekpughe ihe ụfọdụ:
 
-- **Okwuntughe na ozi-e** na-emepụta akaụntụ ejikọtara na njirimara gị, ha abụọ na-adịkwa n'ogbe data emebiela
-- **Nbanye site na mgbasa ozi mmekọrịta** na-agwa onye na-enye njirimara ebe ọ bụla ị na-abanye na mgbe ị na-abanye
-- **Nbanye e-akpa ego [wallet] na chain Oha [transparent]** ka njọ karịa ka ọ dị. Ijikọ e-akpa ego nwere ike inye saịtị ahụ ego gị niile fọdụrụ na akụkọ Azụmahia, ruo mgbe ebighị ebi
+- **Paswọọdụ na email** na-emepụta akaụntụ ejikọtara na njirimara gị, ha abụọ na-abanyekwa na ndepụta data e zuru
+- **Nbanye site na akaụntụ mgbasa ozi** na-agwa onye na-enye ọrụ njirimara ebe niile ị na-abanye na mgbe ị na-abanye
+- **Nbanye site na e-akpa ego na chain Oha [transparent chains]** dị njọ karịa ka ọ dị. Ijikọ e-akpa ego nwere ike inyefe saịtị ahụ ego gị niile na akụkọ ihe mere eme azụmahịa gị, ruo mgbe ebighị ebi
 
-Ọtụtụ mgbe, ị na-ahọrọ n'etiti ịdị mfe na ikpughe ozi.
+Ọtụtụ mgbe, ị na-ahọrọ n’etiti ịdị mfe na ikpughe ozi.
 
 <br/>
 
 ## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="spark icon"/> Gịnị mere Zcash?
 
-Zcash na-ekewa *igosi nchịkwa* na *ikpughe ego*:
+Zcash na-ekewapụ *igosipụta na ị na-achịkwa ihe* na *ikpughe ego gị*:
 
-- **Adreesị akpa ego nke e chebere echebe** na-edobe ego fọdụrụ na akụkọ Azụmahia na nzuzo [privacy], ya mere igosi na ị nwere otu anaghị ekwu ihe ọ bụla gbasara ihe ị nwere
-- **memo ndị ezoro ezo** nwere ike iburu koodu nbanye otu-oge na nzuzo n'ime Azụmahia
-- **viewing key** na-enye Mpughe ahọpụtara [selective disclosure], ya mere enwere ike inye ngwa ohere ịgụ naanị ihe ọ chọrọ, ọ nweghịkwa ihe ọzọ
+- **Adreesị nke e chebere echebe** na-echekwa ego fọdụrụ na akụkọ ihe mere eme azụmahịa ka ha bụrụ ihe nzuzo, ya mere igosi na ị nwere otu adreesị adịghị ekpughe ihe ị nwere
+- **Memo ndị e zoro ezo** nwere ike iburu koodu nbanye otu oge na nzuzo n’ime Azụmahia [transaction]
+- **Viewing keys** na-enye ohere Mpughe ahọpụtara [selective disclosure], ka e wee nye ngwa ohere ịgụ naanị ihe ọ chọrọ, ọ bụghị ihe ọzọ
 
 <br/>
 
 ## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Otu O Si Arụ Ọrụ
 
-Ụzọ abụọ apụtala. Ha abụọ na-ejedebe n'ịnye ngwa ahụ njirimara kwụsiri ike maka gị na enweghị okwuntughe.
+E nweela ụzọ abụọ. Ha abụọ na-emecha mee ka ngwa nwee njirimara na-adịgide adịgide maka gị, na-enweghị paswọọdụ.
 
-### Ụzọ 1: Banye signature n'ihe ịma aka
+### Ụzọ 1: Binye aka n’ihe ịma aka
 
-1. Ngwa ahụ na-emepụta ihe ịma aka enweghị usoro, nke a ga-eji naanị otu ugboro
-2. E-akpa ego gị na-eji igodo dị n'azụ Adreesị akpa ego gị abanye signature n'ihe ịma aka ahụ
-3. Ngwa ahụ na-enyocha signature ahụ ma banye gị
+1. Ngwa ahụ na-ewepụta ihe ịma aka na-enweghị usoro, nke a ga-eji naanị otu ugboro
+2. E-akpa ego gị na-eji igodo dị n’azụ adreesị gị binye aka n’ihe ịma aka ahụ
+3. Ngwa ahụ na-enyocha signature ahụ wee mee ka ị banye
 
-Ọ dịghị ihe a na-agbasa, ya mere enweghị ugwo [fee] ma ọ bụ ichere block. Nkọwapụta dị mkpa bụ [ZIP 304, Sapling Address Signatures](https://zips.z.cash/zip-0304), nke ka bụ draft, ya mere nkwado e-akpa ego maka ịbanye signature ozi dịgasị iche.
+Ọ dịghị ihe a na-agbasa na netwọk, ya mere enweghị ugwo [fee] ma ọ bụ ichere block. Nkọwapụta kwekọrọ na ya bụ [ZIP 304, Sapling Signatures Adreesị](https://zips.z.cash/zip-0304), nke ka bụ atụmatụ na-echere, ya mere nkwado e-akpa ego maka ibinye aka n’ozi dịgasị iche.
 
-### Ụzọ 2: Jiri Kwụọ ụhwọ nke e chebere echebe gosi ya
+### Ụzọ 2: Jiri Kwụọ ụhwo nke e chebere echebe gosi ya
 
-1. Ngwa ahụ na-emepụta koodu otu-oge ma gosi arịrịọ Kwụọ ụhwọ
-2. Ị na-eziga obere Azụmahia nke e chebere echebe nwere koodu ahụ n'ime memo
-3. Ngwa ahụ na-ele memo ahụ anya, kwekọọ koodu ahụ, ma banye gị
+1. Ngwa ahụ na-ewepụta koodu otu oge ma gosipụta arịrịọ ịkwụ ụgwọ
+2. Ị na-eziga obere Azụmahia nke e chebere echebe, tinyere koodu ahụ n’ime memo
+3. Ngwa ahụ na-enyocha memo, chọta koodu ahụ, ma mee ka ị banye
 
-Nke a na-arụ ọrụ na e-akpa ego ndị na-akwado memo ugbu a, nke bụ ọtụtụ n'ime ha. Ihe a ga-atụnyere ya bụ na ọ na-efu ugwo netwọkụ, ị ga-echerekwa nkwenye.
+Nke a na-arụ ọrụ na e-akpa ego ndị na-akwado memo ugbua, nke bụ ọtụtụ n’ime ha. Ihe a na-atụfu bụ na ọ na-efu ugwo netwọk, ị ga-echerekwa nkwenye.
 
-### Idebe Adreesị akpa ego na nzuzo
+### Ichekwa adreesị ahụ ka ọ bụrụ ihe nzuzo
 
-Ngwa adịghị mkpa ịchekwa Adreesị akpa ego gị iji mata gị. Ụfọdụ mmejuputa na-ejikọta ya na hash na uru kpọmkwem maka ngwa, nke mere saịtị ọ bụla ji ahụ njirimara dị iche ma kwụsiri ike maka otu onye ọrụ ahụ. Nke a na-egbochi saịtị iji tụnyere ihe ha maara iji jikọọ akaụntụ gị.
+Ngwa agaghị echekwa adreesị gị ka o wee mata gị. Ụfọdụ mmejuputa na-ejikọta ya na uru pụrụ iche maka ngwa, wee mepụta hash, ka saịtị ọ bụla wee hụ njirimara dị iche ma kwụsie ike maka otu onye ọrụ ahụ. Nke a na-egbochi saịtị ịtụnyere ozi iji jikọta akaụntụ gị.
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ihe A Ga-atụnyere
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ihe A Ga-atụle
 
-Ọ bara uru ịghọta tupu ị wuo ihe n'elu ya ma ọ bụ dabere na ya.
+Ọ dị mma ịghọta ihe ndị a tupu i jiri ya wuo ihe ma ọ bụ dabere na ya.
 
-| | Ihe ịma aka e tinyere signature | Kwụọ ụhwọ nke e chebere echebe |
+| | Ihe ịma aka e binyere aka na ya | Kwụọ ụhwo nke e chebere echebe |
 |---|---|---|
-| Ọnụ ahịa | N'efu | Ugwo netwọkụ maka nbanye ọ bụla |
-| Ọsọ | Ozugbo | Na-echere nkwenye |
-| Nkwado e-akpa ego | Pere mpe, ZIP 304 bụ draft | Sara mbara, naanị memo ka ọ chọrọ |
-| Na-ahapụ ndekọ na chain | Ee e | Ee, Azụmahia dị |
+| Ego ọ na-efu | Ọ dịghị | Ugwo netwọk n’oge nbanye ọ bụla |
+| Ọsọ | Ozugbo | A na-eche nkwenye |
+| Nkwado e-akpa ego | Nwere oke, ZIP 304 bụ atụmatụ | Sara mbara, memo naanị ka ọ chọrọ |
+| Ọ na-ahapụ ndekọ chain | Mba | Ee, Azụmahia na-adị |
 
-Oke ndị ha na-ekekọrịta:
+Ihe ndị a na-emetụta ha niile:
 
-- **Enweghị mgbake akaụntụ na ndabara.** Ịtụfu igodo pụtara ịtụfu akaụntụ, ma e wezụga ma ngwa ahụ hazie ụzọ mgbake
-- **Iji Adreesị akpa ego ọzọ nwere ike ijikọ gị.** Iji otu Adreesị akpa ego gafee ọtụtụ saịtị na-emepụta nsogbu nsuso ọzọ, nke mere njirimara kpọmkwem maka ngwa ji dị mkpa
-- **Enweghị ọkọlọtọ akwadoro.** Ọrụ ọ bụla nwere atụmatụ nke ya, ya mere nbanye e wuru maka otu anaghị arụ ọrụ na nke ọzọ
-- **Ọ bụghị enweghị njirimara n'onwe ya.** Ọ na-ezoro ngwa ahụ ego gị, mana ngwa ahụ ka nwere ike ịmepụta profaịlụ nke ihe ị na-eme ozugbo ị batara
+- **Enweghị mgbake akaụntụ na ndabara.** Ọ bụrụ na igodo efuo, akaụntụ ahụ na-efukwa, ma e wezụga ma ngwa ahụ hazie ụzọ mgbake
+- **Iji otu adreesị ugboro ugboro nwere ike jikọta gị.** Iji otu adreesị ahụ n’ọtụtụ saịtị na-eme ka nsogbu nlekota ahụ malitekwa, nke mere njirimara pụrụ iche maka ngwa ji dị mkpa
+- **Enweghị ọkọlọtọ akwadoro.** Ọrụ ọ bụla nwere usoro nke ya, ya mere nbanye e wuru maka otu anaghị arụ ọrụ na nke ọzọ
+- **Ọ bụghị amaghị onye ị bụ n’onwe ya.** Ọ na-ezochi ego gị n’aka ngwa ahụ, ma ngwa ahụ ka nwere ike ịchọpụta ihe ndị ị na-eme ozugbo ị banyere
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Mmejọ A Na-ahụkarị A Ga-ezere
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Mmejọ Ndị A Ga-ezere
 
-- Ijigharị koodu ihe ịma aka. Koodu ọ bụla kwesịrị ịbụ nke eji naanị otu ugboro ma kubie ume ngwa ngwa, ma ọ bụghị ya, enwere ike iji nke e jidere mee ya ọzọ
-- Ịrịọ ndị ọrụ iziga ego bara uru iji banye. Kwụọ ụhwọ ahụ bụ proof, ya mere ego ya kwesịrị ịdị ntakịrị
-- Ịchekwa Adreesị akpa ego raw mgbe njirimara kpọmkwem maka ngwa ga-arụ otu ọrụ ahụ
-- Iche na ịbanye signature ozi na-arụ ọrụ ebe niile. Lelee e-akpa ego ndị ọrụ gị nwere n'ezie
-- Iwere memo dịka ihe nzuzo mgbe emechara. Ọ na-egosi na onye zitere ya mere ihe, ọ bụghị okwuntughe
+- Iji koodu ihe ịma aka ahụ eme ihe ọzọ. A ga-eji koodu ọ bụla naanị otu ugboro, ọ ga-agwụkwa ngwa ngwa, ma ọ bụghị ya, mmadụ nwere ike ijide ya ma jiri ya ọzọ
+- Ịrịọ ndị ọrụ ka ha zipụ nnukwu ego iji banye. Kwụọ ụhwo ahụ bụ proof, ya mere ego ahụ kwesịrị ịdị ntakịrị nke ukwuu
+- Ichekwa adreesị mbụ mgbe njirimara pụrụ iche maka ngwa ga-arụ otu ọrụ ahụ
+- Iche na ibinye aka n’ozi na-arụ ọrụ n’ebe niile. Lelee e-akpa ego ndị ndị ọrụ gị nwere n’ezie
+- Iwere memo dị ka ihe nzuzo mgbe emechara ya. Ọ na-egosi na onye zitere ya mere ihe ahụ; ọ bụghị paswọọdụ
 
 <br/>
 
 ## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Ọrụ Ndị Na-enyocha Nke A
 
-E wuru ndị a maka usoro **Zcash Login** nke [ZecHub Hackathon 3.0](https://zechub.wiki/hackathon). Ha bụ nnwale karịa ngwaahịa emechara, ha na-egosikwa otú e nwere ike isi wuo otu echiche ahụ n'ụzọ dị iche iche.
+E wuru ihe ndị a maka ngalaba nbanye nke **Zcash** na [ZecHub Hackathon 3.0](https://zechub.wiki/hackathon). Ha bụ nnwale, ọ bụghị ngwaahịa e mechara, ha na-egosikwa otú e nwere ike isi wuo otu echiche ahụ n’ụzọ dị iche iche.
 
-- **ZecAuth** - protocol njikọ e-akpa ego maka Zcash, n'ụdị ihe WalletConnect na-eme ebe ọzọ. Ngwa ahụ na-egosi koodu QR ma ọ bụ njikọ `zecauth://` nke nwere ihe ịma aka na ikike ọ na-arịọ, dịka ịbanye, arịrịọ Kwụọ ụhwọ, ma ọ bụ ohere viewing. Enweghị Azụmahia, enweghị ugwo, enweghị mmekorita na chain. Ọ na-ewepụta nkọwapụta protocol e dere ede n'akụkụ koodu ahụ
-- **ZShield** - na-atụgharị Adreesị akpa ego nke e chebere echebe ka ọ bụrụ W3C DID na njirimara OpenID Connect. Ihe nchọgharị na-emepụta keypair, sava ahụ na-enye nonce site na interface ụdị ZIP 304, e-akpa ego na-etinye ya signature, sava ahụ eweghachite JWT. N'ihi na nsonaazụ ahụ kwekọrọ na OIDC, ngwa ndị dị ugbu a nwere ike iji ya n'enweghị njikọta pụrụ iche
-- **ZecPass** - na-egosi nwe site na memo e tinyere signature, e wurukwa ya ka ngwa ahụ ghara ịmụta Adreesị akpa ego onye ọrụ ma ọlị. Ọ na-esite na hash e kpọmkwem maka ngwa nweta njirimara kwụsiri ike, na-edobe ihe ịma aka ka eji otu ugboro ma nwee oke oge, ma na-ewepụta bọtịnụ React a pụrụ itinye ozugbo yana ọbá akwụkwọ nyocha Node
-- **Portal** - nbanye site n'iziga Azụmahia nke e chebere echebe nwere koodu otu-oge n'ime memo, na-agba na mainnet. A na-ejikwa otu usoro ahụ meghee ọdịnaya akwụ ụgwọ na iziga ma ọ bụ ịnata ego site na njikọ
-- **ZcashMe** - na-eji Kwụọ ụhwọ nke e chebere echebe dịka proof njirimara, ma lekwasị anya na oghere dị n'etiti desktop na mobile ka ịbanye na laptop ghara ịchọ browser extension
-- **ZBooks** - ngwá ọrụ [tools] ịza ajụjụ ego na ịkwụ ụgwọ nke na-ewere nbanye na Zcash dịka ihe enyemaka auth a pụrụ iji ọzọ karịa ngwaahịa n'onwe ya, ma na-agụ data Ebe nchekwa ego [treasury] site na Unified Full Viewing Key
+- **ZecAuth** - usoro njikọ e-akpa ego maka Zcash, yiri ihe WalletConnect na-eme n’ebe ndị ọzọ. Ngwa ahụ na-egosi koodu QR ma ọ bụ njikọ `zecauth://` nke nwere ihe ịma aka tinyere ikike ọ na-arịọ, dịka nbanye, arịrịọ ịkwụ ụgwọ, ma ọ bụ ohere ikiri. Enweghị Azụmahia, ugwo, ma ọ bụ mmekọrịta na chain. A na-ezipụkwa nkọwapụta usoro e dere ede yana koodu ahụ
+- **ZShield** - na-atụgharị adreesị nke e chebere echebe ka ọ bụrụ W3C DID na njirimara OpenID Connect. Ihe nchọgharị ahụ na-emepụta igodo abụọ, sava ahụ na-ewepụta nonce site na ihu ọrụ yiri ZIP 304, e-akpa ego na-abinye ya aka, sava ahụ eweghachikwa JWT. Ebe nsonaazụ ya dakọtara na OIDC, ngwa ndị dị adị nwere ike iji ya n’enweghị njikọ pụrụ iche
+- **ZecPass** - na-egosi onye nwe ya site na memo e binyere aka na ya, e wee wuo ya ka ngwa ahụ ghara ịmụta adreesị onye ọrụ ma ọlị. Ọ na-ewepụta hash nwere oke na ngwa iji mee ka ọ bụrụ njirimara na-adịgide adịgide, na-eme ka ihe ịma aka jiri naanị otu ugboro ma nwee oge ngafe, ma na-enye bọtịnụ React dị njikere iji yana ọba akwụkwọ Node maka nkwenye
+- **Portal** - nbanye site n’izipu Azụmahia nke e chebere echebe nwere koodu otu oge n’ime memo, nke na-arụ na mainnet. A na-ejikwa otu usoro ahụ emeghe ọdịnaya a kwụrụ ụgwọ, nakwa izipu ma ọ bụ ịnata ego site na njikọ
+- **ZcashMe** - na-eji Kwụọ ụhwo nke e chebere echebe dịka proof nke njirimara, ma na-elekwasị anya n’ịrụ ọrụ n’etiti kọmputa na ekwentị, ka nbanye na laptọọpụ ghara ịchọ ihe mgbakwunye ihe nchọgharị
+- **ZBooks** - ngwá ọrụ ndekọ ego na ịkwụ ụgwọ, nke na-ewere nbanye na Zcash dịka ihe eji eme nkwenye a pụrụ iji ọzọ, ọ bụghịkwa ngwaahịa n’onwe ya, ma na-agụ data Ebe nchekwa ego site na Unified Full Viewing Key
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Peeji metụtara
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Ibe ndị metụtara ya
 
-- [Memo](/using-zcash/memos) - otu memo ezoro ezo si arụ ọrụ, na otu koodu nbanye si aga n'ime otu
-- [Viewing Keys](/zcash-tech/viewing-keys) - inye ohere ịgụ naanị n'enweghị inyefe ikike imefu
-- [Idebe Ndekọ Site na ZEC Nke E Chebere Echebe](/zcash-use-cases/keeping-records-with-shielded-zec) - otu echiche Mpughe ahọpụtara ahụ, etinyere ya n'ọrụ ịza ajụjụ ego
-- [Zipu Ego N'enweghị Ijikọ Njirimara](/zcash-use-cases/send-money-without-linking-identity) - ihe mere ijigharị Adreesị akpa ego ji emebi Nzuzo
+- [Memo](/using-zcash/memos) - otu memo e zoro ezo si arụ ọrụ, na otu koodu nbanye si aga n’ime ya
+- [Viewing Keys](/zcash-tech/viewing-keys) - inye ohere ịgụ naanị, n’enyeghị ikike imefu ego
+- [Idobe Ndekọ na ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) nke e Chebere Echebe - otu echiche Mpughe ahọpụtara ahụ, nke e tinyere n’ọrụ ndekọ ego
+- [Zipu Ego n’Enweghị Ijikọta Njirimara](/zcash-use-cases/send-money-without-linking-identity) - ihe mere iji otu adreesị ugboro ugboro ji emebi Nzuzo
+
+<br/>
