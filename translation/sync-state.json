@@ -22332,7 +22332,7 @@
       "src_commit": "3b2c72f474a34b9b3673f80ed288d43e649f62c3",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ig-sync2",
       "edited": false
     },
     "Privacy_Tools/GrapheneOS.md": {
@@ -22380,7 +22380,7 @@
       "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+ig-sync2",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -22412,7 +22412,7 @@
       "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+ig-sync2",
       "edited": false
     },
     "Research/Dash_Zcash_Orchard_Integration.md": {
@@ -23172,7 +23172,7 @@
       "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ig-sync2",
       "edited": false
     },
     "Zcash_Organizations/ZKAV.md": {
@@ -23212,7 +23212,7 @@
       "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ig-sync2",
       "edited": false
     },
     "Zcash_Organizations/Zingo_Labs.md": {
@@ -23244,7 +23244,7 @@
       "src_commit": "96997b74365c698cf8321e819ae4fb113fa7a256",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+ig-sync2",
       "edited": false
     },
     "Zcash_Tech/Detecting_Shielded_Payments.md": {
@@ -23468,7 +23468,7 @@
       "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+ig-sync2",
       "edited": false
     },
     "Zcash_Tech/Sprout.md": {
@@ -24053,7 +24053,7 @@
       "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ig-sync2",
       "edited": false
     },
     "guides/ShapeShift_Zcash.md": {
