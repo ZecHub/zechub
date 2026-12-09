@@ -109,7 +109,7 @@
 - Source Code: https://github.com/cake-tech/cake_wallet
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial | Hardware | Ledger
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial | Hardware | Ledger | Trezor
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
 - NU7: Compatible
