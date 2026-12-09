@@ -323,3 +323,5 @@ Zcash ƒe kpekpeɖeŋu ƒe habɔbɔ si tso eɖokui gbɔ, si le Switzerland, eye 
 ### Cypherpunk
 Company si tsɔ eɖokui ɖe ɣaɣla, ame ŋutɔ ƒe dziɖuɖu, kple cypherpunk ƒe nɔnɔwo ŋu. Ewɔa dɔwɔnuwo na amesiwo hiã be woakpɔ woƒe digital agbe ɖa.  
 [Yi nàkpɔ](https://cypherpunk.com/)
+
+*Terminology note: "Konclave"*

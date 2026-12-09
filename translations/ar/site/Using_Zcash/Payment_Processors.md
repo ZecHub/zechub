@@ -2,231 +2,177 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# معالجو مدفوعات Zcash
+# Zcash Payment معالجات
 
-طرق قبول ZEC كتاجر، مع مقارنة جنبًا إلى جنب. تم التحقق من كل إدخال بالرجوع إلى موقع المزوّد نفسه وواجهة API الخاصة به بتاريخ **29 يوليو 2026**، باستثناء Zcash Payment Service، الذي أُضيف بتاريخ **1 نوفمبر 2026**.
+ثماني طرق لقبول ZEC بصفتك تاجرًا، مقارنةً جنبًا إلى جنب. جرى التحقق من كل منها بالرجوع إلى موقع المزوّد وواجهة API الخاصين به في **29 July 2026**. يتغير دعم عملات الخصوصية كثيرًا، لذا تأكد من موقع المزوّد قبل دمج الخدمة.
 
-يتغير دعم أصول الخصوصية كثيرًا، لذلك يحمل كل صف تاريخ التحقق الخاص به. إذا كنت تقرأ هذا بعد أشهر من الآن، فتحقق من موقع المزوّد قبل أن تدمجه.
+## أيها تختار
 
-<div class="processor-table">
+للحصول على أكبر قدر من الخصوصية والتحكم، استخدم **BTCPay Server** أو **CipherPay** تستضيفه بنفسك، أو **Zcash Payment Service** إذا كان بإمكانك إضافة بعض الشيفرات البرمجية إلى موقعك. الخيارات الثلاثة محمية ومفتوحة المصدر، ولا تحتفظ بأي أموال نيابةً عنك.
 
-| المعالج | الوصاية | ZEC المحمي | استضافة ذاتية | رسوم التاجر | المناطق / KYC | تم التحقق |
-|:--|:--|:--|:--|:--|:--|:--|
-| [CipherPay](https://www.cipherpay.app) | غير وصائي | نعم، Orchard عبر Unified Addresses | نعم، مفتوح المصدر | 1% لكل دفعة، ومجاني إذا استضفته ذاتيًا | لا KYC، والمناطق غير مذكورة | 2026-07-29 |
-| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | غير وصائي، مفتاح عرض فقط | نعم، محمي فقط (Sapling, Orchard, UA) | نعم، مفتوح المصدر | لا شيء، أنت تدفع فقط رسوم الشبكة | عالمي، بدون KYC | 2026-07-29 |
-| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | غير وصائي، مفتاح العرض الوارد فقط | نعم، محمي فقط (Sapling و Orchard) | نعم، استضافة ذاتية فقط، مفتوح المصدر | لا شيء، أنت تدفع فقط رسوم الشبكة | لا حساب، ولا KYC | 2026-11-01 |
-| [ZGo](https://zgo.cash/) | غير وصائي | نعم، Sapling و Orchard | لا، خدمة مستضافة | جلسة مدفوعة مسبقًا، والسعر غير منشور | لا يوجد KYC مذكور، والمناطق غير مذكورة | 2026-07-29 |
-| [Flexa](https://flexa.co/) | حفظ ذاتي من طرف العميل، والتاجر يتسلم بالعملة الورقية | العميل ينفق من المحمي، والجهة المستقبِلة غير موثقة | لا | 1% لكل دفعة | الولايات المتحدة و37 دولة من دول SEPA، وتوفر ZEC في الاتحاد الأوروبي غير مؤكد | 2026-07-29 |
-| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | غير وصائي افتراضيًا | لا، عنوان شفاف فقط | لا | 0.5%، أو 1% مع التحويل | عالميًا باستثناء الأماكن المحظورة، بدون KYC للبدء | 2026-07-29 |
-| [Plisio — المدفوعات معلّقة](https://plisio.net/) | وصائي، رغم التسويق | غير موثق | لا | 0.5% لواجهة API، و1.5% للعلامة البيضاء | لا KYC للاستلام | 2026-07-29 |
-| [Binance Pay](https://pay.binance.com/en) | وصائي، خارج السلسلة | لا، يتم رفض الإيداعات المحمية | لا | مجاني من محفظة إلى محفظة، و0.8% لعمليات الصرف | مقيّد جغرافيًا، وتم شطب ZEC في FR وES وIT وPL | 2026-07-29 |
+لقبول المدفوعات في متجر بدلًا من الإنترنت، استخدم **Flexa**.
 
-</div>
+إذا كنت تريد بوابة مستضافة تقبل المدفوعات الشفافة، فاستخدم **NOWPayments**. علّقت **Plisio** المدفوعات (راجع الإشعار المؤرخ في قسمها أدناه)، لذا لا تخترها الآن.
 
-### ما الذي تعنيه الأعمدة
+هناك تنبيه يجدر تكراره: تنشر معالجات الدفع التي تدعم العناوين الشفافة فقط كل مبلغ دفع وعنوان على سلسلة الكتل (blockchain). ومع أي معالج دفع مستضاف غير وصائي، تسلّمه مفتاح العرض (viewing key) الخاص بك، ما يتيح للشركة رؤية مدفوعاتك، رغم أنها لا تستطيع إنفاقها. الاستضافة الذاتية هي الطريقة الوحيدة لتجنب ذلك.
 
-**الوصاية** هي ما إذا كان المعالج يحتفظ بـ ZEC الخاص بك. غير وصائي يعني أنها تذهب إلى محفظة تتحكم أنت بها.
+**تحذير بشأن الخدمة ZGo، 29 July 2026.** أعادت الواجهة الخلفية لـ ZGo في api.zgo.cash استجابة HTTP 503 من جميع نقاط النهاية أثناء التحقق من هذه الصفحة. لم يُهجر المشروع، وكان مطوّره نشطًا في المجتمع هذا الشهر، لكن تأكد من أن الخدمة تعمل قبل الاعتماد عليها.
 
-**ZEC المحمي** هو ما إذا كان يمكن الدفع لك إلى المجمع المحمي. الشفاف فقط يعني أن المبلغ والعناوين يكونان علنيين على سلسلة الكتل.
+## قارن الخيارات
 
-**الاستضافة الذاتية** هي ما إذا كان يمكنك تشغيل البرنامج بنفسك، من دون شركة وسيطة.
+[[processors:W3sibmFtZSI6IkNpcGhlclBheSIsImhyZWYiOiJodHRwczovL3d3dy5jaXBoZXJwYXkuYXBwIiwiYW5jaG9yIjoiY2lwaGVycGF5Iiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsIl0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIE9yY2hhcmQgdmlhIFVuaWZpZWQgQWRkcmVzc2VzIl0sWyJTZWxmLWhvc3QiLCJZZXMsIG9wZW4gc291cmNlIl0sWyJNZXJjaGFudCBmZWUiLCIxJSBwZXIgcGF5bWVudCwgZnJlZSBpZiBzZWxmLWhvc3RlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQywgcmVnaW9ucyBub3Qgc3RhdGVkIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2NpcGhlcnBheS1tYXJrLnBuZyIsImluaXRpYWwiOiJDIn0seyJuYW1lIjoiQlRDUGF5IFNlcnZlciIsImhyZWYiOiJodHRwczovL2dpdGh1Yi5jb20vYnRjcGF5LXpjYXNoL2J0Y3BheXNlcnZlci16Y2FzaC1wbHVnaW4iLCJhbmNob3IiOiJidGNwYXktc2VydmVyIiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsLCB2aWV3IGtleSBvbmx5Il0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIHNoaWVsZGVkIG9ubHkgKFNhcGxpbmcsIE9yY2hhcmQsIFVBKSJdLFsiU2VsZi1ob3N0IiwiWWVzLCBvcGVuIHNvdXJjZSJdLFsiTWVyY2hhbnQgZmVlIiwiTm9uZSwgeW91IHBheSBuZXR3b3JrIGZlZXMgb25seSJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCwgbm8gS1lDIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2J0Y3BheS1tYXJrLnBuZyIsImluaXRpYWwiOiJCIn0seyJuYW1lIjoiWmNhc2ggUGF5bWVudCBTZXJ2aWNlIiwiaHJlZiI6Imh0dHBzOi8vZ2l0aHViLmNvbS9uZXJkY2FzaC96Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJhbmNob3IiOiJ6Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJzdGF0dXMiOiJzaGllbGRlZCIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgWkVDIiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwsIGluY29taW5nIHZpZXcga2V5IG9ubHkiXSxbIlNoaWVsZGVkIFpFQyIsIlllcywgc2hpZWxkZWQgb25seSAoU2FwbGluZyBhbmQgT3JjaGFyZCkiXSxbIlNlbGYtaG9zdCIsIlllcywgc2VsZi1ob3N0ZWQgb25seSwgb3BlbiBzb3VyY2UiXSxbIk1lcmNoYW50IGZlZSIsIk5vbmUsIHlvdSBwYXkgbmV0d29yayBmZWVzIG9ubHkiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBhY2NvdW50LCBubyBLWUMiXV0sInZlcmlmaWVkIjoiMjAyNi0xMS0wMSIsImxvZ28iOiIiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IlpHbyIsImhyZWYiOiJodHRwczovL3pnby5jYXNoLyIsImFuY2hvciI6InpnbyIsInN0YXR1cyI6InNoaWVsZGVkIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBTYXBsaW5nIGFuZCBPcmNoYXJkIl0sWyJTZWxmLWhvc3QiLCJObywgaG9zdGVkIHNlcnZpY2UiXSxbIk1lcmNoYW50IGZlZSIsIlByZXBhaWQgc2Vzc2lvbiwgcHJpY2Ugbm90IHB1Ymxpc2hlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyBzdGF0ZWQsIHJlZ2lvbnMgbm90IHN0YXRlZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy96Z28tcHJwMi00OTc2NzkwMzliLndlYnAiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IkZsZXhhIiwiaHJlZiI6Imh0dHBzOi8vZmxleGEuY28vIiwiYW5jaG9yIjoiZmxleGEiLCJzdGF0dXMiOiJ1bmNsZWFyIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCB1bmNsZWFyIiwicm93cyI6W1siQ3VzdG9keSIsIkN1c3RvbWVyIHNlbGYtY3VzdG9keSwgbWVyY2hhbnQgc2V0dGxlcyBpbiBmaWF0Il0sWyJTaGllbGRlZCBaRUMiLCJDdXN0b21lciBzcGVuZHMgc2hpZWxkZWQsIHJlY2VpdmluZyBzaWRlIG5vdCBkb2N1bWVudGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiMSUgcGVyIHBheW1lbnQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJVUyBhbmQgMzcgU0VQQSBjb3VudHJpZXMsIFpFQyBpbiBFVSB1bmNvbmZpcm1lZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9mbGV4YS1tYXJrLnBuZyIsImluaXRpYWwiOiJGIn0seyJuYW1lIjoiTk9XUGF5bWVudHMiLCJocmVmIjoiaHR0cHM6Ly9ub3dwYXltZW50cy5pby9zdXBwb3J0ZWQtY29pbnMvemNhc2gtcGF5bWVudHMiLCJhbmNob3IiOiJub3dwYXltZW50cyIsInN0YXR1cyI6InRyYW5zcGFyZW50Iiwic3RhdHVzTGFiZWwiOiJUcmFuc3BhcmVudCBvbmx5Iiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwgYnkgZGVmYXVsdCJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHRyYW5zcGFyZW50IGFkZHJlc3Mgb25seSJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUsIG9yIDElIHdpdGggY29udmVyc2lvbiJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCBleGNlcHQgd2hlcmUgcHJvaGliaXRlZCwgbm8gS1lDIHRvIHN0YXJ0Il1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6Ik4ifSx7Im5hbWUiOiJQbGlzaW8g4oCUIHBheW1lbnRzIHN1c3BlbmRlZCIsImhyZWYiOiJodHRwczovL3BsaXNpby5uZXQvIiwiYW5jaG9yIjoicGxpc2lvLXBheW1lbnRzLXN1c3BlbmRlZCIsInN0YXR1cyI6InVuY2xlYXIiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIHVuY2xlYXIiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBkZXNwaXRlIG1hcmtldGluZyJdLFsiU2hpZWxkZWQgWkVDIiwiTm90IGRvY3VtZW50ZWQiXSxbIlNlbGYtaG9zdCIsIk5vIl0sWyJNZXJjaGFudCBmZWUiLCIwLjUlIEFQSSwgMS41JSB3aGl0ZSBsYWJlbCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyB0byByZWNlaXZlIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6IlAifSx7Im5hbWUiOiJCaW5hbmNlIFBheSIsImhyZWYiOiJodHRwczovL3BheS5iaW5hbmNlLmNvbS9lbiIsImFuY2hvciI6ImJpbmFuY2UtcGF5Iiwic3RhdHVzIjoidHJhbnNwYXJlbnQiLCJzdGF0dXNMYWJlbCI6IlRyYW5zcGFyZW50IG9ubHkiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBvZmYtY2hhaW4iXSxbIlNoaWVsZGVkIFpFQyIsIk5vLCBzaGllbGRlZCBkZXBvc2l0cyByZWplY3RlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIkZyZWUgd2FsbGV0IHRvIHdhbGxldCwgMC44JSBwYXlvdXRzIl0sWyJSZWdpb25zIC8gS1lDIiwiR2VvLXJlc3RyaWN0ZWQsIFpFQyBkZWxpc3RlZCBpbiBGUiwgRVMsIElULCBQTCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9iaW5hbmNlcGF5LW1hcmsucG5nIiwiaW5pdGlhbCI6IkIifV0=]]
 
-**رسوم التاجر** لا تشمل رسوم شبكة Zcash، والتي يدفعها أحد الأطراف في كل الأحوال.
+### كيفية قراءة البطاقات
 
-عندما لا ينشر المزوّد شيئًا ما، يذكر الإدخال "غير مذكور" أو "غير موثق" بدلًا من التخمين. وهذا ليس هو نفسه "لا".
+- **الحفظ (Custody)** هو ما إذا كان المعالج يحتفظ بـ ZEC الخاص بك. ويعني غير وصائي (non-custodial) أنه يُحوَّل إلى محفظة (wallet) تتحكم فيها.
+- **ZEC المحمي (shielded)** هو ما إذا كان بإمكانك تلقي المدفوعات في المجمّع المحمي (pool). أما الشفاف (transparent) فقط فيعني أن المبلغ والعناوين علنية على سلسلة الكتل (blockchain).
+- **الاستضافة الذاتية (Self-host)** هي ما إذا كان بإمكانك تشغيل البرنامج بنفسك، من دون وجود شركة وسيطة.
+- **رسوم التاجر (Merchant fee)** لا تشمل رسوم شبكة Zcash، التي يدفعها أحدهم في جميع الحالات.
 
-### أيّها تختار
+إذا لم ينشر المزوّد معلومةً ما، فسيذكر القسم الخاص به أنها «غير محددة» أو «غير موثقة» بدلًا من التخمين. وهذا لا يعني «لا».
 
-لأقصى قدر من الخصوصية والتحكم، استخدم **BTCPay Server** أو **CipherPay** مستضافًا ذاتيًا، أو **Zcash Payment Service** إذا كنت تستطيع إضافة القليل من التعليمات البرمجية إلى موقعك. الثلاثة جميعها محمية، ومفتوحة المصدر، ولا تحتفظ بأي أموال نيابة عنك.
+## [CipherPay](https://www.cipherpay.app)
 
-لتلقي المدفوعات في متجر فعلي بدلًا من الإنترنت، استخدم **Flexa**.
+*اقبل Zcash في دقائق، دون وصاية، ومن دون بيانات للمشتري أو وسيط.*
 
-لبوابة مستضافة تكون فيها المدفوعات الشفافة مقبولة، استخدم **NOWPayments**. علّق **Plisio** المدفوعات (راجع الإشعار المؤرّخ في مدخله أدناه)، لذا لا تختره في الوقت الحالي.
+تمنح CipherPay مفتاح عرض للقراءة فقط، لذا تذهب المدفوعات مباشرةً إلى محفظتك ولا تحتفظ الخدمة بالأموال أبدًا. وتستخدم عنوانًا جديدًا لكل فاتورة.
 
-هناك ملاحظة جديرة بالتكرار: المعالج الذي يدعم العناوين الشفافة فقط ينشر كل مبلغ دفع وكل عنوان على سلسلة الكتل. ومع أي معالج مستضاف غير وصائي، فأنت تسلّم مفتاح العرض الخاص بك، وبالتالي تستطيع الشركة رؤية مدفوعاتك رغم أنها لا تستطيع إنفاقها. الاستضافة الذاتية هي الطريقة الوحيدة لتجنب ذلك.
+Orchard فقط. لا يوجد دعم لـ Sapling أو للعناوين الشفافة، رغم أن ملف README للمستودع يذكر Sapling.
 
-<div class="processor-note">
+تبلغ التكلفة 1% عن كل دفعة، ولا شيء على الإطلاق إذا شغّلت الخدمة بنفسك. البرنامج بأكمله مفتوح المصدر، سواءً أكان ملفًا ثنائيًا من نوع Rust مع SQLite أم صورة Docker. ولا يلزم إجراء KYC، كما لا يحتاج المشترون إلى حساب.
 
-**تحذير خدمة ZGo، 29 يوليو 2026.** أعاد الـ backend الخاص بـ ZGo على api.zgo.cash حالة HTTP 503 على كل endpoint أثناء التحقق من هذه الصفحة. المشروع ليس مهجورًا وكان مشرفه نشطًا في المجتمع هذا الشهر، لكن تأكد من أن الخدمة تعمل قبل الاعتماد عليها.
+تشمل عمليات الدمج Shopify وWooCommerce وواجهة REST API وصفحة الدفع المستضافة وروابط الدفع ورمز QR للدفع حضوريًا.
 
-</div>
-
----
-
-## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="CipherPay logo" class="processor-logo" />
-- **نوع الدعم**: محمي (Orchard، عبر Unified Addresses)
-- **الوصف**: اقبل Zcash خلال دقائق، غير وصائي، بدون بيانات للمشتري، وبدون وسيط.
-- **الرابط**: [CipherPay](https://www.cipherpay.app)
-<img src="/content-images/cipherpay-mark.png" alt="CipherPay logo" width="200" hidden />
-
-أنت تعطي CipherPay مفتاح عرض فقط، لذلك تذهب المدفوعات مباشرة إلى محفظتك الخاصة ولا يحتفظ بالأموال أبدًا. ويستخدم عنوانًا جديدًا لكل فاتورة.
-
-Orchard فقط. لا يوجد دعم لـ Sapling أو للعناوين الشفافة، رغم أن README الخاص بالمستودع يذكر Sapling.
-
-تكلفته 1% لكل دفعة، ولا شيء إطلاقًا إذا شغّلته بنفسك. النظام كله مفتوح المصدر، كملف Rust ثنائي مع SQLite أو كصورة Docker. لا يوجد KYC، ولا يحتاج المشترون إلى حساب.
-
-تشمل التكاملات Shopify وWooCommerce وواجهة REST API وصفحة دفع مستضافة وروابط الدفع وQR للدفع الحضوري.
-
-هناك أمران يستحقان الموازنة. فقد أُطلق في فبراير 2026 ولا توجد له مراجعة أمنية منشورة. وفي الفئة المستضافة، يحتفظ المشغّل بمفتاح العرض الخاص بك، لذا يمكنه رؤية مدفوعاتك. الاستضافة الذاتية تزيل ذلك. كما أن المدفوعات المحمية نهائية، لذا يتطلب رد المبلغ أن يزوّدك المشتري بعنوان.
+هناك أمران ينبغي أخذهما في الحسبان. أُطلقت الخدمة في February 2026، ولم يُنشر لها تدقيق أمني. وفي الخطة المستضافة، يحتفظ المشغّل بمفتاح العرض الخاص بك، ما يتيح له رؤية مدفوعاتك. أما الاستضافة الذاتية فتزيل هذا الخطر. كما أن المدفوعات المحمية نهائية، لذا يتطلب رد المبلغ أن يزوّدك المشتري بعنوان.
 
 **آخر تحقق:** 2026-07-29
 
----
+## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 
-## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="BTCPay Server logo" class="processor-logo" />
-- **نوع الدعم**: محمي فقط (Sapling, Orchard, Unified Address)
-- **الوصف**: BTCPay Server هو معالج مدفوعات cryptocurrency مفتوح المصدر وقابل للاستضافة الذاتية.
-- **الرابط**: [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-<img src="/content-images/btcpay-mark.png" alt="BTCPay Server logo" width="200" hidden />
+*BTCPay Server معالج دفع للعملات المشفرة مفتوح المصدر وتستضيفه بنفسك.*
 
-الخيار الأقوى من حيث الوصاية. الواجهة الخلفية للمحفظة فيه للعرض فقط ولا تحتفظ بأي seed أو مفتاح سري، لذلك حتى الخادم المخترق لا يستطيع إنفاق أموالك.
+هذا الخيار هو الأقوى من حيث الوصاية. فالواجهة الخلفية لمحفظته للعرض فقط، ولا تحتفظ ببذرة أو مفتاح سري، لذا حتى الخادم المخترق لا يستطيع إنفاق أموالك.
 
-محمي فقط، ويغطي Sapling وOrchard وUnified Addresses. لا يوجد بديل شفاف، لذلك لا تخطط على أساس وجوده.
+يدعم العناوين المحمية فقط، بما يشمل Sapling وOrchard والعناوين الموحدة. لا يوجد خيار احتياطي شفاف، لذا لا تخطط للاعتماد عليه.
 
-لتثبيته تحتاج إلى fork الخاص بـ btcpay-zcash لـ Docker على فرع feat/zec، إضافة إلى مفتاح عرض مُصدَّر من محفظة مثل Zkool أو Zingo. افتراضيًا يتواصل مع lightwalletd بعيد، أو يمكنك تشغيل Zebra وlightwalletd بنفسك.
+لتثبيته، تحتاج إلى تفرع btcpay-zcash Docker على فرع feat/zec، بالإضافة إلى مفتاح عرض مُصدّر من محفظة مثل Zkool أو Zingo. ويتصل افتراضيًا بعقدة lightwalletd بعيدة، أو يمكنك تشغيل Zebra وlightwalletd بنفسك.
 
-هناك قيد واحد يجب معرفته: تستخدم الإضافة محفظة Zcash واحدة لكل متجر على نفس النسخة، لذلك لا تشغّلها على خادم مشترك. يجري العمل على محافظ مستقلة لكل متجر.
+هناك قيد ينبغي معرفته: تستخدم الإضافة محفظة Zcash واحدة لكل متجر على المثيل، لذا لا تشغّلها على خادم مشترك. ويجري العمل على دعم محافظ منفصلة لكل متجر.
 
-لا توجد رسوم على البرنامج نفسه. أنت تدفع رسوم شبكة Zcash وأي تكلفة استضافة تتحملها.
+البرنامج نفسه مجاني. وتدفع رسوم شبكة Zcash وتكاليف الاستضافة التي تختارها.
 
 **آخر تحقق:** 2026-07-29
-
----
 
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
-- **نوع الدعم**: محمي فقط (Sapling و Orchard)
-- **الوصف**: معالج مدفوعات Zcash مجاني ومستضاف ذاتيًا للتجار عبر الإنترنت، يعمل كحاوية Docker أو مدمجًا كصندوق Rust.
-- **الرابط**: [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-معالج مجاني ومفتوح المصدر (MIT) بناه Andrew Arnott، وهو يستخدمه بالفعل لمدفوعات حقيقية في تطبيقه الخاص.
+*معالج Zcash payment مجاني وتستضيفه بنفسك للتجار عبر الإنترنت، ويعمل في حاوية Docker أو مضمّنًا في حزمة Rust.*
 
-لا يحتفظ إلا بمفتاح عرض وارد (UIVK). يمكنه رؤية وصول المدفوعات، لكنه لا يستطيع إنفاقها، لذا حتى الخادم المُخترَق لا يمكنه نقل أموالك. يبقى المفتاح على خادمك الخاص، لذلك لا ترى أي شركة مدفوعاتك أيضًا.
+معالج مجاني ومفتوح المصدر (MIT) بناه Andrew Arnott، الذي يستخدمه بالفعل لتلقي مدفوعات حقيقية في تطبيقه الخاص.
 
-يحصل كل طلب دفع على عنوان موحّد جديد يضم مستقبِلات Sapling وOrchard، ولا يضم مستقبِلًا شفافًا. تذهب المدفوعات مباشرة إلى محفظتك الخاصة.
+لا يحتفظ المعالج إلا بمفتاح عرض وارد (UIVK). يمكنه رؤية وصول المدفوعات، لكنه لا يستطيع إنفاقها، لذا حتى الخادم المخترق لا يمكنه نقل أموالك. ويبقى المفتاح على خادمك، لذلك لا تستطيع أي شركة رؤية مدفوعاتك أيضًا.
 
-لا توجد رسوم، ولا حساب، ولا مقياس للاستخدام. أنت تدفع رسوم شبكة Zcash وتكاليف استضافتك.
+يحصل كل إتمام للدفع على عنوان موحد جديد مع مستقبِلات Sapling وOrchard، ومن دون عنوان شفاف. وتذهب المدفوعات مباشرةً إلى محفظتك.
 
-إنه يعمل بالاستضافة الذاتية فقط: حاوية Docker واحدة، أو crate Rust داخل تطبيق تشغّله بالفعل. يقرأ السلسلة من خادم lightwalletd تختاره، لذا لا تحتاج إلى عقدة كاملة.
+لا توجد رسوم أو حساب أو حد للاستخدام. وتدفع رسوم شبكة Zcash وتكاليف الاستضافة.
 
-يتطلب إعداده برمجة، لا مكوّناً إضافياً. يطلب موقعك من الخدمة عنوان دفع ورمز QR عند إتمام الشراء، وتُبلغ الخدمة موقعك بوصول الأموال عبر webhooks موقّعة. يوجد عميل npm لـ JavaScript وخوادم TypeScript، و[متجر تجريبي](https://github.com/nerdcash/zcash-payment-demo-store) مفتوح المصدر يمكنك نسخه. لا يوجد مكوّن إضافي لـ Shopify أو WooCommerce، لذا تحتاج إلى التحكم في كود موقعك، أو إلى مطوّر يملكه.
+الخدمة مخصصة للاستضافة الذاتية فقط: حاوية Docker واحدة، أو حزمة Rust داخل تطبيق تشغّله بالفعل. وتقرأ السلسلة من خادم lightwalletd تختاره، لذا لا تحتاج إلى عقدة كاملة.
 
-أمور ينبغي أخذها في الحسبان. إنه جديد: بدأ المستودع في يونيو 2026، وعميل npm في الإصدار 0.1، ولا توجد إصدارات موسومة حتى الآن، ولا تدقيق أمني منشور. لا تحتوي واجهة API الخاصة به على تسجيل دخول خاص بها، لذا أبقه على شبكة خاصة ولا تفتحه للإنترنت مطلقًا. وكما هو الحال مع أي دفعة محمية، يتطلب رد الأموال أن يزوّدك المشتري بعنوان.
+يتطلب إعداد الخدمة كتابة شيفرات، لا تثبيت إضافة. يطلب موقعك من الخدمة عنوان دفع ورمز QR عند إتمام الدفع، وتُعلم الخدمة موقعك بوصول الأموال عبر خطافات ويب موقّعة. ويتوفر عميل npm للواجهات الخلفية JavaScript وTypeScript، بالإضافة إلى [متجر تجريبي](https://github.com/nerdcash/zcash-payment-demo-store) مفتوح المصدر يمكنك الاستفادة منه. لا توجد إضافة لـ Shopify أو WooCommerce، لذا تحتاج إلى التحكم في شيفرة موقعك أو الاستعانة بمطوّر يملك هذا التحكم.
+
+أمور ينبغي أخذها في الحسبان. الخدمة جديدة: بدأ المستودع في June 2026، وإصدار عميل npm هو 0.1، ولم تُنشر أي إصدارات موسومة حتى الآن، كما لم يُنشر لها تدقيق أمني. ولا تتضمن واجهة API الخاصة بها تسجيل دخول، لذا أبقها على شبكة خاصة ولا تفتحها على الإنترنت أبدًا. وكما هو الحال مع أي دفعة محمية، يتطلب رد المبلغ أن يزوّدك المشتري بعنوان.
 
 **آخر تحقق:** 2026-11-01
 
----
+## [ZGo](https://zgo.cash/)
 
-## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logo" class="processor-logo" />
-- **نوع الدعم**: محمي (Sapling و Orchard)
-- **الوصف**: ZGo هي منصة دفع إلكترونية تنتقل فيها الأموال مباشرة من عميلك إليك، من دون أي أطراف ثالثة.
-- **الرابط**: [ZGo](https://zgo.cash/)
-<img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logo" width="200" hidden />
+*ZGo منصة دفع إلكترونية تتيح الدفع مباشرةً من عميلك إليك، من دون تدخل أطراف ثالثة.*
 
-صندوق دفع تشغّله في المتصفح، لذا يمكن أن يصبح الكمبيوتر المحمول أو الجهاز اللوحي أو الهاتف نقطة الدفع. وهناك أيضًا إضافة WooCommerce وواجهة REST API. تم بناؤه بواسطة Vergara Technologies وبتمويل من Zcash Community Grants، بما في ذلك الانتقال من zcashd إلى Zebra.
+إنها نقطة بيع تعمل في المتصفح، فتحوّل الحاسوب المحمول أو الجهاز اللوحي أو الهاتف إلى نقطة لإتمام الدفع. ويتوفر أيضًا مكوّن إضافي لـ WooCommerce وواجهة REST API. طوّرتها Vergara Technologies ومُوّلت من Zcash Community Grants، بما في ذلك الانتقال من zcashd إلى Zebra.
 
-تنتقل الأموال من العميل مباشرة إلى محفظتك، من دون أي طرف وسيط.
+تنتقل الأموال من العميل مباشرةً إلى محفظتك، من دون وسيط.
 
-محمي، ويغطي Sapling وOrchard عبر Unified Addresses، ويتبع ZIP 321. لا يوجد أي مصدر حالي يقول إنه يتعامل مع العناوين الشفافة، لذلك لم تعد هذه الصفحة تدّعي ذلك.
+تدعم العناوين المحمية، بما يشمل Sapling وOrchard عبر العناوين الموحدة، وتتبع ZIP 321. ولا يذكر أي مصدر حالي أنها تتعامل مع العناوين الشفافة، لذا لم تعد هذه الصفحة تدّعي ذلك.
 
-لا يمكنك فعليًا استضافته ذاتيًا. ZGo يشغّل بنية Zcash التحتية نيابة عنك ولا ينشر أي دليل نشر. الكود المصدري متاح للعامة على خادم Git الخاص بالمشرف، رغم أن نسخة GitLab التي يعثر عليها الناس عادةً هي mirror قديمة من عام 2022.
+لا يمكنك استضافتها بنفسك فعليًا. تدير ZGo البنية التحتية لـ Zcash نيابةً عنك، ولا تنشر دليلًا للنشر. الشيفرة متاحة للعامة على خادم Git الخاص بالمطوّر، رغم أن نسخة GitLab التي يعثر عليها الناس عادةً هي مرآة قديمة من عام 2022.
 
-وهو ليس مجانيًا أيضًا. يبيع ZGo جلسات مدفوعة مسبقًا ويحتاج إلى جلسة Pro لـ WooCommerce، لكن صفحة الأسعار غير متاحة حاليًا، لذلك لا يُذكر هنا أي رقم.
+وليست مجانية أيضًا. تبيع ZGo جلسات مسبقة الدفع، وتتطلب جلسة Pro لاستخدام WooCommerce، لكن صفحة الأسعار يتعذر الوصول إليها حاليًا، لذا لم يُذكر أي سعر هنا.
 
 **آخر تحقق:** 2026-07-29
 
----
+## [Flexa](https://flexa.co/)
 
-## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="Flexa logo" class="processor-logo" />
-- **نوع الدعم**: العميل ينفق من المحمي، والجهة المستقبِلة غير موثقة
-- **الوصف**: Flexa هي شبكة مدفوعات تتيح للعملاء إنفاق الأصول الرقمية، بما في ذلك Zcash، في مواقع البيع بالتجزئة من محفظة حفظ ذاتي.
-- **الرابط**: [Flexa](https://flexa.co/)
-<img src="/content-images/flexa-mark.png" alt="Flexa logo" width="200" hidden />
+*Flexa شبكة مدفوعات تتيح للعملاء إنفاق الأصول الرقمية، بما فيها Zcash، في متاجر التجزئة باستخدام محفظة ذاتية الوصاية.*
 
-Flexa ليست بوابة دفع عند صفحة الدفع، لذلك فهي ليست بديلًا مباشرًا للبقية هنا. يفتح العميل محفظة تدعم Flexa مثل Zodl، ويعرض رمزًا يُستخدم مرة واحدة، ثم يقوم المتجر بمسحه. لا توجد فاتورة ZEC ولا إضافة للتجارة الإلكترونية.
+Flexa ليست بوابة لإتمام الدفع، لذا فهي ليست بديل مبادلة للخيارات الأخرى هنا. يفتح العميل محفظة تدعم Flexa مثل Zodl، ويعرض رمزًا لمرة واحدة، ثم يمسحه المتجر. لا توجد فاتورة ZEC ولا إضافة للتجارة الإلكترونية.
 
-يحتفظ العميل بعملاته الخاصة حتى لحظة الدفع. وأنت كتاجر لا تستلم ZEC أبدًا. تقوم Flexa بالتسوية معك بالعملة التي تختارها، لذا فهم يتولون جانب الـ crypto.
+يحتفظ العميل بعملاته حتى لحظة الدفع. أما أنت بصفتك تاجرًا، فلا تتلقى ZEC أبدًا. وتسوي Flexa المبلغ معك بالعملة التي تختارها، لذا تتولى هي التعامل مع جانب العملات المشفرة.
 
-إعلان Flexa نفسه يصف تكامل Zcash بأنه دفع باستخدام ZEC المحمي. أما نوع العنوان الذي تستقبل إليه Flexa فليس منشورًا في أي مكان.
+يصف إعلان Flexa نفسه تكامل Zcash بأنه يتيح الدفع باستخدام ZEC محمي. ولم يُنشر في أي مكان نوع العنوان الذي تستقبل Flexa الأموال عليه.
 
-الرسوم هي 1% لكل دفعة، مع تضمين التحويل والحفظ دون تكلفة إضافية.
+تبلغ الرسوم 1% لكل دفعة، ويشمل ذلك التحويل والوصاية من دون تكلفة إضافية.
 
-وهي تعمل في الولايات المتحدة، ومنذ يوليو 2026، في 37 دولة وإقليمًا من دول SEPA. أما ما إذا كان يمكن إنفاق ZEC تحديدًا في أوروبا فغير مذكور.
+تعمل الخدمة في الولايات المتحدة، ومنذ July 2026، في 37 دولة وإقليمًا ضمن SEPA. ولم يُذكر ما إذا كان من الممكن إنفاق ZEC تحديدًا في أوروبا.
 
 **آخر تحقق:** 2026-07-29
 
----
+## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 
-## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments logo" class="processor-logo processor-logo-wide" />
-- **نوع الدعم**: شفاف فقط
-- **الوصف**: NOWPayments هي بوابة دفع crypto تمكّن التجار من قبول مدفوعات وتبرعات Zcash بسهولة.
-- **الرابط**: [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
-<img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments logo" width="200" hidden />
+*NOWPayments بوابة دفع للعملات المشفرة تتيح للتجار قبول Zcash payments والتبرعات بسهولة.*
 
-لا يوجد دعم للمحمي. توضح وثائقهم أنه يجب عليك تعيين عنوان شفاف لـ Zcash، وZEC هي العملة الوحيدة التي يفردونها بهذه الطريقة. كل دفعة تستلمها تكون علنية على سلسلة الكتل.
+لا يوجد دعم للمعاملات المحمية (shielded). وتخبرك وثائقهم بأن تضبط عنوانًا شفافًا (transparent) لـ Zcash، وأن ZEC هي العملة الوحيدة التي يذكرونها على هذا النحو. كل عملية دفع (payment) تتلقاها علنية على سلسلة الكتل (blockchain).
 
-غير وصائي افتراضيًا. تقول الأسئلة الشائعة لديهم إنهم لا يخزنون الأموال ولا يحتفظون بالمفاتيح الخاصة أبدًا. وهناك رصيد وصائي اختياري، لذا تحقق من إعدادات حسابك إذا كنت بحاجة إلى التأكد.
+الخدمة غير وصائية افتراضيًا. وتقول الأسئلة الشائعة إنهم لا يخزّنون الأموال ولا يحتفظون بالمفاتيح الخاصة مطلقًا. ويتوفر رصيد وصائي اختياري، لذا تحقق من إعدادات حسابك إذا أردت التأكد.
 
-الرسوم هي 0.5% للدفع المباشر، أو 1% للمدفوعات متعددة العملات أو ذات السعر الثابت أو التي تكون فيها "الرسوم مدفوعة من المستخدم"، مع إضافة رسوم الشبكة فوق ذلك.
+تبلغ الرسوم 0.5% للدفع المباشر، أو 1% للمدفوعات متعددة العملات أو ذات السعر الثابت أو التي يدفع فيها المستخدم الرسوم، بالإضافة إلى رسوم الشبكة.
 
-متاح عالميًا باستثناء الأماكن التي يحظرها القانون. لا تحتاج إلى KYC لبدء قبول crypto، وإنما فقط لسحب العملة الورقية.
+الخدمة متاحة عالميًا باستثناء الأماكن التي يحظرها القانون. ولا تحتاج إلى KYC للبدء في قبول العملات المشفرة، لكنك تحتاج إليه لسحب العملات الورقية فقط.
 
 **آخر تحقق:** 2026-07-29
 
----
+## [Plisio](https://plisio.net/)
 
-## [Plisio](https://plisio.net/) <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
+*Plisio بوابة دفع للعملات المشفرة أدرجت دعم Zcash. معالجة المدفوعات معلّقة حاليًا؛ راجع الإشعار المؤرخ أعلاه.*
 
-> **تعليق المدفوعات — تم التحقق في 12 نوفمبر 2026.** تشير [الصفحة الرئيسية](https://plisio.net/) الخاصة بـ Plisio إلى أن المدفوعات الواردة والصادرة معلّقة مؤقتًا أثناء إجراء أعمال الاستعادة. تحقق من مزود الخدمة قبل إرسال الأموال. تُرجع صفحته الخاصة بـ Zcash حاليًا خطأ 404؛ ولا يثبت ذلك أن ZEC قد تم شطبه. تمت آخر مراجعة لتفاصيل الرسوم والحفظ ودعم العناوين أدناه في 29 يوليو 2026، ولم يُتحقق منها مجددًا.
+> **تعليق المدفوعات — جرى التحقق في 12 November 2026.** تذكر Plisio في [صفحتها الرئيسية](https://plisio.net/) أن المدفوعات الواردة والصادرة معلّقة مؤقتًا أثناء تنفيذ أعمال الاستعادة. تحقق من المزوّد قبل إرسال الأموال. وتُرجع الصفحة المخصصة لـ Zcash حاليًا خطأ 404؛ وهذا لا يثبت أن ZEC قد أُزيلت من القائمة. آخر مراجعة لتفاصيل الرسوم والوصاية ودعم العناوين أدناه كانت في 29 July 2026، ولم يُعَد التحقق منها.
 
-- **نوع الدعم**: شفاف (غير موثّق)
-- **الوصف**: Plisio هي بوابة دفع للعملات المشفرة أدرجت دعم Zcash. معالجة المدفوعات معلّقة حاليًا؛ راجع الإشعار المؤرخ أعلاه.
-- **الرابط**: [Plisio](https://plisio.net/)
-<img src="/content-images/plisio-wordmark.png" alt="Plisio logo" width="200" hidden />
+تعامل معها على أنها وصائية. يصفها التسويق لدى Plisio بأنها غير وصائية، لكن صفحات المساعدة الخاصة بها تتحدث عن أرصدة محفوظة على المنصة وتخزين بارد وإجراءات للسحب. ولم يتسنَّ التحقق من ادعاء عدم الوصاية.
 
-تعامل معه على أنه وصائي. يصف تسويق Plisio الخدمة بأنها غير وصائية، لكن صفحات المساعدة الخاصة بها تصف أرصدة محتفظًا بها على المنصة، وتخزينًا باردًا، وعملية سحب. ولم يمكن تأكيد ادعاء عدم الوصاية.
+لا توضح Plisio مطلقًا أنواع عناوين Zcash التي تستخدمها، لذا افترض أنها شفافة إلى أن يؤكد أحد خلاف ذلك.
 
-لا يذكر Plisio أبدًا أنواع عناوين Zcash التي يستخدمها، لذا افترض أنها شفافة إلى أن يؤكد أحد غير ذلك.
+المحفظة مجانية، وتبلغ تكلفة البوابة وواجهة API نسبة 0.5%، بينما تبلغ نسبة الخدمة ذات العلامة البيضاء 1.5%. والخدمة ذات العلامة البيضاء هي إعادة تسمية لخدمتهم المستضافة، وليست استضافة ذاتية.
 
-المحفظة مجانية، والبوابة وواجهة API تكلفان 0.5%، وWhite Label تكلف 1.5%. وWhite Label هي إعادة تسمية لخدمتهم المستضافة وليست استضافة ذاتية.
-
-لا تحتاج إلى KYC لاستلام المدفوعات، ولا توجد قائمة منشورة بالدول المقيّدة.
+لا تحتاج إلى KYC لتلقي المدفوعات، ولم تُنشر قائمة بالدول المقيّدة.
 
 **آخر تحقق:** 2026-07-29
 
----
+## [Binance Pay](https://pay.binance.com/en)
 
-## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="Binance Pay logo" class="processor-logo" />
-- **نوع الدعم**: شفاف فقط، وتُرفض الإيداعات المحمية
-- **الوصف**: Binance Pay هي منصة دفع cryptocurrency تدعم مدفوعات Zcash.
-- **الرابط**: [Binance Pay](https://pay.binance.com/en)
-<img src="/content-images/binancepay-mark.png" alt="Binance Pay logo" width="200" hidden />
+*Binance Pay منصة للدفع بالعملات المشفرة تدعم Zcash payments.*
 
-ترفض Binance أي ZEC يُرسل من عناوين محمية. وكان هذا الرفض هو السبب في إنشاء عناوين TEX.
+ترفض Binance ZEC المرسلة من عناوين محمية. وهذا الرفض هو سبب إنشاء عناوين TEX.
 
-وهي وصائية بالكامل. تنتقل المدفوعات خارج السلسلة بين محافظ Binance Pay، وتحتاج إلى حساب Binance موثّق.
+الخدمة وصائية بالكامل. وتتحرك المدفوعات خارج السلسلة بين محافظ Binance Pay، وتحتاج إلى حساب Binance موثّق.
 
-التحويلات من محفظة إلى محفظة مجانية، وتكلفة صرف التاجر 0.8% بحد أقصى 5 USD، ويدفع تجار Mini Program نسبة 1%.
+التحويلات بين المحافظ مجانية، وتبلغ تكلفة المدفوعات للتجار 0.8% بحد أقصى 5 USD، بينما يدفع التجار في Mini Program نسبة 1%.
 
-تحقق من التوفر في منطقتك قبل الاعتماد عليها. لا تُقدَّم Binance Pay في بعض البلدان والقطاعات، وقد تم شطب ZEC للمستخدمين في فرنسا وإسبانيا وإيطاليا وبولندا منذ 2023، كما تعطلت الخدمة في المنطقة الاقتصادية الأوروبية بموجب MiCA.
+تحقق من توفر الخدمة في منطقتك قبل الاعتماد عليها. لا تتوفر Binance Pay في بعض البلدان والقطاعات، وقد أُزيلت ZEC من قائمة المستخدمين في فرنسا وإسبانيا وإيطاليا وبولندا منذ عام 2023، كما تعطلت الخدمة في المنطقة الاقتصادية الأوروبية بموجب MiCA.
 
 **آخر تحقق:** 2026-07-29
 
----
+## لم تعد تقبل ZEC
 
-### لم تعد تقبل ZEC
+كان هذان الخياران مدرجين هنا من قبل. جرى التحقق من قائمة العملات الحالية لدى كل مزوّد في 29 July 2026، وتبيّن أن Zcash لم تعد مدرجة لدى أي منهما.
 
-كان كلا هذين مدرجين هنا من قبل. تم التحقق من قائمة العملات المباشرة الخاصة بكل مزوّد بتاريخ 29 يوليو 2026، وقد اختفى Zcash من كليهما.
+**CoinPayments** لا تدرج ZEC في قائمة العملات v2 أو قائمتها القديمة أو واجهة API للعملات الحالية، كما أن مقال Zcash يعيد التوجيه الآن إلى الصفحة الرئيسية.
 
-**CoinPayments** لا يدرج ZEC في قائمة العملات v2، ولا في قائمته القديمة، ولا في واجهة API الخاصة بالعملات الحية، كما أن مقال Zcash لديه يعيد التوجيه الآن إلى الصفحة الرئيسية.
+**CoinGate** لا تدرج ZEC في صفحة العملات المدعومة أو واجهة API العامة. ولم يُعلن عن إزالة العملة من القائمة، لذا فالسبب والتاريخ غير معروفين.
 
-**CoinGate** لا يدرج ZEC في صفحة العملات المدعومة ولا في واجهة API العامة الخاصة به. لم يتم الإعلان عن الشطب، لذلك فالسبب والتاريخ غير معروفين.
+إذا أعاد أي منهما دعم Zcash، فأضفها مجددًا مع تاريخ تحقق جديد.
 
-إذا أعاد أيٌّ منهما دعم Zcash، فأضفه مرة أخرى مع تاريخ تحقق جديد.
+## الحفاظ على دقة هذه الصفحة
 
-### الحفاظ على دقة هذه الصفحة
+يتغير دعم عملات الخصوصية، لذا تعتمد دقة هذه الصفحة على تاريخ آخر تحقق منها. عند مراجعتها:
 
-دعم عملات الخصوصية يتغير باستمرار، لذلك هذه الصفحة لا تكون جيدة إلا بقدر حداثة آخر تحقق لها. عندما تراجعها:
-
-1. تحقق من قائمة العملات الخاصة بالمزوّد نفسه أو من واجهة API الخاصة به. كانت القوائم الخارجية قديمة بالنسبة لكلا المعالجين اللذين أزيلا أعلاه.
-2. تحقق من أنواع عناوين Zcash المدعومة. عبارة "يدعم Zcash" تعني عادةً العناوين الشفافة فقط.
-3. حدّث تاريخ التحقق في الجدول وفي قسم ذلك المزوّد.
+1. تحقق من قائمة العملات أو واجهة API الخاصة بالمزوّد. كانت قوائم الجهات الخارجية قديمة بالنسبة إلى كلتا معالجتي الدفع اللتين أزيلتا أعلاه.
+2. تحقق من أنواع عناوين Zcash المدعومة. عادةً ما يعني «يدعم Zcash» أن العناوين الشفافة وحدها مدعومة.
+3. حدّث تاريخ التحقق في الجدول وفي قسم المزوّد المعني.

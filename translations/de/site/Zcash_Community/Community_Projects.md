@@ -323,3 +323,5 @@ Unabhängige, durch Spenden finanzierte Zcash-Unterstützungsorganisation mit Si
 ### Cypherpunk
 Unternehmen, das sich Datenschutz, Selbstsouveränität und Cypherpunk-Werten verschrieben hat. Entwickelt Tools für Menschen, die ihr digitales Leben schützen müssen.  
 [Besuchen](https://cypherpunk.com/)
+
+*Terminology note: "Konclave"*

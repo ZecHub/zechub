@@ -91,7 +91,7 @@ ZcashToCash (zcashto.cash) — من ZEC إلى Cash App أو Chime أو Monzo أ
 [زيارة](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
 
 ### ZGo
-سجل Zcash يمكّن البائعين والتجار من قبول مدفوعات Zcash.  
+سجل Zcash يمكّن البائعين والتجار من قبول Zcash payments.  
 [زيارة](https://zgo.cash)
 
 ### Zimppy
@@ -138,7 +138,8 @@ ZcashToCash (zcashto.cash) — من ZEC إلى Cash App أو Chime أو Monzo أ
 محفظة سطح مكتب للمشاهدة فقط، مصممة للأفراد والمنظمات التي تحتاج إلى مراقبة الأموال المحمية دون امتلاك القدرة على إنفاقها. تدعم مراقبة المعاملات والأرصدة و notes Orchard وSapling وعرض المذكرات وتقييم العملات الورقية التاريخي وإشعارات المعاملات وتشفير المحفظة وميزات مشاركة الشاشة التي تركز على الخصوصية.  
 [زيارة](https://github.com/auzum197/pendrake-watch)
 
----
+### Konclave
+خزانة Zcash جماعية مبنية على FROST. الخزنة التي يفتحها فريقك معاً — يولد المفتاح مقسماً بين أعضائك ولا يُجمَّع أبداً. كل عملية دفع (Zcash payment) تتطلب توقيعات نصابك. خاص من الخارج، شفاف من الداخل.
 
 ## المستكشفات والبيانات ولوحات تحكم الشبكة
 

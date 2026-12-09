@@ -87,7 +87,7 @@
 | المصطلح | التعريف |
 |------|-----------|
 | Index | يمثل مؤشر ZCX من CoinDesk سعرًا فوريًا آنيًا لـ Zcash مكافئًا للدولار الأمريكي. [مؤشر السعر](https://www.coindesk.com/indices/zcx/) |
-| Integrations | يمكنك قبول مدفوعات Zcash عبر عدد من مزودي الخدمات الخارجيين. [معالجات الدفع](https://z.cash/zcash-for-business/) |
+| Integrations | يمكنك قبول مدفوعات Zcash (Zcash payments) عبر عدد من مزودي الخدمات الخارجيين. [معالجات الدفع](https://z.cash/zcash-for-business/) |
 | Interactive Proof System | آلة تجريدية تمثل الحوسبة على أنها تبادل رسائل بين طرفين: Prover وVerifier. |
 | Investment | تتوفر عدة خيارات مالية للمستثمرين المؤسسيين أو المكاتب العائلية الذين يريدون التعرض لـ Zcash. [القائمة الكاملة](https://z.cash/investors/) |
 | Ironwood | ترقية الشبكة NU6.3، متاحة على الشبكة الرئيسية منذ الكتلة 3,428,143 في 28 يوليو 2026. يضيف Ironwood تجمّعًا محميًا جديدًا مبنيًا على دائرة Orchard المصححة، ويغلق تجمّع Orchard الأصلي، بحيث يمكن لأي شخص التحقق من أن المعروض المتداول سليم. تُحدَّد قواعد الإجماع الخاصة بها في [ZIP 258](https://zips.z.cash/zip-0258). [Ironwood](/zcash-tech/ironwood) |
