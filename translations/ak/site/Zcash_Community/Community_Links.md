@@ -18,7 +18,7 @@ The Zcash community is very active in its community <span translate="no" class="
 
 - [Zcash Nyinaa](https://discord.gg/zcash) - titiriw mpɔtam hɔ server
 - [Zcash Nhwehwɛmu ne Nkɔso](https://discord.gg/xpzPR53xtU) - Protocol ne developer nkɔmmɔbɔ
-- [Zcash Foundation](https://discord.gg/na6QZNd) - fapem updates ne nniso
+- [ZcashFoundation](https://discord.gg/na6QZNd) - fapem updates ne nniso
 - [ZecHub DAO na ɔkyerɛwee](https://discord.gg/zcash) - Mpɔtam hɔ DAO a wɔde mmoa ma
 
 ### <span translate="no" class="notranslate">Mastodon / Decentralized Social</span>

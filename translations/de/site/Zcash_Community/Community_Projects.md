@@ -134,6 +134,8 @@ Live-Plattform für nicht verwahrende Trinkgelder, bei der jedes Trinkgeld als a
 Kollaborative Wallet- und Koordinationsplattform, mit der mehrere Teammitglieder abgeschirmte Zcash-Mittel gemeinsam verwalten können. Sie verwendet FROST-Schwellensignaturen, sodass Gruppen Orchard-Transaktionen gemeinsam autorisieren können, ohne einem einzelnen Teilnehmer die vollständige Kontrolle über die Wallet zu geben.  
 [Besuchen](https://github.com/JustShieldMe/Cyze)
 
+### Konclave
+
 ### Pendrake Watch
 Eine reine Beobachtungs-Desktop-Wallet für Einzelpersonen und Organisationen, die abgeschirmte Mittel überwachen müssen, ohne sie ausgeben zu können. Sie unterstützt die Überwachung von Transaktionen und Salden, Orchard- und Sapling-Notes, das Anzeigen von Memos, historische Fiat-Bewertung, Transaktionsbenachrichtigungen, Wallet-Verschlüsselung und datenschutzorientierte Funktionen für Bildschirmfreigaben.  
 [Besuchen](https://github.com/auzum197/pendrake-watch)

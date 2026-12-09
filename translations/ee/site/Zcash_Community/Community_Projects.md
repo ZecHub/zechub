@@ -134,6 +134,8 @@ Tipping platform si menye asikplɔ-dzralá o, si le dɔ wɔm le esi ma esi la, a
 Gakotoku kple dɔwɔwɔ ƒe ƒoƒoƒe si nana team ƒe memewo geɖe kpɔa ɣaɣla Zcash ƒe gaewo dzi ɖekae. Ezãa FROST threshold signatures, si nana ƒuƒowo ŋu ɖea asi te Orchard gaɖoɖowo te ɖekae, eye ame ɖeka mekpɔa gakotoku la dziɖuɖu blibo o.
 [Yi nàkpɔ](https://github.com/JustShieldMe/Cyze)
 
+### Konclave
+
 ### Pendrake Watch
 Desktop gakotoku si kpɔna ko, si woɖo na amewo kple habɔbɔwo si hiã be woakpɔ ɣaɣla gaewo dzi, gake womate ŋu aɖe wo o. Ekpe ɖe gaɖoɖo kple balance ƒe kpɔkpɔ, Orchard kple Sapling didienuwo, nya kpui [memo] ƒe kpɔkpɔ, fiat ƒe asixɔxɔ le blema, gaɖoɖo ƒe nyalɛɖiwo, gakotoku ƒe ɣaɣlaŋlɔŋlɔ [encryption], kple screen-sharing ƒe nuteƒe siwo tsɔ ɣaɣla de gbã.  
 [Yi nàkpɔ](https://github.com/auzum197/pendrake-watch)
