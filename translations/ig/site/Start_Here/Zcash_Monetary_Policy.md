@@ -2,76 +2,56 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
 </a>
 
-# Amụma Ego Zcash
+# Zcash Iwu gbasara ego [Monetary Policy]
 
-## Nchịkọta
+## Na nkenke
 
-* Zcash nwere ọnụọgụ ZEC nde 21 a kapịrị ọnụ, otu oke ahụ dị ka nke Bitcoin.
-* Kemgbe NU7 malitere ọrụ na 6 November 2026, block ọhụrụ na-abịa ihe dị ka sekọnd 25 ọ bụla ma na-emepụta ZEC 0.52083333.
-* Nke a na-agbakọta ruo ihe dị ka ZEC 1,800 ọhụrụ kwa ụbọchị, otu ọnụọgụ kwa ụbọchị ahụ dị ka tupu NU7.
-* A na-ekesa ụgwọ block ọ bụla: 80% nye onye na-egwụputa, 8% nye Zcash Community Grants, na 12% nye igbe nchekwa akpọchiri akpọchi.
-* A na-ebelata ụgwọ block na ọkara ihe dị ka afọ anọ ọ bụla. A na-atụ anya halving nke na-abịa n’ihe dị ka ngwụcha November 2028.
+- E debere oke kacha elu nke ZEC na **nde 21**, otu oke ahụ dịkwa na Bitcoin.
+- A na-ebelata ụgwọ ọrụ block ọkara ihe dị ka kwa afọ 4. Halving ndị e mere ruo ugbu a bụ nke afọ 2020 na 2024, a na-atụkwa anya nke na-esote na 2028.
+- **network upgrade 7 (NU7)** gbanwere usoro ahụ na block 3,543,405: ugbu a, block na-apụta kwa **sekọnd 25** kama kwa sekọnd 75, nke ọ bụla na-akwụ otu ụzọ n'ụzọ atọ nke ụgwọ ọrụ gara aga. Ọnụọgụ a na-ewepụta kwa ụbọchị ka dị ihe dị ka otu ahụ.
+- Kemgbe NU7, a na-ewepụ **60% nke ugwo Azụmahia [transaction fees]** n'ahịa kama inye ha ndị na-egwụputa. A naghị ebibi ha kpamkpam: e mere protocol ahụ ka o wepụta ha ọzọ site na ụgwọ ọrụ block ndị ga-abịa n'ọdịnihu.
+- **20% nke ụgwọ ọrụ block ọ bụla** na-akwado mmepe gburugburu ebe obibi, ebe 80% nke ọzọ na-aga ndị na-egwụputa.
 
-## Nkọwa bụ Isi
+---
 
-### Gịnị bụ akụnụba nke Zcash?
+## Gịnị bụ akụ na ụba nke Zcash?
 
-Ebe ego Zcash bụ otu ihe ahụ dị ka ọnụọgụ nkeji ego ZEC nde 21 a kapịrị ọnụ nke Bitcoin. Ná nkezi, sekọnd 25 ọ bụla (sekọnd 75 tupu NU7 amalite ọrụ na 6 November 2026), a na-egwụputa [block](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) ọhụrụ n’ime blockchain Zcash, ụgwọ block nke ZEC 0.52083333 na-abanyekwa n’ọrụ. Tupu NU7, ụgwọ ahụ bụ ZEC 1.5625 kwa block; [ZIP 218](https://zips.z.cash/zip-0218) kewara ya ụzọ atọ, ya na oge block, ya mere ọnụọgụ ZEC ọhụrụ kwa ụbọchị agbanwebeghị. Kemgbe NU7, a na-ekesa ZEC 0.52083333 dị ka ndị a: 80% nye onye na-egwụputa (ZEC 0.41666668, tinyere ugwo Azụmahịa), 8% nye Zcash Community Grants (ZEC 0.04166666), na 12% nye igbe nchekwa akpọchiri akpọchi (ZEC 0.06249999), dịka [ZIP 1015](https://zips.z.cash/zip-1015) si dị.
+Zcash nwere oke kacha elu e doziri nke nde 21 ZEC. Mkpụrụ ego ọhụrụ na-abanye n'ahịa naanị dịka ụgwọ ọrụ block, a na-ebelatakwa ụgwọ ọrụ ahụ ọkara dịka usoro a kapịrị ọnụ ruo mgbe e jiri ihe niile dị n'oke ahụ. Ọnụego mmụba na-ebelata na halving nke ọ bụla, dị ka nke Bitcoin.
 
-A na-ebelata ọnụ ahịa ụgwọ block na ọkara ihe dị ka afọ anọ ọ bụla ruo mgbe ZEC nde 21 niile ga-adị n’ọrụ. Mmụba ọnụ ahịa Zcash na-agbaso nke Bitcoin ihe fọrọ nke nta ka ọ bụrụ n’ụzọ zuru oke. Ọ dị mkpa ịma na ka a na-emepụta mkpụrụ ego ọhụrụ, mmụba ọnụ ahịa na-ebelata, na n’oge halving ọ bụla, ọnụego ahụ na-ada nke ukwuu.
+[block](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) bụ nchịkọta Azụmahia ndị a na-agbakwunye na chain site n'aka onye na-egwụputa, onye a na-akwụ ụgwọ ọrụ block tinyere òkè nke ugwo Azụmahia.
 
-## Ihe Oyiyi / Ihe Nlereanya
+## Gịnị gbanwere na NU7
 
-Were ya na e nwere igwe na-enye mkpụrụ ego n’ihu ebe nchekwa a kaa akara. Ebe nchekwa ahụ nwere ZEC nde 21 na mkpokọta, ọ nweghịkwa onye nwere ike itinye otu mkpụrụ ego ọzọ n’ime ya.
+| | Tupu NU7 | Kemgbe NU7 |
+|--|--|--|
+| Oge dị n'etiti block | Sekọnd 75 | Sekọnd 25 |
+| Ọnụọgụ block kwa ụbọchị | 1,152 | 3,456 |
+| Ụgwọ ọrụ kwa block | 1.5625 ZEC | 0.52083333 ZEC |
+| ZEC ọhụrụ kwa ụbọchị | ihe dị ka 1,800 | ihe dị ka 1,800 |
+| Ugwo Azụmahia | A na-akwụ ha niile onye na-egwụputa | 40% nye onye na-egwụputa, 60% ewepụ n'ahịa |
 
-Sekọnd 25 ọ bụla, igwe ahụ na-awụpụ obere ụyọkọ mkpụrụ ego ọhụrụ, ZEC 0.52083333. Onye na-egwụputa nke chọtara block na-ewere 80% nke ụyọkọ ahụ. Zcash Community Grants na-enweta 8%. A na-etinye 12% fọdụrụ n’ime igbe nchekwa.
+Block na-apụta ugboro atọ karịa, ya mere nke ọ bụla na-akwụ otu ụzọ n'ụzọ atọ nke ụgwọ ọrụ ochie. Halving ka na-eme ihe dị ka kwa afọ 4 n'oge nkịtị, n'ihi na a mụbara ọnụọgụ block dị n'etiti ha okpukpu atọ ruo 5,040,000 ([ZIP 218](https://zips.z.cash/zip-0218)). Ịgbada ọnụ ọgụgụ ahụ na-eme ka ngụkọta ya dị ntakịrị karịa ka ọ dị na mbụ: oke dị irè ya na-ejedebe ihe dị ka 0.68 ZEC n'okpuru nde 21.
 
-Ihe dị ka afọ anọ ọ bụla, ụyọkọ ahụ na-adị ọkara nke nha mbụ ya. Nke ahụ bụ halving.
+### Ugwo na Usoro Ịkwado Network
 
-NU7 mere ka ụyọkọ ndị ahụ na-abịa ugboro atọ karịa, ma mee ka nke ọ bụla dị obere ugboro atọ. Ọnụọgụ mkpụrụ ego ọhụrụ kwa ụbọchị nọgidere otu.
+[ZIP 235](https://zips.z.cash/zip-0235) na-ewepụ 60% nke ugwo dị na block ọ bụla n'ahịa. Usoro Ịkwado Network ([ZIP 237](https://zips.z.cash/zip-0237)) na-edekọ ngụkọta uru e wepụrụ ma na-agbakwunye obere akụkụ ya na ụgwọ ọrụ block ọ bụla ozugbo mwepụta ọzọ malitere. E debere mmalite nke a ka ọ dị anya n'ọdịnihu, na block 8,939,664, ya mere ọ naghị emetụta mwepụta ego taa. Ebumnuche ya bụ ime ka mwepụta ego n'ogologo oge dabere na usoro halving kama ikwe ka ugwo e wepụrụ pụọ kpamkpam.
 
-## Nkọwa Miri Emi
+## Ebe ụgwọ ọrụ block na-aga
 
-### ZEC ọhụrụ kwa ụbọchị, oge nke ọ bụla
+| Òkè | Onye na-anata ya |
+|--|--|
+| 80% | Ndị na-egwụputa |
+| 8% | Zcash Community Grants (ZCG) |
+| 12% | Ego ndị ji mkpụrụ ego na-achịkwa |
 
-Halving na-ebelata ụgwọ kwa block. Block ndị na-eme ngwa ngwa (Blossom na 2019, NU7 na 2026) na-ebelatakwa ụgwọ kwa block, yana oge block, ya mere ha na-eme ka ọnụọgụ kwa ụbọchị nọgide otu.
+Usoro nkwado ego abụọ a ga-aga n'ihu ruo halving nke atọ ([ZIP 214](https://zips.z.cash/zip-0214), [ZIP 1016](https://zips.z.cash/zip-1016)). Tupu ọnwa Nọvemba 2024, ego mmepe mbụ na-enweta 20% n'okpuru [ZIP 1014](https://zips.z.cash/zip-1014), e kewara ya n'etiti òtù 3. Lee [Zcash Ego Mmepe](/start-here/development-fund) ka ị mata otu e si eji ego ahụ.
 
-| Oge | Oge block | Ụgwọ kwa block | ZEC ọhụrụ kwa ụbọchị |
-|:--|:--|:--|:--|
-| Oge mmalite, 2016 ruo 2019 | sekọnd 150 | ZEC 12.5 | 7,200 |
-| [Blossom](/zcash-tech/blossom), Dec 2019 ruo Nov 2020 | sekọnd 75 | ZEC 6.25 | 7,200 |
-| Halving nke mbụ ([Canopy](/zcash-tech/canopy)), Nov 2020 ruo Nov 2024 | sekọnd 75 | ZEC 3.125 | 3,600 |
-| Halving nke abụọ ([NU6](/zcash-tech/nu6)), Nov 2024 ruo Nov 2026 | sekọnd 75 | ZEC 1.5625 | 1,800 |
-| [NU7](/zcash-tech/nu7), Nov 2026 ruo ngwụcha 2028 | sekọnd 25 | ZEC 0.52083333 | 1,800 |
-| Halving nke atọ, a na-atụ anya ya na ngwụcha Nov 2028 | sekọnd 25 | ọkara nke ụgwọ dị ugbu a | ihe dị ka 900 |
+## Akụrụngwa
 
-A na-enweta ọnụ ọgụgụ kwa ụbọchị nke ọ bụla site n’ịmụba ụgwọ kwa block na ọnụ ọgụgụ block dị n’otu ụbọchị (sekọnd 86,400 kewara site n’oge block). Oge block n’ezie na-adịgasị ntakịrị, ya mere ọnụọgụ a na-ewepụta kwa ụbọchị na-agbanwe ntakịrị gburugburu ọnụọgụ ndị a.
+[ZIP 259: network upgrade 7](https://zips.z.cash/zip-0259)
 
-### Mgbe halving nke na-abịa ga-eme
+[ZIP 218: Oge etiti block nke sekọnd 25](https://zips.z.cash/zip-0218)
 
-NU7 mere ka block na-abịa ugboro atọ karịa, ya mere nọmba block nke halving na-abịa gbanwere. E debere halving na-abịa maka block 6,132,390; a na-atụ anya ya n’ihe dị ka ngwụcha November 2028 ([ZIP 259](https://zips.z.cash/zip-0259)). Edemede ochie na-egosi block 4,406,400. Nọmba ahụ ziri ezi tupu NU7.
+[ZIP 237: Usoro Ịkwado Network](https://zips.z.cash/zip-0237)
 
-### Ugwo na Usoro Ịkwado Nkwụsi Ike Netwọk
-
-Kemgbe NU7, a na-ewepụ 60% nke ugwo Azụmahịa dị na block ọ bụla n’ọrụ ma debe ya n’ime nchekwa ọha. Malite na block 8,939,664, nke a na-atụ anya n’ihe dị ka February 2031, block ọ bụla ga-akwụ ndị na-egwụputa akụkụ a kapịrị ọnụ nke nchekwa ahụ, gbakwunyere ụgwọ block nkịtị. Oke mkpụrụ ego nde 21 agaghị agbanwe. Ibe [Network Sustainability Mechanism](/zcash-tech/network-sustainability-mechanism) na-akọwa otú o si arụ ọrụ.
-
-## Ibe Ndị Njikọ
-
-- [NU7](/zcash-tech/nu7): network upgrade nke wetara block nke sekọnd 25 na ụgwọ block dị ugbu a.
-- [Network Sustainability Mechanism](/zcash-tech/network-sustainability-mechanism): ebe 60% nke ugwo block ọ bụla na-aga na mgbe ọ na-alọghachi.
-- [Development Fund](/start-here/development-fund): akụkọ banyere òkè mmepe nke ụgwọ block.
-- [Network Upgrades](/start-here/network-upgrades): network upgrade Zcash niile, tinyere ụbọchị na nọmba block ha.
-- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): nzukọ na-enweta òkè 8% ahụ.
-- [Ndị nwe pool ịgwụputa Zcash](/using-zcash/zcash-mining-pools): ebe ọtụtụ ndị na-egwụputa si enweta òkè ha n’ụgwọ block.
-
-### Akụ Ndị E Ji Eme Nnyocha
-
-[Gịnị bụ akụ na ụba nke Zcash?](https://z.cash/support/faq/#:~:text=Zcash's%20monetary%20base%20is%20the,3.125%20ZEC%20comes%20into%20circulation.)
-
-[ZIP 218: Oge Dị N’etiti Ihe Mgbaru Ọsọ Block Sekọnd 25](https://zips.z.cash/zip-0218)
-
-[ZIP 259: Itinye NU7 Network Upgrade](https://zips.z.cash/zip-0259) n’ọrụ
-
-[ZIP 1015](https://zips.z.cash/zip-1015)
-
-**Emelitere ikpeazụ:** November 2026
+[Gịnị bụ akụ na ụba nke Zcash?](https://z.cash/support/faq/)
