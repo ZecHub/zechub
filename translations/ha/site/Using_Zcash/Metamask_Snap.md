@@ -1,186 +1,110 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
-</a>
+# MetaMask Zcash Snap Jagorar Haɗawa
 
-# Jagorar Haɗa MetaMask Zcash Snap
+Ku yi amfani da ZEC masu kariya ta sirri (shielded) daga cikin MetaMask. Zcash Snap, wanda ChainSafe suka gina, Hacken suka tantance, kuma aka jera shi a cikin kundin Snaps na hukuma na MetaMask, yana ƙara asusun Zcash a cikin wallet ɗinku na yanzu. Ba kwa buƙatar wata manhajar Zcash ta daban.
 
-> Riƙe kuma aika ZEC masu kariya ta sirri daga ƙarin manhajar burauzar MetaMask, ta amfani da Zcash Snap na ChainSafe da wallet ɗin yanar gizo na WebZjs.
-
-## A Taƙaice
-
-* ChainSafe Zcash Snap yana ƙara ZEC masu kariya ta sirri zuwa MetaMask a kwamfutar tebur (Chrome, Edge, Firefox). Ba a buƙatar wata manhajar Zcash dabam.
-* Ana samar da makullin Zcash ɗinku daga jumlolin dawowa da wallet na MetaMask. Wannan jimla ɗaya yanzu tana kare ETH ɗinku da ZEC ɗinku.
-* Kuna sarrafa ZEC ta wallet ɗin WebZjs a webzjs.chainsafe.dev, ba cikin jerin kadarorin MetaMask ba.
-* Asusunku yana samun adireshin bai ɗaya, don haka masu aikawa suna biyan ku ta pool mafi kariya ta sirri da suke tallafawa.
-* Ku cika wallet ɗin ta hanyar yin swap (misali, ETH zuwa ZEC) ko cire ZEC daga wani dandali na cinikin kudaden dijital zuwa adireshin karbar kudi mai kariya ta sirri.
-* Maido da wallet: sake shigar da MetaMask da Snap, sannan ku shigo da jumlolin dawowa da wallet ɗin da kuke da su.
-
-## Babban Bayani
-
-MetaMask Snap ƙarin manhaja ce ƙarama mai zaman kanta a keɓaɓɓen yanayi, wadda ke koya wa MetaMask sabuwar sarkar tubalan. Zcash Snap, wanda ChainSafe ya gina kuma Hacken ta tantance, yana ba MetaMask damar samar da makullan Zcash daga jumlolin dawowa da wallet ɗinku na yanzu da kuma sanya hannu kan mu'amalar kudi ta Zcash.
-
-MetaMask da kansa ba ya nuna ma'aunin ZEC. Maimakon haka, wallet ɗin yanar gizo na WebZjs yana haɗuwa da Snap, yana daidaita bayanai da hanyar sadarwar Zcash ta uwar garken lightwalletd, sannan yana nuna adireshoshinku da ma'auninku. Ana lissafa proofs masu kariya ta sirri a cikin burauzarku da WebAssembly, shi ya sa aika kuɗi kan ɗauki ɗan lokaci.
-
-Matakan da ke ƙasa sun ƙunshi shigar da Snap, haɗa WebZjs, cika wallet da kuɗi, aikawa da karɓa, da kuma duba sassan adireshin bai ɗaya.
-
-## Cikakkiyar Jagora
-
-Don ganin cikakken bayani kan matakan da kuma misali na gani, ku kalli wannan [**jagorar YouTube**](https://www.youtube.com/watch?v=UJh9Ilkohdw): 
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/UJh9Ilkohdw"
-    title="Yadda ake amfani da ZEC a kan Metamask"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
+<div>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="How to use ZEC on Metamask"></iframe>
 </div>
-     
 
-MetaMask yanzu yana tallafa wa **Zcash masu kariya ta sirri (ZEC)** ta hanyar **ChainSafe-ɗin da Zcash Snap suka haɓaka**, yana ba ku damar aikawa, karɓa, da sarrafa ZEC masu sirri kai tsaye cikin wallet ɗin burauzarku. **Hacken** ta tantance shi kuma an jera shi a **Jerin Snaps na hukuma na MetaMask**; ba ya buƙatar **wata manhajar Zcash dabam** - MetaMask da Snap kaɗai ake buƙata.
+## Kafin ku fara
 
----
+- **MetaMask a kwamfuta.** Ƙarin manhajar Chrome, Edge ko Firefox, tare da [sabon sigar](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) domin tallafa wa Snaps.
+- **Jumlar dawo da wallet da aka yi wa ajiyar kwafi.** Snap yana samo maɓallan Zcash ɗinku daga asusun MetaMask ɗinku.
+- **Kyakkyawar haɗin intanet.** Wallet ɗin yana buƙatar daidaitawa da cibiyar sadarwar Zcash.
+- **Kuɗaɗe.** ETH don swap zuwa ZEC, ko ZEC da aka cire daga dandali na cinikin kudaden dijital (exchange).
 
-## **Abubuwan da ake buƙata**
+> **Ku kiyaye jumlar dawo da wallet ɗinku.** Tana sarrafa duka ETH ɗinku da ZEC ɗinku.
 
+## 1. Sanya Zcash Snap
 
-> [**Ƙarin manhajar MetaMask**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) (na kwamfutar tebur kawai) - Chrome, Edge, ko Firefox.
-> Asusun MetaMask - An adana jumlolin dawowa da wallet; Snap yana samar da makullan Zcash daga gare su.  
-> Haɗin Intanet mai ƙarfi - Don daidaita bayanai da hanyar sadarwar Zcash.  
-> Kuɗi - ETH don yin swap zuwa ZEC ko ZEC daga dandali na cinikin kudaden dijital.
+1. Buɗe [MetaMask Kundin Snaps](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).
+2. Nemo **Zcash Shielded Wallet** (wanda aka jera kuma da sunan **WebZjs Zcash Snap**), wanda ChainSafe suka wallafa.
+3. Danna **Ƙara zuwa MetaMask**.
+4. Bincika kuma amince da izinin: **Sarrafa asusun Zcash** da **Ajiye bayanai a na'urarka**.
 
-> **Shawara:** Ku kare jumlolin dawowa da wallet na MetaMask - suna sarrafa ETH da ZEC.
+![Installing the Zcash Snap from the MetaMask Snaps Directory](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
----
+## 2. Ƙara cibiyar sadarwa (zaɓi ne)
 
-## **1. Shigar da Zcash Snap**
+Ƙara cibiyar sadarwa zaɓi ne. Hakan yana ba MetaMask bayanan cibiyar sadarwa da hanyoyin zuwa masu bincike. A cikin MetaMask, zaɓi **Ƙara cibiyar sadarwa** sannan ku shigar da ƙimomin da ke ƙasa.
 
-1. Je zuwa **Jerin Snaps na MetaMask**[](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/).  
-2. Nemo [**"Zcash Wallet na WebZjs"**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) ko [**"WebZjs Zcash Snap"**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/).  
-3. Danna **Shigar/Ƙara zuwa MetaMask**.
-4. Amince da izini kamar:
-   ```
-      Manage Zcash accounts 
-      Store data on your device
-   ```
+**BNB Smart Chain**
 
-![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+| Fage | Ƙima |
+| --- | --- |
+| Suna | BNB Smart Chain |
+| URL na RPC | `https://bsc-dataseed.binance.org` |
+| ID na Chain | 56 |
+| Alama | BNB |
+| Mai binciken block | `https://bscscan.com` |
 
+![Adding a custom network in MetaMask](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
 
----
+**Zcash Mainnet**
 
-## **2. (Na zaɓi) Ƙara Hanyar Sadarwar Zcash**
+| Fage | Ƙima |
+| --- | --- |
+| Suna | Zcash Mainnet |
+| URL na RPC | `https://zjs.zec.rocks` |
+| Alama | ZEC |
 
-A cikin MetaMask, zaɓi **Ƙara Hanyar Sadarwa** sannan ku shigar da:
+`https://zjs.zec.rocks` sabar WebZjs mai jituwa da (gRPC-web) ce ta lightwalletd, wadda zec.rocks (@emersonian) ke gudanarwa. Don testnet, ku yi amfani da `https://zjs.zec.rocks/testnet`. Idan kuna ɗaukar nauyin wallet ɗin yanar gizo na WebZjs da kanku, saita wannan ƙima zuwa `LIGHTWALLETD_PROXY`.
 
-Don **SmartChain na BNB**;
-```markdown
--  Name: BNB Smart Chain
--  RPC URL: https://bsc-dataseed.binance.org
--  Chain ID: 56
--  Symbol: BNB
--  Block Explorer URL: https://bscscan.com
-```
-Wannan yana ba da damar nuna bayanan hanyar sadarwa da hanyoyin mahaɗin mai bincike.
-![Add-a-custom-Net....](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
+## 3. Haɗa da wallet ɗin WebZjs
 
-Don **Babban Hanyar Sadarwar Zcash**;
-```markdown
-- Name: Zcash Mainnet  
-- RPC URL: https://zjs.zec.rocks 
-- Symbol: ZEC
-```
-`https://zjs.zec.rocks` uwar garken lightwalletd ne mai jituwa da WebZjs (gRPC-web), wanda [zec.rocks](https://zec.rocks) (@emersonian) ke sarrafawa. Don testnet, ku yi amfani da `https://zjs.zec.rocks/testnet`. Idan kuna tafiyar da wallet ɗin yanar gizo na WebZjs da kanku, wannan ita ce ƙimar da za ku saita wa `LIGHTWALLETD_PROXY`.
+1. Je zuwa [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).
+2. Danna **Haɗa MetaMask Snap**.
 
----
+![WebZjs wallet connection screen](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
-## **3. Haɗa da Wallet ɗin ChainSafe WebZjs**
+3. Amince da haɗin a cikin MetaMask.
+4. Bincika taƙaitaccen bayanin asusunku, wanda ke nuna Unified Address ɗinku da adireshin karɓar kuɗi bayyane ga jama'a (transparent).
+5. Jira har sai an kammala daidaitawa kafin ku yi amfani da wallet ɗin.
 
-1. Ziyarci [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).  
-2. Danna **Haɗa MetaMask Snap**.  
+![Account summary with Unified and Transparent addresses](/content-images/r17c_Mhdel-f4963826d5.webp)
 
-![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+## 4. Sanya kuɗi a wallet ɗinku
 
-3. Amince da haɗin.  
-4. Duba taƙaitaccen bayani kan asusun Zcash ɗinku, wanda ya haɗa da:
-   - Adireshoshin bai ɗaya da adireshin bayyane ga jama'a
+- **Ku yi swap ETH zuwa ZEC.** Ku yi amfani da sabis kamar LeoDex sannan ku aika ZEC zuwa adireshin karɓar kuɗi mai kariya ta sirri (address).
+- **Cire kuɗi daga dandali na cinikin kudaden dijital.** Ku aika ZEC ɗin da kuka saya zuwa adireshin karɓar kuɗi mai kariya ta sirri na WebZjs.
 
-![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
+![Swapping ETH for ZEC with LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
+> **Ku ci gaba da kariya ta sirri.** Ku yi amfani da adireshin karɓar kuɗi mai kariya ta sirri domin samun cikakken sirrin kudi (privacy).
 
-5. Jira har sai an kammala daidaita bayanai.
+## 5. Aika da karɓar ZEC
 
+1. A cikin WebZjs, buɗe **Canja Ma'auni (Transfer Balance)**.
+2. Shigar da **adireshin karɓar kuɗi mai kariya ta sirri na wanda zai karɓa** da **adadin kuɗi**.
 
+![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
+3. Tabbatar da mu'amalar kuɗi (transaction) ta hanyar sanya hannu a kanta cikin MetaMask.
 
----
+Kuɗin da kuka karɓa za su bayyana a cikin WebZjs bayan an tabbatar da mu'amalar kuɗin.
 
-## **4. Cika Wallet ɗinku**
+## 6. Tabbatarwa da magance matsaloli
 
-> **Yin swap ETH -> ZEC** - Ku yi amfani da ayyuka kamar **LeoDex** sannan ku aika kuɗin zuwa adireshin karbar kudi mai kariya ta sirri.  
-> **Cire kuɗi daga dandali na cinikin kudaden dijital** - Ku cire ZEC da kuka saya zuwa adireshin karbar kudi mai kariya ta sirri na WebZjs.  
+MetaMask ba ya nuna ZEC kai tsaye, don haka ku duba **WebZjs** domin ganin sabunta ma'aunin kuɗinku. Idan wani abu bai yi daidai ba:
 
-![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
+- Tabbatar cewa kun sanya ChainSafe Snap na hukuma.
+- Duba cewa saitunan cibiyar sadarwarku daidai ne.
+- Duba cewa tsarin adireshin daidai ne.
+- Ku sake haɗawa da **Haɗa Snap** idan ya zama dole.
 
+> **Shawarar tsaro.** Ku sanya ChainSafe Snap da aka tantance kawai, sannan ku bincika izininsa kafin ku amince da su.
 
-> => Ku yi amfani da adireshoshin (z) masu kariya ta sirri don samun **cikakken sirrin kudi**.
+## 7. Duba sassan adireshinku
 
----
+1. Buɗe sashen **Karɓa**. Ana nuna Unified Address ɗinku ta tsohuwa.
+2. Kwafe shi sannan ku liƙa shi a sandar bincike ta [ZecBlock](https://zecblock.com).
+3. Mai binciken yana jera dukkan sassan Unified Address ɗin: **Orchard**, **Sapling** da adireshoshin bayyane ga jama'a (transparent).
 
-## **5. Aika / Karɓar ZEC**
+![Unified Address components in the block explorer](/content-images/SyPR2f2_gg-3907c5bf58.webp)
 
-1. A cikin **WebZjs**, je zuwa **Canja Ma'auni**.  
-2. Shigar da:
-```
-   - Shielded recipient address  
-   - Amount
-```
-   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
+## Abubuwan da ya kamata ku sani
 
-4. Tabbatar da mu'amalar kudi a cikin MetaMask (ku sanya wa mu'amalar kudin hannu).  
-5. Kuɗin da aka karɓa za su bayyana a cikin WebZjs bayan tabbatarwa.
-
----
-
-## **6. Tabbatarwa / Magance Matsaloli**
-
-> Ku duba **WebZjs** don ganin ma'aunin kuɗi da aka sabunta **(MetaMask bai jera ZEC kai tsaye ba)** .  
-> Idan matsala ta taso:
-  ```
-  - Confirm you have the official ChainSafe Snap.  
-  - Check correct network settings.  
-  - Ensure correct address format.  
-  - Reconnect via **Connect Snap** if needed.
-  ``` 
-
-> **Shawarar Tsaro:** Ku shigar da **ChainSafe Snap da aka tantance** kawai; ku duba izini kafin amincewa.
-
----
-
-## **7. Duba Sassan Adireshi**
-
-1. Je zuwa sashen **Karɓa** - Adireshin bai ɗaya naku zai bayyana kai tsaye.  
-2. Kwafi Adireshin bai ɗaya sannan ku ziyarci **Mai Binciken Block na Zcash**[](https://mainnet.zcashexplorer.app/).  
-3. Manna Adireshin bai ɗaya a sandar bincike.  
-4. Yanzu za ku ga dukkan sassan Adireshin bai ɗaya, waɗanda suka haɗa da:
-``` 
-   Orchard Address  
-   Sapling Address  
-   Transparent Address
-``` 
-
-![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
-
-
-
----
-
-## **Ƙarin Bayani**
-
-> Ku yi amfani da **sabuwar sigar MetaMask**[](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) - sigar da aka fitar ga jama'a tana tallafa wa Snaps.  
-> Proofs masu kariya ta sirri na iya ɗaukar lokaci, WebAssembly ne ke yin lissafin a cikin burauza.  
-> Maido da wallet yana da sauƙi, ku shigar da MetaMask da Snap, sannan ku shigo da jumlolin dawowa da wallet ɗin da kuke da su.  
-> Snap yana zaɓar **ZEC mai kariya ta sirri** kai tsaye; adireshoshin bayyane ga jama'a **ba su ne abin da aka fi mayar da hankali a kai ba**.  
-> Ku yi amfani da [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app) don tabbatar da mu'amalar kudi.
+- Proofs na kariya ta sirri na iya ɗaukar ɗan lokaci. WebAssembly yana gudanar da lissafin a cikin burauzarku.
+- Maido da wallet abu ne mai sauƙi: ku sanya MetaMask da Snap, sannan ku shigo da seed phrase ɗinku na yanzu.
+- Snap yana zaɓar ZEC masu kariya ta sirri ta tsohuwa. Ba ya mai da hankali kan adireshoshin bayyane ga jama'a.
+- Ku yi amfani da [zecblock.com](https://zecblock.com) don tabbatar da mu'amalar kuɗi.

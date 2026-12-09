@@ -1,147 +1,87 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Full_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Full Node
+# Cikakkun nodes (Full Nodes)
 
-## Takaitaccen bayani
+Full node yana riƙe da cikakken kwafin Zcash sarkar tubalan (blockchain) kuma yana duba kowane sabon tubalin bayanai (block) da mu'amalar kudi (transaction) bisa ƙa'idojin yarjejeniyar nodes (consensus). Idan kuka gudanar da naku, kuna tabbatar da chain da kanku maimakon ku dogara ga sabar wani.
 
-- Full node yana adana cikakken kwafin Zcash sarkar tubalan (blockchain) na Zcash kuma yana duba kowane sabon tubalin bayanai (block) da mu'amalar kudi (transaction) bisa ƙa'idojin yarjejeniyar nodes (consensus).
-- Zebra (`zebrad`) ne node ɗin da ya kamata a girka a yau. Zakura wani aiwatarwa ne na biyu, wanda aka samar daga Zebra.
-- An dakatar da zcashd. An kai matakin dakatarwa na Ƙarshen Tallafi (End-of-Support) a ranar 18 ga Yuli 2026, a tsayin tubalan 3417100, kuma waɗannan nodes ba sa farawa kuma.
-- Yanzu node da wallet shirye-shirye ne dabam. [Zallet](https://github.com/zcash/zallet) yana aiki da node kuma yana riƙe da makullai.
-- Gudanar da node na kanku yana ba ku damar tantance bayanai da kanku, kuma yana kawar da buƙatar amincewa da sabar wani.
+## A taƙaice
 
-## Bayani kan Muhimman Abubuwa
+<FaqGlance items='[{"label":"Zebra · Wanda aka ba da shawara","text":"Zcash Foundation, an rubuta shi da Rust. Aiwatarwa mai zaman kanta. Wallet ɗinsa daban yake (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · Madadin","text":"Valar Group tare da Project Tachyon. Reshen Zebra mai jituwa da yarjejeniyar nodes, wallet ɗinsa daban yake.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · An daina amfani da shi","text":"Electric Coin Company. Aiwatarwa ta asali mai haɗa wallet a cikinta. An dakatar da shi a ranar 18 ga Yuli, 2026.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
 
-Full node manhaja ce da ke tafiyar da cikakken kwafin sarkar tubalan cryptocurrency, tana ba ku damar amfani da fasalullukan tsarin.
+> **Wanne za a yi amfani da shi:** Ku girka Zebra (`zebrad`) a yau. An daina amfani da zcashd: an kai matsayin dakatarwa a ƙarshen tallafi a ranar 18 ga Yuli, 2026, a tsayin tubalin bayanai 3417100, kuma waɗannan nodes ba sa sake farawa. Yanzu node da wallet shirye-shirye ne daban-daban, kuma Zallet yana aiki tare da node kuma yana adana makullai.
 
-Tana riƙe da cikakken tarihin kowace mu'amalar kudi da ta faru tun daga farko, don haka tana iya tantance ingancin sabbin mu'amalolin kudi da tubalan bayanai da ake ƙarawa cikin sarkar tubalan.
+## Daidaitawa da buƙatu
 
-## Nau'ikan Nodes
+| | Zebra | Zakura |
+|---|---|---|
+| **Sabuwar sigar** | 7.0.0 (30 Oktoba, 2026) | 1.8.3 (5 Nuwamba, 2026) |
+| **Daidaitawa na farko** | Daga farkon sarkar, kusan awa 20 bisa kwatancen da Zakura ya yi da kansa | Kusan sau 5 da sauri, bisa ga Zakura |
+| **Saurin farawa** | Babu | Hotunan chain: cikakken tari yana ɗaukar kusan minti 37, wanda aka rage yana ƙasa da minti 2 |
+| **Faifan ajiya (mainnet)** | Kusan 300 GB, kuma yana ƙaruwa | Kusan 11 GB da hoton chain da aka rage |
+| **Kayan aiki** | Ana ba da shawarar cores 4 da RAM 16 GB (mafi ƙaranci cores 2 da GB 4) | Duba [jagorar saukewa](https://zakura.com/download/) |
+| **Tashoshi** | 8233 mainnet, 18233 testnet | Tashoshin protocol iri ɗaya |
+| **Ƙari** | [Zebra Full Node](/zcash-tech/zebra-full-node) | [Zakura Node](/zcash-tech/zakura-node) |
+
+Gudun daidaitawa da lokutan hotunan chain na Zakura alkaluman aikin ne da kansa, ba sakamakon gwaje-gwaje masu zaman kansu ba.
+
+> **Haɓakawa zuwa NU7:** An kunna NU7 a mainnet a ranar 6 ga Nuwamba, 2026, a tsayin tubalin bayanai 3,543,405, kuma Zebra 7.0.0 yana tallafa masa. Dole ne nodes na mainnet su yi amfani da sigar da ke tallafa wa NU7 domin su bi chain ɗin yarjejeniyar nodes. A karon farko da aka kunna shi, Zebra 7 yana sauya tsarin bayanansa daga v28 zuwa v29 ba tare da sake daidaitawa ba, amma Zebra 6.x ba zai iya karanta v29 ba, don haka komawa ga tsohuwar siga na nufin sake daidaitawa gaba ɗaya. Ku yi wa kundin adireshi na `state/v28` kwafin ajiya kafin haɓakawa. Ku duba [Zebra sakin sigogi](https://github.com/ZcashFoundation/zebra/releases) domin sanin sigar yanzu.
+
+## Ayyukan full node
+
+Full node yana gudanar da cikakken kwafin blockchain kuma yana ba ku damar amfani da fasalolin protocol ɗin. Yana riƙe da cikakken tarihin kowace mu'amalar kudi tun farkon chain, saboda haka yana iya tabbatar da ingancin sabbin mu'amaloli da tubalan bayanai yayin da ake ƙara su.
+
+## Aiwatarwa daban-daban
 
 ### Zebra
 
-Zebra aiwatarwa ce mai zaman kanta, shirye don amfani a samarwa, ta full node na tsarin Zcash, wadda Zcash Foundation suka ƙirƙira kuma aka rubuta da Rust. Da yake an dakatar da zcashd, ana ba da shawarar amfani da Zebra (`zebrad`) a matsayin full node don sabbin tsarin girkawa.
+Zebra full node ne mai zaman kansa, wanda yake shirye don amfani a aikace, wanda Zcash Foundation ya ƙirƙira kuma aka rubuta da Rust. Yana tantance tubalan bayanai da mu'amaloli, yana shiga cikin hanyar sadarwar tsakanin abokan hulɗa, kuma yana samar da hanyar RPC ga manhajoji.
 
-Zebra yana tantance tubalan bayanai da mu'amalolin kudi, yana shiga cikin hanyar sadarwar tsara-da-tsara, kuma yana samar da mahaɗin RPC ga manhajoji. Wallet yanzu wani ɓangare ne dabam: [Zallet](https://github.com/zcash/zallet) yana aiki da Zebra node kuma yana sarrafa makullai da ma'aunin kuɗi. Wannan ya maye gurbin zcashd, wanda ya haɗa node da wallet a cikin tsari guda.
+Wallet wani ɓangare ne na daban: [Zallet](https://github.com/zcash/zallet) yana aiki tare da node na Zebra kuma yana sarrafa makullai da ma'auni. Wannan ya maye gurbin zcashd, wanda ya haɗa node da wallet a cikin tsari guda.
 
-Don yi wa wallet ɗin haske mai kariya ta sirri hidima, node yana aiki tare da manhajar tsara fihirisa, ko dai tsohuwar [lightwalletd](https://github.com/zcash/lightwalletd) ko sabuwar [Zaino](https://zechub.wiki/zcash-tech/zaino).
+Domin yi wa wallet marasa nauyi masu kariya ta sirri hidima, node yana aiki tare da manhajar tsara bayanai: [lightwalletd](https://github.com/zcash/lightwalletd) da aka daɗe ana amfani da ita ko sabuwar [Zaino](/zcash-tech/zaino).
 
-Ku tabbata kun karanta littafin Zebra don umarnin saitawa, kuma ku shiga sabar R&D ta Discord don samun tallafi.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[Littafin Zebra](https://zebra.zfnd.org)
-
-Duba [Zebra Full Node](/zcash-tech/zebra-full-node) don matakan girkawa, daidaitawa da buƙatun kayan aiki.
+- [GitHub](https://github.com/ZcashFoundation/zebra/)
+- [Littafin Zebra](https://zebra.zfnd.org), domin umarnin saitawa
+- [Zebra Full Node](/zcash-tech/zebra-full-node): matakan girkawa, saituna da buƙatun kayan aiki
 
 ### Zakura
 
-Zakura full node ce ta biyu mai bin yarjejeniyar nodes, wadda aka samar daga Zebra kuma Valar Group suka haɓaka tare da Project Tachyon. Tana bin ƙa'idojin tsarin iri ɗaya, kuma tana ƙara saurin daidaita bayanai, rage bayanan tubalan da adanawa, da shimfiɗar dacewa da RPC ta zcashd. Duba [Zakura Node](/zcash-tech/zakura-node).
+Zakura full node ne na biyu mai jituwa da yarjejeniyar nodes, wanda aka samo daga Zebra kuma Valar Group tare da Project Tachyon suke haɓakawa. Yana bin ƙa'idojin protocol iri ɗaya kuma yana ƙara saurin daidaitawa, rage tubalan bayanai da kuma tsarin dacewa da RPC na zcashd. Duba [Zakura Node](/zcash-tech/zakura-node).
 
-### zcashd (an dakatar)
+### zcashd (an daina amfani da shi)
 
-> **Bayani:** An dakatar da zcashd. Electric Coin Company [sun sanar da dakatar da amfani da shi](https://z.cash/support/zcashd-deprecation/), kuma an kai matakin dakatarwa ta atomatik na Ƙarshen Tallafi a ranar 18 ga Yuli 2026, a tsayin tubalan 3417100. Duk node ɗin zcashd 6.20.0 da ba a gyara ba ya tsaya a wannan tsayin kuma ya ƙi sake farawa, kuma manhajar ba ta goyon bayan NU6.3. Ku yi amfani da Zebra. Idan kuna da zcashd `wallet.dat`, ku bi [Jagorar Hijira: zcashd zuwa zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **An daina amfani da zcashd.** Electric Coin Company [ya sanar da ƙarewar amfani da shi](https://z.cash/support/zcashd-deprecation/). An kai matsayin dakatarwa ta atomatik a ƙarshen tallafi a ranar 18 ga Yuli, 2026, a tsayin tubalin bayanai 3417100: kowane node na zcashd 6.20.0 da ba a gyara ba ya tsaya a wannan tsayin kuma ya ƙi sake farawa, kuma manhajar ba ta tallafa wa NU6.3. Ku yi amfani da Zebra. Idan kuna da zcashd `wallet.dat`, ku bi [Jagorar Ƙaura: zcashd zuwa zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd shi ne ainihin aiwatarwar Full Node ta Zcash, wadda Electric Coin Company suka haɓaka kuma suka kula da ita. An bar umarnin gina manhajar da ke ƙasa don tunani da kuma taimaka wa masu gudanarwa su yi ƙaura daga zcashd.
+zcashd shi ne full node na asali na Zcash, wanda Electric Coin Company suka haɓaka kuma suka kula da shi, kuma yana ba manhajoji damar amfani da ayyukansa ta hanyar RPC. [lightwalletd](https://github.com/zcash/lightwalletd) misali ne na manhajar da aka gina bisa full node domin masu haɓaka manhaja su iya samar da wallet marasa nauyi masu kariya ta sirri, waɗanda suka dace da wayoyin hannu, ba tare da yin magana kai tsaye da node ba. Bayani: [Littafin zcashd](https://zcash.github.io/zcash/).
 
-zcashd yana samar da wasu API ta mahaɗinsa na RPC. Waɗannan API suna ba da ayyukan da ke ba manhajojin waje damar hulɗa da node ɗin.
+## Dalilan gudanar da naku node
 
-[lightwalletd](https://github.com/zcash/lightwalletd) misali ne na manhajar da ke amfani da full node don bai wa masu haɓaka manhaja damar gina da kula da wallet ɗin haske masu kariya ta sirri da suka dace da wayoyin hannu, ba tare da yin hulɗa kai tsaye da zcashd ba.
+- **Lafiyar hanyar sadarwa.** Kowane node yana tallafa wa rarraba iko, yana taimakawa hana masu adawa da hanyar sadarwa yin iko da ita, kuma yana sa hanyar sadarwar ta jure wasu nau'ikan tangarda. Masu samar da jerin DNS suna fitar da jerin nodes masu aminci domin mu'amaloli su yaɗu.
+- **Tabbatarwa mai zaman kanta.** Kuna duba kowace mu'amalar kudi da kowane tubalin bayanai da kanku, wanda ke kauce wa wasu haɗurran sirrin kudi da ka iya tasowa idan kun yi amfani da sabis na wani ɓangare domin ya tabbatar muku.
+- **Haɗi mai zaman sirri.** Naku node na iya haɗuwa da hanyar sadarwa ta [Tor](https://zcash.github.io/zcash/user/tor.html), sannan sauran masu amfani su iya isa ga node ɗinku a asirce ta adireshin .onion ɗinsa.
+- **Hakar kudaden dijital.** Masu hakar ma'adinan crypto suna buƙatar full node domin RPC na hakar kudaden dijital kamar `getblocktemplate` da `getmininginfo`. Duba [Jagorar Hakar Kudaden Dijital](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) ko shafin Community Forum na [Zcash Masu Hakar Ma'adinai](https://forum.zcashcommunity.com/c/mining/13).
+- **Bayanan hanyar sadarwa.** Misalan dandamali: [Zcash Mai Binciken Tubalan](https://mainnet.zcashexplorer.app) da [Coin Metrics](https://docs.coinmetrics.io/info/assets/zec). Haka kuma kuna iya taimakawa ta hanyar gudanar da gwaje-gwaje, ba da shawarwarin ingantawa da samar da ma'aunai.
 
-[Cikakken jerin umarnin RPC da ake tallafawa](https://zcash.github.io/rpc/)
+## Kurakurai da ake yawan yi
 
-[Littafin zcashd](https://zcash.github.io/zcash/)
+- Gina ko girka zcashd da tsammanin samun node mai aiki. An dakatar da zcashd a tsayin ƙarewar amfani da shi, kuma ba zai sake farawa ba.
+- Gudanar da node da ɗauka cewa wallet ɗin wayarku yanzu yana amfani da shi. Wallet mara nauyi yana ci gaba da magana da sabar da aka saita masa har sai kun nuna masa naku. Duba [Nodes na Wallet Marasa Nauyi](/zcash-tech/lightwallet-nodes).
+- Gudanar da `zebrad` kawai da tsammanin wallet marasa nauyi za su iya haɗuwa da shi. Node ɗin yana buƙatar manhajar tsara bayanai a gefensa, ko dai lightwalletd ko [Zaino](/zcash-tech/zaino).
+- Neman RPC na wallet a kan node. An koma da makullai da ma'auni zuwa Zallet.
 
-#### Fara node (Linux)
+## Shafuka masu alaƙa
 
-- Sanya abubuwan da ake buƙata
+- [Zebra Full Node](/zcash-tech/zebra-full-node) - girka, saita da gudanar da node ɗin da aka ba da shawara
+- [Zakura Node](/zcash-tech/zakura-node) - aiwatarwar node ta biyu, wanda aka samo daga Zebra
+- [Nodes na Wallet Marasa Nauyi](/zcash-tech/lightwallet-nodes) - sabar da wallet marasa nauyi ke tambaya
+- [Zaino](/zcash-tech/zaino) - manhajar tsara bayanai ta Rust da ke yi wa wallet marasa nauyi hidima
+- [Zinder](/zcash-tech/zinder) - manhajar tsara bayanai ta alpha ta Zcash Foundation don Zebra da Zakura
+- [Gudanar da Sabis na Zcash a NixOS](/guides/zcash-nixos) - Zebra, Zakura da manhajojin tsara bayanai a matsayin sabis na NixOS masu kariya ta sandbox ta amfani da zcash.nix
+- [Zcash Daidaita Wallet](/zcash-tech/zcash-wallet-syncing) - dalilin da ya sa daidaitawar ke gudana yadda take
 
-      sudo apt update
+## Ƙarin koyo
 
-      sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- Ɗauko sabon sigar, zaɓi sigar da za a yi amfani da ita, saita, sannan gina manhajar:
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- Daidaita sarkar tubalan (wannan na iya ɗaukar sa'o'i da dama)
-
-    Don fara node ɗin, ku gudanar da:
-
-      ./src/zcashd
-
-- Ana adana makullai na sirri a cikin ~/.zcash/wallet.dat
-
-[Jagorar zcashd a kan Raspberry Pi](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## Tasirin Aiki
-
-### Hanyar Sadarwa
-
-Ta hanyar gudanar da full node, kuna taimaka wa ƙarfafa hanyar sadarwar zcash ta hanyar tallafa wa rarraba iko.
-
-Wannan yana taimakawa wajen hana masu adawa samun iko da kuma sa hanyar sadarwar ta jure wasu nau'ikan katsewa.
-
-Masu samar da adireshoshin DNS suna fitar da jerin wasu nodes amintattu ta hanyar sabar da aka gina a ciki. Wannan yana ba mu'amalolin kudi damar yaɗuwa a cikin hanyar sadarwar. Masu samar da adireshoshi na Zcash Foundation suna gudanar da [Zeeder](https://github.com/ZcashFoundation/zeeder), mai samar da adireshoshin DNS da aka rubuta da Rust, wanda ya maye gurbin tsohon dnsseeder ɗinsa na tushen CoreDNS. Ana wallafa hotunan manhajarsa a matsayin `zfnd/zeeder`; ana daina amfani da tsohon sunan `zfnd/dnsseeder`.
-
-### Ƙididdigar Hanyar Sadarwa
-
-Ga wasu dandamali misali da ke ba da damar samun bayanan hanyar sadarwar Zcash:
-
-[Zcash Mai binciken Tubalan](https://mainnet.zcashexplorer.app)
-
-[Coin Metrics bayanan hanyar sadarwa](https://docs.coinmetrics.io/network-data/network-data-overview) — takardun bayanin ma'aunai da hanyoyin haɗi zuwa kadarorin da ake tallafawa a halin yanzu.
-
-Kuna iya kuma ba da gudummawa ga haɓaka hanyar sadarwar ta hanyar gudanar da gwaje-gwaje ko ba da shawarwarin ingantawa da samar da ma'aunai.
-
-### Hakar Kuɗaɗen Dijital
-
-Masu hakar ma'adinan crypto suna buƙatar full nodes don samun damar duk RPC da suka shafi hakar kuɗaɗen dijital, kamar getblocktemplate da getmininginfo.
-
-zcashd yana kuma ba da damar hakar kuɗaɗen dijital zuwa coinbase mai kariya ta sirri. Masu hakar ma'adinan crypto da pool ɗin hakar kuɗaɗen dijital za su iya haƙa kai tsaye don tara ZEC masu kariya ta sirri a adireshin z, a matsayin tsoffin saituna.
-
-Ku karanta [Jagorar Hakar Kuɗaɗen Dijital](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) ko ku shiga shafin Dandalin Al'umma na [Zcash Masu hakar ma'adinan crypto](https://forum.zcashcommunity.com/c/mining/13).
-
-### Sirrin Kudi
-
-Gudanar da full node yana ba ku damar tantance duk mu'amalolin kudi da tubalan bayanai a hanyar sadarwar Zcash da kanku.
-
-Gudanar da full node yana kauce wa wasu haɗurran sirrin kudi da ke da alaƙa da amfani da ayyukan wasu don su tantance mu'amalolin kudi a madadinku.
-
-Amfani da node ɗinku yana kuma ba ku damar haɗawa da hanyar sadarwa ta [Tor](https://zcash.github.io/zcash/user/tor.html).
-Wannan yana da ƙarin fa'idar ba wa sauran masu amfani damar haɗawa da adireshin .onion na node ɗinku a ɓoye.
-
-## Kurakuran da Aka Fi Yi
-
-- Gina zcashd bisa umarnin da ke sama, sannan ku yi tsammanin samun node mai aiki. Waɗannan fayilolin aiwatarwa suna tsayawa a tsayin da aka dakatar da tallafi.
-- Gudanar da node sannan ku ɗauka cewa wallet ɗin wayarku yana amfani da shi yanzu. Wallet mai haske yana ci gaba da magana da sabar da aka saita masa har sai kun nuna masa naku. Duba [Nodes na Wallet Mai Haske](/zcash-tech/lightwallet-nodes).
-- Gudanar da `zebrad` shi kaɗai sannan ku yi tsammanin wallet masu haske za su iya haɗawa. Node ɗin yana buƙatar manhajar tsara fihirisa tare da shi, ko dai lightwalletd ko [Zaino](/zcash-tech/zaino).
-- Neman RPC na wallet a kan node. An koma da makullai da ma'aunin kuɗi zuwa Zallet.
-
-## Shafuka Masu Alaƙa
-
-- [Zebra Full Node](/zcash-tech/zebra-full-node) - girka, daidaita, da gudanar da node ɗin da aka ba da shawarar
-- [Zakura Node](/zcash-tech/zakura-node) - aiwatarwar node ta biyu, wadda aka samar daga Zebra
-- [Nodes na Wallet Mai Haske](/zcash-tech/lightwallet-nodes) - sabar da wallet masu haske ke tambaya
-- [Zaino](/zcash-tech/zaino) - manhajar tsara fihirisa ta Rust da ke yi wa wallet masu haske hidima
-- [Zinder](/zcash-tech/zinder) - manhajar tsara fihirisa ta alpha ta Zcash Foundation don Zebra da Zakura
-- [Gudanar da Ayyukan Zcash a kan NixOS](/guides/zcash-nixos) - Zebra, Zakura da manhajojin tsara fihirisa a matsayin ayyukan NixOS masu keɓe da zcash.nix
-- [Zcash Daidaita Wallet](/zcash-tech/zcash-wallet-syncing) - dalilin da ya sa daidaitawa ke aiki yadda yake
-
-## Ƙarin Koyo
-
-Ku karanta [Takardun Tallafi](https://zcash.readthedocs.io/en/latest/)
-
-Ku shiga [Discord Sabar](https://discord.gg/zcash) ko ku tuntube mu a [X](https://X.com/ZecHub)
+- [Takardun tallafi](https://zcash.readthedocs.io/en/latest/)
+- [Sabar Discord](https://discord.gg/zcash), ko ku tuntube mu a [X](https://X.com/ZecHub)

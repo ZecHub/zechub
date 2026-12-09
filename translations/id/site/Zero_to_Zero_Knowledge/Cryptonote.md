@@ -1,109 +1,66 @@
 # Zero to Zero Knowledge: Protokol CryptoNote
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Sesuatu yang menarik hari ini!  
-Protokol **CryptoNote** memungkinkan privasi on-chain yang kuat. Hari ini kita akan mempelajari semua fitur utamanya dan bagaimana protokol ini telah diimplementasikan oleh beberapa proyek privasi terkemuka.
+CryptoNote adalah protokol untuk uang tunai digital privat. Protokol ini menyembunyikan siapa yang mengirim pembayaran, siapa yang menerimanya, dan, pada versi yang lebih baru, jumlah yang dikirim. Protokol ini menjadi dasar Monero dan beberapa koin privasi lainnya, serta menggunakan pendekatan privasi yang berbeda dari Zcash. Halaman ini membahas gagasan utamanya dan perbandingannya.
 
-![CryptoNote intro](/content-images/FrXr5P8WIAAvx36-88db0c8250.webp)
+## Latar belakang
 
----
+Whitepaper CryptoNote diterbitkan pada 2013 dengan nama samaran "Nicolas van Saberhagen". Bytecoin adalah mata uang kripto pertama yang diluncurkan dengan protokol ini. Monero (XMR) adalah proyek paling terkenal yang dibangun di atasnya; Aeon dan proyek lainnya juga pernah menggunakannya.
 
-## Latar Belakang
+## Apa yang disediakan CryptoNote
 
-Whitepaper CryptoNote asli diterbitkan di bawah pseudonim **"Nicolas van Saberhagen"**.
+| Fitur | Fungsinya |
+|---|---|
+| Transaksi yang tidak dapat dilacak atau dihubungkan | Ring signature menyembunyikan pengirim; alamat stealth sekali pakai menyembunyikan penerima |
+| Proof of work yang egaliter | Algoritme penambangan yang intensif memori dan dirancang agar CPU dan GPU dapat bersaing dengan ASIC |
+| Emisi dinamis | Imbalan blok berkurang secara bertahap, bukan dibagi dua dalam beberapa tahap |
 
-**Bytecoin** adalah mata uang kripto pertama yang mengimplementasikan protokol ini. Proyek paling terkenal yang menggunakannya saat ini adalah **Monero (XMR)**. Protokol ini juga telah digunakan dalam TurtleCoin, Aeon, dan beberapa lainnya.
+## Menyembunyikan pengirim: ring signature
 
----
+Ring signature membuktikan bahwa transaksi ditandatangani oleh salah satu anggota dari sekelompok kunci, tanpa mengungkapkan anggota yang mana. Saat Anda membelanjakan dana, output asli Anda dicampur dengan beberapa output umpan yang diambil dari blockchain. Pengamat dapat melihat seluruh ring, tetapi tidak dapat mengetahui anggota mana yang asli.
 
-## Fitur Utama CryptoNote
+Dua hal penting:
 
-Protokol CryptoNote menyediakan tiga fitur utama:
+- **Key image.** Setiap output yang dibelanjakan menghasilkan key image unik. Jaringan menolak key image yang digunakan berulang kali, sehingga pengeluaran ganda dapat dicegah tanpa mengidentifikasi pembelanjanya.
+- **Ukuran ring.** Jumlah output umpan merupakan parameter protokol. Ring yang lebih besar memberikan lebih banyak kemungkinan pengirim, tetapi membuat setiap transaksi lebih besar. Monero menggunakan ring tetap yang terdiri atas 16 anggota: output asli dan 15 output umpan.
 
-1. **Ketidakterlacakan dan Ketidakmampuan untuk Menghubungkan** transaksi
-2. **Egalitarian Proof of Work** (tahan ASIC)
-3. **Emisi dinamis**
+## Menyembunyikan jumlah: Ring CT
 
----
+Protokol awal menyembunyikan pengirim, tetapi membiarkan jumlahnya terlihat, sehingga output umpan harus memiliki jumlah yang sama. Ring Confidential Transactions (Ring CT) mengatasi kekurangan tersebut:
 
-## 1. Ketidakterlacakan - Ring Signatures
+- Jumlah diganti dengan **komitmen Pedersen**. Komitmen menyembunyikan nilai, tetapi dapat dijumlahkan dan dibandingkan, sehingga jaringan dapat memeriksa apakah jumlah input sama dengan jumlah output.
+- **Proof rentang** menunjukkan bahwa setiap jumlah yang dikomitmenkan berada dalam rentang yang valid, sehingga tidak seorang pun dapat menciptakan nilai dengan mengomitmenkan angka negatif. Monero menggunakan proof rentang Bulletproofs+ untuk ini.
+- **Alamat stealth** memberikan alamat sekali pakai baru kepada penerima untuk setiap pembayaran, sehingga output tidak dapat dihubungkan dengan alamat publik.
 
-Ketidakterlacakan utamanya dicapai menggunakan **Ring Signatures**.
+## Proof of work yang egaliter
 
-Saat mengirimkan sebuah transaksi, kunci publik asli Anda dicampur dengan beberapa kunci umpan (the "ring") - yang semuanya berisi jumlah koin yang sama. Hal ini membuat sangat sulit untuk menentukan siapa yang sebenarnya mengirim koin tersebut.
+Algoritme penambangan asli CryptoNote, CryptoNight, intensif memori: algoritme ini mengisi scratchpad berukuran besar dengan data pseudorandom, melakukan banyak operasi baca dan tulis padanya, lalu melakukan hashing terhadap hasilnya. Tujuannya adalah mengurangi keunggulan perangkat keras ASIC khusus. Pada praktiknya, ASIC untuk CryptoNight mulai bermunculan, dan Monero kemudian beralih ke algoritme lain, RandomX (2019).
 
-**Ukuran ring** secara signifikan memengaruhi set anonimitas. Ring yang lebih besar memberikan privasi yang lebih baik.
+## Emisi dinamis
 
-![Ring Signatures explanation](/content-images/FrXteGHXgAANE0F-f11593a0d9.webp)
+Bitcoin membagi dua imbalan blok pada interval tetap. Sebaliknya, CryptoNote mengurangi imbalan secara bertahap, sehingga menghasilkan kurva emisi berkelanjutan, bukan tahapan. Monero kemudian menambahkan **emisi ekor**, yaitu imbalan kecil tetap per blok yang berlanjut tanpa batas agar penambang selalu menerima bayaran. Zcash mengikuti jadwal yang berbeda: batas pasokan tetap sebesar 21 juta ZEC dengan pembagian dua.
 
-**Perbandingan dengan Zcash**:  
-set anonimitas Zcash adalah jumlah total transaksi yang *pernah* dilakukan dalam suatu pool terlindungi tertentu (jauh lebih besar daripada ukuran ring CryptoNote pada umumnya).
+## Ke mana arah Monero: FCMP++
 
----
+Ring signature memiliki batasan yang sudah diketahui: set penyamarannya hanya mencakup ring, dan bergantung pada cara pemilihan output umpan. Peta jalan Monero mencantumkan **FCMP++** (Full-Chain Membership Proofs) sebagai pekerjaan yang sedang berlangsung. FCMP++ akan mengganti ring signature dengan proof zero-knowledge yang membuktikan bahwa output yang dibelanjakan adalah salah satu dari seluruh output di blockchain. Dengan demikian, desain Monero akan lebih mendekati model pool terlindungi yang sudah digunakan Zcash. Ikuti peta jalan [Monero](https://www.getmonero.org/resources/roadmap/) untuk mengetahui statusnya; jaringan uji sudah tersedia, tetapi fitur ini belum menjadi bagian dari protokol yang dijelaskan di atas sampai diaktifkan di mainnet.
 
-## Ring CT (Confidential Transactions)
+## Perbandingannya dengan Zcash
 
-Model **Ring CT** telah meningkatkan privasi secara signifikan pada koin berbasis CryptoNote.
+| | CryptoNote (Monero) | Pool terlindungi Zcash |
+|---|---|---|
+| Privasi pengirim | Ring signature atas sekumpulan output umpan | Proof zero-knowledge; tanpa output umpan |
+| Ukuran set penyamaran | Ring berukuran tetap (16) yang dipilih untuk setiap transaksi | Setiap note di pool terlindungi |
+| Jumlah | Disembunyikan dengan komitmen Pedersen dan proof rentang | Disembunyikan di dalam note terlindungi |
+| Dasar kriptografis | Ring signature, komitmen | zk-SNARKs (Orchard menggunakan Halo 2, tanpa trusted setup) |
+| Privasi | Menjadi pengaturan default untuk setiap transaksi | Opsional: transaksi transparan dan terlindungi sama-sama tersedia |
 
-Alih-alih hanya menyembunyikan pengirim, Ring CT juga **mengaburkan jumlah transaksi** antara pengirim dan penerima.
+Perbedaan utamanya adalah ukuran set penyamaran. Dalam desain berbasis ring, privasi bergantung pada cara pemilihan output umpan dan ukuran ring. Dalam desain zero-knowledge, transaksi terlindungi tidak dapat dibedakan dari transaksi yang menggunakan note mana pun di dalam pool. Sisi komprominya adalah zk-SNARKs merupakan tumpukan kriptografi yang lebih baru dan kompleks, serta pengguna Zcash harus memilih untuk menggunakan alamat terlindungi.
 
-![Ring CT diagram](/content-images/FrXuivgWYAAze7B-260071c1b3.webp)
+## Bacaan lebih lanjut
 
-Ini menggunakan:
-- Elliptic Curve Cryptography
-- Pedersen Commitments
-- Homomorphic Encryption
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): seri lengkap
+- [Pool terlindungi](/using-zcash/shielded-pools): cara kerja pool Zcash
+- Spesifikasi teknis [Monero](https://docs.getmonero.org/technical-specs/): sisi Monero dari perbandingan ini
 
-**Proof** digunakan untuk menunjukkan bahwa jumlah tersebut lebih besar dari 0 dan berada dalam rentang yang valid **tanpa mengungkapkan nilai sebenarnya**.
-
-**Stealth Addresses** juga menambahkan alamat sekali pakai untuk penerima.
-
-![Stealth Addresses + Proofs](/content-images/FrXut5aWAAMhuRb-f3ce8ea3fd.webp)
-
----
-
-## 2. Egalitarian Proof of Work (ePoW)
-
-CryptoNote bertujuan untuk menciptakan sistem penambangan yang lebih adil dengan menjadi tahan terhadap ASIC.
-
-Ini menggunakan algoritma **CryptoNight** (sebuah fungsi memory-hard). Berbeda dengan SHA256 milik Bitcoin, CryptoNight dirancang untuk memperkecil kesenjangan antara penambang CPU, GPU, dan ASIC.
-
-**Langkah-langkah CryptoNight:**
-1. Inisialisasi area memori yang besar (scratchpad) dengan data pseudorandom
-2. Lakukan berbagai operasi baca/tulis pada scratchpad
-3. Hash seluruh scratchpad untuk menghasilkan nilai akhir
-
-![CryptoNight mining](/content-images/FrXvNs3XsAA37LG-5779657f5c.webp)
-
-(Catatan: Monero sejak saat itu telah beralih dari CryptoNight ke algoritma lainnya.)
-
----
-
-## 3. Emisi Dinamis
-
-Alih-alih peristiwa halving yang tiba-tiba (seperti Bitcoin), CryptoNote menggunakan **imbalan blok yang berkurang secara bertahap**.
-
-Hal ini menciptakan kurva emisi yang jauh lebih mulus seiring berjalannya waktu.
-
-![Dynamic emission curve](/content-images/FrXv8wpXoAEjUxW-e2bbaebced.webp)
-
-**Koneksi Zcash**:  
-Para developer Zcash telah mendiskusikan penerapan kurva emisi yang lebih mulus di masa mendatang, yang berpotensi melalui sebuah "Zcash Posterity Fund".
-
----
-
-## Kesimpulan
-
-CryptoNote telah terbukti menjadi pendekatan yang kuat dan teruji untuk privasi on-chain. Banyak inovasinya telah memengaruhi ekosistem koin privasi yang lebih luas.
-
-Beberapa peneliti percaya bahwa fitur-fitur CryptoNote pada akhirnya dapat dikombinasikan dengan pool terlindungi zero-knowledge yang tanpa kepercayaan (trustless).
-
----
-
-**Thread Asli oleh ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1636473585781948416
-
----
-
-*Halaman ini disusun dari utas asli Zero to Zero Knowledge untuk wiki ZecHub.*
+*Berdasarkan utas Zero to Zero Knowledge oleh ZecHub di X: https://x.com/ZecHub/status/1636473585781948416**

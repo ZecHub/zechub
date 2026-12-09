@@ -43,7 +43,7 @@ Zcash wɔ wiase nyinaa a ɛyɛ nnam wɔ X. Akontaabu atitiriw a ɛsɛ sɛ wudi a
 | [@Zcash](https://x.com/zcash) | Zcash akontaabu a ɛyɛ aban de |
 | [@ZecHub](https://x.com/zechub) | ZecHub DAO - mpɔtam hɔ nkyerɛkyerɛ ne bounties |
 | [@zodl_app na ɛwɔ hɔ](https://x.com/zodl_app) | ZODL sika kotoku (kan no na wɔfrɛ no Zashi) |
-| [@ZcashFoundation](https://x.com/zcashfoundation) | Zcash Foundation ho nsɛm foforo |
+| [@ZcashFahyɛde a ɛwɔ hɔ](https://x.com/zcashfoundation) | Zcash Foundation ho nsɛm foforo |
 | [@zcashbrazil na ɔkyerɛwee](https://x.com/zcashbrazil) | Zcash Brazil mpɔtam hɔfo |
 | [@ZcashMx na ɔkyerɛwee](https://x.com/ZcashMx) | Zcash Mexico na ɔkyerɛwee |
 | [@ZcashTR na ɔkyerɛwee](https://x.com/ZcashTR) | Zcash Turkey na ɛwɔ hɔ |
@@ -76,5 +76,7 @@ Zcash wɔ wiase nyinaa a ɛyɛ nnam wɔ X. Akontaabu atitiriw a ɛsɛ sɛ wudi a
 - [Zcash Mpɔtam Hɔ Wɛbsaet](https://www.zcashcommunity.com/)
 - [ZecHub Wiki a ɛwɔ hɔ](https://zechub.wiki)
 - [Zcash Mmoa a Wɔde Ma Hub](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash Wiase Nyinaa Aban Nnanmusini](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - dwumadie no ho nsusuiɛ wɔ wiki yi so
+- [Zcash Wiase Nyinaa Aban Nnanmusini](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - dwumadie no ho nsusuiɛ wɔ wiki yi so (zcashambassadors.com yɛ offline)
 - [ZEC Bounties](https://bounties.zechub.wiki/)
+
+*Terminology note: "ZcashFoundation"*

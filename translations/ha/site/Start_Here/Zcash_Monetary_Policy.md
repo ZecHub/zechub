@@ -1,77 +1,57 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Monetary_Policy.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Manufofin Kuɗi
+# Zcash Manufofin Kuɗi [Monetary Policy]
 
-## A Taƙaice
+## A taƙaice
 
-* Zcash yana da ƙayyadadden adadi na miliyan 21 na ZEC, daidai da iyakar Bitcoin.
-* Tun lokacin da NU7 ya fara aiki a ranar 6 ga Nuwamba 2026, ana samar da sabon tubalin bayanai kusan kowane sakan 25, kuma yana ƙirƙirar 0.52083333 ZEC.
-* Wannan yana kaiwa kusan 1,800 na ZEC a kowace rana, adadin yau da kullum ɗaya da na kafin NU7.
-* Ana raba ladan kowane tubalin bayanai: 80% ga Mai hakar ma'adinan crypto, 8% ga Zcash Community Grants, sannan 12% ga akwatin ajiya.
-* Ana rage ladan tubalin bayanai da rabi kusan duk bayan shekaru huɗu. Ana sa ran ragewa na gaba zai faru kusan ƙarshen Nuwamba 2028.
+- An kayyade jimillar adadin da zai iya kasancewa [supply] a **miliyan 21 ZEC**, daidai da iyakar Bitcoin.
+- Ana rage ladan tubalin bayanai [block reward] da rabi [halving] kusan duk bayan shekaru 4. An yi rage ladan tubalin bayanai da rabi a shekarun 2020 da 2024, kuma ana sa ran na gaba zai kasance a 2028.
+- **Sabunta dokokin Zcash [network upgrade] 7 (NU7)** ya sauya jadawalin a tubalin bayanai na 3,543,405: yanzu tubalan bayanai suna zuwa duk **sakan 25** maimakon 75, kuma kowanne yana bayar da kashi ɗaya bisa uku na ladan da ya gabata. Adadin da ake fitarwa a kowace rana ya kasance kusan iri ɗaya.
+- Tun daga NU7, ana cire **60% na kuɗaɗen sarrafa mu'amalar kudi [transaction fees]** daga yawo maimakon a ba Mai hakar ma'adinan crypto. Ba a lalata su har abada: an tsara ƙa'idar ta sake fitar da su ta hanyar ladan tubalan bayanai na gaba.
+- Ana amfani da **20% na ladan kowane tubalin bayanai** wajen tallafa wa ci gaban muhalli, sauran kashi 80% kuma na zuwa ga Mai hakar ma'adinan crypto.
 
-## Bayani na Asali
+---
 
-### Menene tattalin arzikin Zcash?
+## Menene tattalin arzikin Zcash?
 
-Tushen kuɗin Zcash yana da ƙayyadadden adadin raka'o'in kuɗin ZEC miliyan 21, daidai da na Bitcoin. A matsakaita, kowane sakan 25 (kowane sakan 75 kafin NU7 ya fara aiki a ranar 6 ga Nuwamba 2026), ana haƙo sabon [tubalin bayanai](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) a cikin Zcash sarkar tubalan, kuma ladan tubalin bayanai na 0.52083333 ZEC yana shiga zagayawar kuɗi. Kafin NU7, ladan ya kasance 1.5625 ZEC ga kowane tubalin bayanai; [ZIP 218](https://zips.z.cash/zip-0218) ya raba shi da uku tare da lokacin tubalin bayanai, don haka adadin sabon ZEC a kowace rana bai canza ba. Tun daga NU7, ana raba 0.52083333 ZEC kamar haka: 80% ga Mai hakar ma'adinan crypto (0.41666668 ZEC, tare da kuɗaɗen sarrafa mu'amalar), 8% ga Zcash Community Grants (0.04166666 ZEC), sannan 12% ga akwatin ajiya (0.06249999 ZEC), bisa ga [ZIP 1015](https://zips.z.cash/zip-1015).
+Zcash yana da ƙayyadadden iyakar jimillar adadin tsabar kuɗi miliyan 21 ZEC. Sabbin tsabar kuɗi suna shiga yawo ne kawai ta hanyar ladan tubalan bayanai, kuma ana rage ladan da rabi bisa ƙayyadadden jadawali har sai an kai iyakar jimillar adadin. Hauhawar farashi tana raguwa a kowane rage lada da rabi, kamar yadda take a Bitcoin.
 
-Ana rage ladan tubalin bayanai da rabi kusan duk bayan shekaru huɗu har sai duk ZEC miliyan 21 sun shiga zagayawar kuɗi. Hauhawar farashin Zcash kusan daidai take da ta Bitcoin. Yana da muhimmanci a lura cewa yayin da ake ƙirƙirar sababbin kuɗaɗe, hauhawar farashin tana raguwa, kuma a kowane ragin lada da rabi, adadin yana raguwa sosai.
+[Tubalin bayanai](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) [block] rukuni ne na mu'amalar kudi [transactions] da Mai hakar ma'adinan crypto ke ƙarawa a chain, wanda yake karɓar ladan tubalin bayanai tare da kaso daga kuɗaɗen sarrafa mu'amalar kudi.
 
-## Misali / Kwatanci
+## Me ya sauya da NU7
 
-Ku yi tunanin na'urar bayar da kuɗi a gaban wani rumbun ajiya da aka kulle. Rumbun yana ɗauke da jimillar ZEC miliyan 21, kuma babu wanda zai iya ƙara ko kuɗi ɗaya a ciki.
+| | Kafin NU7 | Tun daga NU7 |
+|--|--|--|
+| Tsawon lokaci tsakanin tubalan bayanai | Sakan 75 | Sakan 25 |
+| Tubalan bayanai a kowace rana | 1,152 | 3,456 |
+| Lada a kowane tubalin bayanai | 1.5625 ZEC | 0.52083333 ZEC |
+| Sabbin ZEC a kowace rana | kusan 1,800 | kusan 1,800 |
+| Kuɗaɗen sarrafa mu'amalar kudi | Duka ana biyan su ga Mai hakar ma'adinan crypto | 40% ga Mai hakar ma'adinan crypto, ana cire 60% daga yawo |
 
-Kowane sakan 25, na'urar tana zubar da ƙaramin tarin sababbin kuɗaɗe, 0.52083333 ZEC. Mai hakar ma'adinan crypto da ya gano tubalin bayanai yana ɗaukar 80% na tarin. Zcash Community Grants na samun 8%. Ragowar 12% yana shiga akwatin ajiya.
+Tubalan bayanai suna zuwa sau 3 fiye da da, saboda haka kowanne yana bayar da kashi ɗaya bisa uku na tsohon lada. Har yanzu ana rage lada da rabi kusan duk bayan shekaru 4 na ainihin lokaci, domin an ninka adadin tubalan bayanai tsakanin rage-ragen ladar da rabi har ya kai 5,040,000 ([ZIP 218](https://zips.z.cash/zip-0218)). Zagayawa zuwa ƙasa yana sa jimillar adadin ta ɗan yi ƙasa da ta da: a ƙarshe, iyakar da ake iya kaiwa ta kasance kusan 0.68 ZEC ƙasa da miliyan 21.
 
-Kusan duk bayan shekaru huɗu, girman tarin yana raguwa zuwa rabi. Wannan shi ne rage ladan toshe da rabi.
+### Kuɗaɗen sarrafa mu'amalar kudi da Tsarin Dorewar Hanyar Sadarwa
 
-NU7 ya sa tarin ke zuwa sau uku fiye da da, kuma ya rage girman kowane taro zuwa kashi ɗaya bisa uku. Adadin sababbin kuɗaɗe a kowace rana ya kasance iri ɗaya.
+[ZIP 235](https://zips.z.cash/zip-0235) yana cire 60% na kuɗaɗen sarrafa mu'amalar kudi a kowane tubalin bayanai daga yawo. Tsarin Dorewar Hanyar Sadarwa ([ZIP 237](https://zips.z.cash/zip-0237)) yana adana ma'aunin kuɗin da aka cire, sannan ya ƙara ƙaramin kaso nasa cikin ladan kowane tubalin bayanai da zarar an fara sake fitar da kuɗin. An tsara fara wannan aikin zuwa wani lokaci mai nisa, a tubalin bayanai na 8,939,664, don haka ba ya shafar fitar da kuɗi a yau. Manufar ita ce a daidaita fitar da kuɗi na dogon lokaci da jadawalin rage lada da rabi, maimakon a bar kuɗaɗen da aka cire su ɓace.
 
-## Cikakken Bayani
+## Inda ladan tubalin bayanai ke zuwa
 
-### Sababbin ZEC a kowace rana, bisa ga kowane zamani
+| Kaso | Mai karɓa |
+|--|--|
+| 80% | Masu hakar ma'adinan crypto |
+| 8% | Zcash Community Grants (ZCG) |
+| 12% | Asusun da masu riƙe da ZEC ke sarrafawa [Coinholder-Controlled Fund] |
 
-Rage ladan toshe da rabi yana rage ladan kowane tubalin bayanai. Haka kuma, tubalan bayanai masu sauri (Blossom a 2019, NU7 a 2026) suna rage ladan kowane tubalin bayanai tare da lokacin tubalin bayanai, don haka adadin yau da kullum yana nan yadda yake.
+Rafukan tallafin guda 2 za su ci gaba har zuwa rage lada na uku da rabi ([ZIP 214](https://zips.z.cash/zip-0214), [ZIP 1016](https://zips.z.cash/zip-1016)). Kafin Nuwamba 2024, asusun ci gaban farko yana karɓar 20% ƙarƙashin [ZIP 1014](https://zips.z.cash/zip-1014), ana raba shi tsakanin ƙungiyoyi 3. Ku duba [Zcash Asusun Ci Gaba](/start-here/development-fund) don sanin yadda ake amfani da asusun.
 
-| Lokaci | Tsawon lokacin tubalin bayanai | Lada ga kowane tubalin bayanai | Sababbin ZEC a kowace rana |
-|:--|:--|:--|:--|
-| Zamanin ƙaddamarwa, 2016 zuwa 2019 | Sakan 150 | 12.5 ZEC | 7,200 |
-| [Blossom](/zcash-tech/blossom), Disamba 2019 zuwa Nuwamba 2020 | Sakan 75 | 6.25 ZEC | 7,200 |
-| Rage lada na farko da rabi ([Canopy](/zcash-tech/canopy)), Nuwamba 2020 zuwa Nuwamba 2024 | Sakan 75 | 3.125 ZEC | 3,600 |
-| Rage lada na biyu da rabi ([NU6](/zcash-tech/nu6)), Nuwamba 2024 zuwa Nuwamba 2026 | Sakan 75 | 1.5625 ZEC | 1,800 |
-| [NU7](/zcash-tech/nu7), Nuwamba 2026 zuwa ƙarshen 2028 | Sakan 25 | 0.52083333 ZEC | 1,800 |
-| Rage lada na uku da rabi, ana sa ran ƙarshen Nuwamba 2028 | Sakan 25 | Rabin ladan yanzu | Kusan 900 |
+## Albarkatu
 
-Ana samun kowane adadin yau da kullum ta hanyar ninka ladan kowane tubalin bayanai da adadin tubalan bayanai a rana (sakan 86,400 da aka raba da lokacin tubalin bayanai). Ainihin lokacin tubalan bayanai yana ɗan bambanta, don haka ainihin adadin kuɗin da ake fitarwa a kowace rana yana ɗan sauyawa a kusa da waɗannan lambobi.
+[ZIP 259: Sabunta dokokin Zcash 7](https://zips.z.cash/zip-0259)
 
-### Lokacin da rage lada na gaba da rabi zai faru
+[ZIP 218: Tazarar da aka sa wa tubalan bayanai ta sakan 25](https://zips.z.cash/zip-0218)
 
-NU7 ya sa tubalan bayanai ke zuwa sau uku fiye da da, don haka lambar tubalin bayanai da za a rage ladansa da rabi ta sauya. An tsara rage lada na gaba da rabi a tubalin bayanai na 6,132,390, kuma ana hasashen zai faru kusan ƙarshen Nuwamba 2028 ([ZIP 259](https://zips.z.cash/zip-0259)). Tsofaffin labarai suna bayar da lambar tubalin bayanai ta 4,406,400. Wannan lambar ta yi daidai kafin NU7.
+[ZIP 237: Tsarin Dorewar Hanyar Sadarwa](https://zips.z.cash/zip-0237)
 
-### Kuɗaɗen sarrafa mu'amala da Tsarin Dorewar Cibiyar Sadarwa
-
-Tun daga NU7, ana cire 60% na kuɗaɗen sarrafa mu'amalar da ke cikin kowane tubalin bayanai daga zagayawar kuɗi, a ajiye su cikin wani asusun ajiyar jama'a. Daga tubalin bayanai na 8,939,664, wanda ake hasashen zai faru kusan Fabrairu 2031, kowane tubalin bayanai zai biya wa masu haƙa kuɗaɗe wani tsayayyen kaso daga wannan asusun, ƙari ga ladan tubalin bayanai na yau da kullum. Iyakar miliyan 21 ba ta canzawa. Shafin [Tsarin Dorewar Cibiyar Sadarwa](/zcash-tech/network-sustainability-mechanism) ya bayyana yadda yake aiki.
-
-## Shafuka Masu Alaƙa
-
-- [NU7](/zcash-tech/nu7): sabuntawar da ta kawo tubalan bayanai na sakan 25 da ladan tubalin bayanai na yanzu.
-- [Tsarin Dorewar Cibiyar Sadarwa](/zcash-tech/network-sustainability-mechanism): inda 60% na kuɗaɗen sarrafa mu'amalar kowane tubalin bayanai ke tafiya da kuma lokacin da za su dawo.
-- [Asusun Ci Gaba](/start-here/development-fund): tarihin kaso na ci gaba daga ladan tubalin bayanai.
-- [Sabuntawar Cibiyar Sadarwa](/start-here/network-upgrades): duk sabuntawar Zcash, tare da ranaku da lambobin tubalan bayanai.
-- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): ƙungiyar da ke karɓar kason 8%.
-- [Zcash Rukunin masu hakar kuɗaɗe](/using-zcash/zcash-mining-pools): wurin da yawancin masu haƙa kuɗaɗe ke samun nasu kaso daga ladan tubalin bayanai.
-
-### Majiyoyi
-
-[Menene tattalin arzikin Zcash?](https://z.cash/support/faq/#:~:text=Zcash's%20monetary%20base%20is%20the,3.125%20ZEC%20comes%20into%20circulation.)
-
-[ZIP 218: Tsarin Tazarar Manufar Tubalin Bayanai na Sakan 25](https://zips.z.cash/zip-0218)
-
-[ZIP 259: Aiwatar da NU7 Sabunta Dokokin Zcash](https://zips.z.cash/zip-0259)
-
-[ZIP 1015](https://zips.z.cash/zip-1015)
-
-**An sabunta na ƙarshe:** Nuwamba 2026
+[Menene tattalin arzikin Zcash?](https://z.cash/support/faq/)

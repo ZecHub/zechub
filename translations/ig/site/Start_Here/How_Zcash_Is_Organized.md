@@ -1,137 +1,322 @@
-# Otu esi ahazi Zcash
+# Otu esi hazie Zcash
 
-## Nchịkọta ngwa ngwa
 
-- Ọ bụghị otu ụlọ ọrụ wuru Zcash; ọtụtụ òtù nọọrọ onwe ha wuru ya, nke ọ bụla nwekwara akụkụ ọrụ dị iche
-- N'ime ọtụtụ akụkọ ihe mere eme ya, òtù abụọ duru mmepe: Electric Coin Company na Zcash Foundation
-- Na Jenụwarị 2026, ndị otu Electric Coin Company niile gbara arụkwaghịm mgbe esemokwu Gọọmentị [governance] gasịrị, ekosistem ahụ wee hazigharịa ghọọ ọtụtụ ndị otu nọọrọ onwe ha
-- Taa, òtù dị iche iche na-ahụ maka protocol, sọftụwia node, e-akpa ego, nchọpụta, scaling, na nkwado ego
-- Ọ nweghị otu òtù na-achịkwa Zcash; netwọk ahụ bụ koodu mepere emepe [open source] na permissionless, ọ gara n'ihu na-arụ ọrụ nke ọma n'oge mgbanwe ọ bụla
+## Na nkenke
 
-<br/>
+- Ọ bụghị otu ụlọ ọrụ wuru Zcash; ọtụtụ otu nọọrọ onwe ha wuru ya, nke ọ bụla nwekwara akụkụ ọrụ dị iche
+- N’ọtụtụ oge n’akụkọ ya, otu abụọ duziri mmepe: Electric Coin Company na Zcash Foundation
+- Na Jenụwarị 2026, ndị otu niile nke Electric Coin Company gbara arụkwaghịm mgbe esemokwu gbasara Gọọmentị dapụtara, e meziekwara usoro nke gburugburu ya ka ọ bụrụ ọtụtụ otu nọọrọ onwe ha
+- Taa, otu dị iche iche na-ahụ maka protocol, ngwanrọ node, e-akpa ego, nchọcha, scaling (ịgbasawanye ikike) [scaling], na ego nkwado
+- Ọ dịghị otu ụlọ ọrụ na-achịkwa Zcash; netwọkụ ahụ bụ open source na permissionless (nke onye ọ bụla nwere ike isonye na ya n’enweghị ikike) [permissionless], ọ gara n’ihu na-arụ ọrụ nke ọma n’oge mgbanwe niile
 
-## Ònye ka nke a bụ maka ya
+## Maka onye ka nke a bụ
 
-- Ndị ọhụrụ na-achọ ịghọta onye na-ewu ma na-elekọta Zcash n'ezie
-- Onye ọ bụla aha ọtụtụ òtù dị na ekosistem na-agbagwoju anya
-- Ndị na-enye aka na-ekpebi onye ha ga-arụkọ ọrụ ma ọ bụ ebe ha ga-eziga atụmatụ
+- Ndị ọhụrụ na-achọ ịghọta ndị na-arụpụta ma na-elekọta Zcash n’ezie
+- Onye ọ bụla nwere mgbagwoju anya n’ihi ọtụtụ aha ụlọ ọrụ dị na gburugburu ya
+- Ndị na-enye aka na-ekpebi onye ha ga-arụkọ ọrụ na ya ma ọ bụ ebe ha ga-eziga atụmatụ
 
-<br/>
+## Ihe mere nke a ji dị mkpa
 
-## Ihe kpatara nke a ji dị mkpa
+Ịghọta usoro a na-eme ka ihe ndị ọzọ niile dị mfe. Ọ na-egosi gị ndị na-elekọta koodu ị na-adabere na ya, ndị ị ga-agakwuru maka ikike, na ndị na-ahụ maka akụkụ netwọkụ ị na-eche banyere ya. Ọ na-ekpughekwa otu n’ime ike dị jụụ nke Zcash: ebe ọ bụ na e kesara ọrụ ahụ n’etiti otu nọọrọ onwe ha, ọ dịghị otu ebe ọdịda nwere ike ijide ma ọ bụ kwụsị ọrụ a.
 
-Ịghọta nhazi ahụ na-eme ka ihe ọ bụla ọzọ dị mfe. Ọ na-agwa gị onye na-elekọta koodu ị na-adabere na ya, onye ị ga-agakwuru maka ikike [grant], na onye na-ahụ maka akụkụ netwọk ị na-eche banyere ya. Ọ na-ekpughekwa otu n'ime ike dị jụụ nke Zcash: ebe ọrụ ahụ gbasara n'etiti otu ndị nọọrọ onwe ha, ọ nweghị otu ebe ọdịda pụrụ ijide ma ọ bụ kwụsị ọrụ ahụ.
+Ibe a bụ maapụ. Maka ụlọ ọrụ ọ bụla nwere ibe zuru ezu na wiki a, ị ga-ahụ obere nkọwa na njikọ ị ga-eso gụọkwuo, kama ikwugharị ihe e dere ebe ahụ.
 
-Peeji a bụ maapụ. Maka òtù ọ bụla nweela peeji zuru ezu na wiki a, ị ga-ahụ nkọwa dị mkpirikpi na njikọ iji gụkwuo, kama ikwughachi ihe e dere ebe ahụ.
+## Otu ihe si arụ ọrụ na mbụ
 
-<br/>
+N’ọtụtụ oge n’akụkọ Zcash, otu abụọ na-eduzi ọrụ ahụ.
 
-## Otu o si arụbu ọrụ
+Electric Coin Company malitere Zcash na 2016 ma were ọtụtụ n’ime ndị otu mmepe bụ isi n’ọrụ. Bootstrap, bọọdụ anaghị akwụ ụgwọ e guzobere iji kwado Zcash, na-elekọta ya. Zcash Foundation na ya rụkọrọ ọrụ dịka otu anaghị akwụ ụgwọ nọọrọ onwe ya, na-elekwasị anya n’ilekọta protocol na iwulite node nọọrọ onwe ya. Ego sitere n’akụkụ ụgwọ ọrụ block e debeere mmepe na-akwado ha abụọ n’ụzọ ka ukwuu.
 
-N'ime ọtụtụ akụkọ ihe mere eme nke Zcash, òtù abụọ duru ụzọ.
+Usoro ogidi abụọ a dịgidere ọtụtụ afọ, ma ọ dabere n’ego nkwado ahụ a na-ekerịta na n’ịnọgide otu abụọ ahụ n’otu echiche. Ka ego nkwado mmepe mbụ na-agbanwe, ọdịnihu ya na-adịte aka ghọkwara nke na-ejighị n’aka, ajụjụ gbasara otu a ga-esi akwụ ụgwọ maka ọrụ na-aga n’ihu bịara dị ngwa karịa. Ajụjụ ego nkwado a bụ ihe ndabere n’ọtụtụ mgbanwe ndị sochiri, ọ bụkwa otu n’ime ihe mere ụfọdụ otu ji achọ ego n’èzí ugbu a ebe ndị ọzọ na-adabere n’ikike.
 
-Electric Coin Company malitere Zcash na 2016 ma were ọtụtụ ndị otu mmepe isi n'ọrụ. Bootstrap, bọọdụ na-abụghị maka uru e kere iji kwado Zcash, na-elekọta ya. Zcash Foundation rụkọrọ ọrụ n'akụkụ ya dị ka òtù nọọrọ onwe ya na-abụghị maka uru, na-elekwasị anya n'ilekọta protocol na iwulite node nọọrọ onwe ya. Ọtụtụ n'ime nkwado ego ha sitere n'otu akụkụ nke ụgwọ ọrụ block e wepụtara maka mmepe.
+## Nhazigharị nke 2026
 
-Nhazi ogidi abụọ a dịgidere ọtụtụ afọ, ma ọ dabere na nkwado ego ha kesara na ka òtù abụọ ahụ na-adị n'otu. Ka nkwado ego mmepe mbụ ahụ si gbanwee na ọdịnihu ya ogologo oge ghọrọ nke na-edoghị anya, ajụjụ banyere otu e si akwụ ụgwọ maka ọrụ na-aga n'ihu ghọrọ ihe dị mkpa karị. Ajụjụ nkwado ego ahụ dị n'azụ ọtụtụ n'ime ihe gbanwere mgbe e mesịrị, ọ bụkwa akụkụ nke ihe mere ụfọdụ ndị otu ji achịkọta isi ego n'èzí ebe ndị ọzọ dabere na ikike.
+Na Jenụwarị 2026, usoro ahụ gbanwere nke ukwuu. Na Jenụwarị 7, onye isi Electric Coin Company, Josh Swihart, kwupụtara na X na ndị otu ụlọ ọrụ ahụ niile agbaala arụkwaghịm.
 
-<br/>
+Bootstrap bụ otu anaghị akwụ ụgwọ e kere na 2020 ka ọ na-achịkwa Electric Coin Company, nke ghọrọ ngalaba ya nwe kpamkpam. Esemokwu dị n’etiti ndị otu ụlọ ọrụ ahụ na bọọdụ a na-arịwanye elu ka oge na-aga, metụtakwa ọtụtụ okwu, gụnyere ntụziaka ụlọ ọrụ ahụ, otu a ga-esi kwụọ ụgwọ mmepe, na ọdịnihu nke e-akpa ego Zashi, nke ndị otu ahụ chọrọ ịkwaga n’ụlọ ọrụ nkeonwe ka ha wee nweta ego n’èzí. Swihart kọwara ọpụpụ ahụ dịka ịchụpụ n’ụzọ na-apụtachaghị ìhè, okwu iwu pụtara na a gbanwere ọnọdụ ọrụ nke ukwuu nke na ọ dị ka a manyere mmadụ ịgba arụkwaghịm, ma kwuo na ọtụtụ n’ime ndị otu bọọdụ ahụ esoghịzi n’ụzọ kwekọrọ n’ọrụ Zcash.
 
-## Nhazigharị 2026
+Maka ikpe ziri ezi, ọ dị mkpa ịtụlekwa echiche nke ndị nke ọzọ. Bootstrap kọwara esemokwu ahụ dịka okwu gbasara Gọọmentị na irube isi n’iwu gbasara otu anaghị akwụ ụgwọ. Onye guzobere Zcash, Zooko Wilcox, gbachitere n’ihu ọha ndị otu bọọdụ a kpọrọ aha n’esemokwu ahụ, na-ekwu na ya na ha arụkọla ọrụ ọtụtụ afọ nakwa na ọ na-ewere ha dịka ndị nwere ntụkwasị obi dị ukwuu, ma mee ka o doo anya na ọ naghị akwado otu akụkụ n’esemokwu ahụ n’onwe ya.
 
-Na Jenụwarị 2026, nhazi ahụ gbanwere nke ukwuu. Na Jenụwarị 7, onye isi nchịkwa Electric Coin Company, Josh Swihart, kwupụtara na X na ndị otu ụlọ ọrụ ahụ niile agbaala arụkwaghịm.
+E nwere ihe abụọ a na-arụrịtaghị ụka banyere ha. Ọ dịghị onye kwuru na e mere mpụ, ya mere nke a bụ esemokwu ụlọ ọrụ na Gọọmentị kama ịbụ ikpe iwu. Netwọkụ Zcash n’onwe ya emetụtaghị; ọ nọgidere bụrụ open source, permissionless, echekwara nke ọma, ma na-arụ ọrụ nke ọma mgbe niile—ihe Swihart na Wilcox mesiri ndị ọrụ ike.
 
-Bootstrap bụ òtù na-abụghị maka uru e kere na 2020 iji chịkwaa Electric Coin Company, nke ghọrọ ụlọ ọrụ enyemaka nke ya nwe kpamkpam. Esemokwu dị n'etiti ndị otu ụlọ ọrụ ahụ na bọọdụ a na-arị elu ka oge na-aga, metụrụkwa ọtụtụ okwu aka, gụnyere ntụziaka òtù ahụ, otu ekwesịrị isi kwado mmepe ego, na ọdịnihu e-akpa ego Zashi, nke ndị otu ahụ chọrọ ibuga n'ime ụlọ ọrụ nkeonwe iji nweta isi ego n'èzí. Swihart kọwara ọpụpụ ahụ dị ka constructive discharge, okwu iwu pụtara na a gbanwere ọnọdụ nke ukwuu nke mere na agbụrụ arụkwaghịm ghọrọ ihe a manyere n'eziokwu, ma kwuo na ọtụtụ ndị bọọdụ ahụ esila n'usoro ebumnuche Zcash pụọ.
+Ihe sochiri ya bụ nhazigharị, ọ bụghị ọdịda. Ndị bụbu ndị otu ụlọ ọrụ ahụ mechara guzobe ZODL n’afọ 2026, ebe ndị otu bọọdụ Bootstrap atọ mbụ guzobere Sovright n’otu ụzọ ọzọ. Mmepe wee gbasaa karịa n’etiti ọtụtụ otu nọọrọ onwe ha.
 
-Akụkụ nke ọzọ nke akụkọ ahụ dị mkpa maka ikpe ziri ezi. Bootstrap kọwara esemokwu ahụ dịka okwu Gọọmentị na nrubeisi n'iwu òtù na-abụghị maka uru. Onye guzobere Zcash, Zooko Wilcox, gbachitere ndị otu bọọdụ a kpọrọ aha n'esemokwu ahụ n'ihu ọha, na-ekwu na ya na ha arụkọla ọrụ ọtụtụ afọ ma were ha dịka ndị nwere ntụkwasị obi dị elu, ebe o mere ka o doo anya na ọ naghị akwado akụkụ ọ bụla n'esemokwu ahụ n'onwe ya.
+E kwuru ihe ndị a n’ihu ọha na X na Jenụwarị 7, 2026, site n’aka Josh Swihart (@jswihart) na Zooko Wilcox (@zooko); enwere ike ịgụ ozi mbụ ha n’uju ebe ahụ.
 
-Ihe abụọ enweghị esemokwu. Ọ nweghị akụkụ kwuru na e mere omume mpụ ọ bụla, ya mere nke a bụ esemokwu ụlọ ọrụ na Gọọmentị kama ịbụ ikpe iwu. Netwọk Zcash n'onwe ya emetụtaghị ya; ọ nọgidere bụrụ koodu mepere emepe, permissionless, dị nchebe, ma na-arụ ọrụ nke ọma n'oge ahụ niile, isiokwu Swihart na Wilcox mesiri ndị ọrụ ike.
+## Ndị na-ewu Zcash ugbu a
 
-Ihe sochirinụ bụ nhazigharị kama ọdịda. Ndị otu ụlọ ọrụ mbụ gara n'ihu guzobe ZODL n'oge ọzọ na 2026, n'akụkụ ọzọkwa ndị otu bọọdụ Bootstrap mbụ atọ guzobere Sovright. Mmepe kwụsịrị n'ụdị kesara n'etiti ọtụtụ ndị otu nọọrọ onwe ha.
+Taa, a na-arụ ọrụ ahụ n’etiti ụlọ ọrụ nọọrọ onwe ha, nke ọ bụla nwekwara akụkụ doro anya ọ na-ahụ maka ya.
 
-E kwuru nkwupụta ndị a n'ihu ọha na X na Jenụwarị 7, 2026, site n'aka Josh Swihart (@jswihart) na Zooko Wilcox (@zooko), ebe enwere ike ịgụ ọkwa mbụ ahụ n'uju.
+### Ụlọ ọrụ abụọ kewara na 2026
 
-<br/>
+<div className="hidden md:block">
 
-## Ònye na-ewu Zcash ugbu a
+| Ụlọ ọrụ | Ihe ọ na-eme | Gụkwuo |
+| --- | --- | --- |
+| **ZODL** | Ụlọ Ọrụ Mmepe Mepere Emepe nke Zcash, nke ndị otu Electric Coin Company mbụ guzobere, Josh Swihart na-achịkwa. O nwetara ihe karịrị nde dollar iri abụọ na ise n’aka ndị na-etinye ego n’èzí, ma na-arụ ọrụ na mmepe protocol bụ isi, gụnyere usoro igosi na Halo 2 nke na-arụ ọrụ azụmahịa nke e chebere echebe (shielded) [shielded] kachasị ọhụrụ nke Zcash, nakwa na e-akpa ego ZODL, e-akpa ego ekwentị e chebere echebe na ndabara, nke a na-akpọbu Zashi. | [ZODL](/zcash-organizations/zodl) |
+| **Sovright** | Otu anaghị akwụ ụgwọ nke ndị otu bọọdụ Bootstrap atọ mbụ guzobere. Ọ na-elekwasị anya na ngwá ọrụ na nkwado maka gburugburu ya, ma wuo Argos, ngwá ọrụ na-enyere ndị ọrụ mbụ aka iweghachite ego rapaara n’ime e-akpa ego ochie a naghịzi elekọta. | [Sovright](/zcash-organizations/sovright) |
 
-A gbasara ọrụ taa n'etiti òtù nọọrọ onwe ha, nke ọ bụla na-ahụ maka akụkụ doro anya.
+</div>
 
-### Òtù abụọ sitere na nkewa 2026
+<div className="md:hidden my-4 space-y-3">
 
-1. ZODL, Zcash Open Development Lab, bụ nke ndị otu Electric Coin Company mbụ guzobere, Josh Swihart na-edukwa ya. Ọ chịkọtara ihe karịrị nde dollar iri abụọ na ise n'aka ndị itinye ego n'èzí, ma na-arụ ọrụ na mmepe protocol isi, gụnyere usoro proving Halo 2 nke na-enye ike Azụmahia [transaction] nke e chebere echebe kachasị ọhụrụ nke Zcash, yana e-akpa ego ZODL, e-akpa ego ekwentị nke e chebere echebe na ndabara nke a na-akpọbu Zashi. Lee [ZODL](https://zechub.wiki/zcash-organizations/zodl).
-2. Sovright bụ òtù na-abụghị maka uru nke ndị otu bọọdụ Bootstrap mbụ atọ guzobere. Ọ na-elekwasị anya na ngwá ọrụ na nkwado maka ekosistem, ma wuo Argos, ngwá ọrụ iji nyere ndị ọrụ mbụ aka iweghachite ego ha tọrọ n'ime e-akpa ego ochie a na-adịghị elekọta. Lee [Sovright](https://zechub.wiki/zcash-organizations/sovright).
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Nlekọta protocol, nchọpụta, na sọftụwia node
+**ZODL**
 
-3. Zcash Foundation na-elekọta Zebra, node Rust nke ga-abụ node bụ isi nke netwọk ahụ ka a na-ewepụ client zcashd ochie. Ọ na-elekọtakwa òtù Zcash GitHub, weebụsaịtị z.cash, na akaụntụ Zcash bụ isi na X, ma soro ZecHub rụkọọ ọrụ iji nyere aka jikwaa ụfọdụ akụ ndị ahụ. Lee [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation).
-4. Shielded Labs bụ òtù nọọrọ onwe ya na-abụghị maka uru, nke onyinye na-akwado, ma dabere na Switzerland. Ọ na-elekwasị anya na nchọpụta na nkwado ịdịgide ogologo oge, gụnyere usoro nkwado ịdịgide netwọk nke na-akwado mmepe n'ọdịnihu na ọrụ Crosslink maka itinye finality proof nke stake na Zcash, ọ kwadokwara nyocha nchekwa nke chọpụtara adịghị ike pool Orchard na 2026. Lee [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs).
-5. Electric Coin Company ka bụ akụkụ nke akụkọ ihe mere eme dị ka òtù kere ma malite Zcash na 2016. Lee [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company).
+Ụlọ Ọrụ Mmepe Mepee Emepe nke Zcash, nke ndị otu Electric Coin Company mbụ guzobere, Josh Swihart na-achịkwa. O nwetara ihe karịrị nde dollar iri abụọ na ise n’aka ndị na-etinye ego n’èzí, ma na-arụ ọrụ na mmepe protocol bụ isi, gụnyere usoro igosi na Halo 2 nke na-arụ ọrụ azụmahịa nke e chebere echebe kachasị ọhụrụ nke Zcash, nakwa na e-akpa ego ZODL, e-akpa ego ekwentị e chebere echebe na ndabara, nke a na-akpọbu Zashi.
+
+[ZODL](/zcash-organizations/zodl)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Sovright**
+
+Otu anaghị akwụ ụgwọ nke ndị otu bọọdụ Bootstrap atọ mbụ guzobere. Ọ na-elekwasị anya na ngwá ọrụ na nkwado maka gburugburu ya, ma wuo Argos, ngwá ọrụ na-enyere ndị ọrụ mbụ aka iweghachite ego rapaara n’ime e-akpa ego ochie a naghịzi elekọta.
+
+[Sovright](/zcash-organizations/sovright)
+
+</div>
+
+</div>
+
+### Ilekọta protocol, nchọcha, na ngwanrọ node
+
+<div className="hidden md:block">
+
+| Ụlọ ọrụ | Ihe ọ na-eme | Gụkwuo |
+| --- | --- | --- |
+| **Zcash Foundation** | Ọ na-elekọta Zebra, node Rust nke ga-abụ node bụ isi nke netwọkụ ka a na-akwụsị iji client zcashd ochie. Ọ na-elekọtakwa ụlọ ọrụ Zcash GitHub, weebụsaịtị z.cash, na akaụntụ Zcash bụ isi na X, ma na ZecHub arụkọ ọrụ iji nyere aka lekọta ụfọdụ akụ ndị a. | [Zcash Foundation](/zcash-organizations/zcash-foundation) |
+| **Shielded Labs** | Otu anaghị akwụ ụgwọ nọọrọ onwe ya nke dabeere na onyinye, nke dị na Switzerland. Ọ na-elekwasị anya na nchọcha na nkwụsi ike ogologo oge, gụnyere usoro nkwụsi ike netwọkụ nke na-akwado mmepe n’ọdịnihu na ọrụ Crosslink banyere itinye nkwenye ikpeazụ nke proof of stake na Zcash; ọ kwadoro nyocha nchekwa nke chọpụtara adịghị ike pool Orchard na 2026. | [Shielded Labs](/zcash-organizations/shielded-labs) |
+| **Electric Coin Company** | Ọ ka bụ akụkụ nke akụkọ ihe mere eme dịka ụlọ ọrụ mepụtara ma malite Zcash na 2016. | [Electric Coin Company](/zcash-organizations/electric-coin-company) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Zcash Foundation**
+
+Ọ na-elekọta Zebra, node Rust nke ga-abụ node bụ isi nke netwọkụ ka a na-akwụsị iji client zcashd ochie. Ọ na-elekọtakwa ụlọ ọrụ Zcash GitHub, weebụsaịtị z.cash, na akaụntụ Zcash bụ isi na X, ma na ZecHub arụkọ ọrụ iji nyere aka lekọta ụfọdụ akụ ndị a.
+
+[Zcash Foundation](/zcash-organizations/zcash-foundation)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Shielded Labs**
+
+Otu anaghị akwụ ụgwọ nọọrọ onwe ya nke dabeere na onyinye, nke dị na Switzerland. Ọ na-elekwasị anya na nchọcha na nkwụsi ike ogologo oge, gụnyere usoro nkwụsi ike netwọkụ nke na-akwado mmepe n’ọdịnihu na ọrụ Crosslink banyere itinye nkwenye ikpeazụ nke proof of stake na Zcash; ọ kwadoro nyocha nchekwa nke chọpụtara adịghị ike pool Orchard na 2026.
+
+[Shielded Labs](/zcash-organizations/shielded-labs)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Electric Coin Company**
+
+Ọ ka bụ akụkụ nke akụkọ ihe mere eme dịka ụlọ ọrụ mepụtara ma malite Zcash na 2016.
+
+[Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+</div>
+
+</div>
 
 ### Scaling na cryptography
 
-6. Ọrụ Tachyon bụ mgbalị scaling nke cryptographer Sean Bowe na-edu. Ọ na-atụpụta ụzọ ọhụrụ maka e-akpa ego isi soro blockchain emekọrịta, nke a kpọrọ oblivious synchronization, nke na-eme Azụmahia nta ma, dịka nsonaazụ akụkụ, na-akpụgharị Zcash gaa n'ebe Nzuzo [privacy] post-quantum dị. Edere ọrụ ya na [tachyon.z.cash](https://tachyon.z.cash/).
-7. Valar Group bụ laabu nchọpụta na injinịa cryptography na-arụ ọrụ na protocol Zcash maka ego dijitalụ nkeonwe, post-quantum, n'ọkwa buru ibu. Ọ na Project Tachyon arụkọ ọrụ nke ọma na ọrụ scaling na quantum. Enwere nkọwa ndị ọzọ banyere ọrụ ya na [valargroup.dev](https://valargroup.dev/).
+<div className="hidden md:block">
 
-### Òtù mpaghara na nke obodo
+| Ụlọ ọrụ | Ihe ọ na-eme | Gụkwuo |
+| --- | --- | --- |
+| **Project Tachyon** | Ọrụ scaling nke onye ọkachamara cryptography Sean Bowe na-eduzi. Ọ na-atụ aro ụzọ ọhụrụ e-akpa ego ga-esi mekọrịta na blockchain (usoro ndekọ nkekọrịta) [blockchain], nke a na-akpọ imekọrịta n’amaghị ihe, nke na-eme ka azụmahịa dị nta ma, dịka nsonaazụ ọzọ, na-eme ka Zcash bịaruo nso na Nzuzo [privacy] nke oge mgbanwe post-quantum. | [tachyon.z.cash](https://tachyon.z.cash/) |
+| **Valar Group** | Ụlọ nyocha cryptography na injinia nke na-arụ ọrụ na protocol Zcash maka ego dijitalụ nkeonwe, post-quantum, nke nwere ike ịrụ ọrụ n’ogo buru ibu. Ya na Project Tachyon na-arụkọ ọrụ nke ọma n’ihe gbasara scaling na quantum. | [valargroup.dev](https://valargroup.dev/) |
 
-8. Obscura Labs bụ òtù nọọrọ onwe ya edebanyere aha na Nigeria, na-elekwasị anya n'Africa na ahịa na-apụta ọhụrụ, na-ewu akụrụngwa na ụzọ nnabata. Lee [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs).
+</div>
 
-### Agụmakwụkwọ
+<div className="md:hidden my-4 space-y-3">
 
-9. ZecHub bụ etiti agụmakwụkwọ decentralized maka Zcash. Ndị obodo na-arụkọ ọrụ iji mepụta, kwado, ma kwalite ọdịnaya na-enyere ndị mmadụ aka ịghọta ekosistem ahụ na ịmụ otu ha ga-esi sonye, site na nkuzi, akwụkwọ wiki, pọdkastị, na Akwụkwọ Akụkọ kwa izu. Wiki ị na-agụ ugbu a bụ akụkụ nke ZecHub, Zcash Foundation na ya na-arụkọ ọrụ iji nyere aka jikwaa ụfọdụ akụrụngwa obodo.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Nkwado ego
+**Project Tachyon**
 
-10. Zcash Community Grants na-akwado ndị na-enye aka nọọrọ onwe ha na ọrụ obodo site n'otu akụkụ nke ụgwọ ọrụ block, na-ekesa ọrụ n'etiti ọtụtụ ndị otu karịa òtù isi. Lee [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants).
-11. Financial Privacy Foundation na-akwado ekosistem Zcash na ọrụ obodo. Lee [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation).
+Ọrụ scaling nke onye ọkachamara cryptography Sean Bowe na-eduzi. Ọ na-atụ aro ụzọ ọhụrụ e-akpa ego ga-esi mekọrịta na blockchain, nke a na-akpọ imekọrịta n’amaghị ihe, nke na-eme ka azụmahịa dị nta ma, dịka nsonaazụ ọzọ, na-eme ka Zcash bịaruo nso na Nzuzo nke oge mgbanwe post-quantum.
 
-Òtù ndị a niile na-elekọta ebe nchekwa koodu mepere emepe, ya mere onye ọ bụla nwere ike ịgụ, nyochaa, ma wulite n'elu ọrụ ha. Òtù ndị ahụ abụghịkwa akụkọ ahụ dum. Ọtụtụ onyinye dị mkpa na-abịa n'aka ndị mmadụ n'otu n'otu na ụlọ ọrụ enyere nkwekọrịta nke ikike kwadoro, kama naanị n'aka òtù isi. N'akụkụ ha ka ndị otu e-akpa ego, obodo mpaghara, ndị mmepụta nọọrọ onwe ha, na ndị itinye ego na-ejide ma na-akwado ZEC nọ, n'agbanyeghị na ha anaghị ewulite protocol. Ndepụta dị n'elu bụ ọkpụkpụ azụ, ọ bụghị nkọwa zuru ezu.
+[tachyon.z.cash](https://tachyon.z.cash/)
 
-<br/>
+</div>
 
-## Ebe ị ga-amalite dị ka onye ọhụrụ
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Òtù dị gị mkpa na-adabere n'ihe ịchọrọ ime.
+**Valar Group**
 
-1. Iji Zcash, ị chọrọ e-akpa ego, ya mere ZODL na e-akpa ego ya bụ ebe okike ịmalite.
-2. Iji gbaa node ọsọ ma ọ bụ ịghọta sọftụwia netwọk, leba anya na Zcash Foundation na node Zebra ya.
-3. Iji kwado ọrụ ego ma ọ bụ inye ọrụ akwụ ụgwọ, leba anya na Zcash Community Grants.
-4. Iji soro nchọpụta na ọdịnihu protocol, soro Shielded Labs, Project Tachyon, na Valar Group.
+Ụlọ nyocha cryptography na injinia nke na-arụ ọrụ na protocol Zcash maka ego dijitalụ nkeonwe, post-quantum, nke nwere ike ịrụ ọrụ n’ogo buru ibu. Ya na Project Tachyon na-arụkọ ọrụ nke ọma n’ihe gbasara scaling na quantum.
 
-<br/>
+[valargroup.dev](https://valargroup.dev/)
 
-## Nọgide na-amụ ihe
+</div>
 
-Wiki a dị iji nyere gị aka ịbanye omimi, ya mere nzọụkwụ kacha mma na-esote bụ ịga n'ihu na-agụ ya. Isiokwu ụfọdụ dị mma onye ọhụrụ nwere ike iso:
+</div>
 
-- [Gịnị bụ ZEC na Zcash](https://zechub.wiki/start-here/what-is-zec-and-zcash) maka ihe ndị bụ isi gbasara netwọk na mkpụrụ ego
-- [Nduzi Onye Ọrụ Ọhụrụ](https://zechub.wiki/start-here/new-user-guide) maka njem mbụ site n'iji Zcash
-- [Pool ndị e chebere echebe](https://zechub.wiki/using-zcash/shielded-pools) maka otu Zcash si edobe Azụmahia nzuzo
-- [turnstile](https://zechub.wiki/zcash-tech/the-turnstile) maka otu e si edobe ọnụọgụ mkpụrụ ego ka a nwee ike ikwenye ya
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) maka pool e chebere echebe netwọk ahụ na-akwaga na ya
-- [Network Upgrades](https://zechub.wiki/start-here/network-upgrades) maka otu Zcash si agbanwe ka oge na-aga
-- [zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) maka cryptography dị n'azụ Nzuzo
+### Ụlọ ọrụ mpaghara na nke obodo
 
-Peeji ọ bụla na-ejikọ gaa n'ebe ndị ọzọ, ya mere ị nwere ike iso eriri ahụ ruo ebe ọ bụla ịchọrọ.
+<div className="hidden md:block">
 
-<br/>
+| Ụlọ ọrụ | Ihe ọ na-eme | Gụkwuo |
+| --- | --- | --- |
+| **Obscura Labs** | Ụlọ ọrụ nọọrọ onwe ya e debanyere aha na Nigeria, nke na-elekwasị anya n’Africa na ahịa ndị na-apụta, ma na-ewu akụrụngwa na ụzọ ga-eme ka ndị mmadụ malite iji ya. | [Obscura Labs](/zcash-organizations/obscura-labs) |
 
-## Echiche na-ezighị ezi ndị a na-ahụkarị
+</div>
 
-- Ọ nweghị otu ụlọ ọrụ nwe ma ọ bụ na-achịkwa Zcash; ọ nweghị otu òtù nwere ike ịgbanwe ma ọ bụ kwụsị netwọk ahụ n'onwe ya
-- Esemokwu 2026 emetụghị netwọk, ego, ma ọ bụ Nzuzo; ọ bụ esemokwu nhazi, protocol ahụ wee na-arụ ọrụ nke ọma n'oge ahụ niile
-- Ndị otu hapụrụ Electric Coin Company akwụsịghị Zcash; ọrụ ahụ kwagara na òtù nọọrọ onwe ha ọhụrụ
-- Inwe ọtụtụ òtù bụ ike, ọ bụghị adịghị ike; ọ na-ewepụ otu ebe ọdịda ma na-eme ka ọrụ ahụ sie ike
-- Ijide ma ọ bụ ịkwalite ZEC abụghị otu ihe na iwulite Zcash; ndị itinye ego na ndị nkwusa ozi ọma bụ akụkụ obodo, ma ha dị iche na ndị otu na-emepụta protocol
+<div className="md:hidden my-4 space-y-3">
 
-<br/>
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-## Peeji ndị metụtara ya
+**Obscura Labs**
 
-- [ZODL](https://zechub.wiki/zcash-organizations/zodl) - laabu mmepe nke ndị otu Electric Coin Company mbụ guzobere
-- [Sovright](https://zechub.wiki/zcash-organizations/sovright) - òtù na-abụghị maka uru nke ndị otu bọọdụ Bootstrap mbụ guzobere
-- [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) - onye na-elekọta protocol na node Zebra
-- [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) - nchọpụta na ịdịgide protocol
-- [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company) - ụlọ ọrụ malitere Zcash na 2016
-- [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs) - akụrụngwa na nnabata n'Africa na ahịa na-apụta ọhụrụ
-- [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants) - nkwado ego maka ndị na-enye aka nọọrọ onwe ha
+Ụlọ ọrụ nọọrọ onwe ya e debanyere aha na Nigeria, nke na-elekwasị anya n’Africa na ahịa ndị na-apụta, ma na-ewu akụrụngwa na ụzọ ga-eme ka ndị mmadụ malite iji ya.
+
+[Obscura Labs](/zcash-organizations/obscura-labs)
+
+</div>
+
+</div>
+
+### Mmụta
+
+<div className="hidden md:block">
+
+| Ụlọ ọrụ | Ihe ọ na-eme | Gụkwuo |
+| --- | --- | --- |
+| **ZecHub** | Ebe mmụta decentralized maka Zcash. Ndị obodo na-arụkọ ọrụ iji mepụta, nyochaa, ma kwalite ọdịnaya na-enyere ndị mmadụ aka ịghọta gburugburu ya na ịmụta otu ha ga-esi sonye, site na nkuzi, akwụkwọ wiki, pọdkastị, na akwụkwọ akụkọ kwa izu. Wiki ị na-agụ ugbu a bụ akụkụ nke ZecHub, Zcash Foundation na-arụkọkwa ọrụ na ya iji nyere aka lekọta ụfọdụ akụ obodo. | [Gịnị bụ ZecHub](/start-here/what-is-zechub) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**ZecHub**
+
+Ebe mmụta decentralized maka Zcash. Ndị obodo na-arụkọ ọrụ iji mepụta, nyochaa, ma kwalite ọdịnaya na-enyere ndị mmadụ aka ịghọta gburugburu ya na ịmụta otu ha ga-esi sonye, site na nkuzi, akwụkwọ wiki, pọdkastị, na Akwụkwọ Akụkọ kwa izu. Wiki ị na-agụ ugbu a bụ akụkụ nke ZecHub, Zcash Foundation na-arụkọkwa ọrụ na ya iji nyere aka lekọta ụfọdụ akụ obodo.
+
+[Gịnị bụ ZecHub](/start-here/what-is-zechub)
+
+</div>
+
+</div>
+
+### Ego nkwado
+
+<div className="hidden md:block">
+
+| Ụlọ ọrụ | Ihe ọ na-eme | Gụkwuo |
+| --- | --- | --- |
+| **Zcash Community Grants** | Ọ na-enye ndị na-enye aka nọọrọ onwe ha na ọrụ obodo ego sitere n’akụkụ ụgwọ ọrụ block, si otú a kesaa ọrụ n’etiti ọtụtụ otu karịa naanị ụlọ ọrụ ndị bụ isi. | [Zcash Community Grants](/zcash-organizations/zcash-community-grants) |
+| **Financial Privacy Foundation** | Ọ na-akwado gburugburu Zcash na ọrụ obodo. | [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Zcash Community Grants**
+
+Ọ na-enye ndị na-enye aka nọọrọ onwe ha na ọrụ obodo ego sitere n’akụkụ ụgwọ ọrụ block, si otú a kesaa ọrụ n’etiti ọtụtụ otu karịa naanị ụlọ ọrụ ndị bụ isi.
+
+[Zcash Community Grants](/zcash-organizations/zcash-community-grants)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Financial Privacy Foundation**
+
+Ọ na-akwado gburugburu Zcash na ọrụ obodo.
+
+[Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation)
+
+</div>
+
+</div>
+
+Ụlọ ọrụ ndị a niile na-elekọta ebe nchekwa koodu open source, ya mere onye ọ bụla nwere ike ịgụ, nyochaa, ma wuo ihe n’elu ọrụ ha. Ma akụkọ ahụ agwụghị n’ụlọ ọrụ ndị a. Ọtụtụ onyinye dị mkpa sitere n’aka ndị mmadụ n’otu n’otu na ụlọ ọrụ e nyere ọrụ ma kwụọ ụgwọ site n’ikike, ọ bụghị naanị n’aka ụlọ ọrụ ndị bụ isi. E nwekwara otu ndị na-arụ ọrụ na e-akpa ego, obodo mpaghara, ndị mmepụta nọọrọ onwe ha, na ndị na-etinye ego ji ZEC ma na-akwado ya n’enweghị iwulite protocol. Ndepụta dị n’elu bụ ntọala, ọ bụghị nkọwa zuru ezu.
+
+## Ebe onye ọhụrụ ga-amalite
+
+Ụlọ ọrụ dị gị mkpa dabere n’ihe ị chọrọ ime.
+
+<div className="hidden md:block">
+
+| Ọ bụrụ na ịchọrọ… | Lelee |
+| --- | --- |
+| Iji Zcash ma ịchọrọ e-akpa ego | ZODL na e-akpa ego ya bụ ebe dị mma ịmalite |
+| Ime node ma ọ bụ ịghọta ngwanrọ netwọkụ | Zcash Foundation na node Zebra ya |
+| Inye ọrụ ego ma ọ bụ itinye aka n’ọrụ a na-akwụ ụgwọ | Zcash Community Grants |
+| Ịgbaso nchọcha na ọdịnihu protocol | Shielded Labs, Project Tachyon, na Valar Group |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Iji Zcash ma ịchọrọ e-akpa ego**
+
+ZODL na e-akpa ego ya bụ ebe dị mma ịmalite.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Ime node ma ọ bụ ịghọta ngwanrọ netwọkụ**
+
+Zcash Foundation na node Zebra ya.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Inye ọrụ ego ma ọ bụ itinye aka n’ọrụ a na-akwụ ụgwọ**
+
+Zcash Community Grants.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Ịgbaso nchọcha na ọdịnihu protocol**
+
+Shielded Labs, Project Tachyon, na Valar Group.
+
+</div>
+
+</div>
+
+## Gaa n’ihu na-amụ ihe
+
+E kere wiki a iji nyere gị aka ịmụtakwu ihe, ya mere ihe kacha mma ị ga-eme ugbu a bụ ịga n’ihu n’ịgụ ya. Ndị a bụ isiokwu ole na ole dị mma ka onye ọhụrụ gụọ ọzọ:
+
+- [Gịnị bụ ZEC na Zcash](/start-here/what-is-zec-and-zcash) maka ịmụ ihe ndị bụ isi gbasara netwọkụ na mkpụrụ ego
+- [Nduzi Maka Onye Ọrụ Ọhụrụ](/start-here/new-user-guide) maka nlele mbụ banyere iji Zcash
+- [Pool E Chebere Echebe](/using-zcash/shielded-pools) maka ịmụta otu Zcash si eme ka azụmahịa bụrụ nke nzuzo
+- [Turnstile](/zcash-tech/the-turnstile) maka ịmụta otu a ga-esi na-enyocha ọnụọgụ mkpụrụ ego dị
+- [Ironwood](/zcash-tech/ironwood) maka pool e chebere echebe nke netwọkụ na-akwaga na ya
+- [Nkwalite Netwọkụ](/start-here/network-upgrades) maka ịmụta otu Zcash si agbanwe ka oge na-aga
+- [zk-SNARKs](/zcash-tech/zk-snarks) maka cryptography dị n’azụ nzuzo
+
+Ibe ọ bụla nwere njikọ gaa n’ihe ndị ọzọ, ya mere ị nwere ike iso isiokwu ahụ ruo ebe ọ bụla masịrị gị.
+
+## Nghọtahie ndị a na-ahụkarị
+
+- Ọ dịghị otu ụlọ ọrụ nwere ma ọ bụ na-achịkwa Zcash; ọ dịghị otu ụlọ ọrụ nwere ike ịgbanwe ma ọ bụ kwụsị netwọkụ n’onwe ya
+- Esemokwu nke 2026 emetụtaghị netwọkụ, ego, ma ọ bụ Nzuzo; ọ bụ esemokwu gbasara nhazi ụlọ ọrụ, protocol ahụ gara n’ihu na-arụ ọrụ nke ọma n’oge niile
+- Ọpụpụ ndị otu na Electric Coin Company akwụsịghị Zcash; ọrụ ahụ kwagara n’ụlọ ọrụ ọhụrụ nọọrọ onwe ha
+- Inwe ọtụtụ ụlọ ọrụ bụ ike, ọ bụghị adịghị ike; ọ na-ewepụ otu ebe ọdịda ma na-eme ka ọrụ ahụ nwee ike idi nsogbu
+- Ijide ma ọ bụ ịkwalite ZEC abụghị otu ihe na iwulite Zcash; ndị na-etinye ego na ndị na-akwalite ya bụ akụkụ nke obodo, ma ha dị iche na otu ndị na-emepụta protocol
