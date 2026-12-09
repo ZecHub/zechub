@@ -1,11 +1,10 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Namada_Protocol.md)
 
-# Ìlànà Namada
+# Namada Protocol
 
-![Namada Logo](/content-images/logo-2067e2533d.webp)
+Namada jẹ́ blockchain Layer 1 proof-of-stake tí a ṣe fún Àṣírí (privacy) láàárín àwọn chain, láìka dúkìá sí. A lè gbé gbogbo dúkìá tó bá dé Namada, yálà ó ṣeé pín sí wẹ́wẹ́ tàbí kò ṣeé pín, kọjá Púùlù (pool) kan ṣoṣo tí a pín, Púùlù Tí a dáàbò bò (shielded) tí ó ń lo ẹ̀yà tí a mú sunwọ̀n sí i ti àpẹẹrẹ Zcash Sapling.
 
-
-## Kí ni Namada?
+> **Ipò.** Mainnet Namada bẹ̀rẹ̀ iṣẹ́ ní Oṣù Kejìlá 2024. Àjọṣepọ̀ pẹ̀lú Zcash tí a ṣàpèjúwe ní ìsàlẹ̀ bẹ̀rẹ̀ gẹ́gẹ́ bí àbá ní 2023. Sísan dúkìá ọ̀fẹ́ Tí a dáàbò bò láàárín ZEC àti NAM ṣì ń wà nínú ìlànà ìpinnu ní àwọn ìjíròrò Zcash Community Forum ní 2025 àti 2026, a kò sì tíì fìdí rẹ̀ múlẹ̀ pé afárá blockchain láàárín Zcash àti Namada ti bẹ̀rẹ̀ iṣẹ́. Ṣàyẹ̀wò [forum](https://forum.zcashcommunity.com) àti [namada.net](https://namada.net/blog) kí o tó gbẹ́kẹ̀ lé èyíkéyìí nínú wọn.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -18,49 +17,45 @@
   />
 </div>
 
-Ìlànà Namada ń ṣiṣẹ́ gẹ́gẹ́ bí ìpìlẹ̀ Layer 1 tí a gbé kalẹ̀ lórí ìfohùnṣọ̀kan ẹ̀rí-ìpín, tí a ṣe láti pèsè ìpamọ́ ohun ìní-àìlóye láàárín àwọn ẹ̀wọ̀n. Nípasẹ̀ ìlànà Ìbánisọ̀rọ̀ Inter-Blockchain (IBC), Namada ń ṣepọ pẹ̀lú àwọn ẹ̀wọ̀n-ìparí-ìparí láìsí ìṣòro, èyí tí ó ń jẹ́ kí ìbáṣepọ̀ rọrùn. Ní àfikún, Namada dá afárá ọ̀nà méjì tí kò ṣeé gbẹ́kẹ̀lé sílẹ̀ pẹ̀lú Ethereum, èyí tí ó ń mú kí ìbánisọ̀rọ̀ tí ó ní ààbò àti ìgbẹ́kẹ̀lé ṣeé gbẹ́kẹ̀lé láàrín àwọn nẹ́tíwọ́ọ̀kì méjèèjì rọrùn.
+## Bí àṣírí rẹ ṣe ń ṣiṣẹ́
 
-Namada ṣe àfiyèsí ìpamọ́ nípa ṣíṣe àtúnṣe tó ga síi ti ẹ̀rọ Multi-Asset Shielded Pool (MASP). Ẹ̀rọ tuntun yìí mú kí gbogbo onírúurú dúkìá, títí kan àwọn àmì onífún àti àwọn tí kò nífún, lè lo àkójọ onífún tí a pín gẹ́gẹ́ bí ti Zcash. Nítorí náà, ìgbésẹ̀ gbígbé àwọn dúkìá tí a ti ṣe àtìlẹ́yìn lórí Namada di kedere bí ó ti ń ṣòro láti dá mọ̀ nítorí ìpamọ́ gíga tí ó wà nínú rẹ̀. Bákan náà, àtúnṣe tuntun sí ẹ̀rọ Multi Asset Shielded Pool ń mú kí àwọn ère onífún tí a ti dá dúró tí ó jẹ́ ẹ̀yà tàbí ìṣírí tí ó ń pín àwọn ohun èlò láti gbé ìpamọ́ lárugẹ gẹ́gẹ́ bí ire gbogbogbòò.
-
-## Ibamu pẹlu Afárá Ethereum + IBC
-
-Ṣíṣe àsopọ̀ afárá Ethereum sínú Namada mú kí àìní fún ìlànà ọ̀tọ̀ọ̀tọ̀ kúrò, nítorí pé ó di apá pàtàkì nínú ètò ìṣẹ̀dá Namada. Àwọn olùdámọ̀ràn láàárín Namada ni a fi lé iṣẹ́ ṣíṣiṣẹ́ afárá náà lẹ́gbẹ̀ẹ́ ìlànà Namada pàtàkì. Àwọn olùdámọ̀ràn wọ̀nyí tún ń ṣiṣẹ́ gẹ́gẹ́ bí olùdámọ̀ràn nígbà tí ó bá kan gbígbé dúkìá lọ sí Namada, èyí tí ó mú kí àwọn olùṣe afikún má ṣe pàtàkì. Ní ọwọ́ kejì ẹ̀wẹ̀, nígbà tí a bá ń gbé dúkìá lọ sí Ethereum, àwọn ẹgbẹ́ òde (tí a mọ̀ sí àwọn olùdámọ̀ràn) ni ó ń kópa nínú rẹ̀, bó tilẹ̀ jẹ́ pé wọn kò ní ẹrù iṣẹ́ fún fífún tàbí dídáàbò bo afárá náà.
-
-![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
-
-Ìlànà Namada tún ní agbára láti sopọ̀ mọ́ èyíkéyìí ẹ̀wọ̀n ìparí-ìparí tí ó ń ṣe àtìlẹ́yìn fún ìlànà ìbánisọ̀rọ̀ Inter-Blockchain (IBC). Nígbà tí ó bá kan ìbáṣepọ̀ pẹ̀lú Ethereum, Namada ṣe àgbékalẹ̀ afárá Ethereum pàtàkì kan tí ó sì ní ààbò tí ó ń ṣiṣẹ́ lọ́nà tí kò ṣeé gbẹ́kẹ̀lé. A ṣe afárá yìí pẹ̀lú ìṣọ́ra láti fi ààbò ṣáájú nípa fífi agbára mú àwọn ìṣàkóso ìṣàn omi fún gbogbo àwọn ìsopọ̀ afárá àti fífi àwọn ìyípadà Ethereum tí ó bàjẹ́ sí ẹ̀ṣẹ̀ ńlá tí ó lè yọrí sí pípa àwọn ìjìyà.
-
-## Àwọn Èrè Ṣẹ́ẹ̀tì Ààbò
-
-Nínú àtúnṣe tuntun ti [Ìlànà Namada](https://namada.net/blog/what-is-namada), àwọn olùlò tí wọ́n ní àwọn dúkìá ààbò ni a fún ní ìṣírí láti kópa nínú ètò ààbò tí a pín. Èyí ṣeé ṣe nípasẹ̀ ìṣọ̀kan ètò ààbò MASP tí a ti ṣe àtúnṣe, èyí tí ó ní Convert Circuit tuntun báyìí. Nípa lílo ẹ̀yà tuntun yìí, Namada ń fún àwọn olùlò níṣìírí láti ṣe àfikún sí ètò ààbò tí a pín nípa lílo àwọn dúkìá ààbò tí a pín.
-
-Nínú Namada, a kà àwọn ohun èlò ààbò sí ohun tí kì í ṣe ti ara ẹni nìkan àti èyí tí ó lòdì sí àwọn ohun ìní gbogbogbòò. Èyí túmọ̀ sí wípé bí ọ̀pọ̀ ènìyàn ṣe ń lo àwọn ohun èlò ààbò, ìpele ìdánilójú ìpamọ́ ń sunwọ̀n sí i fún olúkúlùkù olùkópa. Ìlànà náà mọ pàtàkì gbígbà gbogbo ènìyàn àti ìkópa nínú mímú ìpamọ́ pọ̀ sí i fún gbogbo àwọn olùlò. Nítorí náà, nípa fífún àwọn olùlò níṣìírí láti di àwọn ohun ìní ààbò mú kí wọ́n sì ṣe àfikún sí ohun èlò ààbò tí a pín, Namada ń gbé ìṣẹ̀dá ìpamọ́ tí ó lágbára àti tí ó lágbára sí i lárugẹ.
-
-## Iṣowo Awọn Ohun-ini Idaabobo
-
-MASP ([Multi-Asset Tí a dáàbò bò Púùlù](https://docs.namada.net/users/shielded-accounts)) ń fa Zcash’s Sapling circuit gbòòrò láti ṣe àtìlẹ́yìn fún àwọn ìgbésẹ̀ tí a dáàbò bò ti àwọn dúkìá ìbílẹ̀ àti àwọn tí kì í ṣe ìbílẹ̀. Pípin Púùlù kan náà kò túmọ̀ sí pé Àṣírí ò dá lórí bí a ṣe ń lo dúkìá kan. Àkọsílẹ̀ Namada ṣàlàyé pé àwọn dúkìá irú kan náà ń pín anonymity set kan, àti pé àwọn àpẹẹrẹ gbígbé dúkìá wọ inú ààbò àti yíyọ ọ́ kúrò ní gbangba ṣì lè ṣí ìpilẹ̀ṣẹ̀ dúkìá kan payá.
+Namada ń lo **Púùlù Àwọn Dúkìá Púpọ̀ Tí a dáàbò bò (Multi-Asset Shielded Pool (MASP))**, ẹ̀yà tí a mú sunwọ̀n sí i ti àyíká Zcash Sapling. Gbogbo dúkìá tí a ṣe àtìlẹ́yìn fún, títí kan àwọn NFT tí a gbé kọjá afárá Ethereum, ATOM àti NAM, ń lo àkójọpọ̀ kan náà tí a dáàbò bò, nítorí náà gbigbe dúkìá tí a dáàbò bò máa ń dà bíi kan náà láìka ohun tí a gbé sí.
 
 ![Shielded Assets Transaction Diagram](/content-images/image-1-512c639d56.webp)
 
-Fún àpẹẹrẹ, bí àkọọlẹ̀ kan ṣoṣo bá dáàbò bo BTC tí ó sì yọ ọ́ sí àkọọlẹ̀ kan náà nígbà tó bá yá, a lè so àwọn ibi ìwọlé àti ìjáde gbogbogbòò wọ̀nyẹn pọ̀ mọ́ra, kódà bí owó náà bá ti rìn ní ìkọ̀kọ̀ nínú MASP. Bí àwọn àkọọlẹ̀ púpọ̀ bá dáàbò bo BTC, ó ṣeé ṣe kí ìyọkúrò owó tó wáyé lẹ́yìn náà jẹ́ ti èyíkéyìí nínú àwọn àkọọlẹ̀ wọ̀nyẹn. Ìkópa tó bá yẹ àti àpẹẹrẹ Ìṣípò Owó (transaction) ló ṣe pàtàkì; bí Púùlù (pool) tí a pín pọ̀ ṣe tóbi nìkan kò ṣe ìdánilójú pé ohun ìní kọ̀ọ̀kan yóò ní Àṣírí kan náà.
+- **Àkójọpọ̀ kan ṣoṣo tí a pín.** A kò pín Àṣírí sí láàárín àwọn dúkìá. token tí kò ní ìwọ̀n ìṣòwò púpọ̀ ń rí ààbò kan náà bí èyí tí ìṣòwò rẹ̀ pọ̀, àwọn olùlò púpọ̀ sí i sì ń mú kí àkójọpọ̀ náà dára fún gbogbo ènìyàn.
+- **zk-SNARKs fún gbogbo token.** Namada ń gbe àwọn token tí ó jẹ́ ti ẹ̀dá àti àwọn tí kì í ṣe ti ẹ̀dá, tí a lè pín sí wẹ́wẹ́ àti tí a kò lè pín sí wẹ́wẹ́, lọ́nà àṣírí pẹ̀lú zk-SNARKs, bíi ti Zcash fún ZEC.
+- **Ẹ̀san fún àkójọpọ̀ tí a dáàbò bò.** Àyíká MASP tí a ṣe àtúnṣe sí ní Convert Circuit tó ń san ẹ̀san fún àwọn ènìyàn tí wọ́n di dúkìá tí a dáàbò bò mú. Namada ka àkójọpọ̀ tí a dáàbò bò sí ohun ìní gbogbogbò tí kì í ṣe ti ẹnikẹ́ni nìkan, tí kò sì dín iye rẹ̀ kù bí a ṣe ń lò ó; ẹ̀san náà sì ń san owó fún Àṣírí gẹ́gẹ́ bí ohun ìní gbogbogbò.
 
-## Awọn idiyele ti o kere si ati awọn iṣowo iyara
+Ka sí i nínú Namada [ìfihàn àkọ́kọ́ sí protocol](https://namada.net/blog/what-is-namada).
 
-Namada so awọn eroja pataki meji pọ lati pese iyara iṣowo iyara ati ipari: iran-idaabobo iyara ati adehun Byzantine Fault Tolerant (BFT) ode oni. Awọn ẹya meji wọnyi jẹ ki Namada ṣaṣeyọri oṣuwọn iṣiṣẹ iṣowo ti o jọra si Visa, nẹtiwọọki isanwo olokiki ti a mọ daradara fun awọn agbara iṣelọpọ giga rẹ. Iṣẹdabobo iyara tọka si iṣelọpọ daradara ti awọn ẹri cryptographic ti o jẹrisi deede ati iduroṣinṣin ti awọn iṣowo lori Blockchain. Nipa lilo awọn imọ-ẹrọ ati awọn iṣapeye ilọsiwaju, Ilana Namada dinku idiyele iṣiro ti a nilo lati ṣe awọn ẹri wọnyi, ti o yorisi ijẹrisi iyara ati ijẹrisi awọn iṣowo.
+## Sísopọ̀ mọ́ àwọn chain mìíràn
 
-Ni afikun, Namada nlo awọn algoridimu adehun BFT ode oni, eyiti o rii daju pe otitọ ati adehun awọn iṣowo kọja nẹtiwọọki naa. Awọn ọna adehun wọnyi jẹ ki Namada de opin kan lori aṣẹ ati otitọ awọn iṣowo, ti o pese idaniloju to lagbara ti ipari. Pẹlu ipari, awọn iṣowo ni a ka pe ko le yipada, ti o dinku eewu ti inawo-meji tabi yiyi pada iṣowo. Namada tẹle ọna kanna si Anoma, ilana miiran ti a mọ fun awọn solusan iwọn rẹ. Namada gba awọn apẹẹrẹ fractal, eyiti o gba laaye fun ṣiṣẹda awọn ẹwọn ti o wa ni itẹmọ laarin blockchain akọkọ. Eto fractal yii ngbanilaaye fun iwọn ila opin nipa pinpin ẹru kọja awọn ipo pupọ, ti o mu agbara gbogbogbo ati iṣẹ ṣiṣe ti nẹtiwọọki naa pọ si.
+- **IBC.** Namada ń sopọ̀ mọ́ chain èyíkéyìí tó ní ìparí kíákíá tí ó sì ṣe àtìlẹ́yìn fún protocol Inter-Blockchain Communication.
+- **Afárá Ethereum.** Afárá ọ̀nà méjì tí kò nílò ìgbẹ́kẹ̀lé wà nínú protocol fúnra rẹ̀, dípò kí ó jẹ́ ètò ọ̀tọ̀. Àwọn olùfọwọ́sí Namada ń ṣiṣẹ́ afárá náà lẹ́gbẹ̀ẹ́ ètò pàtàkì, wọ́n sì ń ṣiṣẹ́ gẹ́gẹ́ bí olùgbé ìfiránṣẹ́ fún àwọn ìṣípò owó tí ń wọ Namada. Àwọn ìṣípò owó sí Ethereum ń lo àwọn olùgbé ìfiránṣẹ́ òde, tí kò ní ojúṣe kankan fún ìfọwọ́sí tàbí ààbò afárá náà.
+- **Ààbò.** Afárá náà ń ṣàkóso ìṣàn owó lórí gbogbo ìsopọ̀, a sì ń ka àwọn ìṣípò owó sí Ethereum tí kò tọ́ sí ìrúfin tó lè yọrí sí fífi ìpín owó ẹni gé kúrò.
 
-## Àjọṣepọ̀ Ìlànà Namada àti Zcash
+![Ethereum Bridge Diagram](/content-images/image-0fd8f754ba.webp)
 
-Gẹ́gẹ́ bí ìtẹ̀jáde tuntun kan tí a lè rí, èyí tí a lè rí [Bulọọgi Ilana Namada](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash), ẹgbẹ́ tí ó wà lẹ́yìn Namada Protocol ní ìtara láti gbé àbá àti ìbéèrè-fún-àlàyé (RFC) kalẹ̀ fún àjọṣepọ̀ onímọ̀ràn láàárín àwọn ohun ìní Namada àti Zcash, àwọn ẹ̀wọ̀n, àti àwọn agbègbè.
+## Iyára àti owó
+
+Namada so ìmújáde proof kíákíá pọ̀ mọ́ Ìfohùnṣọ̀kan (consensus) Byzantine Fault Tolerant (BFT) òde òní. Àwọn proof tó rọrùn láti ṣe ń mú kí ó yára láti ṣàyẹ̀wò àwọn ìṣípò owó tí a dáàbò bò, Ìfohùnṣọ̀kan BFT sì ń mú ìdánilójú ìparí wá: tí a bá ti fìdí ìṣípò Owó (transaction) kan múlẹ̀, kò ṣeé yí padà, èyí sì ń mú ewu lílo owó kan náà lẹ́ẹ̀mejì tàbí yíyí ìṣípò padà kúrò. Iṣẹ́ náà sọ pé èyí ń mú Owó Nẹ́tíwọ́ọ̀kì (fee) kéré àti ìmúdájú kíákíá.
+
+## Namada àti Zcash
+
+Nínú [RFC fún àjọṣepọ̀ ètò](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash) rẹ̀, ẹgbẹ́ Namada dábàá ohun mẹ́ta láàárín dúkìá, chain àti àwùjọ méjèèjì:
+
+1. **Púùlù owó ìtìlẹ́yìn** láti ṣètìlẹ́yìn fún àwọn iṣẹ́ tó ṣe àǹfààní fún Zcash àti Namada.
+2. **Sísan NAM lọ́fẹ̀ẹ́** fún àwọn olùní ZEC.
+3. **Afárá tí ó dín ìgbẹ́kẹ̀lé kù** láàárín Zcash àti Namada. Àwọn olùní ZEC (Zolders) yóò lè lo ZEC lórí Namada, kí wọ́n sì tipasẹ̀ rẹ̀ dé àwọn ètò Cosmos àti Ethereum tó gbòòrò sí i.
 
 ![Namada-Zcash Strategic Alliance Diagram](/content-images/image-2-68804c60f3.webp)
 
-Àjọṣepọ̀ tí a dámọ̀ràn yìí ní àwọn kókó pàtàkì mẹ́ta. Àkọ́kọ́, a ó dá àkójọ owó ìrànlọ́wọ́ sílẹ̀ láti pèsè owó fún àwọn iṣẹ́ àkànṣe tí ó ń mú àǹfààní wá fún Zcash àti Namada. Èkejì, a ó pín àwọn àmì NAM sí àwọn tí ó ní ZEC. Níkẹyìn, ètò kan wà láti ṣe àgbékalẹ̀ afárá tí a dín ìgbẹ́kẹ̀lé kù tí ó so Zcash àti Namada. Nígbà tí a bá ti ṣe àgbékalẹ̀ rẹ̀, afárá yìí yóò jẹ́ kí àwọn tí ó ní ZEC, tí a ń pè ní Zolders, lo ZEC wọn lórí Namada. Jù bẹ́ẹ̀ lọ, Zolders yóò ní àǹfààní láti wọ inú àwọn ètò-ẹ̀rọ Cosmos àti Ethereum tí ó gbòòrò nípasẹ̀ Namada. O lè kọ́ ẹ̀kọ́ síi nípa àjọṣepọ̀ ètò lórí [Àpérò Àwùjọ Zcash](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372)
+Ìjíròrò ṣì ń bá a lọ lórí [Zcash Community Forum](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372).
 
-## Àwọn ìjápọ̀ ìtọ́kasí
+## Àwọn ìjápọ̀
 
-- [Fídíò Ìlànà Namada Official Protocol](https://www.youtube.com/watch?v=Wg_WtPdBig0)
-- [Oju opo wẹẹbu osise Namada Protocol](https://namada.net/)
-- [Bulọọgi Namada](https://namada.net/blog)
-- [Àwọn ìwé Namada](https://docs.namada.net/)
+- [Namada ojúlé](https://namada.net/)
+- [Namada àkọọ́lẹ̀ ìròyìn](https://namada.net/blog)
+- [Namada àwọn ìwé ìtọ́sọ́nà](https://docs.namada.net/)
+- [Fídíò àṣẹ: àjọṣepọ̀ ètò Namada–Zcash](https://www.youtube.com/watch?v=Wg_WtPdBig0)

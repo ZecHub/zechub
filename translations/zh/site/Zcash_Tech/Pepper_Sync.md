@@ -2,153 +2,94 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zingo 2.0 - Pepper Sync
+# Zingo 2.0 - Pepper 同步
 
-## TL;DR
+Pepper Sync 是 Zingo 钱包 [wallet] 的同步引擎，由 Zingo Labs 开发，并以 pepper-sync Rust crate 的形式发布。它通过扫描区块 [block] 来查找你的屏蔽 [shielded] 资金和交易 [transaction]，但不会从头到尾读取链 [chain]。它会按优先级顺序扫描，因此与支出相关的内容会优先处理。
 
-* Pepper Sync 是在 Zingo! 2.0 中推出的同步引擎 [synchronization engine]，后者是由 Zingo Labs 构建的开源 Zcash 钱包 [wallet]。
-* 它采用非线性同步，而非按大型连续区块扫描链 [chain]，因此您的余额和交易 [transaction] 会更早显示。
-* 进度会持续保存。如果连接中断或应用关闭，同步会从停止处恢复，而不是重新开始。
-* 您可以在同步完成前进行消费。
-* 屏蔽 [shielded] 交易在整个过程中始终保持私密。
+<FaqGlance items='[{"label":"Scanning","text":"Non-linear: block ranges carry a priority, highest first"},{"label":"Spend before sync","text":"Yes, for notes that have already been scanned"},{"label":"Pause and resume","text":"Yes. Sync can be paused, resumed or stopped"},{"label":"Crate","text":"pepper-sync on docs.rs, MIT license","href":"https://docs.rs/pepper-sync"}]' />
 
-## 核心说明
+> **简而言之：** Pepper Sync 会优先扫描重要区块，让你可以支出已经找到的 note，并且可以暂停和恢复。crate 文档没有提供速度数据，本页面也没有。最后核验于2026年11月。
 
-Zingo 2.0 是 Zingo! 钱包的发布版本，这是一款为 Zcash 社区打造的轻量级开源钱包，并在该版本中引入了 Pepper Sync 这一重大升级，彻底重新构想了钱包连接 blockchain 的方式。后续版本继续保留 Pepper Sync：当前的移动版 [Zingo 3.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324)（2026 年 10 月 31 日）新增了 NU7 支持和内置兑换功能。
+## 工作原理
 
-过去，同步可能感觉极其缓慢、容易出错且消耗大量资源，有时会迫使用户从头开始。Pepper Sync 改变了这一切。它让同步更快速、更顺畅、更可靠，并且对您的设备要求更低，同时完全保留屏蔽交易的隐私 [privacy]。
+钱包必须检查每个区块，确认是否有支付 [payment] 发往自己的地址 [address]。Pepper Sync 按照 crate 文档的描述分为以下6个步骤：
 
-无论您是首次尝试 Zcash 的全新用户，还是管理多个屏蔽钱包的长期社区成员，Pepper Sync 都让体验更加实用和愉快。
+1. **设置范围。** 钱包会跟踪区块范围。它从一个范围开始，范围从上次记录的区块高度加1开始，一直到链高度，并在处理过程中拆分和合并范围。
+2. **检查重组。** 引擎会重新验证上次扫描高度之后的前10个区块。如果连续性检查失败，就会检查更早的区块，并移除不再位于链上的钱包数据。
+3. **按优先级选取。** 范围按链尖端、验证、找到 note、历史记录、已扫描的顺序排列。始终优先扫描优先级最高的范围。
+4. **获取并解密。** 加载器会以批次流式传输紧凑区块，批次大小受输出预算限制，从而保持内存用量稳定。工作线程会并行试解密 note 并构建交易。
+5. **按分片扫描。** 服务器提供的子树数据会为钱包的 note 树提供初始数据。扫描按分片组织，因此解密后的输出可以更早变为可支出状态。
+6. **检测支出。** Nullifier 和 outpoint 映射可以揭示你的 note 是否已被支出。找到已支出的 note 后，其周围的区块会提升至“找到 note”优先级。
 
-### Pepper Sync 的核心功能
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp" alt="Simplified flow of Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-Pepper Sync 引入了多项改进：
+<details>
+<summary>显示详细流程</summary>
 
-- 更快的同步 - 您的钱包可在几分钟内准备就绪，而非数小时。
-- 智能更新 - 数据以更小的区块处理，避免完整重新扫描。
-- 抗中断能力 - 如果连接中断，同步会从上次停止的位置恢复。
-- 轻量且高效 - 针对手机、笔记本电脑及其他低性能设备进行了优化。
-- 更清晰的反馈 - 实时进度更新可减少困惑。
-- 保护隐私 - 屏蔽交易在整个过程中始终保持私密。
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp" alt="Detailed flow of Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-### 相较以往的改进
+</details>
 
-旧版本的 Zingo 经常因漫长的同步时间、不清晰的错误处理和高资源占用而令用户感到沮丧。Pepper Sync 解决了这些常见问题：
+旧式线性同步就像必须从第一页开始读完一本厚书，才能对书中的内容发表看法。Pepper Sync 会跟踪哪些页面已经读过，优先阅读决定你可以支出什么的章节，并让你在读到最后一页之前就采取行动。
 
-| 功能               | 旧版 Zingo                         | 搭载 Pepper Sync 的 Zingo 2.0              |
-| ------------------ | -------------------------------------- | -------------------------------------------- |
-| 同步速度           | 较慢，尤其是在首次设置时               | 初始同步和后续同步都快得多                   |
-| 错误处理           | 偶尔停滞且故障原因不明确               | 稳定性提升，并具备自动恢复功能               |
-| 用户体验           | 对新用户而言同步感觉“不透明”           | 更透明，状态和更新更清晰                     |
-| 设备性能           | CPU/内存使用率高                       | 针对流畅的资源使用进行了优化                 |
+## 设置
 
-简而言之：同步现在更快、更可靠，也更易于理解。
+- **性能级别。** 低、Medium、高或最高。它会设置每次加载的输出数量，以及 nullifier 映射可扩展到的大小。在低和Medium级别下，该映射只保存链尖端。
+- **透明 [transparent] 地址发现。** 间隔限制和地址范围（外部、内部以及退款或临时地址）会控制引擎查找透明地址的范围。
 
-## 视觉化 / 类比
+## 隐私 [privacy]
 
-可以把旧式钱包同步想象成：在您获准对此发表任何看法之前，必须从第一页开始大声读完一本很长的书。若中途停下，您就得从第一页重新开始。Pepper Sync 读的是同一本书，但它会保留书签，先阅读与您相关的章节，并允许您在读完最后一页之前谈论这个故事。
+试解密在你的设备上进行，因此你的密钥由你自己保管。同步仍会连接轻钱包服务器；虽然服务器无法读取屏蔽金额或备忘录 [memo]，但可以看到你的 IP 地址和活动时间。[Lightwallet Nodes](/zcash-tech/lightwallet-nodes)会说明这一点，以及如何减少相关信息泄露。
 
-书签是关键。每个旧版本都将中断的同步视为白费的工作；Pepper Sync 则将其视为暂停。
+## 常见问题
 
-### 可视化指南
+<FaqItem q="Can I spend before the sync finishes?">
 
-- 详细流程 - 展示完整流程。![Detailed Flow](/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp)
+可以，已经扫描过的 note 可以支出。仍在等待扫描的范围内的资金暂时无法使用。
 
-- 简化流程 - 面向日常用户的快速概览。![Simplified Flow](/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp)
+</FaqItem>
 
-## 深入了解
+<FaqItem q="What happens if I close the app or lose my connection?">
 
-### Pepper Sync 的工作方式（简要视图）
+同步不会从头开始。引擎可以暂停和恢复，钱包会记录已经扫描过的区块范围。
 
-Pepper Sync 不会以庞大、笨重的区块重新扫描 blockchain，而是以小而易于管理的步骤运行，并始终在过程中保存您的位置。
+</FaqItem>
 
-1. 连接 - 钱包与网络建立连接。
-2. 获取区块 - 数据会逐步下载。
-3. 验证 - 交易会得到验证。
-4. 处理屏蔽 note [note] - 始终保护隐私。
-5. 更新余额 - 钱包会安全地刷新。
-6. 保存进度 - 无缝停止和恢复。
-7. 完成 - 钱包已准备好进行交易。
+<FaqItem q="How long does the first sync take?">
 
-## 实际影响
+这取决于你的设备、网络连接、服务器以及钱包的使用年限。crate 文档没有提供吞吐量数据，本页面也没有基准测试，因此没有具体数字可供参考。
 
-### 谁能从 Pepper Sync 中受益？
+</FaqItem>
 
-- 新用户 - 可以快速设置钱包，不会因延迟而气馁。
-- 日常用户 - 可靠的同步让屏蔽支付 [payment] 可用于日常使用。
-- 开发者 [developer] 与测试人员 - 更短的同步时间意味着更快的测试周期。
-- 移动设备与轻量设备 - Zingo 现在即使在资源受限的硬件上也能高效运行。
+<FaqItem q="Is Pepper Sync a wallet?">
 
-### 为什么这对 Zcash 很重要
+不是。它是 Zingo 内部的引擎。你安装的是 Zingo，Pepper Sync 则在其底层运行。
 
-Zcash 围绕屏蔽交易构建，这是加密货币中最强大的隐私工具之一。但只有易于获取时，隐私才有用。
+</FaqItem>
 
-Pepper Sync 的帮助方式包括：
+<FaqItem q="Does faster scanning change what the server can see?">
 
-- 降低入门门槛 - 新用户可以快速开始。
-- 支持日常可用性 - 屏蔽地址 [address] 更容易获得信任。
-- 推动生态系统发展 - 更好的钱包体验会带来更多采用、应用和服务。
+不会。Pepper Sync 改变的是区块扫描顺序，而不是服务器能够获知的连接信息。
 
-通过改善钱包体验，Pepper Sync 强化了整个 Zcash 生态系统。
+</FaqItem>
 
-### 开始使用：通过 Zingo 2.0 完成引导
+## 开始使用
 
-1. 下载钱包 - 从 [zingolabs.org](https://zingolabs.org/) 或 GitHub 发布页面获取适用于 [移动端](https://github.com/zingolabs/zingo-mobile/releases) 和 [桌面端](https://github.com/zingolabs/zingo-pc/releases) 的正确版本。
-2. 设置您的钱包 - 创建新钱包，或从现有助记词恢复。[Zingo 2.0 with Zingo Labs](https://www.youtube.com/watch?v=FREwMzf_LlM)
-3. 让 Pepper Sync 运行 - 在钱包更新时查看进度指示器。[Pepper Sync Run](https://x.com/ZingoLabs/status/1961871338441724191)
-4. 开始使用 Zcash - 同步完成后立即发送和接收屏蔽 ZEC。
-5. 无需担心中断 - 如果应用关闭或连接中断，Pepper Sync 会自动恢复。
-
-## 常见错误
-
-**将 Pepper Sync 视为独立的钱包**。Pepper Sync 是 Zingo! 钱包内部的同步引擎，而不是独立应用。您安装的是 Zingo；Pepper Sync 是在其底层运行的组件。
-
-**认为更快的同步意味着更弱的隐私**。速度来自区块数据的获取、排序和缓存方式，而非暴露更多信息。屏蔽交易始终保持私密。
-
-**认为必须完全同步后才能消费**。在同步完成前进行消费是 Pepper Sync 的核心功能之一，因此您无需等待钱包到达链的尖端。
-
-## FAQ - 常见问题
-
-**问：每次打开钱包时都必须重新扫描吗？**
-
-答：不必。Pepper Sync 会保存进度，因此您只需从上次的位置更新。
-
-**问：如果我的互联网连接断开，会发生什么？**
-
-答：同步会暂停，之后会继续，无需重新开始。
-
-**问：同步期间我的隐私安全吗？**
-
-答：是的。屏蔽交易会保持完全私密。
-
-**问：首次同步需要多长时间？**
-
-答：通常是几分钟而不是几小时，具体取决于您的设备和互联网连接。
-
-**问：同步完成前可以使用钱包吗？**
-
-答：可以。Pepper Sync 支持在同步完成前消费，因此您无需等待钱包到达链的尖端。
-
-## 结论
-
-借助 Zingo 2.0 Pepper Sync，同步不再是屏蔽钱包最大的痛点。它现在快速、稳定且易于使用，降低了新用户的门槛，也让日常使用更加实用。
-
-对用户而言，这意味着更少等待和更多隐私。对开发者而言，这意味着更坚实的构建基础。对 Zcash 生态系统而言，这是让屏蔽交易人人可用的又一步。
-
-搭载 Pepper Sync 的 Zingo 2.0 不仅是一次升级；它更是迈向私密、实用加密货币的一大步。
+1. 从官方 [Zingo Labs](https://github.com/zingolabs)渠道获取 Zingo。
+2. 创建钱包，或使用助记词 [seed phrase] 恢复钱包。Zingo Labs提供了一个 [Zingo 2.0 视频](https://www.youtube.com/watch?v=FREwMzf_LlM)。
+3. 让首次同步运行。你可以像在这篇 [Zingo Labs帖子](https://x.com/ZingoLabs/status/1961871338441724191)中那样，在应用里查看同步进度。
+4. note 扫描完成后，即可发送和接收屏蔽 ZEC。
 
 ## 相关页面
 
-- [Zcash 钱包同步](/zcash-tech/zcash-wallet-syncing) — 钱包同步如何在 Zcash 生态系统中运作。
-- [轻钱包节点](/zcash-tech/lightwallet-nodes) — Zingo 等轻钱包进行同步所依赖的基础设施。
-- [Zaino](/zcash-tech/zaino) — 由 Zingo 团队开发的索引器。
-- [钱包](/wallets) — Zcash 钱包及其功能的完整目录。
+- [Zcash钱包同步](/zcash-tech/zcash-wallet-syncing)：了解钱包同步在 Zcash生态系统中的运作方式
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes)：轻钱包服务器，Zingo等轻钱包会与之同步
+- [Zaino](/zcash-tech/zaino)：由 Zingo团队开发的索引器
+- [钱包](/using-zcash/wallets)：Zcash钱包目录
 
-## 进一步学习
+## 延伸阅读
 
-- [Zingo! GitHub 仓库](https://github.com/zingolabs/zingolib)
-- [Zcash 社区论坛](https://forum.zcashcommunity.com/)
-- 官方公告 - [Zingo Labs Twitter](https://twitter.com/ZingoLabs)
-
-___
-___
+- [pepper-sync crate 文档](https://docs.rs/pepper-sync)
+- [Zingo Labs代码仓库](https://github.com/zingolabs)
+- [Zingo Labs在 X 上](https://twitter.com/ZingoLabs)
+- [Zcash社区论坛](https://forum.zcashcommunity.com/)

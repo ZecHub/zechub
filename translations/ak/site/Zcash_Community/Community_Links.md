@@ -78,3 +78,5 @@ Zcash wɔ wiase nyinaa a ɛyɛ nnam wɔ X. Akontaabu atitiriw a ɛsɛ sɛ wudi a
 - [Zcash Mmoa a Wɔde Ma Hub](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
 - [Zcash Wiase Nyinaa Aban Nnanmusini](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - dwumadie no ho nsusuiɛ wɔ wiki yi so (zcashambassadors.com yɛ offline)
 - [ZEC Bounties](https://bounties.zechub.wiki/)
+
+*Terminology note: "ZcashFoundation"*

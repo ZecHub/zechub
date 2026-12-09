@@ -2,157 +2,215 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
 </a>
 
-# FROST 与屏蔽 ZEC 的门限托管 [threshold custody]
+# FROST与屏蔽ZEC的阈值托管 [threshold custody]
 
-> 有关 FROST 协议的完整密码学细节，请参阅 [FROST 技术页面](FROST.md)。
+FROST阈值托管这个概念在Zcash的讨论中经常出现，但人们并不总是能用通俗的语言解释它。本页将介绍它的含义、何时需要它、其中的权衡，以及目前有哪些工具支持它。如需了解背后的密码学原理，请参阅[FROST技术页面](/zcash-tech/frost)。
 
-FROST 门限托管在 Zcash 的讨论中不断出现——它是 ZecHub Hackathon 2026 最热门的赛道——但这个概念并不总是以通俗易懂的方式解释。本页介绍它的含义、实际需要它的场景、权衡取舍，以及目前支持它的工具。
+## 何时应该使用阈值托管？
 
----
+当**丢失一把密钥或失去一个人不应该意味着资金也随之丢失**时，阈值托管就很有用。
 
-## 简要说明
-
-- **FROST** 让一组密钥持有者能够共同控制一个屏蔽 Zcash 地址，而无需任何单个人持有完整私钥。
-- **t-of-n** 门限表示：必须有 t 人共同签名才能花费；任意 t-1 人或更少的人都无法单独转移资金。
-- 交易看起来与其他任何屏蔽交易完全相同——不会留下揭示使用过门限签名的链上痕迹。
-- 这与透明多重签名根本不同（后者在链上公开，且 Zcash 长期以来一直支持它）——FROST 在屏蔽池内运行。
-- 它适用于 DAO、交易所、托管服务、共同储蓄和团队金库——即任何无法接受密钥单点故障的场景。
-
----
-
-## 用通俗语言来说，什么是 FROST？
-
-想象一下，3 位商业伙伴各自持有一部分密钥。要从他们共享的钱包中花费资金，3 人中的任意 2 人必须同意并共同签名。生成的交易与普通个人转账完全相同——没有观察者能从 blockchain 看出有多人参与。
-
-FROST（灵活轮次优化的 Schnorr 门限签名 [Flexible Round-Optimized Schnorr Threshold Signatures]）是使屏蔽 [shielded] Zcash 成为可能的密码学协议 [cryptographic protocol]。它由 Chelsea Komlo（滑铁卢大学 / Zcash Foundation）和 Ian Goldberg 创建。
-
-核心特性：
-
-- **门限**：只需要 t-of-n 个签名者参与（例如 2-of-3、3-of-5）
-- **屏蔽**：在 Orchard 隐私 pool 内运行——金额、发送方和接收方均保持私密
-- **不可区分**：最终签名看起来与任何其他 Zcash 屏蔽交易相同
-- **非托管**：没有任何单一方持有完整密钥——协调者也不例外
-
----
-
-## 何时应使用门限托管？
-
-当**丢失一把密钥或失去一个人不应意味着丢失资金**时，门限托管就很有意义。
-
-| 场景 | 门限托管为何有帮助 |
+| 情况 | 阈值托管的帮助 |
 |-----------|----------------------------|
-| **DAO 或团队金库** | 没有任何单一管理员可以单方面抽走资金；需要共识 |
+| **DAO 或团队金库** | 任何单个管理员都无法单方面转走资金；需要达成共识 |
 | **交易所或托管方** | 将密钥风险分散到不同的安全区域或员工之间 |
-| **个人冷存储（与信任的家人共同使用）** | 你与两位家人之间采用 2-of-3——即使死亡或失去访问权限，资金也不会丢失 |
-| **托管交易** | 买方、卖方和仲裁员各自持有一份；两人同意时资金释放 |
-| **高价值拨款发放** | ZCG 风格：付款前需要多名独立签名者 |
-| **开发者密钥管理** | 防止内部威胁——没有任何单一工程师能抽走协议资金 |
+| **个人冷存储（与可信赖的家人共用）** | 你和两位家人采用 2-of-3 方案——即使有人去世或失去访问权限，资金也不会丢失 |
+| **托管交易** | 买方、卖方和仲裁人各持有一份密钥份额；两方同意后即可释放资金 |
+| **大额拨款发放** | ZCG式方案：付款前需要多个独立签名者参与 |
+| **开发者密钥管理** | 防范内部人员威胁——任何单个工程师都无法转走协议资金 |
 
-对于你独自控制的个人钱包、小额资金，或增加的协调开销超过风险降低收益的情况，你可能**不**需要门限托管。
+对于由你独自掌控的个人钱包、小额资金，或新增的协调成本超过风险降低收益的情况，你可能**不**需要阈值托管。
 
----
+## FROST是什么？通俗来说
 
-## 它与透明多重签名有何不同？
+想象 3 位商业伙伴各自持有一把密钥的一部分。要从他们共用的钱包中支出，3 人中必须有任意 2 人同意并共同签名。最终生成的交易与普通的个人转账完全相同——从 blockchain 上看不出有多人参与其中。
 
-Zcash 长期以来一直支持透明多重签名——从 t 地址花费资金需要多把密钥。但透明多重签名有显著的隐私代价：**多重签名结构、所有公钥和所有签名者都在 blockchain 上可见**。
+FROST（**灵活轮次优化Schnorr阈值签名 [Threshold Signatures]**）是一种密码学协议，可让屏蔽Zcash实现这一功能。该协议由 Chelsea Komlo（University of Waterloo / Zcash Foundation）和 Ian Goldberg 创建。
 
-FROST 通过在屏蔽池内运行解决了这一问题：
+主要特性：
 
-| | 透明多重签名 | FROST 门限（屏蔽） |
+- **阈值**：只需 t-of-n 名签名者参与（例如 2-of-3、3-of-5）
+- **屏蔽**：在Orchard隐私 pool 内运行——金额、发送者和接收者信息均保持私密
+- **不可区分**：最终签名看起来与任何其他Zcash屏蔽交易无异
+- **非托管**：任何单方都不会持有完整密钥——协调者也不例外
+
+## 与透明多重签名的区别
+
+Zcash长期以来一直支持透明多重签名——需要多个密钥才能从 t 地址支出。但透明多重签名会带来显著的隐私代价：**多重签名结构、所有公钥和所有签名者都会在 blockchain 上公开**。
+
+FROST通过在屏蔽池内运行解决了这个问题：
+
+<div className="hidden md:block">
+
+| | 透明多重签名 | FROST阈值签名（屏蔽） |
 |--|---------------------|--------------------------|
 | Pool | 透明（公开） | Orchard（屏蔽） |
-| 链上可见的签名者 | 是——所有公钥均公开 | 否——与单一签名者花费不可区分 |
-| 可见金额 | 是 | 否 |
-| 所需协调 | 链上脚本 | 链下通信轮次 |
-| 隐私 | 无 | 完整屏蔽隐私 |
+| 链上可见的签名者 | 是——所有公钥均会公开 | 否——与单一签名者支出无法区分 |
+| 金额可见 | 是 | 否 |
+| 所需协调方式 | 链上脚本 | 链下通信轮次 |
+| 隐私 | 无 | 完整的屏蔽隐私 |
 
----
+</div>
 
-## 权衡与限制
+<div className="md:hidden my-4 space-y-3">
 
-FROST 功能强大，但在使用前应了解以下实际权衡：
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### 协调开销
-签名者必须同时在线（或接近同时在线）才能完成一轮签名。如果 t 位签名者分散在多个时区或网络连接不可靠，花费资金就需要单人钱包不需要的协调。
+**Pool**
 
-### 法定人数不可用时无法签名
-如果足够多的密钥持有者不可用（生病、旅行或无响应），资金将暂时无法花费。请谨慎选择门限和份额数量——2-of-3 比 2-of-2 更具韧性。
+透明多重签名：透明（公开）
 
-### 密钥生成仪式
-设置 FROST 需要进行分布式密钥生成（DKG）仪式，所有 n 名参与者必须同时在线。这是一次性事件，但必须谨慎完成——如果参与者在 DKG 期间遭到入侵，安全性将被削弱。
+FROST阈值签名（屏蔽）：Orchard（屏蔽）
 
-### 工具仍在成熟中
-用于屏蔽 FROST 的 Zcash 相对较新。IETF 标准（draft-irtf-cfrg-frost）已较成熟，但钱包集成有限。与标准单密钥钱包相比，预计会遇到一些不够完善的地方。
+</div>
 
-### 恢复复杂性
-丢失一个分片并非世界末日（这正是门限的意义），但必须提前记录恢复计划。谁持有备份？如果两个分片同时丢失会怎样？
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
----
+**链上可见的签名者**
 
-## 谁在 Zcash 上使用 FROST 进行开发？
+透明多重签名：是——所有公钥均会公开
 
-### Zcash Foundation — frost.zfnd.org
-Zcash Foundation 已发布可用的 FROST 实现和演示网站。这是用于测试和开发的参考实现。
+FROST阈值签名（屏蔽）：否——与单一签名者支出无法区分
 
-### Ywallet FROST 演示
-Ywallet 曾有早期的 FROST 演示集成，相关内容可参阅 [Ywallet FROST 演示指南](/guides/Ywallet_FROST_Demo)。Ywallet 已不再维护，也不会针对 Ironwood 更新，因此请将该指南作为背景资料，而不是今天可运行的内容。来自同一位开发者的 Zkool 是仍在维护的后继产品，并将 FROST 多重签名列为其功能之一。
+</div>
 
-### ZecHub Hackathon 2026 — FROST 赛道项目
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-FROST 赛道是 ZecHub Hackathon 2026 竞争最激烈的赛道。值得关注的项目包括：
+**金额可见**
 
-- **ZecVault** — 在主网上结算的 2-of-3 屏蔽托管交易（FROST 门限）
-- **Steward** — 面向屏蔽 Zcash 的门限托管，具有以恢复为重点的 UX
+透明多重签名：是
 
-### Coinbase
-Coinbase 为其门限签名系统（用于 Bitcoin）构建了生产级 FROST 实现，修改后移除了预处理阶段，并将聚合器角色分配给所有参与者。他们的经验在生产规模上验证了 FROST 的安全模型。
+FROST阈值签名（屏蔽）：否
 
----
+</div>
 
-## 签名会话如何运作（简化版）
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. **设置（一次性）：** 所有 n 名参与者运行分布式密钥生成（DKG）仪式。每人获得一个私有分片；随后派生出共享公钥。没有任何一方知道完整私钥。
+**所需协调方式**
 
-2. **协调签名者：** 需要花费资金时，协调者（可以是签名者之一）会从愿意签名的 t 名参与者处收集 commitment。
+透明多重签名：链上脚本
 
-3. **第 1 轮：** 每名参与的签名者生成一个 nonce 并广播一个 commitment（公开且非敏感）。
+FROST阈值签名（屏蔽）：链下通信轮次
 
-4. **第 2 轮：** 每名参与的签名者使用其私有分片计算部分签名并进行广播。
+</div>
 
-5. **聚合：** 协调者将 t 个部分签名合并为一个最终 Schnorr 签名——在链上与单方签名不可区分。
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. **广播：** 交易照常广播至 Zcash 网络。
+**隐私**
 
-如果任何签名者发送了错误的部分签名，协议会识别该签名者并中止（其将被排除在未来会话之外）。协调在链下进行——blockchain 只能看到最终交易。
+透明多重签名：无
 
----
+FROST阈值签名（屏蔽）：完整的屏蔽隐私
 
-## 选择门限参数
+</div>
 
-| 设置 | 韧性 | 风险 |
+</div>
+
+## 签名会话如何运作
+
+1. **设置（仅需一次）：**所有 n 名参与者共同执行分布式密钥生成（DKG）仪式。每人都会获得一份私钥分片，并由此导出一个共享公钥。没有任何一方知道完整私钥。
+
+2. **协调签名者：**需要支出时，协调者（可以是签名者之一）会收集 t 名愿意签名的参与者提交的 commitment。
+
+3. **第 1 轮：**每位参与签名的签名者都会生成一个随机数，并广播一条 commitment（公开且不敏感）。
+
+4. **第 2 轮：**每位参与签名的签名者都会使用自己的私钥分片计算部分签名并将其广播。
+
+5. **聚合：**协调者将 t 份部分签名合并为一个最终的Schnorr签名——它在链上看起来与单方签名无法区分。
+
+6. **广播：**交易会像往常一样广播到Zcash网络。
+
+如果有签名者发送了无效的部分签名，协议会识别出该签名者并中止流程（此后会将其排除在会话之外）。协调过程在线下进行——区块链只能看到最终交易。
+
+## 选择阈值方案
+
+| 方案 | 抗风险能力 | 风险 |
 |-------|-----------|------|
-| 1-of-1 | 无韧性——单点故障 | 丢失密钥 = 永久丢失 |
-| 2-of-2 | 必须有两名签名者——无容错能力 | 一人不可用 = 资金冻结 |
-| 2-of-3 | 可丢失或缺席一个分片 | 安全余量低于 3-of-5 |
-| 3-of-5 | 可丢失两个分片；安全性强 | 协调开销更高 |
-| 3-of-7 | 机构级；可容忍两次故障 | 协调成本高 |
+| 1-of-1 | 不具备抗风险能力——存在单点故障 | 密钥丢失 = 永久损失 |
+| 2-of-2 | 两位签名者缺一不可——没有容错能力 | 一人无法参与 = 资金被冻结 |
+| 2-of-3 | 可以丢失一份密钥分片，或有一人无法参与 | 安全裕度低于 3-of-5 |
+| 3-of-5 | 可以丢失两份密钥分片；安全性高 | 协调成本更高 |
+| 3-of-7 | 达到机构级别；可容忍两次故障 | 协调成本高 |
 
-对大多数团队而言，一个实用起点是：**2-of-3**（韧性强，协调最少）或 **3-of-5**（机构级，安全性更高）。
+对大多数团队而言，实用的起点是：**2-of-3**（抗风险能力强，协调成本低）或 **3-of-5**（适用于机构，安全性更高）。
 
----
+## 权衡与局限
+
+- **协调成本。**签名者必须同时（或几乎同时）在线才能完成一轮签名。如果 t 名签名者分布在不同时区，或网络连接不稳定，那么支出就需要协调，而单人钱包无需协调。
+- **法定人数不足时无法签名。**如果有足够多的密钥持有人无法参与（生病、旅行或没有回应），资金就会暂时无法支出。请谨慎选择阈值和密钥份额数量——2-of-3 比 2-of-2 更能抵御意外情况。
+- **密钥生成仪式。**设置FROST需要所有 n 名参与者同时在线，共同执行分布式密钥生成（DKG）仪式。这是一次性流程，但必须谨慎进行——如果参与者在 DKG 期间遭到入侵，安全性就会受到损害。
+- **工具仍在发展中。**用于屏蔽Zcash的FROST还相对较新。FROST是一项已发布的标准（[RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html)，2024 年 6 月），但钱包集成仍然有限。与标准的单密钥钱包相比，使用时可能会遇到一些问题。
+- **恢复流程复杂。**丢失一份密钥分片并非世界末日（这正是阈值方案的意义所在），但必须提前制定并记录恢复计划。备份由谁保管？如果同时丢失两份密钥分片，该怎么办？
+
+## 谁在使用FROST
+
+<div className="hidden md:block">
+
+| 项目 | 内容 | 用途 |
+| --- | --- | --- |
+| **[ZF FROST 库](https://frost.zfnd.org)** | Rust 对 [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) 的实现，由 Zcash Foundation 维护，文档见 ZF FROST 手册。 | 用于构建和测试的参考实现 |
+| **[Zkool](https://hhanh00.github.io/zkool2)** | 基于 FROST 构建的多重签名屏蔽账户，采用分布式密钥生成，且没有中心化协调方。它是 Ywallet 的后续维护项目。参见 [Zkool 多重签名指南](/guides/zkool-multisig)。 | 使用钱包进行多重签名实践 |
+| **[Ywallet FROST 演示](/guides/ywallet-frost-demo)** | 早期的 FROST 集成。Ywallet 已不再维护，也不会针对 Ironwood 进行更新。 | 仅供背景阅读 |
+| **Coinbase（在 Zcash 之外）** | 一种生产级 FROST 实现，用于其面向 Bitcoin 的阈值签名系统；该实现移除了预处理阶段，并由所有参与者共同承担聚合器角色。 | 证明该模型能够在生产规模下运行 |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[ZF FROST库](https://frost.zfnd.org)**
+
+Rust 对 [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) 的实现由 Zcash Foundation 维护，相关文档见 ZF FROST 手册。
+
+*用于构建和测试的参考实现。*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zkool](https://hhanh00.github.io/zkool2)**
+
+基于FROST构建的多重签名屏蔽账户，采用分布式密钥生成，且没有中心化协调者。它是Ywallet的后续维护项目。请参阅[Zkool多重签名指南](/guides/zkool-multisig)。
+
+*使用钱包实践多重签名。*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Ywallet FROST演示](/guides/ywallet-frost-demo)**
+
+早期的FROST集成。Ywallet已不再维护，也不会针对Ironwood进行更新。
+
+*仅供了解背景。*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Coinbase（Zcash之外）**
+
+用于其阈值签名系统的生产级FROST实现，面向 Bitcoin，并移除了预处理阶段，且由所有参与者共同承担聚合者角色。
+
+*证明该模式能够在生产规模下运作。*
+
+</div>
+
+</div>
 
 ## 相关页面
 
-- [FROST — 技术深入解析](FROST.md) — 协议的密码学细节（DKG、签名轮次、安全证明）
-- [Ywallet FROST 演示指南](/guides/Ywallet_FROST_Demo) — 背景资料，Ywallet 已不再维护
-- [Viewing Keys](Viewing_Keys.md) — 对屏蔽地址的只读访问（可与门限托管配合使用）
-- [Zcash 屏蔽资产](Zcash_Shielded_Assets.md) — FROST 也是 ZSA 发行的关键基础设施
+- [FROST，技术详解](/zcash-tech/frost)：协议本身（DKG、签名轮次、安全性证明）。
+- [Ywallet FROST演示指南](/guides/ywallet-frost-demo)：仅供了解背景，Ywallet已不再维护。
+- [查看密钥](/zcash-tech/viewing-keys)：以只读方式访问屏蔽地址，可与阈值托管互为补充。
+- [Zcash屏蔽资产](/zcash-tech/zcash-shielded-assets)：FROST也是发行 ZSA 的关键基础设施。
 
 ## 资源
 
-- [FROST 研究论文（Komlo 与 Goldberg，2020）](https://eprint.iacr.org/2020/852.pdf)
-- [IETF FROST 标准草案（draft-irtf-cfrg-frost）](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/)
-- [Zcash Foundation FROST 实现](https://frost.zfnd.org)
-- [Chelsea Komlo — 什么是门限签名？（Zcon3）](https://youtu.be/cAfTTfblzoU?t=110)
-- [Coinbase — 门限数字签名](https://www.coinbase.com/blog/threshold-digital-signatures)
-- [ROAST — 鲁棒异步 Schnorr 门限签名（Blockstream）](https://eprint.iacr.org/2022/550.pdf)
+- [FROST研究论文（Komlo 与 Goldberg，2020）](https://eprint.iacr.org/2020/852.pdf)
+- [RFC 9591：FROST协议（IETF，2024 年 6 月）](https://www.rfc-editor.org/rfc/rfc9591.html)
+- [Zcash Foundation FROST实现](https://frost.zfnd.org)
+- [Chelsea Komlo——什么是阈值签名？（Zcon3）](https://youtu.be/cAfTTfblzoU?t=110)
+- [Coinbase——阈值数字签名](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [ROAST——鲁棒异步Schnorr阈值签名（Blockstream）](https://eprint.iacr.org/2022/550.pdf)

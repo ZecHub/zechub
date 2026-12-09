@@ -1,121 +1,69 @@
-# Zero to Zero Knowledge: Nuwo ƒe ʋuʋuɖi [Transparent] kple Ɣaɣla [Shielded] Gaɖoɖowo & Ɖekae Ƒe Gaɖoƒe ƒe Dzesiewo
+# Zero to Zero Knowledge: Nuwo ƒe ʋuʋuɖi kple ɣaɣla gaɖoɖowo kple Gaɖoƒe Ɖeka
 
-**Xexlẽme:** Zero to Zero Knowledge
+**Series:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Ne èle Zcash srɔm zi gbã la, àkpɔ be gaɖoɖo ƒomevi eve le mɔ: **Nuwo ƒe ʋuʋuɖi** kple **Ɣaɣla**.  
+Zcash li na gaɖoɖowo ƒe akpa eve: nuwo ƒe ʋuʋuɖi kple ɣaɣla, eye eya wɔ mɔ si dzi woato akɔ gaɖoƒewo ɖe ɖeka me, si nye Gaɖoƒe Ɖeka. Axawo fia nu siwo wɔa wo dome vɔ̃, ale si woɖoa Gaɖoƒe Ɖeka, kple nu si wòle be nàkpɔ le gakotoku me.
 
-Egbe míele wo srɔm eye míakpɔ ŋkeke yeye ƒe nɔnɔwo dometɔ ɖeka si le #Zcash ƒe nutome la me, **Ɖekae Ƒe Gaɖoƒe ƒe Dzesiewo**.
+## Nuwo ƒe ʋuʋuɖi kple ɣaɣla gaɖoɖowo
 
----
+| | Nuwo ƒe ʋuʋuɖi | Ɖe ɣaɣla |
+|---|---|---|
+| Gaɖoƒe ƒe dzesiwo | t-addresses (Base58Check) | Gaɖoƒe ƒe dzesiwo na ɣaɣla gaƒuƒoƒo (Sapling, Orchard, kple gaƒuƒoƒo yeyewo siwo va emegbe) |
+| Nu siwo le dze me | Dɔla, xɔla kple gaƒoɖi, abe ale si le Bitcoin ene | Naneke si wu ɖaseɖigbalɛ be gaɖoɖo la le nyateƒe me o |
+| Ale si ɣaɣla wɔa dɔe | Mawu o | Zero-knowledge ɖaseɖigbalɛwo |
 
-## Nuwo ƒe ʋuʋuɖi kple Ɣaɣla Gaɖoɖowo
+"Ɖe ɣaɣla gaɖoɖo" gɔme nye gaɖoɖo si ƒe gaɖoƒe ƒe dzesiwo le ɣaɣla gaƒuƒoƒo me. Gaƒuƒoƒoawo dome tsitsɔ gaʋuʋu ate ŋu ana be ame si le kpɔm le go bubu la nakpɔ gaɖoɖi la, esia tae woxlẽa gaɖoɖi siwo le gaƒuƒoƒo la me (kpɔ [Gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe](/zcash-tech/the-turnstile)).
 
-- **Nuwo ƒe ʋuʋuɖi Gaɖoɖowo** zã **t-gaɖoƒe ƒe dzesiewo** (Base58 meŋlɔŋlɔ). Ame sia ame ate ŋu akpɔ nuwo katã kple dɔmeɖeɖe, abe Bitcoin ene.  
-- **Ɣaɣla Gaɖoɖowo** zã gaɖoƒe ƒe dzesiewo si woŋlɔ na **Sapling** alo **Orchard** gaƒuƒoƒowo. Esia ɣla dzɔla, xɔla, kple gaƒeƒe to zero-knowledge ɖaseɖigbalɛwo me.
+## Gaɖoƒe ƒe dzesiwo ƒomeviwo
 
-**Ɣaɣla Gaɖoɖo** fia gaɖoɖo siawo katã si zã gaɖoƒe ƒe dzesiewo si woŋlɔ na Sapling/Orchard gaƒuƒoƒowo.
+| Ƒomevi | Ale si wotu | Nya siwo wòle be nànya |
+|---|---|---|
+| Nuwo ƒe ʋuʋuɖi | Base58Check | Le dze me, abe Bitcoin ene |
+| Sapling | Bech32 | Ɖe ɣaɣla |
+| Gaɖoƒe Ɖeka (UA) | Bech32m | Ɖoa gaɖoƒe ƒe dzesi bubuwo geɖe ɖe gaɖoƒe ɖeka me |
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Gaɖoƒe ƒe dzesi ƒomevi ɖesiaɖe lolo wu si do ŋgɔ nɛ, ale QR codewo hã loloa.
 
-**Ɖekae Ƒe Gaɖoƒe ƒe Dzesiewo (UAs)** wowɔ wo be woa**ɖe kpleɖe** ɣaɣla alo nuwo ƒe ʋuʋuɖi gaɖoɖowo ɖe gaɖoƒe ƒe dzesi ɖeka me.
+## Ale si Gaɖoƒe Ɖeka wɔa dɔ
 
----
+UA nye gaɖoƒe ƒe dzesi ɖeka si si gaɖoƒe ɖeka li na gaƒuƒoƒo ɖesiaɖe si dzikpɔla la de asi me. Dɔla la ƒe gakotoku tia gaɖoƒe ƒe dzesi si nyo wu si wòate ŋu azã, ale dɔla la mehiã be wòatia gaƒuƒoƒo o.
 
-## Gaɖoƒe Ƒe Dzesi Ƒomeviwo le Zcash
+Le eme la (ZIP 316):
 
-Gaɖoƒe ƒe dzesi ƒomevi etɔe le zazãm:
+- Wotu gaɖoƒe ƒe dzesi ɖesiaɖe abe **typecode**, **length** kple **address data** ene.
+- Typecodeawo nye: `0x00` nuwo ƒe ʋuʋuɖi (P2PKH), `0x01` nuwo ƒe ʋuʋuɖi (P2SH), `0x02` Sapling, `0x03` Orchard.
+- Wokafua gaɖoƒe ƒe dzesiwo ɖo ɖekae, eye emegbe wotu wo kple Bech32m.
+- Ele be UA nalɔ̃ gaɖoƒe ƒe dzesi si ɣaɣla la dometɔ ɖeka, ale ɣaɣla sɔŋ li ɖe mɔ dzi. Sprout gaɖoƒe ƒe dzesiwo mate ŋu anɔ UA me o.
 
-1. **(T) Nuwo ƒe ʋuʋuɖi** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Ɖekae Ƒe Gaɖoƒe ƒe Dzesi** – Bech32m  
+Specification blibo: [ZIP 316: Gaɖoƒe Ɖeka](https://zips.z.cash/zip-0316). Kpɔ hã [Gaɖoƒe Ɖeka](/zcash-tech/unified-addresses).
 
-Agbalẽdzesiwo ƒe xexlẽme (eye eya ta QR code ƒe lolome) gɔme ɖe edzi kple ƒomevi siawo dometɔ ɖe sia ɖe.
+## Nu ka tae Gaɖoƒe Ɖeka hiã
 
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Wɔe bɔbɔ na gatrɔƒewo kple asitsala.** Gaɖoƒe ƒe dzesi ɖeka ate ŋu axɔ ɣaɣla gaɖoɖo siwo le dedie me, eye mele be woawɔ mɔ siwo sɔ na gaƒuƒoƒo ɖesiaɖe o.
+- **Le ŋgɔgɔme hã.** Gaƒuƒoƒo yeye ate ŋu atsɔ gaɖoƒe ƒe dzesi yeye akpe ɖe eŋu, eye esia meɖe gakotoku siwo li xoxo alo gaɖoƒe ƒe dzesi siwo ameawo zazãna xoxo la ƒe ŋusẽ ɖe eme o.
+- **Ɖe ɣaɣla tso gɔmedzedze.** Esi UA ɖesiaɖe si ɣaɣla la ƒe gaɖoƒe ƒe dzesi le eme ta, esazãna tsɔa gaʋuʋu ɖo ɣaɣla gaƒuƒoƒoawo gbɔ.
 
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard kple Dɔwɔwɔwo
 
----
+Orchard gaƒuƒoƒo la va kple **Dɔwɔwɔwo**. Dɔwɔwɔ la tsɔa nu si Sapling wɔna abe Spend kple Output siwo le eve ene la ƒoa ɖe value commitment ɖeka me. Esia wɔa vi eve:
 
-## Ale Si Ɖekae Ƒe Gaɖoƒe Ƒe Dzesiewo Wɔ Dɔe
+- Gaɖoɖo ɖeka me ƒe Dɔwɔwɔwo katã zãa **anchor ɖeka**, si doa metadata ƒe vuvu ɖi.
+- Eƒe ɖoɖo si woƒo ɖekae la na be woate ŋu aɖo Halo 2 ɖaseɖigbalɛ ƒe ɖoɖo nyuie.
 
-Woŋlɔ gaɖoƒe ƒe dzesiewo kple kɔkɔewo abe byte ƒe woƒe mɔnu ( **Raw Encoding** ) ene.  
-**Receiver Encoding** me la, nyatakaka si hiã katã le be woatrɔ asset ɖeka to protocol aɖe me.
+Daira-Emma Hopwood ƒoa nu tso Anchor ƒe nɔƒewo ŋu le [Explaining the Security of Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-Ɖekae Ƒe Gaɖoƒe ƒe Dzesi ƒe raw encoding nye receiverwo ƒe encodingwo (typecode, didime, addr) ƒe ƒoƒo:
+Tso NU6.3 mɔ̃ ƒe sewo trɔtrɔ megbe la, Orchard gaƒuƒoƒo la meɖoa ga yeyewo o, eye gakotokuwo ate ŋu atsɔ ga aɖo Ironwood gaƒuƒoƒo la me. Gaƒuƒoƒo ɖesiaɖe ƒe nɔnɔme la, kpɔ [Ɖe ɣaɣla gaƒuƒoƒowo](/using-zcash/shielded-pools).
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Nuwo ƒe ʋuʋuɖi: `0x01`  
+## Gaʋuʋu ƒe balans kple ɣaɣla
 
-**Nu si le vevie**: Ɣaɣla fexexe gaɖoƒe ƒe dzesi atɔ ɖeka koŋ hĩ le UA ɖe sia ɖe me. (Sprout gaɖoƒe ƒe dzesiewo menye nu si wowɔa dɔe le Canopy ƒe upgrade megbe o.)
+Le teƒe aɖewo, abe gaƒuƒoƒowo dome gaɖoɖo ene la, gaɖoɖi la ate ŋu adze ame si le kpɔm le go bubu la ŋkume. Gaƒuƒoƒo ɖesiaɖe si value balance li, si wotu tso homomorphic commitments me, eye wòɖea ɖase be gaʋuʋu si le gaƒuƒoƒo la me sɔ, eye wòtsia nuwɔ̃tsɔtsɔ ŋu. Kpɔ [ZIP 209: Tsia ɖoɖonu ƒe Gaʋuʋu Gaƒuƒoƒo Balans siwo le Eƒe Kpɔɖeŋu ƒe Mɔnu Dzi](https://zips.z.cash/zip-0209).
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## Gakotoku tiaɖoɖo
 
-Ɖeɖeɖe bliboa: **[ZIP-316: Ɖekae Ƒe Gaɖoƒe Ƒe Dzesiewo](https://zips.z.cash/zip-0316)**
+Tia gakotoku si wòle dedie me, si tsɔa nu si gaɖoɖo aɖe afia, si ame bubuwo akpɔ le wò ɖoɖo send le ŋgɔ. Gakotokuwo ƒe nyatakakawo le [Gakotokuwo](/wallets) axa la fia gakotoku siwo le dedie me, kple siwo dea gaƒuƒoƒo yeyewo ŋu. Gakotoku siwo mewɔa dɔ o la mate ŋu adze mɔ̃ ƒe sewo trɔtrɔ yome o, eye ele be woagazã wo na ga yeye o.
 
----
+## Nuxlɔ̃ame bubuwo
 
-## Ɖekae Ƒe Gaɖoƒe Ƒe Dzesiewo Ƒe Viɖeawo
-
-- **Ewɔe bɔbɔe na gatrɔƒewo** - Fifia woate ŋu ado ɣaɣla gaɖoƒe ƒe dzesiwo me kple woadoe go le mɔ dedie wu.  
-- **Eŋu akpɔ etsɔme** - Woate ŋu atsɔ ɣaɣla gaƒuƒoƒo yeyewo akpe ɖe eŋu ne gakotokuwo manɔ gbãm o.  
-- **Ɣaɣla le gɔmedzedze** - UA ɖe sia ɖe me la, ɣaɣla gaɖoƒe ƒe dzesi atɔ ɖeka koŋ le, eyata ɣaɣla nɔa mɔ sia mɔ.
-
-Esia nye tɔtrɔ gã aɖe si le kpeɖe ŋu xoxo be ZEC geɖe naava ɣaɣla gaƒuƒoƒo me.
-
----
-
-## Orchard Gaɖoɖowo & Wɔwɔwo
-
-Orchard tsɔ susu yeye aɖe vɛ si woyɔna be **Wɔwɔwo**:
-
-- Wowɔe be metadata ƒe lele le ŋgɔ ŋu nade ɖe egbɔ to **anchor ɖeka** zazã na Wɔwɔwo katã le gaɖoɖo ɖeka me.  
-- Woƒoa (V4) Spend + Output ƒe fieldwo katã ɖe value commitment ɖeka me.  
-- Esia na Halo2 ɖaseɖigbalɛ ƒe system la ŋuɖoɖo ƒe tɔtrɔwo nava anyi.
-
-Daira ɖe Anchor ƒe nɔƒewo ƒe gɔme me (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-## Asixɔxɔ ƒe Balance & Ɣaɣla
-
-Le nyateƒe aɖewo me (abe gaƒuƒoƒo vovovowo dome gaɖoɖowo ene), ame si mele gota la ate ŋu akpɔ gaƒeƒewo. Ke hã, `valueBalanceSapling` kple `valueBalanceOrchard` zã **homomorphic adzɔgbeɖeɖewo** be woaɖe ZEC ƒe katã le ɣaɣla gaƒuƒoƒowo me afi, eye woaxe mɔ na asixɔxɔ ƒe alakpanu.
-
-Xlẽ nu geɖe: [ZIP 209: Mègana Chain Value Pool Balances Siwo Doa Dzidzɔ Tso Range Me O](https://zips.z.cash/zip-0209)
-
----
-
-## Nusi gaɖoɖo [transaction] ɖea fia ƒe ŋgɔkpɔkpɔ
-
-Le ɣeyiɣi si woŋlɔ thread sia me la, ECC ƒe team si nɔ anyi ɣemaɣi (azɔe nye ZODL, Zcash Open Development Lab, si ƒe Zashi gakotoku [wallet] azɔ nye Zodl) ɖo eɖokui be yewoaɖe `zcashd` RPC mɔnu yeye aɖewo, si ana be zãlawo nakpɔ gaɖoɖo [transaction] si wodo ɖaɖa daɖi, eye woaxɔe alo woagbe edzi le eƒe ɣaɣla [privacy] ƒe nɔnɔwo nu. Le wɔnɛ la me, `zcashd` xɔ `privacyPolicy` argument le [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html) dzi, si gba fexexe ɖe sia ɖe si aɖe nu geɖe wu ale si policy la ɖe mɔe (si wotsɔna le gɔmedzedze me nye `FullPrivacy`). `zcashd` ŋutɔ va ɖo eƒe [agbeƒe ƒe nuwuwu](https://zcash.github.io/zcash/user/end-of-life.html) le July 18, 2026, eye megaƒo du o.
-
-Eƒe gakotoku [wallet] si woɖo ɖe ete, [Zallet](https://github.com/zcash/zallet) (le beta me), le dzidzedze ƒe asinyeawo dom ɖe asi. Eƒe [RPC ƒe nusi wogblɔ le eme](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) hã ƒo nu tso `pczt_create`, si wɔa gaɖoɖo [transaction] eye wògblɔa ɣaɣla [privacy] ƒe dzidzedze ƒe ɖoɖo si le vevie wu si wòhiã, kple `pczt_sign`, si dea asi le eŋu ne ame si yɔe la de dzesi be wòse ɖoɖo ma vɔ. Wo katã wɔnɛ be ɖoɖo si me woɖea ŋku ɖe nu gbã hafi wodea asi le eŋu la, abe alɔɖeɖe ma ƒe kaɖi la gblɔe ene.
-
----
-
-## Aɖaŋu
-
-Thread sia tsɔ gbãna ame ɖe **YWallet** ŋu, le gaɖoɖo ƒe ɖoɖo si wòkpɔ hafi nàdzi send la ta. YWallet menɔa dɔ wɔm o azɔ eye woamaɖe eƒe version yeyee na Ironwood o, eyata mate ŋu adze ɖoɖonu la yome o. Tia gakotoku si wole dɔ wɔm ɖe eŋu tso [Gakotokuwɔwo](https://zechub.wiki/wallets) ƒe axa dzi ɖe teƒe, eye nàfia tɔ si aɖe nu si gaɖoɖo la aɖe fia hafi woadzoe.
-
-Article nyui aɖe ku ɖe gaɖoɖo ƒe ɣaɣla ŋu: https://medium.com/@hanh.huynh/
-
----
-
-**Thread Gbãtɔ Tso ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Woƒo axa sia nu tso Zero to Zero Knowledge ƒe thread gbãtɔ me na ZecHub ƒe wiki.*
+- [Gaɖoƒe Ɖeka](/zcash-tech/unified-addresses)
+- [Ɖe ɣaɣla gaƒuƒoƒowo](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): series la blibo

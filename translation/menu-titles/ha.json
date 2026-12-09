@@ -124,6 +124,7 @@
   "Zcash_Tech/Detecting_Shielded_Payments.md": "Gano biyan kuɗi masu kariya ta sirri: nawa bincike yake ci",
   "Zcash_Tech/Equihash.md": "Equihash",
   "Zcash_Tech/FROST.md": "FROST",
+  "Zcash_Tech/FROST_Escrow.md": "FROST Escrow na 2-of-3",
   "Zcash_Tech/FROST_Threshold_Custody.md": "FROST da Tsarewar ZEC masu kariya ta sirri",
   "Zcash_Tech/Full_Nodes.md": "Cikakkun nodes (Full Nodes)",
   "Zcash_Tech/Halo.md": "Halo",
