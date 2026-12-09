@@ -28,7 +28,7 @@ Wannan jagorar ta shafi **ƙarin Zcash mai sigar 2.0.0**, wanda aka fitar a rana
 
 ## Sirrin kudi da ikon sarrafa kuɗi
 
-Cikakkiyar Zcash payment Mai kariya ta sirri (Zcash payment) tana ɓoye wanda ya aika, wanda aka aika wa, da adadin kuɗin da aka tura daga masu sa ido kan blockchain na jama'a. Mu'amalar kudi tana nan a kan blockchain, kuma bayanai kamar kudin sarrafa mu'amalar suna nan a bayyane ga jama'a. Biyan kuɗi da ya ƙunshi adireshin bayyane ga jama'a yana bayyana bayanai a wannan ɓangaren bayyane. Duba [Tsarin mu'amalar kudi ta Zcash](https://zodl.com/anatomy-of-zcash/).
+Cikakkiyar Zcash payment Mai kariya ta sirri tana ɓoye wanda ya aika, wanda aka aika wa, da adadin kuɗin da aka tura daga masu sa ido kan blockchain na jama'a. Mu'amalar kudi tana nan a kan blockchain, kuma bayanai kamar kudin sarrafa mu'amalar suna nan a bayyane ga jama'a. Biyan kuɗi da ya ƙunshi adireshin bayyane ga jama'a yana bayyana bayanai a wannan ɓangaren bayyane. Duba [Tsarin mu'amalar kudi ta Zcash](https://zodl.com/anatomy-of-zcash/).
 
 Kare sirri ba ya cire bayanan da abokin ciniki ya ba shago. Dan kasuwa har yanzu ya san bayanan oda da na biyan kuɗi; uwar garken wurin biyan kuɗi da duk wani sabis da ke sarrafa zirga-zirgar yanar gizo ma suna iya ganin nasu bayanai. Ku kare bayanan abokan ciniki tare da bayanan biyan kuɗi.
 
