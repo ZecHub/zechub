@@ -26412,7 +26412,7 @@
       "src_commit": "ae55e3952d7af543e758107f72f5d5555a6d12ac",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+ja-sync2",
       "edited": false
     },
     "Glossary_and_FAQs/Gallery.md": {
@@ -26460,7 +26460,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "Privacy_Tools/GrapheneOS.md": {
@@ -26508,7 +26508,7 @@
       "src_commit": "cebb5cc7a9960679db14e46f1e4235d49476d6bd",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+ja-sync2",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -26516,7 +26516,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen/gpt-5.6-terra",
+      "tool": "codex-regen/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "Privacy_Tools/Tor_and_I2P.md": {
@@ -26540,7 +26540,7 @@
       "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+ja-sync2",
       "edited": false
     },
     "Research/Dash_Zcash_Orchard_Integration.md": {
@@ -26804,7 +26804,7 @@
       "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna +preserve",
+      "tool": "codex/gpt-6-luna +preserve+ja-sync2",
       "edited": false
     },
     "Start_Here/Zcash_Resources.md": {
@@ -26836,7 +26836,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen/gpt-5.6-terra",
+      "tool": "codex-regen/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
@@ -27276,7 +27276,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "Zcash_Organizations/Shielded_Labs.md": {
@@ -27300,7 +27300,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "Zcash_Organizations/ZKAV.md": {
@@ -27340,7 +27340,7 @@
       "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "Zcash_Organizations/Zingo_Labs.md": {
@@ -27372,7 +27372,7 @@
       "src_commit": "96997b74365c698cf8321e819ae4fb113fa7a256",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+ja-sync2",
       "edited": false
     },
     "Zcash_Tech/Detecting_Shielded_Payments.md": {
@@ -27548,7 +27548,7 @@
       "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+ja-sync2",
       "edited": false
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
@@ -27596,7 +27596,7 @@
       "src_commit": "7916ff1973ea198461e97fdb69688356d5134093",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna",
+      "tool": "openai/gpt-6-luna+ja-sync2",
       "edited": false
     },
     "Zcash_Tech/Sprout.md": {
@@ -27805,7 +27805,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen/gpt-5.6-terra",
+      "tool": "codex-regen/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "Zcash_Use_Cases/Run_A_ZEC_Fundraising_Campaign.md": {
@@ -27821,7 +27821,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex-regen/gpt-5.6-terra",
+      "tool": "codex-regen/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "Zcash_Use_Cases/Sign_in_With_Zcash.md": {
@@ -28181,7 +28181,7 @@
       "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ja-sync2",
       "edited": false
     },
     "guides/ShapeShift_Zcash.md": {
