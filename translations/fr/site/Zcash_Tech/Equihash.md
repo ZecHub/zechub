@@ -142,7 +142,7 @@ Autres règles importantes pour les mineurs :
 
 **Puis-je miner Zcash avec une carte graphique ?** Vous pouvez exécuter un solveur sur GPU, mais vous êtes en concurrence avec des ASIC sur le même réseau. Lisez d’abord le [Zcashguide de minage](/using-zcash/zcash-mining-guide) et vérifiez la rentabilité.
 
-**Equihash a-t-il une incidence sur ma confidentialité ?** Non. La preuve de travail sécurise la production des blocs. Ce qu’une transaction révèle dépend des pools protégés et des types d’adresses qu’elle utilise ; consultez [Qui peut voir votre paiement Zcash ?](/start-here/who-can-see-your-zcash-payment).
+**Equihash a-t-il une incidence sur ma confidentialité ?** Non. La preuve de travail sécurise la production des blocs. Ce qu’une transaction révèle dépend des pools protégés et des types d’adresses qu’elle utilise ; consultez [Qui peut voir votre paiement Zcash ?](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Testez vos connaissances
 
