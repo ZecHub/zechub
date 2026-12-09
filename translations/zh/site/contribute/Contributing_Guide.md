@@ -4,17 +4,14 @@
 
 # 为 ZecHub 做贡献
 
-ZecHub 帮助人们了解 Zcash。如果您正在阅读此页面，我们非常高兴您正考虑做出贡献！您所做的任何贡献都会反映在 [zechub.wiki](https://www.zechub.wiki/) 和其他 ZecHub 社交媒体上。
 
-### 新贡献者
+## 简要说明
 
-要了解 ZecHub 的概况，请阅读 [README](https://github.com/ZecHub/zechub/blob/main/README.md)。
-
-
-### 开始
-
-ZecHub 使用 GitHub 管理社区贡献。如果您刚接触 GitHub，不用担心！我们将说明您如何作为社区贡献者参与 ZecHub。对于获接受的贡献，我们会以屏蔽 [shielded] ZEC 支付小费。奖励金额并非固定为 ZEC —— 请参阅 [奖励如何设定](#how-rewards-are-set)。在本指南中，您将了解从创建 issue、创建拉取请求（PR）、审核到合并 PR 的贡献工作流程。
-
+- ZecHub 帮助人们了解 Zcash。贡献内容会发布在 [zechub.wiki](https://zechub.wiki/) 和 ZecHub 的社交渠道上。
+- 你可以撰写或修订 wiki 页面、翻译页面、撰写新闻简报、制作视频、设计图形或构建工具。
+- 获得采纳的作品会以屏蔽 ZEC 的形式支付小费。金额遵循 [赏金金额政策](https://bounties.zechub.wiki/docs/bounty-amounts)，并非固定的 ZEC 价格。
+- 工作在 GitHub 上进行：提交 issue 或 pull request (PR)，然后由维护者审核。
+- 开始前请遵循 [风格指南](/contribute/style-guide)，并加入 [社区链接](/zcash-community/community-links) 中的社群。
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -27,66 +24,49 @@ ZecHub 使用 GitHub 管理社区贡献。如果您刚接触 GitHub，不用担�
   />
 </div>
 
+## 如何贡献
 
-### 加入讨论
+1. **加入讨论。** 加入 [Discord](https://discord.gg/zcash)，在 [社区链接](/zcash-community/community-links) 中查找论坛和其他渠道，并说明你想做什么。
+2. **阅读概览。** [README](https://github.com/ZecHub/zechub/blob/main/README.md) 介绍了项目的组织方式。
+3. **选择任务。** 在 [ZEC Bounties](https://bounties.zechub.wiki/)、[ZecHub issues](https://github.com/ZecHub/zechub/issues) 或 [ZecHub-Wiki issues](https://github.com/ZecHub/zechub-wiki/issues) 中浏览待处理的工作，也可以提出自己的想法。
+4. **完成修改并提交 PR。** 遵循 [风格指南](/contribute/style-guide)。参考同一部分中现有页面的结构。
+5. **回应审核意见。** PR 准备就绪后，维护者会将其合并，或者在 PR 中提出修改建议。如果需要审核人员，请在 [Discord](https://discord.gg/zcash) 的 #zechub 频道中询问。
 
-首先，请通过我们的 [社区链接](https://zechub.wiki/zcash-community/community-links) 加入讨论。
+如果你是 GitHub 新手，上方的视频会带你了解从提交 issue 到合并 PR 的完整工作流程。
 
-### 风格指南
+## 你可以贡献什么
 
-对 ZecHub 的任何贡献都应遵循 [ZecHub 风格指南](https://zechub.wiki/contribute/style-guide)。这包括 wiki、文档和社交媒体内容。
+| 贡献类型 | 内容 | 如何开始 |
+| --- | --- | --- |
+| 开发工作 | 经批准的工作，旨在帮助构建 Zcash 生态系统，例如 wiki、钱包或应用 | 在 [ZEC Bounties](https://bounties.zechub.wiki/) 中选择任务，或提出一个任务 |
+| Wiki：新页面 | 关于 Zcash、ZEC 用例、新用户指南、社区与生态系统以及隐私工具的教育材料 | 查看 wiki 中的内容缺口，然后向代码库提交 PR |
+| Wiki：翻译 | 将现有页面翻译成你的语言 | 查看 [翻译同步说明](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) |
+| Wiki：编辑或修正 | 修正过时的陈述、拼写错误或失效链接 | 使用页面底部的编辑链接并提交 PR |
+| 新闻简报：新一期 | 撰写每周生态系统新闻简报 | 在 [Discord](https://discord.gg/zcash) 的 #zecweekly 频道中联系编辑，然后遵循 [新闻简报说明](/contribute/zecweekly-newsletter) |
+| 新闻简报：翻译 | 将新闻简报翻译成你的语言 | 告知团队你使用的语言，以及你计划发布内容的渠道 |
+| 视频教程 | 关于 Zcash 应用的教程 | 向 zechub/tutorials 提交 PR，或将视频发送到 [Discord](https://discord.gg/zcash) 的 #video-content 频道 |
+| 播客或节目 | 新闻节目、播客或演讲 | 在 [Discord](https://discord.gg/zcash) 的 #video-content 频道中描述你的想法。较大的奖励需要提交 DAO 提案 |
+| 创意帖子 | 短视频、GIF、表情包、缩略图 | 遵循风格指南，并在 [Discord](https://discord.gg/zcash) 的 #design 频道中询问 |
 
-### 您可以贡献的方式
+还有其他想法？在 [Discord](https://discord.gg/zcash) 的 #general 频道中告诉团队，DAO 可以决定是否提供支持。
 
-ZecHub 是一个由社区驱动的项目，旨在为 Zcash 用户和开发者 [developers] 提供支持与资源。参与 ZecHub 的方式有很多，包括为我们的每周新闻简报 [newsletter] 撰稿、为我们的知识库做贡献，或协助开发项目。
+## Wiki 页面
 
-以下是 ZecHub 目前接受的贡献类型：
+Wiki 涵盖：
 
-### 奖励如何设定
+- Zcash 及其相关技术
+- ZEC 用例
+- 新用户指南
+- Zcash 社区与生态系统
+- 隐私生态系统和工具
 
-小费以屏蔽 ZEC 支付。过去出现在下方标题中的 ZEC 数字，是基于较早 ZEC/USD 汇率的历史快照。请勿将其视为当前汇率。
+撰写或修改页面时，请遵循 [风格指南](/contribute/style-guide)：以简要说明开篇，为陈述提供来源，并避免使用 "最新" 或 "最后更新" 等容易过时的措辞。
 
-金额的确定方式：
+Wiki 页面的翻译会通过源哈希清单与英文源文进行跟踪。[翻译同步说明](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) 涵盖过时检测、同步流程和受保护术语验证。ZecHub 全球翻译速率限制为每周 10 个页面。
 
-1. 在 [赏金金额政策](https://bounties.zechub.wiki/docs/bounty-amounts) 中将工作与 USD 区间匹配。
-2. 在该区间内选择一个目标金额 —— 并非自动取最高值。
-3. 按公开的 ZEC/USD 现货价格换算，并在赏金中填写 ZEC：
+## 视频教程
 
-```
-zec_to_enter = usd_target / zec_usd_spot
-```
-
-四舍五入至 4 位小数。政策文件是唯一的事实来源。如果此页面与该文件不一致，以政策为准。
-
-已支付的工作列于 [ZEC Bounties](https://bounties.zechub.wiki/)。
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="ZecBounties 说明 | 通过贡献赚取 ZEC"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-以下 3 种状态并不相同：
-
-1. **已合并** —— PR 已被接受并纳入仓库。
-2. **奖励已批准** —— 赞助方或 DAO 同意应支付奖励，并确定其金额。
-3. **已支付** —— ZEC 已到达您的屏蔽统一地址。
-
-仅凭贡献被合并并不代表奖励已获批准。获批准的奖励并不代表支付已完成。
-
-#### 开发工作
-
-任何有助于构建 Zcash 生态系统的已批准开发工作。这可以包括我们的 wiki、新的钱包 [wallet]，或您能想到的任何应用程序。
-
-#### Zcash 教程（视频）
-
-以下是一个示例教程：
-
+欢迎制作关于 Zcash 应用的教程。如果视频符合标准，ZecHub 会发布视频并向你支付小费。以下是一个示例：
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -99,70 +79,51 @@ zec_to_enter = usd_target / zec_usd_spot
   />
 </div>
 
-创建并分享关于 Zcash 应用的教程，即可获得奖励。请向 zechub/tutorials 提交 PR，或将视频发送到 Discord 的 #video-content 频道。如果视频符合我们的标准，我们将发布它并向您支付小费。
+## 奖励
 
-#### ZecHub Wiki - 发布新的 wiki 页面
+小费以屏蔽 ZEC 的形式支付。奖励并非固定的 ZEC 金额。
 
-我们的 wiki 网站以易于理解和消化的格式提供 Zcash 教育材料。Zcash 是一项拥有活跃社区的高度先进技术，因此我们仍有更多文档需要构建。我们的目标是构建以下方面的文档：
+1. **根据工作内容匹配** [赏金金额政策](https://bounties.zechub.wiki/docs/bounty-amounts) 中的美元区间。
+2. **在该区间内选择**目标金额。它不会自动取最高值。
+3. **换算**为公开的 ZEC/美元现货价格，并在赏金中填写 ZEC 金额。
 
 ```
-- Zcash and its related technologies
-- ZEC (Zcash currency) Use cases
-- New User Guides
-- Zcash Community and Ecosystem
-- Privacy Ecosystem & Tools
+zec_to_enter = usd_target / zec_usd_spot
 ```
 
-这些领域相当广泛，因此有很多内容可以着手。如果您想寻找一些灵感，请查看我们当前的 [wiki-docs 网站](https://zechub.wiki/)，看看还缺少什么。一旦您确定想写什么，就开始进行修改，并学习如何向 ZecHub 仓库提交 PR。我们的所有文档都在此仓库中创建和维护。撰写 wiki 页面时，请遵循 [ZecHub 风格指南](https://zechub.wiki/contribute/style-guide)，并以同一部分的现有页面作为结构参考。提交 PR 后，请在 discord 的 #zechub 部分向 @dismad、@squirrel 或 @vito 发送消息；他们将审核您的 PR，如果已准备好添加至网站便会合并。如果合并，他们会将文档添加到 ZecHub 网站。如果文档尚未准备好，他们会在 PR 中向您建议修改。
+四舍五入到小数点后 4 位。政策文件是权威依据。如果本页面与该文件有出入，以政策文件为准。已支付的工作列在 [ZEC Bounties](https://bounties.zechub.wiki/) 上。
 
-#### ZecHub Wiki - 已翻译的 wiki 页面
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
+    title="ZecBounties 详解 | 通过贡献赚取 ZEC"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
 
-ZecHub 的目标是提供一个开源教育中心，Zcash 社区中的任何人都可以为其做出贡献。该中心最大的成功之一，是看到社区成员将 ZecHub 材料翻译成自己的本地语言。
+以下 3 种状态并不相同：
 
-Note：ZecHub 全局页面翻译速率限制为每周 10 页。
+1. **已合并。** PR 已被接受并合并到代码库中。
+2. **奖励已批准。** 赞助方或 DAO 同意应支付奖励，并确定奖励金额。
+3. **已支付。** ZEC 已到达你的屏蔽统一地址。
 
-`translations/<locale>/site/` 下的精选语言页面会通过源哈希清单与其英文源文件进行追踪。有关过期检测、同步工作流程和受保护术语验证，请参阅 [translation/README-sync.md](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md)。
+贡献被合并本身并不代表奖励已获批准，而已批准的奖励也不代表支付已完成。
 
-#### ZecHub Wiki - 编辑现有文档
+要领取款项，请填写贡献者声明表，提供你的姓名和屏蔽地址。有关表格，请参阅 [帮助构建 ZecHub](/contribute/help-build-zechub)。
 
-有时我们文档[docs]中的信息并不完全准确。这没关系。这正是我们将它们开源的原因！如果您发现 wiki 文档[wiki-doc]中有需要修改的内容，请前往文档页脚（其中链接到其 GitHub 页面），并通过 PR 提议修改。
+## 常见错误
 
-#### ZecHub Wiki - 修复损坏链接
+- **未询问就开始。** 在 [Discord](https://discord.gg/zcash) 上说明你计划撰写的内容，避免两个人做同一个页面。
+- **复制会变化的细节。** 链接到官方来源，而不是粘贴版本号或金额。
+- **以为 PR 合并后就会收到款项。** 查看上文介绍的 3 种状态。
+- **跳过风格指南。** 审核者会要求你修改。
 
-如果您发现链接失效，或有重要内容拼写错误，请前往文档页脚（其中链接到其 GitHub 页面），并通过 PR 提议修改。
+## 相关页面
 
-#### 新闻简报 - 新一期
-
-我们制作生态系统的每周新闻简报。这是一种参与门槛极低且非常简单的方式！新闻简报每周五或周六发布。如果您想撰写新闻简报，请在 Discord 的 #zecweekly 部分向 @squirrel 发送消息告知他们。
-
-完成后，您可以前往 [本仓库的新闻简报部分](/newsletter/newsletterbasics.md)，并提交拉取请求以创建新一期新闻简报。请遵循此 [模板](/newsletter/newslettertemplate.md) 中使用的格式。
-
-完成后，@squirrel 或（在 Discord 中）会看到您的新版新闻简报可用，并将审核后将其合并到仓库。合并后，他们会获取内容并通过 Substack 发布。
-
-#### 新闻简报 - 翻译
-
-我们目前有西班牙语、葡萄牙语和俄语版本。翻译版本会发布在各自的社交媒体上，我们也会尽力通过 ZecHub 社交媒体扩大其影响力。
-
-如果您想将新闻简报翻译成您的本地语言，请告知我们您会通过哪个频道分享，以及您将以哪种语言发布新闻简报，以便我们协调其发布。
-
-#### Podcast - 发布在 ZecHub 社交媒体上的节目
-
-您是否有关于新闻节目、podcast、Twitter 演讲或其他视频/音频内容的想法？请在 Discord 的 #video-content 告诉我们，我们会讨论。
-
-此类内容的奖励略高，因此在批准支出前，需要向 ZecHub 的 DAO 提交提案。
-
-#### 创意社交媒体帖子
-
-我们希望为社交媒体创作新的吸引人内容。当短视频、GIF、meme 和其他创意帖子符合 [ZecHub 风格指南](https://zechub.wiki/contribute/style-guide) 时，我们都会接受。奖励金额遵循 [赏金金额政策](https://bounties.zechub.wiki/docs/bounty-amounts)。
-
-您还可以为我们的新闻简报和 podcast 设计缩略图。如果您具有设计才能，请在 Discord 的 #design 向我们发送消息。
-
-#### 有其他想法？请告诉我们！
-
-有其他建议吗？请在 Discord 的 #general 告诉我们。我们可以讨论，并看看 ZecHub 的 DAO 是否会支持它。
-
-### 完成
-
-请不要犹豫，开始为业内最受尊敬的协议之一做出贡献。这是参与 Zcash 的绝佳方式。如果您对贡献有任何疑问，请在 [Discord](#join-the-conversation) 告诉我们。
-
-谢谢！
+- [风格指南](/contribute/style-guide)：如何为 ZecHub 撰写内容
+- [帮助构建 ZecHub](/contribute/help-build-zechub)：其他帮助方式和贡献者表格
+- [ZecHub DAO](/contribute/zechub-dao)：资金决策如何制定
+- [社区链接](/zcash-community/community-links)：Discord、论坛和其他渠道

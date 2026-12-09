@@ -1,140 +1,76 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Journalist icon"/>  Zcashでプライベートなコミュニティ・トレジャリー（Treasury）を運営する
+# Zcashでプライベートなコミュニティ・トレジャリー（treasury）を運営する
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  中級 - 7分
-</span>
+<span>中級 - 7分</span>
 
-## 要約
+残高や支出履歴、チームのメンバーを公開せずに、共有資金を保有して使用できます。このガイドは、DAO、助成金プログラム、オープンソースチームなど、共同で資金を管理するグループ向けです。
 
-- 共有資金の保管にはシールドされた（shielded）アドレスを使用します
-- 残高とトランザクションの可視性を制限します
-- 運用上の役割を公開アイデンティティから分離します
-- 内部説明責任のためにメモ（memo）を使用します
+## 公開型のトレジャリーがリスクとなる理由
 
-<br/>
+公開型（transparent）ブロックチェーン（blockchain）では、誰でもトレジャリーの残高、すべての支払い（payment）、そして多くの場合、その背後にいる人々まで確認できます。これにより資金が標的にされ、内部で決めるべき判断に圧力がかかり、見ている人すべてに戦略が知られてしまいます。
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 対象者
+シールドされた（shielded）トレジャリーなら、残高、支払い、取引相手を非公開に保ちながら、共有する記録を選ぶことで、メンバーは引き続きグループの説明責任を果たせます。
 
-- DAOとコミュニティ
-- 助成金プログラム
-- オープンソースチーム
-- 暗号資産コレクティブ
-  
+## 必要なもの
 
-<br/>
+- シールドされたZcashに対応するウォレット（Wallet）。できれば、1人で資金を管理できないよう、しきい値署名またはマルチシグ署名に対応したものを用意してください。[ウォレット一覧](/wallets)をご覧ください。
+- 誰が支払いを申請、承認、送金できるかを定めた明確な内部ルール。
+- グループで管理するスプレッドシートなど、トレジャリーの記録を共有する場所。
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 問題
+## 設定方法
 
-公開ブロックチェーン上のコミュニティ資金では、以下が公開されます。
-- トレジャリーの総残高
-- 支出履歴
-- 貢献者のアイデンティティ
+### ステップ1：資金を管理する人を決める
 
-これにより、以下のリスクが生じます。
-- 資金が標的にされる
-- 透明性への圧力による内部対立
-- 戦略的プライバシーの喪失
+1人だけが唯一のキーを持つと、紛失や圧力に対する単一障害点になります。共有資金には、FROSTマルチシグに対応したウォレットなど、複数人が支払いを承認できるウォレットを選んでください。最初はトレジャラーが1人だけの場合は、そのことを記録し、共有管理に移行する計画を立ててください。
 
-<br/>
+### ステップ2：トレジャリー用のアドレスを作成する
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Zcashを使用する理由
+専用のウォレットを作成し、シールドされた受取先を含む統合アドレス（address）を生成します。リカバリーフレーズはオフラインで保管し、信頼できるメンバーのうち少なくとも2人が保管場所を把握していることを確認してください。
 
-Zcashにより、コミュニティは以下を実現できます。
-- 資金をプライベートに保有する
-- 詳細を公開せずにトランザクションを実行する
-- 公開することなく内部説明責任を維持する
-
-<br/>
-
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 必要なもの
-
-- Zcashウォレット（Wallet）（または役割を分離するための複数のウォレット）
-- 資金を管理するための明確な内部プロセス
-- 任意：追跡用の共有ドキュメント
-
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> ステップ別ガイド
-
-### ステップ1：シールドされたトレジャリーアドレスを作成する
-
-- トレジャリー用の**z-address**を生成します
-- これが主な保管アカウントになります
-
-
-### ステップ2：役割を定義する
+### ステップ3：役割を定める
 
 責任を分けます。
-- 財務担当者（資金を管理します）
-- 貢献者（支出を申請します）
-- レビュアー（内部で承認します）
 
-これらの役割を公開アイデンティティと結び付けないようにします。
+- **トレジャラー：**資金を管理し、承認された支払いを送金します
+- **貢献者：**支出を申請します
+- **レビュー担当者：**グループ内で申請を承認します
 
+これらの役割は、公開されている身元ではなく、仮名や内部名に結び付けてください。
 
+### ステップ4：資金を非公開で受け取る
 
-### ステップ3：資金をプライベートに受け取る
+シールドされたアドレスを公開し、貢献者にはシールドされたウォレットから送金するよう依頼します。公開型アドレスから送金した貢献者は、支払いの自分側の情報を明かすことになります。
 
-- シールドされたアドレスを通じて寄付を受け取ります
-- 貢献者にはシールドされたウォレットから送るよう促します
+### ステップ5：すべての資金移動を内部で記録する
 
+メモ（memo）とオフチェーンの記録を併用します。「助成金 #12 - デベロッパーへの支払い」のようなメモを使えば、各支払いを決定事項と結び付けられます。毎月、ウォレットの記録と台帳を照合してください。
 
+### ステップ6：非公開で支払う
 
-### ステップ4：トランザクションを内部で追跡する
+支払いが承認されたら、シールドされた残高から受取人のシールドされたアドレスに送金します。公開チャンネルで金額や受取人を発表しないでください。
 
-以下を使用します。
-- ウォレットのメモ
-- オフチェーンログ（例：共有ドキュメント）
+### ステップ7：トレジャリーを公開せずにメンバーへ報告する
 
-メモの例： 
- - 助成金 #12 - developerへの支払い
+収入と支出の概要を定期的に共有します。メンバーや監査担当者が数値を検証する必要がある場合は、[ビューイングキー](/zcash-tech/viewing-keys)を渡してください。ビューイングキーでは取引履歴を確認できますが、資金を使用することはできません。
 
+## よくある間違いとその回避方法
 
+- **トレジャリーに公開型アドレスを使う。**残高と履歴が公開されます。
+- **残高やアドレスをチームメンバーの名前と一緒に公開する。**トレジャリーが個人と結び付けられます。
+- **1人だけに唯一のキーを持たせる。**紛失、圧力、または紛争によって資金が凍結されるおそれがあります。
+- **内部の記録を省略する。**非公開にすることは、記録を取らないことではありません。
 
-### ステップ5：支払いをプライベートに実行する
+## 関連項目
 
-- シールドされたトランザクション（z → z）で資金を送ります
-- 受取人のアイデンティティを公開しないようにします
+- [あなたのZcash paymentを見られるのは誰ですか](/start-here/who-can-see-your-zcash-payment)
+- [身元を結び付けずに送金する](/zcash-use-cases/send-money-without-linking-identity)
+- [シールドされたZECの記録を保管する](/zcash-use-cases/keeping-records-with-shielded-zec)
 
-<br/>
+## 進捗
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 避けるべき一般的な間違い
+**8ステップ中5ステップ目**
 
-- トレジャリーに公開型アドレスを使用する  
-- ウォレット残高を公開する  
-- トランザクションを内部で追跡しない  
-- トレジャリーアドレスを特定可能な個人に結び付ける  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 結果
-
-コミュニティは以下を実現できます。
-- 資金を安全に管理する
-- 貢献者と受取人を保護する
-- 財務戦略を公開せずに運営する
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 関連
-
-- [あなたのZcash支払いを閲覧できる人](/start-here/who-can-see-your-zcash-payment)
-- [アイデンティティを結び付けずに送金する](/zcash-use-cases/send-money-without-linking-identity)
- 
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 進捗
-
-**ステップ6中の5**
-
-共有資金をプライベートに管理する方法を理解しました。
-
- <br/>
+共有資金を非公開で管理する方法を理解しました。
 
 ## 次のステップ
 
-- [ジャーナリスト向けプライバシー設定](/zcash-use-cases/journalist-privacy-setup)
+- [米国の非営利団体として非公開の寄付を受け取る](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)

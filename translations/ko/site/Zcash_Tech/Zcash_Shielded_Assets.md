@@ -19,7 +19,7 @@ Zcash 거래정보 보호 자산(Shielded Assets, ZSA)은 제안된 프로토콜
 
 Zcash 거래정보 보호 자산(ZSA)은 Zcash 프로토콜을 개선하기 위해 제안된 것으로, Zcash 체인에서 사용자 지정 자산을 생성하고 전송하며 소각할 수 있도록 합니다.
 
-이더리움 블록체인의 [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) 토큰 표준을 알고 계시다면, ZSA와 Zcash의 관계는 ERC-20 토큰과 이더리움의 관계와 같습니다.
+Ethereum 블록체인의 [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) 토큰 표준을 알고 계시다면, ZSA와 Zcash의 관계는 ERC-20 토큰과 Ethereum의 관계와 같습니다.
 
 Zcash 거래정보 보호 자산을 사용하면 Zcash 블록체인에서 사용자 지정 토큰을 생성할 수 있습니다. 이에 따라 [ZEC](/guides/using-zec-privately) 이외의 토큰도 Zcash 블록체인의 거래정보 보호 거래가 제공하는 익명성과 프라이버시를 누릴 수 있습니다.
 
@@ -45,7 +45,7 @@ ZSA는 봉투를 바꾸지 않습니다. **봉투 안에 무엇을 넣을 수 �
 
 ### 외부 관찰자가 볼 수 있는 정보
 
-| 관찰자가 볼 수 있는 정보... | 이더리움의 ERC-20 | Zcash의 ZSA |
+| 관찰자가 볼 수 있는 정보... | Ethereum의 ERC-20 | Zcash의 ZSA |
 | --- | --- | --- |
 | 보낸 사람 | 공개 | 거래정보 보호 |
 | 받은 사람 | 공개 | 거래정보 보호 |

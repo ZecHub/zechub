@@ -2,187 +2,137 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Àwọn Àpò Ìye Zcash 
+# Zcash Àwọn Púùlù Iye
 
-## TL;DR
+## Ní ṣókí
 
-- Zcash ní **àwọn adágún iye 5** lọ́wọ́lọ́wọ́: Sprout (àtijọ́), Sapling, Orchard (ìnáwó nìkan), Ironwood, àti Transparent.
-- **Ironwood** ni adágún ààbò àkọ́kọ́ lọ́wọ́lọ́wọ́, tí a ti gbé kalẹ̀ láti ìgbà tí a ti ṣe àtúnṣe NU6.3 ní ọjọ́ 28 oṣù Keje ọdún 2026.
-- **Orchard** ti di **inawo-nikan** bayi: ko si iye tuntun ti o le wọle si i, ati pe awọn owo ti o wa tẹlẹ n lọ si Ironwood.
-- **Sapling** (àdírẹ́sì z tí ó bẹ̀rẹ̀ pẹ̀lú `zs`) ṣì ń tẹ̀síwájú láti gba àtìlẹ́yìn fún gbogbo ènìyàn, ó sì ń tẹ̀síwájú láti rí iye ZEC.
-- **Àdírẹ́sì tí ó ṣe kedere** (t...) kò fúnni ní ìpamọ́ ìṣòwò kankan, wọ́n sì ń ṣiṣẹ́ gẹ́gẹ́ bí Bitcoin.
-- **Sprout** jẹ́ adágún tí a fi ààbò pamọ́ fún ìgbà pípẹ́ tí a ti yọ kúrò nínú lílo rẹ̀.
-- Ìṣíkiri Orchard sí Ironwood ti ń lọ lọ́wọ́**, wọ́n sì ń ṣe àyẹ̀wò rẹ̀ ní gbangba nípasẹ̀ turnstile.
-- Fún ìdánilójú ìpamọ́ tó lágbára jùlọ, àwọn olùlò gbọ́dọ̀ máa tẹ̀síwájú láti fẹ́ràn àwọn ìṣòwò **àbò-sí-àbò-sí (z → z)** nígbàkúgbà tó bá ṣeé ṣe.
+- Zcash ní **púùlù iye márùn-ún**: Gbangba (Transparent), Sprout, Sapling, Orchard àti Ironwood.
+- **Ironwood** ni Púùlù tí a dáàbò bò (shielded) tuntun jù. Ó bẹ̀rẹ̀ iṣẹ́ pẹ̀lú NU6.3 ní ọjọ́ 28 Oṣù Keje 2026, ní Búlọ́ọ̀kù 3,428,143, ibẹ̀ sì ni iye tuntun tí a dáàbò bò ń lọ.
+- **Orchard** jẹ́ **fún lílo owó jáde nìkan**: kò sí iye tuntun tó lè wọ ibẹ̀, a sì lè ná owó tó ti wà níbẹ̀, kí a sì kó lọ sí Ironwood.
+- **Sapling** (Àdírẹ́sì tó bẹ̀rẹ̀ pẹ̀lú `zs`) ṣì jẹ́ èyí tí a gbà, tí ọ̀pọ̀lọpọ̀ sì ń ṣe àtìlẹ́yìn fún.
+- **Sprout** ni Púùlù tí a dáàbò bò àkọ́kọ́ láti ọdún 2016. Àwọn Àpò Owó tuntun dojú kọ Sapling àti Ironwood.
+- Àwọn Àdírẹ́sì Gbangba (Transparent) (`t...`) ń ṣiṣẹ́ bí ti Bitcoin: gbogbo nǹkan wà ní gbangba.
+- Gbigbe iye láàárín àwọn Púùlù wà ní gbangba, turnstile sì ń ka a. Ìsanwó tó ní Àṣírí jù lọ máa ń wà nínú Púùlù tí a dáàbò bò.
 
+## Kí ni Púùlù iye?
 
-<br/>
+Zcash ń tọ́jú owó sínú àwọn ètò ìṣirò ọ̀tọ̀ọ̀tọ̀ tí a ń pè ní **púùlù iye**. Púùlù kọ̀ọ̀kan ní àwọn òfin kírípítò tirẹ̀ àti àwọn ànímọ́ Àṣírí (privacy) tirẹ̀. Ìlànà náà ń tọ́pasẹ̀ iye tó wà nínú Púùlù kọ̀ọ̀kan, ó sì ń ṣàyẹ̀wò gbogbo ìṣípò Owó (transaction) láàárín wọn, kí àṣìṣe kan nínú Púùlù kan má bàa ṣẹ̀dá owó sínú Púùlù mìíràn.
 
-## Lílóye Àwọn Adagun Iye Zcash
+| Púùlù | Àṣírí | Àlàyé |
+| --- | --- | --- |
+| Gbangba | Kò sí | Ó wà ní gbangba, bíi ti Bitcoin. Àwọn Àdírẹ́sì bẹ̀rẹ̀ pẹ̀lú `t`. |
+| Sprout | Tí a dáàbò bò | Púùlù àkọ́kọ́, tí a ṣe ìfilọ́lẹ̀ rẹ̀ ní ọjọ́ 28 Oṣù Kẹwàá 2016. |
+| Sapling | Tí a dáàbò bò | A ṣe ìfilọ́lẹ̀ rẹ̀ ní ọjọ́ 28 Oṣù Kẹwàá 2018. Àwọn Àdírẹ́sì bẹ̀rẹ̀ pẹ̀lú `zs`. |
+| Orchard | Tí a dáàbò bò | Ó bẹ̀rẹ̀ iṣẹ́ ní ọjọ́ 31 Oṣù Karùn-ún 2022 pẹ̀lú NU5. Ó wà fún lílo owó jáde nìkan lẹ́yìn Ironwood. |
+| Ironwood | Tí a dáàbò bò | Ó bẹ̀rẹ̀ iṣẹ́ ní ọjọ́ 28 Oṣù Keje 2026 pẹ̀lú NU6.3. Ibẹ̀ ni iye tuntun tí a dáàbò bò ń lọ. |
 
-Zcash pín owó sí àwọn ètò ìṣirò pàtó tí a mọ̀ sí àwọn adágún iye. Adágún kọ̀ọ̀kan ní àwọn òfin ìkọ̀kọ̀ àti àwọn ohun ìní ìpamọ́ tirẹ̀, nígbà tí ìlànà náà ń tọ́pasẹ̀ iye gbogbo tí ń lọ láàárín wọn.
-
-Loni, nẹtiwọọki naa ni awọn adagun iye akọkọ marun:
-
-- Sísọ̀rọ̀ — Gbangba ati pe o han gbangba lori ẹ̀wọ̀n.
-- Sapling — Adagun adágún ìgbàlódé tí a kọ́kọ́ gbà ní gbogbogbòò, tí ó ṣì ń ṣiṣẹ́.
-- Orchard — Adagun adágún ààbò àkọ́kọ́ tẹ́lẹ̀, tí a ń náwó nìkan báyìí.
-- Ironwood — Adagun adágún ààbò àkọ́kọ́ lọ́wọ́lọ́wọ́, tí NU6.3.
-- Sprout — Adágún adágún ààbò àtilẹ̀wá náà bẹ̀rẹ̀ pẹ̀lú Zcash ní ọdún 2016.
-  
-
-
-Bí Zcash ṣe ń yípadà, a lè ṣe àgbékalẹ̀ àwọn adágún tuntun tí a dáàbò bò láti mú ààbò, ìpamọ́, lílò, àti ṣíṣe àyẹ̀wò sunwọ̀n síi nígbàtí a bá ń mú ìbáramu pẹ̀lú owó tí ó wà tẹ́lẹ̀.
-
-<br/>
+Kì í sábà ṣeé ṣe kí o yan Púùlù fúnra rẹ. **Àdírẹ́sì ìṣọ̀kan (unified address)** (`u1...`) máa ń so ọ̀pọ̀ olùgbà pọ̀, Àpò Owó rẹ sì máa ń yan Púùlù tó yẹ fún Ìsanwó kọ̀ọ̀kan.
 
 ![img1](/content-images/4ba8cca2-cea5-42d2-8ec2-2122b26f5144-9db37e245e.webp)
-Àwòrán 1: Àtẹ àwòrán tó fi àwọn adágún mẹ́ta tó ní ààbò hàn (Sprout, Sapling àti Orchard) títí di ọjọ́ 29 oṣù kẹwàá ọdún 2025, kí Ironwood tó ṣiṣẹ́
+Àwòrán 1: Àwọn Púùlù mẹ́ta tí a dáàbò bò (Sprout, Sapling àti Orchard) títí di ọjọ́ 29 Oṣù Kẹwàá 2025, kí Ironwood tó bẹ̀rẹ̀ iṣẹ́
 
-<br/>
+## Àwọn Púùlù náà
 
-## Àwọn Adágún Tí A Dáàbò Bo 
+<h3 id="ironwood" class="text-3xl font-bold my-4">Ironwood</h3>
 
+Ironwood bẹ̀rẹ̀ iṣẹ́ ní ọjọ́ 28 Oṣù Keje 2026, ní Búlọ́ọ̀kù 3,428,143, gẹ́gẹ́ bí ara ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì NU6.3.
 
-1. <h3 id="ironwood" class="text-3xl font-bold my-4">Ironwood Pool</h3>
+Ó wà nítorí pé a rí àìlera kan nínú ètò ìjẹ́rìí Orchard ní Oṣù Karùn-ún 2026. Kò sí ẹ̀rí pé ẹnikẹ́ni ti lo àìlera náà rí, ṣùgbọ́n àbùkù náà túmọ̀ sí pé àwọn proof nìkan kò lè fi hàn pé ìpèsè owó tí a dáàbò bò péye. Dípò kí a tún un ṣe níbi tó wà, Nẹ́tíwọ́ọ̀kì náà dá Púùlù tuntun sílẹ̀ pẹ̀lú àyíká ìṣirò tí a túnṣe, ó sì gbé iye kọjá turnstile kan tó ń ka gbogbo owó ní gbangba. Ìṣirò yẹn tún mú ìdánilójú padà pé ìpèsè owó tí a dáàbò bò ní àtìlẹ́yìn tó péye.
 
-Ironwood ni adágún ààbò àkọ́kọ́ lọ́wọ́lọ́wọ́. Ó ṣiṣẹ́ ní ọjọ́ 28 oṣù Keje ọdún 2026 ní block 3,428,143 gẹ́gẹ́ bí apá kan nínú àtúnṣe nẹ́tíwọ́ọ̀kì NU6.3, ó sì wà níbi tí ìníyelórí ààbò tuntun wà báyìí.
+Ironwood tún lo àwòṣe Action ti Orchard àti àwọn proof Halo 2, nítorí náà ó ń ṣiṣẹ́ bákan náà ní lílo ojoojúmọ́. Ohun tuntun méjì ló wà:
 
-Ó wà nítorí pé wọ́n rí àìlera kan nínú ètò ìdánilójú Orchard's ní oṣù karùn-ún ọdún 2026. Kò sí ẹ̀rí pé wọ́n ti lò ó rí, ṣùgbọ́n àbùkù náà túmọ̀ sí pé a kò le fi ẹ̀rí ìdánilójú náà hàn pé ó dára. Dípò kí wọ́n fi àtúnṣe sí ipò wọn, nẹ́tíwọ́ọ̀kì náà ṣẹ̀dá adágún tuntun kan pẹ̀lú àyíká tí a ti ṣàtúnṣe, ó sì gbé iye rẹ̀ kọjá ibi tí a ti ń yí i padà tí ó ka gbogbo owó ní gbangba. Ìṣirò yẹn ni ó ń mú ìdánilójú padà pé a ti fi àtìlẹ́yìn gbogbo rẹ̀ sílẹ̀.
+- Àwọn Ìṣípò Owó ń lo ìrísí v6.
+- Àwọn Ẹyọ-owó Ironwood jẹ́ **èyí tí a lè gba padà nípasẹ̀ kọ̀ǹpútà quantum** lábẹ́ [ZIP 2005](https://zips.z.cash/zip-2005): àkọsílẹ̀ on-chain ti owó kan ṣì lè gba padà bí kọ̀ǹpútà quantum ọjọ́ iwájú bá ṣẹ́gun kírípítò òde òní. Èyí jẹ́ ọ̀nà láti gba padà, kì í ṣe ààbò lọ́wọ́ quantum, kò sì kan àwọn Púùlù àtijọ́.
 
-Ironwood tún lo àwòṣe Ìṣe Orchard's àti àwọn ẹ̀rí Halo 2, nítorí náà ó ń hùwà lọ́nà kan náà lójoojúmọ́. Àwọn nǹkan méjì jẹ́ tuntun: àwọn ìṣòwò ń lo ìrísí v6, àti àwọn àkọsílẹ̀ Ironwood jẹ́ **quantum-recovered** lábẹ́ [ZIP 2005](https://zips.z.cash/zip-2005), èyí tí ó túmọ̀ sí wípé àkọsílẹ̀ owó kan wà lórí ẹ̀wọ̀n tí ó lè padà sípò tí kọ̀ǹpútà quantum kan bá bàjẹ́ ìkọ̀kọ̀ òde òní. Ọ̀nà ìgbàpadà ni ìyẹn, kìí ṣe ìdènà quantum, kò sì kan àwọn adágún àtijọ́.
+O kò nílò Àdírẹ́sì tuntun. Wo [Ironwood](/zcash-tech/ironwood) fún ìmúdójúìwọ̀n náà fúnra rẹ̀.
 
-O ko nilo adiresi tuntun. Awọn adirẹsi ti a ti ṣọkan papọ awọn olugba pupọ, ati awọn apamọwọ yan adagun ti o tọ fun ọ.
-
-____
-
-2. <h3 id="orchard" class="text-3xl font-bold my-4">Orchard Pool</h3>
-
+<h3 id="orchard" class="text-3xl font-bold my-4">Orchard</h3>
 
 ![img2](/content-images/a672e001-6dbc-4e76-ab31-0ed7d7d2ff72-93b5a23e5d.webp)
-Àwòrán 2: Àtẹ àwòrán tó fi adágún Orchard hàn títí di ọjọ́ 29 oṣù kẹwàá ọdún 2025, kí Ironwood tó ṣiṣẹ́
+Àwòrán 2: Púùlù Orchard títí di ọjọ́ 29 Oṣù Kẹwàá 2025, kí Ironwood tó bẹ̀rẹ̀ iṣẹ́
 
-<br/>
+Orchard bẹ̀rẹ̀ iṣẹ́ ní ọjọ́ 31 Oṣù Karùn-ún 2022 pẹ̀lú ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì NU5. Ó mú ìlànà tí a dáàbò bò wá tí kò nílò trusted setup, tó dá lórí **Actions** dípò àwọn ohun tí a fi wọlé àti ohun tí a mú jáde lọ́tọ̀ọ̀tọ̀, ó sì di Púùlù pàtàkì tí àwọn Àdírẹ́sì ìṣọ̀kan ń lò.
 
-Wọ́n ṣiṣẹ́ Orchard Shielded Pool ní ọjọ́ 31, 2022 gẹ́gẹ́ bí apá kan nínú Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì NU5. Orchard ṣe àgbékalẹ̀ [Tí a dáàbò bò shielded protocol](/zcash-tech/orchard) tuntun kan tó mú àìní fún trusted setup kúrò, ó sì di Púùlù tí a dáàbò bò àkọ́kọ́ tí Unified Addresses (UAs) ń lò.
+Láti ìgbà tí Ironwood ti bẹ̀rẹ̀ iṣẹ́, **Orchard jẹ́ fún lílo owó jáde nìkan**. Kò sí iye tuntun tó lè wọ ibẹ̀. A ṣì lè ná owó tó ti wà níbẹ̀, ó sì ń lọ sí Ironwood nípasẹ̀ turnstile. Àwọn Àpò Owó ló ń bójú tó ìṣípò náà, ọ̀pọ̀lọpọ̀ sì máa ń jẹ́ kí o ṣàkóso ìyára rẹ̀. Ìṣípò Owó kọ̀ọ̀kan tó jáde láti Orchard máa ń fi iye rẹ̀ hàn lórí blockchain, nítorí náà bí Àpò Owó ṣe pín in àti ìgbà tó gbé e ṣe pàtàkì fún Àṣírí.
 
-Orchard mu ilo lilo, ṣiṣe, ati ikọkọ dara si ni pataki nipa idinku jijo metadata iṣowo ati iṣafihan awoṣe iṣowo ti o rọrun diẹ sii ti o da lori Awọn iṣe dipo awọn igbewọle ati awọn abajade ti a daabobo ibile.
+Bí o bá ní owó Orchard, wo [Ironwood](/zcash-tech/ironwood) láti mọ ohun tí gbígbé owó náà túmọ̀ sí ní ti gidi.
 
-Láti ìgbà tí ìgbéga Ironwood ti ṣiṣẹ́ ní ọjọ́ 28 oṣù Keje ọdún 2026, **Orchard jẹ́ ìnáwó nìkan**. Kò sí iye tuntun tó lè wọ inú adágún náà. Owó tí wọ́n ti kó síbẹ̀ ṣì lè ná, wọ́n sì ń kó lọ sí Ironwood nípasẹ̀ ìyípo. Àwọn àpò owó ló ń bójú tó èyí fún ọ, bó tilẹ̀ jẹ́ pé ọ̀pọ̀lọ́pọ̀ ènìyàn ló ń fún ọ ní agbára láti ṣàkóso iyàrá náà. Ìgbésẹ̀ kọ̀ọ̀kan láti Orchard fi iye owó rẹ̀ hàn lórí blockchain, nítorí náà bí àpò owó ṣe ń pín sí méjì àti bí ìṣípò náà ṣe ń ṣe pàtàkì fún ìpamọ́.
-
-Tí o bá ní owó Orchard, wo [Ironwood](/zcash-tech/ironwood) fún ohun tí ìṣíkiri túmọ̀ sí ní ìṣe.
-
-____
-
-3. <h3 id="sapling" class="text-3xl font-bold my-4">Sapling Pool</h3>
-
+<h3 id="sapling" class="text-3xl font-bold my-4">Sapling</h3>
 
 ![img3](/content-images/b1c6bb71-9356-45eb-8e4a-19d7cf1790ae-5e3051b082.webp)
-Àwòrán 3: Àtẹ àwòrán tó fi adágún Sapling hàn títí di ọjọ́ 29 oṣù kẹwàá ọdún 2025, kí Ironwood tó ṣiṣẹ́
+Àwòrán 3: Púùlù Sapling títí di ọjọ́ 29 Oṣù Kẹwàá 2025, kí Ironwood tó bẹ̀rẹ̀ iṣẹ́
 
-<br/>
+[Sapling](https://z.cash/upgrade/sapling) ni a ṣe ìfilọ́lẹ̀ rẹ̀ ní ọjọ́ 28 Oṣù Kẹwàá 2018. Ó mú kí àwọn Ìṣípò Owó tí a dáàbò bò yára tó fún lílò déédéé, nígbà tí àwọn Ìṣípò Owó Sprout lọ́ra, tí ó sì gba àkókò púpọ̀ láti ṣẹ̀dá.
 
-[Zcash Sapling](https://z.cash/upgrade/sapling) jẹ́ àtúnṣe sí ìlànà Zcash tí a gbé kalẹ̀ ní ọjọ́ 28 oṣù kẹwàá, ọdún 2018. Ó jẹ́ àtúnṣe pàtàkì ju ti ìṣáájú ti a mọ̀ sí Sprout lọ tí ó ní àwọn ààlà díẹ̀ ní ti ìpamọ́, ìṣeéṣe àti lílo. 
+Ohun tí Sapling mú wá:
 
-Àwọn àtúnṣe díẹ̀ lára wọn ni iṣẹ́ tó dára jù fún àwọn àdírẹ́sì tó ní ààbò, àwọn kọ́kọ́rọ́ ìwòran tó dára jù láti jẹ́ kí àwọn olùlò wo àwọn ìṣòwò tó ń wọlé àti èyí tó ń jáde láìsí pé wọ́n ń fi àwọn kọ́kọ́rọ́ ìkọ̀kọ̀ olùlò hàn àti àwọn kọ́kọ́rọ́ Independent Zero Knowledge fún àpò ìpamọ́ ohun èlò nígbà tí wọ́n bá ń fìmọ̀ sí ìṣòwò náà. 
+- Ṣíṣẹ̀dá àwọn Ìṣípò Owó tí a dáàbò bò yára púpọ̀ sí i.
+- Àwọn viewing key, kí o lè ṣàfihàn ìgbòkègbodò owó tó ń wọlé àti tó ń jáde láìfi spending key rẹ hàn.
+- Àwọn kọ́kọ́rọ́ ọ̀tọ̀ọ̀tọ̀ tó ń jẹ́ kí àwọn hardware wallet fọwọ́ sí àwọn Ìṣípò Owó tí a dáàbò bò.
 
-Zcash Sapling n fun awọn olumulo laaye lati ṣe awọn iṣowo ikọkọ ni awọn iṣẹju-aaya diẹ nigbati a ba fiwera pẹlu akoko pipẹ ti o gba ni Sprout Series. 
+Àwọn Àdírẹ́sì Sapling bẹ̀rẹ̀ pẹ̀lú `zs`. Sapling kò ní ipa lórí Orchard tí ó wà fún lílo owó jáde nìkan: ó ṣì ń gba owó, àwọn Àpò Owó tí a dáàbò bò sì ń ṣe àtìlẹ́yìn fún un.
 
-Idaabobo iṣowo mu ki ikọkọ pọ si, ti o jẹ ki o ko ṣeeṣe fun awọn ẹgbẹ kẹta lati so awọn iṣowo pọ mọ ki o si pinnu iye ZEC ti a n gbe. Sapling tun mu lilo dara si nipa idinku awọn ibeere iṣiro fun ṣiṣẹda awọn iṣowo ikọkọ nipa ṣiṣe o rọrun si awọn olumulo.
-
-Àdírẹ́sì Àpò Owó Sapling bẹ̀rẹ̀ pẹ̀lú "zs" àti pé a lè rí èyí nínú gbogbo Zcash Shielded Wallet tí a ṣe àtìlẹ́yìn rẹ̀ (Zkool, Zingo Wallet àti bẹ́ẹ̀ bẹ́ẹ̀ lọ) tí ó ní àwọn àdírẹ́sì Sapling tí a kọ́ sínú rẹ̀. Zcash Sapling dúró fún ìdàgbàsókè pàtàkì nínú ìmọ̀ ẹ̀rọ nípa Àṣírí àti ìṣedéédé Ìṣípò Owó, èyí tó mú kí Zcash jẹ́ owó ìpamọ́ tó wúlò tí ó sì gbéṣẹ́ fún àwọn olùlò tí wọ́n mọrírì Àṣírí àti ààbò.
-
-____
-
-4. <h3 id="sprout" class="text-3xl font-bold my-4">Sprout Pool</h3>
-
+<h3 id="sprout" class="text-3xl font-bold my-4">Sprout</h3>
 
 ![img4](/content-images/956eceed-f4d6-4087-99d0-32a770449dda-a3cc45305e.webp)
-Àwòrán 4: Àtẹ àwòrán tó fi adágún Sprout hàn títí di ọjọ́ 29 oṣù kẹwàá ọdún 2025, kí Ironwood tó ṣiṣẹ́
+Àwòrán 4: Púùlù Sprout títí di ọjọ́ 29 Oṣù Kẹwàá 2025, kí Ironwood tó bẹ̀rẹ̀ iṣẹ́
 
-Sprout ni ilana ikọkọ Zero Knowledge akọkọ ti a ṣe ifilọlẹ laisi aṣẹ. A ṣe ifilọlẹ rẹ ni ọjọ 28 Oṣu Kẹwa, ọdun 2016.
+Sprout ni ìlànà Àṣírí zero-knowledge àkọ́kọ́ tó ṣí sílẹ̀, tí kò sì nílò àṣẹ. A ṣe ìfilọ́lẹ̀ rẹ̀ ní ọjọ́ 28 Oṣù Kẹwàá 2016, àwọn Àdírẹ́sì rẹ̀ sì bẹ̀rẹ̀ pẹ̀lú `zc`. Orúkọ náà tẹnu mọ́ ọn pé sọ́fítíwè náà ṣì kéré, ó sì ṣì ń dàgbà.
 
-A máa ń fi àwọn lẹ́tà méjì àkọ́kọ́ wọn dá àwọn àdírẹ́sì Sprout, èyí tí ó máa ń jẹ́ “zc”. Wọ́n pe orúkọ rẹ̀ ní "Sprout" fún ète pàtàkì láti fi hàn pé software náà ṣẹ̀ṣẹ̀ bẹ̀rẹ̀, blockchain tó ń gbilẹ̀ pẹ̀lú agbára ńlá láti dàgbàsókè àti láti ṣí sílẹ̀ fún ìdàgbàsókè. 
+Sprout tún jẹ́ Púùlù tí a lò ní àkókò [ìgbà ìbẹ̀rẹ̀ mining lọ́ra](https://electriccoin.co/blog/slow-start-and-mining-ecosystem/) tó ní ipa lórí bí a ṣe pín ZEC ní ìbẹ̀rẹ̀.
 
-A lo Sprout gẹ́gẹ́ bí ohun èlò ìṣáájú fún [Ibere iwakusa lọra Zcash](https://electriccoin.co/blog/slow-start-and-mining-ecosystem/) èyí tí ó mú kí àwọn olùgbé-ìṣẹ́-orí ilẹ̀ ayé pínpín àwọn ẹ̀bùn ZEC àti Block fún àwọn olùgbé-ìṣẹ́-orí ilẹ̀ ayé. 
+Bí lílo àwọn ètò tí a dáàbò bò ṣe ń pọ̀ sí i, Sprout fi hàn pé ó lọ́ra, ó sì ní ààlà ní ti Àṣírí àti ìmúgbòòrò agbára Nẹ́tíwọ́ọ̀kì, èyí ló sì mú kí ìmúdójúìwọ̀n Sapling wáyé. Bí o bá ṣì ní owó Sprout, gbé e lọ sí Púùlù tuntun kan pẹ̀lú Àpò Owó tó ṣe àtìlẹ́yìn fún un.
 
-Bí ètò ìṣẹ̀dá Zcash ṣe ń tẹ̀síwájú láti gbòòrò sí i pẹ̀lú iye àwọn ìṣòwò tí a dáàbò bò, a ṣàkíyèsí pé Zcash Sprout Series di díẹ̀ àti pé kò ṣiṣẹ́ dáadáa mọ́ nígbà tí ó bá kan ìpamọ́ olùlò, ìtóbi ìṣòwò àti ìṣiṣẹ́. Èyí yọrí sí àtúnṣe sí nẹ́tíwọ́ọ̀kì àti Sapling Upgrade. 
-
----
-5. <h3 id="transparent" class="text-3xl font-bold my-4">Transparent Pool</h3>
-<br/>
+<h3 id="transparent" class="text-3xl font-bold my-4">Gbangba</h3>
 
 ![img5](/content-images/01de2907-b62d-4421-83d7-ea4908faa828-6f74b724ed.webp)
-Àwòrán 5: Àtẹ àwòrán tó fi adágún tó ń tànmọ́lẹ̀ hàn títí di ọjọ́ 29 oṣù kẹwàá ọdún 2025, kí Ironwood tó ṣiṣẹ́
+Àwòrán 5: Púùlù Gbangba títí di ọjọ́ 29 Oṣù Kẹwàá 2025, kí Ironwood tó bẹ̀rẹ̀ iṣẹ́
 
-<br/>
+Púùlù Gbangba kò ní Àṣírí. Àwọn Àdírẹ́sì rẹ̀ bẹ̀rẹ̀ pẹ̀lú `t`, àwọn Ìṣípò Owó rẹ̀ sì ń ṣiṣẹ́ bíi ti Bitcoin: àtìlẹ́yìn fún ìfọwọ́sí ọ̀pọ̀lọpọ̀, àwọn Àdírẹ́sì gbangba, àti pé gbogbo olùránṣẹ́, olùgbà àti iye owó ni a lè rí lórí blockchain.
 
-Adágún Zcash Transparent kò ní ààbò kankan, kì í sì í ṣe ti ara ẹni. Àdírẹ́sì àpò owó tó hàn gbangba lórí Zcash bẹ̀rẹ̀ pẹ̀lú lẹ́tà "t", ìpamọ́ kò pọ̀ rárá ní lílo irú àdírẹ́sì yìí fún ìṣòwò.
+Ọ̀pọ̀ Ilé paṣípààrọ̀ àárín gbùngbùn máa ń lo àwọn Àdírẹ́sì Gbangba fún àwọn ìfowópamọ́ àti ìyọkúrò ZEC, nítorí náà Ìsanwó tó bá kan ọ̀kan lára àwọn Àdírẹ́sì wọ̀nyí yóò hàn ní gbangba ní apá yẹn. Ṣíṣẹ̀dá àwọn Ìṣípò Owó tí a dáàbò bò gba ìṣirò púpọ̀ ju ti àwọn tí ó wà ní gbangba lọ, ìdí nìyẹn tí àwọn iṣẹ́ kan ṣì fi ń yan àwọn Àdírẹ́sì Gbangba.
 
-Àwọn ìṣòwò tí ó hàn gbangba ní Zcash jọra sí àwọn ìṣòwò Bitcoin tí ó ń ṣe àtìlẹ́yìn fún àwọn ìṣòwò oní-ọ̀pọ̀lọpọ̀ àti láti lo àwọn àdírẹ́sì gbogbogbòò déédéé.
+## Gbigbe iye láàárín àwọn Púùlù
 
-Àwọn pàṣípààrọ̀ àárín gbùngbùn ló sábà máa ń lo Zcash Transparent láti rí i dájú pé àwọn ènìyàn mọ̀ dáadáa àti pé wọ́n ń fi ZEC ránṣẹ́ sí àwọn olùlò.
+| Ìṣípò | Orúkọ | Àṣírí |
+| --- | --- | --- |
+| Láti èyí tí a dáàbò bò sí èyí tí a dáàbò bò | z sí z | Èyí tó ní Àṣírí jù lọ. Olùránṣẹ́, olùgbà àti iye owó wà ní ìkọ̀kọ̀. |
+| Láti èyí tí a dáàbò bò sí Gbangba | Yíyọ ààbò kúrò | Iye owó àti olùgbà Gbangba hàn lórí on-chain. |
+| Láti Gbangba sí èyí tí a dáàbò bò | Dídáàbò bò | Apá Gbangba hàn, iye tí a gbé kọjá náà sì hàn. |
+| Láti Gbangba sí Gbangba | t sí t | Gbogbo rẹ̀ wà ní gbangba. |
 
-Ó tún ṣe pàtàkì láti kíyèsí pé bó tilẹ̀ jẹ́ pé àwọn àdírẹ́sì Zcash Shielded pèsè ìpamọ́ gíga nígbà tí wọ́n bá ń ṣe àwọn iṣẹ́, wọ́n tún nílò àwọn ohun èlò ìṣirò púpọ̀ sí i láti ṣe àwọn iṣẹ́ náà. Nítorí náà, àwọn olùlò kan lè lo àdírẹ́sì tí kò nílò ìpele ìpamọ́ kan náà.
+Fún Àṣírí tó lágbára, pa owó rẹ mọ́ sínú Púùlù tí a dáàbò bò, kí o sì máa fi ránṣẹ́ láti èyí tí a dáàbò bò sí èyí tí a dáàbò bò ní gbogbo ìgbà tó bá ṣeé ṣe.
 
-<br/>
+## Orchard sí Ironwood
 
-## Ìdánilẹ́kọ̀ọ́ Ìgbésẹ̀ Adágún tí a ṣeduro
+Orchard ti dí mọ́ àwọn ìfowópamọ́ tuntun, iye tó ti wà nínú rẹ̀ sì ń lọ sí Ironwood nípasẹ̀ turnstile. O lè tọ́pasẹ̀ àpapọ̀ iye náà ní [ironwood.live](https://ironwood.live/).
 
-Nígbà tí ó bá kan gbígbé ìpamọ́ gíga yẹ̀wò nígbà tí a bá ń ṣe ìṣòwò lórí Zcash Network, a gbà ọ́ nímọ̀ràn láti tẹ̀lé àwọn ìlànà wọ̀nyí;
+Ohun tí èyí túmọ̀ sí fún ọ:
 
-Iṣowo ti o waye laarin awọn apamọwọ "z si z" lori blockchain Zcash ni a maa n daabobo pupọ julọ ati pe a ma n pe ni Iṣowo Aladani nitori ipele giga ti Aṣiri ti a ṣẹda. Eyi nigbagbogbo jẹ ọna ti o dara julọ ati ti a ṣeduro julọ lati firanṣẹ ati gba $ZEC nigbati a ba nilo aṣiri. 
+1. **Ìgbòkègbodò tuntun tí a dáàbò bò** máa ń lọ sí Ironwood láìsí pé o ṣe ohunkóhun. Kò sí ohun tí o nílò láti ṣe.
+2. **Owó Orchard tó ti wà tẹ́lẹ̀** nílò láti ṣí lọ. Àwọn Àpò Owó tó ṣe àtìlẹ́yìn fún Ironwood ló máa ṣe èyí fún ọ, wọ́n sì sábà máa ń ṣe é ní ìpele.
+3. **Sapling kò ní ipa lórí rẹ̀.** Orchard nìkan ni a dí mọ́.
+4. **Turnstile ń ka gbogbo ìrékọjá**, èyí ló sì fi hàn pé a kò dá owó kankan sílẹ̀ lójú ọ̀nà.
 
----
+> **Ohun kan tó yẹ ká kíyè sí nípa Àṣírí.** Turnstile máa ń tẹ iye *tí ó kọjá láàárín àwọn Púùlù* jáde, pẹ̀lú gíga Búlọ́ọ̀kù náà. Olùránṣẹ́ àti olùgbà ṣì wà ní ìkọ̀kọ̀, ṣùgbọ́n a lè so iye tí ó yàtọ̀ mọ́ ọ. Ìdí nìyẹn tí àwọn Àpò Owó fi ń gbé owó lọ ní ìpele, tí wọ́n sì ń lo àwọn iye owó tí a ti ṣètò dípò kí wọ́n gbé gbogbo ìwọ̀ntúnwọ̀nsì kan ṣoṣo tó ṣeé dá mọ̀. Jẹ́ kí Àpò Owó rẹ ṣètò ìyára náà, kí o sì ronú nípa lílo Tor tàbí VPN kí Àdírẹ́sì IP rẹ má bàa so mọ́ àwọn iye tí o gbé kọjá.
 
-Nígbà tí o bá fi ZEC ránṣẹ́ láti "àdírẹ́sì Z" sí "àdírẹ́sì T", ó kàn túmọ̀ sí irú ìṣòwò Deshielding kan. Nínú irú ìṣòwò yìí, ìpele ìpamọ́ kì í sábà ga nítorí pé àwọn ìwífún kan yóò hàn lórí blockchain nítorí ipa tí fífi ZEC ránṣẹ́ sí Àdírẹ́sì Tí Ó Ṣe kedere. A kò gbani nímọ̀ràn ìṣòwò Deshielding nígbà gbogbo tí a bá nílò ìpamọ́ gíga. 
+Wo [The Turnstile](/zcash-tech/the-turnstile) láti mọ bí ìṣirò náà ṣe ń ṣiṣẹ́.
 
----
+## Àwọn àṣìṣe tó wọ́pọ̀
 
-Gbígbé ZEC láti Àdírẹ́sì T (Àdírẹ́sì T) sí Àdírẹ́sì Z ni a mọ̀ sí Shielding. Nínú irú ìṣòwò yìí, ìpele ìpamọ́ kì í sábà ga ní ìfiwéra pẹ̀lú ìṣòwò zz ṣùgbọ́n a tún gbà á nímọ̀ràn nígbà tí a bá nílò ìpamọ́. 
+- **Ríránṣẹ́ láti Àdírẹ́sì t kan sí Àdírẹ́sì t mìíràn.** Gbogbo rẹ̀ wà ní gbangba. Kọ́kọ́ dáàbò bo owó náà.
+- **Ríronú pé Orchard ṣì ń gba owó.** Ó ti wà fún lílo owó jáde nìkan láti ọjọ́ 28 Oṣù Keje 2026. A lè mú iye jáde, ṣùgbọ́n kò sí ohun tuntun tó ń wọlé.
+- **Dàrúdàpọ̀ Sapling àti àwọn Àdírẹ́sì ìṣọ̀kan.** Àwọn Àdírẹ́sì Sapling bẹ̀rẹ̀ pẹ̀lú `zs`. Àwọn Àdírẹ́sì ìṣọ̀kan bẹ̀rẹ̀ pẹ̀lú `u1`, wọ́n sì so ọ̀pọ̀ olùgbà pọ̀, nítorí náà Púùlù tí Ìsanwó rẹ bá dé sí sinmi lórí àwọn olùgbà tí Àdírẹ́sì náà ní.
+- **Fífi owó sílẹ̀ sínú Sprout.** Gbé e lọ sí Púùlù tuntun kan.
+- **Ríronú pé kò sí ẹni tó lè rí ìṣípadà owó.** Iye tó kọjá turnstile wà ní gbangba, bí ó tilẹ̀ jẹ́ pé olùránṣẹ́ àti olùgbà kò hàn.
+- **Ríronú pé dídáàbò bo owó ní Àṣírí pátápátá.** A lè rí ìṣe dídáàbò bo owó lórí on-chain. A kò lè rí ohun tó ṣẹlẹ̀ lẹ́yìn náà nínú Púùlù tí a dáàbò bò.
 
----
+## Àwọn ojú ìwé tó jọmọ́
 
-Fífi ZEC ranṣẹ́ láti Àdírẹ́sì Àṣírí (Àdírẹ́sì T) sí Àdírẹ́sì Àṣírí mìíràn (Àdírẹ́sì T) lórí Zcash Network (Ìṣòwò TT) jọ ti ìṣòwò Bitcoin gan-an, ìdí nìyí tí wọ́n fi máa ń pe ìṣòwò TT lórí Zcash ní ìṣòwò gbogbogbòò nítorí pé àwọn àlàyé ìṣòwò olùránṣẹ́ àti olùgbà á hàn gbangba fún gbogbo ènìyàn, èyí sì mú kí ìpele Ìpamọ́ kéré gan-an nínú ìṣòwò bẹ́ẹ̀. 
-
-Ọ̀pọ̀lọpọ̀ àwọn pàṣípààrọ̀ owó aládàáni máa ń lo Àdírẹ́sì Àtúnṣe (“Àdírẹ́sì T”) nígbà tí ó bá kan ṣíṣe àdéhùn lórí ẹ̀rọ Zcash blockchain ṣùgbọ́n irú ìṣòwò yìí (TT) kò ní ní àwọn ohun ìní ìkọ̀kọ̀ kankan.
-
-<br/>
-
-## Ìṣíkiri Orchard sí Ironwood
-
-Ìṣípò náà ń lọ lọ́wọ́lọ́wọ́ báyìí. Orchard ti di àwọn ibi ìdókòwò tuntun mú, iye tí ó sì wà níbẹ̀ sì ń lọ sí Ironwood ní àkókò kan. O lè wo iye owó náà ní [irin igi.laaye](https://ironwood.live/).
-
-Ohun ti eyi tumọ si da lori ibi ti awọn owo rẹ wa:
-
-1. **Iṣẹ́ tuntun tí a dáàbò bo** máa ń wọ inú Ironwood láìfọwọ́ṣe. Kò sí ohun tí a lè ṣe.
-2. **Owó Orchard tó wà** gbọ́dọ̀ ṣí lọ síbòmíràn. Àwọn àpò tí a ti tọ́jú máa ń ṣe èyí fún ọ, nígbà gbogbo ní ìpele-ìpele dípò gbogbo rẹ̀ lẹ́ẹ̀kan náà.
-3. **Sapling kò ní ipa kankan lórí** ó sì ń gba owó lọ́wọ́ wọn. Orchard nìkan ni wọ́n fi èdìdì dì.
-4. **Ìdìpọ̀ náà ka gbogbo nǹkan** tí ó kọjá láàárín àwọn adágún omi, èyí tí ó fi hàn pé kò sí owó kankan tí a ṣe ní ọ̀nà.
-
-> **Ìkìlọ̀ ìpamọ́ kan tó yẹ kí a mọ̀.** Ìdìpọ̀ ìyípadà náà ń tẹ iye *tí ó kọjá láàrín àwọn adágún, pẹ̀lú gíga bulọ́ọ̀kì náà jáde. Olùránṣẹ́ àti olùgbà náà máa ń fara pamọ́ gẹ́gẹ́ bí ó ti máa ń rí, ṣùgbọ́n iye pàtó kan lè so mọ́ ọ. Ìdí nìyí tí àwọn àpò owó fi ń ṣí lọ ní ìpele-ìpele nípa lílo àwọn owó tí ó wà ní ìpele dípò gbígbé ìwọ̀n rẹ sí ìpele kan tí a lè mọ̀. Jẹ́ kí àpò owó rẹ yára, kí o sì ronú nípa lílo Tor tàbí VPN kí IP rẹ má baà so mọ́ iye tí o ń kó.
-
-Wo [Ironwood](/zcash-tech/ironwood) fun igbesoke funrararẹ, ati [Ìyípadà náà](/zcash-tech/the-turnstile) fún bí ìṣirò owó ṣe ń ṣiṣẹ́.
-
-<br/>
-
-## Àṣìṣe Tó Wà Lára Láti Yẹra Fún
-
-- **Fifiranṣẹ lati adirẹsi t si adirẹsi t** — gbogbo eniyan ni gbangba patapata, ko si ikọkọ. Maa daabobo owo ni akọkọ.
-- **Mo gbà pé Orchard ṣì ń gba owó** — ó ti jẹ́ ìnáwó-láti ọjọ́ 28 oṣù keje ọdún 2026. Iye owó lè lọ, ṣùgbọ́n kò sí ohun tuntun tó ń wọlé
-- **Sapling àti Àdírẹ́sì Ìṣọ̀kan** — Àdírẹ́sì Sapling bẹ̀rẹ̀ pẹ̀lú `zs`. Àwọn àdírẹ́sì ìṣọ̀kan bẹ̀rẹ̀ pẹ̀lú `u1` kí o sì kó àwọn olugba púpọ̀ jọ, kí adágún ìsanwó rẹ lè dé orí àwọn olugba tí ó ní àdírẹ́sì náà
-- **Fi owó sílẹ̀ nínú adágún Sprout** — Wọ́n ti pa Sprout run fún ọ̀pọ̀ ọdún; gbé àwọn owó wọ̀nyẹn jáde
-- **Mo n reti pe iṣipopada yoo ma han patapata** — iye ti o kọja tile naa jẹ ti gbogbo eniyan, botilẹjẹpe oluranṣẹ ati olugba ko ṣe bẹẹ
-- **Bí a bá gbà pé t → z (àbò) jẹ́ àdáni pátápátá** — ìṣe ààbò fúnra rẹ̀ hàn lórí ẹ̀wọ̀n; àwọn ohun tí ó wà nínú rẹ̀ kò hàn gbangba
-
----
-
-## Àwọn ojú ìwé tó jọra
-
-- [Ironwood](/zcash-tech/ironwood) — Ìmúdàgbàsókè tó ṣẹ̀dá adágún tó wà lọ́wọ́lọ́wọ́
-- [Ìyípadà náà](/zcash-tech/the-turnstile) — Báwo ni a ṣe ń ṣe àyẹ̀wò iye tí a ń gbé láàárín àwọn adágún
-- [Àwọn Àpò Ìpamọ́](/using-zcash/wallets) — Àwọn àpò wo ni a ń tọ́jú àti àwọn tí a ti ṣetán láti fi ṣe Ironwood
-- [Awọn iṣowo](/using-zcash/transactions) — Bii a ṣe le firanṣẹ awọn iṣowo aabo
-- [Rira ZEC](/using-zcash/buying-zec) — Rírà ZEC kí o tó lò ó nínú àwọn adágún omi
-- [zk-SNARKs](/zcash-tech/zk-snarks) — Ìpìlẹ̀ ìṣàfihàn àwọn adágún tí a dáàbò bò
-- [Kí ni ZEC àti Zcash](/start-here/what-is-zec-and-zcash) — Ipilẹ lori ikọkọ Zcash
+- [Ironwood](/zcash-tech/ironwood): ìmúdójúìwọ̀n tó dá Púùlù tuntun jù lọ sílẹ̀
+- [The Turnstile](/zcash-tech/the-turnstile): bí a ṣe ń ṣàyẹ̀wò iye tó ń lọ láàárín àwọn Púùlù
+- [Wallets](/using-zcash/wallets): àwọn Àpò Owó tó ṣe àtìlẹ́yìn fún àwọn Púùlù kọ̀ọ̀kan
+- [Transactions](/using-zcash/transactions): bí a ṣe ń fi àwọn Ìṣípò Owó tí a dáàbò bò ránṣẹ́
+- [Rírà ZEC](/using-zcash/buying-zec): rírí ZEC gbà kí o tó lò ó nínú àwọn Púùlù
+- [zk-SNARKs](/zcash-tech/zk-snarks): kírípítò tó wà lẹ́yìn àwọn Púùlù tí a dáàbò bò
+- [Zcash Àwọn Ìpìlẹ̀](/start-here/what-is-zec-and-zcash): ìsọfúnni àtilẹ́yìn nípa Àṣírí Zcash

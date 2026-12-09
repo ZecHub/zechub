@@ -2,153 +2,191 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Idibo Ẹni tó ni èrè owó tí a dáàbò bo
+# Ìdìbò Àpò Owó Tí a dáàbò bò
 
-> Ní oṣù kẹjọ ọdún 2026, Zcash ṣe ìwádìí kan tí ó ní owó tí ó wà nínú rẹ̀ níbi tí àwọn ìdìbò náà ti wà ní ìkọ̀kọ̀, tí gbogbo àròpọ̀ ìkẹ́yìn nìkan ni a sì fi hàn, nípa lílo ìlànà ìdìbò tí a dáàbò bo tí Valar Group.
+> Ní Oṣù Kẹjọ 2026, Zcash ṣe ìdìbò àwọn oní Àpò Owó, níbi tí àwọn ìdìbò ti dúró ní ìpamọ́, tí wọ́n sì ṣí àpapọ̀ àbájáde ìkẹyìn nìkan payá, nípa lílo ìlànà ìdìbò Tí a dáàbò bò tí Valar Group ṣe.
 
-Ohun tí o máa gbà: bí a ṣe lè fi iye tí o ní ní ZEC, tí o fi pamọ́, tí o sì ṣì ń kà á dáadáa hàn nínú ìdìbò, láìsí ẹnikẹ́ni tó mọ̀ nípa bí o ṣe dìbò tàbí iye tí o ní.
+Ohun tí o máa kọ́: Bí ìdìbò ṣe lè ní ìwọ̀n gẹ́gẹ́ bí iye ZEC tí o ní, tí ó sì lè dúró ní ìpamọ́, tí a sì tún lè ka á lọ́nà tó péye, láìsí ẹni tó mọ bí o ṣe dìbò tàbí iye ohun-ìní rẹ.
 
-Ìdìbò àwọn oníṣòwò owó tí a dáàbò bo jẹ́ kí àwọn oníṣòwò Zcash dìbò lórí àwọn ìbéèrè nípa ètò-ẹ̀rọ nípa lílo ZEC. Kò sí ẹni tí ó mọ ohun tí ẹnìkan dìbò tàbí iye tí ZEC wọn ní, síbẹ̀ ẹnikẹ́ni lè ṣe àyẹ̀wò pé iye náà péye. Ó ń ṣiṣẹ́ lórí ẹ̀wọ̀n ìdìbò tí Valar Group, yàtọ̀ sí Zcash mainnet, kí owó gidi rẹ má baà yí padà. Fún bí Zcash ṣe ń ṣe ìpinnu ní gbogbogbòò, wo [Àkótán Ìnáwó àti Ìṣàkóso Zcash](../zcash-community/zcash-governance). Ojú ìwé yìí dá lórí ìlànà ìdìbò ìkọ̀kọ̀ lásán.
+Ìdìbò àwọn oní Àpò Owó Tí a dáàbò bò ń jẹ́ kí àwọn olówó Zcash dìbò lórí àwọn ìbéèrè nípa àyíká-ìṣe náà nípa lílo ZEC wọn tí a dáàbò bò. Kò sí ẹni tó mọ ohun tí ẹnìkọ̀ọ̀kan dìbò tàbí iye ZEC tí wọ́n ní, síbẹ̀ ẹnikẹ́ni lè ṣàyẹ̀wò pé àpapọ̀ àbájáde náà tọ́. Ó ń ṣiṣẹ́ lórí chain ìdìbò pàtó kan tí Valar Group ṣe, tí ó yàtọ̀ sí mainnet Zcash, nítorí náà owó gidi rẹ kì í rìn rárá. Fún àlàyé nípa bí Zcash ṣe ń ṣe àwọn ìpinnu ní gbogbogbòò, wo àkótán [Zcash Ìnáwó àti Ìṣàkóso](/zcash-community/zcash-governance). Ojú-ewé yìí dá lórí ìlànà ìdìbò cryptographic nìkan.
 
-Tuntun sí Zcash? Bẹ̀rẹ̀ pẹ̀lú [Kí ni ZEC àti Zcash](../start-here/what-is-zec-and-zcash), [Àwọn Adágún Tí A Dáàbò Bo](../using-zcash/shielded-pools), àti [zk-SNARKs](../zcash-tech/zk-snarks), lẹ́yìn náà, padà wá síbí.
+Ṣé o ṣẹ̀ṣẹ̀ mọ̀ nípa Zcash? Bẹ̀rẹ̀ pẹ̀lú [Kí ni ZEC àti Zcash](/start-here/what-is-zec-and-zcash), [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools), àti [zk-SNARKs](/zcash-tech/zk-snarks), lẹ́yìn náà padà síbí.
 
 ![Shielded voting flow: a voter proves their Ironwood balance at a snapshot, casts an encrypted ballot split into shares, which are homomorphically tallied and then threshold-decrypted into totals only](/content-images/shielded-voting-flow.webp)
 
-## Kí nìdí tí ìdìbò ìkọ̀kọ̀ fi ṣòro
+## Ní ṣókí
 
-Idibo oni-owo to dara fẹ nkan mẹrin ni ẹẹkan, ati awọn ọna ti o han gbangba lati jẹ ki wọn ja ara wọn.
+<FaqGlance items='[{"label":"Kí ni","text":"Ìdìbò àṣírí tí ìwọ̀n rẹ dá lórí ìní àwọn olówó ZEC tí a dáàbò bò"},{"label":"Ìwọ̀n","text":"Ironwood ZEC kan ní Búlọ́ọ̀kù àwòrán ìpìlẹ̀ kan dọ́gba pẹ̀lú ìdìbò kan"},{"label":"Ẹni tó ṣe é","text":"Valar Group, lórí chain ìdìbò ọ̀tọ̀"},{"label":"Ìdìbò NU7","text":"Ìdìbò lórí ààlà NU7, tí a tẹ àbájáde jáde ní Oṣù Kẹsàn-án 2026"}]' />
 
-1. Ìwúwo nípa igi, nítorí náà dídi ZEC mú pọ̀ sí i gbé ìwúwo púpọ̀ sí i.
-2. Ìpamọ́ tí o bá fẹ́, kí ẹnikẹ́ni má baà mọ bí o ṣe dìbò.
-3. Ìpamọ́ ìwọ́ntúnwọ̀nsì, nítorí náà kò sí ẹni tí ó mọ iye tí o ní ZEC.
-4. Iye ti o tọ, ti a le ṣayẹwo ti ẹnikẹni le ṣayẹwo.
+## Àbájáde ìdìbò NU7
 
-Láti fi ìwọ̀nba ara rẹ hàn, ó dà bíi pé o nílò ìwọ̀ntúnwọ̀nsì gbogbo ènìyàn. Láti ka ìwé ìdìbò, ó dà bíi pé o nílò láti ṣí wọn. Ṣíṣe èyíkéyìí nínú àwọn ọ̀nà tí kò fi bẹ́ẹ̀ ṣe kedere ń tú gbogbo ìwífún nípa ìkọ̀kọ̀ jáde [adágún adágún tí a dáàbò bò](../using-zcash/shielded-pools) wà láti dáàbò bo, àti àwọn ìdìbò owó ìṣáájú mú kí ìwífún tó wà ní ìwọ́ntúnwọ̀nsì jáde fún ìdí yìí. Ìdìbò ààbò yanjú ìṣòro náà pẹ̀lú àwọn irinṣẹ́ kan náà tí ó ń darí ìsanwó: [àwọn ẹ̀rí àìmọ̀](../zcash-tech/zk-snarks), àwọn ohun tí kò ní ìtumọ̀, àti ìfọwọ́sowọ́pọ̀.
+Ìdìbò NU7 parí ní Oṣù Kẹsàn-án 14, 2026. Gẹ́gẹ́ bí [CoinDesk](https://www.coindesk.com/tech/2026/09/16/zcash-holders-overwhelmingly-back-faster-transactions-and-bitcoin-style-halvings) ṣe sọ, nǹkan bí 2.4 mílíọ̀nù ZEC ló kópa, èyí tó fẹ́rẹ̀ẹ́ tó ìdá méjì nínú mẹ́ta ti 3.6 mílíọ̀nù ZEC tó lẹ́tọ̀ọ́ sí ìdìbò ní àkókò àwòrán ìpìlẹ̀. Èyí ga púpọ̀ ju ààlà ìkópa tó kéré jù, tó jẹ́ 1,000,000 ZEC.
 
-## Ìmọ̀lára: àpótí ìdìbò tí ó ṣe pàtàkì sí ara rẹ̀
+| Ìbéèrè | Àbájáde |
+|---|---|
+| Àkókò Búlọ́ọ̀kù | 99.9% fọwọ́ sí dídín in kù láti ìṣẹ́jú-àáyá 75 sí 25 |
+| Halving | 98.9% dìbò láti pa halving bí ti bitcoin mọ́ dípò lílo ìtẹ̀jáde owó tó túbọ̀ rọrùn |
+| Ṣíṣàtúnpín Owó Nẹ́tíwọ́ọ̀kì (Ètò Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì) | 96.6% dìbò láti sún ṣíṣàtúnpín Owó Nẹ́tíwọ́ọ̀kì tí a kó jọ sí Oṣù Kejì 2031 |
+| Àkókò NU7 | Nǹkan bí 99.3% dìbò láti ṣe NU7 ní kíákíá bí ó ti ṣeé ṣe, kí a sì yọ gbogbo ohun èlò tí kò bá ti ṣetán ní àkókò òpin Oṣù Kẹsàn-án 30 kúrò |
+| Sprout | Àwọn olùdìbò ṣe àtìlẹ́yìn fún dídá àwọn Ìṣípò Owó Sprout dúró (a kò ròyìn ìdá ogorun kan) |
 
-> Àpótí ìdìbò tó ní ààbò máa ń jẹ́ kí o ka ohun tó bá kọjá nínú àpò ìfowópamọ́ láìrí ohun tó wà nínú rẹ̀. Àpótí ìdìbò tó ní ààbò máa ń lọ síwájú: ó máa ń kó àwọn ìdìbò tó ní èdìdì jọ láìsí ṣí wọn rárá.
+[Decrypt](https://decrypt.co/378460/zcash-closes-on-1400-after-coinholders-vote-to-keep-bitcoin-style-halvings) ròyìn àwọn àbájáde kan náà, ó sì ṣàkíyèsí pé àwọn ìgbìmọ̀ ìmọ̀ràn ti fẹ́ kí ṣíṣàtúnpín Owó Nẹ́tíwọ́ọ̀kì bẹ̀rẹ̀ ṣáájú. NU7 bẹ̀rẹ̀ iṣẹ́ ní Oṣù kọkànlá 6, 2026, pẹ̀lú àfojúsùn Búlọ́ọ̀kù ìṣẹ́jú-àáyá 25 àti pípín Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó tó ń kó owó pamọ́ sínú àkójọpọ̀ ìpamọ́ tí yóò bẹ̀rẹ̀ ní nǹkan bí Oṣù Kejì 2031 ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)). Wo [NU7](/start-here/network-upgrades) fún ìmúdójúìwọ̀n náà fúnra rẹ̀.
 
-Fojú inú wo àpótí ìdìbò kan tí ó ní agbára mẹ́ta tí kò wọ́pọ̀. Ó lè fi àpò ìwé tí a ti dì mọ́ iye tí ó ń lọ láìsí ṣí i. Àwùjọ àwọn aláṣẹ kan, tí kò sí ẹni tí ó mú kọ́kọ́rọ́ náà, ló máa fi àròpọ̀ gbogbo rẹ̀ hàn lẹ́yìn náà. Kí o tó fi àpò ìwé kan sínú rẹ̀, o fi ìdákẹ́jẹ́ẹ́ fihàn pé o di ZEC mú ní àkókò tí ó ti kọjá tí o sì kò tíì dìbò, láìfi àwọn owó tí ó jẹ́ tìrẹ hàn. Gbogbo ohun tí ó wà ní ìsàlẹ̀ yìí ni bí a ṣe ṣe àpótí náà ní gidi.
+## Ìdí tí ìdìbò àṣírí fi ṣòro
 
-## Àǹfààní àti àwòrán náà
+Ìdìbò àwọn oní Àpò Owó tó dára fẹ́ àwọn nǹkan mẹ́rin lẹ́ẹ̀kan náà, àwọn ọ̀nà tó rọrùn jù lọ láti ṣe é sì máa ń tako ara wọn.
 
-Yika idibo yoo ṣatunṣe giga aworan kan, bulọọki mainnet Zcash kan ṣoṣo, ati iwuwo rẹ ni iwọntunwọnsi aabo ti o le lo ninu [Ironwood](../zcash-tech/ironwood) Adagun ní ààrin náà. Òfin náà jẹ́ Ironwood ZEC kan ní àwòrán náà dọ́gba pẹ̀lú ìbò kan. Fún ìwádìí NU7 àwòrán náà jẹ́ ààrin mainnet block 3,459,350, ní nǹkan bí 24/08/2026 ní 19:00 UTC, pẹ̀lú ìdìbò ṣí sílẹ̀ títí di 14/09/2026 ní 19:00 UTC. Ọ̀nà àtijọ́ ni a ń ṣe àkóso Transparent ZEC lọ́tọ̀ọ̀tọ̀, kì í ṣe nípasẹ̀ ìlànà yìí.
+1. Fi ìwọ̀n ìdìbò mọ́ iye ohun-ìní, kí ẹni tó bá ní ZEC púpọ̀ lè ní ìwọ̀n tó pọ̀ sí i.
+2. Àṣírí ohun tí a yàn, kí ẹnikẹ́ni má mọ bí o ṣe dìbò.
+3. Àṣírí iye ohun-ìní, kí ẹnikẹ́ni má mọ iye ZEC tí o ní.
+4. Àpapọ̀ ìdìbò tó péye, tí ẹnikẹ́ni sì lè ṣàyẹ̀wò.
 
-1. Owó rẹ kì í yí padà, bẹ́ẹ̀ ni wọn kì í ti í tì í pa. Àkókò tó yẹ kó o yẹ ni a yàn, nítorí náà o lè náwó tàbí kó o gbé ZEC lọ lẹ́sẹ̀kẹsẹ̀ lẹ́yìn náà láìsí ipa lórí ìdìbò rẹ.
-2. Kò sí ìgbésẹ̀ ìforúkọsílẹ̀. Gíga fọ́tò ni gbogbo ohun tí a nílò, èyí tí ó mú kí ìlànà náà rọrùn tí kò sì ní jẹ́ kí a fi ẹni tí ó fẹ́ dìbò hàn.
+Láti fi ìwọ̀n ìdìbò mọ́ iye ohun-ìní, ó dà bíi pé o nílò láti mọ iye ohun-ìní gbogbo ènìyàn. Láti ka àwọn ìdìbò, ó dà bíi pé o nílò láti ṣí wọn. Ṣíṣe èyíkéyìí nínú àwọn nǹkan wọ̀nyí ní ọ̀nà àìfọ̀rọ̀wérọ̀ ń tú ìsọfúnni àṣírí náà payá gan-an tí [púùlù Tí a dáàbò bò](/using-zcash/shielded-pools) wà láti dáàbò bò, àwọn ìdìbò owó àtijọ́ sì tú ìsọfúnni nípa iye ohun-ìní payá nítorí èyí. Ìdìbò Tí a dáàbò bò yanjú ìjàmbá yìí pẹ̀lú àwọn irinṣẹ́ kan náà tó ń ṣiṣẹ́ fún ìsanwó Tí a dáàbò bò: [zero-knowledge proofs](/zcash-tech/zk-snarks), nullifiers, àti Ìṣàmìpamọ́.
 
-## Ṣíṣe àfihàn ìwọ̀ntúnwọ̀nsì rẹ láìṣípayá rẹ̀
+## Èrò ìpìlẹ̀: àpótí ìdìbò tó ń ka ara rẹ̀
 
-Nígbà tí o bá dìbò, àpò rẹ yóò fi ẹ̀rí àìmọ̀ hàn pé ní àwòrán rẹ, o ṣàkóso ZEC. Ó ń fi ìwọ̀n tó wúlò àti ìwọ̀n rẹ̀ hàn sí ẹ̀rọ kíkà àdáni, ṣùgbọ́n kò fi àkọsílẹ̀ hàn, kò sì ní ṣe ìṣòwò kankan lórí Zcash mainnet.
+> turnstile jẹ́ kí o ka ohun tó gba inú ibi ìpamọ́ owó kọjá láìwo inú rẹ̀. Àpótí ìdìbò Tí a dáàbò bò tún lọ jìnnà sí i: ó ń kó àwọn ìdìbò tí a fi èdìdì dì jọ láìsí ṣíṣí wọn rí.
 
-Ẹ̀rí yẹn fi hàn pé owó ìdìbò tó wà lórí ẹ̀wọ̀n ìdìbò tó dọ́gba pẹ̀lú ìwọ̀n ìṣàfihàn rẹ, tó jẹ́ ti kọ́kọ́rọ́ ìdìbò tuntun tí àpò ìpamọ́ rẹ ń mú wá fún ìyípo yìí. Nítorí pé kọ́kọ́rọ́ náà jẹ́ tuntun tí kò sì ní ìsopọ̀ mọ́ àdírẹ́sì Zcash rẹ, kò sí ohun tó wà lórí ẹ̀wọ̀n ìdìbò tó lè tọ́ka sí àwọn àkọsílẹ̀ gidi rẹ. Ìdámọ̀ rẹ lórí ẹ̀wọ̀n àti ìdìbò rẹ kò ṣeé so pọ̀ mọ́ra nípasẹ̀ ìkọ́lé.
+Fojú inú wo àpótí ìdìbò kan tó ní agbára àrà ọ̀tọ̀ mẹ́ta. Ó lè fi àpò ìwé tí a fi èdìdì dì kún àpapọ̀ tó ń pọ̀ sí i láìsí ṣíṣí i. Lẹ́yìn náà, ẹgbẹ́ àwọn òṣìṣẹ́, tí kò sí ẹnìkan ṣoṣo tó ní kọ́kọ́rọ́ náà, máa ṣí àpapọ̀ àbájáde ìkẹyìn nìkan payá. Kí o tó lè ju àpò ìwé sínú rẹ̀, o máa ń fi ìkọ̀kọ̀ ṣàfihàn pé o ní ZEC ní àkókò kan tó ti kọjá tí a ti pinnu, àti pé o kò tíì dìbò rí, láìfi hàn àwọn owó wo ló jẹ́ tìrẹ. Gbogbo ohun tó wà ní ìsàlẹ̀ ṣàlàyé bí wọ́n ṣe kọ àpótí yẹn gan-an.
 
-## Dídínà ìdìbò méjì, ní ìkọ̀kọ̀
+## Yíyẹ àti àwòrán ìpìlẹ̀
 
-Láti dá ẹnikẹ́ni dúró láti dìbò lẹ́ẹ̀mejì pẹ̀lú owó kan náà, ètò náà gbọ́dọ̀ jẹ́rìí sí i pé àwọn àkọsílẹ̀ tó wà lẹ́yìn owó rẹ kò ná ní àwòrán náà. Lórí mainnet, èyí ni a ń ṣe nípa ṣíṣí àkọsílẹ̀ aláìlóye, àmì tí a fi ń ná owó rẹ̀, èyí tí gbogbo àwọn nódù ń ṣàyẹ̀wò fún àtúnlò. Ṣùgbọ́n ṣíṣí àkọsílẹ̀ aláìlóye rẹ níbí yóò so ìwé ìdìbò rẹ pọ̀ mọ́ àkọsílẹ̀ rẹ.
+Ìpele ìdìbò máa ń pinnu gíga àwòrán-ìgbà kan, Búlọ́ọ̀kù mainnet kan ṣoṣo ti Zcash, ìwọ̀n ìdìbò rẹ sì jẹ́ ìwọ̀ntúnwọ̀nsì owó tí o lè ná, tí a dáàbò bò, nínú Púùlù [Ironwood](/zcash-tech/ironwood) ní Búlọ́ọ̀kù yẹn. Òfin náà rọrùn: Ironwood ZEC kan ní àkókò àwòrán-ìgbà kan dọ́gba pẹ̀lú ìdìbò kan. Fún ìdìbò ààlà NU7, àwòrán-ìgbà náà jẹ́ Búlọ́ọ̀kù mainnet 3,459,350, ní nǹkan bí 19:00 UTC ní August 24, 2026, ìdìbò sì ṣí títí di 19:00 UTC ní September 14, 2026. Owó tí a lè ná, tí a dáàbò bò, nìkan ni a kà, nítorí náà ZEC Gbangba kò kópa.
+
+1. Owó rẹ kì í rìn, bẹ́ẹ̀ ni a kì í ti í pa mọ́. A pinnu ẹni tó lẹ́tọ̀ọ́ sí ìdìbò ní àkókò àwòrán ìpìlẹ̀, nítorí náà o lè ná tàbí gbé ZEC lẹ́sẹ̀kẹsẹ̀ lẹ́yìn náà láìní ipa lórí ìdìbò rẹ.
+2. Kò sí ìgbésẹ̀ ìforúkọsílẹ̀. Gíga àwòrán ìpìlẹ̀ nìkan ni a nílò, èyí tó mú kí ìlànà náà rọrùn, tó sì yẹra fún ṣíṣí ẹni tó fẹ́ dìbò payá.
+
+## Ṣíṣe àfihàn iye owó rẹ láìṣí i payá
+
+Nígbà tí o bá dìbò, Àpò Owó rẹ máa ṣe zero-knowledge proof tó fi hàn pé ní àkókò àwòrán ìpìlẹ̀, o ló nǹkan bí ZEC Tí a dáàbò bò tí a kò tíì ná. Ó jẹ́rìí fún ẹ̀rọ ìṣírò àṣírí pé iye owó náà bófin mu àti pé ó tóbi tó, ṣùgbọ́n kò ṣí àwọn Ẹyọ-owó payá, bẹ́ẹ̀ ni kò ṣe Ìṣípò Owó kankan lórí mainnet Zcash.
+
+proof yẹn ṣẹ̀dá owó ìdìbò lórí chain ìdìbò tó dọ́gba pẹ̀lú iye owó rẹ ní àkókò àwòrán ìpìlẹ̀. Bọtìnì ìdìbò tuntun tí Àpò Owó rẹ ṣe fún ìpele yìí nìkan ló ní owó yẹn. Nítorí pé bọtìnì náà jẹ́ tuntun, tí kò sì so mọ́ àwọn àdírẹ́sì Zcash rẹ, kò sí ohun tó wà lórí chain ìdìbò tó lè tọpinpin rẹ̀ padà sí àwọn Ẹyọ-owó gidi rẹ. Nípasẹ̀ bí wọ́n ṣe ṣe é ni a kò fi lè so ìdánimọ̀ rẹ lórí chain mọ́ ìdìbò rẹ.
+
+## Dídènà ìdìbò ju ẹ̀ẹ̀kan lọ ní ìkọ̀kọ̀
+
+Láti dènà ẹnikẹ́ni kí ó má bàa dìbò lẹ́ẹ̀mejì pẹ̀lú àwọn owó kan náà, ètò náà gbọ́dọ̀ jẹ́rìí pé a kò ná àwọn Ẹyọ-owó tó wà lẹ́yìn iye owó rẹ ní àkókò àwòrán ìpìlẹ̀. Lórí mainnet, a máa ń ṣí nullifier Ẹyọ-owó kan payá, àmì àrà ọ̀tọ̀ tó fi hàn pé a ti ná án, àwọn Nódù Kíkún sì máa ń ṣàyẹ̀wò pé a kò tún lò ó. Ṣùgbọ́n ṣíṣí nullifier rẹ payá níbí yóò so ìdìbò rẹ mọ́ àwọn Ẹyọ-owó rẹ tààrà.
 
 ![Private double-vote prevention: instead of revealing a nullifier, the wallet uses Private Information Retrieval to fetch proof material while hiding which nullifier it asked about, then proves the note was unspent](/content-images/shielded-voting-pir.webp)
 
-Nítorí náà, ìlànà náà fi hàn pé ó yàtọ̀ sí èyí ní ìkọ̀kọ̀. Ó kọ́ àkójọ gbogbo ohun tí ó lè fa àléébù tí a ti lò tẹ́lẹ̀ gẹ́gẹ́ bí àwòrán náà, àpò owó rẹ sì fi hàn pé kò sí ohun tí ó lè fa àléébù tí ó wà nínú àkọsílẹ̀ náà, èyí tí ó fi hàn pé owó náà kò ná láìsí pé a fi àmì tí ó jẹ́ hàn.
+Nítorí náà, ìlànà náà ń fi òdìkejì rẹ̀ hàn ní ìkọ̀kọ̀. Ó ṣe àkójọ gbogbo nullifier tí a ti lò títí dé àkókò àwòrán ìpìlẹ̀, Àpò Owó rẹ sì fi hàn ní zero-knowledge pé nullifier Ẹyọ-owó rẹ kò sí nínú àkójọ náà. Èyí fi hàn pé a kò tíì ná Ẹyọ-owó náà láìṣí Ẹyọ-owó tó jẹ́ payá.
 
-Iṣoro kan ṣì wà níbẹ̀. Gbígbà apá tí a nílò nínú àkójọ náà láti ọ̀dọ̀ olupin kan yóò fi ohun tí ó ń parẹ́ rẹ hàn fún olupin náà, àkójọ gbogbo rẹ̀ sì tóbi, ó tó nǹkan bí 2 GB fún dátà Orchard-era àti pé ó tóbi jù bí Zcash ṣe ń pọ̀ sí i. [Ìgbàpadà Ìwífún Àdáni](../zcash-tech/private-information-retrieval) (PIR) yanjú méjèèjì: àpò rẹ máa ń gba dátà tí ó nílò gan-an nígbà tí ó ń fi àwọn dátà tí ó béèrè fún pamọ́ ní ọ̀nà ìkọ̀kọ̀. A máa ń ṣàyẹ̀wò àbájáde náà pẹ̀lú àkópọ̀ àkójọ àwọn ohun tí kò ní ìtumọ̀, nítorí náà olupin aláìṣòótọ́ kò lè ṣe àbájáde èké.
+Ìṣòro kan ṣì wà. Gbigba apá àkójọ tí o nílò láti ọ̀dọ̀ server yóò ṣí nullifier rẹ payá fún server náà, àkójọ náà sì tóbi. [Ìgbàpadà Ìsọfúnni Àdáni](/zcash-tech/private-information-retrieval) (PIR) yanjú àwọn ìṣòro méjèèjì: Àpò Owó rẹ máa gba ìsọfúnni tó nílò gan-an, nígbà tí ó ń fi Ìṣàmìpamọ́ pamọ́ ohun tí ó béèrè fún. A máa ń ṣàyẹ̀wò àbájáde náà lòdì sí àkótán àkójọ nullifier tí a tẹ̀ jáde, nítorí náà server aláìṣòótọ́ kò lè ṣe àbájáde èké.
 
-## Síṣe ìdìbò tí a fi àkọpamọ́ ṣe
+## Sísọ ìdìbò ìṣàmìpamọ́
 
-Fún ìbéèrè kọ̀ọ̀kan, àpò rẹ ṣe àwọn nǹkan mẹ́ta.
+Fún ìbéèrè kọ̀ọ̀kan, Àpò Owó rẹ máa ṣe nǹkan mẹ́ta.
 
-1. Ó ń fi ìdìbò rẹ sí ìgbìmọ̀ kíkà nípa lílo ìfipamọ́ homomorphic, irú ìfipamọ́ tí a lè fi àwọn ìkọ̀wé ìpamọ́ pọ̀ láìsí ìyípadà. Èyí ni ohun tí ó ń jẹ́ kí àpótí náà ní gbogbo ìdìbò tí kò lè kà.
-2. Ó pín ìbò rẹ sí ìpín mẹ́rìndínlógún ọ̀tọ̀ọ̀tọ̀, débi pé ìgbìmọ̀ alábáṣepọ̀ pàápàá yóò ṣòro láti tún kó iye tí ẹnìkan kan fi dìbò fún jọ.
-3. Ó máa ń fi àwọn ìpín wọ̀nyẹn ránṣẹ́ ní àkókò tí a kò ṣe pàtó nípasẹ̀ ọ̀pọ̀lọpọ̀ àwọn olupin, nítorí náà, olùwòye kò lè mọ̀ pé ìpín náà jẹ́ ti olùdìbò kan náà nígbà tí wọ́n bá dé.
+1. Ó máa fi Ìṣàmìpamọ́ ṣàmì sí ìwọ̀n ìdìbò rẹ fún ìgbìmọ̀ ìṣírò nípa lílo Ìṣàmìpamọ́ homomorphic, irú Ìṣàmìpamọ́ kan tí ó jẹ́ kí a lè kó ciphertext jọ láìṣí wọn. Èyí ló ń jẹ́ kí àpótí náà kó àwọn ìdìbò jọ láìka wọn.
+2. Ó máa pín ìdìbò rẹ sí àwọn share ọ̀tọ̀ọ̀tọ̀ 16, kí ó lè ṣòro fún ìgbìmọ̀ tí gbogbo ọmọ ẹgbẹ́ rẹ̀ bá ń fọwọ́sowọ́pọ̀ pàápàá láti tún iye ìdìbò ẹnìkan ṣoṣo kó jọ.
+3. Ó máa fi àwọn share náà ránṣẹ́ ní àwọn àkókò tí a yàn ní àìròtẹ́lẹ̀ nípasẹ̀ ọ̀pọ̀ server, kí olùṣọ̀kan má lè mọ̀ pé àwọn share náà jẹ́ ti olùdìbò kan náà nípa àkókò tí wọ́n dé.
 
-Ìpín kọ̀ọ̀kan ní ẹ̀rí àìmọ̀ tirẹ̀ pé ó jẹ́ ìwé ìdìbò tó tọ́, nítorí náà kò sí ẹni tó lè fi àwọn ìdìbò tí kò ní àtìlẹ́yìn kún un. Àwọn ìpín tí a ti fìdí rẹ̀ múlẹ̀ ni a fi kún iye ìṣiṣẹ́ tí a fi ìkọ̀kọ̀ kún fún ìdáhùn tí o yàn.
+Share kọ̀ọ̀kan ní zero-knowledge proof tirẹ̀ tó fi hàn pé ó jẹ́ apá tó bófin mu ti ìdìbò tó péye, nítorí náà kò sí ẹni tó lè fi ìdìbò tí kò ní ìtìlẹ́yìn kún un. A máa ń fi homomorphic kó àwọn share tí a ti ṣàyẹ̀wò jọ sínú àpapọ̀ ìṣàmìpamọ́ tó ń pọ̀ sí i fún ìdáhùn tí o yàn.
 
-## Kíkà láìsí ìdìbò kankan
+## Ṣíṣírò láìṣí ìdìbò kankan
 
-Àwọn aláṣẹ ìdìbò tí a pín káàkiri ló ń ṣe ìkà náà: ó kéré tán àwọn olùfọwọ́sowọ́pọ̀ ìdìbò mẹ́wàá, kò sí ẹnìkan nínú wọn tí ó lè fa ohunkóhun yọ. Ní ìbẹ̀rẹ̀ ìyípo kan, wọ́n papọ̀ ṣe ayẹyẹ ìṣẹ̀dá àmì-ìdámọ̀ràn kan tí ó ń ṣe kọ́kọ́rọ́ ìkọ̀kọ̀ tí kọ́kọ́rọ́ ìkọ̀kọ̀ tí ó báramu rẹ̀ pín sí gbogbo wọn, tí a kò sì kó jọ síbì kan.
+Aláṣẹ ìdìbò oníṣọ̀kan ló ń ṣe ìṣírò náà: ó kéré tán àwọn olùfọwọ́sí chain ìdìbò 10, tí kò sí ẹnìkan ṣoṣo nínú wọn tó lè ṣí Ìṣàmìpamọ́ ohunkóhun. Ní ìbẹ̀rẹ̀ ìpele kan, wọ́n máa ń ṣe ayẹyẹ ìṣẹ̀dá bọtìnì papọ̀, èyí tó máa ń ṣẹ̀dá bọtìnì Ìṣàmìpamọ́ kan, tí bọtìnì ìṣí tí ó bá a mu sì máa ń pín sí gbogbo wọn, tí a kò sì kó jọ sí ibì kan.
 
-> Kò sí aláṣẹ kan ṣoṣo tó gbé kọ́kọ́rọ́ náà. Àpótí náà máa ń ṣí nígbà tí ìdá méjì nínú mẹ́ta wọn bá yí kọ́kọ́rọ́ wọn papọ̀, àti nígbà náà gbogbo rẹ̀ ló máa ń fi hàn.
+> Kò sí òṣìṣẹ́ kan ṣoṣo tó ní kọ́kọ́rọ́ náà. Àpótí náà kì í ṣí títí tí ìdá méjì nínú mẹ́ta wọn yóò fi yí àwọn kọ́kọ́rọ́ wọn papọ̀; bó tilẹ̀ jẹ́ pé wọ́n bá ṣe bẹ́ẹ̀, àpapọ̀ àbájáde nìkan ni yóò ṣí payá.
 
-Nígbà tí ìyípo náà bá parí, gbogbo àròpọ̀ ìkọ̀kọ̀ náà ti wà láti inú àfikún homomorphic tí ó wà lókè yìí. Olùṣàyẹ̀wò kọ̀ọ̀kan ń tẹ ìkọ̀kọ̀ díẹ̀ jáde pẹ̀lú ẹ̀rí tí ó ṣe kedere. Nígbà tí ó kéré tán ìdá méjì nínú mẹ́ta bá ti fi kún un, àwọn ẹ̀yà wọn yóò para pọ̀ di ìdìpọ̀ ìkọ̀wé ìkẹyìn fún ìbéèrè kọ̀ọ̀kan, a kò sì ní ṣe ìkọ̀kọ̀ mìíràn mọ́. Gbogbo nódù tí ó pé pérépéré lè ṣàyẹ̀wò ẹ̀rí ìṣọ̀kan náà, kí gbogbo ènìyàn lè fìdí ìkà náà múlẹ̀ láìgbẹ́kẹ̀lé àwọn olùṣàyẹ̀wò náà.
+Nígbà tí ìpele náà bá parí, àpapọ̀ àbájáde ìṣàmìpamọ́ ti wà tẹ́lẹ̀ láti inú kíkó homomorphic tí a ṣe lókè. Olùfọwọ́sí kọ̀ọ̀kan máa tẹ ìṣí apá kan jáde pẹ̀lú proof tó fi hàn pé ó ṣí i lọ́nà tó péye. Nígbà tí ó bá kéré tán ìdá méjì nínú mẹ́ta bá ti kópa, a máa so àwọn apá wọn pọ̀ láti gba àpapọ̀ ìdìbò tó ṣeé kà fún ìbéèrè kọ̀ọ̀kan; kò sì sí ohun mìíràn tí a máa ṣí rí. Nódù Kíkún èyíkéyìí lè ṣàyẹ̀wò proof àpapọ̀ tó fi hàn pé ìṣírò náà tọ́, kí gbogbo ènìyàn lè jẹ́rìí sí i láìgbẹ́kẹ̀ lé àwọn olùfọwọ́sí.
 
-## Ta ló ń ṣiṣẹ́ rẹ̀, àti ohun tí wọn kò lè ṣe
+## Ẹni tó ń ṣiṣẹ́ ètò náà àti ohun tí wọn kò lè ṣe
 
-Apẹẹrẹ naa ya awọn ipa meji sọtọ ki ko si ẹgbẹ ti o ni agbara pupọ ju.
+Apẹrẹ náà ya ipa méjì sọ́tọ̀ kí ẹgbẹ́ kankan má bàa ní agbára tó pọ̀ jù.
 
 ![Separation of powers: a coordinator multisig sets which questions appear but cannot see votes, while a validator set counts but cannot read individual ballots or forge a tally](/content-images/shielded-voting-roles.webp)
 
-Àwọn olùdarí multisig jẹ́ ẹgbẹ́ méjì nínú márùn-ún pẹ̀lú àwọn aṣojú láti Project Tachyon, [Zcash Foundation](../zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](../zcash-organizations/shielded-labs), àti Valar Group. Ó ń pinnu àwọn ìbéèrè tí ó dé ẹ̀wọ̀n náà, ó sì ń jẹ́rìí sí kọ́kọ́rọ́ ìkọ̀kọ̀ gbogbo ìpele náà, ṣùgbọ́n kò lè rí, yí padà, tàbí dí ìbò ẹnìkọ̀ọ̀kan. Ẹnikẹ́ni tí kò bá fẹ́ràn àwọn ìbéèrè náà lè ṣiṣẹ́ ẹ̀wọ̀n ìdìbò tirẹ̀, nítorí pé sọ́fítíwọ́ọ̀dù náà ṣí sílẹ̀ tí kò sì ní àṣẹ.
+Ìgbìmọ̀ multisig olùṣọ̀kan jẹ́ ẹgbẹ́ 2-of-5 pẹ̀lú àwọn aṣojú láti Project Tachyon, [Zcash Foundation](/zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](/zcash-organizations/shielded-labs), àti Valar Group. Ó pinnu àwọn ìbéèrè tó máa dé orí chain, ó sì jẹ́rìí sí bọtìnì Ìṣàmìpamọ́ fún ìpele kọ̀ọ̀kan, ṣùgbọ́n kò lè rí, yí padà, tàbí dí àwọn ìdìbò ẹnìkọ̀ọ̀kan lọ́wọ́. Ẹnikẹ́ni tí kò bá fẹ́ràn àwọn ìbéèrè náà lè ṣiṣẹ́ chain ìdìbò tirẹ̀, nítorí pé software náà ṣí sí gbogbo ènìyàn, ó sì jẹ́ Láìnílò àṣẹ.
 
-Àwọn olùdásílẹ̀ ni ó kéré tán àwọn nódù mẹ́wàá tí ó ní kọ́kọ́rọ́ ìdènà ìpínyà tí wọ́n sì ń ṣe ìdènà ìdènà. Wọn kò le ṣe ìdènà ìdìbò kọ̀ọ̀kan tàbí ṣe ìdìrò èké, nítorí pé gbogbo ìdènà ìdènà ń ní ẹ̀rí ìtọ́sọ́nà gbogbogbòò.
+Àwọn olùfọwọ́sí ni ó kéré tán àwọn nódù 10 tó ní bọtìnì ìṣí tí a pín, tí wọ́n sì ń ṣe ìṣí nípa ààlà. Wọn kò lè ṣí ìdìbò ẹnìkọ̀ọ̀kan tàbí dá àpapọ̀ àbájáde èké sílẹ̀, nítorí gbogbo ìṣí ní proof ìṣí tó péye tí gbogbo ènìyàn lè rí.
 
-## Kí ni iye owó náà jẹ́ fún
+## Ète ààlà ìkópa
 
-Àwọn olùṣètò gbé ààlà ìkópa kalẹ̀: a máa ń wo àwọn èsì ìwádìí náà gẹ́gẹ́ bí aṣojú àwọn oní-ìnáwó nìkan tí ó bá kéré tán 1,000,000 ZEC bá kópa nínú ó kéré tán ìbéèrè kan, pẹ̀lú àwọn ìfàsẹ́yìn. Àkójọpọ̀ náà kò ní ìbéèrè kankan, a kò sì lò ó fún ìbéèrè kọ̀ọ̀kan. Ó jẹ́ àyẹ̀wò kan ṣoṣo lórí gbogbo ìwádìí náà, nítorí náà a máa ń gba èsì náà ní pàtàkì nígbà tí iye ZEC tó pọ̀ bá fara hàn. Ní ìsàlẹ̀ ìpele yẹn, a kò kà èsì náà sí àmì tó ní ìtumọ̀.
+Àwọn olùṣètò máa ń ṣètò ààlà ìkópa: a kà àbájáde ìdìbò sí aṣojú àwọn oní Àpò Owó nìkan bí ó bá kéré tán 1,000,000 ZEC bá kópa nínú ó kéré tán ìbéèrè kan, títí kan àwọn tí kò dìbò. Ààlà ìkópa náà kì í pinnu ìbéèrè kankan, a kì í sì lò ó lọ́tọ̀ọ̀tọ̀ fún ìbéèrè kọ̀ọ̀kan. Ìṣàyẹ̀wò kan ṣoṣo ni fún gbogbo ìdìbò náà, nítorí náà a máa ń gba àbájáde kan ní pàtàkì nígbà tí iye ZEC tó pọ̀ bá kópa. Bí ó bá kéré sí ààlà yẹn, a kì í ka àbájáde náà sí àmì tó ní ìtumọ̀.
 
-## Ohun ti ilana yii ko daabobo lodi si
+## Ohun tí ìlànà yìí kò dáàbò bò kúrò lọ́wọ́ rẹ̀
 
-Jíjẹ́ kí a mọ àwọn ẹ̀gbẹ́ rẹ̀ dáadáa jẹ́ ara òye nípa àwòrán náà.
+Lílóye ààlà ìlànà náà ṣe pàtàkì fún òye rẹ̀.
 
-1. Ó jẹ́ àmì, kìí ṣe ìpinnu tó gbọ́dọ̀ wà ní ìkáwọ́. Ìwádìí àwọn tó ní owó èrè ń wọn ìmọ̀lára tí wọ́n gbé ka orí igi, ó sì ń gbé e kalẹ̀ sí ohun Zcash's ṣe déédéé [ilana iṣakoso](../zcash-community/zcash-governance) dípò kí a rọ́pò rẹ̀.
-2. Ó ní ìwọ̀n owó, nítorí náà ipa máa ń tẹ̀lé àwọn ohun tí wọ́n ní. Ìjàkadì tó kéré síi lè mú kí àwọn ènìyàn tó ń kópa pọ̀ sí i, ṣùgbọ́n kò yí ìṣọ̀kan ZEC.
-3. Olùdarí multisig ni ó ṣètò ètò náà, èyí tí ó yan àwọn ìbéèrè tí ó fara hàn. Kò lè kan ìdìbò, ẹnikẹ́ni sì lè ṣiṣẹ́ ẹ̀wọ̀n tí ó ń díje, ṣùgbọ́n ṣíṣe ètò ṣì jẹ́ ibi tí a lè darí rẹ̀.
-4. Kíkà owó nílò àwọn olùṣàyẹ̀wò lórí ayélujára. Ṣíṣe àkọsílẹ̀ owó náà nílò ó kéré tán ìdá méjì nínú mẹ́ta wọn láti fọwọ́sowọ́pọ̀, nítorí náà, ìdádúró ńlá tàbí ìkọ̀sílẹ̀ tí a ṣètò lè fa àbájáde kan.
-5. Ìwọ̀n ìpamọ́ lábẹ́ ìfọwọ́sowọ́pọ̀ pípé jẹ́ ààbò jíjinlẹ̀, kìí ṣe ìlànà. Tí gbogbo ìgbìmọ̀ bá tún kọ́kọ́rọ́ náà kọ́ ní ìkọ̀kọ̀, pípín ìpínkiri àti fífi sílẹ̀ ní àkókò ni ohun tí ó ń dáàbò bo ìwọ́ntúnwọ̀nsì rẹ, àwọn apẹ̀ẹrẹ sì gbà pé àwọn wọ̀nyí kò lágbára lábẹ́ ìfọwọ́sowọ́pọ̀. Ìṣàyẹ̀wò ìrìnnà tí ó lọ́ra jẹ́ ewu tí ó kù.
-6. Àwọn ẹ̀yà ara tí ń gbéra ju àwọn ẹ̀yà ara àtijọ́ lọ. Àwọn ẹ̀yà ara PIR, àwọn ẹ̀yà ara ìfiránṣẹ́, kọ́kọ́rọ́ ìdìbò tuntun, àti àwọn ẹ̀rí ìpele púpọ̀ jẹ́ ibi tí àwọn àṣìṣe tàbí àṣìṣe ìṣètò lè fara hàn. Ètò náà jẹ́ orísun ṣíṣí sílẹ̀ àti pé a ti ṣe àyẹ̀wò àwọn ẹ̀yà ara fúnra wọn, èyí tí ó ń ṣàkóso ewu náà dípò kí ó mú un kúrò.
+1. Ó jẹ́ àmì, kì í ṣe ìpinnu tó di dandan. Ìdìbò àwọn oní Àpò Owó ń wọn èrò tí ìwọ̀n rẹ dá lórí iye ohun-ìní, ó sì ń ṣèrànwọ́ fún ìlànà Zcash tó wọ́pọ̀ ti [ìṣàkóso](/zcash-community/zcash-governance) dípò kí ó rọ́pò rẹ̀.
+2. Ìwọ̀n ìdìbò rẹ dá lórí iye owó, nítorí náà agbára ń tẹ̀ lé iye ohun-ìní. Dídín ìṣòro kù lè mú kí àwọn ènìyàn púpọ̀ sí i kópa, ṣùgbọ́n kò yí bí ZEC ṣe pọ̀ sí ọwọ́ àwọn díẹ̀ padà.
+3. Ìgbìmọ̀ multisig olùṣọ̀kan ló ṣètò ètò àwọn ìbéèrè, ó sì yan àwọn tó máa fara hàn. Kò lè fọwọ́ kan àwọn ìdìbò, ẹnikẹ́ni sì lè ṣiṣẹ́ chain tó ń díje, ṣùgbọ́n ṣíṣètò àwọn ìbéèrè ṣì jẹ́ orísun agbára kan.
+4. Ìṣírò nílò kí àwọn olùfọwọ́sí wà lórí ayélujára. Láti ṣe àpapọ̀ àbájáde, ó kéré tán ìdá méjì nínú mẹ́ta wọn gbọ́dọ̀ fọwọ́sowọ́pọ̀, nítorí náà ìjákulẹ̀ ńlá tàbí kí wọ́n kọ̀ láti kópa ní ìṣọ̀kan lè fa àbájáde náà sẹ́yìn.
+5. Àṣírí iye ohun-ìní nígbà tí gbogbo ọmọ ẹgbẹ́ bá ń fọwọ́sowọ́pọ̀ jẹ́ ààbò tó ní ọ̀pọ̀ ìpele, kì í ṣe òfin tí a ti fi ẹ̀rí múlẹ̀. Bí gbogbo ìgbìmọ̀ náà bá tún kọ́kọ́rọ́ náà kó jọ ní ìkọ̀kọ̀, pípín àwọn share àti fífi wọn ránṣẹ́ ní àkókò tó yàtọ̀ ló ń dáàbò bo iye ohun-ìní rẹ; àwọn apẹ̀ẹrẹ náà sì jẹ́wọ́ pé ààbò wọ̀nyí rọ̀ díẹ̀ sí i nígbà tí wọ́n bá fọwọ́sowọ́pọ̀. Ṣíṣàyẹ̀wò ìrìnàjò ìsọfúnni ní ọ̀nà tó lọ́gbọ́n ṣì jẹ́ ewu tó kù.
+6. Ó ní àwọn ẹ̀yà tó ń ṣiṣẹ́ pọ̀ sí i ju ti àpẹrẹ àtijọ́ lọ. Àwọn server PIR, àwọn server fífi ìdìbò ránṣẹ́, bọtìnì ìdìbò tuntun, àti àwọn proof onípele púpọ̀ lè ní àṣìṣe tàbí ètò tí kò tọ́. Kódù orísun ètò náà ṣí sí gbogbo ènìyàn, a sì ti jẹ́ kí àwọn òmìnira ṣàyẹ̀wò àwọn apá rẹ̀, èyí tó ń ṣàkóso ewu náà dípò píparẹ́ rẹ̀.
 
-Ohun tí ó ń dáàbò bò, ní agbára àti ní ọ̀nà tí ó dájú, ni àwọn nǹkan méjì tí ó ṣe pàtàkì jùlọ: ìdìbò rẹ kò lè ní ìsopọ̀ pẹ̀lú ìdámọ̀ rẹ, àti pé àpapọ̀ ìkẹyìn nìkan ni a máa ń ṣí payá.
+Ohun méjì tó ṣe pàtàkì jù tí ó dáàbò bò dáadáa, tí a sì lè ṣàyẹ̀wò ni pé: A kò lè so ìdìbò rẹ mọ́ ìdánimọ̀ rẹ, àpapọ̀ àbájáde ìkẹyìn nìkan ló sì máa ń ṣí payá.
 
-## Ìwé Àlàyé
+## Àkójọ ọ̀rọ̀ pàtàkì
 
-| Àkókò ìgba | Ìtumọ̀ Gẹ̀ẹ́sì lásán |
+| Ọ̀rọ̀ | Ìtumọ̀ rẹ̀ ní èdè rọrùn |
 |---|---|
-| Voting chain | Blockchain lọtọ kan, ti Valar Group, ti o n ṣe ibo naa; awọn akọsilẹ Zcash rẹ kii yoo lọ si i rara |
-| Snapshot height | Àkọsílẹ̀ pàtàkì tí ìwọ̀n rẹ̀ tó wà ní ìpele ìdìbò (block 3,459,350 fún ìdìbò NU7) |
-| Nullifier | Àmì owó tí a fi pamọ́ sí ìwé àkọsílẹ̀ kan àrà ọ̀tọ̀; fífi hàn pé yóò so ìdìbò pọ̀ mọ́ ìwé àkọsílẹ̀ kan, nítorí náà ìdìbò fi hàn pé kì í ṣe ọmọ ẹgbẹ́ dípò rẹ̀ |
-| Private Information Retrieval (PIR) | Gbígbà dátà láti ọ̀dọ̀ olupin nígbàtí o ń fi dátà tí o béèrè pamọ́ |
-| Homomorphic encryption | Ìfipamọ́ tí a lè fi àwọn ìkọ̀wé ìpamọ́ tí a kò lè pa pọ̀ láìsí ìyípadà ìkọ̀kọ̀ |
-| Coordinator multisig | Ẹgbẹ́ méjì nínú márùn-ún tí ó fún ní àṣẹ láti béèrè ìbéèrè àti kọ́kọ́rọ́ yíká, ṣùgbọ́n tí kò lè rí tàbí yí ìdìbò padà |
-| Election authority | Àwọn olùdásílẹ̀ mẹ́wàá tàbí jù bẹ́ẹ̀ lọ tí wọ́n pa kọ́kọ́rọ́ ìpínyà mọ́ra, tí wọ́n sì ń fi àkọsílẹ̀ ìkẹyìn nìkan hàn |
-| Threshold decryption | N gba abajade pada nikan nigbati awọn oniwun ipin bọtini to to, nibi ida meji ninu mẹta, ba n ṣiṣẹ pọ |
-| Quorum | A ó kà sí pé iye àwọn tó kópa tó kéré jùlọ ZEC tó tó 1,000,000 fún ìdìbò náà jẹ́ aṣojú |
+| Chain ìdìbò | blockchain ọ̀tọ̀ tí Valar Group kọ́, tó ń ṣiṣẹ́ ìdìbò náà; àwọn Ẹyọ-owó Zcash rẹ kì í lọ sórí rẹ̀ |
+| Gíga àwòrán ìpìlẹ̀ | Búlọ́ọ̀kù mainnet tí iye owó rẹ̀ ń pinnu ìwọ̀n ìdìbò (Búlọ́ọ̀kù 3,459,350 fún ìdìbò NU7) |
+| Nullifier | Àmì àrà ọ̀tọ̀ tí ó fi hàn pé a ti ná Ẹyọ-owó kan; ṣíṣí i payá yóò so ìdìbò mọ́ Ẹyọ-owó náà, nítorí náà ìdìbò máa ń fi ẹ̀rí hàn pé kò sí nínú àkójọ náà dípò bẹ́ẹ̀ |
+| Ìgbàpadà Ìsọfúnni Àdáni (PIR) | Gbigba ìsọfúnni láti ọ̀dọ̀ server nígbà tí o ń fi ìsọfúnni tí o béèrè pamọ́ |
+| Ìṣàmìpamọ́ homomorphic | Ìṣàmìpamọ́ tí ó jẹ́ kí a lè kó àwọn ciphertext jọ láìṣí wọn |
+| Ìgbìmọ̀ multisig olùṣọ̀kan | Ẹgbẹ́ 2-of-5 tó ń fọwọ́ sí àwọn ìbéèrè àti bọtìnì ìpele náà, ṣùgbọ́n tí kò lè rí tàbí yí àwọn ìdìbò padà |
+| Aláṣẹ ìdìbò | Àwọn olùfọwọ́sí 10 tàbí jù bẹ́ẹ̀ lọ tó ní bọtìnì ìṣí tí a pín papọ̀, tí wọ́n sì ń ṣí àpapọ̀ àbájáde ìkẹyìn nìkan payá |
+| Ìṣí nípa ààlà | Mú àbájáde padà wá nìkan nígbà tí iye tó tó ti àwọn tó ní apá bọtìnì, ìyẹn ìdá méjì nínú mẹ́ta níbí, bá fọwọ́sowọ́pọ̀ |
+| Ààlà ìkópa | Iye ìkópa tó kéré jù, tó jẹ́ 1,000,000 ZEC, kí a tó ka ìdìbò náà sí aṣojú |
 
-## Awọn ibeere ti a maa n beere nigbagbogbo
+## Àwọn ìbéèrè tí a sábà máa ń béèrè
 
-Ṣé owó mi máa ń ṣí kiri tàbí wọ́n máa ń tii pa nígbà tí mo bá dìbò? Rárá. A máa ń wọn ìtóótun ní ibi tí wọ́n ti lè dìbò, nítorí náà, ZEC rẹ yóò dúró níbẹ̀, a ó sì lè náwó. Ìdìbò máa ń mú ẹ̀rí wá lórí ẹ̀wọ̀n ọ̀tọ̀ọ̀tọ̀, kì í ṣe ìṣòwò Zcash.
+<FaqItem q="Ṣé àwọn owó mi yóò rìn tàbí kí wọ́n tì í pa mọ́ nígbà tí mo bá dìbò?">
 
-Ǹjẹ́ ẹnikẹ́ni lè sọ bí mo ṣe dìbò tàbí iye tí mo ní? Rárá o. Àwọn ìdìbò ni a fi nkọ̀ǹpútà kọ, àpapọ̀ iye tí a sì fi nkọ̀ǹpútà kọ nìkan ni a lè fi nkọ̀ǹpútà kọ. Ìdìbò rẹ kò ní ìsopọ̀ mọ́ ìdámọ̀ rẹ, a sì pín ìwọ̀n rẹ sí ìpín mẹ́rìndínlógún tí a yàn láti dáàbò bò ó kódà lọ́wọ́ ìgbìmọ̀ tí ń dìtẹ̀.
+Rárá. A máa ń díwọ̀n ẹ̀tọ́ ìdìbò ní Búlọ́ọ̀kù àwòrán ìpìlẹ̀, nítorí náà ZEC rẹ kì í rìn, o sì ṣì lè ná a. Ìdìbò máa ń ṣe proofs lórí chain ọ̀tọ̀, kì í ṣe Ìṣípò Owó Zcash kan.
 
-Kí ló ń dá ẹnìkan dúró láti dìbò lẹ́ẹ̀mejì, tàbí láti dìbò pẹ̀lú owó tí kò ní? Ìdìbò kọ̀ọ̀kan ní ẹ̀rí tí kò ní ìmọ̀ tó péye pé ó ní ìwọ̀nba àwòrán gidi tí a kò ná, àti ẹ̀rí àìsí ọmọ ẹgbẹ́ tí ó dá lórí PIR fihàn pé owó tí ó wà ní ìsàlẹ̀ kò tíì ná, láìsí fífi àmì tí ó jẹ́ hàn.
+</FaqItem>
 
-Ta ni o ka awọn ibo naa? A pínpín ti o kere ju awọn olufisilẹ mẹwa, ti ko si ọkan ninu wọn ti o le ṣe alaye ohunkohun nikan. Ida meji ninu mẹta gbọdọ ṣiṣẹ papọ lati ṣafihan apapọ, ati pe gbogbo alaye iṣiro wa pẹlu ẹri ti o peye ni gbangba.
+<FaqItem q="Ṣé ẹnikẹ́ni lè mọ bí mo ṣe dìbò tàbí iye ohun-ìní tí mo ní?">
 
-Ṣé àbájáde náà so mọ́ ara rẹ̀? Ó jẹ́ àmì ìmọ̀lára oní-owó tí a gbé ka orí igi. Ó ń sọ fún ìjọba déédéé Zcash's dípò kí ó ṣe àtúnṣe láìfọwọ́sí.
+Rárá. A máa ń fi Ìṣàmìpamọ́ bo àwọn ìdìbò, àpapọ̀ àbájáde nìkan ni a sì máa ń ṣí. A kò lè so ìdìbò rẹ mọ́ ìdánimọ̀ rẹ, a sì pín iye ohun-ìní rẹ sí share 16 tí a fi ránṣẹ́ ní àkókò tó yàtọ̀ láti dáàbò bò ó kódà lọ́wọ́ ìgbìmọ̀ tó ń fọwọ́sowọ́pọ̀.
 
-Ṣé mo lè ṣe àyẹ̀wò èyí fúnra mi tàbí kí n ṣe àyẹ̀wò rẹ̀? Bẹ́ẹ̀ni. Valar Group ló gbé gbogbo ẹ̀rọ ìdìbò, àwọn ẹ̀rọ yíká, ètò PIR, àti àyẹ̀wò ìṣàyẹ̀wò jáde fún ẹnikẹ́ni láti ṣe àyẹ̀wò àti láti ṣiṣẹ́.
+</FaqItem>
 
-## Dán òye rẹ wò
+<FaqItem q="Kí ló ń dí ẹnikan lọ́wọ́ láti dìbò lẹ́ẹ̀mejì tàbí láti dìbò pẹ̀lú owó tí kò ní?">
 
-Tí gbogbo ìdìbò bá jẹ́ ti a fi npamọ́, tí gbogbo olùdìbò sì jẹ́ ẹni tí a kò mọ̀, báwo ni ẹnikẹ́ni ṣe lè rí i dájú pé gbogbo iye tí a tẹ̀ jáde pé ó tọ́ àti pé kò sí ẹni tí ó dìbò lẹ́ẹ̀mejì?
+Ìdìbò kọ̀ọ̀kan ní àwọn zero-knowledge proofs tó fi hàn pé ìdìbò náà ní ìtìlẹ́yìn láti ọ̀dọ̀ iye owó àwòrán ìpìlẹ̀ gidi tí a kò tíì ná, proof àìsí-nínú-àkójọ tó dá lórí PIR sì fi hàn pé a kò tíì ná Ẹyọ-owó tó wà lẹ́yìn rẹ̀, láìṣí Ẹyọ-owó náà payá.
 
-<details>
-<summary>Answer</summary>
+</FaqItem>
 
-Ẹ̀rí mẹ́ta ló ń ṣiṣẹ́ náà. Ìdìbò kọ̀ọ̀kan ní ẹ̀rí àìmọ̀ pé ó ní ìwọ̀nba àwòrán gidi, nítorí náà a kò ka àwọn ìdìbò tí kò ní àtìlẹ́yìn. Ẹ̀rí àìsí ọmọ ẹgbẹ́ tí ó dá lórí PIR fi hàn pé àkọsílẹ̀ tí ó wà lẹ́yìn rẹ̀ kò ná, èyí tí ó ń dènà ìdìbò méjì láìfi àkọsílẹ̀ náà hàn. Nígbà tí àwọn olùdámọ̀ràn bá sì ń pa gbogbo iye náà, ọ̀kọ̀ọ̀kan wọn ń tẹ ẹ̀rí tí ó tọ́ jáde, nítorí náà gbogbo nọ́ńbà tí ó kún lè jẹ́rìí sí i pé wọ́n ti pa àwọn nọ́ńbà ìkẹyìn náà rẹ́ láti inú àwọn ìdìbò tí a fi kọ̀ǹpútà pamọ́.
-</details>
+<FaqItem q="Ta ló ń ka àwọn ìdìbò?">
 
-## Àwọn ohun àlùmọ́nì
+Àwọn olùfọwọ́sí tí a pín káàkiri, tó jẹ́ ó kéré tán 10, tí kò sí ẹnìkan ṣoṣo nínú wọn tó lè ṣí Ìṣàmìpamọ́ ohunkóhun. Ìdá méjì nínú mẹ́ta wọn gbọ́dọ̀ fọwọ́sowọ́pọ̀ kí àpapọ̀ àbájáde lè ṣí payá, gbogbo ìṣí sì ní proof ìṣí tó péye tí gbogbo ènìyàn lè rí.
 
-- [Ìkéde ìdìbò Coinholder NU7 (Valar Group àti Iṣẹ́ Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - apejọ naa lẹhin ti o ṣe ayẹwo ibo naa, giga aworan, ati iṣeto naa
-- [Ẹ̀wọ̀n Ìdìbò Onígbọ̀wọ́: àwòrán ìmọ̀-ẹ̀rọ](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - kikọ ilana naa ni oju-iwe yii da lori
-- [Àwọn ìwé ìdìbò tí wọ́n dáàbò bo Valar Group](https://valargroup.gitbook.io/shielded-vote-docs) - itọkasi ti a tọju fun pq idibo
-- [Kóòdù ìdìbò àti àyẹ̀wò Valar Group (GitHub)](https://github.com/valargroup/vote-sdk) - imuse orisun-ìṣí àti àyẹ̀wò rẹ̀
+</FaqItem>
 
-## Àwọn ojú ìwé tó jọra
+<FaqItem q="Ṣé àbájáde náà di dandan?">
 
-- [Ìgbàpadà Ìwífún Àdáni](../zcash-tech/private-information-retrieval) - ilana imudaniloju ti kii ṣe ọmọ ẹgbẹ lẹhin idena ibo meji ikọkọ
-- [Ironwood](../zcash-tech/ironwood) - adágún tí a dáàbò bò tí ìwọ̀n rẹ̀ ṣe àkójọ ìdìbò
-- [zk-SNARKs](../zcash-tech/zk-snarks) - eto ẹri lẹhin iwọntunwọnsi ati awọn ẹri ẹtọ
-- [Àwọn Adágún Tí A Dáàbò Bo](../using-zcash/shielded-pools) - kini iwontunwonsi aabo jẹ ati idi ti o fi farapamọ
-- [Àkótán Ìnáwó àti Ìṣàkóso Zcash](../zcash-community/zcash-governance) - bawo ni ifihan ẹdun yii ṣe n pese sinu ilana ipinnu gbooro Zcash's
-- [Shielded Labs](../zcash-organizations/shielded-labs) - ọkan ninu awọn ọmọ ẹgbẹ marun ti oludari multisig
+Ó jẹ́ àmì èrò àwọn oní Àpò Owó, tí ìwọ̀n rẹ dá lórí iye ohun-ìní. Ó ń sọ fún ìṣàkóso Zcash tó wọ́pọ̀ dípò kí ó mú ìyípadà kan ṣẹ láìfọwọ́sí.
+
+</FaqItem>
+
+<FaqItem q="Ṣé mo lè ṣiṣẹ́ tàbí ṣàyẹ̀wò èyí fúnra mi?">
+
+Bẹ́ẹ̀ ni. Valar Group ti tẹ software chain ìdìbò náà, àwọn circuits, ètò PIR, àti olùṣàyẹ̀wò àpapọ̀ àbájáde jáde fún ẹnikẹ́ni láti ṣàyẹ̀wò àti ṣiṣẹ́.
+
+</FaqItem>
+
+## Ṣàyẹ̀wò òye rẹ
+
+**Bí gbogbo ìdìbò bá ní Ìṣàmìpamọ́, tí gbogbo olùdìbò sì jẹ́ àìlórúkọ, báwo ni ẹnikẹ́ni ṣe lè mọ̀ dájú pé àpapọ̀ àbájáde tí a tẹ̀ jáde tọ́, àti pé ẹnikẹ́ni kò dìbò lẹ́ẹ̀mejì?**
+
+Proof mẹ́ta ló ń ṣe iṣẹ́ náà. Ìdìbò kọ̀ọ̀kan ní zero-knowledge proof tó fi hàn pé ìdìbò náà ní ìtìlẹ́yìn láti ọ̀dọ̀ iye owó àwòrán ìpìlẹ̀ gidi, nítorí náà a kì í ka ìdìbò tí kò ní ìtìlẹ́yìn. Proof àìsí-nínú-àkójọ tó dá lórí PIR fi hàn pé a kò tíì ná Ẹyọ-owó tó wà lẹ́yìn ìdìbò náà, èyí tó dènà ìdìbò lẹ́ẹ̀mejì láìṣí Ẹyọ-owó náà payá. Nígbà tí àwọn olùfọwọ́sí bá ṣí àpapọ̀ àbájáde, olúkúlùkù máa tẹ proof ìṣí tó péye jáde, nítorí náà Nódù Kíkún èyíkéyìí lè jẹ́rìí pé a ṣí àwọn nọ́ńbà ìkẹyìn lọ́nà òótọ́ láti inú àwọn ìdìbò tí a fi Ìṣàmìpamọ́ bo.
+
+## Àwọn ohun èlò ìtọ́kasí
+
+- [NU7 Ìkéde Ìdìbò Àwọn Oní Àpò Owó (Valar Group àti Project Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - àkọsílẹ̀ àpérò tó ṣàlàyé ààlà ìdìbò náà, gíga àwòrán ìpìlẹ̀, àti ìtòlẹ́sẹẹsẹ àkókò
+- [Chain Ìdìbò Àwọn Oní Àpò Owó: Apẹrẹ ìmọ̀ ẹ̀rọ](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - àlàyé ìlànà tí ojú-ewé yìí dá lé lórí
+- [Valar Group Àkọsílẹ̀ ìdìbò Tí a dáàbò bò](https://valargroup.gitbook.io/shielded-vote-docs) - ìtọ́kasí tí a ń tọ́jú fún chain ìdìbò náà
+- [Valar Group Kódù ìdìbò àti àwọn àyẹ̀wò (GitHub)](https://github.com/valargroup/vote-sdk) - ìmúṣẹ orísun-ṣí àti àwọn àyẹ̀wò rẹ̀
+
+## Àwọn ojú-ewé tó jọ mọ́ ọn
+
+- [Ìgbàpadà Ìsọfúnni Àdáni](/zcash-tech/private-information-retrieval) - ọ̀nà proof àìsí-nínú-àkójọ tó ń dènà ìdìbò lẹ́ẹ̀mejì ní ìkọ̀kọ̀
+- [Ironwood](/zcash-tech/ironwood) - Púùlù Tí a dáàbò bò tí iye owó rẹ̀ ń pinnu ìwọ̀n ìdìbò
+- [zk-SNARKs](/zcash-tech/zk-snarks) - ètò proof tó wà lẹ́yìn àwọn proof iye owó àti yíyẹ
+- [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools) - ohun tí iye owó Tí a dáàbò bò túmọ̀ sí àti ìdí tí ó fi dúró ní ìpamọ́
+- [Zcash Àkótán Ìnáwó àti Ìṣàkóso](/zcash-community/zcash-governance) - bí àmì èrò yìí ṣe ń kópa nínú ètò ìpinnu gbogbogbòò ti Zcash
+- [Shielded Labs](/zcash-organizations/shielded-labs) - ọ̀kan lára àwọn ọmọ ẹgbẹ́ márùn-ún ti ìgbìmọ̀ multisig olùṣọ̀kan

@@ -2,152 +2,91 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Crosslink Ƒe Mɔɖoɖo
+# Crosslink Ɖoɖonu
 
-## Nu Si Wòle Be Nànya Le Kpuie
+Crosslink nye ɖoɖo si wotsɔ le eme na Zcash gbegbɔgblɔ ɖi [consensus] ƒe etap si kplɔe ɖo: PoW (Proof-of-Work) kple PoS (Proof-of-Stake) ƒe ƒuƒoƒo. Nukula [miner]wo gɔ̃ hã le gaɖoɖowo ƒuƒoƒe [block]wo wɔ ge, eye ga ƒuƒoƒo [staking] ƒe ɣaɣla dzesi ŋɔŋlɔ [validator]wo ƒe ƒuƒoƒe kpe ɖe eŋu, eye wòna gaɖoɖowo ƒuƒoƒeawo nava nuwuwu. Shielded Labse nye si wɔna.
 
-* Crosslink ƒe mɔɖoɖo nye ɖoɖo si woɖoe be wòanye Zcash ƒe Proof-of-Work/Proof-of-Stake (PoW/PoS) ƒe ƒomekɔkɔe ƒe akpa. Eƒoa PoW kple Byzantine Fault Tolerance (BFT) ƒe mɔɖoɖo nu, eye eƒea nuwuwu kakaɖedzi be woakpɔ ɖe edzi ne PoW alo PoS ɖeka koe gale dedie.
-* Ƒomekɔkɔe PoS va kple notarywo siwo doa gaɖoɖowo ƒuƒoƒewo ɖe edzi le ZEC si woƒoe le ga ƒuƒoƒo [staking] me dzi — gbã la, wole te ɖe teƒe ɖeka; megbe la, woatia wo le ZEC si woƒoe le ga ƒuƒoƒo me dzi.
-* Crosslink ƒe ta nye be wòana agbaleƒoƒo eve: **agbaleƒoƒo si wotsɔ nuwuwu wɔe (LOG_fin)** na trɔtrɔ megatrɔ o ƒe dedie, kple **agbaleƒoƒo si me gãmesese ƒe mɔnu mekpɔ akpa (LOG_ba)** si do ŋgɔ na eƒe gaɖoɖowo ƒuƒoƒe *L* ko.
-* **Dedienɔnɔ ƒe Mɔnu** dzea dzi ne agbaleƒoƒo si wotsɔ nuwuwu wɔe megbe akpa wu gaɖoɖowo ƒuƒoƒe *L*: PoW yi edzi, ke ga ƒe dɔwɔwɔwo katã tɔ gbɔ va se ɖe esia ƒe fifi me.
-* Ɣeyiɣi yi la, PoS ƒe nusiwo doa gaɖoɖowo ƒuƒoƒe ɖe edzi axɔ fetu ƒe akpa si le dzidzime yi edzi, eye esia aɖe PoW ƒe nukulawo ƒe xɔɖe le anyi; mɔɖoɖoa ɖea tɔtrɔwo ƒe mɔ le vie vie.
-* Shielded Labs le mɔɖoɖoa ŋu wɔm, eye mɔɖoɖo li na Crosslink 2* ƒe kɔkɔe ɖe Zcash ƒe Zebra ƒe klient me.
-* Crosslink menɔ dɔ wɔm le Zcash ƒe mainnet dzi o. Ele dɔ wɔm le Shielded Labs ƒe Feature Net, afi nudzodzro ƒe network si ame sia ame ate ŋu akpɔ ɖe eŋu. Kpɔ "Afi si Crosslink tsɔ tsi" le anyi.
+> **Nɔnɔme:** Crosslink nye ɖoɖo. Mede dɔ wɔna le Zcash mainnet o, eye ele be wòayi ɖe Zcash ƒe dziɖuɖu [governance] ƒe mɔ̃ si wòɖo ɖi la me hafi. Egadɔ wɔna egbe le Shielded Labs' Feature Net, eye wònye mɔ̃ si ame sia ame ate ŋu akpɔ.
 
-## Ɖeɖe Me Tɔxɛ
+## Le kpɔɖeŋu me
 
-### Gɔmedzedze: Zcash Ƒe Ƒomekɔkɔe PoS Kple Crosslink Ƒe Mɔɖoɖo
+| | |
+|---|---|
+| **Nu kae nye esi** | PoW kple PoS ƒe ɖoɖo si ɖoɖo PoW kple Byzantine Fault Tolerance (BFT) protocol ƒu |
+| **Nusi wòɖe nu fia vevie** | Nuwuwu le kesinɛ, ne PoW alo PoS dometɔ ɖeka tu ɖe dedie |
+| **Gaɖoɖonu eve** | Gaɖoɖonu si wòva nuwuwu (`LOG_fin`) kple gaɖoɖonu si ƒe ɣeyiɣi didi me (`LOG_ba`) |
+| **Dzɔdzɔme ƒe ɖeɖe** | Nuwuwu ƒe dzɔdzɔme la ɖea eƒe dɔwɔwɔ ɖa ne nuwuwu la ƒe megbe didi akpa |
+| **Ame kae le eŋu wɔwɔ** | Shielded Labs, kple kpekpeɖeŋu tso ZODL abe wo ene |
+| **Afika wòle dɔ wɔwɔ** | Crosslink Feature Net (mɔ̃ si ame sia ame ate ŋu akpɔ) |
 
-Crosslink ƒe Mɔɖoɖo nye ŋgɔyiyi gã aɖe le Zcash ƒe tɔtrɔ me, eye wòkplɔe yi **Ƒomekɔkɔe Proof-of-Stake (PoS)** kple **Proof-of-Work (PoW)** ƒe mɔnu gbɔ. PoW si wozãna le blema, togbɔ be wònye mɔ si dzi womate ŋu aka le network ƒe dedie ɖo o la, wometsɔe ɖe dzidzedze o, elabena eɖuna ŋusẽ geɖe, eye nukuku [mining] ƒe dɔwɔwɔ gãwo ƒe akpɔkpɔ le eŋu. Crosslink trɔna va kple ƒomekɔkɔe ƒe mɔnu aɖe, si ƒoa PoW ƒe ŋusẽ si woɖoe kpɔ kple PoS ƒe dɔwɔwɔ nyuitɔ kple dziɖuɖu [governance] ƒe viwo nu.
+## Nu ka ta ƒuƒoƒo ƒe ɖoɖo
+
+- **Nukuku ƒe dɔwɔnuwo me kpɔɖeŋu kpɔkpɔ sue.** Ga ƒuƒoƒo na gaɖoɖewo ƒe asɔ̃tɔ geɖewo ate ŋu akpe ɖe mɔ̃ la ƒe dedieɖe ŋu, eye menye ASIC operator siwo de dzɔdzɔme ko o.
+- **Dedieɖe sesẽ wu.** Ga ƒuƒoƒo ƒe ɣaɣla dzesi ŋɔŋlɔwo kpe ɖe ɖoɖonu ƒe trɔtrɔ kple 51% ƒe ŋuʋaʋãwo ŋu.
+- **Dɔwɔwɔ ƒe ŋusẽ sue.** Dedieɖe ƒe akpa aɖe le gaɖoɖuƒe ƒe ŋusẽ me va ga ƒuƒoƒo me.
+- **Mɔ si dzi wòakɔ ɖe edzi le ɖeɖe me.** Ƒuƒoƒo nye etap gbãtɔ si kplɔa ame ɖo yi PoS blibo me. Ena nukuku kple ga ƒuƒoƒo ate ŋu asubɔ ɖe anyi, eye wòɖea ŋuʋaʋã ɖa esime ga ƒuƒoƒo ƒe ɣaɣla dzesi ŋɔŋlɔwo ƒe ga ƒuƒoƒo kple dziɖoɖo le tsitsi me. Ethereum wɔ mɔ si sɔ ɖe esi ŋu le dɔwɔwɔ me.
 
 ![image](/content-images/a2ffb19d-e570-4723-b669-a66e14fc6b71-a727c958de.webp)
 
-Tɔtrɔ sia sɔ kple xexeame bliboa ƒe ɖoɖowo le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe nu yeye wɔwɔ me, afi si dɔwɔwɔwo le yi yim le mɔnu siwo menoa anyigba gbegblẽ o kple ha nuɖo agni [decentralized] ƒe mɔnuwo gbɔ. Crosslinks ƒe gbegbɔgblɔ ɖi [consensus] ƒe mɔnu evea nana be Zcash nɔa ɣaɣla [privacy] ƒe kakaɖedzi si le eƒe asitsala mɔnuwo me la ɖeasi, le esime wòle tɔtrɔm be wòawɔ dɔ le egbea ƒe kuxiwo ŋu.
+## Ale si wòwɔa dɔ
 
-Ƒomekɔkɔe Proof-of-Stake (PoS) ƒe mɔnu ƒoa Proof-of-Work (PoW) si wozãna le blema kple PoS nu, eye eƒe ta nye be wòamɔ kuxiwo abe 51% ƒe asrɔ̃nu ene, le esime wònɔ ha nuɖo agni me eye wòɖe ŋusẽ ƒe zãzã le anyi. Ƒomekɔkɔe PoS va kple notarywo siwo doa gaɖoɖowo ƒuƒoƒewo ɖe edzi le ZEC si woƒoe le ga ƒuƒoƒo me dzi. Woɖo mɔnu sia be wòana ɖoɖonu [chain] ƒe dedie kple teƒe siwo wɔna be woakpɔ gaɖoɖowo ƒuƒoƒewo ɖe edzi nyuie wu, eye wòana mɔnu si sesẽ wu PoW ƒe mɔnuwo ko.
+Crosslink na Zcash kpɔɖeŋu eve le ɖoɖonu [chain] ɖeka dzi:
 
-### Nu Ka Ta Ƒomekɔkɔe PoS/PoW Wòanye Nudzodzro Gbã?
-
-* Ena ŋgɔyiyi yi PoS blibo gbɔ.
-* Ena be nukuku kple ga ƒuƒoƒo ƒe zã nyawo [use case] nawɔ dɔ ɖekae, eye wòana ekɔsɔkɔsɔ ƒe akpawo nakpe ɖe eŋu.
-* Eɖea dedie ƒe kuxi siwo ate ŋu ava le PoS ƒe mɔɖoɖoa me la ɖe anyi va se ɖe esime nusiwo doa gaɖoɖowo ƒuƒoƒe ɖe edzi la ƒe ga ƒuƒoƒo kple dzixɔse nava gã wu.
-* Ethereum fia mɔnu sia xoxo le Production me.
-
-### Nu Si Crosslink Nye
-
-Crosslink ƒe mɔɖoɖo nye ɖoɖo si woɖoe be wòanye Zcash ƒe Proof-of-Work/Proof-of-Stake (PoW/PoS) ƒe ƒomekɔkɔe ƒe akpa. Eƒoa PoW kple Byzantine Fault Tolerance (BFT) ƒe mɔɖoɖo nu, eye eƒea nuwuwu kakaɖedzi be woakpɔ ɖe edzi ne PoW alo PoS ɖeka koe gale dedie. Ɖoɖoa le mɔ kpɔm be wòasesẽ network ƒe dedie kple ha nuɖo agni, to nusiwo doa gaɖoɖowo ƒuƒoƒe ɖe edzi si woƒoe le ga ƒuƒoƒo me ƒe kɔkɔe me, le esime wòle nukulawo ƒe gomekpɔkpɔ ɖeasi. Ɖoɖoa ƒe nɔnɔme vevi aɖe, si woyɔna be Crosslink 2, wɔna be mɔnu sia naɖe bɔbɔe to BFT ƒe nufialaawo kple nukulawo ƒoƒo ɖekae me. Mɔnu si me nu mekpɔ akpa sia ɖea ɖoɖo ƒe tɔtrɔwo ɖe anyi, eye ena be woazã BFT ƒe akpa "metsi o", eye esia nana be eƒe nudzodzro kple eƒe dɔwɔwɔ naɖe bɔbɔe, le esime wònɔ dedie ƒe se gãwo ɖeasi.
-
-Dɔwɔwɔ ƒe ɖoɖoa kplɔ mɔɖoɖo si me woɖe injinia ƒe asixɔxɔwo fia be woakɔ Crosslink 2* ɖe Zcash ƒe Zebra ƒe klient me. Dɔwɔwɔ sia si woma akpa akpa la ɖo ŋku ɖe amesiwo katã ƒe dzidzenuwo ƒe sɔsɔ, kuxi ɖeɖe anyi, kple tsitsitɔtɔ kple Zcash ƒe taɖodzinuwo na nu ƒe dziyiyi [scaling], zãzã ƒe bɔbɔe, kple ha nuɖo agni. Dzixɔse si le mɔɖoɖoa ƒe dedie ƒe nɔnɔme sesẽwo me ƒe tsitsitɔtɔ sesẽna eƒe ŋutete be wòanye afɔɖeɖe vevi le Zcash ƒe tɔtrɔ me. To ŋusẽ ƒe zãzã ƒe dɔwɔwɔ nyuitɔ kple gbegbɔgblɔ ɖi ƒe mɔnuwo ƒe nyonyo me la, Crosslink nana ɖoɖo si kpɔ ŋgɔ na gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe kuxiwo siwo le tɔtrɔm. Na nyatakaka geɖe, yi [GitHub ƒe repository](https://github.com/ShieldedLabs/zebra-crosslink) kple [Zcash ƒe Community Forum](https://forum.zcashcommunity.com) gbɔ.
-
-### Crosslink Ƒe Taɖodzinuwo Kple Eƒe Taɖoɖowo
-
-Crosslink ƒe Mɔɖoɖo woɖoe be wòakpɔ ɖe taɖodzinu siwo le vevie na Zcash ƒe etsɔme ŋu:
-
-1. **Ha Nuɖo Agni**:
-   * To PoS ƒe kɔkɔe me la, Zcash ɖea asi le PoW ƒe dɔwɔnu xɔasi siwo woyɔna be ASICs ŋu, siwo hã dzɔna be nukuku ƒe ŋusẽ nɔa dɔwɔlawo ƒe amedzro aɖe ko ƒe asi me.
-   * PoS na amehawo ƒe gomekpɔkpɔ si lolo wu, afi si ga ƒe tɔxɛlawo ƒoa woƒe nudzɔdzɔwo le ga ƒuƒoƒo me be woasecɔ network la, eye esia nana be gbegbɔgblɔ ɖi naa kpɔkplɔe le teƒe geɖe.
-   * To nusiwo doa gaɖoɖowo ƒuƒoƒe ɖe edzi si woƒoe le ga ƒuƒoƒo me ƒe kɔkɔe me la, mɔɖoɖoa nana be ame siwo le ga ƒe akpa me la naxɔ gome vevie le gbegbɔgblɔ ɖi me, eye esia ɖea asi le nukuku ko ŋu.
-2. **Dziɖuɖu Si Nyo Wu**:
-   * Ga ƒe tɔxɛlawo kpɔ voti ƒe mɔnu to ga ƒuƒoƒo me, eye esia nana woate ŋu akplɔ ɖe network ƒe mɔ̃ ƒe sewo trɔtrɔ [network upgrade], ga ƒe maɖama, kple ekɔsɔkɔsɔ ƒe nu veviwo ƒe nya me. Amedziƒe mɔnu sia wɔa be mɔɖoɖoa ƒe tɔtrɔ nɔa amehawo ƒe dzidzenuwo me.
-3. **Ŋusẽ Ƒe Zãzã Si Nyo Wu**:
-   * PoS ƒe kɔkɔe le akpa aɖe me ɖea ŋusẽ si wozã la ɖe anyi ŋutɔ, eye wòƒoa Zcash kple xexeame ƒe anyigba ƒe dzidzɔɖoɖo ƒe dɔwɔwɔwo nu. PoS me dɔwɔnu xɔasi si PoW zãna geɖe o. Ƒomekɔkɔe ƒe mɔnuwo ƒe ta nye be woaɖe ŋusẽ ƒe zãzã ɖe anyi wu PoW-ko ƒe mɔnuwo, le esime woanɔ dedie gã ɖeasi.
-4. **Ga Ƒe Dedie Kple Eƒe Dɔwɔwɔ Ƒe Tsitsi**:
-   * PoW kple PoS ƒoƒo ɖekae wɔnɔa ga ƒe dzidzenuwo na network ƒe amesiwo le eƒe me la le mɔ geɖe nu, eye esia nana dedie sesẽ nanɔ anyi me esi wometsɔa asi ɖe mɔnu ɖeka ko ŋu o.
-   * Ga ƒuƒoƒo hã trɔa fetu ƒe mɔnu si wònɔ kple nyateƒe na amesiwo le gome, eye esia nana nu sia nɔa dzeame na ame siwo di be woaɖo ga ɖe eŋu na ƒe geɖe.
-5. **Dedie Ƒe Tsitsi**: Crosslink ƒe ta nye be wòasesẽ network la ƒe ŋutete be wòatsi tsitre ɖe ɖoɖonu ƒe ɖoɖo gagblẽ ƒe asrɔ̃nuwo ŋu, to PoS ƒe kɔkɔe kple PoW me.
-
-## Nukpɔkpɔ / Sɔsɔme Nya
-
-![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
-
-Bu ɖe parcel ƒe dɔwɔƒe aɖe ŋu si doa agbalẽ vovovo eve na parcel ɖeka ƒe ɖoɖo. Gbãtɔ nye tracking ƒe scan: eɖea fia kaba, egblɔ na wò afi si parcel la le geɖe be wònɔ, eye wotrɔna eƒe nya ƒe akpa aɖe ɣeaɣi. Evelia nye parcel xɔxɔ ƒe agbalẽ si wode asi te: eva megbe, ke ne eli la, ame aɖeke metsia nya le eŋu o.
-
-Agbaleƒoƒo si me gãmesese ƒe mɔnu mekpɔ akpa la nye tracking ƒe scan, eye agbaleƒoƒo si wotsɔ nuwuwu wɔe la nye agbalẽ si wode asi te. Woƒe evea katã le nudzɔdzɔ ƒe ɖoɖonu ɖeka gblɔm; nu si wɔa woƒe vovototoe nye ale si wova kaba kple ale si woƒe nyateƒe le sesẽ.
-
-Dedienɔnɔ ƒe Mɔnu nye nu si depot wɔna ne agbalẽ siwo wode asi te mele vava o, ke scanwo le sɔ gbɔna. Parcelwo yi edzi le xɔa me — ke ofisi la medzra ga na scanwo ko dzi o va se ɖe esime asidede agbalẽ te [signature]wo nava sɔ.
-
-## Nudzodzro Koko
-
-### Crosslink Ƒe Dedie Kple Dɔwɔwɔ Ƒe Taɖodzinuwo
-
-Crosslink ƒe mɔɖoɖo ƒe ta nye be wòana agbaleƒoƒo ƒomevi eve na Zcash: **agbaleƒoƒo si wotsɔ nuwuwu wɔe (LOG_fin)** kple **agbaleƒoƒo si me gãmesese ƒe mɔnu mekpɔ akpa (LOG_ba)**. Agbaleƒoƒo si wotsɔ nuwuwu wɔe nana be trɔtrɔ megatrɔ o le susu siwo dzɔ le Byzantine Fault Tolerance (BFT) alo gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu (BC) ƒe mɔɖoɖoa ŋu. Woɖoe be wòanɔ agbe eye wòanɔ dedie to network ƒe mama mama me hã, eye eƒe mɔkpɔmɔnu nɔ vie sãa wu enu eve sɔ kple fifia ƒe Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe gaɖoɖowo ƒuƒoƒe ƒe kakaɖedzi si sɔ.
-
-Agbaleƒoƒo si me gãmesese ƒe mɔnu mekpɔ akpa la do ŋgɔ na agbaleƒoƒo si wotsɔ nuwuwu wɔe gaɖoɖowo ƒuƒoƒe *L* ko. Ena trɔtrɔ megatrɔ o le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe mɔɖoɖoa ko ŋu, eye eƒe mɔkpɔmɔnu kple dedie menyo wu Zcash ƒe mɔnu si li xoxo la o. Le Crosslink 2* ƒe ɖoɖo si me nu mekpɔ akpa me la, agbaleƒoƒo si me gãmesese ƒe mɔnu mekpɔ akpa la nana dɔwɔwɔ kple zãzã naɖe bɔbɔe esi wòwɔa dɔ abe PoW ƒe ɖoɖonu ene.
+- **Gaɖoɖonu si wòva nuwuwu (`LOG_fin`).** Ne gaɖoɖonu ƒe gaɖoɖowo ƒuƒoƒe [block] aɖe le eme vɔ la, megbɔna ɖe megbe o, ne BFT protocol alo PoW ɖoɖonu la dometɔ ɖeka le dedie me. Ele agbe me kple mɔ̃ ƒe ɖoɖe me hã, eye eƒe ɣeyiɣi didi ƒe nyawo wu Zcash ƒe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] si le fifia la kakɛ wu, ne wotsɔ ŋugbeɖeɖe si sɔ la le ƒuƒoƒe.
+- **Gaɖoɖonu si ƒe ɣeyiɣi didi me (`LOG_ba`).** Esi wòle dɔ wɔm kabakaba la. Etsɔ gaɖoɖonu si wòva nuwuwu la ɖoa edzi, ke menye *L* ƒe gaɖoɖowo ƒuƒoƒe si gbɔna wu o, eye eƒe dedie kple ɣeyiɣi didi mesɔ gbɔ wu Zcash ƒe fifia-nɔnɔme o. Crosslink 2* ƒe ɖoɖo si ɖe nuwo ɖe bɔbɔe me la me, enye PoW ɖoɖonu.
 
 ![image](/content-images/fd039664-4852-4fb0-8c88-0615f1ed116e-41459b81dc.webp)
 
-### Nɔnɔ Ƒe Ɣeyiɣi Si Wode Se Kple Dedienɔnɔ Ƒe Mɔnu
+**Nuwuwu dɔwɔla [finalizer]wo.** Wotsɔ ga ƒuƒoƒo ƒe ZEC dzesim, eye ɣaɣla dzesi ŋɔŋlɔ siwo woyɔna be nuwuwu dɔwɔla la ɖea asi ɖe gaɖoɖowo ƒuƒoƒeawo dzi. Ga ƒuƒola tsɔ ga ɖea gaɖoɖeɖoɖo dɔwɔla aɖe, eye nuwuwu dɔwɔla siwo le ga ƒuƒoƒo geɖe la me wòtɔ̃a gaɖoɖowo ƒuƒoƒeawo ta be woava nuwuwu. Ŋɔŋlɔ xoxowo yɔa wo be notarɔwo. Etap gbãtɔwo zãa amewo siwo wotia ɖe ɖoɖo nu, eye etap siwo kplɔa wo ɖo la wotia wo to ga ƒuƒoƒo me.
 
-Crosslink tsɔ **Dedienɔnɔ Ƒe Mɔnu** va be wòakpɔ ɖe kuxi siwo ava ne agbaleƒoƒo si me gãmesese ƒe mɔnu mekpɔ akpa la yi ŋgɔ ŋutɔ na agbaleƒoƒo si wotsɔ nuwuwu wɔe la ŋu. Esia ƒoa nu ɖe vovototowo nu, abe account ƒe nɔnɔ siwo mesɔ o alo service ƒe dɔwɔlawo ƒe dedie ƒe gapwo si woƒe kakaɖedzi mele o le ɖoɖo ƒe mɔnu siwo wozãna enumake me. Dedienɔnɔ ƒe Mɔnu dzea dzi ne agbaleƒoƒo si wotsɔ nuwuwu wɔe megbe akpa wu gaɖoɖowo ƒuƒoƒe *L* si wode ɖo. Le nɔnɔ sia me la, gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la yi edzi wɔa PoW ƒe dɔwo (be dedie vevi nanɔ anyi), ke woƒoa ga ƒe dɔwɔwɔwo katã nu va se ɖe esime woaɖo nya sia ɖo. Woɖo mɔnu sia be wòakpɔ tso nɔnɔ vovovo siwo dzi makpɔ o me, abe asrɔ̃nu gãwo ene, le esime wòle dziɖuɖu ƒe mɔnu me tɔtrɔ megatrɔ o ƒe sewo kpe ɖe eŋu.
+**Crosslink 2.** Ɖoɖo si ɖe nuwo ɖe bɔbɔe me la ɖoa BFT ƒe nyaɖoɖola kple nukula wo ɖe ɖeka me. Esia fia be woatrɔ ɖoɖo ƒe akpa geɖe o, eye wòna BFT ƒe ɣaɣla la ate ŋu anɔ “dummy” nɔnɔme me, si wɔa esia ƒe kpɔkpɔ kple dɔwɔwɔ ƒe ɖoɖo bɔbɔe.
 
-### Teknikal Ƒe Nya Kple Dɔwɔwɔ
+### Dzɔdzɔme ƒe ɖeɖe
 
-Crosslink ƒe Mɔɖoɖo la Shielded Labs le wɔm eye wole tsɔm wɔ dɔ kple ekɔsɔkɔsɔ ƒe hadɔwɔlawo abe ZODL ene. Mɔɖoɖoa ƒe dɔwɔwɔ me la, woakpɔ:
+Ne gaɖoɖonu si wòva nuwuwu la ƒe megbe didi wu gaɖoɖonu si ƒe ɣeyiɣi didi me la ƒe *L* ƒe gaɖoɖowo ƒuƒoƒe, Crosslink dze **Dzɔdzɔme ƒe ɖeɖe** me. PoW ƒe gaɖoɖowo ƒuƒoƒe wɔwɔ gɔ̃ hã yina edzi, eye esia na dedie siwo vevie la nɔ anyi, gake ga ƒe dɔwɔwɔwo tɔna va se ɖe esime nuwuwu la kplɔe ɖo. Esia ɖea ŋuʋaʋã ɖa be ɖoɖonu si le dɔ wɔm kabakaba la nagblẽ adzame ɖe esi wova nuwuwu la ŋu, eye wòkpena ɖe nuwo ŋu be woatrɔ agbɔ tso dzɔdzɔme siwo medzɔna zi geɖe o, abe ŋuʋaʋã gã aɖe ene.
 
-* Ga ƒuƒoƒo ƒe mɔnu siwo le dedie na PoS ƒe amesiwo le gome.
-* Fetu ƒe ɖoɖoa ƒe tɔtrɔ be dzidzenuwo nasɔ le nukulawo kple amesiwo ƒoa ga me ƒe dome.
-* Mɔnu si wɔa be blema ƒe dɔwɔwɔwo nadzɔ kple zãla ƒe nɔnɔ si me kuxi mele o le tɔtrɔa me.
-* Notary Ƒe Mɔnu: Mɔɖoɖoa kplɔ notarywo va siwo dea asi te le gaɖoɖowo ƒuƒoƒewo ŋu. Gbã la, wozãna notary siwo nɔ te ɖe teƒe ɖeka, eye megbe la woatrɔ yi mɔnu si le dzidzime, afi si woatia notarywo le ZEC si woƒoe le ga ƒuƒoƒo me dzi.
-* Dzedze Ƒe Se: Crosslink ƒe kɔkɔe hia tɔtrɔ le Zcash ƒe gbegbɔgblɔ ɖi ƒe sewo me, si me woana ga ƒuƒoƒo ƒe mama mɔnu ƒe gɔmeɖeɖe eye woatrɔ network ƒe mɔɖoɖo ƒe sewo be woakpe ɖe ƒomekɔkɔe gbegbɔgblɔ ɖi ŋu.
-* Dɔwɔwɔ Le Akpa Akpa: Mɔɖoɖoa ava le akpa akpa me be network ƒe nɔnɔ nasɔ eye amehawo natsɔe awɔ dɔ. Gbãtɔ ƒe akpawo ɖo ŋku ɖe teknikal ƒe dɔwɔwɔ ŋu, eye megbe la woakɔ dziɖuɖu ƒe akpa be woatia notarywo.
+## Nu si sɔ kple esi
 
-Nudzodzro gbãtɔ kple eƒe nyatakakawo le [zebra-crosslink repository la me le GitHub](https://github.com/ShieldedLabs/zebra-crosslink), si wòɖe ɖa le 2026 ƒe November 12, kple [The zebra-crosslink Book](https://shieldedlabs.github.io/zebra-crosslink/). Dɔ si le edzi fifia la ƒe gɔmeɖeɖe le akpa si kplɔe ɖo me.
+![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
 
-### Afi Si Crosslink Tsɔ Tsi
+Adzɔla ƒe dɔwɔƒe aɖe na nuŋɔŋlɔ eve na nuɖoɖo ɖeka. **Nusi wode ɖe mɔ dzi ƒe nyatakakawo** doa ɖe eme kabakaba, eye wotrɔa wo ɖa le ɣeyiɣi aɖewo me. **Nuɖoɖo ƒe ŋɔŋlɔ si wotsɔ asi ade eme** va le megbe, gake ne eva do la, ame aɖeke mele eŋu kple nu o. Gaɖoɖonu si ƒe ɣeyiɣi didi me la nye nusi wode ɖe mɔ dzi la, eye gaɖoɖonu si wòva nuwuwu la nye nuɖoɖo ƒe ŋɔŋlɔ. Dzɔdzɔme ƒe ɖeɖe nye esi wòwɔna be nuɖoɖo ƒe ŋɔŋlɔ si wotsɔ asi ade eme megbɔna o la, eye adzɔla ƒe dɔwɔƒe la meɖea ga ɖe nusi wode ɖe mɔ dzi la ko ta o.
 
-Crosslink gale ɖoɖo aɖe ko. Shielded Labs ƒe [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/) gblɔ be "ele be wòato Zcash ƒe dziɖuɖu ƒe mɔnu si wozãna ɣesiaɣi" me hafi wòate ŋu adze dzi le mainnet dzi.
+## Crosslink ƒe nɔnɔme
 
-Nu si li egbea nye **Feature Net**: nudzodzro ƒe network si Shielded Labs nɔa dzi kplɔna, si ƒe nudzodzro ƒe ga tɔxɛ le, cTAZ, afi si ame sia ame ate ŋu anuku, aƒo ga, eye wòawɔ dɔ abe nuwuwu dɔwɔla ene. [Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14), si woɖe tsoe le 1 October 2026, dze egɔme abe proof-of-work blɔe ene eye wòɖe Crosslink ɖe dɔ me le akpa akpa: ga ƒuƒoƒo tso gaɖoɖowo ƒuƒoƒe 20,736 dzi, nuwuwu dɔwɔlawo ƒe ƒometɔ gbãtɔ tso gaɖoɖowo ƒuƒoƒe 34,560 dzi, eye BFT ƒe nuwuwu kakaɖedzi tso gaɖoɖowo ƒuƒoƒe 36,288 dzi ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/bft.rs#L546-L555)). Nuwuwu siwo va emegbe trɔa ɖoɖonu ma ke: [version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) le PoW ƒe gaɖoɖowo ƒuƒoƒe 55,296, [version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 November 2026) le gaɖoɖowo ƒuƒoƒe 165,000, eye [version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 November 2026) le gaɖoɖowo ƒuƒoƒe 189,000. Tso [version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16) dzi la, version ɖesiaɖe ƒe dɔwɔwɔ nu vaa nuwuwu le ŋkeke 14 megbe ne woɖee, ale be wòazã ŋutifafaŋu [latest release](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest).
+Crosslink le ɖoɖoɖiɖi me kokoko. Shielded Labs' [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/) gblɔ be ele be wòayi ɖe “Zcash ƒe dziɖuɖu mɔ si wòɖo ɖi la” me hafi wòate ŋu adze dɔ wɔwɔ le mainnet dzi.
 
-Nu eve le axa sia dzi trɔ tso esime woŋlɔe:
+Nusi li fifia nye **Feature Net**: mɔ̃ si ame sia ame ate ŋu akpɔ si Shielded Labs le edzi wɔm, eye eƒe ga si wotsɔ kpɔa dɔwɔwɔ lae nye cTAZ. Ame sia ame ate ŋu anukuku, aƒu ga, eye awɔ nuwuwu dɔwɔla dɔ. Wotu wo tso [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases) me, eye wòtsɔa ɣleti sue aɖe me ɣeyiɣi tsɔa nɔmba siwo kplɔa wo ɖo la ƒe ameyɔyɔ yeye doa ɖe edzi. Version 16 nye version si wòle dedie me wu le 2 November 2026, eye Version 17 le dɔwɔwɔ-gbãtɔ nɔnɔme me le 5 November, si wòɖo ɖe Feature Net ƒe mɔ̃ ƒe sewo trɔtrɔ [network upgrade] dzi.
 
-* **Dɔ si woyɔ be notary le afisia la, woyɔe be finalizer** le Shielded Labs ƒe software kple release notes me. Amesiwo ƒoa ga me la ɖoa gaɖoɖowo ɖe nuwuwu dɔwɔla aɖe ŋu, eye nuwuwu dɔwɔlawo siwo ƒe ga ƒuƒoƒo le gã wu la votia be woatsɔ gaɖoɖowo ƒuƒoƒewo awɔ nuwuwu.
-* **Kodɛ la trɔ afi.** Wotu zebra-crosslink repository si le etame la ɖa le 12 November 2026, eye README-ɛ fifia ɖo mɔ ɖe [Shielded Labs ƒe Crosslink page](https://shieldedlabs.net/crosslink). Feature Net ƒe releasewo tsoa [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases), eye woŋlɔ ɖoɖoa ƒe nya le [Crosslink book](https://shieldedlabs.github.io/crosslink_book/) me.
+Version yeye ɖesiaɖe dzea egɔme abe proof-of-work si me wotrɔ nu aɖeke o ene, eye wòtsɔa Crosslink doa dɔ le etapwo me: ga ƒuƒoƒo gbãtɔ, emegbe nuwuwu dɔwɔla ƒe amewo gbãtɔ, eye emegbe BFT ƒe nuwuwu. Gaɖoɖo ƒe gaɖoɖowo ƒuƒoƒe ƒe nɔmba ƒe etɔ̃ ɖesiaɖe trɔna tso version ɖeka yi bubu me, eya ta xle version yeye ƒe nyatakakawo hafi nàde eme.
 
-Ne wòdi be nàate egɔme kpakple ŋuwò la, wɔ ɖe [Crosslink Feature Net](/guides/crosslink-feature-net) ƒe mɔfia la dzi. Ne wòdi be nàkpɔ network la eye mèwɔ naneke o la, ke ɖe Crosslink ƒe tab la ɖe [ZecHub Tools](https://zechub.wiki/tools?tool=crosslink) dzi.
+Crosslink ƒe dɔwɔwɔ dze egɔme le mainnet dzi hã bia gbegbɔgblɔ ɖi ƒe trɔtrɔwo (be woɖo ga ƒe ɖoɖo, eye woatrɔ mɔ̃ la ƒe sewo na ƒuƒoƒo si ɖo PoW kple PoS ƒu), fetu ƒe ɖoɖo yeye, kple dɔwɔwɔ si wòava dze egɔme le etapwo me. Ɖoɖo si wotu tsã la le [zebra-crosslink repository](https://github.com/ShieldedLabs/zebra-crosslink) kple [eƒe agbalẽ](https://shieldedlabs.github.io/zebra-crosslink/) me. Ɖoɖo si wòle fifia la le [Crosslink agbalẽ](https://shieldedlabs.github.io/crosslink_book/) me.
 
-## Nu Si Esia Gɔmee Le Dɔ Me
+Ne èdi be yeakpɔe kpɔ la, ɖo [Crosslink Feature Net](/guides/crosslink-feature-net) mɔfiamewo yome. Ne èdi be yeakpɔ mɔ̃ la ƒe nɔnɔme, gake mèdi be yeawɔ dɔ aɖeke o la, ʋu Crosslink ƒe nyabiase le [ZecHub Tools](https://zechub.wiki/tools?tool=crosslink) dzi.
 
-### Eƒe Nɔnɔ ɖe PoW Ƒe Nukulawo Ƒe Xɔɖe Ŋu
+## Nusi wòfia na nukula
 
-Crosslink dea bubu PoW ƒe nukulawo ƒe dɔ vevi le Zcash ƒe gɔmedzedze ƒe ŋgɔyiyi me, le esime wòle ɖoɖom na tɔtrɔ si ava vie vie:
+Le ɣeyiɣi me, gaɖoɖo ƒe gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa si wòana ga ƒuɖola la atsɔ la atso edzi, eya ta PoW nukula ƒe ga la asɔ sue. Ɖoɖo la tsɔa esia vaa dɔwɔwɔ me le ɖeɖe me, eya ta nukula ate ŋu ade asi le eŋu, abe ga ƒuƒoƒo alo mɔ̃ la ƒe dɔ bubuwo wɔwɔ ene. PoW ŋutɔ̃ medea asi le dɔ wɔwɔ me o: le Dzɔdzɔme ƒe ɖeɖe me hã la, nukuku yina edzi.
 
-* **Gaɖoɖowo Ƒuƒoƒe Ƒe Fetu Si Wotsɔ ɖe Anyi**:
-  * Ɣeyiɣi yi la, PoS ƒe nusiwo doa gaɖoɖowo ƒuƒoƒe ɖe edzi axɔ fetu ƒe akpa si le dzidzime yi edzi, eye esia aɖe PoW ƒe nukulawo ƒe xɔɖe le anyi. Ga mama sia fia PoW ƒe dɔ si le ɖeɖem le ƒomekɔkɔe ƒe mɔnu me.
-* **Tɔtrɔ Si Le Dɔmedzoe**:
-  * Mɔɖoɖoa ɖea tɔtrɔwo ƒe mɔ le vie vie, eye esia nana nukulawo kpɔ ɣeyiɣi si sɔ be woatsɔ aɖe woƒe nɔnɔ alo woanɔ dɔ bubuwo wɔm le Zcash ƒe ekɔsɔkɔsɔ me, abe ga ƒuƒoƒo ƒe dɔwɔwɔ alo network ƒe subɔsubɔ bubuwo ene.
-* **Nuwɔna Ƒe Ŋusẽ Ƒe ƒoƒo Ƒe Kuxiwo Ƒe Ɖeɖe Anyi**:
-  * PoS ƒe ga ƒuƒoƒo gaƒuƒoƒowo [pool] woɖoe be woagblɔ ŋusẽ ƒe ƒoƒo ɖeka me, eye woana ame suewo hã mɔ be woakpɔ gome le teƒe si sɔ me. Mɔnu si kplɔ ame sia ame ɖe eŋu sia tsoa nu ɖe ƒoƒo si wole kpɔm fifia le ASIC ƒe nukuku me ŋu.
-* PoW ƒe nukulawo ƒe xɔɖe aɖe anyi esi woatsɔ gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa aɖe ana PoS ƒe nusiwo doa gaɖoɖowo ƒuƒoƒe ɖe edzi. Ga mama sia nana dzidzenu ƒe mɔnu si sɔ, eye wòfetu nukulawo kple amesiwo ƒoa ga me la evea katã ɖe network ƒe secɔcɔ ta.
-* Woɖo tɔtrɔ si ava vie vie be woaɖe eƒe ga ƒe veve ɖe nukulawo ŋu anyi, le esime woakplɔ ame siwo le gome la ɖe eŋu.
+## Nu siwo wogbɔna le eme
 
-Gbegbeɖi ƒe mɔnu eve sia sesẽna Zcash ƒe adzɔgbeɖeɖe [commitment] na ɣaɣla, nɔnɔ si menoa anyigba gbegblẽ o, kple ha nuɖo agni, eye wòtsɔe dea teƒe abe amedzidze si kpɔ ŋgɔ le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe teƒe ene.
+- **Bu be wòle dɔ wɔm.** Ɖoɖo ɖeɖe nye si kple mɔ̃ si ame sia ame ate ŋu akpɔ, menye mainnet ƒe se o.
+- **Susui be PoS ɖea nukuku ɖa.** Ƒuƒoƒoe nye. PoW ƒe gaɖoɖowo ƒuƒoƒe wɔwɔ yina edzi, eye ga ƒuƒoƒo ƒe ɣaɣla dzesi ŋɔŋlɔwo hã wɔa dɔ.
+- **Bu be nuwuwu fia ŋugbeɖeɖe si le kabakaba.** Nuwuwu kpea ɖe trɔtrɔ ƒe ɖeɖe ɖa ŋu, menye kabakaba wɔwɔ o. Gaɖoɖonu si ƒe ɣeyiɣi didi me lae nye nusi wòle dɔ wɔm kabakaba.
+- **Ɖoɖonu eveawo ƒe ŋku me bubu.** `LOG_ba` menye ɖoɖonu bubu o: etsɔ gaɖoɖonu si wòva nuwuwu la ɖoa edzi, ke menye *L* ƒe gaɖoɖowo ƒuƒoƒe si gbɔna wu o.
 
-## Vodada Siwo Wona Zi Geɖe
+## Agbalẽ siwo sɔ kple esi
 
-**Xexlẽ Crosslink abe gbegbɔgblɔ ɖi ƒe se si le dɔ wɔm ene**. Axa sia ƒe nya nye ɖoɖo si wode akpa akpa ƒe dɔwɔwɔ ƒe ɖoɖo kplɔe. Eƒe kɔkɔe hia tɔtrɔ le Zcash ƒe gbegbɔgblɔ ɖi ƒe sewo me, eye esiae ta mɔɖoɖoa kple Zebra ƒe kɔkɔe ƒe dɔwo li.
+- [Crosslink Feature Net](/guides/crosslink-feature-net): de desktop app la ɖo, ƒu ga ɖe nuwuwu dɔwɔla aɖe, eye kpɔ afika nètsɔ le.
+- [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) [Full Node]: client si Crosslink 2* le ɖoɖo me be woakpe ɖe eme la.
+- [ɣaɣla dzesi ŋɔŋlɔwo](/zcash-tech/full-nodes): ale si ɣaɣla dzesi ŋɔŋlɔwo le gbegbɔgblɔ ɖi ƒe sewo dzesim fifia.
+- [Mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades): ale si gbegbɔgblɔ ɖi ƒe sewo trɔtrɔwo vaa mɔ̃ la me.
+- [Zcash Ga ƒe sewo](/start-here/zcash-monetary-policy): gaɖoɖo ƒe fetu ƒe ɖoɖo si Crosslink atrɔ ɖe ame bubuwo dome.
 
-**Susu be PoS ɖea nukuku ɖe teƒe**. Crosslink nye ƒomekɔkɔe ƒe ɖoɖo: PoW ƒe gaɖoɖowo ƒuƒoƒe ƒe wɔwɔ yi edzi kple nusiwo doa gaɖoɖowo ƒuƒoƒe ɖe edzi si woƒoe le ga ƒuƒoƒo me. Le Dedienɔnɔ ƒe Mɔnu me hã la, gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la yi edzi wɔa PoW ƒe dɔwo, le esime woƒoa ga ƒe dɔwɔwɔwo nu.
+## Nusiwo ana ŋusẽ
 
-**Bu "nuwuwu" be wònye kakaɖedzi si va kaba wu**. Woɖo agbaleƒoƒo si wotsɔ nuwuwu wɔe be eƒe mɔkpɔmɔnu nɔ vie sãa wu enu eve sɔ kple fifia ƒe Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe gaɖoɖowo ƒuƒoƒe ƒe kakaɖedzi si sɔ. Nu si wòtsɔ kpee nye trɔtrɔ megatrɔ o, menye kaba o — agbaleƒoƒo si me gãmesese ƒe mɔnu mekpɔ akpa lae nye nukpɔkpɔ kaba.
-
-**Ƒo agbaleƒoƒo evea nu**. LOG_ba menye ɖoɖonu bubu aɖeke o: edo ŋgɔ na agbaleƒoƒo si wotsɔ nuwuwu wɔe gaɖoɖowo ƒuƒoƒe *L* ko, eye le Crosslink 2* ƒe ɖoɖo me la, ewɔa dɔ abe PoW ƒe ɖoɖonu ene.
-
-## Axawo Si Dze Eŋu
-
-- [Crosslink Feature Net](/guides/crosslink-feature-net) — Ɖo Feature Net ƒe desktop app la ɖe, ƒo ga ɖe nuwuwu dɔwɔla aɖe ŋu, eye kpɔ nɔƒe si wòle.
-- [Zebra Ɣaɣla Dzesi Ŋɔŋlɔ Blibo](/zcash-tech/zebra-full-node) — klient si woɖo be woakɔ Crosslink 2* ɖe eme.
-- [Ɣaɣla Dzesi Ŋɔŋlɔwo Blibo](/zcash-tech/full-nodes) — ale si ɣaɣla dzesi ŋɔŋlɔwo doa gbegbɔgblɔ ɖi ƒe sewo ɖe edzi egbea, hafi ƒomekɔkɔe gbegbɔgblɔ ɖi ƒe tɔtrɔ aɖeke ava.
-- [Mɔ̃ Ƒe Sewo Trɔtrɔ](/start-here/network-upgrades) — ale si gbegbɔgblɔ ɖi ƒe se ƒe tɔtrɔwo va ɖo Zcash ƒe network la gbɔ.
-- [Zcash Ga Ƒe Ɖoɖo](/start-here/zcash-monetary-policy) — gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe ɖoɖo si Crosslink akɔ ƒe akpa amama.
-
-## Dɔwɔnu Bubuwo
-
-- Amedzro ƒe ƒoƒo: [Crosslink: Feature Net Si Wode Fetu Ɖe Eŋu, le Zcash ƒe Community Forum](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210) dzi
-- Nyatakaka siwo tsoa wɔnɔ: [Crosslink le Shielded Labs](https://shieldedlabs.net/crosslink/) kple [Feature Net ƒe releasewo](https://github.com/ShieldedLabs/crosslink_monolith/releases)
-- Ɖoɖo ƒe nyatakaka: [The Crosslink book](https://shieldedlabs.github.io/crosslink_book/)
-
-  Nya si wotsɔ ɖe edzi:
+- [Crosslink: Wotsɔ fetu de Feature Net me (Zcash ƒe hameƒe ƒuƒoƒe)](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
+- [Crosslink Le Shielded Labs](https://shieldedlabs.net/crosslink/) kple [Feature Net ƒe ɖeɖe go](https://github.com/ShieldedLabs/crosslink_monolith/releases)
+- [La Crosslink ƒe agbalẽ](https://shieldedlabs.github.io/crosslink_book/)
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
      <iframe

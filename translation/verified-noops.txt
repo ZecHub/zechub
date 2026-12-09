@@ -1,110 +1,8 @@
-# Verified no-ops — the one exception to "a record may not move on its own"
 #
-# WHAT THIS FILE IS
-# Every translated page carries a record of which English text it was made from.
-# When that English changes, the page is out of date and gets re-translated, and
-# the record moves with it. The invariant check refuses to let a record move
-# while the translation file itself stands still, because that is exactly how an
-# out-of-date translation would get marked current without anyone noticing.
-#
-# WHY AN EXCEPTION IS NEEDED AT ALL
-# Sometimes a translation is ALREADY correct for the new English — usually
-# because an earlier maintenance pass fixed the same thing in the translation
-# but did not update its record. The engine then re-translates, returns a file
-# identical to the last byte, and the record can never be settled. The page is
-# offered again in every run, forever, producing nothing each time.
-#
-# WHY THE EXCEPTION LIVES HERE, AND NOT IN THE MANIFEST
-# The automation writes the manifest. If it could also write "I checked, this one
-# is fine", it would be marking its own homework: a single fault writes the claim
-# and the thing it claims about, and the check waves both through. Nothing in the
-# pipeline writes this file — it is edited by hand, so the claim and the thing it
-# claims about come from different places.
-#
-# Be precise about how far that goes, because the file used to overstate it.
-# Nothing PREVENTS the automation's credential from editing this file; there is
-# no CODEOWNERS rule on it yet, and adding one is the thing that would turn this
-# from a convention into a control. Nor does the check compare the list against
-# its previous version, so a single commit can add a line and take the exception
-# it grants in the same breath — the integration suite asserts exactly that,
-# because it is what makes an authorisation usable before the run it authorises.
-# What the file buys today is that the exception is a deliberate, reviewable,
-# hand-written statement that a person can be asked about, sitting somewhere no
-# automated pass has any reason to touch. That is worth having and it is not the
-# same thing as enforcement.
-#
-# HOW TO ADD A LINE
 #   <locale>/<page>  sha256:<the English>  sha256:<the translation you checked>
-# Two hashes, and both of them matter. The first says which English version you
-# read. The second pins the translated file you looked at. Add one only when you
-# have read the committed translation and are satisfied it really is correct for
-# that English.
-#
-# 2026-12-07, Community_Links ×9 (el fr hi ja ko pt ru sw uk): the steward's
-# a28c40fea hand-edit changed the EN page and these translations together. The
-# 2026-12-07 maintenance window's diff pass reproduced each committed file byte
-# for byte against the new English, all gates green (synced=9, +content-current
-# diagnostics; the +content-current stamp path itself was then REVERTED in favour
-# of this file, which is where the design says this judgment belongs). Gianni
-# reviewed the equivalence evidence and authorised these 9 lines.
-#
-# Where an exception is the right answer, the refusal prints the exact line to
-# add and you can copy it. Where it is NOT the right answer the refusal says so
-# instead, and offers no line — because the page has no translation file to name,
-# because its path contains whitespace or "#" and cannot be written here at all,
-# or because the manifest records a src that is not the English on disk, which no
-# line can bridge. A printed line is therefore a signal in itself: getting one
-# means an exception can actually settle this page.
-#
 # "Pins" means the same thing here as everywhere else in this pipeline: both
-# hashes are taken after stripping a leading byte-order mark and normalising line
-# endings, trailing blank lines, stray end-of-line spaces and tabs, volatile
-# front matter, and Unicode to NFC. (A Markdown hard break — two or more trailing
-# spaces — is deliberately NOT normalised away, because losing one changes how
-# the page renders.) So two canonically-equivalent spellings of the same text are
-# one file as far as this gate is concerned. That is deliberate and it should
-# stay that way: hashing raw bytes here while the rest of the pipeline hashes
-# normalised text would let a page count as "changed" for the exception and
-# "unchanged" for the translator at the same moment, which is precisely the
-# unsettleable state this file exists to get out of.
-#
-# A LINE GRANTS NOTHING ON ITS OWN
-# Because a line names both sides, it stops granting the moment either side
-# moves. Change the English and the first hash no longer matches; change the
-# translation and the second no longer does. A line left behind after the page
-# has moved on is inert — it cannot mature into "ignore this page forever", which
-# is the failure this file exists to avoid.
-#
-# That is also why the check never asks WHEN the line was written. The approval
-# may land before the bump or arrive alongside it; what is checked is the state
-# of the tree under review. Note what that does not say: a bump submitted on its
-# own, without the approval present, is still refused. "Either order" is about
-# authoring, not about landing a bump unapproved and legitimising it later.
-#
-# HOW A LINE GOES AWAY
-# Nothing deletes lines automatically, and nothing needs to: an entry that no
-# longer matches the files grants nothing. The check prints a `note:` for lines
-# that have stopped matching, and those notes never fail the check — housekeeping
-# should not turn a build red.
-#
-# One case is not optional, though. If a page needs an exception AGAIN and a dead
-# line for it is still here, REPLACE that line: two lines for the same key is a
-# duplicate and fails the check. The refusal says so when it applies.
-#
-# ---------------------------------------------------------------------------
-# The entries below, and how they got stuck — worth reading, because the same
-# shape will recur:
-#
-# Commit 9dcac0e4 (2026-09-01) deduplicated two pages that existed under two
-# routes each, deleting Using_Zcash/Blockchain_Explorers.md and
-# guides/frostdemo/Ywallet_FROST_Demo.md. The stuck pages are NOT those two.
-# which that same commit merely repointed at the surviving routes — one line
-# changed in each English page, and the matching line changed in all 36 of their
-# translations.
-#
-# It recorded that pass by changing `tool` on every entry, which satisfies the
 # "a changed translation must record why" rule, but it never advanced `src`.
-#
+
 # Note the size of that, because the shape is the point and it is easy to
 # understate. The commit did this to 72 entries across FOUR pages — 18 locales
 # each of Akash_Network_Zcashd, Akash_Network_Zebra, FROST_Threshold_Custody and
@@ -114,10 +12,8 @@
 # Of the 36 on the two Akash pages, 16 settled the same way; these 20 had nothing
 # left to differ, so they could never be settled and were re-offered in every
 # run.
-#
 # The cheap prevention is upstream: a change that edits translations to match an
 # English edit should advance `src` in the same commit, not only `tool`.
-
 
 # Verified 2026-09-15. The English edit dropped a dead Netlify converter link and
 # linked zip-320 to its reference implementation. The Italian page already carried
@@ -128,24 +24,110 @@
 # files identical to the last byte, so nothing could be committed and the record
 # could never settle. Each page below was read against the English diff that made
 # it stale before its lines were written here.
-#
-#
-#
-#
-#
-#
 # guides/Raspberry_Pi_4_Full_Node.md — 3 locale(s)
-
-#
 # Zcash_Tech/Zakura_Node.md — 1 locale(s)
-#
+
 # Start_Here/Zcash_Resources.md — English "Github" corrected to "GitHub" (2026-10-23); these locales already wrote GitHub
 de/Start_Here/Zcash_Resources.md  sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53  sha256:5f17b3d6c58b6f0eb14268837ea1bc406b500a4592694ea26a0f65824121cbb2
 id/Start_Here/Zcash_Resources.md  sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53  sha256:c97f5470e7e7e69b50771ad50c255848e14e5b5f6516195e6b6172f19b7b45ab
 uk/Start_Here/Zcash_Resources.md  sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53  sha256:64f59169a899ca0eab36c47769646f9734bf06837e74777aff76e6357f4bda5a
+# "unchanged" for the translator at the same moment, which is precisely the
+# ---------------------------------------------------------------------------
+# 2026-12-07 maintenance window's diff pass reproduced each committed file byte
+# 2026-12-07, Community_Links ×9 (el fr hi ja ko pt ru sw uk): the steward's
+# A LINE GRANTS NOTHING ON ITS OWN
+# Be precise about how far that goes, because the file used to overstate it.
+# Because a line names both sides, it stops granting the moment either side
 
 # Brand-spelling pass (#2523): the English changed only in brand capitalisation (Zcash Foundation, Unified Address, GitHub, NEAR Intents, rustup); these translations already carry the right form or a translated one, checked: none contains the old spelling.
+# Checked by diff of eb4027f22..956b6411d, confirmed by Gianni 2026-11-13.
+# Commit 9dcac0e4 (2026-09-01) deduplicated two pages that existed under two
+# Every translated page carries a record of which English text it was made from.
+# HOW A LINE GOES AWAY
+# HOW TO ADD A LINE
+# It recorded that pass by changing `tool` on every entry, which satisfies the
+# Nothing PREVENTS the automation's credential from editing this file; there is
+# Nothing deletes lines automatically, and nothing needs to: an entry that no
+# One case is not optional, though. If a page needs an exception AGAIN and a dead
+# Sometimes a translation is ALREADY correct for the new English — usually
+# That is also why the check never asks WHEN the line was written. The approval
+# The automation writes the manifest. If it could also write "I checked, this one
+# The entries below, and how they got stuck — worth reading, because the same
+# Two hashes, and both of them matter. The first says which English version you
+# Verified no-ops — the one exception to "a record may not move on its own"
+# WHAT THIS FILE IS
+# WHY AN EXCEPTION IS NEEDED AT ALL
+# WHY THE EXCEPTION LIVES HERE, AND NOT IN THE MANIFEST
+# What the file buys today is that the exception is a deliberate, reviewable,
+# When that English changes, the page is out of date and gets re-translated, and
+# Where an exception is the right answer, the refusal prints the exact line to
+# a28c40fea hand-edit changed the EN page and these translations together. The
+# add and you can copy it. Where it is NOT the right answer the refusal says so
+# and the thing it claims about, and the check waves both through. Nothing in the
+# authoring, not about landing a bump unapproved and legitimising it later.
+# automated pass has any reason to touch. That is worth having and it is not the
+# because an earlier maintenance pass fixed the same thing in the translation
+# because it is what makes an authorisation usable before the run it authorises.
+# because its path contains whitespace or "#" and cannot be written here at all,
+# but did not update its record. The engine then re-translates, returns a file
+# changed in each English page, and the matching line changed in all 36 of their
+# claims about come from different places.
+# diagnostics; the +content-current stamp path itself was then REVERTED in favour
+# duplicate and fails the check. The refusal says so when it applies.
+# endings, trailing blank lines, stray end-of-line spaces and tabs, volatile
+# for byte against the new English, all gates green (synced=9, +content-current
+# from a convention into a control. Nor does the check compare the list against
+# front matter, and Unicode to NFC. (A Markdown hard break — two or more trailing
+# guides/Zingolib_and_Zaino_Tutorial.md: English 956b6411d only fixed "recieve" -> "receive" (line 28); the
+# guides/frostdemo/Ywallet_FROST_Demo.md. The stuck pages are NOT those two.
+# hand-written statement that a person can be asked about, sitting somewhere no
+# has moved on is inert — it cannot mature into "ignore this page forever", which
+# hashes are taken after stripping a leading byte-order mark and normalising line
+# have read the committed translation and are satisfied it really is correct for
+# identical to the last byte, and the record can never be settled. The page is
+# instead, and offers no line — because the page has no translation file to name,
+# is fine", it would be marking its own homework: a single fault writes the claim
+# is the failure this file exists to avoid.
+# it grants in the same breath — the integration suite asserts exactly that,
+# its previous version, so a single commit can add a line and take the exception
+# line can bridge. A printed line is therefore a signal in itself: getting one
+# line for it is still here, REPLACE that line: two lines for the same key is a
+# longer matches the files grants nothing. The check prints a `note:` for lines
+# may land before the bump or arrive alongside it; what is checked is the state
+# means an exception can actually settle this page.
+# moves. Change the English and the first hash no longer matches; change the
+# no CODEOWNERS rule on it yet, and adding one is the thing that would turn this
+# normalised text would let a page count as "changed" for the exception and
+# of the tree under review. Note what that does not say: a bump submitted on its
+# of this file, which is where the design says this judgment belongs). Gianni
+# offered again in every run, forever, producing nothing each time.
+# one file as far as this gate is concerned. That is deliberate and it should
+# or because the manifest records a src that is not the English on disk, which no
+# out-of-date translation would get marked current without anyone noticing.
+# own, without the approval present, is still refused. "Either order" is about
+# pipeline writes this file — it is edited by hand, so the claim and the thing it
+# read. The second pins the translated file you looked at. Add one only when you
+# reviewed the equivalence evidence and authorised these 9 lines.
+# routes each, deleting Using_Zcash/Blockchain_Explorers.md and
+# same thing as enforcement.
+# shape will recur:
+# should not turn a build red.
+# spaces — is deliberately NOT normalised away, because losing one changes how
+# stay that way: hashing raw bytes here while the rest of the pipeline hashes
+# that English.
+# that have stopped matching, and those notes never fail the check — housekeeping
+# the page renders.) So two canonically-equivalent spellings of the same text are
+# the record moves with it. The invariant check refuses to let a record move
+# translation and the second no longer does. A line left behind after the page
+# translations never carried the typo, so they are already correct for it.
+# translations.
+# unsettleable state this file exists to get out of.
+# which that same commit merely repointed at the surviving routes — one line
+# while the translation file itself stands still, because that is exactly how an
 ak/Zcash_Community/ZCAP.md  sha256:44c0805542e479abb7fdec9684d7c5ff481b1caa4f542a806929d560bd40c820  sha256:057292fd49f6f52c3878d75937c7965537c7a83745b88d3ee0ae4a91f8f696c6
+ar/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:a2dd883f46ec2048f32d6f0bc8890b316b0550d1922eb130e78d035a1e5290ce
+ar/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:48c6b42a9f24106bc5a1d67aac91b6bf517660ba0e638f7360ff5b0d3f75c789
+ar/Zcash_Tech/Outgoing_View_Keys.md sha256:90119ac63ec7bd1d4b84cedec9f45e088b0ca8b9c0d4d06de95a326494d751f6 sha256:8fbd445c91adbe2a31837aab0507b9cc7ed75a914489f1b62ef54551c8f3dc7a
 de/Zcash_Community/ZCAP.md  sha256:44c0805542e479abb7fdec9684d7c5ff481b1caa4f542a806929d560bd40c820  sha256:f2a907fbd914c587c78e64d552c5a6c99dedec9656c9cffa690036e5aad5d210
 de/Zcash_Community/ZFAV_Club/Guides/Github_With_IPFS.md  sha256:5fcb667443f13abd677a5042d84c20a3c4feac2cf068a572199c4d866bab5758  sha256:9032784a58db2f666ab50f3fe2cfbcb73baed84b51bccefad734ecba8c64dbe1
 de/Zcash_Organizations/Electric_Coin_Company.md  sha256:49a1ddaa2a10431f5528fe322a21dd095aa0f16c38dc1ca4bbfabfbcc2db5f2d  sha256:6e9028b819db8bd084d2f0e214c104f078b19ef45a61e984a54b27e831f4be84
@@ -153,55 +135,78 @@ el/guides/Ywallet_FROST_Demo.md  sha256:8b6b33cf99df0d8cd50c78bdb177bd1d4c61c5ed
 id/Zcash_Community/ZCAP.md  sha256:44c0805542e479abb7fdec9684d7c5ff481b1caa4f542a806929d560bd40c820  sha256:97fbb8a5cbc64bbe93975989d48780fd43632788965f9be7d56ba0d4c738f64c
 id/guides/Ywallet_FROST_Demo.md  sha256:8b6b33cf99df0d8cd50c78bdb177bd1d4c61c5ed6ef37b3f404dc828126edd49  sha256:1368ad54e49cf4ec18ae1b3044941cd593427067385bc39f2e7742b7582f977f
 uk/Zcash_Community/ZCAP.md  sha256:44c0805542e479abb7fdec9684d7c5ff481b1caa4f542a806929d560bd40c820  sha256:ed797fce3430db7d3eef0e6531b4f0d4d93b5aa10e409ba689e9c30f61481a72
-
-
 # guides/Zingolib_and_Zaino_Tutorial.md: English 956b6411d only fixed "recieve" -> "receive" (line 28); the
 # translations never carried the typo, so they are already correct for it.
 # Checked by diff of eb4027f22..956b6411d, confirmed by Gianni 2026-11-13.
+
 fr/guides/Maya_Protocol.md  sha256:fc48f17ffff9c4cc8a0a389249c214f1cffb1b75857700dccf7e355d4c63294b  sha256:d7407fb3bfa1caf57e0732546ea100d8b8fcc64634985979e0ccfc23da1c3c97
-ar/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:a2dd883f46ec2048f32d6f0bc8890b316b0550d1922eb130e78d035a1e5290ce
-ar/Zcash_Tech/Outgoing_View_Keys.md sha256:90119ac63ec7bd1d4b84cedec9f45e088b0ca8b9c0d4d06de95a326494d751f6 sha256:8fbd445c91adbe2a31837aab0507b9cc7ed75a914489f1b62ef54551c8f3dc7a
-ar/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:48c6b42a9f24106bc5a1d67aac91b6bf517660ba0e638f7360ff5b0d3f75c789
 de/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:4419cd98fc93c9081eff5b704bcfe5a6969931c0eb0b6d88408e759a1e0302f1
-de/Zcash_Tech/Outgoing_View_Keys.md sha256:90119ac63ec7bd1d4b84cedec9f45e088b0ca8b9c0d4d06de95a326494d751f6 sha256:7418c4771b0f0f0348a4681b60e70d8c16ede2753515915fe2c9dd34d058aa9d
 de/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:d29ed525aadec269f2be21d27a62975fb8dc51337b37a732547aa3983b71db7c
+de/Zcash_Tech/Outgoing_View_Keys.md sha256:90119ac63ec7bd1d4b84cedec9f45e088b0ca8b9c0d4d06de95a326494d751f6 sha256:7418c4771b0f0f0348a4681b60e70d8c16ede2753515915fe2c9dd34d058aa9d
+de/guides/Zingolib_and_Zaino_Tutorial.md  sha256:918dc206a21b749aa3f4c7bdf3fef606a41231c31b38ec7d4cd4c7aaa331d1f2  sha256:ce4fb18c7ae39e3d9227da8687db357df2664350e534a98c21ad033e3a674f93
 ee/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:358ac5ab31462ac8ad392213b0737b9056eae3cfd38caed2a1d700c9a768cc66
 ee/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:8443b7d2865848c3258aeec3014d772203cc73c36195ff5401ba0f9e60babf83
+ee/guides/Zingolib_and_Zaino_Tutorial.md  sha256:918dc206a21b749aa3f4c7bdf3fef606a41231c31b38ec7d4cd4c7aaa331d1f2  sha256:ea1e1a8d48e73210d770639207177d6ddaece67561c529ae5c225d3d2337004b
+el/Using_Zcash/Encifher_Swaps.md  sha256:121b2fe7aaaa21e01dbe6416d9ea0c624fad6743600c1731b6a257f697aba8b5  sha256:d23ab4e6567491c39ff59d592146c4c926447a60f1ee733b8b3037644e93056e
+el/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:893d0bd23d34ec3c412a7d65b5ec943d84d9d65f6880b1d90bd7516ea1eb7464
 el/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:510ea0feddd06b1c0a598aff1a610e333868c1ad52c1984c805d19e754196318
 el/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:a821598aa68542f36ce26c203771cba8c77168bfa0fdfba0379b60feb428265d
+es/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:7ffe6260c3fb2bb090a874dfc531476a0a1cf0e690d5200e2328ed7fd79c6439
+es/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:bcb9ac2926cda72aace027c6390491211406bde9aa9908338245d98950ef1bf8
+es/Zero_to_Zero_Knowledge/Hash_Functions.md sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6 sha256:40d9be2fe159aae4f5d8bdad4373bd43d5299218695645c777a11cddf7cc1f35
+es/guides/Zingolib_and_Zaino_Tutorial.md  sha256:918dc206a21b749aa3f4c7bdf3fef606a41231c31b38ec7d4cd4c7aaa331d1f2  sha256:f116bfb6da1a143b44511582dece8acb59b5ea80e1fd3d0282dccd3a6cbbb13a
 fa/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:b4e9f70a6e15d21a35a5309eb938058ad5a1127d147fe283638de9c4ba51974d
 fa/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:86d6be99fe7d65b318a034d91b4ef56b1bf035c4a9c033a4de66000389f29ef2
+fr/Start_Here/Zcash_Resources.md  sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53  sha256:eb073718d0fdac1e9078038d460261b090372b49319191fedd348c561a222614
+fr/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:c10a4658ef311788f0dfe6ee916183184c41d20ee926552c7167a1b84c12cda7
+fr/Zcash_Community/ZCAP.md  sha256:44c0805542e479abb7fdec9684d7c5ff481b1caa4f542a806929d560bd40c820  sha256:edecd05d80ab4a0817b2d4e5e18f31c63bfa3c6a33a595cf5bc390920b7534fe
 fr/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:eb4bfda006a38e0826636d5e937a0faad6c3dadfd91286d24e2590bf172b2076
 fr/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:41875f6b052a67285b4c9a94cf5e7b5340746710db1bfca01630d5a7ab235dbd
+fr/Zero_to_Zero_Knowledge/Hash_Functions.md sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6 sha256:dd1e491653013f8d2e5d8128c5905ed7e7276d104778ec89a9aa8eb100a85812
+fr/guides/Raspberry_Pi_4_Full_Node.md  sha256:a5eff241cac5cd3cb7e4bebb4123c8fd0e27bc2178241875dfeb3131a7ca213c  sha256:3006a2364335ba8c6a031942c57d1017cbbc7f1df06e8d1de6b55066fc9c4eb6
+ha/contribute/Community_Infrastructure.md sha256:9a12d99d3a652d834bbeb2ab51009686470173c2bbcc37171e62c48b28019c4f sha256:9ae36ad55573e65031e4a177cde921b8ddb2409c6e2c2fc1cbc479deabaa7c70
+hi/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:ff2eb163f64d4c6c98454e19eb42b73538d13c7c460fbd88b5a7fb5754fcf009
+hi/Zcash_Community/ZCAP.md  sha256:44c0805542e479abb7fdec9684d7c5ff481b1caa4f542a806929d560bd40c820  sha256:3912b5bbd9e79803d22c7dfc029bdc866bcfda666a9057dffd74357768ef974f
+hi/Zcash_Organizations/Electric_Coin_Company.md  sha256:49a1ddaa2a10431f5528fe322a21dd095aa0f16c38dc1ca4bbfabfbcc2db5f2d  sha256:75eff7abbf0122bf64c56e556d35ed91746f06c04290b55e4557d50b5d3b3d43
 hi/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:a6bfedb220f0928975a13271bb5e86121b3d898f77c962550fa66384ac3bfbae
 hi/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:39474097a3cd40d0f068e6ff657da7bd6e067078113e1eeea28a2ecef9619102
 id/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:d1af9b6f1a05ed24f8ef9743ea3f6f9f91d306dea2d068c35bcc96d4e932a43c
 id/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:3ccd94cf7404201a5b82835691143f86d8218758faad2137a0a60f176cdff1ba
+id/guides/Zingolib_and_Zaino_Tutorial.md  sha256:918dc206a21b749aa3f4c7bdf3fef606a41231c31b38ec7d4cd4c7aaa331d1f2  sha256:30aba46fc154600fb2ec815c0c380035b70217c07f9c12daa8d125e6658f5ca2
 ig/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:ddcc80c25efda1909a998bb6e81a698c847b5cb5184a98cde35e3221c0373963
 ig/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:3ae73c51177862c555732ec306281ed5f95ee650c8726fd78292c285054c0f52
 ja/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:59886d2fd87347a593805a48527ebc426d317a6a286fbbb3f81f5b8e0b507f7a
 ja/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:6e9034a51ac36610943c012d139c054065801142b9f026154be9d6806b41cdeb
+ko/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:e6f512c606a01be4161126f1ae354d3a94320e4cd1bbae4153af927554746285
+ko/Zcash_Community/ZCAP.md  sha256:44c0805542e479abb7fdec9684d7c5ff481b1caa4f542a806929d560bd40c820  sha256:f81bc16858366a3aeb89b0ad9220981b142cb5e6ea3f24fae689fe72332d6027
+ko/Zcash_Organizations/Electric_Coin_Company.md  sha256:49a1ddaa2a10431f5528fe322a21dd095aa0f16c38dc1ca4bbfabfbcc2db5f2d  sha256:740d781ab4a1e8256ed26a4b318d94b88279bcad5699f3fbe4c8f8dec04d4579
+ko/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:bda274dfda3be39e4ab5f9b5470ad965ab1f7dc374f866c3949d495e7dd9f742
+ko/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:5418d61753b04c18587369cd5d034bf0c7215bbff64c827e3716e41bac19f68a
 sw/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:4119a4580ced8924fc8ea4e67847e3f257a88a62aa933f7d040ff94f7690c262
 sw/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:f788087adfc5d5dafa28ccd700ba7e046f9af40f3911d0e44c28bf2d588bd39d
+sw/guides/Zingolib_and_Zaino_Tutorial.md  sha256:918dc206a21b749aa3f4c7bdf3fef606a41231c31b38ec7d4cd4c7aaa331d1f2  sha256:a6972c0a3bd59ac47a5730ff01a9aa70f9fee94e2cdb719d22d3e1a7be6f9b86
+tr/Zcash_Community/ZCAP.md  sha256:44c0805542e479abb7fdec9684d7c5ff481b1caa4f542a806929d560bd40c820  sha256:4c40e75726fbb2c323b24693039bc8224777bf8156feb30d172bfb9d7e0c14ed
 tr/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:1297d4e764fb75d4736a82022663407f66653a1851491def0026e6eb48abf80c
 tr/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:44a2766a50272f300aed749f8b65ee5d2594f495c16560442a8f4aaeecb4371e
+tr/guides/Ywallet_FROST_Demo.md  sha256:8b6b33cf99df0d8cd50c78bdb177bd1d4c61c5ed6ef37b3f404dc828126edd49  sha256:6f685c06b42eadfd2f899c7f8484db1be7ec58284e25f2b95eab8b7c48655c10
+tr/guides/Zingolib_and_Zaino_Tutorial.md  sha256:918dc206a21b749aa3f4c7bdf3fef606a41231c31b38ec7d4cd4c7aaa331d1f2  sha256:bf545c25b778f92312e9c8f9a17a8f31ab3c6c98f7e3be435ca6dd6b8d02ac43
+uk/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:43e473d8a582d38e1313c0b0eef2c278a9a815d45ea5f9029fee21b21e521143
 uk/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:ff110bd440f9be777216a48e749aa821d7a962c85303e55e8965e9fb82d6a335
 uk/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:4ef83bda860ce3fa8b003344438e1d276b48a42512d56578d17a3664255246b4
+uk/guides/Zingolib_and_Zaino_Tutorial.md  sha256:918dc206a21b749aa3f4c7bdf3fef606a41231c31b38ec7d4cd4c7aaa331d1f2  sha256:f400ad70be95f5623c6361ebb3a97879c45b5f472ea2145f759663557025e1e0
+yo/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:15f3524b22ef5fbc23cb4784d4327006c98366bc7f0c4f56022399e6d9f86b34
+yo/Zcash_Community/Community_Projects.md sha256:369a320f29ab5ad2e725fc505515816ab9961b0a500132bd0a0e09a3c9cc7c5d sha256:5dc3582b1790c0ca254f904ae087df9b3000faeb3afda96c2b4c2e5200e95d50
+yo/Zcash_Tech/NU5.md  sha256:9fcd5b14299483ddf5cec9c4645ed1a4dfb8d9d18a8c22d07051d218f82b8e04  sha256:e693d475332460000ab519d9a1a50c92606815d22200b3986c07fe017a29d8ac
+yo/Zcash_Tech/Sprout.md sha256:0632a7ca215b206d8e8d72c8a823decdf9d9295944f241079bed47a7d614aa01 sha256:4717d799e9936541f649689e6d20696f815493b423cd3e7c9965b44f69007633
 zh/Zcash_Tech/NU5.md sha256:9e52010786b9bf79726b1014467a6609ea00fd90e1104397a032cf5cb0deb6d4 sha256:be529e77f639e294f56f4b00714ae9905c053a7b38ef52371af73fd01fa4e4d2
 zh/Zcash_Tech/NU7.md sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b sha256:b13ddec61069eb0e3a1273fd2915c00700a4bc8868903826177e44d2974fbb1e
+ar/Glossary_and_FAQs/Zcash_Library.md  sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88  sha256:c538a46b951d918dece6078b8ec9b6318132c514375472c74aef2bb4cc01f373
+de/Glossary_and_FAQs/Zcash_Library.md  sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88  sha256:c004ac0e84713cbed3e16b38281551a4bf555750c3a6ff7e823392429751b65b
+ee/Glossary_and_FAQs/Zcash_Library.md  sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88  sha256:a25c26c3de254cd530fd9fe4413bf17d47c8ee671d3cfb34ce7932fff796620d
+el/Glossary_and_FAQs/Zcash_Library.md  sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88  sha256:d57cd0ce463775f50662ae7d597c538387ad2ce753f675a461d0106c1016be60
+zh/guides/Zingolib_and_Zaino_Tutorial.md  sha256:918dc206a21b749aa3f4c7bdf3fef606a41231c31b38ec7d4cd4c7aaa331d1f2  sha256:73b2bebaac31247b730fea95e6476505668c385a32de2416a10bef9458c0cfb5
 ja/Using_Zcash/Zcash_Mining_Guide.md sha256:102bfed796f607e30848db85123c2ec84676fb4d42f1cda7d69f4157d2f5181d sha256:274feb270875f179783d13dbdf51ff253361cef76ec50665d269c531febbdf9f
-fr/Zero_to_Zero_Knowledge/Hash_Functions.md sha256:fc5602b96d5d4123c20ce1c57e73556e326b521047dd425cf6b387ee2a9d53e6 sha256:dd1e491653013f8d2e5d8128c5905ed7e7276d104778ec89a9aa8eb100a85812
-ha/contribute/Community_Infrastructure.md sha256:9a12d99d3a652d834bbeb2ab51009686470173c2bbcc37171e62c48b28019c4f sha256:9ae36ad55573e65031e4a177cde921b8ddb2409c6e2c2fc1cbc479deabaa7c70
-yo/Zcash_Community/Community_Projects.md sha256:369a320f29ab5ad2e725fc505515816ab9961b0a500132bd0a0e09a3c9cc7c5d sha256:5dc3582b1790c0ca254f904ae087df9b3000faeb3afda96c2b4c2e5200e95d50
-yo/Zcash_Tech/Sprout.md sha256:0632a7ca215b206d8e8d72c8a823decdf9d9295944f241079bed47a7d614aa01 sha256:4717d799e9936541f649689e6d20696f815493b423cd3e7c9965b44f69007633
-el/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:893d0bd23d34ec3c412a7d65b5ec943d84d9d65f6880b1d90bd7516ea1eb7464
-fr/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:c10a4658ef311788f0dfe6ee916183184c41d20ee926552c7167a1b84c12cda7
-hi/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:ff2eb163f64d4c6c98454e19eb42b73538d13c7c460fbd88b5a7fb5754fcf009
 ja/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:b3c06b66e164a97ab1f4381cfd3bdd520b74192c0e3f30aa7d3822b0332c646f
-ko/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:e6f512c606a01be4161126f1ae354d3a94320e4cd1bbae4153af927554746285
 pt/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:d30626dbb074ec8bb8e527451bfe2ce0b7e248ba1fc203c8ba73bf126e072827
 ru/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:17b0069c0b8030594dc9194fa1a955b75002ff554e36d86039dd27eb03683cab
 sw/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:0e922903451d7731918bfe35da1d863f7b6b9139d450f0594e616f8d2228570d
-uk/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:43e473d8a582d38e1313c0b0eef2c278a9a815d45ea5f9029fee21b21e521143
-
-yo/Zcash_Community/Community_Links.md  sha256:261b775c262863ffb888869891b783d4d04b3087283f0252311eb51c5695041b  sha256:15f3524b22ef5fbc23cb4784d4327006c98366bc7f0c4f56022399e6d9f86b34
