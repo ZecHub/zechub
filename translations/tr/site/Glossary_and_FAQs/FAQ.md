@@ -1,205 +1,148 @@
 # Sıkça Sorulan Sorular
 
-Zcash hakkında en sık sorulan soruların bir listesi. Zcash istemcisinde sorun giderme için lütfen [resmî sorun giderme kılavuzuna](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html) bakın.
+Zcash hakkında en sık sorulan soruların listesi. Zcash istemcisinde sorun giderme için lütfen [resmî sorun giderme kılavuzuna](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html) bakın.
 
-### Hızlı Gezinme
+## Hızlı yanıtlar
 
-<div className="flex flex-wrap gap-2 my-4">
-  <a href="#what-is-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Zcash nedir?</a>
-  <a href="#how-can-i-acquire-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Zcash nasıl edinebilirim?</a>
-  <a href="#what-is-the-difference-between-zcash-and-other-cryptocurrencies" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Diğer kripto paralardan farkı nedir?</a>
-  <a href="#how-is-the-zcash-protocol-governed" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Protokol yönetişimi?</a>
-  <a href="#where-is-my-transaction" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">İşlemim nerede?</a>
-  <a href="#is-zcash-really-private" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Zcash gerçekten gizli mi?</a>
-  <a href="#a-few-common-misconceptions" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Yaygın yanlış kanılar</a>
-  <a href="#zcashd-stopped-working-what-do-i-run-now" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">zcashd çalışmayı durdurdu mu?</a>
-  <a href="#how-do-i-move-my-zcashd-wallet-to-zallet" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Cüzdanımı Zallet'a nasıl taşırım?</a>
-  <a href="#what-is-ironwood-and-do-i-need-to-do-anything" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Ironwood nedir?</a>
-  <a href="#which-full-node-should-i-run" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Hangi tam düğüm?</a>
-  <a href="#where-do-i-look-up-a-term-from-a-release-note" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Bir terime nereden bakabilirim?</a>
-</div>
+<FaqGlance items='[{"label":"Buy ZEC","text":"On exchanges, DEXs or swap platforms.","href":"#how-can-i-acquire-zcash"},{"label":"Privacy","text":"Shielded transactions hide sender, amount and recipient.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Retired. Run Zebra, Zaino and Zallet instead.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Live since 28 July 2026. Shielded funds may need to move.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
----
+## Temel bilgiler
 
-## Zcash nedir?
+<FaqItem q="What is Zcash?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zcash, hızlı, gizli işlemler ve düşük ücretler sunan dijital bir para birimidir. Gizlilik, Zcash’ın temel özelliğidir. Tüm işlemleri şifrelemek için sıfır bilgi kanıtlarının (zero-knowledge proofs) kullanımına öncülük etmiştir.
 
-Zcash, hızlı, gizli işlemler ve düşük ücretler sunan dijital bir para birimidir. Gizlilik, Zcash'in temel özelliğidir. Tüm işlemleri şifrelemek için sıfır bilgi kanıtlarının kullanımına öncülük etmiştir.
+Anında, mobil, güvenli ve gizli ödemeler için çeşitli cüzdanlar mevcuttur: [Cüzdanlar](/using-zcash/wallets)
 
-Anında, mobil, güvenli ve gizli ödemeler için çeşitli cüzdanlar kullanılabilir: [Cüzdanlar](/using-zcash/wallets)
+</FaqItem>
 
-</div>
+<FaqItem q="How can I acquire Zcash?">
 
-## Zcash nasıl edinebilirim?
+ZEC’ı [gözetimli borsalardan](/using-zcash/custodial-exchanges), [DEX’lerden](/using-zcash/dex) veya [merkezi takas platformlarından](/using-zcash/centralized-swaps) satın alabilirsiniz.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zcash’ı eşler arası olarak da satın alabilir veya madencilik yaparak edinebilirsiniz.
 
-ZEC'ı [gözetimli borsalardan](/using-zcash/custodial-exchanges), [DEX'lerden](/using-zcash/dex) veya [merkezi takas platformlarından](/using-zcash/centralized-swaps) satın alabilirsiniz.
+</FaqItem>
 
-Zcash'ı eşler arası olarak da satın alabilir veya madencilik yoluyla edinebilirsiniz.
+<FaqItem q="What is the difference between Zcash and other cryptocurrencies?">
 
-</div>
-
-## Zcash ile diğer kripto paralar arasındaki fark nedir?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-Zcash, Bitcoin veya Ethereum'dan temelde daha gizlidir. Hızlı blok süreleri (NU7 Kasım 2026'da etkinleştirildiğinden beri 25 saniye; öncesinde 75 saniyeydi), düşük ücretler ve düzenli ağ yükseltmeleri sunar.
+Zcash, Bitcoin veya Ethereum’dan temelde daha gizlidir. Hızlı blok süreleri (NU7 Kasım 2026’da etkinleştirildiğinden bu yana 25 saniye; öncesinde 75 saniyeydi), düşük ücretler ve düzenli yükseltmeler sunar.
 
 Kullanıcılar **Şeffaf** veya **Korumalı** işlemler arasında seçim yapabilir. Daha fazla bilgi için [Korumalı Bir Ekosistem](https://electriccoin.co/blog/shielded-ecosystem) sayfasına bakın.
 
-</div>
+</FaqItem>
 
-## Zcash protokolünün yönetişimi nasıl sağlanır?
+<FaqItem q="Is Zcash really Private?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+**Evet.** Zcash, korumalı işlemlerde gönderici, tutar ve alıcı verilerini şifreler.
 
-Protokol, **Zcash İyileştirme Önerisi (ZIP)** süreciyle yönetilir. Herkes bir ZIP taslağı gönderebilir. Taslaklar topluluk tarafından tartışılır ve ZIP editörleri tarafından kabul edilir veya reddedilir:
+Zcash şunları **yapmaz**:
+
+- Çoklu imzalı işlemleri şifrelemez (FROST entegrasyonu beklemede)
+- Şeffaf işlemlerle ilişkilendirilmeye karşı koruma sağlamaz
+- IP adreslerini gizlemez
+
+Daha fazla bilgi: [Korumalı Bir Ekosistem](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+
+</FaqItem>
+
+<FaqItem q="How is the Zcash protocol governed?">
+
+Protokol, **Zcash İyileştirme Önerisi (ZIP)** süreciyle yönetilir. Herkes bir ZIP taslağı sunabilir. Taslaklar topluluk tarafından tartışılır ve ZIP editörleri tarafından kabul edilir veya reddedilir:
 
 - [Daira Hopwood](https://twitter.com/feministPLT) (Electric Coin Company)
 - [Deirdre Connolly](https://twitter.com/durumcrustulum) (Zcash Foundation)
 
-Kararlar spesifikasyona yazılır ve ağ bunları benimsediğinde zincir üstünde onaylanır.
+Kararlar spesifikasyona yazılır ve ağ tarafından benimsendiklerinde zincir üstünde onaylanır.
 
-</div>
+</FaqItem>
 
-## İşlemim Nerede?
+## Gönderme ve alma
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="Where is my Transaction?">
 
-Önce [blok gezginleri hakkındaki kılavuzumuzu](/guides/blockchain-explorers) okuyun. Ardından [Zcash Blok Gezgini'ni](https://mainnet.zcashexplorer.app) kontrol edin.
+Önce [blok gezginleri hakkındaki kılavuzumuzu](/guides/blockchain-explorers) okuyun. Ardından [Zcash Blok Gezgini](https://mainnet.zcashexplorer.app) sayfasını kontrol edin.
 
-Sabit bir 25 dakikalık sona erme süresi veya otomatik geri ödeme zamanlayıcısı yoktur. Cüzdanınızın kaydettiği sona erme yüksekliğini ve ilk ödemenin madenciliğinin yapılıp yapılmadığını kontrol edin. Ödeme, madenciliği yapılmadan sona erdiyse zincir üstünde sonuçlanmamıştır; sona erme bir geri ödeme işlemi oluşturmaz. Yeniden deneme talimatlarını uygulamadan önce cüzdanın eşitlenmesini bekleyin. [işlem sorun giderme](/using-zcash/transactions#troubleshooting-stuck-transactions) ve [ZIP 203](https://zips.z.cash/zip-0203) sayfalarına bakın.
+Sabit bir 25 dakikalık sona erme süresi veya otomatik para iadesi sayacı yoktur. Cüzdanınızın kaydettiği sona erme yüksekliğini ve ilk ödemenin madenciliğinin yapılıp yapılmadığını kontrol edin. Ödeme madenciliği yapılmadan süresi dolduysa zincir üstünde kesinleşmemiştir; sürenin dolması bir para iadesi işlemi oluşturmaz. Cüzdanınızın yeniden deneme yönergelerini izlemeye başlamadan önce eşitlenmesini bekleyin. [işlem sorunlarını giderme](/using-zcash/transactions#troubleshooting-stuck-transactions) ve [ZIP 203](https://zips.z.cash/zip-0203) sayfalarına bakın.
 
 **Bir işlemin görünmemesinin yaygın nedenleri:**
 
 - Bağlantının kesilmesi
 - İşlem ücretinin çok düşük olması
 - Ağın aşırı yüklenmesi
-- Çok fazla şeffaf girdinin bulunması (boyutun çok büyük olması)
+- Çok fazla şeffaf girdi olması (boyutun çok büyük olması)
 
-**Başarıyla tamamlamak için ipuçları:**
+**Başarılı olmak için ipuçları:**
 
 - Kararlı bir bağlantı kullanın
-- Standart ücreti ödeyin (veya öncelik için daha yüksek bir ücret ödeyin)
-- Bekleyin ve daha sonra yeniden deneyin
+- Standart ücreti ödeyin (öncelik için daha yüksek ücret ödeyin)
+- Bekleyip daha sonra yeniden deneyin
 - İşlemi küçük tutmak için daha az girdi kullanın
 
-</div>
+</FaqItem>
 
-## Zcash gerçekten Gizli mi?
+## Yazılım ve ağ yükseltmeleri
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="zcashd stopped working, what do I run now?">
 
-**Evet.** Zcash, korumalı işlemlerde gönderen, tutar ve alıcı verilerini Şifreler.
+zcashd kullanımdan kaldırıldı. 6.20.0 sürümü 18 Temmuz 2026’da 3417100 numaralı blokta kendini kapattı ve Ironwood’ı (NU6.3) hiçbir zaman desteklemedi; bu nedenle yükseltilebilecek daha yeni bir sürüm yok.
 
-Zcash şunları **yapmaz**:
+Bunun yerine Z3 yığınını çalıştırın. Üç program, zcashd’ın tek başına yaptığı işi paylaşır:
 
-- Çoklu imzalı işlemleri Şifrelemez (FROST entegrasyonu beklemede)
-- Şeffaf işlemlerle olan korelasyonlara karşı koruma sağlamaz
-- IP adreslerini gizlemez
+- **[Zebra](/zcash-tech/zebra-full-node)** Zincir’i doğrular
+- **[Zaino](/zcash-tech/zaino)** Zincir’i dizine ekler ve cüzdan verilerini sunar
+- **[Zallet](/zcash-tech/zallet)** paranızı saklar
 
-Daha fazla bilgi için: [Korumalı Bir Ekosistem](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
-
-</div>
-
-## zcashd çalışmayı durdurdu, şimdi ne çalıştırmalıyım?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-zcashd kullanımdan kaldırıldı. 6.20.0 sürümü 18 Temmuz 2026'da 3417100 numaralı blokta kendini kapattı ve Ironwood'ı (NU6.3) hiçbir zaman desteklemedi; dolayısıyla yükseltilecek daha sonraki bir sürüm yoktur.
-
-Bunun yerine Z3 yığınını çalıştırın. Üç program, zcashd'nın tek başına yaptığı işi paylaşır:
-
-- **[Zebra](/zcash-tech/zebra-full-node)**, Zincir'i doğrular
-- **[Zaino](/zcash-tech/zaino)**, Zincir'i indeksler ve cüzdan verilerini sunar
-- **[Zallet](/zcash-tech/zallet)**, varlıklarınızı tutar
-
-[Zakura](/zcash-tech/zakura-node) alternatif bir tam düğümdür. Ayrıca kendi üzerinde zcashd çalıştırır; bu da başka yazılımlar hâlâ eski arayüzü bekliyorsa yardımcı olur.
+[Zakura](/zcash-tech/zakura-node) alternatif bir tam düğümdür. Ayrıca kendi üzerinde zcashd çalıştırır; bu, başka yazılımlar hâlâ eski arayüzü bekliyorsa yardımcı olur.
 
 [geçiş kılavuzuyla](/guides/migration-guide-zcashd-to-zebrad-zallet) başlayın.
 
-</div>
+</FaqItem>
 
-## zcashd cüzdanımı Zallet'a nasıl taşırım?
+<FaqItem q="How do I move my zcashd wallet to Zallet?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zallet mevcut bir `wallet.dat` cüzdanını taşır; böylece paranız ve adresleriniz sizde kalır.
 
-Zallet mevcut bir `wallet.dat`'ı taşır; böylece varlıklarınızı ve adreslerinizi korursunuz.
+Önce `wallet.dat` yedeğini alın, ardından [geçiş kılavuzunu](/guides/migration-guide-zcashd-to-zebrad-zallet) izleyin. Zallet içindeki bakiyenizi doğrulayana kadar bu yedeği saklayın.
 
-Önce `wallet.dat` için yedek alın, ardından [geçiş kılavuzunu](/guides/migration-guide-zcashd-to-zebrad-zallet) izleyin. Bakiyenizi Zallet içinde doğrulayıncaya kadar bu yedeği saklayın.
+[Zallet hızlı başvuru](/using-zcash/zallet-quick-reference-guide), geçişi tamamladıktan sonra günlük komutları kapsar.
 
-[Zallet hızlı başvuru](/using-zcash/zallet-quick-reference-guide) belgesi, geçiş yaptıktan sonra günlük komutları kapsar.
+</FaqItem>
 
-</div>
+<FaqItem q="What is Ironwood, and do I need to do anything?">
 
-## Ironwood nedir ve bir şey yapmam gerekiyor mu?
+Ironwood, 28 Temmuz 2026’dan beri ana ağda etkin olan NU6.3 ağ yükseltmesidir (network upgrade). Düzeltilmiş bir devre üzerine kurulu korumalı bir havuz ekler ve eski [Orchard](/using-zcash/shielded-pools) havuzunu mühürler; böylece hiç kimsenin ZEC uydurmadığı doğrulanabilir.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-Ironwood, ağ yükseltmesi NU6.3'tür. 28 Temmuz 2026'da 3.428.143 numaralı bloktan beri ana ağda çalışmaktadır. Düzeltilmiş bir devre üzerine kurulmuş korumalı bir havuz ekler ve eski [Orchard](/using-zcash/shielded-pools) havuzunu mühürler; böylece herkes Orchard'da sahte ZEC üretilmediğini doğrulayabilir.
-
-**Korumalı varlıklarınız varsa bunların taşınması gerekebilir.** Değer, Orchard'dan yalnızca [turnike](/zcash-tech/the-turnstile) üzerinden çıkar ve cüzdanlar bu taşımayı farklı zamanlarda ve farklı şekillerde gerçekleştirir. Herhangi bir şeyi elle taşımadan önce cüzdan sağlayıcınıza danışın.
+**Korumalı paranız varsa, taşınması gerekebilir.** Değer, Orchard’dan yalnızca [turnike](/zcash-tech/the-turnstile) aracılığıyla çıkar ve cüzdanlar bu taşımayı farklı zamanlarda, farklı şekillerde gerçekleştirir. Herhangi bir şeyi elle taşımadan önce cüzdan sağlayıcınıza danışın.
 
 Nelerin değiştiğini ve nedenini öğrenmek için [Ironwood](/zcash-tech/ironwood) sayfasını okuyun.
 
-</div>
+</FaqItem>
 
-## Hangi tam düğümü çalıştırmalıyım?
+<FaqItem q="Which full node should I run?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+**[Zebra](/zcash-tech/zebra-full-node)**, zcashd’ın doğrudan yerine geçen seçenektir ve geçiş kılavuzunda varsayılan düğümdür. Aksini gerektiren bir nedeniniz yoksa bunu seçin.
 
-**[Zebra](/zcash-tech/zebra-full-node)**, zcashd'in doğrudan yerine geçer ve geçiş kılavuzunun varsaydığı düğümdür. Aksine bir nedeniniz yoksa bunu seçin.
+**[Zakura](/zcash-tech/zakura-node)**, ölçeklenebilirliği hedefleyen, eşitlemesi daha hızlı ve yerel blok budama özelliğine sahip ikinci bir uygulamadır. Bu özelliklere ihtiyacınız varsa veya hâlâ zcashd ile iletişim kuran yazılımlara bağımlıysanız bunu seçin.
 
-**[Zakura](/zcash-tech/zakura-node)**, ölçeklenmeye odaklanan, daha hızlı eşitleme ve yerel blok budama sunan ikinci uygulamadır. Bunlara ihtiyacınız varsa veya hâlâ zcashd ile iletişim kuran bir yazılıma bağlıysanız bunu seçin.
+Her ikisi de aynı Zincir’i doğrular; dolayısıyla bu, konsensüsle değil işletim tercihleriyle ilgili bir seçimdir.
 
-Her ikisi de aynı Zincir'i doğrular; dolayısıyla bu, konsensüs seçimi değil, operasyonel bir tercihtir.
+</FaqItem>
 
-</div>
+<FaqItem q="Where do I look up a term from a release note?">
 
-## Sürüm notundaki bir terime nereden bakabilirim?
+[Zcash Kütüphanesi](/glossary-and-faqs/zcash-library) sayfasına bakın. Bu sayfada düğüm ve cüzdan yazılımları, korumalı havuzlar ve en sık karşılaşılan ZIP numaraları yer alır.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+</FaqItem>
 
-[Zcash Kütüphanesine](/glossary-and-faqs/zcash-library) bakın. Bu kütüphane, düğüm ve cüzdan yazılımlarını, korumalı havuzları ve en sık karşılaşılan ZIP numaralarını kapsar.
+## Sık karşılaşılan bazı yanlış anlamalar
 
-</div>
+| Yanlış anlama | Doğru yanıt |
+| --- | --- |
+| Zcash merkezi bir coin midir? | Hayır. Bir ticari marka anlaşması, Zcash Foundation veya ECC’ın topluluk konsensüsüne aykırı hareket etmesini önler. Yönetişimin merkeziyetsiz olduğu kanıtlanmıştır (bkz. [Messari raporu](https://messari.io/report/decentralizing-zcash)). Topluluk anketleri, ZecHub ve Zcash Foundation A/V Club geniş katılım sağlar. |
+| Zcash’ın arka kapısı var mı? | Hayır. Ne Zcash ne de geliştirdiğimiz herhangi bir kriptografik yazılım arka kapı içerir; bundan sonra da içermeyecektir. |
+| Zcash bir şirket tarafından mı kontrol ediliyor? | Yanlış. Araştırma için şirketlerle ortaklıklar kursak da Zcash merkeziyetsizliğe bağlılığını sürdürmektedir. Birden fazla özerk kuruluş, kendi gözetiminde saklama ve gizlilik hakları için birlikte çalışır. |
+| Zcash, diğer gizlilik coin’lerine kıyasla sınırlı gizlilik sunar | Hayır. Monero/Grin tarzı gizlilik, etkisiz hâle getirilebilen şaşırtmacalara dayanır. Zcash, tüm korumalı işlem verilerini şifreler; böylece havuzdaki her işlem birbirinden ayırt edilemez. [Yeterince Gizli Değil mi?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/) sayfasına bakın. |
 
-## Bazı yaygın yanlış kanılar
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4 overflow-x-auto">
-
-<table className="w-full border-collapse">
-  <thead>
-    <tr className="border-b border-border bg-amber-100 dark:bg-zinc-800">
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Yanlış Kanı</th>
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Doğru Yanıt</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash merkezi bir coin mi?</td>
-      <td className="py-4 px-5 text-foreground">Hayır. Bir ticari marka anlaşması, Zcash Foundation veya ECC'nın topluluk konsensüsüne karşı hareket etmesini engeller. Yönetişimin merkeziyetsiz olduğu kanıtlanmıştır (bkz. [Messari raporu](https://messari.io/report/decentralizing-zcash)). Topluluk anketleri, ZecHub ve Zcash Foundation A/V Club geniş katılımı mümkün kılar.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash'in bir arka kapısı var mı?</td>
-      <td className="py-4 px-5 text-foreground">Hayır. Ne Zcash ne de geliştirdiğimiz herhangi bir kriptografik yazılım bir arka kapı içerir ve gelecekte de içermeyecektir.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash bir şirket tarafından mı kontrol ediliyor?</td>
-      <td className="py-4 px-5 text-foreground">Yanlış. Araştırma için şirketlerle ortaklık kursak da Zcash merkeziyetsizliğe bağlılığını sürdürmektedir. Birden çok özerk kuruluş, kendi varlıklarını koruma ve gizlilik hakları doğrultusunda birlikte çalışır.</td>
-    </tr>
-    <tr className="hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash, diğer gizlilik coin'lerine kıyasla sınırlı gizliliğe sahiptir</td>
-      <td className="py-4 px-5 text-foreground">Hayır. Monero/Grin tarzı gizlilik, etkisiz hâle getirilebilen yemlere dayanır. Zcash, tüm korumalı işlem verilerini Şifreler; böylece havuzdaki her işlem birbirinden ayırt edilemez. [Yeterince Gizli Değil mi?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/) sayfasına bakın.</td>
-    </tr>
-  </tbody>
-</table>
-
-</div>
-
----
-
-**Son güncelleme:** Ekim 2026
-**Katkıda bulunmak ister misiniz?** [Bu sayfayı GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md) üzerinde düzenleyin
+**Son güncelleme:** Ekim 2026  
+**Katkıda bulunmak ister misiniz?** [GitHub üzerinde bu sayfayı düzenleyin](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)

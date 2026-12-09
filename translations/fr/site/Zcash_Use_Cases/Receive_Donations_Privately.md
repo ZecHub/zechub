@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Recevoir des dons en toute confidentialité avec Zcash
+# Recevez des dons en toute confidentialité avec Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Débutant - 5 min
-</span>
+<span>Débutant - 5 min</span>
 
+Acceptez des dons sans publier votre solde, l’identité de vos soutiens ni votre historique. Sur la plupart des blockchains, quiconque voit votre adresse peut consulter ces trois informations. Une adresse Zcash protégée les garde privées. Ce guide s’adresse aux créateurs, aux contributeurs de logiciels libres, aux communautés et à toute personne qui cherche à recueillir du soutien en ligne.
 
-## En bref
+## Pourquoi choisir les dons protégés
 
-- Utilisez une **adresse protégée (z)**
-- Ne partagez jamais publiquement une adresse transparente (t)
-- Encouragez les donateurs à envoyer depuis des portefeuilles protégés
-- Évitez de lier votre identité à vos transactions
+Une adresse de don publique révèle votre solde, l’identité des personnes qui vous ont envoyé de l’argent et chaque paiement que vous avez reçu. Vos soutiens sont alors exposés publiquement, ce qui les rend vulnérables à la surveillance ou au ciblage.
 
-<br/>
+Les transactions Zcash protégées masquent l’expéditeur, le destinataire et le montant. Vous pouvez ainsi recevoir du soutien sans exposer votre réseau financier.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> À qui s'adresse ce guide ?
-- Aux créateurs qui acceptent des dons
-- Aux contributeurs open source
-- Aux communautés qui collectent des fonds
-- À toute personne souhaitant un soutien financier confidentiel
+## Ce dont vous avez besoin
 
-<br/>
+- Un portefeuille compatible avec les adresses protégées, comme Zodl ou Zingo!. Consultez le [répertoire des portefeuilles](/wallets) pour en savoir plus.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Le problème
+## Comment recevoir des dons
 
-La plupart des cryptomonnaies exposent tout :
-- Le solde de votre portefeuille
-- Qui vous a envoyé de l'argent
-- L'intégralité de votre historique de transactions
+### Étape 1 : Créez une adresse protégée
 
-Cela crée des risques sérieux :
-- Perte de confidentialité financière
-- Ciblage ou surveillance
-- Exposition publique des donateurs
+Ouvrez votre portefeuille et créez une adresse unifiée avec un récepteur protégé. Les adresses unifiées commencent par `u1`. Les anciennes adresses protégées commençant par `zs` fonctionnent toujours, mais les nouveaux portefeuilles utilisent des adresses unifiées.
 
-<br/>
+### Étape 2 : Publiez uniquement l’adresse protégée
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Pourquoi Zcash ?
+Affichez-la sur votre site Web, vos profils sur les réseaux sociaux et votre page de dons, sous forme de texte et de code QR. Ne publiez jamais d’adresse transparente, qui commence par `t1` ou `t3`. Les adresses transparentes révèlent tous les paiements que vous recevez.
 
-Les transactions protégées de Zcash masquent :
-- L'adresse de l'expéditeur
-- L'adresse du destinataire
-- Le montant de la transaction
+### Étape 3 : Expliquez aux donateurs comment envoyer leur don
 
-Cela vous permet de recevoir des fonds **sans exposer votre graphe financier**.
+Demandez à vos soutiens d’envoyer leur don depuis un portefeuille prenant en charge les adresses protégées. Un donateur qui envoie des fonds depuis une adresse transparente expose sa propre adresse et le montant envoyé, même si votre solde reste privé. Si possible, ajoutez une courte précision sur votre page, car certains exchanges ne permettent de retirer des ZEC que vers des adresses transparentes.
 
-<br/>
+### Étape 4 : Proposez d’ajouter un mémo facultatif
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ce dont vous avez besoin
+Les donateurs peuvent joindre un mémo chiffré à un paiement protégé, par exemple leur nom ou un message. Précisez que cette option est facultative et que vous seul pouvez le lire.
 
-- Un portefeuille Zcash prenant en charge les adresses protégées :
-  - Zodl
-  - Zingo!
-  - Autres portefeuilles compatibles
+### Étape 5 : Séparez votre adresse de votre identité
 
-<br/>
+Ne publiez pas l’adresse à côté d’informations personnelles que vous souhaitez garder séparées. Utilisez une adresse distincte pour des projets ou des communautés sans lien entre eux, afin que les groupes de donateurs ne puissent pas être associés les uns aux autres.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guide étape par étape
+## Erreurs courantes à éviter
 
-### Étape 1 : créez une adresse protégée
-Ouvrez votre portefeuille et générez une **adresse z**.
-Elle commence généralement par : `zs...`
+- **Partager une adresse transparente.** Tous les paiements que vous recevez deviennent publics.
+- **Publier l’adresse à côté de votre identité personnelle.** N’importe qui peut alors vous associer au portefeuille.
+- **Réutiliser une adresse pour des causes sans lien entre elles.** Cela relie les publics concernés.
+- **Ne pas tenir compte des expéditeurs utilisant des adresses transparentes.** Leur part du paiement est publique ; expliquez donc aux donateurs comment envoyer des fonds depuis une adresse protégée.
 
+## À lire également
 
-### Étape 2 : partagez uniquement votre adresse protégée
-
-- Publiez votre adresse z sur :
-  - Votre site web
-  - Les réseaux sociaux
-  - Vos pages de dons
-
-**Ne partagez PAS d'adresse transparente (t).**
-
-### Étape 3 : guidez les donateurs (facultatif mais recommandé)
-
-Encouragez les donateurs à :
-- Utiliser des portefeuilles prenant en charge les transactions protégées
-- Envoyer depuis des pools protégés (et non transparents)
-
-### Étape 4 : adoptez une hygiène de confidentialité de base
-
-- Évitez de réutiliser la même adresse pour des identités sans lien entre elles
-- N'associez pas publiquement votre adresse à votre identité personnelle, sauf si cela est nécessaire
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Erreurs courantes à éviter
-
-- Partager une adresse transparente (t)  
-- Publier votre portefeuille à côté de votre identité personnelle  
-- Accepter des fonds de sources transparentes sans les protéger  
-- Réutiliser la même adresse dans plusieurs contextes  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Résultat
-
-Vous pouvez :
-- Recevoir des dons en toute confidentialité
-- Protéger vos soutiens
-- Éviter d'exposer votre activité financière
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Voir aussi
-
-- [Ce qu'un explorateur de blocs peut voir](/zcash-tech/what-a-block-explorer-can-see)
+- [Ce qu’un explorateur de blocs peut voir](/zcash-tech/what-a-block-explorer-can-see)
 - [Portefeuilles](/wallets)
+- [Accepter des dons privés en tant qu’organisme à but non lucratif américain](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-<br/>
+## Progression
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progression
+**Étape 1 sur 8**
 
-**Étape 1 sur 6**
-
-Vous avez appris à recevoir des fonds en toute confidentialité.
-
-<br/>
+Vous savez maintenant comment recevoir des fonds en toute confidentialité.
 
 ## Étape suivante
 
-Poursuivez votre parcours :
-
-- [Envoyer de l'argent sans lier votre identité](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Envoyer de l’argent sans révéler son identité](/zcash-use-cases/send-money-without-linking-identity)

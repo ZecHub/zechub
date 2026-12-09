@@ -2,141 +2,65 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Alat Zcash untuk Kreator: Platform Tip & Profil
+# Zcash Alat untuk Kreator
 
-> **Panduan lengkap tentang alat tip dan profil yang menjaga privasi, dibangun di atas Zcash untuk kreator konten, cypherpunk, dan komunitas yang sadar akan privasi.**
+Dua alat komunitas membantu kreator menerima pembayaran dalam ZEC tanpa mengungkapkan penghasilan mereka. Zcash.me menerbitkan profil yang mencantumkan alamatmu, dan TIPZ memungkinkan penggemar memberi tip dalam mata uang kripto lain sementara kamu menerima ZEC terlindungi. Keduanya adalah proyek pihak ketiga, jadi periksa sendiri situsnya sebelum mengirim dana.
 
----
+## Sekilas
 
-## Daftar Isi
+| | Zcash.me | TIPZ |
+|---|---|---|
+| **Apa itu** | Direktori profil Zcash terverifikasi | Tautan pemberian tip privat |
+| **Situs web** | [zcash.me](https://zcash.me/) | [tipz.cash](https://tipz.cash/) |
+| **Akun X** | [@zcashme](https://x.com/zcashme) | [@tipz_cash](https://x.com/tipz_cash) |
+| **Tautanmu** | `zcash.me/[username]` | `tipz.cash/@[username]` |
+| **Yang membayar** | Pengirim menggunakan dompetnya sendiri dan mengirim ZEC | Penggemar membayar dalam ETH, USDC, USDT, atau SOL, yang dikonversi menjadi ZEC |
+| **Biaya platform** | Tidak tercantum | Biaya platform 0% |
 
-1. [Zcash.me](#zcashme)
-2. [TIPZ](#tipz)
-   - [Mengapa Privasi Penting bagi Kreator](#why-privacy-matters-for-creators)
-3. [Visual / Analogi](#visual--analogy)
-4. [Halaman Terkait](#related-pages)
+## Zcash.me
 
----
+Zcash.me adalah direktori profil, semacam "Linktree untuk Zcash". Setiap profil menampilkan nama, bio singkat, tautan media sosial, dan alamat terpadu yang dapat disalin, serta lencana terverifikasi untuk akun yang sudah dikonfirmasi.
 
-## TL;DR
+### Siapkan profil
 
-* Dua alat Zcash membantu kreator menerima pembayaran secara privat. Zcash.me memberimu halaman profil dengan alamat terlindungmu, dan TIPZ memungkinkan penggemar mengirimkan tip kepadamu.
-* Dengan Zcash.me, kamu membagikan satu tautan, `zcash.me/[username]`, yang menampilkan alamat terpadu dan akun sosialmu.
-* Dengan TIPZ, penggemar dapat memberikan tip dalam cryptocurrency lain, dan setiap tip sampai kepadamu sebagai ZEC terlindungi.
-* Kedua alat meminta alamat terpadu milikmu (`u1...`).
-* Tip ke alamat terlindungi menjaga pendapatan dan saldo milikmu tetap tidak terlihat oleh publik.
+1. Buka [zcash.me](https://zcash.me/) dan pilih **Gabung**.
+2. Pilih nama pengguna, lalu tambahkan bio dan foto profil.
+3. Tempel alamat terpadumu (`u1...`). Gunakan penerima terlindungi agar pembayaran tetap privat.
+4. Tautkan akun X dan profil lainnya untuk mendapatkan lencana terverifikasi.
+5. Bagikan tautanmu, `zcash.me/[yourusername]`.
 
-## Penjelasan Inti
+## TIPZ
 
-### Zcash.me
+TIPZ adalah protokol pemberian tip privat untuk kreator. Penggemar membuka tautanmu, memilih jumlah, dan jika mau, menambahkan catatan terenkripsi. Mereka dapat membayar dalam ETH, USDC, USDT, atau SOL, lalu pembayaran dirutekan dan dikonversi sehingga kamu menerima ZEC terlindungi.
 
-![Zcash.me Logo](/content-images/_unavailable.svg)
+| Penggemar membayar dengan | Jaringan |
+|---|---|
+| ETH | Ethereum |
+| USDC, USDT | Berbagai jaringan |
+| SOL | Solana |
+| ZEC | Zcash secara langsung |
 
-#### Gambaran Umum
+Hal-hal yang diiklankan proyek ini:
 
-**Zcash.me** adalah direktori profil dan platform penemuan yang memudahkan siapa pun menemukan dan mengirim ZEC kepada pengguna Zcash. Platform ini berfungsi sebagai "Linktree untuk Zcash" - cara sederhana untuk membagikan alamat terlindungi dan kehadiran sosialmu melalui satu tautan.
+- **Tanpa biaya platform**, dan tip bersifat non-kustodial, sehingga dana masuk ke dompetmu sendiri.
+- **Pengiriman terlindungi**, sehingga saldo dan penghasilanmu tidak terlihat secara on-chain.
+- **Catatan privat** yang menyertai tip.
+- **Tanpa KYC** dan tanpa akun yang dapat ditangguhkan.
 
-| Item              | Detail |
-|-------------------|---------|
-| **Situs Web**       | [https://zcash.me/](https://zcash.me/) |
-| **Twitter**       | [@zcashme](https://x.com/zcashme) |
-| **Format Profil**| `zcash.me/[username]` |
-| **Status**        | Aktif (dengan fitur yang sedang dikembangkan) |
+Menurut situsnya, konversi dilakukan dengan nilai tukar pasar dan penyelesaian transaksi memerlukan beberapa menit. Biaya jaringan dan bridge mungkin tetap dikenakan kepada penggemar.
 
-#### Fitur Utama
+## Alur tip
 
-##### Saat Ini Tersedia
-- **Halaman Profil Kustom** - Halaman yang dipersonalisasi dengan nama pengguna, bio, avatar, dan lokasi
-- **Tampilan Alamat Terlindungi** - Tombol salin sekali klik untuk alamat terpadu milikmu
-- **Integrasi Tautan Sosial** - X, LinkedIn, Telegram, dan situs web kustom
-- **Sistem Verifikasi** - Lencana terverifikasi untuk kepercayaan komunitas
-- **Papan Peringkat Referal** - Lacak pemberi referal teratas dan pemimpin komunitas
-- **Status Aktivitas** - Menampilkan waktu terakhir aktif.
-
-##### Segera Hadir
-| Fitur            | Deskripsi |
-|--------------------|-------------|
-| Peta Lokasi       | Temukan pengguna Zcash di dekatmu |
-| Statistik Platform| Lihat metrik pertumbuhan |
-| Jajak Pendapat Komunitas    | Berikan suara untuk topik ekosistem |
-| Berita & Pengumuman | Pembaruan resmi |
-| Forum              | Diskusi komunitas |
-| Aplikasi Seluler         | Pengalaman seluler lengkap |
-
-#### Memulai
-1. Kunjungi [https://zcash.me/](https://zcash.me/) dan klik **Bergabung**.
-2. Pilih nama pengguna yang unik, tambahkan bio dan foto profil.
-3. Tempelkan alamat terpadu Zcash milikmu (`u1...`)
-4. Hubungkan akun sosialmu.
-5. Bagikan tautanmu: `zcash.me/[yourusername]`
-
----
-
-### TIPZ
-
-![TIPZ Logo](/content-images/BbXM8cDV_400x400-e6071ba983.webp)
-
-#### Gambaran Umum
-
-**TIPZ** adalah **protokol tip privat** yang dibuat khusus untuk kreator dan cypherpunk. Penggemar memberikan tip dalam cryptocurrency utama apa pun; tip tersebut secara otomatis dikonversi dan dikirimkan sebagai **ZEC terlindungi**.
-
-| Item              | Detail |
-|-------------------|---------|
-| **Situs Web**       | [https://tipz.cash/](https://tipz.cash/) |
-| **Twitter**       | [@tipz_cash](https://x.com/tipz_cash) |
-| **Format Profil**| `tipz.cash/@[username]` |
-| **Status**        | Aktif |
-
-> *"tipz.cash adalah protokol tip privat untuk kreator dan cypherpunk."*
-
-#### Mengapa Privasi Penting bagi Kreator
-
-##### Kebebasan Finansial
-- Biaya platform 0%
-- Non-kustodial & kustodi mandiri
-- Tanpa perantara
-
-##### Desain yang Mengutamakan Privasi
-- Setiap tip tiba sebagai ZEC terlindungi.
-- Saldo dompet privat
-- Pesan terenkripsi bersama tip
-- Opsi anonimitas penuh bagi kreator
-
-##### Pembayaran Lintas-Chain
-| Mata Uang | Jaringan |
-|----------|---------|
-| ETH      | Ethereum |
-| USDC     | Beberapa chain |
-| SOL      | Solana |
-| ZEC      | Zcash langsung |
-
-##### Perlindungan Kreator
-- Tanpa risiko deplatforming
-- Tahan terhadap sensor
-- Tanpa KYC
-
----
-
-## Visual / Analogi
-
-Toples tip di meja kafe terbuat dari kaca. Semua orang di ruangan dapat melihat siapa yang memasukkan koin dan seberapa penuh toples tersebut.
-
-Alamat terlindungi bekerja seperti kotak surat terkunci dengan celah. Penggemar memasukkan amplop berisi koin dan catatan, lalu hanya kreator yang membuka kotaknya. TIPZ menambahkan exchange mata uang di pintu: seorang penggemar dapat datang membawa ETH atau SOL, dan yang masuk ke kotak surat adalah ZEC.
+Stoples tip di meja kafe terbuat dari kaca: semua orang bisa melihat siapa yang memasukkan koin dan seberapa penuh isinya. Alamat terlindungi ibarat kotak surat terkunci yang memiliki celah untuk memasukkan surat. Penggemar memasukkan koin dan catatan, dan hanya pemiliknya yang dapat membuka kotak itu. TIPZ menambahkan layanan penukaran mata uang di pintu, sehingga penggemar bisa datang dengan ETH atau SOL dan yang masuk ke kotak surat adalah ZEC.
 
 ```
-TIPZ Payment Flow
-
-Fan -> tipz.cash Protocol -> Creator's Wallet (Shielded ZEC)
-
-Fan selects amount + message -> Protocol auto-converts -> Creator receives private shielded ZEC.
+Fan (ETH / USDC / USDT / SOL)  ->  TIPZ routing and conversion  ->  Your shielded ZEC address
 ```
 
 ## Halaman Terkait
 
 - [Alamat Terpadu](/using-zcash/unified-addresses): alamat `u1...` yang diminta oleh kedua alat.
 - [Dompet](/using-zcash/wallets): pilih dompet untuk menerima tip terlindungi.
-- [Memo](/using-zcash/memos): cara catatan privat dikirim bersama pembayaran terlindungi.
-- [URI Permintaan Pembayaran](/using-zcash/payment-request-uris): tautan `zcash:` atau kode QR yang meminta jumlah tertentu.
-- [Pemroses Pembayaran](/using-zcash/payment-processors): alat untuk menjual barang dan layanan dengan ZEC.
-
-**Terakhir diperbarui:** Oktober 2026
+- [Memo](/using-zcash/memos): cara catatan privat menyertai pembayaran terlindungi.
+- [URI Permintaan Pembayaran](/using-zcash/payment-request-uris): tautan atau kode QR `zcash:` yang meminta jumlah tertentu.
+- [Pemroses Pembayaran](/using-zcash/payment-processors): alat untuk menjual barang dan jasa dengan imbalan ZEC.

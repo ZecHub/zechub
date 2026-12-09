@@ -1,124 +1,99 @@
 # Tsarin daidaita kudin shiga da fita
 
-## A taƙaice
+## Taƙaitaccen bayani
 
-- Tsarin daidaita kudin shiga da fita ƙa'ida ce ta lissafi ta jama'a da ke bibiyar yawan ƙima da ke shiga da fita daga kowane pool mai kariya ta sirri
-- Yana ba kowa damar tabbatar da cewa pool ba ya fitar da ƙima fiye da abin da aka shigar cikinsa, duk da cewa mu'amalar kudi da ke cikinsa na sirri ne
-- Wannan yana kare wadatar ZEC daga wata ɓoyayyar matsala, domin tsabar kuɗin jabu ba za su iya fita daga pool ba tare da karya ƙidayar ba
-- Biyan kuɗi a cikin pool na ci gaba da kasancewa sirri. Mu'amalar kudi da ke matsar da ZEC tsakanin pool tana nuna adadin da take matsarwa
-- Tsarin daidaita kudin shiga da fita ne ya sa ƙaura daga Orchard zuwa Ironwood za ta iya tabbatar da cewa wadatar da ke cikin kariyar sirri ingantacciya ce
-
-<br/>
-
-## Ga wa aka tsara wannan
-
-- Duk wanda ke son fahimtar yadda Zcash ke tabbatar da amincin wadatarsa ta sirri
-- Masu amfani da ke bin ƙaura daga Orchard zuwa Ironwood, kuma suke son sanin yadda take tabbatar da cewa wadatar kuɗin gaskiya ce
-- Sabbin masu sha'awa da ke son sanin yadda tsarin kuɗi na sirri zai iya kasancewa abin tantancewa
-
-<br/>
+- Tsarin daidaita kudin shiga da fita (turnstile) ƙa'idar lissafin kuɗi ce ta jama'a da ke bin diddigin yawan ƙimar da ke shiga da fita daga kowane Rukunin ZEC masu kariya ta sirri
+- Yana ba kowa damar tabbatar da cewa pool bai taɓa fitar da ƙima fiye da wadda aka saka cikinsa ba, duk da cewa mu'amalar kudi da ke cikinsa na sirri ce
+- Wannan yana kare wadatar ZEC daga ɓoyayyen kuskure, domin tsabar kuɗin bogi ba za su iya fita daga pool ba tare da karya lissafin ba
+- Biyan kuɗi a cikin pool na kasancewa a sirrance. Mu'amalar kudi da ke matsar da ZEC tsakanin pools tana nuna adadin da ta matsar
+- Hijirar Orchard zuwa Ironwood tana ratsawa ta tsarin daidaita kudin shiga da fita, don haka ma'aunin pools na jama'a yana nuna yawan ƙimar da aka matsar
 
 ## Ƙalubalen
 
-Zcash mai kariya ta sirri yana ɓoye adadi, masu aikawa, da masu karɓa. Wannan sirrin ne ainihin manufar. Amma yana jawo tambaya mai wahala: idan babu wanda zai iya ganin abin da ke cikin pool mai kariya ta sirri, ta yaya kowa zai san cewa jimillar adadin ZEC daidai ne? Ta yaya za ku tantance kuɗin da ba za ku iya gani ba?
+Rukunin Zcash masu kariya ta sirri yana ɓoye adadi, masu aikawa da masu karɓa. Wannan sirrin kudi ne ainihin manufar. Amma yana haifar da tambaya mai wuya: idan babu wanda zai iya ganin abin da ke cikin rukunin masu kariya ta sirri, ta yaya kowa zai san cewa jimillar adadin ZEC daidai ne? Ta yaya za a binciki kuɗin da ba za a iya gani ba?
 
-Idan wata matsala ta ba wani damar ƙirƙirar tsabar kuɗi na bogi a cikin pool mai kariya ta sirri, sirrin da ke kare masu amfani na gaskiya zai ɓoye jabun. Idan babu kariya, wannan rashin tabbas zai raunana amincewa da dukkan wadatar kuɗin. Tsarin daidaita kudin shiga da fita shi ne kariyar da ke magance wannan.
+Idan wani kuskure ya taɓa bai wa mutum damar ƙirƙirar tsabar kuɗi na bogi a cikin rukunin masu kariya ta sirri, sirrin kudi ɗin da ke kare masu amfani na gaskiya zai kuma ɓoye wannan jabun. Idan babu kariya, wannan rashin tabbas zai raunana amincewa da dukkan wadatar. Tsarin daidaita kudin shiga da fita shi ne kariyar da ke magance wannan.
 
-<br/>
+## Menene tsarin daidaita kudin shiga da fita?
 
-## Menene tsarin daidaita kudin shiga da fita
+Ku ɗauki kowane rukunin masu kariya ta sirri a matsayin ɗaki mai ƙofa guda da ake lissafa duk abin da ya ratsa ta. Duk lokacin da ƙima ta shiga rukunin daga waje, ko ta fita zuwa wani wuri, tana ratsa ƙofar kuma ana lissafa ta a fili. Mu'amalar kudi da ke cikin ɗakin na zama a sirrance, amma kowa na iya ganin jimillar da ake tarawa a ƙofar.
 
-Ku ɗauki kowane pool mai kariya ta sirri a matsayin ɗaki mai ƙofa guda ɗaya da ake ƙidayawa. Duk lokacin da ƙima ta shiga pool daga waje, ko ta fita zuwa wani wuri, tana bi ta ƙofar kuma ana ƙidayarta a fili. Mu'amalar kudi a cikin ɗakin na ci gaba da kasancewa sirri, amma kowa na iya ganin jimillar da ake sabuntawa a ƙofar.
-
-Ƙa'idar mai sauƙi ce: pool ba zai taɓa fitar da ƙima fiye da abin da ya shiga ba. Nodes suna ƙin duk wani tubalin bayanai da zai sa ma'aunin pool ya faɗi ƙasa da sifili. Ana sanin adadin da ake ganin yana cikin pool a kowane lokaci, domin jimillar abin da ya shiga ce a cire jimillar abin da ya fita. Wannan ƙidayar jama'a ita ce tsarin daidaita kudin shiga da fita.
-
-<br/>
+Ƙa'idar mai sauƙi ce: pool ba zai taɓa fitar da ƙima fiye da wadda ta shiga cikinsa ba. Nodes suna ƙin duk wani tubalin bayanai da zai sa ma'aunin pool ya faɗi ƙasa da sifili. Ana sanin adadin da ake tsammanin yana cikin pool a kowane lokaci, domin shi ne jimillar ƙimar da ta shiga, an cire ƙimar da ta fita. Wannan lissafin jama'a shi ne tsarin daidaita kudin shiga da fita.
 
 ## Yadda yake aiki
 
-Zcash ya yi amfani da pool masu kariya ta sirri da dama a tsawon tarihinsa, kamar Sprout, Sapling, da Orchard. Ƙima tana motsawa tsakanin chain na bayyane ga jama'a da waɗannan pool, kuma wani lokaci tsakanin pool ɗin da kansu. Tsarin daidaita kudin shiga da fita na sa ido kan waɗannan motsi:
+Zcash ya samu rukunin masu kariya ta sirri da dama a tsawon tarihinsa, kamar Sprout, Sapling, da Orchard. Ƙima na motsawa tsakanin chain na bayyane ga jama'a da waɗannan pools, kuma wani lokaci tsakanin pools ɗin da kansu. Tsarin daidaita kudin shiga da fita na sa ido kan waɗannan motsin:
 
-1. Idan ZEC ya shiga pool mai kariya ta sirri, ana ƙara adadin a ma'aunin jama'a na wannan pool
-2. Idan ZEC ya fita daga pool, ana cire adadin daga ma'aunin
-3. Cibiyar sadarwa tana ƙin duk wani tubalin bayanai da zai sa ma'aunin pool ya faɗi ƙasa da sifili, ma'ana abin da ya fita ya fi abin da ya taɓa shiga
-4. Kowace mu'amalar kudi tana nuna yawan ƙimar da ta shiga ko ta fita daga pool, wato ma'aunin ƙimarta. Ga biyan kuɗi a cikin pool guda, wannan adadin shi ne kudin sarrafa mu'amalar kawai
+1. Idan ZEC ya shiga rukunin masu kariya ta sirri, ana ƙara adadin a ma'aunin jama'a na wannan pool
+2. Idan ZEC ya fita daga pool, ana cire adadin
+3. Cibiyar sadarwa tana ƙin duk wani tubalin bayanai da zai sa ma'aunin pool ya zama ƙasa da sifili, ma'ana ƙimar da ta fita ta fi wadda ta taɓa shiga
+4. Kowace mu'amalar kudi tana nuna ƙimar da ta shigar ko ta fitar daga pool kawai, wato ma'aunin ƙimarta. Idan biyan kudi ya faru a cikin pool guda, wannan adadin shi ne kudin sarrafa mu'amalar kawai
 
-Cibiyar sadarwa tana bibiyar ma'aunin kowane pool na ƙima ta wannan hanya, ciki har da Sprout, Sapling, Orchard, sabon pool na Ironwood, da ma'aunan bayyane ga jama'a da na akwatin kulle. Saboda haka, ko da an ɓoye ainihin abin da ke cikin pool, an kayyade iyakar abin da zai iya fita da abin da ya shiga. Babu hauhawar ƙima a ɓoye da za ta iya tserewa ta shiga yawo.
-
-<br/>
+Cibiyar sadarwa na bin diddigin ma'aunin kowane pool na ƙima ta wannan hanya, ciki har da Sprout, Sapling, Orchard, sabon pool na Ironwood, da ma'aunin kuɗin da ke bayyane ga jama'a da na lockbox. Saboda haka, ko da yake ainihin abin da ke cikin pool a ɓoye yake, an kayyade mafi girman adadin da zai taɓa iya fita da abin da ya shiga. Babu wani hauhawar ƙirƙirar kuɗi a ɓoye da zai iya kuɓucewa ya shiga yawo.
 
 ## Yadda ake duba ma'aunin ƙima
 
-Ƙidayar da ake yi a ƙofar tana da aminci ne kawai domin ana tilasta wa kowace mu'amalar kudi ta tabbatar da cewa adadin da ta motsa na gaskiya ne, duk da cewa adadin kansa a ɓoye yake. Kowace mu'amalar kudi mai kariya ta sirri tana wallafa lamba guda ta gaskiya: yawan ƙimar da take matsarwa zuwa ko daga pool, wanda ake kira ma'aunin ƙimarta. Ma'aunin ƙima mai kyau yana nufin kuɗi sun fita daga pool zuwa ɓangaren da yake bayyane ga jama'a, mara kyau kuma yana nufin kuɗi sun shiga. Cikakkun bayanan sirri suna nan a ɓoye, amma ana bayyana wannan jimillar adadi guda, kuma ita ce abin da tsarin daidaita kudin shiga da fita ke tarawa.
+Lissafin da ake yi a ƙofar abin dogaro ne kawai saboda ana tilasta wa kowace mu'amalar kudi tabbatar da cewa ta motsar da adadin gaskiya, duk da cewa adadin kansa na kasancewa a ɓoye. Kowace mu'amalar kudi mai kariya ta sirri tana wallafa lamba guda ta gaskiya: ƙimar da ta shigar ko ta fitar daga pool, wadda ake kira ma'aunin ƙimarta. Ma'aunin ƙima mai kyau yana nufin kuɗi sun fita daga pool zuwa ɓangaren da yake bayyane ga jama'a, yayin da mara kyau ke nufin kuɗi sun shiga ciki. Bayanai na sirri suna kasancewa a kulle, amma ana wallafa wannan adadin net guda, kuma shi ne abin da tsarin daidaita kudin shiga da fita ke tattarawa.
 
-Abin ban sha'awa shi ne yadda mu'amalar kudi ke tabbatar da cewa wannan adadin da aka bayyana na gaskiya ne ba tare da tona adadin sirrin da ke bayansa ba. Hanyar tana bambanta bisa ga pool, kuma wannan ita ce ainihin fasahar da ke tafiyar da tsarin daidaita kudin shiga da fita.
+Abin ban sha'awa shi ne yadda mu'amalar kudi ke tabbatar da cewa wannan adadin na jama'a gaskiya ne ba tare da bayyana adadin sirrin da ke bayansa ba. Hanyar ta bambanta bisa ga pool, kuma wannan ita ce ainihin hanyar fasaha ta tsarin daidaita kudin shiga da fita.
 
-A cikin ainihin pool na Sprout, kowace mu'amalar kudi tana amfani da JoinSplit. JoinSplit yana kashe Kimar kudi ta sirri guda biyu da aka ɓoye, sannan ya ƙirƙiri sababbi guda biyu, kuma yana ɗauke da filayen jama'a guda biyu: vpub_old, ƙimar da ke shiga pool mai kariya ta sirri daga ɓangaren da yake bayyane ga jama'a, da vpub_new, ƙimar da ke barin pool ta koma ɓangaren da yake bayyane ga jama'a. Dole ne kowace JoinSplit ta daidaita da kanta, kuma proof ɗinta na zero-knowledge yana tabbatar da cewa jimillar abubuwan da aka shigar da naƙarƙashin ɓoye da abubuwan da aka fitar da naƙarƙashin ɓoye sun yi daidai. Ma'aunin pool na Sprout shi ne jimillar vpub_old da aka tara a cire dukkan vpub_new a kan chain. Wannan ne ya sa Sprout misali ne mai amfani daga baya: domin vpub_old ita ce hanya kaɗai da ƙima za ta iya shiga pool, ƙa'ida guda da ta kashe ta na iya rufe pool ɗin gaba ɗaya.
+A cikin asalin pool na Sprout, kowace mu'amalar kudi tana amfani da JoinSplit. JoinSplit tana kashe Kimar kudi ta sirri guda biyu da aka ɓoye, sannan ta ƙirƙiri sababbi guda biyu, kuma tana ɗauke da filayen jama'a guda biyu: vpub_old, wato ƙimar da ke shiga rukunin masu kariya ta sirri daga ɓangaren da yake bayyane ga jama'a, da vpub_new, wato ƙimar da ke fita daga pool ta koma ɓangaren da yake bayyane ga jama'a. Dole ne kowace JoinSplit ta daidaita da kanta, kuma proof ɗinta na zero-knowledge yana tabbatar da cewa jimillar bayanan shigarwa da fitarwa da aka ɓoye daidai ne. Ma'aunin pool na Sprout shi ne jimillar vpub_old da aka tara, an cire duk vpub_new a cikin chain. Wannan ne ya sa Sprout ya zama misali mai amfani a gaba: domin vpub_old ita ce hanya ɗaya tilo da ƙima za ta iya shiga pool, ƙa'ida guda da ta kashe ta za ta iya rufe pool ɗin har abada.
 
-A cikin Sapling, Orchard, da Ironwood, ana tabbatar da ma'auni ta hanya mafi inganci, ta amfani da tabbacin dijital mai ɗaurewa. Maimakon kowane canja wuri ya daidaita shi kaɗai, dukkan mu'amalar kudi ce ke ɗaukar alkawarin kowane adadin da aka ɓoye ta amfani da commitment na ƙima. Commitment na ƙima tamkar ambulaf ne da ke rufe lamba, wanda aka ƙera da commitment na Pedersen mai bin ka'idar lissafi ta haɗawa. Yana da wata siffa ta musamman: ana iya haɗa ambulan da kuma cire su ba tare da buɗe su ba. Cibiyar sadarwa tana tara dukkan commitment na shigarwa, ta cire dukkan commitment na fitarwa, sannan ta kwatanta sakamakon da jimillar adadin guda ɗaya da aka ayyana a mu'amalar kudi, wato filin valueBalance ɗinta. Mu'amalar kudi da adadin da aka ɓoye cikinta ya yi daidai da wannan valueBalance na jama'a ce kawai za ta iya samar da ingantaccen tabbacin dijital mai ɗaurewa a kan haɗaɗɗun commitment. Idan wani ya yi ƙoƙarin matsar da ƙima fiye da abin da ya ayyana, commitment ɗin ba za su yi daidai ba, tabbacin dijital mai ɗaurewa ba zai inganta ba, kuma za a ƙi mu'amalar kudin. Ironwood yana amfani da wannan tsarin Orchard ɗin ma, don haka yana aiki iri ɗaya.
+A cikin Sapling, Orchard, da Ironwood, ana tabbatar da ma'auni ta hanya mafi wayo, ta amfani da tabbacin dijital mai ɗaurewa. Maimakon kowace musayar ƙima ta daidaita ita kaɗai, mu'amalar kudi gaba ɗaya tana yin commitment ga kowane adadi da aka ɓoye ta amfani da value commitment. Value commitment kamar ambulan da aka rufe ne mai ɗauke da lamba, wanda aka gina ta amfani da commitment na Pedersen mai halayen homomorphic; yana da wata siffa ta musamman: ana iya haɗa ambulan ko cire su daga juna ba tare da buɗe su ba. Cibiyar sadarwa tana tara duk commitments na shigarwa, ta cire commitments na fitarwa, sannan ta gwada sakamakon da adadin net guda da mu'amalar kudi ta bayyana, wato filin valueBalance. Mu'amalar kudi wadda adadin da aka ɓoye ya yi daidai da valueBalance na jama'a ne kawai za ta iya samar da ingantaccen tabbacin dijital mai ɗaurewa bisa ga commitments ɗin da aka haɗa. Idan wani ya yi ƙoƙarin matsar da ƙima fiye da wadda ya bayyana, commitments ɗin ba za su daidaita ba, tabbacin dijital mai ɗaurewa ba zai tantance ba, kuma za a ƙi mu'amalar kudin. Ironwood na amfani da tsarin Orchard iri ɗaya, don haka yana aiki ta wannan hanya.
 
-Wannan kuma shi ne ke sa a iya tantance canja wuri tsakanin pool cikin aminci. Idan kuɗi sun motsa daga pool mai kariya ta sirri zuwa wani, misali daga Orchard zuwa Ironwood, mu'amalar kudi ba za ta iya ɓoye adadin daga lissafin ba. Kowanne pool na da ma'aunin ƙima nasa, wanda proofs nasa dole ne su tabbatar: ɓangaren Orchard dole ne ya nuna fitar da ta yi daidai ta hannun tabbacin dijital mai ɗaurewa, ɓangaren Ironwood kuma dole ne ya nuna shigar da ta yi daidai ta nasa. Ana tabbatar da ƙimar da ta fita daga pool ɗaya da wadda ta shiga ɗayan dabam-dabam, don haka motsi tsakanin pool a zahiri ketare tsarin daidaita kudin shiga da fita sau biyu ne a cikin mu'amalar kudi guda, sau ɗaya fita, sau ɗaya shiga. Ana ƙidaya duka a fili duk da cewa adadin da ke ƙasa a ɓoye yake.
+Wannan ne kuma ke sa a iya duba musayar kuɗi tsakanin pools cikin aminci. Idan kuɗi sun motsa daga wani rukunin masu kariya ta sirri zuwa wani, misali daga Orchard zuwa Ironwood, mu'amalar kudin ba za ta iya ɓoye adadin daga lissafi ba. Kowanne pool yana da nasa ma'aunin ƙima da dole ne proofs ɗinsa ya tabbatar: ɓangaren Orchard dole ne ya nuna fitar ƙima da ta yi daidai ta hanyar tabbacin dijital mai ɗaurewa, kuma ɓangaren Ironwood dole ne ya nuna shigar ƙimar da ta dace ta hanyar nasa tabbacin. Ana tabbatar da ƙimar da ta fita daga wani pool da ƙimar da ta shiga ɗayan pool daban-daban, don haka motsi tsakanin pools a zahiri ratsawa biyu ne ta tsarin daidaita kudin shiga da fita a cikin mu'amalar kudi guda: ɗaya ta fita, ɗaya ta shiga, kuma ana lissafa su duka a fili duk da cewa adadin da ke ƙasa na kasancewa a ɓoye.
 
-Saboda haka, tsarin daidaita kudin shiga da fita ba amana kawai ba ne. Kowace mu'amalar kudi tana tabbatar da tasirinta na lissafi, cibiyar sadarwa tana tara waɗannan tasirin da aka tabbatar bisa ga pool, sannan ƙa'idar yarjejeniyar nodes (ZIP 209) tana ƙin duk wani tubalin bayanai da zai sa ma'aunin pool ya faɗi ƙasa da sifili. Tabbatarwa a matakin mu'amalar kudi, tilastawa a matakin chain.
+Don haka tsarin daidaita kudin shiga da fita ba dogaro ba ne. Kowace mu'amalar kudi tana tabbatar da tasirinta na net ta lissafi, cibiyar sadarwa na tara tasirin net da aka tabbatar na kowane pool, kuma ƙa'idar yarjejeniyar nodes (ZIP 209) tana ƙin duk wani tubalin bayanai da zai sa ma'aunin pool ya zama ƙasa da sifili. Proof a matakin mu'amalar kudi, aiwatarwa a matakin chain.
 
-<br/>
+## Muhimmancinsa
 
-## Dalilin da ya sa yake da muhimmanci
+Tsarin daidaita kudin shiga da fita yana ba Zcash abubuwa uku lokaci guda.
 
-Tsarin daidaita kudin shiga da fita yana bai wa Zcash abubuwa uku a lokaci guda.
+Na farko, yana ware haɗari. Kuskuren cryptographic a wani pool yana takaita ga wannan pool, domin tsarin daidaita kudin shiga da fita yana hana ƙimar jabu ketarewa zuwa wadatar da ta fi faɗi.
 
-Na farko, yana ware haɗari. Matsalar ɓoyayyar lissafi a pool guda tana tsaya ne a wannan pool, domin tsarin daidaita kudin shiga da fita yana hana ƙimar bogi shiga cikin wadatar kuɗi gaba ɗaya.
+Na biyu, yana bai wa al'umma damar sake tabbatar da wadatar. Idan aka gano kuskure daga baya, bayanan tsarin daidaita kudin shiga da fita za su nuna ko ƙima mafi yawa ta taɓa fita daga pool fiye da wadda ta shiga. Ingantattun bayanai na bayar da ƙaƙƙarfan shaida cewa ba a yi amfani da wata hanya ta ƙirƙirar kuɗin jabu ba.
 
-Na biyu, yana ba al'umma damar sake tantance wadatar kuɗin. Idan daga baya aka gano matsala, bayanan tsarin daidaita kudin shiga da fita suna nuna ko ƙimar da ta fita daga pool ta taɓa fiye da wadda ta shiga. Idan bayanan sun nuna komai yana daidai, wannan hujja ce mai ƙarfi cewa ba a yi amfani da jabun kuɗi ba.
-
-Na uku, yana sa biyan kuɗi a cikin pool ya kasance sirri duk da wannan aikin. Kowace mu'amalar kudi tana wallafa yawan ƙimar da ta shiga ko ta fita daga pool kawai. Ga biyan kuɗi a cikin pool guda, wannan kudin sarrafa mu'amalar ne kawai. Canja wuri tsakanin pool, kamar daga Orchard zuwa Ironwood, yana nuna adadin da ya ketare. Tantancewa da sirri suna tafiya tare, abin da ba kasafai ake gani ba, kuma yana cikin ƙarfafa-ƙarfan Zcash da ba a cika magana a kansu ba.
-
-<br/>
+Na uku, yana barin biyan kuɗi a cikin pool su kasance a sirrance yayin da yake yin duk waɗannan abubuwa. Kowace mu'amalar kudi tana wallafa ƙimar da ta shigar ko ta fitar daga pool kawai, wadda idan biyan kudi ya faru a cikin pool guda, kudin sarrafa mu'amalar kawai ce. Musayar kuɗi tsakanin pools, kamar daga Orchard zuwa Ironwood, tana nuna adadin da ya ratsa. Ana samun damar bincike tare da sirrin kudi a lokaci guda, abin da ba kasafai ake samu ba kuma yana daga cikin ƙarfafan halayen Zcash da ba a cika lura da su ba.
 
 ## Tsarin daidaita kudin shiga da fita a aikace
 
 Tsarin daidaita kudin shiga da fita ba sabon abu ba ne, kuma an yi amfani da shi a muhimman lokuta a tarihin Zcash.
 
-Lokacin da Zcash ya motsa daga ainihin pool na Sprout zuwa sabon pool na Sapling, tsarin daidaita kudin shiga da fita ya tsare wannan sauyi. Daga baya aka takaita pool na Sprout don kada ta ƙara karɓar kuɗi, abin da ya ƙarfafa masu amfani su yi ƙaura yayin da tsarin daidaita kudin shiga da fita ya ci gaba da tabbatar da gaskiyar lissafin. Bayan shekaru, gaskiyar cewa babu wata ƙima da ta taɓa fita daga Sprout ba bisa ƙa'ida ba ta zama hujja cewa ba a taɓa samun nasarar amfani da raunin fasahar ɓoyayyen lissafinta na farko ba.
+Lokacin da Zcash ya motsa daga asalin pool na Sprout zuwa sabon pool na Sapling, tsarin daidaita kudin shiga da fita ya tsare sauyin. Daga baya an takaita pool na Sprout don kada ya iya karɓar sabbin kuɗaɗen shiga, abin da ya ƙarfafa masu amfani su yi hijira yayin da tsarin daidaita kudin shiga da fita ke kiyaye sahihancin lissafi. NU7, wanda aka kunna a ranar November 6, 2026, ya ƙara takaita shi: ba za a iya kashe ZEC da har yanzu ke cikin Sprout ba. Duba [Sprout](/zcash-tech/sprout).
 
-Irin wannan ƙira ce ke tsare ƙaurar daga Orchard zuwa Ironwood a yanzu. A 2026 an gano tare da gyara wata matsalar ingancin lissafi a tsarin tabbatar da Orchard. Babu hujjar cewa an taɓa amfani da ita, amma saboda ayyukan da ke ƙarƙashin kariyar sirri ba a iya gani, ba zai yiwu a tabbatar da hakan ba. Matakin da aka ɗauka shi ne a rufe tsohon pool na Orchard, sannan kowa ya ƙaura da kuɗinsa ta tsarin daidaita kudin shiga da fita zuwa Ironwood, sabon pool da ke amfani da tsarin da aka gyara. Tilasta wa kuɗi wucewa ta tsarin daidaita kudin shiga da fita yana nufin duk wata tsabar kuɗi ta bogi da ake zato ta rage a baya ba za ta iya bi bayansu ba. Da zarar an kammala ƙaura, kowa zai iya tabbatar da cewa wadatar kuɗin da ke ƙarƙashin kariyar sirri ingantacciya ce.
-
-<br/>
+Yanzu wannan ƙira ce ke kuma tsare matsar da kuɗi daga Orchard zuwa Ironwood. A 2026 an gano tare da gyara kuskuren tabbatar da sahihanci a tsarin tabbatar da Orchard. Babu wata shaida da ke nuna an taɓa amfani da shi, amma kasancewar ayyukan masu kariya ta sirri a ɓoye, ba zai yiwu a tabbatar da hakan ba. Matakin da aka ɗauka shi ne rufe tsohon pool na Orchard don hana sabbin ajiya, sannan a bar kowa ya matsar da kuɗinsa ta tsarin daidaita kudin shiga da fita zuwa Ironwood, sabon pool mai amfani da ingantaccen protocol. Ana iya ci gaba da kashe kuɗin da suka rage a Orchard, kuma babu wa'adin matsar da su. Ana lissafa duk abin da ya ratsa tsarin daidaita kudin shiga da fita, don haka duk wata tsabar kuɗi ta bogi da aka yi hasashe ta rage a baya ba za ta iya bin kuɗin gaskiya ba tare da karya lissafin ba.
 
 ## Dakatar da amfani da pool ta hanya ɗaya
 
-Tsarin daidaita kudin shiga da fita yana ba da damar dakatar da tsohon pool cikin aminci, ta hanya ɗaya kawai, ba tare da karya tabbacin wadatar kuɗi ba. Sirrin shi ne a rufe hanyar shiga, a bar hanyar fita a buɗe.
+Tsarin daidaita kudin shiga da fita yana ba da damar dakatar da amfani da tsohon pool cikin aminci, ta hanya ɗaya kawai, ba tare da karya tabbacin wadatar ba. Dabara ita ce rufe mashigar shiga yayin da ake barin mashigar fita a buɗe.
 
-Sprout shi ne misali mafi bayyana. Don dakatar da amfani da shi, ZIP 211 ta ƙara ƙa'idar yarjejeniyar nodes guda ɗaya: daga tubalin bayanan da aka kunna wannan ƙa'ida a kansa zuwa gaba, filin vpub_old na kowace JoinSplit dole ne ya zama sifili. Tunda vpub_old ce hanya kaɗai da ƙima za ta iya shiga Sprout, tilasta ta zama sifili yana nufin babu wata sabuwar ƙima da za ta sake shiga, yayin da ƙima za ta iya ci gaba da fita zuwa ɓangaren da yake bayyane ga jama'a ko kuma zuwa Sapling. Pool ɗin ya zama mai hanya ɗaya. Yana iya zubar da abin da ke cikinsa kawai, ba zai ƙara cika ba. Tsarin daidaita kudin shiga da fita yana ci gaba da ƙidaya a duk tsawon lokacin, don haka ma'aunin na iya raguwa yayin da kuɗi ke fita, amma ba zai ƙaru ba, kuma ba zai taɓa faɗi ƙasa da sifili ba.
+Sprout shi ne misali mafi bayyana. Don dakatar da amfani da shi, ZIP 211 ya ƙara ƙa'idar yarjejeniyar nodes guda ɗaya: daga tsayin tubalin bayanai na lokacin kunna ta, dole ne filin vpub_old na kowace JoinSplit ya zama sifili. Tun da vpub_old ita ce hanya ɗaya tilo da ƙima za ta iya shiga Sprout, tilasta ta zama sifili yana nufin babu wata sabuwar ƙima da za ta iya sake shiga, yayin da ƙima za ta iya ci gaba da fita zuwa ɓangaren da yake bayyane ga jama'a ko ta wuce zuwa Sapling. Pool ɗin ya zama na hanya ɗaya. Zai iya zubarwa kawai, ba zai ƙara cika ba. Tsarin daidaita kudin shiga da fita yana ci gaba da lissafi a duk lokacin, don haka ma'aunin na iya raguwa yayin da kuɗi ke fita amma ba zai iya ƙaruwa ba, kuma ba zai taɓa zama ƙasa da sifili ba.
 
-Ƙaura daga Orchard zuwa Ironwood tana amfani da irin wannan dabara. A sabunta dokokin Zcash na NU6.3, an rufe pool na Orchard ga sabbin kuɗin shiga, kuma an umurci wallet su aika kuɗin Orchard ta tsarin daidaita kudin shiga da fita zuwa sabon pool na Ironwood. Orchard ya zama pool mai hanya ɗaya da zai iya zubar da abin da ke cikinsa kawai. Domin kowane fita ketare tsarin daidaita kudin shiga da fita ne da dole ne a tabbatar, duk wata ƙima ta bogi da ake zato ta rage a cikin Orchard ba za ta iya bin kuɗin gaskiya da ke fita a ɓoye ba. Za ta makale a pool da ke zubar da abin da ke cikinsa kawai kuma ake sa ido a ƙofarsa. A hankali wannan yana kusantar da tsohon pool ga zama babu komai, kuma yana ba kowa damar tabbatar da cewa ƙimar da ta fita ba ta taɓa fiye da ƙimar da aka shigar da gaskiya ba.
+Hijirar Orchard zuwa Ironwood tana amfani da wannan dabara. A sabuntawar NU6.3 (tubalin bayanai 3,428,143, July 28, 2026), an rufe pool na Orchard don hana sababbin kuɗaɗen shiga, kuma wallets na iya aika kuɗin Orchard ta tsarin daidaita kudin shiga da fita zuwa sabon pool na Ironwood. Orchard ya zama pool na hanya ɗaya da zai iya zubarwa kawai. Domin kowace fita ratsawa ce ta tsarin daidaita kudin shiga da fita wadda dole ne a tabbatar, duk wata ƙima ta bogi da aka yi hasashen ta rage a Orchard ba za ta iya bin kuɗin gaskiya a ɓoye ba. Ta makale a cikin pool da ke zubarwa kawai kuma ake sa ido kan ƙofarsa. A hankali, wannan yana sa tsohon pool ya kusanci zama fanko kuma yana bai wa kowa damar tabbatar da cewa ƙimar da ta fita ba ta taɓa fiye da ƙimar da ta shiga bisa gaskiya ba.
 
-Wannan shi ne babban dalilin da ya sa tsarin daidaita kudin shiga da fita yake da muhimmanci fiye da lissafi kawai. Shi ne tsarin da ke ba Zcash damar dakatar da amfani da pool mai kariya ta sirri, ko don rage sarkakiya kamar yadda aka yi da Sprout, ko don murmurewa daga matsalar da aka gano kamar yadda aka yi da Orchard, tare da ci gaba da tabbatarwa a fili cewa wadatar kuɗin tana da tabbaci.
+Wannan shi ne babban dalilin da ya sa tsarin daidaita kudin shiga da fita yake da muhimmanci fiye da lissafi kawai. Shi ne hanyar da ke bai wa Zcash damar dakatar da amfani da rukunin masu kariya ta sirri, ko don rage sarƙaƙiya kamar yadda aka yi da Sprout, ko don farfaɗowa daga kuskuren da aka gano kamar yadda aka yi da Orchard, tare da kiyaye tabbaci mai ɗorewa, na jama'a, kuma za a iya tabbatar da shi game da wadatar.
 
-<br/>
+## Ra'ayoyin kuskure da aka saba yi
 
-## Ra'ayoyin da ba daidai ba
+- Tsarin daidaita kudin shiga da fita ba ya bayyana wanda ya aika wa wane mutum me. Amma yana nuna adadin kowace mu'amalar kudi da ke matsar da ZEC tsakanin pools
+- Ba ya gano mai ƙirƙirar kuɗin jabu da sunansa. Yana kayyade adadin da zai iya fita daga pool, kuma wannan ne ke kare wadatar
+- Ba sabon ƙirƙira ba ne ga Ironwood. Ya riga ya tsare kammala amfani da Sprout kafin Ironwood
+- Jimillar pool ta jama'a ba ta raunana sirrin kudi na biyan kuɗi a cikin pool. Matsar da ZEC tsakanin pools yana nuna adadin da aka matsar, shi ya sa ZIP 318, wato daftari, ke ba da shawarar cewa wallets su yi hijira da adadi na yau da kullum a tsawon lokaci
 
-- Tsarin daidaita kudin shiga da fita ba ya bayyana wanda ya aika wa wa. Amma yana nuna adadin kowace mu'amalar kudi da ke matsar da ZEC tsakanin pool
-- Ba ya gano jabun kuɗi da sunan wanda ya yi su. Yana iyakance yawan abin da zai iya fita daga pool, kuma wannan ne ke kare wadatar kuɗin
-- Ba sabon ƙirƙira ba ne ga Ironwood. Ya tsare dukkan manyan sauye-sauyen pool masu kariya ta sirri a tarihin Zcash
-- Jimillar jama'a ta pool ba ta raunana sirrin biyan kuɗi a cikinsa. Matsar da ZEC tsakanin pool yana nuna adadin da aka matsar, shi ya sa ZIP 318 ke neman wallet su yi ƙaura da daidaitattun adadi a hankali
+## Albarkatu
 
-<br/>
-
-## Ƙarin bayani
-
-1. [ZIP 209: Hana Ma'aunan Pool na Ƙimar Chain da Ba Su Cikin Iyaka](https://zips.z.cash/zip-0209) - ƙa'idar yarjejeniyar nodes da ke tafiyar da tsarin daidaita kudin shiga da fita
-2. [ZIP 211: Kashe Ƙara Sabuwar Ƙima zuwa Pool na Ƙimar Chain na Sprout](https://zips.z.cash/zip-0211) - yadda aka rufe pool na Sprout ga sabbin kuɗin shiga
-3. [ZIP 258: NU6.3](https://zips.z.cash/zip-0258) - sabuntawar da ke gabatar da pool na Ironwood kuma ta karkatar da ƙima ta tsarin daidaita kudin shiga da fita
-4. [Tilasta Bin Tsarin daidaita kudin shiga da fita don Hana Jabun Kuɗi](https://electriccoin.co/blog/turnstile-enforcement-against-counterfeiting/) - bayanin farko daga Electric Coin Company
-5. [Zcash Ƙayyadaddun Tsarin](https://zips.z.cash/protocol/protocol.pdf) - duba sassan ma'auni da tabbacin dijital mai ɗaurewa don cikakken bayani
-6. [Pool na Ƙima, Littafin Zebra](https://zebra.zfnd.org/dev/rfcs/0012-value-pools.html) - yadda node ke bibiyar ma'aunin ƙima na kowane pool
-
-<br/>
+1. [ZIP 209: Hana Ma'aunin Pools na Ƙimar Chain da Ya Wuce Iyaka](https://zips.z.cash/zip-0209) - ƙa'idar yarjejeniyar nodes da ke bayan tsarin daidaita kudin shiga da fita
+2. [ZIP 211: Kashe Ƙara Sabuwar Ƙima a Pool na Ƙimar Chain na Sprout](https://zips.z.cash/zip-0211) - yadda aka rufe pool na Sprout don hana sabbin ajiya
+3. [ZIP 258: NU6.3](https://zips.z.cash/zip-0258) - sabuntawar da ke gabatar da pool na Ironwood kuma ke jagorantar ƙima ta ratsa tsarin daidaita kudin shiga da fita
+3. [ZIP 318: Hijirar Orchard zuwa Ironwood](https://zips.z.cash/zip-0318) - jagorar daftari ga wallets kan yin hijira da adadi na yau da kullum
+4. [Aiwatar da Tsarin daidaita kudin shiga da fita don Hana Ƙirƙirar Kuɗin Jabu](https://electriccoin.co/blog/turnstile-enforcement-against-counterfeiting/) - bayanin asali daga Electric Coin Company
+5. [Zcash Ƙayyadaddun Protocol](https://zips.z.cash/protocol/protocol.pdf) - duba sassan da suka shafi ma'auni da tabbacin dijital mai ɗaurewa don cikakken bayani
+6. [Pools na Ƙima, Littafin Zebra](https://zebra.zfnd.org/dev/rfcs/0012-value-pools.html) - yadda node ke bin ma'aunin ƙimar kowane pool
 
 ## Shafuka masu alaƙa
 
-- [Pool Masu Kariya ta Sirri](https://zechub.wiki/using-zcash/shielded-pools) - yadda mu'amalar kudi masu kariya ta sirri ta Zcash ke ɓoye cikakkun bayanai
-- [Halo](https://zechub.wiki/zcash-tech/halo) - tsarin proof da ke bayan pool na Orchard
-- [Sabunta Dokokin Zcash](https://zechub.wiki/start-here/network-upgrades) - yadda Zcash ke kunna sauye-sauye kamar sabbin pool masu kariya ta sirri
+- [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools) - yadda mu'amalar kudi masu kariya ta sirri ta Zcash ke ɓoye bayanai
+- [Halo](/zcash-tech/halo) - tsarin proof ɗin da ke bayan pool na Orchard
+- [Ironwood](/zcash-tech/ironwood) - pool ɗin da ke maye gurbin Orchard
+- [Abin da mai binciken block zai iya gani a kan Zcash](/zcash-tech/what-a-block-explorer-can-see) - yadda lissafin jama'a yake gani daga waje
+- [Sabunta Dokokin Zcash](/start-here/network-upgrades) - yadda Zcash ke kunna sauye-sauye kamar sababbin rukunin masu kariya ta sirri
