@@ -28471,7 +28471,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+ko-sync2",
       "edited": false
     },
     "Privacy_Tools/GrapheneOS.md": {
@@ -28519,7 +28519,7 @@
       "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+ko-sync2",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -28527,7 +28527,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+ko-sync2",
       "edited": false
     },
     "Privacy_Tools/Tor_and_I2P.md": {
@@ -28551,7 +28551,7 @@
       "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+ko-sync2",
       "edited": false
     },
     "Research/Dash_Zcash_Orchard_Integration.md": {
@@ -28815,7 +28815,7 @@
       "src_commit": "351565babc6198d7b9ecce33286f66047871b55c",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2+handfix",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+handfix+ko-sync2",
       "edited": false
     },
     "Start_Here/Zcash_Resources.md": {
@@ -28847,7 +28847,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+ko-sync2",
       "edited": false
     },
     "Using_Zcash/Custodial_Exchanges.md": {
@@ -29287,7 +29287,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+ko-sync2",
       "edited": false
     },
     "Zcash_Organizations/Shielded_Labs.md": {
@@ -29311,7 +29311,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2+handfix+termrepair",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+handfix+termrepair+ko-sync2",
       "edited": false
     },
     "Zcash_Organizations/ZKAV.md": {
@@ -29351,7 +29351,7 @@
       "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ko-sync2",
       "edited": false
     },
     "Zcash_Organizations/Zingo_Labs.md": {
@@ -29383,7 +29383,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+handfix+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+handfix+glossary-v2+ko-sync2",
       "edited": false
     },
     "Zcash_Tech/Detecting_Shielded_Payments.md": {
@@ -29559,7 +29559,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+ko-sync2",
       "edited": false
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
@@ -29607,7 +29607,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2+handfix",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+handfix+ko-sync2",
       "edited": false
     },
     "Zcash_Tech/Sprout.md": {
@@ -29816,7 +29816,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+ko-sync2",
       "edited": false
     },
     "Zcash_Use_Cases/Run_A_ZEC_Fundraising_Campaign.md": {
@@ -29832,7 +29832,7 @@
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+      "tool": "nearai/openai/gpt-6-luna+glossary-v2+ko-sync2",
       "edited": false
     },
     "Zcash_Use_Cases/Sign_in_With_Zcash.md": {
@@ -30192,7 +30192,7 @@
       "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+ko-sync2",
       "edited": false
     },
     "guides/ShapeShift_Zcash.md": {
