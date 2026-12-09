@@ -138,6 +138,10 @@ Gakotoku kple dɔwɔwɔ ƒe ƒoƒoƒe si nana team ƒe memewo geɖe kpɔa ɣaɣl
 Desktop gakotoku si kpɔna ko, si woɖo na amewo kple habɔbɔwo si hiã be woakpɔ ɣaɣla gaewo dzi, gake womate ŋu aɖe wo o. Ekpe ɖe gaɖoɖo kple balance ƒe kpɔkpɔ, Orchard kple Sapling didienuwo, nya kpui [memo] ƒe kpɔkpɔ, fiat ƒe asixɔxɔ le blema, gaɖoɖo ƒe nyalɛɖiwo, gakotoku ƒe ɣaɣlaŋlɔŋlɔ [encryption], kple screen-sharing ƒe nuteƒe siwo tsɔ ɣaɣla de gbã.  
 [Yi nàkpɔ](https://github.com/auzum197/pendrake-watch)
 
+
+### Konclave
+FROST ƒe dɔwɔɖoɖo si me Zcash ƒe ga deƒeƒe le. Gaƒoƒu si wòhui le ƒuƒo kple woƒe habɔbɔ — key nye sia nye si woɖe ɖe woƒe mamefowo dome vã, gake womagblɔ axe ɖe o. Gaɖoɖo ɖesiaɖe hiã be woƒe quorum ƒe nuŋlɔɖiwo nawɔ. Le ŋutete me ɣaɣla, le eme me kpo. Local-first, telemetry ade vɛ, ZEC nyɔnu le mainnet, open source.  
+[Yi nàkpɔ](https://www.konclave.xyz)
 ---
 
 ## Didiƒeawo, Data, Kple Network Ƒe Ɖoɖowo Ƒuƒopéwo

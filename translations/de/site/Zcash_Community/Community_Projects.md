@@ -138,6 +138,10 @@ Kollaborative Wallet- und Koordinationsplattform, mit der mehrere Teammitglieder
 Eine reine Beobachtungs-Desktop-Wallet für Einzelpersonen und Organisationen, die abgeschirmte Mittel überwachen müssen, ohne sie ausgeben zu können. Sie unterstützt die Überwachung von Transaktionen und Salden, Orchard- und Sapling-Notes, das Anzeigen von Memos, historische Fiat-Bewertung, Transaktionsbenachrichtigungen, Wallet-Verschlüsselung und datenschutzorientierte Funktionen für Bildschirmfreigaben.  
 [Besuchen](https://github.com/auzum197/pendrake-watch)
 
+
+### Konclave
+Gemeinschaftliche Zcash-Treasury auf FROST-Basis. Der Tresor, den eure Gruppe gemeinsam öffnet — der Schlüssel wird von Anfang an auf eure Mitglieder aufgeteilt und nie zusammengeführt. Jede Zahlung benötigt die Unterschriften eures Quorums. Außen privat, innen transparent. Local-first, keine Telemetrie, echtes ZEC auf Mainnet, Open Source.  
+[Besuchen](https://www.konclave.xyz)
 ---
 
 ## Explorer, Daten und Netzwerk-Dashboards
