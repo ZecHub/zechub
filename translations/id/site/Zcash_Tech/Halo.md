@@ -4,145 +4,87 @@
 
 # Halo
 
-## TL;DR
+Halo adalah cara untuk membuktikan bahwa komputasi telah dilakukan dengan benar tanpa mengungkapkan data yang mendasarinya dan tanpa upacara rahasia untuk menyiapkan sistem. Sean Bowe menemukannya di Electric Coin Company, dan implementasi produksinya, Halo 2, adalah sistem proof untuk pool terlindungi Orchard milik Zcash.
 
-Halo adalah sistem proof zero-knowledge rekursif tanpa kepercayaan (ZKP) yang ditemukan oleh Sean Bowe di Electric Coin Co. Sistem ini menghilangkan kebutuhan akan trusted setup dan membuat komposisi proof rekursif menjadi praktis, yang merupakan dasar roadmap skalabilitas dan keamanan Zcash saat ini.
+## Ringkasan
 
-- **Apa itu:** konstruksi zk-SNARK dengan rekursi yang efisien dan tanpa upacara trusted setup.
-- **Mengapa penting:** pool terlindungi Orchard milik Zcash, yang diaktifkan bersama NU5 pada 2022, berjalan menggunakan Halo 2 — implementasi produksi dari penelitian ini.
-- **Properti utama:** tidak ada "limbah beracun" dari upacara setup, serta proof yang dapat mengesahkan proof lain dalam jumlah praktis tak terbatas.
-- **Lisensi:** Halo 2 bersifat open source di bawah [MIT dan Apache 2.0](https://github.com/zcash/halo2#readme), sehingga siapa pun dalam ekosistem dapat membangun di atasnya.
+- Halo adalah sistem proof zero-knowledge (zk-SNARK) yang tidak memerlukan pengaturan tepercaya dan mendukung rekursi.
+- Sean Bowe menemukannya (paper [Halo](https://eprint.iacr.org/2019/1021.pdf)); Halo 2 adalah implementasi Rust.
+- Zcash menggunakan Halo 2 di pool Orchard, yang diaktifkan dengan NU5 pada 31 Mei 2022 (hanya untuk pengeluaran sejak Ironwood, NU6.3).
+- Sumber terbuka dengan lisensi [MIT dan Apache 2.0](https://github.com/zcash/halo2#readme).
 
----
+## Peristiwa pada 2026
 
-## Penjelasan Inti
+Halo 2 mengalami insiden keamanan serius pertamanya pada 2026. Pada 29 Mei, para peneliti menemukan bug soundness pada sirkuit Orchard: ada constraint yang hilang dalam gadget yang melakukan perkalian skalar dengan basis variabel (CVE-2026-54496). Secara teori, bug tersebut memungkinkan prover yang tidak jujur memalsukan proof yang tampak valid, yang dapat menciptakan atau mencuri nilai di dalam pool Orchard. Bug tersebut sudah ada sejak NU5 diaktifkan pada 2022. Tidak ada bukti bahwa bug ini pernah dieksploitasi.
 
-Halo adalah sistem proof zero-knowledge rekursif tanpa kepercayaan yang ditemukan oleh Sean Bowe di Electric Coin Co. Sistem ini menghilangkan trusted setup dan memungkinkan skalabilitas blockchain Zcash yang lebih besar. Halo merupakan sistem proof zero-knowledge pertama yang sekaligus efisien dan rekursif — yang secara luas dianggap sebagai terobosan ilmiah.
+- **2 Juni:** soft fork darurat menghentikan transaksi Orchard.
+- **3 Juni:** [NU6.2](/zcash-tech/nu6-2) memperbaiki sirkuit (`halo2_gadgets` 0.5.0 dan `orchard` 0.14.0) dan mengaktifkan kembali Orchard.
+- **28 Juli:** [Ironwood (NU6.3)](/zcash-tech/ironwood) menambahkan pool baru, dan Orchard beralih ke hanya untuk pengeluaran.
 
-![halo](/content-images/_unavailable.svg "halo")
+Advisori yang dipublikasikan menjelaskan adanya constraint yang hilang dalam salah satu gadget sirkuit. Advisori tersebut juga mencatat bahwa dampaknya dibatasi oleh turnstile, yang membatasi jumlah nilai yang dapat keluar dari sebuah pool. Pada Juli 2026, zkSecurity menerbitkan [audit atas kode yang telah diperbaiki](https://reports.zksecurity.xyz/reports/zcash-orchard/) (orchard 0.14.0 dan halo2_gadgets 0.5.0), yang dipesan oleh Tachyon Foundation. Laporannya menyatakan bahwa temuan audit tidak memengaruhi keamanan protokol Orchard yang telah diterapkan.
 
-### Dua komponen
+## Mengapa Halo penting
 
-- **Skema Komitmen Polinomial Ringkas.** Memungkinkan pembuat komitmen untuk berkomitmen pada suatu polinomial dengan string pendek yang dapat digunakan oleh verifier untuk mengonfirmasi evaluasi yang diklaim dari polinomial yang dikomitmenkan.
-- **Proof Oracle Interaktif Polinomial.** Verifier meminta prover (sebuah algoritme) untuk membuka semua komitmen pada titik-titik yang dipilihnya, menggunakan skema komitmen polinomial, lalu memeriksa bahwa identitas di antara semuanya benar.
+### Tanpa pengaturan tepercaya
 
-### Tanpa trusted setup
+Pool Zcash terdahulu menggunakan sistem proof (BCTV14 untuk Sprout, Groth16 untuk Sapling) yang memerlukan upacara satu kali untuk membuat parameter publik. Jika rahasia di balik parameter tersebut, yang disebut "limbah beracun", tersimpan, seseorang dapat memalsukan proof. Upacara tersebut dilakukan dengan cermat, tetapi tetap mengharuskan semua orang percaya bahwa rahasia itu telah dimusnahkan.
 
-Beberapa konstruksi zk-SNARK, seperti Groth16, memerlukan trusted setup untuk menghasilkan parameter publiknya, yang sering disebut common reference string (CRS). CRS dibagikan kepada pembukti dan verifier; CRS bukanlah rahasia yang harus dimusnahkan. Materi perantara rahasia ("toxic waste") yang dihasilkan oleh setup semacam itu harus dibuang. Komputasi multi-pihak aman dapat mendistribusikan kepercayaan tersebut: upacara ini aman jika setidaknya satu peserta mengikuti protokol dan memusnahkan kontribusi rahasianya. Lihat [penjelasan ECC tentang parameter publik dan toxic waste](https://zodl.com/snark-parameters/).
+Halo menghilangkan langkah tersebut. Tidak ada upacara dan tidak ada rahasia, sehingga tidak ada yang perlu dimusnahkan dan tidak ada risiko yang perlu diulangi saat peningkatan berikutnya.
 
-Pool terlindungi Sprout dan Sapling terdahulu milik Zcash menggunakan sistem proving dengan trusted setup, masing-masing BCTV14 dan Groth16. Parameter publiknya tetap tersedia untuk pembuktian dan verifikasi. Kekhawatirannya adalah apakah material setup rahasia disimpan, yang dapat memungkinkan proof palsu; mempublikasikan CRS itu sendiri merupakan hal yang diharapkan dan tidak mengungkapkan material rahasia tersebut.
+### Rekursi
 
-Halo menggabungkan komposisi proof rekursif dengan skema polynomial commitment yang didasarkan pada argumen inner product. Parameter publiknya tidak memerlukan upacara trusted setup ataupun penghancuran trapdoor rahasia dari setup. Buku [Halo 2 menjelaskan parameter grup publik ini](https://zcash.github.io/halo2/background/pc-ipa.html#setup). Hal ini berbeda dengan menjadikan structured reference string yang dihasilkan oleh upacara dapat ditingkatkan.
+Komposisi proof rekursif berarti satu proof dapat menjamin proof lainnya, sehingga sejumlah besar pekerjaan yang telah diverifikasi diringkas menjadi satu proof kecil yang cepat diperiksa. Sebelum Halo, hal ini memerlukan pengaturan tepercaya atau komputasi dalam jumlah besar.
 
-Menghapus persyaratan penyiapan ini menghindarkan ketergantungan pada penghancuran material rahasia upacara untuk proof Halo. Hal ini tidak membuktikan bahwa upacara Sprout atau Sapling sebelumnya tidak dikompromikan, maupun menjamin bahwa semua perubahan protokol berikutnya aman. Proof rekursif membuktikan komputasi yang dikodekan dalam sirkuitnya, berdasarkan asumsi sistem proof. Sirkuit dan implementasi yang benar tetap penting; penjelasan deployment [Halo 2](https://zodl.com/technical-explainer-halo-on-zcash/) dari ECC secara eksplisit mencatat risiko bug baru atau kelemahan desain.
+Teknik utama Halo adalah **amortisasi bersarang**: teknik ini berulang kali menggabungkan beberapa instans masalah sulit dalam siklus kurva eliptik, sehingga proof dapat mengolah dirinya sendiri secara efisien.
 
-[Penjelasan Sean Bowe di Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+Bayangkan seperti ini: setiap stempel baru mengesahkan tumpukan stempel di bawahnya, sehingga memeriksa stempel terakhir saja cukup untuk memercayai seluruh tumpukan.
 
----
+## Cara kerja Halo 2
 
-## Visual / Analogi
+Halo 2 mengubah gagasan Halo menjadi pustaka Rust yang praktis, yang dibangun dari tiga bagian:
 
-### Rantai notaris
+1. **Skema komitmen polinomial** (argumen hasil kali dalam). Skema ini memungkinkan prover membuat komitmen terhadap polinomial dengan nilai singkat, lalu membuktikan nilai polinomial tersebut pada titik yang dipilih verifier.
+2. **Sistem proof bergaya PLONK.** Sistem ini memberi fleksibilitas besar kepada perancang untuk membangun implementasi efisien sesuai kebutuhan aplikasi.
+3. **Skema akumulasi.** Setiap proof baru ditambahkan ke objek yang disebut akumulator, dan setiap penambahan mengolah keadaan sebelumnya. Dengan demikian, memeriksa akumulator saat ini berarti memeriksa setiap proof sebelumnya melalui induksi.
 
-Bayangkan zk-SNARK biasa sebagai dokumen yang dinotariskan: satu cap, satu verifikasi, selesai. Kini bayangkan Anda perlu membuktikan bahwa tumpukan sepuluh ribu dokumen autentik. Tanpa rekursi, verifier harus memeriksa setiap cap.
+![Halo puzzle: how repeated proofs collapse into one](/content-images/Halo-puzzle-03-1024x517-e034023d10.webp)
 
-Halo mengubah setiap dokumen yang telah diverifikasi menjadi cap pada dokumen *berikutnya*, hingga seluruh tumpukan menciut menjadi satu dokumen dengan satu cap. Memeriksa dokumen terakhir cukup untuk memercayai seluruh rantai — dan yang terpenting, notaris Halo (sistem proving) membuat capnya sendiri tanpa pernah memerlukan otoritas eksternal untuk menyiapkan segelnya.
+![Accumulation: each new proof folds into the accumulator that carries all earlier checks](/content-images/l4HrYgE-1ea7bc32f7.webp)
 
-### Mengapa menghilangkan trusted setup penting
+## Penggunaan Halo
 
-Dalam sistem lama dengan trusted setup, "segel" publik (CRS) berasal dari sebuah upacara. Para peserta harus menghancurkan material perantara rahasia mereka sambil menjaga parameter publik tetap tersedia. Halo menghindari upacara tersebut dan trapdoor setup rahasianya. Hal ini tidak menghilangkan kebutuhan untuk melindungi spending key pengguna atau memeriksa asumsi dan implementasi sistem proof.
+**Zcash.** Pool terlindungi Orchard menggunakan Halo 2. [Project Tachyon](/zcash-tech/project-tachyon) dibangun di atas data pembawa proof, sebuah teknik yang dapat diterapkan berkat rekursi Halo, untuk meningkatkan skala verifikasi.
 
----
+**Proyek lainnya.** Halo 2 adalah sumber terbuka dengan lisensi MIT dan Apache 2.0, sehingga siapa pun dapat mengembangkannya. Pada 2021, Electric Coin Company mengumumkan kesepakatan dengan Protocol Labs, Filecoin Foundation, dan Ethereum Foundation untuk menjajaki penelitian dan pengembangan Halo ([pengumuman](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)). Halaman ini tidak mencantumkan proyek mana saja yang menggunakannya saat ini.
 
-## Pendalaman
+## Kesalahpahaman umum
 
-### Proof rekursif
-
-Komposisi proof rekursif memungkinkan satu proof untuk mengesahkan kebenaran proof lain dalam jumlah praktis tak terbatas, dengan mengompresi sejumlah besar komputasi (dan informasi). Ini merupakan komponen penting untuk skalabilitas, karena memungkinkan jaringan diskalakan secara horizontal sementara kelompok peserta tetap dapat memercayai integritas sisa jaringan.
-
-Sebelum Halo, mencapai komposisi proof rekursif memerlukan biaya komputasi besar dan trusted setup. Salah satu penemuan utamanya adalah teknik bernama **amortisasi bersarang**: komposisi rekursif yang menggunakan skema komitmen polinomial berdasarkan argumen inner product, yang sangat meningkatkan performa sambil menghindari trusted setup.
-
-Makalah [Halo](https://eprint.iacr.org/2019/1021.pdf) menjelaskan sepenuhnya skema komitmen polinomial ini dan menemukan bahwa teknik agregasi baru ada di dalamnya. Teknik ini memungkinkan sejumlah besar proof yang dibuat secara independen untuk diverifikasi hampir secepat memverifikasi satu proof. Dengan sendirinya, hal itu telah menawarkan alternatif yang lebih baik daripada zk-SNARKs sebelumnya yang digunakan dalam Zcash.
-
-### Halo 2
-
-Halo 2 adalah implementasi zk-SNARK berperforma tinggi yang ditulis dalam Rust, yang menghilangkan kebutuhan akan trusted setup sekaligus mempersiapkan skalabilitas di Zcash.
-
-<a href="">
-    <img src="/content-images/Halo-puzzle-03-1024x517-e034023d10.webp" alt="" width="500" height="300"/>
-</a>
-
-Sistem ini mencakup generalisasi pendekatan yang disebut **skema akumulasi**. Formalisasi ini menjelaskan cara amortisasi bersarang sebenarnya bekerja: dengan menambahkan proof ke objek bernama **akumulator**, ketika setiap proof menalar tentang keadaan sebelumnya dari akumulator, seluruh proof sebelumnya dapat diperiksa (melalui induksi) hanya dengan memeriksa keadaan akumulator saat ini.
-
-<a href="">
-    <img src="/content-images/l4HrYgE-1ea7bc32f7.webp" alt="" width="500" height="300"/>
-</a>
-
-Secara paralel, banyak tim lain menemukan IOP Polinomial yang lebih efisien daripada Sonic (yang digunakan dalam Halo 1), seperti Marlin. Protokol paling efisien di antaranya adalah PLONK, yang memberikan fleksibilitas besar dalam merancang implementasi efisien berdasarkan kebutuhan khusus aplikasi dan menyediakan waktu prover 5× lebih baik daripada Sonic.
-
-[Ikhtisar PLONK](https://www.youtube.com/watch?v=P1JeN30RdwQ)
-
-### Halo dalam ekosistem yang lebih luas
-
-Electric Coin Company mengadakan perjanjian dengan Protocol Labs, Foundation Filecoin, dan Ethereum Foundation untuk mengeksplorasi R&D Halo, termasuk bagaimana teknologi tersebut dapat digunakan di jaringan masing-masing. Perjanjian ini bertujuan menyediakan skalabilitas, interoperabilitas, dan privasi yang lebih baik di seluruh ekosistem serta untuk Web 3.0.
-
-Selain itu, Halo 2 berada di bawah [lisensi open-source MIT dan Apache 2.0](https://github.com/zcash/halo2#readme), yang berarti siapa pun dalam ekosistem dapat membangun dengan sistem proving tersebut.
-
-**Filecoin.** Sejak penerapannya, library halo2 telah diadopsi dalam proyek seperti zkEVM, dan terdapat potensi integrasi Halo 2 ke dalam sistem proof untuk Virtual Machine Filecoin. Filecoin memerlukan banyak proof of spacetime dan proof of replication yang mahal; Halo 2 sangat penting dalam mengompresi penggunaan ruang dan menskalakan jaringan dengan lebih baik. [FilecoinVideo Foundation bersama Zooko](https://www.youtube.com/watch?v=t4XOdagc9xw). Kedua ekosistem juga akan diuntungkan jika pembayaran penyimpanan Filecoin dapat dilakukan dalam ZEC, yang memberikan privasi sama untuk pembelian penyimpanan seperti yang ada dalam transfer terlindungi Zcash — termasuk mengenkripsi file dalam penyimpanan Filecoin dan mendukung klien seluler yang melampirkan media ke memo terenkripsi Zcash. [ECC × FilecoinPostingan blog](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)
-
-**Ethereum.** Proof Halo 2 untuk Verifiable Delay Function (VDF) yang efisien sedang dikembangkan. VDF adalah primitif kriptografis dengan banyak potensi use case, termasuk randomisasi tujuan umum untuk smart contract dan pemilihan pemimpin dalam Proof of Stake. ECC, Foundation Filecoin, Protocol Labs, dan Ethereum Foundation juga bekerja dengan [SupraNational](https://www.supranational.net/), vendor yang mengkhususkan diri dalam kriptografi berakselerasi hardware, untuk potensi pengembangan GPU dan ASIC VDF. Kelompok [Privacy and Scaling Explorations](https://appliedzkp.org/) sedang meneliti cara tambahan agar proof Halo 2 dapat meningkatkan privasi dan skalabilitas Ethereum.
-
-### Proyek lain yang menggunakan Halo
-
-- [Anoma](https://anoma.net/blog/hash-functions-in-plonkup) — protokol atomic swap multichain yang menjaga privasi
-- [Orbis](https://docs.orbisprotocol.com/orbis/technology/halo-2) — zkRollup L2 di Cardano
-- [DarkFi](https://dark.fi/book/arch/arch.html) — blockchain zkEVM L1 privat
-- [Scroll](https://scroll.mirror.xyz/nDAbJbSIJdQIWqp9kn8J0MVS4s6pYBwHmK7keidQs-k) — zkRollup L2 di Ethereum
-
----
-
-## Implikasi Praktis
-
-**Untuk Zcash sendiri**
-
-- Pool terlindungi Orchard, yang diaktifkan bersama NU5, adalah implementasi sistem proof baru ini pada jaringan Zcash. Pool ini dijaga oleh desain turnstile yang sama seperti yang digunakan antara Sprout dan Sapling, dengan tujuan secara bertahap menghentikan pool terlindungi yang lebih lama.
-- Setelah NU5 (pertengahan 2022), integrasi proof rekursif menjadi mungkin, dan beberapa peningkatan privasi menyertainya — terutama diperkenalkannya 'Actions' yang menggantikan input/output, sehingga mengurangi jumlah metadata transaksi.
-- Menghilangkan trusted setup menghapus risiko sistemik yang sebaliknya harus diulang untuk setiap peningkatan protokol besar.
-
-**Untuk pemegang dan operator**
-
-- Komposisi proof rekursif berpotensi mengompresi jumlah komputasi tanpa batas, menciptakan sistem terdistribusi yang dapat diaudit, dan meningkatkan kapasitas Layer 1 bagi operator full node — relevan untuk ekstensi seperti Shielded Assets Zcash dan desain jangka panjang Zcash.
-
----
-
-## Kesalahan Umum
-
-| Keyakinan umum | Keadaan sebenarnya |
+| Anggapan umum | Fakta sebenarnya |
 | --- | --- |
-| "Halo adalah peningkatan masa depan yang sedang ditunggu oleh Zcash." | Orchard, yang aktif di mainnet sejak NU5 (2022), sudah berjalan menggunakan Halo 2. |
-| "Tanpa trusted setup berarti tidak ada parameter sama sekali." | Halo tetap menggunakan parameter publik. Parameter tersebut tidak memerlukan upacara yang mengharuskan peserta dipercaya untuk menghancurkan materi penyiapan rahasia. |
-| "Halo 2 dan makalah Halo adalah hal yang sama." | Makalah [](https://eprint.iacr.org/2019/1021.pdf) menjelaskan skema komitmen polinomial dan amortisasi bersarang; Halo 2 adalah implementasi produksi Rust dengan skema akumulasi dan aritmetisasi PLONKish. |
-| "Rekursi hanya membantu menskalakan verifikasi blok." | Rekursi juga mengompresi komputasi tingkat aplikasi — lihat proof of spacetime/replication Filecoin dan pekerjaan VDF untuk Ethereum. |
+| "Halo adalah peningkatan di masa depan yang sedang ditunggu Zcash." | Orchard telah berjalan di Halo 2 sejak NU5 pada 2022. |
+| "Bug Orchard pada 2026 adalah kelemahan pada Halo itu sendiri." | Advisori tersebut menjelaskan adanya constraint yang hilang dalam salah satu gadget pada sirkuit Orchard. Bug itu diperbaiki di NU6.2, dan tidak ada bukti bahwa bug tersebut dieksploitasi. |
+| "Halo 2 dan paper Halo adalah hal yang sama." | Paper tersebut menjelaskan amortisasi bersarang. Halo 2 adalah implementasi Rust, dengan skema akumulasi dan aritmetika bergaya PLONK. |
 
----
+## Halaman terkait
 
-## Halaman Terkait
+- [zk-SNARKs](/zcash-tech/zk-snarks): teknologi umum yang menjadi bagian dari Halo
+- [NU6.2](/zcash-tech/nu6-2) dan [Ironwood](/zcash-tech/ironwood): perbaikan dan pool baru setelah bug Orchard
+- [Turnstile](/zcash-tech/the-turnstile): cara nilai berpindah antar-pool yang sedang diaudit
+- [Project Tachyon](/zcash-tech/project-tachyon): peningkatan skala pekerjaan yang dibangun di atas data pembawa proof
+- [Zcash Aset Terlindungi](/zcash-tech/zcash-shielded-assets): perluasan dari Orchard
 
-- [zk-SNARKs](/zcash-tech/zk-snarks) — kategori teknologi umum tempat Halo berada
-- [Halo (makalah penelitian)](https://eprint.iacr.org/2019/1021.pdf) — publikasi asli
-- [Ironwood](/zcash-tech/ironwood) dan [The Turnstile](/zcash-tech/the-turnstile) — cara pool terlindungi bermigrasi sementara pool lama dihentikan
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — ekstensi yang mendapat manfaat dari proof rekursif
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — implementasi node yang memvalidasi proof di chain
+## Bacaan lanjutan
 
-## Pembelajaran Lebih Lanjut
-
-- [Pengantar ZKP dan Halo 2 — Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
-- [Halo 2 bersama Daira & Str4d — ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
-- [Blog penjelasan teknis](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
-- [Halo 2 Community Showcase — Ying Tong @ Zcon3](https://www.youtube.com/watch?v=JJi2TT2Ahp0)
+- [Penjelasan teknis: Halo tentang Zcash](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
+- [Penjelasan Sean Bowe di Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+- [Pengantar ZKP dan Halo 2, Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
+- [Halo 2 bersama Daira dan str4d, ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
+- [Ikhtisar PLONK](https://www.youtube.com/watch?v=P1JeN30RdwQ)
 
 **Dokumentasi**
 
+- [Buku Halo 2](https://zcash.github.io/halo2/)
+- [Halo 2 di GitHub](https://github.com/zcash/halo2)
 - [Sumber daya Halo 2](https://github.com/mhchia/awesome-halo2)
-- [Dokumentasi Halo 2](https://zcash.github.io/halo2/)
-- [Halo 2 GitHub](https://github.com/zcash/halo2)
+- [Advisori keamanan GHSA-2x4w-pxqw-58v9](https://github.com/zcash/orchard/releases/tag/0.14.0), dalam catatan rilis orchard 0.14.0
+- [Audit Zcash: Orchard](https://reports.zksecurity.xyz/reports/zcash-orchard/), zkSecurity, Juli 2026

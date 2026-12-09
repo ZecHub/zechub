@@ -29,7 +29,7 @@
 
 1758 年，一位名叫 Miller 的英国客栈老板收下一位客人的钞票作为支付。那张钞票是从邮件中偷来的。当 Miller 将钞票带到英格兰银行时，一位名叫 Race 的职员拒绝兑付。
 
-案件被提交至国王座法院的曼斯菲尔德勋爵审理，他裁定 Miller 胜诉。一个人通过诚实、公平的交易收到钱，就拥有了这笔钱。原主人不能再把钱要回去。
+案件被提交至国王座法院的曼斯菲尔德勋爵审理，他裁定 Miller 胜诉。一个人通过诚实、公平的交易收到钱，就拥有了这笔钱。原主人不能再把钱要回去。 (Lord Mansfield)
 
 曼斯菲尔德的理由很实际。如果任何钞票都可能因为过往发生的事情而被追回，那么没人能安心收下钞票，交易也会受影响。货币之所以能运作，是因为你不必调查它曾经流通过哪里。这就是可互换性，它已成为法律的一部分超过 260 年。
 
@@ -91,7 +91,7 @@ Zcash有两种地址。透明（`t`）地址的运作方式与 Bitcoin 类似，
 
 ## 相关页面
 
-- [谁能看到你的 Zcash 支付？](/start-here/who-can-see-your-zcash-payment)
+- [谁能看到你的 Zcash 支付？ (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [屏蔽池](/using-zcash/shielded-pools)
 - [Viewing key](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

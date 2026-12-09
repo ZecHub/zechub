@@ -1,82 +1,63 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/VPN_and_DVPN.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 
 
 # VPN ve dVPN
 
-Dijital çağda çevrimiçi gizliliğinizi ve güvenliğinizi korumak son derece önemlidir. Sanal Özel Ağlar (VPN'ler) ve merkeziyetsiz VPN'ler (dVPN'ler), çevrimiçi etkinliklerinizi ve verilerinizi korumada önemli bir rol oynar. Bu wiki sayfasında geleneksel VPN'ler ile yeni ortaya çıkan dVPN'ler arasındaki temel farklar, VPN seçerken göz önünde bulundurulması gereken güvenlik unsurları ve gizlilik odaklı kripto para birimi Zcash'ü kabul eden VPN hizmetlerinin listesi ele alınmaktadır.
+VPN, trafiğinizi başka biri tarafından işletilen bir sunucu üzerinden yönlendirerek internet sağlayıcınızdan ve ağınızdan gizler. Merkeziyetsiz (decentralized) VPN (dVPN), bu işi birçok bağımsız düğüme (node) dağıtır. Bu sayfada aralarındaki farkı, VPN seçerken nelere dikkat etmeniz gerektiğini ve Zcash ile ödeme yapabileceğiniz hizmetleri açıklıyoruz.
 
-# Aralarındaki Fark Nedir?
+> **Ödeme yapmadan önce kontrol edin.** Daha önce burada Zcash kabul ettiği belirtilen bazı hizmetler artık bunu kabul etmiyor. Ödeme seçenekleri değişebilir; bu nedenle para göndermeden önce sağlayıcının kendi ödeme sayfasından doğrulayın.
 
-__Sanal Özel Ağlar (VPN'ler)__: Geleneksel VPN'ler, cihazınız ile VPN sağlayıcısının kontrolündeki uzak bir sunucu arasında güvenli, şifrelenmiş bir tünel oluşturur. Bu tünel, çevrimiçi etkinliklerinizi bilgisayar korsanları, internet servis sağlayıcıları veya devlet kurumları gibi meraklı gözlerden gizler. VPN'ler anonim gezinme, coğrafi kısıtlamalı içeriklere erişme ve siber tehditlere karşı korunma gibi amaçlarla yaygın olarak kullanılır.
+## VPN mi, dVPN mi?
+
+| | Geleneksel VPN | Merkeziyetsiz VPN (dVPN) |
+| --- | --- | --- |
+| Nasıl çalışır? | Cihazınızdan sağlayıcının işlettiği tek bir sunucuya şifreli bir tünel | Trafik, genellikle blokzincir (blockchain) tabanlı teşvikler sunan bağımsız düğümlerden oluşan bir ağ üzerinden yönlendirilir |
+| Neyi gizler? | Etkinliğinizi bilgisayar korsanlarından, internet servis sağlayıcınızdan ve yerel ağlardan | Aynı şeyleri gizler; ayrıca tek bir kuruluşun tüm yolu izlemesi daha zordur |
+| Başlıca güven riski | Sağlayıcının trafiğinizi kaydetmeyeceğine veya paylaşmayacağına güvenmeniz gerekir | Güven dağıtılmıştır, ancak düğüm kalitesi ve teşvikler değişiklik gösterir |
+| Sansür | Sunucular engellenebilir veya kurallara uymaya zorlanabilir | Ağı merkezi bir otorite kontrol etmediğinden sansüre daha dayanıklıdır |
+| Yaygın kullanım alanları | Gizli gezinme, coğrafi kısıtlamalı içeriklere erişim, halka açık Wi-Fi ağlarında korunma | Aynı kullanım alanları ve sansüre dayanıklılık |
 
 ![image223](/content-images/image-223-399e3015e7.webp)
 
+<DvpnDiagram />
 
-__Merkeziyetsiz VPN'ler (dVPN'ler)__: Buna karşılık dVPN'ler, merkeziyetsiz bir düğüm ağı oluşturmak için blokzincir ve eşler arası teknolojiden yararlanır. Kullanıcıların trafiği bu düğümler üzerinden yönlendirilir; böylece tek bir kuruluşun tüm ağı izlemesi veya kontrol etmesi zorlaşır. Ağı denetleyen merkezi bir otorite olmadığından dVPN'ler sansüre karşı genellikle daha dirençlidir. Daha fazla gizlilik ve güvenlik arayan kullanıcılar için uygundur.
+## VPN'de nelere dikkat etmelisiniz?
 
-![dvpn](/content-images/dvpn-89698d4cb9.webp)
+1. **Güçlü şifreleme.** WireGuard veya OpenVPN gibi modern protokoller kullanın.
+2. **Kayıt tutmama politikası,** tercihen bağımsız olarak denetlenmiş olanı.
+3. **Yargı yetkisi.** Sağlayıcının nerede bulunduğunu ve hangi veri saklama yasalarının geçerli olduğunu kontrol edin.
+4. **Bağlantı kesme anahtarı,** VPN bağlantısı kesilirse bağlantınızı sonlandırarak hiçbir verinin sızmamasını sağlar.
+5. **Sızıntı koruması,** DNS ve WebRTC sızıntılarına karşı.
+6. **Sunucu konumları,** diğer bölgelerdeki içeriklere erişmek ve gecikmeyi azaltmak için.
+7. **Fiyat ve özellikler,** planın VPN'yi nasıl kullanacağınıza uygun olması için.
 
+## Zcash ile ödeme
 
-# VPN Seçerken Dikkat Edilmesi Gereken Güvenlik Unsurları
+### NymVPN
 
-Bir VPN hizmeti seçerken aşağıdaki güvenlik etkenlerini göz önünde bulundurmanız önemlidir:
+[NymVPN](https://nym.com/), trafiği bir mixnet üzerinden yönlendirebilen merkeziyetsiz bir VPN'dir. Kişisel bilgi istemez ve ödeme sırasında BTCPay üzerinden korumalı ZEC kabul eder ([nasıl ödeme yapılır](https://support.nym.com/hc/en-us/articles/38626320242833-Paying-for-NymVPN-with-ZEC-Zcash)).
 
-1. __Şifreleme__: Verilerinizin ele geçirilmesini önlemek için VPN'in OpenVPN veya WireGuard gibi güçlü şifreleme protokolleri kullandığından emin olun.
+- **Korumalı (shielded) bir adres (address)** kullanarak gönderin. Şeffaf bir adresten göndermek de işe yarayabilir, ancak bu durumda adres ve tutar blokzincirde herkese açık olur. Nym'nın rehberinin yazıldığı sırada birleşik adresler desteklenmiyordu.
+- Gösterilen tutarın tam olarak aynısını gönderin ve bir onay gelmesini bekleyin; bu genellikle birkaç dakika sürer. Aboneliğiniz hesabınıza tanımlanır ve erişim kodunuzu oluşturabilirsiniz.
+- Herkes bir düğüm çalıştırıp ödül kazanabilir; bu da ağın merkeziyetsiz kalmasını sağlar.
 
-2. __Kayıt Tutmama Politikası__: Çevrimiçi etkinliklerinize ilişkin kayıtları saklamayan, katı bir kayıt tutmama politikası bulunan sağlayıcıları tercih edin.
+Zcash cüzdanının trafiğini Nym üzerinden yönlendirmek için [Route Zcash Cüzdan Trafiğini Nym Mixnet Üzerinden Yönlendirme](/guides/nym-mixnet-wallet-setup) başlıklı sayfaya bakın. Kurulum için [Nym VPN](/guides/nym-vpn) sayfasına bakın.
 
-3. __Sunucu Konumları__: Farklı bölgelerdeki içeriklere erişmek ve gecikmeyi en aza indirmek için sunucu konumlarının coğrafi dağılımını göz önünde bulundurun.
+### Private Internet Access
 
-4. __Kill Switch__: VPN bağlantısı kesildiğinde kill switch internet bağlantınızı keserek verilerinizin açığa çıkmasını önler.
+[Private Internet Access (PIA)](https://www.privateinternetaccess.com/), 2018'de Zcash korumalı ödemeleri desteklediğini duyurdu ([duyuru](https://www.privateinternetaccess.com/blog/private-internet-access-now-accepts-anonymous-zcash-shielded-payments/)). Bu seçeneğin hâlâ kullanılabilir olduğunu doğrulayamadık; bu nedenle ödeme sayfasını kontrol edin.
 
-5. __Gizlilik ve Yargı Yetkisi__: Farklı ülkelerin veri saklama yasaları değişiklik gösterdiğinden, VPN sağlayıcısının gizlilik uygulamalarını ve tabi olduğu yargı yetkisini araştırın.
+## ZEC kabul etmeyen gizlilik (privacy) VPN'leri
 
-6. __Sızıntı Koruması__: Anonimliğinizi korumak için VPN'in DNS ve WebRTC sızıntılarını önlediğinden emin olun.
+Bu hizmetler genellikle gizlilik için önerilir, ancak ödeme sayfalarında Zcash listelenmez.
 
-7. __Fiyat ve Özellikler__: İhtiyaçlarınıza ve bütçenize uygun olanı bulmak için farklı sağlayıcıların sunduğu maliyetleri ve özellikleri değerlendirin.
+| Hizmet | Kabul ettiği ödeme yöntemleri |
+| --- | --- |
+| [Mullvad](https://mullvad.net/en) | Monero, Bitcoin, Bitcoin Cash, Lightning ve nakit. Hesaplar, kişisel bilgi içermeyen rastgele bir numaradan oluşur. |
+| [NordVPN](https://nordvpn.com/) | CoinGate üzerinden kripto para: Bitcoin, Ethereum, Litecoin, sabit coin'ler ve Dogecoin. |
+| [ExpressVPN](https://www.expressvpn.com/) | BitPay üzerinden Bitcoin. |
 
-# VPN hizmetleri ve Zcash ödemeleri
-
-Zcash ödeme desteği her sağlayıcı için ayrı ayrı kontrol edilmelidir. Kripto para kabul edilmesi, ZEC'ün de kabul edildiği anlamına gelmez; üçüncü taraf bir borsaya veya satıcıya ödeme yapmak, doğrudan VPN sağlayıcısına ödeme yapmaktan farklıdır. Aşağıdaki hizmetlerin ödeme politikaları farklıdır; para göndermeden önce güncel olarak kabul edilen para birimlerini doğrulayın.
-
-1. [__Mullvad VPN__](https://mullvad.net/en)
-   
-   Mullvad VPN, gizlilik odaklı bir VPN hizmetidir. [güncel ödeme SSS sayfasında](https://mullvad.net/en/pricing) kabul edilen ödeme yöntemleri listelenir.
-   Kripto para desteği, her coin'in doğrudan kabul edildiği anlamına gelmez. Mullvad'ın temel özellikleri şunlardır:
-
-   __Kayıt Tutmama Politikası__: Mullvad katı bir kayıt tutmama politikası uygular; yani çevrimiçi etkinliklerinizle ilgili hiçbir veriyi saklamaz.
-
-   __Güçlü Şifreleme__: Hizmet, verilerinizi korumak için WireGuard dahil güçlü şifreleme protokolleri kullanır.
-
-   __Çoklu Atlama VPN'i__: Mullvad, gizliliği ve güvenliği artırmak için trafiğinizi birden fazla sunucu üzerinden yönlendiren çoklu atlama bağlantıları seçeneği sunar.
-
-   __Köprü Modu__: Belirli sansür önlemlerini aşmaya yardımcı olabilecek bir köprü modu vardır.
-
-   __Anonim Hesap Oluşturma__: Kullanıcılara rastgele oluşturulmuş bir hesap numarası atanır; böylece kayıt sırasında kişisel bilgi verme gereği ortadan kalkar.
-
-   __Kripto para ödemeleri__: Yayımlanan listede Bitcoin, Bitcoin Cash ve Monero yer alır; Zcash yer almaz. Üçüncü taraf bir borsa veya satıcı ayrı bir hizmettir; bunu Mullvad'ın doğrudan ZEC kabulü olarak tanımlamayın.
-
-3. [__Nym VPN (dVPN)__](https://nym.com/)
-   
-   Nym VPN, gizlilik odaklı bir ağ aracılığıyla kullanıcı gizliliğini ve güvenliğini artırmaya odaklanan merkeziyetsiz bir VPN'dir (dVPN). Nym VPN, kullanıcı trafiğinin bir düğüm ağı üzerinden yönlendirildiği bir mixnet kullanarak geleneksel VPN'lerden farklı şekilde çalışır. Nym VPN'in temel özellikleri şunlardır:
-
-   __Merkeziyetsizlik__: Nym VPN merkeziyetsiz ve açık kaynaklıdır; böylece merkezi kontrol ve sansür riski azalır.
-
-   __Gizlilik Mixnet'i__: Hizmet, kullanıcı trafiğini bir mixnet üzerinden yönlendirerek herhangi bir kuruluşun ağ trafiğini izlemesini veya analiz etmesini zorlaştırır.
-
-   __Düğüm İşletimi__: Kullanıcılar ağa katkıda bulunmak ve ödül kazanmak için düğüm işletebilir; bu da altyapıyı daha da merkeziyetsizleştirir.
-
-   __Güçlü Gizlilik__: Nym VPN gizlilik gözetilerek tasarlanmıştır ve kullanıcıların hesap oluştururken kişisel bilgi vermesini gerektirmez.
-
-   Zcash cüzdanına özel yönlendirme için [Zcash Cüzdan Trafiğini Nym Mixnet'i Üzerinden Yönlendirme](../guides/Nym_Mixnet_Wallet_Setup.md) sayfasına bakın.
-
-## Kontrol edilebilecek diğer VPN sağlayıcıları
-
- 3. [__ExpressVPN__](https://www.expressvpn.com/)
- 4. [__NordVPN__](https://nordvpn.com/)
- 5. [__CyberGhost__](https://www.cyberghostvpn.com/)
- 6. [__Private Internet Access (PIA)__](https://www.privateinternetaccess.com/)
-
-Kripto para ile ödeme seçeneklerinin kullanılabilirliği değişebileceğinden, kabul edilen ödeme yöntemleri ve Zcash dahil en güncel bilgiler için VPN sağlayıcısının web sitesini kontrol etmeniz veya müşteri desteğiyle iletişime geçmeniz önerilir.
+Bu hizmetlerden birini kullanıyorsanız, önce bir takas hizmeti aracılığıyla kabul ettikleri kripto parayı ZEC ile satın alabilirsiniz. [Merkezi Takaslar](/using-zcash/centralized-swaps) sayfasına bakın ve bunun ödemeyi sizinle ilişkilendirebileceğini unutmayın.

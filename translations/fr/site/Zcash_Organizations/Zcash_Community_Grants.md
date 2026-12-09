@@ -1,45 +1,38 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Zcash_Community_Grants.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Zcash Community Grants
 
-# <img src="/content-images/ZCG-Circle-Logo-10-f41b8229ca.webp" alt="Alt Text" width="50"/>  Zcash Community Grants
+**Zcash Community Grants (ZCG)** finance des équipes indépendantes qui réalisent des travaux de développement continus et d’autres activités d’intérêt général pour l’écosystème Zcash. Un comité de cinq personnes examine les candidatures et décide lesquelles financer. ZCG est indépendant de Electric Coin Company, désormais [ZODL](/zcash-organizations/zodl), ainsi que de [Zcash Foundation](/zcash-organizations/zcash-foundation).
 
-## Déclaration de mission
+<OrgLinks items='[{"label": "Website", "href": "https://zcashcommunitygrants.org/"}, {"label": "Committee", "href": "https://zcashcommunitygrants.org/committee/"}, {"label": "Funded projects", "href": "https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745"}]' />
 
-Le programme Zcash Community Grants finance des équipes indépendantes qui rejoignent l'écosystème Zcash afin de mener d'importants travaux de développement continus (ou d'autres travaux) au service du bien commun de l'écosystème Zcash. 
+## En bref
 
-## Personnes et équipes
+| | |
+|---|---|
+| **Décision** | Un comité de cinq membres |
+| **Choix des membres** | Un sondage ZCAP organisé par Zcash Foundation |
+| **Financement** | 8 % de la subvention de bloc en vertu de [ZIP 1016](https://zips.z.cash/zip-1016), jusqu’au troisième halving de Zcash |
+| **Détention des fonds** | La [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation), qui verse les subventions et les paiements liés aux jalons |
+| **Candidatures** | Une issue GitHub, ainsi qu’un fil de discussion sur le forum communautaire Zcash |
 
-Le Zcash Community Grants est géré par un comité, actuellement composé de cinq personnes. Cette communauté examine et approuve les demandes de subvention d'équipes tierces qui souhaitent développer sur le protocole Zcash. Plus d'informations sur [l'équipe](https://zcashcommunitygrants.org/committee/)
+## Fonctionnement
 
-Parmi les projets récemment approuvés par le ZCG figurent les actifs protégés Zcash (ZSA), menés par l'équipe QEDIT. Ils apportent la DeFi à ZEC avec Zcash, grâce à un nouveau protocole de paiement qui ajoute des fonctionnalités supplémentaires au réseau principal Zcash. 
+- **Financement.** Le flux de 8 % a commencé avec le modèle de financement de NU6.1 (ZIP 1016), à l’expiration de l’ancien flux [ZIP 1015](https://zips.z.cash/zip-1015). Il se poursuivra jusqu’au troisième halving, au bloc 4 406 400 selon l’intervalle actuel entre les blocs, vers novembre 2028. Après cette date, l’allocation prendra fin, sauf si une nouvelle ZIP la remplace.
+- **Garde des fonds.** FPF reçoit et administre les fonds en tant que fonds affectés. Les décisions de financement du comité n’ont pas besoin de l’approbation du conseil d’administration de FPF, mais FPF peut opposer son veto à une décision qui enfreindrait le droit des îles Caïmans ou ses obligations de déclaration.
+- **Comité.** Les membres sont choisis par ZCAP, le mécanisme de sondage de Zcash Foundation. Des propositions visant à élire certains sièges par un vote des détenteurs de ZEC ont été débattues sur le forum, mais n’ont pas été adoptées.
+- **Transparence.** ZCG et FPF publient un tableau de bord, les comptes rendus des réunions et des rapports. Consultez la [liste des projets financés](https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745) pour découvrir les projets approuvés.
 
-Le court documentaire de Zcash Media, avec des Zcashers notables tels qu'Edward Snowden, Zooko et Deirdre Connolly, vise à créer des vidéos pertinentes, divertissantes et pédagogiques destinées à être largement partagées. 
+## Le débat sur le financement
 
-L'intégration de Ledger aux portefeuilles matériels afin de prendre pleinement en charge les transactions protégées Sapling permet de stocker des Zcash de manière privée et sécurisée. Ce travail a été réalisé par l'équipe Zondax. 
+En octobre 2026, l’avenir du financement automatique de ZCG est devenu un sujet de débat public.
 
-Un SDK de paiement protégé simple en un clic et de système de point de vente pour les commerces physiques est en cours de développement par ZGo. 
+- **26 octobre.** Le cofondateur de Zcash, Sean Bowe, a soumis un projet de proposition visant à mettre fin à la part automatique de 8 % de ZCG et à la transférer au [Network Sustainability Mechanism](https://shieldedlabs.net/nsm/) pour le reste de la période de financement, sans augmenter l’offre de ZEC. ZCG conserverait les actifs qu’il détient déjà, continuerait d’approuver des subventions et honorerait ses engagements en cours. Le fonds de 12 % contrôlé par les détenteurs de ZEC ne changerait pas. Le projet ne fait pas partie de la mise à niveau NU7 et nécessiterait une future mise à niveau du réseau pour entrer en vigueur.
+- **Taille de la trésorerie.** Bowe a déclaré que ZCG disposait de « plus de 125 millions de dollars » de financement. Son projet recense 91 452,98 ZEC et environ 8,8 millions de dollars d’actifs libellés en dollars, contre 2,4 millions de dollars de passifs liés aux subventions en cours. La valeur en dollars de ZEC varie en fonction du cours.
+- **Proposition de ZCG.** Vers le 29 octobre, ZCG a évoqué le transfert d’environ 36 200 de ses quelque 91 500 ZEC au NSM et la réduction de sa part de l’allocation restant à verser avant le halving. Après des critiques, ZCG a déclaré avoir décidé de ne pas donner suite à cette proposition.
+- **Autres idées.** Un compromis proposé par Sean Bowe et Zooko a également été débattu : mettre fin à la part de 8 % de ZCG, la placer dans un fonds bloqué destiné au développement futur et à la défense juridique, et demander à ZCG de verser 50 000 ZEC à la réserve des mineurs.
 
-Le programme Global Ambassador aide Zcash à bénéficier d'une plus large représentation à l'international et lors d'événements communautaires en personne dans le monde entier. 
+Zcash ne dispose d’aucun vote on-chain sur cette question. Les changements apportés au flux de financement passent par le processus ZIP, les sondages auprès des détenteurs de ZEC et les contributions de la communauté servant de signaux consultatifs. Consultez [Aperçu du financement et de la gouvernance](/zcash-community/zcash-governance) et [Vote protégé des détenteurs de ZEC](/zcash-tech/shielded-coinholder-voting). Comme le débat évolue, consultez le forum et le dépôt des ZIP pour suivre la situation.
 
-Plusieurs autres projets ont été examinés par le comité des subventions Zcash ; consultez la [liste complète et à jour](https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745) des projets soumis.
-
-## Structure organisationnelle
-
-Le Zcash Community Grants est une organisation indépendante de la Electric Coin Company et de la Zcash Foundation. 
-
-## Financement
-
-Zcash Community Grants reçoit 8 % de la subvention de bloc, selon le modèle de financement établi lors de NU6.1 par [ZIP 1016](https://zips.z.cash/zip-1016). Ce flux a débuté à l'expiration du flux précédent [ZIP 1015](https://zips.z.cash/zip-1015) et se poursuit jusqu'au troisième halving de Zcash, au bloc 4 406 400 selon l'espacement actuel des blocs. ZCG utilise ces fonds pour soutenir des équipes indépendantes dans l'ensemble de l'écosystème Zcash.
-
-## Ressources
-
-[Développement et gouvernance de Zcash](https://z.cash/zcash-development-and-governance/)
-
-
-
-
-## Comment soumettre une demande de subvention via ZCG (GitHub + forum communautaire)
+## Comment présenter une demande
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -52,45 +45,24 @@ Zcash Community Grants reçoit 8 % de la subvention de bloc, selon le modèle de
   />
 </div>
 
+1. **Préparez une proposition.** Indiquez le titre et les coordonnées du demandeur, le problème et votre solution, les livrables avec un calendrier et des jalons, le budget et le montant demandé, ainsi que votre expérience pertinente et les risques.
+2. **Soumettez-la sur GitHub.** Ouvrez une nouvelle issue dans le dépôt Zcash Community Grants et utilisez le modèle de demande de subvention. L’issue GitHub constitue le dossier officiel de la candidature.
+3. **Publiez un message sur le forum.** Créez un fil de discussion dans la catégorie Zcash Community Grants, avec le même titre que l’issue, un bref résumé et un lien vers celle-ci.
+4. **Participez à l’examen.** Suivez l’issue et le fil de discussion, et répondez aux questions du comité et de la communauté.
+5. **Résultat.** Les propositions approuvées passent à l’étape du financement et des rapports. Une proposition qui n’est pas approuvée peut être révisée et soumise à nouveau.
 
-### Étape 1 : préparez votre proposition
-Rédigez une proposition claire comprenant :
-- Le titre du projet et les informations sur le demandeur
-- L'énoncé du problème et la solution proposée
-- Les livrables, le calendrier et les jalons
-- Le budget et le montant demandé
-- L'expérience pertinente et les risques
+## Pages connexes
 
----
+- [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation) : détient et verse les fonds de ZCG
+- [Subventions rétroactives décidées par les détenteurs de ZEC](/zcash-organizations/coinholder-directed-retroactive-grants) : le fonds distinct de 12 %, dont l’affectation est décidée par les détenteurs de ZEC
+- [Aperçu du financement et de la gouvernance](/zcash-community/zcash-governance) : qui finance et gouverne Zcash
+- [Fonds de développement](/start-here/development-fund) : comment les récompenses de bloc ont financé le développement
+- [Shielded Labs](/zcash-organizations/shielded-labs) : travaille sur le Network Sustainability Mechanism
 
-### Étape 2 : soumettez-la sur GitHub
-1. Rendez-vous sur le **dépôt GitHub de Zcash Community Grants**
-2. Ouvrez l'onglet **Issues** et cliquez sur **New Issue**
-3. Sélectionnez le **modèle de demande de subvention** approprié
-4. Remplissez tous les champs obligatoires et soumettez
+## Sources
 
-L'issue GitHub constitue le **dossier officiel de la demande**.
-
----
-
-### Étape 3 : créez une publication sur le forum communautaire
-1. Rendez-vous sur le **forum communautaire Zcash**
-2. Créez un nouveau fil dans la catégorie **Zcash Community Grants**
-3. Utilisez le même titre que l'issue GitHub
-4. Ajoutez un bref résumé et incluez un **lien vers l'issue GitHub**
-
----
-
-### Étape 4 : participez à l'examen
-- Suivez l'issue GitHub et le fil du forum
-- Répondez aux questions et aux commentaires du comité ZCG et de la communauté
-
----
-
-### Étape 5 : résultat
-- Les propositions approuvées passent au financement et au suivi des rapports
-- Les propositions non approuvées **PEUVENT** être révisées et soumises à nouveau
-
----
-
-**Remarque :** GitHub fait foi ; le forum sert à la discussion publique.
+- [ZIP 1016](https://zips.z.cash/zip-1016) et [ZIP 1015](https://zips.z.cash/zip-1015)
+- [ZCG et Gouvernance](https://forum.zcashcommunity.com/t/zcg-and-governance/53562), forum communautaire Zcash
+- [Zcash Le cofondateur propose de mettre fin aux subventions](https://theblock.co/news/ecosystems/2026-10-27-zcash-co-founder-proposes-ending-grants-subsidy-citing-125-million-treasury-431847), The Block, 27 octobre 2026
+- [Zcash Le comité des subventions envisage une proposition de 46 millions de dollars](https://cointelegraph.com/news/zcash-grants-46m-proposal-governance-backlash), Cointelegraph, 30 octobre 2026
+- [Zcash Le comité des subventions renonce à son projet de céder 98 000 ZEC](https://www.bankless.com/read/news/zcash-grants-committee-backs-down-on-plan-to-give-up-98-000-zec.md), Bankless, 4 novembre 2026

@@ -1,155 +1,107 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
 </a>
+
 # FROST
 
+FROST huruhusu kundi la watu kushiriki udhibiti wa ufunguo mmoja. Kila mtu hushikilia sehemu yake, na idadi maalum ya watu hao (kwa mfano, wowote 3 kati ya 5) lazima washirikiane ili kutia sahihi. Matokeo yake ni sahihi moja ya kawaida, kwa hiyo hakuna mtu anayefuatilia mtandao anayeweza kutambua kuwa zaidi ya mtu mmoja alihusika.
 
-## Kwa ufupi
+## Kwa muhtasari
 
-* FROST (Flexible Round-Optimised Schnorr Threshold Signatures) ni sahihi ya kizingiti na itifaki ya utengenezaji wa funguo uliosambazwa: watia sahihi kadhaa kila mmoja hushikilia sehemu ya ufunguo binafsi wa pamoja, na idadi ya kizingiti kati yao lazima ishirikiane ili kutengeneza sahihi moja.
-* Kwa kuwa matokeo ni sahihi moja ya Schnorr, muamala [transaction] unaofanywa kwa njia hii huonekana kama muamala wa kawaida kwenye mtandao.
-* Inahitaji duru chache za mawasiliano, inaweza kutekelezwa kwa sambamba, na inaweza kutambua na kumwondoa mshiriki mwenye tabia isiyofaa.
-* Kwa Zcash, hii inamaanisha kuwa FROST huwezesha wahusika wengi waliotawanyika kijiografia kudhibiti mamlaka ya kutumia ya ZEC za faragha [shielded] — muhimu kwa uhifadhi, escrow, huduma zisizohifadhiwa na mtu mwingine, na Zcash Shielded Assets (ZSA).
-* Iliundwa na Chelsea Komlo (Chuo Kikuu cha Waterloo, Zcash Foundation) na Ian Goldberg (Chuo Kikuu cha Waterloo).
+| | |
+|---|---|
+| **Jina kamili** | Saini za Kizingiti za Schnorr Zilizoboreshwa kwa Raundi Zinazonyumbulika |
+| **Iliundwa na** | Chelsea Komlo (Chuo Kikuu cha Waterloo, Zcash Foundation) na Ian Goldberg (Chuo Kikuu cha Waterloo) |
+| **Ni nini** | Itifaki ya saini za kizingiti na uzalishaji wa funguo uliosambazwa (distributed key generation, DKG) |
+| **Raundi** | Kutia sahihi kwa raundi mbili, au raundi moja yenye hatua ya maandalizi |
+| **Matokeo** | Sahihi moja ya Schnorr, kwa hiyo muamala huonekana kama muamala wa kawaida |
+| **Kiwango** | [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), Juni 2024 |
+| **Katika Zcash** | Udhibiti wa pamoja wa mamlaka ya kutumia ZEC za faragha, kwa ajili ya uhifadhi, akaunti ya escrow, huduma zisizohifadhi mali za watumiaji na Zcash Mali za Faragha (ZSA) |
 
-## Maelezo ya Msingi
+## Usuli: saini za Schnorr
 
-### Sahihi ya Schnorr ni nini?
+Sahihi ya kidijitali ya Schnorr ni seti ya algoriti tatu: `KeyGen`, `Sign` na `Verify`. Faida yake kuu hapa ni kwamba funguo kadhaa zinapotia sahihi ujumbe uleule, sahihi hizo zinaweza kuunganishwa na kuwa sahihi moja. Hilo linaweza kupunguza sana ukubwa wa malipo ya multisig na miamala mingine ya wahusika wengi.
 
-Sahihi ya kidijitali ya Schnorr ni mkusanyiko wa algoriti: (KeyGen, Sign, Verify).
+## FROST huongeza nini
 
-Sahihi za Schnorr zina faida kadhaa. Faida moja muhimu ni kwamba funguo nyingi zinapotumiwa kutia sahihi ujumbe uleule, sahihi zinazotokana zinaweza kuunganishwa kuwa sahihi moja. Hii inaweza kupunguza kwa kiasi kikubwa ukubwa wa malipo [payments] ya multisig na miamala mingine inayohusiana na multisig.
+FROST ni toleo la kizingiti la mpango wa Schnorr. Katika hali ya kizingiti, idadi maalum ya watia sahihi, kila mmoja akiwa na sehemu ya ufunguo binafsi wa pamoja, lazima washirikiane ili kutia sahihi. Ushirikiano huo huhitaji raundi za mawasiliano ya mtandao, jambo linalosababisha changamoto wakati sehemu za funguo ziko kwenye vifaa vyenye uwezo mdogo au mitandao si ya kutegemewa. FROST hupunguza gharama hiyo:
 
-### FROST ni nini?
+- **Raundi chache.** Huendeshwa kama itifaki ya raundi 2, au kama raundi moja ya kutia sahihi baada ya hatua ya maandalizi.
+- **Kutia sahihi kwa wakati mmoja.** Idadi isiyo na kikomo ya shughuli za kutia sahihi inaweza kufanyika kwa wakati mmoja kwa usalama, kutokana na mbinu inayolinda pia dhidi ya mashambulizi ya kughushi.
+- **Kushughulikia tabia mbaya.** Itifaki inaweza kusitishwa mshiriki anapofanya kosa, na mshiriki huyo hutambuliwa na kutengwa katika shughuli zijazo.
+- **Usalama uliothibitishwa.** [Makala](https://eprint.iacr.org/2020/852.pdf#page=16) inathibitisha usalama dhidi ya mashambulizi ya kuchagua ujumbe, kwa kudhani kuwa tatizo la logariti bainifu ni gumu na mshambuliaji anadhibiti washiriki wachache kuliko idadi ya kizingiti.
 
-**Flexible Round-Optimised Schnorr Threshold Signatures** -
-*Iliundwa na Chelsea Komlo (Chuo Kikuu cha Waterloo, Zcash Foundation) na Ian Goldberg (Chuo Kikuu cha Waterloo).*
+Video: [Saini za Kizingiti ni Nini? Chelsea Komlo katika Zcon3](https://youtu.be/cAfTTfblzoU?t=110).
 
-FROST ni sahihi ya kizingiti na itifaki ya utengenezaji wa funguo uliosambazwa inayohitaji duru chache za mawasiliano na inaweza kutekelezwa kwa sambamba. Itifaki ya FROST ni toleo la kizingiti la mpango wa sahihi wa Schnorr.
+## Jinsi inavyofanya kazi
 
-Tofauti na sahihi katika mazingira ya mhusika mmoja, sahihi za kizingiti zinahitaji ushirikiano kati ya idadi ya kizingiti ya watia sahihi, ambao kila mmoja hushikilia sehemu ya ufunguo binafsi wa pamoja.
+1. **Uzalishaji wa funguo.** Washiriki *n* huendesha itifaki ya uzalishaji wa funguo uliosambazwa (DKG) ili kuunda ufunguo wa pamoja wa uthibitishaji. Kila mmoja hupata sehemu ya siri ya ufunguo binafsi na sehemu ya ufunguo wa umma wa uthibitishaji.
+2. **Kutia sahihi.** Washiriki wowote *t* kati ya *n* kisha huendesha itifaki ya kutia sahihi kwa kizingiti na kwa pamoja kutoa sahihi halali ya Schnorr.
 
-[Sahihi za Kizingiti ni Nini? Chelsea Komlo - Zcon3](https://youtu.be/cAfTTfblzoU?t=110)
+![FROST overview: key generation followed by threshold signing](/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp)
 
-Kwa hiyo, kutengeneza sahihi katika mazingira ya kizingiti huleta mzigo wa ziada kutokana na duru za mtandao kati ya watia sahihi, na hivyo kuwa gharama kubwa wakati sehemu za siri zinahifadhiwa kwenye vifaa vyenye uwezo mdogo wa mtandao au uratibu unapofanyika kupitia mitandao isiyotegemewa.
+## Mfano wa kuelewesha
 
-Mzigo wa ziada wa mtandao wakati wa shughuli za kutia sahihi hupunguzwa kwa kutumia mbinu mpya inayolinda dhidi ya mashambulizi ya kughushi na inayoweza kutumika pia kwa mipango mingine.
+FROST ni kama sanduku la amana linalofunguka tu wakati idadi ya kutosha ya wenye funguo walioidhinishwa wanapogeuza funguo zao kwa pamoja. Si lazima kila mwenye ufunguo ahitajike; kinachohitajika ni idadi maalum, kama vile wowote 3 kati ya 5. Linapofunguliwa, mtazamaji wa nje hawezi kujua ni wenye funguo gani waliofika, wala kwamba zaidi ya mtu mmoja alihusika. Vivyo hivyo, kundi linaweza kuidhinisha kwa pamoja muamala wa Zcash huku mtandao ukiona sahihi moja inayoonekana kuwa ya kawaida.
 
-FROST huboresha itifaki za sahihi za kizingiti kwa kuruhusu idadi isiyo na kikomo ya shughuli za kutia sahihi kutekelezwa kwa usalama kwa sambamba (concurrency).
+## Uchambuzi wa kina
 
-Inaweza kutumika kama itifaki ya duru 2, ambapo watia sahihi hutuma na kupokea jumla ya ujumbe 2, au kama itifaki iliyoboreshwa ya kutia sahihi ya duru moja yenye hatua ya uchakataji wa awali.
+### Uzalishaji wa funguo (DKG)
 
-FROST hupata maboresho yake ya ufanisi kwa sehemu kwa kuruhusu itifaki kusitishwa kunapokuwa na mshiriki mwenye tabia isiyofaa, ambaye hutambuliwa na kutengwa na shughuli za baadaye.
+Hatua hii huunda sehemu za funguo za siri za muda mrefu na ufunguo wa pamoja wa uthibitishaji, na huendeshwa na washiriki *n*.
 
-Mathibitisho ya usalama yanayoonyesha kwamba FROST ni salama dhidi ya mashambulizi ya ujumbe uliochaguliwa, kwa kudhani kwamba tatizo la logariti tofauti ni gumu, na kwamba mshambulizi anadhibiti washiriki wachache kuliko kizingiti, yametolewa [hapa](https://eprint.iacr.org/2020/852.pdf#page=16).
+- FROST hujengwa juu ya DKG ya Pedersen (GJKR03), inayotumia ugawaji wa siri wa Shamir na ugawaji wa siri unaoweza kuthibitishwa wa Feldman kama taratibu ndogo.
+- Kila mshiriki pia hutuma thibitisho la maarifa sifuri kuhusu siri yake mwenyewe, ambalo lenyewe ni sahihi ya Schnorr. Hili hulinda dhidi ya mashambulizi ya funguo danganyifu wakati *t* ≥ *n*/2.
+- Mwishoni, ufunguo wa pamoja wa uthibitishaji `vk` huwa tayari. Kila mshiriki Pᵢ huwa na sehemu ya siri ya muda mrefu `(i, skᵢ)` na sehemu ya ufunguo wa uthibitishaji `vkᵢ = skᵢ·G`. Wengine hutumia `vkᵢ` kukagua sehemu za sahihi za Pᵢ, na wahusika wa nje hutumia `vk` kuthibitisha sahihi kutoka kwa kundi.
 
-### FROST hufanyaje kazi?
+### Kutia sahihi kwa kizingiti
 
-Itifaki ya FROST ina vipengele 2 muhimu:
+Hatua hii hutumia ugawaji wa siri wa jumlishi na ubadilishaji wa sehemu ili kutoa namba nasibu ya kila sahihi bila mwingiliano wa ziada. Pia hutumia mbinu za kufunga ili kuzuia mashambulizi ya kughushi yanayojulikana bila kuwekea kikomo shughuli zinazofanyika kwa wakati mmoja.
 
-Kwanza, washiriki n hutekeleza itifaki ya utengenezaji wa funguo uliosambazwa (DKG) ili kutengeneza ufunguo wa pamoja wa uthibitishaji. Mwishoni, kila mshiriki hupata sehemu ya ufunguo binafsi wa siri na sehemu ya ufunguo wa umma wa uthibitishaji.
+**Maandalizi (hufanywa mara moja na kutumiwa tena kwa sahihi nyingi).** Kila mshiriki huandaa idadi maalum ya jozi za nukta za mkunjo wa duaradufu (EC) kwa matumizi ya baadaye.
 
-Baadaye, washiriki wowote t kati ya n wanaweza kutekeleza itifaki ya kutia sahihi ya kizingiti ili kwa pamoja kutengeneza sahihi halali ya Schnorr.
+![FROST preprocessing stage: each participant prepares pairs of elliptic curve points](/content-images/preprocess-5cbb14f892.webp)
 
-<a href="">
-    <img src="/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp" alt="" width="400" height="300"/>
-</a>
+**Raundi ya kwanza ya kutia sahihi.** Kila mshiriki Pᵢ hutengeneza jozi ya namba nasibu za siri `(dᵢ, eᵢ)` na nukta za EC zinazolingana nazo `(Dᵢ, Eᵢ)`, kisha hutangaza nukta hizo kwa kila mtu na kuhifadhi jozi anazopokea.
 
-## Taswira / Mfano
+**Raundi ya pili ya kutia sahihi.** Hii ndiyo shughuli ambayo washiriki *t* kati ya *n* hushirikiana ili kuunda sahihi. Mbinu yake kuu ni ugawaji wa siri wa jumlishi wa *t*-kati-ya-*t*, unaozuia kughushi kwa sababu washambuliaji hawawezi kuunganisha sehemu za sahihi kutoka kwenye shughuli tofauti za kutia sahihi, wala kupanga upya watia sahihi au nukta zilizochapishwa.
 
-Fikiria FROST kama sanduku la amana salama linalofunguka tu wakati washikaji kadhaa wa funguo walioidhinishwa wanageuza funguo zao pamoja — lakini si kila mshikaji wa ufunguo anahitajika; idadi maalumu tu inatosha (kwa mfano, washikaji wowote 3 kati ya 5). Sanduku linapofunguliwa, mtazamaji wa nje hawezi kujua ni washikaji gani wa funguo waliokuja, au hata kwamba zaidi ya mmoja alihusika. Kwa namna hiyo hiyo, kikundi kinaweza kuidhinisha kwa pamoja muamala wa Zcash huku mtandao ukiona sahihi moja tu yenye mwonekano wa kawaida.
+![FROST signing: participants combine signature shares into one Schnorr signature](/content-images/sign-402794d36a.webp)
 
-## Uchambuzi wa Kina
+Baada ya changamoto `c` kukokotolewa, kila mshiriki hukokotoa jibu `zᵢ` kutokana na namba zake nasibu za matumizi moja na sehemu yake ya muda mrefu (sehemu ya Shamir ya daraja *t*−1 ya ufunguo wa kundi), kisha hutangaza `zᵢ`.
 
-**Utengenezaji wa funguo uliosambazwa (DKG)**
+Soma [makala kamili](https://eprint.iacr.org/2020/852.pdf).
 
-Lengo la awamu hii ni kutengeneza sehemu za ufunguo siri za muda mrefu na ufunguo wa pamoja wa uthibitishaji. Awamu hii hutekelezwa na washiriki n.
+## FROST katika mfumo mpana wa ikolojia
 
-FROST hujenga awamu yake ya utengenezaji wa funguo juu ya DKG ya Pedersen (GJKR03), ambayo hutumia ugawaji wa siri wa Shamir na mipango ya ugawaji wa siri unaoweza kuthibitishwa ya Feldman kama taratibu za ziada. Aidha, kila mshiriki lazima athibitishe ujuzi wa siri yake mwenyewe kwa kutuma thibitisho la maarifa sifuri [zero-knowledge proof] kwa washiriki wengine, ambalo lenyewe ni sahihi ya Schnorr. Hatua hii ya ziada hulinda dhidi ya mashambulizi ya rogue-key wakati t ≥ n/2.
+- **[Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)** iliunda toleo lake kwa ajili ya mifumo yake ya kutia sahihi kwa kizingiti. Huondoa jukumu la kiunganishi cha sahihi, kwa hiyo kila mshiriki hukagua kazi ya wengine, na hubadilisha hatua ya maandalizi ya mara moja kwa raundi ya tatu ya kutia sahihi.
+- **[ROAST](https://eprint.iacr.org/2022/550.pdf) (Blockstream)** ni kifungashio cha mipango ya kizingiti kama vile FROST, kilichopendekezwa kwa ajili ya [Liquid sidechain](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/). Huhakikisha kuwa idadi ya kutosha ya watia sahihi waaminifu wanaweza kupata sahihi halali kila wakati, hata kukiwa na watia sahihi wanaovuruga shughuli na ucheleweshaji mkubwa sana wa mtandao.
+- **IETF.** Toleo la raundi mbili lilichapishwa kama [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) mnamo Juni 2024, baada ya kukaguliwa na Kundi la Utafiti la Jukwaa la IRTF Crypto. Hilo linaifanya kuwa mpango sanifu ambao programu, vifaa na huduma zinaweza kutekeleza.
 
-Mwishoni mwa itifaki ya DKG, ufunguo wa pamoja wa uthibitishaji vk hutengenezwa. Kila mshiriki Pᵢ hushikilia thamani (i, skᵢ ) ambayo ni sehemu yake ya siri ya muda mrefu na sehemu ya ufunguo wa uthibitishaji vkᵢ = skᵢ *G. Sehemu ya ufunguo wa uthibitishaji vkᵢ ya mshiriki Pᵢ hutumiwa na washiriki wengine kuthibitisha usahihi wa sehemu za sahihi za Pᵢ wakati wa awamu ya kutia sahihi, huku ufunguo wa uthibitishaji vk ukiutumiwa na wahusika wa nje kuthibitisha sahihi zinazotolewa na kikundi.
+## Inamaanisha nini kwa Zcash
 
-**Kutia Sahihi kwa Kizingiti**
+FROST huruhusu wahusika kadhaa walio maeneo tofauti kudhibiti kwa pamoja mamlaka ya kutumia ZEC za faragha. Hakuna mtu mmoja anayeshikilia ufunguo wote, na muamala huonekana kama muamala mwingine wowote wa faragha. Hilo hudumisha upinzani mkubwa dhidi ya ufuatiliaji wa malipo na hupunguza data ya blockchain inayopatikana kwa uchanganuzi.
 
-Awamu hii hujenga juu ya mbinu zinazojulikana zinazotumia ugawaji wa siri wa kujumlisha na ubadilishaji wa sehemu ili kutengeneza nonce kwa kila sahihi bila mwingiliano. Pia hutumia mbinu za kufunga ili kuepuka mashambulizi ya kughushi yanayojulikana bila kupunguza utekelezaji wa sambamba.
+Husaidia watoa huduma za escrow, hazina za DAO na timu, wahifadhi na huduma nyingine zisizohifadhi mali za watumiaji. Pia inafaa kwa kawaida kwa usimamizi wa mamlaka ya kutumia na kutoa Zcash Mali za Faragha (ZSA).
 
-Katika hatua ya uchakataji wa awali, kila mshiriki huandaa idadi maalumu ya jozi za nukta za Elliptic Curve (EC) kwa matumizi ya baadaye. Hatua hii hutekelezwa mara moja katika awamu nyingi za kutia sahihi kwa kizingiti.
+Kwa maelezo kuhusu wakati wa kuitumia, mambo ya kuzingatia na vifaa vinavyoiunga mkono, soma [FROST na Uhifadhi kwa Kizingiti](/zcash-tech/frost-threshold-custody). Kwa maelekezo ya vitendo, tazama miongozo ya [Zkool ya multisig](/guides/zkool-multisig) na [YWallet ya FROST majaribio](/guides/ywallet-frost-demo).
 
-<a href="">
-    <img src="/content-images/preprocess-5cbb14f892.webp" alt="" width="400" height="300"/>
-</a>
+## Makosa ya kawaida
 
-Duru ya 1 ya Kutia Sahihi: Kila mshiriki Pᵢ huanza kwa kutengeneza jozi moja binafsi ya nonce (dᵢ, eᵢ) na jozi inayolingana ya nukta za EC (Dᵢ, Eᵢ), kisha hutangaza jozi hii ya nukta kwa washiriki wengine wote. Kila mshiriki huhifadhi jozi hizi za nukta za EC kwa matumizi ya baadaye. Duru za 2 na 3 za kutia sahihi ndizo shughuli halisi ambazo washiriki t kati ya n hushirikiana kutengeneza sahihi halali ya Schnorr.
+- **Kuchanganya FROST na multisig ya kawaida ya on-chain**. Multisig ya kawaida inaweza kufichua watia sahihi kadhaa au sahihi kadhaa on-chain. FROST hutoa sahihi moja iliyounganishwa ya Schnorr, kwa hiyo muamala hauwezi kutofautishwa na muamala unaotumia sahihi moja.
+- **Kudhani kuwa watu wachache kuliko idadi ya kizingiti wanaweza kutia sahihi**. Ni idadi ya kizingiti tu ya washiriki (t-kati-ya-n) wanaotenda kwa pamoja inayoweza kutoa sahihi halali; kundi lolote dogo zaidi haliwezi kufanya hivyo.
+- **Kudhani kuwa FROST huficha kila kitu nje ya mnyororo**. FROST hulinda sahihi ya on-chain, lakini uratibu kati ya watia sahihi bado hufanyika nje ya mnyororo (off-chain) na huhitaji vidhibiti vyake vya faragha na usalama.
 
-Duru ya 2 ya Kutia Sahihi: Washiriki hufanya kazi pamoja kutengeneza sahihi halali ya Schnorr. Mbinu kuu ya duru hii ni ugawaji wa siri wa kujumlisha wa t kati ya t.
+## Kurasa zinazohusiana
 
-Hatua hii huzuia mashambulizi ya kughushi kwa sababu washambulizi hawawezi kuunganisha sehemu za sahihi katika shughuli tofauti za kutia sahihi au kubadilisha mpangilio wa watia sahihi au nukta zilizochapishwa kwa kila mtia sahihi.
+- [FROST na Uhifadhi kwa Kizingiti](/zcash-tech/frost-threshold-custody): wakati wa kuitumia na vifaa vinavyoiunga mkono.
+- [Halo](/zcash-tech/halo): mfumo wa mathibitisho wa kujirudia unaotumika bila kuhitaji kuaminiana katika bwawa la Zcash la Orchard.
+- [Funguo za kutazama](/zcash-tech/viewing-keys): ufichuaji teule wa miamala ya faragha.
+- [Zcash Mali za Faragha](/zcash-tech/zcash-shielded-assets): mahali ambapo FROST husaidia kusimamia mamlaka ya kutumia na kutoa.
+- [Zcash Usawazishaji wa Pochi](/zcash-tech/zcash-wallet-syncing): sehemu nyingine muhimu ya miundombinu ya faragha ya Zcash.
 
-<a href="">
-    <img src="/content-images/sign-402794d36a.webp" alt="" width="400" height="300"/>
-</a>
+## Kujifunza zaidi
 
-Baada ya kukokotoa changamoto c, kila mshiriki anaweza kukokotoa jibu zᵢ kwa kutumia nonce za matumizi ya mara moja na sehemu za siri za muda mrefu, ambazo ni sehemu za siri za Shamir za t kati ya n (digrii t-1) za ufunguo wa muda mrefu wa kikundi. Mwishoni mwa duru ya 2 ya kutia sahihi, kila mshiriki hutangaza zᵢ kwa washiriki wengine.
-
-[Soma waraka kamili](https://eprint.iacr.org/2020/852.pdf)
-
-### Matumizi ya FROST katika mfumo mpana wa ikolojia
-
-**FROST katika [Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)**
-
-Ili kuboresha ufanisi wa mifumo ya kutia sahihi kwa kizingiti ya Coinbase, walitengeneza toleo la FROST. Utekelezaji huu wa Coinbase hufanya mabadiliko madogo kutoka rasimu asili ya FROST.
-
-Walichagua kutotumia jukumu la mkusanyaji wa sahihi. Badala yake, kila mshiriki ni mkusanyaji wa sahihi. Muundo huu ni salama zaidi: washiriki wote katika itifaki huthibitisha ukokotoaji wa wengine, na hivyo kufikia kiwango cha juu zaidi cha usalama na kupunguza hatari. Hatua ya uchakataji wa awali ya mara moja pia iliondolewa ili kuharakisha utekelezaji, huku duru ya tatu ya kutia sahihi ikitumiwa badala yake.
-
----
-
-**[ROAST](https://eprint.iacr.org/2022/550.pdf) na Blockstream**
-
-Uboreshaji mahususi wa matumizi wa FROST unapendekezwa kutumiwa kwenye [Blockstream Liquid Sidechain](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/) kwa Bitcoin.
-
-“ROAST ni kifuniko rahisi kinachozunguka mipango ya sahihi za kizingiti kama FROST. Inahakikisha kwamba akidi ya watia sahihi waaminifu, kwa mfano, watendaji wa Liquid, inaweza daima kupata sahihi halali hata kunapokuwa na watia sahihi wanaovuruga wakati miunganisho ya mtandao ina latency ya juu kwa kiwango chochote.”
-
----
-
-**FROST katika IETF**
-
-Internet Engineering Task Force, iliyoanzishwa mwaka 1986, ni shirika kuu la maendeleo ya viwango kwa ajili ya Intaneti. IETF hutengeneza viwango vya hiari ambavyo mara nyingi hupitishwa na watumiaji wa Intaneti, waendeshaji wa mitandao, na wauzaji wa vifaa, na kusaidia kuunda mwelekeo wa Intaneti.
-
-Toleo la 11 la FROST (lahaja ya duru 2) [limewasilishwa kwa IRTF](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/11/). Hii ni hatua muhimu kuelekea tathmini kamili ya FROST kama kiwango kipya cha mpango wa sahihi za kizingiti kwa matumizi katika Intaneti yote, kwenye vifaa vya hardware, na kwa huduma nyingine katika miaka ijayo.
-
-
-## Athari za Kivitendo
-
-Ndiyo, kabisa. Kuanzishwa kwa FROST katika Zcash kutaruhusu wahusika wengi, waliotawanyika kijiografia, kudhibiti mamlaka ya kutumia ya ZEC za faragha. Miamala inayotangazwa kwa kutumia mpango huu wa sahihi haitatofautishwa na miamala mingine kwenye mtandao, ikidumisha upinzani thabiti dhidi ya ufuatiliaji wa malipo na kupunguza kiasi cha data ya blockchain kinachopatikana kwa uchambuzi.
-
-Kwa vitendo, hii huwezesha programu mbalimbali mpya kujengwa kwenye mtandao, kuanzia watoa huduma wa escrow hadi huduma nyingine zisizohifadhiwa na mtu mwingine.
-
-FROST pia itakuwa sehemu muhimu katika utoaji na usimamizi salama wa Zcash Shielded Assets (ZSA), ikiwezesha usimamizi salama zaidi wa mamlaka ya kutumia ndani ya mashirika ya maendeleo na wahifadhi ZEC kama masoko ya kubadilishana sarafu [exchanges], huku ikitoa uwezo huu pia kwa watumiaji wa Zcash.
-
-## Makosa ya Kawaida
-
-**Kuchanganya FROST na multisig ya jadi ya on-chain**. Multisig ya jadi inaweza kufichua watia sahihi wengi au sahihi nyingi on-chain. FROST hutengeneza sahihi moja ya Schnorr iliyojumlishwa, hivyo muamala hautofautishwi na muamala wenye sahihi moja.
-
-**Kudhani kuwa idadi ndogo kuliko kizingiti inaweza kutia sahihi**. Idadi ya kizingiti pekee (t kati ya n) ya washiriki wanaotenda pamoja inaweza kutengeneza sahihi halali; kikundi chochote kidogo zaidi hakiwezi.
-
-**Kudhani kuwa FROST huficha kila kitu off-chain**. FROST hulinda sahihi ya on-chain, lakini uratibu kati ya watia sahihi bado hufanyika off-chain na huhitaji vidhibiti vyake vya faragha na usalama.
-
-
-## Kurasa Zinazohusiana
-
-- [Halo](/zcash-tech/halo) — mfumo wa thibitisho usiohitaji kuaminiana, unaojirudia, unaotumika katika bwawa la Zcash la faragha la Orchard.
-- [Funguo za Kutazama](/zcash-tech/viewing-keys) — selective disclosure kwa miamala ya faragha.
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — ambapo FROST husaidia kusimamia mamlaka ya kutumia/kutoa.
-- [Usawazishaji wa Pochi wa Zcash](/zcash-tech/zcash-wallet-syncing) — sehemu nyingine kuu ya miundombinu ya faragha ya Zcash.
-
-
-## Kujifunza Zaidi
-
-[Coinbase Makala - Sahihi za Kizingiti](https://www.coinbase.com/blog/threshold-digital-signatures)
-
-[Ugawaji wa Siri wa Shamir - Maelezo na Mfano](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
-
-[Video Fupi kuhusu Sahihi za Kidijitali za Schnorr](https://youtu.be/r9hJiDrtukI?t=19)
-
-___
-___
+- [Coinbase: Saini za Kizingiti](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [Shamir Ugawaji wa Siri: maelezo na mfano](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
+- [Video fupi kuhusu sahihi za kidijitali za Schnorr](https://youtu.be/r9hJiDrtukI?t=19)

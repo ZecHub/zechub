@@ -1,58 +1,68 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Electric_Coin_Company.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
-</a>
+# Electric Coin Company
 
-# <img src="/content-images/image-2024-02-03-164918723-f59419848a.webp" alt="Madadin Rubutu" width="50"/>    Electric Coin Company (Faɗuwar rana)
-[Shafin yanar gizo](https://electriccoin.co) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/ElectricCoinCo)
+**Electric Coin Company (ECC)** ta ƙaddamar da Zcash a 2016, kuma ta jagoranci bunƙasarsa a mafi yawan tarihin network ɗin. Dukan ma’aikatanta sun yi murabus a Janairu 2026, kuma yanzu ana ci gaba da aikin a [ZODL](/zcash-organizations/zodl).
 
-> **Game da wannan mahaɗin GitHub.** Ma’ajiyar ECC tana nan a `zodl-inc`. Ƙungiya ɗaya ce, an sauya mata suna lokacin da tawagar ta koma [ZODL](/zcash-organizations/zodl). Wani ɓangare da ba shi da alaƙa da ECC ko ZODL ya yi rajistar tsohon sunan `github.com/Electric-Coin-Company` a watan Mayu na 2026, don haka kada ku amince da lambar da aka wallafa a wurin.
+> **Matsayi.** ECC ba ta da ƙungiyar bunƙasa manhaja kuma. Ma’aikatanta sun yi murabus a ranar 7 ga Janairu 2026, kuma tsohuwar ƙungiyar ta kafa ZODL. Wannan shafi ya rubuta abubuwan da ECC ta gina da abin da ya biyo baya. Don bayanin wallet da aikin ƙa’idojin da ake yi a yanzu, duba [ZODL](/zcash-organizations/zodl).
 
-## Bayanin Manufa
+<OrgLinks items='[{"label": "Yanar gizo", "href": "https://electriccoin.co"}, {"label": "X/Twitter", "href": "https://x.com/ElectricCoinCo"}, {"label": "GitHub (yanzu ZODL)", "href": "https://github.com/zodl-inc"}]' />
 
-Manufar ECC ita ce ƙarfafa ’yancin tattalin arziki. Sirrin kudi muhimmin ginshiƙi ne na wannan ƙoƙari, kuma yana da muhimmanci wajen kare mutuncin ɗan Adam, tsaro, ikon mallakar kai da kuma amincewa. Samun sirrin kudi ya kamata ya kasance da sauƙi kamar rufe labule a gidanku. Amma da bayyanar Web2, iko ya tattaru sosai a hannun kaɗan, kuma waɗanda ke da iko sun riga sun shiga falon gidanku. Ba za ku iya rufe labule ba. Dole ne mu gina sabon abu.
-Wannan sabon tsarin kayan aikin kuɗi, wanda kowa zai iya amfani da shi, zai kasance mai sauƙin amfani, mai cikakken sirri tare da zaɓin bayyana bayanai, kuma za a rarraba muhimman kayayyakin more rayuwarsa, su kasance masu ɗorewa.
+## Manufa
 
-## Zodl, wanda a dā ake kira Zashi:  [iOS](https://apps.apple.com/us/app/zashi-zcash-wallet/id1672392439) - [Android](https://play.google.com/store/apps/details?id=co.electriccoin.zcash) - [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
+ECC ta bayyana manufarta a matsayin ƙarfafa ’yancin tattalin arziki, tare da sirrin kudi [privacy] a matsayin ginshiƙinsa. Ta yi jayayya cewa ya kamata biyan kuɗi na sirri ya kasance mai sauƙi kamar rufe labule a gida, kuma kayan aikin da ake buƙata su kasance masu sauƙin amfani, su kiyaye sirri ta tsohuwa tare da zaɓuɓɓukan bayyana bayanai, kuma su dogara da ababen more rayuwa da aka rarraba.
 
-An ƙera shi don biyan kuɗi cikin sirri. Zashi wallet ne mai kariya ta sirri na ZEC wanda masu amfani ke riƙe da kulawar kadarorinsu da kansu, don mu'amalar kudi ta dijital mai rufaffen bayanai. ECC ne ya ƙera shi kuma aka fitar da shi a 2024.
+## Jadawalin lokaci
 
-An tsara shi don taimaka wa abokai da iyali su fara amfani da Zcash da biyan kuɗi na dijital cikin sirri, tare da sauƙaƙan mu'amala wanda zai bai wa mutanen da ba su taɓa amfani da kuɗaɗen dijital ba damar kafa wallet, samun ZEC, su fara mu'amala cikin mintuna.
+| Yaushe | Abin da ya faru |
+|---|---|
+| 2016 | An ƙaddamar da Zcash. ECC, wadda a lokacin ake kira Zcash Company, ta jagoranci bunƙasarta. |
+| Oktoba 2018 | An kunna sabunta dokokin Zcash [network upgrade] na Sapling. |
+| Fabrairu 2019 | An sauya sunan Zcash Company zuwa Electric Coin Company. |
+| 2022 | An kunna NU5 tare da tsarin tabbatarwa na Halo 2. |
+| 2024 | ECC ta fitar da wallet na Zashi. |
+| Disamba 2025 | ECC ta sake tsara ƙungiyar injiniyoyinta bisa wallet na Zashi. |
+| 7 ga Janairu 2026 | Dukan ma’aikatan ECC sun yi murabus. |
+| Fabrairu 2026 | An sauya sunan Zashi zuwa Zodl, ƙarƙashin ZODL. |
 
-An sake wa wallet ɗin suna zuwa **Zodl** a watan Fabrairu na 2026 bayan tawagar ta koma ZODL. Masu amfani na yanzu ba su buƙatar yin komai, domin sunan manhajar zai sauya a sabuntawarta ta gaba. Saboda haka, mahaɗan shagunan da ke sama suna buɗe Zodl. Yanzu ana kula da ita a can maimakon ECC, don haka ku duba shafin [ZODL](/zcash-organizations/zodl) don samun bayanai na yanzu.
+## Abubuwan da ECC ta gina
 
-Abubuwan haɗin da aka gina a lokacin shekarun ECC:
-- [Coinbase:](https://electriccoin.co/blog/coinbase-zashi-1-2-release/) masu farawa da kuɗaɗen dijital za su iya sayen ZEC kai tsaye cikin wallet ba tare da wahalar yin rajistar asusu, KYC da cire tsabar kuɗi daga dandalan cinikin kuɗaɗen dijital ba.
+### Ƙa’idoji
 
-- [Flexa:](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/) yana sauƙaƙa amfani da ZEC a zahiri, yana bai wa sababbin masu amfani damar kashe shi a dubban wuraren sayarwa kamar Barnes & Noble, GameStop da Chipotle.
+- **Zcash da kanta.** ECC [ta ƙaddamar da Zcash](https://electriccoin.co/blog/zcash-begins/) kuma ta ɗauki yawancin ƙungiyar bunƙasa manhaja ta asali aiki.
+- **Sapling.** Sabunta dokokin Zcash na [Sapling](https://electriccoin.co/blog/sapling-activation-complete/) ya sa mu'amalar kudi masu kariya ta sirri [shielded transactions] suka yi sauƙi sosai. ECC ta bayar da rahoton raguwar lokacin gina mu'amalar kudi da kashi 90% da kuma raguwar amfani da ƙwaƙwalwar kwamfuta da sama da kashi 97%, lamarin da ya sa mu'amalar kudi masu kariya ta sirri suka zama masu amfani a waya a karon farko.
+- **NU5 da Halo 2.** [NU5](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) sun ƙaddamar da tsarin tabbatarwa na Halo 2, wanda ya kawar da buƙatar taron kafa amintattun ma'aunai [trusted setup] ga sabon pool mai kariya ta sirri. Yana aiki a mainnet tun 2022.
+- **zcashd.** Tsohon full node na Zcash ne, wanda ECC ta ƙirƙira kuma ta kula da shi. An daina amfani da shi kuma an maye gurbinsa da Zebra da Zallet. Duba [Cikakkun full node](/zcash-tech/full-nodes).
 
-- [Keystone:](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/) babban ci gaba ne ga al’ummar Zcash, wanda aka kwashe shekaru ana shiryawa. Wannan haɗin yana nuna babban ci gaba wajen sauƙaƙa amfani da Zcash ta hanyar ba da damar ajiyar ZEC mai kariya ta sirri a wajen intanet.
+### Wallet na Zashi
 
-## Bincike da Ci gaba
+Zashi wallet ne mai kariyar kai, mai kariya ta sirri, da aka fitar a 2024. An tsara shi ne domin mutanen da ba su da gogewa da kuɗin dijital su iya saita wallet, su sami ZEC kuma su fara aika biyan kuɗi na sirri cikin mintuna. A Fabrairu 2026 an sauya sunansa zuwa **Zodl**, kuma yanzu ZODL ce ke kula da shi. Hanyoyin shagunan manhajoji na wallet ɗin suna buɗe Zodl. Duba shafin [ZODL](/zcash-organizations/zodl) don wallet ɗin da ake amfani da shi a yanzu.
 
-Tawagar ta jagoranci manyan nasarorin da aka amince da su a lokuta da dama. Na farko shi ne ƙaddamar da [Zcash](https://electriccoin.co/blog/zcash-begins/), a matsayin amfani na kasuwanci na farko a duniya na Zero-Knowledge Proofs.
+An ƙara haɗa wasu ayyuka a cikin shekarun ECC:
 
-Wasu da dama sun biyo baya, kamar sabunta dokokin Zcash na [Sapling](https://electriccoin.co/blog/sapling-activation-complete/), wanda ya ba da damar mu'amalar kudi masu kariya ta sirri da nauyi mai sauƙi, tare da rage lokacin gina mu'amala da kashi 90% da rage amfani da ƙwaƙwalwa da sama da kashi 97%. Hakan ya ba da damar yin mu'amalar kudi masu kariya ta sirri a na'urar hannu a karon farko.
+- [Coinbase](https://electriccoin.co/blog/coinbase-zashi-1-2-release/): Sayi ZEC a cikin wallet, ba tare da buɗe asusu a dandali na cinikin kudaden dijital da cire kuɗi ba.
+- [Flexa](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/): Kashe ZEC a shagunan da ke karɓar biyan kuɗi na Flexa.
+- [Keystone](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/): Ajiya ta sanyi ta ZEC masu kariya ta sirri a wallet na na'urar ajiya.
 
-Babbar nasarar ita ce ta baya-bayan nan: [ƙirƙira da ƙaddamar da tsarin proof na halo2 mara buƙatar amintaccen ɓangare na uku](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) a Sabunta Dokokin Zcash na 5 don Zcash. Hakan ya kawar da taron kafa amintattun ma'aunai kuma ya buɗe sabon zamani ga Zcash. Tun daga 2022, wannan tsarin yana aiki a Mainnet na Zcash kuma yana bai wa masu amfani damar amfana da ingantaccen tsarin gina yarjejeniyar biyan kuɗinsu wanda kuma yake da sauƙin sabuntawa.
+## Tsari da kuɗaɗen tallafi
 
-## Haɗin Gwiwa da Abokan Hulɗa
+ECC kamfani ne mai neman riba, mallakar **Bootstrap Project** gaba ɗaya, wata ƙungiya mai zaman kanta ta 501(c)(3) wadda ke tafiyar da shi. Bootstrap da ECC kowannensu yana da kwamitin gudanarwa, haka kuma ECC tana da Ƙungiyar Ba da Shawarar Kimiyya.
 
-Tawagar ECC tana tallafawa tare da bayar da gudummawa ga tsarin halittar Zcash ta hanyoyi da dama, tana yin aiki akai-akai tare da tawagogi na ciki da na waje domin taimakawa wajen kula da yarjejeniyar Zcash da inganta ta.
+A mafi yawan tarihin Zcash, ana ba da kuɗaɗen ECC ne daga wani kaso na ladan tubalin bayanai da aka ware domin bunƙasa manhaja. An yi bayani kan yadda aka raba kuɗaɗen da yadda rabon ya sauya a [Asusun Bunƙasa](/start-here/development-fund) da [Zcash Bayanin Kuɗaɗen Tallafi da Tsarin Tafiyar da Mulki](/zcash-community/zcash-governance). ECC ta wallafa cikakkun bayanan kuɗi a rahotannin fayyace bayanai da ke [shafinta na labarai](https://electriccoin.co/blog/).
 
-Haɗin gwiwarta sun haɗa da aiki tare da Gemini domin ba da damar mu'amalar kudi masu kariya ta sirri a dandamalin nasu, Flexa domin sauƙaƙa biyan kuɗin Zcash ta wayar hannu a wuraren sayarwa, kamfanonin wallet na na'urar ajiya kamar Keystone domin ba da damar adana ZEC masu kariya ta sirri ba tare da haɗin intanet ba, Brave domin tallafin Zcash a burauza, da sauran tawagogi a cikin tsarin halittar Zcash domin kawo ingantawa ga Zcash.
+## Ficewar Janairu 2026
 
-ECC kuma babban mai ɗaukar nauyin [PGPforCrypto](https://x.com/pgpforcrypto) ne, jerin tarurruka da ke haɗa ƙwararru, masu sha’awa da masana a fannin kuɗaɗen dijital domin tattauna sabbin ci gaba, musayar ra'ayoyi da ƙarfafa hulɗar al’umma. PGPforCrypto ne Paul Brigner ke jagoranta, wanda memba ne a Kwamitin Gudanarwa kuma Mataimakin Shugaban Haɗin Gwiwar Dabaru a Electric Coin Co.
+A ranar 7 ga Janairu 2026, Shugaban Kamfanin ECC, Josh Swihart, ya sanar a X cewa dukan ƙungiyar ta yi murabus. Ya bayyana hakan a matsayin korar ma’aikata ta hanyar yanayi: a cewarsa, sauye-sauyen da mafi yawan kwamitin gudanarwa na Bootstrap suka yi sun sa ba zai yiwu a gudanar da aikin cikin gaskiya ba. Ƙungiyar ta ce za ta kafa sabon kamfani domin ci gaba da gina Zcash, kuma ƙa’idojin kansu ba su sami wani tasiri ba. Ana samun rahotannin lokacin a [The Block](https://www.theblock.co/post/384737/zcash-developers-form-new-company).
 
-## Manufofi da Dokoki
+Mutanen da abin ya shafa sun bayar da bayanai mabambanta game da takaddamar, kuma wannan shafi bai goyi bayan wani ɓangare ba. [Bayanin Kuɗaɗen Tallafi da Tsarin Tafiyar da Mulki](/zcash-community/zcash-governance) ya ba da ƙarin haske kan batun. Abin da ɓangarorin biyu suka bayyana shi ne cewa network na Zcash ya ci gaba da aiki kamar yadda aka saba, kuma manhajarsa buɗaɗɗiyar hanya ce wadda ba ta mallakin wani kamfani guda ɗaya ba.
 
-Ilimi da jagorancin ECC game da sirrin kudi a kan blockchain da tasirinsa ga tsaron mutum da na ƙasa suna da matuƙar amfani ga masu tsara manufofi. Tun kafuwar ECC, ana ci gaba da ƙoƙarin jagorantar manufofi yadda ya dace a duk inda zai yiwu.
+## Shafuka masu alaƙa
 
-Misalan hulɗar sun haɗa da tattaunawa da Ƙungiyar Ayyukan Kuɗi (FATF) da halartar tarurrukan da suka haifar da shawarwarin ƙungiyar ga ɓangaren kuɗaɗen dijital. Sakamakon waɗannan ƙoƙarin, an amince da Zcash daga Hukumar Kula da Ayyukan Kuɗi ta Jihar New York (NYDFS), kuma ita ce kaɗai kuɗin dijital mai kare sirri da aka amince da shi.
+- [ZODL](/zcash-organizations/zodl): Ƙungiyar da tsohuwar ƙungiyar ECC ta kafa, da wallet na Zodl
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): Tana kula da Zebra, node ɗin da ya maye gurbin zcashd
+- [Asusun Bunƙasa](/start-here/development-fund): Yadda ladan tubalin bayanai ya samar da kuɗaɗen bunƙasa manhaja
+- [Zcash Bayanin Kuɗaɗen Tallafi da Tsarin Tafiyar da Mulki](/zcash-community/zcash-governance): Wa ke ba da kuɗaɗen tallafi da tafiyar da Zcash a yau
 
-## Tsarin Ƙungiya
+## Majiyoyi
 
-Electric Coin Company mallakar Bootstrap Project ce gaba ɗaya. Bootstrap Project ƙungiya ce mai matsayin 501(c)(3), wadda manufarta ita ce ɗaukaka bil'adama ta hanyar fasaha, binciken kimiyya, ilimi da tsara al'umma. Dukansu Bootstrap da Electric Coin Company suna da kwamitin gudanarwa, kuma Electric Coin Company na da Ƙungiyar Ba da Shawara kan Kimiyya.
-
-## Kuɗaɗe
-
-Ana iya samun bayanai game da kuɗaɗe, yadda ake amfani da su da sauran batutuwa masu alaƙa a cikin Rahotannin Gaskiya da ke [shafin yanar gizo](https://electriccoin.co/blog/).
+- [Zcash Company ta sauya suna zuwa Electric Coin Company](https://www.theblock.co/linked/13086/zcash-company-rebrands-to-electric-coin-company), The Block
+- [Zcash Masu bunƙasa manhaja sun yi murabus, suka kafa sabon kamfani bayan rikici da kwamitin gudanarwa](https://www.theblock.co/post/384737/zcash-developers-form-new-company), The Block
+- [ECC shafin labarai](https://electriccoin.co/blog/), domin sanarwar Sapling, NU5 da Zashi da aka haɗa a sama

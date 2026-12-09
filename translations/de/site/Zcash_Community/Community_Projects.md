@@ -1,4 +1,3 @@
-<!-- protected-term: Konclave -->
 # Community-Projekte
 
 Entdecke Tools, Wallets, Anwendungen, Bibliotheken und Ökosystem-Initiativen, die von der Zcash-Community und dem breiteren Zero-Knowledge-Ökosystem entwickelt wurden.
@@ -143,7 +142,7 @@ Eine reine Beobachtungs-Desktop-Wallet für Einzelpersonen und Organisationen, d
 
 ## Explorer, Daten und Netzwerk-Dashboards
 
-### ZecBlock
+### ZecBlock (Konclave)
 Datenschutzorientierter Zcash-Blockchain-Explorer (früher CipherScan). Erstellt mit Next.js 15, TypeScript und Rust/WASM. Abfragen geben keine Metadaten preis. Überarbeitete Oberfläche mit anpassbarer Startseite, Chain-Q&A (Beta), teilbaren Diagrammen und mehr.  
 [Besuchen](https://zecblock.com/)
 

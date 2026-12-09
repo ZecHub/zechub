@@ -1,212 +1,58 @@
 # Obscura Labs
-<img width="369" height="434" alt="obscuralabs" src="/content-images/5fda3e74-750c-487e-92e9-3cacc15f9b4b-b41e98d3e5.webp" />
 
-[Yi website](https://www.obscuralabs.org/)
+**Obscura Labs** nye dɔwɔƒe si le eɖokui si, woŋlɔe ɖe Nigeria, eye wòwɔa dɔ le Zcash ƒe ɖoɖonu kple esɔsrɔ̃ dzi le Afrika kple dukɔ siwo ƒe asitsanyawo le dzɔɖɔɖo me.
 
-## Dɔwɔwɔ ƒe Nyagblɔɖi
+<OrgLinks items='[{"label": "Website", "href": "https://www.obscuralabs.org/"}, {"label": "Announcement", "href": "https://forum.zcashcommunity.com/t/obscura-labs-an-independent-non-us-organisation/56325"}, {"label": "Zcash Nigeria on X", "href": "https://x.com/ZcashNigeria"}]' />
 
-Obscura Labs nye ɖokuia ƒe habɔbɔ si wo ŋlɔ ɖe Nigeria, eye wò ƒe ɖoɖo vevi le Afrika kple asi le dzadzɛ ƒe asimewo bubuwo dzi.
+## Le kpɔɖeŋu me
 
-Eƒe dɔwɔwɔe nye be wòatu nɔnɔme, dɔwɔnu [tools], kple mɔ siwo ana woawɔe le ŋutilã me, siwo ana Zcash ƒe habɔbɔ nakpɔe bɔbɔe, anɔ kɔkɔe, anɔ ha nuɖo agni [decentralized], eye wòanye sesĩe ɣeyiɣi didi me le Afrika katã.
+| | |
+|---|---|
+| **Woŋlɔe ɖe** | Nigeria |
+| **Dɔwɔƒe ƒe gɔmedzedzela** | Chidi Olisa, ame si kpɔa Zcash Nigeria ƒe hame hã dzi |
+| **Dɔwɔƒe ƒe ŋutinya** | ɖoɖonu kple nuwɔwɔ si le Afrika kple dukɔ siwo ƒe asitsanyawo le dzɔɖɔɖo me |
+| **Wodze egɔme** | Ɣleti 6 ƒe ŋkeke 22, 2026, le Zcash Hame Ƒe Forum dzi |
+| **Dɔwɔwɔ ƒe teƒe** | Dɔwɔwɔ ƒe gɔmedzedze. Wole ɖoɖem be dɔwɔla sue aɖewo siwo wɔa dɔ ɣeyiɣi aɖe ko la awɔ dɔ |
 
-Habɔbɔa di be yeaƒo asi na ɣaɣla [privacy] si le ga ƒe dɔwɔwɔ me ƒe mɔ̃ ƒe zazã, to mɔ siwo ana amewo nakpɔ nɔnɔme nyui, kpe ɖe mɔ̃ ƒe ɖoɖoŋlɔla [developer]wo kple asiwo ŋu, fia nu zãlawo, eye wòasesẽ Zcash ƒe habɔbɔwo le teƒea me.
+## Nu ka ta wòdze egɔme
 
-## Gɔmedzedze ƒe Nyawo
+Hafi Chidi Olisa dzɔ Obscura Labs, ewɔ dɔ le Zcash hame ƒe ɖoɖo, nusɔsrɔ̃ kple zãtɔwo kpekpeɖeŋu wɔwɔ me le Nigeria. Dɔ ma na egblɔ nu siwo tsi tre na Zcash ƒe sɔsrɔ̃ le Afrika: ɖoɖonu si me hiã, vevesese le ZEC ƒle me to dukɔa ƒe ga dzi, mɔ̃ ƒe ɖoɖoŋlɔlawo kpekpeɖeŋu sue, nusɔsrɔ̃ ƒe nyatakakawo siwo le dukɔa ƒe gbe me sue, kple kadodo suewo kple fexexe ƒe ɖoɖonu siwo dze gbe sia gbe ƒe agbe. Woda Obscura Labs be wòakpe ɖe nyatakaka siawo tsɔtsrɔ̃ ŋu. Eɖo be nyatakaka ko meɖe asi le eme o; amewo hiã hã ɖoɖonu siwo wòate ŋu aka ɖe dzi, nuwɔnu siwo nu bɔbɔ, dɔwɔnu, ga dzi mɔ, kple nusɔsrɔ̃.
 
-Obscura Labs ye Chidi Olisa, Zcash Nigeria ƒe kplɔla, wɔ.
+## Nu siwo wòwɔna fifia
 
-Hafi yeatu Obscura Labs la, Chidi de asi Zcash ƒe habɔbɔa ƒe dɔ me to habɔbɔwo tutu, nusɔsrɔ, ɖeɖefia, nyawo ŋlɔŋlɔ ɖe teƒea ƒe gbe me, zãla ƒe kpekpeɖeŋu, kple dɔwɔwɔ siwo ƒe ta nye be woaɖe amewo le Nigeria kple Afrika ƒe teƒewo bubuwo me akpɔ ga ƒe ɣaɣla kple Zcash.
+| Dɔwɔwɔ | Nu si wòwɔna |
+|---|---|
+| DNS seeder | Kpea ɖe Zcash ɣaɣla dzesi ŋɔŋlɔ [node] yeyeawo ŋu be woakpɔ woƒe hadɔwɔlawo esi wonɔa kadodo ɖem kple network la. Seeder si le Afrika la kpea ɖe network si wòwɔa dɔ le ameawo dome ƒe geɖe kple anyigba teƒe geɖe dzi hã. |
+| Zebra ɣaɣla dzesi ŋɔŋlɔ blibo [full node] | ɣaɣla dzesi ŋɔŋlɔ blibowo si wònɔa dɔ wɔm kple [Zebra](/zcash-tech/zebra-full-node), si nye Rust ɖoɖo si wòtsɔ wɔ Zcash gbegbɔgblɔ ɖi [consensus] ƒe nuwɔwɔ. Wokpe ɖe ɣaɣla dzesi ŋɔŋlɔwo ƒe vovototo kple woƒe geɖe kple anyigba teƒe geɖe dzi. |
+| lightwalletd | Tsoa gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe nyatakakawo na nyatakaka si hiã ƒe mɔ ƒe gakotokuwowo [light-client wallets], ale be gakotoku zazãlawo mehiã be woawɔ ɣaɣla dzesi ŋɔŋlɔ blibo o. Kpɔ [ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/full-nodes). |
 
-Nukpekpe kple zãlawo, nusrɔlawo, mɔ̃ ƒe ɖoɖoŋlɔlawo, asiwo, kple habɔbɔa ƒe amewo fia ƒomevi geɖe siwo do mɔ na Zcash ƒe zazã le Afrika katã. Esiawoe nye nɔnɔme ƒe sue, sukɔkɔe si le be woakpɔ ZEC to teƒea ƒe ga me, kpekpeɖeŋu si mesɔ na mɔ̃ ƒe ɖoɖoŋlɔlawo o, nusɔsrɔ ƒe nuŋlɔɖi siwo woɖe ɖe teƒea ƒe gbe me ƒe sue, kple kadodo sue kple fexexe [payment] ƒe ɖoɖowo siwo wozã gbe sia gbe.
+Obscura Labs hã le gbegblẽme nyatakaka ƒe kpɔɖeŋu kple teƒe ƒe nyatakakawo si dzi ame sia ame ate ŋu akpɔ, ale be mɔ̃ ƒe ɖoɖoŋlɔlawo kple zãtɔwo ate ŋu akpɔe be yeƒe gbegblẽme dɔwɔwɔwo le mɔ dzi loo alo mele mɔ dzi o.
 
-Obscura Labs dzɔ ɖe kuxi siawo ŋu.
+## ZecFiat
 
-Habɔbɔa tsi tre ɖe susu sia dzi be nyanya ɖeka menya o ne wodi be zazã nasɔ ɣeyiɣi didi. Habɔbɔwo hã hiã nɔnɔme si wòle dzi, nuƒoƒo si woate ŋu akpɔ bɔbɔe, dɔwɔnu na mɔ̃ ƒe ɖoɖoŋlɔlawo, ga ƒe mɔnu, nusɔsrɔ, kple habɔbɔ ƒe kpekpeɖeŋu si asɔ ɣeyiɣi didi.
+**ZecFiat** nye Obscura Labs dɔwɔwɔ si le eɖokui si, si wɔa dɔ be wòabɔbɔ mɔ si dzi wòate ŋu atsɔa ga trɔna le ZEC kple Afrika ƒe dukɔwo ƒe ga dome, eye wòana ame kple dɔwɔƒewo siwo le didim be yeaƒle, azã alo atrɔ ZEC la ƒe mɔ me bɔbɔ. Womeɖe eƒe ŋutinu, dukɔ siwo wòawɔ dɔ le, kple eƒe dɔwɔwɔ ƒe ɖoɖo ŋuti nyatakaka fia haɖe o. Kpɔ [zecfiat.com](https://zecfiat.com).
 
-## Nukpɔkpɔ
+## Dɔwɔwɔ ƒe ŋutinya
 
-Obscura Labs ƒe nukpɔkpɔe nye be yeaƒo asi na Afrika wòazu teƒe sesĩe aɖe le Zcash ƒe nɔnɔme, zazã, kple habɔbɔa ƒe tsitsi me.
+- **ɖoɖonu.** Wobɔbɔa dɔwɔƒe ŋutɔ siwo me wònɔa ɖoɖonu ŋu. Dɔwɔƒe la gblɔ be wòle susu ɖem ɖe public mainnet kple testnet RPC endpoints kple mɔ̃ ƒe ɖoɖoŋlɔlawo ƒe API dzi, ke menye dɔwɔwɔ siwo le dɔ wɔm fifia o.
+- **Sɔsrɔ̃ kple ga dzi mɔ.** Mɔ si le ZEC kple dukɔa ƒe ga dome, ga tsɔtsɔ me kple ga dɔdzraɖo, asitɔwo ƒe sɔsrɔ̃, dukɔwo dome fexexe kple ame yɔyɔe ɖe dɔ me. Nu siawo vevie le dukɔ siwo me ga ƒe asi sesẽna, ame geɖe mekpɔa ga dɔwɔwɔwo o, eye dukɔwo dome ga dɔdzraɖo xɔa ga geɖe me.
+- **Hame ƒe ɖoɖo.** Dɔwɔwɔ ƒe nufiafia, sukuwo kpekpeɖeŋu, nyatakakawo ɖoɖo ɖe dukɔwo ƒe gbe me kple wo gɔmeɖeɖe, mɔ̃ ƒe ɖoɖoŋlɔlawo ƒe nufiafia, kple kpekpeɖeŋu na dukɔnuwo ƒe Zcash hamewo.
+- **Dɔwɔwɔ kple dɔwɔha bubuwo.** Dɔ wɔwɔ kple mɔ̃ ƒe ɖoɖoŋlɔlawo, nufiala, nyatakakatsɔ̃lawo, dɔwɔƒewo kple dɔwɔƒe ŋutɔwo le Zcash hame gã me, ke wòawɔ dɔ le eɖokui si.
 
-Habɔbɔa di be yeazu Afrika ƒe amedzro vevi aɖe si ana Zcash ƒe habɔbɔa nakpɔ nu nyui to:
+## Dɔwɔha kple ga
 
-* Zcash ƒe nɔnɔme si wòle dzi ƒe dɔwɔwɔ.
-* Mɔ siwo ana woakpɔ ZEC kple fexexe siwo dzra ɣaɣla ɖo ƒe nyonyo.
-* Kpekpeɖeŋu na zãlawo, mɔ̃ ƒe ɖoɖoŋlɔlawo, asiwo, kple habɔbɔ ƒe ɖoɖowo.
-* Dɔwɔnu kple subɔsubɔ siwo ana woawɔe le ŋutilã me ƒe tutu.
-* Zcash ƒe habɔbɔ siwo anɔ anyi ɣeyiɣi didi ƒe dziɖoɖo.
-* Teƒe ƒe vovototo ƒe tsitsi le Zcash ƒe nɔnɔme kple habɔbɔa ƒe amedede me.
+Chidi Olisae nye dɔwɔƒe ƒe gɔmedzedzela, eye eya koe nye ame si ŋkɔ wogblɔ le nyatakaka la me. Eɖo be yeaɖo dɔwɔha sue aɖe si me dɔwɔlawo awɔa dɔ ɣeyiɣi aɖe ko le ɖoɖonu ƒe dɔwɔwɔ, software kple nuwɔwɔ ƒe ɖoɖo, nusɔsrɔ̃, hame ƒe ɖoɖo, asitsanyawo kple fexexe ƒe kadodo, kple nyatakakawo ɖoɖo me. Ele dɔwɔha ƒe kpɔɖeŋulawo kple aɖaŋudɔɖolawo didim hã.
 
-## Dɔwɔwɔ ƒe Teƒe Veviwo
+Dɔwɔƒe la gblɔ be yeaɖe dɔa gɔme le ga dzɔdzɔe ƒe nunana, dɔwɔwɔ kple dɔwɔha bubuwo, kple ga bubu si tso eƒe dɔwɔha me la dzi. Nyatakaka la da akpe na Shielded Labs kple ame ɖeka si kpea dɔa ŋu hã le woƒe kpekpeɖeŋu ta.
 
-Obscura Labs ɖo eƒe ŋku ɖe dɔwɔwɔ ƒe teƒe vevi ene dzi gbã.
+## Nu siwo kadodo le wo ŋu
 
-### Nɔnɔme ƒe Tutu
+- [ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/full-nodes): ɣaɣla dzesi ŋɔŋlɔ ƒe software si Obscura Labs zãna
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): kpɔa Zebra dzi
+- [Shielded Labs](/zcash-organizations/shielded-labs): dɔwɔƒe bubu si le eɖokui si, eye wòxɔa ga le nunana dzi
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): ga na hame ƒe dɔwɔwɔwo
 
-Nɔnɔme si wòle dzi hiã na gakotoku [wallet]wo, applicationwo, mɔ̃ ƒe ɖoɖoŋlɔlawo, gatrɔƒe [exchange]wo, fexexe ƒe subɔsubɔwo, kple zãlawo be woate ŋu ado go kple Zcash ƒe network.
+## Nuxexlawo
 
-Obscura Labs wɔna eye wòtu Zcash ƒe nɔnɔme le Afrika me be networka ƒe nyonyo, teƒe ƒe vovototo, dzidzedze, kple sesẽ nasɔ. Dɔ sia ƒe ta nye be yeaɖe nɔnɔme ƒe dɔwɔlawo ƒe sue ƒe dziɖoɖo ɖa eye wòana subɔsubɔ si wòle dzi na zãlawo kple mɔ̃ ƒe ɖoɖoŋlawo le Afrika ƒe asimewo.
-
-Nɔnɔme ƒe dɔwɔwɔwo ate ŋu akpɔe le:
-
-* Zcash ƒe mainnet RPC ƒe teƒe si amewo katã ate ŋu azã.
-* Zcash ƒe testnet RPC ƒe teƒe si amewo katã ate ŋu azã.
-* Zebra ƒe ɣaɣla dzesi ŋɔŋlɔ blibo [full node]wo.
-* lightwalletd ƒe subɔsubɔwo.
-* DNS seederwo.
-* Nɔnɔme ƒe ŋkɔkpɔkpɔ si amewo katã ate ŋu akpɔ.
-* APIwo siwo woɖo ɖe mɔ̃ ƒe ɖoɖoŋlɔlawo ŋu.
-* Kadodo ƒe dɔwɔnuwo kple nuŋlɔɖiwo.
-* Subɔsubɔ bubuwo siwo ana nu si do mɔ na tutu le Zcash dzi nasue.
-
-To nɔnɔme ƒe nyonyo nazu bɔbɔe wu me la, Obscura Labs di be yeaƒo asi na mɔ̃ ƒe ɖoɖoŋlɔlawo, gakotokuwo, applicationwo, asiwo, kple subɔsubɔwo siwo le kadodo wɔm kple Zcash ƒe habɔbɔa.
-
-### Zazã kple Ga Ƒe Mɔnu
-
-Ne Zcash ado ŋusẽ le gbe sia gbe ƒe nɔnɔme me la, ele be amewo nakpɔe, adzra ɖo, azãe, eye woatrɔ ZEC manɔ kuxi si mehiã o.
-
-Obscura Labs kpena ɖe dɔwɔwɔwo ŋu siwo ƒe ta nye be woana nyuie le:
-
-* Mɔ si le ZEC kple Afrika ƒe teƒea ƒe gaawo dome.
-* Fiat ƒe gege ƒe mɔwo kple dodo ƒe mɔwo.
-* Asime ƒe zazã.
-* Fexexe ƒe kadodowo.
-* Fexexe siwo atravɔ dukɔ ƒe liƒo.
-* Zãla ƒe gbedede.
-* Gakotoku ƒe nyonyo.
-* ZEC ƒe zazã si le ŋutilã me na amesiame kple asiwo.
-
-Woƒoa ŋku tɔxɛ na subɔsubɔ siwo ɖea kuxi siwo wodea ŋu kpɔna le Afrika ƒe asimewo me, abe ga ƒe meliƒo, ga ƒe mɔnu ƒe megakpɔkpɔ, ga si xɔ asi le dukɔ ƒe liƒo vɔlɔ, mɔ si sue le dukɔ blibo ƒe fexexe ƒe ɖoɖowo gbɔ, kple ga ƒe ŋkɔkpɔkpɔ si le tsitsim ene.
-
-### Habɔbɔ ƒe Tsitsi kple Nyanya
-
-Obscura Labs ƒoa asi na Zcash ƒe habɔbɔ siwo anɔ anyi ɣeyiɣi didi le Afrika katã ƒe tutu.
-
-Eƒe habɔbɔ ƒe dɔwɔwɔwo ate ŋu akpɔe le:
-
-* Nusɔsrɔ ƒe workshopwo.
-* Yunivesiti ƒe kadodo.
-* Habɔbɔ ƒe nudzɔdzɔwo.
-* Nuŋlɔɖi siwo woɖe ɖe teƒea ƒe gbe me.
-* Gbe trɔtrɔ.
-* Mɔ̃ ƒe ɖoɖoŋlɔla ƒe hehe.
-* Zãla ƒe gbedede.
-* Habɔbɔ ƒe hadede.
-* Dɔmedelawo ƒe dzidzime ƒe ɖoɖowɔwɔwo.
-* Kpekpeɖeŋu na Zcash ƒe habɔbɔwo le nutomewo me.
-
-Habɔbɔa ƒe ta menye be yeaɖe nyanya gbogblobo ɖe dzi ko o. Edi hã be yeakpe ɖe habɔbɔwo ŋu be woatsɔ nyanya kple nu siwo woahiã aƒia nu zãlawo, akpe ɖe teƒea ƒe zazã ŋu, ahe mɔ̃ ƒe ɖoɖoŋlɔlawo, eye woawɔ ɖeɖefialawo kple habɔbɔa ƒe dɔmedelawo siwo ava le yame.
-
-### Habɔbɔa Ƒe Hadede
-
-Obscura Labs wɔa dɔ kple habɔbɔwo, mɔ̃ ƒe ɖoɖoŋlɔlawo, nufialawo, numekpɔlawo, asiwo, nɔnɔme ƒe dɔwɔlawo, kple habɔbɔ ƒe kplɔlawo le Zcash ƒe habɔbɔa katã.
-
-Hadede sia ƒe ta nye be yeaƒo asi na dɔwɔwɔwo siwo:
-
-* Atsɔ ga ƒe ɣaɣla ava ŋgɔ.
-* Asesẽ Zcash ƒe network.
-* Ana ZEC ƒe zazã nasɔ nyuie.
-* Atsɔ mɔ nu na Zcash ƒe nɔnɔme.
-* Ado ŋusẽ na open-source ƒe mɔ̃ ƒe tutu.
-* Akpe ɖe Zcash ƒe habɔbɔ siwo le dzadzɛ ŋu.
-* Atsɔ Afrika kple asi le dzadzɛ ƒe asimewo bubuwo ƒe amedede ava habɔbɔa me.
-
-Obscura Labs wɔa dɔ le eɖokui ƒe mɔ nu, gake wòwɔa dɔ ɖe ta siwo wòma kple Zcash ƒe habɔbɔa ƒe amedzrowo.
-
-## Dɔwɔwɔ Siwo Le Dzɔm Fifia
-
-Esi Obscura Labs le eƒe dzidzime ƒe akpa me hã la, dɔwɔwɔ geɖe de asi xoxo.
-
-### Afrika Ƒe DNS Seeder Ƒe Nɔnɔme
-
-Obscura Labs wɔa DNS seeder ƒe nɔnɔme tso Afrika.
-
-DNS seederwo kpena ɖe Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ [node] yeyeawo ŋu be woakpɔ woƒe haxɔlawo ne wole networka ƒe kadodo wɔm. Seederwo ƒe mama le teƒe vovovowo me dzea ha nuɖo agni kple Zcash ƒe peer-to-peer networka ƒe sesẽ dzi.
-
-### Zebra Ƒe Node Ƒe Nɔnɔme
-
-Habɔbɔa wɔa Zebra ƒe ɣaɣla dzesi ŋɔŋlɔwo le Afrika.
-
-Zebra nye ɖokuia ƒe ɖoɖo si wɔ Zcash ƒe gbegbɔgblɔ ɖi [consensus] protocol. Zebra ƒe nɔnɔme ƒe dɔwɔwɔ dzea networka ƒe nyonyo, ɖoɖo ƒe vovototo, kple Zcash ƒe ɣaɣla dzesi ŋɔŋlɔwo ƒe mama le teƒe vovovowo me dzi.
-
-### lightwalletd Ƒe Subɔsubɔwo
-
-Obscura Labs wɔa lightwalletd ƒe nɔnɔme be yeaƒo asi na Zcash gakotoku ƒe kadodo.
-
-lightwalletd naa gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe data na gakotokuwo siwo zãa nyatakaka si hiã ƒe mɔ [light client], esi menye be gakotoku zãla sia sia nakpe ɖe Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ blibo aƒe dɔwɔwɔ ŋu o. Eya ta lightwalletd ƒe subɔsubɔ siwo wòle dzi le vevie na mobile gakotokuwo kple Zcash ƒe application bubuwo siwo mekpɔa nudzɔdzɔ geɖe o.
-
-### Nɔnɔme Ƒe Ŋkɔkpɔkpɔ
-
-Obscura Labs le ŋkɔkpɔkpɔ si amewo katã ate ŋu akpɔ kple nɔnɔme ƒe status ƒe ɖoɖowo tutu na eƒe nɔnɔme.
-
-Ɖoɖo siawo ƒe ta nye be woana dɔwɔwɔ ƒe nublanui nakpɔ nyonyo, esi woana zãlawo kple mɔ̃ ƒe ɖoɖoŋlɔlawo ate ŋu akpɔ subɔsubɔ siwo amewo katã ate ŋu azã ƒe meli kple nɔnɔme.
-
-### ZecFiat
-
-ZecFiat nye Obscura Labs ƒe dɔwɔwɔ aɖe si ƒo ŋku ɖe mɔ si le ZEC kple Afrika ƒe teƒea ƒe gaawo dome ƒe nyonyo ŋu.
-
-Dɔa ƒe ta nye be yeaɖe nu siwo doa mɔ na amesiame kple asiwo siwo di be woakpɔ, azã, alo atrɔ ZEC la ɖa. Eƒe ta gaƒã wu nye be yeaƒo asi na Zcash wòazu nu si woate ŋu azã le asimewo siwo me mɔ si le cryptocurrency ƒe subɔsubɔwo kple dukɔ blibo ƒe ga ƒe ɖoɖowo gbɔ ate ŋu asue me.
-
-Woele mɔ kpɔm be nyatakaka bubu tso ZecFiat ƒe ɖoɖo, asiwo siwo wòdea asi le, eƒe meli, kple dɔwɔwɔ ƒe mɔ nu afia esi dɔwɔwɔa le tsitsim.
-
-## Dɔwɔlawo
-
-Obscura Labs ye Chidi Olisa, si kplɔa Zcash Nigeria ƒe habɔbɔa hã, wɔ, eye Gentle Fox nye nɔnɔme ƒe engineer kple dɔmede le Obscura Labs, si kpena ɖe habɔbɔa ƒe nɔnɔme kple subɔsubɔwo ƒe ɖoɖo, kpɔkpɔ, kple dzidzedze ŋu.
-
-Habɔbɔa le eƒe dzidzime ƒe akpa me fifia. Ne wòle tsitsim la, Obscura Labs di be yeatu dɔmede siwo wɔa dɔ ɣeyiɣi aɖe ko ƒe ha sue aɖe, siwo ƒe nunya le teƒe siawo me:
-
-* Nɔnɔme ƒe dɔwɔwɔ.
-* Software kple product ƒe tutu.
-* Nusɔsrɔ.
-* Habɔbɔ ƒe tutu.
-* Asime kple fexexe ƒe kadodowo.
-* Habɔbɔa ƒe kpekpeɖeŋu.
-* Nyanyaɖeɖe.
-* Dziɖuɖu [governance] kple habɔbɔ ƒe dɔwɔwɔ.
-
-Obscura Labs hã le dɔwɔm kple amedzro siwo wɔnɔ dɔ nyuie, industry ƒe nunyalawo, kple Zcash ƒe habɔbɔa ƒe dɔmedelawo siwo ate ŋu ana mɔfiame si le dzidzime alo awɔ dɔ abe advisorwo kple board ƒe amewo ene.
-
-## Habɔbɔa Ƒe Ɖoɖo
-
-Obscura Labs nye ɖokuia ƒe habɔbɔ si wo ŋlɔ ɖe Nigeria.
-
-Woele habɔbɔa tutu kple ŋkuƒoƒo ɖe dziɖuɖu, nunya, kple dɔwɔwɔ ƒe ŋusẽ siwo hiã be woaƒo asi na tsitsi si anɔ anyi ɣeyiɣi didi kple dɔmedede siwo anɔ anyi ɣeyiɣi didi na Zcash ƒe habɔbɔa.
-
-Eƒe habɔbɔ ƒe ɖoɖo si woɖo ɖe ŋgɔ ate ŋu akpɔe le:
-
-* Fiaɖu kple dɔwɔlawo ƒe kplɔla.
-* Dɔwɔwɔ ƒe ha sue aɖe.
-* Technical kple habɔbɔ ƒe dɔmedelawo siwo wɔa dɔ ɣeyiɣi aɖe ko.
-* Board alo dziɖuɖu ƒe ŋutilã si sɔe.
-* Advisorwo siwo le wo ɖokui ƒe mɔ nu.
-* Hadede kple habɔbɔ ƒe ɖoɖowo kple teƒea ƒe habɔbɔwo.
-
-Woate ŋu aɖe nyatakaka bubu tso eƒe dziɖuɖu ƒe ɖoɖo, legal status, board ƒe amewɔwɔ, kple habɔbɔ ƒe ɖoɖowo me esi habɔbɔa le tsitsim.
-
-## Ga Ƒe Kpekpeɖeŋu
-
-Le gɔmedzedze me la, woele mɔ kpɔm be Obscura Labs akpɔ ga ƒe kpekpeɖeŋu vevietɔ tso:
-
-* Nunana.
-* Hadede siwo le dzidzime.
-* Ga ƒe kpekpeɖeŋu [grant]wo.
-* Ga ƒe kpekpeɖeŋu ƒe mɔnuwo siwo sɔ kple habɔbɔa ƒe ta.
-* Kpekpeɖeŋu na nɔnɔme, product, alo habɔbɔ ƒe dɔwɔwɔ tɔxɛwo.
-
-Woazã ga ƒe kpekpeɖeŋu siwo gbã la akpe ɖe nɔnɔme ƒe dɔwɔwɔ, product ƒe tutu, habɔbɔ ƒe dɔwɔwɔwo, habɔbɔa ƒe fexewo, kple dɔmedelawo ƒe didi ŋu.
-
-Le ɣeyiɣi me la, Obscura Labs di be yeatu ga ƒe kpekpeɖeŋu ƒe mɔnu si anɔ anyi ɣeyiɣi didi, si ana yeate ŋu aɖe dzesi ƒe nyui si woate ŋu akpɔ ɣeyiɣi sia ɣeyiɣi na Zcash ƒe habɔbɔa, eye wòalé eƒe ɖokui ƒe mɔ nu.
-
-## Teƒe Le Zcash Ƒe Habɔbɔa Me
-
-Obscura Labs le habɔbɔ siwo le tsitsim, siwo le wɔnɔ ɖokui ƒe mɔ nu eye wodea asi Zcash ƒe dɔ me to nɔnɔme, software ƒe tutu, nusɔsrɔ, habɔbɔ ƒe kpekpeɖeŋu, kple zazã ƒe dɔwɔwɔwo.
-
-Eƒe dɔwɔwɔwo ƒe ta nye be woana teƒe ƒe kple habɔbɔ ƒe vovototo nasɔ le habɔbɔa me, to Zcash ƒe nɔnɔme kple mɔ̃ ƒe tutu ƒe ŋusẽ bubuwo ƒe tutu le Afrika.
-
-Habɔbɔa ƒe dɔwɔwɔwo dea asi ta gaƒã geɖe siwo le habɔbɔa katã me ŋu:
-
-* Zcash ƒe nɔnɔme ƒe ha nuɖo agni ƒe nyonyo.
-* Mɔ ƒe nyonyo na Zcash ƒe subɔsubɔwo le nutomewo siwo me woɖe amewo ɖa.
-* Teƒea ƒe technical nunya ƒe tsitsi ƒe kpekpeɖeŋu.
-* Habɔbɔa ƒe dɔmedelawo siwo wɔnɔ ɖokui ƒe mɔ nu ƒe xexlẽme ƒe tsitsi.
-* Mɔ ƒe nyonyo na ga ƒe mɔ̃ siwo dzra ɣaɣla ɖo.
-* ZEC ƒe zazã si le ŋutilã me ƒe kpekpeɖeŋu na zãlawo kple asiwo.
+- [Obscura Labs: Dɔwɔƒe si le eɖokui si, si menye US ƒe dɔwɔƒe o](https://forum.zcashcommunity.com/t/obscura-labs-an-independent-non-us-organisation/56325), Zcash Hame Ƒe Forum, 2026 ƒe ɣleti 6 ƒe ŋkeke 22
+- [Obscura Labs website](https://www.obscuralabs.org/)

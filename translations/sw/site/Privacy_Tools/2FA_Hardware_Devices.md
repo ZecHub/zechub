@@ -1,98 +1,129 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/2FA_Hardware_Devices.md)
 
-# Vifaa vya 2FA
+# Vifaa vya Maunzi vya 2FA
 
-Usalama wa data na faragha ni masuala muhimu kwa watu binafsi na biashara pia. Mashambulizi ya mtandao na uvujaji wa data vinazidi kuwa vya kawaida, na ni muhimu kuchukua hatua za mapema kulinda data nyeti na kudumisha faragha yako. Hatua mojawapo ni kutumia funguo za usalama za vifaa [hardware security keys], ambazo hutoa safu ya ziada ya ulinzi kwa vifaa na data yako.
+Usalama wa data na faragha [privacy] ni mambo muhimu sana kwa watu binafsi na biashara. Mashambulizi ya mtandaoni na uvujaji wa data yanazidi kuwa ya kawaida, na ni muhimu kuchukua hatua za mapema ili kulinda data nyeti na kudumisha faragha yako. Hatua mojawapo ni kutumia funguo za usalama za maunzi [hardware security keys], ambazo huongeza safu nyingine ya ulinzi kwa vifaa na data yako.
 
-## Funguo za usalama za vifaa ni nini?
+## Ufunguo wa maunzi ni nini
 
-Ufunguo wa usalama wa vifaa [hardware security key] ni kifaa halisi kinachotumiwa kwa uthibitishaji wa vipengele viwili [two-factor authentication (2FA)] ili kulinda akaunti na vifaa vyako. Hufanya kazi pamoja na jina lako la mtumiaji na nenosiri lako ili kuhakikisha kuwa watumiaji walioidhinishwa pekee wanaweza kufikia akaunti na data yako.
+Ufunguo wa usalama wa maunzi ni kifaa halisi kinachotumiwa kwa uthibitishaji wa vipengele viwili (2FA) ili kulinda akaunti na vifaa vyako. Hufanya kazi pamoja na jina lako la mtumiaji na nenosiri ili kuhakikisha kuwa watumiaji walioidhinishwa pekee ndio wanaoweza kufikia akaunti na data yako.
 
-Funguo hizi zimeundwa kufanya kazi pamoja na jina lako la mtumiaji na nenosiri lako ili kuhakikisha kuwa watumiaji walioidhinishwa pekee wanaweza kufikia akaunti na data yako. Hupatikana katika miundo mbalimbali kama vile hifadhi za USB, kadi za NFC au vifaa vya Bluetooth.
+Huja katika miundo mbalimbali, kama vile vijiti vya USB, kadi za NFC au vifaa vya Bluetooth.
 
 ![Hardware Security Key Example](/content-images/1dff66a4-d8e6-483f-9a1e-065d3974d665-a4c6c73e00.webp)
 
-## Jinsi ufunguo wa usalama wa vifaa unavyofanya kazi
+## Jinsi kinavyofanya kazi
 
-Lazima uwashe 2FA kupitia funguo za usalama za vifaa kwenye tovuti au jukwaa linalotumia teknolojia hii, kwa mfano masoko ya kubadilishana sarafu ya Binance na Coinbase.
+Ni lazima uwashe 2FA kupitia funguo za usalama za maunzi kwenye tovuti au jukwaa linalotumia teknolojia hii, kwa mfano Binance na masoko ya kubadilishana sarafu ya Coinbase.
 
-Kwa funguo za usalama za vifaa kama YubiKey, unaunganisha tu ufunguo wa kifaa kwenye mlango wa USB au Type-C wa kompyuta yako ya mezani/mpakato au simu mahiri, na ufunguo hukamilisha uthibitishaji kwa niaba yako.
+Ukitumia funguo za usalama za maunzi kama vile YubiKey, unachomeka tu ufunguo wa maunzi kwenye tundu la USB au Type-C kwenye kompyuta ya mezani/kompyuta mpakato au simu mahiri, kisha ufunguo huo hukamilisha uthibitishaji kwa niaba yako.
 
-## Je, manufaa ya kutumia ufunguo wa usalama wa vifaa ni yapi?
+## Kwa nini uitumie
 
-Inapotumiwa pamoja na FIDO U2F au FIDO2/WebAuthn, ufunguo wa usalama wa maunzi huthibitisha utambulisho kwa kutia sahihi changamoto mpya, badala ya kukuzalishia msimbo wa kuandika. Huduma huhifadhi ufunguo wa umma, ilhali ufunguo wa faragha hubaki kwenye kithibitishaji. Stakabadhi za uthibitishaji huwekwa mahususi kwa huduma, na kivinjari hukagua utambulisho wa mhusika tegemezi ili kuzuia hadaa. Faida hizi zinaelezea uthibitishaji wa FIDO, si kila mbinu ambayo ufunguo wa itifaki nyingi unaweza kuunga mkono. Hakikisha kwamba huduma, kivinjari, kifaa na aina ya muunganisho wako vinaunga mkono mbinu unayokusudia kutumia. Tazama [utangulizi wa Yubico kuhusu WebAuthn](https://developers.yubico.com/WebAuthn/) na [mwongozo wa wasanidi programu wa FIDO2/WebAuthn](https://developers.yubico.com/WebAuthn/WebAuthn_Developer_Guide/).
+Ukitumiwa pamoja na U2F ya FIDO au FIDO2/WebAuthn, ufunguo wa usalama wa maunzi huthibitisha utambulisho kwa kutia sahihi changamoto mpya, badala ya kukutengenezea msimbo wa kuandika. Huduma huhifadhi ufunguo wa umma, ilhali ufunguo binafsi hubaki kwenye kifaa cha uthibitishaji. Vitambulisho hufungamanishwa na huduma husika, na kivinjari hukagua utambulisho wa mhusika tegemezi ili kuzuia hadaa [phishing]. Faida hizi zinaelezea uthibitishaji wa FIDO, wala si kila mbinu ambayo ufunguo unaotumia itifaki nyingi unaweza kuunga mkono. Hakikisha kuwa huduma, kivinjari, kifaa na aina ya muunganisho unaotumia vinaunga mkono mbinu unayokusudia kutumia. Tazama utangulizi wa WebAuthn wa [Yubico](https://developers.yubico.com/WebAuthn/) na mwongozo wa wasanidi programu [developer guide] wa [FIDO2/WebAuthn](https://developers.yubico.com/WebAuthn/WebAuthn_Developer_Guide/).
 
-## Je, funguo za usalama za vifaa zinaendana na vifaa na mifumo yote ya uendeshaji?
+## Kabla ya kununua
 
-Hapana, funguo za usalama za vifaa hupatikana katika miundo mingi na huenda zisiendane na vifaa na mifumo yote ya uendeshaji. Kabla ya kununua ufunguo, hakikisha unaendana na kifaa na mfumo wako wa uendeshaji.
+### Uoanifu
+
+Hapana, funguo za usalama za maunzi huja katika miundo mingi na huenda zisioane na vifaa na mifumo yote ya uendeshaji. Kabla ya kununua ufunguo, hakikisha kuwa unaoana na kifaa na mfumo wako wa uendeshaji.
 
 ![Hardware Security Key Form Factors](/content-images/a830c435-ad20-4183-b381-475afe1089b3-5537cd7388.webp)
 
-## Je, ufunguo wa usalama wa vifaa unaweza kutumiwa na akaunti nyingi?
+### Ufunguo mmoja, akaunti nyingi
 
-Ndiyo, ufunguo mmoja wa usalama wa vifaa unaweza kutumiwa kulinda akaunti nyingi kwenye tovuti na huduma tofauti.
+Ndiyo, ufunguo mmoja wa usalama wa maunzi unaweza kutumika kulinda akaunti nyingi kwenye tovuti na huduma tofauti.
 
-## Nini hutokea nikipoteza ufunguo wangu wa usalama wa vifaa?
+### Ukipoteza ufunguo wako
 
-Ukipoteza ufunguo wako wa usalama wa vifaa, uko katika hatari ya akaunti zako kufungwa. Inapendekezwa kuwa na ufunguo wa akiba au mbinu mbadala ya uthibitishaji ili kuepuka hali hii.
+Ukipoteza ufunguo wako wa usalama wa maunzi, unaweza kuzuiwa kufikia akaunti zako. Inapendekezwa kuwa na ufunguo wa ziada au mbinu mbadala ya uthibitishaji ili kuepuka hali hii.
 
-## Mifano ya Vifaa vya 2FA
+## Ulinganisho wa funguo tatu
 
-Hii hapa ni baadhi ya mifano ya Vifaa vya 2FA vinavyopatikana sokoni.
+Hii hapa ni baadhi ya mifano ya vifaa vya 2FA vinavyopatikana sokoni.
 
-**Yubico YubiKey 5 NFC**
+| Ufunguo | Muunganisho | Viwango | Mambo ya kujua |
+| --- | --- | --- | --- |
+| Yubico YubiKey 5 NFC | USB-A (USB-C yenye adapta) au NFC | FIDO U2F na huduma nyingi | Kidogo, imara na hakipitishi maji |
+| Thetis Fido U2F | USB, muundo unaokunjika | FIDO U2F pekee | Chaguo bora kwa bei; hakina Bluetooth, UAF au OTP |
+| CryptoTrust OnlyKey | USB yenye kibodi iliyojengewa ndani | FIDO2 U2F, Yubico OTP, TOTP | Huhifadhi akaunti 24 za OTP, manenosiri na majina ya watumiaji; kiolesura chake si rahisi kutumia |
+
+### Yubico YubiKey 5 NFC
 
 ![Yubico YubiKey 5 NFC](/content-images/bf1ac95e-7277-4559-b5ef-63117b66971b-3aa542aba7.webp)
 
-Ikiwa imetengenezwa na Yubico, mtengenezaji mwenza wa kiwango huria cha uthibitishaji cha FIDO U2F kinachotumiwa na funguo nyingi za usalama, YubiKey 5 NFC iko mikononi salama kulinda vifaa vyako. Kama jina lake linavyoashiria, hufanya kazi kwa kutumia USB A (au USB C kwa kutumia adapta) au NFC.  
-Inatoa uoanifu wa moja kwa moja na huduma nyingi, zikiwemo Google Chrome, Facebook, Dropbox, LastPass, 1Password na nyinginezo. YubiKey 5 ni ndogo, imara na nyepesi - na hata haiingii maji.  
-Unaweza kusanidi YubiKey kama kipengele cha pili cha U2F bila matatizo yoyote kwa kufuata maelekezo ya huduma na kuingiza ufunguo kwenye nafasi ya USB unapoombwa. Kugusa au kubofya duara la dhahabu kwenye ufunguo kutasajili ufunguo wako, hivyo utakapoingia tena, ingiza tu nenosiri, weka ufunguo, na uguse.
+Imetengenezwa na Yubico, ambaye alishirikiana kuunda kiwango huria cha uthibitishaji cha U2F cha FIDO kinachotumiwa na funguo nyingi za usalama, kwa hiyo unaweza kutegemea YubiKey 5 kulinda vifaa vyako. Kama jina lake linavyodokeza, hutumia USB A (au USB C kwa kutumia adapta) au NFC.
 
-**Ufunguo wa Usalama wa Thetis Fido U2F**
+Huoanika moja kwa moja na huduma nyingi, zikiwemo Chrome ya Google, Facebook, Dropbox, LastPass, 1Password na nyinginezo. YubiKey 5 ni kidogo, imara na chepesi—na hata hakipitishi maji.
+
+Unaweza kusanidi YubiKey kuwa kipengele cha pili cha U2F bila tatizo lolote kwa kufuata maelekezo ya huduma na kuchomeka ufunguo kwenye tundu la USB utakapoombwa kufanya hivyo. Kugusa au kubonyeza duara la dhahabu kwenye ufunguo kutaisajili. Hivyo, utakapoingia tena, weka tu nenosiri, chomeka ufunguo na uuguse.
+
+### Ufunguo wa Usalama wa Thetis Fido U2F
 
 ![Thetis Fido U2F Security Key](/content-images/b83e42e5-bba6-4175-ad6c-d64972ef54ef-a2ef17a10d.webp)
 
-Ikiwa unatafuta thamani bora zaidi kwa gharama katika ufunguo wa usalama, muundo huu wa Thetis unapaswa kuwa kwenye orodha yako. Hauna Bluetooth iliyojengewa ndani (inapatikana kwenye muundo wa gharama kubwa zaidi), na unaunga mkono kiwango cha FIDO U2F pekee, hivyo hakuna uoanifu wa UAF au OTP. Hata hivyo, utakupa ufikiaji salama wa tovuti ikiwa unatumia Chrome au Opera kama kivinjari kwenye Windows, macOS, au Linux.  
-Kwa urahisi, ufunguo huu wa usalama wa bei nafuu una muundo mdogo unaokunjika wenye ganda la alumini linalozunguka, ambalo huzuia kiunganishi kuathiriwa na uharibifu unaoweza kutokea wakati wa kuusafirisha. Unapatikana katika rangi tatu zinazovutia: Nyeusi, Dhahabu, na Fedha.  
-Ganda la plastiki linaonekana imara na lenye kudumu kwa kiasi, lakini utahitaji kuepuka kuuweka pamoja na vitu vizito kwenye begi lako. Tundu la ufunguo si kubwa vya kutosha, hivyo utakuwa na chaguo chache za kuambatisha minyororo ya funguo au kamba.
+Ikiwa unatafuta ufunguo wa usalama unaokupa thamani nzuri kwa bei yake, modeli hii ya Thetis inafaa kuwekwa kwenye orodha yako. Hauna Bluetooth iliyojengewa ndani (inapatikana kwenye modeli ya bei ya juu zaidi), na unaunga mkono kiwango cha FIDO U2F pekee, kwa hiyo hauoani na UAF au OTP. Hata hivyo, utakuwezesha kufikia tovuti kwa usalama ukitumia Chrome au Opera kama kivinjari kwenye Windows, macOS au Linux.
 
-**CryptoTrust OnlyKey**
+Kwa manufaa zaidi, ufunguo huu wa usalama wa bei nafuu una muundo mdogo unaokunjika na ganda la alumini linalozunguka, ambalo huzuia kiunganishi kuachwa wazi kwa uharibifu kinaposafirishwa. Unapatikana katika rangi tatu za kuvutia: Nyeusi, Dhahabu na Fedha.
+
+Ganda la plastiki linaonekana imara na hudumu kiasi, lakini unapaswa kuepuka kuuweka pamoja na vitu vizito kwenye begi lako. Tundu la ufunguo si kubwa vya kutosha, kwa hiyo utakuwa na chaguo chache za kuambatisha pete za funguo au kamba za kuning’inizia.
+
+### CryptoTrust OnlyKey
 
 ![CryptoTrust OnlyKey](/content-images/13be6ecc-227e-498c-8a36-6d52c023cd78-06e3e924dc.webp)
 
-Kama jina lake linavyoashiria, OnlyKey ina vipengele vya kuvutia ambavyo washindani wake hawana. Shukrani kwa vitufe vilivyojengewa ndani vinavyoweza kupita programu za kunasa vibonye vya kibodi zinazoingia kwenye kompyuta, inaweza kuweka akaunti za mtandaoni salama ikiwa kompyuta au tovuti imeathiriwa. Inaunga mkono mbinu nyingi za 2FA, ikiwemo FIDO 2 U2F, Yubico OTP, na TOTP.  
-Ingawa si kidhibiti bora zaidi cha nenosiri kwa matumizi ya kawaida, OnlyKey inaweza kuhifadhi akaunti 24 za OTP, manenosiri 24, na majina ya watumiaji/URL 24, kwenye ufunguo mmoja. Kipengele hiki ni muhimu sana ikiwa hupendi kukariri manenosiri mengi na unataka ufunguo uyashughulikie kwa niaba yako.  
-Inatoa vipengele kama vile nakala rudufu iliyosimbwa fiche, kujiharibu yenyewe (ambayo hufuta kifaa baada ya idadi fulani ya majaribio yasiyo sahihi), na uwezo wa kusasisha firmware ili kufikia vipengele vipya. Kwa upande hasi, kiolesura chake cha mtumiaji kiko mbali na kuwa bora.
+Kama jina lake linavyodokeza, OnlyKey kina vipengele kadhaa muhimu ambavyo washindani wake hawana. Shukrani kwa kibodi iliyojengewa ndani, ambacho kinaweza kukwepa programu za kunasa vitufe zinazoingia kwenye kompyuta, kinaweza kulinda akaunti za mtandaoni iwapo kompyuta au tovuti itaathiriwa. Kinaunga mkono mbinu nyingi za 2FA, zikiwemo U2F ya FIDO 2, OTP ya Yubico na TOTP.
 
-## Kuunganisha Ufunguo wako wa Vifaa vya 2FA na akaunti yako ya Google
+Ingawa si kidhibiti bora zaidi cha manenosiri kwa matumizi ya kawaida, OnlyKey kinaweza kuhifadhi akaunti 24 za OTP, manenosiri 24 na majina ya watumiaji/URL 24 kwenye ufunguo mmoja. Kipengele hiki ni muhimu sana ikiwa hupendi kukariri manenosiri mengi na ungependa ufunguo uyashughulikie kwa niaba yako.
 
-Sasa kwa kuwa unajua funguo za Vifaa vya 2FA ni nini na jinsi zinavyofanya kazi, hivi ndivyo unavyoweza kuunganisha ufunguo wako na akaunti yako ya Google.
+Kinatoa vipengele kama vile hifadhi rudufu iliyosimbwa kwa njia fiche, kujifuta chenyewe (ambako hufuta kifaa baada ya majaribio fulani ya kuingiza taarifa zisizo sahihi) na uwezo wa kusasisha programu dhibiti ili kupata vipengele vipya. Kwa upande mwingine, kiolesura chake si kizuri hata kidogo.
 
-**Hatua ya 1**  
-Ingia kwenye akaunti yako ya Gmail na ubofye **Dhibiti Akaunti Yako ya Google**
+## Ongeza ufunguo kwenye akaunti yako ya Google
+
+Sasa kwa kuwa unajua funguo za maunzi za 2FA ni nini na jinsi zinavyofanya kazi, hivi ndivyo unavyoweza kuunganisha ufunguo wako kwenye akaunti yako ya Google.
+
+<PointList>
+
+<PointItem n="1" title="Log into your Gmail account and click on Manage Your Google Account">
 
 ![Google Account - Manage Account](/content-images/995fc955-791a-4456-9218-7e5964da48b5-31c64640b2.webp)
 
-**Hatua ya 2**  
-Bofya **Usalama**
+</PointItem>
+
+<PointItem n="2" title="Click on Security">
 
 ![Google Security Settings](/content-images/246db235-6596-41ff-bd7a-f8ee4f80962b-340193c2c3.webp)
 
-**Hatua ya 3**  
-Bofya **Uthibitishaji wa Hatua 2**
+</PointItem>
+
+<PointItem n="3" title="Click on 2-Step Verification">
 
 ![2-Step Verification Screen](/content-images/19cd202a-1a70-47e6-a02a-aa24f6e199fa-a9fcb911ce.webp)
 
-**Hatua ya 4**  
-Chagua **Onyesha Chaguo Zaidi**
+</PointItem>
+
+<PointItem n="4" title="Select Show More Options">
 
 ![Show More Options](/content-images/2ade9531-1cf6-48e8-b9a8-178d41a4cd30-b1e9ea1400.webp)
 
-**Hatua ya 5**  
-Sasa chagua **Ufunguo wa Usalama** kisha ubofye **Endelea**
+</PointItem>
 
-**Hatua ya 6**  
-Unganisha ufunguo wako wa usalama wa 2FA
+<PointItem n="5" title="Now select Security Key and then click on Advance">
 
-**Hatua ya 7**  
-Andika jina unalotaka kwa kifaa na ubofye **Nimemaliza**
+
+
+</PointItem>
+
+<PointItem n="6" title="Connect your 2FA security key">
+
+
+
+</PointItem>
+
+<PointItem n="7" title="Write the name you want for the device and click Done">
+
+
+
+</PointItem>
+
+</PointList>
