@@ -26,7 +26,7 @@ Mwongozo huu unahusu **programu-jalizi ya Zcash 2.0.0**, iliyotolewa **30 Novemb
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## Faragha na udhibiti wa fedha
+## Faragha na udhibiti wa fedha (Zcash payment)
 
 Malipo ya Zcash yaliyo ya faragha kikamilifu huficha mtumaji, mpokeaji, na kiasi kilichohamishwa dhidi ya waangalizi wa blockchain ya umma. Muamala [transaction] bado upo kwenye blockchain, na taarifa kama ada yake hubaki za umma. Malipo yanayohusisha anwani ya uwazi [transparent] hufichua taarifa upande huo wa uwazi. Angalia [Muundo wa muamala wa Zcash](https://zodl.com/anatomy-of-zcash/).
 

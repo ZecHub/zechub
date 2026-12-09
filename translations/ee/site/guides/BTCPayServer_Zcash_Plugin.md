@@ -26,7 +26,7 @@ Mɔfiame sia ƒo nu tso **Zcash plugin 2.0.0**, si do go le **30 November 2026**
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## Ɣaɣla kple ga ƒe dzikpɔkpɔ
+## Ɣaɣla kple ga ƒe dzikpɔkpɔ (Zcash payment)
 
 Zcash ƒe fexexe si nye ɣaɣla [shielded] blibo la ɣla ametɔ, ame si xɔe, kple ga si wotrɔ la le dukɔ blibo ƒe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe nukpɔlawo gbɔ. Gaɖoɖo [transaction] la gale gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la dzi, eye nyati siwo abe eƒe adzɔ [fee] ene gale kɔ. Fexexe si wɔ kple gaɖoƒe ƒe dzesi [address] nuwo ƒe ʋuʋuɖi [transparent] aɖe fia nyati le nuwo ƒe ʋuʋuɖi ƒe akpa ma dzi. Kpɔ [Zcash ƒe gaɖoɖo ƒe ŋutilã](https://zodl.com/anatomy-of-zcash/).
 

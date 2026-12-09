@@ -1,243 +1,59 @@
 # Zcash Labs
 
-<p align="center">
-  <img src="/content-images/313788363-f867625894.webp" alt="Logo Zcash Labs" width="320" />
-</p>
+**Zcash Labs** 是一家独立机构，帮助企业、机构和开发者集成并使用 Zcash。它将自己描述为一家"市场拓展"公司：提供咨询、技术集成、基础设施和早期资金，并先用自有资金支付其中一部分工作费用，之后再请 ZEC 持有者报销。
 
----
+<OrgLinks items='[{"label": "网站", "href": "https://zcashlabs.org/"}, {"label": "公告", "href": "https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975"}, {"label": "X", "href": "https://x.com/ZcashLabs"}]' />
 
-**Zcash Labs** 是一家独立组织，专注于 **Zcash** 及其数字资产 **ZEC** 的实际实施 [implementation]、集成 [integration] 和采用 [adoption]。Zcash Labs 协助希望在产品、服务、支付系统或可在现实场景中使用的应用中采用 Zcash 技术的企业、机构、开发者和独立项目。
+## 概览
 
-Zcash Labs 将自身定位为 Zcash 的**市场推广 [go to market]**组织。在**市场推广**的语境中，这意味着协助将 Zcash 技术从既有技术能力带入企业和用户可使用的实施方案。为实现这一目标，Zcash Labs 将咨询、解决方案工程、技术集成、基础设施运营、产品管理、早期资金支持、财务承保和联合营销整合为一套面向产品发布和现实应用的方案。
+| | |
+|---|---|
+| **类型** | 独立机构，与 Zcash Foundation 或 [ZODL](/zcash-organizations/zodl) 无关联 |
+| **公告日期** | 网站于 2026 年 8 月 6 日公开，论坛公告随后于 8 月 12 日发布 |
+| **团队** | 公告中未透露团队成员姓名。公告由论坛用户 thowar2 发布 |
+| **提供的服务** | 咨询、技术集成、基础设施、初始拨款和联合营销 |
+| **资金模式** | 先使用自有资金，之后请 ZEC 持有者承担成本及 20% 的加成 |
+| **首个项目** | ZcashToCash，一项将 ZEC 兑换成法币的点对点服务 |
 
-Zcash Labs 表示，该组织独立运营，且不隶属于 **Zcash Foundation**。这一独立立场使 Zcash Labs 能够自行决定，希望使用由该组织负责的资源和资本来支持哪些项目、集成和基础设施。
+## 提供的服务
 
----
+- **咨询。** 首先了解 Zcash 是否符合企业需求，并表示如果不符合，会如实告知。
+- **技术集成。** 帮助企业和机构规划并构建 Zcash 集成方案；如果现有工具无法满足需求，也会提供定制解决方案。
+- **基础设施。** 运营 [Shielded Vote](/zcash-tech/shielded-coinholder-voting) 验证者，并正在构建全节点和 lightwalletd 实例。计划增加 RPC 服务。请参阅 [全节点](/zcash-tech/full-nodes)。
+- **初始拨款和联合营销。** 为专注于 Zcash 的项目提供早期资金，并帮助它们触达目标受众。
 
-## 背景
+Zcash Labs 表示，在公开公告发布前，它就已开始与 Zcash 项目合作。
 
-Zcash Labs 于 **2026 年 8 月 6 日**通过其官方网站向公众介绍。随后在 **2026 年 8 月 12 日**，Zcash Labs 通过 Zcash 社区论坛发布题为 **宣布 Zcash Labs：一家 Zcash 市场推广公司**的公告，向社区介绍其活动。
+## 资金来源
 
-尽管公开公告于 2026 年 8 月发布，Zcash Labs 表示其活动在该公告之前便已开展。Zcash Labs 在 Zcash Labs 身份广泛推出之前，便一直与使用 Zcash 的项目合作并协助其开发流程。后来向公众公布的一个早期案例，是其参与开发 **zcashtocash**。
+Zcash Labs 先使用自有资金支付，因此团队不必等待拨款。工作完成后，它可以通过 [Coinholder-Directed Retroactive Grants](/zcash-organizations/coinholder-directed-retroactive-grants) 计划，请 ZEC 持有者报销费用。
 
-Zcash Labs 的出现与缩小现有 Zcash 技术和企业或开发者使用该技术能力之间差距的需求有关。一家公司可能有符合 Zcash 的需求，却尚不了解所需技术、集成方法或使用所需的基础设施。与此同时，一个新项目可能拥有前景良好的概念，却需要技术协助、产品管理、种子资本或支持才能进入生产阶段。Zcash Labs 通过提供支持，在这一领域将企业和开发者的需求与 **Zcash** 技术连接起来。
+- **加成。** 它计划申请报销成本并加收 20%。例如，成本为 5,000 美元的项目会申请报销 6,000 美元。Zcash Labs 表示，这笔加成用于补偿财务风险，并将其与通常为 10% 至 20% 的咨询费作比较。
+- **风险。** 是否报销由持有者决定。如果他们拒绝，Zcash Labs 将承担费用。
+- **股权。** 它表示，尚未在其支持的项目中持有股权，团队会因约定的工作获得报酬；如果这一情况发生变化，它会予以披露。
 
-Zcash Labs 的方法始于了解一个组织的问题或需求。一旦了解这些需求，Zcash Labs 会评估 Zcash 是否为合适的技术。如果匹配，Zcash Labs 会协助确定可用于构建集成的技术方法。这一阶段可能包括选择可用的 Zcash 技术、设计架构、确定基础设施需求，以及在现有解决方案不足时开发额外组件。
+## 项目
 
-借助这一方法，Zcash Labs 可从围绕某个用例 [use case] 的初步讨论参与到实际运行的系统。这构成了 Zcash Labs 作为 Zcash 生态系统中独立市场推广组织的基础，因为其工作不仅限于规划或技术开发，也包括将解决方案带入现实应用的过程。
+- **ZcashToCash**（[zcashto.cash](https://zcashto.cash)）是一项通过点对点交易将 ZEC 兑换成法币的服务。Zcash Labs 投入了 5,000 美元，将其作为概念验证。当被问及交易量为何较低时，Zcash Labs 表示，这笔资金旨在帮助项目获得早期用户，而是否提供更多资金将取决于使用情况。
+- **Ledger。** 2026 年 9 月，AMBCrypto 报道称，Zcash Labs 承诺投入 80,000 美元，帮助 Ledger 集成 Ironwood，让用户可以将自己的 ZEC 与 Ledger 的硬件钱包配合使用。有关这项支持的进展，请参阅 [Ledger屏蔽 ZEC](/guides/ledger-shielded-zec)。
 
----
+## 社区提出的问题
 
-## Zcash Labs 的主要目标
+公告下方的论坛讨论提出了一些读者应该了解的问题：
 
-Zcash Labs 的主要目标是通过为服务构建者提供可立即使用的支持，推动 Zcash 得到更广泛的采用。这一目标通过几条关键途径实现：协助企业和机构确定 Zcash 是否适合其需求，协助技术集成流程，提供基础设施支持，以及为有潜力扩大 Zcash 采用范围的项目提供种子资金。
+- 由 Zcash Labs 提供资金的申请者，能否在追溯性拨款投票中为自己的币投票。
+- Zcash Labs 持有 ZEC，但没有说明具体数量。
+- 一个决定资助哪些项目、之后又要求持有者连同加成一起偿还费用的机构，是否拥有恰当的激励机制；这种做法与风险投资者有何不同。Zcash Labs 表示，最终决定权仍在持有者手中；如果他们拒绝，它就会承担损失。
 
-Zcash Labs 的目标不仅是增加使用 Zcash 的项目数量，也要降低缺乏深入技术经验者的进入门槛。为此，他们提供完整流程，从咨询开始，继而进行战略制定、技术实施，以及在项目被认定具有前景时提供资金支持。
+## 相关页面
 
----
+- [Coinholder-Directed Retroactive Grants](/zcash-organizations/coinholder-directed-retroactive-grants)：Zcash Labs 用于获得偿还的计划
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants)：由委员会管理的资金渠道
+- [Ledger屏蔽 ZEC](/guides/ledger-shielded-zec)：为 Zcash 提供的硬件钱包支持
+- [Valar Group](/zcash-organizations/valar-group)：构建 Shielded Vote 系统，Zcash Labs 为其运营验证者
 
-## Zcash Labs 的主要工作领域
+## 来源
 
-根据其**[官方网站](https://zcashlabs.org/)**，Zcash Labs 列出了其支持使用 Zcash 的 4 种主要方式。首先，它提供咨询和建议，以评估 Zcash 是否符合一个组织的业务或运营需求。其次，他们为正在集成或计划集成 Zcash 的机构提供技术支持和实施解决方案。第三，他们发放种子拨款 [grant] 并协助协调联合营销，使项目能够触达合适的受众。第四，他们采用"持币者追溯性拨款"方式，即预先承担项目成本，然后通过基于持币者的拨款流程寻求补偿。
-
-根据 **[Zcash 社区论坛](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)**的公告，该组织的初始重点更具体地描述为：为企业和机构集成 Zcash blockchain、运营独立基础设施服务，以及支持扩大 Zcash 实际应用的新项目。这一说明表明，Zcash Labs 在技术开发、市场需求和生态系统增长的交汇点开展工作。
-
----
-
-## Zcash Labs 如何与合作伙伴和潜在用户合作
-
-Zcash Labs 说明了一套相当简单的工作流程。流程始于了解接洽者的需求，然后诚实评估 Zcash 是否确实适合该用例。如果适合，他们会协助梳理使用流程、技术要求，以及需要考虑的各种权衡或设计影响。之后，他们可以协助构建技术解决方案，并在相关情况下协助开展资金支持和联合营销活动。
-
-这一方法很重要，因为并非每个项目都天然适合 Zcash。通过将评估阶段置于开端，Zcash Labs 致力于成为务实的实施合作伙伴，而非只倡导采用、却忽视与现实需求匹配度的组织。
-
----
-
-## Zcash Labs 的基础设施运营
-
-除促进第三方集成外，Zcash Labs 还运营和开发支持访问 Zcash 网络的基础设施。该组织向公众介绍时表示，其运营一个**屏蔽 [Shielded] 投票验证器**，并正在开发包括 **Zcash 全节点 [full node]**、**lightwalletd** 和 **RPC** 基础设施在内的服务。
-
-全节点用于直接连接网络并验证 blockchain 数据。lightwalletd 可帮助钱包 [wallet] 和轻量级应用从网络获取所需数据，而无需在本地运行整个 blockchain。与此同时，RPC 为外部软件与 blockchain 节点 [nodes] 或服务通信提供了一种方式。
-
-运营这类基础设施与 Zcash Labs 的集成工作直接相关。构建 Zcash 应用的企业和开发者需要可靠的网络访问。通过独立运行这些服务，Zcash Labs 能够扩展可用基础设施选项的范围，同时获得其所促进集成的技术要求的第一手经验。
-
-Zcash Labs 还表示，随着其基础设施的发展，将开发额外的 RPC 服务。这表明 Zcash Labs 的活动不仅专注于在 Zcash 之上构建应用，也专注于提供使这些应用或项目能够与 Zcash 网络通信的技术基础设施。
-
----
-
-## 对 Zcash 项目的支持
-
-Zcash Labs 支持被认为有潜力扩大 Zcash 使用范围的独立项目。支持可从早期阶段提供，即项目仍只是一个概念、尚未拥有启动开发所需全部资源时。
-
-在此过程中，Zcash Labs 可协助确定技术方向、管理产品开发、处理集成需求、提供基础设施和种子资金。目标是协助团队从创意阶段迈向可用产品。
-
-在 Zcash 社区论坛的一场公开讨论中，Zcash Labs 表示，在组织活动的早期阶段，初创企业的初始资金通常为 **5 至 10 ZEC**。这一金额并非固定上限，因为 Zcash Labs 也会考虑为被认定对 Zcash 采用具有战略价值的集成提供更大额度的资金。
-
-这一方法使 Zcash Labs 能够更主动地寻求其认为有益的机会。Zcash Labs 无需等待项目获得资金后才提供协助，因为部分工作可使用 Zcash Labs 自有资本资助。
-
----
-
-## Zcash Labs 的资金模式和业务方法
-
----
-
-### 资金模式
-
-Zcash Labs 的一个关键特征是采用**预先资助 [upfront funding]**模式。在这一方法下，该组织可使用自有资本提前资助项目，因此团队并不总是需要等到拨款流程完成后才开始产品开发。
-
-这类资金可用于新项目、企业和机构集成、基础设施开发及联合营销活动。Zcash Labs 自行决定一个项目是否足够引人注目，以获得初始资金。由于这些决定涉及由该组织负责的资本，Zcash Labs 要承担所作选择带来的财务后果。
-
-工作完成并产出可供评估的成果后，Zcash Labs 可通过**Coinholder Directed Retroactive Grants**机制提交所发生的费用。因此，向构建者提供资本和决定补偿是发生在不同时间的两个独立流程。
-
-在追溯性拨款机制中，项目在工作产出可审查成果后接受评估。Zcash Labs 先提供资金支持开发，随后将该工作的成果提交给 ZEC 持币者。
-
-Zcash Labs 解释称，补偿请求旨在涵盖已发生的费用，外加 **20% 加价**。这一额外金额是对该组织在支持项目期间承担的财务风险和运营工作所给予的补偿。
-
-例如，若 Zcash Labs 使用 **$5,000** 资本资助一个项目，该组织可按照这一模式提交 **$6,000** 的请求。其中 $5,000 代表初始成本，$1,000 则是额外的 20% 补偿。
-
-这类补偿请求不会自动获得批准。持币者决定产出的工作是否具有足以获得资助的价值。如果请求被拒绝，已花费的资本仍由 Zcash Labs 负责。
-
----
-
-### 风险和财务承保
-
-由于补偿并无保证，Zcash Labs 充当**财务承保人 [financial underwriter]**。在此语境中，财务承保人是愿意预先提供资本并承担财务不确定性，以便项目得以启动的一方。
-
-获得支持的构建者无需在等待追溯性资助结果时承担全部风险。他们可根据约定的工作或交付成果获得支付，而 Zcash Labs 则承担这些费用最终是否能获得补偿的风险。
-
-这一结构促使 Zcash Labs 在选择项目时保持审慎。Zcash Labs 必须考虑一个产品是否有清晰的用例、是否可行、是否具备采用潜力，以及是否能为 ZEC 持有者提供可评估的益处。如果这一评估不准确且补偿被拒，Zcash Labs 将承担该决定的财务后果。
-
----
-
-### 项目选择和开发
-
-Zcash Labs 不只是等待项目带着资金需求找上门。Zcash Labs 还可以识别其认为重要的问题，寻找能够提供解决方案的团队或开发者，并在拟议方法被认为可行时提供支持。
-
-这一方法体现在 Zcash Labs 在 X 上公开的**[活动](https://x.com/zcashlabs)**中。Zcash Labs 曾为人工智能开发中的漏洞赏金问题寻求解决方案，并表示可为被认为能够解决该问题的方案提供资金。
-
-这一方法使 Zcash Labs 在生态系统发展中发挥更积极的作用。Zcash Labs 可以及早识别需求、确定这些需求是否相关、寻找合适的构建者，然后使用资本帮助解决方案进入实施阶段。
-
----
-
-### 业务方法、股权和所有权
-
-Zcash Labs 的初始模式不同于传统风险投资公司。在 **[Zcash 社区论坛](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)**的一场讨论中，Zcash Labs 表示，它尚未持有其所支持项目的股权。团队通常根据约定的工作或交付成果获得报酬。
-
-因此，获得 Zcash Labs 的资金并不会自动使该组织成为项目的部分所有者。Zcash Labs 还表示，股权并非其用于与所支持项目协调利益的主要机制。
-
-如果 Zcash Labs 将来进行股权投资，该组织表示，收购该股权的成本不会通过追溯性拨款获得补偿。如出现此类情况，也会披露任何相关的所有权关系。
-
----
-
-## ZcashToCash
-
-**[ZcashToCash](https://zcashto.cash/)** 是已知最早获得 Zcash Labs 支持的项目之一。该项目旨在帮助用户通过点对点交易将 ZEC 转换为法定货币。
-
-zcashtocash 使用了 **Peer** 的基础设施。该系统用于在 ZEC 在交易中被释放之前验证法定货币支付。当 Zcash Labs 向公众推出时，该服务已支持 **Cash App**、**Chime**、**Monzo**、**Revolut**、**Venmo** 和 **Zelle**。
-
-根据项目发布时提供的信息，这些支付服务的组合有望覆盖超过 **100 个地理区域**。该团队还计划扩大所支持支付应用和地区的数量。
-
-Zcash Labs 在项目推出前一直与 zcashtocash 团队合作。其参与内容包括资金支持，以及技术和产品管理支持。因此，zcashtocash 成为了最早展示 Zcash Labs 如何在 Zcash 项目中结合资本、产品开发和实施支持的案例之一。
-
-在这个案例中，Zcash Labs 帮助推动一项想法走向实施，在开发期间提供所需资源，并将完成的成果作为申请追溯性报销的基础。
-
----
-
-## 产品管理 [Product Management]
-
-产品管理是 Zcash Labs 为项目提供支持的另一项内容。这项职能帮助团队定义产品需求、设定开发优先级、弥合用户需求与技术实施之间的差距，并确保项目朝着可发布的产品推进。
-
-这一角色补充了解决方案工程。解决方案工程专注于如何解决技术问题，而产品管理则有助于确保构建的解决方案符合产品目标并触达用户。
-
-两者的结合使 Zcash Labs 不仅能够作为软件开发团队运作，还能作为帮助项目从想法走向完全投入运营产品的组织。
-
----
-
-## 共同营销 [Co Marketing]
-
-Zcash Labs 还为某些项目提供 **共同营销 [co-marketing]**。共同营销是一项联合营销工作，旨在帮助现有产品触达相关用户。
-
-这项活动是市场进入策略的一部分，因为集成的成功并不只取决于软件能否正常运行。产品还需要获得分发、被合适的用户发现，并拥有通向现实世界采用的路径。
-
-通过将共同营销纳入其支持模式，Zcash Labs 即使在技术开发阶段完成后也能继续参与。该组织可以帮助项目从开发阶段过渡到采用阶段。
-
----
-
-## 与 ZEC 持币者的关系
-
-在 Zcash Labs 模式中，该组织与 ZEC 持币者承担不同角色。Zcash Labs 决定其是否愿意承担向项目提供资本的风险，而持币者决定产出的成果是否值得获得追溯性报销。
-
-这种分离使开发无需先获得持币者批准便可开始。Zcash Labs 可以根据内部评估作出决定，并利用其资本开展工作。一旦有可验证的成果可用，持币者便有机会评估该工作是否提供了足够的价值。
-
-因此，持币者并不决定 Zcash Labs 可以启动哪些项目。他们决定已完成的工作是否有资格通过追溯性资金机制获得报销。
-
----
-
-## Zcash Labs 的独立性
-
-Zcash Labs 已公开表示，其是一个**独立组织**，且不隶属于 **Zcash Foundation**。有关支持哪些项目的决定由 Zcash Labs 作出，所使用的资金由该组织负责。
-
-因此，Zcash Labs 并非作为一个分配属于 Zcash Foundation 的资金的委员会运作。与社区资金机制的互动发生在工作完成之后，此时该组织可以向持币者提交追溯性报销申请。
-
-这一结构使 Zcash Labs 能够在选择项目和试验新方法时独立行动，同时仍能从 ZEC 持有者那里获得关于已完成工作的经济反馈。
-
----
-
-## Zcash Labs 在生态系统中的重要性
-
-Zcash Labs 的角色可以理解为连接 Zcash 技术与实际采用需求的桥。许多 blockchain 项目拥有稳健的技术，却因集成障碍、缺乏技术支持或初始资金的不确定性而难以实现广泛采用。Zcash Labs 旨在通过提供更灵活的咨询、实施、基础设施和资金组合来填补这一空白。
-
-如果其模式成功，Zcash Labs 可以成为独立组织如何通过与持币者社区评估直接关联的激励措施推动 Zcash 采用的案例。因此，Zcash Labs 不仅作为服务提供者重要，也是 Zcash 生态系统融资和增长方面的一项组织实验。
-
----
-
-## 开发者工具 [Developer Tools]
-
-Zcash Labs 还在 **[GitHub](https://github.com/zcashlabs)** 上发布开源开发者工具 [developer tooling]。其中包括 **zcash.js**，一个 TypeScript/JavaScript SDK（参见 [Zcash JS 开发者指南](/guides/zcash-js)）；**Thus Spoke Zakura**，一个包含节点、轻钱包服务器、仪表板和水龙头的一次性 Regtest 环境（参见 [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash)）；以及 **zcash-skills**，一组为 AI 编程代理提供关于 Zcash 协议、库和工具最新知识的代理技能（参见 [Zcash 代理技能](/guides/zcash-agent-skills)）。
-
----
-
-## 发展方向
-
-该组织向公众推出时，Zcash Labs 表示还有其他项目和集成正在进行，但尚未公布。有关这些工作的资讯计划在各项目准备好推出时逐步发布。
-
-在基础设施领域，Zcash Labs 还计划通过提供额外的 RPC 来扩展可用服务。就资金而言，该组织从相对较小的拨款 [grants] 开始，同时观察持币者如何回应追溯性报销请求。
-
-如果该模式获得关注，Zcash Labs 可能会增加投入的资本金额，并在更大的项目或集成中承担风险。这些发展可能包括支持更多使用 Zcash 的企业、初创公司、基础设施和服务。
-
-截至 **[2026 年 8 月](https://x.com/ZcashLabs/status/2087561557253267919?s=20)**，Zcash Labs 的公开活动仍处于早期阶段，因此项目、集成和基础设施的数量仍在增长。
-
----
-
-## 公众宣传
-
-Zcash Labs 使用 **[zcashlabs.org](https://zcashlabs.org/)** 作为其主要网站，用于说明其服务、资金模式、项目和组织发展情况。有关其资金方法的更多详细信息也发布在专门介绍资金模式的页面和组织公告文章中。
-
-Zcash Labs 还使用 **[Zcash 社区论坛](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)** 与社区讨论该组织的运作方式。公告主题提供了有关初始拨款规模、财务承保、报销风险、股权处理方法，以及如果该模式获得支持后扩大活动规模计划的额外说明。
-
-在社交媒体上，该组织使用 X 上的 **[@ZcashLabs](https://x.com/zcashlabs)** 账户发布更新、项目、资金机会，以及被认为与 Zcash 相关的解决方案需求。
-
----
-
-## 总结
-
-**Zcash Labs 是一个专注于 Zcash 市场进入策略、集成和实际采用的独立组织。** Zcash Labs 帮助企业、机构、开发者 [developers] 和独立项目使用 Zcash 技术构建可在现实世界中使用的产品、服务和基础设施。
-
-Zcash Labs 模式结合了技术专业知识与资金。该组织可以帮助设计和构建集成、提供基础设施、管理产品开发，并在获得报销前使用自身资本支持工作。
-
-一旦项目产出有价值的成果，Zcash Labs 可以通过 Coinholder Directed Retroactive Grants 机制提交报销请求，并增加 20% 的加价，作为风险和运营开支的补偿。如果请求未获批准，财务风险将由 Zcash Labs 承担。
-
-通过这种方法，Zcash Labs 旨在创建一条从需求或想法通向完全可用且可正常运作的 Zcash 实施方案的更直接路径。
-
----
-
-## 参考资料
-
-[Zcash Labs](https://zcashlabs.org/)
-
-[宣布 Zcash Labs：一家 Zcash 市场进入公司](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)
-
-[Zcash Labs 在 X 上](https://x.com/zcashlabs)
-
-[Zcash Labs 在 GitHub](https://github.com/zcashlabs) 上
-
-[Zcash Labs 在 Web 博客上](https://zcashlabs.org/blog)
+- [宣布成立 Zcash Labs：一家 Zcash Go To Market Company](https://forum.zcashcommunity.com/t/announcing-zcash-labs-a-zcash-go-to-market-company/56975)，Zcash Community Forum，2026 年 8 月 12 日
+- [Zcash 通过 80,000 美元的 Ledger 推动隐私发展](https://ambcrypto.com/zcash-boosts-privacy-with-80k-ledger-push-what-it-means-for-zec/)，AMBCrypto，2026 年 9 月 16 日
+- [Zcash Labs](https://zcashlabs.org/)

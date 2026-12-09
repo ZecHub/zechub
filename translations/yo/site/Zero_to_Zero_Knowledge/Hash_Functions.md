@@ -1,99 +1,64 @@
 # Zero to Zero Knowledge: Àwọn Iṣẹ́ Hash
 
-**Ìfihàn Ṣíṣeré** 
-Ẹ kú àbọ̀ sí ìtẹ̀jáde tuntun kan: **Zero to Zero Knowledge**! 
+**Àkójọpọ̀:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Nínú àtẹ̀jáde yìí, a ó kọ́ àwọn ìpìlẹ̀ lórí onírúurú ìmọ̀ ẹ̀rọ tí ó wọ inú àwọn ìlànà ìpamọ́ ìpamọ́ wa.
+Àkójọpọ̀ yìí ṣàlàyé àwọn ohun ìpìlẹ̀ tó wà lẹ́yìn àwọn ìlànà tó ń dáàbò bo Àṣírí. Apá 1 jẹ́ iṣẹ́ hash (hash function), irinṣẹ́ ìpìlẹ̀ kan nínú ìmọ̀ cryptography tí blockchain ń lò láti so àwọn Búlọ́ọ̀kù (block) pọ̀, láti ṣe commitment sí dátà àti láti ṣẹ̀dá àwọn kọ́kọ́rọ́. Àwọn ojú-ewé tó kù nínú àkójọpọ̀ yìí gbára lé àwọn ànímọ́ tí a ṣàpèjúwe níbí.
 
----
+## Ohun tí iṣẹ́ hash ń ṣe
 
-## Apá 1: Àwọn Iṣẹ́ Hash
+Iṣẹ́ hash gba ohun ìṣàwọlé tó lè ní gígùn èyíkéyìí, ó sì máa ń mú èsì tó ní gígùn tí a ti pinnu jáde.
 
-Lónìí a bẹ̀rẹ̀ pẹ̀lú **Hash Functions** - kókó pàtàkì kan nínú ìkọ̀kọ̀ tí a ń lò nínú blockchains. Nígbà tó bá yá nínú jara yìí, a ó sọ̀rọ̀ nípa àwọn kókó kan tí ó gbára lé àwọn ànímọ́ wọn.
+| Ọ̀rọ̀ | Ìtumọ̀ |
+|---|---|
+| Ìfiránṣẹ́ | Ohun ìṣàwọlé tí a óò ṣe hash rẹ̀ |
+| Iṣẹ́ hash | Algoridimu tó ń ṣe ìṣàkóso ohun ìṣàwọlé náà |
+| Iye hash (digest) | Èsì tó ní gígùn tí a ti pinnu |
 
-### Kí ni iṣẹ́ Hash?
+Tí o bá yí lẹ́tà kan ṣoṣo padà nínú ohun ìṣàwọlé náà, gbogbo èsì náà á yí padà pátápátá. O lè dán èyí wò pẹ̀lú [irinṣẹ́ hash lórí ayélujára](https://cryptii.com/pipes/hash-function): Tẹ ọ̀rọ̀ èyíkéyìí sínú rẹ̀, kí o sì fi àwọn èsì algoridimu ọ̀tọ̀ọ̀tọ̀ wéra.
 
-Àwọn iṣẹ́ Hash gba ìtẹ̀síwájú gígùn èyíkéyìí ó sì mú ìjáde gígùn tí a ti pinnu jáde wá.
+## Àwọn ànímọ́ iṣẹ́ hash cryptographic
 
-- **Ifiranṣẹ lati wa ni hashed** = Input 
-- **Alugoridimu tí a lò** = Iṣẹ́ Hash 
-- **Ìjáde tó jáde** = Iye Hash 
+| Ànímọ́ | Ìtumọ̀ |
+|---|---|
+| Ó máa ń ṣe èsì kan náà ní gbogbo ìgbà | Ohun ìṣàwọlé kan náà máa ń fúnni ní èsì kan náà ní gbogbo ìgbà |
+| Ó ṣòro láti rí ohun ìṣàwọlé àtilẹ̀wá (ọ̀nà kan ṣoṣo) | Tí a bá fún ọ ní iye hash kan, kò ṣeé ṣe láti rí ohun ìṣàwọlé tó mú un jáde |
+| Ó ṣòro láti rí ohun ìṣàwọlé àtilẹ̀wá kejì | Tí a bá fún ọ ní ohun ìṣàwọlé kan, kò ṣeé ṣe láti rí ohun ìṣàwọlé mìíràn tó ní hash kan náà |
+| Ó ṣòro láti rí ìkọlù | Kò ṣeé ṣe láti rí ohun ìṣàwọlé méjì ọ̀tọ̀ọ̀tọ̀ èyíkéyìí tó ní hash kan náà |
 
+A máa ń ṣe àyẹ̀wò àwọn iṣẹ́ hash gidi nípa àwọn ànímọ́ wọ̀nyí. Tí iṣẹ́ kan bá pàdánù ọ̀kan lára wọn nígbà lílò, kò yẹ kí a lò ó fún ààbò.
 
-![Hash Function diagram](/content-images/Fn_NkFHXgAEtgse-474c24c373.webp)
+## Àwọn iṣẹ́ hash tó wọ́pọ̀
 
-### Gbìyànjú rẹ̀ fúnra rẹ!
+| Iṣẹ́ | Àlàyé |
+|---|---|
+| SHA-256 (ìdílé SHA-2) | Bitcoin ń lò ó; a ti lò ó káàkiri |
+| SHA-3 (Keccak) | Ìlànà tuntun jù lọ ti NIST, tí a kọ́ ní ọ̀nà tó yàtọ̀ sí SHA-2 |
+| BLAKE2b | Ó yára, ó sì ní ààbò. Zcash ń lò ó, fún àpẹẹrẹ nínú ṣíṣe àwọn kọ́kọ́rọ́ jáde nípasẹ̀ [ZIP 32](https://zips.z.cash/zip-0032) àti àwọn àmì Ìṣípò Owó 244 [ZIP](https://zips.z.cash/zip-0244). Wo [blake2.net](https://www.blake2.net) |
+| MD5 | **Ó ti bàjẹ́.** Ìkọlù tó ṣeé ṣe wà, nítorí náà a kò gbọdọ̀ lò ó fún ààbò. Ó ṣì wúlò fún ṣíṣe àyẹ̀wò checksum kíákíá tí kì í ṣe ti ààbò nìkan |
 
-Ẹ jẹ́ ká gba òye tó jinlẹ̀ nípa lílo irinṣẹ́ yìí! 
-Tẹ eyikeyi ọrọ lainidii sii lati ṣe agbejade ipari ti o wa titi. Ṣakiyesi bi abajade ṣe yatọ si da lori awọn algoridimu hashing oriṣiriṣi.
+## Ibi tí a ti ń lo àwọn iṣẹ́ hash
 
-**Gbìyànjú rẹ̀:** https://cryptii.com/pipes/hash-function
+### Àyẹ̀wò ìdúróṣinṣin
 
----
+Checksum máa ń jẹ́ kí o fìdí rẹ̀ múlẹ̀ pé a kò yí fáìlì kan padà tàbí ba á jẹ́. Tí o bá ṣe ìgbàsílẹ̀ sọ́fítíwè Àpò Owó, fífi hash tí a tẹ̀ jáde wéra pẹ̀lú hash fáìlì rẹ̀ máa ń fi hàn bóyá wọ́n bá ara wọn mu.
 
-### Àwọn ohun ìní ti Cryptographic Hash Awọn iṣẹ́
+### Àwọn igi Merkle
 
-Àwọn iṣẹ́ Hash ìkọ̀kọ̀ gbọ́dọ̀ ní àwọn ohun ìní mẹ́ta wọ̀nyí**:
+Igi Merkle (hash) máa ń fi hash Búlọ́ọ̀kù dátà kan sí ewé kọ̀ọ̀kan, ó sì máa ń fi hash àwọn ọmọ rẹ̀ sí ẹ̀ka kọ̀ọ̀kan. Gbòngbò rẹ̀ jẹ́ commitment kúkúrú sí gbogbo dátà náà: A lè fi hàn pé ewé èyíkéyìí jẹ́ apá rẹ̀ nípasẹ̀ ọ̀nà kúkúrú kan tó ní àwọn hash. Àwọn igi Merkle máa ń jẹ́ kí àwọn ẹlẹgbẹ́ lórí Nẹ́tíwọ́ọ̀kì ṣàyẹ̀wò pé a kò yí dátà tí wọ́n gbà padà.
 
-1. **Ọ̀nà kan ṣoṣo** - Kò yẹ kí ó ṣeé ṣe láti yí iṣẹ́ hash padà 
-2. **Agbára ìkọlù** - Àwọn ìtẹ̀jáde méjì tó yàtọ̀ kò gbọdọ̀ yípadà sí ìjáde kan náà 
-3. **Ipinnu** - Fun eyikeyi titẹ sii, iṣẹ hash gbọdọ funni ni abajade kanna nigbagbogbo
+### Igi commitment Ẹyọ-owó Zcash
 
----
+Àwọn Púùlù tí a dáàbò bò máa ń tọ́jú àwọn commitment Ẹyọ-owó wọn sínú igi Merkle. Ẹni tó ń ná owó máa ń fi proof zero-knowledge hàn pé Ẹyọ-owó rẹ̀ jẹ́ ewé kan nínú igi náà, láì ṣí èwo ni. A kọ́ igi náà láti inú àwọn hash tí a ṣe kí ó rọrùn láti ṣàyẹ̀wò nínú àwọn proof: àwọn hash Pedersen nínú Sapling àti Sinsemilla nínú Orchard. Àwọn commitment àti proof ló ń dá Àṣírí sílẹ̀; igi náà ni ohun tí a fi ń ṣàyẹ̀wò proof náà.
 
-### Àwọn Iṣẹ́ Hash tí a Wọ́pọ̀
+### Àwọn hash Búlọ́ọ̀kù
 
-Ọ̀pọ̀lọpọ̀ ìpele iṣẹ́ Hash ló wà. Àwọn àpẹẹrẹ díẹ̀:
+Nínú àwọn chain irú Bitcoin, akọlé Búlọ́ọ̀kù kọ̀ọ̀kan ní hash Búlọ́ọ̀kù tó ṣáájú, gbòngbò Merkle àwọn Ìṣípò Owó inú Búlọ́ọ̀kù náà, àmì àkókò, àfojúsùn ìṣòro àti nonce. A máa ń ṣe hash akọlé náà pẹ̀lú SHA-256 ìlọ́po méjì. Yíyí Búlọ́ọ̀kù àtijọ́ èyíkéyìí padà yóò yí gbogbo hash tó tẹ̀ lé e padà, èyí sì ni ohun tó mú kí chain má ṣeé yí padà ní ti gidi.
 
-- Algorithm Hashing Secure (**SHA-3**) 
-- Àlàyé Ìránṣẹ́ 5 (**MD5**) 
-- **BLAKE2b** - A lo ninu ìtújáde bọtini Zcash
+### Ẹ̀rí iṣẹ́: Equihash
 
-**Ìfihàn sí BLAKE2**: https://www.blake2.net
+Zcash mining ń lo Equihash, algoridimu ẹ̀rí iṣẹ́ tó nílò ìrántí púpọ̀, tí a gbé ka orí ìṣòro ọjọ́-ìbí tí a ṣàkóso lápapọ̀. Wo [Equihash: Ẹ̀rí Iṣẹ́ Àìbáramu Tí A Gbé Ka Orí Ìṣòro Ọjọ́-Ìbí Tí A Ṣàkóso Lápapọ̀](https://eprint.iacr.org/2015/946).
 
----
+## Kíkà síwájú
 
-### Àwọn lílo Hash Fun Awọn Iṣẹ́ Àgbáyé Gíga
-
-#### 1. Ìdènà Ìwà-bí-Ọlọ́run (Àwọn Àyẹ̀wò Ìwà-bí-Ọlọ́run Dátà)
-Àwọn àyẹ̀wò ìdúróṣinṣin dátà jẹ́ àpẹẹrẹ "Ìdúróṣinṣin Hashing". Wọ́n ń lò wọ́n láti ṣe àyẹ̀wò àwọn fáìlì dátà àti láti fún olùlò ní ìdánilójú pé ó tọ́.
-
-![Integrity Hashing example](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
-
-#### 2. Àwọn Igi Merkle (Àwọn Igi Hash)
-Igi **hash** tàbí **Merkle** ni a fi àwọn ẹ̀ka àti ewé ṣe tí a fi àmì ìkọ̀kọ̀ ti ìdènà dátà kan.
-
-![Merkle Tree diagram](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
-
-Àwọn igi Merkle jẹ́ àpẹẹrẹ ètò ìfọwọ́sowọ́pọ̀ **ìwé-àfọwọ́sọ**. A rí gbòǹgbò igi náà gẹ́gẹ́ bí ìfọwọ́sowọ́pọ̀ àti àwọn ewé tí a fihàn pé ó jẹ́ ara ìfọwọ́sowọ́pọ̀ àkọ́kọ́.
-
-Wọ́n ń fìdí àwọn dátà tí a tọ́jú tàbí tí a gbé sórí àwọn nẹ́tíwọ́ọ̀kì P2P múlẹ̀, wọ́n sì ń rí i dájú pé àwọn dátà tí a gbà láti ọ̀dọ̀ àwọn ẹlẹgbẹ́ wa kò yí padà.
-
-#### 3. Igi Ifaramo Akọsilẹ ni Zcash
-Nínú àwọn adágún Zcash **Sapling** àti **Orchard** tí wọ́n ní ààbò, a lo **Note Commitment Tree** láti rí i dájú pé àwọn ìṣòwò wúlò lòdì sí ìfohùnṣọ̀kan nígbàtí a fi olùránṣẹ́, olùgbà àti iye tí a jẹ pamọ́ pátápátá.
-
-#### 4. Signature Hash (Àwọn búlọ́ọ̀kù bíi Bitcoin)
-**SHA256** jẹ́ àpẹẹrẹ "Hash Ibuwọlu" tí a lò láti fi agbára mú kí gbogbo bulọọki nínú ẹ̀wọ̀n Bitcoin lágbára. Àwọn awakùsà máa ń lo hash ti bulọọki tẹ́lẹ̀ + Hash ti gbogbo ìṣòwò nínú bulọọki lọ́wọ́lọ́wọ́ (hashMerkleRoot) + Timestamp + ìṣòro àìròtẹ́lẹ̀ / nẹ́tíwọ́ọ̀kì fún àwọn bulọọki tuntun.
-
-![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
-
-#### 5. Equihash (Zcash Mining)
-**Equihash** ni algoridimu hashing tí a lò nínú mining Zcash. Àwọn Nẹ́tíwọ́ọ̀kì bíi Komodo & Horizen tún ń lò ó. Wo [Equihash](/zcash-tech/equihash) láti mọ bí àlọ́ náà ṣe ń ṣiṣẹ́ àti bí Zcash ṣe ń lò ó.
-
-**Equihash: Ẹ̀rí Iṣẹ́ Àìdọ́gba Tí Ó Dá Lórí Ìṣòro Ọjọ́ Ìbí Gbogbogbò** (Biryukov àti Khovratovich): https://eprint.iacr.org/2015/946
-
----
-
-### Kíkà Síwájú
-
-Láti kọ́ òye tó jinlẹ̀ nípa àwọn oríṣiríṣi iṣẹ́ hash àti àwọn lílò wọn tó ní í ṣe pẹ̀lú wọn, orísun tó dára gan-an nìyí: 
-https://en.wikipedia.org/wiki/Hash_function
-
----
-
-**Ìwé láti ọwọ́ ZecHub (@ZecHub)** 
-Ìfọ̀rọ̀wérọ̀ X àtilẹ̀bá: https://x.com/ZecHub/status/1621240109663227906  
-
----
-
-*A ṣe àkójọ ojú ìwé yìí láti inú ìfọ̀rọ̀wérọ̀ Zero to Zero Knowledge àtilẹ̀wá fún wiki ZecHub.*
+- [Iṣẹ́ hash (Wikipedia)](https://en.wikipedia.org/wiki/Hash_function)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): gbogbo àkójọpọ̀ náà
