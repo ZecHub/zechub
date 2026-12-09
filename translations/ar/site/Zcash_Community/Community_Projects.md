@@ -142,7 +142,7 @@ ZcashToCash (zcashto.cash) — من ZEC إلى Cash App أو Chime أو Monzo أ
 
 ## المستكشفات والبيانات ولوحات تحكم الشبكة
 
-### ZecBlock
+### ZecBlock (Konclave)
 مستكشف سلسلة الكتل لـ Zcash يضع الخصوصية أولاً (كان يُعرف سابقاً باسم CipherScan). بُني باستخدام Next.js 15 وTypeScript وRust/WASM. لا تكشف عمليات البحث بيانات الاستعلام الوصفية. واجهة معاد بناؤها تضم صفحة رئيسية قابلة للتخصيص وأسئلة وأجوبة للسلسلة (beta) ورسومًا بيانية قابلة للمشاركة وغير ذلك.  
 [زيارة](https://zecblock.com/)
 
@@ -313,11 +313,6 @@ DEX أصلية لـ Zcash تُدخل ZEC المحمي إلى DeFi Web3 عبر Wa
 [زيارة](https://zkoy.fun)
 
 ---
-
-### Konclave
-
-Zcash treasury collective built on FROST — group vault with split keys.  
-[زيارة](https://www.konclave.xyz)
 
 ## المنظمات والمختبرات
 

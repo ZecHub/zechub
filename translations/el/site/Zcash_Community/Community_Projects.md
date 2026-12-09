@@ -142,7 +142,7 @@ Bot Discord που παρέχει απρόσκοπτη και ασφαλή πρ�
 
 ## Explorers, δεδομένα και πίνακες ελέγχου δικτύου
 
-### ZecBlock
+### ZecBlock (Konclave)
 Blockchain explorer Zcash με προτεραιότητα στην ιδιωτικότητα (πρώην CipherScan). Χτισμένο με Next.js 15, TypeScript και Rust/WASM. Οι αναζητήσεις δεν διαρρέουν μεταδεδομένα ερωτημάτων. Ανασχεδιασμένη διεπαφή με προσαρμόσιμη αρχική σελίδα, ερωτήσεις και απαντήσεις για την αλυσίδα (beta), κοινοποιήσιμα διαγράμματα και πολλά άλλα.  
 [Επίσκεψη](https://zecblock.com/)
 
@@ -313,11 +313,6 @@ DEX εγγενές στο Zcash που φέρνει θωρακισμένα ZEC �
 [Επισκέψου](https://zkoy.fun)
 
 ---
-
-### Konclave
-
-Zcash treasury collective built on FROST — group vault with split keys.  
-[Επίσκεψη](https://www.konclave.xyz)
 
 ## Οργανισμοί και εργαστήρια
 

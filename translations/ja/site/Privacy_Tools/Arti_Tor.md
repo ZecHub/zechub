@@ -1,178 +1,81 @@
-![Tor logo](/content-images/_unavailable.svg)
+# Arti：RustにおけるTorクライアント
 
-# **Arti: Torの次世代クライアント（Client）Rust**
-![Atri Logo](/content-images/_unavailable.svg)
+Artiは、TorプロジェクトがRust向けに開発したTorクライアントの書き直しです。モジュール化され、組み込み可能で、本番環境で使用できるように設計されています。C実装と同じ匿名性プロトコルを備え、言語によるメモリ安全性も確保しています。
 
-**Arti** は、**Rust** プログラミング言語を使用して次世代の **Tor** クライアントを構築するための Tor Project の取り組みです。Arti はモジュール式で埋め込み可能かつ本番環境対応となるよう設計されており、**Tor** 匿名化プロトコルの、より安全で効率的な実装を提供します。**Arti バージョン 1.4.0** では、いくつかの重要な更新が導入されています。
+> **ステータス。** [Torプロジェクトの発表](https://blog.torproject.org/arti_2_6_0_released/)によると、最新リリースはArti 2.6.0（2026年9月1日）です。輻輳制御とCounter Galois Onion暗号化は、常に有効になりました。Artiを**リレー**として実行する機能はまだ開発中のため、現時点ではクライアントとしてのみ利用できます。**公式のビルド済みバイナリはありません**。以下の手順で、ソースからビルドしてください。
 
-- 強化された操作のための**新しい RPC インターフェース**。
-- **リレーサポート**に向けた準備作業。
-- **サービス側オニオンサービスのサービス拒否攻撃耐性**の改善。
+## ArtiをSOCKSプロキシとしてインストールして実行する
 
-このリリースは、Tor Project が Tor ユーザーおよびdeveloperに、より優れたセキュリティ、パフォーマンス、モジュール性を提供するための取り組みを継続するものです。
+<PointList>
 
+<PointItem n="1" title="Install Rust">
 
----
+[Rustのウェブサイト](https://www.rust-lang.org/)から動作するRustツールチェーンをインストールします（Windowsでは、[rustup](https://rustup.rs/)とVisual Studio Build Toolsを使用します）。次に、以下のコマンドで確認します。
 
-
-## **Arti クライアントのインストール**
-
-以下の手順に従って、システム上で **Arti** を SOCKS プロキシとしてインストールし、実行してください。
-
----
-
-### **ステップ 1: Rust 開発環境をセットアップする**
-
-ソースから Arti をビルドする前に、最新の安定版 **Rust** をインストールしておく必要があります。
-
-#### Rust をインストールするには:
-
-1. 公式の [Rust ウェブサイト](https://www.rust-lang.org/)にアクセスします。
-2. 使用しているオペレーティングシステム向けのインストール手順に従います。
-3. 次のコマンドを実行して、インストールを確認します。
-   
-   ```sh
-   rustc --version
-   ```
-
-これにより、システムに Rust の最新安定版がインストールされていることを確認できます。
-
-#### **Windows ユーザー向けノート（Note）**:
-- Rust は、ツールチェーンインストーラーである Windows の [**rustup**](https://rustup.rs/) を介してインストールできます。互換性のあるビルド環境もセットアップしてください（Windows では **Visual Studio Build Tools** が必要になる場合があります）。
-  
----
-
-### **ステップ 2: Arti リポジトリをクローンする**
-
-Arti クライアントの最新バージョンを取得するには、[**GitLab**](https://gitlab.torproject.org/tpo/core/arti) からリポジトリをクローンする必要があります。
-
-#### 手順:
-1. ターミナルを開きます（Windows ではコマンドプロンプト、PowerShell、または Git Bash）。
-2. 次のコマンドを実行してリポジトリをクローンします。
-   
-   ```sh
-   git clone https://gitlab.torproject.org/tpo/core/arti.git
-   ```
-4. 新しく作成された *arti* ディレクトリに移動します。
-   
-   ```sh
-   cd arti
-   ```
-
-これにより、Arti のソースコードがローカルマシンに取得されます。
-
----
-
-### **ステップ 3: Arti バイナリをビルドする**
-
-リポジトリをクローンしたら、Rust のパッケージマネージャーおよびビルドツールである **Cargo** を使用して Arti をビルドする必要があります。
-
-#### Arti をビルドするには:
-1. ターミナルで次のコマンドを実行します。
-   ```sh
-   cargo build --release
-   ```
-
-このコマンドは Arti コードをコンパイルし、本番環境向けに最適化します（*--release* フラグ）。バイナリは *target/release* ディレクトリに作成されます。
-
-#### コンパイル済みバイナリの場所:
-- ビルド後、Arti バイナリは次の場所に配置されます。  
-  ```sh
-  target/release/arti
-  ```
-
-このバイナリはターミナルから直接実行できます。
-
----
-
-### **ステップ 4: Arti SOCKS プロキシを実行する**
-
-Arti を SOCKS プロキシとして使用するには（インターネットトラフィックを Tor ネットワーク経由でルーティングします）、プロキシを起動する必要があります。
-
-#### SOCKS プロキシを起動するには:
-1. 次のコマンドを実行します。
-   ```sh
-   ./target/release/arti proxy -p 9150
-   ```
-
-このコマンドは、SOCKS トラフィックに Tor が使用するデフォルトポートである **ポート 9150** で、Arti を **SOCKS5 プロキシ**として起動します。
-
----
-
-### **ステップ 5: Arti を使用するようアプリケーションを設定する**
-
-Arti が SOCKS プロキシとして実行されたら、Tor ネットワーク経由でトラフィックをルーティングするために、アプリケーションを設定する必要があります。
-
-#### 手順:
-1. アプリケーションの設定（例: ウェブブラウザ、ターミナルアプリケーション）で、**プロキシ設定**を探します。
-2. **SOCKS5 プロキシ**を *localhost:9150* に設定します。
-
-これにより、アプリケーションからのすべてのトラフィックは、Arti を仲介として使用し、**Tor ネットワーク**経由でルーティングされます。
-
----
-
-## **Arti と Tor ネットワークの統合**
-
-以下は、Arti が Tor ネットワークと連携してどのように動作するかを示す簡略図です。
-
-
-```plaintext
-[Application] --(SOCKS5)--> [Arti SOCKS Proxy] --(Tor Protocol)--> [Tor Network]
+```sh
+rustc --version
 ```
 
-- **アプリケーション**は、**SOCKS5** プロトコルを使用して **Arti SOCKS プロキシ**に接続します。
-- その後、Arti は **Tor ネットワーク**と通信し、ネットワークを通過するトラフィックが匿名化されるようにします。
+</PointItem>
 
----
+<PointItem n="2" title="Clone the Arti repository">
 
-## **GitLab リポジトリと貢献**
+```sh
+git clone https://gitlab.torproject.org/tpo/core/arti.git
+cd arti
+```
 
-**Arti** の開発への貢献に関心がある場合は、コードを調べ、**GitLab** を通じて貢献できます。
+</PointItem>
 
-- **リポジトリリンク**: [Arti GitLab リポジトリ](https://gitlab.torproject.org/tpo/core/arti)
-- **リポジトリをクローンする**:
-  ```sh
-  git clone https://gitlab.torproject.org/tpo/core/arti.git
-  ```
+<PointItem n="3" title="Build the binary">
 
-### **フォークと貢献**:
-1. GitLab でリポジトリを**フォーク**します（GitLab アカウントが必要です）。
-2. フォークしたリポジトリをローカル環境にリンクします。
+```sh
+cargo build -p arti --release
+```
+
+バイナリは`target/release/arti`に作成されます。
+
+</PointItem>
+
+<PointItem n="4" title="Start the SOCKS proxy">
+
+```sh
+./target/release/arti proxy -p 9150
+```
+
+これにより、Artiがポート9150でSOCKS5プロキシとして起動します。このポートはTor Browserが使用するポートと同じです。
+
+</PointItem>
+
+<PointItem n="5" title="Point your applications at it">
+
+ブラウザーやその他のアプリケーションのプロキシ設定で、SOCKS5プロキシに`localhost:9150`を指定します。これにより、そのアプリケーションのトラフィックはTorネットワークを経由します。
+
+</PointItem>
+
+</PointList>
+
+## 仕組み
+
+```plaintext
+[Application] --(SOCKS5)--> [Arti SOCKS proxy] --(Tor protocol)--> [Tor network]
+```
+
+アプリケーションはSOCKS5経由でArtiと通信し、ArtiはTorネットワークと通信するため、送信時のトラフィックは匿名化されます。
+
+## 貢献する
+
+コードは[Arti GitLabリポジトリ](https://gitlab.torproject.org/tpo/core/arti)にあります。コードベースはまだ変更が続いているため、機能の追加に伴ってリファクタリングが行われることがあります。
+
+1. GitLabでリポジトリをフォークします（アカウントが必要です）。
+2. `_name_`を自分のGitLabユーザー名に置き換えて、フォークをリモートとして追加します。
+
    ```sh
    git remote add _name_ git@gitlab.torproject.org:_name_/arti.git
    git fetch _name_
-   ```
-   *_name_* を GitLab ユーザー名に置き換えます。
-
-3. 変更をフォーク先に**プッシュ**します。
-   ```sh
    git push _name_ main
    ```
 
-4. GitLab で**マージリクエスト（MR）**を作成します。
-   GitLab のフォーク内にあるマージリクエストセクションに移動します。
-   ```plaintext
-   https://gitlab.torproject.org/_name_/arti/-/merge_requests
-   ```
+3. フォークから`https://gitlab.torproject.org/_name_/arti/-/merge_requests`でマージリクエストを作成します。
 
-### **マージリクエストのガイドライン**:
-- **レビュー中にコミットをリベースおよびスカッシュしないでください**。
-- 必要に応じて、コミットの自動スカッシュには *fixup!* または *squash!* を使用してください。
-- レビューサイクル中にスカッシュするのではなく、**新しいコミットを追加する**ことを目指してください。
-
----
-
-### **追加ノート**:
-
-- **ビルド済みバイナリ**: 現時点で、**Arti** は公式のビルド済みバイナリを提供していません。上記の説明どおり、ソースからクライアントをビルドする必要があります。
-- **Rust の知識**: Arti に貢献する場合、コードベースは現在も進化しており、新機能が追加されるにつれて変更やリファクタリングが行われる可能性があることに注意してください。
-
----
-
-
-
-プロジェクトへの貢献に関心がある場合は、コードを確認し、リポジトリをフォークして、マージリクエストを提出してください。詳細情報、更新、トラブルシューティングについては、[Arti GitLab リポジトリ](https://gitlab.torproject.org/tpo/core/arti) を参照してください。 
-
-**Arti** をお楽しみください。ハッキングを楽しんでください！
-
----
+レビュー中は、リベースやスカッシュをせず、新しいコミットを追加してください。必要に応じて`fixup!`または`squash!`コミットを使用すると、後で自動的にスカッシュできます。

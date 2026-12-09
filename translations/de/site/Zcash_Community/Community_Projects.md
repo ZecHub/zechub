@@ -142,7 +142,7 @@ Eine reine Beobachtungs-Desktop-Wallet für Einzelpersonen und Organisationen, d
 
 ## Explorer, Daten und Netzwerk-Dashboards
 
-### ZecBlock
+### ZecBlock (Konclave)
 Datenschutzorientierter Zcash-Blockchain-Explorer (früher CipherScan). Erstellt mit Next.js 15, TypeScript und Rust/WASM. Abfragen geben keine Metadaten preis. Überarbeitete Oberfläche mit anpassbarer Startseite, Chain-Q&A (Beta), teilbaren Diagrammen und mehr.  
 [Besuchen](https://zecblock.com/)
 
@@ -313,11 +313,6 @@ Ein Partyspiel im Stil von Werwolf für Gruppen im selben Raum. Die Spieler tret
 [Besuchen](https://zkoy.fun)
 
 ---
-
-### Konclave
-
-Zcash treasury collective built on FROST — group vault with split keys.  
-[Besuchen](https://www.konclave.xyz)
 
 ## Organisationen & Labs
 

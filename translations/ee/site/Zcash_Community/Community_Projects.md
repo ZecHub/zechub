@@ -142,7 +142,7 @@ Desktop gakotoku si kpɔna ko, si woɖo na amewo kple habɔbɔwo si hiã be woak
 
 ## Didiƒeawo, Data, Kple Network Ƒe Ɖoɖowo Ƒuƒopéwo
 
-### ZecBlock
+### ZecBlock (Konclave)
 ɣaɣla-gbãtɔ Zcash blockchain ƒe didiƒe (tsã nye CipherScan). Woɖoe kple Next.js 15, TypeScript, kple Rust/WASM. Didiwo mele query metadata ɖem fia o. Interface yeye si woɖo wòŋu, kple home page si wòate ŋu atrɔ, ɖoɖonu ƒe Q&A (beta), chart siwo woate ŋu ama ame, kple bubuawo.  
 [Yi nàkpɔ](https://zecblock.com/)
 
@@ -313,11 +313,6 @@ Fefe aɖe si le abe Werewolf ene na ƒuƒoƒo siwo le xɔ ɖeka me. Fefelawo dea
 [Yi ɖa kpɔe](https://zkoy.fun)
 
 ---
-
-### Konclave
-
-Zcash treasury collective built on FROST — group vault with split keys.  
-[Kpɛ](https://www.konclave.xyz)
 
 ## Habɔbɔwo Kple Labs
 

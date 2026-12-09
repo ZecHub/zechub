@@ -1,84 +1,58 @@
-# Atọ́nà fún olùgbèrú hackathon ZecHub
+# ZecHub Ìtọ́sọ́nà fún àwọn tó ń kọ́ ní Hákátọ́nì (hackathon)
 
-## TL;DR
+Ìwé ìtọ́sọ́nà kúkúrú fún kíkọ́ ohun kan tí àwọn ènìyàn yóò lò. A kọ ọ́ fún àwọn tó ń kọ́ ohun àkọ́kọ́ wọn tí wọ́n ń kópa nínú Hákátọ́nì ZecHub tàbí Zcash, àwọn Olùdàgbàsókè Sọ́fítíwè láti inú àwọn àyíká mìíràn tí wọ́n ṣẹ̀ṣẹ̀ ń kọ́ nípa Zcash, àti ẹnikẹ́ni tó fẹ́ sọ iṣẹ́ akanṣe Hákátọ́nì di ohun tó máa wà pẹ́.
 
-- Mọ ìdí tí o fi ń kọ́lé kí o tó ṣe é, àǹfààní rẹ̀ ju ti dídíjú lọ.
-- Má ṣe sọ nǹkan di bàbàrà, èrò kékeré tó bá ti ṣẹ dáadáa sàn ju èyí tí kò tíì parí lọ.
-- Kọ́ ìsọ̀rí-ìmọ̀ Zcash ní pẹrẹu, ó jẹ apá tó ga jùlọ nínú òpó náà.
-- Ti ohun elo rẹ ba gbe owo, o gbọdọ ṣiṣẹ lori mainnet, kọ lori testnet, lẹhinna fi idi rẹ mulẹ lori maintet
-- Àwọn ìwé tó wà lórí ẹ̀rọ àti àfihàn ohun tí wọ́n ń lò lè ṣe pàtàkì ju ọjà fúnra rẹ̀ lọ.
-- Ìdẹ́yẹ̀wò ni ibì kan tí o ti ń bẹ ìbẹ̀rè, ó máa n gbé orúkọ rẹ kalè àti ṣílẹkùn fún ọ láwùjọ.
+## Kí o tó bẹ̀rẹ̀ sí í kọ́
 
-<br/>
+### Bẹ̀rẹ̀ pẹ̀lú ìdí
 
-## Ta ni èyí wà fún?
+Kí o tó ṣí ẹ̀rọ àtúnṣe kóòdù rẹ, mọ ìṣòro tí o ń yanjú àti ìdí tí ẹnikẹ́ni fi yẹ kó bìkítà nípa rẹ̀. Ọ̀nà ìdánwò tó dára rọrùn: tí ohun tí o ń kọ́ kò bá sí, ṣé ẹnikẹ́ni yóò ṣàárò rẹ̀? Kọ ohun tí ìwọ fúnra rẹ yóò lò. Àṣírí (privacy) ni ìdí tí Zcash fi wà, nítorí náà, lóye ìdí tí Àṣírí fi ṣe pàtàkì sí àwọn ènìyàn tí o ń kọ́ fún, kí èyí sì darí gbogbo iṣẹ́ akanṣe náà.
 
-- Awọn oludasile igba akọkọ ti o wọ inu ZecHub tabi Zcash hackathon kan
-- Awọn oludagbasoke lati awọn agbegbe miiran ti o jẹ tuntun si Zcash
-- Ẹnikẹni ti o ba fẹ lati yi iṣẹ akanṣe hackathon kan pada si nkan to pẹ.
+### Kọ́ nípa stack náà kọ́kọ́
 
-<br/>
+Ìyàlẹ́nu tí ó wọ́pọ̀ jù lọ fún àwọn tó ń kọ́ láti inú àwọn chain mìíràn ni pé ó gba àkókò láti kọ́ nípa àwọn amáyédẹrùn Zcash, kì í ṣe nípa kóòdù. Fún ara rẹ ní àkókò láti lóye bí àwọn apá náà ṣe so pọ̀ kí o tó ṣe àwòrán ètò rẹ. Bẹ̀rẹ̀ pẹ̀lú stack àkọ́kọ́, èyí tí wọ́n sábà máa ń pè ní Z sí agbára kẹta: zebrad, sáfà kékeré kan, àti Àpò Owó (wallet). Lẹ́yìn náà, mọ àwọn Àwọn Irinṣẹ́ Olùdàgbàsókè Sọ́fítíwè dáadáa:
 
-## Bẹ̀rẹ̀ nípa ìdí tó fi rí bẹ́ẹ̀.
+1. Ka ojú-ìwé àwọn Olùdàgbàsókè Sọ́fítíwè lórí wiki ní [zechub.wiki/developers](https://zechub.wiki/developers), ó ni a ṣe é gẹ́gẹ́ bí ibi àkọ́kọ́ tí a dámọ̀ràn
+2. Ṣàyẹ̀wò zingolib àti zingo-cli, àwọn ìpè inú rẹ̀ sì bo ọ̀pọ̀lọpọ̀ ohun tí iṣẹ́ akanṣe nílò káàkiri àwọn ẹ̀ka
+3. Wo librustzcash àti Àpò Owó ìtọ́kasí ZODL fún àwọn ohun ìkọ́lé ìpele kékeré
+4. Fún iṣẹ́ akanṣe FROST, lo Zcash Foundation's frostd àti frost-core láti crates.io, kí o sì lo AI láti ràn ọ́ lọ́wọ́ pẹ̀lú àwọn ìtumọ̀, bí ó tilẹ̀ jẹ́ pé lílo FROST lọ́nà ààbò ṣì nílò ìsapá àti àkókò gidi
 
-Before you open your editor, know what problem you are solving and why anyone would care. A good test is simple: if the thing you are building did not exist, would anyone miss it? Build something you would use yourself. Privacy is the reason Zcash exists, so understand why privacy matters to the people you are building for, then let that shape the whole project.
+### Lóye ohun tí mainnet túmọ̀ sí
 
-<br/>
+Àwọn ẹ̀ka díẹ̀ nílò kí ètò rẹ bá mainnet Zcash lò pọ̀. Ní ti gidi, èyí túmọ̀ sí pé iṣẹ́ akanṣe rẹ, tàbí ẹnì kan tó ń lò ó, títí kan aṣojú AI, ń fi owó gidi ránṣẹ́ sí mainnet tàbí ń gba a níbẹ̀, tàbí pé ó ń kọ́ àti mú àwọn irinṣẹ́ tó mú kí èyí ṣeé ṣe sunwọ̀n sí i. Tí ètò rẹ bá ń ṣe Ìṣípò Owó (transaction), o gbọ́dọ̀ fi wọ́n hàn lórí mainnet nínú ìfìdíwọ̀lé iṣẹ́ rẹ.
 
-## Mọ ìdìpọ̀ náà lákọ̀ọ́kọ́.
+Kọ́ lórí testnet nígbà tí o bá ń ṣe àgbékalẹ̀ rẹ. Iṣẹ́ lórí mainnet ná ZEC gidi, iye owó náà yóò sì máa ga sí i bí àkókò ti ń lọ, nítorí náà testnet ni ibi tí a dámọ̀ràn fún ṣíṣe àtúnṣe léraléra. Yí padà sí mainnet fún proof ìkẹyìn. Fi ohun kan sọ́kàn nígbà tí o bá ń ṣe àwòrán bí ètò rẹ yóò ṣe ṣiṣẹ́: nígbà tí owó bá dé sí Àdírẹ́sì Kírípítò tí a dáàbò bò (shielded address), Àpò Owó rẹ gbọ́dọ̀ ṣàyẹ̀wò kí ó sì rí i kí a tó lè ná a, ìṣàyẹ̀wò náà sì máa gba àkókò díẹ̀. Fi ìdúró kúkúrú yẹn sínú ètò rẹ dípò kí o rò pé owó tó dé ti ṣetán fún lílò lẹ́sẹ̀kẹsẹ̀.
 
-The most common surprise for builders from other chains is the learning curve for Zcash infrastructure, not the coding. Give yourself time to understand how the pieces fit before you design your app. Start with the core stack, often called Z to the third: zebrad, a light server, and a wallet. Then get familiar with the developer tools:
+## Nígbà tí o bá ń kọ́
 
-1. Ka ojúewé olùgbéejáde lórí wiki ní: [zechub.wiki/àwọn olùdàgbàsókè](https://zechub.wiki/developers), ibẹ̀ ni wọ́n ti kọ́kọ́ dá dúró.
-2. Ṣawari zingolib ati awọn zingo-cli, ti o ni ipe bo julọ ohun ti a ise agbese nilo kọja orin
-3. Wo librustzcash àti àkájọ owó ZODL fún àwọn ohun èlò ìkọ́lé tí ó wà ní ipele tó kéré jùlọ.
-4. Fun iṣẹ akanṣe FROST, lo frostd ti Zcash Foundation ati Frost-core lati crates.io, ki o si gbekele AI fun iranlọwọ pẹlu awọn itumọ, botilẹjẹpe lilo FROST ni aabo tun gba igbiyanju gidi ati akoko
+### Jẹ́ kí ó rọrùn
 
-<br/>
+Èrò rírọrùn tí a ṣe dáadáa ti borí èrò dídíjú lọ́pọ̀ ìgbà. Àwọn adájọ́ ti rí ìmọ̀ràn ìpìlẹ̀ kan borí iṣẹ́ akanṣe kan tó ní ìfẹ́-ọkàn ìmọ̀-ẹ̀rọ tó pọ̀ jù nínú ìṣẹ̀lẹ̀ kan náà, nítorí ó yanjú ìṣòro gidi, ó sì rọrùn láti lóye. Gba iṣẹ́ díẹ̀ ju bí o ṣe rò pé o lè parí lọ. Àwọn àṣìṣe tó ń ná àwọn tó ń kọ́ ẹ̀bùn ni àìfiyèsí sí kúlẹ̀kúlẹ̀, fífi iṣẹ́ tó pọ̀ jù sínú ètò, àti fífi ìwádìí sílẹ̀. Jẹ́ kí iṣẹ́ akanṣe rẹ rọrùn láti lóye àti láti ṣiṣẹ́, láti inú èrò pàtàkì títí dé àṣẹ àkọ́kọ́.
 
-## Mọ ohun tí mainnet túmọ̀ sí.
+### Yan ẹ̀ka tí kò kún fún olùdíje
 
-Several tracks require your app to interact with Zcash mainnet. In practice this means your project, or someone using it, including an AI agent, sends or receives real funds on mainnet, or it builds and improves the tools that make this possible. If your app makes transactions, you must demonstrate them on mainnet in your submission.
+Tí o bá fẹ́ díje tí kò kún fún olùdíje, àwọn ẹ̀ka tó le jù sábà ní àwọn tó ń kópa díẹ̀ nítorí pé kò pọ̀ ní àwọn tó ń gbìyànjú wọn. Ẹ̀ka Accounting jẹ́ àṣàyàn tó dára fún àwọn olùbẹ̀rẹ̀ tí wọ́n fẹ́ yẹra fún iṣẹ́ Ìṣípò Owó on-chain. FROST lágbára, a kò sì lò ó tó, ó sì lè jẹ́ ìpìlẹ̀ tó dára fún iṣẹ́ akanṣe kan. Àwùjọ kò sọ ohun tí o gbọ́dọ̀ kọ́, nítorí náà, lílo irinṣẹ́ tó lágbára tí àyíká ti ní tẹ́lẹ̀ dípò kí o bẹ̀rẹ̀ láti òfo jẹ́ ìgbésẹ̀ ọlọ́gbọ́n.
 
-Build on testnet while you develop. Mainnet activity costs real ZEC and will only get more expensive over time, so testnet is the recommended place to iterate. Switch to mainnet for the final proof. Keep one detail in mind as you design your flow: when funds arrive at a shielded address, your wallet has to scan and find them before they can be spent, and that scan takes a little time. Build that short wait into your app rather than assuming incoming funds are ready to use straight away.
+### Ṣẹ́gun àkókò àkọ́kọ́ ti ìṣẹ́jú-àáyá 30
 
-<br/>
+Àwọn olùṣàyẹ̀wò máa ń ní èrò tó lágbára ní kíákíá, nítorí náà, ìfihàn, kókó ọ̀rọ̀ àti àwòrán ní ipa pàtàkì, pẹ̀lú bí ojútùú rẹ ṣe jẹ́ tuntun. Àkọsílẹ̀ àti ìfihàn tó ṣe kedere kì í ṣe ohun tí a ń fi sílẹ̀ fún ìkẹyìn. Sísọ èrò rẹ nígbà míì ṣe pàtàkì ju èrò náà fúnra rẹ lọ, nítorí tí kò bá sí ẹni tó lóye ohun tí o kọ́, kò lè ṣe àṣeyọrí. Ìdájọ́ sábà máa ń wọn ìjìnlẹ̀ ìmọ̀-ẹ̀rọ, ìrírí olùlò, ìpilẹ̀ṣẹ̀ àti ìwúlò rẹ̀ ní ti gidi dọ́gba, àkọsílẹ̀ tó dára sì ń mú gbogbo wọn lágbára sí i.
 
-## Má ṣe jẹ́ kí nǹkan le koko jù.
+## Lẹ́yìn Hákátọ́nì
 
-A simple, well-executed idea has beaten a complex one many times. Judges have watched a basic concept win over a more technically ambitious project in the same event, because it solved a real problem and was easy to understand. Take on less than you think you can finish. Overlooking details, scoping too big, and skipping research are the mistakes that cost builders prizes. Make your project easy to understand and easy to run, from the core concept to the first command.
+Gígun ìpele kì í ṣe òpin ọ̀nà. Ó ń mú àkójọpọ̀ iṣẹ́ àti orúkọ rere rẹ pọ̀ sí i, ó ń ṣí àwọn àǹfààní sílẹ̀ nínú àwùjọ, ó sì lè yọrí sí owó ìnáwó nípasẹ̀ àwọn àbá iṣẹ́.
 
-<br/>
+1. Tẹ̀síwájú pẹ̀lú iṣẹ́ akanṣe tó lágbára gẹ́gẹ́ bí àbá iṣẹ́ sí ZecHub DAO tàbí Zcash Community Grants, pẹ̀lú ètò ọ̀nà, àwọn ibi-àfojúsùn àti àlàyé ìdí tí ìnáwó fi yẹ
+2. Máa ṣiṣẹ́ takuntakun nínú àwùjọ lórí forum, Discord àti X
+3. Darapọ̀ mọ́ àwọn ìpàdé Arborist R and D, fi àwọn èrò ránṣẹ́, kí o sì béèrè fún ìdáhùn
+4. Máa kọ́ síwájú bó tilẹ̀ jẹ́ pé o kò ṣẹ́gun, kí o sì máa ṣọ́ra fún Hákátọ́nì tó kàn
 
-## Gba ọ̀ọ́dúnrún ìṣẹ́jú àkọ́kọ́.
+## Àwọn ojú-ìwé tó jọmọ́
 
-àwọn olùṣirò máa ń ṣe àgbéjáde tó lágbára ní kíákíá, nítorí náà ìfọwọ́sọ̀rọ̀, àkòrí àti àwòrán yóò gbé ọlá ńlá lọ pẹlú bí ojútùú rẹ ti jẹ tuntun. ìwé-ìwé àti èsì ìdánilẹ́kọ̀ọ́ tí ó mọye kì í ṣe ohun téèyàn fi n ronú lẹ́yìn ìgbà yẹn. sísọ èrò tìrẹ nígbà míì le ju ìmọ̀ràn fúnra ẹ̀ lọ, torí pé kò sí ẹni to bá lóye ohun tí o kọ ni ò lè ṣàṣeyọrí. ìdájọ́ sábà máa ń mú àdéhùn wà láàárín jíjìn nínú iṣẹ́ ọnà, ìrírí oníṣe, ìwà abẹ́dàáwọ́gbà, àti àǹfààní ṣíṣe pàtàkì, àkọsílẹ̀ alágbára sì máa ń gbé gbogbo wọn ga.
+- [Àwọn Ohun Èlò fún Àwọn Olùdàgbàsókè Sọ́fítíwè](/developers) - ibi àkọ́kọ́ fún àwọn tó ń kọ́ Zcash
+- [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node) - nódù tó wà ní ìpìlẹ̀ stack náà
+- [FROST](/zcash-tech/frost) - àwọn àmì-ìfọwọ́sí ààlà fún àwọn iṣẹ́ akanṣe tó ní ìpele gíga
 
-<br/>
 
-## Wo àwọn òpó tó le jù, tí kò sì nípọn.
+<small>A ṣe ìtọ́sọ́nà yìí láti inú àwọn ìmọ̀ tí àwọn olùkópa pàtàkì ZecHub squirrel, Dismad àti Tron pín.</small>
 
-If you want less crowded competition, the harder tracks often have fewer entries simply because fewer people attempt them. The Accounting track is a good option for beginners who want to avoid on-chain transaction work. FROST jẹ́ alágbára àti tí wọn kò lò ó dáadáa, ó sì ń ṣe ìpìlẹ̀ tó lágbára fún iṣẹ́ kan. Ẹgbẹ́ ò sọ ohun ti wọ́n fẹ́ kọ́, nítorí náà kíkọ́lé lórí ọ̀nà àkànṣe tí ètò ìjìnlẹ̀ ní dípò láti bẹ̀rẹ̀ látorí ẹyọ ni ìgbésẹ̀ ọlọgbọ́n.
-
-<br/>
-
-## Lẹ́yìn ìṣẹ̀lẹ̀ hackathon náà,
-
-Gbígba kì í ṣe òpin ọ̀nà.Gbigba ń kọ́ ẹrù àti orúkọ rere rẹ, ó ṣí ilẹ̀kùn nínú àwùjọ, ó sì lè yọrí sí ìfún-ni lówó nípasẹ̀ àwọn àbájáde ètò ìdánwò.
-
-1. Mu iṣẹ akanṣe ti o lagbara siwaju bi imọran si ZecHub DAO tabi Awọn ẹbun Agbegbe Zcash, pẹlu iwe-ọna kan, awọn ami pataki ati iṣiro isunawo.
-2. Dúró ní ìgbòkègbodò nínú àwùjọ lórí ìkànnì, Discord àti X.
-3. Darapọ mọ awọn ipade R ati D Arborist, fi imọran ranṣẹ, ki o beere fun esi.
-4. Tẹ́ ẹ bá ń kọ́lé, bí o kò tilẹ̀ borí, kí o sì máa wò fún ìdíje hackathon tó kàn.
-
-<br/>
-
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
-
-- [Àwọn Ìpèsè fún Oníṣètò](https://zechub.wiki/developers) - ibudo akọkọ fun awọn oludasile Zcash
-- [Zebra Ìkànnì Pípéye](https://zechub.wiki/zcash-tech/zebra-full-node) - ìsọ̀rí ní ẹ̀bá òpó náà.
-- [FROST](https://zechub.wiki/zcash-tech/frost) - àwọn ìwé àṣẹ tó wà ní ìlà fún àwọn iṣẹ́ tí ó ti lọ síwájú
-
-<br/>
-
-<small>This guide was shaped by insights from ZecHub core contributors squirrel, Dismad, and Tron.</small>
+<small>A ṣe ìtọ́sọ́nà yìí láti inú àwọn ìmọ̀ tí àwọn olùkópa pàtàkì ZecHub squirrel, Dismad àti Tron pín.</small>

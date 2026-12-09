@@ -124,6 +124,7 @@
   "Zcash_Tech/Detecting_Shielded_Payments.md": "Mendeteksi pembayaran terlindungi: biaya pemindaian",
   "Zcash_Tech/Equihash.md": "Equihash",
   "Zcash_Tech/FROST.md": "FROST",
+  "Zcash_Tech/FROST_Escrow.md": "FROST Escrow 2-dari-3",
   "Zcash_Tech/FROST_Threshold_Custody.md": "FROST & Kustodi Threshold untuk ZEC Terlindungi",
   "Zcash_Tech/Full_Nodes.md": "Full Node",
   "Zcash_Tech/Halo.md": "Halo",
