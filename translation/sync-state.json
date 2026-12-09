@@ -725,7 +725,7 @@
       "src_commit": "5af2d71ddf210b6397ff9a8dd3c9504fb0595b31",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+linkrepair+handlefix",
+      "tool": "gt-static+linkrepair+handlefix+handlefix2",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -789,7 +789,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix+linkrepair",
+      "tool": "gt-static+handfix+linkrepair+handfix2",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -6507,7 +6507,7 @@
       "src_commit": "d8ba95ff8f07a57f9c397b9645739729766f8a9c",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+protectedterms",
       "edited": false
     },
     "Using_Zcash/Zcash_Mining_Pools.md": {
@@ -7371,7 +7371,7 @@
       "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+protectedterms",
       "edited": false
     },
     "Zero_to_Zero_Knowledge/Lelantus.md": {
