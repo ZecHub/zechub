@@ -4,8 +4,8 @@
 
 # Raspberry Pi 4でZebraを実行するためのガイド
 
-このガイドは廃止されました。手順が現在のZebraのセットアップ方法に合わなくなっています。Zebraでは、zcash.confファイルではなく、zebrad generateコマンドで作成するTOML設定ファイルを読み込みます。
+このガイドは置き換えられました。手順は現在のZebraのセットアップ方法に合わなくなっています。Zebraはzcash.confファイルではなく、zebrad generateコマンドで作成するTOML設定ファイルを読み込みます。
 
-代わりに、メンテナンスされているこちらのガイドをご利用ください: [Pi 4でフルノード（Full Node）を実行する（Raspberry、Zebra + Zallet）](/guides/raspberry-pi-4-full-node)。
+代わりに、メンテナンスされているガイドを使用してください：[Raspberry Pi 4でフルノードを実行する（Zebra + Zallet）](/guides/raspberry-pi-4-full-node)。
 
 Zebra自体の要件、設定、ポートについては、[Zebraフルノード](/zcash-tech/zebra-full-node)をご覧ください。
