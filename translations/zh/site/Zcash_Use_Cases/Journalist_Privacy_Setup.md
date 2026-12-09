@@ -1,140 +1,75 @@
-# <img src="/content-images/journalist-host-profession-interview-svg-2eb63ae5c9.svg" width="24" height="24" alt="Journalist icon"/> 使用 Zcash 的记者隐私[privacy]设置
+# 记者隐私设置指南 Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  初学者 - 7 分钟
-</span>
+<span>中级 - 8 分钟</span>
 
-## TL;DR
+开展敏感工作时收取和支付款项，不留下谁在何时向谁支付了多少的公开记录。本指南适用于记者、调查人员、活动人士，以及任何付款可能暴露消息来源或项目的人。
 
-- 所有交易[transaction]均使用屏蔽[shielded]地址[address]
-- 切勿公开暴露钱包[wallet]身份
-- 通过避免可追踪的支付[payment]来保护信息源
-- 谨慎使用备忘录[memo]进行安全通信
+> 屏蔽 Zcash会隐藏 blockchain 上的支付详情。但它不会隐藏你在网络上的身份、交易所掌握的关于你的信息，也不会隐藏你设备上的内容。依赖它之前，请先阅读下方的限制。
 
-<br/>
+## 为什么透明加密货币不适合敏感工作
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 适用对象
+在透明 blockchain 上，任何知道你某个地址的人都能追踪资金流向：谁向你支付、你向谁支付、何时支付以及支付了多少。对记者来说，这可能会让对手找到消息来源、自由职业者或客户。屏蔽 Zcash payments会加密发送方、接收方和金额，因此链上的观察者无法得知这些信息。
 
-- 记者
-- 调查人员
-- 活动人士
-- 处理敏感支付的高风险个人
+## 屏蔽无法保护什么
 
+- **你的网络位置。** 你的钱包会连接到服务器进行同步，服务器可能会看到你的 IP 地址。可以考虑通过 Tor或可信的 VPN 路由钱包流量。
+- **你的交易所账户。** 需要验证身份的交易所知道你何时存入或提取 ZEC，以及金额是多少。
+- **你的设备。** 任何能使用你已解锁的手机或电脑，或拿到你恢复短语的人，都能看到你的钱包。
+- **你在链下说的话。** 发布有关某笔支付的内容，或公开确认这笔支付，都会将你与其关联起来。
 
-<br/>
+## 你需要准备什么
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 问题所在
+- 一个支持屏蔽 Zcash的钱包。请参阅 [钱包目录](/wallets)。
+- 一个 blockchain 之外的安全通信渠道，例如端到端加密的即时通信应用。
+- 一台使用强密码保护的设备，以及一份经过加密的恢复短语备份。
 
-记者面临：
-- 监控
-- 信息源暴露风险
-- 对手进行的财务追踪
+## 设置方法
 
-使用透明[transparent]加密货币可能会暴露：
-- 谁向你付款
-- 你向谁付款
-- 付款时间和金额
+### 第 1 步：使用专用钱包
 
-<br/>
+仅将一个钱包用于敏感工作。不要将它与个人消费混用，也不要在它与和你本人身份相关联的钱包之间转移资金。
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 为什么选择 Zcash？
+### 第 2 步：只在屏蔽地址上进行交易
 
+使用带有屏蔽接收方的统一地址，并仅在屏蔽地址之间发送。任一端使用透明交易，都会将金额暴露在公开链上。
 
-Zcash 提供：
-- 强大的财务隐私
-- 对敏感交易的保护
-- 降低将记者与信息源关联的风险
+### 第 3 步：谨慎向消息来源支付
 
-<br/>
+- 从你的屏蔽余额向消息来源的屏蔽地址发送。
+- 为每个人使用一个新地址，这样一笔支付就不会与另一笔关联起来。
+- 避免使用规律的时间安排和金额，以免日后被识别出来。
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 你需要什么
+### 第 4 步：备忘录内容保持中性
 
-- 支持屏蔽功能的 Zcash 钱包
-- 安全通信渠道（在 blockchain[blockchain] 之外）
-- 操作纪律
+备忘录经过加密，但任何持有收款方钱包或 viewing key 的人都能读取。切勿在备忘录中写入姓名、地点或敏感详情。如果需要备注，请使用中性的内容。
 
-<br/>
+### 第 5 步：做好安全防范
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 分步指南
+- 不要在钱包中留下你的身份信息：不要使用与该地址关联的姓名、电子邮件或用户名。
+- 不要公开确认或讨论支付。
+- 通过安全渠道商定支付详情，而不是通过 blockchain。
+- 离线备份恢复短语，并将其存放在远离设备的地方。
 
+## 应避免的常见错误
 
-### 第 1 步：创建专用钱包
+- **使用透明地址。** 金额和交易历史会公开。
+- **多个消息来源共用一个地址。** 这会将这些支付关联起来。
+- **在备忘录中填写敏感数据。** 任何能访问钱包的人都可以读取。
+- **将钱包与公开身份关联起来。** 一条公开帖文就可能破坏你的隐私。
+- **直接从已验证身份的交易所为钱包注资。** 交易所可以看到资金的去向。
 
-- 仅将一个钱包用于敏感工作
-- 不要与个人交易混用
+## 相关内容
 
-### 第 2 步：仅使用屏蔽地址
+- [谁能看到你的 Zcash payment](/start-here/who-can-see-your-zcash-payment)
+- [在不关联身份的情况下发送资金](/zcash-use-cases/send-money-without-linking-identity)
+- [钱包](/wallets)
 
-- 始终使用 z-address 进行交易
-- 完全避免透明交易
+## 进度
 
+**第 8 步，共 8 步**
 
-### 第 3 步：保护向信息源的支付
+你已完成推荐路径，并了解如何在实际情况下私密地使用 Zcash。
 
-如果向信息源支付：
-- 使用屏蔽交易（z → z）
-- 避免可预测的时间模式
-- 不要重复使用地址
+## 下一步
 
-
-### 第 4 步：谨慎使用备忘录
-
-- 不要在备忘录中包含敏感信息
-- 如有需要，请使用中性或编码的引用
-
-
-### 第 5 步：保持操作安全
-
-- 避免将钱包与你的身份关联
-- 不要公开确认交易
-- 使用独立渠道进行通信
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 应避免的常见错误
-
-- 使用透明地址  
-- 在不同信息源之间重复使用地址  
-- 在备忘录中包含敏感数据  
-- 将钱包与公开身份关联  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 结果
-
-你可以：
-- 保护你的信息源
-- 降低监控风险
-- 在敏感工作中维护财务隐私
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 相关内容
-
-- [谁能看到你的 Zcash 支付](/start-here/who-can-see-your-zcash-payment)
-- [无需关联身份即可转账](/zcash-use-cases/send-money-without-linking-identity)
-
- <br/>
-
-## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="celebration icon"/> 完成
-
-**第 6 步，共 6 步 — 已完成**
-
-你已达到使用 Zcash 的最高级别。
-
-你现在理解了：
-- 私密交易
-- 身份保护
-- 操作安全
-
-<br/> 
-
-## 下一步是什么？
-
-- [前往主页](/)
-- [探索开发者[developer]路径](/developers)
-- [为 ZecHub 做出贡献](/contribute/help-build-zechub)
-
-<br/>
+- [探索所有用例](/zcash-use-cases/about)
