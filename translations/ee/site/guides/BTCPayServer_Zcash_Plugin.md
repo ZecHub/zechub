@@ -28,7 +28,7 @@ Mɔfiame sia ƒo nu tso **Zcash plugin 2.0.0**, si do go le **30 November 2026**
 
 ## Ɣaɣla kple ga ƒe dzikpɔkpɔ
 
-Zcash ƒe fexexe si nye ɣaɣla [shielded] blibo la ɣla ametɔ, ame si xɔe, kple ga si wotrɔ la le dukɔ blibo ƒe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe nukpɔlawo gbɔ. Gaɖoɖo [transaction] la gale gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la dzi, eye nyati siwo abe eƒe adzɔ [fee] ene gale kɔ. Fexexe si wɔ kple gaɖoƒe ƒe dzesi [address] nuwo ƒe ʋuʋuɖi [transparent] aɖe fia nyati le nuwo ƒe ʋuʋuɖi ƒe akpa ma dzi. Kpɔ [Zcash ƒe gaɖoɖo ƒe ŋutilã](https://zodl.com/anatomy-of-zcash/).
+Zcash ƒe fexexe si nye ɣaɣla [shielded] blibo (Zcash payment) la ɣla ametɔ, ame si xɔe, kple ga si wotrɔ la le dukɔ blibo ƒe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] ƒe nukpɔlawo gbɔ. Gaɖoɖo [transaction] la gale gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la dzi, eye nyati siwo abe eƒe adzɔ [fee] ene gale kɔ. Fexexe si wɔ kple gaɖoƒe ƒe dzesi [address] nuwo ƒe ʋuʋuɖi [transparent] aɖe fia nyati le nuwo ƒe ʋuʋuɖi ƒe akpa ma dzi. Kpɔ [Zcash ƒe gaɖoɖo ƒe ŋutilã](https://zodl.com/anatomy-of-zcash/).
 
 Ɣaɣlaɖoɖo mena nyati si asitsalawo tsɔ na fiadu la vanɔ o. Asitsala la ka nya si woda kple fexexe ƒe nyatiwo; checkout server kple dɔwɔƒe bubu siwo kpɔa eƒe web ƒe zɔzɔ hã kpɔa wɔnawo ŋutɔ. Lé asi na asitsala ƒe recordwo abe ale si nèle asi lem na fexexe ƒe data ene.
 

@@ -90,7 +90,7 @@ ZEC که از صرافی خریده‌اید، اغلب به یک آدرس شف�
 
 ## صفحه‌های مرتبط
 
-- [چه کسی می‌تواند پرداخت Zcash شما را ببیند؟](/start-here/who-can-see-your-zcash-payment)
+- [چه کسی می‌تواند پرداخت Zcash شما را ببیند؟](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
 - [استخرهای محافظت‌شده](/using-zcash/shielded-pools)
 - [کلیدهای مشاهده](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

@@ -28,7 +28,7 @@ Questa guida tratta il **plugin Zcash 2.0.0**, rilasciato il **30 novembre 2026*
 
 ## Privacy e controllo dei fondi
 
-Un pagamento Zcash completamente schermato nasconde mittente, destinatario e importo trasferito agli osservatori pubblici della blockchain. La transazione esiste comunque sulla blockchain e informazioni come la sua commissione restano pubbliche. Un pagamento che coinvolge un indirizzo trasparente espone informazioni su quel lato trasparente. Consulta [Anatomia di una transazione Zcash](https://zodl.com/anatomy-of-zcash/).
+Un pagamento Zcash completamente schermato (Zcash payment) nasconde mittente, destinatario e importo trasferito agli osservatori pubblici della blockchain. La transazione esiste comunque sulla blockchain e informazioni come la sua commissione restano pubbliche. Un pagamento che coinvolge un indirizzo trasparente espone informazioni su quel lato trasparente. Consulta [Anatomia di una transazione Zcash](https://zodl.com/anatomy-of-zcash/).
 
 La schermatura non elimina le informazioni che un cliente fornisce a un negozio. Il commerciante conosce comunque i dettagli dell'ordine e del pagamento; anche il server di checkout e gli eventuali servizi che gestiscono il suo traffico web hanno la propria visibilità. Proteggi i registri dei clienti oltre ai dati di pagamento.
 

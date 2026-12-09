@@ -90,7 +90,7 @@ ZEC da aka saya a dandali na cinikin kuɗi yakan iso a adireshi bayyane ga jama'
 
 ## Shafuka masu alaƙa
 
-- [Wa zai iya ganin biyan kuɗinka na Zcash?](/start-here/who-can-see-your-zcash-payment)
+- [Wa zai iya ganin biyan kuɗinka na Zcash?](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
 - [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools)
 - [Viewing keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

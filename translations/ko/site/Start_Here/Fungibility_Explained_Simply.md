@@ -90,7 +90,7 @@ Zcash에는 두 종류의 주소가 있습니다. 투명(`t`) 주소는 비트�
 
 ## 관련 페이지
 
-- [누가 여러분의 Zcash 결제를 볼 수 있나요?](/start-here/who-can-see-your-zcash-payment)
+- [누가 여러분의 Zcash 결제를 볼 수 있나요?](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
 - [거래정보 보호 구역](/using-zcash/shielded-pools)
 - [Viewing key](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

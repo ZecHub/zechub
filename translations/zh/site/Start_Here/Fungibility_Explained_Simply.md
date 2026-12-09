@@ -90,7 +90,7 @@ Zcash有两种地址。透明（`t`）地址的运作方式与 Bitcoin 类似，
 
 ## 相关页面
 
-- [谁能看到你的 Zcash 支付？](/start-here/who-can-see-your-zcash-payment)
+- [谁能看到你的 Zcash 支付？](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
 - [屏蔽池](/using-zcash/shielded-pools)
 - [Viewing key](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

@@ -90,7 +90,7 @@ ZEC yang dibeli di exchange sering kali tiba di alamat transparan. Terlebih dahu
 
 ## Halaman terkait
 
-- [Siapa yang dapat melihat pembayaran Zcash milikmu?](/start-here/who-can-see-your-zcash-payment)
+- [Siapa yang dapat melihat pembayaran Zcash milikmu?](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
 - [Pool terlindungi](/using-zcash/shielded-pools)
 - [Viewing key](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

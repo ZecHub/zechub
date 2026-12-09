@@ -52,9 +52,9 @@ El Tesoro levantó las sanciones contra Tornado Cash en marzo de 2025, después 
 
 ## Sin rastro que señalar
 
-Cuando pagas de una dirección blindada a otra, el remitente, el destinatario y el monto quedan cifrados en la blockchain. La red verifica cada pago con [zero-knowledge proofs](/zcash-tech/zk-snarks). Confirma que las cuentas cuadran y que no han aparecido monedas de la nada. Quienes observan desde fuera saben que se realizó un pago válido. Nunca ven de dónde proceden las monedas.
+Cuando pagas de una dirección blindada a otra, el remitente, el destinatario y el monto quedan cifrados en la blockchain. La red verifica cada pago con [zero-knowledge proofs](/zcash-tech/zk-snarks). Confirma que las cuentas cuadran y que no han aparecido monedas de la nada. Quienes observan desde fuera saben que se realizó un pago válido (Zcash payment). Nunca ven de dónde proceden las monedas.
 
-Una lista negra funciona siguiendo el pasado de una moneda. ZEC blindado no tiene un historial público que seguir, así que nadie puede etiquetar una moneda como «limpia» o «sucia» según su historial. Una maniobra como la del dusting de 2022 pierde sentido, porque quienes observan desde fuera no pueden ver qué llegó a tu billetera. Cada ZEC blindado es igual a cualquier otro ZEC blindado. Es la regla de Mansfield de 1758, reconstruida con matemáticas.
+Una lista negra funciona siguiendo el pasado de una moneda. ZEC blindado no tiene un historial público que seguir, así que nadie puede etiquetar una moneda como «limpia» o «sucia» según su historial. Una maniobra como la del dusting de 2022 pierde sentido, porque quienes observan desde fuera no pueden ver qué llegó a tu billetera. Cada ZEC blindado es igual a cualquier otro ZEC blindado. Es la regla de Mansfield (Mansfield rule) de 1758, reconstruida con matemáticas.
 
 Esto protege las monedas. Las reglas para las personas y las empresas siguen siendo las mismas, y los exchanges continúan verificando quiénes son sus clientes.
 

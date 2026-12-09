@@ -90,7 +90,7 @@ ZEC, придбані на біржі, часто надходять на про
 
 ## Пов'язані сторінки
 
-- [Хто бачить ваш платіж у Zcash?](/start-here/who-can-see-your-zcash-payment)
+- [Хто бачить ваш платіж у Zcash?](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
 - [Захищені пули](/using-zcash/shielded-pools)
 - [Ключі перегляду](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

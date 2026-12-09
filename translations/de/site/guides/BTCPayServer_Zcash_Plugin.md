@@ -28,7 +28,7 @@ Dieser Leitfaden behandelt **Zcash-Plugin 2.0.0**, veröffentlicht am **30. Nove
 
 ## Datenschutz und Kontrolle über Guthaben
 
-Eine vollständig abgeschirmte Zcash-Zahlung verbirgt Sender, Empfänger und übertragenen Betrag vor öffentlichen Blockchain-Beobachtern. Die Transaktion existiert weiterhin auf der Blockchain, und Informationen wie ihre Gebühr bleiben öffentlich. Eine Zahlung mit einer transparenten Adresse legt Informationen auf dieser transparenten Seite offen. Siehe [Anatomie einer Zcash-Transaktion](https://zodl.com/anatomy-of-zcash/).
+Eine vollständig abgeschirmte Zcash-Zahlung (Zcash payment) verbirgt Sender, Empfänger und übertragenen Betrag vor öffentlichen Blockchain-Beobachtern. Die Transaktion existiert weiterhin auf der Blockchain, und Informationen wie ihre Gebühr bleiben öffentlich. Eine Zahlung mit einer transparenten Adresse legt Informationen auf dieser transparenten Seite offen. Siehe [Anatomie einer Zcash-Transaktion](https://zodl.com/anatomy-of-zcash/).
 
 Shielding entfernt nicht die Informationen, die ein Kunde einem Shop gibt. Der Händler kennt weiterhin die Bestell- und Zahlungsdetails; der Checkout-Server und alle Dienste, die seinen Webverkehr verarbeiten, haben ebenfalls eigene Einblicke. Schützen Sie Kundenunterlagen ebenso wie Zahlungsdaten.
 

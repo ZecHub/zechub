@@ -90,7 +90,7 @@
 
 ## Σχετικές σελίδες
 
-- [Ποιος μπορεί να δει την πληρωμή σου σε Zcash;](/start-here/who-can-see-your-zcash-payment)
+- [Ποιος μπορεί να δει την πληρωμή σου σε Zcash;](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
 - [Θωρακισμένα pools](/using-zcash/shielded-pools)
 - [Viewing keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

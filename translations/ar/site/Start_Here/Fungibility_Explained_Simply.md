@@ -90,7 +90,7 @@
 
 ## صفحات ذات صلة
 
-- [من يمكنه رؤية دفعة Zcash؟](/start-here/who-can-see-your-zcash-payment)
+- [من يمكنه رؤية دفعة Zcash؟](/start-here/who-can-see-your-zcash-payment) (Zcash payment)
 - [المجمّعات المحمية](/using-zcash/shielded-pools)
 - [مفاتيح العرض](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

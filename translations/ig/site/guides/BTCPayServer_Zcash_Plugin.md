@@ -28,7 +28,7 @@ Nduzi a na-ekpuchi **plugin Zcash 2.0.0**, ewepụtara na **30 Nọvemba 2026**,
 
 ## Nzuzo na njikwa ego
 
-Kwụọ ụhwọ Zcash nke e chebere echebe [shielded] n'ụzọ zuru ezu na-ezobe onye zitere, onye nata, na ego ebufere n'aka ndị na-ekiri blockchain [blockchain] ọha. Azụmahia [transaction] ahụ ka dị na blockchain, ma ozi dịka ugwo [fee] ya ka bụ nke ọha. Kwụọ ụhwọ metụtara Adreesị akpa ego Oha [transparent] na-ekpughe ozi n'akụkụ Oha ahụ. Lee [Nhazi Azụmahia Zcash](https://zodl.com/anatomy-of-zcash/).
+Kwụọ ụhwọ Zcash nke e chebere echebe [shielded] n'ụzọ zuru ezu (Zcash payment) na-ezobe onye zitere, onye nata, na ego ebufere n'aka ndị na-ekiri blockchain [blockchain] ọha. Azụmahia [transaction] ahụ ka dị na blockchain, ma ozi dịka ugwo [fee] ya ka bụ nke ọha. Kwụọ ụhwọ metụtara Adreesị akpa ego Oha [transparent] na-ekpughe ozi n'akụkụ Oha ahụ. Lee [Nhazi Azụmahia Zcash](https://zodl.com/anatomy-of-zcash/).
 
 Ichebe echebe anaghị ewepụ ozi onye ahịa na-enye ụlọ ahịa. Onye ahịa ka maara nkọwa iwu na Kwụọ ụhwọ; sava nkwụghachi na ọrụ ọ bụla na-ahụ maka okporo ụzọ weebụ ya nwekwara ọhụhụ nke ha. Chebe ndekọ ndị ahịa yana data Kwụọ ụhwọ.
 
