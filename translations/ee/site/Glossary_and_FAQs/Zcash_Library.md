@@ -14,7 +14,7 @@
 | Actions | Le esia teƒe be wòawɔ ɖaseɖigbalɛ vevi evee ɖe Spend kple Output ɖesiaɖe ta la, Orchard protocol ƒoa wo ƒu le Action ɖeka me. |
 | Addresses | Zcash li ɣaɣla (zaddr) kple nuwo ƒe ʋuʋuɖi (taddr) gaɖoƒe ƒe dzesiwo. Gaɖoƒe ƒe dzesiwo siwo wotsɔ ƒo ƒu (UA) ƒoa receiver ƒomevi geɖewo ƒu, ale be gakotoku si doa ga ate ŋu atia esi nyo wu, si dukɔ evea dziwɔwɔ. Wotsɔe le [ZIP 316](https://zips.z.cash/zip-0316) me. [Gaɖoƒe ƒe dzesiwo siwo wotsɔ ƒo ƒu](/zcash-tech/unified-addresses) |
 | Arborist Call | Ɖoɖoɖo si wɔa zi eve le ɣleti ɖeka me, si ƒoa nu tso Zcash protocol kple dɔwɔwɔ nyuiwo ŋuti. Wòawɔa le Zcash Community Forum kple Discord. [Meeting Notes](https://github.com/ZcashCommunityGrants/arboretum-notes) / [Forum Announcements](https://forum.zcashcommunity.com) |
-| Auto-shielding | Ena ame siwo zãa (kakaa wo ƒe gakotokuwo) ƒe ga nàtsɔ le nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi me yi ɣaɣla ZEC gaƒuƒoƒo me. |
+| Auto-shielding | Ena ame siwo zãa (kakaa wo ƒe gakotokuwo) ƒe ga nàtsɔ le nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi me yi ɣaɣla ŋuZEC pool me. |
 
 ## B
 
@@ -87,7 +87,7 @@
 | Nya | Gɔmeɖoɖo |
 |------|-----------|
 | Index | CoinDesk ƒe ZCX Index la ɖea USD ƒe asixɔxɔ si wɔna fifia, eye wotsɔna ƒoa ɖo kple Zcash ƒe asixɔxɔ. [Asixɔxɔ ƒe Index](https://www.coindesk.com/indices/zcx/) |
-| Integrations | Wòate ŋu axɔ Zcash ƒe fexexe to dɔwɔla mamɛ ɖeka geɖe dzi. [Fexexe ƒe Dɔwɔlaɖoɖo](/using-zcash/payment-processors) |
+| Integrations | Wòate ŋu axɔ Zcash ƒe fexexe to dɔwɔla mamɛ ɖeka geɖe dzi. [Fexexe ƒe Dɔwɔlaɖoɖo](https://z.cash/zcash-for-business/) |
 | Interactive Proof System | Mɔ̃ si le abstract me, si ɖea kɔmputa ƒe dɔwɔwɔ fia abe nya dɔdɔdɔ si dzɔna le ame eve dome ene: Prover kple Verifier. |
 | Investment | Ga ƒe mɔnu geɖe li na adzɔyɔla gãwo alo ƒome ƒe dɔwɔnu siwo di be yaɖe dzesi tso Zcash ŋu. [Ƒoƒo bliboa](https://z.cash/investors/) |
 | Ironwood | Mɔ̃ ƒe sewo trɔtrɔ NU6.3, si le mainnet dzi tso gaɖoɖowo ƒuƒoƒe 3,428,143 le 28 July 2026. Ironwood tsɔ gaɖoɖo ƒe gaƒuƒoƒo ɣaɣla yeye kple circuit Orchard si woɖo ɖo la vɛ, eye wòɖe gaƒuƒoƒo Orchard si wòva yi la ɣaɣla, ale be ame sia ame ate ŋu akpɔ be ga si le dzɔdzɔ me la le nyateƒe me. Wotsɔ consensus ƒe sewo ɖo ɖe [ZIP 258](https://zips.z.cash/zip-0258) me. [Ironwood](/zcash-tech/ironwood) |

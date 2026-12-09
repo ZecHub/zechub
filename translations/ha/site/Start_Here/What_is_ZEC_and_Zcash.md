@@ -2,62 +2,67 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
 </a>
 
-# Tushen Zcash
-
-## A taƙaice
-
-- **ZEC** kuɗi ne na dijital da aka gina bisa sarkar tubalan Zcash, tare da fifita sirrin kudi
-- Ba kamar Bitcoin ba, ZEC na tallafa wa **mu'amalar kudi Mai kariya ta sirri (shielded)** gaba ɗaya ta amfani da zero-knowledge proofs
-- Ku ne ke da ikon sarrafa sirrin kuɗaɗenku: ku zaɓi abin da za ku bayyana, da kuma wanda za ku bayyana wa
-- Zcash buɗaɗɗen tushe ne, ba tare da izini ba, kuma rarraba iko ne
-
----
+# Zcash Muhimman abubuwa [Basics]
 
 ## Menene ZEC?
 
+<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameBorder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
 
-<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+ZEC kuɗin dijital ne na sarkar tubalan Zcash. Kamar Bitcoin, ana riƙe shi kuma ana aikawa da shi ba tare da banki ko wani mai shiga tsakani ba. Sabanin Bitcoin, ba lallai ne biyan kuɗi ya kasance a bayyane ga jama'a ba: hanyar sadarwa na iya tantance shi ba tare da sanin wanda ya biya wa wane ko adadin da aka biya ba.
 
----
+#### Me ya sa kuɗin sirri yake da muhimmanci?
 
-ZEC kuɗi ne na dijital da aka gina bisa sarkar tubalan Zcash. Shi ne mafi kusancin misalin kuɗin hannu a yanar gizo. Duk da cewa yana da fasaloli da yawa masu kama da na Bitcoin, yana gyara babban aibin Bitcoin ta hanyar bai wa masu amfani damar yin mu'amalar kudi ta kuɗi masu zaman kansu gaba ɗaya.
+A kan sarkar tubalan ta jama'a kamar Bitcoin, kowa yana iya ganin kowane biyan kuɗi, kuma sau da yawa ana iya danganta adireshoshin karbar kudi ga ainihin mutane. Duk wanda ya san adireshin karbar kudinku zai iya ganin ma'aunin kuɗinku da tarihin mu'amalarku. Kamfanonin da ke nazarin sarkar tubalan suna yin hakan a babban sikeli.
 
-#### Me ya sa kuɗi mai zaman kansa yake da muhimmanci?
+Kuɗin hannu ba ya aiki haka. Zcash yana ba ku damar zaɓar lokacin bayyana bayanan kuɗi da kuma wanda za ku bayyana wa.
 
-ZEC yana ba mutane damar aika bayanai ba tare da izini ba. Tsarin kuɗi na tsara-da-tsara wanda ba ya buƙatar izini yana bai wa mutane damar adana ƙima ko yin mu'amala da wasu ba tare da dogaro da hukumomi masu iko na tsakiya ba. ZEC yana bai wa mutane damar zaɓar lokacin da suke son bayyana wa wasu bayanai game da kuɗaɗensu.
+#### Albarkatu
 
-#### Bayanai
-
-[Batun Zcash da Sirrin kudi](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
-
-[Tsarin muhalli Mai kariya ta sirri](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
-
-[Zcash Shawarwarin sirrin kudi](https://z.cash/support/security/privacy-security-recommendations/)
+- [Dalilin goyon bayan Zcash da sirrin kudi](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
+- [Tsarin muhalli mai kariya ta sirri](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+- [Zcash Shawarwarin sirri](https://z.cash/support/security/privacy-security-recommendations/)
 
 ## Menene Zcash?
 
-Zcash aiwatarwa ce ta yarjejeniyar “Zerocash”. Littafin rajista ne na buɗaɗɗen tushe, wanda ya dogara da sarkar tubalan, kuma yake da ingantaccen tsarin tabbatarwa na zero-knowledge. An gina shi bisa lambar Bitcoin, kuma ya ƙware wajen samar da babban matakin sirrin kudi ta hanyar tsarin tabbatarwarsa, wanda ke kiyaye sirrin [bayanan meta na mu'amalar kudi](https://nym.com/blog/what-is-metadata). A tushensa, Zcash mallakar bayanai ne na sirri da ake miƙawa ba tare da izini ba yayin da ake yin mu'amalar kudi.
+Zcash sarkar tubalan ce mai buɗaɗɗen tushe wadda ke aiwatar da ƙa'idar Zerocash, wadda ke amfani da zero-knowledge proofs (zk-SNARKs) don kare [bayanan mu'amalar kudi](https://nym.com/blog/what-is-metadata). An samo manhajar node ta farko daga tushen lambar Bitcoin, kuma hanyar sadarwar har yanzu tana amfani da proof of work da iyakar tsabar kuɗi miliyan 21. Sirrin kudi shi ne babban bambanci.
 
-#### Me ya sa yake da muhimmanci?
+#### Albarkatu
 
-Zcash yana gyara babban aibin Bitcoin; mallaka da miƙa bayanai cikin sirri. A duniyar da ake ƙara karɓar manhajojin sarkar tubalan da kuɗaɗen dijital, mu'amalar kudi da ke amfani da sunayen ɓoye ba za ta ƙara zama zaɓi mai inganci don kare sirrin masu amfani ba. Ana ƙara amfani da manhajojin sa ido don nazarin mu'amaloli a sarkar tubalan.
+- [Muhimman abubuwa](https://z.cash/the-basics/)
+- [Yadda yake aiki](https://z.cash/technology/)
 
-<a href="">
-    <img src="/content-images/Zcash-logo-1-26747e0dd3.webp" alt="" width="60" height="60"/>
-</a>
+## Masu kariya ta sirri da bayyane ga jama'a
 
-#### Bayanai
+Zcash yana da nau'ikan adireshoshin karbar kudi guda biyu, kuma bambancinsu ne ke ƙayyade yawan bayanan da biyan kuɗi zai bayyana.
 
-[Tushen](https://z.cash/the-basics/)
+| | Bayyane ga jama'a [transparent] | Mai kariya ta sirri [shielded] |
+|--|--|--|
+| Mai aikawa | A bayyane ga jama'a | A ɓoye |
+| Mai karɓa | A bayyane ga jama'a | A ɓoye |
+| Adadi | A bayyane ga jama'a | A ɓoye |
+| Sakon sirri [memo] | Babu | Kimar kudi ta sirri mai rufaffen bayani, har zuwa bytes 512 |
+| Yana aiki kamar | Bitcoin | Kuɗin hannu |
 
-[Yadda Yake Aiki](https://z.cash/technology/)
+Kuɗi yana cikin pools daban-daban: pool na bayyane ga jama'a da Rukunin ZEC masu kariya ta sirri (Sprout, Sapling, Orchard da Ironwood). Matsar da kuɗi tsakanin pool na bayyane ga jama'a da pool mai kariya ta sirri yana bayyane ga jama'a, haka nan adadin da aka matsar. Canja wurin kuɗi da ke kasancewa a cikin Rukunin ZEC masu kariya ta sirri kawai ne ke kasancewa da cikakken sirri. Shafin [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools) yana bayyana kowannensu, yayin da [Adireshoshin Haɗeɗɗu](/zcash-tech/unified-addresses) ke nuna yadda adireshin karbar kudi guda ɗaya zai iya rufe pools da dama.
+
+## Bayyana bayanai bisa sharuɗɗanku
+
+Sirrin kudi a Zcash ba daidai yake da ɓoye komai ba. Idan akawu, mai binciken kuɗi ko wanda kuke mu'amala da shi yana buƙatar ganin ayyukanku, za ku iya raba masa [viewing key](/zcash-tech/viewing-keys). Yana ba da damar karantawa kawai ga asusu guda ɗaya kuma ba zai iya kashe kuɗi ba. Da zarar kun bayar da shi, ba za ku iya janye shi ba, don haka ku raba mafi takaitaccen key da zai amsa tambayar.
+
+## Abin da Zcash ba ya yi
+
+- Ba ya sa ku zama marasa ganewa ta atomatik. Amfani da adireshin karbar kudi na bayyane ga jama'a, ko matsar da kuɗi zuwa ko daga Rukunin ZEC masu kariya ta sirri a adadi da lokutan da za a iya gane su, na iya barin sawu.
+- Ba ya ɓoye cewa an yi mu'amalar kudi, sai dai abin da ke cikinta.
+- Ba ya kare na'urar da aka kutsa cikinta. Ku ajiye jumlolin dawowa da wallet ɗinku a wajen intanet kuma a ɓoye.
 
 ---
 
-## Shafuka Masu Alaƙa
+## Shafuka masu alaƙa
 
-- [Jagorar Sabon Mai Amfani](/start-here/new-user-guide) — Jagorar mataki-mataki don fara amfani da ZEC ga masu riƙewa
-- [Wallets](/using-zcash/wallets) — Ku zaɓi wallet Mai kariya ta sirri don adana ZEC ɗinku
-- [Siyan ZEC](/using-zcash/buying-zec) — Inda da yadda za ku samu ZEC
-- [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools) — Yadda rukunin Zcash ke kiyaye sirrin mu'amalar kudi
-- [zk-SNARKs](/zcash-tech/zk-snarks) — Ilimin sirrin lissafi da ke bayan sirrin kudi na Zcash
+- [Jagorar Sabon Mai Amfani](/start-here/new-user-guide) - jagorar farawa mataki-mataki ga sababbin masu riƙe da ZEC
+- [Wallets](/using-zcash/wallets) - zaɓi wallet mai kariya ta sirri don riƙe ZEC ɗinku
+- [Siyan ZEC](/using-zcash/buying-zec) - inda da yadda za ku samo ZEC
+- [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools) - yadda pools na Zcash ke kiyaye sirrin mu'amalar kudi
+- [Adireshoshin Haɗeɗɗu](/zcash-tech/unified-addresses) - adireshin karbar kudi guda ɗaya don pools da dama
+- [Viewing Keys](/zcash-tech/viewing-keys) - bayyana zababbun bayanai ba tare da barin ikon kashe kuɗi ba
+- [zk-SNARKs](/zcash-tech/zk-snarks) - ilimin lissafin sirri da ke bayan sirrin kudi na Zcash

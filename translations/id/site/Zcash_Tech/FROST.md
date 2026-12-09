@@ -1,155 +1,107 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 # FROST
 
+FROST memungkinkan sekelompok orang berbagi kendali atas satu kunci. Setiap orang memegang satu bagian, dan sejumlah orang tertentu (misalnya, 3 dari 5 orang) harus bekerja sama untuk menandatangani. Hasilnya adalah satu tanda tangan biasa, sehingga orang yang memantau jaringan tidak dapat mengetahui bahwa lebih dari satu orang terlibat.
 
-## Ringkasan (TL;DR)
+## Sekilas
 
-* FROST (Flexible Round-Optimised Schnorr Threshold Signatures) adalah protokol tanda tangan threshold dan pembuatan kunci terdistribusi: beberapa penandatangan masing-masing memegang bagian dari kunci privat bersama, dan sejumlah ambang batas dari mereka harus bekerja sama untuk menghasilkan satu tanda tangan.
-* Karena hasilnya adalah satu tanda tangan Schnorr tunggal, transaksi yang dibuat dengan cara ini terlihat seperti transaksi biasa pada jaringan.
-* Protokol ini membutuhkan jumlah putaran komunikasi yang minimal, dapat berjalan secara paralel, serta dapat mengidentifikasi dan mengecualikan partisipan yang berperilakan buruk.
-* Untuk Zcash, ini berarti FROST memungkinkan banyak pihak yang terpisah secara geografis untuk mengontrol otoritas pengeluaran dari ZEC terlindungi — berguna untuk kustodial, escrow, layanan non-kustodial, dan Zcash Shielded Assets (ZSA).
-* Protokol ini dibuat oleh Chelsea Komlo (University of Waterloo, Zcash Foundation) dan Ian Goldberg (University of Waterloo).
+| | |
+|---|---|
+| **Nama lengkap** | Tanda tangan ambang batas Schnorr yang dioptimalkan untuk putaran yang fleksibel |
+| **Dibuat oleh** | Chelsea Komlo (University of Waterloo, Zcash Foundation) dan Ian Goldberg (University of Waterloo) |
+| **Jenis** | Protokol tanda tangan ambang batas dan pembuatan kunci terdistribusi (DKG) |
+| **Putaran** | Penandatanganan dua putaran, atau satu putaran dengan tahap prapemrosesan |
+| **Keluaran** | Satu tanda tangan Schnorr, sehingga transaksi tampak seperti transaksi biasa |
+| **Standar** | [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), Juni 2024 |
+| **Di Zcash** | Kendali bersama atas otoritas pembelanjaan ZEC terlindungi, untuk kustodi, escrow, layanan nonkustodial, dan Zcash Shielded Assets (ZSA) |
 
-## Penjelasan Inti
+## Latar belakang: tanda tangan Schnorr
 
-### Apa itu tanda tangan Schnorr?
+Tanda tangan digital Schnorr terdiri dari tiga algoritma: `KeyGen`, `Sign`, dan `Verify`. Keunggulan utamanya dalam konteks ini adalah ketika beberapa kunci menandatangani pesan yang sama, tanda tangan tersebut dapat digabungkan menjadi satu. Hal ini dapat sangat mengurangi ukuran pembayaran multisig dan transaksi multipihak lainnya.
 
-Tanda tangan digital Schnorr adalah sekumpulan algoritma: (KeyGen, Sign, Verify).
+## Yang ditambahkan FROST
 
-Tanda tangan Schnorr memiliki beberapa keuntungan. Salah satu keuntungan utamanya adalah ketika beberapa kunci digunakan untuk menandatangani pesan yang sama, tanda tangan yang dihasilkan dapat digabungkan menjadi satu tanda tangan tunggal. Hal ini dapat secara signifikan mengurangi ukuran pembayaran multisig dan transaksi terkait multisig lainnya.
+FROST adalah versi ambang batas dari skema Schnorr. Dalam pengaturan ambang batas, sejumlah penanda tangan tertentu, yang masing-masing memegang bagian dari satu kunci privat bersama, harus bekerja sama untuk menandatangani. Kerja sama membutuhkan putaran komunikasi jaringan, yang menjadi kendala ketika bagian kunci tersimpan di perangkat dengan kemampuan terbatas atau jaringan tidak andal. FROST mengurangi biaya tersebut:
 
-### Apa itu FROST?
+- **Sedikit putaran.** Protokol ini berjalan dalam 2 putaran, atau dalam satu putaran penandatanganan setelah tahap prapemrosesan.
+- **Penandatanganan paralel.** Jumlah operasi penandatanganan yang tidak terbatas dapat dijalankan dengan aman secara bersamaan, berkat teknik yang juga melindungi dari serangan pemalsuan.
+- **Penanganan perilaku buruk.** Protokol dapat dihentikan jika peserta bertindak buruk, dan peserta tersebut diidentifikasi serta dikecualikan dari operasi berikutnya.
+- **Keamanan terbukti.** [Makalah](https://eprint.iacr.org/2020/852.pdf#page=16) ini membuktikan keamanan terhadap serangan dengan pesan pilihan, dengan asumsi bahwa masalah logaritma diskret sulit dipecahkan dan penyerang mengendalikan lebih sedikit peserta daripada ambang batas.
 
-**Tanda Tangan Ambang Schnorr yang Dioptimalkan untuk Round Fleksibel** -
-*Dibuat oleh Chelsea Komlo (University of Waterloo, Zcash Foundation) & Ian Goldberg (University of Waterloo).*
+Video: [Apa Itu Tanda Tangan Ambang Batas? Chelsea Komlo di Zcon3](https://youtu.be/cAfTTfblzoU?t=110).
 
-FROST adalah protokol tanda tangan threshold dan distributed key generation yang membutuhkan jumlah round komunikasi minimal dan dapat dijalankan secara paralel. Protokol FROST adalah versi threshold dari skema tanda tangan Schnorr.
+## Cara kerjanya
 
-Berbeda dengan tanda tangan dalam pengaturan satu pihak, tanda tangan threshold memerlukan kerja sama di antara sejumlah penandatangan ambang batas, yang masing-masing memegang bagian dari kunci privat bersama.
+1. **Pembuatan kunci.** *n* peserta menjalankan protokol pembuatan kunci terdistribusi (DKG) untuk membuat kunci verifikasi bersama. Setiap peserta memperoleh bagian kunci rahasia privat dan bagian kunci verifikasi publik.
+2. **Penandatanganan.** Selanjutnya, *t* dari *n* peserta menjalankan protokol penandatanganan ambang batas dan bersama-sama menghasilkan tanda tangan Schnorr yang valid.
 
-[Apa itu Threshold Signatures? Chelsea Komlo - Zcon3](https://youtu.be/cAfTTfblzoU?t=110)
+![FROST overview: key generation followed by threshold signing](/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp)
 
-Akibatnya, pembuatan tanda tangan dalam pengaturan threshold menimbulkan overhead karena adanya putaran jaringan di antara penandatangan, sehingga menjadi mahal ketika share rahasia disimpan pada perangkat dengan keterbatasan jaringan atau ketika koordinasi terjadi melalui jaringan yang tidak andal.
+## Sebuah analogi
 
-Overhead jaringan selama operasi penandatanganan dikurangi dengan menggunakan teknik baru yang melindungi dari serangan pemalsuan dan dapat diterapkan pada skema lainnya juga.
+FROST ibarat kotak penyimpanan yang hanya terbuka jika cukup banyak pemegang kunci resmi memutar kunci mereka bersama-sama. Tidak semua pemegang kunci diperlukan, hanya sejumlah tertentu, misalnya 3 dari 5 orang. Setelah kotak terbuka, pengamat dari luar tidak dapat mengetahui pemegang kunci mana yang hadir atau bahwa lebih dari satu orang terlibat. Demikian pula, sekelompok orang dapat bersama-sama mengotorisasi transaksi Zcash, sementara jaringan hanya melihat satu tanda tangan yang tampak biasa.
 
-FROST meningkatkan protokol tanda tangan ambang batas dengan memungkinkan jumlah operasi tanda tangan yang tidak terbatas untuk dilakukan secara paralel (konkurensi) dengan aman.
+## Pembahasan mendalam
 
-Ini dapat digunakan baik sebagai protokol 2-round, di mana penanda tangan mengirim dan menerima total 2 pesan, atau sebagai protokol penandatanganan single-round yang dioptimalkan dengan tahap preprocessing.
+### Pembuatan kunci (DKG)
 
-FROST mencapai peningkatan efisiensinya sebagian dengan memungkinkan protokol untuk membatalkan proses jika terdapat partisipan yang berperilaku buruk, yang kemudian diidentifikasi dan dikeluarkan dari operasi di masa mendatang.
+Tahap ini membuat bagian kunci rahasia yang berlaku jangka panjang dan kunci verifikasi bersama, serta dijalankan oleh *n* peserta.
 
-Proof keamanan yang menunjukkan bahwa FROST aman terhadap serangan chosen-message, dengan asumsi masalah logaritma diskrit adalah sulit, dan pihak lawan mengendalikan lebih sedikit peserta daripada ambang batas, disediakan [di sini](https://eprint.iacr.org/2020/852.pdf#page=16).
+- FROST dikembangkan berdasarkan DKG milik Pedersen (GJKR03), yang menggunakan pembagian rahasia Shamir dan pembagian rahasia terverifikasi Feldman sebagai subrutin.
+- Setiap peserta juga mengirim proof zero-knowledge atas rahasianya sendiri, yang juga merupakan tanda tangan Schnorr. Ini melindungi dari serangan kunci nakal ketika *t* ≥ *n*/2.
+- Pada akhirnya, kunci verifikasi bersama `vk` tersedia. Setiap peserta Pᵢ memegang bagian rahasia jangka panjang `(i, skᵢ)` dan bagian kunci verifikasi `vkᵢ = skᵢ·G`. Peserta lain menggunakan `vkᵢ` untuk memeriksa bagian tanda tangan Pᵢ, sedangkan pihak luar menggunakan `vk` untuk memverifikasi tanda tangan dari kelompok tersebut.
 
-### Bagaimana cara kerja FROST?
+### Penandatanganan ambang batas
 
-Protokol FROST berisi dua komponen penting:
+Tahap ini menggunakan pembagian rahasia aditif dan konversi bagian untuk menghasilkan nonce setiap tanda tangan tanpa interaksi tambahan. Tahap ini juga menggunakan teknik pengikatan untuk mencegah serangan pemalsuan yang telah diketahui tanpa membatasi operasi yang berjalan secara bersamaan.
 
-Pertama, n partisipan menjalankan protokol distributed key generation (DKG) untuk menghasilkan kunci verifikasi bersama. Pada akhirnya, setiap partisipan memperoleh satu bagian kunci rahasia privat dan satu bagian kunci verifikasi publik.
+**Prapemrosesan (sekali, digunakan kembali untuk banyak tanda tangan).** Setiap peserta menyiapkan sejumlah pasangan titik kurva eliptik (EC) yang tetap untuk digunakan nanti.
 
-Setelah itu, setiap t-dari-n partisipan dapat menjalankan protokol penandatanganan threshold untuk menghasilkan tanda tangan Schnorr yang valid secara kolaboratif.
+![FROST preprocessing stage: each participant prepares pairs of elliptic curve points](/content-images/preprocess-5cbb14f892.webp)
 
-<a href="">
-    <img src="/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp" alt="" width="400" height="300"/>
-</a>
+**Putaran penandatanganan 1.** Setiap peserta Pᵢ menghasilkan sepasang nonce privat `(dᵢ, eᵢ)` dan titik EC yang cocok `(Dᵢ, Eᵢ)`, lalu menyiarkan titik-titik tersebut kepada semua peserta dan menyimpan pasangan yang diterimanya.
 
-## Visual / Analogi
+**Putaran penandatanganan 2.** Dalam operasi ini, *t* dari *n* peserta bekerja sama untuk membuat tanda tangan. Teknik intinya adalah pembagian rahasia aditif *t*-dari-*t*, yang mencegah pemalsuan karena penyerang tidak dapat menggabungkan bagian tanda tangan dari operasi penandatanganan yang berbeda, mengubah urutan penanda tangan, atau mengubah urutan titik yang dipublikasikan.
 
-Bayangkan FROST seperti kotak deposit aman yang hanya terbuka ketika beberapa pemegang kunci resmi memutar kunci mereka secara bersamaan — tetapi tidak semua pemegang kunci diperlukan; cukup sejumlah angka tertentu (misalnya, 3 dari 5). Setelah kotak terbuka, pengamat luar tidak dapat mengetahui pemegang kunci mana yang hadir, atau bahkan mengetahui bahwa lebih dari satu orang yang terlibat. Dengan cara yang sama, sebuah grup dapat secara bersama-sama mengotorisasi transaksi Zcash sementara jaringan hanya melihat satu tanda tangan yang tampak biasa saja.
+![FROST signing: participants combine signature shares into one Schnorr signature](/content-images/sign-402794d36a.webp)
 
-## Pendalaman Materi
+Setelah tantangan `c` dihitung, setiap peserta menghitung respons `zᵢ` berdasarkan nonce sekali pakai dan bagian kunci jangka panjangnya (bagian kunci kelompok Shamir berderajat *t*−1), lalu menyiarkan `zᵢ`.
 
-**Distributed key generation (DKG)**
+Baca [makalah lengkap](https://eprint.iacr.org/2020/852.pdf).
 
-Tujuan dari fase ini adalah untuk menghasilkan bagian kunci rahasia yang berumur panjang dan sebuah kunci verifikasi bersama. Fase ini dijalankan oleh n partisipan.
+## FROST dalam ekosistem yang lebih luas
 
-FROST membangun fase pembuatan kunci sendiri di atas DKG Pedersen (GJKR03), yang menggunakan skema Shamir's secret sharing dan Feldman's verifiable secret sharing sebagai subrutin. Selain itu, setiap partisipan harus mendemonstrasikan pengetahuan tentang rahasia mereka sendiri dengan mengirimkan zero-knowledge proof kepada partisipan lainnya, yang mana merupakan sebuah Schnorr signature. Langkah tambahan ini melindungi dari serangan rogue-key ketika t ≥ n/2.
+- **[Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)** membuat versinya sendiri untuk sistem penandatanganan ambang batas. Versi ini menghilangkan peran agregator tanda tangan sehingga setiap peserta memverifikasi pekerjaan peserta lain, dan mengganti tahap prapemrosesan satu kali dengan putaran penandatanganan ketiga.
+- **[ROAST](https://eprint.iacr.org/2022/550.pdf) (Blockstream)** adalah pembungkus untuk skema ambang batas seperti FROST, yang diusulkan untuk sidechain [Liquid](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/). Skema ini menjamin bahwa kuorum penanda tangan yang jujur selalu dapat memperoleh tanda tangan yang valid, bahkan ketika ada penanda tangan yang mengganggu dan latensi jaringan sangat tinggi.
+- **IETF.** Varian dua putaran diterbitkan sebagai [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) pada Juni 2024, setelah ditinjau oleh IRTF Crypto Forum Research Group. Dengan demikian, skema ini menjadi standar yang dapat diterapkan oleh perangkat lunak, perangkat keras, dan layanan.
 
-Pada akhir protokol DKG, sebuah verifikasi key bersama `vk` dihasilkan. Setiap partisipan $P_i$ memegang nilai $(i, sk_i)$ yang merupakan secret share jangka panjang mereka dan sebuah verifikasi key share $vk_i = sk_i \cdot G$. Verifikasi key share $vk_i$ milik partisipan $P_i$ digunakan oleh partisipan lain untuk memverifikasi kebenaran signature shares dari $P_i$ selama fase penandatanganan, sementara verifikasi key $vk$ digunakan oleh pihak eksternal untuk memverifikasi signature yang diterbitkan oleh grup tersebut.
+## Artinya bagi Zcash
 
-**Penandatanganan Threshold**
+FROST memungkinkan beberapa pihak di lokasi berbeda untuk bersama-sama mengendalikan otoritas pembelanjaan ZEC terlindungi. Tidak ada satu orang pun yang memegang seluruh kunci, dan transaksinya tampak seperti transaksi terlindungi lainnya. Hal ini mempertahankan ketahanan yang kuat terhadap pelacakan pembayaran dan membatasi data blockchain yang tersedia untuk dianalisis.
 
-Fase ini dibangun berdasarkan teknik-teknik yang telah diketahui yang menggunakan additive secret sharing dan konversi share secara non-interaktif untuk menghasilkan nonce bagi setiap tanda tangan. Fase ini juga memanfaatkan teknik binding untuk menghindari serangan pemalsuan yang telah diketahui tanpa membatasi konkurensi.
+Skema ini mendukung penyedia escrow, treasury DAO dan tim, kustodian, serta layanan nonkustodial lainnya. Skema ini juga cocok untuk mengelola otoritas pembelanjaan dan penerbitan Zcash Shielded Assets (ZSA).
 
-Pada tahap pra-pemrosesan, setiap partisipan menyiapkan sejumlah pasangan titik Elliptic Curve (EC) yang tetap untuk digunakan kemudian. Tahap ini dijalankan satu kali di seluruh beberapa fase penandatanganan threshold.
+Untuk mengetahui kapan skema ini sebaiknya digunakan, kompromi yang perlu dipertimbangkan, dan alat yang mendukungnya, baca [FROST & Kustodi Ambang Batas](/zcash-tech/frost-threshold-custody). Untuk panduan praktik langsung, lihat panduan demo [Zkool multisig](/guides/zkool-multisig) dan [YWallet FROST](/guides/ywallet-frost-demo).
 
-<a href="">
-    <img src="/content-images/preprocess-5cbb14f892.webp" alt="" width="400" height="300"/>
-</a>
+## Kesalahan umum
 
-Putaran Penandatanganan 1: Setiap partisipan Pᵢ memulai dengan menghasilkan satu pasangan nonce privat (dᵢ, eᵢ) dan pasangan titik EC yang sesuai (Dᵢ, Eᵢ), kemudian menyiarkan pasangan titik ini ke semua partisipan lainnya. Setiap partisipan menyimpan pasangan titik EC ini untuk digunakan nanti. Putaran penandatanganan 2 dan 3 adalah operasi aktual di mana t-dari-n partisipan bekerja sama untuk membuat tanda tangan Schnorr yang valid.
+- **Menganggap FROST sama dengan multisig on-chain tradisional**. Multisig tradisional dapat mengungkapkan beberapa penanda tangan atau beberapa tanda tangan di blockchain. FROST menghasilkan satu tanda tangan Schnorr agregat, sehingga transaksinya tidak dapat dibedakan dari transaksi dengan satu tanda tangan.
+- **Menganggap kurang dari jumlah ambang batas dapat menandatangani**. Hanya sejumlah peserta sesuai ambang batas (t-dari-n) yang bertindak bersama yang dapat menghasilkan tanda tangan valid; kelompok yang lebih kecil tidak dapat melakukannya.
+- **Menganggap FROST menyembunyikan semua hal di luar blockchain**. FROST melindungi tanda tangan on-chain, tetapi koordinasi antarpenanda tangan tetap berlangsung di luar blockchain dan memerlukan kontrol privasi serta keamanan tersendiri.
 
-Ronde Penandatanganan 2: Peserta bekerja sama untuk membuat tanda tangan Schnorr yang valid. Teknik inti di balik ronde ini adalah t-out-of-t additive secret sharing.
+## Halaman terkait
 
-Langkah ini mencegah serangan pemalsuan karena penyerang tidak dapat menggabungkan bagian tanda tangan (signature shares) di berbagai operasi penandatanganan yang berbeda atau mengubah urutan set penanda tangan atau titik-titik yang dipublikasikan untuk setiap penanda tangan.
+- [FROST & Kustodi Ambang Batas](/zcash-tech/frost-threshold-custody): kapan skema ini sebaiknya digunakan dan alat apa yang mendukungnya.
+- [Halo](/zcash-tech/halo): sistem proof rekursif tanpa kepercayaan yang digunakan di pool Zcash Orchard.
+- [Viewing Keys](/zcash-tech/viewing-keys): pengungkapan selektif untuk transaksi terlindungi.
+- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets): cara FROST membantu mengelola otoritas pembelanjaan dan penerbitan.
+- [Zcash Sinkronisasi Dompet](/zcash-tech/zcash-wallet-syncing): bagian inti lain dari infrastruktur privasi Zcash.
 
-<a href="">
-    <img src="/content-images/sign-402794d36a.webp" alt="" width="400" height="300"/>
-</a>
+## Pembelajaran lebih lanjut
 
-Setelah menghitung tantangan c, setiap partisipan dapat menghitung respons zᵢ menggunakan nonce sekali pakai dan pembagian rahasia jangka panjang, yang merupakan Shamir secret shares t-dari-n (derajat t-1) dari kunci berumur panjang grup tersebut. Pada akhir putaran penandatanganan ke-2, setiap partisipan menyiarkan zᵢ ke partisipan lainnya.
-
-[Baca makalah lengkapnya](https://eprint.iacr.org/2020/852.pdf)
-
-### Penggunaan FROST dalam ekosistem yang lebih luas
-
-**FROST di [Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)**
-
-Untuk meningkatkan efisiensi sistem penandatanganan ambang batas milik Coinbase, mereka mengembangkan versi dari FROST. Implementasi Coinbase ini melakukan sedikit perubahan dari draf asli FROST.
-
-Mereka memilih untuk tidak menggunakan peran agregator tanda tangan. Sebaliknya, setiap partisipan adalah agregator tanda tangan. Desain ini lebih aman: semua partisipan dalam protokol memverifikasi komputasi pihak lain, sehingga mencapai tingkat keamanan yang lebih tinggi dan mengurangi risiko. Tahap pra-pemrosesan satu kali juga dihapus untuk mempercepat implementasi, dengan menggunakan ronde penandatanganan ketiga sebagai gantinya.
-
----
-
-**[ROAST](https://eprint.iacr.org/2022/550.pdf) oleh Blockstream**
-
-Sebuah peningkatan khusus aplikasi pada FROST diusulkan untuk digunakan pada [Blockstream Liquid Sidechain](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/) untuk Bitcoin.
-
-“ROAST adalah wrapper sederhana di sekitar skema threshold signature seperti FROST. Ini menjamin bahwa kuorum dari penandatangan yang jujur, misalnya, functionaries Liquid, selalu dapat memperoleh tanda tangan yang valid bahkan dengan adanya penandatangan yang mengganggu ketika koneksi jaringan memiliki latensi yang sangat tinggi secara arbitrer.”
-
----
-
-**FROST di IETF**
-
-Internet Engineering Task Force, yang didirikan pada tahun 1986, adalah organisasi pengembangan standar utama untuk Internet. IETF mengembangkan standar sukarela yang sering diadopsi oleh pengguna Internet, operator jaringan, dan vendor peralatan, yang membantu membentuk lintasan Internet.
-
-Versi 11 (varian dua putaran) dari FROST telah [diajukan ke IRTF](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/11/). Ini adalah langkah penting menuju evaluasi lengkap terhadap FROST sebagai standar skema tanda tangan ambang baru untuk digunakan di seluruh internet, dalam perangkat keras, dan untuk layanan lainnya di tahun-tahun mendatang.
-
-
-## Implikasi Praktis
-
-Tentu saja. Pengenalan FROST ke Zcash akan memungkinkan banyak pihak, yang terpisah secara geografis, untuk mengontrol otoritas pengeluaran dari ZEC terlindungi. Transaksi yang disiarkan menggunakan skema tanda tangan ini tidak akan dapat dibedakan dari transaksi lainnya di jaringan, menjaga resistensi yang kuat terhadap pelacakan pembayaran dan membatasi jumlah data blockchain yang tersedia untuk analisis.
-
-Dalam praktiknya, hal ini memungkinkan berbagai aplikasi baru untuk dibangun di atas jaringan, mulai dari penyedia escrow hingga layanan non-kustodial lainnya.
-
-FROST juga akan menjadi komponen penting dalam penerbitan dan pengelolaan Zcash Shielded Assets (ZSA) yang aman, memungkinkan pengelolaan otoritas pengeluaran yang lebih aman di dalam organisasi pengembangan & kustodian ZEC seperti exchange, sekaligus memberikan kemampuan ini kepada pengguna Zcash.
-
-## Kesalahan Umum
-
-**Menyamakan FROST dengan multisig on-chain tradisional**. Multisig tradisional dapat mengungkapkan banyak penandatangan atau banyak tanda tangan secara on-chain. FROST menghasilkan satu tanda tangan Schnorr yang diagregasikan, sehingga sebuah transaksi tidak dapat dibedakan dari transaksi dengan tanda tangan tunggal.
-
-**Mengasumsikan jumlah di bawah ambang batas tidak dapat menandatangani**. Hanya sejumlah peserta dengan ambang batas tertentu (t-dari-n) yang bertindak bersama yang dapat menghasilkan tanda tangan yang valid; kelompok yang lebih kecil tidak dapat melakukannya.
-
-**Dengan asumsi FROST menyembunyikan semua hal secara off-chain**. FROST melindungi tanda tangan on-chain, tetapi koordinasi antar penandatangan tetap terjadi secara off-chain dan memerlukan kontrol privasi serta keamanan tersendiri.
-
-
-## Halaman Terkait
-
-- [Halo](/zcash-tech/halo) — sistem proof rekursif tanpa kepercayaan yang digunakan dalam pool Orchard milik Zcash.
-- [Viewing Keys](/zcash-tech/viewing-keys) — pengungkapan selektif untuk transaksi terlindungi.
-- [Zcash Aset Terlindungi](/zcash-tech/zcash-shielded-assets) — tempat FROST membantu mengelola otoritas pengeluaran/penerbitan.
-- [Zcash Sinkronisasi Dompet](/zcash-tech/zcash-wallet-syncing) — bagian inti lainnya dari infrastruktur privasi Zcash.
-
-
-## Pembelajaran Lebih Lanjut
-
-[Coinbase Artikel - Threshold Signatures](https://www.coinbase.com/blog/threshold-digital-signatures)
-
-[Shamir Secret Sharing - Penjelasan & Contoh](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
-
-[Video Singkat tentang Tanda Tangan Digital Schnorr](https://youtu.be/r9hJiDrtukI?t=19)
-
-___
-___
+- [Coinbase: Tanda Tangan Ambang Batas](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [Shamir Pembagian Rahasia: penjelasan dan contoh](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
+- [Video singkat tentang tanda tangan digital Schnorr](https://youtu.be/r9hJiDrtukI?t=19)

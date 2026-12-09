@@ -1,86 +1,62 @@
-# Kuweka kumbukumbu kwa kutumia ZEC ya faragha [shielded]
+# Kuweka kumbukumbu za ZEC ya faragha [shielded]
 
-## Kwa ufupi
+<span>Kwa wanaoanza - dakika 6</span>
 
-- Fedha za faragha ni za siri, lakini bado unaweza kuweka kumbukumbu safi na kamili za kifedha
-- Jumbe [memos] hutumika kama vipengele vya mstari katika daftari lako la hesabu, kama vile nambari ya ankara au sababu ya malipo
-- Ufunguo wa kutazama [viewing key] hukuruhusu wewe, au mtu unayemchagua kama mhasibu, kukagua historia yako bila kuifanya iwe ya umma
-- Unaweza kujumlisha mapato na matumizi kwa kipindi chochote, ambacho ndicho unachohitaji kwa ajili ya kuripoti au kodi
-- Hakuna kati ya haya yanayodhoofisha faragha yako, kwa sababu unaamua ni nani aone nini
+Kwa ZEC ya faragha, taarifa hufichwa kwa umma, lakini si kwako. Pochi [wallet] yako inaweza kuonyesha historia yako yote, na ufunguo wa kutazama [viewing key] hukuwezesha kuishiriki na mhasibu kwa masharti utakayoweka. Unaweza kuweka hesabu zilizo wazi na kuripoti mapato yako bila kuweka muamala [transaction] hata mmoja hadharani.
 
-<br/>
+Mwongozo huu ni wa wafanyakazi huru na biashara ndogo zinazolipwa kwa ZEC, na kwa yeyote anayehitaji kuandaa kumbukumbu kwa ajili ya mhasibu au kodi.
 
-## Hii ni kwa ajili ya nani?
+## Unachohitaji
 
-- Wafanyakazi huru na biashara ndogo zinazolipwa kwa ZEC
-- Mtu yeyote anayehitaji kuweka hesabu huku akidumisha faragha
-- Watu wanaotayarisha kumbukumbu kwa ajili ya mhasibu au kodi
+- Pochi inayoonyesha historia yako kamili ya miamala na jumbe [memos]. Tazama saraka ya [pochi](/wallets).
+- Lahajedwali au kifaa cha uhasibu cha kuhifadhi leja yako.
+- Jenga mazoea ya kuongeza [ujumbe](/using-zcash/memos) ulio wazi kwenye malipo unayoweza kuweka lebo.
 
-<br/>
+## Jinsi ya kuweka kumbukumbu zako
 
-## Changamoto
+### Hatua ya 1: Kubalianeni kuhusu muundo wa ujumbe
 
-Faragha na utunzaji wa kumbukumbu vinaweza kuonekana kuwa vinakinzana. Ikiwa miamala yako ni ya faragha, kiasi na anwani hufichwa kwa umma, hivyo unawekaje hesabu sahihi au kuonyesha mapato yako kwa mhasibu?
+Muamala wa faragha unaweza kubeba ujumbe uliosimbwa kwa njia fiche. Utumie kama kipengele katika daftari lako la hesabu: nambari ya ankara, msimbo wa mradi au dokezo [note] fupi kama vile kodi ya pango ya Machi. Kubalianeni na wateja wako kuhusu muundo, kwa mfano kutumia nambari ya ankara pekee, ili iwe rahisi baadaye kulinganisha malipo na ankara. Usijumuishe maelezo nyeti kwenye jumbe, kwa sababu mtu yeyote mwenye ufikiaji wa pochi au ufunguo wa kutazama anaweza kuzisoma.
 
-Kwa Zcash, huu ni mlingano wa kuchagua usio wa kweli. Miamala ya faragha huficha shughuli zako kutoka kwa kila mtu kwa chaguomsingi, lakini Zcash pia hukupa vifaa vya kufichua kumbukumbu zako mwenyewe kwa watu wanaozihitaji, kwa masharti yako. Unadumisha faragha kwa dunia na kuwa wazi kwa mhasibu wako kwa wakati mmoja.
+### Hatua ya 2: Tenganisha wateja na madhumuni
 
-<br/>
+Tumia anwani [address] tofauti kwa kila mteja au madhumuni. Hii hutenganisha kila mkondo wa malipo katika historia yako, kwa hiyo hutalazimika kuyachambua upya mwishoni mwa mwaka.
 
-## Jumbe ni daftari lako la hesabu
+### Hatua ya 3: Kagua historia yako mara kwa mara
 
-Kila muamala wa faragha (z hadi z) unaweza kubeba [ujumbe](/using-zcash/memos) uliosimbwa kwa usimbaji fiche [encryption]. Kwa utunzaji wa kumbukumbu, ujumbe ndio mahali unapoandika sababu ya malipo: nambari ya ankara, jina la mteja, msimbo wa mradi, au dokezo fupi kama “Kodi ya Machi”.
+Pochi yako huhifadhi funguo zinazofichua miamala yako ya faragha, kwa hiyo inaweza kuonyesha kila malipo pamoja na tarehe, kiasi, mwelekeo na ujumbe wake. Kagua historia hiyo kila mwezi, wala si mwishoni mwa mwaka pekee, ili makosa yagunduliwe ukiwa bado unakumbuka muktadha wake.
 
-Kwa sababu ujumbe husafiri pamoja na muamala na unaweza kusomwa tu na wahusika wanaohusika, huwa kipengele cha mstari cha faragha katika hesabu zako. Wewe au mteja wako mnapoweka ujumbe wazi kwenye kila malipo, historia yako ya miamala hugeuka kuwa daftari la hesabu linaloweza kutumika badala ya orodha ya kiasi kisicho na muktadha.
+### Hatua ya 4: Rekodi kila malipo kwenye daftari lako la hesabu
 
-Tabia rahisi: Kubaliana na wateja kujumuisha nambari ya ankara kila wakati katika ujumbe. Baadaye, kulinganisha malipo na ankara huwa rahisi.
+Kwa kila malipo, andika:
 
-<br/>
+- Tarehe na saa
+- Kiasi katika ZEC
+- Thamani katika sarafu yako wakati huo, na chanzo cha bei ulichotumia
+- Ujumbe au rejeleo la ankara
+- Kitambulisho cha muamala
 
-## Kukagua historia yako mwenyewe
+### Hatua ya 5: Jumlisha kwa kipindi
 
-Ili kuweka hesabu, unahitaji kuona shughuli zako mwenyewe. Pochi yako [wallet] huhifadhi funguo zinazofungua miamala yako ya faragha, hivyo pochi yako inaweza kukuonyesha picha kamili: tarehe, kiasi, vilivyopokelewa, vilivyotumwa, na jumbe zilizoambatishwa.
+Jumlisha kiasi ulichopokea na kutuma kwa kipindi chochote unachohitaji: mwezi, robo mwaka au mwaka. Jumbe zilizo katika muundo thabiti hukuwezesha kupanga malipo kulingana na madhumuni, si tarehe na kiasi pekee.
 
-Hii ndiyo sehemu ambayo umma hauwezi kuona, lakini wewe unaweza, kwa sababu data ni yako. Kukagua historia yako mara kwa mara, badala ya mwishoni mwa mwaka, huweka kumbukumbu zako sahihi na hurahisisha kugundua makosa.
+### Hatua ya 6: Shiriki na mhasibu wako kwa kutumia ufunguo wa kutazama
 
-<br/>
-
-## Kushiriki kumbukumbu na mhasibu
-
-Unapohitaji mtu mwingine aone shughuli zako za faragha, kama vile mhasibu au mkaguzi wa hesabu, huhitaji kukabidhi funguo zako za kutumia pesa [spending keys] au kufanya chochote kiwe cha umma. Unashiriki [ufunguo wa kutazama](/zcash-tech/viewing-keys) [viewing key].
-
-Ufunguo kamili wa kutazama unasomwa tu. Humruhusu mmiliki kuona miamala inayoingia na inayotoka kwa anwani, ikijumuisha kiasi na jumbe, lakini haumruhusu kamwe kuhamisha fedha zako. Hilo huufanya kuwa kitu salama cha kumpa mhasibu. Anapata mwonekano kamili anaohitaji, pesa zako zinabaki chini ya udhibiti wako, na dunia nzima bado haioni chochote.
-
-Hii huitwa selective disclosure, na ni mojawapo ya sababu za kiutendaji zinazofanya Zcash ya faragha ifae kwa utunzaji wa hesabu wa uaminifu badala ya kuupinga.
-
-<br/>
-
-## Kujumlisha kwa kipindi
-
-Kwa kuripoti nyingi, unahitaji jumla kwa kipindi cha muda: kiasi ulichopokea katika robo hii ya mwaka, kiasi ulichotuma, na nafasi yako halisi. Kwa kuwa unaweza kukagua historia yako kamili mwenyewe, unaweza kujumlisha haya kwa kipindi chochote unachochagua, mwezi, robo ya mwaka, au mwaka.
-
-Kuweka jumbe kwa uthabiti hurahisisha hili, kwa sababu unaweza kupanga malipo kulingana na sababu yake, si kwa tarehe na kiasi pekee.
-
-<br/>
+Mtu mwingine anapohitaji kuona shughuli zako, shiriki naye [ufunguo wa kutazama](/zcash-tech/viewing-keys). Ufunguo kamili wa kutazama huruhusu kusoma pekee: huonyesha miamala inayoingia na kutoka kwenye akaunti, pamoja na kiasi na jumbe, lakini hauwezi kuhamisha fedha zako. Hii huitwa selective disclosure. Mhasibu wako huona anachohitaji, fedha zako hubaki chini ya udhibiti wako, na umma bado hauoni chochote. Usishiriki kamwe ufunguo wako wa kutumia pesa au kauli mbiu ya urejeshaji.
 
 ## Dokezo kuhusu kodi
 
-Sheria za kodi hutofautiana kulingana na nchi na hubadilika kadiri muda unavyopita, hivyo haya ni maelezo ya jumla wala si ushauri wa kodi. Katika maeneo mengi, kupokea au kuuza cryptocurrency kunaweza kuwa na athari za kodi, na unaweza kutarajiwa kuweka kumbukumbu za ulichopokea, lini, na thamani yake wakati huo.
+Sheria za kodi hutofautiana kati ya nchi na hubadilika kadiri muda unavyopita, kwa hiyo haya ni maelezo ya jumla, si ushauri wa kodi. Katika maeneo mengi, kupokea au kuuza crypto kunaweza kuwa na athari za kodi, na unaweza kutakiwa kuweka kumbukumbu za ulichopokea, wakati uliokipokea na thamani yake wakati huo. Zcash ya faragha haikuzuii kutimiza wajibu huo: unaweza kuweka kumbukumbu kamili za faragha, kuzijumlisha kwa kipindi kinachotakiwa na mamlaka yako na kuzifichua kwa kutumia ufunguo wa kutazama. Ikiwa huna uhakika kuhusu kinachokuhusu, zungumza na mtaalamu aliyehitimu katika nchi yako.
 
-Habari njema ni kwamba Zcash ya faragha haikuzuii kutimiza wajibu huu. Unaweza kuweka kumbukumbu kamili za faragha, kuzijumlisha kwa kipindi kinachohitajika na mamlaka yako ya kodi, na kuzifichua kwa mhasibu au mamlaka ya kodi kwa kutumia ufunguo wa kutazama, bila kufanya shughuli zako ziwe za umma. Ikiwa huna uhakika kuhusu wajibu wako, zungumza na mtaalamu mwenye sifa katika nchi yako.
+## Makosa ya Kawaida ya Kuepuka
 
-<br/>
+- **Kukosa kuweka jumbe.** Mwishoni mwa mwaka unabaki na kiasi pekee, bila muktadha.
+- **Kutumia anwani moja kwa kila kitu.** Hufanya iwe vigumu zaidi kuwatenganisha wateja na madhumuni.
+- **Kusubiri hadi msimu wa kodi.** Kukagua mwaka mzima kwa mara moja huchukua muda na huongeza uwezekano wa makosa.
+- **Kushiriki ufunguo wa kutumia pesa.** Ufunguo wa kutazama unaoruhusu kusoma pekee ndio mhasibu anahitaji.
 
-## Makosa ya kawaida ya kuepuka
+## Vinavyohusiana
 
-- Kuruka jumbe, hali inayokuacha na kiasi bila muktadha mwishoni mwa mwaka
-- Kutumia anwani moja tena kwa kila kitu, jambo linalofanya iwe vigumu kutenganisha wateja au madhumuni
-- Kusubiri hadi msimu wa kodi ili kukagua historia ya mwaka mmoja badala ya kuweka kumbukumbu unapoendelea
-- Kushiriki ufunguo wa kutumia pesa wakati ufunguo wa kutazama wa kusoma tu ndio mhasibu anahitaji
-
-<br/>
-
-## Kurasa zinazohusiana
-
-- [Jumbe](/using-zcash/memos) - jinsi jumbe zilizosimbwa kwa usimbaji fiche zinavyofanya kazi
-- [Funguo za kutazama](/zcash-tech/viewing-keys) - jinsi ya kuhamisha na kushiriki ufikiaji wa kusoma tu
-- [Mpangilio wa Faragha wa Mfanyakazi Huru](/zcash-use-cases/freelance-privacy-setup) - kupokea mapato kwa faragha, hatua inayotangulia utunzaji wa kumbukumbu
+- [Jumbe](/using-zcash/memos): jinsi jumbe zilizosimbwa kwa njia fiche zinavyofanya kazi
+- [Funguo za Kutazama](/zcash-tech/viewing-keys): jinsi ya kuhamisha na kushiriki ufikiaji wa kusoma pekee
+- [Mipangilio ya Faragha kwa Wafanyakazi Huru](/zcash-use-cases/freelance-privacy-setup): kupokea mapato kwa faragha, hatua inayotangulia kuweka kumbukumbu

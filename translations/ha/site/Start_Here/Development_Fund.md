@@ -1,65 +1,48 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Development_Fund.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Asusun Ci gaba
+# Zcash Asusun Ci Gaba [Development Fund]
 
-## A taƙaice
+## Taƙaitaccen Bayani
 
-- Zcash na biyan kuɗin ci gabansa daga ladan tubalin bayanai, don haka masu gina shi ba sa dogaro da masu zuba jari na waje
-- A yau, 8% na ladan kowane tubalin bayanai yana zuwa ga Zcash Community Grants, sannan 12% zuwa asusun da masu riƙe da kuɗi ke iko da shi. Masu hakar ma'adinan crypto suna riƙe da sauran
-- Kuɗin tallafi ya sauya a kowane rage ladan toshe da rabi: ladan waɗanda suka kafa a lokacin ƙaddamarwa, Asusun Ci gaba daga 2020, akwatin ajiya daga 2024, sannan iko ya koma ga masu riƙe da kuɗi tun Nuwamba 2025
-- Masu riƙe da kuɗi suna zaɓen yadda za a yi amfani da asusun kashi 12%. Zcash Community Grants ne ke yanke shawarar tallafin da zai bayar
-- Kuna son tallafi? Ku nemi Zcash Community Grants don sabon aiki, ko ku nemi tallafin da masu riƙe da ZEC ke zaɓa bayan kammala aiki don aikin da kuka riga kuka yi
+- Zcash na ɗaukar nauyin ci gabanta daga ladan tubalin bayanai [block reward]. Ba sai ƙungiyoyi sun karɓi kuɗi daga masu zuba jari na waje ba.
+- 20% na sabon ZEC da ake samu daga kowane tubalin bayanai ana rabawa tsakanin hanyoyin tallafi 2: **8%** ga Zcash Community Grants da **12%** ga Asusun da masu riƙe da ZEC ke sarrafawa. Mai hakar ma'adinan crypto yana riƙe da 80%.
+- Duk hanyoyin tallafin 2 za su ci gaba har zuwa rage ladan toshe da rabi na uku [halving].
+- An sauya tsarin sau 2: a NU6 (Nuwamba 2024) da kuma a NU6.1 (Nuwamba 2025).
 
-## Ga wa aka tsara wannan
+---
 
-- Sabbin masu amfani da Zcash da ke son sanin wanda ke biyan kuɗin Zcash
-- Masu gini, marubuta da masu fassara da ke neman tallafi
-- Masu riƙe da kuɗi da ke son fahimtar abin da suke kaɗa ƙuri'a a kai
+## Bayani Mai Mahimmanci
 
-## Dalilin da ya sa wannan yake da muhimmanci
+Zcash wata yarjejeniya ce ta sarkar tubalan [blockchain] ta musamman domin tana ɗaukar nauyin kanta. Wannan yana nufin cewa ƙungiyoyin da ke aiki a kan Zcash ba sa buƙatar karɓar kuɗi daga masu zuba jari na waje, kuma za su iya mai da hankali kan bunƙasa karɓuwarta tare da bin manyan manufofi da manufa ta Zcash.
 
-Zcash ba shi da kamfanin da ya mallake shi. Duk da haka, akwai wanda dole ne ya biya kuɗin wallet, manhajar node, bincike da ilimi. Maimakon tara kuɗi daga masu zuba jari, Zcash na ware wani ɓangare na ladan kowane sabon tubalin bayanai don ci gaba. Hakan yana sa mutanen da ke gina Zcash su mai da hankali kan masu amfani da shi da manufarsa ta kare sirrin kudi.
+Kuɗin na fitowa ne daga yarjejeniyar kanta. Ana aika wani ɓangare na sabon ZEC da ake samu daga kowane tubalin bayanai zuwa hanyoyin tallafi da aka ayyana a cikin [ZIP 214](https://zips.z.cash/zip-0214), sauran kuma yana zuwa ga Mai hakar ma'adinan crypto.
 
-## Yadda tsarin ya sauya
+## Yadda Asusun Ya Sauya
 
-| Lokaci | Abin da ya faru | Rabon ladan kowane tubalin bayanai |
-|---|---|---|
-| 2016 zuwa 2020 | **Ladan waɗanda suka kafa.** An biya waɗanda suka kafa Zcash, masu zuba jari na farko, ma'aikata da Zcash Foundation har zuwa rage ladan toshe da rabi na farko | 20% ga ladan waɗanda suka kafa |
-| Nuwamba 2020 zuwa Nuwamba 2024 | **Asusun Ci gaba**, wanda aka ƙirƙira ta [Canopy](/zcash-tech/canopy) ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% Manyan Tallafi (daga baya Zcash Community Grants) |
-| Nuwamba 2024 zuwa Nuwamba 2025 | **Akwatin ajiya**, wanda aka ƙirƙira ta [NU6](/zcash-tech/nu6) ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% zuwa Akwatin Ajiya na Asusun Ci gaba da Aka Jinkirta, aka riƙe har sai al'umma ta yanke shawarar yadda za ta yi amfani da kuɗin |
-| Nuwamba 2025 zuwa yanzu | **Iko a hannun masu riƙe da kuɗi**, wanda aka kafa ta [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% zuwa Asusun da Masu Riƙe da Kuɗi ke Iko da Shi, wanda aka fara da kuɗin akwatin ajiya |
+| Lokaci | Rabon ladan tubalin bayanai |
+|--|--|
+| Canopy zuwa Nuwamba 2024 | 7% Bootstrap, 5% Zcash Foundation, 8% Manyan Tallafin kudi, 80% ga masu hakar ma'adinan crypto |
+| NU6 (Nuwamba 2024) | 8% Zcash Community Grants, 12% akwatin kuɗi da aka kulle na ɗan lokaci, 80% ga masu hakar ma'adinan crypto |
+| NU6.1 (Nuwamba 2025) | 8% Zcash Community Grants, 12% Asusun da masu riƙe da ZEC ke sarrafawa, 80% ga masu hakar ma'adinan crypto |
 
-A kowane lokaci, masu hakar ma'adinan crypto sun riƙe sauran kashi 80%.
+NU7 (Nuwamba 2026) bai sauya kaso-kason ba. Ya matsar da ƙarshen hanyoyin tallafin 2 zuwa tubalin bayanai na 6,132,390 domin yin la'akari da tubalan bayanai na daƙiƙa 25, sannan ya sabunta jerin adireshoshin hanyar tallafin Zcash Community Grants ([ZIP 2008](https://zips.z.cash/zip-2008)). Duba shafin [Zcash Manufofin Kuɗi](/start-here/zcash-monetary-policy) don jadawalin tubalan bayanai.
 
-## Yadda tsarin yake aiki a yau
+## Wa Ke Yanke Shawara Kan Me
 
-Tun lokacin da aka fara aiki da NU6.1 a ranar 24 ga Nuwamba, 2025, ana ware kuɗi ta hanyoyi biyu daga ladan kowane tubalin bayanai:
+Kwamitin ne ke tafiyar da Zcash Community Grants, kuma yana duba buƙatun ƙungiyoyi masu zaman kansu. An ayyana Asusun da masu riƙe da ZEC ke sarrafawa a cikin [ZIP 1016](https://zips.z.cash/zip-1016). Ana samun cikakken bayani, gami da rawar kowace ƙungiya, a shafin [Zcash Tsarin Tafiyar da Mulki](/zcash-community/zcash-governance).
 
-- **8% zuwa [Zcash Community Grants](/zcash-organizations/zcash-community-grants)** (ZCG). Wata kwamitin mai zaman kanta ce ke tallafa wa sabbin ayyukan da suka shafi tsarin Zcash: wallet, kayan aikin software, bincike, ilimi da taruka.
-- **12% zuwa Asusun da Masu Riƙe da Kuɗi ke Iko da Shi.** An fara shi da kuɗin da aka ajiye a akwatin ajiya. Masu riƙe da kuɗi suna kaɗa ƙuri'a kan ko a bayar da tallafi daga asusun ko a bar shi yadda yake. Ƙungiyoyin Masu Riƙe da Maɓalli suna riƙe da kuɗin, kuma doka ta ɗaure su su yi amfani da shi kawai yadda masu riƙe da kuɗi suka yanke shawara ([ZIP 1016](https://zips.z.cash/zip-1016)).
+## Kurakurai da Aka Fi Yi
 
-Wannan tsarin zai ci gaba har zuwa rage ladan toshe da rabi na uku na Zcash. ZIP 1016 ya ba da damar sauya wannan ranar, saboda NU7 yana sauya lokacin samar da tubalan bayanai. Daga nan al'umma za ta yanke shawarar ko za ta ci gaba da tsarin, ta sauya shi ko ta kawo ƙarshensa.
+| Ra'ayin da aka saba ji | Ainihin abin da yake faruwa |
+|--|--|
+| “Asusun ci gaba har yanzu yana biyan ECC da Zcash Foundation.” | An daina hakan a Nuwamba 2024. Yanzu babu ɗayansu da ke samun kaso daga ladan tubalin bayanai. |
+| “Asusun ƙarin 20% ne a kan adadin kuɗin da ake da su.” | Yana daga cikin ladan kowane tubalin bayanai, don haka iyakar kuɗin miliyan 21 ba ta sauyawa. |
+| “Asusun zai dawwama har abada.” | Hanyoyin tallafin 2 za su ƙare a rage ladan toshe da rabi na uku, sai dai idan sabunta dokokin Zcash na gaba ya tsawaita su. |
 
-## Wa ke yanke shawara
+## Shafuka Masu Alaƙa
 
-- **Zcash Community Grants** na duba aikace-aikace kuma yana kaɗa ƙuri'a kan kowane tallafi.
-- **Masu riƙe da kuɗi** suna amfani da ZEC don kaɗa ƙuri'a kan shawarwarin asusun kashi 12%. Ba sa kulle kuɗinsu don kaɗa ƙuri'a.
-- **Sauye-sauyen tsarin tallafin kansa** na buƙatar sabon ZIP da sabunta dokokin Zcash, bayan tattaunawar al'umma a [Zcash Dandalin Al'umma](https://forum.zcashcommunity.com).
-
-Don ƙarin bayani kan babban tsarin, duba [Zcash Tsarin tafiyar da mulki](/zcash-community/zcash-governance) da [Yadda aka tsara Zcash](/start-here/how-zcash-is-organized).
-
-## Yadda ake samun tallafi
-
-- **Sabon aikin da kuke son yi:** ku nemi [Zcash Community Grants](/zcash-organizations/zcash-community-grants).
-- **Aikin da kuka riga kuka kammala:** ku nemi [Tallafin da masu riƙe da ZEC ke zaɓa bayan kammala aiki](/zcash-organizations/coinholder-directed-retroactive-grants), wanda ake gudanarwa kowane kwata.
-- **Ƙananan gudummawa ga wannan wiki:** ZecHub na ba da tukwici ga masu ba da gudummawa a ZEC. Duba [Taimaka wajen gina ZecHub](/contribute/help-build-zechub).
-
-## Ƙarin bayani
-
-- [Canopy](/zcash-tech/canopy): yadda aka fara Asusun Ci gaba
-- [NU6](/zcash-tech/nu6): Akwatin Ajiya na Asusun Ci gaba da Aka Jinkirta
-- [NU6.1](/zcash-tech/nu6-1): tsarin yanzu da ikon masu riƙe da kuɗi
-- [Zcash Manufofin Kuɗi](/start-here/zcash-monetary-policy): ladan tubalan bayanai da rage ladan toshe da rabi
-- [ZIP 1016](https://zips.z.cash/zip-1016): ƙa'idojin tsarin tallafin yanzu
+- [Zcash Tsarin Tafiyar da Mulki](/zcash-community/zcash-governance) - ƙungiyoyin da yadda ake yanke shawara
+- [Zcash Manufofin Kuɗi](/start-here/zcash-monetary-policy) - adadin kuɗin da ake da su, rage ladan toshe da rabi da ladan tubalan bayanai
+- [Sabunta Dokokin Zcash](/start-here/network-upgrades) - lokacin da kowane sauyin tallafi ya fara aiki

@@ -1,125 +1,111 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Where to donate ZEC
+# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Ibi tí o ti lè ṣètọrẹ ZEC
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Olùbẹ̀rẹ̀ - ìṣẹ́jú 5
+  Ìbẹ̀rẹ̀ - ìṣẹ́jú 5
 </span>
 
-> Àyẹ̀wò ìkẹyìn: Oṣù Kẹwàá 27, 2026, lórí ojú ìwé ẹ̀bùn àjọ kọ̀ọ̀kan. Àdírẹ́sì máa ń yípadà, nítorí náà ojú ìwé yìí máa ń so mọ́ àwọn ojú ìwé ẹ̀bùn dípò kíkọ àdírẹ́sì. Máa da àdírẹ́sì náà láti ojú òpó wẹ́ẹ̀bù àjọ náà. Àkọsílẹ̀ owó orí ni ohun tí àjọ kọ̀ọ̀kan ń sọ nípa ara rẹ̀, kì í ṣe ìmọ̀ràn owó orí.
+> Ṣàyẹ̀wò gbẹ̀yìn: October 27, 2026, lórí ojú-ewé ìtọrẹ ti ètò kọ̀ọ̀kan. Àwọn àdírẹ́sì máa ń yí padà, nítorí náà ojú-ewé yìí so mọ́ àwọn ojú-ewé ìtọrẹ dípò kí ó ṣe àdàkọ àwọn àdírẹ́sì. Máa ń ṣe àdàkọ àdírẹ́sì láti ojú-òpó ètò náà fúnra rẹ. Àwọn àlàyé owó-orí ni ohun tí ètò kọ̀ọ̀kan sọ nípa ara rẹ̀, kì í ṣe ìmọ̀ràn nípa owó-orí.
 
-## TL;DR
+Àwọn àjọ àìjẹ́rè 9 ti ṣe àtẹ̀jáde àdírẹ́sì ZEC kan, márùn-ún lára wọn sì ń lo àdírẹ́sì Tí a dáàbò bò, nítorí náà ẹ̀bùn rẹ máa wà ní Àṣírí lórí on-chain. Àwọn àjọ àìjẹ́rè olókìkí mẹ́rin gba ZEC nípasẹ̀ àdírẹ́sì Gbangba nìkan: EFF, Freedom of the Press Foundation, Tor Project àti Internet Archive. Àwọn pẹpẹ ìtọrẹ bíi The Giving Block àti Every.org gba ZEC fún ẹgbẹẹgbẹ̀rún àwọn àjọ alàánú, ṣùgbọ́n kò sí èyíkéyìí tó sọ pé ó ṣe àtìlẹ́yìn fún ZEC Tí a dáàbò bò. Tí o bá nílò ìwé-ẹ̀rí owó-orí, ka àlàyé ètò kọ̀ọ̀kan kí o tó ṣètọrẹ.
 
-- Àwọn àjọ mẹ́sàn-án tí kì í ṣe ti èrè ń gbé àdírẹ́sì ZEC jáde. Márùn-ún nínú wọn ló ń lo àdírẹ́sì tí a fi ààbò pamọ́, nítorí náà ẹ̀bùn rẹ yóò wà lórí ẹ̀wọ̀n ìkọ̀kọ̀
-- Àwọn àjọ mẹ́rin tí a mọ̀ dáadáa tí kì í ṣe ti èrè ló gba ZEC ní àdírẹ́sì tí ó ṣe kedere nìkan: EFF, Freedom of the Press Foundation, Tor Project àti Internet Archive
-- Àwọn ìpèsè ìtọrẹ bíi The Giving Block àti Every.org gba ZEC fún ẹgbẹẹgbẹ̀rún àwọn àjọ ìrànwọ́, ṣùgbọ́n kò sí ọ̀kan nínú wọn tó sọ pé ó ń ṣètìlẹ́yìn fún ZEC tí a dáàbò bò
-- Tí o bá nílò ìwé ẹ̀rí owó orí, ṣàyẹ̀wò àkọsílẹ̀ àjọ kọ̀ọ̀kan ní ìsàlẹ̀ kí o tó fún wọn
+Tí o bá ń ṣàkóso àjọ àìjẹ́rè kan tó sì fẹ́ gba ZEC, wo [Gba Àwọn Ẹ̀bùn Àṣírí gẹ́gẹ́ bí Àjọ Àìjẹ́rè Amẹ́ríkà](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit).
 
-<br/>
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Tí a dáàbò bò tàbí Gbangba: ìdí tí ó fi ṣe pàtàkì
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Who is this for?
+Tí o bá fi ZEC ránṣẹ́ láti Àpò Owó Tí a dáàbò bò sí àdírẹ́sì **Tí a dáàbò bò**, iye náà, ẹni tó fi ránṣẹ́ àti ẹni tó gbà á yóò wà ní Àṣírí.
 
-- Àwọn tó ní ZEC tí wọ́n fẹ́ fún ètò kan tí wọ́n bìkítà nípa rẹ̀
-- Àwọn olùrànlọ́wọ́ tí wọ́n fẹ́ kí ẹ̀bùn wọn wà ní ìkọ̀kọ̀
-- Ẹnikẹ́ni tó bá ń wá àkójọ àwọn àjọ láti ṣètìlẹ́yìn pẹ̀lú ZEC
+Tí o bá fi ránṣẹ́ sí àdírẹ́sì **Gbangba**, ẹ̀bùn náà yóò hàn lórí blockchain: ẹnikẹ́ni lè rí iye náà, ìgbà tí ó dé àti ìwọ̀ntúnwọ̀nsì ètò náà. Ìṣe mìíràn nínú Àpò Owó Tí a dáàbò bò rẹ yóò ṣì wà ní Àṣírí, ṣùgbọ́n ẹ̀bùn náà fúnra rẹ̀ jẹ́ ohun gbogbo ènìyàn lè rí. Wo [Turnstile](/zcash-tech/the-turnstile) láti mọ ohun tó di gbangba nígbà tí ZEC bá kúrò nínú Púùlù tí a dáàbò bò.
 
-Tí o bá ń ṣiṣẹ́ àjọ tí kì í ṣe ti èrè, tí o sì fẹ́ gba ZEC, wo [Gba Awọn ẹbun ikọkọ gẹgẹbi Alaiṣẹ-èrè AMẸRIKA](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit).
+Àwọn ọ̀nà méjèèjì ṣì ń ṣe àtìlẹ́yìn fún ètò náà. Tí a dáàbò bò kàn ń pa ẹ̀bùn náà mọ́ ní Àṣírí.
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Shielded or transparent: why it matters
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Àwọn àjọ àìjẹ́rè tó gba ZEC Tí a dáàbò bò
 
-Nígbà tí o bá fi ZEC láti àpò owó tí a fi ààbò pamọ́ sí àdírẹ́sì **tí a fi ààbò pamọ́**, iye owó náà, olùránṣẹ́ àti olùgbà gbogbo wọn ló máa wà ní ìkọ̀kọ̀.
-
-Tí o bá fi ránṣẹ́ sí àdírẹ́sì **tí ó ṣe kedere**, ẹ̀bùn náà yóò hàn lórí blockchain: ẹnikẹ́ni lè rí iye rẹ̀, nígbà tí ó dé àti ìwọ̀n owó tí àjọ náà ní. Iṣẹ́ mìíràn tí àpò ìpamọ́ rẹ yóò ṣe máa jẹ́ àṣírí, ṣùgbọ́n ẹ̀bùn náà fúnra rẹ̀ jẹ́ ti gbogbo ènìyàn. Wo [Ìyípadà náà](/zcash-tech/the-turnstile) fún ohun tí ó di gbangba nígbà tí ZEC bá fi adágún tí a dáàbò bò sílẹ̀.
-
-Àwọn méjèèjì ṣì ń ṣètìlẹ́yìn fún àjọ náà. Shielded kàn ń pa ẹ̀bùn náà mọ́ ní ìkọ̀kọ̀.
-
-<br/>
-
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Nonprofits that accept shielded ZEC
-
-| Àjọ | Ohun tí ó ṣe | Ojú ìwé ìtọrẹ | Àdírẹ́sì | Àwọn Àkíyèsí |
+| Ètò | Ohun tí ó ń ṣe | Ojú-ewé ìtọrẹ | Àdírẹ́sì | Àlàyé |
 |---|---|---|---|---|
-| Zcash Foundation | Àjọ tí kìí ṣe ti orílẹ̀-èdè Amẹ́ríkà tí ó ń kọ́ àwọn ètò ìṣiṣẹ́ Zcash bíi Zebra àti FROST | [Fọ́ọ̀mù ìtọrẹ](https://www.jotform.com/form/251874383638065) | Abojuto (Iṣọkan) | Ó sọ pé ó jẹ́ 501(c)(3) àti pé ẹ̀bùn ZEC ni a lè yọ kúrò nínú owó orí. Fọ́ọ̀mù náà béèrè fún ọjọ́, iye àti iye USD tí o bá fẹ́ ìwé ẹ̀rí ìsanwó kan |
-| Àwọn Ìyá Lódì sí Ìdájọ́ Ìkà | Ẹgbẹ́ Amẹ́ríkà ń ṣiṣẹ́ lòdì sí àwọn ìdájọ́ ẹ̀wọ̀n àìtọ́ | [Ṣe ìtọrẹ](https://mothersagainstcruelsentencing.org/donate/) | Abojuto (Iṣọkan) | Ó sọ pé ó jẹ́ 501(c)(3) àti pé àwọn ẹ̀bùn ni a lè yọ̀ǹda owó orí |
-| ZecHub | Ibudo eto-ẹkọ agbegbe ti o wa ni ẹhin wiki yii | [Ṣe ìtọrẹ](https://zechub.wiki/donation) | Abojuto (Iṣọkan) | Kò sí ipò owó-orí tí a sọ |
-| Ẹgbẹ́ Ìwádìí Ìpamọ́ Ṣíṣí | èrè àìsí-èrè ti orílẹ̀-èdè Kanada lẹ́yìn ìránṣẹ́ ìkọ̀kọ̀ Cwtch | [Ṣe ìtọrẹ](https://openprivacy.ca/donate/) | Ààbò (Sapling) | Àwùjọ kan ní Kánádà; sọ pé owó ìtọrẹ kì í ṣe owó orí. Àdírẹ́sì náà ni Sapling, kì í ṣe Unified |
-| Shielded Labs | Ilé-iṣẹ́ Swiss, tí a fi owó ìrànlọ́wọ́ ṣe, ń ṣiṣẹ́ lórí ìlànà Zcash | [Fọ́ọ̀mù ìbánisọ̀rọ̀](https://shieldedlabs.net/contact/) | A dáàbò bo | Aaye ayelujara wọn ko ni adirẹsi ati pe o n beere lọwọ awọn olufunni lati kan si wọn. A fi awọn adirẹsi naa si ori aaye naa [ìtàkùn ní ọdún 2023](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855); jẹrisi pẹlu wọn ṣaaju fifiranṣẹ |
+| Zcash Foundation | Àjọ àìjẹ́rè Amẹ́ríkà tó ń kọ́ ètò ìpìlẹ̀ Zcash bíi Zebra àti FROST | [Fọ́ọ̀mù ìtọrẹ](https://www.jotform.com/form/251874383638065) | Tí a dáàbò bò (Unified) | Ó sọ pé ó jẹ́ 501(c)(3) àti pé àwọn ẹ̀bùn ZEC ni a lè yọ kúrò nínú owó-orí. Fọ́ọ̀mù náà béèrè ọjọ́, iye àti iye rẹ̀ ní USD tí o bá fẹ́ ìwé-ẹ̀rí |
+| Mothers Against Cruel Sentencing | Ẹgbẹ́ Amẹ́ríkà tó ń ṣiṣẹ́ láti fòpin sí àwọn ìdájọ́ ẹ̀wọ̀n tí kò tọ́ | [Ṣètọrẹ](https://mothersagainstcruelsentencing.org/donate/) | Tí a dáàbò bò (Unified) | Ó sọ pé ó jẹ́ 501(c)(3) àti pé a lè yọ àwọn ìtọrẹ kúrò nínú owó-orí |
+| ZecHub | Ibùdó ìmọ̀ ẹ̀kọ́ àwùjọ tó wà lẹ́yìn wiki yìí | [Ṣètọrẹ](https://zechub.wiki/donation) | Tí a dáàbò bò (Unified) | Kò sọ ipò owó-orí rẹ̀ |
+| Open Privacy Research Society | Àjọ àìjẹ́rè Kánádà tó wà lẹ́yìn ohun èlò ìfiránṣẹ́ aládàáni Cwtch | [Ṣètọrẹ](https://openprivacy.ca/donate/) | Tí a dáàbò bò (Sapling) | Ẹgbẹ́ Kánádà kan; ó sọ pé a kò lè yọ àwọn ìtọrẹ kúrò nínú owó-orí. Àdírẹ́sì náà jẹ́ Sapling, kì í ṣe Unified |
+| Shielded Labs | Ètò orílẹ̀-èdè Switzerland tí ìtọrẹ ń náwó fún, tó ń ṣiṣẹ́ lórí ìlànà Zcash | [Fọ́ọ̀mù ìbánisọ̀rọ̀](https://shieldedlabs.net/contact/) | Tí a dáàbò bò | Ojú-òpó rẹ̀ kò ní àdírẹ́sì, ó sì ní kí àwọn olùtọrẹ kàn sí wọn. Wọ́n fi àwọn àdírẹ́sì ránṣẹ́ sí [forum ní 2023](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855); jẹ́rìí pẹ̀lú wọn kí o tó fi ránṣẹ́ |
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Nonprofits that accept transparent ZEC only
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Àwọn àjọ àìjẹ́rè tó gba ZEC Gbangba nìkan
 
-| Àjọ | Ohun tí ó ṣe | Ojú ìwé ìtọrẹ | Àwọn Àkíyèsí |
+| Ètò | Ohun tí ó ń ṣe | Ojú-ewé ìtọrẹ | Àlàyé |
 |---|---|---|---|
-| Ìpìlẹ̀ Frontier Electronics Foundation (EFF) | èrè fún òmìnira ara ẹni oní-nọ́ńbà ti Amẹ́ríkà | [Àwọn ọ̀nà míràn láti fúnni ní ẹ̀bùn](https://www.eff.org/pages/other-ways-give-and-donor-support) (Apá Ìtọrẹ Cryptocoin) | Ó sọ pé kò le fúnni ní ìwé ẹ̀rí owó orí, ẹ̀bùn tàbí ẹgbẹ́ fún àwọn ẹ̀bùn crypto |
-| Ìpìlẹ̀ Òmìnira ti Ìròyìn | Àjọ tí kìí ṣe ti èrè ní Amẹ́ríkà tí ó ń dáàbò bo àwọn oníròyìn, lẹ́yìn SecureDrop | [Owó Krípírọ́níkì](https://freedom.press/donate/cryptocurrency/) | Kan si wọn ṣaaju ki o to ṣetọrẹ ti o ba nilo iwe-ẹri owo-ori |
-| Iṣẹ́ Àgbékalẹ̀ Tor | Àjọ tí kìí ṣe ti orílẹ̀-èdè Amẹ́ríkà ló ń ṣiṣẹ́ lẹ́yìn Tor àti Tor Browser | [Owó Krípírọ́níkì](https://donate.torproject.org/cryptocurrency/) | Ó sọ pé ó jẹ́ 501(c)(3). Fún ìwé ẹ̀rí ìsanwó, fi àwọn àlàyé ìṣòwò rẹ ránṣẹ́ sí wọn lẹ́yìn tí o bá ti fún wọn. Àṣàyàn BTCPay rẹ̀ ń gba owó BTC, nítorí náà lo àdírẹ́sì ZEC |
-| Àkójọ Íńtánẹ́ẹ̀tì | Ilé ìkàwé oní-nọ́ńbà ti èrè ti US, ilé Wayback Machine | [Owó Krípírọ́níkì](https://archive.org/donate/cryptocurrency/) | Ko si awọn ilana gbigba wọle lori oju-iwe crypto |
+| Electronic Frontier Foundation (EFF) | Àjọ àìjẹ́rè Amẹ́ríkà tó ń dáàbò bo òmìnira araalu nípa ìmọ̀-ẹ̀rọ oní-nọ́ńbà | [Àwọn ọ̀nà mìíràn láti fúnni](https://www.eff.org/pages/other-ways-give-and-donor-support) (apá Ìtọrẹ Cryptocurrency) | Ó sọ pé kò lè fúnni ní ìwé ìjẹ́rìí owó-orí, ẹ̀bùn tàbí ọmọ ẹgbẹ́ fún àwọn ìtọrẹ crypto |
+| Freedom of the Press Foundation | Àjọ àìjẹ́rè Amẹ́ríkà tó ń dáàbò bo àwọn akọ̀ròyìn, tó wà lẹ́yìn SecureDrop | [Cryptocurrency](https://freedom.press/donate/cryptocurrency/) | Kàn sí wọn kí o tó ṣètọrẹ tí o bá nílò ìwé-ẹ̀rí owó-orí |
+| The Tor Project | Àjọ àìjẹ́rè Amẹ́ríkà tó wà lẹ́yìn Tor àti Tor Browser | [Cryptocurrency](https://donate.torproject.org/cryptocurrency/) | Ó sọ pé ó jẹ́ 501(c)(3). Tí o bá fẹ́ ìwé-ẹ̀rí, fi àlàyé Ìṣípò Owó rẹ ránṣẹ́ sí wọn lẹ́yìn tó o bá ṣètọrẹ. Àṣàyàn BTCPay rẹ̀ ń gba owó ní BTC, nítorí náà lo àdírẹ́sì ZEC |
+| Internet Archive | Ilé-ìkàwé oní-nọ́ńbà àjọ àìjẹ́rè Amẹ́ríkà, ilé Wayback Machine | [Cryptocurrency](https://archive.org/donate/cryptocurrency/) | Kò sí ìtọ́ni nípa ìwé-ẹ̀rí lórí ojú-ewé crypto |
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Donation platforms
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Àwọn pẹpẹ ìtọrẹ
 
-Àwọn ìtàkùn máa ń gba ZEC ní ipò ọ̀pọ̀lọpọ̀ àwọn àjọ ìrànlọ́wọ́, wọ́n sábà máa ń yí i padà sí dọ́là, wọ́n sì máa ń fi ìwé ẹ̀rí ìsanwó ránṣẹ́ sí ọ. Wọ́n jẹ́ ọ̀nà tó rọrùn láti fi ZEC fún àjọ ìrànlọ́wọ́ tí kò ní owó crypto fúnra rẹ̀. Kò sí ọ̀kan nínú wọn tó sọ pé ó gba ZEC, nítorí náà, retí láti fi ránṣẹ́ láti tàbí sí àdírẹ́sì tí ó ṣe kedere.
+Àwọn pẹpẹ gba ZEC dípò ọ̀pọ̀lọpọ̀ àwọn àjọ alàánú, wọ́n sábà máa ń yí i padà sí dọ́là, wọ́n sì máa ń fi ìwé-ẹ̀rí ránṣẹ́ sí ọ. Ọ̀nà tó rọrùn ni láti fúnni ní ZEC fún àjọ alàánú tí kò ní crypto fúnra rẹ̀. Kò sí èyíkéyìí tó sọ pé ó gba ZEC Tí a dáàbò bò, nítorí náà retí láti fi ránṣẹ́ láti àdírẹ́sì Gbangba tàbí sí i.
 
-| Pẹpẹ | Kí ni ó jẹ́ | ZEC |
+| Pẹpẹ | Ohun tí ó jẹ́ | ZEC |
 |---|---|---|
-| [The Giving Block](https://thegivingblock.com/resources/cryptocurrency-we-accept/) | Iṣẹ́ ìtọrẹ Crypto tí ọ̀pọ̀ àwọn àjọ tí kìí ṣe ti orílẹ̀-èdè Amẹ́ríkà ń lò | Àkójọ |
-| [Gbogbo.org](https://support.every.org/hc/en-us/articles/1500007829861-What-cryptocurrencies-coins-and-exchanges-does-Every-org-support) | Ìpìlẹ̀ ìtọrẹ fún àwọn àjọ ìrànwọ́ ní Amẹ́ríkà | Àkójọ |
-| [The Signatry](https://thesignatry.com/asset-giving/cryptocurrency/) | Owó tí àwọn Kristẹni gbà nímọ̀ràn láti fi ṣe olùfúnni | Wọ́n mẹ́nu kàn án lórí ojú ìwé crypto rẹ̀; kọ́kọ́ béèrè lọ́wọ́ wọn |
+| [The Giving Block](https://thegivingblock.com/resources/cryptocurrency-we-accept/) | Iṣẹ́ ìtọrẹ crypto tí ọ̀pọ̀lọpọ̀ àwọn àjọ àìjẹ́rè Amẹ́ríkà ń lò | Wọ́n ṣe àkójọ rẹ̀ |
+| [Every.org](https://support.every.org/hc/en-us/articles/1500007829861-What-cryptocurrencies-coins-and-exchanges-does-Every-org-support) | Pẹpẹ ìtọrẹ fún àwọn àjọ alàánú Amẹ́ríkà | Wọ́n ṣe àkójọ rẹ̀ |
+| [The Signatry](https://thesignatry.com/asset-giving/cryptocurrency/) | Owó ìpìlẹ̀ ìtọrẹ Kristẹni tí olùtọrẹ ń darí | A mẹ́nuba rẹ̀ lórí ojú-ewé crypto rẹ̀; kọ́kọ́ béèrè lọ́wọ́ wọn |
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> How to give
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Bí o ṣe lè ṣètọrẹ
 
-1. Yan àjọ kan lókè yìí kí o sì ṣí ojú ìwé ìtọrẹ wọn
-2. Da àdírẹ́sì ZEC náà láti ojú ìwé yẹn, kìí ṣe láti inú wiki yìí tàbí àwòrán ìṣàfihàn
-3. Ṣàyẹ̀wò àwọn ohun kikọ àkọ́kọ́ àti àwọn ohun kikọ tó kẹ́yìn lẹ́yìn tí o bá ti fi lẹ̀ ẹ́ mọ́
-4. Tí o bá fẹ́ ìwé ẹ̀rí ìsanwó, fi ìmeeli rẹ kún ìwé ìrántí (tí a fi ààbò pamọ́ nìkan) tàbí tẹ̀lé àkọsílẹ̀ àjọ náà lókè yìí
-5. Firanṣẹ́ láti ọ̀dọ̀ kan [àpò tí a dáàbò bò](/wallets)
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Common mistakes to avoid
-
-- Ṣíṣe àwòkọ àdírẹ́sì láti inú ìfìwéránṣẹ́ ìtàkùn, ìkànnì àwùjọ tàbí àwòrán àtijọ́ dípò ojú ìwé ti àjọ náà
-- Fifiranṣẹ lati paṣipaarọ kan, eyiti o le so ẹbun naa pọ mọ akọọlẹ rẹ
-- Mo n reti iwe-ẹri owo-ori lai ṣayẹwo akọsilẹ ajọ naa ni akọkọ
-- Fifiranṣẹ si adirẹsi Sapling lati inu apamọwọ ti ko le firanṣẹ si Sapling
+1. Yan ètò kan lókè kí o sì ṣí ojú-ewé ìtọrẹ rẹ̀
+2. Ṣe àdàkọ àdírẹ́sì ZEC láti ojú-ewé yẹn, kì í ṣe láti wiki yìí tàbí àwòrán ìfihàn
+3. Ṣàyẹ̀wò àwọn lẹ́tà díẹ̀ àkọ́kọ́ àti ìkẹyìn lẹ́yìn tó o bá ti lẹ̀ mọ́ ọn
+4. Tí o bá fẹ́ ìwé-ẹ̀rí, fi ímeèlì rẹ sínú Ọ̀rọ̀ Ìfiránṣẹ́ (Tí a dáàbò bò nìkan) tàbí tẹ̀lé àlàyé ètò náà lókè
+5. Fi ránṣẹ́ láti [Àpò Owó Tí a dáàbò bò](/wallets)
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Result
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Àwọn àṣìṣe tó wọ́pọ̀ láti yẹra fún
 
-O le:
-- Wa idi kan ti o gba ZEC
-- Yan àṣàyàn ààbò nígbà tí o bá fẹ́ kí ẹ̀bùn rẹ wà ní ìkọ̀kọ̀
-- Mọ kí o tó fúnni bóyá o máa gba ìwé ẹ̀rí ìsanwó
-
-Ǹjẹ́ o mọ ẹgbẹ́ àìrí-èrè kan tí ó gba ZEC tí a kò sì kọ orúkọ rẹ̀ sílẹ̀? Dábàá rẹ̀ pẹ̀lú ìbéèrè ìfàsẹ́yìn, kí o sì so ojú ìwé ìtọrẹ tirẹ̀ pọ̀.
+- Ṣíṣe àdàkọ àdírẹ́sì láti inú ìfìwéránṣẹ́ fórum, ìkànnì àwùjọ tàbí àwòrán ìfihàn àtijọ́ dípò láti ojú-òpó ètò náà fúnra rẹ
+- Fífi ránṣẹ́ láti Pẹpẹ Pàṣípààrọ̀, èyí tó lè so ẹ̀bùn náà mọ́ àkọọ́lẹ̀ rẹ
+- Ríretí ìwé-ẹ̀rí owó-orí láì kọ́kọ́ ṣàyẹ̀wò àlàyé ètò náà
+- Fífi ránṣẹ́ sí àdírẹ́sì Sapling láti inú Àpò Owó tí kò lè fi ránṣẹ́ sí Sapling
 
 <br/>
 
-## Àwọn Orísun
+## Dábàá ètò kan
 
-- [Ìpàdé Àwùjọ Zcash: Ìfúnni pẹ̀lú Zcash](https://forum.zcashcommunity.com/t/charitable-giving-with-zcash/54075)
-- Ojú ìwé ìtọrẹ àjọ kọ̀ọ̀kan, tí a so mọ́ àwọn tábìlì òkè yìí, ṣàyẹ̀wò ní October 27, 2026
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Related
-
-- [Gba Awọn ẹbun ikọkọ gẹgẹbi Alaiṣẹ-èrè AMẸRIKA](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit) - awọn ẹbun kanna lati ẹgbẹ ti iranlọwọ naa
-- [Gba Awọn ẹbun ni ikọkọ](/zcash-use-cases/receive-donations-privately) - fun awọn ẹni-kọọkan ati awọn oluṣe
-- [Àwọn Àkọsílẹ̀](/using-zcash/memos) - fi akọsilẹ tabi imeeli rẹ kun si ẹbun ti a daabobo
-- [Ìyípadà náà](/zcash-tech/the-turnstile) - kini o di gbangba nigbati ZEC ba fi adagun-odo ti o ni aabo silẹ
+Ṣé o mọ àjọ àìjẹ́rè kan tó gba ZEC tí kò sí nínú àkójọ yìí? Dábàá rẹ̀ pẹ̀lú ìbéèrè ìyípadà kóòdù, kí o sì fi ojú-ewé ìtọrẹ rẹ̀ fúnra rẹ̀ kún un.
 
 <br/>
 
-## Igbese ti o tẹle
+## Àwọn orísun
 
-- [Gba Awọn ẹbun ikọkọ gẹgẹbi Alaiṣẹ-èrè AMẸRIKA](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
+- [Zcash Community Forum: Ìtọrẹ àánú pẹ̀lú Zcash](https://forum.zcashcommunity.com/t/charitable-giving-with-zcash/54075)
+- Ojú-ewé ìtọrẹ ètò kọ̀ọ̀kan, tí a so mọ́ ọn nínú àwọn tábìlì lókè, tí a ṣàyẹ̀wò ní October 27, 2026
+
+<br/>
+
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Àwọn tó jọ mọ́ ọn
+
+- [Gba Àwọn Ẹ̀bùn Àṣírí gẹ́gẹ́ bí Àjọ Àìjẹ́rè Amẹ́ríkà](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit) - àwọn ẹ̀bùn kan náà láti ojú ìwòye àjọ alàánú
+- [Gba Àwọn Ìtọrẹ ní Àṣírí](/zcash-use-cases/receive-donations-privately) - fún ẹnì kọ̀ọ̀kan àti àwọn olùṣẹ̀dá
+- [Ọ̀rọ̀ Ìfiránṣẹ́](/using-zcash/memos) - fi àkọsílẹ̀ tàbí ímeèlì rẹ kún ẹ̀bùn Tí a dáàbò bò
+- [Turnstile](/zcash-tech/the-turnstile) - ohun tó di gbangba nígbà tí ZEC bá kúrò nínú Púùlù Tí a dáàbò bò
+
+<br/>
+
+## Ìlọsíwájú
+
+**Ìgbésẹ̀ 7 nínú 8**
+
+O ti mọ ibi tí o ti lè ṣètọrẹ ZEC àti bí o ṣe lè pa ẹ̀bùn náà mọ́ ní Àṣírí.
+
+## Ìgbésẹ̀ tó kàn
+
+- [Ṣètò Àṣírí fún Àwọn Akọ̀ròyìn](/zcash-use-cases/journalist-privacy-setup)
 
 <br/>
 

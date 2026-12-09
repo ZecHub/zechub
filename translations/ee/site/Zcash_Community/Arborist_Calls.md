@@ -4,55 +4,41 @@
 
 # Arborist Calls
 
-Zcash Arborist Calls nye protocol ƒe ɖoɖoŋgɔgblɔƒe ƒe kpekpewo siwo dzɔna ɣesiaɣi, eye wonɔa ŋku ɖom ɖe mɔ̃ ƒe sewo trɔtrɔ ƒe ɖoɖo, gbegbɔgblɔ ɖi ɣaɣla dzesi ŋɔŋlɔ ƒe dɔwɔwɔ, gakotoku [wallet] kple nuto ƒe nɔƒeɖoɖowo, kple protocol ƒe nukpɔkpɔ dzi.
+Arborist Calls nye mɔ̃ɖoɖo ƒe ɖoɖo ŋuti etsotso siwo wɔna zi geɖe, eye Zcash Foundatione nye ame siwo tsɔa wo ƒoa nu. Woƒe taɖodzinu nye mɔ̃ ƒe sewo trɔtrɔ [network upgrade] ɖoɖo, gbegbɔgblɔ ɖi [consensus] ɣaɣla dzesi ŋɔŋlɔ [node] ƒe ɖoɖo, gakotoku [wallet] kple mɔ̃ɖoɖo ƒe nuwo ƒe dɔwɔwɔ, kple mɔ̃ɖoɖo ŋuti nyatakaka. Ame sia ame ate ŋu akpɔ nyagblɔɖi la, eye woŋlɔa ɖeɖe sia ɖeɖe.
 
-Arborist Calls ƒe axa si nye dɔmeŋkɔ la, Zcash Foundation wɔnɛ:
+<LinkButton href="/arborist-calls" label="Di ɖeɖe ƒe nyagblɔɖi xexlẽdzesi la" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)****
+<OrgLinks items='[{"label":"Dɔwɔƒe ƒe akpa","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting ŋɔŋlɔwo","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube playlist","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash Nuŋɔŋlɔ kple ɖoɖo Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community forum","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Di kpekpe ƒe archive
-  </a>
-</p>
+## Nu kae woƒoa nu le ŋu
 
-## Ale si nàte ŋu akpɔ ɖe eŋu
+- Mɔ̃ ƒe sewo trɔtrɔ kple wo ɖoɖo
+- Gbegbɔgblɔ ɖi ɣaɣla dzesi ŋɔŋlɔ ƒe ɖoɖo ƒe nyawo
+- Gakotoku, SDK kple gakotoku bɔbɔe ƒe mɔ̃ɖoɖo ƒe nuwo
+- Mɔ̃ɖoɖo ŋuti nyatakaka kple ɖoɖo siwo wotsɔ do ŋgɔ
 
-Kpekpeawo trɔa wo ŋutɔ le ɣeyiɣi ƒe teƒe eve siwo wɔna ɣesiaɣi dome, ale be amewo siwo tso nutowo me ate ŋu akpɔ ɖe eŋu. Zã dɔmeŋkɔ Zcash Foundation ƒe axa la na kalenda ƒe faɛlwo kple Zoom ƒe ƒoƒoawo siwo le fifia:
+## Ŋɔŋlɔɖeɖewo
 
-- **15:00 UTC** ɣeyiɣi ƒe teƒe
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Ŋɔŋlɔɖeɖewo tso Zcash Foundation channel la me" compact="true" />
 
-Foundation ƒe axa la nye nyateƒe ƒe teƒe na ŋkɔŋlɔɖoƒe ƒe ƒoƒoawo, kalenda ƒe faɛlwo, kple kpekpe ƒe mɔkeke, elabena kpekpe ƒe ƒoƒoawo ate ŋu atrɔ.
+## Ale si nàte ŋu akpe ɖe ŋu
 
-## Nudzodzro, Agenda, Kple Mawo ƒe Nudzodzrowo
+Ɖeɖe siawo wɔa ɖe ɣeyiɣi eve siwo dzɔna zi geɖe dzi, be ame siwo le teƒe vovovowo nàte ŋu akpe ɖe ŋu. Ɖeɖeawo dometɔ ɖeka nye **15:00 UTC**. [Zcash Foundation ƒe Arborist Calls akpa](https://zfnd.org/arborist-calls/)e nye nyatakaka si wòle be wòade dzi na le kalenda faɛlwo, ŋkɔŋlɔ kple ɖeɖe ƒe kadodo ŋu, elabena kadodo siawo ate ŋu atrɔ.
 
-- Agenda bliboa kple kpekpe ƒe ŋkɔŋlɔwo: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Archive si wòate ŋu adi le wiki sia dzi: [Arborist Calls archive](/arborist-calls)
-- Mawo ƒe nudzodzro yeyeawo: [Zcash Arborist Call ƒe playlist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Zcash R&D ƒe amewo ƒe nuƒoƒo: [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- Nuƒoƒo didi: [Zcash Community Forum](https://forum.zcashcommunity.com/)
+## Ŋɔŋlɔwo kple ɖoɖoɖeɖewo
 
-## Ame Siwo Wòle Be Woava
+- [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes): ɖoɖoɖeɖewo kple ŋɔŋlɔ tso woƒe ŋu
+- [Arborist Calls ƒe nyagblɔɖi xexlẽdzesi](/arborist-calls): ɖeɖe ɖesiaɖe ƒe xexlẽdzesi si wòate ŋu adi le wiki sia dzi, kple woƒe didienu [note]
+- [Zcash Arborist Call ƒe playlist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): ŋɔŋlɔɖeɖewo le YouTube
 
-Arborist Calls wɔa vi na:
+## Ame kae wòle be wòakpe ɖe ŋu
 
-- Protocol ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo kple nukpɔkpɔlawo
-- Ɣaɣla dzesi ŋɔŋlɔ, gakotoku, SDK, kple lightwallet nuto ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo
-- Ga ƒe kpekpeɖeŋu ƒe xɔlawo siwo ƒe dɔ ku ɖe gbegbɔgblɔ ɖi, mɔ̃ ƒe sewo trɔtrɔ, alo protocol ƒe nɔƒeɖoɖowo ŋu
-- Hamea me tɔwo siwo di be woate ŋu ayɔ tekniki ƒe nyametsotso le amewo katã ƒe ŋkume
+- Mɔ̃ɖoɖo ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo [developer] kple nyatakakadzela
+- ɣaɣla dzesi ŋɔŋlɔ, gakotoku, SDK kple gakotoku bɔbɔe ƒe mɔ̃ɖoɖo ƒe ɖoɖoŋlɔlawo
+- Ga ƒe kpekpeɖeŋu [grant] xɔlawo siwo ƒe dɔwɔwɔ do gbegbɔgblɔ ɖi, mɔ̃ ƒe sewo trɔtrɔ alo mɔ̃ɖoɖo ƒe nuwo ŋu
+- Ƒomea me tɔwo siwo di be yewoasrɔ̃ mɔ̃ɖoɖo ƒe nyawo ɖoɖoa le ɖame
 
-## Playlist
+## Kpe ɖe nyagblɔɖi la ŋu
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash Nuŋɔŋlɔ kple ɖoɖo Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash Ƒomea ƒe forum](https://forum.zcashcommunity.com/) na nyagblɔɖi siwo doa ŋgɔ wu le ŋɔŋlɔ me

@@ -1,119 +1,157 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Sapling.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie ibe"/>
 </a>
 
 # Sapling
 
-> Sapling malitere ịrụ ọrụ na mainnet Zcash na block 419,200 (Ọktoba 29, 2018, 02:15 UTC).
+Sapling malitere ịrụ ọrụ na mainnet Zcash na block 419,200 (October 29, 2018, 02:15 UTC).
 
-Ihe ị ga-amụta: Sapling mere ka ịkwụ ụgwọ Zcash nke onwe bụrụ nke dị ngwa ma dị mfe nke ga-arụ ọrụ na ekwentị ma ọ bụ hardware wallet.
+> **Ihe ndekọ akụkọ ihe mere eme.** Ibe a na-akọwa Sapling ka ọ dị mgbe ọ malitere ịrụ ọrụ na October 29, 2018. Network upgrade ndị sochirinụ nwere ike gbanwee iwu ndị a. Maka ọnọdụ dị ugbu a, lee [Network Upgrades](/start-here/network-upgrades).
 
-Sapling bụ network upgrade Zcash nke abụọ dị mkpa, nke malitere n'emume ncheta afọ abụọ nke Zcash. Ọ bụ consensus hard fork nke wughachiri otu e si ejikọta Azụmahia (transaction) nke e chebere echebe. A kọwara mwepụta ya site na ZIP 205, iwu signature Azụmahia ọhụrụ site na ZIP 243, ha abụọ dabere na ZIP 200, usoro network upgrade. Nkọwa zuru ezu dị na Protocol Specification nke Zcash. Electric Coin Company wuru upgrade ahụ wee wepụta ụdị mbụ kwadoro ya, zcashd 2.0.0, n'Ọgọọst 2018. Na chain, network na-eji consensus branch id ya amata iwu Sapling.
+Sapling bụ network upgrade Zcash nke abụọ dị mkpa, malitekwara ịrụ ọrụ n’ụbọchị ncheta afọ abụọ nke Zcash. Ọ bụ hard fork consensus nke wughachiri etu e si achịkọta Azụmahia ndị nke e chebere echebe (nkeonwe). A kọwara ntinye ya na ZIP 205, iwu ọhụrụ maka signature Azụmahia dịkwa na ZIP 243; ha abụọ gbadoro ụkwụ na ZIP 200, usoro network upgrade. Nkọwa zuru ezu dị na Zcash Protocol Specification. Electric Coin Company rụrụ network upgrade a ma wepụta nsụgharị mbụ kwadoro ya, zcashd 2.0.0, n’August 2018. N’elu chain, netwọk na-amata iwu Sapling site na consensus branch id ya.
 
-Ihe mere nke a ji dị mkpa. Tupu Sapling, ime Kwụọ ụhwọ nkeonwe n'ezie pụtara ichere ọtụtụ nkeji ebe kọmputa gị ji gigabyte ọtụtụ nke ebe nchekwa rụọ proof (proof). Nke ahụ dị nwayọ ma dị arọ nke ukwuu maka ọtụtụ mmadụ, ya mere ọtụtụ ndị ọrụ, exchange, na ụlọ ahịa ahapụ Azụmahia nke e chebere echebe ma ziga ZEC n'ihu ọha kama. Sapling belatara ọrụ ahụ ruo sekọnd ole na ole na ihe dị ka megabyte 40 nke ebe nchekwa. Mgbanwe ahụ naanị ya mere ZEC nke e chebere echebe bụrụ ihe bara uru iji na ndụ kwa ụbọchị, na ekwentị nkịtị na hardware wallet.
+## Nchịkọta ngwa ngwa
 
-## Na nkenke
+| | |
+|---|---|
+| **Malitere ịrụ ọrụ** | Mainnet block 419,200, October 29, 2018, 02:15 UTC |
+| **A na-akpọkwa ya** | Network Upgrade 2, network upgrade nke abụọ nke Zcash |
+| **Onye tinyere ya n’ọrụ** | [ZIP 205](https://zips.z.cash/zip-0205), ya na [ZIP 243](https://zips.z.cash/zip-0243) maka signature Azụmahia; e wepụtara ya na zcashd 2.0.0 (August 2018) |
+| **Consensus branch id** | 76b809bb |
+| **Mgbanwe ndị bụ isi** | Spend na Output circuits, adreesị dị iche iche, viewing keys, ikewapụ ịrụ proof na ịbanye aka n’akwụkwọ |
+| **Ọnụ ọrụ maka Azụmahia nke e chebere echebe** | Sekọnd ole na ole na ihe dị ka 40 MB nke ebe nchekwa, dị ka Electric Coin Company si kwuo |
+| **Trusted setup** | Emume ọtụtụ mmadụ nwere akụkụ abụọ (Powers of Tau, ma mesịa Sapling MPC) |
 
-- Sapling bụ network upgrade Zcash ukwu nke abụọ, nke malitere na block 419,200 (Ọktoba 29, 2018, 02:15 UTC) — ụbọchị ncheta afọ nke abụọ nke Zcash.
-- Ọ wughachiri Azụmahia nke e chebere echebe gburugburu circuit abụọ e wuru maka ọrụ kpọmkwem (Spend na Output), dochie otu circuit JoinSplit dị nwayọ nke Sprout (ZIP 205, ZIP 243).
-- Ihe si na ya pụta: iwu proof siri n’ime nkeji na gigabyte ebe nchekwa gbadaa ruo sekọnd ole na ole na ihe dị ka 40 MB — dị mfe nke ukwuu maka ekwentị na hardware wallet.
-- Njirimara ọhụrụ: Adreesị akpa ego dị iche iche (ọtụtụ Adreesị akpa ego Kwụọ ụhwọ Ihe na-apughi ijikọ ọnụ sitere n’otu igodo), viewing key maka nnweta naanị maka nyocha, na ikewapụ iwu proof na mbinye signature.
-- Paramiita ya sitere n’emume nke akụkụ ọtụtụ nwere usoro abụọ (Powers of Tau + Sapling MPC); nchekwa na-adịgide ma ọ bụrụgodị na naanị otu onye sonyere mere ihe n’eziokwu.
+## Ihe mere o ji dị mkpa
+
+Tupu Sapling, ime Kwụọ ụhwọ nkeonwe n’ezie pụtara ichere ọtụtụ nkeji ka kọmputa gị na-arụsi ọrụ ike iji ọtụtụ gigabytes ebe nchekwa wuo proof. Nke a dị nwayọ nke ukwuu ma chọọ akụrụngwa dị ukwuu nke na ọtụtụ mmadụ enweghị ike iji ya, ya mere ọtụtụ ndị ọrụ, exchange, na ụlọ ahịa hapụrụ Azụmahia ndị nke e chebere echebe, kama iziga ZEC n’ihu ọha. Sapling belatara ọrụ ahụ ka ọ bụrụ sekọnd ole na ole na ihe dị ka megabyte 40 nke ebe nchekwa. Mgbanwe a naanị ya mere ka ZEC nke e chebere echebe dị mfe iji kwa ụbọchị, na ekwentị nkịtị nakwa na hardware wallet.
 
 ## Ntụnyere anya
 
-Sprout bụ onye ozi nzuzo nke ji aka ya ebu akwụkwọ ozi ọ bụla gafee mba ahụ — nzuzo zuru oke, mana ọ dị nwayọ ma na-agwụ ike. Sapling mere ka otu onye ozi ahụ bụrụ onye na-agba igwe nke nwere obere akpa n'azụ ya: ka bụ nke nzuzo, mana ọ dị ngwa nke ọma maka nnyefe kwa ụbọchị. Igodo viewing key ọhụrụ dịkwa ka inye onye nyocha windo doro anya n'ime akwụkwọ ndekọ onye ozi ahụ, n'enyeghị ya Igodo ego nke ibu ahụ mgbe ọ bụla.
+Sprout bụ onye ozi nzuzo ji ụkwụ gafee obodo niile na-ebuga akwụkwọ ozi ọ bụla — nzuzo zuru oke, ma nwayọ ma na-agwụ ike. Sapling mere ka otu onye ozi ahụ ghọọ onye na-agba ịnyịnya nwere obere akpa dị mfe: ọ ka bụ nkeonwe, ma ọ na-agba ọsọ nke ọma iji na-ebuga ihe kwa ụbọchị. Viewing keys ọhụrụ ahụ dịkwa ka inye onye nyocha windo doro anya o ji hụ ihe dị n’akwụkwọ ndekọ onye ozi ahụ, n’ebughị ụzọ nye ya igodo nke ihe a na-ebu.
+
 
 ## Ihe gbanwere
 
-Obi Sapling bụ ụzọ ngwa ngwa iji wuo zero-knowledge proof nke na-eme ka Azụmahia nke e chebere echebe bụrụ nkeonwe. Nhazi mbụ Sprout ji otu proving circuit (JoinSplit circuit) nke dị nwayọ ma na-achọ ebe nchekwa dị ukwuu. Sapling jiri circuit abụọ e wuru maka ọrụ kpọmkwem dochie ya, Spend circuit na Output circuit, dịka akọwara na Protocol Specification nke Zcash. Ihe si na ya pụta bụ mbelata ọnụ ahịa dị ukwuu. Maka Electric Coin Company ọ bụla, enwere ike iwulite Azụmahia nke e chebere echebe n'ime sekọnd ole na ole site n'iji ihe dị ka megabyte 40 nke ebe nchekwa. Ntọala Sprout tupu Sapling dị arọ karịa nke ukwuu, ihe dị ka nkeji na gigabyte ọtụtụ nke ebe nchekwa (ọnụọgụ ndị a nke akụkụ Sprout bụ ntọala atụ a na-ekwukarị).
+Isi ihe dị na Sapling bụ ụzọ dị ngwa iji wuo proof zero-knowledge nke na-eme ka Azụmahia nke e chebere echebe bụrụ nkeonwe. Nhazi mbụ nke Sprout jiri otu proving circuit (JoinSplit circuit), nke dị nwayọ ma na-achọ ebe nchekwa buru ibu. Sapling ji circuit abụọ e mere maka ọrụ kpọmkwem dochie ya: Spend circuit na Output circuit, ndị a kọwara na Zcash Protocol Specification. Ihe si na ya pụta bụ nnukwu mbelata ọnụ ahịa. Dị ka Electric Coin Company si kwuo, a pụrụ iwulite Azụmahia nke e chebere echebe n’ime sekọnd ole na ole, jiri ihe dị ka megabyte 40 nke ebe nchekwa. Ọnọdụ ntọala nke Sprout tupu Sapling dị arọ karịa nke ukwuu, were ọtụtụ nkeji na ọtụtụ gigabyte ebe nchekwa (ọnụọgụ ndị metụtara Sprout bụ atụmatụ, ibe a enyeghịkwa isi mmalite kpọmkwem maka ha).
 
 ![Sprout versus Sapling shielded transaction cost](/content-images/sapling-before-after-a045b0b48f.webp)
 
 ## Igodo ọhụrụ
 
-Sapling webatakwara usoro ọhụrụ nke Adreesị akpa ego na igodo nke e chebere echebe. Otu igodo nwere ike ịmepụta ọtụtụ Adreesị akpa ego dị iche iche, bụ Adreesị akpa ego Kwụọ ụhwọ dị iche iche nke onye na-ekiri n'èzí enweghị ike ijikọghachi ibe ha. Sapling gbakwụnyere viewing key kwa: viewing key zuru ezu ma ọ bụ nke na-abata na-enye gị ohere ịkekọrịta ike ịhụ nkọwa Azụmahia e-akpa ego na-enweghị inye ikike iji ego dị n'ime ya. Nke a bara uru maka nyocha, idekọ ego, ma ọ bụ naanị igosi na e mere Kwụọ ụhwọ.
+Sapling webatakwara ụdị adreesị na igodo ọhụrụ nke e chebere echebe. Otu igodo nwere ike iwepụta ọtụtụ adreesị dị iche iche, ya bụ adreesị Kwụọ ụhwọ dị iche iche nke onye na-ekiri ihe si n’èzí na-apụghị ijikọ ọnụ. Sapling gbakwụnyere viewing keys: full viewing key ma ọ bụ incoming viewing key na-enye gị ohere ịkekọrịta ikike ịhụ nkọwa Azụmahia nke e-akpa ego n’ebughị ụzọ nye ikike imefu ego dị na ya. Nke a bara uru maka nyocha, idekọ ego, ma ọ bụ igosi naanị na e mere Kwụọ ụhwọ.
 
-Mgbanwe metụtara ya bụ na Sapling kewapụrụ ọrụ iwulite proof na ọrụ ịbịanye signature na Azụmahia. Ngwaọrụ nke na-arụ zero-knowledge proof adịghịzi mkpa ịbụ ngwaọrụ jidere ikike imefu ego. Nkewa a bụ ihe na-eme ka hardware wallet debe Igodo ego gị iche, ebe ngwaọrụ ọzọ na-arụ ọrụ proof dị arọ karị.
+Mgbanwe ọzọ metụtara ya bụ na Sapling kewapụrụ ọrụ iwu proof na ọrụ ịbanye aka n’akwụkwọ Azụmahia. Ngwaọrụ na-ewu proof zero-knowledge adịkwaghị mkpa ịbụ otu ngwaọrụ ahụ na-ejide ikike imefu ego. Nkewapụ a na-eme ka hardware wallet nwee ike idobe igodo ego gị n’ebe dịpụrụ adịpụ, ebe ngwaọrụ ọzọ na-arụ ọrụ proof dị arọ karị.
 
 ![Proving device hands the proof to a separate signing device](/content-images/sapling-decoupled-spend-6fceca13a2.webp)
 
 ## Trusted setup
 
-Circuit nke Sapling dabere na otu public parameters a ga-eji nlezianya mepụta. Ọ bụrụ na otu onye mepụtara ha naanị ya ma debe data nzuzo fọdụrụnụ (…toxic waste…), onye ahụ nwere ike ịmepụta proof aghụghọ. Iji zere nke a, parameters sitere na emume nke akụkụ ọtụtụ, nke nwere ọkwa abụọ. Ọkwa 1, nke a na-akpọ Powers of Tau, enweghị njikọ na circuit, nke pụtara na ejikọtaghị ya na circuit kpọmkwem nke Sapling. Ọkwa 2, Sapling MPC, bụ nke kpọmkwem maka circuit. Ọkwa ọ bụla na-adị nchebe ma ọ bụrụhaala na opekata mpe otu onye sonyere bụ onye eziokwu ma bibie toxic waste ya, ya mere emume ahụ na-ada naanị ma ọ bụrụ na ndị sonyere niile na-arụkọ ọrụ aghụghọ.
+Circuit nke Sapling na-adabere na ọtụtụ parameters ọha e kwesịrị iwepụta nke ọma. Ọ bụrụ na otu onye mepụtara ha naanị ya ma debe data nzuzo fọdụrụnụ (…ihe mkpofu na-egbu egbu…), onye ahụ gaara enwe ike imepụta proof ụgha. Iji gbochie nke a, e si n’emume ọtụtụ mmadụ nwere akụkụ abụọ nweta parameters ndị ahụ. Akụkụ nke mbụ, nke a na-akpọ Powers of Tau, anaghị adabere na circuit, ya bụ na e jighị ya kpọmkwem maka circuit nke Sapling. Akụkụ nke abụọ, Sapling MPC, bụ nke a haziri maka circuit kpọmkwem. Akụkụ nke ọ bụla na-anọgide na-adị nchebe ma ọ bụrụhaala na opekata mpe otu onye sonyere na-eme ihe n’eziokwu ma bibie data mkpofu ya; ya mere, emume ahụ ga-ada naanị ma ọ bụrụ na ndị niile sonyere jikọrọ aka n’aghụghọ.
 
-## Otu o siri malite
+## Etu o si malite ịrụ ọrụ
 
-Sapling soro Overwinter, upgrade June 2018 nke kwadebere usoro upgrade nke network. Electric Coin Company setịpụrụ ogo mmalite mainnet na zcashd 2.0.0, nke ewepụtara n'Ọgọọst 2018, network wee gbanwee gaa n'iwu Sapling mgbe a gwupụtara block 419,200. Na chain, a na-eji consensus branch id Sapling akara oge ahụ.
+Sapling sochiri Overwinter, network upgrade nke June 2018 nke kwadebere usoro network upgrade nke netwọk ahụ. Electric Coin Company setịpụrụ ịdị elu mmalite mainnet na zcashd 2.0.0, nke e wepụtara na August 2018, netwọk ahụ wee gbanwee gaa n’iwu Sapling mgbe a gwupụtara block 419,200. N’elu chain, consensus branch id nke Sapling na-egosi oge ahụ.
 
 ![Timeline from Zcash launch to Sapling activation](/content-images/sapling-timeline-6cad184c30.webp)
 
-## Njehie ndị a na-ahụkarị
+## Mmejọ ndị a na-emekarị
 
-- **Iche na Kwụọ ụhwọ nke e chebere echebe [shielded payments] na-adị mfe iji mgbe niile.** Tupu Sapling, iwulite proof na-ewe nkeji ole na ole na gigabyte nke ebe nchekwa, ya mere ọtụtụ ndị ọrụ, exchange, na ụlọ ahịa zere Azụmahia nke e chebere echebe kpamkpam.
-- **Ịkpọ Adreesị akpa ego Sapling otu ihe ahụ dị ka nke Sprout.** Sapling webatara ụdị Adreesị akpa ego na igodo nke ya (gbakwunyere Adreesị akpa ego dị iche iche na viewing key); igodo Sprout anaghị arụkọ ọrụ na Adreesị akpa ego Sapling.
-- **Ikwere na trusted setup bụ “ihe nzuzo nke otu ụlọ ọrụ”.** Ọ bụ emume ọtụtụ ndị sonyere: naanị ma ọ bụrụ na ndị niile sonyere emekọrịta ọnụ ka a pụrụ ịkpụ proof ụgha.
-- **Iche na Sapling gbanwere ntọpụta ma ọ bụ nguzo ego.** Ọ gbanwere otú e si ewu Azụmahia nke e chebere echebe — ọ nweghị ego ZEC metụtara.
-- **Iche na ime proof na ịnye signature ga-eme n’otu ngwaọrụ.** Nkewapụ Sapling bụ kpọmkwem ihe na-eme ka hardware wallet debe Igodo ego iche, ebe ngwaọrụ ọzọ na-ewu proof.
+- **Iche na a na-eji Kwụọ ụhwọ ndị e chebere echebe eme ihe mgbe niile.** Tupu Sapling, iwu proof na-ewe ọtụtụ nkeji ma jiri ọtụtụ gigabyte ebe nchekwa, ya mere ọtụtụ ndị ọrụ, exchange, na ụlọ ahịa hapụrụ Azụmahia ndị nke e chebere echebe kpamkpam.
+- **Ịkpọ adreesị Sapling otu ihe na nke Sprout.** Sapling webatara ụdị adreesị na igodo nke ya (tinyere adreesị dị iche iche na viewing keys); igodo Sprout anaghị arụkọ ọrụ na adreesị Sapling.
+- **Ikwere na trusted setup bụ …ihe nzuzo nke otu ụlọ ọrụ….** Ọ bụ emume ọtụtụ mmadụ: naanị ma ọ bụrụ na ndị niile sonyere jikọrọ aka ka a ga-enwe ike imepụta proof ụgha.
+- **Iche na Sapling gbanwere mwepụta ego ma ọ bụ nguzozi.** Ọ gbanwere etu e si ewu Azụmahia ndị nke e chebere echebe — o nweghị ego ZEC metụtara.
+- **Iche na iwu proof na ịbanye aka n’akwụkwọ ga-emerịrị n’otu ngwaọrụ.** Nkewapụ Sapling bụ kpọmkwem ihe na-enye hardware wallet ohere idobe igodo ego n’ebe dịpụrụ adịpụ, ebe ngwaọrụ ọzọ na-ewu proof.
+
+
+## Ihe sochirinụ
+
+Network upgrade abụọ ndị mechara gbanwere shielded pool ndị dị gburugburu Sapling:
+
+- **Canopy (November 18, 2020)** kwụsịrị itinye uru ọhụrụ n’ime pool ochie nke Sprout. Lee [Canopy](/zcash-tech/canopy).
+- **NU5 (May 31, 2022)** gbakwụnyere pool Orchard, nke na-achọghị trusted setup, yana Unified Addresses nwere ike ijide ma ndị nnata Sapling ma ndị nnata Orchard. Lee [NU5](/zcash-tech/nu5).
+
+Ibe [Halo](/zcash-tech/halo) na-akọwa usoro proof dị n’azụ Orchard.
 
 ## Nkọwa okwu
 
-| Okwu | Ihe ọ pụtara n'asụsụ dị mfe |
+| Okwu | Ihe ọ pụtara n’asụsụ dị mfe |
 |---|---|
-| Shielded transaction | Azụmahia Zcash nkeonwe nke na-ezo onye zitere, onye natara, na ego ya. |
-| Sprout | Usoro izizi nke e chebere echebe nke Zcash malitere, nke dị nwayọ ma dị arọ karịa Sapling. |
-| Spend and Output circuits | Circuit proof ọhụrụ abụọ nke Sapling nke dochiri otu JoinSplit circuit nke Sprout. |
-| Diversified address | Otu n'ime ọtụtụ Adreesị akpa ego Kwụọ ụhwọ Ihe na-apughi ijikọ ọnụ ị nwere ike ịmepụta site n'otu igodo. |
-| Viewing Key | Igodo nke na-enye mmadụ ohere ịhụ Azụmahia e-akpa ego, na-enweghị ike imefu ego sitere na ya. |
-| Consensus branch id | Koodu dị mkpirikpi nke na-agwa network iwu upgrade Azụmahia na-agbaso. |
+| Azụmahia nke e chebere echebe | Azụmahia Zcash nkeonwe nke na-ezo onye zitere, onye nnata, na ego ole. |
+| Sprout | Protocol nke e chebere echebe mbụ Zcash jiri malite; ọ dị nwayọ ma chọọ akụrụngwa karịa Sapling. |
+| Spend na Output circuits | Circuit proving abụọ ọhụrụ nke Sprout ji dochie otu JoinSplit circuit nke Sapling. |
+| Adreesị dị iche iche | Otu n’ime ọtụtụ adreesị Kwụọ ụhwọ Ihe na-apughi ijikọ ọnụ nke ị nwere ike isi n’otu igodo wepụta. |
+| Viewing Key | Igodo na-enye mmadụ ohere ịhụ Azụmahia nke e-akpa ego n’ebughị ụzọ nye ya ikike imefu ego dị na ya. |
+| Consensus branch id | Koodu dị mkpirikpi na-agwa netwọk iwu network upgrade nke Azụmahia na-agbaso. |
 
-## Ajụjụ a na-ajụkarị
+## Ajụjụ ndị a na-ajụkarị
 
-Sapling gbanwere ole ZEC m nwere? Mba. Sapling gbanwere otu e si arụ Azụmahia nke e chebere echebe, ọ bụghị ego ZEC onye ọ bụla jidere ma ọ bụ mkpokọta mbupụta. Balance gị agbanweghị.
+<FaqItem q="Sapling gbanwere ego ole ZEC m nwere?">
 
-ZEC m ka bụ nkeonwe mgbe Sapling gasịrị? Ee, ma ọ dịkwuo mfe iji. Sapling chebere Nzuzo siri ike nke Azụmahia e chebere echebe ma mee ka ha dị ngwa ma dị ọnụ ala nke ga-ekwe omume iji n'ezie. Ego e chebere echebe na-anọgide na-ezo otu ụzọ ahụ.
+Mba. Sapling gbanwere etu e si ewu Azụmahia ndị nke e chebere echebe, ọ bụghị ego ole onye ọ bụla nwere na ZEC ma ọ bụ mkpokọta ego dị. Ọ naghị emetụta nguzozi gị.
 
-Ò kwesịrị ime ihe ọ bụla? Ọ dịghị ihe a chọrọ n'aka gị dị ka onye jidere ya. Sapling bụ network upgrade nke ngwanrọ e-akpa ego na node nakweere. E-akpa ego nke oge a akwadolarị Adreesị akpa ego Sapling.
+</FaqItem>
 
-Kedu ihe dị iche n'etiti Sprout na Sapling? Sprout bụ usoro mbụ nke e chebere echebe ma jiri otu proving circuit dị nwayọ nke chọrọ ebe nchekwa dị ukwuu. Sapling jiri Spend na Output circuits dị ngwa dochie ya, gbakwụnyere viewing key na Adreesị akpa ego dị iche iche, wee mee Azụmahia e chebere echebe ka ọ dị mfe iji na ekwentị na hardware wallet.
+<FaqItem q="ZEC m ka bụ nkeonwe mgbe Sapling gasịrị?">
 
-Gịnị mere ụfọdụ ebe ji asị Ọktoba 28 ebe ndị ọzọ na-ekwu Ọktoba 29? E setịpụrụ ogo mmalite ahụ n'ihu oge iji lekwasị Ọktoba 28, 2018 anya. A gwupụtara block nke butere mgbanwe ahụ n'ezie, block 419,200, n'isi ụtụtụ Ọktoba 29 UTC. N'ọtụtụ mpaghara oge obodo, ọ ka bụ Ọktoba 28. Ọ bụ otu block na otu oge n'agbanyeghị ụzọ e si ele ya.
+Ee, ọ dịkwa mfe iji karịa. Sapling chekwadoro Nzuzo siri ike nke Azụmahia ndị nke e chebere echebe ma mee ka ha dị ngwa ma dị ọnụ ala nke ọma iji mee ihe n’ezie. Ego ndị e chebere echebe ka na-anọgide na-ezo otu ahụ.
 
-Gịnị bụ viewing key? Viewing key na-enye gị ohere ịkekọrịta ikike ịgụ e-akpa ego e chebere echebe. Onye nwere viewing key zuru ezu ma ọ bụ nke na-abata nwere ike ịhụ nkọwa Azụmahia e-akpa ego ahụ mana enweghị ike imefu ego ya. Lee [Viewing Keys](../zcash-tech/viewing-keys) maka ihe ndị ọzọ.
+</FaqItem>
 
-## Nwalee nghọta gị
+<FaqItem q="Ọ dị ihe m kwesịrị ime?">
 
-N'okpuru Sprout, gịnị mere ọtụtụ mmadụ ji zere Azụmahia e chebere echebe, oleekwa otú Sapling si dozie ya?
+Ọ dịghị ihe ị ga-eme ma ọ bụrụ na ị bụ onye ji ego. Sapling bụ network upgrade nke ngwanrọ e-akpa ego na node nakweere. E-akpa ego nke oge a akwadola adreesị Sapling.
 
-<details>
-<summary>Azịza</summary>
-N'okpuru Sprout, iwulite Azụmahia e chebere echebe were nkeji ma jiri gigabyte ọtụtụ nke ebe nchekwa, ya mere ọ dị nwayọ ma dị arọ nke ukwuu maka ọtụtụ ndị ọrụ, exchange, na ụlọ ahịa. Sapling webatara Spend na Output circuits ngwa ngwa nke belatara ọrụ ahụ ruo sekọnd ole na ole na ihe dị ka megabyte 40, mee Azụmahia e chebere echebe ka ọ baa uru na ekwentị kwa ụbọchị na hardware wallet.
-</details>
+</FaqItem>
 
-### Akụrụngwa
+<FaqItem q="Kedu ihe dị iche n’etiti Sprout na Sapling?">
 
-- [ZIP 205: Mwepụta nke Network Upgrade Sapling](https://zips.z.cash/zip-0205)
-- [ZIP 243: Nkwado Transaction Signature maka Sapling](https://zips.z.cash/zip-0243)
-- [Zcash Peeji upgrade Sapling](https://z.cash/upgrade/sapling/)
-- [Electric Coin Company: Ọkwa ọkwa Sapling](https://electriccoin.co/blog/sapling/)
-- [Electric Coin Company: Ịkpọsa MPC Sapling](https://electriccoin.co/blog/sapling-mpc/)
+Sprout bụ protocol nke e chebere echebe mbụ, o jikwa otu proving circuit dị nwayọ ma na-achọ ebe nchekwa buru ibu. Sapling ji Spend na Output circuits dị ngwa dochie ya, gbakwụnye viewing keys na adreesị dị iche iche, ma mee ka Azụmahia ndị nke e chebere echebe dị mfe nke ọma iji na ekwentị na hardware wallet.
 
-### Hụkwa
+</FaqItem>
 
-- [Shielded Pools](../using-zcash/shielded-pools)
-- [Viewing Keys](../zcash-tech/viewing-keys)
-- [zk-SNARKs](../zcash-tech/zk-snarks)
-- [Zcash Network Upgrades](../start-here/network-upgrades)
-- [Wallets](../using-zcash/wallets)
-- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+<FaqItem q="Gịnị mere ụfọdụ isi mmalite ji sị October 28, ebe ndị ọzọ na-ekwu October 29?">
+
+E setịpụrụ ịdị elu mmalite tupu oge eruo ka ọ bụrụ nke a tụrụ anya na ọ ga-eme na October 28, 2018. E gwupụtara block ahụ kpalitere mgbanwe ahụ n’ezie, block 419,200, n’isi ụtụtụ October 29 UTC. N’ọtụtụ mpaghara oge obodo, ọ ka bụ October 28. Ọ bụ otu block na otu oge n’agbanyeghị otú e si ele ya anya.
+
+</FaqItem>
+
+<FaqItem q="Gịnị bụ viewing key?">
+
+Viewing key na-enye gị ohere ịkekọrịta ikike ịgụ ihe dị na e-akpa ego nke e chebere echebe. Onye nwere full viewing key ma ọ bụ incoming viewing key nwere ike ịhụ nkọwa Azụmahia nke e-akpa ego ahụ, ma ọ pụghị imefu ego dị na ya. Lee [Viewing Keys](/zcash-tech/viewing-keys) maka nkọwa ndị ọzọ.
+
+</FaqItem>
+
+## Nyochaa nghọta gị
+
+**N’okpuru Sprout, gịnị mere ọtụtụ mmadụ ji zere Azụmahia ndị nke e chebere echebe, oleekwa otu Sapling si dozie ya?**
+
+N’okpuru Sprout, iwu Azụmahia nke e chebere echebe na-ewe ọtụtụ nkeji ma jiri ọtụtụ gigabyte ebe nchekwa, ya mere ọ dị nwayọ ma chọọ akụrụngwa dị ukwuu nke na ọtụtụ ndị ọrụ, exchange, na ụlọ ahịa enweghị ike iji ya. Sapling webatara Spend na Output circuits dị ngwa nke belatara ọrụ ahụ ka ọ bụrụ sekọnd ole na ole na ihe dị ka megabyte 40, mee ka Azụmahia ndị nke e chebere echebe dị mfe iji na ekwentị nkịtị na hardware wallet.
+
+## Akụrụngwa
+
+- - [ZIP 205: Ntinye nke Sapling Network Upgrade](https://zips.z.cash/zip-0205)
+- - [ZIP 243: Nyocha Signature Azụmahia maka Sapling](https://zips.z.cash/zip-0243)
+- - [Zcash Ibe network upgrade Sapling](https://z.cash/upgrade/sapling/)
+- - [Electric Coin Company: Ọkwa ọkwa Sapling](https://electriccoin.co/blog/sapling/)
+- - [Electric Coin Company: Ikwupụta Sapling MPC](https://electriccoin.co/blog/sapling-mpc/)
+
+## Hụkwa
+
+- - [Shielded Pools](/using-zcash/shielded-pools)
+- - [Viewing Keys](/zcash-tech/viewing-keys)
+- - [zk-SNARKs](/zcash-tech/zk-snarks)
+- - [Zcash Network Upgrades](/start-here/network-upgrades)
+- - [E-akpa ego](/using-zcash/wallets)
+- - [Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+## Ibe ndị metụtara ya
+
+- [Viewing Keys](./Viewing_Keys.md) — atụmatụ nkekọrịta nyocha nke Sapling webatara
+- [Sprout](./Sprout.md) — protocol mbụ nke e chebere echebe nke Sapling ji dochie
+- [Blossom](./Blossom.md) — network upgrade sochirinụ n’usoro a (oge block, ọ bụghị cryptography)
+- [zk_SNARKS](./zk_SNARKS.md) — teknụzụ zero-knowledge dị n’azụ circuit ndị ahụ
 
 ---
 
-## Peeji ndị metụtara
-
-- [Viewing key](./Viewing_Keys.md) — atụmatụ ikesa nyocha Sapling webatara
-- [Sprout](./Sprout.md) — protocol nke e chebere echebe mbụ Sapling dochiri
-- [Blossom](./Blossom.md) — network upgrade ọzọ n'usoro ahụ (oge block, ọ bụghị kriptografi)
-- [zk_SNARKS](./zk_SNARKS.md) — teknụzụ zero-knowledge dị n'azụ sekit ndị ahụ
-
-Usoro: [Ndepụta Network Upgrades](../start-here/network-upgrades) · Nke gara aga: [Overwinter](../zcash-tech/overwinter) · Nke na-esote: [Blossom](../zcash-tech/blossom)
+Usoro: [Ndepụta Network Upgrades](/start-here/network-upgrades) · Nke bu ụzọ: [Overwinter](/zcash-tech/overwinter) · Nke na-esote: [Blossom](/zcash-tech/blossom)

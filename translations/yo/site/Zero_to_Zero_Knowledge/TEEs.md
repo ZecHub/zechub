@@ -1,126 +1,62 @@
-# Zero to Zero Knowledge: Awọn agbegbe Iṣẹ Igbẹkẹle (TEEs)
+# Zero to Zero Knowledge: Àwọn Àyíká Ìmúṣẹ Tí A Gbẹ́kẹ̀lé (TEEs)
 
-**Series:** Zero to Zero Knowledge
+**Ètò:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge ti padà wá pẹ̀lú àkòrí tuntun! 
-Ni ọsẹ yii a ṣawari ** Awọn agbegbe Iṣẹ Igbẹkẹle (TEEs) ** - bi wọn ṣe lo ninu awọn owó aṣiri ati awọn ohun elo blockchain miiran.
+Àyíká Ìmúṣẹ Tí A Gbẹ́kẹ̀lé (TEE) jẹ́ agbègbè tí a dáàbò bò nínú ẹ̀rọ ìṣiṣẹ́ kọ̀ǹpútà, níbi tí kóòdù ti lè ṣiṣẹ́ lórí dátà tí gbogbo àwọn apá ẹ̀rọ náà yòókù, títí kan olùní rẹ̀ àti ètò ìṣiṣẹ́, kò lè kà. Àwọn blockchain kan máa ń lo TEEs láti rí Àṣírí (privacy). Zcash kò ṣe bẹ́ẹ̀: ó gbẹ́kẹ̀ lé àwọn ẹ̀rí zero-knowledge. Ojú-ewé yìí ṣàlàyé bí TEEs ṣe ń ṣiṣẹ́, ibi tí àwọn blockchain ti ń lò wọ́n, àti àwọn àǹfààní àti àléébù tó wà.
 
-![Ìdánilẹ́kọ̀ọ́ Àwọn Àyíká Ìmúṣẹ Ìgbẹ́kẹ̀lé](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## Ìdí tí a fi ń so àwọn blockchain pọ̀ mọ́ TEEs
 
----
+Àwọn ìmọ̀ ẹ̀rọ méjèèjì ní àwọn agbára tó yàtọ̀ síra:
 
-## Awọn TEE ati Awọn Blockchains: Awọn ohun-ini ti o ṣe afikun
+| | Blockchain | TEE |
+|---|---|---|
+| Wíwà lárọ̀ọ́wọ́tó àti pípa ipò mọ́ | Béẹ̀ni | Rárá: enclave kì í pa ipò tirẹ̀ mọ́ |
+| Ṣíṣe àyẹ̀wò gbogbo ipò ní gbangba | Béẹ̀ni | Rárá |
+| Ìṣirò àṣírí tó le koko | Ó ní ààlà | Béẹ̀ni |
 
-Awọn blockchains ati TEEs ni awọn agbara ti o ṣe afikun pupọ:
+Apẹrẹ tó so àwọn méjèèjì pọ̀ lè ṣe ìṣirò àṣírí nínú àwọn enclave, nígbà tí chain ń pa ipò àti àkọsílẹ̀ gbogbogbò mọ́.
 
-- **Blockchains** ṣe ìdánilójú wíwà lárọ̀ọ́wọ́tó, ìdúróṣinṣin ìpínlẹ̀, ó sì fàyè gba ìwádìí fún gbogbo ènìyàn lórí gbogbo ìpínlẹ́ - ṣùgbọ́n wọn ní agbára ìṣirò tí ó kúrú. 
-- **TEE** le ṣe awọn iṣẹ iṣiro ti o pọju ni ikọkọ - ṣugbọn ko ni iduroṣinṣin ipinle abinibi.
+## Bí TEE ṣe ń ṣiṣẹ́
 
-Wọ́n lè jọ ṣe àwọn ètò tó lágbára láti dáàbò bo àṣírí.
+- **Enclave.** A máa ń fi ìrántí pamọ́ fún kóòdù àti dátà tó wà nínú enclave nípa ṣíṣe ìṣàmìpamọ́, a sì máa ń tú ìṣàmìpamọ́ wọn sílẹ̀ ní inú ẹ̀rọ ìṣiṣẹ́ kọ̀ǹpútà nìkan.
+- **Ìjẹ́rìí láti ọ̀nà jíjìn.** Enclave lè fi hàn fún ẹlòmíràn tó jìnnà pé ohun èlò ààbò gidi ni, pé ìṣàfilọ́lẹ̀ tí a retí ń ṣiṣẹ́, àti pé a kò tíì fi ọwọ́ bà á jẹ́. Ìjẹ́rìí náà gbẹ́kẹ̀ lé àwọn kọ́kọ́rọ́ àdáni tí ohun èlò náà ní, tí a kò lè kà láti òde.
+- **Dídì dátà mọ́.** Nítorí enclave kò ní ibi ìpamọ́ dátà tí ó máa ń wà títí láé, ó máa ń fi kọ́kọ́rọ́ tí a rí láti inú CPU ṣe ìṣàmìpamọ́ dátà kí ó tó tọ́jú rẹ̀ lóde. Ètò kan náà nìkan ló lè tú ìdè náà.
 
----
+## Àwọn àpẹẹrẹ nínú àwọn blockchain
 
-## Àkọsílẹ̀ Ìpamọ́: Ìdáàbòbò Àṣírí-TEE
+**Secret Network** jẹ́ chain Cosmos SDK tí àwọn olùfọwọ́sí rẹ̀ ń lo àwọn enclave Intel SGX. A máa ń ṣe àwọn ìṣípò owó nínú àwọn enclave, a sì máa ń tú ìṣàmìpamọ́ dátà sílẹ̀ níbẹ̀ nìkan, kí àwọn àdéhùn lè ṣiṣẹ́ lórí àwọn ohun tí a ti ṣe ìṣàmìpamọ́ sí, àwọn àbájáde àti ipò. A máa ń tọ́jú irúgbìn ìṣàmìpamọ́ Ìfohùnṣọ̀kan sínú TEE olùfọwọ́sí kọ̀ọ̀kan, àwọn àdéhùn sì máa ń lo àwọn kọ́kọ́rọ́ ìṣàmìpamọ́ àrà ọ̀tọ̀.
 
-**Secret Network** n lo imọ-ẹrọ TEE (ni pato Intel SGX) lati ṣe iṣiro lori awọn titẹsi ti a fi pamọ, awọn abajade, ati ipo.
+**Oasis Network** ń pèsè àwọn smart contract àṣírí nípasẹ̀ ParaTime Sapphire rẹ̀. Dátà tí a ṣe ìṣàmìpamọ́ sí máa ń wọ TEE pẹ̀lú àdéhùn náà, a tú ìṣàmìpamọ́ rẹ̀ sílẹ̀, a sì ṣe iṣẹ́ lé e lórí níbẹ̀, lẹ́yìn náà a tún ṣe ìṣàmìpamọ́ rẹ̀ kí ó tó jáde.
 
-Kọọkan validator node nṣiṣẹ Intel SGX awọn eerun. Awọn ifọkanbalẹ ati awọn ipele iṣiro ti wa ni idapo:
+## TEEs àti àwọn kọ́kọ́rọ́ olùfọwọ́sí
 
-- Àwọn ìnáwó náà ni wọ́n máa ń ṣe nínú àwọn àgbègbè tí kò léwu. 
-- Àkọsílẹ̀ nìkan ni a máa ń tú nínú TEE.
+Àwọn olùfọwọ́sí proof-of-stake gbọ́dọ̀ pa àwọn kọ́kọ́rọ́ ìfọwọ́sí wọn mọ́ ní àṣírí, wà lórí ayélujára, kí wọ́n sì yẹra fún fífọwọ́ sí àwọn ìfiránṣẹ́ tó ta ko ara wọn, èyí tó lè fa ìjìyà slashing. TEE lè tọ́jú àti lo àwọn kọ́kọ́rọ́ wọ̀nyẹn láìfi wọ́n hàn ní ọ̀nà tí a lè kà, èyí sì jẹ́ ọ̀kan lára àwọn ìdí tí TEEs fi wà nínú àwọn àpẹrẹ proof-of-stake.
 
-This is different from Zcash, which uses **zero-knowledge proofs** for privacy. In Zcash, shielded transactions are broadcast and validated publicly with no additional data revealed to the network. Zcash Shielded Assets follow the same principle.
+## Ààlà àti ewu
 
-![Àdàkọ Àkọsílẹ̀ TEE Ìkànnì Àṣírí](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+Àṣírí tó gbẹ́kẹ̀ lé TEE sinmi lórí ìgbẹ́kẹ̀lé sí olùtajà ẹ̀rọ àti ohun èlò náà. A ti dán ìgbẹ́kẹ̀lé yìí wò:
 
-Fún àlàyé tó kún rẹ́rẹ́ nípa bí àwọn TEE ṣe ń ṣiṣẹ́ lórí Secret Network, ka àpilẹ̀kọ dáradára yìí látọ̀dọ̀ @l_woetzel: 
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **Àwọn ọ̀nà ìkọlù ẹ̀gbẹ́ àti ìkọlù ti ara.** Àwọn olùṣèwádìí ti yọ àwọn àṣírí jáde láti inú TEEs lọ́pọ̀ ìgbà. Ní Oṣù Kẹwàá ọdún 2025, ìkọlù *TEE.Fail* fi hàn pé, pẹ̀lú ẹ̀rọ àkànṣe kan tí a gbé sáàárín ẹ̀rọ ìṣiṣẹ́ kọ̀ǹpútà àti ìrántí DDR5, ẹni tó kọlu tí ó bá lè dé ẹ̀rọ náà ní ti ara lè yọ àwọn kọ́kọ́rọ́ jáde láti inú Intel SGX àti TDX àti láti inú AMD SEV-SNP. Àwọn kọ́kọ́rọ́ ìjẹ́rìí tí a yọ jáde lè jẹ́ kí ẹni tó kọlu díbọ́n pé ohun èlò ààbò gidi ni. Wo [ìròyìn The Hacker News](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html).
+- **Ìdúró olùtajà.** Intel àti AMD ti sọ pé àwọn ìkọlù ti ara wà lóde ààbò tí àwọn ọjà wọ̀nyí ń pèsè. Àwọn olùṣèwádìí ròyìn pé wọn kò rí ẹ̀rí pé a ti lò ó níta yàrá ìwádìí.
+- **Ìtumọ̀ èyí.** TEE lágbára jù lọ lòdì sí àwọn tó ń kọlu láti ọ̀nà jíjìn. Olùṣiṣẹ́ nódù tó lè dé ẹ̀rọ náà ní ti ara jẹ́ irú ewu mìíràn.
 
----
+## Ìfiwéra pẹ̀lú Zcash
 
-## Bí Àwùjọ Ìpamọ́ Ṣe Ń Dáàbò Bo Àwọn Kọ́kọ́rọ́ àti Àkọsílẹ̀
+| | Àṣírí tó dá lórí TEE | Àwọn Púùlù Tí a dáàbò bò Zcash |
+|---|---|---|
+| Ibi tí Àṣírí ti ń wá | Ìyàsọ́tọ̀ ohun èlò | Àwọn ẹ̀rí zero-knowledge |
+| Ohun tí o gbọ́dọ̀ gbẹ́kẹ̀ lé | Olùtajà ẹ̀rọ, ìjẹ́rìí àti ààbò ti ara àwọn nódù | Ìṣirò ìkọ̀kọ̀ àti ìmúṣẹ pirotokọ́ọ̀lù |
+| Dátà tí àwọn olùfọwọ́sí lè rí | A tú ìṣàmìpamọ́ rẹ̀ sílẹ̀ nínú àwọn enclave | Kò sí: àwọn olùfọwọ́sí ń ṣàyẹ̀wò àwọn ẹ̀rí nìkan |
+| Bí ohun èlò náà bá bàjẹ́ | A lè tú dátà síta | Kò kan ọ̀ràn náà |
 
-- Àkójọ ìsọfúnni tí a fi ń ṣe àdàkọ ìsọ̀rọ̀-ìpamọ́ tí ó wà ní ìbámu pẹ̀lú èrò-ọkàn ti nẹtiwọọki náà ni a fi pamọ́ sínú TEE ti olùṣe ìdánilójú kọ̀ọ̀kan. 
-- Àwọn àdéhùn máa ń lo àwọn kọ́kọ́rọ́ tí kò ṣeé díbọ́n. 
-- Àwọn àdéhùn ìkọ̀kọ̀ máa ń ṣiṣẹ́ lórí ẹ̀rọ-ìṣirò Cosmos SDK ṣùgbọ́n ó ń ṣe àtìlẹ́yìn fún àwọn ìléwọ̀n/ìléjáde tí a fi kọ̀ǹpútà sí àti ipò.
+Nínú Zcash, a máa ń ṣe ìgbéró àwọn Ìṣípò Owó Tí a dáàbò bò síta, a sì máa ń ṣàyẹ̀wò wọn ní gbangba; ẹ̀rí náà kò sì fi ohunkóhun hàn ju pé ó bófin mu lọ. Zcash Àwọn Ohun-ìní Tí a dáàbò bò náà ń tẹ̀lé àwòṣe kan náà.
 
----
+## Zcash àti proof-of-stake
 
-## Ìjẹ́rìí Àtìpó
+Ìwádìí Zcash lórí proof-of-stake ti mú kí a ṣe àgbékalẹ̀ [Crosslink](/zcash-tech/crosslink-protocol), pirotokọ́ọ̀lù àdàpọ̀ tí a dábàá, tó fi ìpele ìparí proof-of-stake kún chain proof-of-work ti Zcash. Wo ojú-ewé yẹn fún àlàyé nípa àwòrán àti ipò rẹ̀.
 
-**Ijẹrisi latọna jijin** jẹ ilana ti fifihan pe enclave n ṣiṣẹ ni agbegbe ohun elo to ni aabo gidi.
+## Kíka síwájú sí i
 
-O gba ẹgbẹ latọna jijin laaye lati ṣayẹwo:
-- Ohun elo ti o tọ n ṣiṣẹ 
-- A kò ṣe àdàkàdekè sí ohun èlò náà 
-- O n ṣiṣẹ ni aabo inu agbegbe Intel SGX kan
-
-![Ìsọfúnni nípa Àdánilójú Àrékọjá](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-Awọn enclaves tun ni ibuwọlu ikọkọ ati awọn bọtini ijẹrisi ti ko le wọle lati ita.
-
-![Ìdáàbòbò kókó Enclave](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## Ṣíṣàmúlò Àkọsílẹ̀
-
-Níwọ̀n bí àwọn àgbègbè tí kò ní ìpínlẹ̀, àwọn ìgbà míì ni wọ́n máa ń fi ìsọfúnni pamọ́ ní ìta nínú ìrántí tí wọn kò fọkàn tán. 
-
-** Data Sealing** n ṣe àdàkọ ìsọfúnni inú ààlà náà nípa lílo kókó tí a mú jáde láti inú CPU. Àpáàdì tí a fi àdàkàdekè ṣe yìí nìkan ni a lè tú ní orí ètò kan náà.
-
-![Àkọsílẹ̀ Ìdìmọ̀ Àlàyé](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Àjọ Oasis
-
-**Oasis Network** tun lo awọn TEE nipasẹ ParaTime ìpamọ rẹ (fun apẹẹrẹ Sapphire ati Cipher).
-
-Awọn data ti a fi pamọ wọle si TEE pẹlu adehun ọlọgbọn. O ti ṣatunṣe, ṣe ilana, ati tun ṣe aṣiri ṣaaju ki o to fi agbegbe naa silẹ.
-
-![Oasis Network TEE ìtòsí](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## Awọn TEE ninu Awọn nẹtiwọọki Ẹri-Ipa
-
-Ọpọ Proof-of-Stake blockchains (pẹlu Secret ati Oasis) lo **Tendermint** gẹgẹbi ilana idajọ wọn.
-
-Fun awọn validators PoS:
-- A gbọdọ ṣakoso awọn bọtini ni aabo ati pe a ko le fi han ni ọrọ ti o mọ. 
-- Àwọn olùṣe ìdánilójú gbọdọ̀ wà lórí ẹ̀rọ (àwọn ìjìyà ìgbà tí kò bá ṣiṣẹ́ ni wọ́n ń lò). 
-- Fífi ọ̀rọ̀ tó yàtọ̀ síra sọ́wọ́ lè mú kí wọ́n fi ọ̀pá gégùn-ún.
-
-**TEEs** jẹ apẹrẹ fun iṣelọpọ ati lilo awọn bọtini olutọtọ ni aabo.
-
-![Tendermint & Ààbò PoS](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Zcash àti Ìwádìí Ẹ̀rí-Ìpín
-
-Zcash n ṣe iwadii lọwọlọwọ fun gbigbe lọ si Ẹri-ti-Ipa.
-
-- Ka ìwádìí náà: https://electriccoin.co/blog/zcash-proof-of-stake-research/  
-- Wo abala yii lati Ile-iṣẹ Zcash Foundation Community Call ti o ṣalaye awọn apẹrẹ PoS oriṣiriṣi ati awọn ipa aṣiri wọn:
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="PoS designs"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-** Oríṣun àwòrán, ZecHub (@ZecHub) ** 
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*Ojúewé yìí ni a kó jọ láti inú àkọsílẹ̀ Zero to Zero Knowledge fún wiki ZecHub.*
+- [Crosslink Protocol](/zcash-tech/crosslink-protocol)
+- [The Hacker News: Ìkọlù ọ̀nà ẹ̀gbẹ́ TEE.Fail](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): gbogbo àwọn ojú-ewé inú ètò yìí

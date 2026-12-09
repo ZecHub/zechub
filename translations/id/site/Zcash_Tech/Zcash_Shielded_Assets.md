@@ -1,38 +1,33 @@
-
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zcash_Shielded_Assets.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
-<a href="">
-    <img src="/content-images/image-2023-11-18-160742427-658dda69c0.webp" alt="" width="800" height="500"/>
-</a>
-
 # Zcash Aset Terlindungi
 
-## Ringkasan (TL;DR)
+## Ringkasan
 
-Zcash Shielded Assets (ZSA) adalah usulan ekstensi protokol yang memungkinkan aset **selain ZEC** — stablecoin, token tata kelola, atau aset kustom apa pun — berada di dalam pool terlindungi milik Zcash, dengan pengirim, penerima, dan jumlahnya tetap terjaga privasinya.
+Zcash Aset Terlindungi (ZSA) adalah ekstensi protokol yang diusulkan agar aset **selain ZEC** — stablecoin, token tata kelola, atau aset kustom apa pun — dapat berada di pool terlindungi milik Zcash, sementara pengirim, penerima, dan jumlahnya tetap privat.
 
-- **Apa itu:** Aset kustom bergaya ERC-20, tetapi terlindungi secara default.
-- **Siapa yang membangunnya:** [QEDIT](https://qed-it.com/), di bawah hibah dari Zcash Foundation, bekerja sama dengan Electric Coin Company.
-- **Bagaimana spesifikasinya:** [ZIP 226](https://zips.z.cash/zip-0226) (transfer dan burn) bersama dengan [ZIP 227](https://zips.z.cash/zip-0227) (penerbitan).
-- **Status:** Belum aktif di mainnet dan bukan bagian dari Peningkatan Jaringan 7 (NU7). [ZIP 259](https://zips.z.cash/zip-0259), yang mencantumkan semua yang diterapkan oleh NU7, tidak mencakup ZIP 226 atau ZIP 227, dan belum ada tanggal aktivasi ZSA yang ditetapkan.
-- **Biaya:** Selalu dibayar dalam ZEC, terlepas dari aset apa pun yang dipindahkan.
+- **Apa itu:** Aset kustom bergaya ERC-20 yang secara default terlindungi.
+- **Siapa yang mengerjakannya:** [QEDIT](https://qed-it.com/), dengan hibah dari Zcash Foundation, bekerja sama dengan Electric Coin Company.
+- **Spesifikasinya:** [ZIP 226](https://zips.z.cash/zip-0226) (transfer dan burn) serta [ZIP 227](https://zips.z.cash/zip-0227) (penerbitan).
+- **Status:** belum tersedia di mainnet. NU7 diaktifkan pada 6 November 2026 tanpa ZSA: [ZIP 259](https://zips.z.cash/zip-0259), yang mencantumkan semua hal yang diterapkan oleh NU7, tidak menyertakan ZIP 226 atau ZIP 227. Belum ada tanggal aktivasi ZSA.
+- **Biaya:** selalu dibayar dalam ZEC, apa pun aset yang dipindahkan.
 
 ---
 
 ## Penjelasan Inti
 
-Zcash Shielded Assets (ZSA) adalah usulan peningkatan untuk protokol Zcash yang akan memungkinkan pembuatan, transfer, dan pembakaran aset kustom pada chain Zcash.
+Zcash Aset Terlindungi (ZSA) adalah peningkatan protokol Zcash yang diusulkan untuk memungkinkan pembuatan, transfer, dan burn aset kustom di blockchain Zcash.
 
-Jika Anda sudah terbiasa dengan standar token [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) pada blockchain Ethereum, ZSA adalah bagi Zcash sebagaimana token ERC-20 bagi Ethereum.
+Jika Anda sudah mengenal standar token [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) di blockchain Ethereum, ZSA bagi Zcash kurang lebih sama seperti token ERC-20 bagi Ethereum.
 
-Aset Terlindungi akan memungkinkan pembuatan token kustom pada blockchain Zcash dari Zcash, sehingga memungkinkan token selain [ZEC](/guides/using-zec-privately) untuk mendapatkan manfaat dari anonimitas dan privasi transaksi terlindungi pada blockchain Zcash.
+Zcash Aset Terlindungi akan memungkinkan pembuatan token kustom di blockchain Zcash, sehingga token selain [ZEC](/guides/using-zec-privately) juga dapat memperoleh manfaat anonimitas dan privasi dari transaksi terlindungi di blockchain Zcash.
 
-Potensi use case utama dari ZSA adalah untuk menerbitkan stablecoin pada protokol Zcash. Stablecoin adalah cryptocurrency yang menyematkan nilainya ke mata uang fiat, seperti Dolar AS atau Euro. Saat ini, beberapa stablecoin yang paling banyak beredar adalah token ERC-20 seperti [USDC](https://www.circle.com/en/usdc) dan [Dai](https://docs.makerdao.com/).
+Salah satu potensi utama penggunaan ZSA adalah penerbitan stablecoin pada protokol Zcash. Stablecoin adalah mata uang kripto yang nilainya dipatok pada mata uang fiat, seperti Dolar AS atau Euro. Saat ini, beberapa stablecoin yang paling banyak beredar adalah token ERC-20 seperti [USDC](https://www.circle.com/en/usdc) dan [Dai](https://docs.makerdao.com/).
 
-Potensi penggunaan lain dari ZSA adalah untuk penerbitan token tata kelola. Sebagai contoh, ZecHub (penerbit wiki ini) adalah sebuah Decentralized Autonomous Organization (DAO) dan dapat membuat serta menerbitkan ZSA kepada para anggotanya untuk melakukan pemungutan suara pada proposal dan keputusan tata kelola.
+Potensi penggunaan ZSA lainnya adalah penerbitan token tata kelola. Sebagai contoh, ZecHub (penerbit wiki ini) adalah Organisasi Otonom Terdesentralisasi (DAO) dan dapat membuat serta menerbitkan ZSA kepada anggotanya untuk memberikan suara pada proposal dan keputusan tata kelola.
 
-ZSA sedang dikembangkan oleh [QEDIT](https://qed-it.com/), di bawah hibah utama dari [Zcash Foundation](/zcash-organizations/zcash-foundation) melalui kolaborasi dengan [Electric Coin Company](/zcash-organizations/electric-coin-company). Karena proyek ini masih aktif dikembangkan, pembaruan diposting pada [thread ini](https://forum.zcashcommunity.com/t/grant-update-zcash-shielded-assets-monthly-updates/41153) di forum Zcash. [Pengajuan hibah ZSA](https://zcashgrants.org/gallery/25215916-53ea-4041-a3b2-6d00c487917d/33106640/) oleh QEDIT tersedia di situs web hibah Zcash Foundation.
+ZSA dikembangkan oleh [QEDIT](https://qed-it.com/), dengan hibah besar dari [Zcash Foundation](/zcash-organizations/zcash-foundation), bekerja sama dengan [Electric Coin Company](/zcash-organizations/electric-coin-company). Proyek ini masih dalam pengembangan. Pembaruan diposting di forum Zcash, dalam [thread bulanan sebelumnya](https://forum.zcashcommunity.com/t/grant-update-zcash-shielded-assets-monthly-updates/41153) dan thread [OrchardZSA Finalization](https://forum.zcashcommunity.com/t/orchardzsa-finalization/53732) yang lebih baru. [permohonan hibah ZSA](https://zcashgrants.org/gallery/25215916-53ea-4041-a3b2-6d00c487917d/33106640/) dari QEDIT tersedia di situs web hibah Zcash Foundation.
 
 ---
 
@@ -40,108 +35,123 @@ ZSA sedang dikembangkan oleh [QEDIT](https://qed-it.com/), di bawah hibah utama 
 
 ### Amplop tersegel
 
-Bayangkan sebuah transaksi terlindungi Zcash seperti amplop polos yang tersegel dan dimasukkan ke dalam kotak surat publik. Siapa pun dapat melihat bahwa sebuah amplop telah dikirimkan. Tidak ada yang dapat melihat siapa pengirimnya, siapa yang mengambilnya, atau apa isinya — dan setiap amplop terlihat identik dengan amplop lainnya.
+Bayangkan transaksi terlindungi Zcash seperti amplop biasa yang tersegel dan dimasukkan ke kotak pos umum. Siapa pun dapat melihat bahwa sebuah amplop telah dikirim. Tidak ada yang dapat melihat siapa yang mengirimnya, siapa yang mengambilnya, atau apa isinya — dan setiap amplop tampak sama seperti amplop lainnya.
 
-Hari ini, sebuah amplop pada jaringan Zcash hanya dapat membawa satu hal: ZEC.
+Saat ini, amplop di jaringan Zcash hanya dapat membawa satu hal: ZEC.
 
-ZSA tidak mengubah amplop tersebut. ZSA mengubah **apa yang diperbolehkan di dalamnya**. Setelah ZSA, amplop tersegel yang sama dapat membawa stablecoin, token tata kelola DAO, atau poin loyalitas perusahaan — dan dari luar, tampilannya akan tetap persis seperti amplop lainnya di jaringan.
+ZSA tidak mengubah amplopnya. ZSA mengubah **apa yang boleh dimasukkan ke dalamnya**. Setelah ZSA hadir, amplop tersegel yang sama dapat membawa stablecoin, token tata kelola DAO, atau poin loyalitas perusahaan — dan dari luar, amplop itu tetap tampak persis seperti amplop lain di jaringan.
 
-Satu detail yang perlu diingat adalah: **biaya pos selalu dibayar dalam ZEC**, apa pun isi di dalam amplop tersebut.
+Ada satu hal yang perlu diingat: **ongkos kirim selalu dibayar dalam ZEC**, apa pun isi amplopnya.
 
-### Apa yang dapat dilihat oleh pengamat luar
+### Hal yang dapat dilihat pengamat dari luar
 
-| Seorang pengamat dapat melihat... | ERC-20 pada Ethereum | ZSA pada Zcash |
+| Hal yang dapat dilihat pengamat... | ERC-20 di Ethereum | ZSA di Zcash |
 | --- | --- | --- |
-| Siapa yang mengirimnya | Publik | Terlindungi |
-| Siapa yang menerimanya | Publik | Terlindungi |
-| Berapa banyak yang dipindahkan | Publik | Terlindungi |
+| Siapa yang mengirim | Publik | Terlindungi |
+| Siapa yang menerima | Publik | Terlindungi |
+| Jumlah yang dipindahkan | Publik | Terlindungi |
 | Saldo individu | Publik | Terlindungi |
-| Total supply dari aset tersebut | Publik | **Publik — secara sengaja** |
-| Mata uang yang digunakan untuk membayar biaya | ETH | ZEC |
+| Total suplai aset | Publik | **Publik — sengaja demikian** |
+| Mata uang untuk membayar biaya | ETH | ZEC |
 
-### Mengapa baris suplai bukanlah sebuah bug
+### Mengapa baris suplai bukan kesalahan
 
-Dua baris terbawah dari tabel tersebut adalah bagian di mana ZSA menjadi menarik.
+Dua baris terbawah dalam tabel menunjukkan hal menarik tentang ZSA.
 
-ZIP 227 secara sengaja menjaga **penerbitan tetap transparan**, sehingga pasokan beredar dari setiap aset dapat dilacak secara on-chain. Kepemilikan individu dan pembayaran individu tetap privat; namun jumlah total token yang ada tidak demikian.
+ZIP 227 sengaja membuat **penerbitan bersifat transparan**, sehingga suplai yang beredar untuk setiap aset dapat dilacak secara on-chain. Kepemilikan individu dan pembayaran individu tetap privat; jumlah total token yang beredar tidak.
 
-Bagi penerbit stablecoin, kombinasi tersebut merupakan sebuah keunggulan alih-alih sebuah kompromi. Cadangan dapat diaudit terhadap pasokan yang dapat diverifikasi secara publik, sementara orang-orang yang benar-benar menggunakan token tersebut dapat menjaga kerahasiaan saldo dan pembayaran mereka.
+Bagi penerbit stablecoin, kombinasi ini merupakan tujuan, bukan kompromi. Cadangan dapat diaudit berdasarkan suplai yang dapat diverifikasi secara publik, sementara pengguna token tetap dapat merahasiakan saldo dan pembayaran mereka.
 
 ### Satu aset, satu identitas
 
-Setiap aset mendapatkan **Asset Identifier** yang unik, yang diturunkan dari kunci penerbitan (issuance key) penerbit bersama dengan deskripsi teks dari aset tersebut. Dua penerbit yang berbeda tidak dapat menghasilkan identifier yang sama, dan proses pencetakan (minting) atau mengubah aset memerlukan otorisasi kriptografis dari penerbitnya. Dalam istilah amplop: siapa pun dapat mengirimkan amplop, tetapi hanya mint yang memiliki aset tertentu yang dapat mencetak lebih banyak aset tersebut.
+Setiap aset memiliki **Pengidentifikasi Aset** unik yang diturunkan dari kunci penerbitan penerbit beserta deskripsi teks aset tersebut. Dua penerbit berbeda tidak dapat menghasilkan pengidentifikasi yang sama, dan pencetakan atau perubahan aset memerlukan otorisasi kriptografis dari penerbitnya. Dalam analogi amplop: siapa pun dapat mengirim amplop, tetapi hanya percetakan yang memiliki aset tertentu yang dapat mencetak lebih banyak aset itu.
 
 ---
 
-## Pendalaman Materi
+## Penjelasan Mendalam
 
 ### Demo ZSA di Zebra
 
-[![Video Thumbnail](/content-images/hqdefault-3ae84de424.webp)](https://youtu.be/1MZMGC9ViyA)
+<div className="my-5 w-full max-w-[720px]">
+<iframe src="https://www.youtube.com/embed/1MZMGC9ViyA" title="Demo ZSA di Zebra" className="w-full aspect-video"></iframe>
+</div>
 
-**Jalankan demonya sendiri!**
+**Coba jalankan demonya sendiri!**
 
 Kloning repositori zcash-tx-tool: [https://github.com/QED-it/zcash_tx_tool](https://github.com/QED-it/zcash_tx_tool)
 
-### Zcash Proposal Peningkatan (ZIPs)
+### Proposal Peningkatan Zcash (ZIP)
 
-- [ZIP 226](https://zips.z.cash/zip-0226): Transfer dan Burn dari Aset Terlindungi Zcash
+- [ZIP 226](https://zips.z.cash/zip-0226): Transfer dan Burn Aset Terlindungi Zcash
 - [ZIP 227](https://zips.z.cash/zip-0227): Penerbitan Aset Terlindungi Zcash
 - [ZIP 230](https://zips.z.cash/zip-0230): Format Transaksi Versi 6
 
-> **Catatan tentang ZIP 230:** ZIP 230 telah ditarik sejak saat itu dan tidak akan diterapkan. Versi transaksi 6 kini ditentukan oleh [ZIP 229](https://zips.z.cash/zip-0229). Lihat pemberitahuan di bagian atas halaman [ZIP 230](https://zips.z.cash/zip-0230).
+> **Catatan tentang ZIP 230:** ZIP 230 telah ditarik dan tidak akan diterapkan. Versi transaksi 6 kini didefinisikan oleh [ZIP 229](https://zips.z.cash/zip-0229). Lihat pemberitahuan di bagian atas halaman [ZIP 230](https://zips.z.cash/zip-0230).
 
-ZIP 226 mendefinisikan protokol OrchardZSA — sebuah ekstensi dari protokol Orchard yang membawa transfer dan burn dari aset kustom. ZIP 227 mendefinisikan bagaimana aset tersebut dibuat pada awalnya, dan hanya boleh diimplementasikan bersama dengan ZIP 226.
+ZIP 226 mendefinisikan protokol OrchardZSA — ekstensi protokol Orchard yang menangani transfer dan burn aset kustom. ZIP 227 mendefinisikan cara aset tersebut dibuat, dan hanya boleh diterapkan bersama ZIP 226.
+
+### Perkembangan proyek
+
+Dari thread hibah [OrchardZSA Finalization](https://forum.zcashcommunity.com/t/orchardzsa-finalization/53732):
+
+| Tanggal | Pembaruan |
+|---|---|
+| 22 Desember 2025 | Zcash Community Grants menyetujui proposal dan meminta pembaruan bulanan |
+| 2 Februari 2026 | Tim menyatakan bahwa testnet satu node mereka telah lengkap fiturnya, termasuk penerbitan, transfer, burn, dan finalisasi |
+| Maret hingga April 2026 | Peninjauan kode atas perubahan Orchard berlanjut, dan tanggapan diberikan terhadap komentar peninjau ECC |
+
+Pembaruan terbaru dalam thread tersebut bertanggal 1 April 2026. Pembaruan itu tidak mencantumkan tanggal aktivasi dan tidak menjelaskan hubungan OrchardZSA dengan Ironwood. Orchard hanya dapat digunakan untuk pengeluaran sejak 28 Juli 2026, jadi periksa thread untuk mendapatkan pembaruan terbaru sebelum mengandalkan rencana apa pun.
 
 ### Proposal Hibah ZSA
 
-Proposal ZSA untuk Aset Terlindungi (ZSA/UDA) dipresentasikan oleh tim [QEDIT](https://qed-it.com/) untuk membangun aset terlindungi generik pada blockchain Zcash. Hal ini biasanya disebut sebagai User Defined Assets (UDA) atau sebagai Zcash Shielded Assets (ZSA).
+Proposal Aset Terlindungi (ZSA/UDA) diajukan oleh tim [QEDIT](https://qed-it.com/) untuk membangun aset terlindungi generik di blockchain Zcash. Aset ini biasanya disebut Aset Buatan Pengguna (UDA) atau Zcash Aset Terlindungi (ZSA).
 
-Dengan proposal ini, tim di [QEDIT](https://qed-it.com/) berencana untuk menghadirkan DeFi ke dalam ekosistem Zcash dan, pada saat yang sama, memungkinkan penggunaan teknologi privasi terbaik di dalam ekosistem DeFi yang sudah ada. Dalam sebuah survei jajak pendapat, tim mengajukan pertanyaan, dan komunitas menjawab bahwa [aset terlindungi generik (ZSA/UDA) adalah fitur yang paling banyak diminta saat ini](https://twitter.com/BenarrochDaniel/status/1428327864034791429).
+Melalui proposal ini, tim [QEDIT](https://qed-it.com/) berencana menghadirkan DeFi ke ekosistem Zcash sekaligus memungkinkan penggunaan teknologi privasi terbaik dalam ekosistem DeFi yang sudah ada. Dalam survei jajak pendapat, tim bertanya dan komunitas menjawab bahwa [aset terlindungi generik (ZSA/UDA) merupakan fitur yang paling banyak diminta saat ini](https://twitter.com/BenarrochDaniel/status/1428327864034791429).
 
-Proposal ini secara teknis mematuhi spesifikasi [Zcash Improvement Proposal (ZIP)](https://zips.z.cash/zip-0000) dan didefinisikan dalam ZIP 226 & ZIP 227.
+Proposal ini secara teknis mematuhi spesifikasi [Zcash Proposal Peningkatan (ZIP)](https://zips.z.cash/zip-0000) dan didefinisikan dalam ZIP 226 & ZIP 227.
 
-1. [ZIP 226](https://zips.z.cash/zip-0226): Transfer dan Burn dari Aset Terlindungi Zcash
+1. [ZIP 226](https://zips.z.cash/zip-0226): Transfer dan Burn Aset Terlindungi Zcash
 2. [ZIP 227](https://zips.z.cash/zip-0227): Penerbitan Aset Terlindungi Zcash
 
 ---
 
 ## Implikasi Praktis
 
-**Jika Anda menyimpan atau menggunakan ZEC**
+**Jika Anda memiliki atau menggunakan ZEC**
 
-- ZSA didefinisikan sebagai ekstensi dari Orchard ("OrchardZSA"), sehingga mereka akan berbagi mekanisme terlindungi yang sudah digunakan oleh ZEC. Dompet Anda akan memerlukan dukungan ZSA secara eksplisit sebelum dapat menyimpan atau mengirimnya.
-- Anda akan selalu membutuhkan sejumlah ZEC yang tersedia. Biaya untuk menerbitkan dan mentransfer ZSA dibayarkan dalam ZEC, bukan dalam aset itu sendiri.
-- Tidak ada hal terkait transaksi ZEC Anda yang berubah.
+- ZSA didefinisikan sebagai ekstensi dari Orchard ("OrchardZSA"), sehingga ZSA akan menggunakan mekanisme terlindungi yang juga digunakan ZEC. Dompet Anda memerlukan dukungan ZSA secara eksplisit sebelum dapat menyimpan atau mengirim ZSA.
+- Anda akan selalu perlu memiliki sejumlah ZEC. Biaya untuk menerbitkan dan mentransfer ZSA dibayar dalam ZEC, bukan dalam aset itu sendiri.
+- Tidak ada perubahan pada transaksi ZEC Anda yang sudah ada.
 
-**Jika Anda adalah calon penerbit — sebuah stablecoin, DAO, atau perusahaan**
+**Jika Anda calon penerbit — stablecoin, DAO, atau perusahaan**
 
-- Penerbitan aset memerlukan otorisasi kriptografis yang terikat pada kunci penerbitan, sehingga hanya Anda yang dapat mencetak atau mengubah atribut dari aset Anda sendiri.
-- Suplai beredar aset Anda dapat diaudit secara publik sementara saldo dan transfer pengguna Anda tidak. Bagi penerbit yang teregulasi, ini biasanya merupakan kombinasi tepat yang dibutuhkan.
-- Sebuah transaksi penerbitan tunggal dapat membuat lebih dari satu aset sekaligus.
+- Penerbitan aset memerlukan otorisasi kriptografis yang terikat pada kunci penerbitan, sehingga hanya Anda yang dapat mencetak atau mengubah atribut aset Anda sendiri.
+- Suplai aset Anda yang beredar dapat diaudit secara publik, sedangkan saldo dan transfer pengguna Anda tidak. Bagi penerbit yang diatur, kombinasi ini biasanya tepat seperti yang dibutuhkan.
+- Satu transaksi penerbitan dapat membuat lebih dari satu aset sekaligus.
 
-**Untuk ekosistem**
+**Bagi ekosistem**
 
-- Karena setiap biaya ZSA dinyatakan dalam ZEC, aktivitas pada aset masa depan apa pun yang diterbitkan di Zcash menciptakan permintaan untuk ZEC itu sendiri.
+- Karena setiap biaya ZSA dinyatakan dalam ZEC, aktivitas dalam aset apa pun yang kelak diterbitkan di Zcash akan menciptakan permintaan terhadap ZEC itu sendiri.
 
 ---
 
-## Kesalahan Umum
+## Kesalahpahaman Umum
 
-| Keyakinan umum | Apa yang sebenarnya terjadi |
+| Anggapan umum | Kenyataannya |
 | --- | --- |
-| "ZSAs sudah aktif di Zcash saat ini." | Tidak demikian. ZSA bukan bagian dari Peningkatan Jaringan 7 (NU7), yang didefinisikan oleh [ZIP 259](https://zips.z.cash/zip-0259) tanpa ZIP 226 atau ZIP 227, dan masih dalam tahap peninjauan serta pengujian. |
-| "ZSA menghadirkan smart contract ke Zcash." | ZSA menentukan penerbitan, transfer, dan pembakaran aset. Ini bukanlah lapisan kontrak yang dapat diprogram untuk tujuan umum. |
-| "Anda dapat membayar biaya ZSA dengan token ZSA itu sendiri." | Biaya dibayarkan dalam ZEC. |
-| "Jika bersifat terlindungi, pasokan token juga harus rahasia." | ZIP 227 sengaja membuat penerbitan menjadi transparan, sehingga pasokan setiap aset dapat dilacak secara publik. Saldo dan transfer tetap privat; namun pasokannya tidak. |
-| "ZIP 230 adalah format transaksi versi 6 saat ini." | ZIP 230 telah ditarik. Versi 6 sekarang ditentukan oleh ZIP 229. |
+| "ZSA sudah tersedia di Zcash sekarang." | Belum. NU7 diaktifkan pada 6 November 2026 tanpa ZSA: [ZIP 259](https://zips.z.cash/zip-0259) mendefinisikan NU7 tanpa ZIP 226 atau ZIP 227. Pengerjaannya masih dalam tahap peninjauan dan pengujian. |
+| "ZSA menghadirkan smart contract ke Zcash." | ZSA menetapkan cara penerbitan, transfer, dan burn aset. ZSA bukan lapisan kontrak terprogram serbaguna. |
+| "Anda dapat membayar biaya ZSA dengan token ZSA itu sendiri." | Biaya dibayar dalam ZEC. |
+| "Jika aset terlindungi, suplai tokennya juga harus dirahasiakan." | ZIP 227 sengaja membuat penerbitan transparan, sehingga suplai setiap aset dapat dilacak secara publik. Saldo dan transfer tetap privat; suplai tidak. |
+| "ZIP 230 adalah format transaksi versi 6 saat ini." | ZIP 230 telah ditarik. Versi 6 kini didefinisikan oleh ZIP 229. |
 
 ---
 
 ## Halaman Terkait
 
 - [Halo](/zcash-tech/halo) — sistem pembuktian di balik Orchard, protokol yang diperluas oleh ZSA
-- [zk-SNARKs](/zcash-tech/zk-snarks) — zero-knowledge proofs yang memungkinkan transfer terlindungi diverifikasi tanpa harus diungkapkan
-- [Pool Terlindungi](/using-zcash/shielded-pools) — tempat ZSA akan berada bersama dengan ZEC
-- [Transaksi](/using-zcash/transactions) — bagaimana sebuah transaksi Zcash disusun
+- [Ironwood](/zcash-tech/ironwood) — pool terlindungi yang menggantikan Orchard untuk dana baru pada 2026
+- [zk-SNARKs](/zcash-tech/zk-snarks) — proof zero-knowledge yang memungkinkan verifikasi transfer terlindungi tanpa mengungkapkannya
+- [Pool Terlindungi](/using-zcash/shielded-pools) — tempat ZSA akan berada bersama ZEC
+- [Transaksi](/using-zcash/transactions) — cara menyusun transaksi Zcash
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — implementasi node yang digunakan dalam demo ZSA di atas

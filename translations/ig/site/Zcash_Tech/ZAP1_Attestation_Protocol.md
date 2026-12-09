@@ -1,32 +1,15 @@
-# Usoro Nkwenye ZAP1 [ZAP1 Attestation Protocol]
+# ZAP1 Usoro Nkwenye
 
-ZAP1 bụ usoro nkwenye isi mmalite mepere emepe [open-source] maka Zcash. Ọ na-ede ihe omume nhazi nke usoro ndụ na osisi Merkle BLAKE2b ma na-edobe mgbọrọgwụ osisi ahụ on-chain site na memo nke e chebere echebe nke Orchard. Enwere ike ikwenye proof n'ihu ọha. Data ihe omume na-anọgide na nzuzo.
+ZAP1 na-eme ka ngwa nwee ike igosi na ihe mere, dị ka mwepụta, ịkwụ ụgwọ ma ọ bụ mbufe, n’ebughị nkọwa ya n’ihu ọha. A na-eme hash nke ihe omume ndị ahụ n’ime osisi Merkle, ma ọ bụ naanị mgbọrọgwụ osisi ahụ ka a na-ede na Zcash, n’ime memo nke e chebere echebe. Onye ọ bụla ji proof nwere ike iji ya tụlee ihe ahụ na chain. Data ihe omume ahụ na-anọ na nzuzo.
 
-## Otu o si arụ ọrụ
+> **Ọnọdụ:** ZAP1 bụ ọrụ mepere emepe nke ndị ọzọ mepụtara, ọ bụghị ụkpụrụ Zcash a nabatara. Ihe odide mbụ ZIP ya, [PR #1243](https://github.com/zcash/zips/pull/1243), ka na-echere nyocha na Nọvemba 2026.
 
-Ndị na-arụ ọrụ na-edebanye ụdị ihe omume (mbugharị, Kwụọ ụhwọ, nnyefe, wdg.) ma nyefee ha na instans ZAP1. Ihe omume ọ bụla na-emepụta hash akwụkwọ site n'iji BLAKE2b-256 ekewapụtara na ngalaba. Akwụkwọ ndị ahụ na-agbakọta n'ime osisi Merkle. Mgbe e rutere n'ókè e setịpụrụ, a na-etinye mgbọrọgwụ osisi ahụ dị ka memo ZAP1:09 ma debe ya na Zcash n'ime Azụmahia nke e chebere echebe.
+## Otú o si arụ ọrụ
 
-Onye ọ bụla nwere hash akwụkwọ nwere ike ikwenye ụzọ zuru ezu site n'akwụkwọ ruo na mgbọrọgwụ, ruo na nkwado on-chain, na-enweghị ịtụkwasị onye na-arụ ọrụ obi.
-
-## Njirimara ndị bụ isi
-
-- **Na-arụ ọrụ n'agbanyeghị ngwa**: onye na-arụ ọrụ Zcash ọ bụla nwere ike ịkọwa ụdị ihe omume na eriri nhazi nke ya
-- **Na-echekwa Nzuzo**: a na-eme hash nke payload ihe omume tupu e debe ya. Naanị hash na-aga on-chain.
-- **Enwere ike ikwenye n'onwe ya**: ikwenye chọrọ naanị ngwugwu proof na ịnweta chain. Ọ dịghị mkpa ịtụkwasị onye na-arụ ọrụ obi.
-- **Dabara na ZIP 302**: ZAP1 na-abịarukwu nso na ZIP 302 partType maka payload nkwenye
-
-## Ihe dị ugbu a
-
-- Ntinye aka ntụaka (Rust, nwere ikikere MIT)
-- SDK ikwenye na crates.io (Rust + 83KB WASM)
-- SDK JavaScript na npm
-- Ihe ngbanwe memo zuru ụwa ọnụ (na-achọpụta ZAP1, ZIP 302 TVLV, ederede, ọnụọgụ abụọ, na memo efu)
-- Ngwa nnabata nwere nyocha API 29 na nyocha usoro 14
-- Nhazi mbinye aka ókè FROST 2-n'ime-3 maka mgbasa nkwado ọtụtụ ndị otu
-- PR #1243 nke ZIP ka a na-enyocha
-- Nkwado mainnet 4 nwere akwụkwọ 14 ruo Maachị 2026
-
-## Nhazi
+1. **Debanye aha ụdị ihe omume.** Onye na-arụ ọrụ na-akọwapụta ihe omume ndị ọ chọrọ ilekwasị anya na ha (mwepụta, ịkwụ ụgwọ, mbufe), ma ziga ha n’ime ihe atụ ZAP1 nke ya.
+2. **Mee hash nke ihe omume ọ bụla.** Ihe omume ọ bụla na-aghọ akwụkwọ, nke a na-eji BLAKE2b-256 nwere nkewa ngalaba eme hash, a na-agbakwụnyekwa akwụkwọ ndị ahụ na osisi Merkle.
+3. **Debe mgbọrọgwụ ahụ.** Mgbe ọnụ ọgụgụ a chọrọ ruru, a na-etinye mgbọrọgwụ ahụ n’ime memo `ZAP1:09` ma ziga ya n’ime Azụmahia Orchard nke e chebere echebe.
+4. **Nyochaa.** Onye ọ bụla nwere hash akwụkwọ nwere ike soro ụzọ ahụ site n’akwụkwọ ruo na mgbọrọgwụ, ruo n’ihe ndekọ dị na chain, n’atụghịkwasị onye na-arụ ọrụ obi.
 
 ```
 Your app  -->  ZAP1 API  -->  Merkle tree  -->  Zcash anchor
@@ -35,14 +18,33 @@ Your app  -->  ZAP1 API  -->  Merkle tree  -->  Zcash anchor
           (DEPLOYMENT, etc)                    (ZAP1:09:{root})
 ```
 
-Onye na-arụ ọrụ ọ bụla na-agba instans ZAP1 nke ya, yana mkpịsị ugodi nke ya, osisi Merkle, na nkwado. Enweghị ọnọdụ a na-ekekọrịta n'etiti ndị na-arụ ọrụ.
+Onye na-arụ ọrụ ọ bụla na-eji ihe atụ nke ya, ya na igodo, osisi na ihe ndekọ nke ya. Ọ dịghị ihe a na-ekekọrịta n’etiti ndị na-arụ ọrụ.
 
-## Ebe ị ga-amụtakwu
+## Njirimara ndị bụ isi
 
-- Isi mmalite: [github.com/Frontier-Compute/zap1](https://github.com/Frontier-Compute/zap1)
-- SDK ikwenye: [crates.io/crates/zap1-verify](https://crates.io/crates/zap1-verify)
-- Ihe ngbanwe memo: [crates.io/crates/zcash-memo-decode](https://crates.io/crates/zcash-memo-decode)
-- Nkọwa usoro: [ONCHAIN_PROTOCOL.md](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
-- Edemede ZIP: [PR #1243](https://github.com/zcash/zips/pull/1243)
-- API dị ndụ: [pay.frontiercompute.io/protocol/info](https://pay.frontiercompute.io/protocol/info)
-- Nduzi onye na-arụ ọrụ: [OPERATOR_GUIDE.md](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
+- **Nke na-adabereghị n’ụdị ngwa:** onye ọ bụla na-arụ ọrụ Zcash nwere ike ịkọwapụta ụdị ihe omume na eriri nhazi nke ya.
+- **Na-echekwa Nzuzo:** a na-ebu ụzọ mee hash nke data ihe omume, ya mere naanị hash ka na-eru na chain.
+- **Enwere ike iji aka ya nyochaa:** iji nyochaa proof, a chọrọ naanị ngwugwu proof na ohere ịbanye na chain, ọ dịghị ihe sitere n’aka onye na-arụ ọrụ achọrọ.
+- **Na-aga n’ihu n’ebe ZIP 302 nọ:** memo `ZAP1:09` dị ugbu a bụ usoro mgbanwe. Ebumnuche e kwuru bụ idebanye nkwenye ahụ dịka ụdị data [ZIP 302](https://zips.z.cash/zip-0302) ozugbo ZIP ahụ mechara.
+
+## Ihe dị adị
+
+| Akụkụ | Nkọwa |
+|---|---|
+| Mmejuputa ntụaka | Rust, enyere ikikere MIT |
+| SDK nyocha | crate Rust dị na crates.io, nke nwere nrụpụta WASM |
+| SDK JavaScript | E bipụtara ya na npm |
+| Ihe na-agụ memo | Na-amata memo ZAP1, ZIP 302 TVLV, ederede, data ọnụọgụ abụọ na memo efu |
+| Ngwa nnwale nnabata | Nnwale API 29 na nnwale protocol 14 |
+| Ịdekọ ndekọ site n’aka ọtụtụ ndị | Nhazi mbinye aka ọnụ ọgụgụ FROST 2-n’ime-3 maka izisa ihe ndekọ |
+
+Dị ka ọ dị na Maachị 2026, ọrụ ahụ depụtara ihe ndekọ mainnet 4 nke kpuchiri akwụkwọ 14. Ọnụọgụ ndị a bụ nke ụbọchị ahụ. Lelee ebe nchekwa ọrụ ahụ maka ọnụọgụ dị ugbu a.
+
+## Akụrụngwa
+
+- [Koodu isi](https://github.com/Frontier-Compute/zap1)
+- [Nkọwapụta protocol](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
+- [Ntuziaka onye na-arụ ọrụ](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
+- [SDK nyocha (`zap1-verify`)](https://crates.io/crates/zap1-verify)
+- [Ihe na-agụ memo (`zcash-memo-decode`)](https://crates.io/crates/zcash-memo-decode)
+- [ZIP ihe odide mbụ, PR #1243](https://github.com/zcash/zips/pull/1243)
