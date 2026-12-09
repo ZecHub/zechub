@@ -1,99 +1,64 @@
 # Zero to Zero Knowledge: Hash Fonksiyonları
 
-**Seri Girişi**  
-Yeni bir seriye hoş geldiniz: **Zero to Zero Knowledge**!  
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Bu seride, gizliliği koruyan protokollerimizin temelini oluşturan çok çeşitli teknolojilerin esaslarını öğreneceğiz.
+Bu seri, gizliliği koruyan protokollerin temel yapı taşlarını ele alır. 1. bölümde, blokzincirlerin blokları birbirine bağlamak, verilere ilişkin kriptografik taahhüt oluşturmak ve anahtar türetmek için kullandığı temel bir kriptografi aracı olan özet fonksiyonu (hash function) incelenir. Serinin sonraki sayfalarında burada açıklanan özelliklerden yararlanılır.
 
----
+## Özet fonksiyonu ne yapar?
 
-## Bölüm 1: Hash Fonksiyonları
+Özet fonksiyonu, herhangi bir uzunluktaki girdiyi alır ve sabit uzunlukta bir çıktı üretir.
 
-Bugün, blockchains'te kullanılan kriptografinin temel parçalarından biri olan **Hash Fonksiyonları** ile başlıyoruz. Bu serinin ilerleyen bölümlerinde, özelliklerine dayanan bazı konuları ele alacağız.
+| Terim | Anlamı |
+|---|---|
+| Mesaj | Özetlenecek girdi |
+| Özet fonksiyonu | Girdiyi işleyen algoritma |
+| Özet değeri (digest) | Sabit uzunluktaki çıktı |
 
-### Hash Fonksiyonu Nedir?
+Girdideki tek bir karakteri değiştirmeniz bile çıktıyı tamamen değiştirir. Bunu bir [çevrimiçi özetleme aracı](https://cryptii.com/pipes/hash-function) ile deneyebilirsiniz: Herhangi bir metin girin ve farklı algoritmaların çıktılarını karşılaştırın.
 
-Hash Fonksiyonları, herhangi bir uzunluktaki girdiyi alır ve sabit uzunlukta bir çıktı üretir.
+## Kriptografik özet fonksiyonunun özellikleri
 
-- **Hash'lenecek mesaj** = Girdi  
-- **Kullanılan algoritma** = Hash Fonksiyonu  
-- **Ortaya çıkan çıktı** = Hash Değeri  
+| Özellik | Anlamı |
+|---|---|
+| Deterministik | Aynı girdi her zaman aynı çıktıyı verir |
+| Ön görüntüye dayanıklı (tek yönlü) | Bir özet değeri verildiğinde, bu değeri üreten bir girdi bulmak hesaplama açısından olanaksızdır |
+| İkinci ön görüntüye dayanıklı | Bir girdi verildiğinde, aynı özete sahip farklı bir girdi bulmak hesaplama açısından olanaksızdır |
+| Çakışmaya dayanıklı | Aynı özete sahip herhangi iki farklı girdi bulmak hesaplama açısından olanaksızdır |
 
+Gerçek özet fonksiyonları bu özelliklere göre değerlendirilir. Bir fonksiyon uygulamada bu özelliklerden birini yitirdiğinde güvenlik amacıyla kullanılmamalıdır.
 
-![Hash Function diagram](/content-images/Fn_NkFHXgAEtgse-474c24c373.webp)
+## Yaygın özet fonksiyonları
 
-### Kendiniz deneyin!
+| Fonksiyon | Notlar |
+|---|---|
+| SHA-256 (SHA-2 ailesi) | Bitcoin tarafından kullanılır; yaygın biçimde kullanıma alınmıştır |
+| SHA-3 (Keccak) | SHA-2'den farklı şekilde oluşturulmuş en yeni NIST standardıdır |
+| BLAKE2b | Hızlı ve güvenlidir. Zcash, örneğin [ZIP 32](https://zips.z.cash/zip-0032) anahtar türetmede ve [ZIP 244](https://zips.z.cash/zip-0244) işlem tanımlayıcılarında bunu kullanır. [blake2.net](https://www.blake2.net) adresine bakın |
+| MD5 | **Güvenli değildir.** Uygulanabilir çakışmalar mevcuttur, bu nedenle güvenlik amacıyla kullanılmamalıdır. Yalnızca güvenlik amacı taşımayan, hızlı bir sağlama toplamı olarak kullanımı sürmektedir |
 
-Bu aracı kullanarak konuyu uygulamalı olarak anlayalım!  
-Sabit uzunlukta bir çıktı üretmek için istediğiniz herhangi bir metni girin. Çıktının farklı hash algoritmalarına göre nasıl değiştiğini gözlemleyin.
+## Özet fonksiyonları nerelerde kullanılır?
 
-**Deneyin:** https://cryptii.com/pipes/hash-function
+### Bütünlük denetimleri
 
----
+Bir sağlama toplamı, bir dosyanın değiştirilmediğini veya bozulmadığını doğrulamanızı sağlar. Cüzdan yazılımı indirdiğinizde, yayımlanan özet ile dosyanızın özetini karşılaştırarak bunların eşleşip eşleşmediğini görebilirsiniz.
 
-### Kriptografik Hash Fonksiyonlarının Özellikleri
+### Merkle ağaçları
 
-Kriptografik Hash Fonksiyonları şu **3 özelliğe** sahip olmalıdır:
+Bir Merkle (hash) ağacında her yaprak, bir veri bloğunun özetiyle; her dal ise çocuklarının özetiyle etiketlenir. Kök, tüm veriler için kısa bir kriptografik taahhüttür: Herhangi bir yaprağın bu ağaca ait olduğu, kısa bir özet dizisiyle kanıtlanabilir. Merkle ağaçları, ağdaki eşlerin aldıkları verilerin değiştirilmediğini denetlemesini sağlar.
 
-1. **Tek yönlü** - Bir hash fonksiyonunu tersine çevirmek pratikte mümkün olmamalıdır  
-2. **Çakışmaya dayanıklı** - İki farklı girdi aynı çıktıya hash'lenmemelidir  
-3. **Deterministik** - Herhangi bir girdi için bir hash fonksiyonu her zaman aynı sonucu vermelidir
+### Zcash note kriptografik taahhüt ağacı
 
----
+Korumalı havuzlar, note kriptografik taahhütlerini bir Merkle ağacında tutar. Harcama yapan kişi, sıfır bilgi kanıtıyla note'un ağacın yapraklarından biri olduğunu, ancak hangisi olduğunu açıklamadan kanıtlar. Ağaç, kanıtların içinde denetlenmesi düşük maliyetli olacak şekilde tasarlanmış özetlerden oluşturulur: Sapling içindeki Pedersen özetleri ve Orchard içindeki Sinsemilla. Gizlilik, kriptografik taahhütlerden ve kanıttan kaynaklanır; ağaç ise kanıtın denetlendiği yapıdır.
 
-### Yaygın Hash Fonksiyonları
+### Blok özetleri
 
-Hash Fonksiyonlarının birkaç sınıfı vardır. Bazı örnekler:
+Bitcoin tarzı Zincirlerde her blok başlığı, önceki bloğun özetini, bloğun işlemlerinin Merkle kökünü, zaman damgasını, zorluk hedefini ve nonce'u içerir. Başlık, çift SHA-256 ile özetlenir. Önceki bloklardan herhangi birini değiştirmek, ondan sonraki tüm özetleri değiştirir; Zincir'in uygulamada değiştirilemez olmasını sağlayan da budur.
 
-- Secure Hashing Algorithm (**SHA-3**)  
-- Message Digest Algorithm 5 (**MD5**)  
-- **BLAKE2b** - Zcash anahtar türetiminde kullanılır
+### İş kanıtı: Equihash
 
-**BLAKE2'ye giriş**: https://www.blake2.net
+Zcash madenciliği, genelleştirilmiş doğum günü problemi üzerine kurulu, belleğe dayalı bir iş kanıtı algoritması olan Equihash'yı kullanır. Şu makaleye bakın: [Equihash: Genelleştirilmiş Doğum Günü Problemine Dayalı Asimetrik İş Kanıtı](https://eprint.iacr.org/2015/946).
 
----
+## Daha fazla bilgi
 
-### Hash Fonksiyonlarının Gerçek Dünyadaki Kullanımları
-
-#### 1. Bütünlük Hash'leme (Veri Bütünlüğü Kontrolleri)
-Veri bütünlüğü kontrolleri, "Bütünlük Hash'leme"ye bir örnektir. Veri dosyaları üzerinde checksum üretmek için kullanılırlar ve kullanıcıya doğruluk konusunda güvence sağlarlar.
-
-![Integrity Hashing example](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
-
-#### 2. Merkle Ağaçları (Hash Ağaçları)
-Bir **hash ağacı** veya **Merkle ağacı**, bir veri bloğunun kriptografik hash'i ile etiketlenmiş dallardan ve yaprak düğümlerden oluşur.
-
-![Merkle Tree diagram](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
-
-Merkle ağaçları, **kriptografik taahhüt şeması**na bir örnektir. Ağacın kökü bir taahhüt olarak görülür ve yaprak düğümlerin orijinal taahhüdün parçası olduğu kanıtlanır.
-
-P2P ağlarında depolanan veya aktarılan verileri doğrularlar ve eşlerden alınan verilerin değiştirilmediğini garanti ederler.
-
-#### 3. Zcash'te Note Commitment Tree
-Zcash **Sapling** ve **Orchard** shielded pool'larında, **Note Commitment Tree**, işlemlerin mutabakat kurallarına göre geçerli olduğunu doğrulamak için kullanılırken göndereni, alıcıyı ve kullanılan miktarları tamamen gizler.
-
-#### 4. Signature Hash (Bitcoin tarzı bloklar)
-**SHA256**, Bitcoin zincirindeki her bloğun değiştirilemezliğini sağlamak için kullanılan bir "Signature hash" örneğidir. Madenciler yeni bloklar için önceki bloğun hash'ini + mevcut bloktaki tüm işlemlerin hash'ini (hashMerkleRoot) + zaman damgasını + rastgele değer / ağ zorluğunu kullanır.
-
-![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
-
-#### 5. Equihash (Zcash Madenciliği)
-**Equihash**, Zcash madenciliğinde kullanılan hash algoritmasıdır. Komodo ve Horizen gibi ağlar tarafından da kullanılır. Bulmacanın nasıl çalıştığını ve Zcash’in onu nasıl kullandığını öğrenmek için [Equihash](/zcash-tech/equihash)’ya bakın.
-
-**Equihash: Genelleştirilmiş Doğum Günü Problemine Dayalı Asimetrik İş Kanıtı** (Biryukov ve Khovratovich): https://eprint.iacr.org/2015/946
-
----
-
-### Ek Okuma
-
-Farklı hash fonksiyonu türleri ve bunların ilişkili kullanım alanları hakkında daha iyi bir anlayış geliştirmek için bu mükemmel bir kaynaktır:  
-https://en.wikipedia.org/wiki/Hash_function
-
----
-
-**ZecHub (@ZecHub) tarafından oluşturulan flood**  
-Orijinal X flood'u: https://x.com/ZecHub/status/1621240109663227906  
-
----
-
-*Bu sayfa, ZecHub wiki için orijinal Zero to Zero Knowledge flood'undan derlenmiştir.*
+- [Özet fonksiyonu (Wikipedia)](https://en.wikipedia.org/wiki/Hash_function)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): Serinin tamamı

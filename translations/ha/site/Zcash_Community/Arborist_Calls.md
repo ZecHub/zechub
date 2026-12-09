@@ -1,58 +1,44 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Arborist_Calls.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Arborist Calls
 
-Zcash Arborist Calls tarurrukan haɓaka yarjejeniya ne da ake gudanarwa akai-akai, waɗanda suka mayar da hankali kan tsara sabunta dokokin Zcash [network upgrade], aikin aiwatar da yarjejeniyar nodes [consensus], dogaro da wallet da ababen more rayuwa, da binciken yarjejeniya.
+Arborist Calls tarurrukan ci gaban ƙa'idar sadarwa ne da ake gudanarwa akai-akai, waɗanda Zcash Foundation ke shiryawa. Suna mayar da hankali kan tsara sabunta dokokin Zcash [network upgrade], aikin aiwatar da yarjejeniyar nodes [consensus], buƙatun dogaro da wallet da kayayyakin more rayuwa, da binciken ƙa'idar sadarwa. Kowa na iya bibiyar tattaunawar, kuma ana yin rikodin kowane taro.
 
-Arborist Calls na hukuma na Zcash Foundation ne ke kula da shi:
+<LinkButton href="/arborist-calls" label="Nemo ma'ajiyar tarurrukan" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)**
+<OrgLinks items='[{"label":"Shafin Gidauniyar","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting bayanan taro","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube jerin bidiyo","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash R&D Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community dandalin tattaunawa","href":"https://forum.zcashcommunity.com/"}]' />
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    Bincika ma’ajiyar tarurrukan
-  </a>
-</p>
+## Abubuwan da ake tattaunawa a tarurrukan
 
-## Yadda Ake Shiga
+- Tsara sabunta dokokin Zcash da dabarun tura su aiki
+- Matsalolin aiwatar da yarjejeniyar nodes
+- Buƙatun dogaro da wallet, SDK da kayayyakin more rayuwa na lightwallet
+- Binciken ƙa'idar sadarwa da shawarwarin da ake tattaunawa a buɗe
 
-Tarurrukan suna sauyawa tsakanin lokuta biyu na yau da kullum domin masu ba da gudummawa a yankuna daban-daban su iya shiga. Ku yi amfani da shafin Zcash Foundation na hukuma don samun fayilolin kalanda da hanyoyin shiga Zoom na yanzu:
+## Rikodin tarurruka
 
-- **15:00 UTC** lokacin taro
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="Rikodin tarurruka daga tashar Zcash Foundation" compact="true" />
 
-Shafin Foundation shi ne tushen sahihan bayanai game da hanyoyin yin rajista, fayilolin kalanda da shiga taro, domin hanyoyin taro na iya canzawa.
+## Yadda za ku halarta
 
-## Bayanan Taro, Tsare-tsare da Rikodi
+Ana musanya lokutan taro tsakanin lokuta 2 da ake maimaitawa, domin masu ba da gudummawa daga yankuna daban-daban su iya shiga. Ɗaya daga cikin lokutan shi ne **15:00 UTC**. Shafin [Zcash Foundation na Arborist Calls](https://zfnd.org/arborist-calls/) shi ne sahihin tushen bayanai kan fayilolin kalanda, rajista da hanyoyin shiga taro, domin waɗannan hanyoyin na iya canzawa.
 
-- Cikakkun tsare-tsare da bayanan taro: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- Ma’ajiyar da ake iya bincika a wannan wiki: [Arborist Calls ma’ajiya](/arborist-calls)
-- Rikodin baya-bayan nan: [Zcash jerin bidiyoyin Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Tattaunawar Zcash R&D: [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
-- Tattaunawa mai zurfi: [Zcash Dandalin Al’umma](https://forum.zcashcommunity.com/)
+## Bayanan taro da ajandodi
 
-## Wa Ya Kamata Ya Halarci
+- [bayanan arboretum](https://github.com/ZcashCommunityGrants/arboretum-notes): cikakkun ajandodi da bayanan taro
+- Ma'ajiyar [Arborist Calls](/arborist-calls): jerin dukkan tarurrukan da ke kan wannan wiki wanda za a iya bincikawa, tare da bayanansu
+- [Zcash jerin bidiyon tarurrukan Arborist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): rikodin tarurruka a kan YouTube
 
-Arborist Calls suna da amfani ga:
+## Wa ya kamata ya halarta
 
-- Injiniyoyin yarjejeniya da masu bincike
-- Masu habbaka manhaja na node, wallet, SDK da ababen more rayuwa na lightwallet
-- Waɗanda suka karɓi tallafin kudi [grant] waɗanda aikinsu ya shafi yarjejeniyar nodes, sabunta dokokin Zcash ko dogaron yarjejeniya
-- ’Yan al’umma da ke son bibiyar yadda ake yanke shawarar fasaha a bainar jama’a
+- Injiniyoyin ƙa'idar sadarwa da masu bincike
+- Masu habbaka manhaja na node, wallet, SDK da kayayyakin more rayuwa na lightwallet
+- Masu karɓar tallafin kudi waɗanda aikinsu ya shafi yarjejeniyar nodes, sabunta dokokin Zcash ko buƙatun dogaro da ƙa'idar sadarwa
+- Ɗaliban al'umma da ke son bibiyar yadda ake yanke shawarar fasaha a fili
 
-## Jerin Bidiyoyi
+## Shiga tattaunawar
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Jerin Bidiyoyin Arborist Call"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash R&D Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash Dandalin Al'umma](https://forum.zcashcommunity.com/) don tattaunawa mai zurfi

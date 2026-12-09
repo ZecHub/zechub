@@ -19,7 +19,7 @@ Zcash 屏蔽资产（ZSA）是一项拟议中的协议扩展，可让**除 ZEC �
 
 Zcash 屏蔽资产（ZSA）是一项针对 Zcash 协议的拟议改进，可在 Zcash 链上创建、转移和销毁自定义资产。
 
-如果你熟悉以太坊 blockchain 上的 [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) 代币标准，那么 ZSA 之于 Zcash，就如同 ERC-20 代币之于以太坊。
+如果你熟悉Ethereum blockchain 上的 [ERC-20](https://ethereum.org/en/developers/docs/standards/tokens/erc-20/) 代币标准，那么 ZSA 之于 Zcash，就如同 ERC-20 代币之于Ethereum。
 
 Zcash 屏蔽资产可以在 Zcash 区块链上创建自定义代币，使 Zcash 区块链上的屏蔽交易能够为 [ZEC](/guides/using-zec-privately) 以外的代币带来匿名性和隐私保护。
 
@@ -45,7 +45,7 @@ ZSA 不会改变信封，而是改变**信封里允许装什么**。有了 ZSA�
 
 ### 外部观察者能看到什么
 
-| 观察者能看到…… | 以太坊上的 ERC-20 | Zcash 上的 ZSA |
+| 观察者能看到…… | Ethereum上的 ERC-20 | Zcash 上的 ZSA |
 | --- | --- | --- |
 | 谁发送了资产 | 公开 | 屏蔽 |
 | 谁收到了资产 | 公开 | 屏蔽 |

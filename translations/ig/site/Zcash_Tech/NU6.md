@@ -1,148 +1,173 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/NU6.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie ibe"/>
 </a>
 
 # NU6
 
-> NU6 malitere ịrụ ọrụ na Zcash mainnet na block 2,726,400 (Nọvemba 23, 2024 UTC).
+NU6 malitere ịrụ ọrụ na mainnet Zcash na block 2,726,400 (November 23, 2024 UTC).
 
-Ihe ị ga-amụta: ka Zcash si anọgide na-akwado mmepe nke ya mgbe halving gachara, ihe mere o ji dobe nchekwa nke ọ maghị ka a ga-esi mefuo ya, na ka o siri mee ka mkpokọta ZEC dị kpọmkwem nke a pụrụ ibu amụma.
+> **Ndekọ akụkọ ihe mere eme.** Ibe a na-akọwa NU6 dịka ọ dị mgbe ọ malitere ịrụ ọrụ na November 23, 2024. Network upgrade ndị e mechara nwere ike ịbụ na ha gbanweela iwu ndị a. Maka ọnọdụ ugbu a, lee [Network Upgrades](/start-here/network-upgrades).
 
-NU6 bụ Zcash [network upgrade](../start-here/network-upgrades), nke [ZIP 253](https://zips.z.cash/zip-0253) wepụtara, nke malitere ịrụ ọrụ na mainnet n’ọnwa Nọvemba 2024 na block 2,726,400. Ọ bụ mmelite ego na [ego maka mmepe](../start-here/development-fund): o mere ka òkè nke nkwado block na-aga n’ihu na mmepe gafee halving nke Nọvemba 2024, guzobe nchekwa dị n’ime protocol maka ojiji ndị obodo ga-ekpebi n’ọdịnihu, ma mee ka usoro a na-agụta ZEC ọhụrụ sie ike. NU6 nwetara nkwado n'aka Electric Coin Company na Zcash Foundation abụọ ahụ.
+NU6 bụ Zcash [network upgrade](../start-here/network-upgrades), nke e tinyere n'ọrụ site na [ZIP 253](https://zips.z.cash/zip-0253), nke malitere ịrụ ọrụ na mainnet na November 2024 na block 2,726,400. Ọ bụ mgbanwe gbasara ego na [ego maka mmepe](../start-here/development-fund): ọ nọgidere na-eziga akụkụ nke ụgwọ ọrụ block maka mmepe ka November 2024 halving gachara, guzobe ego echekwara n'ime protocol maka iji ya eme ihe n'ọdịnihu dịka ndị obodo ga-ekpebi, ma mee ka ụzọ e si agụ ZEC ọhụrụ sikwuo ike. NU6 nwetara nkwado n'aka ma Electric Coin Company ma Zcash Foundation.
 
-Ihe kpatara nke a ji dị mkpa. E mere atụmatụ ka Zcash's [Ego Mmepe](../zcash-tech/canopy) kwụsị n'akụkụ halving nke Nọvemba 2024, nke bụ nke abụọ n'akụkọ ya. NU6 mere ka nkwado ahụ gaa n'ihu, mana kama inye ndị nnata e debere ego mkpụrụ ego ọ bụla, ọ debere otu òkè n'ime protocol ka obodo nwee ike ikpebi n'ọdịnihu ihe ha ga-eme ya. Ọ mekwara ka oghere nta dị na ndekọ ego mechie, ya mere ugbu a a pụrụ ibu amụma kpọmkwem mkpokọta ZEC ga-adịrị mgbe niile.
+## Nkọwa n’ileba anya ngwa ngwa
 
-## TL;DR (Nchịkọta mkpirikpi)
+| | |
+|---|---|
+| **Malitere ịrụ ọrụ** | Mainnet block 2,726,400, November 23, 2024 (UTC) |
+| **Onye tinyere ya n'ọrụ** | [ZIP 253](https://zips.z.cash/zip-0253) |
+| **ID alaka consensus** | c8e71055 |
+| **Ego maka mmepe** | 20% nke ụgwọ ọrụ block, e kewara ya: 8% nye Zcash Community Grants na 12% n’ime Deferred Dev Fund Lockbox ([ZIP 1015](https://zips.z.cash/zip-1015), [ZIP 2001](https://zips.z.cash/zip-2001)) |
+| **Ịgụ ego e wepụtara** | Coinbase ga-edozi nke ọma, ka a ghara ịkpọọ ZEC ọkụ n'ihi na a nataghị ụgwọ niile kwesiri ([ZIP 236](https://zips.z.cash/zip-0236)) |
+| **Ndị kwadoro ya** | Electric Coin Company na Zcash Foundation |
+| **Ihe nọchiri ya** | Ụdị NU6.1 (ZIP 1016), na November 24, 2025 |
 
-- NU6 malitere ọrụ na mainnet na block 2,726,400 (Nọvemba 23, 2024 UTC), site na ZIP 253.
-- Ọ mere ka 20% nke block subsidy gaa n'ihu na-aga na mmepe mgbe halving nke Nọvemba 2024 gachara: 8% gaara Zcash Community Grants (ZCG), 12% gaara n'ime Deferred Dev Fund Lockbox ọhụrụ (ZIP 2001).
-- Lockbox ahụ bụ nchekwa dị n'ime protocol nke na-enweghị onye akọwapụtara ka o mefuo ya. NU6 ji ebumnuche hapụ ajụjụ Gọọmentị (governance) ahụ ka o meghere, NU6.1 (2025) wee zaa ya emesia.
-- ZIP 236 na-achọ ugbu a ka Azụmahia (transaction) coinbase ọ bụla kwekọọ kpọmkwem, ya mere ndị na-egwụputa (miners) enweghịzi ike ịnara ihe na-erughị ihe ruuru ha wee were amaghị ama kpọọ ZEC ọkụ. Ngụkọta ego a ga-enwe n'ọdịnihu na-aghọ ihe a ga-ebu amụma ya kpọmkwem.
-- Ọ dịghị ihe gbanwere n'ego dị n'akaụntụ, Nzuzo (privacy), na iwu Azụmahia: NU6 bụ nkwalite gbasara ego nkwado na ndekọ ego.
+## Ihe mere o ji dị mkpa
 
-## Ihe atụ a na-ahụ anya
+E mere atụmatụ na Zcash's [Ego Mmepe](../zcash-tech/canopy) ga-akwụsị n'oge November 2024 halving, nke bụ nke abụọ n'akụkọ ihe mere eme ya. NU6 mere ka ego ahụ gaa n'ihu, ma kama inyefe mkpụrụ ego niile n'aka ndị nnata a kapịrị ọnụ, o debere akụkụ ya n'ime protocol ka ndị obodo nwee ike ikpebi ma emechaa ihe a ga-eji ya mee. O mechikwara oghere dị nwayọọ n'usoro ndekọ ego, nke mere na ugbu a, a pụrụ ịkọwa kpọmkwem ngụkọta ZEC ga-adị adị ruo mgbe ebighị ebi.
 
-Chee echiche maka NU6 dị ka ezinụlọ nke na-akwụ ndị na-ewu ya ego enyemaka a kwadoro akwado, ma mara na a haziri ka ụbọchị ịkwụ ụgwọ ahụ kwụsị. Kama ịkwụsị Kwụọ ụhwọ (payment), NU6 na-ekewa ego enyemaka ahụ: otu akụkụ na-aga n'ihu na kọmitii ikike (grant) obodo, akụkụ nke ọzọ na-abanye n'igbe nchekwa ezinụlọ nke a ka na-ekwupụtabeghị koodu ya. Igbe nchekwa ahụ na-edowe ego ahụ iche ruo mgbe ezinụlọ ahụ ga-emesịa kwekọrịta n'iwu maka imeghe ya — nkwekọrịta ahụ bụ NU6.1.
+## Ihe atụ anya pụrụ iji ghọta ya
+
+Were NU6 dịka ezinụlọ na-akwụ ndị na-arụ ya ọrụ ego enyemaka a kapịrị ọnụ, ma mara na ụbọchị ịkwụ ụgwọ ahụ ga-akwụsị. Kama ịkwụsị ịkwụ ụgwọ, NU6 kewara ego enyemaka ahụ: otu akụkụ na-aga n'ihu n'aka kọmitii ikike obodo, ebe akụkụ nke ọzọ na-aga n'ime igbe nchekwa ezinụlọ nke a na-ekwubeghị usoro onye ga-enwe ike imepe ya. Igbe nchekwa ahụ na-edobe ego ahụ ruo mgbe ezinụlọ ga-ekwenye n'usoro imepe ya n'ọdịnihu — nkwekọrịta ahụ bụ NU6.1.
+
 
 ## Ihe NU6 gbanwere
 
-NU6 gara n'ihu iziga 20% nke block subsidy gaa na nkwado mmepe mgbe halving nke Nọvemba 2024 gachara, iwu akọwara na [ZIP 1015](https://zips.z.cash/zip-1015). Ọ kewara 20% ahụ ụzọ abụọ.
+NU6 gara n'ihu na-eziga 20% nke ụgwọ ọrụ block maka ego mmepe mgbe November 2024 halving gasịrị, dịka iwu e kọwara na [ZIP 1015](https://zips.z.cash/zip-1015) si dị. O kewara 20% ahụ ụzọ abụọ.
 
-1. 8% nke block subsidy na-aga Zcash Community Grants (ZCG), nke na-akwado ọrụ ndị obodo na-arụ nakwa ọrụ a na-arụ maka obodo.
-2. 12% na-abanye n'ime lockbox ọhụrụ dị n'ime protocol, nke e jidere maka ojiji ndị obodo ga-ekpebi n'ọdịnihu.
+1. 8% nke ụgwọ ọrụ block na-aga Zcash Community Grants (ZCG), nke na-enye ego maka ọrụ ndị obodo na-arụ na nke a na-arụ maka obodo.
+2. 12% na-abanye n'ime lockbox ọhụrụ dị n'ime protocol, nke a na-edebe ka e jiri ya mee ihe n'ọdịnihu dịka ndị obodo ga-ekpebi.
 
-Nke fọdụrụ na block subsidy, tinyere ugwo Azụmahia, na-aga ndị na-egwụputa nke na-echekwa network. NU6 mekwara ka iwu funding-stream na dev-fund dịbu (ZIP 207 na ZIP 214) dabara n'usoro ọhụrụ a.
+Ihe fọdụrụ na ụgwọ ọrụ block, tinyere ugwo Azụmahịa, na-aga n'aka ndị na-egwụputa na-echekwa network ahụ. NU6 mekwara ka iwu ndị dị adị gbasara usoro ego na ego mmepe kwekọọ n'ụdị ọhụrụ a (ZIP 207 na ZIP 214).
 
 ![NU6 development-fund split: 20 percent of the block subsidy goes to development, with 8 percent to Zcash Community Grants and 12 percent into the Deferred Dev Fund Lockbox](/content-images/nu6-dev-fund-split-08bc73e317.webp)
 
 ## Lockbox e yigharịrị
 
-Òkè 12% bụ echiche ọhụrụ dị na NU6. Kama ịkwụ ya n'otu Adreesị akpa ego onye nnata, a na-etinye uru ahụ ozugbo n'ime pool dị n'ime protocol a na-akpọ Deferred Dev Fund Lockbox, nke akọwara na [ZIP 2001](https://zips.z.cash/zip-2001).
+Akụkụ 12% ahụ bụ echiche ọhụrụ dị na NU6. Kama ịkwụ ya n'aka Adreesị akpa ego onye nnata, a na-edobe ego ahụ ozugbo n'ime pool dị n'ime protocol a na-akpọ Deferred Dev Fund Lockbox, nke akọwara na [ZIP 2001](https://zips.z.cash/zip-2001).
 
-1. Lockbox bụ ụdị funding-stream ọhụrụ (DEFERRED_POOL), ebe uru block-reward na-abanye n'ime protocol n'onwe ya, ọ bụghị n'aka mmadụ ma ọ bụ òtù.
-2. Network na-edekọ ya dị ka nguzozi pool uru chain nke ya, n'otu ụzọ ọ na-edekọ nguzozi nke pool ndị nke e chebere echebe.
-3. NU6 kpachaara anya mepụta lockbox ahụ ma hapụ ajụjụ siri ike ahụ ghe oghe: onye na-achịkwa ego ndị ahụ, oleekwa ka e si ahapụ ha?
+1. Lockbox ahụ bụ ụdị usoro ego ọhụrụ (DEFERRED_POOL), ebe ego sitere na ụgwọ ọrụ block na-abanye n'ime protocol n'onwe ya, ọ bụghị n'aka mmadụ ma ọ bụ otu nzukọ.
+2. Network na-edekọ ya dịka nguzozi pool uru chain nke ya, otu ụzọ ahụ o si edekọ nguzozi nke pool ndị e chebere echebe.
+3. NU6 kere lockbox ahụ n'ebumnuche, ma hapụ ajụjụ siri ike ghe oghe: ònye na-achịkwa ego ndị ahụ, oleekwa otú a ga-esi hapụ ha?
 
-[NU6.1](../zcash-tech/nu6-1) zara ajụjụ ahụ mgbe e mesịrị, nke guzobere Gọọmentị: ọ gara n'ihu na 8% block-subsidy stream na-aga Zcash Community Grants ma duzie 12% stream n'ime ego ndị ndị ji coin na-achịkwa, nke lockbox kụrụ mkpụrụ mbụ ya.
+[NU6.1](../zcash-tech/nu6-1) zara ajụjụ ahụ ma setịpụ Gọọmentị: ọ gara n'ihu na-eziga 8% nke ụgwọ ọrụ block nye Zcash Community Grants ma duzie akụkụ 12% n'ime ego ndị ji mkpụrụ ego na-achịkwa, nke lockbox ahụ nyere mkpụrụ ego mbido.
 
 ## Idozi ndekọ ego
 
-NU6 mechikwara oghere ndekọ ego n'otú e si emepụta ZEC ọhụrụ, nke akọwara na [ZIP 236](https://zips.z.cash/zip-0236). Azụmahia Coinbase bụ Azụmahia pụrụ iche na-akwụpụta ZEC ọhụrụ nke block ọ bụla na ugwo ya.
+NU6 mechikwara oghere dị n'usoro ndekọ ego banyere otu e si emepụta ZEC ọhụrụ, nke akọwara na [ZIP 236](https://zips.z.cash/zip-0236). Azụmahịa Coinbase bụ Azụmahịa pụrụ iche na-akwụ ụgwọ ZEC ọhụrụ na ugwo maka block ọ bụla.
 
-1. Tupu NU6, coinbase transaction kwesịrị naanị ịghara ịrịọ karịa ihe ruuru ya. Onye na-egwụputa nwere ike ịrịọ ihe na-erughị subsidy zuru ezu, nke na-eji nwayọọ kpọọ ZEC ahụ ọkụ.
-2. Mgbe NU6 gasịrị, coinbase transaction ga-enwerịrị nguzozi kpọmkwem: mkpokọta uru output ga-ahazi na miner subsidy tinyere ugwo, ọ bụghị karịa ma ọ bụ obere.
-3. Ebe ndị na-egwụputa enweghịzi ike ịrịọ ihe na-erughị ihe ruuru ha ma kpọọ ZEC ọkụ n'amaghị ama, a pụrụ ibu amụma kpọmkwem mkpokọta ZEC ga-adịrị mgbe niile.
+1. Tupu NU6, naanị ihe a chọrọ n'aka Azụmahịa coinbase bụ ka ọ ghara ịnata karịa ihe o kwesiri. Onye na-egwụputa nwere ike ịnata ihe na-erughị ụgwọ ọrụ zuru ezu, nke na-akpọọ ZEC ahụ ọkụ n'amaghị ama.
+2. Mgbe NU6 gasịrị, Azụmahịa coinbase ga-edozi nke ọma: ngụkọta uru ihe niile a na-ewepụta ga-adaba na ụgwọ ọrụ onye na-egwụputa tinyere ugwo, ọ bụghị karịa ma ọ bụ erughị ya.
+3. Ebe ọ bụ na ndị na-egwụputa agaghịzi enwe ike ịnata ihe na-erughị nke kwesiri, wee kpọọ ZEC ọkụ n'amaghị ama, ugbu a, a pụrụ ịkọwa kpọmkwem ngụkọta ZEC ga-adị adị ruo mgbe ebighị ebi.
 
 ![Coinbase balancing before and after NU6: before, coinbase could under-claim and burn ZEC so supply was not exactly predictable. After, coinbase must balance exactly so issuance is exactly predictable](/content-images/nu6-coinbase-balance-0fa2394799.webp)
 
-## Ka nkwado si gbanwee
+## Otú ego mmepe siri gbanwee ka oge na-aga
 
-NU6 bụ otu isiakwụkwọ n'akụkọ ka ukwuu banyere otú Zcash si akwụ ụgwọ maka onwe ya.
+NU6 bụ otu isiakwụkwọ n'akụkọ ka ogologo banyere otu Zcash si akwụ ụgwọ maka onwe ya.
 
-1. Canopy (2020) kwụsịrị ụgwọ ọrụ ndị ntọala mbụ ma mepụta [ego mmepe](../start-here/development-fund).
-2. NU6 (Nọvemba 2024) hazigharịrị nkwado ahụ mgbe halving nke abụọ gachara ma guzobe Deferred Dev Fund Lockbox, debe otu òkè nke issuance maka ikike ndị obodo ga-ekpebi n'ọdịnihu.
-3. NU6.1 (2025) zara ajụjụ NU6 hapụrụ ghe oghe, onye na-achịkwa ego ndị edobere, site n'ịga n'ihu na 8% nke block subsidy na-aga Zcash Community Grants ma duzie 12% n'ime ego ndị ndị ji coin na-achịkwa nke lockbox kụrụ mkpụrụ mbụ ya.
+1. Canopy (2020) kwụsịrị ụgwọ ndị guzobere ya na-enweta na mbụ ma kee [ego mmepe](../start-here/development-fund).
+2. NU6 (November 2024) hazigharịrị ego ahụ mgbe halving nke abụọ gasịrị ma guzobe Deferred Dev Fund Lockbox, na-edebe akụkụ nke ego a na-ewepụta maka ikike ndị obodo ga-ekpebi n'ọdịnihu.
+3. NU6.1 (2025) zara ajụjụ NU6 hapụrụ ghe oghe, ya bụ, ònye na-achịkwa ego e debere: ọ gara n'ihu na-eziga 8% nke ụgwọ ọrụ block nye Zcash Community Grants ma duzie 12% n'ime ego ndị ji mkpụrụ ego na-achịkwa, nke lockbox ahụ nyere mkpụrụ ego mbido.
 
 ![How Zcash funding evolved: Canopy created the development fund, NU6 set up the lockbox, and NU6.1 set the rules for who controls it](/content-images/nu6-funding-timeline-2427db58c0.webp)
 
-## Mmejọ Ndị A Na-emekarị
+## Mmejọ ndị a na-emekarị
 
-- **Iche na NU6 gbanwere iwu gbasara ego (monetary policy).** Usoro nkesa ego ọhụrụ (emission schedule) na oge halving agbanweghị; ihe NU6 gbanwere bụ onye na-anata òkè nke enyemaka block (subsidy), ọ bụghị ole ZEC ọhụrụ a na-ewepụta.
-- **Ịgwakọta lockbox na e-akpa ego (wallet) nke otu foundation.** Deferred Dev Fund Lockbox bụ value pool nke chain nke consensus na-esochi, ọ bụghị Adreesị akpa ego (address) onye ọ bụla nwere ike iji mefuo ego.
-- **Iche na NU6.1 na NU6 bụ otu upgrade ahụ.** NU6 mepụtara nchekwa ahụ; NU6.1 kpebiri onye na-achịkwa ya: 8% gaa ZCG, 12% gaa n'otu ego ndị nwe coin na-achịkwa.
-- **Ikwenye na iwu exact-balance (ZIP 236) na-agbanwe coin ndị ọrụ.** Ọ na-ejikọ naanị Azụmahia (transaction) coinbase, ya bụ ego issuance a na-akwụ n'otu block ọ bụla. Ọ naghị emetụta ego dị adị ma ọ bụ Azụmahia nkịtị.
-- **Ịgụ òkè 20% maka mmepe dị ka ihe ọhụrụ.** Ego 20% maka mmepe dịgoro kemgbe Canopy; NU6 gara n'ihu na ya gafere halving ma kewaa ya 8% ZCG / 12% lockbox.
+- **Iche na NU6 gbanwere iwu gbasara ego.** E metụghị usoro iwepụta ego na oge halving aka; NU6 gbanwere onye na-enweta akụkụ nke ụgwọ ọrụ ahụ, ọ bụghị ọnụ ọgụgụ ZEC ọhụrụ a na-ewepụta.
+- **Ịgbagwoju lockbox anya na e-akpa ego ntọala.** Deferred Dev Fund Lockbox bụ pool uru chain nke consensus na-edekọ, ọ bụghị Adreesị akpa ego onye ọ bụla nwere ike isi na ya mefuo ego.
+- **Iche na NU6.1 na NU6 bụ otu network upgrade.** NU6 kere ego e debere; NU6.1 kpebiri onye ga-achịkwa ya — 8% nye ZCG na 12% nye ego ndị ji mkpụrụ ego na-achịkwa.
+- **Ikwere na iwu nguzozi kpọmkwem (ZIP 236) na-agbanwe mkpụrụ ego ndị ọrụ.** Ọ na-achịkwa Azụmahịa coinbase — ụgwọ a na-ewepụta n'block ọ bụla — ọ bụghị nguzozi dị adị ma ọ bụ Azụmahịa nkịtị.
+- **Iwere akụkụ ego mmepe 20% dịka ihe ọhụrụ.** Ego mmepe 20% dị kemgbe Canopy; NU6 mere ka ọ gaa n'ihu mgbe halving gasịrị ma kewaa ya 8% ZCG / 12% lockbox.
+
+
+## Ebe ego mmepe dị taa
+
+E ji ụdị [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)) dochie nkewa NU6: 8% nke ụgwọ ọrụ block nye Zcash Community Grants na 12% nye ego ndị ji mkpụrụ ego na-achịkwa, nke lockbox ahụ nyere mkpụrụ ego mbido. Dịka ibe NU6.1 si kwuo, iwu ndị a ga-adịgide ruo halving nke atọ Zcash.
+
+A ka na-arụrịta ụka banyere ụdị a. N'October 2026, akwụkwọ ZIP e depụtara tụrụ aro ka e bugharịa usoro Zcash Community Grants 8% gaa na Network Sustainability Mechanism (ZIP 237). Ka ọ na-erule October 27, 2026, a ka na-atụle ya, e mebeghịkwa mkpebi ([Unchained](https://unchainedcrypto.com/zcash-developers-split-over-where-grants-programs-8-block-share-should-go/)).
 
 ## Nkọwa okwu
 
-| Okwu | Nkọwa dị mfe n'Igbo |
+| Okwu | Ihe ọ pụtara n’asụsụ dị mfe |
 |---|---|
-| Block subsidy | ZEC ọhụrụ e mepụtara na block ọ bụla a gwupụtara |
-| Coinbase transaction | Azụmahia pụrụ iche na-akwụpụta subsidy na ugwo block |
-| Deferred Dev Fund Lockbox | Nchekwa dị n'ime protocol nke jidere òkè issuance maka ojiji ndị obodo ga-ekpebi n'ọdịnihu |
-| Zcash Community Grants (ZCG) | Kọmitii na-akwado ọrụ ndị obodo Zcash na-arụ nakwa ọrụ a na-arụ maka ya |
-| Consensus branch id | Ihe njirimara node na-eji amata iwu upgrade block na-agbaso |
-| Network upgrade (NU) | Mgbanwe a haziri ahazi n'iwu consensus nke Zcash, nke na-amalite n'otu ogo block e debere |
+| Subsidy block | ZEC ọhụrụ a na-emepụta mgbe a na-egwụputa block ọ bụla |
+| Azụmahịa Coinbase | Azụmahịa pụrụ iche na-akwụ ụgwọ ọrụ block na ugwo ya |
+| Deferred Dev Fund Lockbox | Ego echekwara n'ime protocol nke na-ejide akụkụ nke ego a na-ewepụta ka ndị obodo kpebie ihe ha ga-eji ya mee n'ọdịnihu |
+| Zcash Community Grants (ZCG) | Kọmitii na-enye ego maka ọrụ ndị obodo Zcash na-arụ na nke a na-arụ maka ya |
+| ID alaka consensus | Ihe nchọpụta node na-eji amata iwu network upgrade block na-agbaso |
+| Network upgrade (NU) | Mgbanwe ahaziri ọnụ n'iwu consensus nke Zcash, nke na-amalite ịrụ ọrụ n'ogo block e setịpụrụ |
 
-## Ajụjụ a na-ajụkarị
+## Ajụjụ ndị a na-ajụkarị
 
-NU6 ọ na-agbanwe ZEC m ma ọ bụ Nzuzo m? Mba. NU6 gbasara otú e si akwado mmepe na otú e si agụta issuance, ọ bụghị gbasara Azụmahia gị ma ọ bụ Nzuzo gị. Ego gị na Azụmahia nke e chebere echebe adịghị emetụta.
+<FaqItem q="NU6 ọ na-agbanwe ZEC m ma ọ bụ nzuzo m?">
 
-Ebee ka nkwado ahụ si abịa? Ọ na-abịa site na block subsidy, ZEC ọhụrụ a na-ewepụta ka a na-egwupụta block. A na-eduga òkè 20% gaa mmepe kama ka ihe niile gaa n'aka ndị na-egwụputa.
+Mba. NU6 gbasara otu e si enweta ego mmepe na otu e si agụ ego a na-ewepụta, ọ bụghị gbasara Azụmahịa gị ma ọ bụ Nzuzo gị. Ego gị na Azụmahịa gị nke e chebere echebe agaghị emetụta.
 
-Gịnị ka lockbox bụ maka? Ọ na-edobe òkè issuance n'ime protocol ka obodo nwee ike ikpebi n'ọdịnihu ka a ga-esi jiri ya. NU6 debere nchekwa ahụ n'akụkụ, NU6.1 setịpụkwara iwu onye na-achịkwa ya.
+</FaqItem>
 
-Iwu nguzozi kpọmkwem ọ na-agbanwe coin m? Mba. Ọ na-achọ naanị ka coinbase transaction nke block ọ bụla kwụọ kpọmkwem ihe ruuru ya. Ọ na-emetụta ndekọ issuance ọhụrụ, ọ bụghị nguzozi ndị dịbu.
+<FaqItem q="Ebee ka ego mmepe si abịa?">
 
-Gịnị na-akọwa NU6 na teknụzụ? NU6 ka ZIP 253 mere ka ọ rụọ ọrụ, nke na-edobe mmalite mainnet ya na block 2,726,400 na consensus branch id ya. Mgbanwe consensus n'onwe ha sitere na ZIP 236, ZIP 1015, na ZIP 2001, ebe emelitere ZIP 207 na ZIP 214 ka ha daba.
+Ọ na-abịa site na ụgwọ ọrụ block, ya bụ ZEC ọhụrụ a na-ewepụta mgbe a na-egwụputa block. A na-eziga akụkụ 20% maka mmepe kama iziga ya niile n'aka ndị na-egwụputa.
 
-Kedu ka NU6 si dị iche na NU6.1? NU6 hazigharịrị nkwado ma mepụta lockbox. NU6.1 kpebiri onye na-achịkwa ego lockbox na ka e si ekewa òkè edobere.
+</FaqItem>
 
-## Nwale nghọta gị
+<FaqItem q="Gịnị bụ ọrụ lockbox?">
 
-NU6 guzobere Deferred Dev Fund Lockbox mana ọ kọwaghị onye na-achịkwa ya. Gịnị mere upgrade ga-eji mepụta nchekwa ma kpachaara anya hapụ Gọọmentị ya maka mgbe e mesịrị?
+Ọ na-edobe akụkụ nke ego a na-ewepụta n'ime protocol ka ndị obodo nwee ike ikpebi ma emechaa otu ha ga-esi jiri ya. NU6 debere ego ahụ, NU6.1 setịpụkwara iwu ga-ekpebi onye na-achịkwa ya.
 
-<details>
-<summary>Azịza</summary>
+</FaqItem>
 
-Ịmepụta nchekwa ahụ mere ka e dobe òkè issuance n'ime protocol kama ịkwụ ya ndị nnata e debere. Ikpebi onye na-achịkwa ego ndị ahụ na ka e si ahapụ ha bụ ajụjụ Gọọmentị siri ike karị. NU6 kpachaara anya hapụ nke ahụ ghe oghe, NU6.1 zara ya: 8% nke block subsidy na-aga n'ihu na-aga Zcash Community Grants, ebe 12% na-aga n'ego ndị ndị ji coin na-achịkwa nke lockbox kụrụ mkpụrụ mbụ ya.
-</details>
+<FaqItem q="Iwu nguzozi kpọmkwem ọ na-agbanwe mkpụrụ ego m?">
 
-### Akụrụngwa
+Mba. Ọ chọrọ naanị ka Azụmahịa coinbase nke block ọ bụla kwụọ kpọmkwem ihe o ji. Ọ na-emetụta ndekọ ego maka ego a na-ewepụta ọhụrụ, ọ bụghị nguzozi dị adị.
 
-[ZIP 253: Mmalite nke NU6 Network Upgrade](https://zips.z.cash/zip-0253)
+</FaqItem>
 
-[ZIP 236: Block kwesịrị inwe nguzozi kpọmkwem](https://zips.z.cash/zip-0236)
+<FaqItem q="Gịnị na-akọwa NU6 n'ụzọ teknụzụ?">
 
-[ZIP 1015: Nkesa Block Subsidy maka Nkwado Mmepe Na-adịghị Ezigbo](https://zips.z.cash/zip-1015)
+A na-etinye NU6 n'ọrụ site na ZIP 253, nke na-akọwa na ọ ga-amalite ịrụ ọrụ na mainnet na block 2,726,400 ma na-akọwakwa ID alaka consensus ya. Mgbanwe consensus n'onwe ha sitere na ZIP 236, ZIP 1015, na ZIP 2001, e mezikwara ZIP 207 na ZIP 214 ka ha kwekọọ.
 
-[ZIP 2001: Lockbox Funding Streams](https://zips.z.cash/zip-2001)
+</FaqItem>
 
-[Network Upgrade 6 (NU6)](https://z.cash/upgrade/nu6/)
+<FaqItem q="Olee otú NU6 si dị iche na NU6.1?">
 
-### Hụkwa
+NU6 hazigharịrị ego mmepe ma kee lockbox. NU6.1 kpebiri onye ga-achịkwa ego lockbox na otu a ga-esi kewaa akụkụ ego e debere.
 
-[Zcash Network Upgrades](../start-here/network-upgrades)
+</FaqItem>
 
-[Ego Mmepe](../start-here/development-fund)
+## Lelee nghọta gị
 
-[Zcash Iwu Ego](../start-here/zcash-monetary-policy)
+**NU6 guzobere Deferred Dev Fund Lockbox ma o kwughị onye ga-achịkwa ya. Gịnị mere network upgrade ga-eji kee ego e debere ma kpachapụrụ anya hapụ Gọọmentị ya ruo mgbe e mesịrị?**
 
-[NU6.1](../zcash-tech/nu6-1)
+Ịmepụta ego e debere mere ka o doo anya na a ga-edobe akụkụ nke ego a na-ewepụta n'ime protocol kama ịkwụ ya n'aka ndị nnata a kapịrị ọnụ. Ịkpebi onye ga-achịkwa ego ndị ahụ na otu a ga-esi hapụ ha bụ ajụjụ Gọọmentị ka sie ike. NU6 kpachapụrụ anya hapụ ajụjụ ahụ ghe oghe, NU6.1 zara ya: 8% nke ụgwọ ọrụ block na-aga n'ihu na Zcash Community Grants, 12% na-agakwa n'ego ndị ji mkpụrụ ego na-achịkwa, nke lockbox ahụ nyere mkpụrụ ego mbido.
 
-[NU6.2](../zcash-tech/nu6-2)
+## Ihe ndị ọzọ
 
-[Gịnị bụ ZEC na Zcash](../start-here/what-is-zec-and-zcash)
+- [ZIP 253: Itinye NU6 Network Upgrade](https://zips.z.cash/zip-0253) n'ọrụ
+- [ZIP 236: Block kwesịrị idozi nke ọma](https://zips.z.cash/zip-0236)
+- [ZIP 1015: Otu e si ekesa ụgwọ ọrụ block maka ego mmepe na-abụghị nke a na-akwụ ozugbo](https://zips.z.cash/zip-1015)
+- [ZIP 2001: Usoro ego Lockbox](https://zips.z.cash/zip-2001)
+- [Network Upgrade 6 (NU6)](https://z.cash/upgrade/nu6/)
 
----
+## Hụkwa
 
-## Peeji ndị metụtara ya (Related Pages)
+- [Zcash Network Upgrades](../start-here/network-upgrades)
+- [Ego Mmepe](../start-here/development-fund)
+- [Zcash Iwu gbasara ego](../start-here/zcash-monetary-policy)
+- [NU6.1](../zcash-tech/nu6-1)
+- [NU6.2](../zcash-tech/nu6-2)
+- [Gịnị bụ ZEC na Zcash](../start-here/what-is-zec-and-zcash)
+
+## Ibe ndị metụtara ya
 
 | Ibe | Ihe mere o ji metụta ya |
 |---|---|
-| [Canopy](./Canopy.md) | mepụtara ego mmepe nke NU6 haziri ọzọ |
-| [NU6.1](./NU6_1.md) | kpebiri onye na-achịkwa ego dị na lockbox |
-| [NU6.2](./NU6_2.md) | mmelite ndozi mberede Orchard n'otu usoro ahụ |
-| [Ego Mmepe (Development Fund)](../start-here/development-fund) | akụkọ ihe mere banyere inye ego nke dị n'azụ òkè 20% |
+| [Canopy](./Canopy.md) | kere ego mmepe nke NU6 hazigharịrị |
+| [NU6.1](./NU6_1.md) | kpebiri onye ga-achịkwa ego lockbox |
+| [NU6.2](./NU6_2.md) | network upgrade Orchard maka idozi mberede n'otu usoro ahụ |
+| [Ego Mmepe](../start-here/development-fund) | akụkọ ego mmepe dị n'azụ akụkụ 20% |
 
-Usoro: [Ndepụta Network Upgrades](../start-here/network-upgrades) · Nke gara aga: [NU5](../zcash-tech/nu5) · Nke na-esote: [NU6.1](../zcash-tech/nu6-1)
+---
+
+Usoro: [ndepụta Network Upgrades](../start-here/network-upgrades) · Nke bu ya ụzọ: [NU5](../zcash-tech/nu5) · Nke na-esote: [NU6.1](../zcash-tech/nu6-1)

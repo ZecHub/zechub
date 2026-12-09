@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Nata Onyinye n'Nzuzo na Zcash
+# Nata Onyinye n’Ụzọ Nzuzo site na Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Onye mbido - nkeji 5
-</span>
+<span>Maka ndị mbido - nkeji 5</span>
 
+Nara onyinye n’ebughị ụzọ kpughee ego dị n’akpa ego gị, ndị na-akwado gị ma ọ bụ akụkọ ihe mere eme gị. N’ọtụtụ blockchain, onye ọ bụla hụrụ Adreesị akpa ego gị nwere ike ịgụ ihe atọ ndị a niile. Adreesị akpa ego nke e chebere echebe Zcash na-eme ka ha bụrụ nke nzuzo. Ntuziaka a bụ maka ndị na-emepụta ọdịnaya, ndị na-enye aka n’ọrụ mepere emepe, obodo na onye ọ bụla na-anakọta nkwado n’ịntanetị.
 
-## Nchịkọta
+## Ihe mere onyinye nke e chebere echebe ji dị mkpa
 
-- Jiri **Adreesị akpa ego nke e chebere echebe (shielded) (z)**
-- Ekekọrịtala Adreesị akpa ego Oha (transparent) (t) n'ihu ọha
-- Gbaa ndị na-enye onyinye ume ka ha si n'e-akpa ego nke e chebere echebe ziga ego
-- Zere ijikọ njirimara gị na Azụmahia (transaction)
+Adreesị akpa ego onyinye ọha na eze na-ekpughe ego dị n’akpa ego gị, onye zitere gị ego na Kwụọ ụhwo niile ị natatụrụla. Nke a na-eme ka ndị na-akwado gị pụta ìhè n’ihu ọha ma na-akpali ndị mmadụ iledo ha ma ọ bụ iche ha ihu.
 
-<br/>
+Azụmahia Zcash nke e chebere echebe na-ezo onye zitere ya, onye natara ya na ego ole e zitere, ka i nwee ike ịnata nkwado n’ekpugheghị njikọ ego gị.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ònye ka nke a bụ maka ya?
-- Ndị na-emepụta ihe na-anata onyinye
-- Ndị na-enye aka na ọrụ open-source
-- Obodo ndị na-anakọta ego
-- Onye ọ bụla chọrọ nkwado ego nkeonwe
+## Ihe Ị Ga-achọ
 
-<br/>
+- E-akpa ego na-akwado Adreesị akpa ego nke e chebere echebe, dịka Zodl ma ọ bụ Zingo!. Lee [ndepụta e-akpa ego](/wallets) maka ndị ọzọ.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Nsogbu ahụ
+## Otu esi enweta onyinye
 
-Ọtụtụ cryptocurrency na-ekpughe ihe niile:
-- Ọnụ ego dị n'e-akpa ego (wallet) gị
-- Onye zitere gị ego
-- Akụkọ Azụmahia gị dum
+### Nzọụkwụ 1: Mepụta Adreesị akpa ego nke e chebere echebe
 
-Nke a na-ebute nnukwu ihe ize ndụ:
-- Ọnwụ Nzuzo (privacy) ego
-- Ịghọ ebe a na-elekwasị anya ma ọ bụ nlegharị anya
-- Ikpughe ndị na-enye onyinye n'ihu ọha
+Mepee e-akpa ego gị ma mepụta Adreesị akpa ego jikọtara ọnụ nke nwere ebe nnata nke e chebere echebe. Adreesị akpa ego jikọtara ọnụ na-amalite na `u1`. Adreesị akpa ego ochie nke e chebere echebe ndị na-amalite na `zs` ka na-arụ ọrụ, mana e-akpa ego ọhụrụ na-eji Adreesị akpa ego jikọtara ọnụ.
 
-<br/>
+### Nzọụkwụ 2: Bipụta naanị Adreesị akpa ego nke e chebere echebe
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Gịnị kpatara Zcash?
+Tinye ya na webụsaịtị gị, profaịlụ mgbasa ozi mmekọrịta gị na ibe onyinye gị, dịka ederede na koodu QR. Ebipụtala Adreesị akpa ego Oha, nke na-amalite na `t1` ma ọ bụ `t3`. Adreesị akpa ego Oha na-egosi Kwụọ ụhwo ọ bụla ị natara.
 
-Azụmahia nke e chebere echebe nke Zcash na-ezo:
-- Adreesị akpa ego onye zitere
-- Adreesị akpa ego onye natara
-- Ọnụ ego Azụmahia
+### Nzọụkwụ 3: Gwa ndị nyere onyinye otu ha ga-esi zipu
 
-Nke a na-enye gị ohere ịnata ego **na-enweghị ikpughe eserese njikọ ego gị**.
+Rịọ ndị na-akwado gị ka ha zipụ ego site na e-akpa ego nke e chebere echebe. Onye nyere onyinye si na Adreesị akpa ego Oha ziga ego na-ekpughe Adreesị akpa ego nke ya na ego ole o zitere, n’agbanyeghị na ego dị n’akpa ego gị ka bụ nke nzuzo. Ọ bụrụ na i nwere ike, tinye obere memo n’ibe gị, n’ihi na ụfọdụ exchange na-ewepụta ZEC naanị gaa na Adreesị akpa ego Oha.
 
-<br/>
+### Nzọụkwụ 4: Kpọọ ha ka ha tinye memo ma ọ bụrụ na ha chọrọ
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ihe Ị Chọrọ
+Ndị nyere onyinye nwere ike itinye memo e zoro ezo na Kwụọ ụhwo nke e chebere echebe, dịka aha ma ọ bụ ozi. Kwuo na nke a abụghị ihe a manyere ha ime nakwa na naanị gị nwere ike ịgụ ya.
 
-- E-akpa ego Zcash na-akwado Adreesị akpa ego nke e chebere echebe:
-  - Zodl
-  - Zingo!
-  - E-akpa ego ndị ọzọ akwadoro
+### Nzọụkwụ 5: Debe Adreesị akpa ego gị iche n’aha njirimara gị
 
-<br/>
+E tinyela Adreesị akpa ego ahụ n’akụkụ nkọwa nkeonwe ịchọrọ idebe iche. Jiri Adreesị akpa ego dị iche maka ọrụ ma ọ bụ obodo ndị na-enweghị njikọ, ka e wee ghara ijikọ otu ìgwè ndị nyere onyinye na nke ọzọ.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Ntuziaka Nzọụkwụ-site-na-Nzọụkwụ
+## Mmejọ Ndị A Na-emekarị Ka E Zere
 
-### Nzọụkwụ 1: Mepụta Adreesị nke e chebere echebe
-Mepee e-akpa ego gị ma mepụta **z-adreesị**.
-Nke a na-amalitekarị na: `zs...`
+- **Ịkekọrịta Adreesị akpa ego Oha.** Kwụọ ụhwo niile batara na-aghọ nke ọha.
+- **Izipụta Adreesị akpa ego ahụ n’akụkụ aha njirimara nkeonwe gị.** Nke a na-eme ka onye ọ bụla nwee ike ijikọ gị na e-akpa ego ahụ.
+- **Iji otu Adreesị akpa ego eme ihe maka ihe kpatara ndị na-enweghị njikọ.** Nke a na-ejikọta ndị na-ege ntị ahụ ọnụ.
+- **Ileghara ndị na-ezipụ ego site na Adreesị akpa ego Oha anya.** Akụkụ ha nke Kwụọ ụhwo bụ nke ọha, ya mere gwa ndị nyere onyinye otu ha ga-esi zipụ ego nke e chebere echebe.
 
+## Nke Metụtara Ya
 
-### Nzọụkwụ 2: Kekọrịta Naanị Adreesị Nke E Chebere Echebe Gị
+- [Ihe Onye Nyocha Block Pụrụ Ịhụ](/zcash-tech/what-a-block-explorer-can-see)
+- [E-akpa Ego](/wallets)
+- [Ịnata Onyinye Nzuzo Dịka Òtù Enweghị Ebumnuche Ịkpata Ego na US](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-- Bipụta z-adreesị gị na:
-  - Weebụsaịtị
-  - Mgbasa ozi mmekọrịta
-  - Peeji onyinye
+## Ọganihu
 
-**Ekekọrịtala Adreesị akpa ego Oha (t).**
+**Nzọụkwụ 1 n’ime 8**
 
-### Nzọụkwụ 3: Duzie Ndị Na-enye Onyinye (Nhọrọ ma Akwadoro)
-
-Gbaa ndị na-enye onyinye ume ka ha:
-- Jiri e-akpa ego na-akwado Azụmahia nke e chebere echebe
-- Ziga ego site na pool nke e chebere echebe (ọ bụghị Oha)
-
-### Nzọụkwụ 4: Chekwaa Omume Nzuzo Ndị Dị Mkpa
-
-- Zere iji otu Adreesị akpa ego ahụ ugboro ugboro n'ofe njirimara na-enweghị njikọ
-- Ejikọla Adreesị akpa ego gị n'ihu ọha na njirimara onwe gị ma ọ bụrụ na ọ dịghị mkpa
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Njehie Ndị A Na-ahụkarị Ka A Zere
-
-- Ịkekọrịta Adreesị akpa ego Oha (t)  
-- Ibipụ e-akpa ego gị n'akụkụ njirimara onwe gị  
-- Ịnata ego site na isi mmalite Oha na-enweghị ichebe ya  
-- Iji otu Adreesị akpa ego ahụ ugboro ugboro n'ọtụtụ ọnọdụ  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Nsonaazụ
-
-Ị nwere ike:
-- Ịnata onyinye n'Nzuzo
-- Chebe ndị na-akwado gị
-- Zere ikpughe ọrụ ego gị
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Ndị Metụtara Ya
-
-- [Ihe Block Explorer Pụrụ Ịhụ](/zcash-tech/what-a-block-explorer-can-see)
-- [E-akpa ego](/wallets)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Ọganihu
-
-**Nzọụkwụ 1 n'ime 6**
-
-Ị mụtala otu esi enata ego n'Nzuzo.
-
-<br/>
+Ị mụtala otu esi enweta ego na nzuzo.
 
 ## Nzọụkwụ Na-esote
 
-Gaa n'ihu n'ije gị:
-
-- [Zipu Ego Na-enweghị Ịjikọ Njirimara](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Zipu Ego n’Ejikọghị Ya na Aha Njirimara](/zcash-use-cases/send-money-without-linking-identity)
