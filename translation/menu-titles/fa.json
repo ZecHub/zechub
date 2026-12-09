@@ -124,6 +124,7 @@
   "Zcash_Tech/Detecting_Shielded_Payments.md": "شناسایی پرداخت‌های محافظت‌شده: هزینه اسکن چقدر است",
   "Zcash_Tech/Equihash.md": "Equihash",
   "Zcash_Tech/FROST.md": "FROST",
+  "Zcash_Tech/FROST_Escrow.md": "FROST امانی 2 از 3",
   "Zcash_Tech/FROST_Threshold_Custody.md": "FROST و نگه‌داری آستانه‌ای برای ZEC",
   "Zcash_Tech/Full_Nodes.md": "فول‌نودها",
   "Zcash_Tech/Halo.md": "Halo",

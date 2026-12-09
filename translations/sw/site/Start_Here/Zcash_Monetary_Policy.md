@@ -2,76 +2,56 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Sera ya Fedha ya Zcash
+# Zcash Sera ya Fedha [monetary policy]
 
-## Kwa Ufupi
+## Kwa kifupi
 
-* Zcash ina usambazaji usiobadilika wa ZEC milioni 21, kiwango cha juu sawa na cha Bitcoin.
-* Tangu NU7 ilipoanza kutumika tarehe 6 Novemba 2026, block mpya huwasili takribani kila sekunde 25 na kuunda ZEC 0.52083333.
-* Hiyo ni sawa na takribani ZEC mpya 1,800 kwa siku, kiasi sawa cha kila siku kama kabla ya NU7.
-* Zawadi ya kila block hugawanywa kwa mchimbaji 80%, Zcash Community Grants 8%, na sanduku la akiba 12%.
-* Zawadi ya block hupunguzwa kwa nusu takribani kila baada ya miaka 4. Kupunguzwa kwa nusu kunakofuata kunatarajiwa mwishoni mwa Novemba 2028.
+- Kiasi cha jumla kimewekewa kikomo cha **ZEC milioni 21**, sawa na kikomo cha Bitcoin.
+- Zawadi ya block hupunguzwa kwa nusu [halving] takriban kila baada ya miaka 4. Hadi sasa, kupunguzwa kwa nusu kumefanyika mwaka 2020 na 2024, na kunakofuata kunatarajiwa mwaka 2028.
+- **Uboreshaji wa Mtandao [network upgrade] 7 (NU7)** ulibadilisha ratiba katika block ya 3,543,405: sasa block huundwa kila **sekunde 25** badala ya sekunde 75, na kila moja hutoa theluthi moja ya zawadi ya awali. Kiasi kinachotolewa kwa siku hubaki takriban sawa.
+- Tangu NU7, **60% ya ada [fee] za miamala [transaction]** huondolewa kwenye mzunguko badala ya kupewa wachimbaji [miners]. Haziharibiwi kabisa: itifaki imeundwa ili kuzitoa tena kupitia zawadi za block za baadaye.
+- **20% ya kila zawadi ya block** hufadhili maendeleo ya mfumo ikolojia, na 80% iliyobaki huenda kwa wachimbaji.
 
-## Maelezo ya Msingi
+---
 
-### Uchumi wa Zcash ukoje?
+## Uchumi [economics] wa Zcash ukoje?
 
-Msingi wa fedha wa Zcash ni sawa na usambazaji usiobadilika wa Bitcoin wa ZEC vipande vya sarafu milioni 21. Kwa wastani, kila sekunde 25 (sekunde 75 kabla ya NU7 kuanza kutumika tarehe 6 Novemba 2026), [block](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) mpya huchimbwa na kuongezwa kwenye Zcash blockchain, na zawadi ya block ya ZEC 0.52083333 huingia kwenye mzunguko. Kabla ya NU7, zawadi ilikuwa ZEC 1.5625 kwa kila block; [ZIP 218](https://zips.z.cash/zip-0218) iliigawanya kwa 3 pamoja na muda wa block, kwa hiyo kiasi cha ZEC mpya kwa siku hakikubadilika. Tangu NU7, ZEC 0.52083333 hugawanywa kwa mchimbaji 80% (ZEC 0.41666668, pamoja na ada za miamala), Zcash Community Grants 8% (ZEC 0.04166666), na sanduku la akiba 12% (ZEC 0.06249999), kwa kufuata [ZIP 1015](https://zips.z.cash/zip-1015).
+Zcash ina kiwango cha juu kisichobadilika cha sarafu milioni 21 za ZEC. Sarafu mpya huingia kwenye mzunguko kupitia zawadi za block pekee, na zawadi hupunguzwa kwa nusu kwa ratiba maalum hadi kiasi chote kitakapoisha. Mfumuko wa bei hupungua kila mara baada ya kupunguzwa kwa nusu, kama ilivyo kwa Bitcoin.
 
-Kiasi cha zawadi ya block hupunguzwa kwa nusu takribani kila baada ya miaka 4 hadi ZEC zote milioni 21 ziwe kwenye mzunguko. Mfumuko wa bei wa Zcash unafanana karibu kabisa na ule wa Bitcoin. Ni muhimu kutambua kuwa sarafu mpya zinapoundwa, mfumuko wa bei hupungua, na kiwango hicho hushuka sana kila kunapokuwa na kupunguzwa kwa nusu.
+Block ya [block](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) ni kundi la miamala linaloongezwa kwenye mnyororo [chain] na mchimbaji, ambaye hulipwa zawadi ya block pamoja na sehemu ya ada za miamala.
 
-## Taswira / Mfano
+## Ni nini kilichobadilika na NU7
 
-Wazia kifaa cha kutoa sarafu mbele ya ghala lililofungwa. Ghala lina ZEC milioni 21 kwa jumla, na hakuna anayeweza kuongeza hata sarafu moja.
+| | Kabla ya NU7 | Tangu NU7 |
+|--|--|--|
+| Muda kati ya block | Sekunde 75 | Sekunde 25 |
+| Block kwa siku | 1,152 | 3,456 |
+| Zawadi kwa kila block | 1.5625 ZEC | 0.52083333 ZEC |
+| ZEC mpya kwa siku | takriban 1,800 | takriban 1,800 |
+| Ada za miamala | Zote hulipwa kwa mchimbaji | 40% kwa mchimbaji, 60% huondolewa kwenye mzunguko |
 
-Kila sekunde 25, kifaa hutoa fungu dogo la sarafu mpya, ZEC 0.52083333. Mchimbaji aliyepata block huchukua 80% ya fungu hilo. Zcash Community Grants hupata 8%. Asilimia 12 iliyobaki huwekwa kwenye sanduku la akiba.
-
-Takribani kila baada ya miaka 4, fungu hilo hupunguzwa hadi nusu ya ukubwa wake. Huko ndiko kupunguzwa kwa nusu.
-
-NU7 ilifanya mafungu yatolewe mara 3 zaidi, na kila fungu likawa dogo mara 3. Idadi ya sarafu mpya kwa siku ilibaki ileile.
-
-## Maelezo ya Kina
-
-### ZEC mpya kwa siku, kipindi baada ya kipindi
-
-Kupunguzwa kwa nusu hupunguza zawadi kwa kila block. Block za haraka zaidi (Blossom mwaka 2019, NU7 mwaka 2026) pia hupunguza zawadi kwa kila block pamoja na muda wa block, kwa hiyo kiasi cha kila siku hubaki kama kilivyokuwa.
-
-| Kipindi | Muda wa block | Zawadi kwa kila block | ZEC mpya kwa siku |
-|:--|:--|:--|:--|
-| Kipindi cha uzinduzi, 2016 hadi 2019 | Sekunde 150 | ZEC 12.5 | 7,200 |
-| [Blossom](/zcash-tech/blossom), Desemba 2019 hadi Novemba 2020 | Sekunde 75 | ZEC 6.25 | 7,200 |
-| Kupunguzwa kwa nusu kwa kwanza ([Canopy](/zcash-tech/canopy)), Novemba 2020 hadi Novemba 2024 | Sekunde 75 | ZEC 3.125 | 3,600 |
-| Kupunguzwa kwa nusu kwa pili ([NU6](/zcash-tech/nu6)), Novemba 2024 hadi Novemba 2026 | Sekunde 75 | ZEC 1.5625 | 1,800 |
-| [NU7](/zcash-tech/nu7), Novemba 2026 hadi mwishoni mwa 2028 | Sekunde 25 | ZEC 0.52083333 | 1,800 |
-| Kupunguzwa kwa nusu kwa tatu, kunatarajiwa mwishoni mwa Novemba 2028 | Sekunde 25 | Nusu ya zawadi ya sasa | Takribani 900 |
-
-Kila idadi ya kila siku hupatikana kwa kuzidisha zawadi kwa kila block kwa idadi ya block kwa siku (sekunde 86,400 zikigawanywa kwa muda wa block). Muda halisi wa block hutofautiana kidogo, kwa hiyo utoaji halisi wa kila siku hubadilika kiasi kuzunguka idadi hizi.
-
-### Kupunguzwa kwa nusu kunakofuata kutatokea lini
-
-NU7 ilifanya block zitokee mara 3 zaidi, kwa hiyo nambari ya block ya kupunguzwa kwa nusu kunakofuata ilibadilika. Kupunguzwa kwa nusu kunakofuata kumewekwa kufanyika kwenye block ya 6,132,390, inayokadiriwa kuwa mwishoni mwa Novemba 2028 ([ZIP 259](https://zips.z.cash/zip-0259)). Makala za zamani zinataja block ya 4,406,400. Nambari hiyo ilikuwa sahihi kabla ya NU7.
+Block huundwa mara 3 zaidi, kwa hiyo kila block hutoa theluthi moja ya zawadi ya awali. Kupunguzwa kwa nusu bado hutokea takriban kila baada ya miaka 4 ya kawaida, kwa sababu idadi ya block kati ya vipindi hivyo iliongezwa mara 3 hadi 5,040,000 ([ZIP 218](https://zips.z.cash/zip-0218)). Kuzungusha nambari kwenda chini hufanya jumla iwe ndogo kidogo kuliko ilivyokuwa awali: kikomo cha mwisho kinachotumika huwa takriban ZEC 0.68 chini ya milioni 21.
 
 ### Ada na Utaratibu wa Uendelevu wa Mtandao
 
-Tangu NU7, 60% ya ada za miamala katika kila block huondolewa kwenye mzunguko na kuwekwa kwenye akiba ya umma. Kuanzia block ya 8,939,664, inayokadiriwa kufikiwa karibu na Februari 2031, kila block hulipa sehemu isiyobadilika ya akiba hiyo kwa wachimbaji, juu ya zawadi ya kawaida ya block. Kikomo cha milioni 21 hakibadiliki. Ukurasa wa [Utaratibu wa Uendelevu wa Mtandao](/zcash-tech/network-sustainability-mechanism) unaeleza jinsi unavyofanya kazi.
+[ZIP 235](https://zips.z.cash/zip-0235) huondoa 60% ya ada katika kila block kwenye mzunguko. Utaratibu wa Uendelevu wa Mtandao [Network Sustainability Mechanism] ([ZIP 237](https://zips.z.cash/zip-0237)) hufuatilia salio la thamani iliyoondolewa na kuongeza sehemu ndogo yake kwenye kila zawadi ya block mara tu utoaji upya unapoanza. Mwanzo huo umepangwa kwa wakati ujao wa mbali, katika block ya 8,939,664, kwa hiyo hauathiri utoaji wa sarafu kwa sasa. Lengo ni kufanya utoaji wa muda mrefu uendelee kuhusishwa na ratiba ya kupunguzwa kwa nusu badala ya kuruhusu ada zilizoondolewa zipotee.
 
-## Kurasa Zinazohusiana
+## Zawadi ya block huenda wapi
 
-- [NU7](/zcash-tech/nu7): uboreshaji ulioleta block za sekunde 25 na zawadi ya sasa ya block.
-- [Utaratibu wa Uendelevu wa Mtandao](/zcash-tech/network-sustainability-mechanism): mahali ambapo 60% ya ada za kila block huenda na wakati zinaporejea.
-- [Mfuko wa Maendeleo](/start-here/development-fund): historia ya sehemu ya maendeleo katika zawadi ya block.
-- [Maboresho ya Mtandao](/start-here/network-upgrades): kila uboreshaji wa Zcash, pamoja na tarehe na urefu wa block.
-- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): shirika linalopokea sehemu ya 8%.
-- [Mabwawa ya Uchimbaji ya Zcash](/using-zcash/zcash-mining-pools): mahali ambapo wachimbaji wengi hupata sehemu yao ya zawadi ya block.
+| Sehemu | Mpokeaji |
+|--|--|
+| 80% | Wachimbaji |
+| 8% | Zcash Community Grants (ZCG) |
+| 12% | Mfuko Unaodhibitiwa na Wamiliki wa Sarafu |
 
-### Marejeo
+Mikondo hiyo miwili ya ufadhili itaendelea hadi kupunguzwa kwa nusu kwa mara ya 3 ([ZIP 214](https://zips.z.cash/zip-0214), [ZIP 1016](https://zips.z.cash/zip-1016)). Kabla ya Novemba 2024, mfuko wa awali wa maendeleo ulipokea 20% chini ya [ZIP 1014](https://zips.z.cash/zip-1014), iliyogawanywa kati ya mashirika 3. Tazama [Zcash Mfuko wa Maendeleo](/start-here/development-fund) ili kujua jinsi mfuko huo unavyotumika.
 
-[Uchumi wa Zcash ni upi?](https://z.cash/support/faq/#:~:text=Zcash's%20monetary%20base%20is%20the,3.125%20ZEC%20comes%20into%20circulation.)
+## Rasilimali
 
-[ZIP 218: Muda Lengwa wa Sekunde 25 Kati ya Block](https://zips.z.cash/zip-0218)
+[ZIP 259: Uboreshaji wa Mtandao 7](https://zips.z.cash/zip-0259)
 
-[ZIP 259: Utekelezaji wa NU7 Uboreshaji wa Mtandao](https://zips.z.cash/zip-0259)
+[ZIP 218: Nafasi ya sekunde 25 kati ya block](https://zips.z.cash/zip-0218)
 
-[ZIP 1015](https://zips.z.cash/zip-1015)
+[ZIP 237: Utaratibu wa Uendelevu wa Mtandao](https://zips.z.cash/zip-0237)
 
-**Ilisasishwa mwisho:** Novemba 2026
+[Uchumi wa Zcash ukoje?](https://z.cash/support/faq/)

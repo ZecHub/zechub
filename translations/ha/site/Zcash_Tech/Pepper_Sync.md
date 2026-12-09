@@ -2,153 +2,94 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
 </a>
 
-# Zingo 2.0 - Pepper Sync
+# Zingo 2.0 - Daidaita Pepper
 
-## Takaitaccen bayani
+Pepper Sync injin daidaitawa ne na wallet na Zingo, wanda Zingo Labs ya gina kuma aka wallafa shi a matsayin crate na pepper-sync Rust. Yana nemo kuɗaɗenku masu kariya ta sirri da mu'amalar kuɗi ta hanyar binciken tubalan bayanai, amma ba ya karanta chain daga farko har ƙarshe. Yana bincike bisa tsarin fifiko, don haka ana fara duba abubuwan da suka fi muhimmanci wajen kashe kuɗi.
 
-* Pepper Sync ita ce injin daidaita bayanai da aka gabatar a cikin Zingo! 2.0, wallet ɗin Zcash mai buɗaɗɗen tushe da Zingo Labs suka gina.
-* Yana amfani da daidaita bayanai ta hanyar da ba ta bi layi ɗaya ba maimakon bincika chain ɗin cikin manyan sassa masu bin jere, saboda haka ma'aunin kuɗinku da mu'amalar kuɗinku za su bayyana da wuri sosai.
-* Ana adana ci gaba akai-akai. Idan haɗin intanet ya katse ko aka rufe manhajar, daidaita bayanan zai ci gaba daga inda ya tsaya maimakon a sake farawa.
-* Kuna iya kashe kuɗi kafin a kammala daidaita bayanai.
-* Mu'amalolin kuɗi masu kariya ta sirri suna kasancewa masu zaman kansu a duk tsawon aikin.
+<FaqGlance items='[{"label":"Bincike","text":"Ba bisa jere ba: ana ba wa jerin tubalan bayanai fifiko, ana fara da mafi girma"},{"label":"Kashe kuɗi kafin daidaitawa","text":"Eh, ga Kimar kuɗi ta sirri da aka riga aka bincika"},{"label":"Dakatarwa da ci gaba","text":"Eh. Ana iya dakatar da daidaitawa, a ci gaba da shi ko a tsayar da shi"},{"label":"Crate","text":"pepper-sync a docs.rs, lasisi MIT","href":"https://docs.rs/pepper-sync"}]' />
 
-## Bayani na asali
+> **A taƙaice:** Pepper Sync yana fara binciken tubalan bayanai masu muhimmanci, yana ba ku damar kashe Kimar kuɗi ta sirri da ya riga ya gano, kuma ana iya dakatar da shi a ci gaba da shi. Takardun crate ba su bayar da alkaluman sauri ba, haka ma wannan shafi. An tabbatar da bayanin ƙarshe a Nuwamba 2026.
 
-Zingo 2.0 shi ne fitowar wallet ɗin Zingo!, wallet mai sauƙi kuma mai lambar tushe a buɗe, wanda aka gina wa al'ummar Zcash, kuma ya gabatar da Pepper Sync, babban sabuntawa da ya sake tsara yadda wallets ke haɗuwa da sarkar tubalan. Fitowar da ta biyo baya suna ci gaba da amfani da Pepper Sync: fitowar wayar hannu ta yanzu, [Zingo 3.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324) (31 ga Oktoba, 2026), ta ƙara tallafin NU7 da musanyawa a ciki.
+## Yadda yake aiki
 
-A baya, daidaitawa tana iya zama mai jinkiri sosai, mai yawan kuskure, kuma mai cin albarkatun na'ura, har wani lokaci ta tilasta wa masu amfani su sake farawa daga farko. Pepper Sync yana gyara duk wannan. Yana sa daidaitawa ta fi sauri, sauƙi, aminci, kuma ba ta cin albarkatun na'urarku sosai, tare da kiyaye sirrin mu'amalolin kudi masu kariya ta sirri gaba ɗaya.
+Wallet dole ne ya duba kowane tubalin bayanai don neman biyan kuɗi zuwa adireshoshin karɓar kuɗinsa. Pepper Sync yana yin hakan ne a matakai 6, kamar yadda takardun crate suka bayyana:
 
-Ko kun kasance sabon mai amfani da ke gwada Zcash a karon farko, ko kuma tsohon ɗan al'umma da ke sarrafa wallets masu kariya ta sirri da yawa, Pepper Sync yana sa amfani da wallet ya fi sauƙi da daɗi sosai.
+1. **Kafa jeri.** Wallet yana bin jerin tubalan bayanai. Yana farawa da jeri guda daga lambar tsayin tubalin bayanai na ƙarshe da aka ƙara da 1 har zuwa tsayin chain, sannan ya raba da haɗa jerin yayin da yake aiki.
+2. **Duba sake tsara chain.** Injin yana sake tabbatar da tubalan bayanai 10 na farko bayan tsayin tubalin bayanai na ƙarshe da aka bincika. Idan ci gaba bai daidaita ba, yana duba tubalan bayanai na baya kuma yana cire bayanan wallet da ba sa cikin chain.
+3. **Zaɓa bisa fifiko.** Ana jera jerin bisa fifikon: ƙarshen chain, tabbatarwa, an gano Kimar kuɗi ta sirri, tarihi, an bincika. Ana fara binciken jerin mai fifiko mafi girma koyaushe.
+4. **Ɗauko da warware ɓoyewa.** Mai ɗora bayanai yana aika ƙananan tubalan bayanai a rukuni-rukuni, bisa iyakar kasafin fitarwa, wanda ke sa amfani da ƙwaƙwalwa ya daidaita. Zaren aiki suna gwada warware ɓoyewar Kimar kuɗi ta sirri kuma suna gina mu'amalar kuɗi a lokaci guda.
+5. **Bincika bisa shard.** Bayanai kan ƙananan rassan da aka samu daga uwar garken suna ciyar da bishiyoyin Kimar kuɗi ta sirri na wallet. An tsara bincike bisa shard, don haka abubuwan da aka warware ɓoyewarsu za su iya zama abin kashewa da wuri.
+6. **Gano kashe kuɗi.** Taswirorin alamar hana sake kuɗi da outpoint suna nuna lokacin da aka kashe Kimar kuɗi ta sirrinku. Idan an gano ɗaya, fifikon tubalan bayanai da ke kusa da shi yana ƙaruwa zuwa matakin an gano Kimar kuɗi ta sirri.
 
-### Muhimman fasalulluka na Pepper Sync
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp" alt="Sauƙaƙaƙƙen tsarin aiki na Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-Pepper Sync yana kawo gyare-gyare da dama:
+<details>
+<summary>Nuna cikakken tsarin aiki</summary>
 
-- Daidaitawa da sauri sosai - Wallet ɗinku yana shiryawa cikin mintuna, ba sa'o'i ba.
-- Sabuntawa mai wayo - Ana sarrafa bayanai a ƙananan rukuni, don guje wa sake bincika komai.
-- Juriya ga katsewa - Idan haɗinku ya yanke, daidaitawar tana ci gaba daga inda ta tsaya.
-- Sauƙi da inganci - An inganta shi don wayoyi, kwamfutocin tafi-da-gidanka, da sauran na'urori masu ƙarancin ƙarfi.
-- Bayani mafi haske - Sabuntawar ci gaba a ainihin lokaci suna rage ruɗani.
-- Kiyaye sirri - Mu'amalolin kudi masu kariya ta sirri suna ci gaba da kasancewa a sirrance a duk tsawon aikin.
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp" alt="Cikakken tsarin aiki na Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-### Abin da ya inganta
+</details>
 
-Tsofaffin sigogin Zingo sukan ɓata wa masu amfani rai saboda dogon lokacin daidaitawa, rashin bayyananniyar hanyar magance kuskure, da yawan amfani da albarkatun na'ura. Pepper Sync yana gyara waɗannan matsaloli na yau da kullum:
+Daidaitawa na da, wanda ke tafiya a jere, yana kama da karanta dogon littafi daga shafi na farko kafin a iya cewa komai game da shi. Pepper Sync yana bin diddigin shafukan da aka karanta, yana fara karanta surorin da ke ƙayyade abin da za ku iya kashewa, kuma yana ba ku damar yin hakan kafin a kai shafi na ƙarshe.
 
-| Fasali            | Sigogin Zingo na baya                 | Zingo 2.0 tare da Pepper Sync                  |
-| ------------------ | -------------------------------------- | -------------------------------------------- |
-| Saurin daidaitawa  | A hankali, musamman lokacin saitawa na farko | Daidaitawa ta farko da ta gaba sun fi sauri sosai |
-| Magance kuskure    | Wani lokaci yana tsayawa, kuma kuskuren ba ya bayyana | Ingantaccen kwanciyar hankali tare da dawo da aiki ta atomatik |
-| Kwarewar mai amfani | Daidaitawar tana zama “marar haske” ga sababbin masu amfani | A bayyane take, tare da bayani da sabuntawa mafi haske |
-| Ayyukan na'ura     | Yawan amfani da CPU/memory             | An inganta shi don amfani da albarkatu cikin sauƙi |
+## Saituna
 
-A taƙaice: daidaitawa yanzu ta fi sauri, aminci, kuma sauƙin fahimta.
+- **Matakin aiki.** Ƙasa, Medium, Babba ko Mafi girma. Yana ƙayyade yawan abubuwan fitarwa da ake ɗorawa a lokaci guda da kuma girman da taswirar alamar hana sake kuɗi za ta iya kaiwa. A matakin Ƙasa da Medium, taswirar tana riƙe da ƙarshen chain kawai.
+- **Gano adireshoshin bayyane ga jama'a.** Iyakar tazara da nau'ukan adireshi (na waje, na ciki, da na mayarwa ko na wucin gadi) suna ƙayyade nisan da injin zai bincika don gano adireshoshin bayyane ga jama'a.
 
-## Misali / Kwatanci
+## Sirrin kuɗi
 
-Ku yi tunanin daidaita tsohon wallet kamar karanta dogon littafi daga shafi na farko, da babbar murya, kafin a bar ku ku faɗi wani abu game da shi. Idan kuka tsaya a tsakiya, za ku sake farawa daga shafi na farko. Pepper Sync yana karanta littafin iri ɗaya, amma yana ajiye alamar shafi, yana fara karanta surorin da suka fi muhimmanci a gare ku, kuma yana ba ku damar tattauna labarin kafin ku kai ga shafi na ƙarshe.
+Ana gwada warware ɓoyewa a na'urarku, don haka makullanku suna tare da ku. Duk da haka, daidaitawa yana sadarwa da uwar garken wallet mai sauƙi, wadda za ta iya ganin adireshin IP ɗinku da lokacin ayyukanku, ko da yake ba za ta iya karanta adadin kuɗi masu kariya ta sirri ko sakonnin sirri ba. [Node na Lightwallet](/zcash-tech/lightwallet-nodes) ya yi bayani kan wannan da yadda za ku rage hakan.
 
-Alamar shafin ita ce muhimmin ɓangare. Kowane sigar baya tana ɗaukar daidaitawar da aka katse a matsayin aikin banza; Pepper Sync kuwa yana ɗaukarta a matsayin dakatawa.
+## Tambayoyin da ake yawan yi
 
-### Jagororin gani
+<FaqItem q="Zan iya kashe kuɗi kafin daidaitawar ta ƙare?">
 
-- Cikakken Tsari - Yana nuna aikin gaba ɗaya. ![Detailed Flow](/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp)
+Eh, ga Kimar kuɗi ta sirri da aka riga aka bincika. Kuɗaɗen da ke cikin jerin da ake jiran bincikawa ba su samuwa tukuna.
 
-- Sauƙaƙaƙƙen Tsari - Saurin dubawa ga masu amfani na yau da kullum. ![Simplified Flow](/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp)
+</FaqItem>
 
-## Cikakken bayani
+<FaqItem q="Me zai faru idan na rufe manhajar ko na rasa haɗin intanet?">
 
-### Yadda Pepper Sync ke aiki (sauƙaƙƙen bayani)
+Daidaitawar ba za ta sake farawa daga farko ba. Ana iya dakatar da injin a ci gaba da shi, kuma wallet yana bin diddigin jerin tubalan bayanai da ya bincika.
 
-Maimakon sake bincika sarkar tubalan cikin manyan rukuni masu wahalar sarrafawa, Pepper Sync yana aiki a ƙananan matakai masu sauƙin sarrafawa—kuma yana adana inda kuka tsaya a duk lokacin da yake ci gaba.
+</FaqItem>
 
-1. Haɗawa - Wallet yana haɗuwa da cibiyar sadarwa.
-2. Zazzage Tubalan - Ana sauke bayanai a hankali cikin rukuni.
-3. Tabbatarwa - Ana tantance mu'amalolin kudi.
-4. Sarrafa Kimar kudi ta sirri - Ana kiyaye sirri a kowane lokaci.
-5. Sabunta Ma'auni - Wallet yana sabunta bayanai cikin tsaro.
-6. Ajiye Ci gaba - Yana dakatawa kuma ya ci gaba ba tare da tangarda ba.
-7. Kammalawa - Wallet yana shirye don mu'amala.
+<FaqItem q="Yaya tsawon lokacin da daidaitawa ta farko take ɗauka?">
 
-## Tasirin Aiki
+Ya danganta da na'urarku, haɗin intanet ɗinku, uwar garken da kuma tsawon lokacin da wallet ɗin ya yi. Takardun crate ba su bayar da alkaluman saurin aiki ba, kuma babu ma'aunin gwaji a wannan shafi, don haka babu adadi da za a bayar.
 
-### Waɗanne mutane ne ke amfana da Pepper Sync?
+</FaqItem>
 
-- Sabbin Masu Amfani - Za su iya saita wallets cikin sauri ba tare da jinkiri ya sa su fid da rai ba.
-- Masu Amfani na Kullum - Daidaitawa mai aminci tana sa biyan kuɗi masu kariya ta sirri su dace da amfani na yau da kullum.
-- Masu Haɓaka Manhaja da Masu Gwaji - Gajeren lokacin daidaitawa yana nufin saurin zagayowar gwaji.
-- Wayoyin Hannu da Na'urori Masu Sauƙi - Zingo yanzu yana aiki yadda ya kamata ko da a kan na'urorin da ke da ƙarancin albarkatu.
+<FaqItem q="Shin Pepper Sync wallet ne?">
 
-### Dalilin da ya sa yake da muhimmanci ga Zcash
+A'a. Injin ne da ke cikin Zingo. Ku girka Zingo, sannan Pepper Sync ya yi aiki a cikinsa.
 
-An gina Zcash ne bisa mu'amalolin kudi masu kariya ta sirri, waɗanda suke daga cikin kayan aikin kare sirri mafi ƙarfi a harkar kuɗin intanet. Amma sirri yana da amfani ne kawai idan kowa zai iya samunsa.
+</FaqItem>
 
-Pepper Sync yana taimakawa ta hanyar:
+<FaqItem q="Shin saurin bincike yana sauya abin da uwar garken za ta iya gani?">
 
-- Rage shingen shiga - Sabbin masu amfani za su iya farawa cikin sauri.
-- Tallafa wa sauƙin amfani na yau da kullum - Adireshoshin karbar kudi masu kariya ta sirri sun fi sauƙin amincewa da su.
-- Ƙarfafa haɓakar muhallin fasahar - Ingantacciyar kwarewar wallet tana kawo ƙarin karɓuwa, manhajoji, da ayyuka.
+A'a. Pepper Sync yana sauya tsarin da ake bi wajen binciken tubalan bayanai ne kawai, ba abin da uwar garken ke sani game da haɗin intanet ɗinku ba.
 
-Ta hanyar inganta kwarewar wallet, Pepper Sync yana ƙarfafa dukkan muhallin fasahar Zcash.
+</FaqItem>
 
-### Farawa: saitin farko da Zingo 2.0
+## Farawa
 
-1. Zazzage Wallet - Samu sigar da ta dace daga [zingolabs.org](https://zingolabs.org/) ko shafukan fitowar GitHub na [wayar hannu](https://github.com/zingolabs/zingo-mobile/releases) da [kwamfutar tebur](https://github.com/zingolabs/zingo-pc/releases)
-2. Saita Wallet ɗinku - Ƙirƙiri sabo ko dawo da wanda kuke da shi ta amfani da jumlolin dawowa da wallet. [Zingo 2.0 tare da Zingo Labs](https://www.youtube.com/watch?v=FREwMzf_LlM)
-3. Bari Pepper Sync ya yi aiki - Ku kalli alamomin ci gaba yayin da wallet ɗinku ke sabunta bayanai. [Pepper Sync yana aiki](https://x.com/ZingoLabs/status/1961871338441724191)
-4. Fara Amfani da Zcash - Ku aika kuma ku karɓi ZEC masu kariya ta sirri da zarar daidaitawar ta kammala.
-5. Kada Ku Damu da Katsewa - Idan manhajar ta rufe ko haɗin intanet ya yanke, Pepper Sync zai ci gaba ta atomatik.
+1. Samu Zingo daga tashoshin hukuma na [Zingo Labs](https://github.com/zingolabs).
+2. Ƙirƙiri wallet ko maido da wanda kuke da shi ta amfani da jumlolin dawowa da wallet. Zingo Labs yana da bidiyo kan [Zingo 2.0](https://www.youtube.com/watch?v=FREwMzf_LlM).
+3. Bari daidaitawar farko ta yi aiki. Kuna iya kallon yadda take tafiya a manhajar, kamar a wannan rubutun na [Zingo Labs](https://x.com/ZingoLabs/status/1961871338441724191).
+4. Aika da karɓar ZEC masu kariya ta sirri da zarar an bincika Kimar kuɗi ta sirrinku.
 
-## Kurakuran da aka saba yi
+## Shafuka masu alaƙa
 
-**Daukar Pepper Sync a matsayin wallet na kansa**. Pepper Sync shi ne injin daidaita bayanai a cikin wallet ɗin Zingo!, ba manhaja ce dabam ba. Kuna shigar da Zingo; Pepper Sync ne ke aiki a bayansa.
+- [Zcash Daidaitawar wallet](/zcash-tech/zcash-wallet-syncing): yadda daidaitawar wallet ke aiki a duk faɗin tsarin muhalli na Zcash
+- [Nodes na wallet mai sauƙi](/zcash-tech/lightwallet-nodes): sabarorin da wallet mai sauƙi kamar Zingo ke aiki tare da su
+- [Zaino](/zcash-tech/zaino): manhajar tsara bayanai da ƙungiyar Zingo ta ƙirƙira
+- [Wallets](/using-zcash/wallets): kundin wallets na Zcash
 
-**Zaton cewa daidaitawa mafi sauri na nufin sirri ya ragu**. Saurin yana samuwa ne daga yadda ake debo, jera, da adana bayanan tubalan, ba daga bayyana ƙarin bayani ba. Mu'amalolin kudi masu kariya ta sirri suna ci gaba da kasancewa a sirrance a kowane lokaci.
+## Ƙarin koyo
 
-**Zaton cewa dole ne ku jira daidaitawa ta kammala kafin ku iya kashe kuɗi**. Kashe kuɗi kafin daidaitawa ta kammala yana daga cikin manyan fasalullukan Pepper Sync, don haka ba sai kun jira wallet ya kai ga sabon tubalin bayanai na chain ba.
-
-## Tambayoyi da ake yawan yi
-
-**T: Dole ne in sake bincika komai duk lokacin da na buɗe wallet?**
-
-A: A'a. Pepper Sync yana adana ci gaba, don haka kawai kuna sabunta bayanai daga inda aka tsaya.
-
-**T: Me zai faru idan intanet ɗina ya yanke?**
-
-A: Daidaitawar tana dakatawa kuma ta ci gaba daga baya ba tare da sake farawa ba.
-
-**T: Shin sirrina yana cikin aminci yayin daidaitawa?**
-
-A: Eh. Mu'amalolin kudi masu kariya ta sirri suna ci gaba da kasancewa a sirrance gaba ɗaya.
-
-**T: Yaya tsawon lokacin daidaitawa ta farko ke ɗauka?**
-
-A: Yawanci mintuna ne maimakon sa'o'i, gwargwadon na'urarku da intanet ɗinku.
-
-**T: Zan iya amfani da wallet kafin daidaitawa ta kammala?**
-
-A: Eh. Pepper Sync yana ba da damar kashe kuɗi kafin daidaitawa ta kammala, don haka ba sai kun jira wallet ya kai ga sabon tubalin bayanai na chain ba.
-
-## Kammalawa
-
-Tare da Zingo 2.0 Pepper Sync, daidaitawa ba ita ce babbar matsalar wallets masu kariya ta sirri ba kuma. Yanzu tana da sauri, kwanciyar hankali, kuma sauƙin amfani, tana rage shingen shiga ga sababbin masu amfani tare da sa amfani na yau da kullum ya fi sauƙi sosai.
-
-Ga masu amfani, hakan na nufin ƙarancin jira da ƙarin sirri. Ga masu haɓaka manhaja, yana nufin ingantaccen tushe da za su gina a kai. Ga muhallin fasahar Zcash, wani mataki ne na kusantar da mu'amalolin kudi masu kariya ta sirri ga kowa.
-
-Zingo 2.0 tare da Pepper Sync ba sabuntawa kawai ba ne; babban ci gaba ne ga kuɗin intanet masu zaman kansu kuma masu sauƙin amfani.
-
-## Shafuka Masu Alaƙa
-
-- [Zcash Daidaita Wallet](/zcash-tech/zcash-wallet-syncing) — yadda daidaita wallet ke aiki a duk faɗin muhallin fasahar Zcash.
-- [Nodes na Lightwallet](/zcash-tech/lightwallet-nodes) — ababen more rayuwar da light wallet kamar Zingo ke haɗawa da su.
-- [Zaino](/zcash-tech/zaino) — manhajar tsara fihirisa da ƙungiyar Zingo ta haɓaka.
-- [Wallets](/wallets) — cikakken kundin wallets na Zcash da fasalullukansu.
-
-## Ƙarin Koyo
-
-- [Zingo! GitHub Ma'ajiyar Lambar Tushe](https://github.com/zingolabs/zingolib)
-- [Zcash Dandalin Al'umma](https://forum.zcashcommunity.com/)
-- Sanarwa na hukuma - [Zingo Labs Twitter](https://twitter.com/ZingoLabs)
-
-___
-___
+- [Takardun crate na pepper-sync](https://docs.rs/pepper-sync)
+- [Ma'ajiyar lambar Zingo Labs](https://github.com/zingolabs)
+- [Zingo Labs a X](https://twitter.com/ZingoLabs)
+- [Dandalin Al'ummaZcash](https://forum.zcashcommunity.com/)

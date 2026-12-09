@@ -142,7 +142,7 @@ Iwu ndị ọzọ dị mkpa nye ndị na-egwụputa:
 
 **Enwere m ike iji kaadị eserese gụọpụta Zcash?** Ị nwere ike ịgba onye na-edozi GPU, ma ị ga-asọrịta mpi na ASICs n’otu network ahụ. Gụọ [Zcash Mining Guide](/using-zcash/zcash-mining-guide) ma buru ụzọ lelee uru a ga-enweta.
 
-**Equihash ọ na-emetụta Nzuzo m?** Mba. Proof of work na-echekwa mmepụta blocks. Ihe Azụmahia na-ekpughe dabere na pools nke e chebere echebe na ụdị Adreesị akpa ego ọ na-eji; lee [Onye nwere ike ịhụ Kwụọ Zcash (Zcash payment)](/start-here/who-can-see-your-zcash-payment).
+**Equihash ọ na-emetụta Nzuzo m?** Mba. Proof of work na-echekwa mmepụta blocks. Ihe Azụmahia na-ekpughe dabere na pools nke e chebere echebe na ụdị Adreesị akpa ego ọ na-eji; lee [Onye nwere ike ịhụ Kwụọ Zcash](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Nwalee nghọta gị
 

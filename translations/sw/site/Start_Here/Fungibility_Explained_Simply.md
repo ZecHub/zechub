@@ -90,7 +90,7 @@ ZEC zinazonunuliwa kwenye soko la kubadilishana sarafu mara nyingi hufika kwenye
 
 ## Kurasa zinazohusiana
 
-- [Nani anaweza kuona malipo yako ya Zcash (Zcash payment)?](/start-here/who-can-see-your-zcash-payment)
+- [Nani anaweza kuona malipo yako ya Zcash? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Mabwawa ya faragha](/using-zcash/shielded-pools)
 - [Funguo za kutazama](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

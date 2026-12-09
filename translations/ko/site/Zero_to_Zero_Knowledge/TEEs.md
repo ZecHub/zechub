@@ -1,126 +1,62 @@
-# Zero to Zero Knowledge: 신뢰 실행 환경(TEE)
+# Zero to Zero Knowledge: 신뢰 실행 환경(Trusted Execution Environments, TEE)
 
-**시리즈:** Zero to Zero Knowledge
+**시리즈:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge가 새로운 주제로 돌아왔습니다!  
-이번 주에는 **신뢰 실행 환경(TEE)**과 프라이버시 코인 및 기타 블록체인 애플리케이션에서의 활용 방식을 살펴봅니다.
+신뢰 실행 환경(Trusted Execution Environment, TEE)은 프로세서의 보호된 영역으로, 기기 소유자와 운영 체제를 포함해 기기의 나머지 부분에서 읽을 수 없는 데이터로 코드를 실행할 수 있습니다. 일부 블록체인은 프라이버시를 위해 TEE를 사용합니다. Zcash는 TEE를 사용하지 않고 영지식 증명에 의존합니다. 이 페이지에서는 TEE의 작동 방식과 블록체인에서의 사용 사례, 그리고 장단점을 설명합니다.
 
-![Trusted Execution Environments intro](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## 블록체인과 TEE를 함께 사용하는 이유
 
----
+두 기술은 서로 상반되는 강점을 지닙니다.
 
-## TEE와 블록체인: 상호 보완적인 특성
+| | 블록체인 | TEE |
+|---|---|---|
+| 가용성과 상태 지속성 | 예 | 아니요: 인클레이브에는 자체 상태가 없습니다 |
+| 전체 상태의 공개 검증 | 예 | 아니요 |
+| 프라이빗하고 연산량이 많은 계산 | 제한적 | 예 |
 
-블록체인과 TEE는 서로를 보완하는 강점을 지닙니다.
+두 기술을 결합한 설계에서는 인클레이브 안에서 프라이빗 계산을 수행하고, 체인은 상태와 공개 기록을 유지할 수 있습니다.
 
-- **블록체인**은 가용성과 상태 지속성을 보장하고 전체 상태를 공개적으로 검증할 수 있게 하지만, 연산 능력에는 한계가 있습니다.
-- **TEE**는 집약적인 연산 작업을 비공개로 수행할 수 있지만, 기본적으로 상태 지속성을 지원하지 않습니다.
+## TEE의 작동 방식
 
-두 기술을 결합하면 강력한 프라이버시 보호 시스템을 구축할 수 있습니다.
+- **인클레이브.** 인클레이브 안의 코드와 데이터는 메모리에서 암호화되며 프로세서 내부에서만 복호화됩니다.
+- **원격 검증.** 인클레이브는 원격 상대에게 정품 보안 하드웨어인지, 예상된 애플리케이션이 실행 중인지, 변조되지 않았는지를 증명할 수 있습니다. 원격 검증에는 하드웨어가 보유한 프라이빗 키가 사용되며, 이 키는 외부에서 읽을 수 없습니다.
+- **데이터 봉인.** 인클레이브에는 영구 저장소가 없으므로 데이터를 외부에 저장하기 전에 CPU에서 파생한 키로 암호화합니다. 봉인된 데이터를 해제할 수 있는 것은 동일한 시스템뿐입니다.
 
----
+## 블록체인에서의 사례
 
-## Secret Network: TEE 기반 프라이버시
+**Secret Network**는 검증자가 Intel SGX 인클레이브를 실행하는 Cosmos SDK 체인입니다. 거래는 인클레이브 안에서 처리되고 데이터는 그 안에서만 복호화되므로, 컨트랙트가 암호화된 입력, 출력 및 상태를 사용해 작업할 수 있습니다. 합의 암호화 시드는 각 검증자의 TEE 안에 보관되며, 컨트랙트는 고유한 암호화 키를 사용합니다.
 
-**Secret Network**는 TEE 기술(구체적으로 Intel SGX)을 활용해 암호화된 입력, 출력 및 상태에 대한 연산을 수행합니다.
+**Oasis Network**는 Sapphire ParaTime를 통해 기밀 스마트 컨트랙트를 제공합니다. 암호화된 데이터는 컨트랙트와 함께 TEE에 들어가 그 안에서 복호화 및 처리되며, 외부로 나가기 전에 다시 암호화됩니다.
 
-모든 검증자 노드는 Intel SGX 칩을 실행합니다. 합의 계층과 연산 계층이 결합되어 있습니다.
+## TEE와 검증자 키
 
-- 거래는 보안 엔클레이브 내부에서 처리됩니다.
-- 데이터는 **TEE 내부에서만** 복호화됩니다.
+지분 증명 검증자는 서명 키를 비밀로 유지하고, 온라인 상태를 유지하며, 슬래싱으로 이어질 수 있는 상충하는 메시지에 서명하지 않아야 합니다. TEE는 키를 평문으로 노출하지 않고 보관하고 사용할 수 있기 때문에 지분 증명 설계에서 TEE가 사용되기도 합니다.
 
-이는 프라이버시를 위해 **영지식 증명(zero-knowledge proofs)**을 사용하는 Zcash와 다릅니다. Zcash에서는 거래정보 보호 거래가 네트워크에 추가 정보를 공개하지 않은 채 공개적으로 전파되고 검증됩니다. Zcash 거래정보 보호 자산도 같은 원리를 따릅니다.
+## 한계와 위험
 
-![Secret Network TEE diagram](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+TEE에 의존하는 프라이버시는 칩 제조사와 하드웨어를 신뢰하는 데 달려 있습니다. 이러한 신뢰는 시험대에 오른 바 있습니다.
 
-Secret Network에서 TEE를 구현하는 방법에 대한 자세한 설명은 @l_woetzel이 작성한 다음 훌륭한 글을 참고하세요.  
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **부채널 및 물리적 공격.** 연구자들은 TEE에서 비밀 정보를 반복해서 추출해 왔습니다. 2025년 10월, *TEE.Fail* 공격은 프로세서와 DDR5 메모리 사이에 맞춤형 장치를 설치하면 물리적으로 접근할 수 있는 공격자가 Intel SGX와 TDX, 그리고 AMD SEV-SNP에서 키를 추출할 수 있음을 보여 주었습니다. 추출된 원격 검증 키를 사용하면 공격자가 정품 보안 하드웨어를 사칭할 수 있습니다. [The Hacker News 보도](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)를 참조하세요.
+- **제조사의 입장.** Intel와 AMD는 물리적 공격은 해당 제품이 보호하는 범위에 포함되지 않는다고 밝혔습니다. 연구자들은 실제 환경에서 공격이 사용되었다는 증거를 발견하지 못했다고 보고했습니다.
+- **이것이 의미하는 바.** TEE는 원격 공격자를 상대로 가장 강력한 보호 기능을 제공합니다. 기기에 물리적으로 접근할 수 있는 노드 운영자는 위협 모델이 다릅니다.
 
----
+## Zcash와의 비교
 
-## Secret Network가 키와 상태를 보호하는 방법
+| | TEE 기반 프라이버시 | Zcash 거래정보 보호 구역 |
+|---|---|---|
+| 프라이버시의 근거 | 하드웨어 격리 | 영지식 증명 |
+| 신뢰해야 하는 대상 | 칩 제조사, 원격 검증, 노드의 물리적 보안 | 암호학과 프로토콜 구현 |
+| 검증자에게 보이는 데이터 | 인클레이브 안에서 복호화됨 | 제공되지 않음: 검증자는 증명만 확인함 |
+| 하드웨어가 손상된 경우 | 데이터가 노출될 수 있음 | 해당 없음 |
 
-- 네트워크의 **합의 암호화 시드**는 각 검증자의 TEE 내부에 저장됩니다.
-- 컨트랙트는 위조할 수 없는 고유한 암호화 키를 사용합니다.
-- Secret 컨트랙트는 Cosmos SDK 연산 모듈에서 실행되지만, 암호화된 입력/출력과 상태를 지원합니다.
+Zcash에서는 거래정보 보호 거래가 브로드캐스트되고 공개적으로 확인되며, 증명은 유효성 외에는 아무것도 드러내지 않습니다. Zcash Shielded Assets도 동일한 모델을 따릅니다.
 
----
+## Zcash와 지분 증명
 
-## 원격 증명
+지분 증명에 관한 Zcash의 연구에서는 [Crosslink](/zcash-tech/crosslink-protocol)이 나왔습니다. 이는 Zcash의 작업 증명 체인에 지분 증명 최종성 계층을 추가하는 하이브리드 프로토콜 제안입니다. 설계와 진행 상황은 해당 페이지를 참조하세요.
 
-**원격 증명(Remote Attestation)**은 엔클레이브가 진짜 보안 하드웨어 환경에서 실행되고 있음을 증명하는 절차입니다.
+## 더 읽을거리
 
-이를 통해 원격 당사자는 다음을 확인할 수 있습니다.
-- 올바른 애플리케이션이 실행 중인지
-- 애플리케이션이 변조되지 않았는지
-- Intel SGX 엔클레이브 내부에서 안전하게 실행되고 있는지
-
-![Remote Attestation explanation](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-엔클레이브에는 외부에서 접근할 수 없는 개인 서명 키와 증명 키도 들어 있습니다.
-
-![Enclave key protection](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## 데이터 봉인
-
-엔클레이브는 상태를 저장하지 않으므로, 때로는 신뢰할 수 없는 외부 메모리에 데이터를 저장해야 합니다.
-
-**데이터 봉인(Data Sealing)**은 CPU에서 파생된 키를 사용해 엔클레이브 내부의 데이터를 암호화합니다. 암호화된 블록은 **동일한 시스템**에서만 봉인을 해제할 수 있습니다.
-
-![Data Sealing diagram](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Oasis Network
-
-**Oasis Network**도 기밀 ParaTime(예: Sapphire 및 Cipher)을 통해 TEE를 사용합니다.
-
-암호화된 데이터는 스마트 컨트랙트와 함께 TEE에 들어갑니다. 엔클레이브를 떠나기 전에 데이터가 복호화되고 처리된 다음 다시 암호화됩니다.
-
-![Oasis Network TEE flow](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## 지분 증명 네트워크에서의 TEE
-
-Secret과 Oasis를 비롯한 많은 지분 증명 블록체인은 합의 프레임워크로 **Tendermint**를 사용합니다.
-
-지분 증명 검증자의 경우:
-- 키를 안전하게 관리하고 평문으로 노출하지 않아야 합니다.
-- 검증자는 계속 온라인 상태를 유지해야 합니다(다운타임에는 페널티가 부과됩니다).
-- 서로 충돌하는 메시지에 서명하면 슬래싱이 발생할 수 있습니다.
-
-**TEE**는 검증자 키를 안전하게 생성하고 사용하는 데 이상적입니다.
-
-![Tendermint & PoS security](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Zcash와 지분 증명 연구
-
-Zcash는 지분 증명으로의 전환을 활발히 연구하고 있습니다.
-
-- 연구 내용 읽기: https://electriccoin.co/blog/zcash-proof-of-stake-research/
-- 다양한 지분 증명 설계와 프라이버시에 미치는 영향을 설명하는 Zcash Foundation 커뮤니티 콜의 다음 부분을 시청하세요.
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="지분 증명 설계"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-**ZecHub의 원문 스레드 (@ZecHub)**  
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*이 페이지는 ZecHub 위키를 위해 원본 Zero to Zero Knowledge 스레드를 바탕으로 작성되었습니다.*
+- [Crosslink Protocol](/zcash-tech/crosslink-protocol)
+- [The Hacker News: TEE.Fail 부채널 공격](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): 전체 시리즈

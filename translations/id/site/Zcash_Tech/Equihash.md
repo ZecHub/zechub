@@ -142,7 +142,7 @@ Aturan lain yang penting bagi penambang:
 
 **Bisakah saya menambang Zcash dengan kartu grafis?** Anda dapat menjalankan solver GPU, tetapi Anda bersaing dengan ASIC di jaringan yang sama. Baca [Zcash Panduan Penambangan](/using-zcash/zcash-mining-guide) dan periksa profitabilitasnya terlebih dahulu.
 
-**Apakah Equihash memengaruhi privasi saya?** Tidak. Proof of work mengamankan produksi blok. Informasi yang diungkapkan suatu transaksi bergantung pada pool terlindungi dan jenis alamat yang digunakannya; lihat [Siapa yang dapat melihat pembayaran Zcash Anda (Zcash payment)](/start-here/who-can-see-your-zcash-payment).
+**Apakah Equihash memengaruhi privasi saya?** Tidak. Proof of work mengamankan produksi blok. Informasi yang diungkapkan suatu transaksi bergantung pada pool terlindungi dan jenis alamat yang digunakannya; lihat [Siapa yang dapat melihat pembayaran Zcash Anda](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Uji pemahaman Anda
 

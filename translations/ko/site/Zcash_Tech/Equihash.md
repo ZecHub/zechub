@@ -142,7 +142,7 @@ Bitcoin과 달리 Zcash는 블록이 생성될 때마다 타깃, 즉 난이도�
 
 **그래픽 카드로 Zcash를 채굴할 수 있나요?** GPU 솔버를 실행할 수는 있지만 같은 네트워크에서 ASIC과 경쟁해야 합니다. 먼저 [Zcash 채굴 가이드](/using-zcash/zcash-mining-guide)를 읽고 수익성을 확인하세요.
 
-**Equihash는 프라이버시에 영향을 주나요?** 아니요. 작업 증명은 블록 생성을 보호합니다. 거래에서 드러나는 정보는 사용하는 거래정보 보호 구역과 주소 유형에 따라 달라집니다. [누가 사용자의 Zcash 결제(Zcash payment)](/start-here/who-can-see-your-zcash-payment)를 볼 수 있나요?를 참고하세요.
+**Equihash는 프라이버시에 영향을 주나요?** 아니요. 작업 증명은 블록 생성을 보호합니다. 거래에서 드러나는 정보는 사용하는 거래정보 보호 구역과 주소 유형에 따라 달라집니다. [누가 사용자의 Zcash 결제](/start-here/who-can-see-your-zcash-payment)를 볼 수 있나요?를 참고하세요. (Zcash payment)
 
 ## 이해도 확인
 

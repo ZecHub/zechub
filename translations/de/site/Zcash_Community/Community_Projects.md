@@ -131,7 +131,7 @@ Live-Plattform für nicht verwahrende Trinkgelder, bei der jedes Trinkgeld als a
 [Besuchen](https://tipz.cash/)
 
 ### CYZE
-Kollaborative Wallet- und Koordinationsplattform, mit der mehrere Teammitglieder abgeschirmte Zcash-Mittel gemeinsam verwalten können. Sie verwendet FROST-Schwellensignaturen, sodass Gruppen Orchard-Transaktionen gemeinsam autorisieren können, ohne einem einzelnen Teilnehmer die vollständige Kontrolle über die Wallet zu geben (vergleichbares Projekt: Konclave).  
+Kollaborative Wallet- und Koordinationsplattform, mit der mehrere Teammitglieder abgeschirmte Zcash-Mittel gemeinsam verwalten können. Sie verwendet FROST-Schwellensignaturen, sodass Gruppen Orchard-Transaktionen gemeinsam autorisieren können, ohne einem einzelnen Teilnehmer die vollständige Kontrolle über die Wallet zu geben.  
 [Besuchen](https://github.com/JustShieldMe/Cyze)
 
 ### Pendrake Watch
@@ -142,7 +142,7 @@ Eine reine Beobachtungs-Desktop-Wallet für Einzelpersonen und Organisationen, d
 
 ## Explorer, Daten und Netzwerk-Dashboards
 
-### ZecBlock
+### ZecBlock (Konclave)
 Datenschutzorientierter Zcash-Blockchain-Explorer (früher CipherScan). Erstellt mit Next.js 15, TypeScript und Rust/WASM. Abfragen geben keine Metadaten preis. Überarbeitete Oberfläche mit anpassbarer Startseite, Chain-Q&A (Beta), teilbaren Diagrammen und mehr.  
 [Besuchen](https://zecblock.com/)
 

@@ -142,7 +142,7 @@ Kanuni nyingine muhimu kwa wachimbaji:
 
 **Je, ninaweza kuchimba Zcash kwa kutumia kadi ya michoro?** Unaweza kuendesha programu ya GPU ya kutafuta suluhisho, lakini unashindana na ASIC kwenye mtandao huohuo. Soma [ZcashMwongozo wa Uchimbaji](/using-zcash/zcash-mining-guide) na uchunguze faida kwanza.
 
-**Je, Equihash huathiri faragha yangu?** Hapana. Uthibitisho wa kazi hulinda uzalishaji wa blocks. Kile ambacho muamala hufichua hutegemea mabwawa ya faragha na aina za anwani unazotumia; tazama [Nani anayeweza kuona malipo yako ya Zcash (Zcash payment)](/start-here/who-can-see-your-zcash-payment).
+**Je, Equihash huathiri faragha yangu?** Hapana. Uthibitisho wa kazi hulinda uzalishaji wa blocks. Kile ambacho muamala hufichua hutegemea mabwawa ya faragha na aina za anwani unazotumia; tazama [Nani anayeweza kuona malipo yako ya Zcash](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Jipime
 

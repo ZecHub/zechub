@@ -1,232 +1,178 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Ndị na-ahazi Kwụọ ụhwọ Zcash
+# Zcash Payment Ndị nhazi
 
-Ụzọ ndị ahịa si anabata ZEC, tụnyere ibe ha n'akụkụ. E nyochara ntinye ọ bụla megide saịtị na API nke onye na-eweta ya n'onwe ya na **29 Julaị 2026**, ewezuga Zcash Payment Service, nke agbakwunyere na **1 Novemba 2026**.
+Ụzọ asatọ e si anabata ZEC dị ka onye ahịa, atụnyere ha n’akụkụ ibe ha. A nyochara nke ọ bụla site n’iji webụsaịtị na API nke onye na-enye ọrụ ahụ tụnyere ya na **29 Julaị 2026**. Nkwado maka mkpụrụ ego Nzuzo (privacy) na-agbanwekarị, ya mere, biko kwenye ya na webụsaịtị onye na-enye ọrụ ahụ tupu unu ejikọta ya.
 
-Nkwado maka akụ Nzuzo na-agbanwe ugboro ugboro, ya mere ahịrị ọ bụla nwere ụbọchị nyochara nke ya. Ọ bụrụ na ị na-agụ nke a ọnwa ole na ole ka e mesịrị, lelee saịtị onye na-eweta ya tupu ị jikọta ya.
+## Nke ị ga-ahọrọ
 
-<div class="processor-table">
+Maka Nzuzo (privacy) na njikwa kachasị elu, jiri **BTCPay Server**, **CipherPay** nke unu na-akwado n’onwe unu, ma ọ bụ **Zcash Payment Service** ma ọ bụrụ na unu nwere ike itinye obere koodu na webụsaịtị unu. Ha atọ bụ nke e chebere echebe (shielded), ha bụ open source, ha anaghị ejide ego unu.
 
-| Onye nhazi | Nlekọta | ZEC nke e chebere echebe | Ịnabata onwe gị | Ugwo onye ahịa | Mpaghara / KYC | Nyochara |
-|:--|:--|:--|:--|:--|:--|:--|
-| [CipherPay](https://www.cipherpay.app) | Ọ bụghị Onye nlekota | Ee, Orchard site na Unified Addresses | Ee, open source | 1% maka Kwụọ ụhwọ ọ bụla, n'efu ma ọ bụrụ na ịnabata ya n'onwe gị | Enweghị KYC, ekwughị mpaghara | 2026-07-29 |
-| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | Ọ bụghị Onye nlekota, naanị view key | Ee, naanị nke e chebere echebe (Sapling, Orchard, UA) | Ee, open source | Ọ dịghị, ị na-akwụ naanị ugwo netwọk | Ụwa niile, enweghị KYC | 2026-07-29 |
-| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | Ọ bụghị Onye nlekota, naanị incoming view key | Ee, naanị nke e chebere echebe (Sapling na Orchard) | Ee, naanị ịnabata onwe gị, open source | Ọ dịghị, ị na-akwụ naanị ugwo netwọk | Enweghị akaụntụ, enweghị KYC | 2026-11-01 |
-| [ZGo](https://zgo.cash/) | Ọ bụghị Onye nlekota | Ee, Sapling na Orchard | Mba, ọrụ anabatara | Oge a kwụrụ tupu oge eruo, ebipụtaghị ọnụahịa | Ekwughị enweghị KYC, ekwughị mpaghara | 2026-07-29 |
-| [Flexa](https://flexa.co/) | Onye ahịa na-elekọta onwe ya, onye azụmaahịa na-anata ego fiat | Onye ahịa na-emefu nke e chebere echebe, edeghị akụkụ na-anata ihe | Mba | 1% maka Kwụọ ụhgwọ ọ bụla | US na mba SEPA 37, ZEC na EU ekwenyebeghị | 2026-07-29 |
-| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | Ọ bụghị Onye nlekota dịka ndabara | Mba, naanị Adreesị akpa ego Oha | Mba | 0.5%, ma ọ bụ 1% na ntụgharị | Ụwa niile ewezuga ebe amachibidoro, enweghị KYC iji malite | 2026-07-29 |
-| [Plisio — a kwụsịla Kwụọ ụhgwọ](https://plisio.net/) | Onye nlekota, n'agbanyeghị mgbasa ozi | Edeghị | Mba | 0.5% API, 1.5% white label | Enweghị KYC iji nata | 2026-07-29 |
-| [Binance Pay](https://pay.binance.com/en) | Onye nlekota, off-chain | Mba, a jụrụ nkwụnye ego nke e chebere echebe | Mba | E-akpa ego gaa e-akpa ego n'efu, 0.8% nkwụpụta | Amachibidoro n'ebe ụfọdụ, ewepụla ZEC na FR, ES, IT, PL | 2026-07-29 |
+Maka ịnakwere ịkwụ ụgwọ n’ụlọ ahịa kama n’ịntanetị, jiri **Flexa**.
 
-</div>
+Maka ọnụ ụzọ ịkwụ ụgwọ a na-akwado n’ebe ọzọ nke ịkwụ ụgwọ Oha (transparent) dị mma, jiri **NOWPayments**. **Plisio** akwụsịla ịkwụ ụgwọ (lee ọkwa nwere ụbọchị dị n’akụkụ nkọwa ya n’okpuru), ya mere, ahọrọla ya ugbu a.
 
-### Ihe kọlụm ndị a pụtara
+Otu ihe dị mkpa ịkwughachi: onye nhazi na-akwado naanị ịkwụ ụgwọ Oha na-ebipụta ego ole e kwụrụ na Adreesị akpa ego niile n’elu blockchain (usoro ndekọ dijitalụ e kesara n’ọtụtụ kọmputa). Ọzọkwa, n’ebe onye nhazi ọ bụla a na-akwado n’ebe ọzọ nke na-abụghị onye nlekọta ego nọ, unu na-enyefe ya viewing key, ya mere ụlọ ọrụ ahụ nwere ike ịhụ ịkwụ ụgwọ unu n’agbanyeghị na ọ nweghị ike imefu ya. Ịkwado ya n’onwe unu bụ naanị ụzọ isi gbochie nke a.
 
-**Nlekọta** bụ ma onye nhazi ahụ jidere ZEC gị. Ọ bụghị Onye nlekota pụtara na ọ na-aga n'e-akpa ego ị na-achịkwa.
+**Ọkwa ịdọ aka ná ntị gbasara ọrụ ZGo, 29 Julaị 2026.** Backend ZGo dị na api.zgo.cash weghachiri HTTP 503 na endpoint niile mgbe a na-enyocha ibe a. Ahapụbeghị ọrụ a, onye na-elekọta ya nọkwa na-arụsi ọrụ ike n’obodo a n’ọnwa a, mana biko kwenye na ọrụ ahụ na-arụ ọrụ tupu unu adabere na ya.
 
-**ZEC nke e chebere echebe** bụ ma enwere ike ịkwụ gị n'ime pool nke e chebere echebe. Naanị Oha pụtara na ego na Adreesị akpa ego bụ nke ọha na blockchain.
+## Tụnyere nhọrọ ndị ahụ
 
-**Ịnabata onwe gị** bụ ma ị nwere ike ịgba sọftụwia ahụ n'onwe gị, na-enweghị ụlọ ọrụ n'etiti.
+[[
 
-**Ugwo onye ahịa** anaghị agụnye ugwo netwọk Zcash, nke mmadụ ga-akwụ n'ọnọdụ ọ bụla.
+### Otu esi agụ kaadị ndị a
 
-Ebe onye na-eweta ya anaghị ebipụta ihe, ntinye ahụ na-ekwu “ekwughị” ma ọ bụ “edeghị” kama ịkọ nkọ. Nke ahụ abụghị otu ihe na “mba”.
+- **Onye na-ejide ego** na-egosi ma onye nhazi ahụ na-ejide ZEC unu. Ọ bụrụ na ọ bụghị onye nlekọta ego, ọ pụtara na ego ahụ na-aga na e-akpa ego (wallet) unu na-achịkwa.
+- **ZEC e chebere echebe** na-egosi ma a ga-akwụ unu n’ime pool, ebe a na-ezobe ego ole e kwụrụ na Adreesị akpa ego. Ọ bụrụ na ọ bụ naanị Oha, ego ole e kwụrụ na adreesị ndị ahụ na-apụta n’ihu ọha n’elu blockchain.
+- **Ịkwado n’onwe unu** na-egosi ma unu nwere ike iji ngwanrọ ahụ n’onwe unu, na-enweghị ụlọ ọrụ nọ n’etiti.
+- **Ugwo onye ahịa** anaghị agụnye Zcash ugwo netwọkụ, nke mmadụ ga-akwụ n’ọnọdụ ọ bụla.
 
-### Nke ị ga-ahọrọ
+Ebe onye na-enye ọrụ anaghị ebipụta ụfọdụ ozi, nkọwa ahụ na-ekwu …amabeghị… ma ọ bụ …edeghị ya… kama ịkọ nkọ. Nke ahụ apụtaghị otu ihe na …mba….
 
-Maka Nzuzo na njikwa kacha elu, jiri **BTCPay Server**, **CipherPay** ị nabatara n'onwe gị, ma ọ bụ **Zcash Payment Service** ma ọ bụrụ na ị nwere ike itinye obere koodu na saịtị gị. Ha atọ bụ nke e chebere echebe, open source, ha anaghị ejide ego gị.
+## [CipherPay](https://www.cipherpay.app)
 
-Maka ịnara Kwụọ ụhwọ n'ụlọ ahịa kama n'ịntanetị, jiri **Flexa**.
+*Anabata Zcash n’ime nkeji ole na ole, Ọ bụghị onye nlekọta ego, Enweghị data onye zụrụ ihe, Enweghị onye nọ n’etiti.*
 
-Maka gateway anabatara ebe Kwụọ ụhwọ Oha na-anabata, jiri **NOWPayments**. **Plisio** akwụsịla ịnakwere Kwụọ ụhwọ (lee ọkwa e dere ụbọchị ya na ntinye ya n'okpuru), ya mere unu ahọrọla ya ugbu a.
+Unu na-enye CipherPay viewing key nke na-enye naanị ohere ilele, ya mere ịkwụ ụgwọ na-aga ozugbo na e-akpa ego unu, ọ dịghịkwa mgbe ọ na-ejide ego. Ọ na-eji Adreesị ọhụrụ maka invoice ọ bụla.
 
-Otu ịdọ aka ná ntị kwesịrị ikwughachi: onye nhazi naanị-Oha na-ebipụta ego na Adreesị akpa ego nke Kwụọ ụhgwọ ọ bụla na blockchain. Nakwa, na onye nhazi ọ bụla anabatara nke na-abụghị Onye nlekota, ị na-enyefe viewing key gị, yabụ ụlọ ọrụ ahụ nwere ike ịhụ Kwụọ ụhwọ gị n'agbanyeghị na ọ pụghị imefu ha. Ịnabata onwe gị bụ naanị ụzọ isi zere nke ahụ.
+Naanị Orchard. Enweghị Sapling ma ọ bụ nkwado Oha, n’agbanyeghị na README nke ebe nchekwa ahụ kwuru maka Sapling.
 
-<div class="processor-note">
+Ọ na-efu 1% maka ịkwụ ụgwọ ọ bụla, ọ naghịkwa efu ihe ọ bụla ma ọ bụrụ na unu na-arụ ya n’onwe unu. Ihe niile bụ open source, dị ka faịlụ Rust binary nwere SQLite ma ọ bụ ihe oyiyi Docker. Enweghị KYC, ndị zụrụ ihe adịghịkwa mkpa inwe akaụntụ.
 
-**Ịdọ aka ná ntị maka ọrụ ZGo, 29 Julaị 2026.** Backend ZGo dị na api.zgo.cash weghachiri HTTP 503 n'ebe njedebe ọ bụla mgbe a na-enyocha ibe a. Ahapụghị ọrụ ahụ ma onye na-elekọta ya nọ na-arụsi ọrụ ike n'obodo n'ọnwa a, mana kwado na ọrụ ahụ na-agba tupu ịdabere na ya.
+Njikọ ndị a gụnyere Shopify, WooCommerce, REST API, checkout a na-akwado n’ebe ọzọ, njikọ ịkwụ ụgwọ, na QR nke a na-eji ihu na ihu.
 
-</div>
-
----
-
-## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="CipherPay logo" class="processor-logo" />
-- **Ụdị nkwado**: Nke e chebere echebe (Orchard, site na Unified Addresses)
-- **Nkọwa**: Nabata Zcash n'ime nkeji ole na ole, Ọ bụghị Onye nlekota, enweghị data onye zụrụ ihe, enweghị onye etiti.
-- **URL**: [CipherPay](https://www.cipherpay.app)
-<img src="/content-images/cipherpay-mark.png" alt="CipherPay logo" width="200" hidden />
-
-Ị na-enye CipherPay view-only key, yabụ Kwụọ ụhwọ na-aga ozugbo n'e-akpa ego nke gị, ọ dịghị ejide ego. Ọ na-eji Adreesị akpa ego ọhụrụ maka invoice ọ bụla.
-
-Naanị Orchard. Enweghị nkwado Sapling ma ọ bụ Oha, n'agbanyeghị na README ebe nchekwa kwuru Sapling.
-
-Ọ na-efu 1% maka Kwụọ ụhwọ ọ bụla, ọ nweghịkwa ihe ọ bụla ma ọ bụrụ na ị gbaa ya n'onwe gị. Ihe niile bụ open source, dịka binary Rust nwere SQLite ma ọ bụ image Docker. Enweghị KYC, ndị zụrụ ihe achọghị akaụntụ.
-
-Njikọta gụnyere Shopify, WooCommerce, REST API, checkout anabatara, njikọ Kwụọ ụhwọ, na QR n'onwe mmadụ.
-
-Ihe abụọ ị ga-atụle. E hiwere ya na Febrụwarị 2026 ma o nweghị audit nchekwa ebipụtara. Nakwa, n'ọkwa anabatara, onye na-arụ ya na-ejide viewing key gị, yabụ ọ nwere ike ịhụ Kwụọ ụhgwọ gị. Ịnabata onwe gị na-ewepụ nke ahụ. Kwụọ ụhwọ nke e chebere echebe bụkwa nke ikpeazụ, yabụ nkwụghachi chọrọ ka onye zụrụ ihe nye gị Adreesị akpa ego.
+E nwere ihe abụọ unu kwesịrị ịtụle. E bidoro ya na Febụwarị 2026, e bipụtabeghịkwa nyocha nchekwa ya. Ọzọkwa, n’ụdị a na-akwado n’ebe ọzọ, onye na-arụ ya na-ejide viewing key unu, ya mere ọ nwere ike ịhụ ịkwụ ụgwọ unu. Ịkwado ya n’onwe unu na-ewepụ nsogbu ahụ. Ịkwụ ụgwọ e chebere echebe bụkwa nke a na-apụghị ịkagbu, ya mere ka e nwee nkwụghachi ego, onye zụrụ ihe ga-enye unu Adreesị.
 
 **Nyochara ikpeazụ:** 2026-07-29
 
----
+## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 
-## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="BTCPay Server logo" class="processor-logo" />
-- **Ụdị nkwado**: Naanị nke e chebere echebe (Sapling, Orchard, Unified Address)
-- **Nkọwa**: BTCPay Server bụ onye nhazi Kwụọ ụhwọ cryptocurrency open-source, nke ị nabatara n'onwe gị.
-- **URL**: [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-<img src="/content-images/btcpay-mark.png" alt="BTCPay Server logo" width="200" hidden />
+*BTCPay Server bụ onye nhazi ịkwụ ụgwọ cryptocurrency nke bụ open source, unu na-akwado ya n’onwe unu.*
 
-Nhọrọ kacha sie ike n'ihe gbasara nlekọta. Backend e-akpa ego ya bụ naanị view-only ma ọ naghị ejide seed ma ọ bụ secret key, yabụ ọbụna sava e merụrụ emerụ enweghị ike imefu ego gị.
+Ọ bụ nhọrọ kacha sie ike n’ihe gbasara onye na-ejide ego. Backend e-akpa ego ya na-enye naanị ohere ilele, ọ naghịejide seed ma ọ bụ igodo nzuzo, ya mere ọbụna ma e mebie sava, a gaghị enwe ike imefu ego unu.
 
-Naanị nke e chebere echebe, na-ekpuchi Sapling, Orchard na Unified Addresses. Enweghị ndabere Oha, ya mere emela atụmatụ dabere na ya.
+Naanị nke e chebere echebe, na-akwado Sapling, Orchard na Unified Addresses. Enweghị nhọrọ ọzọ nke Oha, ya mere unu emela atụmatụ dabere na ya.
 
-Iji wụnye ya, ị chọrọ fork Docker btcpay-zcash na ngalaba feat/zec, gbakwunyere viewing key e wepụtara na e-akpa ego dịka Zkool ma ọ bụ Zingo. Site na ndabara, ọ na-agwa lightwalletd dị n'ebe dị anya, ma ọ bụ ị nwere ike ịgba Zebra na lightwalletd n'onwe gị.
+Iji wụnye ya, unu chọrọ fork btcpay-zcash Docker dị na ngalaba feat/zec, tinyere viewing key e si na e-akpa ego dịka Zkool ma ọ bụ Zingo bupu. Na mbụ, ọ na-ejikọ na lightwalletd dịpụrụ adịpụ, ma ọ bụ unu nwere ike ịrụ Zebra na lightwalletd n’onwe unu.
 
-Otu mmachi ị ga-amata: plugin ahụ na-eji e-akpa ego Zcash otu maka ụlọ ahịa ọ bụla dị n'otu instance, yabụ agbagbala ya na sava ndị mmadụ kesara. A na-arụ ọrụ n'e-akpa ego kwa ụlọ ahịa.
+E nwere otu oke unu kwesịrị ịma: ngwa mgbakwunye ahụ na-eji otu e-akpa ego Zcash maka ụlọ ahịa niile dị n’otu nrụnye, ya mere unu ejila ya n’otu sava ọtụtụ ndị na-ekerịta. A na-arụ ọrụ ugbu a iji mee ka ụlọ ahịa nke ọ bụla nwee e-akpa ego nke ya.
 
-Enweghị ugwo maka sọftụwia ahụ n'onwe ya. Ị na-akwụ ugwo netwọk Zcash na ihe ọ bụla nnabata gị na-efu.
+Ngwanrọ ahụ n’onwe ya enweghị ugwo. Unu na-akwụ Zcash ugwo netwọkụ na ego ọ bụla unu na-akwụ maka nnabata ya.
 
 **Nyochara ikpeazụ:** 2026-07-29
-
----
 
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
-- **Ụdị nkwado**: naanị nke e chebere echebe [Shielded] (Sapling na Orchard)
-- **Nkọwa**: Ihe nhazi Kwụọ ụhwọ Zcash nke n'efu, nke a na-akwado n'onwe ya maka ndị ahịa n'ịntanetị, nke a na-agba dị ka container Docker ma ọ bụ tinye ya n'ime dị ka crate Rust.
-- **URL**: [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-Ngwa nhazi [processor] efu, nke isi mmalite ya mepere emepe [open-source] (MIT), nke Andrew Arnott wuru, onye na-ejizi ya eme Kwụọ ụhwọ n'ezie n'ime app nke ya.
+*Onye nhazi Zcash payment efu, nke unu na-akwado n’onwe unu maka ndị ahịa n’ịntanetị; a na-arụ ya dịka akpa Docker ma ọ bụ tinye ya n’ime ngwa dịka crate Rust.*
 
-Ọ na-ejide naanị Incoming Viewing Key (UIVK). Ọ pụrụ ịhụ Kwụọ ụhwọ ka ha na-abata, ma ọ pụghị imefu ha; ya mere, ọbụna sava e mebiri emebi apụghị ibugharị ego gị. Igodo ahụ na-anọgide na sava nke gị, ya mere ọ nweghị ụlọ ọrụ na-ahụ Kwụọ ụhwọ gị.
+Onye nhazi efu, open source (MIT) nke Andrew Arnott wuru; ọ na-ejikwa ya maka ịkwụ ụgwọ n’ezie n’ime ngwa nke ya.
 
-Nkwụ ụgwọ ọ bụla na-enweta Adreesị akpa ego jikọtara ọnụ ọhụrụ nke nwere ndị nnata Sapling na Orchard, ọ nweghịkwa nke Oha. A na-eziga Kwụọ ụhwọ ozugbo n'e-akpa ego nke unu.
+Ọ na-ejide naanị igodo nlele nke na-abata (UIVK). Ọ nwere ike ịhụ ịkwụ ụgwọ ka ha na-abata, mana ọ pụghị imefu ha, ya mere ọbụna ma e mebie sava, ọ gaghị enwe ike ịkwaga ego unu. Igodo ahụ na-anọ n’ime sava unu, ya mere ụlọ ọrụ ọ bụla agaghị ahụkwa ịkwụ ụgwọ unu.
 
-Enweghị ugwo, akaụntụ, ma ọ bụ mita eji atụ ojiji. Ị na-akwụ ugwo netwọk Zcash na ụgwọ nnabata gị.
+Checkout ọ bụla na-enweta unified address ọhụrụ nke nwere ndị nnata Sapling na Orchard, na-enweghị nke Oha. Ịkwụ ụgwọ na-aga ozugbo na e-akpa ego unu.
 
-Ọ bụ naanị nke a na-akwado n'onwe gị: otu Docker container, ma ọ bụ Rust crate n'ime ngwa ị na-agba ugbu a. Ọ na-agụ chain ahụ site na sava lightwalletd ị họrọ, ya mere ị chọghị full node.
+Enweghị ugwo, akaụntụ ma ọ bụ ihe nlele ojiji. Unu na-akwụ Zcash ugwo netwọkụ na ego nnabata ya.
 
-Nhazi ya chọrọ koodu, ọ bụghị plugin. Saịtị gị na-arịọ ọrụ ahụ maka Adreesị akpa ego maka Kwụọ ụhwọ na koodu QR mgbe a na-akwụ ụgwọ, ọrụ ahụ na-agwakwa saịtị gị mgbe ego ruru site na webhook ndị ebinyere aka. E nwere onye ahịa npm maka azụ azụ JavaScript na TypeScript, yana [ụlọ ahịa ngosi](https://github.com/nerdcash/zcash-payment-demo-store) mepere emepe nke a ga-eṅomi. Enweghị Shopify ma ọ bụ plugin WooCommerce, yabụ ị ga-enwerịrị ikike ijikwa koodu saịtị gị, ma ọ bụ onye mmepụta nwere ya.
+Ọ bụ naanị nke a na-akwado n’onwe unu: otu akpa Docker, ma ọ bụ crate Rust dị n’ime ngwa unu na-arụbu. Ọ na-agụ chain site na sava lightwalletd unu họọrọ, ya mere unu achọghị full node.
 
-Ihe ndị a ga-atụle. Ọ dị ọhụrụ: repository ahụ malitere na June 2026, npm client dị na ụdị 0.1, enwebeghị releases e tinyere tag, ọ nweghịkwa security audit e bipụtara. API ya enweghị login nke ya, ya mere debe ya na netwọkụ nzuzo ma emeghela ya na ịntanetị. Dịka ọ dị na Kwụọ ụhwọ [payment] ọ bụla nke e chebere echebe [shielded], nkwụghachi ego chọrọ ka onye zụrụ ya nye gị Adreesị akpa ego.
+Ịtọlite ya chọrọ koodu, ọ bụghị ngwa mgbakwunye. Mgbe a na-akwụ ụgwọ, webụsaịtị unu na-arịọ ọrụ ahụ maka Adreesị ịkwụ ụgwọ na koodu QR, ọrụ ahụ agwa webụsaịtị unu mgbe ego ahụ bịarutere site na webhooks e ji akara aka dijitalụ bịanye. E nwere onye ahịa npm maka backend JavaScript na TypeScript, na [ụlọ ahịa ngosi](https://github.com/nerdcash/zcash-payment-demo-store) open source unu nwere ike isi na ya detuo. Enweghị ngwa mgbakwunye Shopify ma ọ bụ WooCommerce, ya mere unu ga-achịkwa koodu webụsaịtị unu, ma ọ bụ nwee onye mmepụta na-achịkwa ya.
 
-**Emechara nkwenye ikpeazụ:** 2026-11-01
+Ihe ndị unu kwesịrị ịtụle. Ọ dị ọhụrụ: ebe nchekwa ahụ malitere na Juun 2026, onye ahịa npm dị na ụdị 0.1, e nwebeghị mwepụta ndị e tinyere akara ụdị, e bipụtabeghịkwa nyocha nchekwa. API ya enweghị nbanye nke ya, ya mere debe ya n’ime netwọkụ nzuzo, emeghekwala ya n’Ịntanet. Dịkwa ka ịkwụ ụgwọ ọ bụla e chebere echebe, ka e nwee nkwụghachi ego, onye zụrụ ihe ga-enye unu Adreesị.
 
----
+**Nyochara ikpeazụ:** 2026-11-01
 
-## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logo" class="processor-logo" />
-- **Ụdị nkwado**: Nke e chebere echebe (Sapling na Orchard)
-- **Nkọwa**: ZGo bụ ikpo okwu Kwụọ ụhwọ elektrọnik nke na-aga ozugbo site n'aka onye ahịa gị ruo n'aka gị, na-enweghị ndị ọzọ metụtara.
-- **URL**: [ZGo](https://zgo.cash/)
-<img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logo" width="200" hidden />
+## [ZGo](https://zgo.cash/)
 
-Ọ bụ till ị na-agba na browser, yabụ laptop, tablet ma ọ bụ ekwentị ghọọ checkout. Enwekwara plugin WooCommerce na REST API. Vergara Technologies wuru ya, Zcash Community Grants kwadoro ya, gụnyere mbugharị site na zcashd ruo Zebra.
+*ZGo bụ ikpo okwu ịkwụ ụgwọ eletrọnik nke na-eziga ego ozugbo site n’aka onye ahịa gị n’aka gị, n’enweghị ndị ọzọ so na ya.*
 
-Ego na-esi n'aka onye ahịa aga ozugbo n'e-akpa ego gị, na-enweghị onye ọ bụla n'etiti.
+Ọ bụ ebe a na-anata ego unu na-arụ n’ime ihe nchọgharị, nke na-eme ka laptọọpụ, tablet ma ọ bụ ekwentị ghọọ ebe a na-anata ịkwụ ụgwọ. E nwekwara ngwa mgbakwunye WooCommerce na REST API. Vergara Technologies wuru ya, Zcash Community Grants kwadokwara ya n’ego, tinyere mgbanwe si na zcashd gaa na Zebra.
 
-Nke e chebere echebe, na-ekpuchi Sapling na Orchard site na Unified Addresses, ọ na-agbasokwa ZIP 321. Ọ nweghị ebe dị ugbu a kwuru na ọ na-ejikwa Adreesị akpa ego Oha, ya mere ibe a anaghịzi ekwu na ọ na-eme ya.
+Ego na-esi n’aka onye ahịa gaa ozugbo na e-akpa ego unu, n’enweghị onye nọ n’etiti.
 
-Ị pụghị ịnabata ya n'onwe gị n'ezie. ZGo na-agba akụrụngwa Zcash maka gị ma anaghị ebipụta ntuziaka itinye ya. Ebe isi mmalite dị n'ihu ọha na sava Git nke onye na-elekọta ya, n'agbanyeghị na mbipụta GitLab ndị mmadụ na-ahụkarị bụ mirror ochie nke 2022.
+Nke e chebere echebe, na-akwado Sapling na Orchard site na Unified Addresses, ma na-agbaso ZIP 321. Enweghị isi mmalite dị ugbu a na-ekwu na ọ na-arụ ọrụ na adreesị Oha, ya mere ibe a anaghịzi ekwu na ọ na-arụ ọrụ ahụ.
 
-Ọ bụghịkwa n'efu. ZGo na-ere sessions a kwụrụ tupu oge eruo ma chọọ session Pro maka WooCommerce, mana ibe ọnụahịa enweghị ike iru ugbu a, yabụ enweghị ọnụ ọgụgụ ekwuru ebe a.
+Unu enweghị ike ịkwado ya n’ezie n’onwe unu. ZGo na-arụ akụrụngwa Zcash unu, ha ebipụtabeghịkwa ntuziaka maka ibunye ya. Isi mmalite koodu ya dị n’ihu ọha na sava Git nke onye na-elekọta ya, n’agbanyeghị na oyiri GitLab ndị mmadụ na-ahụkarị bụ oyiri ochie nke afọ 2022.
+
+Ọ bụghịkwa n’efu. ZGo na-ere oge ọrụ a kwụrụ ụgwọ tupu oge eruo ma chọọ nnọkọ Pro maka WooCommerce, mana ibe ọnụahịa ahụ anaghị arụ ọrụ ugbu a, ya mere e depụtaghị ọnụahịa ebe a.
 
 **Nyochara ikpeazụ:** 2026-07-29
 
----
+## [Flexa](https://flexa.co/)
 
-## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="Flexa logo" class="processor-logo" />
-- **Ụdị nkwado**: Onye ahịa na-emefu nke e chebere echebe, edeghị akụkụ na-anata ihe
-- **Nkọwa**: Flexa bụ netwọk Kwụọ ụhwọ nke na-eme ka ndị ahịa nwee ike imefu akụ dijitalụ, gụnyere Zcash, n'ebe azụmaahịa site n'e-akpa ego onye na-elekọta onwe ya.
-- **URL**: [Flexa](https://flexa.co/)
-<img src="/content-images/flexa-mark.png" alt="Flexa logo" width="200" hidden />
+*Flexa bụ netwọkụ ịkwụ ụgwọ nke na-eme ka ndị ahịa jiri akụ dijitalụ, gụnyere Zcash, kwụọ ụgwọ n’ụlọ ahịa site na e-akpa ego ha na-achịkwa n’onwe ha.*
 
-Flexa abụghị gateway checkout, yabụ ọ bụghị Mgbawe maka ndị ọzọ nọ ebe a. Onye ahịa na-emepe e-akpa ego enyere Flexa dịka Zodl, na-egosi code otu oge, ụlọ ahịa ahụ enyochakwa ya. Enweghị invoice ZEC na plugin e-commerce adịghịkwa.
+Flexa abụghị ọnụ ụzọ checkout, ya mere ọ bụghị Mgbawe (swap) maka ndị ọzọ dị ebe a. Onye ahịa na-emepe e-akpa ego nwere Flexa dịka Zodl, gosi koodu a na-eji otu ugboro, ụlọ ahịa ewee nyochaa ya. Enweghị invoice ZEC ma ọ bụ ngwa mgbakwunye e-commerce.
 
-Onye ahịa na-edobe mkpụrụ ego nke ya ruo oge ọ kwụrụ. Gị dịka onye azụmaahịa anaghị anata ZEC. Flexa na-eji ego ị họrọ kwụọ gị, yabụ ha na-ahụ maka akụkụ crypto.
+Onye ahịa na-ejide mkpụrụ ego nke ya ruo mgbe ọ ga-akwụ ụgwọ. Unu dịka ndị ahịa anaghị anata ZEC ma ọlị. Flexa na-akwụ unu n’ego unu họọrọ, ya mere ha na-ahụ maka akụkụ cryptocurrency ahụ.
 
-Mkwupụta nke Flexa n'onwe ya kọwara njikọta Zcash dịka iji ZEC nke e chebere echebe kwụọ ụgwọ. A naghị ebipụta ebe ọ bụla ụdị Adreesị akpa ego Flexa na-anata.
+Ọkwa nke Flexa n’onwe ya na-akọwa njikọ Zcash dị ka ịkwụ ụgwọ site na iji ZEC e chebere echebe. E bipụtabeghị ebe ọ bụla ụdị adreesị Flexa na-anata ego na ya.
 
-Ugwo bụ 1% maka Kwụọ ụhwọ ọ bụla, yana ntụgharị na nlekọta esonyere n'enweghị ụgwọ ọzọ.
+Ugwo ya bụ 1% maka ịkwụ ụgwọ ọ bụla, ma mgbanwe ego na njide ego gụnyere n’enweghị ụgwọ ọzọ.
 
-Ọ na-arụ ọrụ na United States, ma kemgbe Julaị 2026, na mba na ókèala SEPA 37. Ekwughị ma enwere ike imefu ZEC kpọmkwem na Europe.
+Ọ na-arụ ọrụ na United States, sitekwa na Julaị 2026, na mba na ókèala SEPA 37. Ekwughị ma a pụrụ iji ZEC karịsịa kwụọ ụgwọ na Europe.
 
 **Nyochara ikpeazụ:** 2026-07-29
 
----
+## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 
-## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments logo" class="processor-logo processor-logo-wide" />
-- **Ụdị nkwado**: Naanị Oha
-- **Nkọwa**: NOWPayments bụ gateway Kwụọ ụhwọ crypto nke na-eme ka ndị azụmaahịa nwee ike ịnabata Kwụọ ụhwọ Zcash n'ụzọ dị mfe.
-- **URL**: [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
-<img src="/content-images/nowpayments-wordmark.png" alt="NOWPayments logo" width="200" hidden />
+*NOWPayments bụ ọnụ ụzọ ịkwụ ụgwọ cryptocurrency nke na-eme ka ndị ahịa nwee ike ịnakwere Zcash payments na onyinye n’ụzọ dị mfe.*
 
-Enweghị nkwado nke e chebere echebe. Akwụkwọ ha na-agwa gị ka ịtọọ Adreesị akpa ego Oha maka Zcash, ma ZEC bụ naanị mkpụrụ ego ha kpọpụtara iche n'ụzọ ahụ. Kwụọ ụhwọ ọ bụla ị nata bụ nke ọha na blockchain.
+Enweghị nkwado maka nke e chebere echebe. Akwụkwọ ntuziaka ha gwara unu ka unu tọọ adreesị Oha maka Zcash, ZEC bụkwa naanị mkpụrụ ego ha kọwara n’ụzọ ahụ. Ịkwụ ụgwọ ọ bụla unu nwetara na-apụta n’ihu ọha n’elu blockchain.
 
-Ọ bụghị Onye nlekota dịka ndabara. FAQ ha kwuru na ha anaghị echekwa ego ma ọ dịghị mgbe ha na-ejide private keys. Enwere balance nlekọta nhọrọ, yabụ lelee ntọala akaụntụ gị ma ọ bụrụ na ịchọrọ ijide n'aka.
+Na mbụ, ọ bụghị onye nlekọta ego. FAQ ha na-ekwu na ha anaghị echekwa ego ma ọ bụ jide igodo nzuzo. Enwere ego a pụrụ ịhọrọ ka e debe n’aka ha, ya mere lelee ntọala akaụntụ unu ma ọ bụrụ na unu chọrọ ijide n’aka.
 
-Ugwo bụ 0.5% maka Kwụọ ụhwọ kwụ ọtọ, ma ọ bụ 1% maka ọtụtụ ego, ọnụego edoziri, ma ọ bụ Kwụọ ụhgwọ “onye ọrụ kwụrụ”, na ugwo netwọk dị n'elu ya.
+Ugwo bụ 0.5% maka ịkwụ ụgwọ ozugbo, ma ọ bụ 1% maka ịkwụ ụgwọ ọtụtụ mkpụrụ ego, ọnụego a kapịrị ọnụ, ma ọ bụ nke …onye ọrụ na-akwụ ugwo…, tinyere ugwo netwọkụ.
 
-Ọ dị n'ụwa niile ewezuga ebe iwu machibidoro ya. Ị chọghị KYC iji malite ịnabata crypto, naanị iji wepụ fiat.
+Ọ dị n’ụwa niile ma e wezụga ebe iwu machibidoro ya. Unu achọghị KYC iji malite ịnakwere cryptocurrency, naanị mgbe unu na-ewepụ ego fiat.
 
 **Nyochara ikpeazụ:** 2026-07-29
 
----
+## [Plisio](https://plisio.net/)
 
-## [Plisio](https://plisio.net/) <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
+*Plisio bụ ọnụ ụzọ ịkwụ ụgwọ cryptocurrency nke depụtala nkwado maka Zcash. Akwụsịla nhazi ịkwụ ụgwọ ugbu a; lee ọkwa nwere ụbọchị dị n’elu.*
 
-> **A kwụsịla Kwụọ ụhwọ — enyochara na 12 Novemba 2026.** Plisio's [ibe mbụ](https://plisio.net/) kwuru na a kwụsịtụla Kwụọ ụhwọ na-abata na nke na-apụ ka ọrụ iweghachi ya na-aga n'ihu. Kpọtụrụ onye na-enye ọrụ ahụ tupu izipu ego. Ibe ya kpọmkwem maka Zcash na-eweghachi 404 ugbu a; nke a egosịghị na ewepụla ZEC n’ndepụta. A nyochara nkọwa ugwo, nlekọta, na nkwado Adreesị akpa ego ndị dị n'okpuru ikpeazụ na 29 Julaị 2026, ma enyochabeghị ha ọzọ.
+> **Akwụsịla ịkwụ ụgwọ — enyochara na 12 Nọvemba 2026.** Plisio's [ibe mbụ](https://plisio.net/) na-ekwu na akwụsịla ịkwụ ụgwọ ndị na-abata na ndị na-apụ nwa oge ka ha na-arụ ọrụ iweghachi ọrụ ahụ. Biko jụọ onye na-enye ọrụ ahụ tupu izipu ego. Ibe Zcash metụtara kpọmkwem ugbu a na-eweghachite 404; nke a egosighị na ewepụla ZEC na ndepụta. E nyochara nkọwa ugwo, njide ego na nkwado adreesị ndị dị n’okpuru ikpeazụ na 29 Julaị 2026, a nyochabeghịkwa ha ọzọ.
 
-- **Ụdị Nkwado**: Oha [Transparent] (edeghị ya n'akwụkwọ)
-- **Nkọwa**: Plisio bụ ụzọ mbata Kwụọ ụhwọ maka cryptocurrency nke depụtara nkwado Zcash. Akwụsịla nhazi Kwụọ ụhwọ ugbu a; lee ọkwa e dere ụbọchị ya dị n'elu.
-- **URL**: [Plisio](https://plisio.net/)
-<img src="/content-images/plisio-wordmark.png" alt="Plisio logo" width="200" hidden />
+Were ya dị ka ọrụ onye nlekọta ego. Ozi mgbasa ozi Plisio na-akpọ ya nke na-abụghị onye nlekọta ego, mana ibe enyemaka nke ha na-akọwa ego echekwara n’elu ikpo okwu, nchekwa oyi na usoro iwepụ ego. Enweghị ike ikwenye na ọ bụghị onye nlekọta ego.
 
-Were ya dịka Onye nlekota. Mgbasa ozi Plisio na-akpọ ya onye na-abụghị Onye nlekota, mana ibe enyemaka nke ya kọwara balances a jidere n'elu ikpo okwu, cold storage na usoro iwepụ ego. Enweghị ike ikwenye nkwupụta na ọ bụghị Onye nlekota.
+Plisio ekwughị ụdị adreesị Zcash ọ na-eji, ya mere were ya na ọ bụ Oha ruo mgbe mmadụ ga-akwado ihe ọzọ.
 
-Plisio anaghị ekwu ụdị Adreesị akpa ego Zcash ọ na-eji, ya mere were ya dị ka Oha ruo mgbe mmadụ kwadoro ihe ọzọ.
+E-akpa ego bụ n’efu, ọnụ ụzọ ịkwụ ụgwọ na API na-efu 0.5%, White Label bụkwa 1.5%. White Label bụ ụdị ọrụ ha a na-akwado n’ebe ọzọ nke e degharịrị aha ya, ọ bụghị nke unu na-akwado n’onwe unu.
 
-E-akpa ego bụ n'efu, gateway na API na-efu 0.5%, White Label bụ 1.5%. White Label bụ mmegharị aha ọzọ nke ọrụ anabatara ha, ọ bụghị ịnabata onwe gị.
-
-Ị chọghị KYC iji nata Kwụọ ụhwọ, ebipụtaghịkwa ndepụta mba amachibidoro.
+Unu achọghị KYC iji nata ịkwụ ụgwọ, e bipụtabeghịkwa ndepụta mba ndị amachibidoro.
 
 **Nyochara ikpeazụ:** 2026-07-29
 
----
+## [Binance Pay](https://pay.binance.com/en)
 
-## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="Binance Pay logo" class="processor-logo" />
-- **Ụdị nkwado**: Naanị Oha, a jụrụ nkwụnye ego nke e chebere echebe
-- **Nkọwa**: Binance Pay bụ ikpo okwu Kwụọ ụhgwọ cryptocurrency nke na-akwado Kwụọ ụhgwọ Zcash.
-- **URL**: [Binance Pay](https://pay.binance.com/en)
-<img src="/content-images/binancepay-mark.png" alt="Binance Pay logo" width="200" hidden />
+*Binance Pay bụ ikpo okwu ịkwụ ụgwọ cryptocurrency nke na-akwado Zcash payments.*
 
-Binance na-ajụ ZEC ezitere site na Adreesị akpa ego nke e chebere echebe. Ọjụjụ ahụ bụ ihe mere e ji kee Adreesị TEX.
+Binance na-ajụ ZEC ezitere site na adreesị e chebere echebe. Ọ bụ ịjụ ahụ mere e ji mepụta adreesị TEX.
 
-Ọ bụ Onye nlekota kpamkpam. Kwụọ ụhgwọ na-agafe off-chain n'etiti e-akpa ego Binance Pay, ị chọkwara akaụntụ Binance enyochara.
+Ọ bụ ọrụ onye nlekọta ego kpamkpam. Ịkwụ ụgwọ na-agafe n’etiti e-akpa ego Binance Pay na off-chain, unu chọkwara akaụntụ Binance akwadoro.
 
-Nnyefe e-akpa ego gaa e-akpa ego bụ n'efu, nkwụpụta ndị ahịa na-efu 0.8% ma nwee oke 5 USD, ndị ahịa Mini Program na-akwụ 1%.
+Nnyefe ego site n’otu e-akpa ego gaa na nke ọzọ bụ n’efu, nnyefe ego nye ndị ahịa na-efu 0.8% nke kacha elu ya bụ 5 USD, ndị ahịa Mini Program na-akwụkwa 1%.
 
-Lelee ohere dị ebe ị nọ tupu ịdabere na ya. Anaghị enye Binance Pay na mba na ụlọ ọrụ ụfọdụ, ewepụla ZEC maka ndị ọrụ na France, Spain, Italy na Poland kemgbe 2023, ọrụ na EEA akpaghasịkwala n'okpuru MiCA.
+Lelee ma ọ dị n’ebe unu nọ tupu unu adabere na ya. A naghị enye Binance Pay n’obodo na ngalaba ụfọdụ, ewepụla ZEC n’ọrụ maka ndị ọrụ nọ na France, Spain, Italy na Poland kemgbe 2023, ọrụ dịkwa n’EEA akwụsịla n’ihi MiCA.
 
 **Nyochara ikpeazụ:** 2026-07-29
 
----
+## Anaghịzi anabata ZEC
 
-### Anaghịzi anabata ZEC
+E depụtara ha abụọ ebe a na mbụ. E nyochara ndepụta ego dị ndụ nke onye ọ bụla na-enye ọrụ n’onwe ya na 29 Julaị 2026, achọtaghịkwa Zcash n’ime nke ọ bụla.
 
-Edepụtara ha abụọ ebe a na mbụ. E nyochara ndepụta ego dị ndụ nke onye na-eweta ọ bụla n'onwe ya na 29 Julaị 2026, Zcash apụọla na ha abụọ.
+**CoinPayments** edeghị ZEC na ndepụta mkpụrụ ego v2 ya, ndepụta ochie ya, ma ọ bụ API ego dị ndụ ya, isiokwu Zcash ya na-ebugakwa ugbu a na ibe mbụ.
 
-**CoinPayments** anaghị edepụta ZEC n'ime ndepụta mkpụrụ ego v2 ya, ndepụta ochie ya, ma ọ bụ API ego dị ndụ ya, isiokwu Zcash ya na-eduzikwa ugbu a gaa n'ibe mbụ.
+**CoinGate** edeghị ZEC na ibe ego ndị ọ na-akwado ma ọ bụ na API ọha ya. Ekwuputaghị na ewepụla ya, ya mere amabeghị ihe kpatara ya na ụbọchị e mere ya.
 
-**CoinGate** anaghị edepụta ZEC n'ibe ego akwadoro ya ma ọ bụ na API ọha ya. Ekwupụtaghị iwepụ ya, yabụ amaghị ihe kpatara ya na ụbọchị ya.
+Ọ bụrụ na nke ọ bụla n’ime ha ebido ịnakwere Zcash ọzọ, tinye ya ọzọ ma jiri ụbọchị nkwenye ọhụrụ.
 
-Ọ bụrụ na nke ọ bụla eweghachite Zcash, tinye ya ọzọ na ụbọchị nyochara ọhụrụ.
+## Ime ka ozi dị na ibe a bụrụ nke ziri ezi
 
-### Idebe ibe a n'ezi ọnọdụ
+Nkwado maka mkpụrụ ego Nzuzo na-agbanwe agbanwe, ya mere izu oke ozi dị na ibe a dabere na mgbe e nyochara ya ikpeazụ. Mgbe unu na-enyocha ya:
 
-Nkwado mkpụrụ ego Nzuzo na-agagharị, ya mere ibe a dị mma naanị ruo oge nlele ikpeazụ ya. Mgbe ị na-enyocha ya:
-
-1. Lelee ndepụta ego ma ọ bụ API nke onye na-eweta ya n'onwe ya. Ndepụta ndị ọzọ adịkwaghị ọhụrụ maka ndị nhazi abụọ e wepụrụ n'elu.
-2. Lelee ụdị Adreesị akpa ego Zcash akwadoro. “Na-akwado Zcash” na-apụtakarị naanị Adreesị akpa ego Oha.
-3. Melite ụbọchị nyochara na tebụl nakwa n'akụkụ onye na-eweta ahụ.
+1. Lelee ndepụta ego ma ọ bụ API nke onye na-enye ọrụ ahụ n’onwe ya. Ndepụta ndị ọzọ emechiela n’oge maka ndị nhazi abụọ e wepụrụ n’elu.
+2. Lelee ụdị adreesị Zcash a na-akwado. …Na-akwado Zcash… na-apụtakarị na ọ na-akwado naanị adreesị Oha.
+3. Melite ụbọchị nkwenye dị na tebụl na nke dị na ngalaba onye na-enye ọrụ ahụ.

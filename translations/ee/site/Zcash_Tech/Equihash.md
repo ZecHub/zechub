@@ -142,7 +142,7 @@ Sewo bubu siwo le vevie na nukulawo:
 
 **Mate ŋu aku Zcash kple graphics card aɖe oa?** Àte ŋu adu GPU solver, gake èdoa dzidzedze kple ASICs le network ma ke dzi. Xlẽ [Zcash Mining Guide](/using-zcash/zcash-mining-guide) eye nàkpɔ profitability gbã.
 
-**Ɖe Equihash wɔnɛ ɣaɣla?** Ao. Proof of work le gaɖoɖowo ƒuƒoƒe ƒe wɔwɔ gbɔnam. Nu si gaɖoɖo aɖe ɖea fia ɖo ɖe ɣaɣla gaƒuƒoƒowo kple gaɖoƒe ƒe dzesi ƒe ƒomevi siwo wòzã ŋu; kpɔ [Ame ka ate ŋu akpɔ wò Zcash fexexe (Zcash payment)](/start-here/who-can-see-your-zcash-payment).
+**Ɖe Equihash wɔnɛ ɣaɣla?** Ao. Proof of work le gaɖoɖowo ƒuƒoƒe ƒe wɔwɔ gbɔnam. Nu si gaɖoɖo aɖe ɖea fia ɖo ɖe ɣaɣla gaƒuƒoƒowo kple gaɖoƒe ƒe dzesi ƒe ƒomevi siwo wòzã ŋu; kpɔ [Ame ka ate ŋu akpɔ wò Zcash fexexe](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Ɖe wò ƒe gɔmesese kpɔ
 

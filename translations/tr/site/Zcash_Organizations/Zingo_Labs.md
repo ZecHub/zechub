@@ -1,41 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[Resmî Web Sitesi](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs**, cüzdanlar ve altyapı için Zcash yazılımları geliştiren açık kaynaklı bir ekiptir. Mobil ve masaüstü için **Zingo** cüzdanını, **Zingolib** cüzdan kütüphanesini ve cüzdanlara ve blok gezginlerine bir Zebra düğümünden veri sunan bir indeksleyici olan **Zaino**’i geliştirir.
 
-ZingoLabs, insan deneyimini geliştirmeye adanmış vizyonerlerden oluşan bir ekiptir. Teknolojinin insanlığa fayda sağlaması gerektiğine ve rızaya dayalı etkileşimlerle geliştiğimize inanıyoruz. Bunu mümkün kılan örüntüleri belirliyoruz.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan, Korumalı DAO olarak faaliyet gösterir. Fonlarımızı, her üyenin bir görüntüleme anahtarına sahip olduğu bir hazinede saklıyoruz. Üyeler bir teklifi onaylamak için oy kullandığında fonlar hazineden harcanır.
+## Genel bakış
 
-## Projeler
+| | |
+|---|---|
+| **Ürünler** | Zingo cüzdanı (mobil ve masaüstü), Zingolib, Zaino, zingo-cli |
+| **Diğer projeler** | Z3 yığını çalışmaları, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **Finansman** | Zcash Community Grants ve ekosistemden sağlanan diğer finansmanlar |
+| **Birlikte çalıştıkları** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Zingo! Cüzdan ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Zingo Cüzdan, kullanım kolaylığı için tasarlanmış, tüm özelliklere sahip bir Zcash cüzdanıdır; ancak ileri düzey kullanıcılar için bazı gelişmiş özellikler de içerir. Şeffaf, Sapling ve Ironwood havuzlarını destekler, yinelenen ödemeler için bir adres defteri sunar ve çeşitli dillerde kullanılabilir. Orchard desteği sunan ve NU5 biçimlerini uygulayan ilk cüzdandır.
+## Zingo cüzdanı
 
-Zingo! ürününün başlıca özelliklerinden biri, işlemleriniz hakkında değerli bilgiler sunmak için Memo alanını kullanabilmesidir.
+Zingo; Android, iOS ve masaüstü için geliştirilmiş bir Zcash cüzdandır. Zingolib temelinde geliştirilmiştir ve bir adres defteri, korumalı memolar ve çeşitli diller sunar. İndirmelere [zingolabs.org](https://zingolabs.org/) adresinden ulaşabilirsiniz.
 
-Zingo mobil için 3.0 sürümü (31 Ekim 2026), NU7 desteği sunar ve SwapKit üzerinden yerleşik zincirler arası takaslar ekler. Bilgisayar uygulaması, 2.0.26 sürümünden beri SwapKit takaslarını, 2.0.27 sürümünden beri de Mainnet NU7 desteğini sunar.
+- **Ironwood.** Zingo, ağ yükseltmesi (network upgrade) 28 Temmuz 2026'da etkinleştirildiğinde Ironwood desteğini sundu. Gönderdiğiniz fonlar Ironwood içine gider, para üstü ise Orchard içinde kalır. iOS sürümü, Apple'ın incelemesi nedeniyle gecikti. Zingo, bu sürümde henüz Nym mixnet gizliliğinin bulunmadığını belirtti.
+- **Zingo 3.0 (31 Ekim).** Mobil uygulamaya NU7 desteği ve fiyat teklifleri, yatırma işlemleri, canlı takip ve geçmiş sunan; SwapKit Gezgini'ne bağlı bir Takas sekmesi eklendi. Ayrıca ana ekranlar yeniden tasarlandı.
 
-Zingo! mobil cihazlarda ve bilgisayarlarda kullanılabilir. Tüm indirmeleri [burada](https://zingolabs.org/) bulabilirsiniz.
+Diğer cüzdanlarla karşılaştırması için [cüzdanlar listesine](/wallets) bakın. Uygulamayı her zaman resmî web sitesinden veya mağaza sayfalarından indirin ve güncellemeden önce sürüm notlarını okuyun.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-Uygulamaların kullanabilmesi için zcash işlevlerini sunan bir API ve test uygulaması. Zingolib, zingo-mobile için bir kütüphanenin yanı sıra zingo-cli adlı bir komut satırı uygulaması da sağlar. Bu hafif cüzdan, [Zaino](/zcash-tech/zaino) gibi bir Zincir indeksleyicisiyle iletişim kurar.
+## Zingolib ve zingo-cli
 
-### Zaino İndeksleyicisi ([GitHub](https://github.com/zingolabs/zaino))
-Zaino, Zcash blokzinciri için Rust indeksleyicisidir ve Zingo ekibi tarafından geliştirilmiştir. [Z3 yığınının](/zcash-tech/z3-stack) indeksleyicisidir: bir [Zebra](/zcash-tech/zebra-full-node) doğrulayıcısından Zincir verilerini indeksler ve cüzdanlara, gezginlere ve diğer istemcilere sunar. lightwalletd için ardıl çözümdür.
+**Zingolib**, Zingo'ın arkasındaki Rust kütüphanesidir. Cüzdan işlevlerini diğer uygulamalara sunar; **zingo-cli** ise Zaino gibi bir indeksleyiciyle iletişim kuran, komut satırından kullanılan hafif bir cüzdandır. [Zingolib ve Zaino öğreticisine](/guides/zingolib-and-zaino-tutorial) bakın.
 
-Zaino, tam blokzincir geçmişine ihtiyaç duymayan cüzdanlar ve uygulamalar gibi hafif istemciler için olduğu kadar tam istemciler veya cüzdanlar için de temel özellikler sunar. Ayrıca, Zebra tam doğrulayıcısı tarafından yönetilen son hâli kesinleşmiş blokzincire ve henüz kesinleşmemiş en iyi Zincir'e ve mempool'a erişim sağlayarak blok gezginlerini de destekler.
+## Zaino
 
-`zcashd`, 18 Temmuz 2026 tarihinde 3.417.100 numaralı blokta Destek Sonu nedeniyle durduruldu ve Ironwood (NU6.3) desteği sunmaz. Zaino, bir Zebra doğrulayıcısından veri okur.
+**Zaino**, Zcash blokzinciri için bir Rust indeksleyicidir. Zincir verilerini bir [Zebra](/zcash-tech/zebra-full-node) doğrulayıcısından (validator) okur ve kesinleşmiş Zincir ile işlem havuzu (mempool) da dâhil olmak üzere cüzdanlara, gezginlere ve diğer istemcilere sunar. [Z3 yığınının](/zcash-tech/z3-stack) bir parçasıdır ve zcashd, 18 Temmuz 2026'da destek süresinin sonuna ulaştığından, lightwalletd için onun yerini alacak çözümdür. [Zaino](/zcash-tech/zaino) sayfasına bakın.
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+Zaino, Zcash Community Grants aracılığıyla fonlandı. Mayıs 2026'da önerilen bir yıllık bakım hibesi, Zaino üretimde kullanıma hazır olana kadar Haziran 2026'da ertelendi. Projenin mevcut durumunu öğrenmek için sürüm notlarını inceleyin.
 
-Zcash süreçlerini başlatıp yöneten bir araçlar kümesi. Bu araçlar, aşağıdakilerin geliştirilmesinde entegrasyon testleri için kullanılır:
-- hafif istemciler
-- indeksleyiciler
-- doğrulayıcılar
+## Diğer projeler
 
-Amacı, Zebra gibi çekirdek düğümler (doğrulayıcılar), Zaino gibi indeksleyiciler ve zingo-cli gibi hafif istemci cüzdanları için son derece uyarlanabilir ve sağlam bir test ortamı sunmaktır.
+| Proje | Nedir |
+|---|---|
+| Z3 | zcashd yerine Zebra, Zaino ve Zallet koyma çalışmasıdır. Zingo ekibi, Rust geliştirme süresinin büyük kısmını bu projeye ayırdığını söylüyor |
+| ZeWIF | Blockchain Commons ile birlikte geliştirilen bir cüzdanlar arası değişim biçimi |
+| ZExCavator | James Katz'ın Zcash Brasil topluluğuyla birlikte başlattığı, eski cüzdan dosyalarını kurtarmaya yönelik bir projedir. Çalışmalar sürmektedir. Kurtarma hakkında bilgi için [Fonları kurtarma](/using-zcash/recovering-funds) sayfasına bakın |
+| Chasqui | Zcash istatistiklerini derleyen ve iyileştiren bir proje |
+| zcash-local-net | Entegrasyon testleri için Zcash düğümlerini, indeksleyicileri ve hafif istemcileri başlatıp yöneten araçlar |
 
-Başlattığı varsayılan yığın Zebrad, zainod ve zcash-devtool bileşenlerinden oluşur. Eski `zcashd` ve lightwalletd süreçleri, desteklenmeyen bir `legacy-stack` özelliğinin arkasında çalışır ve kaldırılmaları planlanmıştır.
+## Roma'daki Hackfest
 
-Zcash Zincir verilerini (mainnet, testnet ve regtest için) başlatma, önbelleğe alma ve yükleme araçları sunmanın yanı sıra zcash-local-net, Zaino'nin test paketinde Zaino içinde barındırılan Lightwallet RPC hizmetlerini değerlendirmek için kullanılır (bkz. [Zaino test belgeleri](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md)).
+Şubat 2026'da onaylanan bir Zcash Community Grants ödülü, Mayıs ayında Roma'da düzenlenen iki haftalık bir Zingo Labs hackfest etkinliğinin masraflarını karşıladı. Etkinlik sonrasındaki yazıya göre katılımcılar, Nym mixnet'ini Zingolib ile entegre ederek Zingolib tabanlı cüzdanların ağ üzerinden Nym aracılığıyla işlem göndermesini sağladı; ayrıca Zcash Dev Summit, ZKProof ve Eurocrypt etkinliklerine katıldı.
+
+## İlgili sayfalar
+
+- [Zaino](/zcash-tech/zaino): indeksleyiciye ayrıntılı bakış
+- [Z3 yığını](/zcash-tech/z3-stack): Zebra, Zaino ve Zallet
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): Zebra'ın bakımını yapar ve Zaino konusunda Zingo Labs ile birlikte çalışır
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): Zingo Labs projelerine fon sağlar
+- [Fonları kurtarma](/using-zcash/recovering-funds): eski cüzdanlara yönelik araçlar
+
+## Kaynaklar
+
+- [Ironwood, Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833) içinde, Zcash Topluluk Forumu, 28 Temmuz 2026
+- [Zingo 3.0.0 sürümü](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: Zcash herkes tarafından herkes için](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Zcash Topluluk Forumu
+- [Zingo Labs Hackfest, Hibe Önerisi](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602) ve [Zaino Unchained](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Zcash Topluluk Forumu

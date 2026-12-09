@@ -1,147 +1,87 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Full_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Full Node
 
-## Ringkasan Singkat
+Full node menyimpan salinan lengkap blockchain Zcash dan memeriksa setiap blok dan transaksi baru berdasarkan aturan konsensus. Dengan menjalankan node sendiri, Anda memverifikasi chain sendiri alih-alih memercayai server milik orang lain.
 
-- Sebuah full node menyimpan salinan lengkap dari blockchain Zcash dan memeriksa setiap blok serta transaksi baru terhadap aturan konsensus.
-- Zebra (`zebrad`) adalah node yang harus diinstal saat ini. Zakura adalah implementasi kedua, yang merupakan fork dari Zebra.
-- zcashd telah dipensiunkan. Penghentian Akhir Dukungan (End-of-Support) telah tercapai pada 18 Juli 2026 pada ketinggian blok 3417100, dan node tersebut tidak lagi dapat dijalankan.
-- Node dan dompet kini merupakan program yang terpisah. [Zallet](https://github.com/zcash/zallet) berjalan terhadap sebuah node dan menyimpan kunci.
-- Menjalankan node Anda sendiri memberikan verifikasi independen dan menghilangkan kebutuhan untuk mempercayai server orang lain.
+## Sekilas
 
-## Penjelasan Inti
+<FaqGlance items='[{"label":"Zebra · Direkomendasikan","text":"Zcash Foundation, ditulis dalam Rust. Implementasi independen. Dompet terpisah (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · Alternatif","text":"Valar Group dengan Project Tachyon. Fork yang kompatibel dengan konsensus dari Zebra, dompet terpisah.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · Dipensiunkan","text":"Electric Coin Company. Implementasi asli dengan dompet bawaan. Dihentikan pada 18 Juli 2026.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
 
-Full Node adalah perangkat lunak yang menjalankan salinan lengkap dari blockchain suatu mata uang kripto, yang memberi Anda akses ke fitur-fitur protokol tersebut.
+> **Mana yang sebaiknya digunakan:** instal Zebra (`zebrad`) sekarang. zcashd sudah tidak tersedia: penghentian pada akhir masa dukungan berlaku pada 18 Juli 2026 di ketinggian blok 3417100, dan node tersebut tidak lagi dapat dijalankan. Node dan dompet kini merupakan program terpisah, dan Zallet terhubung ke node serta menyimpan kunci.
 
-Ia menyimpan catatan lengkap dari setiap transaksi yang telah terjadi sejak genesis dan oleh karena itu mampu memverifikasi validitas transaksi dan blok baru yang ditambahkan ke blockchain.
+## Sinkronisasi dan persyaratan
 
-## Implementasi Node
+| | Zebra | Zakura |
+|---|---|---|
+| **Rilis terbaru** | 7.0.0 (30 Okt 2026) | 1.8.3 (5 Nov 2026) |
+| **Sinkronisasi awal** | Dari genesis, sekitar 20 jam menurut perbandingan yang dilakukan oleh Zakura sendiri | Sekitar 5x lebih cepat, menurut Zakura |
+| **Mulai cepat** | Tidak ada | Snapshot chain: sekitar 37 menit untuk arsip, kurang dari 2 menit untuk versi yang dipangkas |
+| **Penyimpanan (mainnet)** | Sekitar 300 GB dan terus bertambah | Sekitar 11 GB dengan snapshot yang dipangkas |
+| **Perangkat keras** | Disarankan 4 core, RAM 16 GB (minimum 2 core, 4 GB) | Lihat [panduan pengunduhan](https://zakura.com/download/) |
+| **Port** | 8233 mainnet, 18233 testnet | Port protokol yang sama |
+| **Selengkapnya** | [Zebra Full Node](/zcash-tech/zebra-full-node) | [Zakura Node](/zcash-tech/zakura-node) |
+
+Kecepatan sinkronisasi dan waktu snapshot untuk Zakura merupakan angka dari proyek itu sendiri, bukan hasil pengujian independen.
+
+> **Peningkatan NU7:** NU7 diaktifkan di mainnet pada 6 November 2026 di ketinggian blok 3.543.405, dan Zebra 7.0.0 mendukungnya. Node mainnet harus menjalankan versi yang mendukung NU7 agar dapat mengikuti chain konsensus. Zebra 7 juga memindahkan databasenya dari format v28 ke v29 saat pertama kali dijalankan, tanpa sinkronisasi ulang, tetapi Zebra 6.x tidak dapat membaca v29, sehingga penurunan versi mengharuskan sinkronisasi ulang penuh. Cadangkan direktori `state/v28` sebelum melakukan peningkatan. Periksa [Zebra rilis](https://github.com/ZcashFoundation/zebra/releases) untuk mengetahui versi terkini.
+
+## Fungsi full node
+
+Full node menjalankan salinan lengkap blockchain dan memberi Anda akses ke fitur protokol. Node ini menyimpan catatan lengkap setiap transaksi sejak genesis, sehingga dapat memverifikasi keabsahan transaksi dan blok baru saat ditambahkan.
+
+## Implementasi
 
 ### Zebra
 
-Zebra adalah implementasi full node mandiri dan siap produksi dari protokol Zcash, yang dibuat oleh Zcash Foundation dan ditulis dalam Rust. Karena zcashd telah dipensiunkan, Zebra (`zebrad`) adalah full node yang direkomendasikan untuk penerapan baru.
+Zebra adalah full node independen yang siap digunakan di lingkungan produksi, dibuat oleh Zcash Foundation dan ditulis dalam Rust. Node ini memvalidasi blok dan transaksi, berpartisipasi dalam jaringan peer-to-peer, serta menyediakan antarmuka RPC untuk aplikasi.
 
-Zebra memvalidasi blok dan transaksi, berpartisipasi dalam jaringan peer-to-peer, dan menyediakan antarmuka RPC untuk aplikasi. Dompet kini menjadi komponen terpisah: [Zallet](https://github.com/zcash/zallet) berjalan terhadap sebuah node Zebra dan menangani kunci serta saldo. Ini menggantikan zcashd, yang menyatukan node dan dompet dalam satu proses tunggal.
+Dompet merupakan komponen terpisah: [Zallet](https://github.com/zcash/zallet) terhubung ke node Zebra dan menangani kunci serta saldo. Ini menggantikan zcashd, yang menggabungkan node dan dompet dalam satu proses.
 
-Untuk melayani dompet ringan terlindungi, node berjalan bersama sebuah indexer, baik [lightwalletd](https://github.com/zcash/lightwalletd) yang sudah mapan maupun [Zaino](https://zechub.wiki/zcash-tech/zaino) yang lebih baru.
+Untuk melayani dompet ringan terlindungi, node dijalankan bersama sebuah pengindeks: [lightwalletd](https://github.com/zcash/lightwalletd) yang sudah mapan atau [Zaino](/zcash-tech/zaino) yang lebih baru.
 
-Pastikan Anda membaca buku Zebra untuk instruksi pengaturan, dan bergabunglah dengan server Discord R&D untuk mendapatkan dukungan.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-Buku ](https://zebra.zfnd.org)Zebra dari [
-
-Lihat [Zebra Full Node](/zcash-tech/zebra-full-node) untuk langkah-langkah instalasi, konfigurasi, dan persyaratan perangkat keras.
+- [GitHub](https://github.com/ZcashFoundation/zebra/)
+- [Buku Zebra](https://zebra.zfnd.org), untuk petunjuk penyiapan
+- [Zebra Full Node](/zcash-tech/zebra-full-node): langkah instalasi, konfigurasi, dan persyaratan perangkat keras
 
 ### Zakura
 
-Zakura adalah full node kedua yang kompatibel dengan konsensus, yang merupakan fork dari Zebra dan dikembangkan oleh Valar Group bersama dengan Project Tachyon. Ini mengikuti aturan protokol yang sama dan menambahkan sinkronisasi yang lebih cepat, pemangkasan blok (block pruning), serta lapisan kompatibilitas RPC zcashd. Lihat [Zakura Node](/zcash-tech/zakura-node).
+Zakura adalah full node kedua yang kompatibel dengan konsensus, merupakan fork dari Zebra dan dikembangkan oleh Valar Group bersama Project Tachyon. Node ini mengikuti aturan protokol yang sama serta menambahkan sinkronisasi yang lebih cepat, pemangkasan blok, dan lapisan kompatibilitas RPC zcashd. Lihat [Zakura Node](/zcash-tech/zakura-node).
 
-### zcashd (pensiun)
+### zcashd (dipensiunkan)
 
-> **Catatan:** zcashd telah dipensiunkan. Electric Coin Company [telah mengumumkan penghentian penggunaan](https://z.cash/support/zcashd-deprecation/), dan penghentian otomatis Akhir Dukungan tercapai pada 18 Juli 2026 pada ketinggian blok 3417100. Setiap node zcashd 6.20.0 yang tidak dimodifikasi berhenti beroperasi pada ketinggian tersebut dan menolak untuk memulai ulang, dan perangkat lunak ini tidak mendukung NU6.3. Gunakan Zebra. Jika Anda memiliki zcashd `wallet.dat`, ikuti [Panduan Migrasi: zcashd ke zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **zcashd telah dipensiunkan.** Electric Coin Company [mengumumkan penghentian](https://z.cash/support/zcashd-deprecation/). Penghentian otomatis pada akhir masa dukungan berlaku pada 18 Juli 2026 di ketinggian blok 3417100: setiap node zcashd 6.20.0 yang tidak dimodifikasi berhenti pada ketinggian tersebut dan tidak dapat dijalankan ulang, serta perangkat lunak tersebut tidak mendukung NU6.3. Gunakan Zebra. Jika Anda memiliki zcashd `wallet.dat`, ikuti [Panduan Migrasi: zcashd ke zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd adalah implementasi Full Node asli untuk Zcash, yang dikembangkan dan dikelola oleh Electric Coin Company. Instruksi build di bawah ini tetap disertakan sebagai referensi dan bagi operator yang bermigrasi dari zcashd.
+zcashd adalah full node asli untuk Zcash, dikembangkan dan dikelola oleh Electric Coin Company, dan menyediakan fungsinya bagi aplikasi melalui antarmuka RPC. [lightwalletd](https://github.com/zcash/lightwalletd) adalah contoh aplikasi yang dibangun di atas full node agar developer dapat menyediakan dompet ringan terlindungi yang ramah perangkat seluler tanpa berkomunikasi langsung dengan node. Referensi: [buku zcashd](https://zcash.github.io/zcash/).
 
-zcashd mengekspos sekumpulan API melalui antarmuka RPC-nya. API ini menyediakan fungsi yang memungkinkan aplikasi eksternal untuk berinteraksi dengan node.
+## Alasan menjalankan node sendiri
 
-[lightwalletd](https://github.com/zcash/lightwalletd) adalah contoh aplikasi yang menggunakan full node untuk memungkinkan developer membangun dan memelihara dompet ringan terlindungi yang ramah seluler tanpa harus berinteraksi secara langsung dengan zcashd.
+- **Kesehatan jaringan.** Setiap node mendukung desentralisasi, membantu mencegah kendali oleh pihak yang berniat jahat, dan menjaga ketahanan jaringan terhadap sejumlah bentuk gangguan. DNS seeder menyediakan daftar node tepercaya agar transaksi dapat diteruskan.
+- **Verifikasi independen.** Anda memeriksa sendiri setiap transaksi dan blok, sehingga terhindar dari sejumlah risiko privasi saat menggunakan layanan pihak ketiga untuk melakukan verifikasi.
+- **Koneksi privat.** Node Anda sendiri dapat terhubung ke jaringan melalui [Tor](https://zcash.github.io/zcash/user/tor.html), dan pengguna lain kemudian dapat mengakses node Anda secara privat melalui alamat .onion-nya.
+- **Penambangan.** Penambang memerlukan full node untuk RPC penambangan seperti `getblocktemplate` dan `getmininginfo`. Lihat [Panduan Penambangan](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) atau halaman Forum Komunitas untuk [Zcash Penambang](https://forum.zcashcommunity.com/c/mining/13).
+- **Data jaringan.** Contoh platform: [Zcash Block Explorer](https://mainnet.zcashexplorer.app) dan [Coin Metrics](https://docs.coinmetrics.io/info/assets/zec). Anda juga dapat membantu dengan menjalankan pengujian, mengusulkan perbaikan, dan menyediakan metrik.
 
-Daftar lengkap perintah RPC [ yang didukung](https://zcash.github.io/rpc/)
+## Kesalahan umum
 
-Buku [zcashd](https://zcash.github.io/zcash/)
+- Membuat atau menginstal zcashd dan berharap node dapat berfungsi. zcashd dihentikan pada ketinggian penghentian dan tidak akan dijalankan ulang.
+- Menjalankan node dan berasumsi bahwa dompet seluler Anda kini menggunakannya. Dompet ringan akan terus terhubung ke server yang dikonfigurasikan untuknya sampai Anda mengarahkannya ke node sendiri. Lihat [Node Dompet Ringan](/zcash-tech/lightwallet-nodes).
+- Hanya menjalankan `zebrad` dan berharap dompet ringan dapat terhubung. Node memerlukan pengindeks di dekatnya, yaitu lightwalletd atau [Zaino](/zcash-tech/zaino).
+- Mencari RPC dompet di node. Kunci dan saldo telah dipindahkan ke Zallet.
 
-#### Menjalankan sebuah Node (Linux)
+## Halaman terkait
 
-- Instal Dependensi
+- [Zebra Full Node](/zcash-tech/zebra-full-node) - menginstal, mengonfigurasi, dan menjalankan node yang direkomendasikan
+- [Zakura Node](/zcash-tech/zakura-node) - implementasi node kedua, yang merupakan fork dari Zebra
+- [Node Dompet Ringan](/zcash-tech/lightwallet-nodes) - server yang dimintai data oleh dompet ringan
+- [Zaino](/zcash-tech/zaino) - pengindeks Rust yang melayani dompet ringan
+- [Zinder](/zcash-tech/zinder) - pengindeks alfa milik Zcash Foundation untuk Zebra dan Zakura
+- [Menjalankan Layanan Zcash di NixOS](/guides/zcash-nixos) - Zebra, Zakura, dan pengindeks sebagai layanan NixOS terisolasi dengan zcash.nix
+- [Zcash Sinkronisasi Dompet](/zcash-tech/zcash-wallet-syncing) - alasan sinkronisasi bekerja seperti itu
 
-sudo apt update
+## Bacaan lanjutan
 
-sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- Kloning rilis terbaru, checkout, setup, dan build:
-
-git clone https://github.com/zcash/zcash.git
-
-cd zcash/
-
-git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- Sinkronisasi blockchain (mungkin memakan waktu beberapa jam)
-
-Untuk menjalankan node, jalankan:
-
-./src/zcashd
-
-- Kunci Privat disimpan di ~/.zcash/wallet.dat
-
-[Panduan untuk zcashd di Raspberry Pi](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## Implikasi Praktis
-
-### Jaringan
-
-Dengan menjalankan sebuah full node, Anda membantu memperkuat jaringan zcash dengan mendukung desentralisasinya.
-
-Hal ini membantu mencegah kontrol adversarial dan menjaga jaringan tetap tangguh terhadap beberapa bentuk gangguan.
-
-DNS seeder menyediakan daftar node andal lainnya melalui server bawaan. Hal ini memungkinkan transaksi untuk menyebar ke seluruh jaringan. Seeder milik Zcash Foundation berjalan dengan [Zeeder](https://github.com/ZcashFoundation/zeeder), sebuah DNS seeder yang ditulis dalam Rust dan menggantikan dnsseeder berbasis CoreDNS. Image-nya dipublikasikan sebagai `zfnd/zeeder`; nama `zfnd/dnsseeder` yang lebih lama sedang dihentikan penggunaannya.
-
-### Statistik Jaringan
-
-Berikut adalah contoh platform yang memungkinkan akses ke data Jaringan Zcash:
-
-[Zcash Penjelajah Blok](https://mainnet.zcashexplorer.app)
-
-[Coin Metrics data jaringan](https://docs.coinmetrics.io/network-data/network-data-overview): dokumentasi metrik dan tautan ke cakupan aset saat ini.
-
-Anda juga dapat berkontribusi pada pengembangan jaringan dengan menjalankan pengujian atau mengusulkan peningkatan baru & menyediakan metrik.
-
-### Penambangan
-
-Penambang memerlukan full node untuk mengakses semua RPC terkait penambangan seperti `getblocktemplate` & `getmininginfo`.
-
-zcashd juga memungkinkan penambangan ke coinbase terlindungi. Penambang dan pool penambangan memiliki opsi untuk menambang secara langsung guna mengakumulasi ZEC terlindungi dalam alamat z secara default.
-
-Baca [Panduan Penambangan](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) atau kunjungi halaman Forum Komunitas untuk [Zcash Penambang](https://forum.zcashcommunity.com/c/mining/13).
-
-### Privasi
-
-Menjalankan sebuah full node memungkinkan Anda untuk memverifikasi secara independen semua transaksi dan blok pada jaringan Zcash.
-
-Menjalankan sebuah full node dapat menghindari beberapa risiko privasi yang terkait dengan penggunaan layanan pihak ketiga untuk memverifikasi transaksi atas nama Anda.
-
-Menggunakan node Anda sendiri juga memungkinkan koneksi ke jaringan melalui [Tor](https://zcash.github.io/zcash/user/tor.html).
-Hal ini memiliki keuntungan tambahan yaitu memungkinkan pengguna lain untuk terhubung secara privat ke alamat .onion node Anda.
-
-## Kesalahan Umum
-
-- Membangun zcashd dari instruksi di atas dan mengharapkan sebuah node yang berfungsi. Binary tersebut akan terhenti pada ketinggian deprecation.
-- Menjalankan sebuah node dan berasumsi bahwa dompet mobile Anda sekarang menggunakannya. Sebuah light wallet akan terus berkomunikasi dengan server apa pun yang dikonfigurasikan padanya sampai Anda mengarahkannya ke node milik Anda sendiri. Lihat [Lightwallet Nodes](/zcash-tech/lightwallet-nodes).
-- Hanya menjalankan `zebrad` dan mengharapkan light wallets dapat terhubung. Node tersebut membutuhkan indexer di sampingnya, baik itu lightwalletd atau [Zaino](/zcash-tech/zaino).
-- Mencari RPC dompet pada node. Kunci dan saldo telah dipindahkan ke Zallet.
-
-## Halaman Terkait
-
-- [Zebra Full Node](/zcash-tech/zebra-full-node) - instal, konfigurasi, dan jalankan node yang direkomendasikan
-- [Zakura Node](/zcash-tech/zakura-node) - implementasi node kedua, hasil fork dari Zebra
-- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - server yang dikueri oleh light wallet
-- [Zaino](/zcash-tech/zaino) - indexer Rust yang melayani light wallet
-- [Zinder](/zcash-tech/zinder) - indexer alfa milik Zcash Foundation untuk Zebra dan Zakura
-- [Menjalankan Layanan Zcash di NixOS](/guides/zcash-nixos) - Zebra, Zakura, dan indexer sebagai layanan NixOS yang disandbox dengan zcash.nix
-- [Zcash Sinkronisasi Dompet](/zcash-tech/zcash-wallet-syncing) - alasan sinkronisasi bekerja dengan cara tersebut
-
-## Pembelajaran Lebih Lanjut
-
-Baca [Dokumentasi Dukungan](https://zcash.readthedocs.io/en/latest/)
-
-Bergabunglah dengan Server [Discord](https://discord.gg/zcash) kami atau hubungi kami di [X](https://X.com/ZecHub)
+- [Dokumentasi dukungan](https://zcash.readthedocs.io/en/latest/)
+- [server Discord](https://discord.gg/zcash), atau hubungi kami melalui [X](https://X.com/ZecHub)

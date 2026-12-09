@@ -131,7 +131,7 @@ Tipping platform si menye asikplɔ-dzralá o, si le dɔ wɔm le esi ma esi la, a
 [Yi nàkpɔ](https://tipz.cash/)
 
 ### CYZE
-Gakotoku kple dɔwɔwɔ ƒe ƒoƒoƒe si nana team ƒe memewo geɖe kpɔa ɣaɣla Zcash ƒe gaewo dzi ɖekae. Ezãa FROST threshold signatures, si nana ƒuƒowo ŋu ɖea asi te Orchard gaɖoɖowo te ɖekae, eye ame ɖeka mekpɔa gakotoku la dziɖuɖu blibo o (mɔfiame dɔwɔwɔ: Konclave).
+Gakotoku kple dɔwɔwɔ ƒe ƒoƒoƒe si nana team ƒe memewo geɖe kpɔa ɣaɣla Zcash ƒe gaewo dzi ɖekae. Ezãa FROST threshold signatures, si nana ƒuƒowo ŋu ɖea asi te Orchard gaɖoɖowo te ɖekae, eye ame ɖeka mekpɔa gakotoku la dziɖuɖu blibo o.
 [Yi nàkpɔ](https://github.com/JustShieldMe/Cyze)
 
 ### Pendrake Watch
@@ -142,7 +142,7 @@ Desktop gakotoku si kpɔna ko, si woɖo na amewo kple habɔbɔwo si hiã be woak
 
 ## Didiƒeawo, Data, Kple Network Ƒe Ɖoɖowo Ƒuƒopéwo
 
-### ZecBlock
+### ZecBlock (Konclave)
 ɣaɣla-gbãtɔ Zcash blockchain ƒe didiƒe (tsã nye CipherScan). Woɖoe kple Next.js 15, TypeScript, kple Rust/WASM. Didiwo mele query metadata ɖem fia o. Interface yeye si woɖo wòŋu, kple home page si wòate ŋu atrɔ, ɖoɖonu ƒe Q&A (beta), chart siwo woate ŋu ama ame, kple bubuawo.  
 [Yi nàkpɔ](https://zecblock.com/)
 

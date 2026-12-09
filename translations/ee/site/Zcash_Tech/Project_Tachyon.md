@@ -4,133 +4,128 @@
 
 # Project Tachyon
 
-## TL;DR
+<FaqGlance items='[{"label":"Status","text":"Proposal in development. Not activated, and not part of NU7 (active since Nov 6, 2026)"},{"label":"Author","text":"Sean Bowe, first published April 2, 2025","href":"https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/"},{"label":"Goal","text":"Wallet sync that follows your activity, not the size of the chain"},{"label":"Long-term target","text":"More than 50,000 private payments per second"}]' />
 
-- Tachyon nye ɖoɖo yeye si woɖoe be wòatrɔ ale si Zcash gakotokuwo [wallets] di eye wotsãa ga ɣaɣla [shielded] le eme, be network la ate ŋu akuku va se ɖe zãlawo ƒe xexlẽ gã aɖe dzi
-- Egbea la, gakotoku aɖe ele be wòage ɣaɣlaŋlɔŋlɔ [encryption] ƒe gagbã agateŋu le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] la ƒe akpa gã aɖe ŋu, be wòanya fexexewo [payments] siwo nye etɔ, eye esia nye ta vevi si ta ɣaɣla ƒe syncing dzea le dzodzoe
-- Tachyon trɔa esia kple **nunya-menya syncɖoɖo**, ale be gakotoku aɖe axɔ nu si wòhia, le esi me wòmele nu katã lekpɔm o, eye wòmegblɔna na server aɖe akpa siwo wòdi o
-- Eya hã tsɔa fexexe ƒe nyatakakawo doa tso gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la me yi fexexe ƒe biabia la me, si wɔa be protocol la nasẽ gɔme, gake etsɔ dzikpɔkpɔ ƒe agbalẽ doa ɖe gakotokuwɔlawo dzi
-- Enye ɖoɖo aɖe si woɖe gbe dzi zi gbãtɔ le April 2025. Menye NU7 ƒe akpa o eye **womeɖoe va dze dzi o**, eye ehiã mɔ̃ ƒe ɖoɖoŋlɔla [developer] ƒe dɔ sesẽ si sɔ kple Sapling mɔ̃ ƒe sewo trɔtrɔ [network upgrade]
+## Nudzɔdzɔ
 
-<br/>
+- Ɣaɣla [shielded] gakotoku si le mɔ̃ dzi egbea la le blockchain [blockchain] ƒe akpa gã aɖe ƒe nuŋlɔɖi ƒe ɣaɣlaŋlɔŋlɔ dzɔ ge le be yeakpɔ eƒe fexexe. Esia nye nu vevi si ta ɣaɣla ƒe nusync didi.
+- Tachyon trɔa esia ɖo **ɣaɣla me sync**: Gakotoku la xɔa nu si wòhiã, eye mewɔa blockchain blibo ƒe ŋuɖoɖo o, eye meɖea nu na server be yeanya blockchain ƒe akpa si wòdi o.
+- Eya hã tsɔa fexexe ƒe nyatakaka tso blockchain la me, eye wòde wo ɖe fexexe ƒe biabia la me; esia na protocol la bɔbɔe, eye wòtsɔ dɔdeasi geɖe na gakotokuwo.
+- Esi nye proposal ko, menye nu si wòwu dɔ eye woɖo ɖe mɔ̃ dzi o, eye ehiã dɔwɔwɔ ƒe ŋusẽ si le Sapling upgrade la tɔgbi.
 
-## Ame kae wòwɔe na
+## Nukae Tachyon doa ɖo
 
-- Ame sia ame si kpɔ ɣaɣla gakotoku aɖe ƒe syncɖoɖo kpɔ eye wòbia be nukatae wòɖea ƒeɖe nenema
-- Ame yeye siwo kpɔa Tachyon ƒe nya le NU7 kple Zcash ƒe nu ƒe dziyiyi [scaling] gbɔ zi geɖe
-- Nuxlalawo siwo di be woase susu la gɔme tsã hafi woava ɖe cryptography ŋu
+Zcash ɣaɣlaa ame siwo fexexe la le wo ŋu. Esia nye eƒe taɖodzinu ŋutɔ, eye wòna nya sesẽ aɖe: Ne ame aɖeke mate ŋu anya ame si fexexe aɖe nye tɔ o la, aleke wò gakotoku ŋutɔ akpɔ wò tɔwo?
 
-<br/>
+Le Bitcoin me la, esia bɔbɔe. Gaɖoƒe ƒe dzesiwo le amewo katã ƒe ŋkume, eye ta la gakotoku ate ŋu abia server be "Nukae woɖo ɖe gaɖoƒe ƒe dzesi sia?" eye wòaxɔ ŋuɖoɖo. Ɣaɣla gakotoku Zcash mate ŋu abia biabia sia o, elabena abiaɖeɖe la afia nu si ɣaɣla gaƒuƒoƒo la di be wòɣaɣla.
 
-## Kuxi si Tachyon solve
-
-Zcash ɣlaa ame si wode fexexe na la. Eyae nye ta katã, eye ewɔa kuxi aɖe si me nyuie o: ne ame aɖeke mate ŋu anya ame si fexexe la le etɔ o la, aleke wò ŋutɔ ƒe gakotoku ate ŋu afi wòtɔwo?
-
-Le Bitcoin me la, esia bɔbɔe. Gaɖoƒe ƒe dzesiwo [addresses] nye dukɔme, eyata gakotoku aɖe ate ŋu abia server aɖe be "Nu kae wode ɖe gaɖoƒe ƒe dzesi sia ŋu?" eye wòaxɔ ŋuɖoɖo. Zcash ɣaɣla gakotoku mate ŋu abia biabia ma o, elabena ne wòbiae la, emafia nu si ɣaɣla gaƒuƒoƒo [pool] la wɔna be wòaɣlae tututu.
-
-Eyata Zcash wɔa nu bubu. Dɔla la ɣlaa fexexe ƒe nyatakakawo kple ɣaɣlaŋlɔŋlɔ eye wòtsɔe ɖe gaɖoɖo [transaction] la ŋutɔ me. Emegbe wò gakotoku la doa dɔ le ɖoɖonu la dzi ƒe gaɖoɖowo ŋu eye wòɖea ŋku be yeadze ɣaɣlaŋlɔŋlɔ le ɖe sia ɖe ŋu. Zaza geɖe be esia ƒe dɔwɔwɔwo katã medzea dzi o. Vi siwo dzea dzi lae nye wò fexexewo. Woyɔ esia be **dodokpɔ ɣaɣlaŋlɔŋlɔ ƒe gagbã**, eye enye ɣaɣla, tso ete ŋu, eye wòlea ɣeyiɣi.
+Eya ta Zcash wɔa nu bubu. Ame si ɖoa ga la ɣaɣla fexexe ƒe nyatakaka, eye wòtsɔ de gaɖoɖo la me. Emegbe wò gakotoku la dzroa gaɖoɖowo siwo le ɖoɖonu la dzi, eye wòle kpekpeɖeŋu be yeaɣla wo ɖesiaɖe. Kpekpeɖeŋu siwo katã le eŋu la, akpa gãtɔ mewɔa dɔ o, eye kpekpeɖeŋu fewo siwo wɔ dɔ la nye wò fexexe. Esia woyɔna be **ɣaɣlaŋlɔŋlɔ ƒe dodokpɔ**. Eɣla nu, eye eƒe nyateƒe le eme, gake wòle didi.
 
 ![Today a Zcash wallet downloads every shielded transaction and tries to decrypt each one, with almost every attempt failing, to find the few payments that belong to it](/content-images/tachyon-scanning-today.svg)
 
-Nu si le eme lae nye nu si dɔ la tɔ ɖe edzi. Dɔ si wò gakotoku wɔna ƒe sesẽ ɖe ɖoɖonu la ƒe lolome ŋu, menye fexexe siwo wòxɔ vavã ƒe xexlẽ ŋu o. Ame si mexɔ fexexe ɖeka gɔ̃ hãkpɔ o wɔa dɔ sɔ kple ame si xɔa wo gbe sia gbe. Ne Zcash ƒe lolome le dzidzime la, esia vɔ̃a ɖe ame sia ame ŋu. Le ɖoɖo la ƒe nyawo me la, "eɖe be menye nu si ate ŋu akuku o."
+Nya sesẽ lae nye nu si dɔwɔwɔ la ɖo ŋu. Wò gakotoku ƒe dɔwɔwɔ ƒe asixɔxɔ ɖo ɖe ɖoɖonu la ƒe lolome ŋu, menye fexexe si wòxɔ la ƒe xexlẽme ŋu o. Ame si mewɔ fexexe aɖeke xɔ kpɔ o la, ewɔa dɔ sue aɖe ko wu ame si xɔa wo gbe sia gbe. Le esi Zcash dzia la, esia wòwɔa nu sesẽ na ame sia ame. Le proposal la ƒe nya me, "menye nu si ate ŋu akpɔ dziyiyi o."
 
-<br/>
+## Nukae Tachyon trɔna
 
-## Nu si Tachyon trɔna
+Tachyon tsɔa nya la ɖo eƒe gɔme: Etsɔa blockchain la me be wòanye mɔ si zãna tsɔa fexexe ƒe ɣaɣla nyatakaka.
 
-Tachyon wɔa kuxi la ɖe eƒe ke me: etsɔa nu nu tsia blockchain la ƒe zazã be wòanye fexexe ƒe ɣaɣlawo ƒe mɔ doɖa.
+Le esia teƒe la, nyatakaka si wòhiã la zɔa kple fexexe ƒe biabia la, le mɔ bubu dzi. Fexexe ƒe biabia, URI alo QR code la tsɔa nyatakaka si wotsɔ ɣaɣla de gaɖoɖo me tsã la. Sean Bowe gblɔna be esia nye **fexexe siwo zɔa le mɔ bubu dzi** ƒe ŋuɖoɖo le Zcash ɣaɣla protocol me zi gbãtɔ. Ne ɖoɖonu la megakpɔa nyatakaka sia o la, wò gakotoku la mehiã be wòadzro eŋu o, eye ɣaɣlaŋlɔŋlɔ ƒe dodokpɔ ƒe kuxi la bu.
 
-Le esia ƒe teƒe la, nyatakaka siwo wòhia la zɔa kple fexexe ƒe biabia la ŋutɔ, le mɔ bubu dzi. Fexexe ƒe biabia, URI, alo QR code aɖe tsɔa nyatakaka siwo woɣla le gaɖoɖo la me tsã la. Sean Bowe gblɔa be esia nye **fexexewo siwo mele mɔ la me o** ƒe zazã gbãtɔ le Zcash ɣaɣla protocol aɖe me.
-
-Ne ɖoɖonu la megale nyatakaka mawo tsɔm o la, ta aɖeke megale na wò gakotoku be wòadi wo le eme o, eye dodokpɔ ɣaɣlaŋlɔŋlɔ ƒe gagbã ƒe kuxi la bu.
-
-Ke hã, wò gakotoku hia be wòanya ɖoɖonu la ƒe nɔnɔme fifia be yeate ŋu atsã ga. Eyae nye ɖoɖo la ƒe akpa evelia, **nunya-menya syncɖoɖo**: mɔ aɖe si ana gakotoku aɖe nakpɔ nu siwo wòhia le esi me wòmefia na server la nu siwo wòbia o.
+Wò gakotoku la hiã hã be yeanya ɖoɖonu ƒe nɔnɔme si le fifia, be wòate ŋu aɖo fexexe. Esia nye ɖoɖo la ƒe akpa evelia, **ɣaɣla me sync**: Mɔ si dzi gakotoku ate ŋu axɔ nu siwo wòhiã pɛpɛɛpɛ, eye meɖea nu na server be wòanya nu siwo wòbia o.
 
 ![With Tachyon the sender passes payment details to the recipient out of band, and the wallet uses oblivious synchronization to retrieve only the data it needs instead of scanning the whole chain](/content-images/tachyon-oblivious-sync.svg)
 
-<br/>
+## Nu si wòanɔ na ame si zãa gakotoku
 
-## Nu si esia anɔe na ame si le gakotoku zazãm
+- **Sync ƒe ɣeyiɣi megadzia kple ɖoɖonu la o.** Ɣeyiɣi si wò gakotoku la zãna be wòatsɔ nu siwo bu la ava la adzɔ kple wò dɔwɔwɔ, menye Zcash ƒe lolome o.
+- **Fexexe awɔ dɔ abe ŋɔli aɖe nana ame bubu ene.** Fexexe ƒe biabia la tsɔa nu si amesi xɔa fexexe la hiã vɛ, eya ta ame si ɖoa ga la kple amesi xɔa la ƒe dzɔdzɔme kpena wu le fifia.
+- **Gakotokuwo awɔ dɔdeasi geɖe.** Esi ɖoɖonu la megakpɔ wò fexexe ƒe nyatakaka si wotsɔ ɣaɣla wɔwɔe la ƒe copy o la, ne wò gakotoku ƒe data bu la, eƒe nya vevi wu. Gakpɔɖeɖe kple nu si dzi wògatrɔna la trɔ tso protocol ƒe dɔwɔwɔ me, eye wòzu nu si gakotoku software la wɔ be wòawɔ dɔ nyuie.
+- **Nu siwo wònya la dometɔ aɖewo atɔ.** Tachyon ɖea key diversification, viewing keys kple fexexe ƒe gaɖoƒe dzesiwo ɖa tso protocol si le gɔmedzedze la me, eye wòɖe wo ɖe gakotoku ƒe layer la me. Esia nye proposal la ƒe akpa veviwo dometɔ ɖeka, eye wole eŋu dɔ wɔm fifia hã.
 
-- **Syncɖoɖo ƒe lolome magblẽ kple ɖoɖonu la o.** Ɣeyiɣi si wò gakotoku atsɔ akpɔ nu siwo dzɔ la adze wò ŋutɔ ƒe dɔwɔwɔ ɖo, menye Zcash ƒe lolome o.
-- **Fexexewo anɔ abe ne wòle asi tsɔa fexexe ƒe agbale na ame aɖe ene.** Fexexe ƒe biabia la tsɔa nu si xɔla la hia, eyata dzodzro si le dɔla kple xɔla dome la le vevie wu ale si wònɔ egbea.
-- **Gakotokuwɔlawo atsɔ dzikpɔkpɔ geɖe.** Elabena ɖoɖonu la megale wò fexexe ƒe nyatakakawo ƒe ɣaɣlaŋlɔŋlɔ ƒe kɔpi aɖe dzɔm o la, wò gakotoku ƒe data gbuƒe le vevie wu. Backup kple gbugbɔxɔxɔ tso protocol ƒe nɔnɔme me yi nu si gakotoku ƒe software lae wòle be wòawɔe nyuie.
-- **Nu siwo míaɖo ŋku na va trɔ alo abu.** Tachyon doa key diversification, nukpɔsafui [viewing keys], kple fexexe ƒe gaɖoƒe ƒe dzesiwo ɖe core protocol la me, eye wòle wo deŋgɔ ɖe gakotoku ƒe layer la dzi. Esia nye ɖoɖo la ƒe akpa siwo wɔnɛ vevie ŋutɔ dometɔ aɖe, eye wogale dɔ wɔm ɖe edzi ha.
+## Nukae va dzɔ tso proposal la vɔ
 
-<br/>
-
-## Nukpɔkpɔ tsitotsito na technical nuxlalawo
-
-Tachyon wogblɔe be enye tɔtrɔ si sɔ kple nu si le megbe na Orchard protocol la. Woate ŋu aɖoe va dze dzi abe mɔ̃ ƒe sewo trɔtrɔ na Orchard gaƒuƒoƒo si le afi ma ene, alo abe ɣaɣla gaƒuƒoƒo bubu si woɖo to [gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe](https://zechub.wiki/zcash-tech/the-turnstile) me ene; eyae nye mɔ ɖeka ma si Zcash zã na Ironwood. Tiaɖoɖo la doa asi ɖe ɖoɖe dzi, menye design la ŋu o.
-
-Ewɔa nu geɖe tso Orchard me: RedPallas key re-randomization, value commitmentwo siwo le homomorphic, binding signaturewo, kple key ƒe ɖoɖo si woɖe mama, si naa device aɖe ate ŋu ana ɖaseɖigbalɛ [proof] ƒe wɔwɔ ame bubu hafi wòtsɔ tsã ga ƒe mɔɖeke nɛ o.
-
-Nu ƒe dziyiyi ƒe dɔ la ɖe asi ɖe **ɖaseɖigbalɛ-tsɔ data** ŋu, si nye mɔ aɖe me data zɔa kple eŋutɔ ƒe nyateƒe ƒe ɖaseɖigbalɛ, ale be ne woƒo eya kple ɖaseɖigbalɛ-tsɔ data bubu la, nu aɖe ava dzɔ si xɔa eye wòɖea ɖaseɖigbalɛ mawo dzi. Eyae naa dɔ si woɖe kpee eye woɖe ƒo kple dada gã aɖe nɔa ƒeŋu abe nu sue si woate ŋu akpɔ le kaba me ene. Halo, si team si le Zcash megbe kpɔ la, eyae wɔ be ɖaseɖigbalɛ-tsɔ data la nɔ ŋutɔ be woate ŋu atu nu ɖe edzi.
-
-Akpa etɔe nye **ɣaɣla gaɖoɖo ƒe ƒoƒo**, si trɔa ale si ɣaɣla ƒe nɔnɔme ƒe tɔtrɔwo zɔna, eye wòwɔa tɔtrɔwo le ale si wòle be woana asidede agbalẽ te [signature] la hã ŋu.
-
-<br/>
-
-## Afisi dɔ la tɔ
-
-Tachyon nye **ɖoɖo, menye nu si woɖo va dze dzi o**. Woɖe gbe dzi le April 2025, eye nuŋlɔŋlɔ si dze edzi le May 2025 wɔ dɔ le consensus [gbegbɔgblɔ ɖi] ƒe emetsonuwo ŋu. Woyɔe be candidate na NU7, si nye mɔ̃ ƒe sewo trɔtrɔ si dze Ironwood yome, gake NU7 ƒe scope si woɖo ɖe 17 September 2026 la me melé eme o: [ZIP 259](https://zips.z.cash/zip-0259) xlɔ nu siwo NU7 ɖoa va dzea, eye [forum ƒe gbeɖeɖe](https://forum.zcashcommunity.com/t/nu7-timeline/57655) gblɔ be gaɖoɖo ƒe format yeye aɖeke mele eme o. Wometsɔ ɣeyiɣi aɖeke de be Tachyon adze dzi o.
-
-Nuŋlɔla la ŋutɔ ƒe gɔmesesee nye be esia nye ɖoɖo si woate ŋu awɔ va dzɔ, menye research ƒe susuɖeɖe aɖe o, gake ehiã mɔ̃ ƒe ɖoɖoŋlɔla ƒe dɔ sɔ kple Sapling, eye wotsɔ biabia sesẽ aɖewo de megbe kple ta.
-
-Dɔ siwo ɖe tsiem kpɔ la le afi ma xoxo. [Zakura](https://zechub.wiki/zcash-tech/zakura-node), ɣaɣla dzesi ŋɔŋlɔ blibo [full node] si woɖe gbe dzi le July 2026, nye dɔ si Project Tachyon kple Valar Group wɔ ɖekae eye wòfia network ƒe tɔtrɔ siawo ƒe akpa aɖewo. [Private information retrieval](https://zechub.wiki/zcash-tech/private-information-retrieval) research le dɔ wɔm ɖe scanning ƒe kuxi ma ŋu tso mɔ bubu aɖe nu.
-
-<br/>
-
-## Gɔmesese vɔ̃vɔ̃ siwo bɔbɔe
-
-- **Tachyon mele dzi o.** Gakotoku aɖeke mezãa egbegbe o, eye mɔ̃ ƒe sewo trɔtrɔ aɖeke metsɔe va dze dzi o.
-- **Tachyon menye Ironwood ene o.** Ironwood dze dzi le July 2026 eye wòwɔ dɔ kple Orchard gaƒuƒoƒo kple gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe. Tachyon nye ɖoɖo bubu si va emegbe ku ɖe nu ƒe dziyiyi ŋu.
-- **Tachyon menye ɣaɣla ƒe ɖeɖe kpɔ o.** Ta lae nye be woanɔ ledger indistinguishability dzi le esi woate ɖe nu ƒe dziyiyi ƒe gaƒoƒo ɖa, menye be woatsɔ ɣaɣla aɖe kpea tsɔ axɔ kabakaba o.
-- **zk-SNARK ƒe verification menye bottleneck la kpɔ gbeɖeka o.** Ɖoɖo la gblɔ kpuie be akpa si lea ɣeyiɣi lae nye ale si gakotokuwɔlawo kpɔa eye wole state la ƒe dɔwo ɖom, menye ɖaseɖigbalɛwo ƒe kpɔkpɔ ƒe gaƒoƒo o.
-- **Tachyon mele NU7 me o.** Woyɔe be candidate kpɔ, gake scope si woɖo le September 2026 la kpɔ block ƒe sekond 25, fee ƒe gbugbɔzazã, kple version 4 gaɖoɖowo ƒe nuwuwu, si me gaɖoɖo ƒe format yeye aɖeke mele o ([ZIP 259](https://zips.z.cash/zip-0259)).
-
-<br/>
-
-## Nyagbalẽ
-
-| Nyagbalẽ | Gɔmesese |
+| Ɣeyiɣi | Dzɔdzɔme |
 |---|---|
-| Trial decryption | Ɣeɣeɣe le gaɖoɖowo ƒe ɣaɣlaŋlɔŋlɔ ƒe gagbã ŋu be woakpɔ siwo woɖo ɖe wò ŋu |
-| In-band secret distribution | Fexexe ƒe sirinunu la ɖo ɖe gaɖoɖo la me le blockchain la dzi, abe ale si Zcash wɔna egbea ene |
-| Out-of-band payment | Fexexe ƒe nyatakakawo zɔa to dɔla kple xɔla dome tẽ, menye to ɖoɖonu la me o |
-| Oblivious synchronization | Ɖoɖonu ƒe data si gakotoku aɖe hia ƒe xɔxɔ le esi me wòmefia data si wobia o |
-| Proof-carrying data (PCD) | Data si zɔa kple eŋutɔ ƒe nyateƒe ƒe ɖaseɖigbalɛ, ale be woate ŋu aƒo ɖaseɖigbalɛwo eye woatsɔ wo awɔ nu sue |
-| Shielded transaction aggregate | Tachyon ƒe mɔ si wòtsɔa ɣaɣla ƒe nɔnɔme ƒe tɔtrɔwo ƒoa nu ɖekae, eye wòtrɔa ale si woɖea gbe tso wo ŋu eye wole asidede agbalẽ te wo ŋu |
-| ledger indistinguishability | Nɔnɔme si wɔa be womate ŋu ade vovototo le ɣaɣla gaɖoɖowo dome o |
+| April 2, 2025 | Sean Bowe ɖe proposal la ɖe go, [Tachyon: Scaling Zcash with Oblivious Synchronization](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) |
+| May 15, 2025 | Nuŋlɔɖe si kplɔe ɖo, [Tachyaction at a Distance](https://seanbowe.com/blog/tachyaction-at-a-distance/), dzroa consensus kple protocol ƒe nya ɖeɖe |
+| July 2026 | [Zakura](/zcash-tech/zakura-node), ɣaɣla dzesi ŋɔŋlɔ blibo si Tachyon kple Valar Group tiame wɔe la, wodee ɖe mɔ̃ dzi |
+| September 17, 2026 | Ɖoɖo siwo wode kpe ɖe NU7 ŋu la meɖe Tachyon o ([ZIP 259](https://zips.z.cash/zip-0259)) |
+| September 28, 2026 | Udon, nu si wotsɔ wɔ ɖe Tachyon ŋu gbã la, wodee ɖe Zakura Common, ɣaɣlaŋlɔŋlɔ ƒe laibibi si wotsɔna le wo dome la me ([CoinDesk](https://www.coindesk.com/tech/2026/09/29/zcash-s-faster-private-payment-code-is-being-rebuilt-for-its-bigger-scaling-plan)) |
+| November 6, 2026 | NU7 wòva dɔ wɔ le gaɖoɖowo ƒuƒoƒe 3,543,405 dzi, kple gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi si wotsɔna 25-second, eye mewɔ gaɖoɖo ƒe nɔnɔme yeye aɖeke o ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)) |
 
-<br/>
+CoinDesk ƒe nyaŋlɔɖe tso Udon ƒe ɖeɖe go ŋu ɖo ŋu le eƒe mɔwɔwɔ ƒe didi ŋu: Egblɔ be Udon meɖea Tachyon ƒe ŋusẽ fia o, eye mɔ̃ ƒe sewo trɔtrɔ la hiã dɔwɔwɔ bubu kple ɣaɣlaŋlɔŋlɔ ƒe kpɔkpɔ hafi wòate ŋu asusɔ be woaɖo eƒe activation. Nyaŋlɔɖe ma gblɔ hã be taɖodzinu si le ɖe edzi la, si Sean Bowe kple Dev Ojha ɖo la, nye fexexe ɣaɣla 50,000 wu le sekan ɖeka me.
 
-## FAQ
+Le BigGo Finance ƒe nyagblɔɖi aɖe si ɖo ŋu le Bowe kple Ojha ƒe nya ŋu, si nye nyatakaka siwo wòxɔ tso mɔ bubu aɖe me, ɖoɖo la le akpa etɔ̃: ɖaseɖigbalɛ siwo wògatrɔna be ɣaɣla dzesi ŋɔŋlɔ la nakpɔ ɖaseɖigbalɛ ɖeka le gaɖoɖowo ƒuƒoƒe ɖesiaɖe ta, esia teƒe ɖaseɖigbalɛ ɖeka ɣaɣla gaɖoɖo ɖesiaɖe ta; gaɣaɣla ɖeɖe dzesi ƒe xexlẽdzesiwo ƒe bɔbɔe; kple private information retrieval be gakotokuwo nakpɔ woƒe fexexe, gake meɖe nu na ame aɖeke be wòanya fexexe siwo nye wo tɔ o. Bu esia ɖe taɖodzinu ƒe ŋutinya ene, menye ɖoɖo ƒe nɔnɔme ene o.
 
-**Esia awɔ be nye gakotoku ƒe syncɖoɖo anɔ kaba wu oa?** Eyae nye ta la. Syncɖoɖo ƒe ɣeyiɣi adze wò ŋutɔ ƒe dɔwɔwɔ ɖo, menye ɖoɖonu la ƒe lolome o. Womeɖo nu aɖeke va dze dzi ha o, eyata xexlẽ si woɖe kpɔ aɖeke mele be woagblɔ o.
+## Dzroɖeɖe bɔbɔe na nuŋlɔla siwo de nu me
 
-**Ele be mawɔ nu aɖeke fifia oa?** Ao. Tachyon nye ɖoɖo. Ne woɖo eƒe dzi la, ava to mɔ̃ ƒe sewo trɔtrɔ me kple gbeɖeɖe si wònɔa zi sia zi.
+Tachyon ŋu wogblɔna be enye trɔtrɔ si megana nu siwo wòwɔ dɔ xoxo la naɖe dɔ o, le Orchard protocol me. Woate ŋu aɖo eƒe dɔwɔwɔ abe mɔ̃ ƒe sewo trɔtrɔ ene le Orchard gaƒuƒoƒo si le fifia la me, alo wòanye gaƒuƒoƒo ɣaɣla bubu si woakpɔ to [turnstile](/zcash-tech/the-turnstile) dzi, mɔ si Zcash zãna le Ironwood ŋu. Tiatia la trɔa dɔwɔwɔ ƒe ɖoɖo, menye nuwɔwɔ la ƒe nɔnɔme o.
 
-**Nukpɔsafuiwo ƒe ɖeɖe fia be maɖe mɔ na ame bubu be wòakpɔ nyatakaka oa?** Ɖoɖo la tsɔa mɔ ma doa tso core protocol la me yi gakotoku ƒe layer la me. Ale si esia anɔa le vavã me nye biabia siwo ƒe ŋuɖoɖo mede o dometɔ aɖe.
+Ewɔa nu geɖe siwo tso Orchard me: RedPallas ƒe key re-randomization, homomorphic value commitments kple binding signatures, kple key structure si me wòwɔ akpa akpa, si na mɔ̃ ate ŋu atsɔ ɖaseɖigbalɛ wɔwɔ de ame bubu asi, gake mele spend ƒe ŋusẽ na ame ma o.
 
-**Nye ga le afɔku me ne Tachyon dze dzi oa?** Woatsɔ ɖoɖo va dze dzi to Orchard mɔ̃ ƒe sewo trɔtrɔ alo gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe aɖe me; wo katã woɖoe be ga ƒe zãzã nadzɔ le dukɔme ƒe xexlẽɖoɖowo te. Ironwood ƒe axa la gblɔ ale si gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe aɖe wɔa dɔe.
+Dziyiyi ƒe dɔ la zãa **ɖaseɖigbalɛ-kplɔ data**, mɔ si me data zɔa kple eƒe nyateƒe ƒe ɖaseɖigbalɛ, ale be ne wokakae kple ɖaseɖigbalɛ-kplɔ data bubu la, nu si wòtsɔna la xɔa ɖaseɖigbalɛ siawo, eye wòtsɔa wo kpe ɖe edzi. Esiae na mɔ be dɔ siwo woɖo kpɔ ɖe edzi geɖe ate ŋu aɖe ɖe nu sue aɖe me, eye wòate ŋu akpɔ eƒe nyateƒe kabakaba. Halo, si tiame si wɔ Zcash kpɔe la, eyae na ɖaseɖigbalɛ-kplɔ data ƒe zãzã zu nu si ate ŋu awɔ dɔ kple eŋu.
 
-<br/>
+Akpa etɔ̃lia nye **ɣaɣla gaɖoɖo ƒuƒoƒo**, si trɔa mɔ si dzi wokpɔa nu siwo trɔna le ɣaɣla nɔnɔme me, eye wòwɔa nu bubuwo hã na mɔ si dzi asidede ƒe dɔwɔwɔ wɔna.
 
-## Axawo siwo ƒe kadodo le eme
+## Afikae dɔ la le
 
-- [Private Information Retrieval](https://zechub.wiki/zcash-tech/private-information-retrieval) - mɔ bubu aɖe na gakotoku ƒe scanning ƒe bottleneck ma
-- [Zakura Node](https://zechub.wiki/zcash-tech/zakura-node) - ɣaɣla dzesi ŋɔŋlɔ aɖe si wotu eƒe akpa aɖe tso Tachyon ƒe mɔ̃ ƒe ɖoɖoŋlɔla ƒe dɔ me
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) - mɔ̃ ƒe sewo trɔtrɔ si dze dzi le July 2026, ame geɖewo bui be enye Tachyon
-- [The Turnstile](https://zechub.wiki/zcash-tech/the-turnstile) - mɔ si Tachyon ate ŋu azã ne woɖo eƒe dzi abe gaƒuƒoƒo tɔxɛ ene
-- [Post-Quantum Security](https://zechub.wiki/zcash-tech/post-quantum-security) - afi si Tachyon le le protocol ƒe dɔ siwo le ɣeyiɣi didi me gbɔ
-- [How Zcash Is Organized](https://zechub.wiki/start-here/how-zcash-is-organized) - ame siwo wɔ dɔ sia kple ale si ecosystem la ƒe akpawoe ƒoa nu ɖekae
+Tachyon nye **proposal, menye nu si wòwu dɔ eye woɖo ɖe mɔ̃ dzi o**. Woyɔe be enye NU7 ƒe asiɖeɖe aɖe, gake NU7 le dɔ wɔm fifia, eye eƒe nuwo bubu: gaɖoɖowo ƒuƒoƒe siwo ƒe ɣeyiɣi nye 25-second, gaɖoɖowo ƒe adzɔwo ƒe akpa yeye, kple version 4 gaɖoɖowo ƒe nuwuwu. Womeɖo activation ƒe ŋkeke aɖeke na Tachyon o, eye proposal la ŋlɔla gblɔna be enye ɖoɖo si ate ŋu awɔ dɔ, eye wòhiã dɔwɔwɔ ƒe ŋusẽ si sɔ kple Sapling, kple nya sesẽ aɖewo si woɖe ɖe megbe tso eŋu.
 
-<br/>
+Dɔ siwo kpena ɖe eŋu la le ŋkume xoxo. [Zakura](/zcash-tech/zakura-node) ɖea mɔ̃ ƒe trɔtrɔ aɖewo fia, eye [private information retrieval](/zcash-tech/private-information-retrieval) ƒe dzroɖeɖe la di be wòakpɔ mɔ bubu aɖe tsɔ aɖo gakotoku ƒe ŋuɖoɖo ƒe kuxi ma ŋu.
 
-## Nudzɔdzɔwo
+## Nya siwo amewo dea asi le
 
-- [Tachyon: Scaling Zcash with Oblivious Synchronization](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) - Sean Bowe, 2 April 2025, ɖoɖo gbãtɔ
-- [Tachyaction at a Distance](https://seanbowe.com/blog/tachyaction-at-a-distance/) - Sean Bowe, 15 May 2025, consensus kple protocol ƒe emetsonuwo, woŋlɔe na protocol ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo
-- [Sean Bowe's blog](https://seanbowe.com/blog/) - afi si woɖea Tachyon ƒe series la gbe dzi
-- [tachyon.z.cash](https://tachyon.z.cash/) - project ƒe site
+- **Tachyon medɔa dɔ le mɔ̃ dzi fifia o.** Gakotoku aɖeke me zãa eŋu egbea o, eye mɔ̃ ƒe sewo trɔtrɔ aɖeke meɖo eŋu dɔ o.
+- **Tachyon mele NU7 me o.** NU7 va dɔ wɔ le November 6, 2026, gake mele eme o. Esi wɔa dɔe nye gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi siwo le sue, adzɔ ƒe trɔtrɔ, kple version 4 gaɖoɖowo ƒe nuwuwu.
+- **Tachyon menye nu si sɔ kple Ironwood o.** Ironwood va dɔ wɔ le July 2026, eye wòde ta ɖe Orchard gaƒuƒoƒo kple turnstile ŋu. Tachyon nye proposal bubu si va ɖo emegbe, eye wòle dziyiyi ŋu.
+- **Tachyon menye ɣaɣla ƒe ɖeɖeɖe o.** Taɖodzinu nye be woaɖe ɖoɖonu la ƒe ame mate ŋu akpɔ wo dometɔwo ƒe nɔnɔme ɖeɖe o la ɖe asi, eye woaɖe dziyiyi ƒe asixɔxɔ ɖa, menye be woatsɔ ɣaɣla atsɔ nɔnɔme yeye si gblẽna le kabakaba o.
+- **zk-SNARK ƒe kpɔkpɔ nye nu si mezu dɔwɔwɔ ƒe kuxi o.** Proposal la gblɔe ɖe dzesi me be nu si wòwɔa dɔ vivi la nye mɔ si dzi gakotokuwo kpɔa nɔnɔme si wòwɔa dɔ kple eŋu la, menye ɖaseɖigbalɛ ƒe kpɔkpɔ ƒe asixɔxɔ o.
+- **Udon menye Tachyon o.** Enye nu siwo wotsɔ wɔna na Tachyon la dometɔ ɖeka, eye wodee ɖe software si amewo katã zãa la me kaba. Ewɔa nu aɖeke na mɔ̃ ƒe nɔnɔme ƒe trɔtrɔ o.
+
+## Nyagɔmeɖeɖe
+
+| Nya | Gɔmeɖeɖe |
+|---|---|
+| Ɣaɣlaŋlɔŋlɔ ƒe dodokpɔ | Be wòadzro gaɖoɖo ɖesiaɖe ŋu ale be yeakpɔ wo siwo wotsɔ ɖo ɖe wò ŋu |
+| ɣaɣla nyatakaka ƒe ɖoɖo le gaɖoɖo me | Be woaɖe fexexe ƒe ɣaɣla nyatakaka ɖe gaɖoɖo la me le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu me, abe si Zcash wɔna fifia ene |
+| Fexexe si zɔa le mɔ bubu dzi | Be woatsɔ fexexe ƒe nyatakaka na ame si ɖoa ga la kple amesi xɔa la ƒe ŋutɔ, menye to ɖoɖonu la dzi o |
+| ɣaɣla me sync | Be gakotoku la axɔ ɖoɖonu ƒe data si wòhiã, eye meɖe nu afia ame si wòbia data la o |
+| ɖaseɖigbalɛ-kplɔ data (PCD) | Data si zɔa kple eƒe nyateƒe ƒe ɖaseɖigbalɛ, ale be woate ŋu akaka ɖaseɖigbalɛwo eye woabɔ wo |
+| ɣaɣla gaɖoɖo ƒuƒoƒo | Mɔ si dzi Tachyon ƒoa nu siwo trɔna le ɣaɣla nɔnɔme me ƒu, si trɔa mɔ si dzi wogblɔa wo kple mɔ si dzi wotsɔa asidede na wo |
+| Ledger ƒe nɔnɔme si mewɔa ame mate ŋu akpɔ wo dometɔwo ƒe nɔnɔme ɖeɖe o | Nɔnɔme si me ame mate ŋu anya ɣaɣla gaɖoɖowo dometɔ ɖeka tso bubuwo ŋu o |
+
+## Biabiawo kple ŋuɖoɖowo
+
+<FaqItem q="Will this make my wallet sync faster?">
+Esia nye taɖodzinu. Sync ƒe ɣeyiɣi adzɔ kple wò dɔwɔwɔ, menye ɖoɖonu la ƒe lolome o. Womeɖo nu aɖeke ɖe mɔ̃ dzi haɖe o, eya ta xexlẽdzesi si wotsɔ kpɔe la meli be woagblɔ fifia o.
+</FaqItem>
+
+<FaqItem q="Do I need to do anything now?">
+Ao. Tachyon nye proposal. Ne wodze eŋu la, ava to mɔ̃ ƒe sewo trɔtrɔ me, kple nyatakaka si wotsɔna le mɔwɔwɔ me.
+</FaqItem>
+
+<FaqItem q="Does removing viewing keys mean losing the ability to share read access?">
+Proposal la ɖea ŋusẽ sia ɖa tso protocol si le gɔmedzedze la me, eye wòde eŋu ɖe gakotoku ƒe layer la me. Mɔ si dzi wòawɔ dɔ le agbe me la nye biabia siwo mewu o la dometɔ ɖeka.
+</FaqItem>
+
+<FaqItem q="Is my money at risk if Tachyon ships?">
+Woatsɔ Orchard upgrade alo turnstile aɖe ayɔ dɔwɔwɔ la, ewo eve siawo katã wotsɔ wɔ ale be asixɔxɔ la natrɔ le xexlẽɖoɖo si le amewo ƒe ŋkume me. [Ironwood](/zcash-tech/ironwood) ƒe axa la ɖe mɔ si dzi wozãa turnstile la gɔme.
+</FaqItem>
+
+## Axa siwo kpena ɖe eŋu
+
+- [Private Information Retrieval](/zcash-tech/private-information-retrieval) - mɔ bubu si doa gakotoku ƒe ŋuɖoɖo ƒe kuxi ma ŋu
+- [Zakura Node](/zcash-tech/zakura-node) - ɣaɣla dzesi ŋɔŋlɔ si Tachyon kple Valar Group tiame wɔ
+- [Ironwood](/zcash-tech/ironwood) - mɔ̃ ƒe sewo trɔtrɔ si va dɔ wɔ le July 2026, eye womekpɔ eŋu ɖe Tachyon kple zi geɖe o
+- [The Turnstile](/zcash-tech/the-turnstile) - mɔ si Tachyon ate ŋu azã ne woɖoe abe eya ŋutɔ ƒe gaƒuƒoƒo ene
+- [Post-Quantum Security](/zcash-tech/post-quantum-security) - protocol ƒe dɔ siwo le ɖe megbe wu
+- [How Zcash Is Organized](/start-here/how-zcash-is-organized) - ame siwo le dɔ sia wɔm kple mɔ si nuwo katã ƒe kpekpeɖeŋu kpɔa nɔnɔme le
+
+## Nudzraɖoɖowo
+
+- [Tachyon: Scaling Zcash with Oblivious Synchronization](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) - Sean Bowe, April 2, 2025, proposal gbãtɔ
+- [Tachyaction at a Distance](https://seanbowe.com/blog/tachyaction-at-a-distance/) - Sean Bowe, May 15, 2025, consensus kple protocol ƒe nya ɖeɖe
+- [Sean Bowe's blog](https://seanbowe.com/blog/) - afikae Tachyon ƒe nyagblɔɖiwo do go
+- [tachyon.z.cash](https://tachyon.z.cash/) - project la ƒe website
+- [CoinDesk, September 29, 2026](https://www.coindesk.com/tech/2026/09/29/zcash-s-faster-private-payment-code-is-being-rebuilt-for-its-bigger-scaling-plan) - Udon si wode ɖe Zakura Common me
+- [CoinDesk, November 6, 2026](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments) - NU7 wòva dɔ wɔ le mɔ̃ dzi

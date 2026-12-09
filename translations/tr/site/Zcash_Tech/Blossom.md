@@ -1,129 +1,122 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Blossom.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Blossom
 
-> Blossom, Zcash tarihinde ana ağda 653.600 numaralı blokta kullanıma sunuldu (11 Aralık 2019 UTC).
+Blossom, Zcash bloklarının yaklaşık iki kat daha hızlı gelmesini sağladı; ağın zaman içinde ürettiği ZEC miktarını değiştirmedi. Ana ağda 11 Aralık 2019'da (UTC), 653.600 numaralı blokta devreye alındı.
 
-Öğrenecekleriniz: Blossom, ağın zaman içinde oluşturduğu ZEC miktarını değiştirmeden Zcash blokların yaklaşık iki kat daha hızlı gelmesini nasıl sağladı.
-
-Blossom, bir Zcash [ağ yükseltmesidir](../start-here/network-upgrades). [ZIP 206](https://zips.z.cash/zip-0206) ile dağıtıldı ve temel konsensüs değişikliği [ZIP 208](https://zips.z.cash/zip-0208) içinde tanımlandı. Blossom bir ölçeklenebilirlik yükseltmesiydi: bloklar arasındaki hedef süreyi 150 saniyeden 75 saniyeye indirdi, böylece bloklar yaklaşık iki kat daha sık gelmeye başladı. Electric Coin Company, Blossom çalışmalarına öncülük etti ve duyurdu.
-
-Bu neden önemli? ZEC gönderdiğinizde ağın bunu bir blokta onaylamasını beklersiniz. Bloklar yavaş geliyorsa daha uzun beklersiniz. Blossom öncesinde yaklaşık her 150 saniyede bir yeni blok bekleniyordu. Blossom bu hedefi yarıya, 75 saniyeye indirdi; böylece onaylar daha erken gelir ve Zincir aynı süre içinde daha fazla işlem taşıyabilir. Bunu daha fazla ZEC oluşturmadan veya gelecekteki yarılanmaların zamanını değiştirmeden yaptı. (2026'nın Kasım ayında etkinleştirilen NU7, daha sonra [ZIP 218](https://zips.z.cash/zip-0218) kapsamında aynı yaklaşımı kullanarak hedefi tekrar 25 saniyeye indirdi.)
+> **Tarihsel kayıt.** Bu sayfa, Blossom'yı 11 Aralık 2019'da etkinleştiği zamanki hâliyle açıklar. Daha sonraki ağ yükseltmeleri bu kuralları değiştirmiş olabilir. Güncel durum için [Ağ Yükseltmeleri](/start-here/network-upgrades) sayfasına bakın.
 
 ## Kısaca
 
-- Blossom, Zcash'ın üçüncü ağ yükseltmesiydi; ana ağın 653.600 numaralı bloğunda etkinleştirildi (11 Aralık 2019 UTC). ZIP 206 ile dağıtıldı ve temel değişikliği ZIP 208'de tanımlandı.
-- Hedef blok aralığını 150 saniyeden 75 saniyeye indirdi: bloklar yaklaşık iki kat daha sık gelir; böylece ilk onaylar daha erken alınır ve işlem hacmi kabaca iki katına çıkar.
-- İhracın sabit kalması için blok başına ödülü yarıya indirdi ve yarılanma aralığını 840.000 bloktan 1.680.000 bloğa çıkardı.
-- Zaman birimi başına oluşturulan toplam ZEC ve gelecekteki yarılanmaların gerçek zamandaki tarihleri değişmedi.
-- Zorunlu, ikili bir değişiklikti: Zincirde kalmak için her düğümün yükseltme yapması gerekiyordu.
+| | Blossom öncesi | Blossom sonrası |
+|---|---|---|
+| **Bloklar arasındaki hedef süre** | 150 saniye | 75 saniye |
+| **Blok ödülü** | Tam ödül | Yarıya indirildi |
+| **Yarılanma aralığı** | 840.000 blok | 1.680.000 blok |
+| **Birim zamanda oluşturulan ZEC** | Değişmedi | Değişmedi |
 
-## Görsel benzetme
+Blossom, Zcash [ağ yükseltmesidir (network upgrade)](../start-here/network-upgrades) ve [ZIP 206](https://zips.z.cash/zip-0206) ile devreye alınmıştır. Başlıca konsensüs (consensus) değişikliği [ZIP 208](https://zips.z.cash/zip-0208)'de tanımlanmıştır. Electric Coin Company bu çalışmaya öncülük etmiş ve duyurusunu yapmıştır.
 
-Blossom, sefer sıklığını ikiye katlayan bir otobüs ağı gibidir. Otobüsler artık her 150 saniyede bir yerine 75 saniyede bir gelir; bu nedenle yarı süre beklersiniz (daha hızlı onaylar) ve ağ iki kat yolcu taşır (işlem hacmi). Şoför maaş toplamını aynı tutmak için her şoförün sefer başına aldığı ücret yarıya indirilir; toplam maaş harcaması aynıdır, yalnızca iki kat daha fazla sefer üzerinden ödenir.
+## Neden önemli?
 
+ZEC gönderdiğinizde, işlemin onaylanması için bir blok beklersiniz. Blossom, ilk onay için beklenen süreyi yarıya indirdi ve Zincir'in aynı sürede daha fazla işlem taşımasını sağladı. Bunu daha fazla ZEC oluşturmadan ve gelecekteki yarılanmaların zamanlamasını değiştirmeden yaptı.
 
 ## Daha hızlı bloklar
 
-Blossom temel değişikliği basittir. Zcash hedef blok aralığı, yani ağın bir blok ile sonraki blok arasında hedeflediği süre, 150 saniyeden 75 saniyeye düştü ([ZIP 208](https://zips.z.cash/zip-0208)). Bloklar iş kanıtıyla bulunur, dolayısıyla aralarındaki gerçek süre değişkenlik gösterir; ancak ağ artık her 150 saniyede bir yerine yaklaşık her 75 saniyede bir blok hedefler.
+Blok hedef aralığı, ağın bir blok ile sonraki blok arasında hedeflediği süredir. Blossom bu süreyi 150 saniyeden 75 saniyeye düşürdü ([ZIP 208](https://zips.z.cash/zip-0208)). Bloklar iş kanıtı (proof of work) ile bulunur, bu nedenle gerçek aralık değişkenlik gösterir; ancak artık hedef yaklaşık her 75 saniyede bir bloktur.
 
 Bunun iki sonucu vardır:
 
-1. Bloklar yaklaşık iki kat daha sık gelir; böylece Zincir zaman birimi başına kabaca iki kat işlem taşıyabilir.
-2. Sonraki bloğu daha az beklediğiniz için işleminiz ilk onayını daha erken alır.
+1. **Daha fazla kapasite.** Bloklar yaklaşık iki kat daha sık gelir, bu nedenle Zincir birim zamanda yaklaşık iki kat fazla işlem taşıyabilir.
+2. **İlk onay daha hızlı gelir.** Sonraki blok için o kadar uzun süre beklemezsiniz.
 
-![Blossom'dan önce blok hedefi 150 saniyeydi; onaylar daha yavaş ve kapasite daha düşüktü. Blossom'dan sonra hedef 75 saniyedir; onaylar daha hızlı ve kapasite yaklaşık iki katıdır](/content-images/blossom-block-spacing-50b6bfbacc.webp)
+![Before Blossom the block target was 150 seconds with slower confirmations and lower throughput. After Blossom the target is 75 seconds with faster confirmations and roughly double the throughput](/content-images/blossom-block-spacing-50b6bfbacc.webp)
 
-## İhracı sabit tutmak
+## İhracın sabit tutulması
 
-Daha hızlı bloklar bir soru doğurur. Zcash iki kat fazla blok oluşturup her blokta aynı ödülü vermeye devam etseydi ağ ZEC iki kat daha hızlı oluştururdu. Blossom bunu önler. Blok başına verilen ödülü yarıya indirdi ve blok ödülü yarılanma aralığını 840.000 bloktan 1.680.000 bloğa çıkardı ([ZIP 208](https://zips.z.cash/zip-0208)). İki kat fazla bloktan her birinin yarı ödül vermesi, zaman birimi başına oluşturulan ZEC miktarını aynı tutar. Toplam arz planı ve gerçek zamanla ölçülen gelecekteki yarılanmaların tarihleri değişmedi.
+Daha hızlı bloklar bir soruyu gündeme getirir: Zcash iki kat fazla blok üretse ve her blokta hâlâ aynı ödül ödenseydi, ağ ZEC iki kat daha hızlı oluştururdu. Blossom bunu iki adımda önler:
 
-![Blossom ihracatı nasıl sabit tutar: 75 saniyelik bloklar iki kat daha sık gelir, blok başına ödül yarıya iner ve yarılanma aralığı iki katına çıkar; böylece zaman içindeki toplam emisyon aynı kalır](/content-images/blossom-emission-balance-f2443e29ab.webp)
+1. Her blok için ödenen ödülü **yarıya indirdi**.
+2. Yarılanma aralığını 840.000 bloktan 1.680.000 bloğa **çıkardı** ([ZIP 208](https://zips.z.cash/zip-0208)).
+
+İki kat fazla bloktan, her biri yarı miktarda ödül ödediğinde, birim zamanda aynı ZEC miktarı elde edilir. Arz takvimi ve gerçek zaman cinsinden gelecekteki yarılanmaların zamanlaması değişmedi.
+
+![How Blossom keeps issuance steady: 75 second blocks arrive twice as often, the per-block reward is halved, the halving interval is doubled, so total emission over time stays the same](/content-images/blossom-emission-balance-f2443e29ab.webp)
 
 ## Zorunlu bir yükseltme
 
-Blossom ikili bir konsensüs değişikliğiydi; yani her düğümün Zinciri takip etmeyi sürdürmek için yükseltme yapması gerekiyordu ([ZIP 206](https://zips.z.cash/zip-0206)). Eşitlemeyi sürdürmek isteyen bir düğüm işletmecisi için isteğe bağlı değildi. Blossom ana ağın 653.600 numaralı bloğunda etkinleştirildi ve kendi konsensüs dal kimliğini taşır; bu etiket, düğümlerin ve işlemlerin Blossom kurallarını kullandıklarını doğrulamasını sağlar. Yükseltmede Zcash'ın standart ağ yükseltme mekanizması kullanıldı ([ZIP 200](https://zips.z.cash/zip-0200)).
+Blossom, iki taraflı bir konsensüs değişikliğiydi; bu nedenle her düğümün Zincir'i izlemeye devam edebilmesi için yükseltme yapması gerekiyordu ([ZIP 206](https://zips.z.cash/zip-0206)). 653.600 numaralı blokta etkinleşti ve kendi konsensüs dal kimliğini taşır. Bu etiket, düğümlerin ve işlemlerin Blossom kurallarına uyduklarını doğrulamasını sağlar. Zcash'ın standart ağ yükseltme mekanizmasını kullandı ([ZIP 200](https://zips.z.cash/zip-0200)).
 
-## Blossom nereye oturuyor?
+## Blossom'ın yeri
 
-Blossom, Zcash'ın üçüncü ağ yükseltmesiydi. Overwinter ve Sapling yükseltmelerinden sonra, Heartwood ve Canopy yükseltmelerinden önce geldi. Zcash'ın korumalı kriptografisini baştan ele alan Sapling'ın aksine Blossom, ölçek ve hıza odaklandı. Temel amacı yeni gizlilik özellikleri eklemek değil, blok zamanlamasını değiştirmekti.
-
-## Sık Yapılan Hatalar
-
-- **Daha hızlı blokların daha fazla ZEC anlamına geldiğini düşünmek.** Blok başına ödülün yarıya indirilip blok hızının ikiye katlanması, zaman birimi başına ihracı tam olarak aynı tutar.
-- **Yarılanmaların gerçek zamanda daha erken gerçekleştiğini varsaymak.** Yarılanma aralığı 840.000 bloktan 1.680.000 bloğa çıkarıldı; bu nedenle yarılanma tarihleri gerçek zamanda değişmedi.
-- **“75 saniye” ifadesini garanti olarak yorumlamak.** Bu bir iş kanıtı hedefidir; bloklar arasındaki gerçek süreler bu hedefin çevresinde değişkenlik gösterir.
-- **Blossom yükseltmesini bir gizlilik yükseltmesi olarak görmek.** Amacı blok zamanlaması ve ölçekti; Sapling'ın aksine hiçbir kriptografik değişiklik yapmadı.
-- **Düğüm işletmecilerinin bu yükseltmeyi atlayabileceğini düşünmek.** Blossom ikili bir konsensüs değişikliğiydi; yükseltilmemiş bir düğüm ağdan ayrılarak farklı bir dala geçer.
-
+Blossom, Zcash'ın Overwinter ve Sapling'den sonra, Heartwood ve Canopy'ten önce gelen üçüncü ağ yükseltmesiydi. Sapling, korumalı kriptografiyi yeniden düzenledi. Blossom ölçek ve hızla ilgiliydi; yeni gizlilik özellikleri eklemedi.
 
 ## Sözlük
 
 | Terim | Sade dille anlamı |
 |---|---|
-| Block target spacing | Ağın bir blok ile sonraki blok arasında hedeflediği süre |
-| Block reward | Her blok madencilikle çıkarıldığında oluşturulan ve dağıtılan yeni ZEC |
-| Halving interval | Blok ödülünün her yarılanması arasında geçen blok sayısı |
-| Consensus branch id | Bir düğümün veya işlemin hangi ağ kuralları kümesini izlediğini belirten etiket |
-| Bilateral consensus change | Ağda kalmak için her düğümün benimsemesi gereken bir kural değişikliği |
-| Network upgrade (NU) | Zcash'ın belirli bir blok yüksekliğinde etkinleştirilen konsensüs kurallarında yapılan koordineli değişiklik |
+| Blok hedef aralığı | Ağın bir blok ile sonraki blok arasında hedeflediği süre |
+| Blok ödülü | Her blok madencilik yoluyla çıkarıldığında oluşturulan ve ödenen yeni ZEC |
+| Yarılanma aralığı | Blok ödülünün her yarılanması arasında geçen blok sayısı |
+| Konsensüs dal kimliği | Bir düğümün veya işlemin hangi ağ kuralları kümesini izlediğini belirten etiket |
+| İki taraflı konsensüs değişikliği | Ağda kalmak için her düğümün uygulaması gereken kural değişikliği |
+| Ağ yükseltmesi (NU) | Belirli bir blok yüksekliğinde etkinleştirilen, Zcash'ın konsensüs kurallarında eşgüdümlü değişiklik |
 
-## SSS
+## Sık sorulan sorular
 
-Blossom mevcut ZEC miktarını veya yarılanmaların ne zaman gerçekleşeceğini değiştirir mi? Hayır. Blok başına ödül yarıya indirilirken yarılanma aralığı aynı anda ikiye katlandı; bu nedenle zaman birimi başına oluşturulan ZEC miktarı ve gelecekteki yarılanmaların zamanlaması aynı kaldı.
+<FaqItem q="Does Blossom change how much ZEC exists or when halvings happen?">
 
-Blossom ZEC bakiyemi veya gizliliğimi değiştirir mi? Hayır. Blossom, blok zamanlamasını ve ödül hesaplamasını değiştirdi. Bakiyelerinize veya korumalı işlemlerinize dokunmadı.
+Hayır. Blok başına ödül yarıya indirilirken yarılanma aralığı aynı anda iki katına çıkarıldı; böylece birim zamanda oluşturulan ZEC miktarı ve gelecekteki yarılanmaların zamanlaması aynı kaldı.
 
-75 saniye gerçekte ne anlama gelir? Bu bir hedeftir, garanti değildir. Bloklar iş kanıtıyla bulunduğundan bloklar arasındaki gerçek süre değişkenlik gösterir. Ağ, her 150 saniyede bir yerine yaklaşık her 75 saniyede bir blok hedefler.
+</FaqItem>
 
-Blossom etkinleştirildiğinde bir şey yapmam gerekiyor muydu? Tam düğüm çalıştırıyorsanız, Blossom zorunlu olduğundan onu yükseltmeniz gerekiyordu. Cüzdan kullanıyorsanız yeni kuralları destekleyen bir sürüm kullanmanız gerekiyordu.
+<FaqItem q="Does Blossom change my ZEC or my privacy?">
 
-Blok ödülünü neden yarıya indirmek gerekiyordu? Çünkü bloklar artık iki kat daha hızlı gelir. Blok başına ödülü yarıya indirmek, ağın ZEC iki kat daha hızlı oluşturmasını önler.
+Hayır. Blossom, blokların zamanlamasını ve ödül hesabını değiştirdi. Bakiyelerinize veya korumalı işlemlerinize dokunmadı.
 
-Blossom ne zaman etkinleştirildi? Ana ağın 653.600 numaralı bloğunda, 11 Aralık 2019 UTC tarihinde.
+</FaqItem>
 
-## Anlayıp anlamadığınızı sınayın
+<FaqItem q="What does 75 seconds actually mean?">
 
-Blossom, Zcash blokların yaklaşık iki kat daha sık gelmesini sağladı. Bu, yeni ZEC oluşturulma hızını neden iki katına çıkarmadı?
+Bu bir hedeftir, garanti değildir. Bloklar iş kanıtı ile bulunur; bu nedenle bloklar arasındaki gerçek süre değişkenlik gösterir. Ağ, her 150 saniyede bir blok yerine yaklaşık her 75 saniyede bir blok hedefler.
 
-<details>
-<summary>Yanıt</summary>
+</FaqItem>
 
-Çünkü Blossom blok başına verilen ödülü de yarıya indirdi ve yarılanma aralığını 840.000 bloktan 1.680.000 bloğa çıkardı. İki kat fazla bloktan her birinin yarı ödül vermesi, zaman birimi başına aynı miktarda ZEC oluşturulması demektir; dolayısıyla gerçek zamanla ölçülen ihraç planı değişmedi.
-</details>
+<FaqItem q="Did I have to do anything when Blossom activated?">
 
-### Kaynaklar
+Tam düğüm çalıştırıyorsanız, Blossom zorunlu olduğu için düğümünüzü yükseltmeniz gerekiyordu. Cüzdan kullanıyorsanız, yeni kuralları destekleyen bir sürüme ihtiyacınız vardı.
 
-[ZIP 208: Daha Kısa Hedef Blok Aralığı](https://zips.z.cash/zip-0208)
+</FaqItem>
 
-[ZIP 206: Blossom Ağ Yükseltmesinin Dağıtımı](https://zips.z.cash/zip-0206)
+<FaqItem q="Why halve the block reward at all?">
 
-[Blossom Ağ Yükseltmesi](https://z.cash/upgrade/blossom/)
+Çünkü bloklar artık iki kat daha hızlı geliyor. Blok başına ödülü yarıya indirmek, ağın ZEC iki kat daha hızlı oluşturmasını önler.
 
-[Blossom Yükseltmesi Hızı, Ölçeklenebilirliği ve Kapasiteyi Artırıyor (Electric Coin Company)](https://electriccoin.co/blog/blossom-upgrade-improves-speed-scalability-capacity/)
+</FaqItem>
 
-### Ayrıca bakınız
+## Bilginizi sınayın
 
-[Zcash Ağ Yükseltmeleri](../start-here/network-upgrades)
+**Blossom, Zcash blokların yaklaşık iki kat daha sık gelmesini sağladı. Bu, yeni ZEC oluşturulma hızını neden iki katına çıkarmadı?**
 
-[Zcash Para Politikası](../start-here/zcash-monetary-policy)
+Çünkü Blossom, blok başına ödenen ödülü de yarıya indirirken yarılanma aralığını iki katına çıkardı. İki kat fazla bloktan, her biri yarı miktarda ödül ödediğinde, birim zamanda aynı miktarda ZEC elde edilir.
 
-[ZEC ve Zcash](../start-here/what-is-zec-and-zcash) nedir?
+## Kaynaklar
 
-[Tam Düğümler](../zcash-tech/full-nodes)
+- [ZIP 208: Daha Kısa Blok Hedef Aralığı](https://zips.z.cash/zip-0208)
+- [ZIP 206: Blossom Ağ Yükseltmesinin Devreye Alınması](https://zips.z.cash/zip-0206)
+- [Blossom Ağ Yükseltmesi](https://z.cash/upgrade/blossom/)
+- [Blossom Yükseltme Hızı, Ölçeklenebilirliği ve Kapasiteyi Artırıyor (Electric Coin Company)](https://electriccoin.co/blog/blossom-upgrade-improves-speed-scalability-capacity/)
 
-[NU6.1](../zcash-tech/nu6-1)
+## Ayrıca bakınız
+
+- [Zcash Ağ Yükseltmeleri](../start-here/network-upgrades)
+- [Zcash Para Politikası](../start-here/zcash-monetary-policy)
+- [ZEC nedir ve Zcash](../start-here/what-is-zec-and-zcash)
+- [Tam Düğümler](../zcash-tech/full-nodes)
+- [NU6.1](../zcash-tech/nu6-1)
 
 ---
-
-## İlgili Sayfalar
-
-- [Sapling](./Sapling.md) — önceki yükseltme (kriptografi, zamanlama değil)
-- [Heartwood](./Heartwood.md) — serideki sonraki yükseltme
-- [Tam Düğümler](./Full_Nodes.md) — zorunlu yükseltmeler sırasında düğüm çalıştırmanın neleri içerdiği
-- [Ağ Yükseltmeleri dizini](../start-here/network-upgrades) — tüm yükseltmelerin zaman çizelgesi
-
 
 Seri: [Ağ Yükseltmeleri dizini](../start-here/network-upgrades) · Önceki: [Sapling](../zcash-tech/sapling) · Sonraki: [Heartwood](../zcash-tech/heartwood)
