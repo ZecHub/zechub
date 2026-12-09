@@ -7944,7 +7944,7 @@
       "src_commit": "861d6584cc8095af8af59e1f11508992e35f7c40",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+panos-b3",
+      "tool": "codex/gpt-5.6-terra+handfix+panos-b3+merge-restore",
       "edited": false
     },
     "Privacy_Tools/GrapheneOS.md": {
@@ -8016,7 +8016,7 @@
       "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+merge-restore",
       "edited": false
     },
     "Privacy_Tools/Web_Browsers.md": {
@@ -8760,7 +8760,7 @@
       "src_commit": "861d6584cc8095af8af59e1f11508992e35f7c40",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+panos-b3",
+      "tool": "codex/gpt-5.6-terra+panos-b3+merge-restore",
       "edited": false
     },
     "Zcash_Organizations/Shielded_Labs.md": {
@@ -8824,7 +8824,7 @@
       "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+merge-restore",
       "edited": false
     },
     "Zcash_Organizations/Zingo_Labs.md": {
@@ -9064,7 +9064,7 @@
       "src_commit": "97bbf7f1d571bc72c53b245c260d9610f2082695",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+merge-restore",
       "edited": false
     },
     "Zcash_Tech/Shielded_Coinholder_Voting.md": {
@@ -9080,7 +9080,7 @@
       "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+merge-restore",
       "edited": false
     },
     "Zcash_Tech/Sprout.md": {
@@ -9529,7 +9529,7 @@
       "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix+protectedterms-repair",
+      "tool": "codex/gpt-5.6-terra+termfix+protectedterms-repair+merge-restore",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -9665,7 +9665,7 @@
       "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+merge-restore",
       "edited": false
     },
     "guides/ShapeShift_Zcash.md": {
