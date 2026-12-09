@@ -10011,10 +10011,10 @@
     },
     "Privacy_Tools/Secure_Messengers.md": {
       "src": "sha256:02bebe376d2d8c9fbd4553e71c07155c450100d2b75cce2ddcc3351d1100aa0f",
-      "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
+      "src_commit": "9ad2a75e932d44c0bd25b91a9b4431288c1fe149",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+merge-restore",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -10046,10 +10046,10 @@
     },
     "Privacy_Tools/Web_Browsers.md": {
       "src": "sha256:38e97f7615b63b92fc2623abe9d40dd9543f86216cf97a7c9a701219f8bbca9c",
-      "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
+      "src_commit": "7c06a8057f284ac6fedc8bb647362c3bdad49fd2",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+merge-restore",
       "edited": false
     },
     "Research/Dash_Zcash_Orchard_Integration.md": {
@@ -10239,10 +10239,10 @@
     },
     "Start_Here/Fungibility_Explained_Simply.md": {
       "src": "sha256:8db43305653612356792e3560f77aa0e56fc69bd92c2e00f8d6f18e2167f138e",
-      "src_commit": "2fd9d810921554801c404604ade13c6700d89528",
+      "src_commit": "9debe7e2edf8e0ac9e064596c8c71f83294fd328",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+termfix",
+      "tool": "codex/openai/gpt-6-luna+termfix+merge-restore",
       "edited": false
     },
     "Start_Here/How_Zcash_Is_Organized.md": {
@@ -10932,10 +10932,10 @@
     },
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src_commit": "3a98543a2fe7a79cd00f97fa955bd3c6d45cf9d1",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+merge-restore",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -11640,10 +11640,10 @@
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
       "src": "sha256:0fb3f7f53611a8a0c1da52d5d412c9f222628f7d588b13a6bf1c6f8b3a6ba7a2",
-      "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
+      "src_commit": "1ce2f3dfeb49c87aff3d4dffa9e9ccd991c3d45c",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+merge-restore",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
