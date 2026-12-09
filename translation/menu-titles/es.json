@@ -124,6 +124,7 @@
   "Zcash_Tech/Detecting_Shielded_Payments.md": "Detección de pagos blindados: cuánto cuesta escanear",
   "Zcash_Tech/Equihash.md": "Equihash",
   "Zcash_Tech/FROST.md": "FROST",
+  "Zcash_Tech/FROST_Escrow.md": "FROST Escrow 2 de 3",
   "Zcash_Tech/FROST_Threshold_Custody.md": "FROST y custodia con umbral para ZEC blindado",
   "Zcash_Tech/Full_Nodes.md": "Nodos completos",
   "Zcash_Tech/Halo.md": "Halo",

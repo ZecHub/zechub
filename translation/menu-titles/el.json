@@ -123,6 +123,7 @@
   "Zcash_Tech/Detecting_Shielded_Payments.md": "Εντοπισμός θωρακισμένων πληρωμών: πόσο κοστίζει η σάρωση",
   "Zcash_Tech/Equihash.md": "Equihash",
   "Zcash_Tech/FROST.md": "FROST",
+  "Zcash_Tech/FROST_Escrow.md": "FROST Μεσεγγύηση 2-of-3",
   "Zcash_Tech/FROST_Threshold_Custody.md": "FROST και custody κατωφλίου για θωρακισμένα ZEC",
   "Zcash_Tech/Full_Nodes.md": "Πλήρεις κόμβοι",
   "Zcash_Tech/Halo.md": "Halo",
