@@ -2,98 +2,57 @@
 
 # Messaggistica sicura
 
-## In breve
+Un'app di messaggistica sicura fa sì che il contenuto di una conversazione sia leggibile solo dalle persone che vi partecipano. Questa pagina spiega cosa ti offre la crittografia end-to-end (E2EE), quali sono i suoi limiti e quattro modi per inviare messaggi in privato, incluso l'invio di messaggi crittografati con Zcash stesso.
 
-* La crittografia end-to-end (E2EE) significa che solo il mittente e il destinatario possono leggere un messaggio. Il fornitore dell'app non può leggerlo.
-* L'E2EE protegge la privacy, mantiene i dati al sicuro durante il trasferimento e quando sono archiviati e dà agli utenti il controllo sulle proprie informazioni.
-* Questa pagina tratta i memo crittografati di Zcash, Signal, BisonRelay e Session. Ognuno nasconde una quantità diversa di metadati.
-* Signal e iMessage hanno aggiunto uno scambio di chiavi post-quantistico per difendersi dagli attacchi "raccogli ora, decifra dopo".
-* Un memo di Zcash viaggia all'interno di un pagamento schermato: fino a 512 byte per output schermato, consegnato quando la transazione viene confermata e il portafoglio del destinatario si sincronizza.
+## Cosa fa la crittografia end-to-end
 
-## Spiegazione di base
+Con la E2EE, i messaggi vengono crittografati sul dispositivo del mittente e decrittografati solo su quello del destinatario. Il fornitore dell'app e chiunque osservi la rete possono trasportare il messaggio, ma non leggerlo.
 
-### Crittografia end-to-end
+- **Privacy.** Solo il destinatario previsto può leggere il contenuto, nemmeno l'azienda che gestisce il servizio.
+- **Sicurezza.** I dati intercettati restano illeggibili durante il trasferimento e sui server del fornitore, a meno che qualcuno non abbia le chiavi.
+- **Controllo.** Decidi tu chi detiene i tuoi messaggi, file e chiavi.
 
-Nel contesto della messaggistica sicura, la crittografia end-to-end è un metodo di sicurezza che mantiene protetta una conversazione. Mentre i messaggi viaggiano da un dispositivo all'altro, nessuno, compresa l'app di comunicazione da cui invii il messaggio e le terze parti, può leggere i messaggi idonei. Inoltre, molti fornitori di servizi di messaggistica innovativi e importanti come Facebook, WhatsApp e Zoom usano già la tecnologia di crittografia end-to-end.
+> **Conosci i limiti.** La E2EE protegge il contenuto, non tutto ciò che lo circonda. A seconda dell'app, il fornitore potrebbe comunque vedere chi parla con chi, quando e da dove. Inoltre, non protegge un telefono già compromesso né i messaggi salvati in un backup non protetto. Scegli un'app in base a ciò che nasconde, non solo perché viene definita "crittografata".
 
-### Perché l'E2EE è necessaria?
+## Confronto tra le opzioni
 
-La tecnologia di crittografia end-to-end offre grandi vantaggi e svolge un ruolo fondamentale nelle situazioni in cui è necessaria la sicurezza dei dati, tra cui i settori finanziario, delle comunicazioni e sanitario. Consente alle organizzazioni di rispettare facilmente le normative e le leggi sulla privacy e sulla sicurezza dei dati.
+| Opzione | Account necessario | Ideale per | Da sapere |
+| --- | --- | --- | --- |
+| Memo crittografati di Zcash | Un portafoglio Zcash | Brevi note private inviate con un pagamento schermato | 512 byte per transazione, commissione ridotta, la consegna richiede almeno un blocco |
+| Signal | Numero di telefono per registrarsi | Chat e chiamate private di tutti i giorni | Gratuito; i nomi utente ti permettono di evitare di condividere il tuo numero con i contatti |
+| Bison Relay | Nessuno | Messaggistica senza account, con metadati ridotti al minimo | Ogni messaggio viene pagato singolarmente tramite la rete Lightning di Decred |
+| Session | Nessuno (né telefono né email) | Chat con metadati ridotti al minimo e onion routing | Problemi di finanziamento nel 2026; leggi la nota qui sotto |
 
-**Privacy dei dati**: con la crittografia end-to-end, solo il destinatario previsto di un messaggio o di un dato può accedervi e decifrarlo. Ciò significa che nemmeno il fornitore del servizio di messaggistica, come Facebook e WhatsApp, può leggere il contenuto. Questo elevato livello di privacy dei dati è importante per gli utenti e le organizzazioni che non vogliono divulgare informazioni sensibili, come transazioni finanziarie, comunicazioni aziendali o chat private esposte ad accessi non autorizzati.
+## Memo crittografati di Zcash
 
-**Sicurezza dei dati**: questo elevato livello di protezione permette di proteggere i dati da potenziali violazioni anche mentre sono in transito o archiviati.
-Quando viaggiano attraverso server o Internet, i dati sono esposti a molti fattori che li rendono vulnerabili all'intercettazione da parte di utenti non autorizzati, come gli hacker. Con la crittografia end-to-end, i dati trasmessi possono essere intercettati, ma restano illeggibili finché il mittente o il destinatario non possiede la chiave di crittografia. Questo potrebbe ridurre il rischio di violazioni dei dati, mantenendo al sicuro le comunicazioni individuali e delle organizzazioni.
-
-**Fiducia e controllo degli utenti**: con la crittografia end-to-end, individui e organizzazioni possono comunicare liberamente perché sanno che i loro messaggi, file e altre informazioni sensibili sono al sicuro da accessi non autorizzati. Inoltre, la tecnologia aiuta a proteggere individui e organizzazioni dalle ingerenze e dalla sorveglianza dei governi.
-
-### Protezione post-quantistica
-
-Un computer quantistico abbastanza potente potrebbe violare lo scambio di chiavi usato oggi dalla maggior parte delle app di messaggistica. Gli aggressori possono salvare ora i messaggi crittografati e aspettare quel giorno. Questo rischio è chiamato "raccogli ora, decifra dopo".
-
-I team che sviluppano app di messaggistica hanno iniziato ad aggiungere la crittografia post-quantistica ai metodi classici. Signal ha aggiunto l'handshake [PQXDH](https://signal.org/blog/pqxdh/) nel 2023. A ottobre 2025 ha aggiunto [Sparse Post Quantum Ratchet (SPQR)](https://signal.org/blog/spqr/), che opera insieme al Double Ratchet esistente. Insieme formano il Triple Ratchet, così un messaggio resta protetto anche se uno dei due livelli viene violato. Apple ha aggiunto [PQ3](https://security.apple.com/blog/imessage-pq3/) a iMessage in iOS 17.4.
-
-I memo di Zcash affrontano la stessa questione. I testi cifrati delle note schermate sono pubblici sulla chain. Chi conosce anche l'indirizzo del destinatario potrebbe salvarli ora e provare a decifrarli in seguito. [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum) spiega cosa è protetto oggi e su cosa si sta lavorando.
-
-### Alcune app di messaggistica sicura popolari
-
-**Memo crittografati di Zcash**
-
-I portafogli di Zcash che supportano i memo schermati permettono agli utenti di allegare messaggi crittografati ai pagamenti schermati. Ogni output schermato ha un proprio campo memo di 512 byte; non si tratta di un unico limite di 512 byte per l'intera transazione. Consulta [Memos](/using-zcash/memos) per conoscere il formato del testo e il supporto dei portafogli. Le commissioni di transazione si pagano in ZEC e [ZIP 317](https://zips.z.cash/zip-0317) definisce una commissione standard che dipende dalla complessità della transazione. Anche il costo in dollari statunitensi varia in base al tasso di cambio di ZEC, quindi non è garantito che la commissione sia inferiore a 1 centesimi di dollaro. Controlla la commissione indicata dal portafoglio prima di inviare. La consegna del messaggio dipende dalla propagazione della transazione, dalla politica di conferma e dalla sincronizzazione del portafoglio del destinatario: non è una chat istantanea.
-
-Prova: https://z.cash/wallets 
+I portafogli desktop e mobile Zcash possono inviare un messaggio crittografato insieme a una transazione schermata. Il memo può essere lungo fino a 512 byte e la commissione è inferiore a un centesimo di dollaro. A causa del modo in cui vengono rilevate le transazioni schermate e della frequenza con cui vengono prodotti i blocchi, un messaggio può impiegare un minuto o più per arrivare.
 
 ![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-**App Signal**
+Ottieni un portafoglio su [z.cash/wallets](https://z.cash/wallets).
+
+## Signal
+
+Signal è un'app di messaggistica gratuita e facile da usare, con crittografia end-to-end. Non richiede alcuna esperienza precedente ed è una buona scelta predefinita per la maggior parte delle persone che vogliono chat e chiamate private.
 
 ![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Signal è un'app di messaggistica privata sicura che offre un livello elevato di privacy dei dati. L'app di messaggistica privata Signal è gratuita e facile da usare: non serve alcuna esperienza precedente. L'app Signal usa la crittografia end-to-end per garantire che le tue comunicazioni siano completamente private. Chiunque voglia inviare messaggi privati in modo sicuro dovrebbe valutare l'uso di Signal, perché riduce notevolmente sia le vulnerabilità di cybersecurity sia l'impronta dei dati.
+[Scarica Signal](https://signal.org/download/)
 
-Prova: [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+Bison Relay è stato lanciato nel 2022 e non richiede account. Ogni messaggio inviato e ricevuto viene pagato singolarmente tramite la rete Lightning di Decred. L'obiettivo è eliminare gli account, ridurre al minimo i metadati e rendere più difficile la censura.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-L'app Bison Relay ha debuttato nel 2022. Bison Relay non richiede che gli utenti abbiano un account: incredibile! Qui ogni messaggio inviato e ricevuto viene pagato singolarmente sulla rete Decred Lightning. L'app serve a eliminare del tutto la necessità di account, riducendo al minimo i metadati. Inoltre, Bison Relay ha messo fine ai metodi di censura più comuni.
+[Scarica Bison Relay](https://bisonrelay.org/download)
 
-Prova: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**App Session**
+Session è un'app di messaggistica con crittografia end-to-end, progettata per ridurre al minimo i metadati sensibili. Crei un account senza numero di telefono né indirizzo email e i messaggi viaggiano attraverso una rete con onion routing, così nessun server centrale vede il tuo indirizzo IP insieme ai tuoi messaggi.
 
 ![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Se ancora non sai cos'è l'app Session, non preoccuparti! Ecco una breve panoramica: Session è una delle app di messaggistica con crittografia end-to-end in competizione tra loro. L'app è stata creata per ridurre al minimo i metadati sensibili. È pensata per chi vuole privacy assoluta e libertà da qualsiasi forma di sorveglianza. Con l'app Session puoi creare un account senza numero di telefono o indirizzo email, il che significa che sei completamente anonimo. Puoi inviare messaggi in sicurezza attraverso la sua rete senza lasciare tracce, quindi non c'è nulla da divulgare.
+> **Stato.** Nell'aprile 2026 la Session Technology Foundation ha dichiarato che il personale retribuito aveva smesso di lavorare e che le donazioni avrebbero coperto solo i servizi essenziali fino all'8 luglio 2026, lasciando ai volontari il compito di mantenere l'app ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). Nell'ottobre 2026 ha pubblicato le specifiche del Protocol v2, che aggiungono la segretezza in avanti e la crittografia post-quantistica, ma la versione 2 non era ancora stata distribuita completamente ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Verifica lo stato attuale del progetto prima di farci affidamento.
 
-Prova: [https://getsession.org](https://getsession.org)
-
-### Riepilogo
-
-La crittografia end-to-end è importante perché rafforza la protezione della privacy e la sicurezza dei dati e permette agli utenti di mantenere il pieno controllo sulle proprie informazioni mentre viaggiano attraverso reti e dispositivi, affrontando così questioni cruciali dell'era digitale.
-
-## Esempio / analogia
-
-Una normale app di messaggistica funziona come una cartolina. Ogni ufficio postale lungo il percorso può leggerla. Un'app di messaggistica con crittografia end-to-end funziona come una scatola chiusa a chiave, e solo il destinatario possiede la chiave. L'ufficio postale trasporta la scatola, ma non può aprirla.
-
-La protezione post-quantistica aggiunge una seconda serratura di un tipo nuovo. Per aprire la scatola, un ladro deve forzare entrambe le serrature.
-
-Un memo di Zcash è una nota inserita nella scatola chiusa a chiave di un pagamento schermato.
-
-## Errori comuni
-
-- **Considerare l'E2EE sinonimo di anonimato completo.** L'E2EE nasconde il contenuto di un messaggio. A seconda dell'app, metadati come chi parla con chi e quando possono restare visibili. Session e BisonRelay sono state progettate per ridurli.
-- **Usare i memo di Zcash come chat istantanea.** Un memo arriva dopo che la transazione si è propagata ed è stata confermata e dopo che il portafoglio del destinatario si è sincronizzato.
-- **Contare un memo per transazione.** Ogni output schermato ha un proprio campo memo di 512 byte.
-- **Aspettarsi un memo con un pagamento trasparente.** I memo viaggiano con gli output schermati. Invia a un indirizzo schermato o unificato.
-- **Interpretare "post-quantistico" come "pronto".** I livelli post-quantistici di Signal proteggono le chiavi dei messaggi. I testi cifrati schermati di Zcash sulla chain non sono ancora post-quantistici. Consulta [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum).
-
-## Pagine correlate
-
-- [Memos](/using-zcash/memos): formato del testo e supporto dei portafogli per i memo di Zcash.
-- [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum): quali attacchi quantistici Zcash è in grado di contrastare oggi.
-- [Post-Quantum Security](/zcash-tech/post-quantum-security): come funziona il rischio quantistico e come Zcash si prepara ad affrontarlo.
-- [PGP Encryption](/privacy-tools/pgp-encryption): email crittografate con le tue chiavi.
-- [Tor e I2P](/privacy-tools/tor-and-i2p): nascondono il tuo indirizzo IP e i metadati di rete.
-- [Web Browsers](/privacy-tools/web-browsers): browser incentrati sulla privacy e HTTPS post-quantistico.
+[Scarica Session](https://getsession.org)

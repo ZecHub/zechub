@@ -2,64 +2,47 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash ƒe Ŋgɔyiyi Gadzraɖoƒe
+# Zcash Ɖoɖo ƒe Ga (Development Fund)
 
-## Kpuie ko (TL;DR)
+## TL;DR
 
-- Zcash xea fe na eƒe ŋutɔ ƒe ŋgɔyiyi tso gaɖoɖowo ƒuƒoƒe ƒe fetuwo me, eya ta eƒe tulawo mekpɔa ŋu ɖe gadolala siwo tso gotagome la ŋu o
-- Egbea la, gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe ƒe 8% yina na Zcash Community Grants, eye 12% yina na gadzraɖoƒe si ga tɔwo (coin holders) kpɔa dzi. Nukulawo (miners) xɔa susɔea
-- Gakpekpeɖeŋu sia trɔ le fetu ƒe afãmama (halving) ɖesiaɖe me: gɔmeɖolawo ƒe fetu (founders' reward) le gɔmedzedzea me, Ŋgɔyiyi Gadzraɖoƒe (Development Fund) tso 2020, gadaka si wotu (lockbox) tso 2024, eye ga tɔwo ƒe dzikpɔkpɔ tso November 2025
-- Ga tɔwo daa akɔ tso ale si woazã 12% gadzraɖoƒea ŋu. Zcash Community Grants ŋutɔ tsoa nya me le eƒe ga ƒe kpekpeɖeŋuwo (grants) ŋu
-- Èdi gakpekpeɖeŋua? Bia tso Zcash Community Grants si na dɔ yeye, alo tso ga tɔwo ƒe ga ƒe kpekpeɖeŋu siwo wona ɖe dɔ siwo wowu enu xoxo ta (retroactive grants) si na dɔ si nèwɔ xoxo
+- Zcash ƒoa eƒe ŋutɔ ƒe ŋgɔyiyi ƒe ga tso gaɖoɖowo ƒuƒoƒe ƒe fetu me. Teamwo mele be woaxɔ ga tso dziɖuɖuŋkɔewo gbɔ o.
+- Gaɖoɖowo ƒuƒoƒe ɖe sia ɖe ƒe ZEC yeye ƒe 20% yi ga ƒe kpekpeɖeŋu ƒe mɔ̃ eve me: **8%** yi Zcash Community Grants, eye **12%** yi Coinholder-Controlled Fund. Nukulawo kpɔa 80%.
+- Mɔ̃ eve siawo azɔ va se ɖe fetu ƒe afãmama etɔ̃lia.
+- Woatrɔ ɖoɖo sia zi eve: le NU6 me (November 2024) kple le NU6.1 me (November 2025).
 
-## Ame kawo ŋuti wòle
+---
 
-- Zcash zãla yeye siwo di be yewoanya ame si xea fe na Zcash
-- Tulawo, ŋlɔlawo kple gɔmeɖeɖelawo siwo le gakpekpeɖeŋu dim
-- Ga tɔ siwo di be yewoase nusi ŋu yewodaa akɔ le gɔme
+## Nyatakakawo Ƒe Gɔmeɖeɖe
 
-## Nusita esia le vevie
+Zcash nye gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu (blockchain) si le alɔ̃tɔe, elabena eɖoa eɖokui ƒe ga. Esia fia be team siwo le dɔ wɔm le Zcash me mele be woaxɔ ga tso dziɖuɖuŋkɔewo gbɔ o, eye woate ŋu ade asi le amewo ƒe zɔzɔ ɖe eme ŋu, ne wole Zcash ƒe mɔnu kple eƒe dɔdasi gãwo nu hã.
 
-Dɔwɔƒe aɖeke mele Zcash tɔ o. Ke hã ele be ame aɖe naxe fe na gakotokuwo (wallets), ɣaɣla dzesi ŋɔŋlɔ (node) ƒe kɔmpiutadɔwɔnuwo, numekuku kple nufiafia. Le esi teƒe be Zcash naƒo ga tso gadolalawo gbɔ la, eɖea gaɖoɖowo ƒuƒoƒe ƒe fetu yeye ɖesiaɖe ƒe akpa aɖe ɖe vovo na ŋgɔyiyi. Esia nana ame siwo le Zcash tum la ƒe susu nɔa eƒe zãlawo kple eƒe ɣaɣla (privacy) ƒe taɖodzinu dzi.
+Ga la tso ɖoɖonu la ŋutɔ me. Gaɖoɖowo ƒuƒoƒe ɖe sia ɖe ƒe ZEC yeye ƒe akpa aɖe doa ɖe ga ƒe kpekpeɖeŋu ƒe mɔ̃ siwo woɖo ɖe [ZIP 214](https://zips.z.cash/zip-0214) me, eye akpa si susɔ la doa ɖe nukula la gbɔ.
 
-## Ale si wòtrɔ
+## Ale si woatrɔ ga ƒe ɖoɖo la
 
-| Ɣeyiɣi | Nusi dzɔ | Ale si womaa gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe |
-|---|---|---|
-| 2016 va ɖo 2020 | **Gɔmeɖolawo ƒe fetu.** Wòxe fe na Zcash ƒe gɔmeɖolawo, gadola gbãtɔwo, dɔwɔlawo kple Zcash Foundation, va se ɖe fetu ƒe afãmama gbãtɔ | 20% na gɔmeɖolawo ƒe fetu |
-| Nov 2020 va ɖo Nov 2024 | **Ŋgɔyiyi Gadzraɖoƒe**, si [Canopy](/zcash-tech/canopy) wɔ ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% Ga ƒe Kpekpeɖeŋu Gãwo (emegbe Zcash Community Grants) |
-| Nov 2024 va ɖo Nov 2025 | **Gadaka si wotu**, si [NU6](/zcash-tech/nu6) wɔ ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% yi Ŋgɔyiyi Gadzraɖoƒe si Wotsɔ Ðo Ðe Megbe ƒe Gadaka si Wotu me, eye wodzra ɖo va se ɖe esime nutoa me tɔwo tso nya me le ale si woazãe ŋu |
-| Nov 2025 va ɖo fifia | **Ga tɔwo ƒe dzikpɔkpɔ**, si [NU6.1](/zcash-tech/nu6-1) ɖo anyi ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% na Gadzraɖoƒe si Ga Tɔwo Kpɔa Dzi, si wodze egɔme kple gadaka si wotu me ga |
+| Ɣeyiɣi | Gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe mama |
+|--|--|
+| Canopy va se ɖe November 2024 | 7% Bootstrap, 5% Zcash Foundation, 8% Major Grants, 80% nukulawo |
+| NU6 (November 2024) | 8% Zcash Community Grants, 12% deferred lockbox, 80% nukulawo |
+| NU6.1 (November 2025) | 8% Zcash Community Grants, 12% Coinholder-Controlled Fund, 80% nukulawo |
 
-Le ɣeyiɣi ɖesiaɖe me la, nukulawo xɔa 80% susɔea.
+NU7 (November 2026) meɖe ɖe ga ƒe ŋkɔwo ŋu o. Eɖo mɔ̃ eveawo ƒe nuwuwu ɖe gaɖoɖowo ƒuƒoƒe 6,132,390, be wòade ɖe gaɖoɖowo ƒuƒoƒe ƒe 25-sekɔnd ƒe ɣeyiɣiwo nu, eye wòtrɔ Zcash Community Grants ƒe gaɖoƒe ƒe dzesiwo ƒe ŋkɔwo ([ZIP 2008](https://zips.z.cash/zip-2008)). Kpɔ [Zcash Ga ƒe Dɔwɔwɔ Mɔnu](/start-here/zcash-monetary-policy) be nàkpɔ gaɖoɖowo ƒe ɖoɖo.
 
-## Ale si wòwɔa dɔe egbea
+## Ame kaeɖoɖoa nu
 
-Tso esime NU6.1 dze dɔwɔwɔ gɔme le November 24, 2025 dzi la, gakpekpeɖeŋu ƒe mɔ eve doa go tso gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe me:
+Zcash Community Grants ƒe dɔwɔwɔ le kɔmiti si le independent teamwo ƒe biabiawo mekpɔm la dzi. Woɖo Coinholder-Controlled Fund ɖe [ZIP 1016](https://zips.z.cash/zip-1016) me. Nyatakaka blibo la, si me dɔwɔƒe ɖe sia ɖe ƒe dɔwɔwɔ hã le, le [Zcash Dziɖuɖu](/zcash-community/zcash-governance) ƒe axa la dzi.
 
-- **8% na [Zcash Community Grants](/zcash-organizations/zcash-community-grants)** (ZCG). Dziɖuha aɖe si le ɖokuisi naa ga na dɔ yeye le Zcash ƒe ƒuƒoƒo me: gakotokuwo, dɔwɔnuwo (tools), numekuku, nufiafia kple kpekpewo.
-- **12% na Gadzraɖoƒe si Ga Tɔwo Kpɔa Dzi.** Edze egɔme kple ga siwo wodzra ɖo ɖe gadaka si wotu me. Ga tɔwo daa akɔ tso alesi be woaxe ga ƒe kpekpeɖeŋuwo tso eme alo woagblee wòanɔ anyi. Safuitɔ Habɔbɔwo (Key-Holder Organizations) lé gaa ɖe asi, eye se bla wo be woazãe ɖe ale si ga tɔwo tso nya me ko nu ([ZIP 1016](https://zips.z.cash/zip-1016)).
+## Nu siwo woɖoa dzesi nɔ̃a
 
-Ɖoɖo sia anɔ dɔ wɔm va se ɖe Zcash ƒe fetu ƒe afãmama etɔ̃lia. ZIP 1016 ɖe mɔ be ŋkekea ate ŋu atrɔ, elabena NU7 trɔa gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣiɖoɖo. Emegbe nutoa me tɔwo atso nya me be yewoalé ɖe eŋu, atrɔe alo awu enu.
+| Nu si amewo bu | Nu si le eme nyateƒe |
+|--|--|
+| "Development Fund la gaɖoa ECC kple Zcash Foundation ŋu." | Esia wu enu le November 2024. Wo dometɔ aɖeke mexɔa gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa o azɔ. |
+| "Ga ƒe kpekpeɖeŋu la nye 20% bubu le ga si woate ŋu ava la dzi." | Eyae nye gaɖoɖowo ƒuƒoƒe ɖe sia ɖe ƒe fetu ƒe akpa, eye ta la, 21 million ƒe didi meɖea asi o. |
+| "Ga ƒe kpekpeɖeŋu la anɔ anyi tegbee." | Mɔ̃ eveawo nuwuwu anɔ fetu ƒe afãmama etɔ̃lia me, negbe mɔ̃ ƒe sewo trɔtrɔ si ava emegbe atsɔ eƒe ɣeyiɣi ɖe ŋgɔ. |
 
-## Ame si tsoa nya me
+## Axa Bubu Siwo Sɔ
 
-- **Zcash Community Grants** dzraa biabiawo me kpɔna eye wodaa akɔ le ga ƒe kpekpeɖeŋu ɖesiaɖe ŋu.
-- **Ga tɔwo** tsɔa woƒe ZEC daa akɔ le 12% gadzraɖoƒea ƒe susuɖoɖowo ŋu. Womebua woƒe gawo ɖe ga me hafi daa akɔ o.
-- **Tɔtrɔ le gakpekpeɖeŋua ŋutɔ me** hiã ZIP yeye kple mɔ̃ ƒe sewo trɔtrɔ (network upgrade), le nutoa me tɔwo ƒe nyaƒoƒo le [Zcash Nutoa me tɔwo ƒe Nyaƒoƒoƒe](https://forum.zcashcommunity.com) megbe.
-
-Be nàkpɔ nuwo katã ƒe nɔnɔme la, kpɔ [Zcash ƒe Dziɖuɖu](/zcash-community/zcash-governance) kple [Ale si wowɔ ɖoɖo ɖe Zcash ŋu](/start-here/how-zcash-is-organized).
-
-## Ale si nàxɔ gakpekpeɖeŋu
-
-- **Dɔ yeye si nèdi be yeawɔ:** bia tso [Zcash Community Grants](/zcash-organizations/zcash-community-grants) gbɔ.
-- **Dɔ si nèwu enu xoxo:** bia tso [Ga Tɔwo ƒe Ga ƒe Kpekpeɖeŋu siwo Wona ɖe Dɔ si Wowɔ Xoxo Ta](/zcash-organizations/coinholder-directed-retroactive-grants) gbɔ, siwo wowɔna le ɣleti etɔ̃ ɖesiaɖe me.
-- **Kpekpeɖeŋu suewo na wiki sia:** ZecHub naa nunana kpekpeɖeŋunalawo le ZEC me. Kpɔ [Kpe asi ɖe ZecHub tutu ŋu](/contribute/help-build-zechub).
-
-## Srɔ̃ nu geɖe wu
-
-- [Canopy](/zcash-tech/canopy): ale si Ŋgɔyiyi Gadzraɖoƒea dze egɔme
-- [NU6](/zcash-tech/nu6): Ŋgɔyiyi Gadzraɖoƒe si Wotsɔ Ðo Ðe Megbe ƒe Gadaka si Wotu
-- [NU6.1](/zcash-tech/nu6-1): ɖoɖo si li fifia kple ga tɔwo ƒe dzikpɔkpɔ
-- [Zcash ƒe Gaŋuɖoɖo](/start-here/zcash-monetary-policy): gaɖoɖowo ƒuƒoƒe ƒe fetuwo kple fetu ƒe afãmamawo
-- [ZIP 1016](https://zips.z.cash/zip-1016): sewo na gakpekpeɖeŋu ƒe ɖoɖo si li fifia
+- [Zcash Dziɖuɖu](/zcash-community/zcash-governance) - dɔwɔƒe siwo le, kple ale si woɖoa nu
+- [Zcash Ga ƒe Dɔwɔwɔ Mɔnu](/start-here/zcash-monetary-policy) - ga ƒe didi, fetu ƒe afãmama kple gaɖoɖowo ƒuƒoƒe ƒe fetu
+- [Mɔ̃ Ƒe Sewo Trɔtrɔ](/start-here/network-upgrades) - ɣeyiɣi si ga ƒe trɔtrɔ ɖe sia ɖe dze egɔme wò

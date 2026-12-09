@@ -1,37 +1,64 @@
-<a href="https://github.com/ZecHub/zechub/edit/main/site/Zcash_Organizations/ZKAV.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# ZK AV Club
 
-# <img src="/content-images/image-2024-02-03-170636194-b507a57ff1.webp" alt="Alt Text" width="50"/>    ZKAV Club
-[Weebụsaịtị](https://zkav.club) - [GitHub](https://github.com/copernicus-mogley/zkav.club) - [X/Twitter](https://x.com/ZkAv_Club) - [YouTube](https://www.youtube.com/@ZkAv_Club)
+**Klọb Ọdịyo na Anya nke Zero-Knowledge (ZK AV Club)** bụ otu zuru ụwa ọnụ nke ndị ọrụ afọ ofufo na ndị okike na-enyere obodo Zcash aka idekọ ma bipụta akụkọ nke ha. Ngwá ọrụ ya bụ ụlọọrụ ọmụmụ, mgbasa ozi dị ndụ na ọdụ ndekọ a na-ebugharị ebugharị nke ọ na-ebuga n’ihe omume, ma na-edobe ihe e dekọrọ ka ha wee dịrị mgbe niile.
 
-*N'ịkwado site n'aka The Zcash Foundation, ọrụ a dị oke ọchịchọ nke sitere n'ala gbadoro ụkwụ na ime mmetụta zuru ụwa ọnụ site n'omume ime obodo na nke mpaghara. Ọ na-akpọ obodo ndị okike ka ha mụta ma rụkọọ ọrụ ọnụ iji bulie ma kesaa akụkọ na akụkọ ndụ ndị na-akpali akpali, na-akụziri ihe, ma na-ekekọrịta nkwa nke Zcash na Nzuzo ego (financial privacy).*
+<OrgLinks items='[{"label": "Website", "href": "https://zkav.club"}, {"label": "GitHub", "href": "https://github.com/copernicus-mogley/zkav.club"}, {"label": "X", "href": "https://x.com/ZkAv_Club"}, {"label": "YouTube", "href": "https://www.youtube.com/@ZkAv_Club"}]' />
 
-## Nkwupụta Ebumnuche
-Anyị bụ mkpokọta zuru ụwa ọnụ nke ndị na-emepụta ọdịnaya na-eche banyere Nzuzo, Zcash, na iwulite obodo. 
-Anyị ga-arụkọ ọrụ ọnụ wulite oghere iji kesaa ozi, nkà na akụrụngwa ga-enyere mmepụta na ibipụta ọdịnaya nke metụtara isiokwu ndị anyị na-eche banyere ha. 
-Anyị chọrọ ka ndị kacha nso n'ihe na-eme kọọ akụkọ, na-ekekọrịta mmasị na ahụmịhe ha biri ndụ iji wetara agụmakwụkwọ Nzuzo na Zcash n'akụkụ ụwa niile.
-Ebumnuche ogologo oge nke Zk Av Club bụ iguzobe netwọk nke ndị na-emepụta mgbasa ozi ruru eru, dị njikere ma nwee ego iji gbasaa ma kesaa akụkọ banyere Zcash na Nzuzo nke bara uru n'obodo ma na-eru ndị mmadụ n'ụwa niile.
+## Nchịkọta ngwa ngwa
 
-## Mmekọrịta na Njikọ Aka 
-Zk Av Club ga-anabata nzukọ ịntanetị mgbe niile ma soro mmemme ime obodo rụkọọ ọrụ iji mee ka mkparịta ụka gbasara isiokwu ndị masịrị obodo Zcash na Nzuzo nke ụwa niile dị mfe. 
-N'ilekwasị anya anyị na mmepụta ọdịyo/onyonyo n'ịntanetị, nke a ga-abụ oge na ebe a ga-amụtakwu mkpa mgbasa ozi na nchegbu nke obodo Zcash na obodo ndị lekwasịrị anya na Nzuzo gburugburu ụwa, ma mee ihe.
+| | |
+|---|---|
+| **Ihe ọ bụ** | Otu mgbasa ozi obodo nke ndị ọrụ afọ ofufo na-edu, nke lekwasịrị anya na Zcash na Nzuzo [privacy] |
+| **Mmemme ndị bụ isi** | Usoro mgbasa ozi dị ndụ Foundry, ụlọọrụ ọmụmụ nkekọrịta nka, Ọdụ Ndekọ, na idobe ihe ndekọ |
+| **Asụsụ** | A na-eme ụlọọrụ ọmụmụ n’asụsụ Bekee, Spanish na Portuguese |
+| **Ego** | Zcash Community Grants, ebe a na-anakọta ego n’aka obodo maka ihe omume nke ọ bụla. Ekele dịrị Zcash Foundation na ZecHub maka nkwado ha |
+| **Ụzọ ha si arụ ọrụ** | Ndị bi n’ógbè ahụ na-akọ akụkọ nke ha, a na-achọkwa nkwenye tupu e dekọọ ihe ọ bụla |
+
+## Ebumnuche
+
+Klọb ahụ chọrọ ka ndị kacha mara banyere Zcash na Nzuzo ego kọọ akụkọ ha, n’asụsụ nke ha na n’ụzọ ha họọrọ. Ebumnuche ya n’ọdịnihu bụ iwulite netwọk nke ndị na-emepụta mgbasa ozi nwere nka na ego, ndị na-ebipụta akụkọ gbasara Zcash na Nzuzo nke bara uru n’ógbè ha ma kesaa ya n’ụwa niile. Ihe omume ya ghere oghe ma bụrụ n’efu, a naghịkwa ewere nkwenye mmadụ dịka ihe e nwetala n’enweghị ịjụ ya.
 
 ## Mmemme
-Mmemme ga-emeghe ma bụrụ n'efu, ma nwee ike ịgụnye ọtụtụ usoro dịka ngosi, Q+A, AMA, ọzụzụ aka, idozi nsogbu, ịtụpụta echiche, ma ọ bụ ihe ọzọ kpamkpam. 
-Mkparịta ụka ọ bụla, n'agbanyeghị usoro ya, ga-edobe nlebara anya Zcash na Nzuzo dịka isiokwu na dịka omume. A pụghị iwere nkwenye dị ka ihe e nyere.
 
-## Ndị Anyị Bụ
-Anyị bụ obodo zuru ụwa ọnụ nke olu na ahụmịhe.
-Site n'obodo, anyị ga-enye onye ọ bụla ike ma mee ka olu ya dịkwuo ukwuu iji kọọ akụkọ Zcash site n'echiche nke ya, n'okpuru usoro nke ya. 
-Anyị ga-akwalite akụrụngwa na njikọ ndị na-akpali ma na-akwado ndị na-emepụta ọdịnaya ka ha wee weta olu pụrụ iche ha na mkparịta ụka Nzuzo zuru ụwa ọnụ.
-Anyị na-ahụ netwọk njikọ nke na-ekwu okwu ma na-emepụta n'asụsụ dị iche iche, ndị niile na-enweta site na, ma na-atụnye ụtụ na, ozi na ọdịnaya Zk Av Club kesara. Anyị ga-ebulite ibe anyị elu, ma ọnụ anyị ga-ewulite ume a chọrọ iji wetara Zcash na Nzuzo n'ụwa. Soro anyị!
-A kpọrọ onye ọ bụla òkù ma nabata ya ịbụ akụkụ nke Zk Av Club! Onye ọ bụla nwere mmasị na Nzuzo ma nwee mmasị ịchọpụta teknụzụ ọdịyo/onyonyo na ịntanetị ọhụrụ nwere ike ịga nzukọ ma sonye ruo n'ókè ọ na-adị ya mma. 
+| Mmemme | Ihe ọ bụ |
+|---|---|
+| Foundry | Usoro mgbasa ozi dị ndụ ebe ndị okike na-amụkọ ihe ma na-arụkọ ọrụ ọnụ |
+| Ụlọọrụ ọmụmụ | Oge a na-ekekọrịta nka n’ihe gbasara idezi vidio, Kdenlive, ntụgharị asụsụ dị ndụ na ngwá ọrụ eserese na-emegharị ahụ dịka OpenToonz |
+| Ọdụ Ndekọ | Ngwa na usoro ọrụ maka idekọ ajụjụ ọnụ na okwu n’ihe omume, yana usoro nkwenye na ibipụta ihe |
+| Ebe nchekwa | Ibipụta ihe ndekọ ndị na-echere ka e bipụta ha, ka ha wee dịrị mgbe niile |
 
-## Ntuziaka Maka Ndị Okike
-[Njikọ](https://github.com/ZecHub/zechub/blob/main/site/ZFAV_Club/Guides_for_Creators.md)
+## 2025 n’ọnụọgụ
 
-## Mmemme Gara Aga
-Otu [njikọ](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) gaa na nchịkọta ọrụ ZKAV niile n'afọ 2025.
+Nchịkọta afọ nke klọb ahụ kwuru na:
 
-[Oge Zcon](https://www.youtube.com/playlist?list=PL9eB_cR4oMehVbHMbia-IPPtO4H1UEMy7) sitere na Zcon4 nakwa [Ebe a](https://www.youtube.com/live/S-Obx1mWFB4?si=yE54LktZT4Uv244u) na [Ebe a](https://youtu.be/z7SXAhYh7Bk?si=Pmw09w2KvLcPPQmL)
+- **Foundry:** Oge mgbasa ozi dị ndụ 10.
+- **Ụlọọrụ ọmụmụ:** Ụlọọrụ ọmụmụ 11 n’agbata 29 Eprel na 14 Nọvemba, n’asụsụ Bekee, Spanish na Portuguese.
+- **Ọdụ Ndekọ:** Ihe ndekọ karịrị 80 n’ihe omume 8: Berlin Blockchain Week (June), Dark Prague (October), na Sub0 na Devconnect na Buenos Aires (November).
+- **Zcon:** Ntụgharị ederede dị ndụ na egwuregwu obere vidio maka ZconVI.
+- **Ịnakọta ego n’aka ọha:** Njem Berlin wetara 190 ZEC n’onyinye nke e chebere echebe [shielded], Prague wetara 7.55 ZEC.
+
+Gụọ [Nchịkọta afọ 2025](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) zuru ezu na ọgbakọ ịntanetị.
+
+## 2026
+
+Na Disemba 2025, klọb ahụ tụpụtara [ZcashAkụrụngwa na Nkwado Mgbasa Ozi Obodo](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913) nye Zcash Community Grants, nke kwadoro ya na 5 Jenụwarị 2026 ma rịọ ka e na-eziga akụkọ kwa ọnwa. Atụmatụ ahụ gụnyere:
+
+- Ọdụ Ndekọ, nke nwere ngwa ndị ọrụ afọ ofufo na nhọpụta ihe omume site n’ntuli aka obodo;
+- sava vidio PeerTube nke obodo na-elekọta Zcash, nke ga-amalite na ọdịnaya Zcon na ZecHub, ebum n’obi ya bụ inwe ụdị mbụ tupu 31 Maachị 2026;
+- ọrụ nhazi na mmepụta a na-akwụ ụgwọ, ego obodo na mmemme ụlọọrụ ọmụmụ;
+- ibipụta ihe ndekọ ndị na-echere ka e bipụta ha na Internet Archive.
+
+## Soro na ya
+
+Onye ọ bụla nwere mmasị na Nzuzo, Zcash na ọrụ ọdịyo na anya nwere ike isonye. Soro klọb ahụ na [X](https://x.com/ZkAv_Club) na [YouTube](https://www.youtube.com/@ZkAv_Club), ma ọ bụ lee [Ntuziaka maka Ndị Okike](/zfav-club/guides-for-creators) iji nweta ngwá ọrụ na ndụmọdụ.
+
+## Ibe ndị metụtara ya
+
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): mmemme na-enye klọb ahụ ego
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): nyere aka n’ịmalite klọb ahụ na ihe omume ya
+- [Ntuziaka maka Ndị Okike](/zfav-club/guides-for-creators): ngwá ọrụ na ndụmọdụ maka ime ọdịnaya Zcash
+
+## Isi mmalite
+
+- [Idekọ onwe anyị (n’ihu ọha, ọnụ)](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044), Nchịkọta afọ 2025 nke ZK AV Club, Zcash Ọgbakọ Obodo
+- [ZcashAkụrụngwa na Nkwado Mgbasa Ozi Obodo | Zk Av Club 2026](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913), Zcash Ọgbakọ Obodo

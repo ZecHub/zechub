@@ -1,81 +1,174 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Who_Can_See_Your_Zcash_Payment.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Wa Ke Iya Ganin Zcash Payment?
-
-## A Taƙaice
-
-- Zcash yana ba ku **nau’ikan adireshin karɓar kuɗi guda biyu**: bayyane ga jama’a (`t`) da Mai kariya ta sirri (`z` ko `u`).
-- Yawan abin da jama’a za su gani ya danganta da nau’ikan adireshin da mu'amalar kudin ke gudana a tsakaninsu.
-- Biyan kuɗi daga adireshin mai kariya ta sirri zuwa wani mai kariya ta sirri ne kawai ke ɓoye mai aikawa, mai karɓa da adadin kuɗin.
-- Adireshin mai kariya ta sirri ba maballi guda ɗaya ba ne. Ƙaramin tarin maballai ne, kuma kuna iya ba da **damar karatu kawai ba tare da ba da damar kashe kuɗi ba**.
-- Ba za a iya soke viewing key (maballin duba bayanai) ba da zarar kun raba shi.
-
----
+# Wa Zai Iya Ganin Zcash Payment Naku?
 
 ## Abu ɗaya da ya kamata ku fara fahimta
 
-A yawancin sarkar tubalan, babu zaɓi da za ku yi. Duk abin da kuka aika a bayyane yake ga jama’a har abada, kuma kowa na iya gani.
+A yawancin sarkokin tubalan [blockchain], ba ku da wani zaɓi. Duk abin da kuka aika na jama'a ne har abada, ga duk wanda ya duba.
 
-Zcash yana ba ku zaɓi maimakon haka. Zaɓin yana faruwa sau biyu: **da zarar lokacin zaɓar adireshin da za ku aika wa, sannan kuma lokacin yanke shawarar wanda zai samu maballin karanta tarihin mu'amalarku.**
+Zcash yana ba ku zaɓi maimakon haka. Ana yin wannan zaɓin sau biyu: **sau ɗaya sa’ad da kuka zaɓi adireshin karɓar kuɗi da za ku aika zuwa gare shi, sannan sau ɗaya sa’ad da kuka yanke shawarar wanda zai sami maballi don karanta tarihin mu’amalar kuɗin ku.**
 
-Hoton da ke ƙasa ya bayyana duka biyun.
+Hoton da ke ƙasa ya ƙunshi duka biyun.
 
 ![Zcash key types and what a block explorer can see for each of the four transaction paths](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
 
 ---
 
-## Zaɓi na farko: wane adireshin karɓar kuɗi
+## Zaɓi na ɗaya: Wane adireshin karɓar kuɗi
 
-Kowace Zcash payment tana gudana tsakanin adireshoshin karɓar kuɗi guda biyu, kuma kowannensu na iya zama bayyane ga jama’a ko mai kariya ta sirri. Hakan yana samar da hanyoyi huɗu, kuma kowannensu yana fallasa bayanai daban-daban.
+Kowace Zcash payment tana motsawa tsakanin adireshoshin karɓar kuɗi guda biyu, kuma kowannensu na iya zama bayyane ga jama'a [transparent] ko Mai kariya ta sirri [shielded]. Hakan yana ba da hanyoyi huɗu, kuma kowace tana fallasa bayanai da yawa dabam-dabam.
 
-Tsarin ya fi sauƙi fiye da yadda yake gani: **duk abin da ya taɓa adireshin da ke bayyane ga jama’a yana zama bayyane ga jama’a.** Biyan kuɗi da ya kasance cikin pool mai kariya ta sirri tun farko har ƙarshe ba ya bayyana komai sai kudin sarrafa mu'amalar.
+<div className="hidden md:block">
 
-Wannan ya fi muhimmanci idan kuka cire kuɗi daga dandali na cinikin kudaden dijital. Dandalan musayar kuɗi da yawa suna aika kuɗi ne kawai zuwa adireshoshin bayyane ga jama’a, don haka cire kuɗin yana bayyane ga jama’a. Ku ɓoye kuɗin da kanku da zarar sun iso, kafin ku kashe su.
+| Daga | Zuwa | Mai aikawa | Mai karɓa | Adadi |
+| --- | --- | --- | --- | --- |
+| Bayyane ga jama'a | Bayyane ga jama'a | Na jama'a | Na jama'a | Na jama'a |
+| Bayyane ga jama'a | Mai kariya ta sirri | Na jama'a | A ɓoye | Na jama'a |
+| Mai kariya ta sirri | Bayyane ga jama'a | A ɓoye | Na jama'a | Na jama'a |
+| Mai kariya ta sirri | Mai kariya ta sirri | A ɓoye | A ɓoye | A ɓoye |
 
-Don ƙarin bayani kan ainihin abin da mai binciken tubalin bayanai ke karantawa, duba [Abin da mai binciken tubalin bayanai zai iya gani](/zcash-tech/what-a-block-explorer-can-see).
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Bayyane ga jama'a zuwa Bayyane ga jama'a**
+
+Mai aikawa: Na jama'a
+
+Mai karɓa: Na jama'a
+
+Adadi: Na jama'a
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Bayyane ga jama'a zuwa Mai kariya ta sirri**
+
+Mai aikawa: Na jama'a
+
+Mai karɓa: A ɓoye
+
+Adadi: Na jama'a
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Mai kariya ta sirri zuwa Bayyane ga jama'a**
+
+Mai aikawa: A ɓoye
+
+Mai karɓa: Na jama'a
+
+Adadi: Na jama'a
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Mai kariya ta sirri zuwa Mai kariya ta sirri**
+
+Mai aikawa: A ɓoye
+
+Mai karɓa: A ɓoye
+
+Adadi: A ɓoye
+
+</div>
+
+</div>
+
+Kudin sarrafa mu'amalar a bayyane yake a kowane yanayi.
+
+Tsarin ya fi sauƙi fiye da yadda yake gani: **duk abin da ya taɓa adireshin karɓar kuɗi na bayyane ga jama'a, zai zama na jama'a.** Biyan kuɗin da ya tsaya a cikin pool mai kariya ta sirri tun farko har ƙarshe ba ya fallasa komai sai kudin sarrafa mu'amalar.
+
+Wannan ya fi muhimmanci idan kuka cire kuɗi daga dandali na cinikin kudaden dijital. Dandalan cinikin kudaden dijital da yawa suna aika kuɗi ne kawai zuwa adireshoshin karɓar kuɗi na bayyane ga jama'a, don haka cire kuɗin na jama'a ne. Ku kare kuɗin da kanku da zarar sun iso, kafin ku kashe su.
+
+Don ƙarin bayani kan ainihin abin da mai bincike ke karantawa, duba [Abin da mai binciken tubalin bayanai zai iya gani](/zcash-tech/what-a-block-explorer-can-see).
 
 ---
 
-## Zaɓi na biyu: wa zai samu maballi
+## Zaɓi na biyu: Wa zai sami maballi
 
-Sirrin kudi da ba za ku taɓa iya cirewa ba ba ya da amfani. Wani lokaci kuna buƙatar tabbatar da wani abu ga akawu, mai binciken kuɗi ko hukumar haraji. Zcash yana magance wannan ba tare da neman ku miƙa ikon sarrafawa ba.
+Sirrin kuɗi da ba za ku taɓa iya buɗewa ba ba shi da amfani. Wani lokaci kuna buƙatar tabbatar da wani abu ga akawu, mai binciken kuɗi, ko ofishin haraji. Zcash yana taimaka muku yin hakan ba tare da ya nemi ku miƙa ikon sarrafawa ba.
 
-**Maballin kashe kudi.** Yana ganin komai kuma yana motsa kuɗi. Wannan shi ne kuɗin. Yana nan tare da ku, kuma ba za ku taɓa raba shi da kowa ba, ko da wane dalili.
+<div className="hidden md:block">
 
-**Full Viewing Key.** Karatu kawai. Yana nuna shigowa da fitar kuɗi da ma’auni, amma ba zai iya kashe ko da zatoshi ɗaya ba. Wannan shi ne maballin da za ku ba mai binciken kuɗi ko akawu.
+| Maballi | Abin da zai iya yi | Wanda zai karɓa |
+| --- | --- | --- |
+| **Maballin kashe kudi** | Yana ganin komai kuma yana motsa kuɗi. Wannan shi ne kuɗin. | Ba kowa. Yana nan tare da ku kuma ba za ku taɓa rabawa da kowa ba, ko da wane dalili. |
+| **Full Viewing Key** | Karantawa kawai. Yana nuna ayyukan kuɗin da suka shigo da waɗanda suka fita da ma’auni, amma ba zai iya kashe ko zatoshi ɗaya ba. | Mai binciken kuɗi ko akawu. |
+| **Incoming Viewing Key** | Ya fi wannan takaita: yana nuna biyan kuɗin da suka shigo kawai. | Dandali na cinikin kudaden dijital ko ɗan kasuwa da ke buƙatar tabbatar da cewa ajiya ta iso, yayin da maballin kashe kuɗi yake a kan na’ura da ba ta taɓa haɗuwa da intanet ba. |
 
-**Incoming Viewing Key.** Ya fi wannan takaita: yana nuna biyan kuɗin da ya shigo kawai. Dandali na cinikin kudaden dijital ko ɗan kasuwa na iya amfani da shi don tabbatar da cewa ajiya ta iso, yayin da maballin kashe kudi yake nan a na’ura mai kariya wadda ba ta taɓa haɗuwa da intanet.
+</div>
 
-Tsarin yana da muhimmanci. Ku ba da maballin mafi ƙanƙanta da zai yi aikin, ba mafi faɗin wanda kuke da shi ba.
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Maballin kashe kudi**
+
+Yana ganin komai kuma yana motsa kuɗi. Wannan shi ne kuɗin.
+
+*Wanda zai karɓa:* Ba kowa. Yana nan tare da ku kuma ba za ku taɓa rabawa da kowa ba, ko da wane dalili.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+Karatwa kawai. Yana nuna ayyukan kuɗin da suka shigo da waɗanda suka fita da ma’auni, amma ba zai iya kashe ko zatoshi ɗaya ba.
+
+*Wanda zai karɓa:* Mai binciken kuɗi ko akawu.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+Ya fi wannan takaita: yana nuna biyan kuɗin da suka shigo kawai.
+
+*Wanda zai karɓa:* Dandali na cinikin kudaden dijital ko ɗan kasuwa da ke buƙatar tabbatar da cewa ajiya ta iso, yayin da maballin kashe kuɗi yake a kan na’ura da ba ta taɓa haɗuwa da intanet ba.
+
+</div>
+
+</div>
+
+Tsarin yana da muhimmanci. Ku ba da maballi mafi takaita da zai iya yin aikin, ba mafi faɗi wanda kuke da shi kawai ba.
 
 ---
 
-## Abin da masu farawa kan rasa
+## Abin da masu farawa sukan rasa
 
-**Ba za a iya soke viewing key ba.** Babu maɓallin “soke rabawa”. Da zarar wani ya samu shi, zai iya karanta adireshin har tsawon lokacin da adireshin yake nan. Idan kuna buƙatar katse damar, ku matsar da kuɗin zuwa sabon adireshin.
+**Ba za a iya soke viewing key ba.** Babu maɓallin “soke rabawa”. Da zarar wani ya same shi, zai iya karanta wannan adireshin karɓar kuɗi muddin yana nan. Idan kuna buƙatar hana shi shiga, ku matsar da kuɗinku zuwa sabon adireshin karɓar kuɗi.
 
-**Ana ganin kudin sarrafa mu'amalar ko da a cikakkiyar mu'amalar kudi mai kariya ta sirri.** Adadin kuɗin yana ɓoye; kudin sarrafa mu'amalar ba ya ɓoye.
+**Ana ganin kudin sarrafa mu'amalar ko da a biyan kuɗi mai cikakken kariya ta sirri.** Ana ɓoye adadin; ba a ɓoye kudin sarrafa mu'amalar ba.
 
-**Bayyanawa ga jama’a na dindindin ne.** Duk abin da blockchain ya nuna a yau, zai nuna shi bayan shekaru ashirin. Ba za ku iya ɓoye biyan kuɗi bayan kun riga kun aika shi ba.
-
----
-
-## Yi amfani da shi a aikace
-
-- Ku yi amfani da wallet da ke ɓoye kuɗi ta tsohuwa, kamar [ZODL](https://zodl.com) ko [Zingo!](https://www.zingolabs.org/).
-- Ku ɓoye kuɗi da zarar sun iso daga dandali na cinikin kudaden dijital, kafin kashewa.
-- Ku biya zuwa adireshoshin masu kariya ta sirri a duk lokacin da mai karɓa ke amfani da su.
-- Kafin raba viewing key, ku tambayi kanku wane maballi ne mafi ƙanƙanta da zai amsa tambayar da aka yi.
+**Abin da ke bayyane ga jama'a yana nan har abada.** Duk abin da chain ya nuna a yau, zai nuna a cikin shekaru 20. Ba za ku iya yanke shawarar kare biyan kuɗi *bayan* kun aika shi ba.
 
 ---
 
-## Abubuwan amfani
+## Aiwatar da shi a aikace
 
-- [Bayani kan viewing keys (maballan duba bayanai) (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [Bayyana zababbun bayanai da viewing keys (maballan duba bayanai) (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ZIP 310: Viewing keys (maballan duba bayanai)](https://zips.z.cash/zip-0310)
+- Ku yi amfani da wallet da ke kare kuɗi ta tsohuwa, kamar [ZODL](https://zodl.com) ko [Zingo!](https://www.zingolabs.org/).
+- Ku kare kuɗin da zarar sun iso daga dandali na cinikin kudaden dijital, kafin ku kashe su.
+- Ku biya zuwa adireshoshin karɓar kuɗi masu kariya ta sirri a duk lokacin da mai karɓa ke goyon bayan irin wannan adireshin.
+- Kafin ku raba viewing key, ku tambayi kanku wane maballi ne mafi takaita da zai amsa tambayar da ake yi.
+
+---
+
+## Kayan taimako
+
+- [Bayani kan viewing keys (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [Bayyana zababbun bayanai [selective disclosure] da viewing keys (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ZIP 310: Viewing keys](https://zips.z.cash/zip-0310)
 - [Yadda fasahar Zcash ke aiki](https://z.cash/technology/)
 
 ## Shafuka masu alaƙa
@@ -83,9 +176,9 @@ Tsarin yana da muhimmanci. Ku ba da maballin mafi ƙanƙanta da zai yi aikin, ba
 - [Zcash muhimman bayanai](/start-here/what-is-zec-and-zcash)
 - [Zcash jagorar sababbin masu amfani](/start-here/new-user-guide)
 - [Abin da mai binciken tubalin bayanai zai iya gani](/zcash-tech/what-a-block-explorer-can-see)
-- [Maballan duba bayanai](/zcash-tech/viewing-keys)
-- [Mu'amalar kuɗi](/using-zcash/transactions)
+- [Viewing keys](/zcash-tech/viewing-keys)
+- [Mu'amalar kudi](/using-zcash/transactions)
 
 ---
 
-*Idan kuna son ƙara gyare-gyare ko ba da shawarar gyara ga wannan shafin wiki, ku je wurin ma'ajiyar lambar [ZecHub GitHub, sannan ku aika da buƙatar haɗa canji.](https://github.com/ZecHub/zechub)*
+*Idan kuna son ƙara gyara ko ba da shawarar gyare-gyare ga wannan shafin wiki, ku je wurin ma’ajiyar [ZecHub GitHub repo](https://github.com/ZecHub/zechub) sannan ku aika da buƙatar haɗa canje-canje.*

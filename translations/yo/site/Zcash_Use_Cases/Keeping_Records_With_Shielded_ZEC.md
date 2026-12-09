@@ -1,86 +1,62 @@
-# Títẹ̀síwájú àkọsílẹ̀ pẹ̀lú ZEC tí a fi ààbò bo
+# Mímú àkọsílẹ̀ pẹ̀lú ZEC Tí a dáàbò bò
 
-## TL;DR
+<span>Aláìnírírí - ìṣẹ́jú 6</span>
 
-- Owó tó o fi pa mọ́ kì í ṣe tìrẹ, àmọ́ o ṣì lè ní àkọsílẹ̀ tó mọ́ tónítóní tó sì pé pérépéré nípa ọ̀ràn ìṣúnná owó
-- Àwọn ìwé ìránnilétí máa ń dà bí àwọn ìlà tó wà nínú ìwé àkọsílẹ̀ rẹ, irú bí nọ́ńbà àkáǹtì owó tàbí iye tí wọ́n fi san owó náà
-- Àkọsílẹ̀ àwòwòwò ń jẹ́ kí ìwọ, tàbí ẹnì kan tí o yàn bí akọ̀wé, ṣe àtúnyẹwò ìtàn rẹ láìṣe é fún gbogbo ènìyàn
-- O le ṣe àkójọ owó wọlé àti ìnáwó fún àkókò èyíkéyìí, èyí tí o nílò fún ìròyìn tàbí owó orí
-- Kò sí èyí tó ń sọ àṣírí rẹ di aláìlágbára, nítorí pé ìwọ lo máa pinnu ẹni tó máa rí ohun tó o fẹ́
+ZEC Tí a dáàbò bò jẹ́ Àṣírí fún gbogbo ènìyàn, àmọ́ kì í ṣe fún ọ. Àpò Owó rẹ lè ṣàfihàn gbogbo ìtàn rẹ, viewing key sì jẹ́ kí o pín in pẹ̀lú akọ̀wé ìṣúná owó ní ọ̀nà tí o bá yàn. O lè ṣètọju àwọn ìwé ìṣúná owó tó mọ́, kí o sì ròyìn owó tí o rí gbà láìjẹ́ kí Ìṣípò Owó kan ṣoṣo di ti gbogbo ènìyàn rí.
 
-<br/>
+Ìtọ́sọ́nà yìí wà fún àwọn òṣìṣẹ́ aládàáni àti àwọn ilé-iṣẹ́ kéékèèké tí wọ́n ń gba owó ní ZEC, àti fún ẹnikẹ́ni tó nílò láti pèsè àkọsílẹ̀ fún akọ̀wé ìṣúná owó tàbí fún owó-orí.
 
-## Ta ni èyí jẹ́ fún?
+## Ohun Tí O Nílò
 
-- Àwọn òṣìṣẹ́ aládàáni àti àwọn iléeṣẹ́ kékeré tí wọ́n ń sanwó wọn ní ZEC
-- Ẹnikẹ́ni tó bá nílò láti máa ṣe àkọsílẹ̀ bó ṣe ń dá wà
-- Àwọn tó ń ṣe àkọsílẹ̀ fún òṣìṣẹ́ akọ̀wé tàbí fún owó orí
+- Àpò Owó tó ṣàfihàn gbogbo ìtàn Ìṣípò Owó rẹ àti àwọn Ọ̀rọ̀ Ìfiránṣẹ́. Wo àkójọ Àpò Owó[](/wallets).
+- Ìwé tábìlì tàbí irinṣẹ́ ìṣúná owó láti tọ́jú àkọsílẹ̀ ìṣúná rẹ.
+- Àṣà fífi Ọ̀rọ̀ Ìfiránṣẹ́[](/using-zcash/memos) tó ṣe kedere kún àwọn Ìsanwó tí o lè fi àmì sí.
 
-<br/>
+## Bí O Ṣe Lè Tọ́jú Àkọsílẹ̀ Rẹ
 
-## Ìṣòro Tó Wà
+### Ìgbésẹ̀ 1: Ẹ fohùnṣọ̀kan lórí ọ̀nà kíkọ Ọ̀rọ̀ Ìfiránṣẹ́
 
-Ìpamọ́ra àti kíkọ àkọsílẹ̀ lè dà bí òdìkejì. Bí àwọn ìnáwó rẹ bá wà ní ìpamọ́, àwọn iye àti àdírẹ́sì wọn kò ní hàn sí gbogbo èèyàn, báwo lo ṣe lè máa ṣe ìwé tó yẹ tàbí kó o fi owó tó ń wọlé fún ọ hàn sí akọ̀wé?
+Ìṣípò Owó Tí a dáàbò bò lè ní Ọ̀rọ̀ Ìfiránṣẹ́ tí a fi Ìṣàmìpamọ́ ṣe. Lo ó gẹ́gẹ́ bí ohun kan nínú àkọsílẹ̀ ìṣúná rẹ: nọ́mbà risiti, kóòdù iṣẹ́ akanṣe tàbí àkọsílẹ̀ kúkúrú bíi owó ìyálé oṣù Kẹta. Ẹ fohùnṣọ̀kan lórí ọ̀nà kíkọ náà pẹ̀lú àwọn oníbàárà rẹ, bíi lílo nọ́mbà risiti nìkan, kí ó lè rọrùn láti bá àwọn Ìsanwó mu mọ́ àwọn risiti lẹ́yìn náà. Má ṣe fi àwọn kúlẹ̀kúlẹ̀ àṣírí sínú Ọ̀rọ̀ Ìfiránṣẹ́, nítorí ẹnikẹ́ni tó bá lè wọ Àpò Owó tàbí viewing key lè kà wọ́n.
 
-With Zcash this is a false tradeoff. Shielded transactions hide your activity from everyone by default, but Zcash also gives you tools to disclose your own records to the people who need them, on your terms. You stay private to the world and open to your accountant at the same time.
+### Ìgbésẹ̀ 2: Ya àwọn oníbàárà àti ète sọ́tọ̀
 
-<br/>
+Lo Àdírẹ́sì Kírípítò ọ̀tọ̀ fún oníbàárà tàbí ète kọ̀ọ̀kan. Èyí máa ń jẹ́ kí ìṣàn Ìsanwó kọ̀ọ̀kan wà lọ́tọ̀ nínú ìtàn rẹ, kí o má bàa nílò láti tú wọn yà ní òpin ọdún.
 
-## Àkọsílẹ̀ ni ìwé àkọsílẹ̀ rẹ
+### Ìgbésẹ̀ 3: Máa ṣàyẹ̀wò ìtàn rẹ déédéé
 
-Gbogbo shielded (z to z) idunadura le gbe kan ti paroko [memo](/using-zcash/memos). fún ìpamọ́ àkọsílẹ̀, àdàkọ náà ni ibi tí o kọ ohun tí owó náà wà fún: nóńbà àkáǹtì owó, orúkọ oníbàárà, kókó iṣẹ́, tàbí àkọsílẹ̀ kúkúrú bíi "owó ilé oṣù kẹta".
+Àpò Owó rẹ ní àwọn kọ́kọ́rọ́ tí ń ṣí Ìṣàmìpamọ́ àwọn Ìṣípò Owó Tí a dáàbò bò rẹ, nítorí náà ó lè ṣàfihàn gbogbo Ìsanwó pẹ̀lú ọjọ́, iye, ìtọ́sọ́nà àti Ọ̀rọ̀ Ìfiránṣẹ́ rẹ̀. Ṣàyẹ̀wò rẹ̀ lóṣooṣù, kì í ṣe ní òpin ọdún nìkan, kí o lè rí àṣìṣe nígbà tí o ṣì rántí ohun tó ṣẹlẹ̀.
 
-Because the memo travels with the transaction and is only readable by the parties involved, it becomes a private line item in your books. When you or your client include a clear memo on each payment, your transaction history turns into a usable ledger instead of a list of amounts with no context.
+### Ìgbésẹ̀ 4: Kọ gbogbo Ìsanwó sínú àwọn ìwé ìṣúná rẹ
 
-Àṣà kan tó rọrùn: bá àwọn oníbàárà rẹ fohùn ṣọ̀kan láti máa fi nọ́ńbà àkáǹtì náà kún ìwé ìkíni náà nígbà gbogbo.
+Fún Ìsanwó kọ̀ọ̀kan, kọ àwọn nǹkan wọ̀nyí sílẹ̀:
 
-<br/>
+- Ọjọ́ àti àkókò
+- Iye rẹ̀ ní ZEC
+- Iye rẹ̀ nínú owó orílẹ̀-èdè rẹ ní àkókò yẹn, àti orísun iye owó tí o lò
+- Ọ̀rọ̀ Ìfiránṣẹ́ tàbí ìtọ́kasí risiti
+- ID Ìṣípò Owó náà
 
-## Wíwo àwọn ohun tó ti ṣẹlẹ̀ kọjá
+### Ìgbésẹ̀ 5: Ṣe àpapọ̀ gẹ́gẹ́ bí àkókò
 
-To keep books, you need to see your own activity. Your wallet holds the keys that decrypt your shielded transactions, so your wallet can show you the full picture: dates, amounts, which were received, which were sent, and the memos attached.
+Ṣe àpapọ̀ ohun tí o gbà àti ohun tí o fi ránṣẹ́ fún àkókò èyíkéyìí tí o nílò: oṣù kan, mẹ́ẹ̀ẹ́dógún oṣù tàbí ọdún kan. Ọ̀rọ̀ Ìfiránṣẹ́ tó bá ara wọn mu máa ń jẹ́ kí o ṣe àkójọpọ̀ àwọn Ìsanwó gẹ́gẹ́ bí ète, kì í ṣe gẹ́gẹ́ bí ọjọ́ àti iye nìkan.
 
-Èyí ni apá tí gbogbo ènìyàn kò lè rí, ṣùgbọ́n ìwọ lè rí i, nítorí pé ìsọfúnni náà jẹ́ tìrẹ. Ṣíṣe àtúnyẹ̀wò ìtàn rẹ déédéé, dípò ní òpin ọdún, máa ń mú kí àkọsílẹ̀ rẹ péye, ó sì máa ń jẹ́ kó rọrùn láti rí àṣìṣe.
+### Ìgbésẹ̀ 6: Pín pẹ̀lú akọ̀wé ìṣúná owó rẹ nípa lílo viewing key
 
-<br/>
+Tí ẹlòmíràn bá nílò láti rí ìṣe rẹ, pín [viewing key](/zcash-tech/viewing-keys) kan. Full viewing key jẹ́ fún kíkà nìkan: ó ṣàfihàn àwọn Ìṣípò Owó tó wọlé àti tó jáde fún Àpò Owó náà, pẹ̀lú iye àti Ọ̀rọ̀ Ìfiránṣẹ́, ṣùgbọ́n kò lè gbé owó rẹ. Èyí ni a ń pè ní Ìṣàfihàn Àṣàyàn. Akọ̀wé ìṣúná owó rẹ rí ohun tó nílò, owó rẹ sì ṣì wà lábẹ́ àkóso rẹ, nígbà tí gbogbo ènìyàn kò rí nǹkan kan. Má ṣe pín spending key tàbí gbólóhùn ìgbàpadà rẹ láéláé.
 
-## Pípín àkọsílẹ̀ pẹ̀lú akọ̀wé
+## Àkíyèsí Lórí Owó-Orí
 
-Nigbati o ba nilo ẹnikan lati wo iṣẹ aabo rẹ, gẹgẹbi akọọlẹ tabi olutọju, iwọ ko ni lati fi awọn bọtini inawo rẹ silẹ tabi ṣe ohunkohun ni gbangba.](/zcash-tech/viewing-keys).
+Òfin owó-orí yàtọ̀ láti orílẹ̀-èdè kan sí òmíràn, wọ́n sì máa ń yí padà bí àkókò ti ń lọ, nítorí náà èyí jẹ́ ìsọfúnni gbogbogbòò, kì í ṣe ìmọ̀ràn lórí owó-orí. Ní ọ̀pọ̀ ibi, gbígba tàbí títà kírípítò lè ní àbájáde lórí owó-orí, a sì lè retí pé kí o tọ́jú àkọsílẹ̀ ohun tí o gbà, ìgbà tí o gbà á àti iye rẹ̀ nígbà yẹn. Zcash Tí a dáàbò bò kò dí ọ lọ́wọ́ láti mú àwọn ojúṣe wọ̀nyẹn ṣẹ: o lè tọ́jú àkọsílẹ̀ àṣírí tó péye, ṣe àpapọ̀ wọn fún àkókò tí àṣẹ agbègbè rẹ béèrè, kí o sì ṣí wọn payá nípa lílo viewing key. Tí o kò bá mọ ohun tó kan ọ, bá akọ́ṣẹ́mọṣẹ́ tó ní ẹ̀rí sọ̀rọ̀ ní orílẹ̀-èdè rẹ.
 
-A full viewing key is read only. It lets the holder see incoming and outgoing transactions for an address, including amounts and memos, but it never lets them move your funds. That makes it the safe thing to give an accountant. They get exactly the visibility they need, your money stays under your control, and the rest of the world still sees nothing.
+## Àṣìṣe Tó Wọ́pọ̀ Tí O Yẹ Kí O Yàgò fún
 
-This is called selective disclosure, and it is one of the practical reasons shielded Zcash works for honest bookkeeping rather than against it.
+- **Kíkùnà láti fi Ọ̀rọ̀ Ìfiránṣẹ́ kún un.** Ní òpin ọdún, o máa ní àwọn iye owó láìsí àlàyé ohun tí wọ́n jẹ́.
+- **Lílo Àdírẹ́sì Kírípítò kan náà fún ohun gbogbo.** Ó máa ń mú kí ó ṣòro láti ya àwọn oníbàárà àti ète sọ́tọ̀.
+- **Dídúró de àkókò owó-orí.** Ṣíṣàyẹ̀wò gbogbo ọdún lẹ́ẹ̀kan ṣoṣo máa ń lọ lọ́ra, ó sì lè fa àṣìṣe.
+- **Pípín spending key.** Gbogbo ohun tí akọ̀wé ìṣúná owó nílò ni viewing key tó jẹ́ fún kíkà nìkan.
 
-<br/>
+## Àwọn Ohun Tó Jọmọ́
 
-## Àpapọ̀ fún sáà kan
-
-For most reporting, you need totals over a span of time: how much you received this quarter, how much you sent, your net position. Since you can review your own full history, you can add these up for any period you choose, a month, a quarter, or a year.
-
-Fífi àkọsílẹ̀ ṣe nǹkan lọ́nà tó bára mu máa ń mú kí èyí rọrùn, nítorí pé o lè pín owó tí wọ́n san sí àwùjọ-àwùjọ ní ìbámu pẹ̀lú ohun tí wó̀n lò ó fún, kì í kàn ṣe níbàámu pẹ̀lú ọjọ́ àti iye owó tí wọ́n san.
-
-<br/>
-
-## Àkíyèsí lórí owó orí
-
-Tax rules differ by country and change over time, so this is general information and not tax advice. In many places, receiving or disposing of cryptocurrency can have tax consequences, and you may be expected to keep records of what you received, when, and its value at the time.
-
-The good news is that shielded Zcash does not stop you from meeting these obligations. You can keep complete private records, total them for the period your tax authority requires, and disclose them to an accountant or tax authority using a viewing key, without making your activity public. If you are unsure what your obligations are, speak to a qualified professional in your country.
-
-<br/>
-
-## Àwọn àṣìṣe tó wọ́pọ̀ láti yẹra fún
-
-- Ṣiṣejade awọn akọsilẹ, eyi ti o fi ọ silẹ pẹlu awọn iye ati laisi ipo ni opin ọdun
-- Lílo adirẹsi kan fún ohun gbogbo, èyí tí ó mú kí ó nira láti yàtọ̀ àwọn oníbàárà tàbí àwọn ète
-- Dídúró títí di ìgbà tí owó orí fi máa wọlé láti ṣe àtúnyẹ̀wò ọdún kan dípò kí o máa ṣàkọsílẹ̀ bí o ṣe ń lọ
-- Pínpín kókó ìnáwó nígbà tí kókó wíwo kà nìkan jẹ gbogbo ohun tí akòwé nílò
-
-<br/>
-
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú
-
-- [Àwọn ìwé ìrántí](/using-zcash/memos) - bí àwọn ìwé ìránnilétí tí wọ́n fi kọ̀ǹpútà ṣe ń ṣiṣẹ́
-- [Àwọn Kọ́kọ́rọ́ Ìwòye](/zcash-tech/viewing-keys) - bi o ṣe le gbe ati pin iraye si kika nikan
-- [Ìtòlẹ́sẹẹsẹ Ìpamọ́ fún Òṣìṣẹ́ Aládàáni](/zcash-use-cases/freelance-privacy-setup) - gbígba owó tó ń wọlé fúnni ní ìdákọ́ńkọ́, ìgbésẹ̀ tó ṣáájú kíkọ àkọsílẹ̀
+- [Àwọn Ọ̀rọ̀ Ìfiránṣẹ́](/using-zcash/memos): bí àwọn Ọ̀rọ̀ Ìfiránṣẹ́ tí a fi Ìṣàmìpamọ́ ṣe ṣe ń ṣiṣẹ́
+- [Àwọn Viewing Key](/zcash-tech/viewing-keys): bí o ṣe lè kó jáde, kí o sì pín ààyè ìwọlé fún kíkà nìkan
+- [Ṣíṣètò Àṣírí fún Òṣìṣẹ́ Aládàáni](/zcash-use-cases/freelance-privacy-setup): gbígba owó wọlé ní ọ̀nà àṣírí, ìgbésẹ̀ tó ṣáájú títọ́jú àkọsílẹ̀

@@ -1,205 +1,148 @@
-# Àwọn Ìbéèrè Tí A Máa Ń Béèrè
+# Àwọn Ìbéèrè Tí A Sábà Máa Ń Béèrè
 
-Àkójọ àwọn ìbéèrè tó wọ́pọ̀ jùlọ nípa Zcash. Fún ṣíṣe àtúnṣe sí ìṣòro oníbàárà Zcash, jọ̀wọ́ wo [itọsọna iṣoro aṣiṣe osise](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
+Àkójọ àwọn ìbéèrè tí a sábà máa ń béèrè nípa Zcash. Fún ìrànlọ́wọ́ láti yanjú ìṣòro pẹ̀lú oníbàárà Zcash, jọ̀wọ́ wo [ìtọ́sọ́nà ìtúnṣe ìṣòro òṣìṣẹ́](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
 
-### Lilọ kiri ni kiakia
+## Àwọn Ìdáhùn Kíákíá
 
-<div className="flex flex-wrap gap-2 my-4">
-  <a href="#what-is-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">What is Zcash?</a>
-  <a href="#how-can-i-acquire-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">How can I acquire Zcash?</a>
-  <a href="#what-is-the-difference-between-zcash-and-other-cryptocurrencies" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Difference from other cryptocurrencies?</a>
-  <a href="#how-is-the-zcash-protocol-governed" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Protocol governance?</a>
-  <a href="#where-is-my-transaction" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Where is my transaction?</a>
-  <a href="#is-zcash-really-private" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Is Zcash really private?</a>
-  <a href="#a-few-common-misconceptions" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Common misconceptions</a>
-  <a href="#zcashd-stopped-working-what-do-i-run-now" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">zcashd stopped working?</a>
-  <a href="#how-do-i-move-my-zcashd-wallet-to-zallet" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Move my wallet to Zallet?</a>
-  <a href="#what-is-ironwood-and-do-i-need-to-do-anything" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">What is Ironwood?</a>
-  <a href="#which-full-node-should-i-run" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Which full node?</a>
-  <a href="#where-do-i-look-up-a-term-from-a-release-note" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Look up a term?</a>
-</div>
+<FaqGlance items='[{"label":"Buy ZEC","text":"On exchanges, DEXs or swap platforms.","href":"#how-can-i-acquire-zcash"},{"label":"Privacy","text":"Shielded transactions hide sender, amount and recipient.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"Retired. Run Zebra, Zaino and Zallet instead.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Live since 28 July 2026. Shielded funds may need to move.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
----
+## Àwọn Ìpìlẹ̀
 
-## Kí ni Zcash?
+<FaqItem q="What is Zcash?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zcash jẹ́ owó oní-nọ́ńbà tí ó ní àwọn Ìṣípò Owó (transaction) kíákíá, tí a lè ṣe ní àṣírí, tí Owó Nẹ́tíwọ́ọ̀kì rẹ̀ sì kéré. Àṣírí (privacy) ni ànímọ́ pàtàkì jùlọ ti Zcash. Ó ṣe aṣáájú lílo àwọn ẹ̀rí zero-knowledge láti fi gbogbo Ìṣípò Owó pamọ́.
 
-Zcash jẹ́ owó oní-nọ́ńbà pẹ̀lú àwọn ìṣòwò kíákíá, ìpamọ́ àti owó tí kò pọ̀. Ìpamọ́ ni ohun pàtàkì Zcash. Ó ṣe aṣáájú lílo àwọn ẹ̀rí àìmọ̀ láti fi àṣírí gbogbo ìṣòwò.
+Ọ̀pọ̀lọpọ̀ Àpò Owó ló wà fún àwọn ìsanwó tó máa ń ṣẹlẹ̀ lẹ́sẹ̀kẹsẹ̀, lórí fóònù alágbèéká, tó ní ààbò, tí ó sì ní àṣírí: [Wallets](/using-zcash/wallets)
 
-Ọpọlọpọ awọn apamọwọ wa fun awọn sisanwo lẹsẹkẹsẹ, alagbeka, aabo ati ikọkọ: [Àwọn Àpò Ìpamọ́](/using-zcash/wallets)
+</FaqItem>
 
-</div>
+<FaqItem q="How can I acquire Zcash?">
 
-## Bawo ni mo ṣe le gba Zcash?
+O lè ra ZEC lórí [àwọn pẹpẹ pàṣípààrọ̀ Olùtọ́jú](/using-zcash/custodial-exchanges), [àwọn DEX](/using-zcash/dex), tàbí [àwọn pẹpẹ swap àárín gbùngbùn](/using-zcash/centralized-swaps).
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+O tún lè ra Zcash lọ́wọ́ ẹlòmíràn tààrà, tàbí gba á nípasẹ̀ mining.
 
-O le ra ZEC lori [awọn paṣipaarọ abojuto](/using-zcash/custodial-exchanges), [Àwọn DEX](/using-zcash/dex), or [awọn iru ẹrọ iyipada aarin](/using-zcash/centralized-swaps).
+</FaqItem>
 
-O tun le ra Zcash peer-to-peer tabi ra nipasẹ iwakusa.
+<FaqItem q="What is the difference between Zcash and other cryptocurrencies?">
 
-</div>
+Zcash ní àṣírí púpọ̀ sí i ní ìpìlẹ̀ ju Bitcoin tàbí Ethereum lọ. Ó ní àkókò Búlọ́ọ̀kù (block) kíákíá (ìṣẹ́jú-àáyá 25 láti ìgbà tí NU7 ti ṣiṣẹ́ ní Oṣù Kọkànlá ọdún 2026, láti ìṣẹ́jú-àáyá 75 sẹ́yìn), Owó Nẹ́tíwọ́ọ̀kì kéré, ó sì máa ń gba àwọn ìmúdójúìwọ̀n déédéé.
 
-## Kini iyatọ laarin Zcash ati awọn owo-owo crypto miiran?
+Àwọn olùlò lè yan láàárín àwọn Ìṣípò Owó **Gbangba** tàbí **Tí a dáàbò bò**. Fún àlàyé sí i, wo [Ètò Ẹ̀dá Tí A Dáàbò Bò](https://electriccoin.co/blog/shielded-ecosystem).
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+</FaqItem>
 
-Zcash ní Àṣírí púpọ̀ sí i ní ìpìlẹ̀ ju Bitcoin tàbí Ethereum lọ. Ó ní àkókò Búlọ́ọ̀kù (block) kíákíá (25 àáyà láti ìgbà tí NU7 ti ṣiṣẹ́ ní Oṣù kọkànlá 2026, tí ó dín kù láti 75 àáyà), Owó Nẹ́tíwọ́ọ̀kì tí ó rẹlẹ̀, àti àwọn ìmúdójúìwọ̀n déédéé.
+<FaqItem q="Is Zcash really Private?">
 
-Àwọn olùlò le yan láàrin àwọn ìṣòwò **Transparent** tàbí **Shielded**. Fún ìwífún síi, wo [Ètò Àyíká Tí A Dáàbòbò](https://electriccoin.co/blog/shielded-ecosystem).
+**Bẹ́ẹ̀ni.** Zcash máa ń fi ìdánimọ̀ olùránṣẹ́, iye owó, àti dátà olùgbà pamọ́ fún àwọn Ìṣípò Owó tí a dáàbò bò.
 
-</div>
+Zcash **kò**:
 
-## Báwo ni a ṣe ń ṣàkóso ìlànà Zcash?
+- Fi àwọn Ìṣípò Owó oní-iwọ̀n-ẹni-púpọ̀ pamọ́ (ìṣọ̀kan FROST ṣì ń dúró de)
+- Dáàbò bo lọ́wọ́ ìsopọ̀ pẹ̀lú àwọn Ìṣípò Owó Gbangba
+- Fi àwọn Àdírẹ́sì IP pamọ́
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Ìkàwé síwájú sí i: [Ètò Ẹ̀dá Tí A Dáàbò Bò](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
 
-Ìlànà **Zcash (ZIP)** ni ó ń darí ìlànà yìí. Ẹnikẹ́ni lè fi àkọsílẹ̀ ZIP. Àwùjọ máa ń jiyàn lórí àwọn àkọsílẹ̀, àwọn olóòtú ZIP sì gbà tàbí kọ̀ wọ́n:
+</FaqItem>
+
+<FaqItem q="How is the Zcash protocol governed?">
+
+A ń ṣàkóso ìlànà náà nípasẹ̀ ìlànà **Àbá Ìmúdára Zcash (ZIP)**. Ẹnikẹ́ni lè fi àkọ́kọ́ àbá ZIP ránṣẹ́. Àwùjọ máa ń jíròrò àwọn àkọ́kọ́ àbá náà, àwọn olóòtú ZIP sì máa ń fọwọ́ sí wọn tàbí kọ̀ wọ́n:
 
 - [Daira Hopwood](https://twitter.com/feministPLT) (Electric Coin Company)
 - [Deirdre Connolly](https://twitter.com/durumcrustulum) (Zcash Foundation)
 
-A kọ àwọn ìpinnu sínú ìlànà tí a sì fọwọ́ sí lórí ẹ̀wọ̀n nígbà tí nẹ́tíwọ́ọ̀kì bá gbà wọ́n.
+A máa ń kọ àwọn ìpinnu sínú ìlànà ìlànà náà, a sì máa ń fọwọ́ sí wọn lórí chain nígbà tí nẹ́tíwọ́ọ̀kì bá gbà wọ́n.
 
-</div>
+</FaqItem>
 
-## Níbo ni Iṣowo mi wa?
+## Rírán àti Gbigba
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="Where is my Transaction?">
 
-Kíkà àkọ́kọ́ [ìtọ́sọ́nà wa láti dènà àwọn olùṣàwárí](/guides/blockchain-explorers)Lẹ́yìn náà, ṣàyẹ̀wò [Olùṣàwárí Àkọsílẹ̀ Zcash](https://mainnet.zcashexplorer.app).
+Kọ́kọ́ ka [ìtọ́sọ́nà wa nípa àwọn olùṣàyẹ̀wò blockchain](/guides/blockchain-explorers). Lẹ́yìn náà, ṣàyẹ̀wò [Zcash Olùṣàyẹ̀wò Búlọ́ọ̀kù](https://mainnet.zcashexplorer.app).
 
-Kò sí àkókò ìparí tí a ti pinnu tẹ́lẹ̀ ti 25 ìṣẹ́jú tàbí aago ìdápadà owó aládàáṣe. Ṣàyẹ̀wò ìpele ìparí tí Àpò Owó rẹ kọ sílẹ̀ àti bóyá a ti ṣe mining ìsanwó àkọ́kọ́. Tí ó bá parí láìjẹ́ pé a ṣe mining rẹ̀, kò tíì parí lórí on-chain; ìparí kò dá Ìṣípò Owó ìdápadà sílẹ̀. Jẹ́ kí Àpò Owó náà mu ìsọfúnni tuntun wọlé kí o tó tẹ̀lé ìtọ́sọ́nà rẹ̀ fún gbígbìyànjú lẹ́ẹ̀kan sí i. Wo [ìṣòro Ìṣípò Owó](/using-zcash/transactions#troubleshooting-stuck-transactions) àti [ZIP 203](https://zips.z.cash/zip-0203).
+Kò sí àkókò ìparí tó wà titi dé ìṣẹ́jú 25 tàbí aago ìdápadà owó aládàáṣiṣẹ́. Ṣàyẹ̀wò gíga ìparí tí Àpò Owó rẹ gbà sílẹ̀, àti bóyá a ti ṣe mining fún ìsanwó àkọ́kọ́ náà. Bí ó bá parí láìsí mining, kò yanjú lórí chain; ìparí kò dá Ìṣípò Owó ìdápadà owó sílẹ̀. Jẹ́ kí Àpò Owó náà mu dátà tuntun kọ́kọ́ kí o tó tẹ̀lé ìtọ́sọ́nà rẹ̀ fún gbígbìyànjú lẹ́ẹ̀kansi. Wo [ìtúnṣe ìṣòro Ìṣípò Owó](/using-zcash/transactions#troubleshooting-stuck-transactions) àti [ZIP 203](https://zips.z.cash/zip-0203).
 
-**Àwọn ìdí tó wọ́pọ̀ tí ìṣòwò kan lè má fi hàn:**
+**Àwọn ìdí tí ó wọ́pọ̀ tí Ìṣípò Owó kan lè má fara hàn:**
 
 - Pípàdánù ìsopọ̀
-- Owo iṣowo kere ju
-- Àpọ̀jù nẹ́tíwọ́ọ̀kì
-- Àwọn ìtẹ̀wọlé tó hàn gbangba jù (ìwọ̀n tóbi jù)
+- Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó kéré jù
+- Nẹ́tíwọ́ọ̀kì kún fún iṣẹ́ jù
+- Ọ̀pọ̀lọpọ̀ àwọn ìṣàgbéwọlé Gbangba jù (ìwọ̀n rẹ̀ tóbi jù)
 
-**Awọn imọran lati ṣe aṣeyọri:**
+**Àwọn ìmọ̀ràn fún àṣeyọrí:**
 
-- Lo asopọ ti o duro ṣinṣin
-- San owo boṣewa (tabi ga julọ fun pataki)
-- Dúró kí o tún gbìyànjú nígbà tó bá yá
-- Lo awọn titẹ sii diẹ lati jẹ ki iṣowo naa kere
+- Lo ìsopọ̀ tó dúró ṣinṣin
+- San Owó Nẹ́tíwọ́ọ̀kì déédéé (tàbí èyí tó ga jù bí o bá fẹ́ kí ó tètè ṣẹlẹ̀)
+- Dúró, kí o sì tún gbìyànjú lẹ́yìn náà
+- Lo àwọn ìṣàgbéwọlé díẹ̀ sí i kí Ìṣípò Owó náà lè kéré
 
-</div>
+</FaqItem>
 
-## Ṣé Zcash jẹ́ ẹni ìkọ̀kọ̀ gidi?
+## Sọ́fítíwè àti Ìmúdójúìwọ̀n
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="zcashd stopped working, what do I run now?">
 
-**Bẹ́ẹ̀ni.** Zcash ń fi ìpamọ́ ránṣẹ́ olùránṣẹ́, iye, àti dátà olùgbà fún àwọn ìṣòwò tí a dáàbò bò.
+zcashd ti fẹ̀yìntì. Ẹ̀yà 6.20.0 ti pa ara rẹ̀ ní Búlọ́ọ̀kù 3417100 ní ọjọ́ 18 Oṣù Keje ọdún 2026, kò sì ṣe àtìlẹ́yìn fún Ironwood (NU6.3), nítorí náà kò sí ẹ̀yà tuntun láti ṣe ìmúdójúìwọ̀n sí.
 
-Zcash ṣe **ko**:
+Lo ètò Z3 dípò rẹ̀. Àwọn ètò mẹ́ta pín iṣẹ́ tí zcashd máa ń ṣe nìkan sí ọ̀tọ̀ọ̀tọ̀:
 
-- Ṣíṣe ìfọwọ́sowọ́pọ̀ oní-ẹ̀rọ-pupọ (FROST ń dúró dè)
-- Dáàbò bo lodi si awọn ibatan pẹlu awọn iṣowo ti o han gbangba
-- Fi awọn adirẹsi IP pamọ
+- **[Zebra](/zcash-tech/zebra-full-node)** ló ń fìdí chain múlẹ̀
+- **[Zaino](/zcash-tech/zaino)** ló ń ṣètò atọ́ka rẹ̀, tó sì ń pèsè dátà Àpò Owó
+- **[Zallet](/zcash-tech/zallet)** ló ń tọ́jú owó rẹ
 
-Kíkà síwájú: [Ètò Àyíká Tí A Dáàbòbò](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+[Zakura](/zcash-tech/zakura-node) jẹ́ Nódù Kíkún míìràn. Ó tún ń ṣiṣẹ́ zcashd lórí ara rẹ̀, èyí tó lè ṣèrànwọ́ bí àwọn sọ́fítíwè míì ṣì ń retí ojú-ọ̀nà ìbánisọ̀rọ̀ àtijọ́.
 
-</div>
+Bẹ̀rẹ̀ pẹ̀lú [ìtọ́sọ́nà ìyípadà](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-## zcashd dẹ́kun iṣẹ́, kí ni mo fẹ́ ṣiṣẹ́ nísinsìnyí?
+</FaqItem>
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="How do I move my zcashd wallet to Zallet?">
 
-zcashd ti fẹ̀yìntì. Ẹ̀yà 6.20.0 ti pa ara rẹ̀ ní block 3417100 ní ọjọ́ kejìdínlógún oṣù keje ọdún 2026, kò sì ṣètìlẹ́yìn fún Ironwood (NU6.3), nítorí náà kò sí ẹ̀yà mìíràn tí a lè ṣe àtúnṣe sí.
+Zallet máa ń ṣí Àpò Owó `wallet.dat` tó ti wà tẹ́lẹ̀ sí ètò tuntun, nítorí náà o máa pa owó àti àwọn Àdírẹ́sì rẹ mọ́.
 
-Ṣíṣe àkójọpọ̀ Z3 dípò. Àwọn ètò mẹ́ta pín iṣẹ́ tí zcashd máa ń ṣe nìkan:
+Ṣe àdàkọ ààbò fún `wallet.dat` kọ́kọ́, lẹ́yìn náà tẹ̀lé [ìtọ́sọ́nà ìyípadà](/guides/migration-guide-zcashd-to-zebrad-zallet). Pa àdàkọ ààbò náà mọ́ títí o fi jẹ́rìí ìwọ̀ntúnwọ̀nsì rẹ ní Zallet.
 
-- **[Zebra](/zcash-tech/zebra-full-node)** jẹrisi ẹwọn naa
-- **[Zaino](/zcash-tech/zaino)** n tọ́ka sí i, ó sì ń fi data àpò owó ránṣẹ́
-- **[Zallet](/zcash-tech/zallet)** ni owo rẹ
+[Zalletìtọ́kasí kíákíá](/using-zcash/zallet-quick-reference-guide) ní àwọn àṣẹ ojoojúmọ́ lẹ́yìn tí o bá ti ṣí lọ.
 
-[Zakura](/zcash-tech/zakura-node) jẹ́ nódù kikun mìíràn. Ó tún ń ṣiṣẹ́ zcashd lórí ara rẹ̀, èyí tí ó ń ran lọ́wọ́ tí àwọn sọ́fítíwọ́ọ̀kì mìíràn bá ṣì ń retí ìfọwọ́sowọ́pọ̀ àtijọ́.
+</FaqItem>
 
-Bẹ̀rẹ̀ pẹ̀lú [ìtọ́sọ́nà ìrìnàjò](/guides/migration-guide-zcashd-to-zebrad-zallet).
+<FaqItem q="What is Ironwood, and do I need to do anything?">
 
-</div>
+Ironwood ni Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì NU6.3, ó sì ti ń ṣiṣẹ́ lórí mainnet láti Búlọ́ọ̀kù 3,428,143 ní ọjọ́ 28 Oṣù Keje ọdún 2026. Ó fi Púùlù tuntun tí a dáàbò bò kún un, èyí tí a gbé ka ẹ̀rọ ìṣirò tí a ti ṣàtúnṣe, ó sì ti dí Púùlù [Orchard](/using-zcash/shielded-pools) àtijọ́ pa, kí ẹnikẹ́ni lè ṣàyẹ̀wò pé a kò ṣe Ẹyọ-owó ZEC èké.
 
-## Báwo ni mo ṣe lè gbé àpò owó zcashd mi lọ sí Zallet?
+**Bí o bá ní owó tí a dáàbò bò, ó lè pọndandan kí o gbé e lọ sí ibòmíràn.** Iye owó máa ń jáde kúrò ní Orchard nípasẹ̀ [turnstile](/zcash-tech/the-turnstile) nìkan, àwọn Àpò Owó sì máa ń ṣàkóso ìgbésẹ̀ yìí ní àwọn àkókò ọ̀tọ̀ọ̀tọ̀, ní onírúurú ọ̀nà. Béèrè lọ́wọ́ olùpèsè Àpò Owó rẹ kí o tó gbé ohunkóhun lọ fúnra rẹ.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Ka [Ironwood](/zcash-tech/ironwood) láti mọ ohun tó yí padà àti ìdí rẹ̀.
 
-Zallet ṣípò ohun tó wà tẹ́lẹ̀ `wallet.dat`, nítorí náà o máa tọ́jú owó àti àdírẹ́sì rẹ.
+</FaqItem>
 
-Ṣe afẹyinti `wallet.dat` akọkọ, lẹhinna tẹle [ìtọ́sọ́nà ìrìnàjò](/guides/migration-guide-zcashd-to-zebrad-zallet)Pa àfikún yẹn mọ́ títí tí o fi rí i dájú pé o ní ìwọ́ntúnwọ̀nsì ní Zallet.
+<FaqItem q="Which full node should I run?">
 
-Àwọn [Ìtọ́kasí kíákíá Zallet](/using-zcash/zallet-quick-reference-guide) bo awọn aṣẹ ojoojumọ ni kete ti o ba de ọdọ rẹ.
+**[Zebra](/zcash-tech/zebra-full-node)** ni àfidípò tààrà fún zcashd àti nódù tí ìtọ́sọ́nà ìyípadà gbà pé o máa lò. Yan èyí àyàfi tí o bá ní ìdí láti má ṣe bẹ́ẹ̀.
 
-</div>
+**[Zakura](/zcash-tech/zakura-node)** jẹ́ ìmúṣẹ kejì tí a ṣe fún ìwọ̀n ńlá, tó ń mú ìṣọ̀kan dátà tuntun yára, tó sì lè gé àwọn Búlọ́ọ̀kù kúrò láìlo ohun èlò míì. Yan èyí bí o bá nílò àwọn ànímọ́ wọ̀nyí, tàbí tí o bá gbẹ́kẹ̀ lé sọ́fítíwè tó ṣì ń bá zcashd sọ̀rọ̀.
 
-## Kí ni Ironwood, ṣé mo sì nílò láti ṣe ohunkóhun?
+Àwọn méjèèjì ló fìdí chain kan náà múlẹ̀, nítorí náà èyí jẹ́ yíyàn nípa bí a ṣe ń ṣiṣẹ́, kì í ṣe nípa Ìfohùnṣọ̀kan.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+</FaqItem>
 
-Ironwood jẹ́ àtúnṣe nẹ́tíwọ́ọ̀kì NU6.3, ó wà lórí mainnet láti ìgbà tí block 3,428,143 wà ní ọjọ́ kejìdínlọ́gbọ̀n oṣù keje ọdún 2026. Ó ń fi adágún ààbò tí a kọ́ sórí àyíká tí a ti ṣàtúnṣe kún un, ó sì ń dí àwọn àgbà náà pa [Orchard](/using-zcash/shielded-pools) adagun, nitorinaa ẹnikẹni le jẹrisi pe ko si ZEC ti a ṣe.
+<FaqItem q="Where do I look up a term from a release note?">
 
-**Tí o bá ní owó ààbò, wọ́n lè nílò láti kó lọ.** Iye owó fi Orchard sílẹ̀ nìkan nípasẹ̀ [tile iyipo](/zcash-tech/the-turnstile), àti àwọn àpò owó tí a fi ń ṣe ìṣíkiri náà ní àwọn àkókò ọ̀tọ̀ọ̀tọ̀ àti ní ọ̀nà ọ̀tọ̀ọ̀tọ̀. Beere lọ́wọ́ olùpèsè àpò owó rẹ kí o tó fi ọwọ́ gbé ohunkóhun.
+Wo [Zcash Ilé Ìkàwé](/glossary-and-faqs/zcash-library). Ó ṣàlàyé sọ́fítíwè nódù àti Àpò Owó, àwọn Púùlù tí a dáàbò bò, àti àwọn nọ́ńbà ZIP tí a sábà máa ń rí.
 
-Kà [Ironwood](/zcash-tech/ironwood) fún ohun tí ó yípadà àti ìdí rẹ̀.
+</FaqItem>
 
-</div>
+## Àwọn Èrò Àṣìṣe Díẹ̀ Tí Ó Wọ́pọ̀
 
-## Iru nodule wo ni mo yẹ ki n ṣiṣẹ?
+| Èrò Àṣìṣe | Ìdáhùn Tó Tọ́ |
+| --- | --- |
+| Ṣé Zcash jẹ́ owó oní-nọ́ńbà tí a ń ṣàkóso láti àárín kan? | Rárá. Àdéhùn àmì-ọjà kan dí Zcash Foundation tàbí ECC lọ́wọ́ ṣíṣe ìgbésẹ̀ lòdì sí Ìfohùnṣọ̀kan àwùjọ. A ti fi hàn pé Ìṣàkóso kò ní olùṣàkóso àárín (wo ìròyìn [Messari](https://messari.io/report/decentralizing-zcash)). Àwọn ìdìbò àwùjọ, ZecHub, àti Zcash Foundation A/V Club gbogbo wọn ń jẹ́ kí ọ̀pọ̀ ènìyàn kópa. |
+| Ṣé Zcash ní ọ̀nà àbẹ̀yìnwọ́n? | Rárá. Bẹ́ẹ̀ ni Zcash, bẹ́ẹ̀ ni èyíkéyìí sọ́fítíwè kírípítógíráfì tí a ti ṣe, kò ní ọ̀nà àbẹ̀yìnwọ́n, kò sì ní ní i láé. |
+| Ṣé ilé-iṣẹ́ kan ló ń darí Zcash? | Kò tọ́. Bí ó tilẹ̀ jẹ́ pé a ń bá àwọn ilé-iṣẹ́ ṣiṣẹ́ pọ̀ fún ìwádìí, Zcash ṣì ti pinnu láti ṣe àtìlẹ́yìn fún ètò tí kò ní olùṣàkóso àárín. Ọ̀pọ̀ àjọ tó dá dúró fúnra wọn ń ṣiṣẹ́ papọ̀ láti ṣe àtìlẹ́yìn fún ẹ̀tọ́ láti tọ́jú owó fúnra ẹni àti ẹ̀tọ́ Àṣírí. |
+| Zcash ní Àṣírí tó ní ààlà ní ìfiwéra pẹ̀lú àwọn owó àṣírí mìíràn | Rárá. Àṣírí irú Monero/Grin máa ń gbẹ́kẹ̀ lé àwọn ohun afìwéra (èyí tí a lè borí). Zcash máa ń fi gbogbo dátà Ìṣípò Owó tí a dáàbò bò pamọ́, kí gbogbo Ìṣípò Owó inú Púùlù náà má bàa yàtọ̀ sí ara wọn. Wo [Ṣé Àṣírí Rẹ Kò Tó?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/). |
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-**[Zebra](/zcash-tech/zebra-full-node)** ni rirọpo taara fun zcashd ati pe node naa itọsọna gbigbe-kiri gba pe. Yan rẹ ayafi ti o ba ni idi kan lati ma ṣe bẹẹ.
-
-**[Zakura](/zcash-tech/zakura-node)** jẹ́ ìgbésẹ̀ kejì tí a gbé kalẹ̀ fún ìwọ̀n, pẹ̀lú ìṣọ̀kan tó yára àti ìgé igi ìbílẹ̀. Yan án tí o bá nílò wọn, tàbí tí o bá gbára lé sọ́fítíwọ́ọ̀dù tí ó ṣì ń bá zcashd.
-
-Àwọn méjèèjì ló jẹ́rìí sí ẹ̀wọ̀n kan náà, nítorí náà èyí jẹ́ àṣàyàn iṣẹ́ dípò èyí tí a gbàgbọ́.
-
-</div>
-
-## Níbo ni mo ti le ri oro kan lati inu akọsilẹ itusilẹ kan?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-Wo awọn [Ilé ìkàwé Zcash](/glossary-and-faqs/zcash-library)Ó bo sọ́fítíwọ́ọ̀tì nódù àti àpò owó, àwọn adágún tí a dáàbò bò, àti àwọn nọ́mbà ZIP tí ó máa ń jáde nígbà gbogbo.
-
-</div>
-
-## Àwọn èrò tí kò tọ́ díẹ̀ tí ó wọ́pọ̀
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4 overflow-x-auto">
-
-<table className="w-full border-collapse">
-  <thead>
-    <tr className="border-b border-border bg-amber-100 dark:bg-zinc-800">
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Misconception</th>
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Correct Answer</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Is Zcash a centralised coin?</td>
-      <td className="py-4 px-5 text-foreground">No. A trademark agreement prevents the Zcash Foundation or ECC from acting against community consensus. Governance is proven decentralised (see [Messari report](https://messari.io/report/decentralizing-zcash)). Community polls, ZecHub, and Zcash Foundation A/V Club all enable broad participation.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Does Zcash have a backdoor?</td>
-      <td className="py-4 px-5 text-foreground">No. Neither Zcash nor any cryptographic software we have built contains a backdoor, and never will.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Is Zcash controlled by a corporation?</td>
-      <td className="py-4 px-5 text-foreground">Incorrect. While we partner with companies for research, Zcash remains committed to decentralisation. Multiple autonomous organisations work together toward self-custody and privacy rights.</td>
-    </tr>
-    <tr className="hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Zcash has limited privacy compared to other privacy coins</td>
-      <td className="py-4 px-5 text-foreground">No. Monero/Grin-style privacy relies on decoys (which can be defeated). Zcash encrypts all shielded transaction data so every transaction in the pool is indistinguishable. See [Not Private Enough?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/).</td>
-    </tr>
-  </tbody>
-</table>
-
-</div>
-
----
-
-**Ìmúdàgba ìkẹyìn:** Oṣù Kẹwàá 2026
-**Ṣé o fẹ́ kópa?** [Ṣe àtúnṣe ojú ìwé yìí lórí GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)
+**Ìgbà tí a ṣe àtúnṣe tó kẹ́yìn:** Oṣù Kẹwàá ọdún 2026
+**Ṣé o fẹ́ ṣèrànwọ́?** [Ṣàtúnṣe ojú-ìwé yìí lórí GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)

@@ -1,153 +1,95 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Pepper_Sync.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zingo 2.0 - Pepper Sync
 
-## Ringkasan Singkat
+Pepper Sync adalah mesin sinkronisasi dompet Zingo, yang dibuat oleh Zingo Labs dan diterbitkan sebagai crate pepper-sync Rust. Mesin ini menemukan dana dan transaksi terlindungi Anda dengan memindai blok, tetapi tidak membaca chain dari awal hingga akhir. Pemindaian dilakukan berdasarkan urutan prioritas, sehingga hal yang penting untuk membelanjakan dana ditangani terlebih dahulu.
 
-* Pepper Sync adalah mesin sinkronisasi yang diperkenalkan dalam Zingo! 2.0, dompet Zcash open-source yang dibuat oleh Zingo Labs.
-* Ia menggunakan sinkronisasi non-linear alih-alih memindai chain dalam potongan sekuensial yang besar, sehingga saldo dan transaksi Anda muncul jauh lebih cepat.
-* Progres disimpan secara berkelanjutan. Jika koneksi terputus atau aplikasi ditutup, sinkronisasi akan dilanjutkan dari tempat terakhir berhenti alih-alih mengulang dari awal.
-* Anda dapat melakukan pengeluaran sebelum sinkronisasi selesai.
-* Transaksi terlindungi tetap privat di seluruh proses tersebut.
+<FaqGlance items='[{"label":"Pemindaian","text":"Tidak linear: rentang blok memiliki prioritas, dimulai dari yang tertinggi"},{"label":"Membelanjakan sebelum sinkronisasi selesai","text":"Ya, untuk note yang sudah dipindai"},{"label":"Menjeda dan melanjutkan","text":"Ya. Sinkronisasi dapat dijeda, dilanjutkan, atau dihentikan"},{"label":"Crate","text":"pepper-sync di docs.rs, lisensi MIT","href":"https://docs.rs/pepper-sync"}]' />
 
-## Penjelasan Inti
+> **Singkatnya:** Pepper Sync memindai blok yang paling penting terlebih dahulu, memungkinkan Anda membelanjakan note yang sudah ditemukan, serta dapat dijeda dan dilanjutkan. Dokumentasi crate tidak mencantumkan angka kecepatan, begitu pula halaman ini. Terakhir diverifikasi pada November 2026.
 
-Zingo 2.0 adalah rilis dompet Zingo!, sebuah dompet open-source yang ringan dan dibuat untuk komunitas Zcash, yang memperkenalkan Pepper Sync, peningkatan besar yang merombak total cara dompet terhubung dengan blockchain. Rilis berikutnya tetap menyertakan Pepper Sync: rilis mobile saat ini, [Zingo 3.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324) (31 Oktober 2026), menambahkan dukungan NU7 dan fitur swap bawaan.
+## Cara kerjanya
 
-Di masa lalu, proses sinkronisasi bisa terasa sangat lambat, rentan terhadap kesalahan, dan memakan banyak sumber daya, yang terkadang memaksa pengguna untuk memulai ulang dari awal. Pepper Sync mengubah semua itu. Fitur ini membuat sinkronisasi menjadi lebih cepat, lebih lancar, lebih andal, dan tidak terlalu membebani perangkat Anda, sambil tetap menjaga privasi transaksi terlindungi sepenuhnya.
+Dompet harus memeriksa setiap blok untuk mencari pembayaran ke alamatnya. Pepper Sync melakukannya dalam enam langkah, sebagaimana dijelaskan dalam dokumentasi crate:
 
-Baik Anda seorang pengguna baru yang sedang mencoba Zcash untuk pertama kalinya, atau anggota komunitas lama yang mengelola banyak dompet terlindungi, Pepper Sync membuat pengalaman tersebut jauh lebih praktis dan menyenangkan.
+1. **Atur rentang.** Dompet melacak rentang blok. Dompet memulai dengan satu rentang dari ketinggian blok terakhirnya ditambah satu hingga ketinggian chain, lalu memisahkan dan menggabungkan rentang seiring proses berlangsung.
+2. **Periksa reorganisasi.** Mesin memverifikasi ulang 10 blok pertama setelah ketinggian terakhir yang dipindai. Jika kontinuitas terputus, mesin memeriksa blok-blok sebelumnya dan menghapus data dompet yang sudah tidak ada di chain.
+3. **Pilih berdasarkan prioritas.** Rentang diberi peringkat: tip chain, verifikasi, note ditemukan, historis, dipindai. Rentang dengan prioritas tertinggi selalu dipindai terlebih dahulu.
+4. **Ambil dan dekripsi.** Loader mengalirkan compact block dalam batch yang dibatasi oleh anggaran keluaran, sehingga penggunaan memori tetap stabil. Thread pekerja mencoba mendekripsi note dan menyusun transaksi secara paralel.
+5. **Pindai berdasarkan shard.** Data subtree dari server menginisialisasi pohon note dompet. Pemindaian diatur berdasarkan shard, sehingga output yang telah didekripsi dapat lebih cepat digunakan untuk membelanjakan dana.
+6. **Deteksi pembelanjaan.** Peta nullifier dan outpoint menunjukkan kapan note Anda dibelanjakan. Saat salah satunya ditemukan, blok-blok di sekitarnya dinaikkan ke prioritas note ditemukan.
 
-### Fitur utama Pepper Sync
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp" alt="Alur sederhana Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-Pepper Sync memperkenalkan beberapa peningkatan:
+<details>
+<summary>Tampilkan alur terperinci</summary>
 
-- Sinkronisasi Jauh Lebih Cepat - Dompet Anda siap dalam hitungan menit, bukan jam.
-- Pembaruan Cerdas - Data diproses dalam potongan yang lebih kecil, menghindari pemindaian ulang secara penuh.
-- Tahan Terhadap Gangguan - Jika koneksi Anda terputus, sinkronisasi akan berlanjut dari titik terakhir.
-- Ringan & Efisien - Dioptimalkan untuk ponsel, laptop, dan perangkat lain dengan daya rendah lainnya.
-- Umpan Balik Lebih Jelas - Pembaruan progres secara real-time mengurangi kebingungan.
-- Menjaga Privasi - Transaksi terlindungi tetap privat selama seluruh proses berlangsung.
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp" alt="Alur terperinci Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-### Apa yang lebih baik dari sebelumnya
+</details>
 
-Versi lama dari Zingo sering kali membuat pengguna frustrasi karena waktu sinkronisasi yang lama, penanganan kesalahan yang tidak jelas, dan penggunaan sumber daya yang berat. Pepper Sync memperbaiki masalah umum ini:
+Sinkronisasi linear yang lebih lama ibarat membaca buku tebal dari halaman pertama sebelum Anda boleh mengatakan apa pun tentangnya. Pepper Sync mencatat halaman mana yang sudah dibaca, membaca bab yang menentukan apa yang dapat Anda belanjakan terlebih dahulu, lalu memungkinkan Anda bertindak sebelum mencapai halaman terakhir.
 
-| Fitur              | Versi Zingo Sebelumnya                 | Zingo 2.0 dengan Pepper Sync               |
-| ------------------ | -------------------------------------- | -------------------------------------------- |
-| Kecepatan Sinkronisasi | Lebih lambat, terutama pada pengaturan awal | Sinkronisasi awal dan berkelanjutan jauh lebih cepat |
-| Penanganan Error   | Terkadang terhenti dan kegagalan tidak jelas | Stabilitas yang ditingkatkan dengan pemulihan otomatis |
-| Pengalaman Pengguna | Sinkronisasi terasa "buram" bagi pendatang baru | Transparan, dengan status dan pembaruan yang lebih jelas |
-| Performa Perangkat | Penggunaan CPU/memori tinggi             | Dioptimalkan untuk penggunaan sumber daya yang lancar |
+## Pengaturan
 
-Singkatnya: sinkronisasi kini lebih cepat, lebih andal, dan lebih mudah dipahami.
+- **Tingkat kinerja.** Rendah, Medium, Tinggi, atau Maksimum. Pengaturan ini menentukan jumlah output yang dimuat sekaligus dan seberapa besar peta nullifier dapat berkembang. Pada tingkat Rendah dan Medium, peta hanya menyimpan tip chain.
+- **Penemuan alamat transparan.** Batas celah dan cakupan alamat (eksternal, internal, serta pengembalian dana atau ephemeral) mengatur seberapa jauh mesin mencari alamat transparan.
 
-## Visual / Analogi
+## Privasi
 
-Bayangkan sinkronisasi dompet lama seperti membaca buku yang sangat panjang dari halaman pertama, dengan suara keras, sebelum Anda diizinkan untuk mengatakan apa pun tentang buku tersebut. Berhenti di tengah jalan, dan Anda harus mulai lagi dari halaman satu. Pepper Sync membaca buku yang sama, tetapi ia menyimpan sebuah pembatas buku, membaca bab-bab yang penting bagi Anda terlebih dahulu, dan membiarkan Anda membicarakan ceritanya sebelum Anda menyelesaikan halaman terakhir.
+Percobaan dekripsi dilakukan di perangkat Anda, sehingga kunci Anda tetap bersama Anda. Sinkronisasi tetap terhubung ke server light wallet, yang dapat melihat alamat IP dan waktu aktivitas Anda, meskipun server tersebut tidak dapat membaca jumlah atau memo terlindungi. [Node Lightwallet](/zcash-tech/lightwallet-nodes) menjelaskan hal ini dan cara menguranginya.
 
-Bookmark adalah bagian yang penting. Setiap versi sebelumnya menganggap sinkronisasi yang terinterupsi sebagai pekerjaan yang sia-sia; Pepper Sync menganggapnya sebagai jeda.
+## Pertanyaan umum
 
-### Panduan visual
+<FaqItem q="Dapatkah saya membelanjakan dana sebelum sinkronisasi selesai?">
 
-- Alur Terperinci - Menampilkan proses lengkap. ![Detailed Flow](/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp)
+Ya, untuk note yang sudah dipindai. Dana dalam rentang yang masih menunggu pemindaian belum tersedia.
 
-- Alur Sederhana - Tampilan cepat untuk pengguna sehari-hari. ![Simplified Flow](/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp)
+</FaqItem>
 
-## Penjelasan Mendalam
+<FaqItem q="Apa yang terjadi jika saya menutup aplikasi atau kehilangan koneksi?">
 
-### Cara kerja Pepper Sync (tampilan sederhana)
+Sinkronisasi tidak dimulai dari awal lagi. Mesin dapat dijeda dan dilanjutkan, dan dompet mencatat rentang blok yang sudah dipindai.
 
-Alih-alih memindai ulang blockchain dalam potongan besar yang berat, Pepper Sync bekerja dalam langkah-langkah kecil yang mudah dikelola—selalu menyimpan progres Anda saat proses berlangsung.
+</FaqItem>
 
-1. Hubungkan - Dompet melakukan pengecekan ke jaringan.
-2. Ambil Blok - Data diunduh secara bertahap.
-3. Verifikasi - Transaksi divalidasi.
-4. Kelola Note Terlindungi - Privasi tetap terjaga setiap saat.
-5. Perbarui Saldo - Dompet diperbarui secara aman.
-6. Simpan Progres - Berhenti dan melanjutkan kembali dengan lancar.
-7. Selesai - Dompet siap untuk melakukan transaksi.
+<FaqItem q="Berapa lama sinkronisasi pertama berlangsung?">
 
-## Implikasi Praktis
+Waktunya bergantung pada perangkat, koneksi, server, dan usia dompet Anda. Dokumentasi crate tidak mencantumkan angka throughput dan halaman ini tidak memiliki tolok ukur, jadi tidak ada angka yang dapat disebutkan.
 
-### Siapa yang mendapat manfaat dari Pepper Sync?
+</FaqItem>
 
-- Pengguna Baru - Dapat menyiapkan dompet dengan cepat tanpa merasa terhambat oleh penundaan.
-- Pengguna Harian - Sinkronisasi yang andal membuat pembayaran terlindungi praktis untuk penggunaan sehari-hari.
-- Developer & Penguji - Waktu sinkronisasi yang lebih singkat berarti siklus pengujian yang lebih cepat.
-- Perangkat Seluler & Ringan - Zingo kini berjalan secara efisien bahkan pada perangkat keras dengan sumber daya terbatas.
+<FaqItem q="Apakah Pepper Sync adalah dompet?">
 
-### Mengapa ini penting bagi Zcash
+Tidak. Ini adalah mesin di dalam Zingo. Anda menginstal Zingo, lalu Pepper Sync berjalan di baliknya.
 
-Zcash dibangun di sekitar transaksi terlindungi, salah satu alat privasi paling kuat dalam cryptocurrency. Namun privasi hanya akan berguna jika dapat diakses dengan mudah.
+</FaqItem>
 
-Pepper Sync membantu dengan cara:
+<FaqItem q="Apakah pemindaian yang lebih cepat mengubah informasi yang dapat dilihat server?">
 
-- Menurunkan hambatan masuk - Pengguna baru dapat memulai dengan cepat.
-- Mendukung kegunaan sehari-hari - Alamat terlindungi menjadi lebih mudah untuk dipercaya.
-- Mendorong pertumbuhan ekosistem - Pengalaman dompet yang lebih baik mendorong lebih banyak adopsi, aplikasi, dan layanan.
+Tidak. Pepper Sync mengubah urutan pemindaian blok, bukan informasi yang diketahui server tentang koneksi Anda.
 
-Dengan meningkatkan pengalaman dompet, Pepper Sync memperkuat seluruh ekosistem Zcash.
+</FaqItem>
 
-### Memulai: onboarding dengan Zingo 2.0
+## Memulai
 
-1. Unduh Dompet - Dapatkan versi yang tepat dari [zingolabs.org](https://zingolabs.org/) atau halaman rilis GitHub untuk [seluler](https://github.com/zingolabs/zingo-mobile/releases) dan [desktop](https://github.com/zingolabs/zingo-pc/releases)
-2. Atur Dompet Anda - Buat dompet baru atau pulihkan dari frasa pemulihan yang sudah ada. [Zingo 2.0 dengan Zingo Labs](https://www.youtube.com/watch?v=FREwMzf_LlM)
-3. Biarkan Pepper Sync Berjalan - Pantau indikator progres saat dompet Anda diperbarui. [Menjalankan Pepper Sync](https://x.com/ZingoLabs/status/1961871338441724191)
-4. Mulai Gunakan Zcash - Kirim dan terima transaksi terlindungi ZEC segera setelah sinkronisasi selesai.
-5. Tidak Perlu Khawatir Tentang Gangguan - Jika aplikasi tertutup atau koneksi terputus, Pepper Sync akan berlanjut secara otomatis.
+1. Dapatkan Zingo dari kanal resmi [Zingo Labs](https://github.com/zingolabs).
+2. Buat dompet atau pulihkan dompet dari frasa pemulihan Anda. Zingo Labs memiliki video [Zingo 2.0](https://www.youtube.com/watch?v=FREwMzf_LlM).
+3. Biarkan sinkronisasi pertama berjalan. Anda dapat memantaunya di aplikasi, seperti dalam [Zingo Labs unggahan ini](https://x.com/ZingoLabs/status/1961871338441724191).
+4. Kirim dan terima ZEC terlindungi setelah note Anda dipindai.
 
-## Kesalahan Umum
+## Halaman terkait
 
-**Menganggap Pepper Sync sebagai dompet tersendiri**. Pepper Sync adalah mesin sinkronisasi di dalam dompet Zingo!, bukan aplikasi terpisah. Anda menginstal Zingo; Pepper Sync adalah apa yang berjalan di bawahnya.
+- [ZcashSinkronisasi Dompet](/zcash-tech/zcash-wallet-syncing): cara kerja sinkronisasi dompet di seluruh ekosistem Zcash
+- [Node Lightwallet](/zcash-tech/lightwallet-nodes): server yang digunakan dompet light wallet seperti Zingo untuk melakukan sinkronisasi
+- [Zaino](/zcash-tech/zaino): indexer yang dikembangkan oleh tim Zingo
+- [Dompet](/using-zcash/wallets): direktori dompet Zcash
 
-**Mengasumsikan sinkronisasi yang lebih cepat berarti privasi yang lebih lemah**. Kecepatan tersebut berasal dari bagaimana data blok diambil, diurutkan, dan disimpan dalam cache, bukan dari pengungkapan informasi lebih lanjut. Transaksi terlindungi tetap privat di seluruh prosesnya.
+## Bacaan lebih lanjut
 
-**Dengan asumsi Anda harus tersinkronisasi sepenuhnya sebelum dapat melakukan pengeluaran**. Melakukan pengeluaran sebelum sinkronisasi selesai adalah salah satu fitur utama dari Pepper Sync, sehingga Anda tidak perlu menunggu dompet mencapai ujung rantai (chain tip).
-
-## FAQ - Pertanyaan umum
-
-**T: Apakah saya harus melakukan pemindaian ulang setiap kali saya membuka dompet?**
-
-A: Tidak. Pepper Sync menyimpan progres, sehingga Anda hanya melakukan pembaruan dari titik terakhir.
-
-**T: Apa yang terjadi jika koneksi internet saya terputus?**
-
-Sinkronisasi berhenti sejenak dan berlanjut kemudian tanpa perlu memulai ulang.
-
-**T: Apakah privasi saya aman saat melakukan sinkronisasi?**
-
-Ya. Transaksi terlindungi tetap sepenuhnya privat.
-
-**Q: Berapa lama sinkronisasi pertama berlangsung?**
-
-Biasanya hanya beberapa menit, bukan berjam-jam, tergantung pada perangkat dan internet Anda.
-
-**T: Bisakah saya menggunakan dompet sebelum sinkronisasi selesai?**
-
-A: Ya. Pepper Sync mendukung pengeluaran sebelum sinkronisasi selesai, sehingga Anda tidak perlu menunggu dompet mencapai ujung rantai.
-
-## Kesimpulan
-
-Dengan Zingo 2.0 Pepper Sync, sinkronisasi bukan lagi kendala terbesar dari dompet terlindungi. Kini prosesnya menjadi cepat, stabil, dan ramah pengguna, sehingga menurunkan hambatan bagi pendatang baru dan membuat penggunaan sehari-hari jauh lebih praktis.
-
-Bagi pengguna, ini berarti waktu tunggu yang lebih singkat dan privasi yang lebih tinggi. Bagi developer, ini berarti fondasi yang lebih kuat untuk dibangun. Bagi ekosistem Zcash, ini adalah langkah lain menuju pembuatan transaksi terlindungi yang dapat diakses oleh semua orang.
-
-Zingo 2.0 dengan Pepper Sync bukan sekadar peningkatan; ini adalah sebuah lompatan maju untuk kripto yang privat dan dapat digunakan.
-
-## Halaman Terkait
-
-- Sinkronisasi Dompet [Zcash](/zcash-tech/zcash-wallet-syncing) — bagaimana sinkronisasi dompet bekerja di seluruh ekosistem Zcash.
-- Node [Lightwallet](/zcash-tech/lightwallet-nodes) — infrastruktur yang digunakan untuk sinkronisasi dompet ringan seperti Zingo.
-- [Zaino](/zcash-tech/zaino) — indexer yang dikembangkan oleh tim Zingo.
-- [Dompet](/wallets) — direktori lengkap dari dompet Zcash dan fitur-fiturnya.
-
-## Pembelajaran Lebih Lanjut
-
-- Repositori GitHub Zingo! [](https://github.com/zingolabs/zingolib)
-- Forum Komunitas ](https://forum.zcashcommunity.com/) [Zcash
-- Pengumuman Resmi - [Zingo Labs Twitter](https://twitter.com/ZingoLabs)
-
-___
+- [Dokumentasi crate pepper-sync](https://docs.rs/pepper-sync)
+- [Zingo LabsRepositori kode](https://github.com/zingolabs)
+- [Zingo Labsdi X](https://twitter.com/ZingoLabs)
+- [ZcashForum Komunitas](https://forum.zcashcommunity.com/)
