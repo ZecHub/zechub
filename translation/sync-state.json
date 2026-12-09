@@ -40643,7 +40643,7 @@
       "src_commit": "d7a1e6c69d92b9953cb92fd433faac01fe0204d1",
       "engine": "nllb",
       "mode": "full",
-      "tool": "nllb-200-3.3B+handfix",
+      "tool": "nllb-200-3.3B+handfix+linkrepair",
       "edited": false
     },
     "Privacy_Tools/GrapheneOS.md": {
@@ -41459,7 +41459,7 @@
       "src_commit": "b117773198de9576bf719481de0091455a37c791",
       "engine": "nllb",
       "mode": "full",
-      "tool": "nllb-200-3.3B+prose-retranslate+termrepair",
+      "tool": "nllb-200-3.3B+prose-retranslate+termrepair+linkrepair",
       "edited": false
     },
     "Zcash_Organizations/Shielded_Labs.md": {
@@ -41483,7 +41483,7 @@
       "src_commit": "77643fa2540176b0c4f1a64214e8b6fd911d796d",
       "engine": "nllb",
       "mode": "full",
-      "tool": "nllb-200-3.3B+prose-retranslate+termrepair",
+      "tool": "nllb-200-3.3B+prose-retranslate+termrepair+linkrepair",
       "edited": false
     },
     "Zcash_Organizations/ZKAV.md": {
@@ -41523,7 +41523,7 @@
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Organizations/Zingo_Labs.md": {
@@ -41555,7 +41555,7 @@
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Tech/Detecting_Shielded_Payments.md": {
@@ -41779,7 +41779,7 @@
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "Zcash_Tech/Sprout.md": {
@@ -42363,7 +42363,7 @@
       "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+linkrepair",
       "edited": false
     },
     "guides/ShapeShift_Zcash.md": {
