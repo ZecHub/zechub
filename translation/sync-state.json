@@ -789,7 +789,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix+linkrepair",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -18409,7 +18409,7 @@
       "src_commit": "2fd9d810921554801c404604ade13c6700d89528",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Start_Here/How_Zcash_Is_Organized.md": {
@@ -19143,7 +19143,7 @@
       "src_commit": "0c76bcf2281862c161e974b5752fdaac494f4f82",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -19905,7 +19905,7 @@
       "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
