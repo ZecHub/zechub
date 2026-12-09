@@ -30541,7 +30541,7 @@
       "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+pt-sync2",
       "edited": false
     },
     "Privacy_Tools/Shade_Protocol.md": {
@@ -30576,7 +30576,7 @@
       "src_commit": "2cd6a8cc50753d231cc8dba17dc3e74a18365d79",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+pt-sync2",
       "edited": false
     },
     "Research/Dash_Zcash_Orchard_Integration.md": {
