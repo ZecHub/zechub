@@ -53,7 +53,7 @@
       "src_commit": "ded3f826111d1b585d29f8a4faa6f91696c1fdf9",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "gt-static+handfix+termrepair",
       "edited": false
     },
     "Privacy_Tools/GrapheneOS.md": {
@@ -725,7 +725,7 @@
       "src_commit": "5af2d71ddf210b6397ff9a8dd3c9504fb0595b31",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+linkrepair+handlefix",
+      "tool": "gt-static+linkrepair+handlefix+termrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -789,7 +789,7 @@
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix+linkrepair",
+      "tool": "gt-static+handfix+linkrepair+termrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -1141,7 +1141,7 @@
       "src_commit": "6ae44f812db74fd21e83fcb66ce903e0be08d52c",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "gt-static+handfix+termrepair",
       "edited": false
     },
     "Zcash_Tech/Sprout.md": {
@@ -1557,7 +1557,7 @@
       "src_commit": "1016455f585ca46eda1781a8114b34dcd0028942",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static+handfix",
+      "tool": "gt-static+handfix+termrepair",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -1693,7 +1693,7 @@
       "src_commit": "4278910bf8dd3f4ccc522204674bebe2839d960b",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static",
+      "tool": "gt-static+termrepair",
       "edited": false
     },
     "guides/ShapeShift_Zcash.md": {
@@ -14330,7 +14330,7 @@
       "src_commit": "2fd9d810921554801c404604ade13c6700d89528",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+termrepair",
       "edited": false
     },
     "Start_Here/How_Zcash_Is_Organized.md": {
@@ -14776,7 +14776,7 @@
       "src_commit": "4cceaa831a035a9b8eede0fd32c177b172dba7eb",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+linkrepair",
+      "tool": "claude-opus-5-5+linkrepair+termrepair",
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
@@ -14840,7 +14840,7 @@
       "src_commit": "9c87579a42a4fdeb0eef5e16ebc4ef820b7ad51f",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+termrepair",
       "edited": false
     },
     "Zcash_Community/Zcash_Governance.md": {
@@ -15026,7 +15026,7 @@
       "src_commit": "5e010993383601ece835e692b9b70da52dca01a6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+termrepair",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -15764,7 +15764,7 @@
       "src_commit": "56e206a4c7efd647b6bb22ffc8bdff62a342a203",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+termrepair",
       "edited": false
     },
     "guides/Blockchain_Explorers.md": {
@@ -16126,7 +16126,7 @@
       "src_commit": "a1d48cea5ea720d2ca306d6b796016161835c831",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+termrepair",
       "edited": false,
       "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
       "served_slug": "guides/raspberry-pi-4-zebra-node"
@@ -16136,7 +16136,7 @@
       "src_commit": "a1d48cea5ea720d2ca306d6b796016161835c831",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+termrepair",
       "edited": false,
       "served_hash": "sha256:f42f6ff16fcfb74eab58675ed82faa526a82694ba88ffa5486a910d9f30aba5e",
       "served_slug": "privacy-tools/arti-tor"
@@ -16146,7 +16146,7 @@
       "src_commit": "a1d48cea5ea720d2ca306d6b796016161835c831",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+termrepair",
       "edited": false,
       "served_hash": "sha256:8435b77de16eb0ea5a5a1b047cffc8672ef7e2f8c7daa740269511992627176d",
       "served_slug": "zcash-organizations/obscura-labs"
@@ -16156,7 +16156,7 @@
       "src_commit": "a1d48cea5ea720d2ca306d6b796016161835c831",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+termrepair",
       "edited": false,
       "served_hash": "sha256:3b74fff9ba4676e813136680bc6c870c37f411c2c4ffa4549a88735ccea0d4f5",
       "served_slug": "zcash-organizations/valar-group"
@@ -16166,7 +16166,7 @@
       "src_commit": "a1d48cea5ea720d2ca306d6b796016161835c831",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+termrepair",
       "edited": false,
       "served_hash": "sha256:4f6835387ab650f61f313684106e1b1388f442c75fb67a3b1c19a5aaa8cdadec",
       "served_slug": "zcash-organizations/zcash-labs"
@@ -16176,7 +16176,7 @@
       "src_commit": "a1d48cea5ea720d2ca306d6b796016161835c831",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+termrepair",
       "edited": false,
       "served_hash": "sha256:5d3325f7e51d59f2b01e038fd80489ae605ecc586564c9ef98a891268f51bbc2",
       "served_slug": "zcash-tech/shielded-cold-signing"
