@@ -125,15 +125,16 @@ Zebra writes a new cookie each time it starts, readable only by the `zebra` user
 
 ## Keep zebrad upgraded: every release stops itself
 
-Each Zebra release has an end-of-support height on Mainnet. For its last 4 days, zebrad logs `Your Zebra release is too old and it will stop running`. Once the chain passes that height, zebrad halts with a `Zebra refuses to run` panic about 10 seconds after every start. `Restart=on-failure` can't get past this: the service keeps restarting into the same halt until you install a newer release.
+Each Zebra release has an end-of-support height on Mainnet. Shortly before it (the last 4 days for 7.2.0, only the last day for 7.3.0), zebrad logs `Your Zebra release is too old and it will stop running`. Once the chain passes that height, zebrad halts with a `Zebra refuses to run` panic about 10 seconds after every start. `Restart=on-failure` can't get past this: the service keeps restarting into the same halt until you install a newer release.
 
 | Release | Stops on Mainnet |
 |---------|------------------|
 | [7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) (22 October 2026) | after block 3,684,728, around 17 December 2026 |
 | [7.1.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.1.0) (16 November 2026) | around 10 December 2026 |
 | [7.2.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0) (1 December 2026) | after block 3,684,728, around 17 December 2026 |
+| [7.3.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.3.0) (7 December 2026) | after block 3,676,768, around 14 December 2026 |
 
-So a node that moved to 7.1.0 stops a week before one still on 7.0.0. These dates come from each release's `end_of_support.rs` and release notes (checked 2 December 2026). 7.2.0 also fixes three ways a peer could stall a node's sync or crash it, so the Zebra team asks every node operator to upgrade. Testnet nodes don't halt.
+So a newer release can stop before an older one: 7.1.0 stops a week before 7.0.0, and 7.3.0 about two days before 7.2.0. 7.3.0 is supported for only 7 days, and its release notes ask operators to move to the next release before it stops. These dates come from each release's `end_of_support.rs` and release notes (checked 10 December 2026). 7.2.0 also fixes three ways a peer could stall a node's sync or crash it, so the Zebra team asks every node operator to be on 7.2.0 or later. Testnet nodes don't halt.
 
 zebrad logs the height it runs until once an hour, so you can check your own node:
 
