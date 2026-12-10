@@ -594,14 +594,15 @@
 
 ## [Wizard Wallet](https://wizardwallet.app/)
  ![logo](/content-images/wallets/Wizard Wallet.webp "Wizard Wallet")
+ - Source Code: https://gitlab.com/principle-zero-labs-group/wizard
  - Devices: Mobile | Desktop
- - Operating System: Android | iOS | macOS
+ - Operating System: Android | macOS
  - Wallet Support: 24-Word Recovery Phrase | Self-Custodial | Secure Key Storage
- - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
- - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
- - NU7: Not Verified
+ - Pools: Transparent | Sapling | Orchard | Ironwood
+ - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication | NEAR Intents | OHTTP
+ - NU7: Compatible
  - Stage: Beta
- - Source: Closed Source
+ - Source: Open Source
 
 ---
 
