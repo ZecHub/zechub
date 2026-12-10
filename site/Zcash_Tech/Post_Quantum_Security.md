@@ -10,7 +10,7 @@
 - "Post-quantum" means cryptography that runs on ordinary computers but is designed to resist attacks from future quantum computers.
 - Zcash is not fully post-quantum today.
 - Shielded Zcash reduces the amount of public transaction data that future attackers can study, but shielded usage is not the same as full quantum resistance.
-- Zcash is preparing through research, ZIPs, and upgrade proposals such as ZIP 2005 and Project Tachyon.
+- Zcash is preparing through research, ZIPs, and upgrade proposals such as ZIP 2005, Project Tachyon, the near-term **Bonsai** signature proposal for the transparent pool, and the longer-term **Epoch** project for shielded post-quantum cryptography.
 - A safe post-quantum migration has to protect funds, privacy, wallets, exchanges, and consensus rules at the same time.
 
 For what Ironwood changed and a dated status of each piece, see [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum).
@@ -126,6 +126,33 @@ Recoverability is not the same as full post-quantum security. It is narrower and
 
 For beginners, think of this as an emergency exit plan. It does not replace the whole building, but it helps people leave the old room safely if the old lock becomes weak.
 
+Ironwood (NU6.3) shipped quantum-recoverable notes as a bridge. This gives holders of the majority of shielded ZEC a recovery path if elliptic-curve assumptions become unsafe, while longer-term post-quantum designs are developed.
+
+### Bonsai: Near-Term Post-Quantum Signatures for the Transparent Pool
+
+In early December 2026, Zakura (the Zcash full-node project developed by Project Tachyon and Valar Group) introduced **Bonsai**, a proposed post-quantum signature scheme specifically for Zcash’s transparent pool.
+
+Bonsai is a 160-bit secure variant of the SPHINCS family of hash-based signatures (technical identifier ZPQ-SHA2-160). It is designed around the ideas in NIST’s SLH-DSA standard (FIPS 205) but with parameters tuned for blockchain use. Key properties include:
+
+- Public key size: 40 bytes
+- Signature size: 7,812 bytes (roughly half the size of some comparable standardized parameter sets)
+- Practical signing performance on hardware wallets and mobile devices
+- Two profiles: a regular profile suitable for everyday users and hardware wallets (supporting on the order of millions of signatures per key) and a high-volume profile for exchanges, mining pools, and similar services
+
+Zakura stated the goal of shipping Bonsai to Zcash within weeks. On the day of the announcement there was reported broad consensus among engineers and cryptographers across the ecosystem to deploy a SPHINCS-style scheme like Bonsai in December 2026.
+
+**Important status notes**: Bonsai is currently a research proposal. As of early December 2026 it had no formal security proof, no independent external review, no ZIP, and no activation height. Even after deployment, transparent holders would need to move funds to new Bonsai-secured addresses themselves; the upgrade does not automatically protect existing transparent coins.
+
+Bonsai addresses the transparent-pool risk (elliptic-curve signatures) on a relatively short timeline. It does not cover shielded transactions.
+
+### Epoch: Longer-Term Post-Quantum Cryptography for Shielded Zcash
+
+In October 2026, Shielded Labs announced **Epoch**, a dedicated research and engineering project to develop production-ready, high-assurance post-quantum cryptography for Zcash.
+
+Epoch’s goal is to future-proof Zcash against quantum computing, increasingly capable AI, sophisticated hackers, and adversarial governments. The project aims for a production-ready cryptographic implementation by the end of 2027 that provides at least 128 bits of security for confidentiality and soundness, relies on minimal and well-understood assumptions, and includes formal verification. It is intended to complement other work (including Project Tachyon) and to make the uncertainty of quantum timelines largely irrelevant for Zcash users’ funds and privacy.
+
+The Epoch cryptography team includes Ulrich Haböck (Chief Cryptographer), Luke Edwards, and Suyash Bagad.
+
 ### Project Tachyon Looks Toward Larger Protocol Improvements
 
 Project Tachyon is a proposed Zcash upgrade focused on scale, sync, and state growth. Its public site says the proposal aims to shrink transactions, reduce validator state growth, and obtain full post-quantum privacy as a side effect.
@@ -147,6 +174,8 @@ Zcash may eventually need spend authorization that does not rely on quantum-vuln
 This could use post-quantum signatures, hybrid signatures, or another design. A hybrid design uses both classical and post-quantum checks during a transition period, so the system does not depend on only one assumption.
 
 The challenge is size and cost. Post-quantum signatures can be larger than today's signatures, which affects transaction size, bandwidth, fees, mobile wallets, and hardware wallets.
+
+Bonsai is a concrete near-term example of this approach applied to the transparent pool: a hash-based signature scheme engineered for practical signing on hardware wallets and for reasonable signature sizes on-chain.
 
 ### New Address And Key Formats
 
@@ -181,7 +210,7 @@ Future work may need to review or replace:
 - Merkle tree assumptions
 - Note encryption and viewing-key behavior
 
-Some components may be acceptable with adjusted parameters. Other components may need new designs.
+Some components may be acceptable with adjusted parameters. Other components may need new designs. Projects such as Epoch are focused on these longer-term shielded challenges.
 
 ## Beginner Examples
 
@@ -242,7 +271,7 @@ For Zcash, the hardest part is not only keeping coins spendable. The hard part i
 
 Quantum computers could eventually threaten some cryptography used by blockchains. Post-quantum cryptography is the long-term answer, but it has to be deployed carefully.
 
-Zcash is not fully post-quantum today. However, Zcash has useful strengths: shielded transactions reduce public exposure, the network has a history of cryptographic upgrades, and current research such as ZIP 2005 and Project Tachyon is already aimed at future quantum risks.
+Zcash is not fully post-quantum today. However, Zcash has useful strengths: shielded transactions reduce public exposure, the network has a history of cryptographic upgrades, and current research and proposals—including ZIP 2005 / Ironwood recoverability, the Bonsai transparent-signature proposal, Project Tachyon, and the Epoch project—are already aimed at future quantum risks.
 
 For beginners, the main idea is simple: privacy today reduces future data exposure, and careful upgrades can help Zcash move toward stronger quantum-era security without sacrificing usability.
 
@@ -261,5 +290,7 @@ For beginners, the main idea is simple: privacy today reduces future data exposu
 - [NIST Post-Quantum Cryptography Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
 - [ZIP 2005: Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
 - [Project Tachyon](https://tachyon.z.cash/)
+- [Bonsai (Zakura proposal)](https://bonsai.zakura.com/)
+- [Epoch: Future-Proof Cryptography for Zcash (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
 - [Zcash Protocol Specification](https://zips.z.cash/protocol/protocol.pdf)
 - [Halo 2 Book](https://zcash.github.io/halo2/)
