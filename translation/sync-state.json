@@ -11272,12 +11272,13 @@
     },
     "Start_Here/Development_Fund.md": {
       "src": "sha256:628aa0394033f04b15dc73aa588dacc95ac7e98da7f4ad8da1fdeb2e9ab1409d",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src_commit": "101207e8c5d61bcae3926adbb2122b7eb4178ff6",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "z-ai/glm-5.3-flash",
       "edited": false,
-      "served_hash": "sha256:8916c363a9d02f7e127c4a7248f7d3b5764ac062d9d40a4542a2a341f429d22a"
+      "served_hash": "sha256:4a7d5375a6d053dc1fbe03cb25fe97310173345831b57d6b4002d8d58abf5643",
+      "served_slug": "start-here/development-fund"
     },
     "Start_Here/Fungibility_Explained_Simply.md": {
       "src": "sha256:8db43305653612356792e3560f77aa0e56fc69bd92c2e00f8d6f18e2167f138e",
@@ -11361,12 +11362,13 @@
     },
     "Start_Here/Zcash_Monetary_Policy.md": {
       "src": "sha256:2fc0eec9477df13bb831f7c210a1e58ad97c845ba479442bb9843e4a382c5498",
-      "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
+      "src_commit": "101207e8c5d61bcae3926adbb2122b7eb4178ff6",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "z-ai/glm-5.3-flash",
       "edited": false,
-      "served_hash": "sha256:1aad761b3c8fa11d5bb7ef0743bedf37f0f5a993040fb4b765cbc69189c6b007"
+      "served_hash": "sha256:758cf8ea44bad683bfff573544978910ba83d1bb95a545c4ae7da182eaf1dac0",
+      "served_slug": "start-here/zcash-monetary-policy"
     },
     "Start_Here/Zcash_Resources.md": {
       "src": "sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53",
@@ -17844,12 +17846,12 @@
     },
     "Start_Here/Development_Fund.md": {
       "src": "sha256:628aa0394033f04b15dc73aa588dacc95ac7e98da7f4ad8da1fdeb2e9ab1409d",
-      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
+      "src_commit": "101207e8c5d61bcae3926adbb2122b7eb4178ff6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "z-ai/glm-5.3-flash",
       "edited": false,
-      "served_hash": "sha256:8916c363a9d02f7e127c4a7248f7d3b5764ac062d9d40a4542a2a341f429d22a",
+      "served_hash": "sha256:4a7d5375a6d053dc1fbe03cb25fe97310173345831b57d6b4002d8d58abf5643",
       "served_slug": "start-here/development-fund"
     },
     "Start_Here/Fungibility_Explained_Simply.md": {
@@ -17940,12 +17942,12 @@
     },
     "Start_Here/Zcash_Monetary_Policy.md": {
       "src": "sha256:2fc0eec9477df13bb831f7c210a1e58ad97c845ba479442bb9843e4a382c5498",
-      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
+      "src_commit": "101207e8c5d61bcae3926adbb2122b7eb4178ff6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "z-ai/glm-5.3-flash",
       "edited": false,
-      "served_hash": "sha256:1aad761b3c8fa11d5bb7ef0743bedf37f0f5a993040fb4b765cbc69189c6b007",
+      "served_hash": "sha256:758cf8ea44bad683bfff573544978910ba83d1bb95a545c4ae7da182eaf1dac0",
       "served_slug": "start-here/zcash-monetary-policy"
     },
     "Start_Here/Zcash_Resources.md": {
@@ -26706,12 +26708,13 @@
     },
     "Start_Here/Development_Fund.md": {
       "src": "sha256:628aa0394033f04b15dc73aa588dacc95ac7e98da7f4ad8da1fdeb2e9ab1409d",
-      "src_commit": "f58c7f5fce1df21e8c4b1fb3e2df99ca30e12d79",
+      "src_commit": "101207e8c5d61bcae3926adbb2122b7eb4178ff6",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "z-ai/glm-5.3-flash",
       "edited": false,
-      "served_hash": "sha256:8916c363a9d02f7e127c4a7248f7d3b5764ac062d9d40a4542a2a341f429d22a"
+      "served_hash": "sha256:4a7d5375a6d053dc1fbe03cb25fe97310173345831b57d6b4002d8d58abf5643",
+      "served_slug": "start-here/development-fund"
     },
     "Start_Here/Fungibility_Explained_Simply.md": {
       "src": "sha256:8db43305653612356792e3560f77aa0e56fc69bd92c2e00f8d6f18e2167f138e",
@@ -26795,12 +26798,13 @@
     },
     "Start_Here/Zcash_Monetary_Policy.md": {
       "src": "sha256:2fc0eec9477df13bb831f7c210a1e58ad97c845ba479442bb9843e4a382c5498",
-      "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
+      "src_commit": "101207e8c5d61bcae3926adbb2122b7eb4178ff6",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "z-ai/glm-5.3-flash",
       "edited": false,
-      "served_hash": "sha256:1aad761b3c8fa11d5bb7ef0743bedf37f0f5a993040fb4b765cbc69189c6b007"
+      "served_hash": "sha256:758cf8ea44bad683bfff573544978910ba83d1bb95a545c4ae7da182eaf1dac0",
+      "served_slug": "start-here/zcash-monetary-policy"
     },
     "Start_Here/Zcash_Resources.md": {
       "src": "sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53",
@@ -33265,12 +33269,13 @@
     },
     "Start_Here/Development_Fund.md": {
       "src": "sha256:628aa0394033f04b15dc73aa588dacc95ac7e98da7f4ad8da1fdeb2e9ab1409d",
-      "src_commit": "ac8fb3416d682acfb069aa94cae6692016f218a4",
+      "src_commit": "101207e8c5d61bcae3926adbb2122b7eb4178ff6",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "z-ai/glm-5.3-flash",
       "edited": false,
-      "served_hash": "sha256:8916c363a9d02f7e127c4a7248f7d3b5764ac062d9d40a4542a2a341f429d22a"
+      "served_hash": "sha256:4a7d5375a6d053dc1fbe03cb25fe97310173345831b57d6b4002d8d58abf5643",
+      "served_slug": "start-here/development-fund"
     },
     "Start_Here/Fungibility_Explained_Simply.md": {
       "src": "sha256:8db43305653612356792e3560f77aa0e56fc69bd92c2e00f8d6f18e2167f138e",
@@ -33354,12 +33359,13 @@
     },
     "Start_Here/Zcash_Monetary_Policy.md": {
       "src": "sha256:2fc0eec9477df13bb831f7c210a1e58ad97c845ba479442bb9843e4a382c5498",
-      "src_commit": "10d300f18f2befe81ce14a7ae5a6d4a393a9ba0c",
+      "src_commit": "101207e8c5d61bcae3926adbb2122b7eb4178ff6",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "z-ai/glm-5.3-flash",
       "edited": false,
-      "served_hash": "sha256:1aad761b3c8fa11d5bb7ef0743bedf37f0f5a993040fb4b765cbc69189c6b007"
+      "served_hash": "sha256:758cf8ea44bad683bfff573544978910ba83d1bb95a545c4ae7da182eaf1dac0",
+      "served_slug": "start-here/zcash-monetary-policy"
     },
     "Start_Here/Zcash_Resources.md": {
       "src": "sha256:5c7a81c3b60d3b8525c4008132d4329e807f8015315c53da1ab4c14c31223c53",
