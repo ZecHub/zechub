@@ -128,7 +128,7 @@ For beginners, think of this as an emergency exit plan. It does not replace the 
 
 Ironwood (NU6.3) shipped quantum-recoverable notes as a bridge. This gives holders of the majority of shielded ZEC a recovery path if elliptic-curve assumptions become unsafe, while longer-term post-quantum designs are developed.
 
-### Bonsai: Near-Term Post-Quantum Signatures for the Transparent Pool
+### Bonsai: NEAR-Term Post-Quantum Signatures for the Transparent Pool
 
 In early December 2026, Zakura (the Zcash full-node project developed by Project Tachyon and Valar Group) introduced **Bonsai**, a proposed post-quantum signature scheme specifically for Zcash’s transparent pool.
 
