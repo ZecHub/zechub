@@ -1,10 +1,10 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Custodial_Exchanges.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редагувати сторінку"/>
 </a>
 
 # <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   Кастодіальні біржі
 
-Ironwood — це екранований пул, що з’явився з оновленням мережі в липні 2026 року. Біржі, які працюють лише з прозорими t-адресами, ніколи з ним не взаємодіють, тому для них зазначено «не застосовується». Якщо біржа працює з екранованими адресами, але не повідомила, який пул використовує, це вказано замість припущень.
+Ironwood — це захищений пул, який з’явився разом з оновленням мережі у липні 2026 року. Біржі, що працюють лише з прозорими t-адресами, не взаємодіють із ним, тому для них зазначено «не застосовується». Якщо біржа підтримує захищені адреси, але не повідомила, який пул використовує, це вказано замість припущень.
 
 ---
 
@@ -16,15 +16,15 @@ Ironwood — це екранований пул, що з’явився з он�
 
 - Вебсайт: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - Пари: ZEC/BTC
-- Підтримка: Прозорі адреси
-- Час депозиту: Близько 10 хвилин (24 підтверджень)
+- Підтримка: Прозорий
+- Час депозиту: Близько 10 хвилин (24 підтвердження)
 - Ironwood: Не застосовується, лише прозорі адреси
 ___
 
 ### [Backpack](https://backpack.exchange)
 
 <a href="https://backpack.exchange">
-    <img src="/content-images/_unavailable.svg" alt="Backpack Logo" width="200" height="100"/>
+    <img src="/content-images/_unavailable.svg" alt="Логотип Backpack" width="200" height="100"/>
 </a>
 
 - Вебсайт: [Backpack](https://backpack.exchange)
@@ -37,39 +37,41 @@ ___
 ### [Binance](https://binance.com)
 
 <a href="https://binance.com">
-    <img src="/content-images/_unavailable.svg" alt="Binance Logo" width="200" height="100"/>
+    <img src="/content-images/_unavailable.svg" alt="Логотип Binance" width="200" height="100"/>
 </a>
 
 - Вебсайт: [Binance](https://binance.com)
 - Пари: ALL/ZEC
-- Підтримка: Прозорі (депозит на TEX Address)
+- Підтримка: Прозорий (депозит на TEX Address)
 - Час депозиту: 10 хвилин
 - Ironwood: Не застосовується, лише прозорі адреси
+___
 
 ### [BitcoinVN](https://bitcoinvn.io)
 
 <a href="https://bitcoinvn.io">
-    <img src="/content-images/_unavailable.svg" alt="BitcoinVN Logo" width="200" height="100"/>
+    <img src="/content-images/_unavailable.svg" alt="Логотип BitcoinVN" width="200" height="100"/>
 </a>
 
 - Вебсайт: [BitcoinVN](https://bitcoinvn.io)
 - Пари: BTC/ZEC, ETH/ZEC, USDT/ZEC, XMR/ZEC, LTC/ZEC, DASH/ZEC
-- Підтримка: Прозорі | Екрановані (депозит і виведення на z-адреси)
-- Час депозиту: Миттєво (некостодіальний обмін)
+- Підтримка: Прозорий | Захищений (депозит і виведення на z-адреси)
+- Час депозиту: Миттєво (некастодіальний обмін)
 - Ironwood: Не вказано
 ___
 
 ### [Bitfinex](https://bitfinex.com)
 
 <a href="https://bitfinex.com">
-    <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Bitfinex_Logo_light.svg" alt="Bitfinex Logo" width="200" height="100"/>
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Bitfinex_Logo_light.svg" alt="Логотип Bitfinex" width="200" height="100"/>
 </a>
 
 - Вебсайт: [Bitfinex](https://bitfinex.com)
 - Пари: ALL/ZEC
-- Підтримка: Прозорі
+- Підтримка: Прозорий
 - Час депозиту: 9 хвилин
 - Ironwood: Не застосовується, лише прозорі адреси
+___
 
 ### [Coinbase](https://coinbase.com)
 
@@ -79,33 +81,34 @@ ___
 
 - Вебсайт: [Coinbase](https://coinbase.com)
 - Пари: ALL/ZEC
-- Підтримка: Прозорі
+- Підтримка: Прозорий
 - Час депозиту: 26 хвилин
 - Ironwood: Не застосовується, лише прозорі адреси
+___
 
  ### [Gemini](https://gemini.com)
 
 <a href="https://gemini.com">
-    <img src="/content-images/Gemini-Symbol-ddd31ee98b.webp" alt="Gemini Custodian Exchange Logo" width="200" height="100"/>
+    <img src="/content-images/Gemini-Symbol-ddd31ee98b.webp" alt="Логотип кастодіальної біржі Gemini" width="200" height="100"/>
 </a>
 
 - Вебсайт: [Gemini](https://gemini.com)
 - Пари: ALL/ZEC
-- Підтримка: Прозорі | Екрановані та уніфіковані виведення коштів, Orchard з листопада 2025
+- Підтримка: Прозорий | Захищене та уніфіковане виведення коштів, Orchard з листопада 2025 року
 - Час депозиту: 10 хвилин
-- Ironwood: Підтримуються екрановані виведення коштів, пул не вказано
+- Ironwood: Підтримується захищене виведення коштів, пул не вказано
 ___
 
 ### [HTX](https://www.htx.com)
 
 <a href="https://www.htx.com">
-    <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Логотип" width="200" height="100"/>
+    <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Логотип Huobi" width="200" height="100"/>
 </a>
 
 - Вебсайт: [HTX](https://www.htx.com) (раніше Huobi)
 - Пари: ALL/ZEC
-- Підтримка: Прозорі
-- Статус: депозити й виведення ZEC наразі призупинені (згідно з HTX публічним API, листопад 2026); спотова торгівля все ще вказана
+- Підтримка: Прозорий
+- Статус: Депозити та виведення ZEC наразі призупинені (згідно з публічним API HTX, листопад 2026 року); спотова торгівля все ще доступна
 - Час депозиту: 12 хвилин
 - Ironwood: Не застосовується, лише прозорі адреси
 ___
@@ -113,43 +116,46 @@ ___
 ### [Kraken](https://kraken.com)
 
 <a href="https://kraken.com">
-    <img src="/content-images/kraken-logo-7407ab477f.webp" alt="Kraken Promotional" width="200" height="100"/>
+    <img src="/content-images/kraken-logo-7407ab477f.webp" alt="Рекламне зображення Kraken" width="200" height="100"/>
 </a>
 
 - Вебсайт: [Kraken](https://kraken.com)
 - Пари: ALL/ZEC
-- Підтримка: Прозорі
-- Час депозиту: 21 хвилин
+- Підтримка: Прозорий
+- Час депозиту: 21 хвилина
 - Ironwood: Не застосовується, лише прозорі адреси
+___
 
 ### [KuCoin](https://kucoin.com)
 
 <a href="https://kucoin.com">
-    <img src="/content-images/kucoin-ee0c21f9fd.svg" alt="KuCoin Logo" width="200" height="100"/>
+    <img src="/content-images/kucoin-ee0c21f9fd.svg" alt="Логотип KuCoin" width="200" height="100"/>
 </a>
 
 - Вебсайт: [KuCoin](https://kucoin.com)
 - Пари: ALL/ZEC
-- Підтримка: Прозорі
+- Підтримка: Прозорий
 - Час депозиту: 7 хвилин
 - Ironwood: Не застосовується, лише прозорі адреси
+___
 
 ## [OKX (раніше OKEx)](https://www.okx.com)
 
 <a href="https://www.okx.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (shown under its former OKEx branding)" width="200" height="100"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="логотип OKX (показано під колишнім брендом OKEx)" width="200" height="100"/>
 </a>
 
 - Вебсайт: [OKX](https://www.okx.com)
 - Пари: ALL/ZEC
-- Підтримка: Прозорі
+- Підтримка: Прозорий
 - Час депозиту: 9 хвилин
 - Ironwood: Не застосовується, лише прозорі адреси
+___
 
 ### [Robinhood](https://robinhood.com)
 
 <a href="https://robinhood.com">
-    <img src="/content-images/IMG-5725-7f964c1fdb.webp" alt="Robinhood Logo" width="200" height="100"/>
+    <img src="/content-images/IMG-5725-7f964c1fdb.webp" alt="Логотип Robinhood" width="200" height="100"/>
 </a>
 
 - Вебсайт: [Robinhood](https://robinhood.com)
