@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## À qui s’adresse cette page
 
@@ -77,6 +77,8 @@ Les ZEC achetés sur un exchange arrivent souvent sur une adresse transparente. 
 3. Si des ZEC arrivent sur une adresse `t` transparente, protégez-les avant de les dépenser.
 4. Effectuez vos paiements vers les adresses protégées des autres personnes afin que les deux parties préservent leur confidentialité.
 
+(Paiements Zcash = « Zcash payment » : chaque paiement effectué depuis une adresse protégée.)
+
 <br/>
 
 ## Ressources
@@ -90,7 +92,7 @@ Les ZEC achetés sur un exchange arrivent souvent sur une adresse transparente. 
 
 ## Pages associées
 
-- [Qui peut voir votre paiement en Zcash ?](/start-here/who-can-see-your-zcash-payment)
+- [Qui peut voir votre paiement en Zcash ? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Pools protégés](/using-zcash/shielded-pools)
 - [Clés pour lecture seule](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

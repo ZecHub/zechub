@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## Ame kawoe nye esi
 
@@ -90,7 +90,7 @@ ZEC si wòɖle le gatrɔƒe la me tsɔna vaa gaɖoƒe ƒe dzesi si nuwo ƒe ʋu�
 
 ## Nyatakaka siwo sɔ kple esia
 
-- [Ame ka ate ŋu akpɔ wò Zcash fexexe?](/start-here/who-can-see-your-zcash-payment)
+- [Ame ka ate ŋu akpɔ wò Zcash fexexe? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Gaƒuƒoƒo ɣaɣlawo](/using-zcash/shielded-pools)
 - [Viewing keywo](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

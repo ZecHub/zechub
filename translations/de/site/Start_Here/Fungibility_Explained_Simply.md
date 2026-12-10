@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## Für wen ist diese Seite gedacht?
 
@@ -90,7 +90,7 @@ ZEC, die auf einer Börse gekauft wurden, kommen oft an einer transparenten Adre
 
 ## Verwandte Seiten
 
-- [Wer kann deine Zcash-Zahlung sehen?](/start-here/who-can-see-your-zcash-payment)
+- [Wer kann deine Zcash-Zahlung sehen? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Abgeschirmte Pools](/using-zcash/shielded-pools)
 - [Viewing Keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

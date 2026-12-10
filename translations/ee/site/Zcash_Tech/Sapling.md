@@ -6,7 +6,7 @@
 
 > Sapling dze agbe le Zcash mainnet dzi le gaɖoɖowo ƒuƒoƒe 419,200 (October 29, 2018, 02:15 UTC).
 
-Nu si nàkpɔe: Sapling wɔ Zcash ƒe fexexe ɣaɣla [private] la zɔ kabakaba eye wò le bɔbɔe be woate ŋu awɔe le telefon alo asikplɔwo dzra mɔ dzi.
+Nu si nàkpɔe: Sapling wɔ Zcash ƒe fexexe ɣaɣla [private] (Zcash payments) la zɔ kabakaba eye wò le bɔbɔe be woate ŋu awɔe le telefon alo asikplɔwo dzra mɔ dzi.
 
 Sapling nye Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ [network upgrade] gã evelia, eye wò dze egɔme le Zcash ƒe ƒe evelia ƒe ŋkeke dzi. Enye gbegbɔgblɔ ɖi [consensus] hard fork si wɔ ɣaɣla gaɖoɖowo ƒe wɔwɔ ɖe yeyee. Woɖe ɖoɖoa fia le ZIP 205 me, gaɖoɖo asidede agbalẽ te [signature] se yeyewo le ZIP 243 me, eye wo katã wotu wo ɖe ZIP 200, mɔ̃ ƒe sewo trɔtrɔ ƒe mɔnu la dzi. Nyatakaka bliboa le Zcash Protocol Specification me. Electric Coin Company tu trɔtrɔa eye wò ɖe version gbãtɔ si de dzɔdzɔ na e, zcashd 2.0.0, le August 2018 me. Le ɖoɖonu [chain] dzi, network la kpe ɖe Sapling ƒe sewo ŋu kple eƒe consensus branch id.
 

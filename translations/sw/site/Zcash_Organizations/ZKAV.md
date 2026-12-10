@@ -1,37 +1,64 @@
-<a href="https://github.com/ZecHub/zechub/edit/main/site/Zcash_Organizations/ZKAV.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# ZK AV Club
 
-# <img src="/content-images/image-2024-02-03-170636194-b507a57ff1.webp" alt="Alt Text" width="50"/>    Klabu ya ZKAV
-[Tovuti](https://zkav.club) - [GitHub](https://github.com/copernicus-mogley/zkav.club) - [X/Twitter](https://x.com/ZkAv_Club) - [YouTube](https://www.youtube.com/@ZkAv_Club)
+**Klabu ya Sauti na Picha ya Maarifa Sifuri [zero-knowledge] (ZK AV Club)** ni kikundi cha kimataifa cha watu wa kujitolea na wabunifu wanaosaidia Zcash kurekodi na kuchapisha hadithi zao wenyewe. Vifaa vyake [tools] ni warsha, matangazo mubashara na Kituo cha Kurekodia kinachobebeka ambacho hukipeleka kwenye matukio, na huhifadhi matokeo ili yaendelee kupatikana.
 
-*Ikiungwa mkono na The Zcash Foundation, mradi huu wenye malengo makubwa unaoanzishwa na wananchi unalenga kuwa na athari ya kimataifa kupitia hatua za ndani na za kikanda. Unaalika jumuiya [community] ya wabunifu kujifunza na kufanya kazi pamoja ili kuinua na kusambaza habari na simulizi zinazotia hamasa, kuelimisha, na kushiriki ahadi ya Zcash na faragha ya kifedha [financial privacy]*.
+<OrgLinks items='[{"label": "Website", "href": "https://zkav.club"}, {"label": "GitHub", "href": "https://github.com/copernicus-mogley/zkav.club"}, {"label": "X", "href": "https://x.com/ZkAv_Club"}, {"label": "YouTube", "href": "https://www.youtube.com/@ZkAv_Club"}]' />
 
-## Taarifa ya Dhamira
-Sisi ni mkusanyiko wa kimataifa wa wabunifu wa maudhui wanaojali faragha [privacy], Zcash, na kujenga jumuiya. 
-Kwa pamoja tutajenga nafasi ya kushiriki taarifa, ujuzi na rasilimali za kusaidia uzalishaji na uchapishaji wa maudhui yanayohusu mada tunazojali. 
-Tunataka simulizi zisimuliwe na watu walio karibu zaidi na matukio, wakishiriki shauku yao na uzoefu wao halisi ili kuleta elimu kuhusu faragha na Zcash katika kila sehemu ya dunia.
-Lengo la muda mrefu la Klabu ya Zk Av ni kuanzisha mtandao wa wazalishaji wa vyombo vya habari wenye uwezo, utayari na ufadhili wa kutangaza na kushiriki habari kuhusu Zcash na faragha ambazo zina umuhimu wa ndani na zinazotumiwa kimataifa.
+## Kwa muhtasari
 
-## Ushirikiano na Ubia 
-Klabu ya Zk Av itaandaa mikutano ya kawaida mtandaoni na kushirikiana na matukio ya ndani ili kuwezesha mijadala kuhusu mada zinazovutia jumuiya za kimataifa za Zcash na faragha. 
-Kwa kuzingatia uzalishaji wa sauti/onekana mtandaoni, huu utakuwa wakati na mahali pa kujifunza zaidi kuhusu mahitaji na masuala ya vyombo vya habari ya jumuiya za ndani za Zcash na zinazolenga faragha kote duniani, na kuchukua hatua.
+| | |
+|---|---|
+| **Ni nini** | Kikundi cha vyombo vya habari vya jamii kinachoendeshwa na watu wa kujitolea, kinacholenga Zcash na faragha [privacy] |
+| **Programu kuu** | Mfululizo wa matangazo mubashara wa Foundry, warsha za kubadilishana ujuzi, Kituo cha Kurekodia, kuhifadhi kumbukumbu |
+| **Lugha** | Warsha hufanyika kwa Kiingereza, Kihispania na Kireno |
+| **Ufadhili** | Zcash Community Grants, pamoja na uchangishaji fedha kutoka kwa jamii kwa ajili ya matukio mahususi. Zcash Foundation na ZecHub wanashukuriwa kwa msaada wao |
+| **Mbinu** | Watu wa eneo husimulia hadithi zao wenyewe, na ridhaa ni sharti kwa kila rekodi |
 
-## Matukio
-Matukio yatakuwa wazi na bila malipo, na yanaweza kujumuisha miundo mingi kama vile mawasilisho, Q+A, AMA, warsha, utatuzi wa matatizo, kubuni mawazo, au jambo jingine kabisa. 
-Kila mjadala, bila kujali muundo wake, utadumisha mtazamo wa Zcash kuhusu faragha kama mada na kama utekelezaji. Ridhaa haiwezi kudhaniwa.
+## Dhamira
 
-## Sisi ni Nani
-Sisi ni jumuiya ya kimataifa ya sauti na uzoefu.
-Kupitia jumuiya tutamwezesha na kumkuza kila mtu kusimulia hadithi ya Zcash kupitia mtazamo wake mwenyewe, kwa masharti yake mwenyewe. 
-Tutakuza rasilimali na miunganisho inayowahamasisha na kuwaunga mkono wabunifu wa maudhui ili waweze kuleta sauti yao ya kipekee katika mazungumzo ya kimataifa kuhusu faragha.
-Tunaona mtandao wa miunganisho inayozungumza na kubuni kwa lugha tofauti, yote ikinufaika na kuchangia taarifa na maudhui yanayoshirikiwa na Klabu ya Zk Av. Tutainuana, na kwa pamoja tutajenga kasi inayohitajika kuleta Zcash na faragha duniani. Jiunge nasi!
-Kila mtu anaalikwa na anakaribishwa kuwa sehemu ya Klabu ya Zk Av! Mtu yeyote mwenye shauku kuhusu faragha ambaye ana nia ya kuchunguza teknolojia mpya za sauti/onekana na intaneti anaweza kuhudhuria mikutano na kushiriki kwa kiwango kinachomfaa. 
+Klabu inataka hadithi kuhusu Zcash na faragha ya kifedha zisemwe na watu walio karibu zaidi na masuala hayo, kwa lugha zao wenyewe na kwa masharti yao wenyewe. Lengo lake la muda mrefu ni kuunda mtandao wa watayarishaji wa vyombo vya habari wenye uwezo na wanaofadhiliwa, ambao huchapisha habari kuhusu Zcash na faragha zinazohusiana na hali za eneo husika na kushirikishwa duniani kote. Matukio yake yako wazi kwa wote na ni ya bure, na ridhaa haichukuliwi kuwa imetolewa kamwe.
 
-## Miongozo kwa Wabunifu
-[Kiungo](https://github.com/ZecHub/zechub/blob/main/site/ZFAV_Club/Guides_for_Creators.md)
+## Programu
 
-## Matukio Yaliyopita
-[Kiungo](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) cha muhtasari wa shughuli zote za ZKAV mwaka 2025.
+| Programu | Maelezo |
+|---|---|
+| Foundry | Mfululizo wa matangazo mubashara ambapo wabunifu hujifunza na kufanya kazi pamoja |
+| Warsha | Vipindi vya kubadilishana ujuzi kuhusu uhariri wa video, Kdenlive, tafsiri mubashara na vifaa vya uhuishaji kama vile OpenToonz |
+| Kituo cha Kurekodia | Vifaa na utaratibu wa kurekodi mahojiano na hotuba kwenye matukio, pamoja na mchakato wa kupata ridhaa na kuchapisha |
+| Kumbukumbu | Kuchapisha rekodi ambazo hazijachapishwa ili ziendelee kupatikana |
 
-[Vipindi vya Zcon](https://www.youtube.com/playlist?list=PL9eB_cR4oMehVbHMbia-IPPtO4H1UEMy7) kutoka Zcon4 pamoja na [Hapa](https://www.youtube.com/live/S-Obx1mWFB4?si=yE54LktZT4Uv244u) na [Hapa](https://youtu.be/z7SXAhYh7Bk?si=Pmw09w2KvLcPPQmL)
+## Mwaka 2025 kwa takwimu
+
+Muhtasari wa klabu yenyewe unaripoti:
+
+- **Foundry:** Vipindi 10 vya matangazo mubashara.
+- **Warsha:** Warsha 11 kati ya tarehe 29 Aprili na 14 Novemba, kwa Kiingereza, Kihispania na Kireno.
+- **Kituo cha Kurekodia:** Zaidi ya rekodi 80 katika matukio 8: Berlin Blockchain Week (Juni), Dark Prague (Oktoba), na Sub0 na Devconnect huko Buenos Aires (Novemba).
+- **Zcon:** Tafsiri za maandishi mubashara na michezo ya klipu kwa ajili ya ZconVI.
+- **Uchangishaji fedha:** Safari ya Berlin ilikusanya 190 ZEC kupitia michango ya faragha [shielded], na Prague ilikusanya 7.55 ZEC.
+
+Soma [muhtasari kamili wa mwaka 2025](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) kwenye jukwaa.
+
+## Mwaka 2026
+
+Mnamo Desemba 2025, klabu ilipendekeza [ZcashMiundombinu na Msaada wa Vyombo vya Habari vya Jamii](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913) kwa Zcash Community Grants, ambayo iliidhinisha pendekezo hilo tarehe 5 Januari 2026 na kuomba taarifa za kila mwezi. Mpango huu unajumuisha:
+
+- Kituo cha Kurekodia, chenye vifaa vya watu wa kujitolea na uteuzi wa matukio kupitia kura ya jamii;
+- mfumo wa video wa PeerTube Zcash unaoendeshwa na jamii, ukianza na maudhui ya Zcon na ZecHub, na lengo la kuwa na toleo la kwanza ifikapo tarehe 31 Machi 2026;
+- majukumu ya uratibu na utayarishaji yanayolipwa, mfuko wa jamii na programu ya warsha;
+- kuchapisha rekodi ambazo hazijachapishwa kwenye Internet Archive.
+
+## Shiriki
+
+Mtu yeyote anayevutiwa na faragha, Zcash na kazi za sauti na picha anaweza kujiunga. Mfuate klabu kwenye [X](https://x.com/ZkAv_Club) na [YouTube](https://www.youtube.com/@ZkAv_Club), au tazama [Miongozo kwa Wabunifu](/zfav-club/guides-for-creators) ili upate vifaa na vidokezo.
+
+## Kurasa zinazohusiana
+
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): programu inayofadhili klabu
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): ilisaidia klabu kuanza na kuandaa matukio yake
+- [Miongozo kwa Wabunifu](/zfav-club/guides-for-creators): vifaa na vidokezo vya kutengeneza maudhui ya Zcash
+
+## Vyanzo
+
+- [Kujirekodi sisi wenyewe (hadharani, kwa pamoja)](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044), muhtasari wa ZK AV Club wa mwaka 2025, Zcash Jukwaa la Jamii
+- [Zcash Miundombinu na Msaada wa Vyombo vya Habari vya Jamii | Zk Av Club 2026](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913), Zcash Jukwaa la Jamii

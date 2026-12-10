@@ -39,7 +39,7 @@ Ne ètia VPN ƒe dɔwɔla aɖe la, ele be nàbu dedienyenye ƒe nusiwo gbɔ:
 
 # VPN dɔwɔwɔwo kple Zcash fexexe
 
-Na dɔwɔla ɖe sia ɖe ta la, ele be woakpɔ Zcash ƒe fexexe [payment] xɔxɔ ɖa. Cryptocurrency xɔxɔ menye be eɖea ZEC hã dzesi be, eye gaɖoɖo na ame etɔ̃ ƒe gatrɔƒe alo gaƒlelarɔla to vovo le VPN dɔwɔla la ƒe fexexe tẽ ŋu. Dɔwɔƒewo siwo le ete la ƒe fexexe ƒe sewo to vovo; do kpe ga siwo woxɔ fifia la ŋu hafi nàdɔ ga.
+Na dɔwɔla ɖe sia ɖe ta la, ele be woakpɔ Zcash ƒe fexexe [payment] (Zcash payment) xɔxɔ ɖa (Zcash payments). Cryptocurrency xɔxɔ menye be eɖea ZEC hã dzesi be, eye gaɖoɖo na ame etɔ̃ ƒe gatrɔƒe alo gaƒlelarɔla to vovo le VPN dɔwɔla la ƒe fexexe tẽ ŋu. Dɔwɔƒewo siwo le ete la ƒe fexexe ƒe sewo to vovo; do kpe ga siwo woxɔ fifia la ŋu hafi nàdɔ ga.
 
 1. [__Mullvad VPN__](https://mullvad.net/en)
    

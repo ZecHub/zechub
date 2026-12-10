@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## 対象読者
 
@@ -90,7 +90,7 @@ Zcashには2種類のアドレスがあります。公開型（`t`）アドレ�
 
 ## 関連ページ
 
-- [あなたのZcash支払いは誰に見えるのでしょうか？](/start-here/who-can-see-your-zcash-payment)
+- [あなたのZcash支払いは誰に見えるのでしょうか？ (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [シールドプール](/using-zcash/shielded-pools)
 - [ビューイングキー](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

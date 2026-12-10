@@ -4,124 +4,119 @@
 
 # Blossom
 
-> Blossom li va dɔwɔe le Zcash mainnet dzi le gaɖoɖowo ƒuƒoƒe 653,600 dzi (December 11, 2019 UTC).
+Blossom na wɔwɔ gaɖoɖowo ƒuƒoƒe Zcash va zi eve ʋuʋu, ke menɔa nu si ZEC mɔ̃a wɔna le ɣeyiɣi me la trɔ o. Ede dɔa gɔme le mainnet dzi gaɖoɖowo ƒuƒoƒe 653,600 dzi le December 11, 2019 (UTC).
 
-Nu si nànya tso esia me: aleke Blossom wɔe be Zcash ƒe gaɖoɖowo ƒuƒoƒe va ɖo zi eve kabakaba, eye wòtrɔ nu siwo ZEC dziwòna le ŋkeke sia ŋkeke me o.
+> **Ŋutinya ƒe ŋɔŋlɔ.** Axadze sia ɖe Blossom ŋu abe ale si wòle esime wòva dɔ wɔ ge le December 11, 2019 ene. Mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe ate ŋu atrɔ se siawo. Le nɔnɔme si li fifia ŋu la, kpɔ [Mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades).
 
-Blossom nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades). [ZIP 206](https://zips.z.cash/zip-0206)e wòde asi le edzi, eye gbegbɔgblɔ ɖi ƒe trɔtrɔ vevi si le eme la ɖeɖe le [ZIP 208](https://zips.z.cash/zip-0208). Blossom nye nu ƒe dziyiyi ƒe mɔ̃ trɔtrɔ: eɖe gaɖoɖowo ƒuƒoƒe eve dome ƒe ɣeyiɣi si wòɖo ta la tso sekend 150 va sekend 75, ale be gaɖoɖowo ƒuƒoƒe va ɖo zi eve kabakaba. Electric Coin Companye kplɔ eye wòɖe nya si wòle le Blossom ŋuti.
+## Le ŋku me kpɔm
 
-Nu ka ta esia le vevie. Ne èdɔ ZEC, èlɔ̃ be mɔ̃ la nakpɔe ɖe gaɖoɖowo ƒuƒoƒe me. Ne gaɖoɖowo ƒuƒoƒe vaa le blewu, èlɔ̃a ɣeyiɣi didi. Hafi Blossom, wòlɔ̃na be gaɖoɖowo ƒuƒoƒe yeye nava ɖe sekend 150 ɖesiaɖe. Blossom ɖe ɣeyiɣi sia ta afã, va sekend 75, ale be ɖeɖeɖeawo vaa kaba eye ɖoɖonu la ate ŋu atsɔ gaɖoɖowo bubuwo zi geɖe le ɣeyiɣi ma ke me. Ewɔ esia, eye wòwɔ be ZEC bubuwo mewɔ o, eye wòtrɔ ɣeyiɣi si le fetu ƒe afãmama siwo gbɔna la o. (NU7, si dze egɔme le November 2026, ɖe ɣeyiɣi si wòɖo ta la ta ake va sekend 25 le [ZIP 218](https://zips.z.cash/zip-0218) nu, eye ewɔ ɖe mɔ̃ ma ke nu.)
+| | Hafi Blossom | Emegbe Blossom |
+|---|---|---|
+| **Ɣeyiɣi si wotsɔna do gaɖoɖowo ƒuƒoƒe eve dome** | Ɣeyiɣi 150 | Ɣeyiɣi 75 |
+| **Gaɖoɖowo ƒuƒoƒe ƒe fetu** | Fetu blibo | Afã |
+| **Fetu ƒe afãmama ƒe ƒuƒoƒe** | Gaɖoɖowo ƒuƒoƒe 840,000 | Gaɖoɖowo ƒuƒoƒe 1,680,000 |
+| **ZEC si wowɔna le ɣeyiɣi ƒe ɖeka me** | Trɔtrɔ mele eme o | Trɔtrɔ mele eme o |
 
-## TL;DR
+Blossom nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades), si dzi wode dɔ le [ZIP 206](https://zips.z.cash/zip-0206) me. Gbɔgbɔ gbegbɔgblɔ ɖi ƒe trɔtrɔ si wòwɔ la le [ZIP 208](https://zips.z.cash/zip-0208) me. Electric Coin Companye wɔ eŋu dɔ, eye wòɖe egɔme.
 
-- Blossom nye mɔ̃ ƒe sewo trɔtrɔ etɔ̃lia na Zcash, si dze egɔme le mainnet ƒe gaɖoɖowo ƒuƒoƒe 653,600 dzi (December 11, 2019 UTC); ZIP 206e wòde asi le edzi, eye eƒe trɔtrɔ vevi la le ZIP 208.
-- Eɖe gaɖoɖowo ƒuƒoƒe dome ƒe ɣeyiɣi si wòɖo ta la tso sekend 150 va sekend 75 — gaɖoɖowo ƒuƒoƒe va ɖo zi eve kabakaba, ale be ɖeɖeɖe gbãtɔwo vaa kaba, eye nu siwo wòate ŋu akpɔ le ɣeyiɣi ɖeka me la zɔ zi eve.
-- Be wòatsi agbalẽɖeɖe ɖi la, eɖe ga si wònana le gaɖoɖowo ƒuƒoƒe ɖeka me la afã, eye wòɖe fetu ƒe afãmama ƒe ɣeyiɣi la zi eve, tso gaɖoɖowo ƒuƒoƒe 840,000 va 1,680,000.
-- ZEC si wònye le ɣeyiɣi ɖeka me eye ɣeyiɣi siwo le fetu ƒe afãmama siwo gbɔna la le ŋkeke sia ŋkeke me medzɔ o.
-- Esia nye gbegbɔgblɔ ɖi ƒe trɔtrɔ si wòle be woawɔ: ɣaɣla dzesi ŋɔŋlɔ ɖesiaɖe le be wòatrɔ eƒe mɔ̃wo ale be wòagaɖo ɖoɖonu la dzi.
+## Nu ka ta wòle vevie
 
-## Visual analogy
+Ne èɖo ZEC la, èlɔ̃a gaɖoɖowo ƒuƒoƒe nàtsɔ aɖe asi le eŋu. Blossom ɖe gbeƒã ɣeyiɣi si woabia be gaɖoɖowo ƒuƒoƒe gbãtɔ nàxɔ dɔdziɖe la afã, eye wòna ɖoɖonu la te ŋu xɔ gaɖoɖowo ƒuƒoƒe bubu geɖe le ɣeyiɣi ma ke me. Ewɔ esia to esiwɔ be wòawɔ ZEC bubu o, eye wòtrɔ fetu ƒe afãmama siwo ava emegbe ƒe ɣeyiɣi me o.
 
-Blossom nye bɔsikpɔ mɔ̃ si ƒe mɔzɔzɔwo ɖo zi eve. Fifi bɔsikpɔwo va sekend 75 ɖesiaɖe, si teƒe sekend 150, ale be èlɔ̃ ɣeyiɣi siwo wu afã (ɖeɖeɖeawo vaa kaba), eye mɔ̃ la tsɔa nunɔamesiwo zi eve (nu ƒe dziyiyi). Be wòatsi bɔsikpɔlawo ƒe asitsatsa ɖi la, wòɖe bɔsikpɔla ɖesiaɖe ƒe fetu le mɔzɔzɔ ɖeka me la afã — fetu blibo la sɔ, ke wòɖea le mɔzɔzɔ bubuwo ƒe ŋkeke me.
+## Gaɖoɖowo ƒuƒoƒe siwo va ʋuʋu
 
-## Gaɖoɖowo ƒuƒoƒe siwo vaa kaba
+Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi si wotsɔna do wo dome nye ɣeyiɣi si mɔ̃ la di be wòanye gaɖoɖowo ƒuƒoƒe ɖeka kple esi kplɔe la dome. Blossom ɖe eƒe ɣeyiɣi la tso 150 va 75 ([ZIP 208](https://zips.z.cash/zip-0208)). Woxɔ gaɖoɖowo ƒuƒoƒe to dɔwɔwɔ ƒe ɖaseɖigbalɛ me, eye ta la, ɣeyiɣi siwo le wo dome la trɔna, gake fifia wodi be gaɖoɖowo ƒuƒoƒe ɖeka nava zi 75 ɣeyiɣiwo me.
 
-Blossom ƒe trɔtrɔ vevi la bɔbɔe. Zcash ƒe ɣeyiɣi si wòɖo ta be gaɖoɖowo ƒuƒoƒe eve dome nanɔ la, ɖeɖe tso gaɖoɖowo ƒuƒoƒe ɖeka va bubu, ɖe le sekend 150 va sekend 75 ([ZIP 208](https://zips.z.cash/zip-0208)). Woɖea gaɖoɖowo ƒuƒoƒe to dɔwɔwɔ ƒe ɖaseɖigbalɛ dzi, eya ta gaɖoɖowo ƒuƒoƒe eve dome ƒe ɣeyiɣi ŋutɔ ŋutɔ trɔa, gake mɔ̃ la fifi wòɖoa ta be gaɖoɖowo ƒuƒoƒe nava ɖe sekend 75 ɖesiaɖe, si teƒe sekend 150.
+Nu eve siwo tsoa eme nye:
 
-Nya eve dzɔa esia megbe:
-
-1. Gaɖoɖowo ƒuƒoƒe va ɖo zi eve kabakaba, ale be ɖoɖonu la ate ŋu atsɔ gaɖoɖowo zi eve le ɣeyiɣi ɖeka me.
-2. Wò gaɖoɖo la kpɔ ɖeɖeɖe gbãtɔ kaba, elabena èmelɔ̃na ɣeyiɣi siwo wu be gaɖoɖowo ƒuƒoƒe si kplɔe la nava.
+1. **Nukunu sɔgbɔ.** Gaɖoɖowo ƒuƒoƒe va zi eve ʋuʋu, eye ta la, ɖoɖonu la ate ŋu axɔ gaɖoɖowo ƒuƒoƒe siwo wotsɔa gaɖoɖowo do le ɣeyiɣi ƒe ɖeka me la ƒe afã ɖe eme.
+2. **Dɔdziɖe gbãtɔ ƒe ɣeyiɣi si sɔgbɔ.** Mègakpɔ ɣeyiɣi didi be gaɖoɖowo ƒuƒoƒe si kplɔe la nava o.
 
 ![Before Blossom the block target was 150 seconds with slower confirmations and lower throughput. After Blossom the target is 75 seconds with faster confirmations and roughly double the throughput](/content-images/blossom-block-spacing-50b6bfbacc.webp)
 
-## Agbalẽɖeɖe si wòtsi ɖi
+## Ðoɖo si le mɔ̃a me la nɔ anyi
 
-Gaɖoɖowo ƒuƒoƒe siwo vaa kaba doa biabia aɖe ɖa. Ne Zcash wɔ gaɖoɖowo ƒuƒoƒe zi eve, eye gaɖoɖowo ƒuƒoƒe ɖesiaɖe ganye fetu ma ke, mɔ̃ la ana ZEC zi eve kaba. Blossom wɔe be esia megadzɔ o. Eɖe ga si wònana le gaɖoɖowo ƒuƒoƒe ɖeka me la afã, eye wòɖe gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe afãmama ƒe ɣeyiɣi zi eve, tso 840,000 va 1,680,000 gaɖoɖowo ƒuƒoƒe ([ZIP 208](https://zips.z.cash/zip-0208)). Gaɖoɖowo ƒuƒoƒe zi eve, ke woɖea afã ɖe gaɖoɖowo ƒuƒoƒe ɖesiaɖe, nɔ ɖe ZEC ma ke si wòwɔa le ɣeyiɣi ɖeka me. Agbalẽɖeɖe ƒe ɖoɖo blibo kple fetu ƒe afãmama siwo gbɔna ƒe ɣeyiɣi, si woɖoa le ŋkeke sia ŋkeke me, metrɔ o.
+Gaɖoɖowo ƒuƒoƒe siwo va ʋuʋu ɖoa biabia sia: ne Zcash wɔ gaɖoɖowo ƒuƒoƒe eve siwo sɔgbɔ, eye woɖe fetu ɖeka ko na gaɖoɖowo ƒuƒoƒe ɖesiaɖe la, mɔ̃ la awɔ ZEC zi eve sɔgbɔ. Blossom wɔa nu eve be wòakpɔ esia ta:
+
+1. E**ɖe fetu la afã** si wotsɔna na gaɖoɖowo ƒuƒoƒe ɖesiaɖe.
+2. E**wɔ fetu ƒe afãmama ƒe gaɖoɖowo ƒuƒoƒe ƒe xexlẽme zi eve**, tso 840,000 va 1,680,000 ([ZIP 208](https://zips.z.cash/zip-0208)).
+
+Gaɖoɖowo ƒuƒoƒe siwo sɔgbɔ zi eve, eye woɖe fetu siwo sɔ afã na ɖesiaɖe la, ƒo ƒu ne wòɖo ŋku ɖe ZEC si wotsɔna le ɣeyiɣi ƒe ɖeka me la ŋu. Nudzi ƒe ɖoɖo kple ɣeyiɣi si me fetu ƒe afãmama siwo ava emegbe dzea gɔme la, le ɣeyiɣi si le ŋutɔ me la, metrɔ o.
 
 ![How Blossom keeps issuance steady: 75 second blocks arrive twice as often, the per-block reward is halved, the halving interval is doubled, so total emission over time stays the same](/content-images/blossom-emission-balance-f2443e29ab.webp)
 
-## Mɔ̃ trɔtrɔ si wòle be woawɔ
+## Mɔ̃ ƒe sewo trɔtrɔ si ŋu wòle be woawɔ
 
-Blossom nye gbegbɔgblɔ ɖi ƒe trɔtrɔ si wòle be wòwɔ le ɣaɣla dzesi ŋɔŋlɔwo katã dzi, eya ta wòle be ɣaɣla dzesi ŋɔŋlɔ ɖesiaɖe natrɔ eƒe mɔ̃wo ale be wòagaɖo ɖoɖonu la dzi ([ZIP 206](https://zips.z.cash/zip-0206)). Ɣaɣla dzesi ŋɔŋlɔwɔla si di be wòagaɖo ɖoɖo dzi mekpɔ mɔ be yeate ŋu agbe mɔ trɔtrɔ sia o. Blossom dze egɔme le mainnet ƒe gaɖoɖowo ƒuƒoƒe 653,600 dzi, eye eƒe gbegbɔgblɔ ɖi ƒe ɖoɖonu ƒe ID kple eya ŋutɔ; esia nye dzesi aɖe si na ɣaɣla dzesi ŋɔŋlɔwo kple gaɖoɖowo nya be yele Blossom ƒe sewo dzi. Mɔ̃ trɔtrɔ la zã Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ ƒe mɔ̃ sɔgbɔ ([ZIP 200](https://zips.z.cash/zip-0200)).
+Blossom nye gbegbɔgblɔ ɖi ƒe trɔtrɔ si ɖe mɔ̀nu eve me, eye ta la, ɣaɣla dzesi ŋɔŋlɔ ɖesiaɖe le be wòatrɔ eƒe mɔ̃ɖoɖo ale be wòakplɔ ɖoɖonu la dzi ([ZIP 206](https://zips.z.cash/zip-0206)). Ede dɔa gɔme le gaɖoɖowo ƒuƒoƒe 653,600 dzi, eye eƒe gbegbɔgblɔ ɖi ƒe ɖoɖonu ƒe dzesi si nye branch id le asixɔxɔ, si nye dzesi si naa ɣaɣla dzesi ŋɔŋlɔ kple gaɖoɖoɖoawo te ŋu ɖe edzi be yewole Blossom sewo dzi. Ewɔ dɔ kple Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ ƒe mɔ si wotsɔa zãna ([ZIP 200](https://zips.z.cash/zip-0200)).
 
-## Teƒe si Blossom le
+## Afisi Blossom le
 
-Blossom nye Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ etɔ̃lia. Eva megbe na Overwinter kple Sapling, eye wòva hafi Heartwood kple Canopy. Le Sapling si wòtrɔ Zcash ƒe ɣaɣla ƒe cryptography la ŋu la teƒe la, Blossom ɖo ŋku nu ƒe dziyiyi kple kabakaba ŋu. Eƒe dɔ vevi nye gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi, menye ɣaɣla ƒe nu yeye o.
+Blossom nye Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ etɔ̃lia, esi kplɔ Overwinter kple Sapling yome, eye wòva hafi Heartwood kple Canopy. Sapling trɔ ɣaɣla ƒe nyatakakawo. Blossom ku ɖe nu ƒe dziyiyi kple ʋuʋu ŋu, eye mekpe ɣaɣla ƒe nɔnɔme yeye aɖeke ŋu o.
 
-## Mɔ̃ siwo dze klalo
+## Nyagblɔɖi ƒe gbeɖeɖe
 
-- **Susui be gaɖoɖowo ƒuƒoƒe siwo vaa kaba wòfia ZEC geɖe.** Ne èɖe fetu si wòna le gaɖoɖowo ƒuƒoƒe ɖeka me la afã, eye wòwɔ be gaɖoɖowo ƒuƒoƒe wɔwɔ zɔ zi eve la, agbalẽɖeɖe dzɔna pɛpɛpɛ le ɣeyiɣi ɖeka me.
-- **Susui be fetu ƒe afãmama vaa kaba le ŋkeke sia ŋkeke me.** Fetu ƒe afãmama ƒe ɣeyiɣi la zɔ zi eve, tso 840,000 va 1,680,000 gaɖoɖowo ƒuƒoƒe, eya ta fetu ƒe afãmama ƒe ŋkeke le ŋkeke sia ŋkeke me metrɔ o.
-- **Se "sekend 75" abe ŋugbedodo aɖe ene.** E nye dɔwɔwɔ ƒe ɖaseɖigbalɛ ƒe ɣeyiɣi si wòɖo ta; gaɖoɖowo ƒuƒoƒe dome ƒe ɣeyiɣi ŋutɔ ŋutɔ trɔa.
-- **Wɔ be Blossom nye ɣaɣla ƒe mɔ trɔtrɔ.** Eƒe dɔ nye gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi kple nu ƒe dziyiyi — le Sapling teƒe la, metrɔ cryptography aɖeke o.
-- **Susui be ɣaɣla dzesi ŋɔŋlɔwɔlawo ate ŋu atso mɔ trɔtrɔ la dzi.** Blossom nye gbegbɔgblɔ ɖi ƒe trɔtrɔ si wòle be wòwɔ; ɣaɣla dzesi ŋɔŋlɔ si mewɔ mɔ trɔtrɔ la o kple mɔ̃ la ƒe ɖoɖonu dome.
-
-## Nyagbegbɔgblɔ ƒe gɔmeɖeɖe
-
-| Nyagbegbɔgblɔ | Gɔmeɖeɖe bɔbɔe |
+| Nyagblɔɖi | Eŋuɖoɖo le gbe bɔbɔe me |
 |---|---|
-| Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi si wòɖo ta | Ɣeyiɣi si mɔ̃ la wòɖo ta be gaɖoɖowo ƒuƒoƒe eve dome nanɔ |
-| Gaɖoɖowo ƒuƒoƒe ƒe fetu | ZEC yeye si woɖea na ame abe fetu ene le gaɖoɖowo ƒuƒoƒe ɖesiaɖe nukuku me |
-| Fetu ƒe afãmama ƒe ɣeyiɣi | Gaɖoɖowo ƒuƒoƒe ƒe xexlẽme si woɖoa hafi wòɖe gaɖoɖowo ƒuƒoƒe ƒe fetu afã |
-| Gbɔgbɔgblɔ ɖi ƒe ɖoɖonu ƒe ID | Dzesi si ɖo mɔ̃ ƒe sewo ƒe kpekpeɖeŋu si ɣaɣla dzesi ŋɔŋlɔ alo gaɖoɖo dzi le |
-| Gbɔgbɔgblɔ ɖi ƒe trɔtrɔ si wòle be wòwɔ | Se ƒe trɔtrɔ si wòle be ɣaɣla dzesi ŋɔŋlɔ ɖesiaɖe natsɔe adzɔ mɔ̃ la dzi |
-| Mɔ̃ ƒe sewo trɔtrɔ (NU) | Ɣeyiɣi ɖeka me wɔwɔ si trɔ Zcash ƒe gbɔgbɔgblɔ ɖi ƒe sewo, eye wòdze egɔme le gaɖoɖowo ƒuƒoƒe ƒe teƒe si woɖo ta dzi |
+| Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi si wotsɔna do wo dome | Ɣeyiɣi si mɔ̃ la di be wòanye gaɖoɖowo ƒuƒoƒe ɖeka kple esi kplɔe la dome |
+| Gaɖoɖowo ƒuƒoƒe ƒe fetu | ZEC yeye si wowɔna eye wotsɔna na gaɖoɖowo ƒuƒoƒe ɖesiaɖe esi wole nukuku me |
+| Fetu ƒe afãmama ƒe gaɖoɖowo ƒuƒoƒe ƒe ƒuƒoƒe | Gaɖoɖowo ƒuƒoƒe ƒe xexlẽme siwo va le afãmama ɖesiaɖe dome |
+| Gbegbɔgblɔ ɖi ƒe ɖoɖonu ƒe dzesi | Dzesi si ɖe mɔ̃ ƒe sewo ƒe akpa si ɣaɣla dzesi ŋɔŋlɔ alo gaɖoɖoɖo le dzi la fia |
+| Gbegbɔgblɔ ɖi ƒe trɔtrɔ si ɖe mɔ̀nu eve me | Se ƒe trɔtrɔ si ɣaɣla dzesi ŋɔŋlɔ ɖesiaɖe le be wòawɔ ale be wòanɔ mɔ̃ la dzi |
+| Mɔ̃ ƒe sewo trɔtrɔ (NU) | Trɔtrɔ si wowɔna le Zcash ƒe gbegbɔgblɔ ɖi ƒe sewo me, eye wode dɔa gɔme le gaɖoɖowo ƒuƒoƒe ƒe teƒe si woɖo ɖi |
 
-## FAQ
+## Biabia siwo gbɔ wotsɔna
 
-Blossom trɔa ZEC ƒe agbɔsɔsɔ alo ɣeyiɣi si fetu ƒe afãmama vaa? Ao. Woɖe ga si wòna le gaɖoɖowo ƒuƒoƒe ɖeka me la afã, eye woɖe fetu ƒe afãmama ƒe ɣeyiɣi la zi eve le ɣeyiɣi ma ke me, eya ta ZEC si wòwɔ le ɣeyiɣi ɖeka me kple fetu ƒe afãmama siwo gbɔna ƒe ɣeyiɣi le ɖeka.
+<FaqItem q="Does Blossom change how much ZEC exists or when halvings happen?">
 
-Blossom trɔa nye ZEC alo nye ɣaɣla? Ao. Blossom trɔ gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi kple fetu ƒe xexlẽme. Metu nye gaƒoƒowo alo nye ɣaɣla ƒe gaɖoɖowo o.
+Ao. Woɖe fetu si wotsɔna na gaɖoɖowo ƒuƒoƒe ɖesiaɖe la afã, eye wòwɔ fetu ƒe afãmama ƒe gaɖoɖowo ƒuƒoƒe ƒe ƒuƒoƒe zi eve ɣeyiɣi ma ke me, eye ta la, ZEC si wowɔna le ɣeyiɣi ƒe ɖeka me kple ɣeyiɣi si me fetu ƒe afãmama siwo ava emegbe dzea gɔme la, nɔ anyi abe ale si wònɔ ene.
 
-Nu ka sekend 75 fia ŋutɔ? E nye ɣeyiɣi si wòɖo ta, menye ŋugbedodo o. Woɖea gaɖoɖowo ƒuƒoƒe to dɔwɔwɔ ƒe ɖaseɖigbalɛ dzi, eya ta gaɖoɖowo ƒuƒoƒe dome ƒe ɣeyiɣi ŋutɔ ŋutɔ trɔa. Mɔ̃ la wòɖoa ta be gaɖoɖowo ƒuƒoƒe nava ɖe sekend 75 ɖesiaɖe, si teƒe sekend 150.
+</FaqItem>
 
-Dze be mawɔ nu aɖeke ne Blossom dze egɔme? Ne èzã ɣaɣla dzesi ŋɔŋlɔ blibo, ele be nàtrɔe, elabena Blossom nye mɔ trɔtrɔ si wòle be wòwɔ. Ne èzã gakotoku, ele be nàzã eƒe vɛsion si kplɔ mɔ̃ yeyeawo ɖo.
+<FaqItem q="Does Blossom change my ZEC or my privacy?">
 
-Nu ka ta wòɖe gaɖoɖowo ƒuƒoƒe ƒe fetu afã? Elabena gaɖoɖowo ƒuƒoƒe vaa fifi zi eve kabakaba. Ne wòɖe ga si wòna le gaɖoɖowo ƒuƒoƒe ɖeka me la afã, mɔ̃ la mewɔ ZEC zi eve kaba o.
+Ao. Blossom trɔ gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi kple fetu ƒe akɔntabubu. Meɖo asi ɖe wò sika si le wò dzi alo wò gaɖoɖo ɣaɣlawo ŋu o.
 
-Ɣekaɣi Blossom dze egɔme? Le mainnet ƒe gaɖoɖowo ƒuƒoƒe 653,600 dzi, le December 11, 2019 UTC.
+</FaqItem>
 
-## Dze ŋu kpɔ wò gɔmeɖeɖe
+<FaqItem q="What does 75 seconds actually mean?">
 
-Blossom wɔe be Zcash ƒe gaɖoɖowo ƒuƒoƒe va ɖo zi eve kabakaba. Nu ka ta esia medze ga yeye ZEC ƒe wɔwɔ ƒe dzidzime zi eve o?
+Ewɔ ɣeyiɣi si wotsɔna di, menye ŋugbeɖeɖe o. Woxɔ gaɖoɖowo ƒuƒoƒe to dɔwɔwɔ ƒe ɖaseɖigbalɛ me, eye ta la, ɣeyiɣi siwo le gaɖoɖowo ƒuƒoƒe dome la trɔna. Mɔ̃ la di be gaɖoɖowo ƒuƒoƒe ɖeka nava zi 75 ɣeyiɣiwo me, eye menye zi 150 ɣeyiɣiwo me o.
 
-<details>
-<summary>Ŋuɖoɖo</summary>
+</FaqItem>
 
-Elabena Blossom ɖe ga si wòna le gaɖoɖowo ƒuƒoƒe ɖeka me la afã hã, eye wòɖe fetu ƒe afãmama ƒe ɣeyiɣi la zi eve, tso 840,000 va 1,680,000 gaɖoɖowo ƒuƒoƒe. Gaɖoɖowo ƒuƒoƒe zi eve, ke woɖea afã ɖe gaɖoɖowo ƒuƒoƒe ɖesiaɖe, nɔ ɖe ZEC ma ke si wòwɔ le ɣeyiɣi ɖeka me, eya ta agbalẽɖeɖe ƒe ɖoɖo si woɖoa le ŋkeke sia ŋkeke me metrɔ o.
-</details>
+<FaqItem q="Did I have to do anything when Blossom activated?">
 
-### Nunɔamesiwo
+Ne èwɔ dɔ kple ɣaɣla dzesi ŋɔŋlɔ blibo la, ele be nàtrɔ eŋu, elabena Blossom nye mɔ̃ɖoɖo si ŋu wòle be woawɔ. Ne èzã gakotoku la, ele be nàzã eƒe version si ɖoa mɔ̃ ƒe se yeyeawo dzi.
 
-[ZIP 208: Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi si wòɖo ta didiwu](https://zips.z.cash/zip-0208)
+</FaqItem>
 
-[ZIP 206: Blossom Mɔ̃ ƒe sewo trɔtrɔ ƒe ɖoɖo](https://zips.z.cash/zip-0206)
+<FaqItem q="Why halve the block reward at all?">
 
-[Blossom Mɔ̃ ƒe sewo trɔtrɔ](https://z.cash/upgrade/blossom/)
+Elabena gaɖoɖowo ƒuƒoƒe va zi eve ʋuʋu fifia. Fetu si wotsɔna na gaɖoɖowo ƒuƒoƒe ɖesiaɖe la ɖe afã me kpɔa mɔ̃ la ta, ale be wòmawɔ ZEC zi eve sɔgbɔ o.
 
-[Blossom Mɔ̃ trɔtrɔ la na kabakaba, nu ƒe dziyiyi, kple gbedoxɔ ƒe ŋusẽ dzi (Electric Coin Company)](https://electriccoin.co/blog/blossom-upgrade-improves-speed-scalability-capacity/)
+</FaqItem>
 
-### Kpɔe hã
+## Kpɔ ɖe wò sidzedze ŋu
 
-[Zcash Mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades)
+**Blossom na Zcash gaɖoɖowo ƒuƒoƒe va zi eve ʋuʋu. Nu ka ta esia mewɔ ZEC yeye si wowɔna ƒe ɖoɖo zi eve o?**
 
-[Zcash Ga ƒe ɖoɖo](../start-here/zcash-monetary-policy)
+Elabena Blossom ɖe fetu si wotsɔna na gaɖoɖowo ƒuƒoƒe ɖesiaɖe la afã, eye wòwɔ fetu ƒe afãmama ƒe gaɖoɖowo ƒuƒoƒe ƒe ƒuƒoƒe zi eve. Gaɖoɖowo ƒuƒoƒe siwo sɔgbɔ zi eve, eye woɖe fetu siwo sɔ afã na ɖesiaɖe la, ƒo ƒu ne wòɖo ŋku ɖe ZEC si wotsɔna le ɣeyiɣi ƒe ɖeka me la ŋu.
 
-[Nu ka nye ZEC kple Zcash](../start-here/what-is-zec-and-zcash)
+## Nɔnɔmetatawo
 
-[ɣaɣla dzesi ŋɔŋlɔ blibo](../zcash-tech/full-nodes)
+- [ZIP 208: Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi si wotsɔna do wo dome la sɔgbɔ](https://zips.z.cash/zip-0208)
+- [ZIP 206: Blossom Mɔ̃ ƒe sewo trɔtrɔ ƒe Dɔwɔwɔ](https://zips.z.cash/zip-0206)
+- [Blossom Mɔ̃ ƒe sewo trɔtrɔ](https://z.cash/upgrade/blossom/)
+- [Blossom Mɔ̃ ƒe sewo trɔtrɔ la na ʋuʋu, nu ƒe dziyiyi kple nukunu sɔgbɔ (Electric Coin Company)](https://electriccoin.co/blog/blossom-upgrade-improves-speed-scalability-capacity/)
 
-[NU6.1](../zcash-tech/nu6-1)
+## Kpɔ esiwo kplɔe
+
+- [Zcash Mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades)
+- [Zcash Sika ƒe Ŋutiɖoɖo](../start-here/zcash-monetary-policy)
+- [Nu ka nye ZEC kple Zcash](../start-here/what-is-zec-and-zcash)
+- [ɣaɣla dzesi ŋɔŋlɔ blibowo](../zcash-tech/full-nodes)
+- [NU6.1](../zcash-tech/nu6-1)
 
 ---
 
-## Nyatakakawo
-
-- [Sapling](./Sapling.md) — mɔ̃ trɔtrɔ si va do ŋgɔ (cryptography, menye ɣeyiɣi o)
-- [Heartwood](./Heartwood.md) — mɔ̃ trɔtrɔ si kplɔe ɖo le xexlẽme me
-- [ɣaɣla dzesi ŋɔŋlɔ blibo](./Full_Nodes.md) — nu si wòbia tso ɣaɣla dzesi ŋɔŋlɔ zazã me le mɔ trɔtrɔ si wòle be wòwɔ me
-- [Mɔ̃ ƒe sewo trɔtrɔ ƒe xexlẽdzesi](../start-here/network-upgrades) — mɔ̃ trɔtrɔ ƒe ɣeyiɣi blibo
-
-
-Series: [Mɔ̃ ƒe sewo trɔtrɔ ƒe xexlẽdzesi](../start-here/network-upgrades) · Ɖo ŋgɔ: [Sapling](../zcash-tech/sapling) · Ete: [Heartwood](../zcash-tech/heartwood)
+Series: [Mɔ̃ ƒe sewo trɔtrɔ ƒe xexlẽdzesi](../start-here/network-upgrades) · Esi do ŋgɔ: [Sapling](../zcash-tech/sapling) · Esi kplɔe: [Heartwood](../zcash-tech/heartwood)

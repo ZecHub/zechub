@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## Bu kimler için
 
@@ -90,7 +90,7 @@ Borsadan alınan ZEC çoğu zaman şeffaf bir adrese gelir. Önce onu korumalı 
 
 ## İlgili sayfalar
 
-- [Zcash ödemenizi kim görebilir?](/start-here/who-can-see-your-zcash-payment)
+- [Zcash ödemenizi kim görebilir? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Korumalı havuzlar](/using-zcash/shielded-pools)
 - [Görüntüleme anahtarları](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

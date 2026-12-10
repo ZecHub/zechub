@@ -2,26 +2,75 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Noções básicas do Zcash
+# ZEC Casos de uso
 
-## Casos de uso do ZEC
+ZEC tem três usos principais: pagamentos, reserva de valor e mensagens privadas. As transações protegidas mantêm os endereços, o valor e o campo de memo criptografados, mas permitem compartilhá-los se você quiser.
 
-#### Pagamentos
+<div className="hidden md:block">
 
-As pessoas usam o ZEC para fazer transações de forma eficiente e segura, com taxas baixas. O Zcash blindado garante que as transações permaneçam confidenciais e, ao mesmo tempo, oferece a opção de compartilhar informações de endereço e de transação, caso o usuário assim deseje. As transações privadas, "Z-Z", aparecem na blockchain pública, de modo que se sabe que elas ocorreram e que as taxas foram pagas. Porém, os endereços, o valor da transação e o campo de memorando são todos criptografados e não ficam visíveis publicamente. 
+| Use case | In short | Learn more |
+| --- | --- | --- |
+| **Payments** | Transact efficiently and safely with low fees, with shielded transactions that stay confidential | 0 |
+| **Store of value** | Hold wealth in a hard, privacy-protecting asset with a fixed supply of 21 million ZEC | 1 |
+| **Messaging** | Send fully encrypted messages in the memo field of a shielded transaction | 2 |
 
-#### Reserva de valor
+</div>
 
-As pessoas também podem usar o ZEC para guardar patrimônio em um ativo sólido e que protege a privacidade. Só existirão 21 milhões de unidades de ZEC, o que significa que o ativo tem uma oferta fixa. Quando o 21º milionésimo ZEC for [colocado em circulação pela mineração](https://z.cash/mining-zcash/), o ativo se tornará anti-inflacionário. Ativos anti-inflacionários são uma boa proteção contra a inflação caso intermediários centralizados inflem a oferta de moeda nacional.
+<div className="md:hidden my-4 space-y-3">
 
-#### Mensagens
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-As pessoas podem usar o campo de memorando em uma transação Z-Z blindada para enviar mensagens totalmente criptografadas. Para enviar um memorando, os usuários precisam fazer uma transação e pagar uma taxa de transação, que é inferior a US$ 0,01.
+**Payments**
 
-#### Recursos
+Transact efficiently and safely with low fees, with shielded transactions that stay confidential.
 
-[O campo de memorando criptografado](https://electriccoin.co/blog/encrypted-memo-field/)
+3
 
-[Pague com Zcash](https://z.cash/pay-with-zcash/)
+</div>
 
-[Onde pagar com Zcash](https://paywithz.cash/)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Store of value**
+
+Hold wealth in a hard, privacy-protecting asset with a fixed supply of 21 million ZEC.
+
+4
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Messaging**
+
+Send fully encrypted messages in the memo field of a shielded transaction.
+
+5
+
+</div>
+
+</div>
+
+## Pagamentos
+
+As pessoas usam ZEC para realizar transações com eficiência e segurança, pagando taxas baixas. O Zcash protegido garante que as transações permaneçam confidenciais, mas também permite que os usuários compartilhem informações sobre endereços e transações, caso queiram. As transações privadas “Z-Z” aparecem na blockchain pública, para que se saiba que ocorreram e que as taxas foram pagas. No entanto, os endereços, o valor da transação e o campo de memo são criptografados e não ficam visíveis publicamente.
+
+## Reserva de valor
+
+As pessoas também podem usar ZEC para armazenar riqueza em um ativo escasso que protege a privacidade. Nunca haverá mais de 21 milhões de unidades de ZEC, o que significa que o ativo tem uma oferta fixa. Quando o 21 milionésimo ZEC for [minerados e colocados em circulação](https://z.cash/mining-zcash/), o ativo se tornará anti-inflacionário. Ativos anti-inflacionários são uma boa proteção contra a inflação caso intermediários centralizados aumentem a oferta de moeda nacional.
+
+## Mensagens
+
+As pessoas podem usar o campo de memo em uma transação protegida Z-Z para enviar mensagens totalmente criptografadas. Para enviar um memo, os usuários precisam realizar uma transação e pagar uma taxa de transação, que é inferior a $0.01.
+
+## Recursos
+
+- [O Campo de Memorando Criptografado](https://electriccoin.co/blog/encrypted-memo-field/)
+- [Pague com Zcash](https://z.cash/pay-with-zcash/)
+- [Onde pagar com Zcash](https://paywithz.cash/)
+
+## Páginas relacionadas
+
+- [Noções básicas sobre Zcash](/start-here/what-is-zec-and-zcash): o que são ZEC e Zcash
+- [Política Monetária do Zcash](/start-here/zcash-monetary-policy): como funcionam a oferta e as recompensas por bloco
+- [Memorandos](/using-zcash/memos): como usar o campo de memo criptografado
+- [Comprando ZEC](/using-zcash/buying-zec): como obter seu primeiro ZEC

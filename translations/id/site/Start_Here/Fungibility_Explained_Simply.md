@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## Untuk siapa halaman ini
 
@@ -90,7 +90,7 @@ ZEC yang dibeli di exchange sering kali tiba di alamat transparan. Terlebih dahu
 
 ## Halaman terkait
 
-- [Siapa yang dapat melihat pembayaran Zcash milikmu?](/start-here/who-can-see-your-zcash-payment)
+- [Siapa yang dapat melihat pembayaran Zcash milikmu? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Pool terlindungi](/using-zcash/shielded-pools)
 - [Viewing key](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

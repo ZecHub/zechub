@@ -2,122 +2,64 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Graphene OS
 
-## TL;DR
+# GrapheneOS
 
-- **GrapheneOS** jẹ́ ètò ìṣiṣẹ́ fóònù alágbéka tí kìí ṣe èrè, tí ó ṣí sílẹ̀ tí ó dojúkọ ìpamọ́ àti ààbò, pẹ̀lú ìbáramu pípé pẹ̀lú àwọn ohun èlò Android ojoojúmọ́
-- Àwọn agbára pàtàkì: àpótí àpò ìfọ̀rọ̀wérọ̀ tó le koko, kódì tó ní ààbò ìrántí àti àwọn ìdínkù tó ń lo agbára, bata tó ní àtìlẹ́yìn ẹ̀rọ, àwọn àṣẹ tó ní ìpele tó dára, àti ààbò ibudo USB-C nígbà tí ẹ̀rọ náà bá ti pa
-- Fifi sori ẹrọ wa nipasẹ olufisi ẹrọ **WebUSB** osise (a ṣeduro fun ọpọlọpọ awọn olumulo) tabi **ila aṣẹ-ila** fun awọn olumulo imọ-ẹrọ
-- Fún olùlò Zcash, ó jẹ́ ìpìlẹ̀ tó lágbára fún ìtọ́jú ara ẹni lórí fóònù: so ó pọ̀ mọ́ àpò ìpamọ́ tí a tọ́jú àti ìmọ́tótó OPSEC déédéé
+GrapheneOS jẹ́ ètò ìṣiṣẹ́ alágbèéká tí kì í ṣe ti èrè, tó jẹ́ orísun-ṣíṣí, tí ó dojú kọ Àṣírí (privacy) àti ààbò. Ó ń ṣiṣẹ́ àwọn app ojoojúmọ́ Android, ṣùgbọ́n ó ń mú àwọn apá tí àwọn olùkọlù máa ń kọlù lágbára sí i: ààyè ìyàsọ́tọ̀ app (app sandbox), àwọn ìdènà ìlò àìlera (exploit mitigations) àti àwòṣe ìyọ̀nda, láìjẹ́ kí lílo fóònù náà nira sí i. Fún olùlò Zcash kan, ó jẹ́ ìpìlẹ̀ tó lágbára fún ìṣàkóso owó alágbèéká fúnra ẹni (mobile self-custody): so ó pọ̀ mọ́ Àpò Owó (wallet) Tí a dáàbò bò (shielded) tí a ń tọ́jú dáadáa àti àwọn àṣà ìṣiṣẹ́ tó dára.
 
-GrapheneOS jẹ́ iṣẹ́ àkànṣe tí kìí ṣe ti èrè, tí ó ṣí sílẹ̀ tí a yà sọ́tọ̀ láti mú kí ìpamọ́ àti ààbò pọ̀ sí i lórí àwọn ẹ̀rọ alágbèéká nígbàtí a ń pa ìbáramu mọ́ pẹ̀lú àwọn ohun èlò Android. Ètò ìṣiṣẹ́ yìí gbé àfiyèsí gíga sí ìlọsíwájú nínú ìmọ̀ ẹ̀rọ ìpamọ́ àti ààbò, pẹ̀lú àfiyèsí pàtàkì lórí fífún àpótí sandboxing lágbára, lílo àwọn ìdènà, àti àtúnṣe àwòṣe àṣẹ. A bí i ní ọdún 2014 lábẹ́ orúkọ náà **CopperheadOS**, láti ìgbà náà ni ó ti di olùtọ́jú ìpamọ́ àti ààbò oní-nọ́ńbà rẹ tí ó lágbára.
+> **Àwọn ẹ̀rọ tí a ń ṣe àtìlẹ́yìn fún.** GrapheneOS máa ń fi ara rẹ̀ sórí àwọn fóònù Google Pixel tí a ń ṣe àtìlẹ́yìn fún nìkan. Motorola kéde ìbáṣepọ̀ pẹ̀lú GrapheneOS Foundation ní MWC 2026 ([Android Authority](https://www.androidauthority.com/grapheneos-motorola-partnership-announced-3645710)), ṣùgbọ́n wọn kò tíì dárúkọ fóònù kankan. Ṣàyẹ̀wò [ojú-ewé fífi sori ẹ̀rọ òṣìṣẹ́](https://grapheneos.org/install/web) fún àkójọ tó wà lọ́wọ́lọ́wọ́ kí o tó ra ẹ̀rọ kan.
 
-Ète pàtàkì GrapheneOS ni láti mú kí àwọn ààlà ààbò, bíi àpótí ìṣàfilọ́lẹ̀ náà lágbára sí i, láìsí ìpalára búburú lórí ìrírí olùlò. 
+## Ohun tí o rí gbà
 
-GrapheneOS le ṣe agbekalẹ awọn toggles oriṣiriṣi fun awọn ẹya kan pato, gẹgẹbi awọn igbanilaaye Nẹtiwọọki, awọn igbanilaaye Sensọ, tabi awọn ihamọ nigbati ẹrọ naa ba wa ni titiipa (bo awọn apakan bii awọn ẹya ara ẹrọ USB, iwọle kamẹra, ati awọn tiles iyara). Ni afikun, awọn ẹya ikọkọ ati aabo ti o nira julọ ti olumulo koju ni a ṣe apẹrẹ pẹlu ironu lati ṣetọju iriri ti o rọrun lati lo, ọkọọkan pẹlu awọn imudara wiwo olumulo tirẹ.
+- **Ààyè ìyàsọ́tọ̀ app tí a mú lágbára sí i.** A ya àwọn app sọ́tọ̀ kúrò lọ́dọ̀ ara wọn lọ́nà tó lágbára ju ti Android àtilẹ̀wá lọ, èyí tó dín ohun tí app tí a ti gbogun rẹ̀ lè dé ọ̀dọ̀ kù.
+- **Àwọn ìdènà ìlò àìlera.** Mímú ààbò ìrántí lágbára sí i àti àwọn ààbò tó dá lórí compiler máa ń dín àwọn irú àìlera tó wọ́pọ̀ kù.
+- **Ìbẹ̀rẹ̀ ẹ̀rọ tí a fìdí rẹ̀ múlẹ̀.** Àwọn kọ́kọ́rọ́ tí ẹ̀rọ ń dáàbò bò máa ń jẹ́ kí fóònù náà ṣàyẹ̀wò pé a kò tíì ṣe àtúnṣe ètò ìṣiṣẹ́ náà láìfọwọ́sí.
+- **Àwọn ìyọ̀nda tó ṣe kedere.** Ìwọ ló ń pinnu ohun tí app kọ̀ọ̀kan lè wọ̀lé sí, títí kan àwọn ìyọ̀nda Nẹ́tíwọ́ọ̀kì àti Sensọ̀ fún app kọ̀ọ̀kan, Pẹpẹ Àfihàn Àṣírí sì ń fi àwọn app tí wọ́n ti lò hàn.
+- **Ààbò ibùdó USB.** A máa ń dí ìlò ibùdó USB lọ́wọ́ nígbà tí fóònù bá wà ní títìpa, èyí tó ń dí ọ̀nà tí àwọn ìkọlù ìwádìí ẹ̀rí àti àwọn ìkọlù okùn máa ń gbà lọ́pọ̀ ìgbà.
+- **Ìṣàmìpamọ́ (encryption) láìsí ìṣètò àfikún.** A ti ṣe àmìpamọ́ ibi ìpamọ́ ẹ̀rọ náà láti ìbẹ̀rẹ̀.
+- **Àwọn àtúnṣe ààbò kíákíá.** A máa ń tú àwọn àtúnṣe jáde déédéé, kí ààbò rẹ lè sún mọ́ àwọn ààbò tuntun jù lọ.
+- **Ẹ̀rọ aṣàwákiri tí a mú lágbára sí i àti àwọn app tí a ti fi sílẹ̀ tẹ́lẹ̀ díẹ̀.** Ẹ̀rọ aṣàwákiri àìyípadà, Vanadium, ni a ṣe fún ààbò àti dídènà ìtọpinpin, ètò náà sì ní àwọn sọ́fítíwè díẹ̀ láti jẹ́ kí ojú ilẹ̀ ìkọlù kéré.
 
-## **Awọn ẹya ara ẹrọ ti GrapheneOS**
+## Fi GrapheneOS sori ẹ̀rọ
 
-**Ìmúdàgba Ààbò** GrapheneOS ní àwọn àfikún ààbò tó pọ̀, bíi àwọn èdè ètò ìṣiṣẹ́ tó ní ààbò ìrántí àti àwọn ẹ̀yà ààbò tó dá lórí àkójọpọ̀ láti dín àwọn àìlera tó wọ́pọ̀ kù.
+Lo àwọn ìtọ́sọ́nà fífi sori ẹ̀rọ òṣìṣẹ́ nìkan. Ọ̀nà méjì ni a ń ṣe àtìlẹ́yìn fún:
 
-**Ṣíṣe Sandboxing** Ó ń mú kí iṣẹ́ sandboxing app lágbára láti ya àwọn app sọ́tọ̀ kúrò lọ́dọ̀ ara wọn, ó sì ń dín àwọn ohun tó lè fa ìkọlù kù.
+| Ọ̀nà | Ó dára jù fún | Ìtọ́sọ́nà |
+| --- | --- | --- |
+| WebUSB olùfi sori ẹ̀rọ | Ọ̀pọ̀ ènìyàn; ó ń ṣiṣẹ́ nínú ẹ̀rọ aṣàwákiri tí a ń ṣe àtìlẹ́yìn fún | [Ìtọ́sọ́nà fífi sori ẹ̀rọ lórí ayélujára](https://grapheneos.org/install/web) |
+| Laini àṣẹ | Àwọn olùlò tó mọ̀ nípa ìmọ̀ ẹ̀rọ tí wọ́n fẹ́ ní ìṣàkóso pípé | [Ìtọ́sọ́nà fífi sori ẹ̀rọ CLI](https://grapheneos.org/install/cli) |
 
-**Bọ́ọ̀tì tí a ti fìdí rẹ̀ múlẹ̀** GrapheneOS ń lo àwọn kọ́kọ́rọ́ tí a fi ẹ̀rọ ṣe àti ìlànà ìbọ́ọ̀tì tí a lè fìdí rẹ̀ múlẹ̀ láti rí i dájú pé ètò ìṣiṣẹ́ náà jẹ́ èyí tí ó péye.
+Àwọn ọ̀nà méjèèjì nílò Pixel tí a ń ṣe àtìlẹ́yìn fún, okùn USB kan (A tàbí C) àti ààyè ìpamọ́ òfo tó tó lórí kọ̀ǹpútà náà. Àkójọ àwọn ètò ìṣiṣẹ́ àti ẹ̀rọ aṣàwákiri tí a ń ṣe àtìlẹ́yìn fún máa ń yí padà pẹ̀lú ìtújáde kọ̀ọ̀kan, nítorí náà ka àwọn ohun tí o nílò ṣáájú lórí ojú-ewé òṣìṣẹ́ ([ayélujára](https://grapheneos.org/install/web#prerequisites), [CLI](https://grapheneos.org/install/cli#prerequisites)) dípò kí o gbẹ́kẹ̀ lé ẹ̀dà tó wà níbí. A kò dámọ̀ràn ọ̀nà laini àṣẹ àyàfi tí o bá mọ bí a ṣe ń lò ó.
 
-**Àwọn Ìyọ̀nda Tí A Mú Dára Jù** Ó ń pèsè ìṣàkóso tí ó dára jù lórí àwọn ìyọ̀nda àpù, èyí tí ó ń jẹ́ kí àwọn olùlò ṣàtúnṣe àti ṣàkóso ohun tí àwọn àpù dátà lè wọlé sí.
+## Àwọn àṣà tó dára
 
-**Páásítì Ìpamọ́** Àwọn olùlò lè ṣe àbójútó àti ṣàkóso ìwà àpù nípasẹ̀ páásítì ìpamọ́, èyí tí yóò mú kí wọ́n mọ̀ nípa lílo dátà.
+**Ẹ̀rọ náà**
 
-**Àwọn Ìmúdàgbàsókè Ààbò Tí A Gbé Kalẹ̀** GrapheneOS ń fúnni ní àwọn àmúdàgbàsókè ààbò ní àkókò tó yẹ, ó sì ń rí i dájú pé àwọn olùlò ní ààbò tuntun lòdì sí àwọn àìlera.
+- Jẹ́ kí ètò ìṣiṣẹ́ náà wà ní ìmúdójúìwọ̀n, kí o sì yan PIN tàbí ọ̀rọ̀ aṣínà tó lágbára tí o kò lò fún nǹkan mìíràn.
+- Lo ìbòjú ìtìpa tó ní ààbò dípò kí o fi fóònù náà sílẹ̀ ní ṣíṣí.
+- Ṣe àwọn àfọwọ́kọ àfikún déédéé bí fóònù bá sọnù tàbí bàjẹ́.
+- Má ṣe fi ìwọ̀n àṣẹ gbòǹgbò sí fóònù náà, má sì ṣe ṣí bootloader sílẹ̀ ju ohun tí olùfi sori ẹ̀rọ nílò lọ; ṣíṣe bẹ́ẹ̀ ń sọ àwọn ààbò tí a mẹ́nu kàn lókè di aláìlágbára.
 
-**Ìfipamọ́ tó lágbára** Ó ń lo ìfipamọ́ díìsìkì gbogbo-nínú nípa àìyípadà, ó sì ń dáàbò bo dátà tó wà lórí ẹ̀rọ náà.
+**Àwọn app àti àkọọ́lẹ̀**
 
-**Ààbò Ẹ̀rọ Aṣàwárí Tí Ó Dára Jù** A ṣètò ẹ̀rọ aṣàwárí àìyípadà fún ààbò tí ó pọ̀ sí i, pẹ̀lú ààbò lòdì sí títẹ̀lé.
+- Fún app kọ̀ọ̀kan ní àwọn ìyọ̀nda tí ó nílò nìkan, kí o sì tún yẹ̀ wọ́n wò lẹ́ẹ̀kọ̀ọ̀kan.
+- Fi àwọn app sori ẹ̀rọ láti orísun tí o lè fìdí rẹ̀ múlẹ̀, kí o sì yọ àwọn tí o kò lò mọ́ tàbí tí o kò gbẹ́kẹ̀lé mọ́ kúrò.
+- Mú ìfìdí múlẹ̀ ní ìpele méjì ṣiṣẹ́ lórí àwọn àkọọ́lẹ̀ ayélujára rẹ; [kọ́kọ́rọ́ ààbò ẹ̀rọ](/privacy-tools/2fa-hardware-devices) ni àṣàyàn tó lágbára jù lọ.
+- Ṣàyẹ̀wò àwọn ètò àìyípadà, kí o sì ṣètò wọn gẹ́gẹ́ bí ìfẹ́ rẹ nípa Àṣírí.
 
-**Àwọn Ohun Èlò Tí A Ti Fi Sílẹ̀ Kéré Jùlọ** GrapheneOS wá pẹ̀lú àwọn ohun èlò tí a ti fi sílẹ̀ díẹ̀, èyí tí ó ń dín ewu ààbò àti ìpamọ́ kù.
+**Nẹ́tíwọ́ọ̀kì àti ibi tí o wà**
 
-**Ààbò Ibudo Ibudo Odi USB** Ó ń pèsè ààbò lòdì sí wíwọlé láìgbàṣẹ sí ẹ̀rọ náà nípasẹ̀ àwọn ibudo USB nígbà tí ẹ̀rọ náà bá wà ní títìpa.
+- Ṣọ́ra nígbà tí o bá ń lo Wi-Fi gbogbogbòò, kí o sì lo VPN nígbà tó bá yẹ.
+- Dín àǹfààní ìwọlé sí ibi tí o wà kù fún app kọ̀ọ̀kan.
+- Máa fura sí àwọn ìjápọ̀ àti àfikún fáìlì tí a kò béèrè fún; wọ́n lè jẹ́ ìtanilẹ́kọ̀ọ́ jíjí ìwífún.
 
-**Ààbò Àwọn Ààbò Àwọn Àìlera** GrapheneOS ní àwọn ẹ̀yà ara láti ṣàwárí àti láti dènà àwọn àṣìlò tí a mọ̀.
+**Àwùjọ**
 
-**A dojukọ ìpamọ́** A ṣe apẹrẹ OS naa pẹlu ifojusi pataki lori aṣiri olumulo, ni idinku gbigba data ati ifihan.
+- Ẹgbẹ́ GrapheneOS àti àpéjọ orí ayélujára wọn ni ibi tó dára jù lọ láti rí àwọn ìròyìn tuntun àti ìmọ̀ràn nípa ààbò: [kan sí ẹgbẹ́ náà](https://grapheneos.org/contact).
 
-**Orísun Ṣíṣí** Iṣẹ́ àgbékalẹ̀ orísun ṣíṣí ni, èyí tó ń jẹ́ kí àṣírí àti àfikún àwùjọ sunwọ̀n síi láti mú ààbò sunwọ̀n síi.
+## Àwọn ojú-ewé tó jọmọ́
 
-**Àwọn Ìlànà Ààbò Tó Ṣeé Ṣe Àtúnṣe** Àwọn olùlò ní agbára láti ṣe àtúnṣe onírúurú ìlànà ààbò láti bá àwọn ohun tí wọ́n fẹ́ mu.
-
-**Ìbáramu** GrapheneOS ń gbìyànjú láti pa ìbáramu mọ́ àwọn ohun èlò Android, kí àwọn olùlò lè máa lo àwọn ohun èlò ayanfẹ wọn nígbà tí wọ́n ń jàǹfààní láti inú àwọn ààbò àti àwọn ẹ̀yà ara ìpamọ́ tí a ti mú sunwọ̀n síi.
-
-## **Fifi sori ẹrọ GrapheneOS**
-
-Gẹ́gẹ́ bí a ti sọ ní apá ìṣe tó dára jùlọ, a gbani nímọ̀ràn láti lo ìwé ìtọ́nisọ́nà ìfisẹ́lé tí a dámọ̀ràn. Ọ̀nà méjì ló wà láti fi GrapheneOS sílẹ̀, èyí tí a lè lò láti fi [Olùfi sori ẹrọ WebUSB-based](https://grapheneos.org/install/web) tabi lo awọn [itọsọna fifi sori ẹrọ laini aṣẹ](https://grapheneos.org/install/cli)
-
-**Fifi sori ẹrọ ti o da lori USB lori ayelujara** Lati fi GrapheneOS sori ẹrọ nipa lilo ọna fifi sori ẹrọ lori ayelujara, iwọ yoo nilo awọn ohun elo ati awọn orisun wọnyi nigbagbogbo:
-
-- 2GB ti iranti ọfẹ ati 32GB ti aaye ibi ipamọ ọfẹ.
-- Okùn USB (A tabi C)
-- Ẹ̀rọ Ìṣiṣẹ́ Tí A Ṣe Àtìlẹ́yìn: Windows 10, Windows 11, macOS Big Sur (11-13), Arch Linux, Debian (10-12), Ubuntu (22.04, 22.10 àti 23.04), ChromeOS, GrapheneOS, Google Android (ilé ìpamọ́ Pixel OS)
-- Àwọn ẹ̀rọ alágbékalẹ̀ tí a ṣe àtìlẹ́yìn: Chromium (kò sí lábẹ́ àtìlẹ́yìn Ubuntu), Vanadium (GrapheneOS), Google Chrome, Microsoft Edge, Brave Browser.
-
-Ṣayẹwo Itọsọna fifi sori ẹrọ nipasẹ ọna asopọ ni isalẹ ki o tẹle ilana fifi sori ẹrọ
-
-[Ìtọ́sọ́nà fún Olùfisẹ́lé Wẹ́ẹ̀bù GrapheneOS](https://grapheneos.org/install/web#prerequisites)
-
-**Fifi sori ẹrọ laini aṣẹ** A ko ṣeduro fifi sori ẹrọ laini aṣẹ fun awọn olumulo ti ko ni itọsọna imọ-ẹrọ ati pe awọn irinṣẹ ati awọn orisun isalẹ nilo fun Fifi sori ẹrọ laini aṣẹ;
-
-- O yẹ ki o ni o kere ju 2GB ti iranti ọfẹ ati 32GB ti aaye ibi ipamọ ọfẹ
-- Okùn USB (A tabi C)
-- Ẹ̀rọ Ìṣiṣẹ́ Tí A Tẹ́wọ́gbà Windows 10 Windows 11 macOS Big Sur (11) macOS Monterey (12) macOS Ventura (13) Arch Linux Debian 10 (buster) Debian 11 (bullseye) Debian 12 (bookworm) Ubuntu 20.04 LTS Ubuntu 22.04 LTS Ubuntu 22.10 Ubuntu 23.04
-- Olùfi sori ẹrọ wẹẹbu lati Android, ChromeOS tabi GrapheneOS
-
-Ṣayẹwo Itọsọna fifi sori ẹrọ nipasẹ ọna asopọ ni isalẹ ki o tẹle ilana fifi sori ẹrọ 
-
-[Fifi sori ẹrọ laini aṣẹ](https://grapheneos.org/install/cli#prerequisites)
-
-## **Àwọn Ìlànà Tó Dáa Jùlọ**
-
-**Jẹ́ kí OS náà máa wà ní ìgbà tuntun** Máa ṣe àtúnṣe GrapheneOS déédéé láti rí i dájú pé o ní àwọn àtúnṣe ààbò tuntun àti àwọn àtúnṣe.
-
-**Lo Awọn Ọrọigbaniwọle to lagbara** Ṣeto awọn ọrọ igbaniwọle to lagbara, alailẹgbẹ fun fifi ẹnọ kọ nkan ẹrọ ati iwọle app lati dena iwọle laigba aṣẹ.
-
-**Ìyọ̀nda Ohun èlò** Ṣe àtúnyẹ̀wò àti ṣàkóso àwọn àṣẹ ohun èlò pẹ̀lú ìṣọ́ra, kí o sì fún wọn ní ohun tí ó yẹ kí ohun èlò kọ̀ọ̀kan ṣiṣẹ́ nìkan.
-
-**Awọn afẹyinti deede** Ṣe afẹyinti deede ti data rẹ ti o ba sọnu ẹrọ tabi ibajẹ data.
-
-**Àkójọ ìpamọ́** Tí a kò bá ṣiṣẹ́ nípa àìyípadà, fi àkójọ ìpamọ́ ẹ̀rọ rẹ pamọ́ láti dáàbò bo dátà rẹ tí ẹ̀rọ náà bá sọnù tàbí tí a jí i.
-
-**Ibojú Títìpa Ààbò** Lo ibojú títìpa ààbò, bíi PIN, ọ̀rọ̀ìpamọ́, tàbí ìfọwọ́sowọ́pọ̀ bíẹ́kítírìkì, láti dènà wíwọlé láìgbàṣẹ.
-
-**Yẹra fún lílo ẹ̀rọ Android rẹ** Yẹra fún lílo bootloader tàbí ṣíṣí bootloader náà, nítorí èyí lè dín ààbò ẹ̀rọ náà kù.
-
-**Ṣàyẹ̀wò Àwọn Orísun Ohun Èlò** Ṣàyẹ̀wò òótọ́ àwọn ohun èlò àti àwọn orísun wọn láti yẹra fún fífi software búburú sílẹ̀.
-
-**Fi ẹ̀rọ lilọ kiri ayelujara ti o dojukọ asiri sori ẹrọ** Ronu nipa lilo ẹ̀rọ lilọ kiri ayelujara ti o dojukọ asiri gẹgẹbi Brave browser, Firefox tabi Bromite fun lilọ kiri ayelujara ti o ni aabo.
-
-**Ṣe àyẹ̀wò àwọn ohun èlò déédéé** Ṣe àtúnyẹ̀wò àti yọ àwọn ohun èlò tí o kò lò tàbí gbẹ́kẹ̀lé mọ́ kúrò láti dín ojú ìkọlù kù.
-
-**Mu Ijẹrisi-Okunfa Meji (2FA) ṣiṣẹ** Mu 2FA ṣiṣẹ fun awọn akọọlẹ ori ayelujara rẹ lati ṣafikun ipele aabo afikun.
-
-**Yẹra fún Wi-Fi Gbogbogbò** Ṣọ́ra nígbà tí o bá ń sopọ̀ mọ́ àwọn nẹ́tíwọ́ọ̀kì Wi-Fi gbogbogbò, nítorí pé wọ́n lè má ní ààbò tó pọ̀. Lo VPN nígbà tí ó bá yẹ.
-
-**Ṣọ́ra pẹ̀lú Dátà Ibùdó** Dín ìtọ́pinpin ibi tí àwọn àpù ń lò kù kí o sì ronú nípa lílo ohun èlò ìtanràn ibi tí o bá mọyì ìpamọ́.
-
-**Yẹra fún Àwọn Ìsopọ̀ àti Àwọn Àfikún Àìmọ̀** Ṣọ́ra fún àwọn ìjápọ̀ tí a kò béèrè fún àti àwọn àfikún ìmeeli, nítorí wọ́n lè jẹ́ ìgbìyànjú ìfiranṣẹ́ tàbí malware.
-
-**Ṣe àtúnyẹ̀wò Àwọn Ètò Àìyípadà** Ṣàtúnyẹ̀wò kí o sì ṣàtúnṣe àwọn Ètò Àìyípadà láti bá àwọn ìfẹ́ ọkàn ìpamọ́ rẹ mu.
-
-**Àtìlẹ́yìn Àwùjọ** Ṣe àjọṣepọ̀ pẹ̀lú àwùjọ GrapheneOS àti àwọn ibi ìpàdé fún àwọn ìmọ̀ràn, àwọn ìròyìn tuntun, àti ìmọ̀ràn ààbò. O lè kàn sí ẹgbẹ́ náà kí o sì máa tẹ̀síwájú láti ní ìròyìn tuntun [Nibi](https://grapheneos.org/contact) láti ṣe àwárí àwọn ìbáṣepọ̀ míràn.
-
-**Lo Ọ̀nà Ìfisílẹ̀ Olóṣèlú** GrapheneOS ní ọ̀nà ìfisílẹ̀ méjì tí ìjọba fọwọ́ sí. Àwọn olùlò lè yan olùfisílẹ̀ WebUSB-based, èyí tí a gbà nímọ̀ràn fún ọ̀pọ̀lọpọ̀ ènìyàn, tàbí wọ́n lè tẹ̀lé ìtọ́nisọ́nà ìfisílẹ̀ àṣẹ, tí a ṣe fún àwọn olùlò tí ó ní ìfẹ́ sí ìmọ̀ ẹ̀rọ.
-
-## **Ìparí**
-
-Ní ṣókí, GrapheneOS fẹ́ láti pèsè ètò ìṣiṣẹ́ alágbéka mìíràn tí ó ṣe pàtàkì sí ìpamọ́ àti ààbò àwọn olùlò rẹ̀, tí ó fún wọn ní ìṣàkóso tó ga jù lórí ìgbésí ayé oní-nọ́ńbà wọn nígbà tí ó ń fún wọn ní ìbáramu pẹ̀lú àwọn àpù tí wọ́n gbẹ́kẹ̀lé. Ó jẹ́ iṣẹ́ àgbékalẹ̀ kan tí ó ń gbìyànjú láti gbé ìlànà gíga kalẹ̀ fún ààbò àti ìpamọ́ ẹ̀rọ alágbéka ní àkókò tí àwọn àníyàn wọ̀nyí jẹ́ pàtàkì jùlọ.
-
-## Àwọn ojú ìwé tó jọra
-
-- [Àwọn Ońṣẹ́ Ààbò](Secure_Messengers.md) — ibaraẹnisọrọ ikọkọ lori ẹrọ ti o nira
-- [Ìfipamọ́ PGP](PGP_Encryption.md) — mail ti paroko ati paṣipaarọ faili
-- [VPN ati DVPN](VPN_and_DVPN.md) — ìpamọ́ ìpele nẹtiwọọki lórí alagbeka
-- [Àwọn ẹ̀rọ aṣàwákiri wẹ́ẹ̀bù](Web_Browsers.md) — yiyan ati lile ẹrọ lilọ kiri ayelujara alagbeka kan
+- [Àwọn App Ìfiránṣẹ́ Ààbò](/privacy-tools/secure-messengers): ìbánisọ̀rọ̀ aládàáni lórí ẹ̀rọ tí a mú lágbára sí i
+- [Ìṣàmìpamọ́ PGP](/privacy-tools/pgp-encryption): ìfiránṣẹ́ lẹ́tà àti pàṣípààrọ̀ fáìlì tí a fi àmì pamọ́
+- [VPN àti DVPN](/privacy-tools/vpn-and-dvpn): Àṣírí ní ìpele Nẹ́tíwọ́ọ̀kì lórí fóònù alágbèéká
+- [Àwọn Ẹ̀rọ Aṣàwákiri Ayélujára](/privacy-tools/web-browsers): yíyan àti mímú ẹ̀rọ aṣàwákiri alágbèéká lágbára sí i

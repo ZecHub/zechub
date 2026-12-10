@@ -1,32 +1,41 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Web_Browsers.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 
 
 # Browser Web
 
-1. **Brave:** Salah satu browser paling terkemuka dan paling aman di pasar saat ini. Browser ini memblokir iklan & tracker yang melanggar privasi. Browser ini juga memblokir penyimpanan data pihak ketiga.
+Browser kamu melihat semua yang kamu lakukan secara online, dan juga merupakan tempat termudah bagi situs untuk melacakmu. Halaman ini membandingkan tiga browser yang berfokus pada privasi, mencantumkan hal yang perlu diperiksa saat memilih browser, dan menjelaskan posisi Zcash.
 
-2. **Mullvad:** Sebuah browser web yang berfokus pada privasi yang dikembangkan melalui kolaborasi antara Mullvad VPN dan Tor Project. Browser ini dibuat untuk meminimalkan pelacakan dan fingerprinting
+## Perbandingan tiga pilihan
 
-3. **Tor:** Browser ini memblokir plugin seperti Flash, RealPlayer, QuickTime, dan lainnya: plugin tersebut dapat dimanipulasi untuk mengungkap alamat IP kamu. Kami tidak menyarankan untuk menginstal add-on atau plugin tambahan ke dalam Tor Browser
+| Browser | Terbaik untuk | Fungsinya |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Penggunaan sehari-hari | Memblokir iklan dan pelacak yang mengusik privasi, serta penyimpanan data pihak ketiga. Dilengkapi dompet crypto bawaan dengan dukungan Zcash. |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Mengurangi pelacakan dan fingerprinting | Dikembangkan oleh Mullvad VPN bersama Tor Project. Browser ini menggunakan desain anti-fingerprinting dari Tor Browser, tetapi tidak menggunakan jaringan Tor, sehingga dirancang untuk digunakan bersama VPN. |
+| [Tor Browser](https://www.torproject.org/download/) | Anonimitas | Mengirimkan lalu lintas internet kamu melalui jaringan Tor, yang menyembunyikan alamat IP kamu dari situs yang kamu kunjungi. |
 
+Di Tor Browser, jangan pasang add-on atau plug-in tambahan. Add-on dan plug-in dapat mengubah tampilan browser kamu bagi suatu situs, sehingga kamu lebih mudah dikenali, dan beberapa di antaranya dapat membocorkan alamat IP asli kamu. Untuk informasi lebih lanjut tentang Tor, lihat [Tor dan I2P](/privacy-tools/tor-and-i2p). Di ponsel, browser disertakan bersama sistem operasi; lihat [GrapheneOS](/privacy-tools/grapheneos).
 
-## Apa Saja Pertimbangan Keamanan Saat Memilih Web Browser?
+## Hal yang perlu diperhatikan pada browser
 
-Saat memilih browser web, ada beberapa hal yang perlu kamu perhatikan: Kerentanan keamanan dan eksploitasi biasanya ditemukan secara rutin. Beberapa browser dapat dilacak dengan cara tertentu, namun, ada browser yang memungkinkan pengguna untuk menjelajah secara anonim - contohnya browser [Tor peramban](https://download.torproject.org/).
+- **Ketahanan terhadap fingerprinting.** Situs dapat mengidentifikasi kamu dari perangkat lunak, perangkat keras, dan pengaturan yang kamu gunakan. Pilih browser yang membuat pengguna tampak serupa atau membatasi informasi yang dapat dibaca situs.
+- **HTTPS di mana saja.** HTTPS mengenkripsi koneksi, sehingga orang di jaringan tidak dapat membaca konten atau melihat halaman maupun cookie yang kamu gunakan. Pilih browser yang dapat memaksa penggunaan HTTPS dan memperingatkan kamu saat situs tidak mendukungnya.
+- **Pemblokiran pelacak dan cookie.** Banyak halaman memuat pelacak pihak ketiga tersembunyi yang membaca dan menulis cookie untuk mengikuti kamu di berbagai situs. Pilih browser yang memblokirnya.
+- **Perlindungan dari pelacakan lintas situs.** Saat kamu mengeklik tautan, fitur browser dapat memberi tahu situs kedua dari mana kamu berasal. Pilih browser yang mencegah situs berbagi data pelacakan dengan cara ini.
+- **Ekstensi yang digunakan dengan hati-hati.** Ekstensi dapat membuka celah keamanan. Pasang ekstensi hanya dari sumber tepercaya dan batasi jumlahnya.
+- **Pembaruan.** Kerentanan browser ditemukan secara berkala, jadi pastikan browser kamu selalu diperbarui.
 
-**Fingerprinting**: Jika kamu ingin menjaga privasi hal-hal seperti perangkat lunak yang terinstal di mesinmu, konfigurasi perangkat keras, dan banyak lagi, pertimbangkanlah untuk mencari web browser yang mendukung fitur resistensi fingerprinting.
+## Brave dan Zcash
 
-**HTTPS Test**: Pertimbangan keamanan lain yang perlu diperhatikan saat memilih web browser adalah protokol HTTPS Test yang membantu mengenkripsi koneksi situs web dan menyembunyikan cookie, URL, serta jenis metadata sensitif lainnya. Dengan HTTPS, koneksi dienkripsi sehingga tidak ada pihak ketiga pada jaringan yang dapat membaca konten yang sedang ditransfer antara server dan browser kamu.
+Brave Wallet adalah dompet bawaan di browser Brave dan mendukung Zcash terlindungi. Menurut Brave[pengumuman](https://brave.com/blog/shielded-zcash/), transaksi terlindungi tersedia di desktop pada April 2025 melalui versi 1.77, sementara Android dan iOS diumumkan akan menyusul. Brave Wallet juga mendukung swap lintas chain yang mencakup Zcash melalui NEAR Intents.
 
-**Perlindungan Cookie Pelacak**: Terlebih lagi, sebagian besar halaman web di world wide web memiliki pelacak pihak ketiga yang tersembunyi; pelacak ini membaca dan menulis cookie di browsermu. Cookie ini dapat menimbulkan ancaman berbahaya karena dapat digunakan untuk melacak penjelajahanmu di berbagai situs web; untuk mencegah pelacakan ini, pilihlah web browser yang memblokir cookie penjelajahan yang tidak dikenal.
+Pada Agustus 2025, pengguna melaporkan beberapa keterbatasan di Zcash Community Forum, dan hal tersebut mungkin telah berubah: pemulihan dompet dari frasa pemulihan hanya mengembalikan dana transparan, hanya satu akun terlindungi yang diizinkan, dan pengiriman dari alamat terlindungi ke alamat transparan tidak dimungkinkan ([postingan forum](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). Baca panduan [Brave Wallet](/guides/brave-wallet-guide) dan periksa kondisinya saat ini sebelum menyimpan dana di sana.
 
-**Uji Navigasi**: Saat kamu menavigasi dari satu halaman web ke halaman lainnya, kamu akan menemukan banyak tautan (beberapa adalah tautan internal sementara yang lain menautkan ke situs web lain). Saat kamu mengklik tautan ini, API browser tertentu memungkinkan situs pertama untuk berkomunikasi dengan situs kedua. Untuk mengatasi hal ini, pilihlah browser web yang mencegah situs web berbagi data pelacakan saat kamu mengklik sebuah tautan. Saat memilih browser tersebut yang menurutmu mungkin sesuai dengan kebutuhanmu, pastikan browser tersebut menyediakan fitur privasi yang kuat dan fitur penting seperti pemblokir iklan bawaan dan sebagainya. Selain itu, banyak dari browser web ini mendukung ekstensi serta add-on dan terkadang ekstensi ini dapat menimbulkan risiko keamanan, pastikan untuk selalu menginstal ekstensi ini dari ekosistem yang aman atau sumber terpercaya.
- 
-## Integrasi Dompet Brave Browser Zcash
+## Halaman terkait
 
-Browser Brave sedang membuka jalan bagi ekosistem web3. Bagaimana caranya? Lebih dari 2 juta domain yang tak terhentikan kini dapat dimanfaatkan untuk menampilkan situs web terdesentralisasi. Dengan fitur keamanan Brave Browsers yang kuat, orang-orang dapat menjelajahi internet tanpa dilacak. Brave dan Zcash sedang menyatukan kekuatan untuk menghadirkan alat privasi baru ke ekosistem Web3. Untuk manfaat yang lebih besar, Brave akan berintegrasi dengan cepat dengan protokol Zcash melalui dompet kripto bawaan Brave untuk merevolusi transaksi kripto - Integrasi ini akan memungkinkan pengguna untuk menyimpan, mengirim, dan menerima ZEC dengan sangat mudah serta mata uang kripto lainnya juga. Kolaborasi antara browser web Brave dan Zcash benar-benar akan mengubah keadaan karena pengguna akan memiliki kendali yang lebih besar atas aktivitas Web3 mereka.
-
-Fakta menarik lainnya tentang integrasi browser Brave dan Zcash adalah fitur pesan privat dan terdesentralisasi; tim Brave, ECC, dan Filecoin Foundation sedang merintis jalan bagi fitur berbasis privasi di browser Brave - kolaborasi ini bertujuan untuk menawarkan pengiriman pesan pribadi dan media melalui protokol Zcash. Di sini, Interplanetary File System (IPFS) akan memainkan peran penting dalam menawarkan kemampuan penyimpanan yang aman untuk konten terenkripsi.
-
+- [Tor dan I2P](/privacy-tools/tor-and-i2p)
+- [VPN & dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Pesan Aman](/privacy-tools/secure-messengers)

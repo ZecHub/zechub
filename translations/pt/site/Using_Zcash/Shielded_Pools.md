@@ -2,187 +2,135 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Pools de valor do Zcash 
+# Zcash Pools de valor
 
 ## TL;DR
 
-- O Zcash tem atualmente **5 pools de valor**: Sprout (legado), Sapling, Orchard (somente gasto), Ironwood e Transparent.
-- **Ironwood** é o atual pool blindado principal, ativo desde a atualização NU6.3 em 28 de julho de 2026.
-- **Orchard** agora é **somente gasto**: nenhum valor novo pode entrar nele, e os fundos existentes estão migrando para o Ironwood.
-- **Sapling** (endereços z que começam com `zs`) continua amplamente suportado e segue protegendo uma quantidade significativa de ZEC blindado.
-- Os endereços **transparentes** (t...) não oferecem nenhuma privacidade nas transações e funcionam de forma semelhante ao Bitcoin.
-- **Sprout** é um pool blindado legado que foi retirado do uso ativo.
-- A migração do Orchard para o Ironwood está **em andamento** e é auditada publicamente pela catraca.
-- Para as garantias de privacidade mais fortes, os usuários devem continuar preferindo transações **de blindado para blindado (z → z)** sempre que possível.
+- Zcash tem **cinco pools de valor**: Transparent, Sprout, Sapling, Orchard e Ironwood.
+- **Ironwood** é o pool protegido mais recente. Foi ativado com NU6.3 em 28 July 2026 no bloco 3,428,143, e o novo valor protegido vai para ele.
+- **Orchard** é **somente para gastos**: nenhum valor novo pode entrar nele, e os fundos que já estão lá podem ser gastos e migrados para Ironwood.
+- **Sapling** (endereços que começam com `zs`) ainda é aceito e amplamente compatível.
+- **Sprout** é o pool protegido original, de 2016. As carteiras mais recentes se concentram em Sapling e Ironwood.
+- Os endereços **Transparent** (`t...`) funcionam como os do Bitcoin: tudo é público.
+- A movimentação de valor entre pools é pública e contabilizada pela catraca. Os pagamentos mais privados permanecem dentro de um pool protegido.
 
+## O que é um pool de valor?
 
-<br/>
+Zcash mantém fundos em sistemas contábeis separados chamados **pools de valor**. Cada pool tem suas próprias regras criptográficas e propriedades de privacidade. O protocolo acompanha o valor existente em cada pool e verifica todas as movimentações entre eles, para que um bug em um pool não possa criar moedas em outro.
 
-## Entendendo os pools de valor do Zcash
+| Pool | Privacidade | Observações |
+| --- | --- | --- |
+| Transparent | Nenhuma | Público, como o Bitcoin. Os endereços começam com `t`. |
+| Sprout | Protegida | O pool original, lançado em 28 October 2016. |
+| Sapling | Protegida | Introduzido em 28 October 2018. Os endereços começam com `zs`. |
+| Orchard | Protegida | Ativado em 31 May 2022 com NU5. Somente para gastos após Ironwood. |
+| Ironwood | Protegida | Ativado em 28 July 2026 com NU6.3. É para onde vai o novo valor protegido. |
 
-O Zcash separa os fundos em sistemas contábeis distintos, conhecidos como pools de valor. Cada pool tem suas próprias regras criptográficas e propriedades de privacidade, enquanto o protocolo acompanha o valor total que circula entre eles.
+Você raramente escolhe um pool por conta própria. Um **endereço unificado** (`u1...`) reúne vários receptores, e sua carteira escolhe o pool adequado para cada pagamento.
 
-Hoje, a rede contém cinco pools de valor principais:
+![imagem1](/content-images/4ba8cca2-cea5-42d2-8ec2-2122b26f5144-9db37e245e.webp)
+Fig 1: Os três pools protegidos (Sprout, Sapling e Orchard) até 29 October 2025, antes da ativação de Ironwood
 
-- Transparent — Público e totalmente visível on-chain.
-- Sapling — O primeiro pool blindado moderno amplamente adotado, ainda ativo.
-- Orchard — O pool blindado principal anterior, agora somente gasto.
-- Ironwood — O atual pool blindado principal, introduzido pela NU6.3.
-- Sprout — O pool blindado original, lançado com o Zcash em 2016.
-  
+## Os pools
 
+<h3 id="ironwood" class="text-3xl font-bold my-4">Ironwood</h3>
 
-À medida que o Zcash evolui, novos pools blindados podem ser introduzidos para melhorar a segurança, a privacidade, a usabilidade e a auditabilidade, mantendo a compatibilidade com os fundos existentes.
+Ironwood foi ativado em 28 July 2026 no bloco 3,428,143 como parte da atualização de rede NU6.3.
 
-<br/>
+Ele existe porque uma vulnerabilidade foi encontrada no sistema de provas de Orchard em May 2026. Não há evidências de que ela tenha sido explorada, mas a falha significava que as provas, por si só, não podiam demonstrar que a oferta protegida estava íntegra. Em vez de corrigir o pool existente, a rede criou um novo pool com um circuito corrigido e transferiu o valor por uma catraca que contabiliza publicamente cada moeda. Essa contabilização restabelece a garantia de que a oferta protegida tem cobertura total.
 
-![img1](/content-images/4ba8cca2-cea5-42d2-8ec2-2122b26f5144-9db37e245e.webp)
-Fig. 1: Um gráfico mostrando os três pools blindados (Sprout, Sapling e Orchard) até 29 de outubro de 2025, antes da ativação do Ironwood
+Ironwood reutiliza o modelo Action de Orchard e as provas Halo 2, por isso funciona da mesma forma no uso diário. Há duas novidades:
 
-<br/>
+- As transações usam o formato v6.
+- As notas de Ironwood são **recuperáveis após um ataque quântico** sob [ZIP 2005](https://zips.z.cash/zip-2005): o registro de uma moeda na blockchain continua recuperável se um computador quântico futuro quebrar a criptografia atual. Esse é um caminho de recuperação, não uma resistência quântica, e não se aplica aos pools mais antigos.
 
-## Os pools blindados 
+Você não precisa de um endereço novo. Consulte [Ironwood](/zcash-tech/ironwood) para saber sobre a atualização em si.
 
+<h3 id="orchard" class="text-3xl font-bold my-4">Orchard</h3>
 
-1. <h3 id="ironwood" class="text-3xl font-bold my-4">Pool Ironwood</h3>
+![imagem2](/content-images/a672e001-6dbc-4e76-ab31-0ed7d7d2ff72-93b5a23e5d.webp)
+Fig 2: O pool Orchard até 29 October 2025, antes da ativação de Ironwood
 
-O Ironwood é o atual pool blindado principal. Ele foi ativado em 28 de julho de 2026, no bloco 3.428.143, como parte da atualização da rede NU6.3, e é onde o novo valor blindado fica agora.
+Orchard foi ativado em 31 May 2022 com a atualização de rede NU5. Ele introduziu um protocolo protegido sem configuração confiável, baseado em **Actions** em vez de entradas e saídas protegidas separadas, e tornou-se o principal pool usado por endereços unificados.
 
-Ele existe porque uma vulnerabilidade foi encontrada no sistema de provas do Orchard em maio de 2026. Não há evidências de que ela tenha sido explorada, mas a falha fazia com que o suprimento blindado não pudesse ser comprovado como íntegro apenas pelas provas. Em vez de corrigir no próprio lugar, a rede criou um pool novo com um circuito corrigido e transferiu o valor por uma catraca que conta publicamente cada moeda. É essa contabilidade que restaura a garantia de que o suprimento blindado tem lastro integral.
+Desde a ativação de Ironwood, **Orchard é somente para gastos**. Nenhum valor novo pode entrar nele. Os fundos que já estão lá ainda podem ser gastos e passam para Ironwood pela catraca. As carteiras cuidam dessa movimentação, e a maioria permite controlar o ritmo. Cada movimentação para fora de Orchard exibe seu valor na blockchain; portanto, a forma como uma carteira divide e programa as movimentações é importante para a privacidade.
 
-O Ironwood reutiliza o modelo de Actions do Orchard e as provas Halo 2, então ele se comporta da mesma forma no dia a dia. Há duas novidades: as transações usam o formato v6, e as notes do Ironwood são **recuperáveis em cenário quântico** segundo a [ZIP 2005](https://zips.z.cash/zip-2005), o que significa que o registro on-chain de uma moeda continua recuperável se um futuro computador quântico quebrar a criptografia atual. Isso é um caminho de recuperação, não resistência quântica, e não se aplica aos pools mais antigos.
+Se você tem fundos em Orchard, consulte [Ironwood](/zcash-tech/ironwood) para saber o que a migração significa na prática.
 
-Você não precisa de um novo endereço. Os endereços unificados reúnem vários receptores, e as carteiras escolhem o pool certo para você.
-
-____
-
-2. <h3 id="orchard" class="text-3xl font-bold my-4">Pool Orchard</h3>
-
-
-![img2](/content-images/a672e001-6dbc-4e76-ab31-0ed7d7d2ff72-93b5a23e5d.webp)
-Fig. 2: Um gráfico mostrando o pool Orchard até 29 de outubro de 2025, antes da ativação do Ironwood
-
-<br/>
-
-O pool blindado Orchard foi ativado em 31 de maio de 2022 como parte da atualização da rede NU5. O Orchard introduziu um novo [protocolo blindado](/zcash-tech/orchard) que eliminou a necessidade de uma configuração confiável e se tornou o principal pool blindado usado pelos Unified Addresses (UAs).
-
-O Orchard melhorou significativamente a usabilidade, a eficiência e a privacidade ao reduzir o vazamento de metadados das transações e ao introduzir um modelo de transação mais flexível, baseado em Actions em vez das tradicionais entradas e saídas blindadas.
-
-Desde que a atualização Ironwood foi ativada em 28 de julho de 2026, **o Orchard é somente gasto**. Nenhum valor novo pode entrar no pool. Os fundos que já estão nele ainda podem ser gastos e estão migrando para o Ironwood através da catraca. As carteiras cuidam disso para você, embora a maioria permita algum controle sobre o ritmo. Cada saída do Orchard mostra seu valor na blockchain, então a forma como a carteira divide e programa a migração faz diferença para a privacidade.
-
-Se você tem fundos no Orchard, veja [Ironwood](/zcash-tech/ironwood) para entender o que a migração significa na prática.
-
-____
-
-3. <h3 id="sapling" class="text-3xl font-bold my-4">Pool Sapling</h3>
-
+<h3 id="sapling" class="text-3xl font-bold my-4">Sapling</h3>
 
 ![img3](/content-images/b1c6bb71-9356-45eb-8e4a-19d7cf1790ae-5e3051b082.webp)
-Fig. 3: Um gráfico mostrando o pool Sapling até 29 de outubro de 2025, antes da ativação do Ironwood
+Fig 3: O pool Sapling até 29 October 2025, antes da ativação de Ironwood
 
-<br/>
+[Sapling](https://z.cash/upgrade/sapling) foi introduzido em 28 October 2018. Ele tornou as transações protegidas rápidas o bastante para o uso cotidiano, enquanto as transações Sprout eram lentas e exigiam muito trabalho para serem criadas.
 
-O [Zcash Sapling](https://z.cash/upgrade/sapling) foi uma atualização do protocolo Zcash introduzida em 28 de outubro de 2018. Ele é uma grande melhoria em relação à versão anterior, conhecida como Sprout, que tinha algumas limitações em termos de privacidade, eficiência e usabilidade. 
+O que Sapling acrescentou:
 
-Algumas das melhorias incluem desempenho aprimorado para endereços blindados, chaves de visualização aprimoradas que permitem aos usuários ver transações recebidas e enviadas sem expor as chaves privadas, e chaves de conhecimento zero independentes para carteiras de hardware durante a assinatura de transações. 
+- Criação muito mais rápida de transações protegidas.
+- Chaves de visualização, para que você possa mostrar a atividade de entrada e saída sem expor sua chave de gasto.
+- Chaves separadas que permitem que carteiras de hardware assinem transações protegidas.
 
-O Zcash Sapling permite que os usuários façam transações privadas em apenas alguns segundos, em comparação com o tempo mais longo que isso levava na série Sprout. 
+Os endereços Sapling começam com `zs`. Sapling não é afetado pelo fato de Orchard ser somente para gastos: ele ainda aceita fundos, e as carteiras protegidas são compatíveis com ele.
 
-A blindagem de transações aumenta a privacidade, tornando impossível para terceiros vincular transações e determinar a quantidade de ZEC transferida. O Sapling também melhora a usabilidade ao reduzir os requisitos computacionais para gerar transações privadas, tornando-as mais acessíveis aos usuários.
+<h3 id="sprout" class="text-3xl font-bold my-4">Sprout</h3>
 
-Os endereços de carteira Sapling começam com "zs", e isso pode ser observado em todas as carteiras blindadas compatíveis com o Zcash (Zkool, Zingo Wallet etc.), que têm endereços Sapling integrados. O Zcash Sapling representa um avanço tecnológico significativo em termos de privacidade e eficiência das transações, o que torna o Zcash uma criptomoeda prática e eficaz para usuários que valorizam privacidade e segurança.
+![imagem 4](/content-images/956eceed-f4d6-4087-99d0-32a770449dda-a3cc45305e.webp)
+Fig 4: O pool Sprout até 29 October 2025, antes da ativação de Ironwood
 
-____
+Sprout foi o primeiro protocolo aberto e sem permissão de privacidade com conhecimento zero. Foi lançado em 28 October 2016, e seus endereços começam com `zc`. O nome ressaltava que o software era novo e ainda estava em desenvolvimento.
 
-4. <h3 id="sprout" class="text-3xl font-bold my-4">Pool Sprout</h3>
+Sprout também foi o pool usado durante [período de mineração com início lento](https://electriccoin.co/blog/slow-start-and-mining-ecosystem/), que moldou a forma como ZEC foi distribuído inicialmente.
 
+Com o crescimento do uso protegido, Sprout mostrou-se lento e limitado em termos de privacidade e escalabilidade, o que levou à atualização Sapling. Se você ainda tem fundos em Sprout, transfira-os para um pool mais recente usando uma carteira compatível.
 
-![img4](/content-images/956eceed-f4d6-4087-99d0-32a770449dda-a3cc45305e.webp)
-Fig. 4: Um gráfico mostrando o pool Sprout até 29 de outubro de 2025, antes da ativação do Ironwood
+<h3 id="transparent" class="text-3xl font-bold my-4">Transparent</h3>
 
-O Sprout foi o primeiro protocolo de privacidade de conhecimento zero aberto e sem permissão já lançado. Ele foi lançado em 28 de outubro de 2016.
+![imagem5](/content-images/01de2907-b62d-4421-83d7-ea4908faa828-6f74b724ed.webp)
+Fig 5: O pool Transparent até 29 October 2025, antes da ativação de Ironwood
 
-Os endereços Sprout são identificados pelas duas primeiras letras, que são sempre "zc". Ele recebeu o nome "Sprout" principalmente para enfatizar que o software era uma blockchain jovem, em desenvolvimento, com grande potencial de crescimento e aberta ao desenvolvimento. 
+O pool Transparent não é privado. Seus endereços começam com `t`, e as transações funcionam como as do Bitcoin: compatibilidade com múltiplas assinaturas, endereços públicos e todos os remetentes, destinatários e valores visíveis na blockchain.
 
-O Sprout foi usado como uma ferramenta inicial para a [Zcash mineração de início lento](https://electriccoin.co/blog/slow-start-and-mining-ecosystem/), que promoveu a distribuição de ZEC e das recompensas de bloco para os mineradores. 
+Muitas corretoras centralizadas usam endereços Transparent para depósitos e saques de ZEC, então um pagamento que envolva um desses endereços é público nesse lado. A criação de transações protegidas exige mais computação do que a de transações Transparent, e é por isso que alguns serviços ainda escolhem endereços Transparent.
+## Movimentação de valor entre pools
 
-À medida que o ecossistema do Zcash continuou se expandindo, com um número crescente de transações blindadas, observou-se que a série Zcash Sprout se tornou limitada e menos eficiente em termos de privacidade dos usuários, escalabilidade e processamento de transações. Isso levou à modificação da rede e à atualização Sapling. 
+| Movimentação | Nome | Privacidade |
+| --- | --- | --- |
+| De protegido para protegido | z para z | A opção mais privada. O remetente, o destinatário e o valor permanecem ocultos. |
+| De protegido para transparente | Desproteção | O valor e o destinatário transparente ficam visíveis na blockchain. |
+| De transparente para protegido | Proteção | O lado transparente fica visível, assim como o valor movimentado. |
+| De transparente para transparente | t para t | Totalmente público. |
 
----
-5. <h3 id="transparent" class="text-3xl font-bold my-4">Pool transparente</h3>
-<br/>
+Para ter mais privacidade, mantenha os fundos em um pool protegido e, sempre que possível, envie de protegido para protegido.
 
-![img5](/content-images/01de2907-b62d-4421-83d7-ea4908faa828-6f74b724ed.webp)
-Fig. 5: Um gráfico mostrando o pool transparente até 29 de outubro de 2025, antes da ativação do Ironwood
+## Orchard para Ironwood
 
-<br/>
+Orchard está fechado para novos depósitos, e o valor que já estava nele é transferido para Ironwood pela catraca. Você pode acompanhar os totais em [ironwood.live](https://ironwood.live/).
 
-O pool transparente do Zcash não é blindado nem privado. Os endereços de carteira transparentes no Zcash começam com a letra "t", e a privacidade é muito baixa ao usar esse tipo de endereço em transações.
+O que isso significa para você:
 
-As transações transparentes no Zcash são semelhantes às transações de Bitcoin: suportam transações com múltiplas assinaturas e usam endereços públicos padrão.
+1. **Novas atividades protegidas** são direcionadas automaticamente para Ironwood. Você não precisa fazer nada.
+2. **Os fundos existentes em Orchard** precisam migrar. As carteiras compatíveis com Ironwood fazem isso por você, geralmente em etapas.
+3. **Sapling não é afetado.** Apenas Orchard foi fechado.
+4. **A catraca contabiliza cada passagem**, o que demonstra que nenhuma moeda foi criada ao longo do processo.
 
-Os endereços transparentes do Zcash são usados principalmente por corretoras centralizadas para garantir alta transparência e confirmação na rede ao enviar e receber ZEC entre usuários.
+> **Uma ressalva de privacidade.** A catraca publica o *valor* que passa entre pools, junto com a altura do bloco. O remetente e o destinatário permanecem ocultos, mas um valor distinto pode ser associado a você. Por isso, as carteiras fazem a migração em etapas, usando denominações padrão em vez de transferir o saldo inteiro de uma só vez, de forma reconhecível. Deixe sua carteira definir o ritmo e considere usar Tor ou uma VPN para que seu endereço IP não fique associado aos valores que você movimenta.
 
-Também é importante observar que, embora os endereços blindados do Zcash ofereçam alta privacidade nas transações, eles também exigem mais recursos computacionais para processá-las. Por isso, alguns usuários podem adotar endereços transparentes para transações que não exigem o mesmo nível de privacidade.
+Consulte [A Catraca](/zcash-tech/the-turnstile) para saber como funciona a contabilização.
 
-<br/>
+## Erros comuns
 
-## Práticas recomendadas para transferências entre pools
-
-Quando se trata de garantir um alto nível de privacidade nas transações na rede Zcash, recomenda-se seguir as práticas abaixo:
-
-As transações entre carteiras "z para z" na blockchain do Zcash são majoritariamente blindadas e às vezes são chamadas de transações privadas, devido ao alto nível de privacidade que geram. Essa costuma ser a melhor e mais recomendada forma de enviar e receber $ZEC quando a privacidade é necessária. 
-
----
-
-Quando você envia ZEC de um "endereço Z" para um "endereço T", isso caracteriza uma transação de desblindagem. Nesse tipo de transação, o nível de privacidade nem sempre é alto, pois algumas informações ficam visíveis na blockchain por causa do envio de ZEC para um endereço transparente. A transação de desblindagem não é recomendada quando é necessária alta privacidade. 
-
----
-
-Transferir ZEC de um endereço transparente (endereço T) para um endereço Z é o que se chama de blindagem. Nesse tipo de transação, o nível de privacidade nem sempre é tão alto quanto em uma transação z-z, mas ela também é recomendada quando a privacidade é necessária. 
-
----
-
-Enviar ZEC de um endereço transparente (endereço T) para outro endereço transparente (endereço T) na rede Zcash (transação T-T) é muito parecido com uma transação de Bitcoin, e é por isso que as transações T-T no Zcash são sempre chamadas de transações públicas: os detalhes da transação, tanto do remetente quanto do destinatário, ficam visíveis ao público, o que torna o nível de privacidade muito baixo nesse tipo de transação. 
-
-A maioria das corretoras centralizadas de criptomoedas usa endereços transparentes ("endereço T") para transacionar na blockchain do Zcash, mas esse tipo de transação (T-T) não tem nenhuma propriedade de privacidade.
-
-<br/>
-
-## A migração do Orchard para o Ironwood
-
-A migração está acontecendo agora. O Orchard está fechado para novos depósitos, e o valor que ainda está nele está passando para o Ironwood, uma transação de cada vez. Você pode acompanhar os totais em [ironwood.live](https://ironwood.live/).
-
-O que isso significa depende de onde estão seus fundos:
-
-1. **A nova atividade blindada** vai automaticamente para o Ironwood. Não há nada a fazer.
-2. **Os fundos existentes no Orchard** precisam migrar. As carteiras com manutenção ativa fazem isso para você, geralmente em etapas, e não tudo de uma vez.
-3. **O Sapling não é afetado** e continua aceitando fundos. Apenas o Orchard foi fechado.
-4. **A catraca contabiliza tudo** o que passa entre os pools, e é isso que comprova que nenhuma moeda foi criada no caminho.
-
-> **Uma ressalva de privacidade que vale a pena conhecer.** A catraca publica o *valor* que passa entre os pools, junto com a altura do bloco. Remetente e destinatário continuam ocultos como sempre, mas um valor muito característico pode ser associado a você. É por isso que as carteiras migram em etapas, usando denominações padrão, em vez de mover seu saldo em um único bloco reconhecível. Deixe a carteira definir o próprio ritmo e considere usar Tor ou uma VPN para que seu IP não fique associado aos valores que você move.
-
-Veja [Ironwood](/zcash-tech/ironwood) para saber mais sobre a atualização em si, e [A catraca](/zcash-tech/the-turnstile) para entender como funciona a contabilidade.
-
-<br/>
-
-## Erros comuns a evitar
-
-- **Enviar de um endereço t para outro endereço t** — totalmente público, sem privacidade. Sempre blinde os fundos primeiro.
-- **Supor que o Orchard ainda aceita fundos** — ele é somente gasto desde 28 de julho de 2026. O valor pode sair, mas nada novo entra
-- **Confundir endereços Sapling com endereços unificados** — os endereços Sapling começam com `zs`. Os endereços unificados começam com `u1` e reúnem vários receptores, então o pool em que seu pagamento cai depende de quais receptores esse endereço contém
-- **Deixar fundos no pool Sprout** — o Sprout está obsoleto há anos; retire esses fundos de lá
-- **Esperar que a migração seja completamente invisível** — o valor que passa pela catraca é público, embora o remetente e o destinatário não sejam
-- **Supor que t → z (blindagem) é totalmente privado** — o ato de blindar em si é visível on-chain; o conteúdo não é
-
----
-
+- **Enviar de um endereço t para outro endereço t.** É totalmente público. Proteja os fundos primeiro.
+- **Supor que Orchard ainda aceita fundos.** Desde 28 July 2026, ele permite apenas gastos. O valor pode sair, mas nada novo pode entrar.
+- **Confundir Sapling com endereços unificados.** Os endereços Sapling começam com `zs`. Os endereços unificados começam com `u1` e agrupam vários destinatários; por isso, o pool em que seu pagamento chega depende dos destinatários incluídos no endereço.
+- **Deixar fundos em Sprout.** Transfira-os para um pool mais recente.
+- **Esperar que uma migração seja invisível.** O valor que passa pela catraca é público, embora o remetente e o destinatário não sejam.
+- **Supor que a proteção é totalmente privada.** O ato de proteger é visível na blockchain. O que acontece depois dentro do pool protegido não é.
 ## Páginas relacionadas
 
-- [Ironwood](/zcash-tech/ironwood) — A atualização que criou o pool atual
-- [A catraca](/zcash-tech/the-turnstile) — Como o valor que circula entre os pools é auditado
-- [Carteiras](/using-zcash/wallets) — Quais carteiras têm manutenção ativa e estão prontas para o Ironwood
-- [Transações](/using-zcash/transactions) — Como enviar transações blindadas
-- [Comprando ZEC](/using-zcash/buying-zec) — Como adquirir ZEC antes de usá-lo nos pools
-- [zk-SNARKs](/zcash-tech/zk-snarks) — A base criptográfica dos pools blindados
-- [O que são ZEC e Zcash](/start-here/what-is-zec-and-zcash) — Contexto sobre a privacidade do Zcash
+- [Ironwood](/zcash-tech/ironwood): a atualização que criou o pool mais recente
+- [A Catraca](/zcash-tech/the-turnstile): como é auditado o valor que se move entre pools
+- [Carteiras](/using-zcash/wallets): quais carteiras oferecem suporte a quais pools
+- [Transações](/using-zcash/transactions): como enviar transações blindadas
+- [Comprar ZEC](/using-zcash/buying-zec): adquirir ZEC antes de usá-lo em pools
+- [zk-SNARKs](/zcash-tech/zk-snarks): a criptografia por trás dos pools blindados
+- [Fundamentos do Zcash](/start-here/what-is-zec-and-zcash): contexto sobre a privacidade de Zcash

@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## 이 글은 누구를 위한 것인가요
 
@@ -28,7 +28,7 @@
 
 1758년, Miller라는 영국의 여관 주인이 손님에게서 결제 수단으로 은행권을 받았습니다. 그 은행권은 우편물에서 도난당한 것이었습니다. Miller가 이를 영국은행에 가져갔을 때, 레이스라는 직원은 지급을 거부했습니다.
 
-이 사건은 킹스벤치 법원의 맨스필드 경에게 넘어갔고, 그는 Miller의 손을 들어주었습니다. 정당한 거래로 돈을 정직하게 받은 사람은 그 돈의 소유자입니다. 원래 소유자는 그 돈을 되찾을 수 없습니다.
+이 사건은 킹스벤치 법원의 맨스필드 경에게 넘어갔고, 그는 Miller의 손을 들어주었습니다. 정당한 거래로 돈을 정직하게 받은 사람은 그 돈의 소유자입니다. 원래 소유자는 그 돈을 되찾을 수 없습니다. (Lord Mansfield)
 
 맨스필드의 판단에는 실용적인 이유가 있었습니다. 과거의 일 때문에 은행권을 되찾아갈 수 있다면 누구도 안심하고 은행권을 받을 수 없고, 거래가 위축될 것입니다. 돈이 통하는 이유는 돈이 어디를 거쳤는지 조사할 필요가 없기 때문입니다. 이것이 대체 가능성이며, 260년 넘게 법의 일부였습니다.
 
@@ -42,7 +42,7 @@
 
 ## 모르는 사람이 지갑을 오염시킬 수 있습니다
 
-2022년 8월, 미국 재무부는 이더리움 믹싱 도구인 Tornado Cash에 제재를 부과했습니다. 그다음 날 익명의 사용자가 Tornado Cash에서 0.1 ETH를 공개 지갑 600개 이상에 보냈습니다. 그중에는 지미 팰런, Coinbase CEO 브라이언 암스트롱, TRON 창업자 저스틴 선의 지갑도 있었습니다. 누구도 이 코인을 요청하지 않았습니다.
+2022년 8월, 미국 재무부는 이더리움 믹싱 도구인 Tornado Cash에 제재를 부과했습니다. 그다음 날 익명의 사용자가 Tornado Cash에서 0.1 ETH를 공개 지갑 600개 이상에 보냈습니다. 그중에는 지미 팰런, Coinbase CEO 브라이언 암스트롱, TRON 창업자 저스틴 선의 지갑도 있었습니다. 누구도 이 코인을 요청하지 않았습니다. (Jimmy Fallon, Brian Armstrong — "Brian", "Fallon", "Armstrong")
 
 대출 앱 Aave는 웹사이트에서 지갑을 심사했고, 그 심사는 Tornado Cash에서 코인을 받은 모든 지갑을 표시했습니다. 저스틴 선은 그곳에서 자신의 주소가 차단된 것을 확인했습니다. Aave는 며칠 안에 설정을 수정했습니다.
 
@@ -90,7 +90,7 @@ Zcash에는 두 종류의 주소가 있습니다. 투명(`t`) 주소는 비트�
 
 ## 관련 페이지
 
-- [누가 여러분의 Zcash 결제를 볼 수 있나요?](/start-here/who-can-see-your-zcash-payment)
+- [누가 여러분의 Zcash 결제를 볼 수 있나요? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [거래정보 보호 구역](/using-zcash/shielded-pools)
 - [Viewing key](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

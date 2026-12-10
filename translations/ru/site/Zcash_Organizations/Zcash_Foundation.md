@@ -2,7 +2,7 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
-# <img src="/content-images/image-2024-02-03-165803028-2532c6c3ac.webp" alt="Alt Text" width="50"/>  Zcash Foundation
+# <img src="/content-images/image-2024-02-03-165803028-2532c6c3ac.webp" alt="Иллюстрация" width="50"/>  Zcash Foundation
 
 ## Учредительная декларация
 
@@ -26,7 +26,7 @@ Zcash Foundation является [501(c)(3)](https://projects.propublica.org/no
 
 С ноября 2024 года Zcash Foundation больше не получает финансирования от фонда разработки Zcash [fund](https://zips.z.cash/zip-1014). Теперь финансирование для Фонда осуществляется через традиционные, вычетные по налогу [пожертвования](https://www.jotform.com/form/251874383638065). Их использование финансов можно увидеть в их ежеквартальных [отчетах о прозрачности](https://zfnd.org/category/transparency-reports/).
 
-## Zcash Community Grants Program
+## Программа Zcash Community Grants
 
 <image src="https://zcashcommunitygrants.org/images/logos/yellow/ZCG%20Circle%20Logo-10.png" height="100" width="100" />
   
@@ -43,7 +43,7 @@ Zcash Foundation является [501(c)(3)](https://projects.propublica.org/no
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=SZKFP5eAFDJ0MjJj&amp;list=PL40dyJ0UYTLI671cVldA_DhFSYxNwUJeQ"
-    title="Zebrad for Linux Tutorials"
+    title="Руководства по Zebrad для Linux"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -56,7 +56,7 @@ Zcash Foundation является [501(c)(3)](https://projects.propublica.org/no
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=fIbX-UP6HCMET0R2&amp;list=PL40dyJ0UYTLKyRbrz0sVLSWUh6bdVsQE1"
-    title="How to Zcash"
+    title="Как пользоваться Zcash"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -85,7 +85,7 @@ Zcash Foundation является [501(c)(3)](https://projects.propublica.org/no
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=-WAPUBOExiYuQsVF&amp;list=PL40dyJ0UYTLI4cD6vfIZ8wt_8mUwPpXkH"
-    title="Zcash Foundation Board of Directors Members: Marta Belcher & J.W. Verret"
+    title="Члены совета директоров Zcash Foundation: Marta Belcher и J.W. Verret"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -98,7 +98,7 @@ Zcash Foundation является [501(c)(3)](https://projects.propublica.org/no
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=x7WXFi3JMGrYVY4l&amp;list=PL40dyJ0UYTLLA3t2bIBqorYsbtnX-kEyq"
-    title="Arti: ZF + ZCG Call w/ the Tor Project"
+    title="Arti: встреча ZF и ZCG с командой Tor Project"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -112,7 +112,7 @@ Zcash Foundation является [501(c)(3)](https://projects.propublica.org/no
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/videoseries?si=3_ccLKMzaNbBUxNm&amp;list=PL40dyJ0UYTLLcfeghHf_2u-2qc26k9GEA"
-    title="Community Calls for ZCAP Votes"
+    title="Встречи сообщества по голосованиям ZCAP"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -126,7 +126,7 @@ Zcash Foundation является [501(c)(3)](https://projects.propublica.org/no
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/S3uGdNEMymI"
-    title="AMA with ZF Executive Director Jack Gavigan"
+    title="Вопросы и ответы с исполнительным директором ZF Jack Gavigan"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

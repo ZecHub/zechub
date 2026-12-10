@@ -2,78 +2,95 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
+
 # Pretty Good Privacy (PGP)
 
-Pretty Good Privacy (PGP) é um pacote de software criptográfico que oferece comunicação segura em canais inseguros. O PGP usa uma combinação de criptografia e assinaturas digitais para garantir que somente o destinatário pretendido possa ler uma mensagem e que o remetente seja quem diz ser.
+Pretty Good Privacy (PGP) é um pacote de software criptográfico que oferece comunicação segura por canais inseguros. O PGP usa uma combinação de criptografia e assinaturas digitais para garantir que somente o destinatário pretendido possa ler uma mensagem e que o remetente seja quem diz ser.
 
-## Ferramentas disponíveis
+> **Conheça os limites.** O PGP criptografa o corpo de uma mensagem e quaisquer anexos. Ele não oculta quem está escrevendo para quem nem a linha de assunto, e não oferece sigilo futuro: qualquer pessoa que obtenha sua chave privada mais tarde pode ler mensagens antigas salvas em disco. Para bate-papo ao vivo, consulte [Mensageiros seguros](/privacy-tools/secure-messengers).
 
-Existem muitas ferramentas PGP diferentes disponíveis, mas algumas das mais populares incluem:
+## Ferramentas
 
-* **[GnuPG (GPG)](https://gnupg.org/)**: Uma ferramenta de linha de comando OpenPGP gratuita e de código aberto. Escolha o pacote ou a interface gráfica adequada ao seu sistema operacional.
-* **[Thunderbird](https://www.openpgp.org/software/thunderbird/)**: Um cliente de e-mail para desktop gratuito e de código aberto, com suporte integrado a OpenPGP desde a versão 78. Ele não precisa do Mailvelope para criptografar e-mails.
-* **[Mailvelope](https://mailvelope.com/)**: Uma extensão de navegador de código aberto que adiciona OpenPGP a serviços de webmail compatíveis, incluindo o Gmail. É uma ferramenta de webmail, não uma extensão para o Thunderbird.
+| Ferramenta | Plataforma | Observações |
+| --- | --- | --- |
+| [GnuPG](https://gnupg.org/) | Linux, macOS, Windows | A implementação de referência gratuita e de código aberto. No Windows, vem com [Gpg4win](https://www.gpg4win.org/); no macOS, com [Suíte GPG](https://gpgtools.org/). |
+| [Thunderbird](https://www.thunderbird.net/) | Windows, macOS, Linux | O suporte a OpenPGP vem integrado desde a versão 78, portanto não é necessário instalar software adicional. |
+| [Mailvelope](https://mailvelope.com/) | Chrome, Edge, Firefox | Extensão gratuita e de código aberto para navegadores que adiciona o PGP a serviços de webmail, como o Gmail. |
 
-![PGP Tools](/content-images/44984a75-800a-4f7a-94a5-88827e39b431-c66ef53a2b.webp)
+Mais opções estão listadas em [openpgp.org/software](https://www.openpgp.org/software/).
 
-## Como gerar chaves
+![Ferramentas PGP](/content-images/44984a75-800a-4f7a-94a5-88827e39b431-c66ef53a2b.webp)
 
-Para usar o PGP, você precisa gerar um par de chaves. Veja como gerar chaves PGP:
+## Gere suas chaves
 
-1. Abra seu software PGP.
-2. Clique no botão "Generate Key".
-3. Insira seu nome e seu endereço de e-mail.
-4. Escolha o tamanho da chave. Quanto maior o tamanho da chave, mais seguras serão suas chaves.
-5. Clique no botão "Generate".
+O PGP funciona com um par de chaves: uma **chave pública** que você compartilha e uma **chave privada** que mantém em segredo.
 
-Seu par de chaves PGP será gerado.
+<PointList>
 
-![Generate Keys](/content-images/15721ce1-0a77-4ebe-87f4-33e1455f2a40-7699b1771d.webp)
+<PointItem n="1" title="Open your PGP software">
 
-## Como usar o PGP para e-mail
+Use uma das ferramentas acima.
 
-Depois de gerar um par de chaves PGP, você pode usá-lo para criptografar e descriptografar e-mails. Para criptografar um e-mail, você precisa conhecer a chave pública do destinatário. Em seguida, você pode usar sua ferramenta PGP para criptografar o e-mail com a chave pública do destinatário.
+</PointItem>
 
-O e-mail criptografado ficará ilegível para qualquer pessoa que não tenha a chave privada do destinatário. Para descriptografar o e-mail, o destinatário pode usar a própria chave privada.
+<PointItem n="2" title="Create a new key">
 
-![PGP Email](/content-images/dafb761d-f399-40c9-9323-526ba3bd0bc4-98503ad98b.webp)
+Clique em **Gerar chave** e informe seu nome e endereço de e-mail.
+
+</PointItem>
+
+<PointItem n="3" title="Choose the key type">
+
+Aceite a opção moderna padrão (Curve25519), se o seu software a oferecer. Se escolher RSA, use pelo menos 3072 bits; 4096 é comum. Uma chave mais longa é mais forte, mas somente até certo ponto.
+
+</PointItem>
+
+<PointItem n="4" title="Protect it with a passphrase">
+
+Clique em **Gerar**. A frase-senha que você definir criptografa sua chave privada no disco, então escolha uma longa e exclusiva.
+
+</PointItem>
+
+</PointList>
+
+![Gerar chaves](/content-images/15721ce1-0a77-4ebe-87f4-33e1455f2a40-7699b1771d.webp)
+
+## Use o PGP para e-mail
+
+Para escrever a alguém, você precisa da **chave pública** dessa pessoa. Sua ferramenta PGP a usa para criptografar a mensagem, e o resultado fica ilegível para qualquer pessoa sem a **chave privada** do destinatário. O destinatário a descriptografa com a própria chave privada.
+
+![E-mail PGP](/content-images/dafb761d-f399-40c9-9323-526ba3bd0bc4-98503ad98b.webp)
+
+### Criptografar um e-mail
+
+1. Abra o software PGP e o e-mail que deseja criptografar.
+2. Selecione a chave pública do destinatário.
+3. Clique em **Criptografar**.
+
+![Criptografar e-mail](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
+
+![Fluxo de criptografia](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
+
+### Descriptografar um e-mail
+
+1. Abra o software PGP e o e-mail criptografado.
+2. Clique em **Descriptografar**.
+3. Digite sua frase-senha. Sua chave privada permanece no seu chaveiro; você não precisa colá-la em lugar algum.
+
+![Descriptografar e-mail](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
 
 ## Boas práticas
 
-Aqui estão algumas boas práticas para usar o PGP:
-
-* Mantenha sua chave privada em segurança. A chave privada é a parte mais importante do seu par de chaves PGP. Se alguém obtiver sua chave privada, poderá descriptografar qualquer mensagem que tenha sido criptografada com sua chave pública.
+- **Mantenha sua chave privada em segurança.** Ela é a parte mais importante do par. Qualquer pessoa que a obtenha pode ler todas as mensagens criptografadas com sua chave pública.
+- **ProProteja-a com uma frase-senha forte.** A frase-senha impede que alguém que copie o arquivo da sua chave consiga usá-la.
+- **Compartilhe sua chave pública com pessoas em quem confia**, diretamente ou por meio de um servidor de chaves PGP, e confira a impressão digital com o proprietário por outro canal antes de confiar nela.
+- **Crie um certificado de revogação** ao gerar a chave e armazene-o offline, para que possa aposentar a chave se ela for perdida ou roubada.
+- **Mantenha seu software atualizado.** As atualizações corrigem erros e problemas de segurança.
 
 ![Boas práticas 1](/content-images/39a6fae4-a9a1-4061-a97c-4a9b975f6383-eced005c8b.webp)
 
 ![Boas práticas 2](/content-images/6c15d6bb-556b-4ff5-b647-3363c8cbb8fd-50ca49a070.webp)
 
-* Compartilhe sua chave pública com pessoas em quem você confia. Você pode compartilhar sua chave pública enviando-a diretamente a elas ou fazendo o upload dela para um servidor de chaves PGP.
-* Use senhas fortes para o seu chaveiro PGP. Seu chaveiro PGP é um arquivo que armazena suas chaves PGP. É importante usar uma senha forte para proteger esse arquivo.
-* Mantenha seu software PGP atualizado. O software PGP é constantemente atualizado para corrigir bugs e melhorar a segurança. É importante manter seu software atualizado para garantir que você esteja usando os recursos de segurança mais recentes.
+## Onde o PGP aparece em Zcash
 
-## Como criptografar um e-mail com PGP
-
-* Abra seu software PGP.
-* Abra o e-mail que você deseja criptografar.
-* Clique no botão "Encrypt".
-* Insira a chave pública do destinatário.
-* Clique no botão "Encrypt".
-* O e-mail será criptografado.
-
-![Encrypt Email](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
-
----
-
-![Encryption Flow](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
-
-## Como descriptografar um e-mail com PGP
-
-* Abra seu software PGP.
-* Abra o e-mail criptografado.
-* Clique no botão "Decrypt".
-* Insira sua chave privada.
-* Clique no botão "Decrypt".
-* O e-mail será descriptografado.
-
-![Decrypt Email](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
+O PGP também é usado para assinar algumas versões de software do Zcash. O [guia de verificação](/guides/verifying-zcash-releases) mostra como verificar uma assinatura de GPG antes de executar um download.

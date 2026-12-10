@@ -1,56 +1,58 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
-# Ndị ozi nchekwa [Secure Messengers]
+# Ngwa ozi echedoro
 
-## Nzobe ederede site na nsọtụ ruo na nsọtụ [end-to-end encryption]
+Ngwa ozi echedoro na-eme ka ọ bụrụ naanị ndị sonyere na mkparịta ụka nwere ike ịgụ ihe dị n'ime ya. Ibe a na-akọwa ihe nzobe site na njedebe ruo na njedebe (end-to-end encryption, E2EE) na-enye gị, ebe nchedo ya kwụsịrị, na ụzọ anọ isi zipụ ozi na Nzuzo, gụnyere izipu ozi ezoro ezo site na Zcash n'onwe ya.
 
-N'ihe gbasara ndị ozi nchekwa, Nzobe ederede site na nsọtụ ruo na nsọtụ bụ usoro nchekwa na-echebe mkparịta ụka. Ka ozi na-esi n'otu ngwaọrụ aga na nke ọzọ, ọ dịghị onye, gụnyere ngwa nkwukọrịta i ji ezipu ozi ahụ na ndị ọzọ, ga-enwe ike ịgụ ozi ndị ahụ. Ọzọkwa, ọtụtụ ndị na-enye ọrụ ozi a ma ama na ndị na-ebute ụzọ, dịka Facebook, Whatsapp, na Zoom, ejirila teknụzụ Nzobe ederede site na nsọtụ ruo na nsọtụ.
+## Ihe nzobe site na njedebe ruo na njedebe na-eme
 
-## Gịnị mere E2EE ji dị mkpa?
+Na E2EE, a na-ezobe ozi na ngwaọrụ onye zitere ya, a na-emeghekwa ya naanị na ngwaọrụ onye natara ya. Onye na-enye ngwa ahụ na onye ọ bụla na-enyocha netwọk nwere ike ibufe ozi ahụ, ma ha enweghị ike ịgụ ya.
 
-Maka uru ka ukwuu, teknụzụ Nzobe ederede site na nsọtụ ruo na nsọtụ na-arụ ọrụ dị mkpa n'ọnọdụ ebe nchekwa data dị mkpa, gụnyere ma na-ejedebeghị na ngalaba ego, nkwukọrịta, na ahụike. Ọ na-eme ka òtù dị iche iche rube isi n'enweghị ihe isi ike n'iwu na ụkpụrụ Nzuzo data na nchekwa.
+- **Nzuzo.** Ọ bụ naanị onye e zigaara ozi ahụ nwere ike ịgụ ihe dị n'ime ya; ọbụna ụlọ ọrụ na-arụ ọrụ ahụ agaghị enwe ike ịgụ ya.
+- **Nchekwa.** Data e jidere na-anọgide na-enweghị ike ịgụ mgbe a na-ebufe ya nakwa na sava onye na-enye ọrụ ahụ, ma ọ bụrụ na mmadụ enweghị igodo ya.
+- **Njikwa.** Ị na-ekpebi onye ga-ejide ozi, faịlụ na igodo gị.
 
-**Nzuzo Data [Data Privacy]**: Site na Nzobe ederede site na nsọtụ ruo na nsọtụ, ọ bụ naanị onye e bu n'obi zitere ozi ma ọ bụ data ka nwere ike ịnweta ma kpọghee ya. Nke a pụtara na ọbụna onye na-enye ọrụ ozi, dịka Facebook na WhatsApp, enweghị ike ịgụ ọdịnaya ahụ. Ogo Nzuzo data a dị elu dị mkpa maka ndị ọrụ na òtù ndị na-achọghị ka ekpughe ozi nwere mmetụta, ma ọ bụ Azụmahia ego, nkwukọrịta azụmahịa, ma ọ bụ mkparịta ụka nzuzo nke ekwesịghị ka ndị na-enweghị ikike nweta.
+> **Mara oke ya.** E2EE na-echebe ihe dị n'ime ozi, ọ bụghị ihe niile gbara ya gburugburu. Onye na-enye ọrụ ahụ nwere ike ka na-ahụ onye ya na onye na-ekwu okwu, mgbe na ebe o si eme ya, dabere n'otu ngwa ahụ. Ọ naghị echebekwa ekwentị e mebiri emebi ugbua, ma ọ bụ ozi echekwara na ndabere na-enweghị nchedo. Họrọ ngwa dabere n'ihe ọ na-ezo, ọ bụghị naanị n'ihi na e kwuru na o…ezoro ezo…o.
 
-**Nchekwa Data [Data Security]**: Ogo teknụzụ a siri ike na-enye ohere ichebe data pụọ n'ịdapụ nchebe nwere ike ime, ọbụna mgbe ọ ka na-agafe ma ọ bụ na-echekwa.
-Ka data na-agafe na sava ma ọ bụ n'ịntanetị, ọ na-eche ọtụtụ ihe ihu na-eme ka ọ dị mfe ka ndị na-enweghị ikike, dịka ndị na-awakpo kọmputa, jide ya. Site na teknụzụ Nzobe ederede site na nsọtụ ruo na nsọtụ, a pụrụ ijide data a na-ebufe, mana ọ ga-anọgide na-enweghị ike ịgụ ma ọ bụrụhaala na onye zitere ya ma ọ bụ onye natara ya enweghị mkpịsị ugodi Nzobe ederede. Nke a nwere ike belata ogo ịdapụ nchebe data, ebe ọ na-ahụ na nkwukọrịta ndị mmadụ n'otu n'otu na nke òtù dị iche iche na-adị nchebe.
+## Nhọrọ atụnyere
 
-**Ntụkwasị Obi na Njikwa Onye Ọrụ [Trust and User Control]**: Site na Nzobe ederede site na nsọtụ ruo na nsọtụ, a na-enye ndị mmadụ n'otu n'otu na òtù dị iche iche ike ikwurịta okwu n'efu n'ihi na ha maara na a na-echekwa ozi ha, faịlụ ha, na ozi ndị ọzọ nwere mmetụta pụọ n'aka ndị na-enweghị ikike. N'otu aka ahụ, teknụzụ a na-enyere ichebe ndị mmadụ n'otu n'otu na òtù dị iche iche pụọ n'itinye aka na nleba anya gọọmenti.
+| Nhọrọ | Achọrọ akaụntụ | Ihe ọ kacha mma maka | Ihe bara uru ịmara |
+| --- | --- | --- | --- |
+| Zcash memo ezoro ezo | E-akpa ego Zcash | Ihe edeturu nzuzo dị mkpirikpi e zitere na Kwụọ ụhwọ nke e chebere echebe | 512 bytes kwa Azụmahia, obere ugwo, nnyefe na-ewe opekata mpe otu block |
+| Signal | Nọmba ekwentị iji debanye aha | Mkparịta ụka na oku nzuzo kwa ụbọchị | N'efu; aha njirimara na-eme ka ị ghara ikekọrịta nọmba gị na ndị gị na ha na-akpakọrịta |
+| Bison Relay | Ọ dịghị | Izi ozi na-enweghị akaụntụ, yana obere metadata | A na-akwụ ụgwọ maka ozi ọ bụla e zitere ma ọ bụ natara site na Decred Lightning Network |
+| Session | Ọ dịghị (enweghị ekwentị ma ọ bụ email) | Mkparịta ụka nwere obere metadata na ntụgharị onion | Nsogbu ego na 2026; lee ihe edeturu dị n'okpuru |
 
-### Ụfọdụ Ndị Ozi Nchekwa A Ma Ama
+## Memo ezoro ezo Zcash
 
-**Zcash memo Ederede Ezoro Ezo [Encrypted Memos]**
-
-Zcash e-akpa ego ndị na-akwado memo nke e chebere echebe (shielded) na-enye ndị ọrụ ohere itinye ozi e ji Nzobe ederede (encryption) chekwaa na Kwụọ ụhwọ (payment) nke e chebere echebe. Mmepụta (output) ọ bụla nke e chebere echebe nwere ebe memo nke ya nke ruru byte 512; nke a abụghị otu ohere byte 512 maka Azụmahia (transaction) ahụ dum. Lee [Memos](/using-zcash/memos) maka ụdị ederede na e-akpa ego ndị na-akwado ya. A na-akwụ ugwo (fee) Azụmahia na ZEC, ma [ZIP 317](https://zips.z.cash/zip-0317) na-akọwa ugwo a na-ejikarị eme ihe, nke dabere n'otú Azụmahia ahụ si dị mgbagwoju anya. Ọnụ ahịa ya na US dollar na-agbanwekwa dịka ọnụego exchange nke ZEC si gbanwe, ya mere enweghị nkwa na ugwo ga-erughị 1 US cent. Biko lelee ugwo e-akpa ego ahụ gosiri tupu i zipu. Inweta ozi dabere n'ịgbasa Azụmahia ahụ na netwọk, iwu nkwenye, na e-akpa ego onye nnata imekọrịta (sync) data; ọ bụghị nkata na-abịa ozugbo.
-
-Nwaa ya: https://z.cash/wallets 
+E-akpa ego desktọpụ na nke ekwentị mkpanaaka Zcash nwere ike izipu ozi ezoro ezo na Azụmahia nke e chebere echebe. Memo nwere ike iru 512 bytes, ugwo ya erughị otu cent US. N'ihi otú e si amata Azụmahia ndị e chebere echebe na ugboro ole a na-emepụta block, ozi nwere ike iwe otu nkeji ma ọ bụ karịa tupu ọ rute.
 
 ![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-**Ngwa Signal**
+Nweta e-akpa ego na [z.cash/wallets](https://z.cash/wallets).
+
+## Signal
+
+Signal bụ ngwa ozi n'efu, dị mfe iji, nke nwere nzobe site na njedebe ruo na njedebe. Ọ chọghị ka ị nwee ahụmịhe mbụ, ọ bụkwa nhọrọ ndabara dị mma nye ọtụtụ ndị chọrọ mkparịta ụka na oku nzuzo.
 
 ![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Onye ozi nzuzo Signal bụ ngwa ozi nchekwa nwere Nzuzo data n'ogo kachasị elu. Ngwa onye ozi nzuzo Signal bụ n'efu ma dị mfe iji; ndị ọrụ anaghị achọ ahụmịhe ọ bụla tupu ha eji ya. Ngwa Signal nwere teknụzụ Nzobe ederede site na nsọtụ ruo na nsọtụ nke na-ahụ na nkwukọrịta gị bụ nke nzuzo kpamkpam. Onye ọ bụla chọrọ izipu ozi nzuzo n'enweghị nsogbu kwesịrị ịtụle iji ngwa onye ozi nzuzo Signal n'ihi na ọ ga-ebelata nke ukwuu ma adịghị ike nchekwa ịntanetị gị ma akara data gị.
+[Budata Signal](https://signal.org/download/)
 
-Nwaa ya: [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+Ewepụtara Bison Relay na 2022, ọ chọghịkwa akaụntụ. A na-akwụ ụgwọ maka ozi ọ bụla e zitere na nke ọ bụla a natara iche iche site na Decred Lightning Network. Ebumnuche ya bụ iwepụ akaụntụ, ibelata metadata ruo n'ókè kacha nta, na ime ka o sie ike itinye mmachibido.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-Ngwa Bison Relay malitere na 2022. Bison Relay adabereghị n'ịbụ ndị ọrụ nwere akaụntụ — ihe na-esiri ike ikwere! N'ebe a, a na-akwụ ụgwọ maka ozi ọ bụla a zitere ma nata n'otu n'otu site na Decred Lightning Network. Nanị ebumnuche ngwa a bụ iwepụ kpamkpam mkpa akaụntụ, ebe ọ na-ebelata metadata. N'aka nke ọzọ, Bison Relay kwụsịrị ụzọ a na-emekarị mmachibido.
+[Budata Bison Relay](https://bisonrelay.org/download)
 
-Nwaa ya: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**Ngwa Session**
+Session bụ ngwa ozi nwere nzobe site na njedebe ruo na njedebe, nke e wuru iji belata metadata dị nro. Ị na-emepụta akaụntụ n'enweghị nọmba ekwentị ma ọ bụ Adreesị email, ozi na-agakwa n'ime netwọk a na-esi n'ọtụtụ ụzọ onion na-ebugharị, ya mere ọ dịghị sava etiti na-ahụ Adreesị IP gị yana ozi gị ọnụ.
 
 ![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Ọ bụrụ na ị mabeghị ihe ngwa Session bụ, echegbula! Nke a bụ nkọwa dị nkenke: Session bụ otu n'ime ndị ozi Nzobe ederede site na nsọtụ ruo na nsọtụ na-asọ mpi. E wuru ngwa a iji belata metadata nwere mmetụta. E mere ngwa Session maka ndị chọrọ Nzuzo zuru oke na nnwere onwe pụọ n'ụdị nleba anya ọ bụla. N'ime ngwa Session, ndị ọrụ nwere ike ịmepụta akaụntụ na-enweghị nọmba ekwentị ma ọ bụ adreesị ozi-e, nke pụtara na ọ naghị ekpughe onye ha bụ kpamkpam. Ndị ọrụ nwere ike izipu ozi n'enweghị nsogbu site na netwọk ha na-enweghị ihe ọ bụla a ga-achọpụta, ya mere enweghị ihe ọ bụla ga-apụta ìhè.
+> **Ọnọdụ.** N'April 2026, Session Technology Foundation kwuru na ndị ọrụ ya a na-akwụ ụgwọ akwụsịla ọrụ nakwa na onyinye ga-ekpuchi naanị ọrụ ndị dị mkpa ruo 8 Julaị 2026, nke mere ka ndị ọrụ afọ ofufo lekọta ngwa ahụ ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). N'October 2026, o bipụtara nkọwa Protocol v2, nke gbakwunyere nzuzo na-aga n'ihu na nzobe na-eguzogide kọmputa quantum, mana e wepụtabeghị v2 n'uju ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Lelee ọnọdụ ọrụ ahụ ugbu a tupu ịdabere na ya.
 
-Nwaa ya: [https://getsession.org](https://getsession.org)
-
-## Nchịkọta
-
-Nzobe ederede site na nsọtụ ruo na nsọtụ dị mkpa n'ihi na ọ na-akwalite nchedo Nzuzo siri ike, na-eme ka nchekwa data sikwuo ike ruo n'isi ya, ma na-enye ndị ọrụ njikwa zuru oke n'elu ozi nke ha ka ozi ahụ na-agafe n'ofe netwọk na ngwaọrụ, si otú a na-edozi nsogbu dị mkpa n'oge dijitalụ.
+[Nweta Session](https://getsession.org)

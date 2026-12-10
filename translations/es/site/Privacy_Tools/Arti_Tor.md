@@ -1,178 +1,81 @@
-![Tor logo](/content-images/_unavailable.svg)
+# Arti: el cliente Tor en Rust
 
-# **Arti: El cliente Tor de próxima generación en Rust**
-![Atri Logo](/content-images/_unavailable.svg)
+Arti es la reescritura del proyecto Tor Proyecto del cliente Tor en Rust. Está diseñado para ser modular, integrable y listo para producción, con los mismos protocolos de anonimato que la implementación en C y la seguridad de memoria del lenguaje.
 
-**Arti** es la iniciativa del Proyecto Tor para crear un cliente **Tor** de próxima generación utilizando el lenguaje de programación **Rust**. Arti está diseñado para ser modular, integrable y listo para producción, proporcionando una implementación más segura y eficiente de los protocolos de anonimato de **Tor**. Con **Arti versión 1.4.0**, se han introducido varias actualizaciones importantes:
+> **Estado.** La versión más reciente es Arti 2.6.0 (1 September 2026), según [Anuncio del Proyecto Tor](https://blog.torproject.org/arti_2_6_0_released/). El control de congestión y el cifrado Counter Galois Onion están ahora siempre activados. Ejecutar Arti como **relay** sigue en desarrollo, así que por ahora solo funciona como cliente. **No hay binarios oficiales precompilados**: hay que compilarlo desde el código fuente, como se indica a continuación.
 
-- Una **nueva interfaz RPC** para una interacción mejorada.
-- Trabajo preparatorio para el **soporte de relay**.
-- Mejoras en la **resistencia a denegaciones de servicio de onion services del lado del servicio**.
+## Instalar y ejecutar Arti como proxy SOCKS
 
-Esta versión continúa los esfuerzos del Proyecto Tor para ofrecer mayor seguridad, rendimiento y modularidad a los usuarios y desarrolladores de Tor.
+<PointList>
 
+<PointItem n="1" title="Install Rust">
 
----
+Instala una cadena de herramientas Rust funcional desde [Sitio web de Rust](https://www.rust-lang.org/) (en Windows, usa [rustup](https://rustup.rs/) y las herramientas de compilación de Visual Studio) y luego compruébala:
 
-
-## **Instalación del cliente Arti**
-
-Sigue estos pasos para instalar y ejecutar **Arti** como un proxy SOCKS en tu sistema.
-
----
-
-### **Paso 1: Configura un entorno de desarrollo de Rust**
-
-Antes de poder compilar Arti desde el código fuente, necesitas tener instalada la última versión estable de **Rust**.
-
-#### Para instalar Rust:
-
-1. Visita el sitio web oficial de [Rust](https://www.rust-lang.org/).
-2. Sigue las instrucciones de instalación para tu sistema operativo.
-3. Verifica la instalación ejecutando:
-   
-   ```sh
-   rustc --version
-   ```
-
-Esto confirmará que tienes instalada en tu sistema la última versión estable de Rust.
-
-#### **Nota [Note] para usuarios de Windows**:
-- Rust puede instalarse en Windows mediante [**rustup**](https://rustup.rs/), un instalador de cadena de herramientas [toolchain installer]. Asegúrate de haber configurado también un entorno de compilación compatible (podrías necesitar **Visual Studio Build Tools** en Windows).
-  
----
-
-### **Paso 2: Clona el repositorio de Arti**
-
-Para obtener la versión más reciente del cliente Arti, deberás clonar el repositorio desde [**GitLab**](https://gitlab.torproject.org/tpo/core/arti).
-
-#### Pasos:
-1. Abre tu terminal (Símbolo del sistema, PowerShell o Git Bash en Windows).
-2. Ejecuta el siguiente comando para clonar el repositorio:
-   
-   ```sh
-   git clone https://gitlab.torproject.org/tpo/core/arti.git
-   ```
-4. Navega al directorio *arti* recién creado:
-   
-   ```sh
-   cd arti
-   ```
-
-Esto descargará el código fuente de Arti en tu máquina local.
-
----
-
-### **Paso 3: Compila el binario de Arti**
-
-Una vez que hayas clonado el repositorio, debes compilar Arti usando **Cargo**, que es el gestor de paquetes y herramienta de compilación de Rust.
-
-#### Para compilar Arti:
-1. En la terminal, ejecuta el siguiente comando:
-   ```sh
-   cargo build --release
-   ```
-
-Este comando compila el código de Arti y lo optimiza para producción (la opción *--release*). El binario se creará en el directorio *target/release*.
-
-#### Ubicación del binario compilado:
-- Después de compilarlo, el binario de Arti se ubicará en:  
-  ```sh
-  target/release/arti
-  ```
-
-Puedes ejecutar este binario directamente desde la terminal.
-
----
-
-### **Paso 4: Ejecuta el proxy SOCKS de Arti**
-
-Para usar Arti como un proxy SOCKS (que enruta tu tráfico de internet a través de la red Tor), debes iniciar el proxy.
-
-#### Para iniciar el proxy SOCKS:
-1. Ejecuta el siguiente comando:
-   ```sh
-   ./target/release/arti proxy -p 9150
-   ```
-
-Este comando inicia Arti como un **proxy SOCKS5** en el **puerto 9150**, que es el puerto predeterminado utilizado por Tor para el tráfico SOCKS.
-
----
-
-### **Paso 5: Configura las aplicaciones para usar Arti**
-
-Una vez que Arti se esté ejecutando como proxy SOCKS, debes configurar tus aplicaciones para que lo utilicen al enrutar tráfico a través de la red Tor.
-
-#### Pasos:
-1. En la configuración de tu aplicación (por ejemplo, navegador web o aplicación de terminal), busca la **configuración del proxy [proxy settings]**.
-2. Configura el **proxy SOCKS5** como *localhost:9150*.
-
-Esto enrutará todo el tráfico de tus aplicaciones a través de la **red Tor** utilizando Arti como intermediario.
-
----
-
-## **Integración de Arti con la red Tor**
-
-Aquí tienes un diagrama simplificado para ilustrar cómo funciona Arti junto con la red Tor:
-
-
-```plaintext
-[Application] --(SOCKS5)--> [Arti SOCKS Proxy] --(Tor Protocol)--> [Tor Network]
+```sh
+rustc --version
 ```
 
-- La **Aplicación** se conecta al **proxy SOCKS de Arti** utilizando el protocolo **SOCKS5**.
-- Arti se comunica entonces con la **red Tor**, asegurando que tu tráfico se anonimice al pasar por la red.
+</PointItem>
 
----
+<PointItem n="2" title="Clone the Arti repository">
 
-## **Repositorio de GitLab y contribución**
+```sh
+git clone https://gitlab.torproject.org/tpo/core/arti.git
+cd arti
+```
 
-Si te interesa contribuir al desarrollo de **Arti**, puedes explorar el código y contribuir mediante **GitLab**.
+</PointItem>
 
-- **Enlace del repositorio**: [Repositorio de Arti en GitLab](https://gitlab.torproject.org/tpo/core/arti)
-- **Clona el repositorio**:
-  ```sh
-  git clone https://gitlab.torproject.org/tpo/core/arti.git
-  ```
+<PointItem n="3" title="Build the binary">
 
-### **Bifurcación y contribución**:
-1. **Haz un fork** del repositorio en GitLab (requiere una cuenta de GitLab).
-2. Vincula tu repositorio bifurcado con tu configuración local:
+```sh
+cargo build -p arti --release
+```
+
+El binario se crea en `target/release/arti`.
+
+</PointItem>
+
+<PointItem n="4" title="Start the SOCKS proxy">
+
+```sh
+./target/release/arti proxy -p 9150
+```
+
+Esto inicia Arti como proxy SOCKS5 en el puerto 9150, el mismo puerto que usa Tor Browser.
+
+</PointItem>
+
+<PointItem n="5" title="Point your applications at it">
+
+En la configuración del proxy de tu navegador u otra aplicación, establece el proxy SOCKS5 en `localhost:9150`. El tráfico de esa aplicación pasará entonces por la red Tor.
+
+</PointItem>
+
+</PointList>
+
+## Cómo encaja todo
+
+```plaintext
+[Application] --(SOCKS5)--> [Arti SOCKS proxy] --(Tor protocol)--> [Tor network]
+```
+
+La aplicación se comunica con Arti a través de SOCKS5, y Arti se comunica con la red Tor, de modo que tu tráfico sale de forma anónima.
+
+## Contribuir
+
+El código está en [Repositorio de Arti en GitLab](https://gitlab.torproject.org/tpo/core/arti). La base de código sigue cambiando, así que es de esperar que se refactorice a medida que se incorporen funcionalidades.
+
+1. Crea un fork del repositorio en GitLab (necesitas una cuenta).
+2. Añade tu fork como remoto, sustituyendo `_name_` por tu nombre de usuario de GitLab:
+
    ```sh
    git remote add _name_ git@gitlab.torproject.org:_name_/arti.git
    git fetch _name_
-   ```
-   Sustituye *_name_* por tu nombre de usuario de GitLab.
-
-3. **Envía los cambios** a tu fork:
-   ```sh
    git push _name_ main
    ```
 
-4. **Crea una solicitud de fusión (MR)** en GitLab:
-   Navega a la sección de solicitudes de fusión en tu fork de GitLab:
-   ```plaintext
-   https://gitlab.torproject.org/_name_/arti/-/merge_requests
-   ```
+3. Abre una solicitud de fusión desde tu fork en `https://gitlab.torproject.org/_name_/arti/-/merge_requests`.
 
-### **Directrices para solicitudes de fusión**:
-- **No rebasees ni aplastes commits durante la revisión**.
-- Si es necesario, utiliza *fixup!* o *squash!* para aplastar commits automáticamente.
-- Procura **añadir nuevos commits** en lugar de aplastarlos durante el ciclo de revisión.
-
----
-
-### **Notas adicionales**:
-
-- **Binarios precompilados**: Por el momento, **Arti** no proporciona binarios precompilados oficiales. Debes compilar el cliente desde el código fuente como se describe anteriormente.
-- **Conocimiento de Rust**: Si contribuyes a Arti, ten en cuenta que la base de código sigue evolucionando y puede haber cambios o refactorizaciones a medida que se añadan nuevas funciones.
-
----
-
-
-
-Si te interesa contribuir al proyecto, no dudes en revisar el código, bifurcar el repositorio y enviar una solicitud de fusión. Para obtener más información, actualizaciones y resolución de problemas, consulta el [Repositorio de Arti en GitLab](https://gitlab.torproject.org/tpo/core/arti). 
-
-¡Disfruta tu experiencia con **Arti** y feliz hacking!
-
----
+Durante la revisión, añade commits nuevos en lugar de rebasar y combinar los existentes; usa commits `fixup!` o `squash!` si hace falta para que puedan combinarse automáticamente más adelante.

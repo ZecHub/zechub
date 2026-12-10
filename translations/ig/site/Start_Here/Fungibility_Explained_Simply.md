@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## Maka onye ka nke a bụ
 
@@ -90,7 +90,7 @@ ZEC a zụtara na exchange na-erukarị Adreesị Oha. Buru ụzọ chebe ya, si
 
 ## Peeji ndị metụtara ya
 
-- [Ònye pụrụ ịhụ Kwụọ ụhwọ Zcash gị?](/start-here/who-can-see-your-zcash-payment)
+- [Ònye pụrụ ịhụ Kwụọ ụhwọ Zcash gị? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Pool ndị e chebere echebe](/using-zcash/shielded-pools)
 - [Viewing keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

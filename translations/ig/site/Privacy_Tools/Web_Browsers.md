@@ -3,29 +3,39 @@
 </a>
 
 
-# Ngwa nchọgharị weebụ [Web Browsers]
 
-1. **Brave:** Otu n'ime ihe nchọgharị kachasị ama na nke kachasị nchebe n'ahịa taa. Ọ na-egbochi mgbasa ozi na ndị na-esochi na-emebi Nzuzo [privacy]. Ọ na-egbochi nchekwa data nke ndị ọzọ. 
+# Ihe Nchọgharị Weebụ
 
-2. **Mullvad:** Ihe nchọgharị weebụ lekwasịrị anya na Nzuzo, nke e mepụtara site na mmekorita n'etiti Mullvad VPN na ọrụ Tor. E mepụtara ya iji belata nleba anya na mkpisiaka dijitalụ
+Ihe nchọgharị gị na-ahụ ihe niile ị na-eme n'ịntanetị, ọ bụkwa ebe kachasị mfe saịtị nwere ike isi soro gị. Ibe a na-atụnyere ihe nchọgharị atọ e lekwasịrị anya na Nzuzo (privacy), depụta ihe ị ga-enyocha mgbe ị na-ahọrọ otu, ma kọwaa ebe Zcash dabara.
 
-3. **Tor:** Ihe nchọgharị a na-egbochi plugins dịka Flash, RealPlayer, QuickTime, na ndị ọzọ: enwere ike iji ha kpughee Adreesị IP gị. Anyị anaghị akwado ka ị wụnye add-ons ma ọ bụ plugins ndị ọzọ n'ime ihe nchọgharị Tor
+## Atụnyere nhọrọ atọ
 
+| Ihe nchọgharị | Ihe kacha baa uru na ya | Ihe ọ na-eme |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Ojiji kwa ụbọchị | Ọ na-egbochi mgbasa ozi na ndị na-eso ndị mmadụ n'ụzọ na-emebi Nzuzo, yana nchekwa data nke ndị ọzọ. O nwere e-akpa ego (wallet) crypto e wuru n'ime ya nke na-akwado Zcash. |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Ibelata nsuso na ịmata ngwaọrụ site na akara ya | Mullvad VPN na Tor Project mepụtara ya ọnụ. Ọ na-eji usoro Tor Browser si egbochi ịmata ngwaọrụ site na akara ya, ma ọ naghị eji netwọk Tor, ya mere e mere ya ka e jikọta ya na VPN. |
+| [Tor Browser](https://www.torproject.org/download/) | Ịghara ịbụ onye a ga-amata | Ọ na-eziga okporo ụzọ ịntanetị gị site na netwọk Tor, nke na-ezo Adreesị IP gị n'ebe saịtị ndị ị gara nọ. |
 
-## Kedu Ihe Ndị A Ga-atụle Banyere Nchekwa Mgbe A Na-ahọrọ Ihe Nchọgharị Weebụ?
+Na Tor Browser, etinyekwala mgbakwunye ma ọ bụ ngwa mgbakwunye ndị ọzọ. Ha nwere ike ịgbanwe otú ihe nchọgharị gị si apụta n'anya saịtị, nke na-eme ka ọ dịrị mfe ịmata na ọ bụ gị, ụfọdụ n'ime ha nwekwara ike ikpughe Adreesị IP gị n'ezie. Maka nkọwa gbasara Tor, lee [Tor na I2P](/privacy-tools/tor-and-i2p). N'ekwentị, ihe nchọgharị ahụ na-abịa na sistemụ arụmọrụ; lee [GrapheneOS](/privacy-tools/grapheneos).
 
-Mgbe ị na-ahọrọ ihe nchọgharị weebụ, e nwere ihe ole na ole ị ga-eburu n'uche: A na-achọpụta adịghị ike na Nchekwa [security] na exploits mgbe niile. Enwere ike ịchọpụta ụfọdụ ihe nchọgharị n'otu ụzọ ma ọ bụ ọzọ, mana e nwere ihe nchọgharị na-enye ndị ọrụ ohere ịchọgharị n'amaghị aha — ihe nchọgharị [Tor](https://download.torproject.org/) dịka ọmụmaatụ. 
+## Ihe ị ga-achọ n'ihe nchọgharị
 
-**Mkpisiaka dijitalụ [Fingerprinting]**: Ọ bụrụ na ịchọrọ idebe ihe nzuzo, dịka softwares arụnyere na ngwaọrụ gị, nhazi hardware, na ndị ọzọ, tụlee ịchọ ihe nchọgharị weebụ na-akwado atụmatụ iguzogide mkpisiaka dijitalụ. 
+- **Iguzogide ịmata ngwaọrụ site na akara ya.** Saịtị nwere ike ịmata gị site na ngwanrọ, ngwaike na ntọala gị. Họrọ ihe nchọgharị na-eme ka ndị ọrụ yie otu, ma ọ bụ na-amachi ihe saịtị nwere ike ịgụ.
+- **HTTPS n'ebe niile.** HTTPS na-ezo njikọ ahụ, nke mere na ndị nọ na netwọk enweghị ike ịgụ ihe dị n'ime ya ma ọ bụ ịhụ ibe na kuki ndị ị na-eji. Họrọ ihe nchọgharị nwere ike ịmanye iji HTTPS ma dọọ gị aka ná ntị mgbe saịtị anaghị akwado ya.
+- **Igbochi ndị na-eso ndị mmadụ na kuki.** Ọtụtụ ibe nwere ndị na-eso ndị mmadụ zoro ezo nke ndị ọzọ, ndị na-agụ ma na-ede kuki iji soro gị n'ofe saịtị. Họrọ ihe nchọgharị na-egbochi ha.
+- **Nchedo pụọ na nsuso n'ofe saịtị.** Mgbe ị pịrị njikọ, atụmatụ ihe nchọgharị nwere ike ịgwa saịtị nke abụọ ebe i si bịa. Họrọ ihe nchọgharị na-egbochi saịtị ịkekọrịta data nsuso n'ụzọ a.
+- **Mgbakwunye kwesịrị iji nlezianya họrọ.** Mgbakwunye nwere ike imepe oghere nchekwa. Wụnye ha naanị site n'ebe a tụkwasịrị obi, ma mee ka ndepụta ha dị mkpụmkpụ.
+- **Mmelite.** A na-achọpụta adịghị ike nchekwa n'ihe nchọgharị mgbe niile, ya mere mee ka nke gị dị ọhụrụ.
 
-**Nnwale HTTPS [HTTPS Test]**: Ihe nchekwa ọzọ a ga-atụle mgbe ị na-ahọrọ ihe nchọgharị weebụ bụ protocol Nnwale HTTPS nke na-enyere aka na Nzobe ederede [encryption] njikọ website ma na-ezobe cookies, URLs na ụdị metadata ndị ọzọ dị mkpa. Site na HTTPS, njikọ ahụ ezoro ezo, ọ nweghịkwa ndị ọzọ nọ na network nwere ike ịgụ ọdịnaya a na-ebufe n'etiti server na ihe nchọgharị gị. 
+## Brave na Zcash
 
-**Nchedo Cookie Nleba Anya [Tracking Cookie Protection]**: Ọzọkwa, nnukwu akụkụ nke ibe weebụ dị na world wide web nwere ndị na-esochi zoro ezo nke ndị ọzọ; ndị na-esochi ndị a na-agụ ma na-ede cookies n'ihe nchọgharị gị. Cookies ndị a nwere ike ibute ihe ọjọọ n'ihi na enwere ike iji ha soro nchọgharị gị n'ofe websites; iji gbochie nleba anya a, họrọ ihe nchọgharị weebụ na-egbochi cookies nchọgharị amaghị ama.
+Brave Wallet bụ e-akpa ego e wuru n'ime ihe nchọgharị Brave, ọ na-akwado Zcash nke e chebere echebe (shielded). Dị ka ọkwa Brave[announcement](https://brave.com/blog/shielded-zcash/) si kwuo, Azụmahia nke e chebere echebe pụtara na kọmputa desktọpụ n'April 2025 na ụdị 1.77, ma kwupụta na Android na iOS ga-abịa ma emechaa. Brave Wallet na-akwadokwa Mgbawe cross-chain nke gụnyere Zcash site na NEAR Intents.
 
-**Nnwale Nduzi [Navigation Test]**: Ka ị na-esi n'otu ibe weebụ gaa na nke ọzọ, ị ga-ahụ ọtụtụ links (ụfọdụ bụ internal links ebe ndị ọzọ na-eduga na website ọzọ). Ka ị pịa links ndị a, ụfọdụ browser APIs na-enye saịtị mbụ ohere ikwurịta okwu na saịtị nke abụọ. Iji dozie nke a, họrọ ihe nchọgharị weebụ na-egbochi websites ikekọrịta data nleba anya mgbe ị pịrị link. Mgbe ị na-ahọrọ ihe nchọgharị nke ị chere nwere ike izute mkpa gị, gbaa mbọ hụ na ọ na-enye atụmatụ Nzuzo siri ike na atụmatụ dị mkpa dịka ndị na-egbochi mgbasa ozi arụnyere n'ime ya na ndị ọzọ. Ọzọkwa, ọtụtụ n'ime ihe nchọgharị weebụ ndị a na-akwado extensions na add-ons, na mgbe ụfọdụ extensions ndị a nwere ike ibute ihe ize ndụ Nchekwa; gbaa mbọ hụ mgbe niile na ị wụnyere extensions ndị a site na ecosystem echekwara ma ọ bụ ebe a tụkwasịrị obi.
- 
-## Mmekọrịta Ihe Nchọgharị Brave na e-akpa ego [wallet] Zcash
+Ndị ọrụ kọrọ ụfọdụ mmachi na Zcash Community Forum n'August 2025, ha nwekwara ike gbanwee kemgbe ahụ: iweghachi e-akpa ego site na Mkpuru mgbake ya weghachitere naanị ego Oha, a na-ekwe ka e nwee naanị otu akaụntụ nke e chebere echebe, ọ gaghị ekwe omume izipu ego site na Adreesị akpa ego nke e chebere echebe gaa na Adreesị akpa ego Oha ([forum post](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). Gụọ ntuziaka [Brave Wallet](/guides/brave-wallet-guide) ma lelee ọnọdụ dị ugbu a tupu ị debe ego ebe ahụ.
 
-Ihe nchọgharị Brave na-emepe ụzọ maka ecosystem web3. Kedu ka ọ si eme ya? Ugbu a, enwere ike iji karịa 2 nde unstoppable domains gosi websites decentralized. Site na atụmatụ Nchekwa siri ike nke ihe nchọgharị Brave, ndị mmadụ nwere ike nyochaa ịntanetị n'enweghị onye na-esochi ha. Brave na Zcash na-ejikọ aka iweta ngwá ọrụ Nzuzo ọhụrụ na ecosysem Web3. Maka uru ka ukwuu, Brave ga-ejikọta ngwa ngwa na protocol Zcash site na e-akpa ego crypto arụnyere n'ime Brave iji gbanwee Azụmahia [transaction] crypto — Mmekọrịta a ga-eme ka ndị ọrụ nwee ike ichekwa, zipụ, ma nata ZEC n'enweghị nsogbu, tinyere ego crypto ndị ọzọ. Mmekọrịta dị n'etiti ihe nchọgharị weebụ Brave na Zcash ga-agbanwe ọnọdụ n'ezie, n'ihi na ndị ọrụ ga-enwe ikike dị ukwuu n'ọrụ Web3 ha. 
+## Ibe ndị metụtara ya
 
-Ihe ọzọ na-adọrọ mmasị banyere mmekọrịta ihe nchọgharị Brave na Zcash bụ atụmatụ izipu ozi na decentralized nkeonwe; Brave, ECC, na ndị otu Zcash Foundation Filecoin na-emepe ụzọ maka atụmatụ dabere na Nzuzo n'ihe nchọgharị Brave — mmekorita a bu n'obi ịnye ozi nzuzo na nnyefe media site na protocol Zcash. N'ebe a, Interplanetary File System (IPFS) ga-arụ ọrụ dị mkpa n'inye ikike nchekwa echekwara maka ọdịnaya ezoro ezo.
+- [Tor na I2P](/privacy-tools/tor-and-i2p)
+- [VPN & dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Ndị Ozi Echedoro](/privacy-tools/secure-messengers)

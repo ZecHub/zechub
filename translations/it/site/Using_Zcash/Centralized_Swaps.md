@@ -141,3 +141,12 @@ ___
 
 - Sito web: https://leodex.io/
 - Descrizione: Scambio cross-chain senza account e senza KYC. Invia BTC, ETH e altro ancora da qualsiasi portafoglio, exchange o cold storage a un indirizzo di deposito monouso e ricevi ZEC — non è richiesta alcuna connessione al portafoglio.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Sito web: https://ghostswap.io/zcash-exchange/
+- Descrizione: Scambia ZEC con 1,600+ monete, tra cui BTC, ETH, USDT e XMR. Per avviare uno scambio non servono un account, un indirizzo email né caricare un documento d'identità, e le monete arrivano direttamente nel tuo portafoglio. È disponibile un mirror onion di Tor.

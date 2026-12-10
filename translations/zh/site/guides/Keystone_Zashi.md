@@ -1,4 +1,4 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/guides/Keystone_Zashi.md" target="_blank">
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/Keystone_Zashi.md" target="_blank"> (Bluetooth)
   <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
 </a>
 
@@ -18,7 +18,7 @@
 
 ## 核心说明
 
-硬件钱包会将你的花费密钥保存在一台从不连接互联网的独立设备上。Keystone采用隔离设计：它只通过二维码与手机通信，不使用蓝牙或 USB。
+硬件钱包会将你的花费密钥保存在一台从不连接互联网的独立设备上。Keystone采用隔离设计：它只通过二维码与手机通信，不使用蓝牙（Bluetooth）或 USB。
 
 在此设置中，Zodl负责“查看”。它会与 Zcash网络同步，显示你的屏蔽余额并准备交易。Keystone保存助记词并签署交易。即使手机遭到入侵，对方可以看到你的余额，但没有在 Keystone上获得批准，就无法转移资金。
 

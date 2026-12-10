@@ -1,113 +1,63 @@
-# <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" alt="Journalist icon"/> Kirim Uang Tanpa Menghubungkan Identitas Kamu
+# Kirim Uang Tanpa Mengaitkannya dengan Identitasmu
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Menengah - 7 menit</span>
+<span>Menengah - 7 menit</span>
 
-## Ringkasan Singkat
+Kirim ZEC tanpa meninggalkan jejak publik yang mengaitkan pembayaran dengan dirimu. Di sebagian besar blockchain, pembayaran mengungkapkan dompetmu, riwayat transaksimu, dan dengan siapa kamu bertransaksi, sehingga terbentuk grafik keuangan yang bisa dilacak. Zcash payments terlindungi memutus kaitan itu. Panduan ini ditujukan bagi siapa pun yang mengirim pembayaran sensitif, termasuk orang-orang yang berisiko diawasi.
 
-- Selalu kirim dari **alamat terlindungi**
-- Hindari transaksi langsung dari t ke t
-- Putus keterkaitan antar identitas
-- Perhatikan waktu dan pola transaksi
+## Mengapa pengiriman terlindungi memutus kaitan
 
-<br/>
+Pembayaran transparan memublikasikan pengirim, penerima, dan jumlahnya, sehingga siapa pun dapat mengikuti alamatmu dari satu pembayaran ke pembayaran berikutnya. Pembayaran terlindungi menyembunyikan ketiganya, dan pengamat blockchain tidak dapat mengaitkannya dengan aktivitasmu yang lain.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ini untuk siapa?
+Privasi di blockchain tetap bergantung pada perilakumu. Waktu transaksi, penggunaan ulang alamat, dan unggahan publik dapat mengaitkan aktivitasmu, meskipun pembayaran itu sendiri tersembunyi.
 
-- Siapa pun yang mengirim pembayaran sensitif
-- Pengguna yang peduli privasi
-- Orang yang beroperasi di bawah risiko pengawasan
+## Yang Kamu Butuhkan
 
-<br/>
+- Dompet yang mendukung transaksi terlindungi dan alamat terpadu. Lihat [direktori dompet](/wallets).
+- Alamat terpadu penerima, idealnya yang memiliki penerima terlindungi.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Masalahnya
+## Cara mengirim
 
-Mengirim crypto sering kali mengungkap:
-- Identitas dompet kamu
-- Riwayat transaksi kamu
-- Dengan siapa kamu berinteraksi
+### Langkah 1: Periksa lokasi dana kamu
 
-Ini menciptakan **grafik keuangan yang dapat dilacak**.
+Buka dompetmu dan lihat saldo. Jika ZEC kamu berada di alamat transparan, lindungi dana itu terlebih dahulu. Memindahkan dana ke pool terlindungi akan terlihat dari sisi transparan, jadi lakukan sekali dalam satu transaksi, bukan dengan pola yang dapat dikenali orang lain.
 
-<br/>
+### Langkah 2: Kirim dari alamat terlindungi ke alamat terlindungi
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Mengapa Zcash?
+Kirim dari saldo terlindungimu ke alamat penerima yang terlindungi. Tidak ada informasi tentang pembayaran yang bersifat publik. Jika penerima hanya memberimu alamat transparan, jumlah dan alamat itu akan menjadi publik, jadi mintalah alamat terlindungi. Jika ZEC kamu terbagi di beberapa pool dan pembayaran harus berpindah di antaranya, jumlahnya juga dapat menjadi publik, seperti dijelaskan [turnstile](/zcash-tech/the-turnstile).
 
+### Langkah 3: Jangan kaitkan pembayaran dengan identitasmu
 
-Zcash memungkinkan **transfer yang sepenuhnya privat** menggunakan transaksi terlindungi.
+- Jangan mengumumkan atau mengonfirmasi pembayaran di ruang publik.
+- Jangan gunakan ulang satu alamat untuk orang atau konteks yang berbeda.
+- Jangan kaitkan alamatmu dengan nama atau akunmu.
 
-Ini memutus:
-- Keterkaitan alamat
-- Pelacakan transaksi publik
+### Langkah 4: Perhatikan waktu dan pola
 
-<br/>
+Pengamat dapat mempelajari metadata meskipun jumlahnya tersembunyi. Hindari mengirim segera setelah menerima pembayaran besar, dan hindari jadwal rutin atau jumlah bulat yang membuatmu mudah dikenali.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Apa yang Kamu Butuhkan
+### Langkah 5: Perhatikan lapisan jaringan
 
-- Dompet yang mendukung transaksi terlindungi
-- Pemahaman dasar tentang alamat-z
+Blockchain tidak menampilkan alamat IP-mu, tetapi koneksi dompetmu ke server dapat mengungkapkannya. Jika hal ini penting bagimu, sambungkan melalui Tor atau VPN tepercaya, dan ingat bahwa exchange mengetahui apa yang kamu setorkan dan tarik.
 
-<br/>
+## Kesalahan Umum yang Perlu Dihindari
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Panduan Langkah demi Langkah
+- **Mengirim dari alamat transparan.** Pengirim, penerima, dan jumlahnya akan menjadi publik.
+- **Menggunakan ulang alamat untuk beberapa orang.** Hal ini mengaitkan hubungan yang terpisah.
+- **Mengonfirmasi pembayaran di ruang publik.** Satu unggahan saja dapat mengaitkanmu dengan suatu transaksi.
+- **Mengabaikan metadata.** Waktu, frekuensi, dan jumlah transaksi dapat mengungkapkan identitasmu.
 
-### Langkah 1: Pastikan Dana Sudah Terlindungi
+## Terkait
 
-Jika dana kamu berada di alamat transparan:
-- Pindahkan terlebih dahulu ke alamat terlindungi
+- [Hal yang Dapat Dilihat Penjelajah Blockchain](/zcash-tech/what-a-block-explorer-can-see)
+- [Turnstile](/zcash-tech/the-turnstile)
+- [Terima Donasi secara Privat](/zcash-use-cases/receive-donations-privately)
 
+## Progres
 
-### Langkah 2: Mengirim dari Terlindungi ke Terlindungi
-Selalu prioritaskan transaksi `z to z`
+**Langkah 2 dari 8**
 
-Ini memastikan privasi maksimal.
+Sekarang kamu dapat mengirim dana secara privat tanpa mengungkapkan identitasmu.
 
+## Langkah Berikutnya
 
-### Langkah 3: Hindari Penautan Identitas
-
-Jangan lakukan:
-- Mengumumkan transaksi secara publik
-- Menggunakan alamat yang sama di berbagai konteks
-- Menghubungkan alamat dengan identitas yang diketahui
-
-### Langkah 4: Pertimbangkan Pola Waktu
-
-Tips tingkat lanjut:
-- Hindari mengirim segera setelah menerima jumlah besar
-- Pecah pola yang dapat diprediksi jika memungkinkan
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kesalahan Umum yang Harus Dihindari
-
-- Mengirim langsung dari alamat transparan
-- Menggunakan kembali alamat untuk banyak orang
-- Mengonfirmasi transaksi secara publik
-- Mengabaikan metadata (waktu, frekuensi)
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Hasil
-
-Kamu dapat:
-- Mengirim dana secara privat
-- Menghindari penautan identitas kamu
-- Mengurangi keterlacakan
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Terkait
-- [Apa yang Dapat Dilihat oleh Block Explorer](/zcash-tech/what-a-block-explorer-can-see)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progres
-
-**Langkah 2 dari 6**
-
-Sekarang kamu bisa mengirim dana secara privat tanpa mengungkap identitas.
-
-<br/>
-
-## Langkah Selanjutnya
-
-- Pengaturan Privasi Freelancer [](/zcash-use-cases/freelance-privacy-setup)
+- [Pengaturan Privasi untuk Pekerja Lepas](/zcash-use-cases/freelance-privacy-setup)

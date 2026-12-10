@@ -14,7 +14,7 @@
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Start_Here/assets/blacklist-needs-a-trail.png)
+![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
 
 ## Για ποιους είναι αυτό
 
@@ -30,7 +30,7 @@
 
 Η υπόθεση έφτασε στον λόρδο Μάνσφιλντ στο Court of King's Bench, και εκείνος αποφάνθηκε υπέρ του Miller. Όποιος λαμβάνει χρήματα έντιμα, σε μια δίκαιη συναλλαγή, τα κατέχει. Ο αρχικός ιδιοκτήτης δεν μπορεί να τα πάρει πίσω από αυτόν.
 
-Το σκεπτικό του Μάνσφιλντ ήταν πρακτικό. Αν οποιοδήποτε τραπεζογραμμάτιο μπορούσε να διεκδικηθεί πίσω εξαιτίας κάποιου γεγονότος από το παρελθόν του, κανείς δεν θα μπορούσε να δεχτεί με ασφάλεια ένα τραπεζογραμμάτιο και το εμπόριο θα ζημιωνόταν. Τα χρήματα λειτουργούν επειδή δεν χρειάζεται ποτέ να ερευνήσεις από πού έχουν περάσει. Αυτό είναι η ανταλλαξιμότητα, και αποτελεί μέρος του νόμου εδώ και πάνω από 260 χρόνια.
+Το σκεπτικό του Μάνσφιλντ ήταν πρακτικό. Αν οποιοδήποτε τραπεζογραμμάτιο μπορούσε να διεκδικηθεί πίσω εξαιτίας κάποιου γεγονότος από το παρελθόν του, κανείς δεν θα μπορούσε να δεχτεί με ασφάλεια ένα τραπεζογραμμάτιο και το εμπόριο θα ζημιωνόταν. (Mansfield) Τα χρήματα λειτουργούν επειδή δεν χρειάζεται ποτέ να ερευνήσεις από πού έχουν περάσει. Αυτό είναι η ανταλλαξιμότητα, και αποτελεί μέρος του νόμου εδώ και πάνω από 260 χρόνια.
 
 <br/>
 
@@ -90,7 +90,7 @@
 
 ## Σχετικές σελίδες
 
-- [Ποιος μπορεί να δει την πληρωμή σου σε Zcash;](/start-here/who-can-see-your-zcash-payment)
+- [Ποιος μπορεί να δει την πληρωμή σου σε Zcash; (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Θωρακισμένα pools](/using-zcash/shielded-pools)
 - [Viewing keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)
