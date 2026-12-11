@@ -57,8 +57,8 @@ DNS seeders expose a list of other reliable nodes. The Zcash Foundation's seeder
 
 Example platforms that give access to Zcash network data:
 
-- [Hub Dashboard](https://zechub.wiki/dashboard)
-- [Hub Chain Stage](https://zechub.wiki/chain-stage)
+- [ZecHub Dashboard](https://zechub.wiki/dashboard)
+- [ZecHub Chain Stats](https://zechub.wiki/chain-stats)
 - [ZEC Stats](https://zecstats.com/)
 - [Coin Metrics network data](https://docs.coinmetrics.io/network-data/network-data-overview)
 
