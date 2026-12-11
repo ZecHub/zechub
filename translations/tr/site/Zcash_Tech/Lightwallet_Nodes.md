@@ -12,6 +12,7 @@
 * Anahtarlarınız cihazınızdan asla ayrılmaz; sunucu paranızı harcayamaz veya tamamen korumalı işlemlerin içindeki tutarları ve memoları okuyamaz.
 * Sunucunun öğrenebileceği en önemli bilgiler IP adresiniz ve etkinliğinizin zamanlamasıdır — korumalı işlemler blokzincirinde olanları korur, sunucuya olan bağlantınızı değil.
 * Tor IP tanımlayıcısını ortadan kaldırır; `zcash_client_backend` üzerine kurulu cüzdanlarda kullanılabilir ve ZODL’de Gelişmiş Ayarlar’da bir seçenektir.
+* ZODL for Android (3.20.0 ve sonraki sürümler) ayrıca [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) üzerinden özel bir bağlantıyla IP adresinizi varsayılan olarak gizler: Bir aktarıcı IP adresinizi görür ancak isteklerinizi göremez; ZODL'ın ağ geçidi ise isteklerinizi görür ancak IP adresinizi göremez.
 * Cüzdanınızın kullandığı sunucuyu değiştirebilir veya kendi sunucunuzu çalıştırabilirsiniz — lightwalletd, Zaino ve ztreamer açık kaynaklıdır.
 
 ## Temel Açıklama
@@ -77,6 +78,10 @@ Zaino geliştiricileri de tehdit modeline doğrudan atıfta bulunarak aynı gere
 
 İki uyarı: Tor IP adresinizi sunucudan gizler, ancak yaptığınız isteklerden sunucunun öğrendiklerini değiştirmez. Ayrıca soğan yönlendirmesi gecikme ekler, bu nedenle eşitleme daha uzun sürer. Kendi sunucunuzu çalıştırmak güven sorununu farklı bir şekilde ortadan kaldırır; çünkü operatör siz olursunuz.
 
+### OHTTP üzerinden özel bağlantı
+
+Kasım 2026’daki 3.20.0 sürümünden bu yana, ZODL, Android için varsayılan olarak sunucularına [Oblivious HTTP](/zcash-tech/oblivious-http) üzerinden bağlanır. Cüzdan, her isteği ZODL’nin OHTTP ağ geçidi için mühürler ve bağımsız bir operatörün işlettiği bir aktarıcı üzerinden gönderir. Aktarıcı IP adresinizi görür ama isteği görmez; ağ geçidi ve arkasındaki lightwalletd isteği görür ama yalnızca aktarıcının adresini görür. Bu koruma yalnızca aktarıcı ve ağ geçidi operatörleri kayıtlarını birleştirmediği sürece geçerlidir ve ZODL’nin kendi sunucularını kapsar; sizin seçtiğiniz özel bir sunucuyu kapsamaz.
+
 ### Zaino, Rust indeksleyicisi
 
 [Zaino](/zcash-tech/zaino), Zingo ekibi tarafından Rust ile yazılmış bir indeksleyicidir ve zcashd kullanımdan kaldırma çalışmaları kapsamında lightwalletd’ın yerini almak üzere geliştirilmiştir. Hafif istemcilere, tam istemcilere ve blok gezginlerine hizmet verir; “Zebra veya zcashd tam doğrulayıcı” tarafından tutulan Zincir verilerini okur.
@@ -130,6 +135,8 @@ Aşağıdaki menü yolları bu sayfa güncellendiğinde doğruydu; ancak cüzdan
 
 Eskiden Zashi olarak biliniyordu. Sağ üst köşedeki dişli simgesine, ardından Gelişmiş Ayarlar’a dokunun. Tor aynı ekrandadır. Ayrıca sunucunun güncel olmaması nedeniyle eşitleme başarısız olduğunda ZODL, Sunucuyu değiştir kısayolunu sunar.
 
+3.20.0 sürümünden bu yana Android ekranında üç bağlantı modu bulunur: **Özel** (varsayılan olarak OHTTP üzerinden ZODL sunucuları), **Herkese Açık** (en hızlı herkese açık sunucu, otomatik olarak geçiş yapılır) ve **Manuel** (özel sunucular da dahil olmak üzere sizin seçtiğiniz bir sunucu). Güncellemeden önce ayarlanmış özel sunucu olduğu gibi kalır.
+
 #### Zkool
 
 Aynı geliştiricinin geliştirdiği Ywallet’ın devamıdır (Ywallet artık geliştirilmiyor ve Ironwood sonrasında ağı takip edemiyor). Hesaplar ekranının üst kısmındaki dişli simgesine (Ayarları Aç) dokunun, ardından Hafif Düğüm Sunucusu alanını bulun. Yanındaki liste düğmesi bilinen sunucular arasından seçim yapmanızı sağlar; altındaki Doğrudan / Tor / Nym / Proxy anahtarı ise cüzdanın nasıl bağlanacağını belirler.
@@ -164,12 +171,13 @@ Hafif cüzdanlar, disk alanı gerektirmeden korumalı havuzdan yararlanmanızı 
 
 ## İlgili Sayfalar
 
-- [Who Can See Your Zcash Payment](/start-here/who-can-see-your-zcash-payment) — aynı soruya başlangıç seviyesinde bir bakış.
-- [What a Block Explorer Can See](/zcash-tech/what-a-block-explorer-can-see) — sunucuda görülebilenlerin aksine zincir üstünde nelerin görülebildiği.
-- [Zaino](/zcash-tech/zaino) — mimari diyagramlar ve Rust indeksleyicisinin daha geniş kapsamlı rolü.
-- [Zinder](/zcash-tech/zinder) — hafif cüzdanlara lightwalletd uyumlu bir adaptör üzerinden hizmet veren Zcash Foundation alpha indeksleyicisi.
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — hafif cüzdan sunucusunun veri okuduğu doğrulayıcı.
-- [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — sunucunun gönderdiği kompakt blokların cüzdanınız tarafından nasıl işlendiği.
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — fastz.cash ağının kullandığı yüksek performanslı Rust indeksleyicisi.
+- [Kim Zcash Payment](/start-here/who-can-see-your-zcash-payment)Görebilir — aynı soruya başlangıç düzeyinde bir bakış.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — ZODL'nin özel bağlantısının IP adresinizi sunucularından nasıl gizlediği ve Tor ile nasıl karşılaştırıldığı.
+- [Bir Blok Gezgini Neleri Görebilir](/zcash-tech/what-a-block-explorer-can-see) — sunucuda görünenlerin aksine, zincir üstünde nelerin görünür olduğu.
+- [Zaino](/zcash-tech/zaino) — mimari diyagramları ve Rust dizinleyicisinin daha geniş rolü.
+- [Zinder](/zcash-tech/zinder) — Zcash Foundation'in, hafif cüzdanlara lightwalletd uyumlu bir adaptör üzerinden hizmet veren alfa dizinleyicisi.
+- [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) — hafif cüzdan sunucusunun veri okuduğu doğrulayıcı.
+- [Zcash Cüzdan Eşitleme](/zcash-tech/zcash-wallet-syncing) — sunucunun gönderdiği kompakt blokların cüzdanınız tarafından nasıl işlendiği.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — fastz.cash ağı tarafından kullanılan yüksek performanslı Rust dizinleyicisi.
 
 **Son güncelleme:** Kasım 2026

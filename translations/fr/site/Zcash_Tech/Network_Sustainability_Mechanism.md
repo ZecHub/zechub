@@ -32,6 +32,23 @@ Imaginez un bocal d’épargne à côté de la caisse. Chaque fois qu’un bloc 
 - Aucun champ de transaction n’est nécessaire. Chaque nœud calcule le montant à partir des frais qu’il valide déjà, et [ZIP 236](https://zips.z.cash/zip-0236) fait en sorte que la transaction coinbase réclame exactement ce qui est dû au mineur, qui ne peut donc ni retirer moins ni réclamer davantage.
 - Ordre de grandeur : ZIP 235 estimait, à partir du trafic antérieur à NU7, environ 370 ZEC de frais par an, soit près de 222 ZEC retirés chaque année. Aujourd’hui, les frais sont faibles comparés à la subvention de bloc, d’où l’impact limité attendu par les auteurs sur les mineurs.
 
+### Vérifiez le premier bloc NU7
+
+À la hauteur **3,543,405** du Mainnet, la subvention prévue était de 0.52083333 ZEC. L’explorateur indique 0.45953334 ZEC dans les sorties coinbase et une augmentation de l’offre émise de 0.51903333 ZEC. Vous pouvez rapprocher ces trois chiffres à l’aide des frais du bloc et des flux de financement. Un ZEC équivaut à 100,000,000 zatoshi. [Résumé du bloc](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| Ce qui s’est passé dans ce bloc | Zatoshi |
+| --- | ---: |
+| Frais payés par les six transactions autres que la coinbase | 300,000 |
+| Frais ajoutés au solde du NSM (60 %) | 180,000 |
+| Frais payés au mineur (les 40 % restants) | 120,000 |
+| Première sortie coinbase, part de subvention du mineur de 41 666 668, plus ses frais | 41 786 668 |
+| Deuxième sortie coinbase, flux de financement Zcash Community Grants | 4 166 666 |
+| Subvention créditée au coffre de verrouillage du fonds de développement | 6 249 999 |
+
+Les deux sorties totalisent **45,953,334 zatoshi**. Le coffre de verrouillage s’accumule séparément dans l’état de consensus. Le bloc a émis 52,083,333 nouveaux zatoshi et retiré 180,000 zatoshi de frais déjà en circulation. L’offre émise a donc augmenté de **51,903,333 zatoshi**. [Coinbase sorties](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) et [règles de flux de financement](https://zips.z.cash/zip-0214)
+
+Pour vérifier le résultat, ouvrez le bloc décodé et recherchez `chainSupply.valueDeltaZat`. L’entrée `lockbox` dans `valuePools` indique l’augmentation de la lockbox en `valueDeltaZat`. À titre de comparaison, le bloc 3,620,000 ne contenait que sa transaction coinbase. Il n’avait aucun frais, et l’offre émise a augmenté de la totalité des 52,083,333 zatoshi. [Bloc d’activation décodé](https://api.blockchair.com/zcash/raw/block/3543405) et [bloc décodé sans frais](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## Fonctionnement de la réémission (ZIP 237)
 
 - **Le solde.** `NSMValueBalance` commence à 368.58445520 ZEC (36,858,445,520 zatoshi) au moment de l’activation de NU7. Chaque bloc ajoute ce que ZIP 235 a retiré et soustrait ce qui a été réémis. Un bloc qui rendrait le solde négatif est invalide.
