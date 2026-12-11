@@ -32,6 +32,23 @@ Kasadaki bir kumbarayı düşünün. Bir blok madencilikle çıkarıldığında 
 - İşlem alanı gerekmez. Her düğüm, zaten doğruladığı ücretlerden tutarı hesaplar ve [ZIP 236](https://zips.z.cash/zip-0236) coinbase işleminin madenciye borçlu olunan tutarı tam olarak talep etmesini sağlar; böylece madenci ne daha az çıkarabilir ne de daha fazlasını talep edebilir.
 - Ölçek: ZIP 235, NU7 öncesi trafiğe dayanarak yılda yaklaşık 370 ZEC ücret tahmin etti; dolayısıyla yılda kabaca 222 ZEC çıkarılır. Ücretler bugün blok sübvansiyonunun yanında düşük kalıyor; bu nedenle yazarlar madenciler üzerindeki etkinin az olacağını öngördü.
 
+### İlk NU7 bloğu kontrol edin
+
+Mainnet 3.543.405. yüksekliğinde planlanan sübvansiyon 0,52083333 ZEC idi. Blok gezgini, coinbase çıktılarında 0,45953334 ZEC ve ihraç edilen arzda 0,51903333 ZEC artış gösteriyor. Blok ücretlerini ve fonlama akışlarını kullanarak bu üç rakamı uzlaştırabilirsiniz. Bir ZEC, 100.000.000 zatoshi değerindedir. [Blok özeti](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| Bu blokta gerçekleşen | Zatoshi |
+| --- | ---: |
+| Coinbase dışındaki altı işlem tarafından ödenen ücretler | 300.000 |
+| NSM bakiyesine eklenen ücretler (%60) | 180.000 |
+| Madenciye ödenen ücretler (kalan %40) | 120.000 |
+| Coinbase işleminin ilk çıktısı, madencinin 41.666.668 tutarındaki sübvansiyon payı ve ücretleri | 41.786.668 |
+| Coinbase işleminin ikinci çıktısı, Zcash Community Grants fonlama akışı | 4.166.666 |
+| Geliştirme fonu kilit kutusuna aktarılan sübvansiyon | 6.249.999 |
+
+İki çıktı toplamda **45.953.334 zatoshi** eder. Kilitli kasa, konsensüs durumunda ayrı olarak birikir. Blokta 52.083.333 yeni zatoshi ihraç edildi ve dolaşımdaki ücretlerden 180.000 zatoshi çıkarıldı. Bu nedenle ihraç edilen arz  **51.903.333 zatoshi** arttı. [Coinbase çıktıları](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ve [fonlama akışı kuralları](https://zips.z.cash/zip-0214)
+
+Sonucu kontrol etmek için çözümlenen bloğu açıp `chainSupply.valueDeltaZat` ifadesini bulun. `valuePools` içindeki `lockbox` kaydı, `valueDeltaZat` cinsinden kilitli kasa artışını gösterir. Karşılaştırma için, 3.620.000 numaralı blok yalnızca coinbase işlemini içeriyordu. Ücretleri sıfırdı ve çıkarılan arz tam 52.083.333 zatoshi arttı. [Etkinleştirme bloğunun çözümlenmiş hâli](https://api.blockchair.com/zcash/raw/block/3543405) ve [ücretleri sıfır olan bloğun çözümlenmiş hâli](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## Yeniden dağıtım nasıl işler (ZIP 237)
 
 - **Bakiye.** `NSMValueBalance`, NU7 etkinleştirmesinde 368,58445520 ZEC (36.858.445.520 zatoshi) ile başlar. Her blok, ZIP 235’in çıkardığı miktarı ekler ve yeniden dağıtılan miktarı çıkarır. Bakiyeyi negatif yapacak bir blok geçersizdir.

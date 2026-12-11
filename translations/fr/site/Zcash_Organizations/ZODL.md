@@ -52,16 +52,17 @@ ZODL est un portefeuille mobile non dépositaire conçu pour les transactions Zc
 
 **Fonctionnalités clés :**
 
-- **Protégé par défaut :** Toutes les transactions utilisent les pools protégés de Zcash, masquant l'expéditeur, le destinataire et les montants des transactions grâce à la cryptographie à divulgation nulle de connaissance
-- **Protection en un geste :** Convertissez des ZEC transparents en fonds privés d'un simple toucher
+- **Protégé par défaut :** Toutes les transactions utilisent les pools protégés de Zcash, masquant l’expéditeur, le destinataire et les montants des transactions grâce à la cryptographie à divulgation nulle de connaissance
+- **Protection en un geste :** Convertissez des ZEC transparents en fonds privés d’un simple toucher
 - **CrossPay :** Envoyez des ZEC protégés pendant que les destinataires reçoivent les actifs de leur choix (BTC, stablecoins, etc.)
 - **Échanges privés :** Échanges intégrés propulsés par NEAR Intents, sans passer par des exchanges centralisés
-- **Intégration de Keystone :** Prise en charge d'un portefeuille matériel pour le stockage à froid de ZEC protégés grâce à la signature de transactions hors ligne
+- **Intégration de Keystone :** Prise en charge d’un portefeuille matériel pour le stockage à froid de ZEC protégés grâce à la signature de transactions hors ligne
 - **Paiements Flexa :** Dépensez des ZEC chez de grands commerçants, dont GameStop, Chipotle, Sheetz et Barnes & Noble
 - **Intégration de Coinbase :** Achetez des ZEC directement dans le portefeuille sans inscription séparée sur un exchange
 - **Messagerie chiffrée :** Une confidentialité de niveau Zcash pour les mémos protégés, avec ou sans transaction
 - **Adresses unifiées :** Gestion simplifiée des adresses à travers les pools transparent, Sapling et Orchard
 - **Prise en charge de Tor :** Confidentialité renforcée au niveau du réseau pour la diffusion des transactions
+- **Connexion privée (OHTTP) :** Depuis Android 3.20.0, les requêtes du portefeuille vers le serveur passent par défaut par un relais [Oblivious HTTP](/zcash-tech/oblivious-http), de sorte que les serveurs de ZODL ne voient pas votre adresse IP
 
 **Engagements en matière de confidentialité :**
 - Aucun suivi de l'activité du portefeuille, de l'historique des transactions ou du comportement des utilisateurs

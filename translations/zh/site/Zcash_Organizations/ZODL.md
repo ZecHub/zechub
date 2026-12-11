@@ -52,16 +52,17 @@ ZODL 是一款为私密 Zcash 交易而设计的自托管移动钱包。它将�
 
 **主要功能：**
 
-- **默认屏蔽 (shielded)：** 所有交易均使用 Zcash 的屏蔽池，利用零知识密码学隐藏发送方、接收方和交易金额
-- **一键屏蔽：** 只需轻点一下，即可将透明 (transparent) ZEC 转换为私密资金
+- **默认屏蔽：** 所有交易均使用 Zcash 的屏蔽池，利用零知识密码学隐藏发送方、接收方和交易金额
+- **一键屏蔽：** 只需轻点一下，即可将透明 ZEC 转换为私密资金
 - **CrossPay：** 发送屏蔽 ZEC，同时让接收方获得其偏好的资产（BTC、稳定币等）
-- **私密兑换 (swap)：** 由 NEAR Intents 驱动的内置兑换，避免使用中心化交易所 (exchange)
-- **Keystone 集成：** 通过隔离网络的交易签名，支持使用硬件钱包 (hardware wallet) 冷存储屏蔽 ZEC
-- **Flexa 支付 (payment)：** 在包括 GameStop、Chipotle、Sheetz 和 Barnes & Noble 在内的主要零售商处消费 ZEC
+- **私密兑换：** 由 NEAR Intents 驱动的内置兑换功能，避免使用中心化交易所
+- **Keystone 集成：** 通过隔离网络的交易签名，支持使用硬件钱包冷存储屏蔽 ZEC
+- **Flexa 付款：** 在包括 GameStop、Chipotle、Sheetz 和 Barnes & Noble 在内的主要零售商处消费 ZEC
 - **Coinbase 集成：** 无需单独注册交易所，即可直接在钱包内购买 ZEC
-- **加密 (encryption) 消息：** 为屏蔽备忘录 (memo) 提供与 Zcash 同级的隐私，可随交易附带或独立使用
-- **统一地址 (address)：** 跨透明、Sapling 和 Orchard pool 简化地址管理
+- **加密消息：** 为屏蔽备忘录提供与 Zcash 同级的隐私，可随交易附带或独立使用
+- **统一地址：** 跨透明、Sapling 和 Orchard pool 简化地址管理
 - **Tor 支持：** 为交易广播提供增强的网络级隐私
+- **私密连接 (OHTTP)：** 自 Android 3.20.0 起，钱包服务器请求默认通过 [Oblivious HTTP](/zcash-tech/oblivious-http) relay 转发，因此 ZODL 的服务器不会看到你的 IP 地址
 
 **隐私承诺：**
 - 不追踪钱包活动、交易历史或用户行为

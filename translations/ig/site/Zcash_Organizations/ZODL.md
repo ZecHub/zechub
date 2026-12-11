@@ -1,24 +1,24 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/ZODL.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
 </a>
 
-# <img src="/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp" alt="ZODL Logo" width="50"/> ZODL (Zcash Open Development Lab)
+# <img src="/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp" alt="ZODL Logo" width="50"/> ZODL (Zcash Ụlọ Ọrụ Mmepe Meghere)
 
 [Weebụsaịtị](https://zodl.com/) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/zodl_app) - [Discord](https://discord.gg/zodl)
 
 ## Nkwupụta Ebumnuche
 
-ZODL na-ahụ ụwa na-enweghị nlekota ego n'ọtụtụ ebe, ebe ndị na-erube isi n'iwu nwere ike ime azụmahịa n'enweghị mgbochi na na nzuzo. Òtù a kwenyere na e nweghị ọchịchị onwe onye na-enweghị Nzuzo [privacy], nakwa na Nzuzo ego kwesịrị ịbụ ọnọdụ ndabara, ebe ịnweta ahịa bụ ikike mmadụ.
+ZODL na-ahụ ụwa na-enweghị nlekota ego n'oke, ebe ndị na-erube isi n'iwu nwere ike ime Azụmahia n'enweghị mgbochi na nzuzo. Òtù ahụ kwenyere na ọchịchị onwe onye agaghị ekwe omume ma ọ bụrụ na Nzuzo adịghị, nakwa na Nzuzo ego kwesịrị ịbụ ihe a na-enweta na mbụ, ebe inweta ahịa bụ ikike mmadụ.
 
-## Nzụlite na Akụkọ Ihe Mere Eme
+## Ndabere na Akụkọ
 
-ZODL (Zcash Open Development Lab) hiwere na mbido 2026 site n'aka Josh Swihart, onye bụbu CEO nke Electric Coin Company (ECC). Na Jenụwarị 2026, ndị otu injinịa na ngwaahịa nke ECC niile gbara arụkwaghịm mgbe esemokwu Gọọmentị [governance] na Bootstrap gasịrị, bụ bọọdụ enweghị uru 501(c)(3) nke na-ahụ maka ECC. Ndị otu isi bụ ndị haziri, mejuputa, ma lekọta usoro kacha dị mkpa nke Zcash na mbụ kwagara ZODL ka ha gaa n'ihu n'ọrụ ha n'onwe ha.
+ZODL (Zcash Ụlọ Ọrụ Mmepe Meghere) bụ Josh Swihart, onye bụbu onye isi oche nke Electric Coin Company (ECC), hibere ya na mbido afọ 2026. Na Jenụwarị 2026, ndị otu injinia na ngwaahịa niile nke ECC gbara arụkwaghịm n'ihi esemokwu gbasara Gọọmentị ya na Bootstrap, bọọdụ òtù anaghị akwụ ụgwọ 501(c)(3) nke na-elekọta ECC. Ndị otu bụ́ isi, bụ́ ndị chepụtara, mejuputa ma lekọta sistemụ kachasị mkpa nke Zcash na mbụ, kwagara ZODL ka ha wee gaa n'ihu n'ọrụ ha n'onwe ha.
 
-E-akpa ego Zashi, nke e mepụtara ma lekọta n'okpuru ECC na mbụ, gbanwere aha ya ka ọ bụrụ ZODL n'okpuru òtù ọhụrụ ahụ. Ọ dịghị ihe ndị ọrụ kwesịrị ime, ebe ngwa ahụ gbanwere aha ya ozugbo n'oge mmelite sochirinụ.
+A gbanwere aha e-akpa ego Zashi, nke e mepụtara ma lekọta na mbụ n'okpuru ECC, ka ọ bụrụ ZODL n'okpuru òtù ọhụrụ ahụ. Ọ dịghị ihe ndị ọrụ kwesịrị ime, ebe aha ngwa ahụ gbanwere n'onwe ya mgbe emelitere ya ọzọ.
 
-## Ego Nkwado
+## Ego
 
-Na Maachị 2026, ZODL nwetara ihe karịrị nde $25 n'ego nkwado mmalite n'aka otu ndị itinye ego a ma ama, gụnyere:
+Na Maachị 2026, ZODL nwetara ihe karịrị $25 nde dịka ego mmalite site n'aka otu ndị na-etinye ego a ma ama, gụnyere:
 
 - **Paradigm**
 - **a16z crypto**
@@ -28,69 +28,70 @@ Na Maachị 2026, ZODL nwetara ihe karịrị nde $25 n'ego nkwado mmalite n'aka
 - **Chapter One**
 - **David Friedberg**
 - **Balaji Srinivasan**
-- Ndị ọzọ na-etinye ego angel sitere na ngalaba crypto na teknụzụ
+- Ndị ọzọ tinyere ego mmalite n'otu n'otu, si na ngalaba crypto na teknụzụ
 
-A na-eji ego a agbasawanye mmepe nke protocol Zcash na e-akpa ego ZODL.
+A na-eji ego a gbasaa mmepe ma nke Zcash protocol ma nke e-akpa ego ZODL.
 
-## Ndị Ndú
+## Ndị Isi
 
-- **Josh Swihart** - CEO & Onye Hibere Ya (onye bụbu CEO nke Electric Coin Company)
+- **Josh Swihart** - Onye isi oche na Onye Ntọala (bụbu onye isi oche nke Electric Coin Company)
 
-Ndị otu sara mbara mejupụtara ndị mepụtara protocol Zcash mbụ na ndị onye mmepụta [developer] rụrụ ma lekọta Zcash na ECC na mbụ. Nke a gụnyere nka miri emi n'ihe gbasara cryptography, zero-knowledge proofs, na injinịa protocol.
+Ndị otu sara mbara gụnyere ndị mbụ kere protocol Zcash na ndị mmepe mepụtara ma lekọta Zcash na ECC na mbụ. Ha gụnyere ọkachamara miri emi na cryptography, proof zero-knowledge, na injinia protocol.
 
 ## Ngwaahịa
 
-### E-akpa ego ZODL (nke a na-akpọbu Zashi)
+### E-akpa Ego ZODL (nke a na-akpọbu Zashi)
 
-ZODL bụ e-akpa ego mkpanaka onye nwe ya na-achịkwa n'onwe ya, e mere maka Azụmahia [transaction] Zcash nkeonwe. Ọ na-ejikọta ihe ọmụma miri emi nke ọkwa protocol na nhazi dị mfe maka ndị ọrụ, na-ezo mgbagwoju anya ma na-edobe nchekwa.
+ZODL bụ e-akpa ego ekwentị a na-ejide n'onwe ya, nke e mere maka Azụmahia Zcash nkeonwe. Ọ na-ejikọta nghọta miri emi banyere protocol na imewe dị mfe iji, na-ezochi mgbagwoju anya ma na-echekwa nchekwa.
 
-**Platform:**
+**Ngwaọrụ:**
 - [iOS (App Store)](https://apps.apple.com/us/app/zodl-zcash-wallet/id1672392439)
 - [Android (Play Store)](https://play.google.com/store/apps/details?id=co.electriccoin.zcash)
 - [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
 - [GitHub](https://github.com/zodl-inc)
 
-**Njirimara Ndị Isi:**
+**Akụkụ Ndị Dị Mkpa:**
 
-- **Nke e chebere echebe [shielded] na Ndabara:** Azụmahia niile na-eji pool nke e chebere echebe nke Zcash, na-ezo onye zitere, onye natara, na ọnụọgụ Azụmahia site n'iji cryptography zero-knowledge
-- **Ichebe n'Otu Pịa:** Jiri otu pịa gbanwee ZEC Oha [transparent] ka ọ bụrụ ego nkeonwe
-- **CrossPay:** Ziga ZEC nke e chebere echebe ebe ndị nnata na-enweta akụ ha họọrọ (BTC, stablecoins, wdg.)
-- **Mgbawe [swap] Nkeonwe:** Mgbawe arụnyere n'ime ya nke NEAR Intents na-akwado, na-ezere exchange etiti
-- **Njikọ Keystone:** Nkwado hardware wallet maka nchekwa oyi nke ZEC nke e chebere echebe site na ịbịanye aka Azụmahia n'enweghị njikọ
-- **Ịkwụ Ụgwọ Flexa:** Jiri ZEC kwụọ ụhwọ [payment] n'ebe ndị na-ere ahịa ukwu gụnyere GameStop, Chipotle, Sheetz, na Barnes & Noble
-- **Njikọ Coinbase:** Zụta ZEC ozugbo n'ime e-akpa ego na-enweghị ndebanye exchange dị iche
-- **Ozi Ezoro Ezo:** Nzuzo nke ọkwa Zcash maka memo nke e chebere echebe n'akụkụ Azụmahia ma ọ bụ n'adabereghị na ya
-- **Adreesị Akpa Ego [address] Ejikọtara Ọnụ:** Nlekọta Adreesị akpa ego dị mfe n'ofe pool Oha, Sapling, na Orchard
-- **Nkwado Tor:** Nzuzo ọkwa netwọk emelitere maka mgbasa Azụmahia
+- **Nke E Chebere Echebe na Mbụ:** Azụmahia niile na-eji ọdọ mmiri nke e chebere echebe nke Zcash, na-ezochi onye zitere, onye natara na ego Azụmahia site na nzuzo cryptography zero-knowledge
+- **Chebe ya n'otu Pịa:** Gbanwee ZEC Oha ka ọ bụrụ ego nkeonwe site n'otu pịa
+- **CrossPay:** Zipu ZEC nke e chebere echebe ebe ndị nnata na-enweta akụ ha masịrị (BTC, stablecoins, wdg.)
+- **Mgbawe Nkeonwe:** Mgbawe arụnyere n'ime nke NEAR Intents na-akwado, na-ezere exchange etiti
+- **Njikọ Keystone:** Nkwado hardware wallet maka idobe ZEC nke e chebere echebe n'enweghị njikọ na ịntanetị, site n'ịbanye aka na Azụmahia
+- **Ịkwụ Ụgwọ Flexa:** Jiri ZEC kwụọ ụgwọ n'ụlọ ahịa ndị a ma ama, gụnyere GameStop, Chipotle, Sheetz, na Barnes & Noble
+- **Njikọ Coinbase:** Zụta ZEC ozugbo n'ime e-akpa ego n'enweghị ndebanye aha exchange ọzọ
+- **Izipu Ozi E Zoro Ezo:** Nzuzo n'ọkwa Zcash maka memo e chebere echebe, ma ha na Azụmahia dịkọọ ma ọ bụ na ha adịghị
+- **Adreesị Ejikọtara:** Mee ka njikwa adreesị dị mfe n'ofe ọdọ mmiri Oha, Sapling, na Orchard
+- **Nkwado Tor:** Nzuzo ka mma n'ọkwa netwọkụ maka izisa Azụmahia
+- **Njikọ Nkeonwe (OHTTP):** Kemgbe Android 3.20.0, arịrịọ sava e-akpa ego na-agafe na relay [Oblivious HTTP](/zcash-tech/oblivious-http) na mbụ, ya mere sava ZODL anaghị ahụ Adreesị IP gị
 
-**Nkwenye Nzuzo:**
-- Enweghị nsonye nke ọrụ e-akpa ego, akụkọ Azụmahia, ma ọ bụ omume onye ọrụ
-- Naanị akụkọ ọdịda ezoro aha ka a na-anakọta, na-enweghị ike ijikọ data na ndị ọrụ kpọmkwem
+**Nkwa Banyere Nzuzo:**
+- Enweghị nsuso ọrụ e-akpa ego, akụkọ Azụmahia, ma ọ bụ omume ndị ọrụ
+- A na-anakọta naanị akụkọ mperi ndị e mere ka a ghara ịmata onye zitere ha, n'enweghị ike ijikọ data ahụ na ndị ọrụ akọwapụtara
 
-### Ọrụ na Mmetụta
+### Ọsọ na Mmetụta
 
-Kemgbe mmalite mbụ ya dịka Zashi na 2024, e-akpa ego ahụ ewetaala uto dị ịrịba ama na gburugburu Zcash:
+Kemgbe mmalite ya dịka Zashi na 2024, e-akpa ego a akwalitela nnukwu uto na gburugburu ebe obibi Zcash:
 
-- Mere ka pool nke e chebere echebe Orchard too site n'ihe dị ka 1M ZEC ruo 4M ZEC n'oge 2025 (mmụba karịrị 400%)
-- Haziela Mgbawe ZEC karịrị nde $600 kemgbe Ọktoba 2025
+- Ebuliri ọdọ mmiri Orchard nke e chebere echebe site n'ihe dị ka 1M ZEC ruo 4M ZEC n'afọ 2025 (mmụba karịrị 400%)
+- Emeela Mgbawe ZEC karịrị $600 nde kemgbe Ọktoba 2025
 
-## Ọrụ Ya na Gburugburu Zcash
+## Ọrụ ya na G gburugburu Ebe Obibi Zcash
 
-ZODL na-arụ ọrụ abụọ na gburugburu Zcash:
+ZODL na-arụ ọrụ abụọ n'ime gburugburu ebe obibi Zcash:
 
-1. **Mmepe Protocol:** Ndị otu ahụ na-aga n'ihu n'ịkwalite sọftụwia protocol isi Zcash na ngwá ọrụ [tools], na-arụkọ ọrụ na ndị otu gburugburu ndị ọzọ dịka Zcash Foundation na Zingo Labs
-2. **Ngwaahịa Maka Ndị Ọrụ:** Iwulite ma lekọta e-akpa ego mbụ maka ndị na-azụ ahịa nke Zcash, na-elekwasị anya n'ime ka ịkwụ ụhwọ dijitalụ nkeonwe ruo ndị ọrụ nkịtị
-3. **Uto Pool Nke E Chebere Echebe:** A kọwara ihe ọhụrụ e-akpa ego nke ZODL dịka …otu ihe kacha ukwuu mere ka Zcash laghachi n'ịdị mkpa…
-4. **Ebe Mepere Emepe:** Ọrụ niile bụ open-source, na-enye onye ọ bụla ohere inyocha koodu protocol, nyochaa e-akpa ego, ma kwado mmejuputa
+1. **Mmepe Protocol:** Ndị otu ahụ na-aga n'ihu na-emezi ngwanrọ protocol Zcash bụ́ isi na ngwá ọrụ, na-arụkọ ọrụ na ndị otu ndị ọzọ n'ime gburugburu ebe obibi dịka Zcash Foundation na Zingo Labs
+2. **Ngwaahịa Ndị Ọrụ Na-eji:** Ịrụpụta na ilekọta e-akpa ego bụ́ isi nke ndị na-azụ ahịa maka Zcash, na-elekwasị anya n'ime ka ndị ọrụ nkịtị nwee ike ịnweta Kwụọ Ụgwọ dijitalụ nkeonwe
+3. **Mmụba Ọdọ Mmiri E Chebere Echebe:** A kọwawo ihe ọhụrụ dị na e-akpa ego ZODL dị ka …otu ihe kacha akpata nlọghachi Zcash n'anya ọha…
+4. **Ebe Meghere:** Ọrụ niile bụ ebe mepere emepe, na-eme ka onye ọ bụla nwee ike inyocha koodu protocol, nyochaa e-akpa ego, ma nyochaa mmejuputa ya
 
-## Nkà Ihe ọmụma: Onye Nche nke Onye Nwere Ọchịchị Onwe Ya
+## Nkà Ihe Ọmụma: Onye Nchebe nke Onye Ọchịchị Onwe Ya
 
-Nkà ihe ọmụma nduzi nke ZODL gbadoro ụkwụ n'echiche …Onye Nche nke Onye Nwere Ọchịchị Onwe Ya… -- nkwenkwe na ndị mmadụ kwesịrị ijide nchịkwa zuru ezu n'ebe Nzuzo ego ha na ọchịchị onwe ha dị. Òtù a na-ebute ọchịchị onwe onye ọrụ ụzọ karịa nchịkwa platform n'ebumnobi, na-ewu ngwá ọrụ na-enye ndị mmadụ ike karịa ndị etiti.
+Nkà ihe ọmụma na-eduzi ZODL gbadoro ụkwụ n'echiche nke …Onye Nchebe nke Onye Ọchịchị Onwe Ya… -- nkwenye na ndị mmadụ kwesịrị ịnọgide na-achịkwa Nzuzo ego na ọchịchị onwe onye ha kpamkpam. Òtù ahụ na-ebute ọchịchị onwe onye nke onye ọrụ ụzọ karịa njikwa ikpo okwu, na-arụpụta ngwá ọrụ na-enye ndị mmadụ ike kama ndị na-etiti.
 
 ## Akụrụngwa
 
 - [ZODL Weebụsaịtị](https://zodl.com/)
-- [ZODL Peeji Banyere Anyị](https://zodl.com/about/)
+- [ZODL Ibe Banyere Anyị](https://zodl.com/about/)
 - [X/Twitter](https://x.com/zodl_app)
 - [Josh Swihart na X](https://x.com/jswihart)
 

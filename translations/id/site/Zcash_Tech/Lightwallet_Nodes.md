@@ -7,11 +7,12 @@
 
 ## Ringkasan Singkat
 
-* Kebanyakan orang menggunakan Zcash melalui light wallet, yang tidak mengunduh seluruh blockchain. Sebagai gantinya, light wallet berkomunikasi dengan server yang telah melakukan pekerjaan tersebut.
-* Saat ini, tiga perangkat lunak umum melayani light wallet: **lightwalletd** (yang pertama, Go), **Zaino** (pengindeks Rust), dan ztreamer (pengindeks Rust berperforma tinggi dari Zcash Labs yang mendukung jaringan fastz.cash publik).
+* Kebanyakan orang menggunakan Zcash melalui light client, yang tidak mengunduh seluruh blockchain. Sebagai gantinya, light client berkomunikasi dengan server yang telah melakukan pekerjaan tersebut.
+* Saat ini, tiga perangkat lunak umum melayani light client: **lightwalletd** (versi asli, Go), **Zaino** (pengindeks Rust), dan ztreamer (pengindeks Rust berperforma tinggi dari Zcash Labs yang mendukung jaringan fastz.cash publik).
 * Kunci Anda tidak pernah meninggalkan perangkat, dan server tidak dapat membelanjakan dana Anda atau membaca jumlah dan memo di dalam transaksi yang sepenuhnya terlindungi.
-* Server dapat mengetahui alamat IP dan waktu aktivitas Anda — transaksi terlindungi menjaga informasi yang ada di blockchain, bukan koneksi Anda ke server.
-* Tor menghilangkan identitas IP; fitur ini tersedia di dompet yang dibangun di atas `zcash_client_backend`, dan di ZODL berupa pengaturan di Advanced Settings.
+* Informasi yang paling mungkin diketahui server adalah alamat IP dan waktu aktivitas Anda — transaksi terlindungi menjaga informasi yang tercatat di blockchain, bukan koneksi Anda ke server.
+* Tor menghilangkan pengenal IP; fitur ini tersedia di dompet yang dibangun di atas `zcash_client_backend`, dan di ZODL tersedia sebagai pengaturan di Advanced Settings.
+* ZODL untuk Android (3.20.0 dan versi lebih baru) juga menyembunyikan IP Anda secara default dengan koneksi privat melalui [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): relay melihat IP Anda, tetapi tidak melihat permintaan Anda, sedangkan gateway milik ZODL melihat permintaan Anda, tetapi tidak melihat IP Anda.
 * Anda dapat mengubah server yang digunakan dompet atau menjalankan server sendiri — lightwalletd, Zaino, dan ztreamer semuanya bersifat open source.
 
 ## Penjelasan Inti
@@ -77,6 +78,10 @@ Di **ZODL**, Tor adalah sebuah pengaturan dalam Pengaturan Lanjutan. Catatan ril
 
 Dua catatan penting. Tor menyembunyikan IP Anda dari server, tetapi tidak mengubah apa yang dipelajari server dari permintaan yang Anda buat. Dan onion routing menambah latensi, sehingga proses sinkronisasi memakan waktu lebih lama. Menjalankan server Anda sendiri menghindari masalah kepercayaan dengan cara yang berbeda, karena dalam hal ini operatornya adalah Anda.
 
+### Koneksi privat melalui OHTTP
+
+Sejak versi 3.20.0 (November 2026), ZODL untuk Android terhubung ke servernya melalui [Oblivious HTTP](/zcash-tech/oblivious-http) secara default. Dompet menyegel setiap permintaan untuk gateway OHTTP milik ZODL dan mengirimkannya melalui relay yang dijalankan operator independen. Relay dapat melihat alamat IP Anda, tetapi tidak dapat melihat permintaannya; gateway dan lightwalletd di baliknya dapat melihat permintaan, tetapi hanya melihat alamat relay. Perlindungan ini hanya berlaku selama operator relay dan gateway tidak menggabungkan catatan mereka, dan hanya mencakup server milik ZODL, bukan server khusus yang Anda pilih sendiri.
+
 ### Zaino, indexer Rust
 
 [Zaino](/zcash-tech/zaino) adalah sebuah indexer yang ditulis dalam Rust oleh tim Zingo, dibuat untuk menggantikan lightwalletd sebagai bagian dari pekerjaan deplesi zcashd. Ini melayani light client, full client, dan block explorer, dengan membaca data chain yang disimpan oleh "baik Zebra maupun validator full zcashd".
@@ -111,12 +116,12 @@ Server yang terdaftar pada dashboard tersebut pada saat penulisan ini:
 
 | Server | Catatan |
 |:--|:--|
-| zec.rocks:443 | Endpoint regional juga tercantum di na.zec.rocks, eu.zec.rocks, ap.zec.rocks, dan sa.zec.rocks |
-| zec-node.cakewallet.com:443 | Menggunakan domain Wallet Cake |
-| zec.0xrpc.io:443 | Dijalankan oleh 0xRPC, yang menyediakan endpoint publik gratis untuk sejumlah chain dan meminta donasi untuk menanggung kapasitas |
-| zaino.unsafe.zec.rocks:443 | Instans Zaino. Perhatikan nama host dan anggap sebagai eksperimental |
-| testnet.zec.rocks:443 | Testnet, dengan instans testnet Zaino yang tercantum di zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Jaringan ztreamer publik oleh Zcash Labs. Periksa status.fastz.cash untuk melihat endpoint regional dan kondisinya. |
+| zec.rocks:443 | Endpoint regional tercantum di sampingnya di na.zec.rocks, eu.zec.rocks, ap.zec.rocks, dan sa.zec.rocks |
+| zec-node.cakewallet.com:443 | Di domain milik Cake Wallet |
+| zec.0xrpc.io:443 | Dikelola oleh 0xRPC, yang menyediakan endpoint publik gratis untuk sejumlah chain dan meminta donasi untuk memenuhi kebutuhan kapasitas |
+| zaino.unsafe.zec.rocks:443 | Instance Zaino. Perhatikan nama hostnya dan perlakukan sebagai eksperimental |
+| testnet.zec.rocks:443 | Testnet, dengan instance testnet Zaino yang tercantum di zaino.testnet.unsafe.zec.rocks |
+| rpc.fastz.cash | Jaringan ztreamer publik oleh Zcash Labs. Periksa status.fastz.cash untuk mengetahui endpoint regional dan kondisi layanan. |
 
 Periksa dashboard alih-alih mengandalkan daftar ini. Operator bisa berhenti atau mulai beroperasi, dan informasi di halaman seperti ini bisa kedaluwarsa.
 
@@ -129,6 +134,8 @@ Jalur menu di bawah ini sudah benar saat halaman ini diperbarui, namun antarmuka
 #### ZODL
 
 Sebelumnya bernama Zashi. Klik ikon roda gigi di pojok kanan atas, lalu pilih Pengaturan Lanjutan. Tor berada di layar yang sama. ZODL juga menawarkan pintasan Switch server saat kegagalan sinkronisasi disebabkan oleh server yang sudah kedaluwarsa.
+
+Di Android sejak 3.20.0, layar server memiliki tiga mode koneksi: **Privat** (server milik ZODL melalui OHTTP, mode default), **Publik** (server publik tercepat, beralih secara otomatis), dan **Manual** (server yang Anda pilih, termasuk server kustom). Server kustom yang ditetapkan sebelum pembaruan tetap seperti semula.
 
 #### Zkool
 
@@ -164,12 +171,13 @@ Dompet light memberikan Anda pool terlindungi tanpa memerlukan ruang disk yang b
 
 ## Halaman Terkait
 
-- [Siapa yang Dapat Melihat Pembayaran Zcash](/start-here/who-can-see-your-zcash-payment) — penjelasan untuk pemula tentang pertanyaan yang sama.
-- [Informasi yang Dapat Dilihat Block Explorer](/zcash-tech/what-a-block-explorer-can-see) — informasi yang terlihat secara on-chain, berbeda dari yang terlihat di server.
-- [Zaino](/zcash-tech/zaino) — diagram arsitektur dan peran pengindeks Rust yang lebih luas.
-- [Zinder](/zcash-tech/zinder) — pengindeks alpha milik Zcash Foundation, yang melayani light wallet melalui adaptor yang kompatibel dengan lightwalletd.
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — validator yang menjadi sumber data bagi server light wallet.
-- [Zcash Sinkronisasi Dompet](/zcash-tech/zcash-wallet-syncing) — cara dompet Anda memproses blok ringkas yang dikirim server.
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — pengindeks Rust berperforma tinggi yang digunakan jaringan fastz.cash.
+- [Siapa yang Dapat Melihat Zcash Payment](/start-here/who-can-see-your-zcash-payment) — penjelasan untuk pemula tentang pertanyaan yang sama.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — bagaimana koneksi privat ZODL menyembunyikan alamat IP Anda dari servernya, dan bagaimana perbandingannya dengan Tor.
+- [Yang Dapat Dilihat Penjelajah Blok](/zcash-tech/what-a-block-explorer-can-see) — hal yang terlihat secara on-chain, berbeda dengan yang terlihat di server.
+- [Zaino](/zcash-tech/zaino) — diagram arsitektur dan peran yang lebih luas dari indexer Rust.
+- [Zinder](/zcash-tech/zinder) — indexer alfa Zcash Foundation, yang melayani dompet ringan melalui adaptor yang kompatibel dengan lightwalletd.
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — validator yang menjadi sumber data bagi server dompet ringan.
+- [Zcash Sinkronisasi Dompet](/zcash-tech/zcash-wallet-syncing) — bagaimana blok ringkas yang dikirim server diproses oleh dompet Anda.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — indexer Rust berkinerja tinggi yang digunakan oleh jaringan fastz.cash.
 
 **Terakhir diperbarui:** November 2026

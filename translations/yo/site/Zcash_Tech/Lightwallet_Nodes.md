@@ -8,10 +8,11 @@
 ## Àkótán
 
 * Ọ̀pọ̀ ènìyàn ló ń lo Zcash nípasẹ̀ light wallet, èyí tí kì í ṣe ìgbàsílẹ̀ gbogbo blockchain. Dípò bẹ́ẹ̀, ó máa ń bá server kan sọ̀rọ̀, èyí tí ó ti ṣe iṣẹ́ náà tẹ́lẹ̀.
-* Àwọn sọ́fítíwè mẹ́ta ni a sábà máa ń lò láti ṣiṣẹ́ fún light wallets lónìí: **lightwalletd** (ìpilẹ̀ṣẹ̀, Go), **Zaino** (ohùndárúkọ Rust), àti ztreamer (ohùndárúkọ Rust tó ní iṣẹ́ gíga láti ọ̀dọ̀ Zcash Labs tó ń ṣiṣẹ́ nẹ́tíwọ́ọ̀kì fastz.cash gbogbogbò).
+* Àwọn sọ́fítíwè mẹ́ta ni a sábà máa ń lò láti ṣiṣẹ́ fún light wallets lónìí: **lightwalletd** (ìpilẹ̀ṣẹ̀, Go), **Zaino** (ohùndárúkọ Rust), àti **ztreamer** (ohùndárúkọ Rust tó ní iṣẹ́ gíga láti ọ̀dọ̀ Zcash Labs tó ń ṣiṣẹ́ nẹ́tíwọ́ọ̀kì fastz.cash gbogbogbò).
 * Àwọn kọ́kọ́rọ́ rẹ kì í jáde kúrò lórí ẹ̀rọ rẹ, server náà kò sì lè ná owó rẹ tàbí ka iye owó àti Ọ̀rọ̀ Ìfiránṣẹ́ inú àwọn Ìṣípò Owó tí a dáàbò bò ní kíkún.
 * Ohun tí server lè mọ̀ dáadáa ni Àdírẹ́sì IP rẹ àti àkókò ìgbòkègbodò rẹ — àwọn Ìṣípò Owó tí a dáàbò bò ń dáàbò bo ohun tó ń ṣẹlẹ̀ lórí blockchain, kì í ṣe ìsopọ̀ rẹ sí server náà.
 * Tor ń yọ àmì ìdánimọ̀ IP kúrò; ó wà nínú àwọn Àpò Owó tí a kọ́ lórí `zcash_client_backend`, àti nínú ZODL ó jẹ́ ètò kan nínú Àwọn Ètò Àfikún.
+* ZODL fún Android (3.20.0 àti àwọn ẹ̀yà tó tẹ̀ lé e) tún máa ń fi IP rẹ pamọ́ láìṣe àtúnṣe sí ètò àkọ́kọ́, pẹ̀lú ìsopọ̀ àṣírí lórí [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): olùrànṣẹ́ máa ń rí IP rẹ ṣùgbọ́n kò rí àwọn ìbéèrè rẹ, ẹnu-ọ̀nà ZODL sì máa ń rí àwọn ìbéèrè rẹ ṣùgbọ́n kò rí IP rẹ.
 * O lè yí server tí Àpò Owó rẹ ń lò padà, tàbí kí o ṣiṣẹ́ tìrẹ — gbogbo lightwalletd, Zaino, àti ztreamer jẹ́ orísun-ìmọ̀.
 
 ## Àlàyé Pàtàkì
@@ -77,6 +78,10 @@ Nínú **ZODL**, Tor jẹ́ ètò kan nínú Àwọn Ètò Àfikún. Àkọsíl�
 
 Àwọn kókó ìkìlọ̀ méjì wà. Tor ń fi Àdírẹ́sì IP rẹ pamọ́ fún server, ṣùgbọ́n kò yí ohun tí server mọ̀ láti inú àwọn ìbéèrè tí o ṣe padà. Ìdarí alúbọ́sà ń fi àkókò ìdádúró kún un, nítorí náà ìmúṣiṣẹpọ̀ máa ń pé sí i. Ṣíṣiṣẹ́ server tìrẹ ń yanjú ọ̀rọ̀ ìgbẹ́kẹ̀lé ní ọ̀nà mìíràn, nítorí ìwọ ni olùṣiṣẹ́ náà.
 
+### Ìsopọ̀ Àṣírí lórí OHTTP
+
+Láti ìgbà 3.20.0 (Oṣù kọkànlá 2026), ZODL fún Android máa ń sopọ̀ mọ́ àwọn ẹ̀rọ olupin rẹ̀ nípasẹ̀ [Oblivious HTTP](/zcash-tech/oblivious-http) gẹ́gẹ́ bí àṣà. Àpò Owó náà máa ń dì ìbéèrè kọ̀ọ̀kan mọ́ fún ẹnu-ọ̀nà ZODL ti OHTTP, ó sì máa ń fi í ránṣẹ́ gba àtúnsopọ̀ tí olùdarí aláìbáṣepọ̀ ń ṣiṣẹ́. Àtúnsopọ̀ náà rí Àdírẹ́sì IP rẹ, ṣùgbọ́n kò rí ìbéèrè náà; ẹnu-ọ̀nà náà àti lightwalletd tó wà lẹ́yìn rẹ̀ rí ìbéèrè náà, ṣùgbọ́n Àdírẹ́sì àtúnsopọ̀ nìkan ni wọ́n rí. Èyí máa ń dáàbò bò ọ́ kìkì nígbà tí àwọn olùdarí àtúnsopọ̀ àti ẹnu-ọ̀nà kò bá da àwọn àkọsílẹ̀ wọn pọ̀, ó sì kan àwọn ẹ̀rọ olupin ti ZODL fúnra rẹ̀ nìkan, kì í ṣe ẹ̀rọ olupin àdáni tí o bá yàn fúnra rẹ.
+
 ### Zaino, ohùndárúkọ Rust
 
 [Zaino](/zcash-tech/zaino) jẹ́ ohùndárúkọ tí ẹgbẹ́ Zingo kọ ní Rust, tí a ṣe láti rọ́pò lightwalletd gẹ́gẹ́ bí apá iṣẹ́ píparẹ́ zcashd. Ó ń ṣiṣẹ́ fún àwọn oníbàárà light, àwọn oníbàárà full, àti àwọn olùwádìí Búlọ́ọ̀kù, ó ń ka dátà chain tí “yálà Zebra tàbí olùdánilẹ́rìí full zcashd” tọ́jú.
@@ -130,6 +135,8 @@ Pẹpẹ Àfihàn [hosh.zec.rocks](https://hosh.zec.rocks/zec) ń tọ́pa àw�
 
 Tẹ́lẹ̀ rí ni Zashi. Tẹ àmì àgùntàn ètò tó wà ní igun òkè ọ̀tún, lẹ́yìn náà yan Àwọn Ètò Àfikún. Tor wà lórí ojú ìfihàn kan náà. ZODL tún ní àṣàyàn Yí server padà nígbà tí ìmúṣiṣẹpọ̀ bá kùnà nítorí server náà kò tíì ṣe àtúnṣe sí.
 
+Lórí Android láti ẹ̀dà 3.20.0, ojú ìbòjú olupin ní àwọn ọ̀nà ìsopọ̀ 3: **Aládàáni** (àwọn olupin ti ZODL lórí OHTTP, èyí tí a ṣètò gẹ́gẹ́ bí àṣàyàn àkọ́kọ́), **Gbangba** (olupin gbangba tó yára jù, tí a yí padà sí láìfọwọ́sí) àti **Àfọwọ́ṣe** (olupin tí o yàn, títí kan èyí tí o ṣe àdáni). Olupin àdáni tí o ṣètò ṣáájú ìmúdójúìwọ̀n náà yóò dúró bí ó ti wà.
+
 #### Zkool
 
 Olórí àrọ́pò Ywallet ni, láti ọ̀dọ̀ olùdàgbàsókè kan náà (a kò tún ń ṣàkóso Ywallet fúnra rẹ̀, kò sì lè tẹ̀lé nẹ́tíwọ́ọ̀kì lẹ́yìn Ironwood). Tẹ àmì jia (Ṣí Ètò) tó wà ní òkè ojú ìfihàn àwọn àkántì, lẹ́yìn náà lọ sí pápá Server Nódù Light. Bọ́tìnì àkójọ tó wà lẹ́gbẹ̀ẹ́ rẹ̀ yóò jẹ́ kí o yan lára àwọn server tí a ti mọ̀, yíyí Direct / Tor / Nym / Proxy tó wà nísàlẹ̀ rẹ̀ sì ń ṣètò bí Àpò Owó ṣe ń sopọ̀.
@@ -164,12 +171,13 @@ Light wallets fún ọ ní Púùlù tí a dáàbò bò láìlo àyè disk, èyí
 
 ## Àwọn Ojú-ewé Tó Jọra
 
-- [Ta Ló Lè Rí Zcash Payment](/start-here/who-can-see-your-zcash-payment) — àlàyé ìpele olùbẹ̀rẹ̀ lórí ìbéèrè kan náà.
-- [Ohun Tí Olùwádìí Búlọ́ọ̀kù Lè Rí](/zcash-tech/what-a-block-explorer-can-see) — ohun tí a lè rí lórí chain, ní ìyàtọ̀ sí ohun tí a lè rí ní server.
-- [Zaino](/zcash-tech/zaino) — àwọn àwòrán ìṣètò àti ipa tó gbòòrò ti ohùndárúkọ Rust.
-- [Zinder](/zcash-tech/zinder) — ohùndárúkọ alpha ti Zcash Foundation, tó ń ṣiṣẹ́ fún light wallets nípasẹ̀ ohun ìbáṣiṣẹ́pọ̀ lightwalletd.
-- [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node) — olùdánilẹ́rìí tí server light wallet ń kà láti ọ̀dọ̀ rẹ̀.
-- [Zcash Ìmúṣiṣẹpọ̀ Àpò Owó](/zcash-tech/zcash-wallet-syncing) — bí Àpò Owó rẹ ṣe ń ṣiṣẹ́ lórí àwọn Búlọ́ọ̀kù kéékèèké tí server ránṣẹ́.
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — ohùndárúkọ Rust tó ní iṣẹ́ gíga tí nẹ́tíwọ́ọ̀kì fastz.cash ń lò.
+- [Ta Ni Ó Lè Rí Zcash Payment](/start-here/who-can-see-your-zcash-payment) — àwòye ìpele ìbẹ̀rẹ̀ lórí ìbéèrè kan náà.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — bí ìsopọ̀ àṣírí ti ZODL ṣe ń fi Àdírẹ́sì IP rẹ pamọ́ fún àwọn sẹ́fà rẹ̀, àti bí ó ṣe yàtọ̀ sí Tor.
+- [Ohun Tí Olùwádìí Búlọ́ọ̀kù Lè Rí](/zcash-tech/what-a-block-explorer-can-see) — ohun tó hàn gbangba lórí on-chain, ní ìyàtọ̀ sí ohun tó hàn ní ojú sẹ́fà.
+- [Zaino](/zcash-tech/zaino) — àwòrán ètò àti ipa tó gbòòrò ti atọ́ka Rust.
+- [Zinder](/zcash-tech/zinder) — atọ́ka alpha ti Zcash Foundation, tó ń pèsè iṣẹ́ fún àwọn Àpò Owó Fẹ́ẹ̀rẹ́ nípasẹ̀ ohun èlò àbáwọlé tó bá lightwalletd mu.
+- [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node) — olùfọwọ́sí tí sẹ́fà Àpò Owó Fẹ́ẹ̀rẹ́ ń kà láti ọ̀dọ̀ rẹ̀.
+- [Zcash Mímú Àpò Owó Bá Ìṣípò](/zcash-tech/zcash-wallet-syncing) — bí Àpò Owó rẹ ṣe ń ṣiṣẹ́ lórí àwọn búlọ́ọ̀kù kéékèèké tí sẹ́fà ń ránṣẹ́.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — atọ́ka Rust tó ní iyára gíga tí nẹ́tíwọ́ọ̀kì fastz.cash ń lò.
 
 **Ìgbà àtúnṣe tó kẹ́yìn:** Oṣù Kọkànlá 2026
