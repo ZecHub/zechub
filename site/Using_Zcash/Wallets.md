@@ -502,7 +502,7 @@
 - Operating System: Android | Windows | Linux
 - Wallet Support: 24-Word Seed Phrase | Wallet Import | Offline Signing | Viewing Keys | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup
+- Features: Shielded Transactions | QR Payments | Pool Transfer | Offline Signing | Encrypted Backup
 - NU7: Not Ready
 - Stage: Beta
 - Source: Open Source
@@ -556,7 +556,7 @@
 - Source Code: https://github.com/zecky-app
 - Devices: Mobile | Desktop
 - Operating System: iOS | macOS | Windows | Android (In Development)
-- Wallet Support: Self-Custodial | Full Node | Watch-only Monitoring | Offline Signing
+- Wallet Support: Self-Custodial | Full Node | Watch-only Wallet | Offline Signing
 - Pools: Transparent | Sapling | Orchard
 - Features: Local Node Support | Secure Enclave | Tor Support | Security Key Support
 - NU7: Compatible
