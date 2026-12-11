@@ -45,7 +45,7 @@
 - Operating System: Android | iOS | Windows | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
-- Features: Address Book | Financial Insights | Batch Payments | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support
+- Features: Address Book | Financial Insights | Batch Payments | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support | Zcash Names
 - Nym Mixnet: Supported
 - NU7: Compatible
 - Source: Open Source
@@ -111,7 +111,7 @@
 - Operating System: Android | iOS | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
+- Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support | Zcash Names
 - NU7: Compatible
 - Source: Open Source
 
@@ -421,7 +421,7 @@
 - Operating System: iOS | Windows | Linux | macOS | Browser
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node | 24-Word Seed Phrase | Self-Custodial
 - Pools: Ironwood
-- Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export
+- Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export | Zcash Names
 - Nym Mixnet: Supported
 - NU7: Compatible
 - Source: Open Source
