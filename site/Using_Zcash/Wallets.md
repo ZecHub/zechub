@@ -617,3 +617,15 @@
  - Source: Open Source
 
 ---
+
+## [Atomic Wallet](https://atomicwallet.io/)
+![logo](/content-images/wallets/atomic.webp "Atomic Wallet")
+- Devices: Mobile | Desktop
+- Operating System: Android | iOS | Windows | Linux | macOS
+- Wallet Support: Seed Phrase | Self-Custodial
+- Pools: Transparent
+- Features: Multi Coin | Swaps
+- NU7: Compatible
+- Source: Closed Source
+
+---
