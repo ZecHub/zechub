@@ -85,13 +85,13 @@
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="لوگوی Antpool" width="200" height="100"/>
 </a>
 
-- وب‌سایت: [Antpool](https://v3.antpool.com/home)
+- وب‌سایت: [AntPool](https://v3.antpool.com/home)
 - پرداخت‌های خصوصی: خیر
 - نوع استخر: پرداخت به‌ازای هر سهم
 - کارمزد استخر: 3%
@@ -161,6 +161,16 @@
 - نوع استخر: پرداخت به‌ازای N سهم آخر (PPLNS)
 - کارمزد استخر: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- وب‌سایت: [MineZec](https://minezec.org/)
+- پرداخت‌های خصوصی: استخرهایی را فهرست می‌کند که از پرداخت‌های محافظت‌شده، آدرس‌های یکپارچه (u1) و پاداش‌های کوین‌بیس محافظت‌شده پشتیبانی می‌کنند
+- نوع استخر: فهرست استخرهای استخراج / منبع آموزشی مستقل
+- کارمزد استخر: 0% - 3%
 
 ---
 

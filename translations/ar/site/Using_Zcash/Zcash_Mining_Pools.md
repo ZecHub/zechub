@@ -85,16 +85,16 @@ Zcash مجمعات التعدين هي خدمات تتيح للمعدّنين ا
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="شعار Antpool" width="200" height="100"/>
 </a>
 
-- الموقع الإلكتروني: [Antpool](https://v3.antpool.com/home)
+- الموقع الإلكتروني: [AntPool](https://v3.antpool.com/home)
 - الدفعات الخاصة: لا
-- نوع المجمع: الدفع مقابل كل سهم
-- رسوم المجمع: 3%
+- نوع المجمّع: الدفع مقابل كل سهم
+- رسوم المجمّع: 3%
 
 ---
 
@@ -161,6 +161,16 @@ Zcash مجمعات التعدين هي خدمات تتيح للمعدّنين ا
 - نوع المجمع: الدفع مقابل آخر N من الأسهم (PPLNS)
 - رسوم المجمع: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="شعار MineZec" width="200" height="100"/>
+</a>
+
+- الموقع الإلكتروني: [MineZec](https://minezec.org/)
+- المدفوعات المحمية (Private Payouts): تسرد المجمّعات التي تدعم المدفوعات المحمية، والعناوين الموحّدة (Unified Addresses) (u1)، ومكافآت تعدين الكتل المحمية
+- نوع المجمّع (Pool Type): دليل مجمّعات التعدين / مورد تعليمي مستقل
+- رسوم المجمّع (Pool Fee): 0% - 3%
 
 ---
 
