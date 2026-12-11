@@ -2096,12 +2096,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -4279,6 +4279,14 @@
       "engine": "llm",
       "mode": "full",
       "tool": "claude-opus-5-5",
+      "edited": false
+    },
+    "Start_Here/Shielded_Zcash_Explained_Simply.md": {
+      "src": "sha256:3853aee2133be8a52834c846fa2d755c854f50f7bc8fac78c2750011cb832ddb",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     }
   },
@@ -6498,6 +6506,14 @@
       "engine": "llm",
       "mode": "seed",
       "tool": "gpt-5.4",
+      "edited": false
+    },
+    "Start_Here/Shielded_Zcash_Explained_Simply.md": {
+      "src": "sha256:3853aee2133be8a52834c846fa2d755c854f50f7bc8fac78c2750011cb832ddb",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     }
   },
@@ -12021,13 +12037,14 @@
       "served_hash": "sha256:3a98808be00102b859ddb9e3afa8c41c0ee3975cb2ebe4d9fd71380a750631f9"
     },
     "Zcash_Tech/Full_Nodes.md": {
-      "src": "sha256:54b1e6adcda444c6653f3cb1c98c6e6507dbabe2f1bad45c04b835621914b64d",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
+      "src": "sha256:8cdaad201652c68c20f54dba0a86880f38dfe1609d5ee08fa9576f81ee17be0c",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:afca49a9733dfecbbad53f98885119b0bdb25221893214b44288b5fafbf9dc31"
+      "served_hash": "sha256:afca49a9733dfecbbad53f98885119b0bdb25221893214b44288b5fafbf9dc31",
+      "served_slug": "zcash-tech/full-nodes"
     },
     "Zcash_Tech/Halo.md": {
       "src": "sha256:04871aa83983c8b5ea0b3126cf489b9d19584403b702958ff6c655cad4060e06",
@@ -17537,12 +17554,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -18630,11 +18647,11 @@
       "served_slug": "zcash-tech/frost-threshold-custody"
     },
     "Zcash_Tech/Full_Nodes.md": {
-      "src": "sha256:54b1e6adcda444c6653f3cb1c98c6e6507dbabe2f1bad45c04b835621914b64d",
-      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
+      "src": "sha256:8cdaad201652c68c20f54dba0a86880f38dfe1609d5ee08fa9576f81ee17be0c",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:afca49a9733dfecbbad53f98885119b0bdb25221893214b44288b5fafbf9dc31",
       "served_slug": "zcash-tech/full-nodes"
@@ -24194,12 +24211,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -26410,12 +26427,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -28542,12 +28559,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -32977,12 +32994,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -35108,12 +35125,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -37327,12 +37344,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -41765,12 +41782,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
@@ -46203,12 +46220,12 @@
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
       "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
-      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
+      "src_commit": "6d5e62fd28055007d3a7f5d939b26cfa2c84a5a5",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_hash": "sha256:e37aecc8c150c2b058342b115bac7756154d827d8a8886fce10588218a862e0a",
       "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
