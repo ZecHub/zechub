@@ -50,7 +50,7 @@ Every Zebra and Zakura release halts on Mainnet once the chain passes its end-of
 | Zebra | 0.4.12: 7.2.0 (same as 0.4.13). 0.4.11 and older: 7.1.0, halts around **December 10, 2026** | [7.2.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0) | block 3,684,728, around **December 17, 2026** |
 | lightwalletd | 0.4.11 and older: v0.6.2, doesn't halt | [v0.6.3](https://github.com/zcash/lightwalletd/releases/tag/v0.6.3) | doesn't halt; two security fixes, below |
 
-Zebra 7.3.0 (December 7) is newer than the chart's 7.2.0 but halts earlier, after block 3,676,768 around December 14, so it is no reason to override the chart's Zebra image.
+Zebra 7.3.0 (December 7) is newer than the chart's 7.2.0 but halts earlier, after block 3,676,768 around December 14, so it is no reason to override the chart's Zebra image. The same goes for the 8.0.0 release candidates (December 10 and 11), which stop after block 3,680,355 around December 15 and also upgrade Zebra's state to v30 one way (Zaino must be upgraded with it if it reads that state directly). Zakura [1.9.3](https://github.com/zakura-core/zakura/releases/tag/v1.9.3) (December 11) stops at the same block as the chart's 1.9.1, so overriding to it buys no time either.
 
 ```bash
 helm repo update

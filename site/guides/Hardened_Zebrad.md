@@ -133,8 +133,11 @@ Each Zebra release has an end-of-support height on Mainnet. Shortly before it (t
 | [7.1.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.1.0) (16 November 2026) | around 10 December 2026 |
 | [7.2.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0) (1 December 2026) | after block 3,684,728, around 17 December 2026 |
 | [7.3.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.3.0) (7 December 2026) | after block 3,676,768, around 14 December 2026 |
+| [8.0.0-rc.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.0) and [8.0.0-rc.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.1) (10 and 11 December 2026) | after block 3,680,355, around 15 December 2026, 19:00 UTC |
 
-So a newer release can stop before an older one: 7.1.0 stops a week before 7.0.0, and 7.3.0 about two days before 7.2.0. 7.3.0 is supported for only 7 days, and its release notes ask operators to move to the next release before it stops. These dates come from each release's `end_of_support.rs` and release notes (checked 10 December 2026). 7.2.0 also fixes three ways a peer could stall a node's sync or crash it, so the Zebra team asks every node operator to be on 7.2.0 or later. Testnet nodes don't halt.
+So a newer release can stop before an older one: 7.1.0 stops a week before 7.0.0, 7.3.0 about two days before 7.2.0, and the 8.0.0 release candidates about two days before 7.2.0 as well. 7.3.0 is supported for only 7 days and the release candidates for 4, and their release notes ask operators to move to the next release before it stops. These dates come from each release's `end_of_support.rs` and release notes (checked 11 December 2026).
+
+Two more things about 8.0.0-rc.x. It upgrades the state database from v29 to v30 one way, so copy `state/v29` in your `cache_dir` before the first start, and upgrade tools that read Zebra's state directly (Zaino, Zallet) at the same time. It also updates `serde_json` to fix a crafted JSON-RPC request that could crash Zebra ([RUSTSEC-2026-0650](https://rustsec.org/advisories/RUSTSEC-2026-0650.html)); the 7.x releases ship an affected version (1.0.149), which is one more reason to keep the RPC `listen_addr` on `127.0.0.1` as configured above. 7.2.0 also fixes three ways a peer could stall a node's sync or crash it, so the Zebra team asks every node operator to be on 7.2.0 or later. Testnet nodes don't halt.
 
 zebrad logs the height it runs until once an hour, so you can check your own node:
 
