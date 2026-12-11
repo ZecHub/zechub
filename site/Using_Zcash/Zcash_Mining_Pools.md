@@ -85,13 +85,13 @@ Each miner sends the pool small pieces of finished work called shares. The pool 
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool Logo" width="200" height="100"/>
 </a>
 
-- Website: [Antpool](https://v3.antpool.com/home)
+- Website: [AntPool](https://v3.antpool.com/home)
 - Private Payouts: No
 - Pool Type: Pay Per Share
 - Pool fee: 3%
@@ -160,6 +160,16 @@ Each miner sends the pool small pieces of finished work called shares. The pool 
 - Private Payouts: YES
 - Pool Type: Pay Per Last N Shares (PPLNS)
 - Pool Fee: 1%
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Website: [MineZec](https://minezec.org/)
+- Private Payouts: Lists pools supporting shielded payouts, Unified Addresses (u1), and shielded coinbase rewards
+- Pool Type: Mining Pool Directory / Independent Educational Resource
+- Pool Fee: 0% - 3%
 
 
 ---
