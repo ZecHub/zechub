@@ -29065,12 +29065,12 @@
     },
     "Using_Zcash/Payment_Processors.md": {
       "src": "sha256:45efefd36e929484eb598590dcbd5a397e5652aeda5219e51e560767e825c6ae",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src_commit": "348dd3e6e58fd720416e29dac3599657f52b4edf",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:1f6a468135520bad9ec816f6dbcd3ccefe72b6b9ea7ea007636da90b81b6fba5",
+      "served_hash": "sha256:8659d5f8392a6ce0b07024c99d4c683c4771fdab60d69043987c7a9789a82277",
       "served_slug": "using-zcash/payment-processors"
     },
     "Using_Zcash/Payment_Request_URIs.md": {
