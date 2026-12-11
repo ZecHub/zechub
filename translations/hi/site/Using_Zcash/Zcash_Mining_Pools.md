@@ -85,13 +85,13 @@ Zcash माइनिंग पूल ऐसी सेवाएँ हैं ज
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool का लोगो" width="200" height="100"/>
 </a>
 
-- वेबसाइट: [Antpool](https://v3.antpool.com/home)
+- वेबसाइट: [AntPool](https://v3.antpool.com/home)
 - निजी भुगतान: नहीं
 - पूल का प्रकार: प्रति शेयर भुगतान
 - पूल शुल्क: 3%
@@ -161,6 +161,16 @@ Zcash माइनिंग पूल ऐसी सेवाएँ हैं ज
 - पूल का प्रकार: आखिरी N शेयरों के आधार पर भुगतान (PPLNS)
 - पूल शुल्क: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- वेबसाइट: [MineZec](https://minezec.org/)
+- निजी भुगतान: उन पूल की सूची जो शील्डेड भुगतान, Unified Addresses (u1) और शील्डेड कॉइनबेस पुरस्कारों का समर्थन करते हैं
+- पूल का प्रकार: माइनिंग पूल निर्देशिका / स्वतंत्र शैक्षिक संसाधन
+- पूल शुल्क: 0% - 3%
 
 ---
 

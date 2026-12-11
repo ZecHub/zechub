@@ -1,66 +1,66 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> Lipa kwa Huduma za AI kwa Faragha kwa Kutumia ZEC
+# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> Lipa Huduma za AI kwa Faragha kwa Kutumia ZEC za Faragha
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Kwa wanaoanza - dakika 10
+  Mwanzo - dakika 10
 </span>
 
 
-NanoGPT inakubali ZEC za faragha moja kwa moja, bila akaunti wala barua pepe, na CrossPay hukuwezesha kulipia huduma zisizokubali ZEC kabisa. Mwongozo huu unaeleza njia zote mbili na kile ambacho kila moja hufichua kwenye mnyororo.
+NanoGPT inapokea ZEC za faragha moja kwa moja, bila akaunti wala barua pepe, na CrossPay hukuwezesha kulipia huduma zisizokubali ZEC kabisa. Mwongozo huu unaeleza njia zote mbili na taarifa zinazoonekana kwenye mnyororo katika kila njia.
 
-Kulipia AI kwa kadi huunganisha kila agizo unaloandika na utambulisho wako wa kisheria, na kichakataji cha malipo pia huona taarifa hizo. Kulipa kutoka kwenye ZEC za faragha huepusha hilo. Njia hii ni kwa yeyote ambaye hataki usajili wa AI uhusishwe na jina lake, wasanidi programu wanaolipia matumizi ya AI bila kadi ya kampuni, na watu katika nchi ambazo malipo ya kadi kwa huduma za AI hayafanyi kazi.
+Kulipa kwa kadi kunahusisha kila agizo unaloandika na utambulisho wako wa kisheria, na pia mchakataji wa malipo huliona. Kulipa kutoka kwenye ZEC za faragha huepusha hilo. Njia hii inafaa kwa mtu yeyote asiyetaka usajili wa AI uhusishwe na jina lake, wasanidi programu wanaolipia huduma za inference bila kadi ya kampuni, na watu katika nchi ambako malipo ya kadi kwa huduma za AI hayakubaliwi.
 
 ## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Kwa nini Zcash?
 
-Malipo ya faragha huficha mtumaji, mpokeaji na kiasi. Huduma hupokea malipo, na hakuna anayefuatilia mnyororo anayeweza kujua aliyelipa au kiasi gani.
+Malipo ya faragha huficha mtumaji, mpokeaji na kiasi. Huduma hulipwa, na hakuna anayetazama mnyororo anayeweza kujua aliyelipa au kiasi alicholipa.
 
-Hilo hutimia tu unapolipa **kutoka** kwenye fedha za faragha. Ukurasa huu unaeleza mahususi ni lini hali hiyo hutimia na ni lini haitimii.
+Hilo hutimia tu ukilipa **kutoka** kwenye fedha za faragha. Ukurasa huu unaeleza mahususi ni lini hilo hutimia na ni lini halitimizwi.
 
 <br/>
 
 ## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Unachohitaji
 
 - ZEC katika salio **la faragha**
-- Pochi inayoweza kutuma kwa anwani iliyounganishwa. Mwongozo huu unatumia **Pochi ya Noir**, kiendelezi cha kivinjari, ili hatua zote zifanyike kwenye dirisha moja. Zkool na Zodl hufanya kazi vivyo hivyo
-- Takriban $1 ya kufuata hatua hizi
+- Pochi inayoweza kutuma kwa anwani iliyounganishwa. Mwongozo huu unatumia **Pochi ya Noir**, kiendelezi cha kivinjari, ili mchakato wote ufanyike katika dirisha moja. Zkool na Zodl hufanya kazi vivyo hivyo
+- Takriban $1 ili kufuata hatua hizi
 
-> **Unatoka kwenye soko la kubadilishana sarafu?** Masoko mengi ya kubadilishana sarafu, yakiwemo Binance, huruhusu tu kutoa ZEC kwenda kwenye anwani za uwazi, na hayakubali anwani ya `u1...` kama mahali pa kupokea. Toa fedha kwenda kwenye anwani yako ya uwazi kwanza, zifanye ziwe za faragha kwenye pochi yako, kisha ulipe kutoka kwenye salio la faragha.
+> **Unatoka kwenye soko la kubadilishana sarafu?** Masoko mengi ya kubadilishana sarafu, yakiwemo Binance, huruhusu kutoa ZEC kwenda kwenye anwani za uwazi pekee, na hayatakubali anwani ya `u1...` kama unakokwenda. Toa fedha kwenda kwenye anwani yako ya uwazi kwanza, zifanye za faragha kwenye pochi yako, kisha ulipe kutoka kwenye salio la faragha.
 
 <br/>
 
 ## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Njia ya 1: Lipa NanoGPT moja kwa moja
 
-[NanoGPT](https://nano-gpt.com/) hukupa zaidi ya modeli 200, zikiwemo GPT, Claude, Gemini na modeli za picha, na hukubali ZEC moja kwa moja.
+[NanoGPT](https://nano-gpt.com/) hukupa zaidi ya miundo 200, ikiwemo GPT, Claude, Gemini na miundo ya picha, na inapokea ZEC moja kwa moja.
 
-### Hatua ya 1: Fungua huduma. Hakuna kujisajili
+### Hatua ya 1: Fungua. Hakuna kujisajili
 
-Nenda kwenye nano-gpt.com na uanze kuitumia. Kila kipindi cha matumizi huwa cha siri kwa chaguo-msingi, na programu yenyewe husema hivyo: *“Tayari unatumia NanoGPT kwa faragha.”* Hakuna akaunti ya kufungua wala barua pepe ya kutoa.
+Nenda nano-gpt.com na uanze kuitumia. Kila kipindi hakihusishwi na utambulisho wako kwa chaguomsingi, na programu yenyewe inasema: *“Tayari unatumia NanoGPT kwa faragha.”* Hakuna akaunti ya kufungua wala barua pepe ya kutoa.
 
 ### Hatua ya 2: Hifadhi tokeni ya kuingia kwanza
 
 Kabla ya kuweka fedha, fungua **Settings** na uunde tokeni ya kuingia, kisha ihifadhi mahali salama.
 
-> **Hatua hii hulinda fedha zako.** Salio lisilohusishwa na akaunti huhifadhiwa kwenye data ya ndani ya kivinjari chako. Ukifuta vidakuzi bila kuhifadhi tokeni, salio litapotea na hakutakuwa na akaunti ya kulirejeshea. Fanya hivi kabla ya kuweka fedha, si baada yake.
+> **Hatua hii hulinda fedha zako.** Salio lisilohusishwa na akaunti huhifadhiwa katika data ya ndani ya kivinjari chako. Ukifuta vidakuzi bila kuhifadhi tokeni, salio litapotea na hakutakuwa na akaunti ya kulirejeshea. Fanya hivi kabla ya kuweka fedha, si baada yake.
 
-### Hatua ya 3: Weka salio
+### Hatua ya 3: Ongeza salio
 
-Fungua **Balance**, chagua **Custom**, kisha uweke kiasi. Kiwango cha chini ni **$0.10** na cha juu ni $5,000. NanoGPT hukuonyesha unachoweza kupata, takriban maagizo 12 ya GPT 5.5 au picha 18 kwa $1.
+Fungua **Balance**, chagua **Custom**, kisha uweke kiasi. Kiasi cha chini ni **$0.10** na cha juu ni $5,000. NanoGPT hukuonyesha unachoweza kupata nacho: takriban maombi 12 ya GPT 5.5 au picha 18 kwa $1.
 
 ![NanoGPT add balance screen showing the custom amount and the ten cent minimum](/content-images/nanogpt-add-balance-acc74a4e6d.webp)
 
 ### Hatua ya 4: Chagua Zcash
 
-Chagua **Digital currencies**, kisha **Zcash** kwenye orodha.
+Chagua **Digital currencies**, kisha uchague **Zcash** kwenye orodha.
 
-Utapokea msimbo wa QR, anwani ya malipo, na **kiwango cha chini cha kutuma** kwa ZEC kwa kiasi ulichochagua. Kiasi hicho hukokotolewa kwa bei ya wakati ukurasa unapofunguka.
+Utapata msimbo wa QR, anwani ya malipo na **kiwango cha chini cha uhamisho** katika ZEC kwa kiasi ulichochagua. Kiasi hicho huhesabiwa kulingana na bei wakati ukurasa unapofunguliwa.
 
 ![NanoGPT Zcash deposit screen with the QR code, unified address and transfer minimum](/content-images/nanogpt-zec-deposit-bd1980d2f7.webp)
 
 ### Hatua ya 5: Tuma kutoka kwenye pochi yako
 
-Nakili anwani hiyo kwenye pochi yako, weka kiasi, kisha utume. Ada ya mtandao ni takriban **0.00015 ZEC**.
+Nakili anwani kwenye pochi yako, weka kiasi, kisha utume. Ada ya mtandao ilikuwa **0.00015 ZEC** wakati wa majaribio (vitendo 3 vya kimantiki, kila kimoja kikiwa na ada ya zamani ya zatoshis 5,000). Pochi inayofuata [ZIP 2009](https://zips.z.cash/zip-2009), inayotumika tangu block 3,590,000, hutoza 0.00003 ZEC kwa malipo hayo hayo.
 
-> **Tuma kiasi kilicho juu kidogo ya kiwango cha chini.** Bei ya makadirio hukokotolewa ukurasa unapofunguka, na ZEC hubadilika kabla muamala wako haujathibitishwa. Katika majaribio, kutuma kiasi cha chini kabisa kulileta **$0.99** badala ya $1.00. Kutuma kiasi kilicho juu kidogo kulileta $1.17 kwa thamani ileile ya jina ya $1, kwa sababu NanoGPT huweka salio kulingana na kiasi halisi unachotuma.
+> **Tuma kiasi kilicho juu kidogo ya kiwango cha chini.** Bei ya makadirio huwekwa ukurasa unapofunguliwa, na ZEC hubadilika kabla muamala wako haujathibitishwa. Katika majaribio, kutuma kiwango cha chini kabisa kuliweka salio la **$0.99** badala ya $1.00. Kutuma kiasi kilicho juu kidogo kuliweka salio la $1.17 kwa malipo yaliyokusudiwa kuwa $1, kwa sababu NanoGPT huweka salio kulingana na kiasi ulichotuma.
 
 ![Noir Wallet send screen with the NanoGPT address pasted in and the network fee shown](/content-images/noir-send-6380a5f4ef.webp)
 
@@ -78,43 +78,43 @@ Salio litaonekana na unaweza kulitumia mara moja.
 
 ## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> Njia ya 2: Huduma zisizokubali ZEC
 
-Huduma nyingi za AI hazikubali ZEC. **Venice.ai** na **OpenRouter** zote hukubali USDC badala yake, na OpenRouter hukuwezesha kuchagua mnyororo ambao malipo yatatumia.
+Huduma nyingi za AI hazikubali ZEC. **Venice.ai** na **OpenRouter** zote hukubali USDC badala yake, na OpenRouter hukuwezesha kuchagua mnyororo ambao malipo yatakamilishwa humo.
 
-Kwa huduma hizo, tumia **CrossPay** kwenye [Zodl](/zcash-organizations/zodl). Unatumia ZEC za faragha na mpokeaji hulipwa kwa rasilimali aliyoiomba, ikielekezwa kupitia NEAR Intents bila soko la kubadilishana sarafu linalosimamiwa na taasisi moja na bila uthibitishaji wa utambulisho wa mteja (KYC).
+Kwa huduma hizo, tumia **CrossPay** katika [Zodl](/zcash-organizations/zodl). Unatumia ZEC za faragha na mpokeaji hulipwa kwa mali aliyotaka, kupitia NEAR Intents bila soko la kubadilishana sarafu lililo kuu na bila KYC.
 
-1. Pata anwani ya malipo ya huduma, pamoja na rasilimali na mnyororo inayotarajia, kwa mfano USDC kwenye Base
+1. Pata anwani ya malipo ya huduma hiyo, pamoja na mali na mnyororo unaohitaji, kwa mfano USDC kwenye Base
 2. Fungua Zodl na uchague **CrossPay**
-3. Weka anwani hiyo, chagua rasilimali ambayo huduma inataka, kisha uweke kiasi
+3. Weka anwani hiyo, chagua mali ambayo huduma inataka, kisha uweke kiasi
 4. Tuma kutoka kwenye salio lako la faragha
 
-ZEC yako hutoka kwenye faragha. Huduma huona malipo ya kawaida ya USDC yakiwasili na haijui kamwe kwamba yalianza kama ZEC.
+ZEC yako huondoka kwenye bwawa la faragha. Huduma huona malipo ya kawaida ya USDC yakifika na haijui kamwe kuwa yalianza kama ZEC.
 
 > Sehemu ya kubadilisha huonekana kwenye mnyororo lengwa, kwa hiyo malipo ya USDC yenyewe huwa ya umma kama malipo mengine yoyote ya USDC. Kinachobaki kuwa cha faragha ni upande wa Zcash na uhusiano kati ya miamala hiyo miwili.
 
 <br/>
 
-## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Kile kinachofichuliwa katika kila hatua
+## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Taarifa zinazofichuliwa katika kila hatua
 
-Hii ndiyo sehemu ambayo miongozo mingi huruka.
+Hii ndiyo sehemu ambayo miongozo mingi huiacha.
 
-| Kinachotokea | Huduma inachojua | Kinachoingia kwenye mnyororo |
+| Kinachotokea | Huduma hujifunza nini | Kinachoonekana kwenye mnyororo |
 |---|---|---|
 | Kuvinjari na kuandika maagizo | Hakuna. Hakuna akaunti wala barua pepe | Hakuna |
 | Anwani ya kuweka fedha imetolewa | Hakuna | Hakuna |
 | Unalipa **kutoka Sapling** | Anwani ya kuweka fedha uliyotumia | Hakuna. Kutoka bwawa la faragha kwenda bwawa la faragha |
 | Unalipa **kutoka Ironwood** | Vivyo hivyo | **Kiasi na urefu wa block** |
-| Unalipa **kutoka anwani ya uwazi** | Vivyo hivyo | Kiasi na anwani yako ya t |
+| Unalipa **kutoka anwani ya uwazi** | Vivyo hivyo | Kiasi na anwani yako ya uwazi |
 | Yoyote kati ya yaliyo hapo juu | Anwani yako ya IP, isipokuwa utumie Tor au VPN | Haitumiki |
 
 ### Kwa nini bwawa ni muhimu
 
-Anwani ya kuweka fedha ya NanoGPT ni anwani iliyounganishwa. Kuchambua moja iliyotolewa mwezi Agosti 2026 kunaonyesha wapokeaji 2 tu: **Sapling** na **Orchard**.
+Anwani ya kuweka fedha ya NanoGPT ni anwani iliyounganishwa. Ufafanuzi wa anwani iliyotolewa mwezi Agosti 2026 unaonyesha wapokeaji 2 pekee: **Sapling** na **Orchard**.
 
-Tangu sasisho la [Ironwood](/zcash-tech/ironwood) lilipoanza kutumika tarehe 28 Julai 2026, Orchard inaweza tu kutumika kutoa fedha, na hakuna thamani mpya inayoweza kuingia humo. Hivyo, **Sapling ndiyo mpokeaji pekee ambako malipo yanaweza kufika**.
+Tangu uboreshaji wa [Ironwood](/zcash-tech/ironwood) ulipoanza kutumika tarehe 28 Julai 2026, Orchard hutumika kwa matumizi pekee na hakuna thamani mpya inayoweza kuingia humo. Hivyo, **Sapling ndiye mpokeaji pekee ambaye malipo yanaweza kufika kwake**.
 
-Kwa hiyo, ikiwa ZEC yako tayari iko kwenye Sapling, malipo hutumwa Sapling kwenda Sapling na hakuna chochote kuhusu malipo hayo kinachokuwa cha umma. Lakini ikiwa umehamishia fedha kwenye Ironwood, kulipa huhamisha thamani kuvuka mpaka wa bwawa, na [turnstile](/zcash-tech/the-turnstile) huchapisha kiasi na urefu wa block hata ingawa mtumaji na mpokeaji hubaki wamefichwa.
+Kwa hiyo, ikiwa ZEC yako tayari iko katika Sapling, malipo hayo ni ya Sapling kwenda Sapling na hakuna chochote kinachoonekana hadharani kuyahusu. Lakini ikiwa umehamia Ironwood, kulipa huhamisha thamani kutoka bwawa moja hadi jingine, na [turnstile](/zcash-tech/the-turnstile) huchapisha kiasi na urefu wa block hata ingawa mtumaji na mpokeaji wanaendelea kufichwa.
 
-Skrini zinafanana katika hali zote mbili. Kuweka salio dogo la Sapling kwa ajili ya malipo ndiyo njia rahisi zaidi ya kurekebisha hali hiyo.
+Skrini zinaonekana sawa katika hali zote mbili. Njia rahisi zaidi ya kurekebisha hili ni kuweka salio dogo la Sapling kwa ajili ya malipo.
 
 <br/>
 
@@ -122,17 +122,17 @@ Skrini zinafanana katika hali zote mbili. Kuweka salio dogo la Sapling kwa ajili
 
 - Kuweka fedha kabla ya kuhifadhi tokeni ya kuingia, kisha kufuta vidakuzi
 - Kutuma kiwango cha chini kabisa cha uhamisho na kupokea senti moja pungufu
-- Kujaribu kutoa fedha moja kwa moja kutoka sokoni la kubadilishana sarafu kwenda kwenye anwani ya `u1...`
-- Kudhani malipo ni ya faragha bila kuangalia umetumia bwawa gani
+- Kujaribu kutoa fedha moja kwa moja kutoka kwenye soko la kubadilishana sarafu kwenda kwenye anwani ya `u1...`
+- Kudhani malipo ni ya faragha bila kuangalia ni bwawa gani ulilotuma fedha kutoka humo
 - Kulipa kupitia muunganisho wa kawaida ilhali lengo lote lilikuwa kutotambulika
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Zinazohusiana
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Vinavyohusiana
 
-- [Ironwood](/zcash-tech/ironwood) - kwa nini bwawa ambamo fedha zako ziko limebadilika
-- [Turnstile](/zcash-tech/the-turnstile) - kinachokuwa cha umma thamani inapovuka mabwawa
-- [Pochi](/using-zcash/wallets) - pochi zipi zinatunzwa
+- [Ironwood](/zcash-tech/ironwood) - kwa nini bwawa ambamo fedha zako zimehifadhiwa lilibadilika
+- [The Turnstile](/zcash-tech/the-turnstile) - kinachokuwa hadharani thamani inapohamishwa kati ya mabwawa
+- [Pochi](/using-zcash/wallets) - pochi zipi zinadumishwa
 - [ZODL](/zcash-organizations/zodl) - pochi iliyo nyuma ya CrossPay
 
 <br/>

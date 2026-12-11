@@ -85,13 +85,13 @@ Zcash 채굴 풀은 개별 채굴자가 컴퓨팅 파워(해시레이트)를 결
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool 로고" width="200" height="100"/>
 </a>
 
-- 웹사이트: [Antpool](https://v3.antpool.com/home)
+- 웹사이트: [AntPool](https://v3.antpool.com/home)
 - 비공개 지급: 아니요
 - 풀 유형: 셰어당 지급
 - 풀 수수료: 3%
@@ -161,6 +161,16 @@ Zcash 채굴 풀은 개별 채굴자가 컴퓨팅 파워(해시레이트)를 결
 - 풀 유형: 최근 N개 셰어당 지급(PPLNS)
 - 풀 수수료: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec 로고" width="200" height="100"/>
+</a>
+
+- 웹사이트: [MineZec](https://minezec.org/)
+- 프라이버시 보호 지급: 거래정보 보호 지급, 통합 주소(Unified Addresses, u1), 거래정보 보호 코인베이스 보상을 지원하는 풀을 나열합니다
+- 풀 유형: 채굴 풀 디렉터리 / 독립 교육 자료
+- 풀 수수료: 0% - 3%
 
 ---
 
