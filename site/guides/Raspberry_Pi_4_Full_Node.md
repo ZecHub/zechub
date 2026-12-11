@@ -4,12 +4,12 @@
 
 ## What you'll learn
 - How to flash and configure Ubuntu Server 22.04+ (64-bit) on a Raspberry Pi 4 for headless use
-- How to install and run Zebra, either via Docker or a pre-built binary
+- How to install and run Zebra, either via Docker, a pre-built binary, or a build with the `indexer` feature that Zallet needs
 - How to install, configure, and initialize Zallet, including wallet encryption setup
 - How to optionally migrate an existing zcashd config/wallet into Zallet
 
 ## What changed from the old guide
-The previous version of this guide walked through compiling **zcashd** natively on a Pi 4 — a single-threaded compile that took 3–4 hours because the Pi 4 doesn't have enough memory for a parallel (`-j$(nproc)`) build. Zebra and Zallet both now ship **official pre-built ARM64 binaries and Docker images**, so in most cases you no longer need to compile anything from source on the Pi itself.
+The previous version of this guide walked through compiling **zcashd** natively on a Pi 4 — a single-threaded compile that took 3–4 hours because the Pi 4 doesn't have enough memory for a parallel (`-j$(nproc)`) build. Zebra and Zallet both now ship **official pre-built ARM64 binaries and Docker images**. A Zebra node on its own needs no compiling. Running Zallet on top of it does: Zallet reads Zebra's state through an `indexer` feature that the pre-built Zebra binaries and images leave out (Step 4, Option C).
 
 ## Prerequisites
 - A Raspberry Pi 4 (4 GB RAM or more recommended)
@@ -41,6 +41,8 @@ sudo reboot
 ```
 
 ## Step 4: Install and run Zebra
+If you plan to run Zallet (Step 5 onward), use **Option C**. Zallet 0.1.0-beta.4 reads chain data straight from Zebra's state database through Zebra's indexer interface, which only exists in a `zebrad` built with the `indexer` feature ([Zallet Book: Reading chain state from a local zebrad](https://zcash.github.io/zallet/guide/setup.html#reading-chain-state-from-a-local-zebrad)). The Docker image and the pre-built binaries are built with Zebra's default release features only, so Options A and B give you a working node that Zallet cannot use.
+
 ### Option A — Docker (recommended)
 ```bash
 sudo apt install -y docker.io
@@ -63,10 +65,28 @@ zebrad start
 ```
 This installs a pre-built `aarch64` binary — no compiling required.
 
+### Option C — Build with the `indexer` feature (needed for Zallet)
+```bash
+# Rust: see Option B. Build dependencies from Zebra's README ("Manual Install"):
+sudo apt install -y clang libclang-dev protobuf-compiler
+cargo install --locked zebrad --features indexer
+zebrad generate -o ~/.config/zebrad.toml
+```
+This compiles Zebra on the Pi itself, which takes far longer than installing a pre-built binary. Then set these values in the existing sections of `~/.config/zebrad.toml`, which is where `zebrad` looks for its config by default:
+```toml
+[rpc]
+listen_addr = "127.0.0.1:8232"
+indexer_listen_addr = "127.0.0.1:8230"
+
+[state]
+cache_dir = "/mnt/zcash-data/zebra"
+```
+Start it with `zebrad start`. Its startup log lists the compiled features; `indexer` should be among them.
+
 **On sync time:** expect this to take a while — commonly-cited first-sync figures (roughly 2 hours) come from reference hardware that is more powerful than a Pi 4's CPU, so your actual sync time on real Pi 4 hardware will likely run longer.
 
 ## Step 5: Install Zallet
-Zallet is currently in **alpha** — expect breaking changes, and don't treat it as production-ready custody for significant funds yet.
+Zallet is currently in **beta** (0.1.0-beta.4, released 1 November 2026) — expect breaking changes, and don't treat it as production-ready custody for significant funds yet.
 
 ### Option A — Docker (recommended)
 ```bash
@@ -76,11 +96,12 @@ This image supports ARM64 (via a Nix-based build) and runs from a minimal, shell
 
 ### Option B — Build from source
 ```bash
-# Requires Rust 1.85+ (see Step 4B for rustup install)
+# Requires Rust 1.95+ (see Step 4B for rustup install)
 sudo apt install -y clang libclang-dev protobuf-compiler
-cargo install --locked --git https://github.com/zcash/wallet.git
+cargo install --locked --git https://github.com/zcash/zallet.git zallet-zebra --features rpc-cli,zcashd-import
+cargo install --locked --git https://github.com/zcash/zallet.git zallet
 ```
-Zallet's crates aren't yet published to crates.io during the alpha phase, so installing from the git repo directly is the supported non-Docker method.
+Zallet is two binaries: `zallet`, a launcher, and `zallet-zebra`, the backend it runs. Install both; the launcher alone stops with "failed to run the backend binary `zallet-zebra`". The `zcashd-import` feature provides the migration commands in Steps 6 and 9 and is off by default in a source build. Zallet's crates aren't yet published to crates.io during the beta, so installing from the git repo is the supported source method. The [release page](https://github.com/zcash/zallet/releases) also has a pre-built `linux-arm64` archive with both binaries.
 
 ## Step 6: Configure Zallet
 Create `zallet.toml` in your chosen datadir (e.g. `/mnt/zcash-data/zallet`):
@@ -96,17 +117,23 @@ as_of_version = "0.0.0"
 [features.experimental]
 [indexer]
 validator_address = "127.0.0.1:8232"   # Zebra's JSON-RPC endpoint
+validator_cookie_path = "/home/<username>/.cache/zebra/.cookie"
+[indexer.read_state_service]
+grpc_address = "127.0.0.1:8230"        # Zebra's indexer_listen_addr
+zebra_state_path = "/mnt/zcash-data/zebra"   # Zebra's [state] cache_dir
 [keystore]
 [note_management]
 [rpc]
 bind = ["127.0.0.1:SOMEPORT"]
 ```
-Adjust `validator_address` if Zebra runs on a different host/port, and configure `validator_cookie_auth`/`validator_user`/`validator_password` under `[indexer]` to match your Zebra RPC auth setup.
+Zallet must run on the same machine as Zebra, because it opens Zebra's state directory (read-only). Without the `[indexer.read_state_service]` section, `zallet start` fails with "the zebra-state backend requires an [indexer.read_state_service] config section". Zebra protects its RPC port with a cookie by default; `validator_cookie_path` points at that file. If you set `rpc_user`/`rpc_password` in Zebra instead, use `validator_user` and `validator_password`. There is no `validator_cookie_auth` option, and Zallet refuses to load a config with an unknown key.
 
 **Migrating from zcashd?** If you still have an old `zcash.conf`:
 ```bash
-zallet migrate-zcash-conf --datadir /path/to/old/zcashd/datadir -o /mnt/zcash-data/zallet/zallet.toml
+zallet migrate-zcash-conf --zcashd-datadir /path/to/old/zcashd/datadir -o /mnt/zcash-data/zallet/zallet.toml \
+  --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
+The flag is `--zcashd-datadir`; `--datadir` is rejected here. During the beta, both migration commands refuse to run without the `--this-is-beta-code-...` flag. The generated file has no `[indexer.read_state_service]` section, so add the one shown above.
 
 ## Step 7: Set up wallet encryption
 Zallet encrypts all key material using `age`/`rage`:
@@ -129,9 +156,10 @@ zallet -d /mnt/zcash-data/zallet start
 
 ## Step 9: Migrating an existing zcashd wallet (optional)
 ```bash
-zallet -d /mnt/zcash-data/zallet migrate-zcashd-wallet --zcashd-datadir /path/to/old/zcashd/datadir
+zallet -d /mnt/zcash-data/zallet migrate-zcashd-wallet --zcashd-datadir /path/to/old/zcashd/datadir \
+  --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
-This requires the `db_dump` utility (built against Berkeley DB 6.2.23) — from a system install or a local source-build of zcashd. If you no longer have zcashd installed, this is the one migration step that isn't fully self-contained in Zallet yet.
+Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. Zallet 0.1.0-beta.4 uses the copy it ships with, so you don't need zcashd installed (`--zcashd-install-dir` picks the one from a zcashd install instead). If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
 
 ## Step 10: Verify everything works
 ```bash
@@ -155,4 +183,4 @@ Zebra and Zallet are generally lighter on CPU during setup than compiling zcashd
 
 ---
 
-*If you found this guide useful, consider supporting ZecHub: [insert current ZecHub donation shielded address from zechub.wiki/donation — not included here since I couldn't verify it's still current].*
+*If you found this guide useful, consider supporting ZecHub on its [donation page](https://zechub.wiki/donation).*
