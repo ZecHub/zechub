@@ -1,53 +1,53 @@
-# Zcash Recuperação de fundos de carteiras
+# Recuperação de fundos da carteira Zcash
 
-> **NU7 foi ativada na Mainnet em 6 de novembro de 2026 (UTC), no bloco 3,543,405.** Ela não permite transações da versão 4 ([ZIP 2003](https://zips.z.cash/zip-2003)), e os fundos em Sprout só podem ser gastos em transações da versão 4, então o caminho de migração para sair do pool Sprout legado não funciona mais.
+> **NU7 foi ativada na Mainnet em 6 de novembro de 2026 (UTC), no bloco 3,543,405.** Ela não permite transações da versão 4 ([ZIP 2003](https://zips.z.cash/zip-2003)), e os fundos Sprout só podem ser gastos em transações da versão 4; por isso, o caminho de migração para sair do pool Sprout legado não funciona mais.
 >
-> **Sprout agora está congelado no gelo.** As ferramentas existentes não conseguem mais mover fundos de Sprout para Sapling, endereços transparentes ou qualquer outro destino. ZIP 2003 não queima fundos de Sprout e deixa aberta a possibilidade de um método de recuperação futuro, mas nenhum está planejado no momento. Se você tem chaves de Sprout, mantenha-as em segurança.
+> **Sprout agora está congelado no gelo.** As ferramentas existentes não conseguem mais mover fundos Sprout para Sapling, endereços transparentes ou qualquer outro destino. ZIP 2003 não queima fundos Sprout e mantém aberta a possibilidade de um método de recuperação futuro, mas nenhum está planejado atualmente. Se você tem chaves Sprout, mantenha-as em segurança.
 
-O caminho de recuperação adequado depende do que você ainda tem e de onde os fundos estão. Frases semente, chaves de gastos, chaves de visualização e arquivos de carteira não são intercambiáveis. Uma frase semente pode derivar chaves de carteira para muitas carteiras, mas não substitui todas as chaves ou arquivos de carteira legados. Uma chave de visualização pode revelar atividades blindadas, mas não pode autorizar um gasto.
+O caminho de recuperação adequado depende do que você ainda tem e de onde os fundos estão. Frases semente, chaves de gastos, chaves de visualização e arquivos de carteira não são intercambiáveis. Uma frase semente pode derivar chaves de carteira para muitas carteiras, mas não substitui todas as chaves legadas ou arquivos de carteira. Uma chave de visualização pode revelar atividade blindada, mas não pode autorizar um gasto.
 
 ## Segurança e responsabilidade
 
-É fundamental que os usuários entendam os riscos envolvidos ao lidar com chaves privadas e mantenham essas chaves protegidas contra acesso não autorizado. A segurança dos fundos depende da responsabilidade do usuário de proteger suas chaves privadas. A recuperação depende de você ter a autorização de gastos correta e de haver um caminho compatível no momento para o pool que contém os fundos. Mantenha o material de recuperação em sigilo e nunca compartilhe frases semente, chaves de gastos ou arquivos de carteira com alguém em quem você não confia.
+É fundamental que os usuários entendam os riscos envolvidos no uso de chaves privadas e mantenham essas chaves protegidas contra acesso não autorizado. A segurança dos fundos depende da responsabilidade do usuário de proteger suas chaves privadas. A recuperação depende de você ter a autoridade de gastos correta e um caminho atualmente compatível com o pool que contém os fundos. Mantenha o material de recuperação em sigilo e nunca compartilhe frases semente, chaves de gastos ou arquivos de carteira com alguém em quem você não confia.
 
 ## Comece pelo que você tem
 
-> **Antes de começar:** primeiro determine **o que você está recuperando e qual material de recuperação ainda tem**. Uma seed de carteira atual ou uma chave de gastos compatível que não seja de Sprout talvez só precise de uma restauração normal. Materiais mais antigos — como uma seed de Zecwallet Lite, uma `wallet.dat` legada ou uma chave de gastos Sapling ou Sprout independente — podem precisar de um caminho de recuperação específico.
+> **Antes de começar:** primeiro determine **o que você está recuperando e qual material de recuperação ainda tem**. Uma frase semente de carteira atual ou uma chave de gastos compatível que não seja Sprout talvez só exija uma restauração normal. Materiais mais antigos — como uma frase semente Zecwallet Lite, uma `wallet.dat` legada ou uma chave de gastos Sapling ou Sprout independente — podem exigir um caminho de recuperação específico.
 >
-> Se você acha que os fundos estão em **Sprout**, confirme que ainda tem autorização de gastos antes de dedicar tempo à recuperação. Um endereço de `zc...` ou apenas material de visualização não é suficiente para movimentar os fundos.
+> Se você acha que os fundos estão em **Sprout**, confirme que ainda tem autoridade de gastos antes de dedicar tempo à recuperação. Um endereço `zc...` ou apenas material de visualização não basta para mover os fundos.
 >
-> **YWallet não oferece mais suporte a Zcash após Ironwood.** Use **Zkool** para restaurações comuns que não sejam de Sprout, usando seeds e chaves compatíveis. Use **Argos** para recuperação de Zecwallet Lite, arquivos de carteira legados e chaves de gastos Sapling/Sprout independentes. Para Sprout, Argos é o primeiro caminho a tentar; o guia completo de referência explica a alternativa com sidecar legado.
+> **YWallet não oferece mais suporte a Zcash após Ironwood.** Use **Zkool** para restaurações comuns de fundos que não sejam Sprout a partir de frases semente e chaves compatíveis. Use Argos 2.0.0 ou posterior para recuperar Zecwallet Lite, arquivos de carteira legados e chaves de gastos Sapling independentes. Não é possível mover fundos Sprout desde NU7 (veja a observação acima); Argos ainda identifica registros Sprout em um arquivo de carteira, mas não os examina nem gasta mais.
 >
 > Use a tabela abaixo com base **no que você realmente tem**, não na ferramenta de recuperação de que se lembra.
 
 | Você tem | Comece aqui |
 | --- | --- |
-| Uma frase semente ou uma **chave de gastos compatível que não seja de Sprout** de uma carteira atual ou mantida recentemente, incluindo material YWallet Zcash antigo | [Zkool](#fund-recovery-with-zkool) |
-| Apenas uma **chave de visualização** | Zkool pode importar chaves de visualização compatíveis para acesso somente leitura, mas uma chave de visualização não pode autorizar gastos para recuperação. Encontre a frase semente ou a chave de gastos correspondente. |
-| Uma seed de 24 palavras de **Zecwallet Lite** | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| Uma Zecwallet Lite ou zcashd `wallet.dat`, ou uma chave de gastos Sapling / Sprout independente | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Em 18 de setembro de 2026, a versão v1.3.0 é a atual e recomendada; use a versão v1.2.0 ou posterior para recuperação de `wallet.dat` e Sprout. |
-| Material de Sprout que Argos não consegue processar, ou uma recuperação em que você quer controlar os componentes legados | Use o caminho de sidecar legado no [guia completo de referência](/research/zec-pool-migration/view). |
-| Nenhuma seed ou chave de gastos funcional, mas um dispositivo bloqueado, uma senha esquecida ou um disco com falha | [Recuperação profissional](#professional-recovery-when-you-do-not-have-the-seed). Nunca envie uma seed ou chave de gastos funcional a alguém que entre em contato com você sem ser solicitado. |
+| Uma frase semente ou uma **chave de gastos que não seja Sprout** compatível, de uma carteira atual ou mantida recentemente, incluindo material antigo YWallet Zcash | [Zkool](#fund-recovery-with-zkool) |
+| Apenas uma **chave de visualização** | Zkool pode importar chaves de visualização compatíveis para acesso somente de leitura, mas uma chave de visualização não pode autorizar gastos durante a recuperação. Encontre a frase semente ou a chave de gastos correspondente. |
+| Uma frase semente de 24 palavras **Zecwallet Lite** | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
+| Um Zecwallet Lite ou zcashd `wallet.dat`, ou uma chave de gastos Sapling independente | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Use [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 de novembro de 2026) ou posterior: essa é a versão NU7, e a equipe Argos pede que usuários da versão 1.6.1 ou anterior atualizem antes de fazer qualquer nova varredura. |
+| Material Sprout (um saldo `zc...` em um `wallet.dat` ou uma chave de gastos Sprout) | Nenhuma ferramenta consegue movê-lo desde NU7; veja a observação no início desta página. Mantenha-o em segurança. O caminho legado do sidecar no [guia completo](/research/zec-pool-migration/view) não funciona mais na Mainnet. |
+| Nenhuma frase semente ou chave de gastos funcional, mas tem um dispositivo bloqueado, uma senha esquecida ou um disco com falha | [Recuperação profissional](#professional-recovery-when-you-do-not-have-the-seed). Nunca envie uma frase semente ou chave de gastos funcional a alguém que entre em contato com você sem ser solicitado. |
 
 ## Fundos blindados legados: Sprout, Sapling e Orchard
 
-Pode ser necessário migrar ZEC blindadas antigas durante a recuperação. O caminho depende de qual pool blindado contém os fundos no momento.
+Fundos blindados ZEC mais antigos talvez precisem ser migrados como parte da recuperação. O caminho depende de qual pool blindado contém os fundos atualmente.
 
 ### Qual caminho usar para cada pool
 
 | Seus fundos estão em | Caminho de migração | O que fazer |
 | --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** | Se você tem `wallet.dat` ou uma chave de gastos Sprout independente, tente primeiro o caminho de recuperação atual de Argos. Se Argos não for adequado, use o caminho de sidecar legado descrito no guia completo de referência. Sprout precisa chegar primeiro a Sapling e, depois, seguir para Ironwood. Desde a ativação de NU7 (bloco 3,543,405), os fundos de Sprout não podem ser movimentados na Mainnet; veja a observação acima. |
-| **Sapling** | **Sapling → Ironwood** | Não é necessário um ambiente de recuperação de Sprout. Use uma carteira atual que consiga recuperar ou gastar sua conta Sapling específica e construir transações de Ironwood. O suporte a Ironwood, por si só, não comprova suporte à recuperação de Sapling legado. |
-| **Orchard** | **Orchard → Ironwood** | Orchard serve apenas para saída. Use o fluxo de migração integrado de Orchard para Ironwood de uma carteira atual compatível. Veja [Fundos recuperados e o pool Ironwood](#recovered-funds-and-the-ironwood-pool). |
+| **Sprout** | **Sprout → Sapling → Ironwood** (não é mais possível) | Desde que NU7 foi ativada (bloco 3,543,405), não é possível mover fundos Sprout na Mainnet; veja a observação acima. Mantenha em segurança sua chave de gastos `wallet.dat` ou Sprout. Argos 2.0.0 removeu o exame e os gastos de Sprout, e o caminho legado do sidecar depende das transações da versão 4 que NU7 não permite. |
+| **Sapling** | **Sapling → Ironwood** | Não é necessário um ambiente de recuperação Sprout. Use uma carteira atual que consiga recuperar ou gastar na sua conta Sapling específica e criar transações Ironwood. O suporte a Ironwood por si só não comprova suporte à recuperação de fundos Sapling legados. |
+| **Orchard** | **Orchard → Ironwood** | Orchard só permite saídas. Use o fluxo de migração de Orchard para Ironwood integrado a uma carteira atual compatível. Veja [Fundos recuperados e o pool Ironwood](#recovered-funds-and-the-ironwood-pool). |
 
 ### Fluxo de decisão com cinco perguntas
 
-1. **É Sprout?** Uma frase semente, por si só, indica um caminho de recuperação da era Sapling/Orchard, não Sprout. Um endereço `zc...` ou uma carteira restaurada que informe um saldo de Sprout indica Sprout.
-2. **Que material de recuperação você tem?** Procure `wallet.dat`, o computador antigo ou o diretório de dados, um backup de `z_exportwallet` ou uma chave de gastos Sprout exportada. Um endereço de `zc...`, por si só, não é suficiente.
-3. **Argos ou o sidecar legado?** Se você tem `wallet.dat` ou uma chave de gastos Sprout independente e só quer retirar os fundos, tente primeiro [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Use o caminho de sidecar legado descrito no guia completo de referência se Argos não conseguir processar o material ou se você quiser controlar toda a estrutura de recuperação.
-4. **Você já tem um diretório de dados zcashd sincronizado e sem poda?** Isso só importa para o caminho de sidecar legado. Copie os dados existentes do nó somente após um desligamento limpo; caso contrário, o guia de referência explica as opções de snapshot ou de começar do zero.
-5. **Para onde vão os fundos?** **Ironwood.** Sprout passa primeiro por Sapling porque não existe uma única transação direta de Sprout para Ironwood. Não pare em Sapling.
+1. **É Sprout?** Uma frase semente, por si só, indica um caminho de recuperação posterior da era Sapling/Orchard, não Sprout. Um endereço `zc...` ou uma carteira restaurada que mostre um saldo Sprout aponta para Sprout.
+2. **Qual material de recuperação você tem?** Procure `wallet.dat`, o computador antigo ou o diretório de dados, um backup `z_exportwallet` ou uma chave de gastos Sprout exportada. Um endereço `zc...`, por si só, não basta.
+3. **Argos ou o sidecar legado?** Para Sprout, nenhum dos dois funciona desde NU7: mantenha as chaves e pare por aqui. Para fundos transparentes, Sapling ou Orchard em um `wallet.dat`, uma frase semente ou arquivo Zecwallet Lite, ou uma chave de gastos Sapling independente, use [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 ou posterior.
+4. **Você já tem um diretório de dados zcashd sincronizado e sem poda?** Isso só importa para o caminho legado do sidecar. Copie os dados existentes do nó somente depois de desligá-lo corretamente; caso contrário, o guia completo explica as opções com snapshot ou a partir do zero.
+5. **Para onde os fundos vão?** **Ironwood.** Sprout passa primeiro por Sapling, porque não há uma única transação direta de Sprout para Ironwood. Não pare em Sapling.
 
 ### Guia completo de migração do pool ZEC
 
@@ -59,148 +59,146 @@ Para consultar a referência completa de migração, incluindo caminhos detalhad
 
 ## Recuperação de fundos com Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2/releases) é o sucessor mantido do Zcash para o YWallet, do mesmo desenvolvedor. Ele oferece caminhos de recuperação transparentes e modernos para carteiras blindadas, incluindo chaves Sapling legadas, mas **não Sprout**.
+[Zkool](https://github.com/hhanh00/zkool2/releases) é o sucessor Zcash mantido de YWallet, do mesmo desenvolvedor. Ele oferece suporte a caminhos de recuperação transparentes e blindados modernos, incluindo chaves Sapling legadas, mas **não a Sprout**.
 
-Este guia aborda duas situações:
+Este conteúdo aborda duas situações:
 
-1. **Restaurar uma conta** usando uma frase semente, chave privada ou chave de visualização
-2. **Retirar fundos** de uma carteira que só ofereceu suporte a endereços transparentes
+1. **Restaurar uma conta** a partir de uma frase semente, chave privada ou chave de visualização
+2. **Transferir todos os fundos** de uma carteira que só ofereceu suporte a endereços transparentes
 
 ### 1) Restaurar uma conta
 
-1. Instale Zkool pela [página de versões](https://github.com/hhanh00/zkool2/releases) e abra o aplicativo
-2. Na **Account Manager** (página principal), toque no botão **+** para acessar a tela **New Account**
-3. Informe um **Account Name** para identificar esta conta
-4. Ative **Restore Account?**. Isso mostra os campos de chave e altura de nascimento
-5. Cole sua chave em **Key (Seed Phrase, Private Key, or Viewing Key)**. Zkool aceita frases semente, chaves secretas de Sapling, chaves estendidas transparentes e chaves de visualização compatíveis. Uma chave de visualização é somente leitura e não pode autorizar um gasto.
-6. Informe uma **Birth Height** para uma conta antiga. Zkool não verifica blocos anteriores a essa altura, então escolha uma altura anterior à primeira atividade da carteira se não tiver certeza. Se a altura de nascimento for muito recente, transações reais podem parecer ausentes.
+1. Instale Zkool pela [página de versões](https://github.com/hhanh00/zkool2/releases) e abra-o
+2. Na **Account Manager** (página principal), toque no botão **+** para abrir a tela **New Account**
+3. Insira um **Account Name** para identificar esta conta
+4. Ative **Restore Account?**. Isso mostra os campos de chave e altura inicial
+5. Cole sua chave em **Key (Seed Phrase, Private Key, or Viewing Key)**. Zkool aceita frases semente, chaves secretas Sapling, chaves estendidas transparentes e chaves de visualização compatíveis. Uma chave de visualização é somente para leitura e não pode autorizar um gasto.
+6. Informe uma **Birth Height** para uma conta antiga. Zkool não examina blocos anteriores a essa altura; se não tiver certeza, escolha uma altura anterior à primeira atividade da carteira. Uma altura inicial muito recente pode fazer transações reais parecerem ausentes.
 
 ![Zkool New Account screen with Restore Account and Advanced Options both turned on](/content-images/zkool-restore-account-60b1d2777e.webp)
 
 7. Salve a conta e sincronize-a
 
-### Restaurar uma seed de outra carteira
+### Restaurar uma frase semente de outra carteira
 
-Se a seed veio de uma carteira que segue ZIP 316 — incluindo ZODL (anteriormente Zashi), Zingo ou zcashd — ative **Advanced Options** e habilite **Use Internal Change** antes de salvar.
+Se a frase semente veio de uma carteira que segue ZIP 316 — incluindo ZODL (anteriormente Zashi), Zingo ou zcashd — ative **Advanced Options** e habilite **Use Internal Change** antes de salvar.
 
-ZIP 316 usa um endereço interno/de troco separado. Restaurar uma dessas contas sem **Use Internal Change** pode fazer com que valores de troco pareçam ausentes, mesmo que os fundos ainda existam.
+ZIP 316 usa um endereço interno/de troco separado. Restaurar uma dessas contas sem ativar **Use Internal Change** pode fazer com que os valores de troco pareçam ausentes, embora os fundos ainda existam.
 
 Há mais dois campos em **Advanced Options**:
 
 - **Extra Passphrase (optional)**, somente se a carteira original usava uma
-- **Account Index**, se a carteira original tinha várias contas derivadas de uma seed. Os fundos podem estar em outro índice
+- **Account Index**, se a carteira original mantinha várias contas em uma única frase semente. Os fundos podem estar em outro índice
 
-> **Esses dois campos só aparecem quando há uma frase semente válida no campo Key.** Se o campo estiver vazio ou contiver uma chave privada ou de visualização, Zkool mostra apenas **Use Internal Change** e **H/W Ledger**. Cole a seed primeiro e abra Advanced Options em seguida.
+> **Esses dois campos só aparecem quando há uma frase semente válida no campo Key.** Se o campo estiver vazio ou contiver uma chave privada ou de visualização, Zkool mostra apenas **Use Internal Change** e **H/W Ledger**. Cole primeiro a frase semente e depois abra Advanced Options.
 
-### 2) Retirar fundos de uma carteira somente transparente
+### 2) Transferir fundos de uma carteira somente transparente
 
-Se a carteira ou conta antiga continha apenas **ZEC transparentes**, restaure a conta primeiro, encontre todos os endereços transparentes usados e, depois, mova os fundos para um destino blindado atual sob seu controle. Não presuma que uma marca de carteira antiga sempre foi somente transparente; alguns produtos adicionaram suporte a fundos blindados em versões posteriores.
+Se a carteira ou conta antiga só tinha **ZEC transparentes**, restaure a conta primeiro, encontre todos os endereços transparentes usados e depois transfira os fundos para um destino blindado atual que você controla. Não presuma que uma marca antiga de carteira sempre foi somente transparente; alguns produtos adicionaram suporte a fundos blindados em versões posteriores.
 
-1. Restaure a conta usando as etapas acima
+1. Restaure a conta seguindo as etapas acima
 2. Abra a conta e acesse a página **Receive Funds**
-3. Toque na lupa na barra superior (**Find other transparent addresses**). Carteiras que alternam endereços, como Ledger e Exodus, geram muitos endereços transparentes a partir de uma seed, e essa opção encontra os que têm fundos
-4. **Redefina e sincronize a conta depois.** Os saldos dos endereços recém-encontrados só aparecem na próxima verificação; se você pular esta etapa, parecerá que a retirada não encontrou nada
-5. Acesse a página **Send**. Ao lado do saldo, você encontrará três botões com ícones. Eles não têm rótulos, então passe o cursor ou mantenha o toque para ver os nomes:
-   - **Shield One** (escudo contornado) movimenta um endereço transparente por vez
-   - **Shield All** (escudo preenchido) movimenta tudo de todos os endereços transparentes de uma vez
+3. Toque na lupa na barra superior (**Find other transparent addresses**). Carteiras que alternam endereços, como Ledger e Exodus, geram muitos endereços transparentes a partir de uma frase semente, e essa opção encontra aqueles que contêm fundos
+4. **Redefina e sincronize a conta depois.** Os saldos dos endereços recém-encontrados só aparecem na próxima varredura; se você pular esta etapa, parecerá que a transferência não encontrou nada
+5. Acesse a página **Send**. Ao lado do saldo, você verá três botões com ícones. Eles não têm rótulos de texto, então passe o cursor ou pressione e segure para ver os nomes:
+   - **Shield One** (escudo contornado) move um endereço transparente por vez
+   - **Shield All** (escudo sólido) move tudo de todos os endereços transparentes de uma só vez
    - **Unshield All** (cadeado aberto) faz o caminho inverso, para um endereço transparente
 
-> **Shield One é a opção mais privada.** Blindar vários endereços em uma única transação os vincula publicamente como pertencentes à mesma pessoa. Zkool alerta sobre isso antes de executar Shield All.
+> **Shield One é a opção mais privada.** Blindar vários endereços em uma transação os vincula publicamente como pertencentes à mesma pessoa. Zkool avisa sobre isso antes de executar Shield All.
 
-6. Confira a transação e envie-a
+6. Revise a transação e envie-a
 
-Unshield All é útil ao retirar fundos para uma corretora que só aceita endereços transparentes. Os botões de blindagem só aparecem se a conta tiver um endereço blindado, e Unshield All só aparece se ela tiver um transparente.
+Unshield All é útil ao sacar para uma corretora que só aceita endereços transparentes. Os botões de blindagem só aparecem se a conta tiver um endereço blindado, e Unshield All só aparece se ela tiver um endereço transparente.
 
 ## Zecwallet Lite e recuperação de carteiras legadas com Argos
 
-[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) não é mais mantido e seu repositório está arquivado. A derivação de seed dele é diferente da estrutura usada pelas carteiras atuais, então importar a mesma frase em uma carteira moderna pode deixar de encontrar fundos mantidos em endereços derivados adicionais de Zecwallet Lite. [Argos](https://argos.sovright.com), de Sovright, é um ambiente de recuperação para computador desenvolvido para este e outros casos de recuperação legada.
+[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) não é mais mantida e seu repositório está arquivado. A derivação de frases semente difere da estrutura usada pelas carteiras atuais, então importar a mesma frase para uma carteira moderna pode não encontrar fundos mantidos em endereços derivados adicionais de Zecwallet Lite. [Argos](https://argos.sovright.com), da Sovright, é um ambiente de recuperação para desktop criado para este e outros casos de recuperação legada.
 
-Argos lê seeds e arquivos de carteira de Zecwallet Lite, zcashd `wallet.dat`, chaves de gastos estendidas Sapling independentes e material de gastos de Sprout. Para Sprout, uma seed de Zecwallet Lite, por si só, não é suficiente, pois essas chaves foram geradas separadamente. Argos é uma ferramenta de recuperação, não uma carteira para uso diário: inspecione o material de origem localmente, faça a verificação e depois retire os fundos para uma carteira mantida sob seu controle.
+Argos lê frases semente e arquivos de carteira Zecwallet Lite, zcashd `wallet.dat` e chaves de gastos estendidas Sapling independentes, e recupera fundos transparentes, Sapling e Orchard a partir deles. Desde a versão 2.0.0, não examina nem gasta mais Sprout: quando um arquivo de carteira contém registros Sprout, Argos os identifica, explica a restrição de NU7 e recupera as outras chaves. Argos é uma ferramenta de recuperação, não uma carteira para uso diário: examine o material de origem localmente, faça a varredura e depois transfira os fundos para uma carteira mantida que você controla.
 
-Least Authority [auditou](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) a ferramenta. A recuperação em si é gratuita. Durante a retirada, você pode optar por fazer uma doação a Sovright.
+Least Authority [auditou](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) a ferramenta. A recuperação em si é gratuita. Uma doação opcional para Sovright pode aparecer durante a transferência.
 
-> **Nunca digite uma seed em um site.** O site Argos serve apenas para baixar o aplicativo e consultar o [guia do usuário](https://argos.sovright.com/guide.html). As chaves permanecem no aplicativo para computador assinado. A validação é feita localmente usando a soma de verificação BIP-39. O campo da seed é limpo assim que a verificação começa. Qualquer pessoa que envie uma mensagem pedindo essa seed "para ajudar a recuperar seus fundos" está tentando aplicar um golpe.
+> **Nunca digite uma frase semente em um site.** O site Argos serve apenas para baixar o aplicativo e consultar o [guia do usuário](https://argos.sovright.com/guide.html). As chaves ficam no aplicativo de desktop assinado. A validação é feita localmente, usando a soma de verificação BIP-39. O campo da frase semente é limpo quando a varredura começa. Qualquer pessoa que enviar uma mensagem pedindo essa frase "para ajudar a recuperar seus fundos" está tentando aplicar um golpe.
 
 ### Antes de abrir Argos
 
-1. Baixe o aplicativo para computador pelo [site oficial do Argos](https://argos.sovright.com) ou pela página de versões de [GitHub](https://github.com/sovright/argos/releases). Verifique as somas de verificação ou assinaturas quando forem publicadas.
-2. Use a versão atual de Argos. Em 18 de setembro de 2026, a versão **v1.3.0** é a atual e recomendada. Use a versão **v1.2.0 ou posterior para recuperação de `wallet.dat` e Sprout**. Versões anteriores à 1.1.0 ainda podem fazer a verificação, mas criam retiradas seguindo as regras anteriores a Ironwood, que a rede rejeita; atualize e tente novamente.
-3. Trabalhe em uma máquina confiável. Prefira a criptografia completa do disco. Não compartilhe a tela enquanto uma seed, frase secreta ou chave de gastos estiver visível.
-4. Tenha pronto um Unified Address de destino de uma carteira mantida sob seu controle, como [ZODL](https://zodl.com/). Confirme o endereço nessa carteira antes de colá-lo em Argos.
+1. Baixe o aplicativo para desktop pelo [site oficial do Argos](https://argos.sovright.com) ou pela [página de versões do GitHub](https://github.com/sovright/argos/releases). Verifique as somas de verificação ou assinaturas quando forem publicadas.
+2. Use **Argos 2.0.0 ou posterior**. A versão [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 de novembro de 2026) atualiza o cronograma de consenso para NU7, incluindo a seleção de ramificação da transação, a expiração e os limites de ações blindadas, além de dividir transferências grandes em lotes. Usuários da versão 1.6.1 ou anterior devem atualizar antes de fazer qualquer nova transferência. Se uma recuperação foi interrompida em uma versão mais antiga, mantenha a carteira original e os dados de recuperação antigos: a atualização não torna válidas as transações antigas assinadas. Confira o status salvo da transação, faça uma nova varredura e revise a proposta antes de tentar transferir os fundos novamente.
+3. Trabalhe em uma máquina confiável. Prefira a criptografia de disco completo. Não compartilhe a tela enquanto uma frase semente, senha ou chave de gastos estiver visível.
+4. Tenha à mão um Unified Address de destino de uma carteira mantida que você controla, como [ZODL](https://zodl.com/). Confirme o endereço nessa carteira antes de colá-lo em Argos.
 
-### Recuperação de seed
+### Recuperação com frase semente
 
-1. Abra Argos e escolha **I have my 24-word seed phrase**. A recuperação de uma seed não precisa de um arquivo de carteira.
-2. Cole a frase e clique em **Validate seed**. Se aparecer uma mensagem de que a seed é válida, continue.
-3. Informe a **altura do bloco de nascimento** ou a estimativa mais próxima de quando a carteira foi criada. Uma altura anterior é mais lenta, mas mais segura do que uma estimativa recente demais.
-4. Nos controles do servidor, use a configuração predefinida do servidor atual ou informe URLs de lightwalletd. As URLs separadas por vírgulas são tentadas na ordem indicada. Exemplos públicos:
+1. Abra Argos e escolha **I have my 24-word seed phrase**. Não é necessário ter um arquivo de carteira para recuperar fundos com uma frase semente.
+2. Cole a frase e clique em **Validate seed**. Se aparecer uma mensagem de que a frase semente é válida, continue.
+3. Informe a **altura do bloco de referência** ou a estimativa mais próxima de quando a carteira foi criada. Uma altura anterior torna o processo mais lento, mas é mais seguro do que estimar uma altura muito recente.
+4. Nos controles do servidor, use a predefinição do servidor atual ou informe os URLs lightwalletd. Os URLs separados por vírgulas são testados na ordem indicada. Exemplos públicos:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
 5. Cole o Unified Address de destino.
-6. Clique em **start scan**. Isso pode levar minutos ou dias, dependendo da altura de nascimento. Você pode sair e reabrir o mesmo ambiente de trabalho; a verificação será retomada.
-7. Quando a verificação terminar, confira os saldos, a estimativa de taxas e o destino; depois, clique em **sweep**.
+6. Clique em **start scan**. A varredura pode levar minutos ou dias, dependendo da altura de referência. Você pode sair e abrir o mesmo ambiente novamente; a varredura será retomada.
+7. Quando a varredura terminar, confira os saldos, a estimativa da taxa e o destino; depois, clique em **sweep**.
 
-Enviar uma retirada para a rede é irreversível. Mantenha o arquivo de carteira original até que todos os pools relevantes tenham sido esvaziados e a carteira de destino mostre os fundos esperados. Quando a recuperação estiver concluída, deixe de usar os segredos legados em novas atividades.
+A transmissão de uma transferência é irreversível. Mantenha o arquivo de carteira original até que todos os pools relevantes tenham sido transferidos e a carteira de destino mostre os fundos esperados. Quando a recuperação estiver concluída, deixe de usar os segredos legados em novas atividades.
 
 ### Arquivos de carteira e chaves independentes
 
-Na tela de boas-vindas, **I have a wallet file** abrange um arquivo Zecwallet Lite, um zcashd `wallet.dat` ou chaves de gastos estendidas Sapling independentes. A recuperação de chaves de gastos Sprout independentes é feita pelo caminho/CLI de recuperação de Argos Sprout.
+Na tela de boas-vindas, a opção **I have a wallet file** abrange um arquivo Zecwallet Lite, um zcashd `wallet.dat` ou chaves de gastos estendidas Sapling independentes. Não é mais possível transferir fundos com chaves de gastos Sprout independentes (veja as [Sprout observações](#sprout-notes)).
 
-Argos lê arquivos de carteira sem modificá-los. Se a carteira estiver criptografada, informe a frase secreta quando solicitado; ela é usada na memória e não é gravada no disco. Confira a quantidade de chaves transparentes, Sapling e Sprout antes de iniciar a verificação.
+Argos lê arquivos de carteira sem modificá-los. Se a carteira estiver criptografada, informe a senha quando solicitado; ela é usada na memória e não é gravada no disco. Confira as quantidades de chaves transparentes, Sapling e Sprout antes de iniciar uma varredura.
 
-Chaves de visualização não são aceitas para retirar fundos porque não podem autorizar gastos.
+Não é possível usar chaves de visualização para transferir fundos, pois elas não autorizam gastos.
 
 ### Observações sobre Sprout
 
-Uma seed de Zecwallet Lite não deriva chaves de Sprout. Essas chaves foram geradas separadamente. Recupere Sprout de um zcashd `wallet.dat` ou de uma chave de gastos independente no CLI.
+Argos 1.x podia examinar notes Sprout e transferi-las para Sapling. NU7 não permite transações da versão 4, o único formato que pode gastar fundos Sprout, então [Argos 2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) removeu o exame e os gastos de Sprout. A importação de carteira ainda identifica registros Sprout e explica a restrição enquanto recupera as chaves compatíveis.
 
-Se o arquivo já tiver dados de note gastáveis e uma testemunha em cache, Argos pode oferecer **Retirar fundos de Sprout** sem verificar a chain. Caso contrário, pode executar uma verificação retomável de todos os blocos pela rede P2P. Essa verificação é grande e lenta. O ponto de verificação gravado permite gastos, então proteja-o como protegeria a carteira original.
-
-O valor de Sprout só pode chegar a Sapling. Depois que os fundos de Sapling forem confirmados e estiverem disponíveis para gastos, mova-os para **Ironwood** usando uma carteira atual que ofereça suporte à conta recuperada de Sapling. Não pare em Sapling.
+Se você tem fundos Sprout, mantenha o `wallet.dat`, a chave de gastos Sprout e qualquer checkpoint capaz de gastar que uma versão antiga de Argos tenha gravado. ZIP 2003 não queima fundos Sprout e mantém possível um método de recuperação futuro, embora nenhum esteja planejado.
 
 ## Fundos recuperados e o pool Ironwood
 
-Desde que a atualização Ironwood (NU6.3) foi ativada em 28 de julho de 2026, o pool Orchard permite apenas gastos. Nenhum valor novo pode entrar nele, e o valor existente sai pela catraca para Ironwood.
+Desde que a atualização Ironwood (NU6.3) foi ativada em 28 jul 2026, o pool Orchard permite apenas gastos. Nenhum valor novo pode entrar nele, e o valor existente sai pela catraca para Ironwood.
 
-Se seus fundos recuperados estiverem em Orchard, mova-os para Ironwood usando o **fluxo de migração integrado de uma carteira atual**. Orchard serve apenas para saída após NU6.3.
+Se seus fundos recuperados estiverem em Orchard, mova-os para Ironwood usando o **fluxo de migração integrado de uma carteira atual**. Orchard permite apenas saídas desde NU6.3.
 
-Zkool 6.37.0 é a versão atual em 12 de novembro de 2026 e oferece suporte a Ironwood. Use a versão 6.35.0 ou posterior: versões anteriores não conhecem a altura de ativação de NU7 na Mainnet (bloco 3,543,405), então criam transações pelas regras anteriores a NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Seu projeto de migração prioriza a privacidade, mas não equivale a declarar conformidade com ZIP 318. Outras carteiras atuais podem usar uma migração em etapas no estilo ZIP 318. Siga a tela de migração atual da carteira instalada e as notas da versão, em vez de inventar um valor ou cronograma manual.
+Zkool 6.37.0 é a versão atual em 12 nov 2026 e oferece suporte a Ironwood. Use a versão 6.35.0 ou posterior: versões anteriores não conhecem a altura de ativação do Mainnet de NU7 (bloco 3.543.405), então criam transações de acordo com as regras anteriores a NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Seu projeto de migração prioriza a privacidade, mas não equivale a declarar conformidade com ZIP 318. Outras carteiras atuais podem usar uma migração em etapas no estilo ZIP 318. Siga a tela de migração e as notas de versão atuais da carteira instalada, em vez de inventar um valor ou cronograma manual.
 
-Uma migração em etapas pode usar várias transações, então o total das taxas pode ser maior do que em uma transferência única.
+Uma migração em etapas pode usar várias transações, então a taxa total pode ser maior que a de uma transferência única.
 
-> **Os valores da migração são públicos.** Quando o valor atravessa a catraca, a quantia e a altura do bloco ficam visíveis on-chain, embora o remetente e o destinatário continuem blindados. Use a política de migração privada/em etapas integrada à carteira quando a privacidade for importante e, quando apropriado, use privacidade no nível da rede, como Tor ou outra camada de privacidade confiável. A privacidade de rede pode ocultar o vínculo com seu endereço IP; ela não oculta o valor público que atravessa a catraca.
+> **Os valores da migração são públicos.** Quando o valor cruza a catraca, o valor e a altura do bloco ficam visíveis on-chain, embora o remetente e o destinatário permaneçam blindados. Quando a privacidade for importante, use a política de migração privada/em etapas integrada à carteira e, quando apropriado, use privacidade no nível da rede, como Tor ou outra camada de privacidade confiável. A privacidade da rede pode ocultar o vínculo com seu IP; ela não oculta o valor público que cruza a catraca.
 
 ## Recuperação avançada com ZExCavator
 
-[ZExCavator](https://github.com/zingolabs/zexcavator) é um projeto de recuperação de Zingo Labs **em desenvolvimento**, atualmente focado em arquivos de carteira de Zecwallet Lite e na migração de formatos de carteira. O README atualmente orienta usuários que querem recuperar fundos a usar a opção de exportação **Zingolib**, enquanto o suporte mais completo a ZeWIF continua em desenvolvimento.
+[ZExCavator](https://github.com/zingolabs/zexcavator) é um projeto de recuperação Zingo Labs **em desenvolvimento**, atualmente focado em arquivos de carteira Zecwallet Lite e na migração de formatos de carteira. O README atualmente orienta quem precisa recuperar fundos a usar a opção de exportação **Zingolib**, enquanto o suporte mais completo ao ZeWIF ainda está em desenvolvimento.
 
-Considere-o uma ferramenta avançada para casos específicos, não o caminho padrão de recuperação. Para seeds comuns de Zecwallet Lite, arquivos de carteira, zcashd `wallet.dat` e chaves de gastos independentes compatíveis, tente Argos primeiro. Confira em uma carteira mantida tudo o que for recuperado por ZExCavator antes de confiar nos resultados.
+Considere essa ferramenta uma opção avançada para casos específicos, em vez do caminho padrão de recuperação. Para seeds Zecwallet Lite comuns, arquivos de carteira, zcashd `wallet.dat` e chaves de gastos independentes compatíveis, tente primeiro Argos. Verifique tudo o que recuperar com ZExCavator em uma carteira mantida antes de confiar nesses dados.
 
-## Recuperação profissional se você não tem a seed
+## Recuperação profissional quando você não tem a seed
 
-Se a seed ou a chave foi perdida, não é possível iniciar uma restauração feita por você. Algumas pessoas nessa situação recorrem a uma empresa especializada em recuperação para senhas esquecidas, falhas de hardware ou discos ilegíveis.
+Se a seed ou a chave foi perdida, não é possível iniciar uma restauração hospedada por você. Algumas pessoas nessa situação recorrem a uma empresa profissional de recuperação para lidar com senhas esquecidas, falhas de hardware ou discos ilegíveis.
 
-Esse caminho não é o mesmo que restaurar uma seed que você ainda tem. Não entregue uma seed funcional a alguém que se ofereça para "recuperá-la" para você. Golpes que usam esse serviço são comuns.
+Esse caminho não é o mesmo que restaurar uma seed que você ainda tem. Não entregue uma seed válida a ninguém que se ofereça para "recuperá-la" para você. A versão fraudulenta desse serviço é comum.
 
-[Unciphered](https://unciphered.com) é uma empresa que faz esse trabalho internamente e já foi mencionada em publicações como a Wired. Ela oferece serviços gerais de recuperação de criptomoedas, não uma ferramenta específica para Zcash, e cobra pelo trabalho. ZecHub não endossa nenhuma empresa de recuperação. Se você seguir esse caminho, confirme o domínio oficial por conta própria e considere golpista qualquer pessoa que entre em contato primeiro por mensagem direta.
+[Unciphered](https://unciphered.com) é uma empresa que realiza esse trabalho internamente e já foi mencionada em publicações como a Wired. Ela oferece um serviço geral de recuperação de criptomoedas, não uma ferramenta específica para Zcash, e cobra pelo trabalho. ZecHub não endossa nenhuma empresa de recuperação. Se você seguir esse caminho, confirme o domínio oficial por conta própria e presuma que qualquer pessoa que iniciar uma conversa por mensagem direta é golpista.
 
-Se você ainda tem uma seed ou chave de gastos funcional, comece por um caminho de recuperação sob seu controle, como Zkool ou Argos na sua própria máquina.
+Se você ainda tiver uma seed ou chave de gastos válida, comece por um caminho de recuperação hospedado por você, como Zkool ou Argos, no seu próprio computador.
 
 ## YWallet não é mais mantido
 
-YWallet foi a ferramenta de recuperação recomendada nesta página durante muito tempo, e muitos guias antigos ainda a indicam.
+YWallet foi a ferramenta de recuperação recomendada nesta página por muito tempo, e muitos guias antigos ainda a indicam.
 
-O desenvolvedor agora afirma que YWallet não oferece mais suporte a Zcash desde a atualização Ironwood e direciona usuários de Zcash para **Zkool**, o sucessor mantido. Preserve o material antigo de seed/chave de YWallet, mas não comece uma nova migração de Zcash em YWallet.
+O desenvolvedor agora informa que YWallet não oferece mais suporte a Zcash desde a atualização Ironwood e direciona os usuários de Zcash para **Zkool**, o sucessor mantido. Preserve o material antigo de seed/chave de YWallet, mas não inicie uma nova migração de Zcash em YWallet.
 
-Se você já tem material de recuperação de Zcash de YWallet, restaure-o em Zkool usando o caminho compatível de seed/chave acima.
+Se você já tem material de recuperação de Zcash vindo de YWallet, restaure-o em Zkool usando o caminho compatível com seed/chave descrito acima.
 
 ## Páginas relacionadas
 
-- [Carteiras](/using-zcash/wallets) - quais carteiras são mantidas e sua Ironwood prontidão, incluindo Argos
+- [Carteiras](/using-zcash/wallets) - quais carteiras são mantidas e sua prontidão para Ironwood, incluindo Argos
 - [Ironwood](/zcash-tech/ironwood) - o que a atualização mudou e por que os fundos migram
 - [Memorandos](/using-zcash/memos) - como funcionam os memorandos criptografados
-- [Chaves de visualização](/zcash-tech/viewing-keys) - acesso somente para leitura, sem poder de gastar
+- [Chaves de visualização](/zcash-tech/viewing-keys) - acesso somente para leitura, sem poder de gastos
 - [Nós Lightwallet](/zcash-tech/lightwallet-nodes) - endpoints públicos lightwalletd que Argos pode usar
 - [Argos guia do usuário](https://argos.sovright.com/guide.html) - tutorial oficial de Sovright
 - [Naomi Brockwell sobre ferramentas de recuperação](https://x.com/naomibrockwell/status/2079146521405333526) - tutorial de Argos e uma observação sobre recuperação profissional
