@@ -161,6 +161,16 @@ Each miner sends the pool small pieces of finished work called shares. The pool 
 - Pool Type: Pay Per Last N Shares (PPLNS)
 - Pool Fee: 1%
 
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Website: [MineZec](https://minezec.org/)
+- Private Payouts: Lists pools supporting shielded payouts, Unified Addresses (u1), and shielded coinbase rewards
+- Pool Type: Mining Pool Directory / Independent Educational Resource
+- Pool Fee: 0% - 3%
+
 
 ---
 
