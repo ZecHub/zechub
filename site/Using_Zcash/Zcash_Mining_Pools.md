@@ -85,13 +85,13 @@ Each miner sends the pool small pieces of finished work called shares. The pool 
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool Logo" width="200" height="100"/>
 </a>
 
-- Website: [Antpool](https://v3.antpool.com/home)
+- Website: [AntPool](https://v3.antpool.com/home)
 - Private Payouts: No
 - Pool Type: Pay Per Share
 - Pool fee: 3%
