@@ -606,7 +606,7 @@
 ---
 
 ## [ShapeShift](https://shapeshift.com/)
- ![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
+![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
  - Source Code: https://github.com/ShapeShift/web
  - Devices: Mobile | Web
  - Operating System: Android | iOS | Browser
