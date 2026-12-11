@@ -1,153 +1,123 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Self_Custody_Explained_Simply.md" target="_blank">
+<a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Shielded_Zcash_Explained_Simply.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Self-Custody, Explained Simply
+# Shielded Zcash, Explained Simply
 
 ## TL;DR
 
-- **Self-custody** means you hold the keys to your ZEC, with no exchange or company in between.
-- Your **seed phrase**, usually 24 words, *is* your wallet. Your phone is just a window into it.
-- Write down two things: the **seed phrase** and the wallet's **birthday height**. Keep both offline.
-- Nobody can reset your seed. If you lose it and the device too, the funds are gone. If someone else gets it, the funds are theirs.
-- Self-custody alone doesn't make ZEC private. Pick a wallet that **supports shielded ZEC**.
+- On a transparent blockchain, anyone can look up an address, see its balance and follow its money. Shielded Zcash hides the **sender, recipient and amount**, and the network can still check that every payment is valid.
+- Your address tells you which side you are on: `t` is public, `u1` and `zs` are shielded.
+- Shielded ZEC lives in **pools**. Today the main one is **Ironwood**. Orchard is spend-only, and its funds are moving into Ironwood.
+- You don't have to pick a pool. Share a unified address (`u1...`), and your wallet takes care of the rest.
+- ZEC from an exchange often arrives transparent. **Shield it before you spend it.**
+- Fees are small, set per action, and visible to everyone, even in a fully shielded payment.
 
 ---
 
 ## Who is this for
 
-- Anyone moving ZEC off an exchange for the first time
-- New wallet users who have just been shown 24 words and told to "back them up"
-- Anyone choosing between a phone wallet, a hardware wallet and leaving funds on an exchange
+- New ZEC holders who want to know whether their funds are private
+- Anyone who has withdrawn ZEC from an exchange and isn't sure what happened to their privacy
+- Writers and moderators who need one page to link to before sending people on to the deeper pages
 
 <br/>
 
-## Whose keys?
+## What "shielded" means
 
-In early 2019, 115,000 people discovered that their crypto wasn't really theirs.
+Every transaction on a transparent blockchain leaves a public record. Anyone can look up an address, see how much it holds, and trace where its funds came from and where they go next. That record stays public long after the payment is done.
 
-Gerald Cotten, the founder of QuadrigaCX, had died in India. He was reportedly the only person with access to the exchange's cold wallets. When customers tried to withdraw their money, there was a problem: nobody else could get in.
+Zcash gives you a choice. **Transparent** ZEC works like Bitcoin, and anyone with a block explorer can follow it. **Shielded** ZEC hides the sender, the recipient and the amount from public view.
 
-Roughly C$250 million was owed. The wallets were eventually found to be empty, with funds already drained months before his death.
-
-The uncomfortable part wasn't just that an exchange had collapsed. It was that thousands of people had trusted someone else to hold the keys to their money.
-
-Zcash spent ten years making sure nobody can see your money. None of that matters if someone else controls it.
+The network still needs to know two things: the sender really has the funds, and those funds aren't being spent twice. Zcash checks this with [zero-knowledge proofs](/zcash-tech/zk-snarks). Each shielded payment carries a proof that it follows the rules, and the network verifies that proof without seeing what is inside the payment. This privacy doesn't come from a mixer or a third-party service. It is built into the protocol.
 
 <br/>
 
-## What self-custody means
+## Your address tells you which side you are on
 
-When your ZEC sits on an exchange, the exchange holds the keys. You have an account balance and a promise. If the exchange freezes withdrawals, gets hacked or shuts down, your access depends on them.
-
-With self-custody, the keys live in a wallet you control. Nobody can freeze your funds or block a payment.
-
-It also matters for privacy. Exchange balances are usually transparent and tied to your identity, so shielded privacy only begins once your ZEC is in a shielded wallet that you control. See [Shielded Zcash, Explained Simply](/start-here/shielded-zcash-explained-simply).
-
-The trade-off is responsibility. With no company in the middle, there is no "forgot password" button.
-
-<br/>
-
-## Pick your trade-off
-
-Every way of holding ZEC can fail. Know how each one fails before you choose.
-
-| Option | Pros | Cons |
+| Address starts with | What it is | Private? |
 |---|---|---|
-| **Exchange** (custodial) | Easy to buy and sell. Password resets and support | Not self-custody. The exchange can freeze, lose or misuse funds. Usually transparent and tied to your identity |
-| **Hot wallet** (phone or computer app) | Free and quick to set up. Good for everyday shielded payments | Only as safe as the device. Malware, theft or a lost phone without a backup can cost you everything |
-| **Hardware wallet** (cold) | Keys never touch an internet-connected device. Good for larger savings | Costs money. Adds setup steps. Many models only support transparent ZEC |
+| `u1` | Unified address. One address that can hold several receivers, including shielded ones | Yes, when paid from a shielded balance |
+| `zs` | Sapling shielded address | Yes |
+| `t` | Transparent address | No. Works like Bitcoin |
+| `tex1` | Transparent exchange (TEX) address, used by some exchanges for deposits | No. Payments to it are public |
 
-With self-custody, the most common failures are a lost seed phrase, a stolen seed phrase and a phishing site that asks you to "verify" your words. Everything below is about avoiding those three.
+Share your unified address whenever you can. A wallet that pays it chooses the best receiver it supports, so you never have to think about pools.
 
-<br/>
-
-## Your seed phrase is your wallet
-
-When you create a wallet, it shows you a **seed phrase**, also called a recovery phrase. In most Zcash wallets this is 24 words, and some use 12. Every key and address in your wallet comes from those words.
-
-That's why your phone isn't really the wallet. If the phone breaks, you install a wallet on a new device, enter the same words, and your funds come back. If someone else enters your words, they get your funds instead.
-
-To see how the words turn into keys, read [Mnemonic Seed Phrases](/zero-to-zero-knowledge/mnemonic-seed-phrases).
+For more, see [Unified Addresses](/using-zcash/unified-addresses), [TEX addresses](/using-zcash/transparent-exchange-addresses) and [Who can see your Zcash payment?](/start-here/who-can-see-your-zcash-payment).
 
 <br/>
 
-## What to write down
+## Where shielded ZEC lives: the pools
 
-| Write down | Why |
-|---|---|
-| **Seed phrase**, in order, spelled exactly | Restores your funds on any compatible wallet |
-| **Birthday height**, the block height when the wallet was created | Tells a restored wallet where to start scanning. Without it, the restore can take far longer |
-| **Which wallet app you used** | Helps if you need to restore in the same app, or if the wallet ever needs a special recovery path |
+Zcash keeps funds in separate **value pools**. Each pool has its own cryptography, and the network tracks how much value sits in each one.
 
-Zcash wallets have to scan the blockchain to find your shielded payments, which is why the birthday height matters. Many wallets show it next to the seed phrase. If you don't have it, an earlier estimate is slower but safer than guessing too late.
+| Pool | Status | What it means for you |
+|---|---|---|
+| **Ironwood** | Current main shielded pool, live since 28 July 2026 (NU6.3) | Where new shielded ZEC goes. Current wallets use it automatically |
+| **Orchard** | Spend-only since Ironwood | Funds can leave but nothing new can enter. Move them to Ironwood with your wallet's migration flow |
+| **Sapling** | Still active | `zs` addresses still work and many wallets still support them |
+| **Sprout** | Retired | The original 2016 pool. Since NU7, Sprout funds can no longer be moved on Mainnet |
+| **Transparent** | Active | Public, like Bitcoin |
 
-<br/>
+Why a new pool? In May 2026, a researcher found a flaw in Orchard's proof system. There is no evidence it was ever used, but the network built Ironwood on a corrected circuit anyway. Every coin moving into Ironwood passes through a public checkpoint called the turnstile, so anyone can confirm that no ZEC was forged.
 
-## How to back it up
-
-**Do:**
-
-- Write it on paper, or stamp it into metal, by hand.
-- Keep copies in **two separate safe places**, so one fire, flood or move can't take both.
-- Check every word when the wallet asks you to confirm it.
-- If you want to test your backup, restore it on a device you already trust, and only while the wallet holds a small amount.
-
-**Don't:**
-
-- Take a photo or screenshot of it.
-- Save it in cloud notes, email, chat apps or a document on your computer.
-- Type it into any website, form or "wallet validator."
-- Share it with anyone. Real support staff, moderators and developers will **never** ask for it. Every request for your seed phrase is a scam.
-- Skip the birthday height. The restore still works but can take far longer.
+For the full picture, see [Zcash Value Pools](/using-zcash/shielded-pools) and [Ironwood](/zcash-tech/ironwood).
 
 <br/>
 
-## Which shielded wallets work with hardware
+## How to get your ZEC shielded
 
-Not every wallet can hold shielded ZEC, and that matters most for hardware wallets. As of December 2026, the ZecHub [wallet list](/using-zcash/wallets) shows Trezor and SafePal, and multi-coin apps such as Trust Wallet, Exodus and Coinomi, supporting transparent ZEC only. Keystone supports shielded ZEC when paired with a shielded wallet such as Zodl, and Ledger supports it through Ledger Wallet Desktop. Support changes, so check the **Pools** line on the wallet list before you choose, and look for **Ironwood**.
+**If your exchange supports shielded withdrawals:** withdraw straight to the `u1` address in your wallet. Your ZEC arrives shielded.
 
-For hardware setups, see [Keystone with Zodl](/guides/keystone-zashi), [Ledger shielded ZEC](/guides/ledger-shielded-zec) and [Shielded cold signing](/zcash-tech/shielded-cold-signing).
+**If your exchange only sends to transparent addresses:** withdraw to your wallet's transparent address, then shield the funds. Wallets such as [ZODL](https://zodl.com) and [Zingo!](https://www.zingolabs.org/) can shield incoming transparent funds, some of them automatically. Do this before you spend anything.
 
-<br/>
+**If you still hold funds in Orchard:** use your wallet's built-in migration to move them to Ironwood.
 
-## What a backup does not cover
-
-- **A viewing key is not a backup.** It can show your balance and history but can't spend anything. See [Viewing Keys](/zcash-tech/viewing-keys).
-- **Older wallets may need a special recovery path.** This includes `wallet.dat` files and old Sprout or Sapling setups. See [Recovering Funds](/using-zcash/recovering-funds).
+To check which exchanges support which address types, see [Custodial Exchanges](/using-zcash/custodial-exchanges). For step-by-step videos, see [Using ZEC privately](/guides/using-zec-privately). If you are restoring an old wallet, see [Recovering Funds](/using-zcash/recovering-funds).
 
 <br/>
 
-## If something goes wrong
+## Fees, simply
 
-- **Lost or broken phone:** install a wallet on a new device, restore from your seed phrase, and enter the birthday height. If anyone could get into the old phone, move your funds to a brand-new wallet with a new seed.
-- **Seed may have been seen or copied:** treat it as stolen. Create a new wallet with a new seed right away and move everything to it.
-- **Lost the seed but still have the phone:** open the wallet and write the seed down again now, while you still can. If the app won't show it, create a new wallet, back it up properly, and move your funds there.
-- **Lost both:** the funds can't be recovered by anyone.
+Zcash fees don't depend on how much you send. They depend on how many pieces, called **logical actions**, a transaction has. The rule comes from [ZIP 317](https://zips.z.cash/zip-0317).
+
+Since block 3,590,000 (19 November 2026), the fee is **1,000 zatoshis per action** under [ZIP 2009](https://zips.z.cash/zip-2009). A simple payment costs 2,000 zatoshis, or 0.00002 ZEC. A transaction with more pieces costs more. For example, a wallet that combines many small incoming payments pays for each one.
+
+Let your wallet set the fee, and keep the wallet up to date. A fee you set by hand can hint at which wallet software you use. For the details, see [Zcash Fees](/using-zcash/transactions#zcash-fees).
+
+<br/>
+
+## Common mistakes that leak privacy
+
+- **Spending straight from a transparent balance.** Exchange withdrawals often land at a `t` address. Anything you spend from there is public. Shield it first.
+- **Expecting every payment to your unified address to be private.** If the sender can only send transparent ZEC, it lands in your transparent receiver, and that payment is public. Shield it afterwards.
+- **Shielding and then unshielding the same amount.** When ZEC moves into or out of a shielded pool, the amount is visible. If 3.17 ZEC goes in and 3.17 ZEC comes out an hour later, an observer can link the two.
+- **Moving Orchard funds in one obvious chunk.** Each move out of Orchard shows its amount. Let your wallet split and pace the migration.
+- **Giving the same address to everyone.** Two people who paid you can compare notes. Give each sender a fresh unified address from your wallet.
+- **Sharing a viewing key casually.** A viewing key can't be taken back. Anyone who has it can read that address for as long as it exists.
+- **Posting screenshots.** Balances, full addresses, memos and QR codes in a screenshot undo what shielding protects.
+- **Forgetting that public is permanent.** You can't make a payment private after you've sent it.
 
 <br/>
 
 ## Put it into practice
 
-1. Pick a wallet from the [wallet list](/using-zcash/wallets) that is self-custodial and supports Ironwood.
-2. Write down the seed phrase and birthday height by hand, and store two copies in separate places.
-3. Send a small amount first, then move the rest of your ZEC off the exchange to your shielded address.
-
-<br/>
-
-## Resources
-
-- [NPR: Crypto Mystery: Quadriga's Wallets Are Empty, Putting Fate Of $137 Million In Doubt (Mar 2019)](https://www.npr.org/2019/03/06/700651500/crypto-mystery-quadrigas-wallets-are-empty-putting-fate-of-137-million-in-doubt)
-- [CBC News: QuadrigaCX founder's death and the missing funds (Feb 2019)](https://www.cbc.ca/1.5002955)
-- [Wikipedia: QuadrigaCX](https://en.wikipedia.org/wiki/QuadrigaCX)
+1. Pick a wallet from the [wallet list](/using-zcash/wallets) that supports Ironwood and shields by default.
+2. Receive ZEC at a unified (`u1`) address.
+3. If ZEC lands on a transparent address, shield it before you spend it.
+4. Pay other people at their shielded or unified addresses whenever they have one.
+5. Move any Orchard balance to Ironwood with your wallet's migration flow.
 
 <br/>
 
 ## Related pages
 
-- [Shielded Zcash, Explained Simply](/start-here/shielded-zcash-explained-simply)
+- [Who can see your Zcash payment?](/start-here/who-can-see-your-zcash-payment)
+- [Zcash Value Pools](/using-zcash/shielded-pools)
+- [Ironwood](/zcash-tech/ironwood)
+- [Unified Addresses](/using-zcash/unified-addresses)
+- [Transactions and fees](/using-zcash/transactions)
+- [Using ZEC privately](/guides/using-zec-privately)
+- [Fungibility, Explained Simply](/start-here/fungibility-explained-simply)
 - [Wallets](/using-zcash/wallets)
-- [Mnemonic Seed Phrases](/zero-to-zero-knowledge/mnemonic-seed-phrases)
-- [Recovering Funds](/using-zcash/recovering-funds)
-- [Viewing Keys](/zcash-tech/viewing-keys)
-- [Shielded cold signing](/zcash-tech/shielded-cold-signing)
