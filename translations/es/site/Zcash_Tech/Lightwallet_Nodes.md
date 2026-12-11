@@ -12,6 +12,7 @@
 * Tus claves nunca salen de tu dispositivo, y el servidor no puede gastar tus fondos ni leer los importes y memos de las transacciones completamente blindadas.
 * Lo que el servidor puede conocer con facilidad es tu dirección IP y el momento de tu actividad: las transacciones blindadas protegen lo que ocurre en la blockchain, no tu conexión con el servidor.
 * Tor elimina el identificador de IP; está disponible en las billeteras basadas en `zcash_client_backend` y, en ZODL, es una opción de Configuración avanzada.
+* ZODL para Android (versión 3.20.0 y posteriores) también oculta tu IP de forma predeterminada mediante una conexión privada a través de [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): un retransmisor ve tu IP, pero no tus solicitudes, y la puerta de enlace de ZODL ve tus solicitudes, pero no tu IP.
 * Puedes cambiar el servidor que usa tu billetera o ejecutar uno propio: lightwalletd, Zaino y ztreamer son de código abierto.
 
 ## Explicación principal
@@ -77,6 +78,10 @@ En **ZODL**, Tor es una opción de Configuración avanzada. Las notas de lanzami
 
 Dos advertencias. Tor oculta tu IP del servidor, pero no cambia lo que el servidor aprende de las solicitudes que realizas. Y el enrutamiento onion añade latencia, por lo que la sincronización tarda más. Ejecutar tu propio servidor evita la cuestión de confianza de otra forma, ya que entonces tú eres el operador.
 
+### Conexión privada mediante OHTTP
+
+Desde la versión 3.20.0 (noviembre de 2026), ZODL para Android se conecta a sus servidores a través de [Oblivious HTTP](/zcash-tech/oblivious-http) de forma predeterminada. La billetera sella cada solicitud para la pasarela OHTTP de ZODL y la envía a través de un relay gestionado por un operador independiente. El relay ve tu dirección IP, pero no la solicitud; la pasarela y el lightwalletd que hay detrás ven la solicitud, pero solo la dirección del relay. Esto solo te protege mientras los operadores del relay y de la pasarela no combinen sus registros, y cubre los servidores propios de ZODL, no un servidor personalizado que elijas tú.
+
 ### Zaino, el indexador Rust
 
 [Zaino](/zcash-tech/zaino) es un indexador escrito en Rust por el equipo de Zingo, creado para reemplazar lightwalletd como parte del trabajo de descontinuación de zcashd. Sirve a clientes ligeros, clientes completos y exploradores de bloques, leyendo datos de la red almacenados por «un validador completo Zebra o zcashd».
@@ -130,6 +135,8 @@ Las rutas de menú siguientes eran correctas cuando se actualizó esta página, 
 
 Anteriormente Zashi. El engranaje de la esquina superior derecha y luego Configuración avanzada. Tor está en la misma pantalla. ZODL también ofrece un acceso directo para cambiar de servidor cuando un fallo de sincronización se debe a que el servidor está desactualizado.
 
+Desde Android desde la versión 3.20.0, la pantalla del servidor ofrece tres modos de conexión: **Privado** (los servidores de ZODL a través de OHTTP, opción predeterminada), **Público** (el servidor público más rápido, con cambio automático) y **Manual** (un servidor que eliges, incluido uno personalizado). Los servidores personalizados configurados antes de la actualización se mantienen igual.
+
 #### Zkool
 
 El sucesor de Ywallet, del mismo desarrollador (Ywallet ya no recibe mantenimiento y no puede seguir la red después de Ironwood). El icono de engranaje (Abrir configuración) en la parte superior de la pantalla de cuentas y luego el campo Servidor de nodo ligero. El botón de lista que aparece junto a él permite elegir entre los servidores conocidos, y el selector Directo / Tor / Nym / Proxy que aparece debajo establece cómo se conecta la billetera.
@@ -164,12 +171,13 @@ Las billeteras ligeras te ofrecen el pool blindado sin el espacio de disco, lo q
 
 ## Páginas relacionadas
 
-- [Quién Puede Ver Tu Pago de Zcash ](/start-here/who-can-see-your-zcash-payment) — una explicación para principiantes de la misma pregunta.
-- [Qué Puede Ver un Explorador de Bloques](/zcash-tech/what-a-block-explorer-can-see) — qué es visible on-chain, frente a lo que se ve en el servidor.
+- [Quién puede ver tu Zcash Payment](/start-here/who-can-see-your-zcash-payment) — una introducción básica a la misma pregunta.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — cómo la conexión privada de ZODL oculta tu dirección IP de sus servidores y cómo se compara con Tor.
+- [Qué puede ver un explorador de bloques](/zcash-tech/what-a-block-explorer-can-see) — qué es visible on-chain, en comparación con lo que ve el servidor.
 - [Zaino](/zcash-tech/zaino) — diagramas de arquitectura y el papel más amplio del indexador Rust.
-- [Zinder](/zcash-tech/zinder) — el indexador alfa de Zcash Foundation, que presta servicio a billeteras ligeras mediante un adaptador compatible con lightwalletd.
-- [Zebra Nodo Completo](/zcash-tech/zebra-full-node) — el validador del que lee el servidor de una billetera ligera.
-- [Zcash Sincronización de la Billetera](/zcash-tech/zcash-wallet-syncing) — cómo procesa tu billetera los bloques compactos que envía un servidor.
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — indexador de alto rendimiento Rust utilizado por la red fastz.cash.
+- [Zinder](/zcash-tech/zinder) — el indexador alfa de Zcash Foundation, que sirve a las billeteras ligeras mediante un adaptador compatible con lightwalletd.
+- [Zebra Nodo completo](/zcash-tech/zebra-full-node) — el validador del que lee el servidor de billeteras ligeras.
+- [Zcash Sincronización de billeteras](/zcash-tech/zcash-wallet-syncing) — cómo tu billetera procesa los bloques compactos que envía el servidor.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — un indexador Rust de alto rendimiento que usa la red fastz.cash.
 
 **Última actualización:** noviembre de 2026

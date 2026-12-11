@@ -56,12 +56,13 @@ ZODL é uma carteira móvel autocustodiante projetada para transações privadas
 - **Blindagem com um toque:** Converta ZEC transparente em fundos privados com um único toque
 - **CrossPay:** Envie ZEC blindado enquanto os destinatários recebem os ativos de sua preferência (BTC, stablecoins etc.)
 - **Conversões privadas:** Conversões integradas com tecnologia NEAR Intents, evitando corretoras centralizadas
-- **Integração com Keystone:** Suporte a carteira de hardware para armazenamento a frio de ZEC blindado por meio de assinatura de transações air-gapped
+- **Integração com Keystone:** Suporte a carteira de hardware para armazenamento a frio de ZEC blindado por meio da assinatura de transações air-gapped
 - **Pagamentos com Flexa:** Gaste ZEC em grandes varejistas, incluindo GameStop, Chipotle, Sheetz e Barnes & Noble
 - **Integração com Coinbase:** Compre ZEC diretamente na carteira, sem precisar se cadastrar em uma corretora separada
 - **Mensagens criptografadas:** Privacidade em nível Zcash para memorandos blindados, junto com transações ou independentemente delas
 - **Endereços unificados:** Gerenciamento simplificado de endereços entre as pools transparente, Sapling e Orchard
 - **Suporte a Tor:** Privacidade aprimorada no nível da rede para a transmissão de transações
+- **Conexão privada (OHTTP):** Desde o Android 3.20.0, as solicitações da carteira ao servidor passam por um relay [Oblivious HTTP](/zcash-tech/oblivious-http) por padrão, para que os servidores do ZODL não vejam seu endereço IP
 
 **Compromissos de privacidade:**
 - Nenhum rastreamento da atividade da carteira, do histórico de transações ou do comportamento do usuário

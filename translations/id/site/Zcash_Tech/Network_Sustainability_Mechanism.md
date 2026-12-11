@@ -32,6 +32,23 @@ Bayangkan sebuah stoples tabungan di samping mesin kasir. Setiap kali sebuah blo
 - Tidak diperlukan kolom transaksi. Setiap node menghitung jumlah tersebut dari biaya yang sudah divalidasinya, dan [ZIP 236](https://zips.z.cash/zip-0236) membuat transaksi coinbase mengklaim tepat jumlah yang menjadi hak penambang, sehingga penambang tidak dapat mengeluarkan lebih sedikit atau mengklaim lebih banyak.
 - Skala: perkiraan ZIP 235, berdasarkan aktivitas sebelum NU7, menunjukkan sekitar 370 ZEC biaya per tahun, sehingga sekitar 222 ZEC dikeluarkan setiap tahun. Saat ini biaya masih kecil dibandingkan subsidi blok, sehingga para penulis memperkirakan dampaknya terhadap penambang akan kecil.
 
+### Periksa blok NU7 pertama
+
+Pada ketinggian Mainnet **3,543,405**, subsidi terjadwalnya adalah 0.52083333 ZEC. Penjelajah blok menunjukkan 0.45953334 ZEC dalam output coinbase dan kenaikan pasokan yang diterbitkan sebesar 0.51903333 ZEC. Anda dapat merekonsiliasi ketiga angka tersebut menggunakan biaya dan aliran pendanaan dari blok itu. Satu ZEC bernilai 100,000,000 zatoshi. [Ringkasan blok](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| Hal yang terjadi di blok ini | Zatoshi |
+| --- | ---: |
+| Biaya yang dibayarkan oleh enam transaksi non-coinbase | 300,000 |
+| Biaya yang ditambahkan ke saldo NSM (60%) | 180,000 |
+| Biaya yang dibayarkan kepada penambang (40% sisanya) | 120,000 |
+| Output coinbase pertama, bagian subsidi penambang sebesar 41,666,668 ditambah biayanya | 41,786,668 |
+| Output coinbase kedua, Zcash Community Grants | 4,166,666 |
+| Subsidi yang dikreditkan ke lockbox dana pengembangan | 6,249,999 |
+
+Kedua output berjumlah **45,953,334 zatoshi**. Lockbox bertambah secara terpisah dalam state konsensus. Blok tersebut menerbitkan 52,083,333 zatoshi baru dan mengeluarkan 180,000 zatoshi biaya yang sudah beredar. Karena itu, pasokan yang diterbitkan naik sebesar **51,903,333 zatoshi**. [Coinbase output](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) dan [aturan aliran pendanaan](https://zips.z.cash/zip-0214)
+
+Untuk memeriksa hasilnya, buka blok yang telah didekode dan cari `chainSupply.valueDeltaZat`. Entri `lockbox` dalam `valuePools` menunjukkan peningkatan lockbox dalam `valueDeltaZat`. Sebagai perbandingan, blok 3.620.000 hanya berisi transaksi coinbase. Biayanya nol, dan suplai yang diterbitkan meningkat sebesar 52.083.333 zatoshi. [Blok aktivasi yang telah didekode](https://api.blockchair.com/zcash/raw/block/3543405) dan [blok tanpa biaya yang telah didekode](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## Cara kerja penerbitan kembali (ZIP 237)
 
 - **Saldo.** `NSMValueBalance` dimulai dari 368.58445520 ZEC (36,858,445,520 zatoshi) saat aktivasi NU7. Setiap blok menambahkan jumlah yang dikeluarkan oleh ZIP 235 dan mengurangi jumlah yang diterbitkan kembali. Blok yang akan membuat saldo negatif tidak valid.

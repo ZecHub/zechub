@@ -32,6 +32,23 @@ Fikiria mtungi wa akiba ulio karibu na kaunta ya malipo. Kila block inapochimbwa
 - Hakuna sehemu ya muamala inayohitajika. Kila node hukokotoa kiasi hicho kutokana na ada ambazo tayari inathibitisha, na [ZIP 236](https://zips.z.cash/zip-0236) huhakikisha muamala wa coinbase unadai kiasi halisi anachostahili mchimbaji, ili mchimbaji asiweze kuondoa chini ya kiasi hicho wala kudai zaidi.
 - Kiwango: ZIP 235 ilikadiria kuwa, kutokana na miamala ya kabla ya NU7, ada ni takribani ZEC 370 kwa mwaka, hivyo karibu ZEC 222 huondolewa kila mwaka. Ada ni ndogo zikilinganishwa na ruzuku ya block kwa sasa, ndiyo maana waandishi walitarajia athari ndogo kwa wachimbaji.
 
+### Angalia block ya kwanza ya NU7
+
+Katika urefu wa Mainnet **3,543,405**, ruzuku iliyopangwa ilikuwa ZEC 0.52083333. Kichunguzi kinaonyesha ZEC 0.45953334 katika matokeo ya coinbase na ongezeko la ZEC 0.51903333 katika usambazaji uliotolewa. Unaweza kupata hesabu ya takwimu hizi zote tatu ukitumia ada za block na vyanzo vya ufadhili. ZEC moja ni zatoshi 100,000,000. [Muhtasari wa block](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| Kilichotokea katika block hii | Zatoshi |
+| --- | ---: |
+| Ada zilizolipwa na miamala sita isiyo ya coinbase | 300,000 |
+| Ada zilizoongezwa kwenye salio la NSM (60%) | 180,000 |
+| Ada zilizolipwa kwa mchimbaji (40% iliyobaki) | 120,000 |
+| Tokeo la kwanza la coinbase, sehemu ya ruzuku ya mchimbaji ya 41,666,668 pamoja na ada zake | 41,786,668 |
+| Tokeo la pili la coinbase, mkondo wa ufadhili wa Zcash Community Grants | 4,166,666 |
+| Ruzuku iliyowekwa kwenye hifadhi ya fedha za maendeleo | 6,249,999 |
+
+Matokeo hayo mawili yana jumla ya **zatoshi 45,953,334**. Lockbox hujikusanyia kivyake katika hali ya makubaliano. Block ilitoa zatoshi mpya 52,083,333 na kuondoa zatoshi 180,000 za ada zilizokuwa tayari katika mzunguko. Kwa hiyo, usambazaji uliotolewa uliongezeka kwa **zatoshi 51,903,333**. [Coinbase matokeo](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) na [sheria za mtiririko wa ufadhili](https://zips.z.cash/zip-0214)
+
+Ili kukagua matokeo, fungua block iliyofafanuliwa na utafute `chainSupply.valueDeltaZat`. Ingizo la `lockbox` katika `valuePools` linaonyesha ongezeko la lockbox katika `valueDeltaZat`. Kwa kulinganisha, block ya 3,620,000 ilikuwa na muamala wake wa coinbase pekee. Haikuwa na ada, na kiasi cha sarafu zilizotolewa kiliongezeka kwa zatoshi 52,083,333 kamili. [Block ya uanzishaji iliyofafanuliwa](https://api.blockchair.com/zcash/raw/block/3543405) na [block isiyo na ada iliyofafanuliwa](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## Jinsi kurejesha kunavyofanya kazi (ZIP 237)
 
 - **Salio.** `NSMValueBalance` huanza na ZEC 368.58445520 (zatoshi 36,858,445,520) wakati wa uamilishaji wa NU7. Kila block huongeza kile kilichoondolewa na ZIP 235 na kutoa kiasi kilichorejeshwa. Block ambayo ingefanya salio kuwa hasi si halali.
