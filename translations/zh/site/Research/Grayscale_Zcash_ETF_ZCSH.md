@@ -4,7 +4,7 @@
 
 这一区别是有关 ZCSH 最常被误解的一点，也是本页面的起点。2026 年 8 月 25 日，该基金开始在 NYSE Arca 交易，名称为 *Zcash ETF*，成为美国首个 Zcash 现货交易所交易产品，如今也是现存持有 ZEC 数量较大的单一实体之一。
 
-![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## 同一只基金，三个阶段
 

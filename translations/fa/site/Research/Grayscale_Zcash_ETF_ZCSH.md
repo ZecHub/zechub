@@ -10,7 +10,7 @@ ZEC را مانند هر کس دیگری از بازار آزاد می‌خرد.
 آغاز کرد. این صندوق نخستین محصول قابل‌معامله در بورس آمریکا بر پایه Zcash اسپات است
 و اکنون یکی از بزرگ‌ترین دارندگان منفرد ZEC به شمار می‌رود.
 
-![سازوکار Grayscale Zcash ETF: سرمایه‌گذاران سهام ZCSH را از طریق کارگزاری می‌خرند و فقط از نوسان قیمت بهره‌مند می‌شوند، در حالی که تراست، ZEC را نزد Coinbase Custody در کیف‌پول‌های شفاف نگه می‌دارد. مشارکت‌کنندگان مجاز (Authorized Participants) سهام را در سبدهای 10,000 تایی در ازای پول نقد ایجاد و بازخرید می‌کنند و کارمزد حامی (Sponsor's Fee) از ZEC تراست پرداخت می‌شود، بنابراین مقدار ZEC هر سهم با گذشت زمان کاهش می‌یابد](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## یک صندوق، سه مرحله
 

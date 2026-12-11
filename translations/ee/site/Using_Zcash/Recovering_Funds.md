@@ -1,206 +1,206 @@
-# Zcash Gakotoku ƒe ga siwo bu la ƒe ŋuɖoɖo
+# Zcash Ƒe gakotoku gaƒuƒoƒo ƒe ŋuɖoɖo
 
-> **NU7 Wo ɖo eŋu le Mainnet dzi le November 6, 2026 (UTC), le gaɖoɖowo ƒuƒoƒe [block] 3,543,405 dzi.** Eɖe version 4 gaɖoɖowo [transactions] ɖa ([ZIP 2003](https://zips.z.cash/zip-2003)), eye Sprout ƒe ga siwo ɖe ɣaɣla nu [shielded funds] me la, version 4 gaɖoɖowo ko wòate ŋu atsɔ awɔ, eya ta mɔ si wozãna tsã be woaɖe wo le Sprout gaƒuƒoƒo [pool] la me la, mele dɔ wɔ ge o.
+> **NU7 wɔ dɔ le Mainnet dzi le November 6, 2026 (UTC), le gaɖoɖowo ƒuƒoƒe 3,543,405 dzi.** Esi wɔ dɔ la meɖe mɔ na version 4 gaɖoɖowo ([ZIP 2003](https://zips.z.cash/zip-2003) o), eye woate ŋu azã Sprout ƒe ga ko le version 4 gaɖoɖowo me, ta la, mɔ si le legacy Sprout gaƒuƒoƒo me la megawɔa dɔ azɔ o.
 >
-> **Sprout Fie la, woɖo eƒe ga la ɖe yame.** Dɔwɔnu siwo li fifia mate ŋu atsɔ Sprout ƒe ga siwo ɖe ɣaɣla nu la ade Sapling me, nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo, alo teƒe bubu aɖeke o. ZIP 2003 meɖe Sprout ƒe ga siwo ɖe ɣaɣla nu la ɖa o, eye wòle mɔ aɖe na ŋutega be woate ŋu aɖe wo le esi le ŋkekea me; gake, womede ɖoɖo aɖeke ŋu fifia o. Ne wòle Sprout ƒe gazazãsafuiwo [spending keys] asii la, dzra wo ɖo nyuie.
+> **Sprout ƒe ga la le ɣeyiɣi sia me mewɔa dɔ o.** Dɔwɔnu siwo li la mate ŋu aɖe Sprout ƒe ga yi Sapling, gaɖoƒe ƒe dzesi siwo le nuwo ƒe ʋuʋuɖi me alo teƒe bubu aɖeke o. ZIP 2003 meɖea Sprout ƒe ga gɔ̃ hã o, eye ewɔ mɔ na mɔnu yeye aɖe si woate ŋu azã le etsɔ me be woaxɔe. Ke azɔ la, womeɖo mɔnu aɖeke ɖi o. Ne wòle Sprout ƒe safuiwo si, dzrae ɖo ɖe dedie.
 
-Mɔ si wòate ŋu azã atsɔ aɖe ga la la, wò ɖeɖe si wòle asii kple teƒe si ga la le lae ɖo eŋu. Seed, gazazãsafuiwo, nukpɔsafuiwo kple gakotoku ƒe faɛlwo menye nu ɖeka o. Gadzraɖoɖi nya [seed phrase] ate ŋu atsɔ akpɔ gakotoku ƒe safuiwo na gakotoku geɖewo, gake eɖe safui alo gakotoku ƒe faɛl tsãwo katã teƒe me o. Nukpɔsafui ate ŋu akpɔ gaɖoɖo siwo ɖe ɣaɣla nu la, gake mate ŋu aɖe mɔ na wò be wòazã ga la o.
+Mɔnu si wòate ŋu azã atsɔ axɔ ga la le nu siwo wòle si kple teƒe si ga la le me. Gadzraɖoɖi nya, gazazãsafuiwo, nukpɔsafuiwo kple gakotoku ƒe faɛlwo mewɔa dɔ ɖe wo nɔewo te o. Gadzraɖoɖi nya ate ŋu adze gakotoku ƒe safuiwo si na gakotoku geɖe, gake mewɔa legacy safui alo gakotoku ƒe faɛl ɖe sia ɖe teƒe o. Nukpɔsafui ate ŋu afia ɣaɣla dɔwɔwɔwo, gake mate ŋu aɖe mɔ be woazã ga o.
 
-## Dedienuwo kple dɔdeasi
+## Dedienu kple dutoɖo
 
-Ehia vevie be dɔwɔlawo nase nya siwo ate ŋu adzɔ ne wozã safui siwo le ɣaɣla me, eye woadzra safui siawo ɖo ɖe asi siwo me womeɖe mɔ na o. Ga la ƒe dedienu ɖo dɔwɔla la ƒe dɔdeasi dzi, be wòadzra eƒe safui siwo le ɣaɣla me la ɖo. Gaɖoɖo ŋuɖoɖo dzɔna ne wòle gazazãsafui si dze la kple mɔ si wozãna fifia na gaƒuƒoƒo si ga la le la. Dzra gaɖeɖe ƒe nuwo ɖo ɣaɣla me, eye mèna seed, gazazãsafuiwo alo gakotoku ƒe faɛlwo na ame aɖeke si me wòka ɖe eŋu o.
+Ehia vevie be wɔnɔlaewo se ŋusẽ siwo le safui veviwo ŋu dɔ wɔwɔ me, eye woadzra safui siawo ɖo ɖe dedie le ame siwo meɖe mɔ na o ƒe asi me. Ga siwo le gakotoku me ƒe dedienu le wɔnɔla la ƒe dutoɖo si wòɖo be yeadzra eƒe safui veviwo ɖo. Ɖe ga la be woaxɔ la, ele be wòanɔ gazazã mɔɖeɖe si dze la si, eye mɔnu si woate ŋu azã fifia na gaƒuƒoƒo si me ga la le la nàkpɔ. Dzra ŋuɖoɖo ƒe nyawo ɣa ɖe dedie, eye meɖo gadzraɖoɖi nya, gazazãsafui alo gakotoku ƒe faɛlwo ɖe ame aɖeke si mewɔa dzi ɖe eme o ƒe asi me gbeɖegbeɖe o.
 
-## Dze egɔme kple nu si wòle asii
+## Dze egɔme kple nu siwo le wò asi
 
-> **Hafi nàdze egɔme:** Fia **nu ka wòle ɖeɖem kple gaɖeɖe ƒe nu ka wòle asii** la ɖe go gbãtɔ. Gakotoku seed si zãna fifia alo gazazãsafui si wozãna fifia, si menye Sprout o, ate ŋu adze na restore ɖeɖe ko. Nu tsãwo — abe Zecwallet Lite seed, `wallet.dat` si zãna tsã, alo Sapling alo Sprout gazazãsafui si le ɖeka ɖeka ene — ate ŋu adi mɔ si woɖo na wo.
+> **Hafi nàdze egɔme:** ɖe **nu kae nèdi be yewoaxɔ kple ŋuɖoɖo ƒe nu kae le wò asi** la dzi kpɔ gbã. Gakotoku yeye aɖe ƒe gadzraɖoɖi nya alo gazazãsafui si meɖe Sprout o la, eŋuɖoɖo tsɔtsɔ kple gɔmeɖeɖe si wɔna ɖe eŋu ko hiã. Nu xoxo — abe Zecwallet Lite gadzraɖoɖi nya, legacy `wallet.dat` alo Sapling alo Sprout gazazãsafui si le eɖokui si ene — ate ŋu ahiã ŋuɖoɖo mɔnu si wotsɔ ɖo.
 >
-> Ne wòbu be ga la le **Sprout** me la, kpɔe be gazazã mɔli la le asii hafi nàdze gaɖeɖe ŋu. `zc...` gaɖoƒe ƒe dzesi alo nukpɔnu ɖeɖe ko mesɔ be wòatsɔ agblẽ ga la o.
+> Ne èbu be ga la le **Sprout** me la, kpɔe ɖa be gazazã mɔɖeɖe le wò si hafi nàtsɔ ɣeyiɣi aɖe na ŋuɖoɖo. `zc...` gaɖoƒe ƒe dzesi alo nukpɔnuwo ko mesɔ be woatsɔ ga la awɔ dɔ o.
 >
-> **YWallet megakpɔa Zcash zãzã o le Ironwood megbe.** Zã **Zkool** na nuwo ƒe ʋuʋuɖi si menye Sprout o ƒe restore siwo zã seed kple safui siwo wozãna fifia. Zã **Argos** na Zecwallet Lite gaɖeɖe, gakotoku ƒe faɛl tsãwo, kple Sapling/Sprout gazazãsafui siwo le ɖeka ɖeka ene. Ne wòle Sprout ŋu la, Argos enye mɔ gbãtɔ si nàte ŋu akpɔ; mɔfiagblɔɖi blibo la ɖe mɔ si wozãna le legacy sidecar me la fia.
+> **YWallet meɖea mɔ na Zcash o azɔ tso Ironwood megbe.** Zã **Zkool** na gɔmeɖeɖe siwo meɖo Sprout o, siwo tsɔ gadzraɖoɖi nya kple safui siwo wotsɔ ɖo dɔ. Zã **Argos** na Zecwallet Lite ƒe ŋuɖoɖo, legacy gakotoku ƒe faɛlwo kple Sapling/Sprout gazazãsafui siwo le woɖokui si. Ne ele Sprout ŋu la, Argos nye mɔnu gbãtɔ si nàte ŋu akpɔ; nyatakakadzraɖoƒe si blibo la fia mɔnu si wozãna ɖe legacy sidecar me hã.
 >
-> Zã tablia si le ete la ɖe **nu si wòle asii nyateƒe la** dzi, menye gaɖeɖe dɔwɔnu si nèɖo ŋku edzi la dzi o.
+> Zã ɖoɖo si le afisia me ɖe **nu si le wò asi vavã** ŋu, ke menye ŋuɖoɖo dɔwɔnu si nèɖo ŋku dzi la o.
 
-| Wòle esia asii | Dze egɔme le afisia |
+| Nu si le wò asi | Dze afisia |
 | --- | --- |
-| Gadzraɖoɖi nya alo gazazãsafui si wozãna fifia, si menye **Sprout o**, tso gakotoku si zãna fifia alo si woɖo eŋu le ɣeyiɣi kpui aɖe me, e.g. YWallet Zcash ƒe nu tsãwo | [Zkool](#fund-recovery-with-zkool) |
-| **Nukpɔsafui ko** | Zkool ate ŋu atsɔ nukpɔsafui siwo wozãna fifia adze eme, eye nàkpɔ nyaŋuɖoɖo ko; gake nukpɔsafui mate ŋu aɖe mɔ na gaɖeɖe o. Di seed alo gazazãsafui si wòwɔ ɖeka kple eŋu. |
-| Zecwallet Lite ƒe nyawo 24 | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| Zecwallet Lite alo zcashd `wallet.dat`, alo Sapling / Sprout gazazãsafui si le ɖeka ɖeka ene | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Le September 18, 2026, v1.3.0 nye si zãna fifia, eye wodo ŋu be wozã eya; zã v1.2.0 alo si sɔ gbɔ na `wallet.dat` kple Sprout gaɖeɖe. |
-| Sprout ƒe nu siwo Argos mate ŋu awɔ dɔ kple wo o, alo gaɖeɖe si me nèle be legacy ƒe akpaawo nànye wò ŋutɔ tɔ | Zã legacy sidecar mɔ si le [mɔfiagblɔɖi blibo](/research/zec-pool-migration/view) me. |
-| Seed alo gazazãsafui si zãna aɖeke mele asii o, gake device si me wode klɔ alo password si ŋu wòŋlɔ gbe alo disk si gblẽ | [Gaɖeɖe le dɔwɔla siwo le dɔ me](#professional-recovery-when-you-do-not-have-the-seed). Mègana seed alo gazazãsafui si zãna na ame si dze wò dzi bɔbɔe be yeakpe ɖe ŋuwò o. |
+| Gadzraɖoɖi nya alo gazazãsafui si meɖe **Sprout o** si tso gakotoku yeye alo si wodea asi le eme fifia, siwo dome xoxo YWallet Zcash nuwo hã le | [Zkool](#fund-recovery-with-zkool) |
+| **Nukpɔsafui ko** | Zkool ate ŋu atsɔ nukpɔsafui siwo wotsɔ ɖo dɔ la akɔ ɖe eme na nuwo kpɔkpɔ ko, gake nukpɔsafui mate ŋu aɖe mɔ be woazã ga na ŋuɖoɖo o. Di gadzraɖoɖi nya alo gazazãsafui si wɔ ɖeka kple nukpɔsafui la. |
+| Gadzraɖoɖi nya si le **Zecwallet Lite** ƒe nyawo 24 | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
+| Zecwallet Lite alo zcashd `wallet.dat`, alo Sapling / Sprout gazazãsafui si le eɖokui si | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Le September 18, 2026 dzi la, v1.3.0 nye si wòkpɔna fifia, eye wòanye si wòazã. Zã v1.2.0 alo siwo tsoe yina na `wallet.dat` kple Sprout ƒe ŋuɖoɖo. |
+| Sprout ƒe nuwo siwo Argos mate ŋu awɔ dɔ ɖe wo ŋu o, alo ŋuɖoɖo si me nèdi be legacy akpaawo nanɔ wò ɖokui ƒe dzikpɔkpɔ te | Zã legacy sidecar mɔnu si le [nyatakakadzraɖoƒe si blibo](/research/zec-pool-migration/view) me. |
+| Gadzraɖoɖi nya alo gazazãsafui si wɔa dɔ aɖeke mele asii o, ke eƒe dɔwɔnu si wotu, password si woŋlɔ be yebu, alo disk si ƒe dɔwɔwɔ gbegbe | [ŋuɖoɖo si ame siwo wotsɔ dzidzime nɔnɔa dɔe](#professional-recovery-when-you-do-not-have-the-seed). Meɖo gadzraɖoɖi nya alo gazazãsafui si wɔa dɔ aɖeke ɖe ame si he ɖe wò ŋu o ƒe asi me gbeɖegbeɖe. |
 
-## Ga tsã si ɖe ɣaɣla nu: Sprout, Sapling kple Orchard
+## Legacy ɣaɣla ga: Sprout, Sapling kple Orchard
 
-ZEC siwo ɖe ɣaɣla nu tsãwo ate ŋu adi be woatrɔ wo le gaɖeɖe ƒe akpa me. Mɔ si woazã la ɖo gaƒuƒoƒo si ga la le fifia dzi.
+ZEC ɣaɣla siwo xoxo la ate ŋu ahiã be woatrɔ wo le ŋuɖoɖo ƒe akpa me. Mɔnu la le ɣaɣla gaƒuƒoƒo si si ga la le fifia ŋu.
 
-### Mɔ ka na gaƒuƒoƒo ka
+### Mɔnu kae na gaƒuƒoƒo kae
 
-| Wò ga la le | Mɔ si wòatrɔ le | Nu si nàwɔ |
+| Wò ga la le | Trɔtrɔ mɔnu | Nu si nàwɔ |
 | --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** | Ne `wallet.dat` alo Sprout gazazãsafui si le ɖeka ɖeka ene le asiiwò la, te ŋu kpɔ Argos gaɖeɖe mɔ si zãna fifia la gbã. Ne Argos mesɔ o la, zã legacy sidecar mɔ si le mɔfiagblɔɖi blibo la me. Sprout ele be wòava ɖe Sapling me gbã, eye emegbe wòatrɔ yi Ironwood. Tso esime woɖo NU7 eŋu (gaɖoɖowo ƒuƒoƒe 3,543,405) la, womate ŋu atrɔ Sprout ƒe ga la le Mainnet dzi o; kpɔ nyatakakadzesi si le etsɔ la. |
-| **Sapling** | **Sapling → Ironwood** | Sprout gaɖeɖe ƒe teƒe aɖeke mehia o. Zã gakotoku si zãna fifia, si ate ŋu aɖe wò Sapling account si nɔ ɖe sia ɖe alo atsɔ azãe, eye wòate ŋu awɔ Ironwood gaɖoɖowo. Ironwood ƒe dɔwɔwɔ ɖeɖe mefia be eɖe legacy-Sapling gaɖeɖe dɔwɔwɔ dzi o. |
-| **Orchard** | **Orchard → Ironwood** | Orchard le dɔ me be woaɖe ga ko. Zã gakotoku si zãna fifia, si ɖo eŋu, ƒe Orchard-ɖe-Ironwood ga trɔtrɔ mɔ. Kpɔ [Ga si woɖe la kple Ironwood gaƒuƒoƒo](#recovered-funds-and-the-ironwood-pool). |
+| **Sprout** | **Sprout → Sapling → Ironwood** | Ne `wallet.dat` alo Sprout gazazãsafui si le eɖokui si le asiwò la, te kpɔ Argos ƒe ŋuɖoɖo mɔnu si wòkpɔna fifia la gbã. Ne Argos mesɔ o la, zã legacy sidecar mɔnu si le nyatakakadzraɖoƒe si blibo la me. Ele be Sprout nayi Sapling me gbã, eye emegbe nàtsɔe ayi Ironwood. Tso esime NU7 wɔ dɔ (gaɖoɖowo ƒuƒoƒe 3,543,405) la, womate ŋu aɖe Sprout ga le Mainnet o; kpɔ nya si le etsɔ la. |
+| **Sapling** | **Sapling → Ironwood** | Sprout ƒe ŋuɖoɖo teƒe aɖeke mehiã o. Zã gakotoku si wòkpɔna fifia si ate ŋu axɔ alo azã wò Sapling akɔnt le eŋu eye atu Ironwood gaɖoɖowo. Ironwood dɔwɔwɔ ko mefia be legacy-Sapling ŋuɖoɖo le eme o. |
+| **Orchard** | **Orchard → Ironwood** | Orchard mɔ si woate ŋu adze le eme ko. Zã gakotoku yeye si wɔ ɖeka ƒe Orchard-tso-Ironwood trɔtrɔ mɔnu si wotsɔ ɖo eme. Kpɔ [Ga si woxɔ kple gaƒuƒoƒo Ironwood](#recovered-funds-and-the-ironwood-pool). |
 
-### Biabia 5 ƒe mɔɖeɖe
+### Biabia atɔ̃ ƒe ɖoɖo
 
-1. **Enye Sprouta?** Gadzraɖoɖi nya ɖeɖe ko fia gaɖeɖe mɔ si zãna le Sapling/Orchard ɣeyiɣi me, menye Sprout o. `zc...` gaɖoƒe ƒe dzesi, alo gakotoku si wotrɔ va eme si gblɔ be eɖe Sprout, fia Sprout.
-2. **Gaɖeɖe ƒe nu ka wòle asii?** Di `wallet.dat`, kɔmpiuta tsã la alo datadir, `z_exportwallet` ƒe backup, alo Sprout gazazãsafui si wotsɔ ɖe go. `zc...` gaɖoƒe ƒe dzesi ɖeɖe mesɔ o.
-3. **Argos alo legacy sidecar?** Ne `wallet.dat` alo Sprout gazazãsafui si le ɖeka ɖeka ene le asiiwò, eye wòdi be yeaɖe ga la ko la, te ŋu kpɔ [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) gbã. Zã legacy sidecar mɔ si le mɔfiagblɔɖi blibo la me ne Argos mate ŋu awɔ dɔ kple nuawo o, alo ne wòdi be gaɖeɖe ƒe akpa blibo la nanɔ wò ŋutɔ ƒe asi me.
-4. **Datadir si le zcashd si wotsɔ ɖe go, eye womeɖe gaɖoɖowo ɖa le eme o la, wòle asii nu?** Esia hiã vevie le legacy sidecar mɔ ko me. Tɔ node ƒe data si li la ɖe teƒe bubu ko ne wòtsɔ eŋu mɔ nyuie; ne menye nenema o la, mɔfiagblɔɖi la ɖe snapshot/mɔ si wòtsɔa egɔme le teƒe me la fia.
-5. **Teƒe kae ga la ayi va?** **Ironwood.** Sprout zɔ le Sapling me gbã, elabena gaɖoɖo siatrɔ le Sprout yi Ironwood me le mɔ ɖeka pɛ dzi la meli o. Mèganɔ Sapling ko o.
+1. **Sproute?** Gadzraɖoɖi nya ko fia be nàzã Sapling/Orchard ƒe ɣeyiɣi me ŋuɖoɖo mɔnu, ke menye Sprout o. `zc...` gaɖoƒe ƒe dzesi, alo gakotoku si wogɔmeɖe megbe si ɖe Sprout ga ƒe dzidzimefia la, fia Sprout.
+2. **Nu ka ŋuɖoɖo ƒe nuwo nèle asiwò?** Di `wallet.dat`, kɔmpiuta xoxo la alo datadir, `z_exportwallet` ƒe backup, alo Sprout gazazãsafui si woda ɖe go. `zc...` gaɖoƒe ƒe dzesi ko mesɔ o.
+3. **Argos alo legacy sidecar?** Ne `wallet.dat` alo Sprout gazazãsafui si le eɖokui si le asiwò, eye nèdi vevie be yewoatsɔ ga la adze go ko la, te kpɔ [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) gbã. Zã legacy sidecar mɔnu si le nyatakakadzraɖoƒe si blibo la me ne Argos mate ŋu awɔ dɔ ɖe nuwo ŋu o, alo ne nèdi be ŋuɖoɖo dɔwɔnuwo katã nanɔ wò ɖokui ƒe dzikpɔkpɔ te.
+4. **zcashd datadir si mesĩna, eye womeɖe gaɖoɖowo ƒuƒoƒe aɖeke le eme o la le wò si xoxo?** Esia vevie na legacy sidecar mɔnu ko. Tsɔ ɣaɣla dzesi ŋɔŋlɔ la ƒe nyatakakawo kopi ne èwu dɔ la nyuie ko; nenema mele eme o la, nyatakakadzraɖoƒe la fia mɔnu si woatsɔ asi akɔ ɖe snapshot alo ade egɔme tso gɔmedzedze.
+5. **Afika ga la yi ɖo?** **Ironwood.** Sprout zɔa ɖe Sapling me gbã, elabena gaɖoɖo ɖeka si wòazɔ tso Sprout yi Ironwood me le o. Meɖe asi le Sapling me o.
 
-### ZEC Gaƒuƒoƒo Ƒe Trɔtrɔ Mɔfiagblɔɖi Blibo
+### ZEC Gaƒuƒoƒo Trɔtrɔ ƒe Nyatakakadzraɖoƒe Blibo
 
-Ne wòdi trɔtrɔ ƒe nyatakakadzesi blibo la, si me gaɖeɖe mɔ siwo me nyatakaka le, sedede, adzɔ, hardware ƒe hiãhiã, ɣaɣla ƒe nyawo, dɔwɔwɔ ƒe nyakpɔkpɔ, kple nuƒoɖoƒe ƒe nyatakaka le la, xlẽ mɔfiagblɔɖi blibo la.
+Na trɔtrɔ ƒe nyatakakadzraɖoƒe si blibo, si me ŋuɖoɖo mɔnuwo, dɔwɔwɔ ƒe sededziwo, adzɔwo, hardware ƒe seselelãme, ɣaɣla ƒe nunya, nu gbegbe ƒe ŋuɖoɖo kple mɔxexe ƒe nyaŋuŋlɔwo le la, xle nyatakakadzraɖoƒe blibo la.
 
 **Version 1.1 · Wotrɔe le September 18, 2026**
 
-[Xlẽ ZEC Gaƒuƒoƒo Ƒe Trɔtrɔ Mɔfiagblɔɖi Blibo le ZecHub](/research/zec-pool-migration/view)
+[Xle ZEC Gaƒuƒoƒo Trɔtrɔ ƒe Nyatakakadzraɖoƒe Blibo le ZecHub](/research/zec-pool-migration/view)
 
-## Gaɖeɖe kple Zkool
+## Ga ƒe ŋuɖoɖo kple Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2/releases) nye Zcash si woɖo eŋu le ŋkeke siawo me, eye wòva ɖe YWallet teƒe tso mɔ̃ ƒe ɖoɖoŋlɔla ma ke gbɔ. Ete ŋu awɔ gaɖeɖe mɔ na nuwo ƒe ʋuʋuɖi kple ɣaɣla siwo zãna fifia, siwo kpe ɖe legacy Sapling safuiwo ŋu, gake **menye Sprout o**.
+[Zkool](https://github.com/hhanh00/zkool2/releases) nye Zcash si woɖoa asi le eme fifia, si wògbɔna le YWallet me, eye mɔ̃ ƒe ɖoɖoŋlɔla ma kee wòwɔ. Eʋu gaɖoƒe ƒe dzesi siwo le nuwo ƒe ʋuʋuɖi me kple ɣaɣla ƒe ŋuɖoɖo mɔnu yeye, siwo dome legacy Sapling safuiwo hã le, gake **Sprout meka ɖe eme o**.
 
-Nɔnɔme eve siawoe le afi sia:
+Nɔnɔme eve le afisia me:
 
-1. **Account trɔtrɔ** tso gadzraɖoɖi nya, safui si le ɣaɣla me, alo nukpɔsafui me
-2. **Ga siwo le gakotoku me la ƒuƒu ɖe go** tso gakotoku si zãa nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko la me
+1. **Atsɔ akɔnt aɖo** tso gadzraɖoɖi nya, gakpɔsafui, alo nukpɔsafui me
+2. **Atsɔ ga dze go** tso gakotoku si zã gaɖoƒe ƒe dzesi siwo le nuwo ƒe ʋuʋuɖi me ko me
 
-### 1) Account trɔtrɔ
+### 1) Atsɔ akɔnt aɖo
 
-1. Ɖo Zkool tso [ŋuɖoɖo ƒe axa](https://github.com/hhanh00/zkool2/releases) la eye u.
-2. Le **Account Manager** (axa vevi la) dzi la, ɖo **+** button la dzi be yeakpɔ **New Account** screen la.
-3. Ŋlɔ **Account Name** be wòana nàde account sia dzesi.
-4. Ɖo **Restore Account?** eŋu. Esia ɖe safui kple birth height ƒe teƒewo fia.
-5. Ɗo wò safui la ɖe **Key (Seed Phrase, Private Key, alo Viewing Key)** me. Zkool ɖo gadzraɖoɖi nya, Sapling safui siwo le ɣaɣla me, nuwo ƒe ʋuʋuɖi ƒe safui siwo wotrɔ ɖo, kple nukpɔsafui siwo wozãna fifia. Nukpɔsafui nye xexlẽ ko, eye mate ŋu aɖe mɔ na gaɖeɖe o.
-6. Na **Birth Height** na account tsã. Zkool mekpɔa gaɖoɖowo siwo le height sia te o, eya ta ne mèka ɖe eŋu o la, tia height si le gakotoku la ƒe dɔwɔwɔ gbãtɔ te. Ne ètsɔ height si va yi xoxo wu la, ate ŋu ana be woabu gaɖoɖo nyateƒewo be yewomele o.
+1. Ɗe Zkool tso [lɔ̃lɔ̃ yeyewo ƒe axa](https://github.com/hhanh00/zkool2/releases) eye ʋu ɖe.
+2. Le **Account Manager** dzi (axa gbãtɔ la), nàka **+** button la dzi be nàyi **New Account** axa la dzi.
+3. Ŋlɔ **Account Name** be woanya akɔnt sia.
+4. Ɖo **Restore Account?** dɔ. Esia fia safui kple birth height ƒe akpaawo.
+5. Ta wò safui ɖe **Key (Seed Phrase, Private Key, alo Viewing Key)** me. Zkool xɔa gadzraɖoɖi nya, Sapling ɣaɣla safuiwo, transparent extended safuiwo, kple nukpɔsafui siwo wotsɔ ɖo dɔ. Nukpɔsafui nye nu si wòakpɔna ko, eye mate ŋu aɖe mɔ be woazã ga o.
+6. Ŋlɔ **Birth Height** na akɔnt xoxo. Zkool mescanna gaɖoɖowo ƒuƒoƒe siwo le gaƒuƒoƒe ƒe dzidze sia gbã o, eya ta ne ènyanya o la, tia height si wòle xoxo wu gakotoku la ƒe dɔwɔwɔ gbãtɔ. Ne birth height la de eme kple ɣeyiɣi si va yi, ate ŋu ana gaɖoɖowo vavã nanɔ abe womeli ene.
 
 ![Zkool New Account screen with Restore Account and Advanced Options both turned on](/content-images/zkool-restore-account-60b1d2777e.webp)
 
-7. Dzra account la, eye emegbe sync ene.
+7. Dzra akɔnt la, eye emegbe nàtsɔe asĩ.
 
-### Seed trɔtrɔ tso gakotoku bubu me
+### Atsɔ gadzraɖoɖi nya tso gakotoku bubu me aɖo
 
-Ne seed la tso gakotoku si zãa ZIP 316 me la — si kpe ɖe ZODL (ŋkɔ tsã la Zashi), Zingo, alo zcashd ŋu — ɖo **Advanced Options** eŋu, eye ɖo **Use Internal Change** eŋu hafi nàdzrae ɖo.
+Ne gadzraɖoɖi nya la tso gakotoku si dzea ZIP 316 ƒe ɖoɖo yome, siwo dome ZODL (woyɔe xoxo be Zashi), Zingo, alo zcashd hã le la, ɖo **Advanced Options** dɔ, eye nàɖe **Use Internal Change** dɔ hafi nàɖo save.
 
-ZIP 316 zã internal/change gaɖoƒe ƒe dzesi si le vovo. Ne ètrɔ account siawo va eme, eye mèɖo **Use Internal Change** eŋu o la, ate ŋu ana be change outputs nàbu be yewomele o, gake ga la le ɖe edzi.
+ZIP 316 zãa internal/change gaɖoƒe ƒe dzesi bubu. Ne ètsɔ akɔnt siawo aɖo gbɔgbɔ, eye **Use Internal Change** mele dɔwɔwɔ o la, ate ŋu ana change outputs nanɔ abe womeli ene, gake ga la galeli.
 
-Teƒe eve bubu le **Advanced Options** te:
+Akpa eve bubu le **Advanced Options** te:
 
-- **Extra Passphrase (optional)**, ne gakotoku gbãtɔ la zãe ko
-- **Account Index**, ne account geɖewo le seed ɖeka dzi le gakotoku gbãtɔ la me. Ga la ate ŋu anɔ index bubu me.
+- **Extra Passphrase (optional)**, ne gakotoku xoxoa zã one ko
+- **Account Index**, ne gakotoku xoxoa akɔnt geɖe le gadzraɖoɖi nya ɖeka dzi. Ga la ate ŋu anɔ index bubu aɖe me
 
-> **Woɖea nu eve siawo fia ne gadzraɖoɖi nya si dze la le Key ƒe teƒe me ko.** Ne teƒe la meɖo o, alo ne safui si le ɣaɣla me alo nukpɔsafui le eme la, Zkool ɖea **Use Internal Change** kple **H/W Ledger** ko fia. Ɗo seed la gbã, eye emegbe ʋu Advanced Options.
+> **Wòakpɔ esiawo eve ko ne gadzraɖoɖi nya si le Key akpa la me nyuie.** Ne akpa la mewo le eme o, alo gakpɔsafui alo nukpɔsafui le eme, Zkool fia **Use Internal Change** kple **H/W Ledger** ko. Ta gadzraɖoɖi nya la gbã, eye emegbe ʋu Advanced Options.
 
-### 2) Ga siwo le gakotoku si zã nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko me la ƒuƒu ɖe go
+### 2) Atsɔ ga tso gakotoku si zã gaɖoƒe ƒe dzesiwo ko me dze go
 
-Ne gakotoku tsã alo account la xɔ **nuwo ƒe ʋuʋuɖi ZEC ko**, trɔ account la va eme gbã, kpɔ nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi siwo wozã la katã, eye emegbe tsɔ ga la ɖo gakotoku si zã ɣaɣla fifia, si le wò ŋutɔ ƒe asi me la me. Mèbu be gakotoku ƒe ŋkɔ tsã aɖe zãa nuwo ƒe ʋuʋuɖi ko la o; dɔwɔnu aɖewo ɖo ɣaɣla zãzã ɖe wo me le version siwo va emegbe me.
+Ne gakotoku alo akɔnt xoxoa zã **transparent ZEC ko**, gɔmeɖe akɔnt la gbã, di gaɖoƒe ƒe dzesi transparent siwo wozã la katã, eye emegbe tsɔ ga la yi ɣaɣla teƒe yeye si le wò dzikpɔkpɔ te. Mebu be gakotoku ƒe ŋkɔ xoxo aɖe zã gaɖoƒe ƒe dzesi transparent ko le ɣeyiɣi katã me o; nuwɔwɔ aɖewo tsɔ ɣaɣla dɔwɔwɔ hã kpe ɖe eme le version siwo va emegbe me.
 
-1. Trɔ account la va eme kple mɔ siwo le etsɔ la.
-2. Ʋu account la, eye yi **Receive Funds** axa la dzi.
-3. Ɖo atsyɔkɔ le top bar la dzi (**Find other transparent addresses**). Gakotoku siwo trɔa gaɖoƒe ƒe dzesiwo, abe Ledger kple Exodus ene, tsoa nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi geɖe le seed ɖeka me, eye esia kplɔa gaɖoƒe ƒe dzesi siwo ga le wo me la kpɔ.
-4. **Trɔ account la va eye sync ene emegbe.** Gaɖoƒe ƒe dzesi siwo wodi fifia la ɖe woƒe ga la ɖe go le scan si kplɔe la me ko, eya ta ne èdzudzɔ esia la, aɖe abe sweep la mekpɔ nu aɖeke o ene.
-5. Yi **Send** axa la dzi. Wòakpɔ dzesimɔnu ɖeka eve kple etɔ̃ le balance la gbɔ. Womeŋlɔ nya ɖe wo ŋu o, eya ta ɖo wò asi dzi alo ɖo asi ɖe wo dzi suƒe be nàkpɔ woƒe ŋkɔwo:
-   - **Shield One** (shield si ŋɔŋlɔ le edzi) trɔa nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi ɖeka ɖeka.
-   - **Shield All** (shield si yɔ) trɔa ga si le nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo katã me ɖe ɖeka.
-   - **Unshield All** (atikelɔ si ʋu) trɔa ga la ɖe mɔ bubu dzi, yi nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi me.
+1. Gɔmeɖe akɔnt la kple mɔnu siwo le etsɔ la
+2. ʋu akɔnt la eye nàyi **Receive Funds** axa la dzi
+3. Ka ahlãgɔsɔkpɔnu si le axa dzi la dzi (**Find other transparent addresses**). Gakotoku siwo trɔa gaɖoƒe ƒe dzesiwo, abe Ledger kple Exodus ene, wɔa gaɖoƒe ƒe dzesi transparent geɖe tso gadzraɖoɖi nya ɖeka me, eye dɔwɔnu sia kpɔa esiwo si ga le.
+4. **Trɔ akɔnt la eye nàtsɔe asĩ emegbe.** Gaɖoƒe ƒe dzesi siwo xɔ womeɖo ŋku wo ŋu la, wòakpɔ wo ƒe ga ko le scan si gbɔna me; nenye be nàtsɔe asĩ o la, afia abe sweep la mekpɔ nu aɖeke o ene.
+5. Yi **Send** axa la dzi. Le ga ƒe dzidzimefia la gbɔ la, icon button atɔ̃ le. Womŋlɔ ŋkɔ aɖeke ɖe wo ŋu o, eya ta nàtsɔ asi ɖe wo ŋu alo nàde asi ɖe wo dzi be nàkpɔ wo ƒe ŋkɔ:
+   - **Shield One** (ɣaɣla dzesi si wotsɔ gɔmeɖeɖe ɖo) trɔa ga tso gaɖoƒe ƒe dzesi transparent ɖeka si ɖeka
+   - **Shield All** (ɣaɣla dzesi si yɔ) trɔa nuwo katã tso gaɖoƒe ƒe dzesi transparent ɖe sia ɖe me ɣekaɣi
+   - **Unshield All** (gaɖe padlock) zɔa mɔ bubu dzi, yi gaɖoƒe transparent me
 
-> **Shield One enye mɔ si ɖo ɣaɣla le edzi wu.** Ne ètrɔ gaɖoƒe ƒe dzesi geɖe le gaɖoɖo ɖeka me la, wòɖe wo ƒe dzidzime ɖe go na ame sia ame, be wo katã nye ame ɖeka tɔ. Zkool ŋutɔ ɖe nya sia dze go hafi wòazã Shield All.
+> **Shield One nye mɔnu si ɣaɣla wu.** Ne èɣa gaɖoƒe ƒe dzesi geɖe le gaɖoɖo ɖeka me la, wògblɔ le dutoɖo me be ame ɖeka siwo le wòawo. Zkool ŋutɔ hã ɖo kɔkɔe ɖe esia ŋu hafi wòawɔ Shield All.
 
-6. Ɖo gaɖoɖo la ƒe nyawo me kpɔ, eye ɖoe ɖa.
+6. Kpɔ gaɖoɖo la, eye nàɖoe ɖe mɔ
 
-Unshield All nyo ne èle ga ɖem ɖe gatrɔƒe si xɔa nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko la. Woɖea gaɖoɖo la ƒe buttons siwo ɖe ga la ɣaɣla nu la fia ne account la le ɣaɣla ƒe gaɖoƒe ƒe dzesi, eye Unshield All ko ne eƒe nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi le.
+Unshield All wɔa dɔ ne èɖea ga yi gatrɔƒe si xɔa gaɖoƒe ƒe dzesi transparent ko. Wòakpɔ shielding buttonwo ko ne akɔnt la si gaɖoƒe ƒe dzesi ɣaɣla le, eye wòakpɔ Unshield All ko ne gaɖoƒe ƒe dzesi transparent le.
 
-## Zecwallet Lite kple gakotoku tsãwo ƒe gaɖeɖe kple Argos
+## Zecwallet Lite kple legacy gakotoku ƒe ŋuɖoɖo kple Argos
 
-[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) megakpɔa dɔwɔwɔ le edzi o, eye wode repository la ɖe nuŋlɔɖi ƒe nu me. Eƒe seed ƒe ŋutinu dzadzraɖoɖo to vovo tso ɖoɖo si gakotoku siwo zãna fifia zãna la ŋu, eya ta ne ètsɔ nya ma ke ɖo gakotoku yeye me la, ate ŋu asi ga si le Zecwallet Lite ƒe gaɖoƒe ƒe dzesi siwo wotsɔ kpɔ bubu la me. [Argos](https://argos.sovright.com), tso Sovright, nye gaɖeɖe dɔwɔwɔ teƒe si wòwɔ ɖe desktop dzi, eye wòwɔe na esia kple gaɖeɖe nɔnɔme tsã bubuwo.
+[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) mele dɔwɔwɔ te azɔ o, eye wowɔ eƒe repository ƒe archive. Eƒe gadzraɖoɖi nya si wòtsɔna dze safuiwo gɔme la to vovo tso ɖoɖo si gakotoku yeye zãna la ŋu; eya ta gadzraɖoɖi nya ma ɖe gakotoku yeye me la, ate ŋu amekpɔ ga si le Zecwallet Lite ƒe gaɖoƒe ƒe dzesi siwo dze eme bubu me. [Argos](https://argos.sovright.com), si tso Sovright, nye desktop ƒe ŋuɖoɖo teƒe si wowɔ na esia kple legacy ŋuɖoɖo nɔnɔme bubuwo.
 
-Argos ɖoa Zecwallet Lite ƒe seed kple gakotoku ƒe faɛlwo, zcashd `wallet.dat`, Sapling extended gazazãsafui si le ɖeka ɖeka ene, kple Sprout ƒe gazazã nu. Na Sprout la, Zecwallet Lite seed ko mesɔ o, elabena wotsɔ safui siawo wòwɔ le vovo. Argos nye gaɖeɖe dɔwɔnu, menye gakotoku si nàzãna gbe sia gbe o: kpɔ nu si wòle asii la le wò ŋutɔ ƒe teƒe, wɔ scan, eye emegbe ƒu ga la ɖe gakotoku si wòle wò ŋutɔ ƒe asi me, si wozãna fifia la me.
+Argos xɔa Zecwallet Lite gadzraɖoɖi nya kple gakotoku ƒe faɛlwo, zcashd `wallet.dat`, Sapling extended gazazãsafui si le eɖokui si, kple Sprout ƒe gazazã nuwo. Na Sprout, Zecwallet Lite gadzraɖoɖi nya ko mesɔ o, elabena wotsɔ safui mawo wɔ ɖeka. Argos nye ŋuɖoɖo dɔwɔnu, menye gakotoku si nàzã gbe sia gbe o: kpɔ nu xoxowo le wò ŋutɔ ƒe kɔmpiuta dzi, scan, eye emegbe tsɔ ga yi gakotoku si woɖoa asi le eme fifia, si le wò dzikpɔkpɔ te.
 
-Least Authority [ɖo dzikpɔkpɔ le](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) dɔwɔnu la ŋu. Gaɖeɖe la ŋutɔ ko mehiã adzɔ aɖeke o. Gaɖeɖe ƒe sweep la me la, ate ŋu aɖe akpedada si wòna na Sovright.
+Least Authority [audit](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) dɔwɔnu la. Ŋuɖoɖo la ŋutɔ nye dɔwɔwɔ si womeɖea ga le eme o. Ga si nèdi be nàna Sovright la ate ŋu ade eme le sweep la wɔwɔ me.
 
-> **Mèŋlɔ seed ɖe website dzi gbeɖe o.** Argos ƒe site la nye teƒe si nàte ŋu atsɔ download kple [dɔwɔwɔ ƒe mɔfia](https://argos.sovright.com/guide.html) ko. Safuiwo le desktop app si wode asi te la me. BIP-39 checksum la woɖoa kpee le wò ŋutɔ ƒe teƒe. Seed ƒe teƒe la le ʋuʋu ne scan la dze egɔme. Ame sia ame si aŋlɔ wò nya be wòana seed la ye be "yeakpe ɖe ŋuwò be yeaxɔ wò ga" la le wò gbɔ be yeaɖe asi le wò nuwo ŋu.
+> **Meŋlɔ gadzraɖoɖi nya ɖe website dzi gbeɖegbeɖe o.** Argos ƒe site nye nu si wotsɔna ɖe agbalẽ la kple [dɔwɔnu zã ƒe kplɔla](https://argos.sovright.com/guide.html) ko. Safuiwo le desktop app si woɖo asi te. Wodze ɖase le BIP-39 checksum la ŋu le wò ŋutɔ ƒe kɔmpiuta dzi. Gadzraɖoɖi nya ƒe akpa la meɖea eye scan la dze egɔme. Ame sia ame si ɖo wò nyawo ɖe ɖoɖo me eye yɔ wò be nàna ye gadzraɖoɖi nya la "be yewoakpe ɖe wò ŋu axɔ wò ga" la, le futu me.
 
 ### Hafi nàʋu Argos
 
-1. Ɖo desktop app la tso [official Argos site](https://argos.sovright.com) alo [GitHub ƒe releases page](https://github.com/sovright/argos/releases). Kpɔ checksums alo signatures ne wotsɔ wo ɖe go.
-2. Zã Argos ƒe release si zãna fifia. Le September 18, 2026, **v1.3.0** nye si zãna fifia, eye wodo ŋu be wozã eya. Zã **v1.2.0 alo si sɔ gbɔ na gaɖeɖe le `wallet.dat` kple Sprout me**. Build siwo tsã wu 1.1.0 ate ŋu azɔ scan gake wòawɔ sweep siwo le ŋkeke hafi Ironwood va, si network la medze asi ɖe wo ŋu o; trɔ ɖe version yeye me eye gbugbɔ kpɔ.
-3. Wɔ dɔ le kɔmpiuta si me nèka ɖe edzi dzi. Zã full-disk encryption ne wòate ŋu. Mèna ame aɖeke nakpɔ screen la ne seed, passphrase alo gazazãsafui le eŋu.
-4. Dzra Destination Unified Address ɖo tso gakotoku si zãna fifia, si le wò ŋutɔ ƒe asi me, abe [ZODL](https://zodl.com/) ene. Kpɔ gaɖoƒe ƒe dzesi la le gakotoku ma me hafi nàɖoe ɖe Argos me.
+1. Ɗe desktop app la tso [official Argos site](https://argos.sovright.com) alo [GitHub releases page](https://github.com/sovright/argos/releases). Ne woda checksum alo asidede agbalẽ te si wòkpɔna la, kpɔe ɖa.
+2. Zã Argos release si wòkpɔna fifia. Le September 18, 2026 dzi la, **v1.3.0** nye si wòkpɔna fifia, eye wòanye si wòazã. Zã **v1.2.0 alo siwo tsoe yina na `wallet.dat` kple Sprout ŋuɖoɖo**. Build siwo xoxo wu 1.1.0 ate ŋu ascan gake wòatu sweep siwo do ŋgɔ na Ironwood, si gaƒuƒoƒo la dze le eme; trɔ release la eye nàte ake.
+3. Zã kɔmpiuta si nèɖo ŋu. Ne ehiã la, zã disk ƒe ɣaɣlaŋlɔŋlɔ ƒe ɖoɖo blibo. Meɖe video ɖe ame bubu ŋu ne gadzraɖoɖi nya, passphrase alo gazazãsafui le afi si wòkpɔna.
+4. Dzra Unified Address si nèdi be nàzã la ɖo tso gakotoku si woɖoa asi le eme fifia, si le wò dzikpɔkpɔ te, abe [ZODL](https://zodl.com/) ene. Kpɔ gaɖoƒe ƒe dzesi la le gakotoku ma me hafi nàta ɖe Argos me.
 
-### Seed gaɖeɖe
+### Gadzraɖoɖi nya ƒe ŋuɖoɖo
 
-1. Ʋu Argos eye tia **I have my 24-word seed phrase**. Seed gaɖeɖe mehiã gakotoku ƒe faɛl aɖeke o.
-2. Ɗo nya la me, eye ɖo **Validate seed** dzi. Ne wòŋlɔ be seed la de eme la, zɔ yi edzi.
-3. Ŋlɔ **birthday block height**, alo ɣeyiɣi si wòbu be gakotoku la wɔe la ƒe nɔnɔme si le egbɔ wu. Height si le bɔbɔe wu la na wò scan la awɔ dɔ ɣeyiɣi didi wu, gake èle dedie wu ne ètia height si va yi xoxo wu.
-4. Le server controls la te la, zã current-server preset, alo ŋlɔ lightwalletd ƒe URLwo. URL siwo wotsɔ comma wòɖo ɖe wo dome la, woakpɔ wo le woƒe ɖoɖo me. Xɔsewo:
+1. ʋu Argos eye tia **I have my 24-word seed phrase**. Gadzraɖoɖi nya ŋuɖoɖo mehiã gakotoku ƒe faɛl o.
+2. Ta nya la eye nàka **Validate seed** dzi. Ne wògblɔ be gadzraɖoɖi nya la nyuie la, yi edzi.
+3. Ŋlɔ **birthday block height**, alo wòɖo ŋku ŋu kpɔŋu le ɣeyiɣi si wotu gakotoku la. Height si wòle xoxo wu la wònɔa dzome ke wòkpɔa dedie wu height si nèbu ko.
+4. Le server ƒe dzikpɔnuwo te la, zã current-server preset, alo ŋlɔ lightwalletd URLs. URLs si wotsɔ koma ƒo nu ɖe wo dome la, wòatsɔ wo adaɖoɖo ɖe wo ŋu. Dɔwɔwɔ siwo le dutoɖo me la:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
-5. Ɗo Destination Unified Address la me.
-6. ɖo **start scan** dzi. Esia ate ŋu awɔ dɔ le ɣleti ɖeka ƒe afã alo ŋkeke geɖe me, ɖe birthday height la nu. Àte ŋu aɖe eŋu, eye emegbe ʋu workspace ma ke; scan la agbugbɔ dze egɔme.
-7. Ne scan la wu la, kpɔ balance, fee estimate, kple teƒe si ga la ayi me la ƒe nyawo, eye emegbe ɖo **sweep** dzi.
+5. Ta Unified Address si nàzã la.
+6. Ka **start scan** dzi. Esia ate ŋu aɖo miniti alo ŋkeke geɖe, le birthday height la ŋu. Àte ŋu awu eye nàʋu workspace ma ke; scan la akɔ ɖe edzi.
+7. Ne scan la wu la, kpɔ ga ƒe dzidzimefiawo, adzɔ ƒe ɖoɖo kple teƒe si ga la yina, eye emegbe nàka **sweep** dzi.
 
-Sweep la ɖoɖe ɖa la, womate ŋu atrɔe o. Dzra gakotoku ƒe faɛl gbãtɔ la ɖo vasei gaƒuƒoƒo si hiã la katã woƒu ɖo, eye gakotoku si ga la ayi me la fia ga si wòbu be anɔ eŋu. Ne gaɖeɖe la wu la, dzudzɔ safui tsãwo zãzã, eye mègazã wo na dɔwɔwɔ yeye o.
+Gaɖoɖo sweep ƒe gɔmeɖeɖe ɖe dutoɖo la mewɔna nu si womeate ŋu atrɔ o. Dzra gakotoku xoxoa ƒe faɛl la ɖo vaseɖe gaƒuƒoƒo siwo wòhiã la katã tsɔ sweep va, eye gakotoku si nèɖo la ɖe ga si nèbui la fia. Ne ŋuɖoɖo la wu la, ɖe legacy safuiwo ɖe teƒe, eye meɖe wo ŋu akɔnt yeye o.
 
-### Gakotoku ƒe faɛlwo kple safui siwo le ɖeka ɖeka ene
+### Gakotoku ƒe faɛlwo kple safui siwo le woɖokui si
 
-Le welcome screen la, **I have a wallet file** kpɔna Zecwallet Lite ƒe faɛl, zcashd `wallet.dat`, alo Sapling extended gazazãsafui siwo le ɖeka ɖeka ene. Sprout ƒe gazazãsafui siwo le ɖeka ɖeka ene la, Argos ƒe Sprout gaɖeɖe mɔ/CLI wɔa dɔ kple wo.
+Le welcome screen la, **I have a wallet file** ɖo nu ŋu be Zecwallet Lite ƒe faɛl, zcashd `wallet.dat`, alo Sapling extended gazazãsafui si le eɖokui si. Sprout gazazãsafui ƒe ŋuɖoɖo si wotsɔ safuiwo wɔ ɖeka la, Argos ƒe Sprout ŋuɖoɖo mɔnu/CLI wɔa dɔ ɖe eŋu.
 
-Argos ɖoa gakotoku ƒe faɛlwo, eye mètrɔa wo o. Ne gakotoku la le encryption me la, ŋlɔ passphrase la ne woabia; wozãe le memory me, eye womede ɖe disk dzi o. Kpɔ nuwo ƒe ʋuʋuɖi, Sapling, kple Sprout ƒe safuiwo xexlẽ le scan la hafi.
+Argos xɔa gakotoku ƒe faɛlwo meɖea wo gɔme o. Ne wotsɔ gakotoku la ɣa la, ŋlɔ passphrase la ne woɖe kuku; wozãa le ŋkuɖoɖo me, eye womeŋlɔe ɖe disk dzi o. Kpɔ transparent, Sapling kple Sprout ƒe safuiwo ƒe agbɔsɔsɔ hafi nàdze scan gɔme.
 
-Womexɔa nukpɔsafuiwo na sweep o, elabena womate ŋu atsɔ wo aɖe mɔ na gazazã o.
+Nukpɔsafuiwo mewɔa dɔ na sweep o, elabena womate ŋu aɖe mɔ be woazã ga.
 
-### Sprout ƒe nyatakakadzesiwo
+### Sprout ƒe didienuwo
 
-Zecwallet Lite seed mete ŋu kpɔa Sprout safuiwo o. Wotsɔ safui siawo wòwɔ le vovo. Xɔ Sprout tso zcashd `wallet.dat`, alo tso gazazãsafui si le ɖeka ɖeka ene le CLI me.
+Zecwallet Lite gadzraɖoɖi nya mewɔa Sprout safuiwo gɔme o. Wotsɔ safui mawo wɔ ɖeka. Xɔ Sprout tso zcashd `wallet.dat` me, alo tso gazazãsafui si le eɖokui si le CLI me.
 
-Ne faɛl la si do gaɖeɖe mɔna la le didienu ƒe data kple cached witness la asii la, Argos ate ŋu aɖe **Sprout ƒe ga la sweep** si me gaɖoɖonu scan aɖeke mehiã o. Ne menye nenema o la, ate ŋu awɔ full-block scan si wòate ŋu atrɔ le P2P network la dzi. Scan ma me ga geɖe le, eye wòle didi. Checkpoint si wòŋlɔ la le gazazã mɔli, eya ta dzrae ɖo abe gakotoku gbãtɔ ene.
+Ne faɛl la si didienu si woate ŋu azã kple cached witness xoxo le eme la, Argos ate ŋu aɖe **Sweep Sprout ƒe ga** afia, si mehia gaɖoɖonu ƒe scan o. Ne mele eme o la, ate ŋu awɔ gaɖoɖowo ƒuƒoƒe ƒe scan si woate ŋu akɔ ɖe edzi le P2P gaƒuƒoƒo dzi. Scan sia bɔbɔ o, eye wòwɔa dɔ bliboa zi geɖe. Checkpoint si wòŋlɔna ƒe asɔgbe le eŋu be woazã ga, eya ta dzrae ɖo abe gakotoku xoxoa ene.
 
-Sprout ƒe value ate ŋu ayi Sapling ko. Ne Sapling ƒe ga siwo dzi ku, eye wòate ŋu azã wo la, tsɔ wo yi **Ironwood** kple gakotoku si zãna fifia, si ɖo Sapling account si woɖe la ŋu. Mèganɔ Sapling ko o.
+Sprout ƒe ŋusẽ ate ŋu adze Sapling me ko. Ne Sapling ƒe ga la ɖe eme eye wòate ŋu azã la, tsɔe ayi **Ironwood** emegbe kple gakotoku si wòkpɔna fifia si dze Sapling akɔnt si woxɔ la ŋu. Meɖe asi le Sapling me o.
 
-## Ga si woɖe la kple Ironwood gaƒuƒoƒo
+## Ga si woxɔ kple gaƒuƒoƒo Ironwood
 
-Tso esime Ironwood (NU6.3) upgrade la ɖo dɔ le July 28, 2026 la, Orchard gaƒuƒoƒo la zãna na gazazã ɖeɖe ko. Value yeye aɖeke mate ŋu ade eme o, eye value si le eme la ɖea le gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe me yi Ironwood.
+Tso esime Ironwood (NU6.3) update wɔ dɔ le July 28, 2026 dzi la, Orchard gaƒuƒoƒo zãna na gazazã ko. Ga yeye aɖeke mate ŋu ade eme o, eye ga si le eme xoxo la, wòatsɔ gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe ɖe Ironwood me adze go.
 
-Ne ga si woɖe la le Orchard me la, tsɔe yi Ironwood kple **gakotoku si zãna fifia ƒe ga trɔtrɔ mɔ si wòwɔ eŋu**. Orchard le dɔ me be wòaxɔ ga ko le NU6.3 megbe.
+Ne ga si nèxɔ la le Orchard me la, tsɔe yi Ironwood kple **gakotoku yeye ƒe trɔtrɔ mɔnu si wotsɔ ɖo eme**. Orchard nyateƒeɖoƒe mɔ si woate ŋu adze le eme ko tso NU6.3 megbe.
 
-Zkool 6.37.0 nye si zãna fifia le November 12, 2026, eye wòɖo Ironwood eŋu. Zã 6.35.0 alo si sɔ gbɔ na; build tsãwo menya NU7 ƒe Mainnet ɖoɖo ƒe height (gaɖoɖowo ƒuƒoƒe 3,543,405) o, eya ta wòawɔ gaɖoɖowo kple ɖoɖo siwo nɔ doŋgɔ na NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Eƒe trɔtrɔ ɖoɖo dea ɣaɣla ŋu, gake menye nu ma ke kple ZIP 318 ƒe ɖoɖo dzadzraɖoɖi o. Gakotoku bubu siwo zãna fifia ate ŋu azã ZIP 318 si wɔna ɖoɖo le akpa geɖewo me. Zɔ kple gakotoku si wòɖo la ƒe trɔtrɔ axa si zãna fifia kple release notes, eye mèwɔ ga amount alo mɔɖeɖe aɖeke le wò ŋutɔ ƒe susu me o.
+Zkool 6.37.0 nye si wòkpɔna fifia le November 12, 2026, eye wòdoa ŋusẽ Ironwood. Zã 6.35.0 alo siwo tsoe yina; build siwo xoxo wu mele NU7 ƒe Mainnet wɔwɔ ƒe gaɖoɖowo ƒuƒoƒe height (3,543,405) ŋu nyanya o, eya ta wòatu gaɖoɖowo kple sededzi siwo dze ŋgɔ na NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Eƒe trɔtrɔ ƒe ɖoɖo dzra ɣaɣla ŋu, gake menye abe wòɖe asi be ZIP 318 wɔwɔ dze eme ene o. Gakotoku yeye bubuwo ate ŋu azã ZIP 318-ɖoɖo ƒe trɔtrɔ siwo wòwɔna ɖe akpa geɖe me. Zã gakotoku si wode ɖe wò asi ƒe trɔtrɔ axa kple release notes si wòkpɔna fifia la, eye mewɔ ga alo ɣeyiɣi ƒe ɖoɖo si nèɖo ŋu o.
 
-Trɔtrɔ si wɔa ɖoɖo le akpa geɖewo me ate ŋu azã gaɖoɖo geɖe, eya ta adzɔ blibo la ate ŋu asɔ wu gaɖoɖo ɖeka ƒe adzɔ.
+Trɔtrɔ si wɔa dɔ le akpa geɖe me ate ŋu azã gaɖoɖowo geɖe, eya ta adzɔ blibo la ate ŋu asɔ wu gaɖoɖo si wowɔ zi ɖeka.
 
-> **Wole trɔtrɔ ƒe ga amountwo ɖe go.** Ne value la tso gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe me la, wò amount kple block ƒe height la ɖea le on-chain, togbɔ be ame si do ga la kple ame si xɔe la ɖe ɣaɣla nu. Zã gakotoku la ƒe ɣaɣla/trɔtrɔ le akpa geɖewo me ƒe ɖoɖo ne ɣaɣla le vevie, eye zã network ƒe ɣaɣla abe Tor alo ɣaɣla mɔ bubu si me wòka ɖe edzi ene ne esɔ. Network ƒe ɣaɣla ate ŋu aɣla wò IP ŋuɖoɖo; meɣla crossing amount si woɖe ɖe go la o.
+> **Wòakpɔ trɔtrɔ ƒe ga le dutoɖo me.** Ne ga la to gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe me la, wòakpɔ ga ƒe agbɔsɔsɔ kple gaɖoɖowo ƒuƒoƒe ƒe height le gaɖoɖonu dzi, gake amesi ɖo ga la kple amesi si woxɔ la gale ɣaɣla me. Zã gakotoku la ƒe trɔtrɔ mɔnu si dzra ga ɣaɣla alo wɔ trɔtrɔ le akpa geɖe me ne ɣaɣla vevie; ne wòsɔ la, zã gaɖoɖonu ƒe ɣaɣla mɔnu abe Tor alo ɣaɣla ŋuɖoɖo bubu si nèɖo ŋu ene. Gaɖoɖonu ƒe ɣaɣla ate ŋu aɣa IP link wò, gake meɣa ga si to dutoɖo me la o.
 
-## Gaɖeɖe Didime kple ZExCavator
+## Ŋuɖoɖo ƒe Ŋuŋlɔ̃ kple ZExCavator
 
-[ZExCavator](https://github.com/zingolabs/zexcavator) nye **dɔ si woɖo ɖe dɔwɔwɔ me**, Zingo Labs gaɖeɖe dɔwɔwɔ si le fokusu ɖe Zecwallet Lite gakotoku ƒe faɛlwo kple gakotoku ƒe format trɔtrɔ ŋu fifia. Eƒe README la ɖo gaɖeɖe dɔwɔlawo ɖe **Zingolib** export mɔ dzi fifia, esime wòle dɔ wɔm be wòakpe ɖe ZeWIF ƒe dɔwɔwɔ blibo la ŋu.
+[ZExCavator](https://github.com/zingolabs/zexcavator) nye Zingo Labs ƒe Zecwallet Lite gakotoku ƒe faɛlwo kple gakotoku ƒe ɖoɖo trɔtrɔ ŋuɖoɖo dɔwɔwɔ si wòle dɔwɔwɔ me fifia. Eƒe README fifia kplɔa ame siwo di be yewoaŋuɖo ga la ɖo **Zingolib** ƒe goɖeɖe ƒe mɔnu dzi, esi le ɣeyiɣi ma ke me ZeWIF ƒe ŋuɖoɖo si blibo la wole dɔ wɔm.
 
-Bu eŋu abe dɔwɔnu na gaɖeɖe si me nɔnɔme dzi le alo si zɔ akpa bubu dzi, menye mɔ si woazãna le gaɖeɖe siaa me gbãtɔ o. Na Zecwallet Lite seed, gakotoku ƒe faɛlwo, zcashd `wallet.dat`, kple gazazãsafui siwo wozãna si le ɖeka ɖeka ene la, te ŋu kpɔ Argos gbã. Kpɔ nu si woɖe le ZExCavator me la le gakotoku si wozãna fifia me, hafi nàɖo ŋu ɖe eŋu.
+Zãe abe dɔwɔnu si wɔ dɔ geɖe alo si woazã le nɔnɔme mɔxexe me ene, ke menye ŋuɖoɖo mɔnu si wòana ame geɖe o. Na Zecwallet Lite gadzraɖoɖi nya, gakotoku ƒe faɛlwo, zcashd `wallet.dat`, kple gazazãsafui siwo le eɖokui si si wotsɔ ɖo dɔ la, te kpɔ Argos gbã. Ɖo nu siwo nèxɔ tso ZExCavator me ɖe gakotoku si woɖoa asi le eme fifia me hafi nàtsɔ wo adze agbagba.
 
-## Gaɖeɖe le dɔwɔla siwo le dɔ me gbɔ, ne seed mele asiiwò o
+## Ŋuɖoɖo si ame siwo wotsɔ dzidzime nɔnɔa dɔe, ne gadzraɖoɖi nya mele asiwò o
 
-Ne seed alo safui la bu la, wò ŋutɔ ƒe restore mate ŋu adze egɔme o. Ame aɖewo le nɔnɔme sia me zãa gaɖeɖe dɔwɔwɔ firm siwo le dɔ me na password si ŋu woŋlɔ gbe, hardware gblẽ, alo disk si womeate ŋu axlẽ o.
+Ne gadzraɖoɖi nya alo safui la bu la, ŋuɖoɖo si wòwɔna ɖe wò ŋutɔ ƒe dɔwɔnu dzi mate ŋu adze egɔme o. Ame aɖewo siwo le nɔnɔme sia me zãa dɔwɔwɔ teƒe si ame siwo wotsɔ dzidzime nɔnɔa dɔe wɔna, na password si woŋlɔ be yebu, hardware ƒe nyɔxɔxɔ, alo disk si woate ŋu axle o.
 
-Mɔ sia menye seed si le wò asii la trɔtrɔ kple eŋu ɖeka o. Mègana seed si zãna na ame aɖeke si ɖe kuku be "yeaɖe asi le gaɖeɖe me" na wò o. Esiame service sia ƒe scam nɔnɔme la dze ŋgɔ geɖe.
+Mɔnu sia menye abe gadzraɖoɖi nya si le wò asi la gɔmeɖeɖe ene o. Meɖo gadzraɖoɖi nya si wɔa dɔ ɖe ame sia ame si ɖoe na be ye "axɔ wò ga na wò" o. Mɔnu si wòtsɔna fia be wòawɔ futu le dɔ sia me nyo ŋutɔ.
 
-[Unciphered](https://unciphered.com) nye firm ɖeka si wɔa dɔ sia le wo ŋutɔ ƒe dɔwɔƒe, eye nuŋlɔɖi abe Wired ene ŋu wɔ woƒe nya. Wo nye crypto gaɖeɖe service si wɔa dɔ ɖe akpa geɖe, menye Zcash ŋutɔ ƒe dɔwɔnu o, eye woxɔa ga ɖe dɔ la ta. ZecHub meɖo dzesi ɖe gaɖeɖe firm aɖeke ŋu o. Ne èbia mɔ sia la, kpɔ official domain la le wò ŋutɔ ƒe asi me, eye bu be ame sia ame si dze wò dzi gbeɖe la nye fɔdɔla.
+[Unciphered](https://unciphered.com) nye dɔwɔƒe ɖeka si wɔa dɔ sia le eƒe dɔwɔƒe ŋutɔ, eye nuŋlɔɖi siwo le Wired me ene dze nya ɖe eŋu. Wò nye crypto ƒe ŋuɖoɖo dɔwɔƒe si wɔ dɔ nyinaa, menye Zcash ŋutɔ ƒe dɔwɔnu o, eye wòxɔa ga na dɔwɔwɔ la. ZecHub medoa ŋusẽ dɔwɔƒe aɖeke o. Ne ètia mɔ sia la, kpɔ official domain la le wò ŋutɔ ƒe mɔnu dzi, eye bu ame sia ame si dɔa wò nya ɖe DM gbã la be wònye fujɔla.
 
-Ne seed alo gazazãsafui si zãna le asiiwò la, dze egɔme kple wò ŋutɔ ƒe teƒe gaɖeɖe mɔ, abe Zkool alo Argos le wò kɔmpiuta ŋu ene.
+Ne gadzraɖoɖi nya alo gazazãsafui si wɔa dɔ ɖe wò asi la, dze egɔme kple mɔnu si wòwɔna ɖe wò ŋutɔ ƒe dɔwɔnu dzi, abe Zkool alo Argos ene.
 
-## YWallet megakpɔa dɔwɔwɔ le edzi o
+## Womeɖoa asi le YWallet me azɔ o
 
-YWallet nye gaɖeɖe dɔwɔnu si wodo ŋu ɖe axa sia dzi le ɣeyiɣi didi aɖe me, eye mɔfiagblɔɖi tsãwo geɖe ɖo ame ɖe eŋu.
+YWallet nye ŋuɖoɖo dɔwɔnu si woɖo ɖe dzi le axa sia me le ɣeyiɣi didi aɖe, eye kplɔla xoxo geɖe gale ame siwo ɖoa wo ɖe eŋu.
 
-Eƒe mɔ̃ ƒe ɖoɖoŋlɔla la gblɔ fifia be YWallet megakpɔa dɔwɔwɔ le Zcash ŋu o tso esime Ironwood update la va, eye wòɖoa Zcash zãlawo ɖe **Zkool**, si nye nu si wova ɖo eŋu le ŋkeke siawo me la. Dzra YWallet seed/safui ƒe nu tsãwo ɖo, gake mèdze Zcash ƒe trɔtrɔ yeye ŋu le YWallet me o.
+Eƒe mɔ̃ ƒe ɖoɖoŋlɔla la gblɔ fifia be YWallet meɖea Zcash mɔ na o tso Ironwood update la megbe, eye ekplɔa Zcash wɔnɔlaewo ɖo **Zkool**, si nye mɔnu yeye si woɖoa asi le eme fifia. Dzra xoxo YWallet gadzraɖoɖi nya/safui ƒe nuwo ɖo, gake medze YWallet ƒe Zcash trɔtrɔ yeye gɔme o.
 
-Ne gaɖeɖe ƒe nu tsãwo tso Zcash le asiiwò tso YWallet gbɔ la, trɔ wo va eme le Zkool kple seed/safui mɔ si wozãna si le etsɔ la.
+Ne YWallet ƒe Zcash ŋuɖoɖo ƒe nuwo gale wò si xoxo la, gɔmeɖe wo le Zkool me kple gadzraɖoɖi nya/safui mɔnu si wotsɔ ɖo dɔ si le etsɔ la.
 
-## Axawo siwo dze ŋkɔ
+## Nyatakakadzraɖoƒe siwo wɔ ɖeka
 
-- [Gakotokuwo](/using-zcash/wallets) - gakotoku siwo woɖo eŋu le ŋkeke siawo me kple woƒe Ironwood ƒe dzadzraɖoɖi, si kpe ɖe Argos ŋu
-- [Ironwood](/zcash-tech/ironwood) - nu si upgrade la trɔ kple ta si wota ga la trɔna
-- [Nya kpuiwo](/using-zcash/memos) - mɔ si memo siwo ɖe ɣaɣla nu wɔa dɔ le
-- [Nukpɔsafuiwo](/zcash-tech/viewing-keys) - xexlẽ mɔ si me gazazã mɔli mele o
-- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - lightwalletd ƒe endpoint siwo le amewo ƒe asi me, si Argos ate ŋu azã
-- [Argos ƒe dɔwɔwɔ ƒe mɔfia](https://argos.sovright.com/guide.html) - mɔfiagblɔɖi si wòɖe le ŋkɔ kple dzesi la si tso Sovright
-- [Naomi Brockwell ƒe gaɖeɖe dɔwɔnuwo ŋuti nya](https://x.com/naomibrockwell/status/2079146521405333526) - Argos mɔfia kple nyatakakadzesi aɖe tso gaɖeɖe le dɔwɔla siwo le dɔ me gbɔ
+- [Gakotokuwo](/using-zcash/wallets) - gakotoku siwo woɖoa asi le eme kple woƒe Ironwood dedienu, siwo dome Argos hã le
+- [Ironwood](/zcash-tech/ironwood) - nu siwo update la trɔ kple nu si ta wotrɔa ga la
+- [Nya kpuiwo](/using-zcash/memos) - ale si nya kpui si wotsɔ ɣa la wɔa dɔ
+- [Nukpɔsafuiwo](/zcash-tech/viewing-keys) - nuwo kpɔkpɔ ko si me gazazã ŋusẽ mele o
+- [Gaɖoɖonu ƒe Nu kpɔkɔwo](/zcash-tech/lightwallet-nodes) - dutoɖo ƒe lightwalletd endpoint siwo Argos ate ŋu azã
+- [Argos dɔwɔnu zã ƒe kplɔla](https://argos.sovright.com/guide.html) - mɔfiafi si tso Sovright gbɔ
+- [Naomi Brockwell ƒe nyawo tso ŋuɖoɖo dɔwɔnuwo ŋu](https://x.com/naomibrockwell/status/2079146521405333526) - Argos mɔfiafi kple nya aɖe tso ame siwo wotsɔ dzidzime nɔnɔa dɔe ŋu

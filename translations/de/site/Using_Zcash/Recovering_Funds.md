@@ -1,212 +1,206 @@
-<a href="https://github.com/Zechub/zechub/edit/main/site/Using_Zcash/Recovering_Funds.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Seite bearbeiten"/>
-</a>
+# Zcash Wallet-Wiederherstellung von Geldern
 
-# Zcash Wiederherstellung von Wallet-Guthaben
-
-**Warum sollten Sie Ihr Wiederherstellungsmaterial aufbewahren?**
-
-Seeds, Spending Keys, Viewing Keys und Wallet-Dateien sind nicht austauschbar. Eine Seed-Phrase kann Wallet-Schlüssel für viele Wallets ableiten, ersetzt jedoch nicht jeden älteren Schlüssel oder jede Wallet-Datei. Ein Viewing Key kann geschützte Aktivitäten offenlegen, jedoch keine Ausgabe autorisieren.
-
-Die Wiederherstellung hängt davon ab, dass Sie über die richtige Ausgabeberechtigung und einen aktuell unterstützten Weg für den Pool verfügen, in dem sich die Guthaben befinden. Bewahren Sie Wiederherstellungsmaterial vertraulich auf und teilen Sie Seeds, Spending Keys oder Wallet-Dateien niemals mit Personen, denen Sie nicht vertrauen.
-
-# Sicherheit und Verantwortung
-
-Es ist entscheidend, dass Nutzer die Risiken beim Umgang mit privaten Schlüsseln verstehen und diese Schlüssel vor unbefugtem Zugriff schützen. Die Sicherheit der Guthaben hängt von der Verantwortung des Nutzers ab, seine privaten Schlüssel zu schützen.
-
-## Ältere geschützte Guthaben: Sprout, Sapling und Orchard
-
-Ältere geschützte ZEC müssen möglicherweise im Rahmen der Wiederherstellung migriert werden. Der Weg hängt davon ab, welcher geschützte Pool die Guthaben derzeit enthält.
-
-> **NU7 wurde am 6. November 2026 (UTC) bei Block 3.543.405 auf Mainnet aktiviert.** Das Upgrade lässt keine Transaktionen der Version 4 mehr zu ([ZIP 2003](https://zips.z.cash/zip-2003)), und Sprout-Guthaben können nur noch in Transaktionen der Version 4 ausgegeben werden. Daher funktioniert der Migrationsweg aus dem älteren Sprout-Pool nicht mehr.
+> **NU7 wurde am 6. November 2026 (UTC) bei Block 3.543.405 auf Mainnet aktiviert.** Dadurch sind Transaktionen der Version 4 nicht mehr zulässig ([ZIP 2003](https://zips.z.cash/zip-2003)). Da Sprout-Gelder nur in Transaktionen der Version 4 ausgegeben werden können, funktioniert der Migrationsweg aus dem älteren Sprout-Pool nicht mehr.
 >
-> **Sprout ist jetzt eingefroren.** Vorhandene Werkzeuge können Sprout-Guthaben nicht mehr in Sapling, transparente Adressen oder ein anderes Ziel übertragen. ZIP 2003 verbrennt keine Sprout-Guthaben und lässt die Möglichkeit einer künftigen Wiederherstellungsmethode offen, aber derzeit ist keine geplant. Wenn Sie Sprout-Schlüssel besitzen, bewahren Sie sie sicher auf.
+> **Sprout ist nun eingefroren.** Mit den vorhandenen Tools lassen sich Sprout-Gelder nicht mehr in Sapling, transparente Adressen oder ein anderes Ziel verschieben. ZIP 2003 vernichtet keine Sprout-Gelder und lässt die Möglichkeit einer künftigen Wiederherstellung offen, derzeit ist jedoch keine geplant. Wenn du Sprout-Schlüssel besitzt, bewahre sie sicher auf.
 
-## Die Antwort auf einer Seite
+Welcher Wiederherstellungsweg funktioniert, hängt davon ab, was du noch hast und wo sich die Gelder befinden. Seeds, Ausgabeschlüssel, Ansichts-Schlüssel und Wallet-Dateien sind nicht austauschbar. Aus einer Seed-Phrase lassen sich Wallet-Schlüssel für viele Wallets ableiten, sie ersetzt jedoch nicht jeden älteren Schlüssel oder jede Wallet-Datei. Mit einem Ansichts-Schlüssel lassen sich abgeschirmte Aktivitäten einsehen, aber keine Ausgaben autorisieren.
 
-| Ihre Guthaben befinden sich in | Migrationsweg | Was zu tun ist |
+## Sicherheit und Verantwortung
+
+Es ist entscheidend, dass Nutzer die Risiken im Umgang mit privaten Schlüsseln verstehen und diese vor unbefugtem Zugriff schützen. Die Sicherheit der Gelder hängt davon ab, dass Nutzer ihre privaten Schlüssel sorgfältig verwahren. Für die Wiederherstellung brauchst du die passende Ausgabeberechtigung und einen derzeit unterstützten Weg für den Pool, in dem die Gelder liegen. Halte Wiederherstellungsmaterial geheim und teile Seeds, Ausgabeschlüssel oder Wallet-Dateien niemals mit Personen, denen du nicht vertraust.
+
+## Beginne mit dem, was du hast
+
+> **Bevor du beginnst:** Stelle zunächst fest, **was du wiederherstellen möchtest und welches Wiederherstellungsmaterial dir noch vorliegt**. Für einen aktuellen Wallet-Seed oder einen unterstützten Ausgabeschlüssel, der nicht zu Sprout gehört, ist möglicherweise nur eine normale Wiederherstellung nötig. Für älteres Material – etwa einen Zecwallet Lite-Seed, eine ältere `wallet.dat` oder einen alleinstehenden Sapling- oder Sprout-Ausgabeschlüssel – kann ein spezieller Wiederherstellungsweg erforderlich sein.
+>
+> Wenn du vermutest, dass sich die Gelder in **Sprout** befinden, vergewissere dich, dass du noch ausgabeberechtigt bist, bevor du Zeit in die Wiederherstellung investierst. Eine `zc...`-Adresse oder Ansichts-Material allein reicht nicht aus, um die Gelder zu verschieben.
+>
+> **YWallet unterstützt Zcash seit Ironwood nicht mehr.** Verwende **Zkool** für gewöhnliche Wiederherstellungen aus unterstützten Seeds und Schlüsseln, die nicht zu Sprout gehören. Verwende **Argos** für die Wiederherstellung von Zecwallet Lite, ältere Wallet-Dateien und alleinstehende Ausgabeschlüssel für Sapling/Sprout. Bei Sprout ist Argos der erste Weg, den du versuchen solltest; im vollständigen Leitfaden wird auch die Ausweichmöglichkeit mit dem älteren Sidecar beschrieben.
+>
+> Richte dich bei der folgenden Tabelle danach, **was du tatsächlich hast**, und nicht danach, welches Wiederherstellungstool du noch in Erinnerung hast.
+
+| Du hast | Hier beginnen |
+| --- | --- |
+| Eine Seed-Phrase oder einen unterstützten **Ausgabeschlüssel, der nicht zu Sprout gehört**, aus einer aktuellen oder kürzlich gepflegten Wallet, einschließlich älterem YWallet-Zcash-Material | [Zkool](#fund-recovery-with-zkool) |
+| **Nur einen Ansichts-Schlüssel** | Zkool kann unterstützte Ansichts-Schlüssel für den Nur-Lese-Zugriff importieren. Ein Ansichts-Schlüssel kann jedoch keine Ausgaben bei der Wiederherstellung autorisieren. Suche den zugehörigen Seed oder Ausgabeschlüssel. |
+| Einen 24 Wörter langen **Zecwallet Lite-Seed** | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
+| Eine Zecwallet Lite oder zcashd `wallet.dat` oder einen alleinstehenden Sapling- / Sprout-Ausgabeschlüssel | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Seit dem 18. September 2026 ist v1.3.0 die aktuelle und empfohlene Version. Verwende v1.2.0 oder neuer für die Wiederherstellung von `wallet.dat` und Sprout. |
+| Sprout-Material, mit dem Argos nicht umgehen kann, oder eine Wiederherstellung, bei der du die älteren Komponenten selbst kontrollieren möchtest | Verwende den Sidecar-Weg für ältere Systeme im [vollständigen Leitfaden](/research/zec-pool-migration/view). |
+| Keinen funktionierenden Seed oder Ausgabeschlüssel, aber ein gesperrtes Gerät, ein vergessenes Passwort oder einen defekten Datenträger | [Professionelle Wiederherstellung](#professional-recovery-when-you-do-not-have-the-seed). Sende niemals jemandem, der sich unaufgefordert bei dir meldet, einen funktionierenden Seed oder Ausgabeschlüssel. |
+
+## Ältere abgeschirmte Gelder: Sprout, Sapling und Orchard
+
+Ältere abgeschirmte ZEC müssen möglicherweise im Zuge der Wiederherstellung migriert werden. Der Weg hängt davon ab, in welchem abgeschirmten Pool sich die Gelder derzeit befinden.
+
+### Welcher Weg für welchen Pool
+
+| Deine Gelder befinden sich in | Migrationsweg | Was zu tun ist |
 | --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** | Wenn Sie `wallet.dat` oder einen eigenständigen Sprout Spending Key haben, versuchen Sie zuerst den aktuellen Wiederherstellungsweg von Argos. Wenn Argos nicht geeignet ist, verwenden Sie den älteren Sidecar-Weg im vollständigen Leitfaden. Sprout muss zuerst in Sapling landen und anschließend nach Ironwood weitergeleitet werden. Seit der Aktivierung von NU7 (Block 3.543.405) können Sprout-Guthaben nicht mehr auf Mainnet bewegt werden; siehe den Hinweis oben. |
-| **Sapling** | **Sapling → Ironwood** | Eine Sprout-Wiederherstellungsumgebung ist nicht erforderlich. Verwenden Sie eine aktuelle Wallet, die Ihr spezifisches Sapling-Konto wiederherstellen oder dessen Guthaben ausgeben und Ironwood-Transaktionen erstellen kann. Ironwood-Unterstützung allein belegt keine Unterstützung für die Wiederherstellung älterer Sapling-Guthaben. |
-| **Orchard** | **Orchard → Ironwood** | Orchard kann nur noch zum Verlassen verwendet werden. Verwenden Sie den integrierten Migrationsablauf einer aktuellen kompatiblen Wallet von Orchard nach Ironwood. Siehe [Wiederhergestellte Guthaben und der Ironwood-Pool](#recovered-funds-and-the-ironwood-pool). |
+| **Sprout** | **Sprout → Sapling → Ironwood** | Wenn du `wallet.dat` oder einen alleinstehenden Sprout-Ausgabeschlüssel hast, versuche zuerst den aktuellen Wiederherstellungsweg für Argos. Wenn Argos nicht geeignet ist, verwende den Sidecar-Weg für ältere Systeme im vollständigen Leitfaden. Sprout muss zuerst in Sapling ankommen und kann anschließend zu Ironwood weitergeleitet werden. Seit der Aktivierung von NU7 (Block 3.543.405) können Sprout-Gelder auf Mainnet nicht mehr verschoben werden; siehe den Hinweis oben. |
+| **Sapling** | **Sapling → Ironwood** | Eine Wiederherstellungsumgebung für Sprout ist nicht nötig. Verwende eine aktuelle Wallet, die sowohl dein bestimmtes Sapling-Konto wiederherstellen oder ausgeben als auch Transaktionen für Ironwood erstellen kann. Die Unterstützung von Ironwood allein belegt keine Unterstützung für die Wiederherstellung älterer Sapling. |
+| **Orchard** | **Orchard → Ironwood** | Orchard erlaubt nur noch das Ausgeben bestehender Gelder. Verwende den integrierten Migrationsablauf einer aktuellen kompatiblen Wallet von Orchard zu Ironwood. Siehe [Wiederhergestellte Gelder und der Ironwood-Pool](#recovered-funds-and-the-ironwood-pool). |
 
 ### Entscheidungsablauf mit fünf Fragen
 
-1. **Handelt es sich um Sprout?** Eine Seed-Phrase allein weist auf einen Wiederherstellungsweg aus der späteren Sapling-/Orchard-Ära hin, nicht auf Sprout. Eine `zc...`-Adresse oder eine wiederhergestellte Wallet mit ausgewiesenem Sprout-Guthaben weist auf Sprout hin.
-2. **Welches Wiederherstellungsmaterial haben Sie?** Suchen Sie nach `wallet.dat`, dem alten Computer oder Datadir, einem `z_exportwallet`-Backup oder einem exportierten Sprout Spending Key. Eine `zc...`-Adresse allein genügt nicht.
-3. **Argos oder der ältere Sidecar?** Wenn Sie `wallet.dat` oder einen eigenständigen Sprout Spending Key haben und die Guthaben einfach übertragen möchten, versuchen Sie zuerst [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Verwenden Sie den älteren Sidecar-Weg im vollständigen Leitfaden, wenn Argos das Material nicht verarbeiten kann oder Sie den vollständigen Wiederherstellungsstack selbst kontrollieren möchten.
-4. **Haben Sie bereits ein synchronisiertes, nicht beschnittenes zcashd-Datadir?** Dies ist nur für den älteren Sidecar-Weg relevant. Kopieren Sie vorhandene Knotendaten erst nach einem sauberen Herunterfahren; andernfalls behandelt der Leitfaden die Optionen Snapshot und Neuaufbau.
-5. **Wo landen die Guthaben?** **Ironwood.** Sprout durchläuft zuerst Sapling, da es keine einzelne direkte Sprout-zu-Ironwood-Transaktion gibt. Halten Sie nicht bei Sapling an.
+1. **Ist es Sprout?** Eine Seed-Phrase allein deutet auf einen späteren Wiederherstellungsweg aus der Sapling/Orchard-Ära hin, nicht auf Sprout. Eine `zc...`-Adresse oder ein wiederhergestelltes Wallet, das ein Sprout-Guthaben meldet, deutet auf Sprout hin.
+2. **Welches Wiederherstellungsmaterial hast du?** Suche nach `wallet.dat`, dem alten Computer oder Datenverzeichnis, einer `z_exportwallet`-Sicherung oder einem exportierten Sprout-Ausgabeschlüssel. Eine `zc...`-Adresse allein reicht nicht aus.
+3. **Argos oder der ältere Sidecar?** Wenn du `wallet.dat` oder einen alleinstehenden Sprout-Ausgabeschlüssel hast und die Gelder einfach nur herausholen möchtest, versuche zuerst [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Verwende den Sidecar-Weg für ältere Systeme im vollständigen Leitfaden, wenn Argos mit dem Material nicht umgehen kann oder du den gesamten Wiederherstellungsstapel selbst kontrollieren möchtest.
+4. **Hast du bereits ein synchronisiertes, nicht beschnittenes zcashd-Datenverzeichnis?** Das ist nur für den Sidecar-Weg für ältere Systeme wichtig. Kopiere vorhandene Knotendaten erst nach einem sauberen Herunterfahren; andernfalls beschreibt der Leitfaden Möglichkeiten mit einem Schnappschuss oder einem Neuaufbau.
+5. **Wohin gelangen die Gelder?** **Ironwood.** Sprout führt zunächst über Sapling, da es keine einzelne direkte Transaktion von Sprout nach Ironwood gibt. Höre nicht bei Sapling auf.
 
 ### Vollständiger Migrationsleitfaden für den ZEC-Pool
 
-Den vollständigen Migrationsleitfaden mit detaillierten Wiederherstellungswegen, Befehlen, Gebühren, Hardwareanforderungen, Datenschutzaspekten, Fehlerbehebung und Quellhinweisen finden Sie im vollständigen Guide.
+Den vollständigen Migrationsleitfaden mit detaillierten Wiederherstellungswegen, Befehlen, Gebühren, Hardware-Anforderungen, Datenschutzüberlegungen, Fehlerbehebung und Quellenhinweisen findest du hier.
 
 **Version 1.1 · Aktualisiert am 18. September 2026**
 
-[Lesen Sie den vollständigen Migrationsleitfaden für den ZEC-Pool in ZecHub](/research/zec-pool-migration/view)
+[Den vollständigen Migrationsleitfaden für den ZEC-Pool in ZecHub](/research/zec-pool-migration/view) lesen
 
-> **Bevor Sie beginnen:** Stellen Sie zuerst fest, **was Sie wiederherstellen und welches Wiederherstellungsmaterial Sie noch besitzen**. Ein aktueller Wallet-Seed oder ein unterstützter Nicht-Sprout Spending Key benötigt möglicherweise nur eine normale Wiederherstellung. Älteres Material — etwa ein Zecwallet Lite Seed, eine ältere `wallet.dat` oder ein eigenständiger Sapling- oder Sprout Spending Key — benötigt möglicherweise einen speziellen Wiederherstellungsweg.
->
-> Wenn Sie glauben, dass sich die Guthaben in **Sprout** befinden, bestätigen Sie vor dem Einsatz von Zeit für die Wiederherstellung, dass Sie noch über Ausgabeberechtigung verfügen. Eine `zc...`-Adresse oder Viewing-Material allein reicht nicht aus, um die Guthaben zu bewegen.
->
-> **YWallet unterstützt Zcash nach Ironwood nicht mehr.** Verwenden Sie **Zkool** für gewöhnliche Nicht-Sprout-Wiederherstellungen aus unterstützten Seeds und Schlüsseln. Verwenden Sie **Argos** für die Wiederherstellung von Zecwallet Lite, älteren Wallet-Dateien und eigenständigen Sapling-/Sprout Spending Keys. Bei Sprout ist Argos der erste auszuprobierende Weg; der vollständige Leitfaden behandelt die ältere Sidecar-Alternative.
->
-> Verwenden Sie die nachstehende Tabelle anhand dessen, **was Sie tatsächlich besitzen**, nicht anhand des Wiederherstellungswerkzeugs, an das Sie sich erinnern.
+## Wiederherstellung von Geldern mit Zkool
 
-| Sie haben | Hier beginnen |
-| --- | --- |
-| Eine Seed-Phrase oder einen unterstützten **Nicht-Sprout Spending Key** aus einer aktuellen oder kürzlich gepflegten Wallet, einschließlich älterem YWallet-Zcash-Material | [Zkool](#fund-recovery-with-zkool) |
-| Nur einen **Viewing Key** | Zkool kann unterstützte Viewing Keys für Lesezugriff importieren, aber ein Viewing Key kann keine Wiederherstellungsausgabe autorisieren. Suchen Sie den entsprechenden Seed oder Spending Key. |
-| Einen 24-Wort-Seed von **Zecwallet Lite** | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| Eine Zecwallet Lite- oder zcashd-`wallet.dat` oder einen eigenständigen Sapling-/Sprout Spending Key | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Stand 18. September 2026 ist v1.3.0 aktuell und bevorzugt; verwenden Sie v1.2.0 oder neuer für die Wiederherstellung von `wallet.dat` und Sprout. |
-| Sprout-Material, das Argos nicht verarbeiten kann, oder eine Wiederherstellung, bei der Sie die älteren Komponenten selbst kontrollieren möchten | Verwenden Sie den älteren Sidecar-Weg im [vollständigen Leitfaden](/research/zec-pool-migration/view). |
-| Keinen funktionierenden Seed oder Spending Key, aber ein gesperrtes Gerät, ein vergessenes Passwort oder einen defekten Datenträger | [Professionelle Wiederherstellung](#professional-recovery-when-you-do-not-have-the-seed). Senden Sie niemals einen funktionierenden Seed oder Spending Key an jemanden, der Sie unaufgefordert kontaktiert. |
+[Zkool](https://github.com/hhanh00/zkool2/releases) ist der gepflegte Zcash-Nachfolger von YWallet desselben Entwicklers. Die Wallet unterstützt transparente und moderne Wiederherstellungswege für abgeschirmte Gelder, einschließlich älterer Sapling-Schlüssel, aber **nicht Sprout**.
 
-## Guthabenwiederherstellung mit Zkool
+Hier werden zwei Fälle behandelt:
 
-[Zkool](https://github.com/hhanh00/zkool2/releases) ist der gepflegte Zcash-Nachfolger von YWallet desselben Entwicklers. Es unterstützt transparente und moderne geschützte Wiederherstellungswege, einschließlich älterer Sapling-Schlüssel, jedoch **nicht Sprout**.
+1. **Wiederherstellen eines Kontos** aus einer Seed-Phrase, einem privaten Schlüssel oder einem Ansichts-Schlüssel
+2. **Abschöpfen von Geldern** aus einer Wallet, die ausschließlich transparente Adressen unterstützt hat
 
-Hier werden zwei Situationen behandelt:
+### 1) Konto wiederherstellen
 
-1. **Wiederherstellung eines Kontos** aus einer Seed-Phrase, einem privaten Schlüssel oder einem Viewing Key
-2. **Übertragen von Guthaben** aus einer Wallet, die ausschließlich transparente Adressen unterstützte
-
-### 1) Wiederherstellung eines Kontos
-
-1. Installieren Sie Zkool von der [Release-Seite](https://github.com/hhanh00/zkool2/releases) und öffnen Sie es.
-2. Tippen Sie im **Account Manager** (der Hauptseite) auf die Schaltfläche **+**, um zum Bildschirm **New Account** zu gelangen.
-3. Geben Sie einen **Account Name** zur Identifizierung dieses Kontos ein.
-4. Aktivieren Sie **Restore Account?**. Dadurch werden die Felder für Schlüssel und Geburtshöhe angezeigt.
-5. Fügen Sie Ihren Schlüssel in **Key (Seed Phrase, Private Key, or Viewing Key)** ein. Zkool akzeptiert Seed-Phrasen, geheime Sapling-Schlüssel, transparente erweiterte Schlüssel und unterstützte Viewing Keys. Ein Viewing Key ist schreibgeschützt und kann keine Ausgabe autorisieren.
-6. Geben Sie für ein altes Konto eine **Birth Height** ein. Zkool scannt keine Blöcke vor dieser Höhe. Wählen Sie daher eine Höhe vor der ersten Aktivität der Wallet, wenn Sie unsicher sind. Eine zu spät gesetzte Geburtshöhe kann dazu führen, dass echte Transaktionen als fehlend erscheinen.
+1. Installiere Zkool von der [Veröffentlichungsseite](https://github.com/hhanh00/zkool2/releases) und öffne die App
+2. Tippe in der **Kontoverwaltung** (der Hauptseite) auf die Schaltfläche **+**, um zum Bildschirm **Neues Konto** zu gelangen
+3. Gib einen **Kontonamen** ein, um das Konto zu kennzeichnen
+4. Aktiviere **Konto wiederherstellen?**. Dadurch werden die Felder für Schlüssel und Anfangshöhe eingeblendet
+5. Füge deinen Schlüssel in **Schlüssel (Seed-Phrase, privater Schlüssel oder Viewing Key)** ein. Zkool akzeptiert Seed-Phrasen, geheime Sapling-Schlüssel, erweiterte transparente Schlüssel und unterstützte Ansichts-Schlüssel. Ein Ansichts-Schlüssel ist schreibgeschützt und kann keine Ausgaben autorisieren.
+6. Gib für ein älteres Konto eine **Anfangshöhe** ein. Zkool scannt keine Blöcke vor dieser Höhe. Wähle daher eine Höhe vor der ersten Aktivität der Wallet, wenn du unsicher bist. Eine zu spät angesetzte Anfangshöhe kann dazu führen, dass echte Transaktionen scheinbar fehlen.
 
 ![Zkool New Account screen with Restore Account and Advanced Options both turned on](/content-images/zkool-restore-account-60b1d2777e.webp)
 
-7. Speichern Sie das Konto und synchronisieren Sie es anschließend.
+7. Speichere das Konto und synchronisiere es anschließend
 
-### Wiederherstellung eines Seeds aus einer anderen Wallet
+### Einen Seed aus einer anderen Wallet wiederherstellen
 
-Wenn der Seed aus einer Wallet stammt, die ZIP 316 folgt — einschließlich ZODL (früher Zashi), Zingo oder zcashd — aktivieren Sie **Advanced Options** und anschließend **Use Internal Change**, bevor Sie speichern.
+Wenn der Seed aus einer Wallet stammt, die ZIP 316 folgt – darunter ZODL (ehemals Zashi), Zingo oder zcashd –, aktiviere vor dem Speichern **Erweiterte Optionen** und schalte **Interne Änderung verwenden** ein.
 
-ZIP 316 verwendet eine separate interne Wechselgeldadresse. Die Wiederherstellung eines solchen Kontos ohne **Use Internal Change** kann dazu führen, dass Wechselgeldausgänge als fehlend erscheinen, obwohl die Guthaben weiterhin vorhanden sind.
+ZIP 316 verwendet eine separate interne Wechseladresse. Wenn du eines dieser Konten ohne **Interne Änderung verwenden** wiederherstellst, können Wechselgeld-Ausgaben scheinbar fehlen, obwohl die Gelder noch vorhanden sind.
 
-Unter **Advanced Options** befinden sich zwei weitere Felder:
+Unter **Erweiterte Optionen** gibt es zwei weitere Felder:
 
-- **Extra Passphrase (optional)**, nur falls die ursprüngliche Wallet eine verwendet hat
-- **Account Index**, falls die ursprüngliche Wallet mehrere Konten mit einem Seed hatte. Die Guthaben können sich unter einem anderen Index befinden.
+- **Zusätzliche Passphrase (optional)**, nur wenn die ursprüngliche Wallet eine verwendet hat
+- **Kontoindex**, wenn die ursprüngliche Wallet mehrere Konten mit einem Seed enthielt. Die Gelder könnten sich unter einem anderen Index befinden
 
-> **Diese beiden erscheinen erst, sobald sich eine gültige Seed-Phrase im Feld Key befindet.** Ist das Feld leer oder enthält es einen privaten Schlüssel oder Viewing Key, zeigt Zkool nur **Use Internal Change** und **H/W Ledger** an. Fügen Sie zuerst den Seed ein und öffnen Sie dann Advanced Options.
+> **Diese beiden Felder werden erst angezeigt, wenn ein gültiger Seed im Feld „Schlüssel“ steht.** Wenn das Feld leer ist oder einen privaten Schlüssel beziehungsweise Ansichts-Schlüssel enthält, zeigt Zkool nur **Interne Änderung verwenden** und **H/W Ledger** an. Füge zuerst den Seed ein und öffne dann die erweiterten Optionen.
 
-### 2) Guthaben aus einer Wallet nur mit transparenten Adressen übertragen
+### 2) Gelder aus einer Wallet mit ausschließlich transparenten Adressen abschöpfen
 
-Falls die alte Wallet oder das Konto nur **transparente ZEC** enthielt, stellen Sie zuerst das Konto wieder her, suchen Sie jede verwendete transparente Adresse und übertragen Sie die Guthaben anschließend an ein aktuelles geschütztes Ziel, das Sie kontrollieren. Gehen Sie nicht davon aus, dass eine alte Wallet-Marke immer ausschließlich transparent war; einige Produkte fügten in späteren Versionen geschützte Unterstützung hinzu.
+Wenn die alte Wallet oder das alte Konto **nur transparente ZEC** enthielt, stelle zuerst das Konto wieder her, suche alle verwendeten transparenten Adressen und verschiebe die Gelder dann an ein aktuelles abgeschirmtes Ziel, das du kontrollierst. Gehe nicht davon aus, dass eine ältere Wallet-Marke immer nur transparente Adressen unterstützt hat; einige Produkte ergänzten die Unterstützung abgeschirmter Adressen erst in späteren Versionen.
 
-1. Stellen Sie das Konto anhand der oben genannten Schritte wieder her.
-2. Öffnen Sie das Konto und gehen Sie zur Seite **Receive Funds**.
-3. Tippen Sie auf die Lupe in der oberen Leiste (**Find other transparent addresses**). Wallets, die Adressen rotieren, etwa Ledger und Exodus, erzeugen viele transparente Adressen aus einem Seed; damit finden Sie diejenigen mit Guthaben.
-4. **Setzen Sie das Konto anschließend zurück und synchronisieren Sie es.** Die neu gefundenen Adressen erfassen ihre Guthaben erst beim nächsten Scan. Wenn Sie dies überspringen, sieht es so aus, als hätte die Übertragung nichts gefunden.
-5. Gehen Sie zur Seite **Send**. Neben dem Guthaben befinden sich drei Symbolschaltflächen. Sie haben keine Textbeschriftungen; fahren Sie mit der Maus darüber oder drücken Sie lange, um ihre Namen anzuzeigen:
-   - **Shield One** (umrandetes Schild) überträgt jeweils eine transparente Adresse
-   - **Shield All** (ausgefülltes Schild) überträgt alles aus allen transparenten Adressen auf einmal
-   - **Unshield All** (offenes Vorhängeschloss) geht in die andere Richtung, zu einer transparenten Adresse
+1. Stelle das Konto anhand der obigen Schritte wieder her
+2. Öffne das Konto und rufe die Seite **Gelder empfangen** auf
+3. Tippe in der oberen Leiste auf die Lupe (**Weitere transparente Adressen finden**). Wallets, die Adressen wechseln, etwa Ledger und Exodus, erzeugen aus einem Seed viele transparente Adressen. Damit werden diejenigen gefunden, auf denen Gelder liegen
+4. **Setze das Konto anschließend zurück und synchronisiere es.** Die neu gefundenen Adressen erhalten ihre Guthaben erst beim nächsten Scan. Wenn du diesen Schritt überspringst, sieht es so aus, als hätte die Abschöpfung nichts gefunden
+5. Öffne die Seite **Senden**. Neben dem Guthaben findest du drei Schaltflächen mit Symbolen. Sie sind nicht beschriftet; fahre mit dem Mauszeiger darüber oder drücke lange darauf, um ihre Namen zu sehen:
+   - **Einzeln abschirmen** (umrandetes Schild) verschiebt jeweils eine transparente Adresse
+   - **Alle abschirmen** (ausgefülltes Schild) verschiebt alles von allen transparenten Adressen auf einmal
+   - **Alle entsperren** (offenes Vorhängeschloss) macht das Gegenteil und verschiebt Gelder an eine transparente Adresse
 
-> **Shield One ist die privatere Wahl.** Das Abschirmen mehrerer Adressen in einer Transaktion verknüpft sie öffentlich als derselben Person gehörend. Zkool warnt selbst davor, bevor Shield All ausgeführt wird.
+> **Einzeln abschirmen ist die datenschutzfreundlichere Option.** Wenn mehrere Adressen in einer Transaktion abgeschirmt werden, werden sie öffentlich als Adressen derselben Person verknüpft. Zkool weist vor dem Ausführen von „Alle abschirmen“ selbst darauf hin.
 
-6. Prüfen Sie die Transaktion und senden Sie sie.
+6. Überprüfe die Transaktion und sende sie
 
-Unshield All ist nützlich für Auszahlungen an eine Börse, die nur transparente Adressen akzeptiert. Die Abschirmungs-Schaltflächen erscheinen nur, wenn das Konto eine geschützte Adresse hat, und Unshield All nur, wenn es eine transparente Adresse hat.
+„Alle entsperren“ ist nützlich, wenn du Gelder an eine Börse abhebst, die nur transparente Adressen akzeptiert. Die Schaltflächen zum Abschirmen werden nur angezeigt, wenn das Konto eine abgeschirmte Adresse hat. „Alle entsperren“ wird nur angezeigt, wenn es eine transparente Adresse hat.
 
-## Wiederherstellung von Zecwallet Lite und älteren Wallets mit Argos
+## Zecwallet Lite und Wiederherstellung älterer Wallets mit Argos
 
-[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) wird nicht mehr gepflegt und sein Repository ist archiviert. Die Seed-Ableitung unterscheidet sich vom Schema aktueller Wallets. Daher kann der Import derselben Phrase in eine moderne Wallet Guthaben übersehen, die sich auf zusätzlich abgeleiteten Adressen von Zecwallet Lite befinden. [Argos](https://argos.sovright.com) von Sovright ist ein Desktop-Wiederherstellungsarbeitsbereich für diesen und andere ältere Wiederherstellungsfälle.
+[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) wird nicht mehr gepflegt und das Repository ist archiviert. Die Ableitung der Seeds unterscheidet sich vom Aufbau aktueller Wallets. Daher kann beim Import derselben Phrase in eine moderne Wallet ein Teil der Gelder fehlen, wenn sie sich auf zusätzlichen, von Zecwallet Lite abgeleiteten Adressen befinden. [Argos](https://argos.sovright.com) von Sovright ist eine Desktop-Umgebung zur Wiederherstellung, die für diesen und andere ältere Wiederherstellungsfälle entwickelt wurde.
 
-Argos liest Seeds und Wallet-Dateien von Zecwallet Lite, zcashd `wallet.dat`, eigenständige erweiterte Sapling-Spending Keys und Sprout-Spending-Material. Bei Sprout reicht ein Zecwallet Lite Seed allein nicht aus, da diese Schlüssel separat erzeugt wurden. Argos ist ein Wiederherstellungswerkzeug und keine Wallet für den täglichen Gebrauch: Untersuchen Sie das Quellmaterial lokal, scannen Sie es und übertragen Sie es dann in eine gepflegte Wallet, die Sie kontrollieren.
+Argos liest Zecwallet Lite-Seeds und Wallet-Dateien, zcashd `wallet.dat`, alleinstehende erweiterte Ausgabeschlüssel für Sapling sowie Ausgabematerial für Sprout. Für Sprout reicht ein Zecwallet Lite-Seed allein nicht aus, weil diese Schlüssel separat erzeugt wurden. Argos ist ein Wiederherstellungstool und keine Wallet für den täglichen Gebrauch: Prüfe das Quellmaterial lokal, führe einen Scan durch und schöpfe die Gelder dann in eine gepflegte Wallet ab, die du kontrollierst.
 
-Least Authority [prüfte](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) das Werkzeug. Die Wiederherstellung selbst ist kostenlos. Während der Übertragung kann eine optionale Spende an Sovright angezeigt werden.
+Least Authority hat das Tool [geprüft](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf). Die Wiederherstellung selbst ist kostenlos. Beim Abschöpfen kann eine optionale Spende an Sovright angezeigt werden.
 
-> **Geben Sie einen Seed niemals auf einer Website ein.** Die Argos-Website dient nur zum Download und zum [Benutzerhandbuch](https://argos.sovright.com/guide.html). Schlüssel bleiben in der signierten Desktop-App. Die Validierung erfolgt lokal anhand der BIP-39-Prüfsumme. Das Seed-Feld wird geleert, sobald der Scan startet. Jeder, der Ihnen schreibt und diesen Seed verlangt, „um Ihnen bei der Wiederherstellung Ihrer Guthaben zu helfen“, versucht Sie zu betrügen.
+> **Gib niemals einen Seed auf einer Website ein.** Die Argos-Website dient nur zum Herunterladen und enthält den [Benutzerleitfaden](https://argos.sovright.com/guide.html). Die Schlüssel bleiben in der signierten Desktop-App. Die Überprüfung erfolgt lokal anhand der BIP-39-Prüfsumme. Das Seed-Feld wird geleert, sobald der Scan beginnt. Wer dich anschreibt und nach dem Seed fragt, um dir bei der „Wiederherstellung deiner Gelder“ zu helfen, ist ein Betrüger.
 
-### Bevor Sie Argos öffnen
+### Bevor du Argos öffnest
 
-1. Laden Sie die Desktop-App von der [offiziellen Argos-Website](https://argos.sovright.com) oder der [GitHub-Release-Seite](https://github.com/sovright/argos/releases) herunter. Überprüfen Sie Prüfsummen oder Signaturen, wenn sie veröffentlicht werden.
-2. Verwenden Sie die aktuelle Argos-Version. Stand 18. September 2026 ist **v1.3.0** aktuell und bevorzugt. Verwenden Sie **v1.2.0 oder neuer für die Wiederherstellung von `wallet.dat` und Sprout**. Builds älter als 1.1.0 können noch scannen, erstellen aber Übertragungen vor Ironwood, die vom Netzwerk abgelehnt werden; aktualisieren Sie und versuchen Sie es erneut.
-3. Arbeiten Sie auf einem Computer, dem Sie vertrauen. Bevorzugen Sie vollständige Festplattenverschlüsselung. Teilen Sie Ihren Bildschirm nicht, während ein Seed, eine Passphrase oder ein Spending Key sichtbar ist.
-4. Halten Sie eine Zieladresse Unified Address aus einer gepflegten Wallet bereit, die Sie kontrollieren, etwa [ZODL](https://zodl.com/). Bestätigen Sie die Adresse in dieser Wallet, bevor Sie sie in Argos einfügen.
+1. Lade die Desktop-App von der [offiziellen Argos-Website](https://argos.sovright.com) oder der [GitHub-Veröffentlichungsseite](https://github.com/sovright/argos/releases) herunter. Überprüfe Prüfsummen oder Signaturen, sofern sie veröffentlicht wurden.
+2. Verwende die aktuelle Argos-Version. Seit dem 18. September 2026 ist **v1.3.0** die aktuelle und empfohlene Version. Verwende **v1.2.0 oder neuer zur Wiederherstellung von `wallet.dat` und Sprout**. Ältere Versionen als 1.1.0 können weiterhin scannen, erstellen aber Transaktionen zum Abschöpfen nach den Regeln vor Ironwood, die das Netzwerk ablehnt. Aktualisiere die Version und versuche es erneut.
+3. Arbeite auf einem Computer, dem du vertraust. Verwende vorzugsweise eine vollständige Festplattenverschlüsselung. Teile deinen Bildschirm nicht, solange ein Seed, eine Passphrase oder ein Ausgabeschlüssel sichtbar ist.
+4. Halte eine Unified Address als Ziel bereit, die aus einer gepflegten Wallet stammt, die du kontrollierst, zum Beispiel [ZODL](https://zodl.com/). Überprüfe die Adresse in dieser Wallet, bevor du sie in Argos einfügst.
 
-### Seed-Wiederherstellung
+### Seed wiederherstellen
 
-1. Öffnen Sie Argos und wählen Sie **I have my 24-word seed phrase**. Eine Seed-Wiederherstellung benötigt keine Wallet-Datei.
-2. Fügen Sie die Phrase ein und klicken Sie auf **Validate seed**. Wenn angezeigt wird, dass der Seed gültig ist, fahren Sie fort.
-3. Geben Sie eine **Geburtstags-Blockhöhe** ein oder die bestmögliche Schätzung dafür, wann die Wallet erstellt wurde. Eine frühere Höhe ist langsamer, aber sicherer als eine zu späte Schätzung.
-4. Verwenden Sie unter den Server-Steuerelementen die Voreinstellung für den aktuellen Server oder geben Sie lightwalletd-URLs ein. Durch Kommata getrennte URLs werden der Reihe nach versucht. Öffentliche Beispiele:
+1. Öffne Argos und wähle **Ich habe meine 24 Wörter lange Seed-Phrase**. Für die Wiederherstellung eines Seeds ist keine Wallet-Datei erforderlich.
+2. Füge die Phrase ein und klicke auf **Seed überprüfen**. Wenn der Seed als gültig erkannt wird, fahre fort.
+3. Gib eine **Geburtstags-Blockhöhe** oder eine möglichst genaue Schätzung ein, wann die Wallet erstellt wurde. Eine frühere Höhe dauert länger, ist aber sicherer als eine zu späte Schätzung.
+4. Verwende in den Servereinstellungen die Voreinstellung für den aktuellen Server oder gib lightwalletd-URLs ein. Kommagetrennte URLs werden der Reihe nach ausprobiert. Öffentliche Beispiele:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
-5. Fügen Sie die Zieladresse Unified Address ein.
-6. Klicken Sie auf **start scan**. Je nach Geburtstags-Blockhöhe kann dies Minuten oder Tage dauern. Sie können den Arbeitsbereich schließen und erneut öffnen; der Scan wird fortgesetzt.
-7. Wenn der Scan abgeschlossen ist, überprüfen Sie Guthaben, Gebührenschätzung und Zieladresse und klicken dann auf **sweep**.
+5. Füge die Unified Address als Ziel ein.
+6. Klicke auf **Scan starten**. Je nach Geburtstags-Blockhöhe kann der Scan Minuten oder Tage dauern. Du kannst die Umgebung schließen und erneut öffnen; der Scan wird fortgesetzt.
+7. Wenn der Scan abgeschlossen ist, überprüfe die Guthaben, die geschätzte Gebühr und das Ziel. Klicke anschließend auf **Abschöpfen**.
 
-Das Übertragen einer Sweep-Transaktion ist unumkehrbar. Bewahren Sie die ursprüngliche Wallet-Datei auf, bis jeder relevante Pool übertragen wurde und die Ziel-Wallet die erwarteten Guthaben anzeigt. Sobald die Wiederherstellung abgeschlossen ist, legen Sie ältere Geheimnisse still, statt sie weiterhin für neue Aktivitäten zu verwenden.
+Das Übertragen einer Abschöpfung ist unumkehrbar. Bewahre die ursprüngliche Wallet-Datei auf, bis jeder relevante Pool abgeschöpft wurde und die Ziel-Wallet die erwarteten Gelder anzeigt. Wenn die Wiederherstellung abgeschlossen ist, verwende ältere Geheimnisse nicht weiter für neue Aktivitäten.
 
-### Wallet-Dateien und eigenständige Schlüssel
+### Wallet-Dateien und alleinstehende Schlüssel
 
-Auf dem Willkommensbildschirm umfasst **I have a wallet file** eine Zecwallet Lite-Datei, eine zcashd-`wallet.dat` oder eigenständige erweiterte Sapling-Spending Keys. Die Wiederherstellung eines eigenständigen Sprout Spending Keys erfolgt über den Sprout-Wiederherstellungsweg/die CLI von Argos.
+Auf dem Willkommensbildschirm umfasst **Ich habe eine Wallet-Datei** eine Zecwallet Lite-Datei, eine zcashd `wallet.dat` oder alleinstehende erweiterte Ausgabeschlüssel für Sapling. Die Wiederherstellung mit einem alleinstehenden Ausgabeschlüssel für Sprout wird über den Wiederherstellungsweg beziehungsweise die CLI von Argos Sprout abgewickelt.
 
-Argos liest Wallet-Dateien, ohne sie zu verändern. Wenn die Wallet verschlüsselt ist, geben Sie die Passphrase ein, wenn Sie dazu aufgefordert werden; sie wird im Speicher verwendet und nicht auf den Datenträger geschrieben. Überprüfen Sie die Anzahl transparenter, Sapling- und Sprout-Schlüssel, bevor Sie einen Scan starten.
+Argos liest Wallet-Dateien, ohne sie zu verändern. Wenn die Wallet verschlüsselt ist, gib bei Aufforderung die Passphrase ein. Sie wird im Arbeitsspeicher verwendet und nicht auf dem Datenträger gespeichert. Überprüfe die Anzahl transparenter, Sapling- und Sprout-Schlüssel, bevor du einen Scan startest.
 
-Viewing Keys werden für eine Übertragung nicht akzeptiert, da sie keine Ausgaben autorisieren können.
+Ansichts-Schlüssel werden für eine Abschöpfung nicht akzeptiert, da sie keine Ausgaben autorisieren können.
 
 ### Hinweise zu Sprout
 
-Ein Zecwallet Lite Seed leitet keine Sprout-Schlüssel ab. Diese Schlüssel wurden separat erzeugt. Stellen Sie Sprout aus einer zcashd-`wallet.dat` oder über einen eigenständigen Spending Key in der CLI wieder her.
+Ein Zecwallet Lite-Seed leitet keine Sprout-Schlüssel ab. Diese Schlüssel wurden separat erzeugt. Stelle Sprout mit einem zcashd `wallet.dat` oder mit einem alleinstehenden Ausgabeschlüssel in der CLI wieder her.
 
-Falls die Datei bereits ausgabefähige Note-Daten und einen zwischengespeicherten Witness enthält, kann Argos **Sweep Sprout funds** ohne Blockchain-Scan anbieten. Andernfalls kann es einen fortsetzbaren vollständigen Blockscan über das P2P-Netzwerk durchführen. Dieser Scan ist groß und langsam. Der dabei geschriebene Checkpoint ist ausgabefähig, schützen Sie ihn daher wie die ursprüngliche Wallet.
+Wenn die Datei bereits ausgabefähige Notizdaten und einen zwischengespeicherten Witness enthält, kann Argos **Sprout-Gelder abschöpfen** anbieten, ohne die Blockchain zu scannen. Andernfalls kann das Programm einen fortsetzbaren Scan sämtlicher Blöcke über das P2P-Netzwerk ausführen. Dieser Scan ist umfangreich und langsam. Der dabei gespeicherte Kontrollpunkt ermöglicht Ausgaben; schütze ihn daher wie die ursprüngliche Wallet.
 
-Sprout-Werte können nur in Sapling landen. Sobald die Sapling-Guthaben bestätigt und ausgabefähig sind, übertragen Sie sie mit einer aktuellen Wallet, die das wiederhergestellte Sapling-Konto unterstützt, weiter nach **Ironwood**. Halten Sie nicht bei Sapling an.
+Sprout-Werte können nur in Sapling ankommen. Sobald die Sapling-Gelder bestätigt und ausgabefähig sind, verschiebe sie mit einer aktuellen Wallet, die das wiederhergestellte Sapling-Konto unterstützt, weiter zu **Ironwood**. Höre nicht bei Sapling auf.
 
-## Wiederhergestellte Guthaben und der Ironwood-Pool
+## Wiederhergestellte Gelder und der Ironwood-Pool
 
-Seit der Aktivierung des Ironwood-Upgrades (NU6.3) am 28. Juli 2026 ist der Orchard-Pool nur zum Ausgeben vorgesehen. Keine neuen Werte können in ihn gelangen, und bestehende Werte verlassen ihn über die Schleuse nach Ironwood.
+Seit der Aktivierung des Upgrades Ironwood (NU6.3) am 28. Juli 2026 können Gelder im Orchard-Pool nur noch ausgegeben werden. Es können keine neuen Werte mehr in den Pool gelangen. Bestehende Werte verlassen ihn über die Drehscheibe nach Ironwood.
 
-Wenn sich Ihre wiederhergestellten Guthaben in Orchard befinden, übertragen Sie sie mit dem **integrierten Migrationsablauf einer aktuellen Wallet** nach Ironwood. Orchard ist nach NU6.3 nur zum Verlassen vorgesehen.
+Wenn sich deine wiederhergestellten Gelder in Orchard befinden, verschiebe sie mit dem **integrierten Migrationsablauf einer aktuellen Wallet** nach Ironwood. Nach NU6.3 können Gelder aus Orchard nur noch herausgeleitet werden.
 
-Zkool 6.37.0 ist Stand 12. November 2026 aktuell und unterstützt Ironwood. Verwenden Sie 6.35.0 oder höher: Frühere Builds kennen die Mainnet-Aktivierungshöhe von NU7 nicht (Block 3.543.405) und erstellen daher Transaktionen nach den Regeln vor NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Sein Migrationsdesign ist datenschutzorientiert, entspricht jedoch nicht zwingend ZIP 318. Andere aktuelle Wallets können eine schrittweise Migration im Stil von ZIP 318 verwenden. Folgen Sie dem aktuellen Migrationsbildschirm und den Release Notes der installierten Wallet, statt selbst einen manuellen Betrag oder Zeitplan festzulegen.
+Zkool 6.37.0 ist seit dem 12. November 2026 aktuell und unterstützt Ironwood. Verwende Version 6.35.0 oder neuer: Ältere Versionen kennen die Aktivierungshöhe von NU7 auf Mainnet nicht (Block 3.543.405) und erstellen deshalb Transaktionen nach den Regeln vor NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Das Migrationsdesign legt den Schwerpunkt auf Datenschutz, entspricht jedoch nicht der Behauptung einer Konformität mit ZIP 318. Andere aktuelle Wallets können eine gestaffelte Migration nach Art von ZIP 318 verwenden. Richte dich nach dem aktuellen Migrationsbildschirm und den Versionshinweisen der installierten Wallet, statt einen Betrag oder Zeitplan zu erfinden.
 
-Eine schrittweise Migration kann mehrere Transaktionen verwenden, sodass die Gesamtgebühr höher sein kann als bei einer einmaligen Übertragung.
+Bei einer gestaffelten Migration können mehrere Transaktionen erforderlich sein. Dadurch können die Gesamtgebühren höher ausfallen als bei einer einzelnen Überweisung.
 
-> **Migrationsbeträge sind öffentlich.** Wenn Werte die Schleuse passieren, sind Betrag und Blockhöhe on-chain sichtbar, obwohl Sender und Empfänger weiterhin geschützt bleiben. Verwenden Sie die integrierte private/schrittweise Migrationsrichtlinie der Wallet, wenn Datenschutz wichtig ist, sowie gegebenenfalls Netzwerkdatenschutz wie Tor oder eine andere vertrauenswürdige Datenschutzebene. Netzwerkdatenschutz kann Ihre IP-Verknüpfung verbergen; den öffentlichen Übergangsbetrag verbirgt er nicht.
+> **Migrationsbeträge sind öffentlich.** Wenn Werte die Drehscheibe passieren, sind Betrag und Blockhöhe auf der Blockchain sichtbar, obwohl Sender und Empfänger abgeschirmt bleiben. Verwende bei Bedarf aus Datenschutzgründen die integrierte Richtlinie der Wallet für eine private, gestaffelte Migration und nutze gegebenenfalls Schutz auf Netzwerkebene wie Tor oder eine andere vertrauenswürdige Datenschutzschicht. Datenschutz auf Netzwerkebene kann deine IP-Verknüpfung verbergen, nicht jedoch den öffentlich sichtbaren Betrag beim Übergang.
 
-## Tiefgreifende Wiederherstellung mit ZExCavator
+## Umfassende Wiederherstellung mit ZExCavator
 
-[ZExCavator](https://github.com/zingolabs/zexcavator) ist ein **in Arbeit befindliches** Zingo Labs-Wiederherstellungsprojekt, das sich derzeit auf Zecwallet Lite-Wallet-Dateien und die Migration von Wallet-Formaten konzentriert. Seine README verweist Nutzer für die Guthabenwiederherstellung derzeit auf die Exportoption **Zingolib**, während eine umfassendere ZeWIF-Unterstützung noch entwickelt wird.
+[ZExCavator](https://github.com/zingolabs/zexcavator) ist ein Zingo Labs-Wiederherstellungsprojekt in der Entwicklung, das sich derzeit auf Zecwallet Lite-Wallet-Dateien und die Migration von Wallet-Formaten konzentriert. In der README wird Nutzern, die Gelder wiederherstellen möchten, derzeit die Exportoption **Zingolib** empfohlen, während die umfassendere Unterstützung für ZeWIF noch entwickelt wird.
 
-Betrachten Sie es als Werkzeug für fortgeschrittene Sonderfälle und nicht als Standard-Wiederherstellungsweg. Für gewöhnliche Zecwallet Lite Seeds, Wallet-Dateien, zcashd-`wallet.dat` und unterstützte eigenständige Spending Keys versuchen Sie zuerst Argos. Überprüfen Sie alles, was mit ZExCavator wiederhergestellt wurde, in einer gepflegten Wallet, bevor Sie sich darauf verlassen.
+Betrachte das Tool als Lösung für fortgeschrittene Sonderfälle und nicht als Standardweg zur Wiederherstellung. Bei gewöhnlichen Zecwallet Lite-Seeds, Wallet-Dateien, zcashd `wallet.dat` und unterstützten alleinstehenden Ausgabeschlüsseln solltest du zuerst Argos versuchen. Überprüfe alles, was du mit ZExCavator wiederherstellst, in einer gepflegten Wallet, bevor du dich darauf verlässt.
 
 ## Professionelle Wiederherstellung ohne Seed
 
-Wenn der Seed oder Schlüssel verloren ist, kann keine selbst gehostete Wiederherstellung beginnen. Manche Menschen in dieser Lage verwenden eine professionelle Wiederherstellungsfirma für vergessene Passwörter, Hardwareausfälle oder unlesbare Datenträger.
+Wenn der Seed oder Schlüssel verloren ist, kann eine selbst gehostete Wiederherstellung nicht beginnen. Manche wenden sich in dieser Lage bei vergessenen Passwörtern, Hardware-Ausfällen oder unlesbaren Datenträgern an einen professionellen Wiederherstellungsdienst.
 
-Dieser Weg ist nicht dasselbe wie die Wiederherstellung eines noch vorhandenen Seeds. Geben Sie niemals einen funktionierenden Seed an jemanden weiter, der anbietet, ihn für Sie „wiederherzustellen“. Die Betrugsvariante dieses Dienstes ist verbreitet.
+Das ist nicht dasselbe, wie einen Seed wiederherzustellen, den du noch besitzt. Gib niemals jemandem einen funktionierenden Seed, der anbietet, ihn für dich „wiederherzustellen“. Betrugsversuche mit dieser Art von Dienst sind weit verbreitet.
 
-[Unciphered](https://unciphered.com) ist eine Firma, die diese Arbeit intern durchführt und über die unter anderem Wired berichtet hat. Sie ist ein allgemeiner Dienst für Krypto-Wiederherstellung, kein Zcash-spezifisches Werkzeug, und berechnet Gebühren für die Arbeit. ZecHub empfiehlt keine Wiederherstellungsfirma. Wenn Sie diesen Weg wählen, bestätigen Sie die offizielle Domain selbst und gehen Sie davon aus, dass jeder, der Ihnen zuerst eine Direktnachricht sendet, ein Betrüger ist.
+[Unciphered](https://unciphered.com) ist ein Unternehmen, das diese Arbeit intern ausführt und unter anderem in Wired vorgestellt wurde. Es bietet allgemeine Wiederherstellungsdienste für Kryptowährungen und ist kein speziell für Zcash entwickeltes Tool. Für die Arbeit wird eine Gebühr erhoben. ZecHub empfiehlt keinen bestimmten Wiederherstellungsdienst. Wenn du diesen Weg wählst, überprüfe selbst die offizielle Domain und gehe davon aus, dass jede Person, die dich zuerst per Direktnachricht kontaktiert, ein Betrüger ist.
 
-Wenn Sie noch einen funktionierenden Seed oder Spending Key haben, beginnen Sie stattdessen mit einem selbst gehosteten Wiederherstellungsweg wie Zkool oder Argos auf Ihrem eigenen Computer.
+Wenn du noch einen funktionierenden Seed oder Ausgabeschlüssel hast, beginne stattdessen auf deinem eigenen Computer mit einem selbst gehosteten Wiederherstellungsweg wie Zkool oder Argos.
 
 ## YWallet wird nicht mehr gepflegt
 
-YWallet war lange Zeit das auf dieser Seite empfohlene Wiederherstellungswerkzeug, und viele ältere Leitfäden verweisen noch darauf.
+YWallet war lange das auf dieser Seite empfohlene Wiederherstellungstool, und viele ältere Anleitungen verweisen noch darauf.
 
-Der Entwickler erklärt nun, dass YWallet Zcash seit dem Ironwood-Update nicht mehr unterstützt, und verweist Zcash-Nutzer auf **Zkool**, den gepflegten Nachfolger. Bewahren Sie älteres YWallet-Seed-/Schlüsselmaterial auf, beginnen Sie jedoch keine neue Zcash-Migration in YWallet.
+Der Entwickler gibt inzwischen an, dass YWallet Zcash seit dem Update Ironwood nicht mehr unterstützt und Zcash-Nutzern den gepflegten Nachfolger **Zkool** empfiehlt. Bewahre ältere YWallet-Seed- und Schlüsselmaterialien auf, beginne aber keine neue Migration von Zcash in YWallet.
 
-Wenn Sie bereits Zcash-Wiederherstellungsmaterial von YWallet besitzen, stellen Sie es in Zkool über den oben beschriebenen unterstützten Seed-/Schlüsselweg wieder her.
+Wenn du bereits Wiederherstellungsmaterial für Zcash aus YWallet hast, stelle es mit dem oben beschriebenen unterstützten Seed- und Schlüsselweg in Zkool wieder her.
 
 ## Verwandte Seiten
 
-- [Wallets](/using-zcash/wallets) – welche Wallets gepflegt werden und wie gut sie für Ironwood vorbereitet sind, einschließlich Argos
-- [Ironwood](/zcash-tech/ironwood) – was das Upgrade verändert hat und warum Guthaben migriert werden
-- [Memos](/using-zcash/memos) – wie verschlüsselte Memos funktionieren
-- [Viewing Keys](/zcash-tech/viewing-keys) – Lesezugriff ohne Ausgabeberechtigung
-- [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes) – öffentliche lightwalletd-Endpunkte, die Argos verwenden kann
-- [Argos Benutzerhandbuch](https://argos.sovright.com/guide.html) – offizielle Anleitung von Sovright
-- [Naomi Brockwell über Wiederherstellungswerkzeuge](https://x.com/naomibrockwell/status/2079146521405333526) – Argos-Anleitung und ein Hinweis zur professionellen Wiederherstellung
+- [Wallets](/using-zcash/wallets) – welche Wallets gepflegt werden und wie weit sie für Ironwood bereit sind, einschließlich Argos
+- [Ironwood](/zcash-tech/ironwood) – was sich durch das Upgrade geändert hat und warum Gelder migriert werden
+- [Memos](/using-zcash/memos) – Funktionsweise verschlüsselter Memos
+- [Ansichts-Schlüssel](/zcash-tech/viewing-keys) – Nur-Lese-Zugriff ohne Ausgabeberechtigung
+- [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes) – öffentliche lightwalletd-Endpunkte, die Argos verwenden können
+- [Argos-Benutzerleitfaden](https://argos.sovright.com/guide.html) – offizielle Schritt-für-Schritt-Anleitung von Sovright
+- [Naomi Brockwell über Wiederherstellungstools](https://x.com/naomibrockwell/status/2079146521405333526) – Argos-Anleitung und ein Hinweis zur professionellen Wiederherstellung

@@ -2095,11 +2095,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -2249,11 +2249,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -4314,11 +4314,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -4468,11 +4468,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "64dc9a818b352161f272a018ef9d8d79ca978a66",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -4856,11 +4856,11 @@
       "edited": false
     },
     "Using_Zcash/Recovering_Funds.md": {
-      "src": "sha256:20c1946cfe6ce61dd28a8ea4e9f5f4a9456e956fc439db1b1dc5608587a92eeb",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:c99aa6e6d2cea3c928e75b9fc6f9f786d27ba2d9781d6552ab24ded5a452bd0e",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:9d9037111a0e7954edcb1305a2f1a7842702004ce53576e03a332a9946c18e7d",
       "served_slug": "using-zcash/recovering-funds"
@@ -6687,11 +6687,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -7075,11 +7075,11 @@
       "edited": false
     },
     "Using_Zcash/Recovering_Funds.md": {
-      "src": "sha256:20c1946cfe6ce61dd28a8ea4e9f5f4a9456e956fc439db1b1dc5608587a92eeb",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:c99aa6e6d2cea3c928e75b9fc6f9f786d27ba2d9781d6552ab24ded5a452bd0e",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:9d9037111a0e7954edcb1305a2f1a7842702004ce53576e03a332a9946c18e7d",
       "served_slug": "using-zcash/recovering-funds"
@@ -8752,11 +8752,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -8906,11 +8906,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "eaa2c902ebfcd9c6b965430907983c8fae0a0f45",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+panos-b3",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -9294,11 +9294,11 @@
       "edited": false
     },
     "Using_Zcash/Recovering_Funds.md": {
-      "src": "sha256:20c1946cfe6ce61dd28a8ea4e9f5f4a9456e956fc439db1b1dc5608587a92eeb",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:c99aa6e6d2cea3c928e75b9fc6f9f786d27ba2d9781d6552ab24ded5a452bd0e",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:9d9037111a0e7954edcb1305a2f1a7842702004ce53576e03a332a9946c18e7d",
       "served_slug": "using-zcash/recovering-funds"
@@ -10968,13 +10968,14 @@
       "served_hash": "sha256:424fa1daa4cb80b437023810d56162cbbbe23d9ebda4288ce237e889c810bbc1"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2"
+      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
       "src": "sha256:c13a3922a4d3368d43e44b7eabccaf186935c0ac1f6e458f6fad14244aeb0120",
@@ -11111,11 +11112,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "b93280ad2cd1f16f760f35e63397484b1f6dbad2",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -13093,11 +13094,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -13247,11 +13248,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "c908ae26f1bc3686cdc716fbe271cf6bdf535244",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -13635,11 +13636,11 @@
       "edited": false
     },
     "Using_Zcash/Recovering_Funds.md": {
-      "src": "sha256:20c1946cfe6ce61dd28a8ea4e9f5f4a9456e956fc439db1b1dc5608587a92eeb",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:c99aa6e6d2cea3c928e75b9fc6f9f786d27ba2d9781d6552ab24ded5a452bd0e",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:9d9037111a0e7954edcb1305a2f1a7842702004ce53576e03a332a9946c18e7d",
       "served_slug": "using-zcash/recovering-funds"
@@ -15312,11 +15313,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -15466,11 +15467,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "cd31a74bc7cb3cb6dab07f32a04c449386b52b8a",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -17531,11 +17532,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -17685,11 +17686,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "2dea2e6ef9b4d05b4eb5953a2bea18d9c041438b",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -19903,11 +19904,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "563a4dd4c4f310d955ca7eaf2af9fbca18038022",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -21968,11 +21969,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -22122,11 +22123,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "2479cce6ed3ba8b83faa78c5ff28afdb919b3ded",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -24188,11 +24189,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -24342,11 +24343,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -26404,13 +26405,14 @@
       "served_hash": "sha256:424fa1daa4cb80b437023810d56162cbbbe23d9ebda4288ce237e889c810bbc1"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2"
+      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
       "src": "sha256:c13a3922a4d3368d43e44b7eabccaf186935c0ac1f6e458f6fad14244aeb0120",
@@ -26547,11 +26549,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "df844dbf94545324db108e41c36f0887aa2e3b08",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+itdizcash",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -28530,11 +28532,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -28684,11 +28686,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex-regen/gpt-5.6-terra",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -30903,11 +30905,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -32965,13 +32967,14 @@
       "served_hash": "sha256:424fa1daa4cb80b437023810d56162cbbbe23d9ebda4288ce237e889c810bbc1"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2"
+      "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
+      "served_slug": "glossary-and-faqs/zcash-library"
     },
     "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": {
       "src": "sha256:c13a3922a4d3368d43e44b7eabccaf186935c0ac1f6e458f6fad14244aeb0120",
@@ -33108,11 +33111,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "6c12432bee7f06350ab079d40e5ef9569fc4525d",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -35090,11 +35093,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -35244,11 +35247,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -37309,11 +37312,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "adb78e54dddc528f562c472f162d6805a4fdeac8",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -37463,11 +37466,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "9dbb4fcc0af8ed485eed72ec4f0257473436345a",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -39682,11 +39685,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "openai/gpt-6-luna+altfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -41747,11 +41750,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ukregen+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -41901,11 +41904,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "64dc9a818b352161f272a018ef9d8d79ca978a66",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+ukregen",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -43967,11 +43970,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -44121,11 +44124,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "6ae44f812db74fd21e83fcb66ce903e0be08d52c",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+handfix",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
+      "engine": "llm",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
@@ -46185,11 +46188,11 @@
       "served_slug": "glossary-and-faqs/gallery/infographics"
     },
     "Glossary_and_FAQs/Zcash_Library.md": {
-      "src": "sha256:cf5319e28cd6e0b93939f98ee26d21cb9fe4b65394e6bffef911ddd717735d88",
-      "src_commit": "0143278e7fe9e1e37f98db1196d04861e0a1a7f8",
+      "src": "sha256:5bc7ed020f1a581b9a38190068634cbbd465b8897e16189d4c3ad2876988ba3a",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:0b144a9d7e39b824981fb9c9613099807f6ff2dfa9eb3d7cf956f23781834be2",
       "served_slug": "glossary-and-faqs/zcash-library"
@@ -46339,11 +46342,11 @@
       "edited": false
     },
     "Research/Grayscale_Zcash_ETF_ZCSH.md": {
-      "src": "sha256:617929bc48b7085753825c94f02dff13886659124bc4bf4d21d80b8dff2c1b63",
-      "src_commit": "bb47d6d60a303b4718f16c94989a58c641817e1f",
+      "src": "sha256:547bbbc932b81d80da5a46f4a8346247f3c15d2e37fb96187b02b069c23dbfe8",
+      "src_commit": "fe6b42e6a15382b99f42a1bd2e7770e4b8f278ca",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Research/Namada_Privacy_and_Best_Practices.md": {
