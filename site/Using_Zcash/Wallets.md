@@ -59,7 +59,7 @@
 - Operating System: Android | iOS
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | ZNS Names
+- Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | Zcash Names
 - NU7: Compatible
 - Source: Open Source
 
@@ -72,7 +72,7 @@
 - Operating System: Android | iOS
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: CrossPay | Multi Coin | Spend before Sync | Swaps | ZNS Names
+- Features: CrossPay | Multi Coin | Spend before Sync | Swaps | Zcash Names
 - NU7: Compatible
 - Source: Open Source
 
@@ -203,7 +203,7 @@
 - Operating System: Browser
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Swaps | ZNS Names | X Tipping
+- Features: Swaps | Zcash Names | X Tipping
 - NU7: Compatible
 - Source: Open Source
 
@@ -355,7 +355,7 @@
 - Operating System: Browser
 - Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: DApp Connections | Lending & Borrowing | Swaps | ZNS Names | Voting
+- Features: DApp Connections | Lending & Borrowing | Swaps | Zcash Names | Voting
 - NU7: Compatible
 - Source: Open Source
 
@@ -598,7 +598,7 @@
  - Operating System: Android | iOS | macOS
  - Wallet Support: 24-Word Recovery Phrase | Self-Custodial | Secure Key Storage
  - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
- - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
+ - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | Zcash Names | Payment Notifications | Biometric Authentication
  - NU7: Not Verified
  - Stage: Beta
  - Source: Closed Source
