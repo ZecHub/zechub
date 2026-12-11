@@ -10,7 +10,7 @@ ZEC на открытом рынке, как и все остальные.
 *ETF Zcash*, первый в США спотовый биржевой продукт на Zcash, и сейчас
 он является одним из крупнейших отдельных держателей ZEC в мире.
 
-![Как работает Grayscale Zcash ETF: инвесторы покупают акции ZCSH через брокера и получают только участие в изменении цены, а траст хранит ZEC у Coinbase Custody в прозрачных кошельках; уполномоченные участники создают и погашают акции пакетами по 10,000 за денежные средства, а вознаграждение спонсора выплачивается из ZEC траста, поэтому количество ZEC на акцию со временем уменьшается](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## Один и тот же фонд, три этапа
 
