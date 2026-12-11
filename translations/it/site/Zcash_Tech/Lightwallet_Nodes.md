@@ -7,11 +7,12 @@
 
 ## TL;DR
 
-* La maggior parte delle persone usa Zcash tramite un portafoglio leggero, che non scarica l'intera blockchain. Invece, comunica con un server che ha già svolto quel lavoro.
-* Oggi tre software forniscono comunemente servizi ai portafogli leggeri: **lightwalletd** (l'originale, in Go), **Zaino** (un indicizzatore Rust) e ztreamer (un indicizzatore Rust ad alte prestazioni di Zcash Labs che alimenta la rete pubblica fastz.cash).
+* La maggior parte delle persone usa Zcash tramite un light client, che non scarica l'intera blockchain. Invece, comunica con un server che ha già svolto quel lavoro.
+* Oggi tre software forniscono comunemente servizi ai light client: **lightwalletd** (l'originale, in Go), **Zaino** (un indicizzatore Rust) e **ztreamer** (un indicizzatore Rust ad alte prestazioni di Zcash Labs che alimenta la rete pubblica fastz.cash).
 * Le tue chiavi non lasciano mai il tuo dispositivo e il server non può spendere i tuoi fondi né leggere gli importi e i memo nelle transazioni completamente schermate.
 * Il server può sapere facilmente il tuo indirizzo IP e quando svolgi le tue attività: le transazioni schermate proteggono ciò che avviene sulla blockchain, non la tua connessione al server.
 * Tor rimuove l'identificatore IP; è disponibile nei portafogli basati su `zcash_client_backend` e, in ZODL, si trova tra le Advanced Settings.
+* ZODL per Android (3.20.0 e versioni successive) nasconde anche il tuo IP per impostazione predefinita, grazie a una connessione privata tramite [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): un relay vede il tuo IP, ma non le tue richieste, mentre il gateway di ZODL vede le tue richieste, ma non il tuo IP.
 * Puoi cambiare il server usato dal tuo portafoglio oppure gestirne uno tuo: lightwalletd, Zaino e ztreamer sono tutti open source.
 
 ## Spiegazione fondamentale
@@ -77,6 +78,10 @@ In **ZODL**, Tor è un'impostazione nelle Impostazioni avanzate. Le note di rila
 
 Due avvertenze. Tor nasconde il tuo IP al server, ma non cambia ciò che il server apprende dalle richieste che effettui. E l'instradamento onion aggiunge latenza, quindi la sincronizzazione richiede più tempo. Eseguire il proprio server evita la questione della fiducia in modo diverso, poiché in quel caso l'operatore sei tu.
 
+### Connessione privata tramite OHTTP
+
+Da 3.20.0 (novembre 2026), ZODL per Android si connette ai suoi server tramite [Oblivious HTTP](/zcash-tech/oblivious-http) per impostazione predefinita. Il portafoglio sigilla ogni richiesta per il gateway OHTTP di ZODL e la invia tramite un relay gestito da un operatore indipendente. Il relay vede il tuo indirizzo IP ma non la richiesta; il gateway e il lightwalletd dietro di esso vedono la richiesta ma solo l'indirizzo del relay. Questo ti protegge solo finché gli operatori del relay e del gateway non combinano i loro dati, e copre i server di ZODL, non un server personalizzato che scegli tu.
+
 ### Zaino, l'indicizzatore Rust
 
 [Zaino](/zcash-tech/zaino) è un indicizzatore scritto in Rust dal team Zingo, realizzato per sostituire lightwalletd nell'ambito del lavoro di deprecazione di zcashd. Serve light client, client completi ed esploratori di blocchi, leggendo dati della chain detenuti da "un validatore completo Zebra o zcashd".
@@ -130,6 +135,8 @@ I percorsi di menu seguenti erano corretti quando questa pagina è stata aggiorn
 
 In precedenza Zashi. L'icona a ingranaggio nell'angolo in alto a destra, poi Impostazioni avanzate. Tor si trova nella stessa schermata. ZODL offre inoltre una scorciatoia Cambia server quando un errore di sincronizzazione è causato dal server non aggiornato.
 
+Su Android dalla versione 3.20.0, la schermata del server ha tre modalità di connessione: **Privata** (i server di ZODL tramite OHTTP, l'impostazione predefinita), **Pubblica** (il server pubblico più veloce, selezionato automaticamente) e **Manuale** (un server che scegli tu, anche personalizzato). Un server personalizzato impostato prima dell'aggiornamento resta invariato.
+
 #### Zkool
 
 Il successore di Ywallet, dello stesso sviluppatore (Ywallet non è più mantenuto e non riesce a seguire la rete dopo Ironwood). L'icona a ingranaggio (Open Settings) nella parte superiore della schermata degli account, poi il campo Light Node Server. Il pulsante elenco accanto permette di scegliere tra i server noti, mentre l'interruttore Direct / Tor / Nym / Proxy sottostante imposta il modo in cui si connette il portafoglio.
@@ -164,12 +171,13 @@ I portafogli leggeri ti danno accesso alla pool schermata senza richiedere spazi
 
 ## Pagine correlate
 
-- [Chi può vedere il tuo pagamento Zcash in Zcash](/start-here/who-can-see-your-zcash-payment) — una spiegazione introduttiva della stessa questione.
-- [Cosa può vedere un block explorer](/zcash-tech/what-a-block-explorer-can-see) — cosa è visibile on-chain, rispetto a ciò che vede il server.
-- [Zaino](/zcash-tech/zaino) — diagrammi dell'architettura e ruolo più ampio dell'indicizzatore Rust.
-- [Zinder](/zcash-tech/zinder) — l'indicizzatore alpha di Zcash Foundation, che fornisce servizi ai portafogli leggeri tramite un adapter compatibile con lightwalletd.
+- [Chi può vedere il tuo Zcash Payment](/start-here/who-can-see-your-zcash-payment) — una panoramica introduttiva della stessa domanda.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — come la connessione privata di ZODL nasconde il tuo indirizzo IP ai suoi server e come si confronta con Tor.
+- [Cosa può vedere un Block Explorer](/zcash-tech/what-a-block-explorer-can-see) — cosa è visibile on-chain, rispetto a ciò che è visibile al server.
+- [Zaino](/zcash-tech/zaino) — diagrammi dell'architettura e il ruolo più ampio dell'indicizzatore Rust.
+- [Zinder](/zcash-tech/zinder) — l'indicizzatore alpha di Zcash Foundation, che serve i portafogli leggeri tramite un adattatore compatibile con lightwalletd.
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — il validatore da cui legge un server per portafogli leggeri.
-- [Zcash Sincronizzazione del portafoglio](/zcash-tech/zcash-wallet-syncing) — come il tuo portafoglio elabora i blocchi compatti inviati dal server.
+- [Zcash Sincronizzazione del portafoglio](/zcash-tech/zcash-wallet-syncing) — come il tuo portafoglio elabora i blocchi compatti inviati da un server.
 - [ztreamer](https://github.com/zcashlabs/ztreamer) — indicizzatore Rust ad alte prestazioni usato dalla rete fastz.cash.
 
 **Ultimo aggiornamento:** novembre 2026

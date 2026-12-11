@@ -52,16 +52,17 @@ ZODL es una billetera móvil de autocustodia diseñada para transacciones privad
 
 **Características principales:**
 
-- **Blindado [Shielded] de forma predeterminada:** Todas las transacciones utilizan los pools [pools] blindados de Zcash, ocultando al remitente, al destinatario y los importes de las transacciones mediante criptografía zero-knowledge
-- **Blindaje con un toque:** Convierte ZEC transparente [transparent] en fondos privados con un solo toque
+- **Blindado de forma predeterminada:** Todas las transacciones utilizan los pools blindados de Zcash, ocultando al remitente, al destinatario y los importes de las transacciones mediante criptografía zero-knowledge
+- **Blindaje con un toque:** Convierte ZEC transparente en fondos privados con un solo toque
 - **CrossPay:** Envía ZEC blindado mientras los destinatarios reciben sus activos preferidos (BTC, stablecoins, etc.)
-- **Swaps privados:** Swaps integrados impulsados por NEAR Intents, que evitan los exchanges [exchanges] centralizados
+- **Swaps privados:** Swaps integrados impulsados por NEAR Intents, que evitan los exchanges centralizados
 - **Integración de Keystone:** Compatibilidad con hardware wallet para el almacenamiento en frío de ZEC blindado mediante la firma de transacciones aislada de la red
-- **Pagos [Payments] de Flexa:** Gasta ZEC en grandes comercios, incluidos GameStop, Chipotle, Sheetz y Barnes & Noble
+- **Pagos de Flexa:** Gasta ZEC en grandes comercios, incluidos GameStop, Chipotle, Sheetz y Barnes & Noble
 - **Integración de Coinbase:** Compra ZEC directamente dentro de la billetera sin registrarte por separado en un exchange
-- **Mensajería cifrada [Encrypted]:** Privacidad a nivel de Zcash para memos blindados junto con las transacciones o de forma independiente
-- **Direcciones [Addresses] unificadas:** Gestión simplificada de direcciones entre los pools Transparente, Sapling y Orchard
+- **Mensajería cifrada:** Privacidad a nivel de Zcash para memos blindados junto con las transacciones o de forma independiente
+- **Direcciones unificadas:** Gestión simplificada de direcciones entre los pools Transparente, Sapling y Orchard
 - **Compatibilidad con Tor:** Privacidad mejorada a nivel de red para la difusión de transacciones
+- **Conexión privada (OHTTP):** Desde Android 3.20.0, las solicitudes del servidor de la billetera pasan por un relay [Oblivious HTTP](/zcash-tech/oblivious-http) de forma predeterminada, por lo que los servidores de ZODL no ven tu dirección IP
 
 **Compromisos de privacidad:**
 - No se realiza seguimiento de la actividad de la billetera, el historial de transacciones ni el comportamiento de los usuarios

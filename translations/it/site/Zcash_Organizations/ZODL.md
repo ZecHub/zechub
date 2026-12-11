@@ -53,15 +53,16 @@ ZODL è un portafoglio mobile in autocustodia progettato per transazioni di Zcas
 **Caratteristiche principali:**
 
 - **Schermato per impostazione predefinita:** tutte le transazioni utilizzano le pool schermate di Zcash, nascondendo mittente, destinatario e importi delle transazioni grazie alla crittografia a conoscenza zero
-- **One-Tap Shielding:** converti ZEC Transparent in fondi privati con un singolo tocco
-- **CrossPay:** invia ZEC schermati mentre i destinatari ricevono gli asset di loro preferenza (BTC, stablecoin, ecc.)
-- **Private Swaps:** swap integrati basati su NEAR Intents, che evitano gli exchange centralizzati
-- **Keystone Integration:** supporto per portafogli hardware per la conservazione a freddo di ZEC schermati tramite firma delle transazioni air-gapped
-- **Flexa Payments:** spendi ZEC presso i principali rivenditori, tra cui GameStop, Chipotle, Sheetz e Barnes & Noble
-- **Coinbase Integration:** acquista ZEC direttamente all'interno del portafoglio senza una registrazione separata presso un exchange
+- **Schermatura con un tocco:** converti ZEC trasparenti in fondi privati con un singolo tocco
+- **CrossPay:** invia ZEC schermati mentre i destinatari ricevono gli asset che preferiscono (BTC, stablecoin, ecc.)
+- **Scambi privati:** scambi integrati basati su NEAR Intents, che evitano gli exchange centralizzati
+- **Keystone Integration:** supporto per portafogli hardware per la conservazione a freddo di ZEC schermati tramite la firma di transazioni air-gapped
+- **Pagamenti con Flexa:** spendi ZEC presso i principali rivenditori, tra cui GameStop, Chipotle, Sheetz e Barnes & Noble
+- **Integrazione con Coinbase:** acquista ZEC direttamente nel portafoglio senza registrarti separatamente presso un exchange
 - **Messaggistica crittografata:** privacy a livello di Zcash per i memo schermati, insieme alle transazioni o indipendentemente da esse
 - **Indirizzi unificati:** gestione semplificata degli indirizzi tra le pool trasparenti, Sapling e Orchard
-- **Tor Support:** privacy a livello di rete potenziata per la trasmissione delle transazioni
+- **Supporto per Tor:** maggiore privacy a livello di rete per la trasmissione delle transazioni
+- **Connessione privata (OHTTP):** da Android 3.20.0, le richieste del portafoglio al server passano per impostazione predefinita attraverso un relay [Oblivious HTTP](/zcash-tech/oblivious-http), così i server di ZODL non vedono il tuo indirizzo IP
 
 **Impegni sulla privacy:**
 - Nessun tracciamento dell'attività del portafoglio, della cronologia delle transazioni o del comportamento dell'utente
