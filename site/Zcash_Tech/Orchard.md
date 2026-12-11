@@ -49,7 +49,7 @@ Each action puts these fields on chain ([ZIP 225](https://zips.z.cash/zip-0225))
 | Field | Size | What it does |
 |---|---|---|
 | Value commitment (`cv`) | 32 bytes | Commits to the spent note's value minus the new note's value, so the bundle can be balanced without showing amounts |
-| Nullifier (`nf`) | 32 bytes | Marks the spent note as used, without showing which note it was |
+| Nullifier (`nf`) | 32 bytes | Marks the spent note as used, without showing which note it was ([Nullifiers](../zcash-tech/nullifiers)) |
 | Randomized verification key (`rk`) | 32 bytes | The key that the action's spend authorization signature is checked against |
 | Note commitment (`cmx`) | 32 bytes | Commitment to the new note, added to the note commitment tree |
 | Ephemeral key | 32 bytes | A one-time Pallas public key used to encrypt the new note |
