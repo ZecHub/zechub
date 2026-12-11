@@ -10,7 +10,7 @@ esta página começa. Em 25 de agosto de 2026, o fundo começou a ser negociado 
 *The Zcash ETF*, o primeiro produto negociado em bolsa à vista de Zcash nos EUA, e ele é
 hoje um dos maiores detentores individuais de ZEC que existem.
 
-![Como funciona o Grayscale Zcash ETF: os investidores compram cotas ZCSH por meio de uma corretora e recebem apenas exposição ao preço, enquanto o trust mantém os ZEC na Coinbase Custody em carteiras transparentes; os Authorized Participants criam e resgatam cotas em lotes de 10,000 em dinheiro, e a Sponsor's Fee é paga com os ZEC do trust, então a quantidade de ZEC por cota diminui com o tempo](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## O mesmo fundo, três etapas
 
