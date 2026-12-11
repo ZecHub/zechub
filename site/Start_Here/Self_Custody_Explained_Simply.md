@@ -48,6 +48,20 @@ The trade-off is responsibility. With no company in the middle, there is no "for
 
 <br/>
 
+## Pick your trade-off
+
+Every way of holding ZEC can fail. Know how each one fails before you choose.
+
+| Option | Pros | Cons |
+|---|---|---|
+| **Exchange** (custodial) | Easy to buy and sell. Password resets and support | Not self-custody. The exchange can freeze, lose or misuse funds. Usually transparent and tied to your identity |
+| **Hot wallet** (phone or computer app) | Free and quick to set up. Good for everyday shielded payments | Only as safe as the device. Malware, theft or a lost phone without a backup can cost you everything |
+| **Hardware wallet** (cold) | Keys never touch an internet-connected device. Good for larger savings | Costs money. Adds setup steps. Many models only support transparent ZEC |
+
+With self-custody, the most common failures are a lost seed phrase, a stolen seed phrase and a phishing site that asks you to "verify" your words. Everything below is about avoiding those three.
+
+<br/>
+
 ## Your seed phrase is your wallet
 
 When you create a wallet, it shows you a **seed phrase**, also called a recovery phrase. In most Zcash wallets this is 24 words, and some use 12. Every key and address in your wallet comes from those words.
@@ -89,17 +103,11 @@ Zcash wallets have to scan the blockchain to find your shielded payments, which 
 
 <br/>
 
-## Hot vs cold, in a privacy context
+## Which shielded wallets work with hardware
 
-| Type | What it is | Good for | Watch out for |
-|---|---|---|---|
-| **Exchange** (custodial) | The exchange holds the keys | Buying and selling | Not self-custody |
-| **Hot wallet** | An app on your phone or computer | Everyday spending, small amounts | Only as safe as the device it runs on |
-| **Hardware wallet** (cold) | A device that keeps keys offline and signs payments | Larger savings | Many support **only transparent ZEC** |
+Not every wallet can hold shielded ZEC, and that matters most for hardware wallets. As of December 2026, the ZecHub [wallet list](/using-zcash/wallets) shows Trezor and SafePal, and multi-coin apps such as Trust Wallet, Exodus and Coinomi, supporting transparent ZEC only. Keystone supports shielded ZEC when paired with a shielded wallet such as Zodl, and Ledger supports it through Ledger Wallet Desktop. Support changes, so check the **Pools** line on the wallet list before you choose, and look for **Ironwood**.
 
-That last point matters for Zcash. As of December 2026, the ZecHub [wallet list](/using-zcash/wallets) shows Trezor and SafePal, and multi-coin apps such as Trust Wallet, Exodus and Coinomi, supporting transparent ZEC only. Keystone supports shielded ZEC when paired with a shielded wallet such as ZODL, and Ledger supports it through Ledger Wallet Desktop. Support changes, so check the **Pools** line on the wallet list before you choose, and look for **Ironwood**.
-
-For hardware setups, see [Keystone with ZODL](/guides/keystone-zashi), [Ledger shielded ZEC](/guides/ledger-shielded-zec) and [Shielded cold signing](/zcash-tech/shielded-cold-signing).
+For hardware setups, see [Keystone with Zodl](/guides/keystone-zashi), [Ledger shielded ZEC](/guides/ledger-shielded-zec) and [Shielded cold signing](/zcash-tech/shielded-cold-signing).
 
 <br/>
 
