@@ -6,29 +6,29 @@
 
 [Zcash Stack](https://github.com/zecrocks/zcash-stack) is the open-source deployment kit from the team behind zec.rocks. It packages a Zcash full node, a light wallet server and optional extras (Zaino, a block explorer, a Tor hidden service, a DNS seeder, zecd, a gRPC-web proxy for browser wallets) as a Helm chart for Kubernetes and as Docker Compose files. The zec.rocks lightwalletd servers all run from this chart. The project is funded by [Zcash Community Grants](https://zcashcommunitygrants.org/).
 
-This page summarises what the kit deploys, what you need before installing it, and the settings that matter most. It follows chart version **0.4.13** (published December 8, 2026). The project's own [chart README](https://github.com/zecrocks/zcash-stack/blob/main/charts/zcash-stack/README.md) and [workshop notes](https://github.com/zecrocks/zcash-stack/tree/main/docs) are the reference; read them before you run anything in production.
+This page summarises what the kit deploys, what you need before installing it, and the settings that matter most. It follows chart version **0.4.15** (published December 11, 2026). The project's own [chart README](https://github.com/zecrocks/zcash-stack/blob/main/charts/zcash-stack/README.md) and [workshop notes](https://github.com/zecrocks/zcash-stack/tree/main/docs) are the reference; read them before you run anything in production.
 
 ## TL;DR
 
 - **Two ways in.** A Helm chart for Kubernetes (k3s on your own NVMe hardware is the main target; GKE Standard and Autopilot also work) and Docker Compose files for a single machine. The workshop recommends Docker if you are new to running servers and Kubernetes if you already run fleets.
 - **One chain node plus a light wallet server.** The recommended setup is Zebra + lightwalletd. Zakura can replace Zebra as the backend, and Zaino can replace or sit beside lightwalletd.
 - **Plan for about 600 GiB of disk.** Zebra's chain state was ~260 GiB in June 2026 and is growing; the light wallet cache adds ~17 GiB. A full sync takes days, so the chart can restore from a published snapshot instead.
-- **The chart pins image versions, so upgrade it before end-of-support heights.** Chart 0.4.13 pins Zebra 7.2.0, Zakura 1.9.1, lightwalletd v0.6.3 and Zaino 0.11.0. Chart 0.4.12 runs Zakura 1.9.0, which halted on Mainnet at block 3,660,343 on December 10, and charts 0.4.11 and older also run Zebra 7.1.0, which halts around December 10, so upgrade now. The node images in 0.4.13 halt again around December 15 (Zakura 1.9.1) and December 17 (Zebra 7.2.0) (see *Node releases expire* below).
+- **The chart pins image versions, so upgrade it before end-of-support heights.** Chart 0.4.15 pins Zebra 7.2.0, Zakura 1.9.3, lightwalletd v0.6.3 and Zaino 0.11.0. Chart 0.4.12 runs Zakura 1.9.0, which halted on Mainnet at block 3,660,343 on December 10, and charts 0.4.11 and older also run Zebra 7.1.0, which halts around December 10, so upgrade now. The node images in 0.4.15 halt again around December 15 (Zakura 1.9.3) and December 17 (Zebra 7.2.0) (see *Node releases expire* below). On public Testnet, the chart's Zebra 7.2.0 no longer follows the chain (see *Testnet* below).
 - **Register your server.** Public operators can add their server to the [hosh.zec.rocks](https://hosh.zec.rocks/zec) monitor so wallets and users can see whether it is up.
 
 ## What gets deployed
 
 Every component is a switch in the chart's [`values.yaml`](https://github.com/zecrocks/zcash-stack/blob/main/charts/zcash-stack/values.yaml). Only lightwalletd is on by default, and it needs a chain node, so the example files turn Zebra on as well.
 
-| Component | Image in chart 0.4.13 | Default | What it does |
+| Component | Image in chart 0.4.15 | Default | What it does |
 |:--|:--|:--|:--|
 | Zebra | `zfnd/zebra:7.2.0` | off (on in the examples) | Full node; validates the chain and serves RPC to everything else |
-| Zakura | `zakuracore/zakura:1.9.1` | off | Zebra fork; a drop-in backend for lightwalletd or Zaino instead of Zebra |
+| Zakura | `zakuracore/zakura:1.9.3` | off | Zebra fork; a drop-in backend for lightwalletd or Zaino instead of Zebra |
 | lightwalletd | `electriccoinco/lightwalletd:v0.6.3` | on | Light wallet server (gRPC) for mobile and desktop wallets |
 | Zaino | `emersonian/zcash-zaino:0.11.0-no-tls` | off | Rust indexer that also serves light wallets |
 | Block explorer | `emersonian/zcash-explorer:v0.0.6` | off | Web explorer reading the node's JSON-RPC (Zaino can't back it: it serves gRPC only) |
 | Tor | `osminogin/tor-simple:0.4.9.18` | off | Publishes lightwalletd or Zaino as a `.onion` service |
-| DNS seeder | `zfnd/dnsseeder:v1.9.1` | off | Helps new nodes find peers |
+| DNS seeder | `zfnd/dnsseeder:v1.10.0` | off | Helps new nodes find peers |
 | zecd | `ghcr.io/zecrocks/zecd:0.9.0` | off | Shielded-first wallet server (see [zecd](/zcash-tech/zecd)) |
 | gRPC-web proxy | `envoyproxy/envoy:v1.40.2` | off | Lets browser wallets talk to lightwalletd, which browsers can't reach over raw gRPC |
 | WebZjs wallet | `ghcr.io/zecrocks/webzjs-wallet` | off | Browser wallet; needs the gRPC-web proxy on the same host |
@@ -40,17 +40,17 @@ Two version notes. x86-64 Zakura builds since 1.8.0 refuse to start on CPUs with
 - **Disk and memory.** The Mainnet lightclient index is about 36 GiB (the `full` set about 59 GiB), so the volume default rose from 40 GiB to 80 GiB and the memory limit from 6 GiB to 12 GiB. The volume size sits in the StatefulSet's volume claim template, which Kubernetes doesn't let `helm upgrade` change. On an existing install, set `zaino.volumes.data.size` in your values file to the size you have (40Gi by default) and grow the existing PVC with `kubectl edit pvc` instead; the recommended StorageClasses allow online expansion.
 - **Probes.** Health checks now use `/readyz` and `/livez` on a new admin port (9998). `/readyz` passes once Zaino serves, while its indexes are still building. Chart 0.4.13 also sets `ZAINO_ADMIN__LISTEN_ADDRESS` to `0.0.0.0:9998`, because the image's entrypoint exports a loopback default for the admin port that wins over the config file, and the probes can't reach a loopback-only port. If you run Zaino from your own manifests, set the same variable.
 
-## Node releases expire: upgrade to chart 0.4.13
+## Node releases expire: upgrade to chart 0.4.15
 
 Every Zebra and Zakura release halts on Mainnet once the chain passes its end-of-support height. A halted node restarts straight back into the same halt, so the pod just crash-loops until it runs a newer image. Recent releases are supported for only one to three weeks, so expect a chart upgrade about every week.
 
-| Component | Older charts run | Chart 0.4.13 runs | Supported until |
+| Component | Older charts run | Chart 0.4.15 runs | Supported until |
 |:--|:--|:--|:--|
-| Zakura | 0.4.12: 1.9.0, **halted** after block 3,660,343 (December 10, 2026). 0.4.11 and older: 1.8.9, halted after block 3,643,309 (December 5) | [1.9.1](https://github.com/zakura-core/zakura/releases/tag/v1.9.1) | block 3,678,627, around **December 15, 2026** |
-| Zebra | 0.4.12: 7.2.0 (same as 0.4.13). 0.4.11 and older: 7.1.0, halts around **December 10, 2026** | [7.2.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0) | block 3,684,728, around **December 17, 2026** |
+| Zakura | 0.4.13 and 0.4.14: 1.9.1, same cutoff as 1.9.3. 0.4.12: 1.9.0, **halted** after block 3,660,343 (December 10, 2026). 0.4.11 and older: 1.8.9, halted after block 3,643,309 (December 5) | [1.9.3](https://github.com/zakura-core/zakura/releases/tag/v1.9.3) | block 3,678,627, around **December 15, 2026** |
+| Zebra | 0.4.12 to 0.4.14: 7.2.0 (same as 0.4.15). 0.4.11 and older: 7.1.0, halts around **December 10, 2026** | [7.2.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0) | block 3,684,728, around **December 17, 2026** |
 | lightwalletd | 0.4.11 and older: v0.6.2, doesn't halt | [v0.6.3](https://github.com/zcash/lightwalletd/releases/tag/v0.6.3) | doesn't halt; two security fixes, below |
 
-Zebra 7.3.0 (December 7) is newer than the chart's 7.2.0 but halts earlier, after block 3,676,768 around December 14, so it is no reason to override the chart's Zebra image. The same goes for the 8.0.0 release candidates (December 10 and 11), which stop after block 3,680,355 around December 15 and also upgrade Zebra's state to v30 one way (Zaino must be upgraded with it if it reads that state directly). Zakura [1.9.3](https://github.com/zakura-core/zakura/releases/tag/v1.9.3) (December 11) stops at the same block as the chart's 1.9.1, so overriding to it buys no time either.
+Zebra 7.3.0 (December 7) is newer than the chart's 7.2.0 but halts earlier, after block 3,676,768 around December 14, so on Mainnet it is no reason to override the chart's Zebra image. The same goes for the 8.0.0 release candidates (December 10 and 11), which stop after block 3,680,355 around December 15 and also upgrade Zebra's state to v30 one way (Zaino must be upgraded with it if it reads that state directly). Zakura [1.9.3](https://github.com/zakura-core/zakura/releases/tag/v1.9.3) (December 11), which chart 0.4.15 pins, stops at the same block as 1.9.1 in charts 0.4.13 and 0.4.14, so on Mainnet that upgrade buys no time; it does move the database to format 35 one way (older releases can't open it).
 
 ```bash
 helm repo update
@@ -60,7 +60,7 @@ helm upgrade zcash zcash/zcash-stack -f values.yaml
 
 If you run Zaino, read the Zaino notes above first. If you added image overrides for these releases earlier, drop them now so they don't hold you on old images later.
 
-Zakura 1.9.1 halts around December 15 and Zebra 7.2.0 around December 17. If a newer release ships before the chart pins it, override the image yourself. The chart pins each image by tag **and** digest (`image: repo:tag@sha256:hash`), and the digest wins, so changing only `tag` leaves you on the old image. Set both, using the multi-arch index digest from Docker Hub:
+Zakura 1.9.3 halts around December 15 and Zebra 7.2.0 around December 17. If a newer release ships before the chart pins it, override the image yourself. The chart pins each image by tag **and** digest (`image: repo:tag@sha256:hash`), and the digest wins, so changing only `tag` leaves you on the old image. Set both, using the multi-arch index digest from Docker Hub:
 
 ```yaml
 # overrides.yaml
@@ -79,6 +79,10 @@ What changes with the node images since 0.4.11:
 - **lightwalletd v0.6.3** fixes a `GetMempoolStream` race that in v0.6.2 can leave a lock held, so every later mempool stream blocks until you restart the pod (GHSA-fhv5-hm8v-q7fw), and closes a gap in the 0.6.2 request-size limit for `GetTaddressTxids` / `GetTaddressTransactions` (GHSA-jjjw-r66r-mjgf). It also caps active streaming calls server-wide (`--max-concurrent-stream-rpcs`, default 400).
 
 A running Zebra pod tells you its cutoff: `kubectl logs` shows "Zebra release is supported until block N" every hour, and "stop running at block N" in its last 4 days ([Hardened Zebrad](/guides/hardened-zebrad) has the details).
+
+### Testnet
+
+NU8 has activated on public Testnet at block 4,726,000, and nodes that don't support it split off there. According to the [Zebra 8.0.0-rc.1 release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.1), Zebra 7.x (including the chart's 7.2.0) forked at that block and 8.0.0-rc.0 at block 4,727,361, so a Testnet install needs Zebra 8.0.0-rc.1 or later, set with the image override above (under `zebra:` instead of `zakura:`). A Testnet node that finalized past 4,726,000 on 7.x, or past 4,727,361 on 8.0.0-rc.0, must delete its Testnet state and resync (don't restore a snapshot taken on the rc.0 fork); `getblockhash 4727361` should return the block starting `000007071846`. Zakura 1.9.1 and older (charts 0.4.14 and older) also leave Testnet at 4,726,000; [1.9.2 and later](https://github.com/zakura-core/zakura/releases/tag/v1.9.2) support NU8 on Testnet. The chart's DNS seeder moved to [Zeeder 1.10.0](https://github.com/ZcashFoundation/zeeder/releases/tag/v1.10.0) for the same reason: older seeders hand Testnet clients peers on the abandoned chain. Mainnet has no NU8 height yet.
 
 ## Kubernetes: before you install
 
@@ -188,4 +192,4 @@ For monitoring, the third class lists the manual Docker commands and suggests re
 - [Artifact Hub listing](https://artifacthub.io/packages/search?repo=zcash)
 - [hosh.zec.rocks](https://hosh.zec.rocks/zec) (public server monitor)
 
-**Last updated:** December 2026 (chart 0.4.13)
+**Last updated:** December 2026 (chart 0.4.15)
