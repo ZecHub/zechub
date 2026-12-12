@@ -1,247 +1,247 @@
-# Zcash Nuŋɔŋlɔ ƒe Agbalẽdzraɖoƒe
+# Zcash Library
 
-Nyagbe ƒe ɖeɖefia kple nyatakakawo ƒe ƒuƒoƒo blibo si ku ɖe Zcash ŋu. Esia nye agbalẽdzraɖoƒe ɖeka si wòato me akpɔ nyagbe siwo tso release notes, forum ƒe nyagbeŋlɔwo alo gakotoku ƒe changelogwo me.
+Glosari blibo si xɔ nya veviwo, nɔnɔmewo kple nuŋɔŋlɔ siwo le vevie na Zcash. Esia nye teƒe ɖeka si nàte ŋu akpɔ nya siwo le release notes, forum ƒe nyatiwo alo gakotoku ƒe changelogwo me.
 
 <LibraryTools letters="A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z" />
 
 
 ## A
 
-| Nu | Gɔme |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Dɔwɔwɔwo | Le esia teƒe be wòawɔ ɖaseɖigbalɛ siwo le eme ɖekaɖeka na Spend kple Output sia, Orchard mɔ̃ ƒe ɖoɖoŋlɔla ƒe mɔ̃ la ƒo wo dometɔwo ƒu ɖe Action ɖeka me. |
-| Gaɖoƒe ƒe dzesiwo | Zcash le ɣaɣla (zaddr) kple nuwo ƒe ʋuʋuɖi (taddr) gaɖoƒe ƒe dzesiwo. Unified addresses (UA) ƒoa receiver ƒomevi geɖewo ɖe ɖeka me, ale be gakotoku si dɔa ga la ate ŋu atia de dzɔgbeɖeɖe si ƒe mɔ̃ɖeɖe le asiwò kple etɔ. Wòŋlɔ ɖe [ZIP 316](https://zips.z.cash/zip-0316) me. [Gaɖoƒe ƒe dzesiwo siwo wotsɔ ɖe ɖeka me](/zcash-tech/unified-addresses) |
-| Arborist Ƒoƒo | Ƒoƒo siwo ɖoa zi eve le ɣleti me, siwo wogblɔna le Zcash mɔ̃ ƒe ɖoɖoŋlɔla ƒe mɔ̃ kple nyatakakawo ƒe dzɔdzɔ ŋuti. Wona wo le Zcash Community Forum kple Discord dzi. [Ƒoƒo ƒe ŋɔŋlɔɖoɖowo](https://github.com/ZcashCommunityGrants/arboretum-notes) / [Forum ƒe nyatakakawo](https://forum.zcashcommunity.com) |
-| Ɣaɣlaɖeɖe si wòwɔa le eɖokui me | Ena dɔwɔla (si le nyateƒe me woƒe gakotokuwo) ate ŋu adzra ga ɖe gaɖoƒe ƒe dzesi si nuwo ʋu le me tso, wòɖo ɖe ZEC ƒe gaƒuƒoƒo ɣaɣla si nye yeyetɔ me. |
+| Dɔwɔwɔwo | Ne wòele Spend kple Output ɖesiaɖe na ɖaseɖigbalɛ geɖe wɔm la, Orchard protocol ƒoa wo ƒu ɖe Action ɖeka me. |
+| Gaɖoƒe ƒe dzesiwo | Zcash li ɣaɣla (zaddr) kple nuwo ƒe ʋuʋuɖi (taddr) gaɖoƒe ƒe dzesiwo. Unified addresses (UA) ƒoa receiver ƒomevi geɖe ƒu, ale be gakotoku si ŋlɔ ɖoɖo la ate ŋu atia esi nuwo katã ƒe xexexeviwo wɔ dɔ. Wò ɖeɖefia le [ZIP 316](https://zips.z.cash/zip-0316). [Unified addresses](/zcash-tech/unified-addresses) |
+| Arborist Call | Ɣleti eve ɖesiaɖe ƒe kpekpe si doa ŋgɔ Zcash protocol kple ŋudɔwɔwɔ ƒe ŋgɔyiyi nyatakakawo. Wolee le Zcash Community Forum kple Discord dzi. [Meeting Notes](https://github.com/ZcashCommunityGrants/arboretum-notes) / [Forum Announcements](https://forum.zcashcommunity.com) |
+| Ɖoɖoɣa ƒe ɣaɣla | Ɖoa alɔ be amewo (kakakae woƒe gakotokuwo) ate ŋu aɖo ga si le nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi me la ɖe ɣaɣla ZEC gaƒuƒoƒo yeyea me. |
 
 ## B
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Dɔwɔwɔ ƒe kpɔɖeŋu | Nukula ate ŋu aɖo nyatakaka ɖe asikplɔwo ƒe dɔwɔwɔ nyuitɔ ŋu, siwo wozãna nukuku Zcash. [Kpɔ afii](https://zcashbenchmarks.info) |
-| Gaɖoɖowo ƒuƒoƒe | Gaɖoɖowo ƒuƒoƒe nye ŋɔŋlɔ si le Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu me, eye wòƒoa gaɖoɖowo siwo ɖo ɖe mɔ̃ dzi la ƒu. Le ŋkeke ɖesiaɖe me, gaɖoɖowo ƒuƒoƒe yeye ɖe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la ŋu ƒoa ɖe 25 sekend me le ɖɔɖɔm; (esime womeɖo ɖe 75 sekend ŋu hafi NU7 wɔ dɔ le November 2026 me). |
-| Gaɖoɖowo ƒuƒoƒe kpɔɖeŋu | Dɔwɔnu si le internet dzi, si wòate ŋu akpɔ gaɖoɖowo ƒe ɖoɖo gbogbo, esiwo wòva wɔ kple esiwo wòwɔna fifia, le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi. [Zcash Gaɖoɖowo ƒuƒoƒe kpɔɖeŋu](https://zcashexplorer.app/) |
-| Blogwo | [ZODL Blog (ŋkɔ xoxo nye Electric Coin Co)](https://zodl.com/blog/) / [Zcash Foundation Blog](https://zfnd.org/blog/) / [ZecHub Nyadzɔdzɔgbalẽ](https://zechub.substack.com/) |
-| Blossom | Mɔ̃ ƒe sewo ƒe trɔtrɔ vevitɔ 3lia na Zcash. [Nyatakaka bubu](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#blossom) |
+| Dɔwɔwɔ ƒe kpɔɖeŋu | Nukula lɔ̃a be woaɖo dɔwɔwɔ ƒe nyatakaka siwo ɖe hardware vovovowo ƒe ŋusẽ ŋu, siwo wozãna ŋu nukuku Zcash. [View here](https://zcashbenchmarks.info) |
+| Gaɖoɖowo ƒuƒoƒe | Gaɖoɖowo ƒuƒoƒe nye nyatakaka si le Zcash blockchain me, si xɔ gaɖoɖowo siwo woɖo ɖe network la dzi ƒe ƒuƒoƒe. Le ɣeyiɣi didi aɖe me, gaɖoɖowo ƒuƒoƒe yeye ɖeɖe tsɔa ɖe blockchain la ŋu ɖe sekend 25 ɖesiaɖe me (sekend 75, hafi NU7 ŋutɔ dze egɔme le November 2026). |
+| Gaɖoɖowo ƒuƒoƒe ƒe kpɔɖenuwɔnu | Internet dɔwɔnu si wòazã akpɔ gaɖoɖowo ƒe ɖoɖo katã, siwo va yi kple siwo le etsɔ me, le blockchain la dzi. [Zcash Block Explorer](https://zcashexplorer.app/) |
+| Blogwo | [ZODL Blog (ŋkɔ xoxoa nye Electric Coin Co)](https://zodl.com/blog/) / [Zcash Foundation Blog](https://zfnd.org/blog/) / [ZecHub Newsletter](https://zechub.substack.com/) |
+| Blossom | Network upgrade vevi etɔ̃lia na Zcash. [More Info](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#blossom) |
 
 ## C
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Canopy | Mɔ̃ ƒe sewo ƒe trɔtrɔ vevitɔ 5lia na Zcash. [Nyatakaka bubu](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#canopy) |
-| Adzɔgbeɖeɖe Ƒe Mɔ | Ena adzɔgbeɖela ate ŋu aɖo adzɔgbe ɖe polynomial ŋu kple nyagbe kpui, si verifier ate ŋu azã atsɔ akpɔ be polynomial si wòɖo adzɔgbe ɖo la ƒe nyateƒeɖeɖeawo le ete. Wònyo na nu ƒe gaxɔxɔ ɖe protocol Zcash me. |
-| Ƒuƒoƒo | [Official Zcash Ƒuƒoƒo Ƒe Forum](https://forum.zcashcommunity.com) / [Zcash Ƒuƒoƒo Discord](https://discord.com/channels/669694001464737815/669694001921654794) / [Zcash Ɖoɖo kple Nyatakakadzrotrɔ Discord](https://discord.com/invite/6AK7keWFaK) / [Reddit](https://www.reddit.com/r/zec/) / [Telegram](https://t.me/Zcash_Community) / [X](https://x.com/zcash) |
-| Crosslink | Gbegbɔgblɔ ɖi ƒe ɖoɖo si le ɖoɖo me, si woatsɔ adze ga ƒuƒoƒo dzi le Zcash ƒe nukuku xoxo gbɔ. Shielded Labs kplɔ dɔa eye wòwɔ mɔ̃ ƒe kpɔɖeŋu, Feature Net, tso `crosslink_monolith` ƒe repo me. `zebra-crosslink` ƒe kpɔɖeŋu ƒe repo xoxo wòɖe dɔa ɖa le November 2026 me. Fifia la, Crosslink mele Zcash me o. [Crosslink protocol](/zcash-tech/crosslink-protocol) |
-| CrossPay | Dɔwɔwɔ si le ZODL gakotoku me, si wòna wò ate ŋu azã ɣaɣla ZEC, eye wòƒe nunɔla xɔa fetu le nu kple ɖoɖonu si wòdi me, si woɖo to NEAR Intents dzi, eye me to gatrɔƒe si ɖu mɔ̃ dzi o. |
-| Cypherpunk Zero | Mɔ̃ ƒe ɖoɖo kpɔɖeŋu kple dɔ si wozɔa wɔe le ECC, Stranger Wolf si nye nuŋlɔla ƒe nɔnɔme, Mighty Jaxx kple ecosystem ƒe kpekpeɖeŋula tɔxɛwo dome. [Cypherpunk Zero Ƒe Social](https://x.com/cypherpunkZero) / [OpenSea Ƒuƒoƒo](https://opensea.io/collection/cypherpunk-zero) |
+| Canopy | Network upgrade vevi atɔ̃lia na Zcash. [More Info](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#canopy) |
+| Adzɔgbeɖeɖe Ɖoɖo | Ɖoa alɔ be adzɔgbeɖela ate ŋu aɖo adzɔgbeɖeɖe ɖe polynomial ŋu kple nyawo ƒe gbededada si didi mevo, si verifier ate ŋu azã atsɔ akpɔe be polynomial la ƒe nyatiwo si woɖo ɖe edzi la le eme. Ehiã be woakpɔ protocol Zcash me nyatakakagbagbɔ ƒe lɔlɔ̃nu. |
+| Hama | [The Official Zcash Community Forum](https://forum.zcashcommunity.com) / [Zcash Community Discord](https://discord.com/channels/669694001464737815/669694001921654794) / [Zcash R&D Discord](https://discord.com/invite/6AK7keWFaK) / [Reddit](https://www.reddit.com/r/zec/) / [Telegram](https://t.me/Zcash_Community) / [X](https://x.com/zcash) |
+| Crosslink | Gbɔgbɔgblɔ ƒe ɖoɖo si woɖo be atsɔ proof of stake awɔ dɔ kple Zcash ƒe proof of work si li xoxo la. Shielded Labs doa dɔa ŋgɔ eye wòwɔa test network, Feature Net, le `crosslink_monolith` repository me. `zebra-crosslink` ƒe prototype repository xoxoa ɖe dɔwɔwɔ ŋu le November 2026. Crosslink menye Zcash ƒe akpa egbea o. [Crosslink protocol](/zcash-tech/crosslink-protocol) |
+| CrossPay | Nɔnɔme aɖe le ZODL gakotoku me si na wò ate ŋu azã ɣaɣla ZEC, eye woatsɔ nu si recipient lɔ̃, kple ɖoɖonu si wòdi la me aɖe fetu na, si wotsɔa ɖe NEAR Intents dzi, menye gatrɔƒe si dzi dziɖuɖu le la dzi o. |
+| Cypherpunk Zero | Nunyadɔwɔ ƒe xexeme kple dɔwɔwɔ si amewo wɔ ɖekae le ECC, Stranger Wolf, illustrator, Mighty Jaxx kple ecosystem ƒe kpekpeɖeŋula siwo woɖo tɔxɛ kple. [Cypherpunk Zero Social](https://x.com/cypherpunkZero) / [OpenSea Collection](https://opensea.io/collection/cypherpunk-zero) |
 
 ## D
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| DeFi | Dɔwɔwɔ siwo ƒoa ZEC kple DeFi ƒu: [Maya Protocol](https://www.mayaprotocol.com/ecosystem#user-interfaces/) / [NEAR Intents](https://near-intents.org/) / [ZenRock](https://app.zenrocklabs.io/) / [ShapeShift](https://app.shapeshift.com/) / [LeoDex](https://leodex.io/) / [THORSwap](https://app.thorswap.finance/) |
-| Ɣaɣlaŋutɔɖeɖe | Eŋu gblɔna gaɖoɖo si wòɖo tso zaddr (gaɖoƒe ƒe dzesi si le ɣaɣla me) yi taddr (gaɖoƒe ƒe dzesi si nuwo ƒe ʋuʋuɖi le eme). Gaɖoɖo la ƒe dzɔtsoƒe mekpɔna o, gake ga la yina ɖe gaƒuƒoƒo ƒe value ƒe gaƒuƒoƒo si xɔƒe katã kpɔna me. |
-| Mɔ̃ ƒe ɖoɖoŋlɔla Ƒe Dɔwɔnuwo | [Mɔ̃ ƒe ɖoɖoŋlɔla Ƒe Dɔwɔnuwo](https://www.zcashcommunity.com/developers/) |
-| Nyatakakadzraɖoƒe | [Ŋkɔɖoɖo Ƒe Nyatakakadzraɖoƒe](https://zcash.readthedocs.io/en/latest/) |
+| DeFi | Dɔwɔwɔwo si doa ZEC ɖe DeFi ŋu: [Maya Protocol](https://www.mayaprotocol.com/ecosystem#user-interfaces/) / [NEAR Intents](https://near-intents.org/) / [ZenRock](https://app.zenrocklabs.io/) / [ShapeShift](https://app.shapeshift.com/) / [LeoDex](https://leodex.io/) / [THORSwap](https://app.thorswap.finance/) |
+| Ɖe ɣaɣla me | Ɖo gaɖoɖo aɖe ɖo tso zaddr (ɣaɣla gaɖoƒe ƒe dzesi) me yi taddr (nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi) me. Woate ŋu akpɔ gaɖoɖoa ƒe dzɔtsoƒe o, ke ga la gea ɖe xexlẽɖeɖe si amewo katã kpɔna ƒe gaƒuƒoƒo me. |
+| Mɔ̃ ƒe ɖoɖoŋlɔla ƒe dɔwɔnuwo | [Developer Resources](https://www.zcashcommunity.com/developers/) |
+| Nyatakakaŋlɔwo | [Official Docs](https://zcash.readthedocs.io/en/latest/) |
 
 ## E
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| ECC | Electric Coin Company, ha si ɖo Zcash protocol ɖa, si woyɔna kpɔe be Zcash Company. Eƒe mɔ̃ ƒe ɖoɖoŋlɔla ha blibo la dzudzɔ dɔ wɔwɔ le January 2026 me le dziɖuɖu ƒe nyawo kple Bootstrap ƒe board ƒe nya va eme. Esiwo dzudzɔ la he ha yeye va si woyɔna be ZODL. |
-| ECDSA | Elliptic Curve Digital Signature Algorithm nye asidede agbalẽ te ƒe mɔ̃ si le numeƒoƒo nu ɖoɖo, si wòle asixɔxɔ na mɔ̃ ɣaɣlaŋlɔŋlɔ. ECDSA asidede agbalẽ te ƒe wɔwɔ/kpɔkpɔ algorithm la zɔna kple elliptic curve ƒe dzesi ƒe multiplication. |
-| Nusrɔ̃ɖeɖe | Video siwo fia nyateƒe nu tso Zcash [afii](https://www.zcashcommunity.com/zcash-education/) |
-| Nya Kpui Siwo Ɣaɣla | Ɖoɖo bubu si le gaɖoɖo siwo ɖo ɖe gaɖoƒe ƒe dzesi siwo le ɣaɣla me la ŋu, eye nunɔla si xɔ fexexe la kpɔe. Nya kpui si le ɣaɣlaŋlɔŋlɔ me la, dzɔla kple nunɔla si xɔe ko ate ŋu akpɔe. |
-| Equihash | Nukuku algorithm si ƒo asi ɖe ame ƒe tameŋusẽ ŋu, si wozãna le Zcash dzi. |
-| Dɔwɔwɔ Ƒe Ŋkekeŋlɔɖi | Zcash ƒe dɔwɔwɔ ƒe ŋkekeŋlɔɖiwo wòate ŋu akpɔ le [Luma](https://luma.com/zcash) kple [Zcash Foundation](https://zfnd.org/zf-events/) |
-| Gatrɔƒewo | [Gatrɔƒe siwo kplɔ Zcash](https://z.cash/exchanges/) |
+| ECC | Electric Coin Company, kplɔla siwo dze Zcash protocol ɖo, si woyɔna xoxo be Zcash Company. Woƒe engineering ha blibo la dze le dɔa ŋu le January 2026, le dziɖuɖu ƒe nyaɖoɖo aɖe megbe kple Bootstrap board, eye woɖo ZODL. |
+| ECDSA | Elliptic Curve Digital Signature Algorithm nye asidede agbalẽ te ƒe ɖoɖo si le cryptography me dedie. ECDSA ƒe asidede kple kpɔɖeɖe algoritma la wɔa dɔ le elliptic curve ƒe tɔtrɔ aɖe ŋu. |
+| Nufiafia | Video siwo ɖe Zcash ƒe nufiafia ŋu [here](https://www.zcashcommunity.com/zcash-education/) |
+| Nya kpui ɣaɣlaŋlɔŋlɔ | Akpa bubu aɖe na gaɖoɖowo si woɖo ɖe ɣaɣla gaɖoƒe ƒe dzesiwo, si fexexe la xɔla kpɔna. Nya kpui la le ɣaɣlaŋlɔŋlɔ me, eye ɖoɖola kple xɔla ko ate ŋu akpɔe. |
+| Equihash | Nukuku ƒe algoritma si wɔa dɔ kple xexlẽɖoɖo ƒe ŋusẽ, si wozãna le Zcash. |
+| Dzesiɣiwo | Zcash-ƒe dzesiɣiwo ƒe kalenda kpɔ le [Luma](https://luma.com/zcash) kple [Zcash Foundation](https://zfnd.org/zf-events/) |
+| Gatrɔƒewo | [List of Exchanges supporting Zcash](https://z.cash/exchanges/) |
 
 ## F
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Fiat-Shamir | Mɔ si wozãna tsɔa interactive proof of knowledge trɔa wò zu asidede agbalẽ te. Esia me la, wòate ŋu aɖe nyateƒe aɖe (kpɔɖeŋu: nunya tso gɔmeɖoɖo ɣaɣla me) fia xɔƒe katã me, eye wòmeɖea nyatakaka si le eme la ɖe go o. |
-| Nyateƒeɖeɖe Ƒe Mɔɖoɖo | Matematik ƒe mɔ nu tsɔ ɖoɖoɖeɖe be mɔ̃ aɖe wɔna abe ale si woŋlɔ wò ɖoɖo ene, eye wòmekpɔa edzi kple test ko o. Ironwood Action circuit la, dɔwɔla siwo tso zkSecurity kple ZODL me ɖe edzi kple mɔ sia, le Lean theorem prover zã me, be woafia be soundness ƒe vodadawo mele eme o. |
-| Ŋgɔdɔwɔla Ƒe Fexexe | Ga ƒe afã 20 si xoxo la, esi woxɔna tso block ƒe fetu ɖesiaɖe me eye wòna ŋgɔdɔwɔlawo, ECC kple Zcash Foundation. Ewu le fetu ƒe afãmama gbãtɔ me le November 2020, eye Dev Fund va ɖo eƒe teƒe; fifia wò nye Zcash Community Grants ƒe afã kple Deferred Dev Fund Lockbox (kpɔ NU6). |
-| Free2Z | Dɔwɔnu si wòna ameƒe nɔnɔme ɣaɣlaŋutɔ kple gaɖeɖe ɣaɣla, si Zcash wòna dɔ na. [Free2Z](https://free2z.com) |
-| FROST | Round-Optimized Schnorr Threshold signature ƒe mɔ. [Nyatakaka Ƒe Agbalẽ](https://eprint.iacr.org/2020/852) |
+| Fiat-Shamir | Mɔnu si wotsɔna trɔ interactive proof of knowledge ɖe asidede agbalẽ te ŋu. Le esia me la, woate ŋu aɖo nyateƒe aɖe (e.g. be ame aɖe nya nyaɣaɣla) afia amewo katã me, eye womaɖe nyatakaka si dze ŋu la fia o. |
+| Mathematical Ɖoɖo Kpɔɖeɖe | Nyaƒoƒo si wotsɔ matematik ɖo fia be ɖoɖo aɖe wɔa dɔ le ɖoɖo si woɖo na la pɛpɛpɛ, ele edzi kpɔɖeɖe ko me o. Ɖoɖoŋlɔla siwo tso zkSecurity kple ZODL kpɔ Ironwood Action circuit la le mɔ sia nu kple Lean theorem prover, be woaɖo fia be nuŋɔŋlɔɖoɖo ƒe vodada aɖeke mele eme o. |
+| Fiaɖoɖola ƒe fetu | Gaƒe 20% si woɖo ɖe block ƒe fetu sia fetu ŋu, si yi fiaɖoɖola, ECC kple Zcash Foundation. Ewɔ nu le fetu ƒe afãmama gbãtɔ me le November 2020, eye Dev Fund va ɖo ɖe teƒea; fifia la, esia nye Zcash Community Grants ƒe akpa kple Deferred Dev Fund Lockbox (kpɔ NU6). |
+| Free2Z | Dɔwɔnu si wotsɔna le nyawo ɣaɣlaŋlɔŋlɔ kple ga ƒe kpekpeɖeŋu si womaɖe fia o, si Zcash doa ŋgɔ. [Free2Z](https://free2z.com) |
+| FROST | Flexible Round-Optimized Schnorr ƒe Threshold asidede agbalẽ te ƒe ɖoɖo. [Research Paper](https://eprint.iacr.org/2020/852) |
 
 ## G
 
-| Ŋutinu | Gɔmeɖeɖe |
+| Ŋkɔ | Gɔmeɖeɖe |
 |------|-----------|
-| Dziɖuɖu | Tɔtrɔ siwo tso ZIP ƒe mɔnu la me la ŋlɔ ɖe Zcash ƒe ɖoɖoŋlɔŋuti, eye woŋlɔ wo hã ɖe software si wɔa network la dzi. Ne network la ƒe akpa gãtɔ lɔ̃ upgrade la eye meɖea gbegbɔgblɔ ɖi o la, wotsɔa ɖoɖonu dzi si woɖo la se. [Gbedoxɔ blibo ƒe ŋutinya](https://zfnd.org/protocol-agreements-and-major-decisions/) |
+| dziɖuɖu | Ŋutinya siwo tso ZIP ƒe mɔnu la me la ŋlɔ ɖe Zcash ƒe seŋɔŋlɔ me, eye wotsɔ wo hã de software si wɔa dɔ le network la me. Ne network la ƒe akpa gãtɔ lɔ̃ upgrade la, eye wòwɔa gbegbɔgblɔ ɖi la dɔme vɔ̃ o la, woɖo ɖe ɖoɖonu dzi. [Ŋutinya blibo si ku ɖe protocol la ŋu](https://zfnd.org/protocol-agreements-and-major-decisions/) |
 
 ## H
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Halo | Ena wòate ŋu atrɔ circuitwo la, eye mɔ̃ ƒe ɖoɖo xexlẽnuwo mehiã o, ale be Zcash protocol si le ɣaɣla me la ate ŋu ayi edzi blema, atsɔ nu yeye kple mɔ yeye. [Nyatakaka Ƒe Gɔmeɖeɖe](https://z.cash/learn/what-is-halo-for-zcash/) |
-| HD Gakotoku | Gakotoku siwo dze dzi le hierarchical deterministic nu la, doa key pair ƒe dzesiwo ɖo tso seed ɖeka me, si wòna wòwɔwɔ bɔbɔe, dzidzeme kple seɖoɖo gã. |
-| Heartwood | Mɔ̃ ƒe sewo ƒe trɔtrɔ vevitɔ 4lia na Zcash. [Nyatakaka bubu](https://z.cash/upgrade/heartwood/) |
+| Halo | Ɖoa alɔ circuit upgrade si mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o, eye wòna Zcash ɣaɣla protocol la ƒe mɔnu nɔnɔme sesẽ be woate ŋu aɖo nu yeyewo kple nɔnɔme yeyewo ŋu. [Technical Explainer](https://z.cash/learn/what-is-halo-for-zcash/) |
+| HD Wallet | Hierarchical deterministic gakotokuwo tsɔ seed ɖeka ƒoa key pairs ƒomevi aɖe ƒu, eye wòna wòadze ŋu ŋu, wòakpɔ nublanuikpɔkpɔ ŋu, eye wòanɔ dedie. |
+| Heartwood | Zcash ƒe network upgrade vevi ene. [More Info](https://z.cash/upgrade/heartwood/) |
 
 ## I
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Xexlẽdzesi | CoinDesk ƒe ZCX Index la fia spot rate si le USD nu, le ŋkeke sia ŋkeke me, na Zcash. [Fexexe Ƒe Xexlẽdzesi](https://www.coindesk.com/indices/zcx/) |
-| Ɖoɖo Ƒuƒoƒowo | Wòate ŋu axɔ Zcash payments to dɔwɔla vovovowo 3rd party me. [Fexexe Ƒe Mɔwo](/using-zcash/payment-processors) |
-| Interactive Proof Ƒe Mɔ̃ | Mɔ̃ si gɔmeɖeɖe mekpɔ o, si fia nuwɔwɔ be nyagbe kple nyagbe ƒe ɖoɖo le ame eve dome: Prover kple Verifier. |
-| Gaɖoɖo | Ga ƒe mɔ vovovo aɖewo li na institution ƒe dɔwɔlawo alo family offices siwo di be yewoaxɔ akpa le Zcash. [Ƒuƒoƒo blibo](https://z.cash/investors/) |
-| Ironwood | Mɔ̃ ƒe sewo ƒe trɔtrɔ NU6.3, si dze egɔme le mainnet dzi tso gaɖoɖowo ƒuƒoƒe 3,428,143 le July 28, 2026. Ironwood tsɔ gaƒuƒoƒo ƒe gaɖoƒe ƒe dzesi yeye va, si wòwɔ ɖe Orchard circuit si wowɔ ɖo la dzi, eye wòɣa nu ɣaɣla Orchard pool xoxo la, ale be ame sia ame ate ŋu akpɔ be ga si le dɔwɔwɔ me la nye nyateƒe. Wòŋlɔ eƒe gbegbɔgblɔ ɖi ƒe sewo ɖe [ZIP 258](https://zips.z.cash/zip-0258) me. [Ironwood](/zcash-tech/ironwood) |
+| Xexlẽdzesi | CoinDesk ƒe ZCX Index ɖea spot rate si le USD ƒe sɔsɔ me na Zcash, le ɣeyiɣi sia me. [Price Index](https://www.coindesk.com/indices/zcx/) |
+| Ɖowɔwɔ ƒe Ɖekawɔwɔwo | Wòate ŋu axɔ Zcash payments tso 3rd party provider vovovowo gbɔ. [Payment Processors](/using-zcash/payment-processors) |
+| Interactive Proof Ɖoɖo | Mɔ̃ ƒe ƒuƒoƒo aɖe si ɖea dɔwɔwɔ ƒe nɔnɔme fia be wòle nya ɖoɖo ƒe xexlẽde me le ame eve dome: Prover kple Verifier. |
+| Gaƒoƒo | Financial mɔnu geɖe li na institutional investors alo family offices siwo di be yewoaxɔ akpa le Zcash. [Full list](https://z.cash/investors/) |
+| Ironwood | Network upgrade NU6.3, si le mainnet dzi tso gaɖoɖowo ƒuƒoƒe 3,428,143 le July 28, 2026. Ironwood tsɔa ɣaɣla gaƒuƒoƒo yeye si woɖo ɖe Orchard circuit si wotrɔ ƒe vodada la ŋu, eye wòtua Orchard gaƒuƒoƒo xoxoa, ale be ame sia ame ate ŋu akpɔe be circulating supply la le nyateƒe me. Woŋlɔ gbegbɔgblɔ ƒe sewo ɖe [ZIP 258](https://zips.z.cash/zip-0258) me. [Ironwood](/zcash-tech/ironwood) |
 
 ## J
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| JubJub | Elliptic curve si woɖo be woawɔ dɔ nyuie le zk-SNARK circuitwo me. |
+| JubJub | Elliptic curve si wotsɔ wɔ be woate ŋu awɔ dɔ le zk-SNARK circuits me le mɔ̃ ƒe ŋusẽ me. |
 
 ## K
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Keystone Gakotoku | Asikplɔwo dzra mɔ si me mɔ̃ŋlɔɖoɖo mele o, si native Zcash (Orchard si le ɣaɣla me) ƒe kpekpeɖeŋu le eme, eye wònyo kple ZODL na cold signing. [Keystone](https://keyst.one) |
+| Keystone Wallet | Asikplɔwo dzra mɔ si hardware wallet ƒe dɔwɔwɔ le esi, eye menɔ internet dzi o, si xɔ Zcash (Orchard ɣaɣla) ƒe kpekpeɖeŋu, eye wòwɔ dɔ kple ZODL na cold signing. [Keystone](https://keyst.one) |
 
 ## L
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Layer-1 | Eŋu gblɔna dzɔtso mɔ̃ kple eƒe nu siwo ɖo ŋgɔ. Layer-1 gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo ate ŋu akpɔ gbegbɔgblɔ ɖi eye woaɖo gaɖoɖowo nu, mɔ̃ bubu mehiã o. Zcash nye L1 gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu. |
-| librustzcash | Rust dɔwɔƒe si ƒoa crates kple dependencies katã ƒu na dɔwɔwɔ tso Zcash ŋu. [repo](https://github.com/zcash/librustzcash) |
-| lightwalletd | Server si me state mele o, si nàna nyatakaka tso gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu me na nyatakakadzesi si hiã ƒe mɔ. [lightwalletd](https://zcash.readthedocs.io/en/latest/rtd_pages/lightclient_support.html) |
+| Layer-1 | Egblɔna ɖoɖonu ƒe nɔƒe gbãtɔ kple eƒe infrastructure si le te la. Layer-1 gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo ate ŋu akpɔ gaɖoɖowo eye wòatsɔ wo aɖo nu, si mehiã be network bubu nɔ anyi o. Zcash nye L1 gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu. |
+| librustzcash | Rust ƒe dɔwɔƒe si xɔ crates kple dependencies katã na dɔwɔwɔ kple Zcash. [repo](https://github.com/zcash/librustzcash) |
+| lightwalletd | Server si mehiã teƒeɖoɖo o, si na nyatakaka tso blockchain me light clients. [lightwalletd](https://zcash.readthedocs.io/en/latest/rtd_pages/lightclient_support.html) |
 
 ## M
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Xexlẽdzesiwo | Mɔ̃ ƒe xexlẽdzesiwo le [afii](https://tokenterminal.com/explorer/projects/zcash/metrics/all) |
-| Metadata | Nyatakaka si wòdze le dɔwɔla ƒe Zcash gaɖoɖo gbɔ. Esia ate ŋu atsɔ gaɖoɖowo ƒuƒoƒe ƒe dzidze, gaɖoɖo ƒe version alo expiry height kple bubuawo. |
-| Mobile SDK | SDK si wɔnɔ bɔbɔe, si ƒoa Android kple Zcash ƒu, eye wòna third-party Android appwo ate ŋu aɖo gaɖoɖo siwo le ɣaɣla me ɖa eye woaxɔ wo. [GitHub](https://github.com/zcash/zcash-android-wallet-sdk) |
-| Nukuku | Gaɖoɖowo ƒuƒoƒe ɖesiaɖe, ɣaɣla dzesi ŋɔŋlɔ siwo le Zcash mɔ̃ me la sɔa dɔ le math ƒe nyawo dzi be yewoanya nyateƒe aɖe, le sɔsɔ ƒe sesẽ si wòtrɔna le eɖokui me nu. [Mɔfia](https://z.cash/mining-zcash/) |
-| Asidede agbalẽ te geɖe | Gaɖoƒe ƒe dzesi si hiã asidede agbalẽ te siwo tso private key geɖe me hafi woate ŋu azã ga. Multisig mɔŋlɔɖoɖo si wòle native wɔna kple gaɖoƒe ƒe dzesi siwo le nuwo ƒe ʋuʋuɖi ko. Ɣaɣla ƒe threshold signing le dzɔdzɔ ge, kple FROST wɔe. |
+| Dɔwɔwɔ ƒe nyatakaka | Network ƒe dɔwɔwɔ nyatakaka li [here](https://tokenterminal.com/explorer/projects/zcash/metrics/all) |
+| Metadata | Nyatakaka si woɖea ɖe amewo ƒe Zcash gaɖoɖo ŋu. Esia ate ŋu axɔ block ƒe nɔƒe, gaɖoɖo ƒe version alo expiry height kple bubuwo. |
+| Mobile SDK | SDK si la ɖe la ɖoa Android kple Zcash ƒu, eye wòna third-party Android apps ate ŋu aɖo gaɖoɖo ɣaɣlaŋlɔŋlɔwo. [GitHub](https://github.com/zcash/zcash-android-wallet-sdk) |
+| Nukuku | Block ɖesiaɖe ƒe dɔwɔwɔ si me, ɣaɣla dzesi ŋɔŋlɔwo le Zcash network me kplɔa nu kple nɔnɔme dzi ƒe xexlẽɖoɖo sesẽwo be woakpɔ ɖoɖo si dze, le se si wòtrɔna le eŋu ŋu. [Guide](https://z.cash/mining-zcash/) |
+| Asidede agbalẽ te geɖe | Gaɖoƒe ƒe dzesi si hiã private key ƒe asidede geɖe be woate ŋu azã ga. Multisig script siwo li le egɔme wòawɔ dɔ kple nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko. Wole ɣaɣla threshold signing wɔm kple FROST. |
 
 ## N
 
-| Nyagbe | Gɔmeɖeɖe |
+| Ŋkɔnyawo | Eɖeɖe |
 |------|-----------|
-| Mɔ̃ ƒe Nɔnɔme Dzi Nɔɖeɖe Ƒe Mɔ (NSM) | Shielded Labs ƒe nya si le ɖoɖo me be woaɖe gaɖoɖo ƒe adzɔwo ƒe akpa aɖe tso dɔwɔwɔ me, ale be protocol la ƒe seɖoɖo ƒe gaɖoɖo ƒe budget xoxo megbɔ wòzu issuance ko ƒe nɔɖeɖe o. Wòŋlɔe ɖe ZIP 234 me; le kpɔkpɔ me le 2026. |
-| Nighthawk | Zcash mobile gakotoku xoxo si Nighthawk Apps wòwɔ. Eƒe Zcash gakotokuwo mele mɔ̃ ƒe dzraɖoɖe me fifia o, eye Nighthawk Wallet 3.0 wòwɔ na DarkFi. Ne wòdi be yàna ga tso Nighthawk seed xoxo me, kpɔ [Ga Ƒe Ɖeɖe](/using-zcash/recovering-funds). |
-| Noir Gakotoku | Zcash browser extension gakotoku si Zcash Community Grants kplɔna, wòwɔ be wòƒoa ɣaɣla ZEC kple browser applicationwo ƒu ɖe wo ŋutɔ me, eye meɖoa ete ɖe QR codewo kple gaʋuʋuɖoɖo si ame wɔna kple asi dzi o. [zknoir.com](https://www.zknoir.com/) |
-| NU5 | Mɔ̃ ƒe sewo ƒe trɔtrɔ vevitɔ 6lia na Zcash, eye wòtsɔ Orchard gaƒuƒoƒo si le ɣaɣla me kple Gaɖoƒe ƒe dzesi siwo ƒo ƒu va. [Nyatakaka bubu](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#nu5) |
-| NU6 | Mɔ̃ ƒe sewo ƒe trɔtrɔ vevitɔ 7lia na Zcash, eye wòtrɔ block subsidy be woaɖe ga atso Zcash Community Grants program kple Deferred Dev Fund Lockbox me. Wòdze egɔme le 2024 ƒe megbe. [Nyatakaka bubu](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#nu6) |
-| NU7 | Mɔ̃ ƒe sewo ƒe trɔtrɔ si kplɔ Ironwood yome, si dze egɔme le mainnet dzi le dzidze 3,543,405 kple November 6, 2026 (UTC). Le [ZIP 259](https://zips.z.cash/zip-0259) nu la, wòtsɔ 25-second blocks va (ZIP 218), Mɔ̃ ƒe Nɔnɔme Dzi Nɔɖeɖe Ƒe Mɔ kple adzɔ ƒe trɔtrɔ (ZIPs 235 kple 237), eye wòwu version 4 gaɖoɖowo ƒe zãzã, si wòna Sprout ga mezu si womate ŋu azã o (ZIP 2003). Wòtsɔ gaɖoɖo ƒe mɔ yeye aɖeke va o; Tachyon kple Zcash ɣaɣla nu siwo mewɔna o. |
+| Mɔ̃ ƒe Ɖoɖo Si Nɔa Te (NSM) | Eɖoɖo aɖe si tso Shielded Labs, be wòatsɔ gaɖoɖowo ƒe adzɔwo ƒe akpa aɖe asẽ, ale be protokɔl ƒe dedienɔnɔ ƒe gaɖoɖo ƒe dzidzeme ɣeyiɣi didi me la meganye ɖe ga yeyewo dzi ko o. Woɖoɖoe le ZIP 234 me, le ŋutinyawo dzi le 2026 me. |
+| Nighthawk | Kpɔɖeŋu tso Zcash gakotoku si wɔa dɔ le telefon dzi, si Nighthawk Apps wɔ. Woɖe Zcash gakotokuwo le dɔwɔwɔ me, eye womakpɔ wo dzi ake o; ke Nighthawk Wallet 3.0 wɔe ɖe DarkFi ta. Ne wòdi be yeatsɔ ga si le Nighthawk seed xoxowo me ayi, kpɔ [Ga si Woɖe Aɖe](/using-zcash/recovering-funds). |
+| Noir Wallet | Zcash browser extension gakotoku si Zcash Community Grants kpe ɖe ŋu, si woɖo be wòatsɔ ɣaɣla ZEC kple browser dɔwɔnuwo kadodo ɖeɖe me, evɔ QR codes kple asiŋlɔe woɖo gaɖoɖo ɖe teƒe me mele ehiã o. [zknoir.com](https://www.zknoir.com/) |
+| NU5 | Ɖoɖonu ƒe Mɔ̃ ƒe Sewo Ɣaɣaɣã 6 lia na Zcash, si Ɖe Orchard ɣaɣla gaƒuƒoƒo kple United Addresses gbɔ. [Nyatakaka Bubu](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#nu5) |
+| NU6 | Ɖoɖonu ƒe Mɔ̃ ƒe Sewo Ɣaɣaɣã 7 lia na Zcash, si trɔa gaɖoɖowo ƒe subsidia be wòakpe ɖe Zcash Community Grants dɔwɔwɔ kple Deferred Dev Fund Lockbox ŋu. Woɖe dɔa ɖa le 2024 ƒe megbe. [Nyatakaka Bubu](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#nu6) |
+| NU7 | Ɖoɖonu ƒe mɔ̃ ƒe sewo trɔtrɔ si kplɔ Ironwood yome, si wòzu dɔ le mainnet dzi le dzesi 3,543,405 dzi le 2026 ƒe November 6 (UTC). Le [ZIP 259](https://zips.z.cash/zip-0259) nu, etsoa gaɖoɖo ƒe ɣeyiɣi me 25 seconds (ZIP 218), Network Sustainability Mechanism si tsɔa adzɔwo trɔ yome (ZIPs 235 kple 237), eye version 4 gaɖoɖowo ƒe nuwuwu, si na Sprout ga megalɔ̃ be woazã o (ZIP 2003). Meɖea gaɖoɖo ƒe ɖoɖo yeye aɖeke ɖe eme o; Tachyon kple Zcash Shielded Assets mele eƒe akpa me o. |
 
 ## O
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Ɣaɣlaŋutɔ Ƒe Ɖoɖo | Mɔ si wole wɔwɔ me le Project Tachyon, si wòna gakotoku ate ŋu abia nyatakaka si wòhiã tso server si meɖo dzi o, eye wòmefia server la gaɖoƒe ƒe dzesi siwo wòbia ŋu o. Server la mekpɔ wò gaɣaɣla ɖeɖe dzesiwo kpɔ o, elabena protocol la trɔa wo le kadodo manɔ anyi ƒe mɔ nu. [Dɔwɔwɔ Ƒe Nyatakaka](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) |
-| Orchard | Gaƒuƒoƒo si le ɣaɣla me, si wòva le NU5 me. Ironwood ɣa gaƒuƒoƒo la le emegbe, esi wòkpɔ soundness ƒe vodada, ale be fifia la wòmate ŋu aɖo alo axɔ gaɖoɖo le Orchard me o. Ga la ate ŋu ado go ko le gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe dzi. [Gaƒuƒoƒo siwo le ɣaɣla me](/using-zcash/shielded-pools) |
-| Overwinter | Mɔ̃ ƒe sewo ƒe trɔtrɔ gbãtɔ na Zcash. [Nyatakaka bubu](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#overwinter) |
+| Synchronization si meɖe fia o | Mɔnu si le Project Tachyon me wɔwɔ, si na gakotoku ate ŋu abia nyatakaka si wòhiã tso server si me kaka ɖe edzi o, eye wòmaɖe didienu si wòle biam ŋu afia server la o. Server la menya wò nullifiers o, elabena protocol la wɔa woƒe tɔtrɔ le mɔ si me kadodo manɔ anyi me. [Write-up](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) |
+| Orchard | Gaƒuƒoƒo ɣaɣla si va le NU5 me. Ironwood tuae le soundness bug aɖe kpɔ megbe, ale be wòmate ŋu aɖo ga alo axɔ ga le Orchard me azɔ o. Ga dona le gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe dzi ko. [Shielded pools](/using-zcash/shielded-pools) |
+| Overwinter | Network Upgrade gbãtɔ na Zcash. [More Info](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#overwinter) |
 
 ## P
 
-| Nyagbe | Gɔmeɖeɖe |
+| Nya | Eɖeɖefia |
 |------|-----------|
-| Fexexe | Wòate ŋu azã Zcash le ŋkeke sia ŋkeke ƒe asiƒleƒle me to fexexe ƒe dɔwɔla vovovowo gbɔ. [Fexexe Ƒe Appwo](https://z.cash/pay-with-zcash/) |
-| PCD (Ɖaseɖigbalɛ Si Kplɔ Nyatakaka) | Gɔmedzedze si nyatakaka zɔna kple ɖaseɖigbalɛ si fia eƒe nyateƒe, ale be nyatakaka siwo ƒo ƒu la ƒoa woƒe ɖaseɖigbalɛwo hã ƒu. Project Tachyon tsɔ PCD wɔ protocol si le ɣaɣla me la yeye, eye wòna gakotoku ɖesiaɖe ate ŋu axɔ recursive proof si fia be eƒe gaƒuƒoƒo nye nyateƒe, eye mehiã be wòagakpɔ ɖoɖonu la ta tso gɔme o. Zcash ƒe dɔwɔwɔe nye [Ragu](https://github.com/tachyon-zcash/ragu), si zɔna kple Halo, eye mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o. |
-| Ha Ƒe Kadodo Si Wɔna Le Ha Ƒe Nu | P2P mɔ̃wo kpena ɖe ha nuɖo agni ƒe susu ŋu. Gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe gɔmedzedze ƒe mɔ̃dzɔdzɔ. |
-| PIR (Nyatakaka Ƒe Gɔmeƒe Ɖiŋuɖoɖo) | Mɔ vovovo siwo wòna wòate ŋu axɔ ŋɔŋlɔɖi aɖe tso server me, eye server la mekpɔ ŋɔŋlɔɖi si wòbia ŋu o. Wole nya dzrotrɔ le Zcash ŋu fifia, be gakotoku siwo le nyatakaka si hiã ƒe mɔ ate ŋu axɔ nu siwo wòhiã, eye wòmeɖe nu si wòle biabiam la ɖe go o. |
-| Podcast | [Radiolab (Zcash Ɔdɔdzraɖo)](https://archive.org/details/radiolab_podcast17crypto_zcash_ceremony) / [RealVisionFinance](https://www.youtube.com/watch?v=ibA_4kwd_YI) / [EthDenver](https://www.youtube.com/watch?v=t62isi58XcQ) / [UpOnlyPodcast](https://www.youtube.com/watch?v=AjC9T938o3Q) / [Zcast en Español](https://www.youtube.com/@ZcastEsp) |
+| Fexexe | Wòate ŋu azã Zcash le gbe sia gbe ƒe nuƒlewo me, to fexexe ƒe provider vovovowo dzi. [Payment Apps](https://z.cash/pay-with-zcash/) |
+| PCD (Proof-Carrying Data) | Nya siwo dzi data zɔna kple ɖaseɖigbalɛ si ɖea eƒe nyateƒe fia, ale be data ƒe ƒuƒoƒo hã ƒoa ɖaseɖigbalɛwo ƒu. Project Tachyon trɔa ɣaɣla protocol la ɖe PCD dzi, eye wòna gakotoku sia gakotoku ate ŋu aɖe recursion proof si ɖea eƒe balance nyateƒe fia, eye wòmaɖe ɖoɖonu la ƒe nyatakaka katã kpɔ o. Zcash ƒe implementation nye [Ragu](https://github.com/tachyon-zcash/ragu), si zɔa Halo nu, eye mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o. |
+| Ame ɖeka si na ame bubu ɖo gaɖoɖo | P2P networks zɔa ɖoɖo me be woaɖo mɔ nuɖo agni. Esi nye blockchain technology ƒe nɔnɔme si le egɔme. |
+| PIR (Private Information Retrieval) | Mɔnu siwo na wò ate ŋu axɔ nyatakaka ɖeka tso server aɖe gbɔ, eye server la manya nyatakaka si wòbia o. Wole nu sia ŋu dɔwɔwɔ sesẽm na Zcash be light wallets ate ŋu axɔ nu siwo wòhiã, eye womaɖe esi wòle didim la fia o. |
+| Podcast | [Radiolab (Zcash Ceremony)](https://archive.org/details/radiolab_podcast17crypto_zcash_ceremony) / [RealVisionFinance](https://www.youtube.com/watch?v=ibA_4kwd_YI) / [EthDenver](https://www.youtube.com/watch?v=t62isi58XcQ) / [UpOnlyPodcast](https://www.youtube.com/watch?v=AjC9T938o3Q) / [Zcast en Español](https://www.youtube.com/@ZcastEsp) |
 
 ## Q
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| QR Code | Kɔkɔ si dɔwɔnuwo ate ŋu axlẽ, si wotsɔ ŋlɔ Zcash gaɖoƒe ƒe dzesiwo ɖe eme be woaxɔ wo kaba. Wotsɔ QR codes tsã ɖea Unified Addresses (UAs) le Zcash gakotoku yeye me. |
-| Quantum Recoverability | Nu si le Ironwood didienuwo ŋu, si wotsɔ ɖo [ZIP 2005](https://zips.z.cash/zip-2005) me, si na wòate ŋu agbugbɔ axɔ ga ƒe ɖoɖonu dzi ƒe nyatakaka ne quantum computer si ava le etsɔ me ɖe cryptography si léa eŋu fifia. Esia nye mɔ si wotsɔ gbugbɔ xɔ ga, ke menye quantum resistance o; eye wòle ŋu ɖe Ironwood didienuwo ŋu, ke menye Sprout, Sapling alo Orchard ga siwo li xoxo o. |
+| QR Code | Mɔ̃ si xexlẽa kɔda si wòate ŋu zã tsɔ aŋlɔ Zcash gaɖoƒe ƒe dzesiwo, ale be woate ŋu ascan mɔ kpuie. Wozãa QR codewo tsɔ naa Unified Addresswo (UAwo) le ŋkeke siawo ƒe Zcash gakotokuwɔnuwo me. |
+| Quantum Recoverability | Ɖoɖo si le Ironwood didienuwo ŋu, si woŋlɔ ɖe [ZIP 2005](https://zips.z.cash/zip-2005), si na be woate ŋu agbugbɔ akpɔ gaɖoɖonu dzi ƒe ŋɔŋlɔ si le ga aɖe ŋu ne quantum computer si va eme ɖe megbe gblẽ ɣaɣlaŋlɔŋlɔ si le esia ŋu fifia. Eya nye mɔ si dzi woate ŋu agbugbɔ akpɔe, eye menye mɔ si wɔa nu de ɖe quantum ŋu o; eɖoa dɔ na Ironwood didienuwo, menye Sprout, Sapling alo Orchard si li xoxo ƒe ga o. |
 
 ## R
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| Gbugbɔxɔ Nyaŋuɖoɖo | Nyawo ƒe ɖoɖo si wòate ŋu azã 12 alo 24 be wòakpɔ gakotoku ƒe ɖoɖo eye wòagbugbɔe ɖo. Le Zcash me, nya sia gbugbɔna gazazãsafui kple nukpɔsafuiwo, eye esia wɔe be wòle vevie ŋutɔ na ga ƒe gbugbɔxɔ kple dedienɔnɔ. |
+| Recovery Phrase | Nyawo ƒe ɖoɖo si me nya 12 alo 24 le, si wozãna tsɔ dea gakotoku ƒe backup eye wogbugbɔ doae. Le Zcash me, nya siawo gbugbɔ doa gazazãsafuiwo kple nukpɔsafuiwo, eye esia wɔe be wòanye nu vevi ŋutɔ na ga ƒe agbugbɔkpɔ kple dedienɔnɔ. |
 
 ## S
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| Sapling | Mɔ̃ ƒe sewo trɔtrɔ gã si va wɔ ɣaɣla gaɖoɖowo ƒe dɔwɔwɔ nyuie ŋutɔ, eye wòɖe mɔ na telefon ƒe zãzã. Wòva dɔ wɔ le gaɖoɖowo ƒuƒoƒe 419200 dzi. |
-| Nyatakaka tɔxɛ ɣaɣla | Wòna gaɖoƒe ƒe dzesi ɣaɣla tɔvi la ate ŋu atsɔ nukpɔsafui alo fexexe ƒe nyatakaka na ame bubuwo ɖoɖoɖe, eye wòléa nyatakaka la ɣaɣla na ame bubuwo katã. |
-| Gaɖoƒe ƒe dzesi ɣaɣla | Woyɔe hã be zaddr. Wòazɔ tso z ŋuti. Wòɣaɣla dɔwɔla, xɔla, ga ƒe didi kple nya kpui le zk-SNARKs nu. |
-| Shielded Labs | Dɔwɔha si le wo ɖokui si, si dzea dɔ le Zcash gbegbɔgblɔ ɖi ƒe gaŋutinunya kple gbegbɔgblɔ ɖi ŋu. Fifia wòkplɔa Crosslink kple Network Sustainability Mechanism. [GitHub](https://github.com/ShieldedLabs) |
-| Gaɖoɖo ɣaɣla | Gaɖoɖo si le gaɖoƒe ƒe dzesi ɣaɣla dzi ko. Wòɣaɣla blibo le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi. |
-| Sol/s | Soluɖeɖe ɖesiaɖe le sekonde ɖeka me - wòtsɔe kpɔa Equihash nukuku ƒe ŋusẽ. |
-| Gazazãsafui | Safui si me wòate ŋu azã ga tso gaɖoƒe ƒe dzesi ɣaɣla me (wòna hã wòate ŋu akpɔ ga ƒe xexlẽme kple ŋkɔŋlɔ). |
-| Sprout | Zcash ƒe gbegbɔgblɔ ɣaɣla ƒe gbãtɔ version (wodoe ɖe dɔ me le 2016). |
+| Sapling | Mɔ̃ ƒe sewo trɔtrɔ gã si va na ɣaɣla gaɖoɖowo ƒe dɔwɔwɔ ƒe nuwo nyo geɖe, eye wòʋu mɔ na zãzã le fɔŋutitiawo me. Wòdzɔ ɖe gaɖoɖowo ƒuƒoƒe 419200 dzi. |
+| Selective Disclosure | Ena be ɣaɣla gaɖoƒe ƒe dzesi ƒe asitsala ate ŋu atia nukpɔsafuiwo alo fexexe ƒe nyatakaka tsɔ na ame bubuwo, eye wòle nyatakaka ɣaɣla ɖe ame bubuawo katã ŋu. |
+| Shielded Address | Woyɔe hã be zaddr. Ezaa to z. Eɣaɣla dɔwɔla, xɔla, ga ƒe nunana kple nya kpui zãzãna zk-SNARKs. |
+| Shielded Labs | Dɔwɔha si le eɖokui si, si wɔa dɔ le Zcash protocol ƒe ga xexlẽ kple gbegbɔgblɔ ɖi ŋu. Fifia eɖoa Crosslink kple Network Sustainability Mechanism ƒe dɔ. [GitHub](https://github.com/ShieldedLabs) |
+| Shielded Transaction | Gaɖoɖo si dzɔna ɖe ɣaɣla gaɖoƒe ƒe dzesiwo dome ko. Le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu me, ɣaɣla blibo. |
+| Sol/s | Solwo ɖe sekend me - wòɖea Equihash nukuku ƒe dɔwɔwɔ ƒe ŋusẽ. |
+| Spending Key | Safui si le eɖokui si, si na be wòate ŋu azã ga si le ɣaɣla gaɖoƒe ƒe dzesi me (ena hã be nàkpɔ ga ƒe agbɔsɔsɔ kple ŋɔŋlɔ). |
+| Sprout | Zcash ƒe protocol ɣaɣla ƒe xexlẽ xoxo si wòɖe egɔme (wodze egɔme le 2016). |
 
 ## T
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| Tachyon | Zcash ƒe nu ƒe dziyiyi ƒe dɔwɔwɔ. Menye NU7 ([ZIP 259](https://zips.z.cash/zip-0259)) ƒe akpa o, eye mɔ̃ ƒe dɔwɔwɔ ƒe ŋkeke aɖeke mede asi ɖe eme o. Etsɔa gakotokuwo tsoa gaɖoɖowo katã ƒe ŋɔŋlɔ ɖe proof-carrying wallet state, oblivious synchronization kple node state si wòate ŋu aɖe asi le eme ŋuti, eye wòdi be ɣaɣla gaɖoɖowo ƒe dɔwɔwɔ nawòate ŋu adze gaɖoɖo 1000 gbɔ le sekund me. [Dɔwɔƒe ƒe nyatakaka](https://tachyon.z.cash/overview/) |
-| TAZ | Testnet Zcash (ga si menɔ anyi o, si wotsɔa test nuwɔna). |
-| Testnet | Gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu bubu si wotsɔa ɖoɖo yeyewo kple nuwɔna yeye test le edzi hafi woadoe ɖe mainnet dzi. |
-| Trailing Finality Layer (TFL) | Nyadzɔdzɔ si le ɖe finality layer bubu aɖe ɖe Zcash ƒe proof-of-work chain megbe, ale be gaɖoɖowo ƒuƒoƒe yeye ate ŋu azɔ ɖe edzi ke nukuku maɖe asi le eme o. Crosslink nye nuɖoɖo si dze le nyadzɔdzɔ sia me. |
-| Gaɖoɖo | Fexexe si le ame siwo zazãa dɔwɔnu la dome, si wotsɔ ɖoa network me eye woɖoa dzoa le gaɖoɖowo ƒuƒoƒe me le etsɔ. |
-| Gaɖoɖo ƒe Ʋuƒoɖo | Gaɖoɖowo ƒuƒoƒe ƒe dzidzedze si ɖoa teƒe si fexexe si womakuku o ate ŋu ade eme. Fexexe si wòaɖo kple ɖuɖu nonzero si nye N ate ŋu akuku le gaɖoɖowo ƒuƒoƒe N alo si do ŋgɔ, ke menye N+1 o. Dzidzedze 0 ɖea ɖuɖu la ɖa. Esia menye ga gbugbɔna na wò ƒe dɔwɔwɔ ƒe ɣeyiɣi o. [ZIP 203](https://zips.z.cash/zip-0203) |
-| Gaɖoɖo ƒe Adzɔ | Adzɔ si wodoɖi la nye 0.0001 ZEC. Adzɔ si sɔ ŋu la wòna woaɖo gaɖoɖo la ŋgɔ; adzɔ si sue ŋutɔ ate ŋu na ɖoɖo la wɔ anyi alo wòawu. |
-| Gaɖoƒe ƒe dzesi nuwo ƒe ʋuʋuɖi | Woyɔe hã be taddr. Wòazɔ tso t ŋuti. Wòɖe nuwo katã ɖe go (abe Bitcoin ene). |
-| Gaɖoɖo nuwo ƒe ʋuʋuɖi | Gaɖoɖo si wòle gaɖoƒe ƒe dzesi nuwo ƒe ʋuʋuɖi dome ko - ame sia ame ate ŋu akpɔ nu sia nu le eme. |
-| Gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe | Xexlẽnu si dzikpɔa ga si ge ɖe gaɣaɣla gaƒuƒoƒo sia ga si do le eme, ale be gaƒuƒoƒo aɖeke mate ŋu aɖe ga si wu esi woge ɖe eme o. Wozãa e le gaƒuƒoƒo ƒe tsɔtsɔ le Zcash ƒe ŋutinya me, eye fifia wòléa ga si yina tso Orchard me yi Ironwood me. [Nyatakaka bubu](/zcash-tech/the-turnstile) |
+| Tachyon | Zcash ƒe nu ƒe dziyiyi ƒe dɔwɔwɔ. Menye NU7 ([ZIP 259](https://zips.z.cash/zip-0259)) ƒe akpa o, eye activation ƒe ŋkeke aɖeke mele asii o. Etsɔa gakotokuwɔnuwo tso gaɖoɖowo ƒuƒoƒe ɖesiaɖe scan ge ɖe ɖaseɖigbalɛ-kplɔla gakotoku ƒe nɔnɔme, oblivious synchronization kple ɣaɣla dzesi ŋɔŋlɔ ƒe nɔnɔme si ate ŋu atsɔe, si wòle dɔwɔwɔ vie ko, eye èdi be ɣaɣla fexexe ƒe ŋusẽ nade gaɖoɖowo ɖe alafa geɖe ɖe sekend ɖe sia ɖe me. [Project site](https://tachyon.z.cash/overview/) |
+| TAZ | Testnet Zcash (test ƒe ga si menɔa asixɔxɔ o). |
+| Testnet | Gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu bubu si wozãna tsɔ le mɔ̃ ƒe sewo trɔtrɔ kple dɔwɔnu yeyewo kpɔkpɔ me hafi woade wo ɖe mainnet dzi. |
+| Trailing Finality Layer (TFL) | Nyadzɔdzɔ le finality layer bubu kpeɖeŋu ɖe Zcash ƒe proof-of-work ɖoɖonu megbe, ale be woate ŋu awɔ gaɖoɖowo ƒuƒoƒe yeyeawo wòanɔ te, evɔ nukuku mele trɔtrɔ ge o. Crosslink nye ɖoɖo si dɔ sia va ɖo. |
+| Transaction | Fexexe si le zãlaawo dome, si wotsɔna ɖo network dzi, eye wòna wòkpɔ confirmation le gaɖoɖowo ƒuƒoƒe me le megbe. |
+| Transaction Expiry | Gaɖoɖowo ƒuƒoƒe ƒe teƒe ƒe hehẽsi si le ŋkeke si unmined fexexe ate ŋu ade gaɖoɖowo ƒuƒoƒe me. Fexexe si wòexpiry height N menye 0 o la, woate ŋu anuku le gaɖoɖowo ƒuƒoƒe N alo si do ŋgɔ, gake menuku le N+1 o. Teƒe ƒe hehẽsi 0 na be expiry mele dɔ wɔm o. Esia menye refund ƒe ŋkeke ƒe akpaɖeɖe si wɔa dɔ le eɖokui si o. [ZIP 203](https://zips.z.cash/zip-0203) |
+| Transaction Fee | Gakotoku la xexlẽa adzɔ la tso gaɖoɖo ƒe dɔwɔwɔ si le eƒe ta me ([ZIP 317](https://zips.z.cash/zip-0317)). Tso Mainnet gaɖoɖowo ƒuƒoƒe 3,590,000 (19 November 2026) dzi la, enye 1,000 zatoshi na dɔwɔwɔ ɖe sia ɖe, eye esia na be wòanye 0.00002 ZEC ([ZIP 2009](https://zips.z.cash/zip-2009)) si wònye ƒe xexlẽfɔ; etsɔ ŋgɔ la, enye 5,000 na dɔwɔwɔ ɖe sia ɖe kple 0.0001 ZEC si wònye ƒe xexlẽfɔ. Ɖesi ŋɔŋlɔwo ate ŋu axe be yewoanya gaɖoɖo si le adzɔ su sue wu. [More info](/using-zcash/transactions#zcash-fees) |
+| Transparent Address | Woyɔe hã be taddr. Ezaa to t. Ame ɖe sia ɖe ate ŋu akpɔe (abe Bitcoin ene). |
+| Transparent Transaction | Gaɖoɖo si dzɔna ɖe nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo dome ko - nu sia nu le ame ɖe sia ɖe ŋkume. |
+| Turnstile | Xexlẽ ƒe se si kpɔa ga si ge ɖe gaƒuƒoƒo ɣaɣla ɖe sia ɖe me kple ga si do le eme, ale be gaƒuƒoƒo aɖeke mate ŋu ado ga si sɔ wu ga si ge ɖe eme o. Wozãe le gaƒuƒoƒo trɔtrɔ ɖe sia ɖe me ɖe Zcash ƒe ŋɔŋlɔwo me, eye fifia ele migration si tso Orchard ɖe Ironwood me ŋu kpɔm. [More info](/zcash-tech/the-turnstile) |
 
 ## U
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| Gaɖoƒe ƒe dzesi ɖeka | Gaɖoƒe ƒe dzesi yeye ƒe nɔnɔme (wodo dɔ le NU5 me), si wòate ŋu azã na nuwo ƒe ʋuʋuɖi kple ɣaɣla fexexe le nya ɖeka me. |
-| Mɔ̃ ƒe dɔwɔwɔ ƒe dɔɖoɖo | Gaɖoɖowo ƒuƒoƒe ƒe dzidzedze si le mɔ̃ ƒe sewo trɔtrɔ (abe NU5, NU6 ene) ƒe dɔwɔwɔ ƒe dɔɖoɖo si ɖe eme. |
+| Unified Address | Gaɖoƒe ƒe dzesi ƒe fɔmat yeyee (si wòva le NU5 me) si wɔa dɔ na nuwo ƒe ʋuʋuɖi kple ɣaɣla fexexe le nyateƒe ɖeka me. |
+| Upgrade Activation | Gaɖoɖowo ƒuƒoƒe ƒe teƒe ƒe hehẽsi tɔxɛ si dzi mɔ̃ ƒe sewo trɔtrɔ (abe NU5, NU6 ene) wòwɔa dɔ le eɖokui si. |
 
 ## V
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| Viewing Key | Safui si ɣaɣla, si na wòate ŋu akpɔ ga si le gaɖoƒe ƒe dzesi ɣaɣla me kple gaɖoɖowo ƒe ŋkɔŋlɔ, ke wòmate ŋu azã ga la o. |
+| Viewing Key | Safui si le eɖokui si, si na be wòate ŋu akpɔ ga ƒe agbɔsɔsɔ kple gaɖoɖo ƒe ŋɔŋlɔwo le ɣaɣla gaɖoƒe ƒe dzesi me, gake wòmate ŋu azã ga la o. |
 
 ## W
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| Gakotoku | Software alo hardware si dzra safui siwo ɣaɣla eye wòna wòate ŋu aɖo/axɔ ZEC. Gakotoku siwo zazãa fifiae nye ZODL (iOS/Android), Zingo! (telefon/desktop), Zkool (telefon/desktop), Zallet (gakotoku si le ɣaɣla dzesi ŋɔŋlɔ blibo dzi, le beta me), kple Keystone (hardware). Be nàkpɔ wo katã la, kpɔ [Zcash Gakotoku le Ecosystem me](https://z.cash/ecosystem/?wallets=#tag-wallets) |
-| WebZjs | JavaScript SDK gbãtɔ na Zcash, si ChainSafe wɔ na browser ƒe nɔnɔme. Esi wɔe la nye Zcash Shielded Wallet snap si tsɔ ɣaɣla ZEC va MetaMask. |
+| Wallet | Software alo asikplɔ si dzra safui siwo le eɖokui si, eye wòna be wòate ŋu aɖo/axɔ ZEC. Gakotokuwɔnu siwo le dɔ wɔm lae nye ZODL (iOS/Android), Zingo! (fɔŋutitia/dekstop), Zkool (fɔŋutitia/dekstop), Zallet (ɣaɣla dzesi ŋɔŋlɔ gakotoku, le beta me), kple Keystone (asikplɔ). Le xexlẽ blibo la ta la, kpɔ [Zcash Ecosystem Wallets](https://z.cash/ecosystem/?wallets=#tag-wallets) |
+| WebZjs | Zcash ƒe SDK gbãtɔ si nye JavaScript, si ChainSafe wòŋlɔ na browser ƒe nɔnɔme. Esi dzra Zcash Shielded Wallet snap ƒe asi me, si tsɔ ɣaɣla ZEC va ɖo MetaMask. |
 
 ## X
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
 
 ## Y
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| YWallet | Zcash gakotoku si dzea dɔ le ɣaɣla ŋu, eye si ɖoa anyi kple Orchard, Sapling kple gaɖoƒe ƒe dzesi nuwo ƒe ʋuʋuɖi; wode dzesii be wòazɔa kaba. Wòmedzra nu tsoe o: eƒe mɔ̃ ƒe ɖoɖoŋlɔla ɖe eme be yemaɖo eŋu na Ironwood o, eye eya ta mate ŋu adze network la yome o. Zkool, si mɔ̃ ƒe ɖoɖoŋlɔla siawo wɔ, nye gbugbɔtsɔtsɔ si wole dzra ge. |
+| YWallet | ɣaɣla dziɖuɖu ƒe Zcash gakotoku si ɖoa dɔ na Orchard, Sapling kple nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo, si wòdze ŋɔŋlɔ ge me kpuie ta. Womeɖoa eƒe dɔ azɔ o: eƒe mɔ̃ ƒe ɖoɖoŋlɔla ɖe asi be wòmagbugbɔ ɖoɖoe na Ironwood o, eye ele zãzã wɔm be yeate ŋu akplɔ network la o. Zkool, si mɔ̃ ƒe ɖoɖoŋlɔla ma ɖo, eyae nye eƒe nɔvi si wòle dɔ wɔm. |
 
 ## Z
 
-| Nya | Gɔmeɖoɖo |
+| Term | Definition |
 |------|-----------|
-| Zcash | Ga si wozãna be woaɣaɣla nyatakaka, si zãa zk-SNARKs. Wòtsɔa nuwo ƒe ʋuʋuɖi (si le Bitcoin ƒe nɔnɔme) kple fexexe ɣaɣla blibo ƒe kadodo. |
-| Zcash Foundation | Dɔwɔha si le wo ɖokui si, si meku gaɖi o, eye si kpena ɖe Zcash ecosystem ŋu, na ga ɖoɖoŋlɔwɔwɔ, eye wòdzea ɣaɣla ŋu. |
-| Zcash Network | Network si wòle peer-to-peer, si me ɣaɣla dzesi ŋɔŋlɔwo dea gaɖoɖowo ƒe afɔ na, eye wòlée gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu. |
-| ZEC | Ga ƒe kɔda si wotsɔna zãna Zcash. |
-| Z3 stack | Program 3 siwo wɔa dɔ le wo dome be woaɖe zcashd ƒe teƒe: Zebra na ɣaɣla dzesi ŋɔŋlɔ, Zaino na nyatakaka xexlẽ, Zallet na gakotoku. [Z3 stack](/zcash-tech/z3-stack) |
-| Zerocash | Protocol si wotsɔ ŋlɔ le nuxexlẽme (2014), si Zcash nɔa te ɖo. |
-| Zaino | Indexer si naa gakotoku nyatakaka tso Zebra node me, si woŋlɔ le Rust me kple Zingo Labs. Etsɔa index wuwɔwɔ si zcashd wɔna na gakotoku yeyewo ƒe teƒe. [Zaino](/zcash-tech/zaino) |
-| Zakura | Zcash ɣaɣla dzesi ŋɔŋlɔ blibo bubu, si wòwɔ be wòate ŋu adze ɖe dzi. Sean Bowe kple Dev Ojha kplɔa dɔa. Wòzɔa kaba le sync me, wòɖea gaɖoɖowo ƒuƒoƒe le eŋu, eye wòate ŋu azã zcashd dzi be software siwo kpɔa eŋu zi geɖe la ate ŋu awɔ dɔ kple e. [Zakura ɣaɣla dzesi ŋɔŋlɔ](/zcash-tech/zakura-node) |
-| Zallet | Gakotoku si ɖea zcashd gakotoku ƒe teƒe. Tsɔ `wallet.dat` si wòle xoxo la ƒo ɖe edzi; mègaɖo dɔa tso gɔmedzedze o. [Zallet](/zcash-tech/zallet) kple [Zallet Nyatakaka kpui](/using-zcash/zallet-quick-reference-guide) |
-| Zebra | ɣaɣla dzesi ŋɔŋlɔ blibo si ɖea zcashd ƒe teƒe, si Zcash Foundation dzra ɖo. Zãe ne wòhiã ɣaɣla dzesi ŋɔŋlɔ si ɖoa afɔ na. [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) |
-| zcashd | Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ blibo kple gakotoku gbãtɔ, si woɖe dɔ le eme fifia. Version 6.20.0 ɖe eɖokui dɔ le gaɖoɖowo ƒuƒoƒe 3417100 dzi le 18 July 2026, eye medzã NU6.3 o. Zã Z3 stack alo Zakura ke. [Gbugbɔtsɔtsɔ ƒe mɔfiafia](/guides/migration-guide-zcashd-to-zebrad-zallet) |
-| ZIP | Zcash Improvement Proposal - gbegbɔgblɔ ɖi ƒe mɔ si dɔwɔha la zãa be woaɖo gbegbɔgblɔ ɖi ƒe trɔtrɔwo ɖe go, eye wòadoe ɖe asi. [ZIP Repository](https://github.com/zcash/zips) |
-| ZODL | Zcash Open Development Lab. Dɔwɔha si le wo ɖokui si, si meku gaɖi o, si Josh Swihart kple Electric Coin Company engineering team siwo nɔ do ŋgɔ la ɖo, le 2026 ƒe gɔmedzedze me, esi wonya wo le dɔ me le gbegbɔgblɔ ɖi ƒe nya aɖe ta kple Bootstrap. Woxɔ ga wu $25 million le ga ƒe dɔwɔwɔ ƒe gbãtɔ me le March 2026, eye wòdzra ZODL gakotoku, si woyɔna Zashi do ŋgɔ, le February 2026. [zodl.com](https://zodl.com) |
-| zk-SNARKs | Zero-Knowledge Succinct Non-Interactive Arguments of Knowledge — cryptography si wɔa Zcash ƒe gaɖoɖowo ɣaɣla. Wòna wòate ŋu aɖe nya aɖe ƒe ɖase (abe gaɖoɖo si dze ene) si wòɣaɣla ŋutinya si le eŋu la katã. |
-| ZSA (Zcash Shielded Assets) | Token si zazãla la ɖo, siwo xɔa Zcash ƒe ɣaɣlaŋutinya, ale be ŋutinu bubuwo si menye ZEC o ate ŋu azɔ ɣaɣla le network la dzi. Woɖo e ŋu le [ZIP 226](https://zips.z.cash/zip-0226) me. Menye NU7 ([ZIP 259](https://zips.z.cash/zip-0259)) ƒe akpa o, eye mɔ̃ ƒe dɔwɔwɔ ƒe ŋkeke aɖeke mede asi ɖe eme o. |
+| Zcash | Ga ƒe cryptocurrency si ɖo ɖe ɣaɣlaŋlɔŋlɔ dzi, si zã zk-SNARKs. Etsɔa fexexe si ʋu ɖe ame katã ŋkume (si le Bitcoin ƒe fɔmat nu) kple ɣaɣla fexexe blibo ƒoa ɖekae. |
+| Zcash Foundation | Non-profit si le eɖokui si, si kpe ɖe Zcash ƒe ɣeyiɣiwo ŋu, na ga tsɔ kpe ɖe ɖoɖo ŋu, eye wòɖea ɣaɣla asi. |
+| Zcash Network | Nodewo ƒe peer-to-peer network si dea gaɖoɖowo me eye kpɔa gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi. |
+| ZEC | Gaɖoƒe ƒe kɔda si le asii na Zcash. |
+| Z3 stack | Program 3 siwo wɔ ɖekae tsɔ ɖea zcashd teƒe: Zebra na ɣaɣla dzesi ŋɔŋlɔ, Zaino na indexing, Zallet na gakotoku. [Z3 stack](/zcash-tech/z3-stack) |
+| Zerocash | Protocol si le akademia me (2014), si Zcash ɖo ɖe dzi. |
+| Zaino | Indexer si tsɔa gakotoku ƒe nyatakaka le Zebra ɣaɣla dzesi ŋɔŋlɔ ŋu, si woŋlɔ le Rust me le Zingo Labs ƒe asi me. Etsɔa indexing ƒe dɔ si zcashd wɔna na light walletwo. [Zaino](/zcash-tech/zaino) |
+| Zakura | Zcash ɣaɣla dzesi ŋɔŋlɔ blibo bubu si wowɔ be wòate ŋu akpɔ nu gãwo, si Sean Bowe kple Dev Ojha ɖoa eƒe dɔ. Eŋɔŋlɔa kpuie wu, eɖea gaɖoɖowo ƒuƒoƒe ɖe megbe le eɖokui si, eye wòate ŋu atsɔ zcashd aɖo edzi na software si gaa dzi wɔa dɔ. [Zakura node](/zcash-tech/zakura-node) |
+| Zallet | Gakotoku si ɖea zcashd gakotoku teƒe. Tsɔ wò `wallet.dat` si li xoxo la ɖe afi ma, eye megado egɔme tso gɔme o. [Zallet](/zcash-tech/zallet) kple [Zallet quick reference](/using-zcash/zallet-quick-reference-guide) |
+| Zebra | ɣaɣla dzesi ŋɔŋlɔ blibo si ɖea zcashd teƒe, si Zcash Foundation kpɔa eƒe dɔ dzi. Ɖoe ne èhiã ɣaɣla dzesi ŋɔŋlɔ si le gaɖoɖowo me. [Zebra full node](/zcash-tech/zebra-full-node) |
+| zcashd | Zcash ƒe ɣaɣla dzesi ŋɔŋlɔ blibo kple gakotoku gbãtɔ, si womeɖoa eƒe dɔ azɔ o. Version 6.20.0 dze eɖokui ɖe te le gaɖoɖowo ƒuƒoƒe 3417100 dzi le 18 July 2026 eye wòmekpɔa NU6.3 kpɔɖeŋu o. Zã Z3 stack alo Zakura le eƒe teƒe. [Migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet) |
+| ZIP | Zcash Improvement Proposal - ha dziɖuɖu ƒe mɔ si zãna tsɔ doa protocol ƒe trɔtrɔwo, eye wòɖoa wo ɖe asi. [ZIP Repository](https://github.com/zcash/zips) |
+| ZODL | Zcash Open Development Lab. Dɔwɔha si le eɖokui si, si Josh Swihart kple Electric Coin Company ƒe engineering team xoxowo ɖo ɖe egɔme le 2026 ƒe gɔmedzedze, esi wodzi le dziɖuɖu ƒe nya ƒe dzre si wònɔ anyi kple Bootstrap ta. Exɔ ga $25 million wu le seed funding me le March 2026, eye wòkpɔa ZODL gakotoku dzi, si woyɔna Zashi hafi wòva ɖe February 2026 me. [zodl.com](https://zodl.com) |
+| zk-SNARKs | Zero-Knowledge Succinct Non-Interactive Arguments of Knowledge — ɣaɣlaŋlɔŋlɔ si na Zcash ɣaɣla gaɖoɖowo ŋusẽ. Ena be wòate ŋu aɖe nya aɖe ɖaseɖi (abe fexexe si dze ene), evɔ wòmeɖea ɣaɣla nyatakaka aɖeke fia o. |
+| ZSA (Zcash Shielded Assets) | User ƒe token siwo wòxɔ Zcash ƒe ɣaɣla ɣaɣla, si na be gawo siwo menye ZEC o ate ŋu zã ɣaɣla le network la dzi. Wòŋlɔe ɖe [ZIP 226](https://zips.z.cash/zip-0226) me. Menye NU7 ([ZIP 259](https://zips.z.cash/zip-0259)) ƒe akpa o, eye activation ƒe ŋkeke aɖeke mele asii o. |
 
 ---
 
-**Wogbugbɔe tata le:** October 2026
-**Èdi be yàkpe ɖe dɔa ŋu?** [Tata axa sia le GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/Zcash_Library.md)
+**Wogbugbɔ ɖo ɖe ŋgɔ:** October 2026
+**Èdi be yeakpe ɖe dɔa ŋu?** [Edit this page on GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/Zcash_Library.md)

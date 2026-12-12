@@ -85,15 +85,15 @@ Kowane mai hakar ma'adinan crypto yana aika wa pool ƙananan ɓangarorin aikin d
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Alamar Antpool" width="200" height="100"/>
 </a>
 
-- Gidan yanar gizo: [Antpool](https://v3.antpool.com/home)
+- Gidan yanar gizo: [AntPool](https://v3.antpool.com/home)
 - Biyan Kuɗi na Sirri: A'a
-- Nau'in Pool: Biyan Kuɗi Ga Kowane Share
+- Nau'in pool: Biyan Kuɗi Ga Kowane Share
 - Kudin sarrafa pool: 3%
 
 ---
@@ -161,6 +161,16 @@ Kowane mai hakar ma'adinan crypto yana aika wa pool ƙananan ɓangarorin aikin d
 - Nau'in Pool: Biyan Kuɗi Bisa Shares N Na Ƙarshe (PPLNS)
 - Kudin Pool: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="Alamar MineZec" width="200" height="100"/>
+</a>
+
+- Gidan yanar gizo: [MineZec](https://minezec.org/)
+- Biyan kuɗi masu kariya ta sirri (shielded): Yana lissafa pool da ke tallafa wa biyan kuɗi masu kariya ta sirri, Adireshoshin Haɗaɗɗu (Unified Addresses) (u1), da ladan tubalin bayanai na farko masu kariya ta sirri
+- Nau'in pool: Kundin adireshi na pool na hakar kudaden dijital / Bayani mai zaman kansa don ilimi
+- Kudin sarrafa mu'amalar pool: 0% - 3%
 
 ---
 
