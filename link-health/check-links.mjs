@@ -30,6 +30,10 @@ const OUT_MD = arg("markdown", "link-health.md");
 const ROOT = arg("root", "site");
 const OFFLINE = argv.includes("--offline");
 const CONCURRENCY = Number(arg("concurrency", "8"));
+if (!Number.isSafeInteger(CONCURRENCY) || CONCURRENCY <= 0) {
+  console.error("Error: --concurrency must be a positive safe integer.");
+  process.exit(1);
+}
 const TIMEOUT_MS = 15000;
 const ALLOWLIST_PATH = "link-health/allowlist.txt";
 
