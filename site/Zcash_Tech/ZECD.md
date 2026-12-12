@@ -6,7 +6,7 @@
 
 zecd is a shielded-first wallet server for Zcash, built on [librustzcash](https://github.com/zcash/librustzcash) and exposed through Bitcoin Core's JSON-RPC dialect. It gives developers and payment integrators a familiar, Bitcoin-compatible API for interacting with Zcash — while making Orchard (the most private pool) the default. Developed by [zec.rocks](https://zec.rocks), zecd is designed to replace `zcashd`'s wallet functionality in modern, cloud-native deployments.
 
-**Current version:** 0.5.0-rc3 (July 13, 2026) — with Ironwood (NU6.3) support. Install via `cargo install zecd` or use the official Docker image.
+**Current version:** [0.10.0](https://github.com/zecrocks/zecd/releases/tag/v0.10.0) (November 24, 2026), with NU7 support. NU7 activated on Mainnet at block 3,543,405, and zecd 0.8.x and older build transactions that upgraded nodes reject, so every deployment needs 0.9.0 or later (see *Upgrading to 0.9 and 0.10* below). Install via `cargo install zecd`, the release binaries and Debian packages, or the official Docker image (`ghcr.io/zecrocks/zecd`). Documentation lives at [zecd.org](https://zecd.org), and Zellic has published a [security assessment](https://github.com/Zellic/publications/blob/master/zecd%20-%20Zellic%20Audit%20Report.pdf) of zecd.
 
 ---
 
@@ -15,7 +15,7 @@ zecd is a shielded-first wallet server for Zcash, built on [librustzcash](https:
 - zecd is a **wallet daemon (server)** — not a full node. It handles keys, scanning, proving, and RPC without speaking the Zcash P2P protocol.
 - It speaks **Bitcoin Core's JSON-RPC dialect**: same method names, field shapes, auth, and error codes — many Bitcoin RPC clients work with Zcash out of the box.
 - **Orchard (shielded) addresses are the default**; transparent (t-address) and Sapling support require explicit opt-in per wallet.
-- It connects to a **self-hosted [Zebra](Zebra_Full_Node.md) full node** via local JSON-RPC — no lightwalletd needed.
+- By default it connects to a **self-hosted [Zebra](Zebra_Full_Node.md) or [Zakura](Zakura_Node.md) full node** via local JSON-RPC — no lightwalletd needed. Since 0.6.0 it can instead run in **light mode** against a lightwalletd server, with no local full node.
 - **Stateless by design**: the entire wallet is recoverable from the seed phrase alone, making the data directory disposable.
 - **Not a drop-in for zcashd**: implements only a subset of Zcash RPC methods, with intentional design differences for privacy and safety.
 - Fees follow **ZIP-317** (deterministic fee calculation); user-specified fees are rejected.
@@ -50,7 +50,9 @@ Your app / Bitcoin RPC client
    (full node — consensus, mempool, chain data)
 ```
 
-zecd communicates with Zebra **exclusively through local JSON-RPC** — no peer-to-peer networking, no third-party indexers, no lightwalletd. The Zebra connection is deliberately local-only: zecd will refuse to send credentials to a globally-routable host unless explicitly configured for an out-of-band secured tunnel (e.g. WireGuard or SSH).
+In its default **full mode** (`[backend] server = "zebra"`), zecd communicates with Zebra (or Zakura) **exclusively through local JSON-RPC** — no peer-to-peer networking, no third-party indexers, no lightwalletd. The node connection is deliberately local-only: zecd will refuse to send credentials to a globally-routable host unless explicitly configured for an out-of-band secured tunnel (e.g. WireGuard or SSH).
+
+Since 0.6.0 there is also an optional **light mode**: `[backend] server` can name a lightwalletd gRPC endpoint instead (`https://host[:port]`, `host:port`, or the `zecrocks` preset for the zec.rocks public servers), so zecd runs without a fully synced node. Every feature works in both modes, but the full node stays the recommendation: in light mode the server sees which addresses the wallet asks about, so plaintext to a public host is refused unless `allow_remote_cleartext` is set, and a wallet with transparent addresses needs lightwalletd 0.5.0 or later. Since 0.8.0, `[backend] proxy` (for example `socks5://127.0.0.1:9050`) routes every connection zecd makes through Tor or another SOCKS5 proxy, `.onion` upstreams included.
 
 ---
 
@@ -109,7 +111,7 @@ Labels are intentionally absent. Because labels have no on-chain source and cann
 
 ### No lightwalletd Dependency
 
-zecd derives compact blocks, tree state, and mempool visibility directly from Zebra's JSON-RPC. There is no lightwalletd to operate or maintain — reducing operational complexity for self-hosted deployments.
+In full mode zecd derives compact blocks, tree state, and mempool visibility directly from the node's JSON-RPC. There is no lightwalletd to operate or maintain — reducing operational complexity for self-hosted deployments. Since 0.8.0 it is also the fastest way to sync: in the project's test, a from-seed scan of 238,000 testnet blocks took 152 s against a node on the same machine, versus 214 s through a lightwalletd across the internet.
 
 ### Cloud-Native and Containerized Deployments
 
@@ -162,6 +164,8 @@ zecd export-ufvk
 zecd init --datadir ./data-watch --ufvk "uview1..." --birthday <height>
 ```
 
+Since 0.8.0 one daemon can also monitor many watch-only wallets as an experimental **fleet** (`[fleet] enabled = true`, grown with `createwallet` and `loadwallet` without a restart): each block is fetched and trial-decrypted once for every key. It is off by default, and its settings and wallet-management RPCs may still change in a patch release.
+
 ---
 
 ## Backup and Recovery
@@ -174,11 +178,26 @@ Funds are recoverable from **the mnemonic alone**. Everything else is a cache.
 | `keys.toml` | `<wallet dir>/keys.toml` | Encrypted seed + birthday + network | **Yes — as a Secret** |
 | `identity.txt` | `[keys] age_identity` | Decrypts `keys.toml` (spend authority) | **Yes — separately from `keys.toml`** |
 | Birthday height | Inside `keys.toml` | Makes restore fast (any height before first tx) | Record with mnemonic |
-| `data.sqlite` | `<wallet dir>/data.sqlite` | Wallet cache — rebuilt from seed on restore | No — disposable |
-| `blocks/` | `<wallet dir>/blocks/` | Compact block cache | No — never ship; can grow large |
+| `data.sqlite` | `<wallet dir>/zec/lrz/data.sqlite` (since 0.7.0; older layouts migrate on first start) | Wallet cache — rebuilt from seed on restore | No — disposable |
+| `blocks/`, `blockmeta.sqlite` | Only in data directories from before 0.8.0 | Old on-disk block cache (0.8.0 keeps it in memory) | No — `zecd rescan` removes them |
 | `.cookie` | `<datadir>/.cookie` | Ephemeral RPC cookie | No — regenerated at startup |
 
 > **The data directory must be host-local.** zecd's single-instance lock (`<datadir>/.lock`) is an OS advisory lock — it does not span hosts. Never share a data directory read-write across machines (NFS, Kubernetes `ReadWriteMany`) — two zecd instances would corrupt the wallet DB. Use `ReadWriteOnce` volumes in Kubernetes.
+
+---
+
+## Upgrading to 0.9 and 0.10
+
+NU7 activated on Mainnet at block 3,543,405 (testnet: block 4,465,026). From then on, transactions must commit to the NU7 consensus branch ID, which zecd 0.8.x and older don't use, so upgraded nodes reject what they build. Every deployment needs 0.9.0 and a node that follows NU7 (Zebra 7.0.0 or Zakura 1.7.0, or later). The [0.9.0 release notes](https://github.com/zecrocks/zecd/blob/main/CHANGELOG.md) list what to check first:
+
+- **The wallet database migrates on first start, and 0.8.x can't open the result.** Going back means `zecd rescan` with the older binary, so copy the data directory first if you might need to.
+- **A node that didn't upgrade is refused, not followed.** From the activation height its chain is a fork, so `/readyz` answers 503 with reason `upstream_not_upgraded` until the node is upgraded; `zecd chain-info` reports the same.
+- **Sends fail fast while the wallet is behind.** A send made while the wallet is more than 100 blocks behind the tip fails at once with `-10` instead of waiting for the scan (`[spend] max_send_catchup_blocks`).
+- **Own change becomes spendable one block later**, at its 4th confirmation by default.
+- Transactions built after NU7 expire 120 blocks (about 50 minutes) after their target height.
+- Building from source needs Rust 1.97; binary and package users are unaffected.
+
+**0.10.0** (November 24, 2026) changes no consensus rule, address or key encoding, but it adds five more one-way database migrations: a data directory opened once by 0.10.0 no longer opens under 0.9.0, so copy it first if you might go back. It fixes the two known issues of 0.9.0, cold syncs and memo backfills that slowed down as a wallet's history grew (in the project's test on a 116,000-transaction testnet wallet, the memo backfill went from about 2 to about 117 transactions per second), so the `fetch_memos = false` and `readiness = "scanned"` workarounds are no longer needed. A new `[sync] enhance_pass_budget_secs` setting (default 5) caps how long a send or `getnewaddress` waits behind one memo-backfill pass.
 
 ---
 
@@ -205,7 +224,7 @@ Developers migrating from Bitcoin or zcashd tooling should be aware of these int
 | Labels | Full label store | Not implemented — `setlabel`, `listlabels`, etc. return `-32601` |
 | Fees | User-settable; fee market | ZIP-317 deterministic only; `settxfee`, `fee_rate`, `subtractfeefromamount` rejected with `-8` |
 | Memos | Not supported | `sendtoaddress` accepts hex memo; history has `memo` + `memoStr` fields |
-| Confirmations to spend | 1 | 3 (own change) / 10 (third-party) — configurable via `trusted_confirmations` / `untrusted_confirmations` |
+| Confirmations to spend | 1 | Own change from its 4th confirmation (since 0.9.0, `trusted_confirmations = 3`) / third-party payments per `untrusted_confirmations` (default 10) — both configurable |
 | `listsinceblock` on reorg | Walks back to fork | Returns `-5` (Block not found) if cursor is reorged away — re-baseline with parameterless call |
 | Duplicate recipients in `sendmany` | Error | JSON parser collapses duplicates (last wins) before zecd sees them — don't list the same address twice |
 | Balance during initial sync | Blocks or warm-up | Serves partial balance — gate automation on `GET /readyz` (returns 503 until fully synced and enhancement backlog is drained) |
@@ -215,9 +234,9 @@ Developers migrating from Bitcoin or zcashd tooling should be aware of these int
 
 ## Quick Start
 
-**Prerequisites:** Zebra running locally with `rpc.listen_addr = 127.0.0.1:18234` (testnet).
+**Prerequisites:** Zebra 7.0.0 or later (or Zakura 1.7.0 or later) running locally with `rpc.listen_addr = 127.0.0.1:18234` (testnet); older nodes don't follow NU7. Each Zebra and Zakura release also stops at its own end-of-support height, so keep the node on a current release. Without a local node, set `[backend] server` to a lightwalletd instead (light mode, see Architecture).
 
-Install from crates.io (0.4.3+):
+Install from crates.io (building 0.10.0 needs Rust 1.97 or later):
 
 ```sh
 cargo install zecd
@@ -285,10 +304,10 @@ zecd --datadir ./data init --restore --birthday 2500000
 |--|--------|-------|------|
 | Role | Full node + wallet | Indexer (replaces lightwalletd) | Wallet server only |
 | Language | C++ | Rust | Rust |
-| Status | Deprecated | Active | Active (v0.5.0-rc3, Jul 2026) |
+| Status | Deprecated | Active | Active (v0.10.0, Nov 2026) |
 | Default pool | Transparent | N/A | Orchard (shielded) |
 | RPC dialect | zcashd-specific | gRPC (lightwalletd) | Bitcoin Core JSON-RPC |
-| Requires full node | Yes (self) | Zebra or zcashd | Zebra |
+| Requires full node | Yes (self) | Zebra or zcashd | Zebra or Zakura (or a lightwalletd server, in light mode) |
 | Stateless recovery | No | N/A | Yes (seed-only) |
 | Shielded memos | Yes (`z_sendmany`) | N/A | Yes (Bitcoin RPC surface) |
 | Watch-only (UFVK) | Yes | Yes | Yes |
@@ -301,13 +320,17 @@ zecd --datadir ./data init --restore --birthday 2500000
 
 - [Zebra Full Node](Zebra_Full_Node.md) — the full node zecd connects to
 - [Zaino Indexer](Zaino.md) — alternative indexer approach (replaces lightwalletd)
-- [Zakura Node](Zakura_Node.md) — another full node implementation (fork of Zebra)
+- [Zakura Node](Zakura_Node.md) — another full node implementation (fork of Zebra); zecd can use it as its node
+- [Zcash Stack](/guides/zcash-stack) — zec.rocks Helm chart and Docker Compose kit that can deploy zecd next to Zebra
 - [Viewing Keys](Viewing_Keys.md) — how zecd scans the chain using account viewing keys
 - [Wallets](/using-zcash/wallets) — wallet ecosystem overview
 
 ## Resources
 
 - [zecd GitHub (zecrocks/zecd)](https://github.com/zecrocks/zecd)
+- [zecd documentation (zecd.org)](https://zecd.org)
+- [zecd changelog](https://github.com/zecrocks/zecd/blob/main/CHANGELOG.md)
+- [zecd Application Security Assessment by Zellic](https://github.com/Zellic/publications/blob/master/zecd%20-%20Zellic%20Audit%20Report.pdf)
 - [zecd Operations Runbook](https://github.com/zecrocks/zecd/blob/main/docs/OPERATIONS.md)
 - [zec.rocks](https://zec.rocks)
 - [librustzcash — core Zcash cryptography library](https://github.com/zcash/librustzcash)
