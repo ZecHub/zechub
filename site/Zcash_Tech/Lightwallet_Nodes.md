@@ -84,11 +84,13 @@ Since 3.20.0 (November 2026), ZODL for Android connects to its servers through [
 
 ### Zaino, the Rust indexer
 
-[Zaino](/zcash-tech/zaino) is an indexer written in Rust by the Zingo team, built to replace lightwalletd as part of the zcashd deprecation work. It serves light clients, full clients, and block explorers, reading chain data held by "either a Zebra or zcashd full validator".
+[Zaino](/zcash-tech/zaino) is an indexer written in Rust, started by the Zingo team and maintained by Umbriel Systems since November 2026, built to replace lightwalletd as part of the zcashd deprecation work. It serves light clients, full clients, and block explorers, reading chain data held by "either a Zebra or zcashd full validator".
 
-It is under active development, with version 0.10.1 released in September 2026. It aims to stay backward compatible with lightwalletd where possible, so wallets can point at it without being rewritten.
+It is under active development: the latest release is 0.11.0 (December 2026), the first from Umbriel Systems, with NU7 and Zebra 7 support. It aims to stay backward compatible with lightwalletd where possible, so wallets can point at it without being rewritten.
 
 Zaino has its own page with architecture diagrams, so this page only covers its role as a light wallet server.
+
+In November 2026 Zaino's development split. Its lead developer now maintains Zaino at [Umbriel Systems](https://github.com/umbriel-sys/zaino), and Zingo Labs released [Zingod](/zcash-tech/zingod) as its own replacement for Zaino 0.10. Zingod serves the same lightwalletd-compatible gRPC service and can fail over between several Zebra or Zakura validators.
 
 ### ztreamer and fastz.cash
 
@@ -104,7 +106,7 @@ ztreamer is open source and can be run independently (embedded Zakura node or re
 
 ### Running your own
 
-The strongest option is to be your own operator, which removes the trust question entirely. All three servers are open source: [lightwalletd](https://github.com/zcash/lightwalletd) in Go, [Zaino](https://github.com/zingolabs/zaino) in Rust, and [ztreamer](https://github.com/zcashlabs/ztreamer) in Rust. They read from a full validator, so you will also want [Zebra](/zcash-tech/zebra-full-node) or Zakura. The zec.rocks servers are deployed with [Zcash Stack](/guides/zcash-stack), an open-source Helm chart and Docker Compose kit that runs Zebra and lightwalletd together.
+The strongest option is to be your own operator, which removes the trust question entirely. All three servers are open source: [lightwalletd](https://github.com/zcash/lightwalletd) in Go, [Zaino](https://github.com/umbriel-sys/zaino) in Rust, and [ztreamer](https://github.com/zcashlabs/ztreamer) in Rust. They read from a full validator, so you will also want [Zebra](/zcash-tech/zebra-full-node) or Zakura. The zec.rocks servers are deployed with [Zcash Stack](/guides/zcash-stack), an open-source Helm chart and Docker Compose kit that runs Zebra and lightwalletd together.
 
 ## Practical Implications
 
@@ -175,6 +177,7 @@ Light wallets give you the shielded pool without the disk space, which is a good
 - [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — how ZODL's private connection hides your IP address from its servers, and how it compares with Tor.
 - [What a Block Explorer Can See](/zcash-tech/what-a-block-explorer-can-see) — what is visible on-chain, as opposed to at the server.
 - [Zaino](/zcash-tech/zaino) — architecture diagrams and the wider role of the Rust indexer.
+- [Zingod](/zcash-tech/zingod) — Zingo Labs' own indexer (its replacement for Zaino 0.10), with several-validator failover and index snapshots.
 - [Zinder](/zcash-tech/zinder) — the Zcash Foundation's alpha indexer, which serves light wallets through a lightwalletd-compatible adapter.
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — the validator a light wallet server reads from.
 - [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — how the compact blocks a server sends are processed by your wallet.
