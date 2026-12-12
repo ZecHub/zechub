@@ -14,7 +14,14 @@ A full Zebra node that will:
 
 -> Use 4 vCPUs, 16GB RAM, 350GB storage (mainnet) or 2 vCPUs, 8GB RAM, 50GB (testnet)
 
-The awesome-akash template now pins **Zebra 7.0.0** (never `:latest`). It enables Prometheus (`9999`) and health (`8080`) internally, JSON-RPC internally for a colocated **lightwalletd** on gRPC **9067**, and feature flags `ENABLE_METRICS` / `ENABLE_HEALTH` / `ENABLE_RPC` / `ENABLE_LIGHTWALLETD`.
+The awesome-akash template now pins **Zebra 7.0.0** (never `:latest`). **Zebra 7.0.0 halts on Mainnet** after block 3,684,728, around December 17, 2026, and a restarted container goes straight back into the halt. Every Zebra release has such an end-of-support height, so check [Zebra's releases](https://github.com/ZcashFoundation/zebra/releases) and bump the `zebra` image line in the SDL before yours. 7.2.0 (December 1) has the same cutoff but fixes three ways a peer could stall or crash a node's sync. The newer 7.3.0 (December 7) halts earlier, after block 3,676,768 around December 14, so 7.2.0 is the better pin until the next release ships. lightwalletd [v0.6.3](https://github.com/zcash/lightwalletd/releases/tag/v0.6.3) has two security fixes over the template's v0.6.1. Change the tag and the digest together (the digest decides which image runs):
+
+```yaml
+    image: zfnd/zebra:7.2.0@sha256:1584e661f3aecfc29e7e2f815ea83629dac7b7dec09bb30ef58cfb97d3d43492
+    image: electriccoinco/lightwalletd:v0.6.3
+```
+
+For a running deployment, use **Update** with the edited SDL rather than closing the lease, so the synced volume is kept. It enables Prometheus (`9999`) and health (`8080`) internally, JSON-RPC internally for a colocated **lightwalletd** on gRPC **9067**, and feature flags `ENABLE_METRICS` / `ENABLE_HEALTH` / `ENABLE_RPC` / `ENABLE_LIGHTWALLETD`.
 
 For a faster pruned Mainnet node, see [How to run Zakura on Akash](/guides/akash-network-zakura). For a disposable Regtest dashboard, see [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash).
 

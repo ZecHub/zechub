@@ -2,7 +2,7 @@
 
 Step-by-step path for a **Zakura** Zcash full node using the [awesome-akash zcash-zakura](https://github.com/akash-network/awesome-akash/tree/master/zcash-zakura) template.
 
-Zakura is a consensus-compatible Zcash node (forked from Zebra) with faster sync, native pruning, and snapshot bootstrap. This template pins **`zakuracore/zakura:1.8.1`** (digest-pinned; do not use `:latest` or `1.1.1`).
+Zakura is a consensus-compatible Zcash node (forked from Zebra) with faster sync, native pruning, and snapshot bootstrap. This template pins **`zakuracore/zakura:1.8.1`** (digest-pinned; do not use `:latest` or `1.1.1`). **That release has halted on Mainnet** (after block 3,643,309 on December 5, 2026, like every 1.8.x release), and a restarted container goes straight back into the halt. Until the template is bumped, change the image line before you deploy: see [Keep the node release current](#keep-the-node-release-current).
 
 ### What you get
 
@@ -63,6 +63,27 @@ Peers dial the **8233** URI (`provider.example:31482`). Compact wallets use the 
 ### Archive vs pruned
 
 Default is **pruned** (~11 GiB snapshot, 64 GiB disk). For full history set `SNAPSHOT_KIND=archive`, raise disk to 350 GiB+, and set `ZAKURA_STATE__STORAGE_MODE=archive`.
+
+### Keep the node release current
+
+Every Zakura and Zebra release stops itself on Mainnet at an end-of-support height, so a pinned template needs a bump before that block. As of December 11, 2026:
+
+| Service | Template pin | Halts | Use instead |
+| --- | --- | --- | --- |
+| `zakura` | `1.8.1` | halted after block 3,643,309 (December 5); 1.9.0 also halted, after block 3,660,343 (December 10) | [1.9.3](https://github.com/zakura-core/zakura/releases/tag/v1.9.3), supported until block 3,678,627 (around December 15), the same block as 1.9.1 |
+| `lightwalletd` | `v0.6.1` | doesn't halt | [v0.6.3](https://github.com/zcash/lightwalletd/releases/tag/v0.6.3) (two security fixes) |
+
+In the Console or Air SDL editor, replace the two `image:` lines. Change the tag and the digest together: with `@sha256:` the digest decides which image runs. The Zakura digest is the multi-arch index from Docker Hub:
+
+```yaml
+    image: zakuracore/zakura:1.9.3@sha256:4a83b6701f6ac655bd09ee8ab051814638680da807a66148e4193c6d02e3ab00
+    image: electriccoinco/lightwalletd:v0.6.3
+```
+
+For a running deployment, use **Update** with the edited SDL rather than closing the lease: the persistent volume belongs to the lease, so a new deployment starts over from the snapshot.
+
+- **1.9.x upgrades the database one way.** Its first start on a 1.8 state converts it to format v32 and moves finalized transaction bodies to static files, so keep some free space on the volume. Older releases can't open the converted state; going back means a fresh snapshot sync. 1.9.2 and later convert it once more, to format 35, in the same one-way manner.
+- **1.9.x releases are short-lived** (1.9.1 and 1.9.3 both halt around December 15), and 1.9.0 dropped the end-of-support opt-out. Check [Zakura's releases](https://github.com/zakura-core/zakura/releases) before each cutoff and update the deployment again.
 
 ### Related
 
