@@ -20,7 +20,7 @@
 
 | منطقه | کامیونیتی | فعالیت اصلی |
 |--------|-----------|-------------|
-| آمریکای لاتین | [Zcash en Español](https://x.com/zcashesp1) | محتوای اسپانیایی، ZK AV Club، پادکست Zcast |
+| آمریکای لاتین | [Zcash en Español](https://x.com/zcashesp1) | محتوای اسپانیایی، ZK AV Club‏، پادکست Zcast |
 | برزیل | [Zcash Brazil](https://x.com/zcashbrazil) | کارگاه‌ها، گردهمایی‌ها، مجله Shielded |
 | ترکیه | [Zcash Turkey](https://x.com/ZcashTR) | محتوای آموزشی، مشارکت در هفته بلاک‌چین استانبول |
 | عربستان | [Zcash Arabia](https://x.com/ZcashArabia) | محتوای آموزشی عربی، نشست‌های پرسش‌وپاسخ |

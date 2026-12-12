@@ -9,9 +9,9 @@
 | | |
 |---|---|
 | **نوع** | سازمانی غیرانتفاعی که به‌عنوان جانشین بخش غیرانتفاعی ساختار قدیمی ECC توصیف شده است |
-| **رهبری** | Michelle Lai (رئیس اجرایی) و Kristi Põldsam (توسعه محصول)، بنا بر اعلام The Block. از Zaki Manian، عضو پیشین هیئت‌مدیره Bootstrap، نیز نام برده شده است |
-| **محصولات** | Argos، برای بازیابی وجوه از کیف‌پول‌های قدیمی، و استخر استخراج Sovright |
-| **تمرکز** | زیرساخت Zcash، استخراج و پشتیبانی از اکوسیستم؛ اکنون با گسترش به ارتباطات امن، شبکه‌های تاب‌آور و پردازش خصوصی |
+| **رهبری** | Michelle Lai (رئیس اجرایی) و Kristi Põldsam (توسعه محصول)‏، بنا بر اعلام The Block. از Zaki Manian‏، عضو پیشین هیئت‌مدیره Bootstrap‏، نیز نام برده شده است |
+| **محصولات** | Argos‏، برای بازیابی وجوه از کیف‌های پول قدیمی، و استخر استخراج Sovright |
+| **تمرکز** | زیرساخت Zcash‏، استخراج و پشتیبانی از اکوسیستم؛ اکنون با گسترش به ارتباطات امن، شبکه‌های تاب‌آور و پردازش خصوصی |
 
 ## پیشینه
 
@@ -20,7 +20,7 @@ Sovright در پی انشعاب سال 2026 در Electric Coin Company و Bootst
 - The Block گزارش می‌دهد که Sovright سازمانی غیرانتفاعی است که سه عضو پیشین هیئت‌مدیره Bootstrap پس از اختلاف بر سر حکمرانی تشکیل دادند؛ اختلافی که باعث شد تیم ECC جدا شود و [ZODL](/zcash-organizations/zodl) را تشکیل دهد. این منبع Sovright را جانشین غیرانتفاعی ECC می‌نامد.
 - The Energy Mag می‌گوید این سازمان پیش‌تر با نام Bootstrap Org شناخته می‌شد. هیچ منبع دیگری نمی‌گوید که نام Bootstrap تغییر کرده است؛ بنابراین پیوند Bootstrap را پیوندی میان افراد و جانشینی در نظر بگیرید.
 
-این همان سازمان غیرانتفاعی‌ای است که از سوی Bootstrap در آن اختلاف ادامه فعالیت می‌دهد. برای آگاهی از رویدادهای ژانویه 2026، [Electric Coin Company](/zcash-organizations/electric-coin-company) را ببینید.
+این همان سازمان غیرانتفاعی‌ای است که از سوی Bootstrap در آن اختلاف ادامه فعالیت می‌دهد. برای آگاهی از رویدادهای ژانویه 2026‏، [Electric Coin Company](/zcash-organizations/electric-coin-company) را ببینید.
 
 نام این سازمان از ترکیب **sovereign** و **right** ساخته شده است. این نام نشان‌دهنده تمرکز سازمان بر حاکمیت فردی، حریم خصوصی و حق انتخاب درباره نحوه کنترل داده‌های شخصی، پول، ارتباطات، پردازش و فعالیت‌های آنلاین است.
 
@@ -53,6 +53,6 @@ Sovright یک استخر استخراج Zcash را در [mining.sovright.com](ht
 
 ## منابع
 
-- [تازه Zcash غیرانتفاعی Sovright از رونمایی می‌کند ZEC ابزار بازیابی کیف‌پول](https://www.theblock.co/news/ecosystems/2026-06-30-new-zcash-nonprofit-sovright-unveils-zec-wallet-recovery-tool-406731), The Block، 30 ژوئن 2026
-- [Sovright راه‌اندازی می‌کند Zcash شبکه آزمایشی استخر استخراج با پرداخت‌های محافظت‌شده](https://theenergymag.com/news/2026-06-15/sovright-zcash-pool), The Energy Mag، 15 ژوئن 2026
+- [تازه Zcash غیرانتفاعی Sovright از رونمایی می‌کند ZEC ابزار بازیابی کیف‌پول](https://www.theblock.co/news/ecosystems/2026-06-30-new-zcash-nonprofit-sovright-unveils-zec-wallet-recovery-tool-406731), The Block‏، 30 ژوئن 2026
+- [Sovright راه‌اندازی می‌کند Zcash شبکه آزمایشی استخر استخراج با پرداخت‌های محافظت‌شده](https://theenergymag.com/news/2026-06-15/sovright-zcash-pool), The Energy Mag‏، 15 ژوئن 2026
 - [Sovright](https://sovright.com/)

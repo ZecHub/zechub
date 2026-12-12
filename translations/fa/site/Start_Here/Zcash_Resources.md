@@ -90,8 +90,8 @@
 
 | منبع | چیست |
 | --- | --- |
-| **[Zcash GitHub](https://github.com/zcash/zcash)** | در برنامه‌نویسی مهارت دارید و می‌خواهید دربارهٔ جنبه‌های فنی Zcash بیشتر بدانید؟ مخزن Zcash GitHub، مخزن کد zcashd، نخستین پیاده‌سازی نود Zcash است. zcashd در 18 ژوئیهٔ 2026 به پایان خودکار پشتیبانی رسید و دیگر نگهداری نمی‌شود؛ صفحهٔ دانلودی که این مدخل پیش‌تر به آن پیوند می‌داد نیز دیگر در دسترس نیست. پشتهٔ نگهداری‌شده برای نود شامل [Zebra](https://github.com/ZcashFoundation/zebra) و برای کیف‌پول شامل [Zallet](https://github.com/zcash/zallet) است. راهنمای مهاجرت از [zcashd به Zebra و Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) را ببینید. |
-| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | مخزن دیگری در GitHub که پروژه‌های Zcash Foundation را میزبانی می‌کند؛ از جمله [zebra](https://github.com/ZcashFoundation/zebra)، پیاده‌سازی نودی برای Zcash در Rust. |
+| **[Zcash GitHub](https://github.com/zcash/zcash)** | در برنامه‌نویسی مهارت دارید و می‌خواهید دربارهٔ جنبه‌های فنی Zcash بیشتر بدانید؟ مخزن Zcash GitHub‏، مخزن کد zcashd‏، نخستین پیاده‌سازی نود Zcash است. zcashd در 18 ژوئیهٔ 2026 به پایان خودکار پشتیبانی رسید و دیگر نگهداری نمی‌شود؛ صفحهٔ دانلودی که این مدخل پیش‌تر به آن پیوند می‌داد نیز دیگر در دسترس نیست. پشتهٔ نگهداری‌شده برای نود شامل [Zebra](https://github.com/ZcashFoundation/zebra) و برای کیف‌پول شامل [Zallet](https://github.com/zcash/zallet) است. راهنمای مهاجرت از [zcashd به Zebra و Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) را ببینید. |
+| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | مخزن دیگری در GitHub که پروژه‌های Zcash Foundation را میزبانی می‌کند؛ از جمله [zebra](https://github.com/ZcashFoundation/zebra)‏، پیاده‌سازی نودی برای Zcash در Rust. |
 | **[Halo2](https://zcash.github.io/halo2/index.html)** | مفاهیم پشت سامانه‌های اثبات دانش صفر. |
 | **[Zcash مستندات RPC](https://zcash.github.io/rpc/)** | فهرست فرمان‌های RPC که zcashd ارائه می‌دهد. برای رابط RPC کیف‌پولِ تحت نگهداری، به [Zallet Book](https://zcash.github.io/zallet/) مراجعه کنید. |
 
@@ -103,7 +103,7 @@
 
 **[Zcash GitHub](https://github.com/zcash/zcash)**
 
-در برنامه‌نویسی مهارت دارید و می‌خواهید دربارهٔ جنبه‌های فنی Zcash بیشتر بدانید؟ مخزن Zcash GitHub، مخزن کد zcashd، نخستین پیاده‌سازی نود Zcash است. zcashd در 18 ژوئیهٔ 2026 به پایان خودکار پشتیبانی رسید و دیگر نگهداری نمی‌شود؛ صفحهٔ دانلودی که این مدخل پیش‌تر به آن پیوند می‌داد نیز دیگر در دسترس نیست. پشتهٔ نگهداری‌شده برای نود شامل [Zebra](https://github.com/ZcashFoundation/zebra) و برای کیف‌پول شامل [Zallet](https://github.com/zcash/zallet) است. راهنمای مهاجرت از [zcashd به Zebra و Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) را ببینید.
+در برنامه‌نویسی مهارت دارید و می‌خواهید دربارهٔ جنبه‌های فنی Zcash بیشتر بدانید؟ مخزن Zcash GitHub‏، مخزن کد zcashd‏، نخستین پیاده‌سازی نود Zcash است. zcashd در 18 ژوئیهٔ 2026 به پایان خودکار پشتیبانی رسید و دیگر نگهداری نمی‌شود؛ صفحهٔ دانلودی که این مدخل پیش‌تر به آن پیوند می‌داد نیز دیگر در دسترس نیست. پشتهٔ نگهداری‌شده برای نود شامل [Zebra](https://github.com/ZcashFoundation/zebra) و برای کیف‌پول شامل [Zallet](https://github.com/zcash/zallet) است. راهنمای مهاجرت از [zcashd به Zebra و Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) را ببینید.
 
 </div>
 
@@ -111,7 +111,7 @@
 
 **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)**
 
-مخزن دیگری در GitHub که پروژه‌های Zcash Foundation را میزبانی می‌کند؛ از جمله [zebra](https://github.com/ZcashFoundation/zebra)، پیاده‌سازی نودی برای Zcash در Rust.
+مخزن دیگری در GitHub که پروژه‌های Zcash Foundation را میزبانی می‌کند؛ از جمله [zebra](https://github.com/ZcashFoundation/zebra)‏، پیاده‌سازی نودی برای Zcash در Rust.
 
 </div>
 

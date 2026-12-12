@@ -43,7 +43,7 @@
 
 > cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
 
-از Zebra نسخهٔ 7.0.0 یا جدیدتر استفاده کنید: NU7 در بلوک 3,543,405 روی Mainnet فعال شد و نسخه‌های قدیمی‌تر `zebrad` نمی‌توانند زنجیره را پس از این ارتفاع دنبال کنند ([یادداشت‌های انتشار](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). نسخهٔ Zenith زیر (0.7.2.0-beta) قدیمی است: جدیدترین نسخه در زمان نگارش این متن 0.13.0.0-beta است (ژوئن 2026، با پشتیبانی از NU6.2). پیش از استفاده روی Mainnet، [نسخه‌های منتشرشدهٔ Zenith](https://code.vergara.tech/Vergara_Tech/zenith/releases) را بررسی کنید و نسخه‌ای را انتخاب کنید که از NU7 پشتیبانی می‌کند.
+از Zebra نسخهٔ 7.0.0 یا جدیدتر استفاده کنید: NU7 در بلوک 3,543,405 روی Mainnet فعال شد و نسخه‌های قدیمی‌تر `zebrad` نمی‌توانند زنجیره را پس از این ارتفاع دنبال کنند ([یادداشت‌های انتشار](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). نسخهٔ Zenith زیر (0.7.2.0-beta) قدیمی است: جدیدترین نسخه در زمان نگارش این متن 0.13.0.0-beta است (ژوئن 2026‏، با پشتیبانی از NU6.2). پیش از استفاده روی Mainnet‏، [نسخه‌های منتشرشدهٔ Zenith](https://code.vergara.tech/Vergara_Tech/zenith/releases) را بررسی کنید و نسخه‌ای را انتخاب کنید که از NU7 پشتیبانی می‌کند.
 
 > zebrad generate -o ~/.config/zebrad.toml
 
