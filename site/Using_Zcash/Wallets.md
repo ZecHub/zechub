@@ -45,7 +45,7 @@
 - Operating System: Android | iOS | Windows | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
-- Features: Address Book | Financial Insights | Batch Payments | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support
+- Features: Address Book | Financial Insights | Batch Payments | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support | Zcash Names
 - Nym Mixnet: Supported
 - NU7: Compatible
 - Source: Open Source
@@ -59,7 +59,7 @@
 - Operating System: Android | iOS
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | ZNS Names
+- Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | Zcash Names
 - NU7: Compatible
 - Source: Open Source
 
@@ -72,7 +72,7 @@
 - Operating System: Android | iOS
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: CrossPay | Multi Coin | Spend before Sync | Swaps | ZNS Names
+- Features: CrossPay | Multi Coin | Spend before Sync | Swaps | Zcash Names
 - NU7: Compatible
 - Source: Open Source
 
@@ -111,7 +111,7 @@
 - Operating System: Android | iOS | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
+- Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support | Zcash Names
 - NU7: Compatible
 - Source: Open Source
 
@@ -203,7 +203,7 @@
 - Operating System: Browser
 - Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Swaps | ZNS Names | X Tipping
+- Features: Swaps | Zcash Names | X Tipping
 - NU7: Compatible
 - Source: Open Source
 
@@ -355,7 +355,7 @@
 - Operating System: Browser
 - Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: DApp Connections | Lending & Borrowing | Swaps | ZNS Names | Voting
+- Features: DApp Connections | Lending & Borrowing | Swaps | Zcash Names | Voting
 - NU7: Compatible
 - Source: Open Source
 
@@ -421,7 +421,7 @@
 - Operating System: iOS | Windows | Linux | macOS | Browser
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node | 24-Word Seed Phrase | Self-Custodial
 - Pools: Ironwood
-- Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export
+- Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export | Zcash Names
 - Nym Mixnet: Supported
 - NU7: Compatible
 - Source: Open Source
@@ -598,7 +598,7 @@
  - Operating System: Android | iOS | macOS
  - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
  - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
- - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
+ - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | Zcash Names | Payment Notifications | Biometric Authentication
  - NU7: Not Verified
  - Stage: Beta
  - Source: Closed Source
