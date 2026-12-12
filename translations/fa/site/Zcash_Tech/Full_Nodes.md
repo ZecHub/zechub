@@ -8,7 +8,7 @@
 
 ## نگاهی کلی
 
-<FaqGlance items='[{"label":"Zebra · پیشنهادی","text":"Zcash Foundation، نوشته‌شده با Rust. پیاده‌سازی مستقل. کیف‌پول جداگانه است (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · جایگزین","text":"Valar Group به‌همراه Project Tachyon. فورکی سازگار با اجماع از Zebra، با کیف‌پول جداگانه.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · بازنشسته","text":"Electric Coin Company. پیاده‌سازی اصلی با کیف‌پول داخلی. در 18 ژوئیهٔ 2026 متوقف شد.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
+<FaqGlance items='[{"label":"Zebra · پیشنهادی","text":"Zcash Foundation‏، نوشته‌شده با Rust. پیاده‌سازی مستقل. کیف‌پول جداگانه است (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · جایگزین","text":"Valar Group به‌همراه Project Tachyon. فورکی سازگار با اجماع از Zebra‏، با کیف‌پول جداگانه.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · بازنشسته","text":"Electric Coin Company. پیاده‌سازی اصلی با کیف‌پول داخلی. در 18 ژوئیهٔ 2026 متوقف شد.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
 
 > **کدام را استفاده کنید:** امروز Zebra (`zebrad`) را نصب کنید. zcashd دیگر در دسترس نیست: توقف پشتیبانی آن در 18 ژوئیهٔ 2026 و در ارتفاع بلوک 3417100 رخ داد و آن نودها دیگر راه‌اندازی نمی‌شوند. نود و کیف‌پول اکنون برنامه‌های جداگانه‌ای هستند و Zallet به یک نود متصل می‌شود و کلیدها را نگه می‌دارد.
 
@@ -40,10 +40,10 @@ Zebra یک فول‌نود مستقل و آمادهٔ استفاده در محی
 
 کیف‌پول یک مؤلفهٔ جداگانه است: [Zallet](https://github.com/zcash/zallet) به یک نود Zebra متصل می‌شود و کلیدها و موجودی‌ها را مدیریت می‌کند. این جایگزین zcashd است که نود و کیف‌پول را در یک فرایند گرد هم آورده بود.
 
-برای ارائهٔ خدمات به کیف‌پول‌های سبکِ محافظت‌شده، نود در کنار یک نمایه‌ساز اجرا می‌شود: [lightwalletd](https://github.com/zcash/lightwalletd) باسابقه یا [Zaino](/zcash-tech/zaino) جدیدتر.
+برای ارائهٔ خدمات به کیف‌های پول سبکِ محافظت‌شده، نود در کنار یک نمایه‌ساز اجرا می‌شود: [lightwalletd](https://github.com/zcash/lightwalletd) باسابقه یا [Zaino](/zcash-tech/zaino) جدیدتر.
 
 - [GitHub](https://github.com/ZcashFoundation/zebra/)
-- [کتاب Zebra](https://zebra.zfnd.org)، برای دستورالعمل‌های راه‌اندازی
+- [کتاب Zebra](https://zebra.zfnd.org)‏، برای دستورالعمل‌های راه‌اندازی
 - [Zebra فول‌نود](/zcash-tech/zebra-full-node): مراحل نصب، پیکربندی و نیازمندی‌های سخت‌افزاری
 
 ### Zakura
@@ -54,34 +54,34 @@ Zakura دومین فول‌نود سازگار با اجماع است که از 
 
 > **zcashd بازنشسته شده است.** Electric Coin Company [پایان پشتیبانی را اعلام کرد](https://z.cash/support/zcashd-deprecation/). توقف خودکار پشتیبانی در 18 ژوئیهٔ 2026 و در ارتفاع بلوک 3417100 رخ داد: همهٔ نودهای zcashd 6.20.0 که تغییری در آن‌ها داده نشده بود، در آن ارتفاع خاموش شدند و از راه‌اندازی دوباره سر باز می‌زنند؛ این نرم‌افزار از NU6.3 پشتیبانی نمی‌کند. از Zebra استفاده کنید. اگر یک zcashd `wallet.dat` دارید، [راهنمای مهاجرت: zcashd به zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) را دنبال کنید.
 
-zcashd فول‌نود اصلی Zcash بود که Electric Coin Company آن را توسعه داد و نگهداری کرد و قابلیت‌هایش را از طریق یک رابط RPC در اختیار برنامه‌ها می‌گذاشت. [lightwalletd](https://github.com/zcash/lightwalletd) نمونه‌ای از برنامه‌ای است که بر پایهٔ یک فول‌نود ساخته شده تا توسعه‌دهندگان بتوانند کیف‌پول‌های سبکِ محافظت‌شده و سازگار با تلفن همراه ارائه دهند، بی‌آنکه مستقیماً با نود ارتباط بگیرند. مرجع: [کتاب zcashd](https://zcash.github.io/zcash/).
+zcashd فول‌نود اصلی Zcash بود که Electric Coin Company آن را توسعه داد و نگهداری کرد و قابلیت‌هایش را از طریق یک رابط RPC در اختیار برنامه‌ها می‌گذاشت. [lightwalletd](https://github.com/zcash/lightwalletd) نمونه‌ای از برنامه‌ای است که بر پایهٔ یک فول‌نود ساخته شده تا توسعه‌دهندگان بتوانند کیف‌های پول سبکِ محافظت‌شده و سازگار با تلفن همراه ارائه دهند، بی‌آنکه مستقیماً با نود ارتباط بگیرند. مرجع: [کتاب zcashd](https://zcash.github.io/zcash/).
 
 ## چرا نود خودتان را اجرا کنید
 
 - **سلامت شبکه.** هر نود از غیرمتمرکزسازی پشتیبانی می‌کند، به جلوگیری از کنترل خصمانه کمک می‌کند و شبکه را در برابر برخی شکل‌های اختلال مقاوم نگه می‌دارد. فراهم‌کنندگان DNS فهرستی از نودهای قابل‌اعتماد را منتشر می‌کنند تا تراکنش‌ها منتشر شوند.
 - **اعتبارسنجی مستقل.** شما هر تراکنش و بلوک را خودتان بررسی می‌کنید و از برخی خطرهای حریم خصوصیِ استفاده از سرویس شخص ثالث برای اعتبارسنجی به‌جای خودتان دور می‌مانید.
 - **اتصال‌های خصوصی.** نود خودتان می‌تواند از طریق [Tor](https://zcash.github.io/zcash/user/tor.html) به شبکه متصل شود و کاربران دیگر می‌توانند از طریق آدرس .onion آن، به‌شکل خصوصی به نود شما دسترسی پیدا کنند.
-- **استخراج.** استخراج‌کنندگان برای RPCهای استخراج، مانند `getblocktemplate` و `getmininginfo`، به یک فول‌نود نیاز دارند. [راهنمای استخراج](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) یا صفحهٔ انجمن کامیونیتی برای [Zcash استخراج‌کنندگان](https://forum.zcashcommunity.com/c/mining/13) را ببینید.
+- **استخراج.** استخراج‌کنندگان برای RPCهای استخراج، مانند `getblocktemplate` و `getmininginfo`‏، به یک فول‌نود نیاز دارند. [راهنمای استخراج](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) یا صفحهٔ انجمن کامیونیتی برای [Zcash استخراج‌کنندگان](https://forum.zcashcommunity.com/c/mining/13) را ببینید.
 - **داده‌های شبکه.** نمونه‌هایی از پلتفرم‌ها: [Zcash کاوشگر بلوک](https://mainnet.zcashexplorer.app) و [Coin Metrics](https://docs.coinmetrics.io/info/assets/zec). همچنین می‌توانید با اجرای آزمون‌ها، پیشنهاد بهبودها و ارائهٔ سنجه‌ها کمک کنید.
 
 ## اشتباه‌های رایج
 
 - ساختن یا نصب zcashd و انتظار داشتن یک نود آماده‌به‌کار. zcashd در ارتفاع مربوط به پایان پشتیبانی متوقف شد و دوباره راه‌اندازی نمی‌شود.
 - اجرای یک نود و فرض اینکه کیف‌پول تلفن همراه شما اکنون از آن استفاده می‌کند. یک کیف‌پول سبک تا زمانی که آن را به نود خودتان متصل نکنید، همچنان با سروری که برایش پیکربندی شده ارتباط می‌گیرد. [نودهای کیف‌پول سبک](/zcash-tech/lightwallet-nodes) را ببینید.
-- اجرای تنها `zebrad` و انتظار اتصال کیف‌پول‌های سبک. نود به یک نمایه‌ساز در کنار خود نیاز دارد؛ lightwalletd یا [Zaino](/zcash-tech/zaino).
+- اجرای تنها `zebrad` و انتظار اتصال کیف‌های پول سبک. نود به یک نمایه‌ساز در کنار خود نیاز دارد؛ lightwalletd یا [Zaino](/zcash-tech/zaino).
 - جست‌وجوی RPCهای کیف‌پول روی نود. کلیدها و موجودی‌ها به Zallet منتقل شده‌اند.
 
 ## صفحه‌های مرتبط
 
 - [Zebra فول‌نود](/zcash-tech/zebra-full-node) - نصب، پیکربندی و اجرای نود پیشنهادی
 - [Zakura نود](/zcash-tech/zakura-node) - پیاده‌سازی دوم نود، فورک‌شده از Zebra
-- [نودهای کیف‌پول سبک](/zcash-tech/lightwallet-nodes) - سرورهایی که کیف‌پول‌های سبک از آن‌ها پرس‌وجو می‌کنند
-- [Zaino](/zcash-tech/zaino) - نمایه‌ساز Rust که به کیف‌پول‌های سبک خدمات می‌دهد
+- [نودهای کیف‌پول سبک](/zcash-tech/lightwallet-nodes) - سرورهایی که کیف‌های پول سبک از آن‌ها پرس‌وجو می‌کنند
+- [Zaino](/zcash-tech/zaino) - نمایه‌ساز Rust که به کیف‌های پول سبک خدمات می‌دهد
 - [Zinder](/zcash-tech/zinder) - نمایه‌ساز آلفای Zcash Foundation برای Zebra و Zakura
-- [اجرای سرویس‌های Zcash روی NixOS](/guides/zcash-nixos) - اجرای Zebra، Zakura و نمایه‌سازها به‌عنوان سرویس‌های ایزولهٔ NixOS با zcash.nix
+- [اجرای سرویس‌های Zcash روی NixOS](/guides/zcash-nixos) - اجرای Zebra‏، Zakura و نمایه‌سازها به‌عنوان سرویس‌های ایزولهٔ NixOS با zcash.nix
 - [Zcash همگام‌سازی کیف‌پول](/zcash-tech/zcash-wallet-syncing) - دلیل کارکرد همگام‌سازی به این شکل
 
 ## مطالعهٔ بیشتر
 
 - [مستندات پشتیبانی](https://zcash.readthedocs.io/en/latest/)
-- سرور [Discord](https://discord.gg/zcash)، یا از طریق [X](https://X.com/ZecHub) با ما در ارتباط باشید
+- سرور [Discord](https://discord.gg/zcash)‏، یا از طریق [X](https://X.com/ZecHub) با ما در ارتباط باشید

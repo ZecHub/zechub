@@ -9,7 +9,7 @@
 | 3 | [Zcash آدرس‌ها](/zero-to-zero-knowledge/zcash-addresses) | تراکنش‌های شفاف و محافظت‌شده و آدرس‌های یکپارچه. |
 | 4 | [محیط‌های اجرای مورد اعتماد](/zero-to-zero-knowledge/tees) | سخت‌افزاری که محاسبات را خصوصی نگه می‌دارد و محدودیت‌های آن. |
 | 5 | [Cryptonote](/zero-to-zero-knowledge/cryptonote) | طراحی حریم خصوصی پشت Monero و تفاوت آن با Zcash. |
-| 6 | [Lelantus](/zero-to-zero-knowledge/lelantus) | پروتکل پشت Firo، جانشین آن Spark و مقایسه آن‌ها با Zcash. |
+| 6 | [Lelantus](/zero-to-zero-knowledge/lelantus) | پروتکل پشت Firo‏، جانشین آن Spark و مقایسه آن‌ها با Zcash. |
 
 ## رشته‌های اصلی
 
