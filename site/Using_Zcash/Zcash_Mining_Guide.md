@@ -39,11 +39,27 @@ Zcash (ZEC) is a privacy-focused cryptocurrency that uses the Equihash proof-of-
 
 This guide focuses on mining Zcash using personal hardware. ASICs are far more efficient than GPUs. Check profitability with a tool such as [WhatToMine](https://whattomine.com/) or the [minezec.org calculator](https://minezec.org/calculator/), because electricity costs, hardware prices, and the ZEC price all change the result. Mining may not be profitable for everyone; research local regulations and energy rates.
 
+### MineZec: A Community Guide to Permissionless Zcash Mining
+
+[MineZec](https://minezec.org/) is an independent, community-driven educational resource that helps individuals acquire Zcash (ZEC) through mining rather than purchasing it through centralized exchanges. The project emphasizes privacy, permissionless participation, and decentralized mining.
+
+MineZEC covers three approaches to acquiring ZEC through mining:
+
+- **Home Mining:** Operating personal Equihash ASIC hardware while managing electricity consumption, cooling, noise, and potential heat reuse.
+- **Hosted Mining:** Owning mining hardware operated at a third-party facility.
+- **Hashrate Rental:** Renting Equihash computational power without purchasing or maintaining physical mining equipment.
+
+MineZEC also explains how miners can receive shielded rewards, participate in mining pools without mandatory account registration, and contribute to a more distributed Zcash mining ecosystem.
+
+Although mining can reduce reliance on centralized exchanges, it does not guarantee anonymity. Hardware purchases, electricity consumption, and network connections can still reveal information about miners.
+
 ### Block time and rewards
 
 NU7 activated ZIP 218, which shortens the target block time from 75 seconds to 25 seconds (3,456 blocks per day) and sets the block subsidy to 0.52083333 ZEC. Of each subsidy, 80% goes to the miner (~0.4167 ZEC), 12% to a coinholder-controlled fund, and 8% to Zcash Community Grants. Daily issuance remains roughly the same as before NU7 because blocks arrive three times as often. The halving interval is 5,040,000 blocks. See [Zcash Monetary Policy](/zcash-tech/zcash-monetary-policy) for the full schedule.
 
 For a miner this means blocks and pool shares arrive more often, with a smaller reward each. Your expected share of the daily reward still depends on your hashrate compared with the whole network.
+
+MineZEC's [mining explanation](https://minezec.org/how-it-works/) also describes the post-NU7 fee allocation: 40% of transaction fees go to miners and 60% to the Network Sustainability Mechanism reserve. Expected solo blocks per day can be approximated as `(your hashrate / network hashrate) × 3,456`, assuming continuous operation. Actual results vary.
 
 ## Requirements
 
@@ -55,6 +71,7 @@ For a miner this means blocks and pool shares arrive more often, with a smaller 
 - Current full-size Equihash ASICs typically require a dedicated 200–240 V circuit (similar to a dryer outlet). Plan for continuous load and proper electrical installation.
 - These machines are loud (~75 dB) and produce significant heat. Suitable for dedicated spaces such as a garage, workshop, or outdoors. Heat can be reused for space heating in cooler months.
 - Buy from reputable sources. Emerging smaller/lower-power home units are in development; verify specifications before purchase.
+- Compare energy efficiency in J/kSol. MineZEC lists the Z15 Pro at approximately 3.31 J/kSol; older models may be viable with inexpensive electricity. See the [MineZec hardware selection guide](https://minezec.org/guide/)
 
 **GPU Mining (hobby / testing only):**
 
@@ -104,7 +121,7 @@ For a miner this means blocks and pool shares arrive more often, with a smaller 
 1. Install GPUs in your PC and update drivers (NVIDIA: GeForce Experience; AMD: Radeon Software).
 2. Overclock if experienced (use MSI Afterburner for stability; aim for +100-200 core clock, -500 memory for efficiency).
 
-> **Warning:** Ensure proper ventilation. Mining generates substantial heat. Start small to test.
+> **Warning:** Ensure proper ventilation. Mining generates substantial heat. Start small to test. Have a qualified electrician size the dedicated circuit for continuous operation under local electrical rules; see the [MineZEC power and cooling checklist](https://minezec.org/guide/)
 
 ### Step 3: Choose and Join a Mining Pool
 
@@ -139,6 +156,8 @@ For a privacy-oriented directory that lists no-account / KYC-free pools first (i
    - Username: `YOUR_WALLET_ADDRESS.WORKER_NAME`
    - Password: `x` (or as specified by the pool)
 4. Save and reboot the miner.
+
+The [MineZec explanation guide](https://minezec.org/guide/) also describes configuring backup pool endpoints and giving each ASIC a distinct worker name. Confirm address compatibility, worker syntax, and failover settings before saving.
 
 **For GPUs (example: lolMiner):**
 
