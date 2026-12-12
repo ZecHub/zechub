@@ -424,3 +424,7 @@ ZecHub's
 # full-ha window (2026-12-05): lowercase variant of protected "Zcash Payment"
 Zcash payment
 Zcash payments
+
+# Place name in the probate example on Zcash_Use_Cases/Plan_A_ZEC_Inheritance.md
+# ("England and Wales"); translations should use the local name. 2026-11-27.
+England
