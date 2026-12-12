@@ -16,6 +16,8 @@ The Global Ambassador Program identifies community members who make high-quality
 
 Ambassadors have creative freedom over the activities they plan, enabling them to tailor outreach to their local context.
 
+For ready-to-adapt workshop agendas, facilitator prompts, and privacy-first session materials, see the [Zcash Builder Activation Kit](/zcash-community/zcash-builder-activation-kit).
+
 ## Active Ambassador Communities (2026)
 
 | Region | Community | Key Activity |

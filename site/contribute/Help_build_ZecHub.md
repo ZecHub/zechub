@@ -6,6 +6,8 @@
 
 If you're a member of the Zcash community, and want to contribute to building ZecHub, there are a few things that are super helpful.
 
+Planning an educational workshop or builder session? Start with the [Zcash Builder Activation Kit](/zcash-community/zcash-builder-activation-kit) for adaptable agendas, safety guidance, and facilitator resources.
+
 Curate links for the newsletter and add them to the newsletter's GitHub page: -> [Click here for instructions](https://github.com/ZecHub/zechub/blob/main/site/contribute/ZecWeekly_Newsletter.md)
 
 Fact check the wiki docs, suggest edits, and propose new pages in GitHub

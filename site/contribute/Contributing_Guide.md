@@ -42,6 +42,8 @@ ZecHub is a community driven project that aims to provide support and resources 
 
 These are the types of contribution that ZecHub currently accepts:
 
+Community hosts can use the [Zcash Builder Activation Kit](/zcash-community/zcash-builder-activation-kit) for education-first workshop agendas and safe, optional builder activities.
+
 ### How rewards are set
 
 Tips are paid in shielded ZEC. The ZEC numbers that used to sit in the headings below were historical snapshots at an older ZEC/USD rate. Do not treat them as current rates.
