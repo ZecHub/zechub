@@ -8,6 +8,8 @@ This page is a cookbook for talking to a running Zcash full node over JSON-RPC a
 
 For how to bring the post-`zcashd` stack up (Zebra + Zallet, optional Zaino, ports, volumes, two-phase boot), use the [Z3 Stack](/zcash-tech/z3-stack) page and the [Z3 repository](https://github.com/ZcashFoundation/z3). For consensus-node background, see [Full Nodes](/zcash-tech/full-nodes) and [Zebra Full Node](/zcash-tech/zebra-full-node).
 
+> **Mainnet, December 2026: Z3's default image pins predate NU7.** Z3's `docker-compose.yml` was last changed in August 2026 and still pins `zfnd/zebra:6.2.3` and `zodlinc/zallet:v0.1.0-beta.1`. [NU7](/zcash-tech/nu7) activated on Mainnet at block 3,543,405 on 6 November 2026. Zebra releases before 7.0.0 do not have that activation height, so they cannot follow Mainnet past it. Before you run the Mainnet commands below, set `Z3_ZEBRA_IMAGE` to the newest [Zebra release](https://github.com/ZcashFoundation/zebra/releases). Each Zebra release halts on Mainnet at its end-of-support height, a few days to a few weeks after it ships, so upgrade Zebra whenever a new release comes out. Zallet follows NU7 from v0.1.0-beta.4, which also removed the `zallet-zaino` binary that Z3 starts. See [Z3 Stack](/zcash-tech/z3-stack) and [Zallet](/zcash-tech/zallet) before you change the wallet image.
+
 `zcashd` reached end of life on 18 July 2026. New operator work should target Zebra (or [Zakura](/zcash-tech/zakura-node)) plus a wallet/indexer, not `zcashd`.
 
 ---
@@ -84,7 +86,7 @@ Validation and indexing are different jobs.
 
 ### Zaino (what Z3 ships)
 
-Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container; it embeds Zaino libraries and talks to Zebra over JSON-RPC. Start standalone Zaino when you want external light wallets, explorers, or faucets:
+Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container. The beta.1 Zallet that Z3 pins embeds Zaino libraries and talks to Zebra over JSON-RPC; since v0.1.0-beta.4, Zallet reads Zebra's state directly instead. Start standalone Zaino when you want external light wallets, explorers, or faucets:
 
 ```bash
 docker compose --env-file .env.mainnet --profile indexer up -d
@@ -160,4 +162,4 @@ Zaino gRPC is plaintext h2c on all networks. Terminate TLS at a reverse proxy if
 * [Zallet Book](https://zcash.github.io/zallet/)
 * [Ztreamer](https://github.com/zcashlabs/ztreamer)
 
-**Last updated:** September 2026
+**Last updated:** December 2026
