@@ -242,6 +242,7 @@ guides/Zcash_Js.md
 guides/Zcash_NixOS.md
 guides/Zcash_Node_RPC_and_Indexing.md
 guides/Zcash_Stack.md
+guides/Zecstack.md
 guides/Zenith_Installation.md
 guides/Zero-Knowledge_vs_Decoys.md
 guides/Zgo_Payment_Processor.md

@@ -98,6 +98,8 @@ fastz.cash runs regional edge servers (currently Frankfurt, London, Virginia, Or
 
 Status and closest endpoint: [status.fastz.cash](https://status.fastz.cash).
 
+To run ztreamer yourself, Zcash Labs publishes a Helm chart for Kubernetes: see [zecstack](/guides/zecstack).
+
 **Privacy note:** fastz.cash also runs Valar Group’s wallet-pir service. Vizor users can use it today for private sync queries that reduce the metadata the server learns about which notes or ranges are being requested. This is an additional privacy layer on top of the usual light-wallet threat model described above; it does not replace Tor or the choice of operator.
 
 ztreamer is open source and can be run independently (embedded Zakura node or remote mode). Like lightwalletd and Zaino, it serves the light-wallet protocol over gRPC. It is under active development and is positioned both as production infrastructure and as a proving ground for future light-wallet protocol improvements.
