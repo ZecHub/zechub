@@ -304,6 +304,22 @@ test("a 24-hour time localised as a 12-hour one, and back, is not a number chang
   ]) assert.deepEqual(compare("The call starts at 19:00 UTC.\n", tr, { locale: loc }), [], loc);
 });
 
+test("12-hour clocks with seconds reconcile with equivalent 24-hour clocks", () => {
+  for (const [en, tr] of [
+    ["19:04:30", "7:04:30 PM"],
+    ["12:04:30 p. m.", "12:04:30"],
+    ["00:04:30", "12:04:30 AM"],
+  ]) {
+    assert.deepEqual(compare(`The call starts at ${en} UTC.\n`, `The call starts at ${tr} UTC.\n`), []);
+  }
+});
+
+test("12-hour clocks preserve changed seconds", () => {
+  const findings = errors("The call starts at 19:04:30 UTC.\n", "The call starts at 7:04:40 PM UTC.\n");
+  assert.ok(values(findings).includes("number-missing:30"));
+  assert.ok(values(findings).includes("number-added:40"));
+});
+
 test("a wrong 12/24-hour conversion still fails", () => {
   assert.ok(values(errors("The call starts at 19:00 UTC.\n", "The call starts at 9 PM UTC.\n")).includes("number-missing:19"));
   assert.ok(values(errors("The call starts at 7 PM UTC.\n", "Der Call beginnt um 21:00 UTC.\n")).includes("number-added:21"));
