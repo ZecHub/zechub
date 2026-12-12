@@ -109,7 +109,7 @@
 - Source Code: https://github.com/cake-tech/cake_wallet
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial | Hardware | Ledger | Trezor
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
 - NU7: Compatible
@@ -214,7 +214,7 @@
 - Source Code: https://github.com/anoma/zillions
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Trezor | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: Multi Account | Payment Request | Pool Transfer | Shielded Memo
 - NU7: Compatible
