@@ -45,7 +45,7 @@
 - Operating System: Android | iOS | Windows | Linux | macOS
 - Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
-- Features: Address Book | Financial Insights | Batch Payments | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support
+- Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support
 - Nym Mixnet: Supported
 - NU7: Compatible
 - Source: Open Source
@@ -100,6 +100,7 @@
 - Features: Address Rotation | Batch Payments | Encrypted Backup | Multisig - FROST | Multi Account | Offline Signing | Shielded Memo | Testnet Support | Tor Support | Voting
 - Nym Mixnet: Supported
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -153,6 +154,7 @@
 - Features: RPC Interface | Shielded Memo | Testnet Support
 - Stage: Beta
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -344,6 +346,7 @@
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Gift Cards | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support | Voting
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -424,6 +427,7 @@
 - Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export
 - Nym Mixnet: Supported
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 - Stage: Beta
 
@@ -491,6 +495,7 @@
 - Features: Address Book | Automatic Shielding | Cross-Chain Bridge | DApp Connections | Encrypted Backup | Fiat Off-ramp | Multi Account | Multi Coin | Shielded Memo | Shielded Transactions | Shielded USDC | Swaps | Multisig - FROST | Messenger | NEAR Intents | Offline Signing | Payment Request | Pool Transfer | QR Payments | Reproducible Build | TEX Address | Testnet Support | Voting
 - Nym Mixnet: Supported
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -615,5 +620,17 @@
  - Features: Self-Custodial | Multi-Chain | Decentralized Exchange (DEX) | Cross-Chain Swaps | ZEC Support | Shielded Transactions
  - NU7: Not Verified
  - Source: Open Source
+
+---
+
+## [Atomic Wallet](https://atomicwallet.io/)
+![logo](/content-images/wallets/atomic.webp "Atomic Wallet")
+- Devices: Mobile | Desktop
+- Operating System: Android | iOS | Windows | Linux | macOS
+- Wallet Support: Seed Phrase | Self-Custodial
+- Pools: Transparent
+- Features: Multi Coin | Swaps
+- NU7: Compatible
+- Source: Closed Source
 
 ---
