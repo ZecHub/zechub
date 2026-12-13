@@ -307,6 +307,8 @@ test("a 24-hour time localised as a 12-hour one, and back, is not a number chang
 test("12-hour clocks with seconds reconcile with equivalent 24-hour clocks", () => {
   for (const [en, tr] of [
     ["19:04:30", "7:04:30 PM"],
+    ["19:04:30", "午後7:04:30"],
+    ["00:04:30", "午前12：04：30"],
     ["12:04:30 p. m.", "12:04:30"],
     ["00:04:30", "12:04:30 AM"],
   ]) {
