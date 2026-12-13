@@ -1,79 +1,109 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/What_a_Block_Explorer_Can_See.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojúewé"/>
 </a>
 
-# Ohun ti oluwadi bulọọki le rii lori Zcash
+# Ohun tí olùwádìí búlọ́ọ̀kù lè rí lórí Zcash
 
-## TL;DR
+> Olùwádìí búlọ́ọ̀kù máa ń fi apá gbangba ti chain hàn. Lórí Zcash, èyí ni ìṣe gbangba àti àwọn ààlà àwọn Púùlù tí a dáàbò bò, kì í ṣe ohun tó ń ṣẹlẹ̀ nínú wọn.
 
-- Lórí Bitcoin, olùṣàwárí bulọ́ọ̀kì kan ń fi ohun gbogbo hàn: olùránṣẹ́, olùgbà, àti iye.
-- Lórí Zcash, ìyẹn jẹ́ òótọ́ fún iṣẹ́ àdírẹ́sì tí ó ṣe kedere nìkan.
-- Olùṣàwárí lè rí owó tó ń wọlé àti tó ń jáde nínú adágún tó ní ààbò, àmọ́ kì í ṣe ohun tó ń ṣẹlẹ̀ nínú rẹ̀.
-- Àwọn ìṣòwò tí a dáàbò bo pátápátá (sí z sí z) kò fi olùránṣẹ́ kankan hàn, kò sí olùgbà, bẹ́ẹ̀ ni kò sí iye owó kankan.
-- Iye "oṣuwọn aabo" gbogbo eniyan jẹ ilẹ, nitori pe iṣẹ ikọkọ patapata ko ṣee ri lati ita.
+## Ní ṣókí
 
----
+- Lórí Bitcoin, olùwádìí búlọ́ọ̀kù máa ń fi ohun gbogbo hàn: olùránṣẹ́, olùgbà àti iye owó.
+- Lórí Zcash, èyí kan ìṣe gbangba nìkan.
+- Olùwádìí lè rí iye owó tí ń wọ inú Púùlù tí a dáàbò bò tí ó sì ń jáde lára rẹ̀, ṣùgbọ́n kò lè rí ohun tó ń ṣẹlẹ̀ nínú rẹ̀.
+- Ìṣípò Owó tí a dáàbò bò pátápátá kì í ṣí olùránṣẹ́, olùgbà tàbí iye owó payá.
+- Àwòrán “ìpín tí a dáàbò bò” èyíkéyìí tí ó wà ní gbangba kéré ju iye gidi lọ, nítorí ìṣe àṣírí pátápátá kò ṣeé rí láti òde.
 
-## Awọn oriṣi adirẹsi meji
+## Irú Àdírẹ́sì Kírípítò
 
-Zcash ní irú àdírẹ́sì méjì.
+Zcash ní àwọn Àdírẹ́sì Kírípítò gbangba àti àwọn Àdírẹ́sì Kírípítò tí a dáàbò bò, ọ̀pọ̀ Àpò Owó sì ti ń fúnni ní Àdírẹ́sì Kírípítò kan ṣoṣo tó bo àwọn méjèèjì.
 
-Àdírẹ́sì **tí ó ṣe kedere** bẹ̀rẹ̀ pẹ̀lú `t` ó sì ń ṣiṣẹ́ bí àdírẹ́sì Bitcoin. Àwọn ìwọ̀n àti ìsanwó jẹ́ ti gbogbo ènìyàn.
+- **Àwọn Àdírẹ́sì Kírípítò gbangba** bẹ̀rẹ̀ pẹ̀lú `t`, wọ́n sì ń ṣiṣẹ́ bí àwọn Àdírẹ́sì Kírípítò Bitcoin. Ìwọ̀ntúnwọ̀nsì àti Ìsanwó jẹ́ ohun gbogbo ènìyàn lè rí.
+- **Àwọn Àdírẹ́sì Kírípítò ìṣọ̀kan** bẹ̀rẹ̀ pẹ̀lú `u1` ([ZIP 316](https://zips.z.cash/zip-0316)). Àdírẹ́sì Kírípítò ìṣọ̀kan kan lè ní ọ̀pọ̀ olùgbà, títí kan àwọn tí a dáàbò bò, Àpò Owó sì máa ń yan èyí tó dára jù. Àtúnṣe àkọ́kọ́ ti ZIP 316 yóò yí àwọn ìpele ìbẹ̀rẹ̀ padà, nítorí náà ṣàyẹ̀wò ZIP bí o bá gbẹ́kẹ̀ lé wọn.
+- **Àwọn Àdírẹ́sì Kírípítò àtijọ́ tí a dáàbò bò** bẹ̀rẹ̀ pẹ̀lú `zs` (Sapling) tàbí `zc` (Sprout). Nẹ́tíwọ́ọ̀kì lè fìdí rẹ̀ múlẹ̀ pé Ìsanwó tí a dáàbò bò bófin mu láì ṣí olùránṣẹ́, olùgbà tàbí iye owó payá.
 
-Àdírẹ́sì **tí a fi ààbò pamọ́** bẹ̀rẹ̀ pẹ̀lú `z` a sì dáàbò bò ó pẹ̀lú ẹ̀rí àìmọ̀. Nẹ́tíwọ́ọ̀kì náà le jẹ́rìí sí i pé ìsanwó tí a dáàbò bò wúlò láìsí ṣíṣí olùránṣẹ́, olùgbà, tàbí iye owó náà payá.
+## Ohun tí olùwádìí ń rí, ní ìbámu pẹ̀lú irú Ìṣípò Owó
 
-Nítorí pé oríṣi méjì ló wà, iye lè gbéra ní ọ̀nà mẹ́rin: àṣírí sí àṣírí (t sí t), àṣírí sí àṣírí (t sí z, tí a ń pè ní àṣírí), àṣírí sí àṣírí (z sí t, tí a ń pè ní deshielding), àti àṣírí sí àṣírí (z sí z, àṣírí pátápátá).
+| Ìṣípò Owó | Olùránṣẹ́ | Olùgbà | Iye owó |
+|---|---|---|---|
+| Gbangba sí gbangba | Ó hàn | Ó hàn | Ó hàn |
+| Gbangba sí èyí tí a dáàbò bò (ìbòòji) | Ó hàn | Ó fara sin | Ó hàn |
+| Èyí tí a dáàbò bò sí gbangba (yíyọ kúrò nínú ààbò) | Ó fara sin | Ó hàn | Ó hàn |
+| Èyí tí a dáàbò bò sí èyí tí a dáàbò bò | Ó fara sin | Ó fara sin | Ó fara sin |
+| Láàárín Púùlù méjì tí a dáàbò bò | Ó fara sin | Ó fara sin | Ó hàn |
 
-## Ohun tí olùṣàwárí lè rí
+Nínú gbogbo ìlà, àwọn kúlẹ̀kúlẹ̀ mìíràn ṣì wà ní gbangba: ìgbà tí a ti ṣe Ìṣípò Owó náà ní mining, bí ó ṣe tóbi tó, Owó Nẹ́tíwọ́ọ̀kì rẹ̀ àti iye àwọn ohun tí ó lò láti fi bẹ̀rẹ̀, àwọn ohun tí ó jáde tàbí àwọn ìgbésẹ̀ tí a dáàbò bò.
 
-Olùwádìí gbogbogbò bíi [ZecBlock](https://zecblock.com/) le ka ni kedere:
+Àpapọ̀ ZEC tó wà nínú Púùlù kọ̀ọ̀kan tí a dáàbò bò tún wà ní gbangba, nítorí náà Nẹ́tíwọ́ọ̀kì lè fi hàn pé a kò dá owó sílẹ̀ láti inú òfo.
 
-- Ìsanwó èyíkéyìí tí ó ṣe kedere (t sí t), láti òpin dé òpin.
-- Owó tí ó ń wọ inú adágún tí a dáàbò bò (ẹ̀gbẹ́ tí ó hàn gbangba àti iye náà).
-- Owo ti o n fi adagun ti a daabo bo silẹ (ẹgbẹ ti o han gbangba ati iye naa).
-- Iye gbogbo ZEC ti o waye ni adagun-odo aabo kọọkan, eyiti o jẹ gbangba ki nẹtiwọọki le fihan pe ko si awọn owó ti a ṣẹda lati ohunkohun.
+## Ọ̀pọ̀ Púùlù, ààlà kan
 
-Ní kúkúrú, a lè rí àwọn etí adágún tí a dáàbò bò. O lè wo iye tí ó ń wọlé àti tí ó ń jáde.
+Zcash ní Púùlù mẹ́rin tí a dáàbò bò: Sprout, Sapling, Orchard àti Ironwood. Ironwood bẹ̀rẹ̀ sí í ṣiṣẹ́ ní July 28, 2026, Orchard sì ti jẹ́ fún lílo owó jáde nìkan láti ìgbà náà, nítorí náà owó tuntun tí a dáàbò bò ń lọ sínú Ironwood. Orchard kò gba Ìsanwó mọ́, owó tó wà níbẹ̀ sì máa dúró títí o fi gbé e lọ, láìsí àkókò àkókò. Wo [Ironwood](/zcash-tech/ironwood).
+
+Gbigbe iye owó láti Púùlù kan sí òmíràn máa ń kọjá turnstile, iye owó tó kọjá náà sì wà ní gbangba. Olùránṣẹ́, olùgbà àti àwọn Àdírẹ́sì Kírípítò ṣì fara sin. Ìdí nìyẹn tí olùwádìí fi lè fi owó tó ń jáde láti Orchard lọ sí Ironwood hàn nígbà ìṣíkiri. Wo [The Turnstile](/zcash-tech/the-turnstile).
 
 ## Ohun tí olùwádìí kò lè rí
 
-Olùwádìí gbogbogbòò kò le kà:
+- Olùránṣẹ́, olùgbà àti iye owó ti Ìṣípò Owó tí a dáàbò bò pátápátá.
+- Ìwọ̀ntúnwọ̀nsì ti Àdírẹ́sì Kírípítò kan pàtó tí a dáàbò bò.
+- Ohun tó ń ṣẹlẹ̀ sí owó lẹ́yìn tí ó bá ti wọ inú Púùlù kan.
 
-- Àwọn ìṣòwò tí a dáàbò bo pátápátá (sí z sí z). Olùránṣẹ́, olùgbà, àti iye náà dúró ní ìpamọ́.
-- Olùránṣẹ́ tàbí olùgbà lẹ́yìn ìsanwó èyíkéyìí tí a dáàbò bò.
-- Ìwọ̀ntúnwọ̀nsì àdírẹ́sì tí a fi ààbò pamọ́ fún ẹnìkọ̀ọ̀kan.
-- Ohun ti o ṣẹlẹ si awọn owo ni kete ti wọn ba wa ninu adagun-odo naa.
+Bí o bá béèrè fún dátà aise, àwọn pápá olùránṣẹ́ àti olùgbà tí a dáàbò bò máa padà wá ní òfo. Kì í ṣe pé olùwádìí ń fi wọ́n pamọ́ nítorí ìfẹ́ tirẹ̀: wọn kò sí lórí chain rí ní ọ̀nà tí a lè kà. A ti fi dátà náà ṣàmìpamọ́, ẹni tó ní [viewing key](/zcash-tech/viewing-keys) tó yẹ nìkan ló lè kà á.
 
-Beere awọn data aise ati awọn aaye ti o ni aabo fun oluranṣẹ ati olugba pada wa ni ofo. Oluwakiri ko fi eyi pamọ nipasẹ yiyan. Ko si lori ẹwọn gbogbogbo rara ni fọọmu ti o ṣee ka. A fi alaye naa pamọ, ati pe ẹnikan ti o ni bọtini wiwo to tọ nikan ni o le ka.
+Ìyàtọ̀ kan wà tó yẹ kí o mọ̀. Àwọn miner lè gba èrè búlọ́ọ̀kù wọn sí Àdírẹ́sì Kírípítò tí a dáàbò bò, ṣùgbọ́n àwọn àbájáde coinbase wọ̀nyẹn wà ní gbangba ([ZIP 213](https://zips.z.cash/zip-0213)): wọ́n ń lo kọ́kọ́rọ́ tí a ti ṣètò tẹ́lẹ̀ tó ń ṣí Àdírẹ́sì Kírípítò àti iye owó payá. Àdírẹ́sì Kírípítò tí a dáàbò bò kò sọ èrè mining di àṣírí.
 
-## Idi ti o fi ṣe pataki
+## Ìdí tí ó fi ṣe pàtàkì
 
-**Ìpamọ́ rẹ wá láti inú ìkọ̀kọ̀, kìí ṣe láti inú ìgbẹ́kẹ̀lé ilé-iṣẹ́ kan.** Olùpèsè dátà kò lè wo inú ìṣòwò ààbò kódà bí ó bá fẹ́ bẹ́ẹ̀.
+**Àṣírí rẹ wá láti inú ìmọ̀-ẹ̀rọ kíríptógíràfì, kì í ṣe láti inú gbígbẹ́kẹ̀ lé ilé-iṣẹ́ kan.** Olùpèsè dátà kò lè wo inú Ìṣípò Owó tí a dáàbò bò, kódà bí ó bá fẹ́ ṣe bẹ́ẹ̀.
 
-**Àwọn nọ́mbà ìdáàbòbò gbogbogbòò kò ka ìpamọ́.** Àwọn olùwádìí lè wọn ohun tí ó kọjá ààlà gbogbogbòò nìkan, nítorí náà iye gidi ìgbòkègbodò ìkọ̀kọ̀ ni ó kéré tán ohun tí wọ́n ròyìn, àti jù bẹ́ẹ̀ lọ.
+**Àwọn nọ́ńbà ìpín tí a dáàbò bò tí ó wà ní gbangba kò ka gbogbo Àṣírí.** Àwọn olùṣèwádìí lè wọn ohun tó kọjá ààlà gbangba nìkan, nítorí náà wọn kò lè ka ìṣe tí a dáàbò bò pátápátá láti òde.
 
-**Adágún omi tó tóbi tó sì ní ààbò ń dáàbò bo gbogbo ènìyàn.** Bí àwọn ènìyàn tó ń lo àdírẹ́sì ààbò bá ṣe pọ̀ tó, bẹ́ẹ̀ náà ni àwùjọ tó ń san owó ìpamọ́ kan ṣoṣo yóò ṣe pọ̀ sí i. Lílo àdírẹ́sì ààbò ń dáàbò bo ìwọ àti gbogbo àwọn mìíràn tó wà nínú adágún náà.
+**Púùlù tí a dáàbò bò tóbi sí i ń dáàbò bo gbogbo ènìyàn.** Bí àwọn ènìyàn ṣe ń lo àwọn Àdírẹ́sì Kírípítò tí a dáàbò bò sí i, bẹ́ẹ̀ ni ogunlọ́gọ̀ tí Ìsanwó àṣírí ẹnìkọ̀ọ̀kan fara sin nínú rẹ̀ ṣe ń tóbi sí i.
 
-## Fi sí ìṣe
+## Fi í sílò
 
-- Lo àpò owó tí ó bá jẹ́ àdírẹ́sì ààbò, bíi [ZODL](https://zodl.com) or [Zingo!](https://www.zingolabs.org/).
-- Nígbà tí o bá gba ZEC ní àdírẹ́sì tí ó ṣe kedere, gbé e sí àdírẹ́sì tí a dáàbò bò kí o tó ná an.
-- Sanwó sí àwọn àdírẹ́sì ààbò níbikíbi tí o bá ti lè ṣe é. Gbogbo ìsanwó tí ó ṣe kedere ni a máa ń san ní gbangba pátápátá; èyí tí a dáàbò bò kì í ṣe bẹ́ẹ̀.
+- Lo Àpò Owó tó máa ń yan àwọn Àdírẹ́sì Kírípítò tí a dáàbò bò láìyípadà, bíi [ZODL](https://zodl.com) tàbí [Zingo!](https://www.zingolabs.org/). Wo [Àwọn Àpò Owó](/using-zcash/wallets) fún ìtìlẹ́yìn tó wà lọ́wọ́lọ́wọ́.
+- Nígbà tí o bá gba ZEC sí Àdírẹ́sì Kírípítò gbangba, gbé e sínú Àdírẹ́sì Kírípítò tí a dáàbò bò kí o tó ná á.
+- Sanwó sí àwọn Àdírẹ́sì Kírípítò tí a dáàbò bò níbi tí o bá ti lè ṣe é. Gbogbo Ìsanwó gbangba máa ń hàn sí gbogbo ènìyàn, ṣùgbọ́n ti a dáàbò bò kì í ṣe bẹ́ẹ̀.
+- Rántí pé ìbòòji àti yíyọ kúrò nínú ààbò máa ń fi iye owó hàn.
 
-## Àwọn ohun àlùmọ́nì
+## Àwọn ìbéèrè tí a sábà máa ń béèrè
 
-- [Zcash: awọn iṣeduro ikọkọ ati aabo](https://z.cash/support/security/privacy-security-recommendations/)
-- [A shielded ecosystem (Electric Coin Company)](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
-- [Báwo ni ìmọ̀ ẹ̀rọ Zcash ṣe ń ṣiṣẹ́](https://z.cash/technology/)
+<FaqItem q="Ṣé olùwádìí búlọ́ọ̀kù lè rí ìwọ̀ntúnwọ̀nsì mi?">
+
+Fún àwọn Àdírẹ́sì Kírípítò gbangba nìkan. Ní ti owó tí a dáàbò bò, olùwádìí máa ń rí àpapọ̀ Púùlù, kì í ṣe ìwọ̀ntúnwọ̀nsì Àdírẹ́sì Kírípítò èyíkéyìí.
+
+</FaqItem>
+
+<FaqItem q="Bí mo bá dáàbò bo ZEC, ṣé ẹnikẹ́ni lè mọ̀ pé mo ṣe bẹ́ẹ̀?">
+
+Bẹ́ẹ̀ ni. Apá gbangba ti Ìṣípò Owó ìbòòji àti iye owó rẹ̀ wà ní gbangba. Ohun tó ṣẹlẹ̀ lẹ́yìn náà nínú Púùlù kò sí ní gbangba.
+
+</FaqItem>
+
+<FaqItem q="Ṣé ẹnìkan lè ka àwọn Ìṣípò Owó mi tí a dáàbò bò pẹ̀lú Àdírẹ́sì Kírípítò mi?">
+
+Rárá. Àdírẹ́sì Kírípítò kan jẹ́ kí àwọn ènìyàn fi ránṣẹ́ sí ọ nìkan. Láti ka ìtàn rẹ, a nílò viewing key, ìwọ ló sì ń pinnu bóyá o fẹ́ pín in.
+
+</FaqItem>
+
+<FaqItem q="Kí ló dé tí àwọn ìṣirò tí a dáàbò bò fi dà bí ẹni pé wọn kéré?">
+
+Àwọn olùwádìí lè ka ohun tó kọjá ààlà gbangba nìkan, nítorí náà wọn kì í ka gbogbo ìṣe tí a dáàbò bò pátápátá.
+
+</FaqItem>
+
+## Àwọn ohun èlò
+
+- [Zcash: Àṣírí àti àwọn ìmọ̀ràn ààbò](https://z.cash/support/security/privacy-security-recommendations/)
+- [Àyíká kan tí a dáàbò bò (Electric Coin Company)](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+- [Bí ìmọ̀-ẹ̀rọ Zcash ṣe ń ṣiṣẹ́](https://z.cash/technology/)
 - [ZecBlock](https://zecblock.com/)
 
-## Àwọn ojú ìwé tó jọra
+## Àwọn ojúewé tó jọ mọ́ ọn
 
-- [Àwọn ìpìlẹ̀ Zcash](/start-here/what-is-zec-and-zcash)
-- [Àwọn Àpò Ìpamọ́](/using-zcash/wallets)
-- [Àwọn adágún adágún tí a dáàbò bò](/using-zcash/shielded-pools)
+- [Zcash àwọn ìpìlẹ̀](/start-here/what-is-zec-and-zcash)
+- [Àwọn Púùlù tí a dáàbò bò](/using-zcash/shielded-pools)
+- [Àwọn Kọ́kọ́rọ́ Wiwo](/zcash-tech/viewing-keys)
+- [The Turnstile](/zcash-tech/the-turnstile)
 - [zk-SNARKs](/zcash-tech/zk-snarks)
-
----
-
-*Tí o bá fẹ́ fi kún tàbí dábàá àwọn àtúnṣe sí ojú ìwé wiki yìí, jọ̀wọ́ lọ sí [Ibi ipamọ ZecHub GitHub](https://github.com/ZecHub/zechub) kí o sì fi ìbéèrè ìfàsẹ́yìn ránṣẹ́.

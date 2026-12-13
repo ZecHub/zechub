@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> Zcash ile Serbest Çalışanlar İçin Gizlilik Kurulumu
+# Zcash ile Serbest Çalışanlar İçin Gizlilik Ayarları
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Başlangıç - 6 dakika
-</span>
+<span>Başlangıç - 6 dk</span>
 
-## Kısaca
+Gelirinizi, müşteri listenizi veya ödeme geçmişinizi açıklamadan ZEC ile ödeme alın. Şeffaf blokzincirde (transparent blockchain), adresinizi öğrenen herkes bu 3 bilgiyi de görebilir. Korumalı (shielded) ödemelerde, ayrıntıları yalnızca siz ve ödemeyi yapan kişi görür.
 
-- Ödemeleri korumalı adresler üzerinden alın
-- Her müşteri için ayrı kimlikler kullanın (gerekirse)
-- Dahili takip için memo kullanın
-- Gelirinizi gizli tutun
+Bu kılavuz, kripto para ile ödeme alan ve mali durumunu gizli tutmak isteyen serbest çalışanlar, yükleniciler ve uzaktan çalışanlar içindir.
 
+## Kripto ile fatura kestiğinizde gizlilik neden önemlidir?
 
-<br/>
+Herkese açık bir adres, açık bir kayıt defteri gibidir. Bir müşteri, rakip veya yabancı; ne kadar kazandığınızı, hangi müşterilerin size ödeme yaptığını ve ne sıklıkta ödeme aldığınızı görebilir. Bu, ücretler üzerinde pazarlık yaparken konumunuzu zayıflatır ve profesyonel yaşamınızı cüzdan geçmişinizle ilişkilendirir.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Bu kimler için?
+Korumalı Zcash payments; göndericiyi, alıcıyı ve tutarı gizler, böylece her müşteri yalnızca yaptığı ödemeyi görür.
 
-- Serbest çalışanlar ve sözleşmeli çalışanlar
-- Kripto ile ödeme alan uzaktan çalışanlar
-- Gizliliğe önem veren profesyoneller
+## Gerekenler
 
-<br/>
+- Korumalı Zcash ve memo desteği olan bir cüzdan. [Cüzdan dizinine](/wallets) bakın.
+- Korumalı ve birleşik adresler hakkında temel bilgi. [Adres kılavuzunda](/using-zcash/unified-addresses) bu konu ele alınır.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Sorun
+## Nasıl ödeme alınır?
 
-Herkese açık kripto kullanan serbest çalışanlar şunları açığa çıkarır:
-- Gelirlerini
-- Müşterilerini
-- Finansal geçmişlerini
+### Adım 1: Korumalı bir alıcı adresi oluşturun
 
-Bu durum şunlara yol açabilir:
-- Pazarlık güçlerinin azalmasına
-- Gizlilik risklerine
-- İstenmeyen görünürlüğe
-  
+Korumalı bir alıcı içeren birleşik bir adres (unified address) oluşturun. Cüzdanınız aynı hesaptan birden fazla adres oluşturabiliyorsa her müşteri için bir adres oluşturun.
 
-<br/>
+### Adım 2: Adresi gizli bir şekilde paylaşın
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Neden Zcash?
+Adresi, faturanızda veya doğrudan mesajla müşterinize gönderin. Adınızı adresle ilişkilendirebilecekleri için portföyünüzde, sosyal medya profillerinizde veya herkese açık bir sohbette paylaşmayın.
 
-Zcash şunları yapmanızı sağlar:
-- Ödemeleri gizlilik içinde almanızı
-- Kazançlarınızı gizlemenizi
-- Müşteri ilişkilerinizi korumanızı
+### Adım 3: Tutar üzerinde anlaşın
 
-<br/>
+ZEC fiyatı değişebildiğinden, fatura kesmeden önce tutarı kesinleştirin. Her zamanki para biriminizdeki fiyat üzerinde anlaşın, faturaya fatura tarihindeki karşılık gelen ZEC tutarını yazın ve hangi kuru kullandığınızı belirtin.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Gerekenler
+### Adım 4: Ödemeleri memolarla takip edin
 
-- Memo desteği olan bir Zcash cüzdanı
-- Korumalı adresler hakkında temel bilgi
+Müşterinizden memo alanına fatura numarasını yazmasını isteyin. Memo Şifreleme ile korunur, bu nedenle onu yalnızca siz ve müşteri okuyabilirsiniz. Gönderici memo eklemek zorunda olmadığından ödemeleri müşteri adresi ve tutarıyla da eşleştirin.
 
+### Adım 5: Müşterileri birbirinden ayrı tutun
 
-<br/>
+Her müşteri için farklı bir adres kullanın. Bazı müşterilerin diğerleriyle ilişkilendirilmemesi gerekiyorsa onlara ayrı cüzdanlar verin. Böylece müşteriler birbirlerinden haberdar olmaz ve kayıtlarınız düzenli kalır.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Adım Adım Rehber
+### Adım 6: Kayıtlarınızı tutun
 
-### 1. Adım: Bir Ödeme Adresi Oluşturun
+Aldığınız ödemeler genellikle gelir sayılır ve ülkenizde bunlar üzerinden vergi borcunuz doğabilir. Her ödemenin tarihini, ZEC tutarını ve o zamanki değerini kaydedin. Bir görüntüleme anahtarı (viewing key), muhasebecinize gelen ödemelerinize salt okunur erişim sağlar ve fonlarınızı harcamasına izin vermez. Nasıl ayarlayacağınız için [Korumalı (shielded) ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) ile kayıt tutma bölümüne bakın.
 
-Korumalı (z) bir adres oluşturun.
+## Kaçınılması Gereken Yaygın Hatalar
 
-İsteğe bağlı olarak:
-- Farklı müşteriler için farklı adresler kullanın
+- **Şeffaf bir adrese ödeme almak.** Tutarlar ve geçmiş herkese açık hale gelir.
+- **Her müşteri için aynı adresi kullanmak.** Bu, müşterilerinizi birbirine bağlar ve ödemeleri ayırt etmeyi zorlaştırır.
+- **Adresinizi adınızın yanında paylaşmak.** Böylece herkes sizi bu adresle ilişkilendirebilir.
+- **Fatura referansını atlamak.** Bu olmadan ödemeleri tamamladığınız işle eşleştirmek zorlaşır.
+- **Kayıtlarınızı tutmayı unutmak.** Gizli olması, takipsiz olduğu anlamına gelmez; kayıtlarınızı yine de düzenli tutmanız gerekir.
 
-
-### 2. Adım: Adresi Müşterinizle Paylaşın
-
-z adresinizi doğrudan müşterinize gönderin.
-
-Şunlardan kaçının:
-- Gerekli değilse adresi herkese açık olarak paylaşmayın
-
-### 3. Adım: Takip İçin Memo Kullanın
-
-Ödeme alırken:
-- Müşterilerden bir memo eklemelerini isteyin (ör. fatura kimliği)
-
-Bu, şunları yapmanıza yardımcı olur:
-- Verileri herkese açık olarak açığa çıkarmadan ödemeleri takip etmek
-
-
-### 4. Adım: Kimlikleri Birbirinden Ayrı Tutun
-
-Gerekirse:
-- Her müşteri için ayrı cüzdanlar veya adresler kullanın
-- Kimlikleri birbirine bağlamaktan kaçının
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kaçınılması Gereken Yaygın Hatalar
-
-- Ödemeler için şeffaf adresler kullanmak  
-- Tüm müşterilerde aynı adresi yeniden kullanmak  
-- Cüzdanı kimliğinizle herkese açık biçimde ilişkilendirmek  
-- Ödemeleri takip etmemek (karışıklığa yol açabilir)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Sonuç
-
-Şunları yapabilirsiniz:
-- Ödemeleri gizlilik içinde almak
-- Gelir verilerinizi korumak
-- Mesleki esnekliğinizi sürdürmek
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> İlgili
+## İlgili
 
 - [Cüzdanlar](/wallets)
+- [Korumalı ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) ile kayıt tutma
+- [Zcash payment kimler görebilir?](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## İlerleme
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> İlerleme
+**8 adımdan 3. adım**
 
-**6 adımın 3.sü**
-
-Artık geliri gizlilik içinde nasıl alacağınızı biliyorsunuz.
-
-<br/>
+Artık gelirinizi gizli bir şekilde nasıl alacağınızı biliyorsunuz.
 
 ## Sonraki Adım
 
-- [Bir Satıcı Olarak Ödeme Kabul Edin](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
+- [Bir Satıcı Olarak Ödeme Kabul Etme](/zcash-use-cases/accept-payments-as-a-merchant)

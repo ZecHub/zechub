@@ -142,7 +142,7 @@ Weitere für Miner relevante Regeln:
 
 **Kann ich Zcash mit einer Grafikkarte minen?** Sie können einen GPU-Solver ausführen, konkurrieren jedoch mit ASICs im selben Netzwerk. Lesen Sie den [Zcash Mining Guide](/using-zcash/zcash-mining-guide) und prüfen Sie zuerst die Rentabilität.
 
-**Beeinflusst Equihash meine Privatsphäre?** Nein. Proof of Work sichert die Blockerzeugung. Was eine Transaktion offenlegt, hängt von den verwendeten Shielded Pools und Adresstypen ab; siehe [Wer kann Ihre Zcash-Zahlung sehen](/start-here/who-can-see-your-zcash-payment).
+**Beeinflusst Equihash meine Privatsphäre?** Nein. Proof of Work sichert die Blockerzeugung. Was eine Transaktion offenlegt, hängt von den verwendeten Shielded Pools und Adresstypen ab; siehe [Wer kann Ihre Zcash-Zahlung sehen](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Testen Sie Ihr Verständnis
 

@@ -85,13 +85,13 @@ Nukula ɖesiaɖe ɖoa dɔwɔwɔ sue aɖewo siwo wòwu nu siwo woɖo ŋu la si wo
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool Logo" width="200" height="100"/>
 </a>
 
-- Website: [Antpool](https://v3.antpool.com/home)
+- Website: [AntPool](https://v3.antpool.com/home)
 - Fetuwo Ƒe ɣaɣla: Ao
 - Gaƒuƒoƒo Ƒe Nɔnɔme: Share ɖesiaɖe ta fe
 - Gaƒuƒoƒo ƒe adzɔ: 3%
@@ -161,6 +161,16 @@ Nukula ɖesiaɖe ɖoa dɔwɔwɔ sue aɖewo siwo wòwu nu siwo woɖo ŋu la si wo
 - Gaƒuƒoƒo Ƒe Nɔnɔme: Share N mamlɛtɔwo ta fe (PPLNS)
 - Gaƒuƒoƒo ƒe adzɔ: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Nyatakakadzraɖoƒe: [MineZec](https://minezec.org/)
+- Nunana siwo le ɣaɣla me: Etsɔ gaƒuƒoƒo siwo wɔa nunana le ɣaɣla me, gaɖoƒe ƒe dzesi siwo wɔ ɖeka (u1), kple coinbase nunana siwo le ɣaɣla me ƒe ŋkɔwo ɖoɖo
+- Gaƒuƒoƒo ƒe ŋutinu: Nukuku gaƒuƒoƒo ƒe ɖoɖo ƒe agbalẽ / Agbalẽ nufiafia ƒe dɔwɔƒe si le ɖeka
+- Gaƒuƒoƒo adzɔ: 0% - 3%
 
 ---
 

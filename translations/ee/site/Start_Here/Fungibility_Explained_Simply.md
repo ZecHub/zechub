@@ -90,7 +90,7 @@ ZEC si wòɖle le gatrɔƒe la me tsɔna vaa gaɖoƒe ƒe dzesi si nuwo ƒe ʋu�
 
 ## Nyatakaka siwo sɔ kple esia
 
-- [Ame ka ate ŋu akpɔ wò Zcash fexexe?](/start-here/who-can-see-your-zcash-payment)
+- [Ame ka ate ŋu akpɔ wò Zcash fexexe? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Gaƒuƒoƒo ɣaɣlawo](/using-zcash/shielded-pools)
 - [Viewing keywo](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

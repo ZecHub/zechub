@@ -8,11 +8,12 @@
 ## Resumo
 
 * A maioria das pessoas usa Zcash por meio de uma carteira leve, que não baixa a blockchain inteira. Em vez disso, ela se comunica com um servidor que já fez esse trabalho.
-* Três softwares costumam atender carteiras leves hoje: **lightwalletd** (original, em Go), **Zaino** (indexador em Rust) e ztreamer (indexador de alto desempenho em Rust da Zcash Labs que alimenta a rede pública fastz.cash).
+* Três softwares costumam atender carteiras leves hoje: **lightwalletd** (original, em Go), **Zaino** (indexador em Rust) e **ztreamer** (indexador de alto desempenho em Rust da Zcash Labs que alimenta a rede pública fastz.cash).
 * Suas chaves nunca saem do seu dispositivo, e o servidor não pode gastar seus fundos nem ler os valores e memorandos dentro de transações totalmente blindadas.
 * O que o servidor tem boas condições de descobrir é o seu endereço IP e o horário da sua atividade — as transações blindadas protegem o que vai para a blockchain, não a sua conexão com o servidor.
 * Tor remove o identificador de IP; ele está disponível em carteiras construídas sobre `zcash_client_backend`, e em ZODL é uma opção em Configurações avançadas.
-* Você pode mudar o servidor que a sua carteira usa ou rodar o seu próprio — lightwalletd, Zaino e ztreamer são todos de código aberto.
+* ZODL para Android (3.20.0 e versões posteriores) também oculta seu IP por padrão com uma conexão privada por meio de [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): um relay vê seu IP, mas não suas solicitações, e o gateway de ZODL vê suas solicitações, mas não seu IP.
+* Você pode mudar o servidor que sua carteira usa ou executar o seu próprio — lightwalletd, Zaino e ztreamer são todos de código aberto.
 
 ## Explicação principal
 
@@ -77,6 +78,10 @@ Na **ZODL**, o Tor é uma opção em Configurações avançadas. As notas de ver
 
 Duas ressalvas. O Tor esconde seu IP do servidor, mas não muda o que o servidor descobre a partir das solicitações que você faz. Além disso, o roteamento onion adiciona latência, então a sincronização demora mais. Rodar o seu próprio servidor resolve a questão da confiança de outra forma, já que o operador passa a ser você.
 
+### Conexão privada via OHTTP
+
+Desde a versão 3.20.0 (novembro de 2026), ZODL para Android se conecta aos servidores por meio de [Oblivious HTTP](/zcash-tech/oblivious-http) por padrão. A carteira sela cada solicitação para o gateway OHTTP de ZODL e a envia por um relay operado por um operador independente. O relay vê seu endereço IP, mas não a solicitação; o gateway e o lightwalletd por trás dele veem a solicitação, mas apenas o endereço do relay. Isso só protege você enquanto os operadores do relay e do gateway não combinarem seus registros, e cobre os próprios servidores de ZODL, não um servidor personalizado que você escolher.
+
 ### Zaino, o indexador em Rust
 
 O [Zaino](/zcash-tech/zaino) é um indexador escrito em Rust pela equipe da Zingo, criado para substituir o lightwalletd como parte do trabalho de descontinuação do zcashd. Ele atende light clients, clientes completos e exploradores de blocos, lendo dados da chain mantidos por "um validador completo Zebra ou zcashd".
@@ -130,6 +135,8 @@ Os caminhos de menu abaixo estavam corretos quando esta página foi atualizada, 
 
 Antes chamada Zashi. Clique na engrenagem no canto superior direito e depois em Configurações avançadas. O Tor fica na mesma tela. A ZODL também oferece um atalho Trocar servidor quando uma falha de sincronização é causada por um servidor desatualizado.
 
+No Android desde a versão 3.20.0, a tela do servidor tem três modos de conexão: **Privado** (servidores de ZODL por OHTTP, o padrão), **Público** (o servidor público mais rápido, selecionado automaticamente) e **Manual** (um servidor escolhido por você, incluindo um servidor personalizado). Um servidor personalizado configurado antes da atualização continua como estava.
+
 #### Zkool
 
 O sucessor de Ywallet, do mesmo desenvolvedor (Ywallet não é mais mantido e não consegue acompanhar a rede depois de Ironwood). O ícone de engrenagem (Abrir configurações) na parte superior da tela de contas e, em seguida, o campo Servidor light node. O botão de lista ao lado permite escolher entre servidores conhecidos, e a opção Direct / Tor / Nym / Proxy logo abaixo define como a carteira se conecta.
@@ -164,9 +171,10 @@ As carteiras leves dão acesso à pool blindada sem ocupar espaço em disco, o q
 
 ## Páginas relacionadas
 
-- [Quem pode ver seu Zcash pagamento](/start-here/who-can-see-your-zcash-payment) — uma visão para iniciantes sobre a mesma questão.
-- [O que um explorador de blocos pode ver](/zcash-tech/what-a-block-explorer-can-see) — o que fica visível on-chain, em vez de no servidor.
-- [Zaino](/zcash-tech/zaino) — diagramas de arquitetura e o papel mais amplo do Rust indexador.
+- [Quem pode ver sua Zcash Payment](/start-here/who-can-see-your-zcash-payment) — a visão para iniciantes da mesma questão.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — como a conexão privada do ZODL oculta seu endereço IP dos servidores dele e como ela se compara ao Tor.
+- [O que um explorador de blocos pode ver](/zcash-tech/what-a-block-explorer-can-see) — o que fica visível on-chain, em comparação com o que fica visível no servidor.
+- [Zaino](/zcash-tech/zaino) — diagramas de arquitetura e o papel mais amplo do indexador Rust.
 - [Zinder](/zcash-tech/zinder) — o indexador alfa do Zcash Foundation, que atende carteiras light por meio de um adaptador compatível com lightwalletd.
 - [Zebra Nó integral](/zcash-tech/zebra-full-node) — o validador do qual um servidor de carteira light lê os dados.
 - [Zcash Sincronização da carteira](/zcash-tech/zcash-wallet-syncing) — como sua carteira processa os blocos compactos enviados por um servidor.

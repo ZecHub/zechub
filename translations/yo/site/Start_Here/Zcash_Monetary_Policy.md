@@ -1,77 +1,57 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Monetary_Policy.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojúewé"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Ètò Owó
+# Zcash Ètò Ìṣúná Owó
 
 ## Ní ṣókí
 
-* Zcash ní iye tó dúró ṣinṣin tó jẹ́ mílíọ̀nù 21 ZEC, ààlà kan náà pẹ̀lú Bitcoin.
-* Láti ìgbà tí NU7 ti ṣiṣẹ́ ní ọjọ́ 6 oṣù kọkànlá ọdún 2026, Búlọ́ọ̀kù tuntun máa ń dé ní gbogbo ìṣẹ́jú àáyá 25, ó sì máa ń ṣẹ̀dá 0.52083333 ZEC.
-* Èyí ń fi nǹkan bí 1,800 ZEC tuntun kún un lójoojúmọ́, iye ojoojúmọ́ kan náà bí ti ṣáájú NU7.
-* A pín èrè Búlọ́ọ̀kù kọ̀ọ̀kan báyìí: 80% fún miner, 8% fún Zcash Community Grants, àti 12% sínú lockbox.
-* Èrè Búlọ́ọ̀kù máa ń dín sí ìdajì ní gbogbo nǹkan bí ọdún mẹ́rin. A retí halving tó ń bọ̀ ní ìparí oṣù kọkànlá ọdún 2028.
+- Iye owó ẹyọ tó lè wà kò ní kọjá **21 million ZEC**, gẹ́gẹ́ bí iye tó pọ̀ jù lọ fún Bitcoin.
+- A máa ń gé èrè Búlọ́ọ̀kù (block reward) sí ìdajì ní nǹkan bí gbogbo ọdún mẹ́rin. Àwọn ìgbà halving tó ti ṣẹlẹ̀ títí di báyìí wà ní 2020 àti 2024, a sì retí pé èyí tó kàn yóò ṣẹlẹ̀ ní 2028.
+- **Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì (network upgrade) 7 (NU7)** yí ìṣètò padà ní Búlọ́ọ̀kù 3,543,405: báyìí, Búlọ́ọ̀kù máa ń dé ní gbogbo **25 seconds** dípò 75, èyí kọ̀ọ̀kan sì ń san ìdámẹ́ta èrè tó ti wà tẹ́lẹ̀. Iye tí a ń ṣe jáde lójúmọ́ ṣì máa ń fẹ́rẹ̀ẹ́ dọ́gba.
+- Láti NU7, **60% ti Owó Nẹ́tíwọ́ọ̀kì lórí Ìṣípò Owó (transaction fees)** ni a máa ń yọ kúrò nínú ìṣàn owó dípò fífi fún miner. A kì í pa wọ́n run títí láé: a ṣe àgbékalẹ̀ ìlànà náà láti tún ṣe wọ́n jáde nípasẹ̀ àwọn èrè Búlọ́ọ̀kù tó máa wá lẹ́yìn.
+- **20% ti èrè Búlọ́ọ̀kù kọ̀ọ̀kan** ni a ń lò láti ṣètìlẹ́yìn fún ìdàgbàsókè àyíká ètò, 80% tó kù sì ń lọ fún miner.
 
-## Àlàyé Pàtàkì
+---
 
-### Kí ni ètò ọrọ̀ ajé ti Zcash?
+## Kí ni ètò ọrọ̀-ajé Zcash?
 
-Ìpìlẹ̀ owó ti Zcash jẹ́ bákan náà pẹ̀lú iye ZEC tó dúró ṣinṣin ti Bitcoin, tó jẹ́ mílíọ̀nù 21. Ní gbogbo ìṣẹ́jú àáyá 25 ní ìpíndọ́gba (ìṣẹ́jú àáyá 75 ṣáájú kí NU7 tó ṣiṣẹ́ ní ọjọ́ 6 oṣù kọkànlá ọdún 2026), a máa ń ṣe mining [Búlọ́ọ̀kù](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) tuntun sínú blockchain Zcash, èrè Búlọ́ọ̀kù tó jẹ́ 0.52083333 ZEC sì máa ń wọ inú ìṣàn owó. Ṣáájú NU7, èrè náà jẹ́ 1.5625 ZEC fún Búlọ́ọ̀kù kọ̀ọ̀kan; [ZIP 218](https://zips.z.cash/zip-0218) pín iye náà sí mẹ́ta, gẹ́gẹ́ bí wọ́n ṣe pín àkókò Búlọ́ọ̀kù, nítorí náà iye ZEC tuntun lójoojúmọ́ kò yí padà. Láti ìgbà NU7, a ti pín 0.52083333 ZEC báyìí: 80% fún miner (0.41666668 ZEC, pẹ̀lú Owó Nẹ́tíwọ́ọ̀kì ìṣípò owó), 8% fún Zcash Community Grants (0.04166666 ZEC), àti 12% sínú lockbox (0.06249999 ZEC), gẹ́gẹ́ bí [ZIP 1015](https://zips.z.cash/zip-1015).
+Zcash ní iye owó ẹyọ tó pọ̀ jù lọ tí a ti pinnu pé yóò jẹ́ 21 million ZEC. Owó ẹyọ tuntun máa ń wọ inú ìṣàn owó nípasẹ̀ èrè Búlọ́ọ̀kù nìkan, èrè náà sì máa ń dín sí ìdajì ní ìbámu pẹ̀lú ìṣètò tí a ti pinnu, títí gbogbo owó ẹyọ yóò fi tán. Ìlọ́síwájú iye owó dín kù lẹ́yìn gbogbo halving, gẹ́gẹ́ bí ti Bitcoin.
 
-Iye èrè Búlọ́ọ̀kù máa ń dín sí ìdajì ní gbogbo nǹkan bí ọdún mẹ́rin títí gbogbo mílíọ̀nù 21 ZEC yóò fi wọ inú ìṣàn owó. Ìfòkànbalẹ̀ owó Zcash fara jọ ti Bitcoin pẹ̀lú ìpéye tó ga gan-an. Ó ṣe pàtàkì láti mọ̀ pé bí a ṣe ń ṣẹ̀dá owó tuntun, ìfòkànbalẹ̀ owó máa ń dín kù, nígbà tí ìwọ̀n náà sì máa ń ṣubú gidigidi ní gbogbo halving.
+[Búlọ́ọ̀kù](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) jẹ́ àkójọpọ̀ Ìṣípò Owó tí miner kan fi kún chain, ẹni tí a san èrè Búlọ́ọ̀kù àti ìpín kan nínú Owó Nẹ́tíwọ́ọ̀kì lórí Ìṣípò Owó fún.
 
-## Àwòrán / Àfiwé
+## Kí ló yí padà pẹ̀lú NU7
 
-Fojú inú wo ẹ̀rọ ìpèsè ẹyọ-owó kan níwájú àgọ́ ìpamọ́ tí a sé. Àgọ́ náà ní mílíọ̀nù 21 ZEC lápapọ̀, kò sì sí ẹni tó lè fi ẹyọ-owó kan kún un.
+| | Ṣáájú NU7 | Láti NU7 |
+|--|--|--|
+| Àkókò tó wà láàárín Búlọ́ọ̀kù | 75 seconds | 25 seconds |
+| Iye Búlọ́ọ̀kù lójúmọ́ | 1,152 | 3,456 |
+| Èrè fún Búlọ́ọ̀kù kọ̀ọ̀kan | 1.5625 ZEC | 0.52083333 ZEC |
+| Iye tuntun ZEC lójúmọ́ | ní nǹkan bí 1,800 | ní nǹkan bí 1,800 |
+| Owó Nẹ́tíwọ́ọ̀kì lórí Ìṣípò Owó | Gbogbo rẹ̀ ni a san fún miner | 40% fún miner, 60% ni a yọ kúrò nínú ìṣàn owó |
 
-Ní gbogbo ìṣẹ́jú àáyá 25, ẹ̀rọ náà máa ń tú ìdì kékeré kan ti ẹyọ-owó tuntun sílẹ̀, 0.52083333 ZEC. Miner tó rí Búlọ́ọ̀kù náà máa ń gba 80% ìdì náà. Zcash Community Grants máa ń gba 8%. 12% tó kẹ́yìn máa ń wọ inú lockbox.
+Búlọ́ọ̀kù máa ń wá ní ìlọ́po mẹ́ta sí i, nítorí náà, èrè tí ọkọọkan ń san jẹ́ ìdámẹ́ta èrè àtijọ́. Halving ṣì máa ń ṣẹlẹ̀ ní nǹkan bí gbogbo ọdún mẹ́rin ní àkókò gidi, nítorí pé a sọ iye Búlọ́ọ̀kù tó wà láàárín wọn di ìlọ́po mẹ́ta sí 5,040,000 ([ZIP 218](https://zips.z.cash/zip-0218)). Bí a bá yí iye náà sílẹ̀, àpapọ̀ yóò kéré díẹ̀ sí ti tẹ́lẹ̀: iye tó pọ̀ jù lọ ní ìṣe yóò wá jẹ́ nǹkan bí 0.68 ZEC kéré sí 21 million.
 
-Ní gbogbo nǹkan bí ọdún mẹ́rin, ìdì náà máa ń dín sí ìdajì ìwọ̀n rẹ̀. Èyí ni halving.
+### Owó Nẹ́tíwọ́ọ̀kì àti Ọ̀nà Ìmúdúróṣinṣin Nẹ́tíwọ́ọ̀kì
 
-NU7 mú kí àwọn ìdì náà máa jáde ní ìgbà mẹ́ta sí i, ó sì mú kí ìdì kọ̀ọ̀kan kéré ní ìgbà mẹ́ta. Iye ẹyọ-owó tuntun lójoojúmọ́ dúró bákan náà.
+[ZIP 235](https://zips.z.cash/zip-0235) máa ń yọ 60% Owó Nẹ́tíwọ́ọ̀kì inú Búlọ́ọ̀kù kọ̀ọ̀kan kúrò nínú ìṣàn owó. Ọ̀nà Ìmúdúróṣinṣin Nẹ́tíwọ́ọ̀kì (Network Sustainability Mechanism) ([ZIP 237](https://zips.z.cash/zip-0237)) máa ń tọ́jú àpapọ̀ iye owó tí a yọ kúrò, ó sì máa ń fi ìpín kékeré kan kún èrè Búlọ́ọ̀kù kọ̀ọ̀kan nígbà tí àtúnsísẹ̀ owó bá bẹ̀rẹ̀. A ti ṣètò ìbẹ̀rẹ̀ yẹn sí ọjọ́ iwájú jíjìn, ní Búlọ́ọ̀kù 8,939,664, nítorí náà kò ní ipa lórí iye owó tí a ń ṣe jáde lónìí. Ète rẹ̀ ni láti jẹ́ kí iye owó tí a ń ṣe jáde ní ìgbà pípẹ́ tẹ̀lé ìṣètò halving, dípò kí àwọn Owó Nẹ́tíwọ́ọ̀kì tí a yọ kúrò pòórá.
 
-## Àlàyé Jinlẹ̀
+## Ibi tí èrè Búlọ́ọ̀kù ń lọ
 
-### ZEC tuntun lójoojúmọ́, láti ìgbà dé ìgbà
+| Ìpín | Olùgbà |
+|--|--|
+| 80% | miner |
+| 8% | Zcash Community Grants (ZCG) |
+| 12% | Owó Ìpamọ́ Tí Àwọn Oní Owó Ẹyọ Ń Ṣàkóso |
 
-Halving máa ń dín èrè fún Búlọ́ọ̀kù kọ̀ọ̀kan kù. Àwọn Búlọ́ọ̀kù tó yára sí i (Blossom ní 2019, NU7 ní 2026) náà máa ń dín èrè fún Búlọ́ọ̀kù kọ̀ọ̀kan kù, pẹ̀lú àkókò Búlọ́ọ̀kù, nítorí náà iye ojoojúmọ́ kò yí padà.
+Àwọn orísun owó ìtìlẹ́yìn méjèèjì yóò máa ṣiṣẹ́ títí dé halving kẹta ([ZIP 214](https://zips.z.cash/zip-0214), [ZIP 1016](https://zips.z.cash/zip-1016)). Ṣáájú November 2024, owó ìtìlẹ́yìn ìdàgbàsókè àtilẹ̀wá gba 20% lábẹ́ [ZIP 1014](https://zips.z.cash/zip-1014), èyí tí a pín láàárín àwọn àjọ mẹ́ta. Wo [Zcash Owó Ìtìlẹ́yìn Ìdàgbàsókè](/start-here/development-fund) láti mọ bí a ṣe ń lo owó ìtìlẹ́yìn náà.
 
-| Àkókò | Àkókò Búlọ́ọ̀kù | Èrè fún Búlọ́ọ̀kù kọ̀ọ̀kan | ZEC tuntun lójoojúmọ́ |
-|:--|:--|:--|:--|
-| Ìgbà ìbẹ̀rẹ̀, láti 2016 sí 2019 | Ìṣẹ́jú àáyá 150 | 12.5 ZEC | 7,200 |
-| [Blossom](/zcash-tech/blossom), láti oṣù Kejìlá 2019 sí oṣù kọkànlá 2020 | Ìṣẹ́jú àáyá 75 | 6.25 ZEC | 7,200 |
-| Halving àkọ́kọ́ ([Canopy](/zcash-tech/canopy)), láti oṣù kọkànlá 2020 sí oṣù kọkànlá 2024 | Ìṣẹ́jú àáyá 75 | 3.125 ZEC | 3,600 |
-| Halving kejì ([NU6](/zcash-tech/nu6)), láti oṣù kọkànlá 2024 sí oṣù kọkànlá 2026 | Ìṣẹ́jú àáyá 75 | 1.5625 ZEC | 1,800 |
-| [NU7](/zcash-tech/nu7), láti oṣù kọkànlá 2026 sí ìparí 2028 | Ìṣẹ́jú àáyá 25 | 0.52083333 ZEC | 1,800 |
-| Halving kẹta, tí a retí ní ìparí oṣù kọkànlá 2028 | Ìṣẹ́jú àáyá 25 | Ìdajì èrè lọ́wọ́lọ́wọ́ | Nǹkan bí 900 |
+## Àwọn ohun èlò
 
-A rí iye ojoojúmọ́ kọ̀ọ̀kan nípa jíjẹ́ kí èrè fún Búlọ́ọ̀kù kọ̀ọ̀kan pọ̀ sí iye Búlọ́ọ̀kù inú ọjọ́ kan (ìṣẹ́jú àáyá 86,400 pín nípasẹ̀ àkókò Búlọ́ọ̀kù). Àkókò gidi ti Búlọ́ọ̀kù máa ń yà díẹ̀, nítorí náà iye tí a tú sílẹ̀ lójoojúmọ́ máa ń yí díẹ̀ ká àwọn nọ́ńbà wọ̀nyí.
+[ZIP 259: Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì 7](https://zips.z.cash/zip-0259)
 
-### Ìgbà tí halving tó kàn yóò ṣẹlẹ̀
+[ZIP 218: Àfojúsùn àárín Búlọ́ọ̀kù tó jẹ́ 25 seconds](https://zips.z.cash/zip-0218)
 
-NU7 mú kí Búlọ́ọ̀kù máa ṣẹlẹ̀ ní ìgbà mẹ́ta sí i, nítorí náà nọ́ńbà Búlọ́ọ̀kù fún halving tó kàn yí padà. A ti ṣètò halving tó kàn fún Búlọ́ọ̀kù 6,132,390, a sì fojú díwọ̀n pé yóò wáyé ní ìparí oṣù kọkànlá ọdún 2028 ([ZIP 259](https://zips.z.cash/zip-0259)). Àwọn àpilẹ̀kọ àtijọ́ sọ pé Búlọ́ọ̀kù 4,406,400 ni. Nọ́ńbà yẹn tọ́ ṣáájú NU7.
+[ZIP 237: Ọ̀nà Ìmúdúróṣinṣin Nẹ́tíwọ́ọ̀kì](https://zips.z.cash/zip-0237)
 
-### Owó Nẹ́tíwọ́ọ̀kì àti Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì
-
-Láti ìgbà NU7, a ti ń yọ 60% Owó Nẹ́tíwọ́ọ̀kì ìṣípò owó tó wà nínú Búlọ́ọ̀kù kọ̀ọ̀kan kúrò ní ìṣàn owó, a sì ń tọ́jú rẹ̀ sínú ìpamọ́ gbangba. Láti Búlọ́ọ̀kù 8,939,664, tí a fojú díwọ̀n pé yóò wáyé ní àyíká oṣù Kejìlá 2031, Búlọ́ọ̀kù kọ̀ọ̀kan yóò máa san apá tí a ti ṣètò ṣáájú ti ìpamọ́ náà fún àwọn miner, lórí èrè Búlọ́ọ̀kù déédéé. Ààlà mílíọ̀nù 21 kò yí padà. Ojúewé [Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì](/zcash-tech/network-sustainability-mechanism) ṣàlàyé bí ó ṣe ń ṣiṣẹ́.
-
-## Àwọn Ojúewé Tó Jọmọ́
-
-- [NU7](/zcash-tech/nu7): Ìmúdójúìwọ̀n tó mú àwọn Búlọ́ọ̀kù ìṣẹ́jú àáyá 25 àti èrè Búlọ́ọ̀kù lọ́wọ́lọ́wọ́ wá.
-- [Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì](/zcash-tech/network-sustainability-mechanism): ibi tí 60% owó tí a gba fún Búlọ́ọ̀kù kọ̀ọ̀kan ń lọ àti ìgbà tí wọ́n yóò padà.
-- [Owó Ìdàgbàsókè](/start-here/development-fund): ìtàn apá èrè Búlọ́ọ̀kù tí a fi fún ìdàgbàsókè.
-- [Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades): gbogbo Ìmúdójúìwọ̀n Zcash, pẹ̀lú àwọn ọjọ́ àti gíga Búlọ́ọ̀kù.
-- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): àjọ tó ń gba apá 8%.
-- [Zcash Àwọn Púùlù Mining](/using-zcash/zcash-mining-pools): ibi tí ọ̀pọ̀ àwọn miner ti ń gba apá ti èrè Búlọ́ọ̀kù.
-
-### Àwọn Ohun Èlò
-
-[Kí ni ètò ọrọ̀ ajé ti Zcash?](https://z.cash/support/faq/#:~:text=Zcash's%20monetary%20base%20is%20the,3.125%20ZEC%20comes%20into%20circulation.)
-
-[ZIP 218: Ààyè Àfojúsùn Búlọ́ọ̀kù fún ìṣẹ́jú àáyá 25](https://zips.z.cash/zip-0218)
-
-[ZIP 259: Ìgbékalẹ̀ Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì NU7](https://zips.z.cash/zip-0259)
-
-[ZIP 1015](https://zips.z.cash/zip-1015)
-
-**Ìgbà ìkẹyìn tí a ṣe àtúnṣe:** Oṣù kọkànlá 2026
+[Kí ni ètò ọrọ̀-ajé Zcash?](https://z.cash/support/faq/)

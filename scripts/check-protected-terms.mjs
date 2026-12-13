@@ -323,7 +323,7 @@ let overridePages = new Set();
 const buckets = { introduced: [], "stale-source": [], "pre-existing": [] };
 for (const v of violations) {
   let cls = classify(v);
-  if (cls === "introduced" && overridePages.has(v.translatedRel.replace(/^translations\/[a-z]{2}\//, "")))
+  if (cls === "introduced" && overridePages.has(v.translatedRel.replace(/^translations\/[a-z]{2,3}\/site\//, "")))
     cls = "stale-source";
   buckets[cls].push(v);
 }

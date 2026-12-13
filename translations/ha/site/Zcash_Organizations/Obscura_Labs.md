@@ -1,212 +1,58 @@
 # Obscura Labs
-<img width="369" height="434" alt="obscuralabs" src="/content-images/5fda3e74-750c-487e-92e9-3cacc15f9b4b-b41e98d3e5.webp" />
 
-[Ziyarci gidan yanar gizo](https://www.obscuralabs.org/)
+**Obscura Labs** ƙungiya ce mai zaman kanta da aka yi wa rajista a Najeriya, wadda ke aiki kan ababen more rayuwa [infrastructure] da karɓuwar Zcash a Afirka da sauran kasuwanni masu tasowa.
 
-## Bayanin Manufa
+<OrgLinks items='[{"label": "Yanar gizo", "href": "https://www.obscuralabs.org/"}, {"label": "Sanarwa", "href": "https://forum.zcashcommunity.com/t/obscura-labs-an-independent-non-us-organisation/56325"}, {"label": "Zcash Najeriya a X", "href": "https://x.com/ZcashNigeria"}]' />
 
-Obscura Labs ƙungiya ce mai zaman kanta da aka yi wa rajista a Najeriya, mai mayar da hankali kan Afirka da sauran kasuwanni masu tasowa.
+## A taƙaice
 
-Manufarta ita ce gina ababen more rayuwa, kayan aikin software, da hanyoyin aiwatarwa na zahiri waɗanda ke inganta sauƙin isa, amfani, rarraba iko, da juriyar dogon lokaci ta tsarin Zcash a faɗin Afirka.
+| | |
+|---|---|
+| **An yi rajista a** | Najeriya |
+| **Wanda ya kafa** | Chidi Olisa, wanda kuma ke jagorantar al'ummar Zcash ta Najeriya |
+| **Abin da aka fi mayar da hankali a kai** | Ababen more rayuwa da amfani a aikace a Afirka da sauran kasuwanni masu tasowa |
+| **An sanar da shi** | 22 June 2026, a dandalin tattaunawar al'umma na Zcash |
+| **Matsayi** | Farko. An shirya samun ƙaramin tawagar masu ba da gudummawa na ɗan lokaci |
 
-Ƙungiyar na da niyyar tallafa wa amfani da fasahar kuɗi mai kare sirri ta hanyar inganta samun damar amfani da ingantattun ababen more rayuwa, tallafa wa masu habbaka manhaja da ‘yan kasuwa, ilmantar da masu amfani, da ƙarfafa al’ummomin Zcash na gida.
+## Dalilin kafuwarsa
 
-## Tarihi
+Kafin ya fara Obscura Labs, Chidi Olisa ya yi aiki kan gina al'ummar Zcash, ilimantarwa da tallafa wa masu amfani a Najeriya. Wannan aiki ya nuna masa abubuwan da suka hana karɓuwar Zcash a Afirka: ƙarancin ababen more rayuwa, wahalar sayen ZEC da kuɗaɗen gida, ƙarancin tallafi ga masu habbaka manhaja, ƙarancin kayan ilimi a harsunan gida da kuma ƙarancin alaƙa da tsarin biyan kuɗi na yau da kullum. An ƙirƙiri Obscura Labs ne domin magance waɗannan matsaloli. A ra'ayinta, wayar da kan jama'a kaɗai bai isa ba, domin mutane na buƙatar amintattun ababen more rayuwa, kayayyaki masu sauƙin samu, kayan aiki, damar samun kuɗi da ilimi.
 
-Obscura Labs Chidi Olisa ne ya kafa ta, wanda shi ne jagoran al’ummar Zcash ta Najeriya.
+## Abubuwan da take gudanarwa a yau
 
-Kafin kafa Obscura Labs, Chidi ya ba da gudummawa ga tsarin Zcash ta hanyar gina al’umma, ilimantarwa, bayar da shawarwari, ƙirƙirar abun ciki da aka keɓance ga yankin, tallafa wa masu amfani, da shirye-shiryen da aka tsara don gabatar da mutane a Najeriya da sauran sassan Afirka ga sirrin kudi da Zcash.
+| Sabis | Abin da yake yi |
+|---|---|
+| Mai gano DNS | Yana taimaka wa sababbin nodes na Zcash su nemo takwarorinsu idan sun haɗu da hanyar sadarwar. Samun mai gano DNS a Afirka yana ƙara yaɗuwar hanyar sadarwar takwarori zuwa takwarori a yankuna daban-daban. |
+| Nodes na Zebra | Full nodes ne masu gudanar da [Zebra](/zcash-tech/zebra-full-node), aiwatarwar Rust ta yarjejeniyar nodes na Zcash. Suna ƙara bambancin nodes da yaɗuwarsu a yankuna daban-daban. |
+| lightwalletd | Yana samar da bayanan sarkar tubalan ga wallet Mai sauki, don haka masu amfani da wallet ba sa buƙatar gudanar da full node. Duba [Full Nodes](/zcash-tech/full-nodes). |
 
-Mu’amala da masu amfani, ɗalibai, masu habbaka manhaja, ‘yan kasuwa, da mambobin al’umma ta nuna wasu matsaloli da ke hana yaɗuwar amfani da Zcash a faɗin Afirka. Waɗannan sun haɗa da ƙarancin ababen more rayuwa, wahalar samun ZEC ta amfani da kuɗaɗen gida, ƙarancin tallafi ga masu habbaka manhaja, ƙarancin kayan ilimantarwa da aka keɓance ga yankin, da ƙarancin haɗewa da tsarin biyan kuɗi na yau da kullum.
+Obscura Labs tana kuma gina shafukan sa ido da na nuna matsayin ayyukan jama'a, domin masu habbaka manhaja da masu amfani su iya duba ko ayyukanta na jama'a suna samuwa.
 
-An ƙirƙiri Obscura Labs don mayar da martani ga waɗannan ƙalubale.
+## ZecFiat
 
-Ƙungiyar ta dogara ne da ra’ayin cewa wayar da kai kaɗai ba ta wadatar don samun karɓuwa mai ɗorewa ba. Al’umma kuma suna buƙatar ingantattun ababen more rayuwa, kayayyakin da ake iya samu cikin sauƙi, kayan aikin masu habbaka manhaja, damar kuɗi, ilimi, da tallafin hukumomi na dogon lokaci.
+**ZecFiat** wani shiri ne na Obscura Labs da nufin sauƙaƙa musayar ZEC da kuɗaɗen gida na Afirka, da kuma rage matsalolin da mutane da kamfanoni ke fuskanta idan suna son sayen ZEC, amfani da shi ko yin ciniki da shi. Ba a buga tsarin shirin, kasuwannin da yake tallafawa ko tsarin gudanar da ayyukansa ba tukuna. Duba [zecfiat.com](https://zecfiat.com).
 
-## Buri
+## Fannonin da aka fi mayar da hankali a kai
 
-Burikin Obscura Labs shi ne taimakawa wajen mayar da Afirka ɗaya daga cikin yankuna mafi ƙarfi wajen samar da ababen more rayuwa na Zcash, karɓuwarsa, da bunƙasar tsarin halittarsa.
+- **Ababen more rayuwa.** Rage dogaro ga ƴan tsirarun masu gudanar da ababen more rayuwa. Ƙungiyar ta ce tana da niyyar bincika samar da wuraren haɗin RPC na mainnet da testnet na jama'a, da kuma APIs na masu habbaka manhaja, amma waɗannan ba ayyukan da ake da su a yau ba ne.
+- **Karɓuwa da damar samun kuɗi.** Samun damar musayar ZEC da kuɗaɗen gida, hanyoyin shigar da kuɗi da fitar da su, karɓuwar 'yan kasuwa, biyan kuɗi tsakanin ƙasashe da taimaka wa sababbin masu amfani su fara. Waɗannan na da muhimmanci a kasuwannin da ke fuskantar rashin daidaiton darajar kuɗi, keɓewa daga harkokin kuɗi da tsadar tura kuɗi tsakanin ƙasashe.
+- **Haɓaka al'umma.** Taron bita, ziyartar jami'o'i, samar da abun ciki da fassarori na cikin gida, horas da masu habbaka manhaja da tallafa wa al'ummomin Zcash na yankin.
+- **Haɗin gwiwa a muhallin ayyuka.** Yin aiki tare da masu habbaka manhaja, malamai, masu bincike, 'yan kasuwa da masu gudanar da ababen more rayuwa a faɗin al'ummar Zcash, yayin da take gudanar da ayyukanta da kanta.
 
-Ƙungiyar na da burin zama ɗaya daga cikin manyan masu ba da gudummawa ga tsarin halittar Zcash a Afirka ta hanyar:
+## Tawaga da kuɗaɗen tallafi
 
-* Aiwatar da ingantattun ababen more rayuwa na Zcash.
-* Inganta samun damar ZEC da biyan kuɗi masu kare sirri.
-* Tallafa wa masu amfani, masu habbaka manhaja, ‘yan kasuwa, da ƙungiyoyin al’umma.
-* Gina kayan aiki da ayyuka na zahiri.
-* Ƙarfafa bunƙasar al’ummomin Zcash masu ɗorewa.
-* Ƙara bambancin yankuna a cikin ababen more rayuwa na Zcash da shigar mutane cikin tsarin halittarsa.
+Chidi Olisa shi ne wanda ya kafa ƙungiyar kuma mutum ɗaya tilo da aka ambata da suna a cikin sanarwar. Yana shirin gina ƙaramin tawagar masu ba da gudummawa na ɗan lokaci a fannonin gudanar da ababen more rayuwa, habbaka software da kayayyaki, ilimi, bunƙasa al'umma, haɗa harkokin kasuwanci da biyan kuɗi, da sadarwa; yana kuma neman mambobin kwamitin gudanarwa da masu ba da shawara.
 
-## Fannonin Dabaru
+Ƙungiyar ta ce za ta fara ayyukanta ne galibi da gudummawa, haɗin gwiwa da sauran kuɗaɗen tallafi daga cikin muhallin ayyukan. Sanarwar ta gode wa Shielded Labs da wani mutum mai goyon baya saboda taimakonsu.
 
-Obscura Labs na shirin fara mayar da aikinta kan fannonin dabaru huɗu.
+## Shafuka masu alaƙa
 
-### Bunƙasa Ababen More Rayuwa
+- [Full Nodes](/zcash-tech/full-nodes): manhajar node da Obscura Labs ke gudanarwa
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): tana kula da Zebra
+- [Shielded Labs](/zcash-organizations/shielded-labs): wata ƙungiya mai zaman kanta da ake tallafawa ta hanyar gudummawa
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): tallafin kuɗi ga ayyukan al'umma
 
-Ana buƙatar ingantattun ababen more rayuwa domin wallet, manhajoji, masu habbaka manhaja, dandalan musayar kuɗi, ayyukan biyan kuɗi, da masu amfani su yi hulɗa da cibiyar sadarwar Zcash.
+## Majiyoyi
 
-Obscura Labs na gudanarwa da bunƙasa ababen more rayuwa na Zcash a Afirka domin inganta sauƙin isa ga cibiyar sadarwa, bambancin yankunan da take aiki a cikinsu, inganci, da juriya. Wannan aikin na da nufin rage dogaro ga ƙalilan masu gudanar da ababen more rayuwa da samar da ayyuka masu inganci ga masu amfani da masu habbaka manhaja a kasuwannin Afirka.
-
-Shirye-shiryen ababen more rayuwa na iya haɗawa da:
-
-* Wuraren RPC na jama’a na babban cibiyar sadarwar Zcash.
-* Wuraren RPC na jama’a na cibiyar gwaji ta Zcash.
-* Zebra full node.
-* Ayyukan lightwalletd.
-* Masu yaɗa bayanan DNS.
-* Sa ido kan ababen more rayuwa na jama’a.
-* APIs da aka tsara domin masu habbaka manhaja.
-* Kayan aikin haɗewa da takardu.
-* Ƙarin ayyuka da ke rage ƙalubalen gina abubuwa a kan Zcash.
-
-Ta hanyar sauƙaƙa samun damar amfani da ababen more rayuwa, Obscura Labs na da burin tallafa wa masu habbaka manhaja, wallet, manhajoji, ‘yan kasuwa, da ayyukan da ke haɗewa da tsarin halittar Zcash.
-
-### Karɓuwa da Samun Damar Kuɗi
-
-Domin Zcash ya zama mai amfani a yanayin yau da kullum, dole mutane su iya saya, adanawa, amfani da musayar ZEC ba tare da cikas marasa buƙata ba.
-
-Obscura Labs na tallafa wa shirye-shiryen da aka tsara don inganta:
-
-* Samun damar musayar tsakanin ZEC da kuɗaɗen gida na Afirka.
-* Hanyoyin shiga da fita daga kuɗin fiat.
-* Karɓuwar biyan kuɗi a wajen ‘yan kasuwa.
-* Haɗewar hanyoyin biyan kuɗi.
-* Biyan kuɗi tsakanin ƙasashe.
-* Shigar da sabbin masu amfani.
-* Sauƙin amfani da wallet.
-* Amfani da ZEC a aikace daga mutane da ‘yan kasuwa.
-
-Ana ba da kulawa ta musamman ga ayyukan da ke magance ƙalubalen da aka saba fuskanta a kasuwannin Afirka, ciki har da rashin daidaiton kuɗi, rashin samun damar ayyukan kuɗi, tsadar tura kuɗi tsakanin ƙasashe, ƙarancin samun damar tsarin biyan kuɗi na duniya, da ƙaruwa da sa ido kan harkokin kuɗi.
-
-### Bunƙasar Al’umma da Wayar da Kai
-
-Obscura Labs na tallafa wa bunƙasar al’ummomin Zcash masu ɗorewa a faɗin Afirka.
-
-Shirye-shiryenta na al’umma na iya haɗawa da:
-
-* Taron bita na ilimantarwa.
-* Kai ziyara jami’o’i.
-* Taron al’umma.
-* Abun ciki da aka keɓance ga yankin.
-* Fassara.
-* Horar da masu habbaka manhaja.
-* Shigar da sabbin masu amfani.
-* Haɗin gwiwa a tsarin halitta.
-* Shirye-shiryen bunƙasa masu ba da gudummawa.
-* Tallafi ga al’ummomin Zcash na yankuna.
-
-Manufar ƙungiyar ba ta tsaya ga ƙara wayar da kan jama’a kawai ba. Tana kuma neman taimaka wa al’ummomi su bunƙasa ilimi da albarkatun da ake buƙata don ilmantar da masu amfani, tallafa wa karɓuwa a gida, horar da masu habbaka manhaja, da samar da masu fafutuka da masu ba da gudummawa ga tsarin halitta a nan gaba.
-
-### Haɗin Gwiwa a Tsarin Halitta
-
-Obscura Labs na aiki tare da ƙungiyoyi, masu habbaka manhaja, malamai, masu bincike, ‘yan kasuwa, masu gudanar da ababen more rayuwa, da shugabannin al’umma a faɗin tsarin halittar Zcash.
-
-An yi wannan haɗin gwiwa ne domin tallafa wa shirye-shiryen da ke:
-
-* Ƙarfafa sirrin kuɗi.
-* Ƙarfafa cibiyar sadarwar Zcash.
-* Inganta sauƙin amfani da ZEC.
-* Faɗaɗa damar samun ababen more rayuwa na Zcash.
-* Ƙarfafa bunƙasar software mai buɗaɗɗen tushe.
-* Tallafa wa al’ummomin Zcash masu tasowa.
-* Ƙara shigar Afirka da sauran kasuwanni masu tasowa cikin tsarin halitta.
-
-Obscura Labs na aiki da kanta yayin da take aiki wajen cimma manufofi iri ɗaya da sauran masu ruwa da tsaki a tsarin halittar Zcash.
-
-## Shirye-shiryen Yanzu
-
-Ko da yake Obscura Labs tana farkon matakin bunƙasa, an riga an fara wasu shirye-shirye.
-
-### Ababen More Rayuwa na DNS Seeder a Afirka
-
-Obscura Labs na gudanar da ababen more rayuwa na DNS seeder daga Afirka.
-
-DNS seeder na taimaka wa sabbin nodes na Zcash gano takwarorinsu yayin haɗuwa da cibiyar sadarwa. Ƙara yaɗuwar seeder a yankuna daban-daban na taimakawa wajen rarraba iko da juriyar cibiyar sadarwar tsara-da-tsara ta Zcash.
-
-### Ababen More Rayuwa na Node na Zebra
-
-Ƙungiyar na gudanar da nodes na Zebra a Afirka.
-
-Zebra wata aiwatarwa ce mai zaman kanta ta yarjejeniyar nodes ta Zcash. Gudanar da ababen more rayuwa na Zebra na taimakawa wajen sauƙin isa ga cibiyar sadarwa, bambancin hanyoyin aiwatarwa, da yaɗuwar nodes na Zcash a yankuna daban-daban.
-
-### Ayyukan lightwalletd
-
-Obscura Labs na gudanar da ababen more rayuwa na lightwalletd domin tallafa wa haɗuwar wallet na Zcash da cibiyar sadarwa.
-
-lightwalletd na samar da bayanan sarkar tubalan ga wallet na light client ba tare da buƙatar kowane mai amfani da wallet ya gudanar da cikakken node na Zcash ba. Saboda haka, ingantattun ayyukan lightwalletd na da muhimmanci ga wallet na wayar hannu da sauran manhajojin Zcash marasa nauyi.
-
-### Sa Ido Kan Ababen More Rayuwa
-
-Obscura Labs na haɓaka tsarin sa ido da sanar da matsayin ayyuka na jama’a ga ababen more rayuwarta.
-
-An tsara waɗannan tsare-tsare ne domin inganta bayyananniyar gudanarwa ta yadda masu amfani da masu habbaka manhaja za su iya duba samuwa da matsayin ayyukan da jama’a za su iya amfani da su.
-
-### ZecFiat
-
-ZecFiat wani shiri ne na Obscura Labs da aka mayar da hankali kan inganta samun damar musayar tsakanin ZEC da kuɗaɗen gida na Afirka.
-
-An tsara aikin ne domin rage cikas ga mutane da ‘yan kasuwa masu neman saya, amfani, ko musayar ZEC. Babbar manufarsa ita ce sanya Zcash ya zama mai amfani a aikace a kasuwannin da samun damar ayyukan kuɗaɗen dijital da tsarin kuɗi na duniya ke da iyaka.
-
-Ana sa ran samun ƙarin bayani game da tsari, kasuwannin da ZecFiat ke tallafawa, samuwarsa, da tsarin gudanarwarsa yayin da shirin ke bunƙasa.
-
-## Ƙungiyoyin
-
-Chidi Olisa ne ya kafa Obscura Labs, wanda kuma ke jagorantar al’ummar Zcash ta Najeriya, yayin da Gentle Fox injiniyan ababen more rayuwa ne kuma mai ba da gudummawa a Obscura Labs, inda yake tallafa wa girkawa, kula da inganci, da amincin ababen more rayuwa da ayyukan ƙungiyar.
-
-A halin yanzu ƙungiyar tana farkon matakin bunƙasa. Yayin da take girma, Obscura Labs na da niyyar kafa ƙaramin ƙungiyar masu ba da gudummawa na ɗan lokaci waɗanda ke da ƙwarewa a fannoni kamar:
-
-* Gudanar da ababen more rayuwa.
-* Bunƙasa software da kayayyaki.
-* Ilimi.
-* Bunƙasa al’umma.
-* Haɗewar kasuwanci da biyan kuɗi.
-* Tallafi ga tsarin halitta.
-* Sadarwa.
-* Tsarin tafiyar da mulki da ayyukan ƙungiya.
-
-Obscura Labs na kuma hulɗa da ƙwararru masu gogewa, masana masana’antu, da masu ba da gudummawa ga tsarin halittar Zcash waɗanda za su iya ba da jagoranci na dabaru ko yin aiki a matsayin masu ba da shawara da mambobin kwamitin gudanarwa.
-
-## Tsarin Ƙungiya
-
-Obscura Labs ƙungiya ce mai zaman kanta da aka yi wa rajista a Najeriya.
-
-Ana bunƙasa ƙungiyar ne da mayar da hankali kan kafa tsarin tafiyar da mulki, ƙwarewa, da ƙarfin gudanarwa da ake buƙata don tallafa wa bunƙasa mai ɗorewa da ba da gudummawa ga tsarin halittar Zcash a dogon lokaci.
-
-Tsarin ƙungiyar da aka tsara na iya haɗawa da:
-
-* Wanda ya kafa ta da shugabannin zartarwa.
-* Ƙaramin ƙungiyar gudanarwa.
-* Masu ba da gudummawa na ɗan lokaci a fannonin fasaha da al’umma.
-* Kwamitin gudanarwa ko wata ƙungiyar makamanciyarsa.
-* Masu ba da shawara masu zaman kansu.
-* Haɗin gwiwa da ƙungiyoyi a tsarin halitta da al’ummomin gida.
-
-Ana iya wallafa ƙarin bayani game da tsarin tafiyar da mulkinta, matsayinta na doka, mambobin kwamitin gudanarwa, da manufofin ƙungiyar yayin da take bunƙasa.
-
-## Kuɗaɗen Tallafi
-
-A lokacin fara aiki, ana sa ran za a fi samun kuɗaɗen Obscura Labs daga:
-
-* Gudummawa.
-* Haɗin gwiwa na dabaru.
-* Tallafin kudi.
-* Damammakin samun kuɗaɗen tallafi da suka dace da tsarin halitta.
-* Tallafi ga takamaiman shirye-shiryen ababen more rayuwa, kayayyaki, ko al’umma.
-
-Za a yi amfani da kuɗaɗen farko wajen tallafa wa gudanar da ababen more rayuwa, bunƙasa kayayyaki, shirye-shiryen al’umma, kuɗaɗen ayyukan ƙungiya, da ɗaukar masu ba da gudummawa.
-
-A kan lokaci, Obscura Labs na da niyyar bunƙasa tsarin samun kuɗi mai ɗorewa da zai ba ta damar ci gaba da samar da ƙima da za a iya auna wa ga tsarin halittar Zcash yayin da take riƙe da ’yancinta.
-
-## Matsayinta a Tsarin Halittar Zcash
-
-Obscura Labs na cikin ƙungiyoyi masu zaman kansu masu ƙaruwa waɗanda ke ba da gudummawa ga Zcash ta hanyar ababen more rayuwa, bunƙasa software, ilimi, tallafin al’umma, da shirye-shiryen karɓuwa.
-
-An tsara aikinta ne domin ƙara bambancin yankuna da ƙungiyoyi a cikin tsarin halitta ta hanyar kafa ƙarin ababen more rayuwa na Zcash da ƙarfin bunƙasa a Afirka.
-
-Ayyukan ƙungiyar na taimakawa wajen cimma wasu manyan manufofin tsarin halitta:
-
-* Inganta rarraba ikon ababen more rayuwa na Zcash.
-* Ƙara samun damar ayyukan Zcash a yankunan da ba a yi wa hidima yadda ya kamata ba.
-* Tallafa wa bunƙasar ƙwarewar fasaha ta gida.
-* Ƙara yawan masu ba da gudummawa masu zaman kansu a tsarin halitta.
-* Inganta samun damar fasahar kuɗi mai kare sirri.
-* Tallafa wa karɓuwar ZEC a aikace daga masu amfani da ‘yan kasuwa.
+- [Obscura Labs: Ƙungiya mai zaman kanta da ba ta Amurka ba](https://forum.zcashcommunity.com/t/obscura-labs-an-independent-non-us-organisation/56325), dandalin tattaunawar al'umma na Zcash, 22 June 2026
+- [Obscura Labs shafin yanar gizonta](https://www.obscuralabs.org/)

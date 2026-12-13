@@ -2,157 +2,215 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# FROST & Ìkáwọ́ Àlàfo fún ZEC tí a fi ààbò bo
+# FROST àti Ìtọ́jú Ààlà fún ZEC Tí a dáàbò bò
 
-> Fun awọn alaye kikọkọ kikun ti ilana FROST, wo iwe-aṣẹ. [Ojúewé ìmọ̀-ẹ̀rọ FROST](FROST.md).
+FROST Ìtọ́jú pẹ̀lú ààlà (threshold custody) máa ń yọjú léraléra nínú àwọn ìjíròrò Zcash, ṣùgbọ́n kì í sábà ṣe àlàyé èrò náà ní èdè rọrùn. Ojú-ìwé yìí ṣàlàyé ohun tó túmọ̀ sí, ìgbà tí o nílò rẹ̀ gan-an, àwọn àǹfààní àti àléébù rẹ̀, àti àwọn Àwọn Irinṣẹ́ (tools) tó ń ṣe àtìlẹ́yìn fún un lónìí. Fún ìmọ̀ kírípítógíràfì tó wà lẹ́yìn rẹ̀, wo ojú-ìwé ìmọ̀-ẹ̀rọ (technical page) [FROST](/zcash-tech/frost).
 
-Àjọ FROST ń bá a lọ láti máa wá nínú ìjíròrò Zcash  ó jẹ́ orin tó ga jùlọ ní ZecHub Hackathon 2026  ṣùgbọ́n èrò náà kò sí nígbà gbogbo tí wọ́n ṣàlàyé rẹ̀ lóòrèkóórè. Ojúewé yìí bo ohun ti o túmọ̀, ìgbà tí ìwọ nílò rẹ gan-an ni, àwọn àdéhùn àdàkàdekẹ àti irú irinṣẹ́ wo lo ṣe atilẹyin fún un lónìí.
+## Ìgbà wo ló yẹ kí o lo ìtọ́jú ààlà?
 
----
+Ìtọ́jú ààlà bójú mu nígbà tí **pípàdánù kọ́kọ́rọ́ kan tàbí ènìyàn kan kò yẹ kí ó túmọ̀ sí pípàdánù owó náà**.
 
-## TL;DR
-
-- **FROST** jẹ ki ẹgbẹ awọn oniwun bọtini jọ ṣakoso adirẹsi Zcash ti o ni aabo laisi ẹnikan nikan nini gbogbo bọtini ikọkọ.
-- A **t-ti n** ìlà tumo si: t eniyan gbọdọ co-forukọsilẹ lati na; eyikeyi t-1 tabi kere le ko gbe awọn owo nikan.
-- Awọn iṣowo wo bi eyikeyi miiran ti a fi aabo pamọ  ko si atẹle on-chain n ṣafihan pe ibuwọlu alabọde ni o lo.
-- Eyi yatọ si ti multigin transparant (eyi to jẹ gbangba lori-agbelebu ati Zcash ti ṣe atilẹyin fun igba pipẹ)  FROST ṣiṣẹ laarin adagun ipamọ.
-- Ó wúlò fún àwọn DAO, ilé-ìtajà, iṣẹ́ ìtọjú owó, àpapọ̀ ìṣúnná àti ẹgbẹ́ òṣìṣẹ́ - níbikíbi tí a kò ti lè gba ibi kan ṣoṣo tó bá jẹ́ pé kókó pàtó ni ó kùnà.
-
----
-
-## What is FROST in plain language?
-
-ro pe awọn alabaṣiṣẹpọ iṣowo mẹta kọọkan ni apakan kan ti bọtini. lati lo lati inu apamọwọ pinpin wọn, eyikeyi meji ninu awọn mẹtẹẹta gbọdọ gba ati fọwọsi-aṣẹ. idunadura to wa bi o ṣe jẹ deede si firanṣẹ ẹni lasan  ko si oluwoye le sọ lati blockchain pe ọpọlọpọ eniyan kopa.
-
-FROST (**Flexible Round-Optimized Schnorr Threshold Signatures **) ni ìlànà ìkọ̀wé tí ó jẹ́ kí èyí ṣeé ṣe fún Zcash. O ti dá sílẹ̀ láti ọwọ́ Chelsea Komlo (Yunifásítì Waterloo/Zcash Foundation) àti Ian Goldberg.
-
-Àwọn ohun-ìní pàtàkì:
-
-- **Iwọn-oorun**: awọn t - ti n oludasiwe nikan nilo lati kopa (fun apẹẹrẹ 2-ti-3, 3-ti-5)
-- **Shielded**: ṣiṣẹ laarin Orchard ìpamọ pool  iye, oluṣowo, ati olugba duro ikọkọ
-- **Awọn ti ko ni iyatọ**: ìforúkọsílẹ̀ tí ó kẹ́yìn dàbí gbogbo àwọn àdàkọ Zcash mìíràn tó ní ìdènà-ìṣàmúlò.
-- **Kì í ṣe ìpamọ́**: kò sí ẹnìkan tó ní kókó náà  kódà olùṣètò ò lè rí i gbà.
-
----
-
-## Ìgbà wo ló yẹ kó o lo àṣẹ tí wọ́n fún ẹ láti máa bá ọmọ rẹ lò?
-
-Ìpamọ́ ìkókó lóhun tó bọ́gbó̀n mu nígbà tí **ìṣubú kókó kan tàbí ẹnìkan kò níí túmọ̀ sí pípàdánù owó náà**.
-
-| Ipò | Kí nìdí tí ìtọ́jú ààlà ilẹ̀ fi ń ranni lọ́wọ́ |
+| Ipò | Ìdí tí ìtọ́jú ààlà fi ń ṣèrànwọ́ |
 |-----------|----------------------------|
-| **DAO tabi iṣura ẹgbẹ** | Kò sí olùdarí kan ṣoṣo tó lè yọ owó kúrò ní ẹyọ kan; ó nílò ìfọwọ́sowọ́pọ̀ |
-| **Paṣipaarọ tabi olutọju** | Pinpin eewu pataki kọja awọn agbegbe aabo tabi awọn oṣiṣẹ |
-| **Ibi ipamọ otutu ti ara ẹni (pẹlu idile ti o gbẹkẹle)** | Méjì nínú mẹ́ta láàárín ìwọ àti àwọn ọmọ ìdílé méjì — ẹ kú tàbí kí ẹ pàdánù àǹfààní, owó kò ní pàdánù |
-| **Ẹ̀kọ́ ìtọ́jú** | Olùrà, olùtajà, àti olùdájọ́ ní ìpín kan; ìtúsílẹ̀ owó nígbà tí àwọn méjì bá gbà láti ṣe bẹ́ẹ̀ |
-| **Ìsanwó owó ìrànlọ́wọ́ tó níye lórí** | ZCG-style: nilo ọpọlọpọ awọn olufowosi ominira ṣaaju ki o to sanwo jade |
-| **Ìṣàkóso kọ́kọ́rọ́ olùgbékalẹ̀** | Dènà ewu inu — kò sí onímọ̀ ẹ̀rọ kan ṣoṣo tó lè da owó ìfowópamọ́ ìṣètò sílẹ̀ |
+| **Àpótí owó DAO tàbí ẹgbẹ́** | Kò sí alákóso kan ṣoṣo tó lè gba gbogbo owó lọ láìsí ìfọwọ́sí àwọn ẹlòmíràn; ó nílò ìfohùnṣọ̀kan |
+| **Pẹpẹ pàṣípààrọ̀ tàbí olùtọ́jú** | Ó pín ewu kọ́kọ́rọ́ sí àwọn agbègbè ààbò tàbí àwọn òṣìṣẹ́ ọ̀tọ̀ọ̀tọ̀ |
+| **Ìpamọ́ tútù ti ara ẹni (pẹ̀lú ẹbí tí o fọkàn tán)** | 2-of-3 láàárín ìwọ àti àwọn mẹ́ńbà ẹbí méjì — bí o bá kú tàbí pàdánù àǹfààní láti wọlé, owó náà kò ní sọnù |
+| **Escrow** | Olùrà, olùtajà, àti alárinà kọ̀ọ̀kan ní ìpín kan; owó náà máa ń tú sílẹ̀ nígbà tí méjì bá fohùn ṣọ̀kan |
+| **Ìsanwó owó ìtìlẹ́yìn tó níye lórí** | Irú ZCG: ó nílò ọ̀pọ̀ àwọn olùfọwọ́sí olómìnira kí owó tó lè jáde |
+| **Ìṣàkóso kọ́kọ́rọ́ Olùdàgbàsókè Sọ́fítíwè** | Dènà ewu láti ọ̀dọ̀ ẹni inú ilé-iṣẹ́ — kò sí onímọ̀ ẹ̀rọ kan ṣoṣo tó lè gba owó ìnáwó protocol lọ |
 
-O lè máà nílò ìpamọ́ tí ó kéré fún àpò-ìwé ti ara ẹni tóo ń darí nìkan, iye owó díẹ̀ tàbí àwọn ipò níbi tí ètò ìṣètò kún sí i ju kí o dín ewu kù.
+Ó ṣeé ṣe kí o **má** nílò ìtọ́jú ààlà fún Àpò Owó (wallet) ti ara ẹni tí ìwọ nìkan ló ń ṣàkóso, fún owó díẹ̀, tàbí ní àwọn ipò tí ìṣòro àfikún ìṣọ̀kan ju ìdínkù ewu lọ.
 
----
+## Kí ni FROST ní èdè tí ó rọrùn láti lóye?
 
-## Báwo ló ṣe yàtọ̀ sí aláṣẹ tó ń fọwọ́ ara rẹ̀ hàn?
+Fojú inú wo pé àwọn alábàáṣiṣẹ́ mẹ́ta ní kọ́kọ́rọ́ kan, tí ẹnì kọ̀ọ̀kan sì ní apá kan nínú rẹ̀. Láti ná owó láti inú Àpò Owó (wallet) tí wọ́n jọ ń lò, ó kéré tán méjì nínú àwọn mẹ́tẹ̀ẹ̀ta gbọ́dọ̀ fohùn ṣọ̀kan kí wọ́n sì jọ fọwọ́ sí i. Ìṣípò Owó (transaction) tí ó bá yọrí sí i máa ń jọ ìfiranṣẹ́ ẹni kọ̀ọ̀kan débi pé kò yàtọ̀ rárá — kò sí olùwòran tó lè mọ̀ láti inú blockchain pé ọ̀pọ̀ ènìyàn ló kópa.
 
-Zcash ti pẹ atilẹyin multisig ṣiṣan  awọn bọtini pupọ nilo lati lo lati t-adiresi. Ṣugbọn multigin ṣiṣi ni idiyele aṣiri pataki: ** ọna ṣiṣe multisig, gbogbo awọn bọteni gbangba, ati gbogbo awọn onifiranṣẹ han lori blockchain**.
+FROST (**Flexible Round-Optimized Schnorr Threshold Signatures**) ni protocol cryptography tó mú kí èyí ṣeé ṣe fún Zcash Tí a dáàbò bò. Chelsea Komlo (University of Waterloo / Zcash Foundation) àti Ian Goldberg ló dá a sílẹ̀.
 
-FROST yanju eyi nipa ṣiṣe ni inu adagun ti a fi oju pa:
+Àwọn ànímọ́ pàtàkì:
 
-| | Àwọn àmì ìṣíkiri tí ó hàn gbangba | Ààlà FROST (tí a dáàbò bò) |
+- **Ààlà**: àwọn olùfọwọ́sí t nínú n nìkan ló nílò láti kópa (fún àpẹẹrẹ, 2-of-3, 3-of-5)
+- **Tí a dáàbò bò**: ó ń ṣiṣẹ́ nínú Púùlù (pool) Àṣírí (privacy) Orchard — iye owó, olùránṣẹ́, àti olùgbà wà ní ìkọ̀kọ̀
+- **Tí a kò lè yà sọ́tọ̀**: Àmì-ìfọwọ́sí Kíríptógíràfì ìkẹyìn dà bí ti Ìṣípò Owó Tí a dáàbò bò Zcash èyíkéyìí
+- **Kì í ṣe ti olùtọ́jú**: kò sí ẹgbẹ́ kan ṣoṣo tó ní kọ́kọ́rọ́ kíkún rí — kódà olùṣàkóso kò ní í
+
+## Bí ó ṣe yàtọ̀ sí multisig gbangba
+
+Zcash ti ń ṣe àtìlẹ́yìn fún multisig gbangba tipẹ́ — ọ̀pọ̀ kọ́kọ́rọ́ ni a nílò láti ná owó láti inú àdírẹ́sì t-address kan. Ṣùgbọ́n multisig gbangba ní iye owó Àṣírí (privacy) tó ga: **ètò multisig, gbogbo àwọn kọ́kọ́rọ́ gbogbogbòò, àti gbogbo àwọn olùfọwọ́sí hàn gbangba lórí blockchain**.
+
+FROST yanjú èyí nípa ṣíṣiṣẹ́ nínú Púùlù tí a dáàbò bò:
+
+<div className="hidden md:block">
+
+| | Multisig gbangba | FROST ààlà (tí a dáàbò bò) |
 |--|---------------------|--------------------------|
-| Adágún omi | Ṣíṣípayá (gbangba) | Orchard (tí a fi ààbò pamọ́) |
-| Àwọn àmì tí a lè rí lórí ẹ̀wọ̀n | Bẹ́ẹ̀ni — gbogbo àwọn kọ́kọ́rọ́ gbogbogbò tí a ti tú síta | Rárá — a kò lè yà á sọ́tọ̀ kúrò lára owó tí a fi ọwọ́ kan ṣoṣo ná |
-| Àwọn iye tí a lè rí | Bẹ́ẹ̀ni | No |
-| Ìṣètò tó yẹ | Ìwé àfọwọ́kọ lórí ẹ̀wọ̀n | Ìbánisọ̀rọ̀ tí kò ní ẹ̀wọ̀n |
-| Ìpamọ́ | Kò sí | Ìpamọ́ tí a dáàbò bo ní kíkún |
+| Púùlù | Gbangba (fífẹ́ sí gbogbo ènìyàn) | Orchard (tí a dáàbò bò) |
+| Ṣé àwọn olùfọwọ́sí hàn lórí on-chain? | Béẹ̀ni — gbogbo àwọn kọ́kọ́rọ́ gbogbogbòò hàn | Rárá — kò yàtọ̀ sí ìnáwó olùfọwọ́sí kan ṣoṣo |
+| Ṣé iye owó hàn? | Béẹ̀ni | Rárá |
+| Ìṣọ̀kan tí a nílò | Àkọsílẹ̀ on-chain | Ìyípo ìbánisọ̀rọ̀ off-chain |
+| Àṣírí | Kò sí | Àṣírí Tí a dáàbò bò kíkún |
 
----
+</div>
 
-## Àwọn àdéhùn àti àwọn ààlà tó wà nínú rẹ̀
+<div className="md:hidden my-4 space-y-3">
 
-FROST is powerful, but it comes with real trade-offs you should understand before using it:
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Àwọn ìnáwó tó ń lọ láwùjọ
-Àwọn aláṣẹ gbọdọ̀ wà lórí-ayé lẹ́ẹ̀kan náà (tàbí ní nǹkan bí bẹ́ẹ̣) láti parí ìdìbò tí ó ń fọwọ́ sí ìwé. Bí àwọn t tó bá fi ọwọ́ siwé rẹ bá pín káàkiri àgbègbè àkókò tàbí àjọṣepọ̀ tí kò ṣeé gbára lé, owó náání nílò ètò ìṣètò ti pópó alákòókò kan ṣoṣo ò lè ṣe é.
+**Púùlù**
 
-### Kò sí ìforúkọsílẹ̀ tí kò bá tó láti ṣe é.
-Ti awọn oludari bọtini ko ba to (ti o ni aisan, rin irin-ajo, ti ko dahun), owo jẹ igba diẹ. Yan opin rẹ ati pin nọmba iṣọra  2-of-3 jẹ ifarada ju 2-of-2.
+Multisig gbangba: Gbangba (fífẹ́ sí gbogbo ènìyàn)
 
-### Àjọṣe ìbílẹ̀-ìkọ́lé
-Ṣiṣeto FROST nilo ayẹyẹ ipilẹṣẹ bọtini pinpin (DKG) nibiti gbogbo awọn olukopa n wa lori ayelujara papọ. Eyi jẹ iṣẹlẹ ẹẹkan, ṣugbọn o gbọdọ ṣe ni iṣọra  ti awọn alabaṣepọ ba farapa lakoko DKG, aabo ko lagbara.
+FROST ààlà (tí a dáàbò bò): Orchard (tí a dáàbò bò)
 
-### Àwọn irinṣẹ́ náà ṣì ń dàgbà sí i ni.
-FROST fun Zcash ti a fi bo jẹ tuntun. Igbesẹ IETF (draf-irtf-cfrg-frost) ni ogbo, ṣugbọn awọn iṣọpọ apamọwọ wa ni opin. Ṣe ireti diẹ ninu awọn eti alarawọn akawe si apoti apamọ bọtini kan ṣoṣo deede .
+</div>
 
-### Ìdàgbàsókè ìmúbọ̀sípò
-Ṣíṣáyọ̀ kan kìí ṣe òpin ayé (èyí ni àlàfo), ṣùgbọ́n ètò ìmúpadàbọ̀ gbọdọ̀ wà ní àkọsílẹ̀ ṣáájú. Ta ló ń tọjú àwọn ẹ̀dà afẹsẹ̀yìn? Kí ló máa ṣẹlẹ̀ bí a bá pàdánù méjì lẹ́ẹ̀kan náà?
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
----
+**Ṣé àwọn olùfọwọ́sí hàn lórí on-chain?**
 
-## Ta ni ó ń kọ́ ilé pẹ̀lú FROST lórí Zcash?
+Multisig gbangba: Béẹ̀ni — gbogbo àwọn kọ́kọ́rọ́ gbogbogbòò hàn
 
-### Zcash Foundation — frost.zfnd.org
-The Zcash Foundation has shipped a working FROST implementation and a demo site. This is the reference implementation used for testing and development.
+FROST ààlà (tí a dáàbò bò): Rárá — kò yàtọ̀ sí ìnáwó olùfọwọ́sí kan ṣoṣo
 
-### Àwòkẹ́kò́ó Ywallet FROST
-Ywallet had an early FROST demo integration, walked through in the [Itọsọna ifihan ti Ywallet FROST](/guides/Ywallet_FROST_Demo). Ywallet ti wa ni ko si siwaju sii ntọju ati ki o yoo ko ba updated fun Ironwood, ki ka awọn itọnisọna bi abẹlẹ dipo ju nkankan lati ṣiṣe loni. Zkool, lati kanna Olùgbéejáde, jẹ awọn n ṣetọju arọpo ati akojọ FROST multisig laarin awọn oniwe-ara ẹya ara ẹrọ.
+</div>
 
-### ZecHub Hackathon 2026  Awọn iṣẹ orin FROST
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Àkọlé àwòrán, Ẹ̀ka eré ìdárayá FROST ni ó jẹ́ èyí tí wọ́n fi ìdíje mú jùlọ ní ZecHub Hackathon 2026. Àwọn iṣẹ́ àkànṣe:
+**Ṣé iye owó hàn?**
 
-- **ZecVault**  2 ninu 3 escrow ti o ni aabo lori mainnet (aaye FROST)
-- **Iṣọ́**  ìpamọ̀ díẹ̀ fún Zcash tí a fi ààbò ṣe pẹlú UX tó dá lórí igbasilẹ-àtúnṣe.
+Multisig gbangba: Béẹ̀ni
 
-### Coinbase
-Coinbase kọ iṣelọpọ FROST fun awọn ọna ṣiṣe ibuwọlu ti o ni opin (fun Bitcoin), pẹlu awọn atunṣe ti o yọ ipele preprocessing ati pin ipa apapọ laarin gbogbo awọn olukopa. Iriri wọn jẹrisi awoṣe aabo FROST lori iwọn iṣelopọ.
+FROST ààlà (tí a dáàbò bò): Rárá
 
----
+</div>
 
-## Bí ìjíròrò nípa fífi èdè adití sọ̀rọ̀ ṣe ń ṣiṣẹ́ (tí a mú rọrùn)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. **Seto (nígbàkan):** Gbogbo àwọn olùkópa n ṣe ayẹyẹ ìpilẹ̀ṣẹ̀ kókó tí a pín káàkiri. Olúkúlùkù gba àlàfo ìdánimò; wọ́n ń mú kí ó jẹ́ kọkọ-kọọkan ni gbogbo ènìyàn mọ ọ̀nà náà. Kò sí ẹni tó mọ òpópónà àṣírí rẹ̀ ní odidi.
+**Ìṣọ̀kan tí a nílò**
 
-2. **Coordinate signatories:** Nígbà tí ó bá pọn dandan láti náwó, olùṣètò (tí yóò jẹ́ ọ̀kan lára àwọn tó fọwọ́ sí ìwé náà) máa ń gba ìmúṣẹ àgbékalẹ̀ owó látọ̀dọ̀ gbogbo àwọn akópa tí wọ́n múra tán láti ṣe bẹ.
+Multisig gbangba: Àkọsílẹ̀ on-chain
 
-3. **Igbesẹ 1:** Olukuluku ti o kopa ninu ifọwọsi naa n ṣe agbekalẹ nonce kan ati ki o tan kaakiri adehun (ti gbogbo eniyan, kii ṣe alara.
+FROST ààlà (tí a dáàbò bò): Ìyípo ìbánisọ̀rọ̀ off-chain
 
-4. **Igbesẹ 2:** Olukuluku ti o kopa ninu ifọwọsi ṣe iṣiro iforukọsilẹ apakan wọn nipa lilo shard ikọkọ ati igbohunsafefe rẹ.
+</div>
 
-5. **Aggregation:** Olùṣètò náà pa àwọn ìdìmọ̀ díẹ̀ pọ̀ sínú àmì Schnorr kan tí ó kẹ́yìn  kò lè yàtọ̀ nínú ẹ̀ka láti inú ìwé-ìdílé.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. **Ifihan:** Iṣowo naa ni a ṣe igbohunsafefe si nẹtiwọọki Zcash bi o ti jẹ deede.
+**Àṣírí**
 
-Ti eyikeyi onisowo ba firanṣẹ ibuwọlu idapọ, ilana naa ṣe idanimọ wọn ati awọn aborti (wọn ti yọ kuro ninu awọn akoko iwaju). Iṣọkan ṣẹlẹ ni ita-pupọ  blockchain nikan ri iṣowo ikẹhin.
+Multisig gbangba: Kò sí
 
----
+FROST ààlà (tí a dáàbò bò): Àṣírí Tí a dáàbò bò kíkún
 
-## Yíyan àwọn ìlànà ìlà rẹ
+</div>
 
-| Ṣeto | Ìfaradà | Ewu |
+</div>
+
+## Bí ìpàdé ìfọwọ́sí ṣe ń ṣiṣẹ́
+
+1. **Ìṣètò (ẹ̀ẹ̀kan ṣoṣo):** Gbogbo àwọn olùkópa n ń ṣe ayẹyẹ ìṣẹ̀dá kọ́kọ́rọ́ pínpín (DKG). Olúkúlùkù gba ẹ̀ka kọ́kọ́rọ́ àdáni kan; a sì ń yọ kọ́kọ́rọ́ gbogbogbòò tí a jọ ń lò jáde. Kò sí ẹgbẹ́ kankan tó mọ gbogbo kọ́kọ́rọ́ àdáni náà.
+
+2. **Ṣètò ìfọwọ́sí:** Nígbà tí a bá nílò láti ná owó, olùṣàkóso kan (tí ó lè jẹ́ ọ̀kan lára àwọn olùfọwọ́sí) gba commitments láti ọ̀dọ̀ àwọn olùkópa t tí wọ́n múra tán láti fọwọ́ sí i.
+
+3. **Ìyípo 1:** Olùfọwọ́sí kọ̀ọ̀kan tó kópa dá nonce kan sílẹ̀, ó sì kéde commitment (ohun gbogbogbòò, tí kì í ṣe ohun ìkọ̀kọ̀).
+
+4. **Ìyípo 2:** Olùfọwọ́sí kọ̀ọ̀kan tó kópa ṣírò àmì-ìfọwọ́sí apá kan nípa lílo ẹ̀ka kọ́kọ́rọ́ àdáni rẹ̀, ó sì kéde rẹ̀.
+
+5. **Àkójọpọ̀ (Aggregation):** Olùṣàkóso náà so àwọn àmì-ìfọwọ́sí apá kan t pọ̀ láti ṣe Àmì-ìfọwọ́sí Kíríptógíràfì Schnorr ìkẹyìn — èyí tí kò ṣeé yà sọ́tọ̀ lórí on-chain kúrò lọ́dọ̀ Àmì-ìfọwọ́sí Kíríptógíràfì ẹni kan ṣoṣo.
+
+6. **Ìkéde:** A kéde Ìṣípò Owó náà sí Nẹ́tíwọ́ọ̀kì Zcash gẹ́gẹ́ bí ó ti ṣe déédéé.
+
+Bí olùfọwọ́sí èyíkéyìí bá fi àmì-ìfọwọ́sí apá kan tí kò bójú mu ránṣẹ́, protocol náà dá a mọ̀, ó sì dá iṣẹ́ dúró (a ó yọ ọ́ kúrò nínú àwọn ìpàdé ọjọ́ iwájú). Ìṣọ̀kan máa ń wáyé off-chain — blockchain kìkì Ìṣípò Owó ìkẹyìn ló rí.
+
+## Yíyan ààlà rẹ
+
+| Ètò | Agbára ìfaradà | Ewu |
 |-------|-----------|------|
-| 1-of-1 | Kò sí ìfaradà — ojú kan ṣoṣo ti ìkùnà | Pípàdánù pàtàkì = pípadánù títí láé |
-| 2-of-2 | Àwọn méjèèjì gbọ́dọ̀ ní àwọn olùfọwọ́sowọ́pọ̀ — láìsí ìfaradà àṣìṣe | Ọkan ti ko si = owo ti a ti dina |
-| 2-of-3 | Àkójọpọ̀ kan lè sọnù tàbí kí ó wà láìsí | Ààlà ààbò tó kéré sí i ju 3 nínú 5 lọ |
-| 3-of-5 | A le sọ awọn ege meji nù; aabo to lagbara | Awọn iṣẹ iṣedopọ diẹ sii |
-| 3-of-7 | Ipele ile-iṣẹ; gba awọn ikuna meji | Iye owo iṣiṣẹpọ giga |
+| 1-of-1 | Kò fara da ìṣòro — ibi ìkùnà kan ṣoṣo | Pípàdánù kọ́kọ́rọ́ = pípàdánù títí láé |
+| 2-of-2 | Gbọdọ̀ ní àwọn olùfọwọ́sí méjèèjì — kò fara da ìkùnà | Ẹni kan kò bá sí = owó di dídì |
+| 2-of-3 | A lè pàdánù ẹ̀ka kọ́kọ́rọ́ kan tàbí kí ó má sí | Ààlà ààbò kéré ju 3-of-5 lọ |
+| 3-of-5 | A lè pàdánù ẹ̀ka kọ́kọ́rọ́ méjì; ààbò lágbára | Ìṣọ̀kan gba àkókò àti ìsapá sí i |
+| 3-of-7 | Ìpele ilé-iṣẹ́ ńlá; ó fara da ìkùnà méjì | Iye ìṣọ̀kan ga |
 
-Ìbẹ̀rẹ̀ tó wúlò fún ọ̀pọ̀lọpọ̀ àwọn ẹgbẹ́: **2-of-3** (ìmúrasílẹ̀, ìfọwọ́sowọ́pọ̀ tí ó kéré jù) tàbí **3-of-5** (àjọṣe ilé-iṣẹ́, ààbò gíga).
+Ètò ìbẹ̀rẹ̀ tó wúlò fún ọ̀pọ̀ ẹgbẹ́: **2-of-3** (ó fara da ìṣòro, ìṣọ̀kan díẹ̀) tàbí **3-of-5** (fún ilé-iṣẹ́, ààbò tó lágbára sí i).
 
----
+## Àwọn àǹfààní àti àléébù àti àwọn ààlà
 
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
+- **Ìṣòro ìṣọ̀kan.** Àwọn olùfọwọ́sí gbọ́dọ̀ wà lórí ayélujára lẹ́ẹ̀kan náà (tàbí kí wọ́n fẹ́rẹ̀ẹ́ ṣe bẹ́ẹ̀) láti parí ìyípo ìfọwọ́sí kan. Bí àwọn olùfọwọ́sí t rẹ bá wà ní àwọn àgbègbè àkókò ọ̀tọ̀ọ̀tọ̀ tàbí tí ìsopọ̀ wọn kò ṣeé gbẹ́kẹ̀ lé, ìnáwó yóò nílò ìṣọ̀kan tí Àpò Owó tí ẹni kan ṣoṣo ń lò kò nílò.
+- **Kò sí ìfọwọ́sí bí iye tó yẹ kò bá sí.** Bí iye tó tó àwọn olùní kọ́kọ́rọ́ kò bá sí (nítorí àìsàn, ìrìn-àjò, tàbí àìdáhùn), owó kò lè ná fún ìgbà díẹ̀. Fi ìṣọ́ra yan ààlà àti iye ìpín — 2-of-3 fara da ìṣòro dáadáa ju 2-of-2 lọ.
+- **Ayẹyẹ ìṣẹ̀dá kọ́kọ́rọ́.** Ṣíṣètò FROST nílò ayẹyẹ ìṣẹ̀dá kọ́kọ́rọ́ pínpín (DKG) tí gbogbo àwọn olùkópa n yóò wà lórí ayélujára papọ̀. Èyí máa ń ṣẹlẹ̀ lẹ́ẹ̀kan ṣoṣo, ṣùgbọ́n ó gbọ́dọ̀ ṣe é pẹ̀lú ìṣọ́ra — bí wọ́n bá gbogun ti àwọn olùkópa nígbà DKG, ààbò yóò bàjẹ́.
+- **Àwọn irinṣẹ́ ṣì ń dàgbà.** FROST fún Zcash Tí a dáàbò bò ṣì jẹ́ tuntun díẹ̀. FROST jẹ́ ìlànà tí a ti tẹ̀ jáde ([RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), Okudu 2024), ṣùgbọ́n àwọn Àpò Owó tó ti so mọ́ ọn kò pọ̀. Rètí àwọn ìṣòro kéékèèké díẹ̀ ní ìfiwéra pẹ̀lú Àpò Owó kọ́kọ́rọ́ kan ṣoṣo tí ó wọ́pọ̀.
+- **Ìṣòro ìgbàpadà.** Pípàdánù ẹ̀ka kọ́kọ́rọ́ kan kì í ṣe òpin ayé (ìdí nìyẹn tí a fi lo ààlà), ṣùgbọ́n a gbọ́dọ̀ kọ ètò ìgbàpadà sílẹ̀ ṣáájú. Ta ni ó ní àwọn àfikún ẹ̀dà ààbò? Kí ló ṣẹlẹ̀ bí a bá pàdánù ẹ̀ka kọ́kọ́rọ́ méjì lẹ́ẹ̀kan náà?
 
-- [FROST  Ìdánwò ìbúgbàù tó jinlẹ̀](FROST.md)  àwọn ìsọfúnni nípa ìlànà sísọ nǹkan níkòó (DKG, yíyẹwọ̀n àtẹ́lẹwọ́, ẹrí ìdánilójú)
-- [Ywallet FROST Àtẹ̀wò Ìtọ́sọ́nà](/guides/Ywallet_FROST_Demo)  ìsàlẹ̀, Ywallet kò tún níí ṣe àbójútó mọ́.
-- [Àwọn Kókó Ìwòran](Viewing_Keys.md)  wíwọlé kíkà nìkan sí àwọn àdírésì tí a fi ààbò bo (tí ó ṣe afikun si ìpamọ́ òpin)
-- [Awọn ohun-ini ti a fi aabo Zcash pamọ](Zcash_Shielded_Assets.md)  FROST tun jẹ ipilẹ pataki fun iṣedede ZSA
+## Ta ló ń lo FROST
 
-## Àwọn Owó-ìṣúnná owó
+<div className="hidden md:block">
 
-- [Ìwé ìwádìí FROST (Komlo & Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
-- [Àkọlé ìlànà IETF FROST (àkójọ-irtf-cfrg-frost)](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/)
-- [Ìmúṣẹ FROST ti àjọ Zcash Foundation](https://frost.zfnd.org)
-- [Chelsea Komlo  Kí ni àwọn Àmì Ìdìbò? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
-- [Coinbase  Àwọn Àmì-ìdìwọ̀ Oníṣàmúlò tí ó pọ́n sí i](https://www.coinbase.com/blog/threshold-digital-signatures)
-- [ROAST  Awọn Ibuwọlu Iwọn-ipele Async Schnorr ti o lagbara (Blockstream)](https://eprint.iacr.org/2022/550.pdf)
+| Iṣẹ́ akanṣe | Ohun tí ó jẹ́ | Ohun tí a fi ń lò ó |
+| --- | --- | --- |
+| **[ZF FROST àwọn ibi ìkàwé](https://frost.zfnd.org)** | Àwọn ìmúṣẹ Rust ti [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) tí Zcash Foundation ń bójú tó, tí a ṣàkọsílẹ̀ nínú Ìwé ZF FROST. | Ìmúṣẹ àpẹẹrẹ fún kíkọ àti dídán wò |
+| **[Zkool](https://hhanh00.github.io/zkool2)** | Àwọn àkáǹtì multisig Tí a dáàbò bò tí a gbé ka orí FROST, pẹ̀lú ìṣẹ̀dá kọ́kọ́rọ́ pínpín àti láìsí olùṣàkóso àárín gbùngbùn. Ó jẹ́ arọ́pò Ywallet tí a ṣì ń bójú tó. Wo ìtọ́sọ́nà multisig [Zkool](/guides/zkool-multisig). | Ṣíṣe multisig pẹ̀lú ọwọ́ nípa lílo Àpò Owó |
+| **[Ywallet FROST àfihàn](/guides/ywallet-frost-demo)** | Ìṣọ̀kan FROST ìjímìjí kan. A kò tún ń bójú tó Ywallet, a kò sì ní ṣe àtúnṣe rẹ̀ fún Ironwood. | Kíka ìsọfúnni ìpilẹ̀ nìkan |
+| **Coinbase (níta Zcash)** | Ìmúṣẹ FROST tí a ń lò gan-an fún àwọn ètò ìfọwọ́sí ààlà wọn, fún Bitcoin, tí a ti yọ ìpele ìmúrasílẹ̀ kúrò, tí gbogbo àwọn olùkópa sì ń pín ipa olùkójọpọ̀. | Ẹ̀rí pé àwòṣe náà ń ṣiṣẹ́ ní ìwọ̀n iṣẹ́ gidi |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[ZF FROST àwọn ibi ìkàwé](https://frost.zfnd.org)**
+
+Àwọn ìmúṣẹ Rust ti [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) tí Zcash Foundation ń bójú tó, tí a ṣàkọsílẹ̀ nínú Ìwé ZF FROST.
+
+*Ìmúṣẹ àpẹẹrẹ fún kíkọ àti dídán wò.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zkool](https://hhanh00.github.io/zkool2)**
+
+Àwọn àkáǹtì multisig Tí a dáàbò bò tí a gbé ka orí FROST, pẹ̀lú ìṣẹ̀dá kọ́kọ́rọ́ pínpín àti láìsí olùṣàkóso àárín gbùngbùn. Ó jẹ́ arọ́pò Ywallet tí a ṣì ń bójú tó. Wo ìtọ́sọ́nà multisig [Zkool](/guides/zkool-multisig).
+
+*Ṣíṣe multisig pẹ̀lú ọwọ́ nípa lílo Àpò Owó.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Ywallet FROST àfihàn](/guides/ywallet-frost-demo)**
+
+Ìṣọ̀kan FROST ìjímìjí kan. A kò tún ń bójú tó Ywallet, a kò sì ní ṣe àtúnṣe rẹ̀ fún Ironwood.
+
+*Kíka ìsọfúnni ìpilẹ̀ nìkan.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Coinbase (níta Zcash)**
+
+Ìmúṣẹ FROST tí a ń lò gan-an fún àwọn ètò ìfọwọ́sí ààlà wọn, fún Bitcoin, tí a ti yọ ìpele ìmúrasílẹ̀ kúrò, tí gbogbo àwọn olùkópa sì ń pín ipa olùkójọpọ̀.
+
+*Ẹ̀rí pé àwòṣe náà ń ṣiṣẹ́ ní ìwọ̀n iṣẹ́ gidi.*
+
+</div>
+
+</div>
+
+## Àwọn ojú-ewé tó jọ mọ́ ọn
+
+- [FROST, àlàyé ìmọ̀-ẹ̀rọ jíjinlẹ̀](/zcash-tech/frost): protocol náà fúnra rẹ̀ (DKG, àwọn ìyípo ìfọwọ́sí, àti proofs ààbò).
+- [Ywallet FROST Ìtọ́sọ́nà àfihàn](/guides/ywallet-frost-demo): ìsọfúnni ìpilẹ̀ nìkan, a kò tún ń bójú tó Ywallet.
+- [Àwọn Kọ́kọ́rọ́ Ìwò](/zcash-tech/viewing-keys): àǹfààní kíkà nìkan sí àwọn Àdírẹ́sì Tí a dáàbò bò, tó ń ṣàfikún sí ìtọ́jú ààlà.
+- [Zcash Àwọn Ohun-ìní Tí a dáàbò bò](/zcash-tech/zcash-shielded-assets): FROST tún jẹ́ ohun èlò ìpìlẹ̀ fún ìtújáde ZSA.
+
+## Àwọn ohun èlò ìtọ́kasí
+
+- [FROST ìwé ìwádìí (Komlo àti Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
+- [RFC 9591: Protocol FROST (IETF, Okudu 2024)](https://www.rfc-editor.org/rfc/rfc9591.html)
+- [Zcash Foundation Ìmúṣẹ FROST](https://frost.zfnd.org)
+- [Chelsea Komlo — Kí ni Àwọn Ìfọwọ́sí Ààlà? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
+- [Coinbase — Àwọn Ìfọwọ́sí Dídíjítà Ààlà](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [ROAST — Àwọn Ìfọwọ́sí Ààlà Schnorr Alágbára Asynchronous (Blockstream)](https://eprint.iacr.org/2022/550.pdf)

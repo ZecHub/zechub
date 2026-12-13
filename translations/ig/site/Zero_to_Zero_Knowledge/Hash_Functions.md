@@ -1,99 +1,64 @@
-# Zero to Zero Knowledge: Ọrụ Hash [Hash Functions]
+# Zero to Zero Knowledge: Ọrụ Hash
 
-**Okwu Mmalite nke Usoro**  
-Nnọọ na usoro ọhụrụ: **Zero to Zero Knowledge**!  
+**Usoro:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-N'ime usoro a, anyị ga-amụta ihe ndị bụ isi gbasara teknụzụ dị iche iche na-abanye n'ime ụkpụrụ anyị na-echekwa Nzuzo [privacy].
+Usoro a na-akọwa ihe ndị bụ ntọala nke usoro na-echekwa Nzuzo (privacy). Akụkụ 1 bụ ọrụ hash (hash function), ngwá ọrụ bụ isi nke cryptography nke blockchains na-eji ejikọ blocks, tinye data n'ime commitment ma wepụta igodo. Ibe ndị sochirinụ n'usoro a na-adabere n'àgwà ndị akọwara ebe a.
 
----
+## Ihe ọrụ hash na-eme
 
-## Akụkụ 1: Ọrụ Hash [Hash Functions]
+Ọrụ hash na-anabata ntinye nke ogologo ọ bụla, wee mepụta nsonaazụ nwere ogologo a kapịrị ọnụ.
 
-Taa, anyị na-amalite na **Ọrụ Hash** — akụkụ dị mkpa nke cryptography [cryptography] a na-eji na blockchain. N'ikpeazụ n'ime usoro a, anyị ga-ekpuchi ụfọdụ isiokwu ndị dabere na njirimara ha.
+| Okwu | Ihe ọ pụtara |
+|---|---|
+| Ozi | Ntinye a ga-etinye na hash |
+| Ọrụ hash | Algọridim na-ahazi ntinye ahụ |
+| Uru hash (digest) | Nsonaazụ nwere ogologo a kapịrị ọnụ |
 
-### Gịnị bụ Ọrụ Hash?
+Gbanwee otu mkpụrụedemede n'ime ntinye ahụ, nsonaazụ ya agbanwezie kpamkpam. Ị nwere ike ịnwale nke a site na [ngwá ọrụ hash dị n'ịntanetị](https://cryptii.com/pipes/hash-function): tinye ederede ọ bụla ma tụnyere nsonaazụ algọridim dị iche iche.
 
-Ọrụ Hash na-anata ntinye [input] nke ogologo ọ bụla ma mepụta mmepụta [output] nke ogologo edobere.
+## Àgwà nke ọrụ hash cryptographic
 
-- **Ozi a ga-eme hash** = Ntinye  
-- **Algọridim a na-eji** = Ọrụ Hash  
-- **Mmepụta na-apụta** = Uru Hash [Hash Value]  
+| Àgwà | Ihe ọ pụtara |
+|---|---|
+| Deterministic | Otu ntinye na-enye otu nsonaazụ mgbe niile |
+| Na-eguzogide pre-image (otu ụzọ) | Ọ bụrụ na e nyere gị uru hash, ọ gaghị ekwe omume ịchọta ntinye na-emepụta ya |
+| Na-eguzogide second pre-image | Ọ bụrụ na e nyere gị otu ntinye, ọ gaghị ekwe omume ịchọta ntinye ọzọ nwere otu hash |
+| Na-eguzogide collision | Ọ gaghị ekwe omume ịchọta ntinye abụọ dị iche iche nwere otu hash |
 
+A na-enyocha ọrụ hash n'ezie dabere n'àgwà ndị a. Mgbe otu ọrụ kwụsịrị igosi otu n'ime ha n'ọrụ, e kwesịghị iji ya maka nchekwa.
 
-![Hash Function diagram](/content-images/Fn_NkFHXgAEtgse-474c24c373.webp)
+## Ọrụ hash ndị a na-ejikarị
 
-### Nwaa ya n'onwe gị!
+| Ọrụ | Ndetu |
+|---|---|
+| SHA-256 (ezinụlọ SHA-2) | Bitcoin na-eji ya; a na-ejikwa ya ebe niile |
+| SHA-3 (Keccak) | Ọkọlọtọ NIST kacha ọhụrụ, e wuru ya n'ụzọ dị iche na SHA-2 |
+| BLAKE2b | Ọ na-adị ngwa ma dịkwa nchebe. Zcash na-eji ya, dịka ọmụmaatụ n'ịmepụta igodo [ZIP 32](https://zips.z.cash/zip-0032) na ihe nchọpụta Azụmahia 244 [ZIP](https://zips.z.cash/zip-0244). Lee [blake2.net](https://www.blake2.net) |
+| MD5 | **Agbajiela ya.** Collisions nwere ike ime n'ezie, ya mere e kwesịghị iji ya maka nchekwa. Ọ ka dị naanị dị ka checksum ngwa ngwa nke na-abụghị maka nchekwa |
 
-Ka anyị jiri ngwá ọrụ a nweta nghọta bara uru!  
-Tinye ederede ọ bụla masịrị gị iji mepụta mmepụta nwere ogologo edobere. Lelee otú mmepụta si agbanwe dabere n'algọridim hash dị iche iche.
+## Ebe a na-eji ọrụ hash
 
-**Nwaa ya:** https://cryptii.com/pipes/hash-function
+### Nyocha iguzosi ike n'ezi ihe
 
----
+Checksum na-enye gị ohere ikwenye na agbanwebeghị ma ọ bụ mebie faịlụ. Mgbe ị na-ebudata ngwanrọ e-akpa ego, iji tụnyere hash e bipụtara na hash nke faịlụ gị na-egosi ma hà dakọtara.
 
-### Njirimara nke Ọrụ Hash Cryptographic
+### Osisi Merkle
 
-Ọrụ Hash Cryptographic ga-enwerịrị **njirimara 3** ndị a:
+Osisi Merkle (hash) na-akanye akwụkwọ ọ bụla site na hash nke data block, alaka nke ọ bụla sitekwa na hash nke ụmụ ya. Mgbọrọgwụ ya bụ commitment dị mkpirikpi maka data niile: enwere ike iji ụzọ hash dị mkpirikpi gosi na akwụkwọ ọ bụla so na ya. Osisi Merkle na-enyere ndị ọgbọ nọ na netwọk aka ịlele na agbanwebeghị data ha nwetara.
 
-1. **Otu ụzọ [One-way]** — Ọ ga-esiri ike nke ukwuu ịtụgharị Ọrụ Hash azụ  
-2. **Na-eguzogide nkukota [Collision Resistant]** — Ntinye abụọ dị iche ekwesịghị ime hash gaa n'otu mmepụta  
-3. **Nke a pụrụ ịdabere na ya [Deterministic]** — Maka ntinye ọ bụla, Ọrụ Hash ga na-enye otu nsonaazụ ahụ mgbe niile
+### Osisi commitment nke note Zcash
 
----
+Pools nke ndị e chebere echebe na-echekwa commitments nke note ha n'ime osisi Merkle. Onye na-emefu ego na-eji zero-knowledge proof gosi na note ya bụ otu n'ime akwụkwọ osisi ahụ, n'ekpugheghị nke ọ bụ. A na-eji hashes e mere ka ọ dị ọnụ ala ịlele n'ime proofs wuo osisi ahụ: hashes Pedersen na Sapling na Sinsemilla na Orchard. Nzuzo na-esite na commitments na proof; osisi ahụ bụ ihe a na-elele proof megide ya.
 
-### Ọrụ Hash A Na-ahụkarị
+### Hash nke blocks
 
-E nwere ụdị Ọrụ Hash dị iche iche. Ụfọdụ ọmụmaatụ:
+N'ime chains ụdị Bitcoin, isi block ọ bụla nwere hash nke block bu ya ụzọ, mgbọrọgwụ Merkle nke Azụmahia ndị dị na block ahụ, akara oge, ebumnuche ihe isi ike na nonce. A na-etinye SHA-256 ugboro abụọ n'isi ahụ iji nweta hash ya. Ịgbanwe block ọ bụla gara aga ga-agbanwe hash niile sochirinụ, nke a bụkwa ihe na-eme ka chain ghara ịgbanwe n'ọrụ.
 
-- Secure Hashing Algorithm (**SHA-3**)  
-- Message Digest Algorithm 5 (**MD5**)  
-- **BLAKE2b** — A na-eji ya na mmepụta igodo [key derivation] nke Zcash
+### Proof of work: Equihash
 
-**Okwu mmalite banyere BLAKE2**: https://www.blake2.net
+Ịgwụputa Zcash na-eji Equihash, algọridim proof-of-work nke siri ike n'ihe gbasara ebe nchekwa, nke e wuru n'elu nsogbu ụbọchị ọmụmụ e mere ka ọ gbasaa. Lee [Equihash: Proof-of-Work na-enweghị atụ nke dabeere na Nsogbu Ụbọchị Ọmụmụ E Mere Ka Ọ Gbasaa](https://eprint.iacr.org/2015/946).
 
----
+## Ọgụgụ ndị ọzọ
 
-### Ojiji Ọrụ Hash N'Ezi Ụwa
-
-#### 1. Hashing Maka Ịdị Mmasị Data (Nlele Ịdị Mmasị Data)
-Nlele ịdị mma data bụ ọmụmaatụ nke “Hashing Maka Ịdị Mmasị Data”. A na-eji ha emepụta checksums n'elu faịlụ data ma nye onye ọrụ nkwenye na data ahụ ziri ezi.
-
-![Integrity Hashing example](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
-
-#### 2. Osisi Merkle (Osisi Hash)
-**Osisi hash** ma ọ bụ **osisi Merkle** nwere alaka na node akwụkwọ ndị e ji hash cryptographic nke block data kpọọ aha.
-
-![Merkle Tree diagram](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
-
-Osisi Merkle bụ ọmụmaatụ nke **atụmatụ commitment cryptographic**. A na-ahụ mgbọrọgwụ osisi ahụ dịka commitment, a na-egosikwa na node akwụkwọ bụ akụkụ nke commitment mbụ.
-
-Ha na-enyocha data echekwara ma ọ bụ ebufere na netwọk P2P, na-ahụ na data enwetara n'aka ndị otu agbanwebeghị.
-
-#### 3. Osisi Note Commitment na Zcash
-N'ime pool ndị e chebere echebe nke Zcash **Sapling** & **Orchard**, a na-eji **Osisi Note Commitment** enyocha na Azụmahia dị irè megide consensus, ebe a na-ezobe onye zitere ya, onye natara ya & ego e ji mee ya nke ọma.
-
-#### 4. Hash Signature (block n'ụdị Bitcoin)
-**SHA256** bụ ọmụmaatụ nke “hash signature” a na-eji eme ka block ọ bụla dị na chain Bitcoin ghara ịgbanwe agbanwe. Ndị na-egwụputa na-eji hash nke block gara aga + hash nke Azụmahia niile dị na block ugbu a (hashMerkleRoot) + Timestamp + uru enweghị usoro / ihe isi ike netwọk maka block ọhụrụ.
-
-![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
-
-#### 5. Equihash (Zcash ịgwụputa)
-**Equihash** bụ algọridim hashing a na-eji n'ịgwọpụta Zcash. Netwọk dịka Komodo & Horizen na-ejikwa ya. Lee [Equihash](/zcash-tech/equihash) maka otu mgbagwoju anya [puzzle] si arụ ọrụ na otu Zcash si eji ya.
-
-**Equihash: Asymmetric Proof-of-Work Based on the Generalized Birthday Problem** (Biryukov and Khovratovich): https://eprint.iacr.org/2015/946
-
----
-
-### Ọgụgụ Ndị Ọzọ
-
-Iji wulite nghọta ka ukwuu banyere ụdị ọrụ hash dị iche iche na ojiji ha, nke a bụ akụ ọma magburu onwe ya:  
-https://en.wikipedia.org/wiki/Hash_function
-
----
-
-**Eriri okwu nke ZecHub (@ZecHub)**  
-Eriri okwu X mbụ: https://x.com/ZecHub/status/1621240109663227906  
-
----
-
-*E chịkọtara ibe a site na eriri okwu Zero to Zero Knowledge mbụ maka wiki ZecHub.*
+- [Ọrụ hash (Wikipedia)](https://en.wikipedia.org/wiki/Hash_function)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): usoro ahụ dum

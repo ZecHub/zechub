@@ -1,39 +1,10 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST_Threshold_Custody.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# FROST e custódia por limiar para ZEC blindado
+# FROST e custódia por limiar para ZEC protegidos
 
-> Para os detalhes criptográficos completos do protocolo FROST, consulte a [página técnica sobre FROST](FROST.md).
-
-A custódia por limiar com FROST aparece com frequência nas conversas sobre Zcash (foi a trilha principal do ZecHub Hackathon 2026), mas o conceito nem sempre é explicado em linguagem simples. Esta página explica o que ela significa, quando você realmente precisa dela, quais são os prós e contras e quais ferramentas a suportam hoje.
-
----
-
-## Resumo
-
-- O **FROST** permite que um grupo de detentores de chaves controle coletivamente um endereço blindado de Zcash sem que nenhuma pessoa sozinha tenha a chave privada completa.
-- Um limiar **t-de-n** significa que t pessoas precisam coassinar para gastar; t-1 pessoas ou menos não conseguem movimentar os fundos sozinhas.
-- As transações parecem iguais a qualquer outra transação blindada, sem nenhum rastro on-chain revelando que foi usada uma assinatura por limiar.
-- Isso é fundamentalmente diferente do multisig transparente (que é público on-chain e que o Zcash suporta há muito tempo): o FROST funciona dentro da pool blindada.
-- É útil para DAOs, corretoras, serviços de custódia, poupanças conjuntas e tesouros de equipes, ou seja, em qualquer situação em que um único ponto de falha da chave seja inaceitável.
-
----
-
-## O que é FROST em linguagem simples?
-
-Imagine três sócios, cada um com um pedaço de uma chave. Para gastar da carteira compartilhada, quaisquer dois dos três precisam concordar e coassinar. A transação resultante é idêntica a um envio individual comum: nenhum observador consegue perceber pela blockchain que várias pessoas estiveram envolvidas.
-
-O FROST (**Flexible Round-Optimized Schnorr Threshold Signatures**) é o protocolo criptográfico que torna isso possível para o Zcash blindado. Ele foi criado por Chelsea Komlo (University of Waterloo / Zcash Foundation) e Ian Goldberg.
-
-As principais propriedades:
-
-- **Limiar**: apenas t de n signatários precisam participar (por exemplo, 2-de-3, 3-de-5)
-- **Blindado**: funciona dentro da pool de privacidade Orchard, e os valores, o remetente e o destinatário permanecem privados
-- **Indistinguível**: a assinatura final parece igual à de qualquer outra transação blindada Zcash
-- **Não custodiante**: nenhuma parte tem a chave completa em momento algum, nem mesmo o coordenador
-
----
+A custódia por limiar de FROST surge com frequência em conversas sobre Zcash, mas nem sempre o conceito é explicado em linguagem simples. Esta página aborda o que significa, quando você realmente precisa dela, as compensações envolvidas e quais ferramentas oferecem suporte a ela hoje. Para conhecer a criptografia por trás dela, consulte [Página técnica do FROST](/zcash-tech/frost).
 
 ## Quando você deve usar a custódia por limiar?
 
@@ -41,118 +12,203 @@ A custódia por limiar faz sentido quando **perder uma chave ou uma pessoa não 
 
 | Situação | Por que a custódia por limiar ajuda |
 |-----------|----------------------------|
-| **DAO ou tesouro de equipe** | Nenhum administrador sozinho consegue esvaziar os fundos unilateralmente; é necessário consenso |
-| **Corretora ou custodiante** | Distribui o risco das chaves entre zonas de segurança ou funcionários |
-| **Armazenamento a frio pessoal (com familiares de confiança)** | 2-de-3 entre você e dois familiares: se você morrer ou perder o acesso, os fundos não se perdem |
-| **Escrow** | Comprador, vendedor e árbitro têm uma parte cada; os fundos são liberados quando dois concordam |
-| **Distribuição de subsídios de alto valor** | No estilo da ZCG: exige vários signatários independentes antes do pagamento |
-| **Gestão de chaves de desenvolvedores** | Evita ameaças internas: nenhum engenheiro sozinho consegue esvaziar um fundo do protocolo |
+| **Tesouraria de DAO ou equipe** | Nenhum administrador pode retirar fundos unilateralmente; é necessário consenso |
+| **Exchange ou custodiante** | Distribui o risco relacionado às chaves entre zonas de segurança ou funcionários |
+| **Armazenamento frio pessoal (com familiares de confiança)** | 2-of-3 entre você + dois familiares — se você morrer ou perder o acesso, os fundos não se perdem |
+| **Garantia** | Comprador, vendedor e árbitro mantêm cada um uma parte; os fundos são liberados quando dois concordam |
+| **Desembolso de subsídio de alto valor** | No estilo ZCG: exige vários signatários independentes antes de efetuar o pagamento |
+| **Gerenciamento de chaves de desenvolvedor** | Evita ameaças internas — nenhum engenheiro pode retirar sozinho fundos do protocolo |
 
-Você provavelmente **não** precisa de custódia por limiar para uma carteira pessoal que só você controla, para valores pequenos ou para situações em que o esforço adicional de coordenação supera a redução de risco.
+Provavelmente **não** é necessário usar custódia por limiar para uma carteira pessoal que você controla sozinho, para quantias pequenas ou em situações em que o esforço adicional de coordenação supera a redução do risco.
 
----
+## O que é FROST em linguagem simples?
 
-## Qual é a diferença em relação ao multisig transparente?
+Imagine que três sócios tenham cada um uma parte de uma chave. Para gastar os fundos da carteira compartilhada, quaisquer dois dos três precisam concordar e assinar conjuntamente. A transação resultante é idêntica a um envio individual comum — nenhum observador consegue saber pela blockchain que várias pessoas participaram.
 
-O Zcash suporta há muito tempo o multisig transparente, em que várias chaves são necessárias para gastar de um t-address. Mas o multisig transparente tem um custo de privacidade significativo: **a estrutura multisig, todas as chaves públicas e todos os signatários ficam visíveis na blockchain**.
+FROST (**Assinaturas de Limiar Schnorr Flexíveis e Otimizadas para Rodadas**) é o protocolo criptográfico que torna isso possível para Zcash protegidos. Ele foi criado por Chelsea Komlo (Universidade de Waterloo / Zcash Foundation) e Ian Goldberg.
 
-O FROST resolve isso operando dentro da pool blindada:
+As principais propriedades:
 
-| | Multisig transparente | Limiar FROST (blindado) |
+- **Limiar**: apenas t signatários de n precisam participar (por exemplo, 2-of-3, 3-of-5)
+- **Protegido**: funciona dentro do pool de privacidade Orchard — os valores, o remetente e o destinatário permanecem privados
+- **Indistinguível**: a assinatura final se parece com qualquer outra transação protegida de Zcash
+- **Sem custódia**: nenhuma parte detém a chave completa — nem mesmo o coordenador
+## Como difere da multisig transparente
+
+Zcash oferece suporte há muito tempo à multisig transparente — são necessárias várias chaves para gastar de um endereço t. Mas a multisig transparente tem um custo significativo para a privacidade: **a estrutura da multisig, todas as chaves públicas e todos os signatários ficam visíveis na blockchain**.
+
+FROST resolve isso operando dentro do pool protegido:
+
+<div className="hidden md:block">
+
+| | Transparent multisig | FROST threshold (shielded) |
 |--|---------------------|--------------------------|
-| Pool | Transparente (pública) | Orchard (blindada) |
-| Signatários visíveis on-chain | Sim, todas as chaves públicas ficam expostas | Não, indistinguível de um gasto com um único signatário |
-| Valores visíveis | Sim | Não |
-| Coordenação necessária | Script on-chain | Rodada de comunicação off-chain |
-| Privacidade | Nenhuma | Privacidade blindada completa |
+| Pool | Transparent (public) | Orchard (shielded) |
+| Signers visible on-chain | Yes — all public keys exposed | No — indistinguishable from a single-signer spend |
+| Amounts visible | Yes | No |
+| Coordination required | On-chain script | Off-chain round of communication |
+| Privacy | None | Full shielded privacy |
 
----
+</div>
 
-## Prós, contras e limitações
+<div className="md:hidden my-4 space-y-3">
 
-O FROST é poderoso, mas traz contrapartidas reais que você deve entender antes de usá-lo:
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Esforço de coordenação
-Os signatários precisam estar online ao mesmo tempo (ou quase) para concluir uma rodada de assinatura. Se os seus t signatários estiverem espalhados por fusos horários diferentes ou tiverem conexões instáveis, gastar exige uma coordenação que uma carteira individual não exige.
+**Pool**
 
-### Sem assinatura se o quórum não estiver disponível
-Se detentores de chaves suficientes estiverem indisponíveis (doentes, viajando, sem responder), os fundos ficam temporariamente impossíveis de gastar. Escolha o seu limiar e o número de partes com cuidado: 2-de-3 é mais resiliente do que 2-de-2.
+Transparent multisig: Transparent (public)
 
-### Cerimônia de geração de chaves
-Configurar o FROST exige uma cerimônia de geração distribuída de chaves (DKG) em que todos os n participantes estejam online juntos. É um evento único, mas precisa ser feito com cuidado: se algum participante for comprometido durante a DKG, a segurança fica prejudicada.
+FROST threshold (shielded): Orchard (shielded)
 
-### As ferramentas ainda estão amadurecendo
-O FROST para Zcash blindado é relativamente novo. O padrão IETF (draft-irtf-cfrg-frost) está maduro, mas as integrações em carteiras são limitadas. Espere algumas arestas a aparar em comparação com uma carteira padrão de chave única.
+</div>
 
-### Complexidade da recuperação
-Perder uma parte da chave não é o fim do mundo (esse é justamente o objetivo do limiar), mas os planos de recuperação precisam ser documentados com antecedência. Quem guarda os backups? O que acontece se duas partes forem perdidas ao mesmo tempo?
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
----
+**Signers visible on-chain**
 
-## Quem está construindo com FROST no Zcash?
+Transparent multisig: Yes — all public keys exposed
 
-### Zcash Foundation — frost.zfnd.org
-A Zcash Foundation lançou uma implementação funcional do FROST e um site de demonstração. Esta é a implementação de referência usada para testes e desenvolvimento.
+FROST threshold (shielded): No — indistinguishable from a single-signer spend
 
-### Demo Ywallet FROST
-A Ywallet teve uma integração de demonstração inicial do FROST, explicada no [guia da demo Ywallet FROST](/guides/Ywallet_FROST_Demo). A Ywallet não recebe mais manutenção e não será atualizada para o Ironwood, então leia o guia como contexto e não como algo para executar hoje. A Zkool, do mesmo desenvolvedor, é a sucessora mantida e lista o multisig FROST entre os seus recursos.
+</div>
 
-### ZecHub Hackathon 2026: projetos da trilha FROST
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-A trilha FROST foi a mais concorrida do ZecHub Hackathon 2026. Projetos de destaque:
+**Amounts visible**
 
-- **ZecVault**: escrow blindado 2-de-3 liquidado na mainnet (limiar FROST)
-- **Steward**: custódia por limiar para Zcash blindado, com uma UX focada em recuperação
+Transparent multisig: Yes
 
-### Coinbase
-A Coinbase construiu uma implementação do FROST em produção para os seus sistemas de assinatura por limiar (para Bitcoin), com modificações que eliminam a etapa de pré-processamento e distribuem o papel de agregador entre todos os participantes. A experiência deles valida o modelo de segurança do FROST em escala de produção.
+FROST threshold (shielded): No
 
----
+</div>
 
-## Como funciona uma sessão de assinatura (simplificado)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. **Configuração (uma vez):** Todos os n participantes realizam uma cerimônia de geração distribuída de chaves (DKG). Cada um recebe uma parte privada, e uma chave pública compartilhada é derivada. Nenhuma parte conhece a chave privada completa.
+**Coordination required**
 
-2. **Coordenar os signatários:** Quando é preciso fazer um gasto, um coordenador (que pode ser um dos signatários) coleta compromissos de t participantes dispostos a assinar.
+Transparent multisig: On-chain script
+
+FROST threshold (shielded): Off-chain round of communication
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Privacy**
+
+Transparent multisig: None
+
+FROST threshold (shielded): Full shielded privacy
+
+</div>
+
+</div>
+
+## Como funciona uma sessão de assinatura
+
+1. **Configuração (uma vez):** Todos os n participantes realizam uma cerimônia de geração distribuída de chaves (DKG). Cada um recebe um fragmento privado; uma chave pública compartilhada é derivada. Nenhuma parte conhece a chave privada completa.
+
+2. **Coordenar os signatários:** Quando é necessário realizar um gasto, um coordenador (que pode ser um dos signatários) coleta compromissos de t participantes dispostos a assinar.
 
 3. **Rodada 1:** Cada signatário participante gera um nonce e transmite um compromisso (público, não sensível).
 
-4. **Rodada 2:** Cada signatário participante calcula a sua assinatura parcial usando a sua parte privada e a transmite.
+4. **Rodada 2:** Cada signatário participante calcula sua assinatura parcial usando seu fragmento privado e a transmite.
 
-5. **Agregação:** O coordenador combina as t assinaturas parciais em uma única assinatura Schnorr final, indistinguível on-chain de uma assinatura de uma única parte.
+5. **Agregação:** O coordenador combina as t assinaturas parciais em uma assinatura final Schnorr — indistinguível de uma assinatura de uma única parte na blockchain.
 
-6. **Transmissão:** A transação é transmitida para a rede Zcash normalmente.
+6. **Transmissão:** A transação é transmitida à rede Zcash normalmente.
 
-Se algum signatário enviar uma assinatura parcial inválida, o protocolo o identifica e aborta (ele é excluído das sessões futuras). A coordenação acontece off-chain: a blockchain só vê a transação final.
+Se algum signatário enviar uma assinatura parcial inválida, o protocolo o identifica e é abortado (o signatário é excluído de sessões futuras). A coordenação acontece fora da blockchain — a blockchain só vê a transação final.
 
----
-
-## Como escolher os parâmetros do limiar
+## Escolher seu limite
 
 | Configuração | Resiliência | Risco |
 |-------|-----------|------|
-| 1-de-1 | Sem resiliência: ponto único de falha | Perda da chave = perda permanente |
-| 2-de-2 | Os dois signatários são obrigatórios: sem tolerância a falhas | Um indisponível = fundos congelados |
-| 2-de-3 | Uma parte pode ser perdida ou ficar indisponível | Margem de segurança menor que 3-de-5 |
-| 3-de-5 | Duas partes podem ser perdidas; segurança forte | Mais esforço de coordenação |
+| 1-de-1 | Sem resiliência — ponto único de falha | Perda da chave = perda permanente |
+| 2-de-2 | É preciso ter os dois signatários — sem tolerância a falhas | Um indisponível = fundos congelados |
+| 2-de-3 | Um fragmento pode ser perdido ou ficar indisponível | Margem de segurança menor que em 3-de-5 |
+| 3-de-5 | Dois fragmentos podem ser perdidos; segurança forte | Mais sobrecarga de coordenação |
 | 3-de-7 | Nível institucional; tolera duas falhas | Alto custo de coordenação |
 
-Um ponto de partida prático para a maioria das equipes: **2-de-3** (resiliente, coordenação mínima) ou **3-de-5** (institucional, segurança maior).
+Um ponto de partida prático para a maioria das equipes: **2-de-3** (resiliente, coordenação mínima) ou **3-de-5** (institucional, maior segurança).
+## Compensações e limitações
 
----
+- **Sobrecarga de coordenação.** Os signatários precisam estar online simultaneamente (ou quase) para concluir uma rodada de assinatura. Se seus t signatários estiverem distribuídos por fusos horários ou tiverem conexões pouco confiáveis, gastar fundos exige uma coordenação que uma carteira individual não exige.
+- **Não é possível assinar se o quórum não estiver disponível.** Se um número suficiente de detentores de chaves estiver indisponível (doente, viajando, sem responder), os fundos ficam temporariamente impossíveis de gastar. Escolha o limiar e o número de partes com cuidado — 2 de 3 é mais resiliente do que 2 de 2.
+- **Cerimônia de geração de chaves.** Configurar FROST exige uma cerimônia de geração distribuída de chaves (DKG), na qual todos os n participantes ficam online ao mesmo tempo. É um evento único, mas deve ser realizado com cuidado — se os participantes forem comprometidos durante a DKG, a segurança será comprometida.
+- **As ferramentas ainda estão amadurecendo.** FROST para Zcash blindado é relativamente recente. FROST é um padrão publicado ([RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), junho de 2024), mas as integrações com carteiras são limitadas. Espere encontrar algumas arestas em comparação com uma carteira padrão de chave única.
+- **Complexidade da recuperação.** Perder uma parte não é o fim do mundo (esse é o objetivo do limiar), mas os planos de recuperação devem ser documentados com antecedência. Quem guarda os backups? O que acontece se duas partes forem perdidas simultaneamente?
+
+## Quem está usando FROST
+
+<div className="hidden md:block">
+
+| Project | What it is | Use it for |
+| --- | --- | --- |
+| **2** | Rust implementations of 3 maintained by the Zcash Foundation, documented in the ZF FROST Book. | Reference implementation for building and testing |
+| **4** | Multi-signature shielded accounts built on FROST, with distributed key generation and no centralized coordinator. The maintained successor to Ywallet. See the 5. | Hands-on multisig with a wallet |
+| **6** | An early FROST integration. Ywallet is no longer maintained and will not be updated for Ironwood. | Background reading only |
+| **Coinbase (outside Zcash)** | A production FROST implementation for their threshold signing systems, for Bitcoin, with the preprocessing stage removed and the aggregator role shared among all participants. | Evidence that the model works at production scale |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**7**
+
+Rust implementations of 8 maintained by the Zcash Foundation, documented in the ZF FROST Book.
+
+*Reference implementation for building and testing.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**9**
+
+Multi-signature shielded accounts built on FROST, with distributed key generation and no centralized coordinator. The maintained successor to Ywallet. See the 10.
+
+*Hands-on multisig with a wallet.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**11**
+
+An early FROST integration. Ywallet is no longer maintained and will not be updated for Ironwood.
+
+*Background reading only.*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Coinbase (outside Zcash)**
+
+A production FROST implementation for their threshold signing systems, for Bitcoin, with the preprocessing stage removed and the aggregator role shared among all participants.
+
+*Evidence that the model works at production scale.*
+
+</div>
+
+</div>
 
 ## Páginas relacionadas
 
-- [FROST: análise técnica aprofundada](FROST.md) — detalhes criptográficos do protocolo (DKG, rodadas de assinatura, provas de segurança)
-- [Guia da demo Ywallet FROST](/guides/Ywallet_FROST_Demo) — contexto; a Ywallet não recebe mais manutenção
-- [Viewing Keys](Viewing_Keys.md) — acesso somente leitura a endereços blindados (complementar à custódia por limiar)
-- [Ativos blindados Zcash](Zcash_Shielded_Assets.md) — o FROST também é uma infraestrutura essencial para a emissão de ZSAs
+- [FROST, aprofundamento técnico](/zcash-tech/frost): o próprio protocolo (DKG, rodadas de assinatura, provas de segurança).
+- [Guia da demonstração do Ywallet FROST](/guides/ywallet-frost-demo): apenas para contextualização, Ywallet não é mais mantido.
+- [Chaves de visualização](/zcash-tech/viewing-keys): acesso somente leitura a endereços blindados, complementar à custódia por limiar.
+- [Ativos protegidos da Zcash](/zcash-tech/zcash-shielded-assets): FROST também é uma infraestrutura de chaves para a emissão de ZSA.
 
 ## Recursos
 
-- [Artigo de pesquisa sobre o FROST (Komlo e Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
-- [Rascunho do padrão IETF FROST (draft-irtf-cfrg-frost)](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/)
+- [Artigo de pesquisa sobre FROST (Komlo e Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
+- [RFC 9591: O Protocolo FROST (IETF, junho de 2024)](https://www.rfc-editor.org/rfc/rfc9591.html)
 - [Implementação FROST da Zcash Foundation](https://frost.zfnd.org)
-- [Chelsea Komlo: o que são assinaturas por limiar? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
-- [Coinbase: assinaturas digitais por limiar](https://www.coinbase.com/blog/threshold-digital-signatures)
-- [ROAST: Robust Async Schnorr Threshold Signatures (Blockstream)](https://eprint.iacr.org/2022/550.pdf)
+- [Chelsea Komlo — O que são assinaturas de limiar? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
+- [Coinbase — Assinaturas Digitais de Limiar](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [ROAST — Assinaturas Schnorr de limiar assíncronas robustas (Blockstream)](https://eprint.iacr.org/2022/550.pdf)

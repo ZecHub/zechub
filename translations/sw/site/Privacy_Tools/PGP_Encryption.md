@@ -1,79 +1,96 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/PGP_Encryption.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 
 # Pretty Good Privacy (PGP)
 
-Pretty Good Privacy (PGP) ni kifurushi cha programu ya kriptografia kinachowezesha mawasiliano salama kupitia njia zisizo salama. PGP hutumia mchanganyiko wa usimbaji fiche [encryption] na sahihi za kidijitali ili kuhakikisha kwamba ni mpokeaji aliyekusudiwa pekee anayeweza kusoma ujumbe na kwamba mtumaji ndiye anayedai kuwa yeye.
+Pretty Good Privacy (PGP) ni kifurushi cha programu za kriptografia kinachowezesha mawasiliano salama kupitia njia zisizo salama. PGP hutumia mchanganyiko wa usimbaji fiche [encryption] na sahihi za kidijitali [digital signatures] ili kuhakikisha kwamba ni mpokeaji aliyekusudiwa pekee anayeweza kusoma ujumbe na kwamba mtumaji ndiye anayesema kuwa yeye ni.
 
-## Vifaa Vinavyopatikana [Available Tools]
+> **Fahamu mipaka yake.** PGP husimba kwa njia fiche kiini cha ujumbe na viambatisho vyovyote. Haifichi anayewasiliana na nani wala mstari wa mada, na haitoi usiri wa mbele (forward secrecy): mtu yeyote atakayepata ufunguo wako wa faragha baadaye anaweza kusoma ujumbe wa zamani uliohifadhiwa kwenye diski. Kwa mazungumzo ya moja kwa moja, tazama [Wajumbe Salama](/privacy-tools/secure-messengers).
 
-Kuna vifaa [tools] vingi tofauti vya PGP vinavyopatikana, lakini baadhi ya vilivyo maarufu zaidi ni:
+## Vifaa [tools]
 
-* **[GnuPG (GPG)](https://gnupg.org/)**: Kifaa cha mstari wa amri cha bure na cha chanzo huria cha OpenPGP. Chagua kifurushi au kiolesura cha picha kinachofaa kwa mfumo wako wa uendeshaji.
-* **[Thunderbird](https://www.openpgp.org/software/thunderbird/)**: Kiteja cha bure na cha chanzo huria cha barua pepe cha kompyuta ya mezani chenye usaidizi wa ndani wa OpenPGP tangu toleo la 78. Hahitajii Mailvelope ili kusimba barua pepe fiche.
-* **[Mailvelope](https://mailvelope.com/)**: Kiendelezi cha kivinjari cha chanzo huria kinachoongeza OpenPGP kwenye huduma za barua pepe za wavuti zinazotumika, zikiwemo Gmail. Ni kifaa cha barua pepe za wavuti, si kiendelezi cha Thunderbird.
+| Kifaa | Mfumo | Maelezo |
+| --- | --- | --- |
+| [GnuPG](https://gnupg.org/) | Linux, macOS, Windows | Utekelezaji rejea wa bila malipo na ulio na msimbo huria. Kwenye Windows huja pamoja na [Gpg4win](https://www.gpg4win.org/), na kwenye macOS pamoja na [GPG Suite](https://gpgtools.org/). |
+| [Thunderbird](https://www.thunderbird.net/) | Windows, macOS, Linux | Usaidizi wa OpenPGP umejengewa ndani tangu toleo la 78, kwa hiyo hakuna programu ya ziada inayohitajika. |
+| [Mailvelope](https://mailvelope.com/) | Chrome, Edge, Firefox | Programu-jalizi ya kivinjari isiyolipishwa na yenye msimbo huria inayoongeza PGP kwenye huduma za barua pepe za wavuti kama Gmail. |
+
+Chaguo zaidi yameorodheshwa kwenye [openpgp.org/software](https://www.openpgp.org/software/).
 
 ![PGP Tools](/content-images/44984a75-800a-4f7a-94a5-88827e39b431-c66ef53a2b.webp)
 
-## Jinsi ya Kuzalisha Funguo
+## Tengeneza funguo zako
 
-Ili kutumia PGP, unahitaji kuzalisha jozi ya funguo: Jinsi ya kuzalisha funguo za PGP:
+PGP hutumia jozi ya funguo: **ufunguo wa umma** unaoshiriki na **ufunguo wa faragha** unaoutunza kwa siri.
 
-1. Fungua programu yako ya PGP.
-2. Bofya kitufe cha “Generate Key”.
-3. Weka jina lako na anwani yako ya barua pepe.
-4. Chagua urefu wa ufunguo. Kadiri urefu wa ufunguo unavyokuwa mkubwa, ndivyo funguo zako zitakavyokuwa salama zaidi.
-5. Bofya kitufe cha “Generate”.
+<PointList>
 
-Jozi yako ya funguo za PGP itazalishwa.
+<PointItem n="1" title="Open your PGP software">
+
+Tumia mojawapo ya vifaa vilivyo hapo juu.
+
+</PointItem>
+
+<PointItem n="2" title="Create a new key">
+
+Bofya **Generate Key** na uweke jina lako na anwani yako ya barua pepe.
+
+</PointItem>
+
+<PointItem n="3" title="Choose the key type">
+
+Kubali chaguo-msingi la kisasa (Curve25519) ikiwa programu yako inatoa chaguo hilo. Ukichagua RSA, tumia angalau biti 3072; biti 4096 ni za kawaida. Ufunguo mrefu zaidi una nguvu zaidi, lakini hadi kiwango hicho tu.
+
+</PointItem>
+
+<PointItem n="4" title="Protect it with a passphrase">
+
+Bofya **Generate**. Kauli ya siri utakayoweka husimba ufunguo wako wa faragha ulio kwenye diski kwa njia fiche, kwa hiyo iwe ndefu na ya kipekee.
+
+</PointItem>
+
+</PointList>
 
 ![Generate Keys](/content-images/15721ce1-0a77-4ebe-87f4-33e1455f2a40-7699b1771d.webp)
 
-## Jinsi ya Kutumia PGP kwa Barua Pepe
+## Tumia PGP kwa barua pepe
 
-Baada ya kuzalisha jozi ya funguo za PGP, unaweza kuitumia kusimba fiche na kufumbua barua pepe. Ili kusimba fiche barua pepe, unahitaji kujua ufunguo wa umma wa mpokeaji. Kisha unaweza kutumia kifaa chako cha PGP kusimba fiche barua pepe kwa kutumia ufunguo wa umma wa mpokeaji.
-
-Barua pepe iliyosimbwa fiche haitasomeka kwa mtu yeyote asiye na ufunguo binafsi wa mpokeaji. Ili kufumbua barua pepe, mpokeaji anaweza kutumia ufunguo wake binafsi kufumbua barua pepe.
+Ili kumwandikia mtu, unahitaji **ufunguo wake wa umma**. Kifaa chako cha PGP huutumia kusimba ujumbe kwa njia fiche, na matokeo yake hayasomeki kwa mtu yeyote asiye na **ufunguo wa faragha** wa mpokeaji. Mpokeaji huufumbua kwa kutumia ufunguo wake wa faragha.
 
 ![PGP Email](/content-images/dafb761d-f399-40c9-9323-526ba3bd0bc4-98503ad98b.webp)
 
-## Mbinu Bora
+### Simba barua pepe kwa njia fiche
 
-Hizi ni baadhi ya mbinu bora za kutumia PGP:
+1. Fungua programu yako ya PGP na barua pepe unayotaka kusimba kwa njia fiche.
+2. Chagua ufunguo wa umma wa mpokeaji.
+3. Bofya **Encrypt**.
 
-* Weka ufunguo wako binafsi salama. Ufunguo binafsi ni sehemu muhimu zaidi ya jozi yako ya funguo za PGP. Ikiwa mtu atapata ufunguo wako binafsi, anaweza kufumbua ujumbe wowote uliosimbwa fiche kwa kutumia ufunguo wako wa umma.
+![Encrypt Email](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
+
+![Encryption Flow](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
+
+### Fumbua barua pepe
+
+1. Fungua programu yako ya PGP na barua pepe iliyosimbwa kwa njia fiche.
+2. Bofya **Decrypt**.
+3. Weka kauli yako ya siri. Ufunguo wako wa faragha hubaki kwenye hifadhi yako ya funguo; huubandiki popote.
+
+![Decrypt Email](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
+
+## Mbinu bora
+
+- **Weka ufunguo wako wa faragha salama.** Huo ndio sehemu muhimu zaidi ya jozi ya funguo. Yeyote atakayeupata anaweza kusoma kila ujumbe uliosimbwa kwa kutumia ufunguo wako wa umma.
+- **Ulinde kwa kauli imara ya siri.** Kauli hiyo ya siri humzuia mtu anayeiga faili ya ufunguo wako kuitumia.
+- **Shiriki ufunguo wako wa umma na watu unaowaamini**, moja kwa moja au kupitia seva ya funguo ya PGP, na uthibitishe alama yake ya kidole na mmiliki kupitia njia nyingine kabla ya kuutegemea.
+- **Tengeneza cheti cha kubatilisha** unapounda ufunguo na ukihifadhi nje ya mtandao, ili uweze kuacha kutumia ufunguo huo ukipotea au kuibwa.
+- **Sasisha programu yako kila mara.** Masasisho hurekebisha hitilafu na masuala ya usalama.
 
 ![Best Practices 1](/content-images/39a6fae4-a9a1-4061-a97c-4a9b975f6383-eced005c8b.webp)
 
 ![Best Practices 2](/content-images/6c15d6bb-556b-4ff5-b647-3363c8cbb8fd-50ca49a070.webp)
 
-* Shiriki ufunguo wako wa umma na watu unaowaamini. Unaweza kushiriki ufunguo wako wa umma kwa kuwatumia moja kwa moja, au kwa kuupakia kwenye seva ya funguo ya PGP.
-* Tumia nywila thabiti kwa pete yako ya funguo za PGP. Pete yako ya funguo za PGP ni faili inayohifadhi funguo zako za PGP. Ni muhimu kutumia nywila thabiti kulinda faili hii.
-* Sasisha programu yako ya PGP. Programu ya PGP husasishwa mara kwa mara ili kurekebisha hitilafu na kuboresha usalama. Ni muhimu kusasisha programu yako ili kuhakikisha unatumia vipengele vya hivi karibuni vya usalama.
+## Mahali PGP inapotumika katika Zcash
 
-## Jinsi ya kusimba fiche barua pepe kwa PGP
-
-* Fungua programu yako ya PGP.
-* Fungua barua pepe unayotaka kusimba fiche.
-* Bofya kitufe cha “Encrypt”.
-* Weka ufunguo wa umma wa mpokeaji.
-* Bofya kitufe cha “Encrypt”.
-* Barua pepe itasimbwa fiche.
-
-![Encrypt Email](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
-
----
-
-![Encryption Flow](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
-
-## Jinsi ya kufumbua barua pepe kwa PGP
-
-* Fungua programu yako ya PGP.
-* Fungua barua pepe iliyosimbwa fiche.
-* Bofya kitufe cha “Decrypt”.
-* Weka ufunguo wako binafsi.
-* Bofya kitufe cha “Decrypt”.
-* Barua pepe itafumbuliwa.
-
-![Decrypt Email](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
+PGP pia hutumika kusaini matoleo ya baadhi ya programu za Zcash. [mwongozo wa uthibitishaji](/guides/verifying-zcash-releases) unaonyesha jinsi ya kukagua sahihi ya GPG kabla ya kuendesha faili iliyopakuliwa.

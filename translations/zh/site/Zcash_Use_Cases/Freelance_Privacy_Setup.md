@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> 使用 Zcash 的自由职业者隐私设置
+# 使用Zcash进行自由职业者隐私[privacy]设置
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  初学者 [Beginner] - 6 分钟
-</span>
+<span>初级 - 6 分钟</span>
 
-## 摘要 [TL;DR]
+通过ZEC收款，无需公开你的收入、客户名单或支付[payment]历史。在透明[transparent]的 blockchain 上，任何知道你地址[address]的人都能看到这 3 项信息。使用屏蔽[shielded]支付，只有你和付款人能看到详情。
 
-- 通过屏蔽 [shielded] 地址接收支付 [payments]
-- 为每位客户分隔身份（如有需要）
-- 使用备忘录 [memos] 进行内部追踪
-- 保持收入隐私 [privacy]
+本指南适用于通过加密货币收款、希望保护财务隐私的自由职业者、合同工和远程工作者。
 
+## 使用加密货币开具账单时，隐私为何重要
 
-<br/>
+公开地址就像一本公开账簿。客户、竞争对手或陌生人都能查看你的收入、哪些客户向你付款，以及付款频率。这会削弱你在协商费率时的立场，也会让你的职业生活和钱包[wallet]交易记录关联起来。
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 适用对象
+屏蔽Zcash payments会隐藏发送方、接收方和金额，因此每位客户只能看到自己支付的款项。
 
-- 自由职业者和承包商
-- 以加密货币获得报酬的远程工作者
-- 注重隐私的专业人士
+## 你需要准备什么
 
-<br/>
+- 支持屏蔽Zcash和备忘录[memo]的钱包。请参阅[钱包目录](/wallets)。
+- 对屏蔽地址和统一地址有基本了解。[地址指南](/using-zcash/unified-addresses)对此有详细说明。
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 问题
+## 如何收款
 
-使用公开加密货币的自由职业者会暴露：
-- 他们的收入
-- 他们的客户
-- 他们的财务历史
+### 第 1 步：创建屏蔽收款地址
 
-这可能导致：
-- 谈判能力下降
-- 隐私风险
-- 不必要的可见性
-  
+生成一个包含屏蔽接收方的统一地址。如果你的钱包可以从同一个账户创建多个地址，就为每位客户创建一个地址。
 
-<br/>
+### 第 2 步：私下分享地址
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 为什么选择 Zcash？
+在账单中或通过私信将地址发给客户。不要将其发布在你的作品集、社交主页或公开聊天中，否则它就会与你的姓名关联起来。
 
-Zcash 让您能够：
-- 私密地接收支付
-- 隐藏您的收入
-- 保护客户关系
+### 第 3 步：商定金额
 
-<br/>
+ZEC价格会有波动，因此请在开具账单前确定金额。先按你常用的货币商定价格，在账单上注明折算后的ZEC金额以及账单日期，并说明采用的汇率。
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 您需要什么
+### 第 4 步：使用备忘录跟踪付款
 
-- 支持备忘录[memo]的Zcash 钱包[wallet]
-- 对屏蔽[shielded]地址[address]的基本了解
+请客户在备忘录中填写账单编号。备忘录经过加密，只有你和客户可以读取。发送方可以选择不填写备忘录，因此也要根据客户地址和金额匹配付款。
 
+### 第 5 步：区分客户
 
-<br/>
+为每位客户使用不同的地址。如果某些客户之间不应相互关联，就为他们使用不同的钱包。这样客户就不会知道彼此的存在，你的记录也会更整洁。
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 分步指南
+### 第 6 步：保存记录
 
-### 第 1 步：创建支付地址
+你收到的款项通常属于收入，在你所在的国家或地区可能需要为其纳税。记录每笔付款的日期、ZEC金额以及当时的价值。你可以通过 viewing key 让会计师只读查看收到的款项，但不能让其动用你的资金。请参阅[使用屏蔽ZEC保存记录](/zcash-use-cases/keeping-records-with-shielded-zec)，了解如何进行设置。
 
-生成一个屏蔽（z）地址。
+## 需要避免的常见错误
 
-可选操作：
-- 为不同客户使用不同地址
+- **收款到透明地址。**金额和交易记录会公开。
+- **所有客户都使用同一个地址。**这会将客户彼此关联起来，也会让付款更难区分。
+- **在姓名旁公开你的地址。**这样任何人都可能将你与该地址关联起来。
+- **遗漏账单编号。**没有账单编号，就很难将付款与已交付的工作对应起来。
+- **忘记保存记录。**隐私保护不代表无需记录；你仍需要保持账目清晰。
 
-
-### 第 2 步：与客户分享地址
-
-将您的 z 地址直接发送给客户。
-
-避免：
-- 如非必要，不要公开发布该地址
-
-### 第 3 步：使用备忘录进行追踪
-
-接收支付时：
-- 请客户附上备忘录（例如发票 ID）
-
-这有助于您：
-- 在不公开暴露数据的情况下追踪支付
-
-
-### 第 4 步：保持身份分隔
-
-如有需要：
-- 为每位客户使用独立的钱包或地址
-- 避免将身份关联在一起
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 应避免的常见错误
-
-- 使用透明 [transparent] 地址接收支付  
-- 为所有客户重复使用同一地址  
-- 公开将钱包与身份关联  
-- 不追踪支付（导致混乱）
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 结果
-
-您可以：
-- 私密地接收支付
-- 保护您的收入数据
-- 保持职业灵活性
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 相关内容
+## 相关内容
 
 - [钱包](/wallets)
+- [使用屏蔽ZEC保存记录](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [谁能看到你的Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## 进度
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 进度
+**第 3 步，共 8 步**
 
-**第 3 步，共 6 步**
-
-您现在已经了解如何私密地接收收入。
-
-<br/>
+现在你已经了解如何私密地接收收入。
 
 ## 下一步
 
-- [作为商家接受付款](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
+- [商家如何接受付款](/zcash-use-cases/accept-payments-as-a-merchant)

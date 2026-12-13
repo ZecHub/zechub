@@ -213,8 +213,14 @@ for (const tr of pages.sort()) {
   checked++;
   const lineCountsMatch = enText.split("\n").length === trText.split("\n").length;
   let found = compare(enText, trText, { locale: loc, protectedTerms: headTerms });
-  if (MISSING_ADVISORY.has(loc) || overridePages.has(source.replace(/^site\//, "")))
+  if (MISSING_ADVISORY.has(loc))
     found = found.map((f) => (f.kind === "number-missing" ? { ...f, severity: "warning" } : f));
+  if (overridePages.has(source.replace(/^site\//, "")))
+    // Served EN differs from raw EN in both directions (content condensed AND
+    // new figures added), so every number/version finding vs the raw source is
+    // expected drift. Garbling protection for these pages comes from the
+    // structure gates; flag as warning, never blocking.
+    found = found.map((f) => ({ ...f, severity: "warning" }));
   if (mergeBase) {
     // The pair as it stood at the base: the translation's old path, and the
     // English that old path maps to. A page new in this range has no base.

@@ -85,13 +85,13 @@ Onye ọ bụla na-egwụputa na-eziga pool obere akụkụ ọrụ e mechara, n
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Akara Antpool" width="200" height="100"/>
 </a>
 
-- Saịtị weebụ: [Antpool](https://v3.antpool.com/home)
+- Saịtị weebụ: [AntPool](https://v3.antpool.com/home)
 - Ịkwụ Ụgwọ Nzuzo: Mba
 - Ụdị Pool: Ịkwụ Ụgwọ Maka Share Ọ bụla
 - Ugwo pool: 3%
@@ -161,6 +161,16 @@ Onye ọ bụla na-egwụputa na-eziga pool obere akụkụ ọrụ e mechara, n
 - Ụdị Pool: Ịkwụ Ụgwọ Maka Shares N Ikpeazụ (PPLNS)
 - Ugwo Pool: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Weebụsaịtị: [MineZec](https://minezec.org/)
+- Ịkwụ Ụgwọ Nke E Chebere Echebe (shielded payouts): Depụtara pool ndị na-akwado ịkwụ ụgwọ nke e chebere echebe, Adreesị jikọtara ọnụ (Unified Addresses) (u1), na ụgwọ ọrụ coinbase nke e chebere echebe
+- Ụdị Pool: Ndepụta Pool Ịgwụputa / Akụrụngwa Mmụta Nnwere Onwe
+- Ugwo Pool: 0% - 3%
 
 ---
 

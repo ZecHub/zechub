@@ -1,212 +1,58 @@
 # Obscura Labs
-<img width="369" height="434" alt="obscuralabs" src="/content-images/5fda3e74-750c-487e-92e9-3cacc15f9b4b-b41e98d3e5.webp" />
 
-Kunjungi situs web [](https://www.obscuralabs.org/)
+**Obscura Labs** adalah organisasi independen yang terdaftar di Nigeria dan bergerak dalam infrastruktur Zcash serta adopsinya di Afrika dan pasar berkembang lainnya.
 
-## Pernyataan Misi
+<OrgLinks items='[{"label": "Situs web", "href": "https://www.obscuralabs.org/"}, {"label": "Pengumuman", "href": "https://forum.zcashcommunity.com/t/obscura-labs-an-independent-non-us-organisation/56325"}, {"label": "Zcash Nigeria di X", "href": "https://x.com/ZcashNigeria"}]' />
 
-Obscura Labs adalah organisasi independen yang terdaftar di Nigeria dengan fokus strategis pada Afrika dan pasar berkembang lainnya.
+## Sekilas
 
-Misinya adalah untuk membangun infrastruktur, alat, dan jalur adopsi praktis yang meningkatkan aksesibilitas, kegunaan, desentralisasi, dan ketahanan jangka panjang dari ekosistem Zcash di seluruh Afrika.
+| | |
+|---|---|
+| **Terdaftar di** | Nigeria |
+| **Pendiri** | Chidi Olisa, yang juga memimpin komunitas Zcash Nigeria |
+| **Fokus** | Infrastruktur dan adopsi praktis di Afrika dan pasar berkembang lainnya |
+| **Diumumkan** | 22 Juni 2026, di Forum Komunitas Zcash |
+| **Tahap** | Tahap awal. Direncanakan ada tim kecil yang terdiri atas kontributor paruh waktu |
 
-Organisasi ini bertujuan untuk mendukung penggunaan teknologi finansial yang menjaga privasi dengan meningkatkan akses ke infrastruktur yang andal, mendukung developer dan bisnis, mengedukasi pengguna, serta memperkuat komunitas Zcash lokal.
+## Alasan pendirian
 
-## Latar Belakang
+Sebelum mendirikan Obscura Labs, Chidi Olisa berkecimpung dalam pembangunan komunitas Zcash, edukasi, dan dukungan pengguna di Nigeria. Dari pekerjaan tersebut, ia memahami hambatan adopsi Zcash di Afrika: infrastruktur yang terbatas, kesulitan membeli ZEC dengan mata uang lokal, minimnya dukungan developer, sedikitnya sumber edukasi dalam bahasa lokal, dan terbatasnya koneksi ke sistem pembayaran sehari-hari. Obscura Labs didirikan untuk mengatasi berbagai hambatan tersebut. Organisasi ini berpandangan bahwa kesadaran saja tidak cukup; masyarakat juga membutuhkan infrastruktur yang andal, produk yang mudah diakses, alat, akses finansial, dan edukasi.
 
-Obscura Labs didirikan oleh Chidi Olisa, pemimpin dari Zcash Nigeria.
+## Layanan yang tersedia saat ini
 
-Sebelum mendirikan Obscura Labs, Chidi berkontribusi pada ekosistem Zcash melalui pembangunan komunitas, edukasi, advokasi, pembuatan konten lokal, dukungan pengguna, dan inisiatif yang dirancang untuk memperkenalkan privasi finansial dan Zcash kepada masyarakat di Nigeria dan bagian lain dari Afrika.
+| Layanan | Fungsinya |
+|---|---|
+| DNS seeder | Membantu node Zcash baru menemukan peer saat terhubung ke jaringan. Seeder di Afrika menambah persebaran geografis jaringan peer-to-peer. |
+| Node Zebra | Full node yang menjalankan [Zebra](/zcash-tech/zebra-full-node), implementasi Rust untuk konsensus Zcash. Node ini menambah keragaman dan persebaran geografis node. |
+| lightwalletd | Menyediakan data blockchain untuk dompet light client, sehingga pengguna dompet tidak perlu menjalankan full node. Lihat [Full Nodes](/zcash-tech/full-nodes). |
 
-Interaksi dengan pengguna, pelajar, developer, bisnis, dan anggota komunitas menyoroti beberapa hambatan terhadap adopsi Zcash yang lebih luas di seluruh Afrika. Hal ini mencakup infrastruktur yang terbatas, kesulitan mengakses ZEC melalui mata uang lokal, dukungan developer yang tidak memadai, kurangnya sumber daya edukasi yang terlokalisasi, dan integrasi yang terbatas dengan sistem pembayaran sehari-hari.
+Obscura Labs juga sedang membangun halaman pemantauan dan status publik agar developer dan pengguna dapat memeriksa ketersediaan layanan publiknya.
 
-Obscura Labs dibuat sebagai tanggapan terhadap tantangan-tantangan ini.
+## ZecFiat
 
-Organisasi ini didasarkan pada pandangan bahwa kesadaran saja tidak cukup untuk adopsi yang berkelanjutan. Komunitas juga membutuhkan infrastruktur yang andal, produk yang mudah diakses, alat developer, akses keuangan, edukasi, dan dukungan institusional jangka panjang.
+**ZecFiat** adalah inisiatif Obscura Labs untuk mempermudah perpindahan antara ZEC dan mata uang lokal Afrika, serta mengurangi hambatan bagi masyarakat dan bisnis yang ingin membeli, menggunakan, atau menukarkan ZEC. Struktur, pasar yang didukung, dan model operasionalnya belum dipublikasikan. Lihat [zecfiat.com](https://zecfiat.com).
 
-## Visi
+## Area fokus
 
-Visi Obscura Labs adalah membantu menjadikan Afrika sebagai salah satu wilayah terkuat untuk infrastruktur, adopsi, dan pertumbuhan ekosistem Zcash.
+- **Infrastruktur.** Mengurangi ketergantungan pada segelintir operator infrastruktur. Endpoint RPC mainnet dan testnet publik serta API developer merupakan hal yang menurut organisasi ini akan dijajaki, bukan layanan yang tersedia saat ini.
+- **Adopsi dan akses finansial.** Akses antara ZEC dan mata uang lokal, jalur masuk dan keluar, adopsi oleh merchant, pembayaran lintas negara, serta orientasi pengguna baru. Hal-hal ini penting di pasar yang menghadapi ketidakstabilan mata uang, eksklusi finansial, dan biaya transfer lintas negara yang mahal.
+- **Pertumbuhan komunitas.** Lokakarya, kunjungan ke universitas, konten dan terjemahan lokal, pelatihan developer, serta dukungan bagi komunitas Zcash regional.
+- **Kolaborasi ekosistem.** Bekerja sama dengan developer, pendidik, peneliti, bisnis, dan operator infrastruktur dalam komunitas Zcash yang lebih luas, sembari tetap beroperasi secara independen.
 
-Organisasi ini bercita-cita untuk menjadi kontributor utama Afrika bagi ekosistem Zcash dengan cara:
+## Tim dan pendanaan
 
-* Mengoperasikan infrastruktur Zcash yang andal.
-* Meningkatkan akses ke ZEC dan pembayaran yang menjaga privasi.
-* Mendukung pengguna, developer, bisnis, dan organisasi komunitas.
-* Membangun alat dan layanan praktis.
-* Mendorong pengembangan komunitas Zcash yang berkelanjutan.
-* Meningkatkan keragaman geografis dari infrastruktur Zcash dan partisipasi ekosistem.
+Chidi Olisa adalah pendiri sekaligus satu-satunya orang yang disebutkan dalam pengumuman tersebut. Ia berencana membentuk tim kecil yang terdiri atas kontributor paruh waktu di bidang operasi infrastruktur, pengembangan perangkat lunak dan produk, edukasi, pengembangan komunitas, integrasi bisnis dan pembayaran, serta komunikasi. Ia juga mencari anggota dewan dan penasihat.
 
-## Area Strategis
+Organisasi ini menyatakan akan memulai operasinya terutama dengan mengandalkan donasi, kemitraan, dan sumber pendanaan lain dari dalam ekosistem. Dalam pengumuman tersebut, Shielded Labs dan seorang pendukung individu diberi ucapan terima kasih atas bantuan mereka.
 
-Obscura Labs pada awalnya berencana untuk memfokuskan pekerjaannya di empat area strategis.
+## Halaman terkait
 
-### Pengembangan Infrastruktur
+- [Full Nodes](/zcash-tech/full-nodes): perangkat lunak node yang dioperasikan oleh Obscura Labs
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): memelihara Zebra
+- [Shielded Labs](/zcash-organizations/shielded-labs): organisasi independen lain yang didanai melalui donasi
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): pendanaan untuk proyek komunitas
 
-Infrastruktur yang andal sangat diperlukan bagi dompet, aplikasi, developer, exchange, layanan pembayaran, dan pengguna untuk berinteraksi dengan jaringan Zcash.
+## Sumber
 
-Obscura Labs mengoperasikan dan mengembangkan infrastruktur Zcash di Afrika untuk meningkatkan aksesibilitas jaringan, keragaman geografis, keandalan, dan ketahanan. Pekerjaan ini ditujukan untuk mengurangi ketergantungan pada sejumlah kecil operator infrastruktur dan menyediakan layanan yang dapat diandalkan bagi pengguna dan developer di pasar Afrika.
-
-Inisiatif infrastruktur dapat mencakup:
-
-* Endpoint RPC mainnet Zcash publik.
-* Endpoint RPC testnet Zcash publik.
-* Full node Zebra.
-* Layanan lightwalletd.
-* DNS seeders.
-* Pemantauan infrastruktur publik.
-* API yang berfokus pada developer.
-* Alat integrasi dan dokumentasi.
-* Layanan tambahan yang mengurangi hambatan untuk membangun di atas Zcash.
-
-Dengan membuat infrastruktur menjadi lebih mudah diakses, Obscura Labs bertujuan untuk mendukung developer, dompet, aplikasi, bisnis, dan layanan yang berintegrasi dengan ekosistem Zcash.
-
-### Adopsi dan Akses Keuangan
-
-Agar Zcash dapat bermanfaat dalam situasi sehari-hari, orang harus dapat memperoleh, menyimpan, menggunakan, dan menukar ZEC tanpa hambatan yang tidak perlu.
-
-Obscura Labs mendukung inisiatif yang ditujukan untuk meningkatkan:
-
-* Akses antara ZEC dan mata uang lokal Afrika.
-* Fiat on-ramps dan off-ramps.
-* Adopsi merchant.
-* Integrasi pembayaran.
-* Pembayaran lintas batas.
-* Onboarding pengguna.
-* Aksesibilitas dompet.
-* Penggunaan praktis ZEC oleh individu dan bisnis.
-
-Perhatian khusus diberikan pada layanan yang mengatasi tantangan yang umum dialami di pasar Afrika, termasuk ketidakstabilan mata uang, eksklusi finansial, transfer lintas batas yang mahal, akses terbatas ke sistem pembayaran global, dan peningkatan pengawasan finansial.
-
-### Pertumbuhan dan Kesadaran Komunitas
-
-Obscura Labs mendukung pengembangan komunitas Zcash yang berkelanjutan di seluruh Afrika.
-
-Inisiatif komunitasnya dapat mencakup:
-
-* Workshop edukasi.
-* Jangkauan universitas.
-* Acara komunitas.
-* Konten terlokalisasi.
-* Terjemahan.
-* Pelatihan developer.
-* Onboarding pengguna.
-* Kemitraan ekosistem.
-* Program pengembangan kontributor.
-* Dukungan untuk komunitas Zcash regional.
-
-Tujuan organisasi ini tidak terbatas pada peningkatan kesadaran umum. Organisasi ini juga berupaya membantu komunitas mengembangkan pengetahuan dan sumber daya yang dibutuhkan untuk mengedukasi pengguna, mendukung adopsi lokal, melatih developer, serta menghasilkan advokat dan kontributor ekosistem di masa depan.
-
-### Kolaborasi Ekosistem
-
-Obscura Labs bekerja sama dengan organisasi, developer, pendidik, peneliti, bisnis, operator infrastruktur, dan pemimpin komunitas di seluruh ekosistem Zcash.
-
-Kolaborasi ini dimaksudkan untuk mendukung inisiatif yang:
-
-* Memajukan privasi finansial.
-* Memperkuat jaringan Zcash.
-* Meningkatkan kegunaan ZEC.
-* Memperluas akses ke infrastruktur Zcash.
-* Mendorong pengembangan open-source.
-* Mendukung komunitas Zcash yang sedang berkembang.
-* Meningkatkan partisipasi ekosistem dari Afrika dan pasar berkembang lainnya.
-
-Obscura Labs beroperasi secara independen sambil bekerja menuju tujuan bersama dengan partisipan ekosistem Zcash lainnya.
-
-## Inisiatif Saat Ini
-
-Meskipun Obscura Labs masih dalam tahap pengembangan awal, beberapa inisiatif telah dimulai.
-
-### Infrastruktur DNS Seeder Afrika
-
-Obscura Labs mengoperasikan infrastruktur DNS seeder dari Afrika.
-
-DNS seeder membantu node Zcash baru menemukan peer saat terhubung ke jaringan. Meningkatkan distribusi geografis dari seeder berkontribusi pada desentralisasi dan ketahanan jaringan peer-to-peer Zcash.
-
-### Infrastruktur Node Zebra
-
-Organisasi ini mengoperasikan node Zebra di Afrika.
-
-Zebra adalah implementasi independen dari protokol konsensus Zcash. Mengoperasikan infrastruktur Zebra berkontribusi pada aksesibilitas jaringan, keragaman implementasi, dan distribusi geografis node Zcash.
-
-### Layanan lightwalletd
-
-Obscura Labs mengoperasikan infrastruktur lightwalletd untuk mendukung konektivitas dompet Zcash.
-
-lightwalletd menyediakan data blockchain ke dompet light client tanpa mengharuskan setiap pengguna dompet untuk mengoperasikan Zcash node yang lengkap. Oleh karena itu, layanan lightwalletd yang andal sangat penting bagi dompet seluler dan aplikasi Zcash ringan lainnya.
-
-### Pemantauan Infrastruktur
-
-Obscura Labs sedang mengembangkan sistem pemantauan publik dan sistem status untuk infrastrukturnya.
-
-Sistem ini ditujukan untuk meningkatkan transparansi operasional dengan memungkinkan pengguna dan developer untuk memeriksa ketersediaan dan status layanan yang dapat diakses secara publik.
-
-### ZecFiat
-
-ZecFiat adalah sebuah inisiatif Obscura Labs yang berfokus pada peningkatan akses antara ZEC dan mata uang lokal Afrika.
-
-Proyek ini ditujukan untuk mengurangi hambatan bagi individu dan bisnis yang ingin memperoleh, menggunakan, atau menukar ZEC. Tujuan utamanya yang lebih luas adalah untuk membuat Zcash lebih praktis di dalam pasar di mana akses ke layanan cryptocurrency dan sistem keuangan internasional mungkin terbatas.
-
-Informasi lebih lanjut mengenai struktur ZecFiat, pasar yang didukung, ketersediaan, dan model operasional diharapkan akan tersedia seiring dengan perkembangan inisiatif ini.
-
-## Tim-Tim Terkait
-
-Obscura Labs didirikan oleh Chidi Olisa, yang juga memimpin komunitas Zcash Nigeria, dan Gentle Fox adalah seorang engineer infrastruktur serta kontributor di Obscura Labs, yang mendukung penyebaran, pemeliharaan, dan keandalan infrastruktur serta layanan organisasi tersebut.
-
-Organisasi ini saat ini berada dalam tahap pengembangan awal. Seiring pertumbuhannya, Obscura Labs bermaksud untuk membentuk tim kecil berisi kontributor paruh waktu dengan pengalaman di berbagai bidang termasuk:
-
-* Operasi infrastruktur.
-* Pengembangan perangkat lunak dan produk.
-* Edukasi.
-* Pengembangan komunitas.
-* Integrasi bisnis dan pembayaran.
-* Dukungan ekosistem.
-* Komunikasi.
-* Tata kelola dan operasi organisasi.
-
-Obscura Labs juga melibatkan para profesional berpengalaman, pakar industri, dan kontributor ekosistem Zcash yang dapat memberikan panduan strategis atau bertindak sebagai penasihat dan anggota dewan.
-
-## Struktur Organisasi
-
-Obscura Labs adalah organisasi independen yang terdaftar di Nigeria.
-
-Organisasi ini sedang dikembangkan dengan fokus pada pembentukan tata kelola, keahlian, dan kapasitas operasional yang diperlukan untuk mendukung pertumbuhan berkelanjutan dan kontribusi jangka panjang terhadap ekosistem Zcash.
-
-Struktur organisasi yang direncanakan mungkin mencakup:
-
-* Seorang pendiri dan kepemimpinan eksekutif.
-* Tim operasional kecil.
-* Kontributor teknis dan komunitas paruh waktu.
-* Dewan atau badan tata kelola yang setara.
-* Penasihat independen.
-* Kemitraan dengan organisasi ekosistem dan komunitas lokal.
-
-Informasi tambahan mengenai struktur tata kelola, status hukum, keanggotaan dewan, dan kebijakan organisasi dapat dipublikasikan seiring dengan perkembangan organisasi tersebut.
-
-## Pendanaan
-
-Saat peluncuran, Obscura Labs diharapkan akan didanai terutama melalui:
-
-* Donasi.
-* Kemitraan strategis.
-* Hibah.
-* Peluang pendanaan yang selaras dengan ekosistem.
-* Dukungan untuk infrastruktur, produk, atau inisiatif komunitas tertentu.
-
-Pendanaan awal akan digunakan untuk mendukung operasional infrastruktur, pengembangan produk, inisiatif komunitas, pengeluaran organisasi, dan perekrutan kontributor.
-
-Seiring berjalannya waktu, Obscura Labs bermaksud untuk mengembangkan model pendanaan berkelanjutan yang memungkinkannya untuk secara konsisten memberikan nilai terukur kepada ekosistem Zcash sambil tetap menjaga independensinya.
-
-## Peran dalam Ekosistem Zcash
-
-Obscura Labs adalah bagian dari kelompok organisasi independen yang terus berkembang yang berkontribusi pada Zcash melalui infrastruktur, pengembangan perangkat lunak, edukasi, dukungan komunitas, dan inisiatif adopsi.
-
-Tujuannya adalah untuk meningkatkan keragaman geografis dan organisasional di dalam ekosistem dengan membangun infrastruktur Zcash tambahan serta kapasitas pengembangan di Afrika.
-
-Kegiatan organisasi berkontribusi pada beberapa tujuan ekosistem yang lebih luas:
-
-* Meningkatkan desentralisasi infrastruktur Zcash.
-* Meningkatkan akses ke layanan Zcash di wilayah yang kurang terlayani.
-* Mendukung pengembangan keahlian teknis lokal.
-* Memperluas jumlah kontributor ekosistem independen.
-* Meningkatkan akses ke teknologi finansial yang menjaga privasi.
-* Mendukung adopsi ZEC secara praktis oleh pengguna dan bisnis.
+- [Obscura Labs: Organisasi Independen Non-AS](https://forum.zcashcommunity.com/t/obscura-labs-an-independent-non-us-organisation/56325), Forum Komunitas Zcash, 22 Juni 2026
+- Situs web [Obscura Labs](https://www.obscuralabs.org/)

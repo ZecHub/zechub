@@ -4,32 +4,103 @@
 
 # ساعد في بناء ZecHub 
 
-إذا كنت عضوًا في مجتمع Zcash وترغب في المساهمة في بناء ZecHub، فهناك بعض الأمور المفيدة للغاية.
 
-انتقِ روابط لـ النشرة الإخبارية (newsletter) وأضفها إلى صفحة GitHub الخاصة بالنشرة الإخبارية: -> [انقر هنا للاطلاع على التعليمات](https://github.com/ZecHub/zechub/blob/main/site/contribute/ZecWeekly_Newsletter.md)
+## خلاصة
 
-تحقّق من صحة المعلومات في مستندات الويكي، واقترح تعديلات، واقترح صفحات جديدة في GitHub
+- يمكنك المساعدة في تنسيق روابط النشرة الإخبارية، والتحقق من الحقائق وتحرير الويكي، وإنشاء مقاطع فيديو، وتصميم الرسومات، وترجمة الصفحات، والإبلاغ عن الأخطاء.
+- تجد المهام المفتوحة والأعمال المدفوعة على [ZEC Bounties](https://bounties.zechub.wiki/)، ويمكنك اقتراح مكافآت هناك أيضًا.
+- المبالغ المكافئة ليست ثابتة في ZEC. بل تُحدَّد وفقًا لـ [سياسة مبالغ المكافآت](https://bounties.zechub.wiki/docs/bounty-amounts).
+- لا يعني دمج طلب السحب بالضرورة الموافقة على المكافأة أو دفعها.
+- لتلقي مستحقاتك، أكمل نموذج إقرار المساهمين في أسفل هذه الصفحة.
 
-أنشئ محتوى فيديو ضمن الفئات التالية:
-```
-* Zcash explainer videos
-* Zcash wallet guide/tutorials
-* Third-party application demos
-```
+إذا كنت عضوًا في مجتمع Zcash وتريد المساعدة في بناء ZecHub، فهناك عدة طرق للبدء.
 
-أنتج تصاميم مثل الملصقات/الرسومات/الرسوم المتحركة لمنظومة Zcash والخصوصية (privacy) 
+## طرق المساعدة
 
-ترجم أيًّا من صفحات الويكي الموجودة.
+<div className="hidden md:block">
 
-الإبلاغ عن الأخطاء البرمجية
+| طريقة المساعدة | ما الذي تتضمنه | من أين تبدأ |
+| --- | --- | --- |
+| **تنسيق روابط النشرة الإخبارية** | جمع أخبار Zcash لهذا الأسبوع لإضافتها إلى النشرة الإخبارية | أضف الروابط إلى صفحة GitHub الخاصة بالنشرة الإخبارية. راجع [تعليمات النشرة الإخبارية](https://github.com/ZecHub/zechub/blob/main/site/contribute/ZecWeekly_Newsletter.md) |
+| **التحقق من الحقائق وتحرير الويكي** | مراجعة الصفحات ومصادرها، واقتراح تعديلات وصفحات جديدة | افتح مسألة أو طلب سحب على [GitHub](https://github.com/ZecHub/zechub-wiki/issues). اتبع [دليل الأسلوب](/contribute/style-guide) |
+| **إنشاء محتوى فيديو** | Zcash مقاطع فيديو توضيحية، وأدلة للمحافظ ودروس تعليمية، وعروضًا توضيحية لتطبيقات تابعة لجهات خارجية | تصفح [مكتبة الدروس التعليمية](/zechub-tutorial) للاطلاع على الأسلوب المعتمد حاليًا، ثم راجع [دليل المساهمة](/contribute/contributing-guide) |
+| **التصميم** | ملصقات ورسومات ومقاطع متحركة لمنظومة Zcash والخصوصية | شارك أفكارك على [Discord](https://discord.gg/zcash) |
+| **الترجمة** | ترجمة صفحات الويكي الحالية إلى لغتك | راجع [ملاحظات مزامنة الترجمات](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) |
+| **الإبلاغ عن الأخطاء** | الإبلاغ عن مشكلة في الويكي أو المحتوى | افتح مسألة في [ZecHub-Wiki](https://github.com/ZecHub/zechub-wiki/issues) أو [ZecHub](https://github.com/ZecHub/zechub/issues) |
 
-### المكافآت
+</div>
 
-المبالغ ليست ثابتة في ZEC. استخدم [سياسة مبالغ المكافآت](https://bounties.zechub.wiki/docs/bounty-amounts): اختر نطاقًا بالدولار الأمريكي لفئة العمل، وحوّله بسعر الصرف الفوري، ثم أدخل ZEC على اللوحة. هذه السياسة هي المرجع المعتمد.
+<div className="md:hidden my-4 space-y-3">
 
-سير عمل المساهمين وأنواع العمل: [المساهمة في ZecHub](https://zechub.wiki/contribute/contributing-guide).
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-جولة تعريفية في المنصة:
+**تنسيق روابط النشرة الإخبارية**
+
+اجمع أخبار Zcash لهذا الأسبوع لإضافتها إلى النشرة الإخبارية.
+
+أضف الروابط إلى صفحة GitHub الخاصة بالنشرة الإخبارية. راجع [تعليمات النشرة الإخبارية](https://github.com/ZecHub/zechub/blob/main/site/contribute/ZecWeekly_Newsletter.md).
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**التحقق من الحقائق وتحرير الويكي**
+
+راجع الصفحات ومصادرها، واقترح تعديلات وصفحات جديدة.
+
+افتح مسألة أو طلب سحب على [GitHub](https://github.com/ZecHub/zechub-wiki/issues). اتبع [دليل الأسلوب](/contribute/style-guide).
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**إنشاء محتوى فيديو**
+
+Zcash مقاطع فيديو توضيحية، وأدلة للمحافظ ودروس تعليمية، وعروضًا توضيحية لتطبيقات تابعة لجهات خارجية.
+
+تصفح [مكتبة الدروس التعليمية](/zechub-tutorial) للاطلاع على الأسلوب المعتمد حاليًا، ثم راجع [دليل المساهمة](/contribute/contributing-guide).
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**التصميم**
+
+ملصقات ورسومات ومقاطع متحركة لمنظومة Zcash والخصوصية.
+
+شارك أفكارك على [Discord](https://discord.gg/zcash).
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**الترجمة**
+
+ترجم صفحات الويكي الحالية إلى لغتك.
+
+راجع [ملاحظات مزامنة الترجمات](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md).
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**الإبلاغ عن الأخطاء**
+
+أبلغ عن مشكلة في الويكي أو المحتوى.
+
+افتح مسألة في [ZecHub-Wiki](https://github.com/ZecHub/zechub-wiki/issues) أو [ZecHub](https://github.com/ZecHub/zechub/issues).
+
+</div>
+
+</div>
+
+هل لديك فكرة أخرى؟ راسل ZecHub ([@ZecHub](https://twitter.com/zechub)) على Twitter أو انضم إلى [Discord](https://discord.gg/zcash).
+
+## اكسب ZEC مقابل عملك
+
+ننشر المهام المفتوحة على [ZEC Bounties](https://bounties.zechub.wiki/). تعرض لوحة المهام ما هو متاح، ويمكنك اقتراح مكافأة بنفسك.
+
+المبالغ المكافئة ليست ثابتة في ZEC. [سياسة مبالغ المكافآت](https://bounties.zechub.wiki/docs/bounty-amounts) هي المرجع المعتمد: اختر نطاقًا بالدولار الأمريكي لفئة العمل، وحوّله وفقًا لسعر الصرف الفوري، وأدخل المبلغ بـ ZEC على لوحة المهام. ستجد تفاصيل آلية عمل المساهمين وأنواع العمل في [دليل المساهمة](/contribute/contributing-guide).
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -42,34 +113,34 @@
   />
 </div>
 
-ننشر المهام المفتوحة على [ZEC Bounties](https://bounties.zechub.wiki/). يمكنك أيضًا اقتراح مكافآت هناك. طلب السحب (PR) المدموج لا يعني بالضرورة مكافأة معتمدة أو مدفوعة.
-
 ![zecbounties](/content-images/0e4f5109-c0c9-4a0a-8d71-8172e36b9726-1a94469edf.webp)
 
+أين تبحث عن عمل:
+
+- [ZEC Bounties](https://bounties.zechub.wiki/)
+- [ZecHub GitHub المشكلات](https://github.com/ZecHub/zechub/issues)
+- [ZecHub-ويكي GitHub المشكلات](https://github.com/ZecHub/zechub-wiki/issues)
+
+لا يعني دمج طلب السحب بالضرورة الموافقة على المكافأة أو دفعها.
+
+## تلقي المستحقات
+
+لإجراء المدفوعات، ZecHub يطلب من كل مساهم إكمال نموذج إقرار يتضمن **اسمه** و**عنوانًا محميًا**. يقبل النموذج عنوانًا من Zcash أو Namada أو Penumbra أو عنوانًا لـ Ycash.
+
+<div className="my-6 w-full overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-700">
+  <iframe
+    className="block w-full"
+    height="540"
+    title="ZecHub contributor declaration form"
+    src="https://noteforms.com/forms/zechub-contributor-form-yomcwt"
+    loading="lazy"
+  />
+</div>
 
 
-[ZEC Bounties](https://bounties.zechub.wiki/)
+## صفحات ذات صلة
 
-[مشكلات ZecHub على GitHub](https://github.com/ZecHub/zechub/issues)
-
-[مشكلات ZecHub-Wiki على GitHub](https://github.com/ZecHub/zechub-wiki/issues)
-
-
-
-إذا كانت هناك طرق أخرى تودّ المساهمة بها، فيُرجى مراسلة ZecHub ([@ZecHub](https://twitter.com/zechub)) على Twitter أو الانضمام إلى [Discord](https://discord.gg/zcash) الخاص بنا.
-
-____
-
-**لإجراء المدفوعات، يطلب ZecHub من جميع المساهمين إكمال نموذج إقرار يتضمن الاسم والعنوان (address) المحمي (shielded):**
-
-**العنوان من نوع ( Zcash | Namada | Penumbra | Ycash )**
-
-____
-
-<div>
-    <iframe
-      style={{ border: 'none', width: '100%' }}
-      height="540px"
-      src="https://noteforms.com/forms/zechub-contributor-form-yomcwt"
-    />
-  </div>
+- [دليل المساهمة](/contribute/contributing-guide): آلية العمل كاملة، من اختيار مهمة إلى فتح طلب سحب
+- [دليل الأسلوب](/contribute/style-guide): كيفية الكتابة لـ ZecHub
+- [ZecHub المنظمة المستقلة اللامركزية (DAO)](/contribute/zechub-dao): كيفية اتخاذ قرارات التمويل
+- [ZecWeekly النشرة الإخبارية](/contribute/zecweekly-newsletter): كيفية المساهمة في النشرة الإخبارية

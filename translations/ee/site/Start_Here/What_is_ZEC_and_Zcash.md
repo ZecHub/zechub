@@ -1,63 +1,68 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZEC_and_Zcash.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue"" alt="Edit Page"/>
 </a>
 
-# Zcash ƒe Gɔmedzedzeawo
+# Zcash ƒe Gɔmeɖosewo
 
-## TL;DR
+## Nu ka nye ZEC?
 
-- **ZEC** nye dzidzime ga si wotu ɖe Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] dzi
-- To vovo na Bitcoin, ZEC ƒe ŋuɖoɖo li be wòawɔ **ɣaɣla [shielded] (ame ƒe eme) gaɖoɖo [transaction]wo** bliboe kple zero-knowledge ɖaseɖigbalɛ [proof]wo
-- Èle wò ga ƒe ɣaɣla [privacy] ƒe dziɖuɖu me: tia nu si nàfia, kple ame si nàfia na
-- Zcash ƒe nɔnɔme nye dɔwɔwɔ ƒe aʋaʋa, zãzã faa [permissionless], eye wòe nye ha nuɖo agni [decentralized]
+<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameBorder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
+
+ZEC nye digital ga (digital currency) si le Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu (blockchain) dzi. Abé Bitcoin ene la, wokpɔnɛ ɖe asi eye wotsɔnɛ ɖa, le banko alo ame bubu aɖeke ƒe kpekpeɖeŋu manɔmee. Le vovototodedeameme kple Bitcoin me la, fexexe (payment) mekɔ te be amewo katã nakpɔe o: network la ate ŋu akpɔe ɖe asi, eye manya ame si xe fe la, ame si woxe nɛ la, alo ga homeɖe si woxe la o.
+
+#### Nukatae ga si le ɣaɣla me le vevie?
+
+Le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu si amewo katã kpɔnɛ ŋu, abé Bitcoin ene dzi la, amewo katã kpɔnɔ fexexe ɖe sia ɖe, eye zi geɖe la, wote ŋu tsɔa gaɖoƒe ƒe dzesi (address)wo kple ame vavãwo kpe. Ame sia ame si nya wò gaɖoƒe ƒe dzesi la ate ŋu axlẽ ga siwo le asiwò kple nu siwo nèwɔ va yi la. Dɔwɔƒe siwo dzikpɔa gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonuwo ŋu la wɔa esia le lolome.
+
+Ga si le asi me menɔa alea o. Zcash naa mɔnukpɔkpɔ wò be nàtia ɣeyiɣi si nàɖe gbeƒã wò gakpɔkpɔ ŋuti nyawo le, kple ame siwo nàɖe gbeƒãe na.
+
+#### Nunyalawo
+
+- [Nukatae Zcash kple Ɣaɣla le vevie](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
+- [Ɣaɣla ƒe Agbenɔnɔ Ɖoɖo](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+- [Zcash Ɣaɣla Ŋuti Aɖaŋuɖoɖowo](https://z.cash/support/security/privacy-security-recommendations/)
+
+## Nu ka nye Zcash?
+
+Zcash nye gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu si ʋua nu ɖe amewo katã ŋu (open-source) si wɔa dɔ kple Zerocash ƒe ɖoɖo (protocol), eye wozãa zero-knowledge ɖaseɖigbalɛwo (proof) (zk-SNARKs) be woaɣla [gaɖoɖo ƒe nyatakakawo](https://nym.com/blog/what-is-metadata). Woɖe eƒe ɣaɣla dzesi ŋɔŋlɔ ƒe mɔnu (software) gbãtɔ tso Bitcoin ƒe kɔdnu me, eye network la gakpɔtɔ zãa dɔwɔwɔ ƒe ɖaseɖigbalɛ kple ga 21 million ƒe gbedodoɖe. Ɣaɣla ye nye vovototo vevitɔ.
+
+#### Nunyalawo
+
+- [Gɔmeɖosewo](https://z.cash/the-basics/)
+- [Ale Si Wòwɔa Dɔ Ðe](https://z.cash/technology/)
+
+## Ɣaɣla kple nuwo ƒe ʋuʋuɖi (transparent)
+
+Zcash ƒe gaɖoƒe ƒe dzesi ƒomevi eve le, eye vovototodedeameme lae ɖo kpe nu si fexexe ɖea ɖe go la ŋu.
+
+| | Nuwo ƒe ʋuʋuɖi | Ɣaɣla |
+|--|--|--|
+| Ame si tsɔa ga ɖa | Ɖe go | Ɣaɣla |
+| Ame si xɔnɛ | Ɖe go | Ɣaɣla |
+| Ga homeɖe | Ɖe go | Ɣaɣla |
+| Nya kpui (memo) | Aɖeke meli o | Didienu (note) si woŋlɔ ɣaɣlaŋlɔŋlɔ (encryption) si ƒe lolome wu 512 bytes o |
+| Ale si wɔa dɔ le | Bitcoin | Ga si le asi me |
+
+Ga le gaƒuƒoƒo (pool) vovovowo me: nuwo ƒe ʋuʋuɖi gaƒuƒoƒo kple ɣaɣla gaƒuƒoƒowo (Sprout, Sapling, Orchard kple Ironwood). Ga ɖiɖɔ tso nuwo ƒe ʋuʋuɖi gaƒuƒoƒo me yi ɣaɣla gaƒuƒoƒo me la ɖea ɖe go, eye ga homeɖe si wodɔ la hã ɖea ɖe go. Gaɖoɖo siwo gakpɔtɔ nɔa ɣaɣla gaƒuƒoƒowo me ɖeko ye le ɣaɣla bliboe. [Ɣaɣla Gaƒuƒoƒowo](/using-zcash/shielded-pools) ƒe axa la ɖe dzesi ɖe sia ɖe me, eye [Gaɖoƒe ƒe Dzesi Ðekpɔ̃wo](/zcash-tech/unified-addresses) ɖe ale si gaɖoƒe ƒe dzesi ɖeka ate ŋu akpɔ gaƒuƒoƒo geɖewo dzi la fia.
+
+## Nya ɖiɖe ɖe go le wò ƒe ɖoɖo nu
+
+Ɣaɣla le Zcash dzi menye nya ɣaɣlaɖoɖo ɖeka o. Ne gakɔnta ŋlɔla, gaŋutinunyala alo ame si kple wò wɔa dɔ la hiã be yekpɔ wò dɔwɔwɔwo la, àte ŋu ama [nukpɔsafui](/zcash-tech/viewing-keys) ame. Enana mɔnukpɔkpɔ be woaŋlɔ nu ko ɖe akɔnta ɖeka ŋu, eye mate ŋu azã ga o. Ne ètsɔe na vɔ la, màte ŋu agbugbɔe axɔ o, eyata ma nukpɔsafui si ƒe mɔ kɔ̃tɔ kekeake si ɖoa nya la ŋu la ko.
+
+## Nu si Zcash mewɔna o
+
+- Mewɔna wò zu ame si ŋkɔ menyaa o le gɔmedzedzea me o. Ne èzã nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi, alo nèdɔa ga yia ɣaɣla gaƒuƒoƒowo me eye nèɖɔnɛ doa go le ga homeɖe siwo amewo te ŋu dzena kple ɣeyiɣi siwo amewo te ŋu dzena me la, ate ŋu agblẽ mɔzɔzɔ ƒe dzesi ɖe megbe.
+- Meɣlaa be gaɖoɖo aɖe dzɔ la o, ke boŋ nu si le eme ko wòɣla.
+- Mekpɔa mɔ na mɔnu (device) si wogblẽ la o. Dzra wò gadzraɖoɖi nya (seed phrase) ɖo ɖe internet ƒe gota, eye nàɣlae ɖo.
 
 ---
 
-## Nu kae nye ZEC?
+## Axa siwo do ƒome kplii
 
-
-<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
----
-
-ZEC nye dzidzime ga si wotu ɖe Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi. Eyae nye ga si sɔ keke na cash le internet dzi. Ne eɖo wɔnɔnu geɖe kple Bitcoin hã la, eɖɔ Bitcoin ƒe kuxi gãtɔ ɖe ete be eɖe mɔ na ezalawo be woawɔ ga ƒe gaɖoɖowo le ame ƒe eme bliboe.
-
-#### Nu ka tae ame ƒe eme ga le vevie?
-
-ZEC ƒe mɔɖeɖe na amewo be woatsɔ nyatakakawo aɖo ɖe mɔ si zãzã faa. Ne peer-to-peer, zãzã faa ga ƒe ɖoɖo li la, ekpena ŋusẽ amewo be woaɖe asi le asixɔxɔ ŋu alo woawɔ gaɖoɖo kple amewo, le ha siwo ɖe asi le nuwo ŋu ƒe wɔnɔ ɖe aga. ZEC na amewo be woatia ɣeyiɣi si me woadze be woaɖe woƒe ga ƒe nyatakakawo fia amewo.
-
-#### Nudzɔdzɔwo
-
-[Zcash Kple ɣaɣla ƒe ƒoɖoɖo](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
-
-[ɣaɣla ƒe ƒomea](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
-
-[Zcash ƒe ɣaɣla ƒe aɖaŋuwo](https://z.cash/support/security/privacy-security-recommendations/)
-
-## Nu kae nye Zcash?
-
-Zcash nye "Zerocash" protocol ƒe wɔwɔ. Enye blockchain-dzi ƒe ledger si nye dɔwɔwɔ ƒe aʋaʋa, eye zero-knowledge ɖaseɖigbalɛɖeɖe ƒe ɖoɖo si me nu geɖe le. Wotu eƒe code ɖe Bitcoin ƒe code dzi, eye eƒe dɔ veviee nye be wòana ɣaɣla ƒe se si le dzi ɖe mɔ si eƒe ɖaseɖigbalɛɖeɖe ƒe ɖoɖo le [gaɖoɖo ƒe metadata](https://nym.com/blog/what-is-metadata) ƒe ame ƒe eme ƒomeɖeɖe ŋu. Le eƒe dzitsinya me la, Zcash nye ame ƒe eme nyatakaka ƒe nutome si wotsɔa ɖoa ɖe mɔ si zãzã faa ne woawɔ gaɖoɖo.
-
-#### Nu ka tae esɔ na mía?
-
-Zcash ɖɔ Bitcoin ƒe kuxi gãtɔ ɖe ete; nyatakaka ƒe ame ƒe eme nutome kple eƒe tsɔtsɔ. Le xexe si me blockchain ƒe dɔwɔwɔwo kple cryptocurrencywo le dzidzime vevie geɖe la, gaɖoɖowo siwo wɔnɔ abe ame si me womeka ŋkɔ na ene la megblɔ be woate ŋu aɖa ezala ƒe ɣaɣla o. Wozãa ŋkuɖodzinuwo geɖe be woakpɔ blockchain ƒe gaɖoɖowo ƒe nɔnɔme.
-
-<a href="">
-    <img src="/content-images/Zcash-logo-1-26747e0dd3.webp" alt="" width="60" height="60"/>
-</a>
-
-#### Nudzɔdzɔwo
-
-[Gɔmedzedzeawo](https://z.cash/the-basics/)
-
-[Aleke Wòwɔa Dɔe](https://z.cash/technology/)
-
----
-
-## Axɔsewo Siwo Kplɔe ɖo
-
-- [Yɔyɔ ƒe Mɔfiame](/start-here/new-user-guide) — Mɔfiame ɖe afɔ me afɔ me na ZEC ƒe nutome tɔwo
-- [Gakotokuwo](/using-zcash/wallets) — Tia ɣaɣla gakotoku be nàtsɔ wò ZEC anɔ eme
-- [ZEC ƒe Ɛnu](/using-zcash/buying-zec) — Afisi kple ale si nàxɔ ZEC
-- [Ɣaɣla Gaƒuƒoƒowo](/using-zcash/shielded-pools) — Aleke Zcash gaƒuƒoƒowo le gaɖoɖowo ɖea ame ƒe eme
-- [zk-SNARKs](/zcash-tech/zk-snarks) — Cryptography si le Zcash ƒe ɣaɣla megbe
+- [Zãla Yeye ƒe Mɔfiame](/start-here/new-user-guide) - afɔɖeɖe yi afɔɖeɖe ƒe mɔfiame na ame yeye siwo kpɔ ZEC ɖe asi
+- [Gakotokuwo](/using-zcash/wallets) - tia gakotoku ɣaɣla aɖe be nàkpɔ wò ZEC ɖe asi
+- [ZEC Ƒe Ƒleƒle](/using-zcash/buying-zec) - afi si kple ale si nàɖe ZEC
+- [Ɣaɣla Gaƒuƒoƒowo](/using-zcash/shielded-pools) - ale si Zcash ƒe gaƒuƒoƒowo wɔnɛ be gaɖoɖowo nɔa ɣaɣla
+- [Gaɖoƒe ƒe Dzesi Ðekpɔ̃wo](/zcash-tech/unified-addresses) - gaɖoƒe ƒe dzesi ɖeka na gaƒuƒoƒo geɖewo
+- [Nukpɔsafuiwo](/zcash-tech/viewing-keys) - nyatakaka tɔxɛ ɣaɣla, eye màgblẽ ga zazã ŋu dzikpɔkpɔ ɖo o
+- [zk-SNARKs](/zcash-tech/zk-snarks) - ɣaɣlaŋlɔŋlɔ ƒe nunya si le Zcash ƒe ɣaɣla megbe

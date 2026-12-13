@@ -2,75 +2,54 @@
 
 # Shade Protocol
 
-![Shade Protocol Logo](/content-images/Af8EzlNiwGr4FTFX7oqdBuE-71316827d0.webp)
+Shade Protocol jẹ́ ètò DeFi tó ń dáàbò bo Àṣírí (privacy), tí a kọ́ sórí Secret Network. Ó ní token ìṣàkóso àti Àpótí Owó, stablecoin (stablecoin) tó dá lórí Àṣírí, àwín àti swaps, tí a sì ń pa àwọn ìwọ̀ntúnwọ̀nsì àti Ìṣípò Owó (transactions) mọ́ ní ìṣàmìpamọ́.
 
-## Kí ni Shade Protocol?
+> **Ipò: píparẹ́ díẹ̀díẹ̀.** Ní Oṣù Kẹfà 2026, ẹgbẹ́ Shade kéde pé protocol náà ń wọ ipò ìtọ́jú: ShadeX, ṣíṣe SILK, Bọ́ǹdì, ìtúpalẹ̀ àti staking SHD ń parí díẹ̀díẹ̀, ẹgbẹ́ náà sì ń dojúkọ Feather, ọjà àwín ọ̀tọ̀ ([Ọ̀nà Sí Feather](https://forum.shadeprotocol.io/t/the-road-to-feather/593)). Àwọn tó ní SHD lè sun àwọn token wọn láti forúkọ sílẹ̀ fún ìpín Feather ọjọ́ iwájú, láìsí iye kan tí a ṣe ìlérí; lẹ́yìn náà, wọ́n mú àkókò yẹn wá síwájú, ó sì ti parí ([CryptoSlate, 21 August 2026](https://cryptoslate.com/holders-face-permanent-token-destruction-with-no-guarantee-of-value-as-immediate-deadline-looms-for-shades-privacy-protocol/)). Lọ́tọ̀ sí èyí, SCRT Labs sọ pé yóò dá ìdàgbàsókè tirẹ̀ ti Secret L1 dúró ní 1 Oṣù Kẹsàn-án 2026. Ojú-ewé yìí wà gẹ́gẹ́ bí àkọsílẹ̀ ohun tí Shade jẹ́ rí. Má ṣe lò ó gẹ́gẹ́ bí ìtọ́sọ́nà sí irinṣẹ́ Àṣírí tó ń ṣiṣẹ́ lọ́wọ́lọ́wọ́.
 
-Shade Protocol jẹ́ ètò ìpamọ́ ìpamọ́ DeFi (Decentralized Finance) tó ń gbìyànjú láti pèsè àkójọpọ̀ àwọn ọjà ìnáwó nígbàtí ó ń rí i dájú pé olùlò ní ìpamọ́ àti ààbò. A kọ́ ọ sórí Secret Network, Shade Protocol dojúkọ ṣíṣẹ̀dá àyíká ìnáwó tó dá lórí ìpamọ́, ó ń fún àwọn olùlò ní irinṣẹ́ bíi stablecoins, àwọn ohun ìní àtọwọ́dá, àwọn ìpèsè yíyá owó, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ. Ọjà pàtàkì ti Shade Protocol ni Silk Stablecoin, èyí tí ó so àwọn ẹ̀yà ìpamọ́ pọ̀ mọ́ ìdúróṣinṣin owó.
+## Kí ni Shade jẹ́ rí
 
-## Imọ-ẹrọ ti a lo 
-
-**Nẹ́tíwọ́ọ̀kì Àṣírí**
-
-A kọ́ Shade Protocol lórí Àwọ̀ Àwọ̀, èyí tí í ṣe blockchain ìpele 1 tí ó ń pèsè àwọn àdéhùn ìpamọ́ tó mọ́gbọ́n. Àwọ̀ Àwọ̀ Àwọ̀ ń lo àwọn ohun tí a fi ìkọ̀kọ̀ kọ, àwọn ohun tí a gbé jáde, àti ipò láti rí i dájú pé ìpamọ́ ìṣòwò náà wà, kí ó sì dáàbò bo ìwífún olùlò kí ó má baà hàn lórí ìwé àkọsílẹ̀ gbogbogbòò.
+Shade ń ṣiṣẹ́ lórí Secret Network, Layer 1 tó dá lórí Cosmos, pẹ̀lú **smart contract tí a ti fi ìṣàmìpamọ́ (encryption) bo**. A ti fi ìṣàmìpamọ́ bo àwọn ohun tí a fi sínú contract, àwọn èsì rẹ̀ àti ipò rẹ̀, nítorí náà dátà kì í sí lórí ìwé àkọsílẹ̀ gbangba. Àwọn Olùdàgbàsókè Sọ́fítíwè lè kọ́ àwọn app pẹ̀lú dátà tí a ti fi ìṣàmìpamọ́ bo lórí Secret àti, nípasẹ̀ ìfiránṣẹ́ cross-chain, lórí àwọn blockchain mìíràn.
 
 ![Secret Network Diagram](/content-images/1-yyZ5hFOw6z8zXX_rgJn5iw-9091067aa1.webp)
 
-Àṣírí Nẹ́tíwọ́ọ̀kì ń jẹ́ kí àwọn olùgbékalẹ̀ kópa láti kọ́ àwọn ohun èlò tí a kò fi pamọ́ pẹ̀lú àwọn dátà tí a fi pamọ́, méjèèjì ní ìbílẹ̀ lórí Àṣírí àti lórí àwọn blockchain mìíràn nípasẹ̀ ìbánisọ̀rọ̀pọ̀ onípele-ẹ̀gbẹ́, tí ó ń ṣí àwọn àpótí lílo tuntun tí ó lágbára fún Web3.
+Ó tún lo àwọn èròjà Cosmos àtọwọ́dá méjì:
 
-**Cosmos SDK àti Tendermint Core**
-
-A ṣẹ̀dá Cosmos láti so àwọn blockchains onírúurú pọ̀ nípa ṣíṣe àgbékalẹ̀ àwọn ọ̀nà ìgbàlódé tó dára jù àti èyí tó gbòde kan láti fi kọ́ àwọn blockchain wọ̀nyí nípa lílo àwọn irinṣẹ́ tuntun bíi Tendermint àti Cosmos SDK. 
-Ìlànà náà lo Cosmos SDK, ètò ìgbékalẹ̀ onípele kan fún kíkọ́ àwọn ohun èlò blockchain tí ó lè yípadà àti tí ó lè ṣiṣẹ́ pọ̀. Èyí ń jẹ́ kí Shade Protocol lè jàǹfààní láti inú agbára àti ìbáṣepọ̀ ti ètò ìṣẹ̀dá Cosmos.
+- **Cosmos SDK**, ètò ìkọ́lé onípele fún ṣíṣe àwọn blockchain tí ó lè bá ara wọn ṣiṣẹ́.
+- **Tendermint Core**, tó ń pèsè ìfohùnṣọ̀kan Byzantine Fault Tolerant (BFT) pẹ̀lú ìdájú kíákíá.
 
 ![Cosmos SDK and Tendermint Core Diagram](/content-images/83dfbb311bfd6ce22d1c9468160d8e33b4c5ce8e-ed16bb7658.webp)
 
-Fún ìfohùnṣọ̀kan àti ààbò nẹ́tíwọ́ọ̀kì, Shade Protocol lo Tendermint Core, èyí tí ó fúnni ní ìfohùnṣọ̀kan Byzantine Fault Tolerant (BFT), tí ó ń rí i dájú pé ààbò gíga àti òpin kíákíá ni ó wà.
+Papọ̀, àwọn wọ̀nyí jẹ́ kí Shade pèsè Ìṣípò Owó tí a ti fi ìṣàmìpamọ́ bo, ìṣàkóso dúkìá aládàáni àti Ìṣàfihàn Àṣàyàn, nígbà tí ó ṣì jẹ́ apá kan nínú ètò Cosmos tó gbòòrò.
 
-**Ìpamọ́ Ìpamọ́ Ìnáwó Tí A Ṣètò Sílẹ̀**
+## Àwọn token méjì
 
-Ìpamọ́ ìpamọ́ DeFi ń lo àwọn ọ̀nà ìkọ̀kọ̀ tó ti ní ìlọsíwájú bíi àwọn ìṣòwò ìkọ̀kọ̀, àwọn ẹ̀rí ìmọ̀ tí kò ní, àti àwọn àdéhùn onímọ̀-ẹ̀rọ aládàáni láti tọ́jú ìpamọ́ àti ìpamọ́ ìpamọ́ ìpamọ́ ìpamọ́ ìpamọ́ lórí àwọn nẹ́tíwọ́ọ̀kì blockchain. Nípa lílo àwọn ìmọ̀-ẹ̀rọ bíi àwọn àdéhùn ìkọ̀kọ̀ ti Secret Network àti Cosmos SDK fún ìbáṣepọ̀, àwọn ojútùú wọ̀nyí ń jẹ́ kí àwọn ìṣòwò ìkọ̀kọ̀, ìṣàkóso dúkìá àdáni, àti ìfihàn yíyàn ṣeé ṣe, ní rírí i dájú pé àwọn ìgbòkègbodò ìṣúná wà ní ààbò àti ní ìbámu pẹ̀lú àwọn ìlànà ìpamọ́. Ọ̀nà yìí ń dáàbò bo àwọn olùlò kúrò nínú títẹ̀lé àti jìbìtì, ó ń fúnni ní òmìnira ìṣúná tí a kò ṣe ààlà nígbàtí ó ń tẹ̀lé àwọn ìlànà ìpamọ́.
+| Token | Iṣẹ́ |
+| --- | --- |
+| **Shade (SHD)** | Token Àpótí Owó, ìṣàkóso àti pínpín owó tí a ń wọlé. A lò ó fún staking, àwọn àbá ìṣàkóso, pípèsè owó ìṣàn àti Bọ́ǹdì. |
+| **Silk (SILK)** | Stablecoin tó dá lórí Àṣírí. Dípò kí ó tẹ̀lé owó orílẹ̀-èdè kan, a so ó mọ́ àkójọpọ̀ owó tó ní ìwọ̀n (USD, CAD, EUR, JPY, àti wúrà àti Bitcoin) kí ó má bàa gbẹ́kẹ̀ lé ìsopọ̀ owó kan ṣoṣo. |
 
-## Àwọn ohun èlò ìlò
-
-**Àwọn àmì ìbòjú àti sílíkì**
-
-Shade Protocol ń lo àwọn kọ́kọ́rọ́ ìwòye fún àwọn àmì pàtàkì méjì rẹ̀: Shade ($SHD) àti Siliki ($SILK). Shade ($SHD) ń ṣiṣẹ́ ní ọ̀pọ̀lọpọ̀ ipa, ó ń ṣiṣẹ́ gẹ́gẹ́ bí owó ìṣúra, ìṣàkóso, àti àmì ìpínpín owó nínú àyíká. A ń lò ó nínú ìfipamọ́, àwọn ìdámọ̀ràn ìṣàkóso, ìpèsè omi, àwọn ìṣòwò, àti àwọn ìwé ìforúkọsílẹ̀. Siliki ($SILK), ní ọwọ́ kejì ẹ̀wẹ̀, ni stablecoin ìpamọ́ tí ìlànà náà dojúkọ, tí a fi sí oríṣiríṣi àpò owó àgbáyé àti àwọn ọjà bíi wúrà, Bitcoin, USD, Euro, àti Yen.
+Àwọn méjèèjì lo **viewing keys**, nítorí náà a fi àwọn ìwọ̀ntúnwọ̀nsì pamọ́ àyàfi tí olúwa bá yàn láti pín wọn.
 
 ![Shade and Silk Tokens - Part 1](/content-images/9wTrxCdx8AoRcCwsGub13QXuY-807ed3b400.webp)
 
 ![Shade and Silk Tokens - Part 2](/content-images/IUC9YWfErTebCBsMkdbCnjSWGEY-4ed6d5cedf.webp)
 
-### Ìpamọ́
+## Ohun tí ó pèsè
 
-Ọ̀kan lára àwọn ìdí pàtàkì tí àwọn olùlò lè fi fẹ́ràn Shade Protocol ni ìpamọ́ tí ó ń fúnni. Àwọn ìṣòwò lórí Shade ni a dáàbò bò kúrò lọ́wọ́ ojú gbogbo ènìyàn, èyí tí ó ń rí i dájú pé àwọn ìwífún ìṣúná owó wà ní ìkọ̀kọ̀. Láìdàbí àwọn blockchain gbogbogbòò tí a ti ṣe àgbékalẹ̀ rẹ̀ níbi tí gbogbo ènìyàn ti lè rí àwọn àlàyé ìṣúná owó, àwọn àmì Shade Protocol ń lo àwọn ìfiránṣẹ́, àwọn àbájáde, àti àwọn ìpìlẹ̀ tí a ti fipamọ́, èyí tí ó túmọ̀ sí wípé ìwífún tí ó ṣe pàtàkì máa ń fara pamọ́ kúrò lọ́wọ́ ojú tí ó ń yọjú. Èyí ń mú kí ìpamọ́ àti ààbò olùlò pọ̀ sí i, ó ń jẹ́ kí àwọn ènìyàn lè kópa nínú àwọn ìgbòkègbodò ìṣúná owó láìsí ìfihàn ìwífún tàbí ìtàn ìṣúná owó wọn, nípa bẹ́ẹ̀ ó ń dáàbò bò wọ́n kúrò lọ́wọ́ àwọn ewu tí ó lè ṣẹlẹ̀ àti pípa ìpamọ́ ìṣúná owó mọ́.
-
-### Iye Iduroṣinṣin
-
-Silk Stablecoin pese iduroṣinṣin idiyele, eyiti o ṣe pataki fun awọn olumulo ti o fẹ lati yago fun iyipada ti o maa n ni nkan ṣe pẹlu awọn owo oni-nọmba. A fi siliki so mọ agbọn awọn ohun-ini, eyiti o ṣe iranlọwọ lati ṣetọju iye rẹ lori akoko. Gbogbo stablecoin gba iye rẹ lati orisun kan pato, ti a maa n so mọ dọla AMẸRIKA. Sibẹsibẹ, ọna yii ni awọn ewu pataki, ti a ko mọ nigbagbogbo. Siliki dinku awọn ewu wọnyi nipa mimu iduroṣinṣin duro laarin iyipada agbaye laisi gbigbekele peg iye kan bi dọla AMẸRIKA. Dipo, iye Siliki da lori atọka iwuwo ti a mọ si Agbọn Owo Siliki. Agbọn yii pẹlu yiyan awọn owo agbaye (USD, CAD, EUR, JPY) ati awọn ọja bii Bitcoin ati wura. Nipa fifi awọn owo ati ohun-ini pupọ kun, Siliki ṣaṣeyọri iduroṣinṣin peg ti o tobi ju awọn owo kọọkan lọ. Iwadi ati idanwo ti o gbooro ti fihan pe wura ati Bitcoin, gẹgẹbi awọn ile itaja iye ti o gbẹkẹle, ṣe aṣeyọri awọn owo ibile, ni idaniloju ifisi wọn ninu agbọn naa.
-
-### Ṣíṣe àkósopọ̀
-
-Gẹ́gẹ́ bí ìpìlẹ̀ DeFi, Shade Protocol ń ṣiṣẹ́ láìsí ìṣàkóso àárín gbùngbùn, ó ń fún àwọn olùlò ní òmìnira ìnáwó. Ìṣàkóso tí kò ní ìpínkiri Shade Protocol's ń fún àwùjọ àwọn olùní àmì-ẹ̀yẹ rẹ̀ láyè láti kópa tààrà nínú ìlànà ṣíṣe ìpinnu. Àwọn olùní àmì-ẹ̀yẹ lè dábàá àwọn àyípadà, dìbò lórí àwọn ìṣètò, kí wọ́n sì ṣe àfikún sí ìdàgbàsókè àti ìtọ́sọ́nà ìlànà náà. Èyí ń rí i dájú pé ìṣàkóso pín káàkiri onírúurú ẹgbẹ́ àwọn olùníláárí dípò kí ó jẹ́ pé aláṣẹ àárín gbùngbùn ló ń dì í mú. Nípa lílo ìmọ̀ ẹ̀rọ blockchain, ìlànà ìṣàkóso náà ṣe kedere, ó ní ààbò, kò sì yí padà, ó ń mú kí ètò ìṣẹ̀dá tí ó ní ìfọkànsìn àti agbára dúró ṣinṣin pọ̀ sí i.
-
-### Ibaraenisepo
-
-Jíjẹ́ ara ètò ìṣẹ̀dá Cosmos túmọ̀ sí wípé Shade Protocol lè bá àwọn blockchain mìíràn lò ní irọ̀rùn, ó ń mú kí owó pọ̀ sí i, ó sì ń fún àwọn olùlò ní àǹfààní púpọ̀ láti lo àwọn dúkìá wọn lórí àwọn nẹ́tíwọ́ọ̀kì ọ̀tọ̀ọ̀tọ̀. Nípa lílo àwọn ìmọ̀ ẹ̀rọ ìpamọ́ láti ọ̀dọ̀ Secret Network, Shade Protocol rí i dájú pé àwọn ìgbòkègbodò onípele wọ̀nyí ń pa àṣírí àti ìdúróṣinṣin mọ́. Ìbáṣepọ̀ yìí kìí ṣe pé ó ń mú kí ìrọ̀rùn àti iṣẹ́ àwọn ohun èlò onípele pọ̀ sí i nìkan ni, ó tún ń mú kí ètò ìṣẹ̀dá blockchain tí ó sopọ̀ mọ́ ara wọn pọ̀ sí i, ó ń dín ìgbẹ́kẹ̀lé lórí àwọn nẹ́tíwọ́ọ̀kì tí ó ya sọ́tọ̀ kù, ó sì ń gbé gbígba àwọn ọ̀nà ìnáwó onípele púpọ̀ sí i lárugẹ.
+- **Àṣírí.** Àwọn ohun tí a fi sínú rẹ̀, àwọn èsì rẹ̀ àti ipò rẹ̀ tí a fi ìṣàmìpamọ́ bo pa àwọn ìwọ̀ntúnwọ̀nsì àti ìtàn Ìṣípò Owó mọ́ kúrò lórí ìwé àkọsílẹ̀ gbangba.
+- **Ìdúróṣinṣin iye.** Silk fẹ́ pa iye rẹ̀ mọ́ láìgbẹ́kẹ̀ lé dọ́là Amẹ́ríkà, nípa lílo Àkójọpọ̀ Owó Silk. Ẹgbẹ́ náà sọ pé wúrà àti Bitcoin pa iye wọn mọ́ dáadáa ju àwọn owó ìbílẹ̀ lọ.
+- **Ìṣàkóso Aláìní Olùṣàkóso Àárín.** Àwọn tó ní token lè dábàá àwọn àyípadà kí wọ́n sì dìbò lórí ìtọ́sọ́nà protocol náà.
+- **Agbára láti bá àwọn mìíràn ṣiṣẹ́.** Jíjẹ́ apá kan nínú ètò Cosmos jẹ́ kí Shade bá àwọn chain mìíràn ṣiṣẹ́, nígbà tí ó ń pa àwọn ìfiránṣẹ́ owó wọ̀nyẹn mọ́ ní àṣírí.
 
 ![Interoperability Diagram](/content-images/3zIwSJHEwP9tkn4aI0do0lhgFTE-2aed930de0.webp)
 
-## Ìparí
+## Ìdí tí ó fi wà níbí
 
-Iṣẹ́ àgbékalẹ̀ Shade Protocol jẹ́ iṣẹ́ àgbékalẹ̀ kan ní agbègbè DeFi, tí ó ń fúnni ní àwọn ojútùú ìṣúná owó tí a gbé ka orí ìmọ̀ ẹ̀rọ tó lágbára. Nípa pípèsè owó ìdúróṣinṣin pẹ̀lú àwọn ẹ̀yà ara ìpamọ́ àti ṣíṣẹ̀dá àpapọ̀ àwọn irinṣẹ́ ìṣúná owó, Shade Protocol ń fẹ́ láti bójútó àwọn olùlò tí wọ́n mọrírì ààbò, ìdúróṣinṣin, àti ìpínkiri.
+Shade jẹ́ iṣẹ́ akanṣe ọ̀tọ̀ sí Zcash. A tò ó pọ̀ mọ́ àwọn irinṣẹ́ Àṣírí mìíràn nítorí pé ó lo àwọn èrò tó jọra, ipò tí a fi ìṣàmìpamọ́ bo àti Ìṣàfihàn Àṣàyàn, fún DeFi. Tí o bá ń wá ọ̀nà aládàáni láti ṣe swap tàbí láti tọ́jú iye lónìí, ṣàyẹ̀wò ipò iṣẹ́ akanṣe èyíkéyìí kí o tó lò ó, kí o sì yan àwọn irinṣẹ́ tí o lè ṣe ìjẹ́rìí fún.
 
-Àwọn ìlànà ìṣọ̀kan àti ìgbámúṣe iye Shade Protocol's pese ipilẹ to lagbara fun iduroṣinṣin ati iriri olumulo ti ko ni wahala, fifi si ipo bi oludari ọjọ iwaju ninu awọn ilana DeFi. Pẹlu iṣakoso ti o le yipada, ti o le yipada ati itọsọna ti a ṣalaye daradara fun iṣafihan awọn ipilẹ tuntun Shade Protocol, agbara fun idagbasoke iyara jẹ nla laiseaniani.
+## Àwọn ìjápọ̀
 
-#### Àwọn ìjápọ̀ ìtọ́kasí
- 
-[Oju opo wẹẹbu Shade Protocol](https://shadeprotocol.io/)
-
-[Medium (Shade Protocol) ](https://medium.com/@shadeprotocoldevs/what-is-shade-protocol-efc1ef7aeabf)
-
-[Altcoin Buzz.io](https://web.archive.org/web/20250319054025/https://www.altcoinbuzz.io/reviews/what-is-shade-protocol/)
-
-[Messari.io](https://messari.io/project/shade/profile)
+- [Shade Protocolojú-òpó wẹ́ẹ̀bù](https://shadeprotocol.io/)
+- [Ọ̀nà Sí Feather](https://forum.shadeprotocol.io/t/the-road-to-feather/593)
+- [Kí ni Shade Protocol? (Medium)](https://medium.com/@shadeprotocoldevs/what-is-shade-protocol-efc1ef7aeabf)
+- [Messariàkọọ́lẹ̀](https://messari.io/project/shade/profile)

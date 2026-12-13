@@ -1,41 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[Nyatakakadzraƒe vevi](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs** nye dɔwɔha si ƒe software le ɖeɖe me, eye wòtsɔna software Zcash na gakotokuwo kple infrastructure. Wòwɔ **Zingo** gakotoku na mobile kple desktop, **Zingolib** gakotoku library, kple **Zaino**, si nye indexer si naa gakotokuwo kple gaɖoɖowo ƒe explorerwo nyatakaka tso Zebra ɣaɣla dzesi ŋɔŋlɔ.
 
-ZingoLabs nye nukpɔla ƒe hatɔ siwo tsɔ wo ɖokui de ameƒomevi ƒe agbenɔnɔ nyuie wɔwɔ me. Míexɔe se be teknɔlɔdzi na na viɖe na amegbetɔwo, eye míenɔa anyi nyuie to nu siwo woƒe lɔlɔ̃ le eme me. Míele ɖoɖowo siwo wɔna be esia anɔ te ŋu dzrom.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan wɔa dɔ abe ɣaɣla [Shielded] DAO ene. Míetsɔa míatɔwo ɖoa gadzraɖoƒe [treasury] me, afi si hatɔ sia hatɔ si ƒe nukpɔsafui [viewing key] le. Woɖea ga tso gadzraɖoƒe la me ne hatɔwo ɖo vote be woakpe ɖe aɖaŋu aɖe ŋu.
+## Le kpui me
 
-## Dɔwo
+| | |
+|---|---|
+| **Nudzɔdzɔwo** | Zingo gakotoku (mobile kple desktop), Zingolib, Zaino, zingo-cli |
+| **Dɔwɔɖe bubuwo** | Z3 stack ƒe dɔ, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **Ga ƒe kpekpeɖeŋu** | Zcash Community Grants kple ecosystem ƒe ga ƒe kpekpeɖeŋu bubuwo |
+| **Dɔwɔa kple** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Zingo! gakotoku [Wallet] ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Zingo gakotoku nye Zcash gakotoku si ƒe nɔnɔwo blibo, eye woɖoe be wòasɔ na zãlawo, ke hã eƒe nɔnɔ xɔasi aɖewo le na zãla siwo le ŋgɔ wu. Ekpea ɖe nuwo ƒe ʋuʋuɖi [transparent], Sapling kple Ironwood gaƒuƒoƒo [pools] ŋu, eƒe gaɖoƒe ƒe dzesi [address] ƒe agbalẽ le na fexexe [payments] siwo gagbɔna, eye wòte ŋu akpɔ wo le gbe vovovowo me. Eyae nye gakotoku gbãtɔ si kpe ɖe Orchard ŋu eye wòwɔ NU5 ƒe nɔnɔwo.
+## Zingo gakotoku
 
-Zingo! ƒe nɔnɔ vevi aɖe nye be wòate ŋu azã nya kpui [Memo] ƒe teƒe atsɔ ana nya siwo le vevie ku ɖe wò gaɖoɖo [transactions] ŋu.
+Zingo nye Zcash gakotoku na Android, iOS kple desktop. Wotu e ɖe Zingolib dzi, eye eya ŋu le gaɖoƒe ƒe dzesi ƒe agbalẽdzraɖoƒe, ɣaɣla nya kpuiwo kple gbe geɖewo. Wòate ŋu aɖe eƒe ŋkɔŋlɔwo le [zingolabs.org](https://zingolabs.org/).
 
-Zingo 3.0 na mɔ̃nyawo (Kɔsiɖa 31, 2026) wɔa dɔ kple NU7 eye wòtsɔ ɖɔli ɖɔli siwo le ɖoɖonu geɖe dome kpe ɖe eme le SwapKit. PC app la wɔ SwapKit ɖɔli ɖɔli tso version 2.0.26 va, eye wòwɔ Mainnet NU7 kpekpeɖeŋu tso version 2.0.27 va.
+- **Ironwood.** Zingo tsɔ Ironwood kpe ɖe eŋu esi mɔ̃ ƒe sewo trɔtrɔ la dze egɔme le 28 July 2026. Ga si wòɖo la yi Ironwood me, eye ga si susu la anɔ Orchard me. Apple ƒe nyatakakadzraɖoƒe dɔwɔwɔ me wɔna be iOS ƒe nyatakakadzraɖoƒe la gbɔna ɣeyiɣi megbe. Zingo gblɔ be nyatakakadzraɖoƒe ma mekpɔ haɖe Nym mixnet ƒe ɣaɣla o.
+- **Zingo 3.0 (31 October).** Mobile app la kpe ɖe NU7 ŋu, eye wòtsɔ Swap tab kple xexlẽɖoɖowo, depositwo, ŋutinya si le egɔme kple ŋutinya si wòɖo ɖe ŋgɔ va, si wɔ ɖeka kple SwapKit Explorer. Etrɔ eƒe screen tsitsiwo hã.
 
-Zingo! le mɔ̃ nyuitɔwo kple PCwo dzi. Àkpɔ downloadwo katã le [afi](https://zingolabs.org/)
+Ne wòdi be yeakpɔ ale si eƒe nɔnɔme sɔ kple gakotoku bubuwo la, kpɔ [gakotokuwo ƒe ŋɔŋlɔdzraɖoƒe](/wallets). Ɖe app la tso official website alo store ƒe axa siwo le eŋu ko, eye xle release notes hafi nàtrɔ wo.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-API kple test-app si ɖe zcash ƒe nɔnɔwo fia na appwo be woazã. Zingolib naa library na zingo-mobile, kple cli application si le eme, si woyɔna be zingo-cli, command-line nyatakaka si hiã ƒe gakotoku si doa gbe kple ɖoɖonu [chain] ƒe indexer abe [Zaino](/zcash-tech/zaino) ene.
+## Zingolib kple zingo-cli
 
-### Zaino Indexer ([GitHub](https://github.com/zingolabs/zaino))
-Zaino nye Rust indexer na Zcash ƒe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain], si Zingo ƒe hatɔ la wɔ. Enye indexer si le [Z3 stack](/zcash-tech/z3-stack) me: ekpea ɖe ɖoɖonu ƒe nyatakakawo ŋu tso [Zebra](/zcash-tech/zebra-full-node) validator aɖe gbɔ, eye wòsubɔa gakotokuwo, explorerwo, kple client bubuwo. Enye mɔ si ɖo ta na lightwalletd.
+**Zingolib** nye Rust library si le Zingo teƒe. Eɖe gakotoku ƒe dɔwɔwɔwo fiam app bubuwo, eye **zingo-cli** nye command-line light gakotoku si wɔa dɔ kple indexer abe Zaino ene. Kpɔ [Zingolib kple Zaino nyati](/guides/zingolib-and-zaino-tutorial).
 
-Zaino naa nɔnɔ veviwo na nyatakaka si hiã ƒe mɔ [light clients] siawo, abe gakotokuwo kple application siwo mehiã gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe ŋutinya blibo o ene, kple client blibowo alo gakotokuwo. Ekpea hã ɖe gaɖoɖowo ƒuƒoƒe [block] ƒe explorerwo ŋu, eye wònaa mɔ be woage ɖo gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu si woɖo kpɔ kple ɖoɖonu nyuitɔ si womeɖo kpɔ o kple mempool si Zebra ƒe ɣaɣla dzesi ŋɔŋlɔ blibo [full node] ƒe validator kpɔa dzi la gbɔ.
+## Zaino
 
-`zcashd` va ɖo eƒe End-of-Support ƒe dzeɖiƒe le 18 July 2026 le gaɖoɖowo ƒuƒoƒe 3,417,100, eye mekpea ɖe Ironwood (NU6.3) ŋu o. Zaino xlea Zebra ƒe validator.
+**Zaino** nye Rust indexer na Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu. Etsɔ ɖoɖonu ƒe nyatakaka tso [Zebra](/zcash-tech/zebra-full-node) validator, eye wòna gakotokuwo, explorerwo kple client bubuwo nyatakaka, siwo dome ɖoɖonu si wotu nu tso eŋu kple mempool le. Ede [Z3 stack](/zcash-tech/z3-stack) me, eye wòanye mɔ si ade lightwalletd teƒe, elabena zcashd ƒe kpekpeɖeŋu ƒe ɣeyiɣi wu enu le 18 July 2026. Kpɔ [Zaino](/zcash-tech/zaino).
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+Wotsɔ ga ƒe kpekpeɖeŋu na Zaino tso Zcash Community Grants me. Wode ɖoɖo na ƒe ɖeka ƒe dɔdzikpɔkpɔ ƒe ga ƒe kpekpeɖeŋu le May 2026 me, ke wòkpɔ ɖe megbe le June 2026 va se ɖe esime Zaino awɔ dɔ le production me. Kpɔ dɔwɔƒe la ƒe release notes be nànya eƒe nɔnɔme fifia.
 
-Dɔwɔnu [tools] ƒe ƒome aɖe si dzea Zcash ƒe processwo gɔme eye wòkpɔa dzi na wo. Wozãa esia na integration testing le nusiwo ƒe ŋgɔyiyi me:
-- nyatakaka si hiã ƒe mɔwo
-- indexerwo
-- validatorwo
+## Dɔwɔɖe bubuwo
 
-Eƒe taɖodzinu nye be wòana testing ƒe teƒe si ate ŋu atrɔ eye wòsesẽ na ɣaɣla dzesi ŋɔŋlɔ [nodes] veviwo (validatorwo) abe Zebra ene, indexerwo abe Zaino ene, kple nyatakaka si hiã ƒe mɔ ƒe gakotokuwo abe zingo-cli ene.
+| Dɔwɔɖe | Nu kae wònye |
+|---|---|
+| Z3 | Dɔ si wotsɔna tsɔ zcashd ɖo teƒe na Zebra, Zaino kple Zallet. Zingo dɔwɔha la gblɔ be yewoaɖe Rust ƒe development ɣeyiɣi sɔŋu le eŋu |
+| ZeWIF | Gakotokuwo ƒe interchange format, si wotsɔ Blockchain Commons wɔ |
+| ZExCavator | Dɔwɔɖe si wotsɔna tsɔ gakotoku ƒe faɖe xoxo wo ɖo teƒe, si James Katz dze egɔme kple Zcash Brasil ƒe habɔbɔ. Dɔ la le edzi yim. Ne wòdi be nàɖe ga la, kpɔ [Ga ɖeɖe tso xoxo](/using-zcash/recovering-funds) |
+| Chasqui | Dɔwɔɖe si ƒo ƒu eye wòwɔ Zcash ƒe statistics nyo wu |
+| zcash-local-net | Dɔwɔnu siwo doa eye wòɖoa Zcash ɣaɣla dzesi ŋɔŋlɔwo, indexerwo kple light clientwo ɖe integration testing ta |
 
-Stack si wòdzea gɔme le gɔmedzedze me nye Zebrad, zainod, kple zcash-devtool. `zcashd` kple lightwalletd ƒe process xoxowo le `legacy-stack` ƒe nɔnɔ si womekpea ɖe ŋu o megbe, eye woɖo ɖe woƒe ɖeɖe ɖa.
+## Hackfest le Rome
 
-Kpuie na dɔwɔnu si dzea, ɖoa ɖe cache me, eye wòloa Zcash ƒe ɖoɖonu ƒe nyatakakawo (na mainnet, testnet, kple regtest), wozãa zcash-local-net tso Zaino ƒe test suite me be woatsɔ akpɔ Lightwallet RPC ƒe subɔsubɔwo siwo le Zaino me (kpɔ [Zaino testing ƒe agbalẽwo](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md)).
+Zcash Community Grants dzesiɖeɖe si wòɖe mɔ na le February 2026 me la ɖo ga na ŋkeke 14 ƒe Zingo Labs hackfest le Rome le May me. Le follow-up post la nu, dɔwɔha la ƒe amewo tsɔ Nym mixnet kpe ɖe Zingolib ŋu, ale be gakotoku siwo zɔ ɖe Zingolib dzi ate ŋu aɖo gaɖoɖowo ɖe mɔ̃a dzi to Nym me, eye wode asi Zcash Dev Summit, ZKProof kple Eurocrypt hã me.
+
+## Nyati siwo wɔ ɖeka
+
+- [Zaino](/zcash-tech/zaino): indexer la ƒe nyawo le eme
+- [Z3 stack](/zcash-tech/z3-stack): Zebra, Zaino kple Zallet
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): ekpɔa Zebra ta, eye wòdɔa kple Zingo Labs le Zaino ŋu
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): etsɔa ga ƒe kpekpeɖeŋu na Zingo Labs dɔwɔɖe
+- [Ga ɖeɖe tso xoxo](/using-zcash/recovering-funds): dɔwɔnu na gakotoku xoxo
+
+## Nyatakakadzɔɖeƒewo
+
+- [Ironwood le Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833) me, Zcash Community Forum, 28 July 2026
+- [Zingo 3.0.0 ƒe nyatakakadzɔɖe](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: Zcash si amesiame wɔ na amesiame](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Zcash Community Forum
+- [Zingo Labs Hackfest, Grant Proposal](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602) kple [Zaino Unchained](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Zcash Community Forum

@@ -2,29 +2,28 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Anonimitas Mixnet Nym untuk Zcash
 
-> Terakhir diverifikasi: 18 Oktober 2026
+# Nym Anonimitas Mixnet untuk Zcash
 
-Pool terlindungi Zcash menyembunyikan jumlah, pengirim, dan penerima on-chain. Pool tersebut tidak menyembunyikan jalur jaringan antara dompet dan server lightwallet. Mixnet Nym menambahkan perlindungan lapisan jaringan yang belum tersedia tersebut. Per Oktober 2026, integrasinya telah aktif di dompet produksi (Zingo, Zkool).
+Pool terlindungi Zcash menyembunyikan jumlah, pengirim, dan penerima di blockchain. Namun, pool tersebut tidak menyembunyikan jalur jaringan antara dompet dan server lightwallet. Mixnet Nym menambahkan perlindungan lapisan jaringan yang sebelumnya tidak ada. Menurut pengumuman Nym, integrasi ini sudah aktif di dompet produksi (Zingo, Zkool).
 
-Sumber: [Bagaimana Nym menambahkan anonimitas ke dompet Zcash](https://nym.com/blog/zcash-mixnet-anonymity) (Nym, 13 Oktober 2026).
+> **Sumber:** [Bagaimana Nym menambahkan anonimitas ke dompet Zcash](https://nym.com/blog/zcash-mixnet-anonymity) (Nym, 13 Oktober 2026).
 
-## Yang dilindungi
+## Apa yang dilindungi
 
-Nym memecah paket transaksi (biasanya 7–15 KB data pengeluaran dan proof ZK) menjadi paket Sphinx dan merutekannya melalui mixnet. Ini:
+Nym memecah paket transaksi (biasanya berisi 7–15 KB data pembelanjaan dan proof ZK) menjadi paket Sphinx, lalu merutekannya melalui mixnet. Ini:
 
 - Menyembunyikan IP pengirim dari server lightwallet
-- Mencampurkan lalu lintas dengan lalu lintas Nym lainnya
-- Memberikan sekitar 17 bit entropi pada pengaturan default, dengan set anonimitas yang dikutip melebihi 100.000 pengguna
+- Mencampur lalu lintas dengan lalu lintas Nym lainnya
+- Memberikan entropi sekitar 17 bit pada pengaturan default, dengan set anonimitas yang disebutkan berjumlah lebih dari 100.000 pengguna
 
 Pembayaran dan permintaan harga di Zingo v7 mengikuti jalur ini secara default.
 
-## Yang tidak dilindungi
+## Apa yang tidak dilindungi
 
-Sinkronisasi chain, kueri nullifier, pengambilan transaksi, dan lalu lintas mempool saat ini menggunakan koneksi indexer normal. Metadata tingkat perangkat atau aplikasi di luar paket campuran juga berada di luar cakupan Nym.
+Sinkronisasi blockchain, kueri nullifier, pengambilan transaksi, dan lalu lintas mempool saat ini menggunakan koneksi indexer biasa. Metadata di tingkat perangkat atau aplikasi di luar paket yang dicampur juga tidak termasuk dalam cakupan Nym.
 
-Jika model ancamanmu mengharuskan penyembunyian lalu lintas sinkronisasi, gabungkan dompet mixnet native dengan NymVPN tingkat sistem. Lihat [Nym VPN](/guides/nym-vpn).
+Jika model ancaman kamu mengharuskan lalu lintas sinkronisasi disembunyikan, gunakan dompet native mixnet bersama NymVPN di tingkat sistem. Lihat [Nym VPN](/guides/nym-vpn).
 
 ## Dompet
 
@@ -32,33 +31,43 @@ Jika model ancamanmu mengharuskan penyembunyian lalu lintas sinkronisasi, gabung
 | --- | --- | --- |
 | Zingo v7 | Aktif, default | `makers run-cli` menyertakan `nym-proxy`. Sesi dimulai secara offline; `--online`, `--remember-online`, atau `--server` memberikan persetujuan. |
 | Zkool | Aktif | Integrasi mixnet native. |
-| Lainnya | Melalui NymVPN | Rutekan dompet melalui mode Mixnet tingkat sistem. |
+| Lainnya | Melalui NymVPN | Rutekan dompet melalui mode Mixnet di tingkat sistem. |
 
-Detail penyiapan untuk jalur tingkat dompet tersedia di [Rutekan Lalu Lintas Dompet Zcash melalui Mixnet Nym](/guides/nym-mixnet-wallet-setup).
+Detail penyiapan untuk jalur di tingkat dompet tersedia di [Rutekan Lalu Lintas Dompet Zcash Melalui Mixnet Nym](/guides/nym-mixnet-wallet-setup).
 
-## Kompromi
+## Perbedaan kecepatan
 
-Broadcast yang dirutekan melalui Nym sekitar 12,5× lebih lambat daripada clearnet (~3,4 dtk). Tor lebih cepat (~3,7×), tetapi menggunakan stream FIFO tanpa pencampuran, sehingga lawan global masih dapat melakukan korelasi. Memperbesar basis pengguna Nym bersama meningkatkan anonimitas lebih efektif daripada menambahkan penundaan ekstra.
+| Rute | Latensi relatif | Pencampuran | Catatan |
+| --- | --- | --- | --- |
+| Clearnet | 1× | Tidak ada | Acuan |
+| Tor | ~3,7× | Tidak ada (aliran FIFO) | Pihak lawan global masih dapat mengorelasikan lalu lintas |
+| Mixnet Nym | ~12,5× (~3,4 dtk per siaran) | Ya | Paling lambat, dengan perlindungan terkuat |
+
+Memperbesar basis pengguna Nym bersama meningkatkan anonimitas dengan lebih efektif daripada menambahkan latensi ekstra.
 
 ## Kebersihan lapisan aplikasi: nym-swizzle-zcash
 
-Perlindungan lapisan jaringan tidak cukup. Bahkan dengan mixnet atau VPN yang sempurna, server lightwallet masih dapat menautkan sesi dengan mengamati pola lapisan aplikasi:
+Perlindungan lapisan jaringan saja tidak cukup. Bahkan dengan mixnet atau VPN yang sempurna, server lightwallet masih dapat menghubungkan sesi dengan mengamati pola di lapisan aplikasi:
 
-- Rantai titik lanjut: client melanjutkan sinkronisasi tepat dari `previous end + 1`, sehingga server dapat merangkai sesi hanya berdasarkan tinggi blok.
-- Sinkronisasi lalu kirim: dompet melakukan sinkronisasi tepat sebelum broadcast, sehingga server dapat mengatribusikan transaksi ke sesi sinkronisasi sebelumnya.
+- Rangkaian titik lanjut: Klien melanjutkan sinkronisasi tepat dari `previous end + 1`, sehingga server dapat menghubungkan sesi hanya berdasarkan tinggi blok.
+- Sinkronisasi lalu kirim: Dompet langsung melakukan sinkronisasi sebelum menyiarkan transaksi, sehingga server dapat mengaitkan transaksi dengan sesi sinkronisasi sebelumnya.
 
-Crate [`nym-swizzle-zcash`](https://nym.com/docs/developers/swizzle/zcash) mengimplementasikan kebijakan kebersihan khusus Zcash yang menangani keduanya. Crate ini mengemas primitive `nym-swizzle` umum menjadi kebijakan yang memahami chain untuk light client.
+Crate [`nym-swizzle-zcash`](https://nym.com/docs/developers/swizzle/zcash) menerapkan kebijakan kebersihan khusus Zcash yang menangani kedua hal tersebut. Crate ini mengemas primitif umum `nym-swizzle` menjadi kebijakan yang memahami blockchain untuk light client.
 
-**Rentang sinkronisasi terkuantisasi.** Permintaan diperluas ke grid seluruh jaringan dengan sel berukuran satu hari. Awalnya dibulatkan ke bawah dan akhirnya dibulatkan ke atas. Rentangnya deterministik, menaik, dan tidak tumpang tindih. Pemeriksaan reorg tetap berada dalam rentang yang diperluas agar titik lanjut yang tepat tidak terungkap. Anonimitas berasal dari tabrakan (banyak dompet mengirimkan batas yang sama), bukan dari noise.
+### Rentang sinkronisasi terkuantisasi
 
-**Broadcast yang dipisahkan.** Pengiriman transaksi ditunda dengan distribusi eksponensial (rata-rata 144 blok ≈ 3 jam, batas 576 blok ≈ 12 jam) yang sesuai dengan penjadwalan transfer ZIP 318. Penundaan melebihi masa hidup proses pada umumnya, sehingga jadwal disimpan secara persisten. Transaksi hanya dibuat pada waktu eksekusi terhadap tip yang baru. Sinkronisasi dan broadcast sebaiknya menggunakan server yang berbeda.
+Permintaan diperluas ke kisi berskala jaringan dengan sel berukuran satu hari. Titik awal dibulatkan ke bawah dan titik akhir dibulatkan ke atas. Rentangnya deterministik, berurutan, dan tidak tumpang tindih. Pemeriksaan reorg tetap berada di dalam rentang yang diperluas agar titik lanjut yang tepat tidak terungkap. Anonimitas berasal dari tabrakan (banyak dompet menghasilkan batas yang sama), bukan dari derau.
 
-Crate ini mengekspos trait `BlockSource` dan `TxBroadcaster`, dikompilasi untuk `wasm32-unknown-unknown`, dan tidak memiliki stack jaringan sendiri. Lihat dokumentasi [Nym](https://nym.com/docs/developers/swizzle/zcash) untuk API lengkap dan contoh.
+### Siaran yang dipisahkan
+
+Pengiriman transaksi ditunda mengikuti distribusi eksponensial (rata-rata 144 blok ≈ 3 jam, maksimum 576 blok ≈ 12 jam) yang sesuai dengan penjadwalan transfer ZIP 318. Penundaan melebihi masa hidup proses yang umum, sehingga jadwal disimpan secara persisten. Transaksi baru dibuat saat waktu pengiriman tiba, berdasarkan tip terbaru. Sinkronisasi dan siaran sebaiknya menggunakan server yang berbeda.
+
+Crate ini menyediakan trait `BlockSource` dan `TxBroadcaster`, dapat dikompilasi untuk `wasm32-unknown-unknown`, dan tidak memiliki tumpukan jaringan sendiri. Lihat dokumentasi [Nym](https://nym.com/docs/developers/swizzle/zcash) untuk API lengkap dan contohnya.
 
 ## Sumber
 
 - [Bagaimana Nym menambahkan anonimitas ke dompet Zcash](https://nym.com/blog/zcash-mixnet-anonymity) — Nym, 13 Oktober 2026
 - [nym-swizzle-zcash: Kebijakan Kebersihan untuk Light Client Zcash](https://nym.com/docs/developers/swizzle/zcash) — Dokumentasi Nym
 - [Zingo + Nym](https://zingolabs.org/zingo/blog/zingo-nym/) — Zingo Labs
-- [Rutekan Lalu Lintas Dompet Zcash melalui Mixnet Nym](/guides/nym-mixnet-wallet-setup) — ZecHub
+- [Rutekan Lalu Lintas Dompet Zcash Melalui Mixnet Nym](/guides/nym-mixnet-wallet-setup) — ZecHub
 - [Nym VPN](/guides/nym-vpn) — ZecHub

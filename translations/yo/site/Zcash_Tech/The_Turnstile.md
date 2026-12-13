@@ -1,124 +1,99 @@
-# Ìyípo náà
+# turnstile
 
-## TL;DR
+## Àkótán
 
-- Ìlànà ìṣírò owó gbogbogbòò ni a fi ń tọ́pasẹ̀ iye owó tí ó wọlé tí ó sì ń jáde kúrò nínú adágún ààbò kọ̀ọ̀kan
-- Ó jẹ́ kí ẹnikẹ́ni rí i dájú pé adágún kan kò san owó ju èyí tí a fi sínú rẹ̀ lọ, bó tilẹ̀ jẹ́ pé àwọn ìṣòwò inú rẹ̀ jẹ́ ti ara ẹni
-- Èyí dáàbò bo ìpèsè ZEC kúrò nínú kòkòrò tí a fi pamọ́, nítorí pé àwọn owó èké kò lè fi adágún sílẹ̀ láìsí pípa iye náà
-- Awọn sisanwo inu adagun-odo kan maa wa ni ikọkọ. Iṣowo ti o gbe ZEC laarin awọn adagun-odo fihan iye ti o gbe lọ
-- Ìyípo ìyípadà ni ìdí tí ìrìnàjò Orchard sí Ironwood fi lè fi hàn pé ìpèsè ààbò náà dára
-
-<br/>
-
-## Ta ni èyí fún
-
-- Ẹnikẹ́ni tó bá fẹ́ mọ bí Zcash ṣe ń jẹ́ kí ìpèsè ìkọ̀kọ̀ rẹ̀ ṣeé gbẹ́kẹ̀lé
-- Àwọn olùlò tí wọ́n ń tẹ̀lé ìrìnàjò Orchard sí Ironwood, wọ́n sì ń ṣe kàyéfì bí ó ṣe fi hàn pé ìpèsè náà jẹ́ òótọ́
-- Àwọn tó ṣẹ̀ṣẹ̀ dé ń fẹ́ mọ bí wọ́n ṣe lè ṣe àyẹ̀wò ètò owó ìkọ̀kọ̀
-
-<br/>
+- turnstile jẹ́ òfin ìṣirò gbangba tó ń tọ́pinpin iye owó tó wọ inú Púùlù Tí a dáàbò bò kọ̀ọ̀kan àti èyí tó jáde kúrò níbẹ̀
+- Ó jẹ́ kí ẹnikẹ́ni lè ṣàyẹ̀wò pé Púùlù kan kò san owó tó pọ̀ ju èyí tó wọ inú rẹ̀ lọ, bó tilẹ̀ jẹ́ pé àwọn Ìṣípò Owó inú rẹ̀ jẹ́ àṣírí
+- Èyí ń dáàbò bo ìpèsè ZEC lọ́wọ́ àṣìṣe tó fara sin, nítorí owó èké kò lè jáde kúrò ní Púùlù kan láì rú ìṣirò náà
+- Àwọn Ìsanwó inú Púùlù kan ṣì jẹ́ àṣírí. Ìṣípò Owó tó ń gbé ZEC láàárín àwọn Púùlù máa ń fi iye tó gbé hàn
+- Ìṣípò Owó láti Orchard sí Ironwood ń kọjá nípasẹ̀ turnstile, nítorí náà àwọn ìwọ̀ntúnwọ̀nsì Púùlù gbangba máa ń fi iye owó tó ti ṣípo hàn
 
 ## Ìpèníjà náà
 
-Zcash tí a dáàbò bo máa ń fi owó, àwọn olùránṣẹ́, àti àwọn olùgbàpamọ́ pamọ́. Ìpamọ́ yẹn ni kókó pàtàkì. Ṣùgbọ́n ó gbé ìbéèrè líle kan dìde: tí ẹnikẹ́ni kò bá lè rí inú adágún tí a dáàbòbò, báwo ni ẹnikẹ́ni ṣe lè mọ̀ pé iye ZEC náà pé? Báwo ni a ṣe ń ṣe àyẹ̀wò owó tí a kò lè rí?
+Púùlù Zcash Tí a dáàbò bò máa ń fi iye owó, àwọn olùránṣẹ́, àti àwọn olùgbà pamọ́. Ìpamọ́ yẹn ni kókó rẹ̀. Ṣùgbọ́n ó gbé ìbéèrè líle kan dìde: Bí ẹnikẹ́ni kò bá lè rí inú Púùlù Tí a dáàbò bò, báwo ni ẹnikẹ́ni ṣe lè mọ̀ pé àpapọ̀ iye ZEC tọ́? Báwo lo ṣe lè ṣàyẹ̀wò owó tí o kò lè rí?
 
-Tí kòkòrò bá jẹ́ kí ẹnìkan ṣe owó sínú adágún tí a dáàbò bò, ìkọ̀kọ̀ kan náà tí ó ń dáàbò bo àwọn olùlò olóòótọ́ yóò fi ìkọ̀kọ̀ náà pamọ́. Láìsí ààbò, àìdánilójú yẹn yóò ba ìgbẹ́kẹ̀lé nínú gbogbo ìpèsè náà jẹ́. Ìbòjú tí a fi ń yípo ni ààbò tí ó ń yanjú èyí.
+Bí àṣìṣe kan bá jẹ́ kí ẹnì kan ṣe owó èké nínú Púùlù Tí a dáàbò bò, ìpamọ́ kan náà tó ń dáàbò bo àwọn olùlò olóòótọ́ yóò tún fi irọ́ náà pamọ́. Láìsí ààbò, àìdánilójú yẹn yóò ba ìgbẹ́kẹ̀lé nínú gbogbo ìpèsè náà jẹ́. Turnstile ni ààbò tó yanjú èyí.
 
-<br/>
+## Kí ni turnstile?
 
-## Kini iyipo naa jẹ
+Rò pé Púùlù Tí a dáàbò bò kọ̀ọ̀kan jẹ́ yàrá kan tó ní ẹnu-ọ̀nà kan ṣoṣo tí a ń kà iye ohun tó kọjá. Ní gbogbo ìgbà tí owó bá wọ inú Púùlù láti òde, tàbí tó jáde kúrò níbẹ̀ láti lọ sí ibòmíràn, ó máa ń gba ẹnu-ọ̀nà náà kọjá, a sì máa ń ṣe ìṣirò rẹ̀ ní gbangba. Àwọn Ìṣípò Owó inú yàrá náà ṣì jẹ́ àṣírí, ṣùgbọ́n àpapọ̀ tó ń kóra jọ ní ẹnu-ọ̀nà náà hàn sí gbogbo ènìyàn.
 
-Ronú nípa gbogbo adágún tí a dáàbò bò gẹ́gẹ́ bí yàrá tí ó ní ẹnu ọ̀nà kan ṣoṣo tí a kà. Nígbàkúgbà tí iye owó bá wọ adágún náà láti òde, tàbí tí ó bá fi sílẹ̀ láti lọ sí ibòmíràn, ó máa ń gba ẹnu ọ̀nà kọjá, a sì máa ń kà á ní gbangba. Àwọn ìṣòwò inú yàrá náà máa ń wà ní ìkọ̀kọ̀, ṣùgbọ́n iye owó tí ó wà ní ẹnu ọ̀nà náà hàn sí gbogbo ènìyàn.
+Òfin náà rọrùn: Púùlù kan kò lè jẹ́ kí owó tó pọ̀ ju èyí tó wọ inú rẹ̀ lọ jáde. Àwọn nódù máa ń kọ Búlọ́ọ̀kù èyíkéyìí tó bá mú kí ìwọ̀ntúnwọ̀nsì Púùlù kan lọ sí ìsàlẹ̀ òdo. Iye owó tí a gbà pé ó wà nínú Púùlù kan máa ń mọ̀ ní gbogbo ìgbà, nítorí pé àpapọ̀ iye tó wọlé ni a yọ iye tó jáde kúrò. Ìṣirò gbangba yìí ni turnstile.
 
-Òfin náà rọrùn: adágún kò lè jẹ́ kí ìníyelórí adágún náà pọ̀ ju èyí tí ó ti wọlé lọ. Àwọn nódù kò gbà ohunkóhun tí ó lè gbé ìwọ̀n adágún náà sí ìsàlẹ̀ òdo. Iye tí a gbàgbọ́ pé ó wà nínú adágún náà ni a mọ̀ ní gbogbo ìgbà, nítorí pé àpapọ̀ rẹ̀ nìkan ni ó wọlé tí a kò bá fi kún iye tí ó kù. Iye gbogbo ènìyàn yìí ni yíyípo.
+## Bí ó ṣe ń ṣiṣẹ́
 
-<br/>
+Zcash ti ní ọ̀pọ̀ Púùlù Tí a dáàbò bò jálẹ̀ ìtàn rẹ̀, bíi Sprout, Sapling, àti Orchard. Owó máa ń ṣípo láàárín chain Gbangba àti àwọn Púùlù wọ̀nyí, nígbà míìrán láàárín àwọn Púùlù fúnra wọn. Turnstile máa ń ṣọ́ àwọn ìṣípò wọ̀nyí:
 
-## Bó ṣe ń ṣiṣẹ́
+1. Nígbà tí ZEC bá wọ inú Púùlù Tí a dáàbò bò, a máa ń fi iye náà kún ìwọ̀ntúnwọ̀nsì gbangba Púùlù náà
+2. Nígbà tí ZEC bá jáde kúrò nínú Púùlù kan, a máa ń yọ iye náà kúrò
+3. Nẹ́tíwọ́ọ̀kì máa ń kọ Búlọ́ọ̀kù èyíkéyìí tó bá mú kí ìwọ̀ntúnwọ̀nsì Púùlù kan lọ sí ìsàlẹ̀ òdo, ìyẹn ni pé iye tó pọ̀ ju èyí tó wọlé rí lọ ti jáde
+4. Ìṣípò Owó kọ̀ọ̀kan máa ń fi ìṣàn owó àpapọ̀ tó wọ inú Púùlù kan tàbí jáde kúrò níbẹ̀ nìkan hàn, ìyẹn ni ìwọ̀ntúnwọ̀nsì iye owó rẹ̀. Fún Ìsanwó inú Púùlù kan, Owó Nẹ́tíwọ́ọ̀kì nìkan ni
 
-Zcash ní ọ̀pọ̀lọpọ̀ adágún tí a dáàbò bò ní gbogbo ìtàn rẹ̀, bíi Sprout, Sapling, àti Orchard. Value ń lọ láàrín ẹ̀wọ̀n tí ó hàn gbangba àti àwọn adágún wọ̀nyí, àti nígbà míìrán láàrín àwọn adágún náà fúnra wọn. Turnstile ń wo àwọn ìṣípo wọ̀nyẹn:
+Nẹ́tíwọ́ọ̀kì máa ń tọ́pinpin ìwọ̀ntúnwọ̀nsì fún Púùlù iye owó kọ̀ọ̀kan báyìí, títí kan Sprout, Sapling, Orchard, Púùlù Ironwood tuntun, àti àwọn ìwọ̀ntúnwọ̀nsì Gbangba àti lockbox. Nítorí èyí, bó tilẹ̀ jẹ́ pé a fi ohun tó wà nínú Púùlù pamọ́, iye tó pọ̀ jù lọ tó lè jáde láéláé kò lè ju èyí tó wọlé lọ. Kò sí ìfàsókè owó tó fara sin tó lè bọ́ sí ìṣàn owó.
 
-1. Nígbà tí ZEC bá kó lọ sí adágún tí a dáàbò bò, a ó fi iye owó náà kún owó gbogbogbòò adágún náà
-2. Nígbà tí ZEC bá kúrò nínú adágún, a ó yọ iye náà kúrò
-3. Nẹ́tíwọ́ọ̀kì náà kọ̀ èyíkéyìí nínú àwọn ìdènà tó lè mú kí ìwọ́ntúnwọ́nsí adágún náà di òdì, èyí tó túmọ̀ sí wípé ó ti ṣẹ́kù ju ti tẹ́lẹ̀ lọ
-4. Ìṣòwò kọ̀ọ̀kan fi ìṣàn àpapọ̀ rẹ̀ sínú tàbí jáde nínú adágún kan hàn, èyí tí í ṣe ìwọ̀n iye rẹ̀. Fún ìsanwó nínú adágún kan, ìyẹn nìkan ni owó náà
+## Bí a ṣe ń ṣàyẹ̀wò ìwọ̀ntúnwọ̀nsì iye owó
 
-Nẹ́tíwọ́ọ̀kì náà ń tọ́pasẹ̀ ìwọ̀n fún gbogbo àkójọ iye owó ní ọ̀nà yìí, títí kan Sprout, Sapling, Orchard, adágún Ironwood tuntun, àti ìwọ̀n àkójọ tí ó hàn gbangba àti tí ó dúró ṣinṣin. Nítorí èyí, bí ó tilẹ̀ jẹ́ pé a fi àkójọ náà pamọ́, iye tí ó lè jáde jù ni ohun tí ó wọlé. Kò sí ìfàsẹ́yìn tí ó farasin tí ó lè sá lọ sínú ìṣàn.
+Ìṣirò ní ẹnu-ọ̀nà náà ṣeé gbẹ́kẹ̀ lé nìkan nítorí pé a ń fipá mú gbogbo Ìṣípò Owó láti fi proof hàn pé ó gbé iye òtítọ́, bó tilẹ̀ jẹ́ pé iye náà fúnra rẹ̀ ṣì jẹ́ àṣírí. Gbogbo Ìṣípò Owó Tí a dáàbò bò máa ń ṣe àfihàn nọ́ńbà òtítọ́ kan: ìṣàn iye owó àpapọ̀ tó gbé wọ inú Púùlù tàbí jáde kúrò níbẹ̀, èyí tí a ń pè ní ìwọ̀ntúnwọ̀nsì iye owó rẹ̀. Ìwọ̀ntúnwọ̀nsì iye owó tó jẹ́ rere túmọ̀ sí pé owó ti jáde kúrò nínú Púùlù sí apá Gbangba; èyí tó jẹ́ odi túmọ̀ sí pé owó wọlé. Àwọn kúlẹ̀kúlẹ̀ àṣírí ṣì wà ní ìpamọ́, ṣùgbọ́n nọ́ńbà àpapọ̀ kan ṣoṣo yìí jẹ́ gbangba, ó sì ni turnstile ń kó jọ.
 
-<br/>
+Ohun tó gbọ́n ni ọ̀nà tí Ìṣípò Owó gbà ń fi hàn pé nọ́ńbà gbangba yẹn jẹ́ òtítọ́ láì ṣí iye àṣírí tó wà lẹ́yìn rẹ̀ payá. Ọ̀nà náà yàtọ̀ síra fún Púùlù kọ̀ọ̀kan, èyí sì ni ẹ̀rọ gidi tó ń mú turnstile ṣiṣẹ́.
 
-## Bawo ni a ṣe n ṣayẹwo iwọntunwọnsi iye
+Nínú Púùlù Sprout ìpilẹ̀ṣẹ̀, gbogbo Ìṣípò Owó máa ń lo JoinSplit. JoinSplit máa ń ná Ẹyọ-owó àṣírí méjì, ó sì ń ṣẹ̀dá méjì tuntun; ó sì ní àwọn pápá gbangba méjì: vpub_old, iye tó wọ inú Púùlù Tí a dáàbò bò láti apá Gbangba, àti vpub_new, iye tó jáde kúrò nínú Púùlù náà padà sí apá Gbangba. Gbogbo JoinSplit gbọ́dọ̀ ṣe ìwọ̀ntúnwọ̀nsì fúnra rẹ̀, proof zero-knowledge rẹ̀ sì ń ṣe ìdánilójú pé àpapọ̀ àwọn ohun ìṣàwọlé àṣírí àti àwọn ohun ìjáde àṣírí tọ́. Ìwọ̀ntúnwọ̀nsì Púùlù Sprout jẹ́ àpapọ̀ tó ń kóra jọ ti gbogbo vpub_old yọ gbogbo vpub_new kúrò ní gbogbo chain náà. Ìdí nìyí tí Sprout fi jẹ́ àpẹẹrẹ tó wúlò lẹ́yìn náà: nítorí pé vpub_old nìkan ni ọ̀nà tí owó lè gbà wọ inú Púùlù náà, òfin kan ṣoṣo tó bá pa á lè ti Púùlù náà mọ́ títí láé.
 
-Iye owo ti o wa ni ẹnu-ọna nikan ni a le gbẹkẹle nitori gbogbo iṣowo ni a fi agbara mu lati fihan pe o gbe iye otitọ, botilẹjẹpe iye naa funrararẹ wa ni pamọ. Iṣowo ti a daabobo kọọkan n tẹ nọmba otitọ kan jade: iye apapọ ti o gbe sinu tabi jade kuro ninu adagun naa, ti a pe ni iwọntunwọnsi iye rẹ. Iwọntunwọnsi iye rere tumọ si pe owo ti o fi adagun naa silẹ si apa ti o han gbangba, ti odi tumọ si pe owo ti a tẹ sii. Awọn alaye ikọkọ wa ni tiipa, ṣugbọn nọmba apapọ yii jẹ gbangba, ati pe ohun ti iyipo naa ṣe afikun.
+Nínú Sapling, Orchard, àti Ironwood, a máa ń fi ọ̀nà tó gbọná jù hàn pé ìwọ̀ntúnwọ̀nsì wà, nípa lílo Àmì-ìfọwọ́sí Kíríptógíràfì tó so mọ́ iye. Dípò kí ìṣípò owó kọ̀ọ̀kan ṣe ìwọ̀ntúnwọ̀nsì fúnra rẹ̀, gbogbo Ìṣípò Owó náà máa ń ṣe commitment sí iye àṣírí kọ̀ọ̀kan nípa lílo value commitment. Value commitment jẹ́ àpò tí a fi èdìdì dì fún nọ́ńbà kan, tí a fi commitment Pedersen tó ní ànímọ́ àkópọ̀ Pedersen ṣe; ànímọ́ àrà ọ̀tọ̀ rẹ̀ ni pé a lè kó àwọn àpò náà jọ tàbí yọ ọ̀kan kúrò láì ṣí wọn. Nẹ́tíwọ́ọ̀kì máa ń kó gbogbo commitment ohun ìṣàwọlé jọ, ó yọ gbogbo commitment ohun ìjáde kúrò, ó sì ń fi èsì náà wé nọ́ńbà àpapọ̀ kan ṣoṣo tí Ìṣípò Owó náà kéde, pápá valueBalance rẹ̀. Ìṣípò Owó tó bá jẹ́ pé iye àṣírí rẹ̀ bá valueBalance gbangba yẹn mu ló lè ṣe Àmì-ìfọwọ́sí Kíríptógíràfì ìdè tó bófin mu lórí commitment àpapọ̀. Bí ẹnì kan bá gbìyànjú láti gbé iye tó pọ̀ ju èyí tó kéde lọ, àwọn commitment náà kò ní bá ara wọn mu, Àmì-ìfọwọ́sí Kíríptógíràfì ìdè náà kò ní jẹ́rìí sí i, a ó sì kọ Ìṣípò Owó náà. Ironwood ń lo ìlànà Orchard kan náà, nítorí náà ó ń ṣiṣẹ́ lọ́nà kan náà.
 
-Apá tó gbọ́n jùlọ ni bí ìṣòwò kan ṣe fi hàn pé nọ́mbà gbogbo ènìyàn jẹ́ òótọ́ láìsí pé ó fi iye owó ìkọ̀kọ̀ tó wà lẹ́yìn rẹ̀ hàn. Ọ̀nà náà yàtọ̀ síra ní ìbámu pẹ̀lú àpapọ̀, èyí sì ni ẹ̀rọ gidi ti turnstile náà.
+Èyí tún ni ohun tó mú kí ó ṣeé ṣàyẹ̀wò ìṣípò owó láàárín àwọn Púùlù lọ́nà tó ní ààbò. Nígbà tí owó bá ṣípo láti Púùlù Tí a dáàbò bò kan sí òmíràn, fún àpẹẹrẹ láti Orchard sí Ironwood, Ìṣípò Owó náà kò lè fi iye owó náà pamọ́ fún ìṣirò. Púùlù kọ̀ọ̀kan ní ìwọ̀ntúnwọ̀nsì iye owó tirẹ̀ tí proof tirẹ̀ gbọ́dọ̀ mú ṣẹ: apá Orchard gbọ́dọ̀ fi ìṣàn jáde tó bá mu hàn nípasẹ̀ Àmì-ìfọwọ́sí Kíríptógíràfì ìdè rẹ̀, apá Ironwood sì gbọ́dọ̀ fi ìṣàn wọlé tó bá a mu hàn nípasẹ̀ ti tirẹ̀. A máa ń fi proof ọ̀tọ̀ọ̀tọ̀ hàn fún iye tó jáde kúrò ní Púùlù kan àti iye tó wọ inú èkejì, nítorí náà ìṣípò láàárín àwọn Púùlù jẹ́ ìkọjá turnstile méjì ní Ìṣípò Owó kan ṣoṣo ní tòótọ́: ọ̀kan jáde, ọ̀kan wọlé. A sì máa ń ṣe ìṣirò àwọn méjèèjì ní gbangba, bó tilẹ̀ jẹ́ pé àwọn iye tó wà lẹ́yìn wọn ṣì jẹ́ àṣírí.
 
-Nínú adágún Sprout àtilẹ̀wá, ìṣòwò kọ̀ọ̀kan ń lo JoinSplit. JoinSplit kan ń lo àwọn àkọsílẹ̀ ìpamọ́ méjì ó sì ń ṣẹ̀dá tuntun méjì, ó sì ní àwọn pápá gbangba méjì: vpub_old, iye tí ó wọ inú adágún tí a dáàbò bò láti apá tí ó hàn gbangba, àti vpub_new, iye tí ó fi adágún náà sílẹ̀ padà sí apá tí ó hàn gbangba. Gbogbo JoinSplit gbọ́dọ̀ dọ́gba fúnra rẹ̀, àti ẹ̀rí ìmọ̀ rẹ̀ tí kò ní ìdánilójú pé àwọn ìfisílẹ̀ tí a pamọ́ àti àwọn ìjáde tí a pamọ́ yóò para pọ̀ dáadáa. Ìwọ̀n adágún Sprout's jẹ́ àpapọ̀ gbogbo vpub_old tí ó ń ṣiṣẹ́ láìsí gbogbo vpub_new kọjá ẹ̀wọ̀n náà. Ìdí nìyí tí Sprout fi jẹ́ àpẹẹrẹ tí ó wúlò nígbà tí ó yá: nítorí pé vpub_old ni ọ̀nà kan ṣoṣo tí iye lè gbà wọ inú adágún náà, òfin kan ṣoṣo tí ó bá pa á lè dí adágún náà pa fún rere.
+Nítorí náà, turnstile kì í ṣe ìgbẹ́kẹ̀lé lásán. Gbogbo Ìṣípò Owó máa ń fi ẹ̀rí ìṣirò hàn fún ipa àpapọ̀ tirẹ̀; nẹ́tíwọ́ọ̀kì máa ń kó àwọn ipa àpapọ̀ tí a ti fi proof wọn hàn jọ fún Púùlù kọ̀ọ̀kan; òfin Ìfohùnṣọ̀kan kan (ZIP 209) sì máa ń kọ Búlọ́ọ̀kù èyíkéyìí tó bá mú kí ìwọ̀ntúnwọ̀nsì Púùlù lọ sí ìsàlẹ̀ òdo. Proof ní ìpele Ìṣípò Owó, ìfipá mú òfin ní ìpele chain.
 
-Nínú Sapling, Orchard, àti Ironwood, a fi hàn pé ìwọ̀nba jẹ́ ọ̀nà tó gbọ́n, nípa lílo ìfọwọ́sowọ́pọ̀ ìdè. Dípò kí gbogbo ìgbésẹ̀ náà lè dọ́gba, gbogbo ìṣòwò náà yóò fi gbogbo iye tí a fi pamọ́ ṣe àdéhùn. Ìdámọ̀ràn iye jẹ́ àpò ìwé tí a fi dì fún nọ́mbà kan, tí a kọ́ pẹ̀lú ìdàmọ̀ràn Pedersen tí ó jọra, tí ó ní ohun ìní pàtàkì kan: a lè fi àwọn àpò ìwé náà kún un kí a sì yọ kúrò láìṣí wọn. Nẹ́tíwọ́ọ̀kì náà ń ṣàkópọ̀ gbogbo àwọn ìdàmọ̀ràn ìtẹ̀síwájú, ó ń yọ gbogbo àwọn ìdàmọ̀ràn ìjáde kúrò, ó sì ń fi àbájáde wé iye àkójọpọ̀ ìṣòwò náà, pápá valueBalance rẹ̀. Ṣáájú ìṣòwò tí àwọn iye tí a fi pamọ́ bá iye gbogbo ènìyàn mu ní tòótọ́, ó lè mú ìfọwọ́sowọ́pọ̀ ìdè kan tó wúlò wá sórí àwọn ìdàmọ̀ràn àpapọ̀. Tí ẹnìkan bá gbìyànjú láti gbé iye tí ó ju èyí tí wọ́n kéde lọ, àwọn ìdàmọ̀ràn náà kò ní pọ̀, ìfọwọ́sowọ́pọ̀ ìdè náà kò ní fìdí múlẹ̀, a ó sì kọ̀ ìṣòwò náà sílẹ̀. Ironwood ń lo ìlànà Orchard kan náà, nítorí náà ó ń ṣiṣẹ́ lọ́nà kan náà.
+## Ìdí tí ó fi ṣe pàtàkì
 
-Èyí náà ni ohun tó mú kí ìgbésẹ̀ adágún-àdágún jẹ́ ohun tó ṣeé yẹ̀ wò. Nígbà tí owó bá ń lọ láti adágún-àdágún kan sí òmíràn, fún àpẹẹrẹ láti Orchard sí Ironwood, ìṣòwò náà kò lè fi iye owó náà pamọ́ kúrò nínú ìṣirò owó náà. Adágún-àdágún kọ̀ọ̀kan ní ìwọ̀n iye tirẹ̀ tí ó gbọ́dọ̀ ní ìtẹ́lọ́rùn pẹ̀lú àwọn ẹ̀rí tirẹ̀: Apá Orchard gbọ́dọ̀ fi ìṣàn tí ó báramu hàn nípasẹ̀ ìfọwọ́sowọ́pọ̀ rẹ̀, àti apá Ironwood gbọ́dọ̀ fi ìṣàn tí ó báramu hàn nípasẹ̀ tirẹ̀. Iye tí ó fi adágún-àdágún kan sílẹ̀ àti iye tí ó wọ inú èkejì ni a fi ẹ̀rí hàn lọ́tọ̀ọ̀tọ̀, nítorí náà ìgbésẹ̀ adágún-àdágún jẹ́ àwọn ìkọjá méjì tí ń ṣẹlẹ̀ nínú ìṣòwò kan, ọ̀kan jáde, ọ̀kan nínú, àti méjèèjì ni a kà ní gbangba bó tilẹ̀ jẹ́ pé àwọn iye tí ó wà ní ìsàlẹ̀ dúró ní ìkọ̀kọ̀.
+Turnstile fún Zcash ní ohun mẹ́ta lẹ́ẹ̀kan náà.
 
-Nítorí náà, ìyípadà kì í ṣe ìgbẹ́kẹ̀lé. Gbogbo ìṣòwò ní ìlànà ìṣirò fi ipa àpapọ̀ tirẹ̀ hàn, nẹ́tíwọ́ọ̀kì náà ń ṣàkópọ̀ àwọn ipa àpapọ̀ tí a ti fihàn fún gbogbo adágún, àti òfin ìfohùnṣọ̀kan (ZIP 209) kò gba èyíkéyìí ìdènà tí yóò mú ìwọ́ntúnwọ̀nsí adágún kan jẹ́ odi. Ẹ̀rí ní ìpele ìṣòwò, ìmúṣẹ ní ìpele ẹ̀wọ̀n.
+Àkọ́kọ́, ó ń fi ewu mọ́ ààlà rẹ̀. Àṣìṣe kíríptógíràfì nínú Púùlù kan máa ń wà ní ààlà Púùlù yẹn, nítorí turnstile máa ń dí owó èké lọ́wọ́ láti kọjá sínú ìpèsè tó tóbi jù.
 
-<br/>
+Èkejì, ó jẹ́ kí àwùjọ lè ṣàyẹ̀wò ìpèsè náà lẹ́yìn ìṣẹ̀lẹ̀. Bí a bá ṣàwárí àṣìṣe kan lẹ́yìn náà, àkọsílẹ̀ turnstile máa ń fi hàn bóyá owó tó pọ̀ ju èyí tó wọ inú Púùlù kan lọ ti jáde rí. Àkọsílẹ̀ tó mọ́ jẹ́ ẹ̀rí tó lágbára pé a kò lo àǹfààní láti ṣe owó èké.
 
-## Idi ti o fi ṣe pataki
+Ẹ̀kẹta, ó ń jẹ́ kí àwọn Ìsanwó inú Púùlù kan ṣì jẹ́ àṣírí nígbà tó ń ṣe gbogbo èyí. Gbogbo Ìṣípò Owó máa ń ṣe àfihàn ìṣàn àpapọ̀ tó wọ inú Púùlù kan tàbí tó jáde kúrò níbẹ̀ nìkan; fún Ìsanwó inú Púùlù kan, Owó Nẹ́tíwọ́ọ̀kì nìkan ni. Ìṣípò owó láàárín àwọn Púùlù, bíi láti Orchard sí Ironwood, máa ń fi iye tó kọjá hàn. Ṣíṣe àyẹ̀wò àti Àṣírí lè wà papọ̀, èyí sì ṣọ̀wọ́n, ó sì jẹ́ ọ̀kan lára àwọn agbára dídákẹ́jẹ́ ti Zcash.
 
-Ìgbá tí a fi ń yípo náà fún Zcash ní nǹkan mẹ́ta lẹ́ẹ̀kan náà.
+## Turnstile ní iṣẹ́
 
-Àkọ́kọ́, ó pín ewu sí méjì. Àṣìṣe ìkọ̀kọ̀ kan wà nínú adágún náà, nítorí pé ìyípo náà ń dá ìwúlò tí a fi ṣe àdàkọ dúró láti má baà wọ inú ìpèsè tó gbòòrò sí i.
+Turnstile kì í ṣe ohun tuntun; a ti lò ó ní àwọn àkókò pàtàkì nínú ìtàn Zcash.
 
-Èkejì, ó jẹ́ kí àwùjọ rí i dájú pé wọ́n ti rí i. Tí wọ́n bá rí àṣìṣe kan lẹ́yìn náà, àkọsílẹ̀ ìyípadà náà yóò fi hàn bóyá ìníyelórí rẹ̀ ju èyí tí ó wà nínú rẹ̀ lọ. Àkọsílẹ̀ mímọ́ jẹ́ ẹ̀rí tó lágbára pé wọn kò lo àwọn ohun tí wọ́n fi ṣe àdàkọ.
+Nígbà tí Zcash ṣípo láti Púùlù Sprout ìpilẹ̀ṣẹ̀ sí Púùlù Sapling tuntun jù, turnstile ṣọ́ ìyípadà náà. Lẹ́yìn náà, a dín agbára Púùlù Sprout kù kí ó má bàa gba àwọn ìṣàn owó tuntun wọlé, èyí tó fún àwọn olùlò ní ìṣírí láti ṣípo, turnstile sì ń mú kí ìṣirò náà jẹ́ òtítọ́. NU7, tó bẹ̀rẹ̀ iṣẹ́ ní November 6, 2026, lọ síwájú sí i: A kò lè ná ZEC tó ṣì wà nínú Sprout mọ́. Wo [Sprout](/zcash-tech/sprout).
 
-Ẹ̀kẹta, ó máa ń pa àwọn ìsanwó inú adágún mọ́ ní ìkọ̀kọ̀ nígbà tí ó ń ṣe gbogbo èyí. Ìṣòwò kọ̀ọ̀kan máa ń tẹ ìṣàn wọn sínú tàbí jáde láti inú adágún kan jáde nìkan, èyí tí ó jẹ́ owó ìsanwó inú adágún kan ṣoṣo. Ìgbésẹ̀ láàárín adágún, bíi láti Orchard sí Ironwood, fi iye tí ó kọjá hàn. Ìṣàyẹ̀wò àti ìpamọ́ wà láàárín ara wọn, èyí tí ó wọ́pọ̀ tí ó sì jẹ́ ọ̀kan lára àwọn agbára ìdákẹ́jẹ́ẹ́ Zcash's.
+Apẹrẹ kan náà ló ń ṣọ́ ìṣípò láti Orchard sí Ironwood báyìí. Ní 2026, a ṣàwárí àṣìṣe soundness kan, a sì tún un ṣe nínú ètò proof Orchard. Kò sí ẹ̀rí pé ẹnikẹ́ni ti lo àṣìṣe náà rí, ṣùgbọ́n nítorí pé iṣẹ́ Tí a dáàbò bò jẹ́ àṣírí, kò ṣeé ṣe láti dájú. Ìdáhùn náà ni láti ti Púùlù Orchard àtijọ́ mọ́ fún owó tuntun tó ń wọlé, kí gbogbo ènìyàn sì lè gbé owó wọn kọjá nípasẹ̀ turnstile sí Ironwood, Púùlù tuntun kan tó ń lo ìlànà àtúnṣe. A ṣì lè ná owó tó wà nínú Orchard, kò sì sí àkókò ìkẹyìn fún gbígbé e lọ. Ohun gbogbo tó bá kọjá nípasẹ̀ turnstile ni a máa ń kà, nítorí náà owó èké èyíkéyìí tí a lè rò pé ó wà níbẹ̀ kò lè tẹ̀ lé àwọn owó olóòótọ́ láì rú ìṣirò náà.
 
-<br/>
+## Yíyọ Púùlù kan kúrò ní lílò ní ọ̀nà kan ṣoṣo
 
-## Ìrìn náà ń ṣiṣẹ́
+Turnstile mú kí ó ṣeé ṣe láti dá lílo Púùlù àtijọ́ dúró láìléwu, ní ọ̀nà kan ṣoṣo, láìrú ìdánilójú ìpèsè náà láéláé. Àṣírí náà ni láti ti ẹnu-ọ̀nà ìwọlé mọ́ nígbà tí a ṣì ṣí ẹnu-ọ̀nà ìjáde sílẹ̀.
 
-Àwòrán ìyípadà kì í ṣe tuntun, a sì ti lò ó ní àwọn àkókò pàtàkì nínú ìtàn Zcash.
+Sprout ni àpẹẹrẹ tó ṣe kedere jù. Láti dá lílo rẹ̀ dúró, ZIP 211 fi òfin Ìfohùnṣọ̀kan kan ṣoṣo kún un: Láti gíga ìmúṣiṣẹ́ rẹ̀ lọ, pápá vpub_old ti gbogbo JoinSplit gbọ́dọ̀ jẹ́ òdo. Níwọ̀n bí vpub_old ti jẹ́ ọ̀nà kan ṣoṣo tí owó lè gbà wọ inú Sprout, fífi ipá mú kí ó jẹ́ òdo túmọ̀ sí pé kò sí owó tuntun tó lè tún wọlé mọ́, nígbà tí owó ṣì lè jáde sí apá Gbangba tàbí lọ sí Sapling. Púùlù náà di ọ̀nà kan ṣoṣo. Ó lè dín kù nìkan, kò sì lè tún kún. Turnstile ń bá a lọ láti kà á ní gbogbo àkókò náà, nítorí náà ìwọ̀ntúnwọ̀nsì lè dín kù bí owó ṣe ń jáde, ṣùgbọ́n kò lè pọ̀ sí i, kò sì lè lọ sí ìsàlẹ̀ òdo.
 
-Nígbà tí Zcash gbéra láti adágún Sprout àtilẹ̀wá sí adágún Sapling tuntun, adágún náà dáàbò bo ìyípadà náà. Nígbà tó yá, adágún Sprout náà di èyí tí kò ṣeé gbà, èyí sì mú kí àwọn olùlò máa ṣí lọ nígbà tí adágún náà sì ń jẹ́ kí ìṣirò owó náà jẹ́ òótọ́. Ní ọ̀pọ̀ ọdún lẹ́yìn náà, òtítọ́ náà pé kò sí ìníyelórí kankan tí Sprout kò fi sílẹ̀ lọ́nà tí kò tọ́ dúró gẹ́gẹ́ bí ẹ̀rí pé a kò lo ìkọ̀wé ìgbàanì rẹ̀ ní àṣeyọrí.
+Ìṣípò Owó láti Orchard sí Ironwood ń lo èrò kan náà. Ní ìmúdójúìwọ̀n NU6.3 (Búlọ́ọ̀kù 3,428,143, July 28, 2026), a ti Púùlù Orchard mọ́ kí owó tuntun má bàa wọlé, àwọn Àpò Owó sì lè fi owó Orchard ránṣẹ́ kọjá nípasẹ̀ turnstile sínú Púùlù Ironwood tuntun. Orchard di Púùlù ọ̀nà kan ṣoṣo tó lè ṣófo nìkan. Nítorí pé gbogbo ìjáde jẹ́ ìkọjá turnstile tí a gbọ́dọ̀ fi proof hàn fún, owó èké èyíkéyìí tí a lè rò pé ó kù nínú Orchard kò lè tẹ̀ lé àwọn owó olóòótọ́ jáde ní ìkọ̀kọ̀. Ó há sínú Púùlù tó ń dín kù nìkan, tí a sì ń ṣọ́ ní ẹnu-ọ̀nà. Bí àkókò ti ń lọ, èyí máa ń mú kí Púùlù àtijọ́ náà ṣófo, ó sì jẹ́ kí ẹnikẹ́ni lè fìdí rẹ̀ múlẹ̀ pé iye owó tó jáde kò ju iye tó wọlé lọ ní òtítọ́.
 
-Irú àwòrán kan náà ló ń dáàbò bo ìrìn àjò láti Orchard sí Ironwood. Ní ọdún 2026, wọ́n rí àṣìṣe ìlera kan tí wọ́n sì tún un ṣe nínú ètò ìdánilójú Orchard. Kò sí ẹ̀rí pé wọ́n ti lò ó rí, ṣùgbọ́n nítorí pé iṣẹ́ ààbò jẹ́ ti ara ẹni, ìdánilójú kò ṣeé ṣe. Ìdáhùn náà ni láti di adágún Orchard àtijọ́ náà mú kí gbogbo ènìyàn kó owó wọn lọ sí Ironwood, adágún tuntun kan nípa lílo ìlànà tí a ti ṣàtúnṣe. Fífipá mú owó kọjá adágún náà túmọ̀ sí pé èyíkéyìí owó èké tí a fi sílẹ̀ kò lè tẹ̀lé e, nígbà tí ìrìn àjò bá parí, ẹnikẹ́ni lè jẹ́rìí sí i pé ìpèsè ààbò náà dára.
+Èyí ni ìdí jíjinlẹ̀ tó fi jẹ́ pé turnstile ṣe pàtàkì ju ìṣirò rọrùn lọ. Ó jẹ́ ẹ̀rọ tó ń jẹ́ kí Zcash dá lílo Púùlù Tí a dáàbò bò dúró, yálà láti dín ìṣòro kù bíi ti Sprout, tàbí láti bọ́ lọ́wọ́ àṣìṣe tí a ṣàwárí bíi ti Orchard, nígbà tó ń pa ìdánilójú tó ń bá a lọ, tó jẹ́ ti gbogbo ènìyàn, tí a sì lè fi proof hàn nípa ìpèsè náà mọ́.
 
-<br/>
+## Àìgbọ́ye tó wọ́pọ̀
 
-## Ìparẹ́ adágún-ọ̀nà kan
+- Turnstile kì í fi ẹni tó fi ránṣẹ́ tàbí ẹni tó gbà hàn. Ṣùgbọ́n ó máa ń fi iye Ìṣípò Owó èyíkéyìí tó gbé ZEC láàárín àwọn Púùlù hàn
+- Kò dá ẹni tó ṣe owó èké mọ̀ ní orúkọ. Ó ń dín iye tó lè jáde kúrò ní Púùlù kan kù, èyí ló sì ń dáàbò bo ìpèsè náà
+- Kì í ṣe ohun tuntun fún Ironwood. Ó ti ń ṣọ́ ìparí lílò Sprout ṣáájú Ironwood
+- Àpapọ̀ Púùlù gbangba kò dín Àṣírí àwọn Ìsanwó inú Púùlù náà kù. Gbígbé ZEC láàárín àwọn Púùlù máa ń fi iye tí a gbé hàn, ìdí nìyẹn tí ZIP 318, tí ó jẹ́ àkọsílẹ̀ àkọ́kọ́, fi dábàá pé kí Àpò Owó ṣípo ní iye tó wọ́pọ̀ bí àkókò ti ń lọ
 
-Títìlì náà mú kí ó ṣeé ṣe láti fi adágún àtijọ́ kan sílẹ̀ láìsí ewu, ní ọ̀nà kan ṣoṣo, láìsí ìforúkọsílẹ̀ ìpèsè. Ọgbọ́n tí ó wà níbẹ̀ ni láti ti ẹnu ọ̀nà náà kí o sì fi ọ̀nà tí ó ṣí sílẹ̀ sílẹ̀.
+## Àwọn orísun
 
-Sprout ni àpẹẹrẹ tó ṣe kedere jùlọ. Láti dín in kù, ZIP 211 fi òfin ìfohùnṣọ̀kan kan kún un: láti ibi gíga ìṣiṣẹ́ rẹ̀, pápá vpub_old ti gbogbo JoinSplit gbọ́dọ̀ jẹ́ òdo. Níwọ́n ìgbà tí vpub_old ni ọ̀nà kan ṣoṣo tí iye lè gbà wọ Sprout, fífipá mú un sí òdo túmọ̀ sí pé kò sí iye tuntun tí ó lè wọlé mọ́, nígbà tí iye náà ṣì lè ṣàn sí apá tí ó ṣe kedere tàbí síwájú sí Sapling. Adágún náà di ọ̀nà kan ṣoṣo. Ó lè ṣàn nìkan, kò lè kún. Ìyípadà náà ń kà ní gbogbo ìgbà, nítorí náà ìwọ̀n náà lè dínkù bí owó bá ti ń lọ ṣùgbọ́n kò lè dìde, kò sì lè lọ sí òdìkejì láé.
+1. [ZIP 209: Dènà Ìwọ̀ntúnwọ̀nsì Púùlù Iye Chain Tó Wà Lẹ́yìn Ààlà](https://zips.z.cash/zip-0209) - òfin Ìfohùnṣọ̀kan tó wà lẹ́yìn turnstile
+2. [ZIP 211: Dídá Ìfikún Iye Tuntun Sí Púùlù Iye Chain Sprout Dúró](https://zips.z.cash/zip-0211) - bí a ṣe ti Púùlù Sprout mọ́ fún owó tuntun tó ń wọlé
+3. [ZIP 258: NU6.3](https://zips.z.cash/zip-0258) - ìmúdójúìwọ̀n tó ń mú Púùlù Ironwood wá, tó sì ń darí owó kọjá nípasẹ̀ turnstile
+3. [ZIP 318: Ìṣípò Owó Láti Orchard Sí Ironwood](https://zips.z.cash/zip-0318) - ìtọ́sọ́nà àkọ́kọ́ fún Àpò Owó nípa ṣíṣípò ní iye tó wọ́pọ̀
+4. [Ìmúṣẹ Turnstile Lòdì sí Ṣíṣe Owó Èké](https://electriccoin.co/blog/turnstile-enforcement-against-counterfeiting/) - àlàyé ìpilẹ̀ṣẹ̀ láti ọ̀dọ̀ Electric Coin Company
+5. [Zcash Sọ́fítíwè Ìlànà](https://zips.z.cash/protocol/protocol.pdf) - wo àwọn apá tó sọ nípa ìwọ̀ntúnwọ̀nsì àti Àmì-ìfọwọ́sí Kíríptógíràfì ìdè fún gbogbo kúlẹ̀kúlẹ̀
+6. [Àwọn Púùlù Iye Owó, Ìwé Zebra](https://zebra.zfnd.org/dev/rfcs/0012-value-pools.html) - bí nódù ṣe ń tọ́pinpin ìwọ̀ntúnwọ̀nsì iye owó Púùlù kọ̀ọ̀kan
 
-Ìrìnàjò Orchard sí Ironwood lo èrò kan náà. Ní àtúnṣe NU6.3, a ti ti adágún Orchard pa fún àwọn ìṣàn tuntun, a sì darí àwọn àpò owó láti fi owó Orchard ránṣẹ́ sí adágún Ironwood tuntun. Orchard di adágún ọ̀nà kan ṣoṣo tí ó lè ṣófo nìkan. Nítorí pé gbogbo ọ̀nà ìjáde jẹ́ ìkọjá tí a gbọ́dọ̀ fihàn, èyíkéyìí ìníyelórí èké tí a fi sílẹ̀ ní Orchard kò lè fi ìdákẹ́jẹ́ẹ́ tẹ̀lé owó òtítọ́ jáde. Ó wà nínú adágún kan tí ó ń ṣàn omi nìkan tí a sì ń wò ní ẹnu ọ̀nà. Bí àkókò ti ń lọ, èyí ń darí adágún àtijọ́ sí òfo ó sì ń jẹ́ kí ẹnikẹ́ni jẹ́rìí sí i pé iye tí ó jáde kò ju iye tí ó wọlé lọ ní tòótọ́.
+## Àwọn ojúewé tó jọmọ́
 
-Ìdí nìyí tí turnstile náà fi ṣe pàtàkì ju ìṣirò lásán lọ. Ó jẹ́ ọ̀nà tí ó ń jẹ́ kí Zcash sọ adágún tí a dáàbò bo di aláìlágbára, yálà láti dín ìṣòro kù bíi ti Sprout, tàbí láti padà bọ̀ sípò láti inú kòkòrò tí a ṣàwárí bíi ti Orchard, nígbà tí ó ń pa ìdánilójú gbogbogbòò, tí ó ṣeé fihàn mọ́ nípa ìpèsè náà.
-
-<br/>
-
-## Àwọn àṣìṣe tí ó wọ́pọ̀
-
-- Àpótí ìyípadà náà kò fi ẹni tí ó fi ohun tí ó rán sí ẹni hàn. Ó fi iye ìṣòwò èyíkéyìí tí ó gbé ZEC láàárín àwọn adágún hàn
-- Kì í mú orúkọ àwọn oníṣòwò tí wọ́n ń ṣe àjẹ́mọ́ra. Ó ní ààlà iye tí adágún kan lè fi sílẹ̀, èyí sì ni ohun tó ń dáàbò bo ìpèsè náà
-- Kì í ṣe ìhùmọ̀ tuntun fún Ironwood. Ó ti dáàbò bo gbogbo ìyípadà adágún pàtàkì ní ìtàn Zcash
-- Àròpọ̀ gbogbogbòò kò dín ìpamọ́ fún ìsanwó inú adágún náà kù. Gbígbé ZEC láàárín àwọn adágún náà fi iye tí a gbé pamọ́ hàn, ìdí nìyí tí ZIP 318 fi ń béèrè lọ́wọ́ àwọn àpò owó láti ṣí lọ sí iye owó tí ó wà ní ìwọ̀n kan náà ní àkókò kan
-
-<br/>
-
-## Àwọn ohun àlùmọ́nì
-
-1. [ZIP 209: Dènà fún Ìwọ̀n Ìwọ̀n Póólù Iye Ẹ̀wọ̀n Tí Kò Ní Ìpele Jùlọ](https://zips.z.cash/zip-0209) - ofin apapọ lẹhin titan tile
-2. [ZIP 211: Dídínà Àfikún Iye Tuntun sí Adagun Iye Ẹwọn Sprout](https://zips.z.cash/zip-0211) - bawo ni a ṣe ti pipade adagun Sprout si awọn idogo tuntun
-3. [ZIP 258: NU6.3](https://zips.z.cash/zip-0258) - igbesoke ti o ṣafihan adagun Ironwood ati itọsọna iye kọja titan naa
-4. [Aṣẹ-iṣẹ́-abẹ-ẹlẹ́sẹ̀ ..](https://electriccoin.co/blog/turnstile-enforcement-against-counterfeiting/) - Àlàyé àtilẹ̀wá láti ọ̀dọ̀ Electric Coin Company
-5. [Ìlànà Ìlànà Zcash](https://zips.z.cash/protocol/protocol.pdf) - wo awọn apakan lori iwọntunwọnsi ati ibuwọlu asopọmọ fun alaye ni kikun
-6. [Àwọn Adágún Iye, Ìwé Zebra](https://zebra.zfnd.org/dev/rfcs/0012-value-pools.html) - bawo ni node kan ṣe tọpa iwọntunwọnsi iye adagun kọọkan
-
-<br/>
-
-## Àwọn ojú ìwé tó jọra
-
-- [Àwọn Adágún Tí A Dáàbò Bo](https://zechub.wiki/using-zcash/shielded-pools) - bawo ni awọn iṣowo ti a daabobo Zcash ṣe n fi awọn alaye pamọ ni ikọkọ
-- [Halo](https://zechub.wiki/zcash-tech/halo) - eto ẹri lẹhin adagun Orchard
-- [Àwọn Ìmúdàgbàsókè Nẹ́tíwọ́ọ̀kì](https://zechub.wiki/start-here/network-upgrades) - bawo ni Zcash ṣe mu awọn ayipada ṣiṣẹ bi awọn adagun-odo tuntun ti a daabobo
+- [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools) - bí àwọn Ìṣípò Owó Tí a dáàbò bò ti Zcash ṣe ń pa kúlẹ̀kúlẹ̀ mọ́ ní àṣírí
+- [Halo](/zcash-tech/halo) - ètò proof tó wà lẹ́yìn Púùlù Orchard
+- [Ironwood](/zcash-tech/ironwood) - Púùlù tó rọ́pò Orchard
+- [Ohun Tí Àwòrán Ìwádìí Búlọ́ọ̀kù Lè Rí Lórí Zcash](/zcash-tech/what-a-block-explorer-can-see) - bí ìṣirò gbangba ṣe rí láti òde
+- [Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades) - bí Zcash ṣe ń mú àwọn ìyípadà bíi àwọn Púùlù Tí a dáàbò bò tuntun ṣiṣẹ́

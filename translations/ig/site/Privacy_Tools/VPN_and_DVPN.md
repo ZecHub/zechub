@@ -1,83 +1,63 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/VPN_and_DVPN.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
 </a>
+
 
 
 # VPN & dVPN
 
-N'oge dijitalụ, idobe Nzuzo [privacy] na nchekwa n'ịntanetị dị oke mkpa. Virtual Private Networks (VPNs) na decentralized [decentralized] VPNs (dVPNs) na-arụ ọrụ dị mkpa n'ichekwa ihe ị na-eme na data gị n'ịntanetị. Peeji wiki a na-enyocha isi ọdịiche dị n'etiti VPN ọdịnala na dVPN ndị na-apụta, ihe nchekwa ị ga-atụle mgbe ị na-ahọrọ VPN, yana ndepụta ọrụ VPN ndị na-anabata cryptocurrency nke na-elekwasị anya na Nzuzo, Zcash.
+VPN na-ezochi okporo ụzọ ịntanetị gị n’aka onye na-enye gị ọrụ ịntanetị na netwọk gị site n’iziga ya n’ụzọ sava onye ọzọ na-arụ ọrụ. VPN enweghị onye nwe etiti (dVPN) na-ekesa ọrụ ahụ n’etiti ọtụtụ node nọọrọ onwe ha. Ibe a na-akọwa ihe dị iche, ihe ị ga-achọ mgbe ị na-ahọrọ otu, na ọrụ ndị ị ga-eji Zcash kwụọ ụgwọ.
 
-# Gịnị Bụ Ọdịiche Ya?
+> **Lelee tupu ị kwụọ ụgwọ.** Ọtụtụ ọrụ e depụtara ebe a n’oge gara aga dị ka ndị na-anabata Zcash anaghịzi anabata ya taa. Nhọrọ ịkwụ ụgwọ na-agbanwe, ya mere chọpụta nke a na ibe ịkwụ ụgwọ nke onye na-enye ọrụ ahụ tupu iziga ego.
 
-__Virtual Private Networks (VPNs)__: VPN ọdịnala na-emepụta ọwara echekwara, nke nwere Nzobe ederede [encryption], n'etiti ngwaọrụ gị na sava dịpụrụ adịpụ nke onye na-eweta VPN na-achịkwa. Ọwara a na-ezochi ihe ị na-eme n'ịntanetị n'anya ndị na-achọ ịmata, dịka ndị hacker, ISP, ma ọ bụ ụlọ ọrụ gọọmenti. A na-eji VPN eme ihe nke ukwuu maka ebumnuche dịka ịchọgharị weebụ n'amaghị aha, ịnweta ọdịnaya amachibidoro site na mpaghara, na ichebe megide iyi egwu cyber.
+## VPN ka ọ bụ dVPN?
+
+| | VPN ọdịnala | VPN enweghị onye nwe etiti (dVPN) |
+| --- | --- | --- |
+| Otú o si arụ ọrụ | Ọwara nzobe ederede [encryption] si na ngwaọrụ gị ruo n’otu sava onye na-enye ọrụ na-arụ | A na-ebugharị okporo ụzọ site na netwọk node nọọrọ onwe ha, ọtụtụ mgbe site n’iji mkpali ndị dabeere na blockchain |
+| Ihe ọ na-ezochi | Ihe ị na-eme n’aka ndị ohi kọmputa, onye na-enye gị ọrụ ịntanetị na netwọk mpaghara | Otu ihe ahụ, ma ọ na-esiri otu ụlọ ọrụ ike ilele ụzọ niile |
+| Isi ihe ize ndụ dị na ntụkwasị obi | Ị ga-atụkwasị onye na-enye ọrụ ahụ obi na ọ gaghị edekọ ma ọ bụ kesaa okporo ụzọ gị | A na-ekesa ntụkwasị obi, mana ogo node na mkpali ha na-adị iche |
+| Mgbochi ozi | Enwere ike igbochi sava ma ọ bụ nye iwu ka ha rube isi | Ọ na-eguzogide nke ọma karị, ebe ọ bụ na ọ dịghị ikike etiti na-achịkwa netwọk ahụ |
+| Ihe a na-ejikarị ya eme | Iji chọgharịa na Nzuzo [privacy], ịnweta ọdịnaya a machibidoro na mpaghara ụfọdụ, na nchedo mgbe ị na-eji Wi-Fi ọha | Otu ihe ahụ, tinyere iguzogide mgbochi ozi |
 
 ![image223](/content-images/image-223-399e3015e7.webp)
 
+<DvpnDiagram />
 
-__Decentralized VPNs (dVPNs)__: N'ụzọ dị iche, dVPN na-eji blockchain [blockchain] na teknụzụ peer-to-peer emepụta netwọk decentralized nke node [node]. A na-eduzi okporo ụzọ ndị ọrụ site na node ndị a, nke na-eme ka o siere otu ụlọ ọrụ ike ileba anya ma ọ bụ ịchịkwa netwọk dum. dVPN na-adịkarị ike iguzogide mmachibido, ebe ọ bụ na enweghị ọchịchị etiti na-ahụ maka netwọk ahụ. Ha dabara nke ọma maka ndị ọrụ chọrọ Nzuzo na nchekwa ka mma.
+## Ihe ị ga-achọ na VPN
 
-![dvpn](/content-images/dvpn-89698d4cb9.webp)
+1. **Nzobe ederede siri ike.** Jiri usoro ọgbara ọhụrụ dịka WireGuard ma ọ bụ OpenVPN.
+2. **Iwu na-ekwu na ha anaghị edekọ ihe ị na-eme,** nke ka mma ma ọ bụrụ na ndị nọọrọ onwe ha enyochala ya.
+3. **Ebe iwu si achị.** Lelee ebe onye na-enye ọrụ ahụ dị na iwu nchekwa data ndị metụtara ya.
+4. **Mgbanwe na-akwụsị njikọ,** nke na-ebipụ njikọ gị ma VPN akwụsị ịrụ ọrụ, ka ihe ọ bụla ghara ịpụ.
+5. **Nchedo megide ntapu** DNS na ntapu WebRTC.
+6. **Ebe sava dị,** iji nweta ọdịnaya na mpaghara ndị ọzọ na iji belata oge nzaghachi.
+7. **Ọnụ ahịa na atụmatụ ọrụ,** ka atụmatụ ahụ kwekọọ n’otú ị ga-esi eji ya.
 
+## Iji Zcash kwụọ ụgwọ
 
-# Ihe Nchekwa Ị Ga-atụle Mgbe Ị Na-ahọrọ VPN
+### NymVPN
 
-Mgbe ị na-ahọrọ ọrụ VPN, ọ dị mkpa ịtụle ihe nchekwa ndị a:
+[NymVPN](https://nym.com/) bụ VPN decentralized nke nwere ike izipu okporo ụzọ data site na netwọk ngwakọta [mixnet]. Ọ naghị arịọ maka ozi gbasara onwe onye, ọ na-anabatakwa nke e chebere echebe [shielded] ZEC mgbe a na-akwụ ụgwọ, site na BTCPay ([otu esi akwụ ụgwọ](https://support.nym.com/hc/en-us/articles/38626320242833-Paying-for-NymVPN-with-ZEC-Zcash)).
 
-1. __Nzobe ederede__: Gbaa mbọ hụ na VPN na-eji usoro Nzobe ederede siri ike dịka OpenVPN ma ọ bụ WireGuard ichebe data gị ka a ghara ijide ya.
+- Ziga site na **Adreesị akpa ego nke e chebere echebe.** Izipụ site na Adreesị akpa ego Oha nwekwara ike ịrụ ọrụ, mana mgbe ahụ a na-ahụ Adreesị akpa ego [address] ahụ na ego ole ahụ n’ihu ọha na blockchain. N’oge e bipụtara ntuziaka Nym, akwadoghị adreesị jikọtara ọnụ.
+- Ziga kpọmkwem ego egosiri, wee chere otu nkwenye, nke na-ewekarị nkeji ole na ole. A ga-etinye ego ndebanye aha gị na akaụntụ gị, ị ga-enwekwa ike ịmepụta koodu nnweta gị.
+- Onye ọ bụla nwere ike ịrụ ọrụ node ma nweta ụgwọ ọrụ, nke na-eme ka netwọk ahụ bụrụ nke enweghị onye nwe etiti.
 
-2. __Iwu Enweghị Ndekọ__: Chọọ ndị na-eweta ọrụ nwere iwu siri ike nke enweghị ndekọ, nke pụtara na ha anaghị edobe ndekọ nke ihe ị na-eme n'ịntanetị.
+Iji bugharịa okporo ụzọ e-akpa ego Zcash site na Nym, lee [Bugharịa Okporo Ụzọ e-Akpa Ego Zcash Gafee Nym Mixnet](/guides/nym-mixnet-wallet-setup). Maka nhazi, lee [Nym VPN](/guides/nym-vpn).
 
-3. __Ebe Sava Dị__: Tụlee nkesa mpaghara nke ebe sava dị iji nweta ọdịnaya sitere n'akụkụ mpaghara dị iche iche ma belata latency.
+### Private Internet Access
 
-4. __Kill Switch__: Kill switch ga-ewepụ njikọ ịntanetị gị ma ọ bụrụ na njikọ VPN akwụsị, si otú a gbochie ikpughe data gị.
+[Private Internet Access (PIA)](https://www.privateinternetaccess.com/) kwupụtara na ọ na-akwado ịkwụ ụgwọ Zcash nke e chebere echebe na 2018 ([ọkwa](https://www.privateinternetaccess.com/blog/private-internet-access-now-accepts-anonymous-zcash-shielded-payments/)). Anyị enweghị ike ịchọpụta na nhọrọ a ka dị, ya mere lelee ibe ịkwụ ụgwọ ya.
 
-5. __Nzuzo na Ikike Iwu__: Nyochaa usoro Nzuzo nke onye na-eweta VPN na ikike iwu ọ nọ n'okpuru ya, ebe mba dị iche iche nwere iwu dị iche iche maka idobe data.
+## VPN Nzuzo ndị na-anaghị anabata ZEC
 
-6. __Nchedo Ntapu__: Gbaa mbọ hụ na VPN na-egbochi ntapu DNS na WebRTC iji debe amaghị aha gị.
+A na-atụkarị aro ndị a maka Nzuzo, mana ibe ịkwụ ụgwọ ha edepụtaghị Zcash.
 
-7. __Ọnụahịa na Njirimara__: Tulee ọnụ ahịa na njirimara ndị na-eweta ọrụ dị iche iche na-enye iji chọta nke dabara mkpa na mmefu ego gị.
+| Ọrụ | Ihe ọ na-anabata |
+| --- | --- |
+| [Mullvad](https://mullvad.net/en) | Monero, Bitcoin, Bitcoin Cash, Lightning na ego nkịtị. Akaụntụ bụ nọmba e mepụtara na-enweghị usoro, enweghịkwa nkọwa nkeonwe. |
+| [NordVPN](https://nordvpn.com/) | Crypto site na CoinGate: Bitcoin, Ethereum, Litecoin, stablecoins na Dogecoin. |
+| [ExpressVPN](https://www.expressvpn.com/) | Bitcoin site na BitPay. |
 
-# Ọrụ VPN na Kwụọ ụhwọ [payments] Zcash
-
-A ga-enyocha nkwado Kwụọ ụhwọ Zcash maka onye na-eweta ọ bụla. Ịnakwere cryptocurrency apụtaghị n'ụzọ doro anya na ọ gụnyere ZEC, ịkwụkwa exchange nke ndị ọzọ ma ọ bụ onye na-ereghachi ngwaahịa dị iche na ịkwụ onye na-eweta VPN ozugbo. Ọrụ ndị dị n'okpuru nwere iwu Kwụọ ụhwọ dị iche iche; kwado ego ndị a na-anabata ugbu a tupu izipu ego.
-
-1. [__Mullvad VPN__](https://mullvad.net/en)
-   
-Mullvad VPN bụ ọrụ VPN lekwasịrị anya na Nzuzo. [Ajụjụ a na-ajụkarị ugbu a gbasara Kwụọ ụhwọ](https://mullvad.net/en/pricing) ya depụtara ụzọ Kwụọ ụhwọ ndị a nabatara.
-Nkwado cryptocurrency apụtaghị nkwado kpọmkwem maka mkpụrụ ego ọ bụla. Njirimara isi Mullvad gụnyere:
-
-   __Iwu Enweghị Ndekọ__: Mullvad na-agbaso iwu siri ike nke enweghị ndekọ, nke pụtara na ọ naghị echekwa data ọ bụla metụtara ihe ị na-eme n'ịntanetị.
-
-   __Nzobe Ederede Siri Ike__: Ọrụ a na-eji usoro Nzobe ederede siri ike, gụnyere WireGuard, ichebe data gị.
-
-   __VPN Multi-Hop__: Mullvad na-enye nhọrọ maka njikọ multi-hop, nke na-eduga okporo ụzọ gị site n'ọtụtụ sava iji mee ka Nzuzo na nchekwa ka mma.
-
-   __Ụdị Bridge__: O nwere ụdị bridge nke nwere ike inye aka gafere ụfọdụ usoro mmachibido.
-
-   __Ime Akaụntụ N'amaghị Aha__: A na-enye ndị ọrụ nọmba akaụntụ emepụtara na-enweghị usoro, nke na-ewepụ mkpa maka ozi onwe onye mgbe a na-edebanye aha.
-
-__Kwụọ ụhwọ cryptocurrency [Cryptocurrency payments]__: Ndepụta e bipụtara kpọrọ Bitcoin, Bitcoin Cash na Monero aha, ọ bụghị Zcash. Exchange ma ọ bụ onye na-ereghachi ahịa nke ndị ọzọ bụ ọrụ dị iche; akọwala ya dị ka nnabata ZEC kpọmkwem nke Mullvad.
-
-3. [__Nym VPN (dVPN)__](https://nym.com/)
-   
-   Nym VPN bụ decentralized VPN (dVPN) nke na-elekwasị anya n'ịkwalite Nzuzo na nchekwa onye ọrụ site na netwọk na-elekwasị anya na Nzuzo. Nym VPN na-arụ ọrụ n'ụzọ dị iche na VPN ọdịnala site n'
-   iji mixnet, ebe a na-eduzi okporo ụzọ onye ọrụ site na netwọk nke node. Njirimara isi nke Nym VPN gụnyere:
-
-   __Decentralization__: Nym VPN bụ decentralized ma bụrụ open-source, na-ebelata ihe ize ndụ nke njikwa etiti na mmachibido.
-
-   __Mixnet Nzuzo__: Ọrụ a na-eduga okporo ụzọ onye ọrụ site na mixnet, na-eme ka o sie ike ka otu ụlọ ọrụ nyochaa ma ọ bụ tụlee okporo ụzọ netwọk.
-
-   __Ịrụ Ọrụ Node__: Ndị ọrụ nwere ike ịrụ ọrụ node iji nyere aka na netwọk ma nweta ụgwọ ọrụ, na-eme ka akụrụngwa ahụ bụrụ decentralized karịa.
-
-   __Nzuzo Siri Ike__: Nym VPN ka e ji Nzuzo chepụta, ọ dịghịkwa achọ ka ndị ọrụ nye ozi onwe onye mgbe ha na-emepụta akaụntụ.
-
-Maka iduzi okporo ụzọ kpọmkwem maka e-akpa ego Zcash, lee [Duzie Okporo Ụzọ E-akpa Ego Zcash N'elu Mixnet Nym](../guides/Nym_Mixnet_Wallet_Setup.md).
-
-## Ndị na-enye VPN ndị ọzọ ị ga-enyocha
-
- 3. [__ExpressVPN__](https://www.expressvpn.com/)
- 4. [__NordVPN__](https://nordvpn.com/)
- 5. [__CyberGhost__](https://www.cyberghostvpn.com/)
- 6. [__Private Internet Access (PIA)__](https://www.privateinternetaccess.com/)
-
-Buru n'uche na nnweta nhọrọ Kwụọ ụhwọ cryptocurrency nwere ike ịgbanwe, ya mere ọ bụ ihe amamihe dị na ya ịlele weebụsaịtị onye na-eweta VPN ma ọ bụ kpọtụrụ nkwado ndị ahịa ha maka ozi kachasị ọhụrụ gbasara usoro Kwụọ ụhgwọ a na-anabata, gụnyere Zcash.
+Ọ bụrụ na ị jiri otu n’ime ndị a, ị nwere ike buru ụzọ jiri ọrụ Mgbawe [swap] zụta mkpụrụ ego ha na-anabata site na ZEC. Lee [Mgbanwe Etiti](/using-zcash/centralized-swaps), ma cheta na nke a nwere ike jikọta ịkwụ ụgwọ ahụ na gị.

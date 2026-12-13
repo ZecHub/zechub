@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge: Jumlolin Dawowa da Wallet na Mnemonic
+# Zero to Zero Knowledge: Jumlolin dawowa da wallet (Mnemonic Seed Phrases)
 
-**Jeri:** Zero to Zero Knowledge
+**Jerin:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Jumlolin dawowa da wallet na mnemonic su ne ginshiƙin ɗaya daga cikin muhimman fannoni na kuɗin intanet - **riƙe kuɗi da kanka**.  
-A yau za mu koyi yadda ake ƙirƙirar jumlolin dawowa da wallet da kuma yadda ake amfani da su a cikin wallets.
+Jumlolin dawowa da wallet, waɗanda ake kira jumlolin dawo da asusu, jerin kalmomi ne da ke ɓoye sirrin da wallet ke amfani da shi wajen samar da dukkan maballan sa. Duk wanda ya mallaki jumlolin yana sarrafa kuɗin, shi ya sa suke zama tushen kula da kadarorinku da kanku. Wannan shafin ya bayyana yadda ake samar da jumloli, yadda suke zama maballai da adireshoshin karɓar kuɗi, da yadda za ku adana su cikin aminci.
 
----
+## Menene jumlolin dawowa da wallet?
 
-## Mene Ne Jumlolin Dawowa da Wallet na Mnemonic?
+Yawancin wallet suna bin ƙa'idar **BIP-39**. Jumloli suna farawa ne da bayanai bazuwar, waɗanda ake kira entropy (bazuwar bayanai). Yawan entropy, ƙarfinsu ke ƙaruwa:
 
-Ƙa’idar **BIP-39** ce ta bayyana jumlolin dawowa, waɗanda su ne nau’in jumlolin dawowa da aka fi amfani da su a yau.
+| Entropy | Lambobin tantancewa | Kalmomi |
+|---|---|---|
+| 128 bits | 4 bits | 12 |
+| 256 bits | 8 bits | 24 |
 
-Ƙirƙirar jumlolin dawowa tana farawa ne da samar da **bazuwar bayanai**. Yawan entropy yana ƙara tsaro. Ana ɗaukar **bits 128** na entropy a matsayin isasshe ga mafi yawan masu amfani.
+BIP-39 yana kuma ƙayyade wasu tsawon jumloli a tsakanin waɗannan. Yawancin wallet na Zcash suna amfani da kalmomi 24; ku duba wallet ɗinku don ganin tsawon jumlolin da ya samar.
 
-![Seed phrase concept](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## Yadda ake samar da jumloli 12
 
-Dangane da tsawon entropy na farko, jumlolin dawowa za su ƙunshi **kalmomi 12 zuwa 24**.
+1. **Samar da entropy.** Wallet yana samar da 128 bits ta amfani da ingantaccen tushen bayanai bazuwar.
+2. **Ƙara lambobin tantancewa.** Yana amfani da SHA-256 wajen yin hash na entropy, sannan ya haɗa da bits 4 na farko na hash ɗin. Lambobin tantancewa suna bai wa wallet damar gano mafi yawan kurakuran rubutu lokacin da kuke maido da wallet.
+3. **Raba zuwa rukunonin bits 11.** Bits 132 (128 + 4) ɗin suna rabuwa zuwa rukunoni 12, kowanne mai bits 11.
+4. **Daidaita su da kalmomi.** Kowanne rukuni lamba ce daga 0 zuwa 2047, wadda ke zaɓar kalma daga jerin kalmomin BIP-39 mai kalmomi 2,048 daidai. Akwai jerin kalmomi a harsuna da dama.
 
----
+Sakamakon shi ne jumloli masu sauƙin karantawa, waɗanda za a iya rubutawa sannan a sake shigar da su.
 
-## Mataki-mataki: Yadda Ake Ƙirƙirar Jumlolin Dawowa da Wallet na Kalmomi 12
+## Daga jumloli zuwa seed, sannan zuwa adireshoshin karɓar kuɗi
 
-### 1. Samar da Entropy
-Za mu fara da samar da **bits 128** na entropy.
+1. **Daga jumloli zuwa seed.** BIP-39 yana faɗaɗa jumlolin zuwa seed mai girman bytes 64 (bits 512) ta amfani da PBKDF2 (HMAC-SHA512, zagaye 2,048). Ana iya ƙara wata kalmar sirri ta zaɓi; kalmar sirri daban tana samar da wallet dabam kwata-kwata.
+2. **Daga seed zuwa maballin tushe.** Ga Zcash, ZIP 32 yana samar da maballin tushe da lambar chain daga seed ta amfani da BLAKE2b. Lambar chain tana bai wa wallet damar samar da maballan reshe a jere-jere.
+3. **Daga maballai zuwa adireshoshin karɓar kuɗi.** Daga kowane maballin kashe kudi, wallet yana samar da viewing keys masu dacewa da kuma yawan adireshoshin karɓar kuɗi da yake buƙata.
 
-### 2. Ƙara Checksum
-Za mu yi hash na entropy ta amfani da **SHA256**. Bits na farko na wannan hash su ne checksum.  
-Wannan yana ba mu wata alama ta musamman ta entropy ɗinmu.
+Samar da maballai yana bin ƙa'ida tabbatacciya: jumloli iri ɗaya koyaushe suna samar da maballai iri ɗaya, cikin tsari iri ɗaya. Wannan ne ke sa a iya maido da wallet a duk wani wallet mai jituwa.
 
-![Entropy + Checksum diagram](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Abubuwan musamman na Zcash
 
-### 3. Raba zuwa gungu na bits 11
-Ana raba jimillar bits 132 (bits 128 na entropy + bits 4 na checksum) zuwa gungu na bits 11.
+ZIP 32 yana ƙayyade yadda ake samar da maballan matakai-matakai don Rukunin ZEC masu kariya ta sirri na Zcash. Saboda ana samar da maballai a cikin bishiya, ana iya wakilta ikon **dubawa** da **kashe kuɗi** dabam-dabam ga wani ɓangare na bishiyar ba tare da bayyana seed na tushe ba. Daga maballin kashe kudi, wallet yana samar da:
 
-### 4. Daidaita da Jerin Kalmomi
-Ana mayar da kowace jerin bits 11 zuwa lamba ta goma (0-2047).  
-Jerin kalmomin BIP-39 yana ƙunshe da **kalmomi 2048** daidai (na Turanci, Sifaniyanci, Sinanci, da sauransu).
+- **cikakken viewing key**, wanda ke ganin mu'amalar kudi masu shigowa da masu fita,
+- **viewing key na masu shigowa**, wanda ke ganin mu'amalar kudi masu shigowa kawai,
+- rukunin **adireshoshin karɓar kuɗi** na pool na Sapling da Orchard.
 
-Ana amfani da waɗannan lambobi don nemo kalmar da ta dace a cikin jerin kalmomin.
+Wallet kuma suna samar da *adireshoshin cikin gida* don ayyukansu, kamar karɓar ragowar kuɗi ko sanya kuɗin bayyane ga jama'a cikin kariya ta atomatik, dabam da adireshoshin karɓar kuɗin da kuke ba masu aikawa.
 
-![Word mapping example](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## Ranar haihuwar wallet
 
-**Sakamako:** Yanzu muna da amintattun jumlolin dawowa masu kalmomi 12 waɗanda mutum zai iya karantawa!
+Wallet na Zcash dole ne ya binciki sarkar tubalan domin gano bayanan sirrin ku. **Tsayin ranar haihuwa** shi ne tubalin bayanai da aka ƙirƙiri wallet a cikinsa. Ku ajiye shi tare da jumlolin dawowa: maido da wallet da ranar haihuwa da ta dace yana hana buƙatar bincika dukan chain, yayin da amfani da ranar haihuwa da ta yi nisa gaba zai iya sa a rasa wasu kuɗi.
 
----
+## Adana jumlolin dawowa da wallet cikin aminci
 
-## Daga Jumlolin Dawowa -> Seed -> Adireshoshin Biyan Kuɗi
+- **Ku rubuta su a takarda ko ƙarfe** kuma ku ajiye su ba a kan intanet ba, a wurare masu aminci fiye da ɗaya.
+- **Kada ku taɓa raba su**, shigar da su a gidan yanar gizo, ko aika su ta saƙo. Babu wani ma'aikacin wallet ko wakilin tallafi da ke buƙatar su.
+- **Kada ku taɓa adana su** a hoto, manhajar rubutu ko ma'ajiyar girgije.
+- **Ku gwada madadin** ta hanyar maido da wallet a wani sabon wallet da ƙaramin kuɗi kafin ku dogara da shi.
+- **Ku kare kalmar sirri ta musamman** dabam idan kuna amfani da ita; rasa ta yana nufin rasa kuɗin.
 
-Ta amfani da jumlolin dawowa, wallet na iya ƙirƙirar maballai don samar da adireshoshin biyan kuɗi da asusun wallet daban-daban.
+## Ƙarin karatu
 
-Maballan da aka ƙirƙira **na ƙayyadadden tsari ne** - shigarwa iri ɗaya koyaushe tana samar da fitarwa iri ɗaya.
-
-### Ƙirƙirar Seed
-Ana samo seed ɗin wallet daga jumlolin mnemonic ta amfani da **Aikin Samar da Maballi (KDF)**:
-
-- A cikin **Bitcoin**: PBKDF2  
-- A cikin **Zcash**: Blake2b-256/512
-
-Wannan yana samar da seed mai **bytes 64 (bits 512)**.
-
-![Seed to master keys](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Manyan Maballai
-Ana raba seed ɗin zuwa jerin bytes 32 guda biyu:
-- **Babban Maballin Kashe Kuɗi**
-- **Babban Lambar Chain**
-
-Ana amfani da waɗannan a cikin **Wallets na Hierarchical Deterministic (HD)** don ƙirƙirar maballan reshe.
-
----
-
-## Siffofi na Musamman na Zcash (ZIP-32)
-
-A cikin Zcash, ana iya wakilta **ikon duba kuɗi** ko **ikon kashe kuɗi** daban-daban ga ƙananan rassan bishiyar maballi ba tare da lalata babban seed ba.
-
-**ZIP-32** yana bayyana ƙa’idar samar da maballi na hierarchical deterministic da aka daidaita da siffofin sirrin kudi na Zcash.
-
-Daga **Expanded Spending Key** muna samar da:
-- Full Viewing Key
-- Incoming Viewing Key
-- Jerin adireshoshin biyan kuɗi
-
-Hanyoyin samarwa daban-daban suna samar da adireshoshin waje da suka dace a bai wa masu aikawa a duk rukunin kuɗi masu kariya ta sirri (Sapling & Orchard).
-
-![Zcash key derivation hierarchy](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash yana kuma tallafa wa **adireshoshin ciki** don ayyukan wallet kamar Karewa ta atomatik.
-
----
-
-## Albarkatu
-
-- [ZIP-32: Wallets na Hierarchical Deterministic masu kariya ta sirri](https://zips.z.cash/zip-0032)  
-- [Zcash Ƙa’idar Yarjejeniya (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Bayani kan wallets masu kariya ta sirri a tsoho](https://zechub.wiki)
-
----
-
-**Zaren asali na ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*An tattara wannan shafi daga zaren asali na Zero to Zero Knowledge don wiki na ZecHub.*
+- [ZIP 32: Wallets Masu Kariyar Sirri Masu Maballan Matakai-matakai Masu Tabbatuwa](https://zips.z.cash/zip-0032)
+- [Zcash Ƙayyadaddun Ka'idoji](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: Lambar mnemonic don samar da maballan tabbatattu](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Maido da kuɗi](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): cikakken jerin

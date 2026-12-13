@@ -3,81 +3,61 @@
 </a>
 
 
-# VPN & dVPN
 
-Katika enzi ya kidijitali, kudumisha faragha [privacy] na usalama mtandaoni ni jambo la umuhimu mkubwa. Mitandao Binafsi ya Kipekee (VPN) na VPN zilizogatuliwa (dVPN) zina jukumu muhimu katika kulinda shughuli na data zako za mtandaoni. Ukurasa huu wa wiki unachunguza tofauti kuu kati ya VPN za jadi na dVPN zinazoibuka, masuala ya usalama wakati wa kuchagua VPN, na orodha ya huduma za VPN zinazokubali sarafu-fiche inayozingatia faragha, Zcash.
+# VPN na dVPN
 
-# Kuna Tofauti Gani?
+VPN huficha shughuli zako za mtandao dhidi ya mtoa huduma wako wa intaneti na mtandao wako kwa kuzipitisha kupitia seva inayoendeshwa na mtu mwingine. VPN iliyogatuliwa [decentralized] (dVPN) hugawa kazi hiyo kati ya node nyingi huru. Ukurasa huu unaeleza tofauti iliyopo, mambo ya kuzingatia unapochagua huduma, na huduma unazoweza kulipia kwa kutumia Zcash.
 
-__Mitandao Binafsi ya Kipekee (VPN)__: VPN za jadi huunda njia salama, iliyosimbwa fiche kati ya kifaa chako na seva ya mbali inayodhibitiwa na mtoa huduma wa VPN. Njia hii huficha shughuli zako za mtandaoni dhidi ya watu wanaochunguza, kama vile wavamizi, ISP, au mashirika ya serikali. VPN hutumiwa sana kwa madhumuni kama kuvinjari bila kutambulika, kufikia maudhui yaliyozuiwa kulingana na eneo la kijiografia, na kujilinda dhidi ya vitisho vya mtandao.
+> **Thibitisha kabla ya kulipa.** Huduma kadhaa ambazo wakati mmoja ziliorodheshwa hapa kuwa zinakubali Zcash hazikubali tena leo. Chaguo za malipo hubadilika, kwa hivyo thibitisha kwenye ukurasa wa malipo wa mtoa huduma kabla ya kutuma fedha.
+
+## VPN au dVPN?
+
+| | VPN ya Kawaida | VPN Iliyogatuliwa (dVPN) |
+| --- | --- | --- |
+| Jinsi inavyofanya kazi | Njia fiche kutoka kwenye kifaa chako hadi kwenye seva moja inayoendeshwa na mtoa huduma | Shughuli za mtandao hupitishwa kupitia mtandao wa node huru, mara nyingi kwa motisha zinazotegemea blockchain |
+| Inachoficha | Shughuli zako dhidi ya wadukuzi, mtoa huduma wako wa intaneti na mitandao ya eneo lako | Hayo hayo, na ni vigumu zaidi kwa mhusika mmoja kufuatilia njia nzima |
+| Hatari kuu ya kuaminiana | Ni lazima umwamini mtoa huduma asirekodi wala kushiriki shughuli zako za mtandao | Uaminifu husambazwa, lakini ubora na motisha za node hutofautiana |
+| Udhibiti wa ufikiaji | Seva zinaweza kuzuiwa au kuamriwa kutii | Ina uwezo mkubwa zaidi wa kustahimili udhibiti, kwa kuwa hakuna mamlaka kuu inayodhibiti mtandao |
+| Matumizi ya kawaida | Kuvinjari kwa faragha, maudhui yenye vizuizi vya kijiografia, na ulinzi kwenye Wi-Fi ya umma | Hayo hayo, pamoja na kustahimili udhibiti |
 
 ![image223](/content-images/image-223-399e3015e7.webp)
 
+<DvpnDiagram />
 
-__VPN Zilizogatuliwa (dVPN)__: Kinyume chake, dVPN hutumia blockchain na teknolojia ya kati-kwa-kati kuunda mtandao uliogatuliwa wa node. Trafiki ya watumiaji huelekezwa kupitia node hizi, hivyo kufanya iwe vigumu kwa taasisi moja kufuatilia au kudhibiti mtandao mzima. Kwa kawaida dVPN zina uwezo mkubwa zaidi wa kupinga udhibiti, kwa kuwa hakuna mamlaka kuu inayosimamia mtandao. Zinafaa kwa watumiaji wanaotafuta faragha na usalama ulioimarishwa.
+## Mambo ya kuzingatia katika VPN
 
-![dvpn](/content-images/dvpn-89698d4cb9.webp)
+1. **Usimbaji fiche imara [encryption].** Tumia itifaki za kisasa kama vile WireGuard au OpenVPN.
+2. **Sera ya kutohifadhi kumbukumbu,** ikiwezekana iliyokaguliwa kwa kujitegemea.
+3. **Mamlaka ya kisheria.** Angalia mtoa huduma yuko wapi na ni sheria zipi za kuhifadhi data zinazotumika.
+4. **Swichi ya kukatisha muunganisho,** ambayo hukatisha muunganisho wako VPN ikikatika ili kuzuia taarifa kuvuja.
+5. **Ulinzi dhidi ya uvujaji** wa DNS na WebRTC.
+6. **Maeneo ya seva,** kwa ajili ya kufikia maudhui katika maeneo mengine na kupunguza ucheleweshaji.
+7. **Bei na vipengele,** ili mpango ulingane na matumizi yako.
 
+## Kulipa kwa kutumia Zcash
 
-# Masuala ya Usalama Wakati wa Kuchagua VPN
+### NymVPN
 
-Wakati wa kuchagua huduma ya VPN, ni muhimu kuzingatia vipengele vifuatavyo vya usalama:
+[NymVPN](https://nym.com/) ni VPN iliyogatuliwa inayoweza kupitisha shughuli za mtandao kupitia mixnet. Haihitaji taarifa za kibinafsi, na inakubali malipo ya ZEC ya faragha [shielded] wakati wa malipo kupitia BTCPay ([jinsi ya kulipa](https://support.nym.com/hc/en-us/articles/38626320242833-Paying-for-NymVPN-with-ZEC-Zcash)).
 
-1. __Usimbaji fiche__: Hakikisha VPN inatumia itifaki imara za usimbaji fiche kama OpenVPN au WireGuard ili kulinda data yako dhidi ya kunaswa.
+- Tuma kutoka kwenye **anwani ya faragha.** Kutuma kutoka kwenye anwani ya uwazi [transparent] bado kunaweza kufanya kazi, lakini anwani na kiasi vitawekwa hadharani kwenye blockchain. Wakati mwongozo wa Nym ulipoandikwa, anwani zilizounganishwa hazikuungwa mkono.
+- Tuma kiasi halisi kilichoonyeshwa, kisha subiri uthibitisho mmoja, ambao kwa kawaida huchukua dakika chache. Usajili wako utaongezewa salio na utaweza kuunda msimbo wako wa ufikiaji.
+- Mtu yeyote anaweza kuendesha node na kupata zawadi, jambo linaloufanya mtandao uwe uliogatuliwa.
 
-2. __Sera ya Kutohifadhi Kumbukumbu__: Tafuta watoa huduma wenye sera kali ya kutohifadhi kumbukumbu, ikimaanisha kwamba hawahifadhi rekodi za shughuli zako za mtandaoni.
+Ili kupitisha shughuli za pochi ya Zcash kupitia Nym, tazama [Kupitisha Shughuli za Pochi Zcash Kupitia Mixnet ya Nym](/guides/nym-mixnet-wallet-setup). Kwa maelekezo ya kusanidi, tazama [Nym VPN](/guides/nym-vpn).
 
-3. __Maeneo ya Seva__: Zingatia usambazaji wa kijiografia wa maeneo ya seva ili kufikia maudhui kutoka maeneo tofauti na kupunguza muda wa kusubiri.
+### Private Internet Access
 
-4. __Kikatiza Muunganisho__: Kikatiza muunganisho kitakata intaneti yako ikiwa muunganisho wa VPN utakatika, na hivyo kuzuia data yako kufichuliwa.
+[Private Internet Access (PIA)](https://www.privateinternetaccess.com/) ilitangaza kuunga mkono malipo ya Zcash ya faragha mwaka 2018 ([tangazo](https://www.privateinternetaccess.com/blog/private-internet-access-now-accepts-anonymous-zcash-shielded-payments/)). Hatukuweza kuthibitisha kama huduma hii bado inapatikana, kwa hivyo angalia ukurasa wake wa malipo.
 
-5. __Faragha na Mamlaka ya Kisheria__: Chunguza mbinu za faragha za mtoa huduma wa VPN na mamlaka yake ya kisheria, kwa kuwa nchi tofauti zina sheria zinazotofautiana za uhifadhi wa data.
+## VPN za faragha [privacy] zisizokubali ZEC
 
-6. __Ulinzi Dhidi ya Uvujaji__: Hakikisha VPN inazuia uvujaji wa DNS na WebRTC ili kudumisha kutotambulika kwako.
+Huduma hizi mara nyingi hupendekezwa kwa ajili ya faragha, lakini kurasa zake za malipo haziorodheshi Zcash.
 
-7. __Bei na Vipengele__: Tathmini gharama na vipengele vinavyotolewa na watoa huduma tofauti ili kupata inayolingana na mahitaji na bajeti yako.
+| Huduma | Inachokubali |
+| --- | --- |
+| [Mullvad](https://mullvad.net/en) | Monero, Bitcoin, Bitcoin Cash, Lightning na pesa taslimu. Akaunti ni nambari nasibu, bila taarifa zozote za kibinafsi. |
+| [NordVPN](https://nordvpn.com/) | Sarafu za kidijitali kupitia CoinGate: Bitcoin, Ethereum, Litecoin, sarafu thabiti na Dogecoin. |
+| [ExpressVPN](https://www.expressvpn.com/) | Bitcoin kupitia BitPay. |
 
-# Huduma za VPN na malipo ya Zcash
-
-Uwezo wa kupokea malipo kwa Zcash unapaswa kuthibitishwa kwa kila mtoa huduma. Kukubali sarafu-fiche hakumaanishi lazima kujumuisha ZEC, na kumlipa soko la kubadilishana sarafu (exchange) au muuzaji wa kati ni tofauti na kumlipa mtoa huduma wa VPN moja kwa moja. Huduma zilizo hapa chini zina sera tofauti za malipo; thibitisha sarafu zinazokubaliwa kwa sasa kabla ya kutuma fedha.
-
-1. [__Mullvad VPN__](https://mullvad.net/en)
-   
-Mullvad VPN ni huduma ya VPN inayolenga faragha. [Maswali yake ya sasa kuhusu malipo](https://mullvad.net/en/pricing) yanaorodhesha njia za malipo zinazokubaliwa.
-   Kukubali sarafu-fiche hakumaanishi kukubali moja kwa moja kila sarafu. Vipengele vya msingi vya Mullvad ni pamoja na:
-
-   __Sera ya Kutohifadhi Kumbukumbu__: Mullvad hufuata sera kali ya kutohifadhi kumbukumbu, ikimaanisha kwamba haihifadhi data yoyote inayohusiana na shughuli zako za mtandaoni.
-
-   __Usimbaji Fiche Imara__: Huduma hii hutumia itifaki imara za usimbaji fiche, ikiwemo WireGuard, kulinda data yako.
-
-   __VPN ya Njia Nyingi__: Mullvad hutoa chaguo la miunganisho ya njia nyingi, ambayo huelekeza trafiki yako kupitia seva nyingi ili kuimarisha faragha na usalama.
-
-   __Hali ya Daraja__: Ina hali ya daraja inayoweza kusaidia kupita hatua fulani za udhibiti.
-
-   __Uundaji wa Akaunti Bila Kutambulika__: Watumiaji hupewa nambari ya akaunti inayozalishwa kwa nasibu, hivyo kuondoa hitaji la taarifa binafsi wakati wa kujisajili.
-
-__Malipo kwa sarafu za kidijitali__: Orodha iliyochapishwa inataja Bitcoin, Bitcoin Cash na Monero, si Zcash. Soko la kubadilishana sarafu (exchange) au muuzaji wa kati ni huduma tofauti, hivyo usieleze huduma hiyo kama Mullvad kukubali ZEC moja kwa moja.
-
-3. [__Nym VPN (dVPN)__](https://nym.com/)
-   
-   Nym VPN ni VPN iliyogatuliwa (dVPN) inayolenga kuimarisha faragha na usalama wa mtumiaji kupitia mtandao unaozingatia faragha. Nym VPN hufanya kazi tofauti na VPN za jadi kwa 
-   kutumia mixnet, ambapo trafiki ya watumiaji huelekezwa kupitia mtandao wa node. Vipengele muhimu vya Nym VPN ni pamoja na:
-
-   __Ugatuzi__: Nym VPN imegatuliwa na ina chanzo huria, hivyo kupunguza hatari ya udhibiti wa kati na udhibiti.
-
-   __Mixnet ya Faragha__: Huduma hii huelekeza trafiki ya watumiaji kupitia mixnet, hivyo kufanya iwe changamoto kwa taasisi moja kufuatilia au kuchanganua trafiki ya mtandao.
-
-   __Uendeshaji wa Node__: Watumiaji wanaweza kuendesha node ili kuchangia mtandao na kupata zawadi, na hivyo kugatua zaidi miundombinu.
-
-   __Faragha Imara__: Nym VPN imeundwa ikizingatia faragha, na haihitaji watumiaji kutoa taarifa binafsi wakati wa kuunda akaunti.
-
-Kwa uelekezaji mahususi wa pochi ya Zcash, tazama [Elekeza Trafiki ya Pochi ya Zcash Kupitia Mixnet ya Nym](../guides/Nym_Mixnet_Wallet_Setup.md).
-
-## Watoa Huduma Wengine wa VPN wa Kuangalia
-
- 3. [__ExpressVPN__](https://www.expressvpn.com/)
- 4. [__NordVPN__](https://nordvpn.com/)
- 5. [__CyberGhost__](https://www.cyberghostvpn.com/)
- 6. [__Private Internet Access (PIA)__](https://www.privateinternetaccess.com/)
-
-Kumbuka kwamba upatikanaji wa chaguo za malipo ya sarafu-fiche unaweza kubadilika, kwa hiyo inashauriwa kutembelea tovuti ya mtoa huduma wa VPN au kuwasiliana na huduma yao kwa wateja ili kupata taarifa za sasa zaidi kuhusu njia za malipo zinazokubaliwa, ikiwemo Zcash.
+Ukitumia mojawapo ya huduma hizi, unaweza kununua kwanza sarafu wanayokubali kwa kutumia ZEC kupitia huduma ya kubadilisha [swap]. Tazama [Mabadilishano ya Kati](/using-zcash/centralized-swaps), na kumbuka kuwa kufanya hivyo kunaweza kuunganisha malipo na wewe.

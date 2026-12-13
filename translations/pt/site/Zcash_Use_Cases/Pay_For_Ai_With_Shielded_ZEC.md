@@ -6,179 +6,138 @@
 </span>
 
 
-## Resumo
+NanoGPT aceita ZEC blindado diretamente, sem conta nem e-mail, e CrossPay permite pagar por serviços que não aceitam ZEC. Este guia aborda as duas opções e o que cada uma revela na chain.
 
-- **NanoGPT** aceita ZEC blindado diretamente, sem conta e sem e-mail
-- A recarga mínima é de **US$ 0,10**, então você pode testar com uns trocados
-- O crédito cai em cerca de **30 segundos**, na primeira confirmação
-- Para serviços que não aceitam ZEC, use **CrossPay** para gastar ZEC blindado e fazer o pagamento chegar em USDC
-- O que fica registrado na chain depende de **em qual pool está o seu ZEC**, e a tela nunca mostra isso
-
-<br/>
-
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Para quem é este guia?
-
-- Qualquer pessoa que não quer uma assinatura de IA vinculada ao próprio nome
-- Desenvolvedores que pagam por inferência sem cartão corporativo
-- Pessoas em países onde pagamentos com cartão para serviços de IA falham
-- Qualquer pessoa que prefere não informar um e-mail para testar um modelo
-
-<br/>
-
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> O problema
-
-Pagar por IA normalmente exige um cartão, um e-mail e uma conta. Isso vincula cada prompt que você escreve à sua identidade civil, e o processador de pagamentos também vê tudo.
-
-As criptomoedas deveriam resolver isso, mas a maioria dos guias está desatualizada. Os serviços mudam o que aceitam, e um tutorial escrito há um ano vai levar você por um caminho que não funciona mais.
-
-<br/>
+Pagar por IA com cartão vincula cada prompt que você escreve à sua identidade legal, e o processador de pagamentos também vê isso. Pagar com ZEC blindado evita esse vínculo. É uma opção para quem não quer uma assinatura de IA vinculada ao próprio nome, desenvolvedores que pagam por inferência sem cartão corporativo e pessoas em países onde pagamentos com cartão para serviços de IA não funcionam.
 
 ## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Por que Zcash?
 
-Um pagamento blindado oculta o remetente, o destinatário e o valor. O serviço recebe o pagamento, e ninguém que observa a chain descobre quem pagou nem quanto.
+Um pagamento blindado oculta o remetente, o destinatário e o valor. O serviço recebe o pagamento, e ninguém que monitore a chain descobre quem pagou ou quanto.
 
-Isso só vale se você pagar **a partir de** fundos blindados. Esta página explica com precisão quando isso vale e quando não vale.
+Isso só vale se você pagar **com** fundos blindados. Esta página explica em quais casos isso vale e em quais não vale.
 
 <br/>
 
 ## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> O que você precisa
 
 - ZEC em um saldo **blindado**
-- Uma carteira que consiga enviar para um endereço unificado. Este tutorial usa a **Noir Wallet**, uma extensão de navegador, para que todo o fluxo fique em uma única janela. Zkool e Zodl funcionam da mesma forma
-- Cerca de US$ 1 para acompanhar o passo a passo
+- Uma carteira que possa enviar para um endereço unificado. Este passo a passo usa a **Noir Wallet**, uma extensão para navegador, para que todo o processo aconteça em uma única janela. Zkool e Zodl funcionam da mesma forma
+- Cerca de $1 para acompanhar
 
-> **Vindo de uma corretora?** A maioria das corretoras, incluindo Binance, só permite sacar ZEC para endereços **transparentes**, e elas não aceitam um endereço `u1...` como destino. Primeiro saque para o seu próprio endereço transparente, blinde os fundos na sua carteira e depois pague a partir do saldo blindado.
-
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Rota 1: pague o NanoGPT diretamente
-
-O [NanoGPT](https://nano-gpt.com/) oferece mais de 200 modelos, incluindo GPT, Claude, Gemini e modelos de imagem, e aceita ZEC nativamente.
-
-### Passo 1: abra o site. Não há cadastro
-
-Acesse nano-gpt.com e comece a usar. Toda sessão é anônima por padrão, e o próprio app avisa: *"Você já está usando o NanoGPT de forma privada."* Não há conta para criar nem e-mail para informar.
-
-### Passo 2: salve um token de login primeiro
-
-Antes de colocar dinheiro, abra **Settings** e crie um token de login, depois guarde-o em um lugar seguro.
-
-> **Este passo protege o seu dinheiro.** Um saldo anônimo fica armazenado nos dados locais do seu navegador. Se você limpar os cookies sem ter salvo um token, o saldo desaparece, sem nenhuma conta para recuperá-lo. Faça isso antes de depositar, não depois.
-
-### Passo 3: adicione saldo
-
-Abra **Balance**, escolha **Custom** e informe um valor. O mínimo é **US$ 0,10** e o máximo é US$ 5.000. O NanoGPT mostra o que o valor compra: cerca de 12 prompts do GPT 5.5 ou 18 imagens por US$ 1.
-
-![Tela de adicionar saldo do NanoGPT mostrando o valor personalizado e o mínimo de dez centavos](/content-images/nanogpt-add-balance-acc74a4e6d.webp)
-
-### Passo 4: escolha Zcash
-
-Selecione **Digital currencies** e depois **Zcash** na grade.
-
-Você verá um QR code, um endereço de pagamento e um **valor mínimo de transferência** em ZEC para o valor escolhido. Esse valor é cotado no momento em que a página carrega.
-
-![Tela de depósito Zcash do NanoGPT com o QR code, o endereço unificado e o valor mínimo de transferência](/content-images/nanogpt-zec-deposit-bd1980d2f7.webp)
-
-### Passo 5: envie a partir da sua carteira
-
-Copie o endereço para a sua carteira, informe o valor e envie. A taxa da rede é de cerca de **0,00015 ZEC**.
-
-> **Envie um pouco acima do mínimo.** A cotação é calculada quando a página carrega, e o preço do ZEC oscila antes que a sua transação seja confirmada. Nos testes, enviar exatamente o mínimo resultou em **US$ 0,99** em vez de US$ 1,00. Enviar um pouco a mais resultou em US$ 1,17 para o mesmo valor nominal de US$ 1, porque o NanoGPT credita o que você realmente envia.
-
-![Tela de envio da Noir Wallet com o endereço do NanoGPT colado e a taxa de rede exibida](/content-images/noir-send-6380a5f4ef.webp)
-
-### Passo 6: aguarde cerca de 30 segundos
-
-A sua carteira vai mostrar a transação como pendente e depois em confirmação. O NanoGPT credita o saldo na **primeira confirmação**, então você não precisa esperar as três.
-
-![Confirmação da carteira mostrando o valor enviado e o hash da transação](/content-images/noir-sent-2d476e94b9.webp)
-
-O saldo aparece e você pode usá-lo imediatamente.
-
-![Página de saldo do NanoGPT mostrando o valor creditado e o histórico de depósitos](/content-images/nanogpt-balance-0b0c0c86ba.webp)
+> **Vai usar fundos de uma corretora?** A maioria das corretoras, incluindo Binance, só permite sacar ZEC para endereços **transparentes** e não aceita um endereço `u1...` como destino. Primeiro saque para seu próprio endereço transparente, blinde os fundos na sua carteira e depois pague usando o saldo blindado.
 
 <br/>
 
-## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> Rota 2: serviços que não aceitam ZEC
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Opção 1: pague NanoGPT diretamente
 
-A maioria dos serviços de IA não aceita ZEC. **Venice.ai** e **OpenRouter** aceitam USDC no lugar, e o OpenRouter permite escolher em qual chain o checkout é liquidado.
+[NanoGPT](https://nano-gpt.com/) oferece mais de 200 modelos, incluindo GPT, Claude, Gemini e modelos de imagem, e aceita ZEC nativamente.
 
-Para esses serviços, use **CrossPay** na [Zodl](/zcash-organizations/zodl). Você gasta ZEC blindado e o destinatário recebe no ativo que pediu, com roteamento pela NEAR Intents, sem corretora centralizada e sem KYC.
+### Etapa 1: abra o site. Não é necessário se cadastrar
 
-1. Obtenha o endereço de pagamento do serviço e o ativo e a chain que ele espera, por exemplo USDC na Base
-2. Abra a Zodl e escolha **CrossPay**
-3. Informe esse endereço, escolha o ativo que o serviço quer e informe o valor
-4. Envie a partir do seu saldo blindado
+Acesse nano-gpt.com e comece a usar. Por padrão, todas as sessões são anônimas, e o próprio aplicativo informa isso: *"Você já está usando NanoGPT com privacidade."* Não é preciso criar uma conta nem fornecer um e-mail.
 
-O seu ZEC sai blindado. O serviço vê um pagamento comum em USDC chegando e nunca descobre que ele começou como ZEC.
+### Etapa 2: salve primeiro um token de acesso
 
-> A etapa da conversão é visível na chain de destino, então o pagamento em USDC em si é tão público quanto qualquer outro pagamento em USDC. O que permanece privado é o lado do Zcash e a ligação entre os dois.
+Antes de adicionar fundos, abra **Settings** e crie um token de acesso. Depois, guarde-o em um lugar seguro.
+
+> **Esta etapa protege seu dinheiro.** Um saldo anônimo fica nos dados locais do navegador. Se você limpar os cookies sem salvar um token, perderá o saldo, sem uma conta para recuperá-lo. Faça isso antes de depositar, não depois.
+
+### Etapa 3: adicione saldo
+
+Abra **Balance**, escolha **Custom** e informe um valor. O mínimo é **$0.10** e o máximo é $5.000. NanoGPT informa o que você consegue comprar com esse valor: cerca de 12 prompts com GPT 5.5 ou 18 imagens por $1.
+
+![NanoGPT add balance screen showing the custom amount and the ten cent minimum](/content-images/nanogpt-add-balance-acc74a4e6d.webp)
+
+### Etapa 4: escolha Zcash
+
+Selecione **Digital currencies** e depois **Zcash** na lista.
+
+Você verá um QR code, um endereço de pagamento e um **valor mínimo de transferência** em ZEC para o valor escolhido. Esse valor é calculado no momento em que a página carrega.
+
+![NanoGPT Zcash deposit screen with the QR code, unified address and transfer minimum](/content-images/nanogpt-zec-deposit-bd1980d2f7.webp)
+
+### Etapa 5: envie da sua carteira
+
+Copie o endereço para sua carteira, informe o valor e envie. A taxa da rede foi de **0.00015 ZEC** nos testes (3 ações lógicas, cada uma com a taxa antiga de 5.000 zatoshis). Uma carteira que segue [ZIP 2009](https://zips.z.cash/zip-2009), em vigor desde o bloco 3.590.000, cobra 0.00003 ZEC pelo mesmo pagamento.
+
+> **Envie um pouco acima do valor mínimo.** A cotação é calculada quando a página carrega, e ZEC pode variar antes da confirmação da sua transação. Nos testes, enviar exatamente o mínimo resultou em **$0.99**, em vez de $1.00. Enviar um pouco a mais resultou em $1.17 para o mesmo valor nominal de $1, porque NanoGPT credita o valor que você realmente envia.
+
+![Noir Wallet send screen with the NanoGPT address pasted in and the network fee shown](/content-images/noir-send-6380a5f4ef.webp)
+
+### Etapa 6: aguarde cerca de 30 segundos
+
+Sua carteira mostrará a transação como pendente e, depois, em confirmação. NanoGPT credita o saldo na **primeira confirmação**, então você não precisa esperar pelas três.
+
+![Wallet confirmation showing the amount sent and the transaction hash](/content-images/noir-sent-2d476e94b9.webp)
+
+O saldo aparecerá, e você poderá usá-lo imediatamente.
+
+![NanoGPT balance page showing the credited amount and deposit history](/content-images/nanogpt-balance-0b0c0c86ba.webp)
+
+<br/>
+
+## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> Opção 2: serviços que não aceitam ZEC
+
+A maioria dos serviços de IA não aceita ZEC. **Venice.ai** e **OpenRouter** aceitam USDC, e OpenRouter permite escolher em qual chain o pagamento será liquidado.
+
+Para esses serviços, use **CrossPay** em [Zodl](/zcash-organizations/zodl). Você gasta ZEC blindado, e o destinatário recebe o ativo solicitado, encaminhado por NEAR Intents, sem uma corretora centralizada e sem KYC.
+
+1. Obtenha o endereço de pagamento do serviço, além do ativo e da chain esperados. Por exemplo, USDC na Base
+2. Abra Zodl e escolha **CrossPay**
+3. Informe esse endereço, selecione o ativo solicitado pelo serviço e informe o valor
+4. Envie do seu saldo blindado
+
+Sua ZEC sai do pool blindado. O serviço vê um pagamento comum em USDC chegando e nunca descobre que ele começou como ZEC.
+
+> A etapa da conversão fica visível na chain de destino, então o próprio pagamento em USDC é tão público quanto qualquer outro pagamento em USDC. O que permanece privado é o lado de Zcash e a conexão entre as duas etapas.
 
 <br/>
 
 ## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> O que é revelado em cada etapa
 
-Esta é a parte que a maioria dos guias pula.
+Esta é a parte que a maioria dos guias não aborda.
 
-| O que acontece | O que o serviço descobre | O que vai para a chain |
+| O que acontece | O que o serviço descobre | O que aparece na chain |
 |---|---|---|
-| Navegar e enviar prompts | Nada. Sem conta, sem e-mail | Nada |
+| Navegação e envio de prompts | Nada. Sem conta nem e-mail | Nada |
 | Um endereço de depósito é gerado | Nada | Nada |
-| Você paga **a partir do Sapling** | O endereço de depósito que você usou | Nada. De blindado para blindado |
-| Você paga **a partir do Ironwood** | O mesmo | **O valor e a altura do bloco** |
-| Você paga **a partir de um endereço transparente** | O mesmo | O valor e o seu t-address |
-| Qualquer um dos casos acima | O seu IP, a menos que você use Tor ou uma VPN | Não se aplica |
+| Você paga **com Sapling** | O endereço de depósito que você usou | Nada. De pool blindado para pool blindado |
+| Você paga **com Ironwood** | O mesmo | **O valor e a altura do bloco** |
+| Você paga **a partir de um endereço transparente** | O mesmo | O valor e seu endereço t |
+| Qualquer uma das opções acima | Seu IP, a menos que você use Tor ou uma VPN | Não se aplica |
 
 ### Por que o pool importa
 
-O endereço de depósito do NanoGPT é um endereço unificado. Decodificar um endereço gerado em agosto de 2026 mostra exatamente dois receptores: **Sapling** e **Orchard**.
+O endereço de depósito de NanoGPT é um endereço unificado. A decodificação de um endereço gerado em agosto de 2026 mostra exatamente dois destinatários: **Sapling** e **Orchard**.
 
-Desde que o upgrade [Ironwood](/zcash-tech/ironwood) foi ativado em 28 de julho de 2026, o Orchard só permite gastos e nenhum valor novo pode entrar nele. Isso deixa o **Sapling como o único receptor em que um pagamento pode de fato chegar**.
+Desde a ativação da atualização [Ironwood](/zcash-tech/ironwood) em 28 de julho de 2026, Orchard permite apenas gastos, e nenhum valor novo pode entrar nele. Isso deixa **Sapling como o único destinatário em que um pagamento pode realmente cair**.
 
-Então, se o seu ZEC já estiver no Sapling, o pagamento vai de Sapling para Sapling e nada sobre ele é público. Mas se você migrou para o Ironwood, pagar move valor entre pools, e [a catraca](/zcash-tech/the-turnstile) publica o valor e a altura, mesmo que o remetente e o destinatário continuem ocultos.
+Então, se seu ZEC já está em Sapling, o pagamento vai de Sapling para Sapling, e nada sobre ele é público. Mas, se você já migrou para Ironwood, o pagamento transfere valor entre pools, e [the turnstile](/zcash-tech/the-turnstile) publica o valor e a altura do bloco, embora o remetente e o destinatário continuem ocultos.
 
-As telas são idênticas nos dois casos. Manter um pequeno saldo no Sapling para pagamentos é a solução mais simples.
+As telas são iguais nos dois casos. Manter um pequeno saldo Sapling para pagamentos é a solução mais simples.
 
 <br/>
 
 ## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Erros comuns a evitar
 
-- Depositar antes de salvar um token de login e depois limpar os cookies
-- Enviar exatamente o valor mínimo de transferência e ficar um centavo abaixo
+- Depositar antes de salvar um token de acesso e depois limpar os cookies
+- Enviar exatamente o valor mínimo de transferência e receber um centavo a menos
 - Tentar sacar diretamente de uma corretora para um endereço `u1...`
-- Presumir que o pagamento é privado sem verificar de qual pool você gastou
-- Pagar por uma conexão comum quando o objetivo era justamente não ser identificado
+- Presumir que o pagamento é privado sem verificar de qual pool você está gastando
+- Pagar por uma conexão comum quando o objetivo era não ser identificado
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Conteúdos relacionados
 
-Você consegue:
-
-- Usar modelos de IA de ponta sem conta, e-mail ou cartão
-- Pagar com ZEC blindado e saber exatamente o que isso oculta e o que não oculta
-- Acessar serviços que nunca ouviram falar de Zcash, por meio de CrossPay
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Relacionados
-
-- [Ironwood](/zcash-tech/ironwood) - por que o pool em que estão os seus fundos mudou
-- [A catraca](/zcash-tech/the-turnstile) - o que se torna público quando valor atravessa pools
-- [Carteiras](/using-zcash/wallets) - quais carteiras recebem manutenção
+- [Ironwood](/zcash-tech/ironwood) - por que o pool em que seus fundos ficam mudou
+- [A catraca](/zcash-tech/the-turnstile) - o que se torna público quando o valor passa entre pools
+- [Carteiras](/using-zcash/wallets) - quais carteiras são mantidas
 - [ZODL](/zcash-organizations/zodl) - a carteira por trás de CrossPay
 
 <br/>
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progresso
-
-**Passo 1 de 1**
-
-Você pagou por um serviço de IA com ZEC blindado e sabe o que isso revelou.
-
-<br/>
-
-## Próximo passo
+## Próxima etapa
 
 - [Envie dinheiro sem vincular sua identidade](/zcash-use-cases/send-money-without-linking-identity)
 

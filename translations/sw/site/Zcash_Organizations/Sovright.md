@@ -1,40 +1,58 @@
 # Sovright
-![Sovright](/content-images/sovright-16a27c0d24.webp)
 
-**Sovright** ni shirika lisilo la faida la Marekani la 501(c3) lililojitolea kuunga mkono uhuru wa binadamu. Ikianzia kwa kuzingatia miundombinu ya Zcash, uchimbaji [mining], maendeleo ya itifaki, na usaidizi wa mfumo ikolojia, mradi huu hujenga vifaa [tools] na huduma zinazolenga kuimarisha miundombinu ya sarafu ya kidijitali ya faragha [privacy] na kuunga mkono uimara wa muda mrefu wa mtandao wa Zcash.
+**Sovright** ni shirika lisilo la faida linaloeleza dhamira yake kuwa ni kusaidia uhuru wa binadamu. Lilianza kwa miundombinu, uchimbaji [mining], uendelezaji wa itifaki na usaidizi wa mfumo ikolojia wa Zcash, na linaunda vifaa [tools] na huduma zinazolenga kuifanya miundombinu ya sarafu ya kidijitali ya faragha iwe imara zaidi.
 
-Sovright hapo awali ilijulikana kama **Bootstrap**. Jina la awali lilionyesha lengo la kwanza la shirika la kuanzisha kampuni ya miundombinu ya Zcash kutoka mwanzo.
+<OrgLinks items='[{"label": "Website", "href": "https://sovright.com/"}, {"label": "Mining pool", "href": "https://mining.sovright.com/"}, {"label": "Argos", "href": "https://argos.sovright.com/"}, {"label": "GitHub", "href": "https://github.com/sovright"}]' />
 
-[Tembelea tovuti](https://sovright.com/)
+## Kwa muhtasari
 
-## Jina
+| | |
+|---|---|
+| **Aina** | Shirika lisilo la faida, linaloelezwa kuwa mrithi wa upande wa mashirika yasiyo ya faida wa muundo wa zamani wa ECC |
+| **Uongozi** | Michelle Lai (mwenyekiti mtendaji) na Kristi Põldsam (uendelezaji wa bidhaa), kama walivyotajwa na The Block. Zaki Manian, aliyekuwa mjumbe wa bodi ya Bootstrap, pia ametajwa |
+| **Bidhaa** | Argos, kwa ajili ya kurejesha fedha kutoka kwenye pochi za zamani, na Bwawa la Uchimbaji la Sovright |
+| **Lengo** | Miundombinu ya Zcash, uchimbaji na usaidizi wa mfumo ikolojia, ambayo sasa inapanuka na kujumuisha mawasiliano salama, mitandao imara na uchakataji binafsi |
 
-Jina **Sovright** ni muunganiko wa **sovereign** na **right**. Linaonyesha mkazo wa shirika katika uhuru wa mtu binafsi, faragha, na haki ya kuchagua jinsi data binafsi, fedha, mawasiliano, uwezo wa kompyuta, na shughuli za mtandaoni zinavyodhibitiwa.
+## Usuli
 
-Kazi ya Sovright ilianza na Zcash, sarafu ya kidijitali inayohifadhi faragha ambayo hutumia kriptografia ya maarifa sifuri [zero-knowledge] kuunga mkono miamala ya faragha [shielded transactions]. Baada ya muda, mkazo wa shirika ulipanuka zaidi ya fedha binafsi ili kujumuisha masuala mapana ya miundombinu, yakiwemo mawasiliano salama, mitandao imara, uwezo wa kompyuta wa faragha, na maingiliano salama ya AI.
+Sovright ilitokana na mgawanyiko wa 2026 katika Electric Coin Company na Bootstrap. Vyanzo vinaeleza uhusiano wake na Bootstrap kwa njia mbili:
 
-## Bwawa la Uchimbaji [Mining Pool]
+- The Block inaripoti kuwa Sovright ni shirika lisilo la faida lililoanzishwa na wajumbe watatu wa zamani wa bodi ya Bootstrap baada ya mzozo wa utawala uliosababisha timu ya ECC kuondoka na kuunda [ZODL](/zcash-organizations/zodl). Inaliita Sovright mrithi wa shirika lisilo la faida la ECC.
+- The Energy Mag inaeleza kuwa hapo awali lilijulikana kama Bootstrap Org. Hakuna chanzo kingine kinachosema kuwa Bootstrap ilibadilishwa jina, kwa hiyo chukulia uhusiano wa Bootstrap kuwa unahusu watu na urithi.
 
-Sovright huendesha bwawa la uchimbaji la Zcash katika:
+Hili ndilo shirika lisilo la faida lililoendeleza shughuli kutoka upande wa Bootstrap katika mzozo huo. Tazama [Electric Coin Company](/zcash-organizations/electric-coin-company) ili kupata maelezo ya matukio ya Januari 2026.
 
-[mining.sovright.com](https://mining.sovright.com/)
+Jina hili linachanganya **sovereign** na **right**. Linaakisi lengo la shirika la kuzingatia uhuru wa mtu binafsi, faragha [privacy] na haki ya kuchagua jinsi data binafsi, fedha, mawasiliano, uchakataji na shughuli za mtandaoni zinavyodhibitiwa.
 
-Bwawa la Uchimbaji la Sovright limeundwa kuunga mkono uhuru wa mchimbaji na kupunguza mkusanyiko wa mabwawa ya uchimbaji. Mkusanyiko wa mabwawa ya uchimbaji ni suala linalojirudia katika mitandao ya uthibitisho wa kazi kwa sababu idadi ndogo ya mabwawa inaweza kuishia kudhibiti sehemu kubwa ya hashrate ya mtandao. Hii inaweza kudhoofisha ugatuzi na kuongeza utegemezi kwa tabia ya waendeshaji wakuu wa mabwawa.
+## Argos: urejeshaji wa pochi [wallet]
 
-Bwawa la Uchimbaji la Sovright linakusudiwa kwa wachimbaji binafsi, waendeshaji wadogo, na washiriki wengine wanaotaka kuunga mkono mfumo ikolojia wa uchimbaji wa Zcash uliogatuliwa zaidi. Bwawa hili husisitiza mantiki ya malipo iliyo wazi, uwezekano wa ukaguzi, na ada za uendeshaji za kiwango cha chini.
+Sovright ilitangaza **Argos** tarehe 30 Juni 2026. Hiki ni kifaa cha kuwasaidia watu ambao fedha zao za faragha [shielded] zilikwama wakati pochi ya Zecwallet Lite ilipoachwa mwaka 2022. Watumiaji bado wanahitaji maneno yao ya zamani ya kurejesha pochi [seed phrase] ili kurejesha fedha. Sovright imesema haiwezi kubainisha ni anwani ngapi zilizoathiriwa, na imeeleza kuwa hasara ni kubwa.
 
-Toleo la sasa la testnet halitoi malipo na limekusudiwa kwa majaribio pekee.
+Kwa utaratibu wa hatua kwa hatua na ushauri wa usalama, tazama [Kurejesha fedha](/using-zcash/recovering-funds). Usiwahi kuandika maneno ya kurejesha pochi kwenye tovuti.
 
-## (Inakuja Hivi Karibuni)
+## Bwawa la uchimbaji
 
-### Uimara wa Mtandao
+Sovright inaendesha bwawa la uchimbaji [mining pool] la Zcash kwenye [mining.sovright.com](https://mining.sovright.com/). Toleo la testnet lilizinduliwa tarehe 15 Juni 2026. Linalenga kuwasaidia wachimbaji binafsi kusambaza kiwango kikubwa cha hashrate kilichojikusanya katika Zcash, na hulipa kwenye anwani za faragha kwa chaguo-msingi. Hivyo, zawadi hazionekani hadharani kwenye mnyororo kama zinavyoonekana kwenye mabwawa yanayolipa kwenye anwani za uwazi. Halina kiwango cha chini cha hashrate na limekusudiwa wachimbaji wanaochimba peke yao na waendeshaji wadogo. Sovright inasema bwawa hili linasisitiza mantiki ya malipo iliyo wazi, uwezo wa kukaguliwa na ada ndogo.
 
-Uimara wa mtandao unarejelea kutegemewa na uimara wa miundombinu inayobeba miamala ya Zcash. Miamala ya faragha haitegemei kriptografia pekee, bali pia upatikanaji na kutegemewa kwa miundombinu ya mtandao iliyo chini yake.
+Bwawa la testnet halilipi ZEC halisi na ni kwa ajili ya majaribio pekee. Ili kujua jinsi ya kuchagua bwawa, tazama [Zcash Mabwawa ya Uchimbaji](/using-zcash/zcash-mining-pools) na [Zcash Mwongozo wa Uchimbaji](/using-zcash/zcash-mining-guide).
 
-Sovright hutambua uimara wa mtandao kama eneo la msingi la kazi kwa kudumisha usalama wa kiutendaji na urahisi wa matumizi wa Zcash.
+Kujikusanya kwa shughuli za uchimbaji katika mabwawa machache ni jambo linalozua wasiwasi mara kwa mara kwenye mitandao inayotumia uthibitisho wa kazi. Mabwawa machache yanapodhibiti sehemu kubwa ya hashrate, ugatuzi hudhoofika na mtandao hutegemea tabia za waendeshaji hao.
 
-### Uhuru wa Kifedha
+## Maeneo yanayolengwa
 
-Uhuru wa kifedha unarejelea uwezo wa watu binafsi kudhibiti na kufikia fedha zao wenyewe bila kutegemea idhini kutoka kwa wapatanishi. Katika muktadha wa Zcash, hii inajumuisha malipo ya faragha, uhifadhi binafsi, na miundombinu inayowaruhusu watumiaji kufanya miamala kwa masharti yao wenyewe.
+- **Uimara wa mtandao.** Uaminifu wa miundombinu inayobeba miamala [transactions] ya Zcash. Miamala ya faragha hutegemea miundombinu hiyo pamoja na usimbaji fiche.
+- **Uhuru wa kifedha.** Uwezo wa kudhibiti na kufikia fedha zako mwenyewe bila kuhitaji ruhusa kutoka kwa wapatanishi, ikiwemo malipo ya faragha, uhifadhi binafsi na miundombinu inayowawezesha watu kufanya miamala kwa masharti yao wenyewe.
+- **Mawasiliano salama, uchakataji binafsi na mwingiliano salama na AI.** Maeneo ambayo shirika limesema kazi yake inapanukia, zaidi ya fedha za faragha.
 
-Sovright huchukulia ufikiaji wa kifedha na fedha zinazodhibitiwa na mtumiaji kama vipengele vya msingi vya uhuru wa mtu binafsi.
+## Kurasa zinazohusiana
+
+- [Electric Coin Company](/zcash-organizations/electric-coin-company): shirika lililokuwa kiini cha mgawanyiko wa 2026
+- [ZODL](/zcash-organizations/zodl): shirika lililoanzishwa na timu ya zamani ya ECC
+- [Kurejesha fedha](/using-zcash/recovering-funds): jinsi urejeshaji wa Argos unavyofanya kazi
+- [Zcash Mabwawa ya Uchimbaji](/using-zcash/zcash-mining-pools): jinsi ya kuchagua bwawa
+
+## Vyanzo
+
+- [Mpya Zcash shirika lisilo la faida Sovright yazindua ZEC kifaa cha kurejesha pochi](https://www.theblock.co/news/ecosystems/2026-06-30-new-zcash-nonprofit-sovright-unveils-zec-wallet-recovery-tool-406731), The Block, 30 Juni 2026
+- [Sovright Yazindua Zcash mtandao wa majaribio wa bwawa la uchimbaji wenye malipo ya faragha](https://theenergymag.com/news/2026-06-15/sovright-zcash-pool), The Energy Mag, 15 Juni 2026
+- [Sovright](https://sovright.com/)

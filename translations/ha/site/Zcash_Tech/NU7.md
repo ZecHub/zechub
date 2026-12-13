@@ -1,162 +1,187 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/NU7.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # NU7
 
-> An kunna NU7 a kan Zcash Mainnet a tubalin bayanai na 3,543,405 a ranar 6 ga Nuwamba, 2026 (02:34 UTC; yammacin 5 ga Nuwamba a yankunan lokaci na Amurka), kuma tana aiki tun daga lokacin.
+NU7 ya fara aiki a Zcash Mainnet a tubalin bayanai 3,543,405 a ranar 6 ga Nuwamba 2026 (02:34 UTC; yammacin ranar 5 ga Nuwamba a yankunan lokaci na Amurka), kuma yana aiki tun daga lokacin.
 
-Abin da za ku koya: abin da NU7 ya sauya (tubalan bayanai masu sauri, iyakokin ayyukan kariya ta sirri, sake amfani da kudin sarrafa mu'amalar, da kawo karshen mu'amalolin kuɗi na sigar 4), abin da bai sauya ba, da abin da masu gudanar da node, wallet, dandalan musayar kuɗi da masu hakar ma'adinan crypto suka yi.
+> **Rikodin tarihi.** Wannan shafi yana bayyana NU7 yadda yake a lokacin da ya fara aiki a ranar 6 ga Nuwamba 2026. Sabunta dokokin Zcash na baya na iya canza waɗannan ka'idoji. Don yanayin yanzu, duba [Sabunta Dokokin Zcash](/start-here/network-upgrades).
 
-NU7 sabunta dokokin Zcash ne na Zcash [](../start-here/network-upgrades), wanda [ZIP 259](https://zips.z.cash/zip-0259) ya aiwatar. Ya rage lokacin da ake jira tsakanin tubalan bayanai daga daƙiƙa 75 zuwa daƙiƙa 25, ya kayyade yawan ayyukan kariya ta sirri da za su iya shiga tubalin bayanai guda, ya fara cire kashi 60% na kudin sarrafa mu'amalar daga yawo domin a sake bayar da su ga masu hakar ma'adinan nan gaba, kuma ya sa mu'amalolin kuɗi na sigar 4 su zama marasa inganci, ta haka ya yi ritayar tsohon pool na Sprout. Bai gabatar da sabon tsarin mu'amalar kudi ba. ID ɗin reshen yarjejeniyar nodes ɗinsa shi ne `0x77190ad9`.
-
-Dalilin da ya sa wannan yake da muhimmanci. Kafin NU7, ana jira daƙiƙa 75 a matsakaici kafin samun tabbaci na farko, wanda ke jinkirta ciniki a shago, ajiya a dandalin cinikin kudaden dijital ko swap tsakanin blockchain daban-daban. NU7 ya rage lokacin zuwa kusan daƙiƙa 25 ba tare da samar da ƙarin ZEC ba: an rage ladan kowane tubalin bayanai zuwa kashi ɗaya bisa uku, don haka yawan bayarwa a kowace rana ya kasance iri ɗaya. Haka kuma, ita ce sabuntawa ta farko da ta ƙara wata hanya da aka tsara domin biyan kuɗin tsaron network bayan raguwar ladan tubalan bayanai.
-
-Sabon shiga Zcash ne? Ku fara da [Menene ZEC da Zcash](../start-here/what-is-zec-and-zcash) da [Rukunin ZEC masu kariya ta sirri](../using-zcash/shielded-pools), sannan ku dawo nan.
+NU7 wani Zcash [sabunta dokokin Zcash](../start-here/network-upgrades) ne, wanda [ZIP 259](https://zips.z.cash/zip-0259) ya aiwatar. Ya rage lokaci tsakanin tubalin bayanai daga daƙiƙa 75 zuwa daƙiƙa 25, ya sanya iyaka kan adadin ayyukan mai kariya ta sirri da za su iya shiga cikin tubalin bayanai guda, ya fara cire kashi 60% na kudaden sarrafa mu'amalar daga yawo domin a sake fitar da su ga masu hakar ma'adinan crypto nan gaba, kuma ya sa mu'amalolin kudi na sigar 4 su zama marasa inganci, wanda hakan ya kawar da tsohon pool Sprout. Bai gabatar da wani sabon tsarin mu'amalar kudi ba. ID na reshen yarjejeniyar nodes nasa `0x77190ad9` ne.
 
 ## A taƙaice
 
-A sauƙaƙe: yanzu tubalan bayanai suna zuwa duk bayan daƙiƙa 25, adadin sabon ZEC da ake bayarwa a kowace rana bai sauya ba, ana ajiye wani ɓangare na kowane kudin sarrafa mu'amalar domin masu hakar ma'adinan nan gaba, kuma an rufe tsohon pool na Sprout.
+| | |
+|---|---|
+| **Fara aiki** | Tubalin bayanai 3,543,405 na Mainnet, 6 ga Nuwamba 2026, 02:34 UTC. Testnet: tubalin bayanai 4,465,026, 4 ga Oktoba 2026 |
+| **Wanda ya aiwatar** | [ZIP 259](https://zips.z.cash/zip-0259) |
+| **Id na reshen yarjejeniyar nodes** | 77190ad9 |
+| **Manyan canje-canje** | Tubalin bayanai na daƙiƙa 25 ([ZIP 218](https://zips.z.cash/zip-0218)), iyakokin ayyukan mai kariya ta sirri, Tsarin Dorewar Cibiyar Sadarwa (Network Sustainability Mechanism; [ZIP 235](https://zips.z.cash/zip-0235), [ZIP 237](https://zips.z.cash/zip-0237)), an hana mu'amalolin kudi na sigar 4 ([ZIP 2003](https://zips.z.cash/zip-2003)) |
+| **Tallafin tubalin bayanai** | 0.52083333 ZEC a kowane tubalin bayanai, ƙasa daga 1.5625. Har yanzu ana fitar da kusan 1,800 ZEC kowace rana |
+| **Kudaden sarrafa mu'amalar** | Kashi 60% na kudaden sarrafa mu'amalar na kowane tubalin bayanai suna fita daga yawo kuma ana sake fitar da su ga masu hakar ma'adinan crypto daga tubalin bayanai 8,939,664 (ana hasashen kusan Fabrairu 2031) |
+| **Sprout** | Ba za a iya kashe su ba, domin mu'amalolin kudi na sigar 4 ne kaɗai za su iya kashe su |
+| **Software** | Zebra 7.0.0 ko sama da haka. Babu fitowar zcashd da ke da goyon bayan NU7 |
 
-- **Tubalan bayanai na daƙiƙa 25** ([ZIP 218](https://zips.z.cash/zip-0218)): tabbaci na farko cikin kusan daƙiƙa 25 maimakon 75. An rage ladan tubalin bayanai daga 1.5625 zuwa 0.52083333 ZEC, don haka har yanzu ana bayar da kusan 1,800 ZEC a kowace rana.
-- **Iyakokin ayyukan kariya ta sirri** (ZIP 218): aƙalla ayyukan kariya ta sirri 330 a kowane tubalin bayanai a duk pools, tare da iyaka ga kowane pool, domin rage mafi girman lokacin tantance tubalin bayanai da daidaita wallet fiye da yadda suke a da.
-- **Tsarin Dorewar Network** ([ZIP 235](https://zips.z.cash/zip-0235) + [ZIP 237](https://zips.z.cash/zip-0237)): kashi 60% na kudin sarrafa mu'amalar na kowane tubalin bayanai suna fita daga yawo, kuma daga baya za a sake bayar da su ga masu hakar ma'adinan. Wannan zai fara daga tubalin bayanai na 8,939,664 (ana hasashen kusan Fabrairu 2031). Iyakar jimillar 21 miliyan ba ta sauya ba.
-- **Mu'amalolin kuɗi na sigar 4 ba su da inganci** ([ZIP 2003](https://zips.z.cash/zip-2003)): dole ne wallet su gina mu'amalolin kuɗi na v5 ko v6. Za a iya kashe Sprout ne kawai da v4, saboda haka kuɗin da har yanzu ke cikin Sprout sun daskare.
-- **Manhaja**: [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) da na baya suna bin NU7. Babu wani sakin `zcashd` mai tallafin NU7.
+## Me ya sa yake da muhimmanci
 
-## Misali na gani
+Kafin NU7, kuna jira daƙiƙa 75 a matsakaici don tabbaci na farko, wanda hakan yana da jinkiri ga kan teburin shago, ajiya a dandali na cinikin kudaden dijital, ko swap tsakanin blockchain daban-daban. NU7 ya rage hakan zuwa kusan daƙiƙa 25 ba tare da buga ƙarin ZEC ba: an rage ladan kowane tubalin bayanai zuwa kashi ɗaya bisa uku, don haka fitarwa ta yau da kullum ta kasance ɗaya. Shi ne kuma sabunta dokoki na farko da ya ƙara wata hanya da aka yi niyyar biyan kuɗin tsaron cibiyar sadarwa bayan ladan tubalin bayanai ya ragu.
 
-Ku ɗauki chain a matsayin layin jirgin ƙasa. Kafin NU7, jirgin ƙasa na tashi duk bayan daƙiƙa 75, kuma yana iya ɗaukar fasinjoji gwargwadon waɗanda suka iya shiga cikin 2 MB. NU7 na tafiyar da jirgin ƙasa duk bayan daƙiƙa 25, yana biyan kowane direba kashi ɗaya bisa uku na tsohon kuɗin tafiya, don jimillar kuɗin yau da kullum ta kasance iri ɗaya. Haka kuma yana kayyade yawan fasinjoji mafi nauyi (ayyukan kariya ta sirri) da za su iya shiga jirgi ɗaya, ta yadda ba za a ɗauki lokaci mai tsawo wajen tantance kowane jirgi ba.
+Sabon zuwa Zcash? Fara da [Menene ZEC da Zcash](../start-here/what-is-zec-and-zcash) da [Rukunin ZEC masu kariya ta sirri](../using-zcash/shielded-pools), sannan ku dawo nan.
+
+## Kwatancin gani
+
+Ku yi la'akari da chain a matsayin layin jirgin ƙasa. Kafin NU7, jirgi na tashi kowane daƙiƙa 75 kuma yana iya ɗaukar fasinjoji gwargwadon adadin da za su shiga cikin 2 MB. NU7 yana tafiyar da jirgi kowane daƙiƙa 25, yana biyan kowane direba kashi ɗaya bisa uku na tsohon kuɗin tafiya domin jimillar yau da kullum ta kasance ɗaya, kuma yana sanya iyaka kan yawan manyan fasinjoji (ayyukan mai kariya ta sirri) da za su iya shiga jirgi guda, don haka babu jirgi guda da zai ɗauki lokaci mai tsawo wajen dubawa.
 
 ![NU7 in four panels: blocks are three times faster and new ZEC per day stays the same; 60% of fees go into a public reserve for rewards from 2031; the legacy Sprout pool from 2016 can no longer be spent; 98.9% of voting ZEC chose to keep halvings](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-four-changes.png)
 
-## Abin da NU7 ya sauya
+## Abin da NU7 ya canza
 
-### Tazarar da ake nufi tsakanin tubalan bayanai: daƙiƙa 25 (ZIP 218)
+### Tazarar maƙasudin tubalin bayanai na daƙiƙa 25 (ZIP 218)
 
-- Yanzu gyaran wahalar hakar ma'adinan kudaden dijital yana nufin tubalin bayanai ɗaya duk bayan **daƙiƙa 25** maimakon 75, saboda haka tubalan bayanai suna zuwa sau uku fiye da da.
-- An raba ladan tubalin bayanai da uku: **0.52083333 ZEC** ga kowane tubalin bayanai a wannan zangon rage ladan toshe da rabi (a da ya kasance 1.5625 ZEC). Yawan bayarwa a kowace rana ya kasance kusan 1,800 ZEC (tubalan bayanai 3,456 a kowace rana maimakon 1,152).
-- Har yanzu ana rage ladan toshe da rabi duk bayan shekaru huɗu. Saboda tubalan bayanai sun fi sauri, an matsar da rage lada na gaba zuwa tubalin bayanai na **6,132,390**, ana hasashen zai faru a ƙarshen Nuwamba 2028 idan tazarar ta kasance daƙiƙa 25 (ZIP 259).
-- An ƙara taga matsakaicin wahala daga tubalan bayanai 17 zuwa **102**, don gyaran ya ci gaba da duba tsawon lokaci makamancin na da.
-- An ƙara ƙarewar tsohuwar mu'amalar kuɗi daga tubalan bayanai 40 zuwa **120**, wanda ke riƙe ta a kusan mintuna 50.
+- Daidaitawar wahalar hakar ma'adinai yanzu tana nufa da tubalin bayanai ɗaya kowane **daƙiƙa 25** maimakon 75, don haka tubalin bayanai na zuwa sau uku fiye da dā.
+- An raba tallafin tubalin bayanai gida uku: **0.52083333 ZEC** a kowane tubalin bayanai a zaman rage ladan toshe da rabi na yanzu (a dā 1.5625 ZEC ne). Fitarwa ta yau da kullum tana nan kusan 1,800 ZEC (tubalin bayanai 3,456 kowace rana maimakon 1,152).
+- Rage ladan toshe da rabi yana faruwa duk shekaru huɗu har yanzu. Domin tubalin bayanai sun fi sauri, rage ladan toshe da rabi na gaba ya koma tubalin bayanai **6,132,390**, ana hasashen kusan ƙarshen Nuwamba 2028 da tazarar daƙiƙa 25 (ZIP 259).
+- Wurin auna matsakaicin wahala ya ƙaru daga tubalin bayanai 17 zuwa **tubalin bayanai 102**, don haka daidaitawa tana nan tana duba irin wannan tsawon lokaci.
+- Lokacin ƙarewar mu'amalar kudi na asali ya ƙaru daga tubalin bayanai 40 zuwa **tubalin bayanai 120**, wanda hakan ke kiyaye shi a kusan minti 50.
 
-### Iyakokin ayyukan kariya ta sirri (ZIP 218)
+### Iyakokin ayyukan mai kariya ta sirri (ZIP 218)
 
-Yanzu kowane tubalin bayanai yana da kasafin bai ɗaya da iyaka ga kowane pool:
+Kowane tubalin bayanai yanzu yana da kasafin aiki na bai ɗaya da iyakoki na kowane pool:
 
-| Iyaka | Ga kowane tubalin bayanai |
+| Iyaka | A kowane tubalin bayanai |
 |---|---|
-| Dukkan ayyukan kariya ta sirri a duk pools | 330 |
+| Dukkan ayyukan mai kariya ta sirri a duk pool | 330 |
 | Ayyukan Orchard | 330 |
 | Ayyukan Ironwood | 330 |
-| Abubuwan shigarwa + fitarwa na Sapling | 300 |
-| Sprout JoinSplits | Ba a yarda da su ba |
+| Abubuwan shiga + fitarwa na Sapling | 300 |
+| Sprout JoinSplits | babu wanda aka yarda |
 
-Kafin NU7, tubalin bayanai cikakke mai girman 2 MB zai iya ɗaukar kusan Orchard 617 ko ayyukan Ironwood ko kuma kusan fitarwa 2,107 na Sapling, ba tare da iyaka ga kowane pool ba. ZIP 218 ya kafa sabbin iyakokin ta yadda, duk da tubalan bayanai sun ninka sau uku, mafi munin yanayi ga nodes da daidaita wallet zai yi ƙasa da na da (misali, iyakar bandwidth ɗin daidaita kariya ta sirri ta wallet Mai sauƙi ta ragu daga kusan 271 zuwa 169 MB a kowace rana), yayin da yawan sarrafa mu'amaloli bisa ƙa'idar Orchard ya ninka fiye da sau biyu (daga kusan mu'amaloli 2.9 zuwa 6.6 a sakan ɗaya ga mu'amaloli masu ayyuka 2).
+Kafin NU7, cikakken tubalin bayanai na 2 MB yana iya ɗaukar kusan ayyuka 617 na Orchard ko na Ironwood, ko kuma kusan fitarwar Sapling 2,107, ba tare da iyakoki na kowane pool ba. ZIP 218 ya kafa sabbin iyakoki domin, ko da tubalin bayanai sun ninka sau uku, mafi munin yanayin da zai iya faruwa ga nodes da kuma wajen daidaita wallet ya zama ƙasa da dā (alal misali, matsakaicin bandwidth na daidaita mai kariya ta sirri na wallet mai sauki ya ragu daga kusan 271 zuwa 169 MB kowace rana), yayin da ƙarfin Orchard-protocol ya ninka fiye da ninki biyu (kusan mu'amalolin kudi 2.9 zuwa 6.6 a kowace daƙiƙa don mu'amalolin kudi masu ayyuka 2).
 
-### Tsarin Dorewar Network (ZIP 235 + ZIP 237)
+### Tsarin Dorewar Cibiyar Sadarwa (ZIP 235 + ZIP 237)
 
-- **Cire kudin sarrafa mu'amalar (ZIP 235):** Ana cire kashi 60% na kudin sarrafa mu'amalar da ke cikin kowane tubalin bayanai daga yawo; sauran kashi 40% na zuwa ga mai hakar ma'adinan kamar yadda aka saba. Ba kamar ƙonawa ba, ana bin diddigin ZEC da aka cire domin a sake bayar da shi daga baya.
-- **Sake bayarwa (ZIP 237):** Ana ajiye ZEC da aka cire a cikin wata sanarwar jama'a ta yarjejeniyar nodes da ake kira Ma'aunin Darajar NSM. An fara cika shi a NU7 da kuɗin da masu hakar ma'adinan suka bari ba tare da sun nema ba a baya. Daga tubalin bayanai na **8,939,664** (ana hasashen kusan Fabrairu 2031), kowane tubalin bayanai zai bayar da wani tsayayyen kaso na wannan ma'auni bisa ga tsarin rage ladan toshe da rabi na yau da kullum.
-- Iyakar jimillar kuɗi ba ta ƙaruwa. Idan ma'aunin ya zama sifili, bayar da kuɗi zai bi daidai tsarin rage ladan toshe da rabi na da.
-- NU7 bai **aiwatar da** [ZIP 233](https://zips.z.cash/zip-0233) (cire kuɗi da masu amfani suka zaɓa da kansu) ko [ZIP 234](https://zips.z.cash/zip-0234) (musanya tsarin rage ladan toshe da rabi da lanƙwasa mai santsi) ba. Masu riƙe da kuɗi sun zaɓi tsarin da ke kiyaye rage ladan toshe da rabi a cikin ZIP 237.
-- Ana samun ƙididdigar (kuɗin farko na 368.58 ZEC, kaso na sake bayarwa ga kowane tubalin bayanai, da dalilin farawa daga tubalin bayanai na 8,939,664) a shafin [Tsarin Dorewar Network](./Network_Sustainability_Mechanism.md).
+- **Cire kudaden sarrafa mu'amalar (ZIP 235):** Ana fitar da kashi 60% na kudaden sarrafa mu'amalar a kowane tubalin bayanai daga yawo; sauran 40% suna zuwa ga mai hakar ma'adinan crypto kamar dā. Ba kamar ƙonewa ba, ana bin diddigin ZEC da aka cire domin a iya sake fitar da shi daga baya.
+- **Sake fitarwa (ZIP 237):** Ana ajiye ZEC da aka cire a cikin bayanan yarjejeniyar nodes na jama'a da ake kira NSM Value Balance. An cika shi a NU7 da darajar da masu hakar ma'adinan crypto suka bar ba a karɓa ba a baya. Daga tubalin bayanai **8,939,664** (ana hasashen kusan Fabrairu 2031), kowane tubalin bayanai yana fitar da wani kayyadadden kaso na wannan ma'auni a kan tsarin rage ladan toshe da rabi na yau da kullum.
+- Iyakar wadata ba ta ƙaruwa. Idan ma'auni ya kai sifili, fitarwa tana tafiya daidai da tsohon tsarin rage ladan toshe da rabi.
+- NU7 **bai** aiwatar da [ZIP 233](https://zips.z.cash/zip-0233) ba (cirewa da son rai daga masu amfani) ko [ZIP 234](https://zips.z.cash/zip-0234) ba (maye gurbin rage ladan toshe da rabi da lanƙwasa mai santsi). Zaɓukan masu riƙe sikila sun zaɓi tsarin da ke kiyaye rage ladan toshe da rabi a ZIP 237.
+- Lambobin (asalin ZEC 368.58, kaso na sake fitarwa a kowane tubalin bayanai, dalilin da ya sa yake farawa daga tubalin bayanai 8,939,664) suna a shafi [Tsarin Dorewar Cibiyar Sadarwa](./Network_Sustainability_Mechanism.md).
 
-### Hana mu'amalolin kuɗi na sigar 4 (ZIP 2003)
+### An hana mu'amalolin kudi na sigar 4 (ZIP 2003)
 
-- Daga NU7 zuwa gaba, kowace mu'amalar kuɗi ta sigar 4 ba ta da inganci: ba wai canja wurin Sprout kaɗai ba, har da mu'amalolin kuɗi na bayyane ga jama'a kaɗai da na Sapling da aka gina da tsarin v4. Mu'amalolin kuɗi na sigar 5 (NU5) da ta sigar 6 ([Ironwood](../zcash-tech/ironwood)) ba su sauya ba.
-- Canja wurin Sprout na samuwa ne kawai a tsarin v4, don haka ba za a iya kashe kuɗin da ke cikin pool na [Sprout](../zcash-tech/sprout) ba kuma. Ku duba [Maido da Kuɗi](../using-zcash/recovering-funds).
+- Tun daga NU7, kowace mu'amalar kudi ta sigar 4 ba ta da inganci: ba wai kawai canja wurin Sprout ba, har ma da mu'amalolin kudi na bayyane ga jama'a kawai da na Sapling da aka gina da tsarin v4. Mu'amalolin kudi na sigar 5 (NU5) da sigar 6 ([Ironwood](../zcash-tech/ironwood)) ba su canza ba.
+- Canja wurin Sprout yana wanzuwa ne kawai a tsarin v4, don haka ba za a iya kashe pool [Sprout](../zcash-tech/sprout) ba kuma. Duba [Maido da Kuɗi](../using-zcash/recovering-funds).
 
 ### Ƙananan abubuwa
 
-- An sabunta dokokin asusun ci gaba domin hanyoyin tallafi su yi aiki da tubalan bayanai na daƙiƙa 25 ([ZIP 207](https://zips.z.cash/zip-0207) Bita ta 2, [ZIP 214](https://zips.z.cash/zip-0214) Bita ta 3), kuma an sabunta jerin adireshoshin karɓar kuɗi na hanyoyin tallafi ([ZIP 2008](https://zips.z.cash/zip-2008)).
-- Nodes na NU7 suna sanar da sigar yarjejeniyar network **170190** a Mainnet kuma suna cire tsofaffin nodes bayan kunnawa.
+- Gyare-gyaren ka'idojin asusun ci gaba domin hanyoyin samar da kuɗi su yi aiki da tubalin bayanai na daƙiƙa 25 ([ZIP 207](https://zips.z.cash/zip-0207) Gyara na 2, [ZIP 214](https://zips.z.cash/zip-0214) Gyara na 3), da kuma sabunta jerin adireshoshin karbar kudi na hanyoyin samar da kuɗi ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- Nodes na NU7 suna sanar da sigar ka'idojin cibiyar sadarwa **170190** a Mainnet kuma suna yanke haɗin tsofaffin abokan sadarwa bayan fara aiki.
 
 ## Abin da NU7 bai yi ba
 
-- **Babu sabon tsarin mu'amalar kuɗi.** Da gangan NU7 ya guji sake sauya wallet da masu nazarin bayanai jim kaɗan bayan da Ironwood ya gabatar da mu'amalolin kuɗi na v6.
-- **Babu sauyi ga iyakar jimillar kuɗi ko tsarin rage ladan toshe da rabi na kowace shekara huɗu.**
-- **Babu sauyi ga lokacin da ake jira kafin a iya kashe kuɗin coinbase.** Har yanzu sai an jira tubalan bayanai 100 kafin a iya kashe kuɗin da aka haƙa (yanzu kusan mintuna 42 maimakon kusan sa'o'i 2).
-- **Babu sabon pool mai kariya ta sirri.** Ironwood (NU6.3) shi ne sabon pool; Orchard yana nan a yanayin kashe kuɗi kawai, kamar yadda yake tun daga Ironwood.
+- **Babu sabon tsarin mu'amalar kudi.** NU7 ya guje wa wani ƙaura na wallet da parser da gangan nan da nan bayan Ironwood ya gabatar da mu'amalolin kudi na v6.
+- **Babu canji a iyakar wadata ko a tsarin rage ladan toshe da rabi na shekaru huɗu.**
+- **Babu canji a balagar coinbase.** Kuɗin da aka hako har yanzu suna buƙatar tubalin bayanai 100 kafin a iya kashe su (yanzu kusan minti 42 maimakon kusan awanni 2).
+- **Babu sabon pool mai kariya ta sirri.** Ironwood (NU6.3) shi ne sabon pool har yanzu; Orchard ya kasance na kashewa kawai, kamar yadda yake tun Ironwood.
 
-## Abin da kowane rukuni ya yi
+## Abin da kowace ƙungiya ta yi
 
-- **Masu gudanar da node:** Su yi amfani da [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) ko sabon sigar da ta biyo baya. Zebra 7 yana sauya tsarin bayanansa daga v28 zuwa v29 a farkon kunnawa, kuma Zebra 6.x ba zai iya karanta v29 ba; saboda haka ku yi wa `state/v28` kwafin ajiya kafin sabuntawa. `zcashd` ba shi da sakin NU7 (sabon sigarsa ita ce 6.20.0, ta watan Yuni 2026); jagorar sauya API ta Zebra book mai suna [zcashd](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html) ta nuna yadda kowane RPC na `zcashd` zai koma Zebra, [Zallet](../zcash-tech/zallet) ko madadinsa. Ku duba [Full Nodes](../zcash-tech/full-nodes) da jagorar [Hardened Zebra](../guides/hardened-zebrad).
-- **Wallet:** Ku daina gina mu'amalolin kuɗi na v4, ku yi amfani da ƙarewar da aka saita ta tsohuwa ta tubalan bayanai 120, ku ci gaba da amfani da zurfin anga na tubalan bayanai 3 (yanzu kusan mintuna 1.25), kuma ku bi iyakokin ayyuka na kowane tubalin bayanai. Ba za a iya haƙa mu'amalar kuɗi da ta karya wata iyaka ita kaɗai ba.
-- **Masu amfani da wallet na na'urar ajiya:** Na'urar sanya hannu ma tana buƙatar tallafin NU7, ba manhajar waya ko kwamfuta kaɗai ba. Keystone ba ta iya sanya hannu kan mu'amalolin kuɗi na Zcash bayan kunnawa har sai an fitar da firmware na [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 ga Nuwamba, 2026); ku duba jagorar [Keystone](../guides/keystone-zashi).
-- **Dandalan musayar kuɗi da ayyukan biyan kuɗi:** Tabbaci yanzu yana ɗaukar daƙiƙa 25, don haka adadin tabbaci iri ɗaya yana ɗaukar kashi ɗaya bisa uku na tsohon lokacin. Ku sake duba adadin tabbacin da ake buƙata don ajiyar kuɗi bisa ga lokacin da tsaron da kuke so, maimakon riƙe tsohon adadin kawai saboda al'ada.
-- **Masu hakar ma'adinan crypto da pools:** Dole ne manhajar hakar ma'adinan kudaden dijital da samfura su yi amfani da sabon lada, rabon kudin sarrafa mu'amalar da iyakokin ayyuka; za a ƙi tubalan bayanai da aka gina bisa tsoffin dokoki.
+- **Masu gudanar da node:** ku yi amfani da [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) ko sabo da shi. Zebra 7 yana matsar da bayanansa daga tsarin v28 zuwa v29 a farkon buɗewa, kuma Zebra 6.x ba zai iya karanta v29 ba, don haka ku adana `state/v28` kafin ku sabunta. `zcashd` ba shi da fitowar NU7 (sabon fitowarsa ita ce 6.20.0, daga Yuni 2026); littafin Zebra, [zcashd jagorar ƙaura ta API](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html), yana nuna yadda kowane RPC na `zcashd` yake zuwa Zebra, [Zallet](../zcash-tech/zallet) ko maye gurbinsa. Duba [Full Nodes](../zcash-tech/full-nodes) da [Jagorar Hardened Zebra](../guides/hardened-zebrad).
+- **Wallet:** ku daina gina mu'amalolin kudi na v4, ku yi amfani da ƙarewar asali na tubalin bayanai 120, ku kiyaye zurfin anka na tubalin bayanai 3 (yanzu kusan minti 1.25) kuma ku mutunta iyakokin ayyuka na kowane tubalin bayanai. Mu'amalar kudi da ita kaɗai ta karya iyaka ba za a taɓa iya hako ta ba.
+- **Masu amfani da wallet na na'urar ajiya:** na'urar sa hannu ma tana buƙatar goyon bayan NU7, ba wai wayar hannu ko manhajar kwamfuta kaɗai ba. Keystone bai iya sa hannu a mu'amalolin kudi na Zcash ba bayan fara aiki har sai firmware [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) (11 ga Nuwamba 2026); duba [Jagorar Keystone](../guides/keystone-zashi).
+- **Dandalan cinikin kudaden dijital da ayyukan biyan kudi:** tabbaci yanzu yana ɗaukar daƙiƙa 25, don haka adadin tabbaci ɗaya yana rufe kashi ɗaya bisa uku na lokaci. Ku sake duba adadin tabbacin ajiya bisa lokaci da tsaron da kuke so da gaske, maimakon ku riƙe tsohon adadin saboda al'ada.
+- **Masu hakar ma'adinan crypto da pool:** software na hakar ma'adinai da samfura dole su yi amfani da sabon tallafi, rabon kudaden sarrafa mu'amalar da iyakokin ayyuka; ana ƙin tubalin bayanai da aka gina bisa tsoffin ka'idoji.
 
-## Kurakurai da aka saba yi
+## Kurakurai na yau da kullum
 
-- **“Tsohon node dina har yanzu yana aiki, don haka babu matsala.”** A wannan NU7 kaɗai, ZIP 259 ya yi watsi da dokar da aka saba, wadda ke sa manhajar da ta gabaci sabuntawa ta dakatar da kanta kafin kunnawa. Zebra 6.x ko node na `zcashd` zai iya ci gaba da aiki bisa tsoffin dokoki kuma ya kauce daga ainihin chain a ɓoye. Ku tabbatar node ɗinku ya nuna tsayi sama da 3,543,405 kuma ya yi daidai da mai binciken tubalan bayanai.
-- **“Tubalan bayanai masu sauri suna nufin ana samar da ƙarin ZEC.”** A'a. An rage ladan kowane tubalin bayanai zuwa kashi ɗaya bisa uku, don haka yawan bayarwa a kowace rana bai sauya ba.
-- **“Ana ƙona kashi 60% na kudin sarrafa mu'amalar har abada.”** A'a. Ana cire su, sannan NSM ta sake bayar da su ga masu hakar ma'adinan daga baya; iyakar jimillar kuɗi ba ta sauya ba.
-- **“Masu amfani da Sprout kaɗai abin ya shafa da sauyin v4.”** Duk wallet ko rubutun kwamfuta da har yanzu yake samar da mu'amalolin kuɗi na v4, har da na bayyane ga jama'a kaɗai da na Sapling, ya daina aiki. Mu'amalolin kuɗi na v4 da ke jiran kammalawa sun zama marasa inganci lokacin kunnawa, kuma sake sanya hannu kaɗai ba zai sa su inganta ba.
-- **“Saitunan da aka ƙayyade da yawan tubalan bayanai za su ci gaba da aiki kamar dā.”** Yanzu duk abin da aka auna da yawan tubalan bayanai (tabbaci, ƙarewa, lokutan kullewa, ƙayyadaddun lokuta) yana tafiya sau uku da sauri a ainihin lokaci.
+- **“Tsohon node na yana aiki har yanzu, don haka ba komai.”** Ga NU7 kaɗai, ZIP 259 ya soke ka'idar da aka saba cewa software na kafin sabunta dokoki yana kashe kansa kafin fara aiki. Node na Zebra 6.x ko node na `zcashd` na iya kasancewa a kan layi bisa tsoffin ka'idoji kuma ya faɗo daga ainihin chain cikin shiru. Ku duba cewa node ɗinku yana bayar da tsayi sama da 3,543,405 kuma ya yi daidai da mai binciken block.
+- **“Tubalin bayanai masu sauri suna nufin an buga ƙarin ZEC.”** A'a. Tallafin kowane tubalin bayanai ya ragu zuwa kashi ɗaya bisa uku, don haka fitarwa ta yau da kullum ba ta canza ba.
+- **“Ana ƙone kashi 60% na kudaden sarrafa mu'amalar har abada.”** A'a. Ana cire su sannan NSM ya sake fitar da su ga masu hakar ma'adinan crypto daga baya; iyakar wadata ba ta canza ba.
+- **“Masu amfani da Sprout ne kaɗai canjin v4 ya shafa.”** Duk wani wallet ko script da ke nan yana samar da mu'amalolin kudi na v4, ciki har da na bayyane ga jama'a kawai da na Sapling, ya daina aiki. Mu'amalolin kudi na v4 da ke jira sun zama marasa inganci a lokacin fara aiki, kuma sake sa hannu kawai ba zai iya sa su zama masu inganci ba.
+- **“Saitunan da ake auna da adadin tubalin bayanai suna ci gaba kamar dā.”** Duk abin da ake auna da tubalin bayanai (tabbaci, ƙarewa, lokutan kulle, lokutan ƙarewa) yanzu yana wucewa sau uku da sauri a ainihin lokaci.
 
-## Ma'anar kalmomi
+## Kamus
 
-| Kalma | Ma'ana a sauƙaƙe |
+| Kalma | Ma'ana mai sauƙi |
 |---|---|
-| Block target spacing | Matsakaicin lokacin da ake nufi tsakanin tubalan bayanai ta hanyar gyaran wahala: daƙiƙa 25 tun daga NU7 |
-| Block subsidy | Sabon ZEC da aka samar a kowane tubalin bayanai, wanda ake rabawa tsakanin mai hakar ma'adinan da hanyoyin asusun ci gaba |
-| Shielded action | Ɗaya daga cikin ayyukan kariya ta sirri a mu'amalar kuɗi (aikin Orchard ko Ironwood, ko abin shigarwa ko fitarwa na Sapling) |
-| Network Sustainability Mechanism (NSM) | Dokokin da ke cire wani ɓangare na kudin sarrafa mu'amalar daga yawo, sannan su sake bayar da su ga masu hakar ma'adinan nan gaba |
-| NSM Value Balance | Jimillar ZEC da aka cire daga yawo kuma ake jira a sake bayarwa |
-| Version 4 transaction | Tsarin mu'amalar kuɗi na Sapling, wanda NU7 ya sa ya zama marar inganci; v5 da v6 har yanzu suna da inganci |
-| Consensus branch ID | Lambar da ke gano wani rukuni na dokokin yarjejeniyar nodes; ana haɗa tabbacin dijital da ita, don haka mu'amalar kuɗi da aka sanya wa hannu bisa tsoffin dokoki ba ta da inganci bisa sababbi |
+| Tazarar maƙasudin tubalin bayanai | Matsakaicin lokacin da ke tsakanin tubalin bayanai da daidaitawar wahalar hakar ma'adinai ke nufa: daƙiƙa 25 tun NU7 |
+| Tallafin tubalin bayanai | Sabbin ZEC da ake ƙirƙira a kowane tubalin bayanai, waɗanda ake rabawa tsakanin mai hakar ma'adinan crypto da hanyoyin asusun ci gaba |
+| Aikin mai kariya ta sirri | Ƙungiya ɗaya na aikin mai kariya ta sirri a cikin mu'amalar kudi (aikin Orchard ko Ironwood, ko abin shiga ko fitarwa na Sapling) |
+| Tsarin Dorewar Cibiyar Sadarwa (NSM) | Ka'idojin da suke fitar da wani ɓangare na kudaden sarrafa mu'amalar daga yawo sannan su sake fitar da su ga masu hakar ma'adinan crypto nan gaba |
+| NSM Value Balance | Jimillar ZEC da aka cire daga yawo kuma ke jiran sake fitarwa, wanda jama'a ke iya gani |
+| Mu'amalar kudi ta sigar 4 | Tsarin mu'amalar kudi daga Sapling, wanda NU7 ya sa ya zama maras inganci; v5 da v6 suna nan suna aiki |
+| Consensus branch ID | Lambar da ke gane jerin ka'idojin yarjejeniyar nodes; tabbacin dijital suna danganta da ita, don haka mu'amalar kudi da aka sa hannu dominta bisa tsoffin ka'idoji ba ta da inganci a ƙarƙashin sabbin ka'idoji |
 
-## Tambayoyi da amsoshi
+## Tambayoyin da ake yawan yi
 
-**Yaushe aka kunna NU7?** A Mainnet, a tubalin bayanai na 3,543,405 ranar 6 ga Nuwamba, 2026 da ƙarfe 02:34 UTC. An kunna Testnet tun da wuri, a tubalin bayanai na 4,465,026 ranar 4 ga Oktoba, 2026.
+<FaqItem q="Yaushe NU7 ya fara aiki?">
 
-**Shin ladan tubalin bayanai ya sauya?** Ga kowane tubalin bayanai, eh: 0.52083333 ZEC maimakon 1.5625 ZEC. Ga kowace rana, a'a: kusan 1,800 ZEC a kowane hali.
+A tubalin bayanai 3,543,405 na Mainnet a ranar 6 ga Nuwamba 2026 da 02:34 UTC. Testnet ya fara aiki a baya, a tubalin bayanai 4,465,026 a ranar 4 ga Oktoba 2026.
 
-**Shin Sprout ZEC dina ya ɓace?** Ba za a iya motsa shi ba kuma, domin kashe Sprout yana buƙatar mu'amalolin kuɗi na v4, kuma yanzu ba su da inganci. Ku duba [Maido da Kuɗi](../using-zcash/recovering-funds) don sanin abin da hakan ke nufi a aikace.
+</FaqItem>
 
-**Ina buƙatar sabon wallet?** Kuna buƙatar sigar wallet mai tallafin NU7. Shafin ZecHub mai suna [Wallets](../using-zcash/wallets) ya nuna wallet da suka dace da NU7.
+<FaqItem q="Shin ladan tubalin bayanai ya canza?">
 
-**Yaushe za a fara sake bayar da kudin sarrafa mu'amalar?** A Mainnet, daga tubalin bayanai na 8,939,664, ana hasashen hakan zai kasance kusan Fabrairu 2031 idan matsakaicin tazarar tubalan bayanai ya ci gaba da kasancewa daƙiƙa 25.
+A kowane tubalin bayanai, i: 0.52083333 ZEC maimakon 1.5625 ZEC. A kowace rana, a'a: kusan 1,800 ZEC a kowane yanayi.
 
-**Me ya sa NU7 ya tsallake sabon tsarin mu'amalar kuɗi?** Domin ya rage wa wallet da masu nazarin bayanai wahalar yin wani sauyi na biyu jim kaɗan bayan tsarin v6 na Ironwood, kuma ana ƙididdige rabon kudin sarrafa mu'amalar bisa kowane tubalin bayanai, don haka ba a buƙatar sabon filin bayanai a cikin mu'amalar kuɗi.
+</FaqItem>
+
+<FaqItem q="Shin Sprout ZEC na ya ɓace?">
+
+Ba za a iya motsa shi ba kuma, domin kashe kuɗin Sprout yana buƙatar mu'amalolin kudi na v4 kuma waɗannan ba su da inganci yanzu. Duba [Maido da Kuɗi](../using-zcash/recovering-funds) don abin da hakan ke nufi a aikace.
+
+</FaqItem>
+
+<FaqItem q="Ina buƙatar sabon wallet?">
+
+Kuna buƙatar sigar wallet da ke goyan bayan NU7. Shafin [Wallets](../using-zcash/wallets) na ZecHub yana nuna waɗanne wallet ne suka dace da NU7.
+
+</FaqItem>
+
+<FaqItem q="Yaushe sake fitar da kudaden sarrafa mu'amalar ke farawa?">
+
+A tubalin bayanai 8,939,664 a Mainnet, ana hasashen kusan Fabrairu 2031 idan tubalin bayanai suka ci gaba da matsakaicin daƙiƙa 25.
+
+</FaqItem>
+
+<FaqItem q="Me ya sa NU7 ya tsallake sabon tsarin mu'amalar kudi?">
+
+Domin a ceci wallet da parser daga ƙaura ta biyu nan take bayan tsarin v6 na Ironwood, da kuma domin ana lissafta rabon kudaden sarrafa mu'amalar a kowane tubalin bayanai, don haka ba a buƙaci sabon filin mu'amalar kudi ba.
+
+</FaqItem>
 
 ## Gwada fahimtarku
 
-1. Me ya sa yawan bayar da ZEC a kowace rana ya kasance iri ɗaya bayan NU7?
-2. Me ke faruwa da kashi 60% na kudin sarrafa mu'amalar da aka cire daga yawo?
+1. Me ya sa fitar da ZEC ta yau da kullum take kasancewa ɗaya bayan NU7?
+2. Me ke faruwa da kashi 60% na kudaden sarrafa mu'amalar da aka cire daga yawo?
 3. Me ya sa ba za a iya kashe kuɗin Sprout ba bayan NU7?
-4. Me ya sa node da ba a taɓa sabunta shi ba yake da haɗari musamman a wannan sabuntawa?
+4. Me ya sa node da ba a taɓa sabunta shi ba yake da haɗari musamman a wannan sabunta dokoki?
 
-Amsoshi: (1) an rage ladan kowane tubalin bayanai zuwa kashi ɗaya bisa uku yayin da yawan tubalan bayanai ya ninka sau uku; (2) suna shiga Ma'aunin Darajar NSM, sannan a sake bayar da su ga masu hakar ma'adinan daga tubalin bayanai na 8,939,664; (3) kashe kuɗin Sprout yana samuwa ne kawai a tsarin v4, wanda NU7 ya sa ya zama marar inganci; (4) ZIP 259 ya yi watsi da dakatarwar atomatik, don haka tsohon node zai iya ci gaba da aiki a kan chain marar inganci.
+**Amsoshi:** (1) an rage tallafin kowane tubalin bayanai zuwa kashi ɗaya bisa uku yayin da tubalin bayanai suka ninka sau uku; (2) suna shiga cikin NSM Value Balance kuma ana sake fitar da su ga masu hakar ma'adinan crypto daga tubalin bayanai 8,939,664; (3) kashe kuɗin Sprout yana wanzuwa ne kawai a tsarin v4, wanda NU7 ya sa ya zama maras inganci; (4) ZIP 259 ya soke kashewa ta atomatik, don haka tsohon node na iya ci gaba da aiki a kan chain ɓatacce.
 
-### Bayanai masu amfani
+## Albarkatu
 
-[ZIP 259: Aiwatar da Sabunta Dokokin Network na NU7](https://zips.z.cash/zip-0259)
+- [ZIP 259: Aiwatar da Sabunta Dokokin NU7](https://zips.z.cash/zip-0259)
+- [ZIP 218: Tazarar Maƙasudin Tubalin Bayanai na daƙiƙa 25](https://zips.z.cash/zip-0218)
+- [ZIP 235: Cire Kashi 60% na Kudaden Sarrafa Mu'amalar Daga Yawo](https://zips.z.cash/zip-0235)
+- [ZIP 237: Tsarin Dorewar Cibiyar Sadarwa: Fitarwa Mai Kiyaye Rage Ladan Toshe da Rabi](https://zips.z.cash/zip-0237)
+- [ZIP 2003: Hana mu'amalolin kudi na sigar 4](https://zips.z.cash/zip-2003)
+- [Zebra 7.0.0 bayanan fitarwa](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
+- [Zcash Dandalin Al'umma: NU7 Jadawalin Lokaci](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
 
-[ZIP 218: Tazarar da ake nufi tsakanin tubalan bayanai: daƙiƙa 25](https://zips.z.cash/zip-0218)
-
-[ZIP 235: Cire kashi 60% na kudin sarrafa mu'amala daga yawo](https://zips.z.cash/zip-0235)
-
-[ZIP 237: Tsarin Dorewar Network: Bayar da kuɗi tare da kiyaye rage ladan toshe da rabi](https://zips.z.cash/zip-0237)
-
-[ZIP 2003: Hana mu'amalolin kuɗi na sigar 4](https://zips.z.cash/zip-2003)
-
-[Zebra Bayanan sakin 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
-
-[Zcash Taron Al'umma: NU7 Jadawalin lokaci](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
-
-## Shafuka masu alaƙa
+## Shafukan da suke da alaƙa
 
 | Shafi | Dalilin alaƙarsa |
 |---|---|
-| [Ironwood](./Ironwood.md) | sabuntawar da ta gabace ta a jerin, wadda ta gabatar da mu'amalolin kuɗi na v6 |
-| [Abin da Tubalan Bayanai na Daƙiƙa 25 Suke Sauyawa a Haƙiƙa](../research/what-25-second-blocks-actually-change) | cikakken bayani kan saurin tubalan bayanai |
-| [Tsarin Dorewar Network](./Network_Sustainability_Mechanism.md) | yadda cire kudin sarrafa mu'amalar da sake bayarwarsu NU7 suka fara aiki, tare da ƙididdigar |
-| [Sprout](./Sprout.md) | pool ɗin da aka yi ritaya NU7 |
-| [Maido da Kuɗi](../using-zcash/recovering-funds) | abin da daskarar da Sprout ke nufi ga tsoffin kuɗi |
-| [Mu'amalolin Kuɗi](../using-zcash/transactions) | ƙarewa da tabbaci bayan NU7 |
+| [Ironwood](./Ironwood.md) | sabunta dokoki na baya a jerin, wanda ya gabatar da mu'amalolin kudi na v6 |
+| [Abin da Tubalin Bayanai na Daƙiƙa 25 Suke Canzawa da Gaske](../research/what-25-second-blocks-actually-change) | zurfin dubi kan saurin lokacin tubalin bayanai |
+| [Tsarin Dorewar Cibiyar Sadarwa](./Network_Sustainability_Mechanism.md) | yadda cire kudaden sarrafa mu'amalar da sake fitarwa da NU7 ya fara suke aiki, tare da lambobin |
+| [Sprout](./Sprout.md) | pool ɗin da NU7 ya kawar da shi |
+| [Maido da Kuɗi](../using-zcash/recovering-funds) | abin da daskarewar Sprout ke nufi ga tsofaffin kuɗi |
+| [Mu'amalolin Kudi](../using-zcash/transactions) | ƙarewa da tabbaci bayan NU7 |
 
 ---
 
-Jeri: fihirisar [Sabunta Dokokin Network](../start-here/network-upgrades) · Na baya: [Ironwood](../zcash-tech/ironwood)
+---
+
+Jerin: [Jerin Sabunta Dokokin Zcash](../start-here/network-upgrades) · Na baya: [Ironwood](../zcash-tech/ironwood)

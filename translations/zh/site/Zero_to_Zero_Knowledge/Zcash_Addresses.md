@@ -1,121 +1,69 @@
-# Zero to Zero Knowledge：透明 [Transparent] 与屏蔽 [Shielded] 交易 [Transactions] 及统一地址 [Unified Addresses]
+# Zero to Zero Knowledge：透明 [Transparent] 与屏蔽 [Shielded] 交易 [Transactions] 及统一地址 [Unified Address]
 
-**系列：** Zero to Zero Knowledge
+**系列：** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-如果你是第一次了解 Zcash，你会发现有两种可用的交易：**透明**和**屏蔽**。  
+Zcash 有两种交易：透明交易和屏蔽交易，并提供一种组合这些地址的方式，即统一地址。这一页面将介绍两者的区别、统一地址的构成方式，以及选择钱包时需要注意的事项。
 
-今天我们将了解它们，并介绍 #Zcash 生态系统中的一项新功能：**统一地址**。
+## 透明交易和屏蔽交易
 
----
+| | 透明 | 屏蔽 |
+|---|---|---|
+| 地址 | t-address（Base58Check） | 屏蔽池 [shielded pool] 的地址（Sapling、Orchard及之后的 pool） |
+| 公开的信息 | 发送方、接收方和金额，与 Bitcoin 一样 | 除了证明 [proof] 交易有效之外，没有其他信息 |
+| 隐私 [privacy] 如何实现 | 无 | 零知识证明 |
 
-## 透明与屏蔽交易
+"屏蔽交易"指地址属于屏蔽池的任何交易。在不同 pool 之间转移价值，可能会向外部观察者暴露金额，因此需要跟踪 pool 的余额（参见[turnstile](/zcash-tech/the-turnstile)）。
 
-- **透明交易**使用 **t 地址**（Base58 编码）。所有内容都公开可见——就像 Bitcoin 一样。  
-- **屏蔽交易**使用为 **Sapling** 或 **Orchard** pool [pools] 编码的地址 [addresses]。这些交易使用零知识 [zero-knowledge] 证明 [proofs] 隐藏发送方、接收方和金额。
+## 地址类型
 
-**屏蔽交易**是指任何使用为 Sapling/Orchard pool 编码的地址的交易。
+| 类型 | 编码 | 说明 |
+|---|---|---|
+| 透明 | Base58Check | 公开，与 Bitcoin 类似 |
+| Sapling | Bech32 | 屏蔽 |
+| 统一地址（UA） | Bech32m | 将多个接收地址打包到一个地址中 |
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
-
-**统一地址（UAs）**旨在将屏蔽或透明交易**统一**到一个地址中。
-
----
-
-## Zcash 中的地址类型
-
-目前使用 3 种地址：
-
-1. **（T）透明** – Base58  
-2. **（Z）Sapling** – Bech32  
-3. **（UA）统一地址** – Bech32m  
-
-每种类型的字符数量（因此 QR 码大小）都会增加。
-
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
-
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
-
----
+每种类型都比上一种更长，因此二维码也会随之增大。
 
 ## 统一地址的工作原理
 
-地址和密钥被编码为字节序列（**原始编码**）。  
-**接收方编码**包含使用特定协议转移资产所需的全部信息。
+UA 是一个单一地址，其中包含所有者支持的每个 pool 对应的一个接收地址。发送方的钱包会选择可用的最佳接收地址，因此发送方无需选择 pool。
 
-统一地址的原始编码是接收方编码（类型代码、长度、地址）的组合：
+在底层（ZIP 316）：
 
-- UA：`0x03`  
-- Sapling：`0x02`  
-- 透明：`0x01`  
+- 每个接收地址都编码为一个**类型码**、一个**长度**和**地址数据**。
+- 类型码分别为：`0x00` 透明（P2PKH）、`0x01` 透明（P2SH）、`0x02` Sapling、`0x03` Orchard。
+- 接收地址会先合并，再用 Bech32m 编码。
+- UA 必须至少包含一个屏蔽接收地址，因此始终可以使用隐私保护功能。Sprout 地址不能成为 UA 的一部分。
 
-**重要提示**：每个 UA 中必须至少有 **1 个屏蔽支付 [payment] 地址**。（Sprout 地址在 Canopy 升级后不再受支持。）
+完整规范：[ZIP 316：统一地址](https://zips.z.cash/zip-0316)。另请参阅[统一地址](/zcash-tech/unified-addresses)。
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## 统一地址为何重要
 
-完整规范：**[ZIP-316：统一地址](https://zips.z.cash/zip-0316)**
+- **让交易所和商户更易使用。** 一个地址即可安全接收屏蔽存款，无需针对每个 pool 设置单独的流程。
+- **面向未来。** 新 pool 可以作为新的接收地址添加，不会破坏现有钱包，也不会导致用户已在使用的地址失效。
+- **默认采用屏蔽方式。** 每个 UA 都包含一个屏蔽接收地址，因此使用 UA 会将价值转向屏蔽池。
 
----
+## Orchard和操作 [Actions]
 
-## 统一地址的优势
+Orchard pool 引入了**操作**。一个操作会将 Sapling 中作为独立 Spend 和 Output 处理的内容合并为一个价值 commitment。这样做有两项好处：
 
-- **对交易所 [exchanges] 更简单**——它们现在可以更安全地支持屏蔽存款/提款。  
-- **面向未来**——可以添加新的屏蔽池，而不会破坏钱包 [wallets]。  
-- **默认屏蔽**——每个 UA 都包含至少 1 个屏蔽地址，因此隐私 [privacy] 始终可用。
+- 一笔交易中的所有操作共享一个**锚点**，从而减少元数据泄露。
+- 合并后的结构使 Halo 2 证明系统能够得到优化。
 
-这是一个根本性的转变，已在帮助更多 ZEC 进入屏蔽池。
+Daira-Emma Hopwood 在[讲解Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY)的安全性（Zcon3）时，解释了锚点的位置。
 
----
+自 NU6.3 网络升级后，Orchard pool 已停止接收新的流入资金，钱包可以将资金转入 Ironwood pool。有关各 pool 的状态，请参阅[屏蔽池](/using-zcash/shielded-pools)。
 
-## Orchard 交易与操作 [Actions]
+## 价值余额与隐私
 
-Orchard 引入了一个名为**操作**的新概念：
+在某些情况下，例如 pool 之间的交易，外部观察者可能会看到金额。每个 pool 都有一个由同态 commitment 构成的价值余额，用于证明该 pool 中的总价值并防止伪造。请参阅[ZIP 209：禁止超出范围的链上价值池余额](https://zips.z.cash/zip-0209)。
 
-- 它们通过为一笔交易中的所有操作使用**单一锚点**，减少元数据泄露。  
-- 它们将（V4）Spend + Output 的字段合并为单个数值 commitment。  
-- 这使 Halo2 证明系统能够进行性能优化。
+## 选择钱包
 
-Daira 解释锚点位置（zcon3）：
+优先选择维护中的钱包，并在发送交易前查看交易会暴露哪些信息。[钱包](/wallets)页面上的钱包对比列出了哪些钱包仍在维护，以及哪些钱包支持最新的 pool。已停止维护的钱包无法跟进网络升级，不应再用于存入新资金。
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+## 延伸阅读
 
----
-
-## 价值平衡与隐私
-
-在某些情况下（例如跨 pool 交易），金额可能会对外部观察者可见。不过，`valueBalanceSapling` 和 `valueBalanceOrchard` 使用**同态 commitment**来证明屏蔽池中的 ZEC 总额，并防止伪造。
-
-阅读更多：[ZIP 209：禁止超出范围的链价值 pool 余额](https://zips.z.cash/zip-0209)
-
----
-
-## 预览交易 [transaction] 会揭示什么
-
-在撰写本主题时，当时的 ECC 团队（现为 ZODL，即 Zcash 开放开发实验室，其 Zashi 钱包现为 Zodl）计划推出新的 `zcashd` RPC 方法，让用户能够预览提议的交易，并根据其隐私特征接受或拒绝该交易。实际上，`zcashd` 在 [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html) 上新增了一个 `privacyPolicy` 参数，该参数会拒绝任何披露的信息超过策略允许范围的发送操作（默认值为 `FullPrivacy`）。`zcashd` 本身于 2026 年 7 月 18 日达到其 [生命周期终止](https://zcash.github.io/zcash/user/end-of-life.html)，且不再运行。
-
-其替代钱包[wallet] [Zallet](https://github.com/zcash/zallet)（测试版）保留了相同的策略值。其 [RPC 参考文档](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md)还描述了`pczt_create`，它会构建一笔交易[transaction]并报告所需的最低隐私[privacy]策略；以及`pczt_sign`，它仅在调用方确认该策略后才签名。这些内容共同提供了该讨论串所述的“先预览、后接受”流程。
-
----
-
-## 推荐
-
-此主题最初指向 **YWallet**，用于查看你点击发送前显示的交易计划。YWallet 已不再维护，也不会为 Ironwood 更新，因此它无法再跟随链。请改为从 [钱包](https://zechub.wiki/wallets)页面选择一个仍在维护的钱包，并优先选择会在交易发出前告知你交易将披露什么信息的钱包。
-
-关于交易隐私的精彩文章：https://medium.com/@hanh.huynh/
-
----
-
-**原始主题作者：ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*本页面根据原始 Zero to Zero Knowledge 主题为 ZecHub wiki 编写。*
+- [统一地址](/zcash-tech/unified-addresses)
+- [屏蔽池](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)：完整系列

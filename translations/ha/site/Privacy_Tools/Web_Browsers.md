@@ -1,31 +1,41 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Web_Browsers.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 
-# Masu Binciken Yanar Gizo
 
-1. **Brave:** Ɗaya daga cikin fitattun kuma mafi aminci masu binciken yanar gizo a kasuwa a yau. Yana toshe tallace-tallace da masu bin diddigi da ke tauye sirrin kuɗi. Yana kuma toshe ajiyar bayanai na ɓangare na uku. 
+# Burauzoyin yanar gizo [web browsers]
 
-2. **Mullvad:** Mai binciken yanar gizo da aka ƙera domin kare sirrin kuɗi, tare da haɗin gwiwar Mullvad VPN da Tor Project. An ƙera shi ne don rage bin diddigi da ƙirƙirar hoton na'ura ta musamman.
+Burauzarku [browser] tana ganin duk abin da kuke yi a intanet, kuma ita ce hanya mafi sauƙi da shafuka ke amfani da ita don bibiyar ku. Wannan shafi yana kwatanta burauzoyi 3 da aka tsara don kare sirrin kudi [privacy], ya lissafo abubuwan da za ku duba lokacin zaɓar ɗaya, kuma ya bayyana inda Zcash ya dace.
 
-3. **Tor:** Wannan mai binciken yanar gizo yana toshe plugins kamar Flash, RealPlayer, QuickTime, da sauransu: Ana iya sarrafa su har su bayyana adireshin IP ɗin ku. Ba mu ba da shawarar shigar da ƙarin add-ons ko plugins a cikin Tor Browser ba.
+## Kwatanta zaɓuɓɓuka 3
 
+| Burauza | Mafi dacewa da | Abin da take yi |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Amfanin yau da kullum | Tana toshe tallace-tallace da masu bibiyar masu kutse ga sirrin kudi, da kuma ajiyar bayanai ta ɓangare na uku. Tana da wallet na crypto a ciki wanda ke goyon bayan Zcash. |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Rage bibiyawa da gane na'ura | Mullvad VPN ne ya ƙera ta tare da Tor Project. Tana amfani da tsarin hana gane na'ura na Tor Browser, amma ba ta amfani da hanyar sadarwar Tor, don haka an tsara ta ne don amfani tare da VPN. |
+| [Tor Browser](https://www.torproject.org/download/) | Rashin bayyana suna | Tana aika zirga-zirgar bayananku ta hanyar sadarwar Tor, wadda ke ɓoye adireshin IP ɗinku daga shafukan da kuke ziyarta. |
 
-## Waɗanne Abubuwa Ne Ya Kamata A Yi La'akari Da Su Kan Tsaro Yayin Zaɓen Mai Binciken Yanar Gizo?
+A kan Tor Browser, kada ku girka ƙarin ƙari ko plugins. Suna iya canza yadda burauzarku ke bayyana ga shafi, wanda hakan zai sauƙaƙa a ware ku daga sauran mutane, kuma wasu na iya fallasa ainihin adireshin IP ɗinku. Don ƙarin bayani game da Tor, duba [Tor da I2P](/privacy-tools/tor-and-i2p). A waya, burauzar tana zuwa tare da tsarin aiki; duba [GrapheneOS](/privacy-tools/grapheneos).
 
-Yayin zaɓen mai binciken yanar gizo, akwai wasu abubuwa da ya kamata ku tuna: Ana yawan gano raunin tsaro da hanyoyin amfani da su. Ana iya gano wasu masu binciken yanar gizo ta wata hanya, amma akwai waɗanda ke ba masu amfani damar bincika ba tare da an san su ba — misali, mai binciken [Tor](https://download.torproject.org/). 
+## Abubuwan da za a nema a burauza
 
-**Ƙirƙirar hoton na'ura ta musamman (Fingerprinting)**: Idan kuna son kiyaye bayanai kamar manhajojin da aka girka a na'urarku, tsarin kayan aikin na'urar, da sauransu a sirrance, ku nemi mai binciken yanar gizo mai fasalin jure ƙirƙirar hoton na'ura ta musamman. 
+- **Juriya ga gane na'ura.** Shafuka na iya gane ku daga manhajarku, kayan aikin kwamfutarku da saitunanku. Ku fi son burauzar da ke sa masu amfani su yi kama da juna ko kuma ta takaita abin da shafuka za su iya karantawa.
+- **HTTPS a ko'ina.** HTTPS tana ɓoye haɗin, don haka mutanen da ke kan hanyar sadarwa ba za su iya karanta bayanan ko ganin shafuka ko cookies da kuke amfani da su ba. Ku zaɓi burauzar da za ta iya tilasta amfani da HTTPS kuma ta gargaɗe ku idan shafi ba ya goyon bayanta.
+- **Toshe masu bibiyawa da cookies.** Shafuka da yawa suna ɗauke da ɓoyayyun masu bibiyawa na ɓangare na uku waɗanda ke karantawa da rubuta cookies don bibiyar ku a shafuka daban-daban. Ku zaɓi burauzar da ke toshe su.
+- **Kariya daga bibiyawa tsakanin shafuka.** Idan kuka danna mahaɗi, wasu fasalolin burauza na iya sanar da shafi na biyu inda kuka fito. Ku zaɓi burauzar da ke hana shafuka raba bayanan bibiyawa ta wannan hanya.
+- **Kari a hankali.** Ƙarin burauza na iya buɗe ƙofofin matsalolin tsaro. Ku girka su daga amintaccen tushe kawai, kuma ku rage yawansu.
+- **Sabuntawa.** Ana gano raunin tsaro a burauzoyi akai-akai, don haka ku tabbatar burauzarku tana sabuntacce.
 
-**Gwajin HTTPS (HTTPS Test)**: Wani batun tsaro da ya kamata ku duba yayin zaɓen mai binciken yanar gizo shi ne tsarin gwajin HTTPS, wanda ke taimakawa wajen ɓoye haɗin yanar gizo kuma yana ɓoye cookies, URLs da sauran nau'ikan bayanan sirri. Ta HTTPS, ana ɓoye haɗin, kuma babu wani ɓangare na uku a kan hanyar sadarwa da zai iya karanta bayanan da ake aikawa tsakanin sabar da mai binciken yanar gizon ku. 
+## Brave da Zcash
 
-**Kariya Daga Cookies Masu Bin Diddigi (Tracking Cookie Protection)**: Haka kuma, yawancin shafukan yanar gizo suna da ɓoyayyun masu bin diddigi na ɓangare na uku; waɗannan masu bin diddigi suna karantawa da rubuta cookies a cikin mai binciken yanar gizon ku. Waɗannan cookies na iya haifar da barazanar cutarwa domin ana iya amfani da su wajen bin diddigin yadda kuke bincika shafuka daban-daban; don hana wannan, ku zaɓi mai binciken yanar gizo da ke toshe cookies marasa sani.
+Brave Wallet wallet ne da aka gina a cikin burauzar Brave, kuma yana goyon bayan Zcash mai kariya ta sirri. A cewar Brave, [sanarwar](https://brave.com/blog/shielded-zcash/) ta ce an fara samun mu'amalar kudi masu kariya ta sirri a kwamfutocin tebur a watan Afrilu 2025 tare da sigar 1.77, kuma an sanar da cewa Android da iOS za su zo daga baya. Brave Wallet kuma yana goyon bayan swap tsakanin blockchain daban-daban da suka haɗa da Zcash ta hanyar NEAR Intents.
 
-**Gwajin Kewaya Shafuka (Navigation Test)**: Yayin da kuke kewaya daga wani shafin yanar gizo zuwa wani, za ku ci karo da hanyoyin haɗi da yawa (wasu na cikin shafin ne, wasu kuma suna kaiwa zuwa wani gidan yanar gizo). Idan kuka danna waɗannan hanyoyin haɗi, wasu APIs na mai binciken yanar gizo suna ba shafin farko damar sadarwa da shafi na biyu. Don magance wannan, ku zaɓi mai binciken yanar gizo da ke hana shafukan yanar gizo raba bayanan bin diddigi idan kuka danna hanyar haɗi. Idan kun zaɓi mai binciken da kuke ganin ya dace da buƙatunku, ku tabbatar yana da ingantattun fasalolin kare sirrin kuɗi da muhimman fasaloli kamar ginannun masu toshe tallace-tallace da makamantansu. Ƙari ga haka, da yawa daga cikin waɗannan masu binciken yanar gizo suna tallafa wa extensions da add-ons, kuma wani lokaci waɗannan extensions na iya haifar da haɗarin tsaro. Ku tabbatar koyaushe kuna girka su daga amintaccen tsarin rarrabawa ko tushe amintattu.
- 
-## Haɗin Wallet Na Mai Binciken Brave Zcash
+Masu amfani sun bayar da rahoton wasu ƙuntatawa a Zcash Community Forum a watan Agusta 2025, kuma mai yiwuwa sun canza tun daga lokacin: dawo da wallet daga jumlolin dawowa da wallet [seed phrase] ya dawo da kuɗin bayyane ga jama'a [transparent] kawai, an ba da damar amfani da asusu guda ɗaya mai kariya ta sirri, kuma ba zai yiwu a aika daga asusu mai kariya ta sirri zuwa adireshin karbar kudi na bayyane ga jama'a ba ([rubutun dandalin tattaunawa](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). Ku karanta jagorar [Brave Wallet](/guides/brave-wallet-guide) kuma ku bincika halin da ake ciki yanzu kafin ku ajiye kuɗi a wurin.
 
-Mai binciken yanar gizo na Brave yana shimfiɗa hanya ga tsarin web3. Ta yaya? Yanzu ana iya amfani da fiye da yankunan intanet masu zaman kansu miliyan 2 wajen nuna shafukan yanar gizo masu rarraba iko. Tare da ingantattun fasalolin tsaro na masu binciken Brave, mutane za su iya bincika intanet ba tare da an bi diddiginsu ba. Brave da Zcash suna haɗa kai don kawo sabbin kayan aikin kare sirri ga tsarin Web3. Don samun ƙarin fa'ida, Brave zai haɗu cikin sauƙi da tsarin Zcash ta wallet ɗin crypto da ke cikin Brave, domin sauya mu'amalar kuɗi ta crypto. Wannan haɗin zai ba masu amfani damar adanawa, aikawa da karɓar ZEC cikin aminci da sauƙi, tare da sauran kuɗaɗen crypto. Haɗin gwiwar mai binciken yanar gizo na Brave da Zcash zai sauya yadda ake gudanar da harkokin, domin masu amfani za su fi samun iko kan ayyukansu na Web3. 
+## Shafuka masu alaƙa
 
-Wani abin sha'awa game da haɗin Brave browser da Zcash shi ne fasalin aika saƙonni cikin sirri kuma ta hanyar rarraba iko; Brave, ECC, da tawagar Filecoin Foundation suna shimfiɗa hanya ga fasali mai kare sirri a cikin Brave browser. Wannan haɗin gwiwa na da nufin samar da saƙonni na sirri da aika fayilolin bidiyo da sauti ta hanyar tsarin Zcash. A nan, Interplanetary File System (IPFS) zai taka muhimmiyar rawa wajen samar da damar ajiyar bayanai cikin aminci ga bayanan da aka rufaffa.
+- [Tor da I2P](/privacy-tools/tor-and-i2p)
+- [VPN da dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Manhajojin aika saƙonni masu tsaro](/privacy-tools/secure-messengers)

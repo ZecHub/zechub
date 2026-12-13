@@ -1,45 +1,38 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Zcash_Community_Grants.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Zcash Community Grants
 
-# <img src="/content-images/ZCG-Circle-Logo-10-f41b8229ca.webp" alt="Alt Text" width="50"/>  Zcash Community Grants
+**Zcash Community Grants (ZCG)** naa ga na dɔwɔƒe siwo le woawo ŋutɔ ŋu, eye wòle dɔwɔwɔ dzɔdzɔe kple dɔ bubuwo ŋu ɖe ameha ƒe nyonyo ta le Zcash ecosystem la me. Ame 5 ƒe komiti la me ɖɔa nuŋɔŋlɔwo eye wòɖoa ta be nu ka ŋu wòana ga. ZCG le Electric Coin Company ŋu, fifia nye [ZODL](/zcash-organizations/zodl), eye wòle [Zcash Foundation](/zcash-organizations/zcash-foundation) ŋu hã.
 
-## Dɔwɔwɔ ƒe Taɖodzi
+<OrgLinks items='[{"label": "Website", "href": "https://zcashcommunitygrants.org/"}, {"label": "Committee", "href": "https://zcashcommunitygrants.org/committee/"}, {"label": "Funded projects", "href": "https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745"}]' />
 
-Zcash Community Grants ƒe ɣeyiɣi sia ƒea ga ƒe kpekpeɖeŋu na timu siwo wɔnɔ ɖokuiwoe le ge ɖe Zcash ƒe nɔnɔme me, be woawɔ ŋgɔyiyi gã si ayi edzi (alo dɔ bubu) na Zcash ƒe nɔnɔme ƒe amewo katã ƒe nyui.
+## Le kpɔɖeŋu me
 
-## Ame Kple Timuwo
+| | |
+|---|---|
+| **Ame si ɖoa ta** | Ame 5 ƒe komiti |
+| **Ame siwo tia wo** | ZCAP ɖoɖo si Zcash Foundation ƒoa ƒu |
+| **Gakpeɖeŋu** | Gaɖoɖowo ƒuƒoƒe [block] ƒe fetu ƒe 8% le [ZIP 1016](https://zips.z.cash/zip-1016) nu, va se ɖe Zcash ƒe fetu ƒe afãmama [halving] etɔ̃lia |
+| **Ame si le ga la wɔwɔ me** | [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation), si naa ga ƒe kpekpeɖeŋu eye wòtsɔa gaɖoɖoawo wɔa dɔ |
+| **Nuŋɔŋlɔwo** | GitHub dɔwɔɖi, kple nuŋɔŋlɔ ɖeka le Zcash Community Forum |
 
-Komiti a de dzikpɔna Zcash Community Grants, eye fifia ame atɔ̃e le eme. Hamea kpɔna eye wòɖea asi ɖe ga ƒe kpekpeɖeŋu [grant] ƒe biabiawo ŋu tso etɔ̃lawo ƒe timuwo gbɔ, siwo di be woatu nu ɖe Zcash ƒe protocol dzi. Nya bubu le [Team](https://zcashcommunitygrants.org/committee/) ŋu.
+## Ale si wòwɔna
 
-Dɔ yeyewo si ZCG da asi ɖe enu la enye Zcash Shielded Assets (ZSA), si QEDIT ƒe timu kplɔna. Woele DeFi tsɔm vɛ na ZEC kple Zcash, to fexexe [payment] ƒe protocol yeye si kplɔ nɔnɔme bubuwo ɖe Zcash ƒe mainnet ŋu dzi.
+- **Ga ƒe kpekpeɖeŋu.** Ga ƒe kpekpeɖeŋu ƒe 8% ƒe dzidzime la dze egɔme le NU6.1 (ZIP 1016) ƒe ga ƒe kpekpeɖeŋu ɖoɖo me, esi tsã [ZIP 1015](https://zips.z.cash/zip-1015) ƒe dzidzime la nu va yi. Eya li va se ɖe fetu ƒe afãmama [halving] etɔ̃lia, le gaɖoɖowo ƒuƒoƒe [block] 4,406,400, le gaɖoɖowo ƒe ɣeyiɣi si le fifia nu, eye wòanɔ Novemba 2028 ƒe ɣeyiɣi me. Ne womeɖo ZIP yeye aɖe ɖe eƒe te o la, ga ƒe kpekpeɖeŋu ma nu awu.
+- **Asikplɔ-dzralá.** FPF xɔa ga la eye wòdzraa eŋu abe ga dzraɖoɖe si wɔ ɖoɖo kɔkɔe ene. Megblɔ be FPF ƒe dziɖuɖoƒe nàɖe mɔ na kɔmiti la ƒe ga ƒe kpekpeɖeŋu ƒe ɖoɖoɖo o, gake FPF ate ŋu aɖe asi le ɖoɖo aɖe si atsi Cayman ƒe sewo alo eƒe nyatakakawo ƒe nyaŋuɖoɖo dɔwo gbɔ.
+- **Kɔmiti.** Wotia kɔmiti la ƒe amewo to ZCAP, si nye Zcash Foundation ƒe ame ƒe susu ƒoƒo ƒe ɖoɖo me. Woɖo ɖe nya me le forum dzi be woatia asitsã aɖewo to gaŋudɔlawo ƒe ɖoɖo me, gake womede nye ɖoɖo sia dzi haɖe o.
+- **Nyatakakawo ƒe ɖeɖe fia.** ZCG kple FPF ɖe ɖoɖowo ƒuƒopé [dashboard], kɔmiti ƒe haƒoƒo ƒe nyaŋlɔɖiwo kple nyagblɔɖiwo fia. Kpɔ [dɔwɔwɔ siwo xɔ ga ƒe kpekpeɖeŋu ƒe list](https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745) be nànya dɔwɔwɔ siwo wode dzi.
 
-Zcash Media ƒe documentary kpui a fia Zcash amegãwo abe Edward Snowden, Zooko kple Deirdre Connolly ene, eye eƒe taɖodzi nye be wòawɔ video siwo sɔ na ɣeyiɣi, wɔnɔa dzidzɔ, eye wonoa nu, be amewo katã nakpɔ wo.
+## Gaɖoɖo ŋu nya ƒe nyaɖiɖi
 
-Asikplɔwo dzra mɔ ƒe kpekpeɖeŋu na Ledger be wòakpe ɖe Sapling ƒe ɣaɣla [shielded] gaɖoɖowo [transaction] katã ŋu, eye esia na wòte ŋu dzra Zcash ɖe ɣaɣla kple dedie me. Zondax ƒe Timu wɔ esia.
+Le 2026 ƒe October me la, ZCG ƒe gaɖoɖo si wòtsɔa naa le ɖoɖo me la ƒe ŋgɔgɔme va zu nya si wòdo go ɖe ameha dome.
 
-Ɖoɖo bɔbɔe si wòate ŋu awɔ ɣaɣla fexexe kple Point-of-sale system na xɔme siwo le mɔdzi, kple SDK, nye dɔ si ZGo le wɔm.
+- **October 26.** Zcash ƒe co-founder Sean Bowe ɖo nyaɖiɖi si wòkpɔ be wòadzra gaɖoɖo si wòtsɔa naa ZCG ƒe 8% sia nu, eye woatsɔe na [Network Sustainability Mechanism](https://shieldedlabs.net/nsm/) le gaʋuʋu la ƒe akpa si susɔ la me, esi womaɖe ZEC ƒe supply ŋu o. ZCG alé asi ɖe nunɔamesi siwo wòle si me, agatsɔ ga ƒe kpekpeɖeŋuwo ɖe ta, eye wòatsɔ eƒe adzɔgbeɖeɖe siwo wòle ŋu wɔ dɔ. 12% Coinholder-Controlled Fund la masɔ gbɔ o. Nyaɖiɖi sia mele NU7 mɔ̃ ƒe sewo trɔtrɔ me o, eye wòhia be woawɔ mɔ̃ ƒe sewo trɔtrɔ yeye le etsɔme hafi wòate ŋu awɔ dɔ.
+- **Gadzraɖoƒe ƒe lolome.** Bowe gblɔ be ZCG le ga kpekpeɖeŋu "si wu $125M" si. Eƒe nyaɖiɖi la ŋlɔ 91,452.98 ZEC kple USD 8.8 million ɖe asi, le ga si wòɖo ɖe dɔla me, eye ga ƒe kpekpeɖeŋu ƒe gbɔgblɔɖi si wòle ŋu nye USD 2.4 million. ZEC ƒe dɔla ƒe asixɔxɔ trɔna le eƒe asixɔxɔ nu.
+- **ZCG ƒe nyaɖiɖi ŋutɔ.** Le October 29 ƒe ŋkekewo me la, ZCG ɖo nya be wòatsɔ eƒe ZEC siwo le 91,500 gbɔ la dome 36,200 ɖe NSM me, eye wòaxɔ ga si sue wu le gaʋuʋu si wòle be wòaxɔ hafi fetu ƒe afãmama la va. Le nyagblɔɖi vɔ̃wo megbe la, ZCG gblɔ be wòɖo ta be yewomagatsɔ nyaɖiɖi sia adze ŋgɔ o.
+- **Nya bubuwo.** Sean Bowe kple Zooko ƒe nyaɖiɖi si woawɔ teƒe ɖeka hã dze ŋgɔ ɖe nya me: wòadzra ZCG ƒe 8% la nu, atsɔe ɖe ga dzraɖoƒe si woaɖe ɖe teƒe eye wòanɔ eme ɖe ŋgɔgɔme ƒe dɔwɔwɔ kple se ƒe akɔnta ta, eye ZCG ana 50,000 ZEC na nukula [miner] ƒe ga dzraɖoɖo.
 
-Global Ambassador ƒe ɣeyiɣi kpena ɖe Zcash ŋu be wòanɔ teƒe geɖe le dukɔwo me kple hamea ƒe nudzɔdzɔwo siwo wɔna ɖe amewo ŋkume le xexeame katã.
+Zcash mele ɖoɖonu dzi [on-chain] ƒe ɖoɖo aɖe si wòwɔna le eme o. Gaʋuʋu la ƒe trɔtrɔwo zɔna le ZIP ɖoɖo nu, eye gaƒe dzikpɔlawo ƒe nuŋlɔɖo kple ameha ƒe nyatakaka nye kpɔɖeŋu siwo ɖea afia nu. Kpɔ [Gakpeɖeŋu kple Dziɖuɖu ƒe Nyaɖeɖe](/zcash-community/zcash-governance) kple [Gakpeɖeŋu si le ɣaɣla me ƒe Gaƒe Dzikpɔla ƒe ɖoɖo](/zcash-tech/shielded-coinholder-voting). Elabena nyaɖiɖi sia trɔna, kpɔ forum la kple ZIPs repository la be nànya teƒe si wòle.
 
-Zcash Grants Committee kpɔ dɔ bubu geɖe hã, kpɔ [Nɔnɔme blibo, si wowɔ yeyee, ƒe xexlẽ](https://docs.google.com/spreadsheets/d/1FQ28rDCyRW0TiNxrm3rgD8ai2KGUsXAjPieQmI1kKKg/edit?gid=135980745#gid=135980745) na dɔ siwo woɖo ɖe edzi.
-
-## Hame ƒe Nɔnɔme
-
-Zcash Community Grants nye hame si le ɖokui me tso Electric Coin Company kple Zcash Foundation gbɔ.
-
-## Ga ƒe Kpekpeɖeŋu
-
-Zcash Community Grants xɔ gaɖoɖowo ƒuƒoƒe [block] ƒe kpekpe ƒe 8%, le ŋkɔɖi ƒe mɔnu si NU6.1 de le [ZIP 1016](https://zips.z.cash/zip-1016) me la nu. Tɔsisi sia dze egɔme esi [ZIP 1015](https://zips.z.cash/zip-1015) ƒe tɔsisi si nɔ anyi kpɔ la wu, eye wòayi yi Zcash ƒe fetu ƒe afãmama [halving] evelia le gaɖoɖowo ƒuƒoƒe 4,406,400 me, le gaɖoɖowo ƒuƒoƒe ƒe teƒeƒo si le egbea nu. ZCG zã ga siawo be wòakpe ɖe habɔbɔwo siwo tsi tre ɖokuiwo ŋu le Zcash ƒe ecosystem me.
-
-## Nuɖoɖowo
-
-[Zcash ŋgɔyiyi kple dziɖuɖu governance](https://z.cash/zcash-development-and-governance/)
-
-
-
-
-## Aleke Nàɖo Ga Ƒe Kpekpeɖeŋu Ƒe Biabia Tso ZCG Dzi (GitHub + Hamea ƒe Forum)
+## Ale si nàbia ga ƒe kpekpeɖeŋu
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -52,45 +45,24 @@ Zcash Community Grants xɔ gaɖoɖowo ƒuƒoƒe [block] ƒe kpekpe ƒe 8%, le ŋ
   />
 </div>
 
+1. **Ðo nyaɖiɖi aɖe ŋu.** Tsɔ nyaɖiɖi la ƒe ŋkɔ kple ame si tsɔe ɖoɖo ƒe nyatakaka, kuxi la kple wò ŋuɖoɖo, nuŋlɔɖi siwo nàwɔ kple ɣeyiɣi kple ɖoɖo ƒe akpa siwo wòle, budget kple ga si nèbia, kple wò ŋuɖoɖo ƒe ŋusẽ kple afɔkuwo hã.
+2. **Ðo nyaɖiɖi la ɖe GitHub.** Ɖe dɔwɔɖi yeye aɖe le Zcash Community Grants repository la me eye zã ga ƒe kpekpeɖeŋu biaɖeɖe ƒe template. GitHub dɔwɔɖi la nye nyaɖiɖi la ƒe akɔnta si wòkɔ ɖe ŋu.
+3. **Ŋlɔe ɖe forum la dzi.** Wɔ thread aɖe le Zcash Community Grants category la me, eye tsɔ ŋkɔ si le dɔwɔɖi la dzi, nya kpui si ɖe nyaɖiɖi la ŋu kpɔ, kple link ɖe dɔwɔɖi la dzi.
+4. **Kpɔ ŋusẽ le ŋuɖoɖo la me.** Kpɔ dɔwɔɖi la kple thread la, eye ɖo biabia siwo tso komiti la kple ameha la gbɔ ŋu.
+5. **Eƒe nuwuwu.** Woɖo nyaɖiɖi siwo woxɔ la ɖe gaɖoɖo kple nyagblɔɖi dzi. Nyaɖiɖi si womexɔ o la ate ŋu atrɔ eye woaɖoeye ake.
 
-### Afɔ 1: Dzra Wò Ɖoɖo ɖe Eŋu
-Wɔ ɖoɖo klaro si me nu siawo le:
-- Dɔ la ƒe ŋkɔ kple ame si biaa la ƒe nyawo
-- Kuxi la ƒe nɔnɔme kple ɖoɖo si wòɖo be nàwɔ
-- Nu siwo woatsɔ ana, ɣeyiɣi ƒe ɖoɖo, kple afɔwo
-- Ga ƒe ɖoɖo kple ga ƒe kpekpeɖeŋu si wòbia
-- Nunya si sɔ kple afɔkuwo
+## Nyawo siwo sɔ kple esi
 
----
+- [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation): dzraa ZCG ga ƒe kpekpeɖeŋuwo ɖo eye wònaa wo
+- [Gaƒe Dzikpɔlawo ƒe Retroactive Ga ƒe Kpekpeɖeŋu](/zcash-organizations/coinholder-directed-retroactive-grants): gaƒe kpekpeɖeŋu ƒe 12% si le woawo ŋu, eye ZEC ƒe asinye lɔ̃ eŋu
+- [Gakpeɖeŋu kple Dziɖuɖu ƒe Nyaɖeɖe](/zcash-community/zcash-governance): ame ka na ga kple dziɖu Zcash
+- [Development Fund](/start-here/development-fund): ale si gaɖoɖowo ƒe fetuwo na ga le development ŋu dɔwɔwɔ
+- [Shielded Labs](/zcash-organizations/shielded-labs): wòwɔa dɔ le Network Sustainability Mechanism ŋu
 
-### Afɔ 2: Ɖo Biabia ɖe GitHub Dzi
-1. Yi ɖe **Zcash Community Grants GitHub repository** dzi
-2. Ʋu **Issues** tab la eye nàzi **New Issue** dzi
-3. Tia **grant application template** si sɔ
-4. Ɖo fiaƒe siwo katã wobia la eye nàɖo biabia la ɖa
+## Nuxɔxɔ ƒe ŋkɔɖeɖewo
 
-GitHub ƒe issue la nye **biabia ƒe nuŋɔŋlɔ si nye nyateƒe**.
-
----
-
-### Afɔ 3: Wɔ Hamea Ƒe Forum Ƒe Nunyaɖoɖo
-1. Yi ɖe **Zcash Community Forum** dzi
-2. Wɔ thread yeye le **Zcash Community Grants** ƒe ha me
-3. Zã tanya ma ke abe GitHub ƒe issue la ene
-4. Tsɔ nyadzɔdzɔ kpui aɖe kpe ɖe eŋu, eye nàtsɔ **kadodo yi GitHub ƒe issue la gbɔ** ade eme
-
----
-
-### Afɔ 4: Va De Asi Le Kpɔkpɔ Me
-- Lé ŋku ɖe GitHub ƒe issue kple forum ƒe thread ŋu
-- Ɖo ŋu na biabiawo kple nya siwo amewo gblɔ tso ZCG Committee kple hamea gbɔ
-
----
-
-### Afɔ 5: Nu Si Do Ɖe Emegbe
-- Ɖoɖo siwo woɖe asi ɖe enu la ayi ga ƒe kpekpeɖeŋu kple nyadzɔdzɔ ƒe afɔ me
-- Ɖoɖo siwo woɖe asi ɖe enu o la **ATE ŊU** woawɔ wo yeye eye woaɖo wo ɖa ake
-
----
-
-**Nudzɔdzɔ:** GitHub nye nuŋɔŋlɔ ƒe teƒe gɔ̃; forum la nye teƒe na amewo katã ƒe numedzodzro.
+- [ZIP 1016](https://zips.z.cash/zip-1016) kple [ZIP 1015](https://zips.z.cash/zip-1015)
+- [ZCG kple dziɖuɖu](https://forum.zcashcommunity.com/t/zcg-and-governance/53562), Zcash Habɔbɔ ƒe Ƒorum
+- [Zcash Dɔwɔƒe kpeɖeŋutɔ ɖo ɖe ŋu be woaɖe ga ƒe kpekpeɖeŋu ƒe kpekpeɖeŋu ɖa](https://theblock.co/news/ecosystems/2026-10-27-zcash-co-founder-proposes-ending-grants-subsidy-citing-125-million-treasury-431847), The Block, 27 Kele 2026
+- [Zcash Ga ƒe kpekpeɖeŋu ƒe komiti ɖe $46M ƒe ɖoɖo ɖe ŋgɔ](https://cointelegraph.com/news/zcash-grants-46m-proposal-governance-backlash), Cointelegraph, 30 Kele 2026
+- [Zcash Ga ƒe kpekpeɖeŋu ƒe komiti trɔ le ɖoɖo si wòle be yeatsɔ 98,000 ZEC](https://www.bankless.com/read/news/zcash-grants-committee-backs-down-on-plan-to-give-up-98-000-zec.md) la ŋu, Bankless, 4 Adeɛmekpɔ 2026

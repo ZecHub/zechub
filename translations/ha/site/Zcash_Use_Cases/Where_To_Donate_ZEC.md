@@ -5,121 +5,107 @@
   Mafari - minti 5
 </span>
 
-> An sake dubawa na ƙarshe: 27 ga Oktoba, 2026, a shafin gudummawa na kowace ƙungiya. Adiresoshi na canzawa, don haka wannan shafi yana haɗa da shafukan gudummawa maimakon kwafe adiresoshi. Koyaushe ku kwafi adireshin daga shafin ƙungiyar da kanta. Bayanin haraji ya bayyana abin da kowace ƙungiya ta faɗa game da kanta, ba shawarar haraji ba ce.
+> An sake dubawa ta ƙarshe: 27 ga Oktoba, 2026, a shafin bayar da gudummawa na kowace ƙungiya. Adireshoshi kan canza, saboda haka wannan shafi yana haɗa ku da shafukan bayar da gudummawa maimakon kwafe adireshoshi. Ku kwafi adireshin daga shafin ƙungiyar da kanta koyaushe. Bayanan haraji su ne abin da kowace ƙungiya ta faɗa game da kanta, ba shawarar haraji ba.
 
-## A taƙaice
+Ƙungiyoyi masu zaman kansu guda 9 sun wallafa adireshin ZEC, kuma 5 daga cikinsu suna amfani da adireshin Mai kariya ta sirri, don haka gudummawarku tana kasancewa a ɓoye a kan blockchain. Ƙungiyoyi masu zaman kansu guda 4 sanannu suna karɓar ZEC ne kawai a adireshin bayyane ga jama'a: EFF, Freedom of the Press Foundation, Tor Project da Internet Archive. Dandalin bayar da gudummawa kamar The Giving Block da Every.org suna karɓar ZEC don dubban ƙungiyoyin agaji, amma babu ɗayansu da ya ce yana tallafa wa ZEC masu kariya ta sirri. Idan kuna buƙatar takardar shaidar haraji, ku karanta bayanin kowace ƙungiya kafin bayar da gudummawa.
 
-- Ƙungiyoyin sa-kai guda 9 sun wallafa adireshin ZEC. Biyar daga cikinsu suna amfani da adireshin Mai kariya ta sirri, don haka gudummawarku tana kasancewa a ɓoye a kan blockchain
-- Ƙungiyoyin sa-kai 4 da aka sani suna karɓar ZEC ne kawai ta adireshin bayyane ga jama'a: EFF, Freedom of the Press Foundation, Tor Project da Internet Archive
-- Dandalan ba da gudummawa kamar The Giving Block da Every.org suna karɓar ZEC don dubban ƙungiyoyin agaji, amma babu ɗayansu da ya ce yana tallafa wa ZEC Mai kariya ta sirri
-- Idan kuna buƙatar rasitin haraji, ku duba bayanin kowace ƙungiya a ƙasa kafin ku bayar
+Idan kuna gudanar da ƙungiya mai zaman kanta kuma kuna son karɓar ZEC, ku duba [Karɓar Gudummawa Masu zaman kansu a Matsayin Ƙungiya Mai zaman kanta ta Amurka](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit).
 
-<br/>
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Mai kariya ta sirri ko bayyane ga jama'a: dalilin da ya sa hakan yake da muhimmanci
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ga wa aka yi wannan?
+Idan kuka aika ZEC daga wallet Mai kariya ta sirri zuwa adireshin **Mai kariya ta sirri**, adadin, mai aikawa da mai karɓa duk suna kasancewa a ɓoye.
 
-- Masu riƙe da ZEC da ke son ba da gudummawa ga abin da suka damu da shi
-- Masu bayar da gudummawa da ke son a ɓoye gudummawarsu
-- Duk wanda ke neman jerin ƙungiyoyin da zai tallafa wa da ZEC
+Idan kuka aika zuwa adireshin **bayyane ga jama'a**, gudummawar tana bayyana a kan blockchain: kowa na iya ganin adadin, lokacin da ta iso da kuma ma'aunin ƙungiyar. Sauran ayyukan wallet ɗinku mai kariya ta sirri suna kasancewa a ɓoye, amma gudummawar kanta a bayyane take ga jama'a. Ku duba [Tsarin Daidaita Kuɗin Shiga da Fita](/zcash-tech/the-turnstile) don sanin abin da ke bayyana ga jama'a idan ZEC ya fita daga pool mai kariya ta sirri.
 
-Idan kuna tafiyar da ƙungiyar sa-kai kuma kuna son karɓar ZEC, ku duba [Karɓar Gudummawa Masu Zaman Sirri a Matsayin Ƙungiyar Sa-kai ta Amurka](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit).
+Dukansu suna tallafa wa ƙungiyar. Mai kariya ta sirri kawai yana ɓoye gudummawar.
 
 <br/>
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Mai kariya ta sirri ko bayyane ga jama'a: dalilin muhimmancinsa
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ƙungiyoyin da ba na gwamnati ba da ke karɓar ZEC masu kariya ta sirri
 
-Idan kuka aika ZEC daga wallet mai kariya ta sirri zuwa adireshin **Mai kariya ta sirri**, adadin kuɗi, mai aikawa da mai karɓa duk suna kasancewa a ɓoye.
-
-Idan kuka aika zuwa adireshin **bayyane ga jama'a**, ana iya ganin gudummawar a sarkar tubalan: kowa zai iya ganin adadin kuɗi, lokacin da ta iso da ma'aunin kuɗin ƙungiyar. Sauran ayyukan wallet ɗinku mai kariya ta sirri suna nan a ɓoye, amma gudummawar kanta a bayyane take ga jama'a. Ku duba [Tsarin daidaita kuɗin shiga da fita](/zcash-tech/the-turnstile) don ganin abin da ke zama a bayyane ga jama'a idan ZEC ya fita daga pool mai kariya ta sirri.
-
-Duk zaɓuɓɓukan biyu suna tallafa wa ƙungiyar. Mai kariya ta sirri yana sa gudummawar ta kasance a ɓoye.
-
-<br/>
-
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ƙungiyoyin sa-kai da ke karɓar ZEC Mai kariya ta sirri
-
-| Ƙungiya | Ayyukanta | Shafin gudummawa | Adireshi | Bayani |
+| Ƙungiya | Abin da take yi | Shafin bayar da gudummawa | Adireshin | Bayanan kula |
 |---|---|---|---|---|
-| Zcash Foundation | Ƙungiyar sa-kai ta Amurka da ke gina muhimman abubuwan more rayuwa na Zcash kamar Zebra da FROST | [Fom ɗin gudummawa](https://www.jotform.com/form/251874383638065) | Mai kariya ta sirri (Unified) | Ta ce tana da matsayin 501(c)(3), kuma gudummawar ZEC za a iya cire ta daga haraji. Fom ɗin yana neman kwanan wata, adadi da ƙimar dalar Amurka idan kuna son rasiti |
-| Mothers Against Cruel Sentencing | Ƙungiyar Amurka da ke yaƙi da hukuncin ɗaurin kurkuku na rashin adalci | [Ba da gudummawa](https://mothersagainstcruelsentencing.org/donate/) | Mai kariya ta sirri (Unified) | Ta ce tana da matsayin 501(c)(3), kuma ana iya cire gudummawa daga haraji |
-| ZecHub | Cibiyar ilimantar da al'umma da ke kula da wannan wiki | [Ba da gudummawa](https://zechub.wiki/donation) | Mai kariya ta sirri (Unified) | Ba a bayyana matsayin haraji ba |
-| Open Privacy Research Society | Ƙungiyar sa-kai ta Kanada da ke da alhakin manhajar saƙonni mai zaman sirri ta Cwtch | [Ba da gudummawa](https://openprivacy.ca/donate/) | Mai kariya ta sirri (Sapling) | Ƙungiyar Kanada ce; ta ce ba za a iya cire gudummawa daga haraji ba. Adireshin Sapling ne, ba Unified ba |
-| Shielded Labs | Ƙungiyar Switzerland da gudummawa ke ɗaukar nauyinta, mai aiki kan yarjejeniyar Zcash | [Fom ɗin tuntuɓa](https://shieldedlabs.net/contact/) | Mai kariya ta sirri | Shafinta ba shi da adireshi, kuma tana roƙon masu bayar da gudummawa su tuntuɓe ta. An wallafa adiresoshi a [ɗandalin tattaunawa a 2023](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855); ku tabbatar da su kafin aikawa |
+| Zcash Foundation | Ƙungiya mai zaman kanta ta Amurka da ke gina ababen more rayuwa na Zcash kamar Zebra da FROST | [Fom ɗin bayar da gudummawa](https://www.jotform.com/form/251874383638065) | Mai kariya ta sirri (Unified) | Ta ce tana da matsayin 501(c)(3), kuma ana iya cire gudummawar ZEC daga haraji. Fom ɗin yana buƙatar kwanan wata, adadi da ƙimarta a dalar Amurka idan kuna son takardar shaidar |
+| Mothers Against Cruel Sentencing | Ƙungiyar Amurka da ke yaƙi da hukuncin ɗaurin kurkuku marar adalci | [Ba da gudummawa](https://mothersagainstcruelsentencing.org/donate/) | Mai kariya ta sirri (Unified) | Ta ce tana da matsayin 501(c)(3), kuma ana iya cire gudummawa daga haraji |
+| ZecHub | Cibiyar ilimantar da al'umma da ke bayan wannan wiki | [Ba da gudummawa](https://zechub.wiki/donation) | Mai kariya ta sirri (Unified) | Ba a bayyana matsayin haraji ba |
+| Open Privacy Research Society | Ƙungiya mai zaman kanta ta Kanada da ke bayan manhajar aika saƙonni mai zaman kanta ta Cwtch | [Ba da gudummawa](https://openprivacy.ca/donate/) | Mai kariya ta sirri (Sapling) | Ƙungiya ce ta Kanada; ta ce ba za a iya cire gudummawa daga haraji ba. Adireshin Sapling ne, ba Unified ba |
+| Shielded Labs | Ƙungiya ce ta Switzerland da ake tallafawa da gudummawa, tana aiki kan yarjejeniyar Zcash | [Fom ɗin tuntuɓa](https://shieldedlabs.net/contact/) | Mai kariya ta sirri | Babu adireshi a shafinta kuma tana roƙon masu son bayar da gudummawa su tuntuɓe ta. An wallafa adireshoshi a [dandalin tattaunawa a 2023](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855); ku tabbatar da su da ƙungiyar kafin aikawa |
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ƙungiyoyin sa-kai da ke karɓar ZEC bayyane ga jama'a kawai
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ƙungiyoyin da ba na gwamnati ba da ke karɓar ZEC na bayyane ga jama'a kawai
 
-| Ƙungiya | Ayyukanta | Shafin gudummawa | Bayani |
+| Ƙungiya | Abin da take yi | Shafin bayar da gudummawa | Bayanan kula |
 |---|---|---|---|
-| Electronic Frontier Foundation (EFF) | Ƙungiyar sa-kai ta Amurka mai kare 'yancin jama'a a fannin dijital | [Sauran hanyoyin bayarwa](https://www.eff.org/pages/other-ways-give-and-donor-support) (sashen gudummawar kuɗaɗen dijital) | Ta ce ba za ta iya bayar da takardar shaidar haraji, kyauta ko membobci kan gudummawar kuɗaɗen dijital ba |
-| Freedom of the Press Foundation | Ƙungiyar sa-kai ta Amurka mai kare 'yan jarida, mai kula da SecureDrop | [Kuɗaɗen dijital](https://freedom.press/donate/cryptocurrency/) | Ku tuntuɓe su kafin bayar da gudummawa idan kuna buƙatar rasitin haraji |
-| The Tor Project | Ƙungiyar sa-kai ta Amurka mai kula da Tor da Tor Browser | [Kuɗaɗen dijital](https://donate.torproject.org/cryptocurrency/) | Ta ce tana da matsayin 501(c)(3). Don samun rasiti, ku aika musu da bayanan mu'amalar kudin bayan bayarwa. Zaɓin BTCPay nata yana karɓar kuɗi a BTC, don haka ku yi amfani da adireshin ZEC |
-| Internet Archive | Laburaren dijital na ƙungiyar sa-kai ta Amurka, inda ake samun Wayback Machine | [Kuɗaɗen dijital](https://archive.org/donate/cryptocurrency/) | Babu umarnin samun rasiti a shafin kuɗaɗen dijital |
+| Electronic Frontier Foundation (EFF) | Ƙungiya mai zaman kanta ta Amurka da ke kare 'yancin jama'a a duniyar dijital | [Sauran hanyoyin bayar da gudummawa](https://www.eff.org/pages/other-ways-give-and-donor-support) (sashen gudummawar Cryptocoin) | Ta ce ba za ta iya bayar da takardar shaidar haraji, kyauta ko zama mamba kan gudummawar crypto ba |
+| Freedom of the Press Foundation | Ƙungiya mai zaman kanta ta Amurka da ke kare 'yan jarida, wadda ke bayan SecureDrop | [Cryptocurrency](https://freedom.press/donate/cryptocurrency/) | Ku tuntuɓe su kafin bayar da gudummawa idan kuna buƙatar takardar shaidar haraji |
+| The Tor Project | Ƙungiya mai zaman kanta ta Amurka da ke bayan Tor da Tor Browser | [Cryptocurrency](https://donate.torproject.org/cryptocurrency/) | Ta ce tana da matsayin 501(c)(3). Don samun takardar shaida, ku aika musu da bayanan mu'amalar kuɗin bayan bayar da gudummawa. Zaɓin BTCPay ɗinta yana karɓar BTC, saboda haka ku yi amfani da adireshin ZEC |
+| Internet Archive | Laburaren dijital na ƙungiya mai zaman kanta ta Amurka, inda Wayback Machine yake | [Cryptocurrency](https://archive.org/donate/cryptocurrency/) | Babu umarnin samun takardar shaida a shafin crypto |
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Dandalan ba da gudummawa
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Dandalin bayar da gudummawa
 
-Dandalan suna karɓar ZEC a madadin ƙungiyoyin agaji da yawa, yawanci su mayar da su daloli, sannan su aika muku da rasiti. Hanya ce mai sauƙi ta ba da ZEC ga ƙungiyar agaji da ba ta riƙe kuɗaɗen dijital da kanta. Babu ɗayansu da ya ce yana karɓar ZEC Mai kariya ta sirri, don haka ku yi tsammanin aikawa daga ko zuwa adireshin bayyane ga jama'a.
+Dandalin suna karɓar ZEC a madadin ƙungiyoyin agaji da yawa, yawanci suna canza shi zuwa daloli, sannan su aika muku da takardar shaida. Hanya ce mai sauƙi ta ba da ZEC ga ƙungiyar agaji da ba ta riƙe crypto da kanta. Babu ɗayansu da ya ce yana karɓar ZEC masu kariya ta sirri, saboda haka ku yi tsammanin aikawa daga ko zuwa adireshin bayyane ga jama'a.
 
 | Dandali | Menene shi | ZEC |
 |---|---|---|
-| [The Giving Block](https://thegivingblock.com/resources/cryptocurrency-we-accept/) | Sabis ɗin gudummawar kuɗaɗen dijital da ƙungiyoyin sa-kai da yawa na Amurka ke amfani da shi | An jera |
-| [Every.org](https://support.every.org/hc/en-us/articles/1500007829861-What-cryptocurrencies-coins-and-exchanges-does-Every-org-support) | Dandalin ba da gudummawa ga ƙungiyoyin agaji na Amurka | An jera |
-| [The Signatry](https://thesignatry.com/asset-giving/cryptocurrency/) | Asusun bayar da gudummawa na Kirista da masu ba da gudummawa ke ba da shawara a kansa | An ambace shi a shafin kuɗaɗen dijital; ku fara tambayar su |
+| [The Giving Block](https://thegivingblock.com/resources/cryptocurrency-we-accept/) | Sabis ɗin bayar da gudummawar crypto da ƙungiyoyin Amurka masu zaman kansu da yawa ke amfani da shi | An jera |
+| [Every.org](https://support.every.org/hc/en-us/articles/1500007829861-What-cryptocurrencies-coins-and-exchanges-does-Every-org-support) | Dandalin bayar da gudummawa ga ƙungiyoyin agaji na Amurka | An jera |
+| [The Signatry](https://thesignatry.com/asset-giving/cryptocurrency/) | Asusun bayar da gudummawa na Kirista da masu ba da gudummawa ke ba da shawara a kai | An ambace shi a shafin crypto ɗinsa; ku fara tambayarsu |
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Yadda za ku bayar
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Yadda ake bayar da gudummawa
 
-1. Ku zaɓi ƙungiya daga sama, sannan ku buɗe shafinta na gudummawa
+1. Ku zaɓi ƙungiya daga sama, sannan ku buɗe shafinta na bayar da gudummawa
 2. Ku kwafi adireshin ZEC daga wannan shafin, ba daga wannan wiki ko hoton allo ba
-3. Ku duba haruffa na farko da na ƙarshe bayan liƙawa
-4. Idan kuna son rasiti, ku saka imel ɗinku a cikin sakon sirri (Mai kariya ta sirri kawai) ko ku bi bayanin ƙungiyar da ke sama
+3. Ku duba haruffa kaɗan na farko da na ƙarshe bayan liƙa adireshin
+4. Idan kuna son takardar shaida, ku saka imel ɗinku a cikin sakon sirri (na masu kariya ta sirri kawai) ko ku bi bayanin ƙungiyar da ke sama
 5. Ku aika daga [wallet mai kariya ta sirri](/wallets)
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kurakurai da ya kamata a guje musu
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kurakuran da ya kamata a guje musu
 
 - Kwafe adireshi daga saƙon dandalin tattaunawa, kafofin sada zumunta ko tsohon hoton allo maimakon shafin ƙungiyar da kanta
-- Aikawa daga dandali na cinikin kudaden dijital, wanda zai iya danganta gudummawar da asusunku
-- Tsammanin samun rasitin haraji ba tare da fara duba bayanin ƙungiyar ba
+- Aikawa daga dandali na cinikin kudaden dijital, wanda zai iya haɗa gudummawar da asusunku
+- Tsammanin takardar shaidar haraji ba tare da fara duba bayanin ƙungiyar ba
 - Aikawa zuwa adireshin Sapling daga wallet da ba zai iya aikawa zuwa Sapling ba
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Sakamako
+## Ba da shawarar ƙungiya
 
-Za ku iya:
-- Samun abin da kuke son tallafawa da ke karɓar ZEC
-- Zaɓar hanyar Mai kariya ta sirri idan kuna son gudummawarku ta kasance a ɓoye
-- Sanin ko za ku sami rasiti kafin bayarwa
-
-Kun san wata ƙungiyar sa-kai da ke karɓar ZEC amma ba a jera ta ba? Ku ba da shawarar ƙara ta ta hanyar pull request, tare da haɗa shafinta na gudummawa.
+Kun san wata ƙungiya mai zaman kanta da ke karɓar ZEC amma ba a jera ta ba? Ku ba da shawarar ta ta hanyar buɗe pull request, tare da hanyar haɗi zuwa shafinta na bayar da gudummawa.
 
 <br/>
 
 ## Majiyoyi
 
-- [Zcash Dandalin Al'umma: Bayar da gudummawar agaji da Zcash](https://forum.zcashcommunity.com/t/charitable-giving-with-zcash/54075)
-- Shafin gudummawa na kowace ƙungiya, wanda aka haɗa a teburorin da ke sama, an duba shi a ranar 27 ga Oktoba, 2026
+- [Zcash Dandalin Al'umma: Ba da gudummawar agaji da Zcash](https://forum.zcashcommunity.com/t/charitable-giving-with-zcash/54075)
+- Shafin bayar da gudummawa na kowace ƙungiya, wanda aka haɗa a teburorin da ke sama kuma aka duba a ranar 27 ga Oktoba, 2026
 
 <br/>
 
 ## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Mai alaƙa
 
-- [Karɓar Gudummawa Masu Zaman Sirri a Matsayin Ƙungiyar Sa-kai ta Amurka](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit) - gudummawar iri ɗaya daga ɓangaren ƙungiyar agaji
-- [Karɓar Gudummawa Cikin Sirri](/zcash-use-cases/receive-donations-privately) - ga mutane da masu ƙirƙira
-- [Saƙonnin sirri](/using-zcash/memos) - ƙara saƙo ko imel ɗinku ga gudummawa mai kariya ta sirri
-- [Tsarin daidaita kuɗin shiga da fita](/zcash-tech/the-turnstile) - abin da ke zama a bayyane ga jama'a idan ZEC ya fita daga pool mai kariya ta sirri
+- [Karɓar Gudummawa Masu zaman kansu a Matsayin Ƙungiya Mai zaman kanta ta Amurka](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit) - gudummawar iri ɗaya ta fuskar ƙungiyar agajin
+- [Karɓar Gudummawa a Sirrance](/zcash-use-cases/receive-donations-privately) - ga mutane da masu ƙirƙira
+- [Sakon sirri](/using-zcash/memos) - ƙara rubutu ko imel ɗinku cikin gudummawa mai kariya ta sirri
+- [Tsarin Daidaita Kuɗin Shiga da Fita](/zcash-tech/the-turnstile) - abin da ke bayyana ga jama'a idan ZEC ya fita daga pool mai kariya ta sirri
 
 <br/>
 
+## Ci gaba
+
+**Mataki na 7 cikin 8**
+
+Kun san inda za ku bayar da gudummawa ZEC da yadda za ku ɓoye gudummawar.
+
 ## Mataki na gaba
 
-- [Karɓar Gudummawa Masu Zaman Sirri a Matsayin Ƙungiyar Sa-kai ta Amurka](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
+- [Saita Sirrin 'Yan Jarida](/zcash-use-cases/journalist-privacy-setup)
 
 <br/>
 

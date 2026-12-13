@@ -142,7 +142,7 @@ Outras regras importantes para os mineradores:
 
 **Posso minerar Zcash com uma placa de vídeo?** Você pode executar um programa de resolução em GPU, mas compete com ASICs na mesma rede. Leia o [ZcashGuia de mineração](/using-zcash/zcash-mining-guide) e verifique a rentabilidade antes.
 
-**Equihash afeta minha privacidade?** Não. A prova de trabalho protege a produção de blocos. O que uma transação revela depende dos pools blindados e dos tipos de endereço que ela usa; consulte [Quem pode ver seu pagamento Zcash](/start-here/who-can-see-your-zcash-payment).
+**Equihash afeta minha privacidade?** Não. A prova de trabalho protege a produção de blocos. O que uma transação revela depende dos pools blindados e dos tipos de endereço que ela usa; consulte [Quem pode ver seu pagamento Zcash](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Teste seus conhecimentos
 

@@ -1,21 +1,21 @@
 # Zero to Zero Knowledge
 
-关于私密数字现金 [private digital cash] 背后理念的简短系列。从头开始。
+这是一个简短系列，介绍私人数字现金背后的理念。从头开始阅读。
 
-| # | 主题 | 你将学到什么 |
+| # | 主题 | 你将了解 |
 |---|-------|---------------------|
-| 1 | [哈希函数 Hash Functions](/zero-to-zero-knowledge/hash-functions) | 任何输入都会变成固定输出。哈希必须具备的三项属性。 |
-| 2 | [恢复助记词 Recovery Seed Phrases](/zero-to-zero-knowledge/mnemonic-seed-phrases) | 一组单词如何变成保管你资金的密钥。 |
-| 3 | [Zcash 地址 Addresses](/zero-to-zero-knowledge/zcash-addresses) | 透明 [Transparent] 和屏蔽 [shielded] 交易，以及统一地址 [Unified Addresses]。 |
-| 4 | [可信执行环境 Trusted Execution Environments](/zero-to-zero-knowledge/tees) | 使计算保持私密的硬件，以及它的不足之处。 |
-| 5 | [Cryptonote](/zero-to-zero-knowledge/cryptonote) | Monero 背后的隐私 [privacy] 设计，以及它与 Zcash 的区别。 |
-| 6 | [Lelantus](/zero-to-zero-knowledge/lelantus) | Firo 背后的协议 [protocol]，以及它与 Zcash 的比较。 |
+| 1 | [哈希函数](/zero-to-zero-knowledge/hash-functions) [Hash Functions] | 任何输入都会变成固定长度的输出，以及哈希必须具备哪些特性。 |
+| 2 | [恢复助记词](/zero-to-zero-knowledge/mnemonic-seed-phrases) [Recovery Seed Phrases] | 一组单词如何转化为保管资金的密钥。 |
+| 3 | [Zcash 地址](/zero-to-zero-knowledge/zcash-addresses) | 透明和屏蔽交易，以及统一地址。 |
+| 4 | [可信执行环境](/zero-to-zero-knowledge/tees) [Trusted Execution Environments] | 如何利用硬件保护计算隐私，以及这种方式的局限。 |
+| 5 | [Cryptonote](/zero-to-zero-knowledge/cryptonote) | Monero背后的隐私设计，以及它与Zcash的区别。 |
+| 6 | [Lelantus](/zero-to-zero-knowledge/lelantus) | Firo背后的协议、它的后继协议 Spark，以及它们与Zcash的比较。 |
 
-## 原始帖子 [Original threads]
+## 原始推文串
 
-根据 X 上 Zero to Zero Knowledge 的帖子整理而成。
+汇编自 X 上的Zero to Zero Knowledge推文串。
 
-- [哈希函数](https://x.com/ZecHub/status/1621240109663227906)
+- [哈希函数](https://x.com/ZecHub/status/1621240109663227906) [Hash Functions]
 - [恢复助记词](https://x.com/ZecHub/status/1624125037945946145)
 - [Zcash 地址](https://x.com/ZecHub/status/1628498645627666432)
 - [可信执行环境](https://x.com/ZecHub/status/1633579659282587651)
