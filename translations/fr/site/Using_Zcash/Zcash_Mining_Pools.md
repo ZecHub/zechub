@@ -85,13 +85,13 @@ Chaque mineur envoie au pool de petites portions de travail accompli, appelées 
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Logo d’Antpool" width="200" height="100"/>
 </a>
 
-- Site web : [Antpool](https://v3.antpool.com/home)
+- Site web : [AntPool](https://v3.antpool.com/home)
 - Paiements privés : Non
 - Type de pool : paiement par share
 - Frais du pool : 3 %
@@ -161,6 +161,16 @@ Chaque mineur envoie au pool de petites portions de travail accompli, appelées 
 - Type de pool : paiement par les N dernières shares (PPLNS)
 - Frais du pool : 1 %
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Site web : [MineZec](https://minezec.org/)
+- Paiements protégés : répertorie les pools prenant en charge les paiements protégés, les adresses unifiées (u1) et les récompenses de coinbase protégées
+- Type de pool : annuaire de pools de minage / ressource éducative indépendante
+- Frais du pool : 0 % - 3 %
 
 ---
 
