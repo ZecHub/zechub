@@ -1,6 +1,6 @@
 # چنین گفت Zakura روی Akash (Regtest)
 
-استک **Thus Spoke Zakura v0.4.1** را روی Akash اجرا کنید: Zakura Regtest، lightwalletd و **داشبورد / HTTP API** کیف‌پول. کوین‌های آزمایشی هیچ ارزشی ندارند. ZEC شبکه اصلی را به اینجا ارسال نکنید.
+استک **Thus Spoke Zakura v0.4.1** را روی Akash اجرا کنید: Zakura Regtest‏، lightwalletd و **داشبورد / HTTP API** کیف‌پول. کوین‌های آزمایشی هیچ ارزشی ندارند. ZEC شبکه اصلی را به اینجا ارسال نکنید.
 
 قالب: [awesome-akash/thus-spoke-zakura](https://github.com/akash-network/awesome-akash/tree/master/thus-spoke-zakura)
 
@@ -20,7 +20,7 @@
 
 ### Akash چگونه پورت‌ها را منتشر می‌کند
 
-`port` / `as` در SDL پورت‌های **کانتینر** هستند. برنامه روی پورت **8080** (`THS_LISTEN`) گوش می‌دهد؛ lightwalletd روی **9067**؛ RPC Zakura روی **18232** و P2P روی **18233**. در داخل دیپلویمنت، سرویس‌ها از همین پورت‌ها استفاده می‌کنند (`http://zakura:18232`، `http://lightwalletd:9067`).
+`port` / `as` در SDL پورت‌های **کانتینر** هستند. برنامه روی پورت **8080** (`THS_LISTEN`) گوش می‌دهد؛ lightwalletd روی **9067**؛ RPC Zakura روی **18232** و P2P روی **18233**. در داخل دیپلویمنت، سرویس‌ها از همین پورت‌ها استفاده می‌کنند (`http://zakura:18232`‏، `http://lightwalletd:9067`).
 
 این‌ها پورت‌های IP عمومی ارائه‌دهنده **نیستند**.
 
@@ -28,12 +28,12 @@
 
 | سرویس | پورت شنود کانتینر | `as` در SDL | نحوه نمایش در lease |
 | --- | --- | --- | --- |
-| `app` (داشبورد + HTTP API) | 8080 | 80 (HTTP) | نام میزبان Ingress، اغلب روی 80/443 — **این URI را در مرورگر باز کنید** |
-| `lightwalletd` | 9067 | 9067 (TCP، سراسری) | `host:&lt;random-high-port&gt;` |
-| RPC `zakura` | 18232 | 18232 (TCP، سراسری) | `host:&lt;random-high-port&gt;` |
-| P2P `zakura` | 18233 | 18233 (TCP، سراسری) | `host:&lt;random-high-port&gt;` |
+| `app` (داشبورد + HTTP API) | 8080 | 80 (HTTP) | نام میزبان Ingress‏، اغلب روی 80/443 — **این URI را در مرورگر باز کنید** |
+| `lightwalletd` | 9067 | 9067 (TCP‏، سراسری) | `host:&lt;random-high-port&gt;` |
+| RPC `zakura` | 18232 | 18232 (TCP‏، سراسری) | `host:&lt;random-high-port&gt;` |
+| P2P `zakura` | 18233 | 18233 (TCP‏، سراسری) | `host:&lt;random-high-port&gt;` |
 
-پس از آماده شدن lease، بخش **Leases → URIs** مرجع معتبر است. برای داشبورد، URI **`app`** را باز کنید (همان رابط کاربری‌ای که `ths` به‌صورت محلی باز می‌کند). کلاینت‌های compact را به URI **lightwalletd** هدایت کنید (`THS_LIGHTWALLETD_TLS=false`). `:8080`، `:80` یا `:9067` را روی IP ارائه‌دهنده وارد نکنید، مگر اینکه یک lease با IP اختصاصی آن پورت‌ها را عمومی کرده باشد.
+پس از آماده شدن lease‏، بخش **Leases → URIs** مرجع معتبر است. برای داشبورد، URI **`app`** را باز کنید (همان رابط کاربری‌ای که `ths` به‌صورت محلی باز می‌کند). کلاینت‌های compact را به URI **lightwalletd** هدایت کنید (`THS_LIGHTWALLETD_TLS=false`). `:8080`‏، `:80` یا `:9067` را روی IP ارائه‌دهنده وارد نکنید، مگر اینکه یک lease با IP اختصاصی آن پورت‌ها را عمومی کرده باشد.
 
 **IPهای اختصاصی** (`endpoints` / `kind: ip`) یک گزینه اضافی پولی هستند و در این قالب **وجود ندارند**. آن‌ها می‌توانند یک IP عمومی و گاهی پورت `as` را ثابت کنند. اگر به آن نیاز ندارید، آن‌ها را غیرفعال بگذارید.
 

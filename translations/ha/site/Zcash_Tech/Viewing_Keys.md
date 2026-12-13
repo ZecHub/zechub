@@ -1,102 +1,101 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Viewing_Keys.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Viewing Keys
 
-Adireshoshin Mai kariya ta sirri [shielded] suna ba ku damar yin mu'amalar kudi tare da bayyana kaɗan gwargwadon iko a kan Zcash blockchain. To me ke faruwa idan *kuna* buƙatar nuna wa wani takamaiman ɓangare abin da kuke da shi, ko abin da kuka aika? Viewing key [viewing key] yana ba da damar karantawa ba tare da ba da ikon kashe kudi ba. Viewing keys sun riga sun wanzu don Sprout; Sapling ya ƙara wasu ƙwarewa, kamar gano lokacin da aka kashe Kimar kudi ta sirri [note] da aka karɓa. [ZIP 310](https://zips.z.cash/zip-0310) daftarin bayani ne da ke rubuta siffofin tsaron viewing keys na Sapling, ba sabuntawar da ta gabatar da viewing keys ba.
+Adireshoshin Mai kariya ta sirri (shielded) suna ba ku damar yin mu'amalar kudi yayin da kuke bayyana ɗan ƙaramin bayani gwargwadon iko a kan Zcash blockchain. To, me ke faruwa idan *kun* buƙaci nuna wa wani takamaiman ɓangare abin da kuke da shi, ko abin da kuka aika? Viewing key (maballin duba bayanai) yana ba da damar karanta bayanai ba tare da ba da ikon kashe kuɗi ba. Viewing keys sun riga sun kasance don Sprout; Sapling ya ƙara wasu fasaloli kamar gano lokacin da aka kashe Kimar kudi ta sirri da aka karɓa. [ZIP 310](https://zips.z.cash/zip-0310) daftarin bayani ne da ke rubuta halayen tsaro na viewing keys na Sapling, ba haɓakawar da ta kawo viewing keys ba.
 
-Viewing key kayan aiki ne na bayyana zababbun bayanai [selective disclosure]: ku zaɓi wanda zai ga me, kuma ba za ku taɓa miƙa ikon kashe kudi don yin hakan ba.
+Viewing key shi ne kayan aiki na bayyana zababbun bayanai: ku zaɓi wanda zai ga wane bayani, kuma ba za ku taɓa ba da ikon kashe kuɗi don yin hakan ba.
 
 ## A taƙaice
 
-Viewing key yana ba da damar **karantawa kawai** ga ayyukan adireshin karbar kudi ko asusun Zcash mai kariya ta sirri: duk wanda yake da shi zai iya ganin mu'amalar kudi masu shigowa (da masu fita, idan full viewing key ne), amma ba zai iya kashe kudi ba.
-
-- **Abin da yake:** Kayan aikin bayyana zababbun bayanai na rukunin masu kariya ta sirri, tare da ƙwarewar da ta bambanta bisa ga pool da nau'in maballin. [ZIP 310](https://zips.z.cash/zip-0310) ya rubuta abin da full viewing key na Sapling ke bayyanawa da kuma bayanan da aka tabbatar, waɗanda ba a tantance ba, waɗanda ba a fayyace ba ko waɗanda ba a bayyana ba.
-- **Abin da yake bayarwa:** Gano ajiya (`uivk…` incoming keys) ko cikakken ganin mu'amalar kudi masu shigowa da fita a asusu (`uview…` unified full viewing keys), da kuma tsoffin maballin Sapling `zxviews…`.
-- **Abin da ba ya bayarwa:** Ikon kashe kudi. Babu wani abu da mai riƙe da viewing key zai iya yi da zai motsa kudade.
-- **Inda yake aiki a yau:** Fitarwa/shigarwa a [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2+, `z_exportviewingkey` / `z_importviewingkey`) da asusun kallon-kawai a wallet kamar Zkool; duba shafin [Wallets](/using-zcash/wallets) don jadawalin tallafin yanzu.
-- **Ka'idar jagora:** Ku fi son maballin da ya fi takaita damar gani amma har yanzu yana amsa tambayar da ake yi, kuma ku tuna cewa ba za a iya janye maballin da aka raba ba — abin da za a iya yi kawai shi ne a bar shi ya tsufa ta hanyar matsar da kudaden.
+- Viewing key yana ba da damar **karatu kawai** ga asusun Mai kariya ta sirri. Mai riƙe da shi zai iya ganin ayyukan asusun amma ba zai taɓa iya kashe kuɗi ba.
+- Cikakken key (UFVK) yana nuna mu'amalar kudi masu shigowa da masu fita. Key mai shigowa (UIVK) yana nuna masu shigowa kawai.
+- Ba za a iya janye key ɗin da kuka raba ba. Ku raba key mafi ƙuntatawa da zai amsa tambayar.
+- Kuna iya fitarwa da shigo da keys ta amfani da [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2 ko sabo) da asusun da ake kallo kawai a wallets kamar Zkool. Duba [Wallets](/using-zcash/wallets) don ganin tallafin da ake da shi yanzu.
 
 ---
 
 ## Me ya sa ake amfani da viewing key?
 
-Rubutun Electric Coin Company kan wannan batu ya bayyana yanayin da aka fi fuskanta, kuma har yanzu su ne aka fi gani a yau:
+Rubutun Electric Coin Company game da wannan batu ya bayyana yanayin da aka fi fuskanta, kuma har yanzu su ne waɗanda aka fi gani a yau:
 
-- **Dandali na cinikin kudaden dijital yana sa ido kan ajiya.** Dandalin cinikin kudaden dijital yana loda incoming viewing key zuwa node mai gano mu'amala da ke fuskantar intanet, domin ya iya gano ajiya daga kwastomomi zuwa adireshin karbar kudi mai kariya ta sirri, yayin da maballin kashe kudi ke nan a na'urar kayan aiki da ba ta taɓa haɗuwa da hanyar sadarwa.
-- **Mai kula da kudade yana tabbatar da abin da yake riƙe.** Mai kula da kudade yana ba mai binciken lissafi full viewing key na kowane adireshin karbar kudi mai kariya ta sirri. Mai binciken lissafi zai iya duba ma'aunin kudaden da sake nazarin mu'amalar kudi da aka yi daga waɗannan adireshoshin da zuwa gare su, amma ba zai iya yin wani abu dabam ba.
-- **Binciken sahihancin abokin hulɗa.** Idan dandali na cinikin kudaden dijital yana buƙatar nazarin tarihin sirri na kwastoma a matsayin wani ɓangare na zurfafa binciken sahihanci, zai iya neman viewing key maimakon kudaden.
+- **Dandali na cinikin kudaden dijital yana sa ido kan kuɗaɗen ajiya.** Dandalin cinikin kudaden dijital yana ɗora incoming viewing key a kan node mai gano bayanai da ke fuskantar intanet, don ya iya lura da kuɗaɗen da kwastomomi suka aika zuwa adireshin Mai kariya ta sirri, yayin da maballin kashe kudi ke nan a kan na'urar ajiya da ba ta taɓa haɗuwa da hanyar sadarwa ba.
+- **Mai kula da kuɗi yana tabbatar da kadarorinsa.** Mai kula da kuɗi yana ba mai binciken lissafi full viewing key na kowane adireshin Mai kariya ta sirri. Mai binciken lissafi zai iya duba ma'aunin kuɗin da ke waɗannan adireshoshin da kuma bitar ayyukan da suka gabata zuwa da daga gare su, amma ba zai iya yin wani abu dabam ba.
+- **Binciken sahihancin abokin hulɗa.** Idan dandali na cinikin kudaden dijital yana buƙatar duba tarihin Mai kariya ta sirri na kwastoma a matsayin wani ɓangare na zurfafa binciken sahihanci, zai iya neman viewing key maimakon kuɗaɗen.
 
-## Abin da viewing key yake bayyanawa da wanda ba ya bayyanawa
+## Abin da viewing key yake bayyanawa da abin da ba ya bayyanawa
 
-Akwai nau'o'in maballai fiye da ɗaya, kuma bambancinsu ne ke ƙayyade yawan abin da kuke bayyanawa.
+Akwai nau'ikan keys fiye da ɗaya, kuma bambancinsu ne ke ƙayyade yawan bayanan da kuke bayarwa.
 
-| Maballi | Farko | Abin da yake bayarwa |
+| Key | Gabatarwa | Abin da yake bayarwa |
 |---|---|---|
-| Unified full viewing key (UFVK) | `uview…` | Yana ganin mu'amalar kudi masu shigowa **da** masu fita a kowane pool na asusun |
-| Unified incoming viewing key (UIVK) | `uivk…` | Yana ganin mu'amalar kudi masu shigowa kawai, a kowane pool na asusun |
-| Sapling extended full viewing key | `zxviews…` | Yana ganin ayyukan Sapling masu shigowa da fita na adireshoshin da ke ƙarƙashin maballin |
+| Unified full viewing key (UFVK) | `uview…` | Yana nuna mu'amalar kudi masu shigowa **da** masu fita a kowane pool na asusun |
+| Unified incoming viewing key (UIVK) | `uivk…` | Yana nuna mu'amalar kudi masu shigowa kawai, a kowane pool na asusun |
+| Sapling extended full viewing key | `zxviews…` | Yana nuna ayyukan Sapling masu shigowa da masu fita na adireshoshin da key ɗin ya shafa |
 
-Babu ɗaya daga cikin waɗannan da zai iya kashe kudi. Dukansu na dindindin ne ta fuskar da ta fi muhimmanci: ba za a iya janye maballin da kuka raba ba, sai dai a bar shi ya tsufa ta hanyar matsar da kudade zuwa asusun da ɗayan ɓangaren ba shi da maballan sa.
+Babu ɗaya daga cikin waɗannan da zai iya kashe kuɗi. Dukkansu na dindindin ne ta fuskar abin da ya fi muhimmanci: ba za a iya janye key ɗin da kuka raba ba; za a iya barinsa a baya ne kawai ta hanyar matsar da kuɗi zuwa asusun da ɗayan ɓangaren ba ya riƙe da keys ɗinsa.
 
-Akwai haɗarurrukan bayyana bayanai guda biyu da ya kamata ku sani kafin raba komai.
+Akwai wata matsalar bayyana bayanai da ya dace ku sani kafin ku raba komai.
 
-**Shigowa ba yana nufin takaitaccen gani ba.** Unified incoming viewing key yana aiki ga duk asusun, ba adireshin karbar kudi ɗaya da aka tambaye ku ba. Fitar da UIVK don adireshin karbar kudi guda na Sapling har yanzu yana ba da damar ganin mu'amalar kudi masu shigowa a kowane pool na asusun, don haka yana bayyana fiye da adireshin karbar kudi da ya ambata. Littafin [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) ya faɗi wannan a fili.
-
-**Adireshin karbar kudi da aka wallafa ya riga ya tona incoming viewing key ga abokin gaba na gaba.** [ZIP 326](https://zips.z.cash/zip-0326) ya lura cewa abokin gaba mai kwamfutar quantum zai iya dawo da incoming viewing key daga adireshin karbar kudi mai bambance-bambance da aka wallafa, kuma wannan abu ne mai yiwuwa ta hanyar da dawo da maballin alamar hana sake kudi ba zai yiwu ba. Wallafa adireshin karbar kudi ba ɗaya yake da wallafa viewing key a yau ba, amma abubuwan biyu suna ƙara kusantar juna idan aka yi la'akari da dogon lokaci.
+**Mai shigowa ba yana nufin iyakancewa ba ne.** Unified incoming viewing key yana aiki ne a kan dukkan asusun, ba adireshin guda ɗaya da aka tambaye ku a kansa ba. Fitar da UIVK don adireshin Sapling guda ɗaya har yanzu yana ba da damar ganin ayyukan da ke shigowa a dukkan pools na wannan asusun, don haka yana bayyana bayanai fiye da adireshin da aka ambata. [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) ya faɗi wannan a sarari.
 
 ## Viewing keys bayan Ironwood
 
-NU6.3 ya gabatar da shielded pool na Ironwood kuma ya mayar da pool na Orchard na kashe kudi kawai, don haka kudade suna ƙaura daga wannan zuwa wancan a kan lokaci. Duba [Ironwood](/zcash-tech/ironwood) da [The turnstile](/zcash-tech/the-turnstile) don cikakken bayani kan sabuntawar.
+NU6.3 ya kawo pool na Mai kariya ta sirri na Ironwood, kuma ya mai da pool na Orchard na kashe kuɗi kawai, don haka kuɗi suna ƙaura daga ɗaya zuwa ɗayan yayin da lokaci ke wucewa. Duba [Ironwood](/zcash-tech/ironwood) da [The turnstile](/zcash-tech/the-turnstile) don bayanin haɓakawar da kanta.
 
-**Viewing key da aka bayar kafin Ironwood zai ci gaba da aiki bayan ƙaurawar.** ZIP 326 ya fayyace cewa mai karɓa, da incoming viewing key ɗinsa, suna aiki a matakin *protocol* na Orchard, ba a matakin pool ba: incoming viewing key ɗin nan yana gwada warware ɓoyayyun bayanan note na pool ɗin Orchard da na pool ɗin Ironwood. Zallet yana aiwatar da hakan haka, yana bayyana notes na Ironwood a matsayin masu siffar Orchard kuma ana gwada warware su da viewing keys na asusun na Orchard a ƙarƙashin yankin rufaffen bayanai na note na Ironwood.
+**Viewing key da aka bayar kafin Ironwood yana ci gaba da aiki bayan ƙaurawar.** ZIP 326 ya fayyace cewa receiver da incoming viewing key ɗin da ya dace da shi suna aiki ne a kan *protocol* na Orchard, ba a kan pool ba: incoming viewing key iri ɗaya yana gwada warware ciphertexts na Kimar kudi ta sirri na pool na Orchard da na pool na Ironwood. Zallet yana aiwatar da hakan ta wannan hanya, yana bayyana Kimar kudi ta sirri na Ironwood a matsayin masu siffar Orchard, kuma ana gwada warware su da viewing keys na asusun na Orchard ƙarƙashin tsarin ɓoye bayanan Kimar kudi ta sirri na Ironwood.
 
-Abubuwa uku da ke biyo baya ga duk mai riƙe da maballi ko bayar da shi:
+Abubuwa 3 da hakan ke nufi ga duk mai riƙe da key ko bayar da shi:
 
-1. **Ma'aunin kudade yana motsawa tsakanin pools, kuma mai kallo yana ganin hakan.** [ZIP 318](https://zips.z.cash/zip-0318) ya fayyace ƙaura a matsayin jerin mu'amalar kudi ƙanana masu daidaito da gangan daga Orchard zuwa Ironwood, ana watsa su bisa jadawalin bazuwar, kowacce tana kashe note ɗaya ta Orchard kuma tana samar da fitarwa ɗaya ta Ironwood mai ƙimar da aka daidaita. Mai binciken lissafi da ke sa ido da viewing key yana ganin abin da ake riƙe yana sauyawa daga wani pool zuwa wani a matakai cikin makonni, ba a motsa su sau ɗaya tak ba. Wallet na iya sake gina yadda ƙaurawar take tafiya daga bayanan chain ta amfani da viewing keys ɗinsa.
-2. **Kowane matakin ƙaura yana bayyana ƙimar da yake motsawa.** Wannan na faruwa ne idan ana tsallakawa ta tsarin daidaita kudin shiga da fita, kuma shi ne ke sa a iya tantance ƙaurawar. Raba ma'aunin kudade zuwa ƙimomin da aka daidaita yana nufin babu mu'amalar kudi guda da ke bayyana dukan ma'aunin pool na Orchard.
-3. **Asusun da aka ƙirƙira bayan Ironwood na iya samo maballansa ta wata hanya dabam.** [ZIP 2005](https://zips.z.cash/zip-2005) yana ƙara alamar `use_qsk` don maballan da za a iya dawo da su ta quantum, kuma yana canza yadda ake samo maballan shigowa, fita da diversifier, don haka maballan `use_qsk = true` maballai ne mabambanta da gaske. ZIP 326 yana buƙatar alamar ta zama iri ɗaya a duk asusu kuma ya hana samar da maballan `use_qsk = true` kafin NU6.3 ya fara aiki a Mainnet. Saboda haka maballin da aka fitar daga asusun da ya wanzu kafin Ironwood maballin `use_qsk = false` ne, kuma ya dace da wannan asusun. Kada ku ɗauka cewa maballin da aka fitar daga wani asusu yana bayanin wani asusun.
+1. **Ma'aunin kuɗi yana motsawa tsakanin pools, kuma mai kallo yana ganin hakan.** [ZIP 318](https://zips.z.cash/zip-0318) ya fayyace ƙaura a matsayin jerin ƙananan mu'amalar kudi iri ɗaya da gangan daga Orchard zuwa Ironwood, waɗanda ake watsawa a jadawalin bazuwar, kowace tana kashe Kimar kudi ta sirri guda ɗaya ta Orchard kuma tana samar da fitarwa guda ɗaya ta Ironwood mai ƙayyadadden ƙimar kuɗi. Mai binciken lissafi da ke kallo da viewing key zai ga kadarori suna sauyawa daga wani pool zuwa wani a matakai tsawon lokaci, ba sauyi guda ɗaya ba. Wallet na iya sake gina ci gaban ƙaurarsa daga bayanan chain ta amfani da viewing keys ɗinsa.
+2. **Kowane matakin ƙaura yana bayyana ƙimar kuɗin da yake motsawa.** Wannan wajibi ne idan ana tsallaka tsarin daidaita kudin shiga da fita, kuma shi ne ke sa a iya bincika ƙaura. Raba ma'aunin kuɗin zuwa ƙayyadaddun ƙimomi yana nufin cewa babu mu'amalar kudi guda ɗaya da ke bayyana dukkan ma'aunin pool na Orchard.
+3. **Asusun da aka ƙirƙira bayan Ironwood na iya samar da keys ɗinsa ta wata hanya dabam.** [ZIP 2005](https://zips.z.cash/zip-2005) (Ironwood Quantum Recoverability) yana ƙara alamar `use_qsk` da ke sauya yadda ake samar da incoming, outgoing da diversifier keys, don haka keys na `use_qsk = true` ainihin keys ne dabam. Alamar ba ta ƙayyade ko ana iya dawo da Kimar kudi ta sirri ta note ta hanyar quantum ba: dukkan notes na pool na Ironwood ana iya dawo da su, amma na pool na Orchard ba haka ba ne. Wallet da ake maidowa daga seed bai san ƙimar ba, kuma dole ne ya gwada duka biyun. ZIP 326 ya buƙaci alamar ta kasance iri ɗaya a duk asusun kuma ya hana samar da keys na `use_qsk = true` kafin NU6.3 ya fara aiki a Mainnet. Saboda haka key da aka fitar daga asusun da ya wanzu kafin Ironwood key ne na `use_qsk = false`, kuma zai ci gaba da dacewa da wannan asusun. Kada ku ɗauka cewa key da aka fitar daga wani asusu yana bayyana wani asusun.
+
+## Viewing keys da wallets na na'urar ajiya
+
+Sa hannu ba tare da haɗin intanet ba yana dogara ne a kan irin wannan rarrabuwar. Wallet na na'urar ajiya yana fitar da viewing key (UFVK, ko FVK na Orchard a kan Ledger) zuwa manhajar haɗin gwiwa, wadda ke amfani da shi don sa ido kan asusun da shirya mu'amalar kudi. Maballin kashe kudi yana nan a kan na'urar. Manhajar haɗin gwiwar na iya ganin duk ayyukan Mai kariya ta sirri na ku, don haka ku ɗauke ta kamar kowane mai riƙe da key. Duba [Shielded Cold Signing](/zcash-tech/shielded-cold-signing).
 
 ## Fitar da viewing key
 
 ### Zallet
 
-[Zallet](https://github.com/zcash/zallet) wallet ne na full node da ya maye gurbin wallet ɗin da ke cikin zcashd. An ƙara fitarwa da shigar da viewing key a **v0.1.0-beta.2 (28 Yuli 2026)**, don haka ku fara duba nau'in da kuke amfani da shi; tsofaffin sigogi ba su da waɗannan hanyoyin. Kowace hujja bayan sunan hanyar dole ta zama ingantacciyar JSON, wanda ke nufin ƙimomin rubutu suna buƙatar alamomin zance biyu nasu. [Zallet Quick Reference Guide](/using-zcash/zallet-quick-reference-guide) ya yi bayani kan salon umarni na gaba ɗaya.
+[Zallet](https://github.com/zcash/zallet) wallet ne na full node da ya maye gurbin wallet ɗin da ke cikin zcashd. An ƙara fitarwa da shigo da viewing key a **v0.1.0-beta.2 (28 July 2026)**, don haka ku fara duba sigar da kuke amfani da ita; tsofaffin gini ba su da waɗannan hanyoyin. Kowace hujja bayan sunan hanyar dole ne ta zama ingantaccen JSON, ma'ana ƙimar rubutu dole ne ta ci gaba da kasancewa cikin alamomin zance biyu nata. [Zallet Quick Reference Guide](/using-zcash/zallet-quick-reference-guide) ya ƙunshi bayanin tsarin umarni gabaɗaya.
 
-Jera abin da wallet ɗin yake riƙe:
+Jera abin da wallet ɗin yake riƙe da shi:
 
 ```bash
 zallet rpc listaddresses
 ```
 
-Fitar da unified full viewing key na asusun ta hanyar miƙa unified address:
+Fitar da unified full viewing key na asusun ta hanyar bayar da unified address:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"'
 ```
 
-A madadin haka, fitar da unified incoming viewing key na asusun ta amfani da hujjar zaɓi ta `ivk`:
+A maimakon haka, fitar da unified incoming viewing key na asusun, ta amfani da hujjar zaɓi ta `ivk`:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"' true
 ```
 
-Miƙa adireshin karbar kudi na Sapling yana mayar da extended full viewing key na Sapling na wannan asusun (`zxviews…`), daidai da halayen tsohon zcashd. Akwai iyakoki biyu da aka rubuta: ana ƙin adireshoshin Sprout, kuma ba za a iya fitar da extended full viewing key na Sapling daga asusun da aka shigo da shi da kallon-kawai ba, domin wallet ɗin ba zai iya sake gina shi ba. Salon `ivk` yana aiki ga asusun kallon-kawai da aka shigo da su.
+Bayar da adireshin Sapling yana dawo da extended full viewing key na asusun na Sapling (`zxviews…`), kamar yadda tsohuwar hanyar zcashd take yi. Akwai iyakoki 2 da aka rubuta: ana ƙin adireshoshin Sprout, kuma ba za a iya fitar da extended full viewing key na Sapling daga asusun da aka shigo da shi a matsayin na kallo kawai ba, domin wallet ɗin ba zai iya sake gina shi ba. Tsarin `ivk` yana aiki ga asusun da aka shigo da su na kallo kawai.
 
-### Wallets da ke fitar da viewing keys daga nasu manhaja
+### Wallets da ke fitar da viewing keys ta hanyar kansu
 
-Shafin [Wallets](/using-zcash/wallets) yana bin diddigin tallafin viewing key da matsayin shirin Ironwood na kowace wallet. A lokacin rubutawa, wallet ɗin da aka jera masu tallafin viewing key da kuma **Ironwood: A shirye** sun haɗa da ZODL, Zingo!, Zkool, Cake, Zallet, zecd da Nozy. Ku duba wannan shafin maimakon wannan shafin kafin dogaro da wata wallet guda, domin shiri yana canzawa.
+Shafin [Wallets](/using-zcash/wallets) yana nuna tallafin viewing key da matsayin shirye-shiryen Ironwood na kowane wallet. A lokacin rubuta wannan bayani, wallets da ke nuna tallafin viewing key da **Ironwood: Ready** sun haɗa da ZODL, Zingo!, Zkool, Cake, Zallet, zecd da Nozy. Ku duba wannan shafin maimakon wannan kafin ku dogara da kowane wallet guda ɗaya, domin matsayin shirye-shirye yana sauyawa.
 
-## Shigar da viewing key a matsayin asusun kallon-kawai
+## Shigo da viewing key a matsayin asusun kallo kawai
 
 ### Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2) ita ce mafi sassaucin zaɓi a nan, domin tana karɓar unified keys da tsofaffin maballai. README ɗinta ya yi bayanin asusun kallon-kawai da aka ƙirƙira daga **unified viewing key** ko **Sapling extended viewing key**, tare da tsoffin extended keys masu kariya ta sirri da aka fitar daga zcashd. Ku ƙara sabon asusu, zaɓi hanyar kallon-kawai, sannan ku manna maballin `uview…` ko `zxviews…`; asusun zai daidaita bayanansa sannan ya nuna ma'aunin kudade da tarihi ba tare da ikon kashe kudi ba.
+[Zkool](https://github.com/hhanh00/zkool2) shi ne mafi sassauƙan zaɓi a nan, domin yana karɓar unified keys da na tsohon tsari. README ɗinsa ya bayyana asusun kallo kawai da aka ƙirƙira daga **unified viewing key** ko **Sapling extended viewing key**, tare da legacy shielded extended keys da aka fitar daga zcashd. Ku ƙara sabon asusu, zaɓi hanyar kallo kawai, sannan ku manna key na `uview…` ko `zxviews…`; asusun zai daidaita bayanansa, ya kuma nuna ma'aunin kuɗi da tarihi ba tare da ikon kashe kuɗi ba.
 
-Tallafin protocol na Ironwood da ƙaura daga Orchard zuwa Ironwood sun zo a Zkool 6.24.0 (20 Yuli 2026), kuma 6.26.1 (2 Agusta 2026) ya gyara gano mu'amalar kudi na Ironwood a mempool. Tun da NU7 ya fara aiki a Mainnet (tubalin bayanai 3,543,405), ku yi amfani da [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 Oktoba 2026) ko sabuwar sigar: ita ce sigar farko ta Zkool da aka gina da tsayin tubalin bayanai na fara aikin Mainnet na NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)).
+Tallafin protocol na Ironwood da ƙaurar daga Orchard zuwa Ironwood sun fara aiki a Zkool 6.24.0 (20 July 2026), kuma sigar 6.26.1 (2 August 2026) ta gyara gano mu'amalar kudi na Ironwood a mempool. Tun da NU7 ya fara aiki a Mainnet (tubalin bayanai na 3,543,405), ku yi amfani da [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 October 2026) ko sabo: ita ce sigar farko ta Zkool da aka gina tare da tsayin tubalin bayanai na fara aiki a Mainnet na NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)).
 
-6.35.0 kuma tana karɓar **unified incoming viewing keys**. Ku manna maballin `uivk…` a inda za a saka kowane maballi, kuma Zkool za ta ƙirƙiri asusun mai shigowa-kawai: yana nuna abin da asusun asali ke karɓa, har da sakonnin sirri, amma ba abin da yake aikawa ba ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Incoming key ba zai iya ganin kashe kudi ba, don haka ma'aunin kudaden asusun jimillar abin da aka karɓa ne, ba abin da ya rage ba, kuma asusun ba zai iya kashe kudi ba. Zkool kuma na iya fitar da UIVK na asusu ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
+Sigar 6.35.0 kuma tana karɓar **unified incoming viewing keys**. Ku manna key na `uivk…` a duk wurin da ake shigar da key, kuma Zkool zai ƙirƙiri asusun masu shigowa kawai: zai nuna abin da asusun asali ya karɓa, har da sakonnin sirri, amma ba abin da ya aika ba ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Incoming key ba zai iya ganin kuɗaɗen da aka kashe ba, don haka ma'aunin kuɗin asusun shi ne jimillar abin da aka karɓa, ba abin da ya rage ba, kuma asusun ba zai iya kashe kuɗi ba. Zkool kuma zai iya fitar da UIVK na asusu ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
 
 ### Zallet
 
@@ -104,89 +103,82 @@ Tallafin protocol na Ironwood da ƙaura daga Orchard zuwa Ironwood sun zo a Zkoo
 zallet rpc z_importviewingkey '"<zxviews… key>"' '"whenkeyisnew"' 0
 ```
 
-Hujja ta biyu ita ce manufar sake dubawa: `"whenkeyisnew"` (tsohuwar zaɓi), `"yes"` ko `"no"`. Ta uku ita ce tsayin tubalin bayanai da za a fara sake dubawa daga gare shi. Zallet yana shigar da maballin a matsayin asusun kallon-kawai, kuma yana bin diddigin mu'amalar kudi masu shigowa da fita na adireshoshinsa ba tare da ikon kashe kudi ba.
+Hujja ta biyu ita ce tsarin sake dubawa: `"whenkeyisnew"` (tsohon zaɓi), `"yes"` ko `"no"`. Ta uku ita ce tsayin tubalin bayanai da za a sake dubawa daga gare shi. Zallet yana shigo da key ɗin a matsayin asusun kallo kawai, kuma yana bin diddigin mu'amalar kudi masu shigowa da masu fita na adireshoshinsa ba tare da ikon kashe kuɗi ba.
 
-**Zallet yana shigar da extended full viewing keys na Sapling kawai.** Ba zai shigar da unified full viewing key na `uview…` ba, duk da cewa yana iya fitar da ɗaya. Don ba wani damar karantawa ga cikakken asusun unified, ku fitar da UFVK daga Zallet sannan ku shigar da shi cikin wallet da ke karɓar unified keys, kamar Zkool.
+**Zallet yana shigo da extended full viewing keys na Sapling kawai.** Ba ya shigo da unified full viewing key na `uview…`, duk da cewa yana iya fitar da ɗaya. Don ba da damar karanta bayanai daga dukkan unified account, ku fitar da UFVK daga Zallet ku shigo da shi cikin wallet da ke karɓar unified keys, kamar Zkool.
 
-Don mayar da maballin da aka shigo da shi zuwa fayil ɗin cikakken tarihin mu'amalar kudi, tare da txids, kudin sarrafa mu'amalar da sakonnin sirri, duba [Exporting Transaction History from a Viewing Key](/guides/viewing-key-transaction-export).
+Don mayar da key da aka shigo da shi zuwa cikakken fayil ɗin tarihin mu'amalar kudi mai ɗauke da txids, kudin sarrafa mu'amalar da sakonnin sirri, duba [Exporting Transaction History from a Viewing Key](/guides/viewing-key-transaction-export).
 
-## Abin da ya canza da abin da ya kamata ku daina nema
+## Abin da ya sauya, da abin da ya kamata ku daina nema
 
-Idan kun bi tsohuwar sigar wannan shafi, ko fassararsa, hanyoyi uku ba sa aiki kuma.
+Idan kun bi tsohuwar sigar wannan shafi ko fassararsa, hanyoyi 3 ba sa aiki kuma.
 
-- **`zcash-cli z_exportviewingkey` da `z_importviewingkey`.** zcashd ya kai ƙarshen tallafi kuma ya tsaya aiki a ranar 18 Yuli 2026. Hanyoyin da ke da sunaye iri ɗaya a Zallet su ne maye gurbinsa; duba [jagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet).
-- **Jagorar Ywallet.** Shafin Wallets ya nuna Ywallet **Ironwood: Bai shirya ba**, don haka ba ita ce wallet ɗin da za a nuna wa mutane don viewing keys na zamanin Ironwood ba. Zkool, daga mai habbaka manhaja ɗin nan, tana karɓar irin waɗannan maballai kuma an nuna tana shirye.
-- **zcashblockexplorer.com/vk.** Sabis ɗin yana mayar da HTTP 503 tare da takardar shaida mara inganci, kuma an cire shi ba tare da maye gurbinsa ba. Manna viewing key a gidan yanar gizo yana miƙa cikakken tarihin mu'amalar kudin ku ga mai gudanar da wannan gidan yanar gizon, kuma hakan shi ne mafi raunin zaɓi cikin uku a tsohon shafin tun farko. Ku shigar da maballin cikin wallet ɗin da kuke sarrafawa.
+- **`zcash-cli z_exportviewingkey` da `z_importviewingkey`.** zcashd ya kai ƙarshen tallafinsa a ranar 18 July 2026, kuma ba ya aiki yanzu. Hanyoyin da suke da sunaye iri ɗaya a cikin Zallet sun maye gurbinsa; duba [migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet).
+- **Jagorar amfani ta Ywallet.** Ba a ƙara sabunta Ywallet, kuma Zkool ya gaje shi, yana karɓar nau'ikan keys iri ɗaya. Shafin Wallets ya nuna Ywallet **Ironwood: Not Ready**, don haka ku nuna wa mutane Zkool a maimakon haka.
+- **zcashblockexplorer.com/vk.** Sabis ɗin yana mayar da HTTP 503 tare da takardar shaida mara inganci, kuma an cire shi ba tare da maye gurbinsa ba. Manna viewing key a shafin yanar gizo yana miƙa duk tarihin mu'amalar kudinku ga mai gudanar da shafin, kuma wannan shi ne mafi raunin zaɓi a cikin ukun da ke tsohon shafin. Ku shigo da key ɗin cikin wallet ɗin da kuke gudanarwa maimakon haka.
 
-## Hoto / Kwatanci
+## Misali / Kwatanci
 
 ### Tagar mai binciken lissafi
 
-Ku ɗauki asusun mai kariya ta sirri a matsayin ɗakin ajiyar banki:
+Ku ɗauki asusun Mai kariya ta sirri a matsayin ɗakin ajiyar kaya a banki:
 
-- **Maballin kashe kudi** shi ne maballin ɗakin. Duk wanda yake da shi zai iya buɗe akwatuna ya fitar da abin da ke ciki.
-- **Viewing key** tagar mai binciken lissafi ce zuwa wannan ɗakin. Mai binciken lissafi zai iya kallon kowane akwati yayin shigarwa da fita, karanta alamominsu, da adana rajista — amma tagar ba ta da abin buɗewa. Mai kallon ba zai iya motsa komai a cikin ɗakin ba.
+- **Maballin kashe kudi** shi ne makullin ɗakin. Duk wanda ya riƙe shi zai iya buɗe akwatuna ya fitar da abin da ke cikinsu.
+- **Viewing key** ita ce tagar da mai binciken lissafi ke amfani da ita don kallon ɗakin. Mai binciken lissafi zai iya kallon kowane akwati da aka shigar ko aka fitar, karanta alamominsu, ya kuma rubuta bayanan lissafi — amma tagar ba ta da abin buɗewa. Mai kallon ba zai iya motsa komai da ke cikin ɗakin ba.
 
 ### Abin da tagar ba za ta iya nunawa ba
 
-Tagar tana kallon ɗakin, ba duniyar waje ba. Tana nuna ayyukan kariya ta sirri na asusun da ake sa ido a kai; ba ta mai da mai sa ido wanda zai iya kallon sarkar blockchain gaba ɗaya ba, kuma ba ta ba shi damar danganta ayyukan asusun da tarihin kowa na bayyane ba. Kuma tun da an sanya tagar a matakin asusu, bai wa wani ƙaramin rami don kallon akwatin ajiya ɗaya (adireshin karbar kudi guda) har yanzu yana ba shi cikakken kallon abin da ke shigowa ɗakin — shi ne ainihin dalilin da ya sa ake amfani da ka'idar zaɓar maballin mafi takaita.
+Tagar tana fuskantar ɗakin, ba duniyar waje ba. Tana nuna ayyukan Mai kariya ta sirri na asusun da ake sa ido a kansa; ba ta mayar da mai kallo mai sa ido a dukkan sarkar tubalan ba, kuma ba ta ba shi damar haɗa ayyukan asusun da tarihin bayyane ga jama'a na wani ba. Kuma domin an girka tagar a matakin asusu, ba wa wani ƙaramar rami ta akwatin ajiya guda ɗaya (adireshi guda) har yanzu yana ba shi damar kallon duk abin da ke shigowa ɗakin — shi ya sa aka kafa ƙa'idar amfani da key mafi ƙuntatawa.
 
-### Dalilin da ba za ku iya dawo da tagar ba
+## Bayani Mai Zurfi
 
-Viewing key bayanai ne, ba izinin da ke cikin jerin ba. Da zarar an kwafe shi, zai wanzu har sai kudaden sun bar asusun da yake sa ido a kai. Mafita ta aikace ita ce sauya shi: matsar da ma'aunin kudade zuwa sabon asusu wanda ɗayan ɓangaren bai taɓa samun maballansa ba, sai tsohuwar tagar ta fuskanci ɗakin da babu komai.
+### Gwajin warwarewa: yadda kallon bayanai ke aiki
 
-## Cikakken bayani
+Kowace mu'amalar kudi ta Mai kariya ta sirri tana ɓoye rubutattun bayanan Kimar kudi ta sirri don mai karɓar da aka nufa. Wallet mai riƙe da viewing key yana yin **gwajin warwarewa**: ga kowace mu'amalar kudi da ya samu a chain, yana ƙoƙarin warware ciphertexts na Kimar kudi ta sirri da key ɗin. Idan ya yi nasara, ana ganin ƙimar kuɗin Kimar kudi ta sirri, diversifier na mai karɓa da sakon sirri. Ƙoƙarin da bai yi nasara ba yana cin kusan irin kuɗin da ya yi nasara, domin mataki mafi tsada, wato yarjejeniyar key, yana faruwa kafin wallet ya iya gane ko Kimar kudi ta sirri tasa ce. Saboda haka, kuɗin bincike yana ƙaruwa da kowane key da wallet ke sa ido a kansa (duba [Detecting shielded payments](Detecting_Shielded_Payments.md)). Wannan shi ne dalilin da ya sa incoming viewing key iri ɗaya ke ci gaba da aiki a pools na Orchard da Ironwood — [ZIP 326](https://zips.z.cash/zip-0326) yana ɗora receiver a kan *protocol* na Orchard, don haka ciphertexts na Kimar kudi ta sirri na Ironwood suna da siffar Orchard, kuma ana gwada warware su da viewing keys na asusun na Orchard ƙarƙashin tsarin ɓoye bayanan Kimar kudi ta sirri na Ironwood.
 
-### Gwada warware ɓoyayyun bayanai: yadda kallon bayanai ke aiki
+### Cikakke da mai shigowa: abin da tsarin samarwa ke ƙayyade
 
-Kowace mu'amalar kudi mai kariya ta sirri tana ɓoye bayanan note ga wanda aka nufa ya karɓa. Wallet mai viewing key tana yin **gwajin warware ɓoyayyun bayanai**: ga kowace mu'amalar kudi da ta samu a chain, tana ƙoƙarin warware ɓoyayyun bayanan note da maballin. Idan ya yi nasara, zai bayyana ƙimar note, diversifier na mai karɓa da sakon sirri. Gwajin da bai yi nasara ba yana cin kusan irin kuɗin da wanda ya yi nasara, domin mataki mai tsada, yarjejeniyar maballi, yana faruwa kafin wallet ta iya gane ko note nata ne. Saboda haka kuɗin bincike yana ƙaruwa da kowane maballi da wallet ke sa wa ido (duba [Detecting shielded payments](Detecting_Shielded_Payments.md)). Wannan ne ya sa incoming viewing key ɗin nan ke ci gaba da aiki a pools na Orchard da Ironwood — [ZIP 326](https://zips.z.cash/zip-0326) yana sanya mai karɓa a ƙarƙashin *protocol* na Orchard, don haka ɓoyayyun bayanan note na Ironwood suna da siffar Orchard kuma ana gwada warware su da viewing keys na asusun na Orchard ƙarƙashin yankin rufaffen bayanai na note na Ironwood.
+**Full** viewing key na iya samar da ikon kallon masu fita, wanda ke ba mai binciken lissafi damar sake gina ɓangaren *mai aikawa* na canja wuri bayan an warware mu'amalar kudi. **Incoming** viewing key kuwa yana tsayawa da gangan kafin wannan mataki: yana gano kuma yana warware Kimar kudi ta sirri masu shigowa, amma ba zai iya sake gina alaƙar masu fita ba. Hanyar samarwa tsakanin waɗannan ikon tana tafiya ta hanya ɗaya — ana samar da incoming key *daga* full key, ba akasin haka ba — kuma wannan ne ke sa “masu shigowa kawai” ya zama takaita ikon gaske, ba alƙawari kawai ba. Alamar `use_qsk` daga [ZIP 2005](https://zips.z.cash/zip-2005) tana sauya tsarin samarwa da kansa, don haka keys na `use_qsk = true` dangin keys ne dabam, ba wani nau'in tsohon key ba.
 
-### Full da incoming: abin da samo maballi ke ƙayyadewa
+## Tasirin Aiki
 
-**Full** viewing key na iya samo damar ganin ayyukan fita, abin da ke ba mai binciken lissafi damar sake gina ɓangaren *mai aikawa* na canja wuri bayan an warware mu'amalar kudi. **Incoming** viewing key yana tsayawa da gangan kafin wannan: yana gano notes masu shigowa ya warware su, amma ba zai iya sake gina alaƙar ayyukan fita ba. Samo ɗaya daga cikin waɗannan damar daga ɗayan yana tafiya hanya ɗaya ne — ana samo incoming key *daga* full key, ba akasin haka ba — shi ne ke sa “shigowa kawai” ya zama takaita damar gaske maimakon alƙawari kawai. Alamar `use_qsk` daga [ZIP 2005](https://zips.z.cash/zip-2005) tana canza yadda ake samo maballi, don haka maballan da za a iya dawo da su ta quantum iyali ne dabam na maballai, ba salo dabam na tsoffin maballai ba.
+- **Ga dandalan cinikin kudaden dijital da masu sarrafa biyan kuɗi:** ku ɗora incoming viewing key na asusun (ko UFVK don cikakken ɗaukar bayanai) a kan node mai gano bayanai, sannan ku daidaita kuɗaɗen da kwastomomi suka ajiye kai tsaye, kamar yadda za ku yi da adireshin bayyane ga jama'a — amma maballin kashe kudi na kwastoma ba zai taɓa barin wurin ajiyar sanyi ba.
+- **Ga masu binciken lissafi da proof-of-reserves:** full viewing key yana mayar da “ku yarda da mu” zuwa “ku tabbatar da wannan”: ma'aunin kuɗi da cikakken tarihin mu'amalar kudi na asusun da ake sa ido a kansu, ba tare da ikon taɓa su ba. Ku haɗa shi da [Payment disclosures](/zcash-tech/payment-disclosures) don samun tabbacin lokaci guda game da biyan kuɗi guda ɗaya.
+- **Ga binciken sahihanci:** ku ba abokin hulɗa key na asusun da ya shafi aikin, ba dukkan wallet ɗinku ba. Idan dangantakar ta ƙare, ku sabunta asusun.
+- **Ga zaɓin kayan aikin software:** Zallet yana fitar da UFVKs kuma yana shigo da extended full viewing keys na Sapling; Zkool yana karɓar unified keys da na tsohon tsari a matsayin asusun kallo kawai. Ku duba shafin [Wallets](/using-zcash/wallets) don ganin jadawalin matsayin shirye-shiryen Ironwood na yanzu kafin ku daidaita amfani da wani wallet.
+- **Bayyana bayanai ba ya juyawa:** duk wani ƙarin mai riƙe da key yana zama damar samun bayanan sirrin kudi ta dindindin da ba za ku iya rufewa ba. Ku bayar da keys bisa kowace dangantaka, ku takaita su ga asusu guda ɗaya, sannan ku rubuta wanda ke riƙe da wane key.
 
-### Yadda mai kallo ke ganin ƙaura
+## Kurakurai da Aka Fi Yi
 
-Tun da ƙaura ta [ZIP 318](https://zips.z.cash/zip-0318) jerin mu'amalar kudi ƙanana ne, masu daidaito, kuma bisa tsarin bazuwar daga Orchard zuwa Ironwood, mai kallo mai maballin yana ganin matakai kamar na bene: matakai da yawa na ƙimar da aka daidaita maimakon tsalle guda. Babu mataki guda da ke bayyana jimillar ma'aunin kudaden da ake ƙaura da su, amma ana iya gane *tsarin* — wannan shi ne abin da aka yi niyyar miƙawa domin a iya tantance tsarin daidaita kudin shiga da fita.
-
-## Tasirin aikace
-
-- **Ga dandalan cinikin kudaden dijital da masu sarrafa biyan kudi:** ku loda incoming viewing key na asusun (ko UFVK don cikakken gani) zuwa node na gano mu'amala, sannan ku daidaita ajiyar kwastomomi kai tsaye, kamar yadda za ku yi da adireshin karbar kudi na bayyane ga jama'a — amma maballin kashe kudi na kwastoma ba ya barin ajiyar sanyi.
-- **Ga masu binciken lissafi da tabbatar da ajiyar kudade:** full viewing key yana mayar da “ku amince da mu” zuwa “ku tantance wannan”: ma'aunin kudade da cikakken tarihin mu'amalar kudi na asusun da ake sa ido a kai, ba tare da ikon taɓa su ba. Ku haɗa shi da [Bayyananniyar Biyan Kudi](/zcash-tech/payment-disclosures) don hujjar lokaci guda kan biyan kudi ɗaya.
-- **Ga binciken sahihanci:** ku miƙa wa abokin hulɗa maballin asusun da ya shafi aikin, ba duk wallet ɗinku ba. Idan hulɗar ta ƙare, ku sauya asusun.
-- **Ga zaɓin kayan aikin software:** Zallet tana fitar da UFVKs kuma tana shigar da extended full viewing keys na Sapling; Zkool tana karɓar unified keys da tsoffin maballai a matsayin asusun kallon-kawai. Ku duba shafin [Wallets](/using-zcash/wallets) don jadawalin matsayin shirin Ironwood na yanzu kafin ku daidaita amfani da wata wallet.
-- **Kudin bayyana bayanai na dindindin ne:** kowane ƙarin mai riƙe da maballi yana zama layin bashi na sirrin kudi na dindindin wanda ba za ku iya rufewa ba. Ku bayar da maballai ga kowane alaƙa dabam, ku takaita su ga asusu guda, kuma ku rubuta wanda yake da me.
-
-## Kurakurai da aka saba yi
-
-| Imani da aka saba | Abin da yake faruwa a zahiri |
+| Ra'ayin da aka saba | Abin da yake faruwa a zahiri |
 | --- | --- |
-| “Viewing key zai iya kashe kudaden idan ya zube.” | Ba zai iya ba. Viewing keys ba sa ɗauke da ikon kashe kudi; mafi munin abin da zubar su zai yi shi ne bayyana tarihi. |
-| “Zan iya soke viewing key daga baya.” | Ba za ku iya ba. Maballin da aka raba zai yi aiki har sai an matsar da kudaden zuwa asusun da ɗayan ɓangaren ba shi da maballan sa. |
-| “Fitar da UIVK don adireshin karbar kudi guda yana nuna wannan adireshin kawai.” | Viewing keys suna aiki a matakin asusu. UIVK yana nuna mu'amalar kudi masu shigowa a kowane pool na asusun. |
-| “`zcash-cli z_exportviewingkey` har yanzu yana aiki.” | A'a. zcashd ya kai ƙarshen tallafi kuma ya tsaya aiki a ranar 18 Yuli 2026; ku yi amfani da Zallet `z_exportviewingkey` / `z_importviewingkey` maimakon haka. |
-| “Manna viewing key a kayan aikin yanar gizo yana da aminci domin karantawa kawai ne.” | Karantawa kawai har yanzu yana nufin miƙa wa mai gudanar da gidan yanar gizon cikakken tarihin mu'amalar kudin asusun. Ku shigar da maballin cikin wallet ɗin da kuke sarrafawa. |
-| “Zallet na iya shigar da kowane viewing key da Zallet ke iya fitarwa.” | A'a. Zallet yana shigar da extended full viewing keys na Sapling kawai; unified `uview…` keys dole ne su shiga wallet da ke karɓar unified keys, kamar Zkool. |
+| “Viewing key na iya kashe kuɗin idan ya fallasa.” | Ba zai iya ba. Viewing keys ba su da ikon kashe kuɗi; mafi munin abin da fallasar za ta iya yi shi ne bayyana tarihi. |
+| “Zan iya soke viewing key daga baya.” | Ba za ku iya ba. Key ɗin da kuka raba yana aiki har sai an matsar da kuɗaɗen zuwa asusun da ɗayan ɓangaren ba ya riƙe da keys ɗinsa. |
+| “Fitar da UIVK na adireshi guda ɗaya yana nuna adireshin kawai.” | Viewing keys suna aiki ne a kan asusu. UIVK yana nuna ayyukan masu shigowa a kowane pool na asusun. |
+| “`zcash-cli z_exportviewingkey` har yanzu yana aiki.” | A'a. zcashd ya kai ƙarshen tallafinsa a ranar 18 July 2026; ku yi amfani da Zallet `z_exportviewingkey` / `z_importviewingkey`. |
+| “Manna viewing key a kayan aikin yanar gizo ba shi da matsala domin karatu kawai yake yi.” | Karatu kawai har yanzu yana nufin cewa ana miƙa duk tarihin mu'amalar kudi na wannan asusun ga mai gudanar da shafin. Ku shigo da key ɗin cikin wallet ɗin da kuke gudanarwa. |
+| “Zallet na iya shigo da kowane viewing key da Zallet zai iya fitarwa.” | A'a. Zallet yana shigo da extended full viewing keys na Sapling kawai; dole ne a shigo da unified `uview…` keys cikin wallets da ke karɓar unified keys, kamar Zkool. |
 
-## Shafuka masu alaƙa
+## Shafuka Masu Alaƙa
 
-- [Bayyananniyar Biyan Kudi](/zcash-tech/payment-disclosures) — tabbatar da zaɓaɓɓun bayanai na biyan kudi guda ba tare da ba da damar shiga asusu kai tsaye ba
-- [Adireshoshin Unified](/zcash-tech/unified-addresses) — matakin adireshin karbar kudi da ke ɗauke da masu karɓa na viewing key
-- [Ironwood](/zcash-tech/ironwood) — pool mai kariya ta sirri na NU6.3 da Orchard ke ƙaura zuwa gare shi
-- [The Turnstile](/zcash-tech/the-turnstile) — hanyar ƙaura daga Orchard zuwa Ironwood da masu kallo za su iya sa wa ido
-- [Wallets](/using-zcash/wallets) — cikakken kundin wallets, tallafin viewing key da matsayin shirin Ironwood
-- [Exporting Transaction History from a Viewing Key](/guides/viewing-key-transaction-export) — mayar da maballin da aka shigo da shi zuwa fayil ɗin cikakken tarihin txid/kudin sarrafa mu'amala/sakon sirri
+- [Payment Disclosures](/zcash-tech/payment-disclosures) — tabbatar da zaɓaɓɓun bayanai na biyan kuɗi guda ɗaya ba tare da ba da damar shiga asusu a ci gaba ba
+- [Unified Addresses](/zcash-tech/unified-addresses) — tsarin adireshi da ke ɗauke da receivers na viewing key
+- [Ironwood](/zcash-tech/ironwood) — pool na Mai kariya ta sirri na NU6.3 da Orchard ke ƙaura zuwa gare shi
+- [The Turnstile](/zcash-tech/the-turnstile) — tsarin ƙaura daga Orchard zuwa Ironwood da masu kallo za su iya sa ido a kai
+- [Shielded Cold Signing](/zcash-tech/shielded-cold-signing) — yadda wallets na na'urar ajiya ke raba viewing key tare da kiyaye maballin kashe kudi
+- [Wallets](/using-zcash/wallets) — cikakken kundin wallets, tallafin viewing key da matsayin shirye-shiryen Ironwood
+- [Exporting Transaction History from a Viewing Key](/guides/viewing-key-transaction-export) — mayar da key da aka shigo da shi zuwa cikakken fayil ɗin tarihin txid/kudin sarrafa mu'amalar/sakon sirri
 
-## Bayanai
+## Albarkatu
 
-Ku yi amfani da viewing keys idan ana buƙatarsu, kuma ku fi son maballin da ya fi takaita damar gani amma har yanzu yana amsa tambayar da ake yi.
+Ku yi amfani da viewing keys idan buƙata ta taso kawai, kuma ku fifita key mafi ƙuntatawa da zai amsa tambayar da aka yi.
 
-- [Bayyananniyar biyan kudi](/zcash-tech/payment-disclosures) - tabbatar da zaɓaɓɓun bayanai na biyan kudi guda ba tare da ba da damar shiga asusu kai tsaye ba
-- [ZIP 326: NU6.3 Sakamako ga Wallets](https://zips.z.cash/zip-0326) — yadda viewing keys ke aiki a pools na Orchard da Ironwood
-- [ZIP 229: Tsarin Mu'amalar Kudi na Sigarsa ta 6](https://zips.z.cash/zip-0229) — yana fayyace pools na Orchard da Ironwood
-- [ZIP 310](https://zips.z.cash/zip-0310) — ƙa'idar viewing key
+- [Payment disclosures](/zcash-tech/payment-disclosures) - tabbatar da zaɓaɓɓun bayanai na biyan kuɗi guda ɗaya ba tare da ba da damar shiga asusu a ci gaba ba
+- [ZIP 326: NU6.3 Consequences for Wallets](https://zips.z.cash/zip-0326) — yadda viewing keys ke aiki a pools na Orchard da Ironwood
+- [ZIP 318: Migration from Orchard to Ironwood](https://zips.z.cash/zip-0318) — yadda wallet ke ƙaura da kuɗaɗen Orchard nasa, da abin da viewing key zai iya ganewa
+- [ZIP 310](https://zips.z.cash/zip-0310) — ƙayyadaddun bayanan viewing key
 - [Zallet changelog](https://github.com/zcash/zallet/blob/main/CHANGELOG.md) — wace siga ce ta ƙara wace hanyar RPC
-- [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — nau'ikan asusu da maballai da ake tallafawa
-- [ECC, Bayanin Viewing Keys](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [ECC, Bayyana Zababbun Bayanai da Viewing Keys](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ECC, Zcash Viewing Key Gabatarwar Bidiyo](https://www.youtube.com/watch?v=NXjK_Ms7D5U&t=199s)
+- [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — nau'ikan asusu da keys da ake tallafawa
+- [ECC, Explaining Viewing Keys](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [ECC, Selective Disclosure and Viewing Keys](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ECC, Zcash Viewing Key Video Presentation](https://www.youtube.com/watch?v=NXjK_Ms7D5U&t=199s)

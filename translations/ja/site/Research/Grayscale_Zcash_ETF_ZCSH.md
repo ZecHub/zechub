@@ -4,7 +4,7 @@
 
 この区別はZCSHについて最も誤解されている点であり、このページはそこから始まります。2026年8月25日、このファンドはNYSE Arcaで*The Zcash ETF*として取引を開始しました。これは米国初の現物Zcash上場取引型商品であり、現在では存在するZECの単独保有者の中でも大規模な部類に入ります。
 
-![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## 同じファンド、3つの段階
 

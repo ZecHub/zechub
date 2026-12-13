@@ -4,7 +4,7 @@
 
 Wannan bambanci ne aka fi kuskuren fahimta game da ZCSH, kuma daga nan wannan shafi ya fara. A ranar 25 ga Agusta 2026, aka fara cinikin asusun a kan NYSE Arca da sunan *ETF na Zcash*, samfurin ciniki na farko a kasuwar Amurka da ke bin farashin Zcash kai tsaye, kuma yanzu yana daga cikin manyan masu riƙe da ZEC guda ɗaya.
 
-![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## Asusun ɗaya, matakai uku
 

@@ -1,147 +1,87 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Full_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Seite bearbeiten"/>
 </a>
 
 # Vollständige Knoten
 
-## TL;DR
+Ein vollständiger Knoten speichert eine komplette Kopie der Zcash-Blockchain und prüft jeden neuen Block und jede neue Transaktion anhand der Konsensregeln. Wenn du einen eigenen betreibst, überprüfst du die Blockchain selbst, statt dem Server einer anderen Person zu vertrauen.
 
-- Ein vollständiger Knoten hält eine vollständige Kopie der Zcash-Blockchain und prüft jeden neuen Block und jede Transaktion anhand der Konsensregeln.
-- Zebra (`zebrad`) ist der Knoten, den man heute installieren sollte. Zakura ist eine zweite Implementierung, die von Zebra geforkt wurde.
-- zcashd wurde eingestellt. Der End-of-Support-Stopp wurde am 18. Juli 2026 bei Blockhöhe 3417100 erreicht, und diese Knoten starten nicht mehr.
-- Knoten und Wallet sind nun getrennte Programme. [Zallet](https://github.com/zcash/zallet) läuft mit einem Knoten und verwaltet die Schlüssel.
-- Der Betrieb eines eigenen Knotens ermöglicht unabhängige Verifizierung und macht es unnötig, dem Server einer anderen Person zu vertrauen.
+## Auf einen Blick
 
-## Grunderklärung
+<FaqGlance items='[{"label":"Zebra · Empfohlen","text":"Zcash Foundation, in Rust geschrieben. Unabhängige Implementierung. Wallet separat (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · Alternative","text":"Valar Group mit Project Tachyon. Konsenskompatibler Fork von Zebra, Wallet separat.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · Eingestellt","text":"Electric Coin Company. Ursprüngliche Implementierung mit integriertem Wallet. Am 18. Juli 2026 angehalten.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
 
-Ein vollständiger Knoten ist Software, die eine vollständige Kopie der Blockchain einer Kryptowährung ausführt und dir Zugriff auf die Funktionen des Protokolls gibt.
+> **Welche solltest du verwenden:** Installiere jetzt Zebra (`zebrad`). zcashd ist nicht mehr verfügbar: Das Ende des Supports wurde am 18. Juli 2026 bei Blockhöhe 3417100 erreicht, und diese Knoten starten nicht mehr. Knoten und Wallet sind jetzt separate Programme, und Zallet wird mit einem Knoten verbunden und verwaltet die Schlüssel.
 
-Er enthält eine vollständige Aufzeichnung jeder seit der Entstehung erfolgten Transaktion und kann daher die Gültigkeit neuer Transaktionen und Blöcke prüfen, die zur Blockchain hinzugefügt werden.
+## Synchronisierung und Anforderungen
 
-## Knotenimplementierungen
+| | Zebra | Zakura |
+|---|---|---|
+| **Neueste Version** | 7.0.0 (30. Okt. 2026) | 1.8.3 (5. Nov. 2026) |
+| **Erste Synchronisierung** | Vom Genesis-Block an, laut eigenem Vergleich von Zakura etwa 20 Stunden | Laut Zakura etwa 5-mal schneller |
+| **Schnellstart** | Keiner | Blockchain-Snapshots: Archiv in etwa 37 Minuten, beschnitten in unter 2 Minuten |
+| **Speicherplatz (Mainnet)** | Etwa 300 GB und zunehmend | Mit beschnittenem Snapshot etwa 11 GB |
+| **Hardware** | 4 Kerne, 16 GB RAM empfohlen (mindestens 2 Kerne, 4 GB) | Siehe [Download-Anleitung](https://zakura.com/download/) |
+| **Ports** | 8233 Mainnet, 18233 Testnet | Dieselben Protokoll-Ports |
+| **Mehr** | [Zebra Vollständiger Knoten](/zcash-tech/zebra-full-node) | [Zakura Knoten](/zcash-tech/zakura-node) |
+
+Die Synchronisierungs- und Snapshot-Zeiten für Zakura stammen vom Projekt selbst und nicht aus unabhängigen Tests.
+
+> **NU7-Upgrade:** NU7 wurde am 6. November 2026 bei Blockhöhe 3,543,405 im Mainnet aktiviert, und Zebra 7.0.0 unterstützt es. Mainnet-Knoten müssen eine Version ausführen, die NU7 unterstützt, damit sie der Konsenskette folgen können. Zebra 7 stellt beim ersten Start außerdem die Datenbank von Format v28 auf v29 um, ohne eine erneute Synchronisierung. Zebra 6.x kann v29 jedoch nicht lesen, daher erfordert ein Downgrade eine vollständige Synchronisierung. Sichere vor dem Upgrade das Verzeichnis `state/v28`. Die aktuelle Version findest du in den [Zebra-Versionen](https://github.com/ZcashFoundation/zebra/releases).
+
+## Was ein vollständiger Knoten macht
+
+Ein vollständiger Knoten führt eine vollständige Kopie einer Blockchain aus und ermöglicht dir den Zugriff auf die Funktionen des Protokolls. Er enthält einen vollständigen Datensatz aller Transaktionen seit dem Genesis-Block und kann daher die Gültigkeit neuer Transaktionen und Blöcke überprüfen, sobald diese hinzugefügt werden.
+
+## Die Implementierungen
 
 ### Zebra
 
-Zebra ist eine unabhängige, produktionsreife Implementierung eines vollständigen Knotens des Zcash-Protokolls, die von der Zcash Foundation erstellt und in Rust geschrieben wurde. Da zcashd eingestellt wurde, ist Zebra (`zebrad`) der empfohlene vollständige Knoten für neue Bereitstellungen.
+Zebra ist ein unabhängiger, produktionsreifer vollständiger Knoten, der von der Zcash Foundation entwickelt und in Rust geschrieben wurde. Er validiert Blöcke und Transaktionen, nimmt am Peer-to-Peer-Netzwerk teil und stellt Anwendungen eine RPC-Schnittstelle bereit.
 
-Zebra validiert Blöcke und Transaktionen, nimmt am Peer-to-Peer-Netzwerk teil und stellt eine RPC-Schnittstelle für Anwendungen bereit. Die Wallet ist jetzt eine separate Komponente: [Zallet](https://github.com/zcash/zallet) läuft mit einem Zebra-Knoten und verwaltet Schlüssel und Guthaben. Dies ersetzt zcashd, das Knoten und Wallet in einem einzigen Prozess bündelte.
+Das Wallet ist eine separate Komponente: [Zallet](https://github.com/zcash/zallet) wird mit einem Zebra-Knoten verbunden und verwaltet Schlüssel und Kontostände. Damit wird zcashd abgelöst, bei dem Knoten und Wallet in einem Prozess gebündelt waren.
 
-Um abgeschirmte Light Wallets bereitzustellen, läuft der Knoten neben einem Indexer, entweder dem etablierten [lightwalletd](https://github.com/zcash/lightwalletd) oder dem neueren [Zaino](https://zechub.wiki/zcash-tech/zaino).
+Um abgeschirmte Light-Wallets zu bedienen, läuft der Knoten neben einem Indexer: dem etablierten [lightwalletd](https://github.com/zcash/lightwalletd) oder dem neueren [Zaino](/zcash-tech/zaino).
 
-Lies unbedingt das Zebra-Buch für Einrichtungsanleitungen und tritt dem R&D-Discord-Server bei, um Unterstützung zu erhalten.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[Das Zebra-Buch](https://zebra.zfnd.org)
-
-Siehe [Zebra Vollständiger Knoten](/zcash-tech/zebra-full-node) für Installationsschritte, Konfiguration und Hardwareanforderungen.
+- [GitHub](https://github.com/ZcashFoundation/zebra/)
+- [Das Zebra-Buch](https://zebra.zfnd.org) mit Anleitungen zur Einrichtung
+- [Zebra Vollständiger Knoten](/zcash-tech/zebra-full-node): Installationsschritte, Konfiguration und Hardwareanforderungen
 
 ### Zakura
 
-Zakura ist ein zweiter konsenskompatibler vollständiger Knoten, der von Zebra geforkt und von Valar Group zusammen mit Project Tachyon entwickelt wurde. Er folgt denselben Protokollregeln und ergänzt schnellere Synchronisierung, Blockbereinigung und eine zcashd-RPC-Kompatibilitätsschicht. Siehe [Zakura Knoten](/zcash-tech/zakura-node).
+Zakura ist ein zweiter konsenskompatibler vollständiger Knoten, der von Zebra geforkt und von Valar Group gemeinsam mit Project Tachyon entwickelt wurde. Er folgt denselben Protokollregeln und bietet eine schnellere Synchronisierung, das Beschneiden von Blöcken und eine zcashd-RPC-Kompatibilitätsschicht. Siehe [Zakura Knoten](/zcash-tech/zakura-node).
 
 ### zcashd (eingestellt)
 
-> **Hinweis:** zcashd wurde eingestellt. Die Electric Coin Company [kündigte die Einstellung an](https://z.cash/support/zcashd-deprecation/), und der automatische End-of-Support-Stopp wurde am 18. Juli 2026 bei Blockhöhe 3417100 erreicht. Jeder unveränderte zcashd 6.20.0-Knoten wurde bei dieser Höhe heruntergefahren und verweigert einen Neustart; außerdem unterstützt die Software NU6.3 nicht. Verwende Zebra. Wenn du eine zcashd `wallet.dat` besitzt, folge dem [Migrationsleitfaden: zcashd zu zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **zcashd wurde eingestellt.** Die Electric Coin Company [kündigte die Einstellung an](https://z.cash/support/zcashd-deprecation/). Das automatische Ende des Supports wurde am 18. Juli 2026 bei Blockhöhe 3417100 erreicht: Alle unveränderten zcashd-Knoten mit Version 6.20.0 wurden bei dieser Höhe heruntergefahren und lassen sich nicht erneut starten; außerdem unterstützt die Software NU6.3 nicht. Verwende Zebra. Wenn du eine zcashd `wallet.dat` besitzt, folge dem [Migrationsleitfaden: zcashd zu zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd war die ursprüngliche Implementierung eines vollständigen Knotens für Zcash, entwickelt und gepflegt von der Electric Coin Company. Die folgenden Build-Anweisungen werden als Referenz und für Betreiber beibehalten, die von zcashd migrieren.
+zcashd war der ursprüngliche vollständige Knoten für Zcash. Er wurde von der Electric Coin Company entwickelt und gepflegt und stellte Anwendungen seine Funktionen über eine RPC-Schnittstelle bereit. [lightwalletd](https://github.com/zcash/lightwalletd) ist ein Beispiel für eine Anwendung, die auf einem vollständigen Knoten aufbaut, damit Entwickler mobilfreundliche, abgeschirmte Light-Wallets anbieten können, ohne direkt mit dem Knoten kommunizieren zu müssen. Referenz: [Das zcashd-Buch](https://zcash.github.io/zcash/).
 
-zcashd stellt über seine RPC-Schnittstelle eine Reihe von APIs bereit. Diese APIs bieten Funktionen, die externen Anwendungen die Interaktion mit dem Knoten ermöglichen.
+## Warum du einen eigenen Knoten betreiben solltest
 
-[lightwalletd](https://github.com/zcash/lightwalletd) ist ein Beispiel für eine Anwendung, die einen vollständigen Knoten nutzt, damit Entwickler mobilfreundliche abgeschirmte Light Wallets erstellen und pflegen können, ohne direkt mit zcashd interagieren zu müssen.
-
-[Vollständige Liste unterstützter RPC-Befehle](https://zcash.github.io/rpc/)
-
-[Das zcashd-Buch](https://zcash.github.io/zcash/)
-
-#### Einen Knoten starten (Linux)
-
-- Abhängigkeiten installieren
-
-      sudo apt update
-
-      sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- Neueste Veröffentlichung klonen, auschecken, einrichten und erstellen:
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- Blockchain synchronisieren (kann mehrere Stunden dauern)
-
-    Um den Knoten zu starten, führe Folgendes aus:
-
-      ./src/zcashd
-
-- Private Schlüssel werden in ~/.zcash/wallet.dat gespeichert
-
-[Anleitung für zcashd auf Raspberry Pi](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## Praktische Auswirkungen
-
-### Das Netzwerk
-
-Durch den Betrieb eines vollständigen Knotens hilfst du, das zcash-Netzwerk zu stärken, indem du seine Dezentralisierung unterstützt.
-
-Dies hilft, gegnerische Kontrolle zu verhindern und das Netzwerk gegen einige Arten von Störungen widerstandsfähig zu halten.
-
-DNS-Seeder stellen über einen integrierten Server eine Liste anderer zuverlässiger Knoten bereit. Dadurch können sich Transaktionen im gesamten Netzwerk verbreiten. Die Seeder von Zcash Foundation laufen mit [Zeeder](https://github.com/ZcashFoundation/zeeder), einem in Rust geschriebenen DNS-Seeder, der den auf CoreDNS basierenden dnsseeder ersetzt hat. Seine Images werden als `zfnd/zeeder` veröffentlicht; der ältere Name `zfnd/dnsseeder` wird ausgemustert.
-
-### Netzwerkstatistiken
-
-Dies sind Beispielplattformen, die Zugriff auf Zcash-Netzwerkdaten ermöglichen:
-
-[Zcash Block Explorer](https://mainnet.zcashexplorer.app)
-
-[Coin Metrics-Netzwerkdaten](https://docs.coinmetrics.io/network-data/network-data-overview) – Dokumentation der Metriken und Links zur aktuellen Asset-Abdeckung.
-
-Du kannst außerdem zur Entwicklung des Netzwerks beitragen, indem du Tests ausführst, neue Verbesserungen vorschlägst und Metriken bereitstellst.
-
-### Mining
-
-Miner benötigen vollständige Knoten, um auf alle Mining-bezogenen RPCs wie getblocktemplate und getmininginfo zuzugreifen.
-
-zcashd ermöglicht außerdem Mining zu abgeschirmter Coinbase. Miner und Mining-Pools können standardmäßig direkt minen, um abgeschirmte ZEC in einer z-Adresse anzusammeln.
-
-Lies [Den Mining-Leitfaden](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) oder tritt der Community-Forumseite für [Zcash Miner](https://forum.zcashcommunity.com/c/mining/13) bei.
-
-### Privatsphäre
-
-Der Betrieb eines vollständigen Knotens ermöglicht dir, alle Transaktionen und Blöcke im Zcash-Netzwerk unabhängig zu verifizieren.
-
-Der Betrieb eines vollständigen Knotens vermeidet einige Datenschutzrisiken, die mit der Nutzung von Diensten Dritter zur Überprüfung von Transaktionen in deinem Namen verbunden sind.
-
-Die Nutzung deines eigenen Knotens ermöglicht außerdem die Verbindung zum Netzwerk über [Tor](https://zcash.github.io/zcash/user/tor.html).
-Dies bietet den zusätzlichen Vorteil, dass andere Nutzer sich privat mit der .onion-Adresse deines Knotens verbinden können.
+- **Netzwerkgesundheit.** Jeder Knoten unterstützt die Dezentralisierung, trägt dazu bei, feindliche Kontrolle zu verhindern, und hält das Netzwerk gegenüber bestimmten Störungen widerstandsfähig. DNS-Seeder stellen eine Liste zuverlässiger Knoten bereit, damit Transaktionen weitergeleitet werden können.
+- **Unabhängige Überprüfung.** Du überprüfst jede Transaktion und jeden Block selbst. So vermeidest du einige Datenschutzrisiken, die entstehen, wenn du einen Drittanbieter mit der Überprüfung beauftragst.
+- **Private Verbindungen.** Dein eigener Knoten kann sich über [Tor](https://zcash.github.io/zcash/user/tor.html) mit dem Netzwerk verbinden. Andere Nutzer können deinen Knoten dann über seine .onion-Adresse privat erreichen.
+- **Mining.** Miner benötigen einen vollständigen Knoten für Mining-RPCs wie `getblocktemplate` und `getmininginfo`. Siehe [Mining-Leitfaden](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) oder die Forumseite der Community für [Zcash Miner](https://forum.zcashcommunity.com/c/mining/13).
+- **Netzwerkdaten.** Beispiele für Plattformen: [Zcash Block-Explorer](https://mainnet.zcashexplorer.app) und [Coin Metrics](https://docs.coinmetrics.io/info/assets/zec). Du kannst ebenfalls helfen, indem du Tests ausführst, Verbesserungen vorschlägst und Messwerte bereitstellst.
 
 ## Häufige Fehler
 
-- zcashd anhand der obigen Anweisungen erstellen und einen funktionierenden Knoten erwarten. Diese Binärdateien halten bei der Einstellungshöhe an.
-- Einen Knoten betreiben und annehmen, dass deine mobile Wallet ihn nun verwendet. Eine Light Wallet kommuniziert weiterhin mit dem Server, mit dem sie konfiguriert ist, bis du sie auf deinen eigenen verweist. Siehe [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes).
-- Nur `zebrad` betreiben und erwarten, dass sich Light Wallets verbinden. Der Knoten benötigt einen Indexer daneben, entweder lightwalletd oder [Zaino](/zcash-tech/zaino).
-- Nach Wallet-RPCs auf dem Knoten suchen. Schlüssel und Guthaben wurden zu Zallet verschoben.
+- zcashd zu erstellen oder zu installieren und einen funktionierenden Knoten zu erwarten. zcashd wurde bei der Einstellungshöhe angehalten und startet nicht erneut.
+- Einen Knoten zu betreiben und davon auszugehen, dass dein mobiles Wallet ihn jetzt verwendet. Ein Light-Wallet kommuniziert weiterhin mit dem Server, für den es konfiguriert wurde, bis du es auf deinen eigenen umstellst. Siehe [Light-Wallet-Knoten](/zcash-tech/lightwallet-nodes).
+- Nur `zebrad` zu betreiben und zu erwarten, dass sich Light-Wallets verbinden können. Neben dem Knoten wird ein Indexer benötigt, entweder lightwalletd oder [Zaino](/zcash-tech/zaino).
+- Wallet-RPCs auf dem Knoten zu suchen. Schlüssel und Kontostände wurden zu Zallet verlagert.
 
 ## Verwandte Seiten
 
-- [Zebra Vollständiger Knoten](/zcash-tech/zebra-full-node) - den empfohlenen Knoten installieren, konfigurieren und betreiben
-- [Zakura Knoten](/zcash-tech/zakura-node) - die zweite Knotenimplementierung, geforkt von Zebra
-- [Lightwallet-Knoten](/zcash-tech/lightwallet-nodes) - die Server, die Light Wallets abfragen
-- [Zaino](/zcash-tech/zaino) - der Rust-Indexer, der Light Wallets bereitstellt
-- [Zinder](/zcash-tech/zinder) - der Alpha-Indexer von Zcash Foundation für Zebra und Zakura
-- [Ausführen von Zcash-Diensten auf NixOS](/guides/zcash-nixos) - Zebra, Zakura und die Indexer als sandboxed NixOS-Dienste mit zcash.nix
-- [Zcash Wallet-Synchronisierung](/zcash-tech/zcash-wallet-syncing) - warum die Synchronisierung so funktioniert
+- [Zebra Vollständiger Knoten](/zcash-tech/zebra-full-node) – den empfohlenen Knoten installieren, konfigurieren und ausführen
+- [Zakura Knoten](/zcash-tech/zakura-node) – die zweite Knotenimplementierung, geforkt von Zebra
+- [Light-Wallet-Knoten](/zcash-tech/lightwallet-nodes) – die Server, die von Light-Wallets abgefragt werden
+- [Zaino](/zcash-tech/zaino) – der Rust-Indexer für Light-Wallets
+- [Zinder](/zcash-tech/zinder) – der Alpha-Indexer von Zcash Foundation für Zebra und Zakura
+- [Zcash-Dienste unter NixOS ausführen](/guides/zcash-nixos) – Zebra, Zakura und die Indexer als isolierte NixOS-Dienste mit zcash.nix
+- [Zcash Wallet-Synchronisierung](/zcash-tech/zcash-wallet-syncing) – warum die Synchronisierung so funktioniert
 
-## Weiterführendes Lernen
+## Weiterführende Informationen
 
-Lies [Support-Dokumentation](https://zcash.readthedocs.io/en/latest/)
-
-Tritt unserem [Discord-Server](https://discord.gg/zcash) bei oder kontaktiere uns auf [X](https://X.com/ZecHub)
+- [Support-Dokumentation](https://zcash.readthedocs.io/en/latest/)
+- [Discord-Server](https://discord.gg/zcash) oder melde dich über [X](https://X.com/ZecHub)

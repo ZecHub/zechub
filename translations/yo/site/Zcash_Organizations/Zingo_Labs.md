@@ -1,41 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[Oju opo wẹẹbu osise](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs** jẹ́ ẹgbẹ́ orísun-ṣíṣí (open-source) tó ń ṣe sọ́fitiwia (software) **Zcash** fún Àpò Owó (wallet) àti amáyédẹrùn (infrastructure). Ó ṣe Àpò Owó **Zingo** fún fóònù alágbèéká àti kọ̀ǹpútà orí tábìlì, ìkàwé sọ́fitiwia (library) Àpò Owó **Zingolib**, àti **Zaino**, olùtọ́ka (indexer) tó ń pèsè iṣẹ́ fún Àpò Owó àti àwọn aṣàwárí Búlọ́ọ̀kù (block explorers) láti ọ̀dọ̀ nódù (node) Zebra.
 
-ZingoLabs jẹ́ ẹgbẹ́ àwọn olùwòran tí a yà sọ́tọ̀ láti mú kí ìrírí ènìyàn sunwọ̀n síi. A gbàgbọ́ pé ìmọ̀-ẹ̀rọ yẹ kí ó ṣe àǹfààní fún aráyé àti pé a ń ṣe àṣeyọrí nípasẹ̀ ìbáṣepọ̀ pẹ̀lú àwọn ènìyàn. A ń ṣàwárí àwọn ìlànà tí ó mú kí èyí ṣeé ṣe.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan ń ṣiṣẹ́ gẹ́gẹ́ bí Dabobo DAO. A máa ń kó owó wa pamọ́ sí ilé ìṣúra kan níbi tí gbogbo ọmọ ẹgbẹ́ ti ní kọ́kọ́rọ́ ìwòye. A máa ń ná owó láti inú ilé ìṣúra náà nígbà tí àwọn ọmọ ẹgbẹ́ bá dìbò láti fọwọ́ sí àbá kan.
+## Ní ṣókí
 
-## Àwọn Iṣẹ́ Àkànṣe
+| | |
+|---|---|
+| **Àwọn ọjà** | Àpò Owó Zingo (fóònù alágbèéká àti kọ̀ǹpútà), Zingolib, Zaino, zingo-cli |
+| **Àwọn iṣẹ́ mìíràn** | Iṣẹ́ lórí àkójọpọ̀ Z3, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **Ìnáwó** | Zcash Community Grants àti àwọn orísun ìnáwó àyíká mìíràn |
+| **Ó ń bá ṣiṣẹ́ pọ̀ pẹ̀lú** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Àpò owó Zingo! ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Àpò ìpamọ́ Zingo jẹ́ àpò ìpamọ́ Zcash tí a ṣe fún ìbáṣepọ̀ pẹ̀lú àwọn olùlò, bó tilẹ̀ jẹ́ pé ó ní àwọn ẹ̀yà ara ẹ̀rọ tó ti wà fún àwọn olùlò tó ti wà ní ìlọsíwájú. Ó ń ṣe àtìlẹ́yìn fún àwọn adágún Sapling àti Ironwood tó ṣe kedere, ó ní ìwé àdírẹ́sì fún ìsanwó tó ń lọ lọ́wọ́, ó sì wà ní onírúurú èdè. Ó jẹ́ àpò ìpamọ́ àkọ́kọ́ tó ń ṣe àtìlẹ́yìn fún Orchard àti láti ṣe àgbékalẹ̀ àwọn ìrísí NU5.
+## Àpò Owó Zingo
 
-Ọ̀kan lára àwọn ohun pàtàkì ti Zingo! ni agbára rẹ̀ láti lo pápá Memo láti fúnni ní òye tó ṣeyebíye nípa àwọn ìṣòwò rẹ.
+Zingo jẹ́ Àpò Owó Zcash fún Android, iOS àti kọ̀ǹpútà. A gbé e kalẹ̀ lórí Zingolib, ó sì ní ìwé Àdírẹ́sì, Ọ̀rọ̀ Ìfiránṣẹ́ tí a dáàbò bò àti ọ̀pọ̀ èdè. O lè gba àwọn ìgbàsílẹ̀ láti [zingolabs.org](https://zingolabs.org/).
 
-Zingo 3.0 fún ẹ̀rọ alágbèéká (Oṣù Kẹwàá 31, 2026) ṣe àtìlẹ́yìn fún NU7, ó sì fi àwọn swap cross-chain tí a ṣe sínú rẹ̀ kún un nípasẹ̀ SwapKit. Ohun èlò PC ti ní àwọn swap SwapKit láti ìgbà ẹ̀dà 2.0.26, ó sì ti ń ṣe àtìlẹ́yìn fún NU7 Mainnet láti 2.0.27.
+- **Ironwood.** Zingo gbé ìtìlẹ́yìn Ironwood jáde nígbà tí Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì ṣiṣẹ́ ní ọjọ́ 28 Oṣù Keje 2026. Owó tí o bá fi ránṣẹ́ yóò lọ sínú Ironwood, owó ìyípadà rẹ yóò sì dúró sínú Orchard. Ìtújáde iOS pẹ́ nítorí àyẹ̀wò Apple. Zingo sọ pé ìtújáde yẹn kò tíì ní Àṣírí (privacy) mixnet Nym.
+- **Zingo 3.0 (31 Oṣù Kẹwàá).** A fi ìtìlẹ́yìn fún NU7 kún ohun èlò fóònù alágbèéká, a sì fi taabu Swap kan kún un pẹ̀lú àwọn iye owó tí a sọ tẹ́lẹ̀, àwọn ìdókòwò, ìtọ́pinpin ní àkókò gidi àti ìtàn, èyí tí a so mọ́ SwapKit Explorer. A tún ṣe àtúnṣe sí àwọn ojú ìbẹ̀rẹ̀ pàtàkì.
 
-Zingo! wà fún àwọn ẹ̀rọ alágbèéká àti àwọn kọ̀ǹpútà alágbèéká. O máa rí gbogbo àwọn ìgbàsílẹ̀ rẹ [Nibi](https://zingolabs.org/)
+Fún ìfiwéra rẹ̀ pẹ̀lú àwọn Àpò Owó mìíràn, wo àkójọ [Àwọn Àpò Owó](/wallets). Máa gba ohun èlò náà ní ojúlé tàbí ojú ìtajà òṣìṣẹ́ rẹ̀ nígbà gbogbo, kí o sì ka àwọn àkọsílẹ̀ ìtújáde kí o tó ṣe àfikún ìmúdójúìwọ̀n.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-API àti àpù ìdánwò tó ń fi iṣẹ́ zcash hàn fún lílo àpù. Zingolib pèsè ìkàwé fún zingo-mobile, àti àpù cli tó wà nínú rẹ̀ tí a ń pè ní zingo-cli, àpù àpò ìmọ́lẹ̀ àṣẹ tó ń bá àpù àtẹ ìtọ́kasí kan sọ̀rọ̀ bíi [Zaino](/zcash-tech/zaino).
+## Zingolib àti zingo-cli
 
-### Atọ́ka Zaino ([GitHub](https://github.com/zingolabs/zaino))
-Zaino jẹ́ olùtọ́ka Rust fún ẹ̀rọ Zcash blockchain, tí ẹgbẹ́ Zingo ṣe àgbékalẹ̀ rẹ̀. Ó jẹ́ olùtọ́ka nínú ẹ̀rọ náà [Àkójọpọ̀ Z3](/zcash-tech/z3-stack): ó ṣe àtọ́kasí àwọn ìwífún pq láti inú [Zebra](/zcash-tech/zebra-full-node) olùṣàyẹ̀wò àti olùpèsè àwọn àpò owó, àwọn olùṣàwárí, àti àwọn oníbàárà mìíràn. Ó jẹ́ ọ̀nà àtẹ̀lé sí lightwalletd.
+**Zingolib** ni ibi ìkàwé Rust tó wà lẹ́yìn Zingo. Ó ń fi àwọn iṣẹ́ Àpò Owó hàn fún àwọn ohun èlò mìíràn, **zingo-cli** sì jẹ́ Àpò Owó fẹ́ẹ̀rẹ́ tí a ń lò nípasẹ̀ ìlà àṣẹ, tó ń bá atọ́ka bíi Zaino sọ̀rọ̀. Wo [Zingolib àti àdánilẹ́kọ̀ọ́ Zaino](/guides/zingolib-and-zaino-tutorial).
 
-Zaino n pese awọn ẹya pataki fun awọn alabara ina, gẹgẹbi awọn apamọwọ ati awọn ohun elo ti ko nilo itan-akọọlẹ blockchain kikun, ati awọn alabara kikun tabi awọn apamọwọ. O tun ṣe atilẹyin fun awọn oluwadi bulọọki, fifun ni iwọle si blockchain ti a pari ati pq ti ko pari ati mempool ti ko pari ti a ṣakoso nipasẹ Zebra full validator.
+## Zaino
 
-`zcashd` dé ìdádúró End-of-Support rẹ̀ ní ọjọ́ 18 oṣù keje ọdún 2026 ní block 3,417,100 kò sì ṣètìlẹ́yìn fún Ironwood (NU6.3). Zaino ka ẹ̀rọ ìfàṣẹsí Zebra kan.
+**Zaino** jẹ́ atọ́ka Rust fún blockchain Zcash. Ó ń ka dátà chain láti ọ̀dọ̀ olùjẹ́rìí [Zebra](/zcash-tech/zebra-full-node), ó sì ń pèsè iṣẹ́ fún Àwọn Àpò Owó, àwọn olùṣàwárí àti àwọn oníbàárà mìíràn, títí kan chain tí a ti fìdí rẹ̀ múlẹ̀ àti mempool. Ó jẹ́ apá kan ti [àkójọpọ̀ Z3](/zcash-tech/z3-stack), ó sì jẹ́ ọ̀nà àropò fún lightwalletd, nítorí ìtìlẹ́yìn fún zcashd dópin ní ọjọ́ 18 Oṣù Keje 2026. Wo [Zaino](/zcash-tech/zaino).
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+A ti gba owó ìnáwó fún Zaino nípasẹ̀ Zcash Community Grants. A dá ìmọ̀ràn fún owó ìtìlẹ́yìn (grant) ìtọju ọdún kan sílẹ̀ ní Oṣù Karùn-ún 2026, ṣùgbọ́n a sún un síwájú ní Oṣù Kẹfà 2026 títí tí Zaino yóò fi múra sílẹ̀ fún lílò nínú iṣẹ́ gidi. Ṣàyẹ̀wò àwọn àkọsílẹ̀ ìtújáde iṣẹ́ náà fún ipò rẹ̀ lọ́wọ́lọ́wọ́.
 
-Àkójọ àwọn ohun èlò ìṣiṣẹ́ tí ó ń ṣe ìfilọ́lẹ̀ àti ìṣàkóso àwọn ìlànà Zcash. Èyí ni a ń lò fún ìdánwò ìṣọ̀kan nínú ìdàgbàsókè àwọn:
-- awọn alabara ina
-- àwọn atọ́ka
-- àwọn olùṣàyẹ̀wò
+## Àwọn iṣẹ́ mìíràn
 
-Ète rẹ̀ ni láti pèsè àyíká ìdánwò tó lágbára tó sì ṣeé yípadà fún àwọn nódù pàtàkì (àwọn olùṣàyẹ̀wò) bíi Zebra, àwọn olùtọ́kasí bíi Zaino, àti àwọn àpò ìfowópamọ́ oníbàárà bíi zingo-cli.
+| Iṣẹ́ | Ohun tí ó jẹ́ |
+|---|---|
+| Z3 | Ìsapá láti rọ́pò zcashd pẹ̀lú Zebra, Zaino àti Zallet. Ẹgbẹ́ Zingo sọ pé ó ń lo èyí tó pọ̀ jù nínú àkókò ìdàgbàsókè Rust rẹ̀ lórí rẹ̀ |
+| ZeWIF | Ọ̀nà ìṣàfihàn ìyípadà Àpò Owó, tí a ṣe pẹ̀lú Blockchain Commons |
+| ZExCavator | Iṣẹ́ ìgbàpadà fún àwọn fáìlì Àpò Owó àtijọ́, tí James Katz bẹ̀rẹ̀ pẹ̀lú àwùjọ Zcash Brasil. Iṣẹ́ náà ṣì ń lọ lọ́wọ́. Fún ìgbàpadà, wo [Ìgbàpadà owó](/using-zcash/recovering-funds) |
+| Chasqui | Iṣẹ́ tí ń kó àwọn ìṣirò Zcash jọ, tí ó sì ń mú wọn sunwọ̀n sí i |
+| zcash-local-net | Àwọn Irinṣẹ́ tí ń bẹ̀rẹ̀ tí wọ́n sì ń ṣàkóso àwọn nódù Zcash, àwọn atọ́ka àti àwọn light client fún ìdánwò ìṣọ̀kan |
 
-Àkójọpọ̀ àìṣeédá tí ó ń ṣe ni Zebrad, zainod, àti zcash-devtool `zcashd` ati awọn ilana lightwalletd joko lẹhin ti a ko ni atilẹyin `legacy-stack` ẹya ara ẹrọ ati pe a ti ṣeto fun yiyọ kuro.
+## Hackfest ní Rome
 
-Ní àfikún sí pípèsè àwọn irinṣẹ́ láti bẹ̀rẹ̀, ṣe àkójọ, àti gbé àwọn dátà ẹ̀wọ̀n Zcash (fún mainnet, testnet, àti regtest), a lo zcash-local-net láti inú àkójọ ìdánwò Zaino's láti ṣe àyẹ̀wò àwọn iṣẹ́ Lightwallet RPC tí a gbàlejò ní Zaino (wo [Àwọn ìwé ìdánwò Zaino](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md)).
+Ẹ̀bùn Zcash Community Grants tí a fọwọ́ sí ní Oṣù Kejì 2026 sanwó fún hackfest Zingo Labs ọ̀sẹ̀ méjì kan ní Rome ní Oṣù Karùn-ún. Gẹ́gẹ́ bí àkọsílẹ̀ tó tẹ̀ lé e ṣe sọ, àwọn olùkópa so mixnet Nym pọ̀ mọ́ Zingolib, kí àwọn Àpò Owó tó dá lórí Zingolib lè fi àwọn Ìṣípò Owó (transaction) ránṣẹ́ sí Nẹ́tíwọ́ọ̀kì nípasẹ̀ Nym, wọ́n sì lọ sí Zcash Dev Summit, ZKProof àti Eurocrypt.
+
+## Àwọn ojú-ìwé tó jọmọ́
+
+- [Zaino](/zcash-tech/zaino): àlàyé kíkún nípa atọ́ka náà
+- [Àkójọpọ̀ Z3](/zcash-tech/z3-stack): Zebra, Zaino àti Zallet
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): ó ń bójú tó Zebra, ó sì ń bá Zingo Labs ṣiṣẹ́ lórí Zaino
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): ó ń pèsè owó fún àwọn iṣẹ́ Zingo Labs
+- [Ìgbàpadà owó](/using-zcash/recovering-funds): àwọn irinṣẹ́ fún Àwọn Àpò Owó àtijọ́
+
+## Àwọn orísun
+
+- [Ironwood nínú Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833), Àpéjọ Àwùjọ Zcash, 28 Oṣù Keje 2026
+- [Zingo Ìtújáde 3.0.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: Zcash láti ọ̀dọ̀ gbogbo ènìyàn fún gbogbo ènìyàn](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Àpéjọ Àwùjọ Zcash
+- [Zingo Labs Hackfest, Ìmọ̀ràn fún Owó ìtìlẹ́yìn](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602) àti [Zaino Unchained](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Àpéjọ Àwùjọ Zcash

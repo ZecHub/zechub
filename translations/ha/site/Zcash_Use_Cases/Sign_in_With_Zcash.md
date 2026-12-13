@@ -2,119 +2,106 @@
 
 <span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Matsakaici - minti 7</span>
 
-## Takaitaccen bayani
+Ku shiga ta hanyar tabbatar da cewa kuna da iko kan adireshin karbar kudi [address] na Zcash, maimakon amfani da kalmar sirri. Domin adireshoshin Mai kariya ta sirri [shielded] suna ɓoye ma'auni da tarihin mu'amalar kudi, tabbatar da ikon mallaka ba ya fallasa harkokin kuɗinku. A halin yanzu ana amfani da tsaruka 2: sanya hannu kan ƙalubale, ko aika biyan kuɗi na Mai kariya ta sirri tare da lamba a cikin sakon sirri [memo]. Wannan tsarin yana nan a matakin farko, ba tare da wani ƙa'idar aiki da aka amince da ita ba, kuma aiwatarwa daban-daban ba sa aiki tare.
 
-- Ku shiga ta hanyar tabbatar da cewa kuna da iko a kan adireshin karɓar kuɗi na Zcash, maimakon amfani da kalmar sirri
-- Ana amfani da tsare-tsare guda 2: **sa hannu kan ƙalubale**, ko **aika biyan kuɗi mai kariya ta sirri tare da lamba a cikin sakon sirri**
-- Tun da adireshoshin masu kariya ta sirri suna ɓoye ma'auni da tarihin mu'amaloli, tabbatar da iko ba ya tona asirin kuɗin ku
-- Wannan tsari sabo ne. Har yanzu babu wani ƙa'ida da aka amince da ita, kuma tsarin aiwatarwa ba sa aiki tare
-
-<br/>
-
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ga wa wannan ya dace?
-
-- Masu habbaka manhaja da ke son shiga ba tare da kalmar sirri ba, ba tare da tattara bayanan sirri ba
-- Masu amfani da ba sa son ba kowane shafi adireshin imel ɗinsu
-- Duk wanda ke son shiga ba tare da haɗa tarihin kuɗinsa da asusu ba
-
-<br/>
+Wannan jagora an yi shi ne ga masu habbaka manhaja [developer] da ke son shiga ba tare da kalmar sirri ba, ba tare da tattara bayanan sirri ba, da kuma masu amfani da suka gwammace kada su ba kowane shafi adireshin imel ɗinsu.
 
 ## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Matsalar
 
-Yawancin zaɓuɓɓukan shiga suna fallasa wasu bayanai:
+Yawancin hanyoyin shiga suna fallasa wani abu:
 
-- **Kalmomin sirri da imel** suna ƙirƙirar asusu da ke da alaƙa da ainihin ku, kuma duka suna shiga cikin bayanan asirin da aka sace
-- **Shiga ta kafofin sada zumunta** yana sanar da mai samar da tantance ainihi duk wuraren da kuka shiga da lokacin da kuka shiga
-- **Shiga da wallet a kan chain masu bayyane ga jama'a** ya fi muni fiye da yadda yake gani. Haɗa wallet na iya bai wa shafin dukkan ma'aunin ku da tarihin mu'amalolin ku, har abada
+- **Kalmar sirri da imel** suna ƙirƙirar asusu da ke da alaƙa da ainihinku, kuma duka biyun sukan shiga cikin tarin bayanan da aka sace
+- **Shiga ta hanyar kafofin sada zumunta** yana sanar da mai bayar da shaidar ainihi duk wuraren da kuka shiga da kuma lokacin da kuka shiga
+- **Shiga da wallet a kan blockchain na bayyane ga jama'a** ya fi muni fiye da yadda yake gani. Haɗa wallet na iya bai wa shafin damar ganin duk ma'aunin kuɗinku da tarihin mu'amalar kudi, har abada
 
-Yawanci sai kun zaɓi tsakanin sauƙi da fallasa bayanai.
+Yawanci sai kun zaɓi tsakanin sauƙin amfani da bayyana bayanai.
 
 <br/>
 
 ## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="spark icon"/> Me ya sa Zcash?
 
-Zcash yana raba *tabbatar da iko* da *bayyana kuɗi*:
+Zcash yana raba *tabbatar da iko* da *bayyana harkokin kuɗi*:
 
-- **Adireshoshin masu kariya ta sirri** suna ɓoye ma'auni da tarihin mu'amaloli, don haka tabbatar da cewa kuna da ɗaya ba ya bayyana abin da kuke da shi
-- **Saƙonnin sirri masu rufaffen bayanai** na iya ɗaukar lambar shiga ta amfani sau ɗaya a ɓoye cikin mu'amalar kuɗi
-- **Viewing keys** suna ba da damar bayyana zaɓaɓɓun bayanai, don haka ana iya bai wa manhaja damar karantawa daidai abin da take buƙata, ba wani abu fiye da haka ba
-
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Yadda Ake Aiki
-
-Akwai hanyoyi guda 2. Dukansu suna ƙarewa da manhajar ta riƙe wani tabbataccen alama na ku, ba tare da kalmar sirri ba.
-
-### Hanya ta 1: Sa hannu kan ƙalubale
-
-1. Manhajar tana samar da ƙalubale bazuwar da za a yi amfani da shi sau ɗaya
-2. Wallet ɗin ku yana sa hannu kan ƙalubalen da maɓallin da ke bayan adireshin ku
-3. Manhajar tana tabbatar da tabbacin dijital ɗin sannan ta shigar da ku
-
-Ba a watsa komai, don haka babu kudin sarrafa mu'amalar kuma ba sai an jira tubalin bayanai ba. Ƙa'idar da ta dace ita ce [ZIP 304, Sapling Sa hannun Adireshi](https://zips.z.cash/zip-0304), wadda har yanzu daftari ce, don haka tallafin sa hannu kan saƙonni ya bambanta daga wallet zuwa wallet.
-
-### Hanya ta 2: Tabbatar da shi ta hanyar biyan kuɗi mai kariya ta sirri
-
-1. Manhajar tana samar da lambar amfani sau ɗaya kuma ta nuna buƙatar biyan kuɗi
-2. Kuna aika mu'amalar kuɗi mai kariya ta sirri ta ƙaramar ƙima tare da lambar a cikin sakon sirri
-3. Manhajar tana sa ido kan sakon sirrin, ta daidaita lambar, sannan ta shigar da ku
-
-Wannan yana aiki da wallet da tuni suke tallafa wa sakonnin sirri, wato mafi yawansu. Abin da za ku yi la'akari da shi shi ne yana cin kudin sarrafa mu'amalar hanyar sadarwa, kuma sai kun jira tabbatarwa.
-
-### Tsare adireshin a ɓoye
-
-Manhaja ba sai ta adana adireshin ku ba don ta gane ku. Wasu tsarin aiwatarwa suna haɗa hash ɗin adireshin da wani ƙima na musamman ga manhajar, don haka kowane shafi yana ganin wani tabbataccen alama dabam na mai amfani ɗaya. Wannan yana hana shafuka kwatanta bayanai don haɗa asusunku.
+- **Adireshoshin Mai kariya ta sirri** suna kiyaye ma'auni da tarihin mu'amalar kudi a sirrance, don haka tabbatar da cewa kuna da ɗaya ba ya bayyana abin da kuke da shi
+- **Sakonni na sirri masu rufaffen bayanai [encrypted]** na iya ɗaukar lambar shiga ta amfani da sau ɗaya a ɓoye a cikin mu'amalar kudi
+- **Viewing keys** suna ba da damar bayyana zababbun bayanai [selective disclosure], don haka ana iya bai wa manhaja damar karantawa daidai abin da take buƙata, ba wani abu fiye da haka ba
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Abubuwan da za a yi la'akari da su
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Yadda Ake Yin Sa
 
-Ya dace ku fahimce su kafin ku gina wani abu a kansa ko ku dogara da shi.
+An bullo da hanyoyi 2. Duka biyun suna ƙarewa ne da manhajar ta riƙe wani tabbataccen mai gano ku, ba tare da kalmar sirri ba.
 
-| | Sa hannu kan ƙalubale | Biyan kuɗi mai kariya ta sirri |
+### Hanya ta 1: Sanya hannu kan ƙalubale
+
+1. Manhajar tana ƙirƙirar ƙalubale bazuwar da za a yi amfani da shi sau ɗaya
+2. Wallet ɗinku yana sanya hannu kan wannan ƙalubale da maɓallin da ke bayan adireshin karbar kudi ɗinku
+3. Manhajar tana tantance tabbacin dijital [signature] kuma ta shigar da ku
+
+Ba a watsa komai ba, don haka babu kudin sarrafa mu'amalar [fee] kuma ba sai an jira tubalin bayanai [block] ba. Ƙayyadadden bayanin da ya dace shi ne [ZIP 304, Sapling Tabbacin Dijital na Adireshi](https://zips.z.cash/zip-0304), wanda har yanzu daftari ne, don haka tallafin sanya hannu kan saƙonni a wallets ya bambanta.
+
+### Hanya ta 2: Tabbatar da shi ta hanyar biyan kuɗi na Mai kariya ta sirri
+
+1. Manhajar tana ƙirƙirar lambar amfani da sau ɗaya kuma ta nuna buƙatar biyan kuɗi
+2. Kuna aika ƙaramin mu'amalar kudi ta Mai kariya ta sirri tare da lambar a cikin sakon sirri
+3. Manhajar tana sa ido kan sakon sirri, ta dace da lambar, sannan ta shigar da ku
+
+Wannan yana aiki da wallets da tuni suke tallafa wa sakonnin sirri a yau, kuma yawancinsu haka suke. Abin da za ku yi la'akari da shi shi ne yana cin kudin sarrafa mu'amalar cibiyar sadarwa, kuma za ku jira tabbatarwa.
+
+### Kiyaye adireshin a sirrance
+
+Ba dole ba ne manhaja ta adana adireshin karbar kuɗinku don gane ku. Wasu aiwatarwa suna haɗa shi da wata ƙima ta musamman ga manhajar, su yi masa hash, ta yadda kowane shafi zai ga wani mai gano mai ɗorewa dabam na mai amfani ɗaya. Wannan yana hana shafuka kwatanta bayanai don haɗa asusunku.
+
+<br/>
+
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Abubuwan Da Za A Yi La'akari Da Su
+
+Yana da kyau ku fahimci waɗannan kafin ku gina wani abu a kai ko ku dogara da shi.
+
+| | Ƙalubalen da aka sanya wa hannu | Biyan kuɗi na Mai kariya ta sirri |
 |---|---|---|
-| Kuɗi | Kyauta | Kudin sarrafa mu'amalar hanyar sadarwa a kowane shiga |
-| Sauri | Nan take | Ana jira tabbatarwa |
-| Tallafin wallet | Ƙarami, ZIP 304 daftari ne | Faɗi, sakonnin sirri kawai ake buƙata |
-| Yana barin rikodi a kan chain | A'a | I, akwai mu'amalar kuɗi |
+| Kuɗi | Kyauta | Kudin sarrafa mu'amalar cibiyar sadarwa a kowane shiga |
+| Sauri | Nan take | Ana jiran tabbatarwa |
+| Tallafin wallet | Ƙayyadadde, ZIP 304 daftari ne | Yadu, sakonnin sirri kawai ake buƙata |
+| Barin rikodi a kan chain | A'a | E, akwai mu'amalar kudi |
 
-Ƙuntatawa da suka shafi duka:
+Iyakokin da suke da alaƙa da juna:
 
-- **Babu hanyar dawo da asusu ta tsohuwa.** Rasa maɓalli yana nufin rasa asusu, sai dai idan manhajar ta ƙirƙiri hanyar dawo da shi
-- **Sake amfani da adireshi na iya haɗa ku.** Amfani da adireshi ɗaya a shafuka da yawa yana sake haifar da matsalar bin diddigi, shi ya sa alamomin da suka kebanta da manhaja suke da muhimmanci
-- **Babu ƙa'ida da aka amince da ita.** Kowace manhaja tana da nata tsari, don haka shiga da aka ƙera wa ɗaya ba zai yi aiki da wata ba
-- **Ba ya ba da ɓoyuwar ainihi da kansa.** Yana ɓoye kuɗin ku daga manhajar, amma manhajar na iya ci gaba da bin diddigin abin da kuke yi bayan kun shiga
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kurakuran da ya kamata a guje musu
-
-- Sake amfani da lambar ƙalubale. Kowace lamba ya kamata a yi amfani da ita sau ɗaya kuma ta ƙare da sauri, ko kuma wani zai iya sake amfani da lambar da aka kama
-- Neman masu amfani su aika kuɗi mai yawa don shiga. Biyan kuɗin hujja ne, don haka ya kamata ƙimarsa ta yi ƙanƙanta sosai
-- Ajiye adireshin asali alhali alama ta musamman ga manhaja za ta yi wannan aikin
-- Zaton sa hannu kan saƙonni yana aiki a ko'ina. Ku bincika wallet ɗin da masu amfani da ku suke da su da gaske
-- Ɗaukar sakon sirri a matsayin sirri bayan an aika shi. Yana tabbatar da cewa mai aikawa ya aikata, amma ba kalmar sirri ba ce
+- **Babu hanyar dawo da asusu ta tsohuwa.** Rasa maɓalli yana nufin rasa asusu, sai dai idan manhajar ta tsara hanyar dawo da shi
+- **Sake amfani da adireshi na iya haɗa bayananku.** Amfani da adireshi ɗaya a shafuka da yawa yana sake haifar da matsalar sa ido, shi ya sa masu gano bayanai na musamman ga manhajoji suke da muhimmanci
+- **Babu ƙa'idar aiki da aka amince da ita.** Kowace manhaja tana da nata tsari, don haka shiga da aka gina wa wata ba zai yi aiki da wata ba
+- **Ba ya sa ku zama marasa ganewa shi kaɗai.** Yana ɓoye harkokin kuɗinku daga manhajar, amma manhajar na iya ci gaba da tattara bayanan halayenku da zarar kun shiga
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Ayyukan da ke binciken wannan
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kurakuran Da Ya Kamata A Guje Musu
 
-An gina waɗannan ne don ɓangaren **Zcash Shiga** na [ZecHub Hackathon 3.0](https://zechub.wiki/hackathon). Gwaje-gwaje ne, ba kayayyakin da suka kammala ba, kuma suna nuna yadda za a iya gina wannan ra'ayi ta hanyoyi mabambanta.
-
-- **ZecAuth** - ƙa'idar haɗa wallet don Zcash, irin abin da WalletConnect yake yi a wasu wurare. Manhajar tana nuna lambar QR ko hanyar haɗin `zecauth://` mai ɗauke da ƙalubale tare da ikon da take buƙata, kamar shiga, buƙatar biyan kuɗi, ko damar duba bayanai. Babu mu'amalar kuɗi, babu kudin sarrafa mu'amalar, babu hulɗa da chain. Tana zuwa da rubutacciyar ƙa'idar aiki tare da lambar manhajar
-- **ZShield** - yana mayar da adireshi mai kariya ta sirri zuwa W3C DID da tantancewar OpenID Connect. Mai binciken yanar gizo yana samar da maɓallai biyu, uwar garke tana fitar da nonce ta hanyar mu'amala mai kama da ZIP 304, wallet yana sanya hannu, sannan uwar garken tana dawo da JWT. Tun da sakamakon ya dace da OIDC, manhajojin da ake da su na iya amfani da shi ba tare da haɗa su ta musamman ba
-- **ZecPass** - yana tabbatar da mallaka ta hanyar saƙon sirri mai sa hannu, kuma an gina shi yadda manhajar ba za ta taɓa sanin adireshin mai amfani ba. Yana samar da hash da ya kebanta da manhaja don amfani a matsayin tabbataccen alama, yana tabbatar da cewa ƙalubale na amfani sau ɗaya ne kuma yana da iyakar lokaci, sannan yana zuwa da maɓallin React da za a iya saka kai tsaye tare da ɗakin karatu na Node don tabbatarwa
-- **Portal** - shiga ta hanyar aika mu'amalar kuɗi mai kariya ta sirri mai ɗauke da lambar amfani sau ɗaya a cikin sakon sirri, a kan babban hanyar sadarwa. Ana sake amfani da wannan tsari don buɗe abun ciki da aka biya da kuma aikawa ko karɓar kuɗi ta hanyar haɗi
-- **ZcashMe** - yana amfani da biyan kuɗi mai kariya ta sirri a matsayin hujjar ainihi, kuma yana mai da hankali ga tazarar da ke tsakanin kwamfutar tebur da wayar hannu, don kada shiga ta kwamfutar tafi-da-gidanka ta buƙaci kari na mai binciken yanar gizo
-- **ZBooks** - kayan aikin lissafi da biyan kuɗi da ke ɗaukar shiga da Zcash a matsayin ginshiƙin tantancewa da za a sake amfani da shi, maimakon samfurin kansa, kuma yana karanta bayanan taskar kuɗin al'umma ta hanyar Unified Full Viewing Key
+- Sake amfani da lambar ƙalubale. Ya kamata kowace lamba ta yi aiki sau ɗaya kawai kuma ta ƙare da sauri, ko kuma wanda ya kama ta zai iya sake amfani da ita
+- Neman masu amfani su aika kuɗi mai yawa don shiga. Biyan kuɗin hujja ne, don haka adadin ya kamata ya zama kaɗan ƙwarai
+- Adana adireshin asali alhali mai gano bayanai na musamman ga manhaja zai yi aiki iri ɗaya
+- Zaton cewa sanya hannu kan saƙo yana aiki a ko'ina. Ku bincika wallets ɗin da masu amfani da ku suke da su a zahiri
+- Ɗaukar sakon sirri a matsayin sirri bayan an aika shi. Yana tabbatar da cewa mai aikawa ya yi aikin, ba kalmar sirri ba ce
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Shafuka masu alaƙa
+## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Ayyukan Da Ke Binciken Wannan
 
-- [Sakonnin sirri](/using-zcash/memos) - yadda sakonnin sirri masu rufaffen bayanai suke aiki, da yadda lambar shiga ke tafiya a cikinsu
+An gina waɗannan ne domin ɓangaren **Shiga da Zcash** na Gasar Habbaka Manhaja ta [ZecHub 3.0](https://zechub.wiki/hackathon). Gwaje-gwaje ne, ba kayayyakin da suka kammala ba, kuma suna nuna yadda za a iya gina abu ɗaya ta hanyoyi daban-daban.
+
+- **ZecAuth** - ƙa'idar haɗa wallet da Zcash, mai kama da abin da WalletConnect ke yi a wasu wurare. Manhajar tana nuna lambar QR ko mahaɗin `zecauth://` mai ɗauke da ƙalubale tare da ikon da take nema, kamar shiga, buƙatun biyan kuɗi, ko damar kallo. Babu mu'amalar kudi, babu kudin sarrafa mu'amalar, babu hulɗa da chain. Tana zuwa da rubutaccen ƙayyadadden bayanin ƙa'idar aiki tare da lambar
+- **ZShield** - yana mai da adireshin Mai kariya ta sirri zuwa W3C DID da kuma asalin OpenID Connect. Mai bincike yana ƙirƙirar maɓallan biyu, uwar garke tana fitar da nonce ta hanyar haɗin aiki irin na ZIP 304, wallet yana sanya hannu a kai, sannan uwar garken ta mayar da JWT. Domin sakamakon ya dace da OIDC, manhajojin da ake da su za su iya amfani da shi ba tare da buƙatar haɗawa ta musamman ba
+- **ZecPass** - yana tabbatar da mallaka ta hanyar sakon sirri da aka sanya wa hannu, kuma an gina shi ta yadda manhajar ba za ta taɓa sanin adireshin mai amfani ba. Yana samar da hash mai iyaka ga manhaja don amfani da shi a matsayin tabbataccen mai gano bayanai, yana tabbatar da cewa ƙalubale na amfani da sau ɗaya ne kuma yana da ƙayyadadden lokaci, sannan yana zuwa da maɓallin React da za a iya saka kai tsaye da ɗakin karatu na Node don tantancewa
+- **Portal** - shiga ta hanyar aika mu'amalar kudi ta Mai kariya ta sirri mai lambar amfani da sau ɗaya a cikin sakon sirri, yana aiki a mainnet. Ana sake amfani da wannan tsarin don buɗe abun ciki na biyan kuɗi da kuma aika ko karɓar kuɗi ta hanyar mahaɗi
+- **ZcashMe** - yana amfani da biyan kuɗi na Mai kariya ta sirri a matsayin hujjar ainihi, kuma ya mayar da hankali kan tazarar da ke tsakanin kwamfutar tebur da wayar hannu, don shiga a kwamfutar tafi-da-gidanka ba tare da buƙatar ƙarin shirin mai bincike ba
+- **ZBooks** - kayan aikin lissafin kuɗi da biyan kuɗi ga mutane, wanda ke ɗaukar shiga da Zcash a matsayin ginshiƙin tantancewa da za a iya sake amfani da shi, maimakon shi ne ainihin samfurin, kuma yana karanta bayanan taskar kudin al'umma ta hanyar Unified Full Viewing Key
+
+<br/>
+
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Shafuka Masu Alaƙa
+
+- [Sakonnin Sirri](/using-zcash/memos) - yadda sakonnin sirri masu rufaffen bayanai ke aiki, da kuma yadda lambar shiga ke tafiya a cikinsu
 - [Viewing Keys](/zcash-tech/viewing-keys) - bayar da damar karantawa kawai ba tare da miƙa ikon kashe kuɗi ba
-- [Ajiye bayanai da ZEC masu kariya ta sirri](/zcash-use-cases/keeping-records-with-shielded-zec) - ra'ayin bayyana zaɓaɓɓun bayanai iri ɗaya, amma an yi amfani da shi wajen lissafi
-- [Aika kuɗi ba tare da bayyana ainihi ba](/zcash-use-cases/send-money-without-linking-identity) - dalilin da ya sa sake amfani da adireshi ke raunana sirrin kuɗi
+- [Adana Bayanai Ta Amfani da ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) Mai Kariya Ta Sirri - irin wannan ra'ayin bayyana zababbun bayanai, amma an yi amfani da shi wajen lissafin kuɗi
+- [Aika Kuɗi Ba Tare da Haɗa Ainihi Ba](/zcash-use-cases/send-money-without-linking-identity) - dalilin da ya sa sake amfani da adireshi ke raunana sirrin kudi
 
 <br/>

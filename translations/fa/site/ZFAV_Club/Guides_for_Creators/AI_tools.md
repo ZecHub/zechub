@@ -23,7 +23,7 @@
 
 ### ابزارهای پولی:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - پرداخت با ZEC / 2Zs برای GPT-3.5 و GPT-4، چند سنت به ازای هر پرامپت
+- [Free2Z Chat2Z](https://free2z.com/ai) - پرداخت با ZEC / 2Zs برای GPT-3.5 و GPT-4‏، چند سنت به ازای هر پرامپت
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20 در ماه.
 
 ## تولید تصویر
@@ -32,7 +32,7 @@
 
 - بات [ImgnAI](https://imgnai.com/) در Discord یا Telegram - [راهنمای شروع](https://imgnai.gitbook.io/imgnai/) و 
 همچنین اکنون [وب‌اپ ImgnAI](https://app.imgnai.com/home) با ورود از طریق حساب جداگانه
-ورود با X، Google، Discord، Telegram
+ورود با X‏، Google‏، Discord‏، Telegram
 - [Bing Dalle3](https://www.bing.com/create) - نسخه‌ی رایگان ممکن است کند باشد
 - [Adobe Firefly](https://www.adobe.com/ee/sensei/generative-ai/firefly.html) - مقدار محدودی به‌صورت رایگان
 - [Ideogram](https://ideogram.ai/login) - در تولید متن واقع‌گرایانه و خوانا روی تصاویر خوب عمل می‌کند

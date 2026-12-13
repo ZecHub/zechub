@@ -26,9 +26,9 @@ BTCPay Server를 사용하면 판매자가 청구서(invoice)를 만들고 자�
 
 <a id="why-use-btcpay-server-with-zcash"></a>
 
-## 프라이버시 및 자금 관리
+## 프라이버시 및 자금 관리 (Zcash payment)
 
-완전히 거래정보 보호된 Zcash 결제는 공개 블록체인(blockchain) 관찰자로부터 송금자, 수취인 및 전송 금액을 숨깁니다. 거래(transaction)는 여전히 블록체인에 존재하며, 수수료(fee) 같은 정보는 공개 상태로 남습니다. 투명 주소(address)가 포함된 결제는 해당 투명 측의 정보를 노출합니다. [Zcash 거래의 구조](https://zodl.com/anatomy-of-zcash/)를 참조하십시오.
+완전히 거래정보 보호된 Zcash 결제(Zcash payment)는 공개 블록체인(blockchain) 관찰자로부터 송금자, 수취인 및 전송 금액을 숨깁니다. 거래(transaction)는 여전히 블록체인에 존재하며, 수수료(fee) 같은 정보는 공개 상태로 남습니다. 투명 주소(address)가 포함된 결제는 해당 투명 측의 정보를 노출합니다. [Zcash 거래의 구조](https://zodl.com/anatomy-of-zcash/)를 참조하십시오.
 
 거래정보 보호는 고객이 상점에 제공하는 정보를 없애지 않습니다. 판매자는 여전히 주문 및 결제 세부 정보를 알며, 결제 서버와 웹 트래픽을 처리하는 모든 서비스도 각자의 가시성을 가집니다. 결제 데이터뿐 아니라 고객 기록도 보호하십시오.
 

@@ -1,15 +1,11 @@
-# Brand names found translated but not yet in preserveVerbatim.
-# Regenerate with: node scripts/check-brand-drift.mjs --update
 # A name leaves this file by being protected (and repaired), not by being deleted.
-Coinmetrics
+Archive
+# Brand names found translated but not yet in preserveVerbatim.
 Crate
-HuggingFace
+Ethereum
+Freedom
 Playground AI
-Snapshot
-Wired
-Zcash Block Explorer
+# Regenerate with: node scripts/check-brand-drift.mjs --update
 Zcash Community
-Zcash Readthedocs
 Zero-Knowledge
-Zimppy
 ZIPs

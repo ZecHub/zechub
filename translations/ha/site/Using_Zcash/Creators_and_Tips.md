@@ -2,141 +2,65 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
 </a>
 
-# Zcash Kayan aikin Masu Ƙirƙira: Ba da Goro da Dandalin Bayanan Martaba
+# Zcash Kayan aikin software [Tools] ga masu ƙirƙira
 
-> **Cikakken jagora kan kayan aikin ba da goro da bayanan martaba masu kiyaye sirrin kudi da aka gina a kan Zcash, don masu ƙirƙirar abun ciki, cypherpunks, da al'ummar da ke kula da sirrin kudi.**
+Kayan aikin al'umma guda 2 suna ba masu ƙirƙira damar samun kuɗi a cikin ZEC ba tare da bayyana kuɗin shigarsu ba. Zcash.me yana wallafa bayanin martaba mai ɗauke da adireshin karɓar kuɗinku, sannan TIPZ yana bai wa masoya damar ba ku tukuici da wasu kuɗaɗen dijital yayin da ku ke karɓar ZEC mai kariya ta sirri [shielded]. Dukansu ayyuka ne na wasu kamfanoni, saboda haka ku bincika shafukan da kanku kafin aika kuɗi.
 
----
+## A taƙaice
 
-## Teburin Abubuwan da ke Ciki
+| | Zcash.me | TIPZ |
+|---|---|---|
+| **Menene shi** | Kundin bayanan martabar Zcash da aka tantance | Mahadar karɓar tukuici ta sirri |
+| **Shafin yanar gizo** | [zcash.me](https://zcash.me/) | [tipz.cash](https://tipz.cash/) |
+| **Asusun X** | [@zcashme](https://x.com/zcashme) | [@tipz_cash](https://x.com/tipz_cash) |
+| **Mahadar ku** | `zcash.me/[username]` | `tipz.cash/@[username]` |
+| **Wanda ke biya** | Mai aikawa yana amfani da wallet nasa, sannan ya aika ZEC | Masoyi yana biya da ETH, USDC, USDT ko SOL, sannan a canza shi zuwa ZEC |
+| **Kudin sarrafa mu'amalar dandali** | Ba a lissafa ba | Kudin sarrafa mu'amalar dandali 0% |
 
-1. [Zcash.me](#zcashme)
-2. [TIPZ](#tipz)
-   - [Dalilin da Sirrin Kudi ke da Muhimmanci ga Masu Ƙirƙira](#why-privacy-matters-for-creators)
-3. [Hoton Bayani / Misali](#visual--analogy)
-4. [Shafuka Masu Alaƙa](#related-pages)
+## Zcash.me
 
----
+Zcash.me kundin bayanan martaba ne, wato “Linktree na Zcash”. Kowane bayanin martaba yana nuna suna, taƙaitaccen tarihin mutum, mahadun shafukan sada zumunta da adireshin karɓar kuɗi guda ɗaya da za a iya kwafa, tare da tambarin tantancewa ga asusun da aka tabbatar.
 
-## Taƙaitaccen Bayani
+### Kafa bayanin martaba
 
-* Kayan aikin Zcash guda biyu suna taimaka wa masu ƙirƙira su karɓi kuɗi cikin sirri. Zcash.me yana ba ku shafin bayanin martaba mai ɗauke da adireshin karbar kuɗi mai kariya ta sirri, yayin da TIPZ ke ba masoya damar tura muku goron kuɗi.
-* Da Zcash.me, kuna raba hanyar haɗi guda ɗaya, `zcash.me/[username]`, wadda ke nuna adireshin karɓar kuɗi na haɗaka da asusunku na shafukan sada zumunta.
-* Da TIPZ, masoya za su iya ba ku goron kuɗi ta wasu kudaden dijital, kuma kowane goro yana zuwa gare ku a matsayin ZEC mai kariya ta sirri.
-* Kayan aikin biyu suna buƙatar adireshin karɓar kuɗi na haɗaka (`u1...`).
-* Goron kuɗi zuwa adireshin karɓar kuɗi mai kariya ta sirri yana ɓoye kuɗin shigarku da ma'aunin wallet daga idon jama'a.
+1. Ku buɗe [zcash.me](https://zcash.me/) sannan ku zaɓi **Shiga**.
+2. Ku zaɓi sunan mai amfani, sannan ku ƙara taƙaitaccen tarihin mutum da hoton bayanin martaba.
+3. Ku liƙa adireshin karɓar kuɗi guda ɗaya (`u1...`). Ku yi amfani da mai karɓar kuɗi mai kariya ta sirri domin biyan kuɗin ya kasance na sirri.
+4. Ku haɗa asusun X ɗinku da sauran bayanan martabarku domin samun tambarin tantancewa.
+5. Ku raba mahadarku, `zcash.me/[yourusername]`.
 
-## Bayani Mai Muhimmanci
+## TIPZ
 
-### Zcash.me
+TIPZ ƙa'idar karɓar tukuici ta sirri ce ga masu ƙirƙira. Masoya suna buɗe mahadarku, su zaɓi adadi, kuma za su iya ƙara Kimar kudi ta sirri da aka rufaffen bayanai. Za su iya biya da ETH, USDC, USDT ko SOL, sannan a tura biyan kuɗin a canza shi domin ku karɓi ZEC mai kariya ta sirri.
 
-![Zcash.me Logo](/content-images/_unavailable.svg)
+| Masoyi yana biya da | Cibiyar sadarwa |
+|---|---|
+| ETH | Ethereum |
+| USDC, USDT | Blockchain daban-daban |
+| SOL | Solana |
+| ZEC | Zcash kai tsaye |
 
-#### Bayani Gabaɗaya
+Abin da aikin ke tallatawa:
 
-**Zcash.me** kundin bayanan martaba ne da dandalin gano mutane, wanda ke sauƙaƙa wa kowa ya nemo masu amfani da Zcash, ya kuma aika musu da ZEC. Yana aiki kamar “Linktree na Zcash” — hanya mai sauƙi ta raba adireshin karɓar kuɗi mai kariya ta sirri da kasancewarku a shafukan sada zumunta ta hanyar haɗi guda ɗaya.
+- **Babu kudin sarrafa mu'amalar dandali**, kuma ana ba da tukuicin ba tare da riƙe kuɗin a madadin wani ba, don haka kuɗin yana zuwa wallet ɗinku.
+- **Isarwa mai kariya ta sirri**, don haka ba a ganin ma'aunin kuɗinku da kuɗin shigarku a kan blockchain.
+- **Saƙonnin sirri** da ke tafiya tare da tukuicin.
+- **Babu KYC** kuma babu asusun da za a iya dakatarwa.
 
-| Abu              | Bayani |
-|-------------------|---------|
-| **Yanar gizo**       | [https://zcash.me/](https://zcash.me/) |
-| **Twitter**       | [@zcashme](https://x.com/zcashme) |
-| **Tsarin Bayanin Martaba**| `zcash.me/[username]` |
-| **Matsayi**        | Yana aiki (ana haɓaka wasu fasaloli) |
+A cewar shafin, ana yin canjin bisa farashin kasuwa kuma kammala biyan kuɗin yana ɗaukar ƴan mintuna. Duk da haka, mai son bayar da tukuici na iya biyan kuɗin cibiyar sadarwa da na gadar musayar kadarorin Blockchain.
 
-#### Manyan Fasaloli
+## Yadda tukuici ke gudana
 
-##### Akwai a Yanzu
-- **Shafukan Bayanan Martaba na Musamman** - Shafi na musamman mai sunan mai amfani, tarihin rayuwa, hoton avatar, da wurin zama
-- **Nuna Adireshin Karɓar Kuɗi Mai Kariya ta Sirri** - Maballin kwafi da dannawa ɗaya don adireshin karɓar kuɗi na haɗaka
-- **Haɗa Hanyoyin Sada Zumunta** - X, LinkedIn, Telegram, da shafukan yanar gizo na musamman
-- **Tsarin Tabbatarwa** - Alamar tabbatarwa don amincewar al'umma
-- **Jerin Manyan Masu Gayyata** - Bibiyar manyan masu gayyata da jagororin al'umma
-- **Matsayin Ayyuka** - Yana nuna lokacin da aka yi aiki na ƙarshe.
-
-##### Ana Shirin Ƙarawa
-| Fasiha            | Bayani |
-|--------------------|-------------|
-| Taswirar Wuri       | Nemo masu amfani da Zcash da ke kusa |
-| Ƙididdigar Dandali| Duba ma'aunin ci gaba |
-| Kuri'un Al'umma    | Yi zaɓe kan batutuwan tsarin halittu |
-| Labarai da Sanarwa | Sabuntawa na hukuma |
-| Dandalin Tattaunawa              | Tattaunawar al'umma |
-| Manhajar Wayar Hannu         | Cikakken amfani da wayar hannu |
-
-#### Fara Amfani
-1. Ziyarci [https://zcash.me/](https://zcash.me/) sannan ku danna **Shiga**.
-2. Zaɓi sunan mai amfani na musamman, ku ƙara tarihin rayuwa da hoton bayanin martaba.
-3. Manna adireshin karɓar kuɗi na haɗaka na Zcash (`u1...`)
-4. Haɗa asusunku na shafukan sada zumunta.
-5. Raba hanyar haɗinku: `zcash.me/[yourusername]`
-
----
-
-### TIPZ
-
-![TIPZ Logo](/content-images/BbXM8cDV_400x400-e6071ba983.webp)
-
-#### Bayani Gabaɗaya
-
-**TIPZ** wata **yarjejeniya ta ba da goron kuɗi cikin sirri** ce da aka ƙera musamman don masu ƙirƙira da cypherpunks. Masoya suna ba da goron kuɗi da kowace babbar kuɗin dijital; ana musanya kuɗin ta atomatik kuma a aika muku a matsayin **ZEC mai kariya ta sirri**.
-
-| Abu              | Bayani |
-|-------------------|---------|
-| **Yanar gizo**       | [https://tipz.cash/](https://tipz.cash/) |
-| **Twitter**       | [@tipz_cash](https://x.com/tipz_cash) |
-| **Tsarin Bayanin Martaba**| `tipz.cash/@[username]` |
-| **Matsayi**        | Yana aiki |
-
-> *“tipz.cash yarjejeniya ce ta ba da goron kuɗi cikin sirri don masu ƙirƙira da cypherpunks.”*
-
-#### Dalilin da Sirrin Kudi ke da Muhimmanci ga Masu Ƙirƙira
-
-##### 'Yancin Kuɗi
-- 0% kuɗin dandali
-- Ba a ba wa wani ajiyar kuɗi kuma kuna kula da ajiyarku da kanku
-- Babu masu shiga tsakani
-
-##### Ƙira Mai Sanya Sirri a Farko
-- Kowane goro yana zuwa a matsayin ZEC mai kariya ta sirri.
-- Ma'aunin wallet na sirri
-- Saƙonnin da aka rufaffen bayanai tare da goron kuɗi
-- Zaɓin cikakken ɓoye asalin mai ƙirƙira
-
-##### Biyan Kuɗi Tsakanin Blockchain Daban-daban
-| Kuɗi | Hanyar Sadarwa |
-|----------|---------|
-| ETH      | Ethereum |
-| USDC     | Blockchain daban-daban |
-| SOL      | Solana |
-| ZEC      | Zcash kai tsaye |
-
-##### Kariyar Masu Ƙirƙira
-- Babu haɗarin cire ku daga dandali
-- Ba ya fuskantar takunkumin bayanai
-- Ba a buƙatar KYC
-
----
-
-## Hoton Bayani / Misali
-
-Gilashin ajiyar goron kuɗi da ke kan teburin cafe a bayyane yake. Kowa a ɗakin yana ganin wanda ya saka tsabar kuɗi da kuma cikar gilashin.
-
-Adireshin karɓar kuɗi mai kariya ta sirri yana kama da akwatin wasiƙa mai kulle da rami. Masoya suna saka ambulaf mai ɗauke da tsabar kuɗi da sakon sirri, kuma mai ƙirƙira ne kaɗai ke buɗe akwatin. TIPZ yana ƙara dandalin musayar kuɗi a ƙofar: masoyi zai iya zuwa da ETH ko SOL, amma abin da ya sauka a akwatin wasiƙar shi ne ZEC.
+Tukunyar karɓar tukuici a kan teburin gidan gahawa gilashi ce: kowa yana ganin wanda ya jefa kuɗi a ciki da kuma yadda ta cika. Adireshin karɓar kuɗi mai kariya ta sirri kuwa kamar akwatin wasiƙa ne da aka kulle mai rami. Masoya suna jefa kuɗi da saƙo a ciki, kuma mai akwatin ne kaɗai ke buɗe shi. TIPZ yana ƙara dandali na cinikin kudaden dijital [exchange] a ƙofar, ta yadda masoyi zai iya zuwa da ETH ko SOL, sannan abin da ya sauka a akwatin wasiƙar ya zama ZEC.
 
 ```
-TIPZ Payment Flow
-
-Fan -> tipz.cash Protocol -> Creator's Wallet (Shielded ZEC)
-
-Fan selects amount + message -> Protocol auto-converts -> Creator receives private shielded ZEC.
+Fan (ETH / USDC / USDT / SOL)  ->  TIPZ routing and conversion  ->  Your shielded ZEC address
 ```
 
 ## Shafuka Masu Alaƙa
 
-- [Adireshoshin Haɗaka](/using-zcash/unified-addresses): adireshin `u1...` da kayan aikin biyu ke nema.
-- [Wallets](/using-zcash/wallets): zaɓi wallet don karɓar goron kuɗi mai kariya ta sirri.
-- [Saƙonnin Sirri](/using-zcash/memos): yadda sakon sirri ke tafiya tare da biyan kuɗi mai kariya ta sirri.
-- [URI na Buƙatar Biyan Kuɗi](/using-zcash/payment-request-uris): hanyar haɗi ko lambar QR ta `zcash:` da ke neman ƙayyadadden adadi.
-- [Dandalan Gudanar da Biyan Kuɗi](/using-zcash/payment-processors): kayan aikin software na sayar da kaya da ayyuka don ZEC.
-
-**An sabunta ta ƙarshe:** Oktoba 2026
+- [Adireshoshin karɓar kuɗi guda ɗaya](/using-zcash/unified-addresses): adireshoshin `u1...` da kayan aikin software guda biyu ke nema.
+- [Wallets](/using-zcash/wallets): ku zaɓi wallet don karɓar tukuici mai kariya ta sirri.
+- [Saƙonnin sirri](/using-zcash/memos): yadda saƙo na sirri ke tafiya tare da biyan kuɗi mai kariya ta sirri.
+- [Mahadun buƙatar biyan kuɗi](/using-zcash/payment-request-uris): mahadar `zcash:` ko lambar QR da ke neman takamaiman adadi.
+- [Masu sarrafa biyan kuɗi](/using-zcash/payment-processors): kayan aikin software don sayar da kaya da ayyuka a musayar ZEC.

@@ -100,6 +100,7 @@
 - Features: Address Rotation | Batch Payments | Encrypted Backup | Multisig - FROST | Multi Account | Offline Signing | Shielded Memo | Testnet Support | Tor Support | Voting
 - Nym Mixnet: Supported
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -153,6 +154,7 @@
 - Features: RPC Interface | Shielded Memo | Testnet Support
 - Stage: Beta
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -344,6 +346,7 @@
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Gift Cards | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support | Voting
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -424,6 +427,7 @@
 - Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export
 - Nym Mixnet: Supported
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 - Stage: Beta
 
@@ -449,7 +453,7 @@
 - Devices: Desktop
 - Operating System: Windows | Linux | macOS
 - Wallet Support: Seed Phrase | Spending Key | Private Key | 24-Word Seed Phrase
-- Pools: Transparent | Sprout | Sapling | Orchard | Ironwood
+- Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Command Line Interface | Shielded Memo | Testnet Support | Wallet Recovery
 - NU7: Compatible
 - Source: Open Source
@@ -491,6 +495,7 @@
 - Features: Address Book | Automatic Shielding | Cross-Chain Bridge | DApp Connections | Encrypted Backup | Fiat Off-ramp | Multi Account | Multi Coin | Shielded Memo | Shielded Transactions | Shielded USDC | Swaps | Multisig - FROST | Messenger | NEAR Intents | Offline Signing | Payment Request | Pool Transfer | QR Payments | Reproducible Build | TEX Address | Testnet Support | Voting
 - Nym Mixnet: Supported
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -502,7 +507,7 @@
 - Operating System: Android | Windows | Linux
 - Wallet Support: 24-Word Seed Phrase | Wallet Import | Offline Signing | Viewing Keys | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
-- Features: Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup
+- Features: Shielded Transactions | QR Payments | Pool Transfer | Offline Signing | Encrypted Backup
 - NU7: Not Ready
 - Stage: Beta
 - Source: Open Source
@@ -556,7 +561,7 @@
 - Source Code: https://github.com/zecky-app
 - Devices: Mobile | Desktop
 - Operating System: iOS | macOS | Windows | Android (In Development)
-- Wallet Support: Self-Custodial | Full Node | Watch-only Monitoring | Offline Signing
+- Wallet Support: Self-Custodial | Full Node | Watch-only Wallet | Offline Signing
 - Pools: Transparent | Sapling | Orchard
 - Features: Local Node Support | Secure Enclave | Tor Support | Security Key Support
 - NU7: Compatible
@@ -579,12 +584,12 @@
 
 ---
 
- ## [Cupcake Wallet](https://cupcakewallet.com/)
- ![logo](/content-images/wallets/Cupcake Wallet.webp "Cupcake Wallet")
+## [Cupcake Wallet](https://cupcakewallet.com/)
+![logo](/content-images/wallets/cupcake-wallet.webp "Cupcake Wallet")
  - Source Code: https://github.com/cake-tech/cupcake
- - Devices: Mobile | Hardware
+- Devices: Mobile | Hardware
  - Operating System: Android | iOS
- - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing
+ - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing | Self-Custodial
  - Pools: Transparent | Sapling | Orchard | Ironwood
  - Features: Self-Custodial | Air-Gapped Signing | Shielded Transactions | On-Demand Shielding | QR Code Communication | Offline Private Key Storage
  - NU7: Ready
@@ -593,10 +598,10 @@
 ---
 
 ## [Wizard Wallet](https://wizardwallet.app/)
- ![logo](/content-images/wallets/Wizard Wallet.webp "Wizard Wallet")
- - Devices: Mobile | Desktop
+![logo](/content-images/wallets/wizard-wallet.webp "Wizard Wallet")
+- Devices: Mobile | Desktop
  - Operating System: Android | iOS | macOS
- - Wallet Support: 24-Word Recovery Phrase | Self-Custodial | Secure Key Storage
+ - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
  - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
  - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
  - NU7: Not Verified
@@ -606,12 +611,26 @@
 ---
 
 ## [ShapeShift](https://shapeshift.com/)
- ![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
+![logo](/content-images/wallets/shapeshift.webp "ShapeShift")
  - Source Code: https://github.com/ShapeShift/web
- - Devices: Web | Mobile
- - Operating System: Web Browser | Android | iOS
- - Wallet Support: Self-Custodial Wallet | Hardware Wallet Integration
+ - Devices: Mobile | Web
+ - Operating System: Android | iOS | Browser
+ - Wallet Support: Self-Custodial | Hardware
  - Pools: Transparent | Shielded (Sapling)
  - Features: Self-Custodial | Multi-Chain | Decentralized Exchange (DEX) | Cross-Chain Swaps | ZEC Support | Shielded Transactions
  - NU7: Not Verified
  - Source: Open Source
+
+---
+
+## [Atomic Wallet](https://atomicwallet.io/)
+![logo](/content-images/wallets/atomic.webp "Atomic Wallet")
+- Devices: Mobile | Desktop
+- Operating System: Android | iOS | Windows | Linux | macOS
+- Wallet Support: Seed Phrase | Self-Custodial
+- Pools: Transparent
+- Features: Multi Coin | Swaps
+- NU7: Compatible
+- Source: Closed Source
+
+---

@@ -1,84 +1,58 @@
-# Jagorar mai gina manhaja a hackathon na ZecHub
+# ZecHub Jagorar masu gina manhaja a taron gina manhaja (hackathon)
 
-## A taƙaice
+Wannan taƙaitacciyar jagora ce ta gina wani abu da mutane za su yi amfani da shi. An rubuta ta ne don waɗanda ke gina manhaja a karon farko kuma za su shiga ZecHub ko Zcash hackathon, masu habbaka manhaja daga wasu tsare-tsaren da ba su saba da Zcash ba, da duk wanda ke son mayar da aikin hackathon ya zama wani abu mai ɗorewa.
 
-- Ku san dalilin da ya sa kuke gina manhajar kafin ku rubuta code; amfani ya fi rikitarwa muhimmanci
-- Ku sauƙaƙa shi; ƙaramin tunani da aka aiwatar da kyau ya fi babban tunani da ba a kammala ba
-- Ku koyi tsarin gine-ginen Zcash tun da wuri; shi ne mafi wahalar ɓangaren tafiyar
-- Idan manhajarku tana aika kuɗi, dole ta yi aiki a mainnet; ku gina ta a testnet, sannan ku tabbatar da ita a mainnet
-- Takardu da bayyanannen demo na iya fi samfurin kansa muhimmanci
-- Nasara ita ce farkon tafiya; tana gina muku suna kuma tana buɗe muku ƙofofi a cikin al'umma
+## Kafin ku fara gini
 
-<br/>
+### Ku fara da dalili
 
-## Wa aka yi wa wannan jagora
+Kafin ku buɗe editan rubutunku, ku san matsalar da kuke warwarewa da dalilin da zai sa wani ya damu da ita. Gwaji mai sauƙi shi ne: Da a ce babu abin da kuke ginawa, shin wani zai yi kewarsa? Ku gina wani abu da ku da kanku za ku yi amfani da shi. Sirrin kudi shi ne dalilin da ya sa Zcash yake wanzuwa, don haka ku fahimci dalilin da ya sa sirrin kudi yake da muhimmanci ga mutanen da kuke yi wa wannan abu, sannan ku bar wannan fahimta ta tsara dukkan aikin.
 
-- Masu gina manhaja a karon farko da ke shiga hackathon na ZecHub ko Zcash
-- Masu haɓaka manhaja daga wasu tsare-tsaren da suka fara koyon Zcash
-- Duk wanda ke son mayar da aikin hackathon zuwa wani abu mai ɗorewa
+### Ku fara koyon tsarin fasahar
 
-<br/>
+Babban abin mamaki da ya fi yawan fuskantar masu gini daga wasu chain shi ne wahalar koyon kayayyakin aikin more rayuwa na Zcash, ba rubuta lamba ba. Ku ba wa kanku lokaci don fahimtar yadda sassan suke haɗuwa kafin ku tsara manhajarku. Ku fara da muhimman kayayyakin aikin tsarin, waɗanda ake yawan kira Z zuwa na uku (Z to the third): zebrad, uwar garken mai sauƙi, da wallet. Sannan ku saba da kayan aikin masu habbaka manhaja:
 
-## Ku fara da dalili
+1. Ku karanta shafin masu habbaka manhaja a wiki ta [zechub.wiki/developers](https://zechub.wiki/developers), shi ne wurin farko da aka ba da shawarar ku fara
+2. Ku binciki zingolib da zingo-cli, waɗanda kiran ayyukansu suka ƙunshi mafi yawan abubuwan da aiki ke buƙata a dukkan fannonin gasar
+3. Ku duba librustzcash da wallet ɗin misali na ZODL don samun tubalan gini na matakin ƙasa
+4. Don aikin FROST, ku yi amfani da Zcash Foundation's frostd da frost-core daga crates.io, sannan ku dogara da AI don taimaka muku da ma’anoni, ko da yake yin amfani da FROST cikin tsaro har yanzu yana buƙatar ƙoƙari da lokaci na gaske
 
-Kafin ku buɗe editan ku, ku san matsalar da kuke warwarewa da kuma dalilin da zai sa kowa ya damu da ita. Gwaji mai sauƙi shi ne: Idan abin da kuke ginawa bai wanzu ba, shin wani zai yi kewarsa? Ku gina abin da ku da kanku za ku yi amfani da shi. Sirrin kuɗi shi ne dalilin da ya sa Zcash ya wanzu, saboda haka ku fahimci muhimmancin sirrin kuɗi ga mutanen da kuke gina wa, sannan ku bar wannan fahimtar ta tsara dukkan aikin.
+### Ku fahimci abin da mainnet yake nufi
 
-<br/>
+Wasu fannoni na gasar suna buƙatar manhajarku ta yi hulɗa da mainnet (babbar hanyar sadarwa) ta Zcash. A aikace, wannan na nufin cewa aikinku, ko wani mai amfani da shi, har da wakilin AI, yana aikawa ko karɓar kuɗi na gaske a mainnet, ko kuma yana gina da inganta kayan aikin da ke sa hakan ya yiwu. Idan manhajarku tana yin mu'amalar kudi, dole ne ku nuna su a mainnet a cikin abin da kuka miƙa.
 
-## Ku fara da koyon tsarin
+Ku yi gini a testnet yayin da kuke haɓaka manhajar. Ayyukan mainnet suna kashe ZEC na gaske, kuma kuɗin zai ci gaba da ƙaruwa da lokaci, saboda haka testnet ne wurin da aka ba da shawarar ku riƙa gwadawa da ingantawa. Ku koma mainnet don proof na ƙarshe. Ku riƙe wani muhimmin bayani a zuciya yayin tsara yadda aikinku zai gudana: Idan kuɗi suka iso adireshin karbar kudi mai kariya ta sirri, wallet ɗinku dole ne ya bincika ya nemo su kafin a iya kashe su, kuma wannan binciken yana ɗaukar ɗan lokaci. Ku saka wannan ɗan jinkirin a cikin manhajarku maimakon ku ɗauka cewa za a iya amfani da kuɗin da aka shigo da su nan take.
 
-Abin da ya fi ba masu gina manhaja daga wasu chain mamaki shi ne wahalar koyon tsarin gine-ginen Zcash, ba rubuta code ba. Ku ba wa kanku lokaci don fahimtar yadda sassan ke haɗuwa kafin ku tsara manhajarku. Ku fara da muhimman sassan tsarin, wanda ake yawan kira Z na uku: zebrad, uwar garken light, da wallet. Sannan ku saba da kayan aikin software na masu haɓaka manhaja:
+## Yayin da kuke gini
 
-1. Ku karanta shafin masu haɓaka manhaja a wiki ta [zechub.wiki/developers](https://zechub.wiki/developers); shi ne wurin farko da aka ba da shawarar ziyarta
-2. Ku binciki zingolib da zingo-cli; kiran da ke cikinsu ya ƙunshi mafi yawan abubuwan da ake buƙata a sassa daban-daban
-3. Ku duba librustzcash da wallet ɗin tunani na ZODL don samun tubalan gini na ƙananan matakai
-4. Don aikin FROST, ku yi amfani da Zcash Foundation's frostd da frost-core daga crates.io, kuma ku nemi taimakon AI wajen fahimtar ma'anoni; duk da haka, amfani da FROST cikin aminci yana buƙatar ƙoƙari da lokaci na gaske
+### Ku sauƙaƙa shi
 
-<br/>
+Sau da yawa, ra’ayi mai sauƙi da aka aiwatar da kyau ya fi wanda yake da rikitarwa nasara. Alƙalai sun sha ganin ra’ayi na asali ya yi nasara kan wani aiki da ya fi ƙarfin fasaha a taro ɗaya, domin ya warware matsala ta gaske kuma yana da sauƙin fahimta. Ku ɗauki ƙaramin aiki fiye da yadda kuke tsammanin za ku iya kammalawa. Rashin kula da cikakkun bayanai, ɗaukar aiki mai girma fiye da kima, da tsallake bincike su ne kurakuran da ke jawo wa masu gini asarar kyaututtuka. Ku sa aikinku ya kasance mai sauƙin fahimta da sauƙin tafiyarwa, tun daga ainihin ra’ayi har zuwa umarni na farko.
 
-## Ku fahimci ma'anar mainnet
+### Ku zaɓi fannin gasar da ba ta cika cunkoso ba
 
-Wasu sassa suna buƙatar manhajarku ta yi hulɗa da mainnet na Zcash. A aikace, wannan yana nufin cewa aikinku, ko wani mai amfani da shi ciki har da wakilin AI, yana aika ko karɓar kuɗi na gaske a mainnet, ko kuma yana ginawa da inganta kayan aikin da ke sa hakan ya yiwu. Idan manhajarku tana yin mu'amalar kudi, dole ne ku nuna ta a mainnet a cikin aikin da kuka miƙa.
+Idan kuna son shiga gasar da ba ta da cunkoso sosai, fannoni mafi wahala yawanci suna da masu shiga kaɗan ne kawai saboda mutane kaɗan ne ke ƙoƙarin shiga cikinsu. Fannin Lissafin Kuɗi zaɓi ne mai kyau ga masu farawa da ke son guje wa aikin mu'amalar kudi a kan blockchain. FROST yana da ƙarfi amma ba a cika amfani da shi ba, kuma yana samar da tushe mai kyau ga aiki. Al’umma ba ta kayyade abin da za a gina ba, don haka gina wani abu bisa kayan aiki mai inganci da tsarin ke da shi maimakon farawa daga tushe dabara ce mai kyau.
 
-Ku gina manhajar a testnet yayin da kuke haɓaka ta. Ayyukan mainnet suna kashe ZEC na gaske, kuma kuɗin zai ƙara tashi da lokaci, saboda haka testnet ita ce wurin da aka ba da shawarar yin gwaje-gwaje da gyare-gyare. Ku koma mainnet don proof na ƙarshe. Ku tuna da wani muhimmin bayani yayin tsara yadda manhajarku ke aiki: Idan kuɗi sun iso adireshin karbar kudi mai kariya ta sirri, wallet ɗinku dole ne ya bincika ya gano su kafin a iya kashe su, kuma wannan binciken yana ɗaukar ɗan lokaci. Ku saka wannan ɗan jinkirin a cikin manhajarku maimakon ɗauka cewa za a iya amfani da kuɗin da aka shigo da su nan take.
+### Ku burge su a cikin daƙiƙa 30 na farko
 
-<br/>
-
-## Ku sauƙaƙa shi
-
-Sau da yawa, tunani mai sauƙi da aka aiwatar da kyau ya yi nasara a kan mai rikitarwa. Alƙalai sun ga ra'ayi na asali ya yi nasara a kan aikin da ya fi shi burin fasaha a taron guda, saboda ya warware matsala ta gaske kuma yana da sauƙin fahimta. Ku ɗauki ƙaramin aiki fiye da yadda kuke tunanin za ku iya kammalawa. Yin watsi da ƙananan bayanai, ɗaukar aiki mai girma fiye da kima, da tsallake bincike su ne kura-kuran da ke sa masu gina manhaja su rasa kyaututtuka. Ku sauƙaƙa fahimtar aikinku da gudanar da shi, tun daga ainihin ra'ayi har zuwa umarni na farko.
-
-<br/>
-
-## Ku burge mutane a cikin daƙiƙa 30 na farko
-
-Masu bita suna saurin kafa ra'ayi mai ƙarfi, saboda haka gabatarwa, batun aiki, da hotuna suna da matuƙar muhimmanci, tare da sabon salo na mafitar da kuka samar. Takardu da bayyanannen demo ba abubuwa ba ne da za a bari sai daga baya. Bayyana ra'ayinku wani lokaci ya fi ra'ayin kansa muhimmanci, domin idan babu wanda ya fahimci abin da kuka gina, ba zai yi nasara ba. Yawanci alkalanci yana daidaita zurfin fasaha, ƙwarewar mai amfani, asali, da amfani a aikace; takardu masu kyau suna inganta duk waɗannan.
-
-<br/>
-
-## Ku duba sassan da suka fi wahala kuma ba su da masu shiga da yawa
-
-Idan kuna son gasa mai ƙarancin cunkoso, sassan da suka fi wahala yawanci suna da ƙarancin ayyukan shiga domin mutane kaɗan ne ke ƙoƙarin shiga cikinsu. Sashen Accounting zaɓi ne mai kyau ga masu farawa da ke son kauce wa aikin mu'amalar kudi a kan blockchain. FROST yana da ƙarfi amma ba a cika amfani da shi ba, kuma yana samar da tushe mai kyau ga aiki. Al'umma ba ta ƙayyade abin da za a gina ba, saboda haka gina manhaja bisa kayan aiki mai ƙarfi da tsarin ke da shi tuni, maimakon farawa daga tushe, mataki ne mai kyau.
-
-<br/>
+Masu bitar aiki suna saurin kafa ra’ayi mai ƙarfi, don haka gabatarwa, jigo, da hotunan gani suna da tasiri sosai, tare da yadda mafita ɗinku take da sabon salo. Takardun bayani da demo bayyananne ba abubuwa ba ne da za a bari sai daga baya. Wani lokaci bayyana ra’ayinku ya fi ra’ayin kansa muhimmanci, domin idan babu wanda ya fahimci abin da kuka gina, ba zai yi nasara ba. Yanke hukunci yakan daidaita zurfin fasaha, ƙwarewar mai amfani, asalin ra’ayi, da amfani a aikace, kuma takardu masu kyau suna inganta dukkan waɗannan.
 
 ## Bayan hackathon
 
-Nasara ba ita ce ƙarshen tafiya ba. Nasara tana faɗaɗa kundin ayyukanku da sunanku, tana buɗe ƙofofi a cikin al'umma, kuma tana iya kaiwa ga samun tallafin kuɗi ta hanyar shawarwari.
+Nasara ba ita ce ƙarshen tafiya ba. Nasara tana inganta kundin ayyukanku da mutuncinku, tana buɗe muku ƙofofi a cikin al’umma, kuma tana iya kaiwa ga samun kuɗi ta hanyar shawarwari.
 
-1. Ku ci gaba da inganta aiki mai ƙarfi ta hanyar miƙa shi a matsayin shawara ga DAO na ZecHub ko Zcash Community Grants, tare da tsarin tafiya, matakan cimma buri, da dalilin kasafin kuɗi
-2. Ku ci gaba da kasancewa cikin al'umma a dandalin tattaunawa, Discord, da X
-3. Ku shiga tarurrukan Arborist R and D, ku wallafa ra'ayoyi, kuma ku nemi ra'ayoyin wasu
-4. Ku ci gaba da ginawa ko da ba ku yi nasara ba, sannan ku sa ido ga hackathon na gaba
-
-<br/>
+1. Ku ɗauki aiki mai ƙarfi ku ci gaba da haɓaka shi a matsayin shawara ga ZecHub DAO ko Zcash Community Grants, tare da taswirar hanya, matakan ci gaba, da hujjar kasafin kuɗi
+2. Ku ci gaba da kasancewa masu ƙwazo a cikin al’umma a dandalin tattaunawa, Discord, da X
+3. Ku shiga tarukan Arborist na bincike da ci gaba, ku wallafa ra’ayoyi, sannan ku nemi ra’ayoyin wasu
+4. Ku ci gaba da gini ko da ba ku yi nasara ba, kuma ku sa ido kan hackathon na gaba
 
 ## Shafuka masu alaƙa
 
-- [Albarkatun masu haɓaka manhaja](https://zechub.wiki/developers) - wurin farko ga masu gina manhajar Zcash
-- [Zebra full node](https://zechub.wiki/zcash-tech/zebra-full-node) - node da ke ginshiƙin tsarin
-- [FROST](https://zechub.wiki/zcash-tech/frost) - tabbacin dijital na haɗin gwiwa don ayyukan ci gaba
+- [Kayan Aikin Masu Habbaka Manhaja](/developers) - wurin farko ga masu ginin Zcash
+- [Zebra Full Node](/zcash-tech/zebra-full-node) - node ɗin da ke tushen tsarin fasahar
+- [FROST](/zcash-tech/frost) - tabbacin dijital na ƙofa ga ayyukan ci-gaba
 
-<br/>
 
-<small>An tsara wannan jagora bisa bayanan da masu ba da gudummawa na farko ga ZecHub, squirrel, Dismad, da Tron suka bayar.</small>
+<small>An tsara wannan jagora bisa fahimtar manyan masu ba da gudummawa ga ZecHub, wato squirrel, Dismad, da Tron.</small>
+
+<small>An tsara wannan jagora bisa fahimtar manyan masu ba da gudummawa ga ZecHub, wato squirrel, Dismad, da Tron.</small>

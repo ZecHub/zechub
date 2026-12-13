@@ -1,37 +1,64 @@
-<a href="https://github.com/ZecHub/zechub/edit/main/site/Zcash_Organizations/ZKAV.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
-</a>
+# ZK AV Club
 
-# <img src="/content-images/image-2024-02-03-170636194-b507a57ff1.webp" alt="Alt Text" width="50"/>    ZKAV Club
-[Yanar gizo](https://zkav.club) - [GitHub](https://github.com/copernicus-mogley/zkav.club) - [X/Twitter](https://x.com/ZkAv_Club) - [YouTube](https://www.youtube.com/@ZkAv_Club)
+**Ƙungiyar Sauti da Bidiyo ta Zero-Knowledge (Zero-Knowledge Audiovisual Club, ZK AV Club)** ƙungiya ce ta duniya ta masu sa-kai da masu ƙirƙira waɗanda ke taimaka wa al'ummomin Zcash su yi rikodi da wallafa nasu labarai. Kayan aikinta sun haɗa da tarukan horaswa (workshops), watsa shirye-shirye kai tsaye (livestreams) da Tashar Ɗaukar Sauti da Bidiyo (Recording Station) mai ɗaukuwa da take kaiwa taruka, sannan tana adana sakamakon domin su ci gaba da kasancewa a buɗe.
 
-*The Zcash Foundation ne ke tallafa wa wannan gagarumin aikin al'umma, wanda ke da burin yin tasiri a duniya ta hanyar ayyukan gida da na yankuna. Yana gayyatar al'ummar masu ƙirƙira su koya kuma su yi aiki tare don ɗaukaka da yaɗa labarai da tatsuniyoyi masu ƙarfafa gwiwa, ilmantarwa da bayyana alƙawarin Zcash da sirrin kudi*.
+<OrgLinks items='[{"label": "Yanar gizo", "href": "https://zkav.club"}, {"label": "GitHub", "href": "https://github.com/copernicus-mogley/zkav.club"}, {"label": "X", "href": "https://x.com/ZkAv_Club"}, {"label": "YouTube", "href": "https://www.youtube.com/@ZkAv_Club"}]' />
 
-## Bayanin Manufa
-Mu ƙungiya ce ta duniya ta masu ƙirƙirar abun ciki waɗanda suka damu da sirrin kudi, Zcash, da gina al'umma. 
-Tare za mu gina wuri don raba bayanai, ƙwarewa da albarkatu domin taimakawa wajen samarwa da wallafa abun ciki game da batutuwan da suka dame mu. 
-Muna son mutanen da suka fi kusa da abubuwan da ke faruwa su ba da labarunsu, su raba sha'awarsu da abubuwan da suka rayu, domin kai ilimin kare sirri da Zcash zuwa kowane sashe na duniya.
-Babban burin dogon lokaci na Zk Av Club shi ne kafa hanyar sadarwa ta masu shirya kafafen yaɗa labarai ƙwararru, a shirye kuma masu samun kuɗaɗen gudanarwa, don yaɗawa da raba labarai game da Zcash da sirrin kudi waɗanda suka dace da al'ummomin gida kuma ake saurara a duk duniya.
+## A taƙaice
 
-## Haɗin Gwiwa da Abokan Hulɗa 
-Zk Av Club za ta shirya tarukan kan layi akai-akai kuma ta yi haɗin gwiwa da tarukan gida domin sauƙaƙa tattaunawa kan batutuwan da suka shafi al'ummomin Zcash da kare sirri na duniya. 
-Da yake mun mayar da hankali kan samar da sauti da bidiyo ta kan layi, wannan zai zama lokaci da wuri don ƙarin koyo game da buƙatu da damuwar kafafen yaɗa labarai na al'ummomin Zcash da waɗanda suka mayar da hankali kan kare sirri a faɗin duniya, da kuma ɗaukar mataki.
+| | |
+|---|---|
+| **Abin da take** | Ƙungiyar kafofin watsa labarai ta al'umma da masu sa-kai ke tafiyarwa, wadda ta mayar da hankali kan Zcash da sirrin kudi (privacy) |
+| **Manyan shirye-shirye** | Jerin watsa shirye-shirye kai tsaye na Foundry, tarukan raba ƙwarewa, Tashar Ɗaukar Sauti da Bidiyo, adanawa |
+| **Harsuna** | Ana gudanar da tarukan horaswa da Turanci, Sifaniyanci da Fotigal |
+| **Tallafin kuɗi** | Zcash Community Grants, tare da tara kuɗi daga al'umma don kowane taro. Ana godiya ga Zcash Foundation da ZecHub saboda tallafinsu |
+| **Tsari** | Mutanen yankin ne ke ba da nasu labarai, kuma neman yardar masu ruwa da tsaki ƙa'ida ce ga kowane rikodi |
 
-## Taro
-Taro za su kasance a buɗe kuma kyauta, kuma za su iya kasancewa ta siffofi da dama, kamar gabatarwa, tambayoyi da amsoshi, AMA, bitoci, warware matsaloli, ƙirƙirar ra'ayoyi tare ko wani tsari dabam. 
-Kowace tattaunawa, ko da wane tsari aka yi amfani da shi, za ta riƙe mayar da hankali kan Zcash sirri a matsayin batu da kuma aiki. Ba za a ɗauka cewa an ba da izini ba.
+## Manufa
 
-## Su Waye
-Mu al'umma ce ta duniya mai muryoyi da abubuwan rayuwa iri-iri.
-Ta hanyar al'umma za mu ƙarfafa kowane mutum kuma mu taimaka a ji muryarsa, domin ya ba da labarin Zcash ta mahangarsa da sharuddan da ya zaɓa. 
-Za mu samar da albarkatu da alaƙoƙi da za su ƙarfafa da tallafa wa masu ƙirƙirar abun ciki, domin su iya kawo nasu muryoyi na musamman cikin tattaunawar sirrin kudi ta duniya.
-Muna hangen yanar gizo mai cike da alaƙoƙi, inda mutane ke magana da ƙirƙira a harsuna daban-daban, duk suna cin gajiyar bayanai da abun cikin da Zk Av Club ke rabawa, kuma suna ba da gudummawa gare su. Za mu tallafa wa juna, kuma tare za mu gina ƙarfin da ake buƙata domin kai Zcash da kare sirri ga duniya. Ku kasance tare da mu!
-An gayyaci kowa, kuma kowa na maraba da kasancewa cikin Zk Av Club! Duk mai sha'awar sirrin kudi kuma mai son bincika sabbin fasahohin sauti da bidiyo da intanet zai iya halartar tarukan kuma ya shiga gwargwadon jin daɗinsa. 
+Ƙungiyar na son mutanen da suka fi kusa da labaran Zcash da sirrin kuɗi su ba da labaran da kansu, cikin yarensu kuma bisa sharuɗɗansu. Babbar manufarta ta dogon lokaci ita ce gina hanyar sadarwa ta ƙwararrun masu shirya kafofin watsa labarai waɗanda ake tallafa musu, kuma suke wallafa labarai game da Zcash da sirrin kuɗi waɗanda suka dace da yankunansu kuma ake rabawa a faɗin duniya. Taro nata a buɗe yake kuma kyauta ne, kuma ba a taɓa ɗauka cewa an bayar da yarda ba.
 
-## Jagorori ga Masu Ƙirƙira
-[Haɗi](https://github.com/ZecHub/zechub/blob/main/site/ZFAV_Club/Guides_for_Creators.md)
+## Shirye-shirye
 
-## Taron da Aka Yi a Baya
-[Haɗi](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) zuwa taƙaitaccen bayani kan dukkan ayyukan ZKAV a 2025.
+| Shiri | Abin da yake |
+|---|---|
+| Foundry | Jerin watsa shirye-shirye kai tsaye inda masu ƙirƙira ke koyo da aiki tare |
+| Tarukan horaswa | Zaman raba ƙwarewa kan gyaran bidiyo, Kdenlive, fassarar kai tsaye da kayan aikin rayarwa irin su OpenToonz |
+| Tashar Ɗaukar Sauti da Bidiyo | Kayan aiki da tsarin ɗaukar hirarraki da jawabai a taruka, tare da tsari na neman yarda da wallafawa |
+| Rumbun adana bayanai | Wallafa rikodin da aka jinkirta wallafawa domin su ci gaba da kasancewa a buɗe |
 
-[Zcon Zama](https://www.youtube.com/playlist?list=PL9eB_cR4oMehVbHMbia-IPPtO4H1UEMy7) daga Zcon4 ma [A nan](https://www.youtube.com/live/S-Obx1mWFB4?si=yE54LktZT4Uv244u) da [A nan](https://youtu.be/z7SXAhYh7Bk?si=Pmw09w2KvLcPPQmL)
+## 2025 a ƙididdiga
+
+Taƙaitaccen rahoton ƙungiyar ya nuna:
+
+- **Foundry:** Zaman watsa shirye-shirye kai tsaye 10.
+- **Tarukan horaswa:** An gudanar da tarukan horaswa 11 tsakanin 29 ga Afrilu da 14 ga Nuwamba, da Turanci, Sifaniyanci da Fotigal.
+- **Tashar Ɗaukar Sauti da Bidiyo:** Rikodi sama da 80 a taruka 8: Berlin Blockchain Week (Yuni), Dark Prague (Oktoba), da Sub0 da Devconnect a Buenos Aires (Nuwamba).
+- **Zcon:** Fassarar rubutu kai tsaye da wasannin shirya gajerun bidiyo don ZconVI.
+- **Tara kuɗi daga al'umma:** Tafiyar Berlin ta tara ZEC 190 a gudummawar Mai kariya ta sirri, yayin da ta Prague ta tara ZEC 7.55.
+
+Karanta cikakken [taƙaitaccen rahoton 2025](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) a dandalin tattaunawa.
+
+## 2026
+
+A watan Disamba na 2025, ƙungiyar ta gabatar da [ZcashKayayyakin Aikin Kafofin Watsa Labarai na Al'umma da Tallafi](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913) ga Zcash Community Grants, wanda ya amince da shi a 5 ga Janairu 2026 kuma ya nemi a riƙa aika rahotannin wata-wata. Shirin ya ƙunshi:
+
+- Tashar Ɗaukar Sauti da Bidiyo, tare da kayan aiki na masu sa-kai da zaɓen taruka ta hanyar zaɓen ra'ayin al'umma;
+- wata manhajar bidiyo ta PeerTube Zcash da al'umma ke tafiyarwa, wadda za ta fara da abubuwan cikin Zcon da ZecHub, tare da burin samar da sigar farko kafin 31 ga Maris 2026;
+- ayyukan da ake biya na daidaita aiki da samar da shirye-shirye, asusun al'umma da shirin tarukan horaswa;
+- wallafa rikodin da aka jinkirta wallafawa a Internet Archive.
+
+## Kasance tare da mu
+
+Duk mai sha'awar sirrin kuɗi, Zcash da aikin sauti da bidiyo zai iya shiga. Ku bi ƙungiyar a [X](https://x.com/ZkAv_Club) da [YouTube](https://www.youtube.com/@ZkAv_Club), ko ku duba [Jagororin Masu Ƙirƙira](/zfav-club/guides-for-creators) don samun kayan aikin software da shawarwari.
+
+## Shafuka masu alaƙa
+
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): shirin da ke ba ƙungiyar tallafin kuɗi
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): sun tallafa wa fara aikin ƙungiyar da tarukanta
+- [Jagororin Masu Ƙirƙira](/zfav-club/guides-for-creators): kayan aikin software da shawarwari don ƙirƙirar abubuwan Zcash
+
+## Majiyoyi
+
+- [Takaita kanmu (a bainar jama'a, tare)](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044), taƙaitaccen rahoton ZK AV Club na 2025, Zcash Dandalin Al'umma
+- [ZcashKayayyakin Aikin Kafofin Watsa Labarai na Al'umma da Tallafi | Zk Av Club 2026](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913), Zcash Dandalin Al'umma

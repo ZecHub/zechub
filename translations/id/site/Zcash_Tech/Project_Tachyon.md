@@ -1,136 +1,131 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Project_Tachyon.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Proyek Tachyon
 
-## Ringkasan Singkat
+<FaqGlance items='[{"label":"Status","text":"Proposal dalam pengembangan. Belum diaktifkan dan bukan bagian dari NU7 (aktif sejak 6 November 2026)"},{"label":"Author","text":"Sean Bowe, pertama kali diterbitkan 2 April 2025","href":"https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/"},{"label":"Goal","text":"Wallet sync yang mengikuti aktivitas Anda, bukan ukuran blockchain"},{"label":"Long-term target","text":"Lebih dari 50.000 pembayaran privat per detik"}]' />
 
-- Tachyon adalah usulan desain ulang cara dompet Zcash menemukan dan membelanjakan dana terlindungi, yang dimaksudkan agar jaringan dapat berkembang hingga jumlah pengguna yang sangat besar
-- Saat ini, sebuah dompet harus mencoba mendekripsi sebagian besar blockchain untuk menemukan pembayaran mana yang menjadi miliknya, dan itulah alasan utama mengapa sinkronisasi terlindungi terasa lambat
-- Tachyon menggantikan hal tersebut dengan **oblivious synchronization**, sehingga sebuah dompet mengambil apa yang dibutuhkannya tanpa memindai segalanya dan tanpa memberi tahu server bagian mana yang diinginkannya
-- Ini juga memindahkan detail pembayaran keluar dari blockchain ke dalam permintaan pembayaran itu sendiri, yang membuat protokol menjadi lebih sederhana tetapi mengalihkan tanggung jawab ke dompet
-- Ini adalah sebuah proposal, pertama kali diterbitkan pada April 2025. Fitur ini **bukan bagian dari NU7** dan **belum diluncurkan**, serta memerlukan upaya rekayasa pada skala peningkatan Sapling
+## Ringkasan
 
-<br/>
+- Dompet terlindungi saat ini harus mencoba mendekripsi sebagian besar blockchain untuk menemukan pembayarannya sendiri. Inilah alasan utama sinkronisasi terlindungi berjalan lambat.
+- Tachyon menggantikannya dengan **sinkronisasi oblivious**: dompet mengambil data yang dibutuhkan tanpa memindai semuanya dan tanpa memberi tahu server bagian mana yang diminta.
+- Fitur ini juga memindahkan detail pembayaran keluar dari blockchain dan ke dalam permintaan pembayaran itu sendiri, sehingga menyederhanakan protokol dan memberi dompet tanggung jawab lebih besar.
+- Ini adalah proposal, bukan fitur yang sudah dirilis, dan memerlukan upaya rekayasa sebesar peningkatan Sapling.
 
-## Untuk siapa ini ditujukan
+## Masalah yang diatasi Tachyon
 
-- Siapa pun yang pernah menyaksikan sinkronisasi dompet terlindungi dan bertanya-tanya mengapa prosesnya memakan waktu begitu lama
-- Pendatang baru yang terus melihat Tachyon disebutkan di samping penskalaan NU7 dan Zcash
-- Pembaca yang ingin memahami konsepnya terlebih dahulu sebelum mempelajari kriptografinya
+Zcash menyembunyikan penerima pembayaran. Itulah tujuannya, tetapi hal ini menimbulkan masalah yang pelik: jika tidak ada yang bisa mengetahui siapa pemilik suatu pembayaran, bagaimana dompet Anda menemukan pembayaran milik Anda?
 
-<br/>
+Di Bitcoin, hal ini mudah. Alamat bersifat publik, sehingga dompet dapat bertanya kepada server, “Apa yang dikirim ke alamat ini?” lalu mendapatkan jawabannya. Dompet Zcash tidak dapat mengajukan pertanyaan itu, karena tindakan tersebut akan mengungkapkan hal yang dirancang untuk disembunyikan oleh pool terlindungi.
 
-## Masalah yang diselesaikan oleh Tachyon
-
-Zcash menyembunyikan untuk siapa sebuah pembayaran ditujukan. Itulah inti utamanya, dan hal ini menciptakan masalah yang canggung: jika tidak ada yang dapat mengetahui milik siapa sebuah pembayaran, bagaimana dompet Anda sendiri menemukan milik Anda?
-
-Di Bitcoin hal ini mudah dilakukan. Alamat bersifat publik, sehingga sebuah dompet dapat bertanya kepada server "apa yang dikirim ke alamat ini?" dan mendapatkan jawaban. Dompet Zcash tidak dapat mengajukan pertanyaan tersebut, karena menanyakannya akan mengungkap apa yang sebenarnya dirancang untuk disembunyikan oleh pool terlindungi.
-
-Jadi Zcash melakukan sesuatu yang berbeda. Pengirim mengenkripsi detail pembayaran dan menyisipkannya ke dalam transaksi itu sendiri. Dompet Anda kemudian memproses transaksi pada chain dan mencoba mendekripsi setiap transaksi tersebut. Hampir semua upaya gagal. Beberapa yang berhasil adalah pembayaran Anda. Ini disebut **trial decryption**, dan proses ini bersifat privat, akurat, serta lambat.
+Karena itu, Zcash melakukan hal yang berbeda. Pengirim mengenkripsi detail pembayaran dan menempatkannya di dalam transaksi itu sendiri. Dompet Anda kemudian memeriksa transaksi di blockchain dan mencoba mendekripsi satu per satu. Hampir semua upaya gagal, dan beberapa yang berhasil adalah pembayaran Anda. Cara ini disebut **dekripsi coba-coba**. Cara ini menjaga privasi dan berfungsi dengan benar, tetapi lambat.
 
 ![Today a Zcash wallet downloads every shielded transaction and tries to decrypt each one, with almost every attempt failing, to find the few payments that belong to it](/content-images/tachyon-scanning-today.svg)
 
-Masalahnya terletak pada apa yang menjadi dasar dari pekerjaan tersebut. Upaya yang dihabiskan oleh dompet Anda ditentukan oleh seberapa besar ukuran chain, bukan berdasarkan berapa banyak pembayaran yang sebenarnya Anda terima. Seseorang yang belum pernah menerima satu pembayaran pun melakukan pekerjaan yang hampir sama banyaknya dengan seseorang yang menerimanya setiap hari. Seiring berkembangnya Zcash, hal ini akan semakin buruk bagi semua orang. Seperti yang dinyatakan dalam proposal tersebut, hal ini "sederhananya tidak dapat diskalakan."
+Masalahnya terletak pada hal yang menentukan banyaknya pekerjaan. Upaya yang dilakukan dompet Anda ditentukan oleh ukuran blockchain, bukan oleh jumlah pembayaran yang Anda terima. Seseorang yang belum pernah menerima pembayaran harus melakukan pekerjaan yang hampir sama banyaknya dengan seseorang yang menerimanya setiap hari. Seiring pertumbuhan Zcash, masalah ini semakin parah bagi semua orang. Mengutip proposal tersebut, cara ini “memang tidak dapat diskalakan.”
 
-<br/>
+## Perubahan yang dibawa Tachyon
 
-## Apa yang diubah oleh Tachyon
+Tachyon mengatasi masalah hingga ke akarnya: blockchain tidak lagi digunakan sebagai saluran pengiriman rahasia pembayaran.
 
-Tachyon mengatasi masalah ini langsung dari akarnya: ia berhenti menggunakan blockchain sebagai saluran pengiriman untuk rahasia pembayaran.
+Sebagai gantinya, detail yang Anda perlukan disertakan langsung dalam permintaan pembayaran, di luar blockchain. Permintaan pembayaran, URI, atau kode QR memuat informasi yang sebelumnya dienkripsi ke dalam transaksi. Sean Bowe menggambarkan ini sebagai penerapan **pembayaran di luar blockchain** untuk pertama kalinya dalam protokol terlindungi Zcash. Setelah blockchain tidak lagi memuat informasi tersebut, dompet Anda tidak perlu mencarinya, sehingga masalah dekripsi coba-coba pun hilang.
 
-Sebaliknya, detail yang Anda butuhkan ikut serta bersama permintaan pembayaran itu sendiri, secara out-of-band. Sebuah permintaan pembayaran, URI, atau kode QR membawa informasi yang sebelumnya dienkripsi ke dalam transaksi. Sean Bowe mendeskripsikan hal ini sebagai penerapan **pembayaran out-of-band** untuk pertama kalinya dalam protokol Zcash terlindungi.
-
-Setelah rantai tidak lagi membawa informasi tersebut, dompet Anda tidak lagi memiliki alasan untuk mencarinya, dan masalah dekripsi percobaan pun menghilang.
-
-Namun, dompet Anda tetap perlu mengetahui status chain saat ini agar dapat melakukan pengeluaran. Itulah bagian kedua dari desain ini, **oblivious synchronization**: sebuah cara bagi dompet untuk mengambil hal-hal spesifik yang dibutuhkannya tanpa mengungkapkan kepada server hal apa saja yang diminta.
+Dompet Anda tetap perlu mengetahui status blockchain terkini agar dapat melakukan pengeluaran. Inilah bagian kedua dari rancangan tersebut, yaitu **sinkronisasi oblivious**: cara bagi dompet untuk mengambil hal-hal tertentu yang diperlukan tanpa mengungkapkan kepada server apa yang diminta.
 
 ![With Tachyon the sender passes payment details to the recipient out of band, and the wallet uses oblivious synchronization to retrieve only the data it needs instead of scanning the whole chain](/content-images/tachyon-oblivious-sync.svg)
 
-<br/>
+## Artinya bagi pengguna dompet
 
-## Apa artinya bagi seseorang yang menggunakan dompet
+- **Waktu sinkronisasi tidak lagi bertambah seiring pertumbuhan blockchain.** Waktu yang diperlukan dompet Anda untuk mengejar ketertinggalan akan mengikuti aktivitas Anda sendiri, bukan ukuran Zcash.
+- **Pembayaran lebih mirip dengan menyerahkan tagihan kepada seseorang.** Permintaan pembayaran memuat informasi yang dibutuhkan penerima, sehingga interaksi antara pengirim dan penerima menjadi lebih penting daripada saat ini.
+- **Dompet memikul tanggung jawab lebih besar.** Karena blockchain tidak lagi menyimpan salinan terenkripsi detail pembayaran Anda, kehilangan data dompet menjadi lebih berdampak. Pencadangan dan pemulihan bukan lagi fitur protokol, melainkan hal yang harus ditangani dengan benar oleh perangkat lunak dompet.
+- **Beberapa bagian yang sudah dikenal akan berpindah.** Tachyon memindahkan diversifikasi kunci, viewing key, dan alamat pembayaran keluar dari protokol inti ke lapisan dompet. Ini adalah salah satu bagian proposal yang paling berdampak dan masih dalam pembahasan.
 
-- **Sinkronisasi tidak lagi bertambah seiring pertumbuhan chain.** Waktu yang dihabiskan dompet Anda untuk mengejar ketertinggalan akan melacak aktivitas Anda sendiri, alih-alih ukuran Zcash.
-- **Pembayaran menjadi lebih mirip seperti memberikan tagihan kepada seseorang.** Permintaan pembayaran membawa apa yang dibutuhkan penerima, sehingga pertukaran antara pengirim dan penerima menjadi lebih penting daripada saat ini.
-- **Dompet memikul tanggung jawab lebih besar.** Karena chain tidak lagi menyimpan salinan terenkripsi dari detail pembayaran Anda, kehilangan data dompet Anda menjadi jauh lebih krusial. Pencadangan dan pemulihan berubah dari sekadar fitur protokol menjadi sesuatu yang harus dikelola dengan benar oleh perangkat lunak dompet.
-- **Beberapa bagian yang sudah dikenal akan berpindah atau menghilang.** Tachyon mengeluarkan diversifikasi kunci, viewing key, dan alamat pembayaran dari protokol inti, dan menyerahkannya ke lapisan dompet. Ini adalah salah satu bagian paling berdampak dari proposal ini dan masih dalam tahap pengerjaan.
+## Perkembangan sejak proposal
 
-<br/>
+| Tanggal | Peristiwa |
+|---|---|
+| 2 April 2025 | Sean Bowe menerbitkan proposal, [Tachyon: Penskalaan Zcash dengan Sinkronisasi Oblivious](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) |
+| 15 Mei 2025 | Tulisan lanjutan, [Tachyaction at a Distance](https://seanbowe.com/blog/tachyaction-at-a-distance/), mengkaji implikasi konsensus dan protokol |
+| Juli 2026 | [Zakura](/zcash-tech/zakura-node), full node yang dibangun bersama oleh tim Tachyon dan Valar Group, dirilis |
+| 17 September 2026 | Cakupan yang disepakati untuk NU7 tidak mencakup Tachyon ([ZIP 259](https://zips.z.cash/zip-0259)) |
+| 28 September 2026 | Udon, komponen yang pertama kali dikembangkan untuk Tachyon, dirilis sebagai bagian dari Zakura Common, pustaka kriptografi bersama ([CoinDesk](https://www.coindesk.com/tech/2026/09/29/zcash-s-faster-private-payment-code-is-being-rebuilt-for-its-bigger-scaling-plan)) |
+| 6 November 2026 | NU7 diaktifkan pada blok 3.543.405 dengan target blok 25 detik, tanpa format transaksi baru ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)) |
 
-## Penjelasan lebih mendalam untuk pembaca teknis
+Laporan CoinDesk tentang perilisan Udon menjelaskan batasannya dengan cermat: Udon tidak menunjukkan kecepatan Tachyon, dan peningkatan tersebut masih memerlukan pengembangan lebih lanjut serta tinjauan keamanan sebelum dapat dipertimbangkan untuk diaktifkan. Laporan yang sama menyebutkan bahwa sasaran jangka panjang yang ditetapkan oleh Sean Bowe dan Dev Ojha adalah lebih dari 50.000 pembayaran privat per detik.
 
-Tachyon dijelaskan sebagai perubahan yang kompatibel secara terbalik terhadap protokol Orchard. Hal ini dapat diterapkan baik sebagai peningkatan pada pool Orchard yang sudah ada atau sebagai pool terlindungi terpisah yang diakses melalui [turnstile](https://zechub.wiki/zcash-tech/the-turnstile), mekanisme yang sama dengan yang Zcash digunakan untuk Ironwood. Pilihan tersebut memengaruhi penerapan, bukan desainnya.
+Menurut ringkasan BigGo Finance atas pernyataan Bowe dan Ojha, yang merupakan sumber sekunder, rencana tersebut terdiri dari tiga bagian: proof rekursif agar node memeriksa satu proof per blok, bukan satu proof per transaksi terlindungi; kompresi himpunan nullifier; dan pengambilan informasi privat agar dompet dapat menemukan pembayarannya tanpa mengungkapkan pembayaran mana yang dicari. Anggap ini sebagai penjelasan tentang tujuan, bukan spesifikasi.
 
-Ini menjaga beberapa hal dari Orchard: re-randomisasi kunci RedPallas, komitmen nilai homomorfik dan tanda tangan pengikat, serta struktur kunci terpartisi yang memungkinkan sebuah perangkat mendelegasikan pembuktian tanpa menyerahkan otoritas pengeluaran.
+## Tinjauan lebih mendalam bagi pembaca teknis
 
-Pekerjaan penskalaan ini bersandar pada **proof-carrying data**, sebuah teknik di mana data berjalan bersama dengan proof dari kebenarannya sendiri, sehingga menggabungkannya dengan proof-carrying data lainnya menghasilkan sesuatu yang mewarisi dan memperluas proof tersebut. Inilah yang memungkinkan sejumlah besar pekerjaan terverifikasi dikompresi menjadi sesuatu yang kecil dan cepat untuk diperiksa. Halo, yang ditemukan oleh tim di balik Zcash, adalah apa yang membuat proof-carrying data cukup praktis untuk dibangun di atasnya.
+Tachyon dijelaskan sebagai perubahan yang kompatibel ke belakang terhadap protokol Orchard. Perubahan ini dapat diterapkan sebagai peningkatan pada pool Orchard yang sudah ada atau sebagai pool terlindungi terpisah yang diakses melalui [turnstile](/zcash-tech/the-turnstile), mekanisme yang sama dengan yang digunakan Zcash untuk Ironwood. Pilihan ini memengaruhi penerapan, bukan desainnya.
 
-Alur ketiga adalah **agregat transaksi terlindungi**, yang mengubah cara perubahan status terlindungi dikomunikasikan dan memiliki efek lanjutan pada cara kerja penandatanganan.
+Desain ini mempertahankan beberapa hal dari Orchard: pengacakan ulang kunci RedPallas, komitmen nilai homomorfik dan tanda tangan pengikat, serta struktur kunci terpartisi yang memungkinkan perangkat mendelegasikan pembuatan proof tanpa menyerahkan kewenangan untuk membelanjakan dana.
 
-<br/>
+Upaya penskalaan mengandalkan **data yang membawa proof**, sebuah teknik yang menyertakan proof kebenarannya bersama data. Dengan demikian, penggabungan data tersebut dengan data lain yang juga membawa proof menghasilkan sesuatu yang mewarisi dan memperluas proof-proof tersebut. Inilah yang memungkinkan banyak pekerjaan terverifikasi diringkas menjadi sesuatu yang kecil dan cepat diperiksa. Halo, yang ditemukan oleh tim di balik Zcash, menjadikan data yang membawa proof cukup praktis untuk dikembangkan lebih lanjut.
 
-## Status pekerjaan saat ini
+Bagian ketiga adalah **agregat transaksi terlindungi**, yang mengubah cara perubahan status terlindungi dikomunikasikan dan berdampak pada cara penandatanganan dilakukan.
 
-Tachyon adalah sebuah **proposal, bukan fitur yang sudah dirilis**. Proposal ini diterbitkan pada April 2025, dan sebuah postingan lanjutan pada Mei 2025 membahas implikasi konsensusnya. Proposal ini dinamakan sebagai kandidat untuk NU7, peningkatan berikutnya setelah Ironwood, tetapi cakupan NU7 yang disepakati pada 17 September 2026 tidak mencakupnya: [ZIP 259](https://zips.z.cash/zip-0259) mencantumkan hal yang diterapkan oleh NU7, dan [pengumuman forum](https://forum.zcashcommunity.com/t/nu7-timeline/57655) menyatakan bahwa tidak ada format transaksi baru di dalamnya. Belum ada tanggal aktivasi yang ditetapkan untuk Tachyon.
+## Status pekerjaan
 
-Kerangka berpikir penulis sendiri adalah bahwa ini merupakan rencana yang dapat ditindaklanjuti alih-alih penelitian spekulatif, namun memerlukan upaya rekayasa yang sebanding dengan Sapling, dengan beberapa pertanyaan yang lebih sulit sengaja dibiarkan untuk kemudian hari.
+Tachyon adalah **proposal, bukan fitur yang sudah dirilis**. Proposal ini disebut sebagai kandidat untuk NU7, tetapi NU7 kini sudah aktif dan memuat hal yang berbeda: target blok 25 detik, pembagian baru biaya transaksi, dan penghentian transaksi versi 4. Belum ada tanggal aktivasi yang ditetapkan untuk Tachyon, dan penulis proposal menyebutnya sebagai rencana yang dapat dijalankan, tetapi membutuhkan upaya rekayasa yang sebanding dengan Sapling. Beberapa pertanyaan yang lebih sulit sengaja ditunda untuk dibahas kemudian.
 
-Pekerjaan terkait sudah terlihat. [Zakura](https://zechub.wiki/zcash-tech/zakura-node), sebuah full node yang dirilis pada Juli 2026, merupakan upaya bersama antara Project Tachyon dan Valar Group serta memberikan pratinjau dari beberapa perubahan tingkat jaringan ini. Penelitian [Private information retrieval](https://zechub.wiki/zcash-tech/private-information-retrieval) bertujuan untuk mengatasi hambatan pemindaian yang sama dari sudut pandang yang berbeda.
-
-<br/>
+Pekerjaan terkait sudah mulai terlihat. [Zakura](/zcash-tech/zakura-node) menampilkan pratinjau beberapa perubahan di tingkat jaringan, dan riset [pengambilan informasi privat](/zcash-tech/private-information-retrieval) mencoba mengatasi hambatan pemindaian yang sama dari sudut pandang berbeda.
 
 ## Kesalahpahaman umum
 
-- **Tachyon belum aktif.** Tidak ada dompet yang menggunakannya saat ini, dan belum ada peningkatan jaringan yang mengaktifkannya.
-- **Tachyon tidak sama dengan Ironwood.** Ironwood diaktifkan pada Juli 2026 dan menangani pool Orchard serta turnstile. Tachyon adalah proposal terpisah yang muncul kemudian mengenai penskalaan.
-- **Tachyon bukanlah pengurangan privasi.** Tujuannya adalah untuk menjaga ketidakterbedaan ledger sambil menghilangkan biaya penskalaan, bukan menukar privasi dengan kecepatan.
-- **Verifikasi zk-SNARK tidak pernah menjadi hambatan.** Proposal tersebut secara eksplisit menyatakan bahwa bagian yang lambat adalah bagaimana dompet menemukan dan mengoordinasikan status, bukan biaya pemeriksaan proof.
-- **Tachyon tidak termasuk dalam NU7.** Pernah disebut sebagai kandidat, tetapi cakupan yang disepakati pada September 2026 mencakup blok 25 detik, daur ulang biaya, dan penghentian transaksi versi 4, tanpa format transaksi baru ([ZIP 259](https://zips.z.cash/zip-0259)).
-
-<br/>
+- **Tachyon belum aktif.** Belum ada dompet yang menggunakannya dan belum ada peningkatan yang mengaktifkannya.
+- **Tachyon tidak termasuk dalam NU7.** NU7 diaktifkan pada 6 November 2026 tanpa fitur ini. Peningkatan tersebut mencakup blok yang lebih singkat, daur ulang biaya, dan penghentian transaksi versi 4.
+- **Tachyon tidak sama dengan Ironwood.** Ironwood diaktifkan pada Juli 2026 dan menangani pool Orchard serta turnstile. Tachyon adalah proposal terpisah yang muncul kemudian dan membahas penskalaan.
+- **Tachyon tidak mengurangi privasi.** Tujuannya adalah mempertahankan ketakterbedaan ledger sekaligus menghilangkan biaya penskalaan, bukan menukar privasi dengan kecepatan.
+- **Verifikasi zk-SNARK bukanlah hambatannya.** Proposal ini menjelaskan secara tegas bahwa bagian yang lambat adalah cara dompet menemukan dan menyelaraskan status, bukan biaya untuk memeriksa proof.
+- **Udon bukan Tachyon.** Udon adalah salah satu komponen yang dibuat untuk Tachyon dan dirilis lebih awal di dalam perangkat lunak bersama. Udon tidak mengaktifkan apa pun di jaringan.
 
 ## Glosarium
 
-| Istilah | Makna |
+| Istilah | Arti |
 |---|---|
-| Trial decryption | Upaya mendekripsi transaksi satu per satu untuk menemukan transaksi yang ditujukan kepada Anda |
-| In-band secret distribution | Menempatkan rahasia pembayaran di dalam transaksi pada blockchain, sebagaimana yang dilakukan Zcash saat ini |
-| Out-of-band payment | Mengirimkan detail pembayaran secara langsung antara pengirim dan penerima alih-alih melalui chain |
-| Oblivious synchronization | Mengambil data chain yang dibutuhkan sebuah dompet tanpa mengungkapkan data mana yang diminta |
-| Proof-carrying data (PCD) | Data yang menyertai sebuah proof atas kebenarannya sendiri, sehingga proof dapat digabungkan dan dikompresi |
-| Shielded transaction aggregate | Cara Tachyon untuk membundel perubahan status terlindungi, mengubah cara perubahan tersebut dikomunikasikan dan ditandatangani |
-| ledger indistinguishability | Sifat di mana transaksi terlindungi tidak dapat dibedakan satu sama lain |
+| Dekripsi coba-coba | Mencoba mendekripsi transaksi satu per satu untuk menemukan transaksi yang ditujukan kepada Anda |
+| Distribusi rahasia in-band | Menempatkan rahasia pembayaran di dalam transaksi pada blockchain, seperti yang dilakukan Zcash saat ini |
+| Pembayaran di luar blockchain | Mengirimkan detail pembayaran secara langsung antara pengirim dan penerima, bukan melalui blockchain |
+| Sinkronisasi oblivious | Mengambil data blockchain yang dibutuhkan dompet tanpa mengungkapkan data mana yang diminta |
+| Data yang membawa proof (PCD) | Data yang disertai proof kebenarannya, sehingga proof dapat digabungkan dan dikompresi |
+| Agregat transaksi terlindungi | Cara Tachyon menggabungkan perubahan status terlindungi, yang mengubah cara perubahan tersebut dikomunikasikan dan ditandatangani |
+| Ketakterbedaan Ledger | Sifat yang membuat transaksi terlindungi tidak dapat dibedakan satu sama lain |
 
-<br/>
+## Tanya jawab
 
-## FAQ
+<FaqItem q="Apakah ini akan mempercepat sinkronisasi dompet saya?">
+Itulah tujuannya. Waktu sinkronisasi akan mengikuti aktivitas Anda sendiri, bukan ukuran blockchain. Belum ada yang dirilis, jadi belum ada angka hasil pengukuran yang dapat dikutip.
+</FaqItem>
 
-**Apakah ini akan membuat sinkronisasi dompet saya lebih cepat?** Itulah tujuannya. Waktu sinkronisasi akan mengikuti aktivitas Anda sendiri alih-alih ukuran chain. Belum ada yang dirilis, sehingga belum ada angka terukur yang dapat dikutip.
+<FaqItem q="Apakah saya perlu melakukan sesuatu sekarang?">
+Tidak. Tachyon adalah proposal. Jika diadopsi, proposal ini akan diterapkan melalui peningkatan jaringan dengan pemberitahuan seperti biasanya.
+</FaqItem>
 
-**Apakah saya perlu melakukan sesuatu sekarang?** Tidak. Tachyon adalah sebuah proposal. Jika diadopsi, hal tersebut akan hadir melalui peningkatan jaringan dengan pemberitahuan seperti biasanya.
+<FaqItem q="Apakah penghapusan viewing key berarti saya tidak bisa lagi membagikan akses baca?">
+Proposal ini memindahkan kemampuan tersebut dari protokol inti ke lapisan dompet. Bentuk penerapannya masih menjadi salah satu pertanyaan terbuka.
+</FaqItem>
 
-**Apakah menghapus viewing key berarti kehilangan kemampuan untuk berbagi akses baca?** Proposal tersebut memindahkan kapabilitas tersebut keluar dari protokol inti dan ke lapisan dompet. Bagaimana hal itu terlihat dalam praktiknya adalah salah satu pertanyaan yang masih terbuka.
-
-**Apakah uang saya berisiko jika Tachyon diluncurkan?** Penerapan akan menggunakan peningkatan Orchard atau turnstile, keduanya dirancang agar nilai berpindah di bawah aturan akuntansi publik. Halaman Ironwood menjelaskan cara kerja turnstile.
-
-<br/>
+<FaqItem q="Apakah dana saya berisiko jika Tachyon dirilis?">
+Penerapan akan menggunakan peningkatan Orchard atau turnstile. Keduanya dirancang agar nilai berpindah sesuai aturan akuntansi publik. Halaman [Ironwood](/zcash-tech/ironwood) menjelaskan penggunaan turnstile.
+</FaqItem>
 
 ## Halaman terkait
 
-- [Private Information Retrieval](https://zechub.wiki/zcash-tech/private-information-retrieval) - pendekatan lain untuk hambatan pemindaian dompet yang sama
-- [Zakura Node](https://zechub.wiki/zcash-tech/zakura-node) - sebuah node yang dibangun sebagian dari upaya rekayasa Tachyon
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) - peningkatan yang diaktifkan pada Juli 2026, sering kali tertukar dengan Tachyon
-- [The Turnstile](https://zechub.wiki/zcash-tech/the-turnstile) - mekanisme yang dapat digunakan Tachyon jika diterapkan sebagai pool tersendiri
-- [Keamanan Post-Quantum](https://zechub.wiki/zcash-tech/post-quantum-security) - di mana Tachyon berada berdampingan dengan pekerjaan protokol jangka panjang
-- [Bagaimana Zcash Terorganisir](https://zechub.wiki/start-here/how-zcash-is-organized) - siapa yang melakukan pekerjaan ini dan bagaimana ekosistem ini saling terhubung
+- [Pengambilan Informasi Privat](/zcash-tech/private-information-retrieval) - pendekatan lain untuk mengatasi hambatan pemindaian dompet yang sama
+- [Zakura Node](/zcash-tech/zakura-node) - node yang dibangun bersama oleh tim Tachyon dan Valar Group
+- [Ironwood](/zcash-tech/ironwood) - peningkatan yang diaktifkan pada Juli 2026 dan sering disalahartikan sebagai Tachyon
+- [Turnstile](/zcash-tech/the-turnstile) - mekanisme yang dapat digunakan Tachyon jika diterapkan sebagai pool tersendiri
+- [Keamanan Pascakuantum](/zcash-tech/post-quantum-security) - pekerjaan protokol jangka panjang
+- [Cara Zcash Diatur](/start-here/how-zcash-is-organized) - pihak yang mengerjakan ini dan bagaimana ekosistem saling terkait
 
-<br/>
+## Sumber
 
-## Sumber Daya
-
-- [Tachyon: Menskalakan Zcash dengan Oblivious Synchronization](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) - Sean Bowe, 2 April 2025, proposal asli
-- [Tachyaction at a Distance](https://seanbowe.com/blog/tachyaction-at-a-distance/) - Sean Bowe, 15 Mei 2025, implikasi konsensus dan protokol, ditulis untuk developer protokol
-- [blog Sean Bowe](https://seanbowe.com/blog/) - tempat seri Tachyon diterbitkan
+- [Tachyon: Penskalaan Zcash dengan Sinkronisasi Oblivious](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) - Sean Bowe, 2 April 2025, proposal awal
+- [Tachyaction at a Distance](https://seanbowe.com/blog/tachyaction-at-a-distance/) - Sean Bowe, 15 Mei 2025, implikasi konsensus dan protokol
+- [Blog Sean Bowe](https://seanbowe.com/blog/) - tempat seri Tachyon diterbitkan
 - [tachyon.z.cash](https://tachyon.z.cash/) - situs proyek
+- [CoinDesk, 29 September 2026](https://www.coindesk.com/tech/2026/09/29/zcash-s-faster-private-payment-code-is-being-rebuilt-for-its-bigger-scaling-plan) - Udon dirilis sebagai bagian dari Zakura Common
+- [CoinDesk, 6 November 2026](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments) - NU7 mulai aktif

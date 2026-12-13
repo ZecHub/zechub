@@ -90,7 +90,7 @@ ZEC acquistato su un exchange spesso arriva a un indirizzo trasparente. Schermal
 
 ## Pagine correlate
 
-- [Chi può vedere il tuo pagamento in Zcash?](/start-here/who-can-see-your-zcash-payment)
+- [Chi può vedere il tuo pagamento in Zcash? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Pool schermate](/using-zcash/shielded-pools)
 - [Chiavi di visualizzazione](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

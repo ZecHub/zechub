@@ -3,81 +3,61 @@
 </a>
 
 
+
 # VPN 与 dVPN
 
-在数字时代，维护在线隐私 [privacy] 和安全至关重要。虚拟专用网络（VPN）和去中心化 [decentralized] VPN（dVPN）在保护您的在线活动和数据方面发挥着关键作用。本 wiki 页面将探讨传统 VPN 与新兴 dVPN 之间的主要区别、选择 VPN 时的安全考量，以及接受以隐私为核心的加密货币 Zcash 的 VPN 服务列表。
+VPN 会将你的流量发送到由他人运营的服务器，从而对互联网服务提供商和网络隐藏你的流量。去中心化 [decentralized] VPN（dVPN）则将这项工作分散到许多独立节点 [node] 上。本页将说明两者的区别、选择时需要关注的方面，以及哪些服务接受使用 Zcash 支付。
 
-# 有什么区别？
+> **付款前请确认。** 曾经在此列为接受 Zcash 的几项服务，如今已不再接受。支付 [payment] 选项可能会变动，因此请在汇款前通过服务提供商自己的结账页面确认。
 
-__虚拟专用网络（VPN）__：传统 VPN 会在您的设备与由 VPN 提供商控制的远程服务器之间创建一条安全的加密 [encryption] 隧道。这条隧道可将您的在线活动隐藏起来，避免黑客、ISP 或政府机构等窥探。VPN 被广泛用于匿名浏览、访问受地理限制的内容，以及防范网络威胁等用途。
+## VPN 还是 dVPN？
+
+| | 传统 VPN | 去中心化 VPN（dVPN） |
+| --- | --- | --- |
+| 工作方式 | 在你的设备与由服务提供商运营的一台服务器之间建立加密 [encryption] 隧道 | 流量通过由独立节点组成的网络进行路由，通常采用基于 blockchain 的激励机制 |
+| 隐藏的内容 | 你的活动，使其不被黑客、互联网服务提供商和本地网络看到 | 同样的内容，而且任何单一实体都更难监视整个路径 |
+| 主要信任风险 | 你必须信任服务提供商不会记录或分享你的流量 | 信任分散在多方，但节点质量和激励机制各不相同 |
+| 审查 | 服务器可能遭到封锁或被勒令配合 | 抗审查能力更强，因为没有中央机构控制网络 |
+| 常见用途 | 隐私浏览、访问受地理限制的内容、在公共 Wi-Fi 上获得保护 | 同上，另加抗审查能力 |
 
 ![image223](/content-images/image-223-399e3015e7.webp)
 
+<DvpnDiagram />
 
-__去中心化 VPN（dVPN）__：相比之下，dVPN 利用 blockchain 和点对点技术创建由节点 [node] 构成的去中心化网络。用户流量会通过这些节点进行路由，使任何单一实体都难以监控或控制整个网络。dVPN 通常更能抵抗审查，因为没有中央机构监管该网络。它们非常适合寻求更强隐私和安全性的用户。
+## 选择 VPN 时需要关注的方面
 
-![dvpn](/content-images/dvpn-89698d4cb9.webp)
+1. **强大的加密。** 使用 WireGuard 或 OpenVPN 等现代协议。
+2. **无日志政策，** 最好经过独立审计。
+3. **司法管辖区。** 了解服务提供商的所在地，以及适用的数据保留法律。
+4. **终止开关，** 如果 VPN 断开，该功能会切断你的连接，防止信息泄露。
+5. **防泄漏保护，** 防止 DNS 和 WebRTC 泄漏。
+6. **服务器位置，** 便于访问其他地区的内容并降低延迟。
+7. **价格和功能，** 确保套餐符合你的使用方式。
 
+## 使用 Zcash 支付
 
-# 选择 VPN 时的安全考量
+### NymVPN
 
-选择 VPN 服务时，务必考虑以下安全因素：
+[NymVPN](https://nym.com/) 是一款去中心化 VPN，可以通过 mixnet 路由流量。它不要求提供个人信息，并且支持在结账时通过 BTCPay 使用屏蔽 [shielded] ZEC 支付（[如何支付](https://support.nym.com/hc/en-us/articles/38626320242833-Paying-for-NymVPN-with-ZEC-Zcash)）。
 
-1. __加密__：确保 VPN 使用 OpenVPN 或 WireGuard 等强加密协议，以保护您的数据免遭拦截。
+- 使用**屏蔽地址 [address]**发送。从透明 [transparent] 地址发送也可能可行，但地址和金额会公开显示在 blockchain 上。根据 Nym 的指南，当时尚不支持统一地址。
+- 按显示的准确金额发送，然后等待 1 次确认，通常只需几分钟。你的订阅会到账，你便可以创建访问代码。
+- 任何人都可以运行节点并获得奖励，从而维持网络的去中心化。
 
-2. __无日志政策__：寻找实行严格无日志政策的提供商，即它们不会保留您的在线活动记录。
+如需通过 Nym 路由 Zcash 钱包 [wallet] 的流量，请参阅 [通过 Nym Mixnet](/guides/nym-mixnet-wallet-setup) 路由 Zcash 钱包流量。设置方法请参阅 [Nym VPN](/guides/nym-vpn)。
 
-3. __服务器位置__：考虑服务器位置的地理分布，以访问不同地区的内容并尽量降低延迟。
+### Private Internet Access
 
-4. __终止开关__：如果 VPN 连接中断，终止开关会断开您的互联网连接，防止您的数据暴露。
+[Private Internet Access（PIA）](https://www.privateinternetaccess.com/) 于 2018 年宣布支持 Zcash 屏蔽支付（[公告](https://www.privateinternetaccess.com/blog/private-internet-access-now-accepts-anonymous-zcash-shielded-payments/)）。我们无法确认目前是否仍提供此选项，因此请查看其结账页面。
 
-5. __隐私与司法管辖区__：研究 VPN 提供商的隐私做法及其司法管辖区，因为不同国家的数据保留法律各不相同。
+## 不接受 ZEC 的隐私 [privacy] VPN
 
-6. __泄漏防护__：确保 VPN 能防止 DNS 和 WebRTC 泄漏，以维持您的匿名性。
+这些服务通常因隐私保护而受到推荐，但其支付页面没有列出 Zcash。
 
-7. __价格与功能__：评估不同提供商提供的成本和功能，找到符合您需求和预算的服务。
+| 服务 | 接受的支付方式 |
+| --- | --- |
+| [Mullvad](https://mullvad.net/en) | Monero、Bitcoin、Bitcoin Cash、Lightning 和现金。账户使用随机编号，不包含个人信息。 |
+| [NordVPN](https://nordvpn.com/) | 通过 CoinGate 使用加密货币支付：Bitcoin、Ethereum、Litecoin、稳定币和 Dogecoin。 |
+| [ExpressVPN](https://www.expressvpn.com/) | 通过 BitPay 使用 Bitcoin 支付。 |
 
-# VPN 服务和 Zcash 支付
-
-Zcash 的支付 [payment] 支持情况必须逐一向各提供商核实。接受加密货币 [cryptocurrency] 并不一定包括 ZEC，而向第三方交易所 [exchange] 或经销商付款与直接向 VPN 提供商支付不同。以下服务的支付政策各不相同；请在汇款前核实当前接受的货币。
-
-1. [__Mullvad VPN__](https://mullvad.net/en)
-   
-Mullvad VPN 是一项专注于隐私 [privacy] 的 VPN 服务。其 [当前支付常见问题](https://mullvad.net/en/pricing)列出了接受的支付 [payment] 方式。
-加密货币支持并不意味着直接支持每一种币种。Mullvad 的核心功能包括：
-
-   __无日志政策__：Mullvad 遵循严格的无日志政策，这意味着它不会存储任何与您在线活动相关的数据。
-
-   __强加密__：该服务采用强大的加密协议，包括 WireGuard，以保护您的数据。
-
-   __多跳 VPN__：Mullvad 提供多跳连接选项，可让您的流量通过多台服务器路由，以增强隐私和安全性。
-
-   __桥模式__：它具有桥模式，可帮助绕过某些审查措施。
-
-   __匿名账户创建__：系统会为用户分配随机生成的账户号码，无需在注册时提供个人信息。
-
-__加密货币支付 [Cryptocurrency payments]__：已发布的列表列出了 Bitcoin、Bitcoin Cash 和 Monero，而非 Zcash。第三方交易所或经销商属于独立服务；请勿将其描述为 Mullvad 直接接受 ZEC。
-
-3. [__Nym VPN（dVPN）__](https://nym.com/)
-   
-   Nym VPN 是一种去中心化 VPN（dVPN），通过以隐私为核心的网络专注于增强用户隐私和安全性。Nym VPN 的运作方式不同于传统 VPN，
-   它利用 mixnet，用户流量会通过一个节点网络进行路由。Nym VPN 的主要功能包括：
-
-   __去中心化__：Nym VPN 是去中心化且开源的，可降低中央控制和审查的风险。
-
-   __隐私 Mixnet__：该服务通过 mixnet 路由用户流量，使任何单一实体都难以监控或分析网络流量。
-
-   __节点运行__：用户可以运行节点来为网络作出贡献并获得奖励，从而进一步实现基础设施去中心化。
-
-   __强隐私__：Nym VPN 的设计以隐私为核心，且不要求用户在创建账户时提供个人信息。
-
-有关 Zcash 钱包专用路由，请参阅 [通过 Nym Mixnet 路由 Zcash 钱包流量](../guides/Nym_Mixnet_Wallet_Setup.md)。
-
-## 值得查看的其他 VPN 提供商
-
- 3. [__ExpressVPN__](https://www.expressvpn.com/)
- 4. [__NordVPN__](https://nordvpn.com/)
- 5. [__CyberGhost__](https://www.cyberghostvpn.com/)
- 6. [__Private Internet Access（PIA）__](https://www.privateinternetaccess.com/)
-
-请记住，加密货币支付选项的可用性可能会发生变化，因此建议查看 VPN 提供商的网站或联系其客户支持，以获取包括 Zcash 在内的最新可接受支付方式信息。
+如果你使用其中一项服务，可以先通过兑换 [swap] 服务购买对方接受的币种，再使用 ZEC。请参阅 [中心化兑换](/using-zcash/centralized-swaps)，并注意这可能会将这笔支付与你本人关联起来。

@@ -1,37 +1,64 @@
-<a href="https://github.com/ZecHub/zechub/edit/main/site/Zcash_Organizations/ZKAV.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
-</a>
+# ZK AV Club
 
-# <img src="/content-images/image-2024-02-03-170636194-b507a57ff1.webp" alt="Alt Text" width="50"/>    ZKAV Club
-[Web sitesi](https://zkav.club) - [GitHub](https://github.com/copernicus-mogley/zkav.club) - [X/Twitter](https://x.com/ZkAv_Club) - [YouTube](https://www.youtube.com/@ZkAv_Club)
+**Sıfır Bilgi (Zero-Knowledge) Görsel-İşitsel Kulübü (ZK AV Club)**, Zcash topluluklarının kendi hikâyelerini kaydedip yayımlamasına yardımcı olan küresel bir gönüllü ve içerik üreticisi grubudur. Araçları arasında atölyeler, canlı yayınlar ve etkinliklere götürdüğü taşınabilir bir Kayıt İstasyonu (Recording Station) bulunur. Ayrıca kayıtları arşivleyerek erişilebilir kalmalarını sağlar.
 
-*Zcash Foundation tarafından desteklenen bu iddialı taban projesi, yerel ve bölgesel eylemler yoluyla küresel etki yaratmayı amaçlıyor. İlham veren, eğiten ve Zcash ile finansal mahremiyetin vaadini paylaşan haberleri ve hikâyeleri öne çıkarmak ve yaymak için birlikte öğrenip çalışacak bir üretici topluluğunu davet ediyor*.
+<OrgLinks items='[{"label": "Website", "href": "https://zkav.club"}, {"label": "GitHub", "href": "https://github.com/copernicus-mogley/zkav.club"}, {"label": "X", "href": "https://x.com/ZkAv_Club"}, {"label": "YouTube", "href": "https://www.youtube.com/@ZkAv_Club"}]' />
 
-## Misyon Bildirisi
-Biz, mahremiyete, Zcash'e ve topluluk inşa etmeye önem veren küresel bir içerik üreticileri topluluğuyuz. 
-Birlikte, önemsediğimiz konuları ele alan içeriklerin üretimine ve yayımlanmasına yardımcı olmak için bilgi, beceri ve kaynakların paylaşılacağı bir alan inşa edeceğiz. 
-Hikâyelerin, olayların tam merkezine en yakın insanlar tarafından; tutkularını ve yaşanmış deneyimlerini paylaşarak anlatılmasını, böylece mahremiyet eğitimini ve Zcash'i dünyanın her köşesine taşımayı istiyoruz.
-Zk Av Club'ın uzun vadeli hedefi, hem yerel açıdan anlamlı hem de küresel ölçekte tüketilen Zcash ve mahremiyet haberlerini yayınlayıp paylaşabilecek yetkin, hazır ve finanse edilen medya üreticilerinden oluşan bir ağ kurmaktır.
+## Kısaca
 
-## İş Birliği ve Ortaklıklar 
-Zk Av Club, küresel Zcash ve mahremiyet topluluklarının ilgi duyduğu konularda tartışmaları kolaylaştırmak için düzenli çevrimiçi buluşmalar düzenleyecek ve yerel etkinliklerle iş birliği yapacaktır. 
-Çevrimiçi sesli/görsel üretime odaklandığımız için burası, dünyanın dört bir yanındaki yerel Zcash ve mahremiyet odaklı toplulukların medya ihtiyaçları ve kaygıları hakkında daha fazla bilgi edinmek ve harekete geçmek için doğru zaman ve yer olacaktır.
+| | |
+|---|---|
+| **Nedir?** | Zcash ve gizliliğe odaklanan, gönüllüler tarafından yürütülen bir topluluk medya grubu |
+| **Başlıca programlar** | Foundry canlı yayın serisi, beceri paylaşımı atölyeleri, Kayıt İstasyonu, arşivleme |
+| **Diller** | İngilizce, İspanyolca ve Portekizce düzenlenen atölyeler |
+| **Finansman** | Zcash Community Grants ve bireysel etkinlikler için topluluk kitle fonlaması. Destekleri için Zcash Foundation ve ZecHub kuruluşlarına teşekkür edilir |
+| **Yaklaşım** | Yerel halk kendi hikâyelerini anlatır; her kayıt için izin alınması temel kuraldır |
 
-## Etkinlikler
-Etkinlikler açık ve ücretsiz olacaktır; sunumlar, soru-cevap, AMA, atölye çalışmaları, sorun giderme, beyin fırtınası ya da tamamen başka formatları içerebilir. 
-Biçimi ne olursa olsun her tartışma, hem konu olarak hem de pratik olarak Zcash'in mahremiyet odağını koruyacaktır. Rıza varsayılamaz.
+## Misyon
 
-## Kimler
-Biz, seslerin ve deneyimlerin küresel bir topluluğuyuz.
-Topluluk sayesinde her bireyi, Zcash hikâyesini kendi bakış açısından, kendi koşullarıyla anlatması için güçlendirecek ve görünür kılacağız. 
-İçerik üreticilerini motive eden ve destekleyen kaynakları ve bağlantıları geliştireceğiz; böylece kendi benzersiz seslerini küresel mahremiyet sohbetine taşıyabilecekler.
-Farklı dillerde konuşan ve üreten, hepsi Zk Av Club tarafından paylaşılan bilgi ve içerikten beslenen ve buna katkıda bulunan bir bağlantılar ağı hayal ediyoruz. Birbirimizi yukarı taşıyacağız ve birlikte Zcash'i ve mahremiyeti dünyaya ulaştırmak için gereken ivmeyi oluşturacağız. Bize katılın!
-Mahremiyet konusunda tutkulu olan ve yeni sesli/görsel ile internet teknolojilerini keşfetmekle ilgilenen herkes, buluşmalara katılabilir ve kendi rahatlık düzeyi ölçüsünde katkı sunabilir. Zk Av Club'ın bir parçası olmaya herkes davetli ve hoş karşılanır! 
+Kulüp, Zcash ve finansal gizlilik hakkındaki hikâyelerin, bu konulara en yakın kişiler tarafından kendi dillerinde ve kendi belirledikleri koşullarda anlatılmasını amaçlar. Uzun vadeli hedefi, Zcash ve gizlilik hakkında yerel açıdan anlamlı, küresel ölçekte paylaşılan haberler yayımlayan, yetkin ve finanse edilen medya üreticilerinden oluşan bir ağ kurmaktır. Etkinlikleri herkese açık ve ücretsizdir; kayıt için izin verildiği varsayılmaz.
 
-## Üreticiler için Rehberler
-[Bağlantı](https://github.com/ZecHub/zechub/blob/main/site/ZFAV_Club/Guides_for_Creators.md)
+## Programlar
 
-## Geçmiş Etkinlikler
-2025'teki tüm ZKAV faaliyetlerinin özetine [bağlantı](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044).
+| Program | Nedir? |
+|---|---|
+| Foundry | İçerik üreticilerinin birlikte öğrenip çalıştığı bir canlı yayın serisi |
+| Atölyeler | Video düzenleme, Kdenlive, canlı çeviri ve OpenToonz gibi animasyon araçları üzerine beceri paylaşımı oturumları |
+| Kayıt İstasyonu | Etkinliklerde röportaj ve konuşmaları kaydetmek için kullanılan, izin alma ve yayımlama sürecini de içeren bir set ve iş akışı |
+| Arşiv | Önceden kaydedilmiş içerikleri yayımlayarak erişilebilir kalmalarını sağlama |
 
-Zcon4'ten [Zcon Oturumları](https://www.youtube.com/playlist?list=PL9eB_cR4oMehVbHMbia-IPPtO4H1UEMy7) ayrıca [Burada](https://www.youtube.com/live/S-Obx1mWFB4?si=yE54LktZT4Uv244u) ve [Burada](https://youtu.be/z7SXAhYh7Bk?si=Pmw09w2KvLcPPQmL)
+## 2025 rakamlarla
+
+Kulübün kendi yıl sonu değerlendirmesinde şu bilgiler yer alıyor:
+
+- **Foundry:** 10 canlı yayın oturumu.
+- **Atölyeler:** 29 Nisan ile 14 Kasım arasında İngilizce, İspanyolca ve Portekizce düzenlenen 11 atölye.
+- **Kayıt İstasyonu:** 8 etkinlikte 80’den fazla kayıt: Berlin Blockchain Week (Haziran), Dark Prague (Ekim) ve Buenos Aires’teki Sub0 ile Devconnect (Kasım).
+- **Zcon:** ZconVI için canlı metin çevirileri ve klip oyunları.
+- **Kitle fonlaması:** Berlin seyahati için korumalı (shielded) bağışlarla 190 ZEC, Prag içinse 7,55 ZEC toplandı.
+
+Forumdaki [2025 yıl sonu değerlendirmesinin tamamını](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) okuyun.
+
+## 2026
+
+Kulüp, Aralık 2025’te [Zcash Topluluk Medya Altyapısı ve Desteği](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913) önerisini Zcash Community Grants’ya sundu. Öneri 5 Ocak 2026’da onaylandı ve aylık güncellemeler istendi. Plan şunları kapsıyor:
+
+- Gönüllü seti ve topluluk oylamasıyla etkinlik seçimini içeren Kayıt İstasyonu;
+- Topluluk tarafından işletilen bir Zcash PeerTube video sunucusu; ilk aşamada Zcon ve ZecHub içerikleriyle başlayacak ve ilk sürümün 31 Mart 2026’ya kadar hazırlanması hedefleniyor;
+- Ücretli koordinasyon ve yapım rolleri, bir topluluk fonu ve atölye programı;
+- Önceden kaydedilmiş içeriklerin Internet Archive’da yayımlanması.
+
+## Katılın
+
+Gizlilik, Zcash ve görsel-işitsel çalışmalarla ilgilenen herkes katılabilir. Kulübü [X](https://x.com/ZkAv_Club) ve [YouTube](https://www.youtube.com/@ZkAv_Club) üzerinden takip edebilir veya araçlar ve ipuçları için [İçerik Üreticileri Rehberleri](/zfav-club/guides-for-creators) sayfasına göz atabilirsiniz.
+
+## İlgili sayfalar
+
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): Kulübe fon sağlayan program
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): Kulübün kuruluşunu ve etkinliklerini destekledi
+- [İçerik Üreticileri Rehberleri](/zfav-club/guides-for-creators): Zcash içerik üretmeye yönelik araçlar ve ipuçları
+
+## Kaynaklar
+
+- [Kendimizi belgeleme (herkese açık olarak, birlikte)](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044), ZK AV Club 2025 yıl sonu değerlendirmesi, Zcash Topluluk Forumu
+- [Zcash Topluluk Medya Altyapısı ve Desteği | Zk Av Club 2026](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913), Zcash Topluluk Forumu

@@ -43,6 +43,8 @@ Start_Here/Fungibility_Explained_Simply.md
 Start_Here/How_Zcash_Is_Organized.md
 Start_Here/Network_Upgrades.md
 Start_Here/New_User_Guide.md
+Start_Here/Self_Custody_Explained_Simply.md
+Start_Here/Shielded_Zcash_Explained_Simply.md
 Start_Here/Using_This_Wiki.md
 Start_Here/What_is_ZEC_and_Zcash.md
 Start_Here/What_is_ZecHub.md
@@ -153,6 +155,7 @@ Zcash_Tech/NU6_1.md
 Zcash_Tech/NU6_2.md
 Zcash_Tech/NU7.md
 Zcash_Tech/Network_Sustainability_Mechanism.md
+Zcash_Tech/Oblivious_HTTP.md
 Zcash_Tech/Orchard.md
 Zcash_Tech/Outgoing_View_Keys.md
 Zcash_Tech/Overwinter.md

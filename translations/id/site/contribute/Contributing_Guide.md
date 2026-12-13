@@ -1,168 +1,129 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/contribute/Contributing_Guide.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Berkontribusi ke ZecHub
 
-ZecHub membantu orang-orang belajar tentang Zcash. Jika kamu sedang membaca halaman ini, kami sangat senang karena kamu mempertimbangkan untuk berkontribusi! Setiap kontribusi yang kamu berikan akan tercermin di [zechub.wiki](https://www.zechub.wiki/) dan media sosial ZecHub lainnya.
 
-### Kontributor baru
+## TL;DR
 
-Untuk mendapatkan gambaran umum tentang ZecHub, bacalah [README](https://github.com/ZecHub/zechub/blob/main/README.md).
-
-
-### Memulai
-
-ZecHub menggunakan GitHub untuk mengelola kontribusi komunitas. Jika kamu baru di GitHub, jangan khawatir! Kami akan menjelaskan bagaimana kamu bisa terlibat sebagai kontributor komunitas untuk ZecHub. Kami memberikan tip dalam ZEC terlindungi untuk kontribusi yang diterima. Jumlah hadiah tidak tetap di ZEC — lihat [Bagaimana hadiah ditentukan](#how-rewards-are-set). Dalam panduan ini, kamu akan mendapatkan gambaran umum tentang alur kerja kontribusi mulai dari membuka issue, membuat pull request (PR), meninjau, hingga menggabungkan PR tersebut.
-
+- ZecHub membantu orang mempelajari Zcash. Kontribusi ditampilkan di [zechub.wiki](https://zechub.wiki/) dan di kanal sosial ZecHub.
+- Kamu bisa menulis atau memperbaiki halaman wiki, menerjemahkan halaman, menulis newsletter, membuat video, mendesain grafis, atau membuat alat.
+- Pekerjaan yang diterima akan diberi tip dalam ZEC terlindungi. Jumlahnya mengikuti [kebijakan jumlah bounty](https://bounties.zechub.wiki/docs/bounty-amounts), bukan harga ZEC tetap.
+- Pekerjaan dilakukan di GitHub: buat issue atau pull request (PR), lalu maintainer akan meninjaunya.
+- Ikuti [panduan gaya](/contribute/style-guide) dan bergabunglah dengan [tautan komunitas](/zcash-community/community-links) sebelum mulai.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/8eYDTyV39a4"
-    title="Cara Berkontribusi ke ZecHub!"
+    title="How to Contribute to ZecHub!"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
-</div >
+</div>
 
+## Cara berkontribusi
 
-### Bergabung dalam percakapan
+1. **Bergabunglah dalam percakapan.** Bergabunglah dengan [Discord](https://discord.gg/zcash), temukan forum dan kanal lainnya di [tautan komunitas](/zcash-community/community-links), lalu sampaikan apa yang ingin kamu kerjakan.
+2. **Baca ikhtisarnya.** [README](https://github.com/ZecHub/zechub/blob/main/README.md) menjelaskan cara proyek ini diorganisasi.
+3. **Pilih tugas.** Lihat pekerjaan yang terbuka di [ZEC Bounties](https://bounties.zechub.wiki/), [ZecHub issue](https://github.com/ZecHub/zechub/issues) atau issue [ZecHub-Wiki](https://github.com/ZecHub/zechub-wiki/issues), atau ajukan idemu sendiri.
+4. **Buat perubahan dan ajukan PR.** Ikuti [panduan gaya](/contribute/style-guide). Gunakan halaman yang sudah ada di bagian yang sama sebagai acuan struktur.
+5. **Tanggapi tinjauan.** Maintainer akan menggabungkan PR saat sudah siap, atau menyarankan perubahan di PR. Tanyakan di kanal #zechub di [Discord](https://discord.gg/zcash) jika kamu membutuhkan reviewer.
 
-Pertama, bergabunglah dalam percakapan di tautan komunitas [kami](https://zechub.wiki/zcash-community/community-links).
+Jika kamu baru mengenal GitHub, video di atas menjelaskan alur kerja mulai dari membuat issue hingga menggabungkan PR.
 
-### Panduan Gaya
+## Kontribusi yang bisa kamu berikan
 
-Setiap kontribusi untuk ZecHub harus mengikuti panduan gaya [ZecHub](https://zechub.wiki/contribute/style-guide). Ini mencakup wiki, dokumentasi, dan konten media sosial.
+| Kontribusi | Penjelasan | Cara memulai |
+| --- | --- | --- |
+| Pekerjaan pengembangan | Pekerjaan yang disetujui untuk membantu membangun ekosistem Zcash, seperti wiki, dompet, atau aplikasi | Pilih tugas di [ZEC Bounties](https://bounties.zechub.wiki/) atau ajukan tugas |
+| Wiki: halaman baru | Materi edukasi tentang Zcash, use case ZEC, panduan pengguna baru, komunitas dan ekosistem, serta Tools Privasi | Periksa bagian yang belum tersedia di wiki, lalu ajukan PR ke repo |
+| Wiki: terjemahan | Terjemahkan halaman yang sudah ada ke bahasamu | Lihat [catatan sinkronisasi terjemahan](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) |
+| Wiki: edit atau perbaikan | Perbaiki pernyataan yang sudah usang, salah ketik, atau tautan yang rusak | Gunakan tautan edit di bagian bawah halaman, lalu ajukan PR |
+| Newsletter: edisi baru | Tulis newsletter mingguan tentang ekosistem | Kirim pesan kepada editor di #zecweekly di [Discord](https://discord.gg/zcash), lalu ikuti [petunjuk newsletter](/contribute/zecweekly-newsletter) |
+| Newsletter: terjemahan | Terjemahkan newsletter ke bahasamu | Beri tahu tim bahasa dan kanal tempat kamu akan menerbitkannya |
+| Video tutorial | Tutorial tentang aplikasi Zcash | Ajukan PR ke zechub/tutorials atau kirim video di #video-content di [Discord](https://discord.gg/zcash) |
+| Podcast atau acara | Acara berita, podcast, atau bincang-bincang | Jelaskan idenya di #video-content di [Discord](https://discord.gg/zcash). Imbalan yang lebih besar memerlukan proposal DAO |
+| Unggahan kreatif | Video pendek, GIF, meme, thumbnail | Ikuti panduan gaya dan tanyakan di #design di [Discord](https://discord.gg/zcash) |
 
-### Cara kamu dapat berkontribusi
+Punya ide lain? Sampaikan kepada tim di #general di [Discord](https://discord.gg/zcash), lalu DAO dapat memutuskan apakah akan mendukungnya.
 
-ZecHub adalah proyek berbasis komunitas yang bertujuan untuk menyediakan dukungan dan sumber daya bagi pengguna dan developer Zcash. Ada banyak cara untuk terlibat dengan ZecHub, termasuk menulis untuk buletin mingguan kami, berkontribusi pada basis pengetahuan kami, atau membantu proyek pengembangan.
+## Halaman wiki
 
-Berikut adalah jenis kontribusi yang saat ini diterima oleh ZecHub:
+Wiki membahas:
 
-### Bagaimana imbalan ditetapkan
+- Zcash dan teknologi terkait
+- Use case ZEC
+- Panduan pengguna baru
+- Komunitas dan ekosistem Zcash
+- Ekosistem privasi dan alat
 
-Tip dibayarkan dalam ZEC terlindungi. Angka ZEC yang sebelumnya berada di bagian judul di bawah adalah cuplikan historis pada kurs ZEC/USD yang lebih lama. Jangan menganggapnya sebagai kurs saat ini.
+Saat menulis atau mengubah halaman, ikuti [panduan gaya](/contribute/style-guide): mulai dengan TL;DR, cantumkan sumber klaim, dan hindari kata-kata seperti "terbaru" atau "terakhir diperbarui" yang akan cepat kedaluwarsa.
 
-Bagaimana jumlah dipilih:
+Terjemahan halaman wiki dilacak berdasarkan sumber bahasa Inggrisnya melalui manifest hash sumber. [catatan sinkronisasi terjemahan](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) membahas deteksi konten usang, alur kerja sinkronisasi, dan validasi istilah yang dilindungi. Batas laju terjemahan global ZecHub adalah 10 halaman per minggu.
 
-1. Sesuaikan pekerjaan dengan interval USD dalam kebijakan jumlah bounty [bounty amounts policy](https://bounties.zechub.wiki/docs/bounty-amounts).
-2. Pilih target di dalam rentang tersebut — tidak secara otomatis yang paling atas.
-3. Konversi pada spot ZEC/USD publik dan masukkan ZEC pada bounty:
+## Video tutorial
 
-```
-zec_to_enter = usd_target / zec_usd_spot
-```
-
-Bulatkan hingga 4 tempat desimal. File kebijakan adalah satu-satunya sumber kebenaran. Jika halaman ini dan file tersebut tidak sesuai, maka kebijakan yang berlaku.
-
-Pekerjaan berbayar terdaftar di [ZEC Bounties](https://bounties.zechub.wiki/).
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="Penjelasan ZecBounties | Dapatkan ZEC dengan Berkontribusi"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div >
-
-Tiga keadaan yang tidak sama:
-
-1. **Merged** — PR telah diterima ke dalam repositori.
-2. **Reward approved** — sponsor atau DAO menyetujui bahwa reward berhak diberikan, beserta besarannya.
-3. **Paid** — ZEC sampai ke Unified Address terlindungi milikmu.
-
-Kontribusi yang digabungkan tidak secara otomatis menyetujui sebuah imbalan. Imbalan yang telah disetujui bukanlah pembayaran yang selesai.
-
-#### Pekerjaan Dev
-
-Setiap pekerjaan pengembangan yang disetujui yang membantu membangun ekosistem Zcash. Ini dapat mencakup wiki kami, dompet baru, atau aplikasi apa pun yang bisa kamu pikirkan.
-
-#### Tutorial Zcash (video)
-
-Berikut adalah contoh tutorial di bawah ini:
-
+Tutorial tentang aplikasi Zcash diterima. Jika video memenuhi kriteria, ZecHub akan mengunggahnya dan memberi kamu tip. Berikut contohnya:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/qz4KzDjkqu8"
-    title="Tutorial Instalasi WSL + Kompilasi zcashd/Transaksi"
+    title="WSL Install + zcashd Compile/Transaction Tutorial"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
-</div >
+</div>
 
-Buat dan bagikan tutorial tentang aplikasi Zcash dan dapatkan hadiah. Kirimkan PR ke zechub/tutorials atau kirim video ke saluran #video-content di Discord. Jika video memenuhi kriteria kami, kami akan mengunggahnya dan memberi kamu tip.
+## Imbalan
 
-#### Wiki ZecHub - halaman wiki baru telah diterbitkan
+Tip dibayarkan dalam ZEC terlindungi. Imbalannya bukan jumlah ZEC yang tetap.
 
-Situs wiki kami menyediakan materi edukasi Zcash dalam format yang mudah dan sederhana untuk dipahami. Zcash adalah teknologi yang sangat mutakhir dengan komunitas yang dinamis, sehingga masih banyak dokumentasi yang perlu kami bangun. Tujuan kami adalah membangun dokumentasi mengenai:
+1. **Sesuaikan pekerjaan** dengan rentang USD dalam [kebijakan jumlah bounty](https://bounties.zechub.wiki/docs/bounty-amounts).
+2. **Pilih target** dalam rentang tersebut. Targetnya tidak otomatis yang tertinggi.
+3. **Konversikan** dengan harga spot ZEC/USD publik, lalu masukkan jumlah ZEC pada bounty.
 
 ```
-- Zcash and its related technologies
-- ZEC (Zcash currency) Use cases
-- New User Guides
-- Zcash Community and Ecosystem
-- Privacy Ecosystem & Tools
+zec_to_enter = usd_target / zec_usd_spot
 ```
 
-Ini adalah bidang yang cukup luas, jadi ada banyak hal yang bisa dikerjakan. Jika kamu butuh inspirasi, silakan cek situs [wiki-docs kami saat ini](https://zechub.wiki/) dan lihat apa yang masih kurang. Setelah kamu menentukan apa yang ingin kamu tulis, mulailah melakukan perubahan dan pelajari cara mengirimkan PR ke repo ZecHub. Semua dokumentasi kami dibuat dan dikelola di repo ini. Ikuti [ZecHub panduan gaya](https://zechub.wiki/contribute/style-guide) saat menulis halaman wiki, dan gunakan halaman yang sudah ada di bagian yang sama sebagai referensi struktur. Setelah kamu mengirimkan PR, silakan kirim pesan ke @dismad, @squirrel, atau @vito di bagian #zechub pada discord, dan mereka akan meninjau PR kamu serta menggabungkannya jika sudah siap untuk ditambahkan ke situs. Jika berhasil digabungkan, mereka akan menambahkan dokumen tersebut ke situs web ZecHub. Jika dokumen belum siap, mereka akan menyarankan pengeditan untukmu di dalam PR tersebut.
+Bulatkan hingga 4 angka desimal. File kebijakan adalah sumber acuan utama. Jika halaman ini berbeda dengan file tersebut, ikuti kebijakan. Pekerjaan yang sudah dibayar tercantum di [ZEC Bounties](https://bounties.zechub.wiki/).
 
-#### Wiki ZecHub - halaman wiki yang diterjemahkan
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
+    title="ZecBounties Explained | Earn ZEC by Contributing"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
 
-Tujuan dari ZecHub adalah untuk menyediakan pusat edukasi open-source yang dapat dikontribusikan oleh siapa saja di komunitas Zcash. Salah satu keberhasilan terbesar dari hub ini adalah melihat anggota komunitas menerjemahkan materi ZecHub ke dalam bahasa lokal mereka.
+Tiga status ini berbeda:
 
-Catatan: Batas kecepatan penerjemahan halaman global untuk ZecHub adalah 10 halaman per minggu.
+1. **Digabungkan.** PR diterima ke dalam repo.
+2. **Imbalan disetujui.** Sponsor atau DAO menyetujui bahwa imbalan harus diberikan, beserta jumlahnya.
+3. **Dibayar.** ZEC masuk ke alamat terpadu kamu yang terlindungi.
 
-Halaman lokal yang dikurasi di bawah `translations/<locale>/site/` dilacak terhadap sumber bahasa Inggrisnya menggunakan manifes hash-sumber. Lihat [translation/README-sync.md](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) untuk deteksi data usang, alur kerja sinkronisasi, dan validasi istilah-terlindungi.
+Kontribusi yang digabungkan tidak otomatis membuat imbalan disetujui, dan imbalan yang disetujui belum berarti pembayaran sudah selesai.
 
-#### Wiki ZecHub - edit ke dokumen yang sudah ada
+Untuk menerima pembayaran, isi formulir deklarasi kontributor dengan nama dan alamat terlindungi kamu. Lihat [Bantu membangun ZecHub](/contribute/help-build-zechub) untuk menemukan formulirnya.
 
-Terkadang informasi kami dalam dokumentasi tidak sepenuhnya akurat. Tidak apa-apa. Itulah alasan kami menjadikannya open-source! Jika kamu menemukan sesuatu yang perlu diubah dalam dokumen wiki, silakan buka bagian footer dokumen tersebut (yang terhubung ke halaman GitHub-nya) dan sarankan perubahan melalui PR.
+## Kesalahan umum
 
-#### ZecHub Wiki - tautan rusak telah diperbaiki
+- **Mulai sebelum bertanya.** Sampaikan rencana tulisanmu di [Discord](https://discord.gg/zcash) agar dua orang tidak mengerjakan halaman yang sama.
+- **Menyalin detail yang berubah.** Tautkan ke sumber resmi alih-alih menempelkan versi atau jumlah.
+- **Mengira PR yang digabungkan sudah dibayar.** Periksa tiga status di atas.
+- **Melewatkan panduan gaya.** Reviewer akan meminta kamu mengubahnya.
 
-Jika kamu menemukan tautan yang rusak atau ada sesuatu yang penting yang salah eja, silakan buka bagian footer dokumen ini (yang terhubung ke halaman GitHub-nya) dan sarankan perubahan tersebut melalui PR.
+## Halaman terkait
 
-#### Newsletter - edisi baru
-
-Kami memproduksi buletin mingguan ekosistem ini. Ini adalah cara yang sangat ringan / mudah untuk ikut terlibat! Buletin ini dikirimkan setiap hari Jumat atau Sabtu. Jika kamu ingin menulis buletin, kirim pesan ke @squirrel di bagian #zecweekly dari Discord untuk memberi tahu mereka.
-
-Setelah kamu melakukan itu, kamu dapat menuju ke bagian [newsletter dari repositori ini](/newsletter/newsletterbasics.md) dan mengirimkan pull request untuk membuat edisi baru dari newsletter tersebut. Silakan ikuti format yang digunakan dalam [template](/newsletter/newslettertemplate.md) ini.
-
-Setelah kamu melakukan ini, @squirrel atau (di Discord) akan melihat bahwa edisi baru buletinmu sudah tersedia, dan mereka akan meninjaunya lalu menggabungkannya ke repositori. Setelah digabungkan, mereka akan mengambil konten tersebut dan mengunggahnya melalui Substack.
-
-#### Buletin - terjemahan
-
-Saat ini kami memiliki edisi dalam bahasa Spanyol, Portugis, dan Rusia. Versi terjemahannya diunggah di media sosial mereka, dan kami melakukan yang terbaik untuk memperluas jangkauannya melalui media sosial ZecHub.
-
-Jika kamu ingin menerjemahkan buletin ini ke dalam bahasa lokalmu, beri tahu kami saluran apa yang akan kamu gunakan untuk membagikannya dan bahasa apa yang akan kamu gunakan untuk menerbitkan buletin tersebut, agar kami dapat mengoordinasikan rilisnya.
-
-#### Podcast - episode diunggah di media sosial ZecHub
-
-Apakah kamu punya ide untuk acara berita, podcast, bincang-bincang Twitter, atau konten video/audio lainnya? Beritahu kami di Discord #video-content dan kita akan mendiskusikannya.
-
-Imbalan untuk jenis konten ini sedikit lebih besar, sehingga sebuah proposal perlu diajukan ke DAO ZecHub sebelum menyetujui pengeluarannya.
-
-#### Post media sosial yang kreatif
-
-Kami menginginkan konten baru yang menarik untuk media sosial kami. Video pendek, GIF, meme, dan postingan kreatif lainnya dapat diterima jika sesuai dengan panduan gaya [ZecHub](https://zechub.wiki/contribute/style-guide). Besaran hadiah mengikuti kebijakan jumlah bounty [](https://bounties.zechub.wiki/docs/bounty-amounts).
-
-Kamu juga bisa mendesain thumbnail untuk buletin dan podcast kami. Jika kamu memiliki bakat desain, kirim pesan kepada kami di #design pada Discord.
-
-#### Ide lainnya? Beri tahu kami!
-
-Punya saran lain? Beritahu kami di #general pada Discord. Kita bisa mendiskusikannya dan melihat apakah DAO dari ZecHub akan mendukungnya.
-
-### Untuk Menyelesaikan
-
-Jangan ragu untuk mulai berkontribusi pada salah satu protokol yang paling dihormati di industri ini. Ini adalah cara yang luar biasa untuk terlibat dengan Zcash. Jika kamu memiliki pertanyaan apa pun mengenai kontribusi, silakan beri tahu kami di [Discord](#join-the-conversation).
-
-Terima kasih!
+- [Panduan gaya](/contribute/style-guide): cara menulis untuk ZecHub
+- [Bantu membangun ZecHub](/contribute/help-build-zechub): cara lain untuk membantu dan formulir kontributor
+- [ZecHub DAO](/contribute/zechub-dao): cara keputusan pendanaan dibuat
+- [Tautan komunitas](/zcash-community/community-links): Discord, forum, dan kanal lainnya

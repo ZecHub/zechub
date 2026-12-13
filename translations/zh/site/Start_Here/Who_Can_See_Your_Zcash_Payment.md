@@ -2,90 +2,183 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# 谁能看到你的 Zcash 支付 [payment]？
+# 谁能看到你的Zcash Payment？
 
-## TL;DR
+## 首先要明白的一件事
 
-- Zcash 提供 **两种地址 [address]**：透明 [transparent]（`t`）和屏蔽 [shielded]（`z` 或 `u`）。
-- 公众能看到多少，取决于你的支付在这两种地址之间如何流动。
-- 只有 **屏蔽到屏蔽** 的支付会隐藏发送方、接收方和金额。
-- 屏蔽地址并非一把密钥。它是一小组密钥，你可以授予他人 **只读访问权限，而无需交出花费能力**。
-- 一旦分享 viewing key，便 **无法收回**。
+在大多数 blockchain 上，你根本无从选择。你发送的一切都是公开的，永远如此，任何查看的人都能看到。
 
----
+Zcash 则给了你一个选择。这个选择需要做两次：**一次是在你挑选要发往哪个地址的时候，另一次是在你决定把读取你历史记录的密钥交给谁的时候。**
 
-## 首先要理解的一件事
-
-在大多数 blockchain [blockchain] 上，没有可作的选择。你发送的一切都会永久公开给任何查看者。
-
-Zcash 则为你提供了选择。这个选择会作出两次：**一次是在你选择发送到哪个地址时，另一次是在你决定谁能获得读取你历史记录的密钥时。**
-
-下图涵盖了两者。
+下面的图涵盖了这两者。
 
 ![Zcash key types and what a block explorer can see for each of the four transaction paths](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
 
 ---
 
-## 选择一：地址类型
+## 选择一：发往哪个地址
 
-每笔 Zcash 支付都在两个地址之间流动，而每个地址都可能是透明或屏蔽。这会产生四种路径，每种泄露的信息量各不相同。
+每一笔Zcash payment都在两个地址之间移动，而每个地址都可以是透明或屏蔽的。这就形成了 4 条路径，每条泄露的信息量都不同。
 
-其中的规律比看起来简单：**任何接触透明地址的内容都会公开。** 全程留在屏蔽池 [shielded pool] 内的支付，除了手续费 [fee] 外不会透露任何信息。
+<div className="hidden md:block">
 
-这在你从交易所 [exchange] 提现时尤其重要。许多交易所只会发送到透明地址，因此该提现是公开的。资金到账后、花费之前，请自行将其屏蔽。
+| 从 | 到 | 发送方 | 接收方 | 金额 |
+| --- | --- | --- | --- | --- |
+| 透明 | 透明 | 公开 | 公开 | 公开 |
+| 透明 | 屏蔽 | 公开 | 隐藏 | 公开 |
+| 屏蔽 | 透明 | 隐藏 | 公开 | 公开 |
+| 屏蔽 | 屏蔽 | 隐藏 | 隐藏 | 隐藏 |
 
-如需深入了解浏览器究竟会读取哪些信息，请参阅 [区块浏览器能看到什么](/zcash-tech/what-a-block-explorer-can-see)。
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**透明到透明**
+
+发送方：公开
+
+接收方：公开
+
+金额：公开
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**透明到屏蔽**
+
+发送方：公开
+
+接收方：隐藏
+
+金额：公开
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**屏蔽到透明**
+
+发送方：隐藏
+
+接收方：公开
+
+金额：公开
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**屏蔽到屏蔽**
+
+发送方：隐藏
+
+接收方：隐藏
+
+金额：隐藏
+
+</div>
+
+</div>
+
+无论哪种情况，手续费都是公开的。
+
+规律比看起来更简单：**任何与透明地址发生接触的内容都会变成公开的。**一笔全程都停留在屏蔽池内部的支付，除了手续费之外不会泄露任何信息。
+
+这一点在你从交易所提款时最为重要。许多交易所只发送到透明地址，所以这笔提款是公开的。资金一到账，就自己先把它屏蔽，然后再去花费。
+
+想更深入地了解浏览器究竟能读到哪些内容，请参阅[区块链浏览器能看到什么](/zcash-tech/what-a-block-explorer-can-see)。
 
 ---
 
 ## 选择二：谁获得密钥
 
-无法解除的隐私 [privacy] 并不实用。有时你需要向会计师、审计师或税务机关证明某些事情。Zcash 可以处理这一需求，而无需你放弃控制权。
+永远无法解除的隐私并没有用。有时你需要向会计、审计员或税务机关证明某些事情。Zcash 能在不要求你交出控制权的前提下处理这件事。
 
-**花费密钥 [spending key]。** 它能查看一切并转移资金。这就是资金本身。它应由你保管，绝不应以任何理由与任何人分享。
+<div className="hidden md:block">
 
-**Full Viewing Key。** 只读。它显示收入和支出活动及余额，但无法花费哪怕一个 zatoshi。这是你提供给审计师或会计师的密钥。
+| 密钥 | 它能做什么 | 谁可以获得 |
+| --- | --- | --- |
+| **花费密钥** | 能看到一切并转移资金。这就是钱本身。 | 无人。它始终留在你手中，无论出于任何理由都绝不分享。 |
+| **Full Viewing Key** | 只读。显示收入和支出的活动及余额，但一个 zatoshi 都无法花费。 | 审计员或会计。 |
+| **Incoming Viewing Key** | 范围更窄：只显示正在到达的支付。 | 需要确认存款已到账的交易所或商家，同时花费密钥始终保管在从不接触互联网的硬件上。 |
 
-**Incoming Viewing Key。** 范围更窄：它只显示到账的支付。交易所或商家可以运行它来确认你的存款已到账，而花费密钥则保存在从不接触互联网的硬件上。
+</div>
 
-顺序很重要。应提供能够完成任务的最窄范围密钥，而非你恰好拥有的权限最广的密钥。
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**花费密钥**
+
+能看到一切并转移资金。这就是钱本身。
+
+*谁可以获得：* 无人。它始终留在你手中，无论出于任何理由都绝不分享。
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+只读。显示收入和支出的活动及余额，但一个 zatoshi 都无法花费。
+
+*谁可以获得：* 审计员或会计。
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+范围更窄：只显示正在到达的支付。
+
+*谁可以获得：* 需要确认存款已到账的交易所或商家，同时花费密钥始终保管在从不接触互联网的硬件上。
+
+</div>
+
+</div>
+
+顺序很重要。给出能胜任这项工作的最窄的密钥，而不是你碰巧拥有的最宽的密钥。
 
 ---
 
 ## 初学者容易忽略的部分
 
-**Viewing key 无法撤销。** 没有“撤销分享”按钮。一旦有人拥有它，他们就能在该地址存在期间读取该地址的信息。如果需要切断访问权限，请将资金转移到新地址。
+**Viewing key 无法被撤销。**没有 "撤销分享" 按钮。一旦某人拥有了它，只要那个地址还存在，他们就能读取该地址。如果你需要切断访问权限，就把资金转移到一个新地址。
 
-**即使是完全屏蔽的支付，手续费也是公开的。** 金额被隐藏；手续费不会。
+**即使在一笔完全屏蔽的支付中，手续费也是公开的。**金额被隐藏了，手续费却没有。
 
-**公开即永久。** 链 [chain] 今天展示的任何内容，二十年后依然会展示。支付发送后再决定将其屏蔽，是无法做到的。
+**公开就是永久。**链今天展示的任何东西，20 年后依然会展示。在一笔支付*发送之后*才决定屏蔽它，是你做不到的事。
 
 ---
 
 ## 付诸实践
 
-- 使用默认进行屏蔽的钱包 [wallet]，例如 [ZODL](https://zodl.com) 或 [Zingo!](https://www.zingolabs.org/)。
-- 资金从交易所到账后、花费之前，立即将其屏蔽。
-- 只要接收方支持，就向屏蔽地址支付。
-- 在分享 viewing key 前，询问哪一种密钥是能够回答所提问题的最小范围密钥。
+- 使用默认就屏蔽的钱包，例如 [ZODL](https://zodl.com) 或 [Zingo!](https://www.zingolabs.org/)。
+- 资金从交易所一到账就屏蔽，然后再花费。
+- 只要接收方支持屏蔽地址，就支付到屏蔽地址。
+- 在分享 viewing key 之前，先问哪个密钥是能回答所提问题的最小密钥。
 
 ---
 
 ## 资源
 
-- [viewing key 说明（Electric Coin Company）](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [选择性披露 [selective disclosure] 与 viewing key（Electric Coin Company）](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ZIP 310：Viewing key](https://zips.z.cash/zip-0310)
+- [解读 viewing key（Electric Coin Company）](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [选择性披露与 viewing key（Electric Coin Company）](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ZIP 310：Viewing keys](https://zips.z.cash/zip-0310)
 - [Zcash 技术如何运作](https://z.cash/technology/)
 
 ## 相关页面
 
-- [Zcash 基础知识](/start-here/what-is-zec-and-zcash)
+- [Zcash 基础](/start-here/what-is-zec-and-zcash)
 - [Zcash 新用户指南](/start-here/new-user-guide)
-- [区块浏览器能看到什么](/zcash-tech/what-a-block-explorer-can-see)
-- [Viewing key](/zcash-tech/viewing-keys)
-- [交易 transactions](/using-zcash/transactions)
+- [区块链浏览器能看到什么](/zcash-tech/what-a-block-explorer-can-see)
+- [Viewing keys](/zcash-tech/viewing-keys)
+- [交易](/using-zcash/transactions)
 
 ---
 
-*如果你想为此 wiki 页面补充内容或建议修改，请前往 [ZecHub GitHub 仓库](https://github.com/ZecHub/zechub) 并提交 pull request。*
+*如果你想为这个 wiki 页面添加内容或提出修改建议，请前往 [ZecHub 的 GitHub 仓库](https://github.com/ZecHub/zechub) 并提交一个 pull request。*

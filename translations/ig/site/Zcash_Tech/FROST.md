@@ -1,154 +1,107 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST.md" target="_blank">
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 # FROST
 
+FROST na-enye ohere ka otu ndị mmadụ na-eketa njikwa otu igodo. Onye ọ bụla na-ejide otu ibe, ọ dịkwa mkpa ka ọnụọgụ ndị a kapịrị ọnụ n'ime ha (dịka ọmụmaatụ 3 n'ime 5 ọ bụla) jikọọ aka iji bịanye aka. Ihe na-esi na ya pụta bụ otu signature nkịtị, ya mere onye ọ bụla na-ele netwọk anya enweghị ike ịmata na ihe karịrị otu onye tinyere aka.
 
-## Na nkenke
+## N'otu nlele anya
 
-* FROST (Signature Oke Ọnụọgụ Schnorr Nke Emebere Maka Oge) bụ signature oke ọnụọgụ na usoro imepụta igodo ekesara ekesa: ọtụtụ ndị na-abinye aka n'aka na-ejide òkè nke otu igodo nzuzo, ma ọnụ ọgụgụ a kara aka n'ime ha ga-arụkọ ọrụ iji mepụta otu signature.
-* N'ihi na nsonaazụ ya bụ otu Schnorr signature, Azụmahia e mere n'ụzọ a na-adị ka Azụmahia nkịtị na netwọkụ.
-* Ọ chọrọ obere oge nkwukọrịta, ọ nwere ike ịrụ ọrụ n'otu oge, ma nwee ike ịchọpụta ma wepụ onye sonyere na-adịghị akpa àgwà ọma.
-* Maka Zcash, nke a pụtara na FROST na-enyere ọtụtụ ndị dị n'ebe dị iche iche aka ijikwa ikike imefu nke ZEC nke e chebere echebe — nke bara uru maka nlekọta ego, escrow, ọrụ ndị na-abụghị Onye nlekota, na Zcash Shielded Assets (ZSA).
-* Chelsea Komlo (Mahadum Waterloo, Zcash Foundation) na Ian Goldberg (Mahadum Waterloo) mepụtara ya.
+| | |
+|---|---|
+| **Aha zuru ezu** | Flexible Round-Optimised Schnorr Threshold signatures |
+| **Ndị mepụtara ya** | Chelsea Komlo (Mahadum Waterloo, Zcash Foundation) na Ian Goldberg (Mahadum Waterloo) |
+| **Ihe ọ bụ** | Otu protocol signature nke threshold na mmepụta igodo ekesara (DKG) |
+| **Agba** | Ịbịanye aka n'agba abụọ, ma ọ bụ otu agba na ọkwa nhazi mbido |
+| **Nsonaazụ** | Otu signature Schnorr, ya mere Azụmahia (transaction) na-adị ka nke nkịtị |
+| **Ụkpụrụ** | [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), Juun 2024 |
+| **Na Zcash** | Njikwa ekesara nke ikike imefu nke ZEC nke e chebere echebe (shielded), maka nchekwa, escrow, ọrụ ndị na-abụghị nke ndị nlekota (non-custodial) na Zcash Shielded Assets (ZSA) |
 
-## Nkọwa Isi
+## Mmalite: signature Schnorr
 
-### Gịnị bụ Schnorr signature?
+Otu signature dijitalụ Schnorr bụ usoro algọridim atọ: `KeyGen`, `Sign` na `Verify`. Uru ha kachasị mkpa ebe a bụ na mgbe ọtụtụ igodo bịanyere aka n'otu ozi ahụ, enwere ike ijikọ signature ndị ahụ ọnụ ka ha bụrụ otu. Nke ahụ nwere ike ibelata Kwụọ ụhwọ (payment) multisig na Azụmahia ndị ọzọ nke ọtụtụ ndị sonyere na ya nke ukwuu.
 
-Schnorr signature dijitalụ bụ otu algọridim: (KeyGen, Sign, Verify).
+## Ihe FROST na-agbakwụnye
 
-Schnorr signature nwere ọtụtụ uru. Otu uru dị mkpa bụ na mgbe eji ọtụtụ igodo binye otu ozi aka, enwere ike ijikọta signature ndị si na ya pụta ka ọ bụrụ otu signature. Nke a nwere ike ibelata oke Kwụọ ụhwọ multisig na Azụmahia ndị ọzọ metụtara multisig nke ukwuu.
+FROST bụ ụdị threshold nke atụmatụ Schnorr. N'ọnọdụ threshold, ọnụọgụ ndị bịanyere aka a kapịrị ọnụ, ndị nke ọ bụla na-ejide otu òkè nke igodo nzuzo nkekọrịta, ga-ejikọ aka iji bịanye aka. Ịjikọ aka na-ewe agba netwọk, nke na-ewute mgbe òkè ndị ahụ dị n'ime ngwaọrụ ndị nwere oke ma ọ bụ mgbe netwọk adịghị akwụsi ike. FROST na-ebelata ụgwọ ahụ:
 
-### Gịnị bụ FROST?
+- **Agba ole na ole.** Ọ na-agba dị ka protocol nwere agba 2, ma ọ bụ dị ka otu agba ịbịanye aka mgbe ọkwa nhazi mbido gasịrị.
+- **Ịbịanye aka n'otu oge.** Ọnụọgụ na-enweghị njedebe nke ọrụ ịbịanye aka nwere ike ịgba n'otu oge n'enweghị nsogbu, ekele maka usoro nke na-echebekwa megide mwakpo ịgha ụgha.
+- **Njikwa omume ọjọọ.** Protocol ahụ nwere ike ịkwụsị mgbe onye sonyere mere omume ọjọọ, a na-achọpụta onye ahụ ma wepụ ya n'ọrụ ndị ga-abịa n'ihu.
+- **Nchekwa egosipụtara.** [Akwụkwọ ahụ](https://eprint.iacr.org/2020/852.pdf#page=16) na-egosi nchekwa megide mwakpo ozi a họpụtara, na-eche na nsogbu discrete logarithm siri ike na onye mmegide na-achịkwa ndị sonyere na-erughị threshold.
 
-**Signature Oke Ọnụọgụ Schnorr Nke Emebere Maka Oge** -
-*Chelsea Komlo (Mahadum Waterloo, Zcash Foundation) na Ian Goldberg (Mahadum Waterloo) mepụtara ya.*
+Vidiyo: [Gịnị bụ Signature nke Threshold? Chelsea Komlo na Zcon3](https://youtu.be/cAfTTfblzoU?t=110).
 
-FROST bụ signature oke ọnụọgụ na usoro imepụta igodo ekesara ekesa nke chọrọ obere oge nkwukọrịta ma nwee ike ịrụ ọrụ n'otu oge. Usoro FROST bụ ụdị oke ọnụọgụ nke atụmatụ signature Schnorr.
+## Otu ọ si arụ ọrụ
 
-N'adịghị ka signature n'ọnọdụ otu onye, signature oke ọnụọgụ chọrọ mmekorita n'etiti ọnụ ọgụgụ a kara aka nke ndị na-abinye aka n'aka, onye ọ bụla na-ejide òkè nke otu igodo nzuzo.
+1. **Mmepụta igodo.** Ndị sonyere *n* na-agba protocol mmepụta igodo ekesara (DKG) iji mepụta otu igodo nkwenye nkekọrịta. Onye ọ bụla na-enweta òkè igodo nzuzo na òkè igodo nkwenye ọha.
+2. **Ịbịanye aka.** Ndị sonyere *t* ọ bụla n'ime *n* na-agba protocol ịbịanye aka nke threshold wee mepụta ọnụ otu signature Schnorr ziri ezi.
 
-[Gịnị bụ Signature Oke Ọnụọgụ? Chelsea Komlo - Zcon3](https://youtu.be/cAfTTfblzoU?t=110)
+![FROST overview: key generation followed by threshold signing](/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp)
 
-N'ihi ya, imepụta signature n'ọnọdụ oke ọnụọgụ na-ebute mgbakwunye ọrụ n'ihi oge netwọkụ n'etiti ndị na-abinye aka n'aka, nke na-eme ka ọ dị ọnụ mgbe echekwara òkè nzuzo n'ime ngwaọrụ nwere oke netwọkụ ma ọ bụ mgbe nhazi na-eme n'elu netwọkụ ndị na-enweghị ntụkwasị obi.
+## Ntụnyere atụ
 
-A na-ebelata mgbakwunye ọrụ netwọkụ n'oge ọrụ ịbanye aka site n'iji usoro ọhụrụ na-echebe megide mwakpo ụgha ma nwekwara ike itinye n'ọrụ n'atụmatụ ndị ọzọ.
+FROST dị ka igbe nchekwa nke na-emepe naanị mgbe ndị ji igodo ikike zuru ezu tụgharịrị igodo ha ọnụ. Ọ bụghị onye ọ bụla ji igodo ka a chọrọ, naanị ọnụọgụ a kapịrị ọnụ, dịka 3 n'ime 5 ọ bụla. Ozugbo o meghere, onye nlele n'èzí enweghị ike ịmata ndị ji igodo bịara, ma ọ bụ na ihe karịrị otu onye tinyere aka. N'otu ụzọ ahụ, otu ndị mmadụ nwere ike jikọọ aka inye ikike Azụmahia Zcash ebe netwọk na-ahụ naanị otu signature dị ka nke nkịtị.
 
-FROST na-eme ka usoro signature oke ọnụọgụ ka mma site n'ikwe ka e rụọ ọnụ ọgụgụ na-enweghị oke nke ọrụ signature n'enweghị nsogbu n'otu oge (concurrency).
+## Ntụle miri emi
 
-Enwere ike iji ya dị ka usoro nke oge 2, ebe ndị na-abinye aka n'aka na-eziga ma nata ozi 2 n'ozuzu, ma ọ bụ dị ka usoro ịbanye aka nke otu oge emeziworo nke nwere ọkwa nhazi tupu oge eruo.
+### Mmepụta igodo (DKG)
 
-FROST na-enweta mmelite arụmọrụ ya n'akụkụ ụfọdụ site n'ikwe ka usoro ahụ kwụsị ma ọ bụrụ na onye sonyere na-adịghị akpa àgwà ọma nọ, nke a na-achọpụta ma wepụ ya n'ọrụ ndị ga-abịa.
+Ọkwa a na-emepụta òkè igodo nzuzo na-adịte aka na otu igodo nkwenye nkekọrịta, ndị sonyere *n* na-agbakwa ya.
 
-A na-enye proofs nchekwa na-egosi na FROST nwere nchekwa megide mwakpo ozi a họọrọ, ma ọ bụrụ na nsogbu logarithm discrete siri ike, na onye mmegide na-achịkwa ndị sonyere dị ole na ole karịa oke ọnụọgụ, [ebe a](https://eprint.iacr.org/2020/852.pdf#page=16).
+- FROST dabere na DKG nke Pedersen (GJKR03), nke na-eji nkekọrịta ihe nzuzo nke Shamir na nkekọrịta ihe nzuzo nke Feldman a na-enyocha dị ka subroutine.
+- Onye sonyere ọ bụla na-ezigakwa zero-knowledge proof nke ihe nzuzo nke ya, nke bụ n'onwe ya signature Schnorr. Nke a na-echebe megide mwakpo igodo aghụghọ mgbe *t* ≥ *n*/2.
+- N'ikpeazụ, otu igodo nkwenye nkekọrịta `vk` na-adị. Onye sonyere ọ bụla Pᵢ na-ejide òkè nzuzo na-adịte aka `(i, skᵢ)` na òkè igodo nkwenye `vkᵢ = skᵢ·G`. Ndị ọzọ na-eji `vkᵢ` lelee òkè signature nke Pᵢ, ndị nọ n'èzí na-eji `vk` nyochaa signature sitere n'otu ahụ.
 
-### Kedu ka FROST si arụ ọrụ?
+### Ịbịanye aka nke threshold
 
-Usoro FROST nwere akụkụ abụọ dị mkpa:
+Ọkwa a na-eji nkekọrịta ihe nzuzo additive na ngbanwe òkè mepụta nonce nke signature ọ bụla na-enweghị mmekọrịta ọzọ. Ọ na-ejikwa usoro njikọ igbochi mwakpo ịgha ụgha amaara ama na-enweghị igbochi ịrụ ọrụ n'otu oge.
 
-Nke mbụ, ndị sonyere n na-eme usoro imepụta igodo ekesara ekesa (DKG) iji mepụta otu igodo nkwenye. Na ngwụcha, onye sonyere ọ bụla na-enweta òkè igodo nzuzo na òkè igodo nkwenye ọha.
+**Nhazi mbido (otu ugboro, a na-ejighachi ya n'ọtụtụ signature).** Onye sonyere ọ bụla na-akwadebe ọnụọgụ a kapịrị ọnụ nke ụzọ abụọ nke isi ihe elliptic curve (EC) maka ojiji ọzọ.
 
-Mgbe e mesịrị, ndị sonyere t-n'ime-n ọ bụla nwere ike ịme usoro ịbanye aka oke ọnụọgụ iji rụkọọ ọrụ mepụta signature Schnorr ziri ezi.
+![FROST preprocessing stage: each participant prepares pairs of elliptic curve points](/content-images/preprocess-5cbb14f892.webp)
 
-<a href="">
-    <img src="/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp" alt="" width="400" height="300"/>
-</a>
+**Agba 1 nke ịbịanye aka.** Onye sonyere ọ bụla Pᵢ na-emepụta ụzọ abụọ nonce nzuzo `(dᵢ, eᵢ)` na isi ihe EC kwekọrọ `(Dᵢ, Eᵢ)`, wee zipụ isi ihe ndị ahụ nye onye ọ bụla ma chekwaa ụzọ abụọ ọ natara.
 
-## Ihe Nlereanya / Ntụnyere
+**Agba 2 nke ịbịanye aka.** Nke a bụ ọrụ nke ndị sonyere *t* n'ime *n* na-ejikọ aka iji mepụta signature. Usoro ya bụ isi bụ nkekọrịta ihe nzuzo additive *t*-n'ime-*t*, nke na-egbochi ịgha ụgha n'ihi na ndị na-awakpo enweghị ike ijikọ òkè signature n'ofe ọrụ ịbịanye aka dị iche iche, ma ọ bụ gbanwee usoro ndị bịanyere aka ma ọ bụ isi ihe ndị e bipụtara.
 
-Chee FROST dịka igbe nchekwa nke na-emeghe naanị mgbe ọtụtụ ndị ejidere igodo nwere ikike tụgharịrị igodo ha ọnụ — mana ọ bụghị onye ọ bụla ji igodo ka achọrọ; naanị ọnụ ọgụgụ e debere (dịka ọmụmaatụ, 3 n'ime 5 ọ bụla). Ozugbo igbe ahụ mepere, onye na-ekiri n'èzí enweghị ike ịmata ndị ji igodo pụtara, ma ọ bụ ọbụna na ihe karịrị otu onye sonyere. N'otu ụzọ ahụ, otu nwere ike ikwenye Azụmahia Zcash ọnụ ebe netwọkụ na-ahụ naanị otu signature dị ka nke nkịtị.
+![FROST signing: participants combine signature shares into one Schnorr signature](/content-images/sign-402794d36a.webp)
 
-## Nkọwa Miri Emi
+Mgbe agbakọrọ ihe ịma aka `c`, onye sonyere ọ bụla na-agbakọ nzaghachi `zᵢ` site na nonce ya ndị e jiri otu ugboro na òkè ya na-adịte aka (òkè Shamir nke ogo *t*−1 nke igodo otu ahụ), wee zipụ `zᵢ`.
 
-**Imepụta igodo ekesara ekesa (DKG)**
+Gụọ [akwụkwọ zuru ezu](https://eprint.iacr.org/2020/852.pdf).
 
-Ebumnuche nke ọkwa a bụ imepụta òkè igodo nzuzo na-adịte aka na otu igodo nkwenye. Ndị sonyere n na-eme ọkwa a.
+## FROST n'ime ecosystem buru ibu
 
-FROST na-ewu ọkwa imepụta igodo nke ya n'elu DKG Pedersen (GJKR03), nke na-eji ma nkekọrịta nzuzo Shamir na atụmatụ nkekọrịta nzuzo Feldman a na-enyocha anya dịka usoro enyemaka. Tụkwasị na nke ahụ, onye sonyere ọ bụla ga-egosi na ọ maara nzuzo nke ya site n'iziga zero-knowledge proof nye ndị sonyere ndị ọzọ, nke n'onwe ya bụ signature Schnorr. Nzọụkwụ mgbakwunye a na-echebe megide mwakpo igodo aghụghọ mgbe t ≥ n/2.
+- **[Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)** wuru ụdị nke ya maka usoro ịbịanye aka nke threshold ya. Ọ na-ewepụ ọrụ onye na-achịkọta signature, ya mere onye sonyere ọ bụla na-enyocha ọrụ ndị ọzọ, ma na-edochi ọkwa nhazi mbido nke otu ugboro site n'agba ịbịanye aka nke atọ.
+- **[ROAST](https://eprint.iacr.org/2022/550.pdf) (Blockstream)** bụ ihe mkpuchi gburugburu atụmatụ threshold dịka FROST, nke a tụrụ aro maka [Liquid sidechain](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/). Ọ na-ekwe nkwa na ìgwè ndị bịanyere aka n'eziokwu ga-enweta signature ziri ezi mgbe niile, ọbụlagodi mgbe e nwere ndị bịanyere aka na-akpata nsogbu na latency netwọk dị nnukwu.
+- **IETF.** E bipụtara ụdị agba abụọ ahụ dị ka [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) na Juun 2024, mgbe e nyochachara ya na IRTF Crypto Forum Research Group. Nke ahụ na-eme ka ọ bụrụ atụmatụ ahaziri ahazi nke ngwanrọ, ngwaọrụ ngwaike na ọrụ nwere ike itinye n'ọrụ.
 
-Na ngwụcha usoro DKG, a na-emepụta otu igodo nkwenye vk. Onye sonyere ọ bụla Pᵢ na-ejide uru (i, skᵢ ) nke bụ òkè nzuzo ya na-adịte aka na òkè igodo nkwenye vkᵢ = skᵢ *G. Ndị sonyere ndị ọzọ na-eji òkè igodo nkwenye Pᵢ, vkᵢ, nyochaa izi ezi nke òkè signature Pᵢ n'oge ọkwa ịbanye aka, ebe ndị ọzọ n'èzí na-eji igodo nkwenye vk nyochaa signature otu ahụ nyere.
+## Ihe ọ pụtara maka Zcash
 
-**Ịbanye Aka Oke Ọnụọgụ**
+FROST na-enye ohere ka ọtụtụ ndị, n'ebe dị iche iche, jikọọ aka na-achịkwa ikike imefu nke ZEC nke e chebere echebe. Ọ dịghị otu onye na-ejide igodo dum, Azụmahia ahụ na-adịkwa ka Azụmahia ọ bụla ọzọ nke e chebere echebe. Nke ahụ na-edobe nguzogide siri ike megide nsochi Kwụọ ụhwọ ma na-ebelata data blockchain dị maka nyocha.
 
-Ọkwa a na-ewu n'elu usoro ndị amaara nke na-eji nkekọrịta nzuzo gbakwunyere na ntụgharị òkè iji mepụta nonce maka signature ọ bụla na-enweghị mmekọrịta. Ọ na-ejikwa usoro njikọta zere mwakpo ụgha ndị amaara n'egbochighị concurrency.
+Ọ na-akwado ndị na-enye escrow, Ebe nchekwa ego (treasury) nke DAO na nke otu, ndị nlekota na ọrụ ndị ọzọ na-abụghị nke ndị nlekota. Ọ dabakwara nke ọma maka ijikwa ikike imefu na iwepụta ihe gburugburu Zcash Shielded Assets (ZSA).
 
-N'ọkwa nhazi tupu oge eruo, onye sonyere ọ bụla na-akwadebe ọnụ ọgụgụ edobere nke ụzọ isi ihe Elliptic Curve (EC) maka iji mee ihe ma emechaa. Ọkwa a na-agba otu ugboro n'ofe ọtụtụ ọkwa ịbanye aka oke ọnụọgụ.
+Maka mgbe ị ga-eji ya, mgbanwe ndị dị na ya na ngwá ọrụ ndị na-akwado ya, gụọ [FROST & Nchekwa Threshold](/zcash-tech/frost-threshold-custody). Maka ntuziaka aka n'aka, lee ntuziaka [Zkool multisig](/guides/zkool-multisig) na [YWallet FROST demo](/guides/ywallet-frost-demo).
 
-<a href="">
-    <img src="/content-images/preprocess-5cbb14f892.webp" alt="" width="400" height="300"/>
-</a>
+## Mmejọ ndị a na-emekarị
 
-Oge Ịbanye Aka 1: Onye sonyere ọ bụla Pᵢ na-amalite site n'imepụta otu ụzọ nonce nzuzo (dᵢ, eᵢ) na ụzọ isi ihe EC kwekọrọ na ya (Dᵢ, Eᵢ), wee gbasaa ụzọ isi ihe a nye ndị sonyere ndị ọzọ niile. Onye sonyere ọ bụla na-echekwa ụzọ isi ihe EC ndị a maka iji mee ihe ma emechaa. Oge ịbanye aka 2 na 3 bụ ọrụ n'ezie ebe ndị sonyere t-n'ime-n na-arụkọ ọrụ imepụta signature Schnorr ziri ezi.
+- **Ịgbagwoju FROST anya na multisig on-chain ọdịnala**. Multisig ọdịnala nwere ike ikpughe ọtụtụ ndị bịanyere aka ma ọ bụ ọtụtụ signature na on-chain. FROST na-emepụta otu signature Schnorr achịkọtara ọnụ, ya mere Azụmahia enweghị ike ịmata ọdịiche ya na Azụmahia nwere otu signature.
+- **Iche na ndị na-erughị threshold nwere ike ịbanye aka**. Naanị ọnụọgụ threshold (t-n'ime-n) nke ndị sonyere na-emekọ ihe ọnụ nwere ike imepụta signature ziri ezi; otu ọ bụla nta karịa enweghị ike.
+- **Iche na FROST na-ezo ihe niile n'èzí chain**. FROST na-echebe signature dị na on-chain, mana nhazi n'etiti ndị bịanyere aka ka na-eme n'èzí chain ma chọọ njikwa Nzuzo (privacy) na nchekwa nke ya.
 
-Oge Ịbanye Aka 2: Ndị sonyere na-arụkọ ọrụ imepụta signature Schnorr ziri ezi. Usoro isi dị n'azụ oge a bụ nkekọrịta nzuzo gbakwunyere t-n'ime-t.
+## Peeji ndị metụtara ya
 
-Nzọụkwụ a na-egbochi mwakpo ụgha n'ihi na ndị mwakpo enweghị ike ijikọta òkè signature n'ọrụ ịbanye aka dị iche iche ma ọ bụ gbanwee usoro ndị na-abinye aka n'aka ma ọ bụ isi ihe e bipụtara maka onye ọ bụla na-abinye aka n'aka.
+- [FROST & Nchekwa Threshold](/zcash-tech/frost-threshold-custody): mgbe ị ga-eji ya na ngwá ọrụ ndị na-akwado ya.
+- [Halo](/zcash-tech/halo): usoro proof recursive na-enweghị ntụkwasị obi nke a na-eji na pool Orchard nke Zcash.
+- [Viewing Keys](/zcash-tech/viewing-keys): Mpughe ahọpụtara (selective disclosure) maka Azụmahia ndị e chebere echebe.
+- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets): ebe FROST na-enyere aka ijikwa ikike imefu na iwepụta ihe.
+- [Zcash Ndekọ e-akpa ego (wallet)](/zcash-tech/zcash-wallet-syncing): otu akụkụ isi ọzọ nke akụrụngwa Nzuzo nke Zcash.
 
-<a href="">
-    <img src="/content-images/sign-402794d36a.webp" alt="" width="400" height="300"/>
-</a>
+## Mmụta ọzọ
 
-Mgbe onye sonyere ọ bụla gụchara ihe ịma aka c, ọ nwere ike ịgbakọ nzaghachi zᵢ site n'iji nonce eji otu ugboro na òkè nzuzo ogologo oge, nke bụ òkè nzuzo Shamir t-n'ime-n (ogo t-1) nke igodo otu ahụ na-adịte aka. Na ngwụcha oge ịbanye aka 2, onye sonyere ọ bụla na-agbasa zᵢ nye ndị sonyere ndị ọzọ.
-
-[Gụọ akwụkwọ zuru ezu](https://eprint.iacr.org/2020/852.pdf)
-
-### Ojiji FROST n'ime gburugburu obibi sara mbara
-
-**FROST na [Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)**
-
-Iji meziwanye arụmọrụ nke sistemụ ịbanye aka oke ọnụọgụ nke Coinbase, ha mepụtara ụdị FROST. Mmejuputa Coinbase a na-eme obere mgbanwe site na atụmatụ mbụ nke FROST.
-
-Ha họọrọ ịghara iji ọrụ onye nchịkọta signature. Kama nke ahụ, onye sonyere ọ bụla bụ onye nchịkọta signature. Nhazi a nwere nchekwa karịa: ndị sonyere niile n'ime usoro ahụ na-enyocha mgbakọ ndị ọzọ, si otú a enweta ọkwa nchekwa dị elu ma belata ihe ize ndụ. E wepụrụkwa ọkwa nhazi nke otu ugboro iji mee ka mmejuputa ya dị ngwa, jiri oge ịbanye aka nke atọ kama ya.
-
----
-
-**[ROAST](https://eprint.iacr.org/2022/550.pdf) sitere na Blockstream**
-
-A tụrụ aro mmelite kpọmkwem maka ngwa na FROST maka iji na [Blockstream Liquid Sidechain](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/) maka Bitcoin.
-
-“ROAST bụ mkpuchi dị mfe gburugburu atụmatụ signature oke ọnụọgụ dịka FROST. Ọ na-ekwe nkwa na ọnụ ọgụgụ zuru ezu nke ndị na-abinye aka n'aka eziokwu, dịka ọmụmaatụ, ndị ọrụ Liquid, nwere ike inweta signature ziri ezi mgbe niile ọbụna ma ndị na-abinye aka n'aka na-akpaghasị nọ ma njikọ netwọkụ nwere latency dị elu n'ụzọ ọ bụla.”
-
----
-
-**FROST na IETF**
-
-Internet Engineering Task Force, nke e hiwere na 1986, bụ nzukọ kacha elu maka imepụta ụkpụrụ maka Ịntanetị. IETF na-emepụta ụkpụrụ afọ ofufo nke ndị na-eji Ịntanetị, ndị na-arụ ọrụ netwọkụ, na ndị na-ere akụrụngwa na-anabatakarị, na-enyere aka ịkpụzi ụzọ Ịntanetị si aga.
-
-E tinyela ụdị FROST 11 (ụdị oge abụọ) na [IRTF](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/11/). Nke a bụ nzọụkwụ dị mkpa n'ebe nyocha zuru ezu nke FROST dị ka ụkpụrụ atụmatụ signature oke ọnụọgụ ọhụrụ maka iji n'ofe ịntanetị, n'ime ngwaọrụ hardware, na maka ọrụ ndị ọzọ n'afọ ndị na-abịa.
-
-## Ihe Ọ Pụtara N'ọrụ
-
-N'ezie ee. Iwebata FROST na Zcash ga-eme ka ọtụtụ ndị, ndị kewapụrụ n'ebe dị iche iche, chịkwaa ikike imefu nke ZEC nke e chebere echebe. Azụmahia a gbasara site n'iji atụmatụ signature a agaghị enwe ike ịmata ọdịiche ya na Azụmahia ndị ọzọ na netwọkụ, na-edobe nguzogide siri ike megide nsuso Kwụọ ụhwọ ma na-amachi ọnụọgụ data blockchain dị maka nyocha.
-
-N'ọrụ, nke a na-eme ka e nwee ike wuo ọtụtụ ngwa ọhụrụ na netwọkụ, site n'aka ndị na-enye escrow ruo n'ọrụ ndị ọzọ na-abụghị Onye nlekota.
-
-FROST ga-abụkwa akụkụ dị mkpa n'ime inye na ijikwa Zcash Shielded Assets (ZSA) n'enweghị nsogbu, na-eme ka njikwa ikike imefu dị nchebe n'ime òtù mmepe na ndị nlekota ZEC dịka exchanges, ma na-enyekwa ndị ọrụ Zcash ikike a.
-
-## Mmejọ Ndị A Na-ahụkarị
-
-**Ịgwakọta FROST na multisig on-chain ọdịnala**. Multisig ọdịnala nwere ike ikpughe ọtụtụ ndị na-abinye aka n'aka ma ọ bụ ọtụtụ signature on-chain. FROST na-emepụta otu signature Schnorr a chịkọtara, ya mere Azụmahia enweghị ike ịmata ọdịiche ya na Azụmahia nwere otu signature.
-
-**Iche na ndị na-erughị oke ọnụọgụ nwere ike ịbanye aka**. Naanị ọnụ ọgụgụ a kara aka (t-n'ime-n) nke ndị sonyere na-arụkọ ọrụ nwere ike imepụta signature ziri ezi; otu pere mpe enweghị ike.
-
-**Iche na FROST na-ezo ihe niile off-chain**. FROST na-echebe signature on-chain, mana nhazi n'etiti ndị na-abinye aka n'aka ka na-eme off-chain ma chọọ njikwa Nzuzo na nchekwa nke ya.
-
-
-## Peeji Ndị Metụtara Ya
-
-- [Halo](/zcash-tech/halo) — usoro proof recursive na-enweghị ntụkwasị obi eji na pool Orchard nke Zcash.
-- [Viewing Keys](/zcash-tech/viewing-keys) — Mpughe ahọpụtara maka Azụmahia nke e chebere echebe.
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — ebe FROST na-enyere aka ijikwa ikike imefu/inye.
-- [Zcash Mmekọrịta e-akpa ego](/zcash-tech/zcash-wallet-syncing) — akụkụ isi ọzọ nke akụrụngwa Nzuzo Zcash.
-
-
-## Ịmụtakwu Ihe
-
-[Coinbase Edemede - Signature Oke Ọnụọgụ](https://www.coinbase.com/blog/threshold-digital-signatures)
-
-[Nkekọrịta Nzuzo Shamir - Nkọwa na Ọmụmaatụ](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
-
-[Vidiyo Dị Mkpirikpi Banyere Signature Dijitalụ Schnorr](https://youtu.be/r9hJiDrtukI?t=19)
-
-___
-___
+- [Coinbase: Signature nke Threshold](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [Shamir Nkekọrịta Ihe Nzuzo: nkọwa na ọmụmaatụ](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
+- [Vidiyo dị mkpụmkpụ gbasara Schnorr signature dijitalụ](https://youtu.be/r9hJiDrtukI?t=19)

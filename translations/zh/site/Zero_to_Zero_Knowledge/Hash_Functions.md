@@ -1,99 +1,64 @@
-# Zero to Zero Knowledge：哈希函数 [Hash Functions]
+# Zero to Zero Knowledge：哈希函数
 
-**系列介绍**  
-欢迎来到新系列：**Zero to Zero Knowledge**！  
+**系列：** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-在本系列中，我们将学习构成隐私保护协议的广泛技术的基础知识。
+本系列介绍隐私保护协议背后的构建模块。第 1 部分介绍哈希函数，它是密码学中的基础工具，blockchain 使用它来连接区块、为数据生成 commitment 并推导密钥。本系列后续页面会用到这里介绍的属性。
 
----
+## 哈希函数的作用
 
-## 第 1 部分：哈希函数
+哈希函数接收任意长度的输入，并生成固定长度的输出。
 
-今天我们从**哈希函数**开始——这是 blockchain 中使用的密码学关键组成部分。在本系列后续内容中，我们将介绍一些依赖其特性的主题。
+| 术语 | 含义 |
+|---|---|
+| 消息 | 要进行哈希运算的输入 |
+| 哈希函数 | 处理输入的算法 |
+| 哈希值（摘要） | 固定长度的输出 |
 
-### 什么是哈希函数？
+输入中的一个字符发生变化，输出就会完全不同。你可以使用[在线哈希工具](https://cryptii.com/pipes/hash-function)试试看：输入任意文本，然后比较不同算法的输出。
 
-哈希函数接受任意长度的输入，并生成固定长度的输出。
+## 密码学哈希函数的属性
 
-- **待哈希的消息** = 输入  
-- **所使用的算法** = 哈希函数  
-- **生成的输出** = 哈希值  
+| 属性 | 含义 |
+|---|---|
+| 确定性 | 相同的输入总会得到相同的输出 |
+| 抗原像（单向） | 给定一个哈希值，几乎不可能找到能生成该哈希值的输入 |
+| 抗第二原像 | 给定一个输入，几乎不可能找到另一个哈希值相同的输入 |
+| 抗碰撞 | 几乎不可能找到任意两个哈希值相同的不同输入 |
 
+实际应用中，人们会依据这些属性评估哈希函数。如果某个函数在实践中不再具备其中一项属性，就不应将其用于安全用途。
 
-![Hash Function diagram](/content-images/Fn_NkFHXgAEtgse-474c24c373.webp)
+## 常见哈希函数
 
-### 亲自试试看！
+| 函数 | 说明 |
+|---|---|
+| SHA-256（SHA-2 系列） | Bitcoin 使用；应用广泛 |
+| SHA-3（Keccak） | 最新的 NIST 标准，其构造方式与 SHA-2 不同 |
+| BLAKE2b | 快速且安全。例如，Zcash会使用它来进行[ZIP 32](https://zips.z.cash/zip-0032)密钥推导，以及生成[ZIP 244](https://zips.z.cash/zip-0244)交易标识符。参见[blake2.net](https://www.blake2.net) |
+| MD5 | **已破解。** 已存在实际可行的碰撞，因此不得将其用于安全用途。它仅作为快速的非安全校验和继续使用 |
 
-让我们使用这个工具获得实践理解！  
-输入任意文本以生成固定长度的输出。观察输出如何随不同哈希算法而变化。
+## 哈希函数的用途
 
-**试试看：** https://cryptii.com/pipes/hash-function
+### 完整性检查
 
----
+校验和可以帮助你确认文件是否被篡改或损坏。下载钱包软件时，将公布的哈希值与你的文件哈希值进行比较，即可确认二者是否匹配。
 
-### 密码学哈希函数的特性
+### Merkle树
 
-密码学哈希函数必须具备以下 **3 项特性**：
+Merkle（哈希）树会为每个叶节点标记其数据区块的哈希值，并为每个分支标记其子节点的哈希值。根是对所有数据的简短 commitment：通过一条简短的哈希路径，即可证明任意叶节点属于该树。Merkle树让网络中的节点能够检查收到的数据是否未经篡改。
 
-1. **单向性** - 逆转哈希函数应当在计算上不可行  
-2. **抗碰撞性** - 两个不同输入不得哈希为相同输出  
-3. **确定性** - 对于任何输入，哈希函数必须始终给出相同结果
+### Zcash note commitment 树
 
----
+屏蔽池会将其 note commitment 保存在Merkle树中。花费者通过零知识证明证明自己的 note 是树中的一个叶节点，但不会透露具体是哪一个。该树由专为降低证明内部检查成本而设计的哈希构建：Pedersen中的哈希和Sapling，以及Orchard中的 Sinsemilla。隐私来自 commitment 和证明；这棵树则是验证证明的依据。
 
-### 常见哈希函数
+### 区块哈希
 
-哈希函数有多种类别。以下是一些示例：
+在 Bitcoin 风格的链中，每个区块头都包含前一个区块的哈希值、该区块交易的Merkle根、时间戳、难度目标和 nonce。区块头使用双重 SHA-256 进行哈希运算。修改任何较早的区块都会改变其后所有区块的哈希值，这正是链在实践中不可篡改的原因。
 
-- 安全哈希算法（**SHA-3**）  
-- 消息摘要算法 5（**MD5**）  
-- **BLAKE2b** - 用于 Zcash 密钥派生
+### 工作量证明：Equihash
 
-**BLAKE2 简介**：https://www.blake2.net
+Zcash挖矿使用Equihash，这是一种基于广义生日问题构建的内存困难型工作量证明算法。参见[Equihash：基于广义生日问题的非对称工作量证明](https://eprint.iacr.org/2015/946)。
 
----
+## 延伸阅读
 
-### 哈希函数的实际应用
-
-#### 1. 完整性哈希（数据完整性检查）
-数据完整性检查是"完整性哈希"的一个示例。它们用于为数据文件生成校验和，并向用户提供正确性保证。
-
-![Integrity Hashing example](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
-
-#### 2. Merkle 树（哈希树）
-**哈希树**或 **Merkle 树**由分支和叶节点 [leaf nodes] 构成，后者标记有数据区块的密码学哈希值。
-
-![Merkle Tree diagram](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
-
-Merkle 树是**密码学 commitment 方案**的一个示例。树根被视为一个 commitment，而叶节点被证明是原始 commitment 的一部分。
-
-它们验证存储在或通过 P2P 网络传输的数据，确保从对等节点接收的数据未被篡改。
-
-#### 3. Zcash 中的 Note Commitment 树
-在 Zcash **Sapling** 和 **Orchard** 屏蔽池中，**Note Commitment 树**用于验证交易在共识下有效，同时完全隐藏发送方、接收方和所花费的金额。
-
-#### 4. 签名哈希 [Signature Hash]（Bitcoin 风格区块）
-**SHA256** 是"签名哈希"的一个示例，用于确保 Bitcoin 链中每个区块的不可变性。矿工使用前一区块的哈希值 + 当前区块中所有交易的哈希值（hashMerkleRoot）+ 时间戳 + 随机值 / 新区块的网络难度。
-
-![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
-
-#### 5. Equihash（Zcash 挖矿）
-**Equihash** 是用于挖矿 Zcash 的哈希算法。它也被 Komodo 和 Horizen 等网络使用。有关该谜题的工作原理以及 Zcash 如何使用它，请参阅 [Equihash](/zcash-tech/equihash)。
-
-**Equihash：基于广义生日问题的非对称工作量证明**（Biryukov 和 Khovratovich）：https://eprint.iacr.org/2015/946
-
----
-
-### 延伸阅读
-
-为了更深入地理解不同类型的哈希函数及其相关用途，以下是出色的资源：  
-https://en.wikipedia.org/wiki/Hash_function
-
----
-
-**由 ZecHub（@ZecHub）发布的帖子**  
-原始 X 帖子：https://x.com/ZecHub/status/1621240109663227906  
-
----
-
-*本页面根据原始 Zero to Zero Knowledge 帖子为 ZecHub wiki 编写。*
+- [哈希函数（Wikipedia）](https://en.wikipedia.org/wiki/Hash_function)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)：完整系列

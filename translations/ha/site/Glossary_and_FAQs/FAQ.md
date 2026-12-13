@@ -1,205 +1,148 @@
-# Tambayoyi da ake yawan yi
+# Tambayoyin da Aka Fi Yawan Yi
 
-Jerin tambayoyin da aka fi yawan yi game da Zcash. Don warware matsalolin abokin ciniki na Zcash, duba [jagorar warware matsaloli ta hukuma](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
+Jerin tambayoyin da aka fi yawan yi game da Zcash. Don warware matsalolin manhajar client ta Zcash, ku duba [jagorar warware matsalolin hukuma](https://zcash.readthedocs.io/en/latest/rtd_pages/troubleshooting_guide.html).
 
-### Kewayawa cikin sauri
+## Amsoshi cikin sauri
 
-<div className="flex flex-wrap gap-2 my-4">
-  <a href="#what-is-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Menene Zcash?</a>
-  <a href="#how-can-i-acquire-zcash" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Ta yaya zan iya samun Zcash?</a>
-  <a href="#what-is-the-difference-between-zcash-and-other-cryptocurrencies" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Bambancinsa da sauran kudaden dijital?</a>
-  <a href="#how-is-the-zcash-protocol-governed" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Yaya ake tafiyar da mulkin yarjejeniya?</a>
-  <a href="#where-is-my-transaction" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Ina mu'amalar kudina?</a>
-  <a href="#is-zcash-really-private" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Shin Zcash sirri ne da gaske?</a>
-  <a href="#a-few-common-misconceptions" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Wasu kuskuren fahimta da aka saba yi</a>
-  <a href="#zcashd-stopped-working-what-do-i-run-now" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">zcashd ya daina aiki?</a>
-  <a href="#how-do-i-move-my-zcashd-wallet-to-zallet" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Yaya zan mayar da wallet dina zuwa Zallet?</a>
-  <a href="#what-is-ironwood-and-do-i-need-to-do-anything" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Menene Ironwood?</a>
-  <a href="#which-full-node-should-i-run" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">Wane full node zan yi amfani da shi?</a>
-  <a href="#where-do-i-look-up-a-term-from-a-release-note" className="inline-flex px-3 py-1.5 rounded-full border border-border bg-card text-sm no-underline hover:bg-accent">A ina zan duba ma'anar kalma?</a>
-</div>
+<FaqGlance items='[{"label":"Sayi ZEC","text":"A dandalan ciniki, DEXs ko dandalan swap.","href":"#how-can-i-acquire-zcash"},{"label":"Sirrin kudi (privacy)","text":"Mu'amalolin kudi masu kariya ta sirri suna ɓoye mai aikawa, adadi da mai karɓa.","href":"#is-zcash-really-private"},{"label":"zcashd","text":"An daina amfani da shi. Ku gudanar da Zebra, Zaino da Zallet a maimakonsa.","href":"#zcashd-stopped-working-what-do-i-run-now"},{"label":"Ironwood","text":"Yana aiki tun daga 28 ga Yuli 2026. Ana iya buƙatar a matsar da kuɗin da ke cikin rukunin masu kariya ta sirri.","href":"#what-is-ironwood-and-do-i-need-to-do-anything"}]' />
 
----
+## Abubuwan da ake buƙatar sani
 
-## Menene Zcash?
+<FaqItem q="Menene Zcash?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zcash kuɗin dijital ne mai saurin mu'amalolin kudi (transactions), na sirri, kuma mai ƙarancin kudin sarrafa mu'amala (fees). Sirrin kudi shi ne ginshiƙin Zcash. Ya fara amfani da zero-knowledge proofs wajen ɓoye dukkan mu'amalolin kudi.
 
-Zcash kuɗi ne na dijital mai saurin mu'amalar kudi na sirri da ƙarancin kudin sarrafa mu'amalar. Sirrin kudi shi ne babban fasalin Zcash. Ya fara amfani da zero-knowledge [zero-knowledge] proofs wajen rufaffen duk mu'amalolin kudi.
+Akwai wallet da dama don biyan kuɗi nan take ta wayar hannu, cikin tsaro da sirri: [Wallets](/using-zcash/wallets)
 
-Akwai wallet da dama domin biyan kudi nan take ta wayar hannu, cikin tsaro da sirri: [Wallets](/using-zcash/wallets)
+</FaqItem>
 
-</div>
+<FaqItem q="Ta yaya zan iya samun Zcash?">
 
-## Ta yaya zan iya samun Zcash?
+Kuna iya sayen ZEC a [dandalan musayar kuɗi masu kula da kadarori](/using-zcash/custodial-exchanges), [DEXs](/using-zcash/dex), ko [dandalan swap na tsakiya](/using-zcash/centralized-swaps).
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Haka kuma, kuna iya sayen Zcash kai tsaye daga wani mutum, ko samun sa ta hanyar hakar kudaden dijital.
 
-Za ku iya sayen ZEC a [dandalan musayar kuɗi masu kula da kadarori](/using-zcash/custodial-exchanges), [dandalan musayar kuɗi na rarraba iko](/using-zcash/dex), ko [dandalan swap na tsakiya](/using-zcash/centralized-swaps).
+</FaqItem>
 
-Kuna iya kuma sayen Zcash kai tsaye daga wani mutum ko kuma ku same shi ta hanyar hakar kudaden dijital (mining).
+<FaqItem q="Mene ne bambancin Zcash da sauran kuɗaɗen kirifto?">
 
-</div>
+Zcash ya fi Bitcoin ko Ethereum sirri sosai a asali. Yana da gajerun lokutan tubalin bayanai (sakan 25 tun bayan kunna NU7 a Nuwamba 2026, maimakon sakan 75 a baya), ƙarancin kudin sarrafa mu'amala, da sabuntawa akai-akai.
 
-## Menene bambancin Zcash da sauran kudaden dijital?
+Masu amfani za su iya zaɓar mu'amalolin kudi na **Bayyane ga jama'a (Transparent)** ko **Masu kariya ta sirri (Shielded)**. Don ƙarin bayani, ku duba [Tsarin Halittar da ke da Kariyar Sirri](https://electriccoin.co/blog/shielded-ecosystem).
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+</FaqItem>
 
-Zcash ya fi Bitcoin ko Ethereum sirri ta asali. Yana da saurin tubalan bayanai (daƙiƙa 25 tun lokacin da aka kunna NU7 a Nuwamba 2026, maimakon daƙiƙa 75), ƙarancin kudin sarrafa mu'amalar, da sabuntawa akai-akai.
+<FaqItem q="Shin Zcash na da Sirrin kudi da gaske?">
 
-Masu amfani za su iya zaɓar mu'amalolin kudi **bayyane ga jama'a** ko **Masu kariya ta sirri**. Don ƙarin bayani, duba [Tsarin Kariyar Sirri](https://electriccoin.co/blog/shielded-ecosystem).
+**Eh.** Zcash yana ɓoye bayanan mai aikawa, adadi da mai karɓa a mu'amalolin kudi masu kariya ta sirri.
 
-</div>
+Zcash **ba ya**:
 
-## Yaya ake tafiyar da mulkin yarjejeniyar Zcash?
+- Ɓoye mu'amalolin kudi masu sa hannun mutane da yawa (ana jiran haɗa FROST)
+- Karewa daga alaƙa da mu'amalolin kudi bayyane ga jama'a
+- Ɓoye adireshoshin IP
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Ƙarin karatu: [Tsarin Halittar da ke da Kariyar Sirri](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
 
-Ana tafiyar da mulkin yarjejeniyar ta hanyar tsarin **Shawarwarin Inganta Zcash (ZIP)**. Kowa na iya gabatar da daftarin ZIP. Al'umma tana muhawara kan daftarin, sannan editocin ZIP su amince da shi ko su ƙi:
+</FaqItem>
+
+<FaqItem q="How is the Zcash protocol governed?">
+
+Ana tafiyar da yarjejeniyar ta hanyar tsarin **Shawarwarin Inganta Zcash (ZIP)**. Kowa na iya gabatar da daftarin ZIP. Al'umma tana tattauna daftarin, sannan editocin ZIP su amince da shi ko su ƙi:
 
 - [Daira Hopwood](https://twitter.com/feministPLT) (Electric Coin Company)
 - [Deirdre Connolly](https://twitter.com/durumcrustulum) (Zcash Foundation)
 
-Ana rubuta shawarwari a cikin ƙayyadaddun bayanai, sannan a tabbatar da su a kan blockchain idan cibiyar sadarwa ta amince da su.
+Ana rubuta shawarwarin da aka amince da su a cikin ƙayyadaddun bayanai, sannan a tabbatar da su a kan blockchain idan cibiyar sadarwar ta amince da su.
 
-</div>
+</FaqItem>
 
-## Ina Mu'amalar Kudina?
+## Aikawa da karɓa
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="Ina mu'amalar kudina?">
 
-Da farko ku karanta [jagorarmu kan masu binciken tubalan bayanai](/guides/blockchain-explorers). Sannan ku duba [Zcash Mai Binciken Block](https://mainnet.zcashexplorer.app).
+Da farko ku karanta [jagorarmu kan masu binciken block](/guides/blockchain-explorers). Sannan ku duba [Zcash Block Explorer](https://mainnet.zcashexplorer.app).
 
-Babu ƙayyadadden lokacin ƙarewa na mintuna 25 ko agogon mayar da kuɗi ta atomatik. Ku duba tsayin lokacin ƙarewa da wallet ɗinku ya rubuta, da kuma ko an haƙo ainihin biyan kudin. Idan lokacin ya ƙare ba tare da an haƙo shi ba, ba a kammala shi a kan blockchain ba; ƙarewar lokaci ba ta ƙirƙirar mu'amalar mayar da kuɗi. Ku bari wallet ɗinku ya daidaita kafin ku bi umarnin sake gwadawa. Duba [warware matsalolin mu'amalar kudi](/using-zcash/transactions#troubleshooting-stuck-transactions) da [ZIP 203](https://zips.z.cash/zip-0203).
+Babu ƙayyadadden lokacin ƙarewa na mintuna 25 ko na'urar dawo da kuɗi ta atomatik. Ku duba tsayin tubalin bayanai na ƙarewar da wallet ɗinku ya rubuta, da kuma ko an haƙo ainihin kuɗin da kuka aika. Idan ya ƙare ba tare da an haƙo shi ba, ba a kammala shi a kan blockchain ba; ƙarewar ba ta haifar da mu'amalar dawo da kuɗi. Ku bar wallet ɗin ya daidaita bayanansa kafin ku bi shawarwarinsa na sake gwadawa. Ku duba [warware matsalolin mu'amalolin kudi](/using-zcash/transactions#troubleshooting-stuck-transactions) da [ZIP 203](https://zips.z.cash/zip-0203).
 
-**Dalilan da aka fi samu na rashin bayyana mu'amalar kudi:**
+**Dalilan da aka saba sa mu'amalar kudi ba ta bayyana:**
 
-- Rashin haɗin cibiyar sadarwa
-- Kudin sarrafa mu'amalar ya yi ƙasa sosai
-- Cibiyar sadarwa ta yi cunkoso
-- Abubuwan shigarwa masu yawa bayyane ga jama'a (girman bayanan ya yi yawa)
+- Katsewar haɗin intanet
+- Kudin sarrafa mu'amala ya yi ƙasa sosai
+- Cunkoson cibiyar sadarwa
+- Yawan bayanan shigarwa bayyane ga jama'a (sun yi girma sosai)
 
-**Shawarwarin samun nasara:**
+**Shawarwari don samun nasara:**
 
-- Ku yi amfani da ingantaccen haɗi
-- Ku biya kudin sarrafa mu'amalar da aka saba (ko fiye idan ana son fifiko)
+- Ku yi amfani da haɗin intanet mai karko
+- Ku biya kuɗin da aka saba (ko fiye idan kuna son fifiko)
 - Ku jira, sannan ku sake gwadawa daga baya
-- Ku yi amfani da abubuwan shigarwa kaɗan domin mu'amalar ta kasance ƙarama
+- Ku rage yawan bayanan shigarwa don mu'amalar ta kasance ƙarama
 
-</div>
+</FaqItem>
 
-## Shin Zcash Sirri ne da gaske?
+## Manhajoji da sabuntawa
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+<FaqItem q="zcashd ya daina aiki, me zan gudanar yanzu?">
 
-**Eh.** Zcash yana rufaffen bayanan mai aikawa, adadin kuɗi, da mai karɓa a mu'amalolin kudi masu kariya ta sirri.
+An daina amfani da zcashd. Sigar 6.20.0 ta kashe kanta a tubalin bayanai mai lamba 3417100 a ranar 18 ga Yuli 2026, kuma ba ta taɓa tallafa wa Ironwood (NU6.3) ba, saboda haka babu wata sigar baya da za a iya sabuntawa zuwa gare ta.
 
-Zcash **ba ya**:
+Ku gudanar da tarin manhajojin Z3 a maimakonsa. Manhajoji uku sun raba ayyukan da a baya zcashd ke yi shi kaɗai:
 
-- Rufaffen mu'amalolin kudi masu sa hannun mutane da yawa (ana jiran haɗa FROST)
-- Karewa daga gano alaƙa da mu'amalolin kudi bayyane ga jama'a
-- Ɓoye adireshoshin IP
+- **[Zebra](/zcash-tech/zebra-full-node)** na tantance chain
+- **[Zaino](/zcash-tech/zaino)** na tsara bayanansa da kuma samar da bayanan wallet
+- **[Zallet](/zcash-tech/zallet)** na riƙe kuɗinku
 
-Ƙarin bayani: [Tsarin Kariyar Sirri](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
-
-</div>
-
-## zcashd ya daina aiki, wane shiri zan kunna yanzu?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-An daina amfani da zcashd. Siga ta 6.20.0 ta kashe kanta a tubalin bayanai na 3417100 a ranar 18 ga Yuli, 2026, kuma ba ta taɓa tallafa wa Ironwood (NU6.3) ba, saboda haka babu wata siga ta gaba da za a iya sabuntawa zuwa gare ta.
-
-Ku yi amfani da tsarin Z3 a madadinsa. Shirye-shirye uku ne suka raba aikin da zcashd ke yi shi kaɗai a da:
-
-- **[Zebra](/zcash-tech/zebra-full-node)** yana tabbatar da ingancin chain
-- **[Zaino](/zcash-tech/zaino)** yana tsara bayanansa kuma yana samar da bayanan wallet
-- **[Zallet](/zcash-tech/zallet)** yana riƙe da kuɗinku
-
-[Zakura](/zcash-tech/zakura-node) wani zaɓi ne na full node. Haka kuma yana gudanar da zcashd a samansa, wanda ke taimakawa idan wasu manhajoji har yanzu suna buƙatar tsohuwar hanyar sadarwa.
+[Zakura](/zcash-tech/zakura-node) wani zaɓi ne na full node. Haka kuma, yana gudanar da zcashd a samansa, wanda ke taimakawa idan wasu manhajoji har yanzu suna buƙatar tsohuwar hanyar sadarwa.
 
 Ku fara da [jagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-</div>
+</FaqItem>
 
-## Yaya zan mayar da wallet ɗina na zcashd zuwa Zallet?
+<FaqItem q="Ta yaya zan matsar da wallet dina na zcashd zuwa Zallet?">
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Zallet yana ƙaurar da `wallet.dat` da ake da shi, saboda haka za ku riƙe kuɗinku da adireshoshinku.
 
-Zallet yana ƙaura da `wallet.dat` da kuke da shi, saboda haka kuɗinku da adireshoshinku za su ci gaba da kasancewa naku.
+Ku fara da adana kwafin ajiyar `wallet.dat`, sannan ku bi [jagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet). Ku riƙe wannan kwafin ajiyar har sai kun tabbatar da ma'aunin kuɗinku a Zallet.
 
-Da farko ku yi wa `wallet.dat` madadin ajiya, sannan ku bi [jagorar ƙaura](/guides/migration-guide-zcashd-to-zebrad-zallet). Ku riƙe wannan madadin ajiya har sai kun tabbatar da ma'aunin kuɗinku a Zallet.
+[Zallet jagorar taƙaitacciyar amfani](/using-zcash/zallet-quick-reference-guide) tana ƙunshe da umarnin ayyukan yau da kullum bayan kun ƙaura.
 
-[Zallet jagorar gaggawa](/using-zcash/zallet-quick-reference-guide) ta ƙunshi umarnin yau da kullum bayan kun ƙaura.
+</FaqItem>
 
-</div>
+<FaqItem q="Menene Ironwood, kuma akwai abin da ya kamata in yi?">
 
-## Menene Ironwood, kuma akwai abin da ya kamata in yi?
+Ironwood sabunta dokokin Zcash ne mai lamba NU6.3, wanda ya fara aiki a mainnet tun daga tubalin bayanai mai lamba 3,428,143 a ranar 28 ga Yuli 2026. Yana ƙara sabon pool mai kariya ta sirri wanda aka gina bisa gyararren circuit, kuma yana rufe tsohon pool na [Orchard](/using-zcash/shielded-pools), don haka kowa zai iya tabbatar da cewa ba a ƙirƙiri ZEC ta jabu ba.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+**Idan kuna riƙe da kuɗi masu kariya ta sirri, ana iya buƙatar a matsar da su.** Kuɗi na fita daga Orchard ne kawai ta [tsarin daidaita kudin shiga da fita](/zcash-tech/the-turnstile), kuma wallet daban-daban suna aiwatar da matsarwar a lokuta da hanyoyi mabambanta. Ku tambayi mai samar da wallet ɗinku kafin ku matsar da wani abu da hannu.
 
-Ironwood ita ce sabunta dokokin Zcash NU6.3, wadda ta fara aiki a babban network tun daga tubalin bayanai na 3,428,143 a ranar 28 ga Yuli, 2026. Tana ƙara pool mai kariya ta sirri da aka gina bisa ingantaccen da'ira, tare da rufe tsohon pool na [Orchard](/using-zcash/shielded-pools), ta yadda kowa zai iya tabbatar da cewa ba a ƙirƙiri wani ZEC ta hanyar zamba ba.
+Ku karanta [Ironwood](/zcash-tech/ironwood) don sanin abin da ya sauya da dalilinsa.
 
-**Idan kuna riƙe da kuɗi masu kariya ta sirri, mai yiwuwa ku buƙaci matsar da su.** Kuɗi suna fita daga Orchard ne kawai ta hanyar [tsarin daidaita kudin shiga da fita](/zcash-tech/the-turnstile), kuma wallet daban-daban suna gudanar da wannan matsarwar a lokuta da hanyoyi daban-daban. Ku tambayi mai samar da wallet ɗinku kafin ku matsar da wani abu da hannu.
+</FaqItem>
 
-Ku karanta [Ironwood](/zcash-tech/ironwood) don sanin abin da ya canza da kuma dalilinsa.
+<FaqItem q="Wane full node ya kamata in gudanar?">
 
-</div>
+**[Zebra](/zcash-tech/zebra-full-node)** shi ne wanda ya maye gurbin zcashd kai tsaye, kuma shi ne node da jagorar ƙaura ta yi zato za ku yi amfani da shi. Ku zaɓe shi sai dai idan kuna da dalilin yin akasin haka.
 
-## Wane full node zan yi amfani da shi?
+**[Zakura](/zcash-tech/zakura-node)** wani nau'in aiwatarwa ne da aka tsara don aiki a babban sikeli, tare da saurin daidaita bayanai da kuma ikon rage tubalan bayanai na asali. Ku zaɓe shi idan kuna buƙatar waɗannan fasaloli, ko kuma idan kun dogara da manhajar da har yanzu ke sadarwa da zcashd.
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
+Dukansu suna tantance chain iri ɗaya, saboda haka zaɓin na yadda za a gudanar da su ne, ba na yarjejeniyar nodes ba.
 
-**[Zebra](/zcash-tech/zebra-full-node)** shi ne cikakken madadin zcashd, kuma shi ne node da jagorar ƙaura ta yi la'akari da shi. Ku zaɓe shi sai idan kuna da dalilin zaɓar wani.
+</FaqItem>
 
-**[Zakura](/zcash-tech/zakura-node)** wani nau'in aiwatarwa ne da aka tsara domin girma, mai saurin daidaita bayanai da kuma ikon rage bayanan tubalan kai tsaye. Ku zaɓe shi idan kuna buƙatar waɗannan fasaloli, ko kuma idan kuna dogaro da manhajar da har yanzu ke sadarwa da zcashd.
+<FaqItem q="A ina zan duba ma'anar kalmar da ke cikin bayanin sabuntawa?">
 
-Dukansu suna tabbatar da chain iri ɗaya, saboda haka zaɓin ya shafi yadda za a gudanar da aiki, ba yarjejeniyar nodes ba.
+Ku duba [Zcash Library](/glossary-and-faqs/zcash-library). Ya ƙunshi manhajojin node da wallet, rukunin ZEC masu kariya ta sirri, da lambobin ZIP da aka fi gani.
 
-</div>
-
-## A ina zan duba ma'anar kalma daga bayanin sakin sigar shiri?
-
-<div className="rounded-2xl border border-border bg-card p-5 my-4">
-
-Duba [Zcash Library](/glossary-and-faqs/zcash-library). Ya ƙunshi bayanai kan manhajojin node da wallet, rukunin masu kariya ta sirri, da lambobin ZIP da suka fi yawan fitowa.
-
-</div>
+</FaqItem>
 
 ## Wasu kuskuren fahimta da aka saba yi
 
-<div className="rounded-2xl border border-border bg-card p-5 my-4 overflow-x-auto">
-
-<table className="w-full border-collapse">
-  <thead>
-    <tr className="border-b border-border bg-amber-100 dark:bg-zinc-800">
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Kuskuren fahimta</th>
-      <th className="py-4 px-5 text-left font-bold text-amber-800 dark:text-white">Amsa madaidaiciya</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Shin Zcash kuɗi ne da ke ƙarƙashin iko daga wuri guda?</td>
-      <td className="py-4 px-5 text-foreground">A'a. Yarjejeniyar alamar kasuwanci tana hana Zcash Foundation ko ECC ɗaukar mataki da ya saɓa wa yarjejeniyar al'umma. An tabbatar da rarraba ikon tsarin tafiyar da mulki (duba rahoton [Messari](https://messari.io/report/decentralizing-zcash)). Kuri'un al'umma, ZecHub, da kuma Zcash Foundation A/V Club duk suna ba mutane da dama damar shiga.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Shin Zcash yana da wata ƙofar ɓoye?</td>
-      <td className="py-4 px-5 text-foreground">A'a. Ba Zcash ba, kuma babu wata manhajar sirrin kwamfuta da muka gina da ke ɗauke da ƙofar ɓoye, kuma ba za ta taɓa kasancewa da ita ba.</td>
-    </tr>
-    <tr className="border-b border-border hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Shin kamfani ne ke kula da Zcash?</td>
-      <td className="py-4 px-5 text-foreground">Ba daidai ba ne. Ko da yake muna haɗin gwiwa da kamfanoni wajen bincike, Zcash ta ci gaba da jajircewa wajen rarraba iko. Ƙungiyoyi masu cin gashin kansu da dama suna aiki tare domin mutane su riƙe kuɗinsu da kansu, da kuma kare haƙƙin sirri.</td>
-    </tr>
-    <tr className="hover:bg-amber-50 dark:hover:bg-zinc-700">
-      <td className="py-4 px-5 font-medium text-foreground">Sirrin kudi na Zcash ya yi ƙasa idan aka kwatanta da sauran kudaden sirri</td>
-      <td className="py-4 px-5 text-foreground">A'a. Sirrin kudi irin na Monero/Grin ya dogara da amfani da wasu kuɗaɗe a matsayin ɓoyayye, waɗanda za a iya warware dabarar. Zcash yana rufaffen duk bayanan mu'amalolin kudi masu kariya ta sirri, saboda haka ba za a iya bambance wata mu'amala a cikin pool da wata ba. Duba [Sirrin Bai Isa Ba?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/).</td>
-    </tr>
-  </tbody>
-</table>
-
-</div>
-
----
+| Kuskuren fahimta | Amsa madaidaiciya |
+| --- | --- |
+| Shin Zcash kuɗi ne na tsakiya? | A'a. Yarjejeniyar alamar kasuwanci tana hana Zcash Foundation ko ECC yin aiki da abin da ya saɓa wa yarjejeniyar al'umma. An tabbatar da cewa tsarin tafiyar da mulki rarrabe ne (duba [Messari rahoto](https://messari.io/report/decentralizing-zcash)). Kuri'un al'umma, ZecHub, da Zcash Foundation A/V Club duk suna ba mutane dama su shiga cikin harkokin. |
+| Shin Zcash yana da wata hanya ta ɓoye bayanai? | A'a. Babu wata hanyar ɓoye bayanai a cikin Zcash ko wata manhajar sirrin bayanan da muka gina, kuma ba za ta taɓa kasancewa ba. |
+| Shin kamfani ne ke iko da Zcash? | Ba daidai ba ne. Ko da yake muna haɗin gwiwa da kamfanoni kan bincike, Zcash na ci gaba da jajircewa wajen rarraba iko. Ƙungiyoyi masu cin gashin kansu da dama suna aiki tare don tabbatar da haƙƙin mallakar kuɗi da sirrin kudi. |
+| Zcash yana da ƙarancin sirrin kudi idan aka kwatanta da sauran kuɗaɗen sirri | A'a. Sirrin kudi irin na Monero/Grin ya dogara da bayanan yaudara (waɗanda za a iya gano su). Zcash yana ɓoye dukkan bayanan mu'amalolin kudi masu kariya ta sirri, don haka ba za a iya bambance kowace mu'amala ta pool da sauran ba. Ku duba [Ba Sirri Ya Isa Ba?](https://electriccoin.co/blog/not-private-enough-mixers-and-decoys-wont-protect-you-for-long/). |
 
 **An sabunta ta ƙarshe:** Oktoba 2026
-**Kuna son bayar da gudummawa?** [Gyara wannan shafi a GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)
+**Kuna son bayar da gudummawa?** [Gyara wannan shafi a kan GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/FAQ.md)

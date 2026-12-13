@@ -1,121 +1,69 @@
 # Zero to Zero Knowledge: 투명 거래와 거래정보 보호 거래 및 통합 주소
 
-**시리즈:** Zero to Zero Knowledge
+**시리즈:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zcash에 대해 처음 배우신다면, 사용할 수 있는 거래 유형이 **투명**과 **거래정보 보호** 두 가지라는 것을 알게 되실 것입니다.  
-
-오늘은 두 유형을 알아보고 #Zcash 생태계의 새로운 기능 중 하나인 **통합 주소**를 살펴보겠습니다.
-
----
+Zcash에는 투명 거래와 거래정보 보호 거래, 두 종류의 거래가 있으며, 주소를 결합하는 통합 주소도 있습니다. 이 페이지에서는 두 거래의 차이, 통합 주소의 구성 방식, 지갑에서 확인해야 할 사항을 설명합니다.
 
 ## 투명 거래와 거래정보 보호 거래
 
-- **투명 거래**는 **t-address**(Base58 인코딩)를 사용합니다. Bitcoin과 마찬가지로 모든 정보가 공개됩니다.  
-- **거래정보 보호 거래**는 **Sapling** 또는 **Orchard** 풀에 맞게 인코딩된 주소를 사용합니다. 영지식 증명을 사용해 송신자, 수신자, 금액을 숨깁니다.
+| | 투명 | 거래정보 보호 |
+|---|---|---|
+| 주소 | t-주소(Base58Check) | 거래정보 보호 구역의 주소(Sapling, Orchard 및 이후 구역) |
+| 공개되는 정보 | 비트코인처럼 송신자, 수신자 및 금액 | 거래가 유효하다는 증명 외에는 아무것도 공개되지 않음 |
+| 프라이버시 작동 방식 | 없음 | 영지식 증명 |
 
-**거래정보 보호 거래**란 Sapling/Orchard 풀에 맞게 인코딩된 주소가 포함된 모든 거래를 말합니다.
+“거래정보 보호 거래”란 주소가 거래정보 보호 구역에 속하는 모든 거래를 뜻합니다. 구역 간에 가치를 이동하면 외부 관찰자에게 금액이 드러날 수 있습니다. 따라서 구역 잔액을 추적합니다([턴스타일](/zcash-tech/the-turnstile) 참고).
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+## 주소 유형
 
-**통합 주소(UA)**는 거래정보 보호 거래와 투명 거래를 하나의 주소로 **통합**하도록 설계되었습니다.
+| 유형 | 인코딩 | 참고 |
+|---|---|---|
+| 투명 | Base58Check | 비트코인처럼 공개됨 |
+| Sapling | Bech32 | 거래정보 보호 |
+| 통합 주소(UA) | Bech32m | 하나의 주소에 여러 수신 주소를 묶음 |
 
----
-
-## Zcash의 주소 유형
-
-사용되는 주소 유형은 3가지입니다.
-
-1. **(T) 투명** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) 통합 주소** – Bech32m  
-
-유형마다 문자 수가 늘어나므로 QR 코드 크기도 커집니다.
-
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
-
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
-
----
+각 유형은 앞선 유형보다 길기 때문에 QR 코드도 커집니다.
 
 ## 통합 주소의 작동 방식
 
-주소와 키는 바이트 시퀀스로 인코딩됩니다(**원시 인코딩**).  
-**수신자 인코딩**에는 특정 프로토콜을 사용해 자산을 전송하는 데 필요한 모든 정보가 포함됩니다.
+UA는 소유자가 지원하는 각 구역에 대해 수신 주소 하나씩을 담는 단일 주소입니다. 송신자의 지갑이 사용할 수 있는 가장 적합한 수신 주소를 선택하므로, 송신자는 구역을 직접 선택할 필요가 없습니다.
 
-통합 주소의 원시 인코딩은 수신자 인코딩(유형 코드, 길이, 주소)을 결합한 것입니다.
+내부적으로는(ZIP 316):
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- 투명: `0x01`  
+- 각 수신 주소는 **유형 코드**, **길이**, **주소 데이터**로 인코딩됩니다.
+- 유형 코드는 다음과 같습니다. `0x00` 투명(P2PKH), `0x01` 투명(P2SH), `0x02` Sapling, `0x03` Orchard.
+- 수신 주소들을 연결한 다음 Bech32m으로 인코딩합니다.
+- UA에는 거래정보 보호 수신 주소가 최소 1개 포함되어야 하므로, 언제나 프라이버시를 사용할 수 있습니다. Sprout 주소는 UA에 포함될 수 없습니다.
 
-**중요:** 모든 UA에는 **거래정보 보호 결제 주소가 최소 1개** 포함되어야 합니다. (Sprout 주소는 Canopy 업그레이드 이후 지원되지 않습니다.)
+전체 사양: [ZIP 316: 통합 주소](https://zips.z.cash/zip-0316). [통합 주소](/zcash-tech/unified-addresses)도 참고하세요.
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## 통합 주소가 중요한 이유
 
-전체 사양: **[ZIP-316: 통합 주소](https://zips.z.cash/zip-0316)**
+- **거래소와 판매자가 더 간편하게 이용할 수 있습니다.** 하나의 주소로 구역별 별도 절차 없이 거래정보 보호 입금을 안전하게 받을 수 있습니다.
+- **미래에도 유효합니다.** 기존 지갑을 망가뜨리거나 사람들이 이미 사용하는 주소를 무효화하지 않고 새 수신 주소로 구역을 추가할 수 있습니다.
+- **기본적으로 거래정보가 보호됩니다.** 모든 UA에는 거래정보 보호 수신 주소가 포함되므로, UA를 사용하면 가치가 거래정보 보호 구역으로 이동합니다.
 
----
+## Orchard와 액션
 
-## 통합 주소의 이점
+Orchard 구역에서는 **액션**이 도입되었습니다. 액션은 Sapling에서 별도의 스펜드와 아웃풋으로 처리하던 것을 하나의 값 커밋먼트로 합칩니다. 이로써 두 가지 이점이 있습니다.
 
-- **거래소에서 더 쉽게 지원** - 이제 거래소에서 거래정보 보호 입금 및 출금을 더 안전하게 지원할 수 있습니다.  
-- **미래에도 사용 가능** - 지갑을 손상시키지 않고 새로운 거래정보 보호 구역을 추가할 수 있습니다.  
-- **기본적으로 거래정보 보호** - 모든 UA에는 거래정보 보호 주소가 최소 1개 포함되므로, 언제든 프라이버시를 보호할 수 있습니다.
+- 거래 내 모든 액션은 **단일 앵커**를 공유하므로 메타데이터 노출이 줄어듭니다.
+- 병합된 구조 덕분에 Halo 2 증명 시스템을 최적화할 수 있습니다.
 
-이는 이미 더 많은 ZEC이 거래정보 보호 구역으로 이동하도록 돕고 있는 근본적인 변화입니다.
+Daira-Emma Hopwood는 [Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY)의 보안 설명Zcon3에서 앵커 위치를 설명합니다.
 
----
+NU6.3 업그레이드 이후 Orchard 구역은 신규 유입이 차단되었으며, 지갑은 자금을 Ironwood 구역으로 옮길 수 있습니다. 각 구역의 상태는 [거래정보 보호 구역](/using-zcash/shielded-pools)을 참고하세요.
 
-## Orchard 거래 및 작업
+## 가치 잔액과 프라이버시
 
-Orchard에서는 **작업**이라는 새로운 개념을 도입했습니다.
+구역 간 거래와 같은 일부 경우에는 외부 관찰자에게 금액이 보일 수 있습니다. 각 구역에는 동형 커밋먼트로 구성된 가치 잔액이 있습니다. 이 잔액은 구역 내 총 가치를 증명하고 위조를 방지합니다. [ZIP 209: 범위를 벗어난 체인 가치 구역 잔액 금지](https://zips.z.cash/zip-0209)를 참고하세요.
 
-- 거래의 모든 작업에 **단일 앵커**를 사용해 메타데이터 노출을 줄입니다.  
-- (V4) 지출과 출력을 하나의 커밋먼트 값으로 결합합니다.  
-- 이를 통해 Halo2 증명 시스템의 성능을 최적화할 수 있습니다.
+## 지갑 선택하기
 
-Daira가 앵커 위치를 설명합니다(zcon3).
+거래를 보내기 전에 거래를 통해 어떤 정보가 드러나는지 보여주는, 지속적으로 관리되는 지갑을 사용하세요. [지갑](/wallets) 페이지의 지갑 비교표에서 관리가 지속되는 지갑과 최신 구역을 지원하는 지갑을 확인할 수 있습니다. 더 이상 관리되지 않는 지갑은 네트워크 업그레이드를 따라갈 수 없으므로 새 자금을 보관하는 데 사용해서는 안 됩니다.
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+## 더 읽어보기
 
----
-
-## 잔액 및 프라이버시
-
-경우에 따라(예: 풀 간 거래) 외부 관찰자에게 금액이 보일 수 있습니다. 그러나 `valueBalanceSapling`와 `valueBalanceOrchard`는 **동형 커밋먼트**를 사용해 거래정보 보호 구역 내 총 ZEC을 증명하고 위조를 방지합니다.
-
-자세히 알아보기: [ZIP 209: 범위를 벗어난 체인 가치 풀 잔액 금지](https://zips.z.cash/zip-0209)
-
----
-
-## 거래에서 공개되는 정보 미리 보기
-
-이 스레드가 작성되었을 당시 당시의 ECC 팀(현재는 ZODL, Zcash Open Development Lab이며, 이들의 Zashi 지갑은 현재 Zodl)은 사용자가 제안된 거래를 미리 확인하고 프라이버시(privacy) 특성에 따라 수락하거나 거부할 수 있도록 하는 새로운 `zcashd` RPC 메서드를 계획했습니다. 실제로 `zcashd`는 [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html)에 `privacyPolicy` 인수를 추가했으며, 이는 정책이 허용하는 범위를 초과하여 정보를 드러내는 모든 전송을 거부합니다(기본값은 `FullPrivacy`입니다). `zcashd` 자체는 2026년 7월 18일에 [수명 종료](https://zcash.github.io/zcash/user/end-of-life.html)에 도달했으며 더 이상 실행되지 않습니다.
-
-이를 대체한 지갑, [Zallet](https://github.com/zcash/zallet)(베타)는 동일한 정책 값을 유지합니다. [RPC 레퍼런스](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md)에도 거래를 구성하고 필요한 최소 프라이버시 정책을 보고하는 `pczt_create`와 호출자가 해당 정책을 확인한 후에만 서명하는 `pczt_sign`가 설명되어 있습니다. 이들을 함께 사용하면 해당 스레드에서 설명한 미리 보기 후 수락 흐름을 구현할 수 있습니다.
-
----
-
-## 권장 사항
-
-이 스레드에서는 원래 **YWallet**를 소개하며, 전송 버튼을 누르기 전에 거래 계획을 보여주었습니다. YWallet는 더 이상 유지 관리되지 않으며 Ironwood에 맞춰 업데이트되지 않으므로, 체인을 더 이상 따라갈 수 없습니다. 대신 [지갑](https://zechub.wiki/wallets) 페이지에서 유지 관리되는 지갑을 선택하고, 거래가 전송되기 전에 어떤 정보가 공개되는지 알려주는 지갑을 사용하시기 바랍니다.
-
-거래 프라이버시에 관한 훌륭한 글: https://medium.com/@hanh.huynh/
-
----
-
-**원본 스레드 작성자: ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*이 페이지는 ZecHub 위키를 위해 원본 Zero to Zero Knowledge 스레드를 바탕으로 작성되었습니다.*
+- [통합 주소](/zcash-tech/unified-addresses)
+- [거래정보 보호 구역](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): 전체 시리즈

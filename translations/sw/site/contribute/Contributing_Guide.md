@@ -2,19 +2,16 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Kuchangia kwa ZecHub
-
-ZecHub husaidia watu kujifunza kuhusu Zcash. Ikiwa unasoma ukurasa huu, tunafurahi sana kwamba unafikiria kuchangia! Mchango wowote utakaotoa utaonekana kwenye [zechub.wiki](https://www.zechub.wiki/) na mitandao mingine ya kijamii ya ZecHub.
-
-### Wachangiaji wapya
-
-Ili kupata muhtasari wa ZecHub, soma [README](https://github.com/ZecHub/zechub/blob/main/README.md).
+# Kuchangia katika ZecHub
 
 
-### Kuanza
+## Kwa ufupi
 
-ZecHub hutumia GitHub kusimamia michango ya jamii. Ikiwa wewe ni mpya kwa GitHub, usiwe na wasiwasi! Tutafafanua jinsi unavyoweza kushiriki kama mchangiaji wa jamii kwa ZecHub. Tunatoa zawadi ndogo katika ZEC ya faragha [shielded] kwa mchango unaokubaliwa. Kiasi cha zawadi hakijawekwa bila kubadilika katika ZEC — tazama [Jinsi zawadi zinavyowekwa](#how-rewards-are-set). Katika mwongozo huu utapata muhtasari wa mchakato wa kuchangia, kuanzia kufungua tiketi [issue], kuunda ombi la kuvuta [pull request] (PR), kukagua, hadi kuunganisha PR.
-
+- ZecHub huwasaidia watu kujifunza kuhusu Zcash. Michango huonekana kwenye [zechub.wiki](https://zechub.wiki/) na kwenye chaneli za kijamii za ZecHub.
+- Unaweza kuandika au kusahihisha kurasa za wiki, kutafsiri kurasa, kuandika jarida la habari, kutengeneza video, kubuni michoro au kuunda vifaa.
+- Kazi zinazokubaliwa hulipwa kwa ZEC za faragha [shielded]. Kiasi hufuata [sera ya kiasi cha zawadi](https://bounties.zechub.wiki/docs/bounty-amounts), si bei maalum ya ZEC.
+- Kazi hufanyika kwenye GitHub: fungua suala au ombi la kuunganisha mabadiliko (PR), kisha msimamizi hulikagua.
+- Fuata [mwongozo wa mtindo](/contribute/style-guide) na ujiunge na [viungo vya jumuiya](/zcash-community/community-links) kabla ya kuanza.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -27,66 +24,49 @@ ZecHub hutumia GitHub kusimamia michango ya jamii. Ikiwa wewe ni mpya kwa GitHub
   />
 </div>
 
+## Jinsi ya kuchangia
 
-### Jiunge na mazungumzo
+1. **Jiunge na mazungumzo.** Jiunge na [Discord](https://discord.gg/zcash), tafuta jukwaa na chaneli nyingine kwenye [viungo vya jumuiya](/zcash-community/community-links), kisha useme unachotaka kufanyia kazi.
+2. **Soma muhtasari.** [README](https://github.com/ZecHub/zechub/blob/main/README.md) inaeleza jinsi mradi ulivyopangwa.
+3. **Chagua kazi.** Vinjari kazi zilizo wazi kwenye [ZEC Bounties](https://bounties.zechub.wiki/), [masuala yaZecHub](https://github.com/ZecHub/zechub/issues) au [masuala yaZecHub-Wiki](https://github.com/ZecHub/zechub-wiki/issues), au pendekeza wazo lako.
+4. **Fanya mabadiliko yako na ufungue PR.** Fuata [mwongozo wa mtindo](/contribute/style-guide). Tumia ukurasa uliopo katika sehemu hiyo hiyo kama rejeleo la muundo.
+5. **Jibu maoni ya ukaguzi.** Msimamizi huunganisha PR ikiwa iko tayari, au anapendekeza mabadiliko ndani ya PR. Uliza kwenye chaneli ya #zechub kwenye [Discord](https://discord.gg/zcash) ikiwa unahitaji mkaguzi.
 
-Kwanza, jiunge na mazungumzo kupitia [viungo vya jamii](https://zechub.wiki/zcash-community/community-links).
+Ikiwa wewe ni mgeni kwenye GitHub, video iliyo hapo juu inaeleza mtiririko wa kazi kuanzia kufungua suala hadi kuunganisha PR.
 
-### Miongozo ya mtindo
+## Unachoweza kuchangia
 
-Mchango wowote kwa ZecHub unapaswa kufuata mwongozo wa mtindo wa [ZecHub](https://zechub.wiki/contribute/style-guide). Hii inajumuisha wiki, nyaraka na maudhui ya mitandao ya kijamii.
+| Mchango | Maelezo | Jinsi ya kuanza |
+| --- | --- | --- |
+| Kazi za maendeleo | Kazi zilizoidhinishwa zinazosaidia kujenga mfumo ikolojia wa Zcash, kama vile wiki, pochi [wallets] au programu | Chagua kazi kwenye [ZEC Bounties](https://bounties.zechub.wiki/) au pendekeza kazi |
+| Wiki: ukurasa mpya | Nyenzo za elimu kuhusu Zcash, matumizi ya ZEC, miongozo kwa watumiaji wapya, jumuiya na mfumo ikolojia, pamoja na vifaa vya faragha | Angalia mapengo kwenye wiki, kisha fungua PR kwenye hazina |
+| Wiki: tafsiri | Tafsiri ukurasa uliopo katika lugha yako | Tazama [maelezo ya kusawazisha tafsiri](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) |
+| Wiki: hariri au sahihisha | Sahihisha taarifa iliyopitwa na wakati, kosa la tahajia au kiungo kisichofanya kazi | Tumia kiungo cha kuhariri chini ya ukurasa na uwasilishe PR |
+| Jarida la habari: toleo jipya | Andika jarida la habari la kila wiki kuhusu mfumo ikolojia | Tuma ujumbe kwa wahariri kwenye #zecweekly kwenye [Discord](https://discord.gg/zcash), kisha fuata [maelekezo ya jarida la habari](/contribute/zecweekly-newsletter) |
+| Jarida la habari: tafsiri | Tafsiri jarida la habari katika lugha yako | Ijulishe timu lugha na chaneli utakayotumia kuchapisha |
+| Video za mafunzo | Mafunzo kuhusu programu za Zcash | Fungua PR kwenye zechub/tutorials au tuma video kwenye #video-content kwenye [Discord](https://discord.gg/zcash) |
+| Podikasti au kipindi | Kipindi cha habari, podikasti au mazungumzo | Eleza wazo lako kwenye #video-content kwenye [Discord](https://discord.gg/zcash). Zawadi kubwa zaidi zinahitaji pendekezo la DAO |
+| Machapisho ya ubunifu | Video fupi, GIF, meme, picha za vijipicha | Fuata mwongozo wa mtindo na uulize kwenye #design kwenye [Discord](https://discord.gg/zcash) |
 
-### Njia unazoweza kuchangia
+Una wazo jingine? Iambie timu kwenye #general kwenye [Discord](https://discord.gg/zcash), na DAO inaweza kuamua kama italisaidia.
 
-ZecHub ni mradi unaoongozwa na jamii unaolenga kutoa msaada na rasilimali kwa watumiaji na wasanidi programu [developers] wa Zcash. Kuna njia nyingi za kushiriki katika ZecHub, zikiwemo kuandika kwa jarida letu la habari [newsletter] la kila wiki, kuchangia kwenye msingi wetu wa maarifa, au kusaidia miradi ya maendeleo.
+## Kurasa za wiki
 
-Hizi ni aina za michango ambazo ZecHub inakubali kwa sasa:
+Wiki inahusu:
 
-### Jinsi zawadi zinavyowekwa
+- Zcash na teknolojia zinazohusiana nayo
+- Matumizi ya ZEC
+- Miongozo kwa watumiaji wapya
+- Jumuiya na mfumo ikolojia wa Zcash
+- Mfumo ikolojia wa faragha na vifaa
 
-Zawadi ndogo hulipwa katika ZEC ya faragha. Namba za ZEC zilizokuwa katika vichwa hapa chini zilikuwa picha za kihistoria kwa kiwango cha zamani cha ZEC/USD. Usizichukulie kama viwango vya sasa.
+Unapoandika au kubadilisha ukurasa, fuata [mwongozo wa mtindo](/contribute/style-guide): anza kwa muhtasari mfupi, toa vyanzo vya madai yako, na epuka maneno kama “ya hivi karibuni” au “ilisasishwa mara ya mwisho” ambayo hupitwa na wakati.
 
-Jinsi kiasi kinavyochaguliwa:
+Tafsiri za kurasa za wiki hulinganishwa na chanzo chake cha Kiingereza kwa kutumia faili ya orodha ya alama za reli za chanzo. [Maelezo ya kusawazisha tafsiri](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) yanaeleza utambuzi wa maudhui yaliyopitwa na wakati, utaratibu wa kusawazisha na uthibitishaji wa istilahi zilizolindwa. Kiwango cha juu cha jumla cha ZecHub cha tafsiri ni kurasa 10 kwa wiki.
 
-1. Linganisha kazi na wigo wa USD katika sera ya [kiasi cha zawadi](https://bounties.zechub.wiki/docs/bounty-amounts).
-2. Chagua lengo ndani ya wigo huo — si kiotomati kiwango cha juu zaidi.
-3. Badilisha kwa kiwango cha hadharani cha papo hapo cha ZEC/USD na uweke ZEC kwenye zawadi:
+## Video za mafunzo
 
-```
-zec_to_enter = usd_target / zec_usd_spot
-```
-
-Zungusha hadi sehemu 4 za desimali. Faili ya sera ndiyo chanzo pekee cha ukweli. Ikiwa ukurasa huu na faili hiyo vinatofautiana, sera ndiyo inayoshinda.
-
-Kazi zinazolipwa zimeorodheshwa kwenye [ZEC Bounties](https://bounties.zechub.wiki/).
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="ZecBounties Explained | Earn ZEC by Contributing"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-Hali tatu ambazo si sawa:
-
-1. **Imeunganishwa** — PR imekubaliwa kwenye hazina.
-2. **Zawadi imeidhinishwa** — mfadhili au DAO inakubali kwamba zawadi inadaiwa, na kiasi chake.
-3. **Imelipwa** — ZEC hufika kwenye Anwani yako Iliyounganishwa ya faragha.
-
-Mchango uliounganishwa hauidhinishi zawadi wenyewe. Zawadi iliyoidhinishwa si malipo [payment] yaliyokamilika.
-
-#### Kazi ya usanidi
-
-Kazi yoyote ya usanidi iliyoidhinishwa inayosaidia kujenga mfumo ikolojia wa Zcash. Hii inaweza kujumuisha wiki yetu, pochi [wallets] mpya, au programu yoyote unayoweza kuifikiria.
-
-#### Mafunzo ya Zcash (video)
-
-Hapa chini kuna mfano wa mafunzo:
-
+Mafunzo kuhusu programu za Zcash yanakaribishwa. Ikiwa video inakidhi vigezo, ZecHub huisambaza na kukulipa zawadi. Huu hapa ni mfano:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -99,70 +79,51 @@ Hapa chini kuna mfano wa mafunzo:
   />
 </div>
 
-Unda na ushiriki mafunzo kuhusu programu za Zcash, kisha upate zawadi. Tuma PR kwa zechub/tutorials au tuma video kwenye chaneli ya #video-content katika Discord. Ikiwa video inatimiza vigezo vyetu, tutaichapisha na kukupa zawadi ndogo.
+## Zawadi
 
-#### Wiki ya ZecHub - ukurasa mpya wa wiki uliochapishwa
+Zawadi hulipwa kwa ZEC za faragha. Zawadi si kiasi maalum cha ZEC.
 
-Tovuti yetu ya wiki hutoa nyenzo za elimu za Zcash katika muundo rahisi na unaoeleweka. Zcash ni teknolojia ya hali ya juu sana yenye jamii hai, kwa hivyo bado kuna nyaraka zaidi tunazohitaji kuunda. Lengo letu ni kuunda nyaraka kuhusu:
+1. **Linganisha kazi** na kiwango cha USD kilicho kwenye [sera ya kiasi cha zawadi](https://bounties.zechub.wiki/docs/bounty-amounts).
+2. **Chagua lengo** ndani ya kiwango hicho. Si lazima liwe kiasi cha juu kabisa.
+3. **Badilisha kiasi** kwa kutumia bei ya soko ya ZEC/USD ya wakati huo inayopatikana hadharani, kisha uweke kiasi cha ZEC kwenye zawadi.
 
 ```
-- Zcash and its related technologies
-- ZEC (Zcash currency) Use cases
-- New User Guides
-- Zcash Community and Ecosystem
-- Privacy Ecosystem & Tools
+zec_to_enter = usd_target / zec_usd_spot
 ```
 
-Haya ni maeneo mapana sana, kwa hiyo kuna kazi nyingi za kufanyia kazi. Ikiwa unataka msukumo, angalia [tovuti yetu ya sasa ya wiki-docs](https://zechub.wiki/) na uone kinachokosekana. Mara tu unapobaini unachotaka kuandika, anza kufanya mabadiliko yako na ujifunze jinsi ya kutuma PR kwenye hazina ya ZecHub. Nyaraka zetu zote huundwa na kudumishwa katika hazina hii. Fuata mwongozo wa mtindo wa [ZecHub](https://zechub.wiki/contribute/style-guide) unapoandika ukurasa wa wiki, na tumia ukurasa uliopo katika sehemu hiyo hiyo kama rejeleo la muundo. Baada ya kutuma PR, tafadhali tuma ujumbe kwa @dismad, @squirrel, au @vito katika sehemu ya #zechub ya discord, nao watakagua PR yako na kuiunganisha ikiwa iko tayari kuongezwa kwenye tovuti. Ikiunganishwa, wataongeza nyaraka kwenye tovuti ya ZecHub. Ikiwa nyaraka hazijawa tayari, watakupendekezea marekebisho katika PR.
+Zungusha hadi nafasi 4 za desimali. Faili ya sera ndiyo chanzo rasmi. Ikiwa ukurasa huu na faili hiyo havikubaliani, sera ndiyo inayotumika. Kazi zilizolipiwa zimeorodheshwa kwenye [ZEC Bounties](https://bounties.zechub.wiki/).
 
-#### Wiki ya ZecHub - ukurasa wa wiki uliotafsiriwa
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
+    title="ZecBounties Explained | Earn ZEC by Contributing"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
 
-Lengo la ZecHub ni kutoa kitovu cha elimu cha chanzo huria ambacho mtu yeyote katika jamii ya Zcash anaweza kuchangia. Mojawapo ya mafanikio makubwa ya kitovu hiki ni kuona wanajamii wakitafsiri nyenzo za ZecHub katika lugha yao ya eneo.
+Hali tatu hizi si sawa:
 
-Dokezo: Kiwango cha juu cha tafsiri za kurasa za Global za ZecHub ni kurasa 10 kwa wiki.
+1. **Imeunganishwa.** PR imekubaliwa na kuingizwa kwenye hazina.
+2. **Zawadi imeidhinishwa.** Mdhamini au DAO inakubali kuwa zawadi inastahili kulipwa, na huamua kiasi chake.
+3. **Imelipwa.** ZEC imefika kwenye anwani yako ya pamoja ya faragha.
 
-Kurasa za lugha zilizoratibiwa chini ya `translations/<locale>/site/` hufuatiliwa dhidi ya chanzo chake cha Kiingereza kwa manifesti ya hash ya chanzo. Tazama [translation/README-sync.md](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) kwa utambuzi wa kupitwa na wakati, mchakato wa usawazishaji, na uthibitishaji wa istilahi zilizolindwa.
+Mchango kuunganishwa pekee hakumaanishi kuwa zawadi imeidhinishwa, na zawadi iliyoidhinishwa haimaanishi kuwa malipo yamekamilika.
 
-#### Wiki ya ZecHub - marekebisho kwa nyaraka zilizopo
+Ili kupokea malipo, jaza fomu ya tamko la mchangiaji kwa kuweka jina lako na anwani ya faragha. Tazama [Saidia kujenga ZecHub](/contribute/help-build-zechub) ili kupata fomu.
 
-Wakati mwingine taarifa zetu katika nyaraka si sahihi kabisa. Hilo ni sawa. Ndiyo sababu tunazifanya kuwa za chanzo huria! Ukipata jambo linalohitaji kubadilishwa katika wiki-doc, tafadhali nenda kwenye kijachini cha nyaraka (kinachounganisha kwenye ukurasa wake wa GitHub) na upendekeze mabadiliko kupitia PR.
+## Makosa ya kawaida
 
-#### Wiki ya ZecHub - kiungo kilichovunjika kimerekebishwa
+- **Kuanza kabla ya kuuliza.** Eleza unachopanga kuandika kwenye [Discord](https://discord.gg/zcash) ili watu wawili wasifanye kazi kwenye ukurasa mmoja.
+- **Kunakili maelezo yanayobadilika.** Weka kiungo cha chanzo rasmi badala ya kunakili matoleo au kiasi.
+- **Kudhani kuwa PR iliyounganishwa imelipwa.** Angalia hali tatu zilizo hapo juu.
+- **Kupuuza mwongozo wa mtindo.** Wakaguzi watakuomba ufanye marekebisho.
 
-Ukigundua kuwa kiungo kimevunjika au jambo muhimu limeandikwa vibaya, tafadhali nenda kwenye kijachini cha nyaraka (kinachounganisha kwenye ukurasa wake wa GitHub) na upendekeze mabadiliko kupitia PR.
+## Kurasa zinazohusiana
 
-#### Jarida la habari - toleo jipya
-
-Tunatayarisha jarida la habari la kila wiki la mfumo ikolojia. Hii ni njia rahisi sana ya kushiriki! Jarida la habari hutumwa kila Ijumaa au Jumamosi. Ikiwa unataka kuandika jarida la habari, tuma ujumbe kwa @squirrel katika sehemu ya #zecweekly ya Discord ili kuwajulisha.
-
-Baada ya kufanya hivyo, unaweza kwenda kwenye [sehemu ya jarida la habari ya hazina hii](/newsletter/newsletterbasics.md) na kutuma ombi la kuvuta ili kuunda toleo jipya la jarida la habari. Tafadhali fuata muundo unaotumika katika [kiolezo](/newsletter/newslettertemplate.md) hiki.
-
-Baada ya kufanya hivi, @squirrel au (katika Discord) wataona kwamba toleo lako jipya la jarida la habari linapatikana, na watalikagua kisha kulinganisha kwenye hazina. Baada ya kuunganishwa, watachukua maudhui na kuyachapisha kupitia Substack.
-
-#### Jarida la habari - tafsiri
-
-Kwa sasa tuna matoleo katika Kihispania, Kireno na Kirusi. Matoleo yaliyotafsiriwa huchapishwa kwenye mitandao yao ya kijamii, na tunajitahidi kuyasambaza zaidi kupitia mtandao wa kijamii wa ZecHub.
-
-Ikiwa unataka kutafsiri jarida la habari katika lugha yako ya eneo, tujulishe ni chaneli gani ungeishiriki kutoka humo na lugha ambayo ungechapisha jarida la habari, ili tuweze kuratibu uchapishaji wake.
-
-#### Podikasti - kipindi kilichochapishwa kwenye mitandao ya kijamii ya ZecHub
-
-Je, una wazo la kipindi cha habari, podikasti, mazungumzo ya Twitter, au jambo lingine la video/sauti? Tuambie katika #video-content ya Discord na tutazungumza.
-
-Zawadi za aina hii ya maudhui ni kubwa zaidi kidogo, kwa hivyo pendekezo lingehitaji kutumwa kwa DAO ya ZecHub kabla ya kuidhinisha matumizi hayo.
-
-#### Machapisho bunifu ya mitandao ya kijamii
-
-Tunataka maudhui mapya yanayovutia kwa mitandao yetu ya kijamii. Video fupi, GIF, meme, na machapisho mengine bunifu yanakubaliwa yanapoendana na mwongozo wa mtindo wa [ZecHub](https://zechub.wiki/contribute/style-guide). Kiasi cha zawadi hufuata sera ya [kiasi cha zawadi](https://bounties.zechub.wiki/docs/bounty-amounts).
-
-Unaweza pia kubuni vijipicha vya jarida letu la habari na podikasti. Ikiwa una kipaji cha ubunifu, tutumie ujumbe katika #design kwenye Discord.
-
-#### Mawazo mengine? Tujulishe!
-
-Je, una pendekezo lingine? Tuambie katika #general kwenye Discord. Tunaweza kulijadili na kuona kama DAO ya ZecHub italiunga mkono.
-
-### Kukamilisha
-
-Tafadhali usisite kuanza kuchangia kwenye mojawapo ya itifaki zinazoheshimika zaidi katika sekta hii. Hii ni njia nzuri ya kushiriki katika Zcash. Ikiwa una maswali yoyote kuhusu kuchangia, tafadhali tujulishe kwenye [Discord](#join-the-conversation).
-
-Asante!
+- [Mwongozo wa mtindo](/contribute/style-guide): jinsi ya kuandika kwa ajili ya ZecHub
+- [Saidia kujenga ZecHub](/contribute/help-build-zechub): njia nyingine za kusaidia na fomu ya mchangiaji
+- [ZecHub DAO](/contribute/zechub-dao): jinsi maamuzi ya ufadhili yanavyofanywa
+- [Viungo vya jumuiya](/zcash-community/community-links): Discord, jukwaa na chaneli nyingine

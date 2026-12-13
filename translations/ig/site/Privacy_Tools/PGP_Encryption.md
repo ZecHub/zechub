@@ -1,79 +1,96 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/PGP_Encryption.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie ibe"/>
 </a>
 
-# Nzuzo Dị Mma Nke Ukwuu [Pretty Good Privacy] (PGP)
 
-Pretty Good Privacy (PGP) bụ ngwugwu sọftụwia kriptogafik nke na-enye nkwukọrịta echekwara n'elu ọwa na-enweghị nchekwa. PGP na-eji ngwakọta nke Nzobe ederede [encryption] na signature dijitalụ iji hụ na ọ bụ naanị onye e zubere izigara ozi nwere ike ịgụ ya, nakwa na onye zitere ozi bụ onye ọ na-ekwu na ọ bụ.
+# Pretty Good Privacy (PGP)
 
-## Ngwá ọrụ Dị
+Pretty Good Privacy (PGP) bụ ngwungwu sọftụwia cryptographic nke na-enye nkwurịta okwu echekwara site n'ọwa nkwurịta okwu na-echekwaghị. PGP na-eji ngwakọta nke Nzobe ederede [encryption] na signature dijitalụ eme ka ọ bụrụ naanị onye e zubere izigara ozi nwere ike ịgụ ya, nakwa na onye zitere ya bụ onye o kwuru na ya bụ.
 
-Enwere ọtụtụ ngwá ọrụ PGP dị iche iche, mana ụfọdụ n'ime ndị kacha ewu ewu gụnyere:
+> **Mara ihe ndị ọ na-enweghị ike ime.** PGP na-echekwa ederede dị n'ozi na faịlụ ọ bụla agbakwunyere na ya. Ọ naghị ezobe onye na-edegara onye, ma ọ bụ ahịrị isiokwu; ọ naghịkwa enye nzuzo na-aga n'ihu: onye ọ bụla nwetara igodo nzuzo gị n'ọdịnihu nwere ike ịgụ ozi ochie echekwara na diski. Maka mkparịta ụka ozugbo, lee [Ndị ozi nzuzo](/privacy-tools/secure-messengers).
 
-* **[GnuPG (GPG)](https://gnupg.org/)**: Ngwá ọrụ ahịrị iwu OpenPGP n'efu, nke mepere emepe. Họrọ ngwugwu ma ọ bụ ihu eserese dabara na sistemụ arụmọrụ gị.
-* **[Thunderbird](https://www.openpgp.org/software/thunderbird/)**: Onye ahịa email desktọọpụ n'efu, nke mepere emepe, nke nwere nkwado OpenPGP arụnyere kemgbe ụdị 78. Ọ dịghị mkpa Mailvelope iji mee Nzobe ederede email.
-* **[Mailvelope](https://mailvelope.com/)**: Mgbatị ihe nchọgharị mepere emepe nke na-agbakwunye OpenPGP na ọrụ webmail akwadoro, gụnyere Gmail. Ọ bụ ngwá ọrụ webmail, ọ bụghị mgbatị maka Thunderbird.
+## ngwá ọrụ [Tools]
+
+| Ngwá ọrụ | Sistemụ | Ihe ndị ọzọ |
+| --- | --- | --- |
+| [GnuPG](https://gnupg.org/) | Linux, macOS, Windows | Ngwa ntụaka mepere emepe na akwụghị ụgwọ. Na Windows ọ na-abịa na [Gpg4win](https://www.gpg4win.org/), na macOS ọ na-abịa na [GPG Suite](https://gpgtools.org/). |
+| [Thunderbird](https://www.thunderbird.net/) | Windows, macOS, Linux | E tinyela nkwado OpenPGP n'ime ya kemgbe ụdị 78, ya mere achọghị sọftụwia ọzọ. |
+| [Mailvelope](https://mailvelope.com/) | Chrome, Edge, Firefox | Ihe mgbakwunye ihe nchọgharị mepere emepe na akwụghị ụgwọ nke na-etinye PGP na ozi-e webụ dịka Gmail. |
+
+E depụtara nhọrọ ndị ọzọ na [openpgp.org/software](https://www.openpgp.org/software/).
 
 ![PGP Tools](/content-images/44984a75-800a-4f7a-94a5-88827e39b431-c66ef53a2b.webp)
 
-## Otu Esi Emepụta Igodo
+## Mepụta igodo gị
 
-Iji PGP, ị ga-emepụta otu ụzọ igodo: Nke a bụ otu esi emepụta igodo PGP:
+PGP na-eji ụzọ igodo abụọ arụ ọrụ: **igodo ọha** ị na-ekekọrịta, na **igodo nzuzo** ị na-edobe na nzuzo.
 
-1. Mepee sọftụwia PGP gị.
-2. Pịa bọtịnụ “Mepụta Igodo”.
-3. Tinye aha na adreesị email gị.
-4. Họrọ ogologo igodo. Ka ogologo igodo si dị ogologo, ka igodo gị ga-adị nchebe karị.
-5. Pịa bọtịnụ “Mepụta”.
+<PointList>
 
-A ga-emepụta ụzọ igodo PGP gị.
+<PointItem n="1" title="Open your PGP software">
+
+Jiri otu n'ime ngwá ọrụ ndị dị n'elu.
+
+</PointItem>
+
+<PointItem n="2" title="Create a new key">
+
+Pịa **Generate Key** ma tinye aha gị na adreesị ozi-e gị.
+
+</PointItem>
+
+<PointItem n="3" title="Choose the key type">
+
+Nabata nhọrọ ndabara ọgbara ọhụrụ (Curve25519) ma ọ bụrụ na sọftụwia gị na-enye ya. Ọ bụrụ na ịhọrọ RSA, jiri opekata mpe bits 3072; 4096 bụ nke a na-ejikarị. Igodo dị ogologo na-adị ike karịa, ma ọ bụ naanị ruo n'ókè ahụ.
+
+</PointItem>
+
+<PointItem n="4" title="Protect it with a passphrase">
+
+Pịa **Generate**. Okwuntughe ogologo ị họpụtara na-echekwa igodo nzuzo gị dị na diski, ya mere mee ka ọ dị ogologo ma bụrụ nke pụrụ iche.
+
+</PointItem>
+
+</PointList>
 
 ![Generate Keys](/content-images/15721ce1-0a77-4ebe-87f4-33e1455f2a40-7699b1771d.webp)
 
-## Otu Esi Eji PGP Maka Email
+## Jiri PGP maka ozi-e
 
-Ozugbo i mepụtara ụzọ igodo PGP, ị nwere ike iji ya zoo ma kpọghee email. Iji zoo email, ị ga-amarịrị igodo ọha nke onye nnata. Ị nwere ike iji ngwá ọrụ PGP gị zoo email ahụ site n'iji igodo ọha nke onye nnata.
-
-Email ezoro ezo agaghị ekwe omume ka onye ọ bụla na-enweghị igodo nzuzo nke onye nnata gụọ. Iji kpọghee email ahụ, onye nnata nwere ike iji igodo nzuzo ya kpọghee email ahụ.
+Iji degara mmadụ ozi, ị ga-achọ **igodo ọha** ya. Ngwá ọrụ PGP gị na-eji ya echekwa ozi ahụ, ihe si na ya apụta agaghịkwa aghọta onye ọ bụla na-enweghị **igodo nzuzo** onye e zubere izigara ya. Onye natara ozi ahụ na-eji igodo nzuzo nke ya wepụta ya.
 
 ![PGP Email](/content-images/dafb761d-f399-40c9-9323-526ba3bd0bc4-98503ad98b.webp)
 
-## Omume Kachasị Mma
+### Chekwaa ozi-e
 
-Ndị a bụ ụfọdụ omume kacha mma maka iji PGP:
+1. Mepee sọftụwia PGP gị na ozi-e ịchọrọ ichekwa.
+2. Họrọ igodo ọha onye e zubere izigara ozi ahụ.
+3. Pịa **Encrypt**.
 
-* Debe igodo nzuzo gị n'enweghị nsogbu. Igodo nzuzo bụ akụkụ kachasị mkpa nke ụzọ igodo PGP gị. Ọ bụrụ na mmadụ enweta igodo nzuzo gị, ọ nwere ike kpọghee ozi ọ bụla e zoro site n'iji igodo ọha gị.
+![Encrypt Email](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
+
+![Encryption Flow](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
+
+### Wepụ nchedo na ozi-e
+
+1. Mepee sọftụwia PGP gị na ozi-e e chekwara.
+2. Pịa **Decrypt**.
+3. Tinye okwuntughe ogologo gị. Igodo nzuzo gị na-anọgide n'ime ebe ị na-echekwa igodo; ị naghị etinye ya ebe ọ bụla.
+
+![Decrypt Email](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
+
+## Omume kacha mma
+
+- **Debe igodo nzuzo gị n'ebe nchekwa.** Ọ bụ akụkụ kacha mkpa n'ime ụzọ igodo abụọ ahụ. Onye ọ bụla nwetara ya nwere ike ịgụ ozi niile e ji igodo ọha gị chekwaa.
+- **Jiri okwuntughe ogologo siri ike chebe ya.** Okwuntughe ogologo ahụ na-egbochi onye depụtaghachiri faịlụ igodo gị iji ya.
+- **Kekọrịta ndị ị tụkwasịrị obi igodo ọha gị**, ozugbo ma ọ bụ site na sava igodo PGP, ma tupu i jiri ya, jiri ọwa nkwurịta okwu ọzọ nyochaa akara mkpisiaka ya na onye nwe ya.
+- **Mepụta asambodo kagbuo igodo** mgbe ị na-emepụta igodo ahụ ma chekwaa ya na-anọghị na ịntanetị, ka i nwee ike ịkwụsị iji igodo ahụ ma ọ bụrụ na ọ furu efu ma ọ bụ zuru.
+- **Na-emelite sọftụwia gị mgbe niile.** Mmelite na-edozi mmejọ na nsogbu nchekwa.
 
 ![Best Practices 1](/content-images/39a6fae4-a9a1-4061-a97c-4a9b975f6383-eced005c8b.webp)
 
 ![Best Practices 2](/content-images/6c15d6bb-556b-4ff5-b647-3363c8cbb8fd-50ca49a070.webp)
 
-* Soro ndị ị tụkwasịrị obi kesaa igodo ọha gị. Ị nwere ike kesaa igodo ọha gị site n'izigara ha ya ozugbo, ma ọ bụ site n'ibugo ya na sava igodo PGP.
-* Jiri okwuntughe siri ike maka mgbanaka igodo PGP gị. Mgbanaka igodo PGP gị bụ faịlụ na-echekwa igodo PGP gị. Ọ dị mkpa iji okwuntughe siri ike chebe faịlụ a.
-* Debe sọftụwia PGP gị ka ọ bụrụ nke emelitere. A na-emelite sọftụwia PGP mgbe niile iji dozie njehie ma melite nchekwa. Ọ dị mkpa idobe sọftụwia gị ka ọ bụrụ nke emelitere iji hụ na ị na-eji atụmatụ nchekwa kachasị ọhụrụ.
+## Ebe PGP pụtara na Zcash
 
-## Otu Esi Zoo Email Site na PGP
-
-* Mepee sọftụwia PGP gị.
-* Mepee email ịchọrọ izo.
-* Pịa bọtịnụ “Zoo”.
-* Tinye igodo ọha nke onye nnata.
-* Pịa bọtịnụ “Zoo”.
-* A ga-ezo email ahụ.
-
-![Encrypt Email](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
-
----
-
-![Encryption Flow](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
-
-## Otu Esi Kpọghee Email Site na PGP
-
-* Mepee sọftụwia PGP gị.
-* Mepee email ezoro ezo.
-* Pịa bọtịnụ “Kpọghee”.
-* Tinye igodo nzuzo gị.
-* Pịa bọtịnụ “Kpọghee”.
-* A ga-akpọghe email ahụ.
-
-![Decrypt Email](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
+A na-ejikwa PGP bịanye aka na mwepụta sọftụwia ụfọdụ Zcash. [Ntuziaka maka nyochaa](/guides/verifying-zcash-releases) na-egosi otu esi enyocha signature GPG tupu i mee ka ihe ebudatara rụọ ọrụ.

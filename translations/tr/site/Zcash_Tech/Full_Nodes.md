@@ -4,144 +4,84 @@
 
 # Tam Düğümler
 
-## Özet
+Tam düğüm, Zcash blokzincirinin eksiksiz bir kopyasını tutar ve her yeni blok ile işlemi konsensüs kurallarına göre doğrular. Kendi düğümünüzü çalıştırdığınızda, başka birinin sunucusuna güvenmek yerine Zincir’i kendiniz doğrularsınız.
 
-- Tam bir düğüm, Zcash blokzincirinin eksiksiz bir kopyasını tutar ve her yeni bloğu ve işlemi konsensüs kurallarına göre denetler.
-- Zebra (`zebrad`), bugün kurmanız gereken düğümdür. Zakura, Zebra'ten çatallanmış ikinci bir uygulamadır.
-- zcashd kullanımdan kaldırılmıştır. Destek Sonu durdurması 18 Temmuz 2026'da 3417100 blok yüksekliğinde gerçekleşti ve bu düğümler artık başlatılamıyor.
-- Düğüm ve cüzdan artık ayrı programlardır. [Zallet](https://github.com/zcash/zallet) bir düğüme bağlanarak çalışır ve anahtarları tutar.
-- Kendi düğümünüzü çalıştırmak, bağımsız doğrulama yapmanızı sağlar ve başkasının sunucusuna güvenme gereksinimini ortadan kaldırır.
+## Genel bakış
 
-## Temel Açıklama
+<FaqGlance items='[{"label":"Zebra · Önerilen","text":"Zcash Foundation, Rust ile yazılmıştır. Bağımsız uygulama. Cüzdan ayrıdır (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · Alternatif","text":"Valar Group ve Project Tachyon tarafından. Zebra'in konsensüs uyumlu çatallaması; cüzdan ayrıdır.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · Kullanımdan kaldırıldı","text":"Electric Coin Company. Cüzdanı yerleşik olan özgün uygulama. 18 Temmuz 2026'da durduruldu.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
 
-Tam düğüm, bir kripto para biriminin blokzincirinin eksiksiz bir kopyasını çalıştıran ve protokolün özelliklerine erişmenizi sağlayan yazılımdır.
+> **Hangisini kullanmalı:** Bugün Zebra (`zebrad`) yükleyin. zcashd artık yok: Destek Sonu durdurması 18 Temmuz 2026'da 3417100 blok yüksekliğinde gerçekleşti ve bu düğümler artık başlatılamıyor. Düğüm ile cüzdan artık ayrı programlardır; Zallet bir düğüme bağlanır ve anahtarları tutar.
 
-Başlangıç bloğundan bu yana gerçekleşmiş tüm işlemlerin eksiksiz kaydını tutar; bu nedenle blokzincire eklenen yeni işlem ve blokların geçerliliğini doğrulayabilir.
+## Eşitleme ve gereksinimler
 
-## Düğüm Uygulamaları
+| | Zebra | Zakura |
+|---|---|---|
+| **En son sürüm** | 7.0.0 (30 Oct 2026) | 1.8.3 (5 Nov 2026) |
+| **İlk eşitleme** | Başlangıçtan itibaren, Zakura'in kendi karşılaştırmasına göre yaklaşık 20 saat | Zakura'e göre yaklaşık 5 kat daha hızlı |
+| **Hızlı başlangıç** | Yok | Zincir anlık görüntüleri: arşiv yaklaşık 37 dakikada, budanmış sürüm 2 dakikadan kısa sürede |
+| **Disk (mainnet)** | Yaklaşık 300 GB ve artıyor | Budanmış bir anlık görüntüyle yaklaşık 11 GB |
+| **Donanım** | 4 çekirdek, 16 GB RAM önerilir (en az 2 çekirdek, 4 GB) | [indirme kılavuzuna](https://zakura.com/download/) bakın |
+| **Portlar** | 8233 mainnet, 18233 testnet | Aynı protokol portları |
+| **Daha fazla bilgi** | [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) | [Zakura Düğümü](/zcash-tech/zakura-node) |
+
+Zakura için eşitleme hızları ve anlık görüntü süreleri, bağımsız test sonuçları değil, projenin kendi verileridir.
+
+> **NU7 yükseltmesi:** NU7 mainnet'te 6 Kasım 2026'da 3,543,405 blok yüksekliğinde etkinleştirildi ve Zebra 7.0.0 bunu destekliyor. Mainnet düğümlerinin konsensüs Zinciri’ni izleyebilmesi için NU7'i destekleyen bir sürümü çalıştırması gerekir. Zebra 7 ayrıca ilk başlatmada veritabanını yeniden eşitleme yapmadan v28 biçiminden v29'a taşır; ancak Zebra 6.x v29'u okuyamaz, bu nedenle önceki sürüme dönmek tam eşitleme gerektirir. Yükseltmeden önce `state/v28` dizininin yedeğini alın. Güncel sürüm için [Zebra sürümlerine](https://github.com/ZcashFoundation/zebra/releases) bakın.
+
+## Tam düğüm ne yapar?
+
+Tam düğüm, bir blokzincirin eksiksiz kopyasını çalıştırır ve protokolün özelliklerine erişmenizi sağlar. Başlangıçtan beri gerçekleşen her işlemin eksiksiz kaydını tutar; böylece eklenen yeni işlemlerin ve blokların geçerliliğini doğrulayabilir.
+
+## Uygulamalar
 
 ### Zebra
 
-Zebra, Zcash Foundation tarafından oluşturulan ve Rust ile yazılmış, Zcash protokolünün bağımsız ve üretime hazır bir tam düğüm uygulamasıdır. zcashd kullanımdan kaldırıldığı için yeni kurulumlarda önerilen tam düğüm Zebra (`zebrad`) uygulamasıdır.
+Zebra, Zcash Foundation tarafından oluşturulmuş, bağımsız ve üretime hazır bir tam düğümdür; Rust ile yazılmıştır. Blokları ve işlemleri doğrular, eşler arası ağa katılır ve uygulamalar için RPC arayüzü sunar.
 
-Zebra blokları ve işlemleri doğrular, eşler arası ağa katılır ve uygulamalar için bir RPC arayüzü sunar. Cüzdan artık ayrı bir bileşendir: [Zallet](https://github.com/zcash/zallet) bir Zebra düğümüne bağlanarak çalışır ve anahtarları ve bakiyeleri yönetir. Bu, düğümü ve cüzdanı tek bir süreçte bir araya getiren zcashd uygulamasının yerini alır.
+Cüzdan ayrı bir bileşendir: [Zallet](https://github.com/zcash/zallet), bir Zebra düğümüne bağlanarak anahtarları ve bakiyeleri yönetir. Bu, düğüm ile cüzdanı tek bir süreçte bir araya getiren zcashd'in yerini alır.
 
-Korumalı hafif cüzdanlara hizmet vermek için düğüm, yerleşik [lightwalletd](https://github.com/zcash/lightwalletd) veya daha yeni [Zaino](https://zechub.wiki/zcash-tech/zaino) dizinleyicilerinden biriyle birlikte çalışır.
+Korumalı hafif cüzdanlara hizmet vermek için düğüm, bir indeksleyiciyle birlikte çalışır: yerleşik [lightwalletd](https://github.com/zcash/lightwalletd) veya daha yeni olan [Zaino](/zcash-tech/zaino).
 
-Kurulum talimatları için Zebra kitabını mutlaka okuyun ve destek almak için Ar-Ge Discord sunucusuna katılın.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[Zebra Kitabı](https://zebra.zfnd.org)
-
-Kurulum adımları, yapılandırma ve donanım gereksinimleri için [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) sayfasına bakın.
+- [GitHub](https://github.com/ZcashFoundation/zebra/)
+- Kurulum talimatları için [Zebra Kitabı](https://zebra.zfnd.org)
+- [Zebra Tam Düğüm](/zcash-tech/zebra-full-node): yükleme adımları, yapılandırma ve donanım gereksinimleri
 
 ### Zakura
 
-Zakura, Zebra'ten çatallanmış ve Valar Group ile Project Tachyon tarafından birlikte geliştirilen, konsensüsle uyumlu ikinci bir tam düğümdür. Aynı protokol kurallarına uyar; daha hızlı eşitleme, blok budama ve bir zcashd RPC uyumluluk katmanı ekler. [Zakura Düğüm](/zcash-tech/zakura-node) sayfasına bakın.
+Zakura, Zebra'den çatallanmış ve Project Tachyon ile birlikte Valar Group tarafından geliştirilen, konsensüs uyumlu ikinci bir tam düğümdür. Aynı protokol kurallarını izler; daha hızlı eşitleme, blok budama ve zcashd RPC uyumluluk katmanı sunar. [Zakura Düğümü](/zcash-tech/zakura-node) sayfasına bakın.
 
 ### zcashd (kullanımdan kaldırıldı)
 
-> **Not:** zcashd kullanımdan kaldırılmıştır. Electric Coin Company [kullanımdan kaldırıldığını duyurdu](https://z.cash/support/zcashd-deprecation/) ve otomatik Destek Sonu durdurması 18 Temmuz 2026'da 3417100 blok yüksekliğinde gerçekleşti. Değiştirilmemiş tüm zcashd 6.20.0 düğümleri bu blok yüksekliğinde kapandı ve yeniden başlatılamıyor; yazılım NU6.3 sürümünü desteklemiyor. Zebra kullanın. Bir zcashd `wallet.dat` kullanıyorsanız [Migration Guide: zcashd to zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet) kılavuzunu izleyin.
+> **zcashd kullanımdan kaldırıldı.** Electric Coin Company [kullanımdan kaldırılacağını duyurdu](https://z.cash/support/zcashd-deprecation/). Otomatik Destek Sonu durdurması 18 Temmuz 2026'da 3417100 blok yüksekliğinde gerçekleşti: değiştirilmemiş her zcashd 6.20.0 düğümü bu yükseklikte kapandı ve yeniden başlatmayı reddediyor; yazılım NU6.3'ü desteklemiyor. Zebra kullanın. Elinizde bir zcashd `wallet.dat` varsa [Taşıma Kılavuzu'nu izleyin: zcashd'dan zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)'a.
 
-zcashd, Zcash için geliştirilen ve bakımı Electric Coin Company tarafından yapılan ilk Tam Düğüm uygulamasıydı. Aşağıdaki derleme talimatları, başvuru amacıyla ve zcashd uygulamasından geçiş yapan operatörler için korunmuştur.
+zcashd, Zcash için geliştirilen ve Electric Coin Company tarafından sürdürülen özgün tam düğümdü; işlevlerini uygulamalara RPC arayüzü aracılığıyla sunuyordu. [lightwalletd](https://github.com/zcash/lightwalletd), geliştiricilerin düğümle doğrudan iletişim kurmadan mobil cihazlara uygun korumalı hafif cüzdanlar sunabilmesi için tam düğüm üzerine kurulan bir uygulama örneğidir. Başvuru kaynağı: [zcashd kitabı](https://zcash.github.io/zcash/).
 
-zcashd, RPC arayüzü üzerinden bir API kümesi sunar. Bu API'ler, harici uygulamaların düğümle etkileşim kurmasını sağlayan işlevler sağlar.
+## Kendi düğümünüzü neden çalıştırmalısınız?
 
-[lightwalletd](https://github.com/zcash/lightwalletd), geliştiricilerin zcashd ile doğrudan etkileşim kurmadan mobil cihazlara uygun korumalı hafif cüzdanlar oluşturup bakımını yapmalarını sağlamak için tam düğüm kullanan bir uygulama örneğidir.
+- **Ağ sağlığı.** Her düğüm merkeziyetsizliği destekler, düşmanca denetimin önlenmesine yardımcı olur ve ağı bazı kesinti türlerine karşı dirençli tutar. DNS yönlendiricileri, işlemlerin yayılabilmesi için güvenilir düğümlerin listesini sunar.
+- **Bağımsız doğrulama.** Her işlemi ve bloğu kendiniz doğrular, böylece üçüncü taraf bir hizmetin sizin yerinize doğrulama yapmasını kullanmanın doğurabileceği bazı gizlilik risklerinden kaçınırsınız.
+- **Özel bağlantılar.** Kendi düğümünüz ağa [Tor](https://zcash.github.io/zcash/user/tor.html) üzerinden bağlanabilir; diğer kullanıcılar da .onion adresi üzerinden düğümünüze özel olarak erişebilir.
+- **Madencilik.** Madencilerin `getblocktemplate` ve `getmininginfo` gibi madencilik RPC'leri için tam düğüme ihtiyacı vardır. [Madencilik Kılavuzu'na](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) veya Community Forum'daki [Zcash Madencileri](https://forum.zcashcommunity.com/c/mining/13) sayfasına bakın.
+- **Ağ verileri.** Örnek platformlar: [Zcash Blok Gezgini](https://mainnet.zcashexplorer.app) ve [Coin Metrics](https://docs.coinmetrics.io/info/assets/zec). Testler çalıştırarak, iyileştirmeler önererek ve ölçümler sağlayarak da yardımcı olabilirsiniz.
 
-[Desteklenen RPC komutlarının tam listesi](https://zcash.github.io/rpc/)
+## Sık yapılan hatalar
 
-[zcashd kitabı](https://zcash.github.io/zcash/)
+- zcashd'i derlemek veya yüklemek ve çalışır durumda bir düğüm beklemek. zcashd kullanımdan kaldırıldığı blok yüksekliğinde durduruldu ve yeniden başlatılamaz.
+- Bir düğüm çalıştırıp mobil cüzdanınızın artık onu kullandığını varsaymak. Kendi düğümünüze yönlendirene kadar hafif cüzdan, yapılandırıldığı sunucuyla iletişim kurmayı sürdürür. [Hafif Cüzdan Düğümleri](/zcash-tech/lightwallet-nodes) sayfasına bakın.
+- Yalnızca `zebrad` çalıştırıp hafif cüzdanların bağlanmasını beklemek. Düğümün yanında lightwalletd veya [Zaino](/zcash-tech/zaino) biçiminde bir indeksleyici çalışmalıdır.
+- Düğümde cüzdan RPC'lerini aramak. Anahtarlar ve bakiyeler Zallet'e taşındı.
 
-#### Düğümü başlatma (Linux)
-
-- Bağımlılıkları yükleyin
-
-      sudo apt update
-
-      sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- En son sürümü klonlayın, sürümü seçin, kurulumu yapın ve derleyin:
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- Blokzinciri eşitleyin (birkaç saat sürebilir)
-
-    Düğümü başlatmak için şu komutu çalıştırın:
-
-      ./src/zcashd
-
-- Özel anahtarlar ~/.zcash/wallet.dat dosyasında saklanır
-
-[Raspberry Pi'de zcashd için kılavuz](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## Uygulamadaki Etkileri
-
-### Ağ
-
-Tam bir düğüm çalıştırarak merkeziyetsizliği destekler ve zcash ağını güçlendirmeye yardımcı olursunuz.
-
-Bu, düşmanca denetimi önlemeye ve ağı bazı kesinti türlerine karşı dayanıklı tutmaya yardımcı olur.
-
-DNS tohum sunucuları, yerleşik bir sunucu aracılığıyla diğer güvenilir düğümlerin listesini sunar. Bu, işlemlerin ağ genelinde yayılmasını sağlar. Zcash Foundation'in tohum sunucuları, Rust ile yazılmış ve CoreDNS tabanlı dnsseeder uygulamasının yerini almış bir DNS tohum sunucusu olan [Zeeder](https://github.com/ZcashFoundation/zeeder) uygulamasını çalıştırır. Görüntüleri `zfnd/zeeder` olarak yayımlanır; eski `zfnd/dnsseeder` adı kullanımdan kaldırılmaktadır.
-
-### Ağ İstatistikleri
-
-Zcash ağı verilerine erişim sağlayan platform örnekleri:
-
-[Zcash Blok Gezgini](https://mainnet.zcashexplorer.app)
-
-[Coin Metrics ağ verileri](https://docs.coinmetrics.io/network-data/network-data-overview) — ölçüm belgeleri ve güncel varlık kapsamına ilişkin bağlantılar.
-
-Testler çalıştırarak veya yeni iyileştirmeler önerip ölçüm verileri sağlayarak ağın geliştirilmesine de katkıda bulunabilirsiniz.
-
-### Madencilik
-
-Madencilerin, getblocktemplate ve getmininginfo gibi madencilikle ilgili tüm RPC'lere erişmek için tam düğümlere ihtiyacı vardır.
-
-zcashd, coinbase işleminin korumalı havuza yönlendirilerek madencilik yapılmasını da sağlar. Madenciler ve madencilik havuzları, korumalı ZEC bir z-adresinde varsayılan olarak biriktirmek için doğrudan bu adrese madencilik yapabilir.
-
-[Madencilik Kılavuzu](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html)'nu okuyun veya [Zcash Madencileri](https://forum.zcashcommunity.com/c/mining/13) için Topluluk Forumu sayfasına katılın.
-
-### Gizlilik
-
-Tam bir düğüm çalıştırmak, Zcash ağındaki tüm işlemleri ve blokları bağımsız olarak doğrulamanızı sağlar.
-
-Tam bir düğüm çalıştırmak, işlemleri sizin adınıza doğrulamak için üçüncü taraf hizmetlerini kullanmanın getirdiği bazı gizlilik risklerini önler.
-
-Kendi düğümünüzü kullanmanız, ağa [Tor](https://zcash.github.io/zcash/user/tor.html) üzerinden bağlanmanıza da olanak tanır.
-Bunun ek bir avantajı, diğer kullanıcıların düğümünüze özel olarak .onion adresiniz üzerinden bağlanabilmesidir.
-
-## Sık Yapılan Hatalar
-
-- Yukarıdaki talimatları izleyerek zcashd derlemek ve çalışan bir düğüm elde edeceğinizi sanmak. Bu ikili dosyalar kullanımdan kaldırılma blok yüksekliğinde durur.
-- Bir düğüm çalıştırıp mobil cüzdanınızın artık bu düğümü kullandığını varsaymak. Hafif bir cüzdan, kendi düğümünüzü kullanacak şekilde ayarlayana kadar yapılandırıldığı sunucuyla iletişim kurmaya devam eder. [Hafif Cüzdan Düğümleri](/zcash-tech/lightwallet-nodes) sayfasına bakın.
-- Yalnızca `zebrad` çalıştırıp hafif cüzdanların bağlanmasını beklemek. Düğümün yanında, lightwalletd veya [Zaino](/zcash-tech/zaino) dizinleyicilerinden biri çalışmalıdır.
-- Düğümde cüzdan RPC'lerini aramak. Anahtarlar ve bakiyeler Zallet uygulamasına taşındı.
-
-## İlgili Sayfalar
+## İlgili sayfalar
 
 - [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) - önerilen düğümü yükleme, yapılandırma ve çalıştırma
-- [Zakura Düğüm](/zcash-tech/zakura-node) - Zebra'ten çatallanmış ikinci düğüm uygulaması
+- [Zakura Düğümü](/zcash-tech/zakura-node) - Zebra'den çatallanmış ikinci düğüm uygulaması
 - [Hafif Cüzdan Düğümleri](/zcash-tech/lightwallet-nodes) - hafif cüzdanların sorguladığı sunucular
-- [Zaino](/zcash-tech/zaino) - hafif cüzdanlara hizmet veren Rust dizinleyicisi
-- [Zinder](/zcash-tech/zinder) - Zcash Foundation'in Zebra ve Zakura için alfa dizinleyicisi
-- [NixOS'ta Zcash Hizmetlerini Çalıştırma](/guides/zcash-nixos) - zcash.nix ile korumalı alana alınmış NixOS hizmetleri olarak Zebra, Zakura ve dizinleyiciler
-- [Zcash Cüzdan Eşitleme](/zcash-tech/zcash-wallet-syncing) - eşitlemenin neden bu şekilde çalıştığı
+- [Zaino](/zcash-tech/zaino) - hafif cüzdanlara hizmet veren Rust indeksleyicisi
+- [Zinder](/zcash-tech/zinder) - Zcash Foundation'in Zebra ve Zakura için alfa indeksleyicisi
+- [NixOS'ta Zcash Hizmetlerini Çalıştırma](/guides/zcash-nixos) - Zebra, Zakura ve indeksleyicileri zcash.nix ile yalıtılmış NixOS hizmetleri olarak çalıştırma
+- [Zcash Cüzdan Eşitlemesi](/zcash-tech/zcash-wallet-syncing) - eşitlemenin neden bu şekilde çalıştığı
 
-## Daha Fazla Bilgi
+## Daha fazla bilgi
 
-[Destek Belgeleri](https://zcash.readthedocs.io/en/latest/) sayfasını okuyun.
-
-[Discord Sunucumuza](https://discord.gg/zcash) katılın veya [X](https://X.com/ZecHub) üzerinden bize ulaşın.
+- [Destek belgeleri](https://zcash.readthedocs.io/en/latest/)
+- [Discord sunucusu](https://discord.gg/zcash) veya [X](https://X.com/ZecHub) üzerinden bize ulaşın

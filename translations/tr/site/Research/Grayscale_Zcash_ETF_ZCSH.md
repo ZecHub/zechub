@@ -4,7 +4,7 @@
 
 Bu ayrım, ZCSH hakkında en çok yanlış anlaşılan konudur ve bu sayfa da buradan başlıyor. Fon, 25 Ağustos 2026’da NYSE Arca’te *The Zcash ETF* adıyla işlem görmeye başladı; bu, ABD’deki ilk spot Zcash borsada işlem gören üründü ve fon artık var olan en büyük ZEC sahiplerinden biri.
 
-![Grayscale Zcash ETF'si şöyle çalışır: yatırımcılar bir aracı kurum üzerinden ZCSH hissesi alarak yalnızca fiyat hareketlerine maruz kalır; trust, ZEC'yi Coinbase Custody'de şeffaf cüzdanlarda tutar. Yetkili Katılımcılar nakit karşılığında 10,000 hisselik sepetler oluşturup geri alır. Sponsor ücreti trust'ın ZEC varlıklarından ödenir; bu nedenle hisse başına düşen ZEC zamanla azalır.](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## Aynı fon, üç aşama
 

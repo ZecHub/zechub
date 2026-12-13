@@ -85,13 +85,13 @@ Jeder Miner sendet dem Pool kleine Anteile abgeschlossener Arbeit, sogenannte Sh
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool-Logo" width="200" height="100"/>
 </a>
 
-- Website: [Antpool](https://v3.antpool.com/home)
+- Website: [AntPool](https://v3.antpool.com/home)
 - Private Payouts: Nein
 - Pool-Typ: Pay Per Share
 - Pool-Gebühr: 3%
@@ -161,6 +161,16 @@ Jeder Miner sendet dem Pool kleine Anteile abgeschlossener Arbeit, sogenannte Sh
 - Pool-Typ: Pay Per Last N Shares (PPLNS)
 - Pool-Gebühr: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Website: [MineZec](https://minezec.org/)
+- Private Auszahlungen: Listet Pools mit Unterstützung für Shielded-Auszahlungen, Unified Addresses (u1) und Shielded-Coinbase-Prämien
+- Pool-Typ: Mining-Pool-Verzeichnis / unabhängige Bildungsressource
+- Pool-Gebühr: 0 %–3 %
 
 ---
 

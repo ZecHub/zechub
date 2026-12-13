@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Accept Payments as a Merchant with Zcash
+# Gba Ìsanwó Gẹ́gẹ́ bí Oníṣòwò pẹ̀lú Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Olùbẹ̀rẹ̀ - ìṣẹ́jú 5
-</span>
+<span>Olùbẹ̀rẹ̀ - ìṣẹ́jú 5</span>
 
-## TL;DR
+Gba ZEC ní ilé ìtajà rẹ láì ṣe àfihàn owó tí o ń wọlé, àwọn ohun tí àwọn oníbàárà rẹ rà, tàbí ìtàn àwọn àṣẹ rẹ. Lórí blockchain Gbangba, ẹnikẹ́ni lè ka gbogbo nǹkan mẹ́tẹ̀ẹ̀ta. Ìṣípò Owó Tí a dáàbò bò Zcash payment kì í ṣí ẹni tó sanwó, ẹni tó gbà á tàbí iye tí wọ́n san payá, nítorí náà ìwé owó rẹ ṣì jẹ́ tìrẹ.
 
-- Gba awọn sisanwo nipa lilo adirẹsi ti a daabobo
-- Yẹra fún fífi ìṣípayá ìtajà oníbàárà hàn
-- Lo àwọn àkọsílẹ̀ tàbí àwọn ètò ìpamọ́ fún títẹ̀lé àṣẹ
-- Jẹ́ kí owó tí ń wọlé fún iṣẹ́ ní ìkọ̀kọ̀
+Ìtọ́sọ́nà yìí wà fún àwọn ilé ìtajà lórí ayélujára, àwọn olùpèsè iṣẹ́ àti àwọn ilé-iṣẹ́ kéékèèké tí wọ́n fẹ́ gba owó crypto láì fi iṣẹ́ wọn hàn fún gbogbo ènìyàn.
 
-<br/>
+## Ìdí tí ìsanwó Tí a dáàbò bò fi bá àwọn oníṣòwò mu
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Who is this for?
+Àwọn blockchain gbangba sọ gbogbo títà di ìsọfúnni gbangba. Ẹnikẹ́ni tó bá mọ Àdírẹ́sì Kírípítò ìsanwó rẹ lè tọpinpin owó tí o ń wọlé, àwọn ọjọ́ tí o máa ń ṣiṣẹ́ jù àti àwọn oníbàárà tó máa ń padà wá, ó sì lè so ohun tí oníbàárà rà pọ̀ mọ́ ìtàn Àpò Owó rẹ tó kù.
 
-- Awọn oniṣowo ori ayelujara
-- Àwọn olùpèsè iṣẹ́
-- Àwọn ilé-iṣẹ́ kékeré
-- Awọn ile itaja ti o ni ore-crypto
+Àwọn Ìṣípò Owó Tí a dáàbò bò Zcash payments ń ṣàmìpamọ́ olùránṣẹ́, olùgbà àti iye owó náà. Àwọn oníbàárà ń pa àwọn ohun tí wọ́n rà mọ́, àwọn olùdíje rẹ kò sì lè ka owó tí o ń wọlé láti inú chain.
 
-<br/>
+## Ohun Tí O Nílò
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> The Problem
+- Àpò Owó tó ń ṣe àtìlẹ́yìn fún àwọn Ìṣípò Owó Tí a dáàbò bò Zcash àti àwọn Àdírẹ́sì Kírípítò ìṣọ̀kan. Wo [ìwé Àwọn Àpò Owó](/wallets).
+- Ọ̀nà láti fi àlàyé ìsanwó hàn: ọ̀nà àfọwọ́ṣe fún àwọn àṣẹ díẹ̀, tàbí ẹ̀rọ ìṣiṣẹ́ ìsanwó fún ilé ìtajà tó ń ṣiṣẹ́ púpọ̀.
+- Ọ̀nà rírọrùn láti so ìsanwó kọ̀ọ̀kan pọ̀ mọ́ àṣẹ kan.
 
-Awọn isanwo crypto ibile fihan:
-- Ìwà ríra àwọn oníbàárà
-- Owó tí oníṣòwò ń gbà
-- Ìtàn ìṣòwò náà
+## Bí O Ṣe Lè Gba Ìsanwó
 
-Èyí yóò mú kí:
-- Pípàdánù ìpamọ́ oníbàárà
-- Àwọn ìjáde ọgbọ́n ìdíje tí wọ́n ń jò
-- Ìmọ́lẹ̀ ìṣúná owó tí o lè má fẹ́
+### Ìgbésẹ̀ 1: Yan ọ̀nà ìsanwó rẹ
 
-<br/>
+Fún àwọn àṣẹ díẹ̀ lọ́sọ̀ọ̀sẹ̀, Àpò Owó kan ti tó. Fún ilé ìtajà lórí ayélujára, lo ẹ̀rọ ìṣiṣẹ́ tó ṣẹ̀dá ìwé ìsanwó, tó sì ṣàyẹ̀wò ìsanwó náà fún ọ. Pílágìnnì [BTCPay Server Zcash](/guides/btcpayserver-zcash-plugin) àti àwọn [ẹ̀rọ ìṣiṣẹ́ ìsanwó](/payment-processors) tó wà nínú wiki náà, gbogbo wọn ń ṣe àtìlẹ́yìn fún àwọn ìsanwó Tí a dáàbò bò.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Why Zcash?
+### Ìgbésẹ̀ 2: Ṣẹ̀dá Àdírẹ́sì gbigba Tí a dáàbò bò
 
-Zcash n ṣiṣẹ:
-- Awọn isanwo alabara ikọkọ
-- Ìtẹ̀lé owó ìpamọ́
-- Idaabobo iṣẹ iṣowo
+Ṣẹ̀dá Àdírẹ́sì Kírípítò ìṣọ̀kan tó ní olùgbà Tí a dáàbò bò, kí o sì pa á mọ́ kúrò lọ́dọ̀ àwọn Àdírẹ́sì Gbangba. Tí Àpò Owó rẹ bá lè ṣẹ̀dá Àdírẹ́sì tuntun fún àṣẹ kọ̀ọ̀kan, lo èyí. Nígbà náà, àṣẹ kọ̀ọ̀kan yóò ní Àdírẹ́sì tirẹ̀, o sì lè mọ ìyàtọ̀ láàárín àwọn ìsanwó láì lo àwọn irinṣẹ́ àfikún.
 
+### Ìgbésẹ̀ 3: Ṣàfihàn àwọn ìtọ́ni ìsanwó tó ṣe kedere
 
-<br/>
+Fún àṣẹ kọ̀ọ̀kan, fún oníbàárà ní:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> What You Need
+- Àdírẹ́sì náà, ní ọ̀nà ọ̀rọ̀ àti gẹ́gẹ́ bí kóòdù QR
+- Iye tó péye ní ZEC, pẹ̀lú àkíyèsí tó sọ bí iye owó tí a sọ yóò ṣe wà fún ìgbà mélòó
+- Àpẹẹrẹ ìtọ́kasí àṣẹ, bí o bá fẹ́ kí wọ́n fi Ọ̀rọ̀ Ìfiránṣẹ́ kún un
 
-- Àpò owó Zcash kan tí ó ń ṣe àtìlẹ́yìn fún àwọn ìṣòwò tí a dáàbò bò
-- Ṣíṣàn ìsanwó tí ó rọrùn (àfọwọ́ṣe tàbí ìṣọkan)
-- Àṣàyàn: ètò ìtọ́pinpin àṣẹ
+### Ìgbésẹ̀ 4: So àwọn ìsanwó pọ̀ mọ́ àwọn àṣẹ
 
+Lo ọ̀kan lára àwọn ọ̀nà wọ̀nyí, láti èyí tó ṣeé gbẹ́kẹ̀lé jù lọ:
 
-<br/>
+- Àdírẹ́sì ọ̀tọ̀ọ̀tọ̀ fún àṣẹ kọ̀ọ̀kan
+- Iye owó àrà ọ̀tọ̀ fún àṣẹ kọ̀ọ̀kan
+- Ọ̀rọ̀ Ìfiránṣẹ́ tó ní nọ́ńbà ìdánimọ̀ àṣẹ, fún àpẹẹrẹ Àṣẹ #4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Step-by-Step Guide
+A kò nílò kí àwọn olùránṣẹ́ fi Ọ̀rọ̀ Ìfiránṣẹ́ kún un, nítorí náà má ṣe gbẹ́kẹ̀lé Ọ̀rọ̀ Ìfiránṣẹ́ nìkan.
 
-### Igbesẹ 1: Ṣeto Adirẹsi Isanwo kan
+### Ìgbésẹ̀ 5: Jẹ́rìí sí ìsanwó náà
 
-- Ṣẹ̀dá àdírẹ́sì tí a fi ààbò (z) ṣe
-- Lo eyi lati gba awọn isanwo
+Máa ṣọ́ Àpò Owó rẹ tàbí ẹ̀rọ ìṣiṣẹ́ ìsanwó fún ìsanwó Tí a dáàbò bò tó ń wọlé, kí o sì so ó pọ̀ mọ́ àṣẹ náà. Zcash máa ń ṣe Búlọ́ọ̀kù kan ní nǹkan bí gbogbo ìṣẹ́jú àáyá 75. Pinnu iye ìjẹ́rìí tó yẹ kí o dúró de kí o tó fi ọjà ránṣẹ́, kí o sì béèrè fún ìjẹ́rìí sí i lórí àwọn àṣẹ tó ní iye tó ga jù.
 
+### Ìgbésẹ̀ 6: Tọ́jú ìwé owó rẹ
 
-### Igbesẹ 2: Fi Awọn Ilana Isanwo han
+O kò nílò láti fi ìwé àkọsílẹ̀ owó rẹ hàn kí o tó lè bójú tó àwọn àkọọ́lẹ̀ rẹ. viewing key máa ń fún oníṣirò owó ní àyè kíkà-nìkan sí àwọn ìsanwó tó ń wọlé, kò sì lè ná owó rẹ. [ìtọ́sọ́nà ìtọ́jú àkọọ́lẹ̀](/zcash-use-cases/keeping-records-with-shielded-zec) ṣàlàyé bí a ṣe lè ṣètò èyí.
 
-Fun iṣowo kọọkan:
-- Fi àdírẹ́sì z rẹ hàn
-- Pese iye owo isanwo
-- O le fi itọkasi akọsilẹ kun un
+## Àwọn Àṣìṣe Tó Yẹ Kí O Yàgò Fún
 
-### Igbesẹ 3: Tọpinpin Awọn aṣẹ
+- **Gbígba ìsanwó sí Àdírẹ́sì Gbangba.** Iye owó àti ìtàn rẹ yóò di gbangba.
+- **Fífi àwọn ID Ìṣípò Owó tàbí proofs ìsanwó ránṣẹ́ ní gbangba.** proof tí a pín lè so oníbàárà pọ̀ mọ́ ìsanwó pàtó kan.
+- **Sísopọ̀ ìdánimọ̀ oníbàárà mọ́ dátà on-chain.** Pa àlàyé àṣẹ mọ́ nínú ètò tìrẹ, kì í ṣe nínú àwọn ìtẹ̀jáde gbangba.
+- **Gbígbẹ́kẹ̀lé àwọn Ọ̀rọ̀ Ìfiránṣẹ́ nìkan.** Àwọn oníbàárà lè gbàgbé wọn, nítorí náà so wọ́n pọ̀ mọ́ àwọn Àdírẹ́sì tàbí iye owó tó yàtọ̀ fún àṣẹ kọ̀ọ̀kan.
+- **Rírán owó tí a gbà ní ọ̀nà Tí a dáàbò bò sí àwọn Àdírẹ́sì Gbangba.** Èyí máa ń ṣí iye owó náà payá nígbà tí owó náà bá ṣí lọ.
 
-Lò:
-- Àwọn Àkọsílẹ̀ (fún àpẹẹrẹ, ID Àṣẹ)
-- Tabi ipasẹ ti ko ni ẹwọn (database, spreadsheet)
+## Ohun Tó Jọra
 
+- [Àwọn Àpò Owó](/wallets)
+- [Àwọn ẹ̀rọ ìṣiṣẹ́ ìsanwó](/payment-processors)
+- [Ta ló lè rí Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-Àpẹẹrẹ:
-- Àṣẹ #4821
+## Ìlọsíwájú
 
+**Ìgbésẹ̀ 4 nínú 8**
 
-### Igbesẹ 4: Jẹrisi Isanwo
+O ti lè ṣètò àwọn ọ̀nà ìsanwó aládàáni fún iṣẹ́ rẹ báyìí.
 
-- Ṣe atẹle awọn iṣowo ti nwọle ti a daabobo
-- Ṣe àfikún àkọsílẹ̀ tàbí iye tí a pàṣẹ
+## Ìgbésẹ̀ Tó Kàn
 
-
-### Igbesẹ 5: Ṣetọju Ipamọ mimọ
-
-- Yẹra fún àtúnlo àdírẹ́sì ní gbangba tí ó bá ṣeé ṣe
-- Má ṣe fi ìtàn ìṣòwò hàn
-- Ya awọn apamọwọ fun awọn ẹya iṣowo oriṣiriṣi ti o ba jẹ dandan
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Common Mistakes to Avoid
-
-- Lilo awọn adirẹsi ti o han gbangba fun awọn sisanwo 
-- Tẹ̀ àwọn ẹ̀rí ìṣòwò jáde ní gbangba 
-- So idanimọ alabara pọ mọ data blockchain 
-- Àìtọ́pinpin ìsanwó dáadáa 
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Result
-
-O le:
-- Gba awọn sisanwo ni ikọkọ
-- Dáàbò bo àwọn oníbàárà rẹ
-- Jẹ́ kí ìkọ̀kọ̀ àwọn ìwífún ìṣòwò rẹ wà ní ìkọ̀kọ̀
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Related
-
-
-- [Àwọn Àpò Ìpamọ́](/wallets)
-- [Ta ló lè rí ìsanwó Zcash rẹ](/start-here/who-can-see-your-zcash-payment)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progress
-
-**Igbese 4 ninu 6**
-
-O le ṣiṣẹ awọn sisanwo ikọkọ fun iṣowo bayi.
-
-<br/>
-
-## Igbese to nbo
-
-- [Ṣíṣe Ìṣúra Àwùjọ Àdáni kan](/zcash-use-cases/private-community-treasury)
-<br/>
+- [Ṣètò Àpótí Owó Àwùjọ Aládàáni](/zcash-use-cases/private-community-treasury)

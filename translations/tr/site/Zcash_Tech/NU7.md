@@ -4,157 +4,183 @@
 
 # NU7
 
-> NU7, 6 Kasım 2026'da (02:34 UTC; ABD saat dilimlerinde 5 Kasım akşamı) 3.543.405 numaralı blokta Zcash Mainnet üzerinde etkinleştirildi ve o zamandan beri çalışıyor.
+NU7, 6 Kasım 2026'da (02:34 UTC; ABD saat dilimlerinde 5 Kasım akşamı) Zcash Mainnet'te 3.543.405 numaralı blokta etkinleştirildi ve o zamandan beri yürürlükte.
 
-Öğrenecekleriniz: NU7 neleri değiştirdiğini (daha hızlı bloklar, korumalı işlem eylemi sınırları, ücretlerin yeniden dolaşıma sokulması, 4. sürüm işlemlerin sona ermesi), neleri değiştirmediğini ve düğüm operatörlerinin, cüzdanların, borsaların ve madencilerin ne yapması gerektiğini.
+> **Tarihsel kayıt.** Bu sayfada, NU7 6 Kasım 2026'da etkinleştirildiği zamanki hâliyle anlatılmaktadır. Sonraki ağ yükseltmeleri bu kuralları değiştirmiş olabilir. Güncel durum için [Ağ Yükseltmeleri](/start-here/network-upgrades) sayfasına bakın.
 
-NU7, Zcash [ağ yükseltmesidir](../start-here/network-upgrades) ve [ZIP 259](https://zips.z.cash/zip-0259) ile dağıtılmıştır. Bloklar arasındaki süreyi 75 saniyeden 25 saniyeye düşürdü, bir bloğa sığabilecek korumalı eylem sayısını sınırladı, gelecekteki madencilere yeniden verilebilmesi için işlem ücretlerinin %60'ını dolaşımdan çıkarmaya başladı ve 4. sürüm işlemleri geçersiz kılarak eski Sprout havuzunu kullanımdan kaldırdı. Yeni bir işlem biçimi getirmedi. Mutabakat dalı kimliği `0x77190ad9`.
-
-Bunun önemi. NU7 öncesinde ilk onay için ortalama 75 saniye bekleniyordu; bu, bir mağaza kasası, borsa yatırımı veya zincirler arası takas için yavaştı. NU7 bunu daha fazla ZEC basmadan yaklaşık 25 saniyeye indirdi: blok başına ödül üçte bire düşürüldü, böylece günlük arz aynı kaldı. Ayrıca blok ödülleri azaldıktan sonra ağ güvenliğinin finanse edilmesini amaçlayan bir mekanizma ekleyen ilk yükseltmedir.
-
-Zcash'te yeni misiniz? Önce [ZEC nedir ve Zcash](../start-here/what-is-zec-and-zcash) ile [Korumalı Havuzlar](../using-zcash/shielded-pools) sayfalarını okuyun, sonra buraya dönün.
+NU7, Zcash [ağ yükseltmesidir](../start-here/network-upgrades) ve [ZIP 259](https://zips.z.cash/zip-0259) tarafından devreye alınmıştır. Bloklar arasındaki süreyi 75 saniyeden 25 saniyeye düşürmüş, bir bloğa sığabilecek korumalı işlem sayısını sınırlandırmış, işlem ücretlerinin %60'ını dolaşımdan çıkararak gelecekteki madencilere yeniden verilebilmelerini sağlamış ve 4. sürüm işlemlerini geçersiz kılarak eski Sprout havuzunu kullanımdan kaldırmıştır. Yeni bir işlem biçimi getirmemiştir. Konsensüs dal kimliği `0x77190ad9` şeklindedir.
 
 ## Kısaca
 
-Basitçe söylemek gerekirse: bloklar artık her 25 saniyede bir geliyor, günlük yeni ZEC miktarı aynı kalıyor, her ücretin bir kısmı gelecekteki madenciler için biriktiriliyor ve eski Sprout havuzu kapatılıyor.
+| | |
+|---|---|
+| **Etkinleştirilme** | Mainnet'te 3.543.405 numaralı blok, 6 Kasım 2026, 02:34 UTC. Testnet'te 4.465.026 numaralı blok, 4 Ekim 2026 |
+| **Devreye alan** | [ZIP 259](https://zips.z.cash/zip-0259) |
+| **Konsensüs dal kimliği** | 77190ad9 |
+| **Başlıca değişiklikler** | 25 saniyelik bloklar ([ZIP 218](https://zips.z.cash/zip-0218)), korumalı işlem sınırları, Ağ Sürdürülebilirliği Mekanizması ([ZIP 235](https://zips.z.cash/zip-0235), [ZIP 237](https://zips.z.cash/zip-0237)), 4. sürüm işlemlerine izin verilmemesi ([ZIP 2003](https://zips.z.cash/zip-2003)) |
+| **Blok sübvansiyonu** | Blok başına 0.52083333 ZEC; önceki değer 1.5625'ti. Günde yaklaşık 1.800 ZEC çıkarılmaya devam ediyor |
+| **Ücretler** | Her bloğun ücretlerinin %60'ı dolaşımdan çıkar ve 8.939.664 numaralı bloktan itibaren madencilere yeniden verilir (Şubat 2031 civarında olması öngörülüyor) |
+| **Sprout** | Harcanamaz; çünkü yalnızca 4. sürüm işlemleri bunu harcayabilir |
+| **Yazılım** | Zebra 7.0.0 veya üzeri. NU7 desteği olan bir zcashd sürümü yok |
 
-- **25 saniyelik bloklar** ([ZIP 218](https://zips.z.cash/zip-0218)): İlk onay 75 saniye yerine yaklaşık 25 saniyede geliyor. Blok sübvansiyonu 1,5625'ten 0,52083333 ZEC'e düştü; böylece günde yaklaşık 1.800 ZEC çıkarılmaya devam ediyor.
-- **Korumalı eylem sınırları** (ZIP 218): Tüm havuzlarda blok başına en fazla 330 korumalı eylem ve havuz başına sınırlar uygulanıyor. Böylece en kötü durumdaki blok doğrulama ve cüzdan eşitleme maliyetleri öncekinin altında tutuluyor.
-- **Ağ Sürdürülebilirliği Mekanizması** ([ZIP 235](https://zips.z.cash/zip-0235) + [ZIP 237](https://zips.z.cash/zip-0237)): Her bloğun işlem ücretlerinin %60'ı dolaşımdan çıkarılıyor ve daha sonra madencilere yeniden veriliyor. Bu, 8.939.664 numaralı blokta (öngörülen tarih Şubat 2031 civarı) başlayacak. 21 milyon arz sınırı değişmedi.
-- **4. sürüm işlemler geçersiz** ([ZIP 2003](https://zips.z.cash/zip-2003)): Cüzdanlar v5 veya v6 işlemler oluşturmalı. Sprout yalnızca v4 ile harcanabildiğinden, Sprout içinde kalan fonlar artık dondurulmuş durumda.
-- **Yazılım**: [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) ve sonraki sürümler NU7 kurallarını izliyor. NU7 desteği olan bir `zcashd` sürümü yok.
+## Neden önemli?
+
+NU7 öncesinde ilk onay için ortalama 75 saniye bekliyordunuz; bu süre bir mağaza kasası, borsa yatırması veya zincirler arası takas için uzundur. NU7 bu süreyi, daha fazla ZEC üretmeden yaklaşık 25 saniyeye indirdi: blok başına ödül üçte bire düşürüldüğü için günlük arz aynı kaldı. Ayrıca blok ödülleri azaldıktan sonra ağ güvenliğinin finansmanını sağlamayı amaçlayan bir mekanizma ekleyen ilk yükseltmedir.
+
+Zcash hakkında yeni misiniz? Önce [ZEC nedir ve Zcash](../start-here/what-is-zec-and-zcash) ile [Korumalı Havuzlar](../using-zcash/shielded-pools) sayfalarını okuyun, ardından buraya dönün.
 
 ## Görsel benzetme
 
-Zinciri bir tren hattı gibi düşünün. NU7 öncesinde trenler her 75 saniyede bir kalkıyor ve 2 MB'lık kapasiteye sığan kadar yolcu taşıyabiliyordu. NU7 her 25 saniyede bir tren çalıştırıyor, günlük toplam aynı kalsın diye her sürücüye eski ücretin üçte birini ödüyor ve tek bir trenin kontrolünün çok uzun sürmemesi için en ağır yolculardan (korumalı eylemler) bir trene binebileceklerin sayısını sınırlıyor.
+Zinciri bir tren hattı olarak düşünün. NU7 öncesinde tren her 75 saniyede bir kalkıyor ve 2 MB'a sığabilecek kadar yolcu taşıyabiliyordu. NU7 ile trenler her 25 saniyede bir kalkıyor; günlük toplam aynı kalsın diye her makiniste eski ücretin üçte biri ödeniyor ve tek bir trenin denetlenmesinin çok uzun sürmemesi için en ağır yolculardan (korumalı işlemlerden) bir trene binebileceklerin sayısı sınırlandırılıyor.
 
-![Dört panelli NU7: bloklar üç kat daha hızlıdır ve günlük yeni ZEC miktarı aynı kalır; ücretlerin %60’ı, 2031’den itibaren verilecek ödüller için kamuya açık bir rezerve aktarılır; 2016’dan kalma eski Sprout havuzu artık harcanamaz; oy kullanan ZEC’lerin %98,9’u yarılanmaların korunmasını seçti](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-four-changes.png)
+![NU7 in four panels: blocks are three times faster and new ZEC per day stays the same; 60% of fees go into a public reserve for rewards from 2031; the legacy Sprout pool from 2016 can no longer be spent; 98.9% of voting ZEC chose to keep halvings](https://raw.githubusercontent.com/ZecHub/zechub/main/site/Zcash_Tech/assets/nu7-four-changes.png)
 
-## NU7 neleri değiştirdi
+## NU7 neleri değiştirdi?
 
 ### 25 saniyelik blok hedef aralığı (ZIP 218)
 
-- Zorluk ayarlaması artık 75 saniye yerine her **25 saniyede** bir blok hedefliyor; dolayısıyla bloklar üç kat daha sık geliyor.
-- Blok sübvansiyonu üçe bölündü: mevcut yarılanma döneminde blok başına **0,52083333 ZEC** (önceden 1,5625 ZEC). Günlük arz yaklaşık 1.800 ZEC olarak kalıyor (günde 1.152 yerine 3.456 blok).
-- Yarılanmalar hâlâ dört yılda bir gerçekleşiyor. Bloklar hızlandığından sonraki yarılanma **6.132.390** numaralı bloğa taşındı; 25 saniyelik aralıklarla Kasım 2028 sonlarına doğru gerçekleşmesi öngörülüyor (ZIP 259).
-- Zorluk ortalama penceresi 17'den **102 bloğa** çıkarıldı; böylece ayarlama yine benzer uzunlukta bir zaman aralığını dikkate alıyor.
-- Varsayılan işlem sona erme süresi 40'tan **120 bloğa** çıkarıldı; bu da süreyi yaklaşık 50 dakikada tutuyor.
+- Zorluk ayarlaması artık 75 saniye yerine **25 saniyede bir** blok hedefliyor; böylece bloklar üç kat daha sık geliyor.
+- Blok sübvansiyonu üçte bire indirildi: Mevcut yarılanma döneminde blok başına **0.52083333 ZEC** (önceden 1.5625 ZEC idi). Günlük arz yaklaşık 1.800 ZEC seviyesinde kalıyor (günde 1.152 yerine 3.456 blok).
+- Yarılanmalar yine dört yılda bir gerçekleşiyor. Bloklar daha hızlı geldiğinden, sonraki yarılanma 25 saniyelik aralıklarla Kasım 2028 sonlarında gerçekleşeceği öngörülen **6.132.390** numaralı bloğa taşındı (ZIP 259).
+- Zorluk ortalaması penceresi 17'den **102 bloğa** çıkarıldı; böylece ayarlama yine benzer bir zaman aralığını kapsıyor.
+- Varsayılan işlem sona erme süresi 40'tan **120 bloğa** çıkarıldı; böylece yaklaşık 50 dakika olarak kaldı.
 
-### Korumalı eylem sınırları (ZIP 218)
+### Korumalı işlem sınırları (ZIP 218)
 
-Her blokta artık ortak bir bütçe ve havuz başına sınırlar var:
+Artık her blokta havuzlar arasında paylaşılan bir bütçe ve havuz başına sınırlar bulunuyor:
 
 | Sınır | Blok başına |
 |---|---|
-| Havuzlardaki tüm korumalı eylemler | 330 |
-| Orchard eylemleri | 330 |
-| Ironwood eylemleri | 330 |
+| Havuzlar genelindeki tüm korumalı işlemler | 330 |
+| Orchard işlemleri | 330 |
+| Ironwood işlemleri | 330 |
 | Sapling girdileri + çıktıları | 300 |
-| Sprout JoinSplits | izin verilmiyor |
+| Sprout JoinSplits | İzin verilmez |
 
-NU7 öncesinde, 2 MB'lık tam bir blok yaklaşık 617 Orchard veya Ironwood eylemi ya da yaklaşık 2.107 Sapling çıktısı içerebiliyordu ve havuz başına herhangi bir sınır yoktu. ZIP 218 yeni sınırları belirleyerek, blok sayısı üç katına çıksa bile düğümler ve cüzdan eşitleme için en kötü durumun öncekinden daha iyi olmasını sağlıyor (örneğin, hafif istemcilerin korumalı eşitlemesi için azami bant genişliği günde yaklaşık 271 MB'tan 169 MB'a düşüyor). Aynı zamanda Orchard protokolünün işlem hacmi iki kattan fazla artıyor (2 eylemli işlemler için saniyede yaklaşık 2,9'dan 6,6 işleme).
+NU7 öncesinde, 2 MB'lık dolu bir blokta havuz başına sınır olmaksızın yaklaşık 617 Orchard veya Ironwood işlemi ya da yaklaşık 2.107 Sapling çıktısı bulunabiliyordu. ZIP 218, yeni sınırları belirleyerek blok sayısı üç katına çıksa bile düğümler ve cüzdan eşitlemesi için en kötü durumun eskisinden daha iyi olmasını sağlıyor (örneğin hafif istemcilerin korumalı eşitlemesi için gereken azami bant genişliği günde yaklaşık 271 MB'tan 169 MB'a düşüyor). Buna karşılık Orchard protokolünün işlem hacmi iki kattan fazla artıyor (2 işlem eylemli işlemler için saniyede yaklaşık 2,9 işlemden 6,6 işleme).
 
 ### Ağ Sürdürülebilirliği Mekanizması (ZIP 235 + ZIP 237)
 
-- **Ücretlerin dolaşımdan çıkarılması (ZIP 235):** Her bloktaki işlem ücretlerinin %60'ı dolaşımdan çıkarılıyor; kalan %40'ı önceki gibi madenciye gidiyor. Yakımdan farklı olarak, çıkarılan ZEC izleniyor ve daha sonra yeniden ihraç edilebiliyor.
-- **Yeniden ihraç (ZIP 237):** Çıkarılan ZEC, NSM Değer Bakiyesi adı verilen açık mutabakat durumunda tutuluyor. Bu bakiye NU7 sırasında geçmişte madencilerin talep etmeden bıraktığı değerle oluşturuldu. **8.939.664** numaralı bloktan itibaren (Şubat 2031 civarında olması öngörülüyor), her blok normal yarılanma takvimine ek olarak bu bakiyenin sabit bir kısmını ihraç ediyor.
-- Arz sınırı yükselmiyor. Bakiye sıfır olduğunda ihraç, eski yarılanma takvimini aynen izliyor.
-- NU7, [ZIP 233](https://zips.z.cash/zip-0233) (kullanıcıların gönüllü olarak dolaşımdan çıkarması) veya [ZIP 234](https://zips.z.cash/zip-0234)'ü (yarılanmaların yumuşak bir eğriyle değiştirilmesi) devreye **almadı**. Coinholder anketlerinde ZIP 237'de yarılanmayı koruyan tasarım seçildi.
-- Rakamlar (368.58 ZEC başlangıç bakiyesi, blok başına yeniden ihraç oranı ve yeniden ihracın neden 8.939.664 numaralı blokta başladığı) [Network Sustainability Mechanism](./Network_Sustainability_Mechanism.md) sayfasında yer alıyor.
+- **Ücretlerin dolaşımdan çıkarılması (ZIP 235):** Her bloktaki işlem ücretlerinin %60'ı dolaşımdan çıkarılır; kalan %40 ise önceki gibi madenciye gider. Yakımdan farklı olarak, dolaşımdan çıkarılan ZEC takip edilir ve daha sonra yeniden çıkarılabilir.
+- **Yeniden çıkarım (ZIP 237):** Dolaşımdan çıkarılan ZEC, NSM Değer Bakiyesi adı verilen herkese açık konsensüs durumunda tutulur. Bu bakiye, NU7 döneminde madencilerin geçmişte talep etmediği değerle başlatılmıştır. **8.939.664** numaralı bloktan itibaren (Şubat 2031 civarında olması öngörülüyor) her blokta, normal yarılanma takvimine ek olarak bu bakiyenin sabit bir oranı çıkarılır.
+- Arz üst sınırı yükselmez. Bakiye sıfıra indiğinde, çıkarım tam olarak eski yarılanma takvimine göre gerçekleşir.
+- NU7, **[ZIP 233](https://zips.z.cash/zip-0233)** (kullanıcıların gönüllü olarak dolaşımdan çıkarım yapması) veya **[ZIP 234](https://zips.z.cash/zip-0234)**'ü (yarılanmaların yumuşak bir eğriyle değiştirilmesi) devreye **almadı**. Coinholder anketleri, yarılanmaları koruyan tasarımı ZIP 237'de tercih etti.
+- Rakamlar (368.58 ZEC başlangıç bakiyesi, blok başına yeniden çıkarım oranı ve bunun neden 8.939.664 numaralı blokta başladığı) [Ağ Sürdürülebilirliği Mekanizması](./Network_Sustainability_Mechanism.md) sayfasında yer alıyor.
 
-### 4. sürüm işlemlere izin verilmiyor (ZIP 2003)
+### 4. sürüm işlemlerine izin verilmiyor (ZIP 2003)
 
-- NU7 itibarıyla her 4. sürüm işlem geçersiz: yalnızca Sprout transferleri değil, şeffaf ve Sapling işlemler de v4 biçiminde oluşturulmuşsa geçersiz. 5. sürüm (NU5) ve 6. sürüm ([Ironwood](../zcash-tech/ironwood)) işlemler değişmedi.
-- Sprout transferleri yalnızca v4 biçiminde mevcut olduğundan, [Sprout](../zcash-tech/sprout) havuzundan artık harcama yapılamıyor. Bkz. [Fonları Kurtarma](../using-zcash/recovering-funds).
+- NU7 tarihinden itibaren tüm 4. sürüm işlemleri geçersizdir: Yalnızca Sprout transferleri değil, şeffaf ve Sapling işlemleri de v4 biçiminde oluşturulmuşlarsa geçersizdir. 5. sürüm (NU5) ve 6. sürüm ([Ironwood](../zcash-tech/ironwood)) işlemleri değişmeden kalır.
+- Sprout transferleri yalnızca v4 biçiminde bulunduğundan, [Sprout](../zcash-tech/sprout) havuzu artık harcanamaz. Bkz. [Fonları Kurtarma](../using-zcash/recovering-funds).
 
 ### Daha küçük değişiklikler
 
-- Finansman akışlarının 25 saniyelik bloklarla çalışması için geliştirme fonu kuralı revizyonları ([ZIP 207](https://zips.z.cash/zip-0207) Revizyon 2, [ZIP 214](https://zips.z.cash/zip-0214) Revizyon 3) ve finansman akışı adres listesinde güncelleme ([ZIP 2008](https://zips.z.cash/zip-2008)).
-- NU7 düğümleri Mainnet'te **170190** ağ protokolü sürümünü duyuruyor ve etkinleştirmeden sonra eski eş bağlantılarını kesiyor.
+- Finansman akışlarının 25 saniyelik bloklarla çalışması için geliştirme fonu kurallarında yapılan düzenlemeler ([ZIP 207](https://zips.z.cash/zip-0207) 2. Revizyon, [ZIP 214](https://zips.z.cash/zip-0214) 3. Revizyon) ve finansman akışı adresleri listesindeki bir güncelleme ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- NU7 düğümleri Mainnet'te **170190** ağ protokolü sürümünü duyurur ve etkinleştirme sonrasında eski eş bağlantılarını keser.
 
-## NU7 neleri yapmadı
+## NU7 neleri yapmadı?
 
-- **Yeni işlem biçimi yok.** NU7, Ironwood v6 işlemlerini tanıttıktan hemen sonra cüzdan ve ayrıştırıcıları yeniden taşımaya zorlamaktan bilerek kaçındı.
-- **Arz sınırında veya dört yıllık yarılanma düzeninde değişiklik yok.**
-- **Coinbase olgunlaşma süresinde değişiklik yok.** Madencilikle çıkarılan coinlerin harcanabilmesi için hâlâ 100 blok geçmesi gerekiyor (artık yaklaşık 2 saat yerine 42 dakika).
-- **Yeni korumalı havuz yok.** Ironwood (NU6.3) en yeni havuz olmaya devam ediyor; Orchard, Ironwood'ten beri olduğu gibi yalnızca harcama amacıyla kullanılabiliyor.
+- **Yeni bir işlem biçimi getirmedi.** NU7, Ironwood v6 işlemlerini kullanıma sunduktan hemen sonra cüzdanların ve ayrıştırıcıların bir geçiş daha yapmasını bilerek önledi.
+- **Arz üst sınırını veya dört yıllık yarılanma düzenini değiştirmedi.**
+- **Coinbase olgunlaşma süresini değiştirmedi.** Madencilikle elde edilen coinler harcanmadan önce yine 100 blok beklemek zorunda (artık yaklaşık 2 saat yerine 42 dakika).
+- **Yeni bir korumalı havuz eklemedi.** Ironwood (NU6.3) en yeni havuz olmaya devam ediyor; Orchard ise Ironwood döneminden beri olduğu gibi yalnızca harcamaya açık durumda.
 
 ## Her grubun yapması gerekenler
 
-- **Düğüm operatörleri:** [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) veya sonraki sürümleri çalıştırın. Zebra 7, ilk başlatmada veritabanını v28 biçiminden v29'a taşır; Zebra 6.x v29'u okuyamadığından yükseltmeden önce `state/v28` yedeğini alın. `zcashd` için NU7 sürümü yok (en son sürümü Haziran 2026 tarihli 6.20.0); Zebra kitabındaki [zcashd API geçiş kılavuzu](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html) her `zcashd` RPC'sini Zebra, [Zallet](../zcash-tech/zallet) veya onun yerine geçen RPC ile eşleştiriyor. Bkz. [Tam Düğümler](../zcash-tech/full-nodes) ve [Güçlendirilmiş Zebra kılavuzu](../guides/hardened-zebrad).
-- **Cüzdanlar:** v4 işlem oluşturmayı bırakın, 120 blokluk varsayılan sona erme süresini kullanın, 3 blokluk dayanak derinliğini koruyun (artık yaklaşık 1,25 dakika) ve blok başına eylem sınırlarına uyun. Sınırı tek başına aşan bir işlem hiçbir zaman kazılamaz.
-- **Borsalar ve ödeme hizmetleri:** Bir onay artık 25 saniye sürüyor; dolayısıyla aynı sayıda onay sürenin üçte birini kapsıyor. Eski sayıyı alışkanlıkla korumak yerine yatırma onay sayılarını istediğiniz süre ve güvenlik düzeyine göre yeniden değerlendirin.
-- **Madenciler ve havuzlar:** Madencilik yazılımı ve şablonlar yeni sübvansiyonu, ücret paylaşımını ve eylem sınırlarını kullanmalı; eski kurallara göre oluşturulan bloklar reddedilir.
+- **Düğüm operatörleri:** [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) veya üzerini çalıştırın. Zebra 7, ilk başlatmada veritabanını v28 biçiminden v29'a geçirir ve Zebra 6.x v29'u okuyamaz; bu nedenle yükseltme yapmadan önce `state/v28` yedeğini alın. `zcashd` için NU7 sürümü yoktur (en son sürümü Haziran 2026 tarihli 6.20.0'dır); Zebra kitabındaki [zcashd API geçiş kılavuzu](https://zebra.zfnd.org/user/zcashd-api-migration-guide.html), her `zcashd` RPC'sini Zebra, [Zallet](../zcash-tech/zallet) veya bunların yerine geçen yöntemle eşleştirir. Bkz. [Tam Düğümler](../zcash-tech/full-nodes) ve [Güçlendirilmiş Zebra kılavuzu](../guides/hardened-zebrad).
+- **Cüzdanlar:** v4 işlemleri oluşturmayı bırakın, varsayılan 120 blokluk sona erme süresini kullanın, 3 blokluk dayanak derinliğini koruyun (artık yaklaşık 1,25 dakika) ve blok başına işlem sınırlarına uyun. Sınırları tek başına aşan bir işlem hiçbir zaman madenciliğe alınamaz.
+- **Donanım cüzdanı kullanıcıları:** İmza cihazının da NU7 desteğine ihtiyacı vardır; yalnızca telefon veya masaüstü uygulamasının desteklemesi yeterli değildir. Keystone, etkinleştirmeden sonra Zcash işlemlerini, ürün yazılımı [3.2.2](https://github.com/KeystoneHQ/keystone3-firmware/releases/tag/3.2.2) sürümüne güncellenene kadar (11 Kasım 2026) imzalayamadı; bkz. [Keystone kılavuzu](../guides/keystone-zashi).
+- **Borsalar ve ödeme hizmetleri:** Bir onay artık 25 saniye sürüyor; dolayısıyla aynı sayıda onay, sürenin üçte birinde alınabiliyor. Yatırma işlemlerinde gereken onay sayılarını alışkanlıkla eski değerlerinde tutmak yerine, istediğiniz süre ve güvenlik düzeyine göre yeniden değerlendirin.
+- **Madenciler ve havuzlar:** Madencilik yazılımları ve şablonları yeni sübvansiyonu, ücret paylaşımını ve işlem sınırlarını kullanmalıdır; eski kurallarla oluşturulan bloklar reddedilir.
 
-## Sık yapılan hatalar
+## Yaygın hatalar
 
-- **"Eski düğümüm hâlâ çalışıyor, demek ki sorun yok."** Yalnızca NU7 için, ZIP 259 yükseltme öncesi yazılımın etkinleştirmeden önce kendini kapatması yönündeki olağan kuralı kaldırdı. 6.x sürümündeki Zebra veya bir `zcashd` düğümü eski kurallarla çevrimiçi kalabilir ve fark edilmeden gerçek zincirden kopabilir. Düğümünüzün 3.543.405'in üzerindeki bir yükseklik bildirdiğini ve blok gezginiyle eşleştiğini kontrol edin.
-- **"Daha hızlı bloklar daha fazla ZEC basılması demek."** Hayır. Blok başına sübvansiyon üçte bire düştüğü için günlük ihraç değişmedi.
-- **"Ücretlerin %60'ı sonsuza dek yakılıyor."** Hayır. Ücretler dolaşımdan çıkarılıyor ve daha sonra NSM aracılığıyla madencilere yeniden veriliyor; arz sınırı değişmiyor.
-- **"v4 değişikliğinden yalnızca Sprout kullanıcıları etkileniyor."** Şeffaf ve Sapling işlemler de dahil olmak üzere v4 işlem üreten tüm cüzdan veya betikler çalışmayı durdurdu. Bekleyen v4 işlemler etkinleştirme sırasında geçersiz oldu; işlemi yeniden imzalamak tek başına geçerli kılmaz.
-- **"Blok sayısına dayalı ayarlar aynı kalır."** Bloklarla ölçülen her şey (onaylar, sona erme süreleri, kilit süreleri, zaman aşımları) gerçek zamanda artık üç kat daha hızlı ilerliyor.
+- **“Eski düğümüm hâlâ çalışıyor, demek ki sorun yok.”** Yalnızca NU7 için ZIP 259, yükseltme öncesi yazılımın etkinleştirmeden önce kendini kapatmasını öngören olağan kuraldan muafiyet sağladı. 6.x sürümlü bir Zebra veya bir `zcashd` düğümü eski kurallarla çevrimiçi kalabilir ve sessizce gerçek Zincir'den kopabilir. Düğümünüzün 3.543.405'in üzerinde bir blok yüksekliği bildirdiğini ve bir blok gezginiyle eşleştiğini kontrol edin.
+- **“Blokların hızlanması daha fazla ZEC çıkarıldığı anlamına gelir.”** Hayır. Blok başına sübvansiyon üçte bire indiğinden günlük çıkarım değişmedi.
+- **“Ücretlerin %60'ı sonsuza dek yakılıyor.”** Hayır. NSM tarafından dolaşımdan çıkarılıyor ve daha sonra madencilere yeniden veriliyor; arz üst sınırı değişmedi.
+- **“v4 değişikliğinden yalnızca Sprout kullanıcıları etkileniyor.”** Şeffaf ve Sapling işlemleri dâhil, hâlâ v4 işlemleri oluşturan her cüzdan veya betik çalışmayı durdurdu. Bekleyen v4 işlemleri etkinleştirme sırasında geçersiz oldu; bunları yeniden imzalamak tek başına geçerli hâle getiremez.
+- **“Blok sayısına dayalı ayarlar değişmeden kalır.”** Bloklarla ölçülen her şey (onaylar, sona erme süreleri, kilit süreleri ve zaman aşımı süreleri) artık gerçek zamanla ölçüldüğünde üç kat daha hızlı geçer.
 
 ## Terimler sözlüğü
 
-| Terim | Sade dille anlamı |
+| Terim | Sade dille açıklaması |
 |---|---|
-| Block target spacing | Zorluk ayarlamasının hedeflediği ortalama bloklar arası süre: NU7'ten bu yana 25 saniye |
-| Block subsidy | Her blokta oluşturulan yeni ZEC; madenci ve geliştirme fonu akışları arasında paylaştırılır |
-| Shielded action | Bir işlemdeki korumalı iş birimi (bir Orchard veya Ironwood eylemi ya da bir Sapling girdisi veya çıktısı) |
-| Network Sustainability Mechanism (NSM) | Ücretlerin bir kısmını dolaşımdan çıkarıp gelecekteki madencilere yeniden veren kurallar |
-| NSM Value Balance | Dolaşımdan çıkarılmış ve yeniden verilmek üzere bekleyen ZEC toplamının herkese açık güncel değeri |
-| Version 4 transaction | Sapling işlem biçimi; NU7 tarafından geçersiz kılındı. v5 ve v6 geçerliliğini koruyor |
-| Consensus branch ID | Bir mutabakat kuralı kümesini tanımlayan sayı; imzalar bu sayıya bağlıdır, dolayısıyla eski kurallar için imzalanan bir işlem yeni kurallar altında geçersizdir |
+| Blok hedef aralığı | Zorluk ayarlamasının hedeflediği bloklar arasındaki ortalama süre: NU7 tarihinden beri 25 saniye |
+| Blok sübvansiyonu | Her blokta oluşturulan yeni ZEC; madenci ve geliştirme fonu akışları arasında paylaşılır |
+| Korumalı işlem | Bir işlemdeki korumalı iş birimi (Orchard veya Ironwood işlemi ya da Sapling girdisi veya çıktısı) |
+| Ağ Sürdürülebilirliği Mekanizması (NSM) | Ücretlerin bir bölümünü dolaşımdan çıkarıp gelecekteki madencilere yeniden veren kurallar |
+| NSM Değer Bakiyesi | Dolaşımdan çıkarılmış ve yeniden verilmek üzere bekleyen ZEC için herkese açık, sürekli güncellenen toplam |
+| 4. sürüm işlemi | Sapling dönemindeki işlem biçimi; NU7 tarafından geçersiz kılındı. v5 ve v6 geçerliliğini korur |
+| Konsensüs dal kimliği | Bir dizi konsensüs kuralını tanımlayan sayı. İmzalar bu sayıyı içerdiğinden, eski kurallar için imzalanan işlem yeni kurallar altında geçersizdir |
 
-## SSS
+## Sık sorulan sorular
 
-**NU7 ne zaman etkinleştirildi?** Mainnet'te 6 Kasım 2026 saat 02:34 UTC'de, 3.543.405 numaralı blokta. Testnet daha önce, 4 Ekim 2026'da 4.465.026 numaralı blokta etkinleştirildi.
+<FaqItem q="NU7 ne zaman etkinleştirildi?">
 
-**Blok ödülü değişti mi?** Blok başına evet: 1,5625 ZEC yerine 0,52083333 ZEC. Günlük hayır: her iki durumda da yaklaşık 1.800 ZEC.
+Mainnet'te 6 Kasım 2026'da 02:34 UTC'de, 3.543.405 numaralı blokta. Testnet daha önce, 4 Ekim 2026'da 4.465.026 numaralı blokta etkinleştirildi.
 
-**Sprout ZEC'im kayboldu mu?** Artık taşınamaz, çünkü Sprout harcamaları v4 işlemler gerektiriyor ve bunlar artık geçersiz. Bunun uygulamada ne anlama geldiği için bkz. [Fonları Kurtarma](../using-zcash/recovering-funds).
+</FaqItem>
 
-**Yeni bir cüzdana ihtiyacım var mı?** NU7 destekleyen bir cüzdan sürümü kullanmanız gerekiyor. ZecHub'ün [Cüzdanlar](../using-zcash/wallets) sayfası, hangi cüzdanların NU7 uyumlu olduğunu gösteriyor.
+<FaqItem q="Blok ödülü değişti mi?">
 
-**Ücretlerin yeniden verilmesi ne zaman başlayacak?** Mainnet'te 8.939.664 numaralı blokta; bloklar ortalama 25 saniyelik aralıklarla gelmeye devam ederse Şubat 2031 civarında.
+Blok başına evet: 1.5625 ZEC yerine 0.52083333 ZEC. Günlük toplamda hayır: Her iki durumda da yaklaşık 1.800 ZEC.
 
-**NU7 yeni bir işlem biçimini neden atladı?** Cüzdanları ve ayrıştırıcıları Ironwood'ün v6 biçiminden hemen sonra ikinci bir geçişe zorlamamak ve ücret paylaşımının blok başına hesaplanması nedeniyle yeni bir işlem alanına gerek olmaması için.
+</FaqItem>
+
+<FaqItem q="Sprout ZEC kayboldu mu?">
+
+Artık aktarılamaz; çünkü Sprout harcamaları v4 işlemleri gerektiriyor ve bu işlemler artık geçersiz. Bunun pratikte ne anlama geldiğini [Fonları Kurtarma](../using-zcash/recovering-funds) sayfasında görebilirsiniz.
+
+</FaqItem>
+
+<FaqItem q="Yeni bir cüzdana ihtiyacım var mı?">
+
+NU7 destekleyen bir cüzdan sürümüne ihtiyacınız var. ZecHub sitesinin [Cüzdanlar](../using-zcash/wallets) sayfasında hangi cüzdanların NU7 uyumlu olduğu gösteriliyor.
+
+</FaqItem>
+
+<FaqItem q="Ücretlerin yeniden çıkarılması ne zaman başlayacak?">
+
+Blokların ortalama süresi 25 saniye olmaya devam ederse, Mainnet'te 8.939.664 numaralı blokta, Şubat 2031 civarında başlaması öngörülüyor.
+
+</FaqItem>
+
+<FaqItem q="NU7 neden yeni bir işlem biçimi kullanıma sunmadı?">
+
+Ironwood v6 biçiminden hemen sonra cüzdanları ve ayrıştırıcıları ikinci bir geçişe zorlamamak için. Ayrıca ücret paylaşımı blok başına hesaplandığından yeni bir işlem alanına ihtiyaç yoktu.
+
+</FaqItem>
 
 ## Bilginizi sınayın
 
-1. NU7 sonrasında günlük ZEC ihracı neden aynı kalıyor?
+1. NU7 sonrasında günlük ZEC çıkarımı neden aynı kalıyor?
 2. Dolaşımdan çıkarılan ücretlerin %60'ına ne oluyor?
 3. NU7 sonrasında Sprout fonları neden harcanamıyor?
 4. Hiç yükseltilmemiş bir düğüm bu yükseltmede neden özellikle risklidir?
 
-Yanıtlar: (1) blok başına sübvansiyon üçte bire indirilirken bloklar üç kat sıklaşıyor; (2) NSM Değer Bakiyesi'ne aktarılıyor ve 8.939.664 numaralı bloktan itibaren madencilere yeniden veriliyor; (3) Sprout harcamaları yalnızca v4 biçiminde mevcut ve NU7 bunu geçersiz kıldı; (4) ZIP 259 otomatik kapanmayı kaldırdığı için eski bir düğüm yanlış zincirde çalışmayı sürdürebilir.
+**Yanıtlar:** (1) Bloklar üç kat daha sık gelmeye başlarken blok başına sübvansiyon üçte bire düşürüldü; (2) NSM Değer Bakiyesi'ne ekleniyor ve 8.939.664 numaralı bloktan itibaren madencilere yeniden veriliyor; (3) Sprout harcamaları yalnızca NU7 tarafından geçersiz kılınan v4 biçiminde bulunuyor; (4) ZIP 259 otomatik kapanma kuralından muafiyet sağladı; dolayısıyla eski bir düğüm yanlış Zincir'de çalışmaya devam edebilir.
 
-### Kaynaklar
+## Kaynaklar
 
-[ZIP 259: NU7 Ağ Yükseltmesinin](https://zips.z.cash/zip-0259) Dağıtımı
-
-[ZIP 218: 25 Saniyelik Blok Hedef Aralığı](https://zips.z.cash/zip-0218)
-
-[ZIP 235: İşlem Ücretlerinin %60'ını Dolaşımdan Çıkarma](https://zips.z.cash/zip-0235)
-
-[ZIP 237: Ağ Sürdürülebilirliği Mekanizması: Yarılanmayı Koruyan İhraç](https://zips.z.cash/zip-0237)
-
-[ZIP 2003: 4. sürüm işlemlere izin vermeme](https://zips.z.cash/zip-2003)
-
-[Zebra 7.0.0 sürüm notları](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
-
-[Zcash Topluluk Forumu: NU7 Zaman Çizelgesi](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
+- [ZIP 259: NU7 Ağ Yükseltmesinin](https://zips.z.cash/zip-0259) Devreye Alınması
+- [ZIP 218: 25 Saniyelik Blok Hedef Aralığı](https://zips.z.cash/zip-0218)
+- [ZIP 235: İşlem Ücretlerinin %60'ını Dolaşımdan Çıkarma](https://zips.z.cash/zip-0235)
+- [ZIP 237: Ağ Sürdürülebilirliği Mekanizması: Yarılanmaları Koruyan Çıkarım](https://zips.z.cash/zip-0237)
+- [ZIP 2003: 4. sürüm işlemlerine izin vermeme](https://zips.z.cash/zip-2003)
+- [Zebra 7.0.0 sürüm notları](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)
+- [Zcash Topluluk Forumu: NU7 Zaman Çizelgesi](https://forum.zcashcommunity.com/t/nu7-timeline/57655)
 
 ## İlgili Sayfalar
 
 | Sayfa | İlgili olma nedeni |
 |---|---|
-| [Ironwood](./Ironwood.md) | serideki, v6 işlemlerini tanıtan önceki yükseltme |
-| [25 Saniyelik Bloklar Gerçekte Neleri Değiştiriyor](../research/what-25-second-blocks-actually-change) | daha hızlı blok süresine daha derinlemesine bakış |
-| [Ağ Sürdürülebilirliği Mekanizması](./Network_Sustainability_Mechanism.md) | ücretlerin kaldırılması ve yeniden ihracının NU7 etkinleşmesinin sayılarla açıklaması |
-| [Sprout](./Sprout.md) | kullanımdan kaldırılan NU7 havuzu |
+| [Ironwood](./Ironwood.md) | v6 işlemlerini kullanıma sunan serideki önceki yükseltme |
+| [25 Saniyelik Blokların Gerçekte Neleri Değiştirdiği](../research/what-25-second-blocks-actually-change) | daha hızlı blok süresine daha yakından bakış |
+| [Ağ Sürdürülebilirliği Mekanizması](./Network_Sustainability_Mechanism.md) | ücretlerin dolaşımdan çıkarılması ve yeniden verilmesinin NU7 etkinleştirmesiyle nasıl çalıştığı ve ilgili rakamlar |
+| [Sprout](./Sprout.md) | kullanımdan kaldırılan havuz NU7 |
 | [Fonları Kurtarma](../using-zcash/recovering-funds) | Sprout dondurmasının eski fonlar için ne anlama geldiği |
-| [İşlemler](../using-zcash/transactions) | NU7 sonrasında sona erme ve onaylar |
+| [İşlemler](../using-zcash/transactions) | NU7 sonrasında sona erme süreleri ve onaylar |
+
+---
 
 ---
 

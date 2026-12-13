@@ -1,140 +1,76 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Journalist icon"/>  Gudanar da taskar kuɗin al'umma a sirrance da Zcash
+# Gudanar da Taskar Kuɗin Al'umma Mai Kariya ta Sirri da Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Matsakaici - minti 7
-</span>
+<span>Matsakaicin mataki - minti 7</span>
 
-## A taƙaice
+Ku riƙe kuɗaɗen da aka haɗa tare, ku kuma kashe su ba tare da bayyana adadin kuɗin da kuke da shi, tarihin kashe kuɗinku ko waɗanda ke cikin ƙungiyar ba. Wannan jagorar ta shafi DAOs, shirye-shiryen tallafin kuɗi, ƙungiyoyin buɗaɗɗen manhajoji da sauran rukunoni da ke tafiyar da kuɗi tare.
 
-- Yi amfani da adireshoshin karbar kudi masu kariya ta sirri don adana kuɗin gama gari
-- Ƙayyade ganin ma'auni da mu'amalar kudi
-- Raba ayyukan gudanarwa da asalin jama'a
-- Yi amfani da sakonnin sirri don tabbatar da lissafin cikin gida
+## Dalilin da ya sa taskar kuɗin al'umma ta jama'a ke da haɗari
 
-<br/>
+A kan sarkar tubalan da ke bayyane ga jama'a, kowa na iya karanta adadin kuɗin da ke cikin taskar kuɗin al'umma, kowane biyan kuɗi da aka yi da ita, kuma sau da yawa, mutanen da ke bayanta. Wannan yana sa kuɗaɗen su zama abin hari, yana matsa wa yanke shawarar da ya kamata a yi a cikin gida, kuma yana fallasa dabarunku ga duk mai sa ido.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Wa aka tsara wa wannan?
+Taskar kuɗin al'umma Mai kariya ta sirri tana ɓoye adadin kuɗin da ke cikinta, biyan kuɗi da waɗanda ake hulɗa da su, yayin da mambobi za su iya riƙe ƙungiyar da alhaki ta amfani da bayanan da kuka zaɓa ku raba.
 
-- DAOs da al'ummomi
-- Shirye-shiryen tallafin kudi
-- Ƙungiyoyin bude tushe
-- Ƙungiyoyin masu amfani da kuɗin kirifto
-  
+## Abubuwan da kuke buƙata
 
-<br/>
+- wallet mai tallafa wa Zcash, kuma zai fi kyau ya kasance yana da sa hannun ƙofa ko na masu sa hannu da yawa, don kada mutum ɗaya ya mallaki kuɗin. Duba kundin wallet na [wallet directory](/wallets).
+- Bayyanannun dokokin cikin gida game da waɗanda za su iya neman biyan kuɗi, amincewa da shi da aikawa da shi.
+- Wurin da kowa ke iya amfani da shi don adana bayanan taskar kuɗin al'umma, kamar maƙunsar bayanai da ƙungiyar ke adanawa.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Matsalar
+## Yadda za ku tsara shi
 
-Kuɗaɗen al'umma a sarkar tubalan ta jama'a suna bayyana:
-- Jimillar ma'aunin taskar kuɗin al'umma
-- Tarihin kashe kuɗi
-- Asalin masu ba da gudummawa
+### Mataki na 1: Yanke shawarar wanda zai mallaki kuɗin
 
-Wannan yana haifar da haɗurra:
-- Ɗaukar kuɗaɗe a matsayin hari
-- Rikice-rikicen cikin gida saboda matsin lambar bayyanawa
-- Rasa sirrin kudi na dabaru
+Mutum ɗaya da ke riƙe da maɓalli guda ɗaya shi ne wurin gazawa guda ɗaya, ta fuskar rasa maɓallin ko fuskantar matsin lamba. Don kuɗaɗen haɗin gwiwa, ku fi son wallet da ke ba mutane da dama damar amincewa da biyan kuɗi, kamar wallet mai tallafa wa FROST multisig. Idan kun fara da ma'ajin kuɗi guda ɗaya, ku rubuta hakan, kuma ku tsara yadda za ku koma ga ikon haɗin gwiwa.
 
-<br/>
+### Mataki na 2: Ƙirƙiri adireshin karbar kudi na taskar kuɗin al'umma
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Me ya sa Zcash?
+Ku ƙirƙiri wallet na musamman, ku samar da adireshin haɗin gwiwa mai mai karɓa Mai kariya ta sirri. Ku adana kalmar murmurewa a wajen intanet, kuma ku tabbatar da cewa aƙalla mambobi 2 amintattu sun san inda take.
 
-Zcash yana ba al'ummomi damar:
-- Adana kuɗi a sirrance
-- Gudanar da mu'amalar kudi ba tare da bayyana bayanai ba
-- Kula da lissafin cikin gida ba tare da fallasa shi ga jama'a ba
+### Mataki na 3: Ƙayyade ayyuka
 
-<br/>
+Ku raba nauyin aiki:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Abubuwan da kuke buƙata
+- **Ma'ajin kuɗi:** Yana kula da kuɗin, kuma yana aika biyan kuɗin da aka amince da su
+- **Masu bayar da gudummawa:** Suna neman kashe kuɗi
+- **Masu duba:** Suna amincewa da buƙatu a cikin ƙungiyar
 
-- Wallet ɗin Zcash (ko wallet da yawa don raba ayyuka)
-- Tsare-tsaren cikin gida bayyanannu don sarrafa kuɗi
-- Na zaɓi: takardun haɗin gwiwa don bibiyar bayanai
+Ku danganta waɗannan ayyuka da sunayen ɓoye ko sunayen cikin gida, ba da ainihin sunayen jama'a ba.
 
-<br/>
+### Mataki na 4: Karɓi kuɗi cikin sirri
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Jagora mataki-mataki
+Ku wallafa adireshin Mai kariya ta sirri, sannan ku nemi masu bayar da gudummawa su aika daga wallet masu kariya ta sirri. Mai bayar da gudummawar da ya aika daga adireshin da ke bayyane ga jama'a yana fallasa nasa ɓangaren biyan kuɗin.
 
-### Mataki na 1: Ƙirƙiri adireshin karbar kudi na taskar kuɗi mai kariya ta sirri
+### Mataki na 5: Bibiyi kowane motsin kuɗi a cikin gida
 
-- Ƙirƙiri **adireshin z** don taskar kuɗin al'umma
-- Wannan zai zama babban asusun adana kuɗi
+Ku yi amfani da sakonnin sirri tare da bayanan da aka adana a wajen blockchain. Sakon sirri kamar Tallafin kuɗi #12 - Biyan kuɗin mai habbaka manhaja yana danganta kowane biyan kuɗi da shawarar da aka yanke. Ku daidaita bayanan wallet da kundinku kowane wata.
 
+### Mataki na 6: Biya cikin sirri
 
-### Mataki na 2: Ƙayyade ayyuka
+Bayan an amince da biyan kuɗi, ku aika shi daga adadin kuɗin da ke cikin wallet Mai kariya ta sirri zuwa adireshin karbar kudi Mai kariya ta sirri na wanda zai karɓa. Kada ku sanar da adadin kuɗi ko sunayen masu karɓa a kafafen sadarwa na jama'a.
 
-Raba nauyin ayyuka:
-- Ma'aji (yana sarrafa kuɗi)
-- Masu ba da gudummawa (suna neman kashe kuɗi)
-- Masu dubawa (suna amincewa a cikin gida)
+### Mataki na 7: Kai rahoto ga mambobi ba tare da fallasa taskar kuɗin al'umma ba
 
-Ku guji danganta waɗannan ayyuka da asalin jama'a.
+Ku raba taƙaitattun rahotannin kuɗin shiga da kashe kuɗi lokaci zuwa lokaci. Idan mambobi ko masu bincike suna buƙatar tabbatar da lambobin, ku ba su [viewing key](/zcash-tech/viewing-keys), wanda ke nuna ayyukan wallet amma ba ya ba su damar kashe kuɗi.
 
+## Kurakuran da ya kamata a guje musu
 
+- **Amfani da adireshin da ke bayyane ga jama'a don taskar kuɗin al'umma.** Adadin kuɗin da ke ciki da tarihin ma'amaloli za su zama na jama'a.
+- **Wallafa adadin kuɗin ko adireshin tare da sunan mamba na ƙungiya.** Wannan yana danganta taskar kuɗin al'umma da mutane.
+- **Ba mutum ɗaya maɓalli guda ɗaya.** Rasa shi, fuskantar matsin lamba ko samun sabani na iya hana a yi amfani da kuɗin.
+- **Rashin adana kundin cikin gida.** Sirri ba yana nufin rashin bin diddigi ba.
 
-### Mataki na 3: Karɓi kuɗi a sirrance
-
-- Karɓi gudummawa ta adireshin karbar kudi mai kariya ta sirri
-- Ƙarfafa masu ba da gudummawa su aika daga wallet masu kariya ta sirri
-
-
-
-### Mataki na 4: Bibiyi mu'amalar kudi a cikin gida
-
-Yi amfani da:
-- Sakonnin sirri na wallet
-- Rubutun bayanan da ba a kan blockchain ba (misali, takardun haɗin gwiwa)
-
-Misalin sakon sirri: 
- - Tallafin kudi #12 - Biyan kuɗi ga mai habbaka manhaja
-
-
-
-### Mataki na 5: Yi biyan kuɗi a sirrance
-
-- Aika kuɗi ta mu'amaloli masu kariya ta sirri (z → z)
-- Guji bayyana asalin masu karɓa ga jama'a
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kurakuran da ya kamata a guje musu
-
-- Amfani da adireshoshin kuɗi na bayyane ga jama'a don taskar kuɗi  
-- Buga ma'aunin wallet ga jama'a  
-- Rashin bibiyar mu'amalar kudi a cikin gida  
-- Danganta adireshin taskar kuɗi da mutane da za a iya gane su  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Sakamako
-
-Al'ummarku za ta iya:
-- Sarrafa kuɗi cikin aminci
-- Kare masu ba da gudummawa da masu karɓa
-- Aiki ba tare da bayyana dabarun kuɗi ba
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Mai alaƙa
+## Masu alaƙa
 
 - [Wa zai iya ganin Zcash payment](/start-here/who-can-see-your-zcash-payment)
-- [Aika kuɗi ba tare da danganta shi da asali ba](/zcash-use-cases/send-money-without-linking-identity)
- 
+- [Aika Kuɗi Ba Tare da Danganta Shi da Ainihi Ba](/zcash-use-cases/send-money-without-linking-identity)
+- [Adana bayanai da ZEC Mai kariya ta sirri](/zcash-use-cases/keeping-records-with-shielded-zec)
 
-<br/>
+## Ci gaba
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Ci gaba
+**Mataki na 5 cikin 8**
 
-**Mataki na 5 cikin 6**
-
-Kun fahimci yadda ake sarrafa kuɗin gama gari a sirrance.
-
- <br/>
+Kun fahimci yadda ake tafiyar da kuɗaɗen haɗin gwiwa cikin sirri.
 
 ## Mataki na gaba
 
-- [Saita sirrin 'yan jarida](/zcash-use-cases/journalist-privacy-setup)
+- [Karɓar Gudummawa ta Sirri a Matsayin Ƙungiyar Sa-kai ta Amurka](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)

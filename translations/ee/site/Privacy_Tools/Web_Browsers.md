@@ -3,75 +3,39 @@
 </a>
 
 
-# Web Browserwo
 
-## Nya kpui
+# Internet Ƒe Nunyaŋkɔŋlɔwo
 
-* Brave, Mullvad Browser kple Tor Browser nye browser siwo wɔ ɣaɣla ŋu.
-* Ne wò tia browser la, kpɔ fingerprinting resistance, HTTPS, tracking cookie protection kple link tracking.
-* Chrome, Firefox, Edge kple Brave doa HTTPS kadodoa ƒe ŋuɖoɖo kple hybrid post-quantum key exchange (ML-KEM) le kɔkɔe me.
-* Brave Wallet kpɔa ɣaɣla ZEC gaɖoɖowo le desktop dzi tso version 1.77 me (April 2025).
+Wò browser kpɔ nu sia nu si wòwɔ le internet dzi, eye eyae nye teƒe bɔbɔe wu si sitewo ate ŋu atsɔ akpɔ wò. Axadzinɔŋɔŋ sia toa browser etɔ̃ siwo tsɔ ɣaɣla [privacy] ŋu wɔ dɔ me, tsɔ nu siwo wòle be nàkpɔ ne èle browser aɖe tia la ɖoƒe, eye egblɔ ale si Zcash sɔ ɖe eŋu.
 
-## Nyatakakawo ƒe gɔmeɖeɖe
+## Tiaɖoɖo etɔ̃wo ƒe susu
 
-### Browser siwo wɔ ɣaɣla ŋu
+| Browser | Esi wòle nyuie na | Nu si ewɔna |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Zãzã le gbe sia gbe me | Etsia adawo kple tracker siwo ɖea ɣaɣla ƒe ŋu, eye etsia third-party ƒe data dzraɖoɖi hã. Eƒe crypto gakotoku si woe ɖo ɖe eme la wɔ dɔ kple Zcash. |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Tracking kple fingerprinting tsia | Mullvad VPN kple Tor Project wɔe. Etsɔ Tor Browser ƒe fingerprinting-tsiaɖoɖo zã, gake mewɔa dɔ kple Tor ɖoɖonu o, eya ta ele be woakpe ɖe VPN ŋu. |
+| [Tor Browser](https://www.torproject.org/download/) | Nɔnɔme si me woanya wò o | Eɖo wò internet ƒe nuɖoɖowo ɖo ɖe Tor ɖoɖonu dzi, si ɣla wò IP gaɖoƒe ƒe dzesi ɖe site siwo nèle yame la ŋu. |
 
-1. **Brave:** Eyae nye browser siwo ŋu woƒe ŋkɔ dze ŋgɔ eye wozɔ nyuie wu le asitsatsa ŋkeke siawo me. Eŋlɔa ad siwo dea ɣaɣla ŋu kple trackerwo. Esi dzea ame bubuwo ƒe data ɖoɖo ɖa.
+Le Tor Browser me la, mègaɖo add-on alo plug-in bubuwo ɖe eŋu o. Woate ŋu atrɔ ale si browser-uwò fia site aɖe, si ana be woakpɔ wò ŋu bɔbɔe, eye wo dometɔ aɖewo ate ŋu aɖe wò IP gaɖoƒe ƒe dzesi nyateƒetɔ ɖe eme. Nu bubuwo tso Tor ŋu la, kpɔ [Tor kple I2P](/privacy-tools/tor-and-i2p). Le telefonu dzi la, browser la va kple operating system la; kpɔ [GrapheneOS](/privacy-tools/grapheneos).
 
-2. **Mullvad:** Internet browser si wɔ ɣaɣla ŋu, si Mullvad VPN kple Tor Project wɔ dɔ ɖe edzi ɖekae. Wɔe be tracking kple fingerprinting nanye sue
+## Nu si wòle be nàkpɔ le browser me
 
-3. **Tor:** Browser sia dzia plugins abe Flash, RealPlayer, QuickTime kple bubuwo ene; woate ŋu adzra wo be woɖe wò IP gaɖoƒe ƒe dzesi afia. Míele ŋuɖoɖo be nàɖo add-on alo plugin bubuwo ɖe Tor Browser ŋu o
+- **Fingerprinting tsiɖeŋu.** Sitewo ate ŋu anya wò le wò software, hardware kple ɖoɖowo me. Tia browser si ana be zãlaawo nanɔ abe woɖe wo ɖe ɖeka ene, alo si ɖea nu si sitewo ate ŋu akpɔ la dzi.
+- **HTTPS le teƒe sia teƒe.** HTTPS ɖea internet ƒe kadodo la ƒu, eya ta ame siwo le network la dzi mate ŋu axlẽ nu si le eme alo akpɔ nyatakakawo kple cookies si nèle zãm o. Tia browser si ate ŋu aɖo HTTPS dzi eye ana wò nya ne site aɖe mewɔa dɔ kple eŋu o.
+- **Tracker kple cookie tsiaɖoɖo.** Page geɖewo wɔa third-party tracker siwo me woƒoa eye woakpɔ o, siwo xlẽa eye woŋlɔa cookies hena wò kpɔkpɔ le sitewo dome. Tia browser si etsia wo.
+- **Sitewo dome tracking ɣaɣlaɖoɖo.** Ne èzi link aɖe la, browser ƒe dɔwɔnuwo ate ŋu agblɔ site evelia la nu le teƒe si nètso va. Tia browser si ɖea mɔ na sitewo be woatsɔ tracking data mawo aƒo nu o.
+- **Extensions dzodzro.** Extensions ate ŋu ʋu mɔ na seɖoƒe ƒe gɔmesese. Ɖo wo ɖe eme tso teƒe si wòɖoa dzi ɖe edzi ko, eye nàɖe wo ƒe xexlẽdzesi sue.
+- **Dzɔdzɔme yeye.** Wokpɔa browser ƒe vɔ̃ɖiwo ɖe eme ɖesiaɖe, eya ta nàkpɔ be browser-uwò nye yeye.
 
+## Brave kple Zcash
 
-### Nu kae wòle be nàbu ŋu ne wò tia Internet Browser?
+Brave Wallet nye gakotoku si wode ɖe Brave browser me, eye ewɔa dɔ kple ɣaɣla Zcash. Le Brave ƒe [announcement](https://brave.com/blog/shielded-zcash/) nu la, ɣaɣla gaɖoɖowo va ɖo desktop dzi le April 2025 me kple version 1.77, eye wogblɔ be Android kple iOS ava emegbe. Brave Wallet hã wɔa dɔ kple ɖoɖonu geɖe dome ɖɔli ɖɔli siwo me Zcash hã le, to NEAR Intents dzi.
 
-Ne wò tia Internet browser, nu aɖewo le si wòle be nàkpɔ: Wotsɔa ɖeɖeɖe eye wodea security vulnerability kple exploitwo afia zi geɖe. Wotea browser aɖewo ƒe ŋu kpɔ le mɔ aɖe nu, gake browser aɖewo le siwo na amewo ate ŋu azɔ Internet eye womana woƒe ŋkɔwo nanye dɔmedzoe - [Tor browser](https://download.torproject.org/), abe kpɔɖeŋu ene.
+Zãla aɖewo gblɔ nu siwo womeate ŋu awɔ o le Zcash Community Forum dzi le August 2025 me, eye woate ŋu atrɔ tso ɣemaɣi: ne woɖo gakotoku aɖe ɖo tso eƒe gadzraɖoɖi nya me la, eɖo nu siwo le nuwo ƒe ʋuʋuɖi me ko; ɣaɣla akɔntabubu ɖeka ko wòle; eye womate ŋu aɖo ga tso ɣaɣla gaɖoƒe ƒe dzesi dzi ayi nuwo ƒe ʋuʋuɖi me o ([forum post](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). Xlẽ [Brave Wallet guide](/guides/brave-wallet-guide) eye kpɔ nɔnɔme si li fifia hafi nàdzra ga le afi ma.
 
-**Fingerprinting**: Ne wòedi be nàɖe nuwo ɣaɣla abe software si wòde ɖe wò mɔ̃ ŋu, hardware configuration kple bubuwo ene, bu browser si me fingerprinting resistance feature le ŋu.
+## Axadzinɔŋɔŋ ƒe akpa bubuwo
 
-**HTTPS Test**: Nu bubu si wòle be nàbu ŋu ne wò tia Internet browser nye HTTPS Test protocol, si kpena ɖe website kadodowo ɣaɣlaŋlɔŋlɔ me eye wòɣla cookies, URLs kple metadata ɖeɖe siwo le ŋu vevie. Kple HTTPS la, wotsɔ kadodoa ɣaɣlaŋlɔŋlɔ, eye ame bubu aɖeke si le network la me mate ŋu axlẽ nyatakaka siwo le server kple wò browser dome o.
-
-**Tracking Cookie Protection**: Tsɔe kpe ɖe eŋu be Internet ƒe page geɖe ƒe akpa gã le hidden third-party trackers siwo nye; tracker siawo xlẽa eye wotsɔa cookies ŋlɔ ɖe wò browser me. Cookies siawo ate ŋu awɔ nu vɔ̃, elabena woate ŋu azã wo atsɔ akpɔ wò browser zɔzɔ le websitewo dzi; be nàtsɔ tracking sia ɖa la, tia Internet browser si dzia browsing cookies siwo wome nya o.
-
-**Navigation Test**: Ne wòle Internet page ɖeka tso ɖeka dzi zɔm la, wòakpɔ link geɖe (awo dometɔ aɖewo nye link siwo le page la me, eye bubuwo kplɔa wò yi website bubu). Ne wòzi link siawo dzi la, browser API aɖewo na site gbãtɔ la ate ŋu agblɔ nu na site evelia. Be nàɖo eŋu la, tia Internet browser si wɔa ɖoɖo be websitewo magblɔ tracking data na wo nenyra wòzi link dzi o. Ne wòle browser si wòbu be ate ŋu awɔ dɔ na wò ŋu tiam la, kpɔe be eƒe ɣaɣla ƒe nudzɔdzɔwo sesẽ eye eƒe dɔwɔnu veviwo le eme, abe ad blocker siwo woɖo ɖe eme kple bubuwo ene. Tsɔ kpe ɖe eŋu be Internet browser siawo geɖe na extensions kple add-ons zã, eye ɣeaɖewoɣi extensions siawo ate ŋu ade security riskwo; kpe ɖe ŋu be wòɖo extensions siawo tso ecosystem si le dedie alo gɔmeɖoanyi si wòka ɖe dziwo me.
-
-### Post-quantum ɣaɣlaŋlɔŋlɔ le browserwo me
-
-HTTPS kadodo ɖesiaɖe dzea egɔme kple key exchange. Quantum computer si le ŋusẽ geɖe ŋu ate ŋu abɔ key exchange xoxoa, eye traffic si wotsɔe ɖo xoxo la ate ŋu woɖe ɣaɣlaŋlɔŋlɔ ɖa emegbe.
-
-Browser gãwo tsɔa post-quantum algorithm si woyɔna be ML-KEM kpe ɖe hatua sia ŋu fifia. Wotsɔa eƒo kple key exchange xoxo X25519, ale be dɔwɔla vɔ̃ ate ŋu abɔ wo eveawo. Chrome ɖo hybrid ML-KEM ɖe kɔkɔe me le version 131 me le 2024. Firefox, Edge kple Brave hã zãa esia le kɔkɔe me le version siwo li fifia me.
-
-Àte ŋu akpɔ wò browser ŋutɔ le [Cloudflare Radar](https://radar.cloudflare.com/post-quantum). Page la fia key exchange si wò kadodo la zã.
-
-Dzɔdzɔ sia dea kadodo si le wò browser kple website la dome ko ŋu. Website certificates zãa signatures xoxo fifia. Wole post-quantum certificates wɔwɔ le testing me, eye Chrome kple Cloudflare le dɔ wɔm ɖe Merkle Tree Certificates ŋu.
-
-### Brave Browser Zcash Wallet ƒe kadodo
-
-> **Nudzɔdzɔ:** Brave Wallet tsɔ ɣaɣla ZEC gaɖoɖowo kpe ɖe desktop ŋu le version 1.77 me, si woɖe le April 2, 2025 ([Brave announcement](https://brave.com/blog/shielded-zcash/)). Kpɔ [Wallets](/using-zcash/wallets) be nàkpɔ feature siwo li fifia.
-
-Brave browser le web3 ecosystem ƒe mɔ dzem. Aleke? Unstoppable domains siwo sɔ wu 2 million ate ŋu wozã fifia be woafia decentralized websites. Kple Brave Browser ƒe security features sesẽwo, amewo ate ŋu akpɔ Internet be womale woƒe nudzɔdzɔ kpɔm o. Brave kple Zcash le ɖekae be woatsɔ ɣaɣla dɔwɔnu yeye ava Web3 ecosystem me. Benɔnyawo kpee la, Brave akpe ɖe Zcash protocol ŋu kaba to Brave ƒe crypto wallet si le eme nu, be woatrɔ crypto gaɖoɖowo. Kadodo sia ana amewo ate ŋu ade ZEC ɖe dedie me, aɖo, atsɔe aɖo, eye woaxɔe bɔbɔe, kple cryptocurrency bubuwo hã. Dɔwɔwɔ le Brave Internet browser kple Zcash dome ana nudzɔdzɔ yeyewo, elabena amewo akpɔ ŋusẽ geɖe ɖe woƒe Web3 dɔwɔwɔ dzi.
-
-Nu bubu si le vevie le Brave browser kple Zcash kadodo me nye nyaŋlɔŋlɔ si le ɣaɣla me eye si ha nuɖo agni; Brave, ECC, kple Filecoin Foundation team le mɔ dze ge me na feature si wɔ ɣaɣla ŋu le Brave browser me - dɔwɔwɔ sia di be woana nya siwo ɣaɣla eye woaɖo media to Zcash protocol nu. Le afisia, InterPlanetary File System (IPFS) awɔ dɔ vevi be woana storage si le dedie na content si woɣla ɣaɣlaŋlɔŋlɔ.
-
-## Nɔnɔmetata / Nɔnɔmetata si na wòse egɔme
-
-Internet zɔzɔ le abe zɔzɔ le tɔtrɔƒe gã aɖe me ene. Trackers nye asitsala siwo dze wò yome tso duka ɖeka me yi duka bubu me, eye woŋlɔa nu sia nu si wòkpɔ ɖi. Browser si wɔ ɣaɣla ŋu ɖoa hood ɖe wò ta me le amewo dome. Asitsala la kpɔa be ame aɖe va ge me, gake mate ŋu anya be wòe nye esi o.
-
-HTTPS nye tube si woɖe ɖoɖo me le wò kple duka ɖesiaɖe dome. Post-quantum HTTPS tsɔa seal yeye evelia kpe ɖe eŋu, ale be quantum computer si ava le etsɔ la ate ŋu abɔ wo eveawo.
-
-## Mɔ siwo womelɔ̃na o
-
-- **Bu be private alo incognito mode nye anonymity.** Private mode ɖea local history ɖa. Wò IP gaɖoƒe ƒe dzesi le websitewo kple wò network ŋku me. Tor Browser ƒoa eɣla.
-- **Tsɔ extensions kpe ɖe Tor Browser ŋu.** Add-on kple plugin bubuwo ate ŋu aɖe wò IP gaɖoƒe ƒe dzesi afia, eye wò browser na fingerprinting bɔbɔe.
-- **Ðo extensions tso gɔmeɖoanyi siwo wònya o me.** Zã official stores kple developers siwo wòka ɖe dzi.
-- **Bu be HTTPS ɣla nu sia nu.** HTTPS ɣla page ƒe content. Cookies kple fingerprinting hã wɔa dɔ to HTTPS me.
-- **Ðo mɔ be post-quantum HTTPS akpɔ wò ZEC ta.** Edea browser kadodoa ko ŋu. Zcash gaɖoɖowo zɔa ɖe Zcash ŋutɔ ƒe cryptography dzi. Kpɔ [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum).
-- **Xlẽ Brave kple Zcash ƒe akpa abe etsɔ me plan ene.** ɣaɣla ZEC le Brave Wallet me do go le 2025. Kpɔ [Wallets](/using-zcash/wallets) be nàkpɔ feature siwo li fifia.
-
-## Akpa siwo kpe ɖe eŋu
-
-- [Tor kple I2P](/privacy-tools/tor-and-i2p): ɣla wò IP gaɖoƒe ƒe dzesi kple network ƒe metadata.
-- [VPN kple dVPN](/privacy-tools/vpn-and-dvpn): ɣla traffic le wò device kple network dome.
-- [Secure Messengers](/privacy-tools/secure-messengers): chat si wotsɔ ɣaɣlaŋlɔŋlɔ wɔ tso asi va asi kple Zcash nya kpui.
-- [Wallets](/using-zcash/wallets): Brave Wallet kple gakotoku bubu siwo wɔ dɔ kple ZEC.
-- [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum): nu si Zcash dea ŋu ɖe quantum attackwo ŋu fifia.
+- [Tor kple I2P](/privacy-tools/tor-and-i2p)
+- [VPN & dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Secure Messengers](/privacy-tools/secure-messengers)
