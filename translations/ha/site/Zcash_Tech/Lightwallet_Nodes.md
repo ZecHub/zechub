@@ -7,11 +7,12 @@
 
 ## A taƙaice
 
-* Yawancin mutane suna amfani da Zcash ta wallet Mai sauki (light wallet), wanda ba ya sauke dukkan sarkar tubalan. Maimakon haka, yana magana da sabar da ta riga ta yi wannan aikin.
-* Manhajoji uku ne aka fi amfani da su wajen yi wa wallet Mai sauki hidima a yau: **lightwalletd** (na asali, Go), **Zaino** (mai ƙididdige bayanan Rust), da ztreamer (mai ƙididdige bayanan Rust mai sauri daga Zcash Labs, wanda ke tafiyar da cibiyar fastz.cash ta jama'a).
+* Yawancin mutane suna amfani da Zcash ta wallet Mai sauki (light wallet), wadda ba ta sauke dukkan sarkar tubalan. Maimakon haka, tana magana da sabar da ta riga ta yi wannan aikin.
+* Manhajoji uku ne aka fi amfani da su wajen yi wa wallet Mai sauki hidima a yau: **lightwalletd** (na asali, Go), **Zaino** (mai ƙididdige bayanan Rust), da **ztreamer** (mai ƙididdige bayanan Rust mai saurin aiki daga Zcash Labs, wanda ke tafiyar da cibiyar fastz.cash ta jama'a).
 * Maballan ku ba sa barin na'urarku, kuma sabar ba za ta iya kashe kuɗinku ko karanta adadin kuɗi da sakonnin sirri da ke cikin mu'amalolin kudi masu kariya ta sirri gaba ɗaya ba.
 * Abin da sabar za ta iya ganowa cikin sauƙi shi ne adireshin IP ɗinku da lokacin ayyukanku — mu'amalolin kudi masu kariya ta sirri suna kare abubuwan da ke kan blockchain, ba alaƙarku da sabar ba.
 * Tor yana cire alamar adireshin IP; yana samuwa a wallet ɗin da aka gina bisa `zcash_client_backend`, kuma a cikin ZODL yana cikin saitunan Advanced Settings.
+* ZODL na Android (3.20.0 da sigogin baya) ma yana ɓoye adireshin IP ɗinku ta tsohuwa ta hanyar haɗi mai zaman kansa ta [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): wani mai isar da saƙo yana ganin adireshin IP ɗinku amma ba buƙatunku ba, kuma ƙofar ZODL tana ganin buƙatunku amma ba adireshin IP ɗinku ba.
 * Kuna iya canza sabar da wallet ɗinku ke amfani da ita, ko ku tafiyar da taku — lightwalletd, Zaino, da ztreamer duk buɗaɗɗen tushe ne.
 
 ## Bayani na Asali
@@ -77,6 +78,10 @@ A cikin **ZODL**, Tor yana cikin saitunan Advanced Settings. Bayanan sabon sigar
 
 Akwai abubuwa biyu da ya kamata a lura da su. Tor yana ɓoye adireshin IP ɗinku daga sabar, amma ba ya canza abin da sabar ke koya daga buƙatun da kuke yi. Kuma hanyar sadarwar onion tana ƙara jinkiri, don haka daidaita bayanai kan ɗauki lokaci mai tsawo. Tafiyar da sabar taku tana guje wa batun amana ta wata hanya, domin a lokacin ku ne mai tafiyar da ita.
 
+### Haɗi na sirri ta hanyar OHTTP
+
+Tun daga 3.20.0 (Nuwamba 2026), ZODL na Android yana haɗuwa da sabobinsa ta [Oblivious HTTP](/zcash-tech/oblivious-http) ta tsohuwa. Wallet ɗin yana rufe kowace buƙata da aka aika zuwa ƙofar sadarwa ta ZODL ta amfani da OHTTP, sannan ya aika ta ta hanyar relay da wani ma'aikaci mai zaman kansa ke tafiyarwa. Relay ɗin yana ganin adireshin IP ɗinku amma ba ya ganin buƙatar; ƙofar sadarwa da lightwalletd da ke bayanta suna ganin buƙatar amma adireshin relay kaɗai suke gani. Wannan yana kare ku ne kawai muddin ma'aikatan relay da ƙofar sadarwa ba su haɗa bayanansu ba, kuma yana shafar sabobin ZODL kaɗai, ba sabar da kuka zaɓa da kanku ba.
+
 ### Zaino, mai ƙididdige bayanan Rust
 
 [Zaino](/zcash-tech/zaino) mai ƙididdige bayanai ne da ƙungiyar Zingo ta rubuta da Rust, an kuma gina shi don maye gurbin lightwalletd a matsayin wani ɓangare na aikin dakatar da amfani da zcashd. Yana yi wa wallet Mai sauki, wallet masu cikakken bayanai, da masu binciken tubalin bayanai hidima, yana karanta bayanan chain da “ko dai Zebra ko cikakken mai tabbatar da sahihanci na zcashd” ke riƙe.
@@ -130,6 +135,8 @@ Hanyoyin menu da ke ƙasa sun yi daidai lokacin da aka sabunta wannan shafi, amm
 
 A da ana kiranta Zashi. Danna alamar cog da ke saman kusurwar dama, sannan Advanced Settings. Tor yana a wannan allon. ZODL kuma tana bayar da gajeriyar hanyar Switch server idan sabar ta tsufa kuma hakan ya jawo rashin daidaita bayanai.
 
+Tun daga 3.20.0, akan Android, allon uwar garken yana da hanyoyin haɗi guda uku: **Na sirri** (sabar ZODL ta hanyar OHTTP, tsohuwar zaɓi), **Na jama'a** (sabar jama'a mafi sauri, ana sauyawa kai tsaye) da **Na hannu** (uwar garken da kuka zaɓa, har da ta musamman). Sabar ta musamman da aka saita kafin sabuntawar tana nan yadda take.
+
 #### Zkool
 
 Wanda ya gaji Ywallet, daga mai haɓaka manhaja ɗaya (Ywallet kanta ba a ƙara kula da ita, kuma ba za ta iya bin hanyar sadarwa bayan Ironwood ba). Danna alamar gear (Open Settings) a saman allon asusu, sannan Light Node Server. Maɓallin jeri na kusa da shi yana ba ku damar zaɓar daga sabar da aka sani, kuma maɓallin Direct / Tor / Nym / Proxy da ke ƙasa yana saita yadda wallet ke haɗuwa.
@@ -164,12 +171,13 @@ Wallet Mai sauki suna ba ku damar amfani da pool mai kariya ta sirri ba tare da 
 
 ## Shafuka Masu Alaƙa
 
-- [Wa Zai Iya Ganin Zcash Payment](/start-here/who-can-see-your-zcash-payment) — bayani na matakin farko kan wannan tambayar.
-- [Abin Da Mai Binciken Tubalin Bayanai Zai Iya Gani](/zcash-tech/what-a-block-explorer-can-see) — abin da ake iya gani a blockchain, sabanin abin da ake iya gani a sabar.
-- [Zaino](/zcash-tech/zaino) — zane-zanen tsarin aiki da rawar da mai ƙididdige bayanan Rust ke takawa.
-- [Zinder](/zcash-tech/zinder) — mai ƙididdige bayanan alpha na Zcash Foundation, wanda ke yi wa wallet Mai sauki hidima ta adaftar da ta dace da lightwalletd.
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — cikakken mai tabbatar da sahihanci da sabar wallet Mai sauki ke karɓar bayanai daga gare shi.
-- [Zcash Daidaita Bayanan Wallet](/zcash-tech/zcash-wallet-syncing) — yadda wallet ɗinku ke sarrafa taƙaitattun tubalan bayanan da sabar ke aikawa.
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — mai ƙididdige bayanan Rust mai sauri da cibiyar fastz.cash ke amfani da shi.
+- [Wa Zai Iya Ganin Zcash Payment](/start-here/who-can-see-your-zcash-payment) — bayanin wannan tambaya a matakin farko.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — yadda haɗin sirri na ZODL ke ɓoye adireshin IP ɗinku daga sabobinsa, da yadda yake kwatanta da Tor.
+- [Abin da Mai Binciken Tubalin Bayanai Zai Iya Gani](/zcash-tech/what-a-block-explorer-can-see) — abin da ake iya gani a kan blockchain, sabanin abin da ake iya gani a sabar.
+- [Zaino](/zcash-tech/zaino) — zane-zanen gine-gine da faɗaɗɗiyar rawar mai tsara bayanan Rust.
+- [Zinder](/zcash-tech/zinder) — mai tsara bayanan alpha na Zcash Foundation, wanda ke ba wallet masu sauƙi sabis ta hanyar adaftan da ya dace da lightwalletd.
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — validator ɗin da sabar wallet mai sauƙi ke karanta bayanai daga gare shi.
+- [Zcash Daidaita Wallet](/zcash-tech/zcash-wallet-syncing) — yadda wallet ɗinku ke sarrafa ƙananan tubalan bayanan da sabar ke aikawa.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — mai tsara bayanan Rust mai saurin aiki da hanyar sadarwar fastz.cash ke amfani da shi.
 
 **An sabunta ta ƙarshe:** Nuwamba 2026

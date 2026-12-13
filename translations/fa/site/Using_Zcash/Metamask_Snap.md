@@ -8,17 +8,17 @@
 
 ## پیش از شروع
 
-- **MetaMask روی رایانهٔ رومیزی.** افزونهٔ Chrome، Edge یا Firefox را با [latest version](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) نصب کنید تا Snaps پشتیبانی شود.
+- **MetaMask روی رایانهٔ رومیزی.** افزونهٔ Chrome‏، Edge یا Firefox را با [latest version](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) نصب کنید تا Snaps پشتیبانی شود.
 - **عبارت بازیابی پشتیبان‌گیری‌شده.** Snap کلیدهای Zcash شما را از حساب MetaMask استخراج می‌کند.
 - **اتصال پایدار.** کیف‌پول باید با شبکهٔ Zcash همگام‌سازی شود.
-- **دارایی.** ETH برای مبادله با ZEC، یا ZEC برداشت‌شده از یک صرافی.
+- **دارایی.** ETH برای مبادله با ZEC‏، یا ZEC برداشت‌شده از یک صرافی.
 
 > **از عبارت بازیابی خود محافظت کنید.** این عبارت هم ETH و هم ZEC شما را کنترل می‌کند.
 
 ## 1. Zcash Snap را نصب کنید
 
 1. فهرست Snaps[MetaMask](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/) را باز کنید.
-2. **کیف‌پول محافظت‌شدهٔ Zcash** را پیدا کنید (که با نام **WebZjs Zcash Snap** هم فهرست شده است)، منتشرشده از سوی ChainSafe.
+2. **کیف‌پول محافظت‌شدهٔ Zcash** را پیدا کنید (که با نام **WebZjs Zcash Snap** هم فهرست شده است)‏، منتشرشده از سوی ChainSafe.
 3. روی **افزودن به MetaMask** کلیک کنید.
 4. مجوزها را بررسی و تأیید کنید: **مدیریت حساب‌های Zcash** و **ذخیرهٔ داده‌ها روی دستگاه شما**.
 
@@ -26,7 +26,7 @@
 
 ## 2. افزودن شبکه (اختیاری)
 
-افزودن شبکه اختیاری است. با این کار، جزئیات شبکه و پیوندهای کاوشگر برای MetaMask در دسترس قرار می‌گیرد. در MetaMask، گزینهٔ **افزودن شبکه** را انتخاب کنید و مقادیر زیر را وارد کنید.
+افزودن شبکه اختیاری است. با این کار، جزئیات شبکه و پیوندهای کاوشگر برای MetaMask در دسترس قرار می‌گیرد. در MetaMask‏، گزینهٔ **افزودن شبکه** را انتخاب کنید و مقادیر زیر را وارد کنید.
 
 **BNB Smart Chain**
 
@@ -48,7 +48,7 @@
 | نشانی RPC | `https://zjs.zec.rocks` |
 | نماد | ZEC |
 
-`https://zjs.zec.rocks` یک سرور lightwalletd سازگار با WebZjs (gRPC-web) است که zec.rocks (@emersonian) آن را اجرا می‌کند. برای testnet، از `https://zjs.zec.rocks/testnet` استفاده کنید. اگر خودتان کیف‌پول وب WebZjs را میزبانی می‌کنید، این مقدار را روی `LIGHTWALLETD_PROXY` تنظیم کنید.
+`https://zjs.zec.rocks` یک سرور lightwalletd سازگار با WebZjs (gRPC-web) است که zec.rocks (@emersonian) آن را اجرا می‌کند. برای testnet‏، از `https://zjs.zec.rocks/testnet` استفاده کنید. اگر خودتان کیف‌پول وب WebZjs را میزبانی می‌کنید، این مقدار را روی `LIGHTWALLETD_PROXY` تنظیم کنید.
 
 ## 3. اتصال به کیف‌پول WebZjs
 
@@ -74,18 +74,18 @@
 
 ## 5. ارسال و دریافت ZEC
 
-1. در WebZjs، گزینهٔ **انتقال موجودی** را باز کنید.
+1. در WebZjs‏، گزینهٔ **انتقال موجودی** را باز کنید.
 2. **آدرس محافظت‌شدهٔ گیرنده** و **مبلغ** را وارد کنید.
 
 ![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-3. با امضای تراکنش در MetaMask، آن را تأیید کنید.
+3. با امضای تراکنش در MetaMask‏، آن را تأیید کنید.
 
 پس از تأیید تراکنش، وجه دریافتی در WebZjs نمایش داده می‌شود.
 
 ## 6. بررسی و عیب‌یابی
 
-MetaMask، ZEC را مستقیماً فهرست نمی‌کند؛ بنابراین برای دیدن موجودی به‌روز خود، WebZjs را بررسی کنید. اگر مشکلی پیش آمد:
+MetaMask‏، ZEC را مستقیماً فهرست نمی‌کند؛ بنابراین برای دیدن موجودی به‌روز خود، WebZjs را بررسی کنید. اگر مشکلی پیش آمد:
 
 - مطمئن شوید ChainSafe Snap رسمی را نصب کرده‌اید.
 - بررسی کنید که تنظیمات شبکه درست باشند.

@@ -1,44 +1,44 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Zcash_Node_RPC_and_Indexing.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редагувати сторінку"/>
 </a>
 
-# Практичний посібник: RPC вузла Zcash та індексування блокчейну
+# Практичний посібник: Zcash RPC вузла та індексація Блокчейну
 
-Ця сторінка — збірник рецептів для взаємодії з запущеним повним вузлом Zcash через JSON-RPC і підключення індексатора, який можуть запитувати легкі гаманці та оглядачі. Це **не** другий посібник зі встановлення.
+Ця сторінка — практичний посібник із взаємодії із запущеним Zcash повним вузлом через JSON-RPC і підключення індексатора, до якого можуть звертатися легкі гаманці та оглядачі. Це **не** ще один посібник зі встановлення.
 
-Щоб дізнатися, як запустити стек після `zcashd` (Zebra + Zallet, необов’язковий Zaino, порти, томи, двофазне завантаження), скористайтеся сторінкою [Z3 Stack](/zcash-tech/z3-stack) та [репозиторієм Z3](https://github.com/ZcashFoundation/z3). Довідкову інформацію про консенсусний вузол дивіться на сторінках [Повні вузли](/zcash-tech/full-nodes) та [повний вузол Zebra](/zcash-tech/zebra-full-node).
+Інструкції з розгортання стека після `zcashd` (Zebra + Zallet, за бажанням Zaino, порти, томи, двоетапне завантаження) наведено на сторінці [Z3 Stack](/zcash-tech/z3-stack) та в [репозиторії Z3](https://github.com/ZcashFoundation/z3). Відомості про вузол консенсусу див. у розділах [Повні вузли](/zcash-tech/full-nodes) та [Zebra Повний вузол](/zcash-tech/zebra-full-node).
 
-`zcashd` припинив підтримку 18 липня 2026 року. Нова робота операторів має бути спрямована на Zebra (або [Zakura](/zcash-tech/zakura-node)) разом із гаманцем/індексатором, а не на `zcashd`.
+`zcashd` завершив життєвий цикл 18 липня 2026 року. Нові завдання оператора мають бути орієнтовані на Zebra (або [Zakura](/zcash-tech/zakura-node)) разом із гаманцем/індексатором, а не на `zcashd`.
 
 ---
 
-## Коротко
+## Стисло
 
-* **JSON-RPC** — це спосіб, яким оператори та гаманці запитують у вузла вершину ланцюга, піри й (у процесі гаманця) баланси. У Z3 Zebra надає RPC вузла; Zallet надає RPC гаманця.
-* **Regtest** — правильне місце для вивчення викликів. rpc-router Z3 на `http://127.0.0.1:8181` приймає `zebra` / `zebra` і пересилає методи вузла до Zebra, а методи гаманця — до Zallet.
-* **Mainnet і testnet** використовують автентифікацію cookie на Zebra. Не копіюйте ім’я користувача/пароль regtest на публічний вузол.
-* **Індексування** — окреме завдання від валідації. Zebra виконує валідацію. [Zaino](/zcash-tech/zaino) (Z3 `--profile indexer`) надає gRPC, сумісний з lightwalletd. [Ztreamer](https://github.com/zcashlabs/ztreamer) — це індексатор на основі Zakura; Z3 його не постачає.
-* JSON-RPC Zaino і необов’язковий gRPC індексатора Zebra призначені для loopback або довіреної мережі. Не відкривайте їх без автентифікації в публічному інтернеті.
+* **JSON-RPC** — це спосіб, у який оператори й гаманці запитують у вузла дані про верхівку ланцюга, вузли-учасники та (у разі процесу гаманця) баланси. У Z3 Zebra надає RPC вузла; Zallet надає RPC гаманця.
+* **Regtest** — найкраще середовище для ознайомлення з викликами. rpc-router Z3 на `http://127.0.0.1:8181` приймає `zebra` / `zebra` і перенаправляє методи вузла до Zebra, а методи гаманця — до Zallet.
+* **Mainnet і testnet** використовують автентифікацію за cookie на Zebra. Не копіюйте ім’я користувача й пароль regtest на публічний вузол.
+* **Індексація** — окреме завдання від перевірки. Zebra виконує перевірку. [Zaino](/zcash-tech/zaino) (`--profile indexer` Z3) надає gRPC, сумісний із lightwalletd. [Ztreamer](https://github.com/zcashlabs/ztreamer) — індексатор на основі Zakura; він не постачається у складі Z3.
+* JSON-RPC Zaino і необов’язковий gRPC-індексатор Zebra призначені для loopback або довіреної мережі. Не відкривайте до них неавтентифікований доступ у публічному інтернеті.
 
 ---
 
 ## Який процес відповідає на який виклик
 
-| Ви хочете | Звертатися до | Порт хоста Z3 mainnet | Примітки |
+| Потрібно | Звертайтеся до | Порт хоста Z3 mainnet | Примітки |
 | --- | --- | --- | --- |
-| Вершина ланцюга, піри, `getblockchaininfo` | JSON-RPC Zebra | 8232 | Автентифікація cookie |
-| Баланс гаманця, адреси, надсилання | RPC Zallet | 28232 | Окремий процес; бета-програмне забезпечення |
-| Компактні блоки для легких гаманців | gRPC Zaino | 8137 | Лише з `--profile indexer`; відкритий текст h2c |
-| Проксі JSON-RPC для оглядача / крана | JSON-RPC Zaino | 8237 | Лише довірена мережа |
-| Практикувати все вищезазначене без синхронізації | rpc-router Z3 regtest | 8181 | Ім’я користувача `zebra` / пароль `zebra` |
+| Верхівка ланцюга, вузли-учасники, `getblockchaininfo` | JSON-RPC Zebra | 8232 | Автентифікація за cookie |
+| Баланс гаманця, адреси, надсилання | RPC Zallet | 28232 | Окремий процес; бета-версія ПЗ |
+| Компактні блоки для легких гаманців | gRPC Zaino | 8137 | Лише з `--profile indexer`; незашифрований h2c |
+| JSON-RPC-проксі для оглядача / криптокрана | JSON-RPC Zaino | 8237 | Лише для довіреної мережі |
+| Практикуйте все перелічене без синхронізації | Z3 regtest rpc-router | 8181 | Ім’я користувача `zebra` / пароль `zebra` |
 
-Матриця портів і назви проєктів Compose: [Z3 Stack](/zcash-tech/z3-stack) та [`z3-contract.yaml`](https://github.com/ZcashFoundation/z3/blob/main/z3-contract.yaml).
+Таблиця портів і назви проєктів Compose: [Z3 Stack](/zcash-tech/z3-stack) та [`z3-contract.yaml`](https://github.com/ZcashFoundation/z3/blob/main/z3-contract.yaml).
 
 ---
 
-## Спершу попрактикуйтеся на regtest
+## Спочатку попрактикуйтеся в regtest
 
-З checkout Z3, після `./scripts/regtest-init.sh` і `docker compose --env-file .env.regtest up -d`:
+У каталозі Z3 після виконання `./scripts/regtest-init.sh` і `docker compose --env-file .env.regtest up -d`:
 
 ```bash
 # Node method (Zebra)
@@ -52,19 +52,19 @@ curl -s -X POST -H "Content-Type: application/json" \
   http://127.0.0.1:8181
 ```
 
-Справний результат `getblockchaininfo` містить `"blocks"` і мапу `"upgrades"`. Якщо curl зависає, router не запущений; якщо ви отримуєте `401`, ви звертаєтеся безпосередньо до Zebra замість router (прямий Zebra у regtest — це `29232` і він усе ще очікує облікові дані router, якщо ви їх не змінили).
+У результаті успішного `getblockchaininfo` будуть `"blocks"` і карта `"upgrades"`. Якщо curl зависає, маршрутизатор не запущений; якщо отримуєте `401`, ви звертаєтеся безпосередньо до Zebra, а не до маршрутизатора (прямий Zebra у regtest — це `29232`, і він усе одно очікує облікові дані маршрутизатора, якщо ви їх не змінили).
 
-Повний робочий процес regtest, включно з видобуванням блоків активації: [Z3 `docs/regtest.md`](https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md).
+Повний робочий процес regtest, зокрема майнінг блоків активації: [Z3 `docs/regtest.md`](https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md).
 
 ---
 
-## JSON-RPC mainnet / testnet (автентифікація cookie)
+## JSON-RPC Mainnet / testnet (автентифікація за cookie)
 
-У mainnet і testnet Zallet та необов’язкова служба Zaino читають **спільний том cookie**. Цей cookie повторно генерується під час завантаження; він не є ціллю для резервного копіювання.
+У mainnet і testnet Zallet та необов’язковий сервіс Zaino читають **спільний том cookie**. Ця cookie генерується під час завантаження; її не потрібно резервувати.
 
-**Не** публікуйте JSON-RPC Zebra у публічному інтернеті. Викликайте його з мережі Compose (`zebra:8232`) або лише з хоста, якщо ви прив’язали його до loopback.
+**Не** публікуйте JSON-RPC Zebra у публічному інтернеті. Звертайтеся до нього з мережі Compose (`zebra:8232`) або з хоста, лише якщо прив’язали його до loopback.
 
-Типові перевірки оператора після того, як Zebra має статус `/ready`:
+Типові перевірки оператора після того, як Zebra стане `/ready`:
 
 ```bash
 # Wait until Zebra is synced (Z3 helper)
@@ -74,25 +74,25 @@ curl -s -X POST -H "Content-Type: application/json" \
 docker compose --env-file .env.mainnet up -d
 ```
 
-`getblocktemplate` / `getmininginfo` — це RPC для майнінгу. Пулам, які все ще очікували єдиний процес `zcashd`, потрібен Zebra (або Zakura) для шаблонів, а також гаманець, який вони використовують для coinbase. Дивіться [Zcash Майнінгові пули](/using-zcash/zcash-mining-pools) та [посібник із міграції](/guides/migration-guide-zcashd-to-zebrad-zallet).
+`getblocktemplate` / `getmininginfo` — це RPC майнінгу. Пули, які досі очікували один процес `zcashd`, мають використовувати Zebra (або Zakura) для шаблонів, а також гаманець, який вони застосовують для coinbase. Див. [Zcash Пули майнінгу](/using-zcash/zcash-mining-pools) та [посібник із міграції](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
 ---
 
 ## Підключення індексатора
 
-Валідація та індексування — різні завдання.
+Перевірка й індексація — це різні завдання.
 
-### Zaino (що постачає Z3)
+### Zaino (те, що постачається у складі Z3)
 
-Zaino читає Zebra і надає API gRPC, сумісний із lightwalletd, а також проксі JSON-RPC. Zallet **не** потребує окремого контейнера Zaino; він вбудовує бібліотеки Zaino і взаємодіє з Zebra через JSON-RPC. Запускайте окремий Zaino, коли потрібні зовнішні легкі гаманці, оглядачі або крани:
+Zaino читає Zebra і надає API gRPC, сумісний із lightwalletd, а також проксі JSON-RPC. Zallet **не** потребує окремого контейнера Zaino; він вбудовує бібліотеки Zaino і взаємодіє з Zebra через JSON-RPC. Запустіть окремий Zaino, якщо потрібен доступ для зовнішніх легких гаманців, оглядачів або криптокранів:
 
 ```bash
 docker compose --env-file .env.mainnet --profile indexer up -d
 ```
 
-Зачекайте, доки Zebra синхронізується, перш ніж спрямовувати клієнти до Zaino. Масовий індексатор у режимі надолуження з високою паралельністю отримання може уповільнити верифікатор Zebra; тримайте `fetch_concurrency` на рівні кількох одиниць, доки індексатор не надолужить.
+Перш ніж спрямовувати клієнтів на Zaino, дочекайтеся синхронізації Zebra. Масовий індексатор, який надолужує відставання з високою паралельністю отримання даних, може сповільнити перевіряльник Zebra; залишайте `fetch_concurrency` на низькому рівні — в межах кількох одиниць — доки індексатор не надолужить відставання.
 
-gRPC regtest (відкритий текст; порт `28137`):
+gRPC у Regtest (незашифрований; порт `28137`):
 
 ```bash
 # From the Z3 repo, after: scripts/vendor.sh zaino
@@ -112,52 +112,52 @@ grpcurl -plaintext \
   cash.z.wallet.sdk.rpc.CompactTxStreamer/GetLatestBlock
 ```
 
-gRPC Zaino використовує відкритий текст h2c у всіх мережах. Завершуйте TLS на зворотному проксі, якщо підключатиметься щось поза хостом. Деталі: [Zaino](/zcash-tech/zaino) та [Z3 `docs/regtest.md`](https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md).
+gRPC Zaino — це незашифрований h2c у всіх мережах. Якщо підключатимуться клієнти поза хостом, завершуйте TLS на зворотному проксі. Докладніше: [Zaino](/zcash-tech/zaino) та [Z3 `docs/regtest.md`](https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md).
 
 ### Інші індексатори (не Z3)
 
-* **lightwalletd** — старіший сервер компактних блоків. Досі розгорнутий у реальному середовищі; Zaino є наступним шляхом для цієї ролі.
-* **Ztreamer** — індексатор на основі Zakura та реалізація `CompactTxStreamer`. Це не служба Z3. Дивіться [Ztreamer репозиторій](https://github.com/zcashlabs/ztreamer).
-* **Zinder** — індексатор Zcash Foundation (альфа-версія). Він читає з архівного Zebra або вузла Zakura і надає власний `WalletQuery` API gRPC, а також сумісний із lightwalletd адаптер `CompactTxStreamer`. У короткому посібнику з початку роботи його запускають поруч із вузлом Z3, але це не служба Z3. Дивіться [Zinder](/zcash-tech/zinder).
-* **Zebra `rpc.indexer_listen_addr`** — необов’язковий слухач gRPC *всередині* Zebra. Z3 його не вимагає й не публікує на хості.
+* **lightwalletd** — старіший сервер компактних блоків. Його досі використовують; наступником для цієї ролі є Zaino.
+* **Ztreamer** — індексатор на основі Zakura та реалізація `CompactTxStreamer`. Це не сервіс Z3. Див. [Ztreamer репозиторій](https://github.com/zcashlabs/ztreamer).
+* **Zinder** — індексатор Zcash Foundation (альфа-версія). Він читає дані з архівного вузла Zebra або вузла Zakura і надає власний API gRPC `WalletQuery` та адаптер `CompactTxStreamer`, сумісний із lightwalletd. У короткому посібнику його запускають поруч із вузлом Z3, але це не сервіс Z3. Див. [Zinder](/zcash-tech/zinder).
+* **Zebra `rpc.indexer_listen_addr`** — необов’язковий слухач gRPC *усередині* Zebra. Z3 не потребує його та не публікує на хості.
 
 ---
 
 ## Поширені помилки
 
-**Виклик методів гаманця на Zebra.** `getwalletinfo` і RPC надсилання належать Zallet (або іншому гаманцю), а не консенсусному вузлу.
+**Виклики методів гаманця на Zebra.** `getwalletinfo` і RPC надсилання належать до Zallet (або іншого гаманця), а не до вузла консенсусу.
 
-**Запуск Zallet до того, як Zebra стане `/ready`.** Zallet увійде в цикл перезапуску. Використовуйте `scripts/check-zebra-readiness.sh` у mainnet/testnet.
+**Запуск Zallet до того, як Zebra стане `/ready`.** Zallet постійно перезапускатиметься. У mainnet/testnet використовуйте `scripts/check-zebra-readiness.sh`.
 
-**Копіювання `zebra`/`zebra` regtest у mainnet.** Автентифікація cookie є типовою для mainnet/testnet не без причини.
+**Копіювання `zebra`/`zebra` з regtest у mainnet.** Автентифікація за cookie не випадково є стандартом для mainnet/testnet.
 
-**Сприйняття Zaino як повного вузла.** Zebra (або Zakura) виконує валідацію. Zaino виконує індексування.
+**Сприйняття Zaino як повного вузла.** Zebra (або Zakura) виконує перевірку. Zaino здійснює індексацію.
 
-**Публічне відкриття JSON-RPC Zaino або gRPC індексатора Zebra.** Ці кінцеві точки призначені для loopback або довіреної приватної мережі.
+**Публічне відкриття JSON-RPC Zaino або gRPC-індексатора Zebra.** Ці кінцеві точки призначені для loopback або довіреної приватної мережі.
 
-**Припущення, що кожен легкий гаманець уже підтримує Zaino.** Перевірте поточний випуск гаманця щодо протоколу, який він фактично реалізує.
+**Припущення, що кожен легкий гаманець уже підтримує Zaino.** Перевірте поточний реліз гаманця та протокол, який він фактично реалізує.
 
 ---
 
 ## Пов’язані сторінки
 
-* [Z3 Stack](/zcash-tech/z3-stack) — встановлення, порти, томи, двофазне завантаження
-* [Zaino](/zcash-tech/zaino) — роль індексатора та примітки для операторів
+* [Z3 Stack](/zcash-tech/z3-stack) — встановлення, порти, томи, двоетапне завантаження
+* [Zaino](/zcash-tech/zaino) — роль індексатора та примітки для оператора
 * [Повні вузли](/zcash-tech/full-nodes)
-* [повний вузол Zebra](/zcash-tech/zebra-full-node)
-* [Вузли легких гаманців](/zcash-tech/lightwallet-nodes)
-* [Zcash Stack](/guides/zcash-stack) — Zebra + lightwalletd (або Zaino) на Kubernetes або Docker Compose
-* [Посібник із міграції: zcashd до Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
-* [Zingolib та посібник Zaino](/guides/zingolib-and-zaino-tutorial)
+* [Zebra Повний вузол](/zcash-tech/zebra-full-node)
+* [Вузли Lightwallet](/zcash-tech/lightwallet-nodes)
+* [Zcash Stack](/guides/zcash-stack) — Zebra + lightwalletd (або Zaino) на Kubernetes або Compose Docker
+* [Посібник із міграції: з zcashd на Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
+* [Zingolib і посібник Zaino](/guides/zingolib-and-zaino-tutorial)
 
 ## Ресурси
 
 * [репозиторій Z3](https://github.com/ZcashFoundation/z3)
-* [збірник рецептів Z3 regtest (curl / grpcurl)](https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md)
-* [поширені запитання Z3](https://github.com/ZcashFoundation/z3/blob/main/docs/faq.md)
+* [Практичний посібник Z3 для regtest (curl / grpcurl)](https://github.com/ZcashFoundation/z3/blob/main/docs/regtest.md)
+* [FAQ Z3](https://github.com/ZcashFoundation/z3/blob/main/docs/faq.md)
 * [Zebra](https://zebra.zfnd.org/)
 * [Zaino](https://github.com/zingolabs/zaino)
-* [книга Zallet](https://zcash.github.io/zallet/)
+* [Zallet Книга](https://zcash.github.io/zallet/)
 * [Ztreamer](https://github.com/zcashlabs/ztreamer)
 
-**Останнє оновлення:** вересень 2026
+**Останнє оновлення:** вересень 2026 г.

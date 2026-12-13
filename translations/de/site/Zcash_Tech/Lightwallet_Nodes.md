@@ -8,10 +8,11 @@
 ## TL;DR
 
 * Die meisten Menschen nutzen Zcash über eine Light Wallet, die nicht die gesamte Blockchain herunterlädt. Stattdessen kommuniziert sie mit einem Server, der diese Arbeit bereits erledigt hat.
-* Heute bedienen üblicherweise drei Softwareprogramme Light Wallets: **lightwalletd** (ursprünglich, in Go), **Zaino** (Rust-Indexer) und ztreamer (Hochleistungs-Rust-Indexer von Zcash Labs, der das öffentliche fastz.cash-Netzwerk betreibt).
+* Heute bedienen üblicherweise drei Softwareprogramme Light Wallets: **lightwalletd** (ursprünglich, in Go), **Zaino** (Rust-Indexer) und **ztreamer** (Hochleistungs-Rust-Indexer von Zcash Labs, der das öffentliche fastz.cash-Netzwerk betreibt).
 * Ihre Schlüssel verlassen niemals Ihr Gerät, und der Server kann weder Ihre Mittel ausgeben noch die Beträge und Memos in vollständig abgeschirmten Transaktionen lesen.
 * Was der Server gut ermitteln kann, sind Ihre IP-Adresse und der Zeitpunkt Ihrer Aktivitäten — abgeschirmte Transaktionen schützen, was auf der Blockchain geschieht, nicht Ihre Verbindung zum Server.
 * Tor entfernt den IP-Identifier; es ist in Wallets verfügbar, die auf `zcash_client_backend` basieren, und in ZODL ist es eine Einstellung unter Erweiterte Einstellungen.
+* ZODL für Android (3.20.0 und höher) verbirgt Ihre IP standardmäßig ebenfalls durch eine private Verbindung über [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): Ein Relay sieht Ihre IP, aber nicht Ihre Anfragen, und das Gateway von ZODL sieht Ihre Anfragen, aber nicht Ihre IP.
 * Sie können den Server wechseln, den Ihre Wallet verwendet, oder einen eigenen betreiben — lightwalletd, Zaino und ztreamer sind alle Open Source.
 
 ## Grundlegende Erklärung
@@ -77,6 +78,10 @@ In **ZODL** ist Tor eine Einstellung unter Erweiterte Einstellungen. Die Release
 
 Zwei Vorbehalte: Tor verbirgt Ihre IP-Adresse vor dem Server, ändert aber nicht, was der Server aus Ihren Anfragen erfährt. Und Onion Routing erhöht die Latenz, sodass die Synchronisierung länger dauert. Das Betreiben eines eigenen Servers vermeidet die Vertrauensfrage auf andere Weise, da Sie dann selbst der Betreiber sind.
 
+### Private Verbindung über OHTTP
+
+Seit Version 3.20.0 (November 2026) verbindet sich ZODL für Android standardmäßig über [Oblivious HTTP](/zcash-tech/oblivious-http) mit seinen Servern. Die Wallet verschlüsselt jede Anfrage für das OHTTP-Gateway von ZODL und sendet sie über ein Relay, das von einem unabhängigen Betreiber betrieben wird. Das Relay sieht deine IP-Adresse, aber nicht die Anfrage; das Gateway und der dahinterliegende lightwalletd sehen die Anfrage, aber nur die Adresse des Relays. Das schützt dich nur, solange die Betreiber des Relays und des Gateways ihre Aufzeichnungen nicht zusammenführen, und gilt für die eigenen Server von ZODL, nicht für einen selbst ausgewählten benutzerdefinierten Server.
+
 ### Zaino, der Rust-Indexer
 
 [Zaino](/zcash-tech/zaino) ist ein vom Zingo-Team geschriebener Indexer in Rust, der als Ersatz für lightwalletd im Rahmen der Arbeiten zur Ablösung von zcashd entwickelt wurde. Er bedient Light Clients, vollständige Clients und Block Explorer und liest Chain-Daten, die von "entweder einem vollständigen Zebra- oder zcashd-Validator" gehalten werden.
@@ -130,6 +135,8 @@ Die untenstehenden Menüpfade waren bei der Aktualisierung dieser Seite korrekt,
 
 Früher Zashi. Tippen Sie auf das Zahnrad oben rechts und dann auf Erweiterte Einstellungen. Tor befindet sich im selben Bildschirm. ZODL bietet außerdem die Verknüpfung Server wechseln, wenn ein Synchronisierungsfehler dadurch verursacht wird, dass der Server nicht aktuell ist.
 
+Auf Android seit 3.20.0 bietet der Serverbildschirm drei Verbindungsmodi: **Privat** (Server von ZODL über OHTTP, die Standardeinstellung), **Öffentlich** (der schnellste öffentliche Server, wird automatisch gewechselt) und **Manuell** (ein Server deiner Wahl, einschließlich eines benutzerdefinierten Servers). Ein vor dem Update eingestellter benutzerdefinierter Server bleibt unverändert.
+
 #### Zkool
 
 Der Nachfolger von Ywallet vom selben Entwickler (Ywallet selbst wird nicht mehr gewartet und kann dem Netzwerk nach Ironwood nicht mehr folgen). Das Zahnradsymbol (Einstellungen öffnen) oben auf dem Kontobildschirm, dann das Feld „Light Node Server“. Über die Listen-Schaltfläche daneben lassen sich bekannte Server auswählen, und mit dem Schalter „Direct / Tor / Nym / Proxy“ darunter wird festgelegt, wie die Wallet eine Verbindung herstellt.
@@ -164,12 +171,13 @@ Light Wallets ermöglichen Ihnen den abgeschirmten Pool ohne den Speicherplatzbe
 
 ## Verwandte Seiten
 
-- [Wer kann deine Zcash-Zahlung](/start-here/who-can-see-your-zcash-payment) sehen — die Einsteigerperspektive auf dieselbe Frage.
-- [Was ein Block-Explorer sehen kann](/zcash-tech/what-a-block-explorer-can-see) — was on-chain sichtbar ist, im Gegensatz zu dem, was auf dem Server sichtbar ist.
+- [Wer kann deine Zcash Payment](/start-here/who-can-see-your-zcash-payment) sehen — die Einführung für Einsteiger in dieselbe Frage.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — wie die private Verbindung von ZODL deine IP-Adresse vor dessen Servern verbirgt und wie sie sich mit Tor vergleichen lässt.
+- [Was ein Block-Explorer sehen kann](/zcash-tech/what-a-block-explorer-can-see) — was On-Chain sichtbar ist, im Gegensatz zu dem, was auf dem Server sichtbar ist.
 - [Zaino](/zcash-tech/zaino) — Architekturdiagramme und die umfassendere Rolle des Rust-Indexers.
-- [Zinder](/zcash-tech/zinder) — der Alpha-Indexer von Zcash Foundation, der Light Wallets über einen lightwalletd-kompatiblen Adapter bedient.
+- [Zinder](/zcash-tech/zinder) — der Alpha-Indexer des Zcash Foundation, der Light Wallets über einen lightwalletd-kompatiblen Adapter bedient.
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — der Validator, von dem ein Light-Wallet-Server liest.
 - [Zcash Wallet-Synchronisierung](/zcash-tech/zcash-wallet-syncing) — wie deine Wallet die kompakten Blöcke verarbeitet, die ein Server sendet.
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — ein leistungsstarker Rust-Indexer, der vom fastz.cash-Netzwerk verwendet wird.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — ein Hochleistungs-Rust-Indexer, der vom fastz.cash-Netzwerk verwendet wird.
 
 **Zuletzt aktualisiert:** November 2026

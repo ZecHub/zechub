@@ -85,13 +85,13 @@ Zcashマイニングプールは、個々のマイナーが計算能力（ハッ
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpoolのロゴ" width="200" height="100"/>
 </a>
 
-- ウェブサイト: [Antpool](https://v3.antpool.com/home)
+- ウェブサイト: [AntPool](https://v3.antpool.com/home)
 - プライベートな支払い: いいえ
 - プールの種類: シェアごとの支払い
 - プール手数料: 3%
@@ -161,6 +161,16 @@ Zcashマイニングプールは、個々のマイナーが計算能力（ハッ
 - プールの種類: 直近Nシェアごとの支払い（PPLNS）
 - プール手数料: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec ロゴ" width="200" height="100"/>
+</a>
+
+- ウェブサイト: [MineZec](https://minezec.org/)
+- プライベートな支払い: シールドされた支払い、統一アドレス（Unified Addresses）のu1形式、シールドされたコインベース報酬に対応するプールの一覧です
+- プールの種類: マイニングプールのディレクトリ / 独立した教育リソース
+- プール手数料: 0% - 3%
 
 ---
 

@@ -85,13 +85,13 @@ Ogni miner invia alla pool piccole porzioni di lavoro completato, chiamate share
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Logo di Antpool" width="200" height="100"/>
 </a>
 
-- Sito web: [Antpool](https://v3.antpool.com/home)
+- Sito web: [AntPool](https://v3.antpool.com/home)
 - Pagamenti privati: No
 - Tipo di pool: Pay Per Share
 - Commissione della pool: 3%
@@ -161,6 +161,16 @@ Ogni miner invia alla pool piccole porzioni di lavoro completato, chiamate share
 - Tipo di pool: Pay Per Last N Shares (PPLNS)
 - Commissione della pool: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Sito web: [MineZec](https://minezec.org/)
+- Pagamenti schermati: elenca le pool che supportano i pagamenti schermati, gli indirizzi unificati (u1) e le ricompense coinbase schermate
+- Tipo di pool: directory delle pool di mining / risorsa educativa indipendente
+- Commissione della pool: 0% - 3%
 
 ---
 

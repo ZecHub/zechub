@@ -8,4 +8,4 @@
 
 به‌جای آن از راهنمای به‌روز استفاده کنید: [اجرای یک فول‌نود روی Raspberry Pi 4 (Zebra + Zallet)](/guides/raspberry-pi-4-full-node).
 
-برای اطلاعات درباره خود Zebra، از جمله پیش‌نیازها، پیکربندی و درگاه‌ها، به [Zebra فول‌نود](/zcash-tech/zebra-full-node) مراجعه کنید.
+برای اطلاعات درباره خود Zebra‏، از جمله پیش‌نیازها، پیکربندی و درگاه‌ها، به [Zebra فول‌نود](/zcash-tech/zebra-full-node) مراجعه کنید.
