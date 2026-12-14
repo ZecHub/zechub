@@ -94,8 +94,8 @@ ___
 
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
-- Website: https://github.com/firoorg/FiroDEX Desktop
-- Description: Atomic-swap desktop app. No longer maintained: Firo has archived the FiroDEX Desktop repository, and its last release is 0.8.2-beta (February 2025).
+- Website: https://github.com/firoorg/FiroDEX-Desktop
+- Description: Atomic-swap desktop app. No longer maintained: Firo has archived the FiroDEX-Desktop repository, and its last release is 0.8.2-beta (February 2025).
 
 ___
 
