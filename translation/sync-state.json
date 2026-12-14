@@ -13219,6 +13219,14 @@
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false
+    },
+    "Zcash_Tech/NU8.md": {
+      "src": "sha256:7df15399fa831aacf09e87cce076b52d95dd0d0357e549570eca5a69e02b077b",
+      "src_commit": "11fd4145a60b6fe5282521a5f0306b040a2230ad",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-sol",
+      "edited": false
     }
   },
   "fa": {
