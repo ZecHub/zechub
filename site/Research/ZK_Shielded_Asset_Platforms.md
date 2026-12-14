@@ -27,7 +27,7 @@ Setup your non-custodial RAILGUN Wallet, Shield any ERC-20 token into a 0zk addr
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/):**  Boltz is a Layer 2 solution. Boltz is a privacy-first, non-custodial bitcoin exchange built to bridge different layers of Bitcoin like the liquid and lightning network. With Boltz, users can seamlessly swap their bitcoin between layers. Boltz Swaps are non-custodial, which means users can always rest assured to be in full control of their bitcoin throughout the entire flow of a swap  [Whitepaper](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocol is a layer-2 array of connected privacy-preserving DeFi applications built on Secret Network. These key applications are stablecoins, governance, bonds, staking derivatives, insurance, synthetics, lending, DEXs, and more  - [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
+**[Shade Protocol](https://shadeprotocol.io/)**: Shade Protocol is a layer-2 array of connected privacy-preserving DeFi applications built on Secret Network. These key applications are stablecoins, governance, bonds, staking derivatives, insurance, synthetics, lending, DEXs, and more  - [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**: A zero-knowledge, cross-protocol layer protecting your on-chain data and enabling compliant DeFi access. **How it works?** Deposit your assets into Panther to use 1:1 collateralized shielded assets called zAssets. Store multiple asset types in Panther Pools, whilst protecting your on-chain data with zero-knowledge proofs. With many Layer-1 and 2 blockchains, all proposing different values, ideas, and mechanisms, Panther creates the infrastructure to connect them privately, rather than expecting one of them to take over everything. - [Whitepaper](https://docs.pantherprotocol.io/) 
 
@@ -58,7 +58,7 @@ For example, consider an NFT listing on Solana; its public state (e.g., price) i
 ***
 
 
-**[Ironfish Network](https://ironfish.network/)**: Ironfish encrypts every transaction, shielding your sensitive asset information from public view. With read-only view keys, you remain compliant and in control. Iron Fish is a decentralized layer 1 blockchain, proof-of-work (PoW) based, censorship-resistant, and publicly accessible blockchain project. It is designed to support strong privacy guarantees on every transaction - **Asset Swap**: Yes - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+**[Iron Fish Network](https://ironfish.network/)**: Iron Fish encrypts every transaction, shielding your sensitive asset information from public view. With read-only view keys, you remain compliant and in control. Iron Fish is a decentralized layer 1 blockchain, proof-of-work (PoW) based, censorship-resistant, and publicly accessible blockchain project. It is designed to support strong privacy guarantees on every transaction - **Asset Swap**: Yes - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
 ***
 
 
