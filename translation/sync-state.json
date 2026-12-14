@@ -2165,11 +2165,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -2213,11 +2213,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -3353,11 +3353,11 @@
       "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+handfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -4400,11 +4400,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -4448,11 +4448,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -5588,11 +5588,11 @@
       "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "6bf61545802a69166d802910b29e73604c2d0ef5",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -6635,11 +6635,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -6683,11 +6683,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ee-sync2+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -7823,11 +7823,11 @@
       "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -8870,11 +8870,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -8918,11 +8918,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+merge-restore+el-sync2+el-sync3+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -10058,11 +10058,11 @@
       "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "861d6584cc8095af8af59e1f11508992e35f7c40",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+panos-b3",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -11096,13 +11096,14 @@
       "served_hash": "sha256:d724292ebcd06c0ae6c5ce2717351cc6dc06df66909b5ebfe2b4983946aa552d"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8"
+      "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
+      "served_slug": "privacy-tools/pgp-encryption"
     },
     "Privacy_Tools/Penumbra.md": {
       "src": "sha256:598ee6479c43c4da6ae64461a062d87fc59a82f802dc08860268d0adf29487cc",
@@ -11141,13 +11142,14 @@
       "served_hash": "sha256:f301574b71fef5f7d2cf4b59d8de8913ca8b3a15e18983fd74ca5f4c16bfbb23"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d"
+      "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
+      "served_slug": "privacy-tools/vpn-and-dvpn"
     },
     "Privacy_Tools/Web_Browsers.md": {
       "src": "sha256:38e97f7615b63b92fc2623abe9d40dd9543f86216cf97a7c9a701219f8bbca9c",
@@ -12241,11 +12243,11 @@
       "served_hash": "sha256:855998cb36132aa6d2206794343f9a64f768d76d8a739404cfa57c39bfb2ebd7"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "e929ccc0f887a914d451ae9900904a5e2cb2f8e2",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -13249,11 +13251,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "b6eb10564fb719c214b98f0b38398fa3a96ef6d1",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix+srvbase+glossary-stage2",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -13297,11 +13299,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "726e011e56383779a92984479d376ca4ee8b76d2",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+srvbase+glossary-stage2",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -14437,11 +14439,11 @@
       "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "72caa6d81ae65e535f8ec329c725cca6e2a74832",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+glossary-stage2",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -15484,11 +15486,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "2a96d0f2e2ee7937f2623ed6e85e63de6ecdf6bc",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -15532,11 +15534,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "9f01f549143755ee7c42d46400aced5c747edf05",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -16672,11 +16674,11 @@
       "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "e24f6c936c7f08dff3b49530603cf77b5914fd8c",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -17719,11 +17721,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -17767,11 +17769,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -18907,11 +18909,11 @@
       "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "cfb9fc05a14af17f6dd7ccd9d6f89d59fc580c77",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -19953,11 +19955,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "563a4dd4c4f310d955ca7eaf2af9fbca18038022",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+handfix+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -20001,11 +20003,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "563a4dd4c4f310d955ca7eaf2af9fbca18038022",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -21141,11 +21143,11 @@
       "served_slug": "zcash-tech/pepper-sync"
     },
     "Zcash_Tech/Post_Quantum_Security.md": {
-      "src": "sha256:b5592e41800353097cb86a4d44f184cde9c21aed1b5c4f89286f5514d7869c29",
-      "src_commit": "7944837fcc46f1af94aa3d13386148254872794a",
+      "src": "sha256:1591402f59a1f1b09472da65b0a3c468034e787521e3bb363cfc77de95353ce9",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "Zcash_Tech/Private_Information_Retrieval.md": {
@@ -22188,11 +22190,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -22236,11 +22238,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -24424,11 +24426,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -24472,11 +24474,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -26650,13 +26652,14 @@
       "served_hash": "sha256:d724292ebcd06c0ae6c5ce2717351cc6dc06df66909b5ebfe2b4983946aa552d"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "84bcf4ca8a6893a0b420e5a243c068db28449c37",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8"
+      "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
+      "served_slug": "privacy-tools/pgp-encryption"
     },
     "Privacy_Tools/Penumbra.md": {
       "src": "sha256:598ee6479c43c4da6ae64461a062d87fc59a82f802dc08860268d0adf29487cc",
@@ -26695,13 +26698,14 @@
       "served_hash": "sha256:f301574b71fef5f7d2cf4b59d8de8913ca8b3a15e18983fd74ca5f4c16bfbb23"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "84bcf4ca8a6893a0b420e5a243c068db28449c37",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d"
+      "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
+      "served_slug": "privacy-tools/vpn-and-dvpn"
     },
     "Privacy_Tools/Web_Browsers.md": {
       "src": "sha256:38e97f7615b63b92fc2623abe9d40dd9543f86216cf97a7c9a701219f8bbca9c",
@@ -28804,11 +28808,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -28852,11 +28856,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -31039,11 +31043,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -31087,11 +31091,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -33265,13 +33269,14 @@
       "served_hash": "sha256:d724292ebcd06c0ae6c5ce2717351cc6dc06df66909b5ebfe2b4983946aa552d"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "1ecca2778ea90f6c91cb7a72d408864ab71ed6e3",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8"
+      "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
+      "served_slug": "privacy-tools/pgp-encryption"
     },
     "Privacy_Tools/Penumbra.md": {
       "src": "sha256:598ee6479c43c4da6ae64461a062d87fc59a82f802dc08860268d0adf29487cc",
@@ -33310,13 +33315,14 @@
       "served_hash": "sha256:f301574b71fef5f7d2cf4b59d8de8913ca8b3a15e18983fd74ca5f4c16bfbb23"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "ac8fb3416d682acfb069aa94cae6692016f218a4",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "near/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d"
+      "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
+      "served_slug": "privacy-tools/vpn-and-dvpn"
     },
     "Privacy_Tools/Web_Browsers.md": {
       "src": "sha256:38e97f7615b63b92fc2623abe9d40dd9543f86216cf97a7c9a701219f8bbca9c",
@@ -35418,11 +35424,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -35466,11 +35472,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -37653,11 +37659,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -37701,11 +37707,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "2f3704a0b1c8b8f79ae32e308d618d5cbdb4299d",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "claude-opus-5-5+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -39888,11 +39894,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna+altfix+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -39936,11 +39942,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -42123,11 +42129,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ukregen+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -42171,11 +42177,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ukregen+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -44359,11 +44365,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -44407,11 +44413,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
@@ -46593,11 +46599,11 @@
       "served_slug": "privacy-tools/nym-zcash-anonymity"
     },
     "Privacy_Tools/PGP_Encryption.md": {
-      "src": "sha256:cf9b815becf25ad5ddb5f719d7baa4e6d13141d7f72690aab4875aaacd04a4f5",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:ea58c31f604987b886c14cd44d4a6d8185d73d9bbe44ea95f85b57ef4fa118a1",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:cc0a61ac86d10476b0aa3ca132c389270d441309feae0dadb5ec0febaef7d4e8",
       "served_slug": "privacy-tools/pgp-encryption"
@@ -46641,11 +46647,11 @@
       "served_slug": "privacy-tools/tor-and-i2p"
     },
     "Privacy_Tools/VPN_and_DVPN.md": {
-      "src": "sha256:066abf790cd98c8a255f584aabb139692891ea612ea17bb25b458df55fa0277c",
-      "src_commit": "503602a93c108db1e811a13fb031de03756b63fb",
+      "src": "sha256:a7626a016a7eb1cf5c403f1eb3b1040e0c434a7d81a28bca99b2d931d3ef0479",
+      "src_commit": "8f93ec068fdb6d375a8f171bd0c15e3a12668f8d",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
       "served_hash": "sha256:f9a53bc7c791ad1ce243491b9308d6df1e0cab636c729337faf8b14c50640d3d",
       "served_slug": "privacy-tools/vpn-and-dvpn"
