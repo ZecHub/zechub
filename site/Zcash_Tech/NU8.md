@@ -6,7 +6,7 @@
 
 *New locks for the Zcash house*
 
-> **Status as of December 11, 2026:** NU8 is still a draft. [ZIP 280](https://zips.z.cash/zip-0280) has Draft status. It sets a Testnet activation height of block 4,726,000 and leaves the Mainnet activation height open. Details can change before the upgrade ships.
+> **Status as of December 14, 2026:** NU8 activates on Mainnet at block **3,685,000**, expected around December 17, 2026. [ZIP 280](https://zips.z.cash/zip-0280) set this height on December 13, 2026; it still has Draft status. NU8 activated on Testnet at block 4,726,000.
 
 ## TL;DR
 
@@ -14,7 +14,7 @@
 - Transparent ZEC gets a new kind of address. Coins sent there can only be spent with **Bonsai**, a signature built from hash functions.
 - The **Sapling** pool becomes exit-only. You can still spend and move Sapling coins, and new coins can no longer enter.
 - Transactions get a new format, **v7**. The older formats keep working.
-- Blocks stay at 25 seconds. No Mainnet activation date is set yet.
+- Blocks stay at 25 seconds. NU8 activates on Mainnet at block 3,685,000, around December 17, 2026.
 
 ---
 
@@ -73,7 +73,6 @@ A transaction is like a shipping box with compartments. The v7 format ([ZIP 248]
 
 - It does not make the shielded pools fully post-quantum. That pool comes in a later step, and NU8 prepares the ground for it.
 - It keeps blocks at 25 seconds, the speed set by [NU7](/zcash-tech/nu7) on November 6, 2026. The idea of 20-second blocks was dropped.
-- It has no Mainnet date. The activation height will be set in ZIP 280 once the specs are final.
 
 <br/>
 
@@ -81,7 +80,7 @@ A transaction is like a shipping box with compartments. The v7 format ([ZIP 248]
 
 ### If you hold ZEC
 
-Right now, nothing. When a wallet update with NU8 support is out and the activation height is set:
+Right now, nothing. When your wallet releases an update with NU8 support:
 
 1. Update your wallet.
 2. Move transparent coins to your new post-quantum address.
@@ -92,6 +91,10 @@ Old coins stay spendable, so there is no need to rush.
 ### If you build a wallet
 
 Stage one: add the NU8 branch ID, and learn the activation height from several independent sources, for example two out of three. Stage two, after the final specs: receiving on the new addresses, balances, signing, Ledger and Keystone firmware, migration tools and protection against reusing one-time keys.
+
+### If you run a node
+
+Upgrade before block 3,685,000. Node releases without NU8 Mainnet support stop before that height, and nodes on the old rules are cut off from the network after it. [Zakura 1.10.0](https://github.com/zakura-core/zakura/releases/tag/v1.10.0) supports NU8 on Mainnet. For Zebra, use the first release that names the NU8 Mainnet height in its [release notes](https://github.com/ZcashFoundation/zebra/releases).
 
 ### If you run an exchange or a mining pool
 
