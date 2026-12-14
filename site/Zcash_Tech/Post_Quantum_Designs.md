@@ -10,7 +10,7 @@
 - It documents and compares proof systems and commitment schemes (including work related to Ragu and Project Tachyon).
 - Leading candidates include the lattice-based **Kishu** and the hash-based **Hinoki** and **Tanuki**. Hinoki has a prototype; the others are currently performance models.
 - No adoption decision has been made. Any change would require community consensus, a ZIP, and a network upgrade.
-- This work is complementary to near-term steps already in progress: quantum-recoverable notes in Ironwood (ZIP 2005) and post-quantum transparent signatures via Bonsai (NU8).
+- This work is complementary to steps already in progress: quantum-recoverable notes in Ironwood (ZIP 2005) and post-quantum transparent signatures via Bonsai (NU8).
 
 ## What it is
 
@@ -35,7 +35,7 @@ The book also examines commitment schemes suitable for constructions such as Rag
 Zcash’s post-quantum transition is staged:
 
 1. **Already live** — Ironwood (NU6.3) introduced quantum-recoverable notes (ZIP 2005). These give holders of notes in the Ironwood pool a recovery path if elliptic-curve assumptions become unsafe. This is recoverability, not full post-quantum security.
-2. **Near-term** — Bonsai provides post-quantum (hash-based) signatures for transparent addresses, targeted for NU8.
+2. **Soon** — Bonsai provides post-quantum (hash-based) signatures for transparent addresses, targeted for NU8.
 3. **Longer-term** — Full post-quantum shielded constructions (proofs, signatures, and commitments that resist quantum adversaries). The designs documented at Post-Quantum Zcash address this stage.
 
 Related efforts include Project Tachyon (scaling with post-quantum privacy as a side effect) and Epoch (high-assurance post-quantum cryptography research at Shielded Labs).
