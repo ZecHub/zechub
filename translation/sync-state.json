@@ -42039,11 +42039,11 @@
       "edited": false
     },
     "guides/Avalanche_RedBridge.md": {
-      "src": "sha256:cb34c115b6c5ffc09e8f4243b1f1ebd54594b065d7b50b77a1a146ac9097ebb0",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
+      "src": "sha256:f476df766a63be5ff6700f24ac4df7ed54d45467069c734863f6f03cc860acd5",
+      "src_commit": "c69b82e9491269dc26e02e10bec67f98d2b5d800",
       "engine": "llm",
-      "mode": "full",
-      "tool": "openai/gpt-6-luna+handfix+termfix",
+      "mode": "diff",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false
     },
     "guides/BTCPayServer_Zcash_Plugin.md": {
