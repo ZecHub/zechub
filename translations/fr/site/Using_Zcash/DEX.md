@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Site web : https://github.com/firoorg/FiroDEX-Desktop
 - Description : Application de bureau d'échanges atomiques. N'est plus maintenue : Firo a archivé le dépôt FiroDEX-Desktop, et sa dernière version est la 0.8.2-beta (février 2025).

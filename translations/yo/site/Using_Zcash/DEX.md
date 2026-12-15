@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Ojú-òpó wẹ́ẹ̀bù: https://github.com/firoorg/FiroDEX-Desktop
 - Àpèjúwe: Ìṣàfilọ́lẹ̀ kọ̀ǹpútà orí-ìtẹ́ Atomic-swap. A kò tún ń tọ́jú rẹ̀: Firo ti fi ibi ìpamọ́ pamọ́ fún ibi ìkó-ṣọ́ọ̀bù FiroDEX-Desktop, ìtújáde tó kẹ́yìn sì ni 0.8.2-beta (Oṣù Kẹ́jì 2025).

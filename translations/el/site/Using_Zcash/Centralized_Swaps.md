@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Ιστότοπος: https://github.com/firoorg/FiroDEX-Desktop
 - Περιγραφή: Εφαρμογή desktop για atomic swap. Δεν συντηρείται πλέον: το Firo έχει αρχειοθετήσει το αποθετήριο FiroDEX-Desktop και η τελευταία έκδοσή του είναι η 0.8.2-beta (Φεβρουάριος 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Ιστότοπος: https://ff.io
 - Περιγραφή: Άμεσο, πλήρως αυτόματο ανταλλακτήριο κρυπτονομισμάτων με Lightning Network.
