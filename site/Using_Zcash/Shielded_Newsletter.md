@@ -12,7 +12,7 @@ The scripts live in [`site/tutorials/shieldedNewsletter`](https://github.com/Zec
 
 ## What you need
 
-- Zebra fully synced on the same machine, with RPC bound to localhost. Zallet `v0.1.0-beta.4` reads Zebra's state directly and no longer uses Zaino. That needs `zebrad` built with the `indexer` feature (`cargo build --release -p zebrad --features indexer` in the Zebra repo; the release binaries and Docker images do not include it) and `indexer_listen_addr = "127.0.0.1:8230"` in the `[rpc]` section of `zebrad.toml`.
+- Zebra fully synced on the same machine, with RPC bound to localhost. Zallet `v0.1.0-beta.4` reads Zebra's state directly and no longer uses Zaino. That needs `zebrad` 7.x built with the `indexer` feature (`git checkout v7.3.0`, then `cargo build --release -p zebrad --features indexer` in the Zebra repo; the release binaries and Docker images do not include it) and `indexer_listen_addr = "127.0.0.1:8230"` in the `[rpc]` section of `zebrad.toml`. Stay on Zebra 7.x with beta.4: the Zebra 8.0.0 release candidates upgrade the state database to v30, and their release notes say that programs reading it directly, such as Zallet, must be upgraded together with Zebra.
 - Zallet `v0.1.0-beta.4` or newer, wallet build, with its RPC bound to localhost. The book lists `z_sendmany` as implemented. A numeric fee is rejected: if you pass `fee`, it must be `null`, because Zallet always uses the ZIP 317 fee.
 - A funded account whose Unified Address can spend shielded funds.
 - Recipient Unified Addresses. A memo on a transparent address is an error.
