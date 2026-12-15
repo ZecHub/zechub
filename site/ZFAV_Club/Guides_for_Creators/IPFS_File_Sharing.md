@@ -15,7 +15,7 @@ tldr, The video is at the end.
 We can use this between us in the ZF AV Club for transferring large media files and document it for you all because its fun and super cool!!
 
 *PLUS*, we will collaborate directly with the IPFS team at Protocol Labs to develop this use case.
-Another benefit that came from connections made at dWeb Camp!
+Another benefit that came from connections made at DWeb Camp!
 
 Without IPFS installed on the receiving machine AND using a browser that is not Brave: You will need to wait for a the gateway to load the file. *This will will return a 504 error on large files.*
 
