@@ -43,12 +43,12 @@ You will need to intall 3 things for this to work correctly. I also recommend sc
 ```
 git clone https://github.com/ZcashFoundation/zebra.git
 cd zebra
-cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.2.0 zebrad
+cargo install --git https://github.com/ZcashFoundation/zebra --tag v8.0.0 zebrad
 ```
 
-Use Zebra 7.0.0 or newer (7.2.0 also fixes three peer denial-of-service issues): NU7 activated on Mainnet at block 3,543,405, and older `zebrad` versions can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
+Use Zebra 8.0.0 or newer: NU8 activates on Mainnet at block 3,685,000 (around 17 December 2026), and older `zebrad` versions stop before that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)). Zebra 8 moves the state database from v29 to v30 one way, so back up `state/v29` before upgrading a 7.x node.
 
-Every Zebra release stops itself on Mainnet at an end-of-support height: 7.2.0 (1 December 2026) halts after block 3,684,728, around 17 December 2026, 7.1.0 around 10 December, the newer 7.3.0 (7 December) already after block 3,676,768, around 14 December, and the 8.0.0 release candidates (10 and 11 December) after block 3,680,355, around 15 December. Before following this guide, check [Zebra's releases](https://github.com/ZcashFoundation/zebra/releases) and use the release supported longest (usually the newest), and upgrade again before your release's height: zebrad logs "Zebra release is supported until block N" every hour.
+Every Zebra release stops itself on Mainnet at an end-of-support height. [8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) (15 December 2026) is the first release that follows Mainnet through NU8 at block 3,685,000 (around 17 December) and is supported until block 3,777,123, around 12 January 2027. 7.2.0 (1 December) halts just before NU8, after block 3,684,728, the 8.0.0 release candidates (10 and 11 December) after block 3,680,355, around 15 December, and 7.1.0 and 7.3.0 have already stopped. Before following this guide, check [Zebra's releases](https://github.com/ZcashFoundation/zebra/releases) and use the release supported longest (usually the newest), and upgrade again before your release's height: zebrad logs "Zebra release is supported until block N" every hour.
 
  
 *optional* (create a screen session for zebrad)
