@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import {
   buildPlaceholderMatcher,
   classifyImage,
@@ -81,6 +82,29 @@ assert.ok(!maskNonRenderedCodeAndComments("<!-- ![x](y) -->").includes("![x]"));
 
   assert.equal(classifyImage({ alt: null }, matcher), "missing");
   assert.equal(classifyImage({ alt: "   " }, matcher), "empty");
+}
+
+// Exercise the shipped rules too. A matcher built from a test fixture alone
+// cannot catch a missing pattern in the file used by the report.
+{
+  const config = new URL("./image-alt-placeholders.json", import.meta.url);
+  const matcher = buildPlaceholderMatcher(JSON.parse(readFileSync(config, "utf8")));
+  const images = extractImages(`
+![image.png](a.webp)
+![image223](b.webp)
+<img src="c.webp" alt="Screenshot_2026-02-01_08-41-48">
+<img src="d.webp" alt="254678133">
+`);
+  assert.equal(images.length, 4);
+  for (const image of images) {
+    assert.equal(classifyImage(image, matcher), "placeholder", image.alt);
+  }
+  for (const alt of [
+    "Image 2 of the export menu", "Zano.png", "ZIP 32", "19 ballots",
+    "Screenshot_2026-02-01_08-41-48 showing the log filter",
+  ]) {
+    assert.equal(classifyImage({ alt }, matcher), "ok", alt);
+  }
 }
 
 // A broken configuration must fail loudly rather than quietly match nothing.
