@@ -275,7 +275,7 @@ Patterns for Zcash developers to build apps from shielded notes, memos, and keys
 
 ### RoZec
 Open-source (Apache-2.0) tools for quantum-safe K-of-N custody on Zcash Testnet: ZIP 48 Revision 1 threshold wallets, ZIP 273 post-quantum transparent spends, K-of-N split-key backups with backup drills, and a verification kit that checks the published ZIP test vectors. Every Testnet spend is published with a link. Testnet only and not audited.  
-[Visit](https://jacknrose.co.uk/services)  
+[Visit](https://jacknrose.co.uk/rozec)  
 [Forum](https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057)
 
 ---
