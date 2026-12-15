@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Websaịtị: https://github.com/firoorg/FiroDEX-Desktop
 - Nuxlɔɖi: Atomic-swap ƒe desktop app. Womegale edzi wɔwɔ o: Firo ɖo FiroDEX-Desktop repository la ɖe archive me, eye eƒe release mamlɛtɔe nye 0.8.2-beta (February 2025).

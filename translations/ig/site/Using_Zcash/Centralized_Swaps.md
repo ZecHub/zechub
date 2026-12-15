@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Weebụsaịtị: https://github.com/firoorg/FiroDEX-Desktop
 - Nkọwa: Ngwa desktọpụ atomic-swap. A naghịzi elekọta ya: Firo echekwala ebe nchekwa FiroDEX-Desktop, ntọhapụ ikpeazụ ya bụ 0.8.2-beta (Febụwarị 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Weebụsaịtị: https://ff.io
 - Nkọwa: Cryptocurrency exchange ozugbo, nke zuru oke na-akpaghị aka, nwere Lightning Network.

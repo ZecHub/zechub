@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Nudzɔdzɔƒe si le Internet dzi: https://github.com/firoorg/FiroDEX-Desktop
 - Ɖeɖeŋugbe: Atomic-swap ƒe desktop app. Wometsɔa dzi le eme azɔ o: Firo kɔ repository la ɖe nudzraɖoƒe, eye eƒe release mlɔetɔe nye 0.8.2-beta (February 2025). FiroDEX-Desktop
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Nudzɔdzɔƒe si le Internet dzi: https://ff.io
 - Ɖeɖeŋugbe: Cryptocurrency gatrɔƒe si wɔa dɔ enumake eye wòwɔa nu katã le eɖokui si, kple Lightning Network.

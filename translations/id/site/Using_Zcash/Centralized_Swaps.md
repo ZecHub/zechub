@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Website: https://github.com/firoorg/FiroDEX-Desktop
 - Deskripsi: Aplikasi desktop atomic swap. Tidak lagi dipelihara: Firo telah mengarsipkan repositori FiroDEX-Desktop, dan rilis terakhirnya adalah 0.8.2-beta (Februari 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Website: https://ff.io
 - Deskripsi: Exchange cryptocurrency instan dan sepenuhnya otomatis dengan Lightning Network.

@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - वेबसाइट: https://github.com/firoorg/FiroDEX-Desktop
 - विवरण: एटॉमिक-स्वैप डेस्कटॉप ऐप। अब इसका रखरखाव नहीं होता: Firo ने FiroDEX-Desktop रिपॉज़िटरी को आर्काइव कर दिया है और इसका आखिरी रिलीज़ 0.8.2-बीटा (फ़रवरी 2025) है।
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - वेबसाइट: https://ff.io
 - विवरण: लाइटनिंग नेटवर्क के साथ तुरंत, पूरी तरह स्वचालित क्रिप्टोकरेंसी एक्सचेंज।
