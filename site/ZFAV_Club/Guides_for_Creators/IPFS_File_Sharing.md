@@ -21,6 +21,4 @@ Without IPFS installed on the receiving machine AND using a browser that is not 
 
 Next: How to pin other peoples files on your machine so that we dont have the single point of failure problem when the original node goes offline.
 
-[The sharing link for the video in this video is [https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4](https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4)](https://cdn.discordapp.com/attachments/1154434684558770237/1154435234276835338/IPFSdesktop_getStartedbrave_ZFAV_20230921.mp4)
-
 The sharing link for the video in this video is [https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4](https://ipfs.io/ipfs/QmU8SDV1ozFf2n7FVq52jxuQ3jKjHXj48V6k4xbDqojmNy?filename=MadBitcoinsOnABoat_kaiber.mp4)
