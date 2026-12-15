@@ -207,6 +207,18 @@ test("ordered-list markers are not numbers", () => {
 
 // ---- normalisation details --------------------------------------------------------
 
+test("three decimal places below one are not a thousands group", () => {
+  assert.deepEqual(nums("0.001 ZEC, 0,175 ZEC, −0.125 ZEC, ٠٫١٧٥ ZEC."), ["0.001", "0.175", "-0.125", "0.175"]);
+  assert.deepEqual(nums("1,234 and 1.234"), ["1234", "1234"]);
+});
+
+test("a translation can localise a fractional ZEC amount but cannot drop its decimal mark", () => {
+  assert.deepEqual(compare("Fee: 0.001 ZEC.", "Gebühr: 0,001 ZEC."), []);
+  assert.deepEqual(values(errors("Fee: 0.001 ZEC.", "Gebühr: 1 ZEC.")), ["number-missing:0.001"]);
+  assert.deepEqual(values(errors("Reward: 175 ZEC.", "Recompensa: 0,175 ZEC.")),
+    ["number-added:0.175", "number-missing:175"]);
+});
+
 test("normaliseNumber", () => {
   assert.deepEqual(normaliseNumber("3,428,143"), ["3428143"]);
   assert.deepEqual(normaliseNumber("3.428.143"), ["3428143"]);
