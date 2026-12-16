@@ -12,6 +12,25 @@
 - The node and the wallet are now separate programs. [Zallet](https://github.com/zcash/zallet) runs against a node and holds the keys.
 - Running your own node gives you independent verification and removes the need to trust someone else's server.
 
+
+## Version and network upgrades
+
+Always install the **newest release** from the project’s GitHub releases page. Zebra and Zakura releases stop running on Mainnet at a built-in end-of-support block height (often only a few weeks after release), so a version number copied from a guide goes out of date.
+
+- [Zebra releases](https://github.com/ZcashFoundation/zebra/releases)
+- [Zakura releases](https://github.com/zakura-core/zakura/releases)
+
+> **NU8 upgrade**  
+> NU8 activates on Mainnet at block **3,685,000** (around 03:22 UTC on 17 December 2026).  
+> - Zebra 8.0.0 and later support it. Mainnet nodes must run a version that supports NU8 to follow the consensus chain after that height.  
+> - Zakura 1.10.0 and later support it.  
+>  
+> NU8 adds V7 transactions and post-quantum transparent payments (Bonsai signatures). Funds already in Sapling can still be moved out, but no new value can enter the Sapling pool.  
+>  
+> **Database (Zebra):** Zebra 8.0.0 moves the state database from format v29 to v30 on first start (no resync required). The move is one-way — earlier releases cannot read v30. Back up `state/v29` (outside the cache directory) before upgrading. Upgrading directly from Zebra 6.x requires a full resync.  
+>  
+> Check the releases pages above for the current version and any later end-of-support cutoffs.
+
 ## Core Explanation
 
 A full node is software that runs a full copy of a cryptocurrency's blockchain, giving you access to the protocol's features.
