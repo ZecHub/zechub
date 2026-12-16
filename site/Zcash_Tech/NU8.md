@@ -6,7 +6,7 @@
 
 *New locks for the Zcash house*
 
-> **Status as of December 11, 2026:** NU8 is still a draft. [ZIP 280](https://zips.z.cash/zip-0280) has Draft status. It sets a Testnet activation height of block 4,726,000 and leaves the Mainnet activation height open. Details can change before the upgrade ships.
+> **Status as of December 16, 2026:** NU8 is due for activation at block height 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) has Draft status. 
 
 ## TL;DR
 
