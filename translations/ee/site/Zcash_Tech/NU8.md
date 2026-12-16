@@ -6,15 +6,15 @@
 
 *Zcash ƒe aƒe la ƒe agba yeye*
 
-> **Le December 11, 2026 ene:** NU8 le draft me ke. [ZIP 280](https://zips.z.cash/zip-0280) le Draft ƒe nɔnɔme me. Etsɔ Testnet ƒe dzudzɔ ƒe gaɖoɖowo ƒuƒoƒe 4,726,000, eye wòɖe Mainnet ƒe dzudzɔ ƒe gaɖoɖowo ƒuƒoƒe ŋu o. Nunyaŋuɖoɖowo ate ŋu atrɔ hafi mɔ̃ ƒe sewo trɔtrɔ la ava eme.
+> **Le December 16, 2026 ene:** NU8 woɖo eƒe dɔwɔwɔ ɖe gaɖoɖowo ƒuƒoƒe 3,685,000 dzi. [ZIP 280](https://zips.z.cash/zip-0280) le Draft ƒe nɔnɔme me.
 
 ## TL;DR
 
-- NU8 nye Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ[](/start-here/network-upgrades) si ava. Eƒe dɔe nye be wòatsɔ Zcash adi ɖoɖo na quantum computerwo.
-- Nuwo ƒe ʋuʋuɖiZEC kplɔ gaɖoƒe ƒe dzesi yeye aɖe vɛ. Ga si woɖo afi ma la, woate ŋu asa eŋu ko kple **Bonsai**, asidede agbalẽ te si woɖo ɖe hash functions ŋu.
-- **Sapling** gaƒuƒoƒo la zu siwo do go ko. Wòate ŋu asa nu eye nàɖo Sapling ƒe ga, ke ga yeye mate ŋu age ɖe eme o.
-- Gaɖoɖowo siaa ƒe format yeye, **v7**. Format xoxowo akpɔ dɔ.
-- Gaɖoɖowo ƒe ŋkekeɖoɖo la anɔ second 25 me. Womeɖo Mainnet ƒe dzudzɔ ƒe ŋkeke ŋu haɖe o.
+- NU8 nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades) si gbɔna. Eƒe dɔe nye be wòatsɔ Zcash adi ɖoɖo na quantum computerwo.
+- Nuwo ƒe ʋuʋuɖi ZEC xɔa gaɖoƒe ƒe dzesi yeye aɖe. Ga si woɖo afi ma la, woate ŋu asa eŋu ko kple **Bonsai**, asidede agbalẽ te si woɖo ɖe hash functions ŋu.
+- **Sapling** gaƒuƒoƒo la zu siwo do go ko. Wòate ŋu asa nu eye nàɖo Sapling ƒe ga, eye ga yeye mate ŋu age ɖe eme o.
+- Gaɖoɖowo xɔa format yeye, **v7**. Format xoxowo akpɔ dɔ.
+- Gaɖoɖowo ƒuƒoƒewo anɔ second 25 me. Womeɖo Mainnet ƒe dɔwɔwɔ ƒe ŋkekeɖoɖo ŋu haɖe o.
 
 ---
 

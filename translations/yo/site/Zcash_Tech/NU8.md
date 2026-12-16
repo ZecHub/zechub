@@ -6,7 +6,7 @@
 
 *Àwọn ìkọ́ tuntun fún ilé Zcash*
 
-> **Ipò ní ọjọ́ December 11, 2026:** NU8 ṣì jẹ́ àkọsílẹ̀ àkọ́kọ́. [ZIP 280](https://zips.z.cash/zip-0280) wà ní ipò Àkọsílẹ̀ Àkọ́kọ́. Ó ṣètò gíga ìmúṣiṣẹ́ Testnet sí Búlọ́ọ̀kù 4,726,000, ó sì fi gíga ìmúṣiṣẹ́ Mainnet sílẹ̀ láìtúmọ̀ sí i. Àwọn àlàyé lè yí padà kí Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì tó wáyé.
+> **Ipò ní ọjọ́ December 16, 2026:** NU8 yóò ṣiṣẹ́ ní gíga Búlọ́ọ̀kù 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) wà ní ipò Àkọsílẹ̀ Àkọ́kọ́.
 
 ## Ní ṣókí
 

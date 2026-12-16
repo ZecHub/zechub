@@ -6,7 +6,7 @@
 
 *Nuevas cerraduras para la casa de Zcash*
 
-> **Estado al 11 de diciembre de 2026:** NU8 sigue siendo un borrador. [ZIP 280](https://zips.z.cash/zip-0280) tiene estado de borrador. Establece la altura de activación en Testnet en el bloque 4.726.000 y deja pendiente la altura de activación en Mainnet. Los detalles pueden cambiar antes de que se lance la actualización.
+> **Estado al 16 de diciembre de 2026:** NU8 está previsto que se active en la altura de bloque 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) tiene estado de borrador.
 
 ## En pocas palabras
 
