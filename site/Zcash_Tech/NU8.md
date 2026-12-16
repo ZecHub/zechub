@@ -94,7 +94,7 @@ Stage one: add the NU8 branch ID, and learn the activation height from several i
 
 ### If you run a node
 
-Upgrade before block 3,685,000. Node releases without NU8 Mainnet support stop before that height, and nodes on the old rules are cut off from the network after it. [Zakura 1.10.0](https://github.com/zakura-core/zakura/releases/tag/v1.10.0) supports NU8 on Mainnet. [Zebra 8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) (15 December) supports it as well and runs until block 3,777,123, around 12 January 2027. Light wallet servers need V7 support too: lightwalletd v0.6.3 can't parse V7 transactions, and its V7 support is merged but not yet in a release (15 December).
+Upgrade before block 3,685,000. Node releases without NU8 Mainnet support stop before that height, and nodes on the old rules are cut off from the network after it. [Zakura 1.10.0](https://github.com/zakura-core/zakura/releases/tag/v1.10.0) and [1.10.1](https://github.com/zakura-core/zakura/releases/tag/v1.10.1) support NU8 on Mainnet. [Zebra 8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) (15 December) supports it as well and runs until block 3,777,123, around 12 January 2027. Light wallet servers need NU8 support too: lightwalletd v0.6.3 and earlier stop syncing at block 3,685,000 because they can't parse V7 transactions, so upgrade to [lightwalletd v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0) (16 December), the first release with NU8 support.
 
 ### If you run an exchange or a mining pool
 
