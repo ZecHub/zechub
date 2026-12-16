@@ -66,24 +66,24 @@ Default is **pruned** (~11 GiB snapshot, 64 GiB disk). For full history set `SNA
 
 ### Keep the node release current
 
-Every Zakura and Zebra release stops itself on Mainnet at an end-of-support height, so a pinned template needs a bump before that block. As of December 11, 2026:
+Every Zakura and Zebra release stops itself on Mainnet at an end-of-support height, so a pinned template needs a bump before that block. As of December 16, 2026:
 
 | Service | Template pin | Halts | Use instead |
 | --- | --- | --- | --- |
-| `zakura` | `1.8.1` | halted after block 3,643,309 (December 5); 1.9.0 also halted, after block 3,660,343 (December 10) | [1.10.0](https://github.com/zakura-core/zakura/releases/tag/v1.10.0), supported until block 3,728,739 (around December 29); 1.9.x halts after block 3,678,627 (around December 15) and can't follow NU8, which activates at block 3,685,000 (around December 17) |
-| `lightwalletd` | `v0.6.1` | doesn't halt | [v0.6.3](https://github.com/zcash/lightwalletd/releases/tag/v0.6.3) (two security fixes) |
+| `zakura` | `1.8.1` | halted after block 3,643,309 (December 5); 1.9.0 also halted, after block 3,660,343 (December 10) | [1.10.1](https://github.com/zakura-core/zakura/releases/tag/v1.10.1) (or 1.10.0), supported until block 3,728,739 (around December 28); 1.9.x halted after block 3,678,627 (December 15) and can't follow NU8, which activates at block 3,685,000 (around December 17) |
+| `lightwalletd` | `v0.6.1` | stops syncing at NU8 (block 3,685,000): v0.6.3 and earlier can't parse V7 transactions | [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0) (December 16), the first release with NU8 support; it keeps the cached blocks below the NU8 height, so no resync |
 
-In the Console or Air SDL editor, replace the two `image:` lines. Change the tag and the digest together: with `@sha256:` the digest decides which image runs. The Zakura digest is the multi-arch index from Docker Hub:
+In the Console or Air SDL editor, replace the two `image:` lines. Change the tag and the digest together: with `@sha256:` the digest decides which image runs. Both digests are the multi-arch indexes from Docker Hub:
 
 ```yaml
-    image: zakuracore/zakura:1.10.0@sha256:984265446e90b9b8a12ad9f4834161314a0b29cfd185660a2ec55ad5abd29b31
-    image: electriccoinco/lightwalletd:v0.6.3
+    image: zakuracore/zakura:1.10.1@sha256:cab0773346655cb68415c65be0881330454a6d1881a99180c40d8a9e67345353
+    image: electriccoinco/lightwalletd:v0.7.0@sha256:7b85f1503cccbe3f20715f13252b540fe7e411f359c590f84ee93e7047edbbfe
 ```
 
 For a running deployment, use **Update** with the edited SDL rather than closing the lease: the persistent volume belongs to the lease, so a new deployment starts over from the snapshot.
 
 - **1.9.x upgrades the database one way.** Its first start on a 1.8 state converts it to format v32 and moves finalized transaction bodies to static files, so keep some free space on the volume. Older releases can't open the converted state; going back means a fresh snapshot sync. 1.9.2 and later convert it once more, to format 35, in the same one-way manner.
-- **Releases are short-lived** (1.9.1 and 1.9.3 halt around December 15, 1.10.0 around December 29), and 1.9.0 dropped the end-of-support opt-out. Check [Zakura's releases](https://github.com/zakura-core/zakura/releases) before each cutoff and update the deployment again.
+- **Releases are short-lived** (1.9.1 and 1.9.3 halted around December 15, 1.10.x halts around December 28), and 1.9.0 dropped the end-of-support opt-out. Check [Zakura's releases](https://github.com/zakura-core/zakura/releases) before each cutoff and update the deployment again.
 
 ### Related
 
