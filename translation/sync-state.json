@@ -16644,14 +16644,12 @@
       "served_slug": "zcash-tech/frost-threshold-custody"
     },
     "Zcash_Tech/Full_Nodes.md": {
-      "src": "sha256:8cdaad201652c68c20f54dba0a86880f38dfe1609d5ee08fa9576f81ee17be0c",
-      "src_commit": "2735c8033116059c9e1d3e6c6604b045dc8deee3",
+      "src": "sha256:8a6dad389584196050d1fa0b7d6cc389ce2308b349e8de7de8d455378245df81",
+      "src_commit": "f1ef4176206883e281847aead7268f95c6ff0e1f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
-      "edited": false,
-      "served_hash": "sha256:afca49a9733dfecbbad53f98885119b0bdb25221893214b44288b5fafbf9dc31",
-      "served_slug": "zcash-tech/full-nodes"
+      "edited": false
     },
     "Zcash_Tech/Halo.md": {
       "src": "sha256:04871aa83983c8b5ea0b3126cf489b9d19584403b702958ff6c655cad4060e06",
@@ -25676,14 +25674,12 @@
       "served_slug": "zcash-tech/frost-threshold-custody"
     },
     "Zcash_Tech/Full_Nodes.md": {
-      "src": "sha256:8cdaad201652c68c20f54dba0a86880f38dfe1609d5ee08fa9576f81ee17be0c",
-      "src_commit": "2735c8033116059c9e1d3e6c6604b045dc8deee3",
+      "src": "sha256:8a6dad389584196050d1fa0b7d6cc389ce2308b349e8de7de8d455378245df81",
+      "src_commit": "f1ef4176206883e281847aead7268f95c6ff0e1f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
-      "edited": false,
-      "served_hash": "sha256:afca49a9733dfecbbad53f98885119b0bdb25221893214b44288b5fafbf9dc31",
-      "served_slug": "zcash-tech/full-nodes"
+      "edited": false
     },
     "Zcash_Tech/Halo.md": {
       "src": "sha256:04871aa83983c8b5ea0b3126cf489b9d19584403b702958ff6c655cad4060e06",
@@ -34576,14 +34572,12 @@
       "served_hash": "sha256:3a98808be00102b859ddb9e3afa8c41c0ee3975cb2ebe4d9fd71380a750631f9"
     },
     "Zcash_Tech/Full_Nodes.md": {
-      "src": "sha256:8cdaad201652c68c20f54dba0a86880f38dfe1609d5ee08fa9576f81ee17be0c",
-      "src_commit": "2735c8033116059c9e1d3e6c6604b045dc8deee3",
+      "src": "sha256:8a6dad389584196050d1fa0b7d6cc389ce2308b349e8de7de8d455378245df81",
+      "src_commit": "f1ef4176206883e281847aead7268f95c6ff0e1f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
-      "edited": false,
-      "served_hash": "sha256:afca49a9733dfecbbad53f98885119b0bdb25221893214b44288b5fafbf9dc31",
-      "served_slug": "zcash-tech/full-nodes"
+      "edited": false
     },
     "Zcash_Tech/Halo.md": {
       "src": "sha256:04871aa83983c8b5ea0b3126cf489b9d19584403b702958ff6c655cad4060e06",
@@ -45817,14 +45811,12 @@
       "served_slug": "zcash-tech/frost-threshold-custody"
     },
     "Zcash_Tech/Full_Nodes.md": {
-      "src": "sha256:8cdaad201652c68c20f54dba0a86880f38dfe1609d5ee08fa9576f81ee17be0c",
-      "src_commit": "2735c8033116059c9e1d3e6c6604b045dc8deee3",
+      "src": "sha256:8a6dad389584196050d1fa0b7d6cc389ce2308b349e8de7de8d455378245df81",
+      "src_commit": "f1ef4176206883e281847aead7268f95c6ff0e1f",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
-      "edited": false,
-      "served_hash": "sha256:afca49a9733dfecbbad53f98885119b0bdb25221893214b44288b5fafbf9dc31",
-      "served_slug": "zcash-tech/full-nodes"
+      "edited": false
     },
     "Zcash_Tech/Halo.md": {
       "src": "sha256:04871aa83983c8b5ea0b3126cf489b9d19584403b702958ff6c655cad4060e06",
