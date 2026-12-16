@@ -81,7 +81,8 @@ ___
 
 - Website: [Coinbase](https://coinbase.com)
 - Pairs: ALL/ZEC
-- Supports: Transparent
+- Deposits: [Coinbase accepts ZEC from transparent and shielded addresses](https://www.coinbase.com/price/zcash). If Coinbase gives you a transparent deposit address, it cannot serve as your [ZEC Bounties payout address](https://bounties.zechub.wiki/docs/addresses).
+- Withdrawals: Transparent addresses only
 - Deposit Time: 26 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
