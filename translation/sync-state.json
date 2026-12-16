@@ -605,7 +605,7 @@
       "src_commit": "bfde3c118bb3e7e29564d239fe73b41f7bece08a",
       "engine": "gt",
       "mode": "full",
-      "tool": "gt-static",
+      "tool": "gt-static+linkrepair",
       "edited": false
     },
     "Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md": {
@@ -19921,7 +19921,7 @@
       "src_commit": "cfb9fc05a14af17f6dd7ccd9d6f89d59fc580c77",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+linkrepair",
       "edited": false
     },
     "guides/Zgo_Payment_Processor.md": {
