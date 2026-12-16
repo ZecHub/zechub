@@ -6,7 +6,7 @@
 
 *Novas fechaduras para a casa do Zcash*
 
-> **Status em 11 de dezembro de 2026:** NU8 ainda é um rascunho. [ZIP 280](https://zips.z.cash/zip-0280) está com status de rascunho. Ele define a altura de ativação na Testnet como o bloco 4.726.000 e deixa em aberto a altura de ativação na Mainnet. Os detalhes podem mudar antes do lançamento da atualização.
+> **Status em 16 de dezembro de 2026:** NU8 tem ativação prevista na altura de bloco 3.685.000. [ZIP 280](https://zips.z.cash/zip-0280) está com status de rascunho.
 
 ## Resumo
 
