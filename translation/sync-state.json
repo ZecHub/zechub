@@ -8824,6 +8824,14 @@
       "mode": "full",
       "tool": "codex/openai/gpt-6-luna",
       "edited": false
+    },
+    "Zcash_Tech/Full_Nodes.md": {
+      "src": "sha256:8a6dad389584196050d1fa0b7d6cc389ce2308b349e8de7de8d455378245df81",
+      "src_commit": "1e9e88e45be6e77795ffe2e1ae71a3e278a08805",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/gpt-6-sol",
+      "edited": false
     }
   },
   "el": {
