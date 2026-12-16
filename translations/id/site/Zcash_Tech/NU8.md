@@ -6,7 +6,7 @@
 
 *Kunci baru untuk rumah Zcash*
 
-> **Status per 11 Desember 2026:** NU8 masih berupa draf. [ZIP 280](https://zips.z.cash/zip-0280) berstatus Draf. ZIP ini menetapkan tinggi aktivasi Testnet pada blok 4.726.000 dan membiarkan tinggi aktivasi Mainnet belum ditentukan. Detailnya dapat berubah sebelum peningkatan jaringan diluncurkan.
+> **Status per 16 Desember 2026:** NU8 dijadwalkan aktif pada ketinggian blok 3.685.000. [ZIP 280](https://zips.z.cash/zip-0280) berstatus Draf.
 
 ## Ringkasan
 

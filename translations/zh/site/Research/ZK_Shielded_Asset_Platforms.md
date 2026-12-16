@@ -22,12 +22,12 @@ published: 2024-01-12
 **[StarkEX](https://starkware.co/starkex/)：** 一个已在 Ethereum 主网上线的第 2 层扩容 [scalability] 引擎。交易在链下批量处理并发送至 StarkEX 服务。StarkEX 验证交易并更新相关余额；它会基于交易的有效性生成 STARK 证明。链上验证器智能合约接收并验证 STARK 证明 - [白皮书](https://docs.starkware.co/starkex-v4/)
 
 
-**[Manta Network](https://www.manta.network/)：** 面向 Web 3、DeFi 等领域的链上[on-chain]隐私。作为最快的 ZK L1 链，Manta Atlantic 通过合规的链上隐私和身份功能，为 web3 带来可编程隐私。$MANTA 的固定供应量为 1,000,000,000，没有通胀计划。$MANTA 代币将在赎回后自动销毁 - [白皮书](https://docs.manta.network/) 
+**[MANTA Network](https://www.manta.network/)：** 面向 Web 3、DeFi 等领域的链上隐私。MANTA Atlantic 作为最快的 ZK L1 链，通过合规的链上隐私和身份功能，为 web3 带来可编程隐私。$MANTA 的固定供应量为 1,000,000,000，没有通胀计划。$MANTA 代币将在赎回后自动销毁 - [白皮书](https://docs.manta.network/)
 
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/)：** Boltz 是一个第 2 层解决方案。Boltz 是一个以隐私优先、非托管的 bitcoin 交易所[exchange]，旨在桥接[bridge] Bitcoin 的不同层，例如 liquid 和 lightning network。借助 Boltz，用户可以在各层之间无缝兑换[swap]其 bitcoin。Boltz 兑换是非托管的，这意味着用户在整个兑换流程中始终可以完全掌控自己的 bitcoin [白皮书](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**：Shade Protocol 是构建在 Secret Network 上、由互相关联的隐私保护 DeFi 应用组成的第 2 层阵列。这些关键应用包括稳定币、治理[白皮书](https://docs.shadeprotocol.io/shade-protocol)、bond、质押[staking]衍生品、保险、合成资产、借贷、DEX 等。
+**[Shade Protocol](https://shadeprotocol.io/)**：Shade Protocol 是构建在 Secret Network 上、由互相关联的隐私保护 DeFi 应用组成的第 2 层阵列。这些关键应用包括稳定币、治理、bond、质押衍生品、保险、合成资产、借贷、DEX 等——[白皮书](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**：一个零知识跨协议层，用于保护您的链上数据并实现合规的 DeFi 访问。**它如何运作？** 将您的资产存入 Panther，以使用名为 zAssets 的 1:1 抵押屏蔽资产。将多种资产类型存储在 Panther Pools 中，同时利用零知识证明保护您的链上数据。许多第 1 层和第 2 层 blockchain 都提出了不同的价值、理念和机制，Panther 创建了可私密连接它们的基础设施，而不是期待其中一个接管一切。- [白皮书](https://docs.pantherprotocol.io/) 
 
@@ -58,7 +58,7 @@ published: 2024-01-12
 ***
 
 
-**[Ironfish Network](https://ironfish.network/)：** Ironfish 对每笔交易加密，使您的敏感资产信息免受公众查看。借助只读 viewing key，您可以保持合规并掌控一切。Iron Fish 是一个去中心化的第 1 层 blockchain，基于工作量证明（PoW）、抗审查且可公开访问。它旨在为每笔交易提供强大的隐私保障 - **资产兑换**：是 - [白皮书](https://ironfish.network/learn/whitepaper) - ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+**[Iron Fish Network](https://ironfish.network/)：** Iron Fish 会加密每笔交易，保护您的敏感资产信息不被公众查看。借助只读 viewing key，您可以保持合规并掌控一切。Iron Fish 是一个去中心化的第 1 层 blockchain，基于工作量证明（PoW）、抗审查且可公开访问。它旨在为每笔交易提供强大的隐私保障 - **资产兑换**：是 - [白皮书](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
 ***
 
 

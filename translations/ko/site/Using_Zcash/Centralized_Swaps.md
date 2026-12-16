@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - 웹사이트: https://github.com/firoorg/FiroDEX-Desktop
 - 설명: 원자 스왑 데스크톱 앱입니다. 더 이상 유지 관리되지 않습니다. Firo가 FiroDEX-Desktop 저장소를 보관 처리했으며, 마지막 릴리스는 0.8.2-베타(2025년 2월)입니다.
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - 웹사이트: https://ff.io
 - 설명: Lightning Network를 지원하는 즉시 자동 암호화폐 거래소입니다.

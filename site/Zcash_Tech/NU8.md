@@ -6,7 +6,7 @@
 
 *New locks for the Zcash house*
 
-> **Status as of December 14, 2026:** NU8 activates on Mainnet at block **3,685,000**, expected around December 17, 2026. [ZIP 280](https://zips.z.cash/zip-0280) set this height on December 13, 2026; it still has Draft status. NU8 activated on Testnet at block 4,726,000.
+> **Status as of December 16, 2026:** NU8 activates on Mainnet at block **3,685,000**, expected around December 17, 2026. [ZIP 280](https://zips.z.cash/zip-0280) set this height on December 13, 2026; it still has Draft status. NU8 activated on Testnet at block 4,726,000.
 
 ## TL;DR
 

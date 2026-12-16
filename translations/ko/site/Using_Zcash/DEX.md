@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - 웹사이트: https://github.com/firoorg/FiroDEX-Desktop
 - 설명: 원자 스왑 데스크톱 앱입니다. 더 이상 유지 관리되지 않습니다. Firo에서 FiroDEX-Desktop 저장소를 보관 처리했으며, 마지막 릴리스는 0.8.2-beta(2025년 2월)입니다.
