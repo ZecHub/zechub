@@ -6,7 +6,7 @@
 
 *New locks for the Zcash house*
 
-> **Status as of December 16, 2026:** NU8 activates on Mainnet at block **3,685,000**, expected around December 17, 2026. [ZIP 280](https://zips.z.cash/zip-0280) set this height on December 13, 2026; it still has Draft status. NU8 activated on Testnet at block 4,726,000.
+> **Status as of December 17, 2026:** NU8 activated on Mainnet at block **3,685,000** on December 17, 2026 at 03:33 UTC (the evening of December 16 in US time zones). [ZIP 280](https://zips.z.cash/zip-0280) set this height on December 13, 2026; it still has Draft status. NU8 activated on Testnet at block 4,726,000.
 
 ## TL;DR
 
@@ -14,7 +14,7 @@
 - Transparent ZEC gets a new kind of address. Coins sent there can only be spent with **Bonsai**, a signature built from hash functions.
 - The **Sapling** pool becomes exit-only. You can still spend and move Sapling coins, and new coins can no longer enter.
 - Transactions get a new format, **v7**. The older formats keep working.
-- Blocks stay at 25 seconds. NU8 activates on Mainnet at block 3,685,000, around December 17, 2026.
+- Blocks stay at 25 seconds. NU8 activated on Mainnet at block 3,685,000 on December 17, 2026.
 
 ---
 
@@ -94,7 +94,7 @@ Stage one: add the NU8 branch ID, and learn the activation height from several i
 
 ### If you run a node
 
-Upgrade before block 3,685,000. Node releases without NU8 Mainnet support stop before that height, and nodes on the old rules are cut off from the network after it. [Zakura 1.10.0](https://github.com/zakura-core/zakura/releases/tag/v1.10.0) and [1.10.1](https://github.com/zakura-core/zakura/releases/tag/v1.10.1) support NU8 on Mainnet. [Zebra 8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) (15 December) supports it as well and runs until block 3,777,123, around 12 January 2027. Light wallet servers need NU8 support too: lightwalletd v0.6.3 and earlier stop syncing at block 3,685,000 because they can't parse V7 transactions, so upgrade to [lightwalletd v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0) (16 December), the first release with NU8 support.
+NU8 has been active since block 3,685,000. Node releases without NU8 Mainnet support stopped before that height, and nodes on the old rules are cut off from the network, so upgrade now if you have not yet. [Zakura 1.10.0](https://github.com/zakura-core/zakura/releases/tag/v1.10.0) and [1.10.1](https://github.com/zakura-core/zakura/releases/tag/v1.10.1) support NU8 on Mainnet. [Zebra 8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) (15 December) supports it as well and runs until block 3,777,123, around 12 January 2027. Light wallet servers need NU8 support too: lightwalletd v0.6.3 and earlier stop syncing at block 3,685,000 because they can't parse V7 transactions, so upgrade to [lightwalletd v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0) (16 December), the first release with NU8 support.
 
 ### If you run an exchange or a mining pool
 
