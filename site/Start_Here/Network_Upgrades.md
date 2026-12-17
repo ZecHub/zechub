@@ -18,13 +18,13 @@ For the visual story of how Zcash's privacy has evolved across these upgrades, s
 | [NU6.2](../zcash-tech/nu6-2) | June 3, 2026 | 3,364,600 | 5437f330 | An emergency fix that corrected the Orchard circuit |
 | [Ironwood (NU6.3)](../zcash-tech/ironwood) | July 28, 2026 | 3,428,143 | 37a5165b | The Ironwood pool and a public turnstile that lets anyone audit the supply |
 | [NU7](../zcash-tech/nu7) | November 6, 2026 | 3,543,405 | 77190ad9 | 25-second blocks (ZIP 218), NSM fee recycling (ZIP 235+237), Sprout retirement (ZIP 2003) |
-| [NU8](../zcash-tech/nu8) | December 17, 2026 (scheduled) | 3,685,000 | 42e13092 | Post-quantum transparent addresses with Bonsai signatures (ZIP 273+274), no new deposits into Sapling (ZIP 219), v7 transactions (ZIP 248) |
+| [NU8](../zcash-tech/nu8) | December 17, 2026 | 3,685,000 | 42e13092 | Post-quantum transparent addresses with Bonsai signatures (ZIP 273+274), no new deposits into Sapling (ZIP 219), v7 transactions (ZIP 248) |
 
 Dates are shown in UTC. Some dashboards show them in local time, which is the same block and the same moment. The fixed trigger for every upgrade is its activation block height, not the calendar date.
 
 ### NU8 status
 
-NU8 activates on Mainnet at block **3,685,000** ([ZIP 280](https://zips.z.cash/zip-0280), still Draft), expected around **17 December 2026** at 25-second blocks. It is already live on public Testnet, at height **4,726,000**. Node releases without NU8 Mainnet support stop before the activation height; see the [NU8 page](../zcash-tech/nu8) for what changes and what to upgrade. Consensus branch ID: `0x42E13092`.
+NU8 activated on Mainnet at height **3,685,000** ([ZIP 280](https://zips.z.cash/zip-0280), still Draft) on **17 December 2026** (03:33 UTC; the evening of 16 December in US time zones). It went live on public Testnet earlier, at height **4,726,000**. Node releases without NU8 Mainnet support stopped before the activation height; see the [NU8 page](../zcash-tech/nu8) for what changes and what to upgrade. Consensus branch ID: `0x42E13092`.
 
 ### NU7 status
 
