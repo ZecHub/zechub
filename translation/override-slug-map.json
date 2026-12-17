@@ -10,7 +10,10 @@
  "Privacy_Tools/Namada_Protocol.md": "privacy-tools/namada-protocol",
  "Privacy_Tools/Nym_Zcash_Anonymity.md": "privacy-tools/nym-zcash-anonymity",
  "Privacy_Tools/PGP_Encryption.md": "privacy-tools/pgp-encryption",
- "Privacy_Tools/Penumbra.md": "privacy-tools/penumbra",
+ "Privacy_Tools/Penumbra.md": {
+  "identity": true,
+  "slug": "privacy-tools/penumbra"
+ },
  "Privacy_Tools/Secure_Messengers.md": "privacy-tools/secure-messengers",
  "Privacy_Tools/Shade_Protocol.md": "privacy-tools/shade-protocol",
  "Privacy_Tools/Tor_and_I2P.md": "privacy-tools/tor-and-i2p",
@@ -66,17 +69,29 @@
  "Zcash_Tech/Heartwood.md": "zcash-tech/heartwood",
  "Zcash_Tech/Indexer_Benchmark_Zaino_vs_Ztreamer.md": "zcash-tech/indexer-benchmark-zaino-vs-ztreamer",
  "Zcash_Tech/Ironwood.md": "zcash-tech/ironwood",
- "Zcash_Tech/Is_Zcash_Post_Quantum.md": "zcash-tech/is-zcash-post-quantum",
- "Zcash_Tech/Lightwallet_Nodes.md": "zcash-tech/lightwallet-nodes",
+ "Zcash_Tech/Is_Zcash_Post_Quantum.md": {
+  "identity": true,
+  "slug": "zcash-tech/is-zcash-post-quantum"
+ },
+ "Zcash_Tech/Lightwallet_Nodes.md": {
+  "identity": true,
+  "slug": "zcash-tech/lightwallet-nodes"
+ },
  "Zcash_Tech/NU5.md": "zcash-tech/nu5",
  "Zcash_Tech/NU6.md": "zcash-tech/nu6",
  "Zcash_Tech/NU6_1.md": "zcash-tech/nu6-1",
  "Zcash_Tech/NU6_2.md": "zcash-tech/nu6-2",
  "Zcash_Tech/NU7.md": "zcash-tech/nu7",
  "Zcash_Tech/NU8.md": "zcash-tech/nu8",
- "Zcash_Tech/Overwinter.md": "zcash-tech/overwinter",
+ "Zcash_Tech/Overwinter.md": {
+  "identity": true,
+  "slug": "zcash-tech/overwinter"
+ },
  "Zcash_Tech/Pepper_Sync.md": "zcash-tech/pepper-sync",
- "Zcash_Tech/Post_Quantum_Security.md": "zcash-tech/post-quantum-security",
+ "Zcash_Tech/Post_Quantum_Security.md": {
+  "identity": true,
+  "slug": "zcash-tech/post-quantum-security"
+ },
  "Zcash_Tech/Private_Information_Retrieval.md": "zcash-tech/private-information-retrieval",
  "Zcash_Tech/Project_Tachyon.md": "zcash-tech/project-tachyon",
  "Zcash_Tech/Sapling.md": "zcash-tech/sapling",
