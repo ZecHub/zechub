@@ -11454,12 +11454,13 @@
     },
     "Start_Here/Network_Upgrades.md": {
       "src": "sha256:6dd2514e26a673cde9a09ea795cd0eafea66e4828f3e85c42cb2a5a716698405",
-      "src_commit": "775e3110baeba5034d6aef8e33b61d99c02a3bbb",
+      "src_commit": "ea0a8fa665e1f950b6821b8d9897d2e4e9d9a0b0",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-6-luna",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:6dd2514e26a673cde9a09ea795cd0eafea66e4828f3e85c42cb2a5a716698405"
+      "served_hash": "sha256:fea476b38d04b27447cd72b8c617ab2295a823fa88a298091578b725d02afbc9",
+      "served_slug": "start-here/network-upgrades"
     },
     "Start_Here/New_User_Guide.md": {
       "src": "sha256:2ea8cbfd2e388528f9f593018505287c831c42de482b65c47f5f86501a8d5d23",
@@ -27164,12 +27165,13 @@
     },
     "Start_Here/Network_Upgrades.md": {
       "src": "sha256:6dd2514e26a673cde9a09ea795cd0eafea66e4828f3e85c42cb2a5a716698405",
-      "src_commit": "d7bdf5118e91bcff80e5162d40ba9bbcc5364b6c",
+      "src_commit": "ea0a8fa665e1f950b6821b8d9897d2e4e9d9a0b0",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:6dd2514e26a673cde9a09ea795cd0eafea66e4828f3e85c42cb2a5a716698405"
+      "served_hash": "sha256:fea476b38d04b27447cd72b8c617ab2295a823fa88a298091578b725d02afbc9",
+      "served_slug": "start-here/network-upgrades"
     },
     "Start_Here/New_User_Guide.md": {
       "src": "sha256:2ea8cbfd2e388528f9f593018505287c831c42de482b65c47f5f86501a8d5d23",
@@ -33847,12 +33849,13 @@
     },
     "Start_Here/Network_Upgrades.md": {
       "src": "sha256:6dd2514e26a673cde9a09ea795cd0eafea66e4828f3e85c42cb2a5a716698405",
-      "src_commit": "cf702d60e05bebd46432bcbef37db5a88c9d605c",
+      "src_commit": "ea0a8fa665e1f950b6821b8d9897d2e4e9d9a0b0",
       "engine": "llm",
       "mode": "full",
-      "tool": "claude-opus-5-5",
+      "tool": "codex/openai/gpt-6-luna",
       "edited": false,
-      "served_hash": "sha256:6dd2514e26a673cde9a09ea795cd0eafea66e4828f3e85c42cb2a5a716698405"
+      "served_hash": "sha256:fea476b38d04b27447cd72b8c617ab2295a823fa88a298091578b725d02afbc9",
+      "served_slug": "start-here/network-upgrades"
     },
     "Start_Here/New_User_Guide.md": {
       "src": "sha256:2ea8cbfd2e388528f9f593018505287c831c42de482b65c47f5f86501a8d5d23",
