@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://github.com/firoorg/FiroDEX-Desktop
 - الوصف: تطبيق للمقايضات الذرية على سطح المكتب. لم يعد قيد الصيانة: أرشف Firo مستودع FiroDEX-Desktop، وكان آخر إصدار له 0.8.2-beta (فبراير 2025).

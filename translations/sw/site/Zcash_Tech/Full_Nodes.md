@@ -2,86 +2,131 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
 </a>
 
-# Full Nodes
+# Full Node
 
-Full node huhifadhi nakala kamili ya blockchain ya Zcash na hukagua kila block na muamala mpya kulingana na kanuni za makubaliano. Kuendesha yako mwenyewe kunamaanisha unathibitisha mnyororo mwenyewe badala ya kuamini seva ya mtu mwingine.
+## Muhtasari
 
-## Kwa muhtasari
+- Full node huhifadhi nakala kamili ya blockchain ya Zcash na hukagua kila block na muamala mpya kulingana na sheria za makubaliano.
+- Zebra (`zebrad`) ndiyo node ya kusakinisha sasa. Zakura ni utekelezaji wa pili, uliotokana na Zebra.
+- zcashd imestaafishwa. Kikomo chake cha Mwisho wa Usaidizi kilifikiwa tarehe 18 Julai 2026 katika urefu wa block 3417100, na node hizo hazianzi tena.
+- Sasa node na pochi ni programu tofauti. [Zallet](https://github.com/zcash/zallet) huendeshwa dhidi ya node na huhifadhi funguo.
+- Kuendesha node yako mwenyewe hukuwezesha kufanya uthibitishaji huru na huondoa hitaji la kuamini seva ya mtu mwingine.
 
-<FaqGlance items='[{"label":"Zebra · Inapendekezwa","text":"Zcash Foundation, iliyoandikwa kwa Rust. Utekelezaji huru. Pochi ni sehemu tofauti (Zallet).","href":"/zcash-tech/zebra-full-node"},{"label":"Zakura · Mbadala","text":"Valar Group pamoja na Project Tachyon. Tawi la Zebra linalooana na makubaliano, pochi ni sehemu tofauti.","href":"/zcash-tech/zakura-node"},{"label":"zcashd · Imestaafishwa","text":"Electric Coin Company. Utekelezaji wa awali uliokuwa na pochi iliyojengewa ndani. Ulisimamishwa tarehe 18 Julai 2026.","href":"/guides/migration-guide-zcashd-to-zebrad-zallet"}]' />
 
-> **Ipi ya kutumia:** sakinisha Zebra (`zebrad`) leo. zcashd haipatikani tena: kusimama kwake kwa Mwisho wa Usaidizi kulifikiwa tarehe 18 Julai 2026 kwenye urefu wa block 3417100, na nodes hizo haziwashi tena. Node na pochi sasa ni programu tofauti, na Zallet huendeshwa dhidi ya node na kuhifadhi funguo.
+## Matoleo na maboresho ya mtandao
 
-## Usawazishaji na mahitaji
+Sakinisha kila mara **toleo jipya zaidi** kutoka kwenye ukurasa wa matoleo wa mradi wa GitHub. Matoleo ya Zebra na Zakura huacha kufanya kazi kwenye Mainnet yanapofikia urefu wa block wa mwisho wa usaidizi uliojengewa ndani (mara nyingi wiki chache tu baada ya kutolewa), kwa hiyo nambari ya toleo iliyonakiliwa kutoka kwenye mwongozo hupitwa na wakati.
 
-| | Zebra | Zakura |
-|---|---|---|
-| **Toleo jipya zaidi** | 7.0.0 (30 Okt 2026) | 1.8.3 (5 Nov 2026) |
-| **Usawazishaji wa awali** | Kutoka mwanzo, takriban saa 20 kulingana na ulinganisho wa Zakura | Takriban mara 5 kwa kasi zaidi, kulingana na Zakura |
-| **Mwanzo wa haraka** | Hakuna | Picha za mnyororo: nakala ya kumbukumbu huchukua takriban dakika 37, iliyopunguzwa chini ya dakika 2 |
-| **Diski (mainnet)** | Takriban GB 300 na inaongezeka | Takriban GB 11 kwa picha ya mnyororo iliyopunguzwa |
-| **Vifaa** | Cores 4, RAM GB 16 zinapendekezwa (kiwango cha chini: cores 2, GB 4) | Tazama mwongozo wa [upakuaji](https://zakura.com/download/) |
-| **Milango** | 8233 mainnet, 18233 testnet | Milango ileile ya itifaki |
-| **Zaidi** | [Zebra Full Node](/zcash-tech/zebra-full-node) | [Zakura Node](/zcash-tech/zakura-node) |
+- [Zebra matoleo](https://github.com/ZcashFoundation/zebra/releases)
+- [Zakura matoleo](https://github.com/zakura-core/zakura/releases)
 
-Kasi za usawazishaji na muda wa picha za mnyororo za Zakura ni takwimu za mradi wenyewe, si matokeo ya majaribio huru.
+> **Uboreshaji wa NU8**  
+> NU8 huwashwa kwenye Mainnet kwenye block **3,685,000** (takriban 03:22 UTC tarehe 17 Desemba 2026).  
+> - Zebra 8.0.0 na matoleo ya baadaye yanaiunga mkono. Node za Mainnet lazima ziendeshe toleo linalounga mkono NU8 ili kufuata mnyororo wa makubaliano baada ya urefu huo.  
+> - Zakura 1.10.0 na matoleo ya baadaye yanaiunga mkono.  
+>  
+> NU8 huongeza miamala ya V7 na malipo ya uwazi yanayostahimili mashambulizi ya kompyuta za quantum (sahihi za Bonsai). Fedha ambazo tayari zimo kwenye Sapling bado zinaweza kuhamishwa kutoka humo, lakini thamani mpya haiwezi kuingia kwenye bwawa la Sapling.  
+>  
+> **Hifadhidata (Zebra):** Zebra 8.0.0 huhamisha hifadhidata ya hali kutoka umbizo la v29 hadi v30 inapoanzishwa kwa mara ya kwanza (hakuna usawazishaji upya unaohitajika). Uhamisho huo ni wa upande mmoja — matoleo ya awali hayawezi kusoma v30. Hifadhi nakala ya `state/v29` (nje ya saraka ya akiba) kabla ya kuboresha. Kuboresha moja kwa moja kutoka Zebra 6.x kunahitaji usawazishaji upya kamili.  
+>  
+> Angalia kurasa za matoleo zilizo hapo juu ili kuona toleo la sasa na tarehe zozote za baadaye za mwisho wa usaidizi.
 
-> **Uboreshaji wa NU7:** NU7 ilianza kutumika kwenye mainnet tarehe 6 Novemba 2026 kwenye urefu wa block 3,543,405, na Zebra 7.0.0 inaiunga mkono. Nodes za mainnet lazima ziendeshe toleo linalounga mkono NU7 ili kufuata mnyororo wa makubaliano. Zebra 7 pia huhamisha hifadhidata yake kutoka umbizo v28 hadi v29 wakati wa kuwasha mara ya kwanza, bila kusawazisha upya, lakini Zebra 6.x haiwezi kusoma v29, kwa hiyo kurudi kwenye toleo la awali kunamaanisha kusawazisha upya kikamilifu. Hifadhi nakala ya saraka ya `state/v28` kabla ya kuboresha. Angalia matoleo ya [Zebra](https://github.com/ZcashFoundation/zebra/releases) ili kuona toleo la sasa.
+## Maelezo ya Msingi
 
-## Kazi ya full node
+Full node ni programu inayoendesha nakala kamili ya blockchain ya sarafu ya kidijitali, na hivyo kukupa ufikiaji wa vipengele vya itifaki.
 
-Full node huendesha nakala kamili ya blockchain na kukupa ufikiaji wa vipengele vya itifaki. Huhifadhi rekodi kamili ya kila muamala tangu mwanzo, kwa hiyo inaweza kuthibitisha uhalali wa miamala na blocks mpya zinapoongezwa.
+Huhifadhi rekodi kamili ya kila muamala uliofanyika tangu mwanzo, kwa hiyo inaweza kuthibitisha uhalali wa miamala na block mpya zinazoongezwa kwenye blockchain.
 
-## Utekelezaji
+## Utekelezaji wa Node
 
 ### Zebra
 
-Zebra ni full node huru iliyo tayari kwa matumizi ya uzalishaji, iliyoundwa na Zcash Foundation na kuandikwa kwa Rust. Huthibitisha blocks na miamala, hushiriki katika mtandao wa kati-kwa-kati na hutoa kiolesura cha RPC kwa programu.
+Zebra ni utekelezaji huru wa full node ulio tayari kwa matumizi ya uzalishaji wa itifaki ya Zcash, ulioundwa na Zcash Foundation na kuandikwa kwa Rust. Kwa kuwa zcashd imestaafishwa, Zebra (`zebrad`) ndiyo full node inayopendekezwa kwa mifumo mipya.
 
-Pochi ni sehemu tofauti: [Zallet](https://github.com/zcash/zallet) huendeshwa dhidi ya node ya Zebra na hushughulikia funguo na salio. Hii inachukua nafasi ya zcashd, iliyounganisha node na pochi katika mchakato mmoja.
+Zebra huthibitisha block na miamala, hushiriki katika mtandao wa rika-kwa-rika, na hutoa kiolesura cha RPC kwa programu. Pochi ni sehemu tofauti: [Zallet](https://github.com/zcash/zallet) huendeshwa dhidi ya node ya Zebra na hushughulikia funguo na salio. Hii inachukua nafasi ya zcashd, iliyounganisha node na pochi katika mchakato mmoja.
 
-Ili kuhudumia pochi nyepesi za faragha, node huendeshwa pamoja na kiweka faharasa: [lightwalletd](https://github.com/zcash/lightwalletd) kilichozoeleka au [Zaino](/zcash-tech/zaino) kipya zaidi.
+Ili kuhudumia pochi nyepesi za faragha, node huendeshwa sambamba na kielezo, ama [lightwalletd](https://github.com/zcash/lightwalletd) iliyoanzishwa au [Zaino](/zcash-tech/zaino) mpya zaidi.
 
-- [GitHub](https://github.com/ZcashFoundation/zebra/)
-- [Kitabu cha Zebra](https://zebra.zfnd.org), kwa maelekezo ya usanidi
-- [Zebra Full Node](/zcash-tech/zebra-full-node): hatua za usakinishaji, usanidi na mahitaji ya vifaa
+[GitHub](https://github.com/ZcashFoundation/zebra/)  
+[Kitabu cha Zebra](https://zebra.zfnd.org)  
+[Zebra Full Node](/zcash-tech/zebra-full-node) — hatua za kusakinisha, usanidi na mahitaji ya maunzi
 
 ### Zakura
 
-Zakura ni full node ya pili inayoendana na makubaliano, iliyotokana na Zebra na kuendelezwa na Valar Group pamoja na Project Tachyon. Hufuata kanuni zilezile za itifaki na huongeza usawazishaji wa haraka zaidi, upunguzaji wa blocks na tabaka la uoanifu la RPC la zcashd. Tazama [Zakura Node](/zcash-tech/zakura-node).
+Zakura ni full node ya pili inayooana na makubaliano, iliyotokana na Zebra na kutengenezwa na Valar Group pamoja na Project Tachyon. Hufuata sheria zilezile za itifaki na kuongeza usawazishaji wa kasi zaidi, kupunguza ukubwa wa block zinazohifadhiwa, na safu ya uoanifu ya RPC ya zcashd. Tazama [Zakura Node](/zcash-tech/zakura-node).
 
 ### zcashd (imestaafishwa)
 
-> **zcashd imestaafishwa.** Electric Coin Company [ilitangaza kusitishwa kwa matumizi](https://z.cash/support/zcashd-deprecation/). Kusimama kiotomatiki kwa Mwisho wa Usaidizi kulifikiwa tarehe 18 Julai 2026 kwenye urefu wa block 3417100: kila node ya zcashd 6.20.0 ambayo haikurekebishwa ilizimwa kwenye urefu huo na inakataa kuwashwa tena, na programu haiungi mkono NU6.3. Tumia Zebra. Ikiwa una zcashd `wallet.dat`, fuata [Mwongozo wa Uhamishaji: zcashd hadi zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **Dokezo:** zcashd imestaafishwa. Electric Coin Company [ilitangaza kusitishwa kwa matumizi](https://z.cash/support/zcashd-deprecation/), na kikomo cha kiotomatiki cha Mwisho wa Usaidizi kilifikiwa tarehe 18 Julai 2026 katika urefu wa block 3417100. Kila node ya zcashd 6.20.0 ambayo haikubadilishwa ilizimwa kwenye urefu huo na inakataa kuanzishwa tena. Programu hiyo haitumii NU6.3. Tumia Zebra. Ikiwa una zcashd `wallet.dat`, fuata [Mwongozo wa Uhamishaji: zcashd hadi zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd ilikuwa full node ya awali ya Zcash, iliyoendelezwa na kudumishwa na Electric Coin Company, na ilitoa utendaji wake kwa programu kupitia kiolesura cha RPC. [lightwalletd](https://github.com/zcash/lightwalletd) ni mfano wa programu iliyojengwa juu ya full node ili wasanidi programu waweze kutoa pochi nyepesi za faragha zinazofaa kwa simu za mkononi bila kuwasiliana moja kwa moja na node. Rejea: [Kitabu cha zcashd](https://zcash.github.io/zcash/).
+zcashd ulikuwa utekelezaji wa awali wa full node kwa Zcash, uliotengenezwa na kudumishwa na Electric Coin Company. Sasa hauwezi kutumika kwenye mainnet.
 
-## Kwa nini uendeshe node yako mwenyewe
+[Kitabu cha zcashd](https://zcash.github.io/zcash/) (cha kihistoria)  
+[Nyaraka za RPC](https://zcash.github.io/rpc/) (za kihistoria)
 
-- **Afya ya mtandao.** Kila node huchangia ugatuzi, husaidia kuzuia udhibiti hasidi na kuufanya mtandao uwe thabiti dhidi ya baadhi ya aina za usumbufu. DNS seeders hutoa orodha ya nodes zinazoaminika ili miamala iweze kusambazwa.
-- **Uthibitishaji huru.** Unakagua kila muamala na block mwenyewe, jambo linaloepusha baadhi ya hatari za faragha zinazotokana na kutumia huduma ya mtu mwingine ikuthibitishie.
-- **Miunganisho ya faragha.** Node yako mwenyewe inaweza kuunganishwa na mtandao kupitia [Tor](https://zcash.github.io/zcash/user/tor.html), na watumiaji wengine wanaweza kufikia node yako kwa faragha kupitia anwani yake ya .onion.
-- **Uchimbaji.** Wachimbaji wanahitaji full node kwa ajili ya maombi ya RPC ya uchimbaji kama vile `getblocktemplate` na `getmininginfo`. Tazama [Mwongozo wa Uchimbaji](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) au ukurasa wa Jukwaa la Jamii kuhusu [WachimbajiZcash](https://forum.zcashcommunity.com/c/mining/13).
-- **Data ya mtandao.** Mifano ya majukwaa: [Zcash Kichunguzi cha Blockchain](https://mainnet.zcashexplorer.app) na [Coin Metrics](https://docs.coinmetrics.io/info/assets/zec). Unaweza pia kusaidia kwa kuendesha majaribio, kupendekeza maboresho na kutoa vipimo.
+## Athari za Kiutendaji
 
-## Makosa ya kawaida
+### Mtandao
 
-- Kujenga au kusakinisha zcashd na kutarajia node inayofanya kazi. zcashd ilisimamishwa ilipofikia urefu wa kusitishwa kwa matumizi na haitawashwa tena.
-- Kuendesha node na kudhani pochi yako ya simu sasa inaitumia. Pochi nyepesi huendelea kuwasiliana na seva yoyote iliyosanidiwa kuitumia hadi uielekeze kwenye yako mwenyewe. Tazama [Nodes za Pochi Nyepesi](/zcash-tech/lightwallet-nodes).
-- Kuendesha `zebrad` pekee na kutarajia pochi nyepesi ziunganishwe. Node inahitaji kiweka faharasa pembeni yake, ama lightwalletd au [Zaino](/zcash-tech/zaino).
-- Kutafuta maombi ya RPC ya pochi kwenye node. Funguo na salio zimehamishiwa kwenye Zallet.
+Kwa kuendesha full node, unasaidia kuimarisha mtandao wa Zcash kwa kuunga mkono ugatuzi wake. Hii husaidia kuzuia udhibiti wa uhasama na kuufanya mtandao uwe thabiti dhidi ya aina fulani za usumbufu.
 
-## Kurasa zinazohusiana
+Wasambazaji wa DNS huweka wazi orodha ya node nyingine zinazoaminika. Wasambazaji wa mbegu wa Zcash Foundation huendesha [Zeeder](https://github.com/ZcashFoundation/zeeder), kisambazaji cha DNS kilichoandikwa kwa Rust kilichochukua nafasi ya kisambazaji chake cha dnsseeder kilichotegemea CoreDNS. Picha zake huchapishwa kama `zfnd/zeeder`; jina la zamani la `zfnd/dnsseeder` linaondolewa hatua kwa hatua.
 
-- [Zebra Full Node](/zcash-tech/zebra-full-node) - kusakinisha, kusanidi na kuendesha node inayopendekezwa
-- [Zakura Node](/zcash-tech/zakura-node) - utekelezaji wa pili wa node, uliotokana na Zebra
-- [Nodes za Pochi Nyepesi](/zcash-tech/lightwallet-nodes) - seva ambazo pochi nyepesi huziuliza
-- [Zaino](/zcash-tech/zaino) - kiweka faharasa cha Rust kinachohudumia pochi nyepesi
-- [Zinder](/zcash-tech/zinder) - kiweka faharasa cha majaribio cha Zcash Foundation kwa ajili ya Zebra na Zakura
-- [Kuendesha Huduma za Zcash kwenye NixOS](/guides/zcash-nixos) - Zebra, Zakura na viweka faharasa kama huduma za NixOS zilizotengwa kwa kutumia zcash.nix
-- [Zcash Usawazishaji wa Pochi](/zcash-tech/zcash-wallet-syncing) - kwa nini usawazishaji hufanya kazi jinsi unavyofanya
+### Takwimu za Mtandao
 
-## Kujifunza zaidi
+Mifano ya mifumo inayotoa ufikiaji wa data ya mtandao wa Zcash:
+
+- [ZecHub Dashibodi](https://zechub.wiki/dashboard)
+- [ZecHub Takwimu za Mnyororo](https://zechub.wiki/chain-stats)
+- [ZEC Stats](https://zecstats.com/)
+- [Coin Metrics data ya mtandao](https://docs.coinmetrics.io/network-data/network-data-overview)
+
+Unaweza pia kuchangia kwa kuendesha majaribio, kupendekeza maboresho au kutoa vipimo.
+
+### Uchimbaji
+
+Wachimbaji wanahitaji full node ili kufikia RPC zinazohusiana na uchimbaji kama vile `getblocktemplate` na `getmininginfo`.
+
+Soma [Mwongozo wa Uchimbaji](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) au ujiunge na sehemu ya mijadala ya [Zcash Wachimbaji](https://forum.zcashcommunity.com/c/mining/13).
+
+### Faragha
+
+Kuendesha full node hukuwezesha kuthibitisha kwa kujitegemea miamala na block zote kwenye mtandao wa Zcash, na kuepuka baadhi ya hatari za faragha zinazohusishwa na huduma za wahusika wengine.
+
+Unaweza pia kuunganisha kwenye mtandao kupitia [Tor](https://zcash.github.io/zcash/user/tor.html), ambayo huwawezesha watumiaji wengine kufikia node yako kwenye anwani yake ya `.onion`.
+
+## Makosa ya Kawaida
+
+- Kujenga zcashd kwa kutumia maelekezo ya zamani na kutarajia node inayofanya kazi. Faili hizo za programu husimama kwenye urefu wa block wa kusitishwa kwa matumizi.
+- Kuendesha node na kudhani kwamba pochi yako ya simu sasa inaitumia. Pochi nyepesi huendelea kuwasiliana na seva yoyote iliyoisanidiwa nayo hadi uielekeze kwenye yako mwenyewe. Tazama [Node za Pochi Nyepesi](/zcash-tech/lightwallet-nodes).
+- Kuendesha `zebrad` pekee na kutarajia pochi nyepesi ziunganishwe. Node inahitaji kielezo kando yake, ama lightwalletd au [Zaino](/zcash-tech/zaino).
+- Kutafuta RPC za pochi kwenye node. Funguo na salio zimehamishiwa kwenye Zallet.
+
+## Miongozo Inayohusiana
+
+**Usanidi na matoleo**
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — sakinisha, sanidi na endesha node inayopendekezwa
+- [Endesha Full Node kwenye Raspberry Pi 4 (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [Full Node ya Zebra iliyoimarishwa](/guides/hardened-zebrad) — uwekaji wa mipaka ya systemd
+- [Rundo la Z3](/zcash-tech/z3-stack) — Zebra + Zallet zilizopakiwa (pamoja na Zaino ya hiari)
+- [Kuendesha Huduma za Zcash kwenye NixOS](/guides/zcash-nixos)
+- [Zakura Node](/zcash-tech/zakura-node)
+
+**Uhamishaji na uendeshaji**
+- [Mwongozo wa Uhamishaji: zcashd hadi zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [Mwongozo wa Kiutendaji: RPC za Node ya Zcash na Uwekaji wa Kielezo cha Blockchain](/guides/zcash-node-rpc-and-indexing)
+- [Zcash Stack](/guides/zcash-stack) — usambazaji wa Kubernetes / Docker Compose
+
+**Vipengele Vinavyohusiana**
+- [Node za Pochi Nyepesi](/zcash-tech/lightwallet-nodes)
+- [Zaino](/zcash-tech/zaino)
+- [Zinder](/zcash-tech/zinder)
+- [Zallet](/zcash-tech/zallet)
+- [Zcash Usawazishaji wa Pochi](/zcash-tech/zcash-wallet-syncing)
+- [Zcash Mwongozo wa Uchimbaji](/using-zcash/zcash-mining-guide)
+
+## Kujifunza Zaidi
 
 - [Nyaraka za Usaidizi](https://zcash.readthedocs.io/en/latest/)
-- [Seva ya Discord](https://discord.gg/zcash), au wasiliana nasi kupitia [X](https://X.com/ZecHub)
+- [Seva ya Discord](https://discord.gg/zcash)
+- [X](https://x.com/ZecHub)

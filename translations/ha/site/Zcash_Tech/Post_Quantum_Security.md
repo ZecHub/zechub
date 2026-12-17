@@ -10,7 +10,7 @@
 - “Bayan zamanin quantum” na nufin hanyoyin ɓoye bayanai da ke aiki a kwamfutoci na yau da kullum, amma an tsara su don su iya jure hare-haren kwamfutocin quantum na gaba.
 - Zcash bai kai ga cikakken tsaro bayan zamanin quantum ba a yau.
 - Amfani da Zcash mai kariya ta sirri yana rage yawan bayanan mu'amalar kudi na jama'a da maharan nan gaba za su iya nazari, amma amfani da kariyar sirri ba iri ɗaya yake da cikakken juriya ga quantum ba.
-- Zcash na yin shiri ta hanyar bincike, ZIPs, da shawarwarin sabuntawa kamar ZIP 2005 da Project Tachyon.
+- Zcash na yin shiri ta hanyar bincike, ZIPs, da shawarwarin sabuntawa kamar ZIP 2005, Project Tachyon, shawarar sa hannu ta **Bonsai** ta gajeren lokaci ga pool bayyane ga jama'a, da aikin **Epoch** na dogon lokaci don ɓoyayyen bayanai na zamanin bayan quantum masu kariya ta sirri.
 - Dole ne ƙaura mai aminci zuwa tsaro bayan zamanin quantum ta kare kuɗi, sirrin kudi, wallet, dandalan musayar kuɗi, da dokokin yarjejeniya a lokaci guda.
 
 Don ganin abin da Ironwood ya sauya da kuma matsayin kowane ɓangare bisa kwanan wata, duba [Shin Zcash yana da tsaro bayan zamanin quantum?](/zcash-tech/is-zcash-post-quantum).
@@ -126,6 +126,33 @@ Dawo da kuɗi ba ɗaya yake da cikakken tsaro bayan zamanin quantum ba. Fanninsa
 
 Ga masu farawa, ku ɗauki wannan a matsayin shirin hanyar fita ta gaggawa. Ba ya maye gurbin dukan ginin, amma yana taimaka wa mutane su fita daga tsohon ɗaki cikin aminci idan tsohon makulli ya raunana.
 
+Ironwood (NU6.3) ya fitar da Kimar kudi ta sirri (notes) da za a iya dawo da su idan kwamfuta mai ƙididdigar quantum ta kai hari, a matsayin gadar musayar kadarorin Blockchain. Wannan yana ba masu riƙe da mafi yawan ZEC masu kariya ta sirri (shielded) hanyar dawo da kuɗinsu idan zato game da elliptic curve ya zama mara aminci, yayin da ake haɓaka ƙiraran tsarin bayan quantum na dogon lokaci.
+
+### Bonsai: Sa hannun bayan zamanin NEAR na ƙarshe bayan zamanin quantum ga pool bayyane ga jama'a
+
+A farkon Disamba 2026, Zakura (aikin full-node na Zcash da Project Tachyon da Valar Group suka haɓaka) ya gabatar da **Bonsai**, wata hanya ta tabbacin dijital da aka tsara don zamanin bayan ƙididdigar quantum, wadda aka keɓe musamman ga pool mai bayyane ga jama'a na Zcash.
+
+Bonsai sigar tsaro ce mai bit 160 ta dangin SPHINCS na tabbacin dijital bisa hash (mai lambar fasaha ZPQ-SHA2-160). An tsara ta bisa ra’ayoyin da ke cikin ƙa’idar NIST ta SLH-DSA (FIPS 205), amma an daidaita sigoginta don amfani da sarkar tubalan. Muhimman siffofinta sun haɗa da:
+
+- Girman maɓallin jama'a: 40 bytes
+- Girman tabbacin dijital: 7,812 bytes (kusan rabin girman wasu saitin ma'aunai da aka daidaita masu kamanceceniya)
+- Gudun sa hannu mai amfani a kan wallet na na'urar ajiya da na'urorin hannu
+- Bayanan martaba guda 2: na yau da kullum wanda ya dace da masu amfani na yau da kullum da wallet na na'urar ajiya (yana tallafa wa sa hannun miliyoyi a kowane maɓalli) da kuma na yawan amfani ga dandalan musayar kuɗi, pool na hakar kudaden dijital, da makamantansu
+
+Zakura ya bayyana burin fitar da Bonsai zuwa Zcash cikin makonni. A ranar sanarwar, an ruwaito cewa akwai yarjejeniya mai yawa tsakanin injiniyoyi da masana kimiyyar ɓoye bayanai a duk faɗin tsarin don tura wani tsari irin na SPHINCS kamar Bonsai a watan Disamba na 2026.
+
+**Muhimman bayanai kan matsayinsa**: Bonsai a halin yanzu shawara ce ta bincike. A farkon Disamba 2026, ba shi da cikakken proof na tsaro, babu wani bita mai zaman kansa daga waje, babu ZIP, kuma babu tsayin kunnawa. Ko da bayan ƙaddamar da shi, masu riƙe da kuɗi a bayyane ga jama'a za su buƙaci su matsar da kuɗinsu da kansu zuwa sabbin adireshoshin da Bonsai ke karewa; sabuntawar ba za ta kare kuɗaɗen da ke bayyane ga jama'a a yanzu ta atomatik ba.
+
+Adireshoshin Bonsai suna magance haɗarin transparent-pool (sa hannun elliptic-curve) cikin ɗan gajeren lokaci. Ba su shafi mu'amalolin kudi masu kariya ta sirri ba.
+
+### Epoch: Ɗaukar matakan dogon lokaci na ɓoyayyen bayanai bayan quantum don Zcash Mai kariya ta sirri (Shielded)
+
+A watan Oktoba na 2026, Shielded Labs ta sanar da **Epoch**, wani aikin bincike da injiniyanci na musamman don haɓaka fasahar ɓoye bayanai ta bayan zamanin quantum wadda aka shirya don amfani a aikace kuma mai ingantaccen tabbaci, domin Zcash.
+
+Manufar Epoch ita ce tabbatar da cewa Zcash zai ci gaba da kasancewa amintacce a nan gaba daga sarrafa bayanai ta quantum, AI mai ƙara ƙwarewa, ƙwararrun masu kutse, da gwamnatocin maƙiya. Aikin yana da burin samar da aiwatarwar ƙididdigar sirri da ta shirya don amfani a zahiri kafin ƙarshen 2027, wadda za ta bayar da aƙalla bits 128 na tsaro ga sirri da ingancin tabbaci, ta dogara da zato kaɗan kuma sanannu, sannan ta haɗa da tantancewa ta ƙa'ida. An tsara shi don ya dace da sauran ayyuka (ciki har da Project Tachyon) kuma ya sa rashin tabbas game da lokacin zuwan quantum ya zama kusan ba shi da tasiri ga kuɗi da sirrin kudi na masu amfani da Zcash.
+
+Ƙungiyar cryptography ta Epoch ta ƙunshi Ulrich Haböck (Babban Masanin Cryptography), Luke Edwards, da Suyash Bagad.
+
 ### Project Tachyon Yana Nuni ga Manyan Ingantattun Ka'idojin Protocol
 
 Project Tachyon shawarwari ne na sabunta Zcash da ya mayar da hankali kan faɗaɗawa, daidaita aiki, da haɓakar bayanan yanayi. Shafinsa na jama'a ya ce shawarar tana da nufin rage girman mu'amalar kudi, rage haɓakar bayanan yanayi na masu tabbatarwa, da kuma samun cikakken sirri mai kariya ta sirri bayan zamanin quantum a matsayin sakamako na gefe.
@@ -147,6 +174,8 @@ A ƙarshe, Zcash na iya buƙatar izinin kashe kuɗi da bai dogara da tsarin sa h
 Ana iya amfani da sa hannun bayan zamanin quantum, sa hannu na haɗaka, ko wata ƙira. Ƙirar haɗaka tana amfani da gwaje-gwajen na gargajiya da na bayan zamanin quantum tare yayin lokacin sauyi, don kada tsarin ya dogara da zato guda ɗaya.
 
 Ƙalubalen shi ne girma da tsada. Sa hannun bayan zamanin quantum na iya fi sa hannun yau girma, abin da ke shafar girman mu'amalar kudi, bandwidth, kudin sarrafa mu'amalar, wallet na wayoyin hannu, da wallet na na'urar ajiya.
+
+Bonsai misali ne na zahiri na nan kusa da ke nuna amfani da wannan hanya a pool bayyane ga jama'a: tsarin tabbacin dijital mai tushen hash da aka ƙera don sa hannu a aikace a kan wallet na na'urar ajiya da kuma samun girman tabbaci mai ma'ana a kan blockchain.
 
 ### Sabbin Tsare-tsaren Adireshoshi Da Maɓallai
 
@@ -181,7 +210,7 @@ Aikin gaba na iya buƙatar nazari ko sauya:
 - Zato na bishiyar Merkle
 - Rufaffen bayanan Kimar kudi ta sirri da yadda viewing key ke aiki
 
-Wasu ɓangarori na iya zama masu karɓuwa idan an daidaita sigoginsu. Wasu kuma na iya buƙatar sababbin ƙira.
+Wasu sassa na iya zama masu karɓuwa idan aka daidaita ma'aunansu. Wasu sassan kuma na iya buƙatar sabbin tsare-tsare. Ayyuka kamar Epoch sun mai da hankali kan waɗannan ƙalubalen kariya ta sirri na dogon lokaci.
 
 ## Misalai Ga Masu Farawa
 
@@ -242,7 +271,7 @@ Ga Zcash, abu mafi wahala ba wai kawai tabbatar da cewa ana iya kashe tsabar ku�
 
 Kwamfutocin quantum na iya zama barazana a nan gaba ga wasu hanyoyin ɓoye bayanai da blockchain ke amfani da su. Ɓoyewar bayanai bayan zamanin quantum ita ce mafita ta dogon lokaci, amma dole ne a aiwatar da ita cikin taka-tsantsan.
 
-Zcash bai kai ga cikakken tsaro bayan zamanin quantum ba a yau. Duk da haka, Zcash yana da fa'idodi masu amfani: mu'amalar kudi masu kariya ta sirri suna rage yawan bayanan da ake fallasawa ga jama'a, network yana da tarihin sabunta ɓoyewar bayanai, kuma binciken da ake yi yanzu kamar ZIP 2005 da Project Tachyon tuni suna nufin magance barazanar quantum ta gaba.
+Zcash ba ta cika sharuddan post-quantum ba a yau. Duk da haka, Zcash yana da muhimman ƙarfi: Mu’amalolin kudi masu kariya ta sirri (shielded transactions) suna rage fallasar bayanai ga jama'a, cibiyar sadarwar tana da tarihin sabunta ƙa’idojin sirri, kuma bincike da shawarwari na yanzu—ciki har da ZIP 2005 / Ironwood na dawo da bayanai, shawarar sa hannun bayyane ta Bonsai, Project Tachyon, da aikin Epoch—tuni suna mai da hankali kan haɗurran quantum na gaba.
 
 Ga masu farawa, babban ra'ayin mai sauƙi ne: sirrin kudi a yau yana rage yawan bayanan da za a iya gani a nan gaba, kuma sabuntawa cikin taka-tsantsan na iya taimaka wa Zcash ya koma ga tsaro mafi ƙarfi na zamanin quantum ba tare da rasa sauƙin amfani ba.
 
@@ -257,9 +286,11 @@ Ga masu farawa, babban ra'ayin mai sauƙi ne: sirrin kudi a yau yana rage yawan 
 
 ## Manazarta
 
-- [NIST: Ƙa'idojin farko na ƙarshe na ɓoyewar bayanai bayan zamanin quantum](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
-- [Aikin NIST na Ɓoyewar Bayanai Bayan Zamanin Quantum](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [ZIP 2005: Dawo da Kuɗi Bayan Barazanar Quantum na Orchard](https://zips.z.cash/zip-2005)
-- [Project Tachyon](https://tachyon.z.cash/)
-- [Zcash Ƙayyadaddun Ka'idojin Protocol](https://zips.z.cash/protocol/protocol.pdf)
-- [Halo Littafin 2](https://zcash.github.io/halo2/)
+- [NIST: Ka'idojin farko na rufaffen bayanai bayan zamanin quantum da aka kammala](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [Aikin NIST kan Cryptography Bayan Zamanin Quantum](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [ZIP 2005: Orchard Iya Farfadowa daga Quantum](https://zips.z.cash/zip-2005)
+- [Aiki Tachyon](https://tachyon.z.cash/)
+- [Bonsai (Zakura shawara)](https://bonsai.zakura.com/)
+- [Epoch: Cryptography mai karewa daga haɗarin gaba don Zcash (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
+- [Zcash Bayanin Ka'ida](https://zips.z.cash/protocol/protocol.pdf)
+- [Halo Littafi na 2](https://zcash.github.io/halo2/)

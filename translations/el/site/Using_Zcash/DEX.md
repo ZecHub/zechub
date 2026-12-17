@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Ιστότοπος: https://github.com/firoorg/FiroDEX-Desktop
 - Περιγραφή: Εφαρμογή desktop για atomic swap. Δεν συντηρείται πλέον: Το Firo έχει αρχειοθετήσει το αποθετήριο FiroDEX-Desktop και η τελευταία έκδοσή του είναι η 0.8.2-beta (Φεβρουάριος 2025).
