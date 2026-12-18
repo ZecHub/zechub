@@ -91,7 +91,7 @@ In our case the CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS 
 
-Interplanetary Naming System (IPNS) allows you to update the IPFS CID's associated with your website and still serve a static link. It is provided as a key. 
+InterPlanetary Naming System (IPNS) allows you to update the IPFS CID's associated with your website and still serve a static link. It is provided as a key. 
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
