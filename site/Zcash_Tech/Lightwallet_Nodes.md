@@ -122,6 +122,8 @@ Servers listed on that dashboard at the time of writing:
 | zaino.unsafe.zec.rocks:443 | A Zaino instance. Note the hostname, treat it as experimental |
 | testnet.zec.rocks:443 | Testnet, with a Zaino testnet instance listed at zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Public ztreamer network by Zcash Labs. Check status.fastz.cash for regional endpoints and health. |
+| zero.zec.rocks:443 | Runs [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sync as usual; Orchard transactions go to a shared hub that publishes them. Attestation status on [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Zcash Labs' zero-indexer server, same design as zero.zec.rocks |
 
 Check the dashboards rather than trusting this list. Operators come and go, and a page like this ages.
 
