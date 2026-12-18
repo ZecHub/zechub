@@ -6,7 +6,7 @@
 
 *New locks for the Zcash house*
 
-> **Status as of December 16, 2026:** NU8 is due for activation at block height 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) has Draft status. 
+> **Status as of December 18, 2026:** NU8 activated on December 17, 2026 at block height 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) has Draft status. 
 
 ## TL;DR
 
@@ -81,11 +81,12 @@ A transaction is like a shipping box with compartments. The v7 format ([ZIP 248]
 
 ### If you hold ZEC
 
-Right now, nothing. When a wallet update with NU8 support is out and the activation height is set:
+NU8 activated on December 17, 2026 at block height 3,685,000. Update your wallet now: a wallet without NU8 support can no longer send. To check whether yours has it, see the [NU8 readiness board](https://cryppit.github.io/nu8-readiness/), which links the source code behind each answer.
 
-1. Update your wallet.
-2. Move transparent coins to your new post-quantum address.
-3. Move Sapling coins to Ironwood with the migration tool your wallet offers.
+Later, once your wallet supports the new addresses:
+
+1. Move transparent coins to your new post-quantum address.
+2. Move Sapling coins to Ironwood with the migration tool your wallet offers.
 
 Old coins stay spendable, so there is no need to rush.
 
