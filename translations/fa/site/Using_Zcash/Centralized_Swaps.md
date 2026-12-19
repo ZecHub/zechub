@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - وب‌سایت: https://github.com/firoorg/FiroDEX-Desktop
 - توضیحات: اپلیکیشن دسکتاپ مبادله اتمی. دیگر نگهداری نمی‌شود: Firo مخزن FiroDEX-Desktop را بایگانی کرده است و آخرین نسخه آن 0.8.2-beta (فوریه 2025) است.
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - وب‌سایت: https://ff.io
 - توضیحات: صرافی آنی و کاملاً خودکار ارز دیجیتال با شبکه لایتنینگ.

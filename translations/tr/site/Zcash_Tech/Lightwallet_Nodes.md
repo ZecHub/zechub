@@ -122,6 +122,8 @@ Yazım sırasında bu gösterge panelinde listelenen sunucular:
 | zaino.unsafe.zec.rocks:443 | Bir Zaino örneğidir. Ana bilgisayar adına dikkat edin; deneysel olarak değerlendirin |
 | testnet.zec.rocks:443 | Test ağı; zaino.testnet.unsafe.zec.rocks adresinde bir Zaino test ağı örneği listelenmiştir |
 | rpc.fastz.cash | Zcash Labs tarafından işletilen herkese açık ztreamer ağı. Bölgesel uç noktalar ve sağlık durumu için status.fastz.cash adresini kontrol edin. |
+| zero.zec.rocks:443 | [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) çalıştırır: her zamanki gibi eşitleyin; Orchard işlemleri bunları yayımlayan paylaşımlı bir merkeze gider. Onaylama durumu: [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Zcash Labs zero-indexer sunucusu; zero.zec.rocks ile aynı tasarıma sahiptir |
 
 Bu listeye güvenmek yerine gösterge panellerini kontrol edin. Operatörler gelip gider ve bu tür sayfalar zamanla eskir.
 

@@ -97,7 +97,7 @@ Madenciler için önemli diğer kurallar:
 
 - **Nisan 2016:** Zcash Company'nin [Why Equihash?](https://zodl.com/why-equihash/) başlıklı yazısı, uygun maliyetli ASIC'lerin “”öngörülebilir gelecekte”” ortaya çıkmasının olası görünmediğini ve Equihash'de bir kusur bulursa iş kanıtı algoritmasını yeniden değiştirebileceğini söylüyordu.
 - **Kasım 2016:** [Openwall analizi](https://www.openwall.com/articles/Zcash-Equihash-Analysis), Equihash'in bellek gereksiniminin yüksek, ancak sıralı bellek gereksiniminin yüksek olmadığını belirtti ve özel madencilik donanımının “”algılanan yeterli teşvik oluşursa/oluştuğunda”” ortaya çıkmasını bekledi.
-- **Mayıs 2018:** Bitmain, Haziran ayında gönderilmek üzere Equihash için bir ASIC olan Antminer Z9 mini'yi [duyurdu](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash). [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/), ASIC direncini araştıracağını ve gerekli görürse bir ZIP hazırlayacağını söyledi. Zcash Company, Overwinter ve Sapling gönderirken teknik bir tutum almadığını, ancak ZIP sürecinden geçen bir ağ yükseltmesini değerlendireceğini [söyledi](https://zodl.com/zcash-company-statement-on-asics/).
+- **Mayıs 2018:** Bitmain, Haziran ayında gönderilmek üzere Equihash için bir ASIC olan Antminer Z9 mini'yi [duyurdu](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash). [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/), ASIC direncini araştıracağını ve gerekli görürse bir ZIP hazırlayacağını söyledi. Zcash Company, Overwinter ve Sapling gönderirken teknik bir tutum almadığını, ancak ZIP sürecinden geçen bir ağ yükseltmesini değerlendireceğini [söyledi](https://zodl.com/zcash-company-statement-on-asics/).
 - **Haziran 2018:** Montreal'deki Zcon0 sırasında, Zcash Foundation tarafından düzenlenen bir topluluk yönetişimi paneli, ASIC direncini önceliklendirmemek için 45'e karşı 19, uzun vadeli seçenekleri araştırmak içinse 38'e karşı 26 oy kullandı ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Sonuç:** Değişiklik olmadı. Mevcut protokol belirtimi hâlâ n = 200 ve k = 9 değerlerini belirliyor. Zcash parametrelerini yeniden kullanan diğer coinler kendi tercihlerini yaptı: Örneğin Bitcoin Gold, n = 144 ve k = 5 değerleriyle Equihash'e geçeceğini [Haziran 2018'de duyurdu](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/).
 
@@ -177,7 +177,7 @@ Yanıtlar: (1) Her biri 21 bit olan 512 konum; 512 × 21 bit = 1.344 bayt; (2) �
 
 [Bitmain'in En Yeni Kripto ASIC'i Zcash Madenciliği Yapabiliyor (CoinDesk, Mayıs 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Zcash Foundation'in Zcash ASIC Direnci Tartışmasındaki Rolü (Mayıs 2018, arşivlendi)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Zcash Foundation'in Zcash ASIC Direnci Tartışmasındaki Rolü (Mayıs 2018, arşivlendi)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash Company'nin ASIC'ler Hakkındaki Açıklaması (Mayıs 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

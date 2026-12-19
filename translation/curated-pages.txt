@@ -254,3 +254,4 @@ tutorials/shieldedNewsletter/mynewsletter.md
 tutorials/shieldedNewsletter/readme.md
 tutorials/zenithserver/zenithBeta.md
 
+Zcash_Tech/Post_Quantum_Designs.md

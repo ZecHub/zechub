@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Yanar gizo: https://github.com/firoorg/FiroDEX-Desktop
 - Bayani: Manhajar kwamfuta ta atomic-swap. Ba a ci gaba da kula da ita ba: Firo ya adana ma'ajiyar lambar FiroDEX-Desktop, kuma sabon sigar da aka fitar ita ce 0.8.2-beta (Fabrairu 2025).

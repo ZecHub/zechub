@@ -22,12 +22,12 @@ Gözetimsiz RAILGUN cüzdanınızı kurun, istediğiniz 0zk adresine herhangi bi
 **[StarkEX](https://starkware.co/starkex/):** Ethereum ana ağında çalışan bir Katman 2 ölçeklendirme motoru. İşlemler zincir dışında toplu hâle getirilerek StarkEX hizmetlerine gönderilir. StarkEX işlemleri doğrular ve ilgili bakiyeler güncellenir; işlem geçerliliğine dayalı STARK kanıtları üretir. Zincir üstü doğrulayıcı akıllı sözleşmeler STARK kanıtını alır ve doğrular - [Whitepaper](https://docs.starkware.co/starkex-v4/)
 
 
-**[Manta Network](https://www.manta.network/):** Web 3, DeFi ve daha fazlası için zincir üstü gizlilik. En hızlı ZK L1 Zinciri olan Manta Atlantic, uyumlu zincir üstü gizlilik ve kimlik doğrulamasıyla web3'e programlanabilir gizlilik getirir. $MANTA'nın sabit arzı 1.000.000.000'dur ve enflasyon takvimi yoktur. $MANTA token'ları itfa edilir edilmez otomatik olarak yakılır - [Whitepaper](https://docs.manta.network/)
+**[MANTA Network](https://www.manta.network/):** Web 3, DeFi ve daha fazlası için zincir üstü gizlilik.  MANTA Atlantic, en hızlı ZK L1 Zinciri olarak uyumlu zincir üstü gizlilik ve kimlik doğrulaması aracılığıyla web3'e programlanabilir gizlilik getirir. $MANTA'ın sabit arzı 1.000.000.000'dur ve enflasyon takvimi yoktur. $MANTA token'ları itfa edilir edilmez otomatik olarak yakılır - [Whitepaper](https://docs.manta.network/)
 
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/):** Boltz, Katman 2 çözümüdür. Boltz, Liquid ve Lightning Network gibi Bitcoin'in farklı katmanlarını birbirine bağlamak için oluşturulmuş, gizliliği önceliklendiren gözetimsiz bir Bitcoin borsasıdır. Boltz ile kullanıcılar Bitcoin'lerini katmanlar arasında sorunsuzca takas edebilir. Boltz takasları gözetimsizdir; yani kullanıcılar takasın tüm akışı boyunca Bitcoin'leri üzerinde tam kontrole sahip olduklarından emin olabilir [Whitepaper](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/)
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocol, Secret Network üzerinde oluşturulmuş, gizliliği koruyan DeFi uygulamalarından oluşan Katman 2 dizisidir. Bu temel uygulamalar arasında stablecoin'ler, yönetişim, bond'lar, staking türevleri, sigorta, sentetik varlıklar, borç verme, DEX'ler ve daha fazlası bulunur - [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
+**[Shade Protocol](https://shadeprotocol.io/)**: Shade Protocol, Secret Network üzerinde oluşturulmuş, gizliliği koruyan DeFi uygulamalarından oluşan Katman 2 dizisidir. Bu temel uygulamalar arasında stablecoin'ler, yönetişim, bond'lar, staking türevleri, sigorta, sentetik varlıklar, borç verme, DEX'ler ve daha fazlası bulunur - [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**: Zincir üstü verilerinizi koruyan ve uyumlu DeFi erişimi sağlayan sıfır bilgi, protokoller arası bir katman. **Nasıl çalışır?** 1:1 teminatlandırılmış, zAssets adı verilen korumalı varlıkları kullanmak için varlıklarınızı Panther'a yatırın. Sıfır bilgi kanıtlarıyla zincir üstü verilerinizi korurken birden fazla varlık türünü Panther havuzlarında saklayın. Farklı değerler, fikirler ve mekanizmalar sunan çok sayıda Katman 1 ve 2 blokzinciri varken Panther, bunlardan birinin her şeyi ele geçirmesini beklemek yerine, onları özel şekilde birbirine bağlayan altyapıyı oluşturur. - [Whitepaper](https://docs.pantherprotocol.io/)
 
@@ -58,7 +58,7 @@ Gözetimsiz RAILGUN cüzdanınızı kurun, istediğiniz 0zk adresine herhangi bi
 ***
 
 
-**[Ironfish Network](https://ironfish.network/)**: Ironfish her işlemi Şifreleyerek hassas varlık bilgilerinizi herkese açık görünümden korur. Salt okunur görüntüleme anahtarlarıyla uyumluluğu korur ve kontrolü elinizde tutarsınız. Iron Fish, iş kanıtı (PoW) tabanlı, sansüre dayanıklı ve herkese açık, merkeziyetsiz bir Katman 1 blokzincir projesidir. Her işlemde güçlü gizlilik güvenceleri sağlamak üzere tasarlanmıştır - **Varlık Takası**: Evet - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+**[Iron Fish Network](https://ironfish.network/)**: Iron Fish her işlemi Şifreleyerek hassas varlık bilgilerinizi herkese açık görünümden korur. Salt okunur görüntüleme anahtarlarıyla uyumluluğu korur ve kontrolü elinizde tutarsınız. Iron Fish, iş kanıtı (PoW) tabanlı, sansüre dayanıklı ve herkese açık, merkeziyetsiz bir Katman 1 blokzincir projesidir. Her işlemde güçlü gizlilik güvenceleri sağlamak üzere tasarlanmıştır - **Varlık Takası**: Evet - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
 ***
 
 
