@@ -70,7 +70,7 @@ Halo 2 uses PLONKish arithmetization on the Pallas and Vesta curve cycle — two
 ## Common Mistakes
 
 - **Thinking NU5 removed the trusted setup for every pool.** Only Orchard is ceremony-free; Sapling's parameters still exist, so the no-setup guarantee applies to funds held in Orchard.
-- **Assuming old addresses or wallets stopped working.** NU5 added options; per-pool address types and the v4 transaction format remained valid.
+- **Assuming old addresses or wallets stopped working.** NU5 added options; per-pool address types and the v4 transaction format remained valid. (v4 transactions later became invalid at [NU7](../zcash-tech/nu7) in November 2026, [ZIP 2003](https://zips.z.cash/zip-2003).)
 - **Confusing Orchard with Halo 2.** Orchard is the shielded protocol/pool; Halo 2 is the proving system it runs on.
 - **Treating Unified Addresses as the only address type.** They are an additional format you can adopt when your wallet supports them.
 - **Believing NU5 changed issuance or existing privacy.** It added a pool and formats; existing ZEC and its privacy were untouched.
@@ -99,7 +99,7 @@ What is a Unified Address? A single address that can hold receivers for more tha
 
 Does NU5 remove the trusted setup from my older funds? Not retroactively. Orchard needs no trusted setup, but the Sapling pool's earlier parameters still exist after NU5. The no-setup guarantee applies to funds held in the Orchard pool.
 
-Did the old transaction format stop working? No. NU5 added the version 5 format, and the older version 4 format stayed valid after activation.
+Did the old transaction format stop working? Not at NU5. NU5 added the version 5 format, and the older version 4 format stayed valid after activation. Version 4 transactions stopped working later, at [NU7](../zcash-tech/nu7) (block 3,543,405, November 2026), which made them invalid ([ZIP 2003](https://zips.z.cash/zip-2003)); wallets now build version 5 or version 6 transactions.
 
 ## Test your understanding
 
