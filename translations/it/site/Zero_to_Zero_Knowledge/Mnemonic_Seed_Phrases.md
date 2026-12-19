@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge: frasi seed mnemoniche
+# Zero to Zero Knowledge: Frasi mnemoniche di recupero
 
-**Serie:** Zero to Zero Knowledge
+**Serie:** [Da zero alla conoscenza zero](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Le frasi seed mnemoniche sono alla base di uno degli aspetti più importanti delle criptovalute - la **auto-custodia**.  
-Oggi impariamo come una frase mnemonica viene generata e usata nei portafogli.
+Una frase mnemonica di recupero, detta anche frase di recupero, è un elenco di parole che codifica il segreto da cui un wallet ricava tutte le sue chiavi. Chiunque possieda la frase controlla i fondi, ed è per questo che costituisce il fondamento della custodia autonoma. Questa pagina spiega come viene generata una frase, come diventa chiavi e indirizzi e come conservarla in sicurezza.
 
----
+## Cos’è una frase di recupero
 
-## Cosa sono le frasi seed mnemoniche?
+La maggior parte dei wallet segue lo standard **BIP-39**. Una frase parte da dati casuali, chiamati entropia. Più entropia significa una frase più sicura:
 
-Le frasi di recupero sono definite dalla specifica **BIP-39**, il tipo di frase di recupero più comune usato oggi.
+| Entropia | Checksum | Parole |
+|---|---|---|
+| 128 bit | 4 bit | 12 |
+| 256 bit | 8 bit | 24 |
 
-La creazione delle frasi di recupero inizia generando **casualità**. Più entropia significa maggiore sicurezza. **128 bit** di entropia sono considerati sufficienti per la maggior parte degli utenti.
+BIP-39 definisce anche lunghezze intermedie. Molti wallet Zcash usano 24 parole; controlla il tuo wallet per sapere quale lunghezza ha generato.
 
-![Concetto di frase mnemonica](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## Come viene generata una frase di 12 parole
 
-A seconda della lunghezza dell'entropia iniziale, la frase di recupero sarà lunga da **12 a 24 parole**.
+1. **Generare l’entropia.** Il wallet produce 128 bit da una sorgente casuale sicura.
+2. **Aggiungere un checksum.** Calcola l’hash dell’entropia con SHA-256 e aggiunge i primi 4 bit dell’hash. Il checksum consente al wallet di rilevare la maggior parte degli errori di digitazione durante il ripristino.
+3. **Dividere in gruppi da 11 bit.** I 132 bit (128 + 4) vengono divisi in dodici gruppi da 11 bit.
+4. **Associare le parole.** Ogni gruppo è un numero da 0 a 2047, che seleziona una parola dalla lista di parole BIP-39, composta esattamente da 2.048 parole. Esistono liste di parole in diverse lingue.
 
----
+Il risultato è una frase leggibile che può essere trascritta e reinserita.
 
-## Passo dopo passo: come viene generata una frase seed di 12 parole
+## Dalla frase al seed e poi agli indirizzi
 
-### 1. Genera l'entropia
-Iniziamo generando **128 bit** di entropia.
+1. **Dalla frase al seed.** BIP-39 trasforma la frase in un seed da 64 byte (512 bit) con PBKDF2 (HMAC-SHA512, 2.048 iterazioni). È possibile aggiungere una passphrase facoltativa; una passphrase diversa genera un wallet completamente diverso.
+2. **Dal seed alla chiave master.** Per Zcash, ZIP 32 ricava dal seed una chiave master e un codice di catena usando BLAKE2b. Il codice di catena consente al wallet di ricavare chiavi figlie in una gerarchia.
+3. **Dalle chiavi agli indirizzi.** Da ogni chiave di spesa, un wallet ricava le chiavi di visualizzazione corrispondenti e tutti gli indirizzi di pagamento necessari.
 
-### 2. Aggiungi il checksum
-Facciamo l'hash dell'entropia usando **SHA256**. I primi bit di questo hash diventano il checksum.  
-Questo ci dà un'impronta unica per la nostra entropia.
+La generazione delle chiavi è deterministica: la stessa frase produce sempre le stesse chiavi, nello stesso ordine. Questo rende possibile il ripristino su qualsiasi wallet compatibile.
 
-![Diagramma di entropia e checksum](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Funzionalità specifiche di Zcash
 
-### 3. Suddividi in blocchi da 11 bit
-I 132 bit totali (128 di entropia + 4 di checksum) vengono separati in blocchi di 11 bit.
+ZIP 32 definisce la derivazione gerarchica delle chiavi per i pool schermati di Zcash. Poiché le chiavi vengono derivate in un albero, è possibile delegare separatamente l’autorità di **visualizzazione** e quella di **spesa** per una parte dell’albero senza esporre il seed master. Da una chiave di spesa, il wallet ricava:
 
-### 4. Mappa sulla wordlist
-Ogni sequenza di 11 bit viene convertita in un numero decimale (0-2047).  
-Le wordlist BIP-39 contengono esattamente **2048 parole** (inglese, spagnolo, cinese, ecc.).
+- una **chiave di visualizzazione completa**, che consente di vedere le transazioni in entrata e in uscita;
+- una **chiave di visualizzazione in entrata**, che consente di vedere solo le transazioni in entrata;
+- un insieme di **indirizzi di pagamento** per i pool Sapling e Orchard.
 
-Questi numeri vengono usati per trovare la parola corrispondente nella wordlist.
+I wallet ricavano anche indirizzi *interni* per le proprie operazioni, come ricevere il resto o schermare automaticamente i fondi trasparenti, separati dagli indirizzi che fornisci ai mittenti.
 
-![Esempio di mappatura delle parole](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## Altezza di creazione del wallet
 
-**Risultato:** ora abbiamo una frase di recupero di 12 parole, sicura e leggibile dall'uomo!
+Un wallet Zcash deve eseguire la scansione della blockchain per trovare le tue note. L’**altezza di creazione** è il blocco in cui è stato creato il wallet. Conservala insieme alla frase: ripristinando il wallet con l’altezza corretta si evita di scansionare l’intera catena, mentre un’altezza troppo recente può far perdere dei fondi.
 
----
+## Conservare una frase di recupero in sicurezza
 
-## Dalla frase di recupero -> al seed -> agli indirizzi di pagamento
+- **Trascrivila su carta o metallo** e conservala offline, in più di un luogo sicuro.
+- **Non condividerla mai**, non inserirla in un sito web e non inviarla in un messaggio. Nessun team di un wallet o addetto all’assistenza ne ha bisogno.
+- **Non conservarla mai** in una foto, in un’app per le note o nell’archiviazione cloud.
+- **Verifica il backup** ripristinandolo su un nuovo wallet con una piccola somma prima di farci affidamento.
+- **Proteggi la passphrase** separatamente, se ne usi una; perderla significa perdere i fondi.
 
-Usando la frase di recupero, un portafoglio può generare chiavi per creare indirizzi di pagamento e diversi account del portafoglio.
+## Approfondimenti
 
-Le chiavi generate sono **deterministiche** - lo stesso input produce sempre lo stesso output.
-
-### Generazione del seed
-Il seed del portafoglio viene derivato dalla frase mnemonica usando una **funzione di derivazione delle chiavi (KDF)**:
-
-- In **Bitcoin**: PBKDF2  
-- In **Zcash**: Blake2b-256/512
-
-Questo produce un seed di **64 byte (512 bit)**.
-
-![Dalla frase mnemonica alle chiavi master](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Chiavi master
-Il seed viene suddiviso in due sequenze da 32 byte:
-- **Chiave di spesa principale**
-- **Master Chain Code**
-
-Queste vengono usate nei **portafogli deterministici gerarchici (HD)** per la derivazione delle chiavi figlie.
-
----
-
-## Funzionalità specifiche di Zcash (ZIP-32)
-
-In Zcash, l'**autorità di visualizzazione** o l'**autorità di spesa** possono essere delegate in modo indipendente per i sotto-alberi senza compromettere il seed master.
-
-**ZIP-32** definisce lo standard di generazione deterministica gerarchica delle chiavi adattato alle funzionalità di privacy di Zcash.
-
-Da una **chiave di spesa espansa** deriviamo:
-- Full Viewing Key
-- Incoming Viewing Key
-- Un insieme di indirizzi di pagamento
-
-Diversi meccanismi di derivazione producono indirizzi esterni adatti a essere distribuiti ai mittenti attraverso le pool schermate (Sapling & Orchard).
-
-![Gerarchia di derivazione delle chiavi di Zcash](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash supporta anche gli **indirizzi interni** per operazioni del portafoglio come l'Auto-Shielding.
-
----
-
-## Risorse
-
-- [ZIP-32: Portafogli deterministici gerarchici schermati](https://zips.z.cash/zip-0032)  
-- [Zcash Protocol Specification (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Panoramica sui portafogli schermati per impostazione predefinita](https://zechub.wiki)
-
----
-
-**Thread originale di ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*Questa pagina è stata compilata a partire dal thread originale Zero to Zero Knowledge per il wiki di ZecHub.*
+- [ZIP 32: Portafogli deterministici gerarchici schermati](https://zips.z.cash/zip-0032)
+- [Specifiche del protocollo Zcash](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: Codice mnemonico per la generazione di chiavi deterministiche](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Recupero dei fondi](/using-zcash/recovering-funds)
+- [Da zero alla conoscenza zero](/zero-to-zero-knowledge/zero-to-zero-knowledge): la serie completa

@@ -4,151 +4,92 @@
 
 # Zingo 2.0 - Pepper Sync
 
-## Resumen
+Pepper Sync es el motor de sincronización de la billetera Zingo, desarrollado por Zingo Labs y publicado como el crate pepper-sync Rust. Encuentra tus fondos protegidos y transacciones escaneando bloques, pero no lee la cadena de principio a fin. Escanea por orden de prioridad, así que primero se procesan los elementos importantes para gastar.
 
-* Pepper Sync es el motor de sincronización [synchronization engine] introducido en Zingo! 2.0, la billetera [wallet] de código abierto Zcash creada por Zingo Labs.
-* Utiliza sincronización no lineal en lugar de escanear la red [chain] en grandes fragmentos secuenciales, por lo que tu saldo y transacciones [transactions] aparecen mucho antes.
-* El progreso se guarda continuamente. Si se pierde la conexión o se cierra la aplicación, la sincronización se reanuda donde se detuvo en vez de reiniciarse.
-* Puedes gastar antes de que termine la sincronización.
-* Las transacciones blindadas [shielded] permanecen privadas [private] durante todo el proceso.
+<FaqGlance items='[{"label":"Scanning","text":"Non-linear: block ranges carry a priority, highest first"},{"label":"Spend before sync","text":"Yes, for notes that have already been scanned"},{"label":"Pause and resume","text":"Yes. Sync can be paused, resumed or stopped"},{"label":"Crate","text":"pepper-sync on docs.rs, MIT license","href":"https://docs.rs/pepper-sync"}]' />
 
-## Explicación principal
+> **En resumen:** Pepper Sync escanea primero los bloques importantes, te permite gastar las notas que ya encontró y se puede pausar y reanudar. La documentación del crate no ofrece cifras de velocidad, y esta página tampoco. Última verificación: noviembre de 2026.
 
-Zingo 2.0 es la versión más reciente de la billetera Zingo!, una billetera ligera y de código abierto creada para la comunidad de Zcash. La estrella de esta versión es Pepper Sync, una actualización importante que replantea por completo cómo se conectan las billeteras con la blockchain.
+## Cómo funciona
 
-En el pasado, la sincronización podía sentirse dolorosamente lenta, propensa a errores y exigente en recursos, y a veces obligaba a los usuarios a reiniciar desde cero. Pepper Sync cambia todo eso. Hace que la sincronización sea más rápida, fluida, confiable y menos exigente para tu dispositivo, a la vez que preserva por completo la privacidad [privacy] de las transacciones blindadas.
+Una billetera tiene que comprobar todos los bloques para encontrar pagos a sus direcciones. Pepper Sync lo hace en seis pasos, tal como los describe la documentación del crate:
 
-Tanto si eres un usuario completamente nuevo que prueba Zcash por primera vez como si eres un miembro veterano de la comunidad que gestiona varias billeteras blindadas, Pepper Sync hace que la experiencia sea mucho más práctica y agradable.
+1. **Establecer los rangos.** La billetera realiza un seguimiento de rangos de bloques. Comienza con un rango desde su última altura más uno hasta la altura de la cadena, y divide y combina rangos a medida que avanza.
+2. **Comprobar si hay reorganizaciones.** El motor vuelve a verificar los primeros 10 bloques después de la última altura escaneada. Si falla la continuidad, comprueba bloques anteriores y elimina los datos de la billetera que ya no están en la cadena.
+3. **Elegir por prioridad.** Los rangos se clasifican en punta de la cadena, verificación, nota encontrada, histórico y escaneado. Siempre se escanea primero el rango de mayor prioridad.
+4. **Obtener y descifrar.** Un cargador transmite bloques compactos en lotes limitados por un presupuesto de salida, lo que mantiene estable el uso de memoria. Los hilos de trabajo prueban el descifrado de notas y construyen transacciones en paralelo.
+5. **Escanear por fragmento.** Los datos de subárboles del servidor inicializan los árboles de notas de la billetera. El escaneo se organiza por fragmento, por lo que las salidas descifradas pueden estar disponibles para gastar antes.
+6. **Detectar gastos.** Los mapas de nullifiers y outpoints revelan cuándo se gastan tus notas. Cuando se encuentra uno, los bloques a su alrededor pasan a tener prioridad de nota encontrada.
 
-### Características principales de Pepper Sync
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp" alt="Simplified flow of Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-Pepper Sync introduce varias mejoras:
+<details>
+<summary>Mostrar el flujo detallado</summary>
 
-- Sincronización mucho más rápida - Tu billetera está lista en minutos, no en horas.
-- Actualizaciones inteligentes - Los datos se procesan en fragmentos más pequeños, evitando reescaneos completos.
-- Resistente a interrupciones - Si se pierde la conexión, la sincronización se reanuda donde se quedó.
-- Ligero y eficiente - Optimizado para teléfonos, portátiles y otros dispositivos menos potentes.
-- Información más clara - Las actualizaciones de progreso en tiempo real reducen la confusión.
-- Conserva la privacidad - Las transacciones blindadas permanecen privadas durante todo el proceso.
+<div className="my-5 mx-auto max-w-[420px]"><img src="/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp" alt="Detailed flow of Pepper Sync" className="h-auto w-full rounded-lg border border-slate-200 dark:border-slate-700" /></div>
 
-### Qué ha mejorado respecto a antes
+</details>
 
-Las versiones anteriores de Zingo solían frustrar a los usuarios con largos tiempos de sincronización, gestión de errores poco clara y un uso intensivo de recursos. Pepper Sync corrige estos problemas habituales:
+Una sincronización lineal antigua es como leer un libro largo desde la primera página antes de poder decir nada sobre él. Pepper Sync lleva la cuenta de las páginas leídas, lee primero los capítulos que determinan qué puedes gastar y te permite actuar antes de llegar a la última página.
 
-| Característica            | Versiones anteriores de Zingo                | Zingo 2.0 con Pepper Sync                   |
-| ------------------ | -------------------------------------- | -------------------------------------------- |
-| Velocidad de sincronización         | Más lenta, especialmente en la primera configuración      | Sincronización inicial y continua mucho más rápida         |
-| Gestión de errores     | Bloqueos ocasionales y fallos poco claros | Mayor estabilidad con recuperación automática   |
-| Experiencia de usuario    | La sincronización parecía «opaca» para los recién llegados        | Transparente, con estados y actualizaciones más claros |
-| Rendimiento del dispositivo | Alto uso de CPU/memoria                  | Optimizado para un uso fluido de recursos            |
+## Configuración
 
-En resumen: la sincronización ahora es más rápida, confiable y fácil de entender.
+- **Nivel de rendimiento.** Bajo, Medium, Alto o Máximo. Determina cuántas salidas se cargan a la vez y hasta qué tamaño puede crecer el mapa de nullifiers. En los niveles Bajo y Medium, el mapa solo contiene la punta de la cadena.
+- **Descubrimiento de direcciones transparentes.** Un límite de salto y los ámbitos de direcciones (externas, internas y de reembolso o efímeras) controlan hasta dónde busca el motor direcciones transparentes.
 
-## Visual / Analogía
+## Privacidad
 
-Piensa en la sincronización de una billetera antigua como leer en voz alta un libro muy largo desde la primera página antes de poder decir nada sobre él. Si te detienes a mitad de camino, comienzas de nuevo desde la primera página. Pepper Sync lee el mismo libro, pero conserva un marcador, lee primero los capítulos que te importan y te permite hablar sobre la historia antes de terminar la última página.
-
-El marcador es la parte importante. Todas las versiones anteriores trataban una sincronización interrumpida como trabajo desperdiciado; Pepper Sync la trata como una pausa.
-
-### Guías visuales
-
-- Flujo detallado - Muestra el proceso completo. ![Detailed Flow](/content-images/119c13ec-76be-42bd-b558-762d09275a1b-8ba7a18302.webp)
-
-- Flujo simplificado - Vista rápida para usuarios cotidianos. ![Simplified Flow](/content-images/9b612cbd-f24d-4472-9b87-0f2c908bb368-eb34a722a2.webp)
-
-## Análisis detallado
-
-### Cómo funciona Pepper Sync (vista sencilla)
-
-En lugar de volver a escanear la blockchain en fragmentos enormes y engorrosos, Pepper Sync funciona mediante pasos pequeños y manejables, guardando siempre tu posición a medida que avanza.
-
-1. Conectar - La billetera se comunica con la red.
-2. Obtener bloques - Los datos se descargan de forma incremental.
-3. Verificar - Las transacciones se validan.
-4. Gestionar notas blindadas - La privacidad se conserva en todo momento.
-5. Actualizar saldos - La billetera se actualiza de forma segura.
-6. Guardar progreso - Se detiene y reanuda sin problemas.
-7. Finalizar - La billetera está lista para realizar transacciones.
-
-## Implicaciones prácticas
-
-### ¿Quién se beneficia de Pepper Sync?
-
-- Usuarios nuevos - Pueden configurar billeteras rápidamente sin desanimarse por las demoras.
-- Usuarios diarios - La sincronización confiable hace que los pagos blindados sean prácticos para el uso cotidiano.
-- Desarrolladores y probadores - Los tiempos de sincronización más cortos significan ciclos de prueba más rápidos.
-- Dispositivos móviles y ligeros - Zingo ahora funciona eficientemente incluso en hardware con recursos limitados.
-
-### Por qué es importante para Zcash
-
-Zcash se basa en transacciones blindadas, una de las herramientas de privacidad más potentes de las criptomonedas. Pero la privacidad solo es útil si es accesible.
-
-Pepper Sync ayuda mediante:
-
-- Reducir las barreras de entrada - Los usuarios nuevos pueden comenzar rápidamente.
-- Facilitar el uso cotidiano - Las direcciones blindadas son más fáciles de confiar.
-- Fomentar el crecimiento del ecosistema - Una mejor experiencia de billetera impulsa una mayor adopción, aplicaciones y servicios.
-
-Al mejorar la experiencia de la billetera, Pepper Sync fortalece todo el ecosistema de Zcash.
-
-### Primeros pasos: incorporación con Zingo 2.0
-
-1. Descargar la billetera - Obtén la versión correcta desde la página de lanzamientos de [Zingo GitHub](https://github.com/zingolabs/zingolib)
-2. Configurar tu billetera - Crea una nueva o restaura una a partir de una frase semilla. [Zingo 2.0 con Zingo Labs](https://www.youtube.com/watch?v=FREwMzf_LlM)
-3. Dejar que Pepper Sync se ejecute - Observa los indicadores de progreso mientras se actualiza tu billetera. [Ejecutar Pepper Sync](https://x.com/ZingoLabs/status/1961871338441724191)
-4. Comenzar a usar Zcash - Envía y recibe ZEC blindados en cuanto termine la sincronización.
-5. No preocuparte por las interrupciones - Si la aplicación se cierra o se pierde la conexión, Pepper Sync se reanuda automáticamente.
-
-## Errores comunes
-
-**Tratar a Pepper Sync como una billetera por derecho propio**. Pepper Sync es el motor de sincronización dentro de la billetera Zingo!, no una aplicación independiente. Instalas Zingo; Pepper Sync es lo que funciona internamente.
-
-**Suponer que una sincronización más rápida implica una privacidad más débil**. La velocidad proviene de cómo se obtienen, ordenan y almacenan en caché los datos de los bloques, no de revelar más información. Las transacciones blindadas permanecen privadas en todo momento.
-
-**Suponer que debes estar completamente sincronizado antes de poder gastar**. Gastar antes de que termine la sincronización es una de las características principales de Pepper Sync, por lo que no tienes que esperar a que la billetera alcance la punta de la red.
+El descifrado de prueba se realiza en tu dispositivo, así que tus claves permanecen contigo. La sincronización sigue comunicándose con un servidor de billetera ligera, que puede ver tu dirección IP y el momento de tu actividad, aunque no puede leer las cantidades protegidas ni los memos. [Nodos de billetera ligera](/zcash-tech/lightwallet-nodes) lo explica y describe cómo reducir este riesgo.
 
 ## Preguntas frecuentes
 
-**P: ¿Tengo que volver a escanear cada vez que abro la billetera?**
+<FaqItem q="Can I spend before the sync finishes?">
 
-R: No. Pepper Sync guarda el progreso, por lo que solo actualizas desde el último punto.
+Sí, para las notas que ya se han escaneado. Los fondos en rangos que aún esperan ser escaneados todavía no están disponibles.
 
-**P: ¿Qué ocurre si se desconecta mi internet?**
+</FaqItem>
 
-R: La sincronización se pausa y continúa más tarde sin reiniciarse.
+<FaqItem q="What happens if I close the app or lose my connection?">
 
-**P: ¿Está segura mi privacidad mientras se sincroniza?**
+Sync no empieza de nuevo. El motor se puede pausar y reanudar, y la billetera lleva la cuenta de los rangos de bloques que ha escaneado.
 
-R: Sí. Las transacciones blindadas permanecen completamente privadas.
+</FaqItem>
 
-**P: ¿Cuánto tarda la primera sincronización?**
+<FaqItem q="How long does the first sync take?">
 
-R: Por lo general, minutos en lugar de horas, según tu dispositivo e internet.
+Depende de tu dispositivo, tu conexión, el servidor y la antigüedad de la billetera. La documentación del crate no ofrece cifras de rendimiento y esta página no incluye pruebas comparativas, así que no hay ninguna cifra que citar.
 
-**P: ¿Puedo usar la billetera antes de que termine la sincronización?**
+</FaqItem>
 
-R: Sí. Pepper Sync permite gastar antes de que se complete la sincronización, por lo que no necesitas esperar a que la billetera alcance la punta de la red.
+<FaqItem q="Is Pepper Sync a wallet?">
 
-## Conclusión
+No. Es el motor que hay dentro de Zingo. Instalas Zingo y Pepper Sync se ejecuta en segundo plano.
 
-Con Zingo 2.0 Pepper Sync, la sincronización ya no es el mayor punto de frustración de las billeteras blindadas. Ahora es rápida, estable y fácil de usar, lo que reduce la barrera para los recién llegados y hace que el uso cotidiano sea mucho más práctico.
+</FaqItem>
 
-Para los usuarios, significa menos espera y más privacidad. Para los desarrolladores, significa una base más sólida sobre la que construir. Para el ecosistema de Zcash, es otro paso hacia hacer que las transacciones blindadas sean accesibles para todos.
+<FaqItem q="Does faster scanning change what the server can see?">
 
-Zingo 2.0 con Pepper Sync no es solo una actualización; es un salto adelante para las criptomonedas privadas y utilizables.
+No. Pepper Sync cambia el orden en que se escanean los bloques, no lo que el servidor averigua sobre tu conexión.
+
+</FaqItem>
+
+## Primeros pasos
+
+1. Obtén Zingo desde los canales oficiales de [Zingo Labs](https://github.com/zingolabs).
+2. Crea una billetera o restaura una con tu frase semilla. Zingo Labs tiene una [Video de Zingo 2.0](https://www.youtube.com/watch?v=FREwMzf_LlM).
+3. Deja que se complete la primera sincronización. Puedes seguir el progreso en la aplicación, como en este [Publicación de Zingo Labs](https://x.com/ZingoLabs/status/1961871338441724191).
+4. Envía y recibe ZEC protegidos una vez que se hayan escaneado tus notas.
 
 ## Páginas relacionadas
 
-- [Zcash Sincronización de billeteras](/zcash-tech/zcash-wallet-syncing) — cómo funciona la sincronización de billeteras en todo el ecosistema de Zcash.
-- [Nodos Lightwallet](/zcash-tech/lightwallet-nodes) — la infraestructura con la que se sincroniza una billetera ligera como Zingo.
-- [Zaino](/zcash-tech/zaino) — el indexador desarrollado por el equipo de Zingo.
-- [Billeteras](/wallets) — el directorio completo de billeteras de Zcash y sus características.
+- [Sincronización de la billetera de Zcash](/zcash-tech/zcash-wallet-syncing): cómo funciona la sincronización de billeteras en todo el ecosistema de Zcash
+- [Nodos de billetera ligera](/zcash-tech/lightwallet-nodes): los servidores con los que se sincroniza una billetera ligera como Zingo
+- [Zaino](/zcash-tech/zaino): el indexador desarrollado por el equipo de Zingo
+- [Carteras](/using-zcash/wallets): el directorio de billeteras de Zcash
 
-## Aprendizaje adicional
+## Para aprender más
 
-- [Zingo! Repositorio de GitHub](https://github.com/zingolabs/zingolib)
-- [Zcash Foro de la comunidad](https://forum.zcashcommunity.com/)
-- Anuncios oficiales - [Zingo Labs Twitter](https://twitter.com/ZingoLabs)
-
-___
-___
+- [documentación del crate pepper-sync](https://docs.rs/pepper-sync)
+- [Repositorios de código de Zingo Labs](https://github.com/zingolabs)
+- [Zingo Labs en X](https://twitter.com/ZingoLabs)
+- [Foro de la comunidad de Zcash](https://forum.zcashcommunity.com/)

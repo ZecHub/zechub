@@ -1,22 +1,22 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/ZFAV_Club/Guides_for_Creators/Livestream_Setup.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редагувати сторінку"/>
 </a>
 
-# Налаштування прямих трансляцій
+# Налаштування прямої трансляції
 
 **Що вам знадобиться:**
 
-- Відеокамера з HDMI-виходом без накладених елементів
+- Відеокамера з виходом HDMI без накладок
 - Штатив
-- Пристрій захоплення відео HDMI-to-USB (2x)
-- HDMI для захоплення слайдів презентації/демонстрації (найкраще, якщо бездротовий)
-- Аудіосигнал із мікшера (найкраще, якщо бездротовий)
-- Ноутбук, на якому можна запускати OBS або подібне програмне забезпечення (найкраще з ethernet)
+- Пристрій відеозахоплення HDMI-to-USB (2x)
+- HDMI для захоплення слайдів презентації/демонстрації (бажано бездротовий)
+- Аудіосигнал із мікшера (бажано бездротовий)
+- Ноутбук, на якому можна запускати OBS або подібне програмне забезпечення (бажано з Ethernet)
 
 *Мета цього комплекту — якість і портативність.*
 
-Існують способи замінити частину цього обладнання більш доступними рішеннями (наприклад, використати телефон замість камери), про які йтиметься в іншому дописі у вікі.
+Деяке обладнання можна замінити доступнішими рішеннями (наприклад, використовувати телефон замість камери); про це йтиметься в іншій публікації вікі.
 
-![Приклад схеми підключення всіх пристроїв для стримінгу. Автор: [decentralistdan](https://twitter.com/decentralistdan)](Livestream%20Setup%2078cbdbd99e4a42d7b5565978aa5e4488/stream-cable-setup.jpg)
+![Example scheme how to connect all devices for streaming. Author: [decentralistdan](https://twitter.com/decentralistdan)](Livestream%20Setup%2078cbdbd99e4a42d7b5565978aa5e4488/stream-cable-setup.jpg)
 
-Приклад схеми підключення всіх пристроїв для стримінгу. Автор: [decentralistdan](https://twitter.com/decentralistdan)
+Приклад схеми підключення всіх пристроїв для трансляції. Автор: [decentralistdan](https://twitter.com/decentralistdan)

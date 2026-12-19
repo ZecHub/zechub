@@ -1,58 +1,68 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Electric_Coin_Company.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
-</a>
+# Electric Coin Company
 
-# <img src="/content-images/image-2024-02-03-164918723-f59419848a.webp" alt="Texto alternativo" width="50"/>    Electric Coin Company (Encerrado)
-[Site](https://electriccoin.co) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/ElectricCoinCo)
+A **Electric Coin Company (ECC)** foi lançada Zcash em 2016 e liderou seu desenvolvimento durante a maior parte da história da rede. Toda a sua equipe pediu demissão em janeiro de 2026, e o trabalho agora continua na [ZODL](/zcash-organizations/zodl).
 
-> **Sobre aquele link do GitHub.** Os repositórios da ECC estão em `zodl-inc`. Trata-se da mesma organização, renomeada quando a equipe se mudou para a [ZODL](/zcash-organizations/zodl). O antigo nome `github.com/Electric-Coin-Company` foi registrado por uma parte sem relação em mai de 2026 e não tem nada a ver com a ECC nem com a ZODL, então não confie no código publicado lá.
+> **Status.** ECC não tem mais uma equipe de desenvolvimento. Seus funcionários pediram demissão em 7 de janeiro de 2026, e a antiga equipe criou a ZODL. Esta página registra o que ECC construiu e o que aconteceu depois. Para o trabalho atual com carteiras e protocolo, consulte [ZODL](/zcash-organizations/zodl).
 
-## Declaração de missão
+<OrgLinks items='[{"label": "Website", "href": "https://electriccoin.co"}, {"label": "X/Twitter", "href": "https://x.com/ElectricCoinCo"}, {"label": "GitHub (now ZODL)", "href": "https://github.com/zodl-inc"}]' />
 
-A missão da ECC é promover a liberdade econômica. A privacidade financeira é central para esse esforço e essencial para proteger a dignidade humana, a segurança, a autossoberania e o consentimento. Obter privacidade financeira deveria ser tão fácil quanto fechar as cortinas da sua casa. Mas, com o surgimento da Web2, o poder está profundamente centralizado, e quem detém o controle já está na sua sala de estar. Você não consegue fechar as cortinas. Precisamos construir algo novo.
-Esse novo sistema de ferramentas financeiras, acessível a todos, será fácil de usar, totalmente privado com opções de divulgação, e sua infraestrutura de suporte será distribuída e robusta.
+## Missão
 
-## Zodl, anteriormente Zashi:  [iOS](https://apps.apple.com/us/app/zashi-zcash-wallet/id1672392439) - [Android](https://play.google.com/store/apps/details?id=co.electriccoin.zcash) - [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
+ECC descrevia sua missão como promover a liberdade econômica, tendo a privacidade financeira como princípio central. Defendia que pagamentos privados deveriam ser tão fáceis quanto fechar as cortinas de casa, e que as ferramentas para isso deveriam ser fáceis de usar, privadas por padrão com opções de divulgação e sustentadas por uma infraestrutura distribuída.
 
-Feita para pagamentos privados. A Zashi era uma carteira ZEC blindada de autocustódia para transações digitais criptografadas, desenvolvida pela ECC e lançada em 2024.
+## Cronologia
 
-Ela foi projetada para trazer amigos e familiares para o Zcash e para os pagamentos digitais privados, com uma interface simples o bastante para que pessoas sem experiência prévia com cripto pudessem configurar uma carteira, obter ZEC e começar a fazer transações em minutos.
+| Quando | O que aconteceu |
+|---|---|
+| 2016 | Zcash é lançada. ECC, então chamada de Zcash Company, lidera seu desenvolvimento. |
+| Outubro de 2018 | A atualização de rede Sapling é ativada. |
+| Fevereiro de 2019 | A Zcash Company muda de nome para Electric Coin Company. |
+| 2022 | NU5 é ativada com o sistema de prova Halo 2. |
+| 2024 | ECC lança a carteira Zashi. |
+| Dezembro de 2025 | ECC reorganiza sua equipe de engenharia em torno da carteira Zashi. |
+| 7 de janeiro de 2026 | Toda a equipe da ECC pede demissão. |
+| Fevereiro de 2026 | Zashi muda de nome para Zodl, sob a ZODL. |
 
-A carteira foi renomeada para **Zodl** em fev de 2026, depois que a equipe se mudou para a ZODL. Os usuários existentes não precisaram fazer nada, pois o app mudou de marca na atualização seguinte, e é por isso que os links das lojas acima abrem a Zodl. Agora ela é mantida lá, e não mais pela ECC, então consulte a [ZODL página](/zcash-organizations/zodl) para obter informações atualizadas.
+## O que ECC construiu
 
-Integrações desenvolvidas durante os anos da ECC:
-- [Coinbase:](https://electriccoin.co/blog/coinbase-zashi-1-2-release/) iniciantes em cripto podem comprar ZEC diretamente na carteira, sem a complicação de cadastro de conta, KYC e saque de moedas de corretoras.
+### Protocolo
 
-- [Flexa:](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/) torna simples usar de fato o ZEC, permitindo que novos usuários o gastem em milhares de lojas físicas, como Barnes & Noble, GameStop e Chipotle.
+- **O próprio Zcash.** ECC [lançou o Zcash](https://electriccoin.co/blog/zcash-begins/) e empregou boa parte da equipe de desenvolvimento principal.
+- **Sapling.** A [Atualização da rede Sapling](https://electriccoin.co/blog/sapling-activation-complete/) tornou as transações protegidas muito mais leves. ECC informou uma redução de 90% no tempo necessário para criar uma transação e uma redução de memória superior a 97%, o que tornou as transações protegidas práticas em um celular pela primeira vez.
+- **NU5 e Halo 2.** [NU5](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) introduziu o sistema de prova Halo 2, que eliminou a configuração confiável para o pool protegido mais recente. Ele está ativo na mainnet desde 2022.
+- **zcashd.** O nó completo original de Zcash, desenvolvido e mantido por ECC. Ele foi descontinuado e substituído por Zebra e Zallet. Consulte [Nós completos](/zcash-tech/full-nodes).
 
-- [Keystone:](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/) um grande avanço para a comunidade do Zcash, que levou anos para se concretizar. Essa integração marca uma evolução significativa na usabilidade do Zcash, ao permitir o armazenamento a frio de ZEC blindado.
+### Carteira Zashi
 
-## Pesquisa e desenvolvimento
+Zashi era uma carteira protegida de autocustódia lançada em 2024. Ela foi projetada para que pessoas sem experiência com criptomoedas pudessem configurar uma carteira, obter ZEC e começar a enviar pagamentos privados em poucos minutos. Em fevereiro de 2026, ela mudou de nome para **Zodl**, e agora é mantida por ZODL. Os links da carteira para as lojas abrem Zodl. Consulte [Página do ZODL](/zcash-organizations/zodl) para ver a carteira atual.
 
-A equipe liderou avanços reconhecidos em várias ocasiões, sendo o primeiro o [lançamento do Zcash](https://electriccoin.co/blog/zcash-begins/) como o primeiro uso comercial do mundo de provas de conhecimento zero.
+Integrações adicionadas durante os anos da ECC:
 
-Vieram vários outros, como a [Sapling atualização da rede](https://electriccoin.co/blog/sapling-activation-complete/), que permitiu transações blindadas mais leves, com redução de 90% no tempo de construção das transações e redução de mais de 97% no uso de memória, possibilitando pela primeira vez transações blindadas em um dispositivo móvel.
+- [Coinbase](https://electriccoin.co/blog/coinbase-zashi-1-2-release/): comprar ZEC dentro da carteira, sem abrir uma conta em uma corretora nem fazer uma retirada.
+- [Flexa](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/): gastar ZEC em estabelecimentos que aceitam pagamentos com Flexa.
+- [Keystone](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/): armazenamento a frio de ZEC protegidos em uma carteira física.
 
-O avanço mais significativo é o mais recente: [a criação e implantação](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) do sistema de provas sem confiança halo2 na Network Upgrade 5 do Zcash. Isso eliminou a configuração confiável e inaugurou uma nova era para o Zcash. Desde 2022, ele está ativo na Mainnet do Zcash e permite que os usuários aproveitem uma construção mais segura e facilmente atualizável para o seu protocolo de pagamentos. 
+## Estrutura e financiamento
 
-## Colaboração e parcerias 
+ECC era uma empresa com fins lucrativos pertencente integralmente ao **Bootstrap Projeto**, uma organização sem fins lucrativos 501(c)(3) que a governava. Bootstrap e ECC tinham, cada um, um conselho de administração, e ECC também tinha um Grupo Consultivo Científico.
 
-A equipe da ECC apoia e contribui com o ecossistema do Zcash de várias formas, colaborando regularmente com equipes internas e externas para ajudar a manter e aprimorar o protocolo do Zcash. 
+Durante a maior parte da história de Zcash, ECC foi financiada por uma parcela da recompensa por bloco reservada para o desenvolvimento. Como esse financiamento foi dividido e como mudou é explicado em [Fundo de Desenvolvimento](/start-here/development-fund) e [Visão geral do financiamento e da governança do Zcash](/zcash-community/zcash-governance). ECC publicou detalhes financeiros nos relatórios de transparência em seu [blog](https://electriccoin.co/blog/).
 
-As parcerias incluem o trabalho com a Gemini para habilitar transações blindadas em sua plataforma, com a Flexa para permitir pagamentos móveis fáceis com Zcash em lojas físicas, com empresas de carteiras de hardware como a Keystone para permitir o armazenamento a frio blindado de ZEC, com a Brave para suporte ao Zcash no navegador, e com outras equipes do ecossistema do Zcash para trazer melhorias ao Zcash. 
+## A saída de janeiro de 2026
 
-A ECC também tem orgulho de patrocinar o [PGPforCrypto](https://x.com/pgpforcrypto), uma série de encontros que reúne profissionais, entusiastas e especialistas do setor de criptomoedas para discutir novidades, compartilhar ideias e promover o engajamento da comunidade. O PGPforCrypto é liderado por Paul Brigner, membro do conselho e VP de Alianças Estratégicas da Electric Coin Co.
+Em 7 de janeiro de 2026, o CEO da ECC, Josh Swihart, anunciou no X que toda a equipe havia pedido demissão. Ele descreveu a situação como uma demissão construtiva: segundo seu relato, mudanças feitas pela maioria do conselho da Bootstrap tornaram impossível realizar o trabalho com integridade. A equipe disse que formaria uma nova empresa para continuar desenvolvendo Zcash e que o protocolo em si não havia sido afetado. A cobertura da época está em [O Bloco](https://www.theblock.co/post/384737/zcash-developers-form-new-company).
 
-## Políticas e regulamentação
+As pessoas envolvidas apresentaram relatos diferentes sobre a disputa, e esta página não toma partido. O [Visão geral de financiamento e governança](/zcash-community/zcash-governance) apresenta o contexto mais amplo. O que ambas as partes disseram é que a rede Zcash continuou funcionando normalmente e que seu software é de código aberto e não pertence a nenhuma empresa em particular.
 
-A visão e a liderança da ECC sobre privacidade on-chain e suas implicações para a segurança pessoal e nacional são extremamente valiosas para os formuladores de políticas. Desde a fundação da ECC, foram feitos esforços consistentes para orientar adequadamente as políticas sempre que possível. 
+## Páginas relacionadas
 
-Exemplos dessa atuação incluem o diálogo com o Grupo de Ação Financeira Internacional (GAFI/FATF), com participação em reuniões que resultaram nas recomendações da organização para o setor de criptomoedas. Como resultado desses esforços, o Zcash foi aprovado pelo Departamento de Serviços Financeiros do Estado de Nova York (NYDFS), sendo a única criptomoeda com proteção de privacidade a conseguir isso. 
+- [ZODL](/zcash-organizations/zodl): a organização formada pela antiga equipe da ECC e a carteira Zodl
+- [Fundação Zcash](/zcash-organizations/zcash-foundation): mantém Zebra, o nó que substituiu zcashd
+- [Fundo de Desenvolvimento](/start-here/development-fund): como a recompensa por bloco financiou o desenvolvimento
+- [Visão geral do financiamento e da governança do Zcash](/zcash-community/zcash-governance): quem financia e governa Zcash atualmente
 
-## Estrutura organizacional
+## Fontes
 
-A Electric Coin Company pertence integralmente ao Bootstrap Project. O Bootstrap Project é uma organização 501(c)(3) dedicada a elevar a humanidade por meio da tecnologia, da descoberta científica, da educação e da organização humana. Tanto a Bootstrap quanto a Electric Coin Company têm um conselho de administração, e a Electric Coin Company também tem um Grupo Consultivo Científico.
-
-## Financiamento
-
-Informações sobre financiamento, uso dos recursos e outros temas relacionados podem ser encontradas nos Relatórios de Transparência publicados no [blog](https://electriccoin.co/blog/) da empresa.
+- [Zcash Company passa a se chamar Electric Coin Company](https://www.theblock.co/linked/13086/zcash-company-rebrands-to-electric-coin-company), The Block
+- [Desenvolvedores do Zcash pedem demissão e formam nova empresa após conflito com o conselho](https://www.theblock.co/post/384737/zcash-developers-form-new-company), The Block
+- [Blog da ECC](https://electriccoin.co/blog/), para os anúncios da Sapling, NU5 e Zashi vinculados acima

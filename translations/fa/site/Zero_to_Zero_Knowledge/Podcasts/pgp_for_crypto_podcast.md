@@ -6,7 +6,7 @@
 # پادکست PGP* برای کریپتو
 ![bannerpgp](/content-images/221758326-06cea3f5-4c9e-4466-b9ee-738546-01f88aec39.webp)
 
-به «پادکست PGP* (Pretty Good Policy) برای کریپتو»، ابتکاری از Electric Coin Co، خوش آمدید!
+به «پادکست PGP* (Pretty Good Policy) برای کریپتو»، ابتکاری از Electric Coin Co‏، خوش آمدید!
 
 ما به بررسی نقطهٔ تلاقی فناوری بلاک‌چین، سیاست‌گذاری عمومی و موضوعات قانون‌گذاری در سطح جهانی می‌پردازیم. هدف ما ارائهٔ بینش‌های عمیق و دیدگاه‌های تخصصی به مخاطبان دربارهٔ مسائل کلیدی‌ای است که آیندهٔ بلاک‌چین و رمزارزها را شکل می‌دهند.
 
@@ -24,6 +24,6 @@
 * [پادکست PGP برای کریپتو شمارهٔ 9 - Ron Hammond](https://youtu.be/wdODEjbi41o)
 * [پادکست PGP برای کریپتو شمارهٔ 10 - Seth Hertlein و Ian Rogers](https://www.youtube.com/watch?v=1tgNKdiKUHQ)
 * [پادکست PGP برای کریپتو شمارهٔ 11 - Miller Whitehouse-Levine و Amanda Tuminelli](https://youtu.be/VwRJ1Ia3h6A)
-* [پادکست PGP برای کریپتو شمارهٔ 12 - Bart Stephens، بنیان‌گذار و شریک مدیر، Blockchain Capital](https://youtu.be/Ce58qD5SXzw)
-* [پادکست PGP برای کریپتو شمارهٔ 13 - Marisa Coppel، مشاور ارشد حقوقی، Blockchain Association](https://youtu.be/etqA9xwuCOg)
-* [پادکست PGP برای کریپتو شمارهٔ 14 - نسخهٔ ویژهٔ Zcon4 با حضور Jay Stanley (ACLU)، Kurt Opsahl (Filecoin) و Jake Wiener](https://www.youtube.com/watch?v=Ior4r0YtBUE)
+* [پادکست PGP برای کریپتو شمارهٔ 12 - Bart Stephens‏، بنیان‌گذار و شریک مدیر، Blockchain Capital](https://youtu.be/Ce58qD5SXzw)
+* [پادکست PGP برای کریپتو شمارهٔ 13 - Marisa Coppel‏، مشاور ارشد حقوقی، Blockchain Association](https://youtu.be/etqA9xwuCOg)
+* [پادکست PGP برای کریپتو شمارهٔ 14 - نسخهٔ ویژهٔ Zcon4 با حضور Jay Stanley (ACLU)‏، Kurt Opsahl (Filecoin) و Jake Wiener](https://www.youtube.com/watch?v=Ior4r0YtBUE)

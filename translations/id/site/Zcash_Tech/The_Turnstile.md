@@ -1,124 +1,99 @@
 # Turnstile
 
-## Ringkasan Singkat
+## Ringkasan
 
-- Turnstile adalah aturan akuntansi publik yang melacak seberapa banyak nilai yang masuk dan keluar dari setiap pool terlindungi
-- Ini memungkinkan siapa pun untuk memverifikasi bahwa sebuah pool tidak pernah membayar lebih banyak daripada yang dimasukkan ke dalamnya, meskipun transaksi di dalamnya bersifat privat
-- Hal ini melindungi pasokan ZEC dari bug tersembunyi, karena koin palsu tidak dapat meninggalkan sebuah pool tanpa merusak perhitungan
-- Pembayaran di dalam sebuah pool tetap privat. Sebuah transaksi yang memindahkan ZEC antarpool menunjukkan jumlah yang dipindahkannya
-- Turnstile adalah alasan mengapa migrasi Orchard ke Ironwood dapat membuktikan bahwa pasokan terlindungi dalam kondisi baik
-
-<br/>
-
-## Untuk siapa ini ditujukan
-
-- Siapa pun yang ingin memahami bagaimana Zcash menjaga pasokan pribadinya agar tetap tepercaya
-- Pengguna yang mengikuti migrasi Orchard ke Ironwood dan bertanya-tanya bagaimana cara membuktikan bahwa pasokannya nyata
-- Pendatang baru yang penasaran bagaimana sistem uang pribadi masih dapat diaudit
-
-<br/>
+- Turnstile adalah aturan akuntansi publik yang melacak nilai yang masuk dan keluar dari setiap pool terlindungi
+- Aturan ini memungkinkan siapa pun memverifikasi bahwa suatu pool tidak pernah mengeluarkan nilai lebih banyak daripada yang dimasukkan, meskipun transaksi di dalamnya bersifat privat
+- Aturan ini melindungi pasokan ZEC dari bug tersembunyi, karena koin palsu tidak dapat keluar dari suatu pool tanpa membuat hitungannya tidak cocok
+- Pembayaran di dalam suatu pool tetap privat. Transaksi yang memindahkan ZEC antar-pool menunjukkan jumlah yang dipindahkan
+- Migrasi Orchard ke Ironwood melintasi turnstile, sehingga saldo pool publik menunjukkan jumlah nilai yang telah berpindah
 
 ## Tantangannya
 
-Zcash terlindungi menyembunyikan jumlah, pengirim, dan penerima. Privasi tersebut adalah intinya. Namun hal ini menimbulkan pertanyaan sulit: jika tidak ada yang dapat melihat ke dalam pool terlindungi, bagaimana semua orang tahu bahwa jumlah total ZEC sudah benar? Bagaimana Anda mengaudit uang yang tidak dapat Anda lihat?
+Shielded Zcash menyembunyikan jumlah, pengirim, dan penerima. Privasi itulah tujuannya. Namun, hal ini menimbulkan pertanyaan sulit: jika tidak ada yang bisa melihat isi pool terlindungi, bagaimana orang tahu bahwa jumlah total ZEC sudah benar? Bagaimana Anda mengaudit uang yang tidak dapat Anda lihat?
 
-Jika sebuah bug memungkinkan seseorang untuk memalsukan koin di dalam pool terlindungi, pemalsuan tersebut akan tersembunyi oleh privasi yang sama yang melindungi pengguna jujur. Tanpa adanya pengaman, ketidakpastian tersebut akan merusak kepercayaan terhadap seluruh suplai. Turnstile adalah pengaman yang menyelesaikan masalah ini.
-
-<br/>
+Jika suatu bug memungkinkan seseorang memalsukan koin di dalam pool terlindungi, pemalsuan itu akan tersembunyi oleh privasi yang sama dengan yang melindungi pengguna yang jujur. Tanpa mekanisme pengaman, ketidakpastian ini akan mengikis kepercayaan terhadap seluruh pasokan. Turnstile adalah mekanisme pengaman yang mengatasi masalah ini.
 
 ## Apa itu turnstile
 
-Bayangkan setiap pool terlindungi sebagai sebuah ruangan dengan satu pintu masuk yang terhitung. Setiap kali nilai masuk ke dalam pool dari luar, atau keluar darinya untuk pergi ke tempat lain, nilai tersebut melewati pintu dan dicatat secara publik. Transaksi di dalam ruangan tetap privat, tetapi total kumulatif pada pintu tersebut dapat dilihat oleh semua orang.
+Bayangkan setiap pool terlindungi sebagai sebuah ruangan dengan satu pintu yang jumlahnya dicatat. Setiap kali nilai masuk ke pool dari luar, atau keluar dari pool untuk dikirim ke tempat lain, nilai tersebut melewati pintu dan dicatat secara publik. Transaksi di dalam ruangan tetap privat, tetapi jumlah berjalan di pintu dapat dilihat semua orang.
 
-Aturannya sederhana: sebuah pool tidak boleh membiarkan nilai yang keluar lebih besar daripada nilai yang masuk. Node menolak setiap blok yang akan mendorong saldo sebuah pool menjadi di bawah nol. Jumlah yang diyakini berada di dalam sebuah pool diketahui setiap saat, karena jumlah tersebut hanyalah total yang masuk dikurangi total yang keluar. Perhitungan publik ini adalah turnstile.
-
-<br/>
+Aturannya sederhana: suatu pool tidak boleh mengeluarkan nilai lebih banyak daripada yang telah masuk. Node menolak blok apa pun yang akan membuat saldo pool menjadi negatif. Jumlah yang diyakini berada di dalam pool selalu diketahui, karena nilainya hanyalah jumlah total yang masuk dikurangi jumlah total yang keluar. Pencatatan publik inilah yang disebut turnstile.
 
 ## Cara kerjanya
 
-Zcash memiliki beberapa pool terlindungi sepanjang sejarahnya, seperti Sprout, Sapling, dan Orchard. Nilai berpindah antara chain transparan dan pool ini, dan terkadang di antara pool itu sendiri. Turnstile memantau pergerakan tersebut:
+Zcash memiliki beberapa pool terlindungi sepanjang sejarahnya, seperti Sprout, Sapling, dan Orchard. Nilai berpindah antara blockchain transparan dan pool-pool ini, dan terkadang berpindah di antara pool itu sendiri. Turnstile mengawasi perpindahan tersebut:
 
-1. Saat ZEC berpindah ke dalam pool terlindungi, jumlah tersebut ditambahkan ke saldo publik pool tersebut
-2. Saat ZEC keluar dari sebuah pool, jumlah tersebut dikurangi
-3. Jaringan menolak setiap blok yang akan membuat saldo pool menjadi negatif, yang berarti lebih banyak jumlah yang keluar daripada yang pernah masuk
-4. Setiap transaksi hanya menunjukkan aliran bersihnya ke dalam atau keluar dari sebuah pool, yaitu saldo nilainya. Untuk pembayaran di dalam satu pool, itu hanyalah biaya
+1. Saat ZEC masuk ke pool terlindungi, jumlahnya ditambahkan ke saldo publik pool tersebut
+2. Saat ZEC keluar dari suatu pool, jumlahnya dikurangi
+3. Jaringan menolak blok apa pun yang akan membuat saldo pool menjadi negatif, yang berarti nilai yang keluar lebih banyak daripada yang pernah masuk
+4. Setiap transaksi hanya menunjukkan arus bersihnya ke dalam atau ke luar suatu pool, yaitu saldo nilainya. Untuk pembayaran di dalam satu pool, nilainya hanya berupa biaya
 
-Jaringan melacak saldo untuk setiap value pool dengan cara ini, termasuk Sprout, Sapling, Orchard, pool Ironwood yang baru, serta saldo transparan dan lockbox. Karena hal ini, meskipun isi pasti dari sebuah pool disembunyikan, jumlah maksimum yang dapat keluar dibatasi oleh apa yang masuk. Tidak ada inflasi tersembunyi yang dapat lolos ke dalam sirkulasi.
+Jaringan melacak saldo setiap pool nilai dengan cara ini, termasuk Sprout, Sapling, Orchard, pool Ironwood yang baru, serta saldo transparan dan lockbox. Karena itu, meskipun isi persis suatu pool tersembunyi, jumlah maksimum yang dapat keluar selalu dibatasi oleh jumlah yang telah masuk. Inflasi tersembunyi tidak dapat lolos ke peredaran.
 
-<br/>
+## Cara memeriksa saldo nilai
 
-## Bagaimana saldo nilai diperiksa
+Pencatatan di pintu hanya dapat dipercaya karena setiap transaksi diwajibkan membuktikan bahwa nilai yang dipindahkan benar, meskipun jumlahnya sendiri tetap tersembunyi. Setiap transaksi terlindungi memublikasikan satu angka yang jujur: nilai bersih yang dipindahkan ke dalam atau ke luar pool, yang disebut saldo nilainya. Saldo nilai positif berarti dana keluar dari pool menuju sisi transparan, sedangkan saldo negatif berarti dana masuk. Detail privat tetap tersegel, tetapi angka bersih tunggal ini bersifat publik dan dijumlahkan oleh turnstile.
 
-Perhitungan di pintu masuk hanya dapat dipercaya karena setiap transaksi dipakally untuk membuktikan bahwa ia memindahkan jumlah yang benar, meskipun jumlah itu sendiri tetap tersembunyi. Setiap transaksi terlindungi menerbitkan satu angka jujur: nilai bersih yang dipindahkannya ke dalam atau ke luar pool, yang disebut sebagai saldo nilainya. Saldo nilai positif berarti dana keluar dari pool ke sisi transparan, sedangkan saldo nilai negatif berarti dana masuk. Detail privat tetap tersegel, tetapi satu angka bersih ini bersifat publik, dan inilah yang dijumlahkan oleh turnstile.
+Bagian cerdasnya adalah cara transaksi membuktikan bahwa angka publik tersebut benar tanpa mengungkap jumlah privat di baliknya. Mekanismenya berbeda untuk setiap pool, dan inilah cara kerja turnstile yang sesungguhnya.
 
-Bagian cerdasnya adalah bagaimana sebuah transaksi membuktikan bahwa angka publik tersebut jujur tanpa mengungkapkan jumlah privat di baliknya. Mekanismenya berbeda berdasarkan pool, dan inilah mesin sebenarnya dari turnstile.
+Di pool Sprout yang asli, setiap transaksi menggunakan JoinSplit. JoinSplit membelanjakan dua note tersembunyi dan membuat dua note baru, serta membawa dua kolom publik: vpub_old, nilai yang masuk ke pool terlindungi dari sisi transparan, dan vpub_new, nilai yang keluar dari pool kembali ke sisi transparan. Setiap JoinSplit harus seimbang secara mandiri, dan proof zero-knowledge-nya menjamin bahwa input tersembunyi dan output tersembunyi berjumlah dengan benar. Saldo pool Sprout hanyalah jumlah berjalan dari semua vpub_old dikurangi semua vpub_new di seluruh blockchain. Inilah alasan Sprout menjadi contoh yang berguna nanti: karena vpub_old adalah satu-satunya cara nilai dapat masuk ke pool, satu aturan yang menonaktifkannya dapat menutup pool untuk selamanya.
 
-Dalam pool Sprout yang asli, setiap transaksi menggunakan JoinSplit. Sebuah JoinSplit menghabiskan dua note tersembunyi dan membuat dua note baru, serta membawa dua field publik: vpub_old, nilai yang masuk ke pool terlindungi dari sisi transparan, dan vemb_new, nilai yang keluar dari pool kembali ke sisi transparan. Setiap JoinSplit harus seimbang dengan sendirinya, dan zero-knowledge proof miliknya menjamin bahwa input tersembunyi dan output tersembunyi dijumlahkan dengan benar. Saldo pool Sprout hanyalah total berjalan dari semua vpub_old dikurangi semua vpub_new di seluruh chain. Inilah sebabnya mengapa Sprout menjadi contoh yang berguna nantinya: karena vpub_old adalah satu-satunya cara nilai dapat masuk ke pool, satu aturan tunggal yang menonaktifkannya dapat menutup pool untuk selamanya.
+Di Sapling, Orchard, dan Ironwood, saldo dibuktikan dengan cara yang lebih cerdas, menggunakan tanda tangan pengikat. Alih-alih setiap transfer harus seimbang secara mandiri, seluruh transaksi berkomitmen pada setiap jumlah tersembunyi menggunakan komitmen nilai. Komitmen nilai adalah amplop tersegel untuk sebuah angka, yang dibuat dengan komitmen Pedersen homomorfik, yang memiliki sifat khusus: amplop-amplop tersebut dapat dijumlahkan dan dikurangkan tanpa membukanya. Jaringan menjumlahkan semua komitmen input, mengurangkan semua komitmen output, lalu membandingkan hasilnya dengan satu angka bersih yang dinyatakan dalam transaksi, yaitu kolom valueBalance-nya. Hanya transaksi yang jumlah tersembunyinya benar-benar cocok dengan valueBalance publik tersebut yang dapat menghasilkan tanda tangan pengikat yang valid atas komitmen gabungan. Jika seseorang mencoba memindahkan nilai lebih banyak daripada yang dinyatakannya, komitmen-komitmen tersebut tidak akan cocok, tanda tangan pengikat tidak akan terverifikasi, dan transaksi akan ditolak. Ironwood menggunakan protokol Orchard yang sama, sehingga cara kerjanya pun sama.
 
-Dalam Sapling, Orchard, dan Ironwood, saldo dibuktikan dengan cara yang lebih cerdas, menggunakan binding signature. Alih-alih setiap transfer menyeimbangkan dirinya sendiri, seluruh transaksi berkomitmen pada setiap jumlah tersembunyi menggunakan value commitment. Value commitment adalah amplop tersegel untuk sebuah angka, yang dibangun dengan homomorphic Pedersen commitment, yang memiliki properti khusus: amplop tersebut dapat dijumlahkan dan dikurangi tanpa perlu membukanya. Jaringan menjumlahkan semua input commitment, mengurangi semua output commitment, dan membandingkan hasilnya dengan satu angka neto yang dinyatakan dalam transaksi, yaitu field valueBalance miliknya. Hanya transaksi yang jumlah tersembunyinya benar-laman sesuai dengan valueBalance publik tersebut yang dapat menghasilkan binding signature yang valid atas gabungan commitment tersebut. Jika seseorang mencoba memindahkan nilai lebih banyak daripada yang mereka nyatakan, commitment tidak akan seimbang, binding signature tidak akan terverifikasi, dan transaksi akan ditolak. Ironwood menggunakan protokol Orchard yang sama, sehingga cara kerjanya pun sama.
+Hal ini juga membuat transfer antar-pool aman untuk diperiksa. Saat dana berpindah dari satu pool terlindungi ke pool lainnya, misalnya dari Orchard ke Ironwood, transaksi tidak dapat menyembunyikan jumlahnya dari pencatatan. Setiap pool memiliki saldo nilai sendiri yang harus dipenuhi oleh proof-nya masing-masing: sisi Orchard harus menunjukkan arus keluar yang cocok melalui tanda tangan pengikatnya, dan sisi Ironwood harus menunjukkan arus masuk yang sesuai melalui tanda tangan pengikatnya sendiri. Nilai yang keluar dari satu pool dan nilai yang masuk ke pool lainnya masing-masing dibuktikan secara terpisah, sehingga perpindahan antar-pool sebenarnya merupakan dua lintasan turnstile dalam satu transaksi: satu keluar, satu masuk, dan keduanya dicatat secara publik meskipun jumlah yang mendasarinya tetap privat.
 
-Hal ini juga yang membuat transfer lintas pool aman untuk diperiksa. Ketika dana berpindah dari satu pool terlindungi ke pool lainnya, misalnya dari Orchard ke dalam Ironwood, transaksi tersebut tidak dapat menyembunyikan jumlahnya dari akuntansi. Setiap pool memiliki saldo nilai tersendiri yang harus dipenuhi oleh proof miliknya sendiri: sisi Orchard harus menunjukkan aliran keluar yang sesuai melalui tanda tangan pengikatnya, dan sisi Ironwood harus menunjukkan aliran masuk yang sesuai melalui proof miliknya sendiri. Nilai yang meninggalkan satu pool dan nilai yang memasuki pool lainnya masing-masing dibuktikan secara independen, sehingga perpindahan lintas pool sebenarnya adalah dua penyeberangan turnstile yang terjadi dalam satu transaksi, satu keluar, satu masuk, dan keduanya dicatat secara publik meskipun jumlah dasarnya tetap privat.
-
-Jadi, turnstile tidak bersifat berbasis kepercayaan. Setiap transaksi membuktikan efek bersihnya sendiri secara matematis, jaringan menjumlahkan efek bersih yang telah terbukti tersebut per pool, dan aturan konsensus (ZIP 209) menolak setiap blok yang akan membuat saldo sebuah pool menjadi negatif. Proof pada level transaksi, penegakan pada level chain.
-
-<br/>
+Jadi, turnstile bukanlah soal kepercayaan. Setiap transaksi membuktikan secara matematis dampak bersihnya sendiri, jaringan menjumlahkan dampak bersih yang telah dibuktikan tersebut untuk setiap pool, dan aturan konsensus (ZIP 209) menolak blok apa pun yang akan membuat saldo pool menjadi negatif. Proof di tingkat transaksi, penegakan di tingkat blockchain.
 
 ## Mengapa ini penting
 
 Turnstile memberikan tiga hal sekaligus kepada Zcash.
 
-Pertama, ini melakukan kompartementalisasi risiko. Bug kriptografis pada satu pool akan terisolasi di dalam pool tersebut, karena turnstile mencegah nilai palsu menyeberang ke pasokan yang lebih luas.
+Pertama, turnstile membatasi risiko pada bagian tertentu. Bug kriptografis di satu pool hanya berdampak pada pool tersebut, karena turnstile mencegah nilai palsu menyeberang ke pasokan yang lebih luas.
 
-Kedua, hal ini memungkinkan komunitas untuk memverifikasi pasokan secara retrospektif. Jika sebuah bug ditemukan di kemudian hari, catatan turnstile akan menunjukkan apakah ada nilai yang keluar dari sebuah pool lebih banyak daripada yang masuk ke dalamnya. Catatan yang bersih merupakan bukti kuat bahwa tidak ada pemalsuan yang dieksploitasi.
+Kedua, turnstile memungkinkan komunitas memverifikasi pasokan secara retrospektif. Jika bug ditemukan kemudian, catatan turnstile menunjukkan apakah nilai yang keluar dari suatu pool pernah lebih banyak daripada yang masuk. Catatan yang bersih merupakan bukti kuat bahwa pemalsuan tidak pernah dimanfaatkan.
 
-Ketiga, hal ini menjaga pembayaran di dalam pool tetap bersifat pribadi sambil melakukan semua ini. Setiap transaksi hanya memublikasikan aliran bersihnya masuk ke atau keluar dari suatu pool, yang untuk pembayaran di dalam satu pool hanyalah biaya. Transfer antarpool, seperti dari Orchard ke Ironwood, menunjukkan jumlah yang berpindah. Auditabilitas dan privasi dapat berdampingan, sebuah hal yang tidak biasa dan merupakan salah satu kekuatan tersembunyi dari Zcash.
+Ketiga, turnstile menjaga privasi pembayaran di dalam pool sambil melakukan semua hal ini. Setiap transaksi hanya memublikasikan arus bersihnya ke dalam atau ke luar suatu pool, yang untuk pembayaran di dalam satu pool hanya berupa biaya. Transfer antar-pool, seperti dari Orchard ke Ironwood, menunjukkan jumlah yang melintas. Kemampuan untuk diaudit dan privasi dapat berjalan berdampingan. Hal ini tidak biasa dan merupakan salah satu keunggulan Zcash yang tidak banyak diketahui.
 
-<br/>
+## Turnstile dalam praktik
 
-## Cara kerja turnstile
+Turnstile bukan hal baru, dan telah digunakan pada momen-momen penting dalam sejarah Zcash.
 
-Turnstile bukanlah hal baru, dan telah digunakan pada momen-momen penting dalam sejarah Zcash.
+Saat Zcash berpindah dari pool Sprout yang asli menuju pool Sapling yang lebih baru, turnstile menjaga proses transisi tersebut. Pool Sprout kemudian dibatasi agar tidak dapat menerima arus masuk baru, sehingga mendorong pengguna untuk bermigrasi sementara turnstile menjaga keakuratan pencatatannya. NU7, yang diaktifkan pada 6 November 2026, melangkah lebih jauh: ZEC yang masih berada di Sprout tidak dapat lagi dibelanjakan. Lihat [Sprout](/zcash-tech/sprout).
 
-Ketika Zcash berpindah dari Sprout pool yang asli menuju Sapling pool yang lebih baru, turnstile menjaga transisi tersebut. Sprout pool kemudian dibatasi sehingga tidak dapat menerima aliran masuk baru, yang mendorong pengguna untuk bermigrasi sementara turnstile menjaga akuntansi tetap jujur. Bertahun-tahun kemudian, fakta bahwa tidak ada nilai yang pernah keluar dari Sprout secara tidak semestinya menjadi bukti bahwa kriptografi awalnya tidak pernah berhasil dieksploitasi.
+Desain yang sama kini menjaga perpindahan dari Orchard ke Ironwood. Pada 2026, bug soundness ditemukan dan diperbaiki dalam sistem pembuktian Orchard. Tidak ada bukti bahwa bug tersebut pernah dimanfaatkan, tetapi karena aktivitas terlindungi bersifat privat, kepastian tidak mungkin diperoleh. Tindakan yang diambil adalah menutup pool Orchard yang lama untuk setoran baru dan memungkinkan semua orang memindahkan dana melalui turnstile ke Ironwood, pool baru yang menggunakan protokol yang telah diperbaiki. Dana yang tetap berada di Orchard masih dapat dibelanjakan, dan tidak ada tenggat untuk memindahkannya. Segala sesuatu yang melintasi turnstile akan dihitung, sehingga koin palsu hipotetis yang tertinggal tidak dapat ikut berpindah tanpa membuat hitungannya tidak cocok.
 
-Desain yang sama kini menjaga perpindahan dari Orchard ke Ironwood. Pada tahun 2026, sebuah bug soundness ditemukan dan diperbaiki dalam sistem pembuktian Orchard. Tidak ada bukti bahwa hal tersebut pernah dieksploitasi, namun karena aktivitas terlindungi bersifat privat, kepastian tidak mungkin didapatkan. Responsnya adalah dengan menutup pool Orchard yang lama dan meminta semua orang memigrasikan dana mereka melalui turnstile ke Ironwood, sebuah pool baru yang menggunakan protokol yang telah diperbaiki. Memaksa dana melewati turnstile berarti koin palsu hipotetis apa pun yang tertinggal tidak dapat mengikuti, dan setelah migrasi selesai, siapa pun dapat mengonfirmasi bahwa pasokan terlindungi adalah sound.
+## Penghentian pool satu arah
 
-<br/>
+Turnstile memungkinkan pool lama dihentikan dengan aman, hanya ke satu arah, tanpa pernah melanggar jaminan pasokan. Caranya adalah menutup pintu masuk sambil membiarkan pintu keluar tetap terbuka.
 
-## Depresiasi one-way pool
+Sprout adalah contoh yang paling jelas. Untuk menghentikannya, ZIP 211 menambahkan satu aturan konsensus: mulai dari ketinggian aktivasi, kolom vpub_old pada setiap JoinSplit harus bernilai nol. Karena vpub_old adalah satu-satunya cara nilai dapat masuk ke Sprout, memaksanya menjadi nol berarti tidak ada nilai baru yang dapat masuk lagi, sementara nilai tetap dapat mengalir keluar ke sisi transparan atau diteruskan ke Sapling. Pool tersebut menjadi pool satu arah. Pool itu hanya dapat dikuras, bukan diisi. Turnstile terus melakukan pencatatan, sehingga saldo dapat berkurang saat dana keluar, tetapi tidak dapat bertambah dan tidak pernah bisa menjadi negatif.
 
-Turnstile memungkinkan Anda untuk menghentikan penggunaan pool lama secara aman, hanya dalam satu arah, tanpa pernah merusak jaminan pasokan. Triknya adalah dengan menutup pintu masuk sementara membiarkan pintu keluar tetap terbuka.
+Migrasi dari Orchard ke Ironwood menggunakan gagasan yang sama. Pada peningkatan NU6.3 (blok 3,428,143, 28 Juli 2026), pool Orchard ditutup untuk arus masuk baru, dan dompet dapat mengirim dana Orchard melintasi turnstile ke pool Ironwood yang baru. Orchard menjadi pool satu arah yang hanya dapat dikosongkan. Karena setiap arus keluar merupakan lintasan turnstile yang harus dibuktikan, nilai palsu hipotetis yang tertinggal di Orchard tidak dapat diam-diam ikut keluar bersama dana yang sah. Nilai itu terjebak di dalam pool yang hanya dapat dikuras dan diawasi di pintunya. Seiring waktu, hal ini mengosongkan pool lama dan memungkinkan siapa pun memastikan bahwa nilai yang keluar tidak pernah lebih banyak daripada nilai yang benar-benar masuk.
 
-Sprout adalah contoh yang paling jelas. Untuk menghentikan penggunaannya, ZIP 211 menambahkan satu aturan konsensus: sejak tinggi aktivasi (activation height) miliknya, field vpub_old dari setiap JoinSplit harus bernilai nol. Karena vpub_old adalah satu-satunya cara nilai dapat masuk ke Sprout, memaksanya menjadi nol berarti tidak ada nilai baru yang dapat masuk lagi, sementara nilai masih dapat mengalir keluar ke sisi transparan atau berlanjut ke Sapling. Pool tersebut menjadi satu arah. Ia hanya dapat berkurang, tidak pernah bertambah. Turnstile terus menghitung sepanjang waktu, sehingga saldo dapat turun saat dana keluar tetapi tidak pernah bisa naik, dan tidak akan pernah menjadi negatif.
-
-Migrasi Orchard ke Ironwood menggunakan ide yang sama. Pada peningkatan NU6.3, pool Orchard ditutup untuk aliran masuk baru, dan dompet diarahkan untuk mengirim dana Orchard melalui turnstile ke dalam pool Ironwood yang baru. Orchard menjadi pool satu arah yang hanya bisa dikosongkan. Karena setiap pengeluaran adalah penyeberangan turnstile yang harus dibuktikan dengan proof, nilai palsu hipotetis apa pun yang tertinggal di Orchard tidak dapat mengikuti dana jujur keluar secara diam-diam. Nilai tersebut terjebak dalam pool yang hanya berkurang dan diawasi di pintu. Seiring waktu, hal ini mendorong pool lama menuju kekosongan dan memungkinkan siapa pun untuk mengonfirmasi bahwa nilai yang keluar tidak pernah lebih besar dari nilai yang masuk secara jujur.
-
-Inilah alasan mendalam mengapa turnstile sangat penting melampaui sekadar akuntansi sederhana. Ini adalah mekanisme yang memungkinkan Zcash untuk menghentikan penggunaan sebuah pool terlindungi, baik untuk mengurangi kompleksitas seperti pada Sprout, atau untuk pulih dari bug yang ditemukan seperti pada Orchard, sambil tetap menjaga jaminan publik, berkelanjutan, dan dapat dibuktikan mengenai pasokan.
-
-<br/>
+Inilah alasan yang lebih mendasar mengapa turnstile penting, di luar sekadar pencatatan. Turnstile adalah mekanisme yang memungkinkan Zcash menghentikan pool terlindungi, baik untuk mengurangi kompleksitas seperti pada Sprout maupun untuk memulihkan keadaan setelah bug ditemukan seperti pada Orchard, sambil mempertahankan jaminan pasokan yang berkelanjutan, publik, dan dapat dibuktikan.
 
 ## Kesalahpahaman umum
 
-- Turnstile tidak mengungkap siapa yang mengirim apa kepada siapa. Ia memang menunjukkan jumlah dari setiap transaksi yang memindahkan ZEC antar-pool
-- Ia tidak menangkap pemalsu berdasarkan nama. Ia membatasi jumlah yang dapat keluar dari sebuah pool, yang mana inilah yang melindungi pasokan
-- Ini bukanlah penemuan baru untuk Ironwood. Ia telah menjaga setiap transisi pool terlindungi utama dalam sejarah Zcash
-- Total pool publik tidak memperlemah privasi pembayaran di dalam pool. Memindahkan ZEC antar-pool menunjukkan jumlah yang dipindahkan, sehingga ZIP 318 meminta dompet untuk bermigrasi dalam jumlah standar dari waktu ke waktu
+- Turnstile tidak mengungkap siapa yang mengirim apa kepada siapa. Namun, turnstile menunjukkan jumlah setiap transaksi yang memindahkan ZEC antar-pool
+- Turnstile tidak mengidentifikasi pemalsu. Turnstile membatasi jumlah yang dapat keluar dari suatu pool, sehingga melindungi pasokan
+- Turnstile bukanlah temuan baru untuk Ironwood. Turnstile sudah menjaga penghentian Sprout sebelum Ironwood
+- Jumlah total pool yang bersifat publik tidak melemahkan privasi pembayaran di dalam pool. Perpindahan ZEC antar-pool menunjukkan jumlah yang dipindahkan, sehingga ZIP 318, sebuah draf, merekomendasikan agar dompet bermigrasi menggunakan jumlah standar seiring waktu
 
-<br/>
+## Sumber
 
-## Sumber Daya
-
-1. [ZIP 209: Melarang Saldo Pool Nilai Rantai di Luar Jangkauan](https://zips.z.cash/zip-0209) - aturan konsensus di balik turnstile
-2. [ZIP 211: Menonaktifkan Penambahan Nilai Baru ke Sprout Pool Nilai Rantai](https://zips.z.cash/zip-0211) - bagaimana Sprout pool ditutup untuk deposit baru
-3. [ZIP 258: NU6.3](https://zips.z.cash/zip-0258) - peningkatan yang memperkenalkan Ironwood pool dan mengarahkan nilai melalui turnstile
-4. [Penegakan Turnstile Terhadap Pemalsuan](https://electriccoin.co/blog/turnstile-enforcement-against-counterfeiting/) - penjelasan asli dari Electric Coin Company
-5. [Zcash Spesifikasi Protokol](https://zips.z.cash/protocol/protocol.pdf) - lihat bagian tentang saldo dan binding signature untuk detail lengkapnya
-6. [Pool Nilai, Zebra Buku](https://zebra.zfnd.org/dev/rfcs/0012-value-pools.html) - bagaimana sebuah node melacak saldo nilai setiap pool
-
-<br/>
+1. [ZIP 209: Melarang Saldo Pool Nilai Blockchain di Luar Rentang](https://zips.z.cash/zip-0209) - aturan konsensus yang mendasari turnstile
+2. [ZIP 211: Menonaktifkan Penambahan Nilai Baru ke Pool Nilai Blockchain Sprout](https://zips.z.cash/zip-0211) - cara pool Sprout ditutup untuk setoran baru
+3. [ZIP 258: NU6.3](https://zips.z.cash/zip-0258) - peningkatan yang memperkenalkan pool Ironwood dan mengarahkan nilai melintasi turnstile
+3. [ZIP 318: Migrasi dari Orchard ke Ironwood](https://zips.z.cash/zip-0318) - panduan draf bagi dompet untuk bermigrasi menggunakan jumlah standar
+4. [Penegakan Turnstile untuk Mencegah Pemalsuan](https://electriccoin.co/blog/turnstile-enforcement-against-counterfeiting/) - penjelasan awal dari Electric Coin Company
+5. [Zcash Spesifikasi Protokol](https://zips.z.cash/protocol/protocol.pdf) - lihat bagian tentang saldo dan tanda tangan pengikat untuk penjelasan lengkap
+6. [Pool Nilai, Buku Zebra](https://zebra.zfnd.org/dev/rfcs/0012-value-pools.html) - cara node melacak saldo nilai setiap pool
 
 ## Halaman terkait
 
-- [Pool terlindungi](https://zechub.wiki/using-zcash/shielded-pools) - bagaimana Zcash transaksi terlindungi menjaga detail tetap privat
-- [Halo](https://zechub.wiki/zcash-tech/halo) - sistem proof di balik Orchard pool
-- [Peningkatan Jaringan](https://zechub.wiki/start-here/network-upgrades) - bagaimana Zcash mengaktifkan perubahan seperti pool terlindungi baru
+- [Pool Terlindungi](/using-zcash/shielded-pools) - cara transaksi terlindungi Zcash menjaga detail tetap privat
+- [Halo](/zcash-tech/halo) - sistem proof di balik pool Orchard
+- [Ironwood](/zcash-tech/ironwood) - pool yang menggantikan Orchard
+- [Hal yang dapat dilihat penjelajah blok di Zcash](/zcash-tech/what-a-block-explorer-can-see) - tampilan pencatatan publik dari luar
+- [Peningkatan Jaringan](/start-here/network-upgrades) - cara Zcash mengaktifkan perubahan seperti pool terlindungi baru

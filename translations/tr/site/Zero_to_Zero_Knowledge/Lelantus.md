@@ -1,129 +1,63 @@
 # Zero to Zero Knowledge: Lelantus Protokolü
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Bugün **Lelantus**'a göz atıyoruz!
+Lelantus, 2019'da tanıtılan bir gizlilik protokolüdür. Zerocoin üzerine kuruludur ve Firo (eski adıyla Zcoin) tarafından özel zincir üstü işlemler için kullanılmıştır. Firo, Lelantus V1.0'ı daha sonra kullanımdan kaldırarak halefi Spark'a geçmiştir. Bu sayfada Lelantus'un temelindeki fikirler, Firo'ın onu neden değiştirdiği ve her ikisinin Zcash ile karşılaştırması açıklanmaktadır.
 
-2019'da yayımlanan bu protokol, Zerocoin üzerine inşa edilmiştir. Özel on-chain işlemleri mümkün kılmak için **Firo** para biriminde (eski adıyla Zcoin) kullanılır. Bazı yönleriyle Zcash'e benzer, ancak çoğu açıdan belirgin şekilde farklıdır.
+## Durum
 
-![Lelantus intro](/content-images/Fsk18DgXsAEc0Ob-a8cd9a85d1.webp)
+| Protokol | Firo'a göre durum |
+|---|---|
+| Lelantus V1.0 | Kullanımdan kaldırıldı. Artık yeni mint işlemleri yapılamıyor. 18 Ocak 2024'ten önce sahip olunan coin'ler için geri alma süresi, 20 Aralık 2025 civarında 1.223.500 numaralı blokta sona erdi. |
+| Spark | 18 Ocak 2024'ten beri ana ağda etkin. Bugün Firo'ın özel işlem protokolüdür. |
 
----
+Ayrıntılar ve tarihler Firo'ın duyurularında yer alıyor: [Spark etkin](https://firo.org/2024/01/18/spark-is-live.html) ve [Lelantus V1.0 geri alma süresi sona eriyor](https://firo.org/2025/11/28/lelantus-v1-closing.html).
 
-## Zcash ve Firo Protokol Temelleri
+## Kökeni
 
-- **Zcash** - **Zerocash** protokolü üzerine inşa edilmiştir  
-- **Firo (Zcoin)** - **Zerocoin** protokolü üzerine inşa edilmiştir
+Zcash ve Firo farklı temellerden yola çıktı. Zcash, **Zerocash** protokolü ve zk-SNARKs üzerine kuruludur. Firo ise **Zerocoin** üzerine kuruludur ve gizlilik protokolleri aşamalar hâlinde gelişmiştir:
 
-![Zerocash vs Zerocoin comparison](/content-images/Fsk2Fk7WcAA81ty-92158edf6b.webp)
+1. **Zerocoin**: Özgün tasarım; sağlamlığı daha sonra kırıldı.
+2. **Sigma**: Güvene dayalı kurulumu kaldırdı, ancak yalnızca sabit kupürlerde mint işlemi yapılmasına izin verdi.
+3. **Lelantus**: Sabit kupürleri kaldırdı.
+4. **Spark**: Lelantus'un halefidir; kendi adresleri ve modüler bir kanıt tasarımı vardır.
 
----
+## Sigma'nın sorunu
 
-## Firo Gizlilik Protokollerinin Evrimi
+Sigma kullanıcıları yalnızca sabit kupürlerde coin mint edebiliyordu. Bu, anonimlik kümesini kupürlere göre böldü ve her kümeyi küçülttü. Ayrıca mint işlemi ile daha sonraki geri alma işlemi arasındaki zamanlamanın analiz edilmesine ve harcama işleminden kalan bozuk paranın girdiye bağlanabildiği “bulaşmış para üstü” sorununa kapı araladı.
 
-Zcash'e benzer şekilde, Firo anonim ödemeleri gerçekleştirmek için shielded adresler kullanır.
+## Lelantus gizliliği nasıl iyileştirdi?
 
-**Zaman Çizelgesi:**
-- **Zerocoin** - Soundness bozuldu
-- **Sigma** - Sabit kupür sistemi
-- **Lelantus 1.0** - Doğru güvenlik ispatlarından yoksundu
+Lelantus, kullanıcıların istedikleri değerde coin'leri daha büyük tek bir kümeye mint etmesini sağlar. Bu da:
 
-![Protocol evolution](/content-images/Fsk2NdaWAAAKVgH-f84ae27c48.webp)
+- kupür başına anonimlik kümelerini ortadan kaldırır,
+- mint ve geri alma arasındaki zamanlama saldırılarını azaltır,
+- kısmi geri almalarda kalan tutarı koruyup gizli tuttuğu için bulaşmış para üstü sorununu ortadan kaldırır.
 
----
+## Temel fikirler
 
-## Sigma Protokolünün Sınırlamaları
+- **Coin kriptografik taahhütleri.** Coin kriptografik taahhüdü, coin'in seri numarasına ve değerine yönelik çift körlenmiş bir kriptografik taahhüttür. Zcash'daki note'a benzer bir işlev görür. Coin oluşturulduğunda deftere yayımlanır.
+- **Basecoin'den zerocoin'e.** Kullanıcılar şeffaf bir “basecoin” ile özel coin'ler arasında geçiş yapar. Zcash'te olduğu gibi, şeffaf işlemler açıkça tercih edilir.
+- **Çoklu seçenek arasından birini kanıtlama.** Bu kanıtlar, harcama yapan kişinin büyük bir kümedeki kriptografik taahhütlerden birinin kendisine ait olduğunu kanıtlamasını ve hangisi olduğunu açıklamadan bakiyeyi doğrulamak için gereken değerleri elde etmesini sağlar; ayrıca güvene dayalı kurulum gerektirmez. Bununla ilişkili bir teknik Monero'ın araştırmasında da yer alır (bkz. [CryptoNote](/zero-to-zero-knowledge/cryptonote)).
+- **Dandelion++.** Firo, bir işlemi yayımlayan düğümün IP adresini gizler. Sap aşamasında işlem rastgele bir eşe gönderilir; yayılma aşamasında ise normal dedikodu protokolüne geçer, böylece işlemin kaynağının izini sürmek zorlaşır.
 
-Zcoin/Firo'nun önceki sürümlerinde kullanılan Σ (Sigma) protokolünün önemli bir sınırlaması vardı: kullanıcılar yalnızca sabit kupürler mint edebiliyordu.
+## Spark: halefi
 
-Bu, daha küçük anonimlik kümeleri oluşturdu ve mint ile redeem işlemleri arasında zamanlama saldırılarına kapı araladı (ayrıca "tainted change" sorunu da vardı).
+Spark, göndereni, alıcıyı ve tutarı gizleyecek şekilde tasarlanmıştır. Firo'a göre Spark, tek bir karmaşık devre yerine her biri belirli bir özelliği kapsayan modüler bir sıfır bilgi kanıtları kümesi kullanır ve güvene dayalı kurulum gerektirmez. Spark'ın şeffaf Firo adreslerinden ayrı, kendine özgü bir adres biçimi vardır.
 
-![Sigma denominations](/content-images/Fsk2fxfWcAMUBDo-333a8f9df3.webp)
+Ağustos 2026'da Firo, çok girdili Spark harcamalarını etkileyen bir güvenlik açığını açıkladı ve bir azaltma önlemi yayımladı. Ayrıntılar ve yayımlandığı sırada hâlâ çözülmekte olan durumun takibi için [Firo'ın raporunu](https://firo.org/2026/08/13/spark-vulnerability-mitigated.html) okuyun.
 
----
+## Zcash ile karşılaştırması
 
-## Lelantus Gizliliği Nasıl Geliştiriyor
+| | Firo (Lelantus, artık Spark) | Zcash korumalı havuzları |
+|---|---|---|
+| Temel | Zerocoin kökenli | Zerocash kökenli |
+| Kanıt sistemi | Çoklu seçenek arasından birini kanıtlama ve diğer sıfır bilgi kanıtları; güvene dayalı kurulum yok | zk-SNARKs (Orchard, güvene dayalı kurulum gerektirmeyen Halo 2'yi kullanır) |
+| Gizleme kümesi | Büyük bir coin kümesi | Korumalı havuzdaki her note |
+| Şeffaf işlemler | İsteğe bağlı; açıkça tercih edilir | İsteğe bağlı; açıkça tercih edilir |
 
-**Lelantus**, mint işlemlerine tek ve daha büyük bir kümeden izin vererek sabit kupür sorununu çözer.
+## Daha fazla bilgi
 
-Temel avantajlar:
-- Sabit kupürlü anonimlik kümelerini ortadan kaldırır
-- burn/redeem arasındaki zamanlama saldırılarını azaltır
-- tainted change sorununu ortadan kaldırır
-
-**Sınırlama**: Küme boyutu şu anda **65.000 coin** ile sınırlıdır.
-
-![Lelantus advantages](/content-images/Fsk2wK3X0AA6MEe-06f29b3621.webp)
-
----
-
-## Coin Commitments
-
-Bir **coin commitment**, coin seri numarasını ve coin değerini kodlayan çift körlemeli bir commitment'tır.
-
-Bunlar, Zcash'teki **Notes** ile benzer işlev görür.
-
-Coin commitment, coin oluşturulduğunda (Mint veya Spend işlemleri yoluyla) yayımlanır ve ledger üzerinde saklanır.
-
-![Coin commitment diagram](/content-images/Fsk3AWNX0AIHya8-0ed01a73c1.webp)
-
----
-
-## Basecoin < - > Zerocoin Modeli
-
-Lelantus, klasik **basecoin < - > zerocoin** modelini kullanır.
-
-**Önemli özellik**: Artık kalan kısmı ve miktarları gizli tutarken kısmi redeem işlemleri mümkündür.
-
-Zcash'te olduğu gibi, transparent işlemler kullanıcı tarafından açıkça seçilmelidir.
-
-![Lelantus flow](/content-images/Fsk3HrjXgAMgqmX-4d727febf5.webp)
-
----
-
-## One-of-Many Proofs
-
-Lelantus, dengeyi kanıtlamak için gerekli giriş değerlerini, girişlerin kökenlerini açığa çıkarmadan - ve trusted setup gerektirmeden - çıkarmak için **One-of-Many Proofs** kullanır.
-
-Bu ispatlar ayrıca **Triptych**'te de kullanılır (CryptoNote başlığımızda bahsedilmişti).
-
-![One-of-Many Proofs](/content-images/Fsk3Z0nWIAAPD4k-b76f087018.webp)
-
----
-
-## Ağ Katmanı Gizliliği: Dandelion++
-
-Firo düğümleri, Zcash'in Magicbean'i ile aynı Network Magic'i kullanır.
-
-Monero gibi, Firo da işlemi yayınlayan kişinin IP adresini gizleyerek gizlilik eklemek için **Dandelion++** uyguladı.
-
-**Dandelion++ aşamaları:**
-- **Stem phase** - İşlem tüm eşlere değil, tek bir rastgele düğüme iletilir
-- **Fluff phase** - Rastgele başlatılır, ardından normal gossip moduna geçer
-
-Bu, ağ analizi yoluyla bir işlemin kaynağını izlemeyi çok daha zor hâle getirir.
-
-![Dandelion++ explanation](/content-images/Fsk4A8VWcAU84MR-538b054cab.webp)
-
----
-
-## Gelecek: Lelantus-Spark
-
-**Lelantus-Spark** (2023'ün ilerleyen dönemleri için planlandı), **ZIP-32 tarzı türetme** ve çeşitlendirilmiş adresler kullanarak isteğe bağlı iki görünürlük seviyesi sunar.
-
-Ayrıca şu özellikler için destek ekleyecektir:
-- Multisig
-- Kullanıcı Tanımlı Gizli Varlıklar
-
-Bu özellikler Zcash Shielded Assets ile paraleldir.
-
-![Lelantus-Spark announcement](/content-images/Fsk4jXeXsAACQ3h-b53294b16e.webp)
-
----
-
-**ZecHub (@ZecHub) tarafından hazırlanan orijinal gönderi dizisi**  
-https://x.com/ZecHub/status/1641902859800150017
-
----
-
-*Bu sayfa, ZecHub wiki'si için orijinal Zero to Zero Knowledge gönderi dizisinden derlenmiştir.*
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): Serinin tamamı
+- [Korumalı havuzlar](/using-zcash/shielded-pools): Zcash'ın havuzlarının işleyişi
+- [Firo teknolojisi](https://firo.org/about/tech/): Firo'ın protokollerine ilişkin kendi açıklaması

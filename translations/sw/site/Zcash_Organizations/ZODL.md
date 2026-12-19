@@ -52,16 +52,17 @@ ZODL ni pochi ya simu ya mkononi inayojihifadhi yenyewe, iliyoundwa kwa ajili ya
 
 **Vipengele Muhimu:**
 
-- **Faragha kwa Chaguo-msingi:** Miamala yote hutumia mabwawa ya faragha [shielded pools] ya Zcash, yakificha mtumaji, mpokeaji na kiasi cha muamala kwa kutumia kriptografia ya maarifa sifuri
-- **Kuweka Faragha kwa Mguso Mmoja:** Badilisha ZEC ya uwazi [transparent] kuwa fedha za faragha kwa mguso mmoja
+- **Faragha kwa Chaguo-msingi:** Miamala yote hutumia mabwawa ya faragha Zcash, yakificha mtumaji, mpokeaji na kiasi cha muamala kwa kutumia kriptografia ya maarifa sifuri
+- **Kuweka Faragha kwa Mguso Mmoja:** Badilisha ZEC ya uwazi kuwa fedha za faragha kwa mguso mmoja
 - **CrossPay:** Tuma ZEC ya faragha huku wapokeaji wakipokea mali wanazopendelea (BTC, stablecoins, n.k.)
-- **Kubadilisha kwa Faragha:** Huduma za kubadilisha zilizojengewa ndani zinazoendeshwa na NEAR Intents, zikiepuka masoko ya kubadilishana sarafu [exchanges] yaliyo katikati
+- **Kubadilisha kwa Faragha:** Huduma za kubadilisha zilizojengewa ndani zinazoendeshwa na NEAR Intents, zikiepuka masoko ya kubadilishana sarafu yaliyo katikati
 - **Ujumuishaji wa Keystone:** Usaidizi wa hardware wallet kwa hifadhi baridi ya ZEC ya faragha kupitia utiaji sahihi wa muamala uliotenganishwa na mtandao
 - **Malipo ya Flexa:** Tumia ZEC kwa wauzaji wakubwa wakiwemo GameStop, Chipotle, Sheetz, na Barnes & Noble
 - **Ujumuishaji wa Coinbase:** Nunua ZEC moja kwa moja ndani ya pochi bila kujisajili kando katika soko la kubadilishana sarafu
-- **Utumaji Ujumbe Uliosimbwa Fiche:** Faragha ya kiwango cha Zcash kwa jumbe [memos] za faragha pamoja na miamala au bila kutegemea miamala
-- **Anwani Zilizounganishwa:** Usimamizi wa anwani uliorahisishwa katika mabwawa ya Uwazi, Sapling, na Orchard
+- **Utumaji Ujumbe Uliosimbwa Fiche:** Faragha ya kiwango cha Zcash kwa jumbe za faragha pamoja na miamala au bila kutegemea miamala
+- **Anwani Zilizounganishwa:** Usimamizi wa anwani uliorahisishwa katika mabwawa ya uwazi, Sapling, na Orchard
 - **Usaidizi wa Tor:** Faragha iliyoimarishwa ya kiwango cha mtandao kwa utangazaji wa miamala
+- **Muunganisho wa Faragha (OHTTP):** Tangu Android 3.20.0, maombi ya seva ya pochi hupitishwa kupitia relay ya [Oblivious HTTP](/zcash-tech/oblivious-http) kwa chaguo-msingi, kwa hivyo seva za ZODL hazioni anwani yako ya IP
 
 **Ahadi za Faragha:**
 - Hakuna ufuatiliaji wa shughuli za pochi, historia ya miamala, au tabia za watumiaji

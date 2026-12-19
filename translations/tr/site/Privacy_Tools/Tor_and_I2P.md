@@ -1,103 +1,125 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Tor_and_I2P.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 
-# Gizlilik Neden Önemlidir
 
-## Kısaca
+# Tor ve I2P
 
-- **Tor** trafiğinizi üç aktarıcı üzerinden yönlendirir ve hem normal web hem de onion hizmetleri için çalışır — bugün cüzdan bağlantılarını ve gezinmeyi anonimleştirmek için pratik varsayılandır
-- **I2P**, kendi dahili hizmetleri için tasarlanmış, tamamen şifrelenmiş eşler arası bir örtü ağdır; **mevcut hiçbir Zcash düğüm I2P'yi yerel olarak desteklemez**
-- **Mobilde:** Bir Zcash cüzdanı, Orbot ("Tor Etkin Uygulamalar") ile birkaç dokunuşta Tor üzerinden yönlendirin
-- **Şu anda bir Zcash düğümünü Tor üzerinden çalıştırmak mümkün değildir:** `zcashd` 18 Temmuz 2026'da destek sonuna ulaştı ve Zebra'ın Tor özelliği hâlâ ana kaynakta devre dışı
-- Tor *nerede olduğunuzu* gizler, *zincir üzerinde ne yaptığınızı* değil — şeffaf işlemler herkese açık kalır
+Tor ve I2P, trafiğinizin nereden geldiğini gizleyen iki ağdır. Bu sayfada aralarındaki farkları, bir Zcash cüzdanını Tor üzerinden yönlendirmeyi ve Zcash düğümleri için bugün nelerin mümkün olmadığını açıklıyoruz.
 
-Dijital çağda, [gizliliğinizi](https://www.privacyguides.org/en/) korumak giderek daha hayati hale geldi. Bazıları gizliliği kaybedilmiş bir dava olarak görebilir, ancak öyle değildir. Gizliliğiniz risk altındadır ve endişe konusu olmalıdır. Gizlilik, güç ile ilişkili olduğu için önemli bir değere sahiptir ve bu gücün sorumlu bir şekilde kullanılmasını sağlamak kritik önemdedir.
+> **Kısa yanıt.** Bir cüzdan bağlantısını veya gezinme etkinliğini anonimleştirmek için pratik seçenek Tor'dır. Mevcut hiçbir Zcash düğümü I2P'yi desteklemez. Bir düğümü Tor üzerinden çalıştırmak şu anda desteklenmiyor: zcashd 18 Temmuz 2026'da destek süresinin sonuna ulaştı ve Zebra'ın Tor özelliği hâlâ ana kod tabanında devre dışı. Tor *nerede olduğunuzu* gizler, *zincir üstünde ne yaptığınızı* değil; bu nedenle şeffaf işlemler herkese açık kalır.
 
-## Tor ve I2P Teknolojileri
+## Tor ve I2P karşılaştırması
+
+| | Tor | I2P |
+| --- | --- | --- |
+| Nedir? | Trafiğinizi üç aktarıcı üzerinden yönlendiren bir ağ | Tamamen şifrelenmiş eşler arası bir bindirme ağı |
+| Normal web'e erişir mi? | Evet, ayrıca onion hizmetlerine de | Hayır, I2P içindeki hizmetler (e-posta, sohbet, torrentler) için tasarlanmıştır |
+| Zcash desteği | Cüzdanlar bu ağ üzerinden bağlanabilir; aşağıya bakın | Mevcut hiçbir Zcash düğümü desteklemez |
+| En uygun kullanım | Cüzdan bağlantılarını ve gezinme etkinliğini anonimleştirmek | Adresinizi açığa çıkarmadan sitelere ve hizmetlere erişmek |
+
+Ayrıntılı bir karşılaştırma için [I2P projesinin Tor](https://geti2p.net/en/comparison/tor) ile karşılaştırmasına ve [Privacy Guides'ın Tor](https://www.privacyguides.org/en/tor/) sayfasına bakın.
 
 ## Tor
 
-[Tor](https://www.privacyguides.org/en/tor/?h=tor), uygulamalar için bağlantılar kurmak üzere Tor ağını kullanan bir proxy aracıdır. Tor, trafiği Tor üzerinden yönlendirerek bunu gerçekleştirir ve böylece bu uygulamalar için [gizliliği ve anonimliğini](https://www.torproject.org/) artırır.
+[Tor](https://www.torproject.org/) bir vekil ağdır. Uygulamalar bu ağ üzerinden bağlanır ve trafik, kullanıcının IP adresini iletişim kurdukları site ve sunuculardan gizleyen Tor ağı üzerinden yönlendirilir.
 
-## I2P Ağı
+### Orbot ile bir mobil cüzdanı Tor üzerinden yönlendirme
 
-[I2P](https://geti2p.net/en/about/intro) ağı, yani Invisible Internet Project, tamamen şifrelenmiş eşler arası bir örtü ağıdır. Mesajların içeriğinin, kaynağının ve hedefinin gözlemcilerden gizlenmesini sağlar. Başka bir deyişle, hiç kimse trafiğin kaynağını veya hedefini ya da iletilen mesajların gerçek içeriğini göremez. I2P'de kullanılan şifreleme, kullanıcıları için yüksek düzeyde gizlilik ve anonimlik sağlar.
+Orbot, cihazınızdaki tüm uygulamaların trafiğini Tor ağı üzerinden yönlendiren, akıllı telefonlar için tasarlanmış ücretsiz bir sanal özel ağdır (VPN).
 
-### I2P Kurulumu
+Bir Zcash cüzdanını Tor üzerinden yönlendirmek için bu talimatları izleyin. Bu kılavuzun önceki sürümlerinde kullanılan YWallet artık bakımı yapılmadığını ve Ironwood sonrasında ağı takip etmeyeceğini unutmayın; bu nedenle [Wallets](/using-zcash/wallets) sayfasından bakımı yapılan bir cüzdan seçin.
 
-İki uygulaması vardır. Orijinal [Java I2P](https://geti2p.net/en/download), Windows, macOS, Linux ve Android üzerinde çalışır. C++ ile yazılmış olan [i2pd](https://i2pd.website/), daha hafiftir ve sunucularda ya da düşük güçlü makinelerde genellikle tercih edilen seçenektir.
+<PointList>
 
-Çalışmaya başladığında, I2P `127.0.0.1:7657` üzerinde yerel bir konsol ve `127.0.0.1:4444` (HTTP) ile `127.0.0.1:4447` (SOCKS) üzerinde proxy'ler sunar. İlk başlatmada bunun birkaç dakika sürmesini bekleyin: I2P'nin herhangi bir şey çalışmadan önce ağ üzerinden tüneller oluşturması gerekir ve çevrimiçi kaldığı süre uzadıkça daha hızlı hale gelir.
+<PointItem n="1" title="Install Orbot">
 
-### I2P'yi Zcash ile Kullanmak
+Uygulama mağazasından *Orbot* uygulamasını indirip yükleyin.
 
-Şunu bilin ki **mevcut hiçbir Zcash düğümü yerel olarak I2P konuşmaz.** Zebra'da I2P desteği yoktur ve zcashd'de de yoktu. Bir Zcash düğümünü I2P üzerinden çalıştırdığını iddia eden bir rehber görürseniz, bu yazılımın yapmadığı bir şeyi anlatıyordur.
+</PointItem>
 
-I2P'nin burada gerçekten faydalı olduğu alan, cüzdanın etrafındaki her şeydir: bir siteye, foruma veya hizmete adresinizi açığa çıkarmadan erişmek. Cüzdan bağlantısının kendisini anonimleştirmek için bugün pratik seçenek Tor'dur ve aşağıdaki bölümlerde bu anlatılmaktadır.
+<PointItem n="2" title="Open Tor Enabled Apps">
 
-## Tor ve I2P ortak özellikler paylaşır, ancak önemli farkları da vardır. 
+Yükleme tamamlandıktan sonra bir karşılama mesajı görünür. *Orbot* ana sayfasına ilerleyin ve *'Tor Enabled Apps'* seçeneğine tıklayın.
 
-Tor ve I2P'nin her ikisi de merkeziyetsiz ve anonim eşler arası ağlardır, ancak I2P Tor'a kıyasla daha yüksek güvenlik seviyeleri sunar. Bununla birlikte, I2P öncelikle kendi ağı içinde e-posta, sohbet ve torrent gibi hizmetlere erişmek için tasarlanmıştır ve normal internete erişmek için kullanılamaz. Öte yandan Tor, kullanıcıların I2P gibi deep web'e erişmesine olanak tanır, ancak aynı zamanda surface web üzerindeki web sitelerine erişmek için normal bir tarayıcı olarak da işlev görür.
+</PointItem>
 
-*Not: Tor ve I2P'nin benzerlikleri ve farklılıkları hakkında daha fazla bilgi için [burayı](https://geti2p.net/en/comparison/tor) ziyaret edin*
+<PointItem n="3" title="Select your wallet">
 
-## Orbot ile mobil bir cüzdanı Tor üzerinden yönlendirme
+Ekranda Tor uyumlu uygulamaların listelendiği bir sayfa açılır. Listeden Zcash cüzdanınızı bulun ve seçili olduğundan emin olun.
 
-Orbot, akıllı telefonlar için tasarlanmış, cihazınızdaki tüm uygulamalardan gelen trafiği Tor ağı üzerinden yönlendiren ücretsiz bir sanal özel ağdır (VPN).
+</PointItem>
 
-Bir Zcash cüzdanını Tor üzerinden yönlendirmek için şu talimatları izleyin. Bu rehberin önceki sürümlerinde kullanılan YWallet artık bakım almıyor ve Ironwood sonrasında ağı takip etmeyecek, bu yüzden [Wallets](/using-zcash/wallets) sayfasından bakım alan bir cüzdan seçin.
+<PointItem n="4" title="Approve the VPN request">
 
-1.  Uygulama mağazasından *Orbot*'u indirin ve kurun.
+VPN kurmak için bir bağlantı isteği görünür. Bu istek, *Orbot* uygulamasının ağ trafiğini izlemesine olanak tanır. Bu izin verildikten sonra *Orbot* başlatılır.
 
-2.  Kurulumdan sonra bir karşılama mesajı görünecektir. *Orbot* ana sayfasına gidin ve *'Tor Enabled Apps'.* seçeneğine tıklayın.
+</PointItem>
 
-3. Ekranda Tor ile uyumlu uygulamaları gösteren bir sayfa açılacaktır. Listede Zcash cüzdanınızı bulun ve seçili olduğundan emin olun.
+<PointItem n="5" title="Check the connection">
 
-4. Bir VPN kurmak için bir bağlantı isteği görünecektir; bu, *Orbot*'un ağ trafiğini izlemesine olanak tanıyacaktır. Bu izin onaylandıktan sonra *Orbot* başlatılacaktır. 
+Tor uygulamasının çalıştığını doğrulamak için görev çubuğunu veya Orbot ana sayfasını kontrol edin. 'Tor ağına bağlandı' mesajını gördüğünüzde bağlantı kurulmuş demektir.
 
-5. Tor uygulamasının çalıştığını doğrulamak için görev çubuğunu veya Orbot ana sayfasını kontrol edin; 'Tor ağına bağlandı' ifadesini gördüğünüzde bu doğrulanır.
+</PointItem>
 
-*Not: Tor mobil ağınız tarafından engelleniyorsa, bağlanmak için alternatif bir yol olarak bir Bridge Server kullanabilirsiniz.*
+</PointList>
 
+*Not: Tor mobil ağınız tarafından engelleniyorsa, bağlanmak için alternatif olarak bir Köprü Sunucusu kullanabilirsiniz.*
 
-## PC veya masaüstünde Tor kurulumu
+### Tor uygulamasını bilgisayara yükleme
 
-* Tor Browser resmi web sitesinden indirilebilir, bağlantıya [buradan](https://download.torproject.org/) erişebilirsiniz.
+* Tor tarayıcısı resmî web sitesinden indirilebilir; bağlantıya [buradan](https://download.torproject.org/) erişebilirsiniz.
 
- Tor kurmanın en uygun yolu Tor Browser Bundle üzerinden yapmaktır. Başsız kurulumları tercih ediyorsanız, Tor daemon'unu ayrı olarak kurmayı seçebilirsiniz. 
+ Tor yüklemenin en kolay yolu Tor Browser Bundle kullanmaktır. Başsız kurulumları tercih ediyorsanız Tor arka plan hizmetini ayrıca yükleyebilirsiniz.
 
-*Not: Varsayılan olarak, Tor Browser paketi tcp/9150 üzerinde bir SOCKS dinleyicisi sunar ve Tor daemon tcp/9050 üzerinde SOCKS dinleyicisini sunar.*
+*Not: Varsayılan olarak Tor Browser Bundle, tcp/9150 bağlantı noktasında bir SOCKS dinleyicisi sunar; Tor arka plan hizmeti ise tcp/9050 bağlantı noktasında SOCKS dinleyicisi sunar.*
 
-* Tor Project tarafından sağlanan, işletim sisteminize özel kurulum [talimatlarına](https://support.torproject.org/little-t-tor/getting-started/installing/) bakın.
+* İşletim sisteminize özel yükleme [talimatları](https://support.torproject.org/little-t-tor/getting-started/installing/) için Tor Project'in sağladığı bilgilere bakın.
 
-## Bir düğümü Tor üzerinden çalıştırmak
+## I2P
 
-En çok değişen kısım burasıdır ve dürüst cevap, bunun şu anda eskisine göre daha zor olduğudur.
+[Invisible Internet Project](https://geti2p.net/en/about/intro), mesajların içeriğini, kaynağını ve hedefini gözlemcilerden gizler.
 
-**zcashd artık yok.** Destek süresinin sonuna ulaştı ve 18 Temmuz 2026'da 3,417,100. blokta durdu. Yeniden başlamayacak, indirme sayfası 404 döndürüyor ve apt deposu artık sunulmuyor. Size `zcashd -proxy=127.0.0.1:9050` çalıştırmanızı söyleyen herhangi bir talimat artık hiçbir şey için geçerli değildir.
+### I2P'yi yükleme
 
-**Zebra da bunu henüz yapamıyor.** Zebra bakım alan düğümdür ve ağ crate'i Tor için yalıtılmış bağlantı kodu içerir, ancak özellik `zebra-network/Cargo.toml` içinde yorum satırına alınmıştır:
+İki uygulama vardır. Özgün [Java I2P](https://geti2p.net/en/download), Windows, macOS, Linux ve Android üzerinde çalışır. C++ ile yazılmış [i2pd](https://i2pd.website/) daha hafiftir ve sunucularda ya da düşük güçlü makinelerde genellikle tercih edilir.
+
+Çalışmaya başladıktan sonra I2P, `127.0.0.1:7657` adresinde yerel bir konsol; `127.0.0.1:4444` (HTTP) ve `127.0.0.1:4447` (SOCKS) adreslerinde ise vekil sunucular sunar. İlk başlatmada birkaç dakika beklemeniz gerekebilir: I2P'nin herhangi bir şey çalışmadan önce ağ üzerinden tüneller kurması gerekir. Çevrimiçi kaldığı süre uzadıkça daha hızlı çalışır.
+
+### I2P ve Zcash
+
+Şunu unutmayın: **Mevcut hiçbir Zcash düğümü I2P'yi yerel olarak desteklemez.** Zebra I2P desteğine sahip değildir; zcashd da sahip değildi. Bir Zcash düğümünü I2P üzerinden çalıştırmayı öneren bir kılavuz görürseniz, yazılımın yapamadığı bir şeyi anlattığını bilin.
+
+I2P'nin burada gerçekten işe yaradığı alan, cüzdanla ilgili diğer her şeydir: Adresinizi açığa çıkarmadan bir siteye, foruma veya hizmete erişmek. Cüzdan bağlantısının kendisini anonimleştirmek için bugün pratik seçenek Tor'dır; aşağıdaki bölümlerde bu seçenek ele alınmaktadır.
+
+## Tor üzerinden düğüm çalıştırma
+
+En çok değişen bölüm burası; dürüst yanıt şu ki, bunu yapmak artık eskisinden daha zor.
+
+**zcashd artık yok.** Destek süresi sona erdi ve 18 Temmuz 2026'da 3.417.100 numaralı blokta durdu. Yeniden başlatılmayacak, indirme sayfası 404 hatası veriyor ve apt deposu artık sunulmuyor. `zcashd -proxy=127.0.0.1:9050` çalıştırmanızı söyleyen talimatlar artık hiçbir şeye uygulanmıyor.
+
+**Zebra da bunu henüz yapamıyor.** Bakımı yapılan düğüm yazılımı Zebra'dır ve ağ paketi Tor için yalıtılmış bağlantı kodu içerse de bu özellik `zebra-network/Cargo.toml` içinde yorum satırı olarak devre dışı bırakılmıştır:
 
 ```
 # tor = ["arti-client", "tor-rtcompat"]
 ```
 
-Crate dokümantasyonu da aynı şeyi açıkça söylüyor: *"`arti-client` bağımlılığı olan `x25519-dalek v1.2.0` güncellenene kadar Tor bağlantıları şu anda devre dışı bırakılmıştır."* `connect_isolated_tor` fonksiyonu da bununla birlikte yorum satırına alınmıştır. Dolayısıyla bugün bir Zcash düğümünü Tor üzerinden çalıştırmanın desteklenen bir yolu yoktur.
+Paket belgelerinde de aynı şey açıkça belirtiliyor: “Tor bağlantıları, `arti-client`'ın bağımlılığı olan `x25519-dalek v1.2.0` güncellenene kadar devre dışıdır.” `connect_isolated_tor` işlevi de aynı şekilde yorum satırı olarak devre dışı bırakılmıştır. Dolayısıyla bugün bir Zcash düğümünü Tor üzerinden çalıştırmanın desteklenen bir yolu yoktur.
 
-Şu anda düğüm düzeyinde anonimlik gerekiyorsa, işe yarayan yaklaşım düğümün kendisini yapılandırmak yerine tüm makineyi işletim sistemi düzeyinde Tor veya bir VPN arkasına koymaktır. Bu, oluşturulmamış düğüm özelliklerine dayanmak zorunda kalmadan ağ konumunuzu korur.
+Şu anda düğüm düzeyinde anonimlik gerekiyorsa, uygulanabilir yöntem düğümün kendisini yapılandırmak yerine tüm makineyi işletim sistemi düzeyinde Tor veya bir VPN arkasına almaktır. Bu yöntem, oluşturulmamış düğüm özelliklerine bel bağlamadan ağ konumunuzu korur.
 
-### Bugün hâlâ yapabilecekleriniz
+## Bugün hâlâ yapabilecekleriniz
 
-- **Mobilde cüzdanınızı Tor üzerinden yönlendirin**; yukarıda açıklandığı gibi Orbot ile. Bu, çoğu insan için pratik seçenektir ve cüzdanınızın konuştuğu lightwalletd sunucusundan IP adresinizi gizler
-- **Tor Browser kullanın**; block explorer'lar, forumlar ve adresinizle ilişkilendirilmek istemeyeceğiniz diğer her şey için
-- **Tor'un neyi gizlemediğini unutmayın.** Ağ konumunuzu anonimleştirir, zincir üstü etkinliğinizi değil. Şeffaf bir adresten gönderim yapmak hâlâ herkese açıktır ve korumalı havuzlar arasında geçen değer hâlâ miktarı yayımlar. Görünür kalanlar için [Shielded Pools](/using-zcash/shielded-pools) sayfasına bakın
+- **Yukarıda açıklandığı gibi, mobil cihazınızda Orbot ile cüzdanınızı Tor üzerinden yönlendirin.** Bu, çoğu kişi için pratik seçenektir ve IP adresinizi cüzdanınızın bağlandığı lightwalletd sunucusundan gizler
+- **Tor Browser kullanın.** Blok gezginleri, forumlar ve adresinizle ilişkilendirilmesini istemediğiniz diğer her şey için
+- **Tor'ın neleri gizlemediğini unutmayın.** Ağ konumunuzu anonimleştirir, zincir üstündeki etkinliğinizi değil. Şeffaf bir adresten gönderim yapmak herkese açık kalır; korumalı havuzlar arasında aktarılan değer de tutarı açığa çıkarır. Görünür kalanlar için [Shielded Pools](/using-zcash/shielded-pools) sayfasına bakın
 
 ## İlgili sayfalar
 
-- [VPN ve DVPN](VPN_and_DVPN.md) — VPN alternatifleri ve karşılaştırmaları
-- [Web Tarayıcıları](Web_Browsers.md) — günlük gizlilik için tarayıcı güçlendirmesi
-- [Güvenli Mesajlaşma Uygulamaları](Secure_Messengers.md) — özel iletişim araçları
-- [Bir Blok Gezgini Neleri Görebilir](../Zcash_Tech/What_a_Block_Explorer_Can_See.md) — düğüm düzeyindeki gizliliğinizin koruduğu ve korumadığı şeyler
-- [Korumalı Havuzlar](/using-zcash/shielded-pools) — ağ katmanı anonimliğiyle bile zincir üzerinde görünür kalanlar
+- [VPN ve DVPN](/privacy-tools/vpn-and-dvpn): VPN alternatifleri ve karşılaştırmaları
+- [Web Tarayıcıları](/privacy-tools/web-browsers): günlük gizlilik için tarayıcıları güçlendirme
+- [Arti](/privacy-tools/arti-tor): Tor Project'in Rust istemcisi
+- [Güvenli Mesajlaşma Uygulamaları](/privacy-tools/secure-messengers): özel iletişim araçları
+- [Bir Blok Gezgini Neleri Görebilir?](/zcash-tech/what-a-block-explorer-can-see): ağ düzeyindeki gizliliğin neleri koruduğu ve neleri korumadığı
+- [Shielded Pools](/using-zcash/shielded-pools): ağ katmanında anonimlik olsa bile zincir üstünde görünür kalanlar

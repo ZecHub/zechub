@@ -1,137 +1,321 @@
-# Ale si Zcash wɔa ɖoɖo le
+# Aleke Zcash ƒe ɖoɖo le
 
-## TL;DR
+## Nya veviwo
 
-- Ƒomevi ɖeka menye wɔ Zcash o, ke boŋ hame siwo nye ɖe ɖe le wɔe, eye wòwɔ ɖe sia ɖe ƒe akpa wɔn
-- Eƒe ŋutinya ƒe akpa gã me la, hame eve kplɔ ŋgɔ le mɔ̃ ƒe ɖoɖo me: Electric Coin Company kple Zcash Foundation
-- Le 2026 ƒe dzove me la, Electric Coin Company ƒe ƒuƒo blibo la dze ɖe edzi le dziɖuɖu [governance] ƒe kpekpeɖeŋu ta, eye nutome la woɖo ɖe ƒuƒo siwo le ɖe ɖe me
-- Egbe la, ƒuƒoawo vovovo wɔn protocol, ɣaɣla dzesi ŋɔŋlɔ [node] ƒe software, gakotoku [wallet], nunyala ƒe dɔ, nu ƒe dziyiyi [scaling], kple ga ƒe nana
-- Hame aɖeke mekpɔa Zcash ɖekaɖeka o, network la nye open source eye zãzã faa [permissionless], eye wòyi edzi wɔa dɔ nyuie le trɔtrɔ siawo katã me
+- Zcash menye dɔwɔƒe ɖeka koe wɔe o; dɔwɔƒe geɖe siwo le wo ɖokui si wɔe, eye dɔwɔƒe siawo dometɔ ɖe sia ɖe wɔa dɔa ƒe akpa vovovowo
+- Le eƒe ŋkekewo ƒe akpa gã aɖe me la, dɔwɔƒe eve siwo nye Electric Coin Company kple Zcash Foundation ɖo ŋgɔ le eƒe ŋgɔyiyi me
+- Le 2026 ƒe Dzove ɖeka me la, Electric Coin Company ƒe dɔwɔla bliboawo ɖe asi le woƒe dɔ ŋu le dziɖuɖu ƒe nya vevi aɖe ta, eye ecosystem la ɖo ɖoɖo yeye me, si me dɔwɔla siwo le wo ɖokui si sɔ gbɔ
+- Egbea la, dɔwɔha vovovowo wɔa dɔ le protocol la, software si wònɔna ɣaɣla dzesi ŋɔŋlɔ [node] la, gakotokuwo, nyatakakawo, nu ƒe dziyiyi [scaling] kple ga ƒe kpekpeɖeŋu ŋu
+- Dɔwɔƒe ɖeka pɛ menye Zcash ƒe dziɖula o; network la le open source me, eye zãzã faa [permissionless] wònye, eye wòyi edzi wɔa dɔ nyuie le trɔtrɔ ɖe sia ɖe me
 
-<br/>
+## Ame kae nye esia na
 
-## Ame kae wònye na
+- Ame yeye siwo di be yewoase ame kae wɔa dɔ kple ɖoa eŋu le Zcash ŋu
+- Ame sia ame si ŋu dɔwɔƒe ŋkɔ geɖe le ecosystem la me ɖea fu
+- Dɔwɔla siwo le susu me be yewɔ dɔ kple ame aɖe alo ɖo nya aɖe ɖa
 
-- Ame yeye siwo di be yewoase ame siwo wɔa eye wɔnɔa Zcash dzi gɔme
-- Ame sia ame si tɔtɔe le hame ƒe ŋkɔ geɖe siwo le nutome la me ta
-- Ame siwo do kpɔ ɖe dɔwɔwɔ ŋu alo le afɔfɔ ɖe afia aɖe ŋu be woawɔ dɔ kplii alo woaɖo ɖoɖo aɖe ɖa
+## Nu ka ta esia vevi
 
-<br/>
+Ne wòse ɖoɖo la gɔme la, nu bubuwo katã sesẽ o. Eƒoa nu fia wò ame kae ɖoa kɔda si wòle zãm la ŋu, ame kae wòle be nàbia ga ƒe kpekpeɖeŋu tso gbɔ, kple ame kae wɔa dɔ le network la ƒe akpa si wòle vevie na wò la ŋu. Eƒoa nu fia hã Zcash ƒe ŋusẽ ɣaɣla aɖe: esi dɔa le ha siwo le wo ɖokui si dome la, ame ɖeka pɛ mate ŋu asu eƒe dzi ɖe dɔa ŋu alo ahe dɔa adze o.
 
-## Nu ka ta esia le vevie
+Afi sia nye map. Dɔwɔƒe ɖe sia ɖe si ŋu axa blibo le wiki sia me la, àkpɔ eŋu nya kpuie kple kadodo si dzi nàte ŋu azɔ ale nàxle nu bubuwo, ke menye nu si ŋlɔ ɖe axa la dzi la gɔmeɖeɖe yeye o.
 
-Ɖoɖo la ƒe gɔmesese wɔa nu bubuawo katã bɔbɔe. Efia wò ame si wɔnɔa code si wòtsɔa wɔ dɔ dzi, ame si nàte ŋu ayi gbɔ be nàbia ga ƒe kpekpeɖeŋu [grant], kple ame si wɔ akpa si le network la me si nèle dzidzɔe ŋu. Eɖea Zcash ƒe ŋusẽ si menoa tsi o aɖe hia: elabena wo ma dɔ la ɖe ƒuƒo siwo le ɖe ɖe dome, dɔƒe ɖeka si ŋu nu katã dze mɔ o ate ŋu akpɔ project la ɖeka alo akpɔe ɖe te.
+## Aleke wòwɔna tsã
 
-Axa sia nye anyigbatata. Na hame sia hame si katã exɔ axa blibo le wiki sia dzi la, àkpɔ dzesi kpui aɖe kple link be nàxlẽ nu geɖe, le nu si woŋlɔ xoxo le afi ma ƒe gbugbɔɖi ƒe nɔnɔ teƒe.
+Le Zcash ƒe ŋkekewo ƒe akpa gã aɖe me la, dɔwɔƒe eve ɖo ŋgɔ.
 
-<br/>
+Electric Coin Company dze Zcash ɖa le 2016 me, eye wòwɔa dɔ na dɔwɔla gã geɖe siwo wɔa dɔ le eƒe xexlẽme. Bootstrap, si nye nonprofit ƒe dziɖuɖuha si wòwɔ be wòakpe ɖe Zcash ŋu, le eŋu kpɔm. Zcash Foundation wɔa dɔ kple e, eye wònye nonprofit si le eɖokui si, si ŋu dɔde asi le protocol la ŋu kple ɣaɣla dzesi ŋɔŋlɔ ɖeka si wònɔ wɔm. Dɔwɔƒe eveawo katã xɔa woƒe gaɖoɖo gã aɖe tso gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa si ɖo ɖe ŋgɔ be woatsɔ awɔ dɔa me.
 
-## Ale si wònɔna tsã
-
-Le Zcash ƒe ŋutinya ƒe akpa gã me la, hame eve kplɔ mɔ la ŋgɔ.
-
-Electric Coin Company wɔ Zcash le 2016 me eye wòɖo core development ƒe ƒuƒo la ƒe amewo geɖe dɔ. Bootstrap, nonprofit ƒe board si wowɔ be wòakpe ɖe Zcash ŋu, kpɔe dzi. Zcash Foundation wɔ dɔ kplii abe nonprofit si le ɖe eɖokui ŋu ene, eye wòtsɔ eɖokui de protocol la ƒe dzikpɔkpɔ kple ɣaɣla dzesi ŋɔŋlɔ si le ɖe eɖokui ŋu ƒe tutu me. Woɖea ga na wo evea zi geɖe tso gaɖoɖowo ƒuƒoƒe [block] ƒe fetu ƒe akpa si woda ɖi na mɔ̃ ƒe ɖoɖo ta me.
-
-Pillar eve sia ƒe ɖoɖo la li hena ƒe geɖe, gake wòde asi le gaƒe mama sia kple hame eveawo ƒe nɔnɔ ɖekae. Esi mɔ̃ ƒe ɖoɖo ƒe ga si nègbɔna la trɔ eye eƒe ŋkeke didi ƒe future mekpɔa edzi o la, nusiatsɔ awɔ ga na dɔ si le edzi yina la zu kuxi si va kpɔ ŋusẽ geɖe. Ga ƒe kuxi sia le nu geɖe si trɔ emegbe la ƒe megbe, eye wònye nusi ta ƒuƒo aɖewo ɖea asi le ga si tso afima va, esi bubuawo le ga ƒe kpekpeɖeŋu dzi.
-
-<br/>
+Dɔwɔƒe eve siwo le kɔ ɖeka me ƒe ɖoɖo sia nɔ edzi le ƒe geɖe me, gake wòle ɖe ga siwo ƒuƒo ɖe ɖeka kple dɔwɔƒe eveawo ƒe susu sɔ ɖe ɖeka ŋu. Esi ga si wòtsɔna tsã tsɔna wɔ dɔ la trɔ la, eye eƒe ŋgɔyiyi le etsɔme me nɔ ɖe mɔ vovovo dzi la, nya si nye aleke woatsɔ axɔ ga na dɔ si wòle edzi yim la va nɔ vevie wu. Ga ƒe nya sia le nu geɖe si trɔ va emegbe la ƒe megbe, eye eƒe akpa le nu si ta dɔwɔha aɖewo le ga siwo tso woƒe mɔ bubuwo me dim, eye bubuwo le ga ƒe kpekpeɖeŋu ɖeɖe dzi la me.
 
 ## 2026 ƒe ɖoɖo yeye
 
-Le 2026 ƒe dzove me la, ɖoɖo la trɔ ŋutɔ. Le dzove ƒe ŋkeke 7 lia dzi la, Electric Coin Company ƒe chief executive, Josh Swihart, gblɔ le X dzi be company la ƒe ƒuƒo blibo la dze ɖe edzi.
+Le 2026 ƒe Dzove ɖeka me la, ɖoɖoa trɔ le mɔ sesẽ aɖe nu. Le Dzove 7 ŋkeke la, Electric Coin Company ƒe dɔwɔƒe gã la ƒe dziɖula Josh Swihart ɖe gbe ɖa le X be dɔwɔƒe la ƒe dɔwɔla bliboawo ɖe asi le woƒe dɔ ŋu.
 
-Bootstrap nye nonprofit si wowɔ le 2020 me be wòakplɔ Electric Coin Company dzi, si zu eƒe wholly owned subsidiary. Ƒomevi la kple board sia dome kpekpeɖeŋu la tso dzi ɖo dzi eye wòku ɖe nu vovovo aɖewo ŋu, abe hame la ƒe afi si wòle yi ge, ale si woaxɔ ga na mɔ̃ ƒe ɖoɖo, kple Zashi gakotoku la ƒe future ene; ƒuƒo la di be woatsɔe aɖe private company me be woate ŋu axɔ ga tso afima. Swihart ƒo nu tso dzoɖe la ŋu abe constructive discharge ene, si nye se ƒe nyagblɔɖi si fia be wotrɔ nɔnɔawo vevie ale gbegbe be dzoɖe zu nu si wɔm wòle vevie, eye wògblɔ be board la ƒe akpa gã la va le afi si menye ɖeka kple Zcash ƒe mission o.
+Bootstrap nye nonprofit si wòwɔ le 2020 me be wòakpɔ dziɖuɖu le Electric Coin Company ŋu, si nye dɔwɔƒe si dɔwɔƒe la wɔ eƒe asi blibo le eŋu. Nya si tsɔ dɔwɔƒe la ƒe dɔwɔla kple dziɖuɖuha sia ƒe amewo dze ɖe wo dome la tso ŋdi va ɖo, eye wòɖo nya geɖe ŋu, siwo dome dɔwɔƒea ƒe mɔ, aleke woawɔ ga axɔ na dɔwɔwɔ, kple Zashi gakotoku ƒe etsɔme le; dɔwɔlaawo di be woatsɔe ayi dɔwɔƒe si le woƒe asi me be woaxɔ ga tso woƒe mɔ bubuwo me. Swihart gblɔ be dɔwɔlaawo ɖe asi le dɔa ŋu le nya si wònye "constructive discharge" ta, si nye se ƒe nya si gɔmee nye be wotrɔ asi le dɔwɔlaawo ƒe nɔnɔme ŋu ale sesẽ be ɖe asi le dɔa ŋu nɔ abe wòwɔe ɖe dɔwɔlaawo dzi ene, eye wògblɔ be dziɖuɖuha la ƒe amewo ƒe akpa gã aɖe megale Zcash ƒe dɔdeasiwo ƒe mɔ dzi o.
 
-Nya la ƒe akpa bubu hia be nu nanɔ dzɔdzɔe. Bootstrap de kpekpeɖeŋu la fia abe dziɖuɖu kple nonprofit ƒe se ƒe wɔwɔ nyuie ƒe nya ene. Zcash ƒe founder, Zooko Wilcox, ɖe asi kpe board ƒe amewo siwo wɔ ŋkɔ le kpekpeɖeŋu la me ŋu le dutoƒo me, eye wògblɔ be ewo dɔ kplii hena ƒe geɖe eye wòkpɔ wo abe amewo siwo ƒe nɔnɔ nyo ŋutɔ ene, esi wòɖe eƒe nya me be menɔ akpa aɖeke dzi le kpekpeɖeŋu la me o.
+Míedea gbe ɖe akpa bubu la hã ŋu be míawɔ ɖoɖo sɔsɔe. Bootstrap ɖo nya si dze la ɖe dziɖuɖu kple nonprofitwo ƒe sewo dzi wɔwɔ ŋu. Zcash ƒe fɔɖela, Zooko Wilcox, ɖe gbe ɖa be ye le dziɖuɖuha la ƒe amewo siwo ŋkɔwo dze le nya sia me la gbɔ, eye wògblɔ be wòwɔ dɔ kple wo ƒe ƒe geɖe, eye wòbu wo be wo nye ame siwo ŋu nɔnɔme nyui le, gake wòɖe go be yele mɔ aɖe me o le nya si dze la ŋu.
 
-Nu eve li si mewɔ kpekpeɖeŋu o. Ƒomevi aɖeke meɖe nya be ame aɖe wɔ nu vɔ̃ si se bla o, eyata esia nye company kple dziɖuɖu ƒe kpekpeɖeŋu, menye se ƒe nya o. Eye Zcash network la ŋutɔ mekpɔ nɔnɔ aɖeke o; enɔ open source, zãzã faa, dedie, eye wòle dɔ wɔm blibo le ɣeyiɣi blibo la me, nya si Swihart kple Wilcox evea veve na zãlawo.
+Nu eve siwo ame aɖeke meɖe gbe ɖe wo ŋu o. Ame aɖeke megblɔ be woɖo nu vɔ̃ si se bia la wɔ o, eya ta esia nye dɔwɔƒe kple dziɖuɖu ƒe nya si dze, ke menye se ƒe nya o. Eye Zcash network la ŋutɔ mede asi le eŋu o; ekpɔa open source, zãzã faa, dedie, eye wòwɔa dɔ blibo le nu siwo katã dzɔ la me, eyae nye nya si ŋu Swihart kple Wilcox ɖo ŋku na zãlaawo.
 
-Nu si va yina emegbe nye ɖoɖo yeye, menye vuvumu o. Company ƒe ƒuƒo xoxo la va wɔ ZODL emegbe le 2026 me, eye le akpa bubu me la, Bootstrap ƒe board ƒe amewo etɔ va wɔ Sovright. Mɔ̃ ƒe ɖoɖo la va nɔ afi geɖe le ƒuƒo siwo le ɖe ɖe dome.
+Nu siwo dzɔ emegbe nye ɖoɖo yeye, ke menye nuɖoɖo o. Dɔwɔla siwo tso dɔwɔƒe tsã la me va wòwɔ ZODL le 2026 ƒe megbe, eye dɔwɔƒe bubu me la, Bootstrap dziɖuɖuha la ƒe amewo etɔ̃ siwo tsã nɔ eŋu la wɔ Sovright. Dɔwɔwɔ la ɖo ɖoɖo si me dɔwɔha geɖe siwo le wo ɖokui si wɔa dɔ le ƒuƒoƒo me.
 
-Nyagblɔɖi siwo woƒo fiã le afisia la, woƒo wo le dutoƒo me le X dzi le 2026 ƒe dzove ƒe ŋkeke 7 lia, tso Josh Swihart (@jswihart) kple Zooko Wilcox (@zooko) gbɔ, afi si wòate ŋu axlẽ post gɔmedzedzeawo blibo.
+Nya siwo woɖe gbe ɖa le axa sia dzi la, Josh Swihart (@jswihart) kple Zooko Wilcox (@zooko) gblɔ le X le Dzove 7, 2026 ŋkeke la, eye wòate ŋu axle woƒe gbeɖaɖa siwo gbã la katã le afi ma.
 
-<br/>
+## Ame kae wɔa Zcash egbea
 
-## Ame kae wɔnɔa Zcash tutum egbe
+Egbea la, dɔa le dɔwɔƒe siwo le wo ɖokui si dome, eye dɔwɔƒe ɖe sia ɖe wɔa dɔ ƒe akpa si dze kɔtɛ.
 
-Dɔ la le hame siwo le ɖe ɖe me, eye hame sia hame xɔ dɔ ƒe akpa kɔkɔe aɖe.
+### Dɔwɔƒe eve siwo tso 2026 ƒe mawu me
 
-### Hame eve siwo tso 2026 ƒe mama me
+<div className="hidden md:block">
 
-1. ZODL, Zcash Open Development Lab, tso Electric Coin Company ƒe ƒuƒo xoxo la me eye Josh Swihart kplɔa wo ŋgɔ. Exɔ dollar million bla eve kple atɔ̃ wu tso investors siwo le afima, eye wòwɔa core protocol ƒe mɔ̃ ƒe ɖoɖo, si me Halo 2 proving system si nana ŋusẽ Zcash ƒe ɣaɣla [shielded] gaɖoɖo [transaction] yeyeawo le, kple ZODL gakotoku, mobile gakotoku si le ɣaɣla me tso gɔmedzedze, si ŋkɔ xoxo nye Zashi. Kpɔ [ZODL](https://zechub.wiki/zcash-organizations/zodl).
-2. Sovright nye nonprofit si Bootstrap ƒe board ƒe amewo etɔ xoxo wɔ. Ewɔa dɔ le dɔwɔnu [tools] kple kpekpeɖeŋu na nutome la ŋu, eye wotu Argos, dɔwɔnu si kpea ɖe zãla gbãtɔawo ŋu be woagbugbɔ axɔ ga si wogblẽ le gakotoku xoxo si meganɔa dzikpɔkpɔ te o me. Kpɔ [Sovright](https://zechub.wiki/zcash-organizations/sovright).
+| Dɔwɔƒe | Nu kae wòwɔna | Xle nu bubuwo |
+| --- | --- | --- |
+| **ZODL** | Zcash Open Development Lab, si dɔwɔla siwo tso Electric Coin Company me wɔ, eye Josh Swihart ɖoa ŋgɔ na. Exɔ dɔla miliɔn adre kple akpa aɖe wu tso ga siwo tso woƒe mɔ bubuwo me, eye wòwɔa dɔ le protocol la ƒe ŋgɔyiyi veviwo ŋu, siwo dome Halo 2 ƒe ɖaseɖigbalɛ [proof] ƒe ɖoɖo si wòna Zcash ƒe gaɖoɖo ɣaɣla [shielded] yeyewo ŋusẽ, kple ZODL gakotoku, si nye telefon gakotoku si le ɣaɣla me le eŋgɔ, eye wònɔna tsã be woayɔe Zashi. | [ZODL](/zcash-organizations/zodl) |
+| **Sovright** | Nonprofit si dziɖuɖuha la ƒe amewo etɔ̃ siwo tsã nɔ Bootstrap le eŋu la wɔ. Wòɖo ŋku ɖe dɔwɔnu kple kpekpeɖeŋu na ecosystem la ŋu, eye wòwɔ Argos, dɔwɔnu si kpena ɖe zãla siwo gbã va la ŋu be woaxɔ ga siwo ɖe asi ɖe gakotoku xoxo si mewɔa dɔ azɔ o la me. | [Sovright](/zcash-organizations/sovright) |
 
-### Protocol ƒe dzikpɔkpɔ, nunyala ƒe dɔ, kple ɣaɣla dzesi ŋɔŋlɔ ƒe software
+</div>
 
-3. Zcash Foundation wɔnɔa Zebra, Rust ɣaɣla dzesi ŋɔŋlɔ si zu network la ƒe ɣaɣla dzesi ŋɔŋlɔ vevi esi woɖe zcashd client xoxo la ɖa. Ewɔa dzikpɔkpɔ na Zcash GitHub hame, z.cash website, kple Zcash account vevi le X dzi, eye wòwɔa dɔ kple ZecHub be woakpe ɖe assets siawo ƒe akpa aɖewo ƒe dzikpɔkpɔ ŋu. Kpɔ [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation).
-4. Shielded Labs nye nonprofit si le ɖe eɖokui ŋu, si xɔa donation ƒe ga, eye wòle Switzerland. Etsɔ eɖokui dea nunyala ƒe dɔ kple nɔnɔ didi ƒe ɖeɖe ŋu, si me network ƒe nɔnɔɖeɖe ƒe mɔnu si tsɔa ga dea future ƒe mɔ̃ ƒe ɖoɖo me, kple Crosslink ƒe dɔ le proof of stake finality ƒe tsɔtsɔ kpe Zcash ŋu me, eye wòna ga na security audit si kpɔ Orchard gaƒuƒoƒo [pool] ƒe gbegblẽ le 2026 me. Kpɔ [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs).
-5. Electric Coin Company gale ŋutinya la ƒe akpa, abe hame si wɔ eye dze Zcash gɔme le 2016 me ene. Kpɔ [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company).
+<div className="md:hidden my-4 space-y-3">
 
-### Nu ƒe dziyiyi kple cryptography
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. Project Tachyon nye nu ƒe dziyiyi ƒe dɔ si cryptographer Sean Bowe kplɔa ŋgɔ. Eɖo ɖe mɔ yeye aɖe ŋu na gakotokuwo be woasynchronize kple gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain], si ŋkɔ nye oblivious synchronization, si tsɔa gaɖoɖowo me eye, abe eƒe nɔnɔ ƒe akpa ene, etsɔa Zcash yi post-quantum ɣaɣla gbɔ. Woŋlɔ eƒe dɔ la le [tachyon.z.cash](https://tachyon.z.cash/).
-7. Valar Group nye cryptography ƒe nunyala kple engineering lab si le wɔm le Zcash protocol ŋu na private, post-quantum digital cash si le ɖoƒe gã me. Ewɔa dɔ vevie kple Project Tachyon le nu ƒe dziyiyi kple quantum ƒe dɔ ŋu. Nusiwo tso eƒe dɔ me geɖe le [valargroup.dev](https://valargroup.dev/).
+**ZODL**
 
-### Hame siwo le nutome kple community me
+Zcash Open Development Lab, si dɔwɔla siwo tso Electric Coin Company me wɔ, eye Josh Swihart ɖoa ŋgɔ na. Exɔ dɔla miliɔn adre kple akpa aɖe wu tso ga siwo tso woƒe mɔ bubuwo me, eye wòwɔa dɔ le protocol la ƒe ŋgɔyiyi veviwo ŋu, siwo dome Halo 2 ƒe ɖaseɖigbalɛ ƒe ɖoɖo si wòna Zcash ƒe gaɖoɖo ɣaɣla yeyewo ŋusẽ, kple ZODL gakotoku, si nye telefon gakotoku si le ɣaɣla me le eŋgɔ, eye wònɔna tsã be woayɔe Zashi.
 
-8. Obscura Labs nye hame si le ɖe eɖokui ŋu, si wogbalẽ le Nigeria, eye wòle Africa kple emerging markets me, le infrastructure kple mɔwo siwo dzi adoption ato ŋu ƒe tutu me. Kpɔ [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs).
+[ZODL](/zcash-organizations/zodl)
 
-### Nusrɔ̃
+</div>
 
-9. ZecHub nye ha nuɖo agni [decentralized] nusrɔ̃ ƒe hub na Zcash. Community ƒe amewo wɔa dɔ ɖekae be woawɔ, aɖe ɖase le, eye woado ŋgɔ na numeɖeɖe si kpea ɖe amewo ŋu be woase nutome la gɔme eye woasrɔ ale si woate ŋu akpɔe me, to tutorials, wiki ƒe nyagbalẽwo, podcast, kple nyadzɔdzɔgbalẽ [newsletter] si doa go le kwasiɖa sia kwasiɖa me. Wiki si nèle xlẽ fifia la nye ZecHub ƒe akpa, eye Zcash Foundation wɔa dɔ kplii be wòakpe ɖe community ƒe resources aɖewo ƒe dzikpɔkpɔ ŋu.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Ga ƒe nana
+**Sovright**
 
-10. Zcash Community Grants naa ga na ame siwo wɔa dɔ le ɖe wo ɖokuiwo ŋu kple community ƒe projects tso gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa me, eye wòmãa dɔ la ɖe ƒuƒo geɖe dome le core ƒe hameawo ƒe xoxo. Kpɔ [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants).
-11. Financial Privacy Foundation kpea ɖe Zcash nutome kple community ƒe projects ŋu. Kpɔ [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation).
+Nonprofit si dziɖuɖuha la ƒe amewo etɔ̃ siwo tsã nɔ Bootstrap le eŋu la wɔ. Wòɖo ŋku ɖe dɔwɔnu kple kpekpeɖeŋu na ecosystem la ŋu, eye wòwɔ Argos, dɔwɔnu si kpena ɖe zãla siwo gbã va la ŋu be woaxɔ ga siwo ɖe asi ɖe gakotoku xoxo si mewɔa dɔ azɔ o la me.
 
-Hame siawo katã ɖea open source repositories, eyata ame sia ame ate ŋu axlẽ, adzro, eye wòatu woƒe dɔ ŋu. Eye hameawo menye nya blibo la o. Dɔ vevi geɖe tsoa ame ɖekaɖekawo kple company siwo wowɔ contract kple wo eye woƒe ga tsoa ga ƒe kpekpeɖeŋu me, le core ƒe hameawo ko ƒe nɔnɔ teƒe. Gakotoku ƒe ƒuƒoawo, nutome siwo le afi vovovo, mɔ̃ ƒe ɖoɖoŋlɔla [developer] siwo le ɖe wo ɖokuiwo ŋu, kple investors siwo le ZEC eye wodea asi kpee, ganye woanɔ wo dome, gake wometa protocol la o. Nya si le etame la nye ƒeƒedzikpɔkpɔ, menye nɔnɔ blibo la o.
+[Sovright](/zcash-organizations/sovright)
 
-<br/>
+</div>
 
-## Afi si nàdze egɔme abe ame yeye ene
+</div>
 
-Hame si le vevie na wò la dze egɔme le nu si nèdi be nàwɔ ŋu.
+### Protocol ƒe dzikpɔkpɔ, nyatakakawo kple ɣaɣla dzesi ŋɔŋlɔ software
 
-1. Ne èdi be nàzã Zcash la, gakotoku hia wò, eyata ZODL kple eƒe gakotoku nye afi nyuie be nàdze egɔme.
-2. Ne èdi be nàwɔ ɣaɣla dzesi ŋɔŋlɔ alo nàse network ƒe software gɔme la, kpɔ Zcash Foundation kple eƒe Zebra ɣaɣla dzesi ŋɔŋlɔ.
-3. Ne èdi be nàna ga na project aɖe alo nàwɔ dɔ si woaxɔ fetu na la, kpɔ Zcash Community Grants.
-4. Ne èdi be nàkpɔ nunyala ƒe dɔ kple protocol la ƒe future la, ɖo to Shielded Labs, Project Tachyon, kple Valar Group ŋu.
+<div className="hidden md:block">
 
-<br/>
+| Dɔwɔƒe | Nu kae wòwɔna | Xle nu bubuwo |
+| --- | --- | --- |
+| **Zcash Foundation** | Wòkpɔa Zebra, si nye Rust ɣaɣla dzesi ŋɔŋlɔ si ava zu network la ƒe ɣaɣla dzesi ŋɔŋlɔ vevi si wòazu, esi wòle be woatsɔ zcashd client xoxo la adze le zãzã me. Wòkpɔa hã Zcash GitHub dɔwɔƒe, z.cash website, kple Zcash ƒe account vevi le X, eye wòwɔa dɔ kple ZecHub be wòakpe ɖe nuwo dometɔ aɖewo kpɔkpɔ ŋu. | [Zcash Foundation](/zcash-organizations/zcash-foundation) |
+| **Shielded Labs** | Nonprofit si le eɖokui si, eye wònɔ Switzerland, si xɔa ga tso nuɖoɖo me. Wòɖo ŋku ɖe nyatakakawo kple etsɔme me nɔnɔ teŋu le ŋkeke geɖe me ŋu, siwo dome network la ƒe nɔnɔ teŋu meɖoɖo si tsɔna ga na ŋgɔyiyi le etsɔme, kple dɔwɔwɔ si Crosslink wòwɔ be wòatsɔ staking ƒe finality akpe ɖe Zcash ŋu; eye èna ga na ɖoɖo si kpɔa dedie ŋu, si do ŋgɔ na Orchard gaƒuƒoƒo ƒe ŋusẽmadzɔdzɔ le 2026 me. | [Shielded Labs](/zcash-organizations/shielded-labs) |
+| **Electric Coin Company** | Le ŋkuɖoɖo me wòle edzi abe dɔwɔƒe si wòwɔ kple dze Zcash ɖa le 2016 me ene. | [Electric Coin Company](/zcash-organizations/electric-coin-company) |
 
-## Yi edzi srɔ̃ nu
+</div>
 
-Wiki sia li be wòakpe ɖe wò ŋu be nàyi eme tsɔ, eyata nu nyuitɔ si nàwɔ emegbe nye be nàyi edzi axlẽe. Nya aɖewo siwo nye nyuie be ame yeye nasrɔ̃ emegbe lae nye:
+<div className="md:hidden my-4 space-y-3">
 
-- [Nu kae nye ZEC kple Zcash](https://zechub.wiki/start-here/what-is-zec-and-zcash) na network la kple coin la ƒe gɔmesese gɔmedzedze
-- [Nusrɔ̃la Yeye ƒe Mɔfia](https://zechub.wiki/start-here/new-user-guide) na zãzã Zcash ƒe zɔzɔ gbãtɔ
-- [Ɣaɣla Gaƒuƒoƒowo](https://zechub.wiki/using-zcash/shielded-pools) na ale si Zcash de ɣaɣla gaɖoɖowo me
-- [Gaɖoɖowo ƒe Xexlẽdzikpɔɖeƒe](https://zechub.wiki/zcash-tech/the-turnstile) na ale si coin ƒe xexlẽ ate ŋu anɔ ɖaseɖigbalɛ [proof] me
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) na ɣaɣla gaƒuƒoƒo si network la le yi ge ɖo
-- [Network ƒe Mɔ̃ ƒe Sewo Trɔtrɔ](https://zechub.wiki/start-here/network-upgrades) na ale si Zcash trɔa le ɣeyiɣi me
-- [zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) na cryptography si le ɣaɣla la megbe
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Axa sia axa ɖea link yi afima geɖe, eyata àte ŋu adze mɔ la dzi akplɔe ayi afisi nèdi.
+**Zcash Foundation**
 
-<br/>
+Wòkpɔa Zebra, si nye Rust ɣaɣla dzesi ŋɔŋlɔ si ava zu network la ƒe ɣaɣla dzesi ŋɔŋlɔ vevi si wòazu, esi wòle be woatsɔ zcashd client xoxo la adze le zãzã me. Wòkpɔa hã Zcash GitHub dɔwɔƒe, z.cash website, kple Zcash ƒe account vevi le X, eye wòwɔa dɔ kple ZecHub be wòakpe ɖe nuwo dometɔ aɖewo kpɔkpɔ ŋu.
 
-## Nunya siwo ame geɖe bua be wonye nyateƒe gake menye nenema o
+[Zcash Foundation](/zcash-organizations/zcash-foundation)
 
-- Zcash menye company ɖeka ƒe tɔ alo nɔnɔ te o, hame ɖeka mate ŋu atrɔ alo atsɔ network la atsi ɖe eɖokui ŋu o
-- 2026 ƒe kpekpeɖeŋu la mekpɔ network la, gaawo, alo ɣaɣla la o; hame ƒe kpekpeɖeŋu koe nye, eye protocol la wɔ dɔ nyuie le ɣeyiɣi blibo la me
-- Ƒuƒo si dzo tso Electric Coin Company me la mewu Zcash o; dɔ la yi hame yeye siwo le ɖe wo ɖokuiwo ŋu gbɔ
-- Hame geɖe ƒe nɔnɔ nye ŋusẽ, menye gbɔgbɔmeƒoƒo o; etsɔa dɔƒe ɖeka si ŋu nu katã dze mɔ ɖa eye wòna project la ƒe ŋusẽ nɔ anyi
-- ZEC ƒe nɔnɔ alo eƒe ɖoɖo ŋgɔ menye Zcash ƒe tutu o; investors kple evangelists nye community la ƒe akpa, gake wonye vovototo tso ƒuƒo siwo ɖoa protocol la ŋu
+</div>
 
-<br/>
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-## Axa siwo kplɔe ɖo
+**Shielded Labs**
 
-- [ZODL](https://zechub.wiki/zcash-organizations/zodl) - mɔ̃ ƒe ɖoɖo ƒe lab si tso Electric Coin Company ƒe ƒuƒo xoxo la me
-- [Sovright](https://zechub.wiki/zcash-organizations/sovright) - nonprofit si Bootstrap ƒe board ƒe amewo xoxo wɔ
-- [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) - protocol la kple Zebra ɣaɣla dzesi ŋɔŋlɔ ƒe dzikpɔla
-- [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) - nunyala ƒe dɔ kple protocol ƒe nɔnɔɖeɖe
-- [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company) - company si wɔ Zcash eye wòdzee gɔme le 2016 me
-- [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs) - infrastructure kple adoption le Africa kple emerging markets me
-- [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants) - ga ƒe nana na ame siwo wɔa dɔ le ɖe wo ɖokuiwo ŋu
+Nonprofit si le eɖokui si, eye wònɔ Switzerland, si xɔa ga tso nuɖoɖo me. Wòɖo ŋku ɖe nyatakakawo kple etsɔme me nɔnɔ teŋu le ŋkeke geɖe me ŋu, siwo dome network la ƒe nɔnɔ teŋu meɖoɖo si tsɔna ga na ŋgɔyiyi le etsɔme, kple dɔwɔwɔ si Crosslink wòwɔ be wòatsɔ staking ƒe finality akpe ɖe Zcash ŋu; eye èna ga na ɖoɖo si kpɔa dedie ŋu, si do ŋgɔ na Orchard gaƒuƒoƒo ƒe ŋusẽmadzɔdzɔ le 2026 me.
+
+[Shielded Labs](/zcash-organizations/shielded-labs)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Electric Coin Company**
+
+Le ŋkuɖoɖo me wòle edzi abe dɔwɔƒe si wòwɔ kple dze Zcash ɖa le 2016 me ene.
+
+[Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+</div>
+
+</div>
+
+### Nu ƒe dziyiyi kple ɣaɣla dzesi ŋɔŋlɔ
+
+<div className="hidden md:block">
+
+| Dɔwɔƒe | Nu kae wòwɔna | Xle nu bubuwo |
+| --- | --- | --- |
+| **Project Tachyon** | Nu ƒe dziyiyi ƒe dɔ si ɣaɣla dzesi ŋɔŋlɔ ƒe nyasaɖala Sean Bowe ɖoa ŋgɔ na. Èɖo mɔ yeye aɖe ɖa si me gakotokuwo te ŋu sɔ ɖe blockchain la ŋu, si woyɔna be oblivious synchronization, si ƒoa gaɖoɖowo vie, eye wòwɔa nu bubu hã be wòna Zcash yi ɣaɣla le quantum megbe. | [tachyon.z.cash](https://tachyon.z.cash/) |
+| **Valar Group** | ɣaɣla dzesi ŋɔŋlɔ ƒe nyatakakawo kple engineering ƒe dɔwɔƒe si wɔa dɔ le Zcash protocol ŋu, si wòna digital ga si le ɣaɣla me, si te ŋu zã le quantum megbe, eye wòate ŋu asɔ gbɔ. Èwɔa dɔ kple Project Tachyon nyuie le nu ƒe dziyiyi kple quantum dɔwo ŋu. | [valargroup.dev](https://valargroup.dev/) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Project Tachyon**
+
+Nu ƒe dziyiyi ƒe dɔ si ɣaɣla dzesi ŋɔŋlɔ ƒe nyasaɖala Sean Bowe ɖoa ŋgɔ na. Èɖo mɔ yeye aɖe ɖa si me gakotokuwo te ŋu sɔ ɖe blockchain la ŋu, si woyɔna be oblivious synchronization, si ƒoa gaɖoɖowo vie, eye wòwɔa nu bubu hã be wòna Zcash yi ɣaɣla le quantum megbe.
+
+[tachyon.z.cash](https://tachyon.z.cash/)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Valar Group**
+
+ɣaɣla dzesi ŋɔŋlɔ ƒe nyatakakawo kple engineering ƒe dɔwɔƒe si wɔa dɔ le Zcash protocol ŋu, si wòna digital ga si le ɣaɣla me, si te ŋu zã le quantum megbe, eye wòate ŋu asɔ gbɔ. Èwɔa dɔ kple Project Tachyon nyuie le nu ƒe dziyiyi kple quantum dɔwo ŋu.
+
+[valargroup.dev](https://valargroup.dev/)
+
+</div>
+
+</div>
+
+### Dukɔwo kple ha ƒe dɔwɔƒewo
+
+<div className="hidden md:block">
+
+| Dɔwɔƒe | Nu kae wòwɔna | Xle nu bubuwo |
+| --- | --- | --- |
+| **Obscura Labs** | Dɔwɔƒe si le eɖokui si, si woŋlɔ ɖe Nigeria me, si ɖo ŋku ɖe Afrika kple dukɔ siwo le ŋgɔyiyi me ŋu, eye wòle ɖoɖo ɖem na infrastructure kple mɔ siwo dzi amewo ate ŋu atsɔe azã. | [Obscura Labs](/zcash-organizations/obscura-labs) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Obscura Labs**
+
+Dɔwɔƒe si le eɖokui si, si woŋlɔ ɖe Nigeria me, si ɖo ŋku ɖe Afrika kple dukɔ siwo le ŋgɔyiyi me ŋu, eye wòle ɖoɖo ɖem na infrastructure kple mɔ siwo dzi amewo ate ŋu atsɔe azã.
+
+[Obscura Labs](/zcash-organizations/obscura-labs)
+
+</div>
+
+</div>
+
+### Nusubɔsubɔ
+
+<div className="hidden md:block">
+
+| Dɔwɔƒe | Nu kae wòwɔna | Xle nu bubuwo |
+| --- | --- | --- |
+| **ZecHub** | Nusubɔsubɔ ƒe hub si ha nuɖo agni [decentralized] na Zcash. Ha la me tɔwo wɔa dɔ kple ɖeka be woawɔ, ado ŋusẽ, eye woana nuŋlɔɖi si kpena ɖe amewo ŋu be yewoase ecosystem la gɔme, eye yewoasrɔ̃ aleke yewoate ŋu atsɔ akpe ɖe eŋu, to nusɔsrɔ̃, wiki ƒe ŋɔŋlɔɖiwo, podcast kple nyadzɔdzɔgbalẽ si wòdo ɖa nedzi sia nedzi me. Wiki si nèle xlem fifia la nye ZecHub ƒe akpa, eye Zcash Foundation wɔa dɔ kple e be wòakpe ɖe ha la ƒe nu aɖewo kpɔkpɔ ŋu. | [ZecHub](/start-here/what-is-zechub) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**ZecHub**
+
+Nusubɔsubɔ ƒe hub si ha nuɖo agni na Zcash. Ha la me tɔwo wɔa dɔ kple ɖeka be woawɔ, ado ŋusẽ, eye woana nuŋlɔɖi si kpena ɖe amewo ŋu be yewoase ecosystem la gɔme, eye yewoasrɔ̃ aleke yewoate ŋu atsɔ akpe ɖe eŋu, to nusɔsrɔ̃, wiki ƒe ŋɔŋlɔɖiwo, podcast kple nyadzɔdzɔgbalẽ si wòdo ɖa nedzi sia nedzi me. Wiki si nèle xlem fifia la nye ZecHub ƒe akpa, eye Zcash Foundation wɔa dɔ kple e be wòakpe ɖe ha la ƒe nu aɖewo kpɔkpɔ ŋu.
+
+[ZecHub](/start-here/what-is-zechub)
+
+</div>
+
+</div>
+
+### Ga ƒe kpekpeɖeŋu
+
+<div className="hidden md:block">
+
+| Dɔwɔƒe | Nu kae wòwɔna | Xle nu bubuwo |
+| --- | --- | --- |
+| **Zcash Community Grants** | Èna ga ƒe kpekpeɖeŋu na dɔwɔla siwo le wo ɖokui si kple ha la ƒe dɔwɔwɔwo, tso gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa aɖe me, eye wòna dɔwɔwɔ dze dɔwɔha geɖe me, siwo le dɔwɔƒe gãwo gbɔ. | [Zcash Community Grants](/zcash-organizations/zcash-community-grants) |
+| **Financial Privacy Foundation** | Èkpea ɖe Zcash ecosystem kple ha la ƒe dɔwɔwɔwo ŋu. | [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Zcash Community Grants**
+
+Èna ga ƒe kpekpeɖeŋu na dɔwɔla siwo le wo ɖokui si kple ha la ƒe dɔwɔwɔwo, tso gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe akpa aɖe me, eye wòna dɔwɔwɔ dze dɔwɔha geɖe me, siwo le dɔwɔƒe gãwo gbɔ.
+
+[Zcash Community Grants](/zcash-organizations/zcash-community-grants)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Financial Privacy Foundation**
+
+Èkpea ɖe Zcash ecosystem kple ha la ƒe dɔwɔwɔwo ŋu.
+
+[Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation)
+
+</div>
+
+</div>
+
+Dɔwɔƒe siawo katã kpɔa open source ƒe repositorywo ŋu, eya ta ame sia ame ate ŋu axle woƒe dɔ, akpɔe, eye awɔ dɔ ɖe eŋu. Gake dɔwɔƒewo menye nu sia nu o. Dɔ vevi geɖe tso ame ɖeka ɖeka gbɔ kple dɔwɔƒe siwo xɔ ga tso ga ƒe kpekpeɖeŋu me, ke menye dɔwɔƒe gãwo koe gbɔ o. Gakotoku ƒe dɔwɔha, dukɔ vovovo ƒe ha, mɔ ƒe ɖoɖoŋlɔla siwo le wo ɖokui si, kple amesitɔ siwo ƒle ZEC eye wòkpea ɖe eŋu, gake mewɔa protocol la o, hã le wo dome. Dɔwɔƒe siwo le afɔ siawo dzi nye eƒe akpa vevi, ke menye eƒe nuwo katã o.
+
+## Afi kae nàte ŋu adze egɔme abe ame yeye ene
+
+Dɔwɔƒe kae nye vevie na wò la dze ɖe nu si nèdi be nàwɔ ŋu.
+
+<div className="hidden md:block">
+
+| Ne èdi be nà… | Kpɔ … |
+| --- | --- |
+| Azã Zcash, eye nèdi gakotoku | ZODL kple eƒe gakotoku nye teƒe nyui aɖe be nàdze egɔme le |
+| Wòawɔ dɔ le ɣaɣla dzesi ŋɔŋlɔ aɖe dzi alo ase network ƒe software gɔme | Zcash Foundation kple eƒe Zebra ɣaɣla dzesi ŋɔŋlɔ |
+| Ana ga ƒe kpekpeɖeŋu na dɔwɔwɔ aɖe alo awɔ dɔ si wòaxɔ fetu le eŋu | Zcash Community Grants |
+| Kpɔ nyatakakawo kple protocol la ƒe etsɔme dzi | Shielded Labs, Project Tachyon, kple Valar Group |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Azã Zcash, eye nèdi gakotoku**
+
+ZODL kple eƒe gakotoku nye teƒe nyui aɖe be nàdze egɔme le.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Wòawɔ dɔ le ɣaɣla dzesi ŋɔŋlɔ aɖe dzi alo ase network ƒe software gɔme**
+
+Zcash Foundation kple eƒe Zebra ɣaɣla dzesi ŋɔŋlɔ.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Ana ga ƒe kpekpeɖeŋu na dɔwɔwɔ aɖe alo awɔ dɔ si wòaxɔ fetu le eŋu**
+
+Zcash Community Grants.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Kpɔ nyatakakawo kple protocol la ƒe etsɔme dzi**
+
+Shielded Labs, Project Tachyon, kple Valar Group.
+
+</div>
+
+</div>
+
+## Srɔ̃ nu bubuwo
+
+Wiki sia li be wòakpe ɖe ŋu na wò be nàsrɔ̃ nu bubuwo, eya ta mɔ nyui si kplɔe nye be nàyi edzi axle. Nya aɖewo siwo nyo be ame yeye nasrɔ̃:
+
+- [ZEC kple Zcash](/start-here/what-is-zec-and-zcash) na network la kple ga la ƒe gɔmeɖeɖe gbãtɔwo
+- [](/start-here/new-user-guide) na mɔfiame si kplɔa ame gbãtɔ le aleke wòazã Zcash ŋu
+- [](/using-zcash/shielded-pools) na aleke Zcash wɔa gaɖoɖowo ɣaɣla
+- [](/zcash-tech/the-turnstile) na aleke ga la ƒe nɔnɔme le mɔ si dzi woate ŋu akpɔe la nu
+- [Ironwood](/zcash-tech/ironwood) na gaƒuƒoƒo si network la le eƒe mɔ yim ɖo
+- [](/start-here/network-upgrades) na aleke Zcash trɔna le ɣeyiɣi me
+- [zk-SNARKs](/zcash-tech/zk-snarks) na ɣaɣla ƒe ɣaɣla dzesi ŋɔŋlɔ ƒe nyawo
+
+Axa ɖe sia ɖe kplɔa wò ayi nu bubuwo gbɔ, eya ta àte ŋu azɔ ɖe nyateƒe la dzi va se ɖe afi si nèdi.
+
+## Gɔmesese siwo mewɔ ɖe nyateƒe ŋu o
+
+- Zcash menye dɔwɔƒe ɖeka koe tɔ alo dziɖula o; dɔwɔƒe ɖeka mate ŋu atrɔ alo aɖe network la nu le eɖokui si o
+- 2026 ƒe nya si dze la mede asi le network, ga siwo le ame siwo ƒe asi me, alo ɣaɣla ŋu o; dɔwɔƒe ƒe nya si dze ko wònye, eye protocol la wòwɔa dɔ nyuie le ɣeyiɣi blibo la me
+- Dɔwɔha si dzo le Electric Coin Company me la meɖo Zcash ƒe nuwuwu o; dɔa yi dɔwɔƒe yeye siwo le wo ɖokui si gbɔ
+- Dɔwɔƒe geɖe si le hã nye ŋusẽ, ke menye ŋusẽmadzɔdzɔ o; eɖea teƒe ɖeka si le nu vɔ̃ dzɔ ge la ɖa, eye wòna dɔa nɔa teƒe dedie
+- Ɖe asi le ZEC ŋu alo wòʋuɖoɖoe menye be nàwɔ Zcash koe o; amesitɔwo kple ame siwo kplɔa amewo va egbɔ nye ha la ƒe akpa, gake wo menye dɔwɔha siwo ɖoa protocol la ŋu la tɔwo o

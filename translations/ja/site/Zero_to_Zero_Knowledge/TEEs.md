@@ -1,126 +1,62 @@
-# Zero to Zero Knowledge: 信頼実行環境（Trusted Execution Environments、TEEs）
+# Zero to Zero Knowledge: トラステッド実行環境（TEEs）
 
-**シリーズ：** Zero to Zero Knowledge
+**シリーズ：** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge が新しいトピックとともに戻ってきました！  
-今週は、**信頼実行環境（Trusted Execution Environments、TEEs）**について、プライバシーコインやその他のブロックチェーンアプリケーションでどのように使用されているかを探ります。
+トラステッド実行環境（TEE）は、プロセッサ内の保護領域であり、マシンの所有者やオペレーティングシステムを含む他の部分から読み取れないデータを使って、コードを実行できます。一部のブロックチェーンでは、プライバシーを確保するためにTEEを使用します。Zcashでは使用せず、ゼロ知識証明に依存しています。このページでは、TEEの仕組み、ブロックチェーンでの用途、トレードオフについて説明します。
 
-![Trusted Execution Environments intro](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## ブロックチェーンとTEEが組み合わされる理由
 
----
+2つの技術は、それぞれ正反対の強みを持っています。
 
-## TEEsとブロックチェーン：相補的な特性
+| | ブロックチェーン | TEE |
+|---|---|---|
+| 可用性と状態の永続性 | あり | なし：エンクレーブ自体は状態を保持しません |
+| 状態全体の公開検証 | あり | なし |
+| 非公開の集中的な計算 | 限定的 | あり |
 
-ブロックチェーンとTEEsには、非常に相補的な強みがあります。
+両者を組み合わせた設計では、エンクレーブ内で非公開の計算を行いながら、チェーンが状態と公開記録を保持できます。
 
-- **ブロックチェーン（Blockchains）**は、可用性、状態の永続性を保証し、状態全体の公開検証を可能にしますが、計算能力には限りがあります。  
-- **TEEs**は、負荷の高い計算タスクをプライベートに実行できますが、ネイティブな状態の永続性を持ちません。
+## TEEの仕組み
 
-両者を組み合わせることで、強力なプライバシー保護システムを構築できます。
+- **エンクレーブ。** エンクレーブ内のコードとデータはメモリ内で暗号化され、プロセッサ内でのみ復号されます。
+- **リモートアテステーション。** エンクレーブは、正規のセキュアハードウェアであること、想定されたアプリケーションが実行中であること、改ざんされていないことを、リモートの相手に証明できます。アテステーションはハードウェアが保持する秘密鍵に依存しており、この鍵は外部から読み取れません。
+- **データの封印。** エンクレーブには永続ストレージがないため、データを外部に保存する前に、CPUから導出した鍵で暗号化します。同じシステムでのみ封印を解除できます。
 
----
+## ブロックチェーンでの例
 
-## Secret Network：TEEによるプライバシー
+**Secret Network**はCosmos SDKチェーンで、バリデーターはIntel SGXエンクレーブを実行します。トランザクションはエンクレーブ内で処理され、データはその内部でのみ復号されるため、コントラクトは暗号化された入力、出力、状態を扱えます。コンセンサス暗号化シードは各バリデーターのTEE内に保持され、コントラクトはそれぞれ固有の暗号化鍵を使用します。
 
-**Secret Network**は、TEE技術（具体的にはIntel SGX）を活用し、暗号化された入力、出力、状態に対する計算を実行します。
+**Oasis Network**は、Sapphire ParaTimeを通じて機密スマートコントラクトを提供します。暗号化されたデータはコントラクトとともにTEEに入り、内部で復号・処理された後、外部に出る前に再暗号化されます。
 
-すべてのバリデータノードはIntel SGXチップを実行します。コンセンサス層と計算層は統合されています。
+## TEEとバリデーター鍵
 
-- トランザクションは安全なエンクレーブ内で処理されます。  
-- データは**TEE内でのみ**復号されます。
+プルーフ・オブ・ステークのバリデーターは、署名鍵を秘密に保ち、オンライン状態を維持し、スラッシングにつながる可能性のある相反するメッセージへの署名を避けなければなりません。TEEは、これらの鍵を平文で外部にさらさずに保持・使用できます。これが、プルーフ・オブ・ステークの設計にTEEが採用される理由の1つです。
 
-これは、プライバシーのために**ゼロ知識プルーフ（zero-knowledge proofs）**を使用するZcashとは異なります。Zcashでは、シールドされたトランザクションがブロードキャストされ、ネットワークに追加データを公開することなく公に検証されます。Zcash Shielded Assetsも同じ原則に従います。
+## 制限とリスク
 
-![Secret Network TEE diagram](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+TEEに依存するプライバシーは、チップベンダーとハードウェアを信頼することに依存します。その信頼性は検証にさらされてきました。
 
-Secret NetworkでTEEsがどのように実装されているかの詳しい説明については、@l_woetzelによるこの優れた記事をお読みください。  
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **サイドチャネル攻撃と物理攻撃。** 研究者は、TEEから秘密情報を繰り返し抽出してきました。2025年10月、*TEE.Fail*攻撃により、プロセッサとDDR5メモリの間にカスタムデバイスを設置すれば、物理的なアクセスを持つ攻撃者がIntel SGXおよびTDX、さらにAMD SEV-SNPから鍵を抽出できることが示されました。抽出されたアテステーション鍵により、攻撃者が正規のセキュアハードウェアになりすませる可能性があります。[The Hacker Newsの報道](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)をご覧ください。
+- **ベンダーの見解。** IntelとAMDは、物理攻撃はこれらの製品が防御する対象外であると述べています。研究者は、実環境で攻撃が行われた証拠はないと報告しました。
+- **意味するところ。** TEEはリモート攻撃者に対して最も効果を発揮します。マシンに物理的にアクセスできるノード運用者は、異なる脅威モデルにあたります。
 
----
+## Zcashとの比較
 
-## Secret Networkがキーと状態を保護する仕組み
+| | TEEベースのプライバシー | Zcashのシールドされたプール |
+|---|---|---|
+| プライバシーの仕組み | ハードウェアによる隔離 | ゼロ知識証明 |
+| 信頼が必要な対象 | チップベンダー、アテステーション、ノードの物理的セキュリティ | 暗号技術とプロトコルの実装 |
+| バリデーターから見えるデータ | エンクレーブ内で復号されます | 利用できません：バリデーターは証明のみを検証します |
+| ハードウェアが破られた場合 | データが露出する可能性があります | 該当しません |
 
-- ネットワークの**コンセンサス暗号化シード**は、各バリデータのTEE内に保存されます。  
-- コントラクトは一意で偽造不可能な暗号化キーを使用します。  
-- シークレットコントラクトはCosmos SDKのコンピュートモジュール上で実行されますが、暗号化された入力、出力、状態をサポートします。
+Zcashでは、シールドされたトランザクションがブロードキャストされ、公開で検証されます。また、証明から有効性以外の情報が漏れることはありません。Zcashのシールドされたアセットも同じ仕組みに従います。
 
----
+## Zcashとプルーフ・オブ・ステーク
 
-## リモートアテステーション（Remote Attestation）
+Zcashによるプルーフ・オブ・ステークの研究から、Zcashのプルーフ・オブ・ワークチェーンにプルーフ・オブ・ステークのファイナリティレイヤーを追加する、ハイブリッドプロトコルの提案である[Crosslink](/zcash-tech/crosslink-protocol)が生まれました。設計と現在の状況については、そのページをご覧ください。
 
-**リモートアテステーション（Remote Attestation）**は、エンクレーブが本物の安全なハードウェア環境で実行されていることをプルーフするプロセスです。
+## さらに読む
 
-これにより、リモートの当事者は以下を検証できます。
-- 正しいアプリケーションが実行されていること  
-- アプリケーションが改ざんされていないこと  
-- Intel SGXエンクレーブ内で安全に実行されていること
-
-![Remote Attestation explanation](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-エンクレーブには、外部からアクセスできない秘密の署名キーとアテステーションキーも含まれています。
-
-![Enclave key protection](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## データシーリング（Data Sealing）
-
-エンクレーブはステートレスであるため、データを信頼できないメモリの外部に保存しなければならない場合があります。  
-
-**データシーリング（Data Sealing）**は、CPUから導出されたキーを使用してエンクレーブ内のデータを暗号化します。暗号化されたブロックは、**同じシステム上でのみ**アンシールできます。
-
-![Data Sealing diagram](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Oasis Network
-
-**Oasis Network**も、機密ParaTime（例：SapphireおよびCipher）を通じてTEEsを使用しています。
-
-暗号化されたデータは、スマートコントラクトとともにTEEに入ります。エンクレーブを出る前に、復号、処理、再暗号化されます。
-
-![Oasis Network TEE flow](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## プルーフ・オブ・ステークネットワークにおけるTEEs
-
-多くのプルーフ・オブ・ステークブロックチェーン（SecretやOasisを含む）は、コンセンサスフレームワークとして**Tendermint**を使用しています。
-
-PoSバリデータでは、以下が求められます。
-- キーを安全に管理し、平文で公開しないこと。  
-- バリデータがオンライン状態を維持すること（ダウンタイムにはペナルティが適用されます）。  
-- 競合するメッセージに署名すると、スラッシングにつながる可能性があること。
-
-**TEEs**は、バリデータキーを安全に生成・使用するのに理想的です。
-
-![Tendermint & PoS security](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Zcashとプルーフ・オブ・ステークの研究
-
-Zcashは、プルーフ・オブ・ステークへの移行を積極的に研究しています。
-
-- 研究を読む：https://electriccoin.co/blog/zcash-proof-of-stake-research/  
-- さまざまなPoS設計とそのプライバシーへの影響を説明するZcash Foundation Community Callのこのセグメントをご覧ください。
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="PoS designs"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-**ZecHub（@ZecHub）による元のスレッド**  
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*このページは、ZecHub wiki向けに元のZero to Zero Knowledgeスレッドから編集されました。*
+- [Crosslink Protocol](/zcash-tech/crosslink-protocol)
+- [The Hacker News：TEE.Failのサイドチャネル攻撃](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)：シリーズ全編

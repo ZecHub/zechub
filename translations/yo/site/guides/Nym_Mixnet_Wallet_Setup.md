@@ -1,52 +1,52 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Nym_Mixnet_Wallet_Setup.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edihttps://github.com/ZecHub/zechub/pull/2238t Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Ipa ọna Zcash Apamọwọ Lori Nym Mixnet
+# Ṣe Àtúnjúwe Ìrìnkèrindò Àpò Owó Zcash Lórí Nym Mixnet
 
-> Ìdánilójú ìkẹyìn: Oṣù Kẹsàn 29, 2026
+> Ìjẹ́rìísí tó kẹ́yìn: Oṣù Kẹ́sàn-án 29, 2026
 
-Àwọn ìṣòwò tí a fi ààbò bo Zcash ń dáàbò bo dátà ìṣòwò lórí ẹ̀wọ̀n, ṣùgbọ́n àwọn àpò owó ṣì ń bá ara wọn sọ̀rọ̀ lórí ìkànnì ayélujára. Àwọn olùwòran nẹ́tíwọ́ọ̀kì lè kọ́ àwọn máàtìwọ́ọ̀kì bíi àdírẹ́sì IP rẹ, nígbà tí àpò owó rẹ bá so pọ̀, àti irú ètò ìṣiṣẹ́ tí ó bá ara wọn mu.
+Zcash Ìṣípò Owó Tí a dáàbò bò ń dáàbò bo dátà Ìṣípò Owó lórí on-chain, ṣùgbọ́n àwọn Àpò Owó ṣì ń bá ara wọn sọ̀rọ̀ lórí Íńtánẹ́ẹ̀tì. Àwọn tó ń ṣọ́ Nẹ́tíwọ́ọ̀kì lè rí àwọn àlàyé míì bíi Àdírẹ́sì IP rẹ, ìgbà tí Àpò Owó rẹ bá sopọ̀, àti àwọn ètò ìbánisọ̀rọ̀ tó kàn sí.
 
-Nym fi ipele ikọkọ nẹtiwọọki ti o yatọ kun. Ni Oṣu Kẹsan ọdun 2026, ọna ti o dara julọ da lori apamọwọ:
+Nym ń fi ìpele Àṣírí Nẹ́tíwọ́ọ̀kì ọ̀tọ̀ kún un. Ní oṣù Kẹ́sàn-án 2026, ọ̀nà tó dára jù lọ sinmi lórí Àpò Owó náà:
 
-1. **Mo fẹ́ kí àkópọ̀ Nym ti àpò owó rẹ wà nígbà tí ó bá wà.**
-2. Bí bẹ́ẹ̀ kọ́, lo **ìpele-sisẹmu NymVPN Mixnet mode** kí a lè darí ìrìnnà nẹ́tíwọ́ọ̀kì àpò owó náà nípasẹ̀ Nym láìgbára lé àtìlẹ́yìn aṣojú àpò owó pàtó kan.
+1. **Yan ìṣọ̀kan Nym abinibi ti Àpò Owó kan tí ó bá wà.**
+2. Bí kò bá sí, lo **ìpele ẹ̀rọ-ṣiṣẹ́ NymVPN Mixnet** kí ìrìnkèrindò Nẹ́tíwọ́ọ̀kì Àpò Owó lè gba ọ̀nà Nym láìsí ìgbẹ́kẹ̀lé lórí ìtìlẹ́yìn aṣojú pàtó ti Àpò Owó.
 
-Fun ipilẹ VPN gbogbogbo ati dVPN, wo [VPN ati dVPN](./VPN_and_DVPN.md).
+Fún àlàyé gbogbogbò nípa VPN àti dVPN, wo [VPN àti dVPN](../Privacy_Tools/VPN_and_DVPN.md).
 
-## Ohun tí Nym fi kún un — àti ohun tí kò ṣe
+## Ohun tí Nym ń kún un — àti ohun tí kò ṣe
 
-Isanwo Zcash ti a daabobo ati irinṣẹ aṣiri nẹtiwọọki yanju awọn iṣoro oriṣiriṣi:
+Tí a dáàbò bò Zcash payment àti irinṣẹ́ Àṣírí nẹ́tíwọ́ọ̀kì kan ń yanjú àwọn ìṣòro ọ̀tọ̀ọ̀tọ̀:
 
-- **Zcash** daabobo awọn alaye iṣowo lori pq.
-- **Nym mixnet routing** ni a ṣe láti dín ìbáṣepọ̀ láàárín ìdámọ̀ nẹ́tíwọ́ọ̀kì gidi rẹ àti ìtajà tí ń gba àpò owó iṣẹ́ kù.
-- Ibùdó tí a bá kàn sí nípasẹ̀ ọ̀nà NymVPN tó wà ní ìpele ètò yẹ kí ó rí ọ̀nà àbájáde Nym dípò IP ilé/alágbèéká rẹ.
+- **Àwọn Púùlù Zcash Tí a dáàbò bò** ń dáàbò bo àwọn àlàyé Ìṣípò Owó lórí on-chain.
+- **Ìdarí ìrìnkèrindò mixnet ti Nym** ni a ṣe láti dín ìsopọ̀ tó wà láàárín ìdánimọ̀ Nẹ́tíwọ́ọ̀kì gidi rẹ àti iṣẹ́ tó ń gba ìrìnkèrindò Àpò Owó kù.
+- Ibùdó tí a bá kàn sí nípasẹ̀ tánẹ́lì NymVPN ẹ̀rọ-ṣiṣẹ́ yẹ kí ó rí ojú-ọ̀nà àbájáde Nym dípò Àdírẹ́sì IP ilé tàbí fóònù alágbèéká rẹ.
 
-Mixnet Nym's nlo ọpọlọpọ awọn hops, idapọ packet, awọn idaduro laileto, ijabọ ideri, ati fifi ẹnọ kọ alubosa lati dinku jijo data nẹtiwọọki-metadata.
+Mixnet ti Nym ń lo ọ̀pọ̀lọpọ̀ ìpele ìfò, dídàpọ̀ àwọn páketì, ìdádúró tí a ṣètò láìròtẹ́lẹ̀, ìrìnkèrindò ìbòrí, àti Ìṣàmìpamọ́ alubosa láti dín ìtújáde àlàyé Nẹ́tíwọ́ọ̀kì kù.
 
-Nym kò dáàbò bo ẹ̀rọ tí ó bàjẹ́, sọ́fítíwọ́ọ̀kì àpò ìbàjẹ́, àwọn gbólóhùn ìgbàpadà tí a fi hàn, ìdánimọ̀ tí o fi hàn nípasẹ̀ àkọọ́lẹ̀ pàṣípààrọ̀, tàbí pípadánù ìpamọ́ tí ìṣiṣẹ́ Zcash tí ó hàn gbangba fà.
+Nym **kò** dáàbò bo ọ́ lọ́wọ́ ẹ̀rọ tí wọ́n ti fọ́ sínú rẹ, sọ́fítíwè Àpò Owó búburú, gbólóhùn ìgbàpadà tí a ṣí payá, ìdánimọ̀ tí o ṣí payá nípasẹ̀ àkáǹtì ilé pàṣípààrọ̀, tàbí ìpàdánù Àṣírí tí ìṣe Zcash Gbangba fa.
 
-## Atilẹyin Nym abinibi: lo eyi ni akọkọ nigbati o ba wa
+## Ìtìlẹ́yìn Nym abinibi: kọ́kọ́ lo èyí tí ó bá wà
 
-Nym kede ni Oṣu Kẹsan ọjọ 24, ọdun 2026 pe iṣẹ ifunni agbegbe Zcash rẹ ti pari ati pe atilẹyin mixnet abinibi n firanṣẹ ni awọn apamọwọ Zcash gidi.
+Nym kéde ní Oṣù Kẹ́sàn-án 24, 2026 pé iṣẹ́ Zcash Owó ìtìlẹ́yìn Agbègbè rẹ ti parí, àti pé ìtìlẹ́yìn mixnet abinibi ti ń dé sínú àwọn Àpò Owó Zcash gidi.
 
-### Àpò owó Zingo!
+### Àpò Owó Zingo!
 
-Zingo PC ní ọkọ̀ Nym ìbílẹ̀ kan. Zingo Mobile tún ń fi Mixnet Mode ránṣẹ́ lórí iOS àti Android nípa lílo àwòkọ Nym nínú app.
+Zingo PC ní ìrìnkèrindò Nym abinibi. Zingo Mobile tún ní Ipo Mixnet lórí iOS àti Android, ó sì ń lo aṣojú Nym inú ìṣàfilọ́lẹ̀.
 
-Ìwà lọ́wọ́lọ́wọ́ tí Zingo:
+Ìṣe lọ́wọ́lọ́wọ́ tí Zingo ṣàkọsílẹ̀ ni:
 
-- Iṣakoso Nym wa labẹ **Awọn Eto → Nym Mixnet**.
-- Fifiranṣẹ isanwo ni a gbe nipasẹ mixnet.
-- Àwọn ìṣíkiri ìṣíkiri Ironwood tẹ̀lé ipa ọ̀nà ìfiránṣẹ́ kan náà tí a dáàbò bò.
-- Àwọn ìbéèrè owó ZEC ni a tún máa ń lò nípasẹ̀ mixnet.
-- Fífiránṣẹ́ kò ní sí ní pípa nígbà tí a bá ti mú Nym ṣiṣẹ́: tí ìrìnnà mixnet kò bá sí, a kò ní fi ìsanwó ránṣẹ́ ní ìdákẹ́jẹ́ẹ́ lórí clearnet.
-- **A kò tíì lo àsopọ̀mọ́ra ẹ̀wọ̀n láti inú mixnet** lọ́wọ́lọ́wọ́ nínú Zingo PC. Àwọn bulọ́ọ̀kì kékeré, ìbéèrè nullifier, àwọn ìfipamọ́ ìṣòwò, ijabọ mempool, àti àwọn àyẹ̀wò ìlera olupin ṣì ń lo ìsopọ̀ olupin déédéé.
+- Ìṣàkóso Nym wà lábẹ́ **Settings → Nym Mixnet**.
+- A máa ń fi ìsanwó ránṣẹ́ nípasẹ̀ mixnet.
+- Ìfiránṣẹ́ ìṣípò Ironwood náà ń gba ọ̀nà ìfìránṣẹ́ ààbò kan náà.
+- Àwọn ìbéèrè iye owó ZEC náà ń gba ọ̀nà nípasẹ̀ mixnet.
+- Ìfìránṣẹ́ máa ń kùnà dípò kí ó yí ọ̀nà padà ní ìkọ̀kọ̀ nígbà tí Nym bá ṣiṣẹ́: bí ìrìnkèrindò mixnet kò bá sí, a kì í fi ìsanwó ránṣẹ́ lórí clearnet láìsọ fún ọ.
+- **Ìmúṣiṣẹ́pọ̀ chain kò gba ọ̀nà mixnet lọ́wọ́lọ́wọ́** nínú Zingo PC. Àwọn búlọ́ọ̀kù kéékèèké, àwọn ìbéèrè nullifier, gbígbà Ìṣípò Owó, ìrìnkèrindò mempool, àti àyẹ̀wò ìlera olupin ṣì ń lo ìsopọ̀ olupin déédéé.
 
-Ìyàtọ̀ yẹn ṣe pàtàkì: Ìṣọ̀kan ìbílẹ̀ Zingo's ń dáàbò bo ipa ọ̀nà ìsopọ̀mọ́ra tó ga jùlọ, ṣùgbọ́n kò tí ì jẹ́ ọ̀nà ìsopọ̀mọ́ra ẹ̀rọ gbogbo-ẹ̀rọ.
+Ìyàtọ̀ yìí ṣe pàtàkì: Ìṣọ̀kan abinibi Zingo ń dáàbò bo ọ̀nà ìkéde Ìṣípò Owó tí ó ní ìsopọ̀ jù lọ, ṣùgbọ́n kò tíì jẹ́ tánẹ́lì Nẹ́tíwọ́ọ̀kì fún gbogbo ẹ̀rọ.
 
-Tí àpẹẹrẹ ìhalẹ̀mọ́ rẹ bá tún nílò fífi ìjápọ̀ ìṣiṣẹ́ pa mọ́ kúrò lọ́wọ́ olupin náà, lo ọ̀nà ìpamọ́ ìpele ètò bíi NymVPN ní àfikún sí òye ìdúró àti ìṣòro tí èyí ń mú wá.
+Bí àwòṣe ewu rẹ bá tún béèrè pé kí a fi ìrìnkèrindò ìmúṣiṣẹ́pọ̀ pamọ́ fún olupin, lo tánẹ́lì Àṣírí ẹ̀rọ-ṣiṣẹ́ bíi NymVPN pẹ̀lú, kí o sì mọ̀ pé èyí máa ń mú ìdádúró àti dídíjú sí i.
 
 Àwọn orísun:
 
@@ -56,20 +56,20 @@ Tí àpẹẹrẹ ìhalẹ̀mọ́ rẹ bá tún nílò fífi ìjápọ̀ ìṣi
 
 ### Zkool
 
-Nym ròyìn pé **Zkool** ń ṣe àtìlẹ́yìn fún sísopọ̀ mọ́ ètò Zcash RPC lórí Nym mixnet nípa lílo ìyípadà àbínibí.
+Nym sọ pé **Zkool** ti ń ṣe àtìlẹ́yìn báyìí fún sísopọ̀ mọ́ ètò RPC Zcash lórí mixnet Nym nípa lílo ìṣàkóso abinibi.
 
-Zkool ni arọ́pò YWallet. Iṣẹ́ àgbékalẹ̀ rẹ̀ tún ń ṣe àtìlẹ́yìn fún iṣẹ́ ìṣojú Tor àti iṣẹ́ oníṣẹ́ fún àwọn ìsopọ̀ olupin Zcash.
+Zkool ni arọ́pò YWallet tí wọ́n ń tọ́jú ní ṣíṣe lọ́wọ́lọ́wọ́. Iṣẹ́ náà tún ń ṣe àtìlẹ́yìn fún ṣíṣe aṣojú Tor àti àwọn iṣẹ́ alubosa fún àwọn ìsopọ̀ olupin Zcash.
 
-Fẹ́ràn àṣàyàn Nym Zkool's dípò gbígbìyànjú láti fipá mú kí YWallet àtijọ́ kan ṣẹ̀dá rẹ̀ nípasẹ̀ ọ̀nà aṣojú tí kò ní ìwé àṣẹ.
+Yan àṣàyàn Nym abinibi ti Zkool dípò gbígbìyànjú láti fipá mú àkójọpọ̀ YWallet àtijọ́ gba ọ̀nà aṣojú tí a kò ṣàkọsílẹ̀.
 
 Àwọn orísun:
 
 - https://nym.com/blog/nym-mixnet-zcash-wallets
 - https://github.com/hhanh00/zkool2
 
-### Àìsàn
+### Nozy
 
-NozyWallet tun ni awọn ipa ọna gbigbe Nym-aware. Iṣe rẹ lọwọlọwọ ṣe atilẹyin fun gbigbe ifilọlẹ iṣowo ti njade lori mixnet Nym ati ipa ọna Nym dVPN lọtọ fun amuṣiṣẹpọ-bulọọki compact-block. Wo awọn wọnyi bi awọn aabo ti o yatọ dipo ki o ro pe gbogbo ibeere apamọwọ lo mixnet laifọwọyi.
+NozyWallet tún ní àwọn ọ̀nà ìrìnkèrindò tó mọ̀ nípa Nym. Ìmúṣẹ́ lọ́wọ́lọ́wọ́ rẹ̀ ń ṣe àtìlẹ́yìn fún ṣíṣe ìdarí fífi Ìṣípò Owó jáde lórí mixnet Nym àti ọ̀nà dVPN Nym ọ̀tọ̀ fún ìmúṣiṣẹ́pọ̀ búlọ́ọ̀kù kéékèèké. Ka àwọn wọ̀nyí sí ààbò ọ̀tọ̀ọ̀tọ̀; má ṣe rò pé gbogbo ìbéèrè Àpò Owó ló máa ń lo mixnet láìṣàyẹ̀wò.
 
 Àwọn orísun:
 
@@ -79,137 +79,137 @@ NozyWallet tun ni awọn ipa ọna gbigbe Nym-aware. Iṣe rẹ lọwọlọwọ
 
 ### Zodl
 
-Zodl ní **Tor Protection** nínú rẹ̀ lọ́wọ́lọ́wọ́, kì í ṣe ìṣọ̀kan Nym ìbílẹ̀ kan náà tí a ṣàlàyé lókè fún Zingo, Zkool, àti Nozy.
+Zodl ní **Ààbò Tor** tí a ṣe sínú rẹ̀ lọ́wọ́lọ́wọ́, èyí tí kì í ṣe ìṣọ̀kan Nym abinibi kan náà gẹ́gẹ́ bí èyí tí a ṣàlàyé lókè fún Zingo, Zkool, àti Nozy.
 
-Ẹ̀yà ara Tor Zodl's le darí ìfiránṣẹ́ ìṣòwò, ìgbàpadà ìṣòwò-dátà, ìbéèrè fún owó pàṣípààrọ̀, àti àwọn ìpè API ẹni-kẹta lórí Tor. Nym sọ ní ọjọ́ kẹrìndínlógún oṣù kẹsàn-án ọdún 2026 pé ó ṣì wà ní ìjíròrò pẹ̀lú ẹgbẹ́ Zodl nípa ìṣọ̀kan mixnet gbígbòòrò.
+Ẹ̀yà Tor ti Zodl lè darí fífi Ìṣípò Owó jáde, gbígba dátà Ìṣípò Owó, àwọn ìbéèrè oṣùwọ̀n pàṣípààrọ̀, àti àwọn ìpè API ẹnikẹta gba ọ̀nà Tor. Nym sọ ní Oṣù Kẹ́sàn-án 24, 2026 pé ìjíròrò tó ń lọ lọ́wọ́ pẹ̀lú ẹgbẹ́ Zodl nípa ìṣọ̀kan mixnet tó gbòòrò ṣì ń lọ lọ́wọ́.
 
-Fún Zodl lónìí, lo èyíkéyí:
+Fún Zodl lónìí, lo ọ̀kan nínú àwọn wọ̀nyí:
 
-- Ààbò Tor Zodl's ti kọ sílẹ̀, tàbí
-- NymVPN ipele-sisẹmu ti ibi-afẹde rẹ ba jẹ lati dari ijabọ ẹrọ gbogbogbo ti apamọwọ nipasẹ Nym.
+- Ààbò Tor tí Zodl ṣàkọsílẹ̀, tàbí
+- NymVPN ẹ̀rọ-ṣiṣẹ́ bí ète rẹ bá jẹ́ láti darí ìrìnkèrindò gbogbogbò ti ẹ̀rọ Àpò Owó gba ọ̀nà Nym.
 
-Má ṣe rò pé Tor àti Nym jẹ́ àwọn ohun èlò tí a lè fi ṣe àyípadà nínú àpò owó nítorí pé àwọn méjèèjì jẹ́ àwọn nẹ́tíwọ́ọ̀kì ìpamọ́.
+Má ṣe rò pé Tor àti Nym jẹ́ ìrìnkèrindò tí a lè fi rọ́pò ara wọn nínú Àpò Owó nítorí pé àwọn méjèèjì jẹ́ àwọn Nẹ́tíwọ́ọ̀kì Àṣírí.
 
-Àwọn ètò Zodl Tor:
+Zodl Tor àwọn ètò:
 
-**Diẹ sii → Awọn ẹya ara ẹrọ to ti ni ilọsiwaju → Beta: Idaabobo Tor → Mu ṣiṣẹ → Fipamọ awọn iyipada**
+**More → Advanced Features → Beta: Tor Protection → Enable → Save changes**
 
 Àwọn orísun:
 
 - https://support.zodl.com/article/17-enabling-tor-protection
 - https://nym.com/blog/nym-mixnet-zcash-wallets
 
-## Isubu: NymVPN ipele-sisẹmu
+## Ọ̀nà ìgbàpadà: NymVPN ẹ̀rọ-ṣiṣẹ́
 
-Èyí ni àṣàyàn Nym tó báramu jùlọ nítorí pé kò nílò àpò owó láti lóye àwọn ètò ìṣàfihàn Nym-specific.
+Èyí ni àṣàyàn Nym tó bá ọ̀pọ̀lọpọ̀ nǹkan mu jù lọ, nítorí pé kò béèrè pé kí Àpò Owó mọ bí a ṣe ń ṣètò aṣojú pàtó fún Nym.
 
-### 1. Fi NymVPN sori ẹrọ
+### 1. Fi NymVPN sí ẹ̀rọ
 
-Ṣe igbasilẹ NymVPN nikan lati oju opo wẹẹbu osise Nym's tabi ile itaja pẹpẹ osise kan:
+Ṣe ìgbàsílẹ̀ NymVPN láti ojúlé wẹ́ẹ̀bù òṣìṣẹ́ Nym nìkan tàbí láti ilé ìtajà ìṣàfilọ́lẹ̀ òṣìṣẹ́ kan:
 
 - https://nym.com/
 - https://nym.com/blog/nymvpn-v2026.12
 
-NymVPN ṣe atilẹyin fun Android, iOS, Linux, Windows, ati macOS.
+NymVPN ń ṣe àtìlẹ́yìn fún Android, iOS, Linux, Windows, àti macOS.
 
 ### 2. Yan ipo Mixnet
 
-NymVPN ṣafihan **Ipo Yara**, ipa ọna dVPN 2-hop ti a ṣe iṣapeye fun idaduro kekere, ati ipo Mixnet**, ipa ọna mixnet 5-hop ti a ṣe iṣapeye fun aabo metadata nẹtiwọọki ti o lagbara. Fun iṣẹ apamọwọ ti o ni imọlara, yan ipo Mixnet ki o duro titi ti alabara yoo fi royin pe asopọ naa ti wa ni idasilẹ ṣaaju ṣiṣi tabi isọdọtun apamọwọ naa.
+NymVPN ní **Ipo Yára**, ọ̀nà dVPN ìfò 2 kan tí a mú dára sí fún ìdádúró kékeré, àti **Ipo Mixnet**, ọ̀nà mixnet ìfò 5 kan tí a mú dára sí fún ààbò tó lágbára sí i lòdì sí ìtújáde àlàyé Nẹ́tíwọ́ọ̀kì. Fún ìṣe Àpò Owó tó ní ìmọ̀lára, yan ipo Mixnet, kí o sì dúró títí oníbàárà náà yóò fi sọ pé ìsopọ̀ ti fìdí múlẹ̀ kí o tó ṣí tàbí tún Àpò Owó ṣe.
 
-### 3. Fi apamọwọ silẹ lori awọn eto nẹtiwọọki deede
+### 3. Fi àwọn ètò Nẹ́tíwọ́ọ̀kì déédéé sílẹ̀ fún Àpò Owó
 
-Nígbà tí ètò ìṣiṣẹ́ bá ti ń yí àwọn ènìyàn padà nípasẹ̀ NymVPN, ọ̀pọ̀lọpọ̀ àwọn àpò owó kò nílò àwọn ètò ìṣàpẹẹrẹ àdáni.
+Tí ẹ̀rọ-ṣiṣẹ́ bá ti ń darí ìrìnkèrindò nípasẹ̀ NymVPN tẹ́lẹ̀, ọ̀pọ̀ Àpò Owó kò nílò àwọn ètò aṣojú àkànṣe.
 
-Ṣí àpò owó náà déédéé kí o sì jẹ́ kí ó dọ́gba.
+Ṣí Àpò Owó bí o ṣe máa ń ṣe, kí o sì jẹ́ kí ó mú ara rẹ̀ ṣiṣẹ́pọ̀.
 
-Tí NymVPN bá fi àṣírí ihò ìfàsẹ́yìn hàn lórí ìtàkùn rẹ, jẹ́rìí sí i pé àpò owó náà wà nínú ihò ìfàsẹ́yìn tí a dáàbò bò**, kì í ṣe sí àkójọ ìfòpinsí tàbí ìyọkúrò.
+Bí NymVPN bá ní ìdarí ìpín tánẹ́lì lórí ẹ̀rọ rẹ, jẹ́rìí pé Àpò Owó wà **nínú tánẹ́lì ààbò**, tí kò sì sí lórí àkójọ àwọn tí a yọ kúrò tàbí tí a gbà wọlé láìlo tánẹ́lì.
 
-### 4. Ṣe àyẹ̀wò ọ̀nà abẹ́lẹ̀ kí o tó lo àpò owó náà
+### 4. Ṣàyẹ̀wò tánẹ́lì kí o tó lo Àpò Owó
 
-Ayẹwo ipele eto ti o rọrun kan:
+Àyẹ̀wò ẹ̀rọ-ṣiṣẹ́ tó rọrùn:
 
-1. Ge asopọ NymVPN.
-2. Ṣèbẹ̀wò sí iṣẹ́ àyẹ̀wò IP gbogbogbò, tàbí lórí kọ̀ǹpútà alágbèéká:
+1. Ge ìsopọ̀ NymVPN.
+2. Ṣèbẹ̀wò sí iṣẹ́ gbogbogbò fún ṣíṣàyẹ̀wò IP, tàbí lórí ẹ̀rọ ìkọ̀wé ṣiṣẹ́:
 
    ```bash
    curl https://api.ipify.org
    ```
 
-3. Ṣe igbasilẹ IP ti o han.
-4. So NymVPN pọ mọ ipo Mixnet.
-5. Tún ṣe àyẹ̀wò náà.
+3. Kọ IP tí a rí sílẹ̀.
+4. Sopọ̀ mọ́ NymVPN ní ipo Mixnet.
+5. Tún àyẹ̀wò náà ṣe.
 
-IP gbogbo eniyan ti o han yẹ ki o yipada.
+IP gbogbogbò tí a rí yẹ kí ó yí padà.
 
-Èyí fi hàn pé ọ̀nà ìṣàn ẹ̀rọ náà jẹ́rìí sí i. Kò fi hàn pé gbogbo ìbéèrè tí àpò owó kan bá béèrè máa ń tẹ̀lé ọ̀nà kan náà tí àpù tàbí OS bá ní àwọn òfin ìtọ́sọ́nà pàtàkì.
+Èyí jẹ́rìí sí tánẹ́lì ẹ̀rọ-ṣiṣẹ́. Kò **jẹ́rìí** pé gbogbo ìbéèrè tí Àpò Owó pàtó kan bá ṣe ń gba ọ̀nà kan náà bí ìṣàfilọ́lẹ̀ tàbí ẹ̀rọ-ṣiṣẹ́ bá ní àwọn òfin ìdarí pàtàkì.
 
-Fun idaniloju diẹ sii lori tabili:
+Fún ìdánilójú sí i lórí ẹ̀rọ ìkọ̀wé:
 
-- ṣe àyẹ̀wò ilana apamọwọ pẹlu atẹle nẹtiwọọki ti eto iṣẹ,
-- rí i dájú pé kò sí ìyọkúrò ihò-ìpín,
-- jẹrisi awọn iyipada ihuwasi apamọwọ ti a reti ti o ba ti ge asopọ NymVPN.
+- ṣe àyẹ̀wò ìlànà Àpò Owó pẹ̀lú irinṣẹ́ àbójútó Nẹ́tíwọ́ọ̀kì ẹ̀rọ-ṣiṣẹ́,
+- jẹ́rìí pé kò sí ìyọkúrò nínú tánẹ́lì ìpín,
+- jẹ́rìí pé ìṣe Àpò Owó tí a retí máa ń yí padà tí a bá ge ìsopọ̀ NymVPN.
 
-Má ṣe fi àwọn àwòrán tí ó ní àdírẹ́sì àpò owó, ìwọ̀nba owó, ìdánimọ̀ ìṣòwò, àdírẹ́sì IP, tàbí ohun èlò ìgbàpadà hàn nígbà tí o bá ń ṣe àtúnṣe.
+Má ṣe fi àwọn fọ́tò ìbòjú tó ní àwọn Àdírẹ́sì Àpò Owó, ìwọ̀ntúnwọ̀nsì owó, àwọn ID Ìṣípò Owó, àwọn Àdírẹ́sì IP, tàbí ohun èlò ìgbàpadà hàn ní gbangba nígbà tó o bá ń yanjú ìṣòro.
 
-## Ipo aṣoju NymVPN dApp / apamọwọ
+## Ipo aṣojú dApp / Àpò Owó NymVPN
 
-NymVPN tun ṣafihan ipo aṣoju app-ati-apamọwọ nipa lilo ipa ọna SOCKS5 / RPC nipasẹ mixnet.
+NymVPN tún ní ipo aṣojú fún ìṣàfilọ́lẹ̀ àti Àpò Owó tí ń lo ìdarí SOCKS5 / RPC nípasẹ̀ mixnet.
 
-Àkọsílẹ̀ ìṣètò gbogbogbòò Nym's fi èyí hàn ní pàtàkì pẹ̀lú ìṣètò RPC ti ara Ethereum. Ó wúlò fún sọ́fítíwètì tí ó ṣe àtìlẹ́yìn fún ọ̀nà proxy/RPC gbogbogbò tí ó báramu, ṣùgbọ́n kò yẹ kí a rò pé ó ń ṣiṣẹ́ pẹ̀lú gbogbo àpò Zcash.
+Àkọsílẹ̀ ìṣètò gbogbogbò ti Nym fi èyí hàn jù lọ pẹ̀lú ìṣètò RPC irú Ethereum. Ó wúlò fún sọ́fítíwè tó ṣe àtìlẹ́yìn pàtó fún ọ̀nà aṣojú/RPC gbogbogbò tó bá mu, ṣùgbọ́n kò yẹ kí a **rò** pé yóò ṣiṣẹ́ pẹ̀lú gbogbo Àpò Owó Zcash.
 
-Lo ipa ọna yii nikan nigbati awọn iwe apamọwọ funrararẹ ba jẹrisi atilẹyin aṣoju ti o baamu tabi RPC.
+Lo ọ̀nà yìí kìkì nígbà tí àkọsílẹ̀ Àpò Owó fúnra rẹ̀ bá jẹ́rìí pé ó ń ṣe àtìlẹ́yìn fún aṣojú tàbí RPC tó bá mu.
 
-Bí bẹ́ẹ̀ kọ́, o fẹ́:
+Bí bẹ́ẹ̀ kọ́, yan:
 
-- ìṣọ̀kan Nym ti àpò owó náà, tàbí
-- ipele-eto NymVPN.
+- ìṣọ̀kan Nym abinibi ti Àpò Owó, tàbí
+- NymVPN ẹ̀rọ-ṣiṣẹ́.
 
-## Awọn iṣowo iṣẹ ṣiṣe ati akoko ipari
+## Ìyípadà ìṣe àti àkókò ìdádúró
 
-Mixnets mọ̀ọ́mọ̀ ṣe ìtajà iyara fún ààbò metadata tó lágbára sí i.
+Mixnet máa ń fi iyára rúbọ mọ̀ọ́mọ̀ kí ààbò ìtújáde àlàyé lè lágbára sí i.
 
-Reti ipa ti o ṣeeṣe lori:
+Rétí pé ó lè ní ipa lórí:
 
-- amuṣiṣẹpọ apamọwọ akọkọ,
-- awọn amuṣiṣẹpọ gbigba-soke nla,
-- awọn ibeere itan-iṣowo,
-- Awọn akoko idaduro RPC,
-- Awọn ipe API ẹni-kẹta.
+- ìmúṣiṣẹ́pọ̀ Àpò Owó àkọ́kọ́,
+- àwọn ìmúṣiṣẹ́pọ̀ ìmúgbàbọ̀ ńlá,
+- àwọn ìbéèrè ìtàn Ìṣípò Owó,
+- àwọn ìgbà ìdádúró RPC tó kọjá ààlà,
+- àwọn ìpè API ẹnikẹta.
 
 Ìtọ́sọ́nà tó wúlò:
 
-- Bẹrẹ pẹlu awọn eto Nym aiyipada.
-- Reti pe amuṣiṣẹpọ akọkọ tabi amuṣiṣẹpọ igba pipẹ yoo gba akoko pipẹ.
-- Tún gbìyànjú àkókò ìsinmi kí o tó sọ àwọn ètò ìpamọ́ di aláìlera.
-- Yẹra fún yíyípadà àwọn ipò ìpamọ́ lẹ́ẹ̀kọ̀ọ̀kan kí ìṣòwò tó ṣe pàtàkì.
-- Tí o bá lo ọ̀nà tó yára jù fún ìṣọ̀kanpọ̀pọ̀, mọ̀ pé àwọn ẹ̀rọ ìbánisọ̀rọ̀ tí a ti kàn sí lè kíyèsí ìdámọ̀ nẹ́tíwọ́ọ̀kì rẹ ní àkókò yẹn.
-- Fún Zingo PC pàtó, rántí pé ọkọ̀ Nym ìbílẹ̀ rẹ̀ ń dáàbò bo àwọn ìfiránṣẹ́ àti wíwá owó lọ́wọ́lọ́wọ́, nígbàtí ìṣọ̀kan náà ṣì wà ní tààrà.
+- Bẹ̀rẹ̀ pẹ̀lú àwọn ètò Nym àiyipada.
+- Rétí pé ìmúṣiṣẹ́pọ̀ àkọ́kọ́ tàbí ìmúṣiṣẹ́pọ̀ ìmúgbàbọ̀ gígùn yóò gba àkókò púpọ̀ sí i.
+- Tún ìgbà ìdádúró tó kọjá ààlà gbìyànjú kí o tó dín àwọn ètò Àṣírí kù.
+- Má ṣe yí àwọn ipo Àṣírí padà léraléra lẹ́sẹ̀kẹsẹ̀ ṣáájú Ìṣípò Owó tó ní ìmọ̀lára.
+- Bí o bá lo ọ̀nà tó yára fún ìmúṣiṣẹ́pọ̀ ńláńlá, mọ̀ pé ètò ìbánisọ̀rọ̀ tí o kàn sí lè rí ìdánimọ̀ Nẹ́tíwọ́ọ̀kì gidi rẹ ní àkókò yẹn.
+- Ní ti Zingo PC pàtó, rántí pé ìrìnkèrindò Nym abinibi rẹ̀ ń dáàbò bo àwọn ìfìránṣẹ́ àti ìṣàyẹ̀wò iye owó lọ́wọ́lọ́wọ́, nígbà tí ìmúṣiṣẹ́pọ̀ ṣì ń gba ọ̀nà tààrà.
 
-## Àwọn ohun tí a ronú nípa rẹ̀ lórí fóònù alágbéká
+## Àwọn ohun tó yẹ ká gbé yẹ̀wò lórí fóònù alágbèéká
 
-Lórí Android àti iOS, ọ̀nà VPN ẹ̀rọ ìṣiṣẹ́ sábà máa ń jẹ́ ọ̀nà tó rọrùn jùlọ láti darí ìjáde gbogbogbòò nípasẹ̀ NymVPN: so NymVPN pọ̀ ní àkọ́kọ́, lẹ́yìn náà ṣí àpò náà.
+Lórí Android àti iOS, ihò VPN ẹ̀rọ-ṣiṣẹ́ sábà máa ń jẹ́ ọ̀nà tó rọrùn jù lọ láti darí ìrìnkèrindò gbogbogbò Àpò Owó gba ọ̀nà NymVPN: kọ́kọ́ so NymVPN pọ̀, lẹ́yìn náà ṣí Àpò Owó.
 
-Tí VPN mìíràn, firewall, tàbí ad blocker VPN agbègbè bá ti wà ní ojú-ọ̀nà VPN ètò náà, àwọn ọjà méjèèjì lè má lè ṣiṣẹ́ ní àkókò kan náà. Jẹ́rìí ipò VPN ètò ìṣiṣẹ́ kí o tó rò pé àpò owó náà wà ní ààbò.
+Bí VPN míì, ogiriina, tàbí ìdènà ìpolówó tó ń lo VPN agbègbè bá ti ń lo ìsopọ̀ VPN ẹ̀rọ-ṣiṣẹ́, ó ṣeé ṣe kí àwọn ọjà méjèèjì má lè ṣiṣẹ́ lẹ́ẹ̀kan náà. Ṣàyẹ̀wò ipò VPN ẹ̀rọ-ṣiṣẹ́ kí o tó rò pé Àpò Owó wà lábẹ́ ààbò.
 
-## Àtòjọ àwòṣe ewu
+## Àkójọ àyẹ̀wò àwòṣe ewu
 
-Ṣaaju ki o to gbẹkẹle eto naa, beere:
+Kí o tó gbẹ́kẹ̀ lé ìṣètò náà, bi ara rẹ pé:
 
-- Ṣé mo ń lo àwọn àdírẹ́sì Zcash tí a fi ààbò pamọ́ níbi tí ó bá yẹ?
-- Ṣé àpò owó mi ní àtìlẹ́yìn Nym ti ìbílẹ̀?
-- Tí ó bá rí bẹ́ẹ̀, ọ̀nà wo gan-an ni ìṣọ̀kan ìbílẹ̀ náà ń dáàbò bò?
-- Tí mo bá nílò ààbò tó gbòòrò, ṣé NymVPN ti sopọ̀ mọ́ra kí àpò owó tó bẹ̀rẹ̀ iṣẹ́ nẹ́tíwọ́ọ̀kì?
-- Ṣé òfin ìpínyà-ìlànà ni a kò fi àpò owó náà sílẹ̀?
-- Ṣé mo gbẹ́kẹ̀lé ipò ìṣàpẹẹrẹ kan tí àpò owó náà ń ṣàkọsílẹ̀ ní gidi?
-- Ṣé mo ń sọ̀dá ìdánimọ̀ nípasẹ̀ pàṣípààrọ̀, ìpàdé ẹ̀rọ aṣàwárí, API ẹni-kẹta, tàbí àdírẹ́sì tí ó hàn gbangba?
-- Ṣé mo ti múra tán fún ìṣiṣẹ́pọ̀ díẹ̀díẹ̀ àti àkókò ìsinmi lẹ́ẹ̀kọ̀ọ̀kan?
+- Ṣé mo ń lo àwọn Àdírẹ́sì Zcash Tí a dáàbò bò níbi tó yẹ?
+- Ṣé Àpò Owó mi ní ìtìlẹ́yìn Nym abinibi?
+- Bí ó bá rí bẹ́ẹ̀, irú ìrìnkèrindò wo gan-an ni ìṣọ̀kan abinibi yẹn ń dáàbò bo?
+- Bí mo bá nílò ààbò tó gbòòrò sí i, ṣé NymVPN ti sopọ̀ kí Àpò Owó tó bẹ̀rẹ̀ ìṣe Nẹ́tíwọ́ọ̀kì?
+- Ṣé òfin ìdarí tánẹ́lì ìpín kan ti yọ Àpò Owó kúrò?
+- Ṣé mo gbẹ́kẹ̀ lé ipo aṣojú kan tí àkọsílẹ̀ Àpò Owó sọ pé ó ń ṣe àtìlẹ́yìn fún?
+- Ṣé mo ń ṣí ìdánimọ̀ mi payá nípasẹ̀ ilé pàṣípààrọ̀, ìgbà ìlò aṣàwákiri, API ẹnikẹta, tàbí Àdírẹ́sì Gbangba?
+- Ṣé mo ti múra sílẹ̀ fún ìmúṣiṣẹ́pọ̀ tó lọra sí i àti àwọn ìgbà ìdádúró tó kọjá ààlà lẹ́ẹ̀kọ̀ọ̀kan?
 
-## Àwọn Orísun
+## Àwọn orísun
 
-- Nym: Nym mixnet n gbe ni awọn apamọwọ Zcash bayi, Oṣu Kẹsan Ọjọ 24, Ọdun 2026: https://nym.com/blog/nym-mixnet-zcash-wallets
-- Ìwà Zingo PC Nym: https://github.com/zingolabs/zingo-pc#the-nym-mixnet
-- Gbigbe Zingo Mobile Nym: https://github.com/zingolabs/zingo-mobile
-- Ibi ipamọ Zkool: https://github.com/hhanh00/zkool2
-- NozyWallet Nym iṣẹ irinna: https://github.com/LEONINE-DAO/Nozy-wallet
+- Nym: mixnet Nym ti ń ṣiṣẹ́ báyìí nínú àwọn Àpò Owó Zcash, Oṣù Kẹ́sàn-án 24, 2026: https://nym.com/blog/nym-mixnet-zcash-wallets
+- Ìṣe Nym ti Zingo PC: https://github.com/zingolabs/zingo-pc#the-nym-mixnet
+- Ìrìnkèrindò Nym Mobile ti Zingo: https://github.com/zingolabs/zingo-mobile
+- Ibi ìkópamọ́ kóòdù Zkool: https://github.com/hhanh00/zkool2
+- Iṣẹ́ ìrìnkèrindò Nym ti NozyWallet: https://github.com/LEONINE-DAO/Nozy-wallet
 - NymVPN v2026.12: https://nym.com/blog/nymvpn-v2026.12
-- Ààbò Zodl Tor: https://support.zodl.com/article/17-enabling-tor-protection
+- Ààbò Tor ti Zodl: https://support.zodl.com/article/17-enabling-tor-protection

@@ -1,914 +1,280 @@
-# BTCPay Server pẹ̀lú Àtìlẹ́yìn Zcash: Ìtọ́sọ́nà Kíkún fún Fífi Sílẹ̀ àti Ìṣọ̀kan
+<a href="https://github.com/zechub/zechub/edit/main/site/guides/BTCPayServer_Zcash_Plugin.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ìwé"/>
+</a>
 
-BTCPay Server gba awọn iṣowo ori ayelujara laaye lati gba awọn sisanwo cryptocurrency taara, laisi awọn alarina tabi awọn olutọju. Itọsọna yii yoo ṣe itọsọna rẹ nipasẹ gbogbo ilana ti ṣeto BTCPay Server pẹlu atilẹyin abinibi fun awọn sisanwo Zcash ti a daabobo.
+# BTCPay Server pẹ̀lú Ìrànlọ́wọ́ Zcash: Ìtọ́sọ́nà Fífi Sílẹ̀ àti Ìsopọ̀ Pípé
 
-> Ìwé yìí dá lórí bí a ṣe lè so Zcash pọ̀ mọ́ BTCPay Server rẹ. 
-> Ó ṣe àtìlẹ́yìn fún àwọn ètò **full node (Zebra)** àti **lightwalletd-based setups**.
+BTCPay Server ń jẹ́ kí oníṣòwò ṣẹ̀dá àwọn risíìtì kí ó sì gba ZEC tààrà sí Àpò Owó tí òun ń ṣàkóso. Pílágììnì Zcash ń so ilé ìtajà kọ̀ọ̀kan pọ̀ mọ́ àkáǹtì ìgbàwọlé ọ̀tọ̀ nípasẹ̀ viewing key, kí olupin ìsanwó lè rí àwọn ìsanwó láìní àwọn kọ́kọ́rọ́ tí a nílò láti ná wọn lọ́wọ́.
 
----
+Ìtọ́sọ́nà yìí ṣe àlàyé pílágììnì **Zcash 2.0.0**, tí a tú síta ní **30 Oṣù kọkànlá 2026**, àti fífi Docker sí iṣẹ́ lọ́nà òṣìṣẹ́. Ẹ̀dà 2.0 fi Àpò Owó ilé ìtajà púpọ̀ sí i, ẹ̀yìn-ètò Zkool GraphQL, àti àwọn ìfitónilétí mempool kún un. Ẹ̀dà BTCPay Server tó kéré jù tí ó sọ pé ó nílò ni **2.3.7**. Wo [àwọn àkọsílẹ̀ ìtújáde](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0) àti [àwọn ohun tí pílágììnì nílò](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/ZCashPlugin.cs).
 
-## Atọka akoonu
+> Ṣé o ti ń gba ZEC pẹ̀lú pílágììnì àtijọ́? Ka [Gbígbé ilé ìtajà tó ti wà sí ẹ̀dà tuntun](#upgrading-an-existing-store) kí o tó yí pílágììnì tàbí iṣẹ́ Àpò Owó padà. A kì í yí Àpò Owó àgbáyé àtijọ́ padà sí Àpò Owó ilé ìtajà kọ̀ọ̀kan fúnra rẹ̀.
 
-- [Kí ló dé tí o fi lo BTCPay Server pẹ̀lú Zcash](#Why-Use-BTCPay-Server-with-Zcash)
-- [Báwo ni BTCPay Server ṣe ń ṣiṣẹ́](#How-BTCPay-Server-Works)
-- [Ibo ni a ti n tọju owo naa? Ta ni o n ṣakoso awọn bọtini ikọkọ?](#Where-Are-Funds-Stored-Who-Controls-the-Private-Keys)
-- [Bí a ṣe le ṣètò BTCPay Server fún gbígba Zcash](#How-to-Set-Up-BTCPay-Server-for-Accepting-Zcash)
-  - [Ṣíṣe ìfiránṣẹ́ BTCPay Server pẹ̀lú ìrànlọ́wọ́ Zcash](#Deploying-BTCPay-Server-with-Zcash-Support)
-  - [Ṣíṣiṣẹ́ Kún Kún Zcash Tirẹ̀ (Zebra + lightwalletd)](#Running-Your-Own-Zcash-Full-Node)
-  - [Sísopọ̀ mọ́ Nódì lightwalletd kan (Ìṣètò Àṣà)](#Connecting-to-an-External-Lightwalletd-Node)
-  - [Ṣe àtìlẹ́yìn fún BTCPay Server nílé pẹ̀lú Cloudflare Tunnel](#Hosting-BTCPay-Server-at-Home-with-Cloudflare-Tunnel)
-- [Ṣíṣeto Plugin Zcash nínú Ìbánisọ̀rọ̀ Wẹ́ẹ̀bù BTCPay Server](#Configuring-the-Zcash-Plugin-in-the-BTCPay-Server-Web-Interface)
-- [Ṣíṣe àfikún BTCPay Server pẹ̀lú ojú òpó wẹ́ẹ̀bù rẹ](#Integrating-BTCPay-Server-with-Your-Website)
-  - [Ìṣọ̀kan API](#API-Integration)
-    - [Ṣíṣẹ̀dá Kọ́kọ́rọ́ API kan](#Generating-an-API-Key)
-    - [Àpẹẹrẹ: Ṣíṣẹ̀dá Ìwé Ìsanwó nípasẹ̀ API](#Example-Creating-an-Invoice-via-API)
-    - [Ṣíṣeto Webhook kan](#Setting-Up-a-Webhook-Optional)
-  - [Ìṣọ̀kan CMS](#CMS-Integration)
-  - [Bọ́tìnì Ìsanwó tàbí Iframe](#Payment-Button-or-Iframe-No-CMS-or-API-Needed)
-- [Ìparí](#Conclusion)
-- [Àwọn ohun àlùmọ́nì](#Resources)
+<a id="table-of-contents"></a>
 
+## Àwọn Àkóónú
 
----
+- [Àṣírí àti ìṣàkóso owó](#privacy-and-control-of-funds)
+- [Fífi BTCPay Server pẹ̀lú Zcash](#installing-btcpay-server-with-zcash) sílẹ̀
+- [Yíyan ìsopọ̀ lightwalletd](#choosing-a-lightwalletd-connection)
+- [Sísopọ̀ Àpò Owó ilé ìtajà](#connecting-a-store-wallet)
+- [Gbígbé ilé ìtajà tó ti wà sí ẹ̀dà tuntun](#upgrading-an-existing-store)
+- [Dídánwò ìsanwó](#testing-a-payment)
+- [Sísopọ̀ ojú-òpó wẹ́ẹ̀bù rẹ](#connecting-your-website)
+- [Gbígbàlejò nílé](#hosting-at-home)
+- [Àkọsílẹ̀ Ìtọ́kasí](#documentation)
 
-## Kí ló dé tí o fi lo BTCPay Server pẹ̀lú Zcash
+<a id="why-use-btcpay-server-with-zcash"></a>
 
-Iṣowo ori ayelujara n gba owo oni-nọmba kiri ayelujara ni kiakia. O yara, agbaye, o si n ṣiṣẹ laisi awọn ile ifowopamọ. Eyi ṣe anfani fun awọn oniṣowo ati awọn alabara. Ṣugbọn awọn alaye pataki kan wa ti ọpọlọpọ awọn eniyan foju kọ.
+## Àṣírí àti ìṣàkóso owó
 
-Nígbà tí a bá ń ṣe àṣẹ, oníbàárà sábà máa ń fúnni ní ìwífún nípa ara ẹni: orúkọ, àdírẹ́sì ìfiránṣẹ́, àti nọ́mbà fóònù. Tí a bá ń san owó náà nípa lílo blockchain gbogbogbòò - bíi Bitcoin, Ethereum, tàbí stablecoins lórí Ethereum tàbí Tron - ìṣòwò náà yóò hàn gbangba fún ìwádìí títí láé.
+Tí a dáàbò bò patapata Zcash payment fi olùránṣẹ́, olùgbà, àti iye owó tí a gbé kúrò pamọ́ fún àwọn olùṣọ́ blockchain gbangba. Ìṣípò Owó náà ṣì wà lórí blockchain, àwọn ìmọ̀ràn bíi Owó Nẹ́tíwọ́ọ̀kì rẹ̀ sì ṣì jẹ́ gbangba. Ìsanwó tó kan Àdírẹ́sì Kírípítò Gbangba máa ń ṣí ìmọ̀ràn ní apá Gbangba yẹn. Wo [Ìṣètò inú ìṣípò Owó Zcash](https://zodl.com/anatomy-of-zcash/).
 
-Ẹnikẹ́ni, láì mọ ohun tí wọ́n pàṣẹ fún, lè:
+Dídáàbò bò kò pa ìsọfúnni tí oníbàárà fún ilé ìtajà rẹ́ rẹ́. Oníṣòwò ṣì mọ àwọn kúlẹ̀kúlẹ̀ àṣẹ àti ìsanwó; olupin ibi tí a ti ń sanwó àti gbogbo iṣẹ́ tó ń bójú tó ìrìnàjò wẹ́ẹ̀bù rẹ̀ náà ní ìwòye tirẹ̀. Dáàbò bo àkọsílẹ̀ oníbàárà àti dátà ìsanwó pẹ̀lú.
 
-- wo ìgbà àti iye tí a san 
-- tọpinpin ibi tí owó náà ti wá àti ibi tí wọ́n lọ 
-- so àdírẹ́sì owó-orí mọ́ ẹni gidi kan tí ó bá ní ìbáṣepọ̀ kankan (fún àpẹẹrẹ, ìmeeli tí ó ti wó tàbí orúkọ ìfiránṣẹ́)
+<a id="how-btcpay-server-works"></a>
 
-Èyí túmọ̀ sí wípé ríra kan ṣoṣo lè fi gbogbo ìtàn ìnáwó oníbàárà hàn.
+Nínú pílágììnì 2.0, ọ̀nà ìsanwó ni:
 
-Ó sì tún ń ṣiṣẹ́ lọ́nà mìíràn pẹ̀lú. Tí àdírẹ́sì oníṣòwò bá ti fara hàn lórí ẹ̀wọ̀n rí, wọ́n á di ẹni tí a ti tú síta. Àwọn olùdíje àti àwọn olùṣàkíyèsí ẹgbẹ́ kẹta lè tọ́pasẹ̀ iye ìsanwó, iṣẹ́ olùpèsè, àti ìṣètò ìṣàn ìṣòwò.
+1. Ojú-òpó wẹ́ẹ̀bù rẹ béèrè lọ́wọ́ BTCPay Server láti ṣẹ̀dá risíìtì.
+2. Pílágììnì náà béèrè Àdírẹ́sì ìgbàwọlé lọ́wọ́ àkáǹtì Zkool ti ilé ìtajà náà, èyí tí ó lè wò nìkan.
+3. Zkool ń ṣàyẹ̀wò dátà Zcash tí iṣẹ́ `lightwalletd` gbogbogbò tàbí tí o gbàlejò fúnra rẹ̀ pèsè.
+4. BTCPay ń tọpinpin ìsanwó náà, ó sì ń ṣe àtúnṣe ipò risíìtì gẹ́gẹ́ bí àwọn ètò ìjẹ́rìí rẹ̀.
+5. Ojú-òpó wẹ́ẹ̀bù rẹ gba ìfitónilétí tàbí ó ṣàyẹ̀wò risíìtì náà nípasẹ̀ API.
 
-### Àpapọ̀ BTCPay Server àti Zcash lè yanjú èyí.
+<a id="where-are-funds-stored-who-controls-the-private-keys"></a>
 
+Pa Àpò Owó ìnáwó àti ọ̀rọ̀ ìmúpadàbọ̀ rẹ̀ mọ́ lọ́tọ̀ sí olupin náà. Kó **Full Viewing Key Àpapọ̀ (UFVK)** nìkan wọ inú BTCPay. Viewing key máa ń ṣí ìsọfúnni Àpò Owó payá ṣùgbọ́n kò lè fúnni ní àṣẹ láti ná owó. Ó ṣì jẹ́ ohun ìkọ̀kọ̀: ẹni tó bá rí i lè ṣàyẹ̀wò ìgbòkègbodò tí ó bo.
 
-BTCPay Server jẹ́ ètò ọ̀fẹ́ àti ètò tí a kò ṣe àkójọpọ̀ fún gbígba owó ìsanwó owó. 
-Kì í ṣe alárinà ìsanwó, kò sì ní owó kankan. Gbogbo ìsanwó lọ tààrà sí àpò oníṣòwò náà. 
-Èyí lè jẹ́ àpò owó ara ẹni tàbí ètò ìforúkọsílẹ̀ púpọ̀ láàárín àjọ kan.
+Ilé ìtajà kọ̀ọ̀kan nílò àkáǹtì Zcash tirẹ̀ tó yàtọ̀. Ọ̀pọ̀ ilé ìtajà lè pín iṣẹ́ Zkool ti olùgbàlejò kan, ṣùgbọ́n alákòóso olùgbàlejò náà lè rí ìsọfúnni ìsanwó wọn. Èyí ya àwọn àkáǹtì ilé ìtajà sọ́tọ̀ láàrín iṣẹ́ tí wọ́n jọ ń lò, kì í ṣe àṣírí kúrò lọ́dọ̀ ẹni tó ń ṣiṣẹ́ olupin náà. [README pílágììnì](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration) ṣàlàyé ètò yìí.
 
-Olupin naa n ṣakoso awọn iṣẹ-ṣiṣe iṣọkan:
+Títọ́jú spending key kúrò lórí olupin máa ń dáàbò bo owó tó ti wà kí a má bàa ná án pẹ̀lú viewing key tí olè jí gbà. Èyí kò sọ ibi ìsanwó tí a ti yabo di ohun tí kò léwu: ẹni tó bá ń ṣàkóso ojú-òpó wẹ́ẹ̀bù náà lè rọ́pò Àdírẹ́sì tí a fihàn sí àwọn oníbàárà ọjọ́ iwájú.
 
-- n pese adirẹsi alailẹgbẹ fun aṣẹ kọọkan 
-- tọpinpin nígbà tí a bá gba ìsanwó, ó sì so ó pọ̀ mọ́ àṣẹ náà 
-- ó fúnni ní ìwé ẹ̀rí àti ìfitónilétí 
-- pese wiwo isanwo fun alabara 
+<a id="how-to-set-up-btcpay-server-for-accepting-zcash"></a>
+<a id="deploying-btcpay-server-with-zcash-support"></a>
+<a id="preparing-your-server"></a>
 
-Ohun gbogbo ni o n ṣakoso labẹ iṣakoso ti onile itaja naa, laisi gbigbekele awọn iṣẹ ẹni-kẹta.
+## Fífi BTCPay Server pẹ̀lú Zcash sílẹ̀
 
-Zcash jẹ́ owó ìtanràn tí a gbé ka orí ẹ̀rí àìmọ̀. Ó ń ṣe àtìlẹ́yìn fún àwòṣe ìṣòwò àdáni pátápátá. 
-Nígbà tí a bá ń lo àwọn àdírẹ́sì ààbò (tí a ń pè ní “àdírẹ́sì” lẹ́yìn náà), a kò fi olùránṣẹ́, olùgbà, àti iye ìṣòwò náà hàn lórí blockchain.
+### Ṣíṣe àtúnṣe olùgbàlejò sílẹ̀
 
-Fun awọn ile itaja ori ayelujara, eyi tumọ si:
+Lo olùgbàlejò Linux tí a fọwọ́ sí, àǹfààní sí ikarahun alákòóso, orúkọ domain kan, àti ibi ìpamọ́ tó péye fún dátábéèṣì BTCPay àti dátà Àpò Owó. Lo ìtújáde BTCPay tuntun tó bá pílágììnì mu. Fún ètò HTTPS gbogbogbò tó wà ní ìsàlẹ̀ yìí, tọ́ka domain náà sí olùgbàlejò, kí o sì tẹ̀lé àwọn ohun tí BTCPay béèrè fún nípa àwọn pọ́ọ̀tì àti ògiri iná. Tẹ̀lé [àwọn ìtọ́sọ́nà fífi Docker sílẹ̀ lọ́nà òṣìṣẹ́](https://docs.btcpayserver.org/Docker/installation/) fún àwọn ohun èlò tí ètò iṣẹ́ nílò àti fífi Docker sílẹ̀.
 
-- Olùrà náà lè parí ìsanwó náà láìfi ìtàn ìnáwó rẹ̀ hàn 
-- Olùtajà náà gba owó láìsí pé ó tú àdírẹ́sì rẹ̀, iye títà rẹ̀, tàbí ètò ìṣòwò rẹ̀ jáde 
-- Kò sí olùwòran láti òde tí ó lè so ìsanwó pọ̀ mọ́ àṣẹ náà tàbí mọ́ dátà oníbàárà
+Ètò Zcash àiyipada máa ń lo iṣẹ́ `lightwalletd` gbogbogbò, kò sì máa ń gba nódù Zcash kíkún sílẹ̀. Ṣíṣe nódù Zebra tirẹ̀ nílò ìrántí àti ààyè disiki púpọ̀ sí i; lo àwọn ohun tí [Zebra nílò](https://zebra.zfnd.org/user/requirements.html) lọ́wọ́lọ́wọ́ nígbà tó o bá ń ṣírò agbára olùgbàlejò yẹn.
 
-### Àpẹẹrẹ Tó Wúlò
+### Fífi olupin tuntun sílẹ̀
 
-Olùlò kan pàṣẹ fún wọn, ó sì yan Bitcoin tàbí USDT gẹ́gẹ́ bí ọ̀nà ìsanwó. 
-Oju opo wẹẹbu naa n pese adirẹsi isanwo kan ati pe o n ṣafihan iye naa. 
-Lẹ́yìn tí a bá ti san owó náà tán, a ó fi àdírẹ́sì yìí pamọ́ sínú blockchain náà, yóò sì di èyí tí gbogbo ènìyàn mọ̀. 
-Olùkọlù kan gbọ́dọ̀ so àṣẹ kan pọ̀ mọ́ àdírẹ́sì náà láti lè ríran sí gbogbo ìtàn ìṣòwò rẹ̀ fún ìgbà pípẹ́.
+Ṣe àṣẹ tó wà ní ìsàlẹ̀ yìí nínú ikarahun alákòóso tí àwọn ìtọ́sọ́nà BTCPay Docker ṣàlàyé. Rọ́pò `btcpay.example.com` pẹ̀lú domain rẹ:
 
-Wàyí o, fojú inú wo irú ipò kan náà pẹ̀lú Zcash. 
-BTCPay Server n pese adirẹsi ti a fi pamọ. Olura naa n fi isanwo ranṣẹ. 
-Láti ojú ìwòye blockchain, kò sí ohun tó ń ṣẹlẹ̀. Kò sí ìwádìí gbogbogbò láti ṣàyẹ̀wò. 
-Olùpèsè náà gba ìjẹ́rìí, ó so ó pọ̀ mọ́ àṣẹ náà, ó sì parí iṣẹ́ náà.
-
-Fún ẹnikẹ́ni tí kò sí nílé, ó dà bíi pé kò sí ohun tó ṣẹlẹ̀. 
-Gbogbo ọgbọn kan wa laarin ile itaja ati alabara - bi o ti yẹ.
-
-Ojutu yii ko ba adaṣe tabi lilo jẹ. 
-Ohun gbogbo n ṣiṣẹ bakanna bi pẹlu awọn owo-owo crypto miiran, laisi ewu jijo data.
-
-
-
-## Báwo ni BTCPay Server ṣe ń ṣiṣẹ́
-
-BTCPay Server n ṣiṣẹ́ gẹ́gẹ́ bí afárá ìṣiṣẹ́ ìsanwó láàárín pẹpẹ ìtajà e-commerce rẹ àti blockchain. Èyí ni bí ìṣàn náà ṣe ń ṣiṣẹ́:
-
-1. **Oníbàárà náà pàṣẹ fún ọ** lórí ojú-òpó wẹ́ẹ̀bù rẹ (fún àpẹẹrẹ WooCommerce, Magento, tàbí èyíkéyìí ìtàkùn pẹ̀lú ìṣọ̀kan BTCPay).
-
-2. **Ile itaja naa n beere fun iwe isanwo** lati ọdọ BTCPay Server. Olupin naa n ṣe iwe isanwo alailẹgbẹ pẹlu:
-   - Iye aṣẹ naa
-   - Aago kika akoko kan
-   - Unified Address Zcash (UA) - fún àpẹẹrẹ, `u1...` - èyí tí ó ní olugba Orchard (tí a dáàbò bò) nípasẹ̀ àìṣeédá.
-
-3. **Oníbàárà náà rí ojú ìwé ìsanwó** ó sì fi ZEC ránṣẹ́ sí àdírẹ́sì tí a pèsè.
-
-4. **BTCPay Server ń ṣe àbójútó blockchain**, ó ń ṣàyẹ̀wò ìsanwó náà sí:
-   - Iye ti a reti
-   - Adirẹsi gbigba
-   - Àkókò ìforúkọsílẹ̀ ìwé-ẹ̀rí náà
-
-5. **Lẹ́yìn tí a bá ti rí ìṣòwò náà tí a sì ti fìdí rẹ̀ múlẹ̀**, BTCPay yóò sọ fún ilé ìtajà náà.
-
-6. **Oníbàárà náà gba ìjẹ́rìí ìsanwó.** Tí ó bá jẹ́ pé o bá fẹ́, olupin náà lè fi ìwé ẹ̀rí ránṣẹ́ nípasẹ̀ ìmeeli.
-
-Gbogbo ilana yii maa n waye ni **laifọwọyi**, laisi awọn alarina tabi awọn oluṣọ. 
-BTCPay Server kò ní owó kankan** - ó kàn so ètò àṣẹ mọ́ blockchain náà ní ààbò àti ní ìkọ̀kọ̀.
-## Ibo ni a ti n tọju owo naa? Ta ni o n ṣakoso awọn bọtini ikọkọ?
-
-BTCPay Server kìí ṣe àpò owó, kò sì nílò àwọn kọ́kọ́rọ́ ìkọ̀kọ̀**. 
-Gbogbo owó lọ sí **tààrà** sí àpò oníṣòwò náà. A ń rí ààbò nípa lílo **àwòrán tí a fi àmì sí**.
-
-### Bó Ṣe Ń Ṣiṣẹ́
-
-- **A ti ṣẹ̀dá àpò owó náà ṣáájú.** 
-  Oníṣòwò náà ń lo àpò Zcash kan tí ó ń ṣe àtìlẹ́yìn fún àwọn kọ́kọ́rọ́ wíwo - bíi [Zkool](https://github.com/hhanh00/zkool2/) or [Àpò owó Zingo!](https://zingolabs.org/).  
-  Àkójọ gbogbo wà ní [ZecHub.wiki](https://zechub.wiki/wallets).
-
-- **BTCPay Server sopọ̀ mọ́ ara wọn nípasẹ̀ kọ́kọ́rọ́ wíwo.** 
-  Kọ́kọ́rọ́ wíwo jẹ́ **kọ́kọ́rọ́ kíkà-nìkan**: ó lè ṣàwárí àwọn ìsanwó tí ń bọ̀ kí ó sì ṣe àdírẹ́sì ìgbàwọlé tuntun, 
-  ṣùgbọ́n kò le ná owó. Olùpèsè náà kò tọ́jú àwọn gbólóhùn tàbí àwọn kọ́kọ́rọ́ ìkọ̀kọ̀.
-
-- **A le wọle si data Blockchain nipasẹ `lightwalletd` olupin.** 
-  O le lo ibi ipamọ gbogbogbo bii `https://zec.rocks`, tabi ṣiṣẹ tirẹ `Zebra + lightwalletd` àkójọpọ̀ fún gbogbo agbára ìjọba.
-
-- **Gbogbo àṣẹ ni a gba àdírẹ́sì àrà ọ̀tọ̀.** 
-  Wiwo awọn bọtini gba olupin laaye lati gba awọn adirẹsi Zcash tuntun ti a daabobo fun gbogbo iwe-owo, 
-  mu ki a le ṣe atẹle isanwo to ni aabo ati idilọwọ lilo adirẹsi.
-
-- **O ni iṣakoso kikun lori owo naa.** 
-  Bí ó tilẹ̀ jẹ́ pé wọ́n ti fi ẹ̀rọ ìpamọ́ náà sínú ewu, kò sí ẹni tí ó lè jí owó rẹ - àwọn ìsanwó nìkan ni a lè fi hàn.
-
-Apẹẹrẹ yii ya **infrastructure** kuro ninu **iṣakoso dukia**. 
-O le ṣe imudojuiwọn, gbe lọ si ibomiran, tabi tun fi BTCPay Server sori ẹrọ laisi fifi owo eyikeyi sinu ewu.
-
-## Bí a ṣe le ṣètò BTCPay Server fún gbígba Zcash
-
-Nínú àwọn apá tó ṣáájú, a ṣàlàyé bí BTCPay Server ṣe ń ṣiṣẹ́ pẹ̀lú Zcash àti ìdí tó fi ṣe pàtàkì fún àwọn ìsanwó ìpamọ́ ìpamọ́. Ó tó àkókò láti bẹ̀rẹ̀ iṣẹ́.
-
-Eto gangan rẹ yoo dale lori ọpọlọpọ awọn ifosiwewe:
-
-- Ṣé o ti ní àpẹẹrẹ BTCPay Server kan tẹ́lẹ̀?
-- Ṣe o fẹ́ lo lightwalletd gbangba tàbí kí o lo gbogbo nọ́ńbà rẹ?
-- Ṣe olupin naa yoo ṣiṣẹ lori VPS tabi ni ile?
-
-Orí yìí bo gbogbo àwọn ìṣẹ̀lẹ̀ ìṣètò lọ́wọ́lọ́wọ́ - láti àwọn ètò tó kéré sí àwọn ìgbékalẹ̀ tó ní agbára gbogbo.
-
-A yoo rin nipasẹ awọn atẹle:
-
-- Bii o ṣe le lo ohun gbogbo lati ibẹrẹ lori VPS kan, pẹlu node kikun (Zebra)
-- Bí a ṣe lè lo BTCPay Server nílé nígbàtí a bá ń fi IP rẹ pamọ́ nípa lílo **Cloudflare Tunnel**
-- Bii o ṣe le mu ati ṣeto atilẹyin Zcash ṣiṣẹ ninu wiwo wẹẹbu BTCPay Server
-- Bii o ṣe le ṣepọ BTPay pẹlu oju opo wẹẹbu tabi ile itaja ori ayelujara rẹ
-
-
-## Ṣíṣe ìfiránṣẹ́ BTCPay Server pẹ̀lú ìrànlọ́wọ́ Zcash
-
-Ẹ jẹ́ ká tẹ̀síwájú sí ètò gidi náà. Nínú abala yìí, a ó fi BTCPay Server pẹ̀lú àtìlẹ́yìn Zcash sílẹ̀ - yálà lórí VPS tuntun tàbí nípa fífi àtìlẹ́yìn ZEC sí àpẹẹrẹ kan tó wà tẹ́lẹ̀.
-
-Tí o bá ti ní BTCPay Server tó ń ṣiṣẹ́ tẹ́lẹ̀ (fún àpẹẹrẹ BTC tàbí Lightning), o kò nílò láti tún gbogbo nǹkan ṣe - o kan mú kí àfikún ZEC ṣiṣẹ́.
-
-A ó rìn lórí onírúurú ìṣètò, láti àwọn ètò tó kéré jùlọ nípa lílo gbogbogbòò `lightwalletd` node sí àwọn ìfisípò tí ó ní gbogbo agbára pẹ̀lú node tí ó ní gbogbo agbára tirẹ̀. 
-Aṣayan ti o dara julọ da lori ipo olupin rẹ ati iye ominira ti o fẹ lati awọn amayederun ita.
-
-> Àwọn ìwé àfikún àṣẹ: 
-> [https://github.com/btcpay-zcash/btcpayserver-zcash-plugin](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
->
-> **Ìkìlọ̀ - àpò owó kan fún àpẹẹrẹ kan:** 
-> Àfikún Zcash náà ń lo **àpò owó kan tí a pín** káàkiri **gbogbo àwọn ilé ìtajà** nínú àpẹẹrẹ BTPay. 
-> Tí o bá ń ṣe àtìlẹ́yìn fún ọ̀pọ̀lọpọ̀ àwọn ilé ìtajà olómìnira lórí àpẹẹrẹ kan, wọn yóò pín àpò Zcash kan náà. 
-> Lo awọn apẹẹrẹ lọtọ ti o ba nilo iyasọtọ ti o muna ti apamọwọ.
-
----
-
-### Iṣeto VPS ti a ṣeduro
-
-Ṣaaju ki o to fi sori ẹrọ, rii daju pe o ni:
-
-- VPS kan pẹlu **Ubuntu 22.04+**
-- Orúkọ ìkápá kan tí ó tọ́ka sí àdírẹ́sì IP ti olupin rẹ (nípasẹ̀ DNS)
-- `git`, `docker`, àti `docker-compose` ti fi sori ẹrọ
-- Wiwọle SSH si olupin naa
-
----
-
-## Ngbaradi olupin rẹ (apakan ti o farasin)
-
-<details>
-  <summary>Click to expand</summary>
-
-Láti lo BTCPay Server pẹ̀lú àtìlẹ́yìn Zcash, o nílò àwọn wọ̀nyí:
-
-### 1. VPS pẹlu Ubuntu 22.04 tabi tuntun
-
-A gbani nimọran lilo fifi sori ẹrọ ti o kere ju ti **Ubuntu Server 22.04 LTS**. 
-Olupese VPS eyikeyi ti o funni ni adiresi IP ti a yasọtọ yoo ṣiṣẹ. 
-
-**Awọn ibeere ti o kere ju**: 
-- Awọn koko CPU meji 
-- Ramu 4 GB 
-- Ààyè díìsìkì 40 GB 
-
-Eto yii to ti o ba nlo lightwalletd fun Zcash. 
-Tí o bá fẹ́ lo **kikun Zcash node**, o nílò **ó kéré tán 300 GB** ti ààyè disk ọ̀fẹ́.
-
----
-
-### 2. Orúkọ ìkápá tí ó tọ́ka sí olupin rẹ
-
-Nínú Dasibodu olupese DNS rẹ, ṣẹ̀dá `A` ṣe igbasilẹ fun subdomain kan 
-(e.g. `btcpay.example.com`) tó tọ́ka sí àdírẹ́sì IP VPS rẹ. 
-
-A o lo domain yi lati wọle si BTCPay Server lati ẹrọ aṣawakiri 
-àti láti ṣe àgbékalẹ̀ **ẹ̀rí SSL ọ̀fẹ́** láìfọwọ́sí nípasẹ̀ Let's Encrypt.
-
----
-
-### 3. Wiwọle SSH si olupin naa
-
-Láti fi BTCPay Server, o gbọdọ sopọ mọ VPS rẹ nipasẹ SSH. 
-Láti inú ẹ̀rọ ìṣiṣẹ́ rẹ, ṣiṣẹ́:
-
-`ssh root@YOUR_SERVER_IP`
-
-Tí o bá ń lo macOS, Linux, tàbí WSL lórí Windows, SSH ti wà ní ẹ̀rọ ìṣiṣẹ́ náà.
-Lórí Windows lásán, lo oníbàárà SSH bíi **PuTTY**.
-
----
-
-### 4. Fi Git, Docker, àti Docker Compose sori ẹrọ
-
-Ni kete ti o ba ti sopọ nipasẹ SSH, ṣe imudojuiwọn awọn idii eto rẹ ki o fi awọn paati ti o nilo sii:
-
-```
-sudo apt update && sudo apt upgrade -y
-sudo apt install git curl docker.io docker-compose-plugin -y
-sudo systemctl enable docker
-```
-
-> Lori Ubuntu 22.04 ati tuntun, `docker-compose` láti APT ti yọ kúrò.
-> Apoti ti a ṣeduro ni `docker-compose-plugin`, eyi ti o pese `docker compose` àṣẹ (kíyèsí àlàfo dípò daaṣi).
-
-Ayika olupin rẹ ti ṣetan bayi fun fifi sori ẹrọ BTCPay Server.
-
-</details>
-
----
-
-### Igbesẹ 1: Ṣíṣe àkójọpọ̀ náà
-
-Ṣẹ̀dá àkójọ ìṣiṣẹ́ kan kí o sì gba ìgbékalẹ̀ BTCPay Server Docker sílẹ̀:
-
-```
-mkdir BTCPayServer
-cd BTCPayServer
+```bash
+mkdir -p ~/BTCPayServer
+cd ~/BTCPayServer
 git clone https://github.com/btcpayserver/btcpayserver-docker
 cd btcpayserver-docker
-```
 
----
-
-### Igbesẹ 2: Awọn Iyipada Ayika Tita jade
-
-Rọpo `btcpay.example.com` pẹlu agbegbe gidi rẹ:
-
-```
 export BTCPAY_HOST="btcpay.example.com"
 export NBITCOIN_NETWORK="mainnet"
-export BTCPAYGEN_CRYPTO1="btc"
-export BTCPAYGEN_CRYPTO2="zec"
-export BTCPAYGEN_REVERSEPROXY="nginx"
+export BTCPAYGEN_CRYPTO1="zec"
 export BTCPAYGEN_LIGHTNING="none"
-```
+export BTCPAYGEN_REVERSEPROXY="nginx"
 
-> Tí o bá fẹ́ fi Monero tàbí Litecoin kún un nígbà tó bá yá, o lè fi wọ́n kún un nísinsìnyí:
-
-```
-export BTCPAYGEN_CRYPTO3="ltc"
-export BTCPAYGEN_CRYPTO4="xmr"
-```
-
-O le fi awọn owó tuntun kun nigbakugba nipa gbigbe awọn oniyipada ti o yẹ jade ati tun ṣe igbasilẹ eto naa:
-
-`. ./btcpay-setup.sh -i`
-
-Fún ìtọ́sọ́nà yìí, a ó dojúkọ **Zcash nìkan**.
-
----
-
-### Igbesẹ 3: Ṣiṣẹ ẹrọ fifi sori ẹrọ naa
-
-Ṣiṣe iwe afọwọkọ eto lati kọ ati ifilọlẹ olupin naa:
-
-`. ./btcpay-setup.sh -i`
-
-Iwe afọwọkọ naa yoo fi awọn igbẹkẹle sori ẹrọ, ṣe ina `docker-compose.yml`, bẹ̀rẹ̀ iṣẹ́, kí o sì túnṣe `systemd`.
-Èyí gba tó ìṣẹ́jú márùn-ún.
-
-Ní kete tí ó bá ti parí, àpẹẹrẹ BTCPay Server rẹ yóò wà ní:
-
-`https://btcpay.example.com`
-
-> Tí o bá ń ṣe àtúnṣe sí ètò ìṣiṣẹ́ tó wà tẹ́lẹ̀ (fún àpẹẹrẹ, fífi ZEC), rí i dájú pé o dáwọ́ dúró kí o sì tún bẹ̀rẹ̀ sí í lo àwọn ètò tuntun:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-btcpay-down.sh
 . ./btcpay-setup.sh -i
 ```
 
-Lẹ́yìn náà, tẹ̀síwájú sí apá tó tẹ̀lé láti ṣètò Zcash nínú ìfọwọ́sowọ́pọ̀ wẹ́ẹ̀bù BTCPay Server.
+Àpẹẹrẹ yìí ń ṣiṣẹ́ ZEC. Tí o bá fẹ́ gba Bitcoin pẹ̀lú, ṣiṣẹ́ `export BTCPAYGEN_CRYPTO2="btc"` kí o tó bẹ̀rẹ̀ ìṣètò, kí o sì pèsè agbára fún nódù àfikún náà. Fún fifi sori tó ti wà tẹ́lẹ̀, pa àwọn owó ìnáwó tí a ti ṣiṣẹ́ àti àwọn ètò mìíràn mọ́; fi ZEC kún un ní ààyè `BTCPAYGEN_CRYPTO` tí a kò lò.
 
+Lo **ìkópamọ́ `btcpayserver/btcpayserver-docker` òṣìṣẹ́**. Àjákù [Zcash tó wà lọ́wọ́lọ́wọ́](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml) ń ṣiṣẹ́ Zkool GraphQL. Àwọn ìtọ́sọ́nà àtijọ́ tó lo ẹ̀ka `feat/zec` ti fork `btcpay-zcash` ń ṣàlàyé ẹ̀yìn-ètò Àpò Owó ti ìgbà àtijọ́.
 
+Ṣí àdírẹ́sì HTTPS rẹ, kí o sì forúkọsílẹ̀ àkáǹtì àkọ́kọ́ kíákíá; yóò di alákòóso olupin náà. Ṣẹ̀dá ilé ìtajà kan, lẹ́yìn náà ṣí **Plugins → Plugin Directory** kí o sì fi **Zcash** sílẹ̀. Jẹ́rìí pé àpò tí o yàn ni **2.0.0**, gẹ́gẹ́ bí a ṣe ṣe àkójọ rẹ̀ nínú [àkọsílẹ̀ ìtọ́sọ́nà pílágììnì](https://plugin-builder.btcpayserver.org/public/plugins/zcash-plugin), kí o sì tún BTCPay bẹ̀rẹ̀ nígbà tí ó bá béèrè. Ṣàyẹ̀wò àbájáde náà lábẹ́ **Plugins → Installed Plugins**.
 
-## Ṣiṣẹ́ Kún Kún Zcash Tirẹ̀
+### Ṣàyẹ̀wò iṣẹ́ Àpò Owó
 
-Tí o bá fẹ́ kí **kìí** gbẹ́kẹ̀lé gbogbo ènìyàn `lightwalletd` awọn nodes, o le gbe nodes Zcash rẹ ti o kun pẹlu lightwalletd lori olupin kanna. 
-Èyí fún ọ ní **ìdádúró-ẹni-nípa-kíkún** - kò sí ìgbẹ́kẹ̀lé láti òde, kò sí ìgbẹ́kẹ̀lé tí a nílò.
+Àjákù Docker tó wà lọ́wọ́lọ́wọ́ ń pèsè àwọn ètò BTCPay wọ̀nyí:
 
----
-
-### Igbesẹ 1: Rii daju pe o ni aaye to to fun disk
-
-Nọ́mbà Zcash pípé kan (Zebra + lightwalletd) lọ́wọ́lọ́wọ́ nílò ààyè díìsìkì **300+ GB**, ó sì ń tẹ̀síwájú láti dàgbàsókè.
-
-Ko ṣiṣẹ:
-
-- Ibi ipamọ data ti Zebra blockchain: ~260-270 GB
-- Atọka lightwalletd: ~15-20 GB
-
-#### Ibi ipamọ ti a ṣeduro:
-
-- **400 GB+** tí a bá lo olupin náà **nikan** fún àwọn ìsanwó Zcash
-- **800 GB+** tí olupin náà bá tún ń lo BTCPay Server, PostgreSQL, Nginx, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ.
-
-> Ó dára láti lo díìsìkì SSD/NVMe pẹ̀lú agbára **1 TB**, pàápàá jùlọ tí o kò bá ní èrò láti gé dátà déédéé.
-
----
-
-### Igbesẹ 2: Ṣeto Awọn Oniyipada Ayika
-
-Fi àwọn nǹkan wọ̀nyí kún ètò àyíká rẹ láti mú kí ìṣètò gbogbo nódù ṣiṣẹ́:
-
+```text
+BTCPAY_ZEC_WALLET_BACKEND_TYPE=ZkoolGraphQL
+BTCPAY_ZEC_WALLET_GRAPHQL_URI=http://zkool_graphql:8000/graphql
 ```
+
+Ibi ìkànnì GraphQL jẹ́ iṣẹ́ ìṣàkóso Àpò Owó, kì í ṣe ibi ìkànnì ìsanwó gbogbogbò. Àjákù àiyipada náà gba ààyè láti wọlé láìjẹ́rìí láàárín nẹ́tíwọ́ọ̀kì Docker, kò sì tẹ pọ́ọ̀tì 8000 jáde sí olùgbàlejò. Fi ààyè wọlé mọ́ àwọn iṣẹ́ tí a gbẹ́kẹ̀ lé. Lo dátábéèṣì ìgbàwọlé pàtó kan; má so iṣẹ́ Àpò Owó ìnáwó pọ̀ mọ́ ọn.
+
+Fún iṣẹ́ Zkool tí a ń ṣàkóso lọ́tọ̀ tí JWT ń jẹ́rìí sí, pílágììnì náà ṣe àtìlẹ́yìn fún `BTCPAY_ZEC_WALLET_GRAPHQL_TOKEN`. Dáàbò bo ìsopọ̀ náà, kí o sì ṣàkóso ìparí àkókò àmì bí a ti ṣàlàyé nínú [ìtọ́kasí ètò](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#configuration).
+
+## Yíyan ìsopọ̀ lightwalletd
+
+### Lo iṣẹ́ gbogbogbò àiyipada
+
+Àjákù `zcash` déédé máa ń bẹ̀rẹ̀ Zkool pẹ̀lú `--lwd-url https://zec.rocks:443`. Kò sí àjákù àfikún tí a nílò. Wíwà iṣẹ́ náà àti ìmúṣiṣẹpọ̀ rẹ̀ sinmi lórí iṣẹ́ yẹn àti olùgbàlejò tìrẹ.
+
+<a id="connecting-to-an-external-lightwalletd-node"></a>
+
+### Sopọ̀ mọ́ iṣẹ́ mìíràn
+
+Da àjákù Zcash tó wà lọ́wọ́lọ́wọ́ kọ́ kí o tó ṣe àtúnṣe sí i:
+
+```bash
+cd ~/BTCPayServer/btcpayserver-docker
+cp docker-compose-generator/docker-fragments/zcash.yml \
+   docker-compose-generator/docker-fragments/zcash-external.custom.yml
+```
+
+Nínú `zcash-external.custom.yml`, yí URL tó tẹ̀lé `--lwd-url` padà sí ibi ìkànnì `lightwalletd` tí o yàn. Pa iṣẹ́ Zkool, àwọn iwọn didun dátà, àti àwọn ètò BTCPay GraphQL mọ́ nínú fáìlì náà. Lo TLS fún ìsopọ̀ lórí nẹ́tíwọ́ọ̀kì gbogbogbò.
+
+Fún fífi sí iṣẹ́ tí a kò ṣe àtúnṣe sí, yan án pẹ̀lú:
+
+```bash
+export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash;zcash-fullnode"
+export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-external.custom"
+. ./btcpay-setup.sh -i
+```
+
+Tí o bá ti ń lo àwọn àjákù àṣàyàn mìíràn, pa wọ́n mọ́ nínú àwọn àkójọ tí àmì semicolon yà sọ́tọ̀, kí o sì yọ àwọn àṣàyàn Zcash tó ń tako ara wọn kúrò. Àkọsílẹ̀ `.env` kan tí orúkọ rẹ̀ ń jẹ́ `ZCASH_LIGHTWALLETD` kò yí ibi ìkànnì tó wà nínú àjákù lọ́wọ́lọ́wọ́ padà.
+
+<a id="running-your-own-zcash-full-node"></a>
+
+### Ṣiṣẹ́ nódù tìrẹ
+
+Fífi sílẹ̀ lọ́nà òṣìṣẹ́ tún ní àjákù nódù kíkún [Zcash](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash-fullnode.yml) kan tí ó ní Zebra, `lightwalletd`, àti Zkool nínú. Ṣàyẹ̀wò àwọn àwòrán rẹ̀, ohun tí ó nílò fún àwọn ohun èlò, àti ètò rẹ̀ tó wà lọ́wọ́lọ́wọ́ kí o tó ṣiṣẹ́ ẹ. Nínú ètò tí kò ní àjákù àṣàyàn mìíràn, yan án pẹ̀lú:
+
+```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash"
 export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-fullnode"
-```
-
-Èyí yóò ní nínú rẹ̀ `zcash-fullnode` àfọ́, èyí tí ó ṣí àwọn méjèèjì sílẹ̀ `zebrad` àti `lightwalletd` inu BTCPay Server.
-
----
-
-### Igbesẹ 3: Tun-ṣiṣẹ oluṣeto naa
-
-`. ./btcpay-setup.sh -i`
-
-Ìwé ìkọ̀wé náà yóò:
-
-* Ṣe igbasilẹ awọn aworan Docker fun Zebra ati lightwalletd
-* Ṣeto awọn iṣẹ inu akopọ BTCPay
-* So afikun Zcash pọ mọ **agbegbe** `lightwalletd` àpẹẹrẹ
-
-> **Ìṣọ̀kan blockchain kíkún lè gba ọjọ́ púpọ̀**, pàápàá jùlọ lórí àwọn olupin VPS tí kò ní ohun èlò púpọ̀.
-> Títí tí ìṣiṣẹ́pọ̀ náà yóò fi parí, àwọn ìsanwó tí a dáàbò bò kò ní sí.
-
-
-## Sísopọ̀ mọ́ Nọ́ńbà Ìmọ́lẹ̀ Ìta
-
-Ní ọ̀pọ̀lọpọ̀ ìgbà, a kò nílò òmìnira pátápátá - àwọn oníṣòwò sì lè má fẹ́ lo àkókò àti ààyè díìkì láti ṣiṣẹ́ ní gbogbo Zcash. 
-Nípa àìyẹ̀, BTCPay Server so pọ̀ mọ́ gbogbo ènìyàn kan `lightwalletd` node láti ṣe àkóso àwọn ìsanwó tí a dáàbò bò láìgba gbogbo blockchain náà.
-
-Ipari aiyipada naa ni:
-
-`https://zec.rocks:443`
-
-Sibẹsibẹ, o le ṣe atunto BTCPay Server lati sopọ mọ **eyikeyi ita gbangba `lightwalletd` node**, bíi:
-
-`https://lightwalletd.example:443`
-
-Apá yìí fi bí a ṣe lè ṣe èyí hàn nípa lílo **àpapọ̀ Docker àṣà**.
-
-> Àpẹẹrẹ ìṣètò pípé pẹ̀lú gbogbo àwọn oníyípadà àyíká wà nínú [ibi ipamọ afikun](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml).  
-> Awọn igbesẹ ni isalẹ fihan eto iṣẹ ti o kere ju.
-
----
-
-### Igbesẹ 1: Ṣẹda Apakan Docker Aṣa kan
-
-Nínú ìwé àkójọ iṣẹ́ BTPayServer rẹ, ṣẹ̀dá fáìlì àdáni kan:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
-mkdir -p docker-compose-generator/docker-fragments
-nano docker-compose-generator/docker-fragments/zcash-lightwalletd.custom.yml
-```
-
-Fi akoonu wọnyi kun:
-
-```
-exclusive:
-- zcash
-```
-
-Àwọn `exclusive` itọsọna rii daju pe apakan kan ṣoṣo pẹlu aami kanna (`zcash` nínú ọ̀ràn yìí) lè ṣiṣẹ́ ní àkókò kan.
-Èyí ń dènà àwọn ìforígbárí ìṣètò - fún àpẹẹrẹ, o kò le ṣiṣẹ́ méjèèjì `zcash-fullnode` àfọ́ àti ìta àdáni yìí `lightwalletd` ìpín ní àkókò kan náà.
-Nípa sísàmì sí i gẹ́gẹ́ bí `exclusive: zcash`, BTCPay Server yoo mu aiyipada naa kuro laifọwọyi `zcash-fullnode` àti ti inú `lightwalletd` àwọn àpótí, èyí tí ó jẹ́ kí o lè so mọ́ nódù ìta tirẹ dípò.
-
----
-
-### Igbesẹ 2: Ṣeto Awọn Oniyipada Ayika
-
-Nínú ebute naa:
-
-```
-export BTCPAYGEN_EXCLUDE_FRAGMENTS="$BTCPAYGEN_EXCLUDE_FRAGMENTS;zcash"
-export BTCPAYGEN_ADDITIONAL_FRAGMENTS="$BTCPAYGEN_ADDITIONAL_FRAGMENTS;zcash-lightwalletd.custom"
-```
-
----
-
-### Igbesẹ 3: Ṣalaye Adirẹsi Node Ita
-
-Ṣí tirẹ `.env` fáìlì:
-
-`nano .env`
-
-Fi ìlà tó tẹ̀lé yìí kún un, kí o sì fi ibi tí o yàn rọ́pò URL náà:
-
-`ZCASH_LIGHTWALLETD=https://lightwalletd.example:443`
-
-O le lo:
-
-* **Ibi gbogbo eniyan**, bii `https://zec.rocks:443`
-* Nódù ti ara rẹ ti o gbalejo, ti a gbe lọtọ kuro ninu BTCPay Server
-
-> Tí ó bá jẹ́ pé òde ni `lightwalletd` di ohun tí kò sí tàbí tí ó kún fún àpọ̀jù, àwọn ìsanwó tí a dáàbò bò yóò kùnà.
-> Fún àwọn iṣẹ́ pàtàkì, yan **ìparí tí ó dúró ṣinṣin tí a sì ti fi hàn** (bíi àtúnṣe `zec.rocks`).
-
-> Mo fẹ́ gbàlejò ara mi `lightwalletd`?
-> O le lo awọn `docker-compose.lwd.yml` láti inú [Ibi ipamọ Zebra](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml).
-> **Ìkìlọ̀:** A kò ṣe àkọsílẹ̀ ètò yìí ní gbangba, ó sì nílò ìṣètò TLS pẹ̀lú ọwọ́, ìfiranṣẹ́ ibùdókọ̀, àti ìṣètò ogiriina - a gbani nímọ̀ràn fún àwọn olùlò tó ti ní ìmọ̀ nípa rẹ̀ nìkan.
-
----
-
-### Igbesẹ 4: Tun-ṣiṣẹ oluṣeto naa
-
-`. ./btcpay-setup.sh -i`
-
-BTCPay Server yoo lo iṣeto aṣa rẹ ki o si sopọ mọ eyi ti a sọ tẹlẹ `lightwalletd` nodulu.
-
-Láti ìsinsìnyí lọ, àfikún Zcash yóò lo ìparí ìta yẹn fún bíbójútó àwọn ìṣòwò tí a dáàbò bò.
-
-
-## Ṣe àtìlẹ́yìn fún BTCPay Server nílé pẹ̀lú Cloudflare Tunnel
-
-Ṣé o fẹ́ gba owó Zcash nígbà tí o ń gbàlejò BTCPay Server lórí ẹ̀rọ ilé kan - bíi Raspberry Pi 5 tàbí èyíkéyìí olupin ìbílẹ̀ **láìsí IP àìdúró kan**? 
-O le fi apẹẹrẹ rẹ han si intanẹẹti lailewu nipa lilo **Cloudflare Tunnel**.
-
-Ọ̀nà yìí yẹra fún fífi àfikún sí ibudo àti fífi àdírẹ́sì IP gidi rẹ pamọ́ fún gbogbo ènìyàn - nígbàtí ó ń jẹ́ kí olupin rẹ lè wọlé nípasẹ̀ HTTPS.
-
-Ó tún ń ràn ọ́ lọ́wọ́ láti yẹra fún iye owó tí a fi ń yá VPS**, èyí tí ó dára jùlọ tí ìsanwó owó cryptocurrency bá jẹ́ ohun tí a kò lè ṣe dípò ohun tí ó jẹ́ pàtàkì nínú iṣẹ́ rẹ.
-
----
-
-### Igbesẹ 1: Fi Oju-ọna Cloudflare sori ẹrọ
-
-1. Ṣẹ̀dá àkọọ́lẹ̀ kan ní [cloudflare.com](https://www.cloudflare.com) kí o sì fi domain rẹ kún un.
-2. Lórí **olùpèsè ilé** rẹ, fi Cloudflare Tunnel sori ẹrọ nípa lílo ibi ìpamọ́ àkójọpọ̀ Cloudflare:
-
-```bash
-sudo mkdir -p --mode=0755 /usr/share/keyrings
-curl -fsSL https://pkg.cloudflare.com/cloudflare-main.gpg | sudo tee /usr/share/keyrings/cloudflare-main.gpg >/dev/null
-echo "deb [signed-by=/usr/share/keyrings/cloudflare-main.gpg] https://pkg.cloudflare.com/cloudflared any main" | sudo tee /etc/apt/sources.list.d/cloudflared.list
-sudo apt update
-sudo apt install cloudflared
-```
-
-If `apt install cloudflared` kuna, fi sori ẹrọ ibamu naa `.deb` dípò:
-
-```bash
-# Raspberry Pi / ARM64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-arm64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-```bash
-# x86_64
-curl -L --output cloudflared.deb https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
-sudo dpkg -i cloudflared.deb
-```
-
-3. Ṣe ìjẹ́rìísí pẹ̀lú Cloudflare:
-
-`cloudflared tunnel login`
-
-Àṣẹ yìí yóò ṣí fèrèsé ẹ̀rọ ìṣàwárí. Wọlé kí o sì fún ni láṣẹ láti wọlé sí agbègbè rẹ.
-Cloudflare yoo ṣẹda laifọwọyi `credentials` faili pẹlu ami kan lori olupin rẹ.
-
-4. Ṣẹ̀dá ọ̀nà tuntun kan (o le dárúkọ rẹ̀) `btcpay` tabi ohunkohun miiran):
-
-`cloudflared tunnel create btcpay`
-
-Èyí ló ń mú kí `btcpay.json` fáìlì tó ní àmì ìdánimọ̀ àti àwọn ìwé ẹ̀rí - o máa nílò rẹ̀ ní ìgbésẹ̀ tó tẹ̀lé.
-
----
-
-### Igbesẹ 2: Ṣẹda Faili Iṣeto Tunnel
-
-Ṣẹ̀dá àkójọ ìṣètò (tí kò bá sí) kí o sì ṣí fáìlì ìṣètò náà:
-
-```
-sudo mkdir -p /etc/cloudflared
-sudo nano /etc/cloudflared/config.yml
-```
-
-Lẹ́ẹ̀mọ́ ìṣètò wọ̀nyí:
-
-```
-tunnel: btcpay    # your tunnel name
-credentials-file: /root/.cloudflared/btcpay.json
-
-ingress:
-  - hostname: btcpay.example.com      # your domain
-    service: http://127.0.0.1:80
-  - service: http_status:404
-```
-
-#### Àlàyé:
-
-* `tunnel` - Orukọ oju eefin ti o ṣẹda tẹlẹ
-* `credentials-file` - ipa ọna si faili ami ti a ṣẹda lakoko `cloudflared tunnel login`
-* `hostname` - domain rẹ ti forukọsilẹ pẹlu Cloudflare (fun apẹẹrẹ) `btcpay.example.com`)
-* `service` - adiresi agbegbe ti BTCPay Server rẹ (nigbagbogbo `http://127.0.0.1:80` fún Nginx)
-
-> Cloudflare yoo ṣe aṣoju ijabọ lailewu si olupin agbegbe rẹ, laisi ifihan IP ile rẹ.
-
-
-### Igbesẹ 3: Fi Igbasilẹ DNS kun fun Oju-ọna Rẹ
-
-Lẹ́yìn tí o bá ti ṣẹ̀dá ihò ojú irin, Cloudflare máa ń fi àkọsílẹ̀ DNS CNAME kún un** láìfọwọ́kàn fún domain rẹ. Ó yẹ kí ó rí báyìí:
-
-`btcpay.example.com -> <UUID>.cfargotunnel.com`
-
-Tí kò bá farahàn láìfọwọ́ṣe, fi kún un pẹ̀lú ọwọ́:
-
-1. Lọ sí ọ̀dọ̀ rẹ [Dásíbọ̀ọ̀dù Ìkùukùu](https://dash.cloudflare.com/)
-2. Lọ sí abala **DNS**
-3. Fi igbasilẹ CNAME tuntun kun:
-   - **Orúkọ**: `btcpay`
-   - **Àfojúsùn**: `<UUID>.cfargotunnel.com`  
-     O le rii iye gangan ninu rẹ `btcpay.json` faili tabi nipa ṣiṣe:
-     
-     `cloudflared tunnel list`
-     
-   - **Ipo aṣoju**: Ti mu ṣiṣẹ (awọsanma alawọ ewe)
-
-> Àkọsílẹ̀ yìí yóò mú kí gbogbo àwọn tó béèrè fún un mọ̀ pé `btcpay.example.com` wọ́n máa ń fi àdírẹ́sì IP rẹ pamọ́ fún gbogbo ènìyàn.
-
----
-
-### Igbesẹ 4: Mu ọna oju irin ṣiṣẹ lori Ibẹrẹ Eto
-
-Láti jẹ́ kí ihò ojú irin náà ṣiṣẹ́ láìfọwọ́sí nígbà tí o bá ń bẹ̀rẹ̀, fi sori ẹrọ gẹ́gẹ́ bí iṣẹ́ ètò kan:
-
-`sudo cloudflared service install`
-
-Lẹhinna mu iṣẹ naa ṣiṣẹ ki o bẹrẹ:
-
-```
-sudo systemctl enable cloudflared
-sudo systemctl start cloudflared
-```
-
-Ṣe àyẹ̀wò ipò náà:
-
-`sudo systemctl status cloudflared`
-
-O yẹ ki o wo ifiranṣẹ kan bi `Active: active (running)` àti ìfìdí múlẹ̀ pé `btcpay.example.com` wà lórí ayélujára.
-
-> Láti ìsinsìnyí lọ, ihò náà yóò bẹ̀rẹ̀ láìfọwọ́sí nígbàkúgbà tí a bá tún bẹ̀rẹ̀, a ó sì lè rí BTCPay Server rẹ gbà - láìsí ìfọ̀rọ̀wérọ̀ ibudo àti láìsí fífi IP gidi rẹ hàn.
-
----
-
-### Igbesẹ 5: Pari Eto BTCPay Server
-
-Tí o bá fẹ́ fi BTCPay Server sori ẹrọ fun igba akọkọ, ṣeto domain rẹ ṣaaju ṣiṣe akosile iṣeto naa:
-
-`export BTCPAY_HOST="btcpay.example.com"`
-
-Èyí rí i dájú pé a lo domain tó tọ́ nígbà tí a bá ń ṣe ìṣẹ̀dá ìṣètò **Nginx** àti **àwọn ìwé-ẹ̀rí SSL**.
-
-Tí BTCPay Server bá ti fi sori ẹrọ tẹlẹ tí o sì ń fi ọ̀nà ìṣàlẹ̀ kún un:
-
-```
-cd ~/BTCPayServer/btcpayserver-docker
 . ./btcpay-setup.sh -i
 ```
 
-Eto naa yoo tun awọn atunto ṣe ati lo agbegbe tuntun naa.
-O yẹ ki o ni anfani bayi lati wọle si olupin rẹ ni:
+Pa àwọn àjákù tí kò ní í ṣe pẹ̀lú ara wọn mọ́ lórí olùgbàlejò tó ti wà. Dúró de ìmúṣiṣẹpọ̀ nódù àti Àpò Owó ìgbàwọlé kí o tó gba àwọn ìsanwó. Pa RPC nódù, `lightwalletd`, àti àwọn ìkànnì ìṣàkóso Àpò Owó mọ́ ní ìkọ̀kọ̀; ìsopọ̀ agbègbè tí a kó jọ kò ní ìkọ̀kọ̀ rárá. Tí o bá ṣí `lightwalletd` síta kọjá nẹ́tíwọ́ọ̀kì olùgbàlejò tí a gbẹ́kẹ̀ lé, tẹ̀lé [ìtọ́sọ́nà iṣẹ́ gidi](https://github.com/zcash/lightwalletd#production-usage) rẹ̀.
 
-`https://btcpay.example.com`
+<a id="configuring-the-zcash-plugin-in-the-btcpay-server-web-interface"></a>
 
-> Bóyá o ń lo ohun gbogbo-gbohungbohun `lightwalletd` tàbí ojú ọpọ́n ara rẹ, èyí kò ní ipa lórí ojú ọpọ́n náà.
-> Ohun tó ṣe pàtàkì ni pé BTCPay Server ń tẹ́tí sí i lórí `127.0.0.1:80` agbegbe.
+## Sísopọ̀ Àpò Owó ilé ìtajà
 
+1. Nínú Àpò Owó ìnáwó rẹ, ṣẹ̀dá àkáǹtì ìgbàwọlé ọ̀tọ̀ fún ilé ìtajà yìí, kí o sì ṣe àfikún ẹ̀dà ìmúpadàbọ̀ rẹ̀. Lo Àpò Owó tó lè kó **UFVK** jáde fún àkáǹtì yẹn.
+2. Yan ilé ìtajà tó tọ́ nínú BTCPay, lẹ́yìn náà ṣí **Wallets → ZEC**. Kí o tó lè kó kọ́kọ́rọ́ náà wọlé, o nílò àṣẹ láti ṣe àtúnṣe sí ilé ìtajà náà.
+3. Lẹ̀ UFVK náà. UFVK mainnet máa ń bẹ̀rẹ̀ pẹ̀lú `uview1`. Má tẹ ọ̀rọ̀ ìmúpadàbọ̀, spending key, Àdírẹ́sì ìsanwó lásán, tàbí viewing key Sapling aládàáni àtijọ́ sí i.
+4. Tí o bá tẹ **Birth Height** sí i, lo gíga Búlọ́ọ̀kù kan tó dọ́gba pẹ̀lú tàbí tó ṣáájú ìgbòkègbodò àkọ́kọ́ àkáǹtì náà. Fún àkáǹtì tuntun tí a ṣẹ̀ṣẹ̀ dá, kọ gíga chain sílẹ̀ kí o tó gba ìsanwó àkọ́kọ́. Fún àkáǹtì tó ti wà tẹ́lẹ̀, lo ọjọ́ ìbí ìpilẹ̀ rẹ̀ tàbí gíga tó ṣáájú rẹ̀ kí àwọn ìsanwó àtijọ́ lè wà nínú àyẹ̀wò náà.
+5. Tẹ **Add account** láti kó kọ́kọ́rọ́ náà wọlé. Nígbà tí àkáǹtì ìgbàwọlé bá hàn, yan **Enabled**, yan ìlànà ìjẹ́rìí, kí o sì tẹ **Save**. Dúró de ìmúṣiṣẹpọ̀ kí o tó ṣe àwọn risíìtì fún oníbàárà.
 
-## Ṣíṣeto Plugin Zcash nínú Ìbánisọ̀rọ̀ Wẹ́ẹ̀bù BTCPay Server
+Fún àpẹẹrẹ, nínú Zkool, ṣí àkáǹtì ilé ìtajà náà, yan **Backup** láti inú àkójọ àkáǹtì, kí o sì yan **Full** lórí ojú-ewé **Viewing Keys**. Da kọ́kọ́rọ́ viewing key kíkún àpapọ̀ náà kọ́, kì í ṣe kọ́kọ́rọ́ ìwọlé-nìkan. Wo [àwọn ìtọ́sọ́nà Zkool fún títẹ kọ́kọ́rọ́ jáde](https://hhanh00.github.io/zkool2/recipe/account.html#show-keys).
 
-> **Ṣe pàtàkì fún àwọn ètò ìtajà púpọ̀:** 
-> Àpò Zcash tí a ṣètò níbí jẹ́ **àgbáyé** fún àpẹẹrẹ náà. Gbogbo àwọn ilé ìtajà ni yóò lo àpò yìí àyàfi tí o bá lo àwọn àpẹẹrẹ BTPay ọ̀tọ̀ọ̀tọ̀.
+Pílágììnì náà máa ń ṣàyẹ̀wò pé àkáǹtì ìgbàwọlé jẹ́ ti ilé ìtajà yìí, ó sì kọ àwọn kọ́kọ́rọ́ ìgbàwọlé tó ti wà tí a ti yan sí ibòmíràn. Lo àkáǹtì ọ̀tọ̀ọ̀tọ̀ fún àwọn ilé ìtajà olómìnira. Wo [ìmúṣẹ ìṣètò Àpò Owó](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/v2.0.0/Plugins/ZCash/Controllers/ZcashLikeStoreController.cs).
 
-Lẹ́yìn tí o bá ti ṣe àṣeyọrí nínú ṣíṣe àgbékalẹ̀ BTCPay Server rẹ, o gbọ́dọ̀ ṣe àwọn ìṣètò ìpìlẹ̀ kan nípasẹ̀ ojú-ọ̀nà wẹ́ẹ̀bù admin. 
-Ìwé àṣẹ náà fún wa ní àwọn ìtọ́ni ní kíkún ní èdè Gẹ̀ẹ́sì - níbí, a ó rìn lórí àwọn ìgbésẹ̀ pàtàkì àti àfiyèsí pàtàkì lórí ṣíṣètò àfikún Zcash.
+Ẹ̀dà 2.0 lè rí àwọn ìsanwó kí a tó ṣe mining wọn. Àwọn ètò ZEC rẹ̀ ní àṣàyàn **Zero Confirmation**, àwọn àṣàyàn ìsanwó tí a ti jẹ́rìí, àti ààlà ìjẹ́rìí àdáni kan. Fún ètò tó dúró de mining, yan **At Least One** tàbí ààlà tó ga jù. Gbígbà ìsanwó láìjẹ́rìí túmọ̀ sí gbígba ìsanwó kí a tó fi kún Búlọ́ọ̀kù; ṣiṣẹ́ ẹ́ bí ó bá bá ìlànà ìmúṣẹ àṣẹ rẹ mu nìkan.
 
----
+## Gbígbé ilé ìtajà tó ti wà sí ẹ̀dà tuntun
 
-### Igbesẹ 1: Wọle si Oju opo wẹẹbu
+Àwọn [àkọsílẹ̀ ìtújáde 2.0.0](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0) ń kọ́ àwọn tó ti ń ṣiṣẹ́ ẹ́ pé kí wọ́n dá àwọn ìsanwó ZEC dúró, kí wọ́n jẹ́ kí àwọn risíìtì tó wà tẹ́lẹ̀ parí tàbí dópin, kí wọ́n sì yí sí Àpò Owó àti viewing key tuntun. [Àkọsílẹ̀ ìṣíkiri](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0#upgrading-to-20) ya àwọn fifi sori `walletd` àtijọ́ sọ́tọ̀ kúrò lọ́dọ̀ àwọn ilé ìtajà tó ti ń lo Zkool.
 
-Ṣèbẹ̀wò sí àpẹẹrẹ rẹ ní:
+Fún fifi sori àtijọ́:
 
-`[https://btcpay.example.com](https://btcpay.example.com)`
+1. Dá ṣíṣẹ̀dá àwọn risíìtì ZEC tuntun dúró. Jẹ́ kí àwọn risíìtì tí wọ́n ṣì ń dúró parí tàbí dópin, kí o sì ṣe àtúnṣe sí àwọn ìsanwó wọn.
+2. Ṣe àfikún ẹ̀dà dátábéèṣì BTCPay PostgreSQL àti dátà Àpò Owó tó bá a mu papọ̀. Pa Àpò Owó àtijọ́ àti àfikún ẹ̀dà spending key rẹ̀ mọ́ fún àwọn ìsanwó tó lè dé pẹ́. Dán ìgbéjáde náà wò lórí ẹ̀dà tí a mú padà bọ̀.
+3. Ṣe àtúnṣe pílágììnì sí **2.0.0**, kí o sì ṣiṣẹ́ `btcpay-update.sh` nínú fífi Docker sílẹ̀ lọ́nà òṣìṣẹ́ láti rí àjákù Àpò Owó tuntun. Tí o bá ń lo àjákù àdáni, tún ètò yẹn ṣe àtúnṣe.
+4. Ṣẹ̀dá àkáǹtì ìgbàwọlé tuntun. Tí o bá tún lo ilé ìtajà BTCPay tó ti wà, pa ètò ZEC àtijọ́ rẹ̀ rẹ́ gẹ́gẹ́ bí a ti ṣàlàyé ní ìsàlẹ̀ kí o tó kó UFVK tuntun wọlé lábẹ́ **Wallets → ZEC**.
+5. Dán risíìtì tuntun wò, lẹ́yìn náà ṣe àwọn risíìtì àrọ́pò fún àwọn àṣẹ tí a kò tíì san, kí o sì tún ibi ìsanwó ZEC ṣí.
 
-- Tẹ iwọle ati ọrọ igbaniwọle alabojuto rẹ sii.
-- Tí èyí bá jẹ́ ìgbà àkọ́kọ́ tí o bá wọlé, a ó béèrè fún ọ láti ṣẹ̀dá àkọọ́lẹ̀ kan.
-- A ó fún àkọọ́lẹ̀ àkọ́kọ́ tí o bá forúkọ sílẹ̀ ní àǹfààní ìṣàkóso láìfọwọ́sí.
+Láti tún lo ilé ìtajà kan tó ṣì ní ètò ZEC àtijọ́, iṣẹ́ Greenfield tí a kọ sílẹ̀ ni `DELETE /api/v1/stores/{storeId}/payment-methods/ZEC-CHAIN`. Lo ó lẹ́yìn tí o bá parí àwọn ìmúrasílẹ̀ ṣíṣe ìyípadà, lẹ́yìn náà kó kọ́kọ́rọ́ tuntun wọlé. Ó máa ń yọ ètò ọ̀nà ìsanwó ilé ìtajà náà kúrò, ó sì ń pa ìtàn risíìtì mọ́. Èyí jẹ́ ìgbésẹ̀ ìṣíkiri, kì í ṣe ìgbésẹ̀ fífi sori déédé.
 
----
+Ìsanwó tí a fi ránṣẹ́ sí Àdírẹ́sì àtijọ́ ṣì máa dé Àpò Owó àtijọ́. Ṣe àtúnṣe sí i níbẹ̀; ṣíṣe àtúnṣe pílágììnì kò ní darí àwọn Àdírẹ́sì àtijọ́ sí ibòmíràn tàbí gbé owó lọ.
 
-### Igbesẹ 2: Fi sori ẹrọ Zcash Plugin
+Fún àwọn ilé ìtajà tó ti ń lo ẹ̀yìn-ètò Zkool tí a tú síta ṣáájú àkókò rẹ̀, tẹ̀lé àwọn ìtọ́sọ́nà ọ̀tọ̀ nínú README: pa dátábéèṣì ìgbàwọlé àti ìdánimọ̀ ilé ìtajà/àkáǹtì mọ́. Àwọn ìgbéwọlé tí a ti jẹ́rìí lè pa àwọn Àdírẹ́sì wọn mọ́, ṣùgbọ́n nọ́ńbà àkáǹtì àti àmì orúkọ àtijọ́ nìkan kò tó láti fi hàn pé a kó àkáǹtì náà wọlé gẹ́gẹ́ bí èyí tí a lè wò nìkan. Tí o bá yí padà sí ẹ̀dà àtijọ́, mú dátábéèṣì, dátà Àpò Owó, àti pílágììnì tó bá a mu padà bọ̀ papọ̀.
 
-1. Nínú àkójọ àkójọ àkọ́kọ́, lọ sí:
+<a id="test-your-zec-payment-flow"></a>
 
-`Plugins -> Browse Plugins`
+## Dídánwò ìsanwó
 
-2. Wa ohun afikun **Zcash (ZEC)**. Lo ọpa wiwa ti o ba nilo.
-3. Tẹ **Fi sori ẹrọ** ki o si jẹrisi.
+Ṣẹ̀dá risíìtì kékeré kan nínú **ZEC** kí o sì san án láti inú Àpò Owó mìíràn. Ṣàyẹ̀wò iye àti Àdírẹ́sì náà, ìsanwó tó hàn nínú Àpò Owó ìgbàwọlé, àti ipò risíìtì BTCPay tó parí.
 
-> Tun ilana yii ṣe fun eyikeyi awọn altcoins miiran ti o mu ṣiṣẹ lakoko iṣeto olupin.
+Pẹ̀lú ìlànà ìsanwó tí a ti jẹ́rìí, risíìtì sábà máa ń yí láti **New** sí **Processing** nígbà tí a bá rí ìsanwó náà, lẹ́yìn náà sí **Settled** nígbà tí ààlà ìjẹ́rìí tí a béèrè bá pé. Ìfihàn ìṣípò lórí ojú ìsanwó kì í ṣe àfidípò fún ṣíṣàyẹ̀wò ipò risíìtì náà. Tí a bá ṣiṣẹ́ ìparí ìsanwó láìjẹ́rìí, **Settled** fúnra rẹ̀ kò fi hàn pé a fi ìsanwó náà kún Búlọ́ọ̀kù kan.
 
-Lẹ́yìn tí o bá ti fi sori ẹrọ, tẹ **Tun bẹrẹ olupin** láti tún bẹ̀rẹ̀ ìfọwọ́sowọ́pọ̀ pẹ̀lú àwọn afikún tí ń ṣiṣẹ́.
+Kí o tó so àwọn àṣẹ oníbàárà pọ̀, tún ṣàyẹ̀wò bí ìsopọ̀ rẹ ṣe ń bójú tó risíìtì tó dópin, ìsanwó apá kan, àti ìfitónilétí àdàkọ. So àṣẹ náà mọ́ risíìtì rẹ̀, kí o sì ṣàyẹ̀wò àwọn ìṣòro ìsanwó kí o tó mú àṣẹ ṣẹ. Wo [àkọsílẹ̀ risíìtì BTCPay](https://docs.btcpayserver.org/Users/invoices/).
 
+<a id="integrating-btcpay-server-with-your-website"></a>
 
-### Igbesẹ 3: So Apamọwọ Rẹ pọ nipasẹ Viewing Key
+## Sísopọ̀ ojú-òpó wẹ́ẹ̀bù rẹ
 
-Lẹ́yìn tí o bá ti fi àfikún náà sílẹ̀, apá **Zcash** tuntun kan yóò farahàn nínú àkójọ àwọn ètò.
+<a id="api-integration"></a>
+<a id="generating-an-api-key"></a>
 
-1. Go to:
+### Greenfield API
 
-`Zcash -> Settings`
+Ṣẹ̀dá kọ́kọ́rọ́ API tó ní àṣẹ fún ilé ìtajà kan láti ṣẹ̀dá àti wo àwọn risíìtì. Pa á mọ́ lórí ẹ̀yìn-ètò rẹ. Má fi í sínú JavaScript aṣàwákiri JavaScript tàbí ojú-ìwé gbogbogbò. Fi àwọn àṣẹ mìíràn kún un nígbà tí ìsopọ̀ náà bá nílò wọn nìkan.
 
-2. Lẹ́ẹ̀mọ́ **Full Viewing Key nínú Àpapọ̀ (UFVK)** rẹ - BTPay yóò gba Unified Address fún ìwé-ẹ̀rí kọ̀ọ̀kan, yóò sì ṣàwárí àwọn ìsanwó tí a dáàbò bò tí ń bọ̀.
+<a id="example-creating-an-invoice-via-api"></a>
 
-> **Àkíyèsí:** Àwọn bọtini wíwo Legacy Sapling ni a ṣe àtìlẹ́yìn fún, ṣùgbọ́n láti lo Orchard/Unified Addresses, o yẹ kí o pèsè **UFVK**.
+Fi ìbéèrè risíìtì ránṣẹ́ sí:
 
-
-   Àpẹẹrẹ ìrísí:
-
-`uview184syv9wftwngkay8d...`
-
-3. Tẹ iye kan sii ni aaye giga Block
-
-* **Ṣètò ìgbà àkọ́kọ́ pẹ̀lú àpò owó tuntun (gbólóhùn irúgbìn tuntun):** tẹ gíga bulọọki Zcash lọ́wọ́lọ́wọ́ (o lè ṣàyẹ̀wò rẹ̀ ní 3xpl.com/zcash) - èyí mú kí wíwò àkọ́kọ́ yára.
-* **Ṣíṣí lọ sí orí ẹ̀rọ ìṣiṣẹ́ kan náà láti ìṣètò Sapling-only sí Àdírẹ́sì Ìṣọ̀kan / Orchard:** fi pápá yìí sílẹ̀ lófo.
-* **Gbígbé ilé ìtajà rẹ lọ sí olupin tuntun pẹ̀lú àpò owó kan náà/UFVK:** o lè fi gíga ìbí rẹ sí i - gíga tó fẹ́rẹ̀ẹ́ tó ti ọjà àkọ́kọ́ tí ilé ìtajà rẹ san (bá ọjọ́ àṣẹ rẹ mu lórí 3xpl láti dín àwòrán náà kù). Tí kò bá dá ọ lójú, fi sílẹ̀ ní òfo.
-
-> Kìí ṣe gbogbo àwọn àpò owó ló ń ṣe àtìlẹ́yìn fún **Full Viewing Key (UFVK)** tí wọ́n ń kó jáde síbẹ̀. 
-> Awọn aṣayan ti a ṣeduro: 
-> – [**Zkool**](https://github.com/hhanh00/zkool2/)  
-> – [**Zingo! (ẹ̀yà fún PC)**](https://zingolabs.org/)  
-> Nínú àwọn àpù méjèèjì, wá UFVK export nínú apá àfikún/ìtajà.
-
-Àwọn kọ́kọ́rọ́ wọ̀nyí ń ṣe àtìlẹ́yìn fún **yíyípo àdírẹ́sì aládàáṣe**, ìtumọ̀ rẹ̀ ni:
-- Gbogbo alabara ni a gba adirẹsi isanwo **alailẹgbẹ**
-- O ri **iwontunwonsi kanṣoṣo, ti iṣọkan**
-
-O le wa atokọ ibamu gbooro lori [ZecHub -> Awọn apamọwọ](https://zechub.wiki/wallets).
-
-Nígbà tí gbogbo àwọn pápá bá ti kún tán, tẹ **Fipamọ́**.
-
----
-
-### Ṣe ìdánwò ìṣàn ìsanwó ZEC rẹ
-
-Oriire - apamọwọ Zcash rẹ ti sopọ mọ BTCPay Server.
-
-Jẹ ki a ṣe idanwo kan:
-
-1. Go to:
-
-`Invoices -> Create New`
-
-2. Ṣe ìdánwò ìwé-ẹ̀rí fún iye díẹ̀ ní ZEC.
-3. Fi owó ranṣẹ́ láti **àpò owó mìíràn** (kì í ṣe èyí tí a so mọ́ BTPay).
-4. Nígbà tí a bá ti rí ìṣòwò náà, ojú ìwé ìwé-ẹ̀rí náà yóò fi ayẹyẹ tí a lè fojú rí hàn.
-5. Jẹ́rìí sí i pé ipò ìwé-ìsanwó náà yípadà sí **Sanwó**.
-
-Tí ohun gbogbo bá ṣiṣẹ́ - o ti ṣetán láti fi àwọn ìsanwó ZEC sínú ojú-òpó wẹ́ẹ̀bù rẹ nípa lílo àwọn afikún API tàbí CMS.
-
-
-
-## Ṣíṣe àfikún BTCPay Server pẹ̀lú ojú òpó wẹ́ẹ̀bù rẹ
-
-Nígbà tí a bá ti so àpò Zcash rẹ pọ̀ mọ́ BTCPay Server, o lè fi ètò ìsanwó náà sínú ojú òpó wẹ́ẹ̀bù rẹ. 
-Ọ̀pọ̀lọpọ̀ ọ̀nà ló wà láti ṣe èyí - láti ìwọlé API tààrà sí àwọn afikún tí a ti ṣetán láti lò fún àwọn ìpèsè CMS olókìkí.
-
----
-
-### Àwọn Àṣàyàn Ìṣọ̀kan
-
-- **Ìṣọ̀kan API** 
-  Ó dára fún àwọn ojú-òpó wẹ́ẹ̀bù tàbí àwọn ètò tí a ṣe láìsí CMS. 
-  Ó fún ọ ní agbára kíkún lórí ṣíṣẹ̀dá ìwé-ẹ̀rí, títẹ̀lé ìsanwó, àti àwọn ìfitónilétí - gbogbo rẹ̀ wà lábẹ́ ìrísí àti ìlànà rẹ. 
-  Ó nílò ìmọ̀ ìpìlẹ̀ nípa ètò ìṣiṣẹ́, nítorí náà, olùgbékalẹ̀ rẹ ló máa ṣe iṣẹ́ yìí dáadáa jùlọ.
-
-- **Awọn afikun CMS** 
-  Ó wà fún àwọn ìkànnì bíi **WooCommerce**, **PrestaShop**, àti àwọn mìíràn. 
-  Àwọn afikún wọ̀nyí gba ọ láàyè láti gba ìsanwó láàárín ìṣẹ́jú díẹ̀ - kò sí ìbéèrè fún kíkọ.
-
-- **Bọ́tìnì ìsanwó tàbí Iframe** 
-  Ọ̀nà tó rọrùn jùlọ. 
-  Ó dára fún àwọn ojú ìwé ìbalẹ̀, àwọn ojú ìwé wẹ́ẹ̀bù ti ara ẹni, tàbí èyíkéyìí ojú ìwé tí o fẹ́ fi ìjápọ̀ ẹ̀bùn tàbí ẹ̀rọ ìsanwó sínú.
-
----
-
-### Ìṣọ̀kan API
-
-Tí o bá ń lo pẹpẹ àṣà kan (tàbí tí o kò bá ní CMS rárá), API ni àṣàyàn tó dára jùlọ. 
-Ó fún ọ ní ìyípadà pípé: o lè ṣẹ̀dá àwọn ìwé-ẹ̀rí, tọ́pasẹ̀ ipò wọn, gba àwọn ìfitónilétí, àti ṣàkóso ìrírí olùlò ní kíkún.
-
-> Àkíyèsí: Àní àwọn afikún CMS kan tilẹ̀ máa ń lo API lábẹ́ ìbòjú, nítorí náà ṣíṣẹ̀dá kọ́kọ́rọ́ API ni ìgbà àkọ́kọ́ tí a nílò**, láìka ọ̀nà ìṣọ̀kan rẹ sí.
-
-Igbese ti o tẹle: ṣe ipilẹ bọtini API kan fun ile itaja rẹ ki o bẹrẹ lilo [Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/) láti kọ́ ìṣọ̀kan rẹ.
-
-
-### Ṣíṣẹ̀dá Kọ́kọ́rọ́ API kan
-
-Láti so BTCPay Server pọ̀ mọ́ ojú òpó wẹ́ẹ̀bù tàbí àpù rẹ, o ní láti ṣe àwárí kọ́kọ́rọ́ API kan.
-
-1. Wọlé sí BTCPay Server kí o sì ṣí àkójọ àṣàyàn olùlò **(igun ọ̀tún òkè)
-2. Lọ sí **Àwọn Kọ́kọ́rọ́ API**
-3. Tẹ **Ṣẹda bọtini API tuntun kan**
-4. Tẹ orukọ sii fun bọtini rẹ
-5. Nínú abala **Awọn igbanilaaye**, mu ṣiṣẹ:
-   - `Can create invoice`
-   - `Can view invoice`
-   - *(Àṣàyàn)* `Can modify store settings` - nikan ti o ba nilo iṣakoso ipele ile itaja
-
-6. Tẹ **Ṣẹ̀dá**. A ó fi kọ́kọ́rọ́ API ti ara ẹni rẹ hàn - daakọ rẹ kí o sì tọ́jú rẹ̀ dáadáa.
-
-> Kọ́kọ́ yìí fún ọ láyè láti rí àwọn ìwé-ìròyìn ilé ìtajà rẹ. 
-> Má ṣe** pín in ní gbangba tàbí kí o fi hàn án nínú kódì ẹ̀gbẹ́ oníbàárà.
-
----
-
-### Àpẹẹrẹ: Ṣíṣẹ̀dá Ìwé Ìsanwó nípasẹ̀ API
-
-**Ipari:**
-
-```
+```http
 POST /api/v1/stores/{storeId}/invoices
 Authorization: token {apiKey}
 Content-Type: application/json
 ```
 
-**Ẹ̀bùn ìbéèrè:**
+Fún àpẹẹrẹ:
 
-```
+```json
 {
-  "amount": 5,
+  "amount": "0.01",
   "currency": "ZEC",
+  "metadata": {
+    "orderId": "order-123"
+  },
   "checkout": {
-    "speedPolicy": "HighSpeed",
-    "paymentMethods": ["Zcash"]
+    "paymentMethods": ["ZEC-CHAIN"]
   }
 }
 ```
 
-**Ìdáhùn:**
+`ZEC-CHAIN` ni ìdánimọ̀ ọ̀nà ìsanwó ti pílágììnì náà. Ìdáhùn náà ní **`id`** àti **`checkoutLink`** nínú. Fi ìdánimọ̀ risíìtì pamọ́ mọ́ àṣẹ náà, kí o sì fi oníbàárà ránṣẹ́ sí ọ̀nà ìsanwó risíìtì yẹn. Ṣẹ̀dá risíìtì tuntun fún gbogbo àṣẹ tuntun; má lo risíìtì tí a ti parí tàbí tó ti dópin gẹ́gẹ́ bí bọ́tìnì ìsanwó títí láé. Wo [Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/Invoices_CreateInvoice).
 
-O yoo gba ohun JSON kan pẹlu:
+<a id="setting-up-a-webhook-optional"></a>
 
-* `invoiceId`
-* URL ìsanwó tí o lè fi sí ojú òpó wẹ́ẹ̀bù rẹ tàbí kí o fi ránṣẹ́ sí oníbàárà rẹ
+### Àwọn ìfitónilétí ìsanwó
 
-Wo gbogbo ìwé àkọsílẹ̀:
-[Greenfield API – Ṣẹ̀dá Ìwé Ìsanwó](https://docs.btcpayserver.org/API/Greenfield/v1/#operation/CreateInvoice)
+Fi webhook kún ètò ilé ìtajà náà kí ẹ̀yìn-ètò rẹ lè gba àwọn ìṣẹ̀lẹ̀ risíìtì. Ìsopọ̀ ìwádìí tó ṣeé gbẹ́kẹ̀ lé tún lè ka ipò risíìtì nípasẹ̀ API.
 
----
+Fún ìsopọ̀ webhook:
 
-### Ṣíṣeto Webhook kan (Àṣàyàn)
+- Jẹ́rìí akọlé `BTCPay-Sig` nípa lílo àṣírí webhook àti `HMAC-SHA256` ti àkóónú ìbéèrè ìpilẹ̀.
+- Bójú tó àwọn ìfijiṣẹ́ tí a tún ṣe láìmú àṣẹ ṣẹ lẹ́ẹ̀mejì.
+- Lo `InvoiceSettled`, kí o sì jẹ́rìí risíìtì, àṣẹ tí a retí, iye, irú owó, àti àwọn ìṣòro ìsanwó kí o tó mú àṣẹ ṣẹ. Ìṣẹ̀lẹ̀ rírí ìsanwó nìkan kò tó.
+- Pa ṣíṣe ìsanwó mọ́ lọ́tọ̀ kúrò lọ́dọ̀ ìdarí aṣàwákiri; oníbàárà lè ti ojú-ìwé ìsanwó náà pa.
 
-Láti gba àwọn ìfitónilétí ní àkókò gidi nígbà tí ipò ìwé-ẹ̀rí bá yípadà (fún àpẹẹrẹ nígbà tí a bá gba ìsanwó):
+[Ìtọ́sọ́nà ìsopọ̀ Greenfield](https://docs.btcpayserver.org/Developers/api/) bo àwọn ìṣẹ̀lẹ̀ risíìtì àti bí a ṣe ń bójú tó webhook.
 
-1. Lọ sí àwọn ètò ìtajà rẹ -> **Webhooks**
-2. Fi URL ti opin opin rẹ ti yoo mu kun `POST` Àwọn ìbéèrè láti BTCPay Server
-3. BTPay yoo fi awọn iwifunni ranṣẹ laifọwọyi nigbati a ba san iwe-owo kan tabi ti pari
+<a id="cms-integration"></a>
 
-A ṣe àpèjúwe àwọn ẹrù ìsanwó Webhook àti ìlànà ìgbìyànjú mìíràn nínú [ìwé ìkọ̀wé wẹ́ẹ̀bù tí a fọwọ́ sí](https://docs.btcpayserver.org/FAQ/General/#how-to-create-a-webhook-).
+### WooCommerce
 
-> Àpẹẹrẹ àwọn ìṣọ̀kan wà fún onírúurú èdè ìṣètò nínú àwọn ìwé BTPay àti àwọn ibi ìpamọ́ GitHub.
+Lo ìsopọ̀ **BTCPay Server tí a ń tọ́jú déédé fún ẹ̀dà V2 WooCommerce**. Nínú WordPress, ṣí **WooCommerce → Settings → BTCPay Settings** kí o sì tẹ̀lé ìtọ́sọ́nà ìsopọ̀ rẹ̀. Ọ̀nà ìfúnni àṣẹ máa ń ṣẹ̀dá kọ́kọ́rọ́ API àti webhook tí ìsopọ̀ náà nílò. Lẹ́yìn náà, ṣiṣẹ́ ẹnu-ọ̀nà ìsanwó náà lábẹ́ **WooCommerce → Settings → Payments**.
 
+Ṣiṣẹ́ ZEC nínú ilé ìtajà BTCPay tí a so pọ̀, lẹ́yìn náà ṣe àṣẹ ìdánwò, kí o sì jẹ́rìí pé ìsanwó náà yí ipò àṣẹ WooCommerce padà gẹ́gẹ́ bí a ti fẹ́. Tẹ̀lé [ìtọ́sọ́nà WooCommerce V2 òṣìṣẹ́](https://docs.btcpayserver.org/WooCommerce/).
 
+<a id="payment-button-or-iframe-no-cms-or-api-needed"></a>
 
-### Ìṣọ̀kan CMS
+### Àwọn bọ́tìnì àti àwọn ilé ìtajà rírọrùn
 
-BTCPay Server n ṣe atilẹyin fun awọn afikun fun awọn eto iṣakoso akoonu olokiki (CMS). 
-Ìṣọ̀kan tó dàgbà jùlọ àti èyí tí a ń lò ní gbogbogbòò ni pẹ̀lú **WordPress + WooCommerce**, èyí tó mú kí ó rọrùn láti gba ìsanwó ZEC **láìsí kíkọ kódì**.
+Fún ojú-òpó wẹ́ẹ̀bù tí kò yí padà tàbí ojú-ìwé ẹ̀bùn, lo **Pay Button** tí BTCPay ṣẹ̀dá tàbí ìṣàfilọ́lẹ̀ **Point of Sale**. Àwọn wọ̀nyí máa ń ṣẹ̀dá àwọn risíìtì fún ìsanwó. Fún bọ́tìnì kan, ṣí **Plugins → Pay Button**, ṣiṣẹ́ ṣíṣẹ̀dá risíìtì gbogbogbò fún ilé ìtajà náà gẹ́gẹ́ bí a ti tọ́ ọ́n, kí o sì da fọ́ọ̀mù tí a ṣẹ̀dá kọ́. Dán bọ́tìnì náà tàbí ìjápọ̀ ìṣàfilọ́lẹ̀ wò pẹ̀lú ZEC tí a ti ṣiṣẹ́ nínú ilé ìtajà náà.
 
----
+Ìjápọ̀ `/i/{invoiceId}` lásán jẹ́ ti risíìtì kan. O lè fi í ránṣẹ́ sí oníbàárà yẹn fún ìsanwó yẹn, ṣùgbọ́n kì í ṣe ibi ìsanwó tí gbogbo àlejò lè tún lò. Wo [Bọ́tìnì Ìsanwó](https://docs.btcpayserver.org/Apps/#payment-button) àti [Ibi Ìsanwó](https://docs.btcpayserver.org/Apps/#point-of-sale-app).
 
-#### WooCommerce (WordPress)
+<a id="hosting-btcpay-server-at-home-with-cloudflare-tunnel"></a>
 
-BTCPay Server ṣe atilẹyin fun afikun kan fun WooCommerce.
+## Gbígbàlejò nílé
 
-Awọn igbesẹ lati ṣepọ:
+BTCPay lè ṣiṣẹ́ lórí olupin ilé bí ó bá wà lórí ayélujára nígbà tí àwọn oníbàárà bá ń sanwó. Túnàlì Cloudflare lè jẹ́ kí a dé ojú-ìwé wẹ́ẹ̀bù láìsí ìdarí pọ́ọ̀tì ìwọlé. Tẹ̀lé [àwọn ìtọ́sọ́nà Túnàlì Cloudflare BTCPay](https://docs.btcpayserver.org/Docker/cloudflare-tunnel/) fún fífi sílẹ̀ tó bá àkójọpọ̀ Docker mu.
 
-1. Fi ohun itanna **BTCPay fun WooCommerce** sori ẹrọ lati inu itọsọna afikun WordPress tabi lati GitHub.
-2. Nínú àkójọ ìṣàkóso WordPress rẹ, lọ sí:
+Fún túnàlì tí a ń ṣàkóso fúnra wa, `cloudflared tunnel login` máa ń ṣẹ̀dá ìwé-ẹ̀rí àkáǹtì; `cloudflared tunnel create` máa ń ṣẹ̀dá fáìlì ẹ̀rí `<UUID>.json` ti túnàlì náà. Lo ọ̀nà fáìlì gidi yẹn nínú ètò, kí o sì ṣẹ̀dá ọ̀nà DNS ní kedere. Àwọn wọ̀nyí jẹ́ ẹ̀rí àti ìgbésẹ̀ ọ̀tọ̀ọ̀tọ̀; wo Cloudflare[ìtọ́sọ́nà túnàlì agbègbè](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/do-more-with-tunnels/local-management/create-local-tunnel/).
 
-`WooCommerce -> Settings -> Payments`
+Cloudflare di alárinà fún ìrìnàjò HTTPS ojú-òpó wẹ́ẹ̀bù náà. Túnàlì lè fi àdírẹ́sì ìpilẹ̀ pamọ́ fún àwọn àlejò lasán, ṣùgbọ́n kò sọ ibi ìsanwó di àìdánimọ̀ fún Cloudflare. Fi ojú-ìwé wẹ́ẹ̀bù BTCPay hàn nípasẹ̀ túnàlì náà, kì í ṣe ibi ìkànnì Zkool GraphQL tàbí RPC nódù.
 
-3. Wa **BTCPay** ninu atokọ naa ki o tẹ **Ṣeto**
-4. Tẹ URL BTCPay Server rẹ sii ki o si tẹle awọn ilana aṣẹ 
-   (A ṣe iṣeduro ṣiṣẹda bọtini API laifọwọyi)
-5. Mu ọna isanwo ṣiṣẹ ki o si fi awọn eto rẹ pamọ
+<a id="conclusion"></a>
+<a id="resources"></a>
 
-> Àwọn ìtọ́ni tó kún rẹ́rẹ́, àwọn ìdánilẹ́kọ̀ọ́ fídíò, àti àwọn ìtọ́sọ́nà ìṣòro wà nínú ìwé àfikún náà.
+## Àkọsílẹ̀ Ìtọ́kasí
 
-O tun yoo ri awọn aṣayan isọdọkan CMS miiran ni apakan kanna ti awọn iwe BTPay.
-
----
-
-### Bọ́tìnì Ìsanwó tàbí Iframe (Kò sí CMS tàbí API tí a nílò)
-
-Tí o kò bá lo CMS tí o kò sì fẹ́ ṣiṣẹ́ pẹ̀lú API, ọ̀nà tó rọrùn jùlọ láti gba ìsanwó ZEC ni láti fi ìjápọ̀ ìsanwó tàbí widget** sínú ojú òpó wẹ́ẹ̀bù rẹ tààrà.
-
-Ọna yii jẹ o dara fun:
-
-- Àwọn ojú ìwé ìbalẹ̀
-- Àwọn ojú òpó portfolio
-- Àwọn bulọọgi tàbí àwọn ojú ìwé tí kò dúró
-- Àwọn iṣẹ́ àgbékalẹ̀ láìsí olupin backend
-
----
-
-#### Àṣàyàn 1: Bọ́tìnì Ìsanwó (Ọ̀nà Ìjápọ̀)
-
-1. Nínú BTCPay Server, fi ọwọ́ ṣẹ̀dá ìwé-ìsanwó kan ní apá **Àwọn Ìwé-ìsanwó**
-2. Da ọna asopọ isanwo naa kọ, fun apẹẹrẹ:
-
-`[https://btcpay.example.com/i/abc123](https://btcpay.example.com/i/abc123)`
-
-3. Fi ìjápọ̀ náà kún HTML rẹ:
-
-```
-<a href="https://btcpay.example.com/i/abc123" target="_blank">
-  Pay with ZEC
-</a>
-```
-
----
-
-#### Àṣàyàn 2: Ìwé Ìsanwó Tí A Fi Sílẹ̀ (Iframe)
-
-Láti fi ìwé-ẹ̀rí náà hàn tààrà lórí ojú-òpó wẹ́ẹ̀bù rẹ, lo iframe kan:
-
-`<iframe src="https://btcpay.example.com/i/abc123" width="600" height="350" frameborder="0"></iframe>`
-
-> O le ṣe àwọ̀ bọ́tìnì tàbí àpótí iframe láti bá àwòrán ojú òpó wẹ́ẹ̀bù rẹ mu - BTCPay Server gba àwọ̀lékè tó rọrùn láti kọ sí ojú ìwé ìwé-ìsanwó.
-
-## Ìparí
-
-Ìtọ́sọ́nà yìí gùn gan-an - ṣùgbọ́n ó kan àwọn apá ìpìlẹ̀ ti sísopọ̀ àwọn ìsanwó Zcash pọ̀ mọ́ BTCPay Server.
-
-Ìfọwọ́sowọ́pọ̀ BTCPay Server ní iṣẹ́ púpọ̀ ju èyí tí a ti fihàn níbí lọ. Ó ṣe tán, UI wà ní ọ̀pọ̀lọpọ̀ èdè (pẹ̀lú èdè Rọ́síà), èyí tí ó mú kí ó rọrùn láti ṣe àwárí àti láti ṣe àdánwò síwájú sí i.
-
-BTPay jẹ́ irinṣẹ́ tó rọrùn láti lò. O lè:
-
-* Gbalejo ọpọlọpọ awọn ile itaja ominira lori apẹẹrẹ kan
-* Ṣàlàyé àwọn ipa àti àṣẹ àdáni fún àwọn ọmọ ẹgbẹ́ - láti ìwò àṣẹ nìkan sí ìṣàkóso gbogbogbòò
-* Lo àwọn agbègbè ìkápá àti àmì ìdánimọ̀ tirẹ
-* Ṣètò webhooks, àwọn àpò ìfowópamọ́ fallback, àti ìwọ̀lé sí Tor pàápàá
-* Ṣètò àwọn ètò ìlọsíwájú bíi àwọn òfin owó-orí, àwọn kódì ìdínkù, àtúnṣe ojú ìwé ìsanwó, àwọn ìdíwọ́ ọ̀nà ìsanwó, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ
-
-A ṣe BTPay gẹ́gẹ́ bí àṣàyàn orísun ṣíṣí sílẹ̀ fún àwọn olùpèsè ìsanwó àárín gbùngbùn. Tí o bá ń fẹ́ gba ìsanwó ZEC àdáni láìsí àwọn aṣojú, pẹpẹ yìí yẹ fún àfiyèsí rẹ pátápátá.
-
-A fẹ́ kí o ṣe àṣeyọrí nípa ṣíṣe àwárí ètò BTCPay àti ṣíṣe àwọn ìsanwó rẹ ní tòótọ́.
-
-## Àwọn ohun àlùmọ́nì
-
-* [Oju opo wẹẹbu osise BTCPay Server](https://btcpayserver.org/)
-* [Awọn ibeere ti a maa n beere nipa BTCPay](https://docs.btcpayserver.org/FAQ/)
-* [Ibi ipamọ GitHub BTCPay Server](https://github.com/btcpayserver/btcpayserver)
-* [Àfihàn Mainnet BTCPay Server](https://mainnet.demo.btcpayserver.org/login?ReturnUrl=%2F)
-* [Plugin Zcash fun BTCPay (GitHub)](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-* [Ìtọ́sọ́nà Fífi sori ẹrọ Plugin Zcash](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/installation.md)
-* [Àpẹẹrẹ zcash-lightwalletd.custom.yml àdáni](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/blob/master/docs/zcash-lightwalletd.custom.yml)
-* [Fáìlì Ìkọ̀wé Docker lightwalletd (Zebra)](https://github.com/ZcashFoundation/zebra/blob/main/docker/docker-compose.lwd.yml)
-* [Àwọn Ìwé Pàtàkì API BTCPay (Greenfield API)](https://docs.btcpayserver.org/API/Greenfield/v1/#tag/API-Keys)
-* [Ṣẹ̀dá Ojú Ìhò Cloudflare kan](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/get-started/create-remote-tunnel/)
-* [Àkójọ ìbáramu pẹ̀lú àpò owó Zcash (ZecHub)](https://zechub.wiki/wallets)
-* [Zebra + lightwalletd lórí Raspberry Pi 5 (ZecHub)](https://free2z.com/ZecHub/zpage/zcash-101-zebra-lightwalletd-sync-journal-on-raspberry-pi-5)
+- [Pílágììnì Zcash, ìtújáde 2.0.0](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/releases/tag/v2.0.0)
+- [Ètò pílágììnì àti ìṣíkiri](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/tree/v2.0.0)
+- [Fífi BTCPay Docker sílẹ̀ lọ́nà òṣìṣẹ́](https://github.com/btcpayserver/btcpayserver-docker)
+- [Àjákù Zcash Docker tó wà lọ́wọ́lọ́wọ́](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml)
+- [Ìtọ́kasí Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/)
+- [Ṣíṣe àfikún ẹ̀dà àti mímú BTCPay padà bọ̀](https://docs.btcpayserver.org/Docker/backup-restore/)

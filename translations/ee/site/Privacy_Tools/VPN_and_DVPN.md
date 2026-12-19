@@ -3,81 +3,61 @@
 </a>
 
 
-# VPN & dVPN
 
-Le xexlẽme ƒe ƒe sia me la, internet dzi ɣaɣla [privacy] kple dedienyenye ƒe dzadzra ɖe teƒe vevie. Virtual Private Networks (VPNs) kple decentralized [decentralized] VPNs (dVPNs) wɔa dɔ vevie le wò internet dzi ƒe nɔnɔwo kple data ƒe haza me. Wiki axa sia me la, míakpɔ vovototo vevi siwo le VPNs tsã ƒe mɔnu kple dVPNs yeye siwo do go dome, dedienyenye ƒe nu siwo wòle be nàbu ne ètia VPN, kple VPN ƒe dɔwɔƒewo ƒe xexlẽme siwo xɔa ɣaɣla-ƒe cryptocurrency, Zcash.
+# VPN kple dVPN
 
-# Nu Ka Ƒe Vovototo Le Wo Dome?
+VPN ɣla wò internet provider kple wò network tso wò traffic ŋu, esia wɔna le server si ame bubu wɔa dzi. Decentralized VPN (dVPN) ƒoa dɔ sia ƒu le independent nodes geɖe dome. Axadzinu sia ɖe asi le nu siwo le wo dome ŋu, nu siwo wòle be wòakpɔe ɖo ne wòle dze VPN ɖe asi, kple service siwo wòate ŋu axe na wo kple Zcash.
 
-__Virtual Private Networks (VPNs)__: VPNs tsã ƒe mɔnu wɔa mɔ doame si wo ɣe ɣaɣlaŋlɔŋlɔ [encryption] na le wò mɔ nu kple server didi si VPN ƒe dɔwɔla kpɔa dzi dome. Mɔ sia ɣlaa wò internet dzi ƒe nɔnɔwo na ame siwo di be woakpɔe, abe hackers, ISPs, alo dukɔ ƒe dɔwɔƒewo ene. Wozãa VPNs zi geɖe na nu siwo abe browsing si me womeka wò ŋkɔ o, content siwo wode mɔ na le anyigba aɖe ko me ƒe kpɔkpɔ, kple cyber ƒe afɔkuwo ƒe ɖeɖe le ŋgɔ ene.
+> **Kpɔe hafi wòaxe.** Service geɖe siwo woŋlɔ le afisia tsã be woxɔa Zcash la, megaxɔe fifia o. Fexexe mɔwo trɔna, eye wòle be nàɖe eŋu le provider ƒe checkout page ŋu hafi nàɖo ga ɖa.
+
+## VPN alo dVPN?
+
+| | VPN si xɔ ŋgɔ | Decentralized VPN (dVPN) |
+| --- | --- | --- |
+| Ale si wònɔa dɔ wɔm | ɣaɣla tunnel tso wò device dzi yi server ɖeka dzi, si provider wɔ | Woɖo traffic ɖe independent nodes ƒe network me, zi geɖe kple gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu ƒe nunana |
+| Nu si wòɣla | Wò dɔwɔwɔ tso hackers, wò ISP kple wò xɔme networks ŋu | Nu siwo wòɣla la ke, eye ɖeɖe sesẽna be ame ɖeka nakpɔ mɔ blibo la |
+| Trust ƒe vɔ̃ɖi tɔxɛ | Ele be nàɖo provider dzi be magblɔ o alo maaƒo wò traffic ɖe ame bubu ŋu | Trust la dzeɖe ame geɖe dome, gake node ƒe dzidzedze kple nunana menye sia menye o |
+| Censorship | Wote ŋu aɖo serverwo nu alo aɖe gbe na wo be woawɔ ɖe se dzi | Etɔe wu be woaɖe gbe na wò, elabena mɔɖeɖe ƒe dzikpɔla aɖeke mele network la ŋu o |
+| Dɔwɔwɔ siwo woyɔa zi geɖe | Browsing le ɣaɣla me, content si wowɔ ɖe geo te, kple kpɔkpɔ le public Wi-Fi dzi | Esiwo ke, kple censorship resistance hã |
 
 ![image223](/content-images/image-223-399e3015e7.webp)
 
+<DvpnDiagram />
 
-__Decentralized VPNs (dVPNs)__: Le esime VPNs tsã ƒe mɔnuwo ƒe nɔnɔ vovo la, dVPNs zãa blockchain [blockchain] kple peer-to-peer ƒe mɔnu be woawɔ ɣaɣla dzesi ŋɔŋlɔ [nodes] ƒe ha nuɖo agni [decentralized] network. Wotoa zãlawo ƒe traffic le ɣaɣla dzesi ŋɔŋlɔwo siawo me, eye esia na wòsesẽ be entity ɖeka ko nakpɔ alo nakpɔ network blibo la dzi. Zi geɖe la, dVPNs wosẽ na censorship wu, elabena authority aɖeke menɔ afi ma be woakpɔ network la dzi o. Wɔɖe nyuie na zãlawo siwo di ɣaɣla kple dedienyenye si le sesẽ wu.
+## Nu siwo wòle be nàkpɔ le VPN me
 
-![dvpn](/content-images/dvpn-89698d4cb9.webp)
+1. **ɣaɣlaŋlɔŋlɔ sesẽ.** Zã protocol yeye abe WireGuard alo OpenVPN ene.
+2. **Policy si me wòŋlɔa log aɖeke o,** ne audit si independent wo wɔe la nyo wu.
+3. **Jurisdiction.** Kpɔ afi si provider la le, kple data-retention se siwo wɔ dɔ.
+4. **Kill switch,** si ɖea wò connection ɖa ne VPN la ɖe asi, ale be nu aɖeke mago ɖa o.
+5. **Leak kpɔkpɔ** tso DNS kple WebRTC leak ŋu.
+6. **Serverwo ƒe nɔƒewo,** be nàkpɔ content le teƒe bubuwo dzi, eye latency nasu.
+7. **Asiɖeɖe kple nɔnɔmetata,** be plan la nadze ɖe ale si nàzãe la ŋu.
 
+## Axe kple Zcash
 
-# Dedienyenye Ƒe Nusiwo Wòle Be Nàbu Ne Ètia VPN
+### NymVPN
 
-Ne ètia VPN ƒe dɔwɔla aɖe la, ele be nàbu dedienyenye ƒe nusiwo gbɔ:
+[NymVPN](https://nym.com/) nye decentralized VPN si ate ŋu aɖo traffic ɖe mixnet me. Meɖe kuku na wò le personal information o, eye exɔa ɣaɣla ZEC le checkout dzi to BTCPay me ([ale si wòaxe](https://support.nym.com/hc/en-us/articles/38626320242833-Paying-for-NymVPN-with-ZEC-Zcash)).
 
-1. __Ɣaɣlaŋlɔŋlɔ__: Kpɔ be VPN la zãa ɣaɣlaŋlɔŋlɔ ƒe protocol sesẽwo abe OpenVPN alo WireGuard ene be woaxɔ wò data tso xɔxɔ me.
+- Ɖo ga tso **ɣaɣla gaɖoƒe ƒe dzesi** dzi. Gaɖoɖe tso nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi dzi hã ate ŋu adze, gake gaɖoƒe ƒe dzesi kple nɔŋlɔ ɖe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi le ʋuʋu me. Le ŋkeke si Nym ƒe nɔnɔmetata va me la, unified addresses medze dɔ o.
+- Ɖo nɔŋlɔ si wòkpɔe la pɛ, eye lala be confirmation ɖeka nava, zi geɖe ɣeyiɣi sue aɖe ko. Woatsɔ wò subscription ƒe asiɖeɖe, eye wòate ŋu awɔ wò access code.
+- Ame sia ame ate ŋu awɔ ɣaɣla dzesi ŋɔŋlɔ, eye wòaxɔ fetu; esia nana network la nɔa decentralized.
 
-2. __No-Logs Policy__: Di dɔwɔlawo siwo ƒe no-logs policy sesẽ le, si fia be womahã record aɖeke tso wò internet dzi ƒe nɔnɔwo ŋu o.
+Ne wòle be nàɖo Zcash gakotoku ƒe traffic ɖe Nym me la, kpɔ [Route Zcash Wallet Traffic Over the Nym Mixnet](/guides/nym-mixnet-wallet-setup). Ne wòle be nàɖo ɖoɖo ɖe eŋu la, kpɔ [Nym VPN](/guides/nym-vpn).
 
-3. __Server Ƒe Teƒewo__: Bu server ƒe teƒewo ƒe mama le anyigba me be nàkpɔ content tso nutome vovovo me eye nàɖe latency ɖe anyi.
+### Private Internet Access
 
-4. __Kill Switch__: Kill switch aɖe atso wò internet ƒe kadodo me ne VPN ƒe kadodo la dze, be wò data megado go o.
+[Private Internet Access (PIA)](https://www.privateinternetaccess.com/) ɖe gbeƒã be wòaxɔ Zcash ɣaɣla fexexe le 2018 me ([gbeƒãɖeɖe](https://www.privateinternetaccess.com/blog/private-internet-access-now-accepts-anonymous-zcash-shielded-payments/)). Míete ŋu míeɖe eŋu be esia le dɔ wɔm azɔ hã o, eye wòle be nàkpɔe le checkout page dzi.
 
-5. __Ɣaɣla Kple Jurisdiction__: Nadi VPN ƒe dɔwɔla la ƒe ɣaɣla ƒe nɔnɔwo kple jurisdiction si te la me, elabena dukɔ vovovowo ƒe data ƒe dzadzra ƒe sewo sɔsɔ o.
+## ɣaɣla VPN siwo mexɔa ZEC o
 
-6. __Leak Ƒe Ɖeɖe__: Kpɔ be VPN la ɖea DNS kple WebRTC ƒe leaks ɖa be wò ŋkɔ manya nɔ anyi.
+Womakpɔa wo ɖe edzi zi geɖe na ɣaɣla, gake woƒe fexexe pagewo meŋlɔ Zcash o.
 
-7. __Xexlẽme Kple Nɔnɔwo__: Kpɔ xexlẽme kple nɔnɔ siwo dɔwɔla vovovowo naa be nàkpɔ esi sɔ kple wò hiãhiãwo kple wò ga ƒe kadodo.
+| Service | Nu si woxɔ |
+| --- | --- |
+| [Mullvad](https://mullvad.net/en) | Monero, Bitcoin, Bitcoin Cash, Lightning kple ga. Accountwo nye nɔmba si woɖo ɖe alea, ame ƒe nya aɖeke mele wo me o. |
+| [NordVPN](https://nordvpn.com/) | Crypto to CoinGate me: Bitcoin, Ethereum, Litecoin, stablecoins kple Dogecoin. |
+| [ExpressVPN](https://www.expressvpn.com/) | Bitcoin to BitPay me. |
 
-# VPN dɔwɔwɔwo kple Zcash fexexe
-
-Na dɔwɔla ɖe sia ɖe ta la, ele be woakpɔ Zcash ƒe fexexe [payment] xɔxɔ ɖa. Cryptocurrency xɔxɔ menye be eɖea ZEC hã dzesi be, eye gaɖoɖo na ame etɔ̃ ƒe gatrɔƒe alo gaƒlelarɔla to vovo le VPN dɔwɔla la ƒe fexexe tẽ ŋu. Dɔwɔƒewo siwo le ete la ƒe fexexe ƒe sewo to vovo; do kpe ga siwo woxɔ fifia la ŋu hafi nàdɔ ga.
-
-1. [__Mullvad VPN__](https://mullvad.net/en)
-   
-Mullvad VPN nye VPN ƒe dɔwɔla si ɣaɣlae wòtsɔa wɔnɛ. Eƒe [fexexe ƒe FAQ yeye](https://mullvad.net/en/pricing) ƒoa fexexe ƒe mɔnu siwo wokpɔa dzi la ƒe xexlẽ.
-Cryptocurrency ƒe kpekpeɖeŋu menye be wòkpe ɖe ga ƒe ƒome gbogbo ŋu tẽ o. Mullvad ƒe nɔnɔ veviwoe nye:
-
-   __No-Logs Policy__: Mullvad ɖoa no-logs policy sesẽ dzi, si fia be meɖea data aɖeke tso wò internet dzi ƒe nɔnɔwo ŋu ɖo o.
-
-   __Ɣaɣlaŋlɔŋlɔ Sesẽ__: Dɔwɔla la zãa ɣaɣlaŋlɔŋlɔ ƒe protocol sesẽwo, WireGuard hã le eme, be wò data nanɔ dedie.
-
-   __Multi-Hop VPN__: Mullvad na mɔ na multi-hop ƒe kadodowo, siwo toa wò traffic le servers geɖewo me be ɣaɣla kple dedienyenye nasẽ wu.
-
-   __Bridge Mode__: Eƒe bridge mode le, si ate ŋu akpe ɖe censorship ƒe mɔnu aɖewo ŋu woato.
-
-   __Account Ƒe Wɔwɔ Si Me Ŋkɔ Manya__: Wona account ƒe number si wowɔ zi ɖeka hã na zãlawo, eye esia ɖea ameŋkɔ ƒe hiãhiã ɖa le ŋkɔŋlɔɖoɖo me.
-
-__Crypto ga ƒe fexexewo [Cryptocurrency payments]__: Woɖe list la meŋlɔ Bitcoin, Bitcoin Cash kple Monero, ke menye Zcash o. Ame bubu ƒe gatrɔƒe alo dzraɖola nye dɔwɔƒe bubu; Mègblɔe be Mullvad xɔa ZEC tɔxɛ kpọ kpọ.
-
-3. [__Nym VPN (dVPN)__](https://nym.com/)
-   
-   Nym VPN nye decentralized VPN (dVPN) si ɖoa asi sesẽe le zãlawo ƒe ɣaɣla kple dedienyenye ƒe sesẽ na to network si ɖoa ɣaɣla ŋu. Nym VPN wɔa dɔ to mɔ bubu dzi tso VPNs tsã ƒe mɔnuwo gbɔ, 
-   elabena ezãa mixnet, afi si wotoa zãlawo ƒe traffic le ɣaɣla dzesi ŋɔŋlɔwo ƒe network me. Nym VPN ƒe nɔnɔ veviwoe nye:
-
-   __Ha Nuɖo Agni__: Nym VPN nye ha nuɖo agni eye wòƒe source code le ʋuʋu, si ɖea mɔkpɔkpɔ ƒe kpekpeɖeŋu kple censorship ƒe afɔku ɖe anyi.
-
-   __Ɣaɣla Ƒe Mixnet__: Dɔwɔla la toa zãlawo ƒe traffic le mixnet aɖe me, eye esia na wòsesẽ na entity ɖeka ko be wakpɔ alo woadzro network ƒe traffic me.
-
-   __Ɣaɣla Dzesi Ŋɔŋlɔ Ƒe Dɔwɔwɔ__: Zãlawo ate ŋu awɔ ɣaɣla dzesi ŋɔŋlɔwo be woakpe ɖe network la ŋu eye woaxɔ fetu, si na infrastructure la va zu ha nuɖo agni wu.
-
-   __Ɣaɣla Sesẽ__: Nym VPN wowɔe kple ɣaɣla le susu me, eye mehia be zãlawo nana ameŋkɔ ƒe nyawo le account ƒe wɔwɔ me o.
-
-Na Zcash gakotoku-tɔxɛ ƒe routing la, kpɔ [Ɖo mɔ na Zcash gakotoku ƒe trafik wo le Nym Mixnet dzi](../guides/Nym_Mixnet_Wallet_Setup.md).
-
-## VPN ƒe dɔwɔlawo bubu siwo nàkpɔ nyocha
-
- 3. [__ExpressVPN__](https://www.expressvpn.com/)
- 4. [__NordVPN__](https://nordvpn.com/)
- 5. [__CyberGhost__](https://www.cyberghostvpn.com/)
- 6. [__Private Internet Access (PIA)__](https://www.privateinternetaccess.com/)
-
-Ðo ŋku edzi be cryptocurrency ƒe fexexe ƒe mɔnuwo ƒe nɔnɔ ate ŋu atrɔ, eyata ele be nàkpɔ VPN ƒe dɔwɔla la ƒe website alo nàɖo ka kple wo ƒe customer support be nànya nyatakaka yeye tso fexexe ƒe mɔnu siwo woxɔa, Zcash hã le eme.
+Ne èzã wo dometɔ ɖeka la, àte ŋu axɔ coin si woxɔna kple ZEC to ɖɔli ɖɔli service ŋu tsã. Kpɔ [Centralized Swaps](/using-zcash/centralized-swaps), eye ɖo ŋku edzi be esia ate ŋu akpe ɖe fexexe la kple wò ŋu.

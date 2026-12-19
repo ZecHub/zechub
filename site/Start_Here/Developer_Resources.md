@@ -78,7 +78,7 @@ Testnet is a separate chain with valueless coins, called TAZ. Both Zebra and Zak
 
 [testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) is a working testnet block explorer, with a mainnet counterpart at [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
 
-Getting TAZ is the awkward part, because the faucets linked from older documentation have stopped responding. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) is a community-run faucet that runs "its own node, wallet and miner", pays "shielded z2z drips", and gates claims with "browser proof of work instead of a captcha vendor". It is open source under MIT. If it is unavailable, ask in the Zcash R&D Discord, which is what the Zcash documentation itself suggests.
+Getting TAZ is the awkward part, because the faucets linked from older documentation have stopped responding. [fauzec.com](https://fauzec.com/) is a shielded testnet faucet that mines its own rewards and sends 1 TAZ per address every 24 hours to a Unified Address or a Sapling address; it also documents a small claim API for scripted tests. If it is unavailable, ask in the Zcash R&D Discord, which is what the Zcash documentation itself suggests.
 
 ## General documentation
 
@@ -89,6 +89,8 @@ If you are new to blockchains generally, [Mastering Bitcoin](https://github.com/
 ## Other tools developers have mentioned
 
 [Arti](https://docs.rs/arti/latest/arti/) is the Rust implementation of Tor, used by zcash_client_backend to route wallet traffic. [Tailscale](https://github.com/tailscale/tailscale) comes up for connecting to a node you run yourself. [warp2](https://github.com/hhanh00/warp2) is a fast sync implementation by Hanh, though it has not been updated since 2023.
+
+If you build with an AI coding agent, [Zcash Agent Skills](/guides/zcash-agent-skills) covers Zcash Labs' zcash-skills: notes on the current stack (Zakura, Ironwood, light clients, zcash.js) that the agent reads before it writes code. Check their verified dates against the network upgrade pages.
 
 ## Community and events
 

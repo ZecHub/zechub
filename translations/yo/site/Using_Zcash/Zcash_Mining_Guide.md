@@ -1,246 +1,314 @@
-# Ìtọ́sọ́nà Ìwakùsà Zcash: Dídarapọ̀ mọ́ Adágún Ìwakùsà pẹ̀lú Ohun Èlò Tí A Fi Ń Ṣe Ara Ẹni
+<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Zcash_Mining_Guide.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
 
-## Ifihan
+# Zcash Ìtọ́sọ́nà Mining: Darapọ̀ mọ́ Púùlù Mining pẹ̀lú Ohun Èlò Ara Ẹni
 
-Zcash (ZEC) jẹ́ ètò ìpamọ́ tí ó ní ìpamọ́ tí ó ń lo ìlànà ìṣàfihàn iṣẹ́ Equihash fún iwakusa. Wíwa Zcash níí ṣe pẹ̀lú lílo agbára ìṣirò láti yanjú àwọn ìṣòro ìṣirò dídíjú, fífàṣẹ sí àwọn ìṣòwò, àti dídáàbò bo nẹ́tíwọ́ọ̀kì ní pàṣípààrọ̀ fún àwọn èrè ZEC. Nítorí ìṣòro gíga ti nẹ́tíwọ́ọ̀kì náà, a kò gbani nímọ̀ràn iwakusa nìkan fún ọ̀pọ̀lọpọ̀ àwọn olùlò. Dídapọ̀ mọ́ adágún iwakusa ni ọ̀nà tí ó dára jùlọ láti jèrè èrè déédé nípa sísopọ̀ agbára hash rẹ pọ̀ mọ́ àwọn ẹlòmíràn.
+Darí ASIC Equihash rẹ (tàbí GPU fún eré ìfẹ́) sí Púùlù kan, pín iṣẹ́ náà pẹ̀lú àwọn miner mìíràn, kí o sì máa rí owó-ìsanwó ZEC déédéé dípò dídúró fún ọ̀pọ̀ ọdún kí Búlọ́ọ̀kù kan tó ṣẹlẹ̀ nígbà tí o bá ń ṣe mining nìkan.
 
-Ìtọ́sọ́nà yìí dojúkọ wíwá Zcash nípa lílo ohun èlò ìṣiṣẹ́ ara ẹni (fún àpẹẹrẹ, kọ̀ǹpútà ilé pẹ̀lú GPU tàbí ASICs ìpele ìpele). Ṣàkíyèsí pé bó tilẹ̀ jẹ́ pé GPU ṣì lè wa Zcash, ASICs ṣì ń ṣiṣẹ́ dáadáa jù àti èrè ní ọdún 2026 nítorí ìṣòro nẹ́tíwọ́ọ̀kì. Máa ṣàyẹ̀wò èrè lọ́wọ́lọ́wọ́ nípa lílo àwọn irinṣẹ́ bíi WhatToMine.com, nítorí pé àwọn nǹkan bíi owó iná mànàmáná, iye owó ohun èlò, àti iye ZEC ní ipa lórí bí ó ṣe lè ṣeé ṣe. Wíwá lè má jẹ́ èrè fún gbogbo ènìyàn; ṣe ìwádìí lórí àwọn òfin àdúgbò àti ìwọ̀n agbára (fojúsùn fún < $0.08/kWh).
+> **Àwọn ohun míì láti kà**  
+> Fún ìtọ́sọ́nà àfikún tó dá lórí Àṣírí nípa mining nílé (títí kan iná 240 V àti lílo ooru lẹ́ẹ̀kansi), àwọn Púùlù tí kò nílò àkọọ́lẹ̀ / KYC, owó-ìsanwó Tí a dáàbò bò, mining tí a gbàlejò, àti yíyá hashrate, wo [minezec.org](https://minezec.org/). Èyí jẹ́ ohun èlò àwùjọ olómìnira.
 
+## Ní Kúkúrú
 
-## Awọn ibeere
+* Zcash ń lo [Equihash](/zcash-tech/equihash) proof of work. ASIC ló ń ṣàkóso Nẹ́tíwọ́ọ̀kì, nítorí náà, GPU sábà máa ń wúlò fún àwọn olólùfẹ́ eré ìfẹ́ àti ìdánwò.
+* Mining nìkan kì í sábà rí Búlọ́ọ̀kù fún àwọn ètò kéékèèké. Púùlù kan máa ń so hashrate pọ̀, ó sì máa ń san ìpín kan fún ọ nínú Búlọ́ọ̀kù kọ̀ọ̀kan tí ó bá rí.
+* O nílò nǹkan mẹ́ta: Àdírẹ́sì Àpò Owó Zcash kan fún owó-ìsanwó, ohun èlò mining, àti software mining (tàbí Pẹpẹ Àfihàn tí a ṣe sínú ASIC).
+* Fẹ́ àwọn Àdírẹ́sì ìṣọ̀kan (`u1…`) fún owó-ìsanwó Tí a dáàbò bò níbi tí Púùlù ti ń ṣe àtìlẹ́yìn fún wọn. Dáàbò bo owó-ìsanwó Gbangba lẹ́sẹ̀kẹsẹ̀.
+* Àwọn Púùlù yàtọ̀ nípa Owó Nẹ́tíwọ́ọ̀kì (ìgbà púpọ̀ 0–3%), ọ̀nà ìsanwó (PPLNS, PPS+, TIDES, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ), iye tó kéré jù tí a lè san, àtìlẹ́yìn fún owó-ìsanwó Tí a dáàbò bò, àti ibi tí server wà.
+* Ṣàyẹ̀wò èrè tó ṣeé ṣe kọ́kọ́: iye owó iná mànàmáná, iye owó ohun èlò, àti iye owó ZEC ló máa pinnu bóyá mining yóò mú èrè wá rárá.
+* Ọ̀nà tó ti gòkè síi: ṣiṣẹ́ nódù Zebra tìrẹ, kí o sì ṣe mining sí RPC `getblocktemplate` rẹ.
 
-### Hardware
-- **Iwakusa GPU (Iṣeto ti ara ẹni ti a ṣeduro fun awọn olubere):**
-  - NVIDIA tabi AMD GPUs pẹlu o kere ju 4GB VRAM (fun apẹẹrẹ, NVIDIA GTX 1070, RTX 3060; AMD RX 580 tabi dara julọ).
-  - Modabọọdu ti o baamu, PSU to (o kere ju 750W fun ọpọlọpọ awọn GPU), ati itutu ti o dara lati dena ilora pupọju.
-  - Àwọn ẹ̀rọ ìṣiṣẹ́ oní-GPU púpọ̀ wọ́pọ̀ fún àwọn ìwọ̀n hash tó dára jù (fún àpẹẹrẹ, 6x GPUs lè ṣe àṣeyọrí 1-2 kSol/s).
-- **Iwakusa ASIC (O munadoko diẹ sii ṣugbọn o ni iye owo giga):**
-  - Àwọn ASIC tí ó bá Equihash mu bíi Bitmain Antminer Z15 (420 kSol/s) tàbí Innosilicon A9 (50 kSol/s).
-  - Àwọn wọ̀nyí máa ń pariwo, wọ́n máa ń gbóná sí i, wọ́n sì máa ń lo agbára púpọ̀ sí i (fún àpẹẹrẹ, 1500W+); ó yẹ fún àwọn ibi tí a yà sọ́tọ̀. Ra láti ọ̀dọ̀ àwọn orísun tó ní orúkọ rere bíi Bitmain.com tàbí àwọn olùtajà (Blockware Mining).
-- **Gbogbogbo:** Intanẹẹti to duro ṣinṣin, kọmputa fun eto/abojuto. Awọn ASICs ni o bori nẹtiwọọki naa (~13 GSol/s lapapọ hashrate ni ọdun 2026), eyi ti o mu ki iwakusa GPU dinku idije ṣugbọn o tun ṣee ṣe fun awọn ololufẹ.
+## Àlàyé Pàtàkì
 
-### Sọfitiwia
-- **Ẹ̀rọ Ìṣiṣẹ́:** Windows 10/11, Linux (Ubuntu ni a ṣeduro fun iduroṣinṣin).
-- **Sọ́fítíwọ́ọ̀tì Ìwakùsà:**
-  - Fún àwọn GPU: lolMiner (ó ń ṣe àtìlẹ́yìn fún AMD/NVIDIA), GMiner, tàbí miniZ (tí a fojú sí NVIDIA). Ṣe ìgbàsílẹ̀ láti ibi ìpamọ́ GitHub (fún àpẹẹrẹ, github.com/Lolliedieb/lolMiner-releases).
-  - Fún àwọn ASICs: Lo firmware/dashboard tí a ṣe sínú rẹ̀ (fún àpẹẹrẹ, ojú-ọ̀nà wẹ́ẹ̀bù Bitmain).
-- Àpò owó **Àpò owó:** Àpò owó Zcash kan láti gba owó tí a san. Àmọ̀ràn:
-  - Ààbò (ìkọ̀kọ̀): Àpò ìpamọ́ ZODL, Zingo (Fóònù alágbéká/Ojú-iṣẹ́), Zkool (fóònù alágbéká/ojú-iṣẹ́).
-  - Àṣírí (ó rọrùn ṣùgbọ́n kò fi bẹ́ẹ̀ jẹ́ ti àdáni): Edge Wallet, Zecwallet Lite.
-  - Ṣe igbasilẹ lati [àwọn àpò owó](https://zechub.wiki/wallets). Ṣẹ̀dá àdírẹ́sì ààbò kan (bẹ̀rẹ̀ pẹ̀lú 'zs') fún ìpamọ́ tí adágún náà bá gbà á.
+Mining ni ọ̀nà tí a gbà ń ṣe àwọn Búlọ́ọ̀kù Zcash tuntun. Àwọn miner ń díje láti yanjú àlọ́ Equihash kan; ẹni àkọ́kọ́ tó bá rí ojútùú tó péye máa ń fi Búlọ́ọ̀kù tó tẹ̀lé kún un, ó sì ń gba èrè Búlọ́ọ̀kù náà. Bí hashrate tí o bá fi kún un ṣe pọ̀ tó, bẹ́ẹ̀ ni o ṣe máa ń ṣẹ́gun léraléra, ṣùgbọ́n pẹ̀lú Nẹ́tíwọ́ọ̀kì òní, ohun èlò mining ilé kan ṣoṣo kì í fẹ́rẹ̀ẹ́ ṣẹ́gun fúnra rẹ̀ rárá.
 
-### Òmíràn
-- Ina mọnamọna: Ṣírò iye owo. Awọn GPU nlo 150-300W fun kaadi kan; awọn ASICs 1000W+.
-- Àrùn Àrùn: Má ṣe dáwọ́ dúró nígbà tí a bá ń ṣètò rẹ̀ nítorí ó lè fi àwọn awakùsà hàn gẹ́gẹ́ bí ewu.
+Púùlù mining ni ojútùú sí èyí. Púùlù náà máa ń fún miner kọ̀ọ̀kan ní àwọn iṣẹ́ kéékèèké tí a ń pè ní shares. Share kọ̀ọ̀kan tí a bá gbà jẹ́ ẹ̀rí pé o ti fi hashrate kún un. Nígbà tí ẹnikẹ́ni nínú Púùlù náà bá rí Búlọ́ọ̀kù kan, a máa pín èrè náà gẹ́gẹ́ bí iye shares, a sì máa sanwó fún ọ láìsí ìsapá kankan nígbà tí ìwọ̀ntúnwọ̀nsì rẹ bá ju iye tó kéré jù tí Púùlù náà béèrè lọ.
 
-## Ìtọ́sọ́nà Ìgbésẹ̀-ní-Ìgbésẹ̀ sí Dídárapọ̀ mọ́ Adágún Ìwakùsà kan
+Ètò náà ní apá márùn-ún, èyí tí a ṣàlàyé ní ìgbésẹ̀ kọ̀ọ̀kan ní ìsàlẹ̀:
 
-### Igbesẹ 1: Ṣeto Apamọwọ Zcash Rẹ
-1. Gba lati ayelujara ati fi apamọwọ kan sori ẹrọ lati oju opo wẹẹbu Zcash osise [àwọn àpò owó](https://zechub.wiki/wallets).
-2. Ṣẹ̀dá àpò owó tuntun kan kí o sì fi àpò owó rẹ sípò ní ààbò.
-3. Ṣẹ̀dá àdírẹ́sì ìgbàwọlé (ó dára kí a dáàbò bò ó fún ìpamọ́). Ṣàkíyèsí rẹ̀, fún àpẹẹrẹ, `zs1exampleaddress...`.
-4. Tí o bá ń lo àdírẹ́sì tó ṣe kedere (tí ó bẹ̀rẹ̀ pẹ̀lú 't'), ó rọrùn jù ṣùgbọ́n kò ní ìpamọ́ púpọ̀.
+1. Àdírẹ́sì Àpò Owó kan láti gba owó-ìsanwó.
+2. Ohun èlò: ní pàtàkì ASIC Equihash (GPU jẹ́ fún eré ìfẹ́/ìdánwò nìkan).
+3. Púùlù kan (àwọn àṣàyàn tó nílò àkọọ́lẹ̀ tàbí tí kò nílò rẹ̀ wà).
+4. Software mining tí a darí sí server stratum Púùlù náà, pẹ̀lú `YOUR_ADDRESS.WORKER_NAME` gẹ́gẹ́ bí orúkọ aṣàmúlò.
+5. Ìtọ́jú: àwọn shares tí a gbà, hashrate, ìwọ̀n otútù, àti ìwọ̀ntúnwọ̀nsì tí a kò tíì san.
 
-### Igbesẹ 2: Mura Ohun elo Rẹ silẹ
-- Fún àwọn GPU:
-  1. Fi awọn GPU sori ẹrọ ninu PC rẹ ki o si mu awọn awakọ imudojuiwọn (NVIDIA: GeForce Experience; AMD: Radeon Software).
-  2. Overclock tí ó bá ní ìrírí (lo MSI Afterburner fún ìdúróṣinṣin; fojúsùn fún +100-200 mojuto aago, -500 ìrántí fún ìṣiṣẹ́).
-- Fún àwọn ASIC:
-  1. So ASIC pọ mọ agbara ati Ethernet.
-  2. Wa adiresi IP rẹ nipa lilo irinṣẹ bii Advanced IP Scanner tabi app olupese.
-  3. Wọlé sí ojú-ọ̀nà wẹ́ẹ̀bù (fún àpẹẹrẹ, tẹ IP sínú ẹ̀rọ aṣàwárí, ìwọlé àìyípadà: root/root fún Bitmain).
+## Ìṣáájú
 
-**Ìkìlọ̀:** Rí i dájú pé afẹ́fẹ́ ń yọ́ dáadáa; ìwakùsà ń mú ooru jáde. Bẹ̀rẹ̀ díẹ̀ láti dán an wò.
+Zcash (ZEC) jẹ́ cryptocurrency tó dá lórí Àṣírí, tó ń lo algorithm proof-of-work Equihash fún mining. Mining Zcash túmọ̀ sí lílo agbára ìṣirò láti yanjú àwọn ìṣòro ìṣirò tó díjú, láti fìdí Ìṣípò Owó múlẹ̀, àti láti dáàbò bo Nẹ́tíwọ́ọ̀kì ní pàṣípààrọ̀ fún àwọn èrè ZEC. Nítorí ìṣòro Nẹ́tíwọ́ọ̀kì tó ga, a kò dábàá mining nìkan fún ọ̀pọ̀ àwọn olùlò. Dídarapọ̀ mọ́ Púùlù mining ni ọ̀nà tó dára jù láti rí èrè déédéé nípa pípapọ̀ agbára hashrate rẹ mọ́ ti àwọn ẹlòmíràn.
 
-### Igbese 3: Yan ki o si darapọ mọ Adagun Iwakusa kan
-Àwọn adágún iwakusa máa ń pín iṣẹ́, wọ́n sì máa ń pín èrè nípa lílo hashrate tí o fi kún un. Yan ní ìbámu pẹ̀lú owó tí a gbà (0-2%), iye owó tí ó kéré jù (0.01-0.1 ZEC), ibi tí a wà (ping tí ó kéré), àti ìgbẹ́kẹ̀lé.
+Ìtọ́sọ́nà yìí dá lórí mining Zcash pẹ̀lú ohun èlò ara ẹni. ASIC ṣiṣẹ́ dáadáa ju GPU lọ. Ṣàyẹ̀wò èrè tó ṣeé ṣe pẹ̀lú irinṣẹ́ bíi [WhatToMine](https://whattomine.com/) tàbí ẹ̀rọ ìṣirò [minezec.org](https://minezec.org/calculator/), nítorí iye owó iná mànàmáná, iye owó ohun èlò, àti iye owó ZEC ló máa ń yí èsì padà. Mining lè má mú èrè wá fún gbogbo ènìyàn; ṣe ìwádìí nípa àwọn òfin agbègbè rẹ àti iye owó agbára.
 
-**Awọn Adagun ti a ṣeduro (Da lori Hashrate, Awọn idiyele, ati Awọn Atunyẹwo):**
-- **2Miners (zec.2miners.com)**: Owó 1%, ìsanwó PPLNS, ń ṣe àtìlẹ́yìn fún GPU/ASIC/NiceHash. Hashrate gíga (~1.17 GSol/s), àwọn olupin tí ó ṣeé gbẹ́kẹ̀lé.
-- **F2Pool (zec.f2pool.com)**: Owó 2%, PPS+ ìsanwó, àtìlẹ́yìn owó púpọ̀. Adágún ńlá (~2.57 GSol/s).
-- **ViaBTC (zec.viabtc.com)**: 2% owo (PPS+), dasibodu ti o rọrun lati lo, awọn olupin agbaye.
-- **AntPool (zec.antpool.com)**: 1% owó, láti Bitmain, ó dára fún ASICs (~494 MSol/s).
-- **Adágún Zcash Foundry (foundrydigital.com/foundry-zcash-pool/)**: Adágún iwakusa Zcash ọ̀jọ̀gbọ́n láti ọwọ́ Foundry Digital. Ó ń lo àwọn ìsanwó PPLNS, ó ń fúnni ní ìtọ́pinpin èrè tí ó ṣe kedere àti ìtìlẹ́yìn ìpele ilé-iṣẹ́. Ó dára jùlọ fún àwọn awakùsa ASIC tí wọ́n wà ní ilé-iṣẹ́ àti àwọn tí wọ́n ń ṣe iṣẹ́ ńlá; ó nílò ìfìdíkalẹ̀ àkọọ́lẹ̀.
-- **Sovright (mining.sovright.com)**: Adagun Zcash kan tí a kọ́ sórí Stratum V2, tí ó ń ṣiṣẹ́ gẹ́gẹ́ bí ẹ̀rọ ìdánwò gbogbogbòò lọ́wọ́lọ́wọ́. Kò sí ìsanwó ZEC lásìkò yìí, nítorí náà, ṣe é gẹ́gẹ́ bí ọ̀nà láti dán ètò rẹ wò dípò orísun owó tí ó ń wọlé. Wo apá tí a yà sọ́tọ̀ ní ìsàlẹ̀ fún àwọn ẹ̀kúnrẹ́rẹ́ àlàyé.
-- Àwọn mìíràn: Kryptex Pool, Luxor (ṣàyẹ̀wò poolwatch.io/coin/zcash fún àwọn ìṣirò àkókò gidi).
+### Àkókò Búlọ́ọ̀kù àti Èrè
 
-1. Ṣèbẹ̀wò sí ojú-òpó wẹ́ẹ̀bù adágún náà kí o sì ṣẹ̀dá àkọọ́lẹ̀ kan (ìmeeli tàbí ìforúkọsílẹ̀ fún àwọn kan bíi 2Miners kò gbọdọ̀ sí).
-2. Fi àdírẹ́sì àpò Zcash rẹ kún àwọn ètò fún ìsanwó.
-3. Ṣàkíyèsí olupin stratum ti adagun-odo naa (fun apẹẹrẹ, zec.2miners.com:1010) ati ibudo.
+NU7 mú ZIP ṣiṣẹ́, èyí tó dín àkókò ìfojúsùn Búlọ́ọ̀kù kù láti ìṣẹ́jú-àáyá 75 sí ìṣẹ́jú-àáyá 25 (Búlọ́ọ̀kù 3,456 lójúmọ́), tó sì ṣètò ẹ̀bùn Búlọ́ọ̀kù sí 0.52083333 ZEC. Nínú ẹ̀bùn kọ̀ọ̀kan, 80% lọ fún miner (~0.4167 ZEC), 12% lọ sí owó ìpamọ́ tí àwọn olùní owó lè ṣàkóso, àti 8% lọ sí Zcash Community Grants. Iye owó tuntun tí a ń ṣe lójúmọ́ ṣì fẹ́rẹ̀ẹ́ dọ́gba pẹ̀lú ti tẹ́lẹ̀ NU7 nítorí pé Búlọ́ọ̀kù máa ń dé ní ìgbà mẹ́ta síi. Àkókò halving jẹ́ Búlọ́ọ̀kù 5,040,000. Wo [Zcash Ìlànà Owó](/zcash-tech/zcash-monetary-policy) fún gbogbo ètò náà.
 
-### Igbesẹ 4: Fi sori ẹrọ ati tunto Sọfitiwia Iwakusa
-- Fún àwọn GPU (Àpẹẹrẹ: lolMiner lórí Windows/Linux):
-  1. Ṣe igbasilẹ lolMiner lati GitHub (ẹya tuntun, fun apẹẹrẹ, 1.88).
-  2. Yọ jade si folda kan.
-  3. Ṣẹ̀dá fáìlì ìpele kan (start.bat) pẹ̀lú ìṣètò:
-     ```
-     lolMiner.exe --coin ZEC --pool zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
-     ```
-     - Rọpo `YOUR_WALLET_ADDRESS` pẹlu adirẹsi ZEC rẹ.
-     - `WORKER_NAME`: Orúkọ fún ẹ̀rọ rẹ (fún àpẹẹrẹ, Rig1).
-     - Fún àwọn olupin EU: eu.zec.2miners.com:1010.
-  4. Ṣíṣe fáìlì ìpele náà. Yóò so mọ́ adágún náà, yóò sì bẹ̀rẹ̀ sí í wakùsà.
-- Fún àwọn ASIC (Àpẹẹrẹ: Bitmain Antminer):
-  1. Wọlé sínú ojú-òpó wẹ́ẹ̀bù.
-  2. Lọ sí Ìṣètò Miner.
-  3. Fi awọn alaye adagun-odo kun:
-     - URL: stratum+tcp://zec.2miners.com:1010
-     - Orúkọ orúkọ: YOUR_WALLET_ADDRESS.WORKER_NAME
-     - Ọ̀rọ̀ìpamọ́: x (tàbí òfo).
-  4. Fipamọ ki o tun bẹrẹ ẹrọ iwakusa naa.
-- Fun awọn sọfitiwia miiran (fun apẹẹrẹ, GMiner):
-  ```
-  miner.exe --algo 125_4 --server zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
-  ```
+Fún miner, èyí túmọ̀ sí pé àwọn Búlọ́ọ̀kù àti shares Púùlù máa ń dé ní ìgbà púpọ̀ síi, ṣùgbọ́n èrè kọ̀ọ̀kan kéré síi. Ìpín èrè ojoojúmọ́ tí o lè retí ṣì sinmi lórí hashrate rẹ ní ìfiwéra pẹ̀lú gbogbo Nẹ́tíwọ́ọ̀kì.
 
-**Idanwo:** Ṣiṣẹ fun iṣẹju 10-15; ṣayẹwo console fun awọn ipin ti a gba ati hashrate.
+## Àwọn Ohun Tí A Béèrè
 
-### Igbesẹ 5: Bẹrẹ iwakusa ati Abojuto
-1. Ṣíṣẹ́ olùdarí náà: yóò so mọ́ adágún náà, yóò sì bẹ̀rẹ̀ sí í fi àwọn ìpín sílẹ̀.
-2. Atẹle nipasẹ:
-   - Dásíbọ́ọ̀dù adágún omi: Tẹ àdírẹ́sì àpò owó rẹ láti rí hashrate, ìwọ́ntúnwọ̀nsì tí a kò san, àti àwọn ìṣirò.
-   - Sọ́fítíwọ́ọ̀tì kọ́ńsófì: Ṣọ́ra fún àṣìṣe, iwọ̀n otútù (pa < 80 degrees C).
-   - Àwọn irinṣẹ́: Lo HiveOS tàbí SimpleMining OS fún ìṣàkóso àwọn ohun èlò ìṣiṣẹ́ láti ọ̀nà jíjìn.
-3. Àwọn ìsanwó: Ọ̀pọ̀lọpọ̀ àwọn adágún omi máa ń sanwó láìfọwọ́sí nígbà tí o bá dé ìwọ̀n tó kéré jùlọ (fún àpẹẹrẹ, 0.05 ZEC). Ṣàyẹ̀wò àwọn òfin adágún omi.
+### Ohun Èlò
 
-   
-![Zcash Mining Monitoring Setup](/content-images/zcashMining-5ca0019c17.webp)
+**Mining ASIC (a dábàá rẹ̀):**
 
+- ASIC tó bá Equihash mu, bíi Bitmain Antminer Z15 Pro (~840 kSol/s, ~2,780 W) tàbí àwọn ẹ̀rọ Z15-series tó ti ṣáájú.
+- Àwọn ASIC Equihash tó tóbi ní ìwọ̀n kíkún lọ́wọ́lọ́wọ́ sábà máa ń nílò àyíká iná 200–240 V ọ̀tọ̀ (bíi ti ẹnu-ọ̀nà iná dryer). Mú ètò fún ẹrù iná tó ń bá a lọ àti fífi iná sí ibi náà lọ́nà tó bójú mu.
+- Àwọn ẹ̀rọ wọ̀nyí ń pariwo (~75 dB), wọ́n sì ń mú ooru púpọ̀ jáde. Wọ́n yẹ fún àwọn ibi pàtó bíi gareji, yàrá iṣẹ́ ọwọ́, tàbí òde. A lè tún lo ooru náà láti gbóná ilé ní àwọn oṣù tútù.
+- Ra lọ́dọ̀ àwọn orísun tí a lè gbẹ́kẹ̀ lé. Àwọn ẹ̀rọ ilé kéékèèké/tí kò lo agbára púpọ̀ tó ń jáde ń bẹ nínú ìdàgbàsókè; ṣàyẹ̀wò àwọn àlàyé pàtó wọn kí o tó rà á.
 
-## Sovright: Adágún Testnet àti Nẹ́tíwọ́ọ̀kì Relay
+**Mining GPU (fún eré ìfẹ́ / ìdánwò nìkan):**
 
-Sovright (sovright.com) n ṣiṣẹ adagun iwakusa Stratum V2 ati nẹtiwọọki relay bulọọki lọtọ. Wọn n ṣe awọn iṣẹ oriṣiriṣi, nitorinaa a bo wọn lọtọ ni isalẹ.
+- GPU NVIDIA tàbí AMD tó ní VRAM 4 GB ó kéré tán (fún àpẹẹrẹ, RTX 3060 tàbí irú rẹ̀).
+- Kò ṣiṣẹ́ dáadáa tó ASIC rárá. Àwọn ètò GPU púpọ̀ lè dé hashrate díẹ̀, ṣùgbọ́n wọn kò lè díje ní ti èrè.
+- Ó nílò motherboard tó yẹ, PSU tó ní agbára tó, àti ètò ìtutù tó dára.
 
-### Adágún Ìwakùsà (mining.sovright.com)
+**Gbogbogbò:** Íńtánẹ́ẹ̀tì tó dúró ṣinṣin àti kọ̀ǹpútà fún ìṣètò/ìtọ́jú. ASIC ló ń ṣàkóso Nẹ́tíwọ́ọ̀kì.
 
-Adagun omi Sovright's n ṣiṣẹ lori Zcash testnet gbogbogbo (NU6, Stratum V2), kii ṣe mainnet. Testnet ko sanwo ZEC. Lo o lati ṣe idanwo iṣeto iwakusa rẹ, kii ṣe lati jo'gun.
+### Software
 
-- Kò sí àkọọ́lẹ̀ tó nílò láti bẹ̀rẹ̀. Tọ́ka sí CPU tàbí ASIC Equihash miner sí adágún náà, àwọn ìpín rẹ yóò sì hàn lórí dashboard aláàyè.
-- Sovright tun ṣe atẹjade aṣoju Stratum V2 ti o ṣii fun awọn awakusa ti o fẹ lati yan awọn awoṣe bulọọki tiwọn dipo ki wọn kan gba iṣẹ adagun-odo naa:
+- **Ẹ̀rọ Ìṣiṣẹ́:** Windows 10/11 tàbí Linux (a dábàá Ubuntu fún ìdúróṣinṣin).
+- **Software Mining:**
+  - Fún ASIC: Lo firmware/Pẹpẹ Àfihàn tí olupèsè ti ṣe sínú rẹ̀ (fún àpẹẹrẹ, ojú-òpó wẹ́ẹ̀bù Bitmain).
+  - Fún GPU: lolMiner (ó ń ṣe àtìlẹ́yìn fún AMD/NVIDIA), GMiner, tàbí miniZ (tó dá lórí NVIDIA). Gba wọ́n láti àwọn ibi ìpamọ́ GitHub òṣìṣẹ́ (fún àpẹẹrẹ, github.com/Lolliedieb/lolMiner-releases).
+- **Àpò Owó:** Àpò Owó Zcash láti gba owó-ìsanwó. Àwọn tí a dábàá:
+  - Tí a dáàbò bò / ìṣọ̀kan: ZODL Wallet, Zingo (Fóònù Alágbèéká/Kọ̀ǹpútà Ojú-iṣẹ́), Zkool (fóònù alágbèéká/kọ̀ǹpútà ojú-iṣẹ́).
+  - Fẹ́ Àdírẹ́sì ìṣọ̀kan (`u1…`) fún owó-ìsanwó Tí a dáàbò bò níbi tí Púùlù ti ń ṣe àtìlẹ́yìn fún un.
+  - Àwọn Àdírẹ́sì Gbangba (`t1…`) rọrùn síi láti lò, ṣùgbọ́n wọ́n ní Àṣírí díẹ̀ síi — dáàbò bo owó náà kíákíá.
+  - Gba wọ́n láti [wallets](/using-zcash/wallets). Ṣe àfikún ààbò fún Ọ̀rọ̀ Ìmúpadàbọ̀ rẹ.
 
-### Abojuto Foundry Zcash Adagun
+### Àwọn Mìíràn
 
-Fún àwọn olùlò Foundry Zcash Pool:
+- **Iná mànàmáná:** Ṣírò iye owó náà dáadáa. Z15 Pro máa ń lo ~2.8 kW láìdáwọ́dúró.
+- **Antivirus:** Pa á nígbà ìṣètò nítorí ó lè fi àmì sí àwọn miner bí ewu.
+- **Àwọn àlàyé Àṣírí:** Owó tuntun tí a ṣẹ̀ṣẹ̀ ṣe nípasẹ̀ mining kò ní ìtàn rírà lórí-chain. Àwọn àmì tó wà ní òde chain (àkọsílẹ̀ ríra ohun èlò, owó iná mànàmáná, Àdírẹ́sì IP sí Púùlù) ṣì lè wà. Fẹ́ àwọn Púùlù tí kò nílò àkọọ́lẹ̀ àti owó-ìsanwó Tí a dáàbò bò níbi tó bá ṣeé ṣe.
 
-- Ṣe àkíyèsí iṣẹ́ àwọn awakùsà nípasẹ̀ dasibodu adágún Foundry.
+## Ìtọ́sọ́nà Ìgbésẹ̀-ní-ìgbésẹ̀ fún Dídarapọ̀ mọ́ Púùlù Mining
+
+### Ìgbésẹ̀ 1: Ṣètò Àpò Owó Zcash Rẹ
+
+1. Gba Àpò Owó kan láti ojú-òpó wẹ́ẹ̀bù Zcash òṣìṣẹ́ [wallets](/using-zcash/wallets), kí o sì fi í sórí ẹ̀rọ rẹ.
+2. Ṣẹ̀dá Àpò Owó tuntun, kí o sì fi Ọ̀rọ̀ Ìmúpadàbọ̀ rẹ pamọ́ ní ààbò.
+3. Ṣẹ̀dá Àdírẹ́sì ìgbàwọlé kan. Fẹ́ Àdírẹ́sì ìṣọ̀kan (`u1…`) fún owó-ìsanwó Tí a dáàbò bò bí Púùlù bá ṣe àtìlẹ́yìn fún un. Kọ ọ sílẹ̀.
+4. Tí o bá ń lo Àdírẹ́sì Gbangba (`t1…`), lò ó fún mining nìkan, kí o sì dáàbò bo owó náà kíákíá.
+
+### Ìgbésẹ̀ 2: Mú Ohun Èlò Rẹ Ṣetán
+
+**Fún ASIC:**
+
+1. So ASIC pọ̀ mọ́ àyíká iná 200–240 V tó yẹ àti Ethernet.
+2. Wá Àdírẹ́sì IP rẹ nípa lílo ẹ̀rọ àwárí Nẹ́tíwọ́ọ̀kì tàbí irinṣẹ́ olupèsè náà.
+3. Wọ Pẹpẹ Àfihàn wẹ́ẹ̀bù náà (ìsọfúnni ìwọlé àkọ́kọ́ sábà máa ń jẹ́ root/root — yí wọn padà).
+
+**Fún GPU (fún eré ìfẹ́ nìkan):**
+
+1. Fi GPU sínú PC rẹ, kí o sì ṣe àtúnṣe àwọn driver (NVIDIA: GeForce Experience; AMD: Radeon Software).
+2. Tí o bá ní ìrírí, ṣe overclock (lo MSI Afterburner fún ìdúróṣinṣin; gbìyànjú +100-200 core clock, -500 memory fún lílo agbára tó munadoko).
+
+> **Ìkìlọ̀:** Rí i dájú pé afẹ́fẹ́ ń wọlé dáadáa. Mining máa ń mú ooru púpọ̀ jáde. Bẹ̀rẹ̀ díẹ̀díẹ̀ láti dán an wò.
+
+### Ìgbésẹ̀ 3: Yan Púùlù Mining, Kí O sì Darapọ̀ Mọ́ Ọ
+
+Àwọn Púùlù mining máa ń pín iṣẹ́, wọ́n sì máa ń pín èrè gẹ́gẹ́ bí hashrate tí o fi kún un. Yan gẹ́gẹ́ bí Owó Nẹ́tíwọ́ọ̀kì (ìgbà púpọ̀ 0–3%), ọ̀nà ìsanwó, iye tó kéré jù tí a lè san, àtìlẹ́yìn fún Tí a dáàbò bò/ìṣọ̀kan, ibi tí server wà (ìdádúró kékeré), ìgbẹ́kẹ̀lé, àti bóyá a nílò àkọọ́lẹ̀ tàbí KYC.
+
+**Àwọn Púùlù tí àwùjọ ń lò.** Owó iṣẹ́, iye tó kéré jù tí a lè san, àti àwọn òfin máa ń yí padà — jẹ́rìí sí wọn lórí ojú-òpó Púùlù kọ̀ọ̀kan:
+
+- **2Miners** (zec.2miners.com): owó iṣẹ́ ~1%, PPLNS (àṣàyàn solo wà), kò nílò ìforúkọsílẹ̀.
+- **F2Pool** (zec.f2pool.com): irú PPS+, ó ń ṣe àtìlẹ́yìn fún ọ̀pọ̀ owó.
+- **ViaBTC** (zec.viabtc.com): àṣàyàn PPS+/PPLNS, àwọn server kárí ayé.
+- **AntPool** (zec.antpool.com): ó ní ìsopọ̀ pẹ̀lú Bitmain, ó bá ASIC mu.
+- **Foundry Zcash Púùlù** (foundrydigital.com/foundry-zcash-pool/): Púùlù mining Zcash ọjọ́gbọ́n láti ọwọ́ Foundry Digital. Ó ń lo owó-ìsanwó PPLNS, ó ń pèsè ọ̀nà títọpinpin èrè Gbangba àti àtìlẹ́yìn tó bá àwọn ilé-iṣẹ́ mu. Ó dára jù fún àwọn ilé-iṣẹ́ àti àwọn miner ASIC ńlá; ó nílò ìjẹ́rìí àkọọ́lẹ̀.
+- **Luxor**: Púùlù tó ti pẹ́ tí ó ní àṣàyàn FPPS.
+- **Sovright** (mining.sovright.com): Púùlù Zcash kan tí a kọ́ lórí Stratum V2, tí ń ṣiṣẹ́ gẹ́gẹ́ bí testnet gbogbogbò. Kò tíì sí owó-ìsanwó ZEC gidi, nítorí náà, kà á sí ọ̀nà láti dán ètò rẹ wò dípò orísun owó-ìgbọ̀wọ́. Wo apá pàtó tó wà ní ìsàlẹ̀ fún àlàyé síi.
+- Àwọn mìíràn: Kryptex Pool, Sluicey, àti àwọn àṣàyàn kéékèèké tí kò nílò àkọọ́lẹ̀.
+
+Fún àkójọ àwọn Púùlù tó dá lórí Àṣírí, tó kọ́kọ́ to àwọn Púùlù tí kò nílò àkọọ́lẹ̀ / KYC sí iwájú (títí kan àwọn àṣàyàn tó ní coinbase Tí a dáàbò bò tàbí owó-ìsanwó `u1`), wo [minezec.org/pools](https://minezec.org/pools/). Fẹ́ àwọn Púùlù kéékèèké níbi tó bá ṣeé ṣe láti ṣe àtìlẹ́yìn fún Aláìní Olùṣàkóso Àárín. Máa ṣàyẹ̀wò àwọn endpoint stratum, Owó Nẹ́tíwọ́ọ̀kì, àti àwọn òfin ìsanwó tó wà lọ́wọ́lọ́wọ́ lórí ojú-òpó Púùlù fúnra rẹ̀.
+
+1. Ṣabẹwo sí ojú-òpó wẹ́ẹ̀bù Púùlù náà (tàbí kọ àdírẹ́sì stratum sílẹ̀ fún àwọn Púùlù tí kò nílò àkọọ́lẹ̀).
+2. Ṣẹ̀dá àkọọ́lẹ̀ tí ó bá pọndandan, tàbí lo Àdírẹ́sì Àpò Owó rẹ lásán.
+3. Fi Àdírẹ́sì Àpò Owó Zcash rẹ kún un fún owó-ìsanwó.
+4. Kọ server stratum àti port Púùlù náà fún agbègbè rẹ sílẹ̀.
+
+### Ìgbésẹ̀ 4: Fi Software Mining Sórí Ẹ̀rọ, Kí O sì Ṣètò Ó
+
+**Fún ASIC (àpẹẹrẹ: Bitmain Antminer):**
+
+1. Wọ Pẹpẹ Àfihàn wẹ́ẹ̀bù náà.
+2. Lọ sí Miner Configuration.
+3. Fi àlàyé Púùlù kún un:
+   - URL: `stratum+tcp://zec.2miners.com:1010` (tàbí endpoint tí Púùlù náà dábàá)
+   - Orúkọ aṣàmúlò: `YOUR_WALLET_ADDRESS.WORKER_NAME`
+   - Ọ̀rọ̀ aṣínà: `x` (tàbí gẹ́gẹ́ bí Púùlù náà ti sọ)
+4. Fi pamọ́, kí o sì tún miner náà bẹ̀rẹ̀.
+
+**Fún GPU (àpẹẹrẹ: lolMiner):**
+
+```bash
+lolMiner.exe --coin ZEC --pool zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
+```
+
+Rọ́pò `YOUR_WALLET_ADDRESS` pẹ̀lú Àdírẹ́sì ZEC rẹ, kí o sì ṣètò orúkọ worker. Lo àwọn server agbègbè nígbà tí wọ́n bá wà (fún àpẹẹrẹ, `eu.zec.2miners.com:1010`).
+
+**Fún software mìíràn (fún àpẹẹrẹ, GMiner):**
+
+```bash
+miner.exe --algo 125_4 --server zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
+```
+
+**Dán an wò:** Ṣe é fún ìṣẹ́jú 10–15; ṣàyẹ̀wò console fún àwọn shares tí a gbà àti hashrate.
+
+### Ìgbésẹ̀ 5: Bẹ̀rẹ̀ Mining, Kí O sì Ṣe Àbójútó
+
+1. Ṣí miner náà: yóò so mọ́ Púùlù náà, yóò sì bẹ̀rẹ̀ sí í fi shares ránṣẹ́.
+2. Ṣe àbójútó nípasẹ̀:
+   - Pẹpẹ Àfihàn Púùlù (wá nípasẹ̀ Àdírẹ́sì Àpò Owó fún àwọn Púùlù tí kò nílò àkọọ́lẹ̀): hashrate, ìwọ̀ntúnwọ̀nsì tí a kò tíì san, àti ìṣirò.
+   - Console software tàbí Pẹpẹ Àfihàn ASIC: àwọn àṣìṣe, ìwọ̀n otútù (má ṣe jẹ́ kí ó kọjá ààlà tí olupèsè sọ).
+   - Àwọn irinṣẹ́: Lo HiveOS tàbí Ẹ̀rọ Ìṣiṣẹ́ SimpleMining fún ìṣàkóso ohun èlò mining latọ̀nà.
+3. Owó-ìsanwó: Ọ̀pọ̀ Púùlù máa ń san owó fúnra wọn nígbà tí o bá dé iye tó kéré jù (fún àpẹẹrẹ, 0.05 ZEC). Ṣàyẹ̀wò àwọn òfin Púùlù náà.
+
+### Ṣíṣe Àbójútó Púùlù Foundry Zcash
+
+Fún àwọn olùlò Púùlù Foundry Zcash:
+
+- Ṣe àbójútó bí miner ṣe ń ṣiṣẹ́ nípasẹ̀ Pẹpẹ Àfihàn Púùlù Foundry.
 - Ṣàyẹ̀wò:
-  - Àwọn òṣìṣẹ́ tó ń ṣiṣẹ́
+  - Àwọn worker tó ń ṣiṣẹ́
   - Hashrate tí a ròyìn
-  - Àwọn ìpín tí a gbà
-  - Àwọn èrè tí a ṣírò
-  - Ipò ìsanwó
+  - Àwọn shares tí a gbà
+  - Àwọn èrè tí a fojú díwọ̀n
+  - Ipò owó-ìsanwó
 
-Nítorí pé Foundry ń lo àpẹẹrẹ ẹ̀bùn PPLNS, àwọn èrè ìwakùsà sinmi lórí àwọn ìpín tí a ti fi kún èrè adágún náà dípò hashrate lẹ́sẹ̀kẹsẹ̀ nìkan.
+Nítorí pé Foundry ń lo àwòṣe èrè PPLNS, èrè mining sinmi lórí àwọn shares tí a fi kún un ní gbogbo àkókò ìṣirò èrè Púùlù náà, kì í ṣe hashrate lẹ́sẹ̀kẹsẹ̀ nìkan.
 
-Àwọn ìlànà ìtọ́jú tí a gbaniníyànjú:
-- Ṣe afiwe hashrate dashboard ASIC pẹlu hashrate ti Foundry royin.
-- Ṣe ìwádìí lórí àwọn ìpín tí a kọ̀ sílẹ̀, àwọn ìpín tí ó ti pẹ́, tàbí àìdúróṣinṣin ìsopọ̀.
-- Ṣetọju isopọ nẹtiwọọki ti o duro ṣinṣin nitori akoko isinmi dinku awọn ipin ti a fi silẹ ati awọn ere ti o ṣeeṣe.
-  ```
+Àwọn ìṣe àbójútó tí a dábàá:
+
+- Ṣe ìfiwéra hashrate Pẹpẹ Àfihàn ASIC pẹ̀lú hashrate tí Foundry ròyìn.
+- Ṣèwádìí àwọn shares tí a kọ̀, shares tó ti pẹ́, tàbí àìdúróṣinṣin ìsopọ̀.
+- Jẹ́ kí ìsopọ̀ Nẹ́tíwọ́ọ̀kì dúró ṣinṣin nítorí pé àkókò tí ìsopọ̀ kò bá sí máa ń dín iye shares tí a fi ránṣẹ́ àti èrè tó ṣeé rí kù.
+
+## Àwọn Ọ̀nà Mìíràn Láti Gba Hashrate
+
+- **Mining tí a gbàlejò:** Ẹ̀rọ náà jẹ́ tìrẹ; ilé-iṣẹ́ kan ló ń bójú tó iná mànàmáná, ìtutù, àti àtúnṣe lọ́pọ̀ ìgbà. Ìwọ ṣì máa ń yan Púùlù àti Àdírẹ́sì owó-ìsanwó. Wo [minezec.org hosted mining](https://minezec.org/hosting/).
+- **Yíyá hashrate:** Yá hashrate Equihash lórí ọjà ìṣòwò kan, kí o sì darí rẹ̀ sí Púùlù kan. Kò sí ohun èlò tí o nílò láti tọ́jú, ṣùgbọ́n iye owó lè ju èrè lọ, iye owó ọjà náà sì máa ń yí padà. Wo [minezec.org hashrate rental](https://minezec.org/rental/).
+
+## Sovright: Púùlù Testnet àti Nẹ́tíwọ́ọ̀kì Relay
+
+Sovright (sovright.com) ń ṣiṣẹ́ Púùlù mining Stratum V2 àti Nẹ́tíwọ́ọ̀kì relay Búlọ́ọ̀kù ọ̀tọ̀ kan. Wọ́n ń ṣe iṣẹ́ ọ̀tọ̀ọ̀tọ̀, nítorí náà, a ṣàlàyé wọn lọ́tọ̀ síra ní ìsàlẹ̀.
+
+### Púùlù Mining (mining.sovright.com)
+
+Púùlù Sovright ń ṣiṣẹ́ lórí testnet Zcash gbogbogbò (NU6, Stratum V2), kì í ṣe mainnet. Testnet náà kì í san ZEC gidi. Lò ó láti dán ìṣètò miner rẹ wò, kì í ṣe láti jèrè owó.
+
+- Kò nílò àkọọ́lẹ̀ láti bẹ̀rẹ̀. Darí miner CPU tàbí ASIC Equihash sí Púùlù náà, àwọn shares rẹ yóò sì hàn lórí Pẹpẹ Àfihàn alààyè.
+- Sovright tún ń ṣe àtẹ̀jáde proxy Stratum V2 orísun-ṣíṣí fún àwọn miner tó fẹ́ yan àwọn àwòṣe Búlọ́ọ̀kù tiwọn dípò kíkàn gba àwọn iṣẹ́ Púùlù náà:
+
+  ```bash
   git clone https://github.com/sovright/mining-infra
   cd mining-infra
   cargo build --release -p sovright-v1-stratum-proxy
   ./target/release/sovright-v1-stratum-proxy --listen 0.0.0.0:3334 --upstream 34.28.134.13:3333
   ```
-  Tọ́ka sí olùwakùsà rẹ sí ibi ìṣàfihàn dípò adágún náà tààrà:
+
+  Darí miner rẹ sí proxy náà dípò sí Púùlù náà tààrà:
+
   ```
   stratum+tcp://<your-proxy-ip>:3334
   ```
-  lilo orukọ oṣiṣẹ bii `yourname.rig1`.
-- Ojú ìwé ìṣípayá Sovright's sọ ìlànà "fi gbogbo nǹkan kún" fún àwọn ìṣòwò tí a dáàbò bò, láìdàbí àwọn adágún kan tí ó ń yọ wọ́n kúrò. Búlọ́ọ̀kì kọ̀ọ̀kan gba ẹ̀rí tí a fọwọ́ sí kí a lè ṣàyẹ̀wò ìlànà náà fúnra rẹ̀.
-- Ṣẹ̀dá àkọọ́lẹ̀ kan ní mining.sovright.com (Google tàbí fi ìmeeli wọlé) láti tọ́pasẹ̀ àwọn òṣìṣẹ́ rẹ dípò àpẹẹrẹ dátà dashboard.
 
-### Nẹ́tíwọ́ọ̀kì Ìyípadà (relay.sovright.com)
+  pẹ̀lú orúkọ worker bíi `yourname.rig1`.
 
-Sovright lọtọ̀ọtọ̀ lo nẹ́tíwọ́ọ̀kì ìyípadà gbogbogbòò lórí Zcash mainnet. Nígbà tí adágún bá rí bọ́ọ̀lù kan, bí bọ́ọ̀lù náà ṣe yára dé ìyókù nẹ́tíwọ́ọ̀kì náà ló ń pinnu ìgbà tí ó máa di aláìníbaba, èyí túmọ̀ sí wípé ó máa pàdánù ìdíje ìdàgbàsókè àti èrè fún un tí a ó fi pàdánù. Ìyípadà síwájú ń dí àwọn agbègbè mẹ́rin lọ́wọ́ nípa lílo ìyípadà bọ́ọ̀lù kékeré pẹ̀lú àtúnṣe àṣìṣe síwájú.
+- Ojú-òpó ìṣípayá Sovright sọ pé ó ní ìlànà “fi gbogbo rẹ̀ kún un” fún Ìṣípò Owó Tí a dáàbò bò, èyí tó yàtọ̀ sí ti àwọn Púùlù kan tó máa ń ṣe àlẹ̀mọ́ wọn. A máa ń fi ìjẹ́rìí oníwọ̀n sí Búlọ́ọ̀kù kọ̀ọ̀kan kí a lè ṣàyẹ̀wò ìlànà náà lọ́tọ̀.
+- Ṣẹ̀dá àkọọ́lẹ̀ ní mining.sovright.com (Google tàbí wọlé pẹ̀lú ímeèlì) láti tọpinpin àwọn worker tìrẹ dípò dátà àpẹẹrẹ tó wà lórí Pẹpẹ Àfihàn.
 
-Dásíbọ̀ọ̀dù gbogbogbòò fi ipa rẹ̀ hàn ní tààràtà: àwọn agbègbè tí a so pọ̀ mọ́ relay rí àwọn bulọọki tuntun ní ìdajì àkókò tí ọ̀rọ̀ àfojúsùn alátakò kan-sí-ọ̀kan ń gbà, àti dásíbọ̀ọ̀dù náà ń tọ́pasẹ̀ iye àwọn ọmọ aláìníbaba tí ń bẹ ní nẹ́tíwọ́ọ̀kì náà.
+### Nẹ́tíwọ́ọ̀kì Relay (relay.sovright.com)
 
-Èyí jẹ́ ètò ìṣiṣẹ́ fún àwọn olùṣiṣẹ́ adágún omi, kìí ṣe fún àwọn awakùsà kọ̀ọ̀kan. Orísun ìta gbangba Sovright's `mining-infra` awọn iwe ipamọ a `submitblock` ẹnu ọ̀nà ìgbékalẹ̀ fún fífẹ́ẹ́rẹ́ rí àwọn bulọ́ọ̀kì sínú àwọ̀n náà kíákíá ju P2P ìbílẹ̀ lọ. Láti sopọ̀ mọ́ra, kan sí Sovright tààrà (support@sovright.com) fún àwọn àdírẹ́sì ẹgbẹ́ ìgbékalẹ̀ àti kọ́kọ́rọ́ àṣẹ.
+Sovright tún ń ṣiṣẹ́ Nẹ́tíwọ́ọ̀kì relay Búlọ́ọ̀kù gbogbogbò lórí mainnet Zcash lọ́tọ̀. Nígbà tí Púùlù kan bá rí Búlọ́ọ̀kù, bí Búlọ́ọ̀kù náà ṣe tètè dé ọ̀dọ̀ gbogbo Nẹ́tíwọ́ọ̀kì ló máa ń pinnu bí ó ṣe sábà máa ń di orphan, ìyẹn ni pé, ó pàdánù ìdíje ìtanrànkálẹ̀, èrè rẹ̀ sì sọnù. Relay náà máa ń fi Búlọ́ọ̀kù ránṣẹ́ káàkiri agbègbè mẹ́rin nípa lílo compact block relay pẹ̀lú forward error correction.
 
+Pẹpẹ Àfihàn gbogbogbò máa ń fi ipa rẹ̀ hàn ní tààràtà: àwọn agbègbè tó so mọ́ relay máa ń rí àwọn Búlọ́ọ̀kù tuntun ní àkókò tó kéré púpọ̀ sí ìdajì àkókò tí ìfọ̀rọ̀wérọ̀ peer-to-peer lásán máa ń gbà, Pẹpẹ Àfihàn náà sì máa ń tọpinpin ìwọ̀n orphan Nẹ́tíwọ́ọ̀kì ní tààràtà.
 
-## Iwakusa lodi si node Zebra tirẹ
+Èyí jẹ́ ètò ìpìlẹ̀ fún àwọn olùṣiṣẹ́ Púùlù, kì í ṣe fún àwọn miner kọ̀ọ̀kan. Ibi ìpamọ́ mining-infra orísun-ṣíṣí Sovright ṣàlàyé ẹnu-ọ̀nà relay submitblock kan fún fífi àwọn Búlọ́ọ̀kù tí a rí sínú mesh kíákíá ju P2P ìpilẹ̀ lọ. Láti sopọ̀, kàn sí Sovright tààrà (support@sovright.com) fún àwọn Àdírẹ́sì ẹlẹgbẹ́ relay àti kọ́kọ́rọ́ ìfìdíwọlé.
 
-Gbogbo ohun tí ó wà lókè yìí tọ́ka sí awakùsà rẹ sí adágún ẹlòmíràn. Ọ̀nà kejì ni láti ṣiṣẹ́ nódù kan fúnra rẹ kí o sì jẹ́ kí sọ́fítíwọ́ọ̀kì iwakùsà rẹ béèrè fún iṣẹ́. Níwọ́n ìgbà tí zcashd ti dáwọ́ dúró ní ọjọ́ kejìdínlógún oṣù keje ọdún 2026, ìyẹn túmọ̀ sí pé [Zebra](/zcash-tech/zebra-full-node), nódù náà ni apá yìí bo.
+## Mining nípasẹ̀ nódù (node) Zebra tìrẹ
 
-Apá Zebra's kéré, ó sì ṣe pàtó: ó ń kọ́ àwọn àwòṣe block, ó sì ń gba àwọn block tí a ti yanjú lórí ìsopọ̀ RPC rẹ̀. Softwarẹ iwakusa ni a ń ṣe hashing náà, àti pínpín èrè láàrín ọ̀pọ̀lọpọ̀ àwọn awakusa jẹ́ iṣẹ́ pool softwarẹ. Yálà iwakusa nìkan rí block kan sinmi lórí ìpín rẹ nínú iye hash ti nẹ́tíwọ́ọ̀kì náà, èyí tí apá yìí kò gbìyànjú láti ṣe àyẹ̀wò rẹ̀. Ìdí nìyí tí ìfihàn sí ojú ìwé yìí kò fi dámọ̀ràn iwakusa nìkan fún ọ̀pọ̀lọpọ̀ àwọn olùlò.
+Gbogbo ohun tó wà lókè yìí ń tọ́ka miner rẹ sí Púùlù (pool) ẹlòmíràn. Ọ̀nà kejì ni láti ṣiṣẹ́ nódù fúnra rẹ, kí sọ́fítíwẹ̀ (software) mining rẹ sì máa béèrè iṣẹ́ lọ́wọ́ rẹ̀. Níwọ̀n bí zcashd ti dá iṣẹ́ dúró ní ọjọ́ 18 Oṣù Keje 2026, èyí túmọ̀ sí [Zebra](/zcash-tech/zebra-full-node), nódù tí apá yìí ń sọ̀rọ̀ nípa rẹ̀.
 
-Àwọn ìgbésẹ̀ náà tẹ̀lé ojú ìwé Zebra Book méjì, [Iwakusa Zcash pẹlu Zebra](https://zebra.zfnd.org/user/mining.html) àti [Iwakusa pẹlu Zebra ni Docker](https://zebra.zfnd.org/user/mining-docker.html), gẹ́gẹ́ bí wọ́n ṣe dúró ní ọjọ́ kẹjọ oṣù kẹwàá ọdún 2026. Àwọn orúkọ pàtàkì àti àìṣeéyípadà máa ń yípadà láàárín àwọn ìtẹ̀jáde, nítorí náà ṣàyẹ̀wò ìwé náà kí o tó gbẹ́kẹ̀lé ọ̀kan.
+Ipa Zebra kéré, ó sì ṣe pàtó: Ó ń kọ́ àwọn àwòṣe Búlọ́ọ̀kù (block), ó sì ń gba àwọn Búlọ́ọ̀kù tí a ti yanjú kọjá ojú-ọ̀nà RPC rẹ̀. Sọ́fítíwẹ̀ mining ló ń ṣe hashing, sọ́fítíwẹ̀ Púùlù sì ni iṣẹ́ pípín èrè láàárín ọ̀pọ̀ miner. Bóyá mining fúnra rẹ yóò rí Búlọ́ọ̀kù rí dá lórí ìpín rẹ nínú agbára hash Nẹ́tíwọ́ọ̀kì (network), èyí tí apá yìí kò gbìyànjú láti fojú díwọ̀n. Ìdí nìyẹn tí ọ̀rọ̀ ìṣáájú ojú-ewé yìí kò fi dámọ̀ràn mining fúnra ẹni fún ọ̀pọ̀lọpọ̀ àwọn olùlò.
 
-### Ṣètò àdírẹ́sì tí ó gba ẹ̀bùn náà
+Àwọn ìgbésẹ̀ náà tẹ̀lé ojú-ewé méjì nínú Ìwé Zebra, [Mining Zcash pẹ̀lú Zebra](https://zebra.zfnd.org/user/mining.html) àti [Mining pẹ̀lú Zebra nínú Docker](https://zebra.zfnd.org/user/mining-docker.html), gẹ́gẹ́ bí wọ́n ti rí ní ọjọ́ 8 Oṣù Kẹ̀wá 2026. Àwọn orúkọ kọ́kọ́rọ́ àti àwọn àyànfẹ́ àkọ́kọ́ máa ń yí padà láti ìtújáde kan sí òmíràn, nítorí náà ṣàyẹ̀wò Ìwé náà kí o tó gbẹ́kẹ̀ lé ọ̀kan.
 
-Ṣẹda faili atunto pẹlu awọn eto aiyipada, lẹhinna ṣatunkọ rẹ:
+### Ṣètò àdírẹ́sì tí yóò gba èrè náà
+
+Ṣẹ̀dá fáìlì ìṣètò kan pẹ̀lú àwọn ètò àkọ́kọ́, lẹ́yìn náà ṣàtúnṣe rẹ̀:
 
 ```bash
 mkdir -p ~/.config
 zebrad generate -o ~/.config/zebrad.toml
 ```
 
-A nilo adirẹsi oluwakusa ([Ìwé: Àdírẹ́sì awakùsà](https://zebra.zfnd.org/user/mining.html#miner-address)):
+A nílò àdírẹ́sì miner ([Ìwé: Àdírẹ́sì miner](https://zebra.zfnd.org/user/mining.html#miner-address)):
 
 ```toml
 [mining]
 miner_address = "YOUR_ADDRESS"
 ```
 
-Zebra gba àdírẹ́sì P2PKH tàbí P2SH tí ó ṣe kedere, àdírẹ́sì Sapling, tàbí Unified Address. Fún Unified Address tí ó ní ju olùgbà kan lọ, Ìwé náà sọ pé Zebra san owó olùgbà kan ṣoṣo, “ó fẹ́ràn Orchard, lẹ́yìn náà Sapling, lẹ́yìn náà ó ṣe kedere”.
+Zebra gba àdírẹ́sì Gbangba (transparent) P2PKH tàbí P2SH, àdírẹ́sì Sapling, tàbí Àdírẹ́sì Àpapọ̀ (Unified Address). Fún Àdírẹ́sì Àpapọ̀ tó ní olùgbà tó ju ọ̀kan lọ, Ìwé náà sọ pé Zebra ń sanwó fún olùgbà kan ṣoṣo, “ó sì máa ń fi Orchard sí ipò àkọ́kọ́, lẹ́yìn náà Sapling, lẹ́yìn náà Gbangba”.
 
-Awọn bọtini aṣayan meji lọ sinu kanna `[mining]` apakan:
+Àwọn kọ́kọ́rọ́ àṣàyàn méjì wà nínú apá `[mining]` kan náà:
 
-| Kọ́kọ́rọ́ | Ohun tí ó ṣe | Ààlà |
+| Kọ́kọ́rọ́ | Iṣẹ́ rẹ̀ | Ààlà |
 |---|---|---|
-| `extra_coinbase_data` | Ó ń fi àmì gbogbogbò, bíi orúkọ adágún, kún ìtẹ̀sí owó coinbase ti gbogbo búlọ́ọ̀kì tí o bá ń wa, lẹ́yìn àmì Zebra's fúnra rẹ̀ ([Ṣe ìwé](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | 86 baiti. Lókè èyí, "Zebra kọ̀ láti bẹ̀rẹ̀" |
-| `miner_memo` | Ó so àkọsílẹ̀ ààbò mọ́ èrè tí a rí `extra_coinbase_data` kìí ṣe gbogbo ènìyàn: ẹni tí ó ní kọ́kọ́rọ́ ìwoye fún àdírẹ́sì ìgbàwọlé nìkan ni ó lè kà á ([Ṣe ìwé](https://zebra.zfnd.org/user/mining.html#miner-memo)) | 512 baiti. Ó máa ń ṣiṣẹ́ nígbà tí èrè náà bá lọ sí ọ̀dọ̀ olùgbà tí a dáàbò bò. Pẹ̀lú àdírẹ́sì tí ó ṣe kedere, "kò ní ipa kankan ní ìdákẹ́jẹ́ẹ́" |
+| `extra_coinbase_data` | Ó fi àmì gbogbogbòò kún ìpèsè coinbase ti gbogbo Búlọ́ọ̀kù tí o bá ṣe mining, bíi orúkọ Púùlù, lẹ́yìn àmì tirẹ̀ Zebra ([Ìwé](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | 86 bytes. Tí ó bá ju bẹ́ẹ̀ lọ, “Zebra kọ̀ láti bẹ̀rẹ̀” |
+| `miner_memo` | Ó so Ọ̀rọ̀ Ìfiránṣẹ́ (memo) tí a dáàbò bò mọ́ èsì èrè náà. Láìdàbí `extra_coinbase_data`, kì í ṣe ohun gbogbo ló lè rí: Ẹni tó ní viewing key fún àdírẹ́sì tó ń gbà á nìkan ló lè kà á ([Ìwé](https://zebra.zfnd.org/user/mining.html#miner-memo)) | 512 bytes. Ó ń ṣiṣẹ́ kìkì nígbà tí èrè náà bá lọ sí olùgbà tí a dáàbò bò. Tí àdírẹ́sì Gbangba bá wà, “kò ní ipa rárá láìsọ ohunkóhun” |
 
-### Ṣii ibudo RPC
+### Ṣí ibodè RPC
 
-Sọ́fítíwọ́ọ̀tì iwakusa ń bá Zebra sọ̀rọ̀ nípa JSON-RPC, èyí tí kò ní sí níbẹ̀ títí tí o fi fún un ní àdírẹ́sì láti gbọ́ lórí ([Ìwé: Apá RPC](https://zebra.zfnd.org/user/mining.html#rpc-section)):
+Sọ́fítíwẹ̀ mining ń bá Zebra sọ̀rọ̀ nípasẹ̀ JSON-RPC, èyí tí kì í ṣiṣẹ́ títí tí o fi fún un ní àdírẹ́sì láti tẹ́tí sí ([Ìwé: Apá RPC](https://zebra.zfnd.org/user/mining.html#rpc-section)):
 
 ```toml
 [rpc]
 listen_addr = "127.0.0.1:8232"
 ```
 
-8232 ni ibudo RPC boṣewa lori Mainnet. `127.0.0.1` n jẹ ki ibudo naa le de ọdọ lati inu ẹrọ kanna nikan.
+8232 ni ibodè RPC tí a sábà máa ń lò lórí Mainnet. `127.0.0.1` máa ń jẹ́ kí kọ̀ǹpútà kan náà nìkan lè dé ibodè náà.
 
-Nítorí pé Zebra 2.0.0 kúkì kan ń dáàbò bo ibudo RPC, ọ̀nà kan tí ó jọ èyí zcashd lò. Zebra máa ń kọ kúkì náà nígbà tí RPC bá bẹ̀rẹ̀ sí í parí, ó sì máa ń pa á rẹ́ nígbà tí wọ́n bá ti ń pa á. Fún àpẹẹrẹ, fáìlì náà wà nínú àkójọ ìpamọ́ Zebra's, `/home/user/.cache/zebra/.cookie` lórí Linux, ó sì ní ìlà kan:
+Láti ìgbà Zebra 2.0.0 lọ, cookie kan ń dáàbò bo ibodè RPC, èyí tó jọ ọ̀nà tí zcashd lò. Zebra ń kọ cookie náà sílẹ̀ nígbà tí ojú-ọ̀nà RPC bá bẹ̀rẹ̀, ó sì ń pa á rẹ́ nígbà tí iṣẹ́ bá dáwọ́ dúró. Ní àkọ́kọ́, fáìlì náà wà nínú àkójọ cache ti Zebra, bí àpẹẹrẹ `/home/user/.cache/zebra/.cookie` lórí Linux, ó sì ní ìlà kan:
 
 ```text
 __cookie__:PASSWORD
 ```
 
-`rpc.cookie_dir` gbe faili naa. `rpc.enable_cookie_auth = false` pa àyẹ̀wò náà, pẹ̀lú rẹ̀ ni ìjẹ́rìísí kan ṣoṣo tí ibudo RPC ní: ohunkóhun tí ó bá lè dé ibudo náà lè pè é.
+`rpc.cookie_dir` ń gbé fáìlì náà sí ibòmíràn. `rpc.enable_cookie_auth = false` ń pa àyẹ̀wò náà, àti pẹ̀lú rẹ̀, ọ̀nà ìfìdí múlẹ̀ kan ṣoṣo tí ibodè RPC ní: Ohunkóhun tó bá lè dé ibodè náà lè pe e.
 
-### Bẹ̀rẹ̀ Zebra kí o sì jẹ́ kí ó ṣiṣẹ́pọ̀
+### Bẹ̀rẹ̀ Zebra kí o sì jẹ́ kí ó ṣe ìmúṣiṣẹpọ̀
 
 ```bash
 zebrad
 ```
 
-Zebra n ka iṣeto naa lati ipo aiyipada `-c /path/to/zebrad.toml` láti lo fáìlì mìíràn. Dúró fún ìṣiṣẹ́pọ̀ náà láti parí. Àkọsílẹ̀ náà fihàn `sync_percent=100.000%` nígbà tí ó bá ní ([Ìwé: Àwọn abilà tí ń sáré](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Kún Node Àmì Zebra](/zcash-tech/zebra-full-node) bo aaye hardware ati disk.
+Zebra ń ka fáìlì ìṣètò láti ibi àkọ́kọ́ rẹ̀. Lo `-c /path/to/zebrad.toml` láti lo fáìlì mìíràn. Dúró kí ìmúṣiṣẹpọ̀ parí. Àkọsílẹ̀ iṣẹ́ náà máa ń fi `sync_percent=100.000%` hàn nígbà tó bá parí ([Ìwé: Ṣíṣiṣẹ́ zebra](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node) sọ̀rọ̀ nípa ohun èlò kọ̀ǹpútà àti àyè disk.
 
-### Ṣe àyẹ̀wò rẹ̀ pẹ̀lú getblocktemplate
+### Ṣàyẹ̀wò rẹ̀ pẹ̀lú getblocktemplate
 
-`getblocktemplate` Ǹjẹ́ ìpè tí sọ́fítíwè ìwakùsà ń ṣe láti gba iṣẹ́ ni, nítorí náà ó tún jẹ́ ìdánwò tó yára jùlọ ([Ìwé: Idanwo iṣeto naa](https://zebra.zfnd.org/user/mining.html#testing-the-setup)) Fi àwọn àkóónú fáìlì kúkì rẹ sí ipò `__cookie__:PASSWORD`:
+`getblocktemplate` ni ìpè tí sọ́fítíwẹ̀ mining ń lò láti rí iṣẹ́ gbà, nítorí náà ó tún jẹ́ ọ̀nà tó yára jù láti ṣe ìdánwò ([Ìwé: Ṣíṣe ìdánwò ìṣètò náà](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Fi ohun tó wà nínú fáìlì cookie rẹ sí ipò `__cookie__:PASSWORD`:
 
 ```bash
 curl --silent --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblocktemplate", "params": [] }' -H 'Content-type: application/json' http://__cookie__:PASSWORD@127.0.0.1:8232/ | jq
 ```
 
-Eto iṣiṣẹ kan n pada a `result` tako àwọn oko tí awakùsà kan nílò, lára wọn `previousblockhash`, `coinbasetxn`, `target` àti `height`Tí o bá ṣètò `extra_coinbase_data`Ìwé náà ṣàlàyé bí a ṣe lè rí àmì rẹ nínú rẹ̀ `coinbasetxn.data`.
+Ìṣètò tó ń ṣiṣẹ́ máa dá ohun `result` padà pẹ̀lú àwọn pápá tí miner nílò, títí kan `previousblockhash`, `coinbasetxn`, `target` àti `height`. Tí o bá ṣètò `extra_coinbase_data`, Ìwé náà ṣàlàyé bí o ṣe lè rí àmì rẹ nínú `coinbasetxn.data`.
 
-### Tọ́ka sí sọ́fítíwọ́ọ̀kì iwakusa rẹ sí i
+### Tọ́ka sọ́fítíwẹ̀ mining rẹ sí i
 
-Fun software iwakusa tabi adagun-odo rẹ ni opin RPC, `127.0.0.1:8232`, àti orúkọ olùlò àti ọ̀rọ̀ìpamọ́ láti inú kúkì náà. Ìwé náà sọ pé Zebra "ń ṣe àtìlẹ́yìn fún àwọn ọ̀nà RPC tí a nílò láti ṣiṣẹ́ ọ̀pọ̀lọpọ̀ sọ́fítíwọ́ọ̀dù adágún iwakusa" ([Ìwé: Ṣíṣe adágún iwakusa kan](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
+Fún sọ́fítíwẹ̀ mining tàbí Púùlù rẹ ní ojú-ọ̀nà RPC, `127.0.0.1:8232`, àti orúkọ olùlò àti ọ̀rọ̀ìpamọ́ láti inú cookie náà. Ìwé náà sọ pé Zebra “ń ṣe àtìlẹ́yìn fún àwọn ọ̀nà RPC tí a nílò láti ṣiṣẹ́ ọ̀pọ̀lọpọ̀ sọ́fítíwẹ̀ Púùlù mining” ([Ìwé: Ṣiṣẹ́ Púùlù mining kan](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
 
-Àkọsílẹ̀ méjì láti inú Ìwé náà kí o tó yan software:
+Àwọn àkíyèsí méjì láti inú Ìwé náà kí o tó yan sọ́fítíwẹ̀:
 
-- **s-nomp wà fún ìdánwò nìkan.** Ìwé náà pe ètò s-nomp rẹ̀ ní "àyẹ̀wò" ó sì sọ pé s-nomp "kò bá NU5, nítorí náà àwọn iṣẹ́ iwakusa kan ti di aláìlera" [Ìtọ́sọ́nà àwọ̀n ìdánwò](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) fi kún un pé s-nomp "kò tíì ṣe àtúnṣe ní ìfọwọ́sowọ́pọ̀ fún àwọn àtúnṣe nẹ́tíwọ́ọ̀kì NU5 tàbí àwọn àtúnṣe tó tẹ̀lé e" ó sì tọ́ka sí àwọn awakùsà iṣẹ́-ṣíṣe láti kó àwọn sọ́fítíwọ́ọ̀kì tó ń ṣe àtìlẹ́yìn fún àwọn àtúnṣe tó wà lọ́wọ́lọ́wọ́.
-- **Zebra n fi àkójọpọ̀ tí a ti ṣe tán ránṣẹ́.** Ibi ìpamọ́ Zebra ní ètò Docker Compose nínú [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining) èyí tí ó bẹ̀rẹ̀ Zebra pẹ̀lú adágún iwakusa kan, tí o bá sì béèrè fún un, adágún CPU kan. Adágún inú rẹ̀ jẹ́ s-nomp ó sì bẹ̀rẹ̀ lórí Testnet àyàfi tí o bá yí i padà, nítorí náà, ṣe é gẹ́gẹ́ bí ọ̀nà láti kọ́ àwọn ẹ̀yà tí ń gbéra.
+- **s-nomp wà fún ìdánwò nìkan.** Ìwé náà pe ìṣètò s-nomp rẹ̀ ní “ìdánwò” ó sì sọ pé s-nomp “kò bá NU5 mu, nítorí náà àwọn iṣẹ́ mining kan kò ṣiṣẹ́”. Ìtọ́sọ́nà [Ìdánwò Testnet](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) rẹ̀ tún sọ pé s-nomp “kò tíì gba àtúnṣe ìjọba fún NU5 tàbí àwọn ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì tó tẹ̀ lé e”, ó sì tọ́ka sí àwọn miner tó ń ṣiṣẹ́ ní ibi iṣẹ́ sí sọ́fítíwẹ̀ Púùlù tó ń ṣe àtìlẹ́yìn fún àwọn ìmúdójúìwọ̀n tó wà lọ́wọ́lọ́wọ́.
+- **Zebra ní àkójọpọ̀ ohun èlò tó ti ṣetán láti lò.** Àkójọpọ̀ Zebra ní ìṣètò Compose Docker kan nínú [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining), tó ń bẹ̀rẹ̀ Zebra pẹ̀lú Púùlù mining kan àti, tí o bá béèrè fún un, miner CPU kan. Púùlù inú rẹ̀ jẹ́ s-nomp, ó sì bẹ̀rẹ̀ lórí Testnet àyàfi tí o bá yí i padà, nítorí náà wo ó gẹ́gẹ́ bí ọ̀nà láti kọ́ bí àwọn apá tó ń ṣiṣẹ́ ṣe rí.
 
 ### Ọ̀nà Docker
 
-Ọ̀nà tó kúrú jùlọ nínú ìwé ni `zfnd/zebra` Àwòrán Docker, pẹ̀lú àdírẹ́sì àti ibùdó RPC tí a gbé kalẹ̀ gẹ́gẹ́ bí àwọn oníyípadà àyíká ([Ìwé: Iwakusa pẹ̀lú Zebra ní Docker](https://zebra.zfnd.org/user/mining-docker.html)Àṣẹ tó wà ní ìsàlẹ̀ yìí jẹ́ ti Ìwé pẹ̀lú àyípadà kan: ó ń tẹ ibudo RPC jáde lórí àdírẹ́sì loopback ti olùgbàlejò nìkan, kí àwọn ẹ̀rọ míràn má baà lè dé ibẹ̀.
+Ọ̀nà tó kúrú jù lọ nínú Ìwé náà ni àwòrán `zfnd/zebra` Docker, pẹ̀lú àdírẹ́sì àti ibodè RPC tí a fi ránṣẹ́ gẹ́gẹ́ bí àwọn oníyípadà àyíká ([Ìwé: Mining pẹ̀lú Zebra nínú Docker](https://zebra.zfnd.org/user/mining-docker.html)). Àṣẹ tó wà ní ìsàlẹ̀ yìí jẹ́ ti Ìwé náà pẹ̀lú àyípadà kan: Ó ń ṣí ibodè RPC sí àdírẹ́sì loopback ti kọ̀ǹpútà agbalejo nìkan, kí àwọn kọ̀ǹpútà mìíràn má bàa lè dé ibodè náà.
 
 ```bash
 docker run -d --name zebra_local \
@@ -252,23 +320,32 @@ docker run -d --name zebra_local \
   zfnd/zebra:latest
 ```
 
-Èyí máa ń bẹ̀rẹ̀ Mainnet node, ó máa ń tẹ ibudo P2P (8233) jáde lórí olùgbàlejò Docker, ó sì máa ń jẹ́ kí ibudo RPC (8232) ṣeé dé ọ̀dọ̀ olùgbàlejò fúnra rẹ̀ nìkan. Tẹ̀ kúkì náà pẹ̀lú:
+Èyí ń bẹ̀rẹ̀ nódù Mainnet kan, ó ń ṣí ibodè P2P (8233) lórí kọ̀ǹpútà agbalejo Docker, ó sì ń jẹ́ kí kọ̀ǹpútà agbalejo fúnra rẹ̀ nìkan lè dé ibodè RPC (8232). Tẹ̀ àṣẹ yìí láti tẹ cookie jáde:
 
 ```bash
 docker exec -it zebra_local cat /home/zebra/.cache/zebra/.cookie
 ```
 
-- **Pa mọ́ `0.0.0.0` in `ZEBRA_RPC__LISTEN_ADDR`.** Àdírẹ́sì tí Zebra ń gbọ́ nínú àpótí náà nìyẹn. Docker ń fi ibùdó tí a tẹ̀ jáde sí ojú ọ̀nà ìsopọ̀ nẹ́tíwọ́ọ̀kì àpótí náà, nítorí náà Zebra ń gbọ́ lórí rẹ̀ `127.0.0.1` inú àpótí náà kò ní gba ìsopọ̀ náà, kódà láti ọ̀dọ̀ olùgbàlejò náà `127.0.0.1:` niwaju ti `-p` ni ohun ti o n da ibudo duro kuro ni nẹtiwọọki.
-- **Àṣẹ Ìwé** ń tẹ̀síwájú ibudo RPC pẹ̀lú `-p 8232:8232`, èyí tí ó ṣí i lórí gbogbo ìsopọ̀ nẹ́tíwọ́ọ̀kì ti olùgbàlejò náà.
-- **To practise on Testnet**, add `-e ZEBRA_NETWORK__NETWORK="Testnet"`, set `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232`, publish `-p 18233:18233` and `-p 127.0.0.1:18232:18232`, and give a Testnet address. A Mainnet address stops Zebra from starting on Testnet, and the other way round.
+- **Pa `0.0.0.0` mọ́ inú `ZEBRA_RPC__LISTEN_ADDR`.** Ìyẹn ni àdírẹ́sì tí Zebra ń tẹ́tí sí nínú àpótí náà. Docker ń darí ibodè tí a ṣí sí ojú-ọ̀nà ìbánisọ̀rọ̀ Nẹ́tíwọ́ọ̀kì ti àpótí náà, nítorí náà Zebra tó ń tẹ́tí sí `127.0.0.1` nínú àpótí náà kò ní gba ìsopọ̀ náà, kódà láti ọ̀dọ̀ kọ̀ǹpútà agbalejo. `127.0.0.1:` tó wà níwájú `-p` ni ó ń jẹ́ kí ibodè náà má wọ inú Nẹ́tíwọ́ọ̀kì.
+- **Àṣẹ Ìwé náà** ń ṣí ibodè RPC pẹ̀lú `-p 8232:8232`, èyí tó ṣí i lórí gbogbo ojú-ọ̀nà ìbánisọ̀rọ̀ Nẹ́tíwọ́ọ̀kì kọ̀ǹpútà agbalejo.
+- **Láti ṣe ìdánrawò lórí Testnet**, fi `-e ZEBRA_NETWORK__NETWORK="Testnet"` kún un, ṣètò `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232`, ṣí `-p 18233:18233` àti `-p 127.0.0.1:18232:18232`, kí o sì fún un ní àdírẹ́sì Testnet kan. Àdírẹ́sì Mainnet kan máa dí Zebra lọ́wọ́ láti bẹ̀rẹ̀ lórí Testnet, bẹ́ẹ̀ náà ló rí ní ọ̀nà kejì.
 
-Sanwó fún àwọn awakùsà àti bí a ṣe ń tọ́jú àpò owó náà wà níta apá yìí. Fún apá àpò owó náà, wo [Zallet](/zcash-tech/zallet).
+Sísanwó fún àwọn miner àti mímú Àpò Owó (wallet) ni a fi sílẹ̀ lẹ́yìn apá yìí. Fún apá Àpò Owó, wo [Zallet](/zcash-tech/zallet).
 
-## Àwọn ìmọ̀ràn àti àwọn ìlànà tó dára jùlọ
-- **Èrè:** Lo àwọn ẹ̀rọ ìṣirò bíi whattomine.com/coins/166-zec-equihash. Àpẹẹrẹ: RTX 3060 (~300 Sol/s) kan ń gba ~0.001 ZEC/day ní $50/ZEC, tí a kò fi mọ iná mànàmáná ~0.50.
-- **Ìpamọ́:** Lo àwọn adágún tí a dáàbò bò tí ó bá wà; yẹra fún àtúnlo àwọn àdírẹ́sì.
-- **Ààbò:** Lo àwọn ọ̀rọ̀ ìpamọ́ tó lágbára; mú kí 2FA ṣiṣẹ́ lórí àwọn adágún/àpò owó. Má ṣe pín àwọn kọ́kọ́rọ́ ìkọ̀kọ̀ láé.
-- **Ṣíṣe àtúnṣe ìṣòro:** Tí kò bá sí ìpínkiri, ṣàyẹ̀wò firewall, antivirus, tàbí ìṣètò tí kò tọ́. Dára pọ̀ mọ́ àwọn ìgbìmọ̀ bíi forum.zcashcommunity.com tàbí Reddit r/zec.
-- **Àwọn Àǹfààní mìíràn:** Tí kò bá jẹ́ èrè, ronú nípa wíwakùsà ìkùukùu tàbí fífi àwọn owó mìíràn sí orí ìkànnì.
-- **Àkíyèsí Àyíká:** Iwakusa máa ń lo agbára; lo àwọn orísun tí a lè tún ṣe tí ó bá ṣeé ṣe.
-- **Àwọn àtúnṣe:** Zcash lè yípadà (fún àpẹẹrẹ, ìyípadà PoS tó ṣeé ṣe); ṣàyẹ̀wò z.cash fún ìròyìn.
+## Àwọn Ìmọ̀ràn àti Àṣà Tó Dáa Jù
+
+- **Èrè:** Lo àwọn ẹ̀rọ ìṣirò (WhatToMine, ẹ̀rọ ìṣirò [minezec.org](https://minezec.org/calculator/)). Àwọn nọ́mbà máa ń yí padà pẹ̀lú iye owó ZEC, agbára hash Nẹ́tíwọ́ọ̀kì àti iye owó iná mànàmáná. Z15 Pro ni ẹ̀rọ ìtọ́kasí tó wà lọ́wọ́lọ́wọ́ fún ìṣírò.
+- **Àṣírí:** Lo àwọn àdírẹ́sì àpapọ̀ (`u1…`) àti àwọn Púùlù tí kò nílò àkáǹtì. Gbe owó tí a san sí àdírẹ́sì Gbangba lọ sí àdírẹ́sì tí a dáàbò bò ní kùtùkùtù. Má ṣe tún lo àdírẹ́sì.
+- **Ààbò:** Lo àwọn ọ̀rọ̀ìpamọ́ tó lágbára; mú 2FA ṣiṣẹ́ lórí àwọn Púùlù/Àpò Owó. Má ṣe pín àwọn kọ́kọ́rọ́ ìkọ̀kọ̀. Yí àwọn ìwé-ẹ̀rí ASIC àkọ́kọ́ padà.
+- **Yíyanjú ìṣòro:** Tí kò bá sí share kankan, ṣàyẹ̀wò firewall, antivirus, tàbí bóyá ìṣètò náà kò tọ́. Darapọ̀ mọ́ àwọn àpérò bíi [forum.zcashcommunity.com](https://forum.zcashcommunity.com) tàbí Reddit r/zec.
+- **Mímójútó:** Fi agbára hash tó wà lórí Pẹpẹ Àfihàn ASIC wé agbára hash tí Púùlù ròyìn. Ṣèwádìí àwọn share tí a kọ̀ tàbí tí ó ti pẹ́. Máa pa ìsopọ̀ Nẹ́tíwọ́ọ̀kì mọ́ ní ìdúróṣinṣin.
+- **Àyíká:** Mining ń lo agbára; lo àwọn orísun agbára àtúnlò tí ó bá ṣeé ṣe. Lílo ooru náà fún iṣẹ́ mìíràn lè dín díẹ̀ lára iye owó kù ní àwọn agbègbè tó tutù.
+- **Àwọn àtúnṣe:** Zcash ń tẹ̀ síwájú láti dàgbàsókè. Ṣàyẹ̀wò àwọn orísun ìjọba fún àwọn àyípadà Nẹ́tíwọ́ọ̀kì.
+
+## Àwọn ojú-ewé tó jọ mọ́ ọn
+
+- [Zcash Àwọn Púùlù Mining](/using-zcash/zcash-mining-pools) — àkójọ àwọn Púùlù àti ìfiwéra wọn
+- [Zcash Ìlànà Owó](/zcash-tech/zcash-monetary-policy) — èrè Búlọ́ọ̀kù àti ìpèsè owó
+- [Àwọn Àpò Owó](/using-zcash/wallets) — yan Àpò Owó kan fún gbígba owó ìsanwó
+- [Zebra Nódù Kíkún](/zcash-tech/zebra-full-node) — ṣiṣẹ́ nódù tìrẹ
+- [minezec.org](https://minezec.org/) — ìtọ́sọ́nà iṣẹ́ mining tó dá lórí Àṣírí (ilé, iṣẹ́ agbalejo, yíyá, àti àwọn Púùlù tí kò nílò àkáǹtì)

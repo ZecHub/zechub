@@ -63,7 +63,7 @@ sudo apt upgrade
 کراولر Zcash داخل پوشه‌ای به نام 'zcash' قرار دارد، بنابراین توصیه می‌شود پیش از کلون‌کردن کراولر (مخزن runziggurat/zcash) یک دایرکتوری جدید ایجاد کنید.
 
 
->  از دایرکتوری /Home، دستورات زیر را اجرا کنید:
+>  از دایرکتوری /Home‏، دستورات زیر را اجرا کنید:
 ```bash
 mkdir runziggurat
 cd runziggurat
@@ -148,7 +148,7 @@ curl --data-binary '{"jsonrpc": "2.0", "id":0, "method": "getmetrics", "params":
 
 
 ----------------
-برای اجرای Crunchy و P2P-Viz، لازم است خروجی '.result' را با pipe به یک فایل .json منتقل کنید. 
+برای اجرای Crunchy و P2P-Viz‏، لازم است خروجی '.result' را با pipe به یک فایل .json منتقل کنید. 
 
 
 >  دستور زیر را اجرا کنید
@@ -168,9 +168,9 @@ curl --data-binary '{"jsonrpc": "2.0", "id":0, "method": "getmetrics", "params":
 Crunchy برای تجمیع فایل json خروجی جهت استفاده در P2P-Viz لازم است.
 
 
-برای ساخت Crunchy، به پوشه '/runziggurat' خود بروید 
+برای ساخت Crunchy‏، به پوشه '/runziggurat' خود بروید 
 
->  برای کلون‌کردن مخزن Crunchy، دستورات زیر را اجرا کنید
+>  برای کلون‌کردن مخزن Crunchy‏، دستورات زیر را اجرا کنید
 ```bash
 git clone https://github.com/runziggurat/crunchy.git
 cd crunchy
@@ -188,10 +188,10 @@ cargo run --release -- -i testdata/latest.json -o testdata/state.json -g testdat
 
 ## P2P-Viz
 
-برای ساخت P2P-Viz، داشتن npm الزامی است. 
+برای ساخت P2P-Viz‏، داشتن npm الزامی است. 
 
 
->  برای نصب npm با nvm، دستورات زیر را اجرا کنید:
+>  برای نصب npm با nvm‏، دستورات زیر را اجرا کنید:
 ```bash
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash
 ```

@@ -1,103 +1,77 @@
-# Finanziamenti retroattivi decisi dai detentori di ZEC
+# Sovvenzioni retroattive dirette dai detentori di coin
 
-Il **Coinholder-Directed Retroactive Grants Program** finanzia il lavoro già completato che ha apportato un valore verificabile all'ecosistema di Zcash.
+Il **programma di sovvenzioni retroattive dirette dai detentori di coin Pro** finanzia lavori già completati. I detentori di ZEC votano su ogni richiesta e i fondi provengono dal Fondo controllato dai detentori di coin, uno dei due flussi di finanziamento creati da [ZIP 1016](https://zips.z.cash/zip-1016).
 
-Attinge al **Coinholder-Controlled Fund** (12% delle ricompense di blocco + il seed del Deferred Dev Fund Lockbox), istituito dalla ZIP 1016 e attivato con NU6.1 (novembre 2025).
+## Come viene finanziato il programma
 
-Il programma si svolge con cadenza trimestrale fino al 3° halving (~2028). I fondi sono detenuti in multisig dalle Key-Holder Organizations (ad es. Shielded Labs, FPF).
+ZIP 1016 è entrato in vigore con [NU6.1](/zcash-tech/nu6-1) nel novembre 2025. Suddivide i fondi per lo sviluppo inclusi nel sussidio per blocco tra due flussi, entrambi attivi fino al terzo halving di Zcash nel 2028.
 
----
+| Flusso | Quota del sussidio per blocco | Chi decide | A cosa serve |
+|---|---|---|---|
+| [Sovvenzioni della comunità Zcash](/zcash-organizations/zcash-community-grants) | 8% | Il comitato ZCG | Lavori Proproposti, pagati al raggiungimento delle tappe |
+| Fondo controllato dai detentori di coin | 12% | I detentori di ZEC, tramite votazione | Lavori già completati |
 
-I grant sono **esclusivamente retroattivi**: premiano contributi passati (ad es. sviluppo, integrazioni, costruzione della comunità). Il lavoro prospettico dovrebbe rivolgersi agli Zcash Community Grants (ZCG, 8% delle ricompense).
+Il Fondo controllato dai detentori di coin è stato avviato con le coin accumulate nel Deferred Dev Fund Lockbox (vedi [Fondo per lo sviluppo](/start-here/development-fund)). I fondi sono custoditi in un wallet multisig da **Organizzazioni detentrici delle chiavi**, legalmente tenute a eseguire quanto approvato dai detentori di coin. ZIP 1016 non le nomina, quindi gli annunci di ogni tornata sono il posto giusto per verificare chi ricopre attualmente questo ruolo. La [Fondazione per la privacy finanziaria](/zcash-organizations/financial-privacy-foundation) gestisce la procedura di richiesta: si occupa delle candidature e della rendicontazione, pubblica un riepilogo prima di ogni votazione ed esegue i controlli KYC.
 
----
+## Cosa è ammissibile
 
-## Eligible applications
+- **Solo lavori completati.** Il programma non finanzia lavori proposti o in corso. Al momento della presentazione della richiesta, il lavoro deve essere concluso e verificabile pubblicamente.
+- **Chiunque può candidarsi.** Puoi candidare il tuo lavoro o proporre un’altra persona, azienda o progetto.
+- **Nessun limite massimo prestabilito.** Il programma non stabilisce un importo massimo richiedibile.
+- **Nessun criterio di valutazione.** Ogni detentore di coin decide se il lavoro meritava di essere finanziato. Link al codice, relazioni, dati sull’utilizzo o altre prove pubbliche facilitano questa decisione.
+- **Cerchi finanziamenti per lavori futuri?** Candidati invece a [Sovvenzioni della comunità Zcash](/zcash-organizations/zcash-community-grants). Una proposta respinta dai detentori di coin può anche passare al modello basato su tappe di ZCG.
 
-**Focus**:
+## Come candidarsi
 
-Lavoro completato e pubblicamente verificabile a beneficio di Zcash (privacy, adozione, strumenti, sicurezza).
+1. **Compila il modello di proposta su GitHub.** È il modello per le richieste di sovvenzione nel repository delle sovvenzioni ai detentori di coin della Financial Privacy Foundation.
+2. **Pubblica la proposta sul Zcash Community Forum.** Copiala in una nuova discussione nella categoria Community Grants, nella sezione Retroactive Grants, così che la comunità possa commentarla.
+3. **Inviala entro la scadenza della tornata.** Per ogni tornata, sul forum vengono annunciati il bando e la relativa scadenza.
+4. **Rispondi alle domande durante il periodo di revisione.**
 
-**Criteri** (valutati dai coinholder):
+Due aspetti pratici:
 
-  - Impatto dimostrato e valore apportato.
-  - Allineamento con i valori di Zcash (privacy, decentralizzazione).
-  - Evidenze trasparenti (Transparent): codice, report, metriche.
+- Gli importi richiesti sono indicati in USD, ma vengono pagati in ZEC schermati, quindi l’importo che ricevi può variare in base al tasso di cambio.
+- Per le sovvenzioni superiori a USD 50,000, prima del pagamento è richiesto un controllo KYC da parte della Financial Privacy Foundation.
 
+## Cronologia di una tornata
 
-**Nessuna restrizione**:
+| Fase | Cosa succede |
+|---|---|
+| Bando | Sul forum viene annunciata la tornata con la scadenza per l’invio delle proposte. |
+| Revisione | Le richieste sono aperte alla revisione della comunità per almeno 30 giorni e prima dell’apertura della votazione viene pubblicato un riepilogo. |
+| Sondaggio | I detentori di ZEC votano su ogni proposta. Nelle tornate recenti, il sondaggio è rimasto aperto per circa due settimane. |
+| Pagamento | Le Organizzazioni detentrici delle chiavi firmano i pagamenti delle sovvenzioni approvate, salvo l’applicazione di un veto. |
 
-Chiunque (individui, team, organizzazioni) può candidarsi o essere nominato.
+## Come funziona la votazione
 
-**Proposte concorrenti**:
+- Ogni proposta ha una propria votazione Sì/No.
+- Una votazione è valida solo se vi partecipano almeno **420,000 ZEC**, circa il 2% dell’offerta finale.
+- Una **maggioranza semplice** approva una proposta.
+- Le votazioni sono indipendenti, quindi le stesse coin possono essere utilizzate in ogni votazione.
+- Se le proposte competono per gli stessi fondi, ciascuna ha una votazione separata e vince quella approvata che ottiene il maggior impegno in ZEC.
+- I detentori di coin non sono obbligati a finanziare alcunché. Possono lasciare i fondi inutilizzati.
 
-Votate separatamente; vince quella con il maggior sostegno in ZEC.
+Per informazioni sul funzionamento dei sondaggi privati, ponderati in base allo stake, di ZEC schermati, vedi [Voto dei detentori di monete schermate](/zcash-tech/shielded-coinholder-voting).
 
-**Veto possibile**:
+## Veto delle organizzazioni detentrici delle chiavi
 
-Da parte dei Key-Holder per questioni legali o per danni agli utenti/alla comunità (raro, con motivazione).
+Le Organizzazioni detentrici delle chiavi possono bloccare una sovvenzione approvata dai detentori di coin in due casi:
 
-## How to submit an application
+- una qualsiasi di esse dichiara che finanziarla violerebbe i propri obblighi legali o di rendicontazione, oppure
+- due o più di esse dichiarano un’obiezione di principio.
 
-**Prepara la proposta**:
+Non possono annullare un rifiuto: una proposta respinta con il voto dei detentori di coin resta respinta.
 
-- Descrivi il lavoro completato, l'impatto e le evidenze (link, deliverable).
-- Specifica l'importo richiesto (equivalente in ZEC/USD) e la giustificazione.
-- Includi l'indirizzo di pagamento e un contatto.
+## Pagine correlate
 
+- [Sovvenzioni della comunità Zcash](/zcash-organizations/zcash-community-grants): finanziamenti per lavori proposti
+- [Fondazione per la privacy finanziaria](/zcash-organizations/financial-privacy-foundation): gestisce la procedura di richiesta
+- [Zcash Labs](/zcash-organizations/zcash-labs): cerca il rimborso, tramite questo programma, per i lavori che finanzia direttamente
+- [Fondo per lo sviluppo](/start-here/development-fund): origine dei flussi di finanziamento
 
-**Invia**:
+## Fonti
 
-
-- Pubblica sullo Zcash Community Forum (forum.zcashcommunity.com) nella sezione Grants.
-- Titolo: "[Retroactive Grant] - [Project Name]".
-- Usa un formato markdown chiaro.
-
-
-**Scadenza**:
-
-
-- Trimestrale; annunciata su forum/X (es. Q4 2025: 12 ottobre 2025, 23:59 UTC).
-- Invii tardivi: ripresentali al turno successivo oppure candidati agli ZCG.
-
-
-**Partecipa**:
-
-Rispondi alle domande della comunità durante i 30 giorni di revisione.
-
-#### Note: amministrato da FPF (conformità, comunicazione); le proposte vengono raccolte su GitHub per garantirne la visibilità.
-
-## Voting process and cadence
-
-**Cadenza trimestrale** (ad es. Q4 2025, Q1 2026):
-
-**Scadenza per gli invii**:
-
-A metà trimestre (annunciata).
-
-**Revisione di 30 giorni**:
-
-Inizia dopo la scadenza; discussione/feedback nei thread del forum (spesso viene creato un thread di riepilogo).
-
-**Periodo di voto**:
-
-Segue la revisione (ad es. ~1-2 settimane a novembre per il Q4).
-
-**Risultati ed erogazione**:
-
-Subito dopo; i grant approvati vengono pagati secondo i termini (KYC per importi >$50k).
-
-**Voto**:
-
-  - I possessori di ZEC votano con le proprie disponibilità in ZEC (senza lockup; la pool Orchard è idonea).
-  - Meccanismo: polling decentralizzato (ad es. tramite voting authorities).
-  - **Approvazione**: quorum di almeno 420.000 ZEC + maggioranza semplice di voti favorevoli.
-  - Voti indipendenti; le monete sono riutilizzabili tra più proposte.
-  - Risultati pubblici e trasparenti.
-
-
-#### Note: **Turno attuale (al 5 gennaio 2026)**: Q4 2025 completato (voto di novembre); gli invii per il Q1 2026 sono attesi a breve: monitora il forum per gli annunci.
-
-## Latest updates:
-
-Consulta la [Sezione Grants dello Zcash Community Forum](https://forum.zcashcommunity.com/c/grants/32). Il processo può evolvere con il feedback della comunità.
+- [ZIP 1016: Modello di finanziamento della comunità e dei detentori di ZEC](https://zips.z.cash/zip-1016)
+- [NU6.1: Programma di sovvenzioni retroattive diretto dai detentori di monete](https://forum.zcashcommunity.com/t/nu6-1-coinholder-directed-retroactive-grants-program/51713), articolo sulla progettazione del programma sul Zcash Community Forum
+- [Invito a presentare proposte: Programma di sovvenzioni retroattive dirette dai detentori di monete Q3](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885), esempio di annuncio di una tornata
+- [Forum della community di Zcash](https://forum.zcashcommunity.com/), luogo in cui viene annunciata ogni tornata

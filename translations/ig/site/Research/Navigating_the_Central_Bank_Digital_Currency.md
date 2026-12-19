@@ -101,7 +101,7 @@ Nsonye ego, nke bụbu ìhè olileanya, na-eche ndo ịkpa ókè nwere ike ime i
 
 Maka ndị na-abanye n’ala CBDCs a na-amaghị, akụrụngwa aghọọla kompas gị.
 1. Ụlọ Akụ Maka Mmezi Mba Ụwa ([BIS](https://www.bis.org/search?keywords=cbdc))
-2. Ego Mba ụwa ([IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. Ego Mba ụwa ([IMF](https://www.imf.org/en/about))
 3. Akwụkwọ nyocha ([paper](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. Akwụkwọ akụkọ agụmakwụkwọ ([journal](https://www.bis.org/publ/work976.pdf))
 5. Edemede C.E.I  ([Article](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

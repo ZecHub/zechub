@@ -69,7 +69,7 @@ Zcashの文脈では、ZenRockのようなブリッジ技術により、ZEC資�
 
 相互運用性は、特定のブロックチェーンの資産がクロスネットワークのデジタル経済に参加できるようにするため、DeFiの発展における重要な要素です。 
 
-詳細：[ZenRock ブリッジ 詳細](https://docs.zenrocklabs.io/)
+詳しくはこちら：[ZenRock ブリッジ 詳細](https://github.com/Zenrock-Foundation/zrchain/tree/main/docs)
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe width="560" height="315" src="https://www.youtube.com/embed/GUczWBmO74M?si=fzuxS1HzshFqxNHc" title="ZR Talks Ep.10, ZenRock co-founders Aditya Dave and Jack Krevitt discuss Zcash on Solana." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -120,11 +120,9 @@ SolanaラップドZECにより、Solanaネットワーク標準と互換性の�
 
 ## Templar Protocol
 
-[Templar Protocol](https://www.templarfi.org/)は、プライバシーを保護する金融ソリューションの開発に焦点を当てたDeFiプロトコルです。
+[Templar Protocol](https://app.templarfi.org/)は、NEAR上の過剰担保型レンディングプロトコルです。各マーケットは、1つの担保資産と1つの借入資産を組み合わせる、分離された不変のスマートコントラクト（smart contract）です。他のチェーン（chains）で保有される担保は、[NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview)を通じてNEARに到達します。
 
-DeFiの概念とブロックチェーンのプライバシー技術を組み合わせることで、Templar Protocolは、ユーザーの機密データを保護しながらオープンであり続ける金融アプリケーションの構築を目指しています。
-
-Zcashエコシステムにとって、このアプローチはゼロ知識技術に基づくプライバシー保護金融を発展させるというビジョンに合致しています。プライバシー技術とDeFiの統合により、より安全でプライベートかつユーザー本位の金融サービスを構築できます。
+Zcashエコシステムでは、Templarは、Stellar上でUSDCを借りるための担保としてZEC（NEAR Intents経由）を受け入れるマーケットを掲載しています。これにより、ZECの保有者は、売却せずに自身のポジションを担保として借り入れできます。利用する前に、[Templarリスクパラメータ](https://docs.templarfi.org/guide/risk-parameters.html)で現在の担保比率とオラクルソースを確認し、担保価値が下落した場合は融資ポジションが清算される可能性があることに注意してください。
 
 詳細：[Templar Protocol 詳細](https://docs.templarfi.org/guide/)
 

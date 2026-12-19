@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Lightwallet_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
 </a>
 
 
@@ -7,18 +7,19 @@
 
 ## Kwa Muhtasari
 
-* Watu wengi hutumia Zcash kupitia pochi nyepesi [light wallet], ambayo haipakui blockchain yote. Badala yake, huwasiliana na seva ambayo tayari imefanya kazi hiyo.
-* Vipande viwili vya programu huhudumia pochi nyepesi leo: **lightwalletd**, huduma ya awali iliyoandikwa kwa Go, na **Zaino**, kiorodheshi kipya zaidi kilichoandikwa kwa Rust.
-* Funguo zako haziondoki kamwe kwenye kifaa chako, na seva haiwezi kutumia fedha zako wala kusoma kiasi na jumbe ndani ya miamala ya faragha kamili.
-* Kile ambacho seva iko katika nafasi nzuri ya kujifunza ni anwani yako ya IP na muda wa shughuli zako — miamala ya faragha hulinda kinachotokea kwenye blockchain, si muunganisho wako kwa seva.
-* Tor huondoa kitambulishi cha IP; inapatikana katika pochi zilizoundwa kwenye `zcash_client_backend`, na katika ZODL ni mpangilio katika Mipangilio ya Kina.
-* Unaweza kubadilisha seva ambayo pochi yako hutumia, au kuendesha yako mwenyewe — lightwalletd na Zaino zote ni chanzo huria.
+* Watu wengi hutumia Zcash kupitia light client, ambayo haipakui blockchain nzima. Badala yake, huwasiliana na seva ambayo tayari imefanya kazi hiyo.
+* Programu tatu ndizo zinazotoa huduma kwa light client kwa kawaida leo: **lightwalletd** (ya awali, ya Go), **Zaino** (kiweka faharasa cha Rust), na ztreamer (kiweka faharasa cha Rust chenye utendaji wa juu kutoka Zcash Labs, kinachowezesha mtandao wa umma wa fastz.cash).
+* Funguo zako haziondoki kamwe kwenye kifaa chako, na seva haiwezi kutumia pesa zako au kusoma kiasi na jumbe ndani ya miamala ya faragha kikamilifu.
+* Seva inaweza kujua anwani yako ya IP na nyakati za shughuli zako kwa urahisi — miamala ya faragha hulinda yanayotokea kwenye blockchain, si muunganisho wako na seva.
+* Tor huondoa kitambulisho cha IP; inapatikana katika pochi zilizojengwa kwa kutumia `zcash_client_backend`, na katika ZODL ni mpangilio ndani ya Mipangilio ya Kina.
+* ZODL ya Android (3.20.0 na matoleo ya baadaye) pia huficha IP yako kwa chaguomsingi kupitia muunganisho wa faragha kwenye [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): relay huona IP yako lakini si maombi yako, na lango la ZODL huona maombi yako lakini si IP yako.
+* Unaweza kubadilisha seva inayotumiwa na pochi yako, au kuendesha seva yako mwenyewe — lightwalletd, Zaino, na ztreamer zote ni programu huria.
 
 ## Maelezo ya Msingi
 
 Watu wengi hutumia Zcash kupitia pochi nyepesi, ambayo haipakui blockchain yote. Badala yake, huwasiliana na seva ambayo tayari imefanya kazi hiyo. Ukurasa huu unaeleza seva hizo ni nini, zinaweza na haziwezi kuona nini kukuhusu, jinsi ya kupitisha muunganisho wako kupitia Tor, na jinsi ya kubadilisha seva ambayo pochi yako hutumia.
 
-Vipande viwili vya programu huhudumia pochi nyepesi leo. **lightwalletd** ni huduma ya awali, iliyoandikwa kwa Go. **Zaino** ni kiorodheshi kipya zaidi kilichoandikwa kwa Rust, kilichoundwa kama sehemu ya kazi ya kusitisha zcashd.
+Programu tatu ndizo zinazotoa huduma kwa pochi nyepesi kwa kawaida leo. **lightwalletd** ndiyo huduma ya awali, iliyoandikwa kwa Go. **Zaino** ni kiweka faharasa kipya zaidi kilichoandikwa kwa Rust, kilichoundwa kama sehemu ya kazi ya kuacha kutumia zcashd. **ztreamer** ni kiweka faharasa cha Rust chenye utendaji wa juu kutoka Zcash Labs, kinachowezesha mtandao wa umma wa fastz.cash.
 
 ### Seva ya pochi nyepesi hufanya nini
 
@@ -77,35 +78,54 @@ Katika **ZODL**, Tor ni mpangilio katika Mipangilio ya Kina. Maelezo ya toleo la
 
 Tahadhari mbili. Tor huficha IP yako kutoka kwa seva, lakini haibadilishi kile ambacho seva hujifunza kutoka kwa maombi unayofanya. Na uelekezaji wa onion huongeza muda wa kusubiri, hivyo ulandanishi huchukua muda mrefu zaidi. Kuendesha seva yako mwenyewe huepuka swali la uaminifu kwa njia tofauti, kwa kuwa mwendeshaji basi ni wewe.
 
+### Muunganisho wa faragha kupitia OHTTP
+
+Tangu 3.20.0 (Novemba 2026), ZODL ya Android huunganisha na seva zake kupitia [Oblivious HTTP](/zcash-tech/oblivious-http) kwa chaguomsingi. Pochi hufunga kila ombi kwa lango la ZODL la OHTTP na kulituma kupitia relay inayoendeshwa na mwendeshaji huru. Relay huona anwani yako ya IP lakini si ombi; lango na lightwalletd iliyo nyuma yake huona ombi lakini huona anwani ya relay pekee. Hili hukulinda tu mradi waendeshaji wa relay na lango hawachanganyi rekodi zao, na linahusu seva za ZODL pekee, si seva maalum utakayochagua mwenyewe.
+
 ### Zaino, kiorodheshi cha Rust
 
 [Zaino](/zcash-tech/zaino) ni kiorodheshi kilichoandikwa kwa Rust na timu ya Zingo, kilichoundwa kuchukua nafasi ya lightwalletd kama sehemu ya kazi ya kusitisha zcashd. Huhudumia light client, wateja kamili, na vivinjari vya block, kikisoma data ya mnyororo iliyohifadhiwa na “aidha Zebra au kithibitishaji kamili cha zcashd”.
 
-Kiko katika maendeleo hai, na toleo la 0.8.0 lilitolewa Agosti 2026. Kinalenga kubaki sambamba na lightwalletd kwa kadiri iwezekanavyo, ili pochi ziweze kuelekezwa kukitumia bila kuandikwa upya.
+Kiko katika maendeleo hai, na toleo la 0.10.1 lilitolewa Septemba 2026. Kinalenga kubaki sambamba na lightwalletd kwa kadiri iwezekanavyo, ili pochi ziweze kuelekezwa kukitumia bila kuandikwa upya.
 
 Zaino kina ukurasa wake wenye michoro ya usanifu, hivyo ukurasa huu unashughulikia tu jukumu lake kama seva ya pochi nyepesi.
 
+### ztreamer na fastz.cash
+
+[ztreamer](https://github.com/zcashlabs/ztreamer) ni kiweka faharasa na seva ya pochi nyepesi ya Zcash yenye utendaji wa juu, iliyoandikwa kwa Rust na Zcash Labs. Imeundwa kwa ucheleweshaji mdogo na uwezo mkubwa wa kushughulikia maombi, na huwezesha mtandao wa umma wa viweka faharasa wa [fastz.cash](https://forum.zcashcommunity.com/t/announcing-fastz-cash-rpc-by-zcash-labs/59478) (uliotangazwa tarehe 19 Novemba 2026).
+
+fastz.cash ina seva za ukingoni za kikanda (kwa sasa Frankfurt, London, Virginia, Oregon, São Paulo, Singapore na Osaka). Kila eneo lina full node yake na faharasa ya ztreamer ya ndani. TLS huishia kwenye node. Muda wa wastani uliopimwa hadi jibu la kwanza kwa ombi la GetLatestBlock ulikuwa takriban ms 35 duniani kote. Inaripotiwa kuwa usawazishaji wa safu za blocks ni hadi ~3× wa haraka zaidi kuliko lightwalletd za hivi karibuni, na faharasa ndogo (~18 GB) inayorahisisha kutumia maeneo mengine ya ukingo.
+
+Hali na kituo cha karibu zaidi: [status.fastz.cash](https://status.fastz.cash).
+
+**Dokezo kuhusu faragha:** fastz.cash pia huendesha huduma ya wallet-pir ya Valar Group. Watumiaji wa Vizor wanaweza kuitumia leo kwa maombi ya usawazishaji ya faragha yanayopunguza metadata ambayo seva hujifunza kuhusu madokezo au safu zinazoombwa. Hii ni safu ya ziada ya faragha juu ya muundo wa kawaida wa vitisho vya pochi nyepesi ulioelezwa hapo juu; haichukui nafasi ya Tor wala ya uchaguzi wa mwendeshaji.
+
+ztreamer ni programu huria na inaweza kuendeshwa kivyake (node ya Zakura iliyopachikwa au hali ya mbali). Kama lightwalletd na Zaino, hutoa itifaki ya pochi nyepesi kupitia gRPC. Bado inaendelezwa, na inalenga kutumika kama miundombinu ya uzalishaji na kama uwanja wa majaribio ya maboresho yajayo ya itifaki ya pochi nyepesi.
+
 ### Kuendesha yako mwenyewe
 
-Chaguo imara zaidi ni kuwa mwendeshaji wako mwenyewe, jambo linaloondoa swali la uaminifu kabisa. Seva zote mbili ni chanzo huria: [lightwalletd](https://github.com/zcash/lightwalletd) katika Go na [Zaino](https://github.com/zingolabs/zaino) katika Rust. Zote husoma kutoka kwa kithibitishaji kamili, hivyo utahitaji pia [Zebra](/zcash-tech/zebra-full-node).
+Chaguo lenye nguvu zaidi ni kuwa mwendeshaji wako mwenyewe, jambo linaloondoa kabisa suala la kuaminiana. Seva zote tatu ni programu huria: [lightwalletd](https://github.com/zcash/lightwalletd) katika Go, [Zaino](https://github.com/zingolabs/zaino) katika Rust, na [ztreamer](https://github.com/zcashlabs/ztreamer) katika Rust. Zinasoma data kutoka kwa validator kamili, kwa hiyo utahitaji pia [Zebra](/zcash-tech/zebra-full-node) au Zakura. Seva za zec.rocks huwekwa kwa kutumia [Zcash Stack](/guides/zcash-stack), chati huria ya Helm na kifurushi cha Compose cha Docker kinachoendesha Zebra na lightwalletd pamoja.
 
 ## Athari za Kivitendo
 
 ### Orodha ya seva
 
-Dashibodi ya [hosh.zec.rocks](https://hosh.zec.rocks/zec) hufuatilia seva za umma na hali yake, na ndiyo mahali pa kuangalia kinachoendesha kwa kweli. [status.zec.rocks](https://status.zec.rocks/) huonyesha hali ya huduma.
+Dashibodi ya [hosh.zec.rocks](https://hosh.zec.rocks/zec) hufuatilia seva za umma na hali yake, na ndiyo mahali pa kuangalia ni seva zipi zinazofanya kazi kwa sasa. [status.zec.rocks](https://status.zec.rocks/) huonyesha hali ya huduma. Kwa mtandao wa fastz.cash, angalia [status.fastz.cash](https://status.fastz.cash).
 
 Seva zilizoorodheshwa kwenye dashibodi hiyo wakati wa kuandika:
 
 | Seva | Maelezo |
 |:--|:--|
-| zec.rocks:443 | Vituo vya kikanda vimeorodheshwa kando yake katika na.zec.rocks, eu.zec.rocks, ap.zec.rocks na sa.zec.rocks |
-| zec-node.cakewallet.com:443 | Kwenye kikoa cha Wallet ya Cake |
-| zec.0xrpc.io:443 | Inaendeshwa na 0xRPC, ambayo hutoa vituo vya umma bila malipo kwa minyororo kadhaa na kuomba michango kufidia uwezo |
-| zaino.unsafe.zec.rocks:443 | Toleo la Zaino. Zingatia jina la mwenyeji, lichukulie kama la majaribio |
-| testnet.zec.rocks:443 | Testnet, yenye toleo la testnet la Zaino lililoorodheshwa katika zaino.testnet.unsafe.zec.rocks |
+| zec.rocks:443 | Anwani za maeneo zimeorodheshwa kando yake katika na.zec.rocks, eu.zec.rocks, ap.zec.rocks na sa.zec.rocks |
+| zec-node.cakewallet.com:443 | Kwenye kikoa cha Cake Wallet |
+| zec.0xrpc.io:443 | Inaendeshwa na 0xRPC, ambayo hutoa anwani za umma zisizolipishwa kwa minyororo kadhaa na huomba michango ili kugharamia uwezo |
+| zaino.unsafe.zec.rocks:443 | Mfano wa Zaino. Zingatia jina la mwenyeji na ichukulie kuwa ya majaribio |
+| testnet.zec.rocks:443 | Testnet, yenye mfano wa testnet wa Zaino ulioorodheshwa kwenye zaino.testnet.unsafe.zec.rocks |
+| rpc.fastz.cash | Mtandao wa umma wa ztreamer wa Zcash Labs. Angalia status.fastz.cash kwa anwani za maeneo na hali ya mtandao. |
+| zero.zec.rocks:443 | Huendesha [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sawazisha kama kawaida; miamala ya Orchard huenda kwenye kitovu cha pamoja kinachochapisha miamala hiyo. Hali ya uthibitisho kwenye [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Seva ya zero-indexer ya Zcash Labs, yenye muundo sawa na zero.zec.rocks |
 
-Angalia dashibodi badala ya kuamini orodha hii. Waendeshaji huja na kuondoka, na ukurasa kama huu hupitwa na wakati.
+Angalia dashibodi badala ya kutegemea orodha hii. Waendeshaji huja na kuondoka, na ukurasa kama huu hupitwa na wakati.
 
 ### Kubadilisha seva katika pochi yako
 
@@ -117,11 +137,11 @@ Njia za menyu hapa chini zilikuwa sahihi wakati ukurasa huu ulisasishwa, lakini 
 
 Hapo awali ilikuwa Zashi. Gonga ikoni ya gia kwenye kona ya juu kulia, kisha Mipangilio ya Kina. Tor ipo katika skrini hiyo hiyo. ZODL pia hutoa njia ya mkato ya Kubadilisha seva wakati hitilafu ya ulandanishi imesababishwa na seva kupitwa na wakati.
 
-#### Ywallet
+Kwenye Android tangu 3.20.0, skrini ya seva ina hali tatu za muunganisho: **Faragha** (seva za ZODL kupitia OHTTP, chaguo-msingi), **Hadharani** (seva ya umma yenye kasi zaidi, hubadilishwa kiotomatiki) na **Mwongozo** (seva unayochagua, ikiwemo seva maalum). Seva maalum iliyowekwa kabla ya sasisho hubaki kama ilivyokuwa.
 
-Gonga ikoni ya gia kwenye kona ya juu kulia, kisha kichupo cha Zcash.
+#### Zkool
 
-![Ywallet server settings](/content-images/b0a2910b-dbdf-4292-8e69-af5a386aa183-f51f098d19.webp)
+Mrithi wa Ywallet kutoka kwa msanidi programu huyo huyo (Ywallet yenyewe haitunzwii tena na haiwezi kufuata mtandao baada ya Ironwood). Ikoni ya gia (Fungua Mipangilio) iliyo juu ya skrini ya akaunti, kisha sehemu ya Seva ya Light Node. Kitufe cha orodha kilicho karibu nayo huchagua kutoka kwenye seva zinazojulikana, na swichi ya Direct / Tor / Nym / Proxy iliyo chini yake huweka jinsi pochi inavyounganishwa.
 
 #### Zingo
 
@@ -145,7 +165,7 @@ Picha hizo za skrini zilichukuliwa Machi 2025, na programu zimetoa matoleo tangu
 
 **Kudhani Tor huondoa kila athari**. Tor huficha IP yako kutoka kwa seva, lakini haibadilishi kile ambacho seva hujifunza kutoka kwa maombi unayofanya, na huongeza muda wa kusubiri katika ulandanishi.
 
-**Kuamini orodha ya seva kwenye ukurasa wa wiki**. Waendeshaji huja na kuondoka. Angalia [hosh.zec.rocks](https://hosh.zec.rocks/zec) ili kujua kinachoendesha kwa kweli kabla ya kuelekeza pochi yako kwenye chochote.
+**Kuamini orodha ya seva iliyo kwenye ukurasa wa wiki**. Waendeshaji huja na kuondoka. Angalia [hosh.zec.rocks](https://hosh.zec.rocks/zec) na [status.fastz.cash](https://status.fastz.cash) ili kujua zinazofanya kazi kwa sasa kabla ya kuelekeza pochi yako kwenye seva yoyote.
 
 ## Muhtasari
 
@@ -153,10 +173,13 @@ Pochi nyepesi hukupa bwawa la faragha [shielded pool] bila nafasi ya diski, amba
 
 ## Kurasa Zinazohusiana
 
-- [Nani Anaweza Kuona Malipo Yako ya Zcash](/start-here/who-can-see-your-zcash-payment) — mtazamo wa kiwango cha wanaoanza kuhusu swali lilelile.
-- [Kile Ambacho Kivinjari cha Block Kinaweza Kuona](/zcash-tech/what-a-block-explorer-can-see) — kile kinachoonekana on-chain, kinyume na kinachoonekana kwenye seva.
-- [Zaino](/zcash-tech/zaino) — michoro ya usanifu na jukumu pana la kiorodheshi cha Rust.
+- [Nani Anaweza Kuona Zcash Payment](/start-here/who-can-see-your-zcash-payment) Yako — mtazamo wa kiwango cha wanaoanza kuhusu swali hilohilo.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — jinsi muunganisho wa faragha wa ZODL unavyoficha anwani yako ya IP dhidi ya seva zake, na jinsi unavyolinganishwa na Tor.
+- [Kichunguzi cha Block Kinaweza Kuona Nini](/zcash-tech/what-a-block-explorer-can-see) — kinachoonekana kwenye on-chain, tofauti na kwenye seva.
+- [Zaino](/zcash-tech/zaino) — michoro ya usanifu na jukumu pana zaidi la kiashiria cha Rust.
+- [Zinder](/zcash-tech/zinder) — kiashiria cha alpha cha Zcash Foundation, kinachohudumia pochi nyepesi kupitia adapta inayooana na lightwalletd.
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — kithibitishaji ambacho seva ya pochi nyepesi husoma kutoka kwake.
-- [Ulandanishi wa Pochi wa Zcash](/zcash-tech/zcash-wallet-syncing) — jinsi block zilizofinyazwa ambazo seva hutuma huchakatwa na pochi yako.
+- [Zcash Usawazishaji wa Pochi](/zcash-tech/zcash-wallet-syncing) — jinsi block fupi zinazotumwa na seva zinavyochakatwa na pochi yako.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — kiashiria cha Rust chenye utendaji wa juu kinachotumiwa na mtandao wa fastz.cash.
 
-**Ilisasishwa mwisho:** Agosti 2026
+**Ilisasishwa mwisho:** Novemba 2026

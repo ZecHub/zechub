@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge: Mnemonic Seed Phrases (암호구문)
+# Zero to Zero Knowledge: 니모닉 seed phrase
 
-**시리즈:** Zero to Zero Knowledge
+**시리즈:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Mnemonic seed phrases는 암호화폐의 가장 중요한 요소 중 하나인 **자체 보관(self-custody)**을 뒷받침합니다.  
-오늘은 seed phrase가 어떻게 생성되고, 지갑에서 사용되는지 배우겠습니다.
+복구 문구라고도 하는 니모닉 seed phrase는 지갑이 모든 키를 파생하는 데 사용하는 비밀 정보를 인코딩한 단어 목록입니다. 이 문구를 가진 사람은 자금을 통제할 수 있으므로, 이는 자기 관리의 토대입니다. 이 페이지에서는 문구가 생성되는 방식, 문구가 키와 주소로 변환되는 과정, 그리고 문구를 안전하게 다루는 방법을 설명합니다.
 
----
+## seed phrase란
 
-## Mnemonic Seed Phrases란 무엇인가요?
+대부분의 지갑은 **BIP-39** 표준을 따릅니다. 문구는 엔트로피라고 하는 무작위 데이터에서 시작됩니다. 엔트로피가 많을수록 문구는 더 강력합니다.
 
-Recovery phrases는 오늘날 가장 일반적으로 사용되는 recovery phrase 유형인 **BIP-39** 명세에 의해 정의됩니다.
+| 엔트로피 | 체크섬 | 단어 수 |
+|---|---|---|
+| 128비트 | 4비트 | 12 |
+| 256비트 | 8비트 | 24 |
 
-Recovery phrases의 생성은 먼저 **난수(randomness)**를 생성하는 것으로 시작됩니다. 더 많은 엔트로피(무질서도)는 보안을 높입니다. 대부분의 사용자에게 **128 비트**의 엔트로피가 충분합니다.
+BIP-39는 이 중간 길이도 정의합니다. 많은 Zcash 지갑은 24개 단어를 사용합니다. 지갑에서 생성된 문구의 길이를 확인하세요.
 
-![Seed phrase concept](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## 12단어 문구 생성 방법
 
-초기 엔트로피의 길이에 따라 recovery phrase는 **12에서 24개 단어**까지 구성됩니다.
+1. **엔트로피 생성.** 지갑은 안전한 난수 출처에서 128비트의 데이터를 생성합니다.
+2. **체크섬 추가.** 엔트로피를 SHA-256으로 해시한 뒤, 해시의 첫 4비트를 덧붙입니다. 체크섬을 사용하면 복구할 때 지갑이 대부분의 입력 실수를 감지할 수 있습니다.
+3. **11비트 그룹으로 나누기.** 132비트(128 + 4)를 11비트씩 12개 그룹으로 나눕니다.
+4. **단어로 변환.** 각 그룹은 0부터 2047까지의 숫자이며, 이 숫자에 따라 정확히 2,048개 단어로 이루어진 BIP-39 단어 목록에서 단어 하나를 선택합니다. 단어 목록은 여러 언어로 제공됩니다.
 
----
+그 결과 사람이 읽을 수 있는 문구가 만들어지며, 이를 적어 두었다가 다시 입력할 수 있습니다.
 
-## 단계별: 12단어 seed phrase 생성 방법
+## 문구에서 시드와 주소까지
 
-### 1. 엔트로피 생성
-우리는 먼저 **128 비트**의 엔트로피를 생성합니다.
+1. **문구에서 시드로.** BIP-39는 PBKDF2(HMAC-SHA512, 2,048회 반복)를 사용해 문구를 64바이트(512비트) 시드로 확장합니다. 선택 사항인 암호 문구를 섞어 넣을 수 있으며, 암호 문구가 다르면 완전히 다른 지갑이 만들어집니다.
+2. **시드에서 마스터 키로.** Zcash의 경우 ZIP 32은 BLAKE2b를 사용해 시드에서 마스터 키와 체인 코드를 파생합니다. 체인 코드를 사용하면 지갑이 계층 구조에 따라 하위 키를 파생할 수 있습니다.
+3. **키에서 주소로.** 지갑은 각 spending key에서 이에 대응하는 viewing key와 필요한 만큼의 결제 주소를 파생합니다.
 
-### 2. 체크섬 추가
-**SHA256**을 사용하여 엔트로피를 해싱하고, 이 해시의 처음 몇 비트가 체크섬이 됩니다.
-이렇게 하면 엔트로피에 고유한 지문(fingerprint)을 부여할 수 있습니다.
+키 생성은 결정론적입니다. 같은 문구는 항상 같은 순서로 같은 키를 생성합니다. 따라서 호환되는 지갑이라면 어디서든 복구할 수 있습니다.
 
-![Entropy + Checksum diagram](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Zcash 전용 기능
 
-### 3. 11비트 조각으로 분할
-총 132 비트(128 엔트로피 + 4 체크섬)는 **11비트** 단위의 조각으로 나뉩니다.
+ZIP 32은 Zcash의 거래정보 보호 구역을 위한 계층적 키 파생 방식을 정의합니다. 키는 트리 구조로 파생되므로 마스터 시드를 노출하지 않고도 트리의 일부에 대한 **열람** 권한과 **사용** 권한을 각각 위임할 수 있습니다. 지갑은 spending key에서 다음을 파생합니다.
 
-### 4. 단어 목록 매핑
-각 11비트 시퀀스는 십진수(0-2047)로 변환됩니다.
-BIP-39 단어 목록에는 정확히 **2048개의 단어**(영어, 스페인어, 중국어 등)가 포함되어 있습니다.
+- 입출금 거래를 모두 확인할 수 있는 **전체 viewing key**,
+- 입금 거래만 확인할 수 있는 **수신 viewing key**,
+- Sapling 풀과 Orchard 풀에 사용할 **결제 주소** 집합.
 
-이 숫자들은 단어 목록에서 해당하는 단어를 찾는 데 사용됩니다.
+또한 지갑은 잔돈을 받거나 투명 자금을 자동으로 거래정보 보호 처리하는 등 자체 작업에 사용할 *내부* 주소를 파생합니다. 이 주소는 송금자에게 제공하는 주소와 별개입니다.
 
-![Word mapping example](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## 지갑 생성 시점
 
-**결과:** 이제 우리는 보안되고 사람이 읽을 수 있는 12단어 recovery phrase를 가졌습니다!
+Zcash 지갑은 노트를 찾기 위해 블록체인을 스캔해야 합니다. **생성 시점 높이**는 지갑이 만들어진 블록의 높이입니다. 이 정보를 문구와 함께 보관하세요. 올바른 생성 시점으로 복구하면 체인 전체를 스캔하지 않아도 되며, 너무 늦은 시점을 사용하면 자금을 놓칠 수 있습니다.
 
----
+## seed phrase 안전하게 다루기
 
-## Recovery Phrase -> Seed -> 지불 주소
+- **종이나 금속에 적어** 오프라인으로, 안전한 장소를 여러 곳 정해 보관하세요.
+- **절대 공유하거나** 웹사이트에 입력하거나 메시지로 보내지 마세요. 어떤 지갑 팀이나 지원 담당자도 이 문구를 요구하지 않습니다.
+- 사진, 메모 앱 또는 클라우드 저장소에 **절대 보관하지 마세요**.
+- 백업에 의존하기 전에 소액을 새 지갑으로 복구해 **백업을 테스트하세요**.
+- 암호 문구를 사용한다면 별도로 **안전하게 보관하세요**. 암호 문구를 잃어버리면 자금도 잃게 됩니다.
 
-Recovery phrase를 사용하여 지갑은 지불 주소와 다양한 지갑 계정을 생성하기 위한 키를 생성할 수 있습니다.
+## 더 읽어보기
 
-생성된 키는 **결정적(deterministic)**입니다. 동일한 입력은 항상 동일한 출력을 만듭니다.
-
-### Seed 생성
-지갑 seed는 mnemonic phrase에서 **키 유도 함수(Key Derivation Function, KDF)**를 사용하여 도출됩니다:
-
-- **Bitcoin**에서는 PBKDF2  
-- **Zcash**에서는 Blake2b-256/512
-
-이 과정은 **64바이트(512비트)**의 seed를 생성합니다.
-
-![Seed to master keys](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### 마스터 키
-seed는 두 개의 32바이트 시퀀스로 분할됩니다:
-- **마스터 지출 키**
-- **마스터 체인 코드**
-
-이들은 **계층적 결정적(Hierarchical Deterministic, HD) 지갑**에서 자식 키 유도에 사용됩니다.
-
----
-
-## Zcash 특별 기능 (ZIP-32)
-
-Zcash에서는 **보기 권한(viewing authority)** 또는 **지출 권한(spending authority)**이 마스터 seed를 손상시키지 않고 하위 트리에 독립적으로 위임될 수 있습니다.
-
-**ZIP-32**는 Zcash의 프라이버시 기능을 위해 적응된 계층적 결정적 키 생성 표준을 정의합니다.
-
-**확장 지출 키(Expanded Spending Key)**에서 다음을 도출할 수 있습니다:
-- 전체 보기 키(Full Viewing Key)
-- 입력 보기 키(Incoming Viewing Key)
-- 지불 주소 집합
-
-다른 유도 메커니즘은 **보호된 풀**(Sapling & Orchard)에 송금자에게 제공하기에 적합한 외부 주소를 생성합니다.
-
-![Zcash key derivation hierarchy](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash는 또한 **내부 주소**를 지원하여 Auto-Shielding과 같은 지갑 작업을 수행할 수 있습니다.
-
----
-
-## 참고 자료
-
-- [ZIP-32: Shielded Hierarchical Deterministic Wallets](https://zips.z.cash/zip-0032)  
-- [Zcash Protocol Specification (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Shielded-by-default wallets overview](https://zechub.wiki)
-
----
-
-**원본 트레드: ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*이 페이지는 원래의 Zero to Zero Knowledge 트레드를 기반으로 ZecHub 위키에 맞게 정리되었습니다.*
+- [ZIP 32: 거래정보 보호 계층적 결정론적 지갑](https://zips.z.cash/zip-0032)
+- [Zcash 프로토콜 사양](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: 결정론적 키 생성을 위한 니모닉 코드](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [자금 복구하기](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): 전체 시리즈

@@ -2,7 +2,7 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Aṣọ ìbòjú RPi5 Zebra pẹ̀lú Zingo
+# Aṣọ ìbòjú RPi5 Zebra lightwalletd pẹ̀lú Zingo
 
 ## Ìdánilẹ́kọ̀ọ́ fídíò
 
@@ -29,7 +29,9 @@ sudo apt install libclang-dev clang pkg-config openssl protobuf-compiler npm
 
 [Zebra GitHub](https://github.com/ZcashFoundation/zebra)
 
-* `time cargo install --git https://github.com/ZcashFoundation/zebra --tag v3.1.0 zebrad`
+* `time cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad`
+
+Lo Zebra 7.0.0 tàbí ẹ̀dà tuntun jù. NU7 ṣiṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù (block) 3,543,405, àwọn ẹ̀dà `zebrad` àtijọ́ kò lè tẹ̀lé chain kọjá ibi gíga yẹn ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). Zebra 7 nílò Rust 1.91 tàbí ẹ̀dà tuntun jù (`rustup update`).
 
 ## Ṣe atunto zebrad.toml
 
@@ -48,8 +50,8 @@ fi kun:
 * fi sori ẹrọ lọ
 
 ```bash
-wget https://go.dev/dl/go1.25.5.linux-arm64.tar.gz
-sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.25.5.linux-arm64.tar.gz go/
+wget https://go.dev/dl/go1.27.3.linux-arm64.tar.gz
+sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.27.3.linux-arm64.tar.gz go/
 export PATH=$PATH:/usr/local/go/bin
 ```
 

@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> Configurazione della privacy per freelance con Zcash
+# Configurare la privacy per freelance con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Principiante - 6 min
-</span>
+<span>Principiante - 6 min</span>
 
-## TL;DR
+Ricevi pagamenti in ZEC senza rendere pubblici i tuoi guadagni, l’elenco dei clienti o lo storico dei pagamenti. Su una blockchain trasparente, chiunque scopra il tuo indirizzo può vedere tutte e tre queste informazioni. Con i pagamenti schermati, solo tu e chi ti paga potete vedere i dettagli.
 
-- Ricevi pagamenti tramite indirizzi schermati
-- Separa le identità per cliente (se necessario)
-- Usa i memo per il tracciamento interno
-- Mantieni privato il tuo reddito
+Questa guida è per freelance, lavoratori a contratto e lavoratori da remoto che vengono pagati in criptovalute e vogliono mantenere private le proprie finanze.
 
+## Perché la privacy è importante quando fatturi in criptovalute
 
-<br/>
+Un indirizzo pubblico funziona come un registro aperto. Un cliente, un concorrente o uno sconosciuto può leggere quanto guadagni, quali clienti ti pagano e con quale frequenza. Questo indebolisce la tua posizione quando negozi le tariffe e collega la tua vita professionale allo storico del tuo wallet.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> A chi è rivolto?
+I pagamenti schermati in Zcash payments nascondono il mittente, il destinatario e l’importo, così ogni cliente vede solo il pagamento che ha effettuato.
 
-- Freelance e collaboratori
-- Lavoratori da remoto pagati in crypto
-- Professionisti attenti alla privacy
+## Cosa serve
 
-<br/>
+- Un wallet che supporti Zcash schermati e memo. Consulta [elenco dei portafogli](/wallets).
+- Una conoscenza di base degli indirizzi schermati e unificati. [Guida agli indirizzi](/using-zcash/unified-addresses) ne parla.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Il problema
+## Come ricevere pagamenti
 
-I freelance che usano crypto pubbliche espongono:
-- Il proprio reddito
-- I propri clienti
-- La propria storia finanziaria
+### Passaggio 1: Crea un indirizzo schermato per ricevere pagamenti
 
-Questo può portare a:
-- Perdita di potere negoziale
-- Rischi per la privacy
-- Visibilità indesiderata
-  
+Genera un indirizzo unificato che includa un ricevitore schermato. Se il tuo wallet può creare più indirizzi dallo stesso account, creane uno per ogni cliente.
 
-<br/>
+### Passaggio 2: Condividilo in privato
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Perché Zcash?
+Invia l’indirizzo al cliente nella fattura o con un messaggio diretto. Non pubblicarlo sul tuo portfolio, sui tuoi profili social o in una chat pubblica, perché verrebbe così associato al tuo nome.
 
-Zcash ti permette di:
-- Ricevere pagamenti in modo privato
-- Nascondere i tuoi guadagni
-- Proteggere i rapporti con i clienti
+### Passaggio 3: Concordate l’importo
 
-<br/>
+Il prezzo di ZEC varia, quindi concordate l’importo prima di emettere la fattura. Stabilite un prezzo nella valuta che usi normalmente, indica in fattura l’importo in ZEC corrispondente alla data di emissione e specifica il tasso di cambio utilizzato.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Cosa ti serve
+### Passaggio 4: Tieni traccia dei pagamenti con i memo
 
-- Un portafoglio di Zcash con supporto ai memo
-- Una conoscenza di base degli indirizzi schermati
+Chiedi al cliente di inserire il numero della fattura nel memo. Il memo è cifrato, quindi solo tu e il cliente potete leggerlo. I memo sono facoltativi per il mittente, quindi abbina i pagamenti anche in base all’indirizzo del cliente e all’importo.
 
+### Passaggio 5: Tieni separati i clienti
 
-<br/>
+Usa un indirizzo diverso per ogni cliente. Se alcuni clienti non devono essere collegati tra loro, assegna loro wallet separati. In questo modo i clienti non sapranno gli uni degli altri e i tuoi registri resteranno ordinati.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guida passo passo
+### Passaggio 6: Tieni i registri
 
-### Passo 1: crea un indirizzo per i pagamenti
+In genere, i pagamenti che ricevi sono reddito e potresti dover pagare le tasse nel tuo Paese. Registra la data di ciascun pagamento, l’importo in ZEC e il suo valore in quel momento. Una chiave di visualizzazione offre al tuo commercialista accesso in sola lettura ai pagamenti in entrata e non consente di spendere i tuoi fondi. Consulta [Tenere registri con ZEC schermati](/zcash-use-cases/keeping-records-with-shielded-zec) per sapere come configurarla.
 
-Genera un indirizzo schermato (z).
+## Errori comuni da evitare
 
-Facoltativamente:
-- Usa indirizzi diversi per clienti diversi
+- **Ricevere su un indirizzo trasparente.** Gli importi e lo storico diventano pubblici.
+- **Usare un unico indirizzo per tutti i clienti.** Li collega tra loro e rende più difficile distinguere i pagamenti.
+- **Pubblicare il tuo indirizzo accanto al tuo nome.** Chiunque potrebbe così collegarti a quell’indirizzo.
+- **Omettere il riferimento alla fattura.** Senza di esso, è difficile abbinare i pagamenti al lavoro svolto.
+- **Dimenticare di tenere i registri.** Privato non significa non tracciato: devi comunque tenere una contabilità precisa.
 
-
-### Passo 2: condividi l'indirizzo con il cliente
-
-Invia il tuo indirizzo-z direttamente al tuo cliente.
-
-Evita di:
-- Pubblicarlo pubblicamente se non necessario
-
-### Passo 3: usa i memo per il tracciamento
-
-Quando ricevi pagamenti:
-- Chiedi ai clienti di includere un memo (ad esempio l'ID fattura)
-
-Questo ti aiuta a:
-- Tracciare i pagamenti senza esporre dati pubblicamente
-
-
-### Passo 4: mantieni la separazione delle identità
-
-Se necessario:
-- Usa portafogli o indirizzi separati per ogni cliente
-- Evita di collegare tra loro le identità
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errori comuni da evitare
-
-- Usare indirizzi trasparenti per i pagamenti  
-- Riutilizzare lo stesso indirizzo per tutti i clienti  
-- Collegare pubblicamente il portafoglio all'identità  
-- Non tracciare i pagamenti (creando confusione)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Risultato
-
-Puoi:
-- Ricevere pagamenti in modo privato
-- Proteggere i dati sul tuo reddito
-- Mantenere flessibilità professionale
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Correlati
+## Contenuti correlati
 
 - [Portafogli](/wallets)
+- [Tenere registri con ZEC schermati](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [Chi può vedere il tuo pagamento in Zcash](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Progresso
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progresso
+**Passaggio 3 di 8**
 
-**Passo 3 di 6**
+Ora sai come ricevere reddito in privato.
 
-Ora capisci come ricevere reddito in modo privato.
+## Passaggio successivo
 
-<br/>
-
-## Passo successivo
-
-- [Accettare pagamenti come commerciante](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
+- [Accetta pagamenti come commerciante](/zcash-use-cases/accept-payments-as-a-merchant)

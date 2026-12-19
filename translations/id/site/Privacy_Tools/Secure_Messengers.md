@@ -1,56 +1,58 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
-# Pesan Terenkripsi Aman
+# Aplikasi Pesan Aman
 
-## Enkripsi end-to-end
+Aplikasi pesan aman menjaga agar isi percakapan hanya dapat dibaca oleh orang-orang yang terlibat di dalamnya. Halaman ini menjelaskan manfaat enkripsi end-to-end (E2EE), batas perlindungannya, serta empat cara berkirim pesan secara privat, termasuk mengirim pesan terenkripsi menggunakan Zcash sendiri.
 
-Dalam kaitannya dengan pengirim pesan yang aman, enkripsi end-to-end hadir sebagai metode keamanan yang menjaga percakapan tetap aman. Saat pesan berpindah dari satu perangkat ke perangkat lain, tidak ada seorang pun, termasuk aplikasi komunikasi tempat kamu mengirim pesan tersebut, dan pihak ketiga yang akan dapat membaca pesan yang memenuhi syarat. Selain itu, banyak penyedia layanan pesan yang inovatif dan terkemuka seperti Facebook, Whatsapp, dan Zoom sudah memanfaatkan teknologi enkripsi end-to-end.
+## Fungsi enkripsi end-to-end
 
-## Alasan mengapa E2EE diperlukan?
+Dengan E2EE, pesan dienkripsi di perangkat pengirim dan hanya dapat didekripsi di perangkat penerima. Penyedia aplikasi dan siapa pun yang memantau jaringan dapat meneruskan pesan, tetapi tidak dapat membacanya.
 
-Untuk manfaat yang lebih besar, teknologi enkripsi end-to-end memainkan peran penting dalam situasi di mana keamanan data sangat diperlukan, termasuk namun tidak terbatas pada industri keuangan, komunikasi, dan layanan kesehatan. Hal ini memungkinkan organisasi untuk mematuhi privasi data, regulasi keamanan, serta hukum secara mulus.
+- **Privasi.** Hanya penerima yang dituju yang dapat membaca isinya, bahkan perusahaan yang menjalankan layanan pun tidak bisa.
+- **Keamanan.** Data yang disadap tetap tidak dapat dibaca selama dikirim maupun saat berada di server penyedia, kecuali jika seseorang memiliki kuncinya.
+- **Kendali.** Kamu menentukan siapa yang menyimpan pesan, file, dan kuncimu.
 
-**Privasi Data**: Dengan enkripsi end-to-end, dikatakan bahwa hanya penerima pesan atau data yang dituju yang dapat mengakses dan mendekripsinya. Artinya, bahkan penyedia layanan pesan, seperti Facebook dan WhatsApp, tidak dapat membaca kontennya. Tingkat privasi data yang mendalam ini penting bagi pengguna dan organisasi yang tidak ingin informasi sensitif terungkap; hal ini bisa berupa transaksi keuangan, komunikasi bisnis, atau chat pribadi agar tetap aman dari akses yang tidak sah.
+> **Pahami batasannya.** E2EE melindungi isi pesan, bukan semua hal di sekitarnya. Penyedia mungkin tetap dapat melihat siapa berkomunikasi dengan siapa, kapan, dan dari mana, bergantung pada aplikasinya. E2EE juga tidak melindungi ponsel yang sudah disusupi atau pesan yang tersimpan dalam cadangan yang tidak terlindungi. Pilih aplikasi berdasarkan hal yang disembunyikannya, bukan hanya karena disebut "terenkripsi".
 
-**Keamanan Data**: Tingkat teknologi yang kuat ini memungkinkan pengamanan data dari potensi pelanggaran bahkan saat data tersebut masih dalam transit atau saat tersimpan.
-Saat data melewati server atau internet, data tersebut terpapar pada banyak faktor yang membuatnya rentan terhadap penyadapan oleh akses tidak sah, seperti hacker. Dengan teknologi enkripsi end-to-end, data yang dikirimkan dapat disadap tetapi tetap tidak dapat dibaca selama pengirim atau penerima tidak memegang kunci enkripsi. Hal ini berpotensi mengurangi tingkat pelanggaran data sekaligus memastikan bahwa komunikasi individu dan organisasi tetap aman.
+## Perbandingan opsi
 
-**Kepercayaan dan Kontrol Pengguna**: Dengan enkripsi end-to-end, individu dan organisasi diberdayakan untuk berkomunikasi secara bebas karena mereka tahu bahwa pesan, file, dan informasi sensitif lainnya tetap aman dari akses yang tidak sah. Demikian pula, teknologi ini membantu melindungi individu dan organisasi terhadap jangkauan dan pengawasan pemerintah.
+| Opsi | Perlu akun | Kegunaan | Hal yang perlu diketahui |
+| --- | --- | --- | --- |
+| Zcash memo terenkripsi | Dompet Zcash | Catatan privat singkat yang dikirim bersama pembayaran terlindungi | 512 byte per transaksi, biaya kecil, pengiriman membutuhkan setidaknya satu blok |
+| Signal | Nomor telepon untuk mendaftar | Obrolan dan panggilan privat sehari-hari | Gratis; nama pengguna memungkinkanmu menghindari berbagi nomor dengan kontak |
+| Bison Relay | Tidak ada | Berkirim pesan tanpa akun, dengan metadata minimal | Setiap pesan yang dikirim dibayar melalui Decred Lightning Network |
+| Session | Tidak ada (tanpa nomor telepon atau email) | Obrolan dengan metadata minimal dan perutean onion | Kendala pendanaan pada 2026; lihat catatan di bawah |
 
-### Beberapa Pesan Instan Aman yang Populer
+## Memo terenkripsi Zcash
 
-**Memo Terenkripsi Zcash**
-
-Dompet Zcash yang mendukung memo terlindungi memungkinkan pengguna melampirkan pesan terenkripsi pada pembayaran terlindungi. Setiap output terlindungi memiliki field memo 512 byte sendiri. Ini bukan jatah tunggal 512 byte untuk seluruh transaksi. Lihat [Memo](/using-zcash/memos) untuk format teks dan dukungan dompet. Biaya transaksi dibayar dalam ZEC, dan [ZIP 317](https://zips.z.cash/zip-0317) menetapkan biaya konvensional yang bergantung pada kompleksitas transaksi. Biaya dalam dolar AS juga berubah mengikuti nilai tukar ZEC, jadi biaya di bawah 1 sen AS tidak dijamin. Periksa perkiraan biaya di dompet sebelum mengirim. Pengiriman pesan bergantung pada propagasi transaksi, kebijakan konfirmasi, dan sinkronisasi dompet penerima. Ini bukan chat instan.
-
-Coba sendiri: https://z.cash/wallets
+Dompet desktop dan seluler Zcash dapat mengirim pesan terenkripsi bersama transaksi terlindungi. Memo dapat berukuran hingga 512 byte, dan biayanya kurang dari satu sen AS. Karena cara transaksi terlindungi terdeteksi dan frekuensi pembuatan blok, pesan dapat memerlukan waktu satu menit atau lebih untuk tiba.
 
 ![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-**Aplikasi Signal**
+Dapatkan dompet di [z.cash/wallets](https://z.cash/wallets).
+
+## Signal
+
+Signal adalah aplikasi pesan gratis yang mudah digunakan dan dilengkapi enkripsi end-to-end. Kamu tidak perlu pengalaman sebelumnya untuk menggunakannya, dan ini pilihan standar yang baik bagi kebanyakan orang yang menginginkan obrolan dan panggilan privat.
 
 ![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Signal private messenger adalah aplikasi pesan aman dengan privasi data pada tingkat tertinggi. Aplikasi Signal private messenger gratis dan mudah digunakan, pengguna tidak memerlukan pengalaman sebelumnya. Aplikasi Signal memiliki teknologi end-to-end encryption yang memastikan komunikasi kamu sepenuhnya pribadi. Siapa pun yang ingin mengirim pesan pribadi secara aman harus mempertimbangkan untuk menggunakan aplikasi Signal private messenger karena hal ini akan mengurangi kerentanan keamanan siber serta jejak data kamu secara eksponensial.
+[Unduh Signal](https://signal.org/download/)
 
-Coba sendiri: [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+Bison Relay diluncurkan pada 2022 dan tidak memerlukan akun. Setiap pesan yang dikirim dan diterima dibayar secara terpisah melalui Decred Lightning Network. Tujuannya adalah menghapus akun, meminimalkan metadata, dan mempersulit penerapan sensor.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-Aplikasi Bison Relay memulai debutnya pada tahun 2022. Bison Relay tidak bergantung pada kepemilikan akun oleh pengguna - Benar-benar luar biasa! Di sini, setiap pesan yang dikirim dan diterima dibayar secara individual melalui Decred Lightning Network. Tujuan utama dari aplikasi ini adalah untuk sepenuhnya menghilangkan kebutuhan akan akun sekaligus meminimalkan metadata. Di sisi lain, Bison Relay menghentikan cara sensor biasanya diterapkan.
+[Unduh Bison Relay](https://bisonrelay.org/download)
 
-Coba sendiri: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**Aplikasi Session**
+Session adalah aplikasi pesan terenkripsi end-to-end yang dirancang untuk meminimalkan metadata sensitif. Kamu membuat akun tanpa nomor telepon atau alamat email, dan pesan dikirim melalui jaringan dengan perutean onion, sehingga tidak ada server pusat yang melihat alamat IP-mu bersama pesanmu.
 
 ![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Jika kamu belum tahu apa itu aplikasi Session, jangan khawatir! Berikut adalah sekilas gambaran, Session adalah salah satu messenger end-to-end encrypted yang sedang bersaing. Aplikasi ini dibuat untuk meminimalkan metadata sensitif. Aplikasi Session dirancang bagi individu yang menginginkan privasi mutlak, dan kebebasan dari segala bentuk pengawasan. Di aplikasi Session, pengguna dapat membuat akun tanpa nomor telepon atau alamat email yang berarti akun tersebut sepenuhnya anonim. Pengguna dapat mengirim pesan dengan aman melalui jaringan mereka tanpa jejak apa pun sehingga, tidak ada yang bisa bocor.
+> **Status.** Pada April 2026, Session Technology Foundation menyatakan bahwa staf berbayarnya telah berhenti bekerja dan donasi hanya cukup untuk menanggung layanan penting hingga 8 Juli 2026, sehingga para sukarelawan harus memelihara aplikasi tersebut ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). Pada Oktober 2026, organisasi itu menerbitkan spesifikasi Protocol v2, yang menambahkan forward secrecy dan enkripsi pascakuantum, tetapi v2 belum sepenuhnya dirilis ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Periksa status proyek terkini sebelum mengandalkannya.
 
-Coba sendiri: [https://getsession.org](https://getsession.org)
-
-## Ringkasan
-
-Enkripsi end-to-end sangat penting karena mendorong perlindungan privasi yang kuat, memperkuat keamanan data hingga ke intinya, dan memungkinkan pengguna untuk memegang kendali penuh atas informasi mereka sendiri saat berpindah melalui jaringan dan perangkat, sehingga menjawab kekhawatiran kritis di era digital.
+[Dapatkan Session](https://getsession.org)

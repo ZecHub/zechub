@@ -1,109 +1,66 @@
 # Zero to Zero Knowledge: CryptoNote Protokolü
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Bugün ilginç bir konu var!  
-**CryptoNote** protokolü güçlü zincir üstü gizlilik sağlar. Bugün tüm temel özelliklerini ve çeşitli önemli gizlilik projeleri tarafından nasıl uygulandığını öğreniyoruz.
+CryptoNote, özel dijital nakit için tasarlanmış bir protokoldür. Ödemeyi kimin gönderdiğini, kimin aldığını ve sonraki sürümlerde gönderilen miktarı gizler. Monero ve gizlilik odaklı diğer birçok kripto paranın temelindeki tasarımdır ve gizliliği Zcash'den farklı bir yolla sağlar. Bu sayfada başlıca fikirler ve bunların nasıl karşılaştırıldığı ele alınmaktadır.
 
-![CryptoNote intro](/content-images/FrXr5P8WIAAvx36-88db0c8250.webp)
+## Arka plan
 
----
+CryptoNote teknik dokümanı, 2013'te “Nicolas van Saberhagen” takma adıyla yayımlandı. Bytecoin, bu protokolü kullanan ilk kripto para birimiydi. Monero (XMR), protokolü temel alan en bilinen projedir; Aeon ve başka projeler de protokolü kullandı.
 
-## Arka Plan
+## CryptoNote ne sağlar
 
-Orijinal CryptoNote whitepaper’ı **"Nicolas van Saberhagen"** takma adıyla yayımlandı.  
+| Özellik | İşlevi |
+|---|---|
+| İzlenemeyen, ilişkilendirilemeyen işlemler | Halka imzaları (ring signatures) göndereni gizler; tek kullanımlık gizli adresler (stealth addresses) alıcıyı gizler |
+| Eşitlikçi iş kanıtı (proof of work) | CPU'ların ve GPU'ların ASIC'lerle rekabet edebilmesini amaçlayan, belleğe yoğun (memory-hard) madencilik algoritması |
+| Dinamik emisyon | Blok ödülü, kademeli olarak yarılanmak yerine düzenli biçimde azalır |
 
-Protokolü uygulayan ilk kripto para **Bytecoin** oldu. Günümüzde bunu kullanan en bilinen proje **Monero (XMR)**’dur. Ayrıca TurtleCoin, Aeon ve daha pek çoğunda da kullanılmıştır.
+## Göndereni gizleme: Halka imzaları
 
----
+Bir halka imzası, bir işlemin bir anahtar grubundaki üyelerden biri tarafından imzalandığını kanıtlar ancak hangisi olduğunu açıklamaz. Harcama yaptığınızda gerçek çıktınız, blokzincirden alınan birkaç şaşırtma çıktısıyla karıştırılır. Gözlemci halkanın tamamını görür ancak hangi üyenin gerçek olduğunu anlayamaz.
 
-## CryptoNote’un Temel Özellikleri
+İki ayrıntı önemlidir:
 
-CryptoNote Protokolü üç ana özellik sunar:
+- **Anahtar görüntüleri.** Harcanan her çıktı, benzersiz bir anahtar görüntüsü üretir. Ağ, aynı anahtar görüntüsünün yeniden kullanılmasını reddederek harcama yapanı belirlemeden çift harcamayı önler.
+- **Halka boyutu.** Şaşırtma çıktılarının sayısı bir protokol parametresidir. Daha büyük bir halka, olası gönderenler kümesini genişletir ancak her işlemi büyütür. Monero, gerçek çıktı ve 15 şaşırtma çıktısından oluşan, 16 üyeli sabit bir halka kullanır.
 
-1. İşlemlerin **İzlenemezliği ve Bağlantılanamazlığı**
-2. **Eşitlikçi İş Kanıtı** (ASIC’e dayanıklı) 
-3. **Dinamik emisyon**
+## Miktarı gizleme: Ring CT
 
----
+Özgün protokol göndereni gizliyor, ancak miktarları açık bırakıyordu; bu nedenle şaşırtma çıktılarının aynı miktara sahip olması gerekiyordu. Gizli İşlemler (Ring CT) bu açığı kapattı:
 
-## 1. İzlenemezlik - Ring Signatures
+- Miktarların yerini **Pedersen kriptografik taahhütleri (commitments)** alır. Kriptografik taahhüt, değeri gizler ancak toplanıp karşılaştırılabilir; böylece ağ, girdilerin çıktılara eşit olduğunu doğrulayabilir.
+- Bir **aralık kanıtı (range proof)**, kriptografik taahhüt altına alınan her miktarın geçerli bir aralıkta olduğunu gösterir; böylece hiç kimse negatif bir sayıyı kriptografik taahhüt altına alarak değer oluşturamaz. Monero, bunun için Bulletproofs+ aralık kanıtlarını kullanır.
+- **Gizli adresler**, alıcıya her ödeme için yeni ve tek kullanımlık bir adres sağlar; böylece çıktılar herkese açık bir adresle ilişkilendirilemez.
 
-İzlenemezlik esas olarak **Ring Signatures** kullanılarak sağlanır.
+## Eşitlikçi iş kanıtı
 
-Bir işlem gönderirken, gerçek açık anahtarınız birkaç sahte anahtarla ("ring") karıştırılır - bunların hepsi aynı miktarda coin içerir. Bu da coin’leri gerçekte kimin gönderdiğini belirlemeyi son derece zorlaştırır.
+CryptoNote'ın özgün madencilik algoritması CryptoNight, belleğe yoğun çalışan bir algoritmadır: Büyük bir karalama alanını sözde rastgele verilerle doldurur, bu alanda birçok okuma ve yazma işlemi gerçekleştirir ve sonucu özetler. Amaç, özelleşmiş ASIC donanımının avantajını azaltmaktı. Uygulamada, CryptoNight için ASIC'ler ortaya çıktı ve Monero daha sonra farklı bir algoritmaya, RandomX'e (2019) geçti.
 
-**Ring boyutu**, anonimlik kümesini önemli ölçüde etkiler. Daha büyük ring’ler daha iyi gizlilik sağlar.
+## Dinamik emisyon
 
-![Ring Signatures explanation](/content-images/FrXteGHXgAANE0F-f11593a0d9.webp)
+Bitcoin, blok ödülünü sabit aralıklarla yarıya indirir. CryptoNote ise ödülü düzenli biçimde azaltır; böylece kademeler yerine sürekli bir emisyon eğrisi oluşur. Monero daha sonra, madencilere sürekli ödeme yapılmasını sağlamak için süresiz olarak devam eden, blok başına küçük ve sabit bir ödül olan **kuyruk emisyonunu (tail emission)** ekledi. Zcash farklı bir takvimi izler: 21 milyon ZEC ile sınırlandırılmış sabit bir arz ve yarılanmalar.
 
-**Zcash ile karşılaştırma**:  
-Zcash’in anonimlik kümesi, belirli bir shielded pool içinde *şimdiye kadar* yapılmış tüm işlemlerin toplamıdır (tipik CryptoNote ring boyutlarından çok daha büyüktür).
+## Monero nereye gidiyor: FCMP++
 
----
+Halka imzalarının bilinen bir sınırı vardır: Gizleme kümesi yalnızca halkadan ibarettir ve şaşırtma çıktılarının nasıl seçildiğine bağlıdır. Monero yol haritasında, üzerinde çalışılan bir özellik olarak **FCMP++** (Tam Zincir Üyelik Kanıtları) yer alır. Bu özellik, halka imzalarının yerini, harcanan bir çıktının Zincir üzerindeki tüm çıktılardan biri olduğunu kanıtlayan bir sıfır bilgi kanıtına (zero-knowledge proof) bırakır. Böylece Monero'ın tasarımı, Zcash'in zaten kullandığı korumalı havuz modeline (shielded-pool model) yaklaşır. Durumunu öğrenmek için [Monero yol haritasını](https://www.getmonero.org/resources/roadmap/) takip edin; test ağları mevcut olsa da bu özellik ana ağda etkinleştirilene kadar yukarıda açıklanan protokolün bir parçası değildir.
 
-## Ring CT (Gizli İşlemler)
+## Zcash ile karşılaştırması
 
-**Ring CT** modeli, CryptoNote tabanlı coin’lerde gizliliği büyük ölçüde geliştirdi.
+| | CryptoNote (Monero) | Zcash korumalı havuzları |
+|---|---|---|
+| Gönderen gizliliği | Bir şaşırtma çıktıları kümesi üzerinde halka imzası | Sıfır bilgi kanıtı; şaşırtma çıktısı yok |
+| Gizleme kümesinin boyutu | Her işlem için seçilen sabit boyutlu bir halka (16) | Korumalı havuzdaki her note |
+| Miktarlar | Pedersen kriptografik taahhütleri ve aralık kanıtlarıyla gizlenir | Korumalı note içinde gizlenir |
+| Kriptografik temel | Halka imzaları, kriptografik taahhütler | zk-SNARKs (Orchard, güvene dayalı kurulum olmadan Halo 2'yi kullanır) |
+| Gizlilik | Her işlemde varsayılan olarak vardır | İsteğe bağlıdır: Hem şeffaf hem de korumalı işlemler mevcuttur |
 
-Yalnızca göndericiyi gizlemek yerine, Ring CT ayrıca gönderici ile alıcı arasındaki **işlem miktarlarını da gizler**.
+Temel fark, gizleme kümesidir. Halka tabanlı bir tasarımda gizlilik, şaşırtma çıktılarının nasıl seçildiğine ve halkanın ne kadar büyük olduğuna bağlıdır. Sıfır bilgi tabanlı bir tasarımda, korumalı bir harcama havuzdaki tüm note'lar arasında ayırt edilemez. Diğer taraftaki ödünleşimler, zk-SNARKs'ın daha yeni ve karmaşık bir kriptografik yığın olması ve Zcash kullanıcılarının korumalı adresleri kullanmayı seçmesinin gerekmesidir.
 
-![Ring CT diagram](/content-images/FrXuivgWYAAze7B-260071c1b3.webp)
+## Ek okumalar
 
-Şunları kullanır:
-- Eliptik Eğri Kriptografisi
-- Pedersen Taahhütleri
-- Homomorfik Şifreleme
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): Serinin tamamı
+- [Korumalı havuzlar](/using-zcash/shielded-pools): Zcash havuzlarının nasıl çalıştığı
+- [Monero teknik özellikleri](https://docs.getmonero.org/technical-specs/): Bu karşılaştırmanın Monero tarafı
 
-**Kanıtlar**, gerçek değerleri **açığa çıkarmadan**, miktarın 0’dan büyük olduğunu ve geçerli aralıklarda bulunduğunu göstermek için kullanılır.
-
-**Stealth Addresses** de alıcı için tek kullanımlık adresler ekler.
-
-![Stealth Addresses + Proofs](/content-images/FrXut5aWAAMhuRb-f3ce8ea3fd.webp)
-
----
-
-## 2. Eşitlikçi İş Kanıtı (ePoW)
-
-CryptoNote, ASIC’lere dayanıklı olarak daha adil bir madencilik sistemi oluşturmayı amaçlar.
-
-**CryptoNight** algoritmasını kullanır (bellek yoğun bir fonksiyon). Bitcoin’in SHA256’sından farklı olarak CryptoNight, CPU, GPU ve ASIC madencileri arasındaki farkı azaltmak üzere tasarlanmıştır.
-
-**CryptoNight adımları:**
-1. Büyük bir bellek alanını (scratchpad) sözde rastgele verilerle başlatmak
-2. Scratchpad üzerinde çok sayıda okuma/yazma işlemi gerçekleştirmek
-3. Nihai değeri üretmek için tüm scratchpad’i hash’lemek
-
-![CryptoNight mining](/content-images/FrXvNs3XsAA37LG-5779657f5c.webp)
-
-(Not: Monero o zamandan beri CryptoNight’tan uzaklaşarak başka algoritmalara geçti.)
-
----
-
-## 3. Dinamik Emisyon
-
-Ani yarılanma olayları (Bitcoin’de olduğu gibi) yerine, CryptoNote **kademeli olarak azalan bir blok ödülü** kullanır.
-
-Bu, zaman içinde çok daha pürüzsüz bir emisyon eğrisi oluşturur.
-
-![Dynamic emission curve](/content-images/FrXv8wpXoAEjUxW-e2bbaebced.webp)
-
-**Zcash Bağlantısı**:  
-Zcash geliştiricileri, gelecekte muhtemelen bir "Zcash Posterity Fund" aracılığıyla daha pürüzsüz bir emisyon eğrisi uygulamayı tartıştılar.
-
----
-
-## Sonuç
-
-CryptoNote, zincir üstü gizlilik için güçlü ve sahada kendini kanıtlamış bir yaklaşım olduğunu göstermiştir. Yeniliklerinin birçoğu daha geniş gizlilik coin ekosistemini etkilemiştir.
-
-Bazı araştırmacılar, CryptoNote özelliklerinin sonunda güven gerektirmeyen sıfır bilgi shielded pool’larla birleştirilebileceğine inanıyor.
-
----
-
-**ZecHub (@ZecHub) tarafından hazırlanan orijinal flood**  
-https://x.com/ZecHub/status/1636473585781948416
-
----
-
-*Bu sayfa, ZecHub wiki için orijinal Zero to Zero Knowledge flood’undan derlenmiştir.*
+*X'te ZecHub tarafından paylaşılan Zero to Zero Knowledge ileti dizisi temel alınmıştır: https://x.com/ZecHub/status/1636473585781948416*

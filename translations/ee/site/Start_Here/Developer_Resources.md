@@ -90,6 +90,8 @@ Ne wòle blockchainwo ƒe nya gbogblɔ me yeye la, [Mastering Bitcoin](https://g
 
 [Arti](https://docs.rs/arti/latest/arti/) nye Rust ƒe Tor ƒe wɔwɔnu, si zcash_client_backend tsɔna tsɔa gakotoku ƒe trafik ɖe mɔ dzi. [Tailscale](https://github.com/tailscale/tailscale) va doa le ɣaɣla dzesi ŋɔŋlɔ si wò ŋutɔ nɔa dzi ƒe kadodo me. [warp2](https://github.com/hhanh00/warp2) nye Hanh ƒe sync kaba ƒe wɔwɔnu, gake wometrɔe tso 2023 o.
 
+Ne wò wɔ nusiwo kple AI code-ŋlɔla ƒe amedɔla, [ZcashAmedɔla ƒe Dɔwɔ Nunya](/guides/zcash-agent-skills) wɔ nuɖoɖo na Zcash Labs' zcash-skills: didiwo tso stack si le fifia (Zakura, Ironwood, nyatakaka si hiã ƒe mɔ [light clients], zcash.js) ŋuti, si amedɔla la xlẽ hafi wòaŋlɔ code. Kpɔ woƒe ɖeɖeƒe siwo woɖo kple mɔ̃ ƒe sewo trɔtrɔ ƒe axaawo.
+
 ## Hadɔ kple nudzɔdzɔwo
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) nye afi si womƒoa nu tso protocol kple gakotoku ƒe mɔ̃ ƒe ɖoɖoŋlɔla dɔ ŋu, eye [Zcash Community Forum](https://forum.zcashcommunity.com/) naa ɖoɖo didiwo kple kpekpeɖeŋu ƒe nyatiwo.

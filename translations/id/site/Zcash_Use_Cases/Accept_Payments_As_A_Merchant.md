@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Terima Pembayaran sebagai Merchant dengan Zcash
+# Terima Pembayaran sebagai Pedagang dengan Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Pemula - 5 mnt
-</span >
+<span>Pemula - 5 menit</span>
 
-## Ringkasan Singkat
+Terima ZEC di tokomu tanpa memublikasikan pendapatan, pembelian pelanggan, atau riwayat pesananmu. Di blockchain transparan, siapa pun dapat membaca ketiganya. Zcash payment terlindungi tidak menunjukkan siapa yang membayar, siapa yang menerima, atau berapa jumlahnya, sehingga pembukuanmu tetap menjadi urusanmu sendiri.
 
-- Terima pembayaran menggunakan alamat terlindungi
-- Hindari mengekspos data transaksi pelanggan
-- Gunakan memo atau sistem off-chain untuk pelacakan pesanan
-- Jaga privasi pendapatan bisnis kamu
+Panduan ini ditujukan bagi toko online, penyedia layanan, dan usaha kecil yang ingin menerima kripto tanpa membeberkan urusan bisnis mereka kepada publik.
 
-<br/>
+## Mengapa pembayaran terlindungi cocok untuk pedagang
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ini untuk siapa?
+Blockchain publik menjadikan setiap penjualan sebagai informasi publik. Siapa pun yang mengetahui alamat pembayaranmu dapat melacak pendapatan, hari tersibuk, dan pelanggan tetapmu, serta menghubungkan pembelian pelanggan dengan riwayat dompet mereka yang lain.
 
-- Merchant online
-- Penyedia layanan
-- Bisnis kecil
-- Toko yang ramah crypto
+Zcash payments terlindungi mengenkripsi pengirim, penerima, dan jumlah transaksi. Pelanggan dapat menjaga kerahasiaan pembelian mereka, dan pesaing tidak dapat membaca pendapatanmu dari blockchain.
 
-<br/>
+## Yang Kamu Butuhkan
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Masalahnya
+- Dompet yang mendukung Zcash terlindungi dan alamat terpadu. Lihat [direktori dompet](/wallets).
+- Cara untuk menampilkan detail pembayaran: proses manual untuk beberapa pesanan, atau pemroses pembayaran untuk toko yang ramai.
+- Cara sederhana untuk mencocokkan setiap pembayaran dengan pesanan.
 
-Pembayaran kripto tradisional mengekspos:
-- Perilaku pembelian pelanggan
-- Pendapatan merchant
-- Riwayat transaksi
+## Cara menerima pembayaran
 
-Hal ini menyebabkan:
-- Hilangnya privasi pelanggan
-- Kebocoran intelijen kompetitif
-- Transparansi keuangan yang mungkin tidak kamu inginkan
+### Langkah 1: Pilih alur pembayaran
 
-<br/>
+Untuk beberapa pesanan per minggu, dompet saja sudah cukup. Untuk toko online, gunakan pemroses yang membuat invoice dan memeriksa pembayaran untukmu. Plugin [BTCPay Server Zcash](/guides/btcpayserver-zcash-plugin) dan [pemroses pembayaran](/payment-processors) yang tercantum di wiki sama-sama mendukung pembayaran terlindungi.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Mengapa Zcash?
+### Langkah 2: Buat alamat penerima terlindungi
 
-Zcash memungkinkan:
-- Pembayaran pelanggan yang privat
-- Pelacakan pendapatan yang rahasia
-- Perlindungan aktivitas bisnis
+Buat alamat terpadu yang mencakup penerima terlindungi, lalu pisahkan dari alamat transparan. Jika dompetmu dapat membuat alamat baru untuk setiap pesanan, gunakan fitur itu. Dengan begitu, setiap pesanan memiliki alamat sendiri, dan kamu dapat membedakan pembayaran tanpa alat tambahan.
 
+### Langkah 3: Tampilkan petunjuk pembayaran yang jelas
 
-<br/>
+Untuk setiap pesanan, berikan kepada pelanggan:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Apa yang Kamu Butuhkan
+- Alamatnya, dalam bentuk teks dan kode QR
+- Jumlah persisnya dalam ZEC, beserta keterangan tentang berapa lama harga yang dikutip berlaku
+- Referensi pesanan, jika kamu ingin mereka menambahkan memo
 
-- Dompet Zcash yang mendukung transaksi terlindungi
-- Alur pembayaran sederhana (manual atau terintegrasi)
-- Opsional: sistem pelacakan pesanan
+### Langkah 4: Cocokkan pembayaran dengan pesanan
 
+Gunakan salah satu metode berikut, berdasarkan tingkat keandalannya:
 
-<br/>
+- Alamat terpisah untuk setiap pesanan
+- Jumlah unik untuk setiap pesanan
+- Memo yang memuat ID pesanan, misalnya Pesanan #4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Panduan Langkah demi Langkah
+Pengirim tidak diwajibkan menambahkan memo, jadi jangan hanya mengandalkan memo.
 
-### Langkah 1: Siapkan Alamat Pembayaran
+### Langkah 5: Konfirmasi pembayaran
 
-- Buat alamat terlindungi (z)
-- Gunakan ini untuk menerima pembayaran
+Pantau dompet atau pemroses pembayaranmu untuk mengetahui pembayaran terlindungi yang masuk, lalu cocokkan dengan pesanannya. Zcash menghasilkan satu blok kira-kira setiap 75 detik. Tentukan berapa banyak konfirmasi yang kamu perlukan sebelum mengirim barang, dan minta lebih banyak konfirmasi untuk pesanan bernilai tinggi.
 
+### Langkah 6: Kelola pembukuan
 
-### Langkah 2: Menampilkan Instruksi Pembayaran
+Kamu tidak perlu membeberkan buku besar untuk mengelola akunmu. Viewing key memberikan akses hanya-baca kepada akuntan untuk melihat pembayaran masuk dan tidak dapat digunakan untuk membelanjakan danamu. [panduan pencatatan](/zcash-use-cases/keeping-records-with-shielded-zec) menjelaskan cara menyiapkannya.
 
-Untuk setiap transaksi:
-- Tampilkan z-address kamu
-- Berikan jumlah pembayaran
-- Secara opsional sertakan referensi memo
+## Kesalahan Umum yang Perlu Dihindari
 
-### Langkah 3: Lacak Pesanan
+- **Menerima pembayaran di alamat transparan.** Jumlah dan riwayat transaksi menjadi publik.
+- **Membagikan ID transaksi atau proof pembayaran kepada publik.** Proof yang dibagikan dapat mengaitkan pelanggan dengan pembayaran tertentu.
+- **Menghubungkan identitas pelanggan dengan data on-chain.** Simpan detail pesanan di sistemmu sendiri, bukan dalam unggahan publik.
+- **Hanya mengandalkan memo.** Pelanggan bisa lupa, jadi gunakan juga alamat atau jumlah khusus untuk setiap pesanan.
+- **Mengirim pendapatan terlindungi ke alamat transparan.** Jumlahnya akan terekspos saat dana dipindahkan.
 
-Gunakan:
-- Memo (misalnya, ID Pesanan)
-- Atau pelacakan off-chain (database, spreadsheet)
-
-
-Contoh:
-- Pesanan #4821
-
-
-### Langkah 4: Konfirmasi Pembayaran
-
-- Pantau transaksi terlindungi yang masuk
-- Cocokkan memo atau jumlah dengan pesanan
-
-
-### Langkah 5: Menjaga Higienitas Privasi
-
-- Hindari menggunakan kembali alamat secara publik jika memungkinkan
-- Jangan mengekspos riwayat transaksi
-- Pisahkan dompet untuk unit bisnis yang berbeda jika diperlukan
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kesalahan Umum yang Harus Dihindari
-
-- Menggunakan alamat transparan untuk pembayaran
-- Mempublikasikan proof transaksi secara publik
-- Menghubungkan identitas pelanggan dengan data blockchain
-- Tidak melacak pembayaran dengan benar
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Hasil
-
-Kamu dapat:
-- Menerima pembayaran secara privat
-- Melindungi pelanggan kamu
-- Menjaga kerahasiaan data bisnis kamu
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Terkait
-
+## Terkait
 
 - [Dompet](/wallets)
-- [Siapa yang dapat melihat pembayaran Zcash kamu](/start-here/who-can-see-your-zcash-payment)
+- [Pemroses pembayaran](/payment-processors)
+- [Siapa yang dapat melihat Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Progres
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progres
+**Langkah 4 dari 8**
 
-**Langkah 4 dari 6**
+Sekarang kamu dapat menjalankan alur pembayaran privat untuk bisnismu.
 
-Sekarang kamu dapat menjalankan alur pembayaran privat untuk bisnis.
+## Langkah Berikutnya
 
-<br/>
-
-## Langkah Selanjutnya
-
-- Menjalankan [ Treasury Komunitas Privat](/zcash-use-cases/private-community-treasury)
-<br/>
+- [Jalankan Treasury Privat Komunitas](/zcash-use-cases/private-community-treasury)

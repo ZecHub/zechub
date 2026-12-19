@@ -1,0 +1,3821 @@
+{
+  "locale": "yo",
+  "version": 2,
+  "meta": {
+    "language_name": "Yoruba",
+    "native_name": "Yorùbá",
+    "engine": "gt",
+    "script": "Latn",
+    "dir": "ltr",
+    "language_lead": [
+      "@Hardaeborla"
+    ],
+    "last_review": "2026-12-05"
+  },
+  "style": {
+    "register": {
+      "default": "informal",
+      "ui": "informal",
+      "text": {
+        "informal": "Use informal “o/rẹ” when addressing one reader in UI prompts and guides; “ẹ/yín” for a group or plural readers."
+      }
+    },
+    "english_in_brackets": "first-use",
+    "loanwords": "keep-english",
+    "loanwords_text": "Keep established technical terms (zk-SNARK, FROST, Blockchain, Smart Contract, cross-chain, Nullifier) in English. For transliterated loanwords use Yoruba spelling with tone marks (Nẹ́tíwọ́ọ̀kì, Púùlù, Búlọ́ọ̀kù); show the English term in brackets on first use only, e.g. Búlọ́ọ̀kù (block).",
+    "capitalise_kept_english_at_sentence_start": true,
+    "numerals": "western",
+    "decimal_separator": ".",
+    "quotes": "“…”",
+    "writing_rules": [
+      "Use Arabic numerals (0–9) for all technical metrics, dates, amounts and UI counters; use Yorùbá number words only in casual narrative prose.",
+      "Use a decimal point (0.5).",
+      "Use typographic double quotation marks (“…”); single quotes (‘…’) for nested quotes.",
+      "Use full stops for abbreviated Yorùbá words, but not for technical acronyms such as ZEC, ZKP and ZSA."
+    ]
+  },
+  "terms": {
+    "wallet": {
+      "target": "Àpò Owó",
+      "forms": [
+        "Àpò Owó"
+      ],
+      "context": "wallet = Àpò Owó; hardware wallet stays English by reviewer decision (deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Àpò Owó simply means purse in Yoruba Language which can also serve as wallet since it stores money.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-1"
+    },
+    "shielded": {
+      "target": "Tí a dáàbò bò",
+      "forms": [
+        "Tí a dáàbò bò"
+      ],
+      "context": "Base shielded = Tí a dáàbò bò; Shielded Assets (ZSAs) label wording per reviewer (deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Shielded\" in Yoruba Language is a bit related to the word \"protection\". We can also use other Yoruba words like  \"Tí a fi Ààbò Ìpamọ́ Bo\", Steward 12-05: reviewer confirmed option A (Tí a dáàbò bò) for all contexts.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-2"
+    },
+    "transaction": {
+      "target": "Ìṣípò Owó",
+      "forms": [
+        "Ìṣípò Owó"
+      ],
+      "context": "Base transaction = Ìṣípò Owó; Viewing Key Transaction Export wording per reviewer (deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The Yoruba word \"Ìdúnàádúrà\" means \"to transact\" or \"to bargain\" or to \"negotiate\" and this is mostly used at physical marketplace. Also, the word \"Money\" in Yoruba  means \"Owo\" in Yoruba Language and this  can also be translated to English words like like coins or cryptos in the context, as they are used for transaction. We can also have Yoruba words like  \"Ìfowóránṣẹ́\" which means \"sending money to someone\". Also we have \"Ìṣípò Owó\" (Fund Movement / Transfer): Emphasizes relocating or shifting capital from one address, pool, or network to another.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-3"
+    },
+    "privacy": {
+      "target": "Àṣírí",
+      "forms": [
+        "Àṣírí"
+      ],
+      "context": "privacy = Àṣírí as the general glossary term; page-name labels use Ìpamọ́ (reviewer-confirmed deliberate split, 12-05 conflicts sheet).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"privacy\" was gotten from \"private\" which is also similar to the word \"secrecy\" gotten from \"secret\", the word \"Àṣírí\" in Yoruba Language best describes this but  when it comes to the context of zcash, using words like \"Ààbò Àṣírí\" or \"Ìpamọ́ Àṣírí\" simply connotes high privacy which best defines the mission of zcash.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-5"
+    },
+    "pool": {
+      "target": "Púùlù",
+      "forms": [
+        "Púùlù"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The Yoruba word for pool is known as \"Odo\" usually used in context like swimming pool. The word Pool in blockchain technology does not refer to a swimming pool or a physical container Steward 12-05: reviewer chose loanword Púùlù in the conflicts sheet; applies everywhere.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-6"
+    },
+    "proof": {
+      "target": "proof",
+      "keep_english": true,
+      "forms": [
+        "proof",
+        "proofs",
+        "Proof",
+        "Proofs"
+      ],
+      "rejected": [
+        {
+          "text": "proof (ẹ̀rí ìṣirò)"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Proof is synonymous to evidence which  means \"Ẹ̀rí\" in Yoruba Language but in this context, the proposed word (\"ẹ̀rí ìṣirò\") literally means \"proof of calculation\" or \"mathematical evidence\". It's best we keep to the English word.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-10"
+    },
+    "node": {
+      "target": "nódù",
+      "forms": [
+        "nódù"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Node\" can be written as \"Nódù\" when it comes to Yoruba Language.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-9"
+    },
+    "transparent": {
+      "target": "Gbangba",
+      "forms": [
+        "Gbangba"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Gbangba\" means literally means outside or public. We can use words like \"Transparent Address\" as \"Àdírẹ́sì tí ó Hàn Gbangba\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-12"
+    },
+    "exchange": {
+      "target": "Ilé paṣípààrọ̀",
+      "forms": [
+        "Ilé paṣípààrọ̀"
+      ],
+      "context": "exchange/exchanges base = Pẹpẹ Pàṣípààrọ̀; compound page labels use their own reviewer-approved wording (deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"exchange\" in Yoruba is called \"pàṣípààrọ̀\" which is also similar  to the word \"swapping\" which means \"pípààrọ̀\" in Yoruba Language. But as regards to this context, we are considering a \"business\" or \"company\" which is called \"Ilé-iṣẹ́\" in Yoruba Language while the word \"Crypto\" can be called by its loanword in Yoruba Language as \"Kírípítò\", combining all these together gives \"Ilé-iṣẹ́ paṣípààrọ̀ Owó Kírípítò\" but for a more shorter and convinient form we can also use \"Ilé paṣípààrọ̀\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-16"
+    },
+    "memo": {
+      "target": "Ọ̀rọ̀ Ìfiránṣẹ́",
+      "forms": [
+        "Ọ̀rọ̀ Ìfiránṣẹ́"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Memo\" according to this context is more like a \"secret message\". In Yoruba Language, the word \"Ọ̀rọ̀\" can be used as \"message/text/speech\" while \"Ìfiránṣẹ́\" is more like \"sending message\" combing this together gives \"Ọ̀rọ̀ Ìfiránṣẹ́\". Also we can decide to add the word \"Àṣírí\" which  means \"secret/private\", combining these words together gives  \"Ọ̀rọ̀ Ìfiránṣẹ́ Àṣírí\" which means \"Secret/Private message\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-19"
+    },
+    "viewing-key": {
+      "target": "viewing key",
+      "keep_english": true,
+      "forms": [
+        "viewing key",
+        "viewing keys",
+        "view key",
+        "view keys"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep to the English word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-26"
+    },
+    "fee": {
+      "target": "Owó Nẹ́tíwọ́ọ̀kì",
+      "forms": [
+        "Owó Nẹ́tíwọ́ọ̀kì"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"fee\" in Yoruba Language can be called \"Owó\" depending on what you're paying for. The word \"Owó Iṣẹ́\" simply means paying for a service rendered by an entity while \"Owo Nẹ́tíwọ́ọ̀kì\" simply means \"Network fee\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-22"
+    },
+    "swap": {
+      "target": "swap",
+      "keep_english": true,
+      "forms": [
+        "swap",
+        "swaps",
+        "Swap",
+        "Swaps",
+        "swapping",
+        "swapped"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "when it comes to Yoruba, the word \"swap\" and \"exchange\" can be considered synonymous and this explains why they both share the same Yoruba word known as \"pààrọ̀\" or \"Pàṣípàrọ̀\" depending on the context. When it comes to cryptocurrency, we can have Yoruba sentence like \"Pípa Owó Kírípítò Kan Pàrọ̀ Sí Òmíràn\" which means \"swapping from one cryptocurrency to another\". It's best we keep to the English word to avoid confusion with the word \"exchange\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-27"
+    },
+    "custodial": {
+      "target": "Olùtọ́jú",
+      "forms": [
+        "Olùtọ́jú"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word Custodial in Yoruba means \"Olùtọ́jú\" which means \"the one who keeps\" which came from the word \"tọ́jú\" which means \"to keep\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-18"
+    },
+    "zero-knowledge": {
+      "target": "zero-knowledge",
+      "keep_english": true,
+      "forms": [
+        "zero-knowledge",
+        "Zero-knowledge",
+        "Zero-Knowledge",
+        "zero knowledge",
+        "Zero Knowledge"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep the English word because translating into Yoruba Language doesn't gives the true meaning.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-23"
+    },
+    "network-upgrade": {
+      "target": "Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì",
+      "forms": [
+        "Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "“Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì” translates to “Network Upgrade” or “Network Update” in English. In the context of Zcash and blockchain technology, it refers to improvements or changes made to a blockchain network, such as introducing new features, enhancing security, or updating consensus rules.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-32"
+    },
+    "mining": {
+      "target": "mining",
+      "keep_english": true,
+      "forms": [
+        "mining",
+        "Mining",
+        "mined",
+        "mine"
+      ],
+      "rejected": [
+        {
+          "text": "ìwakùsà"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The Yoruba translation for the word \"Mining\" is known as \"Iwakusa\" which simply means \"extracting minerals from the earth by digging through the earth surface\". It's a different meaning when compared to Blockchain Technology, but the term \"mining\" is already fixed as \"Iwakusa\" when it comes to Yoruba Language. It's either we keep the English word or we make use of \"Iwakusa Kírípítò\" which means \"Crypto Mining\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-20"
+    },
+    "miner": {
+      "target": "miner",
+      "keep_english": true,
+      "forms": [
+        "miner",
+        "miners",
+        "Miner",
+        "Miners"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The same rule that applies to the word mining is also applicapble in this context. The word \"Olùwakùsà\" in Yoruba means \"miner\", which translates into someone who mines (extracting minerals from the soil by digging through the earth surface) but adding the Yoruba word \"Owó Kírípítò\". It's best we keep to the English word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-39"
+    },
+    "full-node": {
+      "target": "Nódù Kíkún",
+      "forms": [
+        "Nódù Kíkún"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "In yoruba language, we can translate this to \"Nódù Kíkún\" which means \"Full Node\" because \"Kíkún\" means \"full\" and \"Nódù\" means \"Node\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-34"
+    },
+    "turnstile": {
+      "target": "turnstile",
+      "keep_english": true,
+      "forms": [
+        "turnstile",
+        "turnstiles",
+        "Turnstile",
+        "Turnstiles"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep as English word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-37"
+    },
+    "spending-key": {
+      "target": "spending key",
+      "keep_english": true,
+      "forms": [
+        "spending key",
+        "spending keys",
+        "Spending key",
+        "Spending Key"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "There's actually no direct Yoruba Translation for the word (spending key) unless it's treated by translating individually which translates to \"Kọ́kọ́rọ́ Ìnáwó\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-38"
+    },
+    "seed-phrase": {
+      "target": "Ọ̀rọ̀ Ìmúpadàbọ̀",
+      "forms": [
+        "Ọ̀rọ̀ Ìmúpadàbọ̀"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"Àwọn Ọ̀rọ̀ Àṣírí Ìmúpadàbọ̀” translates to “Recovery Phrase”, “Secret Recovery Phrase”, or “Seed Phrase” in English.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-50"
+    },
+    "light-client": {
+      "target": "light client",
+      "keep_english": true,
+      "forms": [
+        "light client",
+        "light clients",
+        "Light client",
+        "Light Client"
+      ],
+      "rejected": [
+        {
+          "text": "light-client"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep to the English word.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-55"
+    },
+    "token": {
+      "target": "token",
+      "keep_english": true,
+      "forms": [
+        "token",
+        "tokens",
+        "Token",
+        "Tokens"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "According to Yoruba Language, if the token can be spent or used as a means of transaction just like other top cryptos like $BTC,$ETH,$ZEC,$USDT we can also refer to such token as \"Owo\" which means \"money\" but in this case we don't know the nature of the token involved. Also another safe name to call token is crypto which translates into \"Owo kiripito\"  because all tokens are cryptocurrency but not all cryptocurrency are tokens. To be on a  more safer side, it's best we keep the English word for now.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-28"
+    },
+    "chain": {
+      "target": "chain",
+      "keep_english": true,
+      "forms": [
+        "chain",
+        "chains",
+        "Chain"
+      ],
+      "rejected": [
+        {
+          "text": "Chain (keep the English word)"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep the english word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-11"
+    },
+    "cross-chain": {
+      "target": "cross-chain",
+      "keep_english": true,
+      "forms": [
+        "cross-chain",
+        "Cross-chain",
+        "Cross-Chain"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep to the English term because the Yoruba translation would give words like \"Láàárín Àwọn Blockchain Ọ̀tọ̀ọ̀tọ̀\" which simply means \"Across Different Blockchains\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-52"
+    },
+    "faucet": {
+      "target": "faucet",
+      "keep_english": true,
+      "forms": [
+        "faucet",
+        "faucets",
+        "Faucet",
+        "Faucets"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "it's best we keep to the English word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-49"
+    },
+    "developer": {
+      "target": "Olùdàgbàsókè Sọ́fítíwè",
+      "forms": [
+        "Olùdàgbàsókè Sọ́fítíwè"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"Olùdàgbàsókè Sọ́fítíwè\" means software developer while \"Olùṣẹ̀dá Sọ́fítíwè\" means software creator",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-33"
+    },
+    "dashboard": {
+      "target": "Pẹpẹ Àfihàn",
+      "forms": [
+        "Pẹpẹ Àfihàn"
+      ],
+      "context": "Base dashboard = Pẹpẹ Àfihàn; Ecosystem Dashboard uses Dasibọdu Ètò Àyíká per reviewer (deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "In Yoruba Language, \"Pẹpẹ Àfihàn\" can be translated as \"Dashboard\" or \"Display Panel\". Also loanwords like \"Dasibọdu\" can also be adopted in this context.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-51"
+    },
+    "visualizer": {
+      "target": "Irinṣẹ́ Àfihàn",
+      "forms": [
+        "Irinṣẹ́ Àfihàn"
+      ],
+      "rejected": [
+        {
+          "text": "ok"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"Irinṣẹ́ Àfihàn\" means visualizer/display tool. Also we can have words like  \"Irinṣẹ́ Àfihàn Ìwífún Blockchain\" translates to \"Blockchain Data Visualization Tool\", \"Blockchain Visualizer\", or \"Blockchain Explorer / Data Display Tool\" in English.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-62"
+    },
+    "use-case": {
+      "target": "Àpẹẹrẹ lílò",
+      "forms": [
+        "Àpẹẹrẹ lílò"
+      ],
+      "context": "use cases = Àpẹẹrẹ Ìlò in these labels; glossary term uses Àpẹẹrẹ lílò (reviewer-approved deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "In Yoruba, the word \"lò\" means \"use\" while the word \"lílò\" can be translated as \"usage\" but when it comes to \"use-case\", the Yoruba word \"Àpẹẹrẹ lílò\" can also be used in this context.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-53"
+    },
+    "brand": {
+      "target": "Bíráńdì",
+      "forms": [
+        "Bíráńdì"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "“Bíráńdì” is the Yoruba transliteration of the English word “Brand.”It is suitable for modern contexts, especially cryptocurrency, technology, and marketing.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-61"
+    },
+    "treasury": {
+      "target": "Àpótí Owó",
+      "forms": [
+        "Àpótí Owó"
+      ],
+      "context": "treasury = Ìṣúra Àwùjọ in this label; glossary term = Àpótí Owó (reviewer-approved deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The simple Yoruba word for the word \"treasury\" is \"Àpótí Owó\". We can also have words like  \"Àpótí owó àwùjọ\" translates to \"Community treasury\", \"Community fund pool\", \"Community wallet\", or \"Community chest\" in English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-57"
+    },
+    "top-up": {
+      "target": "Rírà Kírẹ́dítì",
+      "forms": [
+        "Rírà Kírẹ́dítì"
+      ],
+      "context": "top up = Ìfikún Owó Fóònù in mobile context; glossary term differs (reviewer-approved deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"Rírà Kírẹ́dítì\" simply means buying credit which is equivalent to topping up. We can have words like \"Rírà Kírẹ́dítì pelu ZEC\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-58"
+    },
+    "tools": {
+      "target": "Àwọn Irinṣẹ́",
+      "forms": [
+        "Àwọn Irinṣẹ́"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "In Yorùbá, the word \"Tools\" in the context of software, privacy, and blockchain development is best translated as \"Ohun èlò\" or \"Àwọn Irinṣẹ́\" which means tools/instruments/equipment paired with the English term to keep it precise for technical environments.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-25"
+    },
+    "newsletter": {
+      "target": "Ìwé ìròyìn",
+      "forms": [
+        "Ìwé ìròyìn"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word Newsletter can also be translated as \"Ìwé ìròyìn\" since it's all about news. We can also have words like \"Ìwé ìròyìn lori zcash\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-45"
+    },
+    "address": {
+      "target": "Àdírẹ́sì Kírípítò",
+      "forms": [
+        "Àdírẹ́sì Kírípítò"
+      ],
+      "context": "addresses = Àdírẹ́sì Zcash(À) inside this gerund label; base address = Àdírẹ́sì (reviewer-approved deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "In Yorùbá Language, \"Address\" usually means location or  destination identifier and it is  universally understood through the localized word \"Àdírẹ́sì\". However, to make sure it is never confused with a physical house/street address (àdírẹ́sì ilé) or the verb \"to speak to\" (bá sọ̀rọ̀ / ojúṣe), you pair it with wallet/fund context such as \"Àdírẹ́sì àpò-owó\" which means \"Wallet Address\" or \"Àdírẹ́sì Kírípítò\" which means \"Crypto Address\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-4"
+    },
+    "block": {
+      "target": "Búlọ́ọ̀kù",
+      "forms": [
+        "Búlọ́ọ̀kù"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Búlọ́ọ̀kù is similar to retaining the English word in Yoruba style. The description doesn't meet the Yoruba language style so, it's best handled as localized loanword Búlọ́ọ̀kù (which aligns directly with Blockchain)",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-7"
+    },
+    "blockchain": {
+      "target": "blockchain",
+      "keep_english": true,
+      "forms": [
+        "blockchain",
+        "Blockchain",
+        "blockchains",
+        "Blockchains"
+      ],
+      "rejected": [
+        {
+          "text": "Blockchain\" (Keep English)"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep as English word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-15"
+    },
+    "signature": {
+      "target": "Àmì-ìfọwọ́sí Kíríptógíràfì",
+      "forms": [
+        "Àmì-ìfọwọ́sí Kíríptógíràfì"
+      ],
+      "context": "Base signature = Àmì-ìfọwọ́sí Kíríptógíràfì; FROST Threshold Signatures keeps FROST + Àwọn Ìfọwọ́sí Ààlà per reviewer (deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"In Yorùbá, Signature in cryptography is distinct from a physical, handwritten signature (ìtọ̀wọ̀bọ̀wé or ìwọ̀wé or àmì-ọwọ́ pẹ̀lú pénì). To make this clear, it is best to keep Signature or Cryptographic Signature as a technical loanword, paired with descriptive Yorùbá terms such as \"Àmì-ìfọwọ́sí\"  which means \"Mark ofApproval/Endorsement\". relating this to cryptocurrecny, we can have term like \"Àmì-ìfọwọ́sí Kíríptógíràfì\" which means \"Cryptographic Signature\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-17"
+    },
+    "commitment": {
+      "target": "commitment",
+      "keep_english": true,
+      "forms": [
+        "commitment",
+        "Commitment",
+        "commitments",
+        "Commitments"
+      ],
+      "rejected": [
+        {
+          "text": "ìlérí"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The proposed word \"ìlérí\" simply means commitment or promise or pledge. It doesn't follow the actual description as related to zcash or cryptocurrecncy, it's best we keep to the English word.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-21"
+    },
+    "nullifier": {
+      "target": "nullifier",
+      "keep_english": true,
+      "forms": [
+        "nullifier",
+        "Nullifier",
+        "nullifiers",
+        "Nullifiers"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep to the English word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-40"
+    },
+    "note": {
+      "target": "Ẹyọ-owó",
+      "forms": [
+        "Ẹyọ-owó"
+      ],
+      "rejected": [
+        {
+          "text": "àkọsílẹ̀"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The Yoruba word \"àkọsílẹ̀\" also means \"Note\" but not in this context as related to zcash. The closer yoruba word that best suits the description is \"Ẹyọ-owó\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-13"
+    },
+    "trusted-setup": {
+      "target": "trusted setup",
+      "keep_english": true,
+      "forms": [
+        "trusted setup",
+        "Trusted setup",
+        "trusted setups",
+        "Trusted setups"
+      ],
+      "rejected": [
+        {
+          "text": "trusted-setup"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The Yoruba word \"Ètò\"  can be translated as setup/system while \"Ìgbẹ́kẹ̀lé\" means to \"trust\" which gives \"Ìṣètò Ìgbẹ́kẹ̀lé\" but since there seems to be a different meaning as regards to this word, it's best we retain the English word.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-46"
+    },
+    "consensus": {
+      "target": "Ìfohùnṣọ̀kan",
+      "forms": [
+        "Ìfohùnṣọ̀kan"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "In Yoruba Language, \"Ìfohùnṣọ̀kan\" simply means \"general agreement\". We can also have \"Ìfohùnṣọ̀kan àwọn nódù\" means \"node consesus\" which directly means the agreement of nodes on the blockchain.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-29"
+    },
+    "governance": {
+      "target": "Ìṣàkóso",
+      "forms": [
+        "Ìṣàkóso"
+      ],
+      "context": "governance = Ìdarí in Zcash Governance label; glossary term = Ìṣàkóso (reviewer-approved deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word Ìṣàkóso” in Yoruba Language translates to “Governance,” “Management,” or “Administration” in English, depending on the context.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-36"
+    },
+    "grant": {
+      "target": "Owó ìtìlẹ́yìn",
+      "forms": [
+        "Owó ìtìlẹ́yìn"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Owó Ìtìlẹ́yìn” translates to “Financial Support,” “Funding,” or “Grant” in English, depending on the context. In Zcash and blockchain ecosystem, it is an appropriate Yoruba translation for “Grant”, referring to money awarded to support a project, developer, or community contributor",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-24"
+    },
+    "halving": {
+      "target": "halving",
+      "keep_english": true,
+      "forms": [
+        "halving",
+        "Halving",
+        "halvings",
+        "Halvings"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Yoruba doesn't have a single native noun for a technical protocol event like \"halving,\" describing the exact action is the clearest way for readers to understand what is happening, this is why the Yoruba word \"Ìdínkù Ìdajì Èrè Búlọ́ọ̀kù\" is gotten through the meaning of \"Halving\" as related to this context but it's best we keep to the English word.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-43"
+    },
+    "staking": {
+      "target": "staking",
+      "keep_english": true,
+      "forms": [
+        "staking",
+        "Staking",
+        "stake",
+        "Stake",
+        "stakes",
+        "Stakes",
+        "staked",
+        "Staked"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep the English word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-30"
+    },
+    "finalizer": {
+      "target": "finalizer",
+      "keep_english": true,
+      "forms": [
+        "finalizer",
+        "Finalizer",
+        "finalizers",
+        "Finalizers"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"finalizer\" appears to be more technical when it comes to Yoruba Language unless it is translated by looking at the meaning which translates into \"Olùfọwọ́sọ́sí ìparí búlọ́ọ̀kù\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-44"
+    },
+    "bond": {
+      "target": "Bọ́ǹdì",
+      "forms": [
+        "Bọ́ǹdì"
+      ],
+      "rejected": [
+        {
+          "text": "ìdè ìbátan"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"ìdè ìbátan\" means \"Bond Relationship\" which doesn't correlate with the given description as related to blockchain technology and zcash. It's best we make use of loanword like \"Bọ́ǹdì\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-47"
+    },
+    "encryption": {
+      "target": "Ìṣàmìpamọ́",
+      "forms": [
+        "Ìṣàmìpamọ́"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "In Yorùbá, the word  Encryption is translated by focusing on the core meaning as described in the given context which has to do with locking or scrambling information using a secret code (àmì-ìkọ̀kọ̀), while Encrypted describes the resulting scrambled data. This is also similar to hiding something which is why the Yoruba word \"ìfìpamọ́\" or  \"Ìṣàmìpamọ́\" best suits the Yoruba Translation",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-14"
+    },
+    "decentralized": {
+      "target": "Aláìní Olùṣàkóso Àárín",
+      "forms": [
+        "Aláìní Olùṣàkóso Àárín"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Aláìní Olùṣàkóso Àárín\" simply means not having any centralized control (decentralized)",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-31"
+    },
+    "on-chain": {
+      "target": "on-chain",
+      "keep_english": true,
+      "forms": [
+        "on-chain",
+        "On-chain",
+        "off-chain",
+        "Off-chain",
+        "onchain",
+        "Onchain",
+        "offchain",
+        "Offchain"
+      ],
+      "rejected": [
+        {
+          "text": "On Chain"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep the English word",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-35"
+    },
+    "bridge": {
+      "target": "afárá blockchain (ìrìnṣẹ́ tó ń gbé dúkìá kọjá láàrin blockchain méjì)",
+      "forms": [
+        "afárá blockchain (ìrìnṣẹ́ tó ń gbé dúkìá kọjá láàrin blockchain méjì)"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Afárá\" means \"bridge\" in Yoruba language and adding \"Blockchain\" to it already shows that we are talking about \"Blockchain Bridge\". Another Yoruba word that can also be used is \"Afárá Ìsopọ̀ Blockchain\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-42"
+    },
+    "payment": {
+      "target": "Ìsanwó",
+      "forms": [
+        "Ìsanwó"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Ìsanwó\" best describes the word for payment. The word \"San\" which means \"Pay\" while \"Owo\" means \"Money or Cryptos\" combined together gives \"Sanwo\" which literally means \"Make Payment\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-8"
+    },
+    "smart-contract": {
+      "target": "smart contract",
+      "keep_english": true,
+      "forms": [
+        "smart contract",
+        "Smart contract",
+        "smart contracts",
+        "Smart contracts"
+      ],
+      "rejected": [
+        {
+          "text": "smart-contract"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep to the English term.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-54"
+    },
+    "unlinkable": {
+      "target": "Àìṣeé-so-pọ̀",
+      "forms": [
+        "Àìṣeé-so-pọ̀"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Unlinkable\" translates into Yoruba depending on whether you are emphasizing that transactions/identities cannot be tied together or cannot be traced back to each other. Yoruba word like \"Àìṣeé-so-pọ̀\" means impossible to link/tie together\" (àìṣeé = cannot be done; \"so pọ̀\" = tie/link together)",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-60"
+    },
+    "permissionless": {
+      "target": "Láìnílò àṣẹ",
+      "forms": [
+        "Láìnílò àṣẹ"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"Láìnílò Àṣẹ” translates to “Permissionless” or “Without Requiring Permission” in English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-59"
+    },
+    "scaling": {
+      "target": "Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì",
+      "forms": [
+        "Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The word \"Ìmúgbòòrò\" means \"expanding/increasing\" while \"Agbára Nẹ́tíwọ́ọ̀kì\" means \"Network Strength\" combining these words together gives \"Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì\" which gives \"Network Capacity/Strenght Expansion\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-48"
+    },
+    "selective-disclosure": {
+      "target": "Ìṣàfihàn Àṣàyàn",
+      "forms": [
+        "Ìṣàfihàn Àṣàyàn"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "The Yoruba word \"Ìṣàfihàn Àṣàyàn\" has a more closer meaning to the word \"Selective disclosure\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-56"
+    },
+    "hardware-wallet": {
+      "target": "hardware wallet",
+      "keep_english": true,
+      "forms": [
+        "hardware wallet",
+        "hardware wallets",
+        "Hardware wallet",
+        "Hardware wallets"
+      ],
+      "context": "hardware wallet kept English in this compound; base wallet = Àpò Owó (reviewer-confirmed deliberate split, 12-05).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "It's best we keep to the English word even though Wallet in Yoruba can be translated as \"Apo Owo\" but having it used in the context as hardware makes it difficult to translate into meaningful Yoruba words.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "glossary-review-yo.md#terms-41"
+    }
+  },
+  "phrases": {
+    "Accept Payments": {
+      "target": "Gba Àwọn Ìsanwó",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Gba Àwọn Ìsanwó\" means receive or accept payments. Preferrable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-32"
+    },
+    "Akash Network": {
+      "target": "Akash Network",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Àjọ Akash"
+        }
+      ],
+      "context": "Network = Nẹ́tíwọ́ọ̀kì; product/proper-name compounds (Akash Network…) keep English per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-60"
+    },
+    "Akash Network Zcashd": {
+      "target": "Akash Network Zcashd",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Nẹtiwọki Akash Zcashd"
+        }
+      ],
+      "context": "Product-name compound Akash Network Zcashd kept English per reviewer keep-English answer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-98"
+    },
+    "All languages": {
+      "target": "Gbogbo Èdè",
+      "rejected": [
+        {
+          "text": "Gbogbo awọn ede"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#common-6"
+    },
+    "All Visualizers": {
+      "target": "Gbogbo Àwọn Irinṣẹ́ Àfihàn",
+      "rejected": [
+        {
+          "text": "All Visualizers"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-107"
+    },
+    "Block Explorers": {
+      "target": "Àwọn Aṣàwárí Búlọ́ọ̀kù",
+      "rejected": [
+        {
+          "text": "Àwọn Olùwádìí Àpáàdì"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Aṣàwárí\" means \"Explorer\" while \"Búlọ́ọ̀kù\" means \"Block\". Combining this gives \"Àwọn Aṣàwárí Búlọ́ọ̀kù\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-20"
+    },
+    "Blockchain Explorers": {
+      "target": "Àwọn Ẹ̀rọ Ìṣàwárí Blockchain",
+      "rejected": [
+        {
+          "text": "Àwọn Olùwádìí Blockchain"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwọn Ẹ̀rọ Ìṣàwárí Blockchain\" still more preferable \"Àwọn Ẹ̀rọ Ìṣàwárí Blockchain\" is still more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-63"
+    },
+    "Brand": {
+      "target": "Bíráńdì",
+      "rejected": [
+        {
+          "text": "Àmì ọ̀pá"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "It's preferable to use the loanword. It's preferable to use the loanword",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-50"
+    },
+    "Brave Wallet Guide": {
+      "target": "Ìtọ́sọ́nà fún Lílo Brave Wallet",
+      "rejected": [
+        {
+          "text": "Ìtọ́sọ́nà Brave Wallet"
+        }
+      ],
+      "context": "Base wallet = Àpò Owó; Brave Wallet Guide keeps the brand name with a translated “guide” part per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-97"
+    },
+    "Browse all articles": {
+      "target": "Ṣàwárí Gbogbo Àwọn Àpilẹ̀kọ",
+      "rejected": [
+        {
+          "text": "Browse all articles"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-138"
+    },
+    "Browse all Ecosystem": {
+      "target": "Ṣàwárí Gbogbo Ẹ̀ka Ètò Àyíká",
+      "rejected": [
+        {
+          "text": "Browse all Ecosystem"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-137"
+    },
+    "Browse all Guides": {
+      "target": "Ṣàwárí Gbogbo Àwọn Ìtọ́sọ́nà",
+      "rejected": [
+        {
+          "text": "Browse all Guides"
+        }
+      ],
+      "context": "Guides = Àwọn Atọ́nà; “Browse all …” labels use Ṣàwárí Gbogbo … per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-102"
+    },
+    "Browse all Learn Zcash": {
+      "target": "Ṣàwárí Gbogbo Abala Ìkẹ́kọ̀ọ́ Zcash",
+      "rejected": [
+        {
+          "text": "Browse all Learn Zcash"
+        }
+      ],
+      "context": "Learn Zcash = Kọ́ Nípa Zcash; Browse all Learn Zcash = Ṣàwárí Gbogbo Abala Ìkẹ́kọ̀ọ́ Zcash per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-136"
+    },
+    "Browse all Use Zcash": {
+      "target": "Ṣàwárí GbogboỌ̀nà Láti Lo Zcash",
+      "rejected": [
+        {
+          "text": "Browse all Use Zcash"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-100"
+    },
+    "BTCPayServer Plugin": {
+      "target": "Àfikún Ètò BTCPayServer",
+      "rejected": [
+        {
+          "text": "BTCPayServer Àwòrán-ìdílé"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àfikún Ètò BTCPayServer\" still more preferable or you can also make use of \"Púlọ́gìnì BTCPayServer\" if you prefer using the loanword",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-64"
+    },
+    "BTCPayServer Zcash Plugin": {
+      "target": "Àfikún Ètò BTCPayServer",
+      "rejected": [
+        {
+          "text": "BTCPayServer Zcash Àfikún"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àfikún Ètò BTCPayServer\" is still more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-3"
+    },
+    "Buying ZEC": {
+      "target": "Rírà ZEC",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Buying ZEC is  Rírà ZEC Correct Translation",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-16"
+    },
+    "Chain State Explorer": {
+      "target": "Irinṣẹ́ Àyẹ̀wò Ipò Blockchain",
+      "rejected": [
+        {
+          "text": "Chain State Explorer"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-129"
+    },
+    "Close": {
+      "target": "Pa dé",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The Yoruba word “Pa dé”is more sutable. We can also have another Yoruba word like “Tì” which also means to “lock” or “close” but “Padé“isstill more preferable in this context. [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#common-3"
+    },
+    "CoinHolder Directed Retroactive Grants": {
+      "target": "Àwọn Owó Ìtìlẹ́yìn Àtẹ̀yìnwá Tí Àwọn Olùní Owó Kírípítò Ṣàkóso",
+      "rejected": [
+        {
+          "text": "Awọn Ẹbun Ipadà Sẹ́yìn tí CoinHolder Darí"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwọn Owó Ìtìlẹ́yìn Àtẹ̀yìnwá Tí Àwọn Olùní Owó Kírípítò Ṣàkóso\" is still preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-51"
+    },
+    "Community": {
+      "target": "Àwùjọ",
+      "rejected": [
+        {
+          "text": "Ìpínlẹ̀"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwùjọ\" is \"community\" while \"Ìpínlẹ̀\" is \"state (location)\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-11"
+    },
+    "Community Blogs": {
+      "target": "Àwọn Búlọ́ọ̀gì Àwùjọ",
+      "rejected": [
+        {
+          "text": "Àwọn Ìkànnì Àwùjọ"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "It's best we adopt loanword for \"Blog\" as \" Búlọ́ọ̀gì\" which makes it better fit for the translation.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-40"
+    },
+    "Community Building": {
+      "target": "Ìdàgbàsókè Àwùjọ",
+      "rejected": [
+        {
+          "text": "Community Building"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "We can also use word like \"Ìkọ́jọpọ̀ Àwùjọ\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-79"
+    },
+    "Community Forum": {
+      "target": "Pẹpẹ Ìjíròrò Àwùjọ",
+      "rejected": [
+        {
+          "text": "Àjọ Ìparapọ̀"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àjọ Ìparapọ̀\" means Union/ Coalition / Alliance which is completely different from what is required here. As for the word \"Pẹpẹ Ìjíròrò Àwùjọ\" it simply means \"Community Discussion Forum\" which is still more in accordance with what we need. \"Àjọ Ìparapọ̀\" means union/coalition; \"Pẹpẹ Ìjíròrò Àwùjọ\" means Community Discussion Forum and fits this menu context.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-42"
+    },
+    "Community Links": {
+      "target": "Àwọn Ìjápọ̀ Àwùjọ",
+      "rejected": [
+        {
+          "text": "Àwọn Ìjápọ̀ Àjọ"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "It's \"Àwùjọ\" and not \"Àjọ\" because \"Àjọ\" means \"svaings/thrift\" while \"Àwùjọ\" means \"community\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-41"
+    },
+    "Community Projects": {
+      "target": "Àwọn Iṣẹ́ Àkànṣe Àwùjọ",
+      "rejected": [
+        {
+          "text": "Àwọn Iṣẹ́ Àjọṣe"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwọn Iṣẹ́ Àjọṣe\" means \"partnership project\". \"Àwọn Iṣẹ́ Àkànṣe Àwùjọ\" best defines \"Community Projects\" but if we are considering shorter words (1-3), we can simply go with \"Àwọn Iṣẹ́ Àwùjọ\" Àwọn Iṣẹ́ Àjọṣe\" means \"partnership project\". \"Àwọn Iṣẹ́ Àkànṣe Àwùjọ\" best defines \"Community Projects\" but if we are considering shorter words (1-3), we can simply go with \"Àwọn Iṣẹ́ Àwùjọ\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-43"
+    },
+    "Consensus": {
+      "target": "Ìfohùnṣọ̀kan",
+      "rejected": [
+        {
+          "text": "Consensus"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-111"
+    },
+    "Continue reading": {
+      "target": "Tẹ̀síwájú Nínú Kíkà",
+      "rejected": [
+        {
+          "text": "Continue reading"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#sideMenu-3"
+    },
+    "Contribute": {
+      "target": "Ṣe àfikún",
+      "rejected": [
+        {
+          "text": "Ṣètìlẹyìn"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Ṣètìlẹyìn\" means \"to support/back\" while \"Ṣe àfikún\" can mean  to \"Add\", \"contribute\" \"Append\", Ṣètìlẹyìn\" means \"to support/back\" while \"Ṣe àfikún\" can mean to \"Add\", \"contribute\" \"Append\", \"Ṣe àfikún\" is more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-12"
+    },
+    "Crosslink Protocol": {
+      "target": "Crosslink Protocol",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-121"
+    },
+    "Custodial Exchanges": {
+      "target": "Àwọn Pẹpẹ Pàṣípààrọ̀ Olùtọ́jú Owó",
+      "rejected": [
+        {
+          "text": "Àwọn Ìpàdé Àdánwò"
+        }
+      ],
+      "context": "Base exchanges = Pẹpẹ Pàṣípààrọ̀; Custodial Exchanges keeps the Olùtọ́jú Owó qualifier per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\" Àwọn Ìpàdé Àdánwò\" is out of the context here as it means Trial Meetings / Test Sessions\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-73"
+    },
+    "Cypherpunk Zero NFT": {
+      "target": "Cypherpunk Zero NFT",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-47"
+    },
+    "DAO": {
+      "target": "DAO",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "DAO (ìmọ̀ ọ̀nà)"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English keep English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-6"
+    },
+    "Dashboard": {
+      "target": "Pẹpẹ Àfihàn",
+      "rejected": [
+        {
+          "text": "Àpótí ìdarí"
+        }
+      ],
+      "context": "Base dashboard = Pẹpẹ Àfihàn; Ecosystem Dashboard = Dasibọdu Ètò Àyíká per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "| We can use words like \"Pẹpẹ Àfihàn\" or \"Dasibọdu\" for Dashboard",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-13"
+    },
+    "Data": {
+      "target": "Data",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep english [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-103"
+    },
+    "Developers": {
+      "target": "Àwọn Olùdàgbàsókè",
+      "rejected": [
+        {
+          "text": "Àwọn Olùgbéejáde"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The word \"Àwọn Olùgbéejáde\" can translate to \"producer\" but it's best we make use of \"Àwọn Olùdàgbàsókè\" which translates into \"Developers\". We can noe have words like \"Àwọn Olùdàgbàsókè Sọ́fítíwè\" which means \"Software Developer\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-10"
+    },
+    "Donate": {
+      "target": "Tọrẹ",
+      "rejected": [
+        {
+          "text": "Ẹ fi tọrẹ"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "No need for the \" Ẹ fi\". \"Donate\" is simply \"Tọrẹ\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-8"
+    },
+    "Donations": {
+      "target": "Àwọn Ìtọrẹ",
+      "rejected": [
+        {
+          "text": "Àwọn Ẹ̀bùn"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwọn Ẹ̀bùn\" means gifts while \"Àwọn Ìtọrẹ\" means donation",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-37"
+    },
+    "Ecosystem": {
+      "target": "Ètò Àyíká",
+      "rejected": [
+        {
+          "text": "Àwọn ohun abẹ̀mí"
+        },
+        {
+          "text": "Eto ilolupo"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward 12-05: aligned with menuLabels row (Ètò Àyíká). Okay [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-39"
+    },
+    "Ecosystem Dashboard": {
+      "target": "Dasibọdu Ètò Àyíká",
+      "rejected": [
+        {
+          "text": "Ecosystem Dashboard"
+        }
+      ],
+      "context": "Base dashboard = Pẹpẹ Àfihàn; Ecosystem Dashboard = Dasibọdu Ètò Àyíká per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "“Dasibọdu= Dashboard” and “ÈtòÀyíká” = “Ecosystem” [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-105"
+    },
+    "Exchanges": {
+      "target": "Ilé Pẹpẹ Pàṣípààrọ̀",
+      "rejected": [
+        {
+          "text": "Ìpàdé"
+        }
+      ],
+      "context": "Base exchanges = Pẹpẹ Pàṣípààrọ̀; Custodial Exchanges keeps the full qualifier per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Reviewer 12-05: exchanges = Pẹpẹ Pàṣípààrọ̀. Ilé paṣípààrọ̀ is more okay Ilé paṣípààrọ̀ is more okay; Steward 12-05: aligned with reviewer's conflicts-sheet pick (Pẹpẹ Pàṣípààrọ̀ form).",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-19"
+    },
+    "Explore": {
+      "target": "Ṣàwárí",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "“Ṣàwárí” translates to “Explore,” “Discover,” or “Investigate” in English, depending on the context Well Translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-9"
+    },
+    "Extras": {
+      "target": "Àwọn àfikún",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Well translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-17"
+    },
+    "FAQ": {
+      "target": "FAQ",
+      "keep_english": true,
+      "context": "FAQ kept English as a term; Glossary & FAQ’s label translated per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-124"
+    },
+    "Faucets": {
+      "target": "Faucets",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Awọn faucets"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "keep English Keep English for \"Faucet\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-17"
+    },
+    "For Forks & Maintainers": {
+      "target": "Fún Àwọn Forki àti Àwọn Olùtọ́jú",
+      "rejected": [
+        {
+          "text": "Fun Forks & Awọn olutọju"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "it's preferable to use the loanword \"Forki\" for \"fork\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#exploreMenu-13"
+    },
+    "Fork zechub": {
+      "target": "Forki zechub",
+      "rejected": [
+        {
+          "text": "Ìdákẹ́ńkẹ́ zechub"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Loanword “Forki” = “Fork”.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#exploreMenu-15"
+    },
+    "Fork zechub-wiki": {
+      "target": "Forki zechub-wiki",
+      "rejected": [
+        {
+          "text": "Fork zechub-wiki (ìmọ̀ ọ̀rọ̀)"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Loanword \"Forki\" = \"Fork\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#exploreMenu-14"
+    },
+    "Free2z Live": {
+      "target": "Free2z Live",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Free2z Ìgbé ayé"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English (Product/Brand Name) Keep English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-53"
+    },
+    "Free2Z Livestreaming": {
+      "target": "Free2Z Livestreaming",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Free2Z igbohunsafefe taara"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-91"
+    },
+    "Freelance Privacy": {
+      "target": "Ìpamọ́ fún Iṣẹ́ Aládàáni",
+      "rejected": [
+        {
+          "text": "Ìpamọ́ Ọ̀rọ̀ Òmìnira"
+        }
+      ],
+      "context": "Base privacy = Àṣírí; page-name labels use Ìpamọ́ per reviewer conflicts sheet (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "If you want something short, it's preferable to go with \"Ìpamọ́ Iṣẹ́ Aládàáni\" but if we were to consider more appropriate text, the yoruba word would have been \"Ààbò Ìpamọ́ fún Àwọn Òṣìṣẹ́ Aládàáni” which means \"Privacy Protection for Freelancers\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-33"
+    },
+    "FROST Threshold Signatures": {
+      "target": "Àwọn Ìfọwọ́sí Ààlà FROST",
+      "rejected": [
+        {
+          "text": "FROST Threshold Signatures"
+        }
+      ],
+      "context": "Base signature = Àmì-ìfọwọ́sí Kíríptógíràfì; FROST Threshold Signatures = Àwọn Ìfọwọ́sí Ààlà FROST per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-133"
+    },
+    "Full Explore": {
+      "target": "Ṣàwárí ní kíkún",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#exploreMenu-1"
+    },
+    "Full Nodes": {
+      "target": "Àwọn Nódù Kíkún",
+      "rejected": [
+        {
+          "text": "Full Nodes"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-125"
+    },
+    "Glossary & FAQ's": {
+      "target": "Àkójọ Ọ̀rọ̀ Ìtumọ̀ àti Àwọn Ìbéèrè Tó Wọ́pọ̀",
+      "rejected": [
+        {
+          "text": "Àkójọ ọ̀rọ̀ àti àwọn ìbéèrè tí a sábà máa ń béèrè"
+        }
+      ],
+      "context": "FAQ kept English as a term; “Glossary & FAQ’s” label translated per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Both translations are correct but i prefer going with the one with shorter words which is \"Àkójọ Ọ̀rọ̀ Ìtumọ̀ àti Àwọn Ìbéèrè Tó Wọ́pọ̀\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-77"
+    },
+    "Glossary & FAQs": {
+      "target": "Àkójọ Ọ̀rọ̀ Ìtumọ̀ àti Àwọn Ìbéèrè Tó Wọ́pọ̀",
+      "rejected": [
+        {
+          "text": "Àkójọ ọ̀rọ̀ àti FAQs"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Both translations are correct but i prefer going with the one with shorter words which is \"Àkójọ Ọ̀rọ̀ Ìtumọ̀ àti Àwọn Ìbéèrè Tó Wọ́pọ̀\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#exploreMenu-11"
+    },
+    "Governance": {
+      "target": "Ìdarí",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Ìṣàkóso or Ìdarí can be translated into Governance",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-4"
+    },
+    "Guides": {
+      "target": "Àwọn Atọ́nà",
+      "rejected": [
+        {
+          "text": "Àwọn ìwé atọ́nà"
+        }
+      ],
+      "context": "Guides = Àwọn Atọ́nà; “Browse all …” labels use Ṣàwárí Gbogbo … per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "| The word \"ìwé\" simply means book which isn't necessary in this context. it's best we keep it short using \"Atọ́nà\" which means \"guide\" The word \"ìwé\" simply means book which isn't necessary in this context. it's best we keep it short using \"Atọ́nà\" which means \"guide\" “Àwọn Atọ́nà” is preferable; spelling aligned across identical menu labels.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-2"
+    },
+    "Hardened Zebrad": {
+      "target": "Hardened Zebrad",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Zebrad tí a ti mú kí ó lágbára"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-92"
+    },
+    "Hash Function": {
+      "target": "Hash Function",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English (No idea) [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-112"
+    },
+    "How to Participate": {
+      "target": "Bó O Ṣe Lè Kópa",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The translation is correct but if you're considering shorter words you can also use\"Ọ̀nà Láti Kópa\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-23"
+    },
+    "How Zcash Is Organized": {
+      "target": "Bí A Ṣe Ṣètò Zcash",
+      "rejected": [
+        {
+          "text": "How Zcash Is Organized"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-119"
+    },
+    "Journalist Privacy": {
+      "target": "Ìpamọ́ fún Oníròyìn",
+      "context": "Base privacy = Àṣírí; page-name labels use Ìpamọ́ per reviewer conflicts sheet (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Still preferrable Well translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-34"
+    },
+    "Keeping Records": {
+      "target": "Fífi Àkọsílẹ̀ Pa Mọ́",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Still Preferrable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-35"
+    },
+    "Language": {
+      "target": "Èdè",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#common-1"
+    },
+    "Learn Zcash": {
+      "target": "Kọ́ Nípa Zcash",
+      "rejected": [
+        {
+          "text": "Learn Zcash"
+        }
+      ],
+      "context": "Learn Zcash = Kọ́ Nípa Zcash; “Browse all …” labels use Ṣàwárí Gbogbo … per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-114"
+    },
+    "Memos": {
+      "target": "Àwọn Ọ̀rọ̀ Ìfiránṣẹ́",
+      "rejected": [
+        {
+          "text": "Àwọn ìwé ìrántí"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwọn ìwé ìrántí\" is related to \"note of remembrance\". It's best we make use of \"Àwọn Ọ̀rọ̀ Ìfiránṣẹ́\" Àwọn ìwé ìrántí\" is related to \"note of remembrance\". It's best we make use of \"Àwọn Ọ̀rọ̀ Ìfiránṣẹ́\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-24"
+    },
+    "Migration Guide Zcashd To Zebrad Zallet": {
+      "target": "Ìtọ́sọ́nà Ìyípadà láti Zcashd sí ZebradZallet",
+      "rejected": [
+        {
+          "text": "Ìtọ́sọ́nà Ìṣíkiri Zcashd sí Zebrad Zallet"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-93"
+    },
+    "Mobile Top Ups": {
+      "target": "Ìfikún Owó Fóònù",
+      "rejected": [
+        {
+          "text": "Àwọn Ohun Èlò Tó Wà Lára Ìtòlẹ́sẹẹsẹ"
+        }
+      ],
+      "context": "Base top up differs; Mobile Top Ups = Ìfikún Owó Fóònù per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Ìfikún Owó Fóònù\" translates to \"Airtime Top-Up\" (or \"Mobile Credit Recharge / Phone Credit Top-Up\") in English.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-25"
+    },
+    "Monetary Policy": {
+      "target": "Ètò Ìṣàkóso Owó",
+      "rejected": [
+        {
+          "text": "Monetary Policy"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-118"
+    },
+    "More": {
+      "target": "Àwọn mìíràn",
+      "rejected": [
+        {
+          "text": "Àwọn míì"
+        }
+      ],
+      "context": "More = Àwọn mìíràn; More orgs = Àwọn Àjọ Míràn per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "| The word \"Àwọn mìíràn\" is more suitable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-14"
+    },
+    "More orgs": {
+      "target": "Àwọn Àjọ Míràn",
+      "rejected": [
+        {
+          "text": "More orgs"
+        }
+      ],
+      "context": "More = Àwọn mìíràn; More orgs = Àwọn Àjọ Míràn per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-101"
+    },
+    "My First Zcash Workbook": {
+      "target": "Ìwé Ìdánilẹ́kọ̀ọ́ Zcash Àkọ́kọ́ Mi",
+      "rejected": [
+        {
+          "text": "Ìwé iṣẹ́ Zcash àkọ́kọ́ mi"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-94"
+    },
+    "Navigation": {
+      "target": "Ìtọ́sọ́nà",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Ìtọ́sọ́nà\" is more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#sideMenu-1"
+    },
+    "Network": {
+      "target": "Nẹ́tíwọ́ọ̀kì",
+      "rejected": [
+        {
+          "text": "Network"
+        }
+      ],
+      "context": "Network = Nẹ́tíwọ́ọ̀kì; Akash Network (proper name) keeps English per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-104"
+    },
+    "Network & Infrastructure": {
+      "target": "Nẹ́tíwọ́ọ̀kì àti Àwọn Amáyédẹrùn",
+      "rejected": [
+        {
+          "text": "Network & Infrastructure"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-108"
+    },
+    "Network Upgrades": {
+      "target": "Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì",
+      "rejected": [
+        {
+          "text": "Network Upgrades"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-130"
+    },
+    "New User Guide": {
+      "target": "Ìtọ́sọ́nà fún Àwọn Olùlò Tuntun",
+      "rejected": [
+        {
+          "text": "New User Guide"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-117"
+    },
+    "Newsletter": {
+      "target": "Ìwé ìròyìn",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Newsletter can be translated as \"Ìwé ìròyìn\" Well translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-7"
+    },
+    "Next": {
+      "target": "Tó Kàn",
+      "rejected": [
+        {
+          "text": "Next"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#sideMenu-5"
+    },
+    "Next step": {
+      "target": "Ìgbésẹ̀ Tó Kàn",
+      "rejected": [
+        {
+          "text": "Next step"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#sideMenu-6"
+    },
+    "No language found": {
+      "target": "A kò rí èdè kankan",
+      "rejected": [
+        {
+          "text": "A ko ri ede kankan"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#common-7"
+    },
+    "Nym Mixnet Wallet Setup": {
+      "target": "Ìṣètò Àpò Owó Nym Mixnet",
+      "rejected": [
+        {
+          "text": "Nym Mixnet Wallet Setup"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "We can also have it as \"Ìṣètò Àpamọ́wọ́ Nym Mixnet\". Remember wallet can be \"Àpamọ́wọ́\" or \"Àpò Owó\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-80"
+    },
+    "Nym VPN": {
+      "target": "Nym VPN",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Nym VPN (ì í ë ì ì)"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English Keep english",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-54"
+    },
+    "Organizations": {
+      "target": "Àwọn Àjọ",
+      "context": "Organizations = Àwọn Àjọ; Zcash Organizations = Àwọn Àjọ Zcash (qualified compound per kit rows, steward 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05"
+    },
+    "Overview": {
+      "target": "Àkópọ̀",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "It's more preferable.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-71"
+    },
+    "Pay for AI": {
+      "target": "Sanwó fún AI",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Well translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-78"
+    },
+    "Payment Processors": {
+      "target": "Àwọn Olùṣètò Ìsanwó",
+      "rejected": [
+        {
+          "text": "Awọn Oluṣakoso Isanwo"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Àwọn Olùṣètò Ìsanwó is more prefferable \"Àwọn Olùṣètò Ìsanwó\" is more Preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-27"
+    },
+    "Payment Request URIs": {
+      "target": "Àwọn URI Ìbéèrè Ìsanwó",
+      "rejected": [
+        {
+          "text": "Àwọn URI fún Ìbéèrè fún Ìsanwó"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwọn URI Ìbéèrè Ìsanwó\" is more prefferable \"Àwọn URI Ìbéèrè Ìsanwó\" is more shorter and preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-26"
+    },
+    "Places to Spend ZEC": {
+      "target": "Àwọn Ibi Tí O Lè Ná ZEC",
+      "rejected": [
+        {
+          "text": "Àwọn ibi láti ná ZEC"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-90"
+    },
+    "Podcast": {
+      "target": "Pọ́díkásì",
+      "rejected": [
+        {
+          "text": "Àwọn ìsọfúnni"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Use Loanword",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-32"
+    },
+    "Post-Quantum Security": {
+      "target": "Ààbò Lẹ́yìn-Kuántọ̀mù",
+      "rejected": [
+        {
+          "text": "Post-Quantum Security"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Loandword“Lẹ́yìn-Kuántọ̀mù” was adopted for “Post Quantum” [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-135"
+    },
+    "Previous": {
+      "target": "Tẹ́lẹ̀",
+      "rejected": [
+        {
+          "text": "Previous"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#sideMenu-4"
+    },
+    "Privacy Tools": {
+      "target": "Àwọn Irinṣẹ́ fún Ààbò Àṣírí",
+      "rejected": [
+        {
+          "text": "Àwọn irinṣẹ Ìpamọ́"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Reviewer 12-05: option B for both Privacy Tools rows. Both forms are understandable; reviewer prefers “Àwọn Irinṣẹ́ Ààbò Àṣírí”. Ìpamọ́ and Àṣírí are related in this context. Reviewer 12-05: option B + fún spelling. \"Àwọn Irinṣẹ́ fun Ààbò Àṣírí\" is preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-76"
+    },
+    "Private Community Treasury": {
+      "target": "Ìṣúra Àwùjọ Ìkọ̀kọ̀",
+      "rejected": [
+        {
+          "text": "Ìkáwọ́ Ìpínlẹ̀ Àdáni"
+        }
+      ],
+      "context": "Base treasury = Àpótí Owó; Private Community Treasury = Ìṣúra Àwùjọ Ìkọ̀kọ̀ per reviewer conflicts sheet (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Ìkáwọ́ Ìpínlẹ̀ Àdáni\" means \"Self-Custody\" (also \"Sovereign Control\", \"Private Custody\", or \"Personal Custody\") in English which doesn't really aligns with the description here. It's best we go with \"Ìṣúra Àwùjọ Ìkọ̀kọ̀\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-36"
+    },
+    "Project Tachyon": {
+      "target": "Project Tachyon",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-122"
+    },
+    "Protocol Parameters": {
+      "target": "Òṣùwọ̀n Púrótọ́kọ̀ọ̀lù",
+      "rejected": [
+        {
+          "text": "Protocol Parameters"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-106"
+    },
+    "Raspberry Pi Zcashd Node": {
+      "target": "Nódù Raspberry Pi Zcashd",
+      "rejected": [
+        {
+          "text": "Raspberry Pi Zcashd Node (ì í ì ì ì ë° ì ì)"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Remember the loanword (Nódù=Node)",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-57"
+    },
+    "Raspberry Pi Zebra Node": {
+      "target": "Nódù Raspberry Pi Zebra",
+      "rejected": [
+        {
+          "text": "Raspberry Pi Zebra Node[àtúnṣe _ àtúnṣe àmìọ̀rọ̀]"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Loanword for Node = Nódù",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-59"
+    },
+    "Raspberry pi5 Zebra Lightwalletd Zingo": {
+      "target": "Raspberry pi5 Zebra Lightwalletd Zingo",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Raspberry pi5 Zebra Lightwalletd Zingo ì í ì ì ë ¤ì ' ì ì í êμ¬ë§¤í ì ì ' ë ¤."
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-58"
+    },
+    "Recovering Funds": {
+      "target": "Gbígbà Owó Padà",
+      "rejected": [
+        {
+          "text": "Gbígba Owó Pa Dà"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "We can use either \"Gbígbà Owó Padà\" or \"Ìgbàpadà Owó\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-28"
+    },
+    "Research": {
+      "target": "Ìwádìí",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Well Translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-38"
+    },
+    "Search": {
+      "target": "Ṣàwárí",
+      "rejected": [
+        {
+          "text": "Wíwá kiri"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The Yoruba word\"Ṣàwárí\"can be used for “Explore\"or\"Discover\"or\"Search\". [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#common-2"
+    },
+    "Search languages": {
+      "target": "Ṣàwárí Àwọn Èdè",
+      "rejected": [
+        {
+          "text": "Ṣe àwárí àwọn èdè"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#common-4"
+    },
+    "Send Money Privately": {
+      "target": "Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀",
+      "rejected": [
+        {
+          "text": "Fi Owó Ránṣẹ́ Láìsí Ẹnì Kan Tó Mọ"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Both statements are both correct but it's preferable to go with the one with lesser word usage which makes \"Fi Owó Ránṣẹ́ Ní Ìkọ̀kọ̀\" more preferrable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-38"
+    },
+    "Shielded Assets (ZSAs)": {
+      "target": "Àwọn Dúkìá Tí a Dáàbò Bo ní Ìkọ̀kọ̀ (ZSAs)",
+      "rejected": [
+        {
+          "text": "Shielded Assets (ZSAs)"
+        }
+      ],
+      "context": "Base shielded = Tí a dáàbò bò; Shielded Assets (ZSAs) label wording per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-134"
+    },
+    "Shielded Pools": {
+      "target": "Púùlù Tí a dáàbò bò",
+      "rejected": [
+        {
+          "text": "Àwọn Erékùṣù Tí Wọ́n Fi Ààbò Bo"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Reviewer 12-05: shielded = Tí a dáàbò bò in all contexts. It's better to treat this as a Yoruba loanword",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-21"
+    },
+    "Shop": {
+      "target": "Ilé-Ìtajà",
+      "rejected": [
+        {
+          "text": "Ilé ìtajà"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Ilé-Ìtajà\" is more standard, clean, and immediately recognizable as shop; [Steward normalization: use the reviewer’s preferred form.]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-72"
+    },
+    "Sitemap": {
+      "target": "Àwòrán Ìtọ́sọ́nà Ojú-Òpó",
+      "rejected": [
+        {
+          "text": "Àwòrán ojúlé"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwòrán Ìtọ́sọ́nà Ojú-Òpó\" is more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-41"
+    },
+    "Spend Zcash": {
+      "target": "Ná Zcash",
+      "rejected": [
+        {
+          "text": "Na Zcash lọwọ"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-89"
+    },
+    "Start Here": {
+      "target": "Bẹ̀rẹ̀ Níbí",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Bẹ̀rẹ̀ Níbí\" means \"Start here\" Well Translated Well translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-31"
+    },
+    "Store": {
+      "target": "Ilé-Ìtajà",
+      "rejected": [
+        {
+          "text": "Ìpamọ́"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Reviewer asked for context. This is the ZecHub merchandise shop at zechub.store; reusing the reviewer-preferred wording from \"Shop\".",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-43"
+    },
+    "Suggested": {
+      "target": "Àbá",
+      "rejected": [
+        {
+          "text": "A dámọ̀ràn"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#common-5"
+    },
+    "Tools": {
+      "target": "Àwọn irinṣẹ́",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Àwọn irinṣẹ́ or \"Ohun èlò\" can be used. Well Translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-29"
+    },
+    "Transactions": {
+      "target": "Àwọn Ìṣípò Owó",
+      "rejected": [
+        {
+          "text": "Àwọn Àdéhùn"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwọn Àdéhùn\" means \"Promises\" which doesn't fit into the description. \"Ìṣípò Owó\" can be used in this case. Àwọn Àdéhùn\" means \"Promises\" which doesn't fit into the description. \"Ìṣípò Owó\" can be used in this case.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-23"
+    },
+    "Transparent Exchange Addresses": {
+      "target": "Àdírẹ́sì Gbangba",
+      "rejected": [
+        {
+          "text": "Àwọn Adirẹsi Àdásílẹ̀"
+        }
+      ],
+      "context": "Base exchange = Pẹpẹ Pàṣípààrọ̀; Transparent Exchange Addresses = Àdírẹ́sì Gbangba per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àdírẹ́sì Gbangba\" means \"Public/transparent Address\" and this best fit in the description Àdírẹ́sì Gbangba\" means \"Public/transparent Address\" and this best fit in the description",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-22"
+    },
+    "Tutorials": {
+      "target": "Àwọn ẹ̀kọ́",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"ẹ̀kọ́\" is suitable for tutorial here Well translated Well Translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-3"
+    },
+    "Unified Addresses": {
+      "target": "Àwọn Àdírẹ́sì Àpapọ̀",
+      "rejected": [
+        {
+          "text": "Unified Addresses"
+        }
+      ],
+      "context": "Base address = Àdírẹ́sì; Unified Addresses = Àwọn Àdírẹ́sì Àpapọ̀ per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-131"
+    },
+    "Use Cases": {
+      "target": "Àwọn Àpẹẹrẹ Ìlò",
+      "rejected": [
+        {
+          "text": "Lo Àwọn Àkọsílẹ̀"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Reviewer 12-05: Use Cases = Àpẹẹrẹ Ìlò. The word \"Use Cases\" can be translated as Àwọn \"Àpẹẹrẹ lílò\" or \"Àwọn Ọ̀nà Ìlò\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-30"
+    },
+    "Use Zcash": {
+      "target": "Lo Zcash",
+      "rejected": [
+        {
+          "text": "Lo owó Zcash"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "| There's no need for the word \"owó\" since we know Zcash is also a form of currency that can be spent",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-15"
+    },
+    "Using Zcash": {
+      "target": "Lílo Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Well translated Well Translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-51"
+    },
+    "Using ZEC in DeFi": {
+      "target": "Lílo ZEC nínú DeFi",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Translated correctly Well translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-55"
+    },
+    "Using ZEC Privately": {
+      "target": "Lílo ZEC ní Ìkọ̀kọ̀",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Well Translated Well translated",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-56"
+    },
+    "Value Pools": {
+      "target": "Àwọn Púùlù Ìníyelórí",
+      "rejected": [
+        {
+          "text": "Value Pools"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Loandword “Púùlù” = “Pool” [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-109"
+    },
+    "Verifying Zcash Releases": {
+      "target": "Ṣíṣe Ìmúdájú ÀwọnẸ̀yà Zcash Tuntun",
+      "rejected": [
+        {
+          "text": "Ṣíṣe àyẹ̀wò àwọn ìtújáde Zcash"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-95"
+    },
+    "Viewing Key Transaction Export": {
+      "target": "Gbigbé Àkọsílẹ̀ Àwọn Ìdúnàádúrà Jáde nípa Lílo Kọ́kọ́rọ́ Ìwòran",
+      "rejected": [
+        {
+          "text": "Gbigbejade Iṣowo Viewing Key"
+        }
+      ],
+      "context": "Base transaction = Ìṣípò Owó; Viewing Key Transaction Export wording per reviewer (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-96"
+    },
+    "Viewing Keys": {
+      "target": "Àwọn Kọ́kọ́rọ́ Ìwòran",
+      "rejected": [
+        {
+          "text": "Viewing Keys"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-132"
+    },
+    "Visual Identity": {
+      "target": "Ìdánimọ̀ Ojú-Ìwòran",
+      "rejected": [
+        {
+          "text": "Àwòrán Ìdánimọ̀"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "They are both correct",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-52"
+    },
+    "Visualizer": {
+      "target": "Irinṣẹ́ Àfihàn",
+      "rejected": [
+        {
+          "text": "Àwòrán-ìwòye"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "It's best we make use of \"Irinṣẹ́ Àfihàn\" because \"Àwòrán-ìwòye\" is more like \"diagram\" or \"Visual Representation of something\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-5"
+    },
+    "Visualizing the Zcash Network": {
+      "target": "Ṣíṣe Àfihàn Nẹ́tíwọ́ọ̀kì Zcash",
+      "rejected": [
+        {
+          "text": "Ṣíṣe àwòrán Ìpínlẹ̀ Zcash"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Ṣíṣe Àfihàn Nẹ́tíwọ́ọ̀kì Zcash\" still preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-65"
+    },
+    "Visualizing Zcash Addresses": {
+      "target": "Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash(À)",
+      "rejected": [
+        {
+          "text": "Fífi ojú wo àwọn Adirẹsi Zcash"
+        }
+      ],
+      "context": "Base address = Àdírẹ́sì; Visualizing Zcash Addresses = Àdírẹ́sì Zcash(À) per reviewer conflicts sheet (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Reviewer 12-05: Visualizing Zcash Addresses uses Àdírẹ́sì Zcash(À). \"Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash\" is more preferable Reviewer 12-05. \"Ṣíṣe Àfihàn Àwọn Àdírẹ́sì Zcash\" is more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-66"
+    },
+    "Wallets": {
+      "target": "Àwọn Àpò Owó",
+      "rejected": [
+        {
+          "text": "Àwọn pọ́ọ̀sì"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The Yoruba word \"pọ́ọ̀sì\" means \"purse\" but it's best we make use of  \"Àpò Owó\" to maintain uniformity. We can now have Yoruba words like \"Àwọn Àpò Owó Kírípítò\" which means \"Crypto wallets\" Zcash Wallets; [Steward consistency: the parent menu already establishes Zcash; use the same short rendering as the other Wallets labels.] \"Àwọn Àpò Owó\" is preferable. We can also have words like \"Àwọn Àpamọ́wọ́\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-1"
+    },
+    "Who Can See Your Payment?": {
+      "target": "Ta Ló Lè Rí Ìsanwó Rẹ?",
+      "rejected": [
+        {
+          "text": "Who Can See Your Payment?"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-116"
+    },
+    "Ywallet FROST Demo": {
+      "target": "Àfihàn FROST Lórí Ywallet",
+      "rejected": [
+        {
+          "text": "Ywallet FROST Àwòṣe"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àfihàn FROST Lórí Ywallet\" is more preferable \"Àfihàn FROST Lórí Ywallet\" is still okay",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-62"
+    },
+    "Zakura Node": {
+      "target": "NódùZakura",
+      "rejected": [
+        {
+          "text": "Zakura Node"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-127"
+    },
+    "Zakura on Akash": {
+      "target": "ZakuralóríAkash",
+      "rejected": [
+        {
+          "text": "Zakura on Akash"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-128"
+    },
+    "Zallet Quick Reference Guide": {
+      "target": "Ìtọ́sọ́nà Ìtọ́kasí Kíákíá fún Zallet",
+      "rejected": [
+        {
+          "text": "Zallet Quick Reference Guide"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-88"
+    },
+    "Zcash Basics": {
+      "target": "Àwọn Ìpìlẹ̀ Zcash",
+      "rejected": [
+        {
+          "text": "Zcash Basics"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-115"
+    },
+    "Zcash Community": {
+      "target": "Àwùjọ Zcash",
+      "rejected": [
+        {
+          "text": "Ìjọ Zcash"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwùjọ Zcash\" is more okay",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-59"
+    },
+    "Zcash Ecosystem Security": {
+      "target": "Ààbò Ètò Àyíká Zcash",
+      "rejected": [
+        {
+          "text": "Ààbò Ìpínlẹ̀ Ọ̀rọ̀-ayé Zcash"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Ààbò Ètò Àyíká Zcash\" is more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-46"
+    },
+    "Zcash Evolution": {
+      "target": "Ìdàgbàsókè Zcash",
+      "rejected": [
+        {
+          "text": "Zcash Evolution"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-120"
+    },
+    "Zcash Governance": {
+      "target": "Ìdarí Zcash",
+      "context": "Base governance = Ìṣàkóso; Zcash Governance = Ìdarí Zcash per reviewer conflicts sheet (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "It's correct. Alternative words like \"Ìṣàkóso Zcash\" can also be used",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-61"
+    },
+    "Zcash Improvement Proposals": {
+      "target": "Àwọn Àbá Ìmúdàgbàsókè Zcash",
+      "rejected": [
+        {
+          "text": "Àwọn Àbá fún Àtúnṣe Zcash"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "They are both correct but \"Àwọn Àbá Ìmúdàgbàsókè Zcash\" is more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-67"
+    },
+    "Zcash Keys": {
+      "target": "Àwọn Kọ́kọ́rọ́ Zcash",
+      "rejected": [
+        {
+          "text": "Zcash Keys"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-113"
+    },
+    "Zcash Library": {
+      "target": "Ilé-Ìkàwé Zcash",
+      "rejected": [
+        {
+          "text": "Zcash Library"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-123"
+    },
+    "Zcash Media": {
+      "target": "Ilé Ìròyìn Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "keep English if \"Zcash Media\" is a project/community Name",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-44"
+    },
+    "Zcash Organizations": {
+      "target": "Àwọn Àjọ Zcash",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Correct Translation Well Translated | [Steward normalization: capitalization aligned with the reviewer’s explicit form.]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-64"
+    },
+    "Zcash Podcasts": {
+      "target": "Àwọn Pọ́díkásì Zcash",
+      "rejected": [
+        {
+          "text": "Àwọn ìtòlẹ́sẹẹsẹ Zcash Podcasts"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "keep English if \"Zcash Podcasts\" is a project/community Name",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-45"
+    },
+    "Zcash Tech": {
+      "target": "Ìmọ̀-Ẹ̀rọ Zcash",
+      "rejected": [
+        {
+          "text": "Zcash Tech"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Ìmọ̀-Ẹ̀rọ Zcash\" translates to Zcash Technology \"Ìmọ̀-Ẹ̀rọ Zcash\" means Zcash Technologyy",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-75"
+    },
+    "Zcash Use Cases": {
+      "target": "Àwọn Àpẹẹrẹ Ìlò Zcash",
+      "context": "Base use case = Àpẹẹrẹ lílò; Zcash Use Cases = Àwọn Àpẹẹrẹ Ìlò Zcash per reviewer conflicts sheet (deliberate split, 12-05).",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Still Preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-74"
+    },
+    "Zcon Archive": {
+      "target": "Àká Ìpamọ́ Zcon",
+      "rejected": [
+        {
+          "text": "Àpamọ́ Zcon"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àká Ìpamọ́ Zcon\" is still more preferable \"Àká Ìpamọ́ Zcon\" is still preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-48"
+    },
+    "Zcon Vozes Archive": {
+      "target": "Àká Ìpamọ́ Zcon Vozes",
+      "rejected": [
+        {
+          "text": "Àpamọ́ Ọ̀rọ̀ Zcon"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àká Ìpamọ́ Zcon Vozes\" is still more okay",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-67"
+    },
+    "Zebra + Zallet on Raspberry Pi 4": {
+      "target": "Zebra+Zallet lórí Raspberry Pi 4",
+      "rejected": [
+        {
+          "text": "Raspberry Pi 4 Full Node (ì í ì ì ì ë ¤)"
+        },
+        {
+          "text": "Zebra + Zallet on Raspberry Pi 4"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "The “+” sign can mean “and” in some contexts which can be translated to “àti” in Yoruba Language but the “+” signshouldn’t betampered withprovided itmeansa code name or file, then it’s best translated as“Zebra+Zallet lórí Raspberry Pi 4“ [returned sheet 12-05] ok [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-34"
+    },
+    "Zebra on Akash": {
+      "target": "Zebra lórí Akash",
+      "rejected": [
+        {
+          "text": "Akash Network Zebra[àtúnṣe _ àtúnṣe àmìọ̀rọ̀]"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "That’s the best Yoruba Translation [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-2"
+    },
+    "Zebra on Raspberry Pi 4": {
+      "target": "Zebra lóríRaspberry Pi 4",
+      "rejected": [
+        {
+          "text": "Raspberry pi 4 Zebra Node (ìkànnì ìkànnì tí wọ́n ń pè ní Zebra)"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Okay [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-35"
+    },
+    "Zebra stack on Raspberry Pi 5": {
+      "target": "Stacki Zebra lórí Raspberry Pi 5",
+      "rejected": [
+        {
+          "text": "Raspberry pi5 Zebra Lightwalletd Zingo ì í ì ì ë ¤ì ' ì ì í êμ¬ë§¤í ì ì ' ë ¤."
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Loanword “Stacki” was used [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-36"
+    },
+    "Zenith Installation": {
+      "target": "Fífi Zenith Sórí Ẹ̀rọ",
+      "rejected": [
+        {
+          "text": "Ìfipèsè Zenith"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Fífi Zenith Sórí Ẹ̀rọ\" is more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-69"
+    },
+    "Zero Knowledge vs Decoy Systems": {
+      "target": "Zero Knowledge vs Decoy Systems",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Ìmọ̀ Nítòkèdì sí Àwọn Ẹ̀rọ Àgbélébùú"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-70"
+    },
+    "Zero-Knowledge vs Decoys": {
+      "target": "Zero-Knowledge vs Decoys",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Ìmọ̀-Kò-Lójú sí Àwọn Ẹ̀tàn Àgbélébùú"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-69"
+    },
+    "Zgo Payment Processor": {
+      "target": "Olùṣètò Ìsanwó Zgo",
+      "rejected": [
+        {
+          "text": "Olùṣiṣẹ́ Ìsanwó Zgo"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Olùṣètò Ìsanwó Zgo\" is more preferable but \"keep English' if \" Zgo Payment Processor\" is the company/organization name. Olùṣètò Ìsanwó Zgo\" is more preferable but \"keep English' if \" Zgo Payment Processor\" is the company/organization name.",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-52"
+    },
+    "Zingolib and Zaino Tutorial": {
+      "target": "Ẹ̀kọ́ Ìtọ́nisọ́nà nípa Zingolib àti Zaino",
+      "rejected": [
+        {
+          "text": "Zingolib àti Zaino Tutorial"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Ẹ̀kọ́ Ìtọ́nisọ́nà nípa Zingolib àti Zaino\" more preferable Ẹ̀kọ́ Ìtọ́nisọ́nà nípa Zingolib àti Zaino\" more preferable",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-68"
+    },
+    "ZIPs & Grants": {
+      "target": "Àwọn Àbá Ìmúdára Zcash(ZIPs) àti Owó Ìtìlẹ́yìn",
+      "rejected": [
+        {
+          "text": "ZIPs & Awọn ẹbun"
+        }
+      ],
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"Àwọn Àbá Ìmúdára Zcash àti Owó Ìtìlẹ́yìn\" is more preferable but if you're considering shorter words we can have something like \"ZIPs àti Owó Ìtìlẹ́yìn\"",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-58"
+    },
+    "zk-SNARK Proofs": {
+      "target": "zk-SNARK Proofs",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English [returned sheet 12-05]",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#menuLabels-110"
+    },
+    "Zkool Multisig": {
+      "target": "Zkool Multisig",
+      "keep_english": true,
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English",
+      "reviewed_by": [
+        "@Hardaeborla"
+      ],
+      "reviewed_at": "2026-12-05",
+      "source": "menus-review-yo.md#navigation-61"
+    }
+  },
+  "changelog": [
+    {
+      "version": 2,
+      "date": "2026-12-05",
+      "summary": "First native review by @Hardaeborla: 62 glossary terms and 164 menu phrases. Style: informal register (o/rẹ; ẹ/yín plural), western numerals, decimal point, typographic quotes, first-use English brackets, tone-marked loanwords. Conflict decisions of 2026-12-05 applied (pool=Púùlù, shielded=Tí a dáàbò bò, Privacy Tools, governance/treasury/top-ups/use-cases/address splits); deliberate rule-3 splits documented with contexts.",
+      "terms": [
+        "address",
+        "block",
+        "blockchain",
+        "bond",
+        "brand",
+        "bridge",
+        "chain",
+        "commitment",
+        "consensus",
+        "cross-chain",
+        "custodial",
+        "dashboard",
+        "decentralized",
+        "developer",
+        "encryption",
+        "exchange",
+        "faucet",
+        "fee",
+        "finalizer",
+        "full-node",
+        "governance",
+        "grant",
+        "halving",
+        "hardware-wallet",
+        "light-client",
+        "memo",
+        "miner",
+        "mining",
+        "network-upgrade",
+        "newsletter",
+        "node",
+        "note",
+        "nullifier",
+        "on-chain",
+        "payment",
+        "permissionless",
+        "pool",
+        "privacy",
+        "proof",
+        "scaling",
+        "seed-phrase",
+        "selective-disclosure",
+        "shielded",
+        "signature",
+        "smart-contract",
+        "spending-key",
+        "staking",
+        "swap",
+        "token",
+        "tools",
+        "top-up",
+        "transaction",
+        "transparent",
+        "treasury",
+        "trusted-setup",
+        "turnstile",
+        "unlinkable",
+        "use-case",
+        "viewing-key",
+        "visualizer",
+        "wallet",
+        "zero-knowledge"
+      ],
+      "phrases": [
+        "Accept Payments",
+        "Akash Network",
+        "Akash Network Zcashd",
+        "All Visualizers",
+        "All languages",
+        "BTCPayServer Plugin",
+        "BTCPayServer Zcash Plugin",
+        "Block Explorers",
+        "Blockchain Explorers",
+        "Brand",
+        "Brave Wallet Guide",
+        "Browse all Ecosystem",
+        "Browse all Guides",
+        "Browse all Learn Zcash",
+        "Browse all Use Zcash",
+        "Browse all articles",
+        "Buying ZEC",
+        "Chain State Explorer",
+        "Close",
+        "CoinHolder Directed Retroactive Grants",
+        "Community",
+        "Community Blogs",
+        "Community Building",
+        "Community Forum",
+        "Community Links",
+        "Community Projects",
+        "Consensus",
+        "Continue reading",
+        "Contribute",
+        "Crosslink Protocol",
+        "Custodial Exchanges",
+        "Cypherpunk Zero NFT",
+        "DAO",
+        "Dashboard",
+        "Data",
+        "Developers",
+        "Donate",
+        "Donations",
+        "Ecosystem",
+        "Ecosystem Dashboard",
+        "Exchanges",
+        "Explore",
+        "Extras",
+        "FAQ",
+        "FROST Threshold Signatures",
+        "Faucets",
+        "For Forks & Maintainers",
+        "Fork zechub",
+        "Fork zechub-wiki",
+        "Free2Z Livestreaming",
+        "Free2z Live",
+        "Freelance Privacy",
+        "Full Explore",
+        "Full Nodes",
+        "Glossary & FAQ's",
+        "Glossary & FAQs",
+        "Governance",
+        "Guides",
+        "Hardened Zebrad",
+        "Hash Function",
+        "How Zcash Is Organized",
+        "How to Participate",
+        "Journalist Privacy",
+        "Keeping Records",
+        "Language",
+        "Learn Zcash",
+        "Memos",
+        "Migration Guide Zcashd To Zebrad Zallet",
+        "Mobile Top Ups",
+        "Monetary Policy",
+        "More",
+        "More orgs",
+        "My First Zcash Workbook",
+        "Navigation",
+        "Network",
+        "Network & Infrastructure",
+        "Network Upgrades",
+        "New User Guide",
+        "Newsletter",
+        "Next",
+        "Next step",
+        "No language found",
+        "Nym Mixnet Wallet Setup",
+        "Nym VPN",
+        "Organizations",
+        "Overview",
+        "Pay for AI",
+        "Payment Processors",
+        "Payment Request URIs",
+        "Places to Spend ZEC",
+        "Podcast",
+        "Post-Quantum Security",
+        "Previous",
+        "Privacy Tools",
+        "Private Community Treasury",
+        "Project Tachyon",
+        "Protocol Parameters",
+        "Raspberry Pi Zcashd Node",
+        "Raspberry Pi Zebra Node",
+        "Raspberry pi5 Zebra Lightwalletd Zingo",
+        "Recovering Funds",
+        "Research",
+        "Search",
+        "Search languages",
+        "Send Money Privately",
+        "Shielded Assets (ZSAs)",
+        "Shielded Pools",
+        "Shop",
+        "Sitemap",
+        "Spend Zcash",
+        "Start Here",
+        "Store",
+        "Suggested",
+        "Tools",
+        "Transactions",
+        "Transparent Exchange Addresses",
+        "Tutorials",
+        "Unified Addresses",
+        "Use Cases",
+        "Use Zcash",
+        "Using ZEC Privately",
+        "Using ZEC in DeFi",
+        "Using Zcash",
+        "Value Pools",
+        "Verifying Zcash Releases",
+        "Viewing Key Transaction Export",
+        "Viewing Keys",
+        "Visual Identity",
+        "Visualizer",
+        "Visualizing Zcash Addresses",
+        "Visualizing the Zcash Network",
+        "Wallets",
+        "Who Can See Your Payment?",
+        "Ywallet FROST Demo",
+        "ZIPs & Grants",
+        "Zakura Node",
+        "Zakura on Akash",
+        "Zallet Quick Reference Guide",
+        "Zcash Basics",
+        "Zcash Community",
+        "Zcash Ecosystem Security",
+        "Zcash Evolution",
+        "Zcash Governance",
+        "Zcash Improvement Proposals",
+        "Zcash Keys",
+        "Zcash Library",
+        "Zcash Media",
+        "Zcash Organizations",
+        "Zcash Podcasts",
+        "Zcash Tech",
+        "Zcash Use Cases",
+        "Zcon Archive",
+        "Zcon Vozes Archive",
+        "Zebra + Zallet on Raspberry Pi 4",
+        "Zebra on Akash",
+        "Zebra on Raspberry Pi 4",
+        "Zebra stack on Raspberry Pi 5",
+        "Zenith Installation",
+        "Zero Knowledge vs Decoy Systems",
+        "Zero-Knowledge vs Decoys",
+        "Zgo Payment Processor",
+        "Zingolib and Zaino Tutorial",
+        "Zkool Multisig",
+        "zk-SNARK Proofs"
+      ]
+    }
+  ]
+}

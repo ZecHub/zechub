@@ -1,6 +1,6 @@
 {
   "locale": "uk",
-  "version": 2,
+  "version": 3,
   "meta": {
     "language_name": "Ukrainian",
     "native_name": "Українська",
@@ -8,10 +8,16 @@
     "script": "Cyrl",
     "dir": "ltr",
     "language_lead": [],
-    "last_review": null
+    "last_review": "2026-12-08"
   },
   "style": {
     "variety": "natural, fluent Ukrainian (Cyrillic script)",
+    "english_in_brackets": "first-use",
+    "loanwords": "keep-english",
+    "capitalise_kept_english_at_sentence_start": true,
+    "numerals": "western",
+    "decimal_separator": "0,5",
+    "quotes": "\"",
     "abbreviations_with_full_stop": [
       "див",
       "ін",
@@ -23,9 +29,100 @@
       "стор",
       "т",
       "тис"
-    ]
+    ],
+    "notes": "Reviewer (register): ви\nReviewer (loanwords): keep-english\nReviewer (numerals): western\nReviewer (decimal_separator): 0,5\nReviewer (quotes): \"\nReviewer (abbreviations_with_full_stop): див, ін, напр, р, рр, стор, т, тис, дол, англ, прибл, макс, мін, пор, рис, табл, екв, сер, шт, п, підп, розд, абз, ст, коп, укр, ред, прим, т. зв, і т. д, і т. ін, і под"
   },
   "terms": {
+    "wallet": {
+      "target": "гаманець",
+      "forms": [
+        "гаманець"
+      ],
+      "context": "standalone word for a wallet app/product; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "the word should be written with a lower-case letter",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-1"
+    },
+    "shielded": {
+      "target": "захищений",
+      "forms": [
+        "захищений"
+      ],
+      "rejected": [
+        {
+          "text": "shielded"
+        }
+      ],
+      "context": "standalone adjective; compound page labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Could be \"захищена\", \"захищено\" depends on feminine or neuter next word",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-2"
+    },
+    "transaction": {
+      "target": "транзакція",
+      "forms": [
+        "транзакція"
+      ],
+      "context": "standalone word; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-3"
+    },
+    "privacy": {
+      "target": "приватність",
+      "forms": [
+        "приватність"
+      ],
+      "context": "standalone noun; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-5"
+    },
+    "pool": {
+      "target": "пул",
+      "forms": [
+        "пул"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-6"
+    },
+    "proof": {
+      "target": "доказ",
+      "forms": [
+        "доказ"
+      ],
+      "context": "standalone word; zk-SNARK handled as a brand-like label",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-10"
+    },
     "node": {
       "target": "вузол",
       "forms": [
@@ -52,6 +149,3555 @@
       ],
       "reviewed_at": "2026-10-10",
       "source": "prompt_head_uk.txt"
+    },
+    "transparent": {
+      "target": "прозорий",
+      "forms": [
+        "прозорий"
+      ],
+      "context": "standalone adjective; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-12"
+    },
+    "exchange": {
+      "target": "біржа",
+      "forms": [
+        "біржа"
+      ],
+      "context": "standalone noun (a venue); compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-16"
+    },
+    "memo": {
+      "target": "примітка",
+      "forms": [
+        "примітка"
+      ],
+      "rejected": [
+        {
+          "text": "memo"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Translation is more clear in the context",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-19"
+    },
+    "viewing-key": {
+      "target": "ключ перегляду",
+      "forms": [
+        "ключ перегляду"
+      ],
+      "rejected": [
+        {
+          "text": "viewing key"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Actual translation",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-26"
+    },
+    "fee": {
+      "target": "комісія",
+      "forms": [
+        "комісія"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-22"
+    },
+    "swap": {
+      "target": "обмін",
+      "forms": [
+        "обмін"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-27"
+    },
+    "custodial": {
+      "target": "кастодіальний",
+      "forms": [
+        "кастодіальний"
+      ],
+      "context": "standalone adjective; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-18"
+    },
+    "zero-knowledge": {
+      "target": "нульове розголошення",
+      "forms": [
+        "нульове розголошення"
+      ],
+      "context": "standalone term; compound page titles render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-23"
+    },
+    "network-upgrade": {
+      "target": "оновлення мережі",
+      "forms": [
+        "оновлення мережі"
+      ],
+      "context": "protocol event term; not the top-menu label",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-32"
+    },
+    "mining": {
+      "target": "майнінг",
+      "forms": [
+        "майнінг"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-20"
+    },
+    "miner": {
+      "target": "майнер",
+      "forms": [
+        "майнер"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-39"
+    },
+    "full-node": {
+      "target": "повний вузол",
+      "forms": [
+        "повний вузол"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-34"
+    },
+    "turnstile": {
+      "target": "турнікет",
+      "forms": [
+        "турнікет"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-37"
+    },
+    "spending-key": {
+      "target": "ключ витрачання",
+      "forms": [
+        "ключ витрачання"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-38"
+    },
+    "seed-phrase": {
+      "target": "seed-фраза",
+      "forms": [
+        "seed-фраза"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-50"
+    },
+    "light-client": {
+      "target": "легкий клієнт",
+      "forms": [
+        "легкий клієнт"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-55"
+    },
+    "token": {
+      "target": "токен",
+      "forms": [
+        "токен"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "English word is more clear here",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-28"
+    },
+    "chain": {
+      "target": "ланцюг",
+      "forms": [
+        "ланцюг"
+      ],
+      "context": "standalone word; standalone use only",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Steward: rule-3 split vs on-chain (ончейн) is deliberate — different Ukrainian words.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-11"
+    },
+    "cross-chain": {
+      "target": "міжланцюговий",
+      "forms": [
+        "міжланцюговий"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "English looks more natural here",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-52"
+    },
+    "faucet": {
+      "target": "криптокран",
+      "forms": [
+        "криптокран"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A bit better translated",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-49"
+    },
+    "developer": {
+      "target": "розробник",
+      "forms": [
+        "розробник"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-33"
+    },
+    "dashboard": {
+      "target": "панель",
+      "forms": [
+        "панель"
+      ],
+      "context": "standalone software dashboard; compound labels translate independently",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-51"
+    },
+    "visualizer": {
+      "target": "візуалізатор",
+      "forms": [
+        "візуалізатор"
+      ],
+      "rejected": [
+        {
+          "text": "visualizer"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Translation here looks more natural",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-62"
+    },
+    "use-case": {
+      "target": "варіант використання",
+      "forms": [
+        "варіант використання"
+      ],
+      "context": "standalone term; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-53"
+    },
+    "brand": {
+      "target": "бренд",
+      "forms": [
+        "бренд"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-61"
+    },
+    "treasury": {
+      "target": "скарбниця",
+      "forms": [
+        "скарбниця"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-57"
+    },
+    "top-up": {
+      "target": "поповнення",
+      "forms": [
+        "поповнення"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-58"
+    },
+    "tools": {
+      "target": "інструменти",
+      "forms": [
+        "інструменти"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-25"
+    },
+    "newsletter": {
+      "target": "розсилка",
+      "forms": [
+        "розсилка"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-45"
+    },
+    "address": {
+      "target": "адреса",
+      "forms": [
+        "адреса"
+      ],
+      "rejected": [
+        {
+          "text": "Поштова адреса"
+        }
+      ],
+      "context": "standalone word; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"Поштова\" could be used only for post address (i.e. when brief sending)",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-4"
+    },
+    "block": {
+      "target": "блок",
+      "forms": [
+        "блок"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-7"
+    },
+    "blockchain": {
+      "target": "Блокчейн",
+      "forms": [
+        "Блокчейн"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "English is a common and more natural word",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-15"
+    },
+    "signature": {
+      "target": "підпис",
+      "forms": [
+        "підпис"
+      ],
+      "rejected": [
+        {
+          "text": "Автограф"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"Автограф\" usually used for human written signature in some document, \"підпис\" could be used also in electronic communications, etc",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-17"
+    },
+    "commitment": {
+      "target": "Commitment",
+      "keep_english": true,
+      "forms": [
+        "Commitment",
+        "commitment",
+        "commitments",
+        "Commitments"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-21"
+    },
+    "nullifier": {
+      "target": "нуліфікатор",
+      "forms": [
+        "нуліфікатор"
+      ],
+      "rejected": [
+        {
+          "text": "Nullifier"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Better to translate it from English here",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-40"
+    },
+    "note": {
+      "target": "note",
+      "keep_english": true,
+      "forms": [
+        "note",
+        "Note",
+        "notes",
+        "Notes"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-13"
+    },
+    "trusted-setup": {
+      "target": "церемонія довіреного налаштування",
+      "forms": [
+        "церемонія довіреного налаштування"
+      ],
+      "rejected": [
+        {
+          "text": "trusted setup"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Both English and Ukrainian words looks good here.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-46"
+    },
+    "consensus": {
+      "target": "консенсус",
+      "forms": [
+        "консенсус"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "should be written with a lower-case letter",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-29"
+    },
+    "governance": {
+      "target": "управління",
+      "forms": [
+        "управління"
+      ],
+      "context": "standalone word; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-36"
+    },
+    "grant": {
+      "target": "grant",
+      "keep_english": true,
+      "forms": [
+        "grant",
+        "Grant",
+        "grants",
+        "Grants"
+      ],
+      "context": "standalone word; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-24"
+    },
+    "halving": {
+      "target": "халвінг",
+      "forms": [
+        "халвінг"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "English word is more natural here",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-43"
+    },
+    "staking": {
+      "target": "стейкінг",
+      "forms": [
+        "стейкінг"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-30"
+    },
+    "finalizer": {
+      "target": "фіналізатор",
+      "forms": [
+        "фіналізатор"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-44"
+    },
+    "bond": {
+      "target": "бонд",
+      "forms": [
+        "бонд"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-47"
+    },
+    "encryption": {
+      "target": "шифрування",
+      "forms": [
+        "шифрування"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-14"
+    },
+    "decentralized": {
+      "target": "децентралізований",
+      "forms": [
+        "децентралізований"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-31"
+    },
+    "on-chain": {
+      "target": "ончейн",
+      "forms": [
+        "ончейн"
+      ],
+      "context": "attribute describing activity recorded on the blockchain",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Steward: rule-3 split vs chain (ланцюг) is deliberate — loanword attribute.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-35"
+    },
+    "bridge": {
+      "target": "міст",
+      "forms": [
+        "міст"
+      ],
+      "rejected": [
+        {
+          "text": "Віадук"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "\"Віадук\" is correct for road case, while \"міст\" could be used also in IT as well",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-42"
+    },
+    "payment": {
+      "target": "платіж",
+      "forms": [
+        "платіж"
+      ],
+      "context": "standalone word; compound labels render freely",
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-8"
+    },
+    "smart-contract": {
+      "target": "смартконтракт",
+      "forms": [
+        "смартконтракт"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-54"
+    },
+    "unlinkable": {
+      "target": "непов’язуваний",
+      "forms": [
+        "непов’язуваний"
+      ],
+      "rejected": [
+        {
+          "text": "неможливо пов’язати"
+        }
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "A bit better translation",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-60"
+    },
+    "permissionless": {
+      "target": "permissionless",
+      "keep_english": true,
+      "forms": [
+        "permissionless",
+        "Permissionless"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-59"
+    },
+    "scaling": {
+      "target": "масштабування",
+      "forms": [
+        "масштабування"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-48"
+    },
+    "selective-disclosure": {
+      "target": "вибіркове розкриття",
+      "forms": [
+        "вибіркове розкриття"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-56"
+    },
+    "hardware-wallet": {
+      "target": "апаратний гаманець",
+      "forms": [
+        "апаратний гаманець"
+      ],
+      "applies_to": "both",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-41"
+    }
+  },
+  "phrases": {
+    "Accept Payments": {
+      "target": "Приймайте платежі",
+      "rejected": [
+        {
+          "text": "Приймати платежі"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: imperative for an action label. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-32"
+    },
+    "Addresses & assets": {
+      "target": "Адреси й активи",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-256"
+    },
+    "Akash Network": {
+      "target": "Akash Network",
+      "keep_english": true,
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-60"
+    },
+    "Akash Network Zcashd": {
+      "target": "Мережа Akash Zcashd",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-189"
+    },
+    "All languages": {
+      "target": "All languages",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Усі мови"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-239"
+    },
+    "All Visualizers": {
+      "target": "Усі візуалізатори",
+      "rejected": [
+        {
+          "text": "All Visualizers"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-198"
+    },
+    "Block Explorers": {
+      "target": "Блок-експлорери",
+      "rejected": [
+        {
+          "text": "Оглядачі блокчейна"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: his menuLabels correction; compact established loanword. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-20"
+    },
+    "Blockchain Explorers": {
+      "target": "Оглядачі блокчейну",
+      "rejected": [
+        {
+          "text": "Блокчейн-експлорери"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Consistent with other translations",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-64"
+    },
+    "Bounties": {
+      "target": "Завдання з винагородою",
+      "rejected": [
+        {
+          "text": "Баунті"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved). Display is selected by src/components/Navigation/Navigation.tsx / mobile drawer. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-298"
+    },
+    "Brand": {
+      "target": "Бренд",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-50"
+    },
+    "Brave Wallet Guide": {
+      "target": "Посібник із Brave Wallet",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-188"
+    },
+    "Browse all articles": {
+      "target": "Переглянути усі статті",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-229"
+    },
+    "Browse all Ecosystem": {
+      "target": "Переглянути всю екосистему",
+      "rejected": [
+        {
+          "text": "Уся екосистема"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-228"
+    },
+    "Browse all Guides": {
+      "target": "Усі посібники",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-193"
+    },
+    "Browse all Learn Zcash": {
+      "target": "Усі матеріали про Zcash",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-227"
+    },
+    "Browse all Use Zcash": {
+      "target": "Усе про використання Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-191"
+    },
+    "BTCPayServer Plugin": {
+      "target": "Плагін BTCPayServer",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-65"
+    },
+    "BTCPayServer Zcash Plugin": {
+      "target": "Плагін Zcash для BTCPayServer",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-4"
+    },
+    "Builders": {
+      "target": "Розробники",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/components/Navigation/Navigation.tsx / mobile drawer. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-297"
+    },
+    "Buying ZEC": {
+      "target": "Купівля ZEC",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: section-heading form for a label. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-16"
+    },
+    "Calls and events": {
+      "target": "Зустрічі та події",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-293"
+    },
+    "chain": {
+      "target": "ланцюг",
+      "forms": [
+        "ланцюг"
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "English is more natural here",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-11"
+    },
+    "Chain State Explorer": {
+      "target": "Оглядач стану блокчейну",
+      "rejected": [
+        {
+          "text": "Chain State Explorer"
+        }
+      ],
+      "context": "tool name; uses блокчейн, not the standalone ланцюг",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-220"
+    },
+    "Close": {
+      "target": "Закрити",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-236"
+    },
+    "Close menu": {
+      "target": "Закрити меню",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/components/Navigation/Navigation.tsx. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-303"
+    },
+    "CoinHolder Directed Retroactive Grants": {
+      "target": "Ретроактивні гранти, спрямовані CoinHolder",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-51"
+    },
+    "Community": {
+      "target": "Спільнота",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward: UI-context split (drawer/submenu vs top menu); Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-11"
+    },
+    "Community Blogs": {
+      "target": "Блоги спільноти",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-40"
+    },
+    "Community Building": {
+      "target": "Community Building",
+      "keep_english": true,
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-80"
+    },
+    "Community Forum": {
+      "target": "Форум спільноти",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-42"
+    },
+    "Community Links": {
+      "target": "Посилання спільноти",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-41"
+    },
+    "Community Projects": {
+      "target": "Проєкти спільноти",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-43"
+    },
+    "Consensus": {
+      "target": "Консенсус",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-202"
+    },
+    "Continue reading": {
+      "target": "Продовжити читання",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-230"
+    },
+    "Contribute": {
+      "target": "Зробити внесок",
+      "rejected": [
+        {
+          "text": "Долучайтеся"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: section-heading form for menu entries; his menuLabels/exploreMenu rows. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-12"
+    },
+    "Crosslink Protocol": {
+      "target": "Протокол Crosslink",
+      "rejected": [
+        {
+          "text": "Crosslink Protocol"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-212"
+    },
+    "Cryptography": {
+      "target": "Криптографія",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-255"
+    },
+    "Custodial Exchanges": {
+      "target": "Кастодіальні біржі",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-74"
+    },
+    "Cypherpunk Zero NFT": {
+      "target": "Cypherpunk Zero NFT",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-47"
+    },
+    "DAO": {
+      "target": "DAO",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-6"
+    },
+    "Dashboard": {
+      "target": "Панель керування",
+      "rejected": [
+        {
+          "text": "Панель приладів"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward: navigation row OK'd the car-instrument trap (Панель приладів); software UI uses Панель керування, as in his own frontend row #295. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-13"
+    },
+    "Data": {
+      "target": "Data",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-194"
+    },
+    "DeFi & swaps": {
+      "target": "DeFi та обміни",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-262"
+    },
+    "Deploy on Akash": {
+      "target": "Розгортання на Akash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-272"
+    },
+    "Developer tools": {
+      "target": "Інструменти розробника",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-263"
+    },
+    "Developers": {
+      "target": "Розробники",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-10"
+    },
+    "Donate": {
+      "target": "Пожертвувати",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-8"
+    },
+    "Donations": {
+      "target": "Пожертви",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-37"
+    },
+    "Ecosystem": {
+      "target": "Екосистема",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-39"
+    },
+    "Ecosystem Dashboard": {
+      "target": "Ecosystem Dashboard",
+      "keep_english": true,
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-196"
+    },
+    "Exchanges": {
+      "target": "Біржі",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-19"
+    },
+    "Explore": {
+      "target": "Огляд",
+      "rejected": [
+        {
+          "text": "Досліджуйте"
+        },
+        {
+          "text": "Дослідити"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: single form per label; Огляд matches the top-menu heading. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-9"
+    },
+    "Explore the network": {
+      "target": "Оглянути мережу",
+      "rejected": [
+        {
+          "text": "Дослідити мережу"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-275"
+    },
+    "Extras": {
+      "target": "Додатково",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-18"
+    },
+    "FAQ": {
+      "target": "FAQ",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-215"
+    },
+    "Faucets": {
+      "target": "Криптокрани",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: his correction of the кран rows, plural for the menu. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-17"
+    },
+    "For Forks & Maintainers": {
+      "target": "Для форків і супровідників",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#exploreMenu-13"
+    },
+    "Fork zechub": {
+      "target": "Форк zechub",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#exploreMenu-15"
+    },
+    "Fork zechub-wiki": {
+      "target": "Форк zechub-wiki",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#exploreMenu-14"
+    },
+    "Free2z Live": {
+      "target": "Free2z Live",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-53"
+    },
+    "Free2Z Livestreaming": {
+      "target": "Free2Z Прямі трансляції",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-182"
+    },
+    "Freelance Privacy": {
+      "target": "Приватність для фрилансерів",
+      "rejected": [
+        {
+          "text": "Фрилансова приватність"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: 'for X' pattern; parallels Journalist Privacy. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-33"
+    },
+    "FROST Threshold Signatures": {
+      "target": "Порогові підписи FROST",
+      "rejected": [
+        {
+          "text": "FROST Threshold Signatures"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-224"
+    },
+    "Full Explore": {
+      "target": "Повний огляд",
+      "rejected": [
+        {
+          "text": "Повне дослідження"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Better for this case",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#exploreMenu-1"
+    },
+    "Full Nodes": {
+      "target": "Повні вузли",
+      "rejected": [
+        {
+          "text": "Full Nodes"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-216"
+    },
+    "Get started": {
+      "target": "Розпочати",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved). Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-247"
+    },
+    "Getting started": {
+      "target": "Початок роботи",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-264"
+    },
+    "Glossary & FAQ's": {
+      "target": "Глосарій і FAQ",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-78"
+    },
+    "Glossary & FAQs": {
+      "target": "Глосарій і FAQ",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#exploreMenu-11"
+    },
+    "Go deeper": {
+      "target": "Дізнатися більше",
+      "rejected": [
+        {
+          "text": "Заглибтеся"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved). Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-243"
+    },
+    "Governance": {
+      "target": "Управління",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-4"
+    },
+    "Governance and security": {
+      "target": "Врядування та безпека",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-291"
+    },
+    "Guides": {
+      "target": "Посібники",
+      "rejected": [
+        {
+          "text": "Керівництва"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: top-menu form; his Browse-all note also uses посібники. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-2"
+    },
+    "Hardened Zebrad": {
+      "target": "Зміцнений Zebrad",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-183"
+    },
+    "Hash Function": {
+      "target": "Хеш-функція",
+      "rejected": [
+        {
+          "text": "Hash Function"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-203"
+    },
+    "How to Participate": {
+      "target": "Як взяти участь",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-24"
+    },
+    "How Zcash Is Organized": {
+      "target": "Як влаштований Zcash",
+      "rejected": [
+        {
+          "text": "How Zcash Is Organized"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-210"
+    },
+    "How Zcash works": {
+      "target": "Як працює Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-242"
+    },
+    "Journalist Privacy": {
+      "target": "Приватність для журналістів",
+      "rejected": [
+        {
+          "text": "Приватність журналістів"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: 'for X' pattern; parallels Freelance Privacy. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-34"
+    },
+    "Keeping Records": {
+      "target": "Ведення обліку",
+      "rejected": [
+        {
+          "text": "Ведення записів"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: облік = bookkeeping, closer to the page's sense than запис. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-35"
+    },
+    "Language": {
+      "target": "Language",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Мова"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-234"
+    },
+    "Learn Zcash": {
+      "target": "Вивчити Zcash",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-205"
+    },
+    "Live data": {
+      "target": "Дані в реальному часі",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-253"
+    },
+    "Media": {
+      "target": "Медіа",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-277"
+    },
+    "Media & events": {
+      "target": "Медіа та події",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-251"
+    },
+    "Memos": {
+      "target": "Примітки",
+      "rejected": [
+        {
+          "text": "Мемо"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Real translation Correct translation",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-24"
+    },
+    "Migration Guide Zcashd To Zebrad Zallet": {
+      "target": "Посібник з міграції Zcashd до Zebrad Zallet",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-184"
+    },
+    "Mining": {
+      "target": "Mining",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-288"
+    },
+    "Mobile Top Ups": {
+      "target": "Поповнення мобільного",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-25"
+    },
+    "Monetary Policy": {
+      "target": "Монетарна політика",
+      "rejected": [
+        {
+          "text": "Monetary Policy"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-209"
+    },
+    "More": {
+      "target": "Більше",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward: UI-context split (drawer/submenu vs top menu); Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-14"
+    },
+    "More orgs": {
+      "target": "Інші організації",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-192"
+    },
+    "My First Zcash Workbook": {
+      "target": "Мій перший робочий зошит Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-185"
+    },
+    "Navigation": {
+      "target": "Навігація",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#sideMenu-1"
+    },
+    "Network": {
+      "target": "Мережа",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-195"
+    },
+    "Network & Infrastructure": {
+      "target": "Мережа та інфраструктура",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-199"
+    },
+    "Network Upgrades": {
+      "target": "Оновлення мережі",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-221"
+    },
+    "New User Guide": {
+      "target": "Посібник для нових користувачів",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-208"
+    },
+    "Newsletter": {
+      "target": "Розсилка",
+      "rejected": [
+        {
+          "text": "Інформаційний бюлетень"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Better translation here",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-7"
+    },
+    "Next": {
+      "target": "Далі",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-232"
+    },
+    "Next step": {
+      "target": "Наступний крок",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-233"
+    },
+    "No language found": {
+      "target": "Мову не знайдено",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-240"
+    },
+    "Nym Mixnet Wallet Setup": {
+      "target": "Nym Mixnet Wallet Setup",
+      "keep_english": true,
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-81"
+    },
+    "Nym VPN": {
+      "target": "Nym VPN",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-54"
+    },
+    "on-chain": {
+      "target": "ончейн",
+      "forms": [
+        "ончейн"
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "English is more natural here",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "glossary-review-uk.md#terms-35"
+    },
+    "Open menu": {
+      "target": "Відкрити меню",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/components/Navigation/Navigation.tsx. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-302"
+    },
+    "Organizations": {
+      "target": "Організації",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-49"
+    },
+    "Organizations & governance": {
+      "target": "Організації та врядування",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-252"
+    },
+    "Overview": {
+      "target": "Огляд",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward: UI-context split (drawer/submenu vs top menu); Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-72"
+    },
+    "Pages": {
+      "target": "Сторінки",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved). Display is selected by src/components/Navigation/Navigation.tsx / mobile drawer. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-300"
+    },
+    "Pay and get paid": {
+      "target": "Платити й отримувати платежі",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-285"
+    },
+    "Pay for AI": {
+      "target": "Оплата ШІ",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-79"
+    },
+    "Payment Processors": {
+      "target": "Платіжні процесори",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-27"
+    },
+    "Payment Request URIs": {
+      "target": "URI запиту платежу",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-26"
+    },
+    "Payments & creators": {
+      "target": "Платежі й автори",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-261"
+    },
+    "Payments and DeFi": {
+      "target": "Платежі та DeFi",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-269"
+    },
+    "Places to Spend ZEC": {
+      "target": "Місця, де можна витратити ZEC",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-181"
+    },
+    "Podcast": {
+      "target": "Подкаст",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-33"
+    },
+    "Post-Quantum Security": {
+      "target": "Постквантова безпека",
+      "rejected": [
+        {
+          "text": "Post-Quantum Security"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-226"
+    },
+    "Preferences": {
+      "target": "Налаштування",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/components/Navigation/Navigation.tsx.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-301"
+    },
+    "Previous": {
+      "target": "Назад",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-231"
+    },
+    "Privacy": {
+      "target": "Приватність",
+      "rejected": [
+        {
+          "text": "Privacy"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-267"
+    },
+    "Privacy & networks": {
+      "target": "Приватність і мережі",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-260"
+    },
+    "Privacy Tools": {
+      "target": "Інструменти приватності",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-77"
+    },
+    "Private Community Treasury": {
+      "target": "Приватна скарбниця спільноти",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-36"
+    },
+    "Project Tachyon": {
+      "target": "Проєкт Tachyon",
+      "rejected": [
+        {
+          "text": "Project Tachyon"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-213"
+    },
+    "Protocol": {
+      "target": "Протокол",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-254"
+    },
+    "Protocol Parameters": {
+      "target": "Protocol Parameters",
+      "keep_english": true,
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-197"
+    },
+    "Raspberry Pi Zcashd Node": {
+      "target": "Вузол Raspberry Pi Zcashd",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-57"
+    },
+    "Raspberry Pi Zebra Node": {
+      "target": "Вузол Raspberry Pi Zebra",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-59"
+    },
+    "Raspberry pi5 Zebra Lightwalletd Zingo": {
+      "target": "Raspberry pi5 Zebra Lightwalletd Zingo",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Keep English, but use caplital \"P\" for \"Pi\" model here.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-58"
+    },
+    "Recovering Funds": {
+      "target": "Відновлення коштів",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-28"
+    },
+    "Reference": {
+      "target": "Довідник",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-245"
+    },
+    "Research": {
+      "target": "Дослідження",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-39"
+    },
+    "Run a node": {
+      "target": "Запустити вузол",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-257"
+    },
+    "Search": {
+      "target": "Пошук",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-235"
+    },
+    "Search languages": {
+      "target": "Search languages",
+      "keep_english": true,
+      "rejected": [
+        {
+          "text": "Пошук мов"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-237"
+    },
+    "Sections": {
+      "target": "Розділи",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/components/Navigation/Navigation.tsx. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-305"
+    },
+    "Send Money Privately": {
+      "target": "Надіслати гроші приватно",
+      "rejected": [
+        {
+          "text": "Надсилайте гроші приватно"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "More correct translation \"Надсилайте\" more ads oriented translation",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-38"
+    },
+    "Shielded Assets (ZSAs)": {
+      "target": "Shielded Assets (ZSAs)",
+      "keep_english": true,
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-225"
+    },
+    "Shielded Pools": {
+      "target": "Захищені пули",
+      "rejected": [
+        {
+          "text": "Shielded Pools"
+        },
+        {
+          "text": "Shielded пули"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: full Ukrainian; his navigation note. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-21"
+    },
+    "Shop": {
+      "target": "Магазин",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-73"
+    },
+    "Sitemap": {
+      "target": "Мапа сайту",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-42"
+    },
+    "Spend & pay": {
+      "target": "Витрати та платежі",
+      "rejected": [
+        {
+          "text": "Покупки й платежі"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-248"
+    },
+    "Spend Zcash": {
+      "target": "Витратити Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-180"
+    },
+    "Start Here": {
+      "target": "Почніть тут",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-31"
+    },
+    "Start here": {
+      "target": "Почніть тут",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved). Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-241"
+    },
+    "Store": {
+      "target": "Магазин",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-44"
+    },
+    "Suggested": {
+      "target": "Рекомендовані",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-238"
+    },
+    "Swaps and exchanges": {
+      "target": "Обміни та біржі",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-283"
+    },
+    "Toggle theme": {
+      "target": "Змінити тему",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/components/Navigation/Navigation.tsx. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-304"
+    },
+    "Tools": {
+      "target": "Інструменти",
+      "rejected": [
+        {
+          "text": "Начиння"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: his correction of Начиння. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-29"
+    },
+    "Transactions": {
+      "target": "Транзакції",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-23"
+    },
+    "Transparent Exchange Addresses": {
+      "target": "Прозорі біржові адреси",
+      "rejected": [
+        {
+          "text": "Прозорі адреси бірж"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: adjective-first reads naturally. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-22"
+    },
+    "Tutorials": {
+      "target": "Посібники",
+      "rejected": [
+        {
+          "text": "Навчальні матеріали"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: matches Guides and his submenu rows. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-3"
+    },
+    "Understand": {
+      "target": "Розібратися",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-249"
+    },
+    "Understand Zcash": {
+      "target": "Зрозуміти Zcash",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-279"
+    },
+    "Unified Addresses": {
+      "target": "Уніфіковані адреси",
+      "rejected": [
+        {
+          "text": "Unified Addresses"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-222"
+    },
+    "Upgrade & verify": {
+      "target": "Оновлення й перевірка",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-258"
+    },
+    "Use Cases": {
+      "target": "Варіанти використання",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-30"
+    },
+    "Use Zcash": {
+      "target": "Використання Zcash",
+      "rejected": [
+        {
+          "text": "Користуйтеся Zcash"
+        },
+        {
+          "text": "Використовуйте Zcash"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: nominal heading form. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-15"
+    },
+    "Using Zcash": {
+      "target": "Використання Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-52"
+    },
+    "Using ZEC in DeFi": {
+      "target": "Використання ZEC у DeFi",
+      "rejected": [
+        {
+          "text": "Використання ZEC у дефіле"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "\"дефіле\" is completely different word",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-55"
+    },
+    "Using ZEC Privately": {
+      "target": "Приватне використання ZEC",
+      "rejected": [
+        {
+          "text": "Використання ZEC приватно"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: nominal heading style. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-56"
+    },
+    "Value Pools": {
+      "target": "Пули вартості",
+      "rejected": [
+        {
+          "text": "Value Pools"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-200"
+    },
+    "Verifying Zcash Releases": {
+      "target": "Перевірка релізів Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-186"
+    },
+    "Viewing Key Transaction Export": {
+      "target": "Експорт транзакцій Viewing Key",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current website/dictionary rendering (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-187"
+    },
+    "Viewing Keys": {
+      "target": "Ключі перегляду",
+      "rejected": [
+        {
+          "text": "Viewing Keys"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-223"
+    },
+    "Visual Identity": {
+      "target": "Візуальна ідентичність",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-53"
+    },
+    "Visualize": {
+      "target": "Візуалізація",
+      "rejected": [
+        {
+          "text": "Візуалізації"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-244"
+    },
+    "Visualizer": {
+      "target": "Візуалізатор",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward: UI-context split (drawer/submenu vs top menu); Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-5"
+    },
+    "Visualizing the Zcash Network": {
+      "target": "Візуалізація мережі Zcash",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-66"
+    },
+    "Visualizing Zcash Addresses": {
+      "target": "Візуалізація адрес Zcash",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-67"
+    },
+    "Wallets": {
+      "target": "Гаманці",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-1"
+    },
+    "Wallets & signing": {
+      "target": "Гаманці й підписання",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/navigation.ts / GroupedLinks.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-259"
+    },
+    "Wallets and hardware": {
+      "target": "Гаманці й обладнання",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-265"
+    },
+    "Who Can See Your Payment?": {
+      "target": "Хто може бачити ваш платіж?",
+      "rejected": [
+        {
+          "text": "Who Can See Your Payment?"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-207"
+    },
+    "Ywallet FROST Demo": {
+      "target": "Демо Ywallet FROST",
+      "rejected": [
+        {
+          "text": "Демонстрація Ywallet FROST"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: compact UI label. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-63"
+    },
+    "Zakura Node": {
+      "target": "Вузол Zakura",
+      "rejected": [
+        {
+          "text": "Zakura Node"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-218"
+    },
+    "Zakura on Akash": {
+      "target": "Zakura on Akash",
+      "keep_english": true,
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-219"
+    },
+    "Zallet Quick Reference Guide": {
+      "target": "Zallet Quick Reference Guide",
+      "keep_english": true,
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-179"
+    },
+    "Zcash Basics": {
+      "target": "Основи Zcash",
+      "rejected": [
+        {
+          "text": "Zcash Basics"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-206"
+    },
+    "Zcash Community": {
+      "target": "Спільнота Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-60"
+    },
+    "Zcash Ecosystem Security": {
+      "target": "Безпека екосистеми Zcash",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-46"
+    },
+    "Zcash Evolution": {
+      "target": "Еволюція Zcash",
+      "rejected": [
+        {
+          "text": "Zcash Evolution"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-211"
+    },
+    "Zcash Governance": {
+      "target": "Управління Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-62"
+    },
+    "Zcash Improvement Proposals": {
+      "target": "Пропозиції щодо вдосконалення Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-68"
+    },
+    "Zcash Keys": {
+      "target": "Ключі Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Reuses current same-label dictionary wording (not native-approved).",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-204"
+    },
+    "Zcash Library": {
+      "target": "Бібліотека Zcash",
+      "rejected": [
+        {
+          "text": "Zcash Library"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-214"
+    },
+    "Zcash Media": {
+      "target": "Медіа Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-44"
+    },
+    "Zcash Organizations": {
+      "target": "Організації Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-65"
+    },
+    "Zcash Podcasts": {
+      "target": "Подкасти Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-45"
+    },
+    "Zcash Tech": {
+      "target": "Технології Zcash",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-76"
+    },
+    "Zcash Use Cases": {
+      "target": "Варіанти використання Zcash",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-75"
+    },
+    "Zcon Archive": {
+      "target": "Архів Zcon",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-48"
+    },
+    "Zcon Vozes Archive": {
+      "target": "Архів Zcon Vozes",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-68"
+    },
+    "Zebra + Zallet on Raspberry Pi 4": {
+      "target": "Повний вузол на Raspberry Pi 4",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward: UI-context split (drawer/submenu vs top menu); Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-35"
+    },
+    "Zebra on Akash": {
+      "target": "Akash Network Zebra",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-2"
+    },
+    "Zebra on Raspberry Pi 4": {
+      "target": "Вузол Zebra на Raspberry Pi 4",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-36"
+    },
+    "Zebra stack on Raspberry Pi 5": {
+      "target": "Raspberry Pi5 Zebra Lightwalletd Zingo",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Capital \"P\" in \"Pi\"",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-37"
+    },
+    "ZecHub and resources": {
+      "target": "ZecHub і ресурси",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / ContinueReading. Currently source-only/hardcoded: accepting a word does not localize this component by itself. Context (not reviewer answer): Coordinator/AI draft suggestion, not native-approved. Display is selected by src/constants/readingPaths.ts / SideMenu.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-281"
+    },
+    "Zenith Installation": {
+      "target": "Встановлення Zenith",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-70"
+    },
+    "Zero Knowledge vs Decoy Systems": {
+      "target": "Системи нульового розголошення vs системи-обманки",
+      "rejected": [
+        {
+          "text": "Нульове розголошення знань проти систем-приманок"
+        }
+      ],
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: his menuLabels form; consistent with нульове розголошення. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-71"
+    },
+    "Zero-Knowledge vs Decoys": {
+      "target": "Нульове розголошення проти систем із приманками",
+      "rejected": [
+        {
+          "text": "Нульове розголошення vs приманки"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Consistent translation with other places",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-70"
+    },
+    "Zgo Payment Processor": {
+      "target": "Платіжний процесор Zgo",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-52"
+    },
+    "Zingolib and Zaino Tutorial": {
+      "target": "Посібник із Zingolib та Zaino",
+      "rejected": [
+        {
+          "text": "Посібник з Zingolib і Zaino"
+        }
+      ],
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Steward unification: Unify: із/та before consonant clusters. Gianni approved 2026-12-08.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-69"
+    },
+    "ZIPs & Grants": {
+      "target": "ZIPs і гранти",
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#menuLabels-59"
+    },
+    "zk-SNARK Proofs": {
+      "target": "zk-SNARK Proofs",
+      "keep_english": true,
+      "context": "full UI label; the word inside is rendered independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "notes": "Context (not reviewer answer): Current English fallback/placeholder; native rendering or explicit keep-English decision needed.",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#frontend-201"
+    },
+    "Zkool Multisig": {
+      "target": "Мультипідпис Zkool",
+      "context": "full UI label; the word inside is translated independently",
+      "applies_to": "ui",
+      "status": "approved",
+      "reviewed_by": [
+        "@andlyst"
+      ],
+      "reviewed_at": "2026-12-08",
+      "source": "menus-review-uk.md#navigation-62"
     }
   },
   "changelog": [
@@ -70,6 +3716,286 @@
       "terms": [],
       "phrases": [],
       "summary": "Gate only (not sent to the model): abbreviations written with a full stop, so the sentence-boundary gate stops reading them as sentence ends (e.g. \"див. …\")."
+    },
+    {
+      "version": 3,
+      "date": "2026-12-08",
+      "terms": [
+        "address",
+        "block",
+        "blockchain",
+        "bond",
+        "brand",
+        "bridge",
+        "chain",
+        "commitment",
+        "consensus",
+        "cross-chain",
+        "custodial",
+        "dashboard",
+        "decentralized",
+        "developer",
+        "encryption",
+        "exchange",
+        "faucet",
+        "fee",
+        "finalizer",
+        "full-node",
+        "governance",
+        "grant",
+        "halving",
+        "hardware-wallet",
+        "light-client",
+        "memo",
+        "miner",
+        "mining",
+        "network-upgrade",
+        "newsletter",
+        "node",
+        "note",
+        "nullifier",
+        "on-chain",
+        "payment",
+        "permissionless",
+        "pool",
+        "privacy",
+        "proof",
+        "scaling",
+        "seed-phrase",
+        "selective-disclosure",
+        "shielded",
+        "signature",
+        "smart-contract",
+        "spending-key",
+        "staking",
+        "swap",
+        "token",
+        "tools",
+        "top-up",
+        "transaction",
+        "transparent",
+        "treasury",
+        "trusted-setup",
+        "turnstile",
+        "unlinkable",
+        "use-case",
+        "viewing-key",
+        "visualizer",
+        "wallet",
+        "zero-knowledge"
+      ],
+      "phrases": [
+        "Accept Payments",
+        "Addresses & assets",
+        "Akash Network",
+        "Akash Network Zcashd",
+        "All Visualizers",
+        "All languages",
+        "BTCPayServer Plugin",
+        "BTCPayServer Zcash Plugin",
+        "Block Explorers",
+        "Blockchain Explorers",
+        "Bounties",
+        "Brand",
+        "Brave Wallet Guide",
+        "Browse all Ecosystem",
+        "Browse all Guides",
+        "Browse all Learn Zcash",
+        "Browse all Use Zcash",
+        "Browse all articles",
+        "Builders",
+        "Buying ZEC",
+        "Calls and events",
+        "Chain State Explorer",
+        "Close",
+        "Close menu",
+        "CoinHolder Directed Retroactive Grants",
+        "Community",
+        "Community Blogs",
+        "Community Building",
+        "Community Forum",
+        "Community Links",
+        "Community Projects",
+        "Consensus",
+        "Continue reading",
+        "Contribute",
+        "Crosslink Protocol",
+        "Cryptography",
+        "Custodial Exchanges",
+        "Cypherpunk Zero NFT",
+        "DAO",
+        "Dashboard",
+        "Data",
+        "DeFi & swaps",
+        "Deploy on Akash",
+        "Developer tools",
+        "Developers",
+        "Donate",
+        "Donations",
+        "Ecosystem",
+        "Ecosystem Dashboard",
+        "Exchanges",
+        "Explore",
+        "Explore the network",
+        "Extras",
+        "FAQ",
+        "FROST Threshold Signatures",
+        "Faucets",
+        "For Forks & Maintainers",
+        "Fork zechub",
+        "Fork zechub-wiki",
+        "Free2Z Livestreaming",
+        "Free2z Live",
+        "Freelance Privacy",
+        "Full Explore",
+        "Full Nodes",
+        "Get started",
+        "Getting started",
+        "Glossary & FAQ's",
+        "Glossary & FAQs",
+        "Go deeper",
+        "Governance",
+        "Governance and security",
+        "Guides",
+        "Hardened Zebrad",
+        "Hash Function",
+        "How Zcash Is Organized",
+        "How Zcash works",
+        "How to Participate",
+        "Journalist Privacy",
+        "Keeping Records",
+        "Language",
+        "Learn Zcash",
+        "Live data",
+        "Media",
+        "Media & events",
+        "Memos",
+        "Migration Guide Zcashd To Zebrad Zallet",
+        "Mining",
+        "Mobile Top Ups",
+        "Monetary Policy",
+        "More",
+        "More orgs",
+        "My First Zcash Workbook",
+        "Navigation",
+        "Network",
+        "Network & Infrastructure",
+        "Network Upgrades",
+        "New User Guide",
+        "Newsletter",
+        "Next",
+        "Next step",
+        "No language found",
+        "Nym Mixnet Wallet Setup",
+        "Nym VPN",
+        "Open menu",
+        "Organizations",
+        "Organizations & governance",
+        "Overview",
+        "Pages",
+        "Pay and get paid",
+        "Pay for AI",
+        "Payment Processors",
+        "Payment Request URIs",
+        "Payments & creators",
+        "Payments and DeFi",
+        "Places to Spend ZEC",
+        "Podcast",
+        "Post-Quantum Security",
+        "Preferences",
+        "Previous",
+        "Privacy",
+        "Privacy & networks",
+        "Privacy Tools",
+        "Private Community Treasury",
+        "Project Tachyon",
+        "Protocol",
+        "Protocol Parameters",
+        "Raspberry Pi Zcashd Node",
+        "Raspberry Pi Zebra Node",
+        "Raspberry pi5 Zebra Lightwalletd Zingo",
+        "Recovering Funds",
+        "Reference",
+        "Research",
+        "Run a node",
+        "Search",
+        "Search languages",
+        "Sections",
+        "Send Money Privately",
+        "Shielded Assets (ZSAs)",
+        "Shielded Pools",
+        "Shop",
+        "Sitemap",
+        "Spend & pay",
+        "Spend Zcash",
+        "Start Here",
+        "Start here",
+        "Store",
+        "Suggested",
+        "Swaps and exchanges",
+        "Toggle theme",
+        "Tools",
+        "Transactions",
+        "Transparent Exchange Addresses",
+        "Tutorials",
+        "Understand",
+        "Understand Zcash",
+        "Unified Addresses",
+        "Upgrade & verify",
+        "Use Cases",
+        "Use Zcash",
+        "Using ZEC Privately",
+        "Using ZEC in DeFi",
+        "Using Zcash",
+        "Value Pools",
+        "Verifying Zcash Releases",
+        "Viewing Key Transaction Export",
+        "Viewing Keys",
+        "Visual Identity",
+        "Visualize",
+        "Visualizer",
+        "Visualizing Zcash Addresses",
+        "Visualizing the Zcash Network",
+        "Wallets",
+        "Wallets & signing",
+        "Wallets and hardware",
+        "Who Can See Your Payment?",
+        "Ywallet FROST Demo",
+        "ZIPs & Grants",
+        "Zakura Node",
+        "Zakura on Akash",
+        "Zallet Quick Reference Guide",
+        "Zcash Basics",
+        "Zcash Community",
+        "Zcash Ecosystem Security",
+        "Zcash Evolution",
+        "Zcash Governance",
+        "Zcash Improvement Proposals",
+        "Zcash Keys",
+        "Zcash Library",
+        "Zcash Media",
+        "Zcash Organizations",
+        "Zcash Podcasts",
+        "Zcash Tech",
+        "Zcash Use Cases",
+        "Zcon Archive",
+        "Zcon Vozes Archive",
+        "Zebra + Zallet on Raspberry Pi 4",
+        "Zebra on Akash",
+        "Zebra on Raspberry Pi 4",
+        "Zebra stack on Raspberry Pi 5",
+        "ZecHub and resources",
+        "Zenith Installation",
+        "Zero Knowledge vs Decoy Systems",
+        "Zero-Knowledge vs Decoys",
+        "Zgo Payment Processor",
+        "Zingolib and Zaino Tutorial",
+        "Zkool Multisig",
+        "chain",
+        "on-chain",
+        "zk-SNARK Proofs"
+      ],
+      "summary": "Native review by @andlyst (PR #2945): glossary (62 terms, 8 style answers) and menus (208 labels). Keeps English per his style answer C where usage is mixed (token, halving, chain, cross-chain), zero-knowledge as нульове розголошення, note kept in English, formal ви, Western digits, 0,5 decimal, English in brackets at first use. Steward alignments, Gianni approved: dashboard Панель керування (software UI, not the car-instrument trap his navigation row OK'd); unified the 17 labels whose rows disagreed, preferring the top-menu form; deliberate noun/verb splits for Explore and Use Zcash per his own notes."
     }
   ]
 }

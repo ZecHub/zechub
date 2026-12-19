@@ -24,7 +24,7 @@ Guida per distribuire un full node (nodo completo) zcashd di Zcash (implementazi
 
 ## Cosa stai distribuendo
 
-Un full node zcashd che:
+Come scritto originariamente, questa guida distribuiva un nodo zcashd che avrebbe fatto quanto segue (questo non funziona più, vedi l'avviso in alto):
 
 -> Sincronizzerà l'intera blockchain di Zcash (350GB+ per mainnet, ~ 40GB per testnet)
 
@@ -46,7 +46,7 @@ Un full node zcashd che:
 
 -> Il portafoglio di zcashd è stato sostituito da [Zallet](/using-zcash/zallet-quick-reference-guide)
 
--> Usa zcashd se hai bisogno della funzionalità del portafoglio o di specifiche API RPC
+-> Per la funzionalità del portafoglio usa [Zallet](/using-zcash/zallet-quick-reference-guide) e per l'RPC del nodo usa [Zebra](/guides/akash-network-zebra). Non distribuire un nuovo nodo zcashd
 
 
 ### **Importante: mappatura delle porte su Akash**

@@ -5,24 +5,37 @@
 
 # Gaɖoɖowo
 
-ZEC nye digital asset si wo zã geɖe na fexexe, eye ɣaɣla [privacy] ƒe nɔnɔme sesẽ le eŋu, si na wòŋu wòate ŋu azãe na gaɖoɖowo vovovo abe xɔlɔ̃wo ƒe fexexe, nuƒleƒle alo nuƒeƒo ene. Be wòakpɔ ɣaɣla kple dedienɔnɔme fɔ̃, ele be nàse ale si gaɖoɖowo ƒe ƒomevi vovovowo wɔa dɔe le Zcash me.
+ZEC nye ganyawo dome ɖeka si wozãna zi geɖe le internet dzi, eye wozãna le fexexe me. Etsɔ ɣaɣlaŋuɖoɖo ƒe wɔnawo kpe ɖe eŋu, eye esia wɔe be wòate ŋu azãe le gaɖoɖo vovovowo me, abe gaƒoƒo na xɔlɔ̃wo, nuwo ƒleƒle alo nunanawo ene. Ne wòadi be wòana ɣaɣla kple dedienɔnɔ la dzi ŋutɔ, ele vevie be wòase ale si gaɖoɖo vovovowo wɔa le Zcash me.
 
 ## TL;DR
 
-- Zcash tše gaɖoɖo ƒe ƒomevi eve: **ɣaɣla [shielded]**, si ɖea nyawo ɣla, kple **nuwo ƒe ʋuʋuɖi [transparent]**, si dea wo ɖe ame gbogbo ƒe ŋkume.
-- Ɣaɣla gaɖoƒe ƒe dzesiwo dzena kple `u` alo `z`. Nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo dzena kple `t` eye wonɔa wɔwɔm abe Bitcoin gaɖoƒe ƒe dzesi ene.
-- Tiaa wòa ɖe fexexe sia fexexe dzi. Ɣaɣla nye tiɖoɖo si Zcash na wò, menye ɖoɖo si ame bubu tia na wò o.
-- Gaɖeɖe tso gatrɔƒe me nye afi si amewo bu ɣaɣla zi geɖe le. Ne gatrɔƒea tše nuwo ƒe ʋuʋuɖi gaɖeɖe ko la, ɖe gaawo ɣla wò ŋutɔ le woƒe vaɖo megbe.
-- Adzɔwo wɔa ɖe [ZIP 317](https://zips.z.cash/zip-0317) nu eye wonɔa gɔme ɖe gaɖoɖoa ƒe lolome nu. Gakotokuwo siwo gale adzɔ ƒe xoxo kpuie ƒoƒo zãm la ate ŋu akpɔ woƒe gaɖoɖowo ƒe memli.
-- Geɖe Zcash gaɖoɖowo ƒe nuwuwu kɔƒe le [ZIP 203](https://zips.z.cash/zip-0203) te. Ne gaɖoɖo aɖe ƒe ɣeyiɣi va yi hafi woaku gae la, mate ŋu aɖo kpeɖeŋu o le nuwuwu kɔƒe ma megbe, eye ele be woaɖoe ake.
+- Zcash zãna gaɖoɖo ƒe akpa eve: **ɣaɣla**, si ɣaɣla nyaŋuwo, kple **nuwo ƒe ʋuʋuɖi**, si ɖoŋlɔ wo le gbɔgbɔe.
+- Gaɖoƒe ƒe dzesi siwo ɣaɣlana dzea egɔme kple `u` alo `z`. Gaɖoƒe ƒe dzesi siwo nuwo ƒe ʋuʋuɖi la dzea egɔme kple `t`, eye wozãa wo abe Bitcoin gaɖoƒe ƒe dzesi ene.
+- Wòe tia nu si wòazã le fexexe ɖesiaɖe me. Zcash naa wò ɣaɣla ɖeɖe; ame bubu aɖeke mate ŋu ati wò nu.
+- Gatrɔƒe si wòtsɔa ga ɖo le eme la nye teƒe si me ame geɖe ɣlaɣla le. Ne gatrɔƒe la ɖe gaɖoƒe ƒe dzesi siwo nuwo ƒe ʋuʋuɖi ko ŋu, ɣaɣla ga la wò ŋutɔ ne wòva ɖo.
+- Adzɔwo su ɖe [ZIP 317](https://zips.z.cash/zip-0317) nu, eye wotsɔa gaɖoɖo ƒe lolome ɖoa wo. Gakotoku siwo le zãm adzɔ xexlẽgbɔxɔ ƒe xexlẽme la, woate ŋu awɔe be woƒe gaɖoɖowo ade megbe.
+- Zcash gaɖoɖowo çoɖoɖo ƒe ƒuƒoƒe ƒe dzexɔxɔ le teƒe si nye [ZIP 203](https://zips.z.cash/zip-0203). Ne gaɖoɖo la do ŋgɔ be wòade gaɖoɖowo ƒuƒoƒe me hafi teƒe sia va se, mate ŋu ade ɖe eŋu emegbe o, eye ele be woagaɖoe ake.
 
-## Ɣaɣla Gaɖoɖowo
+## Fexexe Ƒomevi Ene
+
+Zcash payment ɖesiaɖe doa ɖe ƒomevi ene dometɔ ɖeka me. Nu si ame sia ame si le ɖoɖonu la ŋu kpɔna la ɖoa ɖe gaɖoɖo ƒomevi si nèɖo ŋu.
+
+| Ƒomevi | Mɔ | Nu siwo le ɖoɖonu dzi |
+| --- | --- | --- |
+| Ɣaɣla | Ɣaɣla va Ɣaɣla | Ame si ɖo la, ame si xɔ la alo ga si wodo la ŋu nyateƒe aɖeke menɔa gbɔ o |
+| Ɣaɣlaɖoɖe | Nuwo ƒe ʋuʋuɖi va Ɣaɣla | Ame si ɖo la kple ga si wodo la |
+| Ɣaɣlaɖaɖe | Ɣaɣla va Nuwo ƒe ʋuʋuɖi | Ame si xɔ la kple ga si wodo la |
+| Nuwo ƒe ʋuʋuɖi | Nuwo ƒe ʋuʋuɖi va Nuwo ƒe ʋuʋuɖi | Ame si ɖo la, ame si xɔ la kple ga si wodo la |
+
+Ga la le nuŋlɔɖi me ne ga la ƒe akpa eve siawo—nuwo ƒe ʋuʋuɖi kple ɣaɣla—ƒe dome la, elabena network la dze be woaŋlɔ ga si ge ɖe ɣaɣla gaƒuƒoƒo la me alo si do le eme la. Nya kpuiwo li le fexexe siwo ɖo ɖe gaɖoƒe ƒe dzesi ɣaɣla ŋu ko, eye wotsɔ ɣaɣlaŋlɔŋlɔ ɣla wo.
+
+## Gaɖoɖowo Siwo Ɖe Ɣaɣla
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/bZM3o_eIovU"
-    title="Zcash Ƒe Nuxlɔ̃ame: Zcash Ɣaɣla Gaɖoɖowo"
+    title="Zcash Explained: Zcash Shielded Transactions"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -31,193 +44,205 @@ ZEC nye digital asset si wo zã geɖe na fexexe, eye ɣaɣla [privacy] ƒe nɔn�
 
 ---
 
-Ɣaɣla gaɖoɖowo dzɔna ne nètsɔ ZEC de wò ɣaɣla gakotoku me. Wò ɣaɣla gakotoku gaɖoƒe ƒe dzesi dzena kple `u` alo `z`. Ne miele ɣaɣla gaɖoɖowo ɖom la, wò kple amewo siwo kplɔm nèle gaɖoɖo wɔm la ate ŋu aɖe ɣaɣla ƒe kadodo si menɔ fexexe network siwo ƒe nuwo doa go tso gɔmedzedze me o.
+Gaɖoɖo si woɣaɣlana la tsɔa ZEC ɖoa gaɖoƒe ƒe dzesi siwo woɣaɣlana dome. Gaɖoƒe ƒe dzesi siwo woɣaɣlana la dzea egɔme kple `u` (si ƒoa gaɖoƒe vovovowo ƒu) alo `z` (Sapling). Ne nèɖom gaɖoɖo siwo woɣaɣlana la, wò kple ame siwo nèwɔa gaɖoɖo kple wo ate ŋu aɖo ɣaɣla si mɔ siwo wɔa fexexe gbɔgbɔe ko mele ŋu o.
 
-Ɣaɣla gaɖoɖo ɖoɖo fɔ bɔbɔe ne nàzã gakotoku si tše Zcash network si le fifia kple ɣaɣla gaƒuƒoƒowo siwo le fifia. Hafi nàtsɔ gakotoku aɖe aɖo ŋu be wòakpɔ ɣaɣla la, kpɔ be ɣaɣla dɔɖoɖo, ɣaɣla xɔxɔ, kple gaƒuƒoƒo si nèdi be nàzã tše edzi. Ne nèle ZEC ɖem tso gatrɔƒe me la, kpɔ be gatrɔƒea tše ɣaɣla alo nuwo ƒe ʋuʋuɖi gaɖeɖe dzi. Ne eya ko tše nuwo ƒe ʋuʋuɖi gaɖeɖe dzi la, tsɔ gaawo de gakotoku si ate ŋu aɖe wo ɣla me le woƒe vaɖo megbe.
+Gaɖoɖo si woɣaɣlana ɖo la bɔbɔe wu ne èzã gakotoku si de mɔ na ɣaɣla gaƒuƒoƒowo siwo nèdi be yeazã. Hafi nàɖo gakotoku ŋu be nàɣaɣla wò nuwo, kpɔe be wòate ŋu aɖo gaɖoɖo si woɣaɣlana, axɔ gaɖoɖo si woɣaɣlana, eye wòde mɔ na gaƒuƒoƒo si nèdi be yeazã. Ne èɖea ZEC le gatrɔƒe aɖe si, kpɔe be gatrɔƒe la de mɔ na gaɖoɖo si woɣaɣlana alo siwo nuwo ƒe ʋuʋuɖi. Ne eɖe mɔ na nuwo ƒe ʋuʋuɖi ƒe ɖeɖe ko la, ne ga la va ɖo, ɖoe ɖe gakotoku si ate ŋu aɣaɣla ga la me.
 
-Ɣaɣla gaɖoɖowo ƒe zazã be woaɖo ga ɖa eye woaxɔe nye mɔ nyuitɔ si wɔa be ɣaɣla nanɔ anyi eye wòaɖe fexexe ƒe nyawo ƒe gɔmeɖeɖe ƒe afɔku gbɔ.
+Gaɖoɖo siwo woɣaɣlana zãm be nàɖo ga alo axɔe nye mɔ nyuitɔ si aɖe ɣaɣla ta eye aɖe mɔ be fexexe ƒe nyatakaka nanya ɖe amewo si.
 
-## Nuwo Ƒe Ʋuʋuɖi Gaɖoɖowo
+## Gaɖoɖowo Siwo Nuwo Ƒe ƲuʋuƉi
 
-Nuwo ƒe ʋuʋuɖi gaɖoɖowo wɔa dɔ abe Bitcoin gaɖoɖowo ene. Gaɖoɖoa ƒe nyawo doa go na ame gbogbo le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] dzi, eye nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo kple nuƒoƒowo hã le eme. Ele be woage ɖa le nuwo ƒe ʋuʋuɖi gaɖoɖowo ŋu ne ɣaɣla nye nu si hiã.
+Gaɖoɖo siwo nuwo ƒe ʋuʋuɖi wɔa la sɔ kple Bitcoin gaɖoɖowo. Wotsɔ gaɖoɖo ƒe nyatakakawo ɖo le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi gbɔgbɔe, siwo dome gaɖoƒe ƒe dzesi kple ga si nuwo ƒe ʋuʋuɖi ɖo la le. Ne ɣaɣla vevie na wò la, ele be nàde gaɖoɖo siwo nuwo ƒe ʋuʋuɖi me.
 
-Nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo gale vi na nɔnɔme aɖewo me, vevietɔ ne gatrɔƒe alo subɔsubɔ aɖe metsi ɣaɣla gaɖoƒe ƒe dzesiwo o. Ne nèxɔ ZEC ɖe nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi aɖe dzi la, bu be nàɖee ɣla hafi nàwɔ fexexe siwo ava le emegbe.
+Gaɖoƒe ƒe dzesi siwo nuwo ƒe ʋuʋuɖi wozãa le nuŋuɖoɖo aɖewo me, tsɔtsɔe le gatrɔƒe alo dɔwɔƒe si ɖe mɔ na gaɖoƒe ƒe dzesi siwo woɣaɣlana o me. Ne èxɔ ZEC ɖe gaɖoƒe ƒe dzesi si nuwo ƒe ʋuʋuɖi la, bu ɣaɣlae ŋu hafi nàwɔ fexexe bubuwo.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/R-krX1UpsIg"
-    title="Srɔ̃ Zcash ɣaɣla gakotokuwo!"
+    title="Learn Zcash shielded wallets!"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-## Mɔ Bɔbɔe Aɖe Si Nàte Ŋu Atsɔ Aɖe Eme
+## Mɔ Bɔbɔe Si Nàtsɔ Ade Ŋku Me
 
-Nuwo ƒe ʋuʋuɖi gaɖoɖo nye poskagbalẽ. Posdɔla tsɔe ɖo, gake ame sia ame si kpɔe le mɔa dzi ate ŋu axlẽ mesajia, akpɔ ame si dɔe, eye wakpɔ ame si xɔe.
+Gaɖoɖo si nuwo ƒe ʋuʋuɖi la le abe takada si wotsɔ xɔ nya ɖo ɖe eŋu ene. Takadakɔla tsɔa eƒe afɔ dzea eŋu, gake ame sia ame si kɔtɔ e ŋu le eƒe mɔ dzia ate ŋu axlẽ nya la, akpɔ ame si ɖo la, eye akpɔ ame si xɔ la.
 
-Ɣaɣla gaɖoɖo nye agbalẽ ƒe akpɔɖe si woɖe dɔe. Posdɔsubɔ hã dea kpe be agbalẽ vavã si me pos adzɔ vavã le va to ɖoɖo la me, eye ame aɖeke mate ŋu aƒo ɖeka o alo aɖo agbalẽ ma ke zi eve o. Nu si le akpɔɖea me nɔa ame si dɔe kple ame si xɔe dome.
+Gaɖoɖo si woɣaɣlana la le abe xɔxɔnu si wotu ene. Takadakɔ dɔwɔƒe la gale eŋu be yeadze go na nu si wɔ ɖe nyateƒe la, eye afɔkɔkɔ xɔxɔnu si nɔ afɔ eŋu la va yi le mɔ la dzi. Ame aɖeke mate ŋu awɔ edzi ɖe nu nyateƒe me alo aɖo eƒe takada la le mɔ dzi zi eve o. Nya si le xɔxɔnu la me la, ana ame si ɖo la kple ame si xɔ la koe.
 
-Nu vevi lae nye be Zcash na wò nàtia nu si nàɖo, fexexe sia fexexe.
+Nu vevi lae nye be Zcash na wò mɔ be yeatia gaɖoɖo ƒomevi si nèɖo, fexexe ɖesiaɖe me.
+
+## Gaɖoɖo Ɣaɣla Ɖoɖo
+
+Gakotoku vovovowo ƒe screenwo mesɔ o, gake mɔ̃nuawo sɔ:
+
+1. **Kpɔe be wò gakotoku la ƒo kpo kple gaɖoɖowo ƒuƒoƒo**, eye wòŋu nyateƒe.
+2. **Paste alo skan ame si nàɖo ga na la ƒe gaɖoƒe ƒe dzesi.** Gaɖoƒe ƒe dzesi si ƒoa gaɖoƒe vovovowo ƒu alo si woɣaɣlana la ɣaɣlana fexexe la. Gaɖoƒe ƒe dzesi si nuwo ƒe ʋuʋuɖi la wɔa fexexe ƒe ɣaɣlaɖaɖe.
+3. **Ŋlɔ ga si wòatsɔ aɖo**, eye ne èdi la, ɣaɣla nya kpui.
+4. **Kpɔ adzɔ la.** Gakotoku la tiae na wò.
+5. **Ɖo**, eye kpɔ eƒe nɔnɔme va se ɖe gaɖoɖo la dzi ɖi.
+
+Ne enye fexexe gbãtɔ na wò la, ɖo ga sue, eye kpɔe be eɖo hafi nàɖo ga bubu.
 
 ## Zcash Adzɔwo
 
-Na wò gakotoku nabu network ƒe adzɔ la, eye nàlé ŋku ɖe eŋu hafi nàɖoe ɖa. Woƒea adzɔwo le ZEC me: **ZEC 1 = zatoshis 100,000,000**. Adzɔ si woxe le US dollars me hã nɔ te ɖe ZEC ƒe gatrɔtrɔ ƒe asixɔxɔ dzi.
+Na wò gakotoku la xexle network adzɔ, eye kpɔe doŋgɔ hafi nàɖo. Wotsɔ ZEC ɖoa adzɔwo: **1 ZEC = 100,000,000 zatoshi**. Adzɔ si wotsɔ US dollar gblɔ la hã su ɖe ZEC ƒe gatrɔtrɔ ƒe xexlẽme nu.
 
-### Nusita fexexe eve ate ŋu axɔ adzɔ vovovowo
+### Nu ta be fexexe eve ate ŋu axɔ adzɔ vovovowo
 
-[ZIP 317](https://zips.z.cash/zip-0317#fee-calculation) kɔa adzɔ si woɖo ɖe mɔ nu tso **dɔwɔwɔ siwo le ɖoɖo nu** (logical actions) me, ke menye tso ga home si nèɖo ƒe akɔntabubu me o:
+[ZIP 317](https://zips.z.cash/zip-0317#fee-calculation) xexlea adzɔ si wozãa le **wɔwɔwo ƒe xexlẽme** nu, menye ga si wodo ƒe akpa aɖe ene o:
 
 ```text
 fee in zatoshis = marginal fee × max(2, logical actions)
 ```
 
-Nuwɔna siwo dze nu le susu nu (logical actions) dzidzea gaɖoɖo ƒe akpawo. Le kpɔɖeŋu me, gaɖoɖo si nye Orchard ɖeɖe ko zãa Orchard nuwɔnawo ƒe xexlẽme; gaɖoɖo si nye Sapling ɖeɖe ko zãa esi lolo wu le eƒe gazazãwo kple gadodowo ƒe xexlẽme dome. Wotsoa gaƒuƒoƒo vovovowo ƒe gadzɔwo kpena ɖe wo nɔewo ŋu. Nuwo ƒe ʋuʋuɖi ƒe akpawo zãa akɔntabubu si nɔ te ɖe lolome dzi. Kpɔ ZIP 317 be nàkpɔ akɔntabubu blibo la, si me Ironwood kple blemanuwo ƒe Sprout hã le.
+Wɔwɔwo ƒe xexlẽme ɖea gaɖoɖo ƒe akpa vovovowo fia. Le kpɔɖeŋu me, gaɖoɖo si wòzãa Orchard-ko la zãa eƒe Orchard wɔwɔwo ƒe xexlẽme; gaɖoɖo si wòzãa Sapling-ko la zãa spend kple outputwo ƒe xexlẽme si kɔ wu. Gaƒuƒoƒo vovovowo ƒe ŋuɖoɖowo kpe ɖe wo nɔewo ŋu. Nu siwo nuwo ƒe ʋuʋuɖi zãna la, woŋlɔ wo ƒe xexlẽme ɖe lolome nu. Kpɔ ZIP 317 be nàkpɔ fomula blibo la, si me Ironwood kple Sprout xoxowo hã le.
 
-Eya ta, ne èzã didienu suesue geɖe siwo nèxɔ alo ne èzã gaƒuƒoƒo geɖe la, ate ŋu axɔ ga wu fexexe bɔbɔe si ƒe asixɔxɔ sɔ kplii. Ame siwo axɔ gaa ƒe xexlẽme ɖeɖe ko mate ŋu akpɔ adzɔ la ŋu o: tsɔtsrɔ̃ si gbɔna ɖe asi (change) kple nu siwo wotsɔ yɔa teƒewo (padding) hã le vevie.
+Esia ta, didienu sue geɖe tsɔtsɔ, alo gaƒuƒoƒo geɖe zãzã ate ŋu axɔ adzɔ wu fexexe bɔbɔe si xɔ ga ɖeka. Ame siwo nàɖo ga na ƒe xexlẽme ko mate ŋu axexle adzɔ o: ga si wòatrɔ na ame bubu kple padding hã le eme.
 
-Kpɔɖeŋu siawo dze egɔme kple nuwɔna ƒe nɔnɔme ƒe xexlẽme [logical-action count] si wobu xoxo:
+Kpɔɖeŋu siawo dzea egɔme kple wɔwɔwo ƒe xexlẽme si wo xexle va yi:
 
-| Dɔwɔwɔ siwo le ɖoɖo nu | Le zatoshis 5,000 le dɔwɔwɔ ɖeka ɖesiaɖe nu | Le zatoshis 1,000 le dɔwɔwɔ ɖeka ɖesiaɖe nu |
+| Wɔwɔwo ƒe xexlẽme | Ne wɔwɔ ɖeka ƒe adzɔ nye 5,000 zatoshi | Ne wɔwɔ ɖeka ƒe adzɔ nye 1,000 zatoshi |
 | --- | --- | --- |
-| 2 | Zatoshis 10,000 / 0.0001 ZEC | Zatoshis 2,000 / 0.00002 ZEC |
-| 3 | Zatoshis 15,000 / 0.00015 ZEC | Zatoshis 3,000 / 0.00003 ZEC |
-| 10 | Zatoshis 50,000 / 0.0005 ZEC | Zatoshis 10,000 / 0.0001 ZEC |
+| 2 | 10,000 zatoshi / 0.0001 ZEC | 2,000 zatoshi / 0.00002 ZEC |
+| 3 | 15,000 zatoshi / 0.00015 ZEC | 3,000 zatoshi / 0.00003 ZEC |
+| 10 | 50,000 zatoshi / 0.0005 ZEC | 10,000 zatoshi / 0.0001 ZEC |
 
-### Marginal adzɔ ka ƒe dɔ wɔna
+### Adzɔ si ele be nàzã
 
-**Wolé kpɔ le November 11, 2026 dzi:** ZIP 317 ŋlɔ revision 2 kple [ZIP 2009](https://zips.z.cash/zip-2009) abe esiwo woɖo ɖe ŋgɔ ene. Le revision 2 ŋgɔ la, adzɔ si wotsɔna ɖe akpa ɖe sia ɖe ŋu (marginal fee) nye zatoshi 5,000. Revision 2 ɖoe be wòanye 1,000, eye esia na be adzɔ si sɔ gbɔ wu nye zatoshi 2,000 ke menye 10,000 o.
+**Me kpɔe le ŋkeke 11 ƒe Dzome 2026:** ZIP 317 ɖo revision 2 kple [ZIP 2009](https://zips.z.cash/zip-2009) ɖe eme be woɖo wo le ŋgɔ. Hafi revision 2 nade dɔ me la, adzɔ si wozã le wɔwɔ ɖeka ŋu nye 5,000 zatoshi. Revision 2 ɖo adzɔ la ɖe 1,000, eye esia wɔa minimum la wòanye 2,000 zatoshi, eye menye 10,000 o.
 
-Ɖoɖowɔɖia (proposal) gblɔ Mainnet ƒe kɔkɔme **3,590,000**, si wole mɔ kpɔm na be ava ɖo abe 19 November 2026 ene, kple Testnet ƒe kɔkɔme **4,465,026**. Ɣletigbalẽ dzi ŋkekenyanya menye nu si naa wòdzea egɔme wɔwɔ o. Le gakotokuwo gome la, kɔkɔme si le vevie enye gaɖoɖowo ƒuƒoƒe si me wole mɔ kpɔm be woaku gaɖoɖo la le; ɣaɣla dzesi ŋɔŋlɔwo zãa gaɖoɖowo ƒuƒoƒe si kplɔe ɖo ƒe kɔkɔme. Gaxlẽ nuŋɔŋlɔ siwo ŋu woda ka ɖo kple wò gakotoku ƒe ɖeɖe ɖe go mɔfiamewo ne ɖoɖowo le tɔtrɔm le zãzã gɔmedzedze me.
+Esi woɖo la ɖo Mainnet ƒe teƒe 3,590,000, si wòada le ŋkeke 19 ƒe Dzome 2026 ŋu, kple Testnet ƒe teƒe 4,465,026. Ŋkeke si wòada le ƒeŋkeke kalenda me la menye nu si de mɔ na egɔme o. Gakotokuwo ƒe ŋgɔyiyi la, teƒe si ele vevie la nye gaɖoɖo la ƒe gaɖoɖowo ƒuƒoƒe si woɖo be yeadade eme; nodes la zãa gaɖoɖowo ƒuƒoƒe ƒe teƒe si le ŋgɔ. Gbugbɔ kpɔ specifications siwo woɖo kple gakotoku ƒe ɖeɖe mɔwo ne deployment la trɔ.
 
-Mègazã ŋusẽ atsɔ aɖo adzɔ si le ʋiʋlii la ɖe edzi le wò ŋutɔ wò asi me le esi ɖe susu aɖe alo software ƒe tasiaɖam yeye aɖe yɔ eŋkɔ ko ta o. ZIP 2009 bia be ɣaɣla dzesi ŋɔŋlɔwo [nodes] nado ɖoɖo yeye si ku ɖe gaɖoɖowo ɖoɖo ɖe amewo gbɔ ŋu la ɖa hafi gakotokuwo [wallets] naxɔ adzɔ [fee] la; ɣaɣla dzesi ŋɔŋlɔ siwo gale ɖoɖo xoxoawo zãm la ate ŋu agbe be yewomaɖo gaɖoɖo [transaction] si ƒe adzɔ le ʋiʋlii la ɖe amewo gbɔ o. Gaɖoɖowo ƒuƒoƒe ƒe kɔkɔme si dzi ɖoɖoa dzea egɔme le la hã to vovo le Testnet kple Mainnet dzi.
+Mègatsɔ adzɔ si le te la dzɔ le wò ŋutɔ ƒe asi me o, elabena proposal alo software ƒe ɖeɖe mɔ la gblɔe. ZIP 2009 bia be nodes ƒo relay policy yeye la ɖe woƒe software me hafi gakotokuwo azã adzɔ la; nodes siwo gale zãm parameter xoxowo la ate ŋu aɖe gaɖoɖo si adzɔ sue ŋu be yeadze eŋu o. Testnet kple Mainnet ƒe activation ƒe teƒewo hã mesɔ o.
 
-### Ne akɔntabubu la medze abe nyateƒe ene o
+### Ne xexlẽme la me nyo o
 
-Kpɔ egbɔ be wò gakotoku la nye yeye eye wòwɔ ɖeka kple network la. Tsɔ eƒe network adzɔ sɔ kple ga ɖela ƒe dɔwɔƒe la ƒe ga ɖeɖe adzɔ ɖe vovo: dɔwɔƒe aɖe ƒe asixɔxɔ menye ZIP 317 ƒe kɔnu o. Ne fexexe aɖe ganɔ mɔ dzi, zã [kuxiwo gbɔ kpɔkpɔ ƒe afɔɖeɖe siwo le ete](#troubleshooting-stuck-transactions) hafi nàgaɖo ga ake.
+Kpɔe be wò gakotoku la ɖe nyateƒe, eye wòƒo kpo kple gaɖoɖowo ƒuƒoƒo. Bu eƒe network adzɔ kple adzɔ si dɔwɔƒe si ɖo ga ɖo la xɔ le dɔwɔƒea, eye da wo ɖe akpa eve me: dɔwɔƒe ƒe adzɔ la menye ZIP 317 ƒe fomula o. Fexexe si le mɔ dzi na wò la, zã [troubleshooting mɔnu siwo le afisia](#troubleshooting-stuck-transactions) hafi nàgaɖo ga.
 
-ZIP 317 nye gakotoku kple ɣaɣla dzesi ŋɔŋlɔ ƒe ɖoɖo, menye gbegbɔgblɔ ɖi (consensus) ƒe se si bia adzɔ sia tututu o. Ne èxe adzɔ si wozãna ɖaa la, ena be gaɖoɖoa ƒe tsɔtsɔ yi ɣaɣla dzesi ŋɔŋlɔ bubuwo gbɔ nɔa bɔbɔe wu; gake medoa ŋugbe ɖe ɣeyiɣi si me woaɖo kpe edzi ŋu o.
+ZIP 317 nye gakotoku kple node ƒe ɖoɖo, menye gbegbɔgblɔ ɖi ƒe se si bia be wòazã adzɔ sia ko o. Adzɔ si wozãna le nyateƒe la wɔa relay compatibility nyui; meɖe ɖase na confirmation ƒe ɣeyiɣi aɖeke o.
 
-## Nɔnɔme Si Wòate Ŋu Aɖe Gaɖoɖowo Si Tsitre La Ƒe Kuxiwo
+## Nu Si Wòawɔ Ne Gaɖoɖo Ɖo Eƒe Mɔ Dzi
 
-Zcash gaɖoɖo menye nu mamlɛtɔ le esime ko wòkpɔe le wò gakotoku me o. Ena zu nu mamlɛtɔ na zazã bɔbɔe ne woaku eɖe gaɖoɖowo ƒuƒoƒe [block] me eye wòxɔ confirmation si sɔ na wòƒe nɔnɔme. Gatrɔƒewo kple subɔsubɔwo ate ŋu ahiã confirmations geɖe wu ale si gakotoku aɖe fia le gɔmedzedze me.
+Zcash gaɖoɖo la menye nu siwo va nuwuwu ko elabena wòle wò gakotoku me o. Ne woɖoe ɖe gaɖoɖowo ƒuƒoƒe me, eye eɖo ɖaseɖigbalɛ geɖe si hiã na wò la, ekema woate ŋu azãe le nuwo si woɖoa nu ƒe mɔ nu. Gatrɔƒewo kple dɔwɔƒewo ate ŋu abia ɖaseɖigbalɛ geɖe wu si gakotoku aɖe ɖea fia le gbɔgbɔe.
 
-Nuwuwu ŋkekea nye **gaɖoɖowo ƒuƒoƒe ƒe kɔkɔme** (block height), menye ɣeyiɣi si woxlẽ ɖe megbe tsitre ɖeka o. Le fexexe gbadza si ƒe nuwuwu ƒe kɔkɔme mènye 0 o me la, kɔkɔme mae nye gaɖoɖowo ƒuƒoƒe mamlɛtɔ si me woate ŋu akpɔe le nukuku (mining) me. Le kpɔɖeŋu me, fexexe si ƒe nuwuwu ƒe kɔkɔme nye 3539 la, woate ŋu atsɔe ade gaɖoɖowo ƒuƒoƒe 3539 me; gaɖoɖowo ƒuƒoƒe 3540 megale eme o. Ne nuwuwu ƒe kɔkɔme nye 0 la, efia be nuwuwu ŋkeke aɖeke meli na fexexe gbadza o. Kpɔ [ZIP 203](https://zips.z.cash/zip-0203).
+Expiry nye **gaɖoɖowo ƒuƒoƒe ƒe kɔkɔ**e, menye ɣeyiɣi si wòle ɣe me kple dzidzime o. Fexexe si wòle kple kɔkɔ si menye 0 o la, kɔkɔ siae nye gaɖoɖowo ƒuƒoƒe mamlɛtɔ si wòate ŋu ade eme le nukuku me. Le kpɔɖeŋu me, fexexe si wòwɔ kɔkɔ 3539 la, wòate ŋu ade gaɖoɖowo ƒuƒoƒe 3539 me; gaɖoɖowo ƒuƒoƒe 3540 sɔ o. Kɔkɔ 0 fia be fexexe si dze la mekpɔ expiry o. Kpɔ [ZIP 203](https://zips.z.cash/zip-0203).
 
-Nɔnɔme siwo woɖo ɖi do ŋgɔ (defaults) menye ɣeyiɣi siwo wotsɔ ɖo na nuwo katã o. ZIP 203 gblɔ be gaɖoɖowo ƒuƒoƒe (block) 40 le Blossom megbe, si sɔ kple aɖabaƒoƒo 50 ene ne ɣeyiɣi si wodi le gaɖoɖowo ƒuƒoƒe ɖe sia ɖe dome nye sekend 75. Tɔtrɔ si wode ŋgɔ na NU7 la ɖo aɖaŋu be woazã gaɖoɖowo ƒuƒoƒe 120 ne ɣeyiɣi si wodi le wo dome nye sekend 25, si hã sɔ kple aɖabaƒoƒo 50 ene ([ZIP 218](https://zips.z.cash/zip-0218)). Gakotoku (wallet) ƒe ɖoɖowo kple ale si wowɔ wo ate ŋu ato vovo, eye ɣeyiɣi si gaɖoɖowo ƒuƒoƒewo xɔna le wo nɔewo dome ŋutɔŋutɔ hã tsɔna vovo. Kpɔ gaɖoɖo (transaction) ma ŋutɔ ƒe nuwuwu kɔkɔme (expiry height) boŋ wu be nàxlẽ ɣeyiɣi hafi agaɖoe ake.
+Defaultwo menye ŋugbedodoƒe siwo nuvɔvi aɖeke meɖo o. ZIP 203 ɖo teƒe 40 gaɖoɖowo ƒuƒoƒe le megbe na Blossom, si le abe minutes 50 ene ne teƒe ƒe ɣeyiɣi ƒe didime nye 75 seconds. Esi NU7 dze dɔ gɔme le Ŋkeke 6 ƒe Dzome 2026 (gaɖoɖowo ƒuƒoƒe 3,543,405) la, teƒe ƒe ɣeyiɣi ƒe didime nye seconds 25, eye ZIP 218 ɖo ɖe default teƒe 120, si le abe minutes 50 ene hã ([ZIP 218](https://zips.z.cash/zip-0218)). Gakotoku ƒe ɖoɖo kple eƒe wɔwɔ ate ŋu avovo, eye gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣiwo hã meɖo dzesi ɖeka o. Kpɔ gaɖoɖo la ŋutɔ ƒe nuwuwu teƒe, mègatɔ ɣeyiɣi ɖe gaɖoɖo bubu ɖoɖo ŋu o.
 
-Ɣeyiɣi ƒe nuwuwu (expiry) metrɔa fexexe si wode gaɖoɖowo ƒuƒoƒe me xoxo la ɖe megbe o, eye mewɔa gaɖoɖo si agbugbɔ ga la na wò o. Ne gaɖoɖo gbãtɔa ƒe ɣeyiɣi wu enu hafi wode gaɖoɖowo ƒuƒoƒe me la, ekema meva eme le ɖoɖonu dzi kpɔ o. Ðewohĩ wò gakotoku ahiã be yeawɔ ɖeka kple ɖoɖonu (sync) hafi wòaɖe ga siwo ku ɖe eŋu la afia be àte ŋu azã wo ake.
+Nuwuwu meɖea gaɖoɖo si woɖo ɖe gaɖoɖowo ƒuƒoƒe me xoxo o, eye mewɔa gaŋuɖoɖe bubu hã o. Ne gaɖoɖo gbãtɔ la do nuwuwu hafi woɖoe ɖe gaɖoɖowo ƒuƒoƒe me la, mewɔ eƒe ŋuɖoɖe le ɖoɖonu dzi o. Ele be wò gakotoku ƒo kpo kple gaɖoɖowo ƒuƒoƒo hafi wòade ga si hia nuwo zãm.
 
-Zã tiatia ƒe ati sia hafi nàɖo ga ake:
+Zã mɔ sia dzi hafi nàgaɖo ga:
 
-1. **Ðe wò gakotoku ɖe gaɖoɖo ƒe ID fia a?**
-   - Ne menye nenema o la, ɖewohĩ gakotoku la mewɔ alo ɖo gaɖoɖo la ɖa haɖe o. Kpɔ ale si wò gakotoku wɔ ɖeka kple network la (sync status), wò internet kadodo, gakotoku ƒe tɔtrɔ (version), kple vodada ƒe gbedasi ɖesiaɖe si gakotoku la ɖe fia.
-   - Ne ẽ la, kɔpi gaɖoɖo ƒe ID la eye nàyi edzi.
-2. **Ðe woka ɖe gaɖoɖo la dzi le gaɖoɖowo ƒuƒoƒe aɖe me a?**
-   - Ne ẽ la, lala va se ɖe esime kakaɖedzi ƒe xexlẽme si wò gakotoku, gatrɔƒe, asitsala, alo dɔwɔƒe la bia la nade.
+1. **Wò gakotoku ɖea gaɖoɖo ƒe ID fiaa?**
+   - Ne menye nenema o la, gakotoku la ate ŋu mewɔ alo meɖo gaɖoɖo la ɖe internet dzi haɖe o. Kpɔ gaɖoɖowo ƒuƒoƒo nɔnɔme, internet ƒe kadodo, gakotoku ƒe version, kple gakotoku ƒe ƒoɖiɖi aɖe si wòɖe fia.
+   - Ne enye nenema la, copy gaɖoɖo ƒe ID la, eye yi edzi.
+2. **Woɖo gaɖoɖo la ɖe gaɖoɖowo ƒuƒoƒe me?**
+   - Ne enye nenema la, lɔ̃ ɖaseɖigbalɛ ƒe xexlẽme si wò gakotoku, gatrɔƒe, fɔla, alo dɔwɔƒe bia la.
    - Ne menye nenema o la, yi edzi.
-3. **Ðe gaɖoɖo si wometsɔ de nukuku me haɖe o la to eƒe nuwuwu ƒe kɔkɔme (expiry height) si menye zero o la ŋu xoxo a?**
-   - Ne menye nenema o la, mègaɖo fexexe ma ke ɖa ake kple asi haɖe o. Ate ŋu anye be woaka ɖe gaɖoɖo gbãtɔ la dzi kpɔ.
-   - Ne ẽ la, na gakotoku la nawɔ ɖeka kple network la eye nàkpɔ egbɔ be wometsɔ gbãtɔ la de nukuku me le kɔkɔme ma alo do ŋgɔ na kɔkɔme ma o. Emegbe, wɔ ɖe gakotoku la ƒe mɔfiame dzi tsɔ wɔ gaɖoɖo yeye si aɖɔ li ne ehiã.
-4. **Ðe gaɖoɖo la dze le server alo explorer ɖeka dzi gake mele bubu dzi o a?**
-   - Bu esia be enye network dzi nukpɔkpɔ ƒe kuxi, ke menye ɖaseɖigbalɛ be gaɖoɖo la do kpo nyuie o. Ɣaɣla dzesi ŋɔŋlɔ vovovowo ate ŋu akpɔ mempool (teƒe si gaɖoɖo siwo womeka ɖe edzi haɖe o la lalana le) la le mɔ vovovowo nu.
-   - Lala, na wò gakotoku nagawɔ ɖeka kple network la ake, alo trɔ yi server bubu si ŋu nèka ɖo la dzi ne wò gakotoku ɖe mɔ na esia.
-5. **Ðe gaɖoɖo la bu le esime wòdze abe ɖe woka ɖe edzi xoxo ene megbe a?**
-   - Ɖoɖonu ƒe ɖoɖogbɔ kpui aɖe (chain reorganization) ate ŋu aɖe gaɖoɖo aɖe ɖa le ɖoɖonu nyuitɔ kekeake la dzi hena ɣeyiɣi kpui aɖe.
-   - Lala na gaɖoɖowo ƒuƒoƒe geɖe wu. Ne gaɖoɖo la trɔ gbɔ la, yi edzi nàlala na kakaɖedziwo. Ne metrɔ gbɔ o eye emegbe wòwu nu la, wɔ gaɖoɖo yeye.
-6. **Ðe gakotoku la le biabiam tso asiwò be nàgaɖoe ɖa ake a?**
-   - Wɔ ɖe gakotoku la ƒe mɔfiame si li fifia dzi le esime nèkpɔ egbɔ be gaɖoɖo do ŋgɔtɔ la wu nu, do kpo, alo meganɔ dɔ wɔm o la ko megbe.
-   - Ne mèka ɖe edzi o la, bia kpeɖeŋu ƒe ƒomea hafi nàgaɖoe ɖa ake.
+3. **Gaɖoɖo si me womeɖo ɖe gaɖoɖowo ƒuƒoƒe me o la, wu eƒe nuwuwu teƒe si nulolo me o?**
+   - Ne menye nenema o la, mègaɖo ga sia be yeawɔ fexexe la ŋutɔ o. Gaɖoɖo gbãtɔ la ate ŋu aɖi.
+   - Ne enye nenema la, na wò gakotoku ƒo kpo kple gaɖoɖowo ƒuƒoƒo eye kpɔe be womeɖo gaɖoɖo gbãtɔ la ɖe gaɖoɖowo ƒuƒoƒe le teƒe ma alo hafi o. Ekema, zã gakotoku la ƒe mɔɖeɖe siwo nye esia ŋu la ne ele be nàwɔ gaɖoɖo yeye.
+4. **Gaɖoɖo la le server alo explorer ɖeka me, eye mele bubu me o?**
+   - Bu esia be network la ƒe nɔnɔme ɖeɖe la ŋu, menye ɖase be gaɖoɖo la mewɔ dɔ o.
+   - Lala, na wò gakotoku gbugbɔ ƒo kpo kple gaɖoɖowo ƒuƒoƒo, alo trɔ yi server bubu si wòxɔ dzi se la me, ne wò gakotoku de mɔ na esia.
+5. **Gaɖoɖo la dza le wò gakotoku me, le eme be woɖo eŋu xoxo la?**
+   - ɖoɖonu la ƒe ɣeʋuʋu sue ate ŋu aɖe gaɖoɖo la le ɖoɖonu nyuitɔ la me le ɣeyiɣi kpui me.
+   - Lala na gaɖoɖowo ƒuƒoƒe geɖe. Ne gaɖoɖo la gagbɔva la, lɔ̃ ɖaseɖigbalɛwo nu. Ne megava o, eye eƒe nuwuwu va emegbe la, wòwɔ gaɖoɖo yeye.
+6. **Gakotoku la le biawɔ be nàgaɖo ga?**
+   - Zã gakotoku la ƒe mɔɖeɖe si nye ɖeko ne èkpɔe be gaɖoɖo si nèɖo va yi la ƒe nuwuwu, megbe, alo meɖe mɔ o.
+   - Ne menya nu si nàwɔ o la, bia support hafi nàgaɖo ga.
 
-## Le Mɔ Lalam, Ɣeyiɣi Va Yi, Woɖe Ɖa, Kple Reorged
+## Ga Si Le Mɔ Dzi, Si Ɖo Nuwuwu, Si WoƉe Ɖe Mɔ Dzi, Kple Si Ɖo Gbugbɔ ƉoƉo
 
-- **Le mɔ lalam** fia be woɖo gaɖoɖoa alo woɖe eƒe nyaɖeɖe gake wonyeku eɖe gaɖoɖowo ƒuƒoƒe me haɖe o.
-- **Ɣeyiɣi va yi** fia be gaɖoɖoa ƒe nuwuwu kɔƒe va yi. Le ZIP 203 nu la, woate ŋu aku gaɖoɖo si ƒe nuwuwu kɔƒe le eme le kɔƒe ma megbe o.
-- **Woɖe ɖa** fia be node ɖeka alo geɖe megale gaɖoɖoa ɖe woƒe mempool me o. Esia ate ŋu ava tso nuwuwu, adzɔ si le te, mempool ƒe ɖoɖo, restart ƒe nɔnɔme, alo relay ƒe vovototo me.
-- **Reorged** fia be gaɖoɖowo ƒuƒoƒe si me gaɖoɖoa nɔ tsã la menye akpa si le chain nyuitɔ dzi o. Woate ŋu aku gaɖoɖoa ake emegbe, alo ate ŋu atrɔ ayi mɔ lalam me ne eƒe dɔwɔwɔ gale nyuie.
+- **Si le mɔ dzi** gblɔna be wotsɔ gaɖoɖo la wɔ alo ɖo ɖe internet dzi, gake womeɖoe ɖe gaɖoɖowo ƒuƒoƒe me haɖe o.
+- **Si ɖo nuwuwu** gblɔna be gaɖoɖo la ƒe nuwuwu teƒe la va yi. Le ZIP 203 nu la, womeate ŋu aɖo gaɖoɖo si nuwuwu teƒe le asiwui le teƒe ma megbe o.
+- **Si woɖe ɖe mɔ dzi** gblɔna be node ɖeka alo geɖe megazɔa gaɖoɖo la ɖe woƒe mempool me o. Esia ate ŋu adzɔ elabena nuwuwu, adzɔ sue, mempool ƒe ɖoɖo, wugbugbɔ dze dɔ gɔme, alo relay vovovowo.
+- **Si woɖo gbugbɔ ƒe ɖoɖo** gblɔna be gaɖoɖowo ƒuƒoƒe si nɔ gaɖoɖo la me le xoxo la meganye akpa ɖe ɖoɖonu nyuitɔ la me o. Ate ŋu aɖoe ɖe gaɖoɖowo ƒuƒoƒe me emegbe, alo agatrɔ agbɔa yi ɖe mɔ dzi ne le nyateƒe.
 
-## Esime Mègale Be NàƉo Ga Ake O
+## Ɣeyiɣi Si Mègagaɖo Ga Le
 
-Megado ga enumake le esime gaɖoɖo aɖe le mɔ lalam, memli, alo menɔ explorer ɖeka dzi o ta. Gaɖoɖo ake kaba ate ŋu ana nuwo nakpɔ tsɔtsɔ, eye le mɔ si gakotoku la wɔa fexexe yeye la nu, ate ŋu atsɔ afɔku vɛ be nàfe ga zi eve.
+Mègagaɖo ga enumake elabena gaɖoɖo la le mɔ dzi, eɖo eƒe mɔ me kpuie, alo melé te le explorer ɖeka me o. Ne ègaɖo ga kpuie la, ate ŋu ana nàfɔa nu, eye eɖoa ɖe ale si gakotoku la wɔa gaɖoɖo yeyea nu, ate ŋu ana nàɖo ga zi eve.
 
-Lalaa alo bia kpeɖeŋu gbã ne:
+Lala, alo bia mɔkɔkɔ hafi nàwɔ ga la ne:
 
-- Gaɖoɖoa ƒe ID le eme eye eƒe ɣeyiɣi meva yi haɖe o.
-- Server ɖeka fia eya gake bubu menɔ fia o.
-- Woaku e le nyitsɔ gake confirmations bu le reorg aɖe ƒe agbagba megbe.
-- Subɔsubɔ si xɔna ga la mewu confirmations ƒe xexlẽ haɖe o.
-- Wò gakotoku gale sync wɔm.
+- Gaɖoɖo la ƒe ID le asiwò, eye eƒe nuwuwu meva o.
+- Server ɖeka ɖea eŋu fia, eye bubu meɖea eŋu fia o.
+- Woɖoe le gaɖoɖowo ƒuƒoƒe me le ɣeyiɣi kpui me, gake ɖaseɖigbalɛwo le megbe elabena ɖoɖonu la ƒe ɣeʋuʋu ate ŋu adzɔ.
+- Dɔwɔƒe si xɔe la mewui ɖaseɖigbalɛwo ƒe xexlẽme o.
+- Wò gakotoku gale ƒo kpo kple gaɖoɖowo ƒuƒoƒo.
 
-Ena dedie geɖe be nàɖo ga ake ne gakotoku la fia kɔkɔe be gaɖoɖoa ƒe ɣeyiɣi va yi alo eda gbɔ, alo ne kpeɖeŋu ƒe amewo dea kpe be gaɖoɖo gɔmedzela la mate ŋu akpɔ kpeɖeŋu o.
+Zi geɖe la, ele dedie wu be nàgaɖo ga ko ne gakotoku la ɖe fia gbɔgbɔe be gaɖoɖo la ɖo nuwuwu alo meɖe dɔ o, alo ne support ɖee fia be gaɖoɖo gbãtɔ la mate ŋu aɖi o.
 
-## Kpɔkpɔ Si MeƉea Ɣaɣla Ɖe Afɔku Me O
+## Nyatakaka Siwo Ɖe Ɣaɣla Ta
 
-Nàte ŋu akpɔ gaɖoɖo ƒe nɔnɔme bɔbɔe ne mèɖe nyawo geɖe wu si hiã o:
+Àte ŋu akpɔ gaɖoɖo ƒe nɔnɔme siwo hiã la, eye mègana nyatakaka bubu geɖe nanya le go o:
 
-- Kpɔ be wò gakotoku sync blibo.
-- Kpɔ be gakotoku app la le fifia.
-- Kpɔ be gaɖoɖoa ƒe ID le eme.
-- Kpɔ be woɖe kpe ɖe gaɖoɖoa ŋu, ele mɔ lalam, eƒe ɣeyiɣi va yi, alo eda gbɔ.
-- Kpɔ gaɖoɖowo ƒuƒoƒe ƒe kɔƒe si le fifia eye nàtsɔe asɔ kple gaɖoɖoa ƒe nuwuwu kɔƒe ne wò gakotoku fiae.
-- Na nuwo ƒe ʋuʋuɖi gaɖoɖowo, gaɖoɖowo ƒuƒoƒe ƒe explorer ate ŋu afia gaɖoɖo si le ame gbogbɔ ƒe ŋkume, gaɖoƒe ƒe dzesiwo, nuƒoƒowo, kple confirmations.
-- Na ɣaɣla gaɖoɖowo, gaɖoɖowo ƒuƒoƒe ƒe explorer ate ŋu afia be gaɖoɖo aɖe le eme, gake mate ŋu afia ɣaɣla ame si dɔe, ame si xɔe, gaƒoƒo, alo nya kpui ƒe nyawo o.
+- Kpɔe be wò gakotoku ƒo kpo kple gaɖoɖowo ƒuƒoƒo.
+- Kpɔe be gakotoku app la ɖe nyateƒe.
+- Kpɔe be gaɖoɖo la ƒe ID le asiwò.
+- Kpɔe be gaɖoɖo la ɖo ɖaseɖigbalɛ, le mɔ dzi, ɖo nuwuwu, alo mewɔ dɔ o.
+- Kpɔ teƒe si gaɖoɖowo ƒuƒoƒe le, eye tsɔe sɔ gaɖoɖo ƒe nuwuwu teƒe, ne wò gakotoku ɖee fia.
+- Gaɖoɖo siwo nuwo ƒe ʋuʋuɖi la, block explorer ate ŋu aɖe gaɖoɖo gbɔgbɔe, gaɖoƒe ƒe dzesi, ga si wodo, kple ɖaseɖigbalɛwo fia.
+- Gaɖoɖo siwo woɣaɣlana la, block explorer ate ŋu aɖe fia be gaɖoɖo aɖe li, gake mete ŋu aɖe ame si ɖo gaɖoɖo si woɣaɣlana, ame si xɔe, ga si wodo alo nya kpui ŋu nyatakaka fia o.
 
-## Nu Si Mèle Be Nàma Ɖe Ame Gbɔ O
+## Nu Si Mègana Woatsɔ Ada Le Gbɔgbɔe O
 
-Mèɖoa nyawo siawo ɖe dzoɖoɖo me, social media dzi, alo issue tracker aɖe me kpɔ o:
+Mègana woatsɔ esiawo ade gbɔgbɔe le tsɔtsɔ nya me, social media, alo issue tracker me o:
 
-- Gadzraɖoɖi nya alo nya si wɔa be woagatrɔ axɔe
+- Gadzaɖoɖi nya alo gaɖoɖo gbugbɔ xɔxɔ ƒe nya
 - Gazazãsafui, private key, alo gakotoku ƒe backup
 - Full Viewing Key
-- Foto siwo fia gaƒoƒowo, gaɖoƒe ƒe dzesi blibowo, nya kpuiwo, QR codes, alo gatrɔƒe ƒe account ƒe nyawo
-- Ame ƒe dzesi ƒe agbalẽwo alo account ƒe gatrɔxɔ ƒe agbalẽwo
+- Screen dzesi siwo ɖea ga si le wò asime, gaɖoƒe ƒe dzesi blibowo, nya kpuiwo, QR code, alo gatrɔƒe akɔntabubu ƒe nyatakaka fia
+- Ame ŋutɔ ƒe dzesiɖoɖo ƒe agbalẽ alo akɔntabubu gbugbɔ xɔxɔ ƒe nuŋlɔɖiwo
 
-Gaɖoɖo ƒe ID le ame gbogbɔ ƒe ŋkume le ɖoɖonu dzi, gake ate ŋu akaka wòƒe kpeɖeŋu ƒe biabia ɖe wò ameŋkume hã. Ne ɣaɣla le vevie na wò la, ma e na kpeɖeŋu ƒe mɔ si nèka ɖo dzi ko.
+Gaɖoɖo ƒe ID ɖea go le ɖoɖonu dzi, gake ate ŋu akpe ɖe wò support biabia kple wò ŋutɔ ƒe dzesi ŋu hã. Ne ɣaɣla vevie na wò la, maee kple support si wòxɔ dzi se la ko.
 
-## Nu Si Kpeɖeŋu Ƒe Ƒomeawo Hia
+## Nu Siwo Support Dɔwɔƒewo Hiã
 
-Ne nèle gakotoku, gatrɔƒe, alo subɔsubɔ ƒe kpeɖeŋu biam la, ma nyawo si hiã ko:
+Ne èbia gakotoku, gatrɔƒe, alo dɔwɔƒe support be woakpe ɖe ŋuwò la, ma nya sue siwo ate ŋu akpe ɖe wo ŋu ko:
 
-- Gakotoku alo subɔsubɔ ƒe ŋkɔ
+- Gakotoku alo dɔwɔƒe ƒe ŋkɔ
 - App ƒe version kple operating system
-- Ne gaɖoɖoa nye ɣaɣla, nuwo ƒe ʋuʋuɖi, alo ɣaɣla kple nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo dome
-- Gaɖoɖo ƒe ID, ne èdi be nàmae
-- Ɣeyiɣi si èdɔe ɖe eŋu kpuie
-- Ne gakotoku la sync blibo
-- Nɔnɔme si gakotoku la fia le fifia
-- Vodada mesaj tututɔ, esi woɖe nyawo siwo nye ame ŋutɔ ƒetɔ ɖa
-- Foto si woɣla gaƒoƒowo, gaɖoƒe ƒe dzesiwo, nya kpuiwo, kple account ƒe nyawo le eme
+- Gaɖoɖo la ɣaɣla, nuwo ƒe ʋuʋuɖi, alo wodoe tso gaɖoƒe ƒe dzesi si woɣaɣlana va nuwo ƒe ʋuʋuɖi me
+- Gaɖoɖo ƒe ID, ne wòdzra ɖo be yeamae
+- Ŋkeke alo ɣeyiɣi si wodoe le
+- Ne gakotoku la ƒo kpo kple gaɖoɖowo ƒuƒoƒo
+- Nɔnɔme si gakotoku la ɖea fia
+- Ƒoɖiɖi ŋutɔ si wòkpɔ, ɖe nyatakaka ɣaɣla le eme
+- Screen dzesi si ɣaɣla ga si le wò asime, gaɖoƒe ƒe dzesi, nya kpuiwo kple akɔntabubu ƒe nyatakaka
 
-Kpeɖeŋu ƒe ƒomeawo mehia wò gadzraɖoɖi nya, gazazãsafui, private key, alo full viewing key o.
+Support dɔwɔƒewo mehiã wò gadzraɖoɖi nya, gazazãsafui, private key, alo nukpɔsafui blibo o.
 
-## Vodadawo Si Dzɔna Zi Geɖe
+## Nu Vɔ̃ Siwo Wozãna Zi Geɖe
 
-- **Bu be gakotoku sia ame si de ZEC ɖe eƒe xexlẽ me ate ŋu aɖoe kple ɣaɣla.** Multi-coin gakotoku aɖewo tše Zcash ƒe nuwo ƒe ʋuʋuɖi akpa ko. Kpɔ gakotoku la ƒe gaƒuƒoƒowo siwo wòte ŋu azã hafi nàɖo ŋu be wòanɔ ɣaɣla ƒe ɖoɖo me. [Wallets](https://zechub.wiki/using-zcash/wallets) axa sia fia esia na tiatia sia ame.
-- **Gaɖeɖe yi nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi dzi eye nètsɔ gaawo le afi ma.** Gaɖeɖe la ŋutɔ le ame gbogbɔ ƒe ŋkume, eye mɔɖoɖo sia ame si ava tso gaɖoƒe ƒe dzesi ma me hã anɔ ame gbogbɔ ƒe ŋkume. Ɖe gaawo ɣla le woƒe vaɖo megbe.
-- **Bu be ɣaɣla nye nu si nàtsɔ dze egɔme zi ɖeka ko.** Gaɖoɖo sia ame nye tiatia tɔxɛ. Ɣaɣla dɔɖoɖo egbe mate ŋu aɖe nuwo ƒe ʋuʋuɖi fexexe si nèwɔ le kwasiɖa si va yi me o.
-- **Zã nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi ɖeka na nu sia ame.** Elabena nuwo ƒe ʋuʋuɖi ƒe nɔwɔwo doa go tegbee, gaɖoƒe ƒe dzesi ɖeka si nèzã ake hena kakaa fexexewo ƒe kadodo kpuie kpuie, togbɔ be menɔ be woakaka wo o hã.
-- **Dɔ ga kple adzɔ si ƒe gɔmeɖeɖe va tsi.** Gakotokuwo siwo mexɔ ZIP 317 haɖe o ate ŋu agale adzɔ kpuie xoxo dɔm, si ate ŋu aɖe gaɖoɖo aɖe ɖe afi aɖe esi woɖe kpe ɖe eŋu o.
-- **Ɖo ga ake hafi nuwuwu.** Gaɖoɖo si le mɔ lalam ate ŋu akpɔ kpeɖeŋu va se ɖe esime eƒe ɣeyiɣi ava yi. Kpɔ nuwuwu ƒe nɔnɔme hafi nàwɔ fexexe bubu.
+- **Bu be gakotoku ɖeɖe sia ɖe si ɖea ZEC fia ate ŋu aɖo ga ɣaɣla.** Gakotoku geɖe siwo zãa ga ƒomevi geɖe de mɔ na Zcash ƒe nuwo ƒe ʋuʋuɖi akpa ko. Kpɔ gaƒuƒoƒo siwo gakotoku la zãna hafi nàɖo ŋu be yeaɣaɣla wò nuwo. [Wallets](https://zechub.wiki/using-zcash/wallets) axa la ɖea esia fia le mɔɖeɖe ɖesiaɖe ŋu.
+- **Ɖe ga ɖe gaɖoƒe ƒe dzesi si nuwo ƒe ʋuʋuɖi, eye ɖe ga la ɖe afi ma.** Ɖeɖe la ŋutɔ le gbɔgbɔe, eye ga si do tso gaɖoƒe ma la, woakpɔe le gbɔgbɔe hã. Ɣaɣla ga la ne eɖo.
+- **Bu be ɣaɣla nye nu si nèɖoa ɖe dɔ ɖe zi ɖeka.** Fexexe ɖesiaɖe nye tiatia bubu. Ɣaɣla gaɖoɖo le egbe mewɔa transparent fexexe si nèwɔ le kwasiɖa si va yi la ƒe ŋuɖoɖe o.
+- **Zã gaɖoƒe ƒe dzesi si nuwo ƒe ʋuʋuɖi le zi geɖe.** Esi woate ŋu akpɔ ɣeyiɣi dzi nu siwo wɔ le nuwo ƒe ʋuʋuɖi le ta la, gaɖoƒe ƒe dzesi ɖeka si wozã le zi geɖe la kpeɖea gaɖoɖowo siwo mele be woakpe ɖe wo nɔewo ŋu o.
+- **Ɖo ga kple adzɔ default si koŋu o.** Gakotoku siwo mewɔ ZIP 317 me haɖe o la, ate ŋu azã adzɔ xoxowo; ekema gaɖoɖo la ate ŋu anɔ te le esime womeɖo ɖaseɖigbalɛ o.
+- **Gaɖo ga hafi nuwuwu.** Gaɖoɖo si le mɔ dzi la ate ŋu aɖi va se ɖe eƒe nuwuwu. Kpɔ nuwuwu ƒe nɔnɔme hafi nàwɔ fexexe bubu.
 
-## Nya Vevi
+## Nyaɖoɖo
 
-Míeɖe wò ŋku ɖe edzi be mɔ si wɔa dedie wu na ZEC ƒe zazã nye ɣaɣla gaɖoɖowo ƒe zazã ɣesiaɣi si ame si dɔe, ame si xɔe, gakotoku, kple subɔsubɔ la katã tše wo ŋu. Gakotoku aɖewo kple gatrɔƒe aɖewo tše [unified addresses](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/#:~:text=The%20unified%20address%20(UA)%20is,within%20the%20broader%20Zcash%20ecosystem.), si ate ŋu atsɔ Zcash receiver ƒe ƒomevi vovovo ade gaɖoƒe ƒe dzesi ɖeka me.
+Kpɔe be mègagblẽ be mɔ dedie wu si nàzã ZEC nye be nàzã gaɖoɖo siwo woɣaɣlana zi ɖesiaɖe si ame si ɖo, ame si xɔ, gakotoku, kple dɔwɔƒe katã de mɔ na wo. Gakotoku kple gatrɔƒewo aɖewo de mɔ na [gaɖoƒe ƒe dzesi si ƒoa gaɖoƒe vovovowo ƒu](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/#:~:text=The%20unified%20address%20(UA)%20is,within%20the%20broader%20Zcash%20ecosystem.), si ate ŋu akpe Zcash ƒomevi vovovowo ɖe gaɖoƒe ƒe dzesi ɖeka me.
 
-## Nu Siwo Nàzã
+## Nɔnɔmetatawo
 
-- [ZIP 203: Gaɖoɖo Ƒe Nuwuwu](https://zips.z.cash/zip-0203)
-- [ZIP 317: Transfer Ƒe Adzɔ Si Nɔa Ŋutinya Nu](https://zips.z.cash/zip-0317)
+- [ZIP 203: Gaɖoɖo ƒe Nuwuwu](https://zips.z.cash/zip-0203)
+- [ZIP 317: Gaɖoɖo Ƒe Adzɔ Si Ɖoa Akpa Nu](https://zips.z.cash/zip-0317)
 - [Zcash ZIPs](https://zips.z.cash/)
 
-## Axa Siwo Kplɔe Ɖo
+## Axa Siwo Sɔ Kple Esia
 
-- [Gakotokuwo](/using-zcash/wallets) - gakotoku kae tše ɣaɣla dɔɖoɖo, eye gakotoku kae nye nuwo ƒe ʋuʋuɖi ko
-- [Fexexe ƒe ɖeɖefiawo](/zcash-tech/payment-disclosures) - ale si ame si dɔe ate ŋu aɖe ɖase na ɣaɣla fexexe ɖeka ƒe nyawo siwo wòtia
-- [Ɣaɣla Gaƒuƒoƒowo](/using-zcash/shielded-pools) - Sapling kple Orchard, gaƒuƒoƒowo siwo me wò ɣaɣla gaawo le
-- [Nya Kpuiwo](/using-zcash/memos) - mesaj siwo woŋlɔ ɣla eye wòate ŋu anɔ ɣaɣla gaɖoɖo aɖe kplɔm
-- [Nuwo Ƒe Ʋuʋuɖi Gatrɔƒe Ƒe Gaɖoƒe Ƒe Dzesiwo](/using-zcash/transparent-exchange-addresses) - TEX gaɖoƒe ƒe dzesiwo kple nu si ta gatrɔƒewo zãa wo
-- [Asikplɔ-dzralá Gatrɔƒewo](/using-zcash/custodial-exchanges) - gatrɔƒe kae tše ɣaɣla gaɖeɖewo
+- [Wallets](/using-zcash/wallets) - gakotoku siwo de mɔ na gaɖoɖo si woɣaɣlana, kple siwo zãa nuwo ƒe ʋuʋuɖi ko
+- [Payment disclosures](/zcash-tech/payment-disclosures) - ale si ame si ɖo ga ate ŋu aɖo ɖase ɖe gaɖoɖo ɣaɣla ɖeka ƒe nyatakaka aɖewo ŋu
+- [Shielded Pools](/using-zcash/shielded-pools) - Sapling kple Orchard, gaƒuƒoƒowo siwo wò ga ɣaɣla le
+- [Memos](/using-zcash/memos) - nyaɣaɣlawo siwo ate ŋu ava kple gaɖoɖo ɣaɣla
+- [Transparent Exchange Addresses](/using-zcash/transparent-exchange-addresses) - TEX gaɖoƒe ƒe dzesiwo kple nu ta be gatrɔƒewo zãa wo
+- [Custodial Exchanges](/using-zcash/custodial-exchanges) - gatrɔƒe siwo de mɔ na gaɣaɣla ƒe ɖeɖe
 
-## ZEC yi ZAT ƒe Trɔla
+## ZEC-ZAT Gaɖoɖe ɖoɖo

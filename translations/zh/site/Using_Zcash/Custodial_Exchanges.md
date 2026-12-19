@@ -17,7 +17,7 @@ Ironwood 是随 2026 年 7 月网络升级[network upgrade]而来的屏蔽 pool�
 - 网站：[AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - 交易对：ZEC/BTC
 - 支持：透明
-- 充值时间：约 30 分钟（24 个确认）
+- 充值时间：约 10 分钟（24 个确认）
 - Ironwood：不适用，仅支持透明地址
 ___
 
@@ -43,7 +43,7 @@ ___
 - 网站：[Binance](https://binance.com)
 - 交易对：ALL/ZEC
 - 支持：透明（TEX 地址充值）
-- 充值时间：20 分钟
+- 充值时间：10 分钟
 - Ironwood：不适用，仅限透明地址
 ___
 
@@ -69,7 +69,7 @@ ___
 - 网站：[Bitfinex](https://bitfinex.com)
 - 交易对：ALL/ZEC
 - 支持：透明
-- 充值时间：25 分钟 
+- 充值时间：9 分钟
 - Ironwood：不适用，仅限透明地址
 ___
 
@@ -82,9 +82,8 @@ ___
 - 网站：[Coinbase](https://coinbase.com)
 - 交易对：ALL/ZEC
 - 支持：透明
-- 充值时间：150 分钟
+- 充值时间：26 分钟
 - Ironwood：不适用，仅限透明地址
-___
 
  ### [Gemini](https://gemini.com)
 
@@ -95,20 +94,20 @@ ___
 - 网站：[Gemini](https://gemini.com)
 - 交易对：ALL/ZEC
 - 支持：透明 | 屏蔽和统一地址提现，自 2025 年 11 月起支持 Orchard
-- 充值时间：50 分钟 
+- 充值时间：10 分钟
 - Ironwood：支持屏蔽提现，未说明 pool
-___
 
-### [Huobi](https://huobi.com)
+### [HTX](https://www.htx.com)
 
-<a href="https://huobi.com">
+<a href="https://www.htx.com">
     <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Logo" width="200" height="100"/>
 </a>
 
-- 网站：[Huobi](https://huobi.com)
+- 网站：[HTX](https://www.htx.com)（原为Huobi）
 - 交易对：ALL/ZEC
 - 支持：透明
-- 充值时间：35 分钟 
+- 状态：ZEC 目前暂停充值和提现（根据 HTX 公开 API，2026 年 11 月）；现货交易仍有列出
+- 充值时间：12 分钟 
 - Ironwood：不适用，仅限透明地址
 ___
 
@@ -121,9 +120,8 @@ ___
 - 网站：[Kraken](https://kraken.com)
 - 交易对：ALL/ZEC
 - 支持：透明
-- 充值时间：60 分钟
+- 充值时间：21 分钟
 - Ironwood：不适用，仅限透明地址
-___
 
 ### [KuCoin](https://kucoin.com)
 
@@ -134,7 +132,7 @@ ___
 - 网站：[KuCoin](https://kucoin.com)
 - 交易对：ALL/ZEC
 - 支持：透明
-- 充值时间：20 分钟 
+- 充值时间：7 分钟
 - Ironwood：不适用，仅限透明地址
 ___
 
@@ -147,7 +145,7 @@ ___
 - 网站：[OKX](https://www.okx.com)
 - 交易对：ALL/ZEC
 - 支持：透明
-- 充值时间：25 分钟 
+- 充值时间：9 分钟
 - Ironwood：不适用，仅限透明地址
 ___
 
