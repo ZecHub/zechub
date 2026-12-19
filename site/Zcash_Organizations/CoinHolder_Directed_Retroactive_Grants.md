@@ -96,7 +96,9 @@ Soon after; approved grants paid per terms (KYC for >$50k).
   - Public, transparent results.
 
 
-#### note: **Current Round (as of January 5, 2026)**: Q4 2025 completed (November vote); Q1 2026 submissions expected soon - monitor forum for announcements.
+#### Current Round (checked December 1, 2026)
+
+The Q4 2026 proposal window closed on November 13. Applications are in the community review period through December 16, and coinholder voting is scheduled for December 17–29. See the [official Q4 2026 schedule and review thread](https://forum.zcashcommunity.com/t/q4-2026-coinholder-directed-retroactive-grant-program-cdrgp-review-period/59298). Check the forum for the next round's dates.
 
 ## Latest Updates: 
 
