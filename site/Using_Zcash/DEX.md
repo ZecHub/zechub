@@ -123,7 +123,7 @@ ___
 
 ### Shieldz Swap
 
-<img src="https://swap.shieldz.cash/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
 
 - Website: https://swap.shieldz.cash/swap/btc-to-zec
 - Description: Non-custodial cross-chain swaps into and out of ZEC. Each quote races NEAR Intents and Maya Protocol and shows every route before you send. No account; 0.15% fee shown on the quote. ZEC is delivered to a transparent (t1, t3 or tex1) address, so shield it in your own wallet afterwards.
@@ -133,7 +133,7 @@ ___
 
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Website: https://unpair.xyz
 - Description: Swap any asset for another through Zcash's shielded pool. Pick who holds the ZEC between the two hops: a one-time wallet in your browser, Unpair's server, or your own Zcash wallet. No account. Open source.
