@@ -72,9 +72,9 @@ ___
 
 ___
 
-### Trocodor
+### Trocador
 
-<img src="/Trocodor.png" alt="Trocodor" width="200" height="100"/>
+<img src="/Trocodor.png" alt="Trocador" width="200" height="100"/>
 
 - 网站：https://trocador.app/
 - 描述：匿名交易加密货币。快速。安全。无需繁文缛节。提供预付借记卡。
@@ -90,12 +90,12 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - 网站：https://github.com/firoorg/FiroDEX-Desktop
-- 描述：使用 FiroDEX! 的原子兑换实现无需信任的去中心化兑换。
+- 描述：原子兑换桌面应用。已停止维护：Firo已将FiroDEX-Desktop仓库归档，最后一个版本为 0.8.2-beta（2025 年 2 月）。
 
 ___
 
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - 网站：https://ff.io
 - 描述：支持 Lightning Network 的即时、全自动加密货币交易所。
@@ -141,3 +141,12 @@ ___
 
 - 网站：https://leodex.io/
 - 描述：无需账户且无需 KYC 的跨链兑换。将任意钱包、交易所或冷存储中的 BTC、ETH 等资产发送至一次性充值地址[address]，即可接收 ZEC ——无需连接钱包。
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- 网站：https://ghostswap.io/zcash-exchange/
+- 描述：使用 ZEC 兑换 1,600+ 种币，包括 BTC、ETH、USDT 和 XMR。发起兑换无需账户、邮箱或上传身份证件，币会直接转入你自己的钱包。一种 Tor onion 镜像可用。

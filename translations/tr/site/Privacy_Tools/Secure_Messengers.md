@@ -1,56 +1,58 @@
-[![Sayfayı Düzenle](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
 # Güvenli Mesajlaşma Uygulamaları
 
-## Uçtan uca şifreleme
+Güvenli bir mesajlaşma uygulaması, konuşma içeriğini yalnızca konuşmaya katılan kişilerin okuyabilmesini sağlar. Bu sayfa, uçtan uca Şifrelemenin (E2EE) size neler sağladığını, nerede yetersiz kaldığını ve Zcash ile şifrelenmiş mesaj göndermek de dahil olmak üzere, gizli mesajlaşmanın dört yolunu açıklıyor.
 
-Güvenli mesajlaşma uygulamaları açısından bakıldığında, uçtan uca şifreleme bir konuşmayı güvenli tutan bir güvenlik yöntemi olarak vardır. Mesajlar bir cihazdan diğerine giderken, mesajı gönderdiğiniz iletişim uygulaması da dahil olmak üzere hiç kimse ve üçüncü taraflar uygun mesajları okuyamaz. Ayrıca Facebook, Whatsapp ve Zoom gibi çığır açan ve önde gelen birçok mesajlaşma hizmeti sağlayıcısı da hâlihazırda uçtan uca şifreleme teknolojisinden yararlanmaktadır. 
+## Uçtan uca Şifreleme ne işe yarar?
 
-## E2EE neden gereklidir?
+E2EE ile mesajlar gönderenin cihazında şifrelenir ve yalnızca alıcının cihazında şifresi çözülür. Uygulama sağlayıcısı ve ağı izleyen kişiler mesajı iletebilir, ancak okuyamaz.
 
-Daha büyük faydalar sağlamak için, uçtan uca şifreleme teknolojisi; finans, iletişim ve sağlık sektörleri dahil ancak bunlarla sınırlı olmamak üzere, veri güvenliğinin gerekli olduğu durumlarda kritik bir rol oynar. Kuruluşların veri gizliliği, güvenlik düzenlemeleri ve yasalarla sorunsuz şekilde uyum sağlamasına olanak tanır.
+- **Gizlilik.** İçeriği yalnızca hedeflenen alıcı okuyabilir; hizmeti işleten şirket bile okuyamaz.
+- **Güvenlik.** Ele geçirilen veriler, birisi anahtarları elinde tutmadığı sürece, aktarım sırasında ve sağlayıcının sunucularında okunamaz durumda kalır.
+- **Kontrol.** Mesajlarınızı, dosyalarınızı ve anahtarlarınızı kimin elinde tutacağına siz karar verirsiniz.
 
-**Veri Gizliliği**: Uçtan uca şifreleme ile yalnızca bir mesajın veya verinin amaçlanan alıcısının ona erişebileceği ve şifresini çözebileceği söylenir. Bu da Facebook ve WhatsApp gibi mesajlaşma hizmeti sağlayıcılarının bile içeriği okuyamayacağı anlamına gelir. Bu yüksek düzeyde veri gizliliği, hassas bilgilerin ifşa edilmesini istemeyen kullanıcılar ve kuruluşlar için önemlidir; bu bilgiler finansal işlemler, iş iletişimleri veya yetkisiz erişime karşı korunması gereken özel sohbet içerikleri olabilir.
+> **Sınırları bilin.** E2EE içeriği korur, ancak çevresindeki her şeyi korumaz. Uygulamaya bağlı olarak sağlayıcı, kimin kiminle, ne zaman ve nereden konuştuğunu yine de görebilir. Ayrıca zaten ele geçirilmiş bir telefonu veya korumasız bir yedeklemede saklanan mesajları korumaz. Bir uygulamayı yalnızca “şifreli” sözcüğüne bakarak değil, neleri gizlediğine göre seçin.
 
-**Veri Güvenliği**: Bu güçlü teknoloji düzeyi, verilerin aktarım hâlindeyken ya da depoda dururken olası ihlallere karşı korunmasını sağlar.
-Veriler sunucular veya internet üzerinden yol alırken, bilgisayar korsanları gibi yetkisiz kişilerin müdahalesiyle ele geçirilmeye açık hâle gelmelerine neden olan birçok etkene maruz kalır. Uçtan uca şifreleme teknolojisi sayesinde iletilen veriler ele geçirilebilir, ancak gönderen veya alıcı şifreleme anahtarını elinde bulundurmadığı sürece okunamaz olarak kalır. Bu da olası olarak veri ihlallerinin düzeyini azaltırken bireylerin ve kuruluşların iletişimlerinin güvende tutulmasını sağlar.
+## Seçeneklerin karşılaştırması
 
-**Güven ve Kullanıcı Kontrolü**: Uçtan uca şifreleme sayesinde bireyler ve kuruluşlar, mesajlarının, dosyalarının ve diğer hassas bilgilerinin yetkisiz erişime karşı güvende tutulduğunu bildikleri için özgürce iletişim kurabilirler. Aynı şekilde bu teknoloji, bireyleri ve kuruluşları devlet müdahalesi ve gözetimine karşı korumaya da yardımcı olur.
+| Seçenek | Hesap gerekli mi? | Hangi amaçlar için uygun? | Bilinmesi gerekenler |
+| --- | --- | --- | --- |
+| Zcash ile şifrelenmiş memolar | Bir Zcash cüzdanı | Korumalı ödeme ile gönderilen kısa, gizli notlar | İşlem başına 512 bayt, düşük ücret, teslimat en az bir blok sürer |
+| Signal | Kayıt için telefon numarası | Günlük gizli sohbet ve aramalar | Ücretsiz; kullanıcı adları, kişilerinize numaranızı vermekten kaçınmanızı sağlar |
+| Bison Relay | Gerekmez | Hesapsız, asgari meta verili mesajlaşma | Gönderilen ve alınan her mesaj için Decred Lightning Network üzerinden ödeme yapılır |
+| Session | Gerekmez (telefon veya e-posta yok) | Asgari meta verili ve soğan yönlendirmeli sohbet | 2026'da finansman sorunu; aşağıdaki nota bakın |
 
-### Bazı Popüler Güvenli Mesajlaşma Uygulamaları
+## Zcash ile şifrelenmiş memolar
 
-**Zcash Şifreli Memo’lar**
+Zcash masaüstü ve mobil cüzdanlar, korumalı bir işlemle birlikte şifrelenmiş bir mesaj gönderebilir. Memo en fazla 512 bayt olabilir ve ücret 1 ABD sentinden azdır. Korumalı işlemlerin nasıl algılandığı ve blokların ne sıklıkta üretildiği nedeniyle mesajın ulaşması bir dakika veya daha uzun sürebilir.
 
-Zcash shielded memoları destekleyen cüzdanlar, kullanıcıların shielded ödemelere şifreli mesajlar eklemesine olanak tanır. Her shielded çıktının kendi 512 baytlık memo alanı vardır; bu, işlemin tamamı için tek bir 512 baytlık hak değildir. Metin biçimi ve cüzdan desteği için [Memolar](/using-zcash/memos) sayfasına bakın. İşlem ücretleri ZEC ile ödenir ve [ZIP 317](https://zips.z.cash/zip-0317), işlemin karmaşıklığına bağlı olan geleneksel bir ücret tanımlar. ABD doları cinsinden maliyet de ZEC döviz kuruyla birlikte değişir, bu nedenle 1 ABD sentinin altında bir ücret garanti edilmez. Göndermeden önce cüzdanın ücret teklifini kontrol edin. Mesajın iletilmesi işlemin yayılmasına, onay politikasına ve alıcı cüzdanın senkronizasyonuna bağlıdır; anlık bir sohbet değildir.
+![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-Deneyin: https://z.cash/wallets 
+[z.cash/wallets](https://z.cash/wallets) adresinden bir cüzdan edinin.
 
-![Zcash Şifreli Memo’lar](/content-images/Zcash-1177103374-7bca37eb4d.webp)
+## Signal
 
-**Signal uygulaması**
+Signal, uçtan uca Şifreleme kullanan ücretsiz ve kullanımı kolay bir mesajlaşma uygulamasıdır. Önceden deneyim gerektirmez ve gizli sohbet ve arama isteyen çoğu kişi için iyi bir varsayılan seçenektir.
 
-![Signal Uygulaması](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
+![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Signal özel mesajlaşma uygulaması, veri gizliliğini en üst düzeyde sunan güvenli bir mesajlaşma uygulamasıdır. Signal özel mesajlaşma uygulaması ücretsizdir ve kullanımı kolaydır; kullanıcıların önceden herhangi bir deneyime sahip olması gerekmez. Signal uygulaması, iletişiminizin tamamen özel kalmasını sağlayan uçtan uca şifreleme teknolojisine sahiptir. Güvenli biçimde özel mesajlar göndermek isteyen herkes Signal özel mesajlaşma uygulamasını kullanmayı değerlendirmelidir; çünkü bu uygulama hem siber güvenlik açıklarınızı hem de veri izinizi büyük ölçüde azaltacaktır.
+[Signal'ı indirin](https://signal.org/download/)
 
-Deneyin: [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+Bison Relay 2022'de kullanıma sunuldu ve hesap gerektirmez. Gönderilen ve alınan her mesaj için Decred Lightning Network üzerinden ayrı ayrı ödeme yapılır. Amaç, hesapları ortadan kaldırıp meta verileri en aza indirmek ve sansür uygulamayı zorlaştırmaktır.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-Bison Relay uygulaması 2022 yılında piyasaya çıktı. Bison Relay, kullanıcıların hesap sahibi olmasına bağlı değildir - İnanılmaz ama gerçek! Burada gönderilen ve alınan her mesajın ücreti Decred Lightning Network üzerinden ayrı ayrı ödenir. Bu uygulamanın tek amacı, hesap ihtiyacını tamamen ortadan kaldırırken metadata miktarını en aza indirmektir. Öte yandan Bison Relay, sansürün tipik olarak uygulanma biçimine de son vermiştir. 
+[Bison Relay'i indirin](https://bisonrelay.org/download)
 
-Deneyin: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**Session Uygulaması**
+Session, hassas meta verileri en aza indirmek için geliştirilmiş, uçtan uca şifrelenmiş bir mesajlaşma uygulamasıdır. Telefon numarası veya e-posta adresi vermeden hesap oluşturursunuz ve mesajlar soğan yönlendirmeli bir ağ üzerinden iletilir; böylece hiçbir merkezi sunucu IP adresinizi mesajlarınızla birlikte göremez.
 
-![Session Uygulaması](/content-images/logo-black-9e799f2b06.webp)
+![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Session uygulamasının ne olduğunu hâlâ bilmiyorsanız endişelenmeyin! İşte kısa bir bakış: Session, öne çıkan uçtan uca şifreli mesajlaşma uygulamalarından biridir. Uygulama, hassas metadata miktarını en aza indirmek için oluşturulmuştur. Session uygulaması, mutlak gizlilik ve her türlü gözetimden özgürlük isteyen bireyler için tasarlanmıştır. Session uygulamasında kullanıcılar telefon numarası veya e-posta adresi olmadan hesap oluşturabilir; bu da onun tamamen anonim olduğu anlamına gelir. Kullanıcılar ağları üzerinden iz bırakmadan güvenle mesaj gönderebilir, yani sızacak hiçbir şey yoktur.
+> **Durum.** Session Technology Foundation, Nisan 2026'da ücretli çalışanlarının çalışmayı bıraktığını ve bağışların kritik hizmetleri yalnızca 8 Temmuz 2026'ya kadar karşılayacağını açıkladı; uygulamanın bakımını gönüllüler üstlendi ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). Ekim 2026'da ileriye dönük gizlilik ve kuantum sonrası Şifreleme ekleyen Protocol v2 spesifikasyonunu yayımladı, ancak v2 henüz bütünüyle kullanıma sunulmamıştı ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Uygulamaya güvenmeden önce projenin güncel durumunu kontrol edin.
 
-Deneyin: [https://getsession.org](https://getsession.org)
-
-## Özet
-
-Uçtan uca şifreleme önemlidir çünkü güçlü gizlilik korumasını teşvik eder, veri güvenliğini en temelinden güçlendirir ve kullanıcıların ağlar ve cihazlar arasında hareket ederken kendi bilgileri üzerinde tam kontrol sahibi olmasını sağlar; böylece dijital çağdaki kritik endişeleri ele alır.
+[Session'ı edinin](https://getsession.org)

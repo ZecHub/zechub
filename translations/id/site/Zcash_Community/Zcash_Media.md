@@ -1,26 +1,30 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/Zcash_Media.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zcash Media
 
-Peran kami dalam upaya kolaboratif ini adalah untuk mengedukasi, menginspirasi, dan membangkitkan antusiasme para Zcashers saat ini maupun di masa depan, guna membangun basis pendukung yang mampu menyaingi proyek-proyek terbesar dan bahkan melampauinya.
+Zcash Media adalah kanal video edukasi independen tentang Zcash. Kanal ini menerbitkan video bergaya dokumenter dan video penjelasan yang memperkenalkan Zcash, sejarahnya, dan teknologinya kepada pendatang baru, kalangan skeptis, serta orang-orang yang sudah menggunakannya.
 
+## Tentang kanal
 
-## Latar Belakang
+- **Siapa yang membuatnya.** Zcash Media dibuat oleh 37 Laines, tim produksi film, dan terpisah dari kanal-kanal milik Zcash Foundation dan Electric Coin Company.
+- **Sumber pendanaannya.** Produksi pertama didanai oleh [Zcash Community Grants](/zcash-organizations/zcash-community-grants): dua hibah dengan total US$420.000 yang disetujui pada April 2022.
+- **Tempat menonton.** Di YouTube, dan di Odysee untuk rilisan pertama.
 
-Diproduksi oleh [37 LAINES](https://www.37laines.com/) untuk kepentingan publik, video edukasi dari Zcash Media berfokus sepenuhnya pada Zcash dan crypto. Ini didanai oleh program [Zcash Community Grants](https://x.com/ZcashCommGrants), dan telah menjadi pemain penting dalam ekosistem Zcash.
+## Topik yang dibahas
 
-## Video
+- Sejarah uang, asal-usul cryptocurrency, dan alasan uang digital privat itu penting.
+- Upacara trusted setup 2016 dan Powers of Tau.
+- Halo dan peningkatan jaringan NU5. Untuk detail teknis, lihat [NU5](/zcash-tech/nu5) dan [Halo](/zcash-tech/halo).
+- Wawancara dengan tokoh-tokoh dari dunia cryptocurrency.
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=e8-nsKxIHdk9YGY2&amp;list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb"
-    title="Playlist Media Zcash"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div >
-    
+## Tonton
+
+<iframe src="https://www.youtube.com/embed/videoseries?list=PLCBF_Zq-SbAL19zav5LPfNzXNPNP9IOeb" title="Daftar putar Zcash Media"></iframe>
+
+## Sumber
+
+- [Zcash Media YouTube Kanal](https://forum.zcashcommunity.com/t/zcash-media-youtube-channel/40984): proposal di Forum Komunitas Zcash
+- [Zcash Community Grants menyetujui hibah untuk konten edukasi Zcash](https://rss.globenewswire.com/news-release/2022/04/25/2428313/0/en/Zcash-Community-Grants-Committee-Approves-Two-Grants-Totalling-420-000-for-the-Production-and-Distribution-of-Educational-Zcash-Content.html)
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants)

@@ -2,63 +2,72 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Nym Mixnet Àìdánimọ fun Zcash
 
-> Ìdánilójú ìkẹyìn: Oṣù Kẹwàá 18, 2026
+# Nym Àìdámọ̀ Mixnet fún Zcash
 
-Àwọn adágún tí a fi ààbò fún Zcash fi iye owó, olùránṣẹ́, àti àwọn olùgbàpamọ́ pamọ́ lórí ẹ̀wọ̀n. Wọn kì í fi ọ̀nà nẹ́tíwọ́ọ̀kì pamọ́ láàrín àpò owó àti ẹ̀rọ lightwallet. Mixnet Nym's fi kún un pé ààbò nẹ́tíwọ́ọ̀kì kò sí. Ní oṣù kẹwàá ọdún 2026, ìṣọ̀kan náà wà láàyè nínú àwọn àpò owó ìṣelọ́pọ́ (Zingo, Zkool).
+Zcash Púùlù (pool) Tí a dáàbò bò (shielded) máa ń fi iye owó, ẹni tó fi ránṣẹ́, àti ẹni tó gbà á pamọ́ lórí on-chain. Wọn kì í fi ipa ọ̀nà Nẹ́tíwọ́ọ̀kì (network) tó wà láàárín Àpò Owó (wallet) àti olupin lightwallet pamọ́. Mixnet Nym ń fi ààbò ipele Nẹ́tíwọ́ọ̀kì tó sọnù yẹn kún un. Gẹ́gẹ́ bí ìkéde Nym, ìsopọ̀ náà ti wà láàyè nínú àwọn Àpò Owó (wallet) tó ń ṣiṣẹ́ ní production (Zingo, Zkool).
 
-Orísun: [Báwo ni Nym ṣe ń fi àìdánimọ̀ kún àwọn àpò Zcash](https://nym.com/blog/zcash-mixnet-anonymity) (Nym, 13 Oṣù Kẹ̀wàá 2026).
+> **Orísun:** [Bí Nym ṣe ń fi àìdámọ̀ kún àwọn Àpò Owó (wallet) Zcash](https://nym.com/blog/zcash-mixnet-anonymity) (Nym, 13 Oṣù Kẹwàá 2026).
 
-## Kí ni a dáàbò bò
+## Ohun tí a dáàbò bò
 
-Nym máa ń fọ́ àwọn pákẹ́ẹ̀tì ìṣòwò (nígbà gbogbo 7–15 KB ti ìnáwó àti ẹ̀rí ZK) sínú àwọn pákẹ́ẹ̀tì Sphinx ó sì máa ń gbé wọn gba inú mixnet. Èyí:
+Nym ń pín àwọn packet Ìṣípò Owó (transaction) (tó sábà jẹ́ 7–15 KB ti data ìnáwó àti ZK proofs) sí àwọn packet Sphinx, ó sì ń darí wọn kọjá mixnet. Èyí:
 
-- Ó fi IP olùránṣẹ́ pamọ́ kúrò nínú olupin lightwallet
-- Da ijabọ pọ mọ ijabọ Nym miiran
-- Ó ń pèsè nǹkan bí 17 bit ti entropy ní àwọn ètò àìyípadà, pẹ̀lú àìdánimọ̀ tí a mẹ́nu kàn tí a ṣètò lókè àwọn olùlò 100,000
+- Ń fi IP ẹni tó ránṣẹ́ pamọ́ fún olupin lightwallet
+- Ń da ìrìnàjò data pọ̀ mọ́ ti àwọn olumulo Nym míì
+- Ń pèsè bíi 17 bits ti entropy ní àwọn ètò ìpilẹ̀, pẹ̀lú àkójọpọ̀ àìdámọ̀ tí a tọ́ka sí pé ó ju àwọn olumulo 100,000 lọ
 
-Awọn sisanwo ati awọn ibeere idiyele ni Zingo v7 tẹle ọna yii nipasẹ aiyipada.
+Àwọn Ìsanwó (payment) àti ìbéèrè iye owó nínú Zingo v7 máa ń gba ipa ọ̀nà yìí ní ìpilẹ̀.
 
-## Kí ni a kò dáàbò bò
+## Ohun tí a kò dáàbò bò
 
-Ìṣọ̀kan ẹ̀wọ̀n, ìbéèrè nullifier, àwọn ìfiranṣẹ́ ìṣòwò, àti ìjáde mempool ń lo ìsopọ̀ indexer déédéé lọ́wọ́lọ́wọ́. Ìpele-ẹ̀rọ tàbí ìpele-ìlò metadata tí ó wà níta àwọn packets adalu náà tún wà ní ìta ààlà Nym's.
+Ìmúṣiṣẹ́pọ̀ chain, àwọn ìbéèrè nullifier, gbígba àwọn Ìṣípò Owó (transaction), àti ìrìnàjò mempool ń lo ìsopọ̀ indexer déédéé lọ́wọ́lọ́wọ́. Àwọn metadata ìpele ẹ̀rọ tàbí ìpele ohun èlò tí kò sí nínú àwọn packet tí a da pọ̀ náà kò sí lábẹ́ ààlà iṣẹ́ Nym.
 
-Tí àpẹẹrẹ ìhalẹ̀mọ́ rẹ bá nílò fífi ìjáde ìṣọ̀kan pamọ́, so àpò ìpamọ́-native-mixnet pọ̀ mọ́ NymVPN. Wo [VPN Nym](/guides/nym-vpn).
+Tí àwòṣe ewu rẹ bá béèrè pé kí o fi ìrìnàjò ìmúṣiṣẹ́pọ̀ pamọ́, so Àpò Owó (wallet) tó ní mixnet abinibi pọ̀ mọ́ NymVPN ìpele ètò. Wo [Nym VPN](/guides/nym-vpn).
 
-## Àwọn Àpò Ìpamọ́
+## Àwọn Àpò Owó
 
-| Àpò owó | Ipò | Àwọn Àkíyèsí |
+| Àpò Owó | Ipò | Àlàyé |
 | --- | --- | --- |
-| Zingo v7 | Laaye, aiyipada | `makers run-cli` awọn idii `nym-proxy`. Ìpàdé náà bẹ̀rẹ̀ láìsí ìkànnì ayélujára; `--online`, `--remember-online`, or `--server` awọn ifunni ifọwọsi. |
-| Zkool | Lóògbé | Ìṣọ̀kan mixnet ti àbínibí. |
-| Àwọn mìíràn | Nipasẹ NymVPN | Gbe àpò owó náà lọ nípasẹ̀ ipò Mixnet ìpele ètò. |
+| Zingo v7 | Ó wà láàyè, ìpilẹ̀ | `makers run-cli` so `nym-proxy` pọ̀ mọ́ ọn. Ìpàdé bẹ̀rẹ̀ láìsí ìsopọ̀; `--online`, `--remember-online`, tàbí `--server` ni yóò fúnni ní ìfọwọ́sí. |
+| Zkool | Ó wà láàyè | Ìsopọ̀ mixnet abinibi. |
+| Àwọn mìíràn | Nípasẹ̀ NymVPN | Darí Àpò Owó náà gba ipò Mixnet ìpele ètò kọjá. |
 
-Awọn alaye iṣeto fun ipa ọna ipele apamọwọ wa ninu [Ipa ọna Zcash Apamọwọ Lori Nym Mixnet](/guides/nym-mixnet-wallet-setup).
+Àlàyé ìṣètò fún ipa ọ̀nà ìpele Àpò Owó wà ní [Darí Ìrìnàjò Àpò Owó Zcash Gba Mixnet Nym Kọjá](/guides/nym-mixnet-wallet-setup).
 
-## Ìṣòwò
+## Àwọn ìyípadà iyára
 
-Ìgbéjáde Nym-routed jẹ́ nǹkan bí 12.5× lọ́ra ju clearnet lọ (~3.4 s). Tor yára (~3.7×) ṣùgbọ́n ó ń lo àwọn ìṣàn FIFO láìsí ìdàpọ̀, nítorí náà ọ̀tá kárí ayé lè bá ara wọn mu. Dídàgbà sí ìpìlẹ̀ àwọn olùlò Nym tí a pín mú kí àìmọ̀ ẹni pọ̀ sí i ju fífi àfikún ìdádúró kún un lọ.
+| Ipa ọ̀nà | Ìdádúró ìbátan | Dídapọ̀ | Àkíyèsí |
+| --- | --- | --- | --- |
+| Clearnet | 1× | Kò sí | Ìwọ̀n ìpilẹ̀ |
+| Tor | ~3.7× | Kò sí (àwọn ìṣàn FIFO) | Alátakò kárí ayé ṣì lè so ìrìnàjò data pọ̀ mọ́ ara wọn |
+| Mixnet Nym | ~12.5× (~3.4 s fún ìgbóhùnsáfẹ́fẹ́ kọ̀ọ̀kan) | Bẹ́ẹ̀ ni | Ó lọra jù, ó sì ní ààbò tó lágbára jù |
 
-## Ìmọ́tótó ìpele ìlò: nym-swizzle-zcash
+Bí iye àwọn olumulo Nym tó ń ṣàjọpín bá ṣe ń pọ̀ sí i, bẹ́ẹ̀ ni àìdámọ̀ ṣe ń pọ̀ sí i dáadáa ju fífi ìdádúró àfikún kún un lọ.
 
-Ààbò ìpele nẹ́tíwọ́ọ̀kì kò tó. Kódà pẹ̀lú mixnet tàbí VPN pípé, olupin lightwallet ṣì lè so àwọn àkókò pọ̀ nípa wíwo àwọn ìlànà ìpele ohun èlò:
+## Ìmọ́tótó ìpele ohun èlò: nym-swizzle-zcash
 
-- Ìsopọ̀mọ́ ojú-ìwé Resume-point: àwọn oníbàárà bẹ̀rẹ̀ ìṣiṣẹ́pọ̀ láti gangan `previous end + 1`, kí olupin naa le ṣe awọn akoko pq nipasẹ giga bulọọki nikan.
-- Sync-then-firanṣẹ́: àwọn àpò ìpamọ́ra máa ń ṣẹ̀dápọ̀ lẹ́sẹ̀kẹsẹ̀ kí wọ́n tó gbé ìròyìn jáde, èyí sì máa ń jẹ́ kí olupin náà sọ pé ìṣòwò kan wà fún ìgbà ìṣọ̀kan tẹ́lẹ̀.
+Ààbò ìpele Nẹ́tíwọ́ọ̀kì kò tó. Kódà pẹ̀lú mixnet tàbí VPN tó pé péré, olupin lightwallet ṣì lè so àwọn ìpàdé pọ̀ mọ́ ara wọn nípa wíwo àwọn àpẹẹrẹ ìpele ohun èlò:
 
-Àwọn [`nym-swizzle-zcash`](https://nym.com/docs/developers/swizzle/zcash) àpótí náà ń ṣe ìlànà ìmọ́tótó Zcash-specific tí ó bójútó méjèèjì `nym-swizzle` àwọn ìlànà ìpìlẹ̀ sí ìlànà ìfọwọ́sowọ́pọ̀ fún àwọn oníbàárà ìmọ́lẹ̀.
+- Sísopọ̀ àwọn ibi ìbẹ̀rẹ̀ ìmúṣiṣẹ́pọ̀: Àwọn oníbàárà máa ń tún ìmúṣiṣẹ́pọ̀ bẹ̀rẹ̀ láti `previous end + 1` gan-an, nítorí náà olupin lè so àwọn ìpàdé pọ̀ mọ́ ara wọn nípa gíga Búlọ́ọ̀kù (block) nìkan.
+- Mímú ìmúṣiṣẹ́pọ̀ ṣẹ̀ṣẹ̀ parí kí a tó fi ránṣẹ́: Àwọn Àpò Owó máa ń mú ìmúṣiṣẹ́pọ̀ ṣẹ̀ṣẹ̀ parí kí wọ́n tó gbé Ìṣípò Owó jáde, èyí sì ń jẹ́ kí olupin lè so Ìṣípò Owó náà mọ́ ìpàdé ìmúṣiṣẹ́pọ̀ tó ṣáájú.
 
-**Àwọn ìwọ̀n ìṣọ̀kan tí a ṣe àyẹ̀wò.** Àwọn ìbéèrè ni a fẹ̀ sí àkójọpọ̀ nẹ́tíwọ́ọ̀kì gbogbo pẹ̀lú àwọn sẹ́ẹ̀lì tí ó tóbi ní ọjọ́. A yí ìbẹ̀rẹ̀ ká, a sì yí ìparí ká. Àwọn ìwọ̀n náà jẹ́ èyí tí a pinnu, tí ó ń gòkè, tí ó sì yapa. Àwọn àyẹ̀wò ìṣètò dúró sí àárín ìwọ̀n tí a fẹ̀ síi kí a má baà fi àmì ìṣàyẹ̀wò náà hàn. Àìmọ̀ orúkọ wá láti ìkọlù (ọ̀pọ̀lọpọ̀ àwọn àpò tí ń tú ààlà kan náà jáde) dípò ariwo.
+[`nym-swizzle-zcash`](https://nym.com/docs/developers/swizzle/zcash) crate náà ń ṣe àgbékalẹ̀ ìlànà ìmọ́tótó pàtó fún Zcash tó ń bójú tó àwọn ọ̀ràn méjèèjì. Ó ṣàkójọpọ̀ àwọn primitive gbogbogbò `nym-swizzle` sínú ìlànà tó mọ̀ nípa chain fún àwọn light client.
 
-**Awọn igbohunsafefe ti a ti ya sọtọ.** Ifiranṣẹ iṣowo naa ni a da duro nipasẹ pinpin afikun (apapọ awọn bulọọki 144 ≈ wakati 3, ideri awọn bulọọki 576 ≈ wakati 12) ti o baamu iṣeto gbigbe ZIP 318. Awọn idaduro kọja igbesi aye ilana deede, nitorinaa awọn iṣeto wa ni titẹsiwaju. Iṣowo naa ni a kọ ni akoko ina nikan lodi si imọran tuntun kan. Ṣiṣẹpọ ati igbohunsafefe yẹ ki o lo awọn olupin oriṣiriṣi.
+### Àwọn ààyè ìmúṣiṣẹ́pọ̀ tí a ṣe àtúnwọ̀n
 
-Àpótí náà tú àṣírí `BlockSource` àti `TxBroadcaster` àwọn ànímọ́, àkójọpọ̀ fún `wasm32-unknown-unknown`, kò sì ní àkójọ nẹ́tíwọ́ọ̀kì tirẹ̀. Wo [Àwọn ìwé Nym](https://nym.com/docs/developers/swizzle/zcash) fun API kikun ati awọn apẹẹrẹ.
+A máa ń fẹ̀ sí i àwọn ìbéèrè kí wọ́n bá grid gbogbo Nẹ́tíwọ́ọ̀kì mu, pẹ̀lú àwọn sẹ́ẹ̀lì tó tó ọjọ́ kan. A máa ń yí ìbẹ̀rẹ̀ sọ̀kalẹ̀, a sì máa ń yí òpin sókè. Àwọn ààyè náà jẹ́ ohun tí a lè pinnu tẹ́lẹ̀, wọ́n ń lọ sókè, wọn kò sì wọ inú ara wọn. Àwọn àyẹ̀wò reorg máa ń wà nínú ààyè tí a fẹ̀ sí i kí a má bà a fi ibi ìbẹ̀rẹ̀ gangan hàn. Àìdámọ̀ máa ń wá láti inú ìkọlù (ọ̀pọ̀ Àpò Owó máa ń fi àwọn ààlà kan náà hàn), kì í ṣe láti inú ariwo.
 
-## Àwọn Orísun
+### Àwọn ìgbóhùnsáfẹ́fẹ́ tí a yà sọ́tọ̀
 
-- [Báwo ni Nym ṣe ń fi àìdánimọ̀ kún àwọn àpò Zcash](https://nym.com/blog/zcash-mixnet-anonymity) — Nym, 13 Oṣù Kẹ̀wàá 2026
-- [nym-swizzle-zcash: Ìlànà Ìmọ́tótó fún Àwọn Oníbàárà Zcash Light](https://nym.com/docs/developers/swizzle/zcash) — Àwọn ìwé Nym
+A máa ń dá ríránṣẹ́ Ìṣípò Owó dúró fún ìgbà díẹ̀ nípasẹ̀ exponential distribution (ìtumọ̀ àárín jẹ́ 144 Búlọ́ọ̀kù ≈ wákàtí 3, ààlà òkè jẹ́ 576 Búlọ́ọ̀kù ≈ wákàtí 12), èyí tó bá ìṣètò ìfàṣẹ́ránṣẹ́ ZIP 318 mu. Ìdádúró náà máa ń ju àkókò tí àwọn process sábà máa ń wà lọ, nítorí náà a máa ń tọ́jú àwọn ìṣètò náà. A kì í kọ́ Ìṣípò Owó náà títí di àkókò ìmúṣẹ́, nípa lílo tip tuntun. Ó yẹ kí ìmúṣiṣẹ́pọ̀ àti ìgbéjáde lo àwọn olupin ọ̀tọ̀ọ̀tọ̀.
+
+Crate náà ń ṣí àwọn trait `BlockSource` àti `TxBroadcaster` payá, ó ń compile fún `wasm32-unknown-unknown`, kò sì ní network stack tirẹ̀. Wo àwọn docs [Nym fún API àti àpẹẹrẹ ní kíkún](https://nym.com/docs/developers/swizzle/zcash).
+
+## Àwọn orísun
+
+- [Bí Nym ṣe ń fi àìdámọ̀ kún àwọn Àpò Owó Zcash](https://nym.com/blog/zcash-mixnet-anonymity) — Nym, 13 Oṣù Kẹwàá 2026
+- [nym-swizzle-zcash: Ìlànà Ìmọ́tótó fún Light Client Zcash](https://nym.com/docs/developers/swizzle/zcash) — Àwọn Docs Nym
 - [Zingo + Nym](https://zingolabs.org/zingo/blog/zingo-nym/) — Zingo Labs
-- [Ipa ọna Zcash Apamọwọ Lori Nym Mixnet](/guides/nym-mixnet-wallet-setup) — ZecHub
-- [VPN Nym](/guides/nym-vpn) — ZecHub
+- [Darí Ìrìnàjò Àpò Owó Zcash Gba Mixnet Nym Kọjá](/guides/nym-mixnet-wallet-setup) — ZecHub
+- [Nym VPN](/guides/nym-vpn) — ZecHub

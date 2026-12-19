@@ -1,37 +1,64 @@
-<a href="https://github.com/ZecHub/zechub/edit/main/site/Zcash_Organizations/ZKAV.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# ZK AV Club
 
-# <img src="/content-images/image-2024-02-03-170636194-b507a57ff1.webp" alt="Alt Text" width="50"/>    ZKAV Club
-[Sitio web](https://zkav.club) - [GitHub](https://github.com/copernicus-mogley/zkav.club) - [X/Twitter](https://x.com/ZkAv_Club) - [YouTube](https://www.youtube.com/@ZkAv_Club)
+El **Club Audiovisual de Conocimiento Cero (ZK AV Club)** es un grupo global de voluntarios y creadores que ayudan a las comunidades de Zcash a grabar y publicar sus propias historias. Sus herramientas son talleres, retransmisiones en directo y una Estación de grabación portátil que lleva a eventos; además, archiva los resultados para que sigan disponibles.
 
-*Con el apoyo de The Zcash Foundation, este ambicioso proyecto comunitario busca tener un impacto global mediante acciones locales y regionales. Invitamos a una comunidad de creadores a aprender y trabajar juntos para elevar y difundir noticias e historias que inspiren, eduquen y compartan la promesa de Zcash y la privacidad [privacy] financiera*.
+<OrgLinks items='[{"label": "Website", "href": "https://zkav.club"}, {"label": "GitHub", "href": "https://github.com/copernicus-mogley/zkav.club"}, {"label": "X", "href": "https://x.com/ZkAv_Club"}, {"label": "YouTube", "href": "https://www.youtube.com/@ZkAv_Club"}]' />
 
-## Declaración de misión
-Somos un colectivo global de creadores de contenido que se preocupa por la privacidad, Zcash y la creación de comunidad. 
-Juntos construiremos un espacio para compartir información, habilidades y recursos que ayuden a la producción y publicación de contenido que abarque los temas que nos importan. 
-Queremos historias contadas por las personas más cercanas a la acción, que compartan su pasión y experiencias vividas para llevar educación sobre privacidad y Zcash a todas las partes del mundo.
-El objetivo a largo plazo del Zk Av Club es establecer una red de productores de medios capaces, preparados y financiados para transmitir y compartir noticias sobre Zcash y privacidad que sean tanto relevantes a nivel local como consumidas a nivel global.
+## De un vistazo
 
-## Colaboración y asociaciones 
-El Zk Av Club organizará encuentros regulares en línea y colaborará con eventos locales para facilitar debates sobre temas de interés para las comunidades globales de Zcash y privacidad. 
-Con nuestro enfoque en la producción audiovisual en línea, este será el momento y lugar para conocer mejor las necesidades y preocupaciones mediáticas de las comunidades locales de Zcash y centradas en la privacidad de todo el mundo, y para actuar.
+| | |
+|---|---|
+| **Qué es** | Un grupo comunitario de medios impulsado por voluntarios, centrado en Zcash y la privacidad |
+| **Programas principales** | Serie de retransmisiones en directo Foundry, talleres para compartir habilidades, Estación de grabación y archivado |
+| **Idiomas** | Talleres en inglés, español y portugués |
+| **Financiación** | Zcash Community Grants, con financiación colectiva de la comunidad para eventos individuales. Se agradece a Zcash Foundation y ZecHub su apoyo |
+| **Enfoque** | La gente local cuenta sus propias historias, y el consentimiento es obligatorio en todas las grabaciones |
 
-## Eventos
-Los eventos serán abiertos y gratuitos, y podrían incluir muchos formatos, como presentaciones, preguntas y respuestas, AMA, talleres, resolución de problemas, lluvia de ideas o algo totalmente distinto. 
-Cada discusión, sin importar el formato, mantendrá el enfoque de Zcash en la privacidad como tema y como práctica. El consentimiento no puede darse por supuesto.
+## Misión
 
-## Quiénes somos
-Somos una comunidad global de voces y experiencias.
-A través de la comunidad, empoderaremos y amplificaremos a cada persona para que cuente la historia de Zcash desde su propia perspectiva y en sus propios términos. 
-Fomentaremos recursos y conexiones que motiven y apoyen a los creadores de contenido para que puedan aportar su voz única a la conversación global sobre privacidad.
-Imaginamos una red de conexiones que hablan y crean en diferentes idiomas, todas nutriéndose de la información y el contenido compartidos por el Zk Av Club y contribuyendo a ellos. Nos elevaremos mutuamente y, juntos, construiremos el impulso necesario para llevar Zcash y la privacidad al mundo. ¡Únete!
-¡Todas las personas están invitadas y son bienvenidas a formar parte del Zk Av Club! Cualquier persona apasionada por la privacidad e interesada en explorar nuevas tecnologías audiovisuales y de internet puede asistir a los encuentros y participar según su propio nivel de comodidad. 
+El club quiere que las historias sobre Zcash y la privacidad financiera sean contadas por las personas más cercanas a esos temas, en sus propios idiomas y según sus propias condiciones. Su objetivo a largo plazo es crear una red de productores de medios capacitados y financiados que publiquen noticias sobre Zcash y privacidad que sean relevantes a nivel local y se compartan globalmente. Sus eventos son abiertos y gratuitos, y nunca se da por sentado el consentimiento.
 
-## Guías para creadores
-[Enlace](https://github.com/ZecHub/zechub/blob/main/site/ZFAV_Club/Guides_for_Creators.md)
+## Programas
 
-## Eventos pasados
-Un [enlace](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) a un resumen de toda la actividad de ZKAV en 2025.
+| Programa | Qué es |
+|---|---|
+| Foundry | Una serie de retransmisiones en directo donde los creadores aprenden y trabajan juntos |
+| Talleres | Sesiones para compartir habilidades de edición de vídeo, Kdenlive, traducción en directo y herramientas de animación como OpenToonz |
+| Estación de grabación | Un kit y un flujo de trabajo para grabar entrevistas y charlas en eventos, con un proceso de consentimiento y publicación |
+| Archivo | Publicación de grabaciones pendientes para que sigan disponibles |
 
-[Sesiones de Zcon](https://www.youtube.com/playlist?list=PL9eB_cR4oMehVbHMbia-IPPtO4H1UEMy7) de Zcon4, así como [Aquí](https://www.youtube.com/live/S-Obx1mWFB4?si=yE54LktZT4Uv244u) y [Aquí](https://youtu.be/z7SXAhYh7Bk?si=Pmw09w2KvLcPPQmL)
+## 2025 en cifras
+
+El resumen del propio club informa:
+
+- **Foundry:** 10 sesiones de retransmisiones en directo.
+- **Talleres:** 11 talleres entre el 29 de abril y el 14 de noviembre, en inglés, español y portugués.
+- **Estación de grabación:** más de 80 grabaciones en 8 eventos: Berlin Blockchain Week (junio), Dark Prague (octubre) y Sub0 y Devconnect en Buenos Aires (noviembre).
+- **Zcon:** traducciones de texto en directo y juegos de clips para ZconVI.
+- **Financiación colectiva:** el viaje a Berlín recaudó 190 ZEC en donaciones protegidas y el de Praga recaudó 7.55 ZEC.
+
+Lee el [Resumen de 2025](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044) completo en el foro.
+
+## 2026
+
+En diciembre de 2025, el club propuso [Infraestructura y apoyo para medios de la comunidad de Zcash](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913) a Zcash Community Grants, que lo aprobó el 5 de enero de 2026 y solicitó actualizaciones mensuales. El plan incluye:
+
+- la Estación de grabación, con un kit para voluntarios y la selección de eventos mediante una votación comunitaria;
+- una instancia de vídeo PeerTube gestionada por la comunidad Zcash, que empezará con contenido Zcon y ZecHub, con el objetivo de tener una primera versión para el 31 de marzo de 2026;
+- puestos remunerados de coordinación y producción, un fondo comunitario y un programa de talleres;
+- publicar grabaciones pendientes en Internet Archive.
+
+## Participa
+
+Cualquier persona interesada en la privacidad, Zcash y el trabajo audiovisual puede unirse. Sigue al club en [X](https://x.com/ZkAv_Club) y [YouTube](https://www.youtube.com/@ZkAv_Club), o consulta [Guías para creadores](/zfav-club/guides-for-creators) para ver herramientas y consejos.
+
+## Páginas relacionadas
+
+- [Subvenciones de la comunidad de Zcash](/zcash-organizations/zcash-community-grants): el programa que financia al club
+- [Fundación Zcash](/zcash-organizations/zcash-foundation): apoyó los inicios y los eventos del club
+- [Guías para creadores](/zfav-club/guides-for-creators): herramientas y consejos para crear contenido Zcash
+
+## Fuentes
+
+- [Documentándonos (en público, juntos)](https://forum.zcashcommunity.com/t/zk-av-club-2025-wrap-up/54044), resumen de 2025 de ZK AV Club, Zcash Community Forum
+- [Infraestructura y apoyo para medios de la comunidad Zcash | Zk Av Club 2026](https://forum.zcashcommunity.com/t/zcash-community-media-infrastructure-support-zk-av-club-2026/53913), Zcash Community Forum

@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Kubali malipo [payments] kama mfanyabiashara ukitumia Zcash
+# Kubali Malipo [Payments] kama Mfanyabiashara kwa kutumia Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Anayeanza - Dakika 5
-</span>
+<span>Kwa wanaoanza - dakika 5</span>
 
-## Kwa Ufupi Sana
+Kubali ZEC dukani kwako bila kuchapisha mapato yako, ununuzi wa wateja wako au historia ya maagizo yako. Kwenye blockchain ya uwazi, mtu yeyote anaweza kusoma mambo hayo yote matatu. Muamala wa faragha [shielded] Zcash payment hauonyeshi aliyelipa, aliyepokea wala kiasi, kwa hivyo kumbukumbu zako za biashara zinabaki kuwa zako.
 
-- Kubali malipo kwa kutumia anwani ya faragha [shielded address]
-- Epuka kufichua data za miamala [transaction]
-- Tumia jumbe [memos] au mifumo ya off-chain kufuatilia oda
-- Weka mapato ya biashara kuwa ya faragha
+Mwongozo huu ni kwa maduka ya mtandaoni, watoa huduma na biashara ndogo zinazotaka kukubali sarafu za kidijitali bila kufichua shughuli zao za biashara kwa umma.
 
-<br/>
+## Kwa nini malipo ya faragha yanafaa kwa wafanyabiashara
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Hii ni kwa ajili ya nani?
+Blockchain za umma hugeuza kila mauzo kuwa taarifa za umma. Mtu yeyote anayepata anwani yako ya malipo anaweza kufuatilia mapato yako, siku zako zenye shughuli nyingi zaidi na wateja wanaonunua mara kwa mara, na anaweza kuunganisha ununuzi wa mteja na historia nyingine ya pochi yake.
 
-- Wafanyabiashara wa mtandaoni
-- Watoa huduma
-- Biashara ndogo
-- Maduka yanayokubali sarafu za kidijitali
+Zcash payments za faragha [shielded] husimba kwa njia fiche mtumaji, mpokeaji na kiasi. Wateja huweka manunuzi yao kuwa ya faragha, na washindani hawawezi kusoma mapato yako kutoka kwenye mnyororo [chain].
 
-<br/>
+## Unachohitaji
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Tatizo
+- Pochi [wallet] inayotumia Zcash na anwani zilizounganishwa. Tazama [saraka ya pochi](/wallets).
+- Njia ya kuonyesha maelezo ya malipo: utaratibu wa kutumia mwenyewe kwa maagizo machache, au kichakataji cha malipo kwa duka lenye shughuli nyingi.
+- Njia rahisi ya kuoanisha kila malipo na agizo.
 
-Malipo ya kawaida ya sarafu za kidijitali hufichua:
-- Tabia za ununuzi za wateja
-- Mapato ya mfanyabiashara
-- Historia ya miamala
+## Jinsi ya kupokea malipo
 
-Hii husababisha:
-- Kupotea kwa faragha [privacy] ya wateja
-- Kuvuja kwa taarifa za ushindani
-- Uwazi wa kifedha ambao huenda usiutake
+### Hatua ya 1: Chagua utaratibu wako wa kupokea malipo
 
-<br/>
+Kwa maagizo machache kwa wiki, pochi inatosha. Kwa duka la mtandaoni, tumia kichakataji kinachounda ankara na kukagua malipo kwa niaba yako. Programu-jalizi ya [BTCPay Server Zcash](/guides/btcpayserver-zcash-plugin) na [vichakataji vya malipo](/payment-processors) vilivyoorodheshwa kwenye wiki, vyote vinatumia malipo ya faragha.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Kwa nini Zcash?
+### Hatua ya 2: Unda anwani ya kupokea ya faragha
 
-Zcash huwezesha:
-- Malipo ya wateja ya faragha
-- Ufuatiliaji wa siri wa mapato
-- Ulinzi wa shughuli za biashara
+Tengeneza anwani iliyounganishwa inayojumuisha kipokezi cha faragha, na uiweke mbali na anwani za uwazi. Ikiwa pochi yako inaweza kutengeneza anwani mpya kwa kila agizo, tumia kipengele hicho. Kila agizo litakuwa na anwani yake, na utaweza kutofautisha malipo bila vifaa vya ziada.
 
+### Hatua ya 3: Toa maagizo ya malipo yaliyo wazi
 
-<br/>
+Kwa kila agizo, mpe mteja:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Unachohitaji
+- Anwani, kama maandishi na kama msimbo wa QR
+- Kiasi kamili katika ZEC, pamoja na maelezo ya muda ambao bei iliyotajwa itatumika
+- Rejeleo la agizo, ikiwa unataka aongeze ujumbe
 
-- Pochi [wallet] ya Zcash inayosaidia miamala ya faragha
-- Mtiririko rahisi wa malipo (wa mkono au uliounganishwa)
-- Hiari: mfumo wa kufuatilia oda
+### Hatua ya 4: Oanisha malipo na maagizo
 
+Tumia mojawapo ya njia hizi, kwa mpangilio wa kuaminika zaidi:
 
-<br/>
+- Anwani tofauti kwa kila agizo
+- Kiasi cha kipekee kwa kila agizo
+- Ujumbe unaobeba kitambulisho cha agizo, kwa mfano Agizo #4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Mwongozo wa Hatua kwa Hatua
+Watumaji hawalazimiki kuongeza ujumbe, kwa hivyo usitegemee jumbe pekee.
 
-### Hatua ya 1: Weka Anwani ya Malipo
+### Hatua ya 5: Thibitisha malipo
 
-- Tengeneza anwani ya faragha (z)
-- Tumia hii kupokea malipo
+Fuatilia pochi au kichakataji chako ili kuona malipo ya faragha yanayoingia na uyaoanishe na agizo. Zcash hutengeneza block takriban kila sekunde 75. Amua ni uthibitisho mingapi unaohitaji kabla ya kusafirisha bidhaa, na uombe uthibitisho zaidi kwa maagizo yenye thamani kubwa.
 
+### Hatua ya 6: Tunza kumbukumbu zako za biashara
 
-### Hatua ya 2: Onyesha Maagizo ya Malipo
+Huhitaji kufichua daftari lako la hesabu ili kusimamia akaunti zako. Ufunguo wa kutazama [viewing key] humpa mhasibu ufikiaji wa kusoma tu malipo yanayoingia, na haumruhusu kutumia fedha zako. [mwongozo wa utunzaji wa kumbukumbu](/zcash-use-cases/keeping-records-with-shielded-zec) unaeleza jinsi ya kuweka hili.
 
-Kwa kila muamala:
-- Onyesha anwani yako ya z
-- Toa kiasi cha malipo
-- Hiari, jumuisha rejeleo la ujumbe
+## Makosa ya Kawaida ya Kuepuka
 
-### Hatua ya 3: Fuatilia Oda
+- **Kupokea malipo kwenye anwani ya uwazi.** Kiasi na historia huwa wazi kwa umma.
+- **Kuchapisha vitambulisho vya miamala au mathibitisho ya malipo hadharani.** Thibitisho linaloshirikiwa linaweza kumhusisha mteja na malipo mahususi.
+- **Kuunganisha utambulisho wa mteja na data ya on-chain.** Hifadhi maelezo ya maagizo katika mfumo wako mwenyewe, si kwenye machapisho ya umma.
+- **Kutegemea jumbe pekee.** Wateja wanaweza kuzisahau, kwa hivyo zitumie pamoja na anwani au kiasi maalumu kwa kila agizo.
+- **Kutuma mapato ya faragha kwenye anwani za uwazi.** Hilo hufichua kiasi fedha zinapohamishwa.
 
-Tumia:
-- Jumbe (kwa mfano, Kitambulisho cha Oda)
-- Au ufuatiliaji wa off-chain (hifadhidata, lahajedwali)
-
-
-Mfano:
-- Oda #4821
-
-
-### Hatua ya 4: Thibitisha Malipo
-
-- Fuatilia miamala ya faragha inayoingia
-- Linganisha ujumbe au kiasi na oda
-
-
-### Hatua ya 5: Dumisha Usafi wa Faragha
-
-- Epuka kutumia tena anwani hadharani inapowezekana
-- Usifichue historia ya miamala
-- Tenganisha pochi kwa vitengo tofauti vya biashara ikihitajika
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Makosa ya Kawaida ya Kuepuka
-
-- Kutumia anwani za uwazi [transparent addresses] kwa malipo  
-- Kuchapisha mathibitisho [transaction proofs] ya miamala hadharani  
-- Kuunganisha utambulisho wa mteja na data za blockchain  
-- Kutofuatilia malipo ipasavyo  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Matokeo
-
-Unaweza:
-- Kukubali malipo kwa faragha
-- Kuwalinda wateja wako
-- Kuweka data zako za biashara kuwa za siri
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Zinazohusiana
-
+## Yanayohusiana
 
 - [Pochi](/wallets)
-- [Nani anaweza kuona malipo yako ya Zcash](/start-here/who-can-see-your-zcash-payment)
+- [Vichakataji vya malipo](/payment-processors)
+- [Nani anaweza kuona Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Maendeleo
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Maendeleo
+**Hatua ya 4 kati ya 8**
 
-**Hatua ya 4 kati ya 6**
-
-Sasa unaweza kuendesha mitiririko ya malipo ya faragha kwa biashara.
-
-<br/>
+Sasa unaweza kuendesha utaratibu wa malipo ya faragha kwa biashara yako.
 
 ## Hatua Inayofuata
 
 - [Endesha Hazina ya Jumuiya ya Faragha](/zcash-use-cases/private-community-treasury)
-<br/>

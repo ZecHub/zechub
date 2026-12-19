@@ -24,7 +24,7 @@ Mwongozo wa kuweka full node ya zcashd Zcash (utekelezaji wa Electric Coin Co) k
 
 ## Unachoweka
 
-Full node ya zcashd ambayo:
+Kama ilivyoandikwa awali, mwongozo huu ulisambaza node ya zcashd ambayo ingeweza (hii haifanyi kazi tena, tazama taarifa iliyo juu):
 
 -> Itasawazisha blockchain nzima ya Zcash (350GB+ kwa mainnet, ~ 40GB kwa testnet)
 
@@ -46,7 +46,7 @@ Full node ya zcashd ambayo:
 
 -> Pochi ya zcashd imebadilishwa na [Zallet](/using-zcash/zallet-quick-reference-guide)
 
--> Tumia zcashd ikiwa unahitaji utendaji wa pochi au API mahususi za RPC
+-> Kwa utendaji wa pochi tumia [Zallet](/using-zcash/zallet-quick-reference-guide), na kwa RPC ya node tumia [Zebra](/guides/akash-network-zebra). Usisambaze node mpya ya zcashd
 
 
 ### **Muhimu: Uchoraji wa Bandari kwenye Akash**

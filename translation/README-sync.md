@@ -19,6 +19,9 @@ detects that staleness deterministically.
 | `seed-sync-state.mjs` | Re-runnable seeder that regenerates the two data files above | PR1 |
 | `detect-staleness.mjs` | Deterministic detector: classifies each page per locale | PR2 |
 | `check-invariants.mjs` | Blocking CI: manifest ⇔ translations ⇔ curated-list bijection | PR3 |
+| `override-pages.txt` | Content paths whose served English is a frontend rewrite (exempt from raw-parity gates) | override series |
+| `override-slug-map.json` | Content path → served-snapshot slug mapping (`identity: true` = rewrite that bails to raw) | override series |
+| `verified-noops.txt` | Hash-pinned no-change exemptions the detector honours (listed.src must equal the current EN hash) | #2991 |
 | `lib/numbers.mjs` | Number and digit-token comparison behind `scripts/check-numbers.mjs` (blocking CI on changed translations) | |
 
 ## The manifest (`sync-state.json`)
@@ -57,12 +60,15 @@ a little retranslation while under-reporting serves a stale page forever.
 
 | Engine | Locales | Diff-aware? |
 |--------|---------|-------------|
-| `llm`  | it fr es pt de ar zh hi ru ja ko tr uk (13) | yes — applies only the English delta, preserves prior fixes |
-| `nllb` | sw yo ig (3) | no — whole changed page regenerated locally |
-| `gt`   | ak ee (2)    | no — whole changed page regenerated (offline GT-static) |
+| `llm`  | all curated locales | yes — applies only the English delta, preserves prior fixes |
 
-The manifest and gates are identical across all 18 locales; only the operator
-agent's *translate* step branches on `engine`.
+Since the luna-runner migration (Dec 2026) every locale translates via the LLM
+runner with the reviewed menu and community glossary; the retired `nllb`/`gt`
+rows remain in old manifest entries for history only. `ak` is excluded from
+sync entirely (no menu/glossary review). The manifest and gates are identical
+across locales; only the operator agent's *translate* step branches on
+`engine`, and mapped override pages additionally refuse machine engines (see
+below).
 
 ## Regenerating the data files
 
@@ -73,6 +79,71 @@ node --test translation/lib/normalize-hash.test.mjs
 
 The seeder stamps the present (every locale fresh at the current source hash);
 it never reconstructs history. Real staleness accrues only as `site/` changes.
+
+## Override pages: served English (PR #2984, snapshot pipeline PR zechub-wiki-i18n-transforms#1364)
+
+About 107 curated pages are **rewritten by the wiki frontend** before visitors
+read them: the deployed site shows the frontend's "served English", not the
+raw `site/<page>.md` in this repo. For those pages the staleness question is
+not "did raw EN change" but "did the text visitors read change". The frontend
+repo ships a snapshot of the served English for every rewritten page
+(`served-en-snapshot/`, checked by CI so it can never drift from the real
+render); this repo pins the mapping in `translation/override-slug-map.json`
+(content path → snapshot slug; entries marked `{ "identity": true }` are
+rewrites whose guard bails, so served == raw and the ordinary comparison
+applies).
+
+### What the detector reports for override pages
+
+| Status | Meaning | Action |
+|--------|---------|--------|
+| `override-drift` | The served snapshot changed since the translation was last synced against it (raw EN unchanged) | Re-sync the translation **from the snapshot** |
+| `override-snapshot-missing` | The page is mapped but its snapshot file is absent although the frontend checkout is present | Repair/regenerate the frontend snapshot; **never** rewrite the translation from raw EN as a fallback |
+| `override-unbaselined` | The sync-state entry predates served-hash baselines; informational | The next sync of that page pins the baseline (or run a deliberate `--include-unbaselined` migration window) |
+| `override-map-drift` | The mapping disagrees with what sync-state recorded (e.g. identity flag stale after a frontend edit) | Fix `override-slug-map.json` or the sync-state entry |
+
+When the frontend checkout is entirely absent, override pages fall back to
+raw-EN verdicts and the report says so (`coverageUnavailable`) — absence of
+evidence is reported, never silently turned into a raw verdict.
+
+### New manifest fields
+
+Entries synced against a served snapshot carry:
+
+```jsonc
+{
+  "served_hash": "sha256:…",  // normalized hash of the frozen served snapshot
+                              // the translation was made from — the override
+                              // staleness key (checked against the CURRENT
+                              // snapshot by the detector)
+  "served_slug": "privacy-tools__secure-messengers"
+                              // which snapshot file the hash refers to; audit
+                              // only — the detector keys solely on served_hash
+}
+```
+
+The ordinary `src` field keeps its meaning for every page, override or not:
+the normalized hash of the RAW English source. Raw edits absorbed by a rewrite
+still resync the page next window; served edits alone trigger
+`override-drift`.
+
+### Syncing an override page (writer contract)
+
+The sync writer (`zechub/tooling` in the private tooling repo) implements the
+rules the detector assumes:
+
+- The snapshot is **frozen to a per-unit temp copy before the engine runs**;
+  prompt, gates and the `served_hash` stamp all read that one copy — never the
+  live snapshot dir (which can regenerate mid-run).
+- Gates and the translation prompt judge the text **the translation was made
+  from** (the frozen snapshot), while protected-term selection also scans the
+  frozen text.
+- Machine engines (`nllb`/`gt`) and `lmstudio` cannot take a frozen source:
+  mapped override pages fail closed (explicit SKIP with a reason in the
+  report), they are never silently rewritten from raw English.
+- A mapped page whose snapshot is missing is **skipped for every status** —
+  including raw `stale` — because a raw rewrite would erase `served_hash` and
+  can leave the pair looking raw-fresh while visitors read a stale rewrite.
 
 ## Known gate limit: copy, then retire (Q5)
 

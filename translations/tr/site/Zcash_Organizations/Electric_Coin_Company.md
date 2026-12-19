@@ -1,58 +1,68 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Electric_Coin_Company.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
-</a>
+# Electric Coin Company
 
-# <img src="/content-images/image-2024-02-03-164918723-f59419848a.webp" alt="Alt Text" width="50"/>    Electric Coin Company (Sunset)
-[Web Sitesi](https://electriccoin.co) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/ElectricCoinCo)
+**Electric Coin Company (ECC)**, Zcash’ı 2016’da hayata geçirdi ve ağ tarihinin büyük bölümünde geliştirilmesine öncülük etti. Ekibinin tamamı Ocak 2026’da istifa etti ve çalışmalar artık [ZODL](/zcash-organizations/zodl) bünyesinde devam ediyor.
 
-> **Bu GitHub bağlantısı hakkında.** ECC'nin depoları `zodl-inc` altındadır. Bu, ekibin [ZODL](/zcash-organizations/zodl)'ye taşınmasıyla yeniden adlandırılan aynı organizasyondur. Eski `github.com/Electric-Coin-Company` adı Mayıs 2026'da ilgisiz bir tarafça kaydedildi ve ECC ya da ZODL ile hiçbir ilgisi yoktur, bu yüzden orada yayımlanan kodlara güvenmeyin.
+> **Durum.** ECC’ın artık bir geliştirme ekibi yok. Çalışanları 7 Ocak 2026’da istifa etti ve eski ekip ZODL’ı kurdu. Bu sayfa, ECC’ın neler geliştirdiğini ve sonrasında neler yaşandığını kayda geçiriyor. Güncel cüzdan ve protokol çalışmaları için [ZODL](/zcash-organizations/zodl) sayfasına bakın.
 
-## Misyon Beyanı
+<OrgLinks items='[{"label": "Website", "href": "https://electriccoin.co"}, {"label": "X/Twitter", "href": "https://x.com/ElectricCoinCo"}, {"label": "GitHub (now ZODL)", "href": "https://github.com/zodl-inc"}]' />
 
-ECC'nin misyonu ekonomik özgürlüğü güçlendirmektir. Finansal gizlilik bu çabanın merkezindedir ve insan onurunu, güvenliğini, öz egemenliğini ve rızasını korumak için gereklidir. Finansal gizlilik elde etmek, evinizde perdeleri kapatmak kadar kolay olmalıdır. Ancak Web2'nin ortaya çıkışıyla birlikte güç derin biçimde merkezileşti ve kontrolü elinde tutanlar zaten oturma odanızın içinde. Perdeleri kapatamazsınız. Yeni bir şey inşa etmeliyiz.
-Herkesin erişebileceği bu yeni finansal araçlar sistemi, kullanıcı dostu olacak, açıklama seçenekleriyle birlikte tamamen özel olacak ve onu destekleyen altyapı dağıtık ve sağlam olacaktır.
+## Misyon
 
-## Zodl, eski adıyla Zashi:  [iOS](https://apps.apple.com/us/app/zashi-zcash-wallet/id1672392439) - [Android](https://play.google.com/store/apps/details?id=co.electriccoin.zcash) - [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
+ECC, misyonunu ekonomik özgürlüğü güçlendirmek olarak tanımlıyor ve finansal gizliliği bu misyonun merkezine koyuyordu. Özel ödemelerin evde perdeleri kapatmak kadar kolay olması gerektiğini, bunun için kullanılan araçların kullanımının kolay, varsayılan olarak gizli ve ifşa seçenekleri sunan yapıda olması, ayrıca dağıtık bir altyapıyla desteklenmesi gerektiğini savunuyordu.
 
-Özel Ödemeler için geliştirildi. Zashi, ECC tarafından geliştirilen ve 2024'te yayımlanan, şifreli dijital işlemler için kendi saklamalı, shielded bir ZEC cüzdanıydı.
+## Zaman çizelgesi
 
-Daha önce kripto deneyimi olmayan kişilerin bile birkaç dakika içinde cüzdan kurabilmesi, ZEC edinebilmesi ve işlem yapmaya başlayabilmesi için yeterince basit bir arayüzle; arkadaşları ve aile üyelerini Zcash ve özel dijital ödemelerle tanıştırmak üzere tasarlanmıştı.
+| Ne zaman | Ne oldu |
+|---|---|
+| 2016 | Zcash hayata geçti. O zamanlar Zcash Company olarak bilinen ECC, geliştirilmesine öncülük etti. |
+| Ekim 2018 | Sapling ağ yükseltmesi (network upgrade) etkinleştirildi. |
+| Şubat 2019 | Zcash Company’nin adı Electric Coin Company olarak değiştirildi. |
+| 2022 | NU5, Halo 2 kanıtlama sistemiyle (proving system) etkinleştirildi. |
+| 2024 | ECC, Zashi cüzdanını piyasaya sürdü. |
+| Aralık 2025 | ECC, mühendislik ekibini Zashi cüzdanı etrafında yeniden yapılandırdı. |
+| 7 Ocak 2026 | ECC çalışanlarının tamamı istifa etti. |
+| Şubat 2026 | Zashi’ın adı, ZODL bünyesinde Zodl olarak değiştirildi. |
 
-Cüzdanın adı, ekibin ZODL'ye taşınmasının ardından Şubat 2026'da **Zodl** olarak değiştirildi. Mevcut kullanıcıların herhangi bir şey yapması gerekmedi; uygulama bir sonraki güncellemesinde yeniden markalandı. Bu nedenle yukarıdaki mağaza bağlantıları Zodl'yi açar. Artık ECC yerine orada bakım görmektedir; güncel bilgiler için [ZODL sayfasına](/zcash-organizations/zodl) bakın.
+## ECC neler geliştirdi
 
-ECC yıllarında geliştirilen entegrasyonlar:
-- [Coinbase:](https://electriccoin.co/blog/coinbase-zashi-1-2-release/) kriptoya yeni başlayanlar, hesap kaydı, KYC ve coin'leri borsalardan çekme zahmetlerini atlayarak doğrudan cüzdan içinden ZEC satın alabilir.
+### Protokol
 
-- [Flexa:](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/) ZEC kullanmayı gerçekten kolaylaştırır; yeni kullanıcıların Barnes & Noble, GameStop ve Chipotle gibi binlerce perakende noktasında harcama yapmasına olanak tanır.
+- **Zcash’ın kendisi.** ECC [, Zcash](https://electriccoin.co/blog/zcash-begins/)’ı hayata geçirdi ve temel geliştirme ekibinin büyük bölümünü istihdam etti.
+- **Sapling.** [Sapling ağ yükseltmesi](https://electriccoin.co/blog/sapling-activation-complete/), korumalı (shielded) işlemleri çok daha hafif hâle getirdi. ECC, işlem oluşturma süresinin %90 azaldığını ve bellek kullanımının %97’den fazla düştüğünü bildirdi. Böylece korumalı işlemler ilk kez telefonlarda kullanılabilir hâle geldi.
+- **NU5 ve Halo 2.** [NU5](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/), en yeni korumalı havuz için güvene dayalı kurulumu (trusted setup) ortadan kaldıran Halo 2 kanıtlama sistemini tanıttı. Sistem, 2022’den beri ana ağda etkin.
+- **zcashd.** ECC tarafından geliştirilip bakımı yapılan özgün Zcash tam düğümü (full node). Kullanımdan kaldırıldı ve yerini Zebra ile Zallet aldı. Bkz. [Tam Düğümler](/zcash-tech/full-nodes).
 
-- [Keystone:](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/) Zcash topluluğu için yıllardır hazırlanmakta olan büyük bir atılımdır. Bu entegrasyon, shielded ZEC için soğuk depolamayı mümkün kılarak Zcash kullanılabilirliğinde önemli bir evrime işaret eder.
+### Zashi cüzdanı
 
-## Araştırma ve Geliştirme
+Zashi, 2024’te kullanıma sunulan, kullanıcının kendi varlıklarını sakladığı ve korumalı işlemleri destekleyen bir cüzdandı. Kripto deneyimi olmayan kişilerin birkaç dakika içinde cüzdan kurabilmesi, ZEC edinebilmesi ve özel ödemeler göndermeye başlayabilmesi için tasarlanmıştı. Şubat 2026’da adı **Zodl** olarak değiştirildi ve bakımını artık ZODL üstleniyor. Cüzdanın mağaza bağlantıları Zodl’ı açıyor. Güncel cüzdan için [ZODL sayfasına](/zcash-organizations/zodl) bakın.
 
-Ekip, birkaç kez tanınmış atılımlara öncülük etti; bunların ilki, Sıfır Bilgi İspatlarının dünyadaki ilk ticari kullanımı olan [Zcash'in lansmanıydı](https://electriccoin.co/blog/zcash-begins/).
+ECC döneminde eklenen entegrasyonlar:
 
-Bunu, işlemlerin oluşturulması için gereken süreyi %90 azaltan ve bellek kullanımını %97'den fazla düşüren daha hafif, shielded işlemlere olanak sağlayan [Sapling ağ yükseltmesi](https://electriccoin.co/blog/sapling-activation-complete/) gibi başka gelişmeler izledi; bu da ilk kez mobil bir cihazda shielded işlemleri mümkün kıldı.
+- [Coinbase](https://electriccoin.co/blog/coinbase-zashi-1-2-release/): Bir borsa hesabı açıp para çekmeden, doğrudan cüzdanın içinden ZEC satın alın.
+- [Flexa](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/): Flexa ödemelerini kabul eden perakendecilerde ZEC harcayın.
+- [Keystone](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/): Korumalı ZEC’ın donanım cüzdanında (hardware wallet) çevrimdışı saklanması.
 
-En önemli atılım ise en yakın tarihli olanıdır. Zcash için Network Upgrade 5'te halo2 güven gerektirmeyen ispat sisteminin [oluşturulması ve devreye alınması](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/). Bu, trusted setup'ı ortadan kaldırdı ve Zcash için yeni bir dönemi başlattı. 2022'den beri Zcash Mainnet üzerinde aktiftir ve kullanıcıların ödeme protokolleri için daha güvenli ve kolayca yükseltilebilir bir yapıdan yararlanmasına olanak tanır. 
+## Yapı ve finansman
 
-## İş Birliği ve Ortaklıklar 
+ECC, kendisini yöneten ve 501(c)(3) statüsünde kâr amacı gütmeyen bir kuruluş olan **Bootstrap Project**’in bütünüyle sahip olduğu, kâr amacı güden bir şirketti. Bootstrap ve ECC’ın ayrı yönetim kurulları vardı; ayrıca ECC’ın bir Bilimsel Danışma Grubu da bulunuyordu.
 
-ECC ekibi, Zcash ekosistemini birçok açıdan destekler ve ona katkıda bulunur; Zcash protokolünü korumaya ve geliştirmeye yardımcı olmak için hem iç hem dış ekiplerle düzenli olarak iş birliği yapar. 
+Zcash’ın tarihinin büyük bölümünde ECC, geliştirme için ayrılan blok ödülü payıyla finanse edildi. Bu finansmanın nasıl paylaştırıldığı ve zaman içinde nasıl değiştiği [Geliştirme Fonu](/start-here/development-fund) ile [Zcash Finansman ve Yönetişim Genel Bakışı](/zcash-community/zcash-governance) sayfalarında açıklanıyor. ECC, mali ayrıntıları [blog](https://electriccoin.co/blog/) sayfasındaki şeffaflık raporlarında yayımladı.
 
-Ortaklıklar arasında, platformlarında shielded işlemleri etkinleştirmek için Gemini ile; perakende noktalarında kolay Zcash mobil ödemelerini mümkün kılmak için Flexa ile; shielded ZEC için soğuk depolamayı etkinleştirmek üzere Keystone gibi donanım cüzdanı şirketleriyle; tarayıcıda Zcash desteği için Brave ile; ve Zcash'e iyileştirmeler getirmek için Zcash ekosistemindeki diğer ekiplerle çalışmak yer alır. 
+## Ocak 2026’daki ayrılık
 
-ECC ayrıca, kripto para alanındaki profesyonelleri, meraklıları ve uzmanları bir araya getirerek gelişmeleri tartışan, görüşler paylaşan ve topluluk katılımını teşvik eden bir buluşma serisi olan [PGPforCrypto](https://x.com/pgpforcrypto)'nun gururlu bir sponsorudur. PGPforCrypto'ya, Electric Coin Co Yönetim Kurulu Üyesi ve Stratejik İttifaklardan Sorumlu Başkan Yardımcısı Paul Brigner liderlik etmektedir.
+7 Ocak 2026’da ECC CEO’su Josh Swihart, X’te ekibin tamamının istifa ettiğini duyurdu. Bunu yapıcı işten çıkarma (constructive discharge) olarak nitelendirdi: Kendi anlatımına göre, Bootstrap yönetim kurulunun çoğunluğunun yaptığı değişiklikler, işi dürüstlükle sürdürmeyi imkânsız hâle getirmişti. Ekip, Zcash’ı geliştirmeye devam etmek için yeni bir şirket kuracağını ve protokolün kendisinin bundan etkilenmediğini söyledi. O dönemdeki haberler için [The Block](https://www.theblock.co/post/384737/zcash-developers-form-new-company)’a bakın.
 
-## Politika ve Düzenleme
+İhtilafa dahil olanlar farklı açıklamalar yaptı ve bu sayfa taraf tutmuyor. Daha geniş arka plan için [Finansman ve Yönetişim Genel Bakışı](/zcash-community/zcash-governance) sayfasına bakın. Her iki tarafın da söylediği üzere, Zcash ağı normal şekilde çalışmaya devam etti ve yazılımı açık kaynaklı olup tek bir şirkete ait değil.
 
-ECC'nin zincir üstü gizlilik ve bunun kişisel ve ulusal güvenlik açısından sonuçları konusundaki içgörüsü ve liderliği, politika yapıcılar için son derece değerlidir. Politikayı mümkün olan her yerde uygun şekilde yönlendirmeye yönelik tutarlı çabalar, ECC'nin kuruluşundan bu yana sürdürülmektedir. 
+## İlgili sayfalar
 
-Erişim çalışmalarına örnek olarak, Financial Action Task Force (FATF) ile yürütülen diyalog ve kuruluşun kripto para sektörü için tavsiyeleriyle sonuçlanan toplantılara katılım verilebilir. Bu çabaların sonucunda Zcash, New York State Department of Financial Services (NYDFS) tarafından onaylandı; bunu başaran gizliliği koruyan tek kripto para oldu. 
+- [ZODL](/zcash-organizations/zodl): Eski ECC ekibinin kurduğu kuruluş ve Zodl cüzdanı
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): zcashd’ın yerini alan düğüm Zebra’ın bakımını üstleniyor
+- [Geliştirme Fonu](/start-here/development-fund): Blok ödülünün geliştirme çalışmalarını nasıl finanse ettiği
+- [Zcash Finansman ve Yönetişim Genel Bakışı](/zcash-community/zcash-governance): Zcash’ı bugün kimin finanse edip yönettiği
 
-## Organizasyon Yapısı
+## Kaynaklar
 
-Electric Coin Company'nin tamamı Bootstrap Project'e aittir. Bootstrap Project, teknoloji, bilimsel keşif, eğitim ve insan organizasyonu yoluyla insanlığın gelişimine adanmış bir 501(c)(3) kuruluşudur. Hem Bootstrap'ın hem de Electric Coin Company'nin bir yönetim kurulu vardır ve Electric Coin Company'nin ayrıca bir Bilimsel Danışma Grubu bulunmaktadır.
-
-## Fonlama
-
-Fonlama, finansların kullanımı ve diğer ilgili bilgiler, [blog](https://electriccoin.co/blog/) üzerindeki Şeffaflık Raporlarında bulunabilir.
+- [Zcash Company’nin adı Electric Coin Company](https://www.theblock.co/linked/13086/zcash-company-rebrands-to-electric-coin-company) olarak değiştirildi, The Block
+- [Zcash geliştiricileri, yönetim kurulu anlaşmazlığının ardından istifa edip yeni şirket kurdu](https://www.theblock.co/post/384737/zcash-developers-form-new-company), The Block
+- [ECC blog](https://electriccoin.co/blog/): Yukarıda bağlantısı verilen Sapling, NU5 ve Zashi duyuruları için

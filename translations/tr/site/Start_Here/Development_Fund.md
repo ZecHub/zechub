@@ -1,65 +1,48 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Development_Fund.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
 </a>
 
-# Zcash Geliştirme Fonu
+# Zcash Gelişim Fonu
 
-## Özet
+## Kısaca
 
-- Zcash kendi geliştirmesini blok ödüllerinden finanse eder; böylece geliştiricileri dış yatırımcılara bağımlı kalmaz
-- Bugün her blok ödülünün %8'i Zcash Community Grants'ye, %12'si ise coin sahiplerinin kontrol ettiği bir fona gider. Geri kalanı madencilerde kalır
-- Finansman her yarılanmada değişti: başlangıçta kurucu ödülü, 2020'den itibaren Geliştirme Fonu, 2024'ten itibaren bir kilit kutusu (lockbox) ve Kasım 2025'ten beri coin sahiplerinin kontrolü
-- Coin sahipleri %12'lik fonun nasıl kullanılacağına oy verir. Zcash Community Grants kendi hibelerine kendisi karar verir
-- Finansman mı istiyorsunuz? Yeni çalışmalar için Zcash Community Grants'ye, daha önce yapmış olduğunuz çalışmalar için ise coin sahiplerinin geriye dönük hibelerine başvurun
+- Zcash, gelişimini blok (block) ödülünden finanse eder. Ekiplerin dış yatırımcılara başvurması gerekmez.
+- Her blokta üretilen yeni ZEC miktarının %20’si iki finansman akışına gider: **%8** Zcash Community Grants’e, **%12** coin sahiplerinin kontrolündeki fona. Madenciler (miners) %80’i alır.
+- Her iki akış da üçüncü yarılanmaya (halving) kadar devam eder.
+- Model iki kez değişti: NU6’te (Kasım 2024) ve NU6.1’de (Kasım 2025).
 
-## Kimler için
+---
 
-- Zcash'ın masraflarını kimin karşıladığını öğrenmek isteyen yeni Zcash kullanıcıları
-- Finansman arayan geliştiriciler, yazarlar ve çevirmenler
-- Neye oy verdiklerini anlamak isteyen coin sahipleri
+## Temel Açıklama
 
-## Bu neden önemli
+Zcash, kendi kendini finanse ettiği için benzersiz bir blokzincir (blockchain) protokolüdür. Bu, Zcash üzerinde çalışan ekiplerin dış yatırımcılardan para almak zorunda olmadığı ve Zcash’in daha geniş felsefesi ve misyonuyla uyumlarını korurken benimsenmeyi artırmaya odaklanabildiği anlamına gelir.
 
-Zcash'ın sahibi olan bir şirket yoktur. Yine de cüzdanların, düğüm yazılımlarının, araştırmanın ve eğitimin masraflarını birinin karşılaması gerekir. Zcash, yatırımcılardan para toplamak yerine her yeni blok ödülünün bir kısmını geliştirmeye ayırır. Bu da Zcash'ı inşa eden kişilerin odağını kullanıcılarında ve gizlilik misyonunda tutar.
+Para doğrudan protokolün kendisinden gelir. Her bloğun yeni ZEC miktarının bir kısmı [ZIP 214](https://zips.z.cash/zip-0214)’te tanımlanan finansman akışlarına gönderilir; geri kalanı madenciye gider.
 
-## Nasıl değişti
+## Fonun zaman içindeki değişimi
 
-| Dönem | Ne oldu | Her blok ödülünün dağılımı |
-|---|---|---|
-| 2016 - 2020 | **Kurucu ödülü.** İlk yarılanmaya kadar Zcash'ın kurucularına, ilk yatırımcılarına, çalışanlarına ve Zcash Foundation'a ödendi | %20 kurucu ödülüne |
-| Kasım 2020 - Kasım 2024 | [Canopy](/zcash-tech/canopy) ile oluşturulan **Geliştirme Fonu** ([ZIP 1014](https://zips.z.cash/zip-1014)) | %7 Electric Coin Company, %5 Zcash Foundation, %8 Büyük Hibeler (sonradan Zcash Community Grants) |
-| Kasım 2024 - Kasım 2025 | [NU6](/zcash-tech/nu6) ile oluşturulan **Kilit kutusu** ([ZIP 1015](https://zips.z.cash/zip-1015)) | %8 Zcash Community Grants, %12 Ertelenmiş Geliştirme Fonu Kilit Kutusuna; topluluk nasıl kullanılacağına karar verene kadar bekletildi |
-| Kasım 2025 - bugün | [NU6.1](/zcash-tech/nu6-1) ile kurulan **Coin sahibi kontrolü** ([ZIP 1016](https://zips.z.cash/zip-1016)) | %8 Zcash Community Grants, %12 kilit kutusuyla başlatılan Coin Sahiplerince Kontrol Edilen Fona |
+| Dönem | Blok ödülünün dağılımı |
+|--|--|
+| Canopy ile Kasım 2024 arası | %7 Bootstrap, %5 Zcash Foundation, %8 Büyük Hibeler, %80 madenciler |
+| NU6 (Kasım 2024) | %8 Zcash Community Grants, %12 ertelenmiş kilitli kasa, %80 madenciler |
+| NU6.1 (Kasım 2025) | %8 Zcash Community Grants, %12 coin sahiplerinin kontrolündeki fon, %80 madenciler |
 
-Her dönemde kalan %80 madencilerde kaldı.
+NU7 (Kasım 2026) yüzdeleri değiştirmedi. Her iki akışın da bitişini 25 saniyelik blokları hesaba katmak için 6.132.390. bloka taşıdı ve Zcash Community Grants akışının adres (address) listesini güncelledi ([ZIP 2008](https://zips.z.cash/zip-2008)). Blok takvimi için [Zcash Para Politikası](/start-here/zcash-monetary-policy) sayfasına bakın.
 
-## Bugün nasıl işliyor
+## Kararları kim alıyor?
 
-NU6.1 24 Kasım 2025'te yürürlüğe girdiğinden beri her blok ödülünden iki finansman akışı çıkar:
+Zcash Community Grants, bağımsız ekiplerin başvurularını değerlendiren bir komite tarafından yönetilir. Coin sahiplerinin kontrolündeki fon, [ZIP 1016](https://zips.z.cash/zip-1016)’te tanımlanır. Her kuruluşun rolünü de içeren genel bakış için [Zcash Yönetişim](/zcash-community/zcash-governance) sayfasına bakın.
 
-- **%8 [Zcash Community Grants](/zcash-organizations/zcash-community-grants)'ye** (ZCG). Bağımsız bir komite, Zcash ekosistemi için yeni çalışmaları finanse eder: cüzdanlar, araçlar, araştırma, eğitim ve etkinlikler.
-- **%12 Coin Sahiplerince Kontrol Edilen Fona.** Bu fon, kilit kutusunda biriktirilen coinlerle başladı. Coin sahipleri, fondan hibe ödenip ödenmeyeceğine ya da fonun bekletilip bekletilmeyeceğine oy verir. Fonları Anahtar Sahibi Kuruluşlar tutar ve bunları yalnızca coin sahiplerinin kararı doğrultusunda kullanmakla yasal olarak yükümlüdür ([ZIP 1016](https://zips.z.cash/zip-1016)).
+## Sık Yapılan Hatalar
 
-Bu model Zcash'ın üçüncü yarılanmasına kadar sürer. NU7 blok zamanlamasını değiştirdiği için ZIP 1016 bu tarihin kaymasına izin verir. Ardından topluluk modeli sürdürmeye, değiştirmeye ya da sona erdirmeye karar verir.
+| Yaygın inanış | Gerçekte olan |
+|--|--|
+| “Gelişim fonu hâlâ ECC ve Zcash Foundation için ödeme yapıyor.” | Bu, Kasım 2024’te sona erdi. Artık ikisi de blok ödülünden pay almıyor. |
+| “Fon, arza ek olarak %20 daha oluşturuyor.” | Fon her bloğun ödülünün bir parçasıdır; bu nedenle 21 milyonluk üst sınır değişmez. |
+| “Fon sonsuza kadar devam eder.” | Gelecekteki bir ağ yükseltmesi (network upgrade) bu süreyi uzatmadığı takdirde her iki akış da üçüncü yarılanmada sona erer. |
 
-## Kim karar veriyor
+## İlgili Sayfalar
 
-- **Zcash Community Grants** başvuruları inceler ve her hibe için oy verir.
-- **Coin sahipleri**, %12'lik fona yönelik tekliflere ZEC'leriyle oy verir. Oy vermek için coinlerini kilitlemezler.
-- **Finansmanın kendisinde yapılacak değişiklikler**, [Zcash Topluluk Forumu](https://forum.zcashcommunity.com)'nda yapılan topluluk tartışmasının ardından yeni bir ZIP ve bir ağ yükseltmesi gerektirir.
-
-Genel tablo için [Zcash Yönetişimi](/zcash-community/zcash-governance) ve [Zcash nasıl organize edilir](/start-here/how-zcash-is-organized) sayfalarına bakın.
-
-## Nasıl finansman alınır
-
-- **Yapmak istediğiniz yeni çalışmalar:** [Zcash Community Grants](/zcash-organizations/zcash-community-grants)'ye başvurun.
-- **Zaten tamamladığınız çalışmalar:** her çeyrekte düzenlenen [Coin Sahiplerince Yönlendirilen Geriye Dönük Hibeler](/zcash-organizations/coinholder-directed-retroactive-grants)'e başvurun.
-- **Bu wikiye küçük katkılar:** ZecHub katkıda bulunanlara ZEC ile bahşiş verir. Bkz. [ZecHub'un inşasına yardım edin](/contribute/help-build-zechub).
-
-## Daha fazla bilgi
-
-- [Canopy](/zcash-tech/canopy): Geliştirme Fonu nasıl başladı
-- [NU6](/zcash-tech/nu6): Ertelenmiş Geliştirme Fonu Kilit Kutusu
-- [NU6.1](/zcash-tech/nu6-1): mevcut model ve coin sahibi kontrolü
-- [Zcash Para Politikası](/start-here/zcash-monetary-policy): blok ödülleri ve yarılanmalar
-- [ZIP 1016](https://zips.z.cash/zip-1016): mevcut finansman modelinin kuralları
+- [Zcash Yönetişim](/zcash-community/zcash-governance) - kuruluşlar ve kararların nasıl alındığı
+- [Zcash Para Politikası](/start-here/zcash-monetary-policy) - arz, yarılanmalar ve blok ödülleri
+- [Ağ Yükseltmeleri](/start-here/network-upgrades) - her finansman değişikliğinin ne zaman etkinleştiği

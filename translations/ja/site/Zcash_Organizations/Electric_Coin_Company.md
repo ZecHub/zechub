@@ -1,58 +1,68 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Electric_Coin_Company.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Electric Coin Company
 
-# <img src="/content-images/image-2024-02-03-164918723-f59419848a.webp" alt="Alt Text" width="50"/>    Electric Coin Company（サンセット）
-[ウェブサイト](https://electriccoin.co) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/ElectricCoinCo)
+**Electric Coin Company（ECC）**は2016年にZcashを立ち上げ、ネットワークの歴史の大半にわたってその開発を主導しました。チーム全員が2026年1月に辞任し、現在は[ZODL](/zcash-organizations/zodl)で開発が続いています。
 
-> **そのGitHubリンクについて。** ECCのリポジトリは`zodl-inc`にあります。これは同じ組織であり、チームが[ZODL](/zcash-organizations/zodl)へ移行した際に名称変更されました。旧`github.com/Electric-Coin-Company`の名称は、2026年5月に無関係の第三者によって登録されており、ECCやZODLとは一切関係ありません。そのため、そこで公開されているコードは信頼しないでください。
+> **状況。** ECCには、現在開発チームがありません。スタッフは2026年1月7日に辞任し、元チームはその後ZODLを設立しました。このページでは、ECCが築いたものと、その後に起きたことを記録しています。現在のウォレット（wallet）およびプロトコルの開発については、[ZODL](/zcash-organizations/zodl)をご覧ください。
 
-## ミッションステートメント
+<OrgLinks items='[{"label": "ウェブサイト", "href": "https://electriccoin.co"}, {"label": "X/Twitter", "href": "https://x.com/ElectricCoinCo"}, {"label": "GitHub (現在は ZODL)", "href": "https://github.com/zodl-inc"}]' />
 
-ECCの使命は、経済的自由を実現することです。金融プライバシー（privacy）はこの取り組みの中核であり、人間の尊厳、セキュリティ、自己主権、同意を守るために不可欠です。金融プライバシーを得ることは、自宅のカーテンを閉めるのと同じくらい簡単であるべきです。しかし、Web2の登場により権力は深く中央集権化され、それを支配する者たちはすでにあなたの居間にいます。あなたはカーテンを閉められません。私たちは新しいものを構築しなければなりません。
-誰もが利用できるこの新しい金融ツール（tools）のシステムは、使いやすく、開示の選択肢を備えた完全なプライバシーを提供し、それを支えるインフラストラクチャは分散型かつ堅牢なものになります。
+## ミッション
 
-## Zodl、旧称Zashi：[iOS](https://apps.apple.com/us/app/zashi-zcash-wallet/id1672392439) - [Android](https://play.google.com/store/apps/details?id=co.electriccoin.zcash) - [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
+ECCは、経済的自由の実現をミッションとして掲げ、その中心に金融プライバシー（privacy）を据えていました。自宅でカーテンを閉めるのと同じくらい簡単に、プライベートな支払いができるべきだと主張し、そのためのツールは使いやすく、開示の選択肢を備えたプライバシー保護がデフォルトで、分散型インフラに支えられているべきだと述べていました。
 
-プライベートな支払い（payment）のために構築されています。Zashiは、ECCが開発し、2024年にリリースした、暗号化（encryption）されたデジタルトランザクション（transaction）のための自己管理型シールドされた（shielded）ZECウォレット（wallet）でした。
+## 年表
 
-これは、暗号資産の経験がない人でもウォレットを設定し、ZECを入手して数分でトランザクションを開始できるほどシンプルなインターフェースにより、友人や家族をZcashとプライベートなデジタル支払いへ導くよう設計されていました。
+| 時期 | 出来事 |
+|---|---|
+| 2016年 | Zcashが立ち上がります。ECCは、当時Zcash Companyと呼ばれ、開発を主導します。 |
+| 2018年10月 | Saplingネットワークアップグレード（network upgrade）が有効になります。 |
+| 2019年2月 | Zcash CompanyがElectric Coin Companyに改称します。 |
+| 2022年 | Halo 2の証明システムとともにNU5が有効になります。 |
+| 2024年 | ECCがZashiウォレットをリリースします。 |
+| 2025年12月 | ECCがエンジニアリング体制をZashiウォレットを中心に再編します。 |
+| 2026年1月7日 | ECCのスタッフ全員が辞任します。 |
+| 2026年2月 | ZashiがZODL傘下でZodlに改称します。 |
 
-チームがZODLへ移行した後、ウォレットは2026年2月に**Zodl**へ名称変更されました。アプリは次回の更新時にリブランドされたため、既存ユーザーは何もする必要がありませんでした。これが、上記のストアリンクがZodlを開く理由です。現在はECCではなくそちらで管理されているため、最新情報については[ZODLページ](/zcash-organizations/zodl)をご覧ください。
+## ECCが築いたもの
 
-ECC時代に構築された統合：
-- [Coinbase：](https://electriccoin.co/blog/coinbase-zashi-1-2-release/)により、暗号資産初心者は、アカウント登録、KYC、取引所からのコイン出金といった手間を省き、ウォレット内で直接ZECを購入できます。
+### プロトコル
 
-- [Flexa：](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/)により、ZECを実際に利用することが簡単になり、新規ユーザーはBarnes & Noble、GameStop、Chipotleなど数千の小売店舗で利用できます。
+- **Zcashそのもの。** ECC[がZcash](https://electriccoin.co/blog/zcash-begins/)を立ち上げ、コア開発チームの多くを雇用していました。
+- **Sapling。** [Saplingネットワークアップグレード](https://electriccoin.co/blog/sapling-activation-complete/)により、シールドされた（shielded）トランザクション（transaction）が大幅に軽量化されました。ECCによると、トランザクションの構築時間は90%短縮され、メモリ使用量は97%以上削減されました。これにより、初めてスマートフォンでシールドされたトランザクションを実用的に利用できるようになりました。
+- **NU5とHalo 2。** [NU5](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/)はHalo 2証明システムを導入し、最新のシールドされたプール（pool）でトラステッドセットアップ（trusted setup）を不要にしました。これは2022年からメインネットで稼働しています。
+- **zcashd。** ECCが開発・保守していた、Zcashの元のフルノード（full node）です。これは廃止され、ZebraとZalletに置き換えられました。[フルノード](/zcash-tech/full-nodes)をご覧ください。
 
-- [Keystone：](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/)は、長年にわたり待ち望まれてきたZcashコミュニティにとっての大きな飛躍です。この統合により、シールドされたZECのコールドストレージが可能となり、Zcashの使いやすさは大きく進化しました。
+### Zashiウォレット
 
-## 研究開発
+Zashiは、2024年にリリースされた自己管理型のシールドされたウォレットでした。暗号資産の経験がない人でも、数分でウォレットを設定し、ZECを入手して、プライベートな支払いを始められるように設計されていました。2026年2月に**Zodl**へと改称され、現在はZODLが保守しています。ウォレットのストアリンクを開くとZodlが表示されます。現在のウォレットについては、[ZODLページ](/zcash-organizations/zodl)をご覧ください。
 
-チームは複数回にわたり評価される画期的成果を先導してきました。その最初は、ゼロ知識（zero-knowledge）Proofsを世界で初めて商業利用した[Zcash](https://electriccoin.co/blog/zcash-begins/)のローンチでした。
+ECC年間に追加された統合機能：
 
-その後も、トランザクションの構築時間を90%短縮し、メモリ使用量を97%以上削減することで、より軽量なシールドされたトランザクションを可能にした[Saplingネットワークアップグレード（network upgrade）](https://electriccoin.co/blog/sapling-activation-complete/)などが続きました。これにより、初めてモバイルデバイスでシールドされたトランザクションが可能になりました。
+- [Coinbase](https://electriccoin.co/blog/coinbase-zashi-1-2-release/)：取引所アカウントを開設して出金することなく、ウォレット内でZECを購入できます。
+- [Flexa](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/)：Flexaでの支払いに対応する小売店で、ZECを使えます。
+- [Keystone](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/)：ハードウェアウォレットにシールドされたZECをコールドストレージできます。
 
-最も重要な飛躍は、最も最近のものです。[Zcash向けネットワークアップグレード5における、halo2のトラストレスなProofシステムの](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/)作成と導入です。これによりトラステッドセットアップ（trusted setup）が不要となり、Zcashの新たな時代が始まりました。2022年以降、これはZcashメインネットで稼働しており、ユーザーは支払いプロトコルにおいて、より安全で容易にアップグレード可能な構成を活用できます。 
+## 組織体制と資金調達
 
-## コラボレーションとパートナーシップ
+ECCは、監督を担う501(c)(3)の非営利団体である**Bootstrapプロジェクト**が全額所有する営利企業でした。BootstrapとECCはそれぞれ取締役会を有し、ECCには科学諮問グループもありました。
 
-ECCチームは、Zcashプロトコルの維持と改善を支援するため、社内外のチームと定期的に協力し、Zcashエコシステムをさまざまな方法で支援・貢献しています。 
+Zcashの歴史の大半において、ECCは開発用に割り当てられたブロック報酬（block reward）の一部から資金を得ていました。その資金の配分方法と変遷については、[開発基金](/start-here/development-fund)および[Zcash資金調達とガバナンスの概要](/zcash-community/zcash-governance)で説明しています。ECCは、[ブログ](https://electriccoin.co/blog/)で公開していた透明性レポートに財務の詳細を掲載していました。
 
-パートナーシップには、プラットフォーム上でシールドされたトランザクションを可能にするGeminiとの協業、小売店舗で簡単なZcashモバイル支払いを可能にするFlexaとの協業、シールドされたZECのコールドストレージを可能にするKeystoneのようなハードウェアウォレット（hardware wallet）企業との協業、ブラウザでのZcashサポートのためのBraveとの協業、そしてZcashを改善するためのZcashエコシステム内の他チームとの協業が含まれます。 
+## 2026年1月の離脱
 
-ECCは、暗号通貨分野の専門家、愛好家、エキスパートが集まり、開発状況を議論し、知見を共有し、コミュニティへの参加を促進する会合シリーズである[PGPforCrypto](https://x.com/pgpforcrypto)の誇りあるスポンサーでもあります。PGPforCryptoは、Electric Coin Coの取締役会メンバー兼戦略的提携担当副社長であるPaul Brignerが率いています。
+2026年1月7日、ECCのCEOであるJosh Swihartが、チーム全員が辞任したことをXで発表しました。彼はこれを建設的解雇と表現しました。彼の説明によれば、Bootstrap取締役会の過半数が行った変更により、誠実に業務を続けることが不可能になったとのことです。チームは、Zcashの構築を続けるために新会社を設立すると述べ、プロトコル自体には影響がないとしました。当時の報道は[The Block](https://www.theblock.co/post/384737/zcash-developers-form-new-company)をご覧ください。
 
-## ポリシーと規制
+関係者はこの対立についてそれぞれ異なる説明をしており、このページはいずれかの側に立つものではありません。背景については[資金調達とガバナンスの概要](/zcash-community/zcash-governance)をご覧ください。双方が認めているのは、Zcashネットワークが通常どおり稼働し続けたこと、そしてそのソフトウェアがオープンソースであり、単一の企業に所有されていないことです。
 
-オンチェーン（on-chain）プライバシーと、それが個人および国家のセキュリティに与える影響に関するECCの知見とリーダーシップは、政策立案者にとって非常に価値があります。ECCの設立以来、可能な限り適切に政策を導くための継続的な取り組みが行われてきました。 
+## 関連ページ
 
-働きかけの例には、暗号通貨セクターに対する同組織の勧告につながった会議への参加を含む、金融活動作業部会（FATF）との対話があります。これらの取り組みの結果、Zcashはニューヨーク州金融サービス局（NYDFS）の承認を受けました。これは、プライバシーを保護する暗号通貨として唯一の事例です。 
+- [ZODL](/zcash-organizations/zodl)：ECCの元チームが設立した組織と、Zodlウォレット
+- [Zcash Foundation](/zcash-organizations/zcash-foundation)：Zebraを保守しています。これはzcashdに代わるノードです
+- [開発基金](/start-here/development-fund)：ブロック報酬による開発資金の仕組み
+- [Zcash資金調達とガバナンスの概要](/zcash-community/zcash-governance)：現在、誰がZcashに資金を提供し、統治しているか
 
-## 組織構造
+## 出典
 
-Electric Coin CompanyはBootstrapプロジェクトが完全所有しています。Bootstrapプロジェクトは、技術、科学的発見、教育、人間組織を通じて人類の向上に尽力する501(c)(3)団体です。BootstrapとElectric Coin Companyの両方に取締役会があり、Electric Coin Companyには科学諮問グループもあります。
-
-## 資金
-
-資金、財務の使用状況、その他の関連情報は、[ブログ](https://electriccoin.co/blog/)の透明性レポートで確認できます。
+- [Zcash CompanyがElectric Coin Company](https://www.theblock.co/linked/13086/zcash-company-rebrands-to-electric-coin-company)に改称、The Block
+- [Zcash開発者が退職、取締役会との対立を経て新会社を設立](https://www.theblock.co/post/384737/zcash-developers-form-new-company)、The Block
+- [ECCブログ](https://electriccoin.co/blog/)。上記でリンクしたSapling、NU5、Zashiの発表について。

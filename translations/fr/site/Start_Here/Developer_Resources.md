@@ -90,6 +90,8 @@ Si vous découvrez les blockchains en général, [Mastering Bitcoin](https://git
 
 [Arti](https://docs.rs/arti/latest/arti/) est l'implémentation Rust de Tor, utilisée par zcash_client_backend pour acheminer le trafic des portefeuilles. [Tailscale](https://github.com/tailscale/tailscale) est souvent cité pour se connecter à un nœud que vous faites tourner vous-même. [warp2](https://github.com/hhanh00/warp2) est une implémentation de synchronisation rapide développée par Hanh, bien qu'elle n'ait pas été mise à jour depuis 2023.
 
+Si vous développez avec un agent de codage IA, [Zcash Compétences d’agent](/guides/zcash-agent-skills) couvre les Zcash Labs' zcash-skills : des notes sur la pile actuelle (Zakura, Ironwood, les clients légers, zcash.js) que l’agent lit avant d’écrire du code. Vérifiez leurs dates de vérification par rapport aux pages de mise à niveau du réseau.
+
 ## Communauté et événements
 
 Le [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) est l'endroit où l'on discute du développement du protocole et des portefeuilles, et le [forum communautaire Zcash](https://forum.zcashcommunity.com/) accueille les propositions plus longues et les fils d'assistance.

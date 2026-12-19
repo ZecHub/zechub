@@ -33,7 +33,7 @@ A comprehensive glossary of key terms, concepts, and resources related to Zcash.
 | Canopy | The 5th Major Network Upgrade for Zcash. [More Info](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#canopy) |
 | Commitment Scheme | Allows a committer to commit to a polynomial with a short string that can be used by a verifier to confirm claimed evaluations of the committed polynomial. Useful for reducing communication costs in the Zcash protocol. |
 | Community | [The Official Zcash Community Forum](https://forum.zcashcommunity.com) / [Zcash Community Discord](https://discord.com/channels/669694001464737815/669694001921654794) / [Zcash R&D Discord](https://discord.com/invite/6AK7keWFaK) / [Reddit](https://www.reddit.com/r/zec/) / [Telegram](https://t.me/Zcash_Community) / [Twitter](https://x.com/zcash) |
-| Crosslink | A proposed hybrid consensus design that would run proof of stake alongside Zcash's existing proof of work. Shielded Labs leads the work and keeps a prototype in the `zebra-crosslink` repository. Crosslink is not part of Zcash today. [Crosslink protocol](/zcash-tech/crosslink-protocol) |
+| Crosslink | A proposed hybrid consensus design that would run proof of stake alongside Zcash's existing proof of work. Shielded Labs leads the work and runs a test network, the Feature Net, from the `crosslink_monolith` repository. The earlier `zebra-crosslink` prototype repository was retired in November 2026. Crosslink is not part of Zcash today. [Crosslink protocol](/zcash-tech/crosslink-protocol) |
 | CrossPay | A feature in the ZODL wallet that lets you spend shielded ZEC while the recipient is paid in the asset and chain they prefer, routed through NEAR Intents rather than a centralized exchange. |
 | Cypherpunk Zero | A Creative Universe and collaborative effort between ECC, illustrator Stranger Wolf, Mighty Jaxx and select ecosystem partners. [Cypherpunk Zero Social](https://x.com/cypherpunkZero) / [OpenSea Collection](https://opensea.io/collection/cypherpunk-zero) |
 
@@ -87,7 +87,7 @@ A comprehensive glossary of key terms, concepts, and resources related to Zcash.
 | Term | Definition |
 |------|-----------|
 | Index | CoinDesk's ZCX Index represents a real-time, USD-equivalent spot rate for Zcash. [Price Index](https://www.coindesk.com/indices/zcx/) |
-| Integrations | You can accept Zcash payments through a number of 3rd party providers. [Payment Processors](https://z.cash/zcash-for-business/) |
+| Integrations | You can accept Zcash payments through a number of 3rd party providers. [Payment Processors](/using-zcash/payment-processors) |
 | Interactive Proof System | An abstract machine that models computation as the exchange of messages between two parties: a Prover and a Verifier. |
 | Investment | A number of Financial options are available for institutional investors or family offices who want to gain exposure to Zcash. [Full list](https://z.cash/investors/) |
 | Ironwood | Network upgrade NU6.3, live on mainnet since block 3,428,143 on 28 July 2026. Ironwood adds a new shielded pool built on the corrected Orchard circuit and seals the original Orchard pool, so anyone can check that the circulating supply is honest. Its consensus rules are specified in [ZIP 258](https://zips.z.cash/zip-0258). [Ironwood](/zcash-tech/ironwood) |
@@ -187,7 +187,7 @@ A comprehensive glossary of key terms, concepts, and resources related to Zcash.
 | Trailing Finality Layer (TFL) | Research into adding a finality layer behind Zcash's proof-of-work chain so recent blocks can be finalized without replacing mining. Crosslink is the design that came out of it. |
 | Transaction | A payment between users, submitted to the network and eventually confirmed in a block. |
 | Transaction Expiry | A block-height limit on when an unmined payment can be included. An ordinary payment with a nonzero expiry height N can be mined in block N or earlier, but not N+1. A height of 0 disables expiry. This is not an automatic refund timer. [ZIP 203](https://zips.z.cash/zip-0203) |
-| Transaction Fee | Default fee is 0.0001 ZEC. Higher fees get priority; very low fees may cause delays or expiry. |
+| Transaction Fee | Calculated by the wallet from the transaction's logical actions ([ZIP 317](https://zips.z.cash/zip-0317)). Since Mainnet block 3,590,000 (19 November 2026) it is 1,000 zatoshis per action, so at least 0.00002 ZEC ([ZIP 2009](https://zips.z.cash/zip-2009)); before that, 5,000 per action and at least 0.0001 ZEC. Nodes may refuse to relay a transaction that pays less. [More info](/using-zcash/transactions#zcash-fees) |
 | Transparent Address | Also called taddr. Starts with t. Fully public (like Bitcoin). |
 | Transparent Transaction | A transaction exclusively between transparent addresses - everything is publicly visible. |
 | Turnstile | The accounting rule that tracks how much value enters and leaves each shielded pool, so no pool can release more than went into it. Used at every pool transition in Zcash's history, and currently guarding the migration from Orchard into Ironwood. [More info](/zcash-tech/the-turnstile) |

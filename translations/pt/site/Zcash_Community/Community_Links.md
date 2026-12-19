@@ -76,5 +76,5 @@ O Zcash tem uma presença global ativa no X. Principais contas para seguir:
 - [Site da comunidade Zcash](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Central de subsídios Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Embaixadores globais Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - visão geral do programa nesta wiki (zcashambassadors.com está fora do ar)
+- [Embaixadores globais Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - visão geral do programa nesta wiki
 - [ZEC Bounties](https://bounties.zechub.wiki/)

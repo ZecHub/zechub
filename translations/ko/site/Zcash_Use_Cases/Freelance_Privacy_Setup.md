@@ -1,133 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> 프리랜서의 개인정보 보호 설정 방법 (Zcash 사용)
+# Zcash와 함께하는 프리랜서 프라이버시 설정
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  초보자 - 6분
-</span>
+<span>초급 - 6분</span>
 
-## TL;DR
+수입, 고객 목록 또는 결제 내역을 공개하지 않고 ZEC로 대금을 받으세요. 투명(transparent) 블록체인(blockchain)에서는 누군가 여러분의 주소(address)를 알게 되면 이 세 가지 정보를 모두 볼 수 있습니다. 거래정보 보호 방식의 결제(shielded payments)를 이용하면 여러분과 결제하는 사람만 세부 정보를 볼 수 있습니다.
 
-- 가상자산을 통해 지급된 수입을 보호된 주소로 받기
-- 필요 시 클라이언트별로 다른 신원 사용하기
-- 내부 추적을 위해 메모 사용하기
-- 수익 정보를 비공개 유지하기
+이 가이드는 암호화폐(crypto)로 대금을 받으며 재정 정보를 비공개로 유지하고 싶은 프리랜서, 계약직 근로자, 원격 근무자를 위한 안내입니다.
 
+## 암호화폐로 청구할 때 프라이버시가 중요한 이유
 
-<br/>
+공개 주소는 공개 장부처럼 작동합니다. 고객, 경쟁자 또는 낯선 사람이 여러분의 수입, 대금을 지급하는 고객, 결제 빈도를 확인할 수 있습니다. 이는 요금을 협상할 때 여러분의 입지를 약화하고, 직업 생활을 지갑(wallet) 이력과 연결합니다.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 이 가이드는 누구에게 적합한가요?
+거래정보 보호 Zcash payments는 발신자, 수신자, 금액을 숨기므로 각 고객은 자신이 보낸 결제만 볼 수 있습니다.
 
-- 프리랜서 및 계약직 근로자
-- 암호화폐를 통해 원격 근무 수입을 받는 사람들
-- 개인정보 보호에 관심 있는 전문직
+## 필요한 항목
 
+- 거래정보 보호 Zcash 및 메모(memo)를 지원하는 지갑. [지갑 디렉터리](/wallets)를 참조하세요.
+- 거래정보 보호 주소와 통합 주소에 대한 기본적인 이해. [주소 안내](/using-zcash/unified-addresses)에서 자세히 알아볼 수 있습니다.
 
-<br/>
+## 대금 받는 방법
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 문제점
+### 1단계: 거래정보 보호 수신 주소 만들기
 
-공개형 암호화폐를 사용하는 프리랜서는 다음과 같은 정보가 노출됩니다:
-- 수입
-- 클라이언트
-- 금융 이력
+거래정보 보호 수신자가 포함된 통합 주소를 생성하세요. 지갑에서 동일한 계정으로 여러 주소를 만들 수 있다면 고객마다 하나씩 만드세요.
 
-이로 인해 다음과 같은 문제가 발생할 수 있습니다:
-- 협상 능력 상실
-- 개인정보 유출 위험
-- 원치 않는 관심을 받음
+### 2단계: 비공개로 주소 전달하기
 
+청구서나 쪽지로 고객에게 주소를 보내세요. 포트폴리오, 소셜 프로필 또는 공개 채팅에 게시하지 마세요. 그렇게 하면 주소가 여러분의 이름과 연결됩니다.
 
-<br/>
+### 3단계: 금액 합의하기
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Zcash의 장점
+ZEC의 가격은 변동하므로 청구서를 보내기 전에 금액을 확정하세요. 평소 사용하는 통화로 가격을 합의하고, 청구서 발행일을 기준으로 환산한 ZEC 금액을 적은 다음, 어떤 환율을 사용했는지 명시하세요.
 
-Zcash를 사용하면 다음과 같은 이점을 얻을 수 있습니다:
-- 비공개로 결제 받기
-- 수익 정보 숨기기
-- 클라이언트 관계 보호
+### 4단계: 메모로 결제 내역 추적하기
 
+고객에게 메모에 청구서 번호를 적어 달라고 요청하세요. 메모는 암호화(encryption)되므로 여러분과 고객만 읽을 수 있습니다. 메모는 보내는 사람이 선택적으로 작성할 수 있으므로 고객의 주소와 금액으로도 결제를 대조하세요.
 
-<br/>
+### 5단계: 고객을 서로 분리하기
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 필요한 사항
+고객마다 다른 주소를 사용하세요. 일부 고객이 서로 연결되어서는 안 된다면 지갑도 별도로 제공하세요. 이렇게 하면 고객들이 서로의 존재를 알지 못하고, 기록도 깔끔하게 관리할 수 있습니다.
 
-- 메모 기능을 지원하는 Zcash 지갑
-- 보호된 주소에 대한 기본 이해
+### 6단계: 기록 보관하기
 
+받은 결제는 일반적으로 소득으로 간주되며, 거주 국가에서 세금을 내야 할 수도 있습니다. 각 결제의 날짜, ZEC 금액과 당시 가치를 기록하세요. viewing key를 사용하면 회계사에게 수신 결제 내역을 읽기 전용으로 열람할 수 있게 할 수 있으며, 회계사는 여러분의 자금을 사용할 수 없습니다. 설정 방법은 [거래정보 보호 ZEC 기록 보관](/zcash-use-cases/keeping-records-with-shielded-zec)을 참조하세요.
 
-<br/>
+## 피해야 할 일반적인 실수
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 단계별 가이드
+- **투명 주소로 받기.** 금액과 거래 내역이 공개됩니다.
+- **모든 고객에게 같은 주소 사용하기.** 고객들이 서로 연결되고 결제를 구분하기 어려워집니다.
+- **이름 옆에 주소 게시하기.** 누구나 주소와 여러분을 연결할 수 있습니다.
+- **청구서 참조 정보 생략하기.** 참조 정보가 없으면 결제를 제공한 작업과 대조하기 어렵습니다.
+- **기록을 잊어버리기.** 비공개라고 해서 기록을 남기지 않아도 되는 것은 아닙니다. 장부를 정확하게 관리해야 합니다.
 
-### 1단계: 결제 주소 생성
-
-보호된 (z) 주소를 생성합니다.
-
-선택적으로:
-- 다른 클라이언트에게 각각 다른 주소 사용
-
-
-### 2단계: 클라이언트와 주소 공유
-
-자신의 z주소를 직접 클라이언트에게 전달합니다.
-
-피해야 할 것들:
-- 필요하지 않다면 공개적으로 게시하기
-
-
-### 3단계: 메모로 추적하기
-
-결제를 받을 때:
-- 클라이언트에게 메모 포함 요청 (예: 영수증 ID)
-
-이렇게 하면:
-- 데이터를 공개하지 않고 결제 추적 가능
-
-
-### 4단계: 신원 분리 유지
-
-필요 시:
-- 클라이언트별로 별도의 지갑 또는 주소 사용
-- 신분을 연결하지 않기
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 피해야 할 일반적인 실수
-
-- 투명 주소를 결제에 사용하기
-- 모든 클라이언트에게 동일한 주소 재사용하기
-- 지갑을 신분과 공개적으로 연결하기
-- 결제 추적하지 않기 (혼란 유발)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 결과
-
-이제 다음과 같은 것들을 할 수 있습니다:
-- 결제를 비공개로 받기
-- 수익 정보 보호하기
-- 전문직 유연성 유지하기
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 관련 정보
+## 관련 항목
 
 - [지갑](/wallets)
+- [거래정보 보호 ZEC 기록 보관](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [여러분의 Zcash payment를 볼 수 있는 사람](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## 진행 상황
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 진행 상황
+**8단계 중 3단계**
 
-**총 6단계 중 3단계**
-
-이제 수입을 비공개로 받는 방법을 이해했습니다.
-
-<br/>
+이제 수입을 비공개로 받는 방법을 알게 되었습니다.
 
 ## 다음 단계
 
-- [상인으로 결제 수락하기](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
+- [가맹점으로 결제 받기](/zcash-use-cases/accept-payments-as-a-merchant)

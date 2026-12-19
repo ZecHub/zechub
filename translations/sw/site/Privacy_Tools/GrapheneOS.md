@@ -2,122 +2,64 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Graphene OS
 
-## Kwa ufupi
+# GrapheneOS
 
-- **GrapheneOS** ni mfumo wa uendeshaji wa simu wa chanzo huria, usio wa faida, unaolenga faragha (privacy) na usalama, wenye uoanifu kamili na programu za kila siku za Android
-- Nguvu kuu: kisanduku kigumu cha programu, msimbo salama kwa kumbukumbu na kinga dhidi ya uvamizi, uanzishaji uliothibitishwa unaotegemea vifaa, ruhusa za kina, na ulinzi wa mlango wa USB-C kifaa kinapofungwa
-- Usakinishaji hufanywa kupitia kisakinishi rasmi cha **WebUSB** (kinachopendekezwa kwa watumiaji wengi) au **mchakato wa mstari wa amri** kwa watumiaji wa kiufundi
-- Kwa mtumiaji wa Zcash, huu ni msingi imara wa kujihifadhi mwenyewe kwa simu: unganisha na pochi ya faragha inayodumishwa pamoja na mazoea ya kawaida ya OPSEC
+GrapheneOS ni mfumo wa uendeshaji wa simu usio wa faida na ulio wazi, unaolenga faragha [privacy] na usalama. Unaendesha programu za kawaida za Android, lakini huimarisha sehemu ambazo washambuliaji hulenga: mazingira ya kutenganisha programu, hatua za kupunguza athari za unyonyaji wa udhaifu na mfumo wa ruhusa, bila kufanya simu iwe ngumu kutumia. Kwa mtumiaji wa Zcash, ni msingi imara wa kujihifadhia mali za simu: Oanisha mfumo huo na pochi ya faragha [shielded wallet] inayodumishwa vizuri na uzingatie mazoea mazuri ya kiusalama.
 
-GrapheneOS ni mradi wa chanzo huria, usio wa faida, unaojitolea kuboresha faragha na usalama kwenye vifaa vya simu huku ukiendelea kuwa na uoanifu na programu za Android. Mfumo huu wa uendeshaji unasisitiza sana kuendeleza teknolojia za faragha na usalama, hasa katika kuimarisha utenganishaji wa programu, kinga dhidi ya uvamizi, na kuboresha muundo wa ruhusa. Ulioanzishwa mwaka 2014 kwa jina **CopperheadOS**, tangu hapo umekuwa mlinzi imara wa faragha na usalama wako wa kidijitali.
+> **Vifaa vinavyotumika.** GrapheneOS husakinishwa kwenye simu za Pixel za Google zinazotumika pekee. Motorola ilitangaza ushirikiano na GrapheneOS Foundation katika MWC 2026 ([Android Authority](https://www.androidauthority.com/grapheneos-motorola-partnership-announced-3645710)), lakini bado hakuna simu iliyotajwa. Angalia [ukurasa rasmi wa usakinishaji](https://grapheneos.org/install/web) ili kuona orodha ya sasa kabla ya kununua kifaa.
 
-Lengo kuu la GrapheneOS ni kuimarisha mipaka ya usalama, kama vile kisanduku cha programu, bila kuathiri vibaya uzoefu wa mtumiaji. 
+## Unachopata
 
-GrapheneOS inaweza kuanzisha vigeuzi mbalimbali vya vipengele mahususi, kama vile ruhusa za mtandao, ruhusa za vihisi, au vizuizi kifaa kinapofungwa (vinavyohusu vipengele kama vifaa vya pembeni vya USB, ufikiaji wa kamera, na vigae vya haraka). Aidha, vipengele changamani zaidi vya faragha na usalama vinavyomkabili mtumiaji hutengenezwa kwa uangalifu ili kudumisha uzoefu rafiki kwa mtumiaji, kila kimoja kikiwa na maboresho yake ya kiolesura cha mtumiaji.
+- **Mazingira ya kutenganisha programu yaliyoimarishwa.** Programu hutenganishwa kwa ukali zaidi kuliko kwenye Android ya kawaida, jambo linalopunguza kile ambacho programu iliyohujumiwa inaweza kufikia.
+- **Hatua za kupunguza athari za unyonyaji wa udhaifu.** Uimarishaji wa usalama wa kumbukumbu na ulinzi unaotegemea mkusanyaji wa programu hupunguza aina za kawaida za udhaifu.
+- **Uanzishaji uliothibitishwa.** Funguo zinazoungwa mkono na maunzi huwezesha simu kukagua kuwa mfumo wa uendeshaji haujachezewa.
+- **Ruhusa za kina.** Unadhibiti kile ambacho kila programu inaweza kufikia, ikiwemo ruhusa za Mtandao na Vihisi kwa kila programu, na dashibodi [dashboard] ya faragha huonyesha programu zilizotumia ruhusa hizo.
+- **Ulinzi wa mlango wa USB.** Mlango wa USB huwa na vizuizi simu inapokuwa imefungwa, jambo linalozuia njia ya kawaida ya mashambulizi ya uchunguzi wa kitaalamu na yale yanayotumia nyaya.
+- **Usimbaji fiche [encryption] kwa chaguomsingi.** Hifadhi ya kifaa husimbwa kwa fiche kuanzia mwanzo.
+- **Masasisho ya haraka ya usalama.** Viraka hutolewa mara kwa mara, kwa hiyo unapata ulinzi wa hivi karibuni.
+- **Kivinjari kilichoimarishwa na programu chache zilizosakinishwa mapema.** Kivinjari chaguomsingi, Vanadium, kimeundwa kwa ajili ya usalama na kuzuia ufuatiliaji, na mfumo huja na programu chache ili kupunguza maeneo yanayoweza kushambuliwa.
 
-## **Vipengele vya GrapheneOS**
+## Sakinisha GrapheneOS
 
-**Uimarishaji wa Usalama** GrapheneOS inajumuisha maboresho makubwa ya usalama, kama vile lugha za programu salama kwa kumbukumbu na vipengele vya usalama vinavyotegemea mkusanyaji wa msimbo ili kupunguza udhaifu wa kawaida.
+Tumia miongozo rasmi ya usakinishaji pekee. Kuna njia mbili zinazotumika:
 
-**Utenganishaji** Hii huimarisha utenganishaji wa programu ili kutenga programu moja na nyingine, na kupunguza njia zinazoweza kutumiwa kushambulia.
+| Njia | Inafaa zaidi kwa | Mwongozo |
+| --- | --- | --- |
+| Kisakinishi cha WebUSB | Watu wengi; hutumika kupitia kivinjari kinachotumika | [Mwongozo wa usakinishaji kupitia wavuti](https://grapheneos.org/install/web) |
+| Mstari wa amri | Watumiaji wa kiufundi wanaotaka udhibiti kamili | [Mwongozo wa usakinishaji wa CLI](https://grapheneos.org/install/cli) |
 
-**Uanzishaji Uliothibitishwa** GrapheneOS hutumia funguo zinazotegemea vifaa na mchakato wa uanzishaji unaoweza kuthibitishwa ili kuhakikisha uadilifu wa mfumo wa uendeshaji.
+Njia zote zinahitaji Pixel inayotumika, kebo ya USB (A au C) na nafasi ya kutosha kwenye kompyuta. Orodha ya mifumo ya uendeshaji na vivinjari vinavyotumika hubadilika kila toleo linapotolewa, kwa hiyo soma mahitaji ya awali kwenye ukurasa rasmi ([wavuti](https://grapheneos.org/install/web#prerequisites), [CLI](https://grapheneos.org/install/cli#prerequisites)) badala ya kutegemea nakala iliyo hapa. Njia ya mstari wa amri haipendekezwi isipokuwa uwe na ujuzi wa kuitumia.
 
-**Ruhusa Zilizoboreshwa** Hii hutoa udhibiti ulioboreshwa wa ruhusa za programu, ukiwaruhusu watumiaji kurekebisha kwa usahihi na kusimamia data ambazo programu zinaweza kufikia.
+## Mazoea mazuri
 
-**Dashibodi ya Faragha** Watumiaji wanaweza kufuatilia na kudhibiti tabia ya programu kupitia dashibodi ya faragha, ikitoa uwazi kuhusu matumizi ya data.
+**Kifaa**
 
-**Masasisho ya Usalama Yaliyojengewa Ndani** GrapheneOS hutoa masasisho ya usalama kwa wakati, yakihakikisha watumiaji wanapata ulinzi wa hivi karibuni dhidi ya udhaifu.
+- Sasisha mfumo wa uendeshaji kila mara, na uweke PIN au nenosiri thabiti na la kipekee.
+- Tumia skrini salama ya kufunga simu badala ya kuiacha wazi.
+- Hifadhi nakala rudufu mara kwa mara iwapo simu itapotea au kuharibika.
+- Usipate ufikiaji wa root kwenye simu wala kufungua bootloader zaidi ya kile kinachohitajika na kisakinishi; kufanya hivyo hudhoofisha ulinzi uliotajwa hapo juu.
 
-**Usimbaji Fiche Imara** Hii hutumia usimbaji fiche wa diski nzima kwa chaguo-msingi, ikilinda data iliyohifadhiwa kwenye kifaa.
+**Programu na akaunti**
 
-**Usalama Ulioboreshwa wa Kivinjari** Kivinjari chaguo-msingi kimesanidiwa kwa usalama ulioimarishwa, ikijumuisha ulinzi dhidi ya ufuatiliaji.
+- Ipe kila programu ruhusa inazohitaji tu, na uzikague mara kwa mara.
+- Sakinisha programu kutoka kwenye vyanzo unavyoweza kuthibitisha, na uondoe zile ambazo hutumii tena au huziamini.
+- Washa uthibitishaji wa vipengele viwili kwenye akaunti zako za mtandaoni; [ufunguo wa usalama wa maunzi](/privacy-tools/2fa-hardware-devices) ndiyo chaguo salama zaidi.
+- Kagua mipangilio chaguomsingi na uibadilishe ili ilingane na mapendeleo yako ya faragha.
 
-**Programu Chache Zilizosakinishwa Awali** GrapheneOS huja na programu chache zilizosakinishwa awali, na hivyo kupunguza hatari zinazoweza kutokea kwa usalama na faragha.
+**Mtandao na eneo**
 
-**Ulinzi wa Mlango Hasimu wa USB** Hii hutoa ulinzi dhidi ya ufikiaji usioidhinishwa wa kifaa kupitia milango ya USB kifaa kinapofungwa.
+- Kuwa mwangalifu unapotumia Wi-Fi ya umma, na utumie VPN inapohitajika.
+- Punguza ruhusa ya kufikia eneo kwa kila programu.
+- Chukulia viungo na viambatisho usivyotarajia kuwa huenda ni vya ulaghai wa kuhadaa.
 
-**King a Dhidi ya Programu Hasidi** GrapheneOS inajumuisha vipengele vya kutambua na kuzuia programu hasidi zinazojulikana.
+**Jumuiya**
 
-**Inayolenga Faragha** Mfumo wa uendeshaji umeundwa kwa kusisitiza sana faragha ya mtumiaji, ukipunguza ukusanyaji na ufichuzi wa data.
-
-**Chanzo Huria** Huu ni mradi wa chanzo huria, unaoruhusu uwazi na michango ya jamii kuboresha usalama.
-
-**Sera za Usalama Zinazoweza Kurekebishwa** Watumiaji wana uwezo wa kurekebisha sera mbalimbali za usalama kulingana na mapendeleo yao.
-
-**Uoanifu** GrapheneOS hujitahidi kudumisha uoanifu na programu za Android, ili watumiaji waendelee kutumia programu wanazopenda huku wakinufaika na vipengele vilivyoimarishwa vya usalama na faragha.
-
-## **Kusakinisha GrapheneOS**
-
-Kama ilivyoelezwa katika sehemu ya mbinu bora, inashauriwa kutumia mwongozo rasmi unaopendekezwa wa usakinishaji. Kuna mbinu mbili za kusakinisha GrapheneOS: kutumia kisakinishi kinachotegemea [WebUSB](https://grapheneos.org/install/web) au kutumia [mwongozo wa usakinishaji kwa mstari wa amri](https://grapheneos.org/install/cli)
-
-**Usakinishaji Unaotegemea Web USB** Ili kusakinisha GrapheneOS kwa kutumia mbinu ya kisakinishi cha wavuti, kwa kawaida utahitaji vifaa na rasilimali zifuatazo:
-
-- 2GB ya kumbukumbu inayopatikana na 32GB ya nafasi ya hifadhi inayopatikana.
-- Kebo ya USB (A au C)
-- Tumia mfumo wa uendeshaji wa mwenyeji unaotumika na kivinjari chenye uwezo unaofanya kazi wa WebUSB. Angalia [mahitaji rasmi ya awali ya sasa ya WebUSB](https://grapheneos.org/install/web#prerequisites) kwa matoleo yanayotumika na vikwazo vya upakiaji wa kivinjari; mifumo ya zamani iliyofikia mwisho wa muda wake wa matumizi haiungwi mkono rasmi.
-- Kisakinishi cha wavuti kinaweza pia kuendeshwa kutoka kwenye kifaa kinachotumika cha Android, ChromeOS au GrapheneOS. Fuata maelezo mahususi ya kivinjari katika mwongozo rasmi badala ya kudhani kuwa kila kifurushi cha Chromium kinatumia WebUSB.
-
-Tazama mwongozo wa usakinishaji kupitia kiungo kilicho hapa chini na ufuate mchakato wa usakinishaji
-
-[GrapheneOS Mwongozo wa Kisakinishi cha Wavuti](https://grapheneos.org/install/web#prerequisites)
-
-**Usakinishaji kwa Mstari wa Amri** Usakinishaji kwa mstari wa amri haupendekezwi kwa watumiaji wasio na mwelekeo wa kiufundi, na vifaa pamoja na rasilimali zifuatazo zinahitajika kwa usakinishaji kwa mstari wa amri;
-
-- Unapaswa kuwa na angalau 2GB ya kumbukumbu huru na 32GB ya nafasi huru ya hifadhi
-- Kebo ya USB (A au C)
-- Tumia mfumo wa uendeshaji unaopangisha unaotumika na [mahitaji ya awali ya sasa ya mstari wa amri](https://grapheneos.org/install/cli#prerequisites), na fuata mwongozo huo kwa vifaa vinavyohitajika.
-- Wapangishaji wa Android, ChromeOS na GrapheneOS wanapaswa kutumia kisakinishi cha wavuti; hawajaorodheshwa kama wapangishaji wanaotumika kwa usakinishaji wa mstari wa amri.
-
-Tazama mwongozo wa usakinishaji kupitia kiungo kilicho hapa chini na ufuate mchakato wa usakinishaji 
-
-[Usakinishaji kwa Mstari wa Amri](https://grapheneos.org/install/cli#prerequisites)
-
-## **Mbinu Bora**
-
-**Dumisha Mfumo wa Uendeshaji Ukiwa wa Sasa** Sasisha GrapheneOS mara kwa mara ili kuhakikisha una viraka na maboresho ya hivi karibuni ya usalama.
-
-**Tumia Nywila Imara** Weka nywila imara na za kipekee kwa usimbaji fiche wa kifaa na kuingia kwenye programu ili kuzuia ufikiaji usioidhinishwa.
-
-**Ruhusa za Programu** Kagua na simamia ruhusa za programu kwa uangalifu, ukitoa tu ruhusa zinazohitajika ili kila programu ifanye kazi.
-
-**Nakala Rudufu za Mara kwa Mara** Tengeneza nakala rudufu za data yako mara kwa mara iwapo kifaa kitapotea au data itaharibika.
-
-**Simba Hifadhi Kwa Fiche** Ikiwa haijawezeshwa kwa chaguo-msingi, simba hifadhi ya kifaa chako kwa fiche ili kulinda data yako kifaa kinapopotea au kuibiwa.
-
-**Skrini Salama ya Kufunga** Tumia skrini salama ya kufunga, kama vile PIN, nywila, au uthibitishaji wa kibayometriki, ili kuzuia ufikiaji usioidhinishwa.
-
-**Funga Upya Bootloader Baada ya Usakinishaji** Mchakato rasmi wa usakinishaji unahitaji [kufungua bootloader kwa muda](https://grapheneos.org/install/web#unlocking-the-bootloader) ili kusakinisha GrapheneOS, kisha [kuifunga tena kabla ya matumizi](https://grapheneos.org/install/web#locking-the-bootloader) ili kuwezesha boot iliyothibitishwa kikamilifu. Kufungua na kufunga tena kila kimoja hufuta data yote ya mtumiaji, kwa hivyo hifadhi nakala kwanza na ufuate hatua rasmi kwa mpangilio. Usifanye root mfumo wa uendeshaji uliosakinishwa.
-
-**Thibitisha Vyanzo vya Programu** Thibitisha uhalisi wa programu na vyanzo vyake ili kuepuka kusakinisha programu hasidi.
-
-**Sakinisha Kivinjari Kinacholenga Faragha** Fikiria kutumia kivinjari kinacholenga faragha kama kivinjari cha Brave, Firefox au Bromite kwa kuvinjari kwa usalama.
-
-**Kagua Programu Mara kwa Mara** Kagua na uondoe mara kwa mara programu ambazo huzitumii tena au huziamini ili kupunguza eneo la kushambulia.
-
-**Wezesha Uthibitishaji wa Vipengele Viwili (2FA)** Wezesha 2FA kwa akaunti zako za mtandaoni ili kuongeza safu ya ziada ya usalama.
-
-**Epuka Wi-Fi za Umma** Kuwa mwangalifu unapounganisha kwenye mitandao ya Wi-Fi ya umma, kwa kuwa inaweza kuwa salama kwa kiwango cha chini. Tumia VPN inapohitajika.
-
-**Kuwa Mwangalifu na Data ya Eneo** Weka kikomo cha ufuatiliaji wa eneo kwa programu na fikiria kutumia kifaa cha kughushi eneo ikiwa unathamini faragha.
-
-**Epuka Viungo na Viambatisho Visivyojulikana** Tahadhari na viungo visivyoombwa pamoja na viambatisho vya barua pepe, kwa kuwa vinaweza kuwa majaribio ya hadaa au programu hasidi.
-
-**Kagua Mipangilio Chaguo-msingi** Kagua na urekebishe kwa uangalifu mipangilio chaguo-msingi ili ilingane na mapendeleo yako ya faragha.
-
-**Msaada wa Jamii** Shiriki na jamii pamoja na majukwaa ya GrapheneOS kwa vidokezo, masasisho, na ushauri wa usalama. Unaweza kuwasiliana na timu na kuendelea kupata masasisho kwa kubofya [hapa](https://grapheneos.org/contact) ili kuchunguza mawasiliano zaidi.
-
-**Tumia Mbinu Rasmi ya Usakinishaji** GrapheneOS hutoa mbinu mbili za usakinishaji zinazoungwa mkono rasmi. Watumiaji wanaweza kuchagua kisakinishi kinachotegemea WebUSB, kinachopendekezwa kwa watu wengi, au wanaweza kufuata mwongozo wa usakinishaji kwa mstari wa amri, ulioundwa kwa watumiaji wenye mwelekeo zaidi wa kiufundi.
-
-## **Hitimisho**
-
-Kwa msingi, GrapheneOS inahusu kutoa mfumo mbadala wa uendeshaji wa simu unaotanguliza faragha na usalama wa watumiaji wake, ukiwapa udhibiti mkubwa zaidi wa maisha yao ya kidijitali huku ukitoa uoanifu na programu wanazozitegemea. Huu ni mradi unaolenga kuweka kiwango cha juu cha usalama na faragha ya vifaa vya simu katika enzi ambayo masuala haya ni muhimu sana.
+- Timu ya GrapheneOS na jukwaa lake ndiyo mahali bora pa kupata masasisho na ushauri wa usalama: [wasiliana na timu](https://grapheneos.org/contact).
 
 ## Kurasa zinazohusiana
 
-- [Wajumbe Salama](Secure_Messengers.md) — mawasiliano ya faragha kwenye kifaa kilichoimarishwa
-- [Usimbaji Fiche wa PGP](PGP_Encryption.md) — barua na ubadilishanaji wa faili uliosimbwa kwa fiche
-- [VPN na DVPN](VPN_and_DVPN.md) — faragha ya safu ya mtandao kwenye simu
-- [Vivinjari vya Wavuti](Web_Browsers.md) — kuchagua na kuimarisha kivinjari cha simu
+- [Programu za Ujumbe Salama](/privacy-tools/secure-messengers): Mawasiliano ya faragha kwenye kifaa kilichoimarishwa
+- [Usimbaji fiche wa PGP](/privacy-tools/pgp-encryption): Barua pepe zilizosimbwa kwa fiche na kubadilishana faili
+- [VPN na DVPN](/privacy-tools/vpn-and-dvpn): Faragha ya simu katika tabaka la mtandao
+- [Vivinjari vya Wavuti](/privacy-tools/web-browsers): Kuchagua na kuimarisha kivinjari cha simu

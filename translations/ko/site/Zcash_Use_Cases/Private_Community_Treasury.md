@@ -1,129 +1,76 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="기자 아이콘"/> Zcash를 사용하여 비공개 커뮤니티 펀드 운영
+# Zcash로 비공개 공동 기금 운영하기
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  중급 - 7분
-</span>
+<span>중급 - 7분</span>
 
-## TL;DR
+잔액이나 지출 내역, 팀 구성원을 공개하지 않고 공동 자금을 보관하고 지출하세요. 이 가이드는 함께 자금을 관리하는 DAO, 개발 지원금 프로그램, 오픈 소스 팀 및 기타 단체를 위한 것입니다.
 
-- 공유 자금을 보호된 주소로 보관하세요.
-- 잔액과 거래 내역의 가시성을 제한하세요.
-- 운영 역할을 공개 신원에서 분리하세요.
-- 내부 책임감을 위해 메모를 사용하세요.
+## 공개 공동 기금이 위험한 이유
 
-<br/>
+투명한 블록체인에서는 누구나 공동 기금의 잔액과 모든 결제 내역, 그리고 흔히 그 배후에 있는 사람들까지 확인할 수 있습니다. 이로 인해 자금이 표적이 되고, 내부에서 결정해야 할 사안에 압박이 가해지며, 지켜보는 누구에게든 전략이 노출됩니다.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="사용자 아이콘"/> 이 문서는 누구에게 적합한가요?
+거래정보 보호 공동 기금은 잔액과 결제 내역, 거래 상대방을 비공개로 유지하면서도, 구성원들이 공유하기로 선택한 기록을 통해 단체의 책임성을 확인할 수 있게 합니다.
 
-- DAO 및 커뮤니티
-- 보조금 프로그램
-- 오픈소스 팀
-- 암호화폐 집단
+## 필요한 것
 
-<br/>
+- 거래정보 보호 Zcash을 지원하는 지갑. 가능하면 한 사람이 자금을 독점적으로 통제하지 않도록 임계값 서명이나 멀티시그 서명을 지원하는 지갑을 사용하세요. [지갑 디렉터리](/wallets)를 확인하세요.
+- 누가 결제를 요청하고, 승인하고, 보낼 수 있는지에 대한 명확한 내부 규칙
+- 단체가 보관하는 스프레드시트처럼 공동 기금 기록을 보관할 공유 공간
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="경고 아이콘"/> 문제점
+## 설정 방법
 
-공개 블록체인 상의 커뮤니티 자금은 다음을 노출시킬 수 있습니다:
-- 전체 펀드 잔액
-- 지출 내역
-- 기여자 신원
+### 1단계: 자금 통제 담당자 결정하기
 
-이로 인해 다음과 같은 위험이 발생할 수 있습니다:
-- 자금에 대한 공격
-- 투명성 압력으로 인한 내부 갈등
-- 전략적 프라이버시의 손실
+유일한 키를 한 사람이 보유하면 키 분실이나 압박에 취약한 단일 실패 지점이 됩니다. 공동 자금에는 여러 사람이 결제를 승인할 수 있는 지갑을 우선적으로 사용하세요. 예를 들어 FROST 멀티시그를 지원하는 지갑이 있습니다. 단독 재무 담당자로 시작한다면 그 사실을 기록하고 공동 통제로 전환할 계획을 세우세요.
 
-<br/>
+### 2단계: 공동 기금 주소 만들기
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="도구 상자 아이콘"/> Zcash의 장점
+전용 지갑을 만들고 거래정보 보호 수신자가 포함된 통합 주소를 생성하세요. 복구 문구는 오프라인에 보관하고, 신뢰할 수 있는 구성원 중 최소 2명이 보관 위치를 알도록 하세요.
 
-Zcash는 커뮤니티가 다음과 같이 할 수 있도록 합니다:
-- 자금을 비공개로 보관
-- 세부 정보를 노출하지 않고 거래를 실행
-- 공개 없이 내부 책임감 유지
+### 3단계: 역할 정의하기
 
-<br/>
+책임을 분리하세요.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="도구 상자 아이콘"/> 필요한 사항
+- **재무 담당자:** 자금을 관리하고 승인된 결제를 보냅니다.
+- **기여자:** 지출을 요청합니다.
+- **검토자:** 단체 내부에서 요청을 승인합니다.
 
-- Zcash 지갑 (역할 분리를 위해 여러 지갑 사용 가능)
-- 자금 관리를 위한 명확한 내부 프로세스
-- 선택사항: 추적을 위한 공유 문서
+이 역할은 공개 신원이 아닌 가명이나 내부 이름과 연결하세요.
 
-<br/>
+### 4단계: 비공개로 자금 받기
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="단계 아이콘"/> 단계별 가이드
+거래정보 보호 주소를 공개하고 기여자에게 거래정보 보호 지갑에서 보내 달라고 요청하세요. 투명 주소에서 보내는 기여자는 결제의 자기 쪽 정보를 노출하게 됩니다.
 
-### 단계 1: 보호된 펀드 주소 생성
+### 5단계: 모든 자금 이동을 내부적으로 기록하기
 
-- **z-주소**를 만들어 펀드에 사용
-- 이 주소가 기본 보유 계좌가 됩니다.
+메모와 오프체인 기록을 함께 사용하세요. “개발 지원금 #12 - 개발자 결제”와 같은 메모를 사용하면 각 결제를 결정 사항과 연결할 수 있습니다. 매달 지갑 내역과 기록을 대조하세요.
 
-### 단계 2: 역할 정의
+### 6단계: 비공개로 결제하기
 
-책임을 분리하세요:
-- 재무 담당자 (자금 조절)
-- 기여자 (지출 요청)
-- 검토자 (내부 승인)
+결제가 승인되면 거래정보 보호 잔액에서 수취인의 거래정보 보호 주소로 보내세요. 공개 채널에서 금액이나 수취인을 알리지 마세요.
 
-공개 신원과 연결되지 않도록 주의하세요.
+### 7단계: 공동 기금을 노출하지 않고 구성원에게 보고하기
 
-### 단계 3: 비공개 자금 수령
+수입과 지출을 정기적으로 요약해 공유하세요. 구성원이나 감사인이 수치를 확인해야 한다면, 자금을 쓸 수는 없지만 활동 내역을 보여 주는 [viewing key](/zcash-tech/viewing-keys)를 제공하세요.
 
-- 보호된 주소를 통해 기여를 받으세요
-- 기여자에게 보호된 지갑에서 보내도록 권장하세요
+## 피해야 할 흔한 실수
 
-### 단계 4: 내부 거래 추적
+- **공동 기금에 투명 주소 사용하기.** 잔액과 내역이 공개됩니다.
+- **팀원의 이름 옆에 잔액이나 주소 공개하기.** 공동 기금이 개인과 연결됩니다.
+- **한 사람에게 유일한 키 맡기기.** 분실이나 압박, 분쟁으로 자금이 동결될 수 있습니다.
+- **내부 기록 생략하기.** 비공개라고 해서 기록을 남기지 않아도 되는 것은 아닙니다.
 
-사용:
-- 지갑 메모
-- 오프체인 로그 (예: 공유 문서)
+## 관련 문서
 
-메모 예시:
- - 보조금 #12 - 개발자 지급
+- [누가 Zcash payment](/start-here/who-can-see-your-zcash-payment)을 볼 수 있나요?
+- [신원 연결 없이 송금하기](/zcash-use-cases/send-money-without-linking-identity)
+- [거래정보 보호 ZEC 기록 보관하기](/zcash-use-cases/keeping-records-with-shielded-zec)
 
-### 단계 5: 비공개 결제 실행
+## 진행 상황
 
-- 보호된 거래를 통해 자금을 이동 (z → z)
-- 수령자의 신원을 공개하지 않도록 주의하세요
+**8단계 중 5단계**
 
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="취소 아이콘"/> 피해야 할 일반적인 실수
-
-- 펀드에 투명 주소 사용
-- 지갑 잔액을 공개
-- 내부 거래 추적 생략
-- 펀드 주소를 식별 가능한 개인과 연결
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="완료 아이콘"/> 결과
-
-커뮤니티는 다음과 같이 할 수 있습니다:
-- 자금을 안전하게 관리
-- 기여자와 수령자를 보호
-- 재무 전략을 노출하지 않고 운영
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="연결 아이콘"/> 관련 문서
-
-- [누가 당신의 Zcash 결제를 볼 수 있나요](/start-here/who-can-see-your-zcash-payment)
-- [신분을 연결하지 않고 돈 보내기](/zcash-use-cases/send-money-without-linking-identity)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="진행 아이콘"/> 진행 상황
-
-**6단계 중 5단계**
-
-공유 자금을 비공개로 관리하는 방법을 이해하셨습니다.
-
- <br/>
+공동 자금을 비공개로 관리하는 방법을 알아보았습니다.
 
 ## 다음 단계
 
-- [기자 프라이버시 설정](/zcash-use-cases/journalist-privacy-setup)
+- [미국 비영리단체로 비공개 기부금 받기](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)

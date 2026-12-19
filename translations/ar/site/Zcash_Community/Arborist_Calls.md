@@ -4,57 +4,41 @@
 
 # Arborist Calls
 
-تُعدّ Zcash Arborist Calls اجتماعات دورية لتطوير البروتوكول تركز على التخطيط لترقيات الشبكة، وأعمال تنفيذ عقد الإجماع، واعتماديات المحافظ والبنية التحتية، وأبحاث البروتوكول.
+Arborist Calls هي اجتماعات دورية لتطوير البروتوكول تستضيفها Zcash Foundation. وتركّز على التخطيط لترقية الشبكة، والعمل على تنفيذ العقد للإجماع، والاعتماديات المتعلقة بالمحافظ والبنية التحتية، وأبحاث البروتوكول. ويمكن لأي شخص متابعة النقاش، كما يُسجَّل كل اجتماع.
 
-تتم صيانة الصفحة الرسمية لـ Arborist Calls بواسطة Zcash Foundation:
+<LinkButton href="/arborist-calls" label="البحث في أرشيف الاجتماعات" emphasis="strong" />
 
-**[https://zfnd.org/arborist-calls/](https://zfnd.org/arborist-calls/)**
+<OrgLinks items='[{"label":"صفحة المؤسسة","href":"https://zfnd.org/arborist-calls/"},{"label":"Meeting ملاحظات","href":"https://github.com/ZcashCommunityGrants/arboretum-notes"},{"label":"YouTube قائمة تشغيل","href":"https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"},{"label":"Zcash البحث والتطوير Discord","href":"https://discord.gg/xpzPR53xtU"},{"label":"Community المنتدى","href":"https://forum.zcashcommunity.com/"}]' />
 
+## ما الذي تتناوله الاجتماعات
 
-<p>
-  <a
-    href="/arborist-calls"
-    className="inline-flex items-center rounded-lg bg-yellow-400 px-4 py-2 font-semibold text-black hover:bg-yellow-300"
-  >
-    ابحث في أرشيف المكالمات
-  </a>
-</p>
+- التخطيط لترقية الشبكة والجوانب اللوجستية لنشرها
+- مسائل تنفيذ العقد للإجماع
+- الاعتماديات المتعلقة بالمحافظ ومجموعات تطوير البرمجيات والبنية التحتية للمحافظ الخفيفة
+- أبحاث البروتوكول والمقترحات المفتوحة
 
-## كيفية الانضمام
+## التسجيلات
 
-تتناوب المكالمات بين فترتين زمنيتين متكررتين بحيث يتمكن المساهمون في مختلف المناطق من المشاركة. استخدم الصفحة الرسمية لـ Zcash Foundation للحصول على ملفات التقويم الحالية وروابط Zoom:
+<VideoCarousel list="PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G" label="تسجيلات قناة Zcash Foundation" compact="true" />
 
-- **15:00 UTC** الفترة الزمنية
+## كيفية المشاركة
 
+تتناوب الاجتماعات بين فترتين زمنيتين متكررتين، حتى يتمكن المساهمون في مناطق مختلفة من المشاركة. إحداهما هي **15:00 UTC**. وتُعد صفحة [Zcash Foundation الخاصة بـ Arborist Calls](https://zfnd.org/arborist-calls/) المرجع المعتمد لملفات التقويم والتسجيل وروابط الاجتماعات، إذ قد تتغير هذه الروابط.
 
-تُعد صفحة Foundation المصدر المعتمد لروابط التسجيل وملفات التقويم والوصول إلى الاجتماع لأن روابط الاجتماعات قد تتغير.
+## الملاحظات وجداول الأعمال
 
-## الملاحظات، وجداول الأعمال، والتسجيلات
+- [ملاحظات المشتل](https://github.com/ZcashCommunityGrants/arboretum-notes): جداول الأعمال والمحاضر الكاملة
+- [Arborist Calls الأرشيف](/arborist-calls): قائمة قابلة للبحث تضم كل اجتماع في هذا الويكي وملاحظاته
+- [Zcash قائمة تشغيل اجتماعات Arborist](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G): تسجيلات على YouTube
 
-- جداول الأعمال الكاملة والمحاضر: [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes)
-- أرشيف قابل للبحث في هذه الويكي: [أرشيف Arborist Calls](/arborist-calls)
-- تسجيلات حديثة: [قائمة تشغيل Zcash Arborist Calls](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G)
-- Zcash مناقشة البحث والتطوير: [Zcash البحث والتطوير Discord](https://discord.gg/xpzPR53xtU)
-- نقاش مطوّل: [Zcash منتدى المجتمع](https://forum.zcashcommunity.com/)
+## من ينبغي له المشاركة
 
-## من ينبغي أن يحضر
+- مهندسو البروتوكول والباحثون
+- مطورو البنية التحتية للعقد والمحافظ ومجموعات تطوير البرمجيات والمحافظ الخفيفة
+- الحاصلون على المنح الذين يتصل عملهم بالإجماع أو ترقيات الشبكة أو اعتماديات البروتوكول
+- أفراد المجتمع الراغبون في متابعة اتخاذ القرارات التقنية علنًا
 
-تُعد Arborist Calls مفيدة لـ:
+## شارك في النقاش
 
-- مهندسي البروتوكول والباحثين
-- مطوري العقد، والمحافظ، وSDK، والبنية التحتية لـ lightwallet
-- متلقي المنح الذين يمس عملهم الإجماع، أو ترقيات الشبكة، أو اعتماديات البروتوكول
-- أعضاء المجتمع الذين يريدون متابعة صنع القرار التقني بشكل علني
-
-## قائمة التشغيل
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=lFFtNRmUsdmSQ1qM&list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G"
-    title="Zcash Arborist Call Playlist"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+- [Zcash البحث والتطوير Discord](https://discord.gg/xpzPR53xtU)
+- [Zcash منتدى المجتمع](https://forum.zcashcommunity.com/) للنقاشات المطوّلة

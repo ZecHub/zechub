@@ -72,9 +72,9 @@ ___
 
 ___
 
-### Trocodor
+### Trocador
 
-<img src="/Trocodor.png" alt="Trocodor" width="200" height="100"/>
+<img src="/Trocodor.png" alt="Trocador" width="200" height="100"/>
 
 - Website: https://trocador.app/
 - Beschreibung: Handle Kryptowährungen anonym. Schnell. Sicher. Ohne Bürokratie. Prepaid-Debitkarten verfügbar.
@@ -90,12 +90,12 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Website: https://github.com/firoorg/FiroDEX-Desktop
-- Beschreibung: Vertrauenslose dezentrale Swaps mittels Atomic Swaps mit FiroDEX!.
+- Beschreibung: Desktop-App für Atomic Swaps. Wird nicht mehr gepflegt: Firo hat das Repository FiroDEX-Desktop archiviert, und die letzte Version ist 0.8.2-beta (Februar 2025).
 
 ___
 
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Website: https://ff.io
 - Beschreibung: Sofortiger, vollständig automatischer Kryptowährungs-Exchange mit Lightning Network.
@@ -141,3 +141,12 @@ ___
 
 - Website: https://leodex.io/
 - Beschreibung: Cross-Chain-Swaps ohne Konto und ohne KYC. Sende BTC, ETH und mehr aus jeder Wallet, Exchange oder Cold Storage an eine einmalige Einzahlungsadresse und erhalte ZEC — keine Wallet-Verbindung erforderlich.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Webseite: https://ghostswap.io/zcash-exchange/
+- Beschreibung: Tausche ZEC gegen 1,600+ Coins, darunter BTC, ETH, USDT und XMR. Für den Start eines Swaps sind weder ein Konto noch eine E-Mail-Adresse oder das Hochladen eines Ausweisdokuments erforderlich, und die Coins gehen direkt an deine eigene Wallet. Ein Tor-Onion-Mirror ist verfügbar.

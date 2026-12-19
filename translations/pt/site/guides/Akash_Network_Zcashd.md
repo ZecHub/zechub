@@ -24,7 +24,7 @@ Guia para implantar um nó integral zcashd Zcash (implementação Electric Coin 
 
 ## O que você está implantando
 
-Um nó integral zcashd que vai:
+Conforme escrito originalmente, este guia implantava um nó zcashd que iria (isso não funciona mais; veja o aviso no topo):
 
 -> Sincronizar toda a blockchain do Zcash (mais de 350GB para a mainnet, ~ 40GB para a testnet)
 
@@ -46,7 +46,7 @@ Um nó integral zcashd que vai:
 
 -> A carteira do zcashd foi substituída pela [Zallet](/using-zcash/zallet-quick-reference-guide)
 
--> Use o zcashd se você precisar de funcionalidade de carteira ou de APIs RPC específicas
+-> Para funcionalidades de carteira, use [Zallet](/using-zcash/zallet-quick-reference-guide) e, para RPC de nó, use [Zebra](/guides/akash-network-zebra). Não implante um novo nó zcashd
 
 
 ### **Importante: mapeamento de portas na Akash**

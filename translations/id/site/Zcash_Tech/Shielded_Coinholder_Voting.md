@@ -4,151 +4,189 @@
 
 # Pemungutan Suara Pemegang Koin Terlindungi
 
-> Pada Agustus 2026, Zcash mengadakan jajak pendapat pemegang koin di mana surat suara tetap terenkripsi dan hanya total akhir yang diungkapkan, menggunakan protokol voting terlindungi yang dibangun oleh Valar Group.
+> Pada Agustus 2026, Zcash mengadakan pemungutan suara pemegang koin. Surat suara tetap terenkripsi dan hanya hasil akhir yang diumumkan, menggunakan protokol pemungutan suara terlindungi yang dibuat oleh Valar Group.
 
-Apa yang akan Anda pelajari: bagaimana sebuah suara dapat dibobotkan berdasarkan seberapa banyak ZEC yang Anda miliki, tetap terjaga privasinya, dan tetap dihitung dengan benar, semuanya tanpa ada orang lain yang mengetahui bagaimana Anda memberikan suara atau seberapa banyak aset yang Anda miliki.
+Yang akan Anda pelajari: bagaimana suara dapat diberi bobot berdasarkan jumlah ZEC yang Anda miliki, tetap privat, dan tetap dihitung dengan benar, tanpa ada yang mengetahui pilihan suara Anda atau jumlah yang Anda miliki.
 
-Pemungutan suara pemegang koin terlindungi memungkinkan pemegang Zcash untuk memberikan suara pada pertanyaan ekosistem menggunakan ZEC terlindungi mereka. Tidak ada yang dapat mengetahui apa yang dipilih oleh setiap individu atau seberapa banyak ZEC yang mereka miliki, namun siapa pun dapat mengaudit bahwa totalnya sudah benar. Ini berjalan pada rantai pemungutan suara khusus yang dibangun oleh Valar Group, terpisah dari mainnet Zcash, sehingga dana asli Anda tidak pernah berpindah. Untuk bagaimana Zcash membuat keputusan secara lebih luas, lihat ringkasan [Zcash Pendanaan dan Tata Kelola](../zcash-community/zcash-governance). Halaman ini hanya membahas tentang protokol pemungutan suara kriptografis.
+Pemungutan suara pemegang koin terlindungi memungkinkan pemegang Zcash memberikan suara untuk pertanyaan ekosistem menggunakan ZEC terlindungi mereka. Tidak ada yang mengetahui pilihan suara setiap orang atau jumlah ZEC yang mereka miliki, tetapi siapa pun dapat mengaudit kebenaran hasil penghitungan. Pemungutan suara ini berjalan di blockchain khusus untuk pemungutan suara yang dibuat oleh Valar Group, terpisah dari mainnet Zcash, sehingga dana Anda yang sebenarnya tidak pernah berpindah. Untuk mengetahui bagaimana Zcash mengambil keputusan secara lebih luas, lihat ikhtisar [Zcash Pendanaan dan Tata Kelola](/zcash-community/zcash-governance). Halaman ini hanya membahas protokol pemungutan suara kriptografis.
 
-Baru di Zcash? Mulailah dengan [Apa itu ZEC dan Zcash](../start-here/what-is-zec-and-zcash), [Pool terlindungi](../using-zcash/shielded-pools), dan [zk-SNARKs](../zcash-tech/zk-snarks), lalu kembali ke sini.
+Baru mengenal Zcash? Mulailah dengan [Apa itu ZEC dan Zcash](/start-here/what-is-zec-and-zcash), [Pool Terlindungi](/using-zcash/shielded-pools), dan [zk-SNARKs](/zcash-tech/zk-snarks), lalu kembali ke sini.
 
 ![Shielded voting flow: a voter proves their Ironwood balance at a snapshot, casts an encrypted ballot split into shares, which are homomorphically tallied and then threshold-decrypted into totals only](/content-images/shielded-voting-flow.webp)
 
+## TL;DR
+
+<FaqGlance items='[{"label":"Apa itu","text":"Pemungutan suara privat dengan bobot berdasarkan kepemilikan, bagi pemegang ZEC terlindungi"},{"label":"Bobot","text":"Satu Ironwood ZEC pada blok snapshot setara dengan satu suara"},{"label":"Dibuat oleh","text":"Valar Group, di blockchain pemungutan suara terpisah"},{"label":"Pemungutan suara NU7","text":"Pemungutan suara tentang cakupan NU7, hasil diumumkan pada September 2026"}]' />
+
+## Hasil pemungutan suara NU7
+
+Pemungutan suara NU7 ditutup pada 14 September 2026. Menurut [CoinDesk](https://www.coindesk.com/tech/2026/09/16/zcash-holders-overwhelmingly-back-faster-transactions-and-bitcoin-style-halvings), sekitar 2,4 juta ZEC berpartisipasi, kira-kira dua pertiga dari 3,6 juta ZEC yang memenuhi syarat pada snapshot. Jumlah ini jauh melampaui kuorum 1.000.000 ZEC.
+
+| Pertanyaan | Hasil |
+|---|---|
+| Waktu blok | 99,9% mendukung pemangkasan waktu blok dari 75 menjadi 25 detik |
+| Halving | 98,9% memilih untuk mempertahankan halving bergaya Bitcoin, bukan kurva penerbitan yang lebih bertahap |
+| Penerbitan ulang biaya (Mekanisme Keberlanjutan Jaringan) | 96,6% memilih untuk menunda penerbitan ulang biaya yang terkumpul hingga Februari 2031 |
+| Waktu NU7 | Sekitar 99,3% memilih agar NU7 dirilis sesegera mungkin, dengan meniadakan fitur apa pun yang belum siap pada tenggat 30 September |
+| Sprout | Pemilih mendukung penonaktifan transaksi Sprout (persentase tidak dilaporkan) |
+
+[Decrypt](https://decrypt.co/378460/zcash-closes-on-1400-after-coinholders-vote-to-keep-bitcoin-style-halvings) melaporkan hasil yang sama dan mencatat bahwa panel penasihat lebih memilih agar penerbitan ulang biaya dimulai lebih awal. NU7 diaktifkan pada 6 November 2026 dengan target blok 25 detik dan pembagian biaya transaksi yang dialirkan ke cadangan mulai sekitar Februari 2031 ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)). Lihat [NU7](/start-here/network-upgrades) untuk informasi tentang peningkatan itu sendiri.
+
 ## Mengapa pemungutan suara privat itu sulit
 
-Pemegang koin yang baik menginginkan empat hal sekaligus, dan cara-cara nyata untuk mendapatkannya saling bertentangan satu sama lain.
+Pemungutan suara pemegang koin yang baik perlu memenuhi empat hal sekaligus, tetapi cara-cara yang tampak jelas untuk mewujudkannya saling bertentangan.
 
-1. Berdasarkan bobot stake, sehingga memegang lebih banyak ZEC memberikan bobot yang lebih besar.
-2. Privasi pilihan, sehingga tidak ada yang mengetahui bagaimana Anda memilih.
-3. Privasi saldo, sehingga tidak ada yang mengetahui berapa banyak ZEC yang Anda miliki.
-4. Perhitungan yang benar dan dapat diaudit yang dapat diperiksa oleh siapa saja.
+1. Bobot didasarkan pada kepemilikan, sehingga kepemilikan ZEC yang lebih besar memberikan bobot lebih besar.
+2. Privasi pilihan, sehingga tidak ada yang mengetahui pilihan suara Anda.
+3. Privasi saldo, sehingga tidak ada yang mengetahui jumlah ZEC yang Anda miliki.
+4. Penghitungan yang benar dan dapat diaudit siapa pun.
 
-Untuk melakukan pembobotan berdasarkan stake, Anda sepertinya membutuhkan saldo semua orang. Untuk menghitung surat suara, Anda sepertinya perlu membukanya. Melakukan salah satu dengan cara naif akan membocorkan informasi privat yang justru ingin dilindungi oleh [pool terlindungi](../using-zcash/shielded-pools), dan pemungutan suara koin sebelumnya memang membocorkan informasi saldo karena alasan ini. Pemungutan suara terlindungi menyelesaikan ketegangan tersebut dengan alat yang sama yang menggerakkan pembayaran terlindungi: [zero-knowledge proofs](../zcash-tech/zk-snarks), nullifier, dan enkripsi.
+Untuk memberi bobot berdasarkan kepemilikan, Anda tampaknya perlu mengetahui saldo semua orang. Untuk menghitung surat suara, Anda tampaknya perlu membukanya. Melakukan salah satunya dengan cara naif akan membocorkan informasi privat yang justru ingin dilindungi oleh [pool terlindungi](/using-zcash/shielded-pools), dan pemungutan suara koin sebelumnya membocorkan informasi saldo karena alasan ini. Pemungutan suara terlindungi mengatasi pertentangan ini dengan alat yang sama yang mendukung pembayaran terlindungi: [zero-knowledge proofs](/zcash-tech/zk-snarks), nullifier, dan enkripsi.
 
-## Intuisi: kotak suara yang menghitung dirinya sendiri
+## Intuisinya: kotak suara yang menghitung sendiri
 
-> Sebuah turnstile memungkinkan Anda menghitung apa yang melewati brankas bank tanpa perlu melihat ke dalamnya. Kotak suara terlindungi melangkah lebih jauh: ia menjumlahkan suara-suara yang tersegel tanpa pernah membukanya.
+> Turnstile memungkinkan Anda menghitung apa yang melewati brankas bank tanpa melihat ke dalamnya. Kotak suara terlindungi melangkah lebih jauh: kotak ini menjumlahkan suara yang tersegel tanpa pernah membukanya.
 
-Bayangkan sebuah kotak suara dengan tiga kekuatan yang tidak biasa. Kotak ini dapat menambahkan amplop tersegel ke dalam total berjalan tanpa membukanya. Sekelompok pejabat, di mana tidak ada satu pun yang memegang kuncinya secara tunggal, kemudian hanya mengungkapkan total akhir saja. Dan sebelum Anda memasukkan amplop, Anda secara diam-diam membuktikan bahwa Anda memiliki ZEC pada momen masa lalu yang tetap dan belum memberikan suara, tanpa menunjukkan koin mana yang milik Anda. Semua yang dijelaskan di bawah ini adalah cara kotak tersebut sebenarnya dibangun.
+Bayangkan sebuah kotak suara dengan tiga kemampuan yang tidak biasa. Kotak ini dapat menambahkan amplop tersegel ke total sementara tanpa membukanya. Sekelompok petugas, tanpa satu pun dari mereka memegang kuncinya seorang diri, kemudian hanya mengungkap total akhir. Sebelum memasukkan amplop, Anda membuktikan secara diam-diam bahwa Anda memiliki ZEC pada waktu tertentu di masa lalu dan belum memberikan suara, tanpa menunjukkan koin mana yang Anda miliki. Bagian berikut menjelaskan cara kotak tersebut dibuat.
 
 ## Kelayakan dan snapshot
 
-Satu putaran pemungutan suara menetapkan tinggi snapshot, sebuah blok mainnet Zcash tunggal, dan bobot Anda adalah saldo terlindungi yang dapat digunakan dalam pool [Ironwood](../zcash-tech/ironwood) pada blok tersebut. Aturannya sederhana: satu Ironwood ZEC pada snapshot sama dengan satu suara. Untuk jajak pendapat cakupan NU7, snapshot yang digunakan adalah blok mainnet 3.459.350, sekitar 24 Agustus 2026 pukul 19:00 UTC, dengan pemungutan suara terbuka hingga 14 September 2026 pukul 19:00 UTC. ZEC transparan ditangani secara terpisah oleh metode lama, bukan oleh protokol ini.
+Satu putaran pemungutan suara menetapkan ketinggian snapshot, yaitu satu blok mainnet Zcash, dan bobot Anda adalah saldo terlindungi yang dapat dibelanjakan di pool [Ironwood](/zcash-tech/ironwood) pada blok tersebut. Aturannya sederhana: satu Ironwood ZEC pada snapshot setara dengan satu suara. Untuk pemungutan suara tentang cakupan NU7, snapshot-nya adalah blok mainnet 3.459.350, sekitar 24 Agustus 2026 pukul 19.00 UTC, dengan periode pemungutan suara dibuka hingga 14 September 2026 pukul 19.00 UTC. Hanya dana terlindungi yang dapat dibelanjakan yang dihitung, jadi ZEC transparan tidak ikut serta.
 
-1. Dana Anda tidak pernah berpindah dan tidak pernah terkunci. Kelayakan ditetapkan pada saat snapshot, sehingga Anda dapat langsung membelanjakan atau memindahkan ZEC segera setelahnya tanpa memengaruhi suara Anda.
-2. Tidak ada langkah registrasi. Hanya diperlukan tinggi snapshot, yang menjaga proses tetap ringan dan menghindari pengungkapan siapa yang berniat untuk memberikan suara.
+1. Dana Anda tidak pernah berpindah dan tidak pernah dikunci. Kelayakan ditetapkan pada snapshot, jadi Anda dapat membelanjakan atau memindahkan ZEC segera setelahnya tanpa memengaruhi suara Anda.
+2. Tidak ada langkah pendaftaran. Ketinggian snapshot saja sudah cukup, sehingga prosesnya tetap sederhana dan tidak mengungkap siapa yang berniat memberikan suara.
 
-## Membuktikan saldo Anda tanpa mengungkapkannya
+## Membuktikan saldo tanpa mengungkapkannya
 
-Saat Anda memberikan suara, dompet Anda menghasilkan zero-knowledge proof bahwa pada saat snapshot Anda mengendalikan beberapa ZEC terlindungi yang belum terpakai. Hal ini menetapkan saldo dan ukurannya yang valid ke mesin penghitungan privat, tetapi tidak mengungkapkan catatan apa pun dan tidak menghasilkan transaksi apa pun pada mainnet Zcash.
+Saat Anda memberikan suara, dompet Anda menghasilkan zero-knowledge proof bahwa pada snapshot Anda mengendalikan sejumlah ZEC terlindungi yang belum dibelanjakan. Proof ini membuktikan saldo yang valid dan jumlahnya kepada sistem penghitungan privat, tetapi tidak mengungkap note apa pun dan tidak menghasilkan transaksi di mainnet Zcash.
 
-Proof tersebut mencetak kredit pemungutan suara pada rantai pemungutan suara yang setara dengan saldo snapshot Anda, yang dimiliki oleh voting key baru yang dihasilkan dompet Anda khusus untuk putaran ini. Karena key tersebut baru dan tidak terhubung dengan alamat Zcash Anda, tidak ada apa pun di rantai pemungutan suara yang dapat dilacak kembali ke catatan asli Anda. Identitas on-chain Anda dan surat suara Anda tidak dapat dihubungkan secara konstruksi.
+Proof tersebut mencetak kredit pemungutan suara di blockchain pemungutan suara yang nilainya setara dengan saldo Anda pada snapshot. Kredit ini dimiliki oleh kunci pemungutan suara baru yang dibuat dompet Anda khusus untuk putaran ini. Karena kuncinya baru dan tidak terhubung dengan alamat Zcash Anda, tidak ada apa pun di blockchain pemungutan suara yang dapat dilacak kembali ke note Anda yang sebenarnya. Identitas Anda di blockchain dan surat suara Anda tidak dapat ditautkan, berkat rancangan sistem ini.
 
-## Mencegah pemungutan suara ganda, secara privat
+## Mencegah pemungutan suara ganda secara privat
 
-Untuk mencegah siapa pun memberikan suara dua kali dengan koin yang sama, sistem harus memastikan bahwa note di balik saldo Anda belum digunakan pada saat snapshot. Di mainnet, hal ini dilakukan dengan mengungkap nullifier dari sebuah note, yaitu penanda pengeluaran uniknya, yang diperiksa oleh full node untuk mendeteksi penggunaan ulang. Namun, mengungkap nullifier Anda di sini akan menghubungkan surat suara Anda secara langsung kembali ke note Anda.
+Untuk mencegah siapa pun memberikan suara dua kali menggunakan koin yang sama, sistem harus memastikan bahwa note di balik saldo Anda belum dibelanjakan pada snapshot. Di mainnet, hal ini dilakukan dengan mengungkap nullifier sebuah note, yaitu penanda unik bahwa note telah dibelanjakan, yang kemudian diperiksa oleh full node untuk mendeteksi penggunaan ulang. Namun, mengungkap nullifier Anda di sini akan langsung menghubungkan surat suara Anda dengan note Anda.
 
 ![Private double-vote prevention: instead of revealing a nullifier, the wallet uses Private Information Retrieval to fetch proof material while hiding which nullifier it asked about, then proves the note was unspent](/content-images/shielded-voting-pir.webp)
 
-Jadi, protokol tersebut membuktikan sebaliknya secara privat. Protokol ini menyusun daftar setiap nullifier yang telah digunakan hingga saat snapshot, dan dompet Anda membuktikan dalam zero-knowledge bahwa nullifier dari note Anda tidak ada dalam daftar tersebut, yang menunjukkan bahwa note tersebut belum dibelanjakan tanpa mengungkapkan note mana yang dimaksud.
+Jadi, protokol ini membuktikan hal sebaliknya secara privat. Protokol membuat daftar setiap nullifier yang telah digunakan hingga snapshot, lalu dompet Anda membuktikan dengan zero-knowledge bahwa nullifier note Anda tidak ada di dalam daftar tersebut. Dengan demikian, protokol menunjukkan bahwa note itu belum dibelanjakan tanpa mengungkap note yang mana.
 
-Satu masalah masih tersisa. Mengambil potongan daftar yang diperlukan dari sebuah server akan mengungkap nullifier Anda kepada server tersebut, dan daftar lengkapnya sangat besar, sekitar 2 GB untuk data era Orchard dan jauh lebih besar seiring pertumbuhan Zcash. [Private Information Retrieval](../zcash-tech/private-information-retrieval) (PIR) menyelesaikan keduanya: dompet Anda mengambil tepat data yang dibutuhkannya sambil menyembunyikan secara kriptografis data mana yang diminta. Hasilnya diperiksa terhadap ringkasan daftar nullifier yang telah dipublikasikan, sehingga server yang tidak jujur tidak dapat memalsukan hasil palsu.
+Namun, masih ada satu masalah. Jika Anda mengambil bagian daftar yang diperlukan dari server, nullifier Anda akan terungkap kepada server, sementara seluruh daftarnya berukuran besar. [Private Information Retrieval](/zcash-tech/private-information-retrieval) (PIR) mengatasi keduanya: dompet Anda mengambil data yang dibutuhkan sambil menyembunyikan secara kriptografis data mana yang diminta. Hasilnya diperiksa terhadap ringkasan daftar nullifier yang dipublikasikan, sehingga server yang tidak jujur tidak dapat memalsukan hasil.
 
-## Memberikan suara terenkripsi
+## Memberikan suara dengan surat suara terenkripsi
 
 Untuk setiap pertanyaan, dompet Anda melakukan tiga hal.
 
-1. Ini mengenkripsi bobot suara Anda ke komite penghitungan menggunakan enkripsi homomorfik, sejenis enkripsi yang ciphertext-nya dapat dijumlahkan bersama tanpa perlu didekripsi. Hal inilah yang memungkinkan kotak tersebut menjumlahkan total suara yang tidak dapat ia baca.
-2. Ini membagi suara Anda menjadi 16 bagian terpisah, sehingga bahkan komite yang berkolusi sepenuhnya akan kesulitan untuk menyusun kembali seberapa besar suara yang diberikan oleh satu orang.
-3. Ini mengirimkan bagian-bagian tersebut pada waktu yang diacak melalui beberapa server, sehingga pengamat tidak dapat mengetahui bahwa bagian-bagian tersebut milik pemilih yang sama berdasarkan waktu kedatangannya.
+1. Dompet mengenkripsi bobot suara Anda untuk komite penghitungan menggunakan enkripsi homomorfik, yaitu jenis enkripsi yang ciphertext-nya dapat dijumlahkan tanpa didekripsi. Dengan cara inilah kotak suara dapat menghitung suara yang tidak bisa dibacanya.
+2. Dompet membagi suara Anda menjadi 16 share terpisah, sehingga komite yang berkolusi sekalipun akan kesulitan menyusun kembali jumlah suara yang diberikan seseorang.
+3. Dompet mengirimkan share tersebut pada waktu acak melalui beberapa server, sehingga pengamat tidak dapat mengetahui bahwa share-share itu berasal dari pemilih yang sama berdasarkan waktu kedatangannya.
 
-Setiap bagian membawa zero-knowledge proof miliknya sendiri bahwa bagian tersebut adalah bagian sah dari surat suara yang valid, sehingga tidak ada yang dapat menambahkan suara tanpa dukungan. Bagian yang telah diverifikasi ditambahkan secara homomorfik ke dalam total berjalan terenkripsi untuk jawaban yang Anda pilih.
+Setiap share dilengkapi zero-knowledge proof tersendiri yang membuktikan bahwa share tersebut merupakan bagian yang sah dari surat suara yang valid, sehingga tidak ada yang dapat menambahkan suara tanpa dukungan. Share yang telah diverifikasi dijumlahkan secara homomorfik ke total sementara terenkripsi untuk jawaban yang Anda pilih.
 
-## Penghitungan tanpa membuka surat suara apa pun
+## Menghitung tanpa membuka satu pun surat suara
 
-Penghitungan dijalankan oleh otoritas pemilihan terdistribusi: setidaknya 10 validator voting-chain, di mana tidak ada satu pun dari mereka yang dapat mendekripsi apa pun. Pada awal sebuah ronde, mereka secara bersama-sama menjalankan upacara pembuatan kunci yang menghasilkan kunci enkripsi, yang mana kunci dekripsi pasangannya dibagi ke seluruh anggota dan tidak pernah disatukan di satu tempat.
+Penghitungan dilakukan oleh otoritas pemilihan terdistribusi: setidaknya 10 validator blockchain pemungutan suara, tanpa satu pun yang dapat mendekripsi apa pun seorang diri. Pada awal putaran, mereka bersama-sama menjalankan upacara pembuatan kunci yang menghasilkan kunci enkripsi dengan kunci dekripsi pasangannya dibagi ke seluruh validator dan tidak pernah dihimpun di satu tempat.
 
-> Tidak ada satu pejabat resmi pun yang memegang kuncinya. Kotak tersebut hanya akan terbuka ketika dua pertiga dari mereka memutar kunci mereka secara bersamaan, dan bahkan dalam kondisi itu, kotak tersebut hanya akan memperlihatkan jumlah totalnya.
+> Tidak ada satu pun petugas yang memegang kunci itu seorang diri. Kotak hanya terbuka ketika dua pertiga dari mereka menggunakan kunci masing-masing secara bersama-sama, dan bahkan saat itu yang diungkap hanya hasil penghitungan.
 
-Ketika putaran ditutup, total terenkripsi sudah ada dari penjumlahan homomorfik di atas. Setiap validator mempublikasikan dekripsi parsial beserta sebuah proof bahwa mereka melakukan dekripsi dengan benar. Setelah setidaknya dua pertiga telah berkontribusi, bagian-bagian tersebut digabungkan menjadi hasil perhitungan teks terang akhir untuk setiap pertanyaan, dan tidak ada hal lain yang pernah didekripsi. Setiap full node kemudian dapat memeriksa combined correctness proof tersebut, sehingga publik dapat memverifikasi jumlahnya tanpa harus mempercayai validator.
+Saat putaran berakhir, total terenkripsi sudah tersedia dari penjumlahan homomorfik di atas. Setiap validator menerbitkan dekripsi parsial beserta proof bahwa dekripsi tersebut dilakukan dengan benar. Setelah setidaknya dua pertiga validator berkontribusi, bagian-bagian mereka digabungkan menjadi hasil penghitungan dalam teks biasa untuk setiap pertanyaan, dan tidak ada hal lain yang didekripsi. Full node mana pun kemudian dapat memeriksa proof gabungan untuk memastikan kebenarannya, sehingga publik dapat memverifikasi penghitungan tanpa memercayai validator.
 
 ## Siapa yang menjalankannya, dan apa yang tidak dapat mereka lakukan
 
-Desain ini memisahkan dua peran sehingga tidak ada grup yang memiliki terlalu banyak kekuasaan.
+Rancangan ini memisahkan dua peran agar tidak ada kelompok yang memiliki terlalu banyak wewenang.
 
 ![Separation of powers: a coordinator multisig sets which questions appear but cannot see votes, while a validator set counts but cannot read individual ballots or forge a tally](/content-images/shielded-voting-roles.webp)
 
-Multisig koordinator adalah grup 2-dari-5 dengan perwakilan dari Project Tachyon, [Zcash Foundation](../zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](../zcash-organizations/shielded-labs), dan Valar Group. Grup ini memutuskan pertanyaan mana yang mencapai chain dan memberikan atestasi pada encryption key setiap ronde, tetapi tidak dapat melihat, mengubah, atau memblokir suara individu. Siapa pun yang tidak menyukai pertanyaan tersebut dapat menjalankan rantai pemungutan suara mereka sendiri, karena perangkat lunaknya bersifat terbuka dan permissionless.
+Multisig koordinator adalah kelompok 2-dari-5 yang terdiri dari perwakilan Project Tachyon, [Zcash Foundation](/zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](/zcash-organizations/shielded-labs), dan Valar Group. Kelompok ini memutuskan pertanyaan mana yang dimasukkan ke blockchain dan mengesahkan kunci enkripsi setiap putaran, tetapi tidak dapat melihat, mengubah, atau menghalangi suara individu. Siapa pun yang tidak menyukai pertanyaan-pertanyaan tersebut dapat menjalankan blockchain pemungutan suara sendiri karena perangkat lunaknya terbuka dan tanpa izin.
 
-Validator adalah setidaknya 10 node yang memegang kunci dekripsi terpisah dan melakukan dekripsi threshold. Mereka tidak dapat mendekripsi surat suara secara individu atau membuat rekapitulasi palsu, karena setiap dekripsi disertai dengan public correctness proof.
+Validator adalah 10 node atau lebih yang memegang kunci dekripsi terbagi dan melakukan dekripsi ambang. Mereka tidak dapat mendekripsi surat suara individu atau memalsukan hasil penghitungan, karena setiap dekripsi disertai proof kebenaran yang dapat diperiksa publik.
 
-## Apa kegunaan quorum
+## Tujuan kuorum
 
-Penyelenggara menetapkan ambang batas partisipasi: hasil jajak pendapat dianggap mewakili pemegang koin hanya jika setidaknya 1.000.000 ZEC berpartisipasi dalam setidaknya satu pertanyaan, termasuk abstain. Kuorum ini tidak menentukan keputusan atas suatu pertanyaan dan tidak diterapkan per pertanyaan. Ini adalah satu pemeriksaan tunggal pada seluruh jajak pendapat, sehingga hasil hanya dianggap serius ketika jumlah ZEC yang signifikan hadir. Di bawah tingkat tersebut, hasilnya tidak dianggap sebagai sinyal yang berarti.
+Penyelenggara menetapkan ambang partisipasi: hasil pemungutan suara dianggap mewakili pemegang koin hanya jika setidaknya 1.000.000 ZEC berpartisipasi dalam setidaknya satu pertanyaan, termasuk mereka yang abstain. Kuorum tidak menentukan hasil pertanyaan mana pun dan tidak diterapkan untuk setiap pertanyaan secara terpisah. Kuorum merupakan satu pemeriksaan untuk keseluruhan pemungutan suara, sehingga suatu hasil hanya dianggap serius jika jumlah ZEC yang berpartisipasi cukup besar. Jika jumlahnya di bawah ambang tersebut, hasilnya tidak dianggap sebagai sinyal yang bermakna.
 
-## Apa yang tidak dapat dilindungi oleh protokol ini
+## Hal-hal yang tidak dilindungi oleh protokol ini
 
-Memahami batasan-batasan yang ada adalah bagian dari memahami desainnya.
+Memahami batasannya adalah bagian dari memahami rancangan ini.
 
-1. Ini adalah sebuah sinyal, bukan keputusan yang mengikat. Pemungutan suara pemegang koin mengukur sentimen yang dibobot berdasarkan stake dan menjadi bagian dari proses [governance normal milik Zcash](../zcash-community/zcash-governance) alih-alih menggantikannya.
-2. Ini dibobotkan berdasarkan koin, sehingga pengaruh mengikuti kepemilakan. Friksi yang lebih rendah dapat meningkatkan partisipasi tetapi tidak mengubah konsentrasi ZEC.
-3. Agenda ditetapkan oleh multisig koordinator, yang memilih pertanyaan mana yang akan muncul. Ini tidak dapat menyentuh pemungutan suara, dan siapa pun dapat menjalankan rantai yang bersaing, namun penetapan agenda tetap menjadi titik pengaruh.
-4. Penghitungan memerlukan validator yang online. Menghasilkan hasil akhir memerlukan setidaknya dua pertiga dari mereka untuk bekerja sama, sehingga pemadaman besar atau penolakan terkoordinasi dapat menunda hasil.
-5. Menyeimbangkan privasi di bawah kolusi penuh adalah pertahanan berlapis (defense in depth), bukan sebuah teorema. Jika seluruh komite secara rahasia merekonstruksi kunci tersebut, pembagian-bagian dan pengiriman yang dijadwalkan adalah apa yang melindungi keseimbangan Anda, dan para desainer mengakui bahwa hal ini lebih lemah di bawah kolusi. Analisis lalu lintas yang canggih adalah risiko residual.
-6. Memiliki lebih banyak komponen bergerak dibandingkan desain lama. Server PIR, server pengiriman, kunci voting baru, dan proof multi-tahap masing-masing merupakan tempat di mana bug atau kesalahan konfigurasi dapat muncul. Sistem ini bersifat open source dan bagian-bagiannya telah diaudit secara independen, yang mengelola risiko tersebut alih-alih menghilangkannya.
+1. Ini adalah sinyal, bukan keputusan yang mengikat. Pemungutan suara pemegang koin mengukur sentimen berdasarkan bobot kepemilikan dan menjadi masukan bagi proses Zcash[tata kelola](/zcash-community/zcash-governance) yang normal, bukan menggantikannya.
+2. Pemungutan suara ini berbobot koin, sehingga pengaruh bergantung pada kepemilikan. Hambatan yang lebih rendah dapat meningkatkan partisipasi, tetapi tidak mengubah konsentrasi ZEC.
+3. Agenda ditetapkan oleh multisig koordinator, yang memilih pertanyaan yang akan ditampilkan. Multisig tidak dapat menyentuh suara, dan siapa pun dapat menjalankan blockchain tandingan, tetapi penetapan agenda tetap menjadi sumber pengaruh.
+4. Penghitungan memerlukan validator yang aktif. Untuk menghasilkan penghitungan, setidaknya dua pertiga validator harus bekerja sama, sehingga gangguan besar atau penolakan terkoordinasi dapat menunda hasil.
+5. Privasi saldo dalam kondisi kolusi penuh merupakan pertahanan berlapis, bukan jaminan matematis. Jika seluruh komite diam-diam merekonstruksi kunci, pembagian share dan pengiriman terjadwal yang melindungi saldo Anda. Para perancang mengakui bahwa perlindungan ini lebih lemah dalam kondisi kolusi. Analisis lalu lintas yang canggih tetap menjadi risiko residual.
+6. Komponennya lebih banyak daripada rancangan lama. Server PIR, server pengiriman, kunci pemungutan suara baru, dan proof bertahap merupakan titik-titik yang dapat mengalami bug atau kesalahan konfigurasi. Sistem ini bersifat open source dan beberapa bagiannya telah diaudit secara independen. Hal tersebut membantu mengelola risiko, bukan menghilangkannya.
 
-Apa yang dilindunginya, secara kuat dan dapat diverifikasi, adalah dua hal yang paling penting: surat suara Anda tidak dapat dikaitkan dengan identitas Anda, dan hanya total akhir yang akan diungkapkan.
+Hal yang benar-benar dilindungi oleh sistem ini dengan kuat dan dapat diverifikasi adalah dua hal terpenting: surat suara Anda tidak dapat dikaitkan dengan identitas Anda, dan hanya total akhir yang diungkap.
 
 ## Glosarium
 
-| Istilah | Makna dalam Bahasa Inggris Sederhana |
+| Istilah | Makna dalam bahasa sederhana |
 |---|---|
-| Voting chain | Sebuah blockchain terpisah, yang dibangun oleh Valar Group, yang menjalankan pemungutan suara; note Zcash Anda tidak pernah berpindah ke dalamnya |
-| Snapshot height | Blok mainnet yang saldo-saldonya menentukan bobot voting (blok 3,459,350 untuk jajak pendapat NU7) |
-| Nullifier | Penanda pengeluaran unik dari sebuah note; mengungkapnya akan menghubungkan surat suara ke sebuah note, sehingga voting membuktikan non-keanggotaan sebagai gantinya |
+| Blockchain pemungutan suara | Blockchain terpisah yang dibuat oleh Valar Group untuk menjalankan pemungutan suara; note Zcash Anda tidak pernah berpindah ke sana |
+| Ketinggian snapshot | Blok mainnet yang saldonya menentukan bobot suara (blok 3.459.350 untuk pemungutan suara NU7) |
+| Nullifier | Penanda unik bahwa sebuah note telah dibelanjakan; mengungkapkannya akan menghubungkan surat suara dengan sebuah note, sehingga pemungutan suara membuktikan bahwa note tidak termasuk dalam daftar yang sudah dibelanjakan |
 | Private Information Retrieval (PIR) | Mengambil data dari server sambil menyembunyikan data mana yang Anda minta |
-| Homomorphic encryption | Enkripsi yang ciphertext-nya dapat dijumlahkan bersama tanpa perlu didekripsi |
-| Coordinator multisig | Grup 2-dari-5 yang mengotorisasi pertanyaan dan round key, tetapi tidak dapat melihat atau mengubah suara |
-| Election authority | 10 validator atau lebih yang secara bersama-sama memegang split decryption key dan hanya mengungkap hasil akhir |
-| Threshold decryption | Memulihkan hasil hanya ketika pemegang bagian kunci yang cukup, dalam hal ini dua pertiga, bekerja sama |
-| Quorum | Partisipasi minimum 1.000.000 ZEC untuk jajak pendapat agar dapat dianggap representatif |
+| Enkripsi homomorfik | Enkripsi yang ciphertext-nya dapat dijumlahkan tanpa didekripsi |
+| Multisig koordinator | Kelompok 2-dari-5 yang mengesahkan pertanyaan dan kunci putaran, tetapi tidak dapat melihat atau mengubah suara |
+| Otoritas pemilihan | Sepuluh validator atau lebih yang bersama-sama memegang kunci dekripsi terbagi dan hanya mengungkap hasil penghitungan akhir |
+| Dekripsi ambang | Memulihkan hasil hanya jika cukup banyak pemegang bagian kunci bekerja sama; dalam hal ini, dua pertiga |
+| Kuorum | Partisipasi minimum 1.000.000 ZEC agar pemungutan suara dianggap mewakili pemegang koin |
 
-## FAQ
+## Pertanyaan umum
 
-Apakah koin saya berpindah atau terkunci saat saya memberikan suara? Tidak. Kelayakan diukur pada blok snapshot, sehingga ZEC Anda tetap berada di tempatnya dan dapat digunakan. Pemungutan suara menghasilkan proof pada chain terpisah, bukan transaksi Zcash.
+<FaqItem q="Apakah koin saya berpindah atau dikunci saat saya memberikan suara?">
 
-Apakah ada yang bisa memberi tahu bagaimana saya memberikan suara atau berapa banyak yang saya miliki? Tidak. Surat suara dienkripsi dan hanya total agregat yang didekripsi. Suara Anda tidak dapat ditautkan ke identitas Anda, dan saldo Anda dibagi menjadi 16 bagian berjangka untuk melindunginya bahkan terhadap komite yang melakukan kolusi.
+Tidak. Kelayakan diukur pada blok snapshot, sehingga ZEC Anda tetap berada di tempatnya dan dapat dibelanjakan. Pemungutan suara menghasilkan proof di blockchain terpisah, bukan transaksi Zcash.
 
-Apa yang mencegah seseorang untuk memberikan suara dua kali, atau memberikan suara dengan koin yang tidak mereka miliki? Setiap surat suara membawa zero-knowledge proofs bahwa suara tersebut didukung oleh saldo snapshot asli yang belum terpakai, dan sebuah non-membership proof berbasis PIR menunjukkan bahwa note yang mendasarinya belum digunakan, tanpa mengungkapkan note mana yang dimaksud.
+</FaqItem>
 
-Siapa yang menghitung suara? Sebuah set terdistribusi dari setidaknya 10 validator, di mana tidak ada satu pun dari mereka yang dapat mendekripsi apa pun secara sendirian. Dua pertiga validator harus bekerja sama untuk mengungkap totalnya, dan setiap dekripsi disertai dengan public correctness proof.
+<FaqItem q="Dapatkah siapa pun mengetahui pilihan suara saya atau jumlah yang saya miliki?">
 
-Apakah hasilnya mengikat? Ini adalah sinyal sentimen pemegang koin yang dibobotkan berdasarkan stake. Hal ini memberikan informasi bagi tata kelola normal Zcash alih-alih secara otomatis memberlakukan sebuah perubahan.
+Tidak. Surat suara dienkripsi dan hanya total agregat yang didekripsi. Suara Anda tidak dapat dikaitkan dengan identitas Anda, dan saldo Anda dibagi menjadi 16 share terjadwal untuk melindunginya, bahkan terhadap komite yang berkolusi.
 
-Bisakah saya menjalankan atau mengaudit ini sendiri? Ya. Perangkat lunak voting-chain, sirkuit, sistem PIR, dan auditor penghitungan semuanya dipublikasikan oleh Valar Group agar dapat diperiksa dan dijalankan oleh siapa saja.
+</FaqItem>
+
+<FaqItem q="Apa yang mencegah seseorang memberikan suara dua kali atau menggunakan koin yang tidak dimilikinya?">
+
+Setiap surat suara dilengkapi zero-knowledge proofs yang membuktikan bahwa suara tersebut didukung saldo snapshot yang nyata dan belum dibelanjakan. Proof bahwa note tidak termasuk dalam daftar note yang sudah dibelanjakan, yang berbasis PIR, menunjukkan bahwa note yang mendasarinya belum dibelanjakan tanpa mengungkap note yang mana.
+
+</FaqItem>
+
+<FaqItem q="Siapa yang menghitung suara?">
+
+Sekelompok validator terdistribusi yang terdiri dari setidaknya 10 validator; tidak satu pun dari mereka dapat mendekripsi apa pun seorang diri. Dua pertiga validator harus bekerja sama untuk mengungkap total, dan setiap dekripsi disertai proof kebenaran yang dapat diperiksa publik.
+
+</FaqItem>
+
+<FaqItem q="Apakah hasilnya mengikat?">
+
+Hasilnya adalah sinyal sentimen pemegang koin yang berbobot berdasarkan kepemilikan. Hasil tersebut menjadi masukan bagi tata kelola Zcash yang normal, bukan secara otomatis memberlakukan perubahan.
+
+</FaqItem>
+
+<FaqItem q="Dapatkah saya menjalankan atau mengaudit sistem ini sendiri?">
+
+Ya. Perangkat lunak blockchain pemungutan suara, circuit, sistem PIR, dan auditor penghitungan semuanya diterbitkan oleh Valar Group agar dapat diperiksa dan dijalankan oleh siapa pun.
+
+</FaqItem>
 
 ## Uji pemahaman Anda
 
-Jika setiap surat suara dienkripsi dan setiap pemilih bersifat anonim, bagaimana seseorang dapat memastikan bahwa total yang dipublikasikan sudah benar dan tidak ada yang memberikan suara dua kali?
+**Jika setiap surat suara dienkripsi dan setiap pemilih anonim, bagaimana siapa pun dapat memastikan bahwa hasil yang diumumkan benar dan tidak ada yang memberikan suara dua kali?**
 
-<details>
-<summary>Jawaban</summary>
+Tiga proof memastikan semuanya berjalan dengan benar. Setiap surat suara dilengkapi zero-knowledge proof yang membuktikan bahwa suara tersebut didukung saldo snapshot yang nyata, sehingga tidak ada suara tanpa dukungan yang dihitung. Proof bahwa note tidak termasuk dalam daftar note yang sudah dibelanjakan, yang berbasis PIR, menunjukkan bahwa note di balik suara tersebut belum dibelanjakan. Dengan demikian, pemungutan suara ganda dapat dicegah tanpa mengungkap note tersebut. Ketika validator mendekripsi total, masing-masing menerbitkan proof kebenaran sehingga full node mana pun dapat memastikan bahwa angka akhir didekripsi dengan jujur dari surat suara terenkripsi.
 
-Tiga proof melakukan pekerjaan tersebut. Setiap surat suara membawa zero-knowledge proof bahwa ia didukung oleh saldo snapshot asli, sehingga tidak ada suara tanpa dukungan yang dihitung. Sebuah non-membership proof berbasis PIR menunjukkan bahwa note di baliknya belum digunakan, mencegah pemungutan suara ganda tanpa mengungkap note tersebut. Dan ketika validator mendekripsi totalnya, masing-masing mempublikasikan correctness proof, sehingga setiap full node dapat mengonfirmasi bahwa angka akhir telah didekripsi secara jujur dari surat suara yang terenkripsi.
-</details>
+## Sumber daya
 
-## Sumber Daya
-
-- Pengumuman Pemungutan Suara [NU7 Coinholder (Valar Group dan Proyek Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - postingan forum yang merinci cakupan jajak pendapat, tinggi snapshot, dan jadwal
-- [Rantai Pemungutan Suara Coinholder: desain teknis](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - tulisan protokol yang menjadi dasar halaman ini
-- Dokumentasi pemungutan suara terlindungi [Valar Group](https://valargroup.gitbook.io/shielded-vote-docs) - referensi yang dikelola untuk rantai pemungutan suara
-- Kode pemungutan suara [Valar Group dan audit (GitHub)](https://github.com/valargroup/vote-sdk) - implementasi open-source dan auditnya
+- [NU7 Pengumuman Pemungutan Suara Pemegang Koin (Valar Group dan Project Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - postingan forum yang menjelaskan cakupan pemungutan suara, ketinggian snapshot, dan jadwal
+- [Blockchain Pemungutan Suara Pemegang Koin: rancangan teknis](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - dokumentasi protokol yang menjadi dasar halaman ini
+- [Valar Group dokumentasi pemungutan suara terlindungi](https://valargroup.gitbook.io/shielded-vote-docs) - referensi terpelihara untuk blockchain pemungutan suara
+- [Valar Group kode dan audit pemungutan suara (GitHub)](https://github.com/valargroup/vote-sdk) - implementasi open source beserta auditnya
 
 ## Halaman terkait
 
-- [Private Information Retrieval](../zcash-tech/private-information-retrieval) - teknik non-membership proof di balik pencegahan pemungutan suara ganda secara privat
-- [Ironwood](../zcash-tech/ironwood) - pool terlindungi yang saldo di dalamnya menentukan bobot suara
-- [zk-SNARKs](../zcash-tech/zk-snarks) - sistem proof di balik proof saldo dan kelayakan
-- [Shielded Pools](../using-zcash/shielded-pools) - apa itu saldo terlindungi dan mengapa saldo tersebut tetap tersembunyi
-- [Zcash Ikhtisar Pendanaan dan Tata Kelola](../zcash-community/zcash-governance) - bagaimana sinyal sentimen ini masuk ke dalam proses keputusan yang lebih luas dari Zcash
-- [Shielded Labs](../zcash-organizations/shielded-labs) - salah satu dari lima anggota multisig koordinator
+- [Private Information Retrieval](/zcash-tech/private-information-retrieval) - teknik proof bahwa note tidak termasuk dalam daftar yang digunakan untuk mencegah pemungutan suara ganda secara privat
+- [Ironwood](/zcash-tech/ironwood) - pool terlindungi yang saldonya menentukan bobot suara
+- [zk-SNARKs](/zcash-tech/zk-snarks) - sistem proof yang mendasari proof saldo dan kelayakan
+- [Pool Terlindungi](/using-zcash/shielded-pools) - pengertian saldo terlindungi dan alasan saldo tersebut tetap tersembunyi
+- [Zcash Ikhtisar Pendanaan dan Tata Kelola](/zcash-community/zcash-governance) - bagaimana sinyal sentimen ini menjadi masukan bagi proses pengambilan keputusan Zcash yang lebih luas
+- [Shielded Labs](/zcash-organizations/shielded-labs) - salah satu dari lima anggota multisig koordinator

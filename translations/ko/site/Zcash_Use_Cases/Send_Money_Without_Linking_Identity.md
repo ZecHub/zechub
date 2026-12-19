@@ -1,113 +1,63 @@
-# <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" alt="Journalist icon"/> 신원을 연결하지 않고 돈 보내기
+# 신원을 드러내지 않고 송금하기
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>중급 - 7분</span>
+<span>중급 - 7분</span>
 
-## TL;DR
+ZEC을 보내면서 결제를 본인과 연결하는 공개 기록을 남기지 마세요. 대부분의 블록체인에서는 결제 정보가 지갑과 거래 내역, 거래 상대를 드러내며, 이를 통해 추적 가능한 금융 관계도가 만들어집니다. 거래정보 보호 Zcash payments은 이러한 연결을 끊어 줍니다. 이 안내서는 감시 위험에 노출된 사람을 비롯해 민감한 결제를 보내는 모든 사람을 위한 것입니다.
 
-- 항상 **shielded address**에서 보내세요
-- 직접적인 t 대 t 거래는 피하세요
-- 신원 간 연결 가능성을 끊으세요
-- 타이밍과 패턴에 유의하세요
+## 거래정보 보호 방식으로 보내면 연결이 끊기는 이유
 
-<br/>
+투명 결제는 송신자와 수신자, 금액을 공개하므로 누구나 한 결제에서 다음 결제로 이어지는 주소를 추적할 수 있습니다. 거래정보 보호 결제는 이 세 가지를 모두 숨기므로, 체인을 관찰하는 사람은 해당 결제를 다른 활동과 연결할 수 없습니다.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 이 문서는 누구를 위한 것인가요?
+체인에서의 프라이버시는 여전히 사용자의 행동에 달려 있습니다. 결제 자체가 숨겨져 있어도 시간, 주소 재사용, 공개 게시물로 사용자를 연결할 수 있습니다.
 
-- 민감한 결제를 보내는 모든 사람
-- 프라이버시를 중시하는 사용자
-- 감시 위험 아래에서 활동하는 사람들
+## 필요한 항목
 
-<br/>
+- 거래정보 보호 거래와 통합 주소를 지원하는 지갑. [지갑 디렉터리](/wallets)를 참조하세요.
+- 수신자의 통합 주소. 가능하면 거래정보 보호 수신 주소가 포함된 주소를 준비하세요.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 문제점
+## 보내는 방법
 
-암호화폐를 보내면 종종 다음이 드러납니다:
-- 당신의 지갑 신원
-- 당신의 거래 내역
-- 당신이 누구와 상호작용하는지
+### 1단계: 자금이 어디에 있는지 확인하세요
 
-이로 인해 **추적 가능한 금융 그래프**가 만들어집니다.
+지갑을 열고 잔액을 확인하세요. ZEC이 투명 주소에 있다면 먼저 거래정보를 보호하세요. 자금을 거래정보 보호 구역으로 옮기는 과정은 투명 영역에 표시되므로, 한 번에 단일 거래로 처리하고 다른 사람이 알아볼 수 있는 패턴을 만들지 마세요.
 
-<br/>
+### 2단계: 거래정보 보호 주소에서 거래정보 보호 주소로 보내세요
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 왜 Zcash인가요?
+거래정보 보호 잔액에서 수신자의 거래정보 보호 주소로 보내세요. 결제 정보는 공개되지 않습니다. 수신자가 투명 주소만 알려 준다면 금액과 주소가 공개되므로 거래정보 보호 주소를 요청하세요. ZEC이 여러 풀에 나뉘어 있고 결제가 풀 사이를 오가야 한다면, [턴스타일](/zcash-tech/the-turnstile) 설명처럼 금액이 공개될 수도 있습니다.
 
+### 3단계: 신원과 연결되지 않도록 하세요
 
-Zcash는 shielded transaction을 사용해 **완전히 비공개인 전송**을 가능하게 합니다.
+- 결제를 공개적으로 알리거나 확인하지 마세요.
+- 서로 다른 사람이나 상황에서 같은 주소를 재사용하지 마세요.
+- 주소를 이름이나 계정과 연결하지 마세요.
 
-이로써 다음이 차단됩니다:
-- 주소 연결 가능성
-- 공개 거래 추적
+### 4단계: 시간과 패턴에 유의하세요
 
-<br/>
+금액이 숨겨져 있어도 관찰자는 메타데이터를 통해 정보를 알아낼 수 있습니다. 큰 결제를 받은 직후 송금하지 말고, 자신을 알아볼 수 있게 하는 규칙적인 일정이나 둥근 금액도 피하세요.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 준비물
+### 5단계: 네트워크 계층에 유의하세요
 
-- shielded transaction을 지원하는 지갑
-- z-address에 대한 기본적인 이해
+체인에는 IP 주소가 표시되지 않지만 지갑의 서버 연결에는 표시될 수 있습니다. 이 점이 중요하다면 Tor 또는 신뢰할 수 있는 VPN을 통해 연결하고, 거래소는 입금 및 출금 정보를 알고 있다는 점을 기억하세요.
 
-<br/>
+## 피해야 할 흔한 실수
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 단계별 가이드
+- **투명 주소에서 보내기.** 송신자와 수신자, 금액이 공개됩니다.
+- **여러 사람에게 같은 주소 재사용하기.** 서로 다른 관계를 연결합니다.
+- **결제를 공개적으로 확인하기.** 게시물 하나만으로도 사용자가 거래와 연결될 수 있습니다.
+- **메타데이터 무시하기.** 시간과 빈도, 금액으로 사용자를 식별할 수 있습니다.
 
-### 1단계: 자금이 Shielded 상태인지 확인하기
+## 관련 항목
 
-자금이 transparent address에 있다면:
-- 먼저 shielded address로 옮기세요
+- [블록 탐색기에서 볼 수 있는 정보](/zcash-tech/what-a-block-explorer-can-see)
+- [턴스타일](/zcash-tech/the-turnstile)
+- [기부금을 비공개로 받기](/zcash-use-cases/receive-donations-privately)
 
+## 진행 상황
 
-### 2단계: Shielded에서 Shielded로 보내기
-항상 `z to z` 거래를 우선하세요
+**8단계 중 2단계**
 
-이렇게 하면 최대 수준의 프라이버시가 보장됩니다.
-
-
-### 3단계: 신원 연결 피하기
-
-다음을 하지 마세요:
-- 거래를 공개적으로 알리기
-- 같은 주소를 여러 맥락에서 재사용하기
-- 주소를 알려진 신원과 연결하기
-
-### 4단계: 타이밍 패턴 고려하기
-
-고급 팁:
-- 큰 금액을 받은 직후 바로 보내는 것을 피하세요
-- 가능하다면 예측 가능한 패턴을 끊으세요
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 피해야 할 흔한 실수
-
-- transparent address에서 직접 보내기  
-- 여러 사람에 걸쳐 주소 재사용하기  
-- 거래를 공개적으로 확인해주기  
-- 메타데이터(타이밍, 빈도) 무시하기
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 결과
-
-이제 다음이 가능합니다:
-- 자금을 비공개로 보내기
-- 신원이 연결되는 것 피하기
-- 추적 가능성 줄이기
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 관련 문서
-- [블록 탐색기로 확인할 수 있는 정보](/zcash-tech/what-a-block-explorer-can-see)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 진행 상황
-
-**6단계 중 2단계**
-
-이제 신원을 노출하지 않고 자금을 비공개로 보낼 수 있습니다.
-
-<br/>
+이제 신원을 드러내지 않고 자금을 비공개로 보낼 수 있습니다.
 
 ## 다음 단계
 
-- [프리랜서를 위한 프라이버시 설정](/zcash-use-cases/freelance-privacy-setup)
+- [프리랜서 프라이버시 설정](/zcash-use-cases/freelance-privacy-setup)

@@ -1,140 +1,75 @@
-# <img src="/content-images/journalist-host-profession-interview-svg-2eb63ae5c9.svg" width="24" height="24" alt="Journalist icon"/> Pengaturan Privasi Jurnalis dengan Zcash
+# Penyiapan Privasi Jurnalis dengan Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Pemula - 7 mnt
-</span >
+<span>Menengah - 8 menit</span>
 
-## Ringkasan Singkat
+Lakukan dan terima pembayaran untuk pekerjaan sensitif tanpa meninggalkan catatan publik tentang siapa membayar siapa, kapan, dan berapa jumlahnya. Panduan ini ditujukan bagi jurnalis, penyelidik, aktivis, dan siapa pun yang pembayarannya dapat mengungkap narasumber atau proyek.
 
-- Gunakan alamat terlindungi untuk semua transaksi
-- Jangan pernah mengekspos identitas dompet secara publik
-- Lindungi sumber dengan menghindari pembayaran yang dapat dilacak
-- Gunakan memo dengan hati-hati untuk komunikasi yang aman
+> Zcash terlindungi menyembunyikan detail pembayaran di blockchain. Fitur ini tidak menyembunyikan identitasmu di jaringan, informasi yang diketahui exchange tentangmu, atau isi perangkatmu. Baca batasannya di bawah sebelum mengandalkannya.
 
-<br/>
+## Mengapa kripto transparan berisiko untuk pekerjaan sensitif
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ini untuk siapa?
+Di blockchain yang transparan, siapa pun yang mengetahui salah satu alamatmu dapat melacak aliran uang: siapa yang membayarmu, siapa yang kamu bayar, kapan, dan berapa jumlahnya. Bagi jurnalis, hal ini dapat mengarahkan pihak yang berniat jahat ke narasumber, pekerja lepas, atau klien. Zcash payments terlindungi mengenkripsi pengirim, penerima, dan jumlahnya, sehingga pengamat blockchain tidak dapat mengetahui semua itu.
 
-- Jurnalis
-- Investigator
-- Aktivis
-- Individu berisiko tinggi yang menangani pembayaran sensitif
+## Hal yang tidak dilindungi oleh fitur perlindungan
 
+- **Lokasi jaringanmu.** Dompetmu terhubung ke server untuk melakukan sinkronisasi, dan server tersebut dapat melihat alamat IP-mu. Pertimbangkan untuk mengarahkan koneksi dompetmu melalui Tor atau VPN tepercaya.
+- **Akun exchangemu.** Exchange yang memverifikasi identitasmu mengetahui kapan kamu menarik atau menyetor ZEC, serta jumlahnya.
+- **Perangkatmu.** Siapa pun yang memiliki akses ke ponsel atau komputer yang tidak terkunci, atau frasa pemulihanmu, dapat melihat dompetmu.
+- **Hal yang kamu katakan di luar blockchain.** Membuat unggahan tentang pembayaran atau mengonfirmasinya secara publik akan menghubungkanmu dengan pembayaran tersebut.
 
-<br/>
+## Yang Kamu Butuhkan
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Masalahnya
+- Dompet yang mendukung Zcash terlindungi. Lihat [direktori dompet](/wallets).
+- Saluran komunikasi aman di luar blockchain, seperti aplikasi pesan dengan enkripsi end-to-end.
+- Perangkat yang dilindungi dengan kode sandi kuat dan cadangan frasa pemulihan yang terenkripsi.
 
-Jurnalis menghadapi:
-- Pengawasan
-- Risiko paparan sumber
-- Pelacakan keuangan oleh lawan
+## Cara menyiapkan
 
-Menggunakan kripto transparan dapat mengungkap:
-- Siapa yang membayar kamu
-- Siapa yang kamu bayar
-- Kapan dan berapa banyak jumlahnya
+### Langkah 1: Gunakan dompet khusus
 
-<br/>
+Gunakan satu dompet khusus untuk pekerjaan sensitif. Jangan mencampurnya dengan pengeluaran pribadi, dan jangan memindahkan dana antara dompet ini dan dompet yang terkait dengan namamu.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Mengapa Zcash?
+### Langkah 2: Lakukan transaksi hanya di alamat terlindungi
 
+Gunakan alamat terpadu dengan penerima terlindungi dan kirim dari alamat terlindungi ke alamat terlindungi. Transaksi transparan di salah satu sisi akan menampilkan jumlahnya di blockchain publik.
 
-Zcash menyediakan:
-- Privasi finansial yang kuat
-- Perlindungan untuk transaksi sensitif
-- Pengurangan risiko menghubungkan jurnalis dengan sumbernya
+### Langkah 3: Bayar narasumber dengan hati-hati
 
-<br/>
+- Kirim dari saldo terlindungimu ke alamat terlindungi narasumber.
+- Gunakan alamat baru untuk setiap orang agar satu pembayaran tidak dapat dikaitkan dengan pembayaran lainnya.
+- Hindari jadwal dan jumlah rutin yang dapat dikenali di kemudian hari.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Apa yang Kamu Butuhkan
+### Langkah 4: Gunakan memo yang netral
 
-- Dompet Zcash dengan dukungan terlindungi
-- Saluran komunikasi yang aman (di luar blockchain)
-- Disiplin operasional
+Memo dienkripsi, tetapi siapa pun yang memiliki dompet penerima atau viewing key dapat membacanya. Jangan pernah mencantumkan nama, lokasi, atau detail sensitif dalam memo. Gunakan referensi netral jika diperlukan.
 
-<br/>
+### Langkah 5: Terapkan keamanan operasional yang baik
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Panduan Langkah demi Langkah
+- Jangan cantumkan identitasmu di dompet: jangan gunakan nama, email, atau nama akun yang terkait dengan alamat tersebut.
+- Jangan mengonfirmasi atau membahas pembayaran secara publik.
+- Sepakati detail pembayaran melalui saluran amanmu, bukan melalui blockchain.
+- Cadangkan frasa pemulihanmu secara offline dan simpan jauh dari perangkatmu.
 
+## Kesalahan Umum yang Harus Dihindari
 
-### Langkah 1: Buat Dompet Khusus
+- **Menggunakan alamat transparan.** Jumlah dan riwayat transaksi akan menjadi publik.
+- **Menggunakan kembali satu alamat untuk beberapa narasumber.** Hal ini menghubungkan pembayaran-pembayaran tersebut.
+- **Mencantumkan data sensitif dalam memo.** Siapa pun yang memiliki akses ke dompet dapat membacanya.
+- **Menghubungkan dompet dengan identitas publikmu.** Satu unggahan publik saja dapat merusak privasimu.
+- **Mendanai dompet langsung dari exchange terverifikasi.** Exchange tersebut dapat melihat ke mana uang itu dikirim.
 
-- Gunakan dompet hanya untuk pekerjaan sensitif
-- Jangan mencampurnya dengan transaksi pribadi
+## Bacaan Terkait
 
-### Langkah 2: Gunakan Alamat Terlindungi Saja
+- [Siapa yang dapat melihat Zcash payment](/start-here/who-can-see-your-zcash-payment)
+- [Kirim Uang Tanpa Menghubungkan Identitas](/zcash-use-cases/send-money-without-linking-identity)
+- [Dompet](/wallets)
 
-- Selalu lakukan transaksi menggunakan z-address
-- Hindari transaksi transparan sepenuhnya
+## Progres
 
+**Langkah 8 dari 8**
 
-### Langkah 3: Lindungi Pembayaran Sumber
+Kamu telah menyelesaikan alur yang disarankan dan mengetahui cara menggunakan Zcash secara privat dalam situasi nyata.
 
-Jika membayar sumber:
-- Gunakan transaksi terlindungi (z → z)
-- Hindari pola waktu yang dapat diprediksi
-- Jangan gunakan kembali alamat
+## Langkah Berikutnya
 
-
-### Langkah 4: Berhati-hatilah dengan Memo
-
-- Jangan sertakan informasi sensitif dalam memo
-- Gunakan referensi netral atau kode jika diperlukan
-
-
-### Langkah 5: Menjaga Keamanan Operasional
-
-- Hindari menghubungkan dompet dengan identitas kamu
-- Jangan mengonfirmasi transaksi secara publik
-- Gunakan saluran terpisah untuk komunikasi
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kesalahan Umum yang Harus Dihindari
-
-- Menggunakan alamat transparan
-- Menggunakan kembali alamat di berbagai sumber
-- Menyertakan data sensitif dalam memo
-- Menghubungkan dompet ke identitas publik
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Hasil
-
-Kamu dapat:
-- Melindungi sumber kamu
-- Mengurangi risiko pengawasan
-- Menjaga privasi finansial dalam pekerjaan yang sensitif
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Terkait
-
-- [Siapa yang dapat melihat pembayaran Zcash kamu](/start-here/who-can-see-your-zcash-payment)
-- [Kirim uang tanpa menghubungkan identitas](/zcash-use-cases/send-money-without-linking-identity)
-
-<br/>
-
-## <img src="/content-images/celebration-spark-svgrepo-com-bc98dec7c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="celebration icon"/> Selesai
-
-**Langkah 6 dari 6 — Selesai**
-
-Kamu telah mencapai tingkat penggunaan Zcash yang paling mutakhir.
-
-Sekarang kamu telah memahami:
-- Transaksi pribadi
-- Perlindungan identitas
-- Keamanan operasional
-
-<br/>
-
-## Apa Selanjutnya?
-
-- [Buka halaman beranda](/)
-- [Jelajahi jalur developer](/developers)
-- [Berkontribusi ke ZecHub](/contribute/help-build-zechub)
-
-<br/>
+- [Jelajahi semua use case](/zcash-use-cases/about)

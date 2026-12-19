@@ -2,229 +2,164 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# ZKP 与 ZK-SNARKS
+# zk-SNARKs
+
+zk-SNARK是一种简短的证明（proof），用于证明某个陈述为真。任何人都能快速验证它，而且它除了证明该陈述成立之外，不会泄露任何信息。Zcash使用这些证明，让网络能够验证一笔屏蔽（shielded）交易（transaction），而无需知道是谁发送、谁接收，或转移了多少金额。
 
 ## TL;DR
 
-- **zk-SNARKs** = 零知识 [Zero-Knowledge] 简洁非交互式知识论证
-- 它们让一方能够**证明自己知道某些事情**，而无需揭示信息本身
-- Zcash 使用 zk-SNARKs 来证明一笔交易 [transaction] 有效（金额正确、输入未被花费），**同时不揭示发送方、接收方或金额**
-- "简洁"意味着即使对于复杂陈述，证明 [proof] 也非常小巧且验证迅速
-- Orchard pool 使用 Halo 2，这是一种 zk-SNARK 系统，**无需可信设置 [trusted setup]**
+- **zk-SNARK** 是零知识简洁非交互式知识论证（Zero-Knowledge Succinct Non-Interactive Argument of Knowledge）的缩写。
+- 它让你能够证明自己知道某些信息，而不泄露这些信息。"简洁"意味着证明体积小、验证速度快。
+- 在Zcash中，证明表明一笔屏蔽交易有效（币确实存在、你有权花费它们，而且金额收支平衡），但不会展示具体细节。
+- 每个Zcash pool 都有自己的证明系统。Sprout最初采用BCTV14，而Sapling使用 Groth16；两者都需要可信设置。Orchard使用Halo 2，则不需要可信设置。
+- 证明系统仍可能存在漏洞。2026 年，在Orchard电路中发现了一项缺失的约束，之后已修复；自Ironwood（NU6.3）起，Orchard就只能用于花费。
 
 ---
 
-## 什么是证明？
+## 直观解释 / 类比
 
-证明是所有数学的基础。证明是你试图证明的一个断言或定理，以及用于宣告该定理已被证明的一系列推导。例如，三角形的所有内角之和为 180°，可由任何人（验证者）独立检验。
+### 已解出的数独
 
-**证明** 
+假设你声称自己解出了一道非常难的数独。你可以展示填好的格子，但这样检查者就会知道你的解法，并能照着抄。零知识证明就像递给检查者一张简短的收据，让他们相信确实存在一个有效解，同时把数独网格本身隐藏起来。
 
-证明者 ---> 提出断言 ---> 验证者选择 ---> 接受/拒绝 
+真实的证明是数学，而不是纸张，但原理相同。Zcash网络就是检查者，而"解答"就是你这笔交易的私有数据。
 
-（证明者和验证者都是算法）
+## Zcash交易中的证明内容
 
-在计算机科学中，可高效验证的证明被称为 NP 证明。这些简短证明可在多项式时间内验证。其核心思想是："存在一个定理的解，并将其交给验证者检查。"
+当你发送屏蔽ZEC时，钱包会在你的设备上生成证明，并将它附加到交易中。每个节点都会验证证明，由此确认：
 
+- 你花费的币确实存在于 pool 中，
+- 你有权花费这些币，
+- 同一笔币没有被重复花费，
+- 转入和转出的金额收支平衡。
 
-<a href="">
-    <img width="853" height="396" alt="NPlanguage1" src="/content-images/d25345cf-e958-4ce2-b01d-f4e7f2db9551-1ac56e56d7.webp" alt="" width="600" height="400"/>
-</a>
+节点不会获知任何底层细节。证明不是加密（encryption）：支付内容（包括备忘录（memo））会单独加密后发送给接收方。
 
+## 各 pool 使用的证明系统
 
-在一种 NP 语言中，必须满足两个条件： 
+| Pool | 证明系统 | 可信设置 |
+|--|--|--|
+| Sprout | 发布时使用BCTV14，之后改用 Groth16 | 是，来自 2016 年的一场仪式 |
+| Sapling | Groth16 | 是，来自一场多方仪式 |
+| Orchard | Halo 2 | 否 |
+| Ironwood | 使用Orchard协议（[ZIP 258](https://zips.z.cash/zip-0258)） | 参见[Ironwood](/zcash-tech/ironwood)页面 |
 
-完备性：真实断言将被验证者接受（使诚实证明者能够通过验证）。
+可信设置会生成必须销毁的秘密随机数。如果有人保留了这些随机数，就能伪造证明，也就是凭空创造币。这不会泄露任何人的私有数据。Halo 2 移除了这一依赖，这也是Orchard以它为基础构建的主要原因。Sprout是一个旧版 pool；有关较早的设计，请参见[Sprout](/zcash-tech/sprout)和[Sapling](/zcash-tech/sapling)。
 
-可靠性：错误断言不存在证明（无论作弊证明者采取何种策略，他们都无法证明错误断言的正确性）。
+### 2026 年发生了什么
 
+没有可信设置（trusted setup）并不意味着没有漏洞。2026年5月，研究人员在Orchard电路中发现一项缺失的约束（CVE-2026-54496），理论上可能让不诚实的证明者伪造证明。[NU6.2](/zcash-tech/nu6-2)对此进行了修复，目前没有报告显示存在遭利用的证据。[Ironwood（NU6.3）](/zcash-tech/ironwood)随后将Orchard设为仅可支出。2026年7月，zkSecurity发布了一项[审计，审计对象是修复后的Orchard代码](https://reports.zksecurity.xyz/reports/zcash-orchard/)（orchard 0.14.0 和 halo2_gadgets 0.5.0）；该审计由Tachyon基金会委托进行。报告指出，其调查结果不会影响已部署的Orchard协议的安全性。[Halo](/zcash-tech/halo)页面提供了完整的时间线。
 
-### 交互式与概率性证明
+## 常见误解
 
-**交互**：验证者并非仅仅读取证明，而是与证明者通过多轮消息来回交互。
+| 常见说法 | 实际情况 |
+|--|--|
+| "zk-SNARK会让每笔Zcash交易都具有隐私性。" | 证明保护的是屏蔽交易。交易只要涉及透明地址，相关部分仍会被公开。 |
+| "所有Zcash pool 都使用相同的证明。" | Sprout最初使用BCTV14，Sapling使用 Groth16，而Orchard使用Halo 2。 |
+| "没有可信设置，系统就不会有漏洞。" | 它只消除了一种风险。2026 年Orchard电路漏洞表明，电路仍可能存在缺陷。 |
+| "证明就是隐藏我支付内容的东西。" | 证明展示的是有效性。支付内容由加密和 note 设计隐藏。 |
+| "可以逆向零知识证明来恢复数据。" | 零知识证明的设计目的就是不泄露陈述为真以外的任何信息。 |
 
-**随机性**：验证者向证明者提出的请求经过随机化，证明者必须能够正确回答每一个请求。 
+---
 
+## 深入了解：zk-SNARKs的工作原理
 
-<a href="">
- <img width="855" height="399" alt="IPmodel1" src="/content-images/1542be12-d3fd-4934-8413-0d16f95b8d10-58bfcb4059.webp" alt="" width="600" height="400"/>
-</a>
+以下章节介绍这些证明背后的理论。使用Zcash并不需要了解这些内容。
 
+### 可以快速验证的证明
 
-结合交互和随机性，可以在概率多项式时间（PPT）内向盲验证者证明一个断言。 
+证明是一个主张，以及一系列步骤，让任何人都能确认该主张为真。数学就是这样运作的：任何人都可以独立验证三角形内角和为 180 度，而这个人就扮演了验证者的角色。在密码学中，证明者和验证者都是算法。
 
-交互式证明能否比 NP 证明高效验证更多内容？
+计算机科学把能够高效验证的证明称为 **NP 证明**。其思路是，某个解确实存在，而证明者将解交给验证者，让对方在多项式时间内进行检查。这类证明系统有两个性质：
 
-NP 证明与 IP 证明：
+- **完备性：**真实的主张有证明，诚实的证明者能够让验证者接受它。
+- **可靠性：**虚假的主张没有证明。任何作弊的证明者都无法让验证者相信虚假内容。
 
-|  陈述   |    NP     | IP    |
-|--------------|-----------|--------|
-|    NP        |  是      |  是   |
-|    CO-NP     |  否       |  是   |
-|    #P        |  否       |  是   |
-|    PSPACE    |  否       |  是   |
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/zk-np-proof.svg" alt="A prover sends a witness w for a claim x to a verifier, who runs a check and accepts or rejects" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
+### 交互与随机性
 
-NP - 某个陈述存在解
+验证者不一定要查看单个证明，也可以与证明者进行多轮对话。验证者的问题是随机的，因此证明者必须能够正确回答任何可能的问题。结合交互与随机性后，只需进行概率多项式时间运算的验证者，就能验证仅靠单个 NP 证明无法高效证明的主张。
 
-CO-NP - 证明某个陈述不存在解
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/zk-interactive-proof.svg" alt="A prover and a verifier exchange several rounds of answers and questions, then the verifier accepts or rejects" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-#P - 计算某个陈述存在多少个解
+| 陈述类型 | 含义 | 单个 NP 证明 | 交互式证明 |
+|--|--|--|--|
+| NP | 存在一个解 | 是 | 是 |
+| co-NP | 不存在解 | 一般认为不可能 | 是 |
+| #P | 计算解的数量 | 一般认为不可能 | 是 |
+| PSPACE | 交替陈述 | 一般认为不可能 | 是 |
 
-PSPACE  - 证明不同陈述的交替
+### 零知识的含义
 
-### 什么是零知识？
+如果验证者除了知道主张为真之外，无法从交互中获知任何信息，那么这个协议就是零知识。验证者之后能够计算出的内容，在交互之前就已经能够计算出来：这些消息轮次并没有增强他们的能力。
 
-验证者在一次交互后能够计算出的内容，与其在交互前可证明的内容完全相同。证明者与验证者之间的多轮交互，并未增加验证者的计算能力。
+密码学家通过**模拟器**对这一点进行形式化描述。模拟器是一种不知道秘密、却仍能生成看起来像证明者与验证者真实对话记录的算法。如果没有高效算法能够在获得大量样本后以高于猜测的准确率区分真实视图和模拟视图，那么这两个视图就称为**计算不可区分**。换言之，猜中哪一个是真的，概率仍然是 1/2，再加上一个小到无关紧要的数值。
 
-**模拟 Paradigm**
+当只有一个验证者时，交互式协议最有用，例如在零知识纳税证明中，验证者就是税务审计员。
 
-该实验贯穿密码学领域。它呈现"真实视图"与"模拟视图"。 
+### 什么是 SNARK？
 
-真实视图：证明者与验证者之间所有可能的交互历史（P,V）
+**SNARK** 是简洁非交互式知识论证（Succinct Non-Interactive Argument of Knowledge）的缩写：它是一种简短的证明，能证明陈述为真、验证速度快，而且证明者只需向验证者发送一条消息，之后由验证者接受或拒绝。**zk-SNARK**还具备零知识性质，因此证明不会泄露秘密数据。
 
-模拟视图：验证者模拟证明者与验证者之间所有可能的交互 
+例如，可以证明"我知道一个消息 m，使得 SHA256(m) 等于某个给定值"，而不泄露 m。
 
-<a href="">
-    <img width="850" height="397" alt="simulation1" src="/content-images/0e68649d-a231-44d8-a76a-25a307f68b9e-ba1f0027cf.webp"  alt="" width="600" height="400"/>
-</a>
+### 从计算到证明
 
-一个多项式时间区分器会尝试判定自己看到的是真实视图还是模拟视图，并反复请求两者的样本。
+SNARK 首先会将陈述转换成一个**多项式**问题。多项式是由常数、变量和变量指数构成的一系列项之和，例如 3x² + 8x + 17。计算本身会被表示为一个**算术电路**：一个有向无环图，其中每个节点执行加法或乘法，类似于布尔电路通过连线传递比特，不过这里使用的是数字。
 
-如果对于所有区分器算法/策略，即使在从真实或模拟视图接收多项式数量的样本后，其概率仍大于 1/2，则称这两种视图在计算上不可区分。 
+<div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/zk-arithmetic-circuit.svg" alt="An arithmetic circuit: inputs a and b feed an addition gate, whose output and input c feed a multiplication gate that outputs c times a plus b" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-**零知识知识论证**
+在这个例子中，证明者想要让验证者相信，他们知道满足该电路的 a、b 和 c 的取值。
 
-如果存在一个模拟器（算法），使得对于每一个概率多项式时间验证者（当定理正确时），用于区分真实视图和模拟视图的概率分布在计算上不可区分，则交互式协议（P,V）是零知识的。 
+1. **Commitment。**证明者将电路中的所有数值（包括私有值和公开值）放入一个 commitment 中。Commitment 使用输出无法逆向还原的函数来隐藏输入。SHA-256 之类的哈希函数就是 commitment 方案可能使用的一种函数。证明者将 commitment 发送给验证者；验证者无法据此还原原始数值。之后，证明者会展示自己知道每个节点的数值。
+2. **非交互性。**Fiat-Shamir变换消除了双方来回通信的过程。证明者运行一个密码学哈希函数，生成验证者原本会发送的随机挑战；该哈希函数充当随机预言机。随后，证明者可以发送一条消息，由验证者进行检查。
+3. **通用电路的构件。**任何电路的 SNARK 都需要两个组成部分。*函数 commitment 方案*让证明者能够用一段简短的字符串对多项式进行 commitment，验证者则可以用它来确认该多项式声称的取值。*多项式交互式预言机*允许验证者要求证明者在自己选择的点上公开 commitment，并检查这些 commitment 之间的恒等关系是否成立。
 
-当只有一个验证者时，交互式协议非常有用。例如，零知识"税务证明"应用中的税务审计员。
+### 设置
 
-## 什么是 SNARK？
+设置过程会对电路进行概括并生成公开参数，以帮助验证者。设置过程有 3 种：
 
-**简洁非交互式知识论证**
+| 设置方式 | 工作原理 | 示例 |
+|--|--|--|
+| 每个电路都进行可信设置 | 每个电路运行一次。秘密随机数（公共参考字符串）必须保密并销毁。如果有人保留了它，不诚实的证明者就能证明虚假陈述。 | [Groth16](https://eprint.iacr.org/2016/260) |
+| 可信的通用设置 | 可信设置只需运行一次，之后就可用于预处理多个电路。 | [Sonic](https://www.youtube.com/watch?v=oTRAg6Km1os)、[Marlin](https://www.youtube.com/watch?v=bJDLf8KLdL0)、[PLONK](https://eprint.iacr.org/2019/953) |
+| 透明设置（无需可信设置） | 预处理完全不使用秘密随机数。 | [DARK](https://eprint.iacr.org/2019/1229)、[Halo](https://eprint.iacr.org/archive/2019/1021/20200218:011907)、[STARK](https://www.youtube.com/watch?v=wFZ_YIetK1o) |
 
-广义定义——用于证明一个陈述为真的简洁证明。该证明必须短小且验证迅速。在 SNARKS 中，证明者向验证者发送单条消息。验证者随后可以选择接受或拒绝。 
+Groth16 的证明非常短，验证速度也很快，但需要可信设置。透明系统无需可信设置，代价是证明稍长，或证明者运行时间可能更长。
 
-示例陈述："我知道一条消息（m），使得 SHA256(m)=0。"
+当许多验证者都需要检查同一个证明时，SNARK 就很有用，例如在Zcash这样的 blockchain 上：验证节点不必针对每个证明与证明者进行多轮交互。
 
-在一个 zk-SNARK 中，证明不会揭示有关消息（m）的任何信息。
+## zk-SNARKs如何用于Zcash？
 
-**多项式**：由包含常数（如 1、2、3）、变量（如 x、y、z）和变量指数（如 x²、y³）的项相加构成。 
+零知识证明能够在不泄露任何信息的情况下，确保协议中的各方诚实行事。Zcash是一个公开的 blockchain，因此每个节点都必须能够检查规则。证明让节点能够检查一笔私密交易是否符合共识规则，而无需获知其他信息。
 
-示例："3x² + 8x + 17"
+[视频讲解](https://www.youtube.com/watch?v=Kx4cIkCY2EA)：在这场讲座中，Ariel Gabizon 介绍了Zcashnote commitment 树、盲多项式求值和同态隐藏挑战，以及它们如何在网络上实现。
 
-**算术电路**：一种用于计算多项式的模型。更一般地，它可被定义为有向无环图，其中图的每个节点都执行算术运算。该电路由加法门、乘法门和一些常数门组成。如同布尔电路在线路中传递比特，算术电路传递整数。
+如需了解更多信息，请阅读[Halo 2 书籍](https://zcash.github.io/halo2/index.html)。
 
+---
 
-<a href="">
-<img width="785" height="368" alt="circuit1" src="/content-images/be1de1d6-60d3-4fd1-b9a2-5094c65d696f-dbd3177247.webp" alt="" width="300" height="200"/>
-</a>
+## 延伸阅读
 
-在此示例中，证明者希望让验证者相信他知道该算术电路的一个解。  
-
-**Commitment**：为此，证明者会将与电路相关的所有值（私有和公开）放入一个 commitment。Commitment 通过使用输出不可逆的函数来隐藏其输入。
-
-Sha256 是可用于 commitment 方案的一种哈希函数示例。
-
-证明者对这些值作出 commitment 后，commitment 会被发送给验证者（确信他们无法揭示任何原始值）。随后，证明者能够向验证者展示自己知晓图中各节点的每一个值。 
-
-**Fiat-Shamir 变换**
-
-为了使协议成为*非交互式*，证明者使用密码学哈希函数代表验证者生成随机性（用于隐藏挑战）。这被称为随机预言机。证明者随后可以向验证者发送单条消息，验证者可以检查其是否正确。 
-
-要构建可用于通用电路的 SNARK，需要两个要素：
-
-函数 commitment 方案：允许 commitment 提交者通过一个短字符串对多项式作出 commitment，验证者可用其确认对已 commitment 多项式的所声明求值。
-
-多项式交互式预言机：验证者要求证明者（算法）使用多项式 commitment 方案，在其选择的各个点打开所有 commitment，并检查它们之间的恒等关系是否成立。
-
-**设置**
-
-设置程序通过概括电路并输出公共参数来帮助验证者。 
-
-<a href="">
-<img width="845" height="398" alt="setup1" src="/content-images/c41212ca-b5e9-4ac8-8695-be612c45a679-80a6a87752.webp" alt="" width="600" height="300"/>
-</a>
-
-**预处理设置的类型**：
-
-每个电路的可信设置 - 为每个电路分别运行。生成的公共参考字符串（CRS）包含证明者和验证者使用的公共参数。必须保密并销毁的是秘密的中间设置材料（"有毒废料"），而不是 CRS。ECC的[公共参数解释](https://zodl.com/snark-parameters/)区分了两者。
-
-如果所需的秘密可信设置材料被保留或恢复，不诚实的证明者可能能够生成错误陈述的证明。在 MPC 仪式中，安全性可能取决于至少一名参与者遵循协议并销毁其秘密贡献。
-
-可信但通用 [universal] 的设置 - 一次可信设置 [trusted setup] 会生成参数，可在所支持的大小范围内用于为多个电路派生证明和验证密钥。这仍带有秘密销毁假设；通用并不意味着透明 [transparent]。
-
-透明设置 [Transparent setup]（无可信设置 [no trusted setup]） - 公共参数可以在无需秘密设置后门的情况下生成，而该后门原本需要有人受信任地将其销毁。这并不意味着证明过程不使用随机性，也不意味着该系统没有公共参数。[Halo 2 书籍](https://zcash.github.io/halo2/background/pc-ipa.html#setup)给出了公共群参数的示例。
-
-
-**SNARK 证明构造的类型**：
-
-[Groth16](https://eprint.iacr.org/2016/260)：需要可信设置，但其证明非常短且可快速验证。
-
-[Sonic](https://www.youtube.com/watch?v=oTRAg6Km1os)/[Marlin](https://www.youtube.com/watch?v=bJDLf8KLdL0)/[PLONK](https://eprint.iacr.org/2019/953)：通用可信设置。
-
-[DARK](https://eprint.iacr.org/2019/1229)/[Halo](https://eprint.iacr.org/archive/2019/1021/20200218:011907)/[STARK](https://www.youtube.com/watch?v=wFZ_YIetK1o)：无需可信设置，但会产生稍长的证明，或证明者运行所需时间可能更长。 
-
-当需要多个验证者时，SNARKS 非常有用，例如像 Zcash 这样的 blockchain，或像 [Aztec](https://docs.aztec.network) 这样的 zk-Rollup，这样多个验证节点就无需针对每个证明进行多轮交互。 
-
-## zk-SNARK 如何在 Zcash 中实现？
-
-通常，零知识证明是一种用于在不揭示任何信息的情况下，确保协议中诚实行为的工具。 
-
-Zcash 是一个支持私密交易的公共 blockchain。zk-SNARK 用于证明私密交易在网络共识 [consensus] 规则内有效，而不揭示有关该交易的任何其他细节。 
-
-[视频讲解](https://www.youtube.com/watch?v=Kx4cIkCY2EA) - 在本讲座中，Ariel Gabizon 介绍了 Zcash Note Commitment Tree、盲多项式求值和同态隐藏挑战，以及它们如何在网络中实现。 
-
-阅读 [Halo2 书籍](https://zcash.github.io/halo2/index.html) 以了解更多信息。
-
-## 其他零知识应用 
-
-zk-SNARKs 在各种不同应用中提供多项优势。让我们看看一些示例。
-
-**可扩展性**：这通过"外包计算"实现。L1 链无需严格依赖零知识即可验证链下服务的工作。在 zk-EVM 上，交易不一定是私密的。
-
-基于证明的 Rollup（zk-Rollup）服务的优势在于，它可处理数百或数千笔交易的批次，而 L1 能够验证所有交易均被正确处理的简洁证明，从而将网络交易吞吐量扩容 [scaling] 至 100 或 1000 倍。
-
-<a href="">
-  <img width="606" height="336" alt="zkvm1" src="/content-images/a3cbb5c9-8767-4b34-9fcb-868ca421838f-d69b264b5b.webp" width="600" height="300"/>
-</a>
-
-
-**互操作性**：这通过 zk-桥 [bridge] 实现，即在源链上"锁定"资产，并向目标链证明资产已被锁定（共识证明）。
-
-**合规性**：诸如 [Espresso](https://www.espressosys.com/blog/decentralizing-rollups-announcing-the-espresso-sequencer) 的项目能够证明私密交易符合当地银行法律，同时不揭示交易详情。 
-
-**打击虚假信息**：在 blockchain 和加密货币之外的多个示例中，新闻和媒体机构可对处理过的图像使用证明生成，使观看者能够独立验证图像来源及其上执行的所有操作。https://medium.com/@boneh/using-zk-proofs-to-fight-disinformation-17e7d57fe52f
-
-
-____
-
-
-进一步学习： 
-
-[零知识书目 - a16z Crypto](https://a16zcrypto.com/zero-knowledge-canon/)
-
-[与 Hanh Huynh Huu 一起了解 zkSNARK](https://www.youtube.com/watch?v=zXF-BDohZjk)
-
-[Zcash：Halo 2 与无需可信设置的 SNARK - Sean Bowe 在 Dystopia labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
-
-[Avi Wigderson 讲解零知识证明 - Numberphile](https://youtu.be/5ovdoxnfFVc)
-
-[交互式零知识证明 - Chainlink 文章](https://blog.chain.link/interactive-zero-knowledge-proofs/)
-
-[第 1 讲：ZKP 的介绍与历史 - zklearning.org](https://www.youtube.com/watch?v=uchjTIlPzFo)
-
-[算术电路的简单解释 - Medium](https://medium.com/web3studio/simple-explanations-of-arithmetic-circuits-and-zero-knowledge-proofs-806e59a79785)
-
-[可扩展性很无聊，隐私已死：ZK 证明究竟有什么用？](https://www.youtube.com/watch?v=AX7eAzfSB6w)
+- [对Zcash的审计：Orchard（zkSecurity，2026 年 7 月）](https://reports.zksecurity.xyz/reports/zcash-orchard/)
+- [零知识参考书目 - a16z Crypto](https://a16zcrypto.com/zero-knowledge-canon/)
+- [与 Hanh Huynh Huu 一起了解 zkSNARKs](https://www.youtube.com/watch?v=zXF-BDohZjk)
+- [Zcash：Halo 2 和无需可信设置的 SNARK - Dystopia labs 上的Sean Bowe](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+- [与 Avi Wigderson 探讨零知识证明 - Numberphile](https://youtu.be/5ovdoxnfFVc)
+- [交互式零知识证明 - Chainlink 文章](https://blog.chain.link/interactive-zero-knowledge-proofs/)
+- [第 1 讲：ZKP 入门与历史 - zklearning.org](https://www.youtube.com/watch?v=uchjTIlPzFo)
+- [算术电路简明解释 - Medium](https://medium.com/web3studio/simple-explanations-of-arithmetic-circuits-and-zero-knowledge-proofs-806e59a79785)
+- [扩容很无聊，隐私已死：ZK 证明有什么用？](https://www.youtube.com/watch?v=AX7eAzfSB6w)
 
 ---
 
 ## 相关页面
 
-- [屏蔽池](/using-zcash/shielded-pools) — zk-SNARKs 如何用于 Zcash 价值池
-- [Halo](/zcash-tech/halo) — Zcash 的 zk-SNARK 系统，消除了可信设置
-- [Zcash 中的后量子安全性](/zcash-tech/post-quantum-security) - 未来量子风险如何与 Zcash 密码学相关
-- [Zcash 屏蔽资产](/zcash-tech/zcash-shielded-assets) — 构建于 zk-SNARK 技术之上的 ZSA
-- [什么是 ZEC 和 Zcash](/start-here/what-is-zec-and-zcash) — Zcash 及其隐私模型介绍
-- [谁能看到你的 Zcash 付款？](/start-here/who-can-see-your-zcash-payment) — 哪些内容保持公开，以及屏蔽隐藏了什么
+- [Halo](/zcash-tech/halo) - Orchard背后的证明系统，无需可信设置
+- [屏蔽池](/using-zcash/shielded-pools) - 了解这些 pool 如何使用这些证明
+- [Ironwood](/zcash-tech/ironwood) - 了解Orchard为何现在只能用于花费
+- [Sapling](/zcash-tech/sapling) - Groth16 pool 及其设置仪式
+- [Zcash中的后量子安全](/zcash-tech/post-quantum-security) - 了解未来的量子风险与Zcash密码学有何关联
+- [Zcash屏蔽资产](/zcash-tech/zcash-shielded-assets) - 基于Orchard协议提出的资产
+- [谁能看到你的Zcash Payment？](/start-here/who-can-see-your-zcash-payment) - 了解哪些内容仍然公开，以及屏蔽会隐藏哪些内容

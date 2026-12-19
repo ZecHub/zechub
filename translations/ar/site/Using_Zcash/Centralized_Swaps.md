@@ -72,9 +72,9 @@ ___
 
 ___
 
-### Trocodor
+### Trocador
 
-<img src="/Trocodor.png" alt="Trocodor" width="200" height="100"/>
+<img src="/Trocodor.png" alt="Trocador" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://trocador.app/
 - الوصف: تداول العملات المشفرة بصورة مجهولة. سريع. آمن. بلا بيروقراطية. تتوفر بطاقات خصم مسبقة الدفع.
@@ -90,12 +90,12 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://github.com/firoorg/FiroDEX-Desktop
-- الوصف: مبادلات لامركزية غير موثوقة باستخدام المبادلات الذرية مع FiroDEX!.
+- الوصف: تطبيق سطح مكتب للمبادلات الذرية. لم يعد قيد الصيانة: أرشف Firo مستودع FiroDEX-Desktop، وكان آخر إصدار له 0.8.2-beta (فبراير 2025).
 
 ___
 
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://ff.io
 - الوصف: تبادل فوري وآلي بالكامل للعملات المشفرة باستخدام Lightning Network.
@@ -141,3 +141,12 @@ ___
 
 - الموقع الإلكتروني: https://leodex.io/
 - الوصف: مبادلات عبر السلاسل بلا حساب وبلا KYC. أرسل BTC وETH والمزيد من أي محفظة أو منصة تبادل أو تخزين بارد إلى عنوان إيداع يُستخدم لمرة واحدة، واستلم ZEC — ولا يلزم ربط محفظة.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- الموقع الإلكتروني: https://ghostswap.io/zcash-exchange/
+- الوصف: أجرِ مبادلة ZEC بـ 1,600+ من العملات، بما فيها BTC وETH وUSDT وXMR. لا تحتاج إلى حساب أو بريد إلكتروني أو رفع هوية لبدء المبادلة، وتصل العملات مباشرةً إلى محفظتك. تتوفر مرآة onion لـ Tor.

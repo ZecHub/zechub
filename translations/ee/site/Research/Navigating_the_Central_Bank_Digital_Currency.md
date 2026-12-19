@@ -98,9 +98,9 @@ Gakpɔkpɔ ƒe ame katã ƒe xɔxɔ, si nye mɔkpɔkpɔ ƒe kekeli tsã, kpɔ di
 
 ## Nu Siwo Woaɖo ɖe Asi: Anyigbatata Na Digitɔl Dɔlila
 
-Na ame siwo le yiyi ɖe CBDCs ƒe anyigba si womanya o me la, nu siwo woɖo ɖe asi zu miaƒe kompas.
+Na ame siwo le yiyi ɖe CBDCs ƒe anyigba si womanya o me la, nuƒoɖoawo zu wò kompas.
 1. Bank for International Settlements ([BIS](https://www.bis.org/search?keywords=cbdc))
-2. International Monetary Fund ([IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. International Monetary Fund ([IMF](https://www.imf.org/en/about))
 3. Nunyadɔ ƒe agbalẽwo ([paper](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. Sukul gã ƒe Nyadzɔdzɔ Agbalẽwo ([journal](https://www.bis.org/publ/work976.pdf))
 5. C.E.I ƒe Nyi ([Article](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

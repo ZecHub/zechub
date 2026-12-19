@@ -1,186 +1,110 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# MetaMask Zcash Snap Ntuziaka Njikọ
 
-# Ntuziaka Njikọta MetaMask Zcash Snap
+Jiri ZEC nke nzuzo, nke e chebere echebe, site n'ime MetaMask. Ngwa Zcash Snap, nke ChainSafe mepụtara, nke Hacken nyochara ma depụta na Ndepụta Snaps MetaMask nke gọọmentị, na-agbakwunye akaụntụ Zcash na e-akpa ego gị dị ugbu a. Ị chọghị ngwanrọ Zcash ọzọ dị iche.
 
-> Jide ma ziga ZEC nke e chebere echebe site na mgbatị ihe nchọgharị MetaMask, site n'iji Zcash Snap nke ChainSafe na e-akpa ego weebụ WebZjs.
-
-## Na nkenke
-
-* ChainSafe Zcash Snap na-agbakwunye ZEC nke e chebere echebe [shielded] na MetaMask n’elu kọmputa (Chrome, Edge, Firefox). Ọ dịghị mkpa inwe sọftụwia Zcash iche.
-* A na-enweta igodo Zcash gị site na Mkpuru mgbake [recovery phrase] MetaMask gị. Otu mkpụrụokwu ahụ na-echekwa ma ETH gị ma ZEC gị ugbu a.
-* Ị na-ejikwa ZEC site n’e-akpa ego [wallet] WebZjs na webzjs.chainsafe.dev, ọ bụghị n’ime ndepụta akụ nke MetaMask.
-* Akaụntụ gị na-enweta Adreesị akpa ego [address] ejikọrọ ọnụ, ya mere ndị zitere ego na-akwụ gị n’ime pool kacha nwee Nzuzo [privacy] ha kwadoro.
-* Tinye ego na ya site n’ịgbawe [swap] (dịka ọmụmaatụ ETH gaa na ZEC) ma ọ bụ site n’iwepụ ZEC na exchange gaa na Adreesị akpa ego gị nke e chebere echebe.
-* Mgbake: tinyegharịa MetaMask na Snap, wee bubata Mkpuru mgbake gị dị ugbu a.
-
-## Nkọwa Isianyị
-
-MetaMask Snap bụ obere mgbakwunye e mechiri n'ime sandbox nke na-akụziri MetaMask blockchain [blockchain] ọhụrụ. Zcash Snap, nke ChainSafe wuru ma Hacken nyochara, na-eme ka MetaMask nweta igodo Zcash site na mkpụrụ mgbake [recovery phrase] gị dịbu ma binye aka na Azụmahia [transactions] Zcash.
-
-MetaMask n'onwe ya anaghị egosi nguzozi ZEC. Kama nke ahụ, e-akpa ego webụ WebZjs na-ejikọ na Snap, na-emekọrịta na netwọkụ Zcash site na sava lightwalletd, ma gosi Adreesị akpa ego na nguzozi gị. A na-agbakọ proof nke e chebere echebe na ihe nchọgharị gị site na WebAssembly, nke mere na izipu nwere ike iwe obere oge.
-
-Nzọụkwụ ndị dị n'okpuru na-ekpuchi iwunye Snap, ijikọ WebZjs, itinye ego n'ime e-akpa ego [wallet], izipu na ịnata, na ịlele akụkụ nke Adreesị akpa ego ejikọtara ọnụ gị.
-
-## Ntuziaka zuru ezu
-
-Maka ntụziaka zuru ezu na nkọwa anya, lee [**ntụziaka YouTube a**](https://www.youtube.com/watch?v=UJh9Ilkohdw): 
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/UJh9Ilkohdw"
-    title="Otu esi eji ZEC na Metamask"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
+<div>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Otu esi eji ZEC na Metamask"></iframe>
 </div>
-     
 
-MetaMask ugbu a na-akwado **Zcash nke e chebere echebe (ZEC)** site na **Zcash Snap nke ChainSafe mepụtara**, na-enye gị ohere izipu, ịnata, ma jikwaa ZEC nke onwe gị ozugbo n'ime e-akpa ego nchọgharị gị. **Hacken** enyochala ya ma edepụtala ya na **akwụkwọ ndekọ Snaps gọọmenti nke MetaMask**, ọ chọghị **ngwanrọ Zcash dị iche** - naanị MetaMask na Snap.
+## Tupu ịmalite
 
----
+- **MetaMask na kọmputa desktọpụ.** Ngwa mgbakwunye maka Chrome, Edge ma ọ bụ Firefox, ga-abụ nke [kacha ọhụrụ](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) ka o nwee ike ịkwado Snaps.
+- **Nkebiokwu mgbake echekwara n'ebe ọzọ.** Snap na-ewepụta igodo Zcash gị site na akaụntụ MetaMask gị.
+- **Njikọ kwụsiri ike.** E-akpa ego ahụ kwesịrị imekọrịta na netwọk Zcash.
+- **Ego.** ETH iji Mgbawe [swap] ya maka ZEC, ma ọ bụ ZEC e si na exchange wepụta.
 
-## **Ihe ndị a chọrọ tupu amalite**
+> **Chekwaa nkebiokwu mgbake gị.** Ọ na-achịkwa ma ETH gị ma ZEC gị.
 
+## 1. Wụnye Zcash Snap
 
-> [**Mgbakwunye MetaMask**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/) (naanị na kọmputa) - Chrome, Edge, ma ọ bụ Firefox.
-> Akaụntụ MetaMask - Chekwaa Mkpuru mgbake gị; Snap na-enweta igodo Zcash site na ya.  
-> Njikọ Ịntanetị kwụsiri ike - Maka ịmekọrịta na netwọk Zcash.  
-> Ego - ETH iji gbaa maka ZEC ma ọ bụ ZEC sitere na exchange.
+1. Mepee [MetaMask Ndekọ Snaps](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).
+2. Chọta **Zcash Shielded Wallet** (e depụtakwara ya dịka **WebZjs Zcash Snap**) nke ChainSafe bipụtara.
+3. Pịa **Tinye na MetaMask**.
+4. Nyochaa ma kwado ikike ndị a: **Jikwaa akaụntụ Zcash** na **Chekwaa data na ngwaọrụ gị**.
 
-> **Ndụmọdụ:** Chebe mkpụrụokwu mgbake MetaMask gị - ọ na-achịkwa ma ETH ma ZEC.
+![Installing the Zcash Snap from the MetaMask Snaps Directory](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
----
+## 2. Tinye netwọk (ọ bụrụ na ịchọrọ)
 
-## **1. Wụnye Snap Zcash**
+Itinye netwọk abụghị iwu. Ọ na-enye MetaMask nkọwa netwọk na njikọ ndị na-eduga na ndị nyocha. Na MetaMask, họrọ **Tinye netwọk** ma tinye ụkpụrụ ndị dị n'okpuru.
 
-1. Gaa na [**akwụkwọ ndekọ Snaps MetaMask**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).  
-2. Chọọ [**"Zcash Shielded Wallet"**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/) ma ọ bụ [**"WebZjs Zcash Snap"**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).  
-3. Pịa **Wụnye/Tinye na MetaMask**.
-4. Nabata ikike dịka:
-   ```
-      Manage Zcash accounts 
-      Store data on your device
-   ```
+**BNB Smart Chain**
 
-![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+| Ebe | Uru |
+| --- | --- |
+| Aha | BNB Smart Chain |
+| URL RPC | `https://bsc-dataseed.binance.org` |
+| ID chain | 56 |
+| Akara | BNB |
+| Onye nyocha block | `https://bscscan.com` |
 
+![Adding a custom network in MetaMask](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
 
----
+**Zcash Mainnet**
 
-## **2. (Nhọrọ) Tinye Netwọk Zcash**
+| Ebe | Uru |
+| --- | --- |
+| Aha | Zcash Mainnet |
+| URL RPC | `https://zjs.zec.rocks` |
+| Akara | ZEC |
 
-Na MetaMask, họrọ **Tinye Netwọk** ma tinye:
+`https://zjs.zec.rocks` bụ sava lightwalletd dakọtara na WebZjs (gRPC-web), nke zec.rocks (@emersonian) na-arụ. Maka testnet, jiri `https://zjs.zec.rocks/testnet`. Ọ bụrụ na unu na-elekọta e-akpa ego web WebZjs n'onwe unu, tọọ uru a ka ọ bụrụ `LIGHTWALLETD_PROXY`.
 
-Maka **BNB SmartChain**;
-```markdown
--  Name: BNB Smart Chain
--  RPC URL: https://bsc-dataseed.binance.org
--  Chain ID: 56
--  Symbol: BNB
--  Block Explorer URL: https://bscscan.com
-```
-Nke a na-enyere ozi netwọk na njikọ explorer aka.
-![Add-a-custom-Net....](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
+## 3. Jikọọ na e-akpa ego WebZjs
 
-Maka **Mainnet Zcash**;
-```markdown
-- Name: Zcash Mainnet  
-- RPC URL: https://zjs.zec.rocks 
-- Symbol: ZEC
-```
-`https://zjs.zec.rocks` bụ sava lightwalletd dakọtara na WebZjs (gRPC-web) nke [zec.rocks](https://zec.rocks) (@emersonian) na-agba. Maka testnet, jiri `https://zjs.zec.rocks/testnet`. Ọ bụrụ na ị na-agba e-akpa ego weebụ WebZjs n'onwe gị, nke a bụ uru a ga-edobe dịka `LIGHTWALLETD_PROXY`.
+1. Gaa na [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).
+2. Pịa **Jikọọ na MetaMask Snap**.
 
----
+![WebZjs wallet connection screen](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
-## **3. Jikọọ na ChainSafe WebZjs Wallet**
+3. Kwado njikọ ahụ na MetaMask.
+4. Nyochaa nchịkọta akaụntụ gị; ọ na-egosi Adreesị Ọdịdị-n'otu gị na Adreesị akpa ego Oha [transparent] gị.
+5. Chere ka mmekọrịta ahụ gwụ tupu i jiri e-akpa ego ahụ.
 
-1. Gaa na [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).  
-2. Pịa **Jikọọ MetaMask Snap**.  
+![Account summary with Unified and Transparent addresses](/content-images/r17c_Mhdel-f4963826d5.webp)
 
-![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+## 4. Tinye ego n'ime e-akpa ego gị
 
-3. Nabata njikọ ahụ.  
-4. Lelee nchịkọta akaụntụ Zcash gị, gụnyere:
-   - Adreesị ejikọrọ ọnụ na Adreesị Oha
+- **Mgbanwe ETH ka ọ bụrụ ZEC.** Jiri ọrụ dịka LeoDex ma ziga ZEC ahụ na Adreesị akpa ego gị nke e chebere echebe.
+- **Wepụ ego na exchange.** Ziga ZEC ị zụtara na Adreesị akpa ego WebZjs gị nke e chebere echebe.
 
-![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
+![Swapping ETH for ZEC with LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
+> **Nọgide na-eji nke e chebere echebe.** Jiri Adreesị akpa ego gị nke e chebere echebe ka i nweta Nzuzo [privacy] zuru oke.
 
-5. Chere ka mmekọrịta kwụsị.
+## 5. Zipu ma nata ZEC
 
+1. Na WebZjs, mepee **Nyefee Ọnụ Ego**.
+2. Tinye **Adreesị akpa ego onye nnata nke e chebere echebe** na **ọnụ ego**.
 
+![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
+3. Kwenye Azụmahia ahụ site n'iji MetaMask bịanye aka na ya.
 
----
+Ego anatara ga-apụta na WebZjs ozugbo e kwadoro Azụmahia ahụ.
 
-## **4. Tinye Ego na E-akpa Ego Gị**
+## 6. Nyochaa ma dozie nsogbu
 
-> **Gbanwee ETH -> ZEC** - Jiri ọrụ dịka **LeoDex** wee zipu ya na adreesị nke e chebere echebe gị.  
-> **Mwepụ na Exchange** - Wepụ ZEC ị zụtara gaa na adreesị WebZjs nke e chebere echebe gị.  
+MetaMask anaghị edepụta ZEC ozugbo, ya mere lelee **WebZjs** ka ị hụ ego fọdụrụnụ emelitere. Ọ bụrụ na ihe adịghị aga nke ọma:
 
-![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
+- Kwenye na ị wụnyere ChainSafe Snap nke gọọmentị.
+- Lelee ma ntọala netwọk gị ziri ezi.
+- Lelee ma usoro Adreesị akpa ego ahụ ziri ezi.
+- Ọ bụrụ na ọ dị mkpa, jikọọ ọzọ site na **Jikọọ na Snap**.
 
+> **Ndụmọdụ nchekwa.** Wụnye naanị ChainSafe Snap nke e nyochara, ma nyochaa ikike ya tupu i kwado ha.
 
-> => Jiri adreesị nke e chebere echebe (z) maka **Nzuzo (privacy) zuru ezu**.
+## 7. Lelee akụkụ dị iche iche nke Adreesị akpa ego gị
 
----
+1. Mepee ngalaba **Nnata**. A na-egosi Adreesị Ọdịdị-n'otu gị na mbụ.
+2. Detuo ya ma mado ya na ogwe ọchụchọ nke [ZecBlock](https://zecblock.com).
+3. Onye nyocha ahụ na-edepụta akụkụ niile nke Adreesị Ọdịdị-n'otu: Adreesị Orchard, Adreesị Sapling na Adreesị Oha.
 
-## **5. Zipu / Nata ZEC**
+![Unified Address components in the block explorer](/content-images/SyPR2f2_gg-3907c5bf58.webp)
 
-1. Na **WebZjs**, gaa na **Nyefee Nha Ego**.  
-2. Tinye:
-```
-   - Shielded recipient address  
-   - Amount
-```
-   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
+## Ihe dị mma ịmara
 
-4. Kwenye Azụmahia ahụ na MetaMask (binyere Azụmahia ahụ aka).  
-5. Ego ị natara ga-apụta na WebZjs mgbe nkwenye gasịrị.
-
----
-
-## **6. Nyochaa / Dozie Nsogbu**
-
-> Lelee **WebZjs** maka nha ego emelitere **(MetaMask edepụtabeghị ZEC ozugbo)** .  
-> Ọ bụrụ na nsogbu emee:
-  ```
-  - Confirm you have the official ChainSafe Snap.  
-  - Check correct network settings.  
-  - Ensure correct address format.  
-  - Reconnect via **Connect Snap** if needed.
-  ``` 
-
-> **Ndụmọdụ Nchekwa:** Naanị wụnye **ChainSafe Snap enyochala**; nyochaa ikike tupu ịnakwere.
-
----
-
-## **7. Lelee Akụkụ Adreesị**
-
-1. Gaa na ngalaba **Nata** - Adreesị Ejikọrọ Ọnụ gị ga-egosi na ndabara.  
-2. Detuo Adreesị Ejikọrọ Ọnụ ahụ ma gaa na [Zcash Block Explorer](https://mainnet.zcashexplorer.app/).  
-3. Tapawa Adreesị Ejikọrọ Ọnụ gị n'ime ogwe ọchụchọ.  
-4. Ugbu a ị ga-ahụ akụkụ niile nke Adreesị Ejikọrọ Ọnụ, nke gụnyere:
-``` 
-   Orchard Address  
-   Sapling Address  
-   Transparent Address
-``` 
-
-![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
-
-
-
----
-
-## **Ndetu Ndị Ọzọ**
-
-> Jiri [**ụdị MetaMask kachasị ọhụrụ**](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) - mwepụta ọha na-akwado Snaps.  
-> proof nke e chebere echebe nwere ike iwe oge, WebAssembly na-eme mgbakọ n'ime nchọgharị.  
-> Iweghachite dị mfe,wụnye MetaMask na Snap, wee bubata mkpụrụ dịbu adị gị.  
-> Snap na-eji **ZEC nke e chebere echebe** na ndabara, adreesị Oha **abụghị isi ebumnuche**.  
-> Jiri [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app) maka nkwenye Azụmahia.
+- Proof nke e chebere echebe nwere ike iwe obere oge. WebAssembly na-eme mgbakọ ahụ n'ime ihe nchọgharị gị.
+- Iweghachite dị mfe: wụnye MetaMask na Snap, ma bubata Mkpuru mgbake [seed phrase] ị nwere ugbu a.
+- Snap na-eji ZEC nke e chebere echebe dịka ntọala mbụ. Adreesị akpa ego Oha abụghị ihe ọ na-elekwasị anya.
+- Jiri [zecblock.com](https://zecblock.com) kwenye Azụmahia.

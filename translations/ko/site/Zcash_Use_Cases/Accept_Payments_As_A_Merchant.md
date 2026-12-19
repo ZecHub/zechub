@@ -1,129 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> 상인으로서 Zcash를 사용해 결제 수락하기
+# ZECZcash로 가맹점 결제 받기
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  초보자 - 5분
-</span>
+<span>초급 - 5분</span>
 
-## TL;DR
+매장에서 ZEC을 받으면서 수익, 고객의 구매 내역 또는 주문 기록을 공개하지 않을 수 있습니다. 투명(transparent) 블록체인(blockchain)에서는 누구나 이 세 가지를 모두 읽을 수 있습니다. 거래정보 보호(shielded) Zcash payment는 누가 결제했는지, 누가 받았는지, 금액이 얼마인지 전혀 드러내지 않으므로 회계 장부는 계속 본인만 관리할 수 있습니다.
 
-- 가리킨 주소를 사용해 결제 수락하기
-- 고객의 거래 데이터 노출 방지하기
-- 메모나 오프체인 시스템을 이용해 주문 추적하기
-- 사업 수익 보호하기
+이 가이드는 사업 정보를 대중에게 공개하지 않고 암호화폐 결제를 받으려는 온라인 상점, 서비스 제공업체, 소규모 사업자를 위한 안내서입니다.
 
-<br/>
+## 거래정보 보호 결제가 가맹점에 적합한 이유
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 이 가이드는 누구에게 적합한가요?
+공개 블록체인에서는 모든 판매 내역이 공개 정보가 됩니다. 누군가 결제 주소를 알게 되면 매출, 가장 바쁜 날, 재방문 고객을 추적할 수 있고, 고객의 구매 내역을 지갑의 나머지 거래 내역과 연결할 수도 있습니다.
 
-- 온라인 상인
-- 서비스 제공자
-- 소규모 기업
-- 암호화폐 친화적인 매장
+거래정보 보호(Shielded) Zcash payments는 발신자와 수신자, 금액을 암호화합니다. 고객은 구매 내역을 비공개로 유지할 수 있으며, 경쟁업체는 체인에서 귀하의 수입을 확인할 수 없습니다.
 
-<br/>
+## 필요한 항목
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 문제점
+- 거래정보 보호 Zcash와 통합 주소를 지원하는 지갑입니다. [지갑 디렉터리](/wallets)를 참조하세요.
+- 결제 세부 정보를 표시하는 방법입니다. 소량의 주문에는 수동으로 처리하고, 주문이 많은 상점에는 결제 처리 서비스를 이용할 수 있습니다.
+- 각 결제를 주문과 간단히 연결하는 방법입니다.
 
-전통적인 암호화폐 결제는 다음과 같은 정보를 노출시킵니다:
-- 고객의 구매 행동
-- 상인의 수익
-- 거래 내역
+## 결제 받는 방법
 
-이로 인해 다음과 같은 문제가 발생합니다:
-- 고객의 프라이버시 손실
-- 경쟁사 정보 유출
-- 원치 않는 재무 투명성
+### 1단계: 결제 방식을 선택하세요
 
-<br/>
+주문이 일주일에 몇 건뿐이라면 지갑만으로 충분합니다. 온라인 상점이라면 송장을 생성하고 결제를 확인해 주는 결제 처리 서비스를 이용하세요. [BTCPay Server Zcash 플러그인](/guides/btcpayserver-zcash-plugin)과 위키에 소개된 [결제 지원 서비스](/payment-processors)는 모두 거래정보 보호 결제를 지원합니다.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Zcash의 장점
+### 2단계: 거래정보 보호 수신 주소를 만드세요
 
-Zcash는 다음과 같은 기능을 제공합니다:
-- 고객 결제를 비공개로 처리
-- 수익 추적을 비밀리에 수행
-- 사업 활동 보호
+거래정보 보호 수신 주소가 포함된 통합 주소를 생성하고, 이를 투명 주소와 분리해 두세요. 지갑에서 주문마다 새 주소를 만들 수 있다면 그렇게 하세요. 그러면 주문마다 전용 주소가 생겨 별도의 도구 없이도 결제를 구분할 수 있습니다.
 
-<br/>
+### 3단계: 결제 안내를 명확하게 표시하세요
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 필요한 사항
+각 주문마다 고객에게 다음 정보를 제공하세요.
 
-- 가리킨 거래를 지원하는 Zcash 지갑
-- 간단한 결제 흐름 (수동 또는 통합)
-- 선택사항: 주문 추적 시스템
+- 주소를 텍스트와 QR 코드로 표시
+- ZEC로 정확한 금액을 표시하고, 안내한 가격의 유효 기간을 명시
+- 메모를 추가하도록 하려면 주문 참조 번호 제공
 
-<br/>
+### 4단계: 결제를 주문과 연결하세요
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 단계별 가이드
+신뢰도가 높은 순서대로 다음 방법 중 하나를 사용하세요.
 
-### 단계 1: 결제 주소 설정하기
+- 주문마다 별도의 주소 사용
+- 주문마다 고유한 금액 사용
+- 주문 ID를 담은 메모 사용. 예를 들어 주문 #4821
 
-- 가리킨 (z) 주소 생성
-- 이 주소를 사용해 결제 수락
+송금인이 메모를 추가해야 하는 것은 아니므로 메모만으로 결제를 확인하지 마세요.
 
-### 단계 2: 결제 지침 표시하기
+### 5단계: 결제를 확인하세요
 
-각 거래에 대해:
-- z주소 표시
-- 결제 금액 제공
-- 메모 참조 포함(선택사항)
+지갑이나 결제 처리 서비스에서 들어오는 거래정보 보호 결제를 확인한 뒤 주문과 연결하세요. Zcash는 약 75초마다 블록을 생성합니다. 상품을 발송하기 전에 필요한 확인 횟수를 정하고, 금액이 큰 주문에는 더 많은 확인을 요청하세요.
 
-### 단계 3: 주문 추적하기
+### 6단계: 장부를 관리하세요
 
-사용 방법:
-- 메모 (예: 주문 번호)
-- 또는 오프체인 추적 (데이터베이스, 스프레드시트)
+회계 관리를 위해 장부를 공개할 필요는 없습니다. viewing key를 사용하면 회계사에게 들어오는 결제 내역을 읽기 전용으로 공개할 수 있으며, 회계사는 이 키로 자금을 사용할 수 없습니다. [기록 관리 가이드](/zcash-use-cases/keeping-records-with-shielded-zec)에서 설정 방법을 설명합니다.
 
-예시:
-- 주문 #4821
+## 피해야 할 흔한 실수
 
-### 단계 4: 결제 확인하기
+- **투명 주소로 결제 받기.** 금액과 거래 내역이 공개됩니다.
+- **거래 ID나 결제 증명을 공개적으로 게시하기.** 증명을 공유하면 고객을 특정 결제와 연결할 수 있습니다.
+- **고객 신원을 온체인 데이터와 연결하기.** 주문 정보는 공개 게시물이 아니라 자체 시스템에 보관하세요.
+- **메모만으로 결제를 확인하기.** 고객이 메모를 잊을 수 있으므로 주문별 주소나 금액도 함께 사용하세요.
+- **거래정보 보호 매출을 투명 주소로 보내기.** 자금이 이동할 때 금액이 드러납니다.
 
-- 수신된 가리킨 거래 감시
-- 메모나 금액을 기반으로 주문 매칭
-
-### 단계 5: 프라이버시 관리 유지하기
-
-- 공개적으로 주소 재사용 피하기
-- 거래 내역 노출 방지
-- 필요 시 다른 사업 부서에 대한 별도 지갑 사용
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 피해야 할 일반적인 실수
-
-- 결제에 투명 주소 사용
-- 거래 증명을 공개적으로 게시
-- 고객 신분을 블록체인 데이터와 연결
-- 결제 추적 미흡
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 결과
-
-이제 다음과 같은 작업을 수행할 수 있습니다:
-- 비공개 결제 수락
-- 고객 보호
-- 사업 데이터의 기밀 유지
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 관련 링크
+## 관련 문서
 
 - [지갑](/wallets)
-- [누가 당신의 Zcash 결제를 볼 수 있나요](/start-here/who-can-see-your-zcash-payment)
+- [결제 지원 서비스](/payment-processors)
+- [내 Zcash payment](/start-here/who-can-see-your-zcash-payment)를 누가 볼 수 있나요
 
-<br/>
+## 진행 상황
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 진행 상황
+**8단계 중 4단계**
 
-**6단계 중 4단계**
-
-이제 사업용으로 비공개 결제 흐름을 실행할 수 있습니다.
-
-<br/>
+이제 사업에서 비공개 결제 방식을 운영할 수 있습니다.
 
 ## 다음 단계
 
-- [비공개 커뮤니티 금고 운영하기](/zcash-use-cases/private-community-treasury)
-<br/>
+- [비공개 커뮤니티 공동 기금 운영하기](/zcash-use-cases/private-community-treasury)

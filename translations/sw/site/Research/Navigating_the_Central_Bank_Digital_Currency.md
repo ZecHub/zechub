@@ -101,7 +101,7 @@ Ujumuishi wa kifedha, uliokuwa mwanga wa matumaini, unakabiliwa na vivuli vya ub
 
 Kwa wale wanaoingia katika eneo lisilojulikana la CBDCs, rasilimali huwa dira yenu.
 1. Benki ya Makazi ya Kimataifa ([BIS](https://www.bis.org/search?keywords=cbdc))
-2. Mfuko wa Fedha wa Kimataifa ([IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. Mfuko wa Fedha wa Kimataifa ([IMF](https://www.imf.org/en/about))
 3. Makala za utafiti ([paper](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. Majarida ya kitaaluma ([journal](https://www.bis.org/publ/work976.pdf))
 5. Makala ya C.E.I  ([Article](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

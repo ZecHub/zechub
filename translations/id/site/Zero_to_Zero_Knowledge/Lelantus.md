@@ -1,129 +1,63 @@
 # Zero to Zero Knowledge: Protokol Lelantus
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Hari ini kita akan melihat **Lelantus**!
+Lelantus adalah protokol privasi yang diperkenalkan pada 2019. Protokol ini dikembangkan dari Zerocoin dan digunakan oleh Firo (sebelumnya Zcoin) untuk transaksi privat on-chain. Firo telah menghentikan penggunaan Lelantus V1.0 dan beralih ke penerusnya, Spark. Halaman ini menjelaskan gagasan di balik Lelantus, alasan Firo menggantikannya, dan perbandingan keduanya dengan Zcash.
 
-Dirilis pada tahun 2019, protokol ini dibangun berdasarkan Zerocoin. Protokol ini digunakan dalam mata uang **Firo** (sebelumnya Zcoin) untuk memungkinkan transaksi on-chain yang privat. Protokol ini menyerupai Zcash dalam beberapa hal tetapi sangat berbeda dalam sebagian besar aspek lainnya.
+## Status
 
-![Lelantus intro](/content-images/Fsk18DgXsAEc0Ob-a8cd9a85d1.webp)
+| Protokol | Status, menurut Firo |
+|---|---|
+| Lelantus V1.0 | Dihentikan. Pencetakan baru tidak lagi dimungkinkan. Periode penebusan untuk koin yang dimiliki sebelum 18 Januari 2024 ditutup pada blok 1.223.500, sekitar 20 Desember 2025. |
+| Spark | Aktif di mainnet sejak 18 Januari 2024. Saat ini, Spark adalah protokol transaksi privat milik Firo. |
 
----
+Detail dan tanggalnya tercantum dalam pengumuman Firo: [Spark is live](https://firo.org/2024/01/18/spark-is-live.html) dan [Lelantus V1.0 redemption period closing](https://firo.org/2025/11/28/lelantus-v1-closing.html).
 
-## Fondasi Protokol Zcash vs Firo
+## Asal-usulnya
 
-- **Zcash** - Dibangun di atas protokol **Zerocash**  
-- **Firo (Zcoin)** - Dibangun di atas protokol **Zerocoin**
+Zcash dan Firo berawal dari fondasi yang berbeda. Zcash dikembangkan dari protokol **Zerocash** dan zk-SNARKs. Firo dikembangkan dari **Zerocoin**, dan protokol privasinya berkembang secara bertahap:
 
-![Zerocash vs Zerocoin comparison](/content-images/Fsk2Fk7WcAA81ty-92158edf6b.webp)
+1. **Zerocoin**: desain awal; soundness-nya kemudian berhasil dibobol.
+2. **Sigma**: menghilangkan trusted setup, tetapi hanya memungkinkan pencetakan dalam denominasi tetap.
+3. **Lelantus**: menghilangkan denominasi tetap.
+4. **Spark**: penerus Lelantus, dengan alamatnya sendiri dan desain proof modular.
 
----
+## Masalah pada Sigma
 
-## Evolusi Protokol Privasi Firo
+Pengguna Sigma hanya dapat mencetak koin dalam denominasi tetap. Hal ini membagi set anonimitas berdasarkan denominasi sehingga ukuran setiap set menjadi lebih kecil. Hal ini juga membuka peluang analisis waktu antara pencetakan dan penebusan di kemudian hari, serta masalah "uang kembalian tercemar", yaitu ketika uang kembalian dari suatu pembelanjaan dapat ditautkan kembali ke inputnya.
 
-Serupa dengan Zcash, Firo menggunakan alamat terlindungi untuk mencapai pembayaran anonim.
+## Cara Lelantus meningkatkan privasi
 
-**Lini Masa:**
-- **Zerocoin** - Keandalan (soundness) terbukti cacat
-- **Sigma** - Sistem denominasi tetap
-- **Lelantus 1.0** - Kurang memiliki proof keamanan yang tepat
+Lelantus memungkinkan pengguna mencetak koin dengan nilai berapa pun ke dalam satu set yang lebih besar, sehingga:
 
-![Protocol evolution](/content-images/Fsk2NdaWAAAKVgH-f84ae27c48.webp)
+- menghilangkan set anonimitas untuk setiap denominasi,
+- mengurangi serangan analisis waktu antara pencetakan dan penebusan,
+- menghilangkan masalah uang kembalian tercemar karena penebusan sebagian mempertahankan sisa nilai dan menyembunyikan jumlahnya.
 
----
+## Gagasan utama
 
-## Batasan Protokol Sigma
+- **Komitmen koin.** Komitmen koin adalah komitmen dengan penyamaran ganda terhadap nomor seri dan nilai koin. Fungsinya serupa dengan sebuah note di Zcash. Komitmen ini dipublikasikan di ledger saat koin dibuat.
+- **Basecoin menjadi zerocoin.** Pengguna berpindah antara "basecoin" transparan dan koin privat. Seperti di Zcash, transaksi transparan merupakan pilihan yang dibuat secara eksplisit.
+- **Proof satu-dari-banyak.** Proof ini memungkinkan pembelanja membuktikan bahwa satu komitmen dalam suatu set besar adalah miliknya dan memperoleh nilai yang diperlukan untuk memeriksa saldo, tanpa mengungkapkan komitmen yang mana dan tanpa trusted setup. Teknik terkait muncul dalam riset Monero (lihat [CryptoNote](/zero-to-zero-knowledge/cryptonote)).
+- **Dandelion++.** Firo menyembunyikan alamat IP node yang menyiarkan transaksi. Dalam fase stem, transaksi dikirim ke satu peer acak; dalam fase fluff, transaksi beralih ke mekanisme gossip normal sehingga asalnya sulit dilacak.
 
-Protokol Σ (Sigma) yang digunakan pada versi awal Zcoin/Firo memiliki batasan utama: pengguna hanya dapat mencetak denominasi tetap.
+## Spark: penerusnya
 
-Hal ini menciptakan set anonimitas yang lebih kecil dan membuka peluang bagi serangan timing antara operasi mint dan redeem (ditambah dengan masalah "tainted change").
+Spark dirancang untuk menyembunyikan pengirim, penerima, dan jumlah transaksi. Menurut Firo, Spark menggunakan serangkaian proof zero-knowledge modular yang masing-masing mencakup properti tertentu, bukan satu circuit kompleks, dan tidak memerlukan trusted setup. Spark memiliki format alamat sendiri yang terpisah dari alamat Firo transparan.
 
-![Sigma denominations](/content-images/Fsk2fxfWcAMUBDo-333a8f9df3.webp)
+Pada Agustus 2026, Firo mengungkapkan kerentanan yang memengaruhi pembelanjaan Spark dengan banyak input dan menerbitkan mitigasi. Baca laporan [Firo](https://firo.org/2026/08/13/spark-vulnerability-mitigated.html) untuk mengetahui detail dan status tindak lanjutnya, karena masalah tersebut masih dalam proses penyelesaian saat laporan itu diterbitkan.
 
----
+## Perbandingan dengan Zcash
 
-## Bagaimana Lelantus Meningkatkan Privasi
+| | Firo (Lelantus, kini Spark) | Pool terlindungi Zcash |
+|---|---|---|
+| Fondasi | Garis keturunan Zerocoin | Garis keturunan Zerocash |
+| Sistem proof | Proof satu-dari-banyak dan proof zero-knowledge lainnya; tanpa trusted setup | zk-SNARKs (Orchard menggunakan Halo 2, tanpa trusted setup) |
+| Set penyamaran | Set koin yang besar | Setiap note dalam pool terlindungi |
+| Transaksi transparan | Opsional, dipilih secara eksplisit | Opsional, dipilih secara eksplisit |
 
-**Lelantus** menyelesaikan masalah denominasi tetap dengan memungkinkan pencetakan dari satu set yang lebih besar.
+## Bacaan lanjutan
 
-Manfaat utama:
-- Menghilangkan set anonimitas denominasi tetap
-- Mengurangi serangan timing antara burn/redeem
-- Menghapus masalah kembalian yang tercemar
-
-**Batasan**: Ukuran set saat ini dibatasi maksimal **65.000 koin**.
-
-![Lelantus advantages](/content-images/Fsk2wK3X0AA6MEe-06f29b3621.webp)
-
----
-
-## Komitmen Koin
-
-**coin commitment** adalah komitmen double-blinded yang menyandikan nomor seri koin dan nilai koin.
-
-Ini berfungsi secara serupa dengan **Notes** di Zcash.
-
-Komitmen koin dipublikasikan dan disimpan di dalam ledger saat koin dibuat (melalui transaksi Mint atau Spend).
-
-![Coin commitment diagram](/content-images/Fsk3AWNX0AIHya8-0ed01a73c1.webp)
-
----
-
-## Model Basecoin < - > Zerocoin
-
-Lelantus menggunakan model klasik **basecoin < - > zerocoin**.
-
-**Fitur penting**: Penebusan parsial kini dimungkinkan dengan tetap menjaga sisa saldo dan jumlah tetap tersembunyi.
-
-Seperti Zcash, transaksi transparan harus dipilih secara eksplisit oleh pengguna.
-
-![Lelantus flow](/content-images/Fsk3HrjXgAMgqmX-4d727febf5.webp)
-
----
-
-## One-of-Many Proofs
-
-Lelantus menggunakan **One-of-Many Proofs** untuk mengekstrak nilai input yang diperlukan guna membuktikan saldo tanpa mengungkapkan asal usul input - dan tanpa memerlukan trusted setup.
-
-Proof ini juga digunakan dalam **Triptych** (disebutkan dalam utas CryptoNote kami).
-
-![One-of-Many Proofs](/content-images/Fsk3Z0nWIAAPD4k-b76f087018.webp)
-
----
-
-## Privasi Lapisan Jaringan: Dandelion++
-
-node Firo menggunakan Network Magic yang sama dengan Magicbean milik Zcash.
-
-Seperti Monero, Firo menerapkan **Dandelion++** untuk menambah privasi dengan mengaburkan alamat IP dari penyiar transaksi.
-
-**Fase Dandelion++:**
-- **Fase Stem** - Transaksi diteruskan ke satu node acak alih-alih ke semua peer
-- **Fase Fluff** - Dimulai secara acak, kemudian beralih ke mode gossip normal
-
-Hal ini membuatnya jauh lebih sulit untuk melacak asal usul sebuah transaksi melalui analisis jaringan.
-
-![Dandelion++ explanation](/content-images/Fsk4A8VWcAU84MR-538b054cab.webp)
-
----
-
-## Masa Depan: Lelantus-Spark
-
-**Lelantus-Spark** (direncanakan untuk akhir 2023) memperkenalkan dua tingkat visibilitas opsional menggunakan **derivasi gaya ZIP-32** dan alamat yang terdiversifikasi.
-
-Ini juga akan menambahkan dukungan untuk:
-- Multisig
-- Aset Konfidensial yang Ditentukan Pengguna
-
-Fitur-fitur ini sejajar dengan Zcash Shielded Assets.
-
-![Lelantus-Spark announcement](/content-images/Fsk4jXeXsAACQ3h-b53294b16e.webp)
-
----
-
-**Thread Asli oleh ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1641902859800150017
-
----
-
-*Halaman ini disusun dari utas asli Zero to Zero Knowledge untuk wiki ZecHub.*
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): seri lengkap
+- [Pool terlindungi](/using-zcash/shielded-pools): cara kerja pool milik Zcash
+- [Teknologi Firo](https://firo.org/about/tech/): penjelasan protokol dari Firo sendiri
