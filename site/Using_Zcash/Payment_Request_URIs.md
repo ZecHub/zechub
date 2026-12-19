@@ -9,7 +9,7 @@
 * A payment request URI is a link that starts with `zcash:` and carries the details of a payment: the address, the amount, and an optional memo.
 * Shared as a QR code or a clickable link, it lets your wallet fill in the payment for you. You check the details and approve.
 * [ZIP 321](https://zips.z.cash/zip-0321) defines the format. It grew out of Bitcoin's BIP 21.
-* One request can pay several recipients in a single transaction.
+* One request can pay several recipients in a single transaction, but not every wallet accepts that.
 * ZecHub hosts a payment widget and a generator, so a shop can add a Zcash payment button without writing the URI by hand.
 
 ## Core Explanation
@@ -136,6 +136,8 @@ Two more fields exist beyond the table above. `message` is a description of the 
 ### Paying several people at once
 
 Each extra payment gets an index number added to its parameter names, for example `address.1`, `amount.1` and `memo.1`. The wallet builds one transaction that pays everyone on the list. This is useful for a checkout that splits a payment, or for a group of donations sent together.
+
+Not every wallet accepts these requests. ZODL for Android refuses a request with more than one payment from [version 3.22.0](https://github.com/zodl-inc/zodl-android/releases/tag/3.22.0-4021) (November 30, 2026) and shows "Multi-recipient payment requests are not supported." Before that version it showed only the first payment for review, while every payment in the request was signed and sent. Before you use a multi-recipient request at a checkout, test it with the wallets your payers use.
 
 ### Where the format came from
 
