@@ -48,6 +48,7 @@
 - Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | Testnet Support
 - Nym Mixnet: Supported
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -74,6 +75,7 @@
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: CrossPay | Multi Coin | Spend before Sync | Swaps | ZNS Names
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -114,6 +116,7 @@
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
@@ -360,6 +363,7 @@
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: DApp Connections | Lending & Borrowing | Swaps | ZNS Names | Voting
 - NU7: Compatible
+- NU8: Compatible
 - Source: Open Source
 
 ---
