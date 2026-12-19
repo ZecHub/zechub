@@ -79,6 +79,16 @@ Three states that are not the same:
 
 A merged contribution does not by itself approve a reward. An approved reward is not a completed payment.
 
+#### Which address should I use for a bounty?
+
+Use a mainnet [Unified Address](/using-zcash/unified-addresses) that can receive shielded ZEC. An exchange may accept deposits **from** a shielded wallet while giving you a transparent deposit address. That address cannot receive a bounty.
+
+1. In your Zcash wallet, open **Receive**. Choose a shielded Unified Address if the wallet offers one. A mixed address also works if it includes a shielded receiver.
+2. Sign in to [ZEC Bounties](https://bounties.zechub.wiki/login). Choose **Hunter** if you plan to take on work yourself. [The role choice is permanent](https://bounties.zechub.wiki/docs/getting-started) for a normal account.
+3. Paste the address or scan its QR code in the address prompt or **Profile**. Compare the full address with your wallet before saving. Keep your recovery phrase and spending key private.
+
+If the board rejects a `t1` or `t3` address, return to your wallet and select a Unified Address. Check the [accepted address types](https://bounties.zechub.wiki/docs/addresses) if you still see an error. You can change your address in **Profile**. The board uses the address on file [when payment runs](https://bounties.zechub.wiki/docs/faq).
+
 #### Dev Work
 
 Any approved dev work that helps build the Zcash ecoystem. This can include our wiki, new wallets, or any application you can think of.
