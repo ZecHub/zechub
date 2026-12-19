@@ -208,6 +208,11 @@ A privacy-focused static website that aggregates Zcash news, statistics, and edu
 A retro-style desktop interface that combines various Zcash ecosystem tools and information into one application. It includes a blockchain explorer, mempool viewer, network statistics, historical charts, shielded pool information, mining tools, a Unified Address decoder, calculator, games, terminal, and other utilities.  
 [Visit](https://www.zec-os.com/)
 
+### CoinStats API
+REST API for ZEC prices and market data from 200+ exchanges, plus ZEC balances for transparent Zcash addresses (t1 and t3, connection ID `zcash-wallet`). Shielded balances are private and are not covered. The free plan includes 20,000 credits per month.  
+[Visit](https://coinstats.app/api)  
+[Docs](https://coinstats.app/api-docs/wallet/other-chains)
+
 ---
 
 ## Identity, Names, and User Experience
