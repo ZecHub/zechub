@@ -6,7 +6,7 @@
 
 [Visit website](https://valargroup.dev/)
 
-<img width="200" height="200" alt="254678133" src="/content-images/0dc8c697-bcad-492a-b024-89b502d27af4-4c0d4552c2.webp" />
+<img width="200" height="200" alt="Valar Group emblem with a gold V and a Z cutout on a black background." src="/content-images/0dc8c697-bcad-492a-b024-89b502d27af4-4c0d4552c2.webp" />
 
 
 ## Mission Statement
