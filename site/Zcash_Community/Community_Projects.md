@@ -63,7 +63,7 @@ Community-focused grants dashboard designed to simplify how Zcash grants are dis
 [Visit](https://zgrantshub.com/)
 
 ### ZEC Guide
-Free, plain-English beginner guide to Zcash: what ZEC is, wallets, buying, shielding, and address types. Independent and unofficial. Not affiliated with ECC or the Zcash Foundation.  
+Free, plain-English beginner guide to Zcash: what ZEC is, wallets, buying, shielding, and address types. Independent and unofficial. Not affiliated with ECC or the Zcash Foundation.   It also has a free send planner that tells you which address to use when moving ZEC between exchanges and wallets: https://zec.guide/zcash-send-planner
 [Visit](https://zec.guide/)
 
 ---
