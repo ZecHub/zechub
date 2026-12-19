@@ -122,6 +122,8 @@ Sabar da aka jera a wannan shafin takaitaccen bayanai a lokacin rubuta wannan:
 | zaino.unsafe.zec.rocks:443 | Sigar Zaino ce. Ku lura da sunan sabar, ku ɗauke ta a matsayin ta gwaji |
 | testnet.zec.rocks:443 | Testnet ce, kuma an jera sigar testnet ta Zaino a zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Cibiyar ztreamer ta jama'a daga Zcash Labs. Duba status.fastz.cash don ganin adireshoshin yanki da lafiyarsu. |
+| zero.zec.rocks:443 | Tana gudanar da [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): ku daidaita kamar yadda aka saba; mu'amalar kudi ta Orchard tana zuwa wani cibiya da kowa ke rabawa, wadda ke wallafa su. Matsayin shaidar tabbatarwa yana kan [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Sabar zero-indexer ta Zcash Labs ce, tana amfani da tsari iri ɗaya da zero.zec.rocks |
 
 Ku duba shafukan takaitaccen bayanai maimakon dogaro da wannan jeri. Masu tafiyar da sabar suna zuwa su tafi, kuma bayanai a shafi irin wannan kan tsufa.
 

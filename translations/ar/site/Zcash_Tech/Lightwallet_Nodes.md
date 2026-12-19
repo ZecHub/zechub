@@ -122,6 +122,8 @@ ztreamer مفتوح المصدر ويمكن تشغيله بشكل مستقل (ع
 | zaino.unsafe.zec.rocks:443 | نسخة من Zaino. انتبه إلى اسم المضيف وتعامل معه على أنه تجريبي |
 | testnet.zec.rocks:443 | شبكة اختبار، مع إدراج نسخة Zaino لشبكة الاختبار على zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | شبكة ztreamer عامة من Zcash Labs. تحقق من status.fastz.cash لمعرفة نقاط الاتصال الإقليمية وحالتها. |
+| zero.zec.rocks:443 | يشغّل [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): زامِن كالمعتاد؛ تُرسل معاملات Orchard إلى مركز مشترك ينشرها. حالة التصديق على [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | خادم zero-indexer الخاص بـ Zcash Labs، بالتصميم نفسه مثل zero.zec.rocks |
 
 راجع لوحات المعلومات بدلاً من الوثوق بهذه القائمة. فالمشغّلون يأتون ويذهبون، وتصبح صفحة كهذه قديمة مع مرور الوقت.
 

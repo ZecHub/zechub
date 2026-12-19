@@ -114,7 +114,7 @@ Nukam be ele vevi wu enye be nàzu operator wò ŋutɔ, eye esia ɖea dzixɔse �
 
 Server siwo le dashboard ma dzi le ɣeyiɣi si woŋlɔ page sia:
 
-| Server | Notes |
+| Server | Nyaŋuŋula |
 |:--|:--|
 | zec.rocks:443 | Ɖoƒe siwo le ƒuƒoƒo me la le eŋu le na.zec.rocks, eu.zec.rocks, ap.zec.rocks kple sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Le Cake Wallet ƒe domain dzi |
@@ -122,6 +122,8 @@ Server siwo le dashboard ma dzi le ɣeyiɣi si woŋlɔ page sia:
 | zaino.unsafe.zec.rocks:443 | Zaino ƒe instance. Bu hostname ŋu, eye nàbu be wòle experiment me |
 | testnet.zec.rocks:443 | Testnet, kple Zaino testnet ƒe instance si woŋlɔ ɖe zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Ztreamer ƒe network si le dutoƒo, si Zcash Labs wɔ. Kpɔ status.fastz.cash be nànya endpoints siwo le ƒuƒoƒo me kple woƒe ŋusẽ. |
+| zero.zec.rocks:443 | Etsɔ [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) wɔe: zɔ ɖe edzi abe alesi wòwɔna ene; Orchard gaɖoɖowo yi ɖe dɔwɔƒe si wɔa wo ɖe ɖeka, eye wòɖea wo ɖe dutoƒo. Dzeɖoɖo ƒe nɔnɔme le [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Zcash Labs ƒe zero-indexer server, si wɔ ɖe ɖoɖo ma ke abe zero.zec.rocks ene |
 
 Ŋlɔ ɖoɖowo ƒuƒopéwo me kpɔe, eye mègaɖo asi ɖe xexlẽdzesi sia dzi o. Ame siwo lé wo ŋu vaa eye woyina, eye axa abe esia ene ƒe ŋkekewo doa.
 

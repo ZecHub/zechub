@@ -122,6 +122,8 @@ ztreamer 是开源软件，可以独立运行（嵌入式 Zakura 节点模式或
 | zaino.unsafe.zec.rocks:443 | Zaino 实例。请留意主机名，并将其视为实验性服务 |
 | testnet.zec.rocks:443 | 测试网；另有一个 Zaino 测试网实例，列于 zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | 由 Zcash Labs 提供的公开 ztreamer 网络。请查看 status.fastz.cash，了解区域端点和运行状况。 |
+| zero.zec.rocks:443 | 运行 [zero-indexer](https://github.com/ShieldedLabs/zero-indexer)：照常同步；Orchard 交易会发送到一个共享 hub，由其发布。证明状态见 [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Zcash Labs 的 zero-indexer 服务器，设计与 zero.zec.rocks 相同 |
 
 请查看仪表板，而不要仅凭这份列表判断。运营者会来来去去，这样的页面也会逐渐过时。
 
