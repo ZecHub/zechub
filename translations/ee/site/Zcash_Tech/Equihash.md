@@ -97,7 +97,7 @@ Sewo bubu siwo le vevie na nukulawo:
 
 - **April 2016:** Zcash Company ƒe post [Why Equihash?](https://zodl.com/why-equihash/) gblɔ be woɖo e dzi be ASICs siwo me asi xɔ geɖe o manɔ o "le ɣeyiɣi si kpɔtɔ la me", eye be woate ŋu atrɔ proof of work la ake ne wokpɔ flaw aɖe le Equihash me.
 - **November 2016:** [Openwall analysis](https://www.openwall.com/articles/Zcash-Equihash-Analysis) la de dzesi be Equihash nye memory-hard gake menye sequential memory-hard o, eye woɖo e dzi be custom nukuku mɔ̃ ƒe nuŋlɔɖiwo ava "ne/esi incentive si wòle ame ƒe susu me sɔ."
-- **May 2018:** Bitmain [announced](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC na Equihash, si woɖo be woaɖo ɖe ame ŋu le June. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) gblɔ be yeawɔ ASIC resistance ƒe numekuku eye yeana ZIP ne yekpɔ be esia le hiã. Zcash Company [said](https://zodl.com/zcash-company-statement-on-asics/) be yemenɔ technical position aɖe wɔm o esi wotsɔ Overwinter kple Sapling ɖo ame ŋu, gake yeakpɔ mɔ̃ ƒe sewo trɔtrɔ aɖe si to ZIP ƒe mɔ nu.
+- **May 2018:** Bitmain [announced](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC na Equihash, si woɖo be woaɖo ɖe ame ŋu le June. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) gblɔ be yeawɔ ASIC resistance ƒe numekuku eye yeana ZIP ne yekpɔ be esia le hiã. Zcash Company [said](https://zodl.com/zcash-company-statement-on-asics/) be yemenɔ technical position aɖe wɔm o esi wotsɔ Overwinter kple Sapling ɖo ame ŋu, gake yeakpɔ mɔ̃ ƒe sewo trɔtrɔ aɖe si to ZIP ƒe mɔ nu.
 - **June 2018:** Le Zcon0 me le Montreal, community governance panel si Zcash Foundation kplɔ la vote 45 to 19 be ASIC resistance ƒe tɔgbui manɔ o, eye 38 to 26 be woanɔ mɔ didi ƒe options wɔm ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Eƒe emetsonu:** Trɔtrɔ aɖeke mele o. Protocol specification fifia hã ɖoa n = 200 kple k = 9. Coins bubu siwo zã Zcash ƒe parameters kpɔ la wɔ woawo ŋutɔ ƒe tɔtrɔwo: Bitcoin Gold, le kpɔɖeŋu me, [announced in June 2018](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) be wòayi Equihash kple n = 144 kple k = 5.
 
@@ -177,7 +177,7 @@ Sewo bubu siwo le vevie na nukulawo:
 
 [Bitmain ƒe Crypto ASIC Yeyetɔ Ate Ŋu Aku Zcash (CoinDesk, May 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Zcash Foundation ƒe Dɔ le Zcash ASIC Resistance Debate me (May 2018, archived)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Zcash Foundation ƒe Dɔ le Zcash ASIC Resistance Debate me (May 2018, archived)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash Company ƒe Nyaɖeɖe tso ASICs ŋu (May 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

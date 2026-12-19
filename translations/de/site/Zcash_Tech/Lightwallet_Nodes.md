@@ -122,6 +122,8 @@ Zum Zeitpunkt der Erstellung auf diesem Dashboard aufgeführte Server:
 | zaino.unsafe.zec.rocks:443 | Eine Zaino-Instanz. Beachten Sie den Hostnamen und behandeln Sie sie als experimentell |
 | testnet.zec.rocks:443 | Testnet, mit einer Zaino-Testnet-Instanz unter zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Öffentliches ztreamer-Netzwerk von Zcash Labs. Unter status.fastz.cash finden Sie regionale Endpunkte und den Status. |
+| zero.zec.rocks:443 | Betreibt [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): Synchronisierung wie gewohnt; Orchard-Transaktionen gehen an einen gemeinsamen Hub, der sie veröffentlicht. Attestierungsstatus unter [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Der zero-indexer-Server von Zcash Labs, mit demselben Aufbau wie zero.zec.rocks |
 
 Prüfe die Dashboards, statt dieser Liste zu vertrauen. Betreiber kommen und gehen, und eine Seite wie diese veraltet.
 

@@ -122,6 +122,8 @@
 | zaino.unsafe.zec.rocks:443 | Μια εγκατάσταση Zaino. Πρόσεξε το όνομα του host και θεώρησέ την πειραματική |
 | testnet.zec.rocks:443 | Testnet, με μια εγκατάσταση testnet Zaino καταχωρισμένη στο zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Δημόσιο δίκτυο ztreamer από το Zcash Labs. Έλεγξε το status.fastz.cash για περιφερειακά endpoint και την κατάστασή τους. |
+| zero.zec.rocks:443 | Λειτουργεί [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): συγχρόνισε όπως συνήθως· οι συναλλαγές Orchard καταλήγουν σε ένα κοινόχρηστο κέντρο που τις δημοσιεύει. Η κατάσταση πιστοποίησης στο [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Ο διακομιστής zero-indexer του Zcash Labs, με τον ίδιο σχεδιασμό όπως το zero.zec.rocks |
 
 Έλεγχε τους πίνακες ελέγχου αντί να εμπιστεύεσαι αυτή τη λίστα. Οι διαχειριστές έρχονται και φεύγουν, και μια σελίδα σαν κι αυτή παλιώνει.
 
