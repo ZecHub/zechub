@@ -634,3 +634,15 @@
 - Source: Closed Source
 
 ---
+
+## [OneKey Wallet](https://onekey.so/)
+![logo](/content-images/wallets/onekey-icon.webp "OneKey Wallet")
+- Source Code: https://github.com/OneKeyHQ/hardware-js-sdk
+- Devices: Mobile | Desktop | Hardware
+- Operating System: Android | iOS | macOS | Windows | Linux
+- Wallet Support: Self-Custodial | Hardware
+- Pools: Transparent | Shielded | Ironwood
+- Features: Self-Custodial | Multi-Chain | Swap | Hardware Wallet Signing | Air-Gap (QR) Signing | ZEC Support | Shielded Transactions | Unified Address
+- NU7: Not Verified
+- NU8: Not Verified
+- Source: Open Source
