@@ -6,10 +6,10 @@
 ### Summarizing millions of commitments in one tiny fingerprint
 
 > **Series:** *Zcash from First Principles* . **Article 4 . Merkle Trees**
-> **Audience:** newcomers. We build on [Article 3 (hashing and commitments)](article-3-hashing-commitments.md). If you know what a fingerprint and a commitment are, you're ready.
+> **Audience:** newcomers. We build on [Article 3 (hashing and commitments)](../article-3/article-3-hashing-commitments). If you know what a fingerprint and a commitment are, you're ready.
 > **What you'll leave with:** an intuitive, correct picture of Merkle trees, how to prove membership without revealing which item you mean, and exactly how this becomes Zcash's note commitment tree.
 
-[Article 0](article-0-shielded-transaction.md) described a "public board" that holds every note ever created and only ever grows. By now you can guess what's pinned to it: **commitments** (Article 3), the sealed envelopes. But a real board would hold *hundreds of millions* of them. How does the network store that, verify it, and let you prove your envelope is on the board without pointing to it? The answer is one of the most elegant structures in computer science: the **Merkle tree.**
+[Article 0](../article-0/article-0-shielded-transaction) described a "public board" that holds every note ever created and only ever grows. By now you can guess what's pinned to it: **commitments** (Article 3), the sealed envelopes. But a real board would hold *hundreds of millions* of them. How does the network store that, verify it, and let you prove your envelope is on the board without pointing to it? The answer is one of the most elegant structures in computer science: the **Merkle tree.**
 
 ---
 
