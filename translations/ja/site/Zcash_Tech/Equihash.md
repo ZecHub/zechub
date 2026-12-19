@@ -97,7 +97,7 @@ Bitcoinとは異なり、Zcashはターゲット、ひいては難易度をブ�
 
 - **2016年4月：** Zcash社の投稿[Equihashとは？](https://zodl.com/why-equihash/)では、費用対効果の高いASICが「近い将来」登場する可能性は低いと考えており、Equihashに欠陥が見つかればプルーフ・オブ・ワークを再度変更する可能性があると述べていました。
 - **2016年11月：** [Openwallの分析](https://www.openwall.com/articles/Zcash-Equihash-Analysis)は、Equihashはメモリー負荷が高いものの逐次的なメモリー負荷ではないと指摘し、「十分な動機が認識されれば、あるいは認識された時点で」専用マイニングハードウェアが登場すると予想しました。
-- **2018年5月：** Bitmainは[](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)で、Equihash用ASICのAntminer Z9 miniを発表し、6月に出荷予定としました。[Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)はASIC耐性を調査し、必要と判断した場合にはZIPを準備すると述べました。Zcash社は[](https://zodl.com/zcash-company-statement-on-asics/)で、OverwinterとSaplingの出荷を進める間は技術的な立場を取らないものの、ZIPのプロセスを経たアップグレードを検討すると述べました。
+- **2018年5月：** Bitmainは[](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)で、Equihash用ASICのAntminer Z9 miniを発表し、6月に出荷予定としました。[Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)はASIC耐性を調査し、必要と判断した場合にはZIPを準備すると述べました。Zcash社は[](https://zodl.com/zcash-company-statement-on-asics/)で、OverwinterとSaplingの出荷を進める間は技術的な立場を取らないものの、ZIPのプロセスを経たアップグレードを検討すると述べました。
 - **2018年6月：** モントリオールのZcon0で、Zcash Foundationが開催したコミュニティガバナンスパネルは、ASIC耐性を優先することに45対19で反対し、長期的な選択肢を調査することに38対26で賛成しました（[CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)）。
 - **結末：** 変更はありませんでした。現在のプロトコル仕様もn = 200、k = 9を定めています。Zcashのパラメーターを再利用していた他のコインはそれぞれ独自の選択をしました。たとえばBitcoin Goldは、n = 144、k = 5のEquihashに移行すると[2018年6月に発表しました](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/)。
 
@@ -177,7 +177,7 @@ Bitcoinとは異なり、Zcashはターゲット、ひいては難易度をブ�
 
 [Bitmainの最新暗号資産ASICがZcashをマイニング可能に（CoinDesk、2018年5月）](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Zcash FoundationがZcashASIC耐性の議論で果たす役割（2018年5月、アーカイブ）](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Zcash FoundationがZcashASIC耐性の議論で果たす役割（2018年5月、アーカイブ）](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash社のASICに関する声明（2018年5月）](https://zodl.com/zcash-company-statement-on-asics/)
 
