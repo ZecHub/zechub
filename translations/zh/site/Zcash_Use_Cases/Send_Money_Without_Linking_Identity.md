@@ -1,120 +1,62 @@
-# <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" alt="Journalist icon"/> 在不关联身份的情况下发送资金
+# 在不关联身份的情况下转账
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>中级 - 7 分钟</span>
+<span>中级 - 7 分钟</span>
 
-## TL;DR
+发送 ZEC，而不留下将这笔支付与你关联起来的公开踪迹。在大多数 blockchain 上，支付会暴露你的钱包、交易历史和交易对象，从而形成可追踪的金融关系图。屏蔽Zcash payments可以切断这种关联。本指南适用于任何需要发送敏感支付的人，包括面临监控风险的人。
 
-- 始终从**屏蔽地址 (shielded address)**发送
-- 避免直接进行透明到透明的交易
-- 打破身份之间的可关联性
-- 留意时间和行为模式
+## 为什么屏蔽式发送可以切断关联
 
-<br/>
+透明支付会公开发送方、接收方和金额，因此任何人都可以沿着你的地址追踪你的一笔笔支付。屏蔽支付会隐藏这三项信息，链上的观察者也无法将其与你的其他活动关联起来。
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 这适合谁？
+链上的隐私仍取决于你的行为。即使支付本身是隐藏的，时间、重复使用的地址和公开发帖也可能暴露你的身份。
 
-- 发送敏感支付的任何人
-- 重视隐私的用户
-- 面临监控风险的人群
+## 你需要准备什么
 
-<br/>
+- 支持屏蔽交易和统一地址的钱包。请查看[钱包目录](/wallets)。
+- 接收方的统一地址，最好包含屏蔽接收方。
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 问题所在
+## 如何发送
 
-发送加密货币通常会暴露：
+### 第 1 步：检查资金所在位置
 
-- 你的钱包身份
-- 你的交易历史
-- 你与谁互动
+打开钱包并查看余额。如果你的ZEC位于透明地址中，请先将其屏蔽。将资金转入屏蔽池这一操作在透明端是可见的，因此请一次性通过单笔交易完成，不要采用可能被他人识别的模式。
 
-这会形成一个**可追踪的金融关系图**。
+### 第 2 步：从屏蔽地址发送到屏蔽地址
 
-<br/>
+从你的屏蔽余额向接收方的屏蔽地址发送。支付的任何信息都不会公开。如果接收方只提供透明地址，那么金额和该地址都会公开，因此请对方提供屏蔽地址。如果你的ZEC分散在不同 pool 中，而这笔支付必须在它们之间转移，那么金额也可能公开，[turnstile](/zcash-tech/the-turnstile)对此有详细说明。
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 为什么选择 Zcash？
+### 第 3 步：不要关联你的身份
 
+- 不要公开宣布或确认支付。
+- 不要在不同的人或情境中重复使用同一个地址。
+- 不要将你的地址与你的姓名或账户关联起来。
 
-Zcash 通过屏蔽交易实现**完全私密的转账**。
+### 第 4 步：注意时间和模式
 
-这能打破：
+即使金额被隐藏，观察者仍可能从元数据中获取信息。避免在收到大额支付后立即发送，也不要采用容易让人识别出你的固定时间安排或整数金额。
 
-- 地址可关联性
-- 公开交易追踪
+### 第 5 步：注意网络层
 
-<br/>
+链上不会显示你的 IP 地址，但钱包连接的服务器可能会显示。如果你在意这一点，请通过Tor或可信的 VPN 连接，并记住交易所知道你存入和提取了什么。
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 你需要准备什么
+## 需要避免的常见错误
 
-- 一个支持屏蔽交易的钱包
-- 对 z 地址的基本了解
+- **从透明地址发送。** 发送方、接收方和金额都会公开。
+- **在不同的人之间重复使用地址。** 这会将彼此独立的关系关联起来。
+- **公开确认支付。** 一条帖子就可能将你与某笔交易关联起来。
+- **忽视元数据。** 时间、频率和金额都可能暴露你的身份。
 
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 分步指南
-
-### 步骤 1：确保资金已屏蔽
-
-如果你的资金位于透明地址中：
-
-- 请先将其转入屏蔽地址
-
-
-### 步骤 2：从屏蔽地址发送至屏蔽地址
-
-始终优先选择 `z to z` 交易
-
-这能确保最高级别的隐私。
-
-
-### 步骤 3：避免身份关联
-
-请勿：
-
-- 公开宣布交易
-- 在不同情境中重复使用同一地址
-- 将地址与已知身份关联
-
-### 步骤 4：考虑时间模式
-
-高级提示：
-
-- 避免在收到大额资金后立即发送
-- 尽可能打破可预测的模式
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 应避免的常见错误
-
-- 直接从透明地址发送  
-- 在多人之间重复使用地址  
-- 公开确认交易  
-- 忽视元数据（时间、频率）
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 结果
-
-你可以：
-
-- 私密地发送资金
-- 避免关联你的身份
-- 降低可追踪性
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 相关内容
+## 相关内容
 
 - [区块浏览器能看到什么](/zcash-tech/what-a-block-explorer-can-see)
+- [turnstile](/zcash-tech/the-turnstile)
+- [私密地接收捐款](/zcash-use-cases/receive-donations-privately)
 
-<br/>
+## 进度
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 进度
+**第 2 步，共 8 步**
 
-**第 2 步，共 6 步**
-
-你现在可以在不暴露身份的情况下私密地发送资金。
-
-<br/>
+现在，你可以私密地发送资金，而不暴露自己的身份。
 
 ## 下一步
 

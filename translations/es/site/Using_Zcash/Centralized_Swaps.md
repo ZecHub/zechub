@@ -23,7 +23,7 @@ ___
 <img src="/nearintents.png" alt="NEAR Intents" width="200" height="100"/>
 
 - Sitio web: https://app.near-intents.org/
-- Descripción: Exchange rápido con el respaldo de NEAR. Haz depósitos, vende, realiza swaps, incluidos los populares TRUMP, MELANIA, BERA y otros memes.
+- Descripción: Una plataforma de intercambio rápida con el respaldo de NEAR. Haz depósitos, vende y realiza swaps, incluidos los populares TRUMP, MELANIA, BERA y otros memes.
 
 ___
 
@@ -77,7 +77,7 @@ ___
 <img src="/Trocodor.png" alt="Trocador" width="200" height="100"/>
 
 - Sitio web: https://trocador.app/
-- Descripción: Opera con criptomonedas de forma anónima. Rápido. Seguro. Sin burocracia. Tarjetas de débito prepagadas disponibles.
+- Descripción: Opera con criptomonedas de forma anónima, rápida y segura, sin burocracia. Hay tarjetas de débito prepagadas disponibles.
 
 ___
 
@@ -86,13 +86,13 @@ ___
 <img src="/DCRDEX.jpg" alt="Bison Wallet" width="200" height="100"/>
 
 - Sitio web: https://dex.decred.org/
-- Descripción: Opera con criptomonedas de persona a persona. Sin tarifas de operación. Sin KYC. Exchange descentralizado creado por Decred Project.
+- Descripción: Sin tarifas de operación ni KYC: permite intercambios de criptomonedas entre pares. Exchange descentralizado creado por Decred Project.
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Sitio web: https://github.com/firoorg/FiroDEX-Desktop
 - Descripción: Aplicación de escritorio de atomic swap. Ya no se mantiene: Firo archivó el repositorio FiroDEX-Desktop, y su última versión es 0.8.2-beta (febrero de 2025).
@@ -108,12 +108,12 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Sitio web: https://ff.io
-- Descripción: Exchange de criptomonedas instantáneo y totalmente automático con Lightning Network.
+- Descripción: Servicio de intercambio instantáneo de criptomonedas, totalmente automático y con Lightning Network.
 
 ___
 
@@ -122,7 +122,7 @@ ___
 <img src="/xchange.png" alt="Xchange" width="200" height="100"/>
 
 - Sitio web: https://xchange.me/
-- Descripción: Exchange anónimo de criptomonedas, económico, fiable, AlwaysOnTime y sin ningún registro. Hay disponible un espejo dedicado de Tor.
+- Descripción: Una opción anónima para intercambiar criptomonedas: económica, fiable, AlwaysOnTime y sin ningún registro. Hay disponible un espejo dedicado de Tor.
 
 ___
 
@@ -131,7 +131,7 @@ ___
 <img src="/Bitcoinvn.png" alt="BitcoinVN" width="200" height="100"/>
 
 - Sitio web: https://bitcoinvn.io/?deposit=xmr&settle=zec/
-- Descripción: Exchange instantáneo de Bitcoin y criptomonedas en Vietnam. Compra, vende o realiza swaps entre 80 activos, incluidos VND, BTC, XMR, USDT, ETH, BCH y SOL.
+- Descripción: En Vietnam, puedes intercambiar Bitcoin y criptomonedas al instante. Compra, vende o realiza swaps entre 80 activos, incluidos VND, BTC, XMR, USDT, ETH, BCH y SOL.
 
 ___
 
@@ -141,3 +141,12 @@ ___
 
 - Sitio web: https://leodex.io/
 - Descripción: Swaps cross-chain sin cuenta ni KYC. Envía BTC, ETH y más desde cualquier billetera, exchange o almacenamiento en frío a una dirección de depósito de un solo uso y recibe ZEC — no requiere vinculación de billetera.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Sitio web: https://ghostswap.io/zcash-exchange/
+- Descripción: Intercambia ZEC con más de 1,600 monedas, entre ellas BTC, ETH, USDT y XMR. Para iniciar un swap no hace falta crear una cuenta, proporcionar un correo electrónico ni subir un documento de identidad, y las monedas llegan directamente a tu billetera. Hay disponible un espejo onion de Tor.

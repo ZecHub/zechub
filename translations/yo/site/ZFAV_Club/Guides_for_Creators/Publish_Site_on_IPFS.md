@@ -18,9 +18,7 @@ Ko dabi awoṣe onibara ati olupin ti Intanẹẹti, IPFS gba awọn olumulo laa
 
 Àwọn fáìlì ní IPFS ni wọ́n máa ń lò láti fi adirẹsi ìsọfúnni *content-addressing*, èyí tó túmọ̀ sí wípé a fún fáìlù kọ̀ọ̀kan ní àkànṣe hash tàbí CONTENT IDENTIFIER (CID) tí ó dá lórí àwọn ohun tí ó wà nínú rẹ̀, tí a sì máa ń lo hash yìí láti gba fáìlẹ̀ náà padà láti inú nẹ́ẹ̀kì.
 
-When a user adds a file to IPFS, the file is broken up into small pieces called blocks, and each block is given a CID. These blocks are then stored on different nodes in the network, so that the file can be easily retrieved from multiple sources.
-
-Eleyi mu idaniloju redundancy ati aiṣedede-tolerance nigba ti tun ṣiṣe awọn ti o nira fun eyikeyi ọkan node lati di kan nikan ojuami ti ikuna tabi iṣakoso.
+IPFS máa ń tọ́jú àkóónú gẹ́gẹ́ bí àwọn Búlọ́ọ̀kù (blocks) tí a fi àwọn CID dá mọ̀. Fífi fáìlì kan kún un máa ń tọ́jú rẹ̀ sórí nódù (node) rẹ; kò sì máa ń ṣe ẹ̀dà rẹ̀ sí àwọn nódù mìíràn fúnra rẹ̀. Jẹ́ kí ẹ̀dà kan tó ṣeé dé wà lórí ayélujára, tàbí ṣètò píníngì láti ọ̀nà jíjìn, kí àwọn òǹkàwé mìíràn lè rí i gbà. Wo [IPFS ìpamọ́ pẹ́ títí](https://docs.ipfs.tech/concepts/persistence/).
 
 **Ka: [Ìfilọ́lẹ̀ sí IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)**
 
@@ -34,22 +32,29 @@ Fun apẹẹrẹ yii a n ṣe oju opo wẹẹbu ti o rọrun.
 
 **Igbesẹ 2:** Lo àdàkọ HTML!](https://nicepage.com/html-templates) Fi ọrọ ti o ti kọ ni ibamu. Oṣiṣẹ lati tun ṣẹda iwe aṣa .CSS fun oju opo wẹẹbu rẹ.
 
-**Igbesẹ 3:** Fi àkájọ rẹ pamọ. Gbogbo àwọn ojúewé .html + àwọn àwòrán gbọdọ̀ wà nínú Àkájọ kan náà.
+**Igbésẹ 3:** Fi ojú-ìwé àkọ́kọ́ rẹ sínú `index.html` ní gbòǹgbò àpò ojúlé náà. Fi àwọn àwòrán rẹ àti CSS kún un, kí o lo àwọn ọ̀nà ìtọ́kasí ojúlówó bíi `style.css` kí wọ́n lè ṣiṣẹ́ lábẹ́ URL ẹnu-ọ̀nà IPFS náà pẹ̀lú.
 
 ## Ṣíṣètò Ìkànnì kan
 
-Ṣe igbasilẹ ki o si fi IPFS sori ẹrọ lati [Awọn aaye ayelujara osise](https://docs.ipfs.tech/install/ipfs-desktop/).
+[IPFS Ẹ̀rọ ìkọ̀ǹpútà](https://docs.ipfs.tech/install/ipfs-desktop/) ló ń bójú tó nódù náà fún ọ. Jẹ́ kí ó máa ṣiṣẹ́ nígbà tí o bá ń pín ojú òpó rẹ.
 
-### Ṣíṣe àkọlé IPFS:
+Fún [ọ̀nà ìlà àṣẹ](https://docs.ipfs.tech/how-to/command-line-quick-start/), ṣe ìpilẹ̀ ibi ìpamọ́ (repository) tuntun lẹ́ẹ̀kan:
 
-Ti o ba nlo ohun elo tabili iwọ kii yoo ni lati ṣe ipilẹṣẹ.
+```sh
+ipfs init
+```
 
-Lílo Terminal tàbí àṣẹ prompt, Run command: ipfs init
+Lẹ́yìn náà, bẹ̀rẹ̀ nódù náà kí o sì fi ebute yìí sílẹ̀ ní ṣíṣí:
+
+```sh
+ipfs daemon
+```
+
+Ṣiṣe àwọn àṣẹ tó kù nínú fèrèsé àṣẹ kejì. Má ṣe bẹ̀rẹ̀ daemon kejì bí IPFS Desktop bá ti ń ṣàkóso ibi ìpamọ́ yìí.
 
 ### **Fikun Àpamọ́ Ìkànnì sí IPFS**:
 
-Yan folda pẹlu awọn faili oju opo wẹẹbu rẹ ki o lọ si aṣayan Fikun Folda.
-
+Nínú IPFS Desktop, yan àpò ìwé tó ní àwọn fáìlì ojúlé wẹ́ẹ̀bù rẹ pẹ̀lú àṣàyàn Add Folder.
 
 <a href="">
     <img src="/content-images/ipfs-site-folder-2c96524d98.webp" alt="" width="400" height="200"/>
@@ -57,29 +62,29 @@ Yan folda pẹlu awọn faili oju opo wẹẹbu rẹ ki o lọ si aṣayan Fikun
 
 –
 
-Ti o ba nlo Terminal, Run command: ipfs add -r folder_name láti fi gbogbo àpamọ́ náà kún IPFS.
+Fún ọ̀nà CLI, ṣiṣẹ́ èyí láti inú fódà òbí ti fódà ojúlé rẹ:
+
+```sh
+ipfs add -r folder_name
+```
+
+Rọ́pò `folder_name` pẹ̀lú orúkọ fódà rẹ (fi àwọn orúkọ tó ní ààyè sínú àmì àyọkà). Fi CID pamọ́ sí ìlà `added ... folder_name` ìkẹyìn: ó dá gbogbo àkójọpọ̀ fáìlì mọ̀, kì í ṣe `index.html` nìkan.
 
 ### Ibi tí wọ́n ti fi àmì ìdánimọ̀ IPFS sí:
 
-Lọgan ti awọn faili oju opo wẹẹbu rẹ ba ti ṣafikun si IPFS, o nilo lati ** pin ** wọn lati rii daju pe wọn wa ni nẹtiwọọki.
+Àṣẹ CLI `ipfs add` máa ń pin àkóónú tí a kó wọlé sí ẹ̀rọ agbègbè láìsí àtúnṣe. Ṣàyẹ̀wò pin àpótí náà pẹ̀lú:
 
-–
+```sh
+ipfs pin ls YOUR_FOLDER_CID
+```
 
-Ti o ba nlo Terminal, Ṣiṣẹ aṣẹ: Ti o bá nlo terminal, Ṣiṣe aṣẹ: ipfs pin fi **hash** kun
-
-**hash** = CID ti àpamọ́ tí o fi kún un ní ìgbésẹ̀ tó ṣáájú.
-
-Ni omiiran, o tun ni anfani lati pin awọn itọnisọna lilo awọn iṣẹ bii [Pinata](https://pinata.cloud/) tàbí [Dolpin](https://dolpin.io/)
-
-Ó máa ń dín àkókò kù gan-an!
-
-–
+Fi `YOUR_FOLDER_CID` rọ́pò rẹ̀ pẹ̀lú CID láti ìgbésẹ̀ tó ṣáájú; ohun tó jáde yẹ kí ó sọ `recursive`. Pípín mọ́lẹ̀ ń dáàbò bo ẹ̀dà nódù (node) yìí lọ́wọ́ ìkójọpọ̀ ègbin, ṣùgbọ́n kò mú kí kọ̀mpútà tí a ti pa wà lórí ayélujára. Tí o bá fẹ́ kí nódù rẹ wà lárọwọ́tó nígbà tí kò sí lórí ayélujára, ṣètò [pípín mọ́lẹ̀ láti ọ̀dọ̀ olùpèsè jíjìnnà](https://docs.ipfs.tech/how-to/work-with-pinning-services/), kí o sì fìdí rẹ̀ múlẹ̀ pé iṣẹ́ jíjìnnà náà ti parí pípín mọ́lẹ̀.
 
 ### Wọlé sí ìkànnì rẹ lórí IPFS:
 
-Oju opo wẹẹbu rẹ ti wa ni atẹjade bayi lori IPFS ati pe o le wọle nipasẹ lilo hash ti folda naa. Lati wọle si oju opo ayelujara rẹ, o le ṣabẹwo https://ipfs.io/ipfs/**hash**
+Kọ́kọ́ ṣàyẹ̀wò ojú-òpó wẹ́ẹ̀bù rẹ nípasẹ̀ ẹnu-ọ̀nà agbègbè ní `http://127.0.0.1:8080/ipfs/YOUR_FOLDER_CID/` (lo èbúté ẹnu-ọ̀nà tí daemon rẹ tẹ̀ jáde bí ó bá yàtọ̀). Àmì ìdádúró tó wà ní ìparí jẹ́ kí àwọn ìjápọ̀ ojúlówó ṣiṣẹ́ nínú àkójọ fáìlì náà.
 
-**hash** = CID ti àpamọ́ náà.
+Ọ̀nà ìwọlé gbogbogbò bíi `https://ipfs.io/ipfs/YOUR_FOLDER_CID/` lè fi í hàn nígbà tí ó bá lè gba àkóónú náà láti ọ̀dọ̀ nódù kan tí a lè dé. Àwòyẹ àdúgbò tó ṣàṣeyọrí kò fi hàn pé gbogbo ènìyàn lè rí i.
 
 Ninu ọran wa CID = QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3
 
@@ -108,15 +113,20 @@ O tun le ṣee lo lati wo aaye wa nipasẹ ẹnu-ọna kan: https://ipfs.io/ipns
 
 A ti dá ìkànnì náà, ní báyìí a nílò ọ̀nà kan láti tọ URL lọ sí ìsọfúnni inú rẹ̀.
 
-If you already own a web address you are able to add a new record using the TXT record _dnslink(your domain). Depending on provider it may auto populate.
+Fún `example.com`, fi àkọsílẹ̀ DNS yìí kún un, kí o sì rọ́pò `YOUR_FOLDER_CID` pẹ̀lú CID àkójọpọ̀ fáìlì rẹ.
 
+| Irú | Orúkọ | Iye |
+|---|---|---|
+| TXT | `_dnslink.example.com` | `dnslink=/ipfs/YOUR_FOLDER_CID` |
+
+Àwọn olùpèsè DNS kan máa ń fi àgbègbè DNS kún un fúnra wọn; tẹ `_dnslink` nìkan síbẹ̀. Tí o bá ń lo orúkọ IPNS tó wà lókè, iye náà lè jẹ́ `dnslink=/ipns/YOUR_IPNS_NAME` dípò. Wo [DNSLink](https://docs.ipfs.tech/concepts/dnslink/).
 
 <a href="">
     <img src="/content-images/example-c2a9edb28b.webp" alt="" width="400" height="100"/>
 </a>
 
 
-Ó máa gba àkókò kó tó di pé ó tàn kálẹ̀ nínú ẹ̀rọ náà kí o tó lè rí i.
+Lẹ́yìn tí DNS bá ti tàn ká, dán `https://ipfs.io/ipns/example.com/` wò. Láti ṣe ìfihàn ojú-òpó náà tààrà ní `https://example.com/`, o tún nílò ẹnu-ọ̀nà tí ó lè ṣe DNSLink àti ètò HTTPS; àkọsílẹ̀ TXT nìkan kò ṣètò àwọn wọ̀nyí. Tẹ̀lé [ìtọ́sọ́nà fún domain àdáni](https://docs.ipfs.tech/how-to/websites-on-ipfs/custom-domains/).
 
 Ẹ kú oríire, ẹ ní ìkànnì kan tí kò lè ṣe àyẹ̀wò.
 
@@ -128,4 +138,4 @@ ____
 
 [Àwọn ìwé IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[ìjápọ̀ DNS Àkọsílẹ̀](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

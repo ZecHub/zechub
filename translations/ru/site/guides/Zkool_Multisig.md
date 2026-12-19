@@ -8,7 +8,7 @@
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/eagkCIv3BlQ"
-    title="Zkool Demo | The Successor to Ywallet"
+    title="Демонстрация Zkool — преемника Ywallet"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Tovuti: https://github.com/firoorg/FiroDEX-Desktop
 - Maelezo: Programu ya kompyuta ya mezani ya ubadilishaji wa atomiki. HaitunzwI tena: Firo imehifadhi hazina ya FiroDEX-Desktop kwenye kumbukumbu, na toleo lake la mwisho ni 0.8.2-beta (Februari 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Tovuti: https://ff.io
 - Maelezo: Soko la kubadilishana sarafu za kidijitali la papo hapo, linalojiendesha kikamilifu, pamoja na Lightning Network.
@@ -141,3 +141,12 @@ ___
 
 - Tovuti: https://leodex.io/
 - Maelezo: Ubadilishaji cross-chain bila akaunti na bila KYC. Tuma BTC, ETH na zaidi kutoka pochi yoyote, soko la kubadilishana sarafu, au hifadhi baridi hadi anwani ya amana ya matumizi mara moja na upokee ZEC — hakuna muunganisho wa pochi unaohitajika.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Tovuti: https://ghostswap.io/zcash-exchange/
+- Maelezo: Badilisha ZEC kwa kutumia sarafu 1,600+, zikiwemo BTC, ETH, USDT na XMR. Huhitaji akaunti, barua pepe au kupakia kitambulisho ili kuanzisha ubadilishaji, na sarafu huenda moja kwa moja kwenye pochi yako binafsi. Kioo cha onion cha Tor kinapatikana.

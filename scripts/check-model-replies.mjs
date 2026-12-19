@@ -36,6 +36,21 @@ const root = process.cwd();
 const git = (args) => execFileSync("git", args, { cwd: root, encoding: "utf8", maxBuffer: 64 * 1024 * 1024, stdio: ["ignore", "pipe", "pipe"] });
 const annotate = !!process.env.GITHUB_ACTIONS;
 
+// Pages whose served English is a frontend editorial rewrite of the raw file
+// (translation/override-pages.txt). Their translations were aligned to that
+// rewrite, so anchors the rewrite dropped ("---", "<br/>", short headings)
+// legitimately have prose where the raw English has one — the structural
+// test's raw-source comparison does not apply to them. The reply-opening
+// pattern test still runs on every page.
+const overridePages = new Set();
+{
+  const ovl = join(root, "translation/override-pages.txt");
+  if (existsSync(ovl))
+    for (const l of readFileSync(ovl, "utf8").split("\n"))
+      if (l.trim() && !l.trim().startsWith("#")) overridePages.add(l.trim());
+}
+const isOverride = (tr) => { const s = source(tr); return !!s && overridePages.has(s.slice("site/".length)); };
+
 function die(msg) {
   console.error(`Model-reply check could not run: ${msg}`);
   process.exit(1);
@@ -128,12 +143,13 @@ function englishFor(tr, rev, alias) {
 }
 const noBaseline = new Set();
 // Both tests can flag the same line; report it once (the English-opening hit).
-// A line either English contains (current or src_commit) is a quote, not a reply.
+// Override pages: skip the structural raw-source test (see note above).
 function findAll(trText, enText, enBase, tr) {
   const found = findModelReplies(trText, enBase ? `${enText}\n${enBase}` : enText, patterns);
-  if (enBase === null) { if (tr) noBaseline.add(tr); return found; }
+  if (enBase === null) { if (tr && !isOverride(tr)) noBaseline.add(tr); return found; }
   const seen = new Set(found.map((h) => h.line));
-  for (const h of findReplacedAnchors(trText, enBase)) if (!seen.has(h.line)) found.push(h);
+  if (!isOverride(tr))
+    for (const h of findReplacedAnchors(trText, enBase)) if (!seen.has(h.line)) found.push(h);
   return found.sort((x, y) => x.line - y.line);
 }
 
@@ -153,7 +169,7 @@ for (const tr of pages.sort()) {
     const oldTr = renamedFrom.get(tr) ?? tr;
     const bTr = showAt(mergeBase, oldTr);
     const bEn = showAt(mergeBase, source(oldTr) ?? src) ?? "";
-    if (bTr !== null) for (const h of findAll(bTr, bEn, englishFor(oldTr, mergeBase))) before.set(h.text, (before.get(h.text) ?? 0) + 1);
+    if (bTr !== null) for (const h of findAll(bTr, bEn, englishFor(oldTr, mergeBase), oldTr)) before.set(h.text, (before.get(h.text) ?? 0) + 1);
   }
   for (const h of found) {
     const n = before.get(h.text) ?? 0;

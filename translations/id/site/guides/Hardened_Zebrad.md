@@ -2,6 +2,7 @@
 
 - Menggunakan pengguna khusus tanpa hak istimewa + sandbox systemd tingkat kernel (isolasi yang sama seperti Docker).  
 - RPC hanya dapat diakses melalui localhost dengan autentikasi cookie yang aman (bawaan dan direkomendasikan).  
+- Di NixOS, [zcash.nix](/guides/zcash-nixos) menyiapkan layanan `zebrad` dengan sandbox serupa hanya dari beberapa baris konfigurasi.
 
 
 ---

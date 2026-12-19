@@ -1,140 +1,76 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Journalist icon"/> 使用 Zcash 运行私密社区金库 [Community Treasury]
+# 使用 Zcash 运营私人社区金库
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  中级 - 7 分钟
-</span>
+<span>中级 - 7 分钟</span>
 
-## TL;DR
+共同持有和支出资金，而无需公开余额、支出记录或团队成员身份。本指南适用于 DAO、拨款项目、开源团队以及其他共同管理资金的群体。
 
-- 使用屏蔽 [shielded] 地址 [addresses] 持有共享资金
-- 限制余额和交易 [transactions] 的可见性
-- 将运营角色与公开身份分离
-- 使用备忘录 [memos] 实现内部问责
+## 公共金库为何存在风险
 
-<br/>
+在透明的 blockchain 上，任何人都可以查看金库余额、每笔支付，通常还能查到背后的人员。这会让资金面临被盯上的风险，给本应由内部决定的事项施加压力，也会向所有关注者泄露你们的策略。
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 这适合谁？
+屏蔽金库可以隐藏余额、支付和交易对手信息，同时成员仍可通过你们选择分享的记录监督团队。
 
-- DAO 和社区
-- 拨款 [Grant] 项目
-- 开源团队
-- 加密货币集体
-  
+## 所需条件
 
-<br/>
+- 一个支持屏蔽 Zcash 的钱包，最好支持门限签名或多重签名，这样就不会由某一个人单独控制资金。请参阅 [钱包目录](/wallets)。
+- 明确的内部规则，规定谁可以申请、批准和发送支付。
+- 一个供团队共享金库记录的地方，例如团队共同维护的电子表格。
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 问题
+## 设置方法
 
-公共 blockchain 会暴露社区资金的：
-- 金库 [treasury] 总余额
-- 支出历史
-- 贡献者身份
+### 第 1 步：决定由谁控制资金
 
-这会带来风险：
-- 资金成为攻击目标
-- 因透明 [transparency] 压力而产生内部冲突
-- 丧失战略隐私 [privacy]
+由一个人持有唯一密钥会形成单点故障，无论是密钥丢失还是受到压力，都可能造成问题。对于共同持有的资金，最好选择允许多人批准支付的钱包，例如支持 FROST 多重签名的钱包。如果一开始由一名司库负责，请记录在案，并计划转为共同控制。
 
-<br/>
+### 第 2 步：创建金库地址
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 为什么选择 Zcash？
+创建一个专用钱包，并生成一个包含屏蔽接收方的统一地址。将恢复短语离线保存，并确保至少有两名可信成员知道它的存放位置。
 
-Zcash 让社区能够：
-- 私密持有资金
-- 执行交易而不暴露细节
-- 在不公开暴露的情况下维持内部问责
+### 第 3 步：定义角色
 
-<br/>
+明确区分职责：
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 你需要什么
+- **司库：** 控制资金并发送已批准的支付
+- **贡献者：** 申请支出
+- **审核者：** 在团队内部批准申请
 
-- 一个 Zcash 钱包 [wallet]（或多个钱包以分离角色）
-- 管理资金的清晰内部流程
-- 可选：用于追踪的共享文档
+这些角色应关联化名或内部名称，而不是公开身份。
 
-<br/>
+### 第 4 步：私密接收资金
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 分步指南
+公开屏蔽地址，并请贡献者从支持屏蔽功能的钱包发送资金。从透明地址发送资金的贡献者会暴露自己在这笔支付中的一方信息。
 
-### 第 1 步：创建屏蔽金库地址
+### 第 5 步：在内部记录每笔资金变动
 
-- 为金库生成一个 **z-address**
-- 这将成为主要持有账户
+同时使用备忘录和链下日志。像“拨款 #12 - 开发者支付”这样的备忘录可以将每笔支付与一项决策关联起来。每月核对钱包记录与日志。
 
+### 第 6 步：私密支付
 
-### 第 2 步：定义角色
+支付获批后，从屏蔽余额向收款人的屏蔽地址发送资金。不要在公开频道公布金额或收款人。
 
-分离职责：
-- 财务主管（控制资金）
-- 贡献者（请求支出）
-- 审核者（内部批准）
+### 第 7 步：向成员报告，但不暴露金库信息
 
-避免将这些角色与公开身份关联。
+定期分享收入和支出的摘要。如果成员或审计人员需要核实数据，可以向他们提供 [viewing key](/zcash-tech/viewing-keys)，以便查看活动记录，但无法支出资金。
 
+## 应避免的常见错误
 
+- **使用透明地址作为金库地址。** 余额和记录将公开。
+- **在团队成员姓名旁公布余额或地址。** 这会将金库与个人关联起来。
+- **让一个人持有唯一密钥。** 密钥丢失、受到压力或发生争议，都可能导致资金被冻结。
+- **省略内部日志。** 私密不代表无需记录。
 
-### 第 3 步：私密接收资金
+## 相关内容
 
-- 通过屏蔽地址接受贡献
-- 鼓励贡献者从屏蔽钱包发送资金
+- [谁能看到你的 Zcash payment](/start-here/who-can-see-your-zcash-payment)
+- [在不关联身份的情况下发送资金](/zcash-use-cases/send-money-without-linking-identity)
+- [使用屏蔽 ZEC](/zcash-use-cases/keeping-records-with-shielded-zec)保存记录
 
+## 进度
 
+**第 5 步，共 8 步**
 
-### 第 4 步：内部追踪交易
-
-使用：
-- 钱包备忘录
-- 链下日志（例如共享文档）
-
-备忘录示例： 
- - 拨款 #12 - 开发者 [Developer] 支付 [Payment]
-
-
-
-### 第 5 步：私密执行支付
-
-- 通过屏蔽交易发送资金（z → z）
-- 避免公开暴露收款人身份
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 应避免的常见错误
-
-- 将透明 [transparent] 地址用于金库  
-- 公开发布钱包余额  
-- 未在内部追踪交易  
-- 将金库地址与可识别的个人关联  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 结果
-
-你的社区可以：
-- 安全地管理资金
-- 保护贡献者和收款人
-- 在不暴露财务战略的情况下运营
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 相关内容
-
-- [谁能查看你的 Zcash 支付](/start-here/who-can-see-your-zcash-payment)
-- [无需关联身份即可汇款](/zcash-use-cases/send-money-without-linking-identity)
- 
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 进度
-
-**第 5 步，共 6 步**
-
-你已了解如何私密地管理共享资金。
-
- <br/>
+你已了解如何私密地管理共同持有的资金。
 
 ## 下一步
 
-- [记者隐私设置](/zcash-use-cases/journalist-privacy-setup)
+- [作为美国非营利组织接受私人捐赠](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)

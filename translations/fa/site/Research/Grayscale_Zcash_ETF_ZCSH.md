@@ -10,7 +10,7 @@ ZEC را مانند هر کس دیگری از بازار آزاد می‌خرد.
 آغاز کرد. این صندوق نخستین محصول قابل‌معامله در بورس آمریکا بر پایه Zcash اسپات است
 و اکنون یکی از بزرگ‌ترین دارندگان منفرد ZEC به شمار می‌رود.
 
-![سازوکار Grayscale Zcash ETF: سرمایه‌گذاران سهام ZCSH را از طریق کارگزاری می‌خرند و فقط از نوسان قیمت بهره‌مند می‌شوند، در حالی که تراست، ZEC را نزد Coinbase Custody در کیف‌پول‌های شفاف نگه می‌دارد. مشارکت‌کنندگان مجاز (Authorized Participants) سهام را در سبدهای 10,000 تایی در ازای پول نقد ایجاد و بازخرید می‌کنند و کارمزد حامی (Sponsor's Fee) از ZEC تراست پرداخت می‌شود، بنابراین مقدار ZEC هر سهم با گذشت زمان کاهش می‌یابد](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## یک صندوق، سه مرحله
 
@@ -35,7 +35,7 @@ ZEC را مانند هر کس دیگری از بازار آزاد می‌خرد.
 | امین | CSC Delaware Trust Company |
 | مدیر اداری و عامل انتقال | Bank of New York Mellon |
 | کارگزار اصلی | Coinbase, Inc.، که ZEC را برای تراست تأمین می‌کند |
-| مشارکت‌کنندگان مجاز | Jane Street، Virtu، که سهام را ایجاد و بازخرید می‌کنند |
+| مشارکت‌کنندگان مجاز | Jane Street‏، Virtu‏، که سهام را ایجاد و بازخرید می‌کنند |
 | عامل بازاریابی | Foreside Fund Services |
 | **امین نگهداری** | **Coinbase Custody Trust Company, LLC**، تنها جایی که ZEC واقعی در آن وجود دارد |
 
@@ -110,7 +110,7 @@ S-3 نگهداری کلیدهای خصوصی تراست را شرح می‌ده�
 
 ## چه مقدار ZEC در میان است
 
-در زمان درج در 25 اوت 2026، صندوق حدود **387,000 ZEC** در اختیار داشت و
+در زمان درج در 25 اوت 2026‏، صندوق حدود **387,000 ZEC** در اختیار داشت و
 حدود **313 میلیون دلار** دارایی تحت مدیریت آن بود.
 
 برای نگاهی بلندمدت‌تر: طبق سند ثبت، تراست در تاریخ 30 سپتامبر 2025 حدود
@@ -124,7 +124,7 @@ S-3 نگهداری کلیدهای خصوصی تراست را شرح می‌ده�
 همه منابع اصلی هستند و همگی در EDGAR با CIK 1720265 قرار دارند، مگر آنکه خلاف آن ذکر شده باشد.
 
 - [فهرست اسناد ثبت EDGAR برای Grayscale Zcash Trust (ZEC)](https://www.sec.gov/edgar/browse/?CIK=1720265&owner=exclude)
-- [بیانیه ثبت Form S-3، نوامبر 2025](https://www.sec.gov/Archives/edgar/data/1720265/000119312525298561/zcsh-20251126.htm): نقش نهادها، سازوکار ایجاد و بازخرید، کارمزد اسپانسر و درصد ZEC در گردش
+- [بیانیه ثبت Form S-3‏، نوامبر 2025](https://www.sec.gov/Archives/edgar/data/1720265/000119312525298561/zcsh-20251126.htm): نقش نهادها، سازوکار ایجاد و بازخرید، کارمزد اسپانسر و درصد ZEC در گردش
 - [Form 10-K برای سال منتهی به 31 دسامبر 2024](https://www.sec.gov/Archives/edgar/data/1720265/000095017025035469/zcsh-20241231.htm)
 - [معاملات ETF Zcash در NYSE Arca آغاز می‌شود، 25 اوت 2026](https://www.globenewswire.com/news-release/2026/8/25/3350404/0/en/the-zcash-etf-ticker-zcsh-built-by-grayscale-begins-trading-on-nyse-arca-expanding-investor-access-to-the-leading-privacy-focused-digital-currency.html)
 - [صفحه صندوق Zcash Trust در Grayscale](https://www.grayscale.com/funds/grayscale-zcash-trust): تاریخ‌های آغاز فعالیت و افشای فعلی

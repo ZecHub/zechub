@@ -19,7 +19,7 @@ Brave Wallet теперь поддерживает защищённый ZEC Orch
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/TNcHY-GXFVo"
-    title="How to use ZEC on Brave"
+    title="Как использовать ZEC в Brave"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -57,7 +57,7 @@ Brave Wallet теперь поддерживает защищённый ZEC Orch
 ![img2](/content-images/6f2b2190-cf55-4394-9d5f-29ff9b5bb525-13d37cb455.webp)
 
 
-## Часть 3: Получение защищённого ZEC (Unified Address)
+## Часть 3: Получение защищённых ZEC на унифицированный адрес
 
 **Рассматриваемые шаги:**
 
@@ -105,7 +105,7 @@ Brave Wallet теперь поддерживает защищённый ZEC Orch
 
 **z-addr (zs...)** — Защищённые адреса используют технологии приватности Zcash (Sprout/Sapling), чтобы скрывать отправителя, получателя и сумму. Раскрыть детали могут только ключи просмотра или владелец.
 
-**UA (u... or QR)** — Unified Addresses объединяют несколько типов адресов (прозрачные, защищённые, Orchard) в одном. Это обеспечивает максимальную совместимость, при этом по возможности отдавая приоритет приватности.
+**UA (u... или QR-код)** — Унифицированные адреса (Unified Addresses) объединяют несколько типов адресов (прозрачные, защищённые, Orchard) в одном. Это обеспечивает максимальную совместимость, при этом по возможности отдавая приоритет приватности.
 
 
 
@@ -115,7 +115,7 @@ Brave Wallet теперь поддерживает защищённый ZEC Orch
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/AmTMa5HXa2w"
-    title="Brave Wallet Tutorial : Defi with Near Intents and Shielded Zcash"
+    title="Руководство по Brave Wallet: децентрализованные финансы с NEAR Intents и защищёнными транзакциями Zcash"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

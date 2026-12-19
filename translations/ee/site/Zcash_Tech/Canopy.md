@@ -4,148 +4,162 @@
 
 # Canopy
 
-> Canopy dze dɔwɔwɔ gɔme le Zcash mainnet dzi le gaɖoɖowo ƒuƒoƒe (block) 1,046,400 dzi (November 18, 2020 UTC).
+Canopy dze dɔ wɔ le Zcash mainnet (Zcash ƒe mɔ̃ si dzi gaɖoɖowo tso) me le gaɖoɖowo ƒuƒoƒe 1,046,400 dzi (November 18, 2020 UTC).
 
-Nusi nàsrɔ̃: alesi Zcash yi edzi kpe ga ɖe eƒe ŋutɔ ƒe ŋgɔyiyi ŋu esime gbãtɔwo ƒe fetu (founders reward) wu enu, kple alesi Canopy ɖo gamama si dzi mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe gale tutum ɖo.
+> **Ŋutinyawo ƒe ɖoɖo.** Page sia ɖe ŋuti na Canopy abe ale si wònɔ le esime wòzu dɔ wɔƒe le November 18, 2020 ene. Mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe ate ŋu atrɔ se siawo. Le nɔnɔme si li fifia ŋuti la, kpɔ [Network Upgrades](/start-here/network-upgrades).
 
-Canopy nye Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ (network upgrade) atɔ̃lia, si woyɔna hã be Network Upgrade 4 (NU4). Wotsɔe de dɔwɔwɔ me to [ZIP 251](https://zips.z.cash/zip-0251) dzi, eye wòdze dɔwɔwɔ gɔme le mainnet gaɖoɖowo ƒuƒoƒe 1,046,400 dzi le November 18, 2020 (UTC), ɣeyiɣi ma ke si me Zcash ƒe gaɖoɖowo ƒuƒoƒe ƒe fetu ƒe afãmama (halving) gbãtɔ dzɔ. Canopy nye dziɖuɖu (governance) kple gaŋuɖoɖo ƒe trɔtrɔ vevietɔ. Ewu gbãtɔwo ƒe fetu gbãtɔ la nu eye wòdze Zcash Ŋgɔyiyi Gadzraɖoƒe (Development Fund) yeye la gɔme, si xea fe na Electric Coin Company, Zcash Foundation, kple ame ɖokuisitɔ siwo xɔa ga ƒe kpekpeɖeŋu (grant). Ɖoɖo si le gadzraɖoƒe ma megbe la tso dziɖuɖu ƒe dɔwɔwɔ didi aɖe si nutoa me tɔwo wɔ le 2019 me.
+Canopy nye Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ etɔ̃lia, eye woyɔe hã be Network Upgrade 4 (NU4). Wodee ɖe dɔ me to [ZIP 251](https://zips.z.cash/zip-0251) dzi, eye wòzu dɔ wɔƒe le mainnet gaɖoɖowo ƒuƒoƒe 1,046,400 dzi le November 18, 2020 (UTC), ɣeyiɣi ma ke si Zcash ƒe gaɖoɖo ƒe fetu ƒe afãmama gbãtɔ hã va eme. Canopy nye dziɖuɖu kple ga ƒe ɖoɖo trɔtrɔ. Etsɔ founders reward gbãtɔ ƒe ɣeyiɣi nu, eye edo Development Fund yeye si Zcashna, si na Electric Coin Company, Zcash Foundation kple ga ƒe kpekpeɖeŋu xɔlawo siwo wɔa dɔ ɖe wo ŋutɔ dzi. Mɔ̃ si wòtsɔ de ga ƒe kpekpeɖeŋu ma me tso dukɔa ƒe dziɖuɖu ŋuti nyatakakawo siwo woɖo ɖe edzi le 2019 me ɖoɖo me.
 
-Nusita esia le vevie. Zcash kpea ga ɖe eƒe ŋutɔ ƒe ŋgɔyiyi ŋu tso gaɖoɖowo ƒuƒoƒe ƒe fetuwo me, elabena dɔwɔƒe aɖeke mele megbe na o. Wona gbãtɔwo ƒe fetu si xe fe ɖe eƒe ƒe gbãtɔwo ta la nawu enu le fetu ƒe afãmama gbãtɔ dzi. Canopy ye nye eteƒenɔla: eɖo gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe ƒe akpa aɖe si meɖana o ɖe Ŋgɔyiyi Gadzraɖoƒe la me eye wòɖo ame siwo axɔe. Mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe ɖɔ ɖoɖo ma ɖo, va se ɖe [NU6.1](../zcash-tech/nu6-1) dzi.
+## Le nya ʋɛ aɖe me
+
+| | |
+|---|---|
+| **Wòzu dɔ wɔƒe** | Mainnet gaɖoɖowo ƒuƒoƒe 1,046,400, November 18, 2020 (UTC) |
+| **Yɔyɔ bubu** | Network Upgrade 4 (NU4), Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ etɔ̃lia |
+| **Si wode ɖe dɔ me** | [ZIP 251](https://zips.z.cash/zip-0251) |
+| **Trɔtrɔ vevi** | Wòtsɔ Development Fund ɖe founders reward teƒe |
+| **Ga ƒe kpekpeɖeŋu ƒe akpa** | Gaɖoɖo ƒe fetu ɖe sia ɖe ƒe 20%; nukulawo xɔa 80% |
+| **Ga ƒe kpekpeɖeŋu ƒe maʋu** | 35% Bootstrap (ECC), 25% Zcash Foundation, 40% Major Grants |
+| **Sprout gaƒuƒoƒo** | Womate ŋu atsɔ ga yeye aɖe akpe ɖe eŋu tso gaɖoɖo sia dzi o. Tso NU7 (November 6, 2026) va se ɖe fifia la, ZEC si le eme la womate ŋu asã o |
+
+## Nu ka ta wòle vevie
+
+Zcash tsɔa ga si wòxɔna tso gaɖoɖowo ƒuƒoƒe me kpe ɖe eƒe ŋutɔ ƒe ŋgɔyiyi ŋu, elabena dɔwɔƒe aɖeke mele egbɔ o. Founders reward si wòna ga ɖe eƒe ŋgɔyiyi ƒe ŋkeke gbãtɔwo me la, wòkpɔe ɖi be wòawu le fetu ƒe afãmama gbãtɔ me. Canopy nye esi wòva ɖe eƒe teƒe: etso gaɖoɖo ƒe fetu ɖe sia ɖe ƒe akpa ɖo Development Fund me, eye wòɖo afima ame siwo xɔa ga la. Mɔ̃ ma ŋuti wowɔ ɖoɖo yeye le mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe me, va se ɖe [NU6.1](/zcash-tech/nu6-1).
 
 ![Before Canopy the founders reward funded development and was set to end at the first halving. After Canopy the Development Fund takes 20 percent of each block reward and runs to the second halving in 2024](/content-images/canopy-founders-to-devfund-010676e799.webp)
 
-## Ŋgɔyiyi gadzraɖoƒe la
+## Ŋgɔyiyi ƒe ga ƒe kpekpeɖeŋu
 
-Canopy wu gbãtɔwo ƒe fetu gbãtɔ la nu eye wòtsɔ Zcash Ŋgɔyiyi Gadzraɖoƒe ɖɔlii. Trɔtrɔa va le gaɖoɖowo ƒuƒoƒe ma ke dzi si dzi Zcash ƒe fetu ƒe afãmama gbãtɔ dzɔ, esime gaɖoɖowo ƒuƒoƒe ƒe fetu ɖiɖi tso 6.25 ZEC va 3.125 ZEC. Eyata nukulawo (miners) kpɔ be woma woƒe fetu ɖe afã le ŋkeke ma ke dzi si dzi akpa yeye aɖe tso fetu sue ma me dze yiyi na ŋgɔyiyi gɔme.
+Canopy ɖe founders reward gbãtɔ nu, eye wòtsɔ Zcash Development Fund ɖe eƒe teƒe. Trɔtrɔ sia va eme le gaɖoɖowo ƒuƒoƒe ma ke si Zcash ƒe fetu ƒe afãmama gbãtɔ hã va eme, esi gaɖoɖo ƒe fetu trɔ tso 6.25 ZEC va 3.125 ZEC. Eya ta nukulawo kpɔ be wòtsɔ fetu si woxɔna ƒe afã ɖe wo si le ŋkeke ma ke si ga ƒe akpa yeye tso fetu bubu si susɔ la me dze asi na ŋgɔyiyi.
 
-Wona gadzraɖoƒe la nawɔ dɔ ƒe ene, tso fetu ƒe afãmama gbãtɔ sia dzi le November 2020 va se ɖe fetu ƒe afãmama evelia dzi le 2024. Woŋlɔ ɖoɖo si dzi wolɔ̃ ɖo la ɖi abe [ZIP 1014](https://zips.z.cash/zip-1014) ene. Gbegbɔgblɔ ɖi (consensus) ƒe mɔ̃ si ʋãa ga la ŋutɔŋutɔ enye gakpekpeɖeŋu ƒe tɔsisi (funding stream) ƒe ɖoɖo: [ZIP 207](https://zips.z.cash/zip-0207) he mɔ si dzi woato aɖo gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe akpa aɖe ɖe xɔla siwo wotia la gbɔ vɛ, eye [ZIP 214](https://zips.z.cash/zip-0214) ɖo se tɔxɛwo kple xɔlawo ƒe gaɖoƒe ƒe dzesiwo (addresses) na Ŋgɔyiyi Gadzraɖoƒe la.
+Wòɖo ɖe eme be ga ƒe kpekpeɖeŋu la azɔ le ɣleti ene, tso fetu ƒe afãmama gbãtɔ si va eme le November 2020 va se ɖe fetu ƒe afãmama evelia le 2024. Mɔ̃ si woɖi la woŋlɔe ɖe [ZIP 1014](https://zips.z.cash/zip-1014) me. Gbɔgbɔ si le gbegbɔgblɔ ɖi ƒe kpekpeɖeŋu me si tsɔa ga la yina lae nye ga ƒe tsɔtsɔ ɖoɖo: [ZIP 207](https://zips.z.cash/zip-0207) ɖo mɔ̃ si me wotsɔa gaɖoɖowo ƒuƒoƒe ƒe fetu akpa aɖe na ame siwo woɖo ɖi, eye [ZIP 214](https://zips.z.cash/zip-0214) ɖo se siwo wòna kple gaɖoƒe ƒe dzesi siwo le Development Fund la.
 
-## Alesi woma ga la
+## Ale si woma ga la
 
-Ŋgɔyiyi Gadzraɖoƒe la xɔa gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe ƒe 20 le alafa me. Nukulawo xɔa 80 le alafa me susɔeawo. Emegbe woma 20 le alafa me ma ɖe akpa etɔ̃, le ZIP 1014 nu.
+Development Fund la xɔa gaɖoɖo ƒe fetu ɖe sia ɖe ƒe 20%. Nukulawo xɔa 80% si susɔ la. Ema 20% la hã womae ɖe akpa etɔ̃ me, le ZIP 1014 nu.
 
-1. 35 le alafa me na Bootstrap Project, si nye Electric Coin Company ƒe dɔwɔƒe tsitsitɔ.
-2. 25 le alafa me na Zcash Foundation.
-3. 40 le alafa me na Ga ƒe Kpekpeɖeŋu Gãwo (Major Grants), si kpea ga ɖe dɔ siwo ame ɖokuisitɔwo wɔna ŋu eye Zcash Foundation kpɔa edzi. Emegbe Ga ƒe Kpekpeɖeŋu Gãwo zu Zcash Community Grants (ZCG).
+1. 35% na Bootstrap Project, si nye Electric Coin Company ƒe ɖoƒe dzikpɔla.
+2. 25% na Zcash Foundation.
+3. 40% na Major Grants, si na ga ƒe kpekpeɖeŋu na dɔ siwo ame aɖeke mekpɔa dzi le o, eye Zcash Foundatione dzikpɔa. Emegbe la, Major Grants zu Zcash Community Grants (ZCG).
 
-Ne èdzidze akpa siawo ɖe gaɖoɖowo ƒuƒoƒe ƒe fetu blibo la ŋu boŋ tsɔ wu gadzraɖoƒe la ɖeɖeko ŋu la, wozua 7 le alafa me na Electric Coin Company, 5 le alafa me na Zcash Foundation, kple 8 le alafa me na Ga ƒe Kpekpeɖeŋu Gãwo. Mɔ eve siawo siaa le xexlẽdzesi mawo ke ŋu ƒom.
+Ne wòkpɔ akpa siawo le gaɖoɖo ƒe fetu blibo la ŋu, eye menye ga ƒe kpekpeɖeŋu la ko ŋu o la, wòate ŋu agblɔ be 7% nɔna na Electric Coin Company, 5% nɔna na Zcash Foundation, eye 8% nɔna na Major Grants. Ale eve siawo ƒe nyatakaka nye ga kawoe.
 
 ![The Development Fund is 20 percent of each block reward, split 35 percent to Bootstrap and the Electric Coin Company, 25 percent to the Zcash Foundation, and 40 percent to Major Grants](/content-images/canopy-dev-fund-split-005bf6f2dd.webp)
 
-## Sprout gaƒuƒoƒo ƒe trɔtrɔ
+## Sprout gaƒuƒoƒo la ƒe trɔtrɔ
 
-Canopy dze gaƒuƒoƒo (pool) ɣaɣla (shielded) xoxotɔ kekeake ɖeɖeɖa gɔme hã. Sprout nye Zcash ƒe gaƒuƒoƒo ɣaɣla gbãtɔ, eye Canopy dze edzi ɖeɖe gɔme to [ZIP 211](https://zips.z.cash/zip-0211) dzi.
+Canopy hã dze gaƒuƒoƒo ɣaɣla si xɔ ɣeyiɣi didi wu la ɖeɖe megbe. Sprout nye Zcash ƒe gaƒuƒoƒo ɣaɣla gbãtɔ, eye Canopy dze egɔme be yeadze eŋu ŋu to [ZIP 211](https://zips.z.cash/zip-0211) dzi.
 
-Tso ɣeyiɣi si Canopy dze dɔwɔwɔ gɔme la, womate ŋu atsɔ asixɔxɔ yeye aɖeke akpe ɖe Sprout gaƒuƒoƒo la ŋu o. Le mɔ̃ɖaŋununya ƒe nyagbɔgblɔ me la, ele be vpub_old teƒe le JoinSplit ɖesiaɖe me nanye zero. Ame ate ŋu aɖe ga siwo le Sprout me xoxo la le eme kokoko, eyata womedo mɔ na ame aɖeke o, gake gaƒuƒoƒo la ate ŋu aɖiɖi ko tso fifia dzi. Esia nye afɔɖeɖe gbãtɔ ɖe Sprout gaƒuƒoƒo xoxo la ɖeɖeɖa le nuwuwu me ŋu, ne gaƒuƒoƒo ɣaɣla yeyeawo naxɔ eteƒe.
+Tso esime Canopy zu dɔ wɔƒe la, womate ŋu atsɔ ga yeye akpe ɖe Sprout gaƒuƒoƒo la me o. Le nyatakaka siwo le mɔ̃ ŋu me la, vpub_old field si le JoinSplit ɖe sia ɖe me ele be wòanye zero. Woate ŋu aɖe ga si le Sprout me xɔ, eya ta ame aɖeke mele eŋu ɖeɖe me o, gake gaƒuƒoƒo la aɖe le ɖeɖe koe tso fifia. Esia nye mɔ gbãtɔ si wotsɔ dze egɔme be woagbe legacy Sprout gaƒuƒoƒo la, eye woatsɔ gaƒuƒoƒo ɣaɣla yeye ɖe eƒe teƒe. Emegbe la, NU7 na ZEC si le Sprout me la zu esi womate ŋu asã o; kpɔ [Sprout](/zcash-tech/sprout).
 
 ![Before Canopy, value could both enter and leave the Sprout pool. After Canopy, no new value can enter but withdrawals are still allowed](/content-images/canopy-sprout-pool-f5166aa049.webp)
 
-## Mɔ̃ɖaŋununya ƒe nu bubuwo
+## Nusiwo kpe ɖe mɔ̃ ŋu
 
-Kpe ɖe gakpekpeɖeŋu ƒe trɔtrɔawo ŋu la, Canopy tsɔ mɔ̃ɖaŋununya ƒe ZIP sue eve hã vɛ. [ZIP 212](https://zips.z.cash/zip-0212) trɔ alesi xɔla kpɔa Sapling ƒe nya ɣaɣla si nɔa anyi hena ɣeyiɣi kpui (ephemeral secret), to edzi kpɔkpɔ tso didienu (note) ƒe nya si womeɣla o (plaintext) me. [ZIP 215](https://zips.z.cash/zip-0215) ŋlɔ se siwo me kɔ ɖi na Ed25519 asidede agbalẽ te (signatures) ƒe kpɔkpɔ, ale be ɣaɣla dzesi ŋɔŋlɔ (node) ɖesiaɖe nalɔ̃ ɖe asidede agbalẽ te siwo nye nyateƒetɔwo dzi pɛpɛpɛ.
+Le ga tsɔtsɔ trɔtrɔ la ŋu la, Canopy hã kplɔ ZIP eve siwo le mɔ̃ ŋu, gake mewɔa trɔtrɔ gãwo o. [ZIP 212](https://zips.z.cash/zip-0212) trɔ ale si xɔlawo kpɔa Sapling ƒe ephemeral secret la; wòtsɔe tso didienu ƒe nyagblɔɖi me. [ZIP 215](https://zips.z.cash/zip-0215) ɖo se siwo woŋlɔ fũu na Ed25519 signaturewo ƒe kpɔkpɔ, ale be ɣaɣla dzesi ŋɔŋlɔwo katã lɔ̃ ɖe signature kawoe nye esiwo le eme.
 
-## Kpuie (TL;DR)
+## Nyatakakagblɔ ɖe ŋu
 
-- Canopy (NU4) dze dɔwɔwɔ gɔme le mainnet gaɖoɖowo ƒuƒoƒe 1,046,400 dzi (November 18, 2020 UTC) — gaɖoɖowo ƒuƒoƒe ma ke si dzi Zcash ƒe fetu ƒe afãmama gbãtɔ dzɔ, si ɖe gaɖoɖowo ƒuƒoƒe ƒe fetu dzi kpɔtɔ tso 6.25 va 3.125 ZEC.
-- Ewu gbãtɔwo ƒe fetu nu eye wòwɔ Zcash Ŋgɔyiyi Gadzraɖoƒe: gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe ƒe 20% hena ƒe ene, va se ɖe fetu ƒe afãmama evelia dzi le 2024 (ZIP 1014 ƒe ɖoɖo; ZIP 207/214 ƒe mɔ̃).
-- Gadzraɖoƒe la ƒe 20% la, woma 35% na Bootstrap (Electric Coin Company), 25% na Zcash Foundation, kple 40% na Ga ƒe Kpekpeɖeŋu Gãwo — si woyɔ emegbe be Zcash Community Grants.
-- Etu Sprout gaƒuƒoƒo la ɖe asixɔxɔ yeye nu (ZIP 211): ga yeye aɖeke mate ŋu age ɖe eme o, gake gaɖeɖe le eme gale dɔ wɔm.
-- Mɔ̃ɖaŋununya ƒe ZIP eve kplɔ edzi: ZIP 212 (Sapling ƒe nya ɣaɣla si nɔa anyi hena ɣeyiɣi kpui si wokpɔna tso didienu ƒe plaintext me) kple ZIP 215 (Ed25519 ƒe kpɔkpɔ se siwo me kɔ).
+Zcash tsɔa ga si wòxɔna tso gaɖoɖowo ƒuƒoƒe me kpe ɖe eƒe ŋutɔ ƒe ŋgɔyiyi ŋu, elabena dɔwɔƒe aɖeke mele egbɔ o. Founders reward la kpe ɖe eƒe ŋgɔyiyi ƒe ŋkeke gbãtɔwo ŋu, eye woɖo ɖe eme be wòawu le fetu ƒe afãmama gbãtɔ me, eya ta ele be wòanye mɔ bubu si ade eƒe teƒe hafi ɣeyiɣi ma va. Canopy nye mɔ ma: ZIP 207 ɖo ga ƒe tsɔtsɔ ɖoɖo si tsɔa gaɖoɖowo ƒuƒoƒe ƒe fetu akpa aɖe na gaɖoƒe ƒe dzesi siwo woɖo ɖi, eye ZIP 214 ɖo se siwo wòna kple gaɖoƒe ƒe dzesi siwo Development Fund la zãna. Ne wòkpɔ akpa siawo le fetu blibo la ŋu, eye menye ga ƒe kpekpeɖeŋu la ko ŋu o la, wòate ŋu agblɔ be 7% ECC, 5% Zcash Foundation, eye 8% Major Grants — ga kawoe, gake woŋlɔe ɖe mɔ eve nu.
 
-## Gɔmeɖeɖe Vevitɔ
+Canopy hã dze egɔme be yeadze Sprout, Zcash ƒe gaƒuƒoƒo ɣaɣla xoxo la ɖeɖe megbe: tso wòzu dɔ wɔƒe la, vpub_old field si le JoinSplit ɖe sia ɖe me ele be wòanye zero, eya ta ga ate ŋu ado go tso Sprout me, gake womate ŋu atrɔ atsɔe age eme o.
 
-Zcash kpea ga ɖe eƒe ŋutɔ ƒe ŋgɔyiyi ŋu tso gaɖoɖowo ƒuƒoƒe ƒe fetuwo me elabena dɔwɔƒe aɖeke metsi tre ɖe megbe na o. Gbãtɔwo ƒe fetu kpɔ ƒe gbãtɔwo ƒe nuhiahiãwo gbɔ eye wòle be wòawu enu le fetu ƒe afãmama gbãtɔ dzi, eyata ele be eteƒenɔla nanɔ anyi hafi ɣeyiɣi ma nade. Canopy ye nye eteƒenɔla ma: ZIP 207 he gakpekpeɖeŋu ƒe tɔsisi ƒe ɖoɖo si ɖoa gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe akpa aɖe ɖe xɔla ƒe gaɖoƒe ƒe dzesi siwo wotia gbɔ vɛ, eye ZIP 214 ɖo se tɔxɛwo kple gaɖoƒe ƒe dzesiwo na Ŋgɔyiyi Gadzraɖoƒe la. Ne wodzidze wo ɖe fetu blibo la ŋu tsɔ wu gadzraɖoƒe la ɖeɖeko ŋu la, akpaawo nye 7% ECC, 5% Zcash Foundation, kple 8% Ga ƒe Kpekpeɖeŋu Gãwo — xexlẽdzesi mawo ke si woɖe eme le mɔ eve nu.
+## Vɔvɔli ƒe nɔnɔme
 
-Canopy dze Sprout, Zcash ƒe gaƒuƒoƒo ɣaɣla xoxotɔ kekeake, ɖeɖeɖa gɔme hã: tso dɔwɔwɔ ƒe gɔmedzedze dzi la, ele be vpub_old teƒe le JoinSplit ɖesiaɖe me nanye zero, eyata asixɔxɔ ate ŋu ado le Sprout me gake magage ɖe eme gbeɖe o.
+Canopy le ɣeyiɣi si startup ƒe dɔdzikpɔla ƒe fetu-ɣeyiɣi wu, eye seŋɔŋlɔ ɖe eƒe teƒe: tso gaɖoɖo ma dzi la, dollar ɖe sia ɖe si mɔ̃ la ɖoa la ƒe cent 20 ɖoa ɖe mɔ̃ la ƒe dzikpɔɖeɖe ŋu, eye womae 35/25/40 ɖe dɔwɔƒe etɔ̃ me. Le ɣeyiɣi ma ke me la, wowɔ legacy nudzraɖoƒe la (Sprout) ƒu ɖe ga yeye dzraɖoɖe ŋu — ame sia ame ate ŋu axɔ eƒe nuwo, gake womate ŋu ade nu yeye aɖeke eme o.
 
-## Kpɔɖeŋu si ŋu wokpɔna
+## Nyatakaka ɖe eme
 
-Canopy nye ɣeyiɣi si dɔwɔƒe yeye aɖe ƒe gɔmeɖolawo ƒe fetu ƒe ɣeyiɣi wu enu eye dziɖuɖu ƒe se gã (constitution) xɔ ɖoɖo la dzi kpɔkpɔ: tso gaɖoɖowo ƒuƒoƒe ma dzi la, wotsɔa cents 20 tso dollar ɖesiaɖe si kadodo la wɔna me ɖe vovo na dzikpɔkpɔ eye woma 35/25/40 ɖe dɔwɔƒe akpa etɔ̃ dome. Le ɣeyiɣi ma ke me la, wotu nudzraɖoƒe xoxo la (Sprout) ɖe nudzadzra yeyewo nu — ame sia ame ate ŋu axɔ eƒe nuwo kokoko, gake naneke yeye mage ɖe eme o.
+Ga ƒe tsɔtsɔ ɖoɖo la gbegbɔgblɔ ɖi la ɖoa eŋu, menye ame dzi xɔse o: ɣaɣla dzesi ŋɔŋlɔwo gbea gaɖoɖowo ƒuƒoƒe siwo coinbase melea ga na ame siwo wòɖo ɖi la le akpa siwo wòɖo ɖi nu o. Canopy wòɖo ɖe fetu ƒe afãmama ƒe gaɖoɖo ƒuƒoƒe dzi, ale be nukulawo kpɔe be fetu la ƒe afã dzia le ɣeyiɣi ma ke si fetu si susɔ la ƒe akpa yeye dze asi na ŋgɔyiyi. ZIP 212 trɔ ale si wòtsɔa Sapling ƒe ephemeral secret la ɖoa (tso didienu ƒe nyagblɔɖi me), eye ZIP 215 ɖo se siwo woŋlɔ fũu na Ed25519 ƒe xɔxɔ, ale be ɣaɣla dzesi ŋɔŋlɔ ɖe sia ɖe kpɔa signaturewo abe mɔ ɖeka ene — trɔtrɔ sue siwo ɖe gbegbɔgblɔ ɖi me nyakaka siwo katã ate ŋu avu.
 
-## Tsiɖeɖe Ðe Eme
+## Nu siwo ame dometɔwo wɔa vɔ̃
 
-Gbegbɔgblɔ ɖi ye zia gakpekpeɖeŋu ƒe tɔsisi la dzi, ke menye kakaɖedzi o: ɣaɣla dzesi ŋɔŋlɔwo gbea gaɖoɖowo ƒuƒoƒe siwo ƒe coinbase mexe akpa siwo woɖo na xɔla siwo wotia o. Wotsɔ Canopy ɖo fetu ƒe afãmama ƒe gaɖoɖowo ƒuƒoƒe la dzi kple susu, eyata nukulawo kpɔ be woma fetu la ɖe afã le ɣeyiɣi ma ke si me akpa yeye aɖe tso fetu sue ma me dze yiyi na ŋgɔyiyi gɔme. ZIP 212 trɔ alesi wokpɔa Sapling ƒe nya ɣaɣla si nɔa anyi hena ɣeyiɣi kpui (tso didienu ƒe plaintext me), eye ZIP 215 ŋlɔ Ed25519 ƒe xɔxɔ se siwo me kɔ ɖi ale be ɣaɣla dzesi ŋɔŋlɔ ɖesiaɖe nakpɔ asidede agbalẽ te dzi le mɔ ɖeka ma ke nu — trɔtrɔ suewo siwo ɖe gbegbɔgblɔ ɖi ƒe nya siwo me mekɔ o ƒe hatsotso blibowo ɖa.
+- **Nubu si wòbu be Canopy nye fetu ƒe afãmama la.** Wòzu dɔ wɔƒe le gaɖoɖo ƒuƒoƒe ɖeka me, gake trɔtrɔ eve vovovo: ZIP 251 (Canopy) kple fetu ƒe ɖoɖo.
+- **Nubu si wòbu be 20% la wòtsɔe tso nukulawo ƒe akpa yeye me.** Nukulawo xɔ 80%; ga ƒe kpekpeɖeŋu la xɔa gaɖoɖo ƒuƒoƒe ƒe fetu ƒe 20%.
+- **Nubu si wòbu be Sprout ƒe ga la wofɔ ɖe eme alo wotsrɔe.** Woate ŋu aɖe ga la xɔ — ga yeye ko wogbe be wòage eme.
+- **Nubu si wòbu be "35/25/40 le ga ƒe kpekpeɖeŋu me" kple "7/5/8 le fetu me" nye maʋu vovovo.** Ga kawoe, gake woɖoe ɖe dɔgbɔdzɔ vovowo ŋu.
+- **Nubu si wòyɔ Canopy be nyatakakawɔwɔ ƒe trɔtrɔ.** Esi nye dziɖuɖu kple ga ƒe ɖoɖo vevi; ZIP siwo le mɔ̃ ŋu la trɔtrɔ suewo ko.
 
-## Vodada Siwo Bɔ
+## Gbegbɔgblɔ ƒe nyaŋuɖoɖo
 
-- **Bubu be Canopy ye nye fetu ƒe afãmama la ŋutɔ.** Wole gaɖoɖowo ƒuƒoƒe ɖeka ma ke dzi, gake trɔtrɔ vovovowoe wonye: ZIP 251 (Canopy) kple ga ɖeɖe ɖe go ƒe ɣeyiɣiɖoɖo.
-- **Xexlẽ 20% la abe nusi woxɔ tso nukulawo ƒe akpa yeye me ene.** Nukulawo xɔ 80%; gadzraɖoƒe la xɔa gaɖoɖowo ƒuƒoƒe ƒe fetu la ƒe 20%.
-- **Bubu be wotu Sprout ƒe gawo nu alo gblẽ wo.** Wogate ŋu ɖea ga le eme — ga yeye dede eme ko ƒe mɔ wotu.
-- **Bubu "gadzraɖoƒe la ƒe 35/25/40" kple "fetu la ƒe 7/5/8" abe gamama vovovowo ene.** Xexlẽdzesi mawo kee wonye si wodzidze ɖe gɔmeɖoanyi vovovowo ŋu.
-- **Yɔ Canopy be enye nuɣaɣla ƒe aɖaŋu (cryptography) ƒe trɔtrɔ.** Dziɖuɖu kple gaŋuɖoɖo ƒe trɔtrɔ ye wònye vevietɔ; mɔ̃ɖaŋununya ƒe ZIP-awo nye ɖɔɖɔɖo suewo ko.
-
-
-## Nyagɔmeɖegbalẽ
-
-| Nya | Gɔmesese le gbe bɔbɔe me |
+| Nya | Eŋu gɔmeɖeɖe bɔbɔe |
 |---|---|
-| Founders reward | Gakpekpeɖeŋu ƒe ɖoɖo gbãtɔ si xe fe ɖe Zcash ƒe ŋgɔyiyi gbãtɔ ta, eye wòle be wòawu enu le fetu ƒe afãmama gbãtɔ dzi |
-| Development Fund | Gaɖoɖowo ƒuƒoƒe ƒe fetu ɖesiaɖe ƒe akpa 20 le alafa me si Canopy ɖo ɖe ŋgɔyiyi gbɔ, eye wòyi edzi va se ɖe fetu ƒe afãmama evelia dzi |
-| Block reward (subsidy) | ZEC yeye si wowɔna eye woxena ne wole gaɖoɖowo ƒuƒoƒe ɖesiaɖe kum |
-| Halving | Nudzɔdzɔ si woɖo ɖi si me woma gaɖoɖowo ƒuƒoƒe ƒe fetu ɖe afã |
-| Funding stream | Gbegbɔgblɔ ɖi ƒe ɖoɖo (ZIP 207) si ɖoa gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe akpa aɖe ɖe xɔla ƒe gaɖoƒe ƒe dzesi siwo wotia gbɔ |
-| Sprout pool | Zcash ƒe gaƒuƒoƒo ɣaɣla gbãtɔ, si me Canopy tɔ te asixɔxɔ yeye xɔxɔ le |
+| Founders reward | Ga ƒe ɖoɖo gbãtɔ si na ga na Zcash ŋgɔyiyi ƒe ŋkeke gbãtɔwo, eye wòɖo ɖe eme be wòawu le fetu ƒe afãmama gbãtɔ me |
+| Development Fund | Gaɖoɖo ƒuƒoƒe ƒe fetu ƒe 20% si Canopy tsɔ ɖo ŋgɔyiyi me, eye wòazɔ va se ɖe fetu ƒe afãmama evelia |
+| Gaɖoɖo ƒuƒoƒe ƒe fetu (fetu kpeɖeŋu) | ZEC yeye si woɖoa eye womae na ame abe gaɖoɖo ƒuƒoƒe ɖe sia ɖe nukuku ene |
+| Fetu ƒe afãmama | Ɣeyiɣi si woɖo ɖi si gaɖoɖo ƒuƒoƒe ƒe fetu wòɖea afã |
+| Ga ƒe tsɔtsɔ ɖoɖo | Gbɔgbɔ si le gbegbɔgblɔ ɖi ƒe kpekpeɖeŋu me (ZIP 207) si tsɔa gaɖoɖowo ƒuƒoƒe ƒe fetu akpa aɖe na gaɖoƒe ƒe dzesi siwo woɖo ɖi |
+| Sprout gaƒuƒoƒo | Zcash ƒe gaƒuƒoƒo ɣaɣla gbãtɔ, si Canopy gbee be wòaxɔ ga yeye |
 
-## Nyabiase Siwo Wobiana Edziedzi (FAQ)
+## Biabia siwo ame dometɔwo bia
 
-Ðe Canopy trɔ nane le wò ZEC alo wò ɣaɣla (privacy) ŋu a? Ao. Canopy ku ɖe alesi wokpea ga ɖe ŋgɔyiyi ŋu, kpe ɖe mɔ̃ɖaŋununya ƒe se ʋɛ aɖewo ŋu. Wò gasusɔewo kple wò gaɖoɖo (transactions) ɣaɣlawo metrɔ o.
+<FaqItem q="Does Canopy change my ZEC or my privacy?">
 
-Ðe Canopy ɖe gaɖoɖowo ƒuƒoƒe ƒe fetu dzi kpɔtɔ a? Canopy dze dɔwɔwɔ gɔme le gaɖoɖowo ƒuƒoƒe ma ke si dzi Zcash ƒe fetu ƒe afãmama gbãtɔ dzɔ, si ɖe fetu la dzi kpɔtɔ tso 6.25 ZEC va 3.125 ZEC. Fetu ƒe afãmama la nye Zcash ƒe gaŋuɖoɖo ƒe akpa aɖe. Canopy ƒe dɔe nye be wòaɖo alesi woazã fetu sue ma ƒe akpa aɖe.
+Ao. Canopy ŋu nye ale si wotsɔa ga ɖoa ŋgɔyiyi ŋu, kple mɔ̃ ƒe se kakɛ aɖewo. Ga si nèxɔ kple gaɖoɖo ɣaɣla siwo nèwɔ la, womeɖe asi le wo ŋu o.
 
-Nu ka ŋuti Ŋgɔyiyi Gadzraɖoƒe la li ɖo? Ekpea ga ɖe ame siwo le Zcash tum ŋu. Ga la yina na Electric Coin Company (to Bootstrap Project dzi), Zcash Foundation, kple Ga ƒe Kpekpeɖeŋu Gãwo, si dea megbe na dɔ siwo ame ɖokuisitɔwo wɔna.
+</FaqItem>
 
-Ðe mate ŋu azã ga siwo le Sprout gaƒuƒoƒo la me kokoko a? Ɛ̃. Àte ŋu aɖe ga siwo le Sprout me xoxo la kokoko. Ðeko màte ŋu atsɔ asixɔxɔ yeye ade eme le Canopy megbe o.
+<FaqItem q="Did Canopy cut the block reward?">
 
-Ðe Ŋgɔyiyi Gadzraɖoƒe la anɔ anyi tegbee a? Ao. Wona wòawɔ dɔ ƒe ene, tso fetu ƒe afãmama gbãtɔ dzi le November 2020 va se ɖe fetu ƒe afãmama evelia dzi le 2024, si na ɣeyiɣi nutoa me tɔwo be woakpɔ alesi wòwɔa dɔe hafi agatrɔ ade ŋku edzi.
+Canopy zu dɔ wɔƒe le gaɖoɖo ƒuƒoƒe ma ke si Zcash ƒe fetu ƒe afãmama gbãtɔ hã va eme, si ɖe fetu la tso 6.25 ZEC va 3.125 ZEC. Fetu ƒe afãmama la nye Zcash ƒe ga ƒe ɖoɖo ƒe akpa. Canopy ƒe dɔe nye be wòafɔ nyametsotso ale si woazã fetu si susɔ ƒe akpa aɖe.
 
-Kadodo ka le Canopy kple NU6 kple NU6.1 dome? Canopy ɖo gamama akpa etɔ̃ la kple gakpekpeɖeŋu ƒe tɔsisi ƒe mɔ̃ la anyi. Mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe, siwo dome NU6 kple NU6.1 le, gade ŋku Ŋgɔyiyi Gadzraɖoƒe si wotu ɖe gɔmeɖoanyi ma dzi la ŋu eye wogaɖɔe ɖo.
+</FaqItem>
 
-## Dzi wò gɔmesese kpɔ
+<FaqItem q="What is the Development Fund for?">
 
-Canopy dze dɔwɔwɔ gɔme le gaɖoɖowo ƒuƒoƒe ma ke pɛpɛpɛ si dzi Zcash ƒe fetu ƒe afãmama gbãtɔ dzɔ. Nukatae wotia ɣeyiɣi ma, eye nu ka adzɔ ɖe ŋgɔyiyi ƒe gakpekpeɖeŋu dzi ne Canopy manɔ anyi o?
+Ena ga na ame siwo tu Zcash. Ga la doa yi Electric Coin Company gbɔ (to Bootstrap Project dzi), Zcash Foundation gbɔ, kple Major Grants, si na kpekpeɖeŋu na dɔ siwo ame aɖeke mekpɔa dzi le o.
 
-<details>
-<summary>Ŋuɖoɖo</summary>
+</FaqItem>
 
-Wona gbãtɔwo ƒe fetu gbãtɔ la nawu enu le fetu ƒe afãmama gbãtɔ dzi. Ne Canopy manɔ anyi o la, gaɖoɖowo ƒuƒoƒe ƒe fetu sue si va le fetu ƒe afãmama megbe la katã ayi na nukulawo, eye gakpekpeɖeŋu aɖeke magasusɔ na ŋgɔyiyi le protocol ƒe ɖoɖo me o. Canopy tsɔ Ŋgɔyiyi Gadzraɖoƒe la ɖɔli gbãtɔwo ƒe fetu le gaɖoɖowo ƒuƒoƒe ma pɛpɛpɛ dzi, eyata gakpekpeɖeŋu la yi edzi esime mɔ aɖeke meʋu le titina o.
-</details>
+<FaqItem q="Can I still use funds in the Sprout pool?">
 
-### Nunɔamesiwo
+Azɔ la menye o. Esi Canopy va eme la, wòate ŋu aɖe ga si nɔ Sprout me xɔ, gake mègate ŋu atsɔ ga yeye akpe ɖe eŋu o. NU7 zu dɔ wɔƒe le November 6, 2026, eye wògbea version 4 transactions, si nye mɔ ɖeka si ate ŋu atsɔ asã Sprout, eya ta ZEC si susɔ le gaƒuƒoƒo la me la womate ŋu asã o. Kpɔ [Sprout](/zcash-tech/sprout).
 
-[ZIP 251: Canopy Mɔ̃ ƒe Sewo Trɔtrɔ la ƒe Dede Dɔwɔwɔ Me](https://zips.z.cash/zip-0251)
+</FaqItem>
 
-[ZIP 1014: Ŋgɔyiyi Gadzraɖoƒe Ðoɖo Anyi na ECC, ZF, kple Ga ƒe Kpekpeɖeŋu Gãwo](https://zips.z.cash/zip-1014)
+<FaqItem q="Is the Development Fund permanent?">
 
-[ZIP 207: Gakpekpeɖeŋu ƒe Tɔsisiwo](https://zips.z.cash/zip-0207)
+Ao. Wòɖo ɖe eme be wòazɔ le ɣleti ene, tso fetu ƒe afãmama gbãtɔ le November 2020 va se ɖe fetu ƒe afãmama evelia le 2024, ale be dukɔa axɔ ɣeyiɣi aɖe akpɔ ale si wòawɔ hafi wòatrɔe.
 
-[ZIP 214: Gbegbɔgblɔ Ði ƒe Sewo na Zcash Ŋgɔyiyi Gadzraɖoƒe](https://zips.z.cash/zip-0214)
+</FaqItem>
 
-[ZIP 211: Asixɔxɔ Yeye Dede Sprout Ðoɖonu ƒe Asixɔxɔ Gaƒuƒoƒo Me ƒe Mɔxexe](https://zips.z.cash/zip-0211)
+<FaqItem q="How does Canopy relate to NU6 and NU6.1?">
 
-[Canopy Mɔ̃ ƒe Sewo Trɔtrɔ](https://z.cash/upgrade/canopy/)
+Canopy ɖo ga ƒe maʋu ɖe akpa etɔ̃ me kple ga ƒe tsɔtsɔ ɖoɖo ƒe mɔ̃. Mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe, kple NU6 kple NU6.1 hã, trɔ Development Fund si woɖo ɖe gɔme ɖoɖo ma dzi la.
 
-### Kpɔ hã
+</FaqItem>
 
-[Zcash Mɔ̃ ƒe Sewo Trɔtrɔwo](../start-here/network-upgrades)
+## Kpɔ ɖa be èse
 
-[Ŋgɔyiyi Gadzraɖoƒe](../start-here/development-fund)
+**Canopy zu dɔ wɔƒe le gaɖoɖo ƒuƒoƒe ma ke si Zcash ƒe fetu ƒe afãmama gbãtɔ va eme. Nu ka ta wòɖo ɣeyiɣi ma, eye nu ka dzie adzɔ na ŋgɔyiyi ƒe ga ƒe kpekpeɖeŋu ne Canopy menɔ o?**
 
-[Zcash Gaŋuɖoɖo](../start-here/zcash-monetary-policy)
+Wòɖo ɖe eme be founders reward gbãtɔ la awu le fetu ƒe afãmama gbãtɔ me. Ne Canopy menɔ o la, fetu si susɔ le gaɖoɖo ƒuƒoƒe siwo va emegbe le fetu ƒe afãmama megbe la katã anɔ nukulawo si, eye protocol ƒe ga ƒe kpekpeɖeŋu aɖeke manɔ ŋgɔyiyi o. Canopy tsɔ Development Fund ɖe founders reward teƒe le gaɖoɖo ƒuƒoƒe ma ke dzi, ale be ga ƒe kpekpeɖeŋu la yi edzi eye gɔmeɖeɖe aɖeke meva eme o.
 
-[Gaƒuƒoƒo Ɣaɣlawo](../using-zcash/shielded-pools)
+## Nyatakakadzraɖoƒewo
 
-[NU6.1](../zcash-tech/nu6-1)
+- [ZIP 251: Canopy Network Upgrade](https://zips.z.cash/zip-0251) ƒe dɔwɔwɔ
+- [ZIP 1014: Development Fund si wòle na ECC, ZF kple Major Grants ɖoɖo](https://zips.z.cash/zip-1014)
+- [ZIP 207: Ga ƒe tsɔtsɔ ɖoɖowo](https://zips.z.cash/zip-0207)
+- [ZIP 214: Gbégbɔgblɔ ɖi ƒe se siwo wòna na Zcash Development Fund](https://zips.z.cash/zip-0214)
+- [ZIP 211: Ga yeye kpeɖeɖe ɖe Sprout Chain Value Pool me nu](https://zips.z.cash/zip-0211)
+- [Canopy Network Upgrade](https://z.cash/upgrade/canopy/)
 
-[Zcash Dziɖuɖu](../zcash-community/zcash-governance)
+## Kpɔ hã
+
+- [Zcash Network Upgrades](/start-here/network-upgrades)
+- [Development Fund](/start-here/development-fund)
+- [Zcash Monetary Policy](/start-here/zcash-monetary-policy)
+- [Shielded Pools](/using-zcash/shielded-pools)
+- [NU6.1](/zcash-tech/nu6-1)
+- [Zcash Governance](/zcash-community/zcash-governance)
+
+## Page siwo le eŋu
+
+- [Sprout](./Sprout.md) — gaƒuƒoƒo si Canopy gbee na ga yeye
+- [Heartwood](./Heartwood.md) — mɔ̃ ƒe sewo trɔtrɔ si do ŋgɔ le ɖoɖo la me
+- [NU5](./NU5.md) — mɔ̃ ƒe sewo trɔtrɔ si kplɔe, si dze egɔme le Orchard
+- [NU6.1](./NU6_1.md) — ŋgɔyiyi ƒe ga ƒe kpekpeɖeŋu ƒe ɖoɖo si wowɔ yeyee le ɣeyiɣi mamlɛtɔ me
 
 ---
 
-## Axa Siwo Do Ƒome Kplii
-
-- [Sprout](./Sprout.md) — gaƒuƒoƒo si Canopy tu ɖe ga yeye dedewo nu
-- [Heartwood](./Heartwood.md) — trɔtrɔ si do ŋgɔ le ɖoɖo la me
-- [NU5](./NU5.md) — trɔtrɔ si kplɔe ɖo, si dze Orchard gɔme
-- [NU6.1](./NU6_1.md) — ŋgɔyiyi ƒe gakpekpeɖeŋu ƒe ɖɔɖɔɖo yeyetɔ kekeake
-
-
-Ðoɖo: [Mɔ̃ ƒe Sewo Trɔtrɔwo ƒe nuwo ƒe ɖoɖo](../start-here/network-upgrades) · Esi do ŋgɔ: [Heartwood](../zcash-tech/heartwood) · Esi kplɔe ɖo: [NU5](../zcash-tech/nu5)
+Series: [Network Upgrades ƒe ɖoɖo](/start-here/network-upgrades) · Si do ŋgɔ: [Heartwood](/zcash-tech/heartwood) · Si kplɔe: [NU5](/zcash-tech/nu5)

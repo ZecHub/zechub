@@ -69,7 +69,7 @@ Nínú ọ̀rọ̀ Zcash, àwọn ìmọ̀ ẹ̀rọ afárá bíi ZenRock ń j�
 
 Ìbáṣepọ̀ jẹ́ apá pàtàkì nínú ìdàgbàsókè DeFi nítorí pé ó ń jẹ́ kí àwọn dúkìá láti inú blockchain kan pàtó kópa nínú ètò ọrọ̀ ajé oní-nẹ́ẹ̀tìwọ́ọ̀kì. 
 
-Kọ ẹkọ diẹ sii lori: [Ẹkọ́ ZenRock Bridge](https://docs.zenrocklabs.io/)
+Kọ ẹkọ síi nípa: [ZenRock Bridge Kọ́ Ẹkọ́](https://github.com/Zenrock-Foundation/zrchain/tree/main/docs)
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe width="560" height="315" src="https://www.youtube.com/embed/GUczWBmO74M?si=fzuxS1HzshFqxNHc" title="ZR Talks Ep.10, ZenRock co-founders Aditya Dave and Jack Krevitt discuss Zcash on Solana." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -120,11 +120,9 @@ Kọ ẹkọ diẹ sii lori: <br /> 1. [Ìran THORChain](https://thorchain.org/v
 
 ## Templar Protocol
 
-[Templar Protocol](https://www.templarfi.org/) jẹ́ ìlànà DeFi tí a fojú sí lórí ṣíṣe àgbékalẹ̀ àwọn ọ̀nà ìnáwó tí ó ń dáàbò bo ìpamọ́.
+[Templar Protocol](https://app.templarfi.org/) jẹ́ smart contract fún yíya àti yá owó tí a fi ohun ìní tó ní iye tó ju gbèsè lọ ṣe ìdánilójú lórí NEAR. Ọjà kọ̀ọ̀kan jẹ́ smart contract aládàáni tí kò ṣeé yí padà, tó so ohun ìní ìdánilójú kan pọ̀ mọ́ ohun ìní kan tí a yá. Ohun ìní ìdánilójú tó wà lórí àwọn chain mìíràn dé ọ̀dọ̀ NEAR nípasẹ̀ [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-Nípa sísopọ̀ àwọn èrò DeFi pọ̀ mọ́ ìmọ̀ ẹ̀rọ ìpamọ́ blockchain, Templar Protocol ní èrò láti ṣẹ̀dá àwọn ohun èlò ìṣúná owó tí ó wà ní ṣíṣí sílẹ̀ nígbàtí ó ń dáàbò bo àwọn dátà oníṣeéṣe àwọn olùlò.
-
-Fún ètò ìṣẹ̀dá Zcash, ọ̀nà yìí bá ìran ìdàgbàsókè ìṣúná owó ìpamọ́ tí ó dá lórí ìmọ̀-ẹ̀rọ òdo mu. Ìṣọ̀kan ìmọ̀-ẹ̀rọ ìpamọ́ pẹ̀lú DeFi jẹ́ kí a lè ṣẹ̀dá àwọn iṣẹ́ ìnáwó tí ó ní ààbò, ìkọ̀kọ̀, àti olùlò.
+Fún ecosystem Zcash, Templar ṣe àkójọ ọjà kan tó gba ZEC (nipasẹ NEAR Intents) gẹ́gẹ́ bí ààbò fún yíyá USDC lórí Stellar. Èyí jẹ́ kí àwọn tó ní ZEC lè yá owó lórí ipò wọn láìtà á. Ṣàyẹ̀wò àwọn ìwọ̀n ààbò tó wà lọ́wọ́lọ́wọ́ àti àwọn orísun oracle nínú àwọn pàrámítà ewu [Templar](https://docs.templarfi.org/guide/risk-parameters.html) kí o tó lò ó, kí o sì rántí pé a lè fi ipò ìyá owó sílẹ̀ fún títà ní tipátipá bí iye ààbò náà bá dín kù.
 
 Kọ ẹkọ diẹ sii lori: [Kọ ẹkọ Ilana Templar](https://docs.templarfi.org/guide/)
 
@@ -222,7 +220,7 @@ Kọ ẹkọ diẹ si: [Hydrex Integral](https://www.hydrex.fi/swap?inputCurrenc
 
 ### Curve (Base)
 
-[Ìṣúná Owó Curve](https://www.curve.finance/dex/base/swap) jẹ́ pàṣípààrọ̀ tí a ṣe fún ìtajà dúkìá pẹ̀lú àwọn ànímọ́ kan náà nípa lílo ìlànà AMM tí a ṣe àtúnṣe láti dín ìyọ́kúrò kù.
+[Curve Finance](https://www.curve.finance/dex/base/swap) jẹ́ Pẹpẹ Pàṣípààrọ̀ Aláìní Olùṣàkóso Àárín tí a ṣe fún títà àti ríra àwọn dúkìá tó jọra nípasẹ̀ ọ̀nà AMM tí a ṣe àtúnṣe rẹ̀ láti dín ìyípadà iye (slippage) kù.
 
 Lórí nẹ́tíwọ́ọ̀kì Base, Curve ń pèsè àwọn ètò ìṣiṣẹ́ omi tí onírúurú dúkìá DeFi lè lò.
 
@@ -260,7 +258,7 @@ Kọ ẹkọ diẹ si: [Dzap](https://app.dzap.io/trade?fromChain=8453&fromToken
 
 [Morpho](https://markets.morpho.org/fixed) jẹ́ ìlànà ìfowópamọ́ tí kò ní ìpínkiri tí ó ń pèsè ọjà ìfowópamọ́ tí ó ní owó púpọ̀.
 
-[Àwọn Ilé Ìwádìí Clearstar](clearstar.xyz) ṣafihan cbAssets Vault nipasẹ Morpho, ti o fun laaye awọn ohun-ini bii cbZEC lati lo ninu ọja ayanilowo.
+[Clearstar Labs](https://clearstar.xyz) ń ṣe àgbékalẹ̀ ibi ìpamọ́ cbAssets Vault nípasẹ̀ Morpho, èyí tó jẹ́ kí a lè lo àwọn dúkìá bíi cbZEC nínú ọjà ìyálò.
 
 Nipasẹ ibi ipamọ yii, awọn olumulo le:
 

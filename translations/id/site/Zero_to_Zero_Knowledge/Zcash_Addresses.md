@@ -1,119 +1,69 @@
 # Zero to Zero Knowledge: Transaksi Transparan vs Terlindungi & Alamat Terpadu
 
-**Seri:** Zero to Zero Knowledge
+**Seri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Jika Anda baru pertama kali mempelajari tentang Zcash, Anda akan menemukan bahwa ada dua jenis transaksi yang tersedia: **Transparan** dan **Terlindungi**.
+Zcash memiliki dua jenis transaksi, transparan dan terlindungi, serta cara untuk menggabungkan alamatnya, yaitu Alamat Terpadu. Halaman ini menjelaskan perbedaannya, cara membuat Alamat Terpadu, dan hal yang perlu diperhatikan pada dompet.
 
-Hari ini kita akan mempelajarinya & membahas salah satu fitur baru dalam ekosistem #Zcash, **Unified Addresses**.
+## Transaksi transparan dan terlindungi
 
----
+| | Transparan | Terlindungi |
+|---|---|---|
+| Alamat | Alamat-t (Base58Check) | Alamat untuk pool terlindungi (Sapling, Orchard, dan pool berikutnya) |
+| Informasi publik | Pengirim, penerima, dan jumlah, seperti pada Bitcoin | Tidak ada selain proof bahwa transaksi tersebut valid |
+| Cara kerja privasi | Tidak ada | Proof zero-knowledge |
 
-## Transaksi Transparan vs Terlindungi
+"Transaksi terlindungi" berarti transaksi apa pun yang alamatnya termasuk dalam pool terlindungi. Memindahkan nilai antar-pool dapat mengungkapkan jumlahnya kepada pengamat dari luar. Karena itu, saldo pool dilacak (lihat [turnstile](/zcash-tech/the-turnstile)).
 
-- **Transaksi transparan** menggunakan **alamat t** (terenkode Base58). Segalanya dapat dilihat secara publik - sama seperti Bitcoin.  
-- **Transaksi terlindungi** menggunakan alamat yang terenkode untuk pool **Sapling** atau **Orchard**. Transaksi ini menyembunyikan pengirim, penerima, dan jumlah menggunakan zero-knowledge proofs.
+## Jenis alamat
 
-**Transaksi terlindungi** mengacu pada transaksi apa pun dengan alamat yang dikodekan untuk pool Sapling/Orchard.
+| Jenis | Pengodean | Catatan |
+|---|---|---|
+| Transparan | Base58Check | Publik, seperti Bitcoin |
+| Sapling | Bech32 | Terlindungi |
+| Alamat Terpadu (UA) | Bech32m | Menggabungkan beberapa penerima dalam satu alamat |
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Setiap jenis lebih panjang daripada jenis sebelumnya, sehingga kode QR juga semakin besar.
 
-**Unified Addresses (UAs)** dirancang untuk **menyatukan** transaksi terlindungi atau transparan ke dalam satu alamat tunggal.
+## Cara kerja Alamat Terpadu
 
----
+UA adalah satu alamat yang memuat satu penerima untuk setiap pool yang didukung pemiliknya. Dompet pengirim memilih penerima terbaik yang dapat digunakan, sehingga pengirim tidak perlu memilih pool.
 
-## Tipe Alamat di Zcash
+Di balik layar (ZIP 316):
 
-Ada 3 jenis alamat yang digunakan:
+- Setiap penerima dikodekan sebagai **typecode**, **panjang**, dan **data alamat**.
+- Typecode-nya adalah: `0x00` transparan (P2PKH), `0x01` transparan (P2SH), `0x02` Sapling, `0x03` Orchard.
+- Penerima-penerima tersebut digabungkan, lalu dikodekan dengan Bech32m.
+- UA harus memuat setidaknya satu penerima terlindungi agar privasi selalu tersedia. Alamat Sprout tidak dapat menjadi bagian dari UA.
 
-1. **(T) Transparan** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Unified Address** – Bech32m
+Spesifikasi lengkap: [ZIP 316: Alamat Terpadu](https://zips.z.cash/zip-0316). Lihat juga [Alamat terpadu](/zcash-tech/unified-addresses).
 
-Jumlah karakter (dan oleh karena itu ukuran kode QR) meningkat pada setiap tipe.
+## Alasan Alamat Terpadu penting
 
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Lebih sederhana bagi exchange dan pedagang.** Satu alamat dapat menerima deposit terlindungi dengan aman tanpa alur terpisah untuk setiap pool.
+- **Siap menghadapi masa depan.** Pool baru dapat ditambahkan sebagai penerima baru tanpa mengganggu dompet yang sudah ada atau membuat alamat yang sudah digunakan orang menjadi tidak valid.
+- **Terlindungi secara default.** Karena setiap UA memuat penerima terlindungi, penggunaannya mengarahkan nilai ke pool terlindungi.
 
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard dan Actions
 
----
+Pool Orchard memperkenalkan **Actions**. Sebuah Action menggabungkan hal yang sebelumnya ditangani Sapling sebagai Spend dan Output terpisah menjadi satu komitmen nilai. Ada dua manfaat:
 
-## Cara Kerja Alamat Terpadu (Unified Addresses)
+- Semua Action dalam sebuah transaksi menggunakan **anchor tunggal**, sehingga mengurangi kebocoran metadata.
+- Struktur yang digabungkan memungkinkan sistem proof Halo 2 dioptimalkan.
 
-Alamat dan kunci dikodekan sebagai urutan byte (**Raw Encoding**).  
-**Receiver Encoding** mencakup semua informasi yang diperlukan untuk mentransfer aset menggunakan protokol tertentu.
+Daira-Emma Hopwood menjelaskan posisi Anchor dalam [Penjelasan tentang Keamanan Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-Pengodean mentah dari sebuah Unified Address adalah kombinasi dari pengodean (typecode, length, addr) dari penerima:
+Sejak peningkatan NU6.3, pool Orchard ditutup untuk aliran dana masuk baru dan dompet dapat memindahkan dana ke pool Ironwood. Untuk mengetahui status setiap pool, lihat [Pool terlindungi](/using-zcash/shielded-pools).
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Transparan: `0x01`
+## Saldo nilai dan privasi
 
-**Penting**: Harus ada **setidaknya satu alamat pembayaran terlindungi** di setiap UA. (Alamat Sprout tidak lagi didukung setelah peningkatan Canopy.)
+Dalam beberapa kasus, seperti transaksi antar-pool, jumlahnya mungkin terlihat oleh pengamat dari luar. Setiap pool memiliki saldo nilai yang dibentuk dari komitmen homomorfik, yang membuktikan total nilai dalam pool dan mencegah pemalsuan. Lihat [ZIP 209: Melarang Saldo Pool Nilai Rantai di Luar Rentang](https://zips.z.cash/zip-0209).
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## Memilih dompet
 
-Spesifikasi lengkap: **[ZIP-316: Alamat Terpadu](https://zips.z.cash/zip-0316)**
+Pilih dompet yang terus dipelihara dan menunjukkan informasi yang akan diungkapkan oleh transaksi sebelum Anda mengirimkannya. Perbandingan dompet di halaman [Dompet](/wallets) mencantumkan dompet yang masih dipelihara dan yang mendukung pool terbaru. Dompet yang tidak lagi dipelihara tidak dapat mengikuti peningkatan jaringan dan sebaiknya tidak digunakan untuk dana baru.
 
----
+## Bacaan lebih lanjut
 
-## Manfaat Alamat Terpadu
-
-- **Lebih mudah bagi exchange** - Mereka kini dapat mendukung deposit/penarikan terlindungi dengan lebih aman.  
-- **Siap untuk masa depan** - Pool terlindungi baru dapat ditambahkan tanpa merusak dompet.  
-- **Terlindungi secara Default** - Setiap UA berisi setidaknya satu alamat terlindungi, sehingga privasi selalu tersedia.
-
-Ini adalah pergeseran mendasar yang sudah membantu lebih banyak ZEC berpindah ke dalam pool terlindungi.
-
----
-
-## Transaksi & Tindakan Orchard
-
-Orchard memperkenalkan konsep baru yang disebut **Actions**:
-
-- Mereka mengurangi kebocoran metadata dengan menggunakan **satu anchor tunggal** untuk semua Action dalam sebuah transaksi.  
-- Mereka menggabungkan field dari (V4) Spend + Output ke dalam satu value commitment tunggal.  
-- Hal ini memungkinkan optimasi performa pada sistem proof Halo2.
-
-Daira menjelaskan posisi Anchor (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div >
-
----
-
-## Keseimbangan Nilai & Privasi
-
-Dalam beberapa kasus (misalnya transaksi lintas-pool), jumlahnya mungkin dapat terlihat oleh pengamat luar. Namun, `valueBalanceSapling` dan `valueBalanceOrchard` menggunakan **homomorphic commitments** untuk membuktikan total ZEC dalam pool terlindungi dan mencegah pemalsuan.
-
-Baca selengkapnya: [ZIP 209: Melarang Saldo Pool Nilai Rantai di Luar Jangkauan](https://zips.z.cash/zip-0209)
-
----
-
-## Peningkatan di Masa Depan
-
-Tim ECC sedang mengerjakan metode RPC baru di `zcashd` (menggantikan `z_sendmany`) yang akan memungkinkan pengguna untuk meninjau serta menerima/menolak sebuah transaksi yang diusulkan berdasarkan karakteristik privasinya.
-
----
-
-## Rekomendasi
-
-Thread ini awalnya mengarah ke **YWallet**, untuk rencana transaksi yang ditampilkan sebelum Anda menekan kirim. YWallet tidak lagi dikelola dan tidak akan diperbarui untuk Ironwood, sehingga tidak dapat lagi mengikuti rantai tersebut. Sebagai gantinya, pilihlah dompet yang dikelola dari halaman [Wallets](https://zechub.wiki/wallets), dan utamakan dompet yang memberi tahu Anda apa yang akan diungkapkan oleh sebuah transaksi sebelum transaksi tersebut dikirim.
-
-Artikel luar biasa mengenai privasi transaksi: https://medium.com/@hanh.huynh/
-
----
-
-**Thread Asli oleh ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Halaman ini disusun dari utas asli Zero to Zero Knowledge untuk wiki ZecHub.*
+- [Alamat terpadu](/zcash-tech/unified-addresses)
+- [Pool terlindungi](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): seri lengkap

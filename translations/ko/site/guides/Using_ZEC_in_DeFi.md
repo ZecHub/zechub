@@ -120,11 +120,9 @@ Solana 래핑 ZEC를 사용하면 Zcash를 Solana 네트워크 표준과 호환�
 
 ## Templar Protocol
 
-[Templar Protocol](https://www.templarfi.org/)는 프라이버시를 보호하는 금융 솔루션 개발에 주력하는 디파이 프로토콜입니다.
+[Templar Protocol](https://app.templarfi.org/)은(는) NEAR 기반의 초과담보 대출 프로토콜입니다. 각 시장은 하나의 담보 자산과 하나의 대출 자산을 연결하는 독립적이고 변경 불가능한 스마트 컨트랙트(smart contract)입니다. 다른 체인에 보관된 담보는 [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview)을 통해 NEAR에 도달합니다.
 
-디파이 개념과 블록체인 프라이버시 기술을 결합해, Templar Protocol은 사용자의 민감한 데이터를 보호하면서도 개방성을 유지하는 금융 애플리케이션을 만드는 것을 목표로 합니다.
-
-Zcash 생태계에서 이러한 접근 방식은 영지식 기술을 기반으로 프라이버시를 보호하는 금융을 개발한다는 비전에 부합합니다. 프라이버시 기술을 디파이와 통합하면 더 안전하고 프라이버시가 보장되며 사용자 중심적인 금융 서비스를 만들 수 있습니다.
+Zcash 생태계를 위해, Templar은 ZEC(NEAR Intents을 통해)를 담보로 받아 Stellar에서 USDC을 차입할 수 있는 시장을 안내합니다. 이를 통해 ZEC 보유자는 포지션을 매도하지 않고도 이를 담보로 대출받을 수 있습니다. 사용하기 전에 [Templar 위험 매개변수](https://docs.templarfi.org/guide/risk-parameters.html)에서 현재 담보 비율과 오라클 출처를 확인하고, 담보 가치가 하락하면 대출 포지션이 청산될 수 있다는 점에 유의하십시오.
 
 자세히 알아보기: [Templar Protocol 알아보기](https://docs.templarfi.org/guide/)
 

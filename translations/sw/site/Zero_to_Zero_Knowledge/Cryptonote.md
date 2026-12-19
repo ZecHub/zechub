@@ -1,109 +1,66 @@
 # Zero to Zero Knowledge: Itifaki ya CryptoNote
 
-**Mfululizo:** Zero to Zero Knowledge
+**Mfululizo:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Jambo la kuvutia leo!  
-Itifaki ya **CryptoNote** huwezesha faragha ya on-chain [on-chain privacy] iliyo imara. Leo tunajifunza vipengele vyake vyote muhimu na jinsi ambavyo imetekelezwa na miradi kadhaa mashuhuri ya faragha.
-
-![CryptoNote intro](/content-images/FrXr5P8WIAAvx36-88db0c8250.webp)
-
----
+CryptoNote ni itifaki ya pesa taslimu za kidijitali za faragha (private digital cash). Inaficha aliyetuma malipo, aliyepokea na, katika matoleo ya baadaye, kiasi kilichotumwa. Ndiyo usanifu ulio nyuma ya Monero na sarafu nyingine kadhaa za faragha, na inatumia njia tofauti ya kulinda faragha kuliko Zcash. Ukurasa huu unaeleza mawazo yake makuu na jinsi yanavyolinganishwa.
 
 ## Usuli
 
-Whitepaper asili ya CryptoNote ilichapishwa kwa jina bandia **“Nicolas van Saberhagen”**.  
+Waraka mweupe wa CryptoNote ulichapishwa mwaka 2013 kwa kutumia jina bandia “Nicolas van Saberhagen”. Bytecoin ilikuwa sarafu ya kwanza ya cryptocurrency kuzinduliwa kwa kutumia itifaki hii. Monero (XMR) ndiyo mradi unaojulikana zaidi uliojengwa juu yake; Aeon na mingine pia imeitumia.
 
-**Bytecoin** ilikuwa sarafu-fiche ya kwanza kutekeleza itifaki hiyo. Mradi unaojulikana zaidi unaoitumia leo ni **Monero (XMR)**. Pia umetumika katika TurtleCoin, Aeon, na mingine kadhaa.
+## CryptoNote hutoa nini
 
----
+| Kipengele | Kazi yake |
+|---|---|
+| Miamala isiyoweza kufuatiliwa wala kuhusishwa | Sahihi za pete huficha mtumaji; anwani fiche za matumizi ya mara moja huficha mpokeaji |
+| Uthibitisho wa kazi usioegemea upande wowote | Algoriti ya uchimbaji inayohitaji kumbukumbu nyingi, iliyokusudiwa kuweka CPU na GPU katika ushindani na ASIC |
+| Utoaji unaobadilika | Zawadi ya block hupungua polepole badala ya kupunguzwa kwa nusu kwa hatua |
 
-## Vipengele Msingi vya CryptoNote
+## Kumficha mtumaji: Sahihi za pete
 
-Itifaki ya CryptoNote hutoa vipengele vitatu vikuu:
+Sahihi ya pete huthibitisha kwamba muamala ulitiwa sahihi na mmoja wa washiriki katika kikundi cha funguo, bila kufichua ni yupi. Unapotumia fedha, matokeo yako halisi huchanganywa na matokeo kadhaa ya chambo yaliyochukuliwa kutoka kwenye blockchain. Mwangalizi anaona pete nzima, lakini hawezi kujua ni mshiriki yupi aliye halisi.
 
-1. **Kutofuatilika [Untraceability] na kutoweza kuhusishwa [Unlinkability]** kwa miamala [transactions]
-2. **Uthibitisho wa Kazi wa Kiusawa [Egalitarian Proof of Work]** (unaokinza ASIC) 
-3. **Utoaji unaobadilika [Dynamic emission]**
+Mambo mawili ni muhimu:
 
----
+- **Picha za funguo.** Kila tokeo linalotumika huzalisha picha ya kipekee ya ufunguo. Mtandao hukataa picha ya ufunguo iliyotumika tena, jambo linalozuia matumizi ya fedha mara mbili bila kumtambua mtumiaji.
+- **Ukubwa wa pete.** Idadi ya chambo ni kigezo cha itifaki. Pete kubwa huongeza idadi ya watumaji wanaowezekana, lakini hufanya kila muamala kuwa mkubwa zaidi. Monero hutumia pete isiyobadilika yenye washiriki 16: tokeo halisi na chambo 15.
 
-## 1. Kutofuatilika - Sahihi za Mviringo
+## Kuficha kiasi: Ring CT
 
-Kutofuatilika hufikiwa hasa kwa kutumia **Sahihi za Mviringo [Ring Signatures]**.
+Itifaki ya awali ilimficha mtumaji lakini iliacha kiasi kikiwa wazi, kwa hiyo chambo zilipaswa kuwa na kiasi sawa. Miamala ya Faragha ya Kiasi ya Pete (Ring Confidential Transactions, Ring CT) iliondoa pengo hilo:
 
-Unapotuma muamala, ufunguo wako halisi wa umma huchanganywa na funguo kadhaa za chambo (hiyo “mviringo”) - zote zikiwa na kiasi sawa cha sarafu. Hili hufanya iwe vigumu sana kubaini ni nani hasa aliyetuma sarafu hizo.
+- Kiasi hubadilishwa kuwa **commitment za Pedersen**. Commitment huficha thamani lakini inaweza kujumlishwa na kulinganishwa, hivyo mtandao unaweza kuhakiki kwamba pembejeo ni sawa na matokeo.
+- **Uthibitisho wa masafa** huonyesha kwamba kila kiasi kilichofichwa ndani ya commitment kiko katika masafa halali, ili mtu yeyote asiweze kuunda thamani kwa kuweka commitment ya nambari hasi. Monero hutumia uthibitisho wa masafa wa Bulletproofs+ kwa hili.
+- **Anwani fiche** humpa mpokeaji anwani mpya ya matumizi ya mara moja kwa kila malipo, ili matokeo yasiweze kuhusishwa na anwani ya umma.
 
-**Ukubwa wa mviringo** huathiri kwa kiasi kikubwa seti ya kutokujulikana. Miviringo mikubwa hutoa faragha bora zaidi.
+## Uthibitisho wa kazi usioegemea upande wowote
 
-![Ring Signatures explanation](/content-images/FrXteGHXgAANE0F-f11593a0d9.webp)
+Algoriti ya awali ya uchimbaji ya CryptoNote, CryptoNight, inahitaji kumbukumbu nyingi: hujaza eneo kubwa la muda la kazi kwa data ya uwongo inayozalishwa kwa nasibu, hufanya shughuli nyingi za kusoma na kuandika humo, kisha huhash matokeo. Lengo lilikuwa kupunguza faida ya vifaa maalumu vya ASIC. Kwa vitendo, ASIC za CryptoNight ziliibuka, na tangu wakati huo Monero imehamia kwenye algoriti tofauti, RandomX (2019).
 
-**Ulinganisho na Zcash**:  
-Seti ya kutokujulikana ya Zcash ni jumla ya miamala yote *iliyowahi* kufanywa katika bwawa la faragha husika (kubwa zaidi kuliko ukubwa wa kawaida wa mviringo wa CryptoNote).
+## Utoaji unaobadilika
 
----
+Bitcoin hupunguza zawadi ya block kwa nusu katika vipindi maalumu. Badala yake, CryptoNote hupunguza zawadi polepole, na hivyo kutoa mkondo endelevu wa utoaji badala ya hatua. Baadaye, Monero iliongeza **utoaji wa mkia**, zawadi ndogo isiyobadilika kwa kila block inayoendelea bila kikomo ili wachimbaji walipwe daima. Zcash hufuata ratiba tofauti: kiwango cha juu kisichobadilika cha ZEC milioni 21 chenye kupunguzwa kwa nusu.
 
-## Ring CT (Miamala ya Siri)
+## Monero inaelekea wapi: FCMP++
 
-Muundo wa **Ring CT** uliimarisha sana faragha katika sarafu zinazotegemea CryptoNote.
+Sahihi za pete zina kikomo kinachojulikana: seti ya wanaoweza kufichwa ni pete pekee, na hutegemea jinsi chambo zinavyochaguliwa. Ramani ya maendeleo ya Monero inaorodhesha **FCMP++** (Full-Chain Membership Proofs, uthibitisho wa uanachama katika mnyororo mzima) kama kazi inayoendelea. Itachukua nafasi ya sahihi za pete kwa uthibitisho wa maarifa sifuri unaoonyesha kwamba tokeo lililotumika ni mojawapo ya matokeo yote kwenye mnyororo, jambo linalokaribisha zaidi usanifu wa Monero kwenye mfumo wa mabwawa ya faragha ambao Zcash tayari hutumia. Fuata ramani ya maendeleo ya [Monero](https://www.getmonero.org/resources/roadmap/) ili kuona hali yake; mitandao ya majaribio ipo, lakini si sehemu ya itifaki iliyoelezwa hapo juu hadi iwashwe kwenye mainnet.
 
-Badala ya kuficha mtumaji pekee, Ring CT pia **huficha kiasi cha muamala** kati ya mtumaji na mpokeaji.
+## Ulinganisho na Zcash
 
-![Ring CT diagram](/content-images/FrXuivgWYAAze7B-260071c1b3.webp)
+| | CryptoNote (Monero) | Mabwawa ya faragha ya Zcash |
+|---|---|---|
+| Faragha ya mtumaji | Sahihi ya pete juu ya seti ya chambo | Uthibitisho wa maarifa sifuri; hakuna chambo |
+| Ukubwa wa seti inayofichwa | Pete ya ukubwa usiobadilika (16) inayochaguliwa kwa kila muamala | Kila dokezo katika bwawa la faragha |
+| Kiasi | Hufichwa kwa commitment za Pedersen na uthibitisho wa masafa | Hufichwa ndani ya dokezo la faragha |
+| Msingi wa kriptografia | Sahihi za pete, commitment | zk-SNARKs (Orchard hutumia Halo 2, bila usanidi unaoaminika) |
+| Faragha ni | Chaguomsingi kwa kila muamala | Hiari: miamala ya uwazi na ya faragha ipo |
 
-Hutumia:
-- Kriptografia ya Mikunjo ya Duaradufu
-- Commitment za Pedersen
-- Usimbaji fiche wa Homomorphic
+Tofauti kuu ni seti inayofichwa. Katika usanifu unaotegemea pete, faragha hutegemea jinsi chambo zinavyochaguliwa na ukubwa wa pete. Katika usanifu wa maarifa sifuri, matumizi ya fedha ya faragha hayawezi kutofautishwa na matumizi ya madokezo yote katika bwawa. Mabadilishano ya faida na hasara upande mwingine ni kwamba zk-SNARKs ni mkusanyiko mpya zaidi na changamani zaidi wa kriptografia, na kwamba watumiaji wa Zcash lazima wachague kutumia anwani za faragha.
 
-**Mathibitisho [Proofs]** hutumiwa kuonyesha kwamba kiasi ni kikubwa kuliko 0 na kiko ndani ya viwango halali **bila kufichua thamani halisi**.
+## Masomo zaidi
 
-**Anwani Fiche [Stealth Addresses]** pia huongeza anwani za matumizi ya mara moja kwa mpokeaji.
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): mfululizo mzima
+- [Mabwawa ya faragha](/using-zcash/shielded-pools): jinsi mabwawa ya Zcash yanavyofanya kazi
+- [Monero vipimo vya kiufundi](https://docs.getmonero.org/technical-specs/): upande wa Monero wa ulinganisho huu
 
-![Stealth Addresses + Proofs](/content-images/FrXut5aWAAMhuRb-f3ce8ea3fd.webp)
-
----
-
-## 2. Uthibitisho wa Kazi wa Kiusawa (ePoW)
-
-CryptoNote inalenga kuunda mfumo wa uchimbaji wenye usawa zaidi kwa kuwa sugu dhidi ya ASIC.
-
-Inatumia algoriti ya **CryptoNight** (kazi inayohitaji kumbukumbu nyingi). Tofauti na SHA256 ya Bitcoin, CryptoNight imeundwa kupunguza pengo kati ya wachimbaji wa CPU, GPU, na ASIC.
-
-**Hatua za CryptoNight:**
-1. Anzisha eneo kubwa la kumbukumbu (scratchpad) kwa data ya nasibu-bandia
-2. Fanya operesheni nyingi za kusoma/kuandika kwenye scratchpad
-3. Fanya hash ya scratchpad nzima ili kutoa thamani ya mwisho
-
-![CryptoNight mining](/content-images/FrXvNs3XsAA37LG-5779657f5c.webp)
-
-(Kumbuka: Monero tangu wakati huo imeacha kutumia CryptoNight na kuhamia algoriti nyingine.)
-
----
-
-## 3. Utoaji Unaobadilika
-
-Badala ya matukio ya ghafla ya kupunguzwa kwa nusu [halving] (kama Bitcoin), CryptoNote hutumia **zawadi ya block inayopungua polepole**.
-
-Hii huunda mkunjo wa utoaji ulio laini zaidi kadiri muda unavyopita.
-
-![Dynamic emission curve](/content-images/FrXv8wpXoAEjUxW-e2bbaebced.webp)
-
-**Muunganiko wa Zcash**:  
-Wasanidi programu wa Zcash wamejadili kutekeleza mkunjo wa utoaji ulio laini zaidi siku zijazo, huenda kupitia “Mfuko wa Urithi wa Zcash”.
-
----
-
-## Hitimisho
-
-CryptoNote imethibitisha kuwa mbinu imara na iliyojaribiwa sana kwa faragha ya on-chain. Ubunifu wake mwingi umeathiri mfumo mpana wa sarafu za faragha.
-
-Baadhi ya watafiti wanaamini kwamba vipengele vya CryptoNote vinaweza hatimaye kuunganishwa na mabwawa ya faragha ya maarifa sifuri [zero-knowledge] yasiyohitaji uaminifu.
-
----
-
-**Mfululizo Asili wa ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1636473585781948416
-
----
-
-*Ukurasa huu ulikusanywa kutoka kwenye mfululizo asili wa Zero to Zero Knowledge kwa ajili ya wiki ya ZecHub.*
+*Imetokana na mazungumzo ya Zero to Zero Knowledge yaliyoanzishwa na ZecHub kwenye X: https://x.com/ZecHub/status/1636473585781948416*

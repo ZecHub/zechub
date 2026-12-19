@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Weebụsaịtị: https://github.com/firoorg/FiroDEX-Desktop
 - Nkọwa: Ngwa desktọpụ atomic-swap. A naghịzi elekọta ya: Firo echekwala ebe nchekwa FiroDEX-Desktop, ntọhapụ ikpeazụ ya bụ 0.8.2-beta (Febụwarị 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Weebụsaịtị: https://ff.io
 - Nkọwa: Cryptocurrency exchange ozugbo, nke zuru oke na-akpaghị aka, nwere Lightning Network.
@@ -141,3 +141,12 @@ ___
 
 - Weebụsaịtị: https://leodex.io/
 - Nkọwa: Mgbawe cross-chain na-enweghị akaụntụ na-enweghị KYC. Zipu BTC, ETH na ndị ọzọ site na e-akpa ego ọ bụla, exchange ma ọ bụ nchekwa oyi gaa na Adreesị akpa ego [address] nkwụnye ego otu oge ma nata ZEC — njikọ e-akpa ego adịghị mkpa.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Weebụsaịtị: https://ghostswap.io/zcash-exchange/
+- Nkọwa: Mee Mgbawe ZEC na ihe karịrị 1,600+ mkpụrụ ego, gụnyere BTC, ETH, USDT na XMR. Ịmalite Mgbawe achọghị akaụntụ, email ma ọ bụ ibunye ID, mkpụrụ ego ahụ ga-aga ozugbo na e-akpa ego nke gị. Enwere mirror onion Tor.

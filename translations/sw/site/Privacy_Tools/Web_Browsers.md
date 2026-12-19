@@ -3,29 +3,39 @@
 </a>
 
 
-# Vivinjari vya wavuti (Web Browsers)
 
-1. **Brave:** Kimoja cha vivinjari maarufu na salama zaidi sokoni leo. Huzuia matangazo na vifuatiliaji vinavyoingilia faragha. Huzuia uhifadhi wa data wa wahusika wengine. 
+# Vivinjari vya Wavuti
 
-2. **Mullvad:** Kivinjari cha wavuti kinacholenga faragha, kilichoundwa kwa ushirikiano kati ya Mullvad VPN na Mradi wa Tor. Kimetengenezwa ili kupunguza ufuatiliaji na utambuzi wa alama za kidijitali.
+Kivinjari chako huona kila kitu unachofanya mtandaoni, na pia ndicho mahali rahisi zaidi kwa tovuti kukufuatilia. Ukurasa huu unalinganisha vivinjari vitatu vinavyozingatia faragha [privacy], unaorodhesha mambo ya kuzingatia unapochagua kivinjari, na unaeleza nafasi ya Zcash.
 
-3. **Tor:** Kivinjari hiki huzuia programu-jalizi kama Flash, RealPlayer, QuickTime, na nyinginezo: zinaweza kudanganywa ili kufichua anwani yako ya IP. Hatupendekezi kusakinisha programu-jalizi au viendelezi vya ziada kwenye Kivinjari cha Tor.
+## Ulinganisho wa chaguo tatu
 
+| Kivinjari | Kinafaa zaidi kwa | Kazi yake |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Matumizi ya kila siku | Huzuia matangazo na vifuatiliaji vinavyovamia faragha na uhifadhi wa data wa wahusika wengine. Kina pochi ya sarafu za kidijitali [crypto wallet] iliyojengewa ndani, yenye usaidizi wa Zcash. |
+| [Mullvad Browser](https://mullvad.net/en/browser) | Kupunguza ufuatiliaji na utambuzi kwa alama za kivinjari [fingerprinting] | Kimeundwa na Mullvad VPN pamoja na Tor Project. Kinatumia muundo wa kuzuia utambuzi kwa alama za kivinjari wa Tor Browser, lakini hakitumii mtandao wa Tor, kwa hiyo kimekusudiwa kutumiwa pamoja na VPN. |
+| [Tor Browser](https://www.torproject.org/download/) | Kutotambulika | Hutuma data yako kupitia mtandao wa Tor, ambao huficha anwani yako ya IP dhidi ya tovuti unazotembelea. |
 
-## Je, Ni Masuala Gani ya Usalama Yanayopaswa Kuzingatiwa Wakati wa Kuchagua Kivinjari cha Wavuti?
+Unapotumia Tor Browser, usisakinishe programu-jalizi au viendelezi vya ziada. Vinaweza kubadilisha jinsi kivinjari chako kinavyoonekana kwa tovuti, jambo linalorahisisha kukutambua, na vingine vinaweza kufichua anwani yako halisi ya IP. Kwa maelezo zaidi kuhusu Tor, tazama [Tor na I2P](/privacy-tools/tor-and-i2p). Kwenye simu, kivinjari huja pamoja na mfumo endeshi; tazama [GrapheneOS](/privacy-tools/grapheneos).
 
-Wakati wa kuchagua kivinjari cha wavuti, kuna mambo machache ya kukumbuka: Udhaifu wa kiusalama na mbinu za uvamizi kwa kawaida hugunduliwa mara kwa mara. Baadhi ya vivinjari vinaweza kufuatiliwa kwa namna fulani, lakini kuna vivinjari vinavyowaruhusu watumiaji kuvinjari bila kujulikana — kivinjari cha [Tor](https://download.torproject.org/), kwa mfano. 
+## Mambo ya kuzingatia katika kivinjari
 
-**Utambuzi wa alama za kidijitali (Fingerprinting)**: Ikiwa unataka kuweka mambo ya faragha, kama programu zilizosakinishwa kwenye kifaa chako, usanidi wa vifaa, na mengineyo, zingatia kutafuta kivinjari cha wavuti kinachounga mkono kipengele cha upinzani dhidi ya utambuzi wa alama za kidijitali. 
+- **Ustahimilivu dhidi ya utambuzi kwa alama za kivinjari.** Tovuti zinaweza kukutambua kutokana na programu, maunzi na mipangilio yako. Pendelea kivinjari kinachofanya watumiaji waonekane wanafanana au kinachowekea mipaka kile ambacho tovuti zinaweza kusoma.
+- **HTTPS kila mahali.** HTTPS husimba muunganisho kwa njia fiche, ili watu kwenye mtandao wasiweze kusoma maudhui au kuona kurasa au kuki unazotumia. Chagua kivinjari kinachoweza kulazimisha matumizi ya HTTPS na kukuonya tovuti isipoiunga mkono.
+- **Kuzuia vifuatiliaji na kuki.** Kurasa nyingi zina vifuatiliaji fiche vya wahusika wengine vinavyosoma na kuandika kuki ili kukufuatilia kwenye tovuti mbalimbali. Chagua kivinjari kinachovizuia.
+- **Ulinzi dhidi ya ufuatiliaji kati ya tovuti.** Unapobofya kiungo, vipengele vya kivinjari vinaweza kuiambia tovuti ya pili ulikotoka. Chagua kivinjari kinachozuia tovuti kushiriki data ya ufuatiliaji kwa njia hii.
+- **Tahadhari kuhusu viendelezi.** Viendelezi vinaweza kusababisha mianya ya usalama. Visakinishe kutoka kwenye chanzo unachokiamini tu, na punguza idadi yake.
+- **Masasisho.** Udhaifu wa vivinjari hugunduliwa mara kwa mara, kwa hiyo hakikisha kivinjari chako kimesasishwa.
 
-**Jaribio la HTTPS (HTTPS Test)**: Jambo lingine la kiusalama la kuzingatia wakati wa kuchagua kivinjari cha wavuti ni itifaki ya Jaribio la HTTPS, ambayo husaidia kusimba fiche muunganisho wa tovuti na kuficha vidakuzi, URL na aina nyingine za metadata nyeti. Kwa HTTPS, muunganisho unasimbwa fiche na hakuna wahusika wengine kwenye mtandao wanaoweza kusoma maudhui yanayohamishwa kati ya seva na kivinjari chako. 
+## Brave na Zcash
 
-**Ulinzi dhidi ya Vidakuzi vya Ufuatiliaji (Tracking Cookie Protection)**: Zaidi ya hayo, sehemu kubwa ya kurasa za wavuti kwenye mtandao wa dunia nzima zina vifuatiliaji vilivyofichwa vya wahusika wengine; vifuatiliaji hivi husoma na kuandika vidakuzi katika kivinjari chako. Vidakuzi hivi vinaweza kuwa tishio baya kwa sababu vinaweza kutumiwa kufuatilia uvinjari wako katika tovuti mbalimbali; ili kuzuia ufuatiliaji huu, chagua kivinjari cha wavuti kinachozuia vidakuzi vya kuvinjari visivyojulikana.
+Brave Wallet ni pochi iliyojengewa ndani ya kivinjari cha Brave, na inasaidia Zcash za faragha. Kulingana na Brave[tangazo](https://brave.com/blog/shielded-zcash/), miamala [transactions] ya faragha ilianza kupatikana kwenye kompyuta za mezani Aprili 2025 katika toleo la 1.77, na ilitangazwa kuwa Android na iOS zitapatikana baadaye. Brave Wallet pia inasaidia ubadilishaji wa cross-chain unaojumuisha Zcash kupitia NEAR Intents.
 
-**Jaribio la Uvinjari (Navigation Test)**: Unapovinjari kutoka ukurasa mmoja wa wavuti hadi mwingine, utakutana na viungo vingi (baadhi ni viungo vya ndani huku vingine vikielekeza kwenye tovuti nyingine). Unapobofya viungo hivi, API fulani za kivinjari huruhusu tovuti ya kwanza kuwasiliana na tovuti ya pili. Ili kutatua hili, chagua kivinjari cha wavuti kinachozuia tovuti kushiriki data ya ufuatiliaji unapobofya kiungo. Unapochagua kivinjari unachohisi kinaweza kukidhi mahitaji yako, hakikisha kinatoa vipengele thabiti vya faragha na vipengele muhimu kama vizuizi vya matangazo vilivyojengewa ndani na kadhalika. Zaidi ya hayo, vingi vya vivinjari hivi vya wavuti vinaunga mkono viendelezi pamoja na programu-jalizi, na wakati mwingine viendelezi hivi vinaweza kuleta hatari za kiusalama; hakikisha daima unasakinisha viendelezi hivi kutoka kwenye mazingira salama au vyanzo vinavyoaminika.
- 
-## Ujumuishaji wa Pochi cha Zcash katika Kivinjari cha Brave
+Watumiaji waliripoti baadhi ya vikwazo kwenye Zcash Community Forum mnamo Agosti 2025, na huenda hali imebadilika tangu wakati huo: kurejesha pochi kwa kutumia maneno ya kurejesha pochi [seed phrase] kulirejesha fedha za uwazi pekee, akaunti moja tu ya faragha iliruhusiwa, na haikuwezekana kutuma fedha kutoka anwani ya faragha hadi anwani ya uwazi ([chapisho la jukwaa](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). Soma mwongozo wa [Brave Wallet](/guides/brave-wallet-guide) na uhakiki hali ya sasa kabla ya kuhifadhi fedha humo.
 
-Kivinjari cha Brave kinafungua njia kwa mfumo ikolojia wa Web3. Vipi? Zaidi ya domaini zisizozuilika milioni 2 sasa zinaweza kutumiwa kuonyesha tovuti zilizogatuliwa. Kwa vipengele thabiti vya usalama vya Vivinjari vya Brave, watu wanaweza kuchunguza mtandao bila kufuatiliwa. Brave na Zcash zinaunganisha nguvu kuleta vifaa vipya vya faragha kwenye mfumo ikolojia wa Web3. Kwa manufaa makubwa zaidi, Brave ingeunganishwa haraka na itifaki ya Zcash kupitia pochi ya kripto iliyojengewa ndani ya Brave ili kuleta mapinduzi katika miamala ya kripto — Ujumuishaji huu ungewawezesha watumiaji kuhifadhi, kutuma, na kupokea ZEC kwa urahisi sana, pamoja na sarafu nyingine za kripto. Ushirikiano kati ya kivinjari cha wavuti cha Brave na Zcash kwa kweli ungebadilisha mambo, kwani watumiaji wangekuwa na udhibiti mkubwa zaidi wa shughuli zao za Web3. 
+## Kurasa zinazohusiana
 
-Jambo lingine la kuvutia kuhusu ujumuishaji wa kivinjari cha Brave na Zcash ni kipengele cha ujumbe wa faragha na uliogatuliwa; Brave, ECC, na timu ya Foundation ya Filecoin zinafungua njia kwa kipengele kinachozingatia faragha katika kivinjari cha Brave — Ushirikiano huu unalenga kutoa ujumbe wa faragha na usambazaji wa maudhui ya media kupitia itifaki ya Zcash. Hapa, Interplanetary File System (IPFS) itatekeleza jukumu muhimu katika kutoa uwezo wa uhifadhi salama wa maudhui yaliyosimbwa fiche.
+- [Tor na I2P](/privacy-tools/tor-and-i2p)
+- [VPN na dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Mifumo Salama ya Ujumbe](/privacy-tools/secure-messengers)

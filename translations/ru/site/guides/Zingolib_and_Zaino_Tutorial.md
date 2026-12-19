@@ -12,7 +12,7 @@
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/b5dIuGstMvI"
-    title="An introduction to Zingolib + Zaino"
+    title="Введение в Zingolib и Zaino"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -46,7 +46,7 @@ cd zebra
 cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
 ```
 
-Используйте Zebra версии 7.0.0 или новее: NU7 активировано в Mainnet на блоке 3 543 405, а более ранние версии `zebrad` не могут следовать за цепочкой после этой высоты ([примечания к выпуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
+Используйте Zebra версии 7.0.0 или новее: NU7 активировано в основной сети на блоке 3 543 405, а более ранние версии `zebrad` не могут следовать за цепочкой после этой высоты ([примечания к выпуску](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
 
 *необязательно* (создайте сессию screen для zebrad)
 

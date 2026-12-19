@@ -90,6 +90,8 @@
 
 [Arti](https://docs.rs/arti/latest/arti/) هو تطبيق Tor بلغة Rust، ويستخدمه zcash_client_backend لتوجيه حركة مرور المحفظة. ويُذكر [Tailscale](https://github.com/tailscale/tailscale) للاتصال بعقدة تشغّلها بنفسك. أما [warp2](https://github.com/hhanh00/warp2) فهو تطبيق للمزامنة السريعة من تطوير Hanh، رغم أنه لم يُحدَّث منذ 2023.
 
+إذا كنت تبني باستخدام وكيل برمجة بالذكاء الاصطناعي، فإن [Zcash مهارات الوكيل](/guides/zcash-agent-skills) تغطي Zcash Labs' zcash-skills: ملاحظات حول المكدس الحالي (Zakura، Ironwood، العملاء الخفيفون، zcash.js) التي يقرأها الوكيل قبل أن يكتب التعليمات البرمجية. تحقّق من تواريخها المُتحقَّق منها مقابل صفحات ترقية الشبكة.
+
 ## المجتمع والفعاليات
 
 تُعد [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) المكان الذي يُناقش فيه تطوير البروتوكول والمحافظ، بينما يضم [منتدى مجتمع Zcash](https://forum.zcashcommunity.com/) المقترحات الأطول ونقاشات الدعم.

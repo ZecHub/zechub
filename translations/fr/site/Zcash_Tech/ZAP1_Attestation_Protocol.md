@@ -1,32 +1,15 @@
-# Protocole d'attestation ZAP1
+# ZAP1 Protocole d’attestation
 
-ZAP1 est un protocole d'attestation open source pour Zcash. Il inscrit des événements structurés du cycle de vie dans un arbre Merkle BLAKE2b et ancre la racine de l'arbre on-chain au moyen de mémos protégés Orchard. Les preuves sont vérifiables publiquement. Les données des événements restent privées.
+ZAP1 permet à une application de prouver qu’un événement a eu lieu, comme un déploiement, un paiement ou un transfert, sans en publier les détails. Les événements sont hachés dans un arbre de Merkle, et seule la racine de l’arbre est inscrite sur Zcash, dans un mémo protégé. Toute personne disposant d’une preuve peut la vérifier par rapport à la chaîne. Les données des événements restent privées.
+
+> **Statut :** ZAP1 est un projet tiers open source, et non une norme Zcash acceptée. Son brouillon ZIP, [PR #1243](https://github.com/zcash/zips/pull/1243), était toujours en cours d’examen en novembre 2026.
 
 ## Fonctionnement
 
-Les opérateurs enregistrent des types d'événements (déploiements, paiements, transferts, etc.) et les soumettent à une instance ZAP1. Chaque événement produit un hachage de feuille à l'aide de BLAKE2b-256 avec séparation de domaine. Les feuilles s'accumulent dans un arbre Merkle. Lorsqu'un seuil est atteint, la racine de l'arbre est encodée sous forme de mémo ZAP1:09 et ancrée dans Zcash au sein d'une transaction protégée.
-
-Toute personne disposant d'un hachage de feuille peut vérifier le chemin complet de la feuille à la racine, puis jusqu'à l'ancrage on-chain, sans avoir à faire confiance à l'opérateur.
-
-## Propriétés principales
-
-- **Indépendant de l'application** : tout opérateur Zcash peut définir ses propres types d'événements et chaînes de personnalisation
-- **Respectueux de la confidentialité** : le contenu des événements est haché avant l'ancrage. Seuls les hachages sont inscrits on-chain.
-- **Vérifiable de manière indépendante** : la vérification ne nécessite que le lot de preuves et un accès à la chaîne. Aucune confiance envers l'opérateur n'est requise.
-- **Compatible avec ZIP 302** : ZAP1 converge vers un partType ZIP 302 pour le contenu d'attestation
-
-## Ce qui existe
-
-- Implémentation de référence (Rust, sous licence MIT)
-- SDK de vérification sur crates.io (Rust + 83 Ko de WASM)
-- SDK JavaScript sur npm
-- Décodeur de mémos universel (identifie les mémos ZAP1, ZIP 302 TVLV, texte, binaires et vides)
-- Kit de conformité comprenant 29 vérifications d'API et 14 vérifications de protocole
-- Conception de signature à seuil 2 sur 3 FROST pour la diffusion d'ancrages multipartite
-- Projet de PR #1243 ZIP en cours d'examen
-- 4 ancrages sur le mainnet avec 14 feuilles en mars 2026
-
-## Architecture
+1. **Enregistrer les types d’événements.** Un opérateur définit les événements qui l’intéressent (déploiements, paiements, transferts) et les envoie à sa propre instance ZAP1.
+2. **Hacher chaque événement.** Chaque événement devient une feuille, hachée avec BLAKE2b-256 à séparation de domaine, et les feuilles sont ajoutées à un arbre de Merkle.
+3. **Ancrer la racine.** Lorsqu’un seuil est atteint, la racine est encodée dans un mémo `ZAP1:09` et envoyée dans une transaction Orchard protégée.
+4. **Vérifier.** Toute personne disposant du hachage d’une feuille peut suivre le chemin de la feuille à la racine, puis à l’ancrage on-chain, sans faire confiance à l’opérateur.
 
 ```
 Your app  -->  ZAP1 API  -->  Merkle tree  -->  Zcash anchor
@@ -35,14 +18,33 @@ Your app  -->  ZAP1 API  -->  Merkle tree  -->  Zcash anchor
           (DEPLOYMENT, etc)                    (ZAP1:09:{root})
 ```
 
-Chaque opérateur exécute sa propre instance ZAP1 avec ses propres clés, son propre arbre Merkle et ses propres ancrages. Aucun état n'est partagé entre les opérateurs.
+Chaque opérateur exécute sa propre instance, avec ses propres clés, son arbre et ses ancrages. Rien n’est partagé entre les opérateurs.
 
-## Pour en savoir plus
+## Propriétés clés
 
-- Code source : [github.com/Frontier-Compute/zap1](https://github.com/Frontier-Compute/zap1)
-- SDK de vérification : [crates.io/crates/zap1-verify](https://crates.io/crates/zap1-verify)
-- Décodeur de mémos : [crates.io/crates/zcash-memo-decode](https://crates.io/crates/zcash-memo-decode)
-- Spécification du protocole : [ONCHAIN_PROTOCOL.md](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
-- Projet ZIP : [PR #1243](https://github.com/zcash/zips/pull/1243)
-- API en ligne : [pay.frontiercompute.io/protocol/info](https://pay.frontiercompute.io/protocol/info)
-- Guide de l'opérateur : [OPERATOR_GUIDE.md](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
+- **Indépendant de l’application :** tout opérateur Zcash peut définir ses propres types d’événements et chaînes de personnalisation.
+- **Respectueux de la confidentialité :** les charges utiles des événements sont d’abord hachées, de sorte que seuls les hachages atteignent la chaîne.
+- **Vérifiable de manière indépendante :** la vérification d’une preuve nécessite le dossier de preuve et l’accès à la chaîne, et rien d’autre de la part de l’opérateur.
+- **En route vers ZIP 302 :** le mémo `ZAP1:09` actuel est un format transitoire. L’objectif déclaré est d’enregistrer l’attestation comme type de charge utile [ZIP 302](https://zips.z.cash/zip-0302) une fois que cette ZIP sera définitive.
+
+## Éléments existants
+
+| Élément | Détails |
+|---|---|
+| Implémentation de référence | Rust, sous licence MIT |
+| SDK de vérification | crate Rust sur crates.io, avec une version WASM |
+| SDK JavaScript | Publié sur npm |
+| Décodeur de mémo | Identifie les mémos ZAP1, ZIP 302 TVLV, textuels, binaires et vides |
+| Kit de conformité | 29 tests API et 14 tests du protocole |
+| Ancrage multipartite | Conception de signature à seuil de 2 sur 3 FROST pour la diffusion des ancrages |
+
+En mars 2026, le projet répertoriait 4 ancrages sur le réseau principal couvrant 14 feuilles. Ces chiffres correspondent à cette date. Consultez le dépôt du projet pour connaître les chiffres actuels.
+
+## Ressources
+
+- [Code source](https://github.com/Frontier-Compute/zap1)
+- [Spécification du protocole](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
+- [Guide de l’opérateur](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
+- [SDK de vérification (`zap1-verify`)](https://crates.io/crates/zap1-verify)
+- [Décodeur de mémo (`zcash-memo-decode`)](https://crates.io/crates/zcash-memo-decode)
+- [ZIP brouillon, PR #1243](https://github.com/zcash/zips/pull/1243)

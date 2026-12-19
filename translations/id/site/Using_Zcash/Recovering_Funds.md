@@ -1,212 +1,204 @@
-<a href="https://github.com/Zechub/zechub/edit/main/site/Using_Zcash/Recovering_Funds.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# Zcash Pemulihan Dana Wallet
 
-# Pemulihan Dana Dompet Zcash
-
-**Mengapa kamu harus menyimpan materi pemulihanmu?**
-
-Frasa pemulihan, spending key, viewing key, dan file dompet tidak dapat saling menggantikan. Sebuah frasa pemulihan dapat menurunkan kunci dompet untuk banyak dompet, tetapi ia tidak menggantikan setiap kunci lama atau file dompet. Sebuah viewing key dapat mengungkap aktivitas terlindungi tetapi tidak dapat mengotorisasi pengeluaran.
-
-Pemulihan bergantung pada kepemilikan otoritas spending yang benar dan jalur yang saat ini didukung untuk pool yang menyimpan dana tersebut. Jaga kerahasiaan materi pemulihan dan jangan pernah membagikan seed phrase, spending key, atau file dompet kepada siapa pun yang tidak kamu percayai.
-
-# Keamanan dan Tanggung Jawab
-
-Sangat penting bagi pengguna untuk memahami risiko yang terlibat dalam menangani private key dan menjaga agar key ini tetap terlindungi dari akses yang tidak sah. Keamanan dana bergantung pada tanggung jawab pengguna untuk menjaga private key mereka.
-
-## Dana terlindungi lama: Sprout, Sapling dan Orchard
-
-ZEC terlindungi yang lebih lama mungkin perlu dimigrasikan sebagai bagian dari pemulihan. Rutenya bergantung pada pool terlindungi mana yang saat ini menyimpan dana tersebut.
-
-> **NU7 diaktifkan di Mainnet pada 6 November 2026 (UTC), pada blok 3.543.405.** Aktivasi ini melarang transaksi versi 4 ([ZIP 2003](https://zips.z.cash/zip-2003)), dan dana Sprout hanya dapat dibelanjakan dalam transaksi versi 4, sehingga jalur migrasi dari pool Sprout lama tidak lagi berfungsi.
+> **NU7 diaktifkan di Mainnet pada 6 November 2026 (UTC), di blok 3,543,405.** Ini melarang transaksi versi 4 ([ZIP 2003](https://zips.z.cash/zip-2003)), dan dana Sprout hanya dapat dibelanjakan dalam transaksi versi 4, sehingga jalur migrasi keluar dari pool Sprout lama tidak lagi berfungsi.
 >
-> **Sprout kini membeku dalam es.** Alat yang ada tidak lagi dapat memindahkan dana Sprout ke Sapling, alamat transparan, atau tujuan lainnya. ZIP 2003 tidak membakar dana Sprout dan tetap memungkinkan adanya metode pemulihan di masa mendatang, tetapi saat ini belum ada yang direncanakan. Jika kamu memegang kunci Sprout, simpan dengan aman.
+> **Sprout kini membeku.** Alat yang ada tidak lagi dapat memindahkan dana Sprout ke Sapling, alamat transparan, atau tujuan lainnya. ZIP 2003 tidak membakar dana Sprout dan masih membuka kemungkinan adanya metode pemulihan di masa depan, tetapi saat ini belum ada yang direncanakan. Jika kamu menyimpan keys Sprout, jagalah agar tetap aman.
 
-## Jawaban dalam satu halaman
+Jalur pemulihan yang dapat digunakan bergantung pada apa yang masih kamu miliki dan di mana dana tersimpan. Seed, spending key, viewing key, dan file wallet tidak dapat saling menggantikan. Frasa pemulihan dapat menghasilkan keys wallet untuk banyak wallet, tetapi tidak menggantikan setiap key lama atau file wallet. Viewing key dapat menampilkan aktivitas terlindungi, tetapi tidak dapat mengotorisasi pembelanjaan.
 
-| Dana kamu berada di | Rute migrasi | Apa yang harus dilakukan |
+## Keamanan dan tanggung jawab
+
+Pengguna harus memahami risiko yang terkait dengan penggunaan private key dan menjaga keys ini agar terlindung dari akses tanpa izin. Keamanan dana bergantung pada tanggung jawab pengguna dalam menjaga private key mereka. Pemulihan bergantung pada kepemilikan otorisasi pembelanjaan yang tepat dan jalur yang saat ini didukung untuk pool tempat dana tersimpan. Jaga materi pemulihan agar tetap privat dan jangan pernah membagikan seed, spending key, atau file wallet kepada siapa pun yang tidak kamu percayai.
+
+## Mulai dari yang kamu miliki
+
+> **Sebelum memulai:** pastikan terlebih dahulu **apa yang ingin kamu pulihkan dan materi pemulihan apa yang masih kamu miliki**. Seed wallet saat ini atau spending key non-Sprout yang didukung mungkin hanya memerlukan pemulihan biasa. Materi lama — seperti seed Zecwallet Lite, `wallet.dat` lama, atau spending key Sapling atau Sprout mandiri — mungkin memerlukan jalur pemulihan khusus.
+>
+> Jika kamu menduga dana berada di **Sprout**, pastikan kamu masih memiliki otorisasi pembelanjaan sebelum menghabiskan waktu untuk pemulihan. Alamat `zc...` atau materi viewing saja tidak cukup untuk memindahkan dana.
+>
+> **YWallet tidak lagi mendukung Zcash setelah Ironwood.** Gunakan **Zkool** untuk pemulihan biasa non-Sprout dari seed dan key yang didukung. Gunakan **Argos** 2.0.0 atau versi lebih baru untuk pemulihan Zecwallet Lite, file wallet lama, dan spending key Sapling mandiri. Dana Sprout tidak dapat dipindahkan sejak NU7 (lihat catatan di atas); Argos masih mengenali catatan Sprout dalam file wallet, tetapi tidak lagi memindai atau membelanjakannya.
+>
+> Gunakan tabel di bawah berdasarkan **apa yang benar-benar kamu miliki**, bukan alat pemulihan yang kamu ingat pernah digunakan.
+
+| Yang kamu miliki | Mulai di sini |
+| --- | --- |
+| Frasa pemulihan atau **spending key non-Sprout** yang didukung dari wallet saat ini atau yang baru-baru ini dipelihara, termasuk materi lama YWallet Zcash | [Zkool](#fund-recovery-with-zkool) |
+| **Viewing key saja** | Zkool dapat mengimpor viewing key yang didukung untuk akses hanya-baca, tetapi viewing key tidak dapat mengotorisasi pembelanjaan untuk pemulihan. Cari seed atau spending key yang terkait. |
+| Seed **Zecwallet Lite** 24 kata | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
+| Zecwallet Lite atau zcashd `wallet.dat`, atau spending key Sapling mandiri | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Gunakan [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 November 2026) atau versi lebih baru: ini adalah rilis NU7, dan tim Argos meminta pengguna versi 1.6.1 dan sebelumnya untuk melakukan upgrade sebelum sweep baru. |
+| Materi Sprout (saldo `zc...` di `wallet.dat`, atau spending key Sprout) | Tidak ada alat yang dapat memindahkannya sejak NU7; lihat catatan di bagian atas halaman ini. Simpan dengan aman. Jalur sidecar lama dalam [panduan lengkap](/research/zec-pool-migration/view) tidak lagi berfungsi di Mainnet. |
+| Tidak memiliki seed atau spending key yang berfungsi, tetapi memiliki perangkat terkunci, lupa kata sandi, atau disk rusak | [Pemulihan profesional](#professional-recovery-when-you-do-not-have-the-seed). Jangan pernah mengirim seed atau spending key yang masih berfungsi kepada orang yang menghubungimu tanpa diminta. |
+
+## Dana terlindungi lama: Sprout, Sapling, dan Orchard
+
+ZEC terlindungi yang lebih lama mungkin perlu dimigrasikan sebagai bagian dari pemulihan. Jalurnya bergantung pada pool terlindungi tempat dana saat ini tersimpan.
+
+### Jalur untuk setiap pool
+
+| Dana kamu berada di | Jalur migrasi | Yang perlu dilakukan |
 | --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** | Jika kamu memiliki `wallet.dat` atau spending key Sprout mandiri, coba jalur pemulihan Argos saat ini terlebih dahulu. Jika Argos tidak sesuai, gunakan rute sidecar lama di panduan lengkap. Sprout harus mendarat di Sapling terlebih dahulu, lalu lanjut ke Ironwood. Sejak NU7 diaktifkan (blok 3,543,405), dana Sprout tidak dapat dipindahkan di Mainnet; lihat catatan di atas. |
-| **Sapling** | **Sapling → Ironwood** | Tidak memerlukan lingkungan pemulihan Sprout. Gunakan dompet saat ini yang dapat memulihkan atau membelanjakan akun Sapling spesifik milikmu serta menyusun transaksi Ironwood. Dukungan Ironwood saja tidak membuktikan adanya dukungan pemulihan legacy-Sapling. |
-| **Orchard** | **Orchard → Ironwood** | Orchard hanya untuk keluar. Gunakan alur migrasi Orchard-ke-Ironwood bawaan dari dompet kompatibel saat ini. Lihat [Dana yang telah dipulihkan dan pool Ironwood](#recovered-funds-and-the-ironwood-pool). |
+| **Sprout** | **Sprout → Sapling → Ironwood** (tidak lagi dapat dilakukan) | Sejak NU7 diaktifkan (blok 3,543,405), dana Sprout tidak dapat dipindahkan di Mainnet; lihat catatan di atas. Jaga spending key `wallet.dat` atau Sprout agar tetap aman. Argos 2.0.0 menghapus pemindaian dan pembelanjaan Sprout, dan jalur sidecar lama bergantung pada transaksi versi 4 yang dilarang oleh NU7. |
+| **Sapling** | **Sapling → Ironwood** | Tidak perlu lingkungan pemulihan Sprout. Gunakan wallet terkini yang dapat memulihkan atau membelanjakan akun Sapling spesifikmu serta menyusun transaksi Ironwood. Dukungan Ironwood saja tidak membuktikan adanya dukungan pemulihan Sapling lama. |
+| **Orchard** | **Orchard → Ironwood** | Orchard hanya mendukung pemindahan keluar. Gunakan alur migrasi Orchard-ke-Ironwood bawaan dari wallet terkini yang kompatibel. Lihat [Dana yang dipulihkan dan pool Ironwood](#recovered-funds-and-the-ironwood-pool). |
 
 ### Alur keputusan lima pertanyaan
 
-1. **Apakah ini Sprout?** Sebuah frasa pemulihan saja merujuk pada jalur pemulihan era Sapling/Orchard yang lebih baru, bukan Sprout. Alamat `zc...`, atau dompet yang dipulihkan dengan saldo Sprout, menunjukkan Sprout.
-2. **Materi pemulihan apa yang kamu miliki?** Cari `wallet.dat`, komputer lama atau datadir, backup `z_exportwallet`, atau spending key Sprout yang telah diekspor. Alamat `zc...` saja tidak cukup.
-3. **Argos atau legacy sidecar?** Jika kamu memiliki `wallet.dat` atau spending key Sprout yang berdiri sendiri dan hanya ingin mengeluarkan dana tersebut, coba [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) terlebih dahulu. Gunakan rute legacy sidecar dalam panduan lapangan lengkap jika Argos tidak dapat menangani materi tersebut atau jika kamu ingin seluruh tumpukan pemulihan berada di bawah kendalimu sendiri.
-4. **Apakah kamu sudah memiliki datadir zcashd yang tersinkronisasi dan tidak dipangkas (unpruned)?** Ini hanya berpengaruh untuk rute legacy sidecar. Salin data node yang ada hanya setelah shutdown yang bersih; jika tidak, panduan lapangan mencakup opsi snapshot/dari awal.
-5. **Ke mana dana tersebut akan berakhir?** **Ironwood.** Sprout melewati Sapling terlebih dahulu karena tidak ada satu transaksi langsung dari Sprout ke Ironwood. Jangan berhenti di Sapling.
+1. **Apakah ini Sprout?** Frasa pemulihan saja mengarah ke jalur pemulihan era Sapling/Orchard yang lebih baru, bukan Sprout. Alamat `zc...`, atau wallet yang dipulihkan dan menunjukkan saldo Sprout, mengarah ke Sprout.
+2. **Materi pemulihan apa yang kamu miliki?** Cari `wallet.dat`, komputer lama atau datadir, cadangan `z_exportwallet`, atau spending key Sprout yang diekspor. Alamat `zc...` saja tidak cukup.
+3. **Argos atau sidecar lama?** Untuk Sprout, keduanya tidak berfungsi sejak NU7: simpan keys-nya dan berhenti di sini. Untuk dana transparan, Sapling atau Orchard di `wallet.dat`, seed atau file Zecwallet Lite, atau spending key Sapling mandiri, gunakan [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 atau versi lebih baru.
+4. **Apakah kamu sudah memiliki datadir zcashd yang tersinkronisasi dan tidak dipangkas?** Ini hanya penting untuk jalur sidecar lama. Salin data node yang ada hanya setelah proses dimatikan dengan benar; jika tidak, panduan lengkap menjelaskan pilihan snapshot atau memulai dari awal.
+5. **Ke mana dana akan dipindahkan?** **Ironwood.** Sprout melewati Sapling terlebih dahulu karena tidak ada transaksi langsung tunggal dari Sprout ke Ironwood. Jangan berhenti di Sapling.
 
-### Panduan Lengkap Migrasi ZEC Pool
+### Panduan Lengkap Migrasi Pool ZEC
 
-Untuk referensi migrasi lengkap, termasuk rute pemulihan terperinci, perintah, biaya, persyaratan perangkat keras, pertimbangan privasi, pemecahan masalah, dan catatan sumber, bacalah panduan lengkapnya.
+Untuk referensi migrasi lengkap, termasuk jalur pemulihan terperinci, perintah, biaya, persyaratan perangkat keras, pertimbangan privasi, pemecahan masalah, dan catatan sumber, baca panduan lengkap.
 
 **Versi 1.1 · Diperbarui 18 September 2026**
 
-[Baca ZEC Panduan Lengkap Migrasi Pool di ZecHub](/research/zec-pool-migration/view) secara lengkap
-
-> **Sebelum kamu memulai:** pertama-tama tentukan **apa yang sedang kamu pulihkan dan materi pemulihan apa yang masih kamu miliki**. Seed dompet saat ini atau spending key non-Sprout yang didukung mungkin hanya memerlukan pemulihan normal. Materi lama — seperti seed Zecwallet Lite, `wallet.dat` legacy, atau spending key Sapling atau Sprout mandiri — mungkin memerlukan jalur pemulihan khusus.
->
-> Jika kamu merasa dana tersebut ada di **Sprout**, pastikan kamu masih memiliki otoritas pengeluaran sebelum meluangkan waktu untuk pemulihan. Alamat `zc...` atau materi viewing saja tidak cukup untuk memindahkan dana tersebut.
->
-> **YWallet tidak lagi mendukung Zcash setelah Ironwood.** Gunakan **Zkool** untuk pemulihan non-Sprout biasa dari seed dan key yang didukung. Gunakan **Argos** untuk pemulihan Zecwallet Lite, file dompet legacy, dan spending key Sapling/Sprout mandiri. Untuk Sprout, Argos adalah rute pertama yang harus dicoba; panduan lapangan lengkap mencakup fallback sidecar legacy.
->
-> Gunakan tabel di bawah ini berdasarkan **apa yang sebenarnya kamu miliki**, bukan alat pemulihan yang kamu ingat pernah kamu gunakan.
-
-| Kamu memiliki | Mulai di sini |
-| --- | --- |
-| Sebuah frasa pemulihan atau **non-Sprout spending key** yang didukung dari dompet yang saat ini atau baru saja dikelola, termasuk material YWallet Zcash lama | [Zkool](#fund-recovery-with-zkool) |
-| **Hanya viewing key** | Zkool dapat mengimpor viewing key yang didukung untuk akses baca-saja, tetapi viewing key tidak dapat memberikan otorisasi untuk pemulihan pengeluaran. Temukan seed atau spending key yang sesuai. |
-| Seed **Zecwallet Lite** berisi 24 kata | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| Zecwallet Lite atau zcashd `wallet.dat`, atau sebuah Sapling / Sprout spending key mandiri | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Per 18 September 2026, v1.3.0 adalah versi terbaru dan yang disarankan; gunakan v1.2.0 atau yang lebih baru untuk pemulihan `wallet.dat` dan Sprout. |
-| Material Sprout yang tidak dapat ditangani oleh Argos, atau pemulihan di mana kamu ingin komponen legacy berada di bawah kendalimu sendiri | Gunakan rute sidecar legacy dalam [panduan lengkap full field guide](/research/zec-pool-migration/view). |
-| Tidak ada seed atau spending key yang berfungsi, tetapi memiliki perangkat yang terkunci, kata sandi yang terlupakan, atau disk yang rusak | [Pemulihan profesional](#professional-recovery-when-you-do-not-have-the-seed). Jangan pernah mengirimkan seed atau spending key yang berfungsi kepada seseorang yang menghubungimu tanpa diminta. |
+[Baca Panduan Lengkap Migrasi Pool ZEC di ZecHub](/research/zec-pool-migration/view)
 
 ## Pemulihan Dana dengan Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2/releases) adalah penerus Zcash yang dikelola dari YWallet oleh developer yang sama. Ini mendukung jalur pemulihan transparan dan modern yang terlindungi, termasuk kunci Sapling lama, tetapi **tidak Sprout**.
+[Zkool](https://github.com/hhanh00/zkool2/releases) adalah penerus Zcash yang dipelihara untuk YWallet dari developer yang sama. Alat ini mendukung jalur pemulihan transparan dan terlindungi modern, termasuk keys Sapling lama, tetapi **bukan Sprout**.
 
-Dua situasi tercakup di sini:
+Bagian ini membahas dua situasi:
 
 1. **Memulihkan akun** dari frasa pemulihan, private key, atau viewing key
-2. **Menyapu dana** keluar dari dompet yang hanya mendukung alamat transparan
+2. **Menyapu dana** dari wallet yang hanya pernah mendukung alamat transparan
 
 ### 1) Memulihkan Akun
 
-1. Instal Zkool dari halaman [releases page](https://github.com/hhanh00/zkool2/releases) dan buka aplikasinya
-2. Pada **Account Manager** (halaman utama), ketuk tombol **+** untuk menuju ke layar **New Account**
-3. Masukkan **Account Name** untuk mengidentifikasi akun ini
-4. Aktifkan **Restore Account?**. Ini akan menampilkan kolom key dan birth height
-5. Tempelkan key kamu ke dalam **Key (Seed Phrase, Private Key, atau Viewing Key)**. Zkool menerima seed phrase, secret key dari Sapling, transparent extended keys, dan viewing key yang didukung. Viewing key bersifat read-only dan tidak dapat memberikan otorisasi untuk pengeluaran dana.
-6. Masukkan **Birth Height** untuk akun lama. Zkool tidak memindai blok sebelum height ini, jadi pilihlah height yang lebih awal dari aktivitas pertama dompet jika kamu tidak yakin. Birth height yang diatur terlalu lambat dapat menyebabkan transaksi asli tampak hilang.
+1. Instal Zkool dari [halaman rilis](https://github.com/hhanh00/zkool2/releases) dan buka aplikasinya
+2. Di **Account Manager** (halaman utama), ketuk tombol **+** untuk membuka layar **New Account**
+3. Masukkan **Account Name** untuk mengenali akun ini
+4. Aktifkan **Restore Account?**. Kolom key dan tinggi blok awal akan muncul
+5. Tempel key kamu di **Key (Seed Phrase, Private Key, atau Viewing Key)**. Zkool menerima frasa pemulihan, secret key Sapling, extended key transparan, dan viewing key yang didukung. Viewing key hanya dapat dibaca dan tidak dapat mengotorisasi pembelanjaan.
+6. Masukkan **Birth Height** untuk akun lama. Zkool tidak memindai blok sebelum tinggi ini, jadi pilih tinggi yang lebih awal dari aktivitas pertama wallet jika kamu tidak yakin. Birth height yang terlalu tinggi dapat membuat transaksi yang sebenarnya ada tampak hilang.
 
 ![Zkool New Account screen with Restore Account and Advanced Options both turned on](/content-images/zkool-restore-account-60b1d2777e.webp)
 
-7. Simpan akun tersebut, lalu sinkronkan
+7. Simpan akun, lalu sinkronkan
 
-### Memulihkan frasa pemulihan dari dompet yang berbeda
+### Memulihkan seed dari wallet lain
 
-Jika frasa pemulihan berasal dari dompet yang mengikuti ZIP 316 — termasuk ZODL (sebelumnya Zashi), Zingo, atau zcashd — nyalakan **Advanced Options** dan aktifkan **Use Internal Change** sebelum menyimpan.
+Jika seed berasal dari wallet yang mengikuti ZIP 316 — termasuk ZODL (sebelumnya Zashi), Zingo, atau zcashd — aktifkan **Advanced Options** dan **Use Internal Change** sebelum menyimpan.
 
-ZIP 316 menggunakan alamat internal/kembalian terpisah. Memulihkan salah satu akun ini tanpa **Use Internal Change** dapat membuat output kembalian tampak hilang meskipun dana tersebut sebenarnya masih ada.
+ZIP 316 menggunakan alamat internal/change yang terpisah. Memulihkan salah satu akun ini tanpa **Use Internal Change** dapat membuat output kembalian tampak hilang, meskipun dananya masih ada.
 
-Dua bidang lainnya berada di bawah **Opsi Lanjutan**:
+Dua kolom lainnya ada di **Advanced Options**:
 
-- **Passphrase Tambahan (opsional)**, hanya jika dompet asli menggunakan passphrase
-- **Indeks Akun**, jika dompet asli memiliki beberapa akun dalam satu frasa pemulihan. Dana mungkin berada di bawah indeks yang berbeda
+- **Extra Passphrase (optional)**, hanya jika wallet asli menggunakannya
+- **Account Index**, jika wallet asli memiliki beberapa akun dengan satu seed. Dana mungkin berada di indeks lain
 
-> **Kedua hal ini hanya akan muncul setelah frasa pemulihan yang valid dimasukkan ke dalam kolom Key.** Saat kolom tersebut kosong, atau berisi private key atau viewing key, Zkool hanya menampilkan **Use Internal Change** dan **H/W Ledger**. Tempelkan seed phrase terlebih dahulu, lalu buka Advanced Options.
+> **Kedua opsi ini hanya muncul setelah frasa pemulihan yang valid dimasukkan di kolom Key.** Jika kolom kosong atau berisi private key atau viewing key, Zkool hanya menampilkan **Use Internal Change** dan **H/W Ledger**. Tempel seed terlebih dahulu, lalu buka Advanced Options.
 
-### 2) Menyapu Dana dari Dompet Hanya Transparan
+### 2) Menyapu Dana dari Wallet Khusus Transparan
 
-Jika dompet atau akun lama hanya berisi **ZEC transparan**, pulihkan akun tersebut terlebih dahulu, temukan setiap alamat transparan yang pernah digunakan, lalu pindahkan dana ke tujuan terlindungi saat ini yang kamu kendalikan. Jangan berasumsi bahwa sebuah brand dompet lama selalu hanya bersifat transparan; beberapa produk menambahkan dukungan terlindungi pada versi berikutnya.
+Jika wallet atau akun lama hanya menyimpan **ZEC transparan**, pulihkan akun terlebih dahulu, temukan setiap alamat transparan yang pernah digunakan, lalu pindahkan dana ke tujuan terlindungi terkini yang kamu kendalikan. Jangan berasumsi bahwa brand wallet lama selalu hanya mendukung alamat transparan; beberapa produk menambahkan dukungan terlindungi pada versi selanjutnya.
 
 1. Pulihkan akun menggunakan langkah-langkah di atas
-2. Buka akun dan buka halaman **Receive Funds**
-3. Ketuk ikon kaca pembesar di bar bagian atas (**Find other transparent addresses**). Dompet yang melakukan rotasi alamat, seperti Ledger dan Exodus, menghasilkan banyak alamat transparan dari satu frasa pemulihan, dan fitur ini akan menemukan alamat-alamat yang menyimpan dana
-4. **Reset dan sinkronkan akun setelahnya.** Alamat yang baru ditemukan hanya akan memperbarui saldonya pada pemindaian berikutnya, jadi jika kamu melewatkan langkah ini, proses sweep akan terlihat seolah tidak menemukan apa pun
-5. Buka halaman **Send**. Di dekat saldo, kamu akan menemukan tiga tombol ikon. Tombol-tombol ini tidak memiliki label teks, jadi arahkan kursor atau tekan lama untuk melihat namanya:
-   - **Shield One** (ikon perisai garis luar) memindahkan satu alamat transparan dalam satu waktu
-   - **Shield All** (ikon perisai penuh) memindahkan semuanya dari setiap alamat transparan sekaligus
-   - **Unshield All** (ikon gembok terbuka) bekerja ke arah sebaliknya, yaitu ke dalam sebuah alamat transparan
+2. Buka akun dan masuk ke halaman **Receive Funds**
+3. Ketuk ikon kaca pembesar di bilah atas (**Find other transparent addresses**). Wallet yang merotasi alamat, seperti Ledger dan Exodus, menghasilkan banyak alamat transparan dari satu seed; fitur ini akan menemukan alamat yang menyimpan dana
+4. **Reset akun dan sinkronkan kembali setelahnya.** Alamat yang baru ditemukan hanya akan menampilkan saldonya pada pemindaian berikutnya, jadi jika langkah ini dilewati, hasil sweep akan tampak kosong
+5. Buka halaman **Send**. Di sebelah saldo ada tiga tombol ikon. Tombol ini tidak memiliki label teks, jadi arahkan kursor atau tekan lama untuk melihat namanya:
+   - **Shield One** (ikon perisai bergaris) memindahkan satu alamat transparan setiap kali
+   - **Shield All** (ikon perisai penuh) memindahkan semua dana dari setiap alamat transparan sekaligus
+   - **Unshield All** (ikon gembok terbuka) melakukan sebaliknya, memindahkan dana ke alamat transparan
 
-> **Shield One adalah pilihan yang lebih privat.** Melindungi beberapa alamat dalam satu transaksi secara publik menghubungkan alamat-alamat tersebut sebagai milik orang yang sama. Zkool memperingatkan tentang hal ini sebelum menjalankan Shield All.
+> **Shield One lebih menjaga privasi.** Melindungi beberapa alamat dalam satu transaksi akan menghubungkan alamat-alamat itu secara publik sebagai milik orang yang sama. Zkool sendiri memperingatkan hal ini sebelum menjalankan Shield All.
 
-6. Tinjau transaksi dan kirimkan
+6. Tinjau transaksi lalu kirim
 
-Unshield All sangat berguna saat kamu melakukan penarikan ke exchange yang hanya menerima alamat transparan. Tombol shielding hanya akan muncul jika akun memiliki alamat terlindungi, dan Unshield All hanya akan muncul jika akun memiliki alamat transparan.
+Unshield All berguna saat menarik dana ke exchange yang hanya menerima alamat transparan. Tombol shielding hanya muncul jika akun memiliki alamat terlindungi, sedangkan Unshield All hanya muncul jika akun memiliki alamat transparan.
 
-## Pemulihan Zecwallet Lite dan dompet lama dengan Argos
+## Zecwallet Lite dan pemulihan wallet lama dengan Argos
 
-[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) tidak lagi dikelola dan repositorinya telah diarsipkan. Derivasi frasa pemulihannya berbeda dari tata letak yang digunakan oleh dompet saat ini, sehingga mengimpor frasa yang sama ke dalam dompet modern dapat menyebabkan dana yang tersimpan di alamat turunan tambahan milik Zecwallet Lite tidak terbawa. [Argos](https://argos.sovright.com), dari Sovright, adalah workspace pemulihan desktop yang dibuat untuk kasus ini dan kasus pemulihan lama lainnya.
+[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) tidak lagi dipelihara dan repositorinya telah diarsipkan. Derivasi seed-nya berbeda dari struktur yang digunakan wallet saat ini, sehingga mengimpor frasa yang sama ke wallet modern dapat melewatkan dana yang tersimpan di alamat turunan tambahan milik Zecwallet Lite. [Argos](https://argos.sovright.com), dari Sovright, adalah ruang kerja pemulihan desktop yang dibuat untuk menangani kasus ini dan pemulihan lama lainnya.
 
-Argos membaca seed dan file dompet Zecwallet Lite, zcashd `wallet.dat`, Sapling standalone extended spending keys, dan Sprout material spending. Untuk Sprout, seed Zecwallet Lite saja tidak cukup karena kunci-kunci tersebut dibuat secara terpisah. Argos adalah alat pemulihan, bukan dompet untuk penggunaan sehari-hari: periksa material sumber secara lokal, pindai, lalu sweep ke dalam dompet yang kamu kelola.
+Argos membaca seed dan file wallet Zecwallet Lite, zcashd `wallet.dat`, serta extended spending key Sapling mandiri, lalu memulihkan dana transparan, Sapling, dan Orchard dari materi tersebut. Sejak versi 2.0.0, alat ini tidak lagi memindai atau membelanjakan Sprout: jika file wallet menyimpan catatan Sprout, Argos mengenalinya, menjelaskan batasan NU7, dan memulihkan keys lainnya. Argos adalah alat pemulihan, bukan wallet untuk penggunaan sehari-hari: periksa materi sumber secara lokal, pindai, lalu sapu dana ke wallet terpelihara yang kamu kendalikan.
 
-Least Authority telah [diaudit](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) alat tersebut. Proses pemulihan sendiri tidak dipungut biaya. Donasi opsional untuk Sovright dapat muncul selama proses sweep.
+Least Authority [mengaudit](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) alat ini. Pemulihan itu sendiri gratis. Donasi opsional kepada Sovright dapat ditampilkan selama proses sweep.
 
-> **Jangan pernah mengetik frasa pemulihan ke dalam sebuah situs web.** Situs Argos hanyalah tempat unduhan dan panduan pengguna [](https://argos.sovright.com/guide.html). Kunci tetap berada di aplikasi desktop yang telah ditandatangani. Validasi dilakukan secara lokal terhadap checksum BIP-39. Kolom frasa pemulihan akan dikosongkan setelah pemindaian dimulai. Siapa pun yang mengirim pesan kepadamu meminta frasa pemulihan tersebut "untuk membantu memulihkan dana kamu" sedang menipu kamu.
+> **Jangan pernah mengetik seed di situs web.** Situs Argos hanya menyediakan unduhan dan [panduan pengguna](https://argos.sovright.com/guide.html). Keys tetap berada di aplikasi desktop yang ditandatangani. Validasi dilakukan secara lokal berdasarkan checksum BIP-39. Kolom seed akan dikosongkan setelah pemindaian dimulai. Siapa pun yang mengirim pesan dan meminta seed itu “untuk membantu memulihkan dana” sedang menipumu.
 
-### Sebelum kamu membuka Argos
+### Sebelum membuka Argos
 
-1. Unduh aplikasi desktop dari situs resmi [Argos](https://argos.sovright.com) atau halaman rilis [GitHub](https://github.com/sovright/argos/releases). Verifikasi checksum atau tanda tangan saat dipublikasikan.
-2. Gunakan rilis Argos terbaru. Per 18 September 2026, **v1.3.0** adalah versi terbaru dan yang disarankan. Gunakan **v1.2.0 atau yang lebih baru untuk pemulihan `wallet.dat` dan Sprout**. Build yang lebih lama dari 1.1.0 masih dapat memindai tetapi membuat sweep pre-Ironwood yang akan ditolak oleh jaringan; perbarui dan coba lagi.
-3. Bekerjalah pada mesin yang kamu percayai. Utamakan enkripsi disk penuh. Jangan melakukan screen-share saat frasa pemulihan, passphrase, atau spending key terlihat.
-4. Siapkan tujuan Unified Address dari dompet terawat yang kamu kendalikan, seperti [ZODL](https://zodl.com/). Konfirmasi alamat di dompet tersebut sebelum kamu menempelkannya ke Argos.
+1. Unduh aplikasi desktop dari [situs resmi Argos](https://argos.sovright.com) atau halaman rilis [GitHub](https://github.com/sovright/argos/releases). Verifikasi checksum atau tanda tangan jika tersedia.
+2. Gunakan **Argos 2.0.0 atau versi lebih baru**. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 November 2026) memperbarui jadwal konsensus untuk NU7, termasuk pemilihan branch transaksi, kedaluwarsa dan batas tindakan terlindungi, serta membagi sweep besar menjadi beberapa batch. Pengguna versi 1.6.1 dan sebelumnya sebaiknya melakukan upgrade sebelum sweep baru. Jika pemulihan terhenti pada versi lama, simpan wallet asli dan data pemulihan lama: pembaruan tidak membuat transaksi bertanda tangan lama menjadi valid. Periksa status transaksi tersimpan, lalu jalankan pemindaian baru dan tinjau usulan sebelum mencoba sweep lagi.
+3. Gunakan komputer yang kamu percayai. Sebaiknya aktifkan enkripsi seluruh disk. Jangan berbagi layar saat seed, frasa sandi, atau spending key terlihat.
+4. Siapkan Unified Address tujuan dari wallet terpelihara yang kamu kendalikan, seperti [ZODL](https://zodl.com/). Pastikan alamat tersebut benar di wallet itu sebelum menempelkannya ke Argos.
 
-### Pemulihan frasa pemulihan
+### Pemulihan seed
 
-1. Buka Argos dan pilih **I have my 24-word seed phrase**. Pemulihan seed tidak memerlukan file dompet.
-2. Tempel frasa tersebut dan klik **Validate seed**. Jika muncul keterangan bahwa seed valid, lanjutkan.
-3. Masukkan **birthday block height**, atau estimasi terdekat kapan dompet tersebut dibuat. Height yang lebih awal akan terasa lebih lambat tetapi lebih aman daripada menebak terlalu lambat.
-4. Di bawah kontrol server, gunakan preset current-server, atau masukkan URL lightwalletd. URL yang dipisahkan dengan koma akan dicoba secara berurutan. Contoh publik:
+1. Buka Argos dan pilih **I have my 24-word seed phrase**. Pemulihan seed tidak memerlukan file wallet.
+2. Tempel frasa pemulihan dan klik **Validate seed**. Jika muncul pesan bahwa seed valid, lanjutkan.
+3. Masukkan **tinggi blok awal**, atau perkiraan terdekat kapan wallet dibuat. Tinggi yang lebih awal memang lebih lambat, tetapi lebih aman daripada menebak terlalu akhir.
+4. Di bagian kontrol server, gunakan preset server terkini atau masukkan URL lightwalletd. URL yang dipisahkan koma akan dicoba secara berurutan. Contoh publik:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
-5. Tempelkan Unified Address tujuan.
-6. Klik **start scan**. Proses ini bisa memakan waktu beberapa menit atau hari tergantung pada ketinggian birthday. Kamu dapat keluar dan membuka kembali workspace yang sama; pemindaian akan dilanjutkan.
-7. Saat pemindaian selesai, tinjau saldo, estimasi biaya, dan tujuan, lalu klik **sweep**.
+5. Tempel Unified Address tujuan.
+6. Klik **start scan**. Pemindaian dapat berlangsung beberapa menit atau beberapa hari, bergantung pada tinggi blok awal. Kamu dapat keluar lalu membuka kembali ruang kerja yang sama; pemindaian akan dilanjutkan.
+7. Setelah pemindaian selesai, tinjau saldo, perkiraan biaya, dan tujuan, lalu klik **sweep**.
 
-Menyiarkan sweep bersifat tidak dapat dibatalkan. Simpan file dompet asli sampai setiap pool yang relevan telah di-sweep dan dompet tujuan menunjukkan dana yang diharapkan. Setelah pemulihan selesai, hentikan penggunaan rahasia lama daripada terus menggunakannya untuk aktivitas baru.
+Penayangan sweep tidak dapat dibatalkan. Simpan file wallet asli sampai semua pool yang relevan selesai di-sweep dan wallet tujuan menampilkan dana yang diharapkan. Setelah pemulihan selesai, hentikan penggunaan secrets lama untuk aktivitas baru.
 
-### File dompet dan kunci mandiri
+### File wallet dan key mandiri
 
-Pada layar selamat datang, **Saya memiliki file dompet** mencakup file Zecwallet Lite, sebuah zcashd `wallet.dat`, atau Sapling extended spending keys yang berdiri sendiri. Pemulihan spending-key Sprout yang berdiri sendiri ditangani oleh Sprout path/CLI pemulihan milik Argos.
+Di layar selamat datang, **I have a wallet file** mencakup file Zecwallet Lite, zcashd `wallet.dat`, atau extended spending key Sapling mandiri. Spending key Sprout mandiri tidak lagi dapat di-sweep (lihat [catatanSprout](#sprout-notes)).
 
-Argos membaca file dompet tanpa mengubahnya. Jika dompet dienkripsi, masukkan passphrase saat diminta; data tersebut digunakan dalam memori dan tidak ditulis ke disk. Tinjau jumlah kunci transparan, Sapling, dan Sprout sebelum kamu memulai pemindaian.
+Argos membaca file wallet tanpa mengubahnya. Jika wallet dienkripsi, masukkan frasa sandi saat diminta; frasa sandi digunakan di memori dan tidak ditulis ke disk. Tinjau jumlah key transparan, Sapling, dan Sprout sebelum memulai pemindaian.
 
-Viewing key tidak dapat diterima untuk sebuah sweep karena tidak dapat memberikan otorisasi pengeluaran.
+Viewing key tidak dapat digunakan untuk sweep karena tidak mengotorisasi pembelanjaan.
 
 ### Catatan Sprout
 
-Seed phrase Zecwallet Lite tidak menurunkan kunci Sprout. Kunci-kunci tersebut dibuat secara terpisah. Pulihkan Sprout dari zcashd `wallet.dat`, atau dari spending key mandiri di CLI.
+Argos 1.x dapat memindai catatan Sprout dan menyapunya ke Sapling. NU7 melarang transaksi versi 4, satu-satunya format yang dapat membelanjakan dana Sprout, sehingga [Argos 2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) menghapus pemindaian dan pembelanjaan Sprout. Impor wallet tetap mengenali catatan Sprout dan menjelaskan batasannya sembari memulihkan keys yang didukung.
 
-Jika file tersebut sudah memiliki data note yang dapat dibelanjakan dan witness yang tersimpan di cache, Argos dapat menawarkan **Sweep dana Sprout** tanpa perlu melakukan chain scan. Jika tidak, ia dapat menjalankan pemindaian full-block yang dapat dilanjutkan (resumable) melalui jaringan P2P. Pemindaian tersebut berukuran besar dan lambat. Checkpoint yang ditulis bersifat mampu-belanja (spend-capable), jadi lindungi file tersebut seperti dompet aslinya.
-
-Nilai Sprout hanya dapat masuk ke Sapling. Setelah dana Sapling dikonfirmasi dan dapat digunakan, pindahkan dana tersebut lebih lanjut ke **Ironwood** dengan dompet saat ini yang mendukung akun Sapling yang telah dipulihkan. Jangan berhenti di Sapling.
+Jika kamu menyimpan dana Sprout, simpan `wallet.dat`, spending key Sprout, dan checkpoint apa pun yang dapat digunakan untuk membelanjakan dana dan pernah dibuat oleh Argos versi lama. ZIP 2003 tidak membakar dana Sprout dan metode pemulihan di masa depan masih mungkin tersedia, meskipun belum ada yang direncanakan.
 
 ## Dana yang dipulihkan dan pool Ironwood
 
-Sejak peningkatan Ironwood (NU6.3) diaktifkan pada 28 Juli 2026, pool Orchard hanya dapat digunakan untuk pengeluaran. Tidak ada nilai baru yang dapat masuk ke dalamnya, dan nilai yang ada akan keluar melalui turnstile menuju Ironwood.
+Sejak peningkatan Ironwood (NU6.3) diaktifkan pada 28 Juli 2026, pool Orchard hanya dapat digunakan untuk membelanjakan dana. Tidak ada nilai baru yang dapat masuk ke dalamnya, dan nilai yang sudah ada keluar melalui turnstile menuju Ironwood.
 
-Jika dana yang kamu pulihkan berada di Orchard, pindahkan ke Ironwood menggunakan **alur migrasi bawaan dompet saat ini**. Orchard hanya dapat digunakan untuk keluar setelah NU6.3.
+Jika dana yang kamu pulihkan berada di Orchard, pindahkan ke Ironwood menggunakan **alur migrasi bawaan pada wallet terkini**. Orchard hanya dapat digunakan untuk keluar setelah NU6.3.
 
-Zkool 6.37.0 mutakhir per 12 November 2026 dan mendukung Ironwood. Gunakan versi 6.35.0 atau yang lebih baru: versi sebelumnya tidak mengetahui tinggi aktivasi Mainnet NU7 (blok 3.543.405), sehingga membuat transaksi berdasarkan aturan sebelum NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Desain migrasinya berfokus pada privasi, tetapi tidak sama dengan mengklaim kepatuhan ZIP 318. Dompet lain yang ada saat ini mungkin menggunakan migrasi bertahap gaya ZIP 318. Ikuti layar migrasi terkini dan catatan rilis dari dompet yang kamu instal daripada menentukan jumlah atau jadwal secara manual.
+Zkool 6.37.0 adalah versi terkini per 12 November 2026 dan mendukung Ironwood. Gunakan versi 6.35.0 atau yang lebih baru: versi sebelumnya tidak mengetahui ketinggian aktivasi Mainnet NU7 (blok 3.543.405), sehingga membuat transaksi berdasarkan aturan sebelum NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Desain migrasinya berfokus pada privasi, tetapi tidak sama dengan klaim kepatuhan terhadap ZIP 318. Wallet terkini lainnya mungkin menggunakan migrasi bertahap bergaya ZIP 318. Ikuti layar migrasi terkini dan catatan rilis wallet yang terpasang, alih-alih mengarang jumlah atau jadwal secara manual.
 
-Migrasi bertahap dapat menggunakan beberapa transaksi, sehingga total biaya bisa lebih tinggi daripada transfer satu kali jalan.
+Migrasi bertahap dapat menggunakan beberapa transaksi, sehingga total biayanya bisa lebih tinggi daripada transfer sekaligus.
 
-> **Jumlah migrasi bersifat publik.** Saat nilai melewati turnstile, jumlah dan ketinggian blok dapat terlihat di on-chain meskipun pengirim dan penerima tetap terlindungi. Gunakan kebijakan migrasi privat/staged bawaan dompet saat privasi menjadi hal yang penting, dan gunakan privasi tingkat jaringan seperti Tor atau lapisan privasi tepercaya lainnya jika diperlukan. Privasi jaringan dapat menyembunyikan tautan IP kamu; namun, hal tersebut tidak menyembunyikan jumlah lintas publik tersebut.
+> **Jumlah migrasi bersifat publik.** Saat nilai melintasi turnstile, jumlah dan ketinggian blok terlihat di chain meskipun pengirim dan penerima tetap terlindungi. Gunakan kebijakan migrasi privat/bertahap bawaan wallet saat privasi penting, dan gunakan privasi tingkat jaringan seperti Tor atau lapisan privasi tepercaya lainnya jika sesuai. Privasi jaringan dapat menyembunyikan keterkaitan dengan alamat IP kamu; privasi jaringan tidak menyembunyikan jumlah yang terlihat saat nilai melintasi turnstile.
 
-## Pemulihan Mendalam dengan ZExcavator
+## Pemulihan Mendalam dengan ZExCavator
 
-[ZExCavator](https://github.com/zingolabs/zexcavator) adalah proyek pemulihan Zingo Labs yang sedang dalam tahap pengembangan, yang saat ini berfokus pada file dompet Zecwallet Lite dan migrasi format dompet. README-nya saat ini mengarahkan pengguna pemulihan dana ke opsi ekspor **Zingolib** sementara dukungan ZeWIF yang lebih lengkap masih dalam tahap pengembangan.
+[ZExCavator](https://github.com/zingolabs/zexcavator) adalah proyek pemulihan Zingo Labs yang masih dalam pengembangan dan saat ini berfokus pada file wallet Zecwallet Lite serta migrasi format wallet. README-nya saat ini mengarahkan pengguna yang ingin memulihkan dana ke opsi ekspor **Zingolib** sementara dukungan ZeWIF yang lebih lengkap masih dikembangkan.
 
-Anggap ini sebagai alat tingkat lanjut/kasus khusus alih-alih jalur pemulihan default. Untuk frasa pemulihan Zecwallet Lite biasa, file dompet, zcashd `wallet.dat`, dan spending key standalone yang didukung, coba Argos terlebih dahulu. Verifikasi apa pun yang dipulihkan oleh ZExCavator di dalam dompet yang terawat sebelum kamu mengandalkannya.
+Anggap alat ini sebagai alat untuk kasus tingkat lanjut atau khusus, bukan jalur pemulihan bawaan. Untuk seed Zecwallet Lite biasa, file wallet, zcashd `wallet.dat`, dan spending key mandiri yang didukung, coba Argos terlebih dahulu. Verifikasi apa pun yang dipulihkan oleh ZExCavator di wallet yang masih dipelihara sebelum mengandalkannya.
 
-## Pemulihan profesional saat kamu tidak memiliki frasa pemulihan
+## Pemulihan profesional jika kamu tidak memiliki seed
 
-Jika frasa pemulihan atau key hilang, proses restorasi mandiri tidak dapat dimulai. Beberapa orang dalam posisi tersebut menggunakan jasa perusahaan pemulihan profesional untuk kata sandi yang terlupakan, kegagalan perangkat keras, atau disk yang tidak terbaca.
+Jika seed atau key hilang, pemulihan mandiri tidak dapat dimulai. Sebagian orang dalam situasi ini menggunakan jasa pemulihan profesional untuk kata sandi yang terlupa, kerusakan perangkat keras, atau disk yang tidak terbaca.
 
-Jalur tersebut tidak sama dengan memulihkan frasa pemulihan yang masih kamu miliki. Jangan berikan frasa pemulihan yang aktif kepada siapa pun yang menawarkan untuk "memulihkannya" untukmu. Versi penipuan dari layanan ini sangat umum terjadi.
+Jalur ini berbeda dari memulihkan seed yang masih kamu miliki. Jangan berikan seed yang masih berfungsi kepada siapa pun yang menawarkan untuk "memulihkannya" untukmu. Layanan semacam ini sering kali merupakan penipuan.
 
-[Unciphered](https://unciphered.com) adalah satu firma yang melakukan pekerjaan ini secara internal dan telah diliput di tempat-tempat seperti Wired. Mereka adalah layanan pemulihan crypto umum, bukan alat khusus Zcash, dan mereka mengenakan biaya untuk pekerjaan tersebut. ZecHub tidak mendukung firma pemulihan mana pun. Jika kamu memilih jalur ini, konfirmasikan domain resmi secara mandiri dan asumsikan siapa pun yang mengirimkan DM kepadamu terlebih dahulu adalah penipu.
+[Unciphered](https://unciphered.com) adalah salah satu firma yang melakukan pekerjaan ini secara internal dan pernah diliput di media seperti Wired. Mereka adalah layanan pemulihan kripto umum, bukan alat khusus Zcash, dan mereka mengenakan biaya untuk pekerjaannya. ZecHub tidak mendukung firma pemulihan mana pun. Jika kamu memilih jalur ini, pastikan sendiri domain resminya dan anggap siapa pun yang lebih dulu mengirim DM kepadamu sebagai penipu.
 
-Jika kamu masih memiliki frasa pemulihan atau spending key yang berfungsi, mulailah dengan jalur pemulihan mandiri seperti Zkool atau Argos di mesin milikmu sendiri sebagai gantinya.
+Jika seed atau spending key kamu masih berfungsi, mulailah dengan jalur pemulihan mandiri seperti Zkool atau Argos di komputermu sendiri.
 
-## YWallet tidak lagi dikelola
+## YWallet tidak lagi dipelihara
 
-YWallet telah menjadi alat pemulihan yang direkomendasikan di halaman ini untuk waktu yang lama, dan banyak panduan lama masih merujuk ke sana.
+YWallet telah lama menjadi alat pemulihan yang direkomendasikan di halaman ini, dan banyak panduan lama masih merujuk kepadanya.
 
-Developer-nya sekarang menyatakan bahwa YWallet tidak lagi mendukung Zcash sejak pembaruan Ironwood dan mengarahkan pengguna Zcash ke **Zkool**, penerus yang dikelola secara aktif. Simpan material seed/key YWallet yang lama, tetapi jangan memulai migrasi Zcash baru di YWallet.
+Developer-nya kini menyatakan bahwa YWallet tidak lagi mendukung Zcash sejak pembaruan Ironwood dan mengarahkan pengguna Zcash ke **Zkool**, penerus yang masih dipelihara. Simpan materi seed/key YWallet yang lama, tetapi jangan memulai migrasi Zcash baru di YWallet.
 
 Jika kamu sudah memiliki materi pemulihan Zcash dari YWallet, pulihkan di Zkool menggunakan jalur seed/key yang didukung di atas.
 
 ## Halaman terkait
 
-- [Dompet](/using-zcash/wallets) - dompet mana saja yang dikelola dan Ironwood kesiapannya, termasuk Argos
-- [Ironwood](/zcash-tech/ironwood) - apa yang diubah oleh peningkatan dan mengapa dana bermigrasi
+- [Dompet](/using-zcash/wallets) - dompet mana yang dikelola dan kesiapan Ironwood-nya, termasuk Argos
+- [Ironwood](/zcash-tech/ironwood) - apa yang berubah akibat peningkatan dan alasan dana bermigrasi
 - [Memo](/using-zcash/memos) - cara kerja memo terenkripsi
-- [Viewing Keys](/zcash-tech/viewing-keys) - akses baca saja tanpa kemampuan untuk membelanjakan dana
-- [Node Lightwallet](/zcash-tech/lightwallet-nodes) - endpoint lightwalletd publik yang dapat digunakan Argos
+- [Viewing Key](/zcash-tech/viewing-keys) - akses hanya baca tanpa kemampuan membelanjakan dana
+- [Node Lightwallet](/zcash-tech/lightwallet-nodes) - endpoint publik lightwalletd yang dapat digunakan Argos
 - [Argos panduan pengguna](https://argos.sovright.com/guide.html) - panduan resmi dari Sovright
-- [Naomi Brockwell tentang alat pemulihan](https://x.com/naomibrockwell/status/2079146521405333526) - Argos panduan langkah demi langkah dan catatan tentang pemulihan profesional
+- [Naomi Brockwell tentang alat pemulihan](https://x.com/naomibrockwell/status/2079146521405333526) - panduan Argos dan catatan tentang pemulihan profesional

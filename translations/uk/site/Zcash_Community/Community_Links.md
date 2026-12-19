@@ -76,5 +76,5 @@ Zcash має активну глобальну присутність у X. Ос
 - [Zcash Вебсайт спільноти](https://www.zcashcommunity.com/)
 - [ZecHub Вікі](https://zechub.wiki)
 - [Zcash Хаб грантів](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash Глобальні амбасадори](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - огляд програми в цій вікі (zcashambassadors.com не працює)
+- [Zcash Глобальні амбасадори](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - огляд програми в цій вікі
 - [ZEC Bounties](https://bounties.zechub.wiki/)

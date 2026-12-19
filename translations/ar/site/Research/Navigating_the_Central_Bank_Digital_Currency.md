@@ -101,7 +101,7 @@ __الاتحاد الأوروبي: العملة الرقمية للبنك الم
 
 لمن يغامر في المنطقة المجهولة للعملات الرقمية للبنوك المركزية، تصبح الموارد بوصلتك.
 1. بنك التسويات الدولية ([BIS](https://www.bis.org/search?keywords=cbdc))
-2. صندوق النقد الدولي ([IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. صندوق النقد الدولي ([IMF](https://www.imf.org/en/about))
 3. الأوراق البحثية ([ورقة](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. المجلات الأكاديمية ([مجلة](https://www.bis.org/publ/work976.pdf))
 5. مقال C.E.I  ([مقال](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

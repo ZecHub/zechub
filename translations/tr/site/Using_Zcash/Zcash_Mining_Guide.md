@@ -1,276 +1,314 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Zcash_Mining_Guide.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zcash Madencilik Rehberi: Kişisel Donanımla Bir Madencilik Havuzuna Katılma
 
-> GPU'nuzu veya ASIC cihazınızı bir havuza yönlendirin, işi diğer madencilerle paylaşın ve tek başınıza bir blok bulmak için yıllarca beklemek yerine düzenli ZEC ödemeleri alın.
+Equihash ASIC’inizi (veya hobi amaçlı GPU’nuzu) bir havuza yönlendirin, işi diğer madencilerle paylaşın ve tek başınıza blok bulmak için yıllarca beklemek yerine düzenli ZEC ödemeler alın.
 
-## Özetle
+> **İleri okuma**  
+> Evde madenciliği (240 V güç ve ısıyı yeniden kullanma dâhil), hesap açmayı gerektirmeyen / KYC’siz havuzları, korumalı ödemeleri, barındırılan madenciliği ve hash gücü kiralamayı ele alan, gizlilik odaklı tamamlayıcı bir saha rehberi için [minezec.org](https://minezec.org/) adresine bakın. Bu, bağımsız bir topluluk kaynağıdır.
 
-* Zcash, Equihash iş ispatı (proof of work) kullanır. Ağa ASIC'ler hâkim olduğundan GPU'lar daha çok hobi amaçlı kullanıcılar ve test için uygundur.
-* Küçük kurulumlarla solo madencilik nadiren blok bulur. Bir havuz, hash gücünü birleştirir ve bulduğu her bloktan size bir pay öder.
-* Üç şeye ihtiyacınız var: ödemeler için bir Zcash cüzdan adresi, madencilik donanımı ve madencilik yazılımı (ya da ASIC'in yerleşik kontrol paneli).
-* Havuzlar ücrete (yaklaşık %0-2), ödeme yöntemine (PPLNS, PPS+), minimum ödeme tutarına ve sunucu konumuna göre farklılık gösterir.
-* Önce kârlılığı kontrol edin: madenciliğin kâr getirip getirmeyeceğini elektrik fiyatı, donanım maliyeti ve ZEC fiyatı belirler.
-* İleri düzey yol: kendi Zebra düğümünüzü çalıştırın ve onun `getblocktemplate` RPC'sine karşı madencilik yapın.
+## Kısaca
+
+* Zcash, [Equihash](/zcash-tech/equihash) iş kanıtı (proof of work) kullanır. Ağda ASIC’ler baskındır; bu nedenle GPU’lar çoğunlukla hobi amaçlı kullanım ve test içindir.
+* Küçük kurulumlarda tek başına madencilikle blok bulmak nadirdir. Bir havuz, hash gücünü birleştirir ve bulduğu her bloktan size pay öder.
+* Üç şeye ihtiyacınız var: Ödemeler için bir Zcash cüzdan adresi, madencilik donanımı ve madencilik yazılımı (ya da ASIC’in yerleşik gösterge paneli).
+* Havuz destekliyorsa, korumalı ödemeler için birleşik (`u1…`) adresleri tercih edin. Şeffaf ödemeleri vakit kaybetmeden korumalı adreslere aktarın.
+* Havuzlar ücret (genellikle %0–3), ödeme yöntemi (PPLNS, PPS+, TIDES vb.), minimum ödeme tutarı, korumalı adres desteği ve sunucu konumu bakımından farklılık gösterir.
+* Önce kârlılığı kontrol edin: Madenciliğin kârlı olup olmadığını elektrik fiyatı, donanım maliyeti ve ZEC fiyatı belirler.
+* İleri düzey seçenek: Kendi Zebra düğümünüzü çalıştırıp onun `getblocktemplate` RPC’sine karşı madencilik yapın.
 
 ## Temel Açıklama
 
-Madencilik, yeni Zcash bloklarının oluşturulma yoludur. Madenciler bir Equihash bulmacasını çözmek için yarışır; ilk geçerli çözümü bulan bir sonraki bloğu ekler ve blok ödülünü kazanır. Ne kadar çok hashrate katkısı sağlarsanız o kadar sık kazanırsınız; ancak günümüz ağına karşı tek bir ev madencilik düzeneğinin kendi başına kazanması neredeyse imkânsızdır.
+Madencilik, yeni Zcash bloklarının oluşturulma yöntemidir. Madenciler bir Equihash bulmacasını çözmek için yarışır; geçerli çözümü ilk bulan madenci sonraki bloğu ekler ve blok ödülünü kazanır. Ne kadar çok hash gücü (hashrate) sağlarsanız kazanma olasılığınız o kadar artar; ancak bugünkü ağda tek bir ev tipi sistemin kendi başına kazanması neredeyse imkânsızdır.
 
-Bir madencilik havuzu bu sorunu çözer. Havuz, her madenciye pay (share) adı verilen daha küçük iş parçaları dağıtır. Kabul edilen her pay, hash gücüne katkıda bulunduğunuzu kanıtlar. Havuzdaki herhangi biri bir blok bulduğunda ödül paylara göre bölüştürülür ve bakiyeniz havuzun minimum ödeme eşiğini geçtiğinde ödemeniz otomatik olarak yapılır.
+Madencilik havuzu bu sorunu çözer. Havuz, her madenciye pay adı verilen daha küçük iş parçaları verir. Kabul edilen her pay, hash gücü sağladığınızı kanıtlar. Havuzdaki herhangi biri bir blok bulduğunda ödül, paylara göre bölüştürülür ve bakiyeniz havuzun minimum tutarını aşınca size otomatik ödeme yapılır.
 
-Kurulum, aşağıda adım adım ele alınan beş bölümden oluşur:
+Kurulum, aşağıda adım adım açıklanan beş bölümden oluşur:
 
-1. Ödemeleri almak için bir cüzdan adresi.
-2. Donanım: bir bilgisayardaki GPU'lar ya da bir Equihash ASIC.
-3. Bir havuz hesabı (kayıt gerektirmeyen havuzlarda yalnızca adresiniz yeterlidir).
-4. Kullanıcı adı olarak `YOUR_ADDRESS.WORKER_NAME` ayarlanmış ve havuzun stratum sunucusuna yönlendirilmiş madencilik yazılımı.
-5. İzleme: kabul edilen share'ler, hashrate, sıcaklık ve ödenmemiş bakiye.
+1. Ödemeleri alacağınız bir cüzdan adresi.
+2. Donanım: Öncelikle bir Equihash ASIC (GPU’lar yalnızca hobi/test amaçlıdır).
+3. Bir havuz (hesap gerektiren veya gerektirmeyen seçenekler bulunur).
+4. Havuzun Stratum sunucusuna yönlendirilmiş ve kullanıcı adı olarak `YOUR_ADDRESS.WORKER_NAME` ayarlanmış madencilik yazılımı.
+5. İzleme: Kabul edilen paylar, hash gücü, sıcaklık ve ödenmemiş bakiye.
 
 ## Giriş
 
-Zcash (ZEC), madencilik için Equihash iş ispatı algoritmasını kullanan gizlilik odaklı bir kripto para birimidir. Zcash madenciliği; karmaşık matematiksel problemleri çözmek, işlemleri doğrulamak ve ZEC ödülleri karşılığında ağı güvence altına almak için hesaplama gücü kullanmayı içerir. Ağın yüksek zorluğu nedeniyle, solo madencilik çoğu kullanıcı için önerilmez. Madencilik havuzuna katılmak, hash gücünüzü diğerlerininkiyle birleştirerek düzenli ödüller kazanmanın en iyi yoludur.
+Zcash (ZEC), madencilik için Equihash iş kanıtı algoritmasını kullanan, gizlilik odaklı bir kripto paradır. Zcash madenciliği; hesaplama gücü kullanarak karmaşık matematik problemlerini çözmeyi, işlemleri doğrulamayı ve ağın güvenliğini sağlamayı, karşılığında da ZEC ödülleri kazanmayı içerir. Ağın zorluk seviyesi yüksek olduğundan, çoğu kullanıcı için tek başına madencilik önerilmez. Hash gücünüzü başkalarınınkiyle birleştirerek düzenli ödüller kazanmanın en iyi yolu bir madencilik havuzuna katılmaktır.
 
-Bu rehber, kişisel donanım kullanarak (ör. GPU'lu bir ev bilgisayarı veya giriş seviyesi ASIC'ler) Zcash madenciliğine odaklanır. GPU'ların hâlâ Zcash madenciliği yapabildiğini, ancak ağ zorluğu nedeniyle ASIC'lerin 2026'da çok daha verimli ve kârlı olduğunu unutmayın. Elektrik maliyetleri, donanım fiyatları ve ZEC değeri uygulanabilirliği etkilediğinden, WhatToMine.com gibi araçları kullanarak güncel kârlılığı her zaman kontrol edin. Madencilik herkes için kârlı olmayabilir; yerel düzenlemeleri ve enerji tarifelerini araştırın (hedef: < $0.08/kWh).
+Bu rehber, kişisel donanım kullanarak Zcash madenciliğine odaklanır. ASIC’ler GPU’lardan çok daha verimlidir. Elektrik maliyetleri, donanım fiyatları ve ZEC fiyatı sonucu etkilediğinden, kârlılığı [WhatToMine](https://whattomine.com/) gibi bir araçla veya [minezec.org hesaplayıcısıyla](https://minezec.org/calculator/) kontrol edin. Madencilik herkes için kârlı olmayabilir; yerel düzenlemeleri ve enerji tarifelerini araştırın.
 
+### Blok süresi ve ödüller
+
+NU7, ZIP 218’i etkinleştirdi. Bu yükseltme, hedef blok süresini 75 saniyeden 25 saniyeye (günde 3.456 blok) indiriyor ve blok sübvansiyonunu 0,52083333 ZEC olarak belirliyor. Her sübvansiyonun %80’i madenciye (~0,4167 ZEC), %12’si coinholder denetimindeki bir fona, %8’i ise Zcash Community Grants’a gidiyor. Bloklar üç kat daha sık geldiği için günlük ihracat, NU7 öncesiyle kabaca aynı düzeyde kalıyor. Yarılanma aralığı 5.040.000 bloktur. Tam takvim için [Zcash Para Politikasına](/zcash-tech/zcash-monetary-policy) bakın.
+
+Madenciler için bunun anlamı, blokların ve havuz paylarının daha sık, ancak her seferinde daha düşük bir ödülle gelmesidir. Günlük ödülden beklenen payınız yine de kendi hash gücünüzün tüm ağın hash gücüne oranına bağlıdır.
 
 ## Gereksinimler
 
 ### Donanım
-- **GPU Madenciliği (Yeni Başlayanlar İçin Önerilen Kişisel Kurulum):**
-  - En az 4 GB VRAM'e sahip NVIDIA veya AMD GPU'lar (ör. NVIDIA GTX 1070, RTX 3060; AMD RX 580 veya üzeri).
-  - Uyumlu bir anakart, yeterli PSU (birden çok GPU için en az 750 W) ve aşırı ısınmayı önlemek için iyi soğutma.
-  - Daha iyi hash oranları için çoklu GPU rig'leri yaygındır (ör. 6x GPU 1-2 kSol/s elde edebilir).
-- **ASIC Madenciliği (Daha Verimli Ancak Daha Maliyetli):**
-  - Bitmain Antminer Z15 (420 kSol/s) veya Innosilicon A9 (50 kSol/s) gibi Equihash uyumlu ASIC'ler.
-  - Bunlar daha gürültülü, daha sıcak ve daha fazla güç tüketir (ör. 1500 W+); özel alanlar için uygundur. Bitmain.com veya satıcılar (Blockware Mining) gibi güvenilir kaynaklardan satın alın.
-- **Genel:** Kararlı internet, kurulum/izleme için bir bilgisayar. ASIC'ler ağa hakimdir (2026'da toplam hash oranı ~13 GSol/s); bu durum GPU madenciliğini daha az rekabetçi kılar, ancak hobiciler için hâlâ mümkündür.
+
+**ASIC ile madencilik (önerilir):**
+
+- Equihash uyumlu ASIC’ler; örneğin Bitmain Antminer Z15 Pro (~840 kSol/s, ~2.780 W) veya önceki Z15 serisi cihazlar.
+- Güncel tam boyutlu Equihash ASIC’ler genellikle özel bir 200–240 V elektrik devresi gerektirir (kurutucu priziyle benzer). Sürekli yükü ve uygun elektrik tesisatını planlayın.
+- Bu makineler gürültülüdür (~75 dB) ve ciddi miktarda ısı üretir. Garaj, atölye veya açık alan gibi özel kullanım alanları için uygundur. Daha serin aylarda ısı, mekânı ısıtmak için yeniden kullanılabilir.
+- Güvenilir satıcılardan alın. Daha küçük ve düşük güçlü, ev kullanımına uygun yeni cihazlar geliştiriliyor; satın almadan önce teknik özellikleri doğrulayın.
+
+**GPU ile madencilik (yalnızca hobi/test amaçlı):**
+
+- En az 4 GB VRAM belleğe sahip NVIDIA veya AMD GPU’lar (ör. RTX 3060 veya benzeri).
+- ASIC’lere kıyasla çok daha verimsizdir. Çok GPU’lu sistemler makul düzeyde hash gücüne ulaşabilir, ancak kârlılık bakımından rekabetçi değildir.
+- Uygun bir anakart, yeterli güce sahip bir PSU ve iyi soğutma gerekir.
+
+**Genel:** Kurulum/izleme için istikrarlı internet bağlantısı ve bir bilgisayar gerekir. Ağda ASIC’ler baskındır.
 
 ### Yazılım
-- **İşletim Sistemi:** Windows 10/11, Linux (kararlılık için Ubuntu önerilir).
+
+- **İşletim Sistemi:** Windows 10/11 veya Linux (istikrar için Ubuntu önerilir).
 - **Madencilik Yazılımı:**
-  - GPU'lar için: lolMiner (AMD/NVIDIA destekler), GMiner veya miniZ (NVIDIA odaklı). Resmî GitHub depolarından indirin (ör., github.com/Lolliedieb/lolMiner-releases).
-  - ASIC'ler için: Üreticinin yerleşik bellenimini/panosunu kullanın (ör., Bitmain'in web arayüzü).
-- **Cüzdan:** Ödemeleri almak için bir Zcash cüzdanı. Önerilenler:
-  - Korumalı (gizli): ZODL Wallet, Zingo (Mobil/Masaüstü), Zkool (mobil/masaüstü).
-  - Şeffaf (daha kolay ancak daha az gizli): Edge Wallet.
-  - [wallets](https://zechub.wiki/wallets) adresinden indirin. Havuz destekliyorsa gizlilik için korumalı bir adres (şununla başlar: 'zs') oluşturun.
+  - ASIC’ler için: Üreticinin yerleşik yazılımını/gösterge panelini kullanın (ör. Bitmain web arayüzü).
+  - GPU’lar için: lolMiner (AMD/NVIDIA destekler), GMiner veya miniZ (NVIDIA odaklı). Resmî GitHub depolarından indirin (ör. github.com/Lolliedieb/lolMiner-releases).
+- **Cüzdan:** Ödeme almak için bir Zcash cüzdanı. Önerilenler:
+  - Korumalı / birleşik: ZODL Wallet, Zingo (mobil/masaüstü), Zkool (mobil/masaüstü).
+  - Havuz destekliyorsa, korumalı ödemeler için birleşik adresi (`u1…`) tercih edin.
+  - Şeffaf (`t1…`) adresler daha basittir, ancak gizlilikleri daha düşüktür — vakit kaybetmeden korumalı adreslere aktarın.
+  - [wallets](/using-zcash/wallets) adresinden indirin. Kurtarma ifadenizi güvenli bir şekilde yedekleyin.
 
 ### Diğer
-- Elektrik: Maliyetleri hesaplayın. GPU'lar kart başına 150-300 W; ASIC'ler 1000 W+ kullanır.
-- Antivirüs: Madencileri tehdit olarak işaretleyebileceğinden kurulum sırasında devre dışı bırakın.
 
-## Bir Madencilik Havuzuna Katılmak İçin Adım Adım Rehber
+- **Elektrik:** Maliyetleri dikkatlice hesaplayın. Bir Z15 Pro sürekli olarak yaklaşık 2,8 kW güç çeker.
+- **Antivirüs:** Madencileri tehdit olarak işaretleyebileceğinden kurulum sırasında devre dışı bırakın.
+- **Gizlilik notları:** Yeni çıkarılan coin’lerin zincir üstünde satın alma geçmişi yoktur. Zincir dışı sinyaller (donanım satın alma kayıtları, elektrik faturaları, havuza bağlanan IP adresi) yine de mevcut olabilir. Uygulanabilir olduğunda, hesap gerektirmeyen havuzları ve korumalı ödemeleri tercih edin.
 
-### Adım 1: Zcash Cüzdanınızı Kurun
-1. Resmî Zcash web sitesi [wallets](https://zechub.wiki/wallets) üzerinden bir cüzdan indirin ve kurun.
-2. Yeni bir cüzdan oluşturun ve seed ifadenizi güvenli biçimde yedekleyin.
-3. Bir alıcı adresi oluşturun (gizlilik için tercihen korumalı). Örneğin, `zs1exampleaddress...` şeklinde not edin.
-4. Şeffaf bir adres (şununla başlar: 't') kullanıyorsanız daha basittir ancak daha az gizlilik sunar.
+## Madencilik Havuzuna Katılmak İçin Adım Adım Rehber
 
-### Adım 2: Donanımınızı Hazırlayın
-- GPU'lar için:
-  1. GPU'ları bilgisayarınıza takın ve sürücüleri güncelleyin (NVIDIA: GeForce Experience; AMD: Radeon Software).
-  2. Deneyimliyseniz hız aşırtma yapın (kararlılık için MSI Afterburner kullanın; verimlilik için +100-200 çekirdek saati, -500 bellek hedefleyin).
-- ASIC'ler için:
-  1. ASIC'i güce ve Ethernet'e bağlayın.
-  2. Advanced IP Scanner gibi bir araçla veya üreticinin uygulamasıyla IP adresini bulun.
-  3. Web panosuna erişin (ör. tarayıcıya IP'yi girin, varsayılan giriş: Bitmain için root/root).
+### 1. Adım: Zcash Cüzdanınızı Kurun
 
-**Uyarı:** Uygun havalandırma sağlayın; madencilik ısı üretir. Test etmek için küçük başlayın.
+1. Resmî Zcash web sitesi [wallets](/using-zcash/wallets) üzerinden bir cüzdan indirip yükleyin.
+2. Yeni bir cüzdan oluşturun ve kurtarma ifadenizi güvenli bir şekilde yedekleyin.
+3. Bir alım adresi oluşturun. Havuz destekliyorsa, korumalı ödemeler için birleşik (`u1…`) bir adresi tercih edin. Adresi not edin.
+4. Şeffaf bir adres (`t1…`) kullanıyorsanız, bunu yalnızca madencilik için kullanın ve fonları vakit kaybetmeden korumalı adreslere aktarın.
 
-### Adım 3: Bir Madencilik Havuzu Seçin ve Katılın
-Madencilik havuzları işi dağıtır ve ödülleri katkıda bulunduğunuz hash oranına göre paylaşır. Ücretlere (%0-2), minimum ödeme tutarına (0.01-0.1 ZEC), konuma (düşük ping) ve güvenilirliğe göre seçim yapın.
+### 2. Adım: Donanımınızı Hazırlayın
 
-**Önerilen Havuzlar (Hash Oranı, Ücretler ve İncelemelere Göre):**
-- **2Miners (zec.2miners.com)**: %1 ücret, PPLNS ödeme, GPU/ASIC/NiceHash desteği. Yüksek hash oranı (~1.17 GSol/s), güvenilir sunucular.
-- **F2Pool (zec.f2pool.com)**: %2 ücret, PPS+ ödeme, çoklu coin desteği. Büyük havuz (~2.57 GSol/s).
-- **ViaBTC (zec.viabtc.com)**: %2 ücret (PPS+), kullanıcı dostu pano, küresel sunucular.
-- **AntPool (zec.antpool.com)**: %1 ücret, Bitmain'den, ASIC'ler için iyi (~494 MSol/s).
-- **Foundry Zcash Pool (foundrydigital.com/foundry-zcash-pool/)**: Foundry Digital tarafından sunulan profesyonel Zcash madencilik havuzu. PPLNS ödemeleri kullanır, şeffaf ödül takibi ve kurumsal düzeyde destek sunar. Kurumsal ve büyük ölçekli ASIC madencileri için en uygunudur; hesap doğrulaması gerektirir.
-- **Sovright (mining.sovright.com)**: Stratum V2 üzerine kurulu bir Zcash havuzu, şu anda herkese açık testnet olarak çalışmaktadır. Henüz canlı ZEC ödemesi yoktur; bu nedenle bir kazanç kaynağı yerine kurulumunuzu test etmenin yolu olarak değerlendirin. Ayrıntılar için aşağıdaki özel bölüme bakın.
-- Diğerleri: Kryptex Pool, Luxor (gerçek zamanlı istatistikler için poolwatch.io/coin/zcash adresine bakın).
+**ASIC’ler için:**
 
-1. Havuzun web sitesini ziyaret edin ve bir hesap oluşturun (2Miners gibi bazıları için e-posta veya kayıt gerekmez).
-2. Ödemeler için ayarlardan Zcash cüzdan adresinizi ekleyin.
-3. Havuzun stratum sunucusunu (ör. zec.2miners.com:1010) ve portunu not edin.
+1. ASIC’i uygun bir 200–240 V elektrik devresine ve Ethernet’e bağlayın.
+2. Bir ağ tarayıcısı veya üreticinin aracıyla IP adresini bulun.
+3. Web gösterge paneline erişin (varsayılan kimlik bilgileri genellikle root/root olur — bunları değiştirin).
 
-### Adım 4: Madencilik Yazılımını Kurun ve Yapılandırın
-- GPU'lar için (Örnek: Windows/Linux üzerinde lolMiner):
-  1. lolMiner'ı GitHub adresinden indirin (en son sürüm, ör. 1.88).
-  2. Bir klasöre çıkarın.
-  3. Yapılandırma içeren bir toplu iş dosyası (start.bat) oluşturun:
-     ```
-     lolMiner.exe --coin ZEC --pool zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
-     ```
-     - `YOUR_WALLET_ADDRESS` ifadesini ZEC adresinizle değiştirin.
-     - `WORKER_NAME`: Rig'iniz için bir ad (ör. Rig1).
-     - AB sunucuları için: eu.zec.2miners.com:1010.
-  4. Toplu iş dosyasını çalıştırın. Havuzla bağlantı kuracak ve madenciliğe başlayacaktır.
-- ASIC'ler için (Örnek: Bitmain Antminer):
-  1. Web panosunda oturum açın.
-  2. Miner Configuration bölümüne gidin.
-  3. Havuz ayrıntılarını ekleyin:
-     - URL: stratum+tcp://zec.2miners.com:1010
-     - Kullanıcı adı: YOUR_WALLET_ADDRESS.WORKER_NAME
-     - Parola: x (veya boş).
-  4. Kaydedin ve madenciyi yeniden başlatın.
-- Diğer yazılımlar için (ör. GMiner):
-  ```
-  miner.exe --algo 125_4 --server zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
-  ```
+**GPU’lar için (yalnızca hobi amaçlı):**
 
-**Test:** 10-15 dakika çalıştırın; kabul edilen paylar ve hash oranı için konsolu kontrol edin.
+1. GPU’ları bilgisayarınıza takın ve sürücüleri güncelleyin (NVIDIA: GeForce Experience; AMD: Radeon Software).
+2. Deneyiminiz varsa hız aşırtma yapın (istikrar için MSI Afterburner kullanın; verimlilik amacıyla çekirdek saat hızını +100-200, bellek saat hızını -500 olarak ayarlamayı deneyin).
 
-### Adım 5: Madenciliği Başlatın ve İzleyin
-1. Madenciyi başlatın: havuza bağlanacak ve pay göndermeye başlayacaktır.
-2. Şunlar aracılığıyla izleyin:
-   - Havuz panosu: Hash oranını, ödenmemiş bakiyeyi ve istatistikleri görmek için cüzdan adresinizi girin.
-   - Yazılım konsolu: Hataları, sıcaklığı izleyin (80 derece C'nin altında tutun).
-   - Araçlar: Uzaktan rig yönetimi için HiveOS veya SimpleMining OS kullanın.
-3. Ödemeler: Çoğu havuz minimum tutara ulaştığınızda otomatik ödeme yapar (ör. 0.05 ZEC). Havuz kurallarını kontrol edin.
+> **Uyarı:** Yeterli havalandırma olduğundan emin olun. Madencilik ciddi miktarda ısı üretir. Test etmek için küçük başlayın.
 
-   
-![Zcash Mining Monitoring Setup](/content-images/zcashMining-5ca0019c17.webp)
+### 3. Adım: Bir Madencilik Havuzu Seçin ve Katılın
 
+Madencilik havuzları, işi dağıtır ve ödülleri sağladığınız hash gücüne göre paylaşır. Ücretlere (genellikle %0–3), ödeme yöntemine, minimum ödeme tutarına, korumalı/birleşik adres desteğine, sunucu konumuna (düşük gecikme), güvenilirliğe ve hesap ya da KYC gerekip gerekmediğine göre seçim yapın.
 
-### Foundry Zcash Havuzunu İzleme
+**Topluluğun kullandığı havuzlar.** Ücretler, minimum ödeme tutarları ve kurallar değişebilir — her havuzun sitesinden doğrulayın:
 
-Foundry Zcash Pool kullanıcıları için:
+- **2Miners** (zec.2miners.com): ~%1 ücret, PPLNS (tek başına madencilik seçeneği mevcut), kayıt gerekmez.
+- **F2Pool** (zec.f2pool.com): PPS+ tarzı ödeme, birden fazla coin desteği.
+- **ViaBTC** (zec.viabtc.com): PPS+/PPLNS seçenekleri, dünya genelinde sunucular.
+- **AntPool** (zec.antpool.com): Bitmain ile ilişkili, ASIC’lere uygun.
+- **Foundry Zcash Pool** (foundrydigital.com/foundry-zcash-pool/): Foundry Digital tarafından işletilen profesyonel Zcash madencilik havuzu. PPLNS ödemeleri kullanır, şeffaf ödül takibi ve kurumsal düzeyde destek sunar. Kurumsal ve büyük ölçekli ASIC madencilerine en uygun seçenektir; hesap doğrulaması gerektirir.
+- **Luxor**: FPPS seçenekleri bulunan köklü bir havuz.
+- **Sovright** (mining.sovright.com): Stratum V2 üzerine kurulmuş ve herkese açık bir testnet olarak işletilen Zcash havuzu. Henüz gerçek ZEC ödemesi yapılmıyor; bu nedenle gelir kaynağı olarak değil, kurulumunuzu test etmenin bir yolu olarak değerlendirin. Ayrıntılar için aşağıdaki özel bölüme bakın.
+- Diğerleri: Kryptex Pool, Sluicey ve hesap gerektirmeyen daha küçük seçenekler.
 
-- Madenci performansını Foundry havuz panosu üzerinden izleyin.
-- Kontrol edin:
-  - Aktif çalışanlar
-  - Bildirilen hashrate
+Önce hesap gerektirmeyen / KYC’siz havuzları (korumalı coinbase veya `u1` ödemesi sunan seçenekler dâhil) listeleyen, gizlilik odaklı bir rehber için [minezec.org/pools](https://minezec.org/pools/) adresine bakın. Merkeziyetsizliği desteklemek için uygulanabilir olduğunda daha küçük havuzları tercih edin. Güncel Stratum uç noktalarını, ücretleri ve ödeme kurallarını daima havuzun kendi sitesinden doğrulayın.
+
+1. Havuzun web sitesini ziyaret edin (veya hesap gerektirmeyen havuzlar için Stratum adresini not edin).
+2. Gerekliyse hesap oluşturun; değilse doğrudan cüzdan adresinizi kullanın.
+3. Ödemeler için Zcash cüzdan adresinizi ekleyin.
+4. Bölgeniz için havuzun Stratum sunucusunu ve portunu not edin.
+
+### 4. Adım: Madencilik Yazılımını Yükleyip Yapılandırın
+
+**ASIC’ler için (örnek: Bitmain Antminer):**
+
+1. Web gösterge paneline giriş yapın.
+2. Miner Configuration bölümüne gidin.
+3. Havuz bilgilerini ekleyin:
+   - URL: `stratum+tcp://zec.2miners.com:1010` (veya havuzun önerdiği uç nokta)
+   - Kullanıcı adı: `YOUR_WALLET_ADDRESS.WORKER_NAME`
+   - Parola: `x` (veya havuzun belirttiği değer)
+4. Kaydedin ve madenciyi yeniden başlatın.
+
+**GPU’lar için (örnek: lolMiner):**
+
+```bash
+lolMiner.exe --coin ZEC --pool zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
+```
+
+`YOUR_WALLET_ADDRESS` yerine ZEC adresinizi yazın ve bir çalışan adı belirleyin. Varsa bölgesel sunucuları kullanın (ör. `eu.zec.2miners.com:1010`).
+
+**Diğer yazılımlar için (ör. GMiner):**
+
+```bash
+miner.exe --algo 125_4 --server zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
+```
+
+**Test:** 10–15 dakika çalıştırın; kabul edilen payları ve hash gücünü konsoldan kontrol edin.
+
+### 5. Adım: Madenciliği Başlatın ve İzleyin
+
+1. Madenciyi başlatın: Havuza bağlanıp pay göndermeye başlayacaktır.
+2. Şu yollarla izleyin:
+   - Havuz gösterge paneli (hesap gerektirmeyen havuzlarda cüzdan adresinizi arayın): Hash gücü, ödenmemiş bakiye ve istatistikler.
+   - Yazılım konsolu veya ASIC gösterge paneli: Hatalar, sıcaklık (üreticinin belirlediği sınırlar içinde tutun).
+   - Araçlar: Uzaktan sistem yönetimi için HiveOS veya SimpleMining OS kullanın.
+3. Ödemeler: Çoğu havuz, minimum tutara (ör. 0,05 ZEC) ulaştığınızda otomatik ödeme yapar. Havuzun kurallarını kontrol edin.
+
+## Foundry Zcash Havuzunu İzleme
+
+Foundry Zcash Havuzu kullanıcıları için:
+
+- Madenci performansını Foundry havuz gösterge panelinden izleyin.
+- Şunları kontrol edin:
+  - Etkin çalışanlar
+  - Bildirilen hash gücü
   - Kabul edilen paylar
   - Tahmini ödüller
   - Ödeme durumu
 
-Foundry, PPLNS ödül modelini kullandığı için madencilik ödülleri yalnızca anlık hash oranına değil, havuzun ödül penceresi boyunca katkıda bulunulan paylara bağlıdır.
+Foundry, PPLNS ödül modeli kullandığından, madencilik ödülleri yalnızca anlık hash gücüne değil, havuzun ödül döneminde sağlanan paylara bağlıdır.
 
 Önerilen izleme uygulamaları:
-- ASIC kontrol panelindeki hashrate'i Foundry'nin raporladığı hashrate ile karşılaştırın.
-- Reddedilen payları, eskimiş payları veya bağlantı kararsızlığını inceleyin.
-- Kesinti süresi gönderilen payları ve olası ödülleri azalttığından, ağ bağlantısını kararlı tutun.
+
+- ASIC gösterge panelindeki hash gücünü Foundry tarafından bildirilen hash gücüyle karşılaştırın.
+- Reddedilen veya zaman aşımına uğramış payları ya da bağlantı kararsızlığını araştırın.
+- Kesintiler gönderilen payları ve olası ödülleri azalttığından, ağ bağlantısını istikrarlı tutun.
+
+## Hash Gücü Edinmenin Diğer Yolları
+
+- **Barındırılan madencilik:** Makine size aittir; tesis güç, soğutma ve çoğu zaman onarımlarla ilgilenir. Havuzu ve ödeme adresini yine siz seçersiniz. [minezec.org barındırılan madencilik](https://minezec.org/hosting/) sayfasına bakın.
+- **Hash gücü kiralama:** Bir pazaryerinden Equihash hash gücü kiralayıp bunu bir havuza yönlendirin. Donanımı barındırmanız gerekmez, ancak maliyetler kazancı aşabilir ve fiyatlar değişebilir. [minezec.org hash gücü kiralama](https://minezec.org/rental/) sayfasına bakın.
 
 ## Sovright: Testnet Havuzu ve Aktarım Ağı
 
-Sovright (sovright.com), bir Stratum V2 madencilik havuzu ve ayrı bir blok aktarım ağı işletir. Farklı işleri vardır, bu yüzden aşağıda ayrı ayrı ele alınmıştır.
+Sovright (sovright.com), Stratum V2 madencilik havuzu ve ayrı bir blok aktarım ağı işletir. Bunlar farklı işler yaptığından, aşağıda ayrı ayrı ele alınmıştır.
 
 ### Madencilik Havuzu (mining.sovright.com)
 
-Sovright'nin havuzu, mainnet üzerinde değil, herkese açık bir Zcash testnet'inde (NU6, Stratum V2) çalışır. Testnet gerçek ZEC ödemesi yapmaz. Bunu kazanç elde etmek için değil, madenci yapılandırmanızı test etmek için kullanın.
+Sovright havuzu ana ağda değil, herkese açık bir Zcash test ağında (NU6, Stratum V2) çalışır. Test ağı gerçek ZEC ödemesi yapmaz. Madenci yapılandırmanızı test etmek için kullanın; kazanç elde etmek için değil.
 
-- Başlamak için hesap gerekmez. Bir CPU veya ASIC Equihash madencisini havuza yönlendirin; paylarınız canlı panoda görünür.
-- Sovright ayrıca, yalnızca havuzun işlerini almak yerine kendi blok şablonlarını seçmek isteyen madenciler için açık kaynaklı bir Stratum V2 proxy yayımlar:
+- Başlamak için hesap gerekmez. Bir CPU veya ASIC Equihash madencisini havuza yönlendirin; paylarınız canlı gösterge panelinde görünür.
+- Sovright, havuzun işlerini olduğu gibi almak yerine kendi blok şablonlarını seçmek isteyen madenciler için açık kaynaklı bir Stratum V2 proxy’si de yayımlar:
 
-  ```
+  ```bash
   git clone https://github.com/sovright/mining-infra
   cd mining-infra
   cargo build --release -p sovright-v1-stratum-proxy
   ./target/release/sovright-v1-stratum-proxy --listen 0.0.0.0:3334 --upstream 34.28.134.13:3333
   ```
-  Madencinizi doğrudan havuza değil, proxy'ye yönlendirin:
+
+  Madencinizi doğrudan havuza değil, proxy’ye yönlendirin:
+
   ```
   stratum+tcp://<your-proxy-ip>:3334
   ```
-  `yourname.rig1` gibi bir worker adı kullanarak.
-- Sovright'in şeffaflık sayfası, bazı havuzların aksine korumalı işlemleri filtrelemeyen, "tümünü dahil et" politikasını belirtir. Her blok imzalı bir onay alır, böylece politika bağımsız olarak doğrulanabilir.
-- Örnek pano verileri yerine kendi worker'larınızı takip etmek için mining.sovright.com adresinde bir hesap oluşturun (Google veya e-posta ile giriş).
+
+  `yourname.rig1` gibi bir çalışan adı kullanın.
+
+- Sovright şeffaflık sayfasında, korumalı işlemleri filtreleyen bazı havuzların aksine, “tümünü dâhil et” politikası uygulandığı belirtiliyor. Her blok için imzalı bir tasdik yayımlanır; böylece politika bağımsız olarak doğrulanabilir.
+- Örnek gösterge paneli verileri yerine kendi çalışanlarınızı izlemek için mining.sovright.com adresinde hesap oluşturun (Google veya e-posta ile giriş).
 
 ### Aktarım Ağı (relay.sovright.com)
 
-Sovright ayrıca Zcash mainnet üzerinde herkese açık bir blok aktarım ağı işletir. Bir havuz blok bulduğunda, bu bloğun ağın geri kalanına ne kadar hızlı ulaştığı ne sıklıkla yetim kaldığını belirler; yani yayılım yarışını kaybeder ve buna ait ödül kaybedilir. Aktarım, ileri hata düzeltmeli kompakt blok aktarımı kullanarak blokları dört bölge arasında iletir.
+Sovright ayrıca Zcash ana ağında herkese açık bir blok aktarım ağı işletir. Bir havuz blok bulduğunda, bu bloğun ağın geri kalanına ne kadar hızlı ulaştığı, bloğun ne sıklıkta yetim kaldığını belirler. Yani blok yayılma yarışını kaybeder ve ödülü alınamaz. Aktarım ağı, ileri hata düzeltmeli kompakt blok aktarımını kullanarak blokları dört bölgeye iletir.
 
-Herkese açık pano etkisini canlı gösterir: aktarıma bağlı bölgeler yeni blokları, düz eşten eşe dedikodunun aldığı sürenin yarısından çok daha kısa sürede görür ve pano ağın canlı yetim oranını takip eder.
+Herkese açık gösterge paneli bu etkiyi canlı olarak gösterir: Aktarım ağına bağlı bölgeler yeni blokları, sıradan eşler arası dedikodunun gerektirdiği sürenin yarısından çok daha kısa sürede görür. Gösterge paneli ayrıca ağın canlı yetim blok oranını da izler.
 
-Bu, bireysel madenciler için değil, havuz operatörleri için altyapıdır. Sovright'nin açık kaynaklı `mining-infra` deposu, bulunan blokları yerel P2P'den daha hızlı bir şekilde mesh ağa yaymak için bir `submitblock` aktarım ağ geçidini belgeler. Bağlanmak için aktarım eş adresleri ve bir kimlik doğrulama anahtarı almak üzere doğrudan Sovright ile iletişime geçin (support@sovright.com).
+Bu altyapı, bireysel madenciler için değil, havuz işletmecileri içindir. Sovright açık kaynaklı mining-infra deposunda, bulunan blokları yerel eşler arası bağlantıdan daha hızlı şekilde ağa yaymak için kullanılan submitblock aktarım ağ geçidi belgelenmiştir. Bağlanmak için aktarım ağı eş adreslerini ve bir kimlik doğrulama anahtarını almak üzere doğrudan Sovright ile iletişime geçin (support@sovright.com).
 
+## Kendi Zebra düğümünüzde madencilik
 
-## Kendi Zebra düğümünüze karşı madencilik
+Yukarıdaki her şey, madencinizi başka birinin havuzuna yönlendiriyor. Diğer seçenek, düğümü kendiniz çalıştırıp madencilik yazılımınızın ondan iş istemesini sağlamaktır. zcashd 18 Temmuz 2026'da durdurulduğundan, bu bölümün ele aldığı düğüm [Zebra](/zcash-tech/zebra-full-node) anlamına gelir.
 
-Yukarıdaki her şey madencinizi başka birinin havuzuna yönlendirir. Diğer yol ise bir düğümü kendiniz çalıştırmak ve madencilik yazılımınızın ondan iş istemesini sağlamaktır. zcashd 18 Temmuz 2026'da durduğundan, bu, bu bölümün ele aldığı düğüm olan [Zebra](/zcash-tech/zebra-full-node) anlamına gelir.
+Zebra'ın görevi küçük ve belirgindir: blok şablonları oluşturur ve RPC arayüzü üzerinden çözülen blokları kabul eder. Hash hesaplamasını madencilik yazılımı yapar; ödülleri birden fazla madenci arasında paylaştırma işi ise havuz yazılımına aittir. Tek başınıza madencilik yaparken bir blok bulup bulamayacağınız, ağın hash oranındaki payınıza bağlıdır; bu bölüm bunu tahmin etmeye çalışmaz. Bu nedenle bu sayfanın giriş kısmında çoğu kullanıcıya tek başına madencilik önerilmemektedir.
 
-Zebra'nin görevi küçük ve özeldir: blok şablonları oluşturur ve RPC arayüzü üzerinden çözülmüş blokları kabul eder. Hash işlemi madencilik yazılımı tarafından yapılır ve ödüllerin birden fazla madenci arasında paylaşılması havuz yazılımının işidir. Tek başına madenciliğin bir blok bulup bulamayacağı, bu bölümün tahmin etmeye çalışmadığı ağ hash oranındaki payınıza bağlıdır. Bu nedenle bu sayfanın girişi, çoğu kullanıcı için solo madenciliği önermez.
+Adımlar, 8 Ekim 2026 itibarıyla geçerli olan iki Zebra Book sayfasını izliyor: [ZcashZebra](https://zebra.zfnd.org/user/mining.html) ile Madencilik ve [Zebra ile Docker](https://zebra.zfnd.org/user/mining-docker.html)'te Madencilik. Anahtar adları ve varsayılan değerler sürümler arasında değiştiğinden, bunlara güvenmeden önce Book'u kontrol edin.
 
-Adımlar, 8 Ekim 2026 itibarıyla iki Zebra Book sayfasını, [Mining Zcash with Zebra](https://zebra.zfnd.org/user/mining.html) ve [Mining with Zebra in Docker](https://zebra.zfnd.org/user/mining-docker.html) sayfalarını izler. Anahtar adları ve varsayılanlar sürümler arasında değişir; bu nedenle birine güvenmeden önce Book'u kontrol edin.
+### Ödülün gönderileceği adresi ayarlayın
 
-### Ödülü alan adresi ayarlayın
-
-Varsayılan ayarlarla bir yapılandırma dosyası oluşturun, ardından düzenleyin:
+Varsayılan ayarlarla bir yapılandırma dosyası oluşturun, ardından dosyayı düzenleyin:
 
 ```bash
 mkdir -p ~/.config
 zebrad generate -o ~/.config/zebrad.toml
 ```
 
-Bir madenci adresi gereklidir ([Book: Miner address](https://zebra.zfnd.org/user/mining.html#miner-address)):
+Bir madenci adresi gereklidir ([Book: Madenci adresi](https://zebra.zfnd.org/user/mining.html#miner-address)):
 
 ```toml
 [mining]
 miner_address = "YOUR_ADDRESS"
 ```
 
-Zebra şeffaf bir P2PKH veya P2SH adresini, bir Sapling adresini ya da bir Unified Address kabul eder. Birden fazla alıcısı olan bir Unified Address için Book, Zebra'nin tek bir alıcıya ödeme yaptığını, "önce Orchard, sonra Sapling, ardından şeffaf"ı tercih ettiğini söyler.
+Zebra şeffaf bir P2PKH veya P2SH adresini, bir Sapling adresini ya da Birleşik Adres'i (Unified Address) kabul eder. Birden fazla alıcısı olan Birleşik Adres için Book, Zebra'ın tek bir alıcıya ödeme yaptığını ve “önce Orchard, ardından Sapling, sonra da şeffaf alıcıyı tercih ettiğini” belirtir.
 
-Aynı `[mining]` bölümüne iki isteğe bağlı anahtar eklenir:
+Aynı `[mining]` bölümüne iki isteğe bağlı anahtar eklenebilir:
 
-| Anahtar | Ne yapar | Sınır |
+| Anahtar | İşlevi | Sınır |
 |---|---|---|
-| `extra_coinbase_data` | Madenciliğini yaptığınız her bloğun coinbase girdisine, Zebra'nin kendi işaretçisinden ([Book](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) sonra havuz adı gibi herkese açık bir etiket ekler | 86 bayt. Bunun üzerinde, "Zebra başlamayı reddeder" |
-| `miner_memo` | Ödül çıktısına korumalı bir not ekler. `extra_coinbase_data`'nin aksine herkese açık değildir: yalnızca alıcı adresin görüntüleme anahtarına sahip biri onu okuyabilir ([Book](https://zebra.zfnd.org/user/mining.html#miner-memo)) | 512 bayt. Yalnızca ödül korumalı bir alıcıya gittiğinde çalışır. Şeffaf bir adresle "sessizce etkisiz kalır" |
+| `extra_coinbase_data` | Madenciliğini yaptığınız her bloğun coinbase girdisine, Zebra'ın kendi işaretçisinden sonra havuz adı gibi herkese açık bir etiket ekler ([Book](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | 86 bayt. Bu sınır aşılırsa “Zebra başlamayı reddeder” |
+| `miner_memo` | Ödül çıktısına korumalı bir memo ekler. `extra_coinbase_data`'dan farklı olarak bu herkese açık değildir: yalnızca alıcı adresin görüntüleme anahtarına (viewing key) sahip biri okuyabilir ([Book](https://zebra.zfnd.org/user/mining.html#miner-memo)) | 512 bayt. Yalnızca ödül korumalı bir alıcıya gönderildiğinde çalışır. Şeffaf adres kullanıldığında “sessizce etkisiz kalır” |
 
-### RPC portunu açın
+### RPC bağlantı noktasını açın
 
-Madencilik yazılımı Zebra ile JSON-RPC üzerinden konuşur; dinlemesi için bir adres vermediğiniz sürece kapalı kalır ([Book: RPC section](https://zebra.zfnd.org/user/mining.html#rpc-section)):
+Madencilik yazılımı, JSON-RPC üzerinden Zebra ile iletişim kurar. Dinleyeceği bir adres belirtmediğiniz sürece bu bağlantı kapalı kalır ([Book: RPC bölümü](https://zebra.zfnd.org/user/mining.html#rpc-section)):
 
 ```toml
 [rpc]
 listen_addr = "127.0.0.1:8232"
 ```
 
-8232, Mainnet'teki standart RPC portudur. `127.0.0.1` portu yalnızca aynı makineden erişilebilir tutar.
+Mainnet'te standart RPC bağlantı noktası 8232'dir. `127.0.0.1`, bu bağlantı noktasına yalnızca aynı makineden erişilebilmesini sağlar.
 
-Zebra 2.0.0'dan beri bir çerez, RPC portunu zcashd'nin kullandığına benzer bir yöntemle korur. Zebra, RPC uç noktası başladığında çerezi yazar ve kapatılırken siler. Varsayılan olarak dosya Zebra'nin önbellek dizininde bulunur; örneğin Linux üzerinde `/home/user/.cache/zebra/.cookie`, ve tek bir satır içerir:
+Zebra 2.0.0 sürümünden beri RPC bağlantı noktası, zcashd'ın kullandığı yönteme benzer bir çerezle korunuyor. RPC uç noktası başlatıldığında Zebra çerezi yazar, kapanırken de siler. Varsayılan olarak dosya Zebra önbellek dizininde bulunur; örneğin Linux üzerinde `/home/user/.cache/zebra/.cookie` konumundadır ve tek satır içerir:
 
 ```text
 __cookie__:PASSWORD
 ```
 
-`rpc.cookie_dir` dosyayı taşır. `rpc.enable_cookie_auth = false` denetimi ve bununla birlikte RPC portunun sahip olduğu tek kimlik doğrulamayı kapatır: böylece porta erişebilen her şey onu çağırabilir.
+`rpc.cookie_dir` dosyanın konumunu değiştirir. `rpc.enable_cookie_auth = false` denetimi kapatır; böylece RPC bağlantı noktasındaki tek kimlik doğrulama yöntemini de devre dışı bırakır. Bu durumda bağlantı noktasına erişebilen herkes buraya istek gönderebilir.
 
-### Zebra'yi başlatın ve eşitlenmesini bekleyin
+### Zebra'ı başlatın ve eşitlenmesini bekleyin
 
 ```bash
 zebrad
 ```
 
-Zebra yapılandırmayı varsayılan konumdan okur. Başka bir dosya kullanmak için `-c /path/to/zebrad.toml` geçirin. Eşitlemenin bitmesini bekleyin. Tamamladığında günlükte `sync_percent=100.000%` görünür ([Book: Running zebra](https://zebra.zfnd.org/user/mining.html#running-zebra)). Donanım ve disk alanı için [Zebra Full Node](/zcash-tech/zebra-full-node) bölümüne bakın.
+Zebra yapılandırmayı varsayılan konumdan okur. Başka bir dosya kullanmak için `-c /path/to/zebrad.toml` seçeneğini iletin. Eşitlemenin tamamlanmasını bekleyin. Tamamlandığında günlükte `sync_percent=100.000%` görünür ([Book: Zebra'yı çalıştırma](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Zebra Tam Düğüm](/zcash-tech/zebra-full-node), donanım ve disk alanı gereksinimlerini açıklar.
 
-### getblocktemplate ile kontrol edin
+### getblocktemplate ile denetleyin
 
-`getblocktemplate`, madencilik yazılımının iş almak için yaptığı çağrıdır; dolayısıyla aynı zamanda en hızlı testtir ([Book: Testing the setup](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Çerez dosyanızın içeriğini `__cookie__:PASSWORD` yerine koyun:
+`getblocktemplate`, madencilik yazılımının iş almak için yaptığı çağrıdır; bu nedenle en hızlı denetim yöntemidir ([Book: Kurulumu test etme](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Çerez dosyanızın içeriğini `__cookie__:PASSWORD` yerine koyun:
 
 ```bash
 curl --silent --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblocktemplate", "params": [] }' -H 'Content-type: application/json' http://__cookie__:PASSWORD@127.0.0.1:8232/ | jq
 ```
 
-Çalışan bir kurulum, bir madencinin ihtiyaç duyduğu alanlar arasında `previousblockhash`, `coinbasetxn`, `target` ve `height` bulunan bir `result` nesnesi döndürür. `extra_coinbase_data` ayarlarsanız Book, etiketinizi `coinbasetxn.data` içinde nasıl bulacağınızı açıklar.
+Çalışan bir kurulum, madencinin ihtiyaç duyduğu alanları içeren bir `result` nesnesi döndürür. Bu alanlar arasında `previousblockhash`, `coinbasetxn`, `target` ve `height` bulunur. `extra_coinbase_data` ayarını yaptıysanız Book, etiketinizi `coinbasetxn.data` içinde nasıl bulacağınızı açıklar.
 
-### Madencilik yazılımınızı buna yönlendirin
+### Madencilik yazılımınızı bu düğüme yönlendirin
 
-Madencilik veya havuz yazılımınıza RPC uç noktasını, `127.0.0.1:8232`'yi ve çerezdeki kullanıcı adı ile parolayı verin. Book, Zebra'nin "çoğu madencilik havuzu yazılımını çalıştırmak için gereken RPC yöntemlerini desteklediğini" söyler ([Book: Run a mining pool](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
+Madencilik veya havuz yazılımınıza RPC uç noktasını, `127.0.0.1:8232` değerini ve çerezdeki kullanıcı adıyla parolayı verin. Book, Zebra'ın “çoğu madencilik havuzu yazılımını çalıştırmak için gereken RPC yöntemlerini desteklediğini” belirtir ([Book: Madencilik havuzu çalıştırma](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
 
 Yazılım seçmeden önce Book'tan iki not:
 
-- **s-nomp yalnızca test içindir.** Book, s-nomp kurulumunu "deneysel" olarak adlandırır ve s-nomp'un "NU5 ile uyumlu olmadığını, dolayısıyla bazı madencilik işlevlerinin devre dışı bırakıldığını" söyler. [Testnet guide](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) ayrıca s-nomp'un "NU5 veya daha sonraki ağ yükseltmeleri için resmî olarak güncellenmediğini" ekler ve üretim madencilerini güncel yükseltmeleri destekleyen havuz yazılımına yönlendirir.
-- **Zebra hazır bir yığın sunar.** Zebra deposunda, [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining) içindeki bir Docker Compose kurulumu, Zebra'yi bir madencilik havuzuyla ve isterseniz bir CPU madencisiyle birlikte başlatır. İçindeki havuz s-nomp'tur ve siz değiştirmediğiniz sürece Testnet'te başlar; bu nedenle bunu bileşenleri öğrenmenin bir yolu olarak değerlendirin.
+- **s-nomp yalnızca test amaçlıdır.** Book, s-nomp kurulumunu “deneysel” olarak nitelendiriyor ve s-nomp'un “NU5 ile uyumlu olmadığını, bu nedenle bazı madencilik işlevlerinin devre dışı olduğunu” belirtiyor. [Testnet kılavuzu](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) ayrıca s-nomp'un “NU5 veya sonraki ağ yükseltmeleri için resmî olarak güncellenmediğini” söylüyor ve üretim ortamındaki madenciler için güncel yükseltmeleri destekleyen havuz yazılımlarını öneriyor.
+- **Zebra kullanıma hazır bir yazılım yığını sunar.** Zebra deposunda, [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining) içinde yer alan bir Docker Compose kurulumu bulunur. Bu kurulum, Zebra'ı bir madencilik havuzuyla ve isterseniz bir CPU madencisiyle birlikte başlatır. İçindeki havuz s-nomp'tur ve ayarını değiştirmezseniz Testnet'te başlar; bu nedenle kurulumu bileşenlerin nasıl çalıştığını öğrenmenin bir yolu olarak değerlendirin.
 
-### Docker yolu
+### Docker yöntemi
 
-Book'un en kısa yolu, adres ve RPC portunun ortam değişkenleri olarak geçirildiği `zfnd/zebra` Docker imajıdır ([Book: Mining with Zebra in Docker](https://zebra.zfnd.org/user/mining-docker.html)). Aşağıdaki komut, Book'takinin tek bir değişiklik yapılmış hâlidir: RPC portunu yalnızca ana makinenin loopback adresinde yayımlar, böylece diğer makineler ona erişemez.
+Book'un en kısa yolu, adresi ve RPC bağlantı noktasını ortam değişkenleri olarak ileterek `zfnd/zebra` Docker imajını kullanmaktır ([Book: Zebra ile Docker](https://zebra.zfnd.org/user/mining-docker.html)'te madencilik). Aşağıdaki komut, Book'taki komutun tek bir değişiklik yapılmış hâlidir: RPC bağlantı noktasını yalnızca ana makinenin loopback adresinde yayımlar; böylece diğer makineler bu bağlantı noktasına erişemez.
 
 ```bash
 docker run -d --name zebra_local \
@@ -282,23 +320,32 @@ docker run -d --name zebra_local \
   zfnd/zebra:latest
 ```
 
-Bu, bir Mainnet düğümü başlatır, P2P portunu (8233) Docker ana makinesinde yayımlar ve RPC portunu (8232) yalnızca ana makinenin kendisinden erişilebilir kılar. Çerezi şununla yazdırın:
+Bu komut bir Mainnet düğümü başlatır, P2P bağlantı noktasını (8233) Docker ana makinesinde yayımlar ve RPC bağlantı noktasına (8232) yalnızca ana makinenin kendisinden erişilebilmesini sağlar. Çerezi yazdırmak için:
 
 ```bash
 docker exec -it zebra_local cat /home/zebra/.cache/zebra/.cookie
 ```
 
-- **`0.0.0.0`'yi `ZEBRA_RPC__LISTEN_ADDR` içinde tutun.** Bu, Zebra'nin kapsayıcı içinde dinlediği adrestir. Docker yayımlanmış bir portu kapsayıcının kendi ağ arayüzüne yönlendirir; bu nedenle kapsayıcı içinde `127.0.0.1` üzerinde dinleyen bir Zebra, ana makineden bile bağlantıyı alamaz. `-p` önündeki `127.0.0.1:`, portu ağdan uzak tutan şeydir.
-- **Book'un komutu**, RPC portunu `-p 8232:8232` ile yayımlar; bu da onu ana makinenin her ağ arayüzünde açar.
-- **Testnet üzerinde pratik yapmak için**, `-e ZEBRA_NETWORK__NETWORK="Testnet"` ekleyin, `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232` ayarlayın, `-p 18233:18233` ve `-p 127.0.0.1:18232:18232` yayımlayın ve bir Testnet adresi verin. Bir Mainnet adresi Zebra'nin Testnet'te başlamasını engeller; tersi de geçerlidir.
+- **`0.0.0.0` değerini `ZEBRA_RPC__LISTEN_ADDR` içinde tutun.** Bu, Zebra'ın kapsayıcı içinde dinlediği adrestir. Docker, yayımlanan bir bağlantı noktasını kapsayıcının kendi ağ arayüzüne yönlendirir. Bu nedenle kapsayıcı içinde `127.0.0.1` üzerinde dinleyen bir Zebra, ana makineden gelse bile bağlantıyı almaz. `-p` önündeki `127.0.0.1:`, bağlantı noktasının ağa açılmasını engeller.
+- **Book'taki komut**, RPC bağlantı noktasını `-p 8232:8232` ile yayımlar; bu da ana makinenin tüm ağ arayüzlerinde bağlantı noktasını açar.
+- **Testnet'te deneme yapmak için** `-e ZEBRA_NETWORK__NETWORK="Testnet"` ekleyin, `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232` ayarını yapın, `-p 18233:18233` ve `-p 127.0.0.1:18232:18232` bağlantı noktalarını yayımlayın ve bir Testnet adresi belirtin. Mainnet adresi, Zebra'ın Testnet'te başlamasını engeller; bunun tersi de geçerlidir.
 
-Madencilerin ödemelerini yapmak ve cüzdanı yönetmek bu bölümün kapsamı dışındadır. Cüzdan tarafı için [Zallet](/zcash-tech/zallet) bölümüne bakın.
+Madencilere ödeme yapmak ve cüzdanı yönetmek bu bölümün kapsamı dışındadır. Cüzdan tarafı için [Zallet](/zcash-tech/zallet) sayfasına bakın.
 
-## İpuçları ve En İyi Uygulamalar
-- **Kârlılık:** whattomine.com/coins/166-zec-equihash gibi hesaplayıcıları kullanın. Örnek: Bir RTX 3060 (~300 Sol/s), $50/ZEC seviyesinde günde ~0.001 ZEC kazanır; elektrik için ~$0.50 düşülür.
-- **Gizlilik:** Mevcutsa korumalı havuzları kullanın; adresleri yeniden kullanmaktan kaçının.
-- **Güvenlik:** Güçlü parolalar kullanın; havuzlarda/cüzdanlarda 2FA'yı etkinleştirin. Özel anahtarları asla paylaşmayın.
-- **Sorun Giderme:** Pay yoksa güvenlik duvarını, antivirüsü veya yanlış yapılandırmayı kontrol edin. forum.zcashcommunity.com veya Reddit r/zec gibi forumlara katılın.
-- **Alternatifler:** Kârlı değilse bulut madenciliğini veya diğer coin'lerde staking'i değerlendirin.
-- **Çevresel Not:** Madencilik enerji tüketir; mümkünse yenilenebilir kaynakları kullanın.
-- **Güncellemeler:** Zcash gelişebilir (ör. olası PoS geçişi); haberler için z.cash'i kontrol edin.
+## İpuçları ve en iyi uygulamalar
+
+- **Kârlılık:** Hesaplayıcıları kullanın (WhatToMine, [minezec.org hesaplayıcısı](https://minezec.org/calculator/)). Rakamlar ZEC fiyatına, ağın hash oranına ve elektrik tarifelerine göre değişir. Tahminler için mevcut referans cihaz Z15 Pro'tir.
+- **Gizlilik:** Birleşik (`u1…`) adresleri ve hesap gerektirmeyen havuzları tercih edin. Şeffaf adreslere yapılan ödemeleri hızla korumalı hâle getirin. Adresleri tekrar kullanmaktan kaçının.
+- **Güvenlik:** Güçlü parolalar kullanın; havuzlarda ve cüzdanlarda 2FA'yı etkinleştirin. Özel anahtarlarınızı asla paylaşmayın. ASIC cihazlarının varsayılan kimlik bilgilerini değiştirin.
+- **Sorun giderme:** Pay alınamıyorsa güvenlik duvarını, antivirüsü veya yanlış yapılandırmayı kontrol edin. [forum.zcashcommunity.com](https://forum.zcashcommunity.com) ya da Reddit r/zec gibi forumlara katılın.
+- **İzleme:** ASIC gösterge panelindeki hash oranını havuzun bildirdiği hash oranıyla karşılaştırın. Reddedilen veya eskiyen payları inceleyin. Bağlantının kararlı kalmasını sağlayın.
+- **Çevre:** Madencilik enerji tüketir; mümkünse yenilenebilir kaynaklar kullanın. Soğuk iklimlerde ısıyı yeniden kullanmak maliyetin bir kısmını karşılayabilir.
+- **Güncellemeler:** Zcash gelişmeye devam ediyor. Ağ değişiklikleri için resmî kaynakları kontrol edin.
+
+## İlgili sayfalar
+
+- [Zcash Madencilik Havuzları](/using-zcash/zcash-mining-pools) — havuz listeleri ve karşılaştırmaları
+- [Zcash Para Politikası](/zcash-tech/zcash-monetary-policy) — blok ödülleri ve arz
+- [Cüzdanlar](/using-zcash/wallets) — ödemeler için bir cüzdan seçin
+- [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) — kendi düğümünüzü çalıştırın
+- [minezec.org](https://minezec.org/) — gizlilik odaklı madencilik saha rehberi (evde madencilik, barındırılan madencilik, kiralama, hesapsız havuzlar)

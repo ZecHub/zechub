@@ -2,9 +2,9 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   Exchanges Onye nlekota [Custodial Exchanges]
+# <img src="/content-images/image-2024-02-03-173258092-a5440e5ee2.webp" alt="Alt Text" width="50"/>   Onye nlekota Exchanges
 
-Ironwood bụ pool nke e chebere echebe [shielded] nke bịara na network upgrade nke Julaị 2026. Exchanges ndị na-ejizi naanị t-address Oha [transparent] anaghị emetụ ya aka, ya mere a kara ha dị ka ndị na-adịghị emetụta. Ebe exchange na-ejizi Adreesị akpa ego nke e chebere echebe mana ekwubeghị pool ọ na-eji, ahịrị ahụ na-ekwu nke ahụ kama ịkọ nkọ.
+Ironwood bụ pool nke e chebere echebe [shielded] nke bịara na network upgrade nke ọnwa Julaị 2026. Exchanges ndị na-arụ ọrụ naanị na t-Adreesị akpa ego Oha anaghị emetụ ya aka, ya mere akara ha bụ na nke a anaghị emetụta ha. Mgbe exchange na-arụ ọrụ na Adreesị akpa ego nke e chebere echebe ma ọ gwaghị nke pool ọ na-eji, ahịrị ahụ na-ekwu nke a kama ịkọ nkọ.
 
 ---
 
@@ -15,10 +15,10 @@ Ironwood bụ pool nke e chebere echebe [shielded] nke bịara na network upgrad
 </a>
 
 - Weebụsaịtị: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
-- Ụzọ abụọ: ZEC/BTC
-- Nkwado: Oha
-- Oge nkwụnye ego: Ihe dị ka nkeji 30 (nkwenye 24)
-- Ironwood: Ọ dịghị mkpa, naanị Adreesị akpa ego Oha
+- Nchịkọta abụọ: ZEC/BTC
+- Ihe ọ na-akwado: Oha
+- Oge nkwụnye ego: Ihe dịka nkeji 10 (nkwenye 24)
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___
 
 ### [Backpack](https://backpack.exchange)
@@ -28,10 +28,10 @@ ___
 </a>
 
 - Weebụsaịtị: [Backpack](https://backpack.exchange)
-- Ụzọ abụọ: ZEC/USDC | ZEC-PERP
-- Nkwado: Emeela ka nkwụnye ego na mwepụ ego rụọ ọrụ. Ekwubeghị ụdị Adreesị akpa ego
-- Oge nkwụnye ego: Ekwubeghị
-- Ironwood: Ekwubeghị
+- Nchịkọta abụọ: ZEC/USDC | ZEC-PERP
+- Ihe ọ na-akwado: Enyere ikike nkwụnye ego na iwepụ ego. Ekwughị ụdị Adreesị
+- Oge nkwụnye ego: Ekwughị
+- Ironwood: Ekwughị
 ___
 
 ### [Binance](https://binance.com)
@@ -41,10 +41,10 @@ ___
 </a>
 
 - Weebụsaịtị: [Binance](https://binance.com)
-- Ụzọ abụọ: ALL/ZEC
-- Nkwado: Oha (Nkwụnye ego Adreesị TEX)
-- Oge nkwụnye ego: Nkeji 20
-- Ironwood: Ọ naghị emetụta ya, naanị Adreesị akpa ego Oha
+- Nchịkọta abụọ: ALL/ZEC
+- Ihe ọ na-akwado: Oha (nkwụnye ego Adreesị TEX)
+- Oge nkwụnye ego: Nkeji 10
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___
 
 ### [BitcoinVN](https://bitcoinvn.io)
@@ -54,10 +54,10 @@ ___
 </a>
 
 - Weebụsaịtị: [BitcoinVN](https://bitcoinvn.io)
-- Ụzọ abụọ: BTC/ZEC, ETH/ZEC, USDT/ZEC, XMR/ZEC, LTC/ZEC, DASH/ZEC
-- Nkwado: Oha | Nke e chebere echebe (Nkwụnye ego na mwepụ ego z-address)
-- Oge nkwụnye ego: Ozugbo (Mgbawe na-enweghị Onye nlekota)
-- Ironwood: Ekwubeghị
+- Nchịkọta abụọ: BTC/ZEC, ETH/ZEC, USDT/ZEC, XMR/ZEC, LTC/ZEC, DASH/ZEC
+- Ihe ọ na-akwado: Oha | Nke e chebere echebe (nkwụnye na iwepụ ego na z-Adreesị akpa ego)
+- Oge nkwụnye ego: Ozugbo (Mgbawe na-enweghị onye nlekota)
+- Ironwood: Ekwughị
 ___
 
 ### [Bitfinex](https://bitfinex.com)
@@ -67,10 +67,10 @@ ___
 </a>
 
 - Weebụsaịtị: [Bitfinex](https://bitfinex.com)
-- Ụzọ abụọ: ALL/ZEC
-- Nkwado: Oha
-- Oge nkwụnye ego: Nkeji 25 
-- Ironwood: Ọ naghị emetụta ya, naanị Adreesị akpa ego Oha
+- Nchịkọta abụọ: ALL/ZEC
+- Ihe ọ na-akwado: Oha
+- Oge nkwụnye ego: Nkeji 9
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___
 
 ### [Coinbase](https://coinbase.com)
@@ -80,10 +80,10 @@ ___
 </a>
 
 - Weebụsaịtị: [Coinbase](https://coinbase.com)
-- Ụzọ abụọ: ALL/ZEC
-- Nkwado: Oha
-- Oge nkwụnye ego: Nkeji 150
-- Ironwood: Ọ naghị emetụta ya, naanị Adreesị akpa ego Oha
+- Nchịkọta abụọ: ALL/ZEC
+- Ihe ọ na-akwado: Oha
+- Oge nkwụnye ego: Nkeji 26
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___
 
  ### [Gemini](https://gemini.com)
@@ -93,10 +93,10 @@ ___
 </a>
 
 - Weebụsaịtị: [Gemini](https://gemini.com)
-- Ụzọ abụọ: ALL/ZEC
-- Nkwado: Oha | Mwepụ ego nke e chebere echebe na nke jikọtara ọnụ, Orchard kemgbe Nọvemba 2025
-- Oge nkwụnye ego: Nkeji 50 
-- Ironwood: A na-akwado mwepụ ego nke e chebere echebe, ekwubeghị pool
+- Nchịkọta abụọ: ALL/ZEC
+- Ihe ọ na-akwado: Oha | iwepụ ego nke e chebere echebe na nke jikọtara ọnụ, Orchard kemgbe ọnwa Nọvemba 2025
+- Oge nkwụnye ego: Nkeji 10
+- Ironwood: A na-akwado iwepụ ego nke e chebere echebe, ekwughị pool
 ___
 
 ### [HTX](https://www.htx.com)
@@ -105,13 +105,12 @@ ___
     <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Huobi Logo" width="200" height="100"/>
 </a>
 
-- Weebụsaịtị: [HTX](https://www.htx.com) (nke bụbu Huobi)
-- Ụzọ abụọ: ALL/ZEC
-- Nkwado: Oha
-- Ọnọdụ: ZEC nkwụnye ego na iwepụ ego kwụsịtụrụ ugbu a (dị ka HTX API ọha si dị, Nọvemba 2026); a ka depụtara ahia spot
-- Oge nkwụnye ego: Nkeji 35 
-- Ironwood: Ọ naghị emetụta ya, naanị Adreesị akpa ego Oha
-
+- Weebụsaịtị: [HTX](https://www.htx.com) (nke a na-akpọbu Huobi)
+- Nchịkọta abụọ: ALL/ZEC
+- Ihe ọ na-akwado: Oha
+- Ọnọdụ: A kwụsịla nkwụnye na iwepụ ego ZEC ugbu a (dịka HTX public API si dị, Nọvemba 2026); a ka depụtara ịzụ ahịa spot
+- Oge nkwụnye ego: Nkeji 12
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___
 
 ### [Kraken](https://kraken.com)
@@ -121,10 +120,10 @@ ___
 </a>
 
 - Weebụsaịtị: [Kraken](https://kraken.com)
-- Ụzọ abụọ: ALL/ZEC
-- Nkwado: Oha
-- Oge nkwụnye ego: Nkeji 60
-- Ironwood: Ọ naghị emetụta ya, naanị Adreesị akpa ego Oha
+- Nchịkọta abụọ: ALL/ZEC
+- Ihe ọ na-akwado: Oha
+- Oge nkwụnye ego: Nkeji 21
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___
 
 ### [KuCoin](https://kucoin.com)
@@ -134,23 +133,23 @@ ___
 </a>
 
 - Weebụsaịtị: [KuCoin](https://kucoin.com)
-- Ụzọ abụọ: ALL/ZEC
-- Nkwado: Oha
-- Oge nkwụnye ego: Nkeji 20 
-- Ironwood: Ọ naghị emetụta ya, naanị Adreesị akpa ego Oha
+- Nchịkọta abụọ: ALL/ZEC
+- Ihe ọ na-akwado: Oha
+- Oge nkwụnye ego: Nkeji 7
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___
 
 ## [OKX (nke a na-akpọbu OKEx)](https://www.okx.com)
 
 <a href="https://www.okx.com">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (egosiri n'okpuru aha OKEx ya mbụ)" width="200" height="100"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Official_logo_of_OKEx.png" alt="OKX logo (nke egosiri n'okpuru akara ngosi OKEx mbụ ya)" width="200" height="100"/>
 </a>
 
 - Weebụsaịtị: [OKX](https://www.okx.com)
-- Ụzọ abụọ: ALL/ZEC
-- Nkwado: Oha
-- Oge nkwụnye ego: Nkeji 25 
-- Ironwood: Ọ naghị emetụta ya, naanị Adreesị akpa ego Oha
+- Nchịkọta abụọ: ALL/ZEC
+- Ihe ọ na-akwado: Oha
+- Oge nkwụnye ego: Nkeji 9
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___
 
 ### [Robinhood](https://robinhood.com)
@@ -160,8 +159,8 @@ ___
 </a>
 
 - Weebụsaịtị: [Robinhood](https://robinhood.com)
-- Ụzọ abụọ: USD/ZEC | EUR/ZEC
-- Nkwado: Naanị mwepụ ego gaa na t-address Oha. A naghị akwado nkwụnye ego ZEC
+- Nchịkọta abụọ: USD/ZEC | EUR/ZEC
+- Ihe ọ na-akwado: Iwepụ ego gaa na t-Adreesị akpa ego Oha naanị. A naghị akwado nkwụnye ego ZEC
 - Oge nkwụnye ego: A naghị akwado nkwụnye ego
-- Ironwood: Ọ naghị emetụta ya, naanị Adreesị akpa ego Oha
+- Ironwood: Nke a anaghị emetụta ya, Adreesị akpa ego Oha naanị
 ___

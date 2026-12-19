@@ -2,101 +2,100 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Viewing Key'ler
+# Görüntüleme Anahtarları
 
-Shielded adresler, Zcash blokzincirinde mümkün olduğunca az bilgi açığa çıkararak işlem yapmanızı sağlar. Peki *gerçekten* belirli bir tarafa neye sahip olduğunuzu veya ne gönderdiğinizi göstermeniz gerektiğinde ne olur? Bir viewing key, harcama yetkisi vermeden okuma erişimi tanır. Viewing key'ler Sprout için zaten mevcuttu; Sapling, alınan bir notun harcandığını tespit etme gibi yetenekler ekledi. [ZIP 310](https://zips.z.cash/zip-0310), viewing key'leri getiren yükseltme değil, Sapling viewing key'lerinin güvenlik özelliklerini belgeleyen bilgilendirici bir taslaktır.
+Korumalı adresler, Zcash blokzincirinde olabildiğince az bilgi açığa çıkararak işlem yapmanızı sağlar. Peki, sahip olduklarınızı ya da gönderdiklerinizi belirli bir tarafa göstermeniz *gerektiğinde* ne olur? Görüntüleme anahtarı, harcama yetkisi vermeden okuma erişimi sağlar. Görüntüleme anahtarları Sprout için zaten mevcuttu; Sapling, alınan bir note’un harcanıp harcanmadığını tespit etme gibi özellikler ekledi. [ZIP 310](https://zips.z.cash/zip-0310), Sapling görüntüleme anahtarlarının güvenlik özelliklerini belgeleyen bilgilendirici bir taslaktır; görüntüleme anahtarlarını kullanıma sunan yükseltme değildir.
 
-Viewing key, seçici açıklama aracıdır: kimin neyi göreceğini siz seçersiniz ve bunu yapmak için asla harcama yetkisini teslim etmezsiniz.
+Görüntüleme anahtarı, seçici açıklama (selective disclosure) aracıdır: Kimin ne göreceğini siz seçersiniz ve bunu yapmak için harcama yetkisini asla devretmezsiniz.
 
-## Özet
+## Kısaca
 
-Bir görüntüleme anahtarı, korumalı bir Zcash adresinin veya hesabının faaliyetlerine **salt okunur** erişim verir: ona sahip olan kişi gelen (ve tam görüntüleme anahtarları için giden) işlemleri görebilir, ancak asla harcama yapamaz.
-
-- **Nedir:** havuz ve anahtar türüne göre yetenekleri değişen shielded havuzların seçici açıklama aracı. [ZIP 310](https://zips.z.cash/zip-0310), bir Sapling tam görüntüleme anahtarının neleri açığa çıkardığını ve hangi bilgilerin garanti edildiğini, doğrulanmadığını, tanımsız veya açığa çıkarılmamış olduğunu belgeler.
-- **Ne sağlar:** yatırımların algılanması (`uivk…` incoming keys) veya bir hesap için tam gelen/giden görünürlüğü (`uview…` unified full viewing keys) ile eski Sapling `zxviews…` anahtarları.
-- **Ne sağlamaz:** harcama yetkisi. Viewing key sahibinin yaptığı hiçbir şey fonları hareket ettiremez.
-- **Bugün nerede çalışır:** [Zallet](https://github.com/zcash/zallet) içinde dışa/içe aktarma (v0.1.0-beta.2+, `z_exportviewingkey` / `z_importviewingkey`) ve Zkool gibi cüzdanlarda salt izleme hesapları; güncel destek matrisi için [Wallets](/using-zcash/wallets) sayfasına bakın.
-- **Temel kural:** sorulan soruyu yanıtlayan en dar kapsamlı anahtarı tercih edin ve verilen bir anahtarın geri alınamayacağını unutmayın — yalnızca fonlar taşınarak geçersiz kılınabilir.
+- Görüntüleme anahtarı, korumalı bir hesaba **salt okunur** erişim sağlar. Anahtarı elinde bulunduran kişi hareketleri görebilir, ancak asla harcama yapamaz.
+- Tam bir anahtar (UFVK), gelen ve giden işlemleri gösterir. Gelen anahtar (UIVK) yalnızca gelen işlemleri gösterir.
+- Birine verdiğiniz anahtarı geri alamazsınız. Soruyu yanıtlayan en kısıtlı anahtarı paylaşın.
+- [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2 veya daha yenisi) ve Zkool gibi cüzdanlardaki yalnızca görüntüleme amaçlı hesaplarla anahtarları dışa ve içe aktarabilirsiniz. Güncel destek için [Cüzdanlar](/using-zcash/wallets) sayfasına bakın.
 
 ---
 
-## Neden viewing key kullanılır?
+## Neden görüntüleme anahtarı kullanılır?
 
-Electric Coin Company'nin konuyla ilgili yazısı en sık ortaya çıkan durumları sıralar ve bunlar bugün de yaygın olanlardır:
+Electric Coin Company’ın bu konudaki yazısı, en sık karşılaşılan durumları açıklıyor; bunlar bugün de yaygın olan durumlardır:
 
-- **Yatırımları izleyen bir borsa.** Borsa, müşterilerin bir shielded adrese yaptığı yatırımları fark edebilmek için internete açık bir algılama düğümüne incoming viewing key yükler; harcama anahtarı ise ağa asla bağlanmayan donanımda kalır.
-- **Varlıklarını kanıtlayan bir saklama kuruluşu.** Saklama kuruluşu, her shielded adres için bir denetçiye full viewing key verir. Denetçi bu bakiyeleri kontrol edebilir ve bu adreslere yönelik ve bu adreslerden yapılan geçmiş etkinliği inceleyebilir; başka hiçbir şey yapamaz.
-- **Bir karşı taraf hakkında durum tespiti.** Bir borsanın, gelişmiş durum tespiti kapsamında müşterinin shielded geçmişini incelemesi gerektiğinde, fonlar yerine viewing key'i isteyebilir.
+- **Para yatırma işlemlerini takip eden bir borsa.** Borsa, korumalı bir adrese yapılan müşteri yatırımlarını tespit edebilmek için gelen görüntüleme anahtarını internete bağlı bir tespit düğümüne yükler; harcama anahtarı ise ağa hiç bağlanmayan donanımda kalır.
+- **Varlıklarını kanıtlayan bir saklama hizmeti.** Saklama hizmeti, korumalı her adres için denetçiye tam bir görüntüleme anahtarı verir. Denetçi bu bakiyeleri kontrol edebilir, söz konusu adreslere yapılan ve adreslerden gönderilen geçmiş hareketleri inceleyebilir; başka hiçbir şey yapamaz.
+- **Bir karşı taraf için durum tespiti.** Bir borsanın gelişmiş durum tespiti kapsamında müşterisinin korumalı geçmişini incelemesi gerektiğinde, fonları istemek yerine görüntüleme anahtarını talep edebilir.
 
-## Bir viewing key'in gösterdikleri ve göstermedikleri
+## Görüntüleme anahtarı neleri gösterir, neleri göstermez?
 
-Birden fazla anahtar türü vardır ve aralarındaki fark, ne kadarını paylaştığınızı belirler.
+Birden fazla anahtar türü vardır ve aralarındaki fark, ne kadar bilgi açığa çıkaracağınızı belirler.
 
 | Anahtar | Önek | Sağladığı erişim |
 |---|---|---|
-| Unified full viewing key (UFVK) | `uview…` | Hesaptaki her havuz için gelen **ve** giden işlemleri görür |
-| Unified incoming viewing key (UIVK) | `uivk…` | Hesaptaki her havuz için yalnızca gelen işlemleri görür |
-| Sapling extended full viewing key | `zxviews…` | Anahtarın adresleri için gelen ve giden Sapling etkinliğini görür |
+| Birleşik tam görüntüleme anahtarı (UFVK) | `uview…` | Hesaptaki her havuz için gelen **ve** giden işlemleri gösterir |
+| Birleşik gelen görüntüleme anahtarı (UIVK) | `uivk…` | Hesaptaki her havuz için yalnızca gelen işlemleri gösterir |
+| Sapling genişletilmiş tam görüntüleme anahtarı | `zxviews…` | Anahtarın adreslerine ait gelen ve giden Sapling hareketlerini gösterir |
 
-Bunların hiçbiri harcama yapamaz. Hepsi önemli olan açıdan kalıcıdır: verdiğiniz bir anahtar geri alınamaz; yalnızca fonları, diğer tarafın anahtarlarına sahip olmadığı bir hesaba taşıyarak geçersiz kılınabilir.
+Bunların hiçbiri harcama yapamaz. Önemli olan açıdan hepsi kalıcıdır: Birine verdiğiniz anahtarı geri alamazsınız; yalnızca fonları diğer tarafın anahtarlarına sahip olmadığı bir hesaba taşıyarak anahtarın işlevsiz kalmasını sağlayabilirsiniz.
 
-Herhangi bir şey paylaşmadan önce bilmeniz gereken iki açıklama tuzağı vardır.
+Bir şeyi paylaşmadan önce bilmeniz gereken bir bilgi ifşa tuzağı var.
 
-**Incoming dar kapsamlı anlamına gelmez.** Unified incoming viewing key, hakkında soru sorulan tek bir adrese değil, tüm hesaba kapsamlıdır. Tek bir Sapling adresi için UIVK dışa aktarmak, o hesaptaki her havuzda gelen işlemleri görme yetkisi verir; dolayısıyla adının belirttiği adresten daha fazlasını açığa çıkarır. [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) bunu açıkça belirtir.
+**Gelen, kısıtlı olduğu anlamına gelmez.** Birleşik gelen görüntüleme anahtarı, sorulan tek bir adresle değil, hesabın tamamıyla sınırlıdır. Tek bir Sapling adresi için UIVK dışa aktarmak, yine de o hesaptaki her havuzda gelen hareketleri görme yetkisi verir; dolayısıyla anahtarın adında belirtilen adresten daha fazlasını açığa çıkarır. [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) bunu açıkça belirtir.
 
-**Yayınlanmış bir adres, incoming viewing key'ini gelecekteki bir saldırgana zaten açığa çıkarır.** [ZIP 326](https://zips.z.cash/zip-0326), kuantum bilgisayara sahip bir saldırganın, yayınlanmış çeşitlendirilmiş bir adresten incoming viewing key'i elde edebileceğini; bunun nullifier key'i elde etmekten farklı olarak mümkün olduğunu belirtir. Bir adresi yayınlamak bugün viewing key'i yayınlamakla aynı değildir, ancak yeterince uzun bir zaman ufkunda ikisi birbirine yaklaşır.
+## Ironwood sonrasında görüntüleme anahtarları
 
-## Ironwood sonrası viewing key'ler
+NU6.3, Ironwood korumalı havuzunu kullanıma sundu ve Orchard havuzunu yalnızca harcamaya açık hâle getirdi; bu nedenle fonlar zamanla birinden diğerine taşınır. Yükseltmenin kendisi hakkında bilgi için [Ironwood](/zcash-tech/ironwood) ve [Turnike](/zcash-tech/the-turnstile) sayfalarına bakın.
 
-NU6.3, Ironwood shielded havuzunu tanıttı ve Orchard havuzunu yalnızca harcama yapılabilir hâle getirdi; böylece fonlar zaman içinde birinden diğerine taşınır. Yükseltmenin kendisi için [Ironwood](/zcash-tech/ironwood) ve [Turnike](/zcash-tech/the-turnstile) sayfalarına bakın.
+**Ironwood öncesinde verilen görüntüleme anahtarı, geçişten sonra da çalışmaya devam eder.** ZIP 326, bir alıcının ve ona karşılık gelen gelen görüntüleme anahtarının havuzla değil, Orchard *protokolüyle* sınırlı olduğunu belirtir: Aynı gelen görüntüleme anahtarı hem Orchard havuzundaki hem de Ironwood havuzundaki note şifreli metinlerini deneme amaçlı çözer. Zallet de bunu böyle uygular; Ironwood note’larının Orchard biçiminde olduğunu ve Ironwood note şifreleme alanı kapsamında, hesabın Orchard görüntüleme anahtarlarıyla deneme amaçlı çözüldüğünü belirtir.
 
-**Ironwood öncesinde verilmiş bir viewing key, geçişten sonra da çalışmaya devam eder.** ZIP 326, bir alıcının ve ona karşılık gelen incoming viewing key'in, bir havuz yerine Orchard *protokolü* kapsamlı olduğunu belirtir: aynı incoming viewing key, hem Orchard havuzu hem de Ironwood havuzu note ciphertext'lerini deneme amaçlı şifre çözer. Zallet bunu bu şekilde uygular; Ironwood note'larını Orchard biçimli olarak tanımlar ve Ironwood note-encryption domain altında hesabın Orchard viewing key'leriyle deneme amaçlı şifrelerini çözer.
+Anahtarı elinde bulunduran veya veren herkes için üç sonuç:
 
-Anahtar sahibi veya veren herkes için üç sonuç vardır:
+1. **Bakiyeler havuzlar arasında hareket eder ve görüntüleyici bunu görür.** [ZIP 318](https://zips.z.cash/zip-0318), geçişi rastgele bir zamanlamayla yayımlanan, küçük ve bilinçli olarak standartlaştırılmış Orchard’dan Ironwood’e işlemler dizisi olarak tanımlar. Her işlem bir Orchard note harcar ve standart bir değerde bir Ironwood çıktısı üretir. Görüntüleme anahtarıyla izleme yapan bir denetçi, varlıkların tek seferde değil, zaman içinde adım adım bir havuzdan diğerine geçtiğini görür. Bir cüzdan, görüntüleme anahtarlarını kullanarak kendi geçiş sürecini Zincir verilerinden yeniden oluşturabilir.
+2. **Her geçiş adımı, taşınan değeri açığa çıkarır.** Bu, turnikeden geçmenin doğasında vardır ve geçişi denetlenebilir kılan da budur. Bakiyeyi standart değerlere bölmek, tek bir işlemin Orchard havuz bakiyesinin tamamını açığa çıkarmasını önler.
+3. **Ironwood sonrasında oluşturulan hesaplar anahtarlarını farklı biçimde türetebilir.** [ZIP 2005](https://zips.z.cash/zip-2005) (Ironwood Kuantum Kurtarılabilirliği), gelen, giden ve çeşitlendirici anahtarların türetilme biçimini değiştiren bir `use_qsk` bayrağı ekler; bu nedenle `use_qsk = true` anahtarları gerçekten farklı anahtarlardır. Bayrak, bir note’un kuantumla kurtarılabilir olup olmadığını belirlemez: Tüm Ironwood havuzu note’ları kuantumla kurtarılabilir, Orchard havuzu note’ları ise değildir. Bir seed’den geri yükleme yapan cüzdan değeri bilmediği için her iki seçeneği de denemek zorundadır. ZIP 326, bayrağın hesap genelinde aynı olmasını şart koşar ve Mainnet’te NU6.3 etkinleşmeden önce `use_qsk = true` anahtarlarının oluşturulmasını yasaklar. Bu nedenle Ironwood öncesinde mevcut olan bir hesaptan dışa aktarılan anahtar bir `use_qsk = false` anahtarıdır ve o hesap için doğru olmaya devam eder. Bir hesaptan dışa aktarılan anahtarın başka bir hesabı tanımladığını varsaymayın.
 
-1. **Bakiyeler havuzlar arasında taşınır ve izleyici bunu görür.** [ZIP 318](https://zips.z.cash/zip-0318), geçişi rastgeleleştirilmiş bir takvimde yayınlanan, küçük ve kasıtlı olarak tekdüze Orchard'dan Ironwood'a işlemler dizisi olarak tanımlar; her işlem bir Orchard note harcar ve kanonik birimden bir Ironwood çıktısı üretir. Viewing key ile izleyen bir denetçi, varlıkların tek bir hareketle değil, haftalar boyunca adım adım bir havuzdan diğerine geçtiğini görür. Bir cüzdan, viewing key'lerini kullanarak zincir verilerinden kendi geçiş ilerlemesini yeniden oluşturabilir.
-2. **Her geçiş adımı, taşıdığı değeri açığa çıkarır.** Bu, bir turnikeden geçmenin doğasında vardır ve geçişi denetlenebilir kılan da budur. Bakiyeyi kanonik birimlere bölmek, tek bir işlemin Orchard havuzundaki tüm bakiyeyi açığa çıkarmaması anlamına gelir.
-3. **Ironwood sonrasında oluşturulan hesaplar anahtarlarını farklı türetebilir.** [ZIP 2005](https://zips.z.cash/zip-2005), kuantumla geri elde edilebilir anahtarlar için bir `use_qsk` bayrağı ekler ve incoming, outgoing ve diversifier anahtarlarının nasıl türetildiğini değiştirir; dolayısıyla `use_qsk = true` anahtarları gerçekten farklı anahtarlardır. ZIP 326, bayrağın bir hesap genelinde tutarlı olmasını zorunlu kılar ve Mainnet'te NU6.3 etkinleşmeden önce `use_qsk = true` anahtarlarının üretilmesini yasaklar. Bu nedenle Ironwood öncesinde var olan bir hesaptan dışa aktarılan anahtar `use_qsk = false` anahtarıdır ve bu hesap için doğru kalmaya devam eder. Bir hesaptan dışa aktarılan anahtarın başka bir hesabı tanımladığını varsaymayın.
+## Görüntüleme anahtarları ve donanım cüzdanları
 
-## Viewing key dışa aktarma
+Çevrimdışı imzalama da aynı ayrıma dayanır. Donanım cüzdanı, bir görüntüleme anahtarını (UFVK’yı veya Ledger üzerindeki bir Orchard FVK’yı) yardımcı uygulamaya aktarır; uygulama da bu anahtarı hesabı izlemek ve işlem hazırlamak için kullanır. Harcama anahtarı cihazda kalır. Yardımcı uygulama korumalı hareketlerinizin tamamını görebilir; bu nedenle ona, anahtarı elinde bulunduran herhangi biri gibi davranın. [Korumalı Çevrimdışı İmzalama](/zcash-tech/shielded-cold-signing) sayfasına bakın.
+
+## Görüntüleme anahtarını dışa aktarma
 
 ### Zallet
 
-[Zallet](https://github.com/zcash/zallet), zcashd içindeki cüzdanın yerini alan tam düğüm cüzdanıdır. Viewing key dışa ve içe aktarma **v0.1.0-beta.2 (28 Temmuz 2026)** sürümünde geldi; bu nedenle önce sürümünüzü kontrol edin, daha eski derlemelerde bu yöntemler yoktur. Yöntem adından sonraki her argüman geçerli JSON olmalıdır; bu da string değerlerin kendi çift tırnaklarını koruduğu anlamına gelir. [Zallet Hızlı Başvuru Kılavuzu](/using-zcash/zallet-quick-reference-guide), genel komut biçimini ele alır.
+[Zallet](https://github.com/zcash/zallet), zcashd içindeki cüzdanın yerini alan tam düğüm cüzdanıdır. Görüntüleme anahtarlarını dışa ve içe aktarma özelliği **v0.1.0-beta.2 (28 Temmuz 2026)** sürümünde geldi; bu nedenle önce sürümünüzü kontrol edin. Daha eski sürümlerde bu yöntemler yoktur. Yöntem adından sonraki her bağımsız değişken geçerli JSON olmalıdır; yani dizge değerlerinin kendi çift tırnakları bulunmalıdır. [Zallet Hızlı Başvuru Kılavuzu](/using-zcash/zallet-quick-reference-guide) genel komut biçimini açıklar.
 
-Cüzdanın elinde ne olduğunu listeleyin:
+Cüzdanın elinde bulunanları listeleyin:
 
 ```bash
 zallet rpc listaddresses
 ```
 
-Unified adres geçirerek hesabın unified full viewing key'ini dışa aktarın:
+Birleşik bir adres vererek hesabın birleşik tam görüntüleme anahtarını dışa aktarın:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"'
 ```
 
-Bunun yerine isteğe bağlı `ivk` argümanını kullanarak hesabın unified incoming viewing key'ini dışa aktarın:
+İsteğe bağlı `ivk` bağımsız değişkenini kullanarak bunun yerine hesabın birleşik gelen görüntüleme anahtarını dışa aktarın:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"' true
 ```
 
-Bir Sapling adresi geçirmek, eski zcashd davranışıyla uyumlu olarak o hesabın Sapling extended full viewing key'ini (`zxviews…`) döndürür. Belgelenmiş iki sınır vardır: Sprout adresleri reddedilir ve cüzdan bunu yeniden oluşturamadığı için, kendisi yalnızca görüntüleme amacıyla içe aktarılmış bir hesaptan Sapling extended full viewing key dışa aktarılamaz. `ivk` biçimi ise içe aktarılmış yalnızca görüntüleme hesaplarında çalışır.
+Sapling adresi vermek, eski zcashd davranışıyla uyumlu olarak o hesaba ait Sapling genişletilmiş tam görüntüleme anahtarını (`zxviews…`) döndürür. Belgelenmiş iki kısıtlama vardır: Sprout adresleri reddedilir ve cüzdan anahtarı yeniden oluşturamadığı için, yalnızca görüntüleme amaçlı olarak içe aktarılmış bir hesaptan Sapling genişletilmiş tam görüntüleme anahtarı dışa aktarılamaz. `ivk` biçimi, yalnızca görüntüleme amaçlı içe aktarılmış hesaplarda çalışır.
 
-### Kendi arayüzlerinden viewing key dışa aktaran cüzdanlar
+### Görüntüleme anahtarlarını kendi arayüzünden dışa aktaran cüzdanlar
 
-[Cüzdanlar](/using-zcash/wallets) sayfası, her cüzdan için viewing key desteğini ve Ironwood hazırlığını takip eder. Yazının yazıldığı sırada hem viewing key desteğini hem de **Ironwood: Ready** durumunu listeleyen cüzdanlar ZODL, Zingo!, Zkool, Cake, Zallet, zecd ve Nozy'yi içerir. Hazırlık durumu değiştiğinden, herhangi bir tek cüzdana güvenmeden önce bu sayfayı kontrol edin.
+[Cüzdanlar](/using-zcash/wallets) sayfasında her cüzdan için görüntüleme anahtarı desteği ve Ironwood hazırlık durumu yer alır. Yazım sırasında hem görüntüleme anahtarı desteği hem de **Ironwood: Hazır** olarak listelenen cüzdanlar arasında ZODL, Zingo!, Zkool, Cake, Zallet, zecd ve Nozy bulunuyor. Hazırlık durumu değişebileceğinden, herhangi bir cüzdana güvenmeden önce bu sayfayı kontrol edin.
 
-## Viewing key'i yalnızca izleme hesabı olarak içe aktarma
+## Görüntüleme anahtarını yalnızca görüntüleme amaçlı hesap olarak içe aktarma
 
 ### Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2), legacy anahtarların yanı sıra unified anahtarları da kabul ettiği için burada en esnek seçenektir. README dosyası, zcashd'den dışa aktarılan legacy shielded extended anahtarların yanında **unified viewing key** veya **Sapling extended viewing key** ile oluşturulan yalnızca görüntüleme hesaplarını belgeler. Yeni bir hesap ekleyin, yalnızca görüntüleme yolunu seçin ve `uview…` veya `zxviews…` anahtarını yapıştırın; hesap daha sonra senkronize olur ve harcama yetkisi olmadan bakiyeleri ve geçmişi raporlar.
+[Zkool](https://github.com/hhanh00/zkool2), birleşik anahtarların yanı sıra eski anahtarları da kabul ettiği için burada en esnek seçenektir. README dosyasında, zcashd’ten dışa aktarılan eski korumalı genişletilmiş anahtarların yanı sıra **birleşik görüntüleme anahtarı** veya **Sapling genişletilmiş görüntüleme anahtarı** ile oluşturulan yalnızca görüntüleme amaçlı hesaplar belgelenmiştir. Yeni bir hesap ekleyin, yalnızca görüntüleme seçeneğini belirleyin ve `uview…` veya `zxviews…` anahtarını yapıştırın. Hesap daha sonra eşitlenir ve harcama yetkisi olmadan bakiyeleri ve geçmişi gösterir.
 
-Ironwood protokol desteği ve Orchard'dan Ironwood'a geçiş Zkool 6.24.0'da (20 Temmuz 2026) geldi; 6.26.1 (2 Ağustos 2026) ise mempool'daki Ironwood işlem algılamasını düzeltti. NU7 Mainnet'te etkinleştirildiğinden (3.543.405. blok), [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 Ekim 2026) veya daha yeni bir sürüm kullanın: NU7 Mainnet etkinleştirme yüksekliğiyle oluşturulan ilk Zkool sürümüdür ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)).
+Ironwood protokol desteği ve Orchard’dan Ironwood’e geçiş, Zkool 6.24.0 (20 Temmuz 2026) sürümünde kullanıma sunuldu; 6.26.1 (2 Ağustos 2026) sürümünde ise bellek havuzundaki Ironwood işlem tespiti düzeltildi. NU7 Mainnet’te etkinleştiğinden (blok 3.543.405), [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 Ekim 2026) veya daha yenisini çalıştırın: Bu, [zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388) kapsamında NU7 Mainnet etkinleştirme yüksekliğiyle oluşturulan ilk Zkool sürümüdür.
 
-6.35.0 ayrıca **birleşik gelen görüntüleme anahtarlarını** da kabul eder. Herhangi bir anahtar girilebilen yere `uivk…` anahtarını yapıştırın; Zkool yalnızca gelen işlemler için bir hesap oluşturur: orijinal hesabın aldığı her şeyi, notlar dâhil, gösterir; gönderdiği hiçbir şeyi göstermez ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Gelen anahtar harcamaları göremez; bu nedenle hesabın bakiyesi kalan tutar değil, alınan toplam tutardır ve hesap harcama yapamaz. Zkool bir hesabın UIVK’sini de dışa aktarabilir ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
+6.35.0 sürümü **birleşik gelen görüntüleme anahtarlarını** da kabul eder. Herhangi bir anahtarın girildiği yere bir `uivk…` anahtarı yapıştırın; Zkool, gelen işlemlerle sınırlı bir hesap oluşturur. Bu hesap, memo’lar dâhil, özgün hesabın aldığı işlemleri gösterir; gönderdiği hiçbir şeyi göstermez ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Gelen anahtar harcamaları göremez; bu nedenle hesabın bakiyesi kalan tutarı değil, alınan toplamı gösterir ve hesaptan harcama yapılamaz. Zkool bir hesabın UIVK’sını da dışa aktarabilir ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
 
 ### Zallet
 
@@ -104,89 +103,82 @@ Ironwood protokol desteği ve Orchard'dan Ironwood'a geçiş Zkool 6.24.0'da (20
 zallet rpc z_importviewingkey '"<zxviews… key>"' '"whenkeyisnew"' 0
 ```
 
-İkinci argüman yeniden tarama politikasıdır: `"whenkeyisnew"` (varsayılan), `"yes"` veya `"no"`. Üçüncüsü, yeniden taramanın başlayacağı blok yüksekliğidir. Zallet, anahtarı yalnızca görüntüleme hesabı olarak içe aktarır ve harcama yetkisi olmadan adresleri için gelen ve giden işlemleri takip eder.
+İkinci bağımsız değişken, yeniden tarama ilkesidir: `"whenkeyisnew"` (varsayılan), `"yes"` veya `"no"`. Üçüncü bağımsız değişken, yeniden taramanın başlayacağı blok yüksekliğidir. Zallet, anahtarı yalnızca görüntüleme amaçlı bir hesap olarak içe aktarır ve harcama yetkisi olmaksızın bu adreslere ait gelen ve giden işlemleri takip eder.
 
-**Zallet yalnızca Sapling extended full viewing key'leri içe aktarır.** Bir `uview…` unified full viewing key'ini dışa aktarabilse de içe aktarmaz. Tüm bir unified hesap için okuma erişimi vermek üzere UFVK'yi Zallet'ten dışa aktarın ve Zkool gibi unified anahtarları kabul eden bir cüzdana içe aktarın.
+**Zallet yalnızca Sapling genişletilmiş tam görüntüleme anahtarlarını içe aktarır.** Dışa aktarabilmesine rağmen birleşik tam görüntüleme anahtarını (unified full viewing key) `uview…` içe aktarmaz. Birleşik bir hesabın tamamına salt okunur erişim sağlamak için UFVK’yi Zallet dışa aktarın ve Zkool gibi birleşik anahtarları kabul eden bir cüzdana aktarın.
 
-İçe aktarılan bir anahtarı txid'ler, ücretler ve memolar içeren tam bir işlem geçmişi dosyasına dönüştürmek için [Viewing Key'den İşlem Geçmişi Dışa Aktarma](/guides/viewing-key-transaction-export) sayfasına bakın.
+İçe aktarılmış bir anahtarı işlem kimliklerini, ücretleri ve memoları içeren tam bir işlem geçmişi dosyasına dönüştürmek için [Viewing Key](/guides/viewing-key-transaction-export)’dan İşlem Geçmişini Dışa Aktarma bölümüne bakın.
 
-## Neler değişti ve artık neyi aramayı bırakmalısınız
+## Neler değişti ve artık aramamanız gerekenler
 
-Bu sayfanın eski bir sürümünü veya çevirisini takip ettiyseniz, üç yol artık çalışmıyor.
+Bu sayfanın eski bir sürümünü veya çevirisini izlediyseniz, üç yöntem artık çalışmıyor.
 
-- **`zcash-cli z_exportviewingkey` ve `z_importviewingkey`.** zcashd, 18 Temmuz 2026'da destek sonu durdurmasına ulaştı ve artık çalışmıyor. Zallet'in aynı adlı yöntemleri bunun yerine geçer; [geçiş kılavuzuna](/guides/migration-guide-zcashd-to-zebrad-zallet) bakın.
-- **Ywallet rehberi.** Cüzdanlar sayfası Ywallet'i **Ironwood: Not Ready** olarak işaretler; dolayısıyla Ironwood dönemi viewing key'leri için insanları yönlendireceğiniz cüzdan bu değildir. Aynı geliştiricinin Zkool'u aynı anahtar aralığını kabul eder ve Ready olarak işaretlenmiştir.
-- **zcashblockexplorer.com/vk.** Hizmet, geçersiz bir sertifikayla HTTP 503 döndürür ve yerine bir şey konulmadan kaldırılmıştır. Bir viewing key'i web sitesine yapıştırmak, tüm işlem geçmişinizi o web sitesini işleten kişiye verir; bu da eski sayfadaki üç seçeneğin her zaman en zayıfıydı. Bunun yerine anahtarı kendi çalıştırdığınız bir cüzdana içe aktarın.
+- **`zcash-cli z_exportviewingkey` ve `z_importviewingkey`.** zcashd, 18 Temmuz 2026’da destek sonu nedeniyle durduruldu ve artık çalışmıyor. Aynı adlı Zallet yöntemleri onun yerini aldı; [geçiş kılavuzuna](/guides/migration-guide-zcashd-to-zebrad-zallet) bakın.
+- **Ywallet kılavuzu.** Ywallet artık güncelleme almıyor; yerini aynı anahtar aralığını kabul eden Zkool aldı. Cüzdanlar sayfasında Ywallet için **Ironwood: Hazır Değil** yazıyor; bu nedenle kullanıcıları bunun yerine Zkool sayfasına yönlendirin.
+- **zcashblockexplorer.com/vk.** Hizmet, geçersiz bir sertifikayla HTTP 503 hatası döndürüyor ve yerine başka bir şey konmadan kaldırıldı. Görüntüleme anahtarını bir web sitesine yapıştırmak, tüm işlem geçmişinizi o siteyi işleten kişiye verir. Bu, eski sayfadaki üç seçenek arasında zaten en zayıf olanıydı. Anahtarı bunun yerine kendi çalıştırdığınız bir cüzdana aktarın.
 
-## Görsel / Analoji
+## Görsel / Benzetme
 
 ### Denetçinin penceresi
 
-Korumalı bir hesabı bankadaki kasa dairesi gibi düşünün:
+Korumalı bir hesabı, bankadaki bir kiralık kasa odası gibi düşünün:
 
-- **harcama anahtarı** oda anahtarıdır. Ona sahip olan herkes kutuları açabilir ve içindekileri çıkarabilir.
-- **görüntüleme anahtarı**, denetçinin odaya açılan penceresidir. Denetçi her kutunun girişini ve çıkışını izleyebilir, etiketleri okuyabilir ve defter tutabilir — ancak pencerenin kolu yoktur. Odaya bakan kişi içerideki hiçbir şeyi hareket ettiremez.
+- **Harcama anahtarı**, odanın anahtarıdır. Anahtarı elinde bulunduran kişi kutuları açıp içeriklerini alabilir.
+- **Görüntüleme anahtarı**, denetçinin odayı görebildiği penceredir. Denetçi içeri giren ve çıkan her kutuyu izleyebilir, etiketleri okuyabilir ve kayıt tutabilir; ancak pencerede açma kolu yoktur. İçerideki hiçbir şey, pencereden bakan kişi tarafından hareket ettirilemez.
 
-### Pencerenin gösteremeyecekleri
+### Pencerenin gösteremedikleri
 
-Pencere, dışarıdaki dünyaya değil odaya bakar. İzlenen hesabın korumalı faaliyetlerini gösterir; izleyeni blockchain genelinde bir gözlemciye dönüştürmez ve izleyenin hesabın faaliyetlerini başkasının korumasız geçmişiyle ilişkilendirmesine izin vermez. Pencere hesap düzeyinde kurulduğu için, birine tek bir emanet kasası (tek bir adres) için gözetleme deliği vermek yine de ona tüm odanın gelen görünümünü sunar — en dar anahtar kuralının var olmasının nedeni tam olarak budur.
-
-### Pencereyi neden geri alamazsınız
-
-Bir Viewing Key, bir izin girdisi değil, bir bilgi parçasıdır. Kopyalandıktan sonra, izlediği hesaptan fonlar ayrılana kadar varlığını sürdürür. Pratik çözüm rotasyondur: bakiyeleri, anahtarlarını karşı tarafın hiç edinmediği yeni bir hesaba taşırsınız ve eski pencere boş bir odaya bakar.
+Pencere dış dünyaya değil, odaya bakar. İzlenen hesabın korumalı hareketlerini gösterir; izleyiciyi blokzincirin tamamını gözlemleyen birine dönüştürmez ve hesabın hareketlerini başkalarının korumasız geçmişiyle ilişkilendirmesine izin vermez. Pencere hesap düzeyinde kurulduğundan, birine tek bir kiralık kasa için (tek bir adres için) gözetleme deliği vermek bile odanın tamamındaki gelen işlemleri görmesini sağlar. En kısıtlı anahtar kuralının var olmasının nedeni tam da budur.
 
 ## Derinlemesine İnceleme
 
-### Deneme şifre çözme: görüntülemenin gerçekte nasıl çalıştığı
+### Deneme amaçlı şifre çözme: Görüntüleme nasıl çalışır?
 
-Her korumalı işlem, notların açık metinlerini hedeflenen alıcı için şifreler. Görüntüleme anahtarına sahip bir cüzdan **deneme şifre çözme** gerçekleştirir: zincirde bulduğu her işlem için anahtarı kullanarak notların şifreli metinlerini çözmeye çalışır. Eşleşmeler notun değerini, alıcı çeşitlendiricisini ve notunu ortaya çıkarır. Bir eşleşme olmaması, eşleşme olması kadar maliyetlidir; çünkü pahalı adım olan anahtar anlaşması, cüzdan notun kendisine ait olup olmadığını anlayamadan önce gerçekleşir. Bu nedenle tarama maliyeti, cüzdanın izlediği her anahtarla birlikte artar (bkz. [Korumalı ödemeleri algılama](Detecting_Shielded_Payments.md)). Aynı gelen görüntüleme anahtarının Orchard ve Ironwood havuzlarında çalışmaya devam etmesinin nedeni budur — [ZIP 326](https://zips.z.cash/zip-0326), bir alıcıyı Orchard *protokolü* kapsamında tanımlar; dolayısıyla Ironwood not şifreli metinleri Orchard biçimindedir ve Ironwood not şifreleme alanı altında hesabın Orchard görüntüleme anahtarlarıyla deneme şifre çözme işleminden geçirilir.
+Her korumalı işlem, note’larının açık metinlerini amaçlanan alıcı için şifreler. Görüntüleme anahtarını elinde bulunduran bir cüzdan **deneme amaçlı şifre çözme** yapar: Zincirde bulduğu her işlemde, note şifreli metinlerini anahtarla çözmeye çalışır. Eşleşen sonuçlar note’un değerini, alıcı çeşitlendiricisini ve memo’yu gösterir. Eşleşme bulunmaması da eşleşme bulunması kadar maliyetlidir; çünkü pahalı olan adım, anahtar anlaşması, cüzdan note’un kendisine ait olup olmadığını anlayamadan gerçekleşir. Bu nedenle bir cüzdanın izlediği her anahtarla tarama maliyeti artar (bkz. [Korumalı ödemeleri tespit etme](Detecting_Shielded_Payments.md)). Aynı gelen görüntüleme anahtarının hem Orchard hem de Ironwood havuzlarında çalışmaya devam etmesinin nedeni budur: [ZIP 326](https://zips.z.cash/zip-0326), alıcıyı Orchard *protokolüyle* sınırlar; bu nedenle Ironwood note şifreli metinleri Orchard biçimindedir ve Ironwood note şifreleme alanı kapsamında hesabın Orchard görüntüleme anahtarlarıyla deneme amaçlı çözülür.
 
-### Tam ve gelen: hangi türetmenin karar verdiği
+### Tam ve gelen anahtarlar: Türetme neyi belirler?
 
-**Tam** bir viewing key, giden görüntüleme yeteneğini türetebilir; bu da bir denetçinin işlem şifresi çözüldüğünde transferin *gönderen* tarafını yeniden oluşturmasını sağlar. **Gelen** bir viewing key ise kasıtlı olarak sınırlıdır: gelen notları tespit eder ve şifrelerini çözer, ancak giden bağlantıyı yeniden oluşturamaz. Bu yetenekler arasındaki türetme tek yönlüdür — gelen anahtar tam anahtardan türetilir, asla tersi olmaz — bu da "yalnızca gelen"in bir vaat yerine gerçek bir kısıtlama olmasını sağlar. [ZIP 2005](https://zips.z.cash/zip-2005)'ten gelen `use_qsk` bayrağı, türetmenin kendisini değiştirir; dolayısıyla kuantumla kurtarılabilir anahtarlar, eskisinin bir varyantı değil, tamamen farklı bir anahtar ailesidir.
+**Tam** bir görüntüleme anahtarı, dışa dönük görüntüleme yeteneğini türetebilir. Bu sayede denetçi, işlem şifresi çözüldükten sonra bir aktarımın *gönderen* tarafını yeniden oluşturabilir. **Gelen** görüntüleme anahtarı ise bilerek daha sınırlıdır: Gelen note’ları tespit edip şifresini çözer, ancak giden bağlantıları yeniden oluşturamaz. Bu yetenekler arasındaki türetme tek yönlüdür: Gelen anahtar tam anahtardan türetilir, tersi asla olmaz. “Yalnızca gelen” özelliğini salt bir vaat değil, gerçek bir kısıtlama yapan da budur. [ZIP 2005](https://zips.z.cash/zip-2005)’teki `use_qsk` bayrağı türetme biçimini değiştirir; bu nedenle `use_qsk = true` anahtarları eski anahtarın bir çeşidi değil, farklı bir anahtar ailesidir.
 
-### Geçiş bir görüntüleyiciye nasıl görünür
+## Uygulamaya Yönelik Sonuçlar
 
-[ZIP 318](https://zips.z.cash/zip-0318) geçişi, küçük ve eşit Orchard-Ironwood işlemlerinden oluşan rastgeleleştirilmiş bir dizi olduğundan, anahtarı elinde bulunduran bir gözlemci tek bir sıçrama yerine standart birim değerlerde birçok basamağı olan bir merdiven görür. Hiçbir tek basamak, taşınan toplam bakiyeyi ortaya çıkarmaz; ancak *örüntü* tanınabilir niteliktedir — denetlenebilir bir turnikenin amaçlanan ödünleşimi de budur.
+- **Borsalar ve ödeme işlemcileri için:** Müşteri yatırımlarını otomatik olarak mutabık hâle getirmek üzere hesabın gelen görüntüleme anahtarını (veya tam kapsam için UFVK’yı) bir tespit düğümüne yükleyin; bunu şeffaf bir adresle yaptığınız gibi yapabilirsiniz, ancak müşterinin harcama anahtarı soğuk depolamadan asla çıkmaz.
+- **Denetçiler ve rezerv kanıtı için:** Tam bir görüntüleme anahtarı, “bize güvenin” ifadesini “bunu doğrulayın”a dönüştürür: İzlenen hesapların bakiyeleri ve eksiksiz işlem geçmişi görülür, ancak hesaplara dokunma yetkisi olmaz. Tek bir ödeme hakkında bir defaya mahsus kanıt sunmak için [Ödeme açıklamaları](/zcash-tech/payment-disclosures) ile birlikte kullanın.
+- **Durum tespiti için:** Karşı tarafa tüm cüzdanınızın değil, iş ilişkisiyle ilgili hesabın anahtarını verin. İlişki sona erdiğinde hesabı yenileyin.
+- **Araç seçimi için:** Zallet UFVK’ları dışa, Sapling genişletilmiş tam görüntüleme anahtarlarını içe aktarır; Zkool ise birleşik ve eski anahtarları yalnızca görüntüleme amaçlı hesaplar olarak kabul eder. Bir cüzdanda standartlaşmadan önce güncel Ironwood hazırlık durumunu gösteren matrisi [Cüzdanlar](/using-zcash/wallets) sayfasından kontrol edin.
+- **Bilgi ifşasının bedeli kalıcıdır:** Anahtarı elinde bulunduran her ek kişi, kapatamayacağınız kalıcı bir gizlilik kredi hattı gibidir. Anahtarları her ilişki için ayrı verin, tek bir hesapla sınırlayın ve kimde ne olduğunu kaydedin.
 
-## Pratik Etkiler
+## Sık Yapılan Hatalar
 
-- **Borsalar ve ödeme işlemcileri için:** hesabın incoming viewing key'ini (veya tam kapsam için UFVK'yi) bir tespit düğümüne yükleyin ve müşteri yatırmalarını şeffaf bir adresle yapacağınız gibi otomatik olarak mutabık hâle getirin — ancak müşterinin harcama anahtarı hiçbir zaman soğuk depolamadan çıkmaz.
-- **Denetçiler ve rezerv kanıtları için:** bir full viewing key, "bize güvenin" ifadesini "bunu doğrulayın"a dönüştürür: izlenen hesapların bakiyeleri ve eksiksiz işlem geçmişi, onlara dokunma imkânı olmadan. Tek bir ödemeye ilişkin tek seferlik kanıtlar için [Ödeme açıklamalarını](/zcash-tech/payment-disclosures) kullanın.
-- **Durum tespiti için:** karşı tarafa tüm cüzdanınızın değil, işlemle ilgili hesabın anahtarını verin. İlişki sona ererse hesabı değiştirerek yeni anahtar oluşturun.
-- **Araç seçimi için:** Zallet UFVK'leri dışa aktarır ve Sapling extended full viewing key'leri içe aktarır; Zkool birleşik ve eski anahtarları salt izleme hesapları olarak kabul eder. Bir cüzdanı standartlaştırmadan önce güncel Ironwood hazırlık matrisi için [Cüzdanlar](/using-zcash/wallets) sayfasını kontrol edin.
-- **Açıklamanın maliyeti kalıcıdır:** bir anahtarın her ek sahibi, kapatamayacağınız kalıcı bir gizlilik kredi hattıdır. Anahtarları ilişki başına verin, tek bir hesapla sınırlayın ve kimin neyi tuttuğunu belgelendirin.
-
-## Yaygın Hatalar
-
-| Yaygın inanış | Aslında durum nedir |
+| Yaygın kanı | Gerçekte olan |
 | --- | --- |
-| "Bir görüntüleme anahtarı sızarsa fonları harcayabilir." | Harcayamaz. Görüntüleme anahtarları harcama yetkisi taşımaz; sızıntının yapabileceği en kötü şey geçmişi açığa çıkarmaktır. |
-| "Bir görüntüleme anahtarını daha sonra iptal edebilirim." | Edemezsiniz. Verilmiş bir anahtar, fonlar diğer tarafın anahtarlarına sahip olmadığı bir hesaba taşınana kadar çalışır. |
-| "Tek bir adres için UIVK dışa aktarmak yalnızca o adresi gösterir." | Görüntüleme anahtarları hesap kapsamındadır. Bir UIVK, hesaptaki her havuz için gelen etkinliği gösterir. |
-| "`zcash-cli z_exportviewingkey` hâlâ çalışıyor." | Hayır. zcashd, 18 Temmuz 2026'da destek sonu durdurmasına ulaştı; bunun yerine Zallet'nin `z_exportviewingkey` / `z_importviewingkey` seçeneklerini kullanın. |
-| "Bir görüntüleme anahtarını bir web aracına yapıştırmak güvenlidir çünkü salt okunurdur." | Salt okunur olması, o hesaba ait tüm işlem geçmişinizin siteyi işleten kişiye verildiği anlamına gelir. Anahtarı kendi çalıştırdığınız bir cüzdana içe aktarın. |
-| "Zallet, Zallet'nın dışa aktarabildiği herhangi bir görüntüleme anahtarını içe aktarabilir." | Hayır. Zallet yalnızca Sapling genişletilmiş tam görüntüleme anahtarlarını içe aktarır; birleşik `uview…` anahtarları, Zkool gibi birleşik anahtarları kabul eden cüzdanlara aktarılmalıdır. |
+| “Görüntüleme anahtarı sızarsa fonları harcayabilir.” | Hayır, harcayamaz. Görüntüleme anahtarları harcama yetkisi vermez; sızıntının en kötü sonucu geçmişin açığa çıkmasıdır. |
+| “Görüntüleme anahtarını daha sonra iptal edebilirim.” | Hayır, edemezsiniz. Verdiğiniz anahtar, fonlar diğer tarafın anahtarlarına sahip olmadığı bir hesaba taşınana kadar çalışır. |
+| “Bir adres için UIVK dışa aktarmak yalnızca o adresi gösterir.” | Görüntüleme anahtarları hesap düzeyinde kapsamlandırılır. UIVK, hesaptaki her havuzun gelen hareketlerini gösterir. |
+| “`zcash-cli z_exportviewingkey` hâlâ çalışıyor.” | Hayır. zcashd, 18 Temmuz 2026’da destek sonu nedeniyle durduruldu; bunun yerine Zallet’ın `z_exportviewingkey` / `z_importviewingkey` yöntemlerini kullanın. |
+| “Görüntüleme anahtarını bir web aracına yapıştırmak güvenlidir, çünkü salt okunurdur.” | Salt okunur olması, o hesaba ait tüm işlem geçmişinizin siteyi işleten kişiye verildiği gerçeğini değiştirmez. Anahtarı kendi çalıştırdığınız bir cüzdana aktarın. |
+| “Zallet, Zallet’ın dışa aktarabildiği her görüntüleme anahtarını içe aktarabilir.” | Hayır. Zallet yalnızca Sapling genişletilmiş tam görüntüleme anahtarlarını içe aktarır. Birleşik `uview…` anahtarları, Zkool gibi birleşik anahtarları kabul eden cüzdanlara aktarılmalıdır. |
 
 ## İlgili Sayfalar
 
-- [Ödeme Açıklamaları](/zcash-tech/payment-disclosures) — bir hesaba sürekli erişim vermeden tek bir ödemenin seçilmiş ayrıntılarını kanıtlama
+- [Ödeme Açıklamaları](/zcash-tech/payment-disclosures) — bir hesaba sürekli erişim izni vermeden tek bir ödemenin seçili ayrıntılarını kanıtlama
 - [Birleşik Adresler](/zcash-tech/unified-addresses) — görüntüleme anahtarı alıcılarını taşıyan adres katmanı
-- [Ironwood](/zcash-tech/ironwood) — Orchard’in geçiş yaptığı NU6.3 korumalı havuz
-- [Turnike](/zcash-tech/the-turnstile) — izleyicilerin takip edebileceği Orchard’den Ironwood’ye geçiş mekanizması
+- [Ironwood](/zcash-tech/ironwood) — Orchard’in taşındığı NU6.3 korumalı havuzu
+- [Turnike](/zcash-tech/the-turnstile) — izleyicilerin takip edebileceği Orchard’den Ironwood’e geçiş mekanizması
+- [Korumalı Soğuk İmzalama](/zcash-tech/shielded-cold-signing) — donanım cüzdanlarının görüntüleme anahtarını nasıl paylaştığı ve harcama anahtarını nasıl koruduğu
 - [Cüzdanlar](/using-zcash/wallets) — cüzdanların, görüntüleme anahtarı desteğinin ve Ironwood hazırlığının tam dizini
-- [Bir Viewing Key’dan İşlem Geçmişini Dışa Aktarma](/guides/viewing-key-transaction-export) — içe aktarılan bir anahtarı eksiksiz bir txid/ücret/not geçmişi dosyasına dönüştürme
+- [Viewing Key](/guides/viewing-key-transaction-export)’den İşlem Geçmişini Dışa Aktarma — içe aktarılan bir anahtarı tam bir txid/ücret/memo geçmiş dosyasına dönüştürme
 
 ## Kaynaklar
 
-Viewing key'leri gerektiği kadar kullanın ve sorulan soruyu yanıtlayan en dar kapsamlı anahtarı tercih edin.
+Görüntüleme anahtarlarını yalnızca gerektiğinde kullanın ve sorulan soruyu yanıtlayan en kısıtlı anahtarı tercih edin.
 
-- [Ödeme açıklamaları](/zcash-tech/payment-disclosures) - bir hesaba sürekli erişim vermeden tek bir ödemenin seçilmiş ayrıntılarını kanıtlama
-- [ZIP 326: NU6.3 Cüzdanlar için Sonuçlar](https://zips.z.cash/zip-0326) — görüntüleme anahtarlarının Orchard ve Ironwood havuzları arasında nasıl davrandığı
-- [ZIP 229: Sürüm 6 İşlem Biçimi](https://zips.z.cash/zip-0229) — Orchard ve Ironwood havuzlarını tanımlar
+- [Ödeme açıklamaları](/zcash-tech/payment-disclosures) - bir hesaba sürekli erişim vermeden tek bir ödemenin seçili ayrıntılarını kanıtlama
+- [ZIP 326: NU6.3’ün Cüzdanlar Üzerindeki Sonuçları](https://zips.z.cash/zip-0326) — görüntüleme anahtarlarının Orchard ve Ironwood havuzlarında nasıl davrandığı
+- [ZIP 318: Orchard’dan Ironwood’e Geçiş](https://zips.z.cash/zip-0318) — bir cüzdanın kendi Orchard fonlarını nasıl taşıdığı ve görüntüleme anahtarının neleri tanıyabildiği
 - [ZIP 310](https://zips.z.cash/zip-0310) — görüntüleme anahtarı spesifikasyonu
 - [Zallet değişiklik günlüğü](https://github.com/zcash/zallet/blob/main/CHANGELOG.md) — hangi sürümün hangi RPC yöntemini eklediği
 - [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — desteklenen hesap ve anahtar türleri
-- [ECC, Görüntüleme Anahtarlarının Açıklaması](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [ECC, Görüntüleme Anahtarlarını Açıklamak](https://electriccoin.co/blog/explaining-viewing-keys/)
 - [ECC, Seçici Açıklama ve Görüntüleme Anahtarları](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
 - [ECC, Zcash Viewing Key Video Sunumu](https://www.youtube.com/watch?v=NXjK_Ms7D5U&t=199s)

@@ -2,6 +2,7 @@
 
 - 使用专用的非特权用户 + 内核级 systemd 沙箱（隔离方式与 Docker 相同）。  
 - RPC 仅限本地主机，并使用安全的 cookie 身份验证（默认且推荐）。  
+- 在 NixOS 上，[zcash.nix](/guides/zcash-nixos) 仅通过几行配置即可设置一个具有类似沙箱隔离的 `zebrad` 服务。
 
 
 ---

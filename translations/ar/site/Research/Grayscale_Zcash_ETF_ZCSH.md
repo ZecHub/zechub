@@ -10,7 +10,7 @@ ZEC من السوق المفتوحة مثل أي طرف آخر.
 *صندوق Zcash ETF*، وهو أول منتج فوري لـ Zcash يُتداول في منصات التداول (exchange) الأمريكية، وأصبح
 اليوم من أكبر الجهات المنفردة التي تحتفظ بـ ZEC.
 
-![كيف يعمل صندوق Grayscale Zcash ETF: يشتري المستثمرون أسهم ZCSH عبر شركة وساطة ويحصلون على انكشاف على السعر فقط، بينما يحتفظ الصندوق الاستئماني بعملات ZEC لدى Coinbase Custody في محافظ شفافة؛ ويُنشئ المشاركون المعتمدون الأسهم ويستردّونها في سلال من 10,000 سهم مقابل النقد، وتُدفع رسوم الجهة الراعية من ZEC الخاصة بالصندوق، لذا تتناقص كمية ZEC لكل سهم بمرور الوقت](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## صندوق واحد عبر ثلاث مراحل
 

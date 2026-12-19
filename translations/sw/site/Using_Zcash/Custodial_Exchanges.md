@@ -17,7 +17,7 @@ Ironwood ni bwawa la faragha [shielded pool] lililowasili pamoja na uboreshaji w
 - Tovuti: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - Jozi: ZEC/BTC
 - Inaauni: Uwazi (transparent)
-- Muda wa kuweka amana: Takriban dakika 30 (uthibitisho 24)
+- Muda wa kuweka amana: Takriban 10 dakika (uthibitisho 24)
 - Ironwood: Haihusiki, anwani za uwazi pekee
 ___
 
@@ -43,7 +43,7 @@ ___
 - Tovuti: [Binance](https://binance.com)
 - Jozi: ZOTE/ZEC
 - Inaauni: Ya uwazi (Kuweka amana kwa anwani ya TEX)
-- Muda wa kuweka amana: Dakika 20
+- Muda wa kuweka amana: 10 dakika
 - Ironwood: Haitumiki, anwani za uwazi pekee
 ___
 
@@ -69,7 +69,7 @@ ___
 - Tovuti: [Bitfinex](https://bitfinex.com)
 - Jozi: ZOTE/ZEC
 - Inaauni: Ya uwazi
-- Muda wa kuweka amana: Dakika 25 
+- Muda wa kuweka amana: 9 dakika
 - Ironwood: Haitumiki, anwani za uwazi pekee
 ___
 
@@ -82,9 +82,8 @@ ___
 - Tovuti: [Coinbase](https://coinbase.com)
 - Jozi: ZOTE/ZEC
 - Inaauni: Ya uwazi
-- Muda wa kuweka amana: Dakika 150
+- Muda wa kuweka amana: 26 dakika
 - Ironwood: Haitumiki, anwani za uwazi pekee
-___
 
  ### [Gemini](https://gemini.com)
 
@@ -95,9 +94,8 @@ ___
 - Tovuti: [Gemini](https://gemini.com)
 - Jozi: ZOTE/ZEC
 - Inaauni: Ya uwazi | Kutoa kwa anwani za faragha na anwani zilizounganishwa, Orchard tangu Novemba 2025
-- Muda wa kuweka amana: Dakika 50 
+- Muda wa kuweka amana: 10 dakika
 - Ironwood: Kutoa kwa anwani za faragha kunaungwa mkono, bwawa halijabainishwa
-___
 
 ### [HTX](https://www.htx.com)
 
@@ -109,7 +107,7 @@ ___
 - Jozi: ZOTE/ZEC
 - Inaauni: Ya uwazi
 - Hali: Amana na utoaji wa ZEC umesimamishwa kwa sasa (kulingana na API ya umma ya HTX, Novemba 2026); biashara ya spot bado imeorodheshwa
-- Muda wa kuweka amana: Dakika 35 
+- Muda wa kuweka amana: 12 dakika 
 - Ironwood: Haitumiki, anwani za uwazi pekee
 ___
 
@@ -122,7 +120,7 @@ ___
 - Tovuti: [Kraken](https://kraken.com)
 - Jozi: ZOTE/ZEC
 - Inaauni: Ya uwazi
-- Muda wa kuweka amana: Dakika 60
+- Muda wa kuweka amana: 21 dakika
 - Ironwood: Haitumiki, anwani za uwazi pekee
 ___
 
@@ -135,7 +133,7 @@ ___
 - Tovuti: [KuCoin](https://kucoin.com)
 - Jozi: ZOTE/ZEC
 - Inaauni: Ya uwazi
-- Muda wa kuweka amana: Dakika 20 
+- Muda wa kuweka amana: 7 dakika
 - Ironwood: Haitumiki, anwani za uwazi pekee
 ___
 
@@ -148,7 +146,7 @@ ___
 - Tovuti: [OKX](https://www.okx.com)
 - Jozi: ZOTE/ZEC
 - Inaauni: Ya uwazi
-- Muda wa kuweka amana: Dakika 25 
+- Muda wa kuweka amana: 9 dakika
 - Ironwood: Haitumiki, anwani za uwazi pekee
 ___
 

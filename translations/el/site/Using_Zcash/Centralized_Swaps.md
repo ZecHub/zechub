@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Ιστότοπος: https://github.com/firoorg/FiroDEX-Desktop
 - Περιγραφή: Εφαρμογή desktop για atomic swap. Δεν συντηρείται πλέον: το Firo έχει αρχειοθετήσει το αποθετήριο FiroDEX-Desktop και η τελευταία έκδοσή του είναι η 0.8.2-beta (Φεβρουάριος 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Ιστότοπος: https://ff.io
 - Περιγραφή: Άμεσο, πλήρως αυτόματο ανταλλακτήριο κρυπτονομισμάτων με Lightning Network.
@@ -141,3 +141,12 @@ ___
 
 - Ιστότοπος: https://leodex.io/
 - Περιγραφή: Crosschain swaps χωρίς λογαριασμό και χωρίς KYC. Στείλε BTC, ETH και άλλα από οποιοδήποτε πορτοφόλι, ανταλλακτήριο ή cold storage σε μία διεύθυνση κατάθεσης μίας χρήσης και λάβε ZEC — δεν απαιτείται σύνδεση πορτοφολιού.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Ιστότοπος: https://ghostswap.io/zcash-exchange/
+- Περιγραφή: Κάνε swap ZEC με πάνω από 1,600 νομίσματα, όπως BTC, ETH, USDT και XMR. Για να ξεκινήσεις ένα swap, δεν χρειάζεσαι λογαριασμό, email ή να ανεβάσεις ταυτότητα, και τα νομίσματα πηγαίνουν απευθείας στο δικό σου πορτοφόλι. Διατίθεται mirror onion του Tor.

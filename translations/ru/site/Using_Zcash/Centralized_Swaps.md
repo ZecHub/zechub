@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Centralized_Swaps.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Централизованные платформы для обмена
@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Веб-сайт: https://github.com/firoorg/FiroDEX-Desktop
 - Описание: Десктопное приложение для атомарных свопов. Больше не поддерживается: Firo архивировал репозиторий FiroDEX-Desktop, последний релиз — 0.8.2-beta (февраль 2025 года).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Веб-сайт: https://ff.io
 - Описание: Мгновенный, полностью автоматический обмен криптовалют с Lightning Network.
@@ -141,3 +141,12 @@ ___
 
 - Веб-сайт: https://leodex.io/
 - Описание: Кроссчейн-свопы без аккаунта и KYC. Отправляйте BTC, ETH и другие активы из любого кошелька, биржи или холодного хранилища на одноразовый адрес для депозита и получайте ZEC — подключение кошелька не требуется.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Сайт: https://ghostswap.io/zcash-exchange/
+- Описание: Обменивайте ZEC на более чем 1,600 монет, включая BTC, ETH, USDT и XMR. Для начала обмена не нужны аккаунт, электронная почта или загрузка удостоверения личности, а монеты поступают прямо на ваш кошелёк. Доступно Tor onion-зеркало.

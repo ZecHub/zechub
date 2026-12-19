@@ -2,6 +2,7 @@
 
 - Hutumia mtumiaji maalum asiye na ruhusa za juu pamoja na uwekeaji kwenye sandbox wa systemd katika kiwango cha kernel (kutenga sawa na Docker).  
 - RPC inaruhusiwa kwenye localhost pekee na hutumia uthibitishaji salama wa cookie (chaguomsingi na unaopendekezwa).  
+- Kwenye NixOS, [zcash.nix](/guides/zcash-nixos) huanzisha huduma ya `zebrad` iliyowekwa kwenye sandbox kwa njia sawa kwa mistari michache ya usanidi.
 
 
 ---

@@ -17,9 +17,8 @@ Ironwood è la pool schermata introdotta con l'aggiornamento di rete di luglio 2
 - Sito web: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
 - Coppie: ZEC/BTC
 - Supporta: trasparente
-- Tempo di deposito: circa 30 minuti (24 conferme)
+- Tempo di deposito: circa 10 minuti (24 conferme)
 - Ironwood: non applicabile, solo indirizzi trasparenti
-___
 
 ### [Backpack](https://backpack.exchange)
 
@@ -43,7 +42,7 @@ ___
 - Sito web: [Binance](https://binance.com)
 - Coppie: ALL/ZEC
 - Supporta: Trasparente (deposito su indirizzo TEX)
-- Tempo di deposito: 20 minuti
+- Tempo di deposito: 10 minuti
 - Ironwood: Non applicabile, solo indirizzi trasparenti
 ___
 
@@ -69,9 +68,8 @@ ___
 - Sito web: [Bitfinex](https://bitfinex.com)
 - Coppie: ALL/ZEC
 - Supporta: Trasparente
-- Tempo di deposito: 25 minuti 
+- Tempo di deposito: 9 minuti
 - Ironwood: Non applicabile, solo indirizzi trasparenti
-___
 
 ### [Coinbase](https://coinbase.com)
 
@@ -82,9 +80,8 @@ ___
 - Sito web: [Coinbase](https://coinbase.com)
 - Coppie: ALL/ZEC
 - Supporta: Trasparente
-- Tempo di deposito: 150 minuti
+- Tempo di deposito: 26 minuti
 - Ironwood: Non applicabile, solo indirizzi trasparenti
-___
 
  ### [Gemini](https://gemini.com)
 
@@ -95,9 +92,8 @@ ___
 - Sito web: [Gemini](https://gemini.com)
 - Coppie: ALL/ZEC
 - Supporta: Prelievi trasparenti, schermati e unificati, Orchard da novembre 2025
-- Tempo di deposito: 50 minuti 
+- Tempo di deposito: 10 minuti
 - Ironwood: Prelievi schermati supportati, pool non indicato
-___
 
 ### [HTX](https://www.htx.com)
 
@@ -108,8 +104,8 @@ ___
 - Sito web: [HTX](https://www.htx.com) (in precedenza Huobi)
 - Coppie: ALL/ZEC
 - Supporta: Trasparente
-- Stato: ZEC depositi e prelievi attualmente sospesi (secondo l'API pubblica HTX, novembre 2026); il trading spot è ancora disponibile
-- Tempo di deposito: 35 minuti 
+- Stato: ZEC depositi e prelievi attualmente sospesi (secondo l'API pubblica HTX, novembre 2026); il trading spot è ancora presente
+- Tempo di deposito: 12 minuti
 - Ironwood: Non applicabile, solo indirizzi trasparenti
 ___
 
@@ -122,9 +118,8 @@ ___
 - Sito web: [Kraken](https://kraken.com)
 - Coppie: ALL/ZEC
 - Supporta: Trasparente
-- Tempo di deposito: 60 minuti
+- Tempo di deposito: 21 minuti
 - Ironwood: Non applicabile, solo indirizzi trasparenti
-___
 
 ### [KuCoin](https://kucoin.com)
 
@@ -135,9 +130,8 @@ ___
 - Sito web: [KuCoin](https://kucoin.com)
 - Coppie: ALL/ZEC
 - Supporta: Trasparente
-- Tempo di deposito: 20 minuti 
+- Tempo di deposito: 7 minuti
 - Ironwood: Non applicabile, solo indirizzi trasparenti
-___
 
 ## [OKX (precedentemente OKEx)](https://www.okx.com)
 
@@ -148,9 +142,8 @@ ___
 - Sito web: [OKX](https://www.okx.com)
 - Coppie: ALL/ZEC
 - Supporta: Trasparente
-- Tempo di deposito: 25 minuti 
+- Tempo di deposito: 9 minuti
 - Ironwood: Non applicabile, solo indirizzi trasparenti
-___
 
 ### [Robinhood](https://robinhood.com)
 

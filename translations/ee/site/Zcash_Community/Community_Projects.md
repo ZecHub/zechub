@@ -142,7 +142,7 @@ Desktop gakotoku si kpɔna ko, si woɖo na amewo kple habɔbɔwo si hiã be woak
 
 ## Didiƒeawo, Data, Kple Network Ƒe Ɖoɖowo Ƒuƒopéwo
 
-### ZecBlock
+### ZecBlock (Konclave)
 ɣaɣla-gbãtɔ Zcash blockchain ƒe didiƒe (tsã nye CipherScan). Woɖoe kple Next.js 15, TypeScript, kple Rust/WASM. Didiwo mele query metadata ɖem fia o. Interface yeye si woɖo wòŋu, kple home page si wòate ŋu atrɔ, ɖoɖonu ƒe Q&A (beta), chart siwo woate ŋu ama ame, kple bubuawo.  
 [Yi nàkpɔ](https://zecblock.com/)
 
@@ -166,7 +166,7 @@ Browser-me ƒe Zcash Unified Address parser na Unified Addresses ƒe nudzrokpɔ.
 Xexeme blibo ƒe anyigbaŋuti ƒe nɔnɔ ƒe mɔɖoɖo na asitsɔƒeawo kple teƒewo siwo xɔa Zcash.  
 [Yi nàkpɔ](https://zecmap.com/)
 
-### ZECping
+### zecping
 Dɔwɔnu si wòato akpɔ gRPC ƒe ɖoɖoɣeyiɣi na Zcash lightwalletd ɣaɣla dzesi ŋɔŋlɔwo.  
 [Yi nàkpɔ](https://github.com/zecrocks/zecping)
 
@@ -263,6 +263,10 @@ Threshold signature scheme (FROST) ƒe dɔ si wowɔna be woazãe kekeake le Zcas
 ### MonteZcret Benchmark
 Open-source ƒe performance-testing ƒe dɔwɔwɔ si le Zcash blockchain ƒe data ƒe synchronization ƒe mɔ vovovowo dometɔwo kpɔm.  
 [Yi nàkpɔ](https://github.com/openkoder/benchmarks_zcash/)
+
+### AppliedZcash
+Mɔnu siwo na Zcash mɔ̃ ƒe ɖoɖoŋlɔla be woatu dɔwɔƒe tso ɣaɣla didienuwo, nya kpuiwo, kple safuiwo me, kple demo siwo le edziedzi.  
+[Yi](https://appliedzcash.com/)
 
 ---
 

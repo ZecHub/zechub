@@ -1,27 +1,76 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/ZEC_Use_Cases.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Temelleri
+# ZEC Kullanım Alanları
 
-## ZEC Kullanım Alanları
+ZEC'ın üç temel kullanım alanı vardır: ödemeler, değer saklama ve gizli mesajlaşma. Korumalı (shielded) işlemler adresleri, tutarı ve memo alanını şifreli tutar; yine de isterseniz bunları paylaşmanıza olanak tanır.
 
-#### Ödemeler
+<div className="hidden md:block">
 
-İnsanlar, düşük ücretlerle verimli ve güvenli şekilde işlem yapmak için ZEC kullanır. Shielded Zcash, işlemlerin gizli kalmasını sağlarken, dilerlerse adres ve işlem bilgilerini paylaşma seçeneğini de sunar. Özel, "Z-Z" işlemler herkese açık blokzincirde görünür; böylece gerçekleştiği ve ücretlerin ödendiği bilinir. Ancak adresler, işlem tutarı ve not alanının tamamı şifrelenmiştir ve kamuya açık şekilde görünmez. 
+| Kullanım alanı | Kısaca | Daha fazla bilgi |
+| --- | --- | --- |
+| **Ödemeler** | Gizli kalan korumalı işlemlerle düşük ücretler karşılığında verimli ve güvenli işlem yapın | [Zcash ile Ödeme](https://z.cash/pay-with-zcash/) |
+| **Değer saklama** | 21 milyon ZEC ile sınırlı arzı olan, sağlam ve gizliliği koruyan bir varlıkta birikimlerinizi tutun | [Zcash Madenciliği](https://z.cash/mining-zcash/) |
+| **Mesajlaşma** | Korumalı bir işlemin memo alanında tamamen şifrelenmiş mesajlar gönderin | [Şifrelenmiş Memo Alanı](https://electriccoin.co/blog/encrypted-memo-field/) |
 
-#### Değer Saklama Aracı
+</div>
 
-İnsanlar ayrıca ZEC’i, gizliliği koruyan sağlam bir varlıkta servet saklamak için de kullanabilir. Toplamda yalnızca 21 milyon ZEC birimi olacaktır; bu da varlığın arzının sabit olduğu anlamına gelir. 21 milyonuncu ZEC [dolaşıma kazandırıldığında](https://z.cash/mining-zcash/), varlık enflasyon karşıtı hale gelecektir. Enflasyon karşıtı varlıklar, merkezi bekçilerin ulusal para arzını şişirdiği durumlarda enflasyona karşı iyi bir korunma aracıdır.
+<div className="md:hidden my-4 space-y-3">
 
-#### Mesajlaşma
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-İnsanlar, shielded bir Z-Z işlemin not alanını kullanarak tamamen şifrelenmiş mesajlar gönderebilir. Bir not göndermek için kullanıcıların bir işlem gerçekleştirmesi ve işlem ücreti ödemesi gerekir; bu ücret $0.01’den daha azdır.
+**Ödemeler**
 
-#### Kaynaklar
+Gizli kalan korumalı işlemlerle düşük ücretler karşılığında verimli ve güvenli işlem yapın.
 
-[Şifrelenmiş Not Alanı](https://electriccoin.co/blog/encrypted-memo-field/)
+[Zcash ile Ödeme](https://z.cash/pay-with-zcash/)
 
-[Zcash ile Ödeyin](https://z.cash/pay-with-zcash/)
+</div>
 
-[Zcash ile Nerelerde Ödeme Yapılır](https://paywithz.cash/)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Değer saklama**
+
+21 milyon ZEC ile sınırlı arzı olan, sağlam ve gizliliği koruyan bir varlıkta birikimlerinizi tutun.
+
+[Zcash Madenciliği](https://z.cash/mining-zcash/)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Mesajlaşma**
+
+Korumalı bir işlemin memo alanında tamamen şifrelenmiş mesajlar gönderin.
+
+[Şifrelenmiş Memo Alanı](https://electriccoin.co/blog/encrypted-memo-field/)
+
+</div>
+
+</div>
+
+## Ödemeler
+
+İnsanlar ZEC'ı düşük ücretlerle verimli ve güvenli işlem yapmak için kullanır. Korumalı Zcash, işlemlerin gizli kalmasını sağlar ve isteyenlerin adres ve işlem bilgilerini paylaşmasına da olanak tanır. Gizli “Z-Z” işlemleri, gerçekleştiklerinin ve ücretlerin ödendiğinin bilinmesi için kamuya açık blokzincirde (blockchain) görünür. Ancak adresler, işlem tutarı ve memo alanı şifrelenir ve kamuya açık değildir.
+
+## Değer saklama
+
+İnsanlar birikimlerini sağlam, gizliliği koruyan bir varlıkta saklamak için ZEC'ı da kullanabilir. Toplamda yalnızca 21 milyon ZEC birimi olacaktır; bu da varlığın arzının sabit olduğu anlamına gelir. 21 milyonuncu ZEC [madencilik yoluyla dolaşıma sokulduğunda](https://z.cash/mining-zcash/) varlık enflasyona karşı koruma sağlayan bir hâle gelecektir. Merkezi bekçiler ulusal para arzını artırdığında, enflasyona karşı koruma sağlayan varlıklar enflasyona karşı iyi bir güvence sunar.
+
+## Mesajlaşma
+
+İnsanlar tamamen şifrelenmiş mesajlar göndermek için korumalı bir Z-Z işleminin memo alanını kullanabilir. Memo göndermek için kullanıcıların bir işlem gerçekleştirmesi ve 0,01 $'dan daha düşük bir işlem ücreti ödemesi gerekir.
+
+## Kaynaklar
+
+- [Şifrelenmiş Memo Alanı](https://electriccoin.co/blog/encrypted-memo-field/)
+- [Zcash ile Ödeme](https://z.cash/pay-with-zcash/)
+- [Zcash ile Ödeme Yapılabilecek Yerler](https://paywithz.cash/)
+
+## İlgili sayfalar
+
+- [Zcash Temelleri](/start-here/what-is-zec-and-zcash): ZEC ve Zcash'ın ne olduğu
+- [Zcash Para Politikası](/start-here/zcash-monetary-policy): arzın ve blok ödüllerinin nasıl işlediği
+- [Memos](/using-zcash/memos): şifrelenmiş memo alanının nasıl kullanılacağı
+- [ZEC Satın Alma](/using-zcash/buying-zec): ilk ZEC'ınızı nasıl edinebileceğiniz

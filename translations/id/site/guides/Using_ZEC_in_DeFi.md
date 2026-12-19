@@ -120,11 +120,9 @@ Pelajari Lebih Lanjut di: <br /> 1. [THORChain Visi](https://thorchain.org/visio
 
 ## Protokol Templar
 
-Protokol [Templar](https://www.templarfi.org/) adalah protokol DeFi yang berfokus pada pengembangan solusi keuangan yang menjaga privasi.
+[Templar Protocol](https://app.templarfi.org/) adalah protokol pinjaman dengan jaminan berlebih di NEAR. Setiap pasar adalah smart contract terisolasi dan tidak dapat diubah yang memasangkan satu aset jaminan dengan satu aset pinjaman. Jaminan yang disimpan di chain lain mencapai NEAR melalui [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-Dengan menggabungkan konsep DeFi dengan teknologi privasi blockchain, Protokol Templar bertujuan menciptakan aplikasi keuangan yang tetap terbuka sambil melindungi data sensitif pengguna.
-
-Bagi ekosistem Zcash, pendekatan ini selaras dengan visi pengembangan keuangan yang menjaga privasi berbasis teknologi zero-knowledge. Integrasi teknologi privasi dengan DeFi memungkinkan terciptanya layanan keuangan yang lebih aman, privat, dan berorientasi pada pengguna.
+Untuk ekosistem Zcash, Templar mencantumkan pasar yang menerima ZEC (melalui NEAR Intents) sebagai jaminan untuk meminjam USDC di Stellar. Ini memungkinkan pemegang ZEC meminjam dengan posisi mereka sebagai jaminan tanpa menjualnya. Periksa rasio jaminan dan sumber oracle saat ini di [Templarparameter risiko](https://docs.templarfi.org/guide/risk-parameters.html) sebelum menggunakannya, dan perhatikan bahwa posisi pinjaman dapat dilikuidasi jika nilai jaminan turun.
 
 Pelajari Lebih Lanjut di : [Templar Protokol Pelajari](https://docs.templarfi.org/guide/)
 

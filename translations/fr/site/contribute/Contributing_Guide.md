@@ -4,17 +4,14 @@
 
 # Contribuer à ZecHub
 
-ZecHub aide les gens à se familiariser avec Zcash. Si vous lisez cette page, nous sommes ravis que vous envisagiez de contribuer ! Chacune de vos contributions apparaîtra sur [zechub.wiki](https://www.zechub.wiki/) et sur les autres réseaux sociaux de ZecHub.
 
-### Nouveaux contributeurs
+## En bref
 
-Pour avoir une vue d'ensemble de ZecHub, lisez le [README](https://github.com/ZecHub/zechub/blob/main/README.md).
-
-
-### Premiers pas
-
-ZecHub utilise GitHub pour gérer les contributions de la communauté. Si vous découvrez GitHub, pas d'inquiétude ! Nous allons vous expliquer en détail comment vous impliquer en tant que contributeur communautaire de ZecHub. Nous versons des pourboires en ZEC protégés pour les contributions acceptées. Les montants des récompenses ne sont pas fixés en ZEC : consultez [Comment les récompenses sont fixées](#how-rewards-are-set). Dans ce guide, vous trouverez une vue d'ensemble du processus de contribution : ouverture d'une issue, création d'une pull request (PR), relecture et fusion de la PR.
-
+- ZecHub aide les gens à découvrir Zcash. Les contributions sont publiées sur [zechub.wiki](https://zechub.wiki/) et sur les réseaux sociaux de ZecHub.
+- Vous pouvez rédiger ou corriger des pages du wiki, les traduire, rédiger la newsletter, réaliser des vidéos, concevoir des visuels ou créer des outils.
+- Les contributions acceptées donnent lieu à une gratification en ZEC protégé. Le montant suit la [politique relative aux montants des primes](https://bounties.zechub.wiki/docs/bounty-amounts), et n'est pas un tarif fixe en ZEC.
+- Le travail se fait sur GitHub : ouvrez un ticket ou une pull request (PR), puis un responsable de maintenance l'examine.
+- Suivez le [guide de style](/contribute/style-guide) et rejoignez les [liens de la communauté](/zcash-community/community-links) avant de commencer.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -27,66 +24,49 @@ ZecHub utilise GitHub pour gérer les contributions de la communauté. Si vous d
   />
 </div>
 
+## Comment contribuer
 
-### Rejoignez la conversation
+1. **Participez à la conversation.** Rejoignez [Discord](https://discord.gg/zcash), trouvez le forum et les autres canaux dans les [liens de la communauté](/zcash-community/community-links), puis indiquez sur quoi vous souhaitez travailler.
+2. **Lisez la présentation.** Le fichier [README](https://github.com/ZecHub/zechub/blob/main/README.md) explique l'organisation du projet.
+3. **Choisissez une tâche.** Parcourez les tâches ouvertes sur [ZEC Bounties](https://bounties.zechub.wiki/), les tickets [ZecHub](https://github.com/ZecHub/zechub/issues) ou les tickets du wiki [ZecHub](https://github.com/ZecHub/zechub-wiki/issues), ou proposez votre propre idée.
+4. **Effectuez votre modification et ouvrez une PR.** Suivez le [guide de style](/contribute/style-guide). Prenez une page existante de la même section comme référence structurelle.
+5. **Répondez aux commentaires de révision.** Un responsable de maintenance fusionne la PR lorsqu'elle est prête, ou propose des modifications dans la PR. Posez votre question sur le canal #zechub de [Discord](https://discord.gg/zcash) si vous avez besoin d'une personne pour examiner votre PR.
 
-Tout d'abord, rejoignez la conversation via nos [liens communautaires](https://zechub.wiki/zcash-community/community-links).
+Si vous découvrez GitHub, la vidéo ci-dessus présente le processus, de l'ouverture d'un ticket à la fusion d'une PR.
 
-### Guides de style
+## Ce à quoi vous pouvez contribuer
 
-Toute contribution à ZecHub doit respecter le [guide de style de ZecHub](https://zechub.wiki/contribute/style-guide). Cela concerne les wikis, la documentation et les contenus pour les réseaux sociaux.
+| Contribution | Description | Comment commencer |
+| --- | --- | --- |
+| Développement | Travail approuvé qui contribue à l'écosystème Zcash, par exemple sur le wiki, les portefeuilles ou les applications | Choisissez une tâche sur [ZEC Bounties](https://bounties.zechub.wiki/) ou proposez-en une |
+| Wiki : nouvelle page | Contenu pédagogique sur Zcash, les cas d'utilisation de ZEC, les guides destinés aux nouveaux utilisateurs, la communauté et l'écosystème, ainsi que les outils de confidentialité | Repérez les lacunes du wiki, puis ouvrez une PR dans le dépôt |
+| Wiki : traduction | Traduisez une page existante dans votre langue | Consultez les [notes de synchronisation des traductions](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) |
+| Wiki : modification ou correction | Corrigez une information obsolète, une coquille ou un lien brisé | Utilisez le lien de modification en bas de la page et soumettez une PR |
+| Newsletter : nouvelle édition | Rédigez la newsletter hebdomadaire sur l'écosystème | Écrivez aux responsables de la rédaction dans #zecweekly sur [Discord](https://discord.gg/zcash), puis suivez les [instructions pour la newsletter](/contribute/zecweekly-newsletter) |
+| Newsletter : traduction | Traduisez la newsletter dans votre langue | Indiquez à l'équipe la langue et le canal sur lequel vous la publieriez |
+| Tutoriels vidéo | Tutoriels sur les applications Zcash | Ouvrez une PR dans zechub/tutorials ou envoyez la vidéo dans #video-content sur [Discord](https://discord.gg/zcash) |
+| Podcast ou émission | Émission d'actualité, podcast ou présentation | Décrivez votre idée dans #video-content sur [Discord](https://discord.gg/zcash). Les récompenses plus importantes nécessitent une proposition à la DAO |
+| Publications créatives | Courtes vidéos, GIF, mèmes, vignettes | Respectez le guide de style et posez votre question dans #design sur [Discord](https://discord.gg/zcash) |
 
-### Comment contribuer
+Vous avez une autre idée ? Parlez-en à l'équipe dans #general sur [Discord](https://discord.gg/zcash), et la DAO pourra décider de la soutenir.
 
-ZecHub est un projet communautaire qui vise à offrir du soutien et des ressources aux utilisateurs et aux développeurs de Zcash. Il existe de nombreuses façons de participer à ZecHub : rédiger pour notre newsletter hebdomadaire, enrichir notre base de connaissances ou aider aux projets de développement.
+## Pages du wiki
 
-Voici les types de contributions que ZecHub accepte actuellement :
+Le wiki traite des sujets suivants :
 
-### Comment les récompenses sont fixées
+- Zcash et les technologies associées
+- Les cas d'utilisation de ZEC
+- Les guides destinés aux nouveaux utilisateurs
+- La communauté et l'écosystème Zcash
+- L'écosystème de la confidentialité et les outils
 
-Les pourboires sont versés en ZEC protégés. Les montants en ZEC qui figuraient auparavant dans les titres ci-dessous étaient des instantanés historiques fondés sur un ancien taux ZEC/USD. Ne les considérez pas comme des taux actuels.
+Lorsque vous rédigez ou modifiez une page, suivez le [guide de style](/contribute/style-guide) : commencez par un résumé, citez vos sources et évitez les formulations comme « dernier » ou « mis à jour le », qui deviennent rapidement obsolètes.
 
-Comment un montant est choisi :
+Les traductions des pages du wiki sont comparées à leur source anglaise à l'aide d'un manifeste d'empreintes de source. Les [notes de synchronisation des traductions](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) expliquent la détection des pages obsolètes, le processus de synchronisation et la validation des termes protégés. La limite globale de traduction de ZecHub est de 10 pages par semaine.
 
-1. Associez le travail à une fourchette en USD de la [politique des montants de primes](https://bounties.zechub.wiki/docs/bounty-amounts).
-2. Choisissez une cible à l'intérieur de cette fourchette, pas automatiquement le maximum.
-3. Convertissez au cours au comptant public ZEC/USD et indiquez ZEC sur la prime :
+## Tutoriels vidéo
 
-```
-zec_to_enter = usd_target / zec_usd_spot
-```
-
-Arrondissez à 4 décimales. Le fichier de politique est l'unique source de référence. Si cette page et ce fichier divergent, la politique prévaut.
-
-Les travaux rémunérés sont listés sur [ZEC Bounties](https://bounties.zechub.wiki/).
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="ZecBounties Explained | Earn ZEC by Contributing"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-Trois états qui ne sont pas équivalents :
-
-1. **Fusionnée** : la PR est acceptée dans le dépôt.
-2. **Récompense approuvée** : un sponsor ou la DAO convient qu'une récompense est due, et de son montant.
-3. **Payée** : les ZEC arrivent sur votre Unified Address protégée.
-
-Une contribution fusionnée n'approuve pas à elle seule une récompense. Une récompense approuvée n'est pas un paiement effectué.
-
-#### Travail de développement
-
-Tout travail de développement approuvé qui contribue à construire l'écosystème Zcash. Cela peut inclure notre wiki, de nouveaux portefeuilles ou toute application à laquelle vous pouvez penser.
-
-#### Tutoriels Zcash (vidéo)
-
-Voici un exemple de tutoriel ci-dessous :
-
+Les tutoriels sur les applications Zcash sont les bienvenus. Si une vidéo répond aux critères, ZecHub la publie et vous verse une gratification. En voici un exemple :
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -99,70 +79,51 @@ Voici un exemple de tutoriel ci-dessous :
   />
 </div>
 
-Créez et partagez des tutoriels sur les applications Zcash et soyez récompensé. Soumettez une PR à zechub/tutorials ou envoyez votre vidéo sur le canal #video-content de Discord. Si la vidéo répond à nos critères, nous la publierons et vous verserons un pourboire.
+## Récompenses
 
-#### Wiki ZecHub : nouvelle page de wiki publiée
+Les gratifications sont versées en ZEC protégé. La récompense n'est pas un montant fixe en ZEC.
 
-Notre site wiki propose des contenus pédagogiques sur Zcash dans un format simple et facile à assimiler. Zcash est une technologie très avancée, dotée d'une communauté dynamique, et il reste donc encore beaucoup de documentation à créer. Notre objectif est de produire de la documentation sur :
+1. **Faites correspondre le travail** à une fourchette en USD dans la [politique relative aux montants des primes](https://bounties.zechub.wiki/docs/bounty-amounts).
+2. **Choisissez un montant cible** dans cette fourchette. Il ne s'agit pas automatiquement du montant maximum.
+3. **Faites la conversion** au cours au comptant public ZEC/USD et indiquez le montant en ZEC dans la prime.
 
 ```
-- Zcash and its related technologies
-- ZEC (Zcash currency) Use cases
-- New User Guides
-- Zcash Community and Ecosystem
-- Privacy Ecosystem & Tools
+zec_to_enter = usd_target / zec_usd_spot
 ```
 
-Ce sont des domaines assez vastes, il y a donc beaucoup de matière. Si vous cherchez de l'inspiration, consultez notre [site de documentation wiki](https://zechub.wiki/) actuel et voyez ce qui manque. Une fois que vous avez choisi ce que vous voulez écrire, commencez vos modifications et apprenez à soumettre une PR au dépôt ZecHub. Toute notre documentation est créée et maintenue dans ce dépôt. Suivez le [guide de style de ZecHub](https://zechub.wiki/contribute/style-guide) lorsque vous rédigez une page de wiki, et prenez une page existante de la même section comme modèle de structure. Après avoir soumis une PR, envoyez un message à @dismad, @squirrel ou @vito dans la section #zechub du Discord : ils relironont votre PR et la fusionneront si elle est prête à être ajoutée au site. Si elle est fusionnée, ils ajouteront le document au site web ZecHub. Si le document n'est pas prêt, ils vous suggéreront des modifications dans la PR.
+Arrondissez à 4 décimales. Le fichier de politique fait foi. En cas de divergence entre cette page et ce fichier, la politique prévaut. Les travaux rémunérés sont répertoriés sur [ZEC Bounties](https://bounties.zechub.wiki/).
 
-#### Wiki ZecHub : page de wiki traduite
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
+    title="ZecBounties Explained | Earn ZEC by Contributing"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
 
-L'objectif de ZecHub est de proposer un centre éducatif open source auquel tout membre de la communauté Zcash peut contribuer. L'une des plus grandes réussites de ce centre est de voir des membres de la communauté traduire les contenus ZecHub dans leur langue.
+Ces trois états sont distincts :
 
-À noter : la limite globale de traduction de pages de ZecHub est de 10 pages par semaine.
+1. **Fusionnée.** La PR est acceptée dans le dépôt.
+2. **Récompense approuvée.** Un sponsor ou la DAO convient qu'une récompense est due et en détermine le montant.
+3. **Payée.** ZEC arrive à votre adresse unifiée protégée.
 
-Les pages localisées sélectionnées sous `translations/<locale>/site/` sont suivies par rapport à leur source anglaise grâce à un manifeste de hachages des sources. Consultez [translation/README-sync.md](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) pour la détection des pages obsolètes, le processus de synchronisation et la validation des termes protégés.
+La fusion d'une contribution n'entraîne pas à elle seule l'approbation d'une récompense, et l'approbation d'une récompense ne signifie pas que le paiement a été effectué.
 
-#### Wiki ZecHub : modification d'un document existant
+Pour recevoir un versement, remplissez le formulaire de déclaration des contributeurs en indiquant votre nom et une adresse protégée. Consultez [Aidez à construire ZecHub](/contribute/help-build-zechub) pour accéder au formulaire.
 
-Il arrive que les informations de notre documentation ne soient pas tout à fait exactes. Ce n'est pas grave. C'est justement pour cela que nous la publions en open source ! Si vous trouvez quelque chose à modifier dans un document du wiki, rendez-vous en bas du document (qui renvoie vers sa page GitHub) et proposez une modification via une PR.
+## Erreurs fréquentes
 
-#### Wiki ZecHub : lien cassé corrigé
+- **Commencer sans demander.** Indiquez ce que vous prévoyez de rédiger sur [Discord](https://discord.gg/zcash) afin d'éviter que deux personnes travaillent sur la même page.
+- **Copier des informations susceptibles de changer.** Faites un lien vers la source officielle plutôt que de copier des versions ou des montants.
+- **Penser qu'une PR fusionnée est payée.** Vérifiez les trois états ci-dessus.
+- **Ignorer le guide de style.** Les personnes chargées de la révision vous demanderont de modifier votre travail.
 
-Si vous constatez qu'un lien est cassé ou que quelque chose d'important est mal orthographié, rendez-vous en bas du document (qui renvoie vers sa page GitHub) et proposez la modification via une PR.
+## Pages associées
 
-#### Newsletter : nouvelle édition
-
-Nous produisons la newsletter hebdomadaire de l'écosystème. C'est une façon très simple et peu exigeante de participer ! La newsletter paraît chaque vendredi ou samedi. Si vous souhaitez rédiger une newsletter, envoyez un message à @squirrel dans la section #zecweekly de Discord pour le prévenir.
-
-Ensuite, vous pouvez vous rendre dans la [section newsletter de ce dépôt](/newsletter/newsletterbasics.md) et soumettre une pull request pour créer une nouvelle édition de la newsletter. Veuillez respecter le format utilisé dans ce [modèle](/newsletter/newslettertemplate.md).
-
-Une fois cela fait, @squirrel (ou dans Discord) verra que votre nouvelle édition de la newsletter est disponible, la relira puis la fusionnera dans le dépôt. Après la fusion, le contenu sera publié via Substack.
-
-#### Newsletter : traduction
-
-Nous avons actuellement des éditions en espagnol, en portugais et en russe. Les versions traduites sont publiées sur leurs propres réseaux sociaux, et nous faisons de notre mieux pour leur donner de la visibilité via les réseaux sociaux de ZecHub.
-
-Si vous souhaitez traduire la newsletter dans votre langue, indiquez-nous le canal sur lequel vous la partageriez et la langue dans laquelle vous la publieriez, afin que nous puissions coordonner sa sortie.
-
-#### Podcast : épisode publié sur les réseaux sociaux de ZecHub
-
-Vous avez une idée d'émission d'actualité, de podcast, de conférence Twitter ou d'un autre contenu vidéo ou audio ? Parlez-nous-en dans #video-content sur Discord et nous en discuterons.
-
-Les récompenses pour ce type de contenu sont un peu plus élevées : une proposition devra donc être soumise à la DAO de ZecHub avant l'approbation de la dépense.
-
-#### Publications créatives pour les réseaux sociaux
-
-Nous recherchons de nouveaux contenus engageants pour nos réseaux sociaux. Les vidéos courtes, GIF, mèmes et autres publications créatives sont acceptés s'ils respectent le [guide de style de ZecHub](https://zechub.wiki/contribute/style-guide). Le montant de la récompense suit la [politique des montants de primes](https://bounties.zechub.wiki/docs/bounty-amounts).
-
-Vous pouvez aussi concevoir des miniatures pour notre newsletter et notre podcast. Si vous avez un talent de designer, écrivez-nous dans #design sur Discord.
-
-#### D'autres idées ? Faites-le-nous savoir !
-
-Vous avez une autre suggestion ? Parlez-nous-en dans #general sur Discord. Nous pourrons en discuter et voir si la DAO de ZecHub est prête à la soutenir.
-
-### Pour conclure
-
-N'hésitez pas à commencer à contribuer à l'un des protocoles les plus respectés du secteur. C'est une excellente façon de vous impliquer dans Zcash. Si vous avez des questions sur la contribution, faites-le-nous savoir sur [Discord](#join-the-conversation).
-
-Merci !
+- [Guide de style](/contribute/style-guide) : comment rédiger pour ZecHub
+- [Aidez à construire ZecHub](/contribute/help-build-zechub) : d'autres façons d'aider et le formulaire des contributeurs
+- [ZecHub DAO](/contribute/zechub-dao) : comment les décisions de financement sont prises
+- [Liens de la communauté](/zcash-community/community-links) : Discord, le forum et les autres canaux

@@ -142,7 +142,7 @@ ZcashToCash (zcashto.cash) — من ZEC إلى Cash App أو Chime أو Monzo أ
 
 ## المستكشفات والبيانات ولوحات تحكم الشبكة
 
-### ZecBlock
+### ZecBlock (Konclave)
 مستكشف سلسلة الكتل لـ Zcash يضع الخصوصية أولاً (كان يُعرف سابقاً باسم CipherScan). بُني باستخدام Next.js 15 وTypeScript وRust/WASM. لا تكشف عمليات البحث بيانات الاستعلام الوصفية. واجهة معاد بناؤها تضم صفحة رئيسية قابلة للتخصيص وأسئلة وأجوبة للسلسلة (beta) ورسومًا بيانية قابلة للمشاركة وغير ذلك.  
 [زيارة](https://zecblock.com/)
 
@@ -166,7 +166,7 @@ ZcashToCash (zcashto.cash) — من ZEC إلى Cash App أو Chime أو Monzo أ
 خريطة عالمية للشركات والمواقع التي تقبل Zcash.  
 [زيارة](https://zecmap.com/)
 
-### ZECping
+### zecping
 أداة للتحقق من أوقات استجابة gRPC لعقد Zcash lightwalletd.  
 [زيارة](https://github.com/zecrocks/zecping)
 
@@ -263,6 +263,10 @@ ZcashToCash (zcashto.cash) — من ZEC إلى Cash App أو Chime أو Monzo أ
 ### معيار MonteZcret
 مشروع مفتوح المصدر لاختبار الأداء، يقيّم طرائق مختلفة لمزامنة بيانات سلسلة كتل Zcash.  
 [زيارة](https://github.com/openkoder/benchmarks_zcash/)
+
+### AppliedZcash
+أنماط لمطوري Zcash لبناء تطبيقات من note ومذكرات ومفاتيح محمية، مع عروض توضيحية مباشرة.  
+[زيارة](https://appliedzcash.com/)
 
 ---
 

@@ -1,132 +1,164 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zakura_Node.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ewé"/>
 </a>
 
-# Zakura Node
+# Zakura Nódù
 
-Zakura jẹ́ ìṣiṣẹ́ nódù ọ̀fẹ́, orísun gbogbo nódù tí ó ṣí sílẹ̀ fún Zcash, tí a ṣe fún ìwọ̀n. [Zebra](Zebra_Full_Node.md) àti nípasẹ̀ ìfọwọ́sowọ́pọ̀ láàrín **Valar Group** àti **Project Tachyon**, Zakura ń ṣe ìmúṣẹpọ̀ kíákíá, ìgé igi ìbílẹ̀, àti ipele ìbáramu fún ohun ìní. `zcashd` irinṣẹ́. Ẹ̀yà 1.0.0 ni a tú síta ní ọjọ́ kẹẹ̀ẹ́dógún oṣù Keje, ọdún 2026.
+Zakura jẹ́ ìmúṣẹ́ Nódù Kíkún orísun-ṣíṣí ọ̀fẹ́ fún Zcash, tí a ṣe fún ìmúgbòòrò. A dá a sílẹ̀ láti inú [Zebra](/zcash-tech/zebra-full-node), a sì ṣe é nípasẹ̀ ìfọwọ́sowọ́pọ̀ láàárín **Valar Group** àti **Project Tachyon**. Zakura ń mú ìṣọ̀kan ṣiṣẹ́ yára lọ́nà tó hàn gbangba, ó ń gé àwọn búlọ́ọ̀kù kúrò ní ìbílẹ̀, ó sì ní ìpele ìbáramu fún àwọn irinṣẹ́ `zcashd` àtijọ́. A ṣe àtẹ̀jáde ẹ̀yà 1.0.0 ní July 15, 2026, ẹ̀yà 1.7.0 (October 22, 2026) sì fi àtìlẹ́yìn NU7 kún un. Àwọn àtẹ̀jáde tuntun máa ń jáde lọ́pọ̀ ìgbà, nítorí náà wo [Zakura àwọn àtẹ̀jáde](https://github.com/zakura-core/zakura/releases) fún èyí tó ṣẹ̀ṣẹ̀ jáde. Àwọn àtẹ̀jáde ti ń yára jáde láti ìgbà náà: 1.7.0 (October 22, 2026) mú NU7 ṣiṣẹ́ lórí Mainnet, ẹ̀yà 1.8 sì tẹ̀ lé e ní November.
 
 ---
 
-## TL;DR
+## Ní Ṣókí
 
-- Zakura is a **consensus-compatible Zcash full node** — an alternative to Zebra and zcashd, forked from Zebra.
-- Ìṣọ̀kan Blockchain yára ju Zebra lọ ní nǹkan bí **5×; ìfàsẹ́yìn ìfàsẹ́yìn fọ́tò ìgbàlódé parí láàárín **lábẹ́ ìṣẹ́jú 2**.
-- **Pípa bulọọki abinibi** ngbanilaaye awọn oniṣẹ lati ṣiṣẹ node kikun pẹlu aaye disiki ti o dinku pupọ (~11 GB aworan ti a ge ni afiwe si 300 GB fun node Zebra kikun).
-- Ipo ibamu **zcashd RPC** jẹ ki awọn apamọwọ ati awọn iṣọpọ ti o wa tẹlẹ ṣiṣẹ laisi iyipada.
-- Fíìmù ìrìnnà P2P tí a ń ṣe àyẹ̀wò** (tí a ti parẹ́ nípasẹ̀ àìṣeédá) ń fojú sí ìdàgbàsókè àwọn bulọ́ọ̀kì tí ó wà ní ìsàlẹ̀-500ms pẹ̀lú ọ̀rọ̀ àsọtẹ́lẹ̀ tí ó lè dènà DoS.
-- Ní ìbámu pẹ̀lú **Ironwood (NU6.3)**, ìgbéga nẹ́tíwọ́ọ̀kì Zcash ṣiṣẹ́ ní àárín ọdún 2026.
-- **Zakura Common** (v1.3.0, August 2026) mú kí àwọn àpò ìkọ̀kọ̀ tí a lò láti kọ́ àwọn ìṣòwò àdáni yára: láti ju ìṣẹ́jú-àáyá mẹ́ta lọ sí ìsàlẹ̀ 200 ms ní ọ̀pọ̀lọpọ̀ ìgbà, gẹ́gẹ́ bí ìlànà Zakura ṣe sọ.
-- Láti ọwọ́ **Sean Bowe** (olùdásílẹ̀ Zcash, Project Tachyon) àti **Dev Ojha** (Ẹgbẹ́ Valar) ni wọ́n ṣe olórí rẹ̀.
+- Zakura jẹ́ Nódù Kíkún Zcash tí a kọ ní Rust, tí a dá sílẹ̀ láti inú Zebra, tí ó sì bá a mu nípa Ìfohùnṣọ̀kan.
+- NU7 bẹ̀rẹ̀ sí ṣiṣẹ́ ní November 6, 2026. Àwọn nódù Mainnet nílò Zakura 1.7.0 tàbí èyí tó tẹ̀ lé e, tàbí Zebra 7.0.0 tàbí èyí tó tẹ̀ lé e.
+- Gígé àwọn búlọ́ọ̀kù kúrò ní ìbílẹ̀ àti àwọn àwòrán ìpamọ́ tí a tẹ̀ jáde dín ààyè ìpamọ́ àti àkókò ìṣọ̀kan kù, gẹ́gẹ́ bí ìṣirò iṣẹ́ náà.
+- Ìpo ìbáramu àṣàyàn kan tún ń ṣe àtúnsẹ̀ ojú-ọ̀nà RPC zcashd àtijọ́.
+- Gbigbe P2P àdánwò wà ní pípa ní ìpilẹ̀ṣẹ̀, a kò tíì mú un lágbára tó fún lílo iṣẹ́ gidi.
 
 ---
 
 ## Kí ni Zakura?
 
-Zakura jẹ́ nódù Zcash tí a ṣe láti ìpìlẹ̀ láti múra sílẹ̀ fún iṣẹ́-ṣíṣe ní ìwọ̀n. Bó tilẹ̀ jẹ́ pé ó ní ìbáramu pẹ̀lú Zebra — èyí tí ó túmọ̀ sí wípé ó fìdí múlẹ̀ àti pé ó ń tẹ̀lé àwọn òfin ìlànà Zcash kan náà — Zakura ṣe àgbékalẹ̀ àwọn àtúnṣe ìmọ̀-ẹ̀rọ pàtàkì tí a gbé kalẹ̀ láti dín ìdènà sí ṣíṣiṣẹ́ nódù Zcash full.
+Zakura jẹ́ Nódù Kíkún Zcash tí a ṣe láti ìpilẹ̀ṣẹ̀ kí ó lè múra sílẹ̀ fún lílo iṣẹ́ gidi ní ìwọ̀n ńlá. Bí ó tilẹ̀ jẹ́ pé ó bá Zebra mu nípa Ìfohùnṣọ̀kan — èyí túmọ̀ sí pé ó ń fìdí rẹ̀ múlẹ̀, ó sì ń tẹ̀ lé àwọn òfin ìlànà Zcash kan náà — Zakura mú àwọn ìlọsíwájú pàtàkì nínú iṣẹ́ ẹ̀rọ wá, èyí tí ó ń mú kí ó rọrùn sí i láti ṣiṣẹ́ Nódù Kíkún Zcash.
 
-Iṣẹ́ àgbékalẹ̀ náà jẹ́ iṣẹ́ àpapọ̀ láàárín **Iṣẹ́ àgbékalẹ̀ Tachyon** (tí Sean Bowe, ọ̀kan lára àwọn onímọ̀ ẹ̀rọ ìkọ̀wé Zcash àtilẹ̀wá ṣe olórí) àti **Valar Group** (tí Dev Ojha ṣe olórí). Wọ́n jọ dojúkọ àwọn àtúnṣe ìlànà Zcash ìran tó ń bọ̀, Zakura sì ń ṣiṣẹ́ gẹ́gẹ́ bí ibi ìtọ́kasí fún iṣẹ́ náà.
+Iṣẹ́ náà jẹ́ ìsapá àpapọ̀ láàárín **Project Tachyon** (tí Sean Bowe ń darí, ọ̀kan lára àwọn onímọ̀-ẹ̀rọ ìkọ̀kọ̀ àkọ́kọ́ ti Zcash) àti **Valar Group** (tí Dev Ojha ń darí). Papọ̀, wọ́n dojúkọ àwọn ìlọsíwájú ìran tuntun fún ìlànà Zcash, Zakura sì ń ṣiṣẹ́ gẹ́gẹ́ bí nódù ìtọ́kasí fún iṣẹ́ yẹn.
 
 ---
 
-## Àwọn Ohun Pàtàkì
+## Àwọn Ẹ̀yà Pàtàkì
 
-### Ìmúṣiṣẹ́pọ̀ Ẹ̀wọ̀n Tó Yára Jù 5×
+### Ìṣọ̀kan chain yára sí i ní ìlọ́po 5
 
-Zakura ṣe àṣeyọrí ìṣiṣẹ́pọ̀ blockchain tó tó nǹkan bí 5× ní ìfiwéra pẹ̀lú Zebra. Èyí mú kí ó wúlò fún àwọn olùṣiṣẹ́ tí wọ́n nílò láti yí nódù kan padà kíákíá tàbí kí wọ́n padà bọ̀ sípò lẹ́yìn àkókò ìdádúró.
+Zakura ń mú kí ìṣọ̀kan blockchain yára ní ìwọ̀n ìlọ́po 5 ní ìfiwéra pẹ̀lú Zebra. Èyí mú kí ó rọrùn púpọ̀ fún àwọn olùṣiṣẹ́ tó nílò láti jí nódù dìde kíákíá tàbí láti tún un bẹ̀rẹ̀ lẹ́yìn àkókò tí kò ṣiṣẹ́.
 
-### Àkójọpọ̀ Ìṣíṣẹ́ Àkọ́kọ́
+### Ìbẹ̀rẹ̀ pẹ̀lú Àwòrán Ìpamọ́
 
-Zakura ṣe atẹjade awọn aworan pq ti a ti kọ tẹlẹ ti o dinku akoko amuṣiṣẹpọ akọkọ ni pataki:
+Zakura ń tẹ àwọn àwòrán ìpamọ́ chain tí a ti kọ́ tẹ́lẹ̀ jáde, èyí tí ó ń dín àkókò ìṣọ̀kan àkọ́kọ́ kù. Àwọn àkókò tó wà ní ìsàlẹ̀ jẹ́ ìṣirò iṣẹ́ náà fúnra rẹ̀:
 
 | Ọ̀nà Bootstrap | Àkókò |
 |-----------------|------|
-| Àwòrán ìpamọ́ | ~37 ìṣẹ́jú |
-| Fọ́tò tí a gé kúrò | **Lábẹ́ ìṣẹ́jú 2** |
-| Zebra (ìṣọ̀kan pípé) | ~ Wákàtí ogún |
+| Àwòrán ìpamọ́ pípé | ~37 ìṣẹ́jú |
+| Àwòrán ìpamọ́ tí a gé kúrò | **Kéré sí ìṣẹ́jú 2** |
+| Zebra (ìṣọ̀kan kíkún) | ~20 wákàtí |
 
-Àwọn àwòrán tí a gé ní ìpele **11 GB**, èyí tí ó mú kí ìdènà ìsopọ̀ **680× yára** ṣeé lò ní ìfiwéra pẹ̀lú ìsopọ̀mọ́ra láti inú ìṣẹ̀dá.
+Àwọn àwòrán ìpamọ́ tí a gé kúrò tó nǹkan bí **11 GB**, èyí tó mú kí ìbẹ̀rẹ̀ nódù yára sí i ní **ìlọ́po 680** ní ìfiwéra pẹ̀lú ìṣọ̀kan láti ìbẹ̀rẹ̀ chain.
 
-### Ìgé Bọ́ọ̀lù Àbínibí
+### Gígé Búlọ́ọ̀kù Kúrò ní Ìbílẹ̀
 
-Zakura ṣe atilẹyin fun gige bulọọki ti a le ṣeto, ti o fun awọn oniṣẹ node laaye lati ṣalaye iye itan pq ti o yẹ ki o tọju. Eyi jẹ ki o wulo lati ṣiṣẹ node kikun lori ohun elo pẹlu ibi ipamọ to lopin - wulo fun awọn oludasilẹ, awọn olupilẹṣẹ, ati awọn olupese amayederun ti ko nilo pq itan kikun.
+Zakura ń ṣe àtìlẹ́yìn fún gígé búlọ́ọ̀kù kúrò ní ìbílẹ̀ tí a lè ṣe àtúnṣe sí, èyí tó jẹ́ kí àwọn olùṣiṣẹ́ nódù lè pinnu iye ìtàn chain tí wọn fẹ́ tọ́jú. Èyí mú kí ó ṣeé ṣe láti ṣiṣẹ́ Nódù Kíkún lórí ẹ̀rọ tí ààyè ìpamọ́ rẹ̀ kéré — ó wúlò fún àwọn olùfìdí-múlẹ̀, àwọn olùdàgbàsókè, àti àwọn olùpèsè ètò-ẹ̀rọ tí kò nílò gbogbo ìtàn chain.
 
-### Ipò ìbáramu zcashd RPC
+### Ìpo Ìbáramu RPC zcashd
 
-Zakura pẹlu ipo ibamu kan ti o tun ṣe ẹda ti o jẹ tirẹ `zcashd` Ìbáṣepọ̀ JSON-RPC. Àwọn àpò ìpamọ́, pàṣípààrọ̀, àti àwọn ìṣọ̀kan tó wà tẹ́lẹ̀ tí ó gbẹ́kẹ̀lé `zcashd` Àwọn RPC lè yípadà sí Zakura láìsí pé wọ́n nílò àyípadà kódì.
+Zakura ní ìpo ìbáramu kan tó tún ń ṣe àtúnsẹ̀ ojú-ọ̀nà JSON-RPC `zcashd` àtijọ́. Àwọn Àpò Owó, àwọn Ilé paṣípààrọ̀ àti àwọn ìṣọ̀kan tó ti wà tẹ́lẹ̀ tí wọ́n gbára lé àwọn RPC `zcashd` lè yí padà sí Zakura láì nílò àyípadà kóòdù.
 
-### Fẹ́ẹ̀lì Ìrìnnà P2P ìdánwò
+### Ìpele Gbigbe P2P Àdánwò
 
-Zakura n gbe pẹlu ipele gbigbe ẹgbẹ-si-ẹgbẹ iran tuntun, ti a ti mu ṣiṣẹ ni bayi **ailewu nipasẹ aiyipada**. Nigbati a ba mu ṣiṣẹ, o fojusi:
+Zakura wá pẹ̀lú ìpele gbigbe peer-to-peer ìran tuntun, tí **ó wà ní pípa ní ìpilẹ̀ṣẹ̀** lọ́wọ́lọ́wọ́. Tí o bá tan án, àwọn ohun tí ó ń lépa ni:
 
-- Ìtankalẹ̀ àwọn ìdènà tó burú jùlọ ní ìsàlẹ̀ 500ms káàkiri nẹ́tíwọ́ọ̀kì náà
-- Ijọpọ Mempool fun iṣipopada iṣowo to munadoko diẹ sii
-- Ilana agbasọ ọrọ ti o ni idiwọ DoS lati mu agbara aabo nẹtiwọọki pọ si
+- Gbigbe búlọ́ọ̀kù káàkiri Nẹ́tíwọ́ọ̀kì láàárín 500ms ní ipò tó burú jù
+- Ṣíṣe àkójọpọ̀ Mempool fún ìfiránṣẹ́ Ìṣípò Owó tó túbọ̀ gbéṣẹ́
 
-Fẹlẹfẹlẹ yii duro fun awotẹlẹ ti awọn ilọsiwaju ipele nẹtiwọọki Zcash ti n ṣe agbekalẹ labẹ Iṣẹ akanṣe Tachyon.
+README náà kìlọ̀ pé ìpele yìí ní àwọn ewu ìkọlù denial-of-service tí a mọ̀, àti pé a kò tíì mú un lágbára tó fún lílo iṣẹ́ gidi. Nínú ẹ̀yà 1.7.0, ó yí sí gbigbe QUIC tí Zakura ní àkóso (`zakura-quic`), àwọn àtẹ̀jáde àtijọ́ sì ń bá a sọ̀rọ̀ nípasẹ̀ ìlànà Zcash àtijọ́ nìkan.
 
-### Igi Ironwood (NU6.3) Ibamu
+Ìpele yìí jẹ́ àwòṣe ṣáájú àwọn ìlọsíwájú ìpele Nẹ́tíwọ́ọ̀kì Zcash ọjọ́ iwájú tí wọ́n ń ṣe lábẹ́ Project Tachyon.
 
-Zakura ni ibamu patapata pẹlu igbesoke nẹtiwọọki Ironwood (NU6.3), ti a mu ṣiṣẹ lori mainnet Zcash ni aarin ọdun 2026.
+### NU7 àti Ironwood
+
+Zakura bá Ironwood mu (NU6.3), èyí tó bẹ̀rẹ̀ sí ṣiṣẹ́ lórí mainnet ní July 28, 2026. Ẹ̀yà 1.7.0, tí a ṣe àtẹ̀jáde rẹ̀ ní October 22, 2026, mú NU7 ṣiṣẹ́ lórí mainnet ní búlọ́ọ̀kù 3,543,405. Gẹ́gẹ́ bí àkọsílẹ̀ ìtújáde, àwọn àtẹ̀jáde àtijọ́ dá iṣẹ́ dúró mọ̀ọ́mọ̀ kí wọ́n tó dé NU7, àwọn sidecar zcashd-compat àtijọ́ sì dáwọ́ títẹ̀lé chain dúró nígbà tí NU7 bá bẹ̀rẹ̀ sí ṣiṣẹ́. Búlọ́ọ̀kù òpin àtìlẹ́yìn Mainnet fún ìlà àtẹ̀jáde tó ṣáájú ni 3,640,098, èyí tí a fojú díwọ̀n pé yóò ṣẹlẹ̀ ní December 4, 2026 (UTC).
+
+#### Ṣígbéga sí 1.7.0
+
+Àkọsílẹ̀ ìtújáde náà ṣe àkójọ àwọn àyípadà tó lè dí nódù lọ́wọ́ láti bẹ̀rẹ̀. Ṣàyẹ̀wò wọn kí o tó gbé ẹ̀yà náà ga:
+
+- `nat_traversal = true` àti `qlog_dir` lábẹ́ `[network.zakura]` kò ṣiṣẹ́ mọ́ nígbà ìbẹ̀rẹ̀. Ṣètò `nat_traversal` sí false tàbí yọ ọ́ kúrò.
+- A ti yọ `tracing.endpoint_addr` kúrò. Ṣètò `tracing.filter` kí o tó bẹ̀rẹ̀ dípò rẹ̀.
+- A kò gba àkókò tí a kọ ní ọ̀sẹ̀, oṣù tàbí ọdún mọ́. Kọ wọ́n ní ọjọ́ tàbí ìwọ̀n tó kéré sí i.
+- A kò gba àwọn àkójọ TOML tí a lò gẹ́gẹ́ bí apá ìṣètò, bíi `rpc = []`, mọ́.
+- Àwọn ibi-àkọsílẹ̀ log yí padà láti `iroh` sí `zakura_quic`, nítorí náà ṣe àtúnṣe àwọn àlẹ́mọ́ tracing.
+- Àwọn ibi ìpamọ́ dátà tí a gé kúrò kò tún pa àwọn atọ́ka Àdírẹ́sì Gbangba àti àwọn atọ́ka olùná owó mọ́. Àwọn ìbéèrè nípa ìwọ̀ntúnwọ̀nsì Àdírẹ́sì, UTXO àti ìtàn yóò padà wá pẹ̀lú àṣìṣe tó sọ ní kedere pé kò sí. Ìgbéga ibi ìpamọ́ dátà náà ń ṣẹlẹ̀ láì já iṣẹ́ dúró, àwọn fáìlì ètò àtijọ́ kò sì lè ṣí ipò tí a ti gbéga náà.
+
+Orísun: [Zakura àkọsílẹ̀ ìtújáde v1.7.0](https://github.com/zakura-core/zakura/releases/tag/v1.7.0).
 
 ---
 
-## Zakura Wọpọ: Ṣíṣe ìkọ̀kọ̀ àpò ìpamọ́ tó yára
+## Zakura Common: Ìṣírò Kírípítógíráfì Àpò Owó Yára Sí I
 
-Ní oṣù kẹjọ ọdún 2026, ẹgbẹ́ Zakura ṣe àgbékalẹ̀ Zakura Common, àpapọ̀ àwọn ìkàwé ìkọ̀kọ̀ tí àwọn àpò àti nódù Zcash gbára lé. Zakura yípadà sí àpò tuntun ní ẹ̀yà 1.3.0, Vizor Wallet sì wà lára àwọn àpò àkọ́kọ́ tí ó so pọ̀ mọ́ ọn.
+Ní August 2026, ẹgbẹ́ Zakura ṣe àtẹ̀jáde Zakura Common, àkójọpọ̀ àwọn ẹ̀dà tí a mú kí iṣẹ́ wọn yára fún àwọn ilé-ìkàwé kírípítógíráfì tí àwọn Àpò Owó àti nódù Zcash gbára lé. Zakura yí sí àkójọpọ̀ tuntun náà nínú ẹ̀yà 1.3.0, Vizor Wallet sì wà lára àwọn Àpò Owó àkọ́kọ́ tó so ó mọ́ ètò wọn.
 
 ![Private Zcash payment: zk-SNARK verification 4 to 8 times faster, transaction building from over 3 seconds to under 200 ms, proof generation over 14 times faster on mobile, hashing 21 times faster, trial decryption 1.5 times faster, and open source libraries that need no protocol upgrade](/content-images/zakuracommonspeedups.webp)
 
-Gẹ́gẹ́ bí àwọn ìlànà Zakura fúnra rẹ̀:
+Gẹ́gẹ́ bí ìdánwò ìwọ̀n iṣẹ́ ti Zakura fúnra rẹ̀:
 
-| Iṣẹ́ | Ìyárasípayá |
+| Iṣẹ́ | Ìlọsíwájú Iyára |
 |--|--|
-| Ìṣẹ̀dá ìdánilójú lórí fóònù alágbéka | ju 14× lọ (kọ̀ǹpútà alágbèéká: ju 5× lọ) |
-| Ṣíṣe ìdènà Sinsemilla | ju 21× lọ |
-| ìfìdíkalẹ̀ zk-SNARK | 4–8× |
-| Ìṣàyẹ̀wò ìṣàyẹ̀wò | ju 1.5× lọ |
+| Ṣíṣẹ̀dá Proof lórí fóònù alágbèéká | Ó ju ìlọ́po 14 lọ (kọ̀ǹpútà: ó ju ìlọ́po 5 lọ) |
+| Ṣíṣe hash Sinsemilla | Ó ju ìlọ́po 21 lọ |
+| Ìfìdí zk-SNARK múlẹ̀ | Ìlọ́po 4–8 |
+| Ìṣíkọ̀ ìdánwò | Ó ju ìlọ́po 1.5 lọ |
 
-Fún àwọn olùlò, àyípadà tó hàn gbangba jùlọ ni àkókò ìdúró. Kíkọ́ ìṣòwò àdáni kan máa ń gba àpò owó ju ìṣẹ́jú mẹ́ta lọ. Pẹ̀lú Zakura Common, ó lè gba tó 200 ms ní ọ̀pọ̀lọpọ̀ ìgbà. Àkókò yìí ni ẹ̀rọ rẹ fi ń múra ìṣòwò náà sílẹ̀, kì í ṣe àkókò tí nẹ́tíwọ́ọ̀kì nílò láti fìdí rẹ̀ múlẹ̀.
+Fún àwọn olùlò, ohun tó ṣe kedere jù ni àkókò ìdúró. Ṣíṣe Ìṣípò Owó aládàáni tẹ́lẹ̀ máa ń gba Àpò Owó ju ìṣẹ́jú-àáyá 3 lọ. Pẹ̀lú Zakura Common, ó lè gba kò tó 200 ms ní ọ̀pọ̀ ìgbà. Èyí ni àkókò tí ẹ̀rọ rẹ ń lò láti pèsè Ìṣípò Owó náà, kì í ṣe àkókò tí Nẹ́tíwọ́ọ̀kì nílò láti fìdí rẹ̀ múlẹ̀.
 
 
 ---
 
-## Báwo ni Zakura ṣe ní ìbáṣepọ̀ pẹ̀lú àwọn Zcash Nodes mìíràn
+## Bí Zakura Ṣe Ní Ìbáṣepọ̀ Pẹ̀lú Àwọn Nódù Zcash Mìíràn
+
+Ìfiwéra tó wà ní ìsàlẹ̀ tẹ̀ lé àpèjúwe àwọn nódù láti ọwọ́ iṣẹ́ Zakura fúnra rẹ̀.
 
 | | zcashd | Zebra | Zakura |
 |--|--------|-------|--------|
-| Èdè | C++ (a fi fork lati Bitcoin) | Ipata | Ipata (a fi fork lati Zebra) |
-| Ipo | Ti kuna | Ti nṣiṣe lọwọ | Ti nṣiṣe lọwọ (v1.0.0, Oṣu Keje 2026) |
-| Iyara ìṣiṣẹ́pọ̀ | Ìpìlẹ̀ | ~1× | ~5× yára |
-| Gígé ìdènà | Rárá | Rárá | Bẹ́ẹ̀ni |
-| zcashd RPC compat | Ìbílẹ̀ | Apá kan | Bẹ́ẹ̀ni (ipò compat) |
-| Àkójọpọ̀ ìfàsẹ́yìn | Rárá | Rárá | Bẹ́ẹ̀ni (ó kéré sí ìṣẹ́jú 2) |
-| P2P ìdánwò | Rárá | Rárá | Bẹ́ẹ̀ni (ìbáṣepọ̀) |
+| Èdè | C++ (tí a dá sílẹ̀ láti Bitcoin) | Rust | Rust (tí a dá sílẹ̀ láti Zebra) |
+| Ipò | A ti dáwọ́ lílò rẹ̀ dúró | Ń ṣiṣẹ́ | Ń ṣiṣẹ́ (v1.0.0 Jul 2026; v1.8.8 Nov 2026) |
+| Iyára ìṣọ̀kan | Ìwọ̀n ìbẹ̀rẹ̀ | Ìtọ́kasí | Ó fẹ́rẹ̀ẹ́ yára ní ìlọ́po 5 (ìṣirò iṣẹ́ náà) |
+| Gígé búlọ́ọ̀kù kúrò | Rárá | Rárá | Béẹ̀ni |
+| Ìbẹ̀rẹ̀ pẹ̀lú àwòrán ìpamọ́ | Rárá | Rárá | Béẹ̀ni (kò tó ìṣẹ́jú 2) |
+| P2P àdánwò | Rárá | Rárá | Béẹ̀ni (o lè yàn láti lò ó) |
 
 ---
 
-## Bibẹrẹ
+## Bẹ̀rẹ̀ Sí Lílò
 
-Àwọn àṣàyàn ìgbàsókè, àwòrán ìṣàfihàn, àti àwọn ìwé ìṣètò wà ní:
+Àwọn àṣàyàn ìgbàsílẹ̀, àwọn àwòrán ìpamọ́ àti àkọsílẹ̀ ìṣètò wà ní:
 
-- **Gbigbasilẹ ati itọsọna eto:** [zakura.com/download](https://zakura.com/download/)
-- **Àwọn àwòrán ẹ̀wọ̀n:** [zakura.com/snapshots](https://zakura.com/snapshots/)
+- **Ìtọ́sọ́nà ìgbàsílẹ̀ àti ìṣètò:** [zakura.com/download](https://zakura.com/download/)
+- **Àwọn àwòrán ìpamọ́ chain:** [zakura.com/snapshots](https://zakura.com/snapshots/)
 - **Kóòdù orísun:** [github.com/zakura-core/zakura](https://github.com/zakura-core/zakura)
+- **Àkọsílẹ̀ ìtújáde:** [github.com/zakura-core/zakura/releases](https://github.com/zakura-core/zakura/releases)
+
+### Ṣíṣe Iṣẹ́ fún Àwọn Àpò Owó Ìmọ́lẹ̀
+
+Zakura kì í ṣe olupin Àpò Owó ìmọ́lẹ̀. Kò ṣe `CompactTxStreamer`, ìlànà gRPC tí àwọn Àpò Owó ìmọ́lẹ̀ bíi Zodl (tí a ń pè ní Zashi tẹ́lẹ̀) ń lò, nítorí náà Àpò Owó kò lè sopọ̀ mọ́ `zakurad` tààrà. Láti ṣe iṣẹ́ fún àwọn Àpò Owó ìmọ́lẹ̀, ṣiṣẹ́ ọ̀kan nínú àwọn wọ̀nyí ní iwájú rẹ̀:
+
+- [Zaino](/zcash-tech/zaino) (èyí tí a fẹ́ràn)
+- [lightwalletd](/zcash-tech/lightwallet-nodes)
+- [Ztreamer](https://github.com/zcashlabs/ztreamer), atọ́ka àti olupin Àpò Owó ìmọ́lẹ̀ ti Zcash Labs, èyí tó ń ka dátà chain láti inú nódù Zakura, yálà ó wà nínú ètò tirẹ̀ tàbí ó jẹ́ ti ọ̀nà jíjìn nípasẹ̀ JSON-RPC
+
+gRPC atọ́ka tirẹ̀ ti Zakura (`indexer_listen_addr` nínú apá `[rpc]`, tí a pa ní ìpilẹ̀ṣẹ̀) jẹ́ ojú-ọ̀nà ọ̀tọ̀: àwọn ìṣàn búlọ́ọ̀kù, mempool àti ìparí chain fún sọ́fítíwè tí o gbẹ́kẹ̀ lé tí o sì ń ṣiṣẹ́ fúnra rẹ, kì í ṣe ìlànà Àpò Owó ìmọ́lẹ̀. A gba ọ̀rọ̀ lasan láàyè lórí loopback nìkan, gbogbo Àdírẹ́sì mìíràn sì nílò mutual TLS ([ìtọ́kasí ìṣètò](https://github.com/zakura-core/zakura/blob/v1.8.7/crates/zakura-rpc/src/config/rpc.rs)).
+
+### Kí O Tó Ṣiṣẹ́ Ẹ
+
+Àwọn nǹkan díẹ̀ láti inú àkọsílẹ̀ ìtújáde 1.8 tí ó sábà máa ń mú àwọn olùṣiṣẹ́ ní ìyàlẹ́nu:
+
+- **Àkókò lílo àtẹ̀jáde máa ń parí.** Gbogbo àtẹ̀jáde Zakura ní gíga òpin àtìlẹ́yìn, nódù Mainnet tó ń ṣiṣẹ́ lórí rẹ̀ sì máa dá iṣẹ́ dúró ní búlọ́ọ̀kù yẹn. Àwọn àtẹ̀jáde 1.8.x “Ní àtìlẹ́yìn lórí Mainnet títí dé búlọ́ọ̀kù 3,643,309, ní àyíká December 3, 2026”, pẹ̀lú ìkìlọ̀ ìgbéga tó máa ń jáde ní nǹkan bí ọjọ́ 3 ṣáájú ([v1.8.8](https://github.com/zakura-core/zakura/releases/tag/v1.8.8)). Ṣàyẹ̀wò àtẹ̀jáde tuntun jù lọ kí ọjọ́ yẹn tó dé, má sì ṣe so ẹ̀yà àtijọ́ mọ́ àwọn script tàbí àdàkọ fífi sori ètò láì ní ètò láti ṣe ìgbéga rẹ̀.
+- **A nílò CPU x86-64 láti ìgbà 1.8.0.** Àwọn fáìlì àtẹ̀jáde àti àwọn àwòrán Docker ń lo àwọn ìtọ́ni BMI2/ADX, èyí túmọ̀ sí Intel Broadwell, AMD Zen tàbí èyí tó ṣẹ̀ṣẹ̀ jù lọ. Lórí CPU àgbà, `zakurad` kì í ṣiṣẹ́ ní ìbẹ̀rẹ̀, ó sì máa fi àṣìṣe tó sọ àwọn àfikún tí kò sí hàn. Kọ láti inú orísun pẹ̀lú `--features portable` láti ṣiṣẹ́ lórí àwọn ẹ̀rọ wọ̀nyẹn ([v1.8.0](https://github.com/zakura-core/zakura/releases/tag/v1.8.0)).
+- **Àwọn ìṣètò àtijọ́ tí a ṣẹ̀dá àti P2P ìbílẹ̀.** `zakurad generate` máa ń kọ `peer_memory_budget_bytes = 8589934592` (8 GiB) tẹ́lẹ̀. Láti ìgbà 1.8.3, èyí ń jẹ́ kí iye ìsopọ̀ P2P ìbílẹ̀ tó lè wà dín kù sí ìdajì; 4 GiB tàbí ohun tó kéré sí i kò sì ní jẹ́ kí nódù tó ń lo P2P ìbílẹ̀ bẹ̀rẹ̀. Gbé `[network.zakura] peer_memory_budget_bytes` sókè sí ó kéré tán 15 GiB, tàbí pa ìlà náà rẹ́ kí o lè lo ìwọ̀n ìpilẹ̀ṣẹ̀ tuntun ti 15 GiB ([v1.8.3](https://github.com/zakura-core/zakura/releases/tag/v1.8.3)).
+- **A ti gbé àwọn irinṣẹ́ ipò sínú `zakurad`.** Láti ìgbà 1.8.3, a kò tún pèsè àwọn fáìlì ètò `zakura-prune-state` àti `zakura-rollback-state` lọ́tọ̀ mọ́, títí kan nínú Docker. Lo `zakurad prune-state` àti `zakurad rollback-state` dípò wọn. Wọ́n gba àwọn àríyànjiyàn kan náà, ṣùgbọ́n wọ́n ń kó `zakura.toml` wọlé, nítorí náà lo `--cache-dir` láti tọ́ka sí àkójọ ipò kan pàtó.
 
 ---
 
-## Àwọn ojú ìwé tó jọra
+## Àwọn Ojú-ewé Tó Jọmọ́
 
-- [Zebra Full Node](Zebra_Full_Node.md) — a ti yọ Zakura kúrò ní òkè Zcash full node láti
-- [Atọ́ka Zaino](Zaino.md) — atọka ti o da lori Rust ti o ni ibamu pẹlu Zebra ati Zakura
-- [Àwọn Nódù Kíkún](Full_Nodes.md) — Àkótán àwọn àṣàyàn nódù kíkún Zcash
-- [Àwọn Nódù Àpò Ìmọ́lẹ̀](Lightwallet_Nodes.md) - Awọn aṣayan alabara fẹẹrẹ fẹẹrẹ
+- [Zebra Nódù Kíkún](Zebra_Full_Node.md) — nódù Kíkún Zcash òkè tí a dá Zakura sílẹ̀ láti inú rẹ̀
+- [Zaino Atọ́ka](Zaino.md) — atọ́ka tó dá lórí Rust, tó ń ka dátà chain láti ọ̀dọ̀ olùfìdí-múlẹ̀ Zebra
+- [Àwọn Nódù Kíkún](/zcash-tech/full-nodes) — àkótán àwọn àṣàyàn Nódù Kíkún Zcash
+- [Àwọn Nódù Lightwallet](Lightwallet_Nodes.md) — àwọn àṣàyàn oníbàárà fúyẹ́
 
-## Àwọn ohun àlùmọ́nì
+## Àwọn Ohun Èlò Ìtọ́kasí
 
-- [Ni lenu Zakura - fii](https://zakura.com/announcements/introducing-zakura/)
+- [Ìfihàn Zakura — ìkéde](https://zakura.com/announcements/introducing-zakura/)
 - [Zakura GitHub](https://github.com/zakura-core/zakura)
-- [Oju opo wẹẹbu Zakura](https://zakura.com/)
+- [Zakura Ojú-òpó wẹ́ẹ̀bù](https://zakura.com/)
 - [Zakura lórí X/Twitter](https://x.com/ZakuraZcash)
-- [Iṣẹ́ Tachyon](https://electriccoin.co/blog/)
-- [Ìkéde tí a wọ́pọ̀ sí Zakura](https://zakura.com/announcements/zakura-common/)
+- [Project Tachyon](https://electriccoin.co/blog/)
+- [Zakura Ìkéde Common](https://zakura.com/announcements/zakura-common/)

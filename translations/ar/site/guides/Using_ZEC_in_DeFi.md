@@ -120,11 +120,9 @@
 
 ## Templar Protocol
 
-يُعد [Templar Protocol](https://www.templarfi.org/) بروتوكول DeFi يركّز على تطوير حلول مالية تحافظ على الخصوصية.
+يُعد لـ [Templar Protocol](https://app.templarfi.org/) بروتوكول إقراض بضمانات تتجاوز قيمة القرض على لـ NEAR. كل سوق هو عقد ذكي (smart contract) معزول وغير قابل للتغيير يجمع بين أصل ضمان واحد وأصل اقتراض واحد. تصل الضمانات المحتفظ بها على سلاسل (chains) أخرى إلى لـ NEAR عبر [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-ومن خلال الجمع بين مفاهيم DeFi وتقنية الخصوصية في سلسلة الكتل، يهدف Templar Protocol إلى إنشاء تطبيقات مالية تظل مفتوحة مع حماية البيانات الحساسة للمستخدمين.
-
-بالنسبة لمنظومة Zcash، يتماشى هذا النهج مع رؤية تطوير تمويل يحافظ على الخصوصية وقائم على تقنية المعرفة الصفرية (zero-knowledge). ويتيح دمج تقنية الخصوصية مع DeFi إنشاء خدمات مالية أكثر أمانًا وخصوصية وتركيزًا على المستخدم.
+بالنسبة إلى منظومة Zcash، تسرد Templar سوقًا يقبل ZEC (عبر NEAR Intents) كضمان لاقتراض USDC على Stellar. يتيح ذلك لحاملي ZEC الاقتراض مقابل مركزهم من دون بيعه. تحقّق من نسب الضمان الحالية ومصادر أوراكل في [Templar معلمات المخاطر](https://docs.templarfi.org/guide/risk-parameters.html) قبل استخدامه، وانتبه إلى أنه يمكن تصفية مراكز الإقراض إذا انخفضت قيمة الضمان.
 
 اعرف المزيد على: [مركز تعلّم Templar Protocol](https://docs.templarfi.org/guide/)
 

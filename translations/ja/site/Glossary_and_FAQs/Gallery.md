@@ -1,7 +1,5 @@
-# Zcash 壁紙ギャラリー（Wallpaper Gallery）
+# Zcash 壁紙ギャラリー
 
-[インフォグラフィック（Infographics）](/glossary-and-faqs/gallery/infographics)
+デスクトップ向けのZcash壁紙（wallpaper）を無料でご利用いただけます。各画像のサイズは1920 × 1080です。1つ選択するとプレビューが表示され、フルサイズのファイルをダウンロードできます。
 
 <Gallery />
-
----
