@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge: Mnemonic Seed Phrases
+# Zero to Zero Knowledge: म्नेमोनिक सीड फ्रेज़
 
-**श्रृंखला:** Zero to Zero Knowledge
+**श्रृंखला:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Mnemonic seed phrases cryptocurrency के सबसे महत्वपूर्ण पहलुओं में से एक — **self-custody** — की आधारशिला हैं।  
-आज हम सीखेंगे कि एक seed phrase कैसे उत्पन्न की जाती है और wallets में उसका उपयोग कैसे होता है।
+म्नेमोनिक सीड फ्रेज़ (mnemonic seed phrase), जिसे रिकवरी फ्रेज़ भी कहा जाता है, शब्दों की एक सूची है जो उस सीक्रेट को एन्कोड करती है जिससे वॉलेट (wallet) अपनी सभी की (key) निकालता है। जिसके पास यह फ्रेज़ है, वही फंड पर नियंत्रण रखता है; इसीलिए यह सेल्फ-कस्टडी (self-custody) की नींव है। इस पेज में बताया गया है कि फ्रेज़ कैसे बनाई जाती है, उससे की और एड्रेस (address) कैसे बनते हैं, और इसे सुरक्षित तरीके से कैसे संभालना है।
 
----
+## सीड फ्रेज़ क्या है
 
-## Mnemonic Seed Phrases क्या हैं?
+ज़्यादातर वॉलेट **BIP-39** मानक का पालन करते हैं। फ्रेज़ की शुरुआत रैंडम डेटा से होती है, जिसे एंट्रॉपी (entropy) कहते हैं। एंट्रॉपी जितनी अधिक होगी, फ्रेज़ उतनी ही मज़बूत होगी:
 
-Recovery phrases को **BIP-39** specification द्वारा परिभाषित किया गया है, जो आज उपयोग में आने वाली recovery phrase का सबसे सामान्य प्रकार है।
+| एंट्रॉपी | चेकसम | शब्द |
+|---|---|---|
+| 128 बिट | 4 बिट | 12 |
+| 256 बिट | 8 बिट | 24 |
 
-Recovery phrases का निर्माण **randomness** उत्पन्न करने से शुरू होता है। अधिक entropy का अर्थ है अधिक सुरक्षा। अधिकांश उपयोगकर्ताओं के लिए **128 bits** entropy पर्याप्त मानी जाती है।
+BIP-39 इनके बीच की लंबाइयाँ भी तय करता है। कई Zcash वॉलेट में 24 शब्द होते हैं; यह देखने के लिए अपना वॉलेट जाँचें कि उसमें कितनी लंबाई की फ्रेज़ बनाई गई थी।
 
-![Seed phrase concept](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## 12-शब्दों वाली फ्रेज़ कैसे बनाई जाती है
 
-प्रारंभिक entropy की लंबाई के आधार पर, recovery phrase **12 से 24 शब्दों** की होगी।
+1. **एंट्रॉपी बनाएँ।** वॉलेट एक सुरक्षित रैंडम स्रोत से 128 बिट तैयार करता है।
+2. **चेकसम जोड़ें।** यह एंट्रॉपी का SHA-256 से हैश बनाता है और हैश के पहले 4 बिट जोड़ता है। चेकसम की मदद से वॉलेट, फ्रेज़ को रीस्टोर करते समय टाइपिंग की ज़्यादातर गलतियों का पता लगा सकता है।
+3. **11-बिट समूहों में बाँटें।** 132 बिट (128 + 4) बारह 11-बिट समूहों में बाँटे जाते हैं।
+4. **शब्दों से मिलाएँ।** हर समूह 0 से 2047 तक की एक संख्या होती है, जो ठीक 2,048 शब्दों वाली BIP-39 शब्दसूची में से एक शब्द चुनती है। शब्दसूचियाँ कई भाषाओं में उपलब्ध हैं।
 
----
+इसका परिणाम एक ऐसी फ्रेज़ होता है जिसे पढ़ा जा सकता है, लिखकर रखा जा सकता है और फिर से टाइप किया जा सकता है।
 
-## चरण-दर-चरण: 12-शब्दों वाली Seed Phrase कैसे उत्पन्न की जाती है
+## फ्रेज़ से सीड और फिर एड्रेस तक
 
-### 1. Entropy उत्पन्न करें
-हम **128 bits** entropy उत्पन्न करके शुरुआत करते हैं।
+1. **फ्रेज़ से सीड।** BIP-39 PBKDF2 (HMAC-SHA512, 2,048 राउंड) के ज़रिए फ्रेज़ को 64-बाइट (512-बिट) सीड (seed) में विस्तारित करता है। इसमें वैकल्पिक पासफ़्रेज़ भी मिलाया जा सकता है; अलग पासफ़्रेज़ से पूरी तरह अलग वॉलेट बनता है।
+2. **सीड से मास्टर की।** Zcash के लिए, ZIP 32 BLAKE2b का उपयोग करके सीड से मास्टर की और चेन कोड (chain code) निकालता है। चेन कोड की मदद से वॉलेट पदानुक्रम में चाइल्ड की निकाल सकता है।
+3. **की से एड्रेस।** हर स्पेंडिंग की (spending key) से वॉलेट उससे मेल खाने वाली व्यूइंग की (viewing key) और ज़रूरत के अनुसार कई भुगतान एड्रेस (payment address) निकालता है।
 
-### 2. Checksum जोड़ें
-हम entropy को **SHA256** का उपयोग करके hash करते हैं। इस hash के शुरुआती कुछ bits checksum बन जाते हैं।  
-यह हमारी entropy के लिए एक अद्वितीय fingerprint देता है।
+की बनाना नियतात्मक होता है: एक ही फ्रेज़ से हमेशा वही की, उसी क्रम में बनते हैं। इसी वजह से किसी भी संगत वॉलेट पर रिकवरी संभव होती है।
 
-![Entropy + Checksum diagram](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Zcash-विशिष्ट सुविधाएँ
 
-### 3. 11-bit खंडों में विभाजित करें
-कुल 132 bits (128 entropy + 4 checksum) को 11 bits के खंडों में विभाजित किया जाता है।
+ZIP 32, Zcash के शील्डेड (shielded) पूल (pool) के लिए पदानुक्रमित की डेरिवेशन तय करता है। चूँकि की एक ट्री में निकाली जाती हैं, इसलिए मास्टर सीड को उजागर किए बिना ट्री के किसी हिस्से के लिए **व्यूइंग** और **स्पेंडिंग** अधिकार अलग-अलग सौंपे जा सकते हैं। स्पेंडिंग की से वॉलेट ये निकालता है:
 
-### 4. Wordlist से मिलान करें
-प्रत्येक 11-bit sequence को एक decimal संख्या (0-2047) में बदला जाता है।  
-BIP-39 wordlists में ठीक **2048 शब्द** होते हैं (English, Spanish, Chinese, आदि)।
+- एक **फुल व्यूइंग की**, जो आने वाले और बाहर जाने वाले लेनदेन (transaction) देखती है,
+- एक **इनकमिंग व्यूइंग की**, जो केवल आने वाले लेनदेन देखती है,
+- Sapling और Orchard पूल के लिए **भुगतान एड्रेस** का एक सेट।
 
-इन संख्याओं का उपयोग wordlist में संबंधित शब्द खोजने के लिए किया जाता है।
+वॉलेट अपने कामों के लिए *इंटरनल* एड्रेस भी निकालते हैं, जैसे बदलाव पाने या ट्रांसपेरेंट (transparent) फंड को ऑटो-शील्ड करने के लिए; ये उन एड्रेस से अलग होते हैं जो आप भेजने वालों को देते हैं।
 
-![Word mapping example](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## वॉलेट का जन्मदिन
 
-**परिणाम:** अब हमारे पास एक सुरक्षित, मानव-पठनीय 12-शब्दों वाली recovery phrase है!
+Zcash वॉलेट को आपके नोट (note) खोजने के लिए ब्लॉकचेन (blockchain) स्कैन करनी पड़ती है। **बर्थडे हाइट (birthday height)** वह ब्लॉक (block) है जिस पर वॉलेट बनाया गया था। इसे फ्रेज़ के साथ रखें: सही बर्थडे के साथ रीस्टोर करने पर पूरी चेन (chain) स्कैन करने की ज़रूरत नहीं पड़ती, और बहुत देर की बर्थडे हाइट के साथ रीस्टोर करने पर फंड छूट सकते हैं।
 
----
+## सीड फ्रेज़ को सुरक्षित तरीके से संभालना
 
-## Recovery Phrase -> Seed -> Payment Addresses
+- **इसे कागज़ या धातु पर लिखें** और ऑफ़लाइन, एक से अधिक सुरक्षित जगहों पर रखें।
+- **इसे कभी साझा न करें**, किसी वेबसाइट में टाइप न करें और संदेश में न भेजें। किसी वॉलेट टीम या सपोर्ट एजेंट को इसकी ज़रूरत नहीं होती।
+- **इसे कभी सेव न करें**—न फ़ोटो में, न नोट्स ऐप में और न ही क्लाउड स्टोरेज में।
+- **बैकअप की जाँच करें**—उस पर निर्भर होने से पहले, थोड़ी रकम के साथ नए वॉलेट में रीस्टोर करके देखें।
+- **अगर पासफ़्रेज़ इस्तेमाल करते हैं, तो उसे अलग से सुरक्षित रखें**; इसे खोने का मतलब है फंड खो देना।
 
-Recovery phrase का उपयोग करके, एक wallet payment addresses और अलग-अलग wallet accounts बनाने के लिए keys उत्पन्न कर सकता है।
+## आगे पढ़ें
 
-उत्पन्न की गई keys **deterministic** होती हैं — वही input हमेशा वही output देता है।
-
-### Seed Generation
-Wallet seed, mnemonic phrase से एक **Key Derivation Function (KDF)** का उपयोग करके निकाली जाती है:
-
-- **Bitcoin** में: PBKDF2  
-- **Zcash** में: Blake2b-256/512
-
-इससे एक **64-byte (512-bit)** seed उत्पन्न होती है।
-
-![Seed to master keys](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Master Keys
-Seed को 32-byte के दो sequence में विभाजित किया जाता है:
-- **Master Spending Key**
-- **Master Chain Code**
-
-इनका उपयोग **Hierarchical Deterministic (HD) Wallets** में child key derivation के लिए किया जाता है।
-
----
-
-## Zcash की विशिष्ट विशेषताएँ (ZIP-32)
-
-Zcash में, **viewing authority** या **spending authority** को master seed से समझौता किए बिना sub-trees के लिए स्वतंत्र रूप से delegate किया जा सकता है।
-
-**ZIP-32** hierarchical deterministic key generation standard को परिभाषित करता है, जिसे Zcash की privacy features के अनुरूप अनुकूलित किया गया है।
-
-एक **Expanded Spending Key** से हम प्राप्त करते हैं:
-- Full Viewing Key
-- Incoming Viewing Key
-- payment addresses का एक set
-
-अलग-अलग derivation mechanisms ऐसी external addresses उत्पन्न करते हैं जो shielded pools (Sapling & Orchard) के बीच senders को देने के लिए उपयुक्त होती हैं।
-
-![Zcash key derivation hierarchy](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash wallet operations जैसे Auto-Shielding के लिए **internal addresses** का भी समर्थन करता है।
-
----
-
-## संसाधन
-
-- [ZIP-32: Shielded Hierarchical Deterministic Wallets](https://zips.z.cash/zip-0032)  
-- [Zcash Protocol Specification (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Shielded-by-default wallets का अवलोकन](https://zechub.wiki)
-
----
-
-**ZecHub (@ZecHub) द्वारा मूल Thread**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*यह पृष्ठ ZecHub wiki के लिए मूल Zero to Zero Knowledge thread से संकलित किया गया था।*
+- [ZIP 32: शील्डेड पदानुक्रमित नियतात्मक वॉलेट](https://zips.z.cash/zip-0032)
+- [Zcash प्रोटोकॉल विनिर्देश](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: नियतात्मक की बनाने के लिए म्नेमोनिक कोड](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [फंड रिकवर करना](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): पूरी श्रृंखला

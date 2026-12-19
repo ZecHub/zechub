@@ -4,89 +4,149 @@
 
 # Sapling
 
-> Sapling è stato attivato sulla mainnet di Zcash al blocco 419.200 (29 ottobre 2018, 02:15 UTC).
+Sapling è entrato in funzione sulla mainnet di Zcash al blocco 419,200 (29 ottobre 2018, 02:15 UTC).
 
-Cosa imparerai: Sapling ha reso i pagamenti privati su Zcash abbastanza veloci e leggeri da poter funzionare su un telefono o su un portafoglio hardware.
+> **Resoconto storico.** Questa pagina descrive Sapling così com’era al momento della sua attivazione, il 29 ottobre 2018. Gli aggiornamenti di rete successivi potrebbero aver modificato queste regole. Per conoscere lo stato attuale, consulta [Aggiornamenti di rete](/start-here/network-upgrades).
 
-Sapling è stato il secondo importante aggiornamento di rete di Zcash, attivato nel secondo anniversario di Zcash. È stato un hard fork di consenso che ha ricostruito il modo in cui vengono assemblate le transazioni schermate (private). L'implementazione è definita da ZIP 205, le nuove regole di firma delle transazioni da ZIP 243, ed entrambe si basano su ZIP 200, il meccanismo di aggiornamento di rete. Tutti i dettagli completi si trovano nella Zcash Protocol Specification. Electric Coin Company ha realizzato l'aggiornamento e ha distribuito la prima versione che lo supportava, zcashd 2.0.0, nell'agosto 2018. On-chain, la rete identifica le regole di Sapling tramite il suo consensus branch id.
+Sapling è stato il secondo importante aggiornamento della rete Zcash, attivato in occasione del secondo anniversario di Zcash. È stato un hard fork di consenso che ha ricostruito il modo in cui vengono composte le transazioni schermate (private). La distribuzione è definita da ZIP 205, le nuove regole per la firma delle transazioni da ZIP 243; entrambi si basano su ZIP 200, il meccanismo di aggiornamento della rete. Tutti i dettagli sono disponibili nelle Zcash Protocol Specification. Electric Coin Company ha realizzato l’aggiornamento e rilasciato la prima versione che lo supportava, zcashd 2.0.0, nell’agosto 2018. Sulla blockchain, la rete identifica le regole di Sapling tramite il proprio ID del ramo di consenso.
 
-Perché è importante. Prima di Sapling, effettuare un pagamento davvero privato significava aspettare minuti mentre il tuo computer elaborava gigabyte di memoria per costruire la prova. Era troppo lento e troppo pesante per la maggior parte delle persone, quindi molti utenti, gli exchange e i negozi evitavano le transazioni schermate e inviavano invece ZEC in chiaro. Sapling ha ridotto il lavoro a pochi secondi e a circa 40 megabyte di memoria. Questo singolo cambiamento è ciò che ha reso gli ZEC schermati pratici da usare nella vita quotidiana, su normali telefoni e su portafogli hardware.
+## In breve
 
+| | |
+|---|---|
+| **Attivazione** | Blocco 419,200 della mainnet, 29 ottobre 2018, 02:15 UTC |
+| **Chiamato anche** | Network Upgrade 2, il secondo aggiornamento di rete di Zcash |
+| **Distribuito da** | [ZIP 205](https://zips.z.cash/zip-0205), con [ZIP 243](https://zips.z.cash/zip-0243) per le firme delle transazioni; rilasciato in zcashd 2.0.0 (agosto 2018) |
+| **ID del ramo di consenso** | 76b809bb |
+| **Modifiche principali** | Circuiti Spend e Output, indirizzi diversificati, chiavi di visualizzazione, generazione delle prove separata dalla firma |
+| **Costo per transazione schermata** | Alcuni secondi e circa 40 MB di memoria, secondo Electric Coin Company |
+| **Configurazione affidabile** | Cerimonia multipartitica in due fasi (Powers of Tau, poi l’MPC di Sapling) |
+
+## Perché è importante
+
+Prima di Sapling, effettuare un pagamento davvero privato significava aspettare minuti mentre il computer elaborava gigabyte di memoria per generare la prova. Era troppo lento e impegnativo per la maggior parte delle persone, perciò molti utenti, exchange e negozi evitavano le transazioni schermate e inviavano invece ZEC in chiaro. Sapling ha ridotto il lavoro a pochi secondi e circa 40 megabyte di memoria. È stata proprio questa singola modifica a rendere pratico l’uso di ZEC schermato nella vita di tutti i giorni, sui normali telefoni e sui wallet hardware.
+
+## Analogia visiva
+
+Sprout era un corriere privato che attraversava il paese a piedi, portando ogni lettera — perfettamente riservato, ma lento e sfiancante. Sapling ha trasformato lo stesso corriere in un ciclista con uno zaino leggero: ancora riservato, ma abbastanza veloce per le consegne di tutti i giorni. E le nuove chiavi di visualizzazione sono come offrire a un revisore una finestra trasparente sul registro del corriere, senza mai consegnargli le chiavi del carico.
 ## Cosa è cambiato
 
-Il cuore di Sapling è un modo più veloce per costruire la prova a conoscenza zero che mantiene privata una transazione schermata. Il design originale di Sprout usava un unico circuito di proving (il circuito JoinSplit), che era lento e richiedeva molta memoria. Sapling lo ha sostituito con due circuiti progettati appositamente, un circuito Spend e un circuito Output, descritti nella Zcash Protocol Specification. Il risultato è un grande calo dei costi. Secondo Electric Coin Company, una transazione schermata può essere costruita in appena pochi secondi usando circa 40 megabyte di memoria. Il riferimento pre-Sapling di Sprout era molto più pesante, nell'ordine di minuti e diversi gigabyte di memoria (queste cifre lato Sprout sono il riferimento approssimativo più citato).
+Il cuore di Sapling è un metodo più rapido per generare la prova a conoscenza zero che mantiene privata una transazione schermata. Il progetto originale di Sprout usava un unico circuito di generazione delle prove (il circuito JoinSplit), lento e molto esigente in termini di memoria. Sapling lo ha sostituito con due circuiti progettati appositamente, un circuito Spend e un circuito Output, descritti nella specifica del Zcash Protocol. Il risultato è una notevole riduzione dei costi. Secondo Electric Coin Company, una transazione schermata può essere generata in appena pochi secondi, usando circa 40 megabyte di memoria. La baseline precedente a Sapling Sprout era molto più pesante: nell’ordine di minuti e diversi gigabyte di memoria (i dati relativi a Sprout sono approssimativi e questa pagina non ne indica la fonte esatta).
 
-![Costo di una transazione schermata Sprout rispetto a Sapling](/content-images/sapling-before-after-a045b0b48f.webp)
+![Costo delle transazioni schermate Sprout rispetto a Sapling](/content-images/sapling-before-after-a045b0b48f.webp)
 
 ## Nuove chiavi
 
-Sapling ha anche introdotto un nuovo insieme di indirizzi e chiavi schermati. Una chiave può derivare molti indirizzi diversificati, che sono indirizzi di pagamento separati che un osservatore esterno non può collegare tra loro. Sapling ha aggiunto anche le chiavi di visualizzazione: una chiave di visualizzazione completa o in ingresso ti permette di condividere la possibilità di vedere i dettagli delle transazioni di un portafoglio senza cedere la possibilità di spendere i suoi fondi. Questo è utile per audit, contabilità o semplicemente per dimostrare che un pagamento è stato effettuato.
+Sapling ha introdotto anche un nuovo insieme di indirizzi e chiavi schermati. Una chiave può derivare molti indirizzi diversificati, ovvero indirizzi di pagamento separati che un osservatore esterno non può collegare tra loro. Sapling ha aggiunto anche le chiavi di visualizzazione: una chiave di visualizzazione completa o in entrata consente di condividere la possibilità di vedere i dettagli delle transazioni di un portafoglio senza cedere la possibilità di spenderne i fondi. È utile per le verifiche, la contabilità o semplicemente per dimostrare che è stato effettuato un pagamento.
 
-Un cambiamento correlato è che Sapling ha separato il compito di costruire la prova da quello di firmare la transazione. Il dispositivo che costruisce la prova a conoscenza zero non deve più essere il dispositivo che detiene l'autorizzazione di spesa. Questo disaccoppiamento è ciò che consente a un portafoglio hardware di mantenere isolate le tue chiavi di spesa mentre un dispositivo separato esegue il lavoro di proving più pesante.
+Un cambiamento correlato è che Sapling ha separato il compito di generare la prova da quello di firmare la transazione. Il dispositivo che costruisce la prova a conoscenza zero non deve più essere necessariamente quello che detiene l’autorità di spesa. È questo disaccoppiamento che consente a un portafoglio hardware di mantenere isolata la chiave di spesa mentre un dispositivo separato svolge il lavoro più impegnativo di generazione della prova.
 
-![Il dispositivo di proving consegna la proof a un dispositivo di firma separato](/content-images/sapling-decoupled-spend-6fceca13a2.webp)
+![Il dispositivo di generazione della prova consegna la prova a un dispositivo di firma separato](/content-images/sapling-decoupled-spend-6fceca13a2.webp)
 
-## Il trusted setup
+## La configurazione fidata
 
-I circuiti di Sapling si basano su un insieme di parametri pubblici che dovevano essere generati con attenzione. Se una singola parte li avesse prodotti da sola e avesse conservato i dati segreti residui (i "toxic waste"), quella parte avrebbe potuto falsificare le proof. Per evitarlo, i parametri sono derivati da una cerimonia in due fasi e multi-party. La fase 1, chiamata Powers of Tau, era indipendente dai circuiti, cioè non era legata ai circuiti specifici di Sapling. La fase 2, la Sapling MPC, era specifica per il circuito. Ogni fase rimane sicura finché almeno un partecipante è stato onesto e ha distrutto i propri toxic waste, quindi la cerimonia fallisce solo se ogni singolo partecipante collude.
+I circuiti di Sapling si basano su un insieme di parametri pubblici che doveva essere generato con attenzione. Se una sola parte li avesse generati da sola e avesse conservato i dati segreti residui (il «toxic waste»), avrebbe potuto falsificare le prove. Per evitarlo, i parametri sono stati ottenuti tramite una cerimonia in due fasi e con più partecipanti. La fase 1, chiamata Powers of Tau, era indipendente dai circuiti, cioè non era legata ai circuiti specifici di Sapling. La fase 2, l’MPC di Sapling, era specifica per i circuiti. La sicurezza di ciascuna fase è garantita finché almeno un partecipante è stato onesto e ha distrutto il proprio toxic waste; la cerimonia fallisce quindi solo se tutti i partecipanti colludono.
+## Come è stata attivata
 
-## Come si è attivato
+Sapling è seguito a Overwinter, l’aggiornamento del giugno 2018 che ha preparato il meccanismo di aggiornamento della rete. Electric Coin Company ha impostato l’altezza di attivazione della mainnet in zcashd 2.0.0, rilasciato nell’agosto 2018, e la rete è passata alle regole di Sapling quando è stato minato il blocco 419,200. Sulla blockchain, quel momento è contrassegnato dall’ID del ramo di consenso Sapling.
 
-Sapling ha seguito Overwinter, l'aggiornamento del giugno 2018 che ha preparato il meccanismo di aggiornamento della rete. Electric Coin Company ha fissato l'altezza di attivazione su mainnet in zcashd 2.0.0, rilasciato nell'agosto 2018, e la rete è passata alle regole di Sapling quando è stato minato il blocco 419.200. On-chain, quel momento è contrassegnato dal consensus branch id di Sapling.
+![Cronologia dal lancio di Zcash all’attivazione di Sapling](/content-images/sapling-timeline-6cad184c30.webp)
 
-![Cronologia dal lancio di Zcash all'attivazione di Sapling](/content-images/sapling-timeline-6cad184c30.webp)
+## Errori comuni
+
+- **Supporre che i pagamenti schermati fossero sempre utilizzabili.** Prima di Sapling, la generazione delle prove richiedeva minuti e gigabyte di memoria, quindi la maggior parte degli utenti, degli exchange e dei negozi evitava del tutto le transazioni schermate.
+- **Dire che gli indirizzi di Sapling sono uguali a quelli di Sprout.** Sapling ha introdotto tipi propri di indirizzi e di chiavi (oltre agli indirizzi diversificati e alle chiavi di visualizzazione); le chiavi di Sprout non sono interoperabili con gli indirizzi di Sapling.
+- **Credere che la configurazione affidabile fosse «il segreto di una sola azienda».** Si trattava di una cerimonia multipartitica: le prove avrebbero potuto essere contraffatte solo se tutti i partecipanti avessero cospirato.
+- **Pensare che Sapling abbia modificato l’emissione o i saldi.** Ha cambiato il modo in cui vengono costruite le transazioni schermate: non sono stati modificati importi di ZEC.
+- **Supporre che la generazione delle prove e la firma debbano avvenire sullo stesso dispositivo.** Il disaccoppiamento di Sapling è proprio ciò che consente ai wallet hardware di mantenere isolate le chiavi di spesa mentre un altro dispositivo genera le prove.
+
+## Cosa è successo dopo
+
+Due aggiornamenti successivi hanno modificato i pool schermati intorno a Sapling:
+
+- **Canopy (18 novembre 2020)** ha impedito l’ingresso di nuovo valore nel vecchio pool Sprout. Vedi [Canopy](/zcash-tech/canopy).
+- **NU5 (31 maggio 2022)** ha aggiunto il pool Orchard, che non richiede una configurazione affidabile, e gli Indirizzi unificati, che possono contenere insieme destinatari Sapling e Orchard. Vedi [NU5](/zcash-tech/nu5).
+
+La pagina [Halo](/zcash-tech/halo) spiega il sistema di prove alla base di Orchard.
 
 ## Glossario
 
 | Termine | Significato in parole semplici |
 |---|---|
-| Shielded transaction | Una transazione schermata di Zcash che nasconde il mittente, il destinatario e l'importo. |
-| Sprout | Il protocollo schermato originale con cui è stato lanciato Zcash, più lento e pesante di Sapling. |
-| Spend and Output circuits | I due nuovi circuiti di proving di Sapling che hanno sostituito l'unico circuito JoinSplit di Sprout. |
-| Diversified address | Uno dei molti indirizzi di pagamento non collegabili che puoi derivare da una singola chiave. |
-| Viewing Key | Una chiave che permette a qualcuno di vedere le transazioni di un portafoglio senza poter spendere da esso. |
-| Consensus branch id | Un codice breve che indica alla rete quali regole di aggiornamento segue una transazione. |
+| Transazione schermata | Una transazione privata di Zcash che nasconde mittente, destinatario e importo. |
+| Sprout | Il protocollo schermato originale con cui è stato lanciato Zcash, più lento e più pesante di Sapling. |
+| Circuiti di spesa e di output | I due nuovi circuiti di generazione delle prove di Sapling che hanno sostituito il singolo circuito JoinSplit di Sprout. |
+| Indirizzo diversificato | Uno dei molti indirizzi di pagamento non collegabili che si possono derivare da una singola chiave. |
+| Viewing Key | Una chiave che permette a qualcuno di vedere le transazioni di un wallet senza poter spendere i fondi. |
+| ID del ramo di consenso | Un codice breve che indica alla rete quale insieme di regole di aggiornamento segue una transazione. |
+## Domande frequenti
 
-## FAQ
+<FaqItem q="Did Sapling change how much ZEC I own?">
 
-Sapling ha cambiato la quantità di ZEC che possiedi? No. Sapling ha cambiato il modo in cui vengono costruite le transazioni schermate, non la quantità di ZEC posseduta da qualcuno né l'offerta totale. Il tuo saldo non è stato influenzato.
+No. Sapling ha modificato il modo in cui vengono costruite le transazioni schermate, non la quantità di ZEC posseduta da qualcuno né l’offerta totale. Il tuo saldo non è stato influenzato.
 
-Il mio ZEC è ancora privato dopo Sapling? Sì, ed è più utilizzabile. Sapling ha mantenuto la forte privacy delle transazioni schermate e le ha rese abbastanza veloci ed economiche da essere davvero usate. I fondi schermati restano nascosti nello stesso modo.
+</FaqItem>
 
-Devo fare qualcosa? Non è richiesta alcuna azione da parte tua come holder. Sapling è stato un aggiornamento di rete adottato dal software dei portafogli e dei nodi. I portafogli moderni supportano già gli indirizzi Sapling.
+<FaqItem q="Is my ZEC still private after Sapling?">
 
-Qual è la differenza tra Sprout e Sapling? Sprout è stato il primo protocollo schermato e usava un solo circuito di proving lento e pesante in termini di memoria. Sapling lo ha sostituito con i più veloci circuiti Spend e Output, ha aggiunto le chiavi di visualizzazione e gli indirizzi diversificati, e ha reso le transazioni schermate abbastanza leggere per telefoni e portafogli hardware.
+Sì, ed è più utilizzabile. Sapling ha mantenuto la solida privacy delle transazioni schermate, rendendole abbastanza veloci ed economiche da poter essere usate davvero. I fondi schermati restano nascosti allo stesso modo.
 
-Perché alcune fonti dicono 28 ottobre e altre 29 ottobre? L'altezza di attivazione era stata fissata in anticipo con l'obiettivo del 28 ottobre 2018. Il blocco che ha effettivamente attivato il cambiamento, il blocco 419.200, è stato minato nelle prime ore del 29 ottobre UTC. In molti fusi orari locali era ancora il 28 ottobre. In entrambi i casi si tratta dello stesso blocco e dello stesso momento.
+</FaqItem>
 
-Che cos'è una chiave di visualizzazione? Una chiave di visualizzazione ti permette di condividere l'accesso in lettura a un portafoglio schermato. Chi possiede una chiave di visualizzazione completa o in ingresso può vedere i dettagli delle transazioni del portafoglio ma non può spendere i suoi fondi. Vedi [Chiavi di visualizzazione](../zcash-tech/viewing-keys) per saperne di più.
+<FaqItem q="Do I have to do anything?">
+
+Non devi fare nulla in qualità di detentore. Sapling è stato un aggiornamento della rete adottato dai software dei wallet e dei nodi. I wallet moderni supportano già gli indirizzi Sapling.
+
+</FaqItem>
+
+<FaqItem q="What is the difference between Sprout and Sapling?">
+
+Sprout è stato il primo protocollo schermato e usava un unico circuito di dimostrazione lento e ad alto consumo di memoria. Sapling lo ha sostituito con circuiti Spend e Output più veloci, ha aggiunto chiavi di visualizzazione e indirizzi diversificati e ha reso le transazioni schermate abbastanza leggere da poter essere usate su telefoni e wallet hardware.
+
+</FaqItem>
+
+<FaqItem q="Why do some sources say October 28 and others October 29?">
+
+L’altezza di attivazione era stata impostata in anticipo per puntare al 28 ottobre 2018. Il blocco che ha effettivamente attivato la modifica, il blocco 419,200, è stato minato nelle prime ore del 29 ottobre UTC. In molti fusi orari locali era ancora il 28 ottobre. In entrambi i casi si tratta dello stesso blocco e dello stesso momento.
+
+</FaqItem>
+
+<FaqItem q="What is a viewing key?">
+
+Una chiave di visualizzazione ti permette di condividere l’accesso in sola lettura a un wallet schermato. Chi possiede una chiave di visualizzazione completa o in entrata può vedere i dettagli delle transazioni del wallet, ma non può spenderne i fondi. Per saperne di più, vedi [Chiavi di visualizzazione](/zcash-tech/viewing-keys).
+
+</FaqItem>
 
 ## Verifica la tua comprensione
 
-Perché, con Sprout, così tante persone evitavano le transazioni schermate, e in che modo Sapling ha risolto il problema?
+**Con Sprout, perché così tante persone evitavano le transazioni schermate e come ha risolto il problema Sapling?**
 
-<details>
-<summary>Risposta</summary>
-Con Sprout, costruire una transazione schermata richiedeva minuti e usava gigabyte di memoria, quindi era troppo lenta e pesante per la maggior parte degli utenti, degli exchange e dei negozi. Sapling ha introdotto i più veloci circuiti Spend e Output, che hanno ridotto il lavoro a pochi secondi e circa 40 megabyte, rendendo pratiche le transazioni schermate su telefoni di tutti i giorni e portafogli hardware.
-</details>
+Con Sprout, creare una transazione schermata richiedeva minuti e gigabyte di memoria, perciò era troppo lenta e pesante per la maggior parte degli utenti, degli exchange e dei negozi. Sapling ha introdotto circuiti Spend e Output più veloci, riducendo il lavoro a pochi secondi e circa 40 megabyte, e rendendo così pratiche le transazioni schermate sui comuni telefoni e wallet hardware.
 
-### Risorse
+## Risorse
 
-- [ZIP 205: Deployment del Sapling Network Upgrade](https://zips.z.cash/zip-0205)
-- [ZIP 243: Validazione della firma delle transazioni per Sapling](https://zips.z.cash/zip-0243)
-- [Pagina dell'aggiornamento Sapling di Zcash](https://z.cash/upgrade/sapling/)
-- [Electric Coin Company: annuncio di Sapling](https://electriccoin.co/blog/sapling/)
-- [Electric Coin Company: annuncio della Sapling MPC](https://electriccoin.co/blog/sapling-mpc/)
+- - [ZIP 205: Attivazione dell’aggiornamento della rete Sapling](https://zips.z.cash/zip-0205)
+- - [ZIP 243: Validazione delle firme delle transazioni per Sapling](https://zips.z.cash/zip-0243)
+- - [Pagina dell’aggiornamento Sapling di Zcash](https://z.cash/upgrade/sapling/)
+- - [Electric Coin Company: annuncio di Sapling](https://electriccoin.co/blog/sapling/)
+- - [Electric Coin Company: annuncio dell’MPC di Sapling](https://electriccoin.co/blog/sapling-mpc/)
 
-### Vedi anche
+## Vedi anche
 
-- [Pool schermate](../using-zcash/shielded-pools)
-- [Chiavi di visualizzazione](../zcash-tech/viewing-keys)
-- [zk-SNARKs](../zcash-tech/zk-snarks)
-- [Aggiornamenti di rete di Zcash](../start-here/network-upgrades)
-- [Portafogli](../using-zcash/wallets)
-- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+- - [Pool schermati](/using-zcash/shielded-pools)
+- - [Chiavi di visualizzazione](/zcash-tech/viewing-keys)
+- - [zk-SNARKs](/zcash-tech/zk-snarks)
+- - [Aggiornamenti della rete Zcash](/start-here/network-upgrades)
+- - [Portafogli](/using-zcash/wallets)
+- - [Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+## Pagine correlate
+
+- [Chiavi di visualizzazione](./Viewing_Keys.md) — la funzionalità di condivisione per gli audit introdotta da Sapling
+- [Sprout](./Sprout.md) — il protocollo schermato originale sostituito da Sapling
+- [Blossom](./Blossom.md) — il successivo aggiornamento della serie (tempistiche dei blocchi, non crittografia)
+- [zk_SNARKS](./zk_SNARKS.md) — la tecnologia a conoscenza zero alla base dei circuiti
 
 ---
 
-Serie: [Indice degli aggiornamenti di rete](../start-here/network-upgrades) · Precedente: [Overwinter](../zcash-tech/overwinter) · Successivo: [Blossom](../zcash-tech/blossom)
+Serie: [Indice degli aggiornamenti di rete](/start-here/network-upgrades) · Precedente: [Overwinter](/zcash-tech/overwinter) · Successivo: [Blossom](/zcash-tech/blossom)

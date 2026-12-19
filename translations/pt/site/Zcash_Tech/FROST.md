@@ -1,154 +1,104 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar Página"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 # FROST
 
+FROST permite que um grupo de pessoas compartilhe o controle de uma chave. Cada pessoa detém uma parte, e um número determinado delas (por exemplo, quaisquer 3 de 5) precisa cooperar para assinar. O resultado é uma única assinatura comum, portanto ninguém que esteja observando a rede consegue saber que mais de uma pessoa participou.
 
-## Resumo rápido
+## Em resumo
 
-* FROST (Flexible Round-Optimised Schnorr Threshold Signatures) é um protocolo de assinatura de limiar e geração distribuída de chaves: vários signatários detêm, cada um, uma parte de uma chave privada comum, e um número mínimo deles deve cooperar para produzir uma assinatura.
-* Como o resultado é uma única assinatura Schnorr, uma transação feita dessa forma parece uma transação comum na rede.
-* Exige um número mínimo de rodadas de comunicação, pode ser executado em paralelo e pode identificar e excluir um participante com comportamento inadequado.
-* Para o Zcash, isso significa que FROST permite que múltiplas partes, geograficamente separadas, controlem a autoridade de gasto de ZEC blindado — útil para custódia, escrow, serviços sem custódia e Zcash Shielded Assets (ZSA).
-* Foi criado por Chelsea Komlo (University of Waterloo, Zcash Foundation) e Ian Goldberg (University of Waterloo).
+| | |
+|---|---|
+| **Nome completo** | Flexível, otimizado para rodadas Schnorr, assinaturas de limiar |
+| **Criado por** | Chelsea Komlo (Universidade de Waterloo, Zcash Foundation) e Ian Goldberg (Universidade de Waterloo) |
+| **O que é** | Um protocolo de assinatura de limiar e geração distribuída de chaves (DKG) |
+| **Rodadas** | Assinatura em duas rodadas ou em uma única rodada com uma etapa de pré-processamento |
+| **Saída** | Uma assinatura Schnorr, portanto uma transação tem a aparência de uma transação comum |
+| **Padrão** | [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), junho de 2024 |
+| **No Zcash** | Controle compartilhado da autoridade de gasto de ZEC protegidos, para custódia, garantia, serviços não custodiais e Ativos Protegidos do Zcash (ZSA) |
 
-## Explicação central
+## Contexto: assinaturas Schnorr
 
-### O que é uma assinatura Schnorr?
+Uma assinatura digital Schnorr é um conjunto de três algoritmos: `KeyGen`, `Sign` e `Verify`. Sua principal vantagem neste caso é que, quando várias chaves assinam a mesma mensagem, as assinaturas podem ser combinadas em uma só. Isso pode reduzir bastante o tamanho de pagamentos multisig e de outras transações com várias partes.
 
-Uma assinatura digital Schnorr é um conjunto de algoritmos: (KeyGen, Sign, Verify).
+## O que FROST acrescenta
 
-As assinaturas Schnorr têm várias vantagens. Uma vantagem importante é que, quando múltiplas chaves são usadas para assinar a mesma mensagem, as assinaturas resultantes podem ser combinadas em uma única assinatura. Isso pode reduzir significativamente o tamanho dos pagamentos multisig e de outras transações relacionadas a multisig.
+FROST é uma versão de limiar do esquema Schnorr. Em um contexto de limiar, um número determinado de signatários, cada um com uma parte de uma chave privada comum, precisa cooperar para assinar. A cooperação exige rodadas de comunicação pela rede, o que é um problema quando as partes estão em dispositivos com recursos limitados ou quando as redes são instáveis. FROST reduz esse custo:
 
-### O que é FROST?
+- **Poucas rodadas.** É executado como um protocolo de 2 rodadas ou em uma única rodada de assinatura após uma etapa de pré-processamento.
+- **Assinaturas em paralelo.** Um número ilimitado de operações de assinatura pode ser executado com segurança ao mesmo tempo, graças a uma técnica que também protege contra ataques de falsificação.
+- **Tratamento de comportamento malicioso.** O protocolo pode ser abortado quando um participante se comporta de maneira maliciosa; esse participante é identificado e excluído de operações futuras.
+- **Segurança Pro equivalente.** [O artigo](https://eprint.iacr.org/2020/852.pdf#page=16) comprova a segurança contra ataques de mensagem escolhida, supondo que o problema do logaritmo discreto seja difícil e que o adversário controle menos participantes do que o limiar.
 
-**Flexible Round-Optimised Schnorr Threshold Signatures** -
-*Criado por Chelsea Komlo (University of Waterloo, Zcash Foundation) & Ian Goldberg (University of Waterloo).*
+Vídeo: [O que são assinaturas de limiar? Chelsea Komlo na Zcon3](https://youtu.be/cAfTTfblzoU?t=110).
+## Como funciona
 
-FROST é um protocolo de assinatura de limiar e geração distribuída de chaves que exige um número mínimo de rodadas de comunicação e pode ser executado em paralelo. O protocolo FROST é uma versão de limiar do esquema de assinatura Schnorr.
+1. **Geração de chaves.** Os *n* participantes executam um protocolo distribuído de geração de chaves (DKG) para criar uma chave de verificação comum. Cada um termina com um compartilhamento de chave secreta privada e um compartilhamento de chave de verificação pública.
+2. **Assinatura.** Quaisquer *t* dos *n* participantes executam então o protocolo de assinatura limiar e, juntos, produzem uma assinatura Schnorr válida.
 
-Ao contrário das assinaturas em um contexto de parte única, as assinaturas de limiar exigem cooperação entre um número mínimo de signatários, cada um detendo uma parte de uma chave privada comum.
+![Visão geral do FROST: geração de chaves seguida de assinatura de limiar](/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp)
 
-[O que são Threshold Signatures? Chelsea Komlo - Zcon3](https://youtu.be/cAfTTfblzoU?t=110)
+## Uma analogia
 
-Consequentemente, gerar assinaturas em um contexto de limiar gera sobrecarga devido às rodadas de rede entre os signatários, tornando-o custoso quando as partes secretas são armazenadas em dispositivos com limitações de rede ou quando a coordenação ocorre em redes não confiáveis.
+FROST é como um cofre que só abre quando um número suficiente de detentores de chaves autorizados giram suas chaves juntos. Não são necessários todos os detentores de chaves, apenas um número determinado, como quaisquer 3 de 5. Depois que o cofre é aberto, um observador externo não consegue saber quais detentores de chaves estavam presentes, nem que mais de um deles participou. Da mesma forma, um grupo pode autorizar conjuntamente uma transação Zcash enquanto a rede vê uma única assinatura com aparência comum.
 
-A sobrecarga de rede durante as operações de assinatura é reduzida por meio do uso de uma nova técnica que protege contra ataques de falsificação e que também é aplicável a outros esquemas.
+## Análise aprofundada
 
-FROST melhora os protocolos de assinatura de limiar ao permitir que um número ilimitado de operações de assinatura seja executado com segurança em paralelo (concorrência).
+### Geração de chaves (DKG)
 
-Ele pode ser usado tanto como um protocolo de 2 rodadas, no qual os signatários enviam e recebem 2 mensagens no total, quanto como um protocolo otimizado de assinatura em rodada única com uma etapa de pré-processamento.
+Esta fase cria os compartilhamentos de chave secreta de longa duração e uma chave de verificação conjunta, e é executada por *n* participantes.
 
-FROST alcança suas melhorias de eficiência, em parte, ao permitir que o protocolo seja abortado na presença de um participante com comportamento inadequado, que então é identificado e excluído de operações futuras.
+- FROST baseia-se no DKG de Pedersen (GJKR03), que usa o compartilhamento de segredos de Shamir e o compartilhamento verificável de segredos de Feldman como sub-rotinas.
+- Cada participante também envia uma prova de conhecimento zero de seu próprio segredo, que é, por si só, uma assinatura Schnorr. Isso protege contra ataques de chave maliciosa quando *t* ≥ *n*/2.
+- Ao final, existe uma chave de verificação conjunta `vk`. Cada participante Pᵢ detém um compartilhamento de segredo de longa duração `(i, skᵢ)` e um compartilhamento de chave de verificação `vkᵢ = skᵢ·G`. Os demais usam `vkᵢ` para verificar os compartilhamentos de assinatura de Pᵢ, e partes externas usam `vk` para verificar assinaturas do grupo.
 
-Provas de segurança demonstrando que FROST é seguro contra ataques de mensagem escolhida, assumindo que o problema do logaritmo discreto é difícil e que o adversário controla menos participantes do que o limiar, são fornecidas [aqui](https://eprint.iacr.org/2020/852.pdf#page=16).
+### Assinatura limiar
 
-### Como FROST funciona?
+Esta fase usa compartilhamento aditivo de segredos e conversão de compartilhamentos para gerar o nonce de cada assinatura sem interação adicional. Também usa técnicas de vinculação para bloquear ataques de falsificação conhecidos sem limitar a concorrência.
 
-O protocolo FROST contém dois componentes importantes:
+**Pré-processamento (uma vez, reutilizado em muitas assinaturas).** Cada participante prepara um número fixo de pares de pontos de curva elíptica (EC) para uso posterior.
 
-Primeiro, n participantes executam um protocolo de geração distribuída de chaves (DKG) para gerar uma chave comum de verificação. Ao final, cada participante obtém uma parte da chave secreta privada e uma parte da chave pública de verificação.
+![Etapa de pré-processamento do FROST: cada participante prepara pares de pontos da curva elíptica](/content-images/preprocess-5cbb14f892.webp)
 
-Depois disso, quaisquer t de n participantes podem executar um protocolo de assinatura de limiar para gerar colaborativamente uma assinatura Schnorr válida.
+**Rodada 1 da assinatura.** Cada participante Pᵢ gera um par de nonces privados `(dᵢ, eᵢ)` e os pontos EC correspondentes `(Dᵢ, Eᵢ)`, depois transmite os pontos a todos e armazena os pares que recebe.
 
-<a href="">
-    <img src="/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp" alt="" width="400" height="300"/>
-</a>
+**Rodada 2 da assinatura.** Esta é a operação em que *t* dos *n* participantes cooperam para criar a assinatura. Sua técnica central é o compartilhamento aditivo de segredos *t*-de-*t*, que impede a falsificação porque os invasores não conseguem combinar compartilhamentos de assinatura entre diferentes operações de assinatura, nem reordenar os signatários ou os pontos publicados.
 
-## Visual / analogia
+![Assinatura FROST: os participantes combinam partes de assinatura em uma única assinatura Schnorr](/content-images/sign-402794d36a.webp)
 
-Pense no FROST como um cofre que só abre quando vários detentores autorizados de chaves giram suas chaves juntos — mas nem todos os detentores são necessários; apenas uma quantidade definida (por exemplo, quaisquer 3 de 5). Quando o cofre é aberto, um observador externo não consegue dizer quais detentores de chave compareceram, nem sequer que mais de um esteve envolvido. Da mesma forma, um grupo pode autorizar conjuntamente uma transação Zcash enquanto a rede vê apenas uma assinatura comum.
+Com o desafio `c` calculado, cada participante calcula uma resposta `zᵢ` a partir de seus nonces de uso único e de seu compartilhamento de longo prazo (um compartilhamento de grau *t*−1 Shamir da chave do grupo) e transmite `zᵢ`.
 
-## Aprofundamento
+Leia o [artigo completo](https://eprint.iacr.org/2020/852.pdf).
+## FROST no ecossistema mais amplo
 
-**Geração distribuída de chaves (DKG)**
+- **[Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)** criou sua própria versão para seus sistemas de assinatura por limiar. Ela elimina a função de agregador de assinaturas, de modo que cada participante verifica o trabalho dos demais, e substitui a etapa de pré-processamento única por uma terceira rodada de assinatura.
+- **[ROAST](https://eprint.iacr.org/2022/550.pdf) (Blockstream)** é um wrapper em torno de esquemas de limiar como FROST, proposto para o [Cadeia lateral Liquid](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/). Ele garante que um quórum de signatários honestos sempre possa obter uma assinatura válida, mesmo diante de signatários que causem interrupções e de latência de rede muito alta.
+- **IETF.** A variante de duas rodadas foi publicada como [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) em junho de 2024, após revisão pelo Grupo de Pesquisa do Fórum de Criptografia da IRTF. Isso a torna um esquema padronizado que softwares, dispositivos de hardware e serviços podem implementar.
 
-O objetivo desta fase é gerar partes de chave secreta de longa duração e uma chave conjunta de verificação. Esta fase é executada por n participantes.
+## O que isso significa para Zcash
 
-FROST constrói sua própria fase de geração de chaves sobre o DKG de Pedersen (GJKR03), que usa tanto o compartilhamento secreto de Shamir quanto os esquemas verificáveis de compartilhamento secreto de Feldman como sub-rotinas. Além disso, cada participante deve demonstrar conhecimento do próprio segredo enviando uma prova de conhecimento zero aos outros participantes, que é em si uma assinatura Schnorr. Essa etapa adicional protege contra ataques de rogue-key quando t ≥ n/2.
+FROST permite que várias partes, em lugares diferentes, controlem em conjunto a autoridade de gasto de ZEC protegidas. Nenhuma pessoa detém a chave inteira, e a transação se parece com qualquer outra transação protegida. Isso mantém uma forte resistência ao rastreamento de pagamentos e limita os dados da blockchain disponíveis para análise.
 
-Ao final do protocolo DKG, é gerada uma chave conjunta de verificação vk. Cada participante Pᵢ mantém um valor (i, skᵢ ) que é sua parte secreta de longa duração e uma parte de chave de verificação vkᵢ = skᵢ *G. A parte de chave de verificação vkᵢ do participante Pᵢ é usada por outros participantes para verificar a correção das partes de assinatura de Pᵢ durante a fase de assinatura, enquanto a chave de verificação vk é usada por partes externas para verificar assinaturas emitidas pelo grupo.
+Ele oferece suporte a provedores de custódia em garantia, tesourarias de DAOs e equipes, custodiantes e outros serviços sem custódia. Também é uma opção natural para gerenciar a autoridade de gasto e de emissão em torno de Zcash Ativos Protegidos (ZSA).
 
-**Assinatura de limiar**
-
-Esta fase se baseia em técnicas conhecidas que empregam compartilhamento aditivo de segredo e conversão de partes para gerar de forma não interativa o nonce de cada assinatura. Ela também aproveita técnicas de vinculação para evitar ataques de falsificação conhecidos sem limitar a concorrência.
-
-Na etapa de pré-processamento, cada participante prepara um número fixo de pares de pontos de curva elíptica (EC) para uso posterior. Esta etapa é executada uma vez para múltiplas fases de assinatura de limiar.
-
-<a href="">
-    <img src="/content-images/preprocess-5cbb14f892.webp" alt="" width="400" height="300"/>
-</a>
-
-Rodada de assinatura 1: Cada participante Pᵢ começa gerando um único par privado de nonce (dᵢ, eᵢ) e o par correspondente de pontos EC (Dᵢ, Eᵢ), depois transmite esse par de pontos para todos os outros participantes. Cada participante armazena esses pares de pontos EC para uso posterior. As rodadas de assinatura 2 e 3 são as operações reais nas quais t de n participantes cooperam para criar uma assinatura Schnorr válida.
-
-Rodada de assinatura 2: Os participantes trabalham juntos para criar uma assinatura Schnorr válida. A técnica central por trás desta rodada é o compartilhamento aditivo de segredo t-de-t.
-
-Esta etapa previne ataques de falsificação porque os atacantes não podem combinar partes de assinatura entre operações de assinatura distintas, nem permutar o conjunto de signatários ou os pontos publicados para cada signatário.
-
-<a href="">
-    <img src="/content-images/sign-402794d36a.webp" alt="" width="400" height="300"/>
-</a>
-
-Tendo calculado o desafio c, cada participante pode calcular a resposta zᵢ usando os nonces de uso único e as partes secretas de longo prazo, que são partes secretas de Shamir t-de-n (grau t-1) da chave de longa duração do grupo. Ao final da rodada de assinatura 2, cada participante transmite zᵢ aos outros participantes.
-
-[Leia o artigo completo](https://eprint.iacr.org/2020/852.pdf)
-### Uso de FROST no ecossistema mais amplo
-
-**FROST na [Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)**
-
-Para melhorar a eficiência dos sistemas de assinatura por limiar da Coinbase, eles desenvolveram uma versão de FROST. Esta implementação da Coinbase faz pequenas alterações em relação ao rascunho original de FROST.
-
-Eles optaram por não usar o papel de agregador de assinaturas. Em vez disso, cada participante é um agregador de assinaturas. Esse design é mais seguro: todos os participantes do protocolo verificam os cálculos dos outros, alcançando assim um nível mais alto de segurança e reduzindo o risco. A etapa única de pré-processamento também foi removida para acelerar a implementação, usando uma terceira rodada de assinatura em seu lugar.
-
----
-
-**[ROAST](https://eprint.iacr.org/2022/550.pdf) da Blockstream**
-
-Uma melhoria específica de aplicação sobre FROST é proposta para uso na [Sidechain Liquid da Blockstream](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/) para Bitcoin.
-
-"ROAST é um wrapper simples em torno de esquemas de assinatura por limiar como FROST. Ele garante que um quórum de signatários honestos, por exemplo, os operadores da Liquid, possa sempre obter uma assinatura válida mesmo na presença de signatários disruptivos quando as conexões de rede têm latência arbitrariamente alta."
-
----
-
-**FROST no IETF**
-
-A Internet Engineering Task Force, fundada em 1986, é a principal organização de desenvolvimento de padrões para a Internet. O IETF desenvolve padrões voluntários que frequentemente são adotados por usuários da Internet, operadores de rede e fornecedores de equipamentos, ajudando a moldar a trajetória da Internet.
-
-A versão 11 de FROST (variante de duas rodadas) foi [submetida ao IRTF](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/11/). Este é um passo importante rumo à avaliação completa de FROST como um novo padrão de esquema de assinatura por limiar para uso em toda a internet, em dispositivos de hardware e em outros serviços nos próximos anos.
-
-
-## Implicações práticas
-
-Com certeza, sim. A introdução de FROST no Zcash permitirá que múltiplas partes, separadas geograficamente, controlem a autoridade de gasto de ZEC blindado. As transações transmitidas usando esse esquema de assinatura serão indistinguíveis de outras transações na rede, mantendo forte resistência ao rastreamento de pagamentos e limitando a quantidade de dados da blockchain disponível para análise.
-
-Na prática, isso permite que uma ampla gama de novas aplicações seja construída na rede, desde provedores de custódia em garantia até outros serviços sem custódia.
-
-FROST também se tornará um componente essencial na emissão e gestão seguras de Zcash Shielded Assets (ZSA), permitindo um gerenciamento mais seguro da autoridade de gasto dentro de organizações de desenvolvimento e custodiantes de ZEC, como corretoras, ao mesmo tempo em que também fornece essa capacidade aos usuários de Zcash.
+Para saber quando usar essa opção, quais são as contrapartidas e quais ferramentas oferecem suporte a ela, leia [FROST e custódia por limiar](/zcash-tech/frost-threshold-custody). Para tutoriais práticos, consulte os guias [Multisig Zkool](/guides/zkool-multisig) e [Demonstração FROST do YWallet](/guides/ywallet-frost-demo).
 
 ## Erros comuns
 
-**Confundir FROST com multisig tradicional on-chain**. O multisig tradicional pode revelar múltiplos signatários ou múltiplas assinaturas on-chain. FROST produz uma única assinatura Schnorr agregada, então uma transação é indistinguível de uma transação com assinatura única.
-
-**Presumir que menos do que o limiar pode assinar**. Apenas um número limiar (t-de-n) de participantes atuando em conjunto pode produzir uma assinatura válida; qualquer grupo menor não pode.
-
-**Presumir que FROST esconde tudo off-chain**. FROST protege a assinatura on-chain, mas a coordenação entre os signatários ainda ocorre off-chain e exige seus próprios controles de privacidade e segurança.
-
-
+- **Confundir FROST com multisig tradicional na blockchain**. A multisig tradicional pode revelar vários signatários ou várias assinaturas na blockchain. FROST produz uma única assinatura agregada Schnorr, de modo que uma transação é indistinguível de uma transação com assinatura única.
+- **Supor que menos participantes do que o limiar podem assinar**. Apenas um número de participantes igual ao limiar (t-de-n), agindo em conjunto, pode produzir uma assinatura válida; um grupo menor não pode.
+- **Supor que FROST oculta tudo o que acontece fora da blockchain**. FROST protege a assinatura na blockchain, mas a coordenação entre signatários ainda ocorre fora da blockchain e requer seus próprios controles de privacidade e segurança.
 ## Páginas relacionadas
 
-- [Halo](/zcash-tech/halo) — o sistema de provas recursivo e sem confiança usado na pool Orchard do Zcash.
-- [Chaves de visualização](/zcash-tech/viewing-keys) — divulgação seletiva para transações blindadas.
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — onde FROST ajuda a gerenciar a autoridade de gasto/emissão.
-- [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — outra peça central da infraestrutura de privacidade do Zcash.
+- [FROST e custódia por limiar](/zcash-tech/frost-threshold-custody): quando usar e quais ferramentas oferecem suporte.
+- [Halo](/zcash-tech/halo): o sistema de provas recursivas sem confiança usado no pool Zcash chamado Orchard.
+- [Chaves de visualização](/zcash-tech/viewing-keys): divulgação seletiva para transações protegidas.
+- [Ativos Protegidos do Zcash](/zcash-tech/zcash-shielded-assets): onde FROST ajuda a gerenciar a autoridade de gastos e emissão.
+- [Sincronização da carteira Zcash](/zcash-tech/zcash-wallet-syncing): outra peça fundamental da infraestrutura de privacidade de Zcash.
 
+## Para saber mais
 
-## Aprendizado adicional
-
-[Artigo da Coinbase - Assinaturas por limiar](https://www.coinbase.com/blog/threshold-digital-signatures)
-
-[Shamir Secret Sharing - Explicação e exemplo](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
-
-[Vídeo curto sobre assinaturas digitais Schnorr](https://youtu.be/r9hJiDrtukI?t=19)
-
-___
-___
+- [Coinbase: Assinaturas de Limiar](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [Compartilhamento de Segredo de Shamir: explicação e exemplo](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
+- [Vídeo curto sobre assinaturas digitais Schnorr](https://youtu.be/r9hJiDrtukI?t=19)

@@ -1,0 +1,1 @@
+# (holds cleared 2026-12-01: numeric masking now prevents digit inventions at the source)

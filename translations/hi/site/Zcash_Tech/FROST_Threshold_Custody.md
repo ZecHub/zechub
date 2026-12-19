@@ -1,158 +1,216 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST_Threshold_Custody.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="पृष्ठ संपादित करें"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="पेज संपादित करें"/>
 </a>
 
-# Shielded ZEC के लिए FROST और Threshold Custody
+# FROST और शील्डेड ZEC के लिए थ्रेशोल्ड कस्टडी
 
-> FROST प्रोटोकॉल के पूर्ण क्रिप्टोग्राफिक विवरण के लिए, [FROST तकनीकी पृष्ठ](FROST.md) देखें।
+FROST थ्रेशोल्ड कस्टडी (threshold custody) का ज़िक्र Zcash की बातचीत में बार-बार आता है, लेकिन इस अवधारणा को हमेशा आसान भाषा में नहीं समझाया जाता। इस पेज पर बताया गया है कि इसका क्या मतलब है, आपको इसकी ज़रूरत कब पड़ती है, इसके फ़ायदे और नुकसान क्या हैं, और आज कौन-से उपकरण इसका समर्थन करते हैं। इसके पीछे की क्रिप्टोग्राफ़ी के लिए, [FROST का तकनीकी पेज](/zcash-tech/frost) देखें।
 
-Zcash से जुड़ी चर्चाओं में FROST threshold custody बार-बार सामने आता है — यह ZecHub Hackathon 2026 में सबसे प्रमुख ट्रैक था — लेकिन इस अवधारणा को हमेशा सरल भाषा में नहीं समझाया जाता। यह पृष्ठ बताता है कि इसका क्या अर्थ है, आपको वास्तव में इसकी कब ज़रूरत होती है, इसके क्या trade-offs हैं, और आज कौन-से tools इसे support करते हैं।
+## आपको थ्रेशोल्ड कस्टडी का उपयोग कब करना चाहिए?
 
----
+थ्रेशोल्ड कस्टडी तब उपयोगी होती है, जब **एक की या एक व्यक्ति को खोने का मतलब फ़ंड खोना नहीं होना चाहिए**।
 
-## संक्षेप में
-
-- **FROST** keyholders के एक समूह को इस तरह किसी shielded Zcash address पर सामूहिक नियंत्रण देता है कि किसी एक व्यक्ति के पास पूरी private key नहीं होती।
-- **t-of-n** threshold का अर्थ है: खर्च करने के लिए t लोगों को सह-हस्ताक्षर करना होगा; t-1 या उससे कम लोग अकेले funds नहीं हिला सकते।
-- Transactions किसी भी सामान्य shielded transaction की तरह दिखती हैं — on-chain ऐसा कोई footprint नहीं होता जो बताए कि threshold signing का उपयोग हुआ था।
-- यह transparent multisig से मूल रूप से अलग है (जो सार्वजनिक रूप से on-chain दिखाई देता है और जिसे Zcash लंबे समय से support करता है) — FROST shielded pool के भीतर काम करता है।
-- यह DAOs, exchanges, custody services, संयुक्त बचत, और team treasuries के लिए उपयोगी है — जहाँ key failure का एकल बिंदु अस्वीकार्य हो।
-
----
-
-## सरल भाषा में FROST क्या है?
-
-कल्पना कीजिए कि तीन व्यावसायिक साझेदारों में से हर एक के पास एक key का एक हिस्सा है। उनके shared wallet से खर्च करने के लिए, तीन में से कोई भी दो सहमत हों और co-sign करें, यह आवश्यक है। परिणामस्वरूप transaction बिल्कुल एक सामान्य व्यक्तिगत send जैसी दिखती है — blockchain देखकर कोई पर्यवेक्षक यह नहीं बता सकता कि इसमें कई लोग शामिल थे।
-
-FROST (**Flexible Round-Optimized Schnorr Threshold Signatures**) वह cryptographic protocol है जो shielded Zcash के लिए इसे संभव बनाता है। इसे Chelsea Komlo (University of Waterloo / Zcash Foundation) और Ian Goldberg ने बनाया था।
-
-मुख्य गुण:
-
-- **Threshold**: केवल t-of-n signers को भाग लेना होता है (उदाहरण: 2-of-3, 3-of-5)
-- **Shielded**: Orchard privacy pool के भीतर काम करता है — राशि, प्रेषक और प्राप्तकर्ता निजी रहते हैं
-- **Indistinguishable**: अंतिम signature किसी भी अन्य Zcash shielded transaction जैसा ही दिखता है
-- **Non-custodial**: किसी एक पक्ष के पास कभी भी पूरी key नहीं होती — coordinator के पास भी नहीं
-
----
-
-## आपको threshold custody कब उपयोग करनी चाहिए?
-
-Threshold custody तब समझदारी भरी होती है जब **एक key खो जाने या एक व्यक्ति के अनुपलब्ध होने का मतलब funds खो जाना नहीं होना चाहिए**।
-
-| स्थिति | threshold custody क्यों मदद करती है |
+| स्थिति | थ्रेशोल्ड कस्टडी क्यों उपयोगी है |
 |-----------|----------------------------|
-| **DAO या team treasury** | कोई एक admin अकेले funds खाली नहीं कर सकता; सहमति आवश्यक होती है |
-| **Exchange या custodian** | key risk को अलग-अलग security zones या कर्मचारियों में बाँटता है |
-| **व्यक्तिगत cold storage (विश्वसनीय परिवार के साथ)** | आपके + परिवार के दो सदस्यों के बीच 2-of-3 — यदि आपकी मृत्यु हो जाए या access खो जाए, तो funds नहीं खोते |
-| **Escrow** | खरीदार, विक्रेता और arbitrator — तीनों के पास एक share होता है; दो की सहमति पर funds जारी होते हैं |
-| **उच्च-मूल्य grant disbursement** | ZCG-style: भुगतान से पहले कई स्वतंत्र signers की आवश्यकता |
-| **Developer key management** | insider threat को रोकता है — कोई एक engineer अकेले protocol fund खाली नहीं कर सकता |
+| **DAO या टीम का कोष** | कोई एक एडमिन अकेले फ़ंड नहीं निकाल सकता; इसके लिए कंसेंसस ज़रूरी है |
+| **एक्सचेंज या कस्टोडियन** | की के जोखिम को अलग-अलग सुरक्षा क्षेत्रों या कर्मचारियों में बाँटता है |
+| **व्यक्तिगत कोल्ड स्टोरेज (भरोसेमंद परिवार के साथ)** | आपके और परिवार के दो सदस्यों के बीच 2-of-3 — आपकी मृत्यु हो जाए या आप पहुँच खो दें, तो भी फ़ंड नहीं खोते |
+| **एस्क्रो** | खरीदार, विक्रेता और मध्यस्थ—हर किसी के पास एक हिस्सा होता है; दो लोगों के सहमत होने पर फ़ंड जारी होते हैं |
+| **बड़ी राशि के ग्रांट का वितरण** | ZCG की तरह: भुगतान करने से पहले कई स्वतंत्र सिग्नेचर ज़रूरी होते हैं |
+| **डेवलपर की की का प्रबंधन** | अंदरूनी व्यक्ति से होने वाले ख़तरे को रोकता है — कोई एक इंजीनियर प्रोटोकॉल फ़ंड नहीं निकाल सकता |
 
-यदि आपके पास केवल आपका अपना personal wallet है, राशि छोटी है, या ऐसी स्थिति है जहाँ अतिरिक्त coordination overhead जोखिम में कमी की तुलना में अधिक भारी पड़ता है, तो संभवतः आपको threshold custody की **ज़रूरत नहीं** है।
+किसी ऐसे व्यक्तिगत वॉलेट के लिए, जिसे आप अकेले नियंत्रित करते हैं, छोटी राशियों के लिए, या ऐसी स्थितियों में जहाँ अतिरिक्त तालमेल का बोझ जोखिम घटने के फ़ायदे से ज़्यादा हो, आपको शायद थ्रेशोल्ड कस्टडी की **ज़रूरत नहीं** है।
 
----
+## FROST आसान भाषा में क्या है?
 
-## यह transparent multisig से कैसे अलग है?
+कल्पना करें कि तीन बिज़नेस पार्टनर के पास एक की का एक-एक हिस्सा है। उनके साझा वॉलेट से खर्च करने के लिए, तीन में से किन्हीं दो को सहमत होकर साथ में साइन करना होगा। इससे बना लेनदेन बिल्कुल सामान्य, किसी एक व्यक्ति द्वारा भेजे गए लेनदेन जैसा दिखता है — कोई भी पर्यवेक्षक ब्लॉकचेन से यह नहीं जान सकता कि इसमें कई लोग शामिल थे।
 
-Zcash लंबे समय से transparent multisig को support करता है — t-address से खर्च करने के लिए अनेक keys की आवश्यकता। लेकिन transparent multisig की एक महत्वपूर्ण privacy लागत है: **multisig संरचना, सभी public keys, और सभी signers blockchain पर दिखाई देते हैं**।
+FROST (**फ़्लेक्सिबल राउंड-ऑप्टिमाइज़्ड Schnorr थ्रेशोल्ड सिग्नेचर**) वह क्रिप्टोग्राफ़िक प्रोटोकॉल है जो शील्डेड Zcash के लिए इसे संभव बनाता है। इसे Chelsea Komlo (University of Waterloo / Zcash Foundation) और Ian Goldberg ने बनाया था।
 
-FROST इसे shielded pool के भीतर काम करके हल करता है:
+मुख्य विशेषताएँ:
 
-| | Transparent multisig | FROST threshold (shielded) |
+- **थ्रेशोल्ड**: केवल t-of-n साइन करने वालों को हिस्सा लेना होता है (जैसे 2-of-3, 3-of-5)
+- **शील्डेड**: Orchard गोपनीयता पूल के भीतर काम करता है — राशियाँ, भेजने वाला और पाने वाला निजी रहते हैं
+- **पहचान में न आने वाला**: अंतिम सिग्नेचर किसी भी दूसरे Zcash शील्डेड लेनदेन जैसा दिखता है
+- **नॉन-कस्टोडियल**: किसी एक पक्ष के पास कभी पूरी की नहीं होती — कोऑर्डिनेटर के पास भी नहीं
+
+## यह ट्रांसपेरेंट मल्टीसिग से कैसे अलग है
+
+Zcash लंबे समय से ट्रांसपेरेंट मल्टीसिग का समर्थन करता है — t-एड्रेस से खर्च करने के लिए कई की की ज़रूरत होती है। लेकिन ट्रांसपेरेंट मल्टीसिग की गोपनीयता की एक बड़ी क़ीमत है: **मल्टीसिग की संरचना, सभी सार्वजनिक की और सभी साइन करने वाले ब्लॉकचेन पर दिखाई देते हैं**।
+
+FROST शील्डेड पूल के भीतर काम करके इस समस्या का समाधान करता है:
+
+<div className="hidden md:block">
+
+| | ट्रांसपेरेंट मल्टीसिग | FROST थ्रेशोल्ड (शील्डेड) |
 |--|---------------------|--------------------------|
-| Pool | Transparent (सार्वजनिक) | Orchard (shielded) |
-| क्या signers on-chain दिखाई देते हैं | हाँ — सभी public keys उजागर होती हैं | नहीं — यह single-signer spend से अलग नहीं दिखता |
-| क्या राशियाँ दिखाई देती हैं | हाँ | नहीं |
-| आवश्यक coordination | On-chain script | Off-chain communication का एक round |
-| Privacy | कोई नहीं | पूर्ण shielded privacy |
+| पूल | ट्रांसपेरेंट (सार्वजनिक) | Orchard (शील्डेड) |
+| ऑन-चेन दिखाई देने वाले साइन करने वाले | हाँ — सभी सार्वजनिक की दिखती हैं | नहीं — किसी एक व्यक्ति द्वारा किए गए खर्च से अलग पहचान में नहीं आता |
+| दिखाई देने वाली राशियाँ | हाँ | नहीं |
+| ज़रूरी तालमेल | ऑन-चेन स्क्रिप्ट | ऑफ-चेन बातचीत का एक दौर |
+| गोपनीयता | कोई नहीं | पूरी शील्डेड गोपनीयता |
 
----
+</div>
 
-## Trade-offs और सीमाएँ
+<div className="md:hidden my-4 space-y-3">
 
-FROST शक्तिशाली है, लेकिन इसे उपयोग करने से पहले इसके वास्तविक trade-offs समझना ज़रूरी है:
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-### Coordination overhead
-Signing round पूरा करने के लिए signers का एक ही समय (या लगभग उसी समय) online होना ज़रूरी है। यदि आपके t signers अलग-अलग time zones में हों या उनके connections अविश्वसनीय हों, तो खर्च करने के लिए ऐसी coordination की आवश्यकता होगी जो एक solo wallet में नहीं होती।
+**पूल**
 
-### यदि quorum उपलब्ध न हो तो signing नहीं
-यदि पर्याप्त keyholders उपलब्ध न हों (बीमार, यात्रा पर, उत्तर न देने वाले), तो funds अस्थायी रूप से unspendable हो जाते हैं। अपना threshold और share count सावधानी से चुनें — 2-of-3, 2-of-2 की तुलना में अधिक resilient है।
+ट्रांसपेरेंट मल्टीसिग: ट्रांसपेरेंट (सार्वजनिक)
 
-### Key generation ceremony
-FROST सेटअप करने के लिए distributed key generation (DKG) ceremony की आवश्यकता होती है, जिसमें सभी n प्रतिभागियों का एक साथ online होना ज़रूरी है। यह एक बार होने वाली प्रक्रिया है, लेकिन इसे सावधानी से करना होता है — यदि DKG के दौरान प्रतिभागी compromised हो जाएँ, तो सुरक्षा कमजोर पड़ जाती है।
+FROST थ्रेशोल्ड (शील्डेड): Orchard (शील्डेड)
 
-### Tooling अभी परिपक्व हो रही है
-Shielded Zcash के लिए FROST अपेक्षाकृत नया है। IETF standard (draft-irtf-cfrg-frost) परिपक्व है, लेकिन wallet integrations सीमित हैं। एक standard single-key wallet की तुलना में कुछ rough edges की अपेक्षा रखें।
+</div>
 
-### Recovery की जटिलता
-एक shard का खो जाना दुनिया का अंत नहीं है (यही तो threshold का उद्देश्य है), लेकिन recovery plans पहले से दस्तावेजीकृत होने चाहिए। Backups किसके पास होंगे? यदि एक साथ दो shards खो जाएँ तो क्या होगा?
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
----
+**ऑन-चेन दिखाई देने वाले साइन करने वाले**
 
-## Zcash पर FROST के साथ कौन निर्माण कर रहा है?
+ट्रांसपेरेंट मल्टीसिग: हाँ — सभी सार्वजनिक की दिखती हैं
 
-### Zcash Foundation — frost.zfnd.org
-Zcash Foundation ने एक कार्यशील FROST implementation और demo site जारी की है। testing और development के लिए यही reference implementation है।
+FROST थ्रेशोल्ड (शील्डेड): नहीं — किसी एक व्यक्ति द्वारा किए गए खर्च से अलग पहचान में नहीं आता
 
-### Ywallet FROST Demo
-Ywallet में शुरुआती FROST demo integration था, जिसकी जानकारी [Ywallet FROST Demo guide](/guides/Ywallet_FROST_Demo) में दी गई है। Ywallet का रखरखाव अब नहीं किया जाता और इसे Ironwood के लिए अपडेट नहीं किया जाएगा, इसलिए इस गाइड को आज चलाने योग्य चीज़ के बजाय पृष्ठभूमि जानकारी के रूप में पढ़ें। उसी डेवलपर का Zkool इसका रखरखाव किया जाने वाला उत्तराधिकारी है और अपनी विशेषताओं में FROST multisig को सूचीबद्ध करता है।
+</div>
 
-### ZecHub Hackathon 2026 — FROST Track Projects
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-ZecHub Hackathon 2026 में FROST track सबसे अधिक प्रतिस्पर्धी था। उल्लेखनीय projects:
+**दिखाई देने वाली राशियाँ**
 
-- **ZecVault** — mainnet पर settled 2-of-3 shielded escrow (FROST threshold)
-- **Steward** — recovery-focused UX के साथ shielded Zcash के लिए threshold custody
+ट्रांसपेरेंट मल्टीसिग: हाँ
 
-### Coinbase
-Coinbase ने अपनी threshold signing systems (Bitcoin के लिए) हेतु production FROST implementation बनाई, जिसमें preprocessing stage को हटाने और aggregator role को सभी प्रतिभागियों में बाँटने वाले modifications शामिल हैं। उनका अनुभव production scale पर FROST के security model को मान्य करता है।
+FROST थ्रेशोल्ड (शील्डेड): नहीं
 
----
+</div>
 
-## Signing session कैसे काम करती है (सरलीकृत)
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. **Setup (एक बार):** सभी n प्रतिभागी distributed key generation (DKG) ceremony चलाते हैं। हर एक को एक private shard मिलता है; एक shared public key निकाली जाती है। किसी भी पक्ष को पूरी private key ज्ञात नहीं होती।
+**ज़रूरी तालमेल**
 
-2. **Signers का समन्वय:** जब खर्च की आवश्यकता होती है, एक coordinator (जो signers में से एक भी हो सकता है) sign करने को तैयार t प्रतिभागियों से commitments एकत्र करता है।
+ट्रांसपेरेंट मल्टीसिग: ऑन-चेन स्क्रिप्ट
 
-3. **Round 1:** हर भाग लेने वाला signer एक nonce बनाता है और एक commitment broadcast करता है (सार्वजनिक, गैर-संवेदनशील)।
+FROST थ्रेशोल्ड (शील्डेड): ऑफ-चेन बातचीत का एक दौर
 
-4. **Round 2:** हर भाग लेने वाला signer अपने private shard का उपयोग करके अपनी partial signature गणना करता है और उसे broadcast करता है।
+</div>
 
-5. **Aggregation:** coordinator t partial signatures को मिलाकर एक अंतिम Schnorr signature बनाता है — जो on-chain single-party signature से अलग नहीं दिखती।
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. **Broadcast:** transaction को सामान्य तरीके से Zcash network पर broadcast कर दिया जाता है।
+**गोपनीयता**
 
-यदि कोई signer खराब partial signature भेजता है, तो protocol उसे पहचान लेता है और प्रक्रिया रोक देता है (उसे future sessions से बाहर कर दिया जाता है)। Coordination off-chain होती है — blockchain केवल अंतिम transaction देखती है।
+ट्रांसपेरेंट मल्टीसिग: कोई नहीं
 
----
+FROST थ्रेशोल्ड (शील्डेड): पूरी शील्डेड गोपनीयता
 
-## अपने threshold parameters कैसे चुनें
+</div>
 
-| Setup | Resilience | Risk |
+</div>
+
+## साइनिंग सेशन कैसे काम करता है
+
+1. **सेटअप (एक बार):** सभी n प्रतिभागी डिस्ट्रिब्यूटेड की जनरेशन (distributed key generation, DKG) की प्रक्रिया पूरी करते हैं। हर किसी को एक निजी शार्ड मिलता है; एक साझा सार्वजनिक की तैयार होती है। किसी भी पक्ष को पूरी निजी की का पता नहीं होता।
+
+2. **साइन करने वालों के बीच तालमेल:** जब खर्च करना हो, तो एक कोऑर्डिनेटर (जो साइन करने वालों में से एक हो सकता है) साइन करने के इच्छुक t प्रतिभागियों से कमिटमेंट इकट्ठा करता है।
+
+3. **पहला दौर:** हर प्रतिभागी साइन करने वाला एक नॉन्स तैयार करता है और कमिटमेंट (सार्वजनिक, संवेदनशील नहीं) प्रसारित करता है।
+
+4. **दूसरा दौर:** हर प्रतिभागी साइन करने वाला अपनी निजी शार्ड का उपयोग करके आंशिक सिग्नेचर की गणना करता है और उसे प्रसारित करता है।
+
+5. **एकत्रीकरण:** कोऑर्डिनेटर t आंशिक सिग्नेचर को मिलाकर एक अंतिम Schnorr सिग्नेचर बनाता है — जो ऑन-चेन किसी एक पक्ष के सिग्नेचर से अलग पहचान में नहीं आता।
+
+6. **प्रसारण:** लेनदेन को सामान्य तरीके से Zcash नेटवर्क पर प्रसारित किया जाता है।
+
+अगर कोई साइन करने वाला ग़लत आंशिक सिग्नेचर भेजता है, तो प्रोटोकॉल उसकी पहचान करके प्रक्रिया रोक देता है (और उसे भविष्य के सेशन से बाहर कर दिया जाता है)। तालमेल ऑफ-चेन होता है — ब्लॉकचेन पर केवल अंतिम लेनदेन दिखाई देता है।
+
+## अपना थ्रेशोल्ड चुनना
+
+| सेटअप | विफलता-सहनशीलता | जोखिम |
 |-------|-----------|------|
-| 1-of-1 | कोई resilience नहीं — failure का एकल बिंदु | key loss = स्थायी नुकसान |
-| 2-of-2 | दोनों signers का होना अनिवार्य — fault tolerance नहीं | एक अनुपलब्ध = funds freeze |
-| 2-of-3 | एक shard खो सकता है या अनुपलब्ध हो सकता है | 3-of-5 की तुलना में कम security margin |
-| 3-of-5 | दो shards खो सकते हैं; मजबूत सुरक्षा | अधिक coordination overhead |
-| 3-of-7 | institutional-grade; दो failures सहन करता है | उच्च coordination लागत |
+| 1-of-1 | कोई विफलता-सहनशीलता नहीं — विफलता का एक ही बिंदु | की खोना = हमेशा के लिए नुकसान |
+| 2-of-2 | दोनों साइन करने वाले ज़रूरी — कोई गड़बड़ी-सहनशीलता नहीं | एक भी अनुपलब्ध = फ़ंड फ़्रीज़ |
+| 2-of-3 | एक शार्ड खो सकता है या अनुपलब्ध हो सकता है | 3-of-5 की तुलना में कम सुरक्षा |
+| 3-of-5 | दो शार्ड खो सकते हैं; मज़बूत सुरक्षा | तालमेल का ज़्यादा बोझ |
+| 3-of-7 | संस्थागत स्तर; दो विफलताओं को सहन करता है | तालमेल की ज़्यादा लागत |
 
-अधिकांश teams के लिए व्यावहारिक शुरुआती बिंदु: **2-of-3** (resilient, न्यूनतम coordination) या **3-of-5** (institutional, अधिक सुरक्षा)।
+ज़्यादातर टीमों के लिए एक व्यावहारिक शुरुआती विकल्प: **2-of-3** (विफलता-सहनशील, कम से कम तालमेल) या **3-of-5** (संस्थागत स्तर, ज़्यादा सुरक्षा)।
 
----
+## फ़ायदे-नुकसान और सीमाएँ
 
-## संबंधित पृष्ठ
+- **तालमेल का अतिरिक्त बोझ।** साइनिंग का एक दौर पूरा करने के लिए साइन करने वालों को एक ही समय पर (या लगभग एक ही समय पर) ऑनलाइन होना चाहिए। अगर आपके t साइन करने वाले अलग-अलग समय क्षेत्रों में हों या उनका कनेक्शन भरोसेमंद न हो, तो खर्च करने के लिए तालमेल ज़रूरी होगा, जबकि अकेले इस्तेमाल किए जाने वाले वॉलेट में ऐसा नहीं होता।
+- **कोरम उपलब्ध न होने पर साइनिंग नहीं।** अगर पर्याप्त संख्या में की-होल्डर उपलब्ध न हों (बीमार हों, यात्रा कर रहे हों या जवाब न दे रहे हों), तो फ़ंड अस्थायी रूप से खर्च नहीं किए जा सकते। अपना थ्रेशोल्ड और हिस्सों की संख्या सावधानी से चुनें — 2-of-3, 2-of-2 से ज़्यादा विफलता-सहनशील है।
+- **की जनरेशन की प्रक्रिया।** FROST सेटअप करने के लिए डिस्ट्रिब्यूटेड की जनरेशन (DKG) की प्रक्रिया ज़रूरी है, जिसमें सभी n प्रतिभागियों को एक साथ ऑनलाइन होना पड़ता है। यह एक बार की प्रक्रिया है, लेकिन इसे सावधानी से करना ज़रूरी है — अगर DKG के दौरान प्रतिभागियों की सुरक्षा भंग हो जाए, तो सुरक्षा कमज़ोर पड़ती है।
+- **उपकरण अभी विकसित हो रहे हैं।** शील्डेड Zcash के लिए FROST अपेक्षाकृत नया है। FROST प्रकाशित मानक है ([RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), जून 2024), लेकिन वॉलेट में इसका एकीकरण सीमित है। सामान्य सिंगल-की वॉलेट की तुलना में कुछ कमियाँ रहने की उम्मीद रखें।
+- **रिकवरी की जटिलता।** शार्ड खोना दुनिया का अंत नहीं है (थ्रेशोल्ड का मक़सद ही यही है), लेकिन रिकवरी की योजनाएँ पहले से लिखकर रखनी चाहिए। बैकअप किसके पास हैं? अगर एक ही समय पर दो शार्ड खो जाएँ, तो क्या होगा?
 
-- [FROST — तकनीकी गहन विश्लेषण](FROST.md) — protocol के cryptographic विवरण (DKG, signing rounds, security proofs)
-- [Ywallet FROST Demo Guide](/guides/Ywallet_FROST_Demo) — पृष्ठभूमि; Ywallet का अब रखरखाव नहीं किया जाता
-- [Viewing Keys](Viewing_Keys.md) — shielded addresses के लिए read-only access (threshold custody के पूरक)
-- [Zcash Shielded Assets](Zcash_Shielded_Assets.md) — FROST, ZSA issuance के लिए भी प्रमुख infrastructure है
+## FROST का उपयोग कौन कर रहा है
+
+<div className="hidden md:block">
+
+| प्रोजेक्ट | यह क्या है | इसका उपयोग |
+| --- | --- | --- |
+| **[ZF FROST लाइब्रेरी](https://frost.zfnd.org)** | Zcash Foundation द्वारा बनाए रखे गए Rust [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) के कार्यान्वयन, जिनका दस्तावेज़ीकरण ZF FROST Book में है। | बनाने और जाँचने के लिए संदर्भ कार्यान्वयन |
+| **[Zkool](https://hhanh00.github.io/zkool2)** | FROST पर बने मल्टी-सिग्नेचर शील्डेड खाते, जिनमें डिस्ट्रिब्यूटेड की जनरेशन होती है और कोई केंद्रीकृत कोऑर्डिनेटर नहीं होता। यह Ywallet का ऐसा उत्तराधिकारी है जिसका रखरखाव जारी है। [Zkool की मल्टीसिग गाइड](/guides/zkool-multisig) देखें। | वॉलेट के साथ मल्टीसिग का व्यावहारिक उपयोग |
+| **[Ywallet FROST डेमो](/guides/ywallet-frost-demo)** | FROST का शुरुआती एकीकरण। Ywallet का रखरखाव अब नहीं किया जाता और इसे Ironwood के लिए अपडेट नहीं किया जाएगा। | केवल पृष्ठभूमि की जानकारी के लिए |
+| **Coinbase (Zcash के बाहर)** | बिटकॉइन के लिए उनके थ्रेशोल्ड साइनिंग सिस्टम का प्रोडक्शन FROST कार्यान्वयन, जिसमें प्रीप्रोसेसिंग का चरण हटा दिया गया है और एग्रीगेटर की भूमिका सभी प्रतिभागियों के बीच साझा की जाती है। | इस बात का सबूत कि यह मॉडल प्रोडक्शन स्तर पर काम करता है |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[ZF FROST लाइब्रेरी](https://frost.zfnd.org)**
+
+Zcash Foundation द्वारा बनाए रखे गए Rust [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) के कार्यान्वयन, जिनका दस्तावेज़ीकरण ZF FROST Book में है।
+
+*बनाने और जाँचने के लिए संदर्भ कार्यान्वयन।*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Zkool](https://hhanh00.github.io/zkool2)**
+
+FROST पर बने मल्टी-सिग्नेचर शील्डेड खाते, जिनमें डिस्ट्रिब्यूटेड की जनरेशन होती है और कोई केंद्रीकृत कोऑर्डिनेटर नहीं होता। यह Ywallet का ऐसा उत्तराधिकारी है जिसका रखरखाव जारी है। [Zkool की मल्टीसिग गाइड](/guides/zkool-multisig) देखें।
+
+*वॉलेट के साथ मल्टीसिग का व्यावहारिक उपयोग।*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**[Ywallet FROST डेमो](/guides/ywallet-frost-demo)**
+
+FROST का शुरुआती एकीकरण। Ywallet का रखरखाव अब नहीं किया जाता और इसे Ironwood के लिए अपडेट नहीं किया जाएगा।
+
+*केवल पृष्ठभूमि की जानकारी के लिए।*
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Coinbase (Zcash के बाहर)**
+
+बिटकॉइन के लिए उनके थ्रेशोल्ड साइनिंग सिस्टम का प्रोडक्शन FROST कार्यान्वयन, जिसमें प्रीप्रोसेसिंग का चरण हटा दिया गया है और एग्रीगेटर की भूमिका सभी प्रतिभागियों के बीच साझा की जाती है।
+
+*इस बात का सबूत कि यह मॉडल प्रोडक्शन स्तर पर काम करता है।*
+
+</div>
+
+</div>
+
+## संबंधित पेज
+
+- [FROST, तकनीकी गहराई से जानकारी](/zcash-tech/frost): प्रोटोकॉल स्वयं (DKG, साइनिंग के दौर, सुरक्षा प्रूफ)।
+- [Ywallet FROST डेमो गाइड](/guides/ywallet-frost-demo): केवल पृष्ठभूमि की जानकारी; Ywallet का रखरखाव अब नहीं किया जाता।
+- [व्यूइंग की](/zcash-tech/viewing-keys): शील्डेड एड्रेस तक केवल पढ़ने की पहुँच, जो थ्रेशोल्ड कस्टडी का पूरक है।
+- [Zcash शील्डेड एसेट](/zcash-tech/zcash-shielded-assets): ZSA जारी करने के लिए FROST भी प्रमुख की इन्फ्रास्ट्रक्चर है।
 
 ## संसाधन
 
-- [FROST शोध-पत्र (Komlo & Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
-- [IETF FROST draft standard (draft-irtf-cfrg-frost)](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/)
-- [Zcash Foundation FROST implementation](https://frost.zfnd.org)
-- [Chelsea Komlo — Threshold Signatures क्या हैं? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
-- [Coinbase — Threshold Digital Signatures](https://www.coinbase.com/blog/threshold-digital-signatures)
-- [ROAST — Robust Async Schnorr Threshold Signatures (Blockstream)](https://eprint.iacr.org/2022/550.pdf)
+- [FROST शोध पत्र (Komlo और Goldberg, 2020)](https://eprint.iacr.org/2020/852.pdf)
+- [RFC 9591: FROST प्रोटोकॉल (IETF, जून 2024)](https://www.rfc-editor.org/rfc/rfc9591.html)
+- [Zcash Foundation FROST कार्यान्वयन](https://frost.zfnd.org)
+- [Chelsea Komlo — थ्रेशोल्ड सिग्नेचर क्या हैं? (Zcon3)](https://youtu.be/cAfTTfblzoU?t=110)
+- [Coinbase — थ्रेशोल्ड डिजिटल सिग्नेचर](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [ROAST — मज़बूत एसिंक्रोनस Schnorr थ्रेशोल्ड सिग्नेचर (Blockstream)](https://eprint.iacr.org/2022/550.pdf)

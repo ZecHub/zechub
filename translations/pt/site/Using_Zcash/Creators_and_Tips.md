@@ -1,142 +1,66 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Creators_and_Tips.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar Página"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Ferramentas do Zcash para criadores: gorjetas e plataformas de perfil
+# Zcash Ferramentas para criadores
 
-> **Um guia abrangente sobre ferramentas de gorjetas e perfis que preservam a privacidade, desenvolvidas no Zcash para criadores de conteúdo, cypherpunks e a comunidade consciente da privacidade.**
+Duas ferramentas da comunidade permitem que criadores recebam pagamentos em ZEC sem expor sua renda. Zcash.me publica um perfil com seu endereço, e TIPZ permite que fãs deem gorjetas em outras criptomoedas enquanto você recebe ZEC protegido. Ambos são projetos de terceiros, então confira os próprios sites antes de enviar fundos.
 
----
+## Visão geral
 
-## Índice
+| | Zcash.me | TIPZ |
+|---|---|---|
+| **O que é** | Diretório de perfis verificados de Zcash | Link privado para gorjetas |
+| **Site** | [zcash.me](https://zcash.me/) | [tipz.cash](https://tipz.cash/) |
+| **Conta no X** | [@zcashme](https://x.com/zcashme) | [@tipz_cash](https://x.com/tipz_cash) |
+| **Seu link** | `zcash.me/[username]` | `tipz.cash/@[username]` |
+| **Quem paga** | O remetente usa sua própria carteira e envia ZEC | O fã paga em ETH, USDC, USDT ou SOL, convertidos em ZEC |
+| **Taxa da plataforma** | Nenhuma informada | Taxa da plataforma de 0% |
 
-1. [Zcash.me](#zcashme)
-2. [TIPZ](#tipz)
-   - [Por que a privacidade é importante para os criadores](#why-privacy-matters-for-creators)
-3. [Visual / Analogia](#visual--analogy)
-4. [Páginas relacionadas](#related-pages)
+## Zcash.me
 
----
+Zcash.me é um diretório de perfis, um “Linktree para Zcash”. Cada perfil exibe um nome, uma breve biografia, links para redes sociais e um endereço unificado que pode ser copiado, além de um selo de verificação para contas confirmadas.
 
-## Em resumo
+### Configure um perfil
 
-* Duas ferramentas do Zcash ajudam os criadores a receber pagamentos de forma privada. O Zcash.me oferece uma página de perfil com seu endereço blindado, e o TIPZ permite que os fãs enviem gorjetas para você.
-* Com o Zcash.me, você compartilha um link, `zcash.me/[username]`, que mostra seu endereço unificado e suas contas de redes sociais.
-* Com o TIPZ, os fãs podem dar gorjetas em outras criptomoedas, e cada gorjeta chega até você como ZEC blindado.
-* Ambas as ferramentas pedem seu endereço unificado (`u1...`).
-* As gorjetas para um endereço blindado mantêm seus rendimentos e saldo fora da vista do público.
+1. Acesse [zcash.me](https://zcash.me/) e selecione **Join**.
+2. Escolha um nome de usuário e adicione uma biografia e uma foto de perfil.
+3. Cole seu endereço unificado (`u1...`). Use um receptor protegido para manter os pagamentos privados.
+4. Vincule sua conta do X e outros perfis para obter o selo de verificação.
+5. Compartilhe seu link, `zcash.me/[yourusername]`.
 
-## Explicação principal
+## TIPZ
 
-### Zcash.me
+TIPZ é um protocolo privado de gorjetas para criadores. Os fãs abrem seu link, escolhem um valor e podem adicionar uma nota criptografada. Eles podem pagar em ETH, USDC, USDT ou SOL, e o pagamento é encaminhado e convertido para que você receba ZEC protegido.
 
-![Logotipo do Zcash.me](/content-images/_unavailable.svg)
+| O fã paga com | Rede |
+|---|---|
+| ETH | Ethereum |
+| USDC, USDT | Várias redes |
+| SOL | Solana |
+| ZEC | Zcash diretamente |
 
-#### Visão geral
+O que o projeto anuncia:
 
-**Zcash.me** é um diretório de perfis e plataforma de descoberta que facilita que qualquer pessoa encontre e envie ZEC para usuários do Zcash. Funciona como o "Linktree para o Zcash" — uma forma simples de compartilhar seu endereço blindado e sua presença nas redes sociais por meio de um único link.
+- **Sem taxa da plataforma**, e as gorjetas não têm custódia, então os fundos vão para sua própria carteira.
+- **Envio protegido**, para que seu saldo e sua renda não fiquem visíveis na blockchain.
+- **Notas privadas** que acompanham a gorjeta.
+- **Sem KYC** e sem uma conta que possa ser suspensa.
 
-| Item              | Detalhes |
-|-------------------|---------|
-| **Site**          | [https://zcash.me/](https://zcash.me/) |
-| **Twitter**       | [@zcashme](https://x.com/zcashme) |
-| **Formato do perfil**| `zcash.me/[username]` |
-| **Estado**        | Ativo (com funcionalidades em desenvolvimento) |
+Segundo o site, a conversão ocorre pelas taxas de mercado e a liquidação leva alguns minutos. Ainda podem ser aplicados custos de rede e de ponte para o fã.
 
-#### Funcionalidades principais
+## Como as gorjetas funcionam
 
-##### Atualmente disponíveis
-- **Páginas de perfil personalizadas** - Página personalizada com nome de usuário, biografia, avatar e localização
-- **Exibição de endereço blindado** - Botão para copiar seu endereço unificado com um clique
-- **Integração de links sociais** - X, LinkedIn, Telegram e sites personalizados
-- **Sistema de verificação** - Selo verificado para gerar confiança na comunidade
-- **Ranking de referências** - Acompanhe os principais indicantes e líderes da comunidade
-- **Status de atividade** - Mostra a última vez que esteve ativo.
-
-##### Em breve
-| Funcionalidade            | Descrição |
-|--------------------|-------------|
-| Mapa de localização       | Encontre usuários do Zcash nas proximidades |
-| Estatísticas da plataforma| Veja métricas de crescimento |
-| Enquetes da comunidade    | Vote em temas do ecossistema |
-| Notícias e anúncios | Atualizações oficiais |
-| Fórum              | Discussão da comunidade |
-| Aplicativo móvel         | Experiência móvel completa |
-
-#### Como começar
-1. Visite [https://zcash.me/](https://zcash.me/) e clique em **Join**.
-2. Escolha um nome de usuário único e adicione uma biografia e uma foto de perfil.
-3. Cole seu endereço unificado do Zcash (`u1...`)
-4. Conecte suas contas de redes sociais.
-5. Compartilhe seu link: `zcash.me/[yourusername]`
-
----
-
-### TIPZ
-
-![Logotipo da TIPZ](/content-images/BbXM8cDV_400x400-e6071ba983.webp)
-
-#### Visão geral
-
-**TIPZ** é um **protocolo privado de gorjetas** criado especificamente para criadores e cypherpunks. Os fãs dão gorjetas em qualquer criptomoeda importante; ela é automaticamente convertida e entregue como **ZEC blindado**.
-
-| Item              | Detalhes |
-|-------------------|---------|
-| **Site**          | [https://tipz.cash/](https://tipz.cash/) |
-| **Twitter**       | [@tipz_cash](https://x.com/tipz_cash) |
-| **Formato do perfil**| `tipz.cash/@[username]` |
-| **Estado**        | Ativo |
-
-> *"tipz.cash é um protocolo privado de gorjetas para criadores e cypherpunks."*
-
-#### Por que a privacidade é importante para os criadores
-
-##### Liberdade financeira
-- 0% de taxas da plataforma
-- Não custodial e autocustódia
-- Sem intermediários
-
-##### Design centrado na privacidade
-- Cada gorjeta chega como ZEC blindado.
-- Saldo da carteira privado
-- Mensagens criptografadas com gorjetas
-- Opção de anonimato completo para o criador
-
-##### Pagamentos cross-chain
-| Moeda | Rede |
-|----------|---------|
-| ETH      | Ethereum |
-| USDC     | Múltiplas chains |
-| SOL      | Solana |
-| ZEC      | Zcash direto |
-
-##### Proteção do criador
-- Sem risco de desmonetização pela plataforma
-- Resistente à censura
-- Não requer KYC
-
----
-
-## Visual / Analogia
-
-Um pote de gorjetas em um balcão de café é de vidro. Todas as pessoas na sala veem quem colocou uma moeda e quão cheio está o pote.
-
-Um endereço blindado funciona como uma caixa de correio trancada com uma abertura. Os fãs colocam um envelope com uma moeda e uma note, e apenas o criador abre a caixa. O TIPZ acrescenta uma corretora na porta: um fã pode chegar com ETH ou SOL, e o que cai na caixa de correio é ZEC.
+Um pote para gorjetas no balcão de um café é de vidro: todos veem quem deixou uma moeda e o quanto ele está cheio. Um endereço protegido é como uma caixa de correio trancada com uma abertura. Os fãs depositam uma moeda e uma nota, e só o proprietário abre a caixa. TIPZ acrescenta uma casa de câmbio na entrada, para que um fã possa chegar com ETH ou SOL e o que chega à caixa de correio seja ZEC.
 
 ```
-TIPZ Payment Flow
-
-Fan -> tipz.cash Protocol -> Creator's Wallet (Shielded ZEC)
-
-Fan selects amount + message -> Protocol auto-converts -> Creator receives private shielded ZEC.
+Fan (ETH / USDC / USDT / SOL)  ->  TIPZ routing and conversion  ->  Your shielded ZEC address
 ```
 
 ## Páginas relacionadas
 
-- [Endereços unificados](/using-zcash/unified-addresses): o endereço `u1...` que ambas as ferramentas pedem.
-- [Carteiras](/using-zcash/wallets): escolha uma carteira para receber gorjetas blindadas.
-- [Memorandos](/using-zcash/memos): como uma note privada acompanha um pagamento blindado.
+- [Endereços Unificados](/using-zcash/unified-addresses): o endereço de `u1...` que ambas as ferramentas pedem.
+- [Carteiras](/using-zcash/wallets): escolha uma carteira para receber gorjetas protegidas.
+- [Notas](/using-zcash/memos): como uma nota privada acompanha um pagamento protegido.
 - [URIs de solicitação de pagamento](/using-zcash/payment-request-uris): um link ou código QR de `zcash:` que solicita um valor definido.
 - [Processadores de pagamento](/using-zcash/payment-processors): ferramentas para vender bens e serviços por ZEC.
-
-**Última atualização:** outubro de 2026

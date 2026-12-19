@@ -1,4 +1,4 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> Shielded ZEC के साथ निजी तौर पर AI सेवाओं के लिए भुगतान करें
+# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> शील्डेड ZEC से AI सेवाओं का निजी तौर पर भुगतान
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
@@ -6,180 +6,139 @@
 </span>
 
 
-## संक्षेप में
+NanoGPT सीधे शील्डेड ZEC स्वीकार करता है, बिना किसी अकाउंट और ईमेल के, और CrossPay आपको उन सेवाओं का भुगतान करने देता है जो ZEC बिल्कुल स्वीकार नहीं करतीं। यह गाइड दोनों तरीकों और हर तरीके से ऑन-चेन क्या दिखाई देता है, इसकी जानकारी देती है।
 
-- **NanoGPT** सीधे shielded ZEC स्वीकार करता है, बिना किसी account और बिना email के
-- न्यूनतम top-up **$0.10** है, इसलिए आप बहुत कम रकम से इसे आजमा सकते हैं
-- क्रेडिट लगभग **30 सेकंड** में, पहली confirmation पर पहुंच जाता है
-- जो सेवाएं ZEC स्वीकार नहीं करतीं, उनके लिए **CrossPay** का उपयोग करें ताकि आप shielded ZEC खर्च कर सकें और उन्हें USDC में भुगतान हो जाए
-- chain पर अंततः क्या दिखाई देगा, यह इस पर निर्भर करता है कि आपका ZEC **किस pool में है**, और स्क्रीन यह कभी नहीं बताती
-
-<br/>
-
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> यह किसके लिए है?
-
-- कोई भी जो नहीं चाहता कि उसकी AI subscription उसके नाम से जुड़ी हो
-- Developers जो corporate card के बिना inference के लिए भुगतान कर रहे हैं
-- वे लोग जिनके देशों में AI सेवाओं के लिए card payment विफल हो जाती है
-- कोई भी जो किसी model को आजमाने के लिए अपना email नहीं देना चाहता
-
-<br/>
-
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> समस्या
-
-सामान्य तौर पर AI के लिए भुगतान करने का मतलब है एक card, एक email, और एक account। इससे आपका हर prompt आपकी कानूनी पहचान से जुड़ जाता है, और payment processor भी यह सब देखता है।
-
-Crypto को यह समस्या हल करनी चाहिए, लेकिन अधिकतर guides पुराने हो चुके हैं। सेवाएं क्या स्वीकार करती हैं, यह बदलता रहता है, और एक साल पहले लिखा गया walkthrough आपको ऐसे रास्ते पर भेज देगा जो अब काम नहीं करता।
-
-<br/>
+AI के लिए कार्ड से भुगतान करने पर आपके लिखे हर प्रॉम्प्ट का संबंध आपकी कानूनी पहचान से जुड़ जाता है, और भुगतान प्रोसेसर भी इसे देखता है। शील्डेड ZEC से भुगतान करने पर यह नहीं होता। यह उन सभी के लिए है जो नहीं चाहते कि AI सब्सक्रिप्शन उनके नाम से जुड़ा हो, उन डेवलपर के लिए जो कॉर्पोरेट कार्ड के बिना इन्फ़रेंस का भुगतान करते हैं, और उन देशों के लोगों के लिए जहाँ AI सेवाओं के कार्ड भुगतान विफल हो जाते हैं।
 
 ## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Zcash क्यों?
 
-एक shielded payment भेजने वाले, पाने वाले और राशि, तीनों को छिपा देती है। सेवा को भुगतान मिल जाता है, और chain को देखने वाला कोई भी व्यक्ति यह नहीं जान पाता कि किसने कितना भुगतान किया।
+शील्डेड भुगतान भेजने वाले, पाने वाले और राशि को छिपाता है। सेवा को भुगतान मिल जाता है, और चेन पर नज़र रखने वाला कोई भी व्यक्ति यह नहीं जान पाता कि भुगतान किसने किया या कितनी राशि का था।
 
-लेकिन यह तभी सही है जब आप **shielded funds से** भुगतान करें। यह पेज साफ तौर पर बताता है कि यह कब सही है और कब नहीं।
+यह तभी लागू होता है जब आप शील्डेड फ़ंड **से** भुगतान करते हैं। यह पेज स्पष्ट करता है कि यह कब लागू होता है और कब नहीं।
 
 <br/>
 
 ## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> आपको क्या चाहिए
 
-- **shielded** balance में ZEC
-- ऐसा wallet जो unified address पर भेज सके। यह walkthrough **Noir Wallet** का उपयोग करता है, जो एक browser extension है, ताकि पूरा flow एक ही window में रहे। Zkool और Zodl भी इसी तरह काम करते हैं
+- शील्डेड बैलेंस में ZEC
+- ऐसा वॉलेट जो यूनिफ़ाइड एड्रेस पर भेज सके। इस वॉकथ्रू में ब्राउज़र एक्सटेंशन **Noir Wallet** का इस्तेमाल किया गया है, ताकि पूरी प्रक्रिया एक ही विंडो में पूरी हो। Zkool और Zodl भी इसी तरह काम करते हैं
 - साथ-साथ करने के लिए लगभग $1
 
-> **क्या आप किसी exchange से आ रहे हैं?** Binance सहित अधिकांश exchanges, ZEC को केवल **transparent** addresses पर withdraw करते हैं, और वे destination के रूप में `u1...` address स्वीकार नहीं करेंगे। पहले अपने खुद के transparent address पर withdraw करें, फिर अपने wallet में उसे shield करें, और उसके बाद shielded balance से भुगतान करें।
+> **एक्सचेंज से आ रहे हैं?** Binance समेत ज़्यादातर एक्सचेंज, ZEC को केवल **ट्रांसपेरेंट** एड्रेस पर ही निकालते हैं, और गंतव्य के रूप में `u1...` एड्रेस स्वीकार नहीं करेंगे। पहले अपने ट्रांसपेरेंट एड्रेस पर निकालें, उसे अपने वॉलेट में शील्ड करें, फिर शील्डेड बैलेंस से भुगतान करें।
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> मार्ग 1: NanoGPT को सीधे भुगतान करें
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> तरीका 1: सीधे NanoGPT को भुगतान करें
 
-[NanoGPT](https://nano-gpt.com/) आपको 200+ models देता है, जिनमें GPT, Claude, Gemini और image models शामिल हैं, और यह मूल रूप से ZEC स्वीकार करता है।
+[NanoGPT](https://nano-gpt.com/) आपको GPT, Claude, Gemini और इमेज मॉडल समेत 200 से अधिक मॉडल देता है, और यह ZEC को सीधे स्वीकार करता है।
 
-### चरण 1: इसे खोलें। Signup की जरूरत नहीं है
+### चरण 1: इसे खोलें। साइन अप करने की ज़रूरत नहीं
 
-nano-gpt.com पर जाएं और इसका उपयोग शुरू करें। हर session default रूप से anonymous होता है और app खुद यही कहता है: *"You are already using NanoGPT privately."* बनाने के लिए कोई account नहीं है और देने के लिए कोई email नहीं है।
+nano-gpt.com पर जाएँ और इसका इस्तेमाल शुरू करें। हर सेशन डिफ़ॉल्ट रूप से गुमनाम होता है और ऐप खुद भी यही कहता है: *“आप पहले से ही NanoGPT का निजी तौर पर इस्तेमाल कर रहे हैं।”* बनाने के लिए कोई अकाउंट नहीं है और देने के लिए कोई ईमेल नहीं।
 
-### चरण 2: पहले एक sign-in token सुरक्षित कर लें
+### चरण 2: पहले साइन-इन टोकन सेव करें
 
-पैसे डालने से पहले **Settings** खोलें और एक sign-in token बनाएं, फिर उसे कहीं सुरक्षित रख लें।
+पैसे डालने से पहले **Settings** खोलें और साइन-इन टोकन बनाएँ, फिर उसे किसी सुरक्षित जगह पर रखें।
 
-> **यह कदम आपके पैसे की सुरक्षा करता है।** एक anonymous balance आपके browser के local data में रहती है। यदि आपने token सुरक्षित नहीं किया और cookies साफ कर दीं, तो balance चली जाएगी, और उसे वापस पाने के लिए कोई account भी नहीं होगा। यह काम deposit करने से पहले करें, बाद में नहीं।
+> **यह चरण आपके पैसे की सुरक्षा करता है।** गुमनाम बैलेंस आपके ब्राउज़र के लोकल डेटा में रहता है। सेव किया हुआ टोकन रखे बिना कुकीज़ साफ़ करने पर बैलेंस खो जाएगा और उसे वापस पाने के लिए कोई अकाउंट नहीं होगा। जमा करने के बाद नहीं, उससे पहले यह करें।
 
-### चरण 3: balance जोड़ें
+### चरण 3: बैलेंस जोड़ें
 
-**Balance** खोलें, **Custom** चुनें, और राशि दर्ज करें। न्यूनतम **$0.10** है और अधिकतम $5,000। NanoGPT आपको बताता है कि इससे क्या खरीदा जा सकता है, लगभग 12 GPT 5.5 prompts या $1 में 18 images।
+**Balance** खोलें, **Custom** चुनें और राशि दर्ज करें। न्यूनतम राशि **$0.10** और अधिकतम राशि $5,000 है। NanoGPT बताता है कि इससे क्या खरीदा जा सकता है: $1 में लगभग 12 GPT 5.5 प्रॉम्प्ट या 18 इमेज।
 
 ![NanoGPT add balance screen showing the custom amount and the ten cent minimum](/content-images/nanogpt-add-balance-acc74a4e6d.webp)
 
 ### चरण 4: Zcash चुनें
 
-**Digital currencies** चुनें, फिर grid से **Zcash** चुनें।
+**Digital currencies** चुनें, फिर ग्रिड से **Zcash** चुनें।
 
-आपको एक QR code, एक payment address, और चुनी गई राशि के लिए ZEC में एक **transfer minimum** मिलेगा। यह संख्या पेज लोड होने के समय की कीमत पर आधारित होती है।
+आपको चुनी हुई राशि के लिए ZEC में QR कोड, भुगतान एड्रेस और **ट्रांसफ़र की न्यूनतम राशि** मिलेगी। यह आँकड़ा पेज लोड होने के समय की कीमत पर आधारित है।
 
 ![NanoGPT Zcash deposit screen with the QR code, unified address and transfer minimum](/content-images/nanogpt-zec-deposit-bd1980d2f7.webp)
 
-### चरण 5: अपने wallet से भेजें
+### चरण 5: अपने वॉलेट से भेजें
 
-address को अपने wallet में copy करें, राशि दर्ज करें, और भेजें। network fee लगभग **0.00015 ZEC** है।
+एड्रेस को अपने वॉलेट में कॉपी करें, राशि दर्ज करें और भेजें। परीक्षण में नेटवर्क शुल्क **0.00015 ZEC** था (पुराने 5,000 ज़ैटॉशी प्रति शुल्क के हिसाब से 3 लॉजिकल क्रियाएँ)। [ZIP 2009](https://zips.z.cash/zip-2009) का पालन करने वाला वॉलेट, जो ब्लॉक 3,590,000 से लागू है, उसी भुगतान के लिए 0.00003 ZEC शुल्क लेता है।
 
-> **न्यूनतम से थोड़ा अधिक भेजें।** quote की कीमत पेज लोड होने के समय तय होती है और आपकी transaction confirm होने से पहले ZEC की कीमत बदल सकती है। testing में ठीक न्यूनतम भेजने पर **$1.00** की बजाय **$0.99** पहुंचे। थोड़ा अधिक भेजने पर उसी nominal $1 के लिए $1.17 पहुंचे, क्योंकि NanoGPT उतना credit देता है जितना आप वास्तव में भेजते हैं।
+> **न्यूनतम राशि से थोड़ा अधिक भेजें।** कीमत पेज लोड होने के समय तय होती है और आपके लेनदेन की पुष्टि होने से पहले ZEC बदल जाता है। परीक्षण में ठीक न्यूनतम राशि भेजने पर $1.00 के बजाय **$0.99** जमा हुए। उतने ही नाममात्र के $1 के लिए थोड़ा अधिक भेजने पर $1.17 जमा हुए, क्योंकि NanoGPT वास्तव में भेजी गई राशि का क्रेडिट देता है।
 
 ![Noir Wallet send screen with the NanoGPT address pasted in and the network fee shown](/content-images/noir-send-6380a5f4ef.webp)
 
 ### चरण 6: लगभग 30 सेकंड प्रतीक्षा करें
 
-आपका wallet transaction को pending, फिर confirming दिखाएगा। NanoGPT balance को **पहली confirmation** पर credit कर देता है, इसलिए आपको तीनों confirmations का इंतजार नहीं करना पड़ता।
+आपका वॉलेट पहले लेनदेन को लंबित, फिर पुष्टि होते हुए दिखाएगा। NanoGPT पहले **कन्फ़र्मेशन** पर ही बैलेंस जमा कर देता है, इसलिए आपको तीनों के लिए इंतज़ार नहीं करना पड़ता।
 
 ![Wallet confirmation showing the amount sent and the transaction hash](/content-images/noir-sent-2d476e94b9.webp)
 
-balance दिखाई दे जाएगी और आप उसे तुरंत खर्च कर सकते हैं।
+बैलेंस दिखने लगेगा और आप उसे तुरंत खर्च कर सकते हैं।
 
 ![NanoGPT balance page showing the credited amount and deposit history](/content-images/nanogpt-balance-0b0c0c86ba.webp)
 
 <br/>
 
-## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> मार्ग 2: वे सेवाएं जो ZEC स्वीकार नहीं करतीं
+## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> तरीका 2: ऐसी सेवाएँ जो ZEC स्वीकार नहीं करतीं
 
-अधिकांश AI सेवाएं ZEC स्वीकार नहीं करतीं। **Venice.ai** और **OpenRouter** दोनों USDC स्वीकार करते हैं, और OpenRouter आपको चुनने देता है कि checkout किस chain पर settle होगा।
+ज़्यादातर AI सेवाएँ ZEC स्वीकार नहीं करतीं। **Venice.ai** और **OpenRouter** दोनों इसके बजाय USDC स्वीकार करती हैं, और OpenRouter आपको चुनने देता है कि चेकआउट किस चेन पर पूरा हो।
 
-ऐसे मामलों में [Zodl](/zcash-organizations/zodl) में **CrossPay** का उपयोग करें। आप shielded ZEC खर्च करते हैं और प्राप्तकर्ता को उसी asset में भुगतान मिलता है जो उसने मांगा है, NEAR Intents के माध्यम से route होकर, बिना किसी centralised exchange और बिना KYC के।
+इनके लिए [Zodl](/zcash-organizations/zodl) में **CrossPay** का इस्तेमाल करें। आप शील्डेड ZEC खर्च करते हैं और भुगतान पाने वाले को उसके माँगे गए एसेट में भुगतान मिलता है। यह NEAR Intents के ज़रिए जाता है, बिना किसी केंद्रीकृत एक्सचेंज और KYC के।
 
-1. सेवा का payment address, और वह asset तथा chain पता करें जिसकी वह अपेक्षा करती है, उदाहरण के लिए Base पर USDC
+1. सेवा का भुगतान एड्रेस, और उससे अपेक्षित एसेट तथा चेन लें, उदाहरण के लिए Base पर USDC
 2. Zodl खोलें और **CrossPay** चुनें
-3. वह address दर्ज करें, सेवा द्वारा मांगा गया asset चुनें, और राशि दर्ज करें
-4. अपने shielded balance से भेजें
+3. वह एड्रेस दर्ज करें, सेवा का माँगा हुआ एसेट चुनें और राशि दर्ज करें
+4. अपने शील्डेड बैलेंस से भेजें
 
-आपका ZEC shielded अवस्था से बाहर निकलता है। सेवा को एक सामान्य USDC payment आती हुई दिखती है और उसे कभी पता नहीं चलता कि इसकी शुरुआत ZEC के रूप में हुई थी।
+आपका ZEC शील्डेड पूल से बाहर जाता है। सेवा को एक सामान्य USDC भुगतान मिलता दिखता है और उसे कभी पता नहीं चलता कि इसकी शुरुआत ZEC से हुई थी।
 
-> swap वाला भाग destination chain पर दिखाई देता है, इसलिए USDC payment खुद उतनी ही सार्वजनिक होती है जितनी कोई भी दूसरी USDC payment। जो चीज निजी रहती है, वह Zcash वाला हिस्सा और दोनों के बीच का संबंध है।
+> स्वैप का हिस्सा गंतव्य चेन पर दिखाई देता है, इसलिए USDC भुगतान उतना ही सार्वजनिक होता है जितना कोई और USDC भुगतान। Zcash वाला हिस्सा और दोनों के बीच का संबंध निजी रहता है।
 
 <br/>
 
-## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> हर चरण पर क्या उजागर होता है
+## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> हर चरण में क्या दिखाई देता है
 
-यही वह हिस्सा है जिसे अधिकांश guides छोड़ देती हैं।
+इस हिस्से को ज़्यादातर गाइड छोड़ देते हैं।
 
-| क्या होता है | सेवा क्या सीखती है | chain पर क्या जाता है |
+| क्या होता है | सेवा को क्या पता चलता है | चेन पर क्या जाता है |
 |---|---|---|
-| Browse करना और prompts भेजना | कुछ नहीं। कोई account नहीं, कोई email नहीं | कुछ नहीं |
-| एक deposit address जारी होता है | कुछ नहीं | कुछ नहीं |
-| आप **Sapling से** भुगतान करते हैं | वह deposit address जिसे आपने उपयोग किया | कुछ नहीं। Shielded से shielded |
-| आप **Ironwood से** भुगतान करते हैं | वही | **राशि और block height** |
-| आप **transparent address से** भुगतान करते हैं | वही | राशि और आपका t-address |
-| ऊपर दिए गए किसी भी मामले में | आपका IP, जब तक आप Tor या VPN का उपयोग न करें | लागू नहीं |
+| ब्राउज़ करना और प्रॉम्प्ट देना | कुछ नहीं। कोई अकाउंट नहीं, कोई ईमेल नहीं | कुछ नहीं |
+| जमा करने का एड्रेस जारी होता है | कुछ नहीं | कुछ नहीं |
+| आप **Sapling से** भुगतान करते हैं | वह जमा एड्रेस जिसका आपने इस्तेमाल किया | कुछ नहीं। शील्डेड से शील्डेड |
+| आप **Ironwood से** भुगतान करते हैं | वही | **राशि और ब्लॉक की ऊँचाई** |
+| आप **ट्रांसपेरेंट एड्रेस से** भुगतान करते हैं | वही | राशि और आपका टी-एड्रेस |
+| ऊपर दिए गए किसी भी तरीके से | आपका IP, जब तक आप Tor या VPN का इस्तेमाल न करें | लागू नहीं |
 
-### pool का महत्व क्यों है
+### पूल क्यों मायने रखता है
 
-NanoGPT का deposit address एक unified address है। August 2026 में जारी किए गए एक address को decode करने पर ठीक दो receivers दिखते हैं: **Sapling** और **Orchard**।
+NanoGPT का जमा एड्रेस एक यूनिफ़ाइड एड्रेस है। अगस्त 2026 में जारी किए गए एक एड्रेस को डिकोड करने पर ठीक दो रिसीवर दिखते हैं: **Sapling** और **Orchard**।
 
-चूंकि [Ironwood](/zcash-tech/ironwood) upgrade 28 July 2026 को सक्रिय हुआ था, Orchard अब केवल spend-only है और उसमें कोई नई value नहीं डाली जा सकती। इसका मतलब है कि **Sapling ही एकमात्र receiver बचता है जहां payment वास्तव में पहुंच सकती है**।
+28 जुलाई 2026 को [Ironwood](/zcash-tech/ironwood) अपग्रेड सक्रिय होने के बाद से, Orchard केवल खर्च करने के लिए है और इसमें अब कोई नया मूल्य नहीं आ सकता। इसका मतलब है कि **Sapling ही एकमात्र रिसीवर है जिसमें भुगतान वास्तव में पहुँच सकता है**।
 
-इसलिए यदि आपका ZEC पहले से Sapling में है, तो payment Sapling से Sapling होगी और उसके बारे में कुछ भी सार्वजनिक नहीं होगा। लेकिन यदि आप Ironwood पर migrate कर चुके हैं, तो भुगतान value को एक pool boundary के पार ले जाता है, और [the turnstile](/zcash-tech/the-turnstile) राशि और height प्रकाशित करता है, भले ही sender और receiver छिपे रहें।
+इसलिए, अगर आपका ZEC पहले से Sapling में है, तो भुगतान Sapling को Sapling होता है और इसके बारे में कुछ भी सार्वजनिक नहीं होता। लेकिन अगर आपने Ironwood में माइग्रेट कर लिया है, तो भुगतान पूल की सीमा पार करके मूल्य भेजता है, और [टर्नस्टाइल](/zcash-tech/the-turnstile) राशि और ब्लॉक की ऊँचाई प्रकाशित करता है, हालाँकि भेजने वाला और पाने वाला छिपे रहते हैं।
 
-दोनों ही स्थितियों में स्क्रीन बिल्कुल एक जैसी दिखती हैं। भुगतान के लिए थोड़ा सा Sapling balance बनाए रखना सबसे सरल समाधान है।
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> बचने योग्य सामान्य गलतियां
-
-- sign-in token सुरक्षित करने से पहले deposit कर देना, और फिर cookies साफ कर देना
-- ठीक transfer minimum भेजना और एक cent कम पहुंचना
-- किसी exchange से सीधे `u1...` address पर withdraw करने की कोशिश करना
-- यह मान लेना कि payment निजी है, बिना यह जांचे कि आपने किस pool से खर्च किया
-- सामान्य connection पर भुगतान करना जबकि पूरा उद्देश्य पहचान छिपाना था
+दोनों स्थितियों में स्क्रीन एक जैसी दिखती हैं। भुगतान के लिए थोड़ा Sapling बैलेंस रखना सबसे आसान समाधान है।
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> परिणाम
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> आम गलतियाँ जिनसे बचें
 
-आप यह कर सकते हैं:
-
-- बिना account, email या card के frontier AI models का उपयोग
-- shielded ZEC में भुगतान और यह ठीक-ठीक समझना कि इससे क्या छिपता है और क्या नहीं
-- CrossPay के माध्यम से उन सेवाओं तक पहुंचना जिन्होंने Zcash का नाम भी नहीं सुना
+- साइन-इन टोकन सेव करने से पहले जमा करना, फिर कुकीज़ साफ़ कर देना
+- ट्रांसफ़र की ठीक न्यूनतम राशि भेजना और एक सेंट कम जमा होना
+- एक्सचेंज से सीधे `u1...` एड्रेस पर निकालने की कोशिश करना
+- यह जाँचे बिना मान लेना कि भुगतान निजी है कि आपने किस पूल से खर्च किया
+- सामान्य कनेक्शन से भुगतान करना, जबकि मकसद अपनी पहचान उजागर होने से बचना था
 
 <br/>
 
 ## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> संबंधित
 
-- [Ironwood](/zcash-tech/ironwood) - आपके funds जिस pool में हैं, उसमें क्या बदलाव हुआ
-- [The Turnstile](/zcash-tech/the-turnstile) - जब value pools के बीच जाती है तो क्या सार्वजनिक हो जाता है
-- [Wallets](/using-zcash/wallets) - कौन से wallets maintained हैं
-- [ZODL](/zcash-organizations/zodl) - CrossPay के पीछे का wallet
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> प्रगति
-
-**1 में से चरण 1**
-
-आपने shielded ZEC के साथ एक AI सेवा के लिए भुगतान किया है और आपको पता है कि उससे क्या उजागर हुआ।
+- [Ironwood](/zcash-tech/ironwood) - आपके फ़ंड जिस पूल में हैं, वह क्यों बदला
+- [टर्नस्टाइल](/zcash-tech/the-turnstile) - पूल के बीच मूल्य जाने पर क्या सार्वजनिक होता है
+- [वॉलेट](/using-zcash/wallets) - कौन से वॉलेट रखरखाव में हैं
+- [ZODL](/zcash-organizations/zodl) - CrossPay के पीछे का वॉलेट
 
 <br/>
 
 ## अगला चरण
 
-- [पहचान को जोड़े बिना पैसे भेजें](/zcash-use-cases/send-money-without-linking-identity)
+- [पहचान जोड़े बिना पैसे भेजें](/zcash-use-cases/send-money-without-linking-identity)
 
 <br/>

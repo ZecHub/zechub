@@ -1,99 +1,150 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Heartwood.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="पेज संपादित करें"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Heartwood
 
-> Heartwood, Zcash mainnet पर ब्लॉक 903,000 (16 जुलाई 2020 UTC) पर लाइव हुआ।
+Heartwood, Zcash मेननेट पर ब्लॉक 903,000 पर (16 जुलाई, 2020 UTC) लाइव हुआ।
 
-आप क्या समझेंगे: Heartwood ने miners को अपने block rewards सीधे shielded addresses में प्राप्त करने की सुविधा कैसे दी, और इसने Zcash के proof-of-work को lightweight clients द्वारा जाँचने योग्य कैसे बनाया।
+> **ऐतिहासिक रिकॉर्ड।** यह पृष्ठ Heartwood का वर्णन उस समय के अनुसार करता है जब यह 16 जुलाई, 2020 को सक्रिय हुआ था। बाद के नेटवर्क अपग्रेड ने इन नियमों को बदल दिया हो सकता है। वर्तमान स्थिति के लिए, [नेटवर्क अपग्रेड](/start-here/network-upgrades) देखें।
 
-Heartwood, Zcash का एक [network upgrade](../start-here/network-upgrades) है, यानी consensus-rule hard fork, जिसकी deployment [ZIP 250](https://zips.z.cash/zip-0250) में परिभाषित की गई है। इसमें दो feature changes शामिल थे: [ZIP 213](https://zips.z.cash/zip-0213) (Shielded Coinbase) और [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient)। Heartwood, Zcash का चौथा प्रमुख network upgrade था, और इसे [Electric Coin Company](../zcash-organizations/electric-coin-company) तथा [Zcash Foundation](../zcash-organizations/zcash-foundation) दोनों का संयुक्त समर्थन प्राप्त था। हर Zcash upgrade की तरह, इसने एक नया consensus branch id भी निर्धारित किया, जो ऐसा tag है जो two-way replay protection देता है, ताकि नए rules के तहत बनाई गई transaction पुरानी chain पर replay न की जा सके, और इसका उलटा भी संभव न हो।
+Heartwood एक Zcash [नेटवर्क अपग्रेड](../start-here/network-upgrades) है—कंसेंसस (consensus) नियमों का एक हार्ड फोर्क, जिसका परिनियोजन [ZIP 250](https://zips.z.cash/zip-0250) में परिभाषित है। इसमें दो फ़ीचर बदलाव शामिल थे: [ZIP 213](https://zips.z.cash/zip-0213) (शील्डेड (shielded) Coinbase) और [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient)। Heartwood, Zcash का चौथा बड़ा नेटवर्क अपग्रेड था, और इसे [Electric Coin Company](../zcash-organizations/electric-coin-company) तथा [Zcash Foundation](../zcash-organizations/zcash-foundation) ने संयुक्त रूप से समर्थन दिया था। हर Zcash अपग्रेड की तरह, इसने एक नया कंसेंसस ब्रांच आईडी तय किया—एक टैग, जो दोतरफ़ा रीप्ले सुरक्षा देता है, ताकि नए नियमों के तहत बनाया गया लेनदेन (transaction) पुरानी चेन पर दोबारा नहीं चलाया जा सके, और इसका उलटा भी।
 
-Heartwood एक निश्चित block height (903,000) पर activate होता है, किसी तय घड़ी के समय पर नहीं, इसलिए dashboard पर दिखने वाला सटीक मिनट अलग-अलग जगहों पर थोड़ा भिन्न हो सकता है। ब्लॉक वही रहता है, और क्षण भी वही रहता है।
+Heartwood एक तय ब्लॉक ऊँचाई (903,000) पर सक्रिय हुआ, न कि घड़ी के किसी तय समय पर।
 
-यह क्यों महत्वपूर्ण है। जब भी miners कोई block mine करते हैं, उन्हें नए mint किए गए ZEC मिलते हैं। Heartwood से पहले, यह आय एक transparent address में ही जानी पड़ती थी, जो सार्वजनिक होता है। कोई भी देख सकता था कि miner ने कितना कमाया और coins आगे कहाँ गए। Heartwood ने यह reward सीधे shielded address में भेजना संभव बनाया, ताकि miner की कमाई निजी रह सके। इसने lightweight wallets और अन्य chains के लिए भी पूरे chain को डाउनलोड किए बिना Zcash के proof-of-work की जाँच करना संभव बनाया।
+## एक नज़र में
 
-## Shielded coinbase
+| | |
+|---|---|
+| **सक्रिय हुआ** | मेननेट ब्लॉक 903,000, 16 जुलाई, 2020 (UTC) |
+| **परिनियोजित करने वाला** | [ZIP 250](https://zips.z.cash/zip-0250) |
+| **कंसेंसस ब्रांच आईडी** | f5b9230b |
+| **शील्डेड कॉइनबेस** | [ZIP 213](https://zips.z.cash/zip-0213): माइनर को Sapling आउटपुट में भुगतान किया जा सकता है। एड्रेस और राशि सार्वजनिक होते हैं। |
+| **FlyClient** | [ZIP 221](https://zips.z.cash/zip-0221): ब्लॉक हेडर, लाइट क्लाइंट के लिए छोटे प्रूफ पाने हेतु Merkle माउंटेन रेंज से कमिटमेंट करते हैं |
+| **समर्थन प्राप्त** | Electric Coin Company और Zcash Foundation |
+| **ट्रांसपेरेंट कॉइनबेस** | अब भी अनुमत है, इसलिए शील्डेड भुगतान वैकल्पिक है |
 
-coinbase transaction वह विशेष transaction है जो block reward का भुगतान करती है। Heartwood से पहले, इसके outputs transparent होने अनिवार्य थे, इसलिए miner के नए mint किए गए ZEC हमेशा एक सार्वजनिक address में ही शुरू होते थे। Heartwood ने consensus rules को बदल दिया ताकि ZIP 213 के शब्दों में, coinbase transactions में Sapling outputs हो सकें। सरल शब्दों में, अब miners rewards सीधे shielded Sapling addresses में प्राप्त कर सकते हैं। Transparent coinbase outputs अब भी supported हैं, इसलिए यह एक नया विकल्प है, कोई बाध्यकारी बदलाव नहीं।
+## यह क्यों महत्वपूर्ण है
 
-![Heartwood से पहले miner का block reward एक transparent public address में ही जा सकता था। Heartwood के बाद coinbase transactions में Sapling outputs हो सकते हैं, इसलिए reward सीधे shielded address में जा सकता है](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
+हर बार ब्लॉक माइन करने पर माइनर को नए मिंट किए गए ZEC मिलते हैं। Heartwood से पहले, यह आय ट्रांसपेरेंट एड्रेस में ही जानी चाहिए थी, जो सार्वजनिक होता है। कोई भी देख सकता था कि माइनर ने कितना कमाया और उसके बाद कॉइन कहाँ गए। Heartwood ने उस रिवॉर्ड को इसके बजाय शील्डेड Sapling एड्रेस में जाने की अनुमति दी। रिवॉर्ड स्वयं छिपा हुआ नहीं है: ZIP 213 के अनुसार उसका एड्रेस और राशि सार्वजनिक होने चाहिए। शील्डिंग से यह बदलता है कि बाद में उसे खर्च करने पर यह पता नहीं चलता कि वह कब स्थानांतरित हुआ। Heartwood ने ब्लॉक हेडर में भी बदलाव किए, ताकि FlyClient को समर्थन मिले; इससे लाइट क्लाइंट बहुत छोटे प्रूफ के साथ प्रूफ-ऑफ़-वर्क की पुष्टि कर सकते हैं।
 
-## पहले Sapling ही क्यों
+## शील्डेड कॉइनबेस
 
-Shielded coinbase विशेष रूप से Sapling outputs को लक्षित करता है, और इसके पीछे कारण है। ZIP 213 बताता है कि Sapling upgrade ने architectural changes और performance improvements लाए, जिनसे coinbase transaction में सीधे funds को shield करना व्यावहारिक बना। मूल Sprout shielded pool इतना resource-intensive था कि coinbase में सीधे shielding करना संभव नहीं था। Sapling की अधिक efficient proving system और note format ने इसे व्यावहारिक बनाया। Sapling ने स्वयं उस पुराने rule का विस्तार किया था जो shielded coinbase outputs को रोकता था, ताकि वह rule Sapling outputs पर भी लागू हो, और Heartwood उसी rule को शिथिल करके उन्हें अनुमति देता है। यह इस बात का अच्छा उदाहरण है कि Zcash upgrades एक-दूसरे पर कैसे निर्मित होते हैं: एक upgrade की आधारभूत संरचना अगले की नींव बन जाती है।
+कॉइनबेस लेनदेन वह विशेष लेनदेन है जो ब्लॉक रिवॉर्ड का भुगतान करता है। Heartwood से पहले, इसके आउटपुट ट्रांसपेरेंट होने चाहिए थे, इसलिए माइनर के नए मिंट किए गए ZEC की शुरुआत हमेशा सार्वजनिक एड्रेस में होती थी। Heartwood ने कंसेंसस नियमों में बदलाव किया, ताकि ZIP 213 के शब्दों में, कॉइनबेस लेनदेन में Sapling आउटपुट हो सकें। सीधे शब्दों में, माइनर अब रिवॉर्ड सीधे शील्डेड Sapling एड्रेस में प्राप्त कर सकते हैं। ट्रांसपेरेंट कॉइनबेस आउटपुट अब भी समर्थित हैं, इसलिए यह एक नया विकल्प है, अनिवार्य बदलाव नहीं। हालाँकि, नए आउटपुट छिपे हुए नहीं हैं: ZIP 213 के अनुसार, उन्हें एक निश्चित आउटगोइंग व्यूइंग की से वापस प्राप्त किया जा सकना चाहिए, इसलिए उनके लक्ष्य एड्रेस और राशियाँ सार्वजनिक होती हैं, और माइनर मेमो फ़ील्ड में पहचान बताने वाला टेक्स्ट डाल सकते हैं। केवल रिवॉर्ड का बाद का खर्च करना ही असंबद्ध रहता है। NU5 के बाद, कॉइनबेस के लिए Orchard एड्रेस भी इस्तेमाल किए जा सकते थे।
+
+![Before Heartwood a miner's block reward had to go to a transparent public address. After Heartwood coinbase transactions may contain Sapling outputs, so the reward can go straight to a shielded address](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
+
+## Sapling पहले क्यों
+
+शील्डेड कॉइनबेस विशेष रूप से Sapling आउटपुट के लिए है, और इसका एक कारण है। ZIP 213 बताता है कि Sapling अपग्रेड से वास्तु संबंधी बदलाव और प्रदर्शन में सुधार हुए, जिनसे कॉइनबेस लेनदेन में सीधे फ़ंड को शील्ड करना संभव हुआ। कॉइनबेस को शील्ड करने पर पहले रोक थी, आंशिक रूप से इसलिए कि इम्प्लीमेंटेशन सरल रहें और शील्डेड लेनदेन में बहुत अधिक संसाधन लगते थे। Sapling के प्रदर्शन सुधारों ने इसे संभव बनाया। Sapling ने स्वयं, शील्डेड कॉइनबेस आउटपुट पर लगी पुरानी रोक को बढ़ाकर Sapling आउटपुट पर भी लागू किया था, और Heartwood ने उन आउटपुट की अनुमति देने के लिए उस नियम में ढील दी। यह इस बात का अच्छा उदाहरण है कि Zcash अपग्रेड एक-दूसरे पर कैसे आधारित होते हैं: एक अपग्रेड की बुनियादी व्यवस्था अगले अपग्रेड की नींव बनती है।
 
 ## FlyClient
 
-Heartwood ने यह भी बदल दिया कि block header किस चीज़ के प्रति commit करता है। header field जिसे पहले hashFinalSaplingRoot कहा जाता था, उसे नए उद्देश्य के लिए इस्तेमाल किया गया और उसका नाम बदलकर hashLightClientRoot कर दिया गया। अब यह Merkle Mountain Range (MMR) के root के प्रति commit करता है, जो prior blocks के header data और metadata, जैसे timestamps, difficulty targets, Sapling roots, accumulated work, और transaction counts, पर आधारित एक running structure है। यह commitment किसी light client, या किसी बाहरी chain, को छोटे proof के माध्यम से Zcash के proof-of-work को verify करने देता है, जिसका आकार chain की लंबाई के साथ केवल logarithmically बढ़ता है। इसका लाभ है बेहतर light-client wallets और आसान third-party तथा cross-chain integration, क्योंकि अब किसी client को chain के पीछे के work पर भरोसा करने के लिए हर block डाउनलोड करने की आवश्यकता नहीं रहती।
+Heartwood ने ब्लॉक हेडर में कमिटमेंट की जाने वाली चीज़ भी बदल दी। पहले hashFinalSaplingRoot नाम वाला हेडर फ़ील्ड फिर से इस्तेमाल किया गया और उसका नाम बदलकर hashLightClientRoot कर दिया गया। अब यह Merkle माउंटेन रेंज (MMR) के रूट से कमिटमेंट करता है। यह एक चलती हुई संरचना है, जो पिछले नेटवर्क अपग्रेड के सक्रिय होने के बाद से ब्लॉक के हेडर डेटा और मेटाडेटा पर बनाई जाती है, जैसे टाइमस्टैम्प, कठिनाई लक्ष्य, Sapling रूट, संचित कार्य और लेनदेन की संख्या। ZIP 221 के अनुसार, इससे लाइट क्लाइंट को चेन की लंबाई के साथ रैखिक रूप से बढ़ने वाले हेडर के बजाय लॉगरिदमिक संख्या में हेडर की आवश्यकता होती है, और उच्च संभावना के साथ सत्यापन सही रहता है। इसमें यह भी कहा गया है कि छोटे प्रूफ दूसरी चेन पर Zcash SPV प्रूफ को संभव बना सकते हैं। बाद में NU5 ने फ़ील्ड का नाम फिर से बदलकर hashBlockCommitments कर दिया (ZIP 244)।
 
-![FlyClient flow: हर block का header data एक Merkle Mountain Range root (hashLightClientRoot) में commit किया जाता है, जो किसी light client को छोटे logarithmic-size proof के साथ proof-of-work verify करने देता है](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
+![FlyClient flow: each block's header data is committed into a Merkle Mountain Range root (hashLightClientRoot), which lets a light client verify proof-of-work with a small logarithmic-size proof](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
 
-## Heartwood कहाँ फिट बैठता है
+## Heartwood की जगह
 
-Heartwood, Zcash upgrades की एक श्रृंखला का एक चरण है, जहाँ हर upgrade अगली upgrade के लिए आवश्यक एक हिस्सा जोड़ती है। Overwinter और Sapling 2018 में आए, Blossom 2019 में, और Heartwood 2020 में ब्लॉक 903,000 पर। इसके बाद Canopy 2020 में बाद में ब्लॉक 1,046,400 पर आया। Heartwood के लिए इस श्रृंखला की मुख्य कड़ी Sapling है: इसकी efficient shielded-transaction machinery वही तकनीकी पूर्वशर्त थी जिसने shielded coinbase को संभव बनाया।
+Heartwood, Zcash अपग्रेड की एक श्रृंखला का एक चरण है, जिसमें हर अपग्रेड वह हिस्सा जोड़ता है जिस पर अगला निर्भर करता है। Overwinter और Sapling 2018 में आए, Blossom 2019 में, और Heartwood 2020 में ब्लॉक 903,000 पर आया। इसके बाद Canopy 2020 में बाद में, ब्लॉक 1,046,400 पर आया। Sapling, Heartwood के लिए इस श्रृंखला की अहम कड़ी है: इसके प्रदर्शन सुधारों के कारण ही ZIP 213 के अनुसार शील्डेड कॉइनबेस संभव हुआ।
 
-![Zcash upgrades की समयरेखा: 2018 में Overwinter और Sapling, 2019 में Blossom, और 2020 में Heartwood](/content-images/heartwood-timeline-99bc79b6e9.webp)
+![Timeline of Zcash upgrades: Overwinter and Sapling in 2018, Blossom in 2019, and Heartwood in 2020](/content-images/heartwood-timeline-99bc79b6e9.webp)
+
+## मूल व्याख्या
+
+Heartwood से पहले, माइनर के नए मिंट किए गए ZEC की शुरुआत ट्रांसपेरेंट एड्रेस में होनी चाहिए थी, इसलिए कोई भी माइनर की आय देख सकता था और यह पता लगा सकता था कि वह कहाँ गई। ZIP 213 ने कंसेंसस नियम में ढील दी, ताकि कॉइनबेस लेनदेन Sapling आउटपुट में भुगतान कर सके और माइनर का भुगतान अस्तित्व में आने के पहले ही पल से निजी रहे। यह विशेष रूप से Sapling को लक्षित करता है, क्योंकि Sapling की कुशल प्रूफिंग ने कॉइनबेस के भीतर शील्डिंग को व्यावहारिक बनाया; Sprout के भारी प्रूफ वहाँ संभव नहीं थे।
+
+ZIP 221 ने हेडर फ़ील्ड hashFinalSaplingRoot को hashLightClientRoot के रूप में फिर से इस्तेमाल किया। अब यह पिछले ब्लॉक के हेडर डेटा—टाइमस्टैम्प, कठिनाई लक्ष्य, Merkle रूट, संचित कार्य और लेनदेन की संख्या—पर बनी Sapling माउंटेन रेंज से कमिटमेंट करता है। इसके बाद लाइट क्लाइंट या दूसरी चेन हर ब्लॉक डाउनलोड करने के बजाय छोटे प्रूफ से Zcash के प्रूफ-ऑफ़-वर्क की पुष्टि कर सकते हैं।
+
+## दृश्य उपमा
+
+पहले: हर माइनर के वेतन-दिवस की जानकारी सार्वजनिक सूचना-पट्ट पर लगाई जाती थी—राशि और उसका पूरा सिलसिला कोई भी पढ़ सकता था। बाद में: वेतन-दिवस का भुगतान बंद लिफ़ाफ़े में आ सकता है। और अब हर नया ब्लॉक अपने साथ एक छोटी मोम की मुहर भी रखता है, जो उससे पहले के हर ब्लॉक का सार बताती है; इसलिए कोई अनजान व्यक्ति हर पन्ना पढ़ने के बजाय एक नज़र में पूरे कार्य-क्रम की पुष्टि कर सकता है।
+
+## गहराई से जानें
+
+नियम में बदलाव का इतिहास था: Sapling ने शील्डेड कॉइनबेस पर मूल रोक को बढ़ाकर Sapling आउटपुट पर भी लागू किया था, और Heartwood ने उन आउटपुट की अनुमति देने के लिए यह पाबंदी हटा दी—यह इस बात का साफ़ उदाहरण है कि एक अपग्रेड की बुनियादी व्यवस्था अगले अपग्रेड की नींव कैसे बनती है। MMR कमिटमेंट हल्के वॉलेट और क्रॉस-चेन इंटीग्रेशन में काम आता है, जहाँ पहले Zcash के कार्य की पुष्टि करने के लिए पूरी चेन डाउनलोड करनी पड़ती थी। सक्रियण के समय जोड़ा गया कंसेंसस ब्रांच आईडी दोतरफ़ा रीप्ले सुरक्षा देता है: नए नियमों के तहत बनाया गया लेनदेन पुरानी चेन पर दोबारा नहीं चलाया जा सकता, और इसका उलटा भी।
+
+## आम गलतियाँ
+
+- **यह मानना कि शील्डेड कॉइनबेस अनिवार्य हो गया।** ट्रांसपेरेंट कॉइनबेस आउटपुट अब भी मान्य हैं; माइनर चुन सकते हैं।
+- **यह मानना कि Sprout शील्डेड कॉइनबेस प्राप्त कर सकता है।** केवल Sapling आउटपुट की अनुमति है—Sprout की प्रूफिंग में बहुत अधिक संसाधन लगते थे।
+- **यह मानना कि FlyClient से फुल नोड की ज़रूरत नहीं रहती।** यह लाइट क्लाइंट और क्रॉस-चेन सत्यापनकर्ताओं के काम आता है; फुल नोड अब भी नेटवर्क को आधार देते हैं।
+- **सक्रियण का कोई निश्चित समय ढूँढ़ना।** सक्रियण ब्लॉक 903,000 पर तय था, इसलिए घड़ी के अनुसार समय का मिनट अलग-अलग हो सकता है।
+- **hashLightClientRoot को पुराने hashFinalSaplingRoot के साथ भ्रमित करना।** उसी फ़ील्ड को नए काम में लिया गया और उसका नाम बदला गया।
 
 ## शब्दावली
 
 | शब्द | सरल अर्थ |
 |---|---|
-| Network upgrade (NU) | Zcash के consensus rules में समन्वित बदलाव, जो एक निश्चित block height पर activate होता है |
-| Coinbase transaction | हर block की वह विशेष transaction जो block reward का भुगतान करती है |
-| Shielded Sapling address | Sapling upgrade द्वारा प्रस्तुत किया गया एक निजी Zcash address प्रकार |
-| Shielded coinbase | Heartwood का वह बदलाव जो block rewards को shielded Sapling addresses में भुगतान करना संभव बनाता है |
-| FlyClient | एक विधि जो light clients को छोटे proofs के साथ proof-of-work verify करने देती है |
-| Merkle Mountain Range (MMR) | पिछले blocks का एक running summary, जिसके प्रति block header commit करता है |
-| Consensus branch id | एक tag जो बताता है कि transaction किस upgrade के rules का पालन करती है, replay protection के लिए उपयोग होता है |
+| नेटवर्क अपग्रेड (NU) | Zcash के कंसेंसस नियमों में समन्वित बदलाव, जो एक तय ब्लॉक ऊँचाई पर सक्रिय होता है |
+| Coinbase लेनदेन | हर ब्लॉक का विशेष लेनदेन, जो ब्लॉक रिवॉर्ड का भुगतान करता है |
+| शील्डेड Sapling एड्रेस | Sapling अपग्रेड द्वारा शुरू किया गया निजी Zcash एड्रेस प्रकार |
+| शील्डेड कॉइनबेस | Heartwood बदलाव, जो ब्लॉक रिवॉर्ड को शील्डेड Sapling एड्रेस में भुगतान करने देता है |
+| FlyClient | ऐसी विधि, जिससे लाइट क्लाइंट छोटे प्रूफ के ज़रिए प्रूफ-ऑफ़-वर्क की पुष्टि कर सकते हैं |
+| Merkle माउंटेन रेंज (MMR) | पिछले ब्लॉक का चलता हुआ सार, जिससे ब्लॉक हेडर कमिटमेंट करता है |
+| कंसेंसस ब्रांच आईडी | वह टैग, जो बताता है कि लेनदेन किस अपग्रेड के नियमों का पालन करता है; इसका उपयोग रीप्ले सुरक्षा के लिए होता है |
 
-## FAQ
+## आम सवाल
 
-क्या Heartwood मेरे ZEC या मेरी privacy को बदलता है? नहीं। Heartwood ने आपके मौजूदा funds को नहीं छुआ। इसने miners के लिए rewards को shielded addresses में प्राप्त करने का विकल्प जोड़ा और light clients के लिए support बेहतर किया। आपके अपने balances और shielded transactions अप्रभावित रहते हैं।
+<FaqItem q="क्या Heartwood मेरे ZEC या मेरी गोपनीयता को बदलता है?">
 
-Shielded coinbase क्या है? coinbase वह transaction है जो block reward का भुगतान करती है। Heartwood इस reward को transparent address की बजाय shielded Sapling address में जाने देता है, जिससे miner की आय निजी रह सकती है।
+नहीं। Heartwood ने आपके मौजूदा फ़ंड को नहीं छुआ। इसने माइनर के लिए शील्डेड एड्रेस में रिवॉर्ड प्राप्त करने का विकल्प जोड़ा और लाइट क्लाइंट के समर्थन में सुधार किया। आपके अपने बैलेंस और शील्डेड लेनदेन पर इसका कोई असर नहीं पड़ता।
 
-क्या अब miners को rewards shielded रूप में ही लेने होंगे? नहीं। Shielded coinbase वैकल्पिक है। Transparent coinbase outputs अभी भी supported हैं, इसलिए miners किसी भी विकल्प को चुन सकते हैं।
+</FaqItem>
 
-Shielded coinbase में Sapling का उपयोग क्यों किया जाता है, पुराने Sprout pool का क्यों नहीं? क्योंकि Sapling की अधिक efficient design ने coinbase में सीधे shielding को व्यावहारिक बनाया। पुराना Sprout pool ऐसा करने के लिए बहुत resource-intensive था।
+<FaqItem q="शील्डेड कॉइनबेस क्या है?">
 
-Light clients के लिए क्या बदला? block header अब hashLightClientRoot field के माध्यम से पिछले blocks पर आधारित Merkle Mountain Range के प्रति commit करता है। इससे light clients और अन्य chains पूरे chain की बजाय छोटे, logarithmic-size proofs के साथ Zcash के proof-of-work को verify कर सकते हैं।
+कॉइनबेस वह लेनदेन है जो ब्लॉक रिवॉर्ड का भुगतान करता है। Heartwood उस रिवॉर्ड को ट्रांसपेरेंट एड्रेस के बजाय शील्डेड Sapling एड्रेस में जाने देता है। आउटपुट का एड्रेस और राशि सार्वजनिक होते हैं।
+
+</FaqItem>
+
+<FaqItem q="क्या अब माइनर को शील्डेड तरीके से रिवॉर्ड प्राप्त करना ही होगा?">
+
+नहीं। शील्डेड कॉइनबेस वैकल्पिक है। ट्रांसपेरेंट कॉइनबेस आउटपुट अब भी समर्थित हैं, इसलिए माइनर दोनों में से कोई भी चुन सकते हैं।
+
+</FaqItem>
+
+<FaqItem q="शील्डेड कॉइनबेस में पुराना Sprout पूल नहीं, बल्कि Sapling का उपयोग क्यों होता है?">
+
+क्योंकि Sapling के प्रदर्शन सुधारों ने इसे संभव बनाया। पिछले अपग्रेड को सरल रखने के लिए, शील्डेड कॉइनबेस पर लगी पहले की रोक को Sapling आउटपुट तक भी बढ़ाया गया था, और Heartwood ने वह रोक हटा दी।
+
+</FaqItem>
+
+<FaqItem q="लाइट क्लाइंट के लिए क्या बदला?">
+
+ब्लॉक हेडर अब hashLightClientRoot फ़ील्ड के ज़रिए पिछले ब्लॉक की Merkle माउंटेन रेंज से कमिटमेंट करता है। इससे लाइट क्लाइंट और दूसरी चेन हर हेडर के बजाय लॉगरिदमिक आकार के प्रूफ से Zcash के प्रूफ-ऑफ़-वर्क की पुष्टि कर सकते हैं।
+
+</FaqItem>
 
 ## अपनी समझ जाँचें
 
-Heartwood से पहले, miner को दिया गया block reward सार्वजनिक रूप से क्यों दिखाई देता था, और Heartwood ने क्या बदला?
+**Heartwood से पहले, माइनर को दिए गए ब्लॉक रिवॉर्ड की जानकारी सार्वजनिक रूप से क्यों दिखाई देती थी, और Heartwood ने क्या बदला?**
 
-<details>
-<summary>उत्तर</summary>
+Coinbase आउटपुट ट्रांसपेरेंट होने चाहिए थे, इसलिए माइनर का नया मिंट किया गया रिवॉर्ड हमेशा सार्वजनिक ट्रांसपेरेंट एड्रेस में जाता था, जिसे कोई भी देख सकता था। Heartwood ने कंसेंसस नियमों (ZIP 213) में बदलाव किया, ताकि कॉइनबेस लेनदेन में Sapling आउटपुट हो सकें और माइनर सीधे शील्डेड एड्रेस में अपने रिवॉर्ड प्राप्त कर सकें।
 
-Coinbase outputs का transparent होना अनिवार्य था, इसलिए miner का नया mint किया गया reward हमेशा एक सार्वजनिक transparent address में जाता था, जिसे कोई भी देख सकता था। Heartwood ने consensus rules (ZIP 213) को बदल दिया ताकि coinbase transactions में Sapling outputs हो सकें, जिससे miners अपने rewards सीधे shielded addresses में प्राप्त कर सकें।
-</details>
+## संसाधन
 
-### संसाधन
+- [ZIP 250: Heartwood नेटवर्क अपग्रेड](https://zips.z.cash/zip-0250) का परिनियोजन
+- [ZIP 213: शील्डेड Coinbase](https://zips.z.cash/zip-0213)
+- [ZIP 221: FlyClient - कंसेंसस-लेयर बदलाव](https://zips.z.cash/zip-0221)
+- [Heartwood नेटवर्क अपग्रेड](https://z.cash/upgrade/heartwood/)
 
-[ZIP 250: Heartwood Network Upgrade की Deployment](https://zips.z.cash/zip-0250)
+## यह भी देखें
 
-[ZIP 213: Shielded Coinbase](https://zips.z.cash/zip-0213)
+- [Zcash नेटवर्क अपग्रेड](../start-here/network-upgrades)
+- [शील्डेड पूल](../using-zcash/shielded-pools)
+- [वॉलेट](../using-zcash/wallets)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [Zcash Foundation](../zcash-organizations/zcash-foundation)
 
-[ZIP 221: FlyClient - Consensus-Layer Changes](https://zips.z.cash/zip-0221)
+## संबंधित पृष्ठ
 
-[Heartwood network upgrade](https://z.cash/upgrade/heartwood/)
-
-### यह भी देखें
-
-[Zcash Network Upgrades](../start-here/network-upgrades)
-
-[Shielded Pools](../using-zcash/shielded-pools)
-
-[Wallets](../using-zcash/wallets)
-
-[zk-SNARKs](../zcash-tech/zk-snarks)
-
-[Electric Coin Company](../zcash-organizations/electric-coin-company)
-
-[Zcash Foundation](../zcash-organizations/zcash-foundation)
+- [Sapling](./Sapling.md) — वह कुशल व्यवस्था जिसने शील्डेड कॉइनबेस को संभव बनाया
+- [Canopy](./Canopy.md) — इस श्रृंखला का अगला अपग्रेड
+- [फुल नोड](./Full_Nodes.md) — पूर्ण सत्यापन से अब भी क्या मिलता है
+- [ब्लॉक एक्सप्लोरर क्या देख सकता है](./What_a_Block_Explorer_Can_See.md) — ट्रांसपेरेंट और शील्डेड कॉइनबेस से क्या उजागर होता है
 
 ---
 
-श्रृंखला: [Network Upgrades index](../start-here/network-upgrades) · पिछला: [Blossom](../zcash-tech/blossom) · अगला: [Canopy](../zcash-tech/canopy)
+श्रृंखला: [नेटवर्क अपग्रेड सूची](../start-here/network-upgrades) · पिछला: [Blossom](../zcash-tech/blossom) · अगला: [Canopy](../zcash-tech/canopy)

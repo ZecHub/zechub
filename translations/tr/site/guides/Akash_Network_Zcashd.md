@@ -24,7 +24,7 @@
 
 ## Ne Dağıtıyorsunuz
 
-Şunları yapacak bir tam zcashd düğümü:
+İlk yazıldığı hâliyle, bu rehber şunları yapacak bir zcashd düğümü kuruyordu (bu artık çalışmıyor; üstteki uyarıya bakın):
 
 -> Tüm Zcash blokzincirini senkronize edecek (mainnet için 350GB+, testnet için ~ 40GB)
 
@@ -46,7 +46,7 @@
 
 -> zcashd cüzdanının yerini [Zallet](/using-zcash/zallet-quick-reference-guide) almıştır
 
--> Cüzdan işlevselliğine veya belirli RPC API'lerine ihtiyacınız varsa zcashd kullanın
+-> Cüzdan işlevselliği için [Zallet](/using-zcash/zallet-quick-reference-guide), düğüm RPC'si için [Zebra](/guides/akash-network-zebra) kullanın. Yeni bir zcashd düğümü dağıtmayın
 
 
 ### **Önemli: Akash'ta Port Eşleme**

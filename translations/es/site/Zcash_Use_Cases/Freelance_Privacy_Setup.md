@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> Configuración de privacidad para freelancers con Zcash
+# Configuración de privacidad para freelancers con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Principiante - 6 min
-</span>
+<span>Principiante - 6 min</span>
 
-## TL;DR
+Recibe pagos en ZEC sin publicar tus ingresos, tu lista de clientes ni tu historial de pagos. En una cadena de bloques transparente, cualquiera que conozca tu dirección puede ver las tres cosas. Con los pagos protegidos, solo tú y la persona que paga pueden ver los detalles.
 
-- Recibe pagos mediante direcciones blindadas [shielded addresses]
-- Separa identidades por cliente (si es necesario)
-- Usa memos para el seguimiento interno
-- Mantén privados tus ingresos
+Esta guía es para freelancers, contratistas y trabajadores remotos a quienes les pagan en criptomonedas y quieren mantener privadas sus finanzas.
 
+## Por qué importa la privacidad al facturar en criptomonedas
 
-<br/>
+Una dirección pública funciona como un libro contable abierto. Un cliente, un competidor o un desconocido puede leer cuánto ganas, qué clientes te pagan y con qué frecuencia. Eso debilita tu posición al negociar tarifas y vincula tu vida profesional con el historial de tu billetera.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> ¿Para quién es esto?
+Las transacciones protegidas de Zcash payments ocultan al remitente, al destinatario y el importe, de modo que cada cliente solo ve el pago que hizo.
 
-- Freelancers y contratistas
-- Trabajadores remotos que reciben pagos en criptomonedas
-- Profesionales conscientes de la privacidad [privacy]
+## Lo que necesitas
 
-<br/>
+- Una billetera compatible con Zcash protegidos y notas. Consulta [directorio de billeteras](/wallets).
+- Conocimientos básicos sobre direcciones protegidas y unificadas. [guía de direcciones](/using-zcash/unified-addresses) lo explica.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> El problema
+## Cómo recibir pagos
 
-Los freelancers que usan criptomonedas públicas exponen:
-- Sus ingresos
-- Sus clientes
-- Su historial financiero
+### Paso 1: Crea una dirección de recepción protegida
 
-Esto puede provocar:
-- Pérdida de poder de negociación
-- Riesgos para la privacidad
-- Visibilidad no deseada
-  
+Genera una dirección unificada que incluya un receptor protegido. Si tu billetera puede crear varias direcciones desde la misma cuenta, crea una para cada cliente.
 
-<br/>
+### Paso 2: Compártela de forma privada
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> ¿Por qué Zcash?
+Envía la dirección a tu cliente en la factura o mediante un mensaje directo. No la publiques en tu portafolio, tus perfiles de redes sociales ni en un chat público, porque quedaría vinculada a tu nombre.
 
-Zcash te permite:
-- Recibir pagos de forma privada
-- Ocultar tus ganancias
-- Proteger las relaciones con tus clientes
+### Paso 3: Acuerda el importe
 
-<br/>
+El precio de ZEC cambia, así que acuerda el importe antes de emitir la factura. Acuerda un precio en la moneda que sueles usar, indica en la factura el importe en ZEC equivalente en la fecha de emisión y especifica qué tipo de cambio utilizaste.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Lo que necesitas
+### Paso 4: Lleva el seguimiento de los pagos con notas
 
-- Una billetera [wallet] Zcash con compatibilidad con memos
-- Comprensión básica de las direcciones blindadas
+Pídele al cliente que incluya el número de factura en la nota. La nota está cifrada, así que solo tú y el cliente pueden leerla. Las notas son opcionales para quien envía el pago, así que también identifica los pagos por la dirección del cliente y el importe.
 
+### Paso 5: Mantén separados a los clientes
 
-<br/>
+Usa una dirección distinta para cada cliente. Si algunos clientes no deben estar vinculados entre sí, dales billeteras separadas. Así, los clientes no sabrán unos de otros y tus registros se mantendrán ordenados.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guía paso a paso
+### Paso 6: Conserva tus registros
 
-### Paso 1: Crea una dirección de pago
+Por lo general, los pagos que recibes son ingresos y es posible que debas pagar impuestos por ellos en tu país. Registra la fecha de cada pago, su importe en ZEC y su valor en ese momento. Una clave de visualización da a tu contador acceso de solo lectura a los pagos que recibes y no le permite gastar tus fondos. Consulta [Llevar registros con ZEC protegido](/zcash-use-cases/keeping-records-with-shielded-zec) para saber cómo configurarla.
 
-Genera una dirección blindada (z).
+## Errores comunes que debes evitar
 
-Opcionalmente:
-- Usa direcciones diferentes para clientes diferentes
+- **Recibir pagos en una dirección transparente.** Los importes y el historial pasan a ser públicos.
+- **Usar una sola dirección para todos los clientes.** Los vincula entre sí y hace más difícil distinguir los pagos.
+- **Publicar tu dirección junto a tu nombre.** Cualquiera podría asociarte con ella.
+- **Omitir la referencia de la factura.** Sin ella, es difícil relacionar los pagos con el trabajo que entregaste.
+- **Olvidar tus registros.** Privado no significa sin seguimiento; aun así, necesitas llevar una contabilidad ordenada.
 
+## Relacionado
 
-### Paso 2: Comparte la dirección con el cliente
+- [Monederos](/wallets)
+- [Llevar registros con ZEC protegido](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [Quién puede ver tu pago de Zcash](/start-here/who-can-see-your-zcash-payment)
 
-Envía tu dirección z directamente a tu cliente.
+## Progreso
 
-Evita:
-- Publicarla si no es necesario
+**Paso 3 de 8**
 
-### Paso 3: Usa memos para el seguimiento
-
-Al recibir pagos:
-- Pide a los clientes que incluyan un memo (p. ej., el ID de la factura)
-
-Esto te ayuda a:
-- Hacer seguimiento de los pagos sin exponer datos públicamente
-
-
-### Paso 4: Mantén separadas las identidades
-
-Si es necesario:
-- Usa billeteras o direcciones separadas por cliente
-- Evita vincular las identidades entre sí
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errores comunes que debes evitar
-
-- Usar direcciones transparentes [transparent addresses] para los pagos  
-- Reutilizar la misma dirección con todos los clientes  
-- Vincular públicamente la billetera con la identidad  
-- No hacer seguimiento de los pagos (lo que genera confusión)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Puedes:
-- Recibir pagos de forma privada
-- Proteger los datos de tus ingresos
-- Mantener flexibilidad profesional
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Contenido relacionado
-
-- [Billeteras](/wallets)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progreso
-
-**Paso 3 de 6**
-
-Ahora entiendes cómo recibir ingresos de forma privada.
-
-<br/>
+Ahora sabes cómo recibir ingresos de forma privada.
 
 ## Siguiente paso
 
-- [Acepta pagos como comerciante](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
+- [Aceptar pagos como comerciante](/zcash-use-cases/accept-payments-as-a-merchant)

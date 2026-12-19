@@ -1,137 +1,322 @@
-# Zcash कैसे संगठित है
+# Zcash की संरचना
+
 
 ## संक्षेप में
 
-- Zcash को किसी एक कंपनी ने नहीं बनाया है, इसे कई स्वतंत्र संगठन मिलकर बनाते हैं, जिनमें से हर एक काम के अलग हिस्से की जिम्मेदारी संभालता है
-- अपने अधिकांश इतिहास में विकास का नेतृत्व दो संगठनों ने किया, Electric Coin Company और Zcash Foundation
-- जनवरी 2026 में एक governance विवाद के बाद पूरी Electric Coin Company टीम ने इस्तीफा दे दिया, और ecosystem कई स्वतंत्र टीमों में पुनर्गठित हो गया
-- आज protocol, नोड software, wallets, research, scaling, और funding अलग-अलग समूहों द्वारा संभाले जाते हैं
-- कोई एक संगठन Zcash को नियंत्रित नहीं करता, network open source और permissionless है, और हर बदलाव के दौरान यह सामान्य रूप से चलता रहा
+- Zcash किसी एक कंपनी द्वारा नहीं, बल्कि कई स्वतंत्र संगठनों द्वारा बनाया जाता है, जिनमें से हर संगठन काम के एक अलग हिस्से का ज़िम्मेदार है
+- अपने अधिकांश इतिहास में 2 संगठनों ने विकास का नेतृत्व किया: Electric Coin Company और Zcash Foundation
+- जनवरी 2026 में, गवर्नेंस (governance) से जुड़े विवाद के बाद Electric Coin Company की पूरी टीम ने इस्तीफ़ा दे दिया और इकोसिस्टम कई स्वतंत्र टीमों में पुनर्गठित हुआ
+- आज प्रोटोकॉल, नोड सॉफ़्टवेयर, वॉलेट (wallet), रिसर्च, स्केलिंग (scaling) और फ़ंडिंग का काम अलग-अलग समूह संभालते हैं
+- किसी एक संगठन का Zcash पर नियंत्रण नहीं है; नेटवर्क ओपन सोर्स और अनुमति-रहित (permissionless) है और हर बदलाव के दौरान सामान्य रूप से चलता रहा
 
-<br/>
+## यह किन लोगों के लिए है
 
-## यह किसके लिए है
-
-- नए लोग जो समझना चाहते हैं कि वास्तव में Zcash को कौन बनाता और मेंटेन करता है
-- वे लोग जो ecosystem में मौजूद कई संगठनात्मक नामों को लेकर भ्रमित हैं
-- contributors जो यह तय कर रहे हैं कि किसके साथ काम करें या अपना proposal कहाँ भेजें
-
-<br/>
+- वे नए लोग जो यह समझना चाहते हैं कि Zcash को वास्तव में कौन बनाता और उसका रखरखाव करता है
+- इकोसिस्टम में संगठनों के अनेक नामों को लेकर उलझन में पड़े लोग
+- वे योगदानकर्ता जो तय कर रहे हैं कि किसके साथ काम करें या अपना प्रस्ताव कहाँ भेजें
 
 ## यह क्यों महत्वपूर्ण है
 
-इस संरचना को समझने से बाकी सब कुछ आसान हो जाता है। इससे पता चलता है कि जिस code पर आप निर्भर हैं, उसे कौन मेंटेन करता है, grant के लिए किससे संपर्क करना चाहिए, और network के उस हिस्से की जिम्मेदारी किसकी है जिसकी आपको परवाह है। यह Zcash की एक शांत ताकत भी दिखाता है: क्योंकि काम स्वतंत्र समूहों में बंटा हुआ है, कोई एक failure point पूरे project पर कब्जा नहीं कर सकता या उसे रोक नहीं सकता।
+संरचना को समझने से बाकी सब कुछ आसान हो जाता है। इससे आपको पता चलता है कि आप जिस कोड पर निर्भर हैं, उसका रखरखाव कौन करता है, ग्रांट के लिए किससे संपर्क करना है और नेटवर्क के जिस हिस्से की आपको परवाह है, उसकी ज़िम्मेदारी किसकी है। इससे Zcash की एक ऐसी ताक़त भी सामने आती है जिस पर कम ध्यान जाता है: चूँकि काम स्वतंत्र समूहों में बँटा हुआ है, इसलिए विफलता का कोई एक बिंदु (single point of failure) परियोजना पर कब्ज़ा नहीं कर सकता या उसे रोक नहीं सकता।
 
-यह पेज एक नक्शा है। इस wiki पर जिन संगठनों का पहले से पूरा पेज मौजूद है, उनके लिए यहाँ आपको एक छोटा note और आगे पढ़ने के लिए link मिलेगा, न कि वहाँ लिखी बातों की पुनरावृत्ति।
-
-<br/>
+यह पृष्ठ एक नक्शा है। जिन संगठनों का इस विकि पर पहले से पूरा पृष्ठ है, उनमें से हर एक के लिए आपको संक्षिप्त जानकारी और आगे पढ़ने का लिंक मिलेगा, न कि वहाँ पहले से लिखी बातों की पुनरावृत्ति।
 
 ## पहले यह कैसे काम करता था
 
-Zcash के अधिकांश इतिहास में, दो संगठनों ने नेतृत्व किया।
+Zcash के अधिकांश इतिहास में, 2 संगठनों ने नेतृत्व किया।
 
-Electric Coin Company ने 2016 में Zcash लॉन्च किया और core development team के बड़े हिस्से को रोजगार दिया। इसकी निगरानी Bootstrap करता था, जो Zcash के समर्थन के लिए बनाया गया एक nonprofit board था। Zcash Foundation इसके साथ एक स्वतंत्र nonprofit के रूप में काम करती थी, जिसका ध्यान protocol के stewardship और एक स्वतंत्र नोड बनाने पर था। दोनों को funding मुख्यतः block reward के उस हिस्से से मिलती थी जो development के लिए अलग रखा गया था।
+Electric Coin Company ने 2016 में Zcash लॉन्च किया और कोर डेवलपमेंट टीम के अधिकांश सदस्यों को रोज़गार दिया। इसकी देखरेख Bootstrap करता था, जो Zcash को समर्थन देने के लिए बनाया गया एक गैर-लाभकारी बोर्ड था। Zcash Foundation ने इसके साथ एक स्वतंत्र गैर-लाभकारी संगठन के रूप में काम किया, जिसका ध्यान प्रोटोकॉल की देखरेख और एक स्वतंत्र नोड बनाने पर था। दोनों को मुख्य रूप से विकास के लिए अलग रखे गए ब्लॉक (block) रिवॉर्ड के एक हिस्से से फ़ंडिंग मिलती थी।
 
-यह two-pillar संरचना वर्षों तक बनी रही, लेकिन यह उस साझा funding पर और इन दोनों संगठनों के एकमत बने रहने पर निर्भर थी। जैसे-जैसे मूल development funding बदलती गई और उसका दीर्घकालिक भविष्य कम निश्चित होता गया, ongoing work के लिए भुगतान कैसे किया जाए यह प्रश्न अधिक महत्वपूर्ण होता गया। funding का यही प्रश्न आगे हुए कई बदलावों की पृष्ठभूमि में था, और यही एक कारण है कि कुछ टीमें अब बाहरी पूंजी जुटाती हैं जबकि अन्य grants पर निर्भर हैं।
-
-<br/>
+यह दो-स्तंभों वाली संरचना कई वर्षों तक बनी रही, लेकिन यह साझा फ़ंडिंग और दोनों संगठनों के बीच तालमेल पर निर्भर थी। जैसे-जैसे मूल विकास फ़ंडिंग का स्वरूप बदला और उसका दीर्घकालीन भविष्य कम निश्चित होता गया, जारी काम के लिए भुगतान कैसे किया जाए, यह सवाल और गंभीर हो गया। आगे हुए कई बदलावों की पृष्ठभूमि में फ़ंडिंग का यही सवाल था। यही एक वजह है कि अब कुछ टीमें बाहरी पूँजी जुटाती हैं, जबकि दूसरी ग्रांट पर निर्भर रहती हैं।
 
 ## 2026 का पुनर्गठन
 
-जनवरी 2026 में संरचना में तेज बदलाव आया। 7 जनवरी को Electric Coin Company के chief executive Josh Swihart ने X पर घोषणा की कि पूरी कंपनी टीम ने इस्तीफा दे दिया है।
+जनवरी 2026 में संरचना में बड़ा बदलाव आया। 7 जनवरी को Electric Coin Company के मुख्य कार्यकारी Josh Swihart ने X पर घोषणा की कि कंपनी की पूरी टीम ने इस्तीफ़ा दे दिया है।
 
-Bootstrap एक nonprofit था जिसे 2020 में Electric Coin Company के governance के लिए बनाया गया था, जो उसका पूर्ण स्वामित्व वाली subsidiary बन गई थी। कंपनी टीम और इस board के बीच मतभेद समय के साथ बढ़ते गए और कई मुद्दों को छूते थे, जिनमें संगठन की दिशा, development को funding कैसे मिले, और Zashi wallet का भविष्य शामिल था, जिसे टीम बाहरी पूंजी जुटाने के लिए एक private company में ले जाना चाहती थी। Swihart ने इस departure को constructive discharge बताया, जो एक कानूनी शब्द है जिसका अर्थ है कि परिस्थितियाँ इतनी गंभीर रूप से बदल दी गईं कि इस्तीफा देना व्यवहारतः मजबूरी बन गया, और उन्होंने कहा कि board का बहुमत Zcash के mission से असंगत हो गया था।
+Bootstrap 2020 में Electric Coin Company का गवर्नेंस (governance) करने के लिए बनाया गया एक गैर-लाभकारी संगठन था, जो इसकी पूर्ण स्वामित्व वाली सहायक कंपनी बन गई थी। कंपनी की टीम और इस बोर्ड के बीच असहमति समय के साथ बढ़ती गई और कई मुद्दों से जुड़ी थी, जिनमें संगठन की दिशा, विकास के लिए वित्तपोषण कैसे किया जाना चाहिए, और Zashi वॉलेट (wallet) का भविष्य शामिल थे; टीम इसे बाहरी पूंजी जुटाने के लिए एक निजी कंपनी में ले जाना चाहती थी। Swihart ने उनके जाने को रचनात्मक बर्खास्तगी (constructive discharge) बताया—यह एक कानूनी शब्द है, जिसका अर्थ है कि परिस्थितियों को इतनी गंभीरता से बदल दिया गया कि इस्तीफा देना प्रभावी रूप से मजबूरी बन गया—और कहा कि बोर्ड का बहुमत Zcash के मिशन के साथ तालमेल से हट गया था।
 
-निष्पक्षता के लिए कहानी के दूसरे पक्ष का महत्व भी है। Bootstrap ने इस संघर्ष को governance और nonprofit कानूनी compliance का मामला बताया। Zcash के संस्थापक, Zooko Wilcox, ने सार्वजनिक रूप से इस विवाद में नामित board members का बचाव किया और कहा कि उन्होंने वर्षों तक उनके साथ काम किया है और उन्हें उच्च integrity वाले लोग मानते हैं, साथ ही यह भी स्पष्ट किया कि वे स्वयं इस असहमति में किसी एक पक्ष का समर्थन नहीं कर रहे थे।
+निष्पक्षता के लिए विवाद का दूसरा पक्ष भी महत्वपूर्ण है। Bootstrap ने इस टकराव को गवर्नेंस और गैर-लाभकारी संगठनों के कानूनी अनुपालन का मुद्दा बताया। Zcash के संस्थापक Zooko Wilcox ने सार्वजनिक रूप से विवाद में नामित बोर्ड सदस्यों का बचाव किया। उन्होंने कहा कि उन्होंने उनके साथ कई वर्षों तक काम किया था और उन्हें बेहद ईमानदार लोग मानते थे। साथ ही उन्होंने स्पष्ट किया कि वे स्वयं इस असहमति में किसी पक्ष का समर्थन नहीं कर रहे थे।
 
-दो बातें विवादित नहीं थीं। किसी भी पक्ष ने किसी आपराधिक आचरण का आरोप नहीं लगाया, इसलिए यह कानूनी मामला नहीं बल्कि corporate और governance का विवाद था। और स्वयं Zcash network अप्रभावित रहा, यह पूरे समय open source, permissionless, secure, और पूरी तरह operational बना रहा, जिस बात पर Swihart और Wilcox दोनों ने उपयोगकर्ताओं के लिए जोर दिया।
+2 बातें विवाद का विषय नहीं थीं। किसी भी पक्ष ने आपराधिक गतिविधि का आरोप नहीं लगाया, इसलिए यह कानूनी मुक़दमा नहीं, बल्कि कॉर्पोरेट और गवर्नेंस से जुड़ी असहमति थी। और Zcash नेटवर्क पर इसका कोई असर नहीं पड़ा: यह पूरे समय ओपन सोर्स, अनुमति-रहित, सुरक्षित और पूरी तरह चालू रहा। Swihart और Wilcox, दोनों ने उपयोगकर्ताओं के सामने इस बात पर ज़ोर दिया।
 
-इसके बाद पतन नहीं बल्कि पुनर्गठन हुआ। पूर्व कंपनी टीम ने 2026 में बाद में ZODL बनाया, और अलग से Bootstrap के तीन पूर्व board members ने Sovright बनाया। विकास कई स्वतंत्र टीमों में अधिक वितरित रूप में व्यवस्थित हो गया।
+इसके बाद जो हुआ, वह पतन नहीं, बल्कि पुनर्गठन था। कंपनी की पूर्व टीम ने 2026 के बाद के महीनों में ZODL बनाया और, अलग से, Bootstrap के 3 पूर्व बोर्ड सदस्यों ने Sovright बनाया। विकास कई स्वतंत्र टीमों में अधिक वितरित रूप में आगे बढ़ा।
 
-यहाँ वर्णित बयान 7 जनवरी 2026 को X पर Josh Swihart (@jswihart) और Zooko Wilcox (@zooko) द्वारा सार्वजनिक रूप से दिए गए थे, जहाँ मूल पोस्ट पूरी तरह पढ़े जा सकते हैं।
+यहाँ बताए गए बयान 7 जनवरी, 2026 को Josh Swihart (@jswihart) और Zooko Wilcox (@zooko) ने X पर सार्वजनिक रूप से दिए थे। उनकी मूल पोस्ट पूरी पढ़ी जा सकती हैं।
 
-<br/>
+## अब Zcash को कौन बनाता है
 
-## अब Zcash कौन बनाता है
+आज काम स्वतंत्र संगठनों में बँटा है और हर संगठन की ज़िम्मेदारी का हिस्सा स्पष्ट है।
 
-आज काम स्वतंत्र संगठनों में बंटा हुआ है, जिनमें से हर एक एक स्पष्ट हिस्से का मालिक है।
+### 2026 के विभाजन से बने 2 संगठन
 
-### 2026 के विभाजन से निकले दो संगठन
+<div className="hidden md:block">
 
-1. ZODL, यानी Zcash Open Development Lab, पूर्व Electric Coin Company टीम द्वारा बनाया गया और Josh Swihart के नेतृत्व में है। इसने बाहरी निवेशकों से पच्चीस मिलियन डॉलर से अधिक जुटाए और core protocol development पर काम करता है, जिसमें Halo 2 proving system शामिल है जो Zcash के नवीनतम shielded transactions को संचालित करता है, और ZODL wallet पर भी, जो shielded by default mobile wallet है और पहले Zashi कहलाता था। देखें [ZODL](https://zechub.wiki/zcash-organizations/zodl)।
-2. Sovright तीन पूर्व Bootstrap board members द्वारा बनाया गया एक nonprofit है। इसका ध्यान ecosystem के लिए tools और support पर है, और इसने Argos बनाया, जो शुरुआती उपयोगकर्ताओं को एक पुराने, बिना मेंटेन किए गए wallet में फँसी funds वापस पाने में मदद करने वाला tool है। देखें [Sovright](https://zechub.wiki/zcash-organizations/sovright)।
+| संगठन | इसका काम | आगे पढ़ें |
+| --- | --- | --- |
+| **ZODL** | Zcash ओपन डेवलपमेंट लैब, जिसे Electric Coin Company की पूर्व टीम ने बनाया और जिसका नेतृत्व Josh Swihart करते हैं। इसने बाहरी निवेशकों से 25 मिलियन डॉलर से अधिक जुटाए। यह कोर प्रोटोकॉल विकास पर काम करता है, जिसमें Zcash के सबसे नए शील्डेड (shielded) लेनदेन (transaction) को शक्ति देने वाला Halo 2 प्रूविंग सिस्टम और ZODL वॉलेट शामिल हैं। यह वॉलेट डिफ़ॉल्ट रूप से शील्डेड मोबाइल वॉलेट है और पहले Zashi कहलाता था। | [ZODL](/zcash-organizations/zodl) |
+| **Sovright** | Bootstrap के 3 पूर्व बोर्ड सदस्यों द्वारा बनाया गया एक गैर-लाभकारी संगठन। इसका ध्यान इकोसिस्टम के लिए उपकरण (tools) और सहायता पर है। इसने Argos बनाया, जो पुराने और रखरखाव से वंचित वॉलेट में फँसी धनराशि वापस पाने में शुरुआती उपयोगकर्ताओं की मदद करता है। | [Sovright](/zcash-organizations/sovright) |
 
-### Protocol stewardship, research, और नोड software
+</div>
 
-3. Zcash Foundation Zebra को मेंटेन करती है, जो Rust नोड है और पुराने zcashd client के retire होने के साथ network का primary नोड बन रहा है। यह Zcash GitHub organization, z.cash website, और X पर मुख्य Zcash account का stewardship भी करती है, और उन assets में से कुछ को manage करने में मदद के लिए ZecHub के साथ साझेदारी करती है। देखें [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation)।
-4. Shielded Labs स्विट्जरलैंड स्थित एक स्वतंत्र, donation-funded nonprofit है। इसका ध्यान research और long term sustainability पर है, जिसमें network sustainability mechanism शामिल है जो भविष्य के development को fund करता है, और Crosslink का वह काम भी जो Zcash में proof of stake finality जोड़ने पर केंद्रित है, और इसी ने 2026 में Orchard pool vulnerability का पता लगाने वाले security audit को fund किया था। देखें [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs)।
-5. Electric Coin Company इतिहास का हिस्सा बनी हुई है, क्योंकि यही वह संगठन है जिसने 2016 में Zcash बनाया और लॉन्च किया। देखें [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)।
+<div className="md:hidden my-4 space-y-3">
 
-### Scaling और cryptography
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. Project Tachyon एक scaling प्रयास है जिसका नेतृत्व cryptographer Sean Bowe कर रहे हैं। यह wallets के blockchain के साथ sync होने का एक नया तरीका प्रस्तावित करता है, जिसे oblivious synchronization कहा जाता है, जो transactions को छोटा करता है और एक side effect के रूप में Zcash को post-quantum privacy की दिशा में आगे बढ़ाता है। इसका काम [tachyon.z.cash](https://tachyon.z.cash/) पर documented है।
-7. The Valar Group एक cryptography research और engineering lab है जो बड़े पैमाने पर private, post-quantum digital cash के लिए Zcash protocol पर काम कर रही है। यह scaling और quantum work पर Project Tachyon के साथ घनिष्ठ सहयोग करती है। इसके काम के बारे में अधिक जानकारी [valargroup.dev](https://valargroup.dev/) पर है।
+**ZODL**
+
+Zcash ओपन डेवलपमेंट लैब, जिसे Electric Coin Company की पूर्व टीम ने बनाया और जिसका नेतृत्व Josh Swihart करते हैं। इसने बाहरी निवेशकों से 25 मिलियन डॉलर से अधिक जुटाए। यह कोर प्रोटोकॉल विकास पर काम करता है, जिसमें Zcash के सबसे नए शील्डेड लेनदेन को शक्ति देने वाला Halo 2 प्रूविंग सिस्टम और ZODL वॉलेट शामिल हैं। यह वॉलेट डिफ़ॉल्ट रूप से शील्डेड मोबाइल वॉलेट है और पहले Zashi कहलाता था।
+
+[ZODL](/zcash-organizations/zodl)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Sovright**
+
+Bootstrap के 3 पूर्व बोर्ड सदस्यों द्वारा बनाया गया एक गैर-लाभकारी संगठन। इसका ध्यान इकोसिस्टम के लिए उपकरण और सहायता पर है। इसने Argos बनाया, जो पुराने और रखरखाव से वंचित वॉलेट में फँसी धनराशि वापस पाने में शुरुआती उपयोगकर्ताओं की मदद करता है।
+
+[Sovright](/zcash-organizations/sovright)
+
+</div>
+
+</div>
+
+### प्रोटोकॉल की देखरेख, रिसर्च और नोड सॉफ़्टवेयर
+
+<div className="hidden md:block">
+
+| संगठन | इसका काम | आगे पढ़ें |
+| --- | --- | --- |
+| **Zcash Foundation** | Zebra का रखरखाव करता है। यह Rust नोड है, जो पुराने zcashd क्लाइंट के सेवा से हटने के बाद नेटवर्क का मुख्य नोड बन जाएगा। यह Zcash GitHub संगठन, z.cash वेबसाइट और X पर मुख्य Zcash अकाउंट की भी देखरेख करता है। इनमें से कुछ संसाधनों के प्रबंधन में मदद के लिए यह ZecHub के साथ साझेदारी करता है। | [Zcash Foundation](/zcash-organizations/zcash-foundation) |
+| **Shielded Labs** | स्विट्ज़रलैंड में स्थित एक स्वतंत्र, दान से फ़ंड होने वाला गैर-लाभकारी संगठन। इसका ध्यान रिसर्च और दीर्घकालीन स्थिरता पर है। इसमें नेटवर्क की स्थिरता का वह तंत्र भी शामिल है जो भविष्य के विकास के लिए फ़ंड देता है, साथ ही Zcash में प्रूफ ऑफ़ स्टेक फ़ाइनलिटी जोड़ने का Crosslink का काम भी। इसने उस सुरक्षा ऑडिट को फ़ंड किया जिसने 2026 में Orchard पूल की कमज़ोरी का पता लगाया। | [Shielded Labs](/zcash-organizations/shielded-labs) |
+| **Electric Coin Company** | उस संगठन के रूप में इतिहास का हिस्सा बना हुआ है जिसने 2016 में Zcash बनाया और लॉन्च किया। | [Electric Coin Company](/zcash-organizations/electric-coin-company) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Zcash Foundation**
+
+Zebra का रखरखाव करता है। यह Rust नोड है, जो पुराने zcashd क्लाइंट के सेवा से हटने के बाद नेटवर्क का मुख्य नोड बन जाएगा। यह Zcash GitHub संगठन, z.cash वेबसाइट और X पर मुख्य Zcash अकाउंट की भी देखरेख करता है। इनमें से कुछ संसाधनों के प्रबंधन में मदद के लिए यह ZecHub के साथ साझेदारी करता है।
+
+[Zcash Foundation](/zcash-organizations/zcash-foundation)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Shielded Labs**
+
+स्विट्ज़रलैंड में स्थित एक स्वतंत्र, दान से फ़ंड होने वाला गैर-लाभकारी संगठन। इसका ध्यान रिसर्च और दीर्घकालीन स्थिरता पर है। इसमें नेटवर्क की स्थिरता का वह तंत्र भी शामिल है जो भविष्य के विकास के लिए फ़ंड देता है, साथ ही Zcash में प्रूफ ऑफ़ स्टेक फ़ाइनलिटी जोड़ने का Crosslink का काम भी। इसने उस सुरक्षा ऑडिट को फ़ंड किया जिसने 2026 में Orchard पूल की कमज़ोरी का पता लगाया।
+
+[Shielded Labs](/zcash-organizations/shielded-labs)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Electric Coin Company**
+
+उस संगठन के रूप में इतिहास का हिस्सा बना हुआ है जिसने 2016 में Zcash बनाया और लॉन्च किया।
+
+[Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+</div>
+
+</div>
+
+### स्केलिंग और क्रिप्टोग्राफ़ी
+
+<div className="hidden md:block">
+
+| संगठन | इसका काम | आगे पढ़ें |
+| --- | --- | --- |
+| **प्रोजेक्ट Tachyon** | क्रिप्टोग्राफ़र Sean Bowe के नेतृत्व में स्केलिंग की एक पहल। यह ब्लॉकचेन (blockchain) के साथ वॉलेट के सिंक होने का एक नया तरीका प्रस्तावित करती है, जिसे ऑब्लिवियस सिंक्रोनाइज़ेशन कहते हैं। इससे लेनदेन छोटे होते हैं और, इसके अप्रत्यक्ष प्रभाव के रूप में, Zcash पोस्ट-क्वांटम गोपनीयता (privacy) की ओर बढ़ता है। | [tachyon.z.cash](https://tachyon.z.cash/) |
+| **Valar Group** | क्रिप्टोग्राफ़ी रिसर्च और इंजीनियरिंग लैब, जो बड़े पैमाने पर निजी, पोस्ट-क्वांटम डिजिटल कैश के लिए Zcash प्रोटोकॉल पर काम कर रही है। यह स्केलिंग और क्वांटम से जुड़े काम पर प्रोजेक्ट Tachyon के साथ करीबी सहयोग करती है। | [valargroup.dev](https://valargroup.dev/) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**प्रोजेक्ट Tachyon**
+
+क्रिप्टोग्राफ़र Sean Bowe के नेतृत्व में स्केलिंग की एक पहल। यह ब्लॉकचेन के साथ वॉलेट के सिंक होने का एक नया तरीका प्रस्तावित करती है, जिसे ऑब्लिवियस सिंक्रोनाइज़ेशन कहते हैं। इससे लेनदेन छोटे होते हैं और, इसके अप्रत्यक्ष प्रभाव के रूप में, Zcash पोस्ट-क्वांटम गोपनीयता की ओर बढ़ता है।
+
+[tachyon.z.cash](https://tachyon.z.cash/)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Valar Group**
+
+क्रिप्टोग्राफ़ी रिसर्च और इंजीनियरिंग लैब, जो बड़े पैमाने पर निजी, पोस्ट-क्वांटम डिजिटल कैश के लिए Zcash प्रोटोकॉल पर काम कर रही है। यह स्केलिंग और क्वांटम से जुड़े काम पर प्रोजेक्ट Tachyon के साथ करीबी सहयोग करती है।
+
+[valargroup.dev](https://valargroup.dev/)
+
+</div>
+
+</div>
 
 ### क्षेत्रीय और सामुदायिक संगठन
 
-8. Obscura Labs नाइजीरिया में पंजीकृत एक स्वतंत्र संगठन है, जिसका ध्यान अफ्रीका और emerging markets पर है, और जो infrastructure तथा adoption pathways बना रहा है। देखें [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs)।
+<div className="hidden md:block">
+
+| संगठन | इसका काम | आगे पढ़ें |
+| --- | --- | --- |
+| **Obscura Labs** | नाइजीरिया में पंजीकृत एक स्वतंत्र संगठन, जिसका ध्यान अफ़्रीका और उभरते बाज़ारों पर है। यह बुनियादी ढाँचा और इसे अपनाने के रास्ते बना रहा है। | [Obscura Labs](/zcash-organizations/obscura-labs) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Obscura Labs**
+
+नाइजीरिया में पंजीकृत एक स्वतंत्र संगठन, जिसका ध्यान अफ़्रीका और उभरते बाज़ारों पर है। यह बुनियादी ढाँचा और इसे अपनाने के रास्ते बना रहा है।
+
+[Obscura Labs](/zcash-organizations/obscura-labs)
+
+</div>
+
+</div>
 
 ### शिक्षा
 
-9. ZecHub, Zcash के लिए एक decentralized education hub है। community members मिलकर ऐसा content बनाते, validate करते, और बढ़ावा देते हैं जो लोगों को ecosystem समझने और उसमें भाग लेना सीखने में मदद करता है, tutorials, wiki documentation, एक podcast, और एक weekly newsletter के माध्यम से। जो wiki आप अभी पढ़ रहे हैं वह ZecHub का हिस्सा है, और Zcash Foundation कुछ community resources को manage करने में मदद के लिए इसके साथ साझेदारी करती है।
+<div className="hidden md:block">
 
-### Funding
+| संगठन | इसका काम | आगे पढ़ें |
+| --- | --- | --- |
+| **ZecHub** | Zcash के लिए एक डिसेंट्रलाइज़्ड (decentralized) शिक्षा केंद्र। समुदाय के सदस्य ऐसी सामग्री बनाने, सत्यापित करने और प्रचारित करने के लिए साथ काम करते हैं जो लोगों को इकोसिस्टम समझने और उसमें भाग लेना सीखने में मदद करती है। इसमें ट्यूटोरियल, विकि दस्तावेज़, पॉडकास्ट और साप्ताहिक न्यूज़लेटर (newsletter) शामिल हैं। आप अभी जो विकि पढ़ रहे हैं, वह ZecHub का हिस्सा है। समुदाय के कुछ संसाधनों के प्रबंधन में मदद के लिए Zcash Foundation इसके साथ साझेदारी करता है। | [ZecHub क्या है](/start-here/what-is-zechub) |
 
-10. Zcash Community Grants block reward के एक हिस्से से स्वतंत्र contributors और community projects को fund करता है, जिससे core organizations से परे कई टीमों में काम फैलता है। देखें [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)।
-11. Financial Privacy Foundation, Zcash ecosystem और community projects का समर्थन करती है। देखें [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)।
+</div>
 
-ये सभी संगठन open source repositories मेंटेन करते हैं, इसलिए इनके काम को कोई भी पढ़ सकता है, जाँच सकता है, और आगे बढ़ा सकता है। और संगठन पूरी कहानी नहीं हैं। कई महत्वपूर्ण योगदान व्यक्तियों से और grants द्वारा funded contracted companies से आते हैं, केवल core organizations से नहीं। इनके साथ wallet teams, क्षेत्रीय communities, स्वतंत्र developers, और वे निवेशक भी हैं जो protocol बनाए बिना ZEC को hold और support करते हैं। ऊपर दी गई सूची रीढ़ है, पूरी तस्वीर नहीं।
+<div className="md:hidden my-4 space-y-3">
 
-<br/>
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-## एक नए व्यक्ति के रूप में कहाँ से शुरू करें
+**ZecHub**
 
-कौन सा संगठन आपके लिए महत्वपूर्ण है, यह इस पर निर्भर करता है कि आप क्या करना चाहते हैं।
+Zcash के लिए एक डिसेंट्रलाइज़्ड शिक्षा केंद्र। समुदाय के सदस्य ऐसी सामग्री बनाने, सत्यापित करने और प्रचारित करने के लिए साथ काम करते हैं जो लोगों को इकोसिस्टम समझने और उसमें भाग लेना सीखने में मदद करती है। इसमें ट्यूटोरियल, विकि दस्तावेज़, पॉडकास्ट और साप्ताहिक न्यूज़लेटर शामिल हैं। आप अभी जो विकि पढ़ रहे हैं, वह ZecHub का हिस्सा है। समुदाय के कुछ संसाधनों के प्रबंधन में मदद के लिए Zcash Foundation इसके साथ साझेदारी करता है।
 
-1. Zcash का उपयोग करने के लिए आपको एक wallet चाहिए, इसलिए ZODL और उसका wallet एक स्वाभाविक शुरुआती बिंदु हैं।
-2. नोड चलाने या network software को समझने के लिए Zcash Foundation और उसके Zebra नोड की ओर देखें।
-3. किसी project को fund करने या paid work में योगदान देने के लिए Zcash Community Grants की ओर देखें।
-4. research और protocol के भविष्य को follow करने के लिए Shielded Labs, Project Tachyon, और The Valar Group को follow करें।
+[ZecHub क्या है](/start-here/what-is-zechub)
 
-<br/>
+</div>
 
-## सीखना जारी रखें
+</div>
 
-यह wiki आपको और गहराई तक जाने में मदद करने के लिए मौजूद है, इसलिए अगला सबसे अच्छा कदम है इसे पढ़ते रहना। एक नए व्यक्ति के लिए कुछ अच्छे आगे के विषय:
+### फ़ंडिंग
 
-- [ZEC और Zcash क्या हैं](https://zechub.wiki/start-here/what-is-zec-and-zcash) network और coin की बुनियादी बातों के लिए
-- [नए उपयोगकर्ता मार्गदर्शिका](https://zechub.wiki/start-here/new-user-guide) Zcash के उपयोग की पहली चरणबद्ध समझ के लिए
-- [Shielded Pools](https://zechub.wiki/using-zcash/shielded-pools) यह समझने के लिए कि Zcash transactions को private कैसे रखता है
-- [टर्नस्टाइल](https://zechub.wiki/zcash-tech/the-turnstile) यह समझने के लिए कि coin supply सत्यापनयोग्य कैसे बनी रहती है
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) उस shielded pool के बारे में जिसे network अपना रहा है
-- [Network Upgrades](https://zechub.wiki/start-here/network-upgrades) यह समझने के लिए कि समय के साथ Zcash कैसे बदलता है
-- [zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) privacy के पीछे की cryptography के लिए
+<div className="hidden md:block">
 
-हर पेज आगे और links देता है, इसलिए आप अपनी रुचि के अनुसार इस धागे को जितनी दूर चाहें उतनी दूर तक ले जा सकते हैं।
+| संगठन | इसका काम | आगे पढ़ें |
+| --- | --- | --- |
+| **Zcash Community Grants** | ब्लॉक रिवॉर्ड के एक हिस्से से स्वतंत्र योगदानकर्ताओं और सामुदायिक परियोजनाओं को फ़ंड देता है। इससे कोर संगठनों से आगे, कई टीमों में काम फैलता है। | [Zcash Community Grants](/zcash-organizations/zcash-community-grants) |
+| **Financial Privacy Foundation** | Zcash इकोसिस्टम और सामुदायिक परियोजनाओं को समर्थन देता है। | [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation) |
 
-<br/>
+</div>
 
-## आम गलतफहमियाँ
+<div className="md:hidden my-4 space-y-3">
 
-- Zcash किसी एक कंपनी के स्वामित्व या नियंत्रण में नहीं है, कोई एक संगठन अपने दम पर network को बदल या रोक नहीं सकता
-- 2026 के विवाद का network, funds, या privacy पर कोई असर नहीं पड़ा, यह एक संगठनात्मक असहमति थी, और protocol पूरे समय सामान्य रूप से चलता रहा
-- Electric Coin Company को छोड़ने वाली टीम के जाने से Zcash समाप्त नहीं हुआ, काम नए स्वतंत्र संगठनों में स्थानांतरित हो गया
-- कई संगठनों का होना कमजोरी नहीं बल्कि ताकत है, यह single points of failure को हटाता है और project को resilient बनाए रखता है
-- ZEC को hold करना या उसका प्रचार करना, Zcash बनाने के समान नहीं है, निवेशक और evangelists community का हिस्सा हैं लेकिन वे protocol विकसित करने वाली टीमों से अलग हैं
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-<br/>
+**Zcash Community Grants**
 
-## संबंधित पेज
+ब्लॉक रिवॉर्ड के एक हिस्से से स्वतंत्र योगदानकर्ताओं और सामुदायिक परियोजनाओं को फ़ंड देता है। इससे कोर संगठनों से आगे, कई टीमों में काम फैलता है।
 
-- [ZODL](https://zechub.wiki/zcash-organizations/zodl) - पूर्व Electric Coin Company टीम द्वारा बनाया गया development lab
-- [Sovright](https://zechub.wiki/zcash-organizations/sovright) - पूर्व Bootstrap board members द्वारा बनाया गया nonprofit
-- [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) - protocol और Zebra नोड का steward
-- [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) - research और protocol sustainability
-- [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company) - वह कंपनी जिसने 2016 में Zcash लॉन्च किया
-- [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs) - अफ्रीका और emerging markets में infrastructure और adoption
-- [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants) - स्वतंत्र contributors के लिए funding
+[Zcash Community Grants](/zcash-organizations/zcash-community-grants)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Financial Privacy Foundation**
+
+Zcash इकोसिस्टम और सामुदायिक परियोजनाओं को समर्थन देता है।
+
+[Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation)
+
+</div>
+
+</div>
+
+ये सभी संगठन ओपन सोर्स रिपॉज़िटरी का रखरखाव करते हैं, इसलिए कोई भी उनके काम को पढ़ सकता है, जाँच सकता है और उस पर आगे काम कर सकता है। और कहानी सिर्फ़ संगठनों तक सीमित नहीं है। कई महत्वपूर्ण योगदान व्यक्तियों और ग्रांट से फ़ंड होने वाली ठेकेदार कंपनियों की ओर से आते हैं, न कि सिर्फ़ कोर संगठनों से। इनके साथ वॉलेट टीमें, क्षेत्रीय समुदाय, स्वतंत्र डेवलपर और ऐसे निवेशक भी हैं जो प्रोटोकॉल बनाए बिना ZEC को अपने पास रखते हैं और समर्थन करते हैं। ऊपर दी गई सूची इस संरचना की रीढ़ है, पूरी तस्वीर नहीं।
+
+## नए लोगों के लिए कहाँ से शुरुआत करें
+
+आपके लिए कौन-सा संगठन महत्वपूर्ण है, यह इस बात पर निर्भर करता है कि आप क्या करना चाहते हैं।
+
+<div className="hidden md:block">
+
+| अगर आप… | यहाँ देखें |
+| --- | --- |
+| Zcash का उपयोग करना चाहते हैं और वॉलेट ढूँढ़ रहे हैं | ZODL और उसका वॉलेट स्वाभाविक शुरुआती विकल्प हैं |
+| नोड चलाना या नेटवर्क सॉफ़्टवेयर समझना चाहते हैं | Zcash Foundation और उसका Zebra नोड |
+| किसी परियोजना के लिए फ़ंड चाहते हैं या भुगतान वाले काम में योगदान देना चाहते हैं | Zcash Community Grants |
+| रिसर्च और प्रोटोकॉल के भविष्य पर नज़र रखना चाहते हैं | Shielded Labs, प्रोजेक्ट Tachyon और Valar Group |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Zcash का उपयोग करना चाहते हैं और वॉलेट ढूँढ़ रहे हैं**
+
+ZODL और उसका वॉलेट स्वाभाविक शुरुआती विकल्प हैं।
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**नोड चलाना या नेटवर्क सॉफ़्टवेयर समझना चाहते हैं**
+
+Zcash Foundation और उसका Zebra नोड।
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**किसी परियोजना के लिए फ़ंड चाहते हैं या भुगतान वाले काम में योगदान देना चाहते हैं**
+
+Zcash Community Grants।
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**रिसर्च और प्रोटोकॉल के भविष्य पर नज़र रखना चाहते हैं**
+
+Shielded Labs, प्रोजेक्ट Tachyon और Valar Group।
+
+</div>
+
+</div>
+
+## सीखते रहें
+
+यह विकि आपको विषय को और गहराई से समझने में मदद करने के लिए है, इसलिए अगला सबसे अच्छा कदम इसे पढ़ते रहना है। नए लोगों के लिए आगे पढ़ने के कुछ अच्छे विषय:
+
+- [ZEC और Zcash क्या है](/start-here/what-is-zec-and-zcash) नेटवर्क और कॉइन की बुनियादी बातें जानने के लिए
+- [नए उपयोगकर्ताओं की गाइड](/start-here/new-user-guide) Zcash का उपयोग करने की शुरुआती जानकारी के लिए
+- [शील्डेड पूल](/using-zcash/shielded-pools) यह जानने के लिए कि Zcash लेनदेन को निजी कैसे रखता है
+- [टर्नस्टाइल](/zcash-tech/the-turnstile) यह जानने के लिए कि कॉइन की आपूर्ति सत्यापित कैसे बनी रहती है
+- [Ironwood](/zcash-tech/ironwood) उस शील्डेड पूल के बारे में, जिस पर नेटवर्क माइग्रेट कर रहा है
+- [नेटवर्क अपग्रेड](/start-here/network-upgrades) यह जानने के लिए कि Zcash समय के साथ कैसे बदलता है
+- [zk-SNARKs](/zcash-tech/zk-snarks) गोपनीयता के पीछे की क्रिप्टोग्राफ़ी के बारे में
+
+हर पृष्ठ पर आगे के लिंक हैं, इसलिए आप अपनी इच्छा के अनुसार उस विषय को और पढ़ सकते हैं।
+
+## आम ग़लतफ़हमियाँ
+
+- Zcash किसी एक कंपनी के स्वामित्व या नियंत्रण में नहीं है; कोई भी एक संगठन अकेले नेटवर्क को बदल या रोक नहीं सकता
+- 2026 के विवाद का नेटवर्क, धनराशि या गोपनीयता पर कोई असर नहीं पड़ा। यह संगठनों के बीच की असहमति थी और प्रोटोकॉल पूरे समय सामान्य रूप से चलता रहा
+- Electric Coin Company से टीम के जाने का मतलब Zcash का अंत नहीं था; काम नई स्वतंत्र संस्थाओं में चला गया
+- कई संगठनों का होना कमज़ोरी नहीं, ताक़त है। इससे विफलता के एकल बिंदु हटते हैं और परियोजना लचीली बनी रहती है
+- ZEC अपने पास रखना या उसका प्रचार करना, Zcash बनाने जैसा नहीं है। निवेशक और प्रचारक समुदाय का हिस्सा हैं, लेकिन प्रोटोकॉल विकसित करने वाली टीमों से अलग हैं

@@ -2,78 +2,95 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Modifier la page"/>
 </a>
 
+
 # Pretty Good Privacy (PGP)
 
-Pretty Good Privacy (PGP) est un logiciel de cryptographie qui permet des communications sécurisées sur des canaux non sécurisés. PGP utilise une combinaison de chiffrement et de signatures numériques pour garantir que seul le destinataire prévu peut lire un message et que l'expéditeur est bien celui qu'il prétend être.
+Pretty Good Privacy (PGP) est un logiciel cryptographique qui permet de communiquer de manière sécurisée sur des canaux non sécurisés. PGP combine chiffrement et signatures numériques pour garantir que seul le destinataire prévu peut lire un message et que l’expéditeur est bien celui qu’il prétend être.
 
-## Outils disponibles
+> **Connaissez les limites.** PGP chiffre le corps d’un message et ses pièces jointes. Il ne masque ni l’identité de l’expéditeur et du destinataire, ni l’objet du message, et n’offre pas de confidentialité persistante : toute personne qui obtient plus tard votre clé privée peut lire les anciens messages enregistrés sur le disque. Pour les discussions en direct, consultez [Secure Messengers](/privacy-tools/secure-messengers).
 
-Il existe de nombreux outils PGP, mais parmi les plus populaires, on trouve :
+## Outils
 
-* **[GPG](https://gpgtools.org/)** : GPG est une implémentation PGP gratuite et open source disponible pour Windows, macOS et Linux.
-* **[PGPMail](https://www.openpgp.org/software/)** : PGPMail est un client de messagerie PGP commercial disponible pour Windows et macOS.
-* **[Mailvelope](https://www.comparitech.com/blog/information-security/pgp-encryption-gmail/)** : Mailvelope est une extension PGP gratuite et open source pour Gmail et Thunderbird.
+| Outil | Plateforme | Remarques |
+| --- | --- | --- |
+| [GnuPG](https://gnupg.org/) | Linux, macOS, Windows | L’implémentation de référence libre et gratuite. Sur Windows, elle est fournie avec [Gpg4win](https://www.gpg4win.org/) ; sur macOS, avec [GPG Suite](https://gpgtools.org/). |
+| [Thunderbird](https://www.thunderbird.net/) | Windows, macOS, Linux | La prise en charge de OpenPGP est intégrée depuis la version 78 : aucun logiciel supplémentaire n’est donc nécessaire. |
+| [Mailvelope](https://mailvelope.com/) | Chrome, Edge, Firefox | Extension de navigateur gratuite et libre qui ajoute PGP aux services de messagerie Web comme Gmail. |
 
-![Outils PGP](/content-images/44984a75-800a-4f7a-94a5-88827e39b431-c66ef53a2b.webp)
+D’autres options sont répertoriées sur [openpgp.org/software](https://www.openpgp.org/software/).
 
-## Comment générer des clés
+![PGP Tools](/content-images/44984a75-800a-4f7a-94a5-88827e39b431-c66ef53a2b.webp)
 
-Pour utiliser PGP, vous devez générer une paire de clés : comment générer des clés PGP :
+## Générez vos clés
 
-1. Ouvrez votre logiciel PGP.
-2. Cliquez sur le bouton "Generate Key".
-3. Saisissez votre nom et votre adresse e-mail.
-4. Choisissez la longueur de la clé. Plus la clé est longue, plus vos clés seront sécurisées.
-5. Cliquez sur le bouton "Generate".
+PGP fonctionne avec une paire de clés : une **clé publique** que vous partagez et une **clé privée** que vous gardez secrète.
 
-Votre paire de clés PGP sera générée.
+<PointList>
 
-![Générer des clés](/content-images/15721ce1-0a77-4ebe-87f4-33e1455f2a40-7699b1771d.webp)
+<PointItem n="1" title="Ouvrez votre logiciel PGP">
 
-## Comment utiliser PGP pour les e-mails
+Utilisez l’un des outils ci-dessus.
 
-Une fois que vous avez généré une paire de clés PGP, vous pouvez l'utiliser pour chiffrer et déchiffrer des e-mails. Pour chiffrer un e-mail, vous devez connaître la clé publique du destinataire. Vous pouvez ensuite utiliser votre outil PGP pour chiffrer l'e-mail à l'aide de la clé publique du destinataire.
+</PointItem>
 
-L'e-mail chiffré sera illisible pour toute personne ne possédant pas la clé privée du destinataire. Pour déchiffrer l'e-mail, le destinataire peut utiliser sa clé privée pour déchiffrer l'e-mail.
+<PointItem n="2" title="Créez une nouvelle clé">
 
-![E-mail PGP](/content-images/dafb761d-f399-40c9-9323-526ba3bd0bc4-98503ad98b.webp)
+Cliquez sur **Générer une clé**, puis saisissez votre nom et votre adresse e-mail.
+
+</PointItem>
+
+<PointItem n="3" title="Choisissez le type de clé">
+
+Acceptez le choix moderne par défaut (Curve25519) si votre logiciel le propose. Si vous choisissez RSA, utilisez au moins 3072 bits ; 4096 est courant. Une clé plus longue est plus robuste, mais seulement jusqu’à un certain point.
+
+</PointItem>
+
+<PointItem n="4" title="Protégez-la avec une phrase secrète">
+
+Cliquez sur **Générer**. La phrase secrète que vous définissez chiffre votre clé privée sur le disque : choisissez-en une longue et unique.
+
+</PointItem>
+
+</PointList>
+
+![Generate Keys](/content-images/15721ce1-0a77-4ebe-87f4-33e1455f2a40-7699b1771d.webp)
+
+## Utilisez PGP pour vos e-mails
+
+Pour écrire à quelqu’un, vous avez besoin de sa **clé publique**. Votre outil PGP l’utilise pour chiffrer le message, qui devient alors illisible pour toute personne ne possédant pas la **clé privée** du destinataire. Celui-ci le déchiffre à l’aide de sa propre clé privée.
+
+![PGP Email](/content-images/dafb761d-f399-40c9-9323-526ba3bd0bc4-98503ad98b.webp)
+
+### Chiffrez un e-mail
+
+1. Ouvrez votre logiciel PGP et l’e-mail que vous souhaitez chiffrer.
+2. Sélectionnez la clé publique du destinataire.
+3. Cliquez sur **Chiffrer**.
+
+![Encrypt Email](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
+
+![Encryption Flow](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
+
+### Déchiffrez un e-mail
+
+1. Ouvrez votre logiciel PGP et l’e-mail chiffré.
+2. Cliquez sur **Déchiffrer**.
+3. Saisissez votre phrase secrète. Votre clé privée reste dans votre trousseau de clés ; vous ne la collez nulle part.
+
+![Decrypt Email](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
 
 ## Bonnes pratiques
 
-Voici quelques bonnes pratiques pour utiliser PGP :
+- **Gardez votre clé privée en lieu sûr.** C’est l’élément le plus important de la paire. Toute personne qui l’obtient peut lire chaque message chiffré avec votre clé publique.
+- **Protégez-la avec une phrase secrète robuste.** C’est elle qui empêche une personne ayant copié votre fichier de clé de l’utiliser.
+- **Partagez votre clé publique avec des personnes de confiance**, directement ou par l’intermédiaire d’un serveur de clés PGP, et vérifiez son empreinte avec son propriétaire par un autre canal avant de vous y fier.
+- **Créez un certificat de révocation** lors de la création de la clé et conservez-le hors ligne afin de pouvoir retirer la clé si elle est perdue ou volée.
+- **Maintenez votre logiciel à jour.** Les mises à jour corrigent les bogues et les problèmes de sécurité.
 
-* Conservez votre clé privée en lieu sûr. La clé privée est l'élément le plus important de votre paire de clés PGP. Si quelqu'un obtient votre clé privée, il pourra déchiffrer tous les messages qui ont été chiffrés avec votre clé publique.
+![Best Practices 1](/content-images/39a6fae4-a9a1-4061-a97c-4a9b975f6383-eced005c8b.webp)
 
-![Bonnes pratiques 1](/content-images/39a6fae4-a9a1-4061-a97c-4a9b975f6383-eced005c8b.webp)
+![Best Practices 2](/content-images/6c15d6bb-556b-4ff5-b647-3363c8cbb8fd-50ca49a070.webp)
 
-![Bonnes pratiques 2](/content-images/6c15d6bb-556b-4ff5-b647-3363c8cbb8fd-50ca49a070.webp)
+## Où PGP apparaît dans Zcash
 
-* Partagez votre clé publique avec des personnes en qui vous avez confiance. Vous pouvez partager votre clé publique en la leur envoyant directement, ou en la téléversant sur un serveur de clés PGP.
-* Utilisez des mots de passe robustes pour votre trousseau de clés PGP. Votre trousseau de clés PGP est un fichier qui stocke vos clés PGP. Il est important d'utiliser un mot de passe robuste pour protéger ce fichier.
-* Gardez votre logiciel PGP à jour. Les logiciels PGP sont constamment mis à jour pour corriger des bugs et améliorer la sécurité. Il est important de maintenir votre logiciel à jour pour vous assurer que vous utilisez les dernières fonctionnalités de sécurité.
-
-## Comment chiffrer un e-mail avec PGP
-
-* Ouvrez votre logiciel PGP.
-* Ouvrez l'e-mail que vous souhaitez chiffrer.
-* Cliquez sur le bouton "Encrypt".
-* Saisissez la clé publique du destinataire.
-* Cliquez sur le bouton "Encrypt".
-* L'e-mail sera chiffré.
-
-![Chiffrer un e-mail](/content-images/a06cd9da-8bc8-45e0-ae2b-83e45aa8163e-6edd4a03ea.webp)
-
----
-
-![Flux de chiffrement](/content-images/da1499e9-fc87-46b2-93ed-28d43cf1fd86-86fdc87d10.webp)
-
-## Comment déchiffrer un e-mail avec PGP
-
-* Ouvrez votre logiciel PGP.
-* Ouvrez l'e-mail chiffré.
-* Cliquez sur le bouton "Decrypt".
-* Saisissez votre clé privée.
-* Cliquez sur le bouton "Decrypt".
-* L'e-mail sera déchiffré.
-
-![Déchiffrer un e-mail](/content-images/beae714c-020f-4c1e-aa4f-3dd9430670cc-1e9d38f1ef.webp)
+PGP sert également à signer certaines versions logicielles de Zcash. Le [guide de vérification](/guides/verifying-zcash-releases) explique comment vérifier une signature GPG avant de lancer un téléchargement.

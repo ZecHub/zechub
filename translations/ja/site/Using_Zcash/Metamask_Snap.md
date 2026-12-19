@@ -1,161 +1,110 @@
 # MetaMask Zcash Snap 統合ガイド
 
-完全な手順と視覚的な解説については、こちらの[**YouTubeガイド**](https://www.youtube.com/watch?v=UJh9Ilkohdw)をご覧ください。 
+MetaMask内から、プライベート（private）でシールドされた（shielded）ZECを利用できます。ChainSafeが開発し、Hackenの監査を受け、公式のMetaMaskスナップディレクトリに掲載されているZcash Snapを使うと、既存のウォレット（wallet）にZcashアカウントを追加できます。別途Zcashソフトウェアを用意する必要はありません。
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/UJh9Ilkohdw"
-    title="How to use ZEC on Metamask"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
+<div>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="MetamaskでZECを使う方法"></iframe>
 </div>
-     
 
-MetaMaskは現在、**シールドされた Zcash（ZEC）**を**ChainSafe開発のZcash Snap**を通じてサポートしており、ブラウザーのウォレット（wallet）からプライベートなZECを直接送信、受信、管理できます。**Hacken**による監査を受け、**公式のMetaMask Snaps Directory**に掲載されているため、必要なのはMetaMaskとSnapのみで、別途Zcashソフトウェアは不要です。
+## 始める前に
 
----
+- **デスクトップにMetaMaskをインストールします。** Snapsに対応するよう、Chrome、Edge、またはFirefox用の拡張機能を[最新バージョン](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en)にします。
+- **リカバリーフレーズをバックアップします。** Snapは、MetaMaskアカウントからZcashキーを導出します。
+- **安定した接続を用意します。** ウォレットをZcashネットワークと同期する必要があります。
+- **資金を用意します。** ZECとスワップ（swap）するETH、または取引所（exchange）から出金したZECを用意します。
 
-## **前提条件**
+> **リカバリーフレーズを保護してください。** リカバリーフレーズはETHとZECの両方を管理します。
 
+## 1. Zcash Snapをインストールする
 
-> [**MetaMask拡張機能**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/)（デスクトップのみ）- Chrome、Edge、またはFirefox。  
-> MetaMaskアカウント - シードフレーズ（seed phrase）を安全に保管してください。SnapはそこからZcashキーを導出します。  
-> 安定したインターネット接続 - Zcashネットワークと同期するために必要です。  
-> 資金 - ZECとスワップするためのETH、または取引所（exchange）から入手したZEC。
+1. [MetaMaskスナップディレクトリ](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/)を開きます。
+2. ChainSafeが公開している**Zcash Shielded Wallet**（**WebZjs Zcash Snap**としても掲載されています）を探します。
+3. **MetaMaskに追加**をクリックします。
+4. 権限を確認して承認します：**Zcashアカウントの管理**と**デバイス上のデータの保存**。
 
-> **ヒント：** MetaMaskリカバリーフレーズはETHとZECの両方を管理するため、保護してください。
+![Installing the Zcash Snap from the MetaMask Snaps Directory](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
----
+## 2. ネットワークを追加する（任意）
 
-## **1. Zcash Snapをインストールする**
+ネットワークの追加は任意です。追加すると、MetaMaskネットワークの詳細とエクスプローラーへのリンクを利用できます。MetaMaskで**ネットワークを追加**を選択し、以下の値を入力します。
 
-1. [**MetaMask Snaps Directory**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/)にアクセスします。  
-2. [**「Zcash Shielded Wallet」**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/)または[**「WebZjs Zcash Snap」**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/)を検索します。  
-3. **Install/Add to MetaMask**をクリックします。
-4. 次のような権限を承認します。
-   ```
-      Manage Zcash accounts 
-      Store data on your device
-   ```
+**BNB Smart Chain**
 
-![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+| フィールド | 値 |
+| --- | --- |
+| 名前 | BNB Smart Chain |
+| RPC URL | `https://bsc-dataseed.binance.org` |
+| チェーンID（Chain ID） | 56 |
+| シンボル | BNB |
+| ブロックエクスプローラー（block explorer） | `https://bscscan.com` |
 
+![Adding a custom network in MetaMask](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
 
----
+**Zcash Mainnet**
 
-## **2. （任意）Zcashネットワークを追加する**
+| フィールド | 値 |
+| --- | --- |
+| 名前 | Zcash Mainnet |
+| RPC URL | `https://zjs.zec.rocks` |
+| シンボル | ZEC |
 
-MetaMaskで**Add Network**を選択し、以下を入力します。
+`https://zjs.zec.rocks`は、zec.rocks（@emersonian）が運営するWebZjs互換の（gRPC-web）lightwalletdサーバーです。テストネットでは`https://zjs.zec.rocks/testnet`を使用してください。WebZjsウェブウォレットを自分でホストする場合は、この値を`LIGHTWALLETD_PROXY`に設定してください。
 
-**BNB SmartChain**の場合：
-```markdown
--  Name: BNB Smart Chain
--  RPC URL: https://bsc-dataseed.binance.org
--  Chain ID: 56
--  Symbol: BNB
--  Block Explorer URL: https://bscscan.com
-```
-これにより、ネットワーク情報とエクスプローラーへのリンクが有効になります。
-![Add-a-custom-Net....](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
+## 3. WebZjsウォレットに接続する
 
-**Zcash Mainnet**の場合：
-```markdown
-- Name: Zcash Mainnet  
-- RPC URL: https://zjs.zec.rocks 
-- Symbol: ZEC
-```
-`https://zjs.zec.rocks`は、[zec.rocks](https://zec.rocks)（@emersonian）が運営するWebZjs互換の（gRPC-web）lightwalletdサーバーです。テストネットには`https://zjs.zec.rocks/testnet`を使用してください。WebZjsウェブウォレットを自分で運用する場合は、これを`LIGHTWALLETD_PROXY`として設定します。
+1. [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev)にアクセスします。
+2. **MetaMask Snapに接続**をクリックします。
 
----
+![WebZjs wallet connection screen](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
-## **3. ChainSafe WebZjs Walletに接続する**
+3. MetaMaskで接続を承認します。
+4. アカウントの概要を確認します。概要にはユニファイドアドレスと公開型（transparent）アドレスが表示されます。
+5. ウォレットを使う前に、同期が完了するまで待ちます。
 
-1. [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev)にアクセスします。  
-2. **Connect MetaMask Snap**をクリックします。  
+![Account summary with Unified and Transparent addresses](/content-images/r17c_Mhdel-f4963826d5.webp)
 
-![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+## 4. ウォレットに資金を入れる
 
-3. 接続を承認します。  
-4. 以下を含むZcashアカウントの概要を確認します。
-   - 統合アドレス（address）と公開型アドレス
+- **ETHをZECにスワップします。** LeoDexなどのサービスを利用し、ZECをシールドされたアドレス（address）に送ります。
+- **取引所から出金します。** 購入したZECをWebZjsのシールドされたアドレスに送ります。
 
-![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
+![Swapping ETH for ZEC with LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
+> **シールドされた状態を保ちましょう。** プライバシー（privacy）を完全に保つには、シールドされたアドレスを使用してください。
 
-5. 同期が完了するまで待ちます。
+## 5. ZECを送受信する
 
+1. WebZjsで**残高を送金**を開きます。
+2. **送信先のシールドされたアドレス**と**金額**を入力します。
 
+![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
+3. MetaMaskで署名してトランザクション（transaction）を確定します。
 
----
+受け取った資金は、トランザクションが確定するとWebZjsに表示されます。
 
-## **4. ウォレットに資金を入れる**
+## 6. 確認とトラブルシューティング
 
-> **ETHをZECへスワップ** - **LeoDex**などのサービスを使用し、シールドされたアドレスへ送信します。  
-> **取引所からの出金** - 購入したZECをWebZjsのシールドされたアドレスへ出金します。  
+MetaMaskにはZECが直接表示されないため、残高の更新は**WebZjs**で確認してください。問題が発生した場合は、以下を確認します。
 
-![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
+- 公式のChainSafe Snapをインストールしたことを確認します。
+- ネットワーク設定が正しいことを確認します。
+- アドレスの形式が正しいことを確認します。
+- 必要に応じて、**Snapに接続**から再接続します。
 
+> **セキュリティのヒント。** 監査済みのChainSafe Snapのみをインストールし、権限を承認する前に確認してください。
 
-> => **完全なプライバシー（privacy）**のため、シールドされた（z）アドレスを使用してください。
+## 7. アドレスの構成要素を確認する
 
----
+1. **受取**セクションを開きます。ユニファイドアドレスがデフォルトで表示されます。
+2. コピーして、[ZecBlock](https://zecblock.com)の検索バーに貼り付けます。
+3. エクスプローラーには、ユニファイドアドレスの各構成要素、すなわち**Orchard**、**Sapling**、および**公開型**アドレスが表示されます。
 
-## **5. ZECを送受信する**
+![Unified Address components in the block explorer](/content-images/SyPR2f2_gg-3907c5bf58.webp)
 
-1. **WebZjs**で**Transfer Balance**に移動します。  
-2. 以下を入力します。
-```
-   - Shielded recipient address  
-   - Amount
-```
-   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
+## 知っておくと便利なこと
 
-4. MetaMaskでトランザクション（transaction）を確認します（トランザクションに署名します）。  
-5. 受け取った資金は、確認後にWebZjsに表示されます。
-
----
-
-## **6. 確認／トラブルシューティング**
-
-> 更新された残高は**WebZjs**で確認してください（**MetaMaskはZECを直接上場していません**）。  
-> 問題が発生した場合：
-  ```
-  - Confirm you have the official ChainSafe Snap.  
-  - Check correct network settings.  
-  - Ensure correct address format.  
-  - Reconnect via **Connect Snap** if needed.
-  ``` 
-
-> **セキュリティのヒント：** 監査済みの**ChainSafe Snap**のみをインストールし、承認前に権限を確認してください。
-
----
-
-## **7. アドレスの構成要素を確認する**
-
-1. **Receive**セクションに移動します。統合アドレスがデフォルトで表示されます。  
-2. 統合アドレスをコピーし、[Zcash ブロック（block）エクスプローラー](https://mainnet.zcashexplorer.app/)にアクセスします。  
-3. 検索バーに統合アドレスを貼り付けます。  
-4. 次の内容を含む、統合アドレスのすべての構成要素が表示されます。
-``` 
-   Orchard Address  
-   Sapling Address  
-   Transparent Address
-``` 
-
-![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
-
-
-
----
-
-## **補足事項**
-
-> [**最新のMetaMaskバージョン**](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en)を使用してください。公開リリースではSnapsがサポートされています。  
-> シールドされたProof（proof）には時間がかかる場合があります。WebAssemblyがブラウザー内で計算を処理します。  
-> 復元は簡単です。MetaMaskとSnapをインストールしてから、既存のシードをインポートしてください。  
-> Snapはデフォルトで**シールドされたZEC**を使用し、公開型アドレスは**主な対象ではありません**。  
-> トランザクションの確認には、[mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app)を使用してください。
+- シールドされたプルーフ（proof）の生成には少し時間がかかることがあります。WebAssemblyはブラウザー内で計算を実行します。
+- 復元は簡単です。MetaMaskとSnapをインストールし、既存のシードフレーズをインポートしてください。
+- Snapは、デフォルトでシールドされたZECを使用します。公開型アドレスは主な用途ではありません。
+- トランザクションを確認するには[zecblock.com](https://zecblock.com)を使用してください。

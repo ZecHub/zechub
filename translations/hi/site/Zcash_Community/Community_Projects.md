@@ -1,6 +1,6 @@
 # सामुदायिक परियोजनाएँ
 
-Zcash समुदाय और व्यापक zero-knowledge पारिस्थितिकी तंत्र द्वारा बनाए गए टूल, वॉलेट, एप्लिकेशन, लाइब्रेरी और पहलों को खोजें।
+Zcash समुदाय और व्यापक ज़ीरो-नॉलेज (zero-knowledge) इकोसिस्टम द्वारा बनाए गए उपकरण, वॉलेट, एप्लिकेशन, लाइब्रेरी और इकोसिस्टम पहलों को खोजें।
 
 ---
 
@@ -11,7 +11,7 @@ Zcash वैश्विक समुदाय द्वारा बनाई �
 [देखें](https://github.com/massadoptionorg/My-First-Zcash)
 
 ### ZECPublish
-सेंसरशिप-प्रतिरोधी, Zcash blockchain-संचालित सोशल मीडिया। इसमें Zcash उपयोगकर्ताओं की एक निर्देशिका और एक अनाम संदेश बोर्ड शामिल है।  
+सेंसरशिप-प्रतिरोधी, Zcash ब्लॉकचेन-संचालित सोशल मीडिया। इसमें Zcash उपयोगकर्ताओं की निर्देशिका और एक गुमनाम संदेश बोर्ड शामिल है।  
 (साइट सितंबर 2026 से वर्तमान में ऑफ़लाइन है।)
 
 ### ZK Radio
@@ -23,180 +23,189 @@ Zcash समुदाय को जानकारी देने, शिक्
 [देखें](https://zshieldher.com/)
 
 ### ZecForge
-ऑनबोर्डिंग, क्रिएटर विकास और सामग्री वितरण पर केंद्रित Zcash पारिस्थितिकी तंत्र के लिए क्रिएटर फोर्ज।  
+ऑनबोर्डिंग, क्रिएटर विकास और सामग्री वितरण पर केंद्रित Zcash इकोसिस्टम के लिए क्रिएटर फोर्ज।  
 [देखें](https://x.com/zec_forge)
 
 ### Mastering Zcash वीडियो श्रृंखला
-Zcash तकनीक, क्रिप्टोग्राफी, अर्थशास्त्र और शासन को कवर करने वाली व्यापक शैक्षिक श्रृंखला।  
+Zcash प्रौद्योगिकी, क्रिप्टोग्राफी, अर्थशास्त्र और गवर्नेंस को कवर करने वाली व्यापक शैक्षिक श्रृंखला।  
 [देखें](https://www.youtube.com/watch?v=YWUzh_VtrR8)
 
 ### Zcast
-नवीनतम पारिस्थितिकी तंत्र अपडेट के साथ स्पेनिश-भाषा का Zcash पॉडकास्ट।  
+नवीनतम इकोसिस्टम अपडेट के साथ स्पेनिश-भाषा का Zcash पॉडकास्ट।  
 [देखें](https://www.youtube.com/@ZcastEsp)
 
-### Zero-knowledge Audiovisual Club (ZKAV)
-गोपनीयता-प्रथम ऑडियोविज़ुअल सामूहिक जो ओपन-सोर्स और विकेंद्रीकृत तकनीकी समुदाय के आयोजनों के लिए प्रशिक्षण देता है, सह-निर्माण करता है और स्वैच्छिक AV सहायता प्रदान करता है।  
+### ज़ीरो-नॉलेज ऑडियोविज़ुअल क्लब (ZKAV)
+गोपनीयता-प्रथम ऑडियोविज़ुअल सामूहिक, जो ओपन-सोर्स और डिसेंट्रलाइज़्ड तकनीकी समुदाय आयोजनों के लिए प्रशिक्षण देता है, सह-निर्माण करता है और स्वयंसेवी AV सहायता प्रदान करता है।  
 [देखें](https://zkav.club/)
 
-### Zcash Network School
-नए Zcash उपयोगकर्ताओं और डेवलपर्स के लिए संरचित शैक्षिक सामग्री।  
-[फ़ोरम](https://forum.zcashcommunity.com/t/zcash-network-school/55269)
+### Zcash नेटवर्क स्कूल
+नए Zcash उपयोगकर्ताओं और डेवलपर के लिए संरचित शैक्षिक सामग्री।  
+[फोरम](https://forum.zcashcommunity.com/t/zcash-network-school/55269)
 
 ### Zectastic
 Zcash-थीम वाले गेम और लाइव सामुदायिक आयोजनों वाली इंटरैक्टिव साइट।  
 [देखें](https://zectastic.com/)
 
-### ZEC App
-मोबाइल एप्लिकेशन जो ZEC समाचार, सामुदायिक गतिविधि, नेटवर्क जानकारी, वॉलेट, एक्सचेंज और पारिस्थितिकी तंत्र संसाधनों को एक स्थान पर एकत्रित करता है।  
-[फ़ोरम](https://forum.zcashcommunity.com/t/zec-app-is-coming-soon/56605)
+### ZEC ऐप
+मोबाइल एप्लिकेशन जो ZEC समाचार, सामुदायिक गतिविधि, नेटवर्क जानकारी, वॉलेट, एक्सचेंज और इकोसिस्टम संसाधनों को एक स्थान पर एकत्र करता है।  
+[फोरम](https://forum.zcashcommunity.com/t/zec-app-is-coming-soon/56605)
 
-### PGPZ Community
-Zcash के लिए Pretty Good Policy (PGPZ) का सामुदायिक केंद्र, जो गोपनीयता-संरक्षित डिजिटल नकद, व्यावहारिक अनुपालन और Zcash की सार्वजनिक-हितकारी भूमिका पर केंद्रित Washington D.C. नीति पहल है।  
+### PGPZ समुदाय
+Zcash के लिए Pretty Good Policy (PGPZ) का सामुदायिक केंद्र, जो गोपनीयता-संरक्षित डिजिटल नकदी, व्यावहारिक अनुपालन और Zcash की जनहित भूमिका पर केंद्रित Washington D.C. नीति पहल है।  
 [देखें](https://community.pgpz.org/)
 
 ### Gleyo
-Zcash समुदायों, Web3 परियोजनाओं और Web2 संगठनों के लिए डिज़ाइन किया गया समुदाय सहभागिता और पुरस्कार मंच। यह quests, चैट और पुरस्कारों के माध्यम से समुदायों को सदस्यों को ऑनबोर्ड करने और उनसे जुड़ने में मदद करता है, साथ ही उपयोगकर्ताओं को निजी shielded ZEC कमाने और निकालने की सुविधा देता है।  
+Zcash समुदायों, Web3 परियोजनाओं और Web2 संगठनों के लिए डिज़ाइन किया गया सामुदायिक सहभागिता और पुरस्कार प्लेटफ़ॉर्म। यह समुदायों को क्वेस्ट, चैट और पुरस्कारों के माध्यम से सदस्यों को ऑनबोर्ड करने और उनसे जुड़ने में मदद करता है, साथ ही उपयोगकर्ताओं को निजी शील्डेड ZEC अर्जित और निकालने देता है।  
 [देखें](https://gleyo.app/)
 
-### Zcash Grants Hub
-सामुदायिक-केंद्रित grants डैशबोर्ड, जिसे Zcash grants को खोजने, ट्रैक करने और समीक्षा करने की प्रक्रिया सरल बनाने के लिए डिज़ाइन किया गया है। यह Zcash Community Grants GitHub रिपॉज़िटरी से लाइव डेटा लेकर grant आवेदन, माइलस्टोन, बजट, चर्चाएँ और एनालिटिक्स को एक स्थान पर लाता है। मंच का उद्देश्य आवेदकों, समिति सदस्यों और सामुदायिक समीक्षकों के लिए अधिक स्पष्ट और उपयोगकर्ता-अनुकूल अनुभव प्रदान करना है।  
-[देखें](https://staging.zgrantshub.com/)
+### Zcash ग्रांट हब
+सामुदायिक-केंद्रित ग्रांट डैशबोर्ड, जो Zcash ग्रांट को खोजने, ट्रैक करने और समीक्षा करने की प्रक्रिया को सरल बनाने के लिए डिज़ाइन किया गया है। यह Zcash Community Grants GitHub रिपॉज़िटरी से लाइव डेटा लेकर ग्रांट आवेदन, माइलस्टोन, बजट, चर्चा और एनालिटिक्स को एक स्थान पर लाता है। प्लेटफ़ॉर्म का उद्देश्य आवेदकों, समिति सदस्यों और सामुदायिक समीक्षकों के लिए अधिक स्पष्ट और उपयोगकर्ता-अनुकूल अनुभव प्रदान करना है।  
+[देखें](https://zgrantshub.com/)
+
+### ZEC गाइड
+Zcash के लिए निःशुल्क, सरल अंग्रेज़ी शुरुआती गाइड: ZEC क्या है, वॉलेट, खरीदना, शील्डिंग और एड्रेस प्रकार। स्वतंत्र और अनौपचारिक। ECC या Zcash Foundation से संबद्ध नहीं।  
+[देखें](https://zec.guide/)
 
 ---
 
-## वॉलेट और भुगतान टूल
+## वॉलेट और भुगतान उपकरण
 
 ### CipherPay
-इंटरनेट के लिए निजी भुगतान। गैर-कस्टोडियल, बिना KYC। व्यापारी shielded पतों पर सीधे ZEC प्राप्त करते हैं।  
+इंटरनेट के लिए निजी भुगतान। नॉन-कस्टोडियल, कोई KYC नहीं। व्यापारी सीधे शील्डेड एड्रेस पर ZEC प्राप्त करते हैं।  
 [देखें](https://www.cipherpay.app/en)
 
 ### eZcash
-autoshielding समर्थन वाला, उपयोग में आसान, पूर्ण-विशेषताओं से युक्त मल्टीप्लेटफ़ॉर्म Zcash वॉलेट।  
+ऑटोशील्डिंग समर्थन वाला उपयोग में आसान, पूर्ण-विशेषताओं वाला मल्टीप्लेटफ़ॉर्म Zcash वॉलेट।  
 [देखें](https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App)
 
-### Nozy Wallet
-Orchard-प्रथम Zcash वॉलेट, जो zebrad और lightwalletd के लिए बनाया गया है। पूर्णतः shielded भेजने/प्राप्त करने, सुरक्षित स्थानीय key प्रबंधन और Ironwood (NU6.3) notes तथा Orchard-से-Ironwood माइग्रेशन का समर्थन करता है। उपयोगकर्ता-सामना करने वाले भुगतान प्रवाहों के लिए transparent पते अस्वीकार किए जाते हैं।  
+### Nozy वॉलेट
+Orchard-प्रथम Zcash वॉलेट, जो zebrad और lightwalletd के लिए बनाया गया है। पूर्णतः शील्डेड भेजने/प्राप्त करने, सुरक्षित स्थानीय की प्रबंधन और Ironwood (NU6.3) नोट तथा Orchard-से-Ironwood माइग्रेशन का समर्थन करता है। उपयोगकर्ता-सामने भुगतान प्रवाह के लिए ट्रांसपेरेंट एड्रेस अस्वीकार किए जाते हैं।  
 [देखें](https://github.com/LEONINE-DAO/Nozy-wallet)
 
 ### Overpay.com
-भुगतान गेटवे जो उपयोगकर्ताओं को वास्तविक दुनिया की खरीदारी में shielded ZEC खर्च करने देता है (वर्तमान में alpha में)।  
+भुगतान गेटवे जो उपयोगकर्ताओं को वास्तविक दुनिया की खरीदारी में शील्डेड ZEC खर्च करने देता है (वर्तमान में अल्फा में)।  
 [देखें](https://overpay.com)
 
 ### ZcashToCash
-ZcashToCash (zcashto.cash) — Peer के माध्यम से Cash App, Chime, Monzo, Revolut, Venmo या Zelle के लिए ZEC। ZEC को USDC (NEAR) में बदला जाता है, फिर Base पर एक Peer ऑर्डर taker द्वारा fiat भुगतान सिद्ध करने के बाद USDC जारी करता है। Taker को भुगतान-ऐप उपयोगकर्ता नाम दिखता है। न CEX, न ही एस्क्रो में ZEC।  
+ZcashToCash (zcashto.cash) — Peer के माध्यम से ZEC से Cash App, Chime, Monzo, Revolut, Venmo या Zelle। ZEC को USDC (NEAR) में बदला जाता है, फिर Base पर Peer ऑर्डर, लेने वाला फिएट भुगतान साबित करने के बाद USDC जारी करता है। लेने वाले को भुगतान-ऐप उपयोगकर्ता नाम दिखाई देता है। यह CEX नहीं है, न ही एस्क्रो में ZEC है।  
 [देखें](https://zcashto.cash/)
 
-### Zafu Wallet
-Zcash और Penumbra के लिए ओपन-सोर्स गोपनीयता वॉलेट। client-side proving, सत्यापित light-client आर्किटेक्चर, cold signing, FROST multisig और डिवाइस से कोई view key बाहर न जाने वाला ब्राउज़र एक्सटेंशन।  
+### Zafu वॉलेट
+Zcash और Penumbra के लिए ओपन-सोर्स गोपनीयता वॉलेट। क्लाइंट-साइड प्रूविंग, सत्यापित लाइट क्लाइंट आर्किटेक्चर, कोल्ड साइनिंग, FROST मल्टीसिग और डिवाइस से कोई व्यू की बाहर न जाने वाला ब्राउज़र एक्सटेंशन।  
 [देखें](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
 
 ### ZGo
-Zcash Register जो विक्रेताओं और व्यापारियों को Zcash भुगतान स्वीकार करने देता है।  
+Zcash रजिस्टर, जो विक्रेताओं और व्यापारियों को Zcash भुगतान स्वीकार करने देता है।  
 [देखें](https://zgo.cash)
 
 ### Zimppy
-Zcash के लिए Machine Payment Protocol (MPP)। AI agents और स्वचालित machine-to-machine कार्यप्रवाहों के लिए डिज़ाइन किया गया। पूर्णतः shielded Orchard भुगतानों का समर्थन करता है।  
+Zcash के लिए मशीन भुगतान प्रोटोकॉल (MPP)। AI एजेंट और स्वचालित मशीन-से-मशीन कार्यप्रवाह के लिए डिज़ाइन किया गया। पूर्णतः शील्डेड Orchard भुगतान का समर्थन करता है।  
 [देखें](https://zimppy.xyz/)
 
-### Dizzy Wallet
-Discord bot जो Zcash लेन-देन तक निर्बाध और सुरक्षित पहुँच प्रदान करता है।  
+### Dizzy वॉलेट
+Discord बॉट, जो Zcash लेनदेन तक निर्बाध और सुरक्षित पहुँच प्रदान करता है।  
 [देखें](https://forum.zcashcommunity.com/t/dizzy-wallet-a-dedicated-zcash-wallet-for-discord/43988)
 
 ### ZODL
-ZODL (पूर्व में Zashi) का प्रमुख Zcash वॉलेट। iOS और Android पर उपलब्ध। shielded ZEC और NU7 coinholder मतदान का समर्थन करता है।  
+ZODL का प्रमुख Zcash वॉलेट (पूर्व में Zashi)। iOS और Android पर उपलब्ध। शील्डेड ZEC और NU7 कॉइनहोल्डर मतदान का समर्थन करता है।  
 [देखें](https://zodl.com/)
 
-### Noir Wallet
-सरल और निजी ZEC लेन-देन के लिए डिज़ाइन किया गया गोपनीयता-केंद्रित Zcash वॉलेट।  
-[फ़ोरम](https://forum.zcashcommunity.com/t/first-look-at-noir-wallet/55667)
+### Noir वॉलेट
+सरल और निजी ZEC लेनदेन के लिए डिज़ाइन किया गया गोपनीयता-केंद्रित Zcash वॉलेट।  
+[फोरम](https://forum.zcashcommunity.com/t/first-look-at-noir-wallet/55667)
 
 ### ZecVault
-Zcash shielded लेन-देन पर बना लक्ष्य-आधारित बचत वॉलेट।  
-[फ़ोरम](https://forum.zcashcommunity.com/t/zecvault-a-goal-based-savings-wallet-built-on-zcash-shielded-transactions/55464)
+Zcash शील्डेड लेनदेन पर निर्मित लक्ष्य-आधारित बचत वॉलेट।  
+[फोरम](https://forum.zcashcommunity.com/t/zecvault-a-goal-based-savings-wallet-built-on-zcash-shielded-transactions/55464)
 
 ### Zkool
-YWallet का उत्तराधिकारी। वर्तमान shielded pool, Ironwood का समर्थन करता है।  
-[फ़ोरम](https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139)
+YWallet का उत्तराधिकारी। वर्तमान शील्डेड पूल, Ironwood का समर्थन करता है।  
+[फोरम](https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139)
 
 ### MonteZecret
-Rust में लिखा गया Zcash के लिए प्रायोगिक हल्का desktop वॉलेट।  
-[फ़ोरम](https://forum.zcashcommunity.com/t/montezecret-a-desktop-wallet-for-zcash-in-rust-instead-of-tweets/56164)
+Zcash के लिए Rust में लिखा प्रायोगिक हल्का डेस्कटॉप वॉलेट।  
+[फोरम](https://forum.zcashcommunity.com/t/montezecret-a-desktop-wallet-for-zcash-in-rust-instead-of-tweets/56164)
 
 ### Gem Wallet
-मल्टी-चेन, ओपन-सोर्स, self-custodial वॉलेट जो ZEC भेजने, प्राप्त करने और swap करने का समर्थन करता है।  
+मल्टी-चेन, ओपन-सोर्स, सेल्फ-कस्टोडियल वॉलेट जो ZEC भेजने, प्राप्त करने और स्वैप करने का समर्थन करता है।  
 [देखें](https://gemwallet.com/)
 
 ### TIPZ
-लाइव गैर-कस्टोडियल tipping मंच, जहाँ हर टिप shielded ZEC के रूप में पहुँचती है। NEAR Intents के माध्यम से cross-chain on-ramps का समर्थन करता है।  
+लाइव नॉन-कस्टोडियल टिपिंग प्लेटफ़ॉर्म, जहाँ हर टिप शील्डेड ZEC के रूप में आती है। NEAR Intents के माध्यम से क्रॉस-चेन ऑन-रैंप का समर्थन करता है।  
 [देखें](https://tipz.cash/)
 
 ### CYZE
-सहयोगी वॉलेट और समन्वय मंच जो टीम के कई सदस्यों को shielded Zcash फंड साथ मिलकर प्रबंधित करने देता है। यह FROST threshold signatures का उपयोग करता है, जिससे समूह किसी एक प्रतिभागी को वॉलेट का पूर्ण नियंत्रण दिए बिना सामूहिक रूप से Orchard लेन-देन अधिकृत कर सकते हैं।  
-[देखें](https://github.com/USCMig/Cyze)
+सहयोगी वॉलेट और समन्वय प्लेटफ़ॉर्म, जो कई टीम सदस्यों को शील्डेड Zcash फंड को साथ मिलकर प्रबंधित करने देता है। यह FROST थ्रेशहोल्ड सिग्नेचर का उपयोग करता है, जिससे समूह वॉलेट पर किसी एक प्रतिभागी को पूर्ण नियंत्रण दिए बिना सामूहिक रूप से Orchard लेनदेन अधिकृत कर सकते हैं।  
+[देखें](https://github.com/JustShieldMe/Cyze)
 
 ### Pendrake Watch
-उन व्यक्तियों और संगठनों के लिए डिज़ाइन किया गया केवल-देखने वाला desktop वॉलेट, जिन्हें shielded फंड खर्च करने की क्षमता के बिना उनकी निगरानी करनी होती है। यह लेन-देन और बैलेंस निगरानी, Orchard और Sapling notes, memo देखना, ऐतिहासिक fiat मूल्यांकन, लेन-देन सूचनाएँ, वॉलेट एन्क्रिप्शन और गोपनीयता-केंद्रित screen-sharing सुविधाओं का समर्थन करता है।  
+उन व्यक्तियों और संगठनों के लिए बनाया गया केवल-देखने वाला डेस्कटॉप वॉलेट, जिन्हें उन्हें खर्च करने की क्षमता के बिना शील्डेड फंड की निगरानी करनी होती है। यह लेनदेन और बैलेंस निगरानी, Orchard और Sapling नोट, मेमो देखना, ऐतिहासिक फिएट मूल्यांकन, लेनदेन सूचनाएँ, वॉलेट एन्क्रिप्शन और गोपनीयता-केंद्रित स्क्रीन-शेयरिंग सुविधाओं का समर्थन करता है।  
 [देखें](https://github.com/auzum197/pendrake-watch)
+
+### Konclave
+FROST पर निर्मित सामूहिक Zcash कोष। वह वॉल्ट जिसे आपका समूह साथ मिलकर खोलता है — की आपके सदस्यों के बीच विभाजित रूप में जन्म लेती है और कभी संयोजित नहीं होती। हर भुगतान के लिए आपके कोरम के सिग्नेचर आवश्यक हैं। बाहर से निजी, भीतर से ट्रांसपेरेंट। लोकल-प्रथम, कोई टेलीमेट्री नहीं, मेननेट पर वास्तविक ZEC, ओपन सोर्स।  
+[देखें](https://www.konclave.xyz)
+
 
 ---
 
 ## एक्सप्लोरर, डेटा और नेटवर्क डैशबोर्ड
 
 ### ZecBlock
-गोपनीयता-प्रथम Zcash blockchain एक्सप्लोरर (पूर्व में CipherScan)। Next.js 15, TypeScript और Rust/WASM से निर्मित। लुकअप query metadata लीक नहीं करते। अनुकूलन योग्य होमपेज, chain Q&A (beta), साझा किए जा सकने वाले चार्ट और अन्य सुविधाओं के साथ पुनर्निर्मित इंटरफ़ेस।  
+गोपनीयता-प्रथम Zcash ब्लॉकचेन एक्सप्लोरर (पूर्व में CipherScan)। Next.js 15, TypeScript और Rust/WASM के साथ निर्मित। लुकअप क्वेरी मेटाडेटा लीक नहीं करते। अनुकूलन योग्य होमपेज, चेन Q&A (बीटा), साझा किए जा सकने वाले चार्ट और अन्य सुविधाओं के साथ पुनर्निर्मित इंटरफ़ेस।  
 [देखें](https://zecblock.com/)
 
 ### Exblo
-Zcash Testnet पर लेन-देन परीक्षण के लिए डिज़ाइन किया गया block एक्सप्लोरर।  
+Zcash Testnet पर लेनदेन परीक्षण के लिए डिज़ाइन किया गया ब्लॉक एक्सप्लोरर।  
 [देखें](https://web.archive.org/web/20241206041317/https://testnet.exblo.app/)
 
 ### OpenZcash
-Zcash Dev Fund के लिए सार्वजनिक पारदर्शिता डैशबोर्ड, जिसमें ZCG और FPF grant लेखांकन, Lockbox, शासन और वितरण शामिल हैं।  
+Zcash Dev Fund के लिए सार्वजनिक ट्रांसपेरेंसी डैशबोर्ड, जिसमें ZCG और FPF ग्रांट लेखांकन, Lockbox, गवर्नेंस और वितरण शामिल हैं।  
 [देखें](https://openzcash.org/)
 
-### Zcash Block Explorer
-Nighthawk Apps का व्यापक Zcash block एक्सप्लोरर।  
+### Zcash ब्लॉक एक्सप्लोरर
+Nighthawk Apps का व्यापक Zcash ब्लॉक एक्सप्लोरर।  
 [देखें](https://mainnet.zcashexplorer.app/)
 
 ### Zcash.Space
-Unified Addresses का निरीक्षण करने के लिए ब्राउज़र-आधारित Zcash Unified Address parser।  
+Unified Address की जाँच के लिए ब्राउज़र-आधारित Zcash Unified Address पार्सर।  
 [देखें](https://zcash.space/)
 
 ### ZecMap
 Zcash स्वीकार करने वाले व्यवसायों और स्थानों का वैश्विक मानचित्र।  
 [देखें](https://zecmap.com/)
 
-### ZECping
-Zcash lightwalletd नोड के gRPC प्रतिक्रिया समय जाँचने का टूल।  
-[देखें](https://github.com/emersonian/zecping)
+### zecping
+Zcash lightwalletd नोड के gRPC प्रतिक्रिया समय जाँचने का उपकरण।  
+[देखें](https://github.com/zecrocks/zecping)
 
 ### ZecStats
-रीयल-टाइम Zcash नेटवर्क आँकड़ों और shielding मेट्रिक्स के लिए डैशबोर्ड।  
+वास्तविक समय के Zcash नेटवर्क आँकड़ों और शील्डिंग मेट्रिक के लिए डैशबोर्ड।  
 [देखें](https://zecstats.com)
 
 ### ZecZcash
-स्वतंत्र Zcash डेटा, टूल और शोध साइट। इसमें एक्सप्लोरर, बाजार और halving टूल, वॉलेट गाइड और पारिस्थितिकी तंत्र समाचार शामिल हैं। ECC या Zcash Foundation से संबद्ध नहीं।  
+स्वतंत्र Zcash डेटा, उपकरण और शोध साइट। इसमें एक्सप्लोरर, मार्केट और हॉल्विंग उपकरण, वॉलेट गाइड और इकोसिस्टम समाचार शामिल हैं। ECC या Zcash Foundation से संबद्ध नहीं।  
 [देखें](https://zeczcash.com/)
 
 ### zecprice
-Zcash बाजार मूल्य प्रदर्शन के लिए ट्रैकिंग और डेटा मेट्रिक्स टूल।  
+Zcash बाजार मूल्य प्रदर्शन के लिए ट्रैकिंग और डेटा मेट्रिक उपकरण।  
 [देखें](https://zecprice.com)
 
 ### Zlink
-Zcash पारिस्थितिकी तंत्र के लिंक, टूल और जानकारी खोजने की निर्देशिका।  
+Zcash इकोसिस्टम के बारे में लिंक, उपकरण और जानकारी खोजने की निर्देशिका।  
 [देखें](https://web.archive.org/web/20250309010146/https://zlink.click/)
 
 ### Zecmarket
-Zcash पारिस्थितिकी तंत्र का गोपनीयता-प्रथम marketplace। भुगतान सीधे निपटते हैं और मंच कभी आपके फंड नहीं रखता।  
+Zcash इकोसिस्टम का गोपनीयता-प्रथम मार्केटप्लेस। भुगतान सीधे निपटते हैं और प्लेटफ़ॉर्म कभी आपके फंड नहीं रखता।  
 [देखें](https://zecmarket.org/)
 
 ### Zecsite
-गोपनीयता-केंद्रित स्थिर वेबसाइट जो JavaScript का उपयोग किए बिना Zcash समाचार, आँकड़े और शैक्षिक सामग्री एकत्रित करती है।  
+गोपनीयता-केंद्रित स्थिर वेबसाइट, जो JavaScript का उपयोग किए बिना Zcash समाचार, आँकड़े और शैक्षिक सामग्री एकत्र करती है।  
 [देखें](https://zecsite.org/netscape/en/index.html)  
-[फ़ोरम](https://free2z.cash/zCat/zpage/zecsite-static-javascript-free-website-generator-in-java-for-zcash-news)
+[फोरम](https://free2z.cash/zCat/zpage/zecsite-static-javascript-free-website-generator-in-java-for-zcash-news)
 
 ### ZEC-OS
-रेट्रो-शैली desktop इंटरफ़ेस जो विभिन्न Zcash पारिस्थितिकी तंत्र टूल और जानकारी को एक एप्लिकेशन में जोड़ता है। इसमें blockchain एक्सप्लोरर, mempool viewer, नेटवर्क आँकड़े, ऐतिहासिक चार्ट, shielded pool जानकारी, mining टूल, Unified Address decoder, कैलकुलेटर, गेम, terminal और अन्य उपयोगिताएँ शामिल हैं।  
+रेट्रो-शैली डेस्कटॉप इंटरफ़ेस, जो विभिन्न Zcash इकोसिस्टम उपकरण और जानकारी को एक एप्लिकेशन में जोड़ता है। इसमें ब्लॉकचेन एक्सप्लोरर, मेमपूल व्यूअर, नेटवर्क आँकड़े, ऐतिहासिक चार्ट, शील्डेड पूल जानकारी, माइनिंग उपकरण, Unified Address डिकोडर, कैलकुलेटर, गेम, टर्मिनल और अन्य उपयोगिताएँ शामिल हैं।  
 [देखें](https://www.zec-os.com/)
 
 ---
@@ -204,92 +213,92 @@ Zcash पारिस्थितिकी तंत्र का गोपन�
 ## पहचान, नाम और उपयोगकर्ता अनुभव
 
 ### ZcashNames
-Zcash shielded पतों के लिए मानव-पठनीय नाम (जैसे `alice.zec` एक Unified Address में resolve होता है)।  
+Zcash शील्डेड एड्रेस के लिए मानव-पठनीय नाम (उदा. `alice.zec` एक Unified Address में रिज़ॉल्व होता है)।  
 [देखें](https://www.zcashnames.com/)
 
 ### Zapp / JustZappIt
-गोपनीयता-प्रथम messenger जो ZEC चैट को वास्तविक दुनिया के भुगतानों से जोड़ता है।  
+गोपनीयता-प्रथम मैसेंजर, जो ZEC चैट को वास्तविक दुनिया के भुगतान से जोड़ता है।  
 [देखें](https://www.justzappit.xyz/)
 
 ### Zentat
-ब्राउज़र एक्सटेंशन जो वेब ब्राउज़ करते समय fiat मुद्रा की कीमतों को रीयल टाइम में ZEC में बदलता है।  
+ब्राउज़र एक्सटेंशन, जो वेब ब्राउज़ करते समय फिएट मुद्रा कीमतों को वास्तविक समय में ZEC में बदलता है।  
 [देखें](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
 
-### Shielded Wall
-Zcash गोपनीयता द्वारा संचालित अनाम स्वीकारोक्ति मंच।  
-[देखें](https://shieldedwall.org/)
-
 ### Ztrash
-shielded ZEC से भुगतान किया गया अस्थायी ईमेल इनबॉक्स।  
+शील्डेड ZEC से भुगतान किया गया अस्थायी ईमेल इनबॉक्स।  
 [देखें](https://ztrash.com/)
 
 ### LiveZEC
-streamers के लिए गोपनीयता-केंद्रित tipping मंच, जो दर्शकों को shielded ZEC सीधे स्ट्रीमर के self-custodial वॉलेट में भेजने देता है।  
+स्ट्रीमर के लिए गोपनीयता-केंद्रित टिपिंग प्लेटफ़ॉर्म, जो दर्शकों को सीधे स्ट्रीमर के सेल्फ-कस्टोडियल वॉलेट में शील्डेड ZEC भेजने देता है।  
 [देखें](https://zec.live/)
 
 ### ZecLedger
-Zcash के लिए गोपनीयता-संरक्षित वित्तीय ट्रैकिंग और लेखांकन टूल। यह पारदर्शी नेटवर्क डेटा के लिए सार्वजनिक डैशबोर्ड को स्थानीय निजी लेखांकन के साथ जोड़ता है, जो viewing keys को उजागर किए बिना उनका उपयोग करता है। इससे उपयोगकर्ता बैलेंस, लेन-देन इतिहास, cost basis तथा अंततः बजट और कर-तैयार रिपोर्ट ट्रैक कर सकते हैं, जबकि उनके फंड सुरक्षित और निजी रहते हैं।  
+Zcash के लिए गोपनीयता-संरक्षित वित्तीय ट्रैकिंग और लेखांकन उपकरण। यह ट्रांसपेरेंट नेटवर्क डेटा के लिए सार्वजनिक डैशबोर्ड को स्थानीय निजी लेखांकन के साथ जोड़ता है, जो व्यूइंग की को उजागर किए बिना उनका उपयोग करता है। यह उपयोगकर्ताओं को अपने फंड सुरक्षित और निजी रखते हुए बैलेंस, लेनदेन इतिहास, लागत आधार और अंततः बजट व कर-तैयार रिपोर्ट ट्रैक करने में मदद करता है।  
 [देखें](https://zecledger-web.vercel.app/)
 
 ### ZcashMe के साथ प्रमाणीकरण
-गोपनीयता-केंद्रित प्रमाणीकरण प्रणाली जो shielded Zcash लेन-देन को लॉगिन तंत्र के रूप में उपयोग करती है। उपयोगकर्ता QR code स्कैन करते हैं और छोटा प्रमाणीकरण लेन-देन भेजते हैं।  
+गोपनीयता-केंद्रित प्रमाणीकरण प्रणाली, जो शील्डेड Zcash लेनदेन को लॉगिन तंत्र के रूप में उपयोग करती है। उपयोगकर्ता QR कोड स्कैन करते हैं और छोटा प्रमाणीकरण लेनदेन भेजते हैं। रिपॉज़िटरी आर्काइव्ड (केवल-पढ़ने योग्य) है, इसलिए परियोजना का रखरखाव अब नहीं किया जाता।  
 [देखें](https://github.com/zcashme/zns-login)
 
 ---
 
-## डेवलपर, परीक्षण और अवसंरचना
+## डेवलपर, परीक्षण और इन्फ्रास्ट्रक्चर
 
 ### Ztreamer
-embedded Zakura नोड द्वारा समर्थित अत्यधिक अनुकूलित ओपन-सोर्स Zcash indexer और lightwallet-protocol (CompactTxStreamer) कार्यान्वयन। एक process (ztreamerd) में नोड + indexer + wallet server चलाता है; gRPC और Zakura v2 P2P का समर्थन करता है। light wallets के लिए तेज़ ऐतिहासिक indexing और कम-विलंबता सेवा।  
-[देखें](https://github.com/distractedm1nd/ztreamer)  
-[Crate](https://crates.io/crates/ztreamer-indexer)
+एम्बेडेड Zakura नोड द्वारा समर्थित अत्यधिक अनुकूलित ओपन-सोर्स Zcash इंडेक्सर और lightwallet-protocol (CompactTxStreamer) कार्यान्वयन। एक ही प्रोसेस (ztreamerd) में नोड + इंडेक्सर + वॉलेट सर्वर चलाता है; gRPC और Zakura v2 P2P का समर्थन करता है। लाइट वॉलेट के लिए तेज़ ऐतिहासिक इंडेक्सिंग और कम-विलंबता सेवा।  
+[देखें](https://github.com/zcashlabs/ztreamer)  
+[क्रेट](https://crates.io/crates/ztreamer-indexer)
 
 ### Ziggurat
-zcashd और Zebra डेवलपर्स के लिए नेटवर्क परीक्षण suite। इसमें Zcash crawler शामिल है।  
-[देखें](https://github.com/runziggurat/zcash)
+zcashd और Zebra डेवलपर के लिए नेटवर्क परीक्षण सूट। इसमें Zcash क्रॉलर शामिल है।  
+[देखें](https://github.com/equilibriumco/ziggurat-zcash)
 
 ### ZecDev
-Linux-प्रथम toolkit जो faucet, Unified Address fixtures और lightwalletd या Zaino के साथ Zebra regtest नेटवर्क स्थापित करता है, साथ ही shielded end-to-end flows के लिए पुन: प्रयोज्य GitHub Actions प्रदान करता है।  
+Linux-प्रथम टूलकिट, जो फॉसेट, Unified Address फिक्स्चर और lightwalletd या Zaino के साथ Zebra regtest नेटवर्क स्थापित करता है, साथ ही शील्डेड एंड-टू-एंड प्रवाह के लिए पुन: उपयोग योग्य GitHub Actions देता है।  
 [देखें](https://github.com/zecdev)
 
-### Zebra Coverage-Guided Fuzzing Infrastructure
-विकृत inputs के विरुद्ध Zebra के parsing, networking और cryptographic घटकों का व्यवस्थित परीक्षण।  
-[फ़ोरम](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/234)
+### Zebra कवरेज-गाइडेड फज़िंग इन्फ्रास्ट्रक्चर
+विकृत इनपुट के विरुद्ध Zebra के पार्सिंग, नेटवर्किंग और क्रिप्टोग्राफ़िक घटकों का व्यवस्थित परीक्षण।  
+[फोरम](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/234)
 
 ### FROST
-Zcash पारिस्थितिकी तंत्र में व्यापक अपनाने के लिए आगे बढ़ाया जा रहा threshold signature scheme (FROST) कार्य।  
+Zcash इकोसिस्टम में व्यापक अपनाने के लिए आगे बढ़ाया जा रहा थ्रेशहोल्ड सिग्नेचर स्कीम (FROST) कार्य।  
 [पेपर](https://eprint.iacr.org/2020/852)
 
-### MonteZcret Benchmark
-ओपन-सोर्स प्रदर्शन-परीक्षण परियोजना जो Zcash blockchain डेटा को समन्वयित करने के विभिन्न तरीकों का मूल्यांकन करती है।  
+### MonteZcret बेंचमार्क
+ओपन-सोर्स प्रदर्शन-परीक्षण परियोजना, जो Zcash ब्लॉकचेन डेटा को सिंक्रनाइज़ करने के विभिन्न तरीकों का मूल्यांकन करती है।  
 [देखें](https://github.com/openkoder/benchmarks_zcash/)
+
+### AppliedZcash
+Zcash डेवलपर के लिए लाइव डेमो के साथ शील्डेड नोट, मेमो और की से ऐप बनाने के पैटर्न।  
+[देखें](https://appliedzcash.com/)
 
 ---
 
-## Zcash का उपयोग करने वाले व्यापक अनुप्रयोग
+## Zcash का उपयोग करने वाले व्यापक एप्लिकेशन
 
 ### aftok
-Zcash पर बना सहकारी, bottom-up व्यावसायिक संगठन मॉडल।  
+Zcash पर निर्मित सहकारी, बॉटम-अप व्यवसाय संगठन मॉडल।  
 [देखें](https://aftok.com)
 
 ### ZK Global Credit
-चयनात्मक प्रकटीकरण, settlement readiness, सीमा-पार प्रतिष्ठा और shielded शासन के लिए Zcash-native क्रेडिट और मतदान अवसंरचना।  
-[देखें](https://voting.zkglobalcredit.tech/)
+सिलेक्टिव डिस्क्लोज़र, सेटलमेंट तत्परता, सीमा-पार प्रतिष्ठा और शील्डेड गवर्नेंस के लिए Zcash-नेटिव क्रेडिट और मतदान इन्फ्रास्ट्रक्चर।  
+[देखें](https://zkglobalcredit.tech/)
 
 ### Free2Z
-Zcash द्वारा संचालित अनाम सामग्री निर्माण और निजी दान का टूल।  
+Zcash द्वारा संचालित गुमनाम सामग्री निर्माण और निजी दान का उपकरण।  
 [देखें](https://free2z.cash)
 
 ### Rhea Finance
-ब्राउज़र वॉलेट और cross-chain DeFi पहुँच प्रदान करने वाला Zcash gateway।  
-[फ़ोरम](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073)
+ब्राउज़र वॉलेट और क्रॉस-चेन DeFi पहुँच प्रदान करने वाला Zcash गेटवे।  
+[फोरम](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073)
 
 ### BazaarSwap
-Zcash-native DEX जो WalletConnect के माध्यम से shielded ZEC को Web3 DeFi में लाता है।  
-[फ़ोरम](https://forum.zcashcommunity.com/t/introducing-bazaarswap-bringing-zec-to-web3-defi/55479)
+WalletConnect के माध्यम से शील्डेड ZEC को Web3 DeFi में लाने वाला Zcash-नेटिव DEX।  
+[फोरम](https://forum.zcashcommunity.com/t/introducing-bazaarswap-bringing-zec-to-web3-defi/55479)
 
 ### DCRDEX
-Decred का विकेंद्रीकृत एक्सचेंज जो Zcash का समर्थन करता है।  
+Decred का डिसेंट्रलाइज़्ड एक्सचेंज, जो Zcash का समर्थन करता है।  
 [देखें](https://dex.decred.org)
 
 ### Brave Wallet
@@ -297,21 +306,25 @@ Zcash समर्थन वाला ब्राउज़र वॉलेट�
 [देखें](https://brave.com/wallet/)
 
 ### Nano-GPT
-AI मंच जो कई अग्रणी AI मॉडल तक पहुँच प्रदान करता है और Zcash सहित cryptocurrency भुगतानों का समर्थन करता है।  
+AI प्लेटफ़ॉर्म, जो कई अग्रणी AI मॉडल तक पहुँच प्रदान करता है और Zcash सहित क्रिप्टोकरेंसी भुगतान का समर्थन करता है।  
 [देखें](https://nano-gpt.com/conversation/new)
 
 ### zk.poker
-peer-to-peer poker मंच जो end-to-end encryption, mental poker और Zcash गोपनीयता तकनीक को जोड़ता है। इसे इस प्रकार डिज़ाइन किया गया है कि operator को खिलाड़ियों के कार्ड जानने या सीधे betting फंड रखने की आवश्यकता न हो।  
+पीयर-टू-पीयर पोकर प्लेटफ़ॉर्म, जो एंड-टू-एंड एन्क्रिप्शन, मेंटल पोकर और Zcash गोपनीयता तकनीक को जोड़ता है। इसे इस प्रकार डिज़ाइन किया गया है कि ऑपरेटर को खिलाड़ियों के कार्ड जानने या बेटिंग फंड को सीधे रखने की आवश्यकता न हो।  
 [देखें](https://zkbtc.org/)
+
+### ZKöy
+एक ही कमरे में मौजूद समूहों के लिए Werewolf-शैली पार्टी गेम। खिलाड़ी अपने फ़ोन से जुड़ते हैं; हर रात का विकल्प और वोट Zcash testnet पर शील्डेड मेमो के रूप में सील होता है, और गेम समाप्त होने पर सीड, सॉल्ट और व्यूइंग की प्रकट की जाती है ताकि कोई भी परिणाम को ऑन-चेन जाँच सके।  
+[देखें](https://zkoy.fun)
 
 ---
 
 ## संगठन और लैब
 
 ### Shielded Labs
-Switzerland स्थित स्वतंत्र, दान-वित्तपोषित Zcash सहायता संगठन। पारिस्थितिकी तंत्र का पहला संगठन जिसे कभी Development Fund या block reward फंडिंग नहीं मिली।  
+Switzerland स्थित स्वतंत्र, दान-वित्तपोषित Zcash सहायता संगठन। इकोसिस्टम का पहला संगठन जिसे कभी भी Development Fund या ब्लॉक रिवॉर्ड फंडिंग नहीं मिली।  
 [देखें](https://shieldedlabs.net/)
 
 ### Cypherpunk
-गोपनीयता, self-sovereignty और cypherpunk मूल्यों के लिए समर्पित कंपनी। उन व्यक्तियों के लिए टूल बनाती है जिन्हें अपने डिजिटल जीवन की सुरक्षा करनी है।  
+गोपनीयता, स्व-संप्रभुता और साइफ़रपंक मूल्यों को समर्पित कंपनी। उन व्यक्तियों के लिए उपकरण बनाती है जिन्हें अपना डिजिटल जीवन सुरक्षित रखना है।  
 [देखें](https://cypherpunk.com/)

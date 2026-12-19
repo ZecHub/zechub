@@ -1,129 +1,63 @@
-# Zero to Zero Knowledge: Lelantus 协议
+# Zero to Zero Knowledge：Lelantus 协议
 
-**系列：** Zero to Zero Knowledge
+**系列：** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-今天我们来看看 **Lelantus**！
+Lelantus 是一种于 2019 年推出的隐私[privacy]协议。它以 Zerocoin 为基础，曾由 Firo（原名 Zcoin）用于私密的链上[on-chain]交易[transaction]。Firo后来退役了 Lelantus V1.0，转而采用其继任者 Spark。本页将介绍 Lelantus 背后的理念、Firo为何将其取代，以及二者与 Zcash的比较。
 
-该协议于 2019 年发布，建立在 Zerocoin 之上。它用于 **Firo** 货币（原名 Zcoin），以实现私密的链上交易。它在某些方面与 Zcash 相似，但在大多数方面存在明显差异。
+## 状态
 
-![Lelantus intro](/content-images/Fsk18DgXsAEc0Ob-a8cd9a85d1.webp)
+| 协议 | Firo公布的状态 |
+|---|---|
+| Lelantus V1.0 | 已退役。无法再铸造新币。对于 2024 年 1 月 18 日之前持有的币，赎回期限已于区块[block] 1,223,500 关闭，时间约为 2025 年 12 月 20 日。 |
+| Spark | 自 2024 年 1 月 18 日起在主网上运行。如今，它是 Firo的私密交易协议。 |
 
----
+详情和日期见 Firo发布的公告：[Spark 已上线](https://firo.org/2024/01/18/spark-is-live.html)和[Lelantus V1.0 赎回期即将结束](https://firo.org/2025/11/28/lelantus-v1-closing.html)。
 
-## Zcash 与 Firo 协议基础
+## 起源
 
-- **Zcash** - 建立在 **Zerocash** 协议之上  
-- **Firo（Zcoin）** - 建立在 **Zerocoin** 协议之上
+Zcash和 Firo起步于不同的基础。Zcash以 **Zerocash** 协议和 zk-SNARKs为基础。Firo以 **Zerocoin** 为基础，其隐私协议经历了以下演进：
 
-![Zerocash vs Zerocoin comparison](/content-images/Fsk2Fk7WcAA81ty-92158edf6b.webp)
+1. **Zerocoin**：最初的设计；其可靠性后来被攻破。
+2. **Sigma**：移除了可信设置[trusted setup]，但只允许铸造固定面额的币。
+3. **Lelantus**：取消了固定面额。
+4. **Spark**：Lelantus 的继任者，拥有自己的地址[address]，并采用模块化的证明[proof]设计。
 
----
+## Sigma 的问题
 
-## Firo 隐私协议的演进
+Sigma 用户只能铸造固定面额的币。这按面额划分了匿名集，使每个集合都变小了。它还带来了铸造与后续赎回之间的时间分析风险，以及"受污染找零"问题：一次支出产生的找零可能被关联回输入。
 
-与 Zcash 类似，Firo 使用屏蔽地址 [shielded addresses] 来实现匿名支付。
+## Lelantus 如何提升隐私
 
-**时间线：**
-- **Zerocoin** - 健全性遭到破坏
-- **Sigma** - 固定面额系统
-- **Lelantus 1.0** - 缺乏正确的安全性证明 [security proofs]
+Lelantus 允许用户将任意金额的币铸造到同一个更大的集合中，从而：
 
-![Protocol evolution](/content-images/Fsk2NdaWAAAKVgH-f84ae27c48.webp)
+- 消除按面额划分的匿名集，
+- 减少铸造和赎回之间的时间分析攻击，
+- 消除受污染找零问题，因为部分赎回会保留剩余金额，并隐藏金额信息。
 
----
+## 核心理念
 
-## Sigma 协议的局限性
+- **币 commitment。** 币 commitment 是对币的序列号和价值进行双重盲化的 commitment。它的作用类似于 Zcash中的 note。创建币时，它会被发布到账本上。
+- **基础币到 zerocoin。** 用户可以在透明[transparent]的"基础币"与私密币之间转换。与 Zcash一样，透明交易是用户明确选择的。
+- **多选一证明。** 这类证明让支出者能够证明大型集合中的某个 commitment 属于自己，并找回检查余额所需的数值，同时不泄露具体是哪一个 commitment，也不需要可信设置。一种相关技术出现在 Monero的研究中（参见 [CryptoNote](/zero-to-zero-knowledge/cryptonote)）。
+- **Dandelion++。** Firo会隐藏广播交易的节点[node]的 IP 地址。在茎阶段，交易会发送给一个随机对等节点；在绒球阶段，它会切换到常规 gossip 传播，因此很难追踪源头。
 
-Zcoin/Firo 早期版本中使用的 Σ（Sigma）协议存在一个重大限制：用户只能铸造固定面额。
+## Spark：继任者
 
-这导致匿名集更小，并为铸造和赎回操作之间的时序攻击打开了大门（此外还有"受污染找零"问题）。
+Spark 旨在隐藏发送者、接收者和金额。根据 Firo的说法，它使用一组模块化的零知识[zero-knowledge]证明，每个证明都针对特定属性，而不是使用单个复杂电路，并且不需要可信设置。Spark 使用自己的地址格式，与透明的 Firo地址分开。
 
-![Sigma denominations](/content-images/Fsk2fxfWcAMUBDo-333a8f9df3.webp)
+2026 年 8 月，Firo披露了一个影响 Spark 多输入支出的漏洞，并公布了缓解措施。详情和后续进展请参阅 [Firo的报告](https://firo.org/2026/08/13/spark-vulnerability-mitigated.html)。报告发布时，该问题仍在解决中。
 
----
+## 与 Zcash的比较
 
-## Lelantus 如何改善隐私
+| | Firo（Lelantus，现在是 Spark） | Zcash屏蔽池[shielded pools] |
+|---|---|---|
+| 基础 | Zerocoin 系列 | Zerocash系列 |
+| 证明系统 | 多选一证明及其他零知识证明；无需可信设置 | zk-SNARKs（Orchard使用 Halo 2，无需可信设置） |
+| 隐藏集合 | 大型币集合 | 屏蔽池中的每个 note |
+| 透明交易 | 可选，由用户明确选择 | 可选，由用户明确选择 |
 
-**Lelantus** 通过允许从一个更大的单一集合中进行铸造，解决了固定面额问题。
+## 延伸阅读
 
-主要优势：
-- 消除固定面额匿名集
-- 减少销毁/赎回之间的时序攻击
-- 消除受污染找零问题
-
-**限制**：集合大小目前上限为 **65,000 枚币**。
-
-![Lelantus advantages](/content-images/Fsk2wK3X0AA6MEe-06f29b3621.webp)
-
----
-
-## 币 commitment
-
-**币 commitment [coin commitment]** 是一种双重盲化的 commitment，用于编码币序列号和币值。
-
-它们的功能与 Zcash 中的 **note [Notes]** 类似。
-
-币 commitment 会在币被创建时（通过 Mint 或 Spend 交易）发布并存储在账本上。
-
-![Coin commitment diagram](/content-images/Fsk3AWNX0AIHya8-0ed01a73c1.webp)
-
----
-
-## Basecoin < - > Zerocoin 模型
-
-Lelantus 使用经典的 **basecoin < - > zerocoin** 模型。
-
-**重要功能**：现在可以进行部分赎回，同时保持剩余部分和金额隐藏。
-
-与 Zcash 一样，透明交易必须由用户明确选择。
-
-![Lelantus flow](/content-images/Fsk3HrjXgAMgqmX-4d727febf5.webp)
-
----
-
-## One-of-Many 证明
-
-Lelantus 利用 **One-of-Many 证明 [Proofs]** 提取证明余额所需的输入值，而不会揭示输入来源——并且无需可信设置。
-
-这些证明也用于 **Triptych**（在我们的 CryptoNote 讨论串中提及）。
-
-![One-of-Many Proofs](/content-images/Fsk3Z0nWIAAPD4k-b76f087018.webp)
-
----
-
-## 网络层隐私：Dandelion++
-
-Firo 节点使用与 Zcash 的 Magicbean 相同的 Network Magic。
-
-与 Monero 一样，Firo 实现了 **Dandelion++**，通过混淆交易广播者的 IP 地址来增强隐私。
-
-**Dandelion++ 阶段：**
-- **Stem 阶段** - 交易被转发给一个随机节点，而非所有对等节点
-- **Fluff 阶段** - 随机启动，随后切换至常规 gossip 模式
-
-这使得通过网络分析追踪交易来源变得困难得多。
-
-![Dandelion++ explanation](/content-images/Fsk4A8VWcAU84MR-538b054cab.webp)
-
----
-
-## 未来：Lelantus-Spark
-
-**Lelantus-Spark**（计划于 2023 年稍后推出）使用 **ZIP-32 风格的派生**和多样化地址，引入了两个级别的自选可见性。
-
-它还将增加对以下功能的支持：
-- 多重签名
-- 用户定义的机密资产
-
-这些功能与 Zcash 屏蔽资产相对应。
-
-![Lelantus-Spark announcement](/content-images/Fsk4jXeXsAACQ3h-b53294b16e.webp)
-
----
-
-**原始讨论串作者：ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1641902859800150017
-
----
-
-*本页面根据原始 Zero to Zero Knowledge 讨论串为 ZecHub wiki 编写。*
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)：完整系列
+- [屏蔽池](/using-zcash/shielded-pools)：了解 Zcash的 pool 如何运作
+- [Firo技术](https://firo.org/about/tech/)：Firo对其协议的介绍

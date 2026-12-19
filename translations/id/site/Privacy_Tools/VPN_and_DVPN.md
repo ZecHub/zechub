@@ -1,82 +1,63 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/VPN_and_DVPN.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
+
 
 
 # VPN & dVPN
 
-Di era digital, menjaga privasi dan keamanan online adalah hal yang sangat penting. Virtual Private Networks (VPN) dan decentralized VPNs (dVPN) memainkan peran krusial dalam melindungi aktivitas online dan data kamu. Halaman wiki ini mengeksplorasi perbedaan utama antara VPN tradisional dan dVPN yang sedang berkembang, pertimbangan keamanan saat memilih VPN, serta daftar layanan VPN yang menerima mata uang kripto yang berfokus pada privasi, Zcash.
+VPN menyembunyikan lalu lintas internetmu dari penyedia internet dan jaringanmu dengan mengarahkannya melalui server yang dijalankan pihak lain. VPN terdesentralisasi (dVPN) membagi tugas tersebut ke banyak node independen. Halaman ini menjelaskan perbedaannya, hal yang perlu dipertimbangkan saat memilih, dan layanan yang bisa kamu bayar dengan Zcash.
 
-# Apa Perbedaannya?
+> **Periksa sebelum membayar.** Beberapa layanan yang dahulu tercantum di sini sebagai layanan yang menerima Zcash kini tidak lagi menerimanya. Opsi pembayaran dapat berubah, jadi pastikan melalui halaman pembayaran penyedia sebelum mengirim dana.
 
-__Virtual Private Networks (VPNs)__: VPN tradisional membuat terowongan aman dan terenkripsi antara perangkat kamu dan server jarak jauh yang dikendalikan oleh penyedia VPN. Terowongan ini menyembunyikan aktivitas online kamu dari mata-mata, seperti peretas, ISP, atau lembaga pemerintah. VPN digunakan secara luas untuk tujuan seperti penjelajahan anonim, mengakses konten yang dibatasi wilayah geografis, dan melindungi diri dari ancaman siber.
+## VPN atau dVPN?
+
+| | VPN tradisional | VPN terdesentralisasi (dVPN) |
+| --- | --- | --- |
+| Cara kerja | Terowongan terenkripsi dari perangkatmu ke satu server yang dijalankan penyedia | Lalu lintas dialihkan melalui jaringan node independen, sering kali dengan insentif berbasis blockchain |
+| Yang disembunyikan | Aktivitasmu dari peretas, ISP, dan jaringan lokal | Hal yang sama, dan lebih sulit bagi satu entitas untuk memantau seluruh jalur |
+| Risiko kepercayaan utama | Kamu harus memercayai penyedia agar tidak mencatat atau membagikan lalu lintasmu | Kepercayaan tersebar, tetapi kualitas node dan insentifnya beragam |
+| Sensor | Server dapat diblokir atau diperintahkan untuk mematuhi aturan | Lebih tahan, karena tidak ada otoritas pusat yang mengendalikan jaringan |
+| Penggunaan umum | Penjelajahan privat, konten yang dibatasi wilayah, perlindungan di Wi-Fi publik | Hal yang sama, ditambah ketahanan terhadap sensor |
 
 ![image223](/content-images/image-223-399e3015e7.webp)
 
+<DvpnDiagram />
 
-__VPN Terdesentralisasi (dVPNs)__: Sebaliknya, dVPNs memanfaatkan blockchain dan teknologi peer-to-peer untuk menciptakan jaringan node yang terdesentralisasi. Lalu lintas pengguna diarahkan melalui node-node ini, sehingga menyulitkan entitas tunggal mana pun untuk memantau atau mengendalikan seluruh jaringan. dVPNs biasanya lebih tahan terhadap sensor, karena tidak ada otoritas terpusat yang mengawasi jaringan tersebut. Layanan ini sangat cocok bagi pengguna yang mencari privasi dan keamanan yang ditingkatkan.
+## Hal yang perlu diperhatikan saat memilih VPN
 
-![dvpn](/content-images/dvpn-89698d4cb9.webp)
+1. **Enkripsi kuat.** Gunakan protokol modern seperti WireGuard atau OpenVPN.
+2. **Kebijakan tanpa pencatatan,** idealnya telah diaudit secara independen.
+3. **Yurisdiksi.** Periksa lokasi penyedia dan hukum penyimpanan data yang berlaku.
+4. **Kill switch,** yang memutus koneksi jika VPN terputus agar tidak ada data yang bocor.
+5. **Perlindungan kebocoran** terhadap kebocoran DNS dan WebRTC.
+6. **Lokasi server,** untuk mengakses konten di wilayah lain dan mendapatkan latensi lebih rendah.
+7. **Harga dan fitur,** agar paketnya sesuai dengan cara kamu menggunakannya.
 
+## Membayar dengan Zcash
 
-# Pertimbangan Keamanan Saat Memilih VPN
+### NymVPN
 
-Saat memilih layanan VPN, penting untuk mempertimbangkan faktor keamanan berikut:
+[NymVPN](https://nym.com/) adalah VPN terdesentralisasi yang dapat mengarahkan lalu lintas melalui mixnet. Layanan ini tidak meminta informasi pribadi dan menerima ZEC terlindungi saat pembayaran melalui BTCPay ([cara membayar](https://support.nym.com/hc/en-us/articles/38626320242833-Paying-for-NymVPN-with-ZEC-Zcash)).
 
-1. __Enkripsi__: Pastikan VPN menggunakan protokol enkripsi yang kuat seperti OpenVPN atau WireGuard untuk melindungi datamu dari penyadapan.
+- Kirim dari **alamat terlindungi.** Pengiriman dari alamat transparan mungkin tetap berhasil, tetapi alamat dan jumlahnya akan terlihat publik di blockchain. Pada saat panduan Nym dibuat, unified address belum didukung.
+- Kirim jumlah persis yang tertera, lalu tunggu satu konfirmasi, biasanya beberapa menit. Langgananmu akan dikreditkan dan kamu dapat membuat kode akses.
+- Siapa pun dapat menjalankan node dan memperoleh reward, sehingga jaringan tetap terdesentralisasi.
 
-2. __Kebijakan Tanpa Log__: Carilah penyedia yang memiliki kebijakan tanpa log yang ketat, artinya mereka tidak menyimpan catatan aktivitas daring kamu.
+Untuk mengarahkan lalu lintas dompet Zcash melalui Nym, lihat [Rutekan Lalu Lintas Dompet Zcash melalui Mixnet Nym](/guides/nym-mixnet-wallet-setup). Untuk penyiapan, lihat [Nym VPN](/guides/nym-vpn).
 
-3. __Lokasi Server__: Pertimbangkan distribusi geografis dari lokasi server untuk mengakses konten dari berbagai wilayah dan meminimalkan latensi.
+### Private Internet Access
 
-4. __Kill Switch__: Sebuah kill switch akan memutuskan koneksi internet kamu jika koneksi VPN terputus, guna mencegah data kamu terekspos.
+[Private Internet Access (PIA)](https://www.privateinternetaccess.com/) mengumumkan dukungan untuk pembayaran terlindungi Zcash pada 2018 ([pengumuman](https://www.privateinternetaccess.com/blog/private-internet-access-now-accepts-anonymous-zcash-shielded-payments/)). Kami tidak dapat memastikan apakah opsi ini masih tersedia, jadi periksa halaman pembayarannya.
 
-5. __Privasi dan Yurisdiksi__: Riset praktik privasi penyedia VPN dan yurisdiksinya, karena setiap negara memiliki hukum retensi data yang berbeda-beda.
+## VPN privasi yang tidak menerima ZEC
 
-6. __Perlindungan Kebocoran__: Pastikan VPN mencegah kebocoran DNS dan WebRTC untuk menjaga anonimitas kamu.
+Layanan-layanan ini sering direkomendasikan untuk privasi, tetapi halaman pembayarannya tidak mencantumkan Zcash.
 
-7. __Harga dan Fitur__: Evaluasi biaya dan fitur yang ditawarkan oleh berbagai penyedia untuk menemukan satu yang sesuai dengan kebutuhan dan anggaran kamu.
+| Layanan | Yang diterima |
+| --- | --- |
+| [Mullvad](https://mullvad.net/en) | Monero, Bitcoin, Bitcoin Cash, Lightning, dan uang tunai. Akun menggunakan nomor acak tanpa detail pribadi. |
+| [NordVPN](https://nordvpn.com/) | Crypto melalui CoinGate: Bitcoin, Ethereum, Litecoin, stablecoin, dan Dogecoin. |
+| [ExpressVPN](https://www.expressvpn.com/) | Bitcoin melalui BitPay. |
 
-# VPN yang Menerima Zcash
-
-Zcash (ZEC) adalah mata uang kripto yang dirancang untuk privasi yang ditingkatkan, menjadikannya pilihan favorit bagi individu yang mencari anonimitas dalam transaksi keuangan mereka. Meskipun tidak semua layanan VPN menerima Zcash secara langsung, beberapa mungkin menerima pembayaran cryptocurrency melalui layanan perantara. Namun, sangat penting untuk memeriksa langsung ke penyedia VPN untuk opsi pembayaran terbaru. Berikut adalah beberapa layanan VPN yang dikenal menerima pembayaran cryptocurrency:
-
-1. [__Mullvad VPN__](https://mullvad.net/en)
-   
-Mullvad VPN adalah layanan VPN yang sangat dihormati dan dikenal karena komitmen kuatnya terhadap privasi dan keamanan pengguna. Ini adalah salah satu dari sedikit penyedia VPN yang menerima cryptocurrency, termasuk Zcash, sebagai metode pembayaran. Fitur utama Mullvad meliputi:
-
-__Kebijakan Tanpa-Log__: Mullvad mengikuti kebijakan tanpa-log yang ketat, artinya ia tidak menyimpan data apa pun yang terkait dengan aktivitas daring kamu.
-
-__Enkripsi Kuat__: Layanan ini menggunakan protokol enkripsi yang kuat, termasuk WireGuard, untuk melindungi datamu.
-
-__Multi-Hop VPN__: Mullvad menawarkan opsi untuk koneksi multi-hop, yang mengarahkan lalu lintas kamu melalui beberapa server untuk meningkatkan privasi dan keamanan.
-
-__Mode Bridge__: Ini memiliki mode bridge yang dapat membantu melewati langkah-langkah sensor tertentu.
-
-__Pembuatan Akun Anonim__: Pengguna diberikan nomor akun yang dibuat secara acak, sehingga tidak memerlukan informasi pribadi saat mendaftar.
-
-__Pembayaran Zcash__: Mullvad menerima Zcash sebagai opsi pembayaran, yang memungkinkan pengguna untuk membayar langganan mereka dengan privasi yang lebih ditingkatkan.Mullvad VPN.
-
-3. [__Nym VPN (dVPN)__](https://nym.com/)
-   
-Nym VPN adalah dVPN terdesentralisasi yang berfokus pada peningkatan privasi dan keamanan pengguna melalui jaringan yang berpusat pada privasi. Nym VPN beroperasi secara berbeda dari VPN tradisional dengan menggunakan mixnet, di mana lalu lintas pengguna diarahkan melalui jaringan node. Fitur utama dari Nym VPN meliputi:
-
-__Desentralisasi__: Nym VPN bersifat desentralisasi dan open-source, sehingga mengurangi risiko kontrol terpusat dan sensor.
-
-__Privacy Mixnet__: Layanan ini mengarahkan lalu lintas pengguna melalui sebuah mixnet, sehingga menyulitkan entitas tunggal mana pun untuk memantau atau menganalisis lalu lintas jaringan.
-
-__Operasi Node__: Pengguna dapat mengoperasikan node untuk berkontribusi pada jaringan dan mendapatkan hadiah, yang semakin mendesentralisasi infrastruktur tersebut.
-
-__Privasi Kuat__: Nym VPN dirancang dengan mengutamakan privasi, dan tidak mengharuskan pengguna untuk memberikan informasi pribadi selama pembuatan akun.
-
-Untuk perutean khusus dompet Zcash, lihat [Rute Lalu Lintas Dompet Zcash Melalui Nym Mixnet](./Nym_Mixnet_Wallet_Setup.md).
-
-## VPN lain yang mendukung pembayaran zcash:-
-
-3. [__ExpressVPN__](https://www.expressvpn.com/)
- 4. [__NordVPN__](https://nordvpn.com/)
- 5. [__CyberGhost__](https://www.cyberghostvpn.com/)
- 6. [__Private Internet Access (PIA)__](https://www.privateinternetaccess.com/)
-
-Perlu diingat bahwa ketersediaan opsi pembayaran cryptocurrency dapat berubah, jadi disarankan untuk memeriksa situs web penyedia VPN atau menghubungi dukungan pelanggan mereka untuk mendapatkan informasi terbaru mengenai metode pembayaran yang diterima, termasuk Zcash.
-
+Jika kamu menggunakan salah satu layanan ini, kamu bisa membeli koin yang diterima dengan ZEC terlebih dahulu melalui layanan swap. Lihat [Swap Terpusat](/using-zcash/centralized-swaps), dan ingat bahwa cara ini dapat mengaitkan pembayaran dengan identitasmu.

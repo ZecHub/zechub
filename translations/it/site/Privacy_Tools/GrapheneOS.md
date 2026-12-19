@@ -2,122 +2,64 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Graphene OS
 
-## In breve
+# GrapheneOS
 
-- **GrapheneOS** è un sistema operativo mobile open source senza scopo di lucro, incentrato su privacy e sicurezza, con piena compatibilità con le app Android di uso quotidiano
-- Punti di forza principali: sandbox delle app rinforzata, codice memory-safe e mitigazioni degli exploit, verified boot supportato dall'hardware, autorizzazioni granulari e protezione della porta USB-C quando il dispositivo è bloccato
-- L'installazione avviene tramite il programma di installazione ufficiale di **WebUSB** (consigliato per la maggior parte degli utenti) o tramite il **flusso da riga di comando** per gli utenti tecnici
-- Per un utente di Zcash, rappresenta una solida base per l'autocustodia mobile: abbinalo a un portafoglio schermato mantenuto e a una corretta igiene OPSEC
+GrapheneOS è un sistema operativo mobile open source e senza scopo di lucro, incentrato su privacy e sicurezza. Esegue le app Android di tutti i giorni, ma rafforza le aree prese di mira dagli aggressori: la sandbox delle app, le mitigazioni degli exploit e il modello delle autorizzazioni, senza rendere il telefono più difficile da usare. Per un utente Zcash, è un’ottima base per l’autocustodia mobile: abbinalo a un wallet schermato mantenuto attivamente e a buone pratiche operative.
 
-GrapheneOS è un progetto non profit e open source dedicato a migliorare la privacy e la sicurezza sui dispositivi mobili, mantenendo al contempo la compatibilità con le app Android. Questo sistema operativo pone una forte enfasi sul progresso delle tecnologie per la privacy e la sicurezza, concentrandosi in particolare sul rafforzamento del sandboxing, sulle mitigazioni degli exploit e sul perfezionamento del modello dei permessi. Nato nel 2014 con il nome di **CopperheadOS**, si è da allora evoluto in un formidabile guardiano della tua privacy e sicurezza digitale.
+> **Dispositivi supportati.** GrapheneOS si installa solo sui telefoni Pixel Google supportati. Motorola ha annunciato una partnership con la fondazione GrapheneOS all’MWC 2026 ([Android Authority](https://www.androidauthority.com/grapheneos-motorola-partnership-announced-3645710)), ma non è ancora stato indicato alcun telefono. Prima di acquistare un dispositivo, consulta [pagina ufficiale di installazione](https://grapheneos.org/install/web) per l’elenco aggiornato.
 
-L'obiettivo primario di GrapheneOS è rafforzare i confini di sicurezza, come la sandbox delle app, senza influire negativamente sull'esperienza utente. 
+## Cosa offre
 
-GrapheneOS può introdurre vari interruttori per funzionalità specifiche, come i permessi di Rete, i permessi dei Sensori, o restrizioni quando il dispositivo è bloccato (che coprono aspetti come le periferiche USB, l'accesso alla fotocamera e i quick tile). Inoltre, le funzionalità di privacy e sicurezza rivolte all'utente più articolate sono progettate con cura per mantenere un'esperienza intuitiva, ciascuna con i propri miglioramenti dell'interfaccia utente.
+- **Sandbox delle app rafforzata.** Le app sono isolate le une dalle altre più rigorosamente che su Android di serie, limitando ciò a cui può accedere un’app compromessa.
+- **Mitigazioni degli exploit.** Il rafforzamento della sicurezza della memoria e le protezioni basate sul compilatore riducono le classi più comuni di vulnerabilità.
+- **Avvio verificato.** Le chiavi protette dall’hardware consentono al telefono di verificare che il sistema operativo non sia stato manomesso.
+- **Autorizzazioni granulari.** Puoi controllare a cosa può accedere ogni app, incluse le autorizzazioni Rete e Sensori per singola app; una dashboard per la privacy mostra quali risorse sono state usate dalle app.
+- **Protezione della porta USB.** La porta USB è limitata mentre il telefono è bloccato, bloccando una via comune per gli attacchi forensi e quelli basati sui cavi.
+- **Crittografia predefinita.** La memoria del dispositivo è crittografata fin da subito.
+- **Aggiornamenti di sicurezza rapidi.** Le patch vengono rilasciate regolarmente, così puoi beneficiare delle protezioni più recenti.
+- **Browser rafforzato e poche app preinstallate.** Il browser predefinito, Vanadium, è progettato per la sicurezza e per contrastare il tracciamento; inoltre, il sistema include un numero minimo di software per ridurre la superficie di attacco.
 
-## **Funzionalità di GrapheneOS**
+## Installare GrapheneOS
 
-**Rafforzamento della sicurezza** GrapheneOS include estesi miglioramenti della sicurezza, come linguaggi di programmazione memory-safe e funzionalità di sicurezza basate sul compilatore per ridurre le vulnerabilità comuni.
+Usa esclusivamente le guide ufficiali all’installazione. Sono disponibili due metodi supportati:
 
-**Sandboxing** Rafforza il sandboxing delle app per isolarle l'una dall'altra, limitando i potenziali vettori d'attacco.
+| Metodo | Ideale per | Guida |
+| --- | --- | --- |
+| Installer WebUSB | La maggior parte delle persone; funziona in un browser supportato | [Guida all’installazione web](https://grapheneos.org/install/web) |
+| Riga di comando | Utenti esperti che vogliono il pieno controllo | [Guida all'installazione della CLI](https://grapheneos.org/install/cli) |
 
-**Verified Boot** GrapheneOS utilizza chiavi supportate dall'hardware e un processo di avvio verificabile per garantire l'integrità del sistema operativo.
+Entrambi richiedono un Pixel supportato, un cavo USB (A o C) e spazio libero sufficiente sul computer. L’elenco dei sistemi operativi e dei browser supportati cambia a ogni versione, quindi leggi i prerequisiti sulla pagina ufficiale ([web](https://grapheneos.org/install/web#prerequisites), [Interfaccia a riga di comando](https://grapheneos.org/install/cli#prerequisites)) invece di affidarti a una copia riportata qui. Il metodo da riga di comando è sconsigliato, a meno che tu non abbia familiarità con esso.
 
-**Permessi avanzati** Offre un controllo migliorato sui permessi delle app, permettendo agli utenti di regolare con precisione e gestire a quali dati le app possono accedere.
+## Buone pratiche
 
-**Dashboard della privacy** Gli utenti possono monitorare e controllare il comportamento delle app tramite una dashboard della privacy, che fornisce trasparenza sull'uso dei dati.
+**Il dispositivo**
 
-**Aggiornamenti di sicurezza integrati** GrapheneOS offre aggiornamenti di sicurezza tempestivi, garantendo agli utenti la protezione più recente contro le vulnerabilità.
+- Mantieni aggiornato il sistema operativo e imposta un PIN o una password robusti e univoci.
+- Usa una schermata di blocco sicura anziché lasciare il telefono sbloccato.
+- Esegui backup regolari nel caso in cui il telefono venga smarrito o danneggiato.
+- Non eseguire il root del telefono né sbloccare il bootloader oltre quanto richiesto dall’installer: ciò indebolisce le protezioni descritte sopra.
 
-**Cifratura robusta** Utilizza la cifratura dell'intero disco per impostazione predefinita, salvaguardando i dati memorizzati sul dispositivo.
+**App e account**
 
-**Sicurezza del browser migliorata** Il browser predefinito è configurato per una sicurezza avanzata, inclusa la protezione dal tracciamento.
+- Concedi a ogni app solo le autorizzazioni necessarie e controllale di tanto in tanto.
+- Installa app da fonti verificabili e disinstalla quelle che non usi più o di cui non ti fidi.
+- Attiva l’autenticazione a due fattori sui tuoi account online; un [chiave di sicurezza hardware](/privacy-tools/2fa-hardware-devices) è l’opzione più sicura.
+- Rivedi le impostazioni predefinite e configúrale in base alle tue preferenze in materia di privacy.
 
-**App preinstallate minime** GrapheneOS arriva con un numero minimo di app preinstallate, riducendo i potenziali rischi per la sicurezza e la privacy.
+**Rete e posizione**
 
-**Protezione dalle porte USB ostili** Offre protezione contro l'accesso non autorizzato al dispositivo tramite le porte USB quando il dispositivo è bloccato.
+- Fai attenzione quando usi il Wi-Fi pubblico e ricorri a una VPN quando necessario.
+- Limita l’accesso alla posizione per ciascuna app.
+- Considera possibili tentativi di phishing i link e gli allegati non richiesti.
 
-**Protezioni anti-malware** GrapheneOS include funzionalità per rilevare e prevenire i malware noti.
+**Comunità**
 
-**Focalizzato sulla privacy** Il sistema operativo è progettato con una forte enfasi sulla privacy dell'utente, minimizzando la raccolta e l'esposizione dei dati.
-
-**Open Source** È un progetto open-source, che consente trasparenza e contributi della comunità per migliorare la sicurezza.
-
-**Politiche di sicurezza personalizzabili** Gli utenti hanno la possibilità di personalizzare varie politiche di sicurezza in base alle proprie preferenze.
-
-**Compatibilità** GrapheneOS si impegna a mantenere la compatibilità con le app Android, così gli utenti possono continuare a usare le loro applicazioni preferite beneficiando al contempo di funzionalità di sicurezza e privacy avanzate.
-
-## **Installare GrapheneOS**
-
-Come indicato nella sezione delle buone pratiche, è consigliato fare uso della guida di installazione ufficiale raccomandata. Ci sono due metodi per installare GrapheneOS, ovvero usando l'[installer basato su WebUSB](https://grapheneos.org/install/web) oppure facendo uso della [guida di installazione da riga di comando](https://grapheneos.org/install/cli)
-
-**Installazione basata su Web USB** Per installare GrapheneOS usando il metodo dell'installer Web, di norma avrai bisogno dei seguenti materiali e risorse:
-
-- 2GB di memoria libera e 32GB di spazio di archiviazione libero.
-- Cavo USB (A o C)
-- Sistema operativo supportato: Windows 10, Windows 11, macOS Big Sur (11 - 13), Arch Linux, Debian (10 - 12), Ubuntu (22.04, 22.10 e 23.04), ChromeOS, GrapheneOS, Google Android (stock Pixel OS)
-- Browser supportati: Chromium (non supportato con Ubuntu), Vanadium (GrapheneOS), Google Chrome, Microsoft Edge, Brave Browser.
-
-Dai un'occhiata alla guida di installazione tramite il link qui sotto e segui il processo di installazione
-
-[Guida all'installer Web di GrapheneOS](https://grapheneos.org/install/web#prerequisites)
-
-**Installazione da riga di comando** L'installazione da riga di comando non è raccomandata per gli utenti che non sono tecnicamente orientati e i seguenti strumenti e risorse sono richiesti per l'installazione da riga di comando;
-
-- Dovresti avere almeno 2GB di memoria libera disponibile e 32GB di spazio di archiviazione libero
-- Cavo USB (A o C)
-- Sistema operativo supportato Windows 10 Windows 11 macOS Big Sur (11) macOS Monterey (12) macOS Ventura (13) Arch Linux Debian 10 (buster) Debian 11 (bullseye) Debian 12 (bookworm) Ubuntu 20.04 LTS Ubuntu 22.04 LTS Ubuntu 22.10 Ubuntu 23.04
-- Installer Web da Android, ChromeOS o GrapheneOS
-
-Dai un'occhiata alla guida di installazione tramite il link qui sotto e segui il processo di installazione 
-
-[Installazione da riga di comando](https://grapheneos.org/install/cli#prerequisites)
-
-## **Buone pratiche**
-
-**Mantieni il sistema operativo aggiornato** Aggiorna regolarmente GrapheneOS per assicurarti di avere le patch di sicurezza e i miglioramenti più recenti.
-
-**Usa password robuste** Imposta password robuste e uniche per la cifratura del dispositivo e i login delle app per impedire l'accesso non autorizzato.
-
-**Permessi delle app** Rivedi e gestisci con attenzione i permessi delle app, concedendo solo ciò che è necessario al funzionamento di ciascuna app.
-
-**Backup regolari** Esegui backup regolari dei tuoi dati in caso di perdita del dispositivo o corruzione dei dati.
-
-**Cifra l'archiviazione** Se non è abilitata per impostazione predefinita, cifra l'archiviazione del tuo dispositivo per proteggere i tuoi dati se il dispositivo viene perso o rubato.
-
-**Schermata di blocco sicura** Usa una schermata di blocco sicura, come un PIN, una password o l'autenticazione biometrica, per impedire l'accesso non autorizzato.
-
-**Evita di fare il root del tuo dispositivo Android** Evita di fare il root o sbloccare il bootloader, poiché questo può indebolire la sicurezza del dispositivo.
-
-**Verifica le fonti delle app** Verifica l'autenticità delle app e delle loro fonti per evitare di installare software dannoso.
-
-**Installa un browser focalizzato sulla privacy** Considera l'uso di un browser focalizzato sulla privacy come Brave browser, Firefox o Bromite per una navigazione sicura.
-
-**Controlla regolarmente le app** Rivedi periodicamente e disinstalla le app che non usi o di cui non ti fidi più per ridurre la superficie d'attacco.
-
-**Abilita l'autenticazione a due fattori (2FA)** Abilita la 2FA per i tuoi account online per aggiungere un ulteriore livello di sicurezza.
-
-**Evita il Wi-Fi pubblico** Fai attenzione quando ti connetti a reti Wi-Fi pubbliche, poiché possono essere meno sicure. Usa una VPN quando necessario.
-
-**Fai attenzione ai dati di posizione** Limita il tracciamento della posizione per le app e considera l'uso di uno strumento di falsificazione della posizione se tieni alla privacy.
-
-**Evita link e allegati sconosciuti** Diffida di link e allegati email non richiesti, poiché potrebbero essere tentativi di phishing o malware.
-
-**Rivedi le impostazioni predefinite** Rivedi e regola con attenzione le impostazioni predefinite per allinearle alle tue preferenze di privacy.
-
-**Supporto della comunità** Interagisci con la comunità e i forum di GrapheneOS per consigli, aggiornamenti e suggerimenti sulla sicurezza. Puoi contattare il team e restare aggiornato cliccando [qui](https://grapheneos.org/contact) per scoprire altri contatti.
-
-**Usa il metodo di installazione ufficiale** GrapheneOS offre due metodi di installazione ufficialmente supportati. Gli utenti possono optare per l'installer basato su WebUSB, raccomandato per la maggior parte delle persone, oppure possono seguire la guida di installazione da riga di comando, pensata per gli utenti più tecnicamente inclini.
-
-## **Conclusione**
-
-In sostanza, GrapheneOS riguarda la fornitura di un sistema operativo mobile alternativo che dà priorità alla privacy e alla sicurezza dei suoi utenti, dando loro maggiore controllo sulla propria vita digitale e offrendo al contempo compatibilità con le app su cui fanno affidamento. È un progetto che mira a stabilire uno standard elevato per la sicurezza e la privacy dei dispositivi mobili in un'epoca in cui queste preoccupazioni sono fondamentali.
+- Il team e il forum di GrapheneOS sono i luoghi migliori per trovare aggiornamenti e consigli sulla sicurezza: [contatta il team](https://grapheneos.org/contact).
 
 ## Pagine correlate
 
-- [Messaggistica sicura](Secure_Messengers.md) — comunicazione privata su un dispositivo rinforzato
-- [Crittografia PGP](PGP_Encryption.md) — email e scambio di file crittografati
-- [VPN e DVPN](VPN_and_DVPN.md) — privacy a livello di rete su dispositivi mobili
-- [Browser web](Web_Browsers.md) — scegliere e rafforzare un browser mobile
+- [Messaggistica sicura](/privacy-tools/secure-messengers): comunicazioni private su un dispositivo rafforzato
+- [Crittografia PGP](/privacy-tools/pgp-encryption): posta crittografata e scambio di file
+- [VPN e DVPN](/privacy-tools/vpn-and-dvpn): privacy a livello di rete sui dispositivi mobili
+- [Browser web](/privacy-tools/web-browsers): scegliere e rafforzare un browser mobile

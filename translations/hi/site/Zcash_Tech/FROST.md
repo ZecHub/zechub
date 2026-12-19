@@ -1,155 +1,107 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/FROST.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="पृष्ठ संपादित करें"/>
 </a>
+
 # FROST
 
+FROST लोगों के एक समूह को एक कुंजी का साझा नियंत्रण देता है। हर व्यक्ति के पास उसका एक हिस्सा होता है, और हस्ताक्षर करने के लिए तय संख्या में लोगों (उदाहरण के लिए, 5 में से कोई भी 3) को मिलकर काम करना होता है। इसका नतीजा एक सामान्य सिग्नेचर [signature] होता है, इसलिए नेटवर्क पर नज़र रखने वाला कोई भी व्यक्ति यह नहीं जान सकता कि इसमें एक से अधिक लोग शामिल थे।
 
-## संक्षेप में
+## एक नज़र में
 
-* FROST (Flexible Round-Optimised Schnorr Threshold Signatures) एक threshold signature और distributed key generation protocol है: कई signers एक साझा private key का एक share रखते हैं, और एक signature बनाने के लिए उनमें से threshold संख्या को सहयोग करना होता है।
-* क्योंकि परिणाम एक single Schnorr signature होता है, इस तरह किया गया transaction नेटवर्क पर एक सामान्य transaction जैसा दिखाई देता है।
-* इसमें communication के न्यूनतम rounds की आवश्यकता होती है, यह parallel में चल सकता है, और यह किसी गलत व्यवहार करने वाले participant की पहचान कर उसे बाहर कर सकता है।
-* Zcash के लिए, इसका अर्थ है कि FROST कई भौगोलिक रूप से अलग-अलग parties को shielded ZEC की spend authority नियंत्रित करने में सक्षम बनाता है — जो custody, escrow, non-custodial services, और Zcash Shielded Assets (ZSA) के लिए उपयोगी है।
-* इसे Chelsea Komlo (University of Waterloo, Zcash Foundation) और Ian Goldberg (University of Waterloo) ने बनाया था।
+| | |
+|---|---|
+| **पूरा नाम** | Flexible Round-Optimised Schnorr थ्रेशोल्ड सिग्नेचर |
+| **निर्माता** | Chelsea Komlo (University of Waterloo, Zcash Foundation) और Ian Goldberg (University of Waterloo) |
+| **यह क्या है** | थ्रेशोल्ड सिग्नेचर और वितरित की जनरेशन (distributed key generation, DKG) प्रोटोकॉल |
+| **राउंड** | दो-राउंड साइनिंग, या प्रीप्रोसेसिंग चरण के साथ एक राउंड |
+| **आउटपुट** | एक Schnorr सिग्नेचर, इसलिए लेनदेन [transaction] सामान्य लेनदेन जैसा दिखता है |
+| **मानक** | [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html), जून 2024 |
+| **Zcash में** | कस्टडी, एस्क्रो, नॉन-कस्टोडियल सेवाओं और Zcash शील्डेड एसेट (ZSA) के लिए शील्डेड ZEC की खर्च प्राधिकरण का साझा नियंत्रण |
 
-## मुख्य व्याख्या
+## पृष्ठभूमि: Schnorr सिग्नेचर
 
-### Schnorr signature क्या है?
+Schnorr डिजिटल सिग्नेचर तीन एल्गोरिदम का एक समूह है: `KeyGen`, `Sign` और `Verify`। यहाँ इनका मुख्य लाभ यह है कि जब कई कुंजियाँ एक ही संदेश पर हस्ताक्षर करती हैं, तो उन सिग्नेचर को मिलाकर एक बनाया जा सकता है। इससे मल्टीसिग भुगतान और अन्य बहु-पक्षीय लेनदेन काफी छोटे हो सकते हैं।
 
-एक Schnorr digital signature algorithms का एक set है: (KeyGen, Sign, Verify).
+## FROST क्या जोड़ता है
 
-Schnorr signatures के कई फायदे हैं। एक मुख्य लाभ यह है कि जब एक ही message पर sign करने के लिए कई keys का उपयोग किया जाता है, तो resulting signatures को मिलाकर एक single signature बनाया जा सकता है। इससे multisig payments और multisig-संबंधित अन्य transactions का आकार काफी कम हो सकता है।
+FROST, Schnorr योजना का थ्रेशोल्ड संस्करण है। थ्रेशोल्ड व्यवस्था में, साझा निजी कुंजी का हिस्सा रखने वाले हस्ताक्षरकर्ताओं की तय संख्या को मिलकर हस्ताक्षर करना होता है। मिलकर काम करने में नेटवर्क राउंड लगते हैं, जो तब मुश्किल पैदा करता है जब कुंजी के हिस्से सीमित उपकरणों पर हों या नेटवर्क अविश्वसनीय हों। FROST इस लागत को घटाता है:
 
-### FROST क्या है?
+- **कम राउंड।** यह 2-राउंड प्रोटोकॉल के रूप में चलता है, या प्रीप्रोसेसिंग चरण के बाद एक ही साइनिंग राउंड में।
+- **समानांतर साइनिंग।** एक ऐसी तकनीक की बदौलत, जो जालसाज़ी के हमलों से भी बचाती है, असीमित संख्या में साइनिंग ऑपरेशन एक ही समय पर सुरक्षित रूप से चलाए जा सकते हैं।
+- **दुर्व्यवहार का प्रबंधन।** किसी प्रतिभागी के दुर्व्यवहार करने पर प्रोटोकॉल रुक सकता है, और उस प्रतिभागी की पहचान करके उसे भविष्य के ऑपरेशन से बाहर रखा जाता है।
+- **सिद्ध सुरक्षा।** [लेख](https://eprint.iacr.org/2020/852.pdf#page=16) चुने हुए संदेश के हमलों के विरुद्ध सुरक्षा सिद्ध करता है, यह मानते हुए कि असतत लघुगणक समस्या कठिन है और हमलावर थ्रेशोल्ड से कम प्रतिभागियों को नियंत्रित करता है।
 
-**Flexible Round-Optimised Schnorr Threshold Signatures** -
-*Chelsea Komlo (University of Waterloo, Zcash Foundation) और Ian Goldberg (University of Waterloo) द्वारा निर्मित।*
+वीडियो: [थ्रेशोल्ड सिग्नेचर क्या हैं? Chelsea Komlo, Zcon3](https://youtu.be/cAfTTfblzoU?t=110) पर।
 
-FROST एक threshold signature और distributed key generation protocol है, जिसे communication के न्यूनतम rounds की आवश्यकता होती है और जिसे parallel में चलाया जा सकता है। FROST protocol, Schnorr signature scheme का एक threshold version है।
+## यह कैसे काम करता है
 
-Single-party setting में signatures के विपरीत, threshold signatures में threshold संख्या के signers के बीच सहयोग आवश्यक होता है, जहाँ प्रत्येक signer एक साझा private key का एक share रखता है।
+1. **कुंजी जनरेशन।** *n* प्रतिभागी एक साझा सत्यापन कुंजी बनाने के लिए वितरित की जनरेशन (DKG) प्रोटोकॉल चलाते हैं। हर प्रतिभागी के पास एक निजी गुप्त कुंजी हिस्सा और एक सार्वजनिक सत्यापन कुंजी हिस्सा होता है।
+2. **साइनिंग।** इसके बाद *n* में से कोई भी *t* प्रतिभागी थ्रेशोल्ड साइनिंग प्रोटोकॉल चलाते हैं और मिलकर एक मान्य Schnorr सिग्नेचर बनाते हैं।
 
-[Threshold Signatures क्या हैं? Chelsea Komlo - Zcon3](https://youtu.be/cAfTTfblzoU?t=110)
+![FROST overview: key generation followed by threshold signing](/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp)
 
-इसके परिणामस्वरूप, threshold setting में signatures बनाते समय signers के बीच network rounds के कारण अतिरिक्त overhead आता है, जिससे यह महँगा हो जाता है जब secret shares network-limited devices पर संग्रहीत हों या coordination अविश्वसनीय networks पर हो रहा हो।
+## एक उपमा
 
-Signing operations के दौरान network overhead को एक नई technique का उपयोग करके कम किया जाता है, जो forgery attacks से सुरक्षा देती है और अन्य schemes पर भी लागू होती है।
+FROST एक ऐसे बैंक लॉकर जैसा है, जो तभी खुलता है जब पर्याप्त अधिकृत कुंजीधारक अपनी कुंजियाँ एक साथ घुमाते हैं। हर कुंजीधारक का होना ज़रूरी नहीं, बस तय संख्या में लोगों का होना चाहिए, जैसे 5 में से कोई भी 3। लॉकर खुल जाने के बाद, बाहर का पर्यवेक्षक यह नहीं जान सकता कि कौन-से कुंजीधारक आए थे या इसमें एक से अधिक लोग शामिल थे। इसी तरह, कोई समूह मिलकर Zcash लेनदेन को अधिकृत कर सकता है, जबकि नेटवर्क को एक सामान्य दिखने वाला सिग्नेचर ही दिखाई देता है।
 
-FROST threshold signature protocols को बेहतर बनाता है, क्योंकि यह unlimited संख्या में signature operations को सुरक्षित रूप से parallel (concurrency) में करने की अनुमति देता है।
+## गहराई से जानें
 
-इसे या तो 2-round protocol के रूप में उपयोग किया जा सकता है, जहाँ signers कुल 2 messages भेजते और प्राप्त करते हैं, या preprocessing stage के साथ एक optimised single-round signing protocol के रूप में।
+### कुंजी जनरेशन (DKG)
 
-FROST अपनी efficiency improvements आंशिक रूप से इस प्रकार हासिल करता है कि protocol गलत व्यवहार करने वाले participant की मौजूदगी में abort कर सकता है, जिसके बाद उस participant की पहचान कर उसे भविष्य की operations से बाहर किया जाता है।
+इस चरण में लंबे समय तक इस्तेमाल होने वाले गुप्त कुंजी हिस्से और एक संयुक्त सत्यापन कुंजी बनाई जाती है, और इसे *n* प्रतिभागी चलाते हैं।
 
-यह प्रमाण कि FROST chosen-message attacks के विरुद्ध सुरक्षित है, बशर्ते discrete logarithm problem कठिन हो और adversary threshold से कम participants को नियंत्रित करता हो, [यहाँ](https://eprint.iacr.org/2020/852.pdf#page=16) दिए गए हैं।
+- FROST, Pedersen के DKG (GJKR03) पर आधारित है, जो उप-प्रक्रियाओं के रूप में Shamir की गुप्त साझाकरण विधि और Feldman की सत्यापन योग्य गुप्त साझाकरण विधि का उपयोग करता है।
+- हर प्रतिभागी अपने गुप्त हिस्से का ज़ीरो-नॉलेज प्रूफ (zero-knowledge proof) भी भेजता है, जो स्वयं एक Schnorr सिग्नेचर है। जब *t* ≥ *n*/2 हो, तो यह दुष्ट-कुंजी हमलों से सुरक्षा देता है।
+- अंत में, एक संयुक्त सत्यापन कुंजी `vk` मौजूद होती है। हर प्रतिभागी Pᵢ के पास लंबे समय तक इस्तेमाल होने वाला एक गुप्त हिस्सा `(i, skᵢ)` और एक सत्यापन कुंजी हिस्सा `vkᵢ = skᵢ·G` होता है। दूसरे लोग Pᵢ के सिग्नेचर हिस्सों की जाँच करने के लिए `vkᵢ` का उपयोग करते हैं, और बाहरी पक्ष समूह के सिग्नेचर सत्यापित करने के लिए `vk` का उपयोग करते हैं।
 
-### FROST कैसे काम करता है?
+### थ्रेशोल्ड साइनिंग
 
-FROST protocol में दो महत्वपूर्ण components होते हैं:
+यह चरण बिना अतिरिक्त संवाद के हर सिग्नेचर का नॉन्स बनाने के लिए योगात्मक गुप्त साझाकरण और हिस्सों का रूपांतरण इस्तेमाल करता है। यह समानांतर संचालन को सीमित किए बिना जालसाज़ी के ज्ञात हमलों को रोकने के लिए बाइंडिंग तकनीकों का भी उपयोग करता है।
 
-पहले, n participants एक distributed key generation (DKG) protocol चलाते हैं ताकि एक common verification key उत्पन्न की जा सके। अंत में, प्रत्येक participant को एक private secret key share और एक public verification key share प्राप्त होता है।
+**प्रीप्रोसेसिंग (एक बार, कई सिग्नेचर के लिए दोबारा इस्तेमाल)।** हर प्रतिभागी बाद में इस्तेमाल के लिए दीर्घवृत्तीय वक्र (EC) बिंदुओं के जोड़ों की एक तय संख्या तैयार करता है।
 
-इसके बाद, कोई भी t-out-of-n participants threshold signing protocol चला सकते हैं ताकि मिलकर एक valid Schnorr signature बनाया जा सके।
+![FROST preprocessing stage: each participant prepares pairs of elliptic curve points](/content-images/preprocess-5cbb14f892.webp)
 
-<a href="">
-    <img src="/content-images/1634081807-frost-flexible-round-optimize-3697a713d9.webp" alt="" width="400" height="300"/>
-</a>
+**साइनिंग राउंड 1।** हर प्रतिभागी Pᵢ निजी नॉन्स का एक जोड़ा `(dᵢ, eᵢ)` और उनसे मेल खाने वाले EC बिंदु `(Dᵢ, Eᵢ)` बनाता है, फिर उन बिंदुओं को सभी के साथ साझा करता है और उसे मिले जोड़ों को सहेजता है।
 
-## दृश्य / उपमा
+**साइनिंग राउंड 2।** इस ऑपरेशन में *n* में से *t* प्रतिभागी मिलकर सिग्नेचर बनाते हैं। इसकी मुख्य तकनीक *t*-में-से-*t* योगात्मक गुप्त साझाकरण है। यह जालसाज़ी को रोकता है, क्योंकि हमलावर अलग-अलग साइनिंग ऑपरेशन के सिग्नेचर हिस्सों को मिला नहीं सकते, न ही हस्ताक्षरकर्ताओं या प्रकाशित बिंदुओं का क्रम बदल सकते हैं।
 
-FROST को एक safe-deposit box की तरह समझिए जो तभी खुलता है जब कई अधिकृत keyholders अपनी चाबियाँ एक साथ घुमाते हैं — लेकिन हर keyholder का होना ज़रूरी नहीं; केवल एक निश्चित संख्या चाहिए (उदाहरण के लिए, 5 में से कोई भी 3)। एक बार box खुल जाने पर, बाहर से देखने वाला यह नहीं बता सकता कि कौन-कौन से keyholders आए थे, या यहाँ तक कि एक से अधिक लोग शामिल थे। इसी तरह, एक समूह मिलकर Zcash transaction को अधिकृत कर सकता है, जबकि नेटवर्क को केवल एक सामान्य signature दिखाई देती है।
+![FROST signing: participants combine signature shares into one Schnorr signature](/content-images/sign-402794d36a.webp)
 
-## गहराई से समझें
+चैलेंज `c` की गणना हो जाने पर, हर प्रतिभागी अपने एक बार इस्तेमाल होने वाले नॉन्स और अपने दीर्घकालिक हिस्से (समूह कुंजी का डिग्री *t*−1 वाला Shamir हिस्सा) से एक रिस्पॉन्स `zᵢ` की गणना करता है और `zᵢ` को साझा करता है।
 
-**Distributed key generation (DKG)**
+[पूरा शोधपत्र](https://eprint.iacr.org/2020/852.pdf) पढ़ें।
 
-इस phase का उद्देश्य long-lived secret key shares और एक joint verification key उत्पन्न करना है। यह phase n participants द्वारा चलाया जाता है।
+## व्यापक इकोसिस्टम में FROST
 
-FROST अपना key generation phase Pedersen's DKG (GJKR03) पर बनाता है, जो Shamir's secret sharing और Feldman's verifiable secret sharing schemes दोनों को subroutines के रूप में उपयोग करता है। इसके अतिरिक्त, प्रत्येक participant को अन्य participants को zero-knowledge proof भेजकर अपने secret की जानकारी प्रदर्शित करनी होती है, जो स्वयं एक Schnorr signature होती है। यह अतिरिक्त step t ≥ n/2 होने पर rogue-key attacks से सुरक्षा देता है।
+- **[Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost)** ने अपने थ्रेशोल्ड-साइनिंग सिस्टम के लिए अपना संस्करण बनाया। यह सिग्नेचर एग्रीगेटर की भूमिका हटा देता है, ताकि हर प्रतिभागी दूसरों के काम की पुष्टि करे, और एक बार की प्रीप्रोसेसिंग के बजाय तीसरा साइनिंग राउंड जोड़ता है।
+- **[ROAST](https://eprint.iacr.org/2022/550.pdf) (Blockstream)**, FROST जैसी थ्रेशोल्ड योजनाओं के ऊपर बनाया गया एक रैपर है, जिसे [Liquid साइडचेन](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/) के लिए प्रस्तावित किया गया है। यह सुनिश्चित करता है कि ईमानदार हस्ताक्षरकर्ताओं का कोरम हमेशा एक मान्य सिग्नेचर प्राप्त कर सके, भले ही कुछ हस्ताक्षरकर्ता बाधा डालें और नेटवर्क की लेटेंसी बहुत अधिक हो।
+- **IETF।** दो-राउंड संस्करण जून 2024 में IRTF Crypto Forum Research Group की समीक्षा के बाद [RFC 9591](https://www.rfc-editor.org/rfc/rfc9591.html) के रूप में प्रकाशित हुआ। इससे यह एक मानकीकृत योजना बन गई है, जिसे सॉफ़्टवेयर, हार्डवेयर उपकरण और सेवाएँ लागू कर सकती हैं।
 
-DKG protocol के अंत में, एक joint verification key vk उत्पन्न होती है। प्रत्येक participant Pᵢ के पास एक value (i, skᵢ ) होती है, जो उसका long-lived secret share है, और एक verification key share vkᵢ = skᵢ *G होती है। Participant Pᵢ की verification key share vkᵢ का उपयोग अन्य participants signing phase के दौरान Pᵢ के signature shares की शुद्धता सत्यापित करने के लिए करते हैं, जबकि verification key vk का उपयोग बाहरी parties समूह द्वारा जारी signatures को सत्यापित करने के लिए करते हैं।
+## Zcash के लिए इसका क्या अर्थ है
 
-**Threshold Signing**
+FROST अलग-अलग जगहों पर मौजूद कई पक्षों को शील्डेड ZEC के खर्च प्राधिकरण का साझा नियंत्रण देता है। किसी एक व्यक्ति के पास पूरी कुंजी नहीं होती, और लेनदेन किसी भी दूसरे शील्डेड लेनदेन जैसा दिखता है। इससे भुगतान को ट्रैक करने के विरुद्ध मज़बूत सुरक्षा बनी रहती है और विश्लेषण के लिए उपलब्ध ब्लॉकचेन डेटा सीमित रहता है।
 
-यह phase उन ज्ञात techniques पर आधारित है जो additive secret sharing और share conversion का उपयोग करके प्रत्येक signature के लिए nonce को non-interactively उत्पन्न करती हैं। यह concurrency को सीमित किए बिना ज्ञात forgery attacks से बचने के लिए binding techniques का भी उपयोग करता है।
+यह एस्क्रो प्रदाताओं, DAO और टीम कोष, कस्टोडियन और अन्य नॉन-कस्टोडियल सेवाओं के लिए उपयोगी है। यह Zcash शील्डेड एसेट (ZSA) के खर्च और जारी करने के प्राधिकरण के प्रबंधन के लिए भी स्वाभाविक रूप से उपयुक्त है।
 
-Preprocessing stage में, प्रत्येक participant बाद में उपयोग के लिए Elliptic Curve (EC) points की pairs की एक निश्चित संख्या तैयार करता है। यह stage कई threshold signing phases में एक बार चलती है।
-
-<a href="">
-    <img src="/content-images/preprocess-5cbb14f892.webp" alt="" width="400" height="300"/>
-</a>
-
-Signing Round 1: प्रत्येक participant Pᵢ एक single private nonce pair (dᵢ, eᵢ) और उससे संबंधित EC points की pair (Dᵢ, Eᵢ) उत्पन्न करके शुरू करता है, फिर points की इस pair को अन्य सभी participants को broadcast करता है। प्रत्येक participant बाद में उपयोग के लिए इन EC points की pairs को store करता है। Signing rounds 2 और 3 वास्तविक operations हैं जिनमें t-out-of-n participants मिलकर एक valid Schnorr signature बनाते हैं।
-
-Signing Round 2: Participants मिलकर एक valid Schnorr signature बनाते हैं। इस round के पीछे की मुख्य technique t-out-of-t additive secret sharing है।
-
-यह step forgery attacks को रोकता है क्योंकि attackers अलग-अलग signing operations के बीच signature shares को combine नहीं कर सकते, न ही signers के set या प्रत्येक signer के लिए प्रकाशित points को permute कर सकते हैं।
-
-<a href="">
-    <img src="/content-images/sign-402794d36a.webp" alt="" width="400" height="300"/>
-</a>
-
-Challenge c की गणना हो जाने के बाद, प्रत्येक participant single-use nonces और long-term secret shares का उपयोग करके response zᵢ की गणना कर सकता है, जो समूह की long-lived key के t-out-of-n (degree t-1) Shamir secret shares होते हैं। Signing round 2 के अंत में, प्रत्येक participant zᵢ को अन्य participants को broadcast करता है।
-
-[पूरा paper पढ़ें](https://eprint.iacr.org/2020/852.pdf)
-
-### व्यापक ecosystem में FROST का उपयोग
-
-**[Coinbase](https://github.com/coinbase/kryptology/tree/master/pkg/dkg/frost) में FROST**
-
-Coinbase के threshold-signing systems की efficiency सुधारने के लिए, उन्होंने FROST का एक version विकसित किया। Coinbase implementation में मूल FROST draft की तुलना में कुछ छोटे बदलाव किए गए हैं।
-
-उन्होंने signature aggregator role का उपयोग न करने का निर्णय लिया। इसके बजाय, प्रत्येक participant एक signature aggregator है। यह design अधिक सुरक्षित है: protocol में सभी participants दूसरों की computations को verify करते हैं, जिससे उच्च स्तर की security मिलती है और risk कम होता है। Implementation को तेज़ करने के लिए one-time preprocessing stage को भी हटा दिया गया, और उसकी जगह तीसरा signing round इस्तेमाल किया गया।
-
----
-
-**Blockstream द्वारा [ROAST](https://eprint.iacr.org/2022/550.pdf)**
-
-FROST पर एक application-specific improvement Bitcoin के लिए [Blockstream Liquid Sidechain](https://blog.blockstream.com/roast-robust-asynchronous-schnorr-threshold-signatures/) पर उपयोग हेतु प्रस्तावित की गई है।
-
-“ROAST threshold signature schemes जैसे FROST के ऊपर एक सरल wrapper है। यह सुनिश्चित करता है कि honest signers का एक quorum, जैसे Liquid functionaries, disruptive signers की मौजूदगी में भी हमेशा एक valid signature प्राप्त कर सके, भले ही network connections में मनमानी रूप से उच्च latency हो।”
-
----
-
-**IETF में FROST**
-
-Internet Engineering Task Force, जिसकी स्थापना 1986 में हुई थी, Internet के लिए standards development की प्रमुख organisation है। IETF ऐसे voluntary standards विकसित करता है जिन्हें अक्सर Internet users, network operators, और equipment vendors अपनाते हैं, और इस तरह Internet की दिशा को आकार देने में मदद मिलती है।
-
-FROST version 11 (two-round variant) को [IRTF में submit किया गया है](https://datatracker.ietf.org/doc/draft-irtf-cfrg-frost/11/). यह Internet भर में, hardware devices में, और आने वाले वर्षों में अन्य services के लिए एक नए threshold signature scheme standard के रूप में FROST के पूर्ण मूल्यांकन की दिशा में एक महत्वपूर्ण कदम है।
-
-
-## व्यावहारिक निहितार्थ
-
-बिलकुल हाँ। Zcash में FROST के आने से कई parties, जो भौगोलिक रूप से अलग-अलग हों, shielded ZEC की spend authority को नियंत्रित कर सकेंगी। इस signature scheme का उपयोग करके broadcast किए गए transactions नेटवर्क पर अन्य transactions से अलग नहीं दिखेंगे, जिससे payment tracking के विरुद्ध मजबूत resistance बना रहेगा और analysis के लिए उपलब्ध blockchain data की मात्रा सीमित रहेगी।
-
-व्यवहार में, इससे नेटवर्क पर applications की एक विस्तृत श्रृंखला बनाई जा सकेगी, जिनमें escrow providers से लेकर अन्य non-custodial services तक शामिल हैं।
-
-FROST, Zcash Shielded Assets (ZSA) के सुरक्षित issuance और management में भी एक आवश्यक component बन जाएगा, जिससे development orgs और exchanges जैसे ZEC custodians के भीतर spend authority का अधिक सुरक्षित प्रबंधन संभव होगा, और साथ ही यह क्षमता Zcash users को भी मिलेगी।
+इसे कब इस्तेमाल करें, इसके फ़ायदे-नुकसान और कौन-से उपकरण इसका समर्थन करते हैं, यह जानने के लिए [FROST और थ्रेशोल्ड कस्टडी](/zcash-tech/frost-threshold-custody) पढ़ें। इसे स्वयं आज़माने के लिए, [Zkool मल्टीसिग](/guides/zkool-multisig) और [YWallet FROST डेमो](/guides/ywallet-frost-demo) गाइड देखें।
 
 ## आम गलतियाँ
 
-**FROST को पारंपरिक on-chain multisig समझ लेना**। पारंपरिक multisig on-chain कई signers या कई signatures को प्रकट कर सकता है। FROST एक single aggregated Schnorr signature बनाता है, इसलिए transaction एक single-signature transaction से अलग नहीं पहचाना जा सकता।
-
-**यह मान लेना कि threshold से कम लोग sign कर सकते हैं**। केवल threshold संख्या (t-out-of-n) के participants, जो साथ मिलकर कार्य करें, एक valid signature बना सकते हैं; इससे छोटा कोई भी group ऐसा नहीं कर सकता।
-
-**यह मान लेना कि FROST off-chain सब कुछ छिपा देता है**। FROST on-chain signature की रक्षा करता है, लेकिन signers के बीच coordination फिर भी off-chain होता है और उसके लिए अपनी अलग privacy और security controls की आवश्यकता होती है।
-
+- **FROST को पारंपरिक ऑन-चेन मल्टीसिग समझ लेना।** पारंपरिक मल्टीसिग से कई हस्ताक्षरकर्ताओं या कई सिग्नेचर का ऑन-चेन खुलासा हो सकता है। FROST एक ही संयुक्त Schnorr सिग्नेचर बनाता है, इसलिए लेनदेन एकल-सिग्नेचर लेनदेन से अलग नहीं दिखता।
+- **यह मान लेना कि थ्रेशोल्ड से कम प्रतिभागी हस्ताक्षर कर सकते हैं।** केवल थ्रेशोल्ड संख्या (n में से t) में मिलकर काम करने वाले प्रतिभागी ही मान्य सिग्नेचर बना सकते हैं; इससे छोटा कोई भी समूह ऐसा नहीं कर सकता।
+- **यह मान लेना कि FROST ऑफ-चेन हर चीज़ छिपा देता है।** FROST ऑन-चेन सिग्नेचर की रक्षा करता है, लेकिन हस्ताक्षरकर्ताओं के बीच समन्वय अब भी ऑफ-चेन होता है और उसके लिए अपने गोपनीयता और सुरक्षा नियंत्रणों की ज़रूरत होती है।
 
 ## संबंधित पृष्ठ
 
-- [Halo](/zcash-tech/halo) — Zcash के Orchard pool में प्रयुक्त trustless, recursive proof system।
-- [Viewing Keys](/zcash-tech/viewing-keys) — shielded transactions के लिए selective disclosure।
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — जहाँ FROST spend/issuance authority के प्रबंधन में मदद करता है।
-- [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — Zcash privacy infrastructure का एक और मुख्य हिस्सा।
-
+- [FROST और थ्रेशोल्ड कस्टडी](/zcash-tech/frost-threshold-custody): इसका इस्तेमाल कब करें और कौन-से उपकरण इसका समर्थन करते हैं।
+- [Halo](/zcash-tech/halo): Zcash के Orchard पूल में इस्तेमाल होने वाला भरोसे-रहित, पुनरावर्ती प्रूफ सिस्टम।
+- [व्यूइंग की](/zcash-tech/viewing-keys): शील्डेड लेनदेन के लिए सिलेक्टिव डिस्क्लोज़र।
+- [Zcash शील्डेड एसेट](/zcash-tech/zcash-shielded-assets): जहाँ FROST खर्च और जारी करने के प्राधिकरण का प्रबंधन करने में मदद करता है।
+- [Zcash वॉलेट सिंकिंग](/zcash-tech/zcash-wallet-syncing): Zcash गोपनीयता इंफ्रास्ट्रक्चर का एक और मुख्य हिस्सा।
 
 ## आगे सीखें
 
-[Coinbase लेख - Threshold Signatures](https://www.coinbase.com/blog/threshold-digital-signatures)
-
-[Shamir Secret Sharing - व्याख्या और उदाहरण](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
-
-[Schnorr Digital Signatures पर छोटा वीडियो](https://youtu.be/r9hJiDrtukI?t=19)
-
-___
-___
+- [Coinbase: थ्रेशोल्ड सिग्नेचर](https://www.coinbase.com/blog/threshold-digital-signatures)
+- [Shamir गुप्त साझाकरण: व्याख्या और उदाहरण](https://www.geeksforgeeks.org/shamirs-secret-sharing-algorithm-cryptography/)
+- [Schnorr डिजिटल सिग्नेचर पर छोटा वीडियो](https://youtu.be/r9hJiDrtukI?t=19)

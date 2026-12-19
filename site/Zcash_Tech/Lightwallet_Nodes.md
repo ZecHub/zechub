@@ -8,17 +8,18 @@
 ## TL;DR
 
 * Most people use Zcash through a light wallet, which does not download the whole blockchain. Instead, it talks to a server that has already done that work.
-* Two pieces of software serve light wallets today: **lightwalletd**, the original service written in Go, and **Zaino**, a newer indexer written in Rust.
+* Three pieces of software commonly serve light wallets today: **lightwalletd** (original, Go), **Zaino** (Rust indexer), and **ztreamer** (high-performance Rust indexer from Zcash Labs that powers the public fastz.cash network).
 * Your keys never leave your device, and the server cannot spend your funds or read the amounts and memos inside fully shielded transactions.
 * What the server is well placed to learn is your IP address and the timing of your activity — shielded transactions protect what goes on the blockchain, not your connection to the server.
 * Tor removes the IP identifier; it is available in wallets built on `zcash_client_backend`, and in ZODL it is a setting in Advanced Settings.
-* You can change which server your wallet uses, or run your own — both lightwalletd and Zaino are open source.
+* ZODL for Android (3.20.0 and later) also hides your IP by default with a private connection over [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): a relay sees your IP but not your requests, and ZODL's gateway sees your requests but not your IP.
+* You can change which server your wallet uses, or run your own — lightwalletd, Zaino, and ztreamer are all open source.
 
 ## Core Explanation
 
 Most people use Zcash through a light wallet, which does not download the whole blockchain. Instead, it talks to a server that has already done that work. This page explains what those servers are, what they can and cannot see about you, how to route your connection over Tor, and how to change the server your wallet uses.
 
-Two pieces of software serve light wallets today. **lightwalletd** is the original service, written in Go. **Zaino** is a newer indexer written in Rust, built as part of the zcashd deprecation work.
+Three pieces of software commonly serve light wallets today. **lightwalletd** is the original service, written in Go. **Zaino** is a newer indexer written in Rust, built as part of the zcashd deprecation work. **ztreamer** is a high-performance Rust indexer from Zcash Labs that powers the public fastz.cash network.
 
 ### What a light wallet server does
 
@@ -77,23 +78,39 @@ In **ZODL**, Tor is a setting in Advanced Settings. The wallet's release notes p
 
 Two caveats. Tor hides your IP from the server, but it does not change what the server learns from the requests you make. And onion routing adds latency, so syncing takes longer. Running your own server avoids the trust question differently, since then the operator is you.
 
+### Private connection over OHTTP
+
+Since 3.20.0 (November 2026), ZODL for Android connects to its servers through [Oblivious HTTP](/zcash-tech/oblivious-http) by default. The wallet seals each request for ZODL's OHTTP gateway and sends it through a relay run by an independent operator. The relay sees your IP address but not the request; the gateway and the lightwalletd behind it see the request but only the relay's address. This only protects you while the relay and gateway operators don't combine their records, and it covers ZODL's own servers, not a custom server you pick yourself.
+
 ### Zaino, the Rust indexer
 
 [Zaino](/zcash-tech/zaino) is an indexer written in Rust by the Zingo team, built to replace lightwalletd as part of the zcashd deprecation work. It serves light clients, full clients, and block explorers, reading chain data held by "either a Zebra or zcashd full validator".
 
-It is under active development, with version 0.8.0 released in August 2026. It aims to stay backward compatible with lightwalletd where possible, so wallets can point at it without being rewritten.
+It is under active development, with version 0.10.1 released in September 2026. It aims to stay backward compatible with lightwalletd where possible, so wallets can point at it without being rewritten.
 
 Zaino has its own page with architecture diagrams, so this page only covers its role as a light wallet server.
 
+### ztreamer and fastz.cash
+
+[ztreamer](https://github.com/zcashlabs/ztreamer) is a high-performance Zcash indexer and light-wallet server written in Rust by Zcash Labs. It is designed for low latency and high throughput, and it powers the public [fastz.cash](https://forum.zcashcommunity.com/t/announcing-fastz-cash-rpc-by-zcash-labs/59478) indexer network (announced 19 November 2026).
+
+fastz.cash runs regional edge servers (currently Frankfurt, London, Virginia, Oregon, São Paulo, Singapore, and Osaka). Each region has its own full node and local ztreamer index. TLS terminates at the node. Measured median time to first response for a GetLatestBlock call was approximately 35 ms worldwide. Block-range sync is reported up to ~3× faster than recent lightwalletd, with a small index footprint (~18 GB) that makes additional edge locations practical.
+
+Status and closest endpoint: [status.fastz.cash](https://status.fastz.cash).
+
+**Privacy note:** fastz.cash also runs Valar Group’s wallet-pir service. Vizor users can use it today for private sync queries that reduce the metadata the server learns about which notes or ranges are being requested. This is an additional privacy layer on top of the usual light-wallet threat model described above; it does not replace Tor or the choice of operator.
+
+ztreamer is open source and can be run independently (embedded Zakura node or remote mode). Like lightwalletd and Zaino, it serves the light-wallet protocol over gRPC. It is under active development and is positioned both as production infrastructure and as a proving ground for future light-wallet protocol improvements.
+
 ### Running your own
 
-The strongest option is to be your own operator, which removes the trust question entirely. Both servers are open source: [lightwalletd](https://github.com/zcash/lightwalletd) in Go and [Zaino](https://github.com/zingolabs/zaino) in Rust. Both read from a full validator, so you will also want [Zebra](/zcash-tech/zebra-full-node).
+The strongest option is to be your own operator, which removes the trust question entirely. All three servers are open source: [lightwalletd](https://github.com/zcash/lightwalletd) in Go, [Zaino](https://github.com/zingolabs/zaino) in Rust, and [ztreamer](https://github.com/zcashlabs/ztreamer) in Rust. They read from a full validator, so you will also want [Zebra](/zcash-tech/zebra-full-node) or Zakura. The zec.rocks servers are deployed with [Zcash Stack](/guides/zcash-stack), an open-source Helm chart and Docker Compose kit that runs Zebra and lightwalletd together.
 
 ## Practical Implications
 
 ### Server list
 
-The [hosh.zec.rocks](https://hosh.zec.rocks/zec) dashboard tracks public servers and their health, and is the place to check what is actually up. [status.zec.rocks](https://status.zec.rocks/) shows service status.
+The [hosh.zec.rocks](https://hosh.zec.rocks/zec) dashboard tracks public servers and their health, and is the place to check what is actually up. [status.zec.rocks](https://status.zec.rocks/) shows service status. For the fastz.cash network see [status.fastz.cash](https://status.fastz.cash).
 
 Servers listed on that dashboard at the time of writing:
 
@@ -104,8 +121,11 @@ Servers listed on that dashboard at the time of writing:
 | zec.0xrpc.io:443 | Run by 0xRPC, which offers free public endpoints for a number of chains and asks for donations to cover capacity |
 | zaino.unsafe.zec.rocks:443 | A Zaino instance. Note the hostname, treat it as experimental |
 | testnet.zec.rocks:443 | Testnet, with a Zaino testnet instance listed at zaino.testnet.unsafe.zec.rocks |
+| rpc.fastz.cash | Public ztreamer network by Zcash Labs. Check status.fastz.cash for regional endpoints and health. |
+| zero.zec.rocks:443 | Runs [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sync as usual; Orchard transactions go to a shared hub that publishes them. Attestation status on [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Zcash Labs' zero-indexer server, same design as zero.zec.rocks |
 
-Check the dashboard rather than trusting this list. Operators come and go, and a page like this ages.
+Check the dashboards rather than trusting this list. Operators come and go, and a page like this ages.
 
 ### Changing the server in your wallet
 
@@ -117,11 +137,11 @@ The menu paths below were correct when this page was updated, but wallet interfa
 
 Formerly Zashi. The cog in the top right corner, then Advanced Settings. Tor lives in the same screen. ZODL also offers a Switch server shortcut when a sync failure is caused by the server being out of date.
 
-#### Ywallet
+On Android since 3.20.0, the server screen has three connection modes: **Private** (ZODL's servers over OHTTP, the default), **Public** (the fastest public server, switched automatically) and **Manual** (a server you choose, including a custom one). A custom server set before the update stays as it was.
 
-The cog in the top right corner, then the Zcash tab.
+#### Zkool
 
-![Ywallet server settings](/content-images/b0a2910b-dbdf-4292-8e69-af5a386aa183-f51f098d19.webp)
+The successor to Ywallet, from the same developer (Ywallet itself is no longer maintained and can't follow the network after Ironwood). The gear icon (Open Settings) at the top of the accounts screen, then the Light Node Server field. The list button next to it picks from known servers, and the Direct / Tor / Nym / Proxy switch under it sets how the wallet connects.
 
 #### Zingo
 
@@ -145,7 +165,7 @@ Those screenshots were taken in March 2025, and the apps have shipped releases s
 
 **Assuming Tor removes every trace**. Tor hides your IP from the server, but it does not change what the server learns from the requests you make, and it adds latency to syncing.
 
-**Trusting a server list on a wiki page**. Operators come and go. Check [hosh.zec.rocks](https://hosh.zec.rocks/zec) for what is actually running before you point your wallet at anything.
+**Trusting a server list on a wiki page**. Operators come and go. Check [hosh.zec.rocks](https://hosh.zec.rocks/zec) and [status.fastz.cash](https://status.fastz.cash) for what is actually running before you point your wallet at anything.
 
 ## Summary
 
@@ -154,9 +174,12 @@ Light wallets give you the shielded pool without the disk space, which is a good
 ## Related Pages
 
 - [Who Can See Your Zcash Payment](/start-here/who-can-see-your-zcash-payment) — the beginner-level view of the same question.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — how ZODL's private connection hides your IP address from its servers, and how it compares with Tor.
 - [What a Block Explorer Can See](/zcash-tech/what-a-block-explorer-can-see) — what is visible on-chain, as opposed to at the server.
 - [Zaino](/zcash-tech/zaino) — architecture diagrams and the wider role of the Rust indexer.
+- [Zinder](/zcash-tech/zinder) — the Zcash Foundation's alpha indexer, which serves light wallets through a lightwalletd-compatible adapter.
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — the validator a light wallet server reads from.
 - [Zcash Wallet Syncing](/zcash-tech/zcash-wallet-syncing) — how the compact blocks a server sends are processed by your wallet.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — high-performance Rust indexer used by the fastz.cash network.
 
-**Last updated:** August 2026
+**Last updated:** November 2026

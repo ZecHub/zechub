@@ -8,6 +8,19 @@ Ironwood adalah pool terlindungi yang hadir bersama peningkatan jaringan Juli 20
 
 ---
 
+### [AltQuick](https://altquick.com/market/zcash-bitcoin/)
+
+<a href="https://altquick.com/market/zcash-bitcoin/">
+    <img src="/content-images/_unavailable.svg" alt="Logo AltQuick" width="200" height="100"/>
+</a>
+
+- Situs web: [AltQuick](https://altquick.com/market/zcash-bitcoin/)
+- Pasangan: ZEC/BTC
+- Mendukung: Pool Transparan
+- Waktu Deposit: Sekitar 10 menit (24 konfirmasi)
+- Ironwood: Tidak berlaku, hanya alamat transparan
+___
+
 ### [Backpack](https://backpack.exchange)
 
 <a href="https://backpack.exchange">
@@ -27,12 +40,11 @@ ___
     <img src="/content-images/_unavailable.svg" alt="Logo Binance" width="200" height="100"/>
 </a>
 
-- Website: [Binance](https://binance.com)
+- Situs web: [Binance](https://binance.com)
 - Pasangan: ALL/ZEC
 - Mendukung: Transparan (Deposit Alamat TEX)
-- Waktu Deposit: 20 menit
+- Waktu Deposit: 10 menit
 - Ironwood: Tidak berlaku, hanya alamat transparan
-___
 
 ### [BitcoinVN](https://bitcoinvn.io)
 
@@ -56,7 +68,7 @@ ___
 - Website: [Bitfinex](https://bitfinex.com)
 - Pasangan: ALL/ZEC
 - Mendukung: Transparan
-- Waktu Deposit: 25 Menit 
+- Waktu Deposit: 9 menit
 - Ironwood: Tidak berlaku, hanya alamat transparan
 ___
 
@@ -66,10 +78,10 @@ ___
     <img src="/content-images/coinbase-8643659341.webp" alt="" width="200" height="100"/>
 </a>
 
-- Website: [Coinbase](https://coinbase.com)
+- Situs web: [Coinbase](https://coinbase.com)
 - Pasangan: ALL/ZEC
-- Mendukung: Transparan
-- Waktu Deposit: 150 menit
+- Mendukung: Pool Transparan
+- Waktu Deposit: 26 menit
 - Ironwood: Tidak berlaku, hanya alamat transparan
 
  ### [Gemini](https://gemini.com)
@@ -81,20 +93,20 @@ ___
 - Website: [Gemini](https://gemini.com)
 - Pasangan: ALL/ZEC
 - Mendukung: Transparan | Penarikan terlindungi dan terpadu, Orchard sejak November 2025
-- Waktu Deposit: 50 Menit
+- Waktu Deposit: 10 menit
 - Ironwood: Penarikan terlindungi didukung, pool tidak disebutkan
-___
 
-### [Huobi](https://huobi.com)
+### [HTX](https://www.htx.com)
 
-<a href="https://huobi.com">
+<a href="https://www.htx.com">
     <img src="/content-images/huobi-global-logo-82DAA48E43-seeklogo.co-bc59e6f286.webp" alt="Logo Huobi" width="200" height="100"/>
 </a>
 
-- Website: [Huobi](https://huobi.com)
+- Website: [HTX](https://www.htx.com) (sebelumnya Huobi)
 - Pasangan: ALL/ZEC
 - Mendukung: Transparan
-- Waktu Deposit: 35 Menit 
+- Status: Deposit dan penarikan ZEC saat ini ditangguhkan (menurut HTX API publik, November 2026); perdagangan spot masih tercantum
+- Waktu Deposit: 12 menit 
 - Ironwood: Tidak berlaku, hanya alamat transparan
 ___
 
@@ -104,10 +116,10 @@ ___
     <img src="/content-images/kraken-logo-7407ab477f.webp" alt="Promosi Kraken" width="200" height="100"/>
 </a>
 
-- Website: [Kraken](https://kraken.com)
+- Situs web: [Kraken](https://kraken.com)
 - Pasangan: ALL/ZEC
 - Mendukung: Transparan
-- Waktu Deposit: 60 menit
+- Waktu Deposit: 21 menit
 - Ironwood: Tidak berlaku, hanya alamat transparan
 
 ### [KuCoin](https://kucoin.com)
@@ -119,7 +131,7 @@ ___
 - Website: [KuCoin](https://kucoin.com)
 - Pasangan: ALL/ZEC
 - Mendukung: Transparan
-- Waktu Deposit: 20 Menit 
+- Waktu Deposit: 7 menit
 - Ironwood: Tidak berlaku, hanya alamat transparan
 ___
 
@@ -132,7 +144,7 @@ ___
 - Website: [OKX](https://www.okx.com)
 - Pasangan: ALL/ZEC
 - Mendukung: Transparan
-- Waktu Deposit: 25 Menit 
+- Waktu Deposit: 9 menit
 - Ironwood: Tidak berlaku, hanya alamat transparan
 ___
 

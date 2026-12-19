@@ -1,69 +1,96 @@
-# Zcash ile Mobil Kontör Yükleme
+<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Mobile_Top_Ups.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
+</a>
 
-Bu rehberde, ZEC ile nasıl kontör satın alacağınızı öğreneceksiniz.
+# Zcash ile Mobil Hat Yükleme
 
-## Şu adımları izleyin:
+> Hesap oluştursanız da oluşturmasanız da ZEC ile ön ödemeli telefon hattınıza bakiye yükleyin.
+
+## Kısaca
+
+* Coinsbee ve CardsRelay gibi çevrimiçi hediye kartı mağazalarından ZEC ile ön ödemeli mobil hat bakiyesi satın alabilirsiniz.
+* Coinsbee için hesap gerekir. CardsRelay ise onay için yalnızca bir e-posta adresi ister.
+* Her ikisi de ödeme sırasında tam ZEC tutarını ve bir ödeme adresini gösterir. Fatura süresi dolmadan tam olarak bu tutarı gönderin.
+* Memolar yalnızca korumalı adreslere ulaşır. Ödeme adresi şeffafsa memo teslim edilmez; bu nedenle para iadesi talebinde bulunmak için sipariş numaranızı saklayın.
+* Yüklemeler genellikle yalnızca ön ödemeli numaralarda çalışır. Ödeme yapmadan önce numarayı ve şebekeyi kontrol edin.
+
+## Temel Açıklama
+
+Mobil hat yüklemesi, ön ödemeli bir telefon numarasına konuşma süresi veya veri bakiyesi ekler. Kripto para ile hediye kartı satan birçok mağaza, dünya çapında yüzlerce mobil şebeke için de yükleme satar ve bunların bazıları ZEC kabul eder.
+
+İşleyiş her yerde aynıdır: Ülkeyi ve şebekeyi seçin, telefon numarasını ve tutarı girin, faturayı ZEC ile ödeyin ve bakiyenin gelmesini bekleyin. Aşağıda iki seçenek yer alıyor: Coinsbee (hesap gerekir) ve CardsRelay (hesap gerekmez).
+
+## Seçenek 1: Coinsbee (hesap gerekir)
 
 ### 1. Hesap oluşturun
 [Coinsbee.com](https://www.coinsbee.com/en/shop/mobile-top-ups/) adresini ziyaret edin ve bir hesap oluşturun.
 
-### 2. Ülkenizi ve operatörünüzü seçin
-Sol üst köşeye gidin ve ülkenizi seçin; ardından mobil telefon kredisi seçeneğini belirleyin ve kontör yüklemek istediğiniz operatörü seçin (örnek: MTN).
+### 2. Ülkenizi ve şebekenizi seçin
+Sol üst köşeden ülkenizi seçin, mobil telefon bakiyesi seçeneğini belirleyin ve yükleme yapmak istediğiniz şebekeyi seçin (örneğin, MTN).
 
-![Adım 2 - Ülke ve operatör seçimi](/content-images/0-qvB7ZCWaVWa-C2d8-db0d4ea372.webp)
+![2. adım - Ülke ve ağ seçimi](/content-images/0-qvB7ZCWaVWa-C2d8-db0d4ea372.webp)
 
 ### 3. Bilgileri doldurun ve satın alın
-Doğru bilgileri doldurun ve "Buy Now" düğmesine tıklayın. Siparişinizi görüntülemek için sepeti açın, devam'a tıklayın ve satın alma işlemini $ZEC ile onaylayın.
+Telefon numarasını ve tutarı girin, ardından “Şimdi Satın Al” düğmesine tıklayın. Siparişinizi görüntülemek için sepeti açın, devam düğmesine tıklayın ve ödeme yöntemi olarak ZEC seçin.
 
-![Adım 3 - Satın alma ekranı](/content-images/0-ikF-ooBc9W7olfNt-7a4584edda.webp)
+![3. adım - Satın alma ekranı](/content-images/0-ikF-ooBc9W7olfNt-7a4584edda.webp)
 
 ### 4. Ödeme bilgileri
-$ZEC cinsinden karşılık gelen tutar ile fonların gönderilmesi gereken şeffaf bir adres sağlanacaktır.
+Faturada tutar ZEC cinsinden ve paranın gönderilmesi gereken adres gösterilir. Aşağıdaki örnekte adres şeffaftır.
 
-![Adım 4 - ZEC ödeme bilgileri](/content-images/0-6_YhAhQnsLbrMvHN-c9646f3604.webp)
+![4. adım - ZEC ödeme ayrıntıları](/content-images/0-6_YhAhQnsLbrMvHN-c9646f3604.webp)
 
 ### 5. Ödemeyi gönderin
-Tutarı ve adresi dikkatlice kopyalayıp yapıştırın. İade olması ihtimaline karşı not alanına kendi korumalı adresinizi ekleyin.
+Tutarı ve adresi dikkatlice kopyalayın ve fatura geri sayımı bitmeden tutarın tamamını gönderin. Eksik ödenen veya süresi dolan faturalar işleme alınmaz.
 
-![Adım 5 - ZEC gönderimi](/content-images/0-DNnpyemsKcW-k-u-bcaaa51d3a.webp)
+Para iadesi için memo alanına güvenmeyin: Memolar yalnızca korumalı adreslere teslim edilir ve şeffaf bir adrese yapılan ödemede memo bulunmaz. Bunun yerine sipariş numaranızı saklayın. Coinsbee faturaları bir ödeme sağlayıcısı tarafından işleme alınır. Sağlayıcının [yardım merkezi](https://help.coinsbee.com/en/support/home/), sipariş eksik ödenmişse veya süresi dolmuşsa sağlayıcıdan nasıl para iadesi talep edileceğini açıklar.
 
-### 6. İşleme alınıyor
-Fonlar gönderildikten sonra talebiniz birkaç dakika içinde işleme alınacaktır.
+![5. adım - ZEC gönderme](/content-images/0-DNnpyemsKcW-k-u-bcaaa51d3a.webp)
 
-![Adım 6 - İşleme ekranı](/content-images/0-LgXuUVLVecqrUW5G-a894c7b2dd.webp)
+### 6. İşleme
+
+Ödeme onaylandıktan sonra sipariş genellikle birkaç dakika içinde işleme alınır.
+
+![6. adım - İşleme ekranı](/content-images/0-LgXuUVLVecqrUW5G-a894c7b2dd.webp)
 
 ### 7. Onay
-Hey… Hattıma kontör yüklendi! İşlem tamamlandığında e-posta yoluyla bildirim almak için ödeme sürecinde e-postanızı da onaylayabilirsiniz.
 
-![Adım 7 - Başarılı kontör yükleme](/content-images/0-TJKIcqznQ4Y8_jgo-e725aed571.webp)
+Bakiye telefon hattınıza ulaşır. Ödeme sırasında e-posta adresinizi onaylarsanız sipariş tamamlandığında e-posta da alırsınız.
 
-## Hesap olmadan kontör satın alma
+![7. adım - Başarılı yükleme](/content-images/0-TJKIcqznQ4Y8_jgo-e725aed571.webp)
 
-Yukarıdaki yöntem, bir Coinsbee hesabı oluşturmayı gerektirir. Bunu tercih etmiyorsanız CardsRelay, kayıt olmadan ZEC karşılığında mobil kontör satmaktadır.
+## Seçenek 2: CardsRelay (hesap gerekmez)
+
+Hesap oluşturmak istemiyorsanız CardsRelay, kayıt olmadan ZEC için mobil hat yüklemesi satar.
 
 ### 1. Ülkenizi ve operatörünüzü seçin
-[CardsRelay](https://cardsrelay.com) adresini ziyaret edin ve Mobile Top Ups bölümünü açın. Dünya genelinde 750'den fazla operatör desteklenmektedir.
+[CardsRelay](https://cardsrelay.com) adresini ziyaret edin ve Mobile Top Ups bölümünü açın. Dünya genelinde 750'den fazla operatör desteklenir.
 
-### 2. Numarayı ve tutarı girin
-Kontör yüklenecek mobil numarayı girin ve yükleme tutarını seçin. Gösterilen fiyat, sonradan eklenen ayrı bir döviz kuru farkı olmaksızın tek ve her şey dahil toplam tutardır.
+### 2. Numara ve tutarı girin
+Bakiye yüklenecek mobil numarayı girin ve yükleme tutarını seçin. Gösterilen fiyat, sonradan eklenen ayrı bir döviz kuru farkı olmadan tüm masrafları içeren tek bir toplamdır.
 
-### 3. E-postanızı girin
-Onayın teslim edilebilmesi için bir e-posta adresi gereklidir ve sipariş verilmeden önce doğrulanır. Hesap oluşturulmaz ve kimlik belgesi istenmez.
+### 3. E-posta adresinizi girin
+Onayın iletilebilmesi için bir e-posta adresi gerekir ve sipariş verilmeden önce bu adres doğrulanır. Hesap oluşturulmaz ve kimlik belgesi istenmez.
 
-### 4. ZEC ile ödeyin
-Ödeme sırasında Zcash'i seçin. ZEC, üçüncü bir taraf tarafından dönüştürülmek yerine doğrudan kabul edilir. Bir ödeme adresi ve kesin tutar gösterilir.
+### 4. ZEC ile ödeme yapın
+Ödeme sırasında Zcash seçin. ZEC, üçüncü bir tarafça dönüştürülmek yerine doğrudan kabul edilir. Bir ödeme adresi ve tam tutar gösterilir.
 
 ### 5. Onay
-Kontör yükleme işleme alınır ve onay, genellikle saniyeler içinde e-posta yoluyla gelir.
 
-CardsRelay ayrıca yaklaşık 2.500 marka için hediye kartı satar ve Zcash'in yanı sıra Monero ile Zano'yu da kabul eder. Payzy ME FZ Ltd tarafından işletilmektedir.
+Yükleme işleme alınır ve onay genellikle birkaç saniye içinde e-postayla ulaşır.
 
----
+CardsRelay ayrıca yaklaşık 2.500 markaya ait hediye kartı satar ve Zcash ile birlikte Monero ve Zano kabul eder. İşletmecisi Payzy ME FZ Ltd.'dir.
 
 ![Ek ekran görüntüsü](/content-images/0-Jn7tD9lb2xtMBpIw-ea9fbfb630.webp)
 
-### ZEC Harcamak İçin Diğer Yerler
+## Sorun Giderme
 
-Son dönemde Zcash, günlük kullanım için daha da pratik hâle gelmesini sağlayan çeşitli yeni kullanım alanlarına tanık oldu. Özellikle gizlilik dostu işlemlere öncelik veren birçok çevrimiçi mağaza ve satıcı, mal ve hizmetler için ödeme yöntemi olarak ZEC kabul etmektedir.  
+* **Bakiye hiç gelmedi.** Yüklemeler genellikle yalnızca ön ödemeli numaralarda çalışır. Numaranın doğru olduğunu kontrol edin ve doğru şebekeyi seçtiğinizden emin olun (yakın zamanda başka operatöre taşınmış bir numarada eski şebeke hâlâ görünebilir).
+* **Sipariş tamamlanmak yerine para iadesiyle sonuçlandı.** Bazı şebekeler bir numaranın günde veya ayda alabileceği yükleme sayısını sınırlar; şebekelerde zaman zaman kesintiler de yaşanabilir. Daha sonra tekrar deneyin veya mağazanın destek ekibiyle iletişime geçin.
+* **Faturanın süresi doldu veya eksik ödeme yapıldı.** Mağaza siparişi yerine getirmez. Mağazanın yardım merkezi aracılığıyla sipariş numaranızı kullanarak para iadesi talep edin.
 
-Bir işletmeniz var ve ZEC ödemelerini kabul etmeye başlamak mı istiyorsunuz? [PayWithZash](https://paywithz.cash/) ile işletmeniz, sundukları hizmetler karşılığında ZEC kabul eden işletmeler listesine eklenebilir.
+## ZEC Harcama Yapabileceğiniz Diğer Yerler
+
+Özellikle gizli ödemelere önem veren çevrimiçi mağaza ve satıcıların sayısı giderek artıyor; bu işletmeler ürün ve hizmetler için ZEC kabul ediyor.
+
+Bir işletmeniz varsa ve ZEC kabul etmek istiyorsanız, [Pay with Zcash](https://paywithz.cash/) işletmenizi ZEC kabul eden satıcılar listesine ekleyebilir.

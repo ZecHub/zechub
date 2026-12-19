@@ -8,9 +8,9 @@
 
 - Kompyuta za quantum ni hatari ya siku zijazo kwa sababu zinaweza kuvunja baadhi ya kriptografia ya ufunguo wa umma inayotumiwa na blockchain leo.
 - “Baada ya quantum” humaanisha kriptografia inayofanya kazi kwenye kompyuta za kawaida lakini imeundwa kupinga mashambulizi kutoka kwa kompyuta za quantum za siku zijazo.
-- Zcash si baada ya quantum kikamilifu leo.
+- Zcash haijawa ya baada ya quantum kikamilifu leo.
 - Matumizi ya faragha [shielded] ya Zcash hupunguza kiasi cha data ya umma ya miamala ambacho washambuliaji wa siku zijazo wanaweza kuchunguza, lakini matumizi ya faragha si sawa na upinzani kamili dhidi ya quantum.
-- Zcash inajiandaa kupitia utafiti, ZIP, na mapendekezo ya uboreshaji kama vile ZIP 2005 na Project Tachyon.
+- Zcash inajiandaa kupitia utafiti, ZIPs, na mapendekezo ya uboreshaji kama vile ZIP 2005, Project Tachyon, pendekezo la karibu la sahihi la **Bonsai** kwa bwawa la uwazi, na mradi wa muda mrefu wa **Epoch** wa kriptografia ya faragha baada ya quantum.
 - Uhamishaji salama wa baada ya quantum lazima ulinde fedha, faragha, pochi, masoko ya kubadilishana sarafu, na sheria za makubaliano kwa wakati mmoja.
 
 Kwa maelezo kuhusu kile ambacho Ironwood ilibadilisha na hali ya kila sehemu yenye tarehe, tazama [Je, Zcash Ni Baada ya Quantum?](/zcash-tech/is-zcash-post-quantum).
@@ -126,6 +126,33 @@ Uwezo wa kurejesha si sawa na usalama kamili baada ya quantum. Ni finyu zaidi na
 
 Kwa wanaoanza, fikiria hili kama mpango wa njia ya dharura. Hauchukui nafasi ya jengo lote, lakini huwasaidia watu kutoka salama katika chumba cha zamani ikiwa kufuli la zamani litadhoofika.
 
+Ironwood (NU6.3) ilitoa madokezo yanayoweza kurejeshwa kwa kompyuta za quantum kama daraja. Hili linawapa wamiliki wa sehemu kubwa ya ZEC za faragha njia ya kurejesha mali iwapo dhana za elliptic-curve zitakuwa si salama, huku miundo ya muda mrefu ya baada ya quantum ikiendelezwa.
+
+### Bonsai: Saini za baada ya quantum za kipindi cha NEAR kwa Bwawa la uwazi
+
+Mapema Desemba 2026, Zakura (mradi wa full node wa Zcash uliotengenezwa na Project Tachyon na Valar Group) ulianzisha **Bonsai**, mpango wa sahihi unaopendekezwa baada ya kompyuta za quantum, mahsusi kwa bwawa la uwazi la Zcash.
+
+Bonsai ni lahaja salama ya biti 160 ya familia ya SPHINCS ya sahihi zinazotegemea hash (technical identifier ZPQ-SHA2-160). Imeundwa kwa kuzingatia mawazo katika kiwango cha SLH-DSA cha NIST (FIPS 205), lakini ikiwa na vigezo vilivyorekebishwa kwa matumizi ya blockchain. Sifa kuu ni pamoja na:
+
+- Ukubwa wa ufunguo wa umma: baiti 40
+- Ukubwa wa sahihi: baiti 7,812 (takribani nusu ya ukubwa wa baadhi ya seti za vigezo sanifu zinazolinganishwa)
+- Utendaji wa vitendo wa kusaini kwenye hardware wallet na vifaa vya mkononi
+- Wasifu 2: wasifu wa kawaida unaofaa kwa watumiaji wa kila siku na hardware wallet (unaotumia takribani mamilioni ya sahihi kwa kila ufunguo) na wasifu wa matumizi ya kiwango cha juu kwa masoko ya kubadilishana sarafu, mabwawa ya uchimbaji na huduma zinazofanana
+
+Zakura ilieleza lengo la kusambaza Bonsai kwa Zcash ndani ya wiki chache. Siku ya tangazo hilo, iliripotiwa kuwa kulikuwa na makubaliano mapana miongoni mwa wahandisi na wataalamu wa kriptografia katika mfumo mzima kuhusu kupeleka utaratibu wa mtindo wa SPHINCS kama Bonsai mwezi Desemba 2026.
+
+**Dokezo muhimu kuhusu hali**: Bonsai kwa sasa ni pendekezo la utafiti. Kufikia mapema Desemba 2026, halikuwa na thibitisho rasmi la usalama, ukaguzi huru wa nje, ZIP, wala urefu wa kuwezesha. Hata baada ya kutekelezwa, wamiliki wa sarafu za uwazi wangehitaji kuhamisha fedha wenyewe hadi kwenye anwani mpya zinazolindwa na Bonsai; uboreshaji huo haulindi moja kwa moja sarafu zilizopo za uwazi.
+
+Bonsai hushughulikia hatari ya mabwawa ya uwazi (sahihi za mikunjo ya duaradufu) katika muda mfupi kiasi. Haishughulikii miamala ya faragha.
+
+### Epoch: Fiche ya kriptografia ya muda mrefu baada ya quantum kwa Zcash ya faragha
+
+Mnamo Oktoba 2026, Shielded Labs ilitangaza **Epoch**, mradi maalumu wa utafiti na uhandisi wa kubuni kriptografia ya baada ya quantum iliyo tayari kutumika katika uzalishaji na yenye uhakikisho wa hali ya juu kwa ajili ya Zcash.
+
+Lengo la Epoch ni kuandaa Zcash kwa changamoto za siku zijazo zinazotokana na kompyuta za quantum, akili bandia (AI) inayozidi kuwa na uwezo, wadukuzi mahiri, na serikali pinzani. Mradi huu unalenga kuwa na utekelezaji wa kriptografia ulio tayari kwa uzalishaji kufikia mwisho wa 2027, unaotoa angalau biti 128 za usalama wa usiri na uthabiti, unaotegemea dhana chache na zinazoeleweka vizuri, na unaojumuisha uthibitishaji rasmi. Unakusudiwa kukamilisha kazi nyingine (ikiwemo Mradi wa Tachyon) na kufanya kutokuwa na uhakika kuhusu muda wa kufika kwa quantum kusihusiane kwa kiasi kikubwa na fedha na faragha za watumiaji wa Zcash.
+
+Timu ya kriptografia ya Epoch inajumuisha Ulrich Haböck (Mtaalamu Mkuu wa Kriptografia), Luke Edwards, na Suyash Bagad.
+
 ### Project Tachyon Inaelekea Kwenye Maboresho Makubwa Zaidi ya Itifaki
 
 Project Tachyon ni uboreshaji unaopendekezwa wa Zcash unaolenga ukubwa, usawazishaji, na ukuaji wa hali. Tovuti yake ya umma inasema pendekezo linalenga kupunguza miamala, kupunguza ukuaji wa hali ya validator, na kupata faragha kamili baada ya quantum kama athari ya ziada.
@@ -147,6 +174,8 @@ Zcash huenda hatimaye ikahitaji uidhinishaji wa matumizi ambao hautegemei mifumo
 Hii inaweza kutumia sahihi za baada ya quantum, sahihi mseto, au muundo mwingine. Muundo mseto hutumia ukaguzi wa kawaida na wa baada ya quantum wakati wa kipindi cha mpito, ili mfumo usitegemee dhana moja pekee.
 
 Changamoto ni ukubwa na gharama. Sahihi za baada ya quantum zinaweza kuwa kubwa kuliko sahihi za leo, jambo linaloathiri ukubwa wa muamala, bandwidth, ada, pochi za simu, na hardware wallet.
+
+Bonsai ni mfano halisi wa muda mfupi wa mbinu hii inayotumika kwenye bwawa la uwazi: mpango wa sahihi unaotegemea hash, uliobuniwa kwa ajili ya kusaini kwa vitendo kwenye hardware wallet na kwa ukubwa unaofaa wa sahihi kwenye on-chain.
 
 ### Miundo Mipya ya Anwani Na Funguo
 
@@ -181,7 +210,7 @@ Kazi ya siku zijazo inaweza kuhitaji kukagua au kubadilisha:
 - Dhana za mti wa Merkle
 - Usimbaji fiche wa dokezo na tabia ya ufunguo wa kutazama
 
-Baadhi ya vipengele vinaweza kukubalika kwa vigezo vilivyorekebishwa. Vipengele vingine vinaweza kuhitaji miundo mipya.
+Baadhi ya vipengele vinaweza kukubalika kwa kurekebisha vigezo. Vipengele vingine vinaweza kuhitaji miundo mipya. Miradi kama vile Epoch inalenga changamoto hizi za muda mrefu zinazohusu faragha.
 
 ## Mifano kwa Wanaoanza
 
@@ -242,7 +271,7 @@ Kwa Zcash, sehemu ngumu zaidi si tu kuweka sarafu zikitumika. Sehemu ngumu ni ku
 
 Kompyuta za quantum zinaweza hatimaye kuhatarisha baadhi ya kriptografia inayotumiwa na blockchain. Kriptografia baada ya quantum ni jibu la muda mrefu, lakini lazima itumiwe kwa uangalifu.
 
-Zcash si baada ya quantum kikamilifu leo. Hata hivyo, Zcash ina nguvu muhimu: miamala ya faragha hupunguza ufichuaji wa umma, mtandao una historia ya maboresho ya kriptografia, na utafiti wa sasa kama vile ZIP 2005 na Project Tachyon tayari unalenga hatari za quantum za siku zijazo.
+Zcash si salama kikamilifu dhidi ya mashambulizi ya kompyuta za quantum leo. Hata hivyo, Zcash ina nguvu muhimu: miamala ya faragha hupunguza ufichuaji wa taarifa hadharani, mtandao una historia ya maboresho ya kriptografia, na utafiti na mapendekezo ya sasa—ikiwemo urejeshaji wa ZIP 2005 / Ironwood, pendekezo la sahihi za uwazi la Bonsai, Mradi wa Tachyon, na mradi wa Epoch—tayari yanalenga hatari za quantum za siku zijazo.
 
 Kwa wanaoanza, wazo kuu ni rahisi: faragha leo hupunguza ufichuaji wa data wa siku zijazo, na maboresho makini yanaweza kusaidia Zcash kuelekea usalama thabiti zaidi wa enzi ya quantum bila kuathiri urahisi wa matumizi.
 
@@ -257,9 +286,11 @@ Kwa wanaoanza, wazo kuu ni rahisi: faragha leo hupunguza ufichuaji wa data wa si
 
 ## Marejeleo
 
-- [NIST: Viwango vya kwanza vilivyokamilishwa vya usimbaji fiche baada ya quantum](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
-- [Mradi wa Kriptografia Baada ya Quantum wa NIST](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [ZIP 2005: Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
-- [Project Tachyon](https://tachyon.z.cash/)
-- [Uainishaji wa Itifaki wa Zcash](https://zips.z.cash/protocol/protocol.pdf)
-- [Kitabu cha Halo 2](https://zcash.github.io/halo2/)
+- [NIST: Viwango vya kwanza vya mwisho vya usimbaji fiche wa baada ya quantum](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [Mradi wa NIST wa Fiche za Baada ya Quantum](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [ZIP 2005: Orchard Uwezo wa Kurejesheka kwa Quantum](https://zips.z.cash/zip-2005)
+- [Mradi Tachyon](https://tachyon.z.cash/)
+- [Bonsai (Zakura pendekezo)](https://bonsai.zakura.com/)
+- [Epoch: Fiche Inayodumu kwa Zcash (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
+- [Zcash Uainishaji wa Itifaki](https://zips.z.cash/protocol/protocol.pdf)
+- [Halo Kitabu cha 2](https://zcash.github.io/halo2/)

@@ -1,7 +1,5 @@
-# Zcash 壁纸画廊
+# Zcash 壁纸库
 
-[信息图表 Infographics](/glossary-and-faqs/gallery/infographics)
+免费Zcash桌面壁纸，每张图片分辨率为 1920 × 1080。选择一张即可预览并下载全尺寸文件。
 
 <Gallery />
-
----

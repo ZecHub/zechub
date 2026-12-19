@@ -4,96 +4,119 @@
 
 # Blossom
 
-> Blossom entrou em funcionamento na mainnet do Zcash no bloco 653,600 (11 de dezembro de 2019 UTC).
+Blossom fez com que os blocos chegassem cerca de duas vezes mais rápido, sem alterar quanto ZEC a rede cria ao longo do tempo. Entrou em operação na rede principal no bloco 653,600 em 11 de dezembro de 2019 (UTC).
 
-O que você aprenderá: como a Blossom fez com que os blocos do Zcash chegassem cerca de duas vezes mais rápido sem alterar a quantidade de ZEC que a rede cria ao longo do tempo.
+> **Registro histórico.** Esta página descreve Blossom como era quando foi ativada em 11 de dezembro de 2019. Atualizações posteriores da rede podem ter alterado essas regras. Para ver o estado atual, consulte [Atualizações da Rede](/start-here/network-upgrades).
 
-Blossom é uma [atualização da rede](../start-here/network-upgrades) do Zcash. Foi implementada pela [ZIP 206](https://zips.z.cash/zip-0206), e sua principal alteração de consenso está definida na [ZIP 208](https://zips.z.cash/zip-0208). Blossom foi uma atualização de escalabilidade: reduziu o tempo-alvo entre blocos de 150 segundos para 75 segundos, por isso os blocos chegam cerca de duas vezes mais frequentemente. A Electric Coin Company liderou e anunciou a Blossom.
+## Em resumo
 
-Por que isso importa. Quando você envia ZEC, espera que a rede confirme a transação em um bloco. Se os blocos forem lentos, você espera mais tempo. Antes da Blossom, era esperado um novo bloco aproximadamente a cada 150 segundos. A Blossom reduziu esse alvo pela metade, para 75 segundos, por isso as confirmações chegam mais cedo e a chain pode transportar mais transações no mesmo período. Ela fez isso sem criar mais ZEC nem alterar o momento dos futuros halvings.
+| | Antes de Blossom | Depois de Blossom |
+|---|---|---|
+| **Tempo-alvo entre blocos** | 150 segundos | 75 segundos |
+| **Recompensa por bloco** | Recompensa integral | Reduzida pela metade |
+| **Intervalo entre reduções pela metade** | 840,000 blocos | 1,680,000 blocos |
+| **ZEC criado por unidade de tempo** | Inalterado | Inalterado |
+
+Blossom é uma Zcash [atualização da rede](../start-here/network-upgrades), implantada por [ZIP 206](https://zips.z.cash/zip-0206). Sua principal alteração de consenso está definida em [ZIP 208](https://zips.z.cash/zip-0208). A Electric Coin Company liderou e anunciou a atualização.
+
+## Por que isso importa
+
+Quando você envia ZEC, precisa esperar que um bloco confirme a transação. Blossom reduziu pela metade o tempo de espera esperado até essa primeira confirmação e permitiu que a cadeia processasse mais transações no mesmo período. Isso foi feito sem criar mais ZEC e sem alterar o momento das reduções futuras pela metade.
 
 ## Blocos mais rápidos
 
-A principal alteração da Blossom é simples. O espaçamento-alvo entre blocos do Zcash, o tempo que a rede procura manter entre um bloco e o seguinte, caiu de 150 segundos para 75 segundos ([ZIP 208](https://zips.z.cash/zip-0208)). Os blocos são encontrados por prova de trabalho, por isso o intervalo real entre eles varia, mas a rede agora busca um bloco aproximadamente a cada 75 segundos em vez de a cada 150.
+O intervalo-alvo dos blocos é o tempo que a rede busca manter entre um bloco e o seguinte. Blossom reduziu esse intervalo de 150 para 75 segundos ([ZIP 208](https://zips.z.cash/zip-0208)). Os blocos são encontrados por prova de trabalho, então o intervalo real varia, mas agora o objetivo é encontrar um bloco a cada 75 segundos, aproximadamente.
 
-Duas coisas resultam disso:
+Isso traz duas consequências:
 
-1. Os blocos chegam cerca de duas vezes mais frequentemente, por isso a chain pode transportar aproximadamente o dobro das transações por unidade de tempo.
-2. Sua transação recebe a primeira confirmação mais cedo, porque você não espera tanto pelo próximo bloco.
+1. **Mais capacidade.** Os blocos chegam cerca de duas vezes mais frequentemente, então a cadeia pode processar aproximadamente o dobro de transações por unidade de tempo.
+2. **Primeira confirmação mais rápida.** Você não precisa esperar tanto pelo próximo bloco.
 
-![Antes da Blossom, o alvo de bloco era de 150 segundos, com confirmações mais lentas e menor capacidade de processamento. Depois da Blossom, o alvo é de 75 segundos, com confirmações mais rápidas e aproximadamente o dobro da capacidade de processamento](/content-images/blossom-block-spacing-50b6bfbacc.webp)
+![Antes da Blossom, o intervalo-alvo dos blocos era de 150 segundos, com confirmações mais lentas e menor capacidade de processamento. Depois da Blossom, o intervalo-alvo é de 75 segundos, com confirmações mais rápidas e aproximadamente o dobro da capacidade de processamento.](/content-images/blossom-block-spacing-50b6bfbacc.webp)
 
-## Manter a emissão estável
+## Mantendo a emissão estável
 
-Blocos mais rápidos levantam uma questão. Se o Zcash produzisse o dobro dos blocos e cada bloco continuasse a pagar a mesma recompensa, a rede criaria ZEC duas vezes mais rápido. A Blossom evita isso. Reduziu pela metade a recompensa paga por bloco e duplicou o intervalo de halving da recompensa de bloco de 840,000 para 1,680,000 blocos ([ZIP 208](https://zips.z.cash/zip-0208)). O dobro dos blocos, cada um pagando metade, resulta na mesma quantidade de ZEC criada por unidade de tempo. O cronograma de oferta total e o momento dos futuros halvings, medidos em tempo real, não mudaram.
+Blocos mais rápidos levantam uma questão: se Zcash tivesse produzido o dobro de blocos e cada um ainda pagasse a mesma recompensa, a rede criaria ZEC duas vezes mais rápido. Blossom evita isso em duas etapas:
 
-![Como a Blossom mantém a emissão estável: blocos de 75 segundos chegam duas vezes mais frequentemente, a recompensa por bloco é reduzida pela metade, o intervalo de halving é duplicado, portanto a emissão total ao longo do tempo permanece a mesma](/content-images/blossom-emission-balance-f2443e29ab.webp)
+1. **Reduziu pela metade a recompensa** paga por bloco.
+2. **Dobrou o intervalo entre as reduções pela metade**, de 840,000 para 1,680,000 blocos ([ZIP 208](https://zips.z.cash/zip-0208)).
+
+O dobro de blocos, cada um pagando metade, resulta na mesma quantidade de ZEC por unidade de tempo. O cronograma de oferta e o momento das futuras reduções pela metade, em tempo real, não mudaram.
+
+![Como Blossom mantém a emissão estável: blocos de 75 segundos chegam duas vezes mais frequentemente, a recompensa por bloco é reduzida pela metade, o intervalo entre as reduções pela metade é dobrado, então a emissão total ao longo do tempo permanece igual](/content-images/blossom-emission-balance-f2443e29ab.webp)
 
 ## Uma atualização obrigatória
 
-Blossom foi uma alteração bilateral de consenso, o que significa que todos os nós tinham de atualizar para continuarem seguindo a chain ([ZIP 206](https://zips.z.cash/zip-0206)). Não era opcional para um operador de nó que quisesse se manter sincronizado. A Blossom foi ativada no bloco 653,600 da mainnet e tem seu próprio consensus branch id, uma etiqueta que permite aos nós e às transações confirmar que estão sob as regras da Blossom. A atualização utilizou o mecanismo padrão de atualização da rede do Zcash ([ZIP 200](https://zips.z.cash/zip-0200)).
+Blossom foi uma alteração bilateral de consenso, então todos os nós precisaram ser atualizados para continuar seguindo a cadeia ([ZIP 206](https://zips.z.cash/zip-0206)). Foi ativada no bloco 653,600 e tem seu próprio ID de ramo de consenso, uma etiqueta que permite que nós e transações confirmem que seguem as regras de Blossom. Ela usou o mecanismo padrão de atualização de rede da Zcash ([ZIP 200](https://zips.z.cash/zip-0200)).
 
-## Onde a Blossom se encaixa
+## Onde Blossom se encaixa
 
-Blossom foi a terceira atualização da rede do Zcash. Veio depois de Overwinter e Sapling, e antes de Heartwood e Canopy. Ao contrário da Sapling, que reformulou a criptografia blindada do Zcash, a Blossom foi focada em escala e velocidade. Sua principal função era a temporização dos blocos, não novos recursos de privacidade.
+Blossom foi a terceira atualização de rede de Zcash, depois de Overwinter e Sapling e antes de Heartwood e Canopy. Sapling reformulou a criptografia das transações protegidas. Blossom tratou de escala e velocidade, sem adicionar novos recursos de privacidade.
 
 ## Glossário
 
 | Termo | Significado em linguagem simples |
 |---|---|
-| Block target spacing | O tempo que a rede procura manter entre um bloco e o seguinte |
-| Block reward | O novo ZEC criado e distribuído à medida que cada bloco é minerado |
-| Halving interval | Quantos blocos passam entre cada halving da recompensa de bloco |
-| Consensus branch id | Uma etiqueta que indica qual conjunto de regras da rede um nó ou uma transação está seguindo |
-| Bilateral consensus change | Uma alteração de regras que todos os nós devem adotar para permanecer na rede |
-| Network upgrade (NU) | Uma alteração coordenada nas regras de consenso do Zcash, ativada em determinada altura de bloco |
+| Intervalo-alvo dos blocos | O tempo que a rede busca manter entre um bloco e o seguinte |
+| Recompensa por bloco | O novo ZEC criado e distribuído a cada bloco minerado |
+| Intervalo entre reduções pela metade | Quantos blocos são produzidos entre cada redução pela metade da recompensa por bloco |
+| ID de ramo de consenso | Uma etiqueta que identifica qual conjunto de regras da rede um nó ou uma transação está seguindo |
+| Alteração bilateral de consenso | Uma alteração de regra que todos os nós precisam adotar para permanecer na rede |
+| Atualização de rede (NU) | Uma alteração coordenada nas regras de consenso de Zcash, ativada em uma altura de bloco definida |
 
-## Perguntas frequentes
+## Perguntas comuns
 
-A Blossom altera a quantidade de ZEC que existe ou quando os halvings acontecem? Não. A recompensa por bloco foi reduzida pela metade e o intervalo de halving foi duplicado ao mesmo tempo, por isso a quantidade de ZEC criada por unidade de tempo, e o momento dos futuros halvings, permaneceram iguais.
+<FaqItem q="Does Blossom change how much ZEC exists or when halvings happen?">
 
-A Blossom altera meu ZEC ou minha privacidade? Não. A Blossom alterou a temporização dos blocos e a matemática das recompensas. Não mexeu em seus saldos nem em suas transações blindadas.
+Não. A recompensa por bloco foi reduzida pela metade e o intervalo entre as reduções pela metade foi dobrado ao mesmo tempo, então a quantidade de ZEC criada por unidade de tempo e o momento das reduções futuras pela metade permaneceram iguais.
 
-O que 75 segundos realmente significam? É um alvo, não uma garantia. Os blocos são encontrados por prova de trabalho, por isso o intervalo real entre blocos varia. A rede busca um bloco aproximadamente a cada 75 segundos em vez de a cada 150.
+</FaqItem>
 
-Eu tive de fazer alguma coisa quando a Blossom foi ativada? Se você executava um nó integral, precisava atualizá-lo, porque a Blossom era obrigatória. Se usava uma carteira, precisava de uma versão que suportasse as novas regras.
+<FaqItem q="Does Blossom change my ZEC or my privacy?">
 
-Por que reduzir pela metade a recompensa de bloco? Porque os blocos agora chegam duas vezes mais rápido. Reduzir pela metade a recompensa por bloco impede que a rede crie ZEC duas vezes mais rapidamente.
+Não. Blossom alterou o tempo dos blocos e o cálculo das recompensas. Não afetou seus saldos nem suas transações protegidas.
 
-Quando a Blossom foi ativada? No bloco 653,600 da mainnet, em 11 de dezembro de 2019 UTC.
+</FaqItem>
 
-## Teste sua compreensão
+<FaqItem q="What does 75 seconds actually mean?">
 
-A Blossom fez com que os blocos do Zcash chegassem cerca de duas vezes mais frequentemente. Por que isso não duplicou o ritmo com que novos ZEC são criados?
+É uma meta, não uma garantia. Os blocos são encontrados por prova de trabalho, então o intervalo real entre eles varia. A rede busca encontrar um bloco a cada 75 segundos, aproximadamente, em vez de a cada 150.
 
-<details>
-<summary>Resposta</summary>
+</FaqItem>
 
-Porque a Blossom também reduziu pela metade a recompensa paga por bloco e duplicou o intervalo de halving de 840,000 para 1,680,000 blocos. O dobro dos blocos, cada um pagando metade, soma a mesma quantidade de ZEC por unidade de tempo, por isso o cronograma de emissão medido em tempo real não mudou.
-</details>
+<FaqItem q="Did I have to do anything when Blossom activated?">
 
-### Recursos
+Se você operava um nó completo, precisava atualizá-lo, pois Blossom era obrigatória. Se você usava uma carteira, precisava de uma versão compatível com as novas regras.
 
-[ZIP 208: Espaçamento-alvo entre blocos mais curto](https://zips.z.cash/zip-0208)
+</FaqItem>
 
-[ZIP 206: Implementação da atualização da rede Blossom](https://zips.z.cash/zip-0206)
+<FaqItem q="Why halve the block reward at all?">
 
-[Atualização da rede Blossom](https://z.cash/upgrade/blossom/)
+Porque agora os blocos chegam duas vezes mais rápido. Reduzir pela metade a recompensa por bloco impede que a rede crie ZEC duas vezes mais rápido.
 
-[Atualização Blossom melhora a velocidade, a escalabilidade e a capacidade (Electric Coin Company)](https://electriccoin.co/blog/blossom-upgrade-improves-speed-scalability-capacity/)
+</FaqItem>
 
-### Ver também
+## Verifique sua compreensão
 
-[Atualizações da rede do Zcash](../start-here/network-upgrades)
+**Blossom fez com que os blocos de Zcash chegassem cerca de duas vezes mais frequentemente. Por que isso não dobrou a taxa de criação de novos ZEC?**
 
-[Política monetária do Zcash](../start-here/zcash-monetary-policy)
+Porque Blossom também reduziu pela metade a recompensa paga por bloco e dobrou o intervalo entre as reduções pela metade. O dobro de blocos, cada um pagando metade, resulta na mesma quantidade de ZEC por unidade de tempo.
 
-[O que são ZEC e Zcash](../start-here/what-is-zec-and-zcash)
+## Recursos
 
-[Nós integrais](../zcash-tech/full-nodes)
+- [ZIP 208: Intervalo-alvo de blocos mais curto](https://zips.z.cash/zip-0208)
+- [ZIP 206: Implantação da atualização da rede Blossom](https://zips.z.cash/zip-0206)
+- [Atualização da Rede Blossom](https://z.cash/upgrade/blossom/)
+- [Atualização Blossom melhora a velocidade, a escalabilidade e a capacidade (Electric Coin Company)](https://electriccoin.co/blog/blossom-upgrade-improves-speed-scalability-capacity/)
 
-[NU6.1](../zcash-tech/nu6-1)
+## Veja também
+
+- [Atualizações da Rede Zcash](../start-here/network-upgrades)
+- [Política Monetária do Zcash](../start-here/zcash-monetary-policy)
+- [O que são ZEC e Zcash](../start-here/what-is-zec-and-zcash)
+- [Nós completos](../zcash-tech/full-nodes)
+- [NU6.1](../zcash-tech/nu6-1)
 
 ---
 
-Série: [Índice de atualizações da rede](../start-here/network-upgrades) · Anterior: [Sapling](../zcash-tech/sapling) · Próximo: [Heartwood](../zcash-tech/heartwood)
+Série: [Índice de atualizações da rede](../start-here/network-upgrades) · Anterior: [Sapling](../zcash-tech/sapling) · Próxima: [Heartwood](../zcash-tech/heartwood)

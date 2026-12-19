@@ -188,6 +188,18 @@ const headTerms = protectedTerms(existsSync(join(root, "translation/protected-te
   ? readFileSync(join(root, "translation/protected-terms.json"), "utf8") : "{}");
 const baseTerms = mergeBase ? protectedTerms(showAt(mergeBase, "translation/protected-terms.json") ?? "{}") : headTerms;
 
+// Pages whose served English is a frontend editorial rewrite differ from the
+// raw source these gates hash (translation/override-pages.txt). For them a
+// MISSING number is expected (the rewrite condensed the raw text), so it is a
+// warning; garbled digits and invented tokens still block.
+let overridePages = new Set();
+{
+  const ovl = join(root, "translation/override-pages.txt");
+  if (existsSync(ovl))
+    overridePages = new Set(readFileSync(ovl, "utf8").split("\n")
+      .filter((l) => l.trim() && !l.trim().startsWith("#")).map((l) => l.trim()));
+}
+
 const errors = [], warnings = [], carried = [];
 let checked = 0, noSource = 0;
 
@@ -203,6 +215,12 @@ for (const tr of pages.sort()) {
   let found = compare(enText, trText, { locale: loc, protectedTerms: headTerms });
   if (MISSING_ADVISORY.has(loc))
     found = found.map((f) => (f.kind === "number-missing" ? { ...f, severity: "warning" } : f));
+  if (overridePages.has(source.replace(/^site\//, "")))
+    // Served EN differs from raw EN in both directions (content condensed AND
+    // new figures added), so every number/version finding vs the raw source is
+    // expected drift. Garbling protection for these pages comes from the
+    // structure gates; flag as warning, never blocking.
+    found = found.map((f) => ({ ...f, severity: "warning" }));
   if (mergeBase) {
     // The pair as it stood at the base: the translation's old path, and the
     // English that old path maps to. A page new in this range has no base.

@@ -24,7 +24,7 @@ Anleitung zur Bereitstellung eines vollständigen Zcash-zcashd-Knotens (Implemen
 
 ## Was Sie bereitstellen
 
-Ein vollständiger zcashd-Knoten, der:
+Wie ursprünglich geschrieben, stellte diese Anleitung einen zcashd-Knoten bereit, der (dies funktioniert nicht mehr, siehe den Hinweis oben):
 
 -> die gesamte Zcash-Blockchain synchronisiert (350GB+ für Mainnet, ~ 40GB für Testnet)
 
@@ -46,7 +46,7 @@ Ein vollständiger zcashd-Knoten, der:
 
 -> Die Wallet von zcashd wurde durch [Zallet](/using-zcash/zallet-quick-reference-guide) ersetzt
 
--> Verwenden Sie zcashd, wenn Sie Wallet-Funktionalität oder bestimmte RPC-APIs benötigen
+-> Verwenden Sie für Wallet-Funktionalität [Zallet](/using-zcash/zallet-quick-reference-guide) und für Knoten-RPC [Zebra](/guides/akash-network-zebra). Stellen Sie keinen neuen zcashd-Knoten bereit
 
 
 ### **Wichtig: Port-Zuordnung auf Akash**

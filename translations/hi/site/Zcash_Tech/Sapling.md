@@ -1,92 +1,157 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Sapling.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="पेज संपादित करें"/>
 </a>
 
 # Sapling
 
-> Sapling, Zcash mainnet पर ब्लॉक 419,200 (29 अक्टूबर 2018, 02:15 UTC) पर लाइव हुआ।
+Sapling, 29 अक्टूबर 2018 को 02:15 UTC पर ब्लॉक 419,200 में Zcash मेननेट (mainnet) पर लाइव हुआ।
 
-आप क्या जानेंगे: Sapling ने निजी Zcash भुगतानों को इतना तेज़ और हल्का बना दिया कि उन्हें फ़ोन या hardware wallet पर चलाया जा सके।
+> **ऐतिहासिक रिकॉर्ड।** यह पेज Sapling का वर्णन उसी रूप में करता है, जैसा वह 29 अक्टूबर 2018 को सक्रिय होने के समय था। बाद के नेटवर्क अपग्रेड ने इन नियमों को बदल दिया हो सकता है। वर्तमान स्थिति के लिए, [नेटवर्क अपग्रेड](/start-here/network-upgrades) देखें।
 
-Sapling, Zcash का दूसरा प्रमुख network upgrade था, जो Zcash की दूसरी वर्षगाँठ पर सक्रिय हुआ। यह एक consensus hard fork था जिसने shielded (private) transactions को तैयार करने के तरीके को फिर से बनाया। इसका deployment ZIP 205 में परिभाषित है, नए transaction signature rules ZIP 243 में, और ये दोनों ZIP 200, network upgrade mechanism, पर आधारित हैं। पूरी जानकारी Zcash Protocol Specification में उपलब्ध है। Electric Coin Company ने यह upgrade बनाया और अगस्त 2018 में इसका समर्थन करने वाला पहला संस्करण, zcashd 2.0.0, जारी किया। chain पर, network Sapling नियमों की पहचान उसके consensus branch id से करता है।
+Sapling, Zcash की दूसरी वर्षगाँठ पर सक्रिय होने वाला दूसरा प्रमुख Zcash नेटवर्क अपग्रेड था। यह एक कंसेंसस (consensus) हार्ड फोर्क था, जिसने शील्डेड (shielded) यानी निजी लेनदेन (transaction) को तैयार करने के तरीके को फिर से बनाया। इसके परिनियोजन को ZIP 205 में परिभाषित किया गया है, लेनदेन के नए सिग्नेचर नियम ZIP 243 में हैं, और दोनों नेटवर्क अपग्रेड तंत्र ZIP 200 पर आधारित हैं। पूरी जानकारी Zcash प्रोटोकॉल विनिर्देश में उपलब्ध है। Electric Coin Company ने यह अपग्रेड बनाया और अगस्त 2018 में इसका समर्थन करने वाला पहला संस्करण, zcashd 2.0.0, जारी किया। ऑन-चेन (on-chain), नेटवर्क अपने कंसेंसस ब्रांच आईडी से Sapling नियमों की पहचान करता है।
 
-यह क्यों महत्वपूर्ण है। Sapling से पहले, वास्तव में निजी भुगतान करने का मतलब था कई मिनट इंतज़ार करना जबकि आपका कंप्यूटर proof बनाने के लिए gigabytes memory का उपयोग करता था। यह ज़्यादातर लोगों के लिए बहुत धीमा और बहुत भारी था, इसलिए बहुत से users, exchanges, और दुकानों ने shielded transactions को छोड़ दिया और ZEC को खुले रूप में भेजा। Sapling ने इस काम को घटाकर कुछ सेकंड और लगभग 40 megabytes memory तक ला दिया। यही एक बदलाव था जिसने shielded ZEC को रोज़मर्रा की ज़िंदगी में, सामान्य फ़ोनों और hardware wallets पर, व्यावहारिक रूप से उपयोग योग्य बना दिया।
+## एक नज़र में
+
+| | |
+|---|---|
+| **सक्रिय हुआ** | मेननेट ब्लॉक 419,200, 29 अक्टूबर 2018, 02:15 UTC |
+| **अन्य नाम** | नेटवर्क अपग्रेड 2, Zcash का दूसरा नेटवर्क अपग्रेड |
+| **परिनियोजन** | [ZIP 205](https://zips.z.cash/zip-0205) के ज़रिए, लेनदेन सिग्नेचर के लिए [ZIP 243](https://zips.z.cash/zip-0243) के साथ; zcashd 2.0.0 (अगस्त 2018) में जारी |
+| **कंसेंसस ब्रांच आईडी** | 76b809bb |
+| **मुख्य बदलाव** | स्पेंड और आउटपुट सर्किट, विविधीकृत एड्रेस, व्यूइंग की, प्रूफ बनाना सिग्नेचर करने से अलग |
+| **प्रति शील्डेड लेनदेन लागत** | Electric Coin Company के अनुसार, कुछ सेकंड और लगभग 40 MB मेमोरी |
+| **ट्रस्टेड सेटअप** | दो चरणों वाला बहु-पक्षीय समारोह (पावर्स ऑफ टाउ, फिर Sapling MPC) |
+
+## यह क्यों मायने रखता है
+
+Sapling से पहले, वास्तव में निजी भुगतान करने के लिए मिनटों तक इंतज़ार करना पड़ता था, जब तक आपका कंप्यूटर प्रूफ बनाने के लिए कई गीगाबाइट मेमोरी का इस्तेमाल करता था। यह ज़्यादातर लोगों के लिए बहुत धीमा और संसाधन-भारी था, इसलिए बहुत-से उपयोगकर्ता, एक्सचेंज और दुकानें शील्डेड लेनदेन से बचते थे और इसके बजाय ZEC को खुले रूप में भेजते थे। Sapling ने इस काम को घटाकर कुछ सेकंड और लगभग 40 मेगाबाइट मेमोरी तक सीमित कर दिया। इसी एक बदलाव ने शील्डेड ZEC को रोज़मर्रा की ज़िंदगी में, सामान्य फ़ोन और हार्डवेयर वॉलेट पर इस्तेमाल करना व्यावहारिक बनाया।
+
+## दृश्य उपमा
+
+Sprout एक निजी संदेशवाहक था, जो हर चिट्ठी को हाथ से पूरे देश में ले जाता था—पूरी तरह निजी, लेकिन धीमा और थकाऊ। Sapling ने उसी संदेशवाहक को हल्के बैकपैक वाले साइकिल चालक में बदल दिया: अब भी निजी, लेकिन रोज़मर्रा की डिलीवरी के लिए पर्याप्त तेज़। और नई व्यूइंग की ऐसी हैं, जैसे किसी ऑडिटर को संदेशवाहक की लॉगबुक देखने के लिए एक साफ़ खिड़की देना, बिना सामान की चाबियाँ कभी सौंपे।
+
 
 ## क्या बदला
 
-Sapling का मुख्य भाग zero-knowledge proof को तेज़ी से बनाने का एक तरीका है, जो shielded transaction को निजी रखता है। मूल Sprout डिज़ाइन में एक ही proving circuit (JoinSplit circuit) का उपयोग होता था, जो धीमा था और बहुत memory लेता था। Sapling ने इसे Zcash Protocol Specification में वर्णित दो purpose-built circuits, Spend circuit और Output circuit, से बदल दिया। परिणामस्वरूप लागत में बड़ी कमी आई। Electric Coin Company के अनुसार, एक shielded transaction को लगभग 40 megabytes memory का उपयोग करते हुए केवल कुछ सेकंड में बनाया जा सकता है। Sapling से पहले का Sprout baseline इससे कहीं अधिक भारी था, जो लगभग कई मिनट और कई gigabytes memory के स्तर का था (Sprout पक्ष के ये आँकड़े व्यापक रूप से उद्धृत अनुमानित baseline हैं)।
+Sapling का मुख्य आधार शील्डेड लेनदेन को निजी रखने वाला ज़ीरो-नॉलेज (zero-knowledge) प्रूफ तेज़ी से बनाने का तरीका है। मूल Sprout डिज़ाइन में एक ही प्रूफ बनाने वाला सर्किट (JoinSplit सर्किट) था, जो धीमा था और बहुत मेमोरी लेता था। Sapling ने इसकी जगह दो खास सर्किट दिए—स्पेंड सर्किट और आउटपुट सर्किट—जिनका वर्णन Zcash प्रोटोकॉल विनिर्देश में किया गया है। इससे लागत में काफ़ी कमी आई। Electric Coin Company के अनुसार, एक शील्डेड लेनदेन को लगभग 40 मेगाबाइट मेमोरी का इस्तेमाल करके कुछ ही सेकंड में तैयार किया जा सकता है। Sapling से पहले के Sprout आधार-आँकड़े कहीं अधिक थे—मिनटों और कई गीगाबाइट मेमोरी के स्तर पर (Sprout-पक्ष के आँकड़े अनुमानित हैं, और इस पेज में उनका कोई सटीक स्रोत नहीं दिया गया है)।
 
-![Sprout बनाम Sapling shielded transaction लागत](/content-images/sapling-before-after-a045b0b48f.webp)
+![Sprout versus Sapling shielded transaction cost](/content-images/sapling-before-after-a045b0b48f.webp)
 
-## नई keys
+## नई की
 
-Sapling ने shielded addresses और keys का एक नया सेट भी पेश किया। एक key से कई diversified addresses निकाले जा सकते हैं, जो अलग-अलग payment addresses होते हैं और जिन्हें कोई बाहरी पर्यवेक्षक आपस में जोड़ नहीं सकता। Sapling ने viewing keys भी जोड़ीं: full या incoming viewing key आपको wallet के transaction details देखने की क्षमता साझा करने देती है, बिना funds खर्च करने की क्षमता दिए। यह auditing, accounting, या सिर्फ यह साबित करने के लिए उपयोगी है कि भुगतान किया गया था।
+Sapling ने शील्डेड एड्रेस और की का एक नया सेट भी पेश किया। एक की से कई विविधीकृत एड्रेस बनाए जा सकते हैं। ये अलग-अलग भुगतान एड्रेस होते हैं, जिन्हें कोई बाहरी व्यक्ति एक-दूसरे से जोड़ नहीं सकता। Sapling ने व्यूइंग की भी जोड़ीं: एक पूर्ण या इनकमिंग व्यूइंग की आपको वॉलेट के लेनदेन विवरण देखने की क्षमता साझा करने देती है, बिना उसकी धनराशि खर्च करने की क्षमता सौंपे। यह ऑडिटिंग, लेखा-जोखा रखने या सिर्फ़ यह साबित करने के लिए उपयोगी है कि भुगतान किया गया था।
 
-इससे जुड़ा एक और बदलाव यह है कि Sapling ने proof बनाने के काम को transaction पर sign करने के काम से अलग कर दिया। जो device zero-knowledge proof बनाता है, वही device spend authority रखने वाला होना अब आवश्यक नहीं रहा। यही decoupling hardware wallet को आपकी spending key को अलग-थलग सुरक्षित रखने देती है, जबकि कोई दूसरा device अपेक्षाकृत भारी proving work करता है।
+इससे जुड़ा एक और बदलाव यह है कि Sapling ने प्रूफ बनाने का काम लेनदेन सिग्नेचर करने के काम से अलग कर दिया। अब ज़ीरो-नॉलेज प्रूफ बनाने वाला डिवाइस वही डिवाइस होना ज़रूरी नहीं है, जिसके पास खर्च करने का अधिकार हो। इसी अलगाव के कारण हार्डवेयर वॉलेट आपकी स्पेंडिंग की को अलग रख सकता है, जबकि कोई दूसरा डिवाइस प्रूफ बनाने का अधिक भारी काम करता है।
 
-![Proving device proof को एक अलग signing device को सौंपता है](/content-images/sapling-decoupled-spend-6fceca13a2.webp)
+![Proving device hands the proof to a separate signing device](/content-images/sapling-decoupled-spend-6fceca13a2.webp)
 
-## trusted setup
+## ट्रस्टेड सेटअप
 
-Sapling के circuits public parameters के एक सेट पर निर्भर करते हैं, जिन्हें बहुत सावधानी से उत्पन्न करना पड़ता था। यदि कोई एक पक्ष इन्हें अकेले बनाता और बचा हुआ secret data ("toxic waste") अपने पास रखता, तो वह forged proofs बना सकता था। इससे बचने के लिए, parameters एक two-phase, multi-party ceremony से आए। Phase 1, जिसे Powers of Tau कहा जाता है, circuit-agnostic था, यानी यह Sapling के specific circuits से बंधा हुआ नहीं था। Phase 2, Sapling MPC, circuit-specific था। प्रत्येक phase तब तक सुरक्षित रहता है जब तक कम से कम एक participant ईमानदार रहा हो और उसने अपना toxic waste नष्ट कर दिया हो, इसलिए ceremony तभी विफल होती है जब हर एक participant मिलीभगत करे।
+Sapling के सर्किट सार्वजनिक पैरामीटर के एक ऐसे सेट पर निर्भर करते हैं, जिन्हें सावधानी से जनरेट करना ज़रूरी था। अगर किसी एक पक्ष ने उन्हें अकेले बनाया होता और बचा हुआ गुप्त डेटा (“टॉक्सिक वेस्ट”) अपने पास रखा होता, तो वह पक्ष जाली प्रूफ बना सकता था। इससे बचने के लिए, पैरामीटर दो चरणों वाले बहु-पक्षीय समारोह से बनाए गए। पहला चरण, जिसे पावर्स ऑफ टाउ कहा जाता है, सर्किट-निरपेक्ष था, यानी वह Sapling के विशिष्ट सर्किट से जुड़ा नहीं था। दूसरा चरण, Sapling MPC, सर्किट-विशिष्ट था। हर चरण तब तक सुरक्षित रहता है, जब तक कम-से-कम एक प्रतिभागी ईमानदार रहा हो और उसने अपना टॉक्सिक वेस्ट नष्ट कर दिया हो। इसलिए यह समारोह तभी विफल हो सकता है, जब हर प्रतिभागी मिलीभगत करे।
 
 ## यह कैसे सक्रिय हुआ
 
-Sapling, जून 2018 के upgrade Overwinter के बाद आया, जिसने network के upgrade mechanism को तैयार किया था। Electric Coin Company ने अगस्त 2018 में जारी zcashd 2.0.0 में mainnet activation height निर्धारित की, और जब ब्लॉक 419,200 mined हुआ तो network ने Sapling नियमों पर स्विच कर लिया। chain पर, उस क्षण को Sapling consensus branch id द्वारा चिह्नित किया जाता है।
+Sapling, Overwinter के बाद आया, जो जून 2018 का वह अपग्रेड था जिसने नेटवर्क के अपग्रेड तंत्र को तैयार किया। Electric Coin Company ने अगस्त 2018 में जारी zcashd 2.0.0 में मेननेट सक्रियण की ऊँचाई तय की, और ब्लॉक 419,200 की माइनिंग होने पर नेटवर्क ने Sapling नियमों का इस्तेमाल शुरू कर दिया। ऑन-चेन, यह क्षण Sapling कंसेंसस ब्रांच आईडी से चिह्नित है।
 
-![Zcash लॉन्च से Sapling activation तक की timeline](/content-images/sapling-timeline-6cad184c30.webp)
+![Timeline from Zcash launch to Sapling activation](/content-images/sapling-timeline-6cad184c30.webp)
+
+## आम गलतियाँ
+
+- **यह मानना कि शील्डेड भुगतान हमेशा इस्तेमाल करने लायक थे।** Sapling से पहले, प्रूफ बनाने में मिनटों और कई गीगाबाइट मेमोरी की ज़रूरत पड़ती थी, इसलिए ज़्यादातर उपयोगकर्ता, एक्सचेंज और दुकानें शील्डेड लेनदेन से पूरी तरह बचते थे।
+- **Sapling के एड्रेस को Sprout के एड्रेस जैसा मानना।** Sapling ने अपने अलग एड्रेस और की के प्रकार पेश किए (साथ ही विविधीकृत एड्रेस और व्यूइंग की भी); Sprout की, Sapling एड्रेस के साथ काम नहीं करतीं।
+- **यह मानना कि ट्रस्टेड सेटअप “एक कंपनी का राज़” था।** यह एक बहु-पक्षीय समारोह था: प्रूफ तभी जाली बनाए जा सकते थे, जब सभी प्रतिभागी मिलीभगत करते।
+- **यह सोचना कि Sapling ने जारी होने वाली राशि या बैलेंस बदल दिए।** इसने शील्डेड लेनदेन बनाने का तरीका बदला—ZEC की कोई राशि प्रभावित नहीं हुई।
+- **यह मानना कि प्रूफ बनाना और सिग्नेचर करना एक ही डिवाइस पर होना चाहिए।** Sapling का अलगाव ही हार्डवेयर वॉलेट को स्पेंडिंग की अलग रखने देता है, जबकि कोई दूसरा डिवाइस प्रूफ बनाता है।
+
+
+## इसके बाद क्या हुआ
+
+बाद के दो अपग्रेड ने Sapling के आसपास के शील्डेड पूल बदल दिए:
+
+- **Canopy (18 नवंबर 2020)** ने पुराने Sprout पूल में नई वैल्यू आना रोक दिया। देखें [Canopy](/zcash-tech/canopy)।
+- **NU5 (31 मई 2022)** ने Orchard पूल जोड़ा, जिसके लिए ट्रस्टेड सेटअप की ज़रूरत नहीं होती, और यूनिफाइड एड्रेस जोड़े, जिनमें Sapling और Orchard रिसीवर एक साथ हो सकते हैं। देखें [NU5](/zcash-tech/nu5)।
+
+[Halo](/zcash-tech/halo) पेज Orchard के पीछे के प्रूफ सिस्टम की व्याख्या करता है।
 
 ## शब्दावली
 
-| शब्द | सरल अर्थ |
+| शब्द | आसान भाषा में अर्थ |
 |---|---|
-| Shielded transaction | एक निजी Zcash transaction जो sender, receiver, और amount को छिपाता है। |
-| Sprout | मूल shielded protocol जिसके साथ Zcash लॉन्च हुआ था, और जो Sapling की तुलना में धीमा और भारी था। |
-| Spend and Output circuits | Sapling के दो नए proving circuits जिन्होंने Sprout के एकल JoinSplit circuit को प्रतिस्थापित किया। |
-| Diversified address | कई unlinkable payment addresses में से एक, जिसे आप एक single key से derive कर सकते हैं। |
-| Viewing Key | ऐसी key जो किसी को wallet के transactions देखने देती है, बिना उससे funds खर्च करने की क्षमता दिए। |
-| Consensus branch id | एक छोटा code जो network को बताता है कि कोई transaction किस upgrade के नियमों का पालन करता है। |
+| शील्डेड लेनदेन | एक निजी Zcash लेनदेन, जो भेजने वाले, पाने वाले और राशि को छिपाता है। |
+| Sprout | मूल शील्डेड प्रोटोकॉल, जिसके साथ Zcash लॉन्च हुआ था; यह Sapling से धीमा और अधिक संसाधन-भारी था। |
+| स्पेंड और आउटपुट सर्किट | दो नए Sapling प्रूफ बनाने वाले सर्किट, जिन्होंने Sprout के एकल JoinSplit सर्किट की जगह ली। |
+| विविधीकृत एड्रेस | कई अनलिंकेबल भुगतान एड्रेस में से एक, जिसे आप एक ही की से बना सकते हैं। |
+| Viewing Key | ऐसी की, जिससे कोई व्यक्ति वॉलेट के लेनदेन देख सकता है, लेकिन उसमें से धन खर्च नहीं कर सकता। |
+| कंसेंसस ब्रांच आईडी | एक छोटा कोड, जो नेटवर्क को बताता है कि लेनदेन किस अपग्रेड के नियमों का पालन करता है। |
 
-## FAQ
+## आम सवाल
 
-क्या Sapling ने मेरे पास मौजूद ZEC की मात्रा बदल दी? नहीं। Sapling ने यह बदला कि shielded transactions कैसे बनते हैं, न कि किसी के पास कितना ZEC है या कुल supply कितनी है। आपका balance अप्रभावित रहा।
+<FaqItem q="क्या Sapling ने मेरे पास मौजूद ZEC की मात्रा बदल दी?">
 
-क्या Sapling के बाद भी मेरा ZEC निजी है? हाँ, और अब अधिक उपयोगी भी। Sapling ने shielded transactions की मजबूत privacy को बनाए रखा और उन्हें इतना तेज़ और सस्ता बना दिया कि वास्तव में उनका उपयोग किया जा सके। Shielded funds उसी तरह छिपे रहते हैं।
+नहीं। Sapling ने शील्डेड लेनदेन बनाने का तरीका बदला, न कि किसी के पास मौजूद ZEC की मात्रा या कुल सप्लाई। आपके बैलेंस पर कोई असर नहीं पड़ा।
 
-क्या मुझे कुछ करना होगा? नहीं, एक holder के रूप में आपको किसी कार्रवाई की आवश्यकता नहीं है। Sapling एक network upgrade था जिसे wallet और नोड software ने अपनाया। आधुनिक wallets पहले से ही Sapling addresses का समर्थन करते हैं।
+</FaqItem>
 
-Sprout और Sapling में क्या अंतर है? Sprout पहला shielded protocol था और इसमें एक धीमा, memory-heavy proving circuit उपयोग होता था। Sapling ने इसे तेज़ Spend और Output circuits से बदल दिया, viewing keys और diversified addresses जोड़े, और shielded transactions को फ़ोनों और hardware wallets के लिए पर्याप्त हल्का बना दिया।
+<FaqItem q="क्या Sapling के बाद भी मेरा ZEC निजी है?">
 
-कुछ स्रोत 28 अक्टूबर और कुछ 29 अक्टूबर क्यों कहते हैं? Activation height पहले से निर्धारित की गई थी ताकि 28 अक्टूबर 2018 को target किया जा सके। जो ब्लॉक वास्तव में बदलाव को सक्रिय करता है, ब्लॉक 419,200, वह 29 अक्टूबर UTC के शुरुआती घंटों में mined हुआ था। कई स्थानीय time zones में तब भी 28 अक्टूबर ही था। दोनों ही स्थिति में यह वही ब्लॉक और वही क्षण है।
+हाँ, और अब इसे इस्तेमाल करना ज़्यादा आसान है। Sapling ने शील्डेड लेनदेन की मज़बूत गोपनीयता बनाए रखी और उन्हें इस्तेमाल करने लायक तेज़ और सस्ता बनाया। शील्डेड धनराशि पहले की तरह ही छिपी रहती है।
 
-viewing key क्या है? Viewing Key आपको shielded wallet के लिए read access साझा करने देती है। full या incoming viewing key वाला व्यक्ति wallet के transaction details देख सकता है, लेकिन उसके funds खर्च नहीं कर सकता। अधिक जानकारी के लिए [Viewing Keys](../zcash-tech/viewing-keys) देखें।
+</FaqItem>
+
+<FaqItem q="क्या मुझे कुछ करना होगा?">
+
+धारक के तौर पर आपको कुछ करने की ज़रूरत नहीं है। Sapling एक नेटवर्क अपग्रेड था, जिसे वॉलेट और नोड सॉफ़्टवेयर ने अपनाया। आधुनिक वॉलेट पहले से ही Sapling एड्रेस का समर्थन करते हैं।
+
+</FaqItem>
+
+<FaqItem q="Sprout और Sapling में क्या अंतर है?">
+
+Sprout पहला शील्डेड प्रोटोकॉल था और इसमें एक धीमा, बहुत मेमोरी लेने वाला प्रूफ सर्किट इस्तेमाल होता था। Sapling ने उसकी जगह तेज़ स्पेंड और आउटपुट सर्किट दिए, व्यूइंग की और विविधीकृत एड्रेस जोड़े, और शील्डेड लेनदेन को फ़ोन और हार्डवेयर वॉलेट पर इस्तेमाल करने लायक हल्का बनाया।
+
+</FaqItem>
+
+<FaqItem q="कुछ स्रोत 28 अक्टूबर और कुछ 29 अक्टूबर क्यों कहते हैं?">
+
+सक्रियण की ऊँचाई पहले से तय की गई थी, ताकि अपग्रेड 28 अक्टूबर 2018 के आसपास हो। बदलाव को वास्तव में शुरू करने वाला ब्लॉक, ब्लॉक 419,200, 29 अक्टूबर को UTC के शुरुआती घंटों में माइन किया गया था। कई स्थानीय समय क्षेत्रों में तब भी 28 अक्टूबर ही था। किसी भी तरह देखें, तो यह वही ब्लॉक और वही क्षण है।
+
+</FaqItem>
+
+<FaqItem q="व्यूइंग की क्या है?">
+
+व्यूइंग की से आप शील्डेड वॉलेट को देखने की पहुँच साझा कर सकते हैं। पूर्ण या इनकमिंग व्यूइंग की वाला व्यक्ति वॉलेट के लेनदेन विवरण देख सकता है, लेकिन उसकी धनराशि खर्च नहीं कर सकता। अधिक जानकारी के लिए [व्यूइंग की](/zcash-tech/viewing-keys) देखें।
+
+</FaqItem>
 
 ## अपनी समझ जाँचें
 
-Sprout के अंतर्गत इतने लोगों ने shielded transactions से परहेज़ क्यों किया, और Sapling ने इसे कैसे ठीक किया?
+**Sprout के तहत, इतने सारे लोग शील्डेड लेनदेन से क्यों बचते थे, और Sapling ने इसे कैसे ठीक किया?**
 
-<details>
-<summary>उत्तर</summary>
-Sprout के अंतर्गत, shielded transaction बनाने में कई मिनट लगते थे और gigabytes memory लगती थी, इसलिए यह अधिकांश users, exchanges, और दुकानों के लिए बहुत धीमा और भारी था। Sapling ने तेज़ Spend और Output circuits पेश किए, जिन्होंने इस काम को घटाकर कुछ सेकंड और लगभग 40 megabytes तक ला दिया, जिससे shielded transactions रोज़मर्रा के फ़ोनों और hardware wallets पर व्यावहारिक हो गए।
-</details>
+Sprout के तहत, शील्डेड लेनदेन बनाने में मिनटों लगते थे और कई गीगाबाइट मेमोरी का इस्तेमाल होता था, इसलिए यह ज़्यादातर उपयोगकर्ताओं, एक्सचेंज और दुकानों के लिए बहुत धीमा और संसाधन-भारी था। Sapling ने तेज़ स्पेंड और आउटपुट सर्किट पेश किए, जिन्होंने काम को घटाकर कुछ सेकंड और लगभग 40 मेगाबाइट तक सीमित कर दिया। इससे शील्डेड लेनदेन रोज़मर्रा के फ़ोन और हार्डवेयर वॉलेट पर इस्तेमाल करने लायक बने।
 
-### संसाधन
+## संसाधन
 
-- [ZIP 205: Sapling Network Upgrade का Deployment](https://zips.z.cash/zip-0205)
-- [ZIP 243: Sapling के लिए Transaction Signature Validation](https://zips.z.cash/zip-0243)
-- [Zcash Sapling upgrade पृष्ठ](https://z.cash/upgrade/sapling/)
-- [Electric Coin Company: Sapling announcement](https://electriccoin.co/blog/sapling/)
-- [Electric Coin Company: Sapling MPC की घोषणा](https://electriccoin.co/blog/sapling-mpc/)
+- - [ZIP 205: Sapling नेटवर्क अपग्रेड का परिनियोजन](https://zips.z.cash/zip-0205)
+- - [ZIP 243: Sapling](https://zips.z.cash/zip-0243) के लिए लेनदेन सिग्नेचर सत्यापन
+- - [Zcash Sapling अपग्रेड पेज](https://z.cash/upgrade/sapling/)
+- - [Electric Coin Company: Sapling की घोषणा](https://electriccoin.co/blog/sapling/)
+- - [Electric Coin Company: Sapling MPC की घोषणा](https://electriccoin.co/blog/sapling-mpc/)
 
-### यह भी देखें
+## यह भी देखें
 
-- [Shielded Pools](../using-zcash/shielded-pools)
-- [Viewing Keys](../zcash-tech/viewing-keys)
-- [zk-SNARKs](../zcash-tech/zk-snarks)
-- [Zcash Network Upgrades](../start-here/network-upgrades)
-- [Wallets](../using-zcash/wallets)
-- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+- - [शील्डेड पूल](/using-zcash/shielded-pools)
+- - [व्यूइंग की](/zcash-tech/viewing-keys)
+- - [zk-SNARKs](/zcash-tech/zk-snarks)
+- - [Zcash नेटवर्क अपग्रेड](/start-here/network-upgrades)
+- - [वॉलेट](/using-zcash/wallets)
+- - [Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+## संबंधित पेज
+
+- [व्यूइंग की](./Viewing_Keys.md) — ऑडिट के लिए जानकारी साझा करने की सुविधा, जिसे Sapling ने पेश किया
+- [Sprout](./Sprout.md) — मूल शील्डेड प्रोटोकॉल, जिसकी जगह Sapling ने ली
+- [Blossom](./Blossom.md) — इस श्रृंखला का अगला अपग्रेड (ब्लॉक का समय, क्रिप्टोग्राफ़ी नहीं)
+- [ज़ीरो-नॉलेज प्रूफ](./zk_SNARKS.md) — सर्किट के पीछे की ज़ीरो-नॉलेज तकनीक
 
 ---
 
-Series: [Network Upgrades index](../start-here/network-upgrades) · Previous: [Overwinter](../zcash-tech/overwinter) · Next: [Blossom](../zcash-tech/blossom)
+श्रृंखला: [नेटवर्क अपग्रेड की सूची](/start-here/network-upgrades) · पिछला: [Overwinter](/zcash-tech/overwinter) · अगला: [Blossom](/zcash-tech/blossom)

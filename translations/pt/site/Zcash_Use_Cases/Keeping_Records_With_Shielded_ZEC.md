@@ -1,86 +1,62 @@
-# Mantendo registros com ZEC blindado
+# Mantendo registros com ZEC
 
-## TL;DR
+<span>Iniciante - 6 min</span>
 
-- Fundos blindados são privados, mas você ainda pode manter registros financeiros limpos e completos
-- Memorandos funcionam como itens de linha no seu livro-razão, como um número de fatura ou a finalidade de um pagamento
-- Uma chave de visualização permite que você, ou alguém que você escolher, como um contador, revise seu histórico sem torná-lo público
-- Você pode totalizar receitas e gastos de qualquer período, que é o que você precisa para relatórios ou impostos
-- Nada disso enfraquece sua privacidade, porque você decide quem vê o quê
+As transações protegidas de ZEC são privadas para o público, mas não para você. Sua carteira pode mostrar seu histórico completo, e uma chave de visualização permite compartilhá-lo com um contador nos termos que você definir. Você pode manter os registros contábeis em ordem e declarar sua renda sem tornar pública uma única transação.
 
-<br/>
+Este guia é para freelancers e pequenas empresas que recebem pagamentos em ZEC, e para qualquer pessoa que precise preparar registros para um contador ou para fins fiscais.
 
-## Para quem é isto?
+## O que você precisa
 
-- Freelancers e pequenas empresas que recebem em ZEC
-- Qualquer pessoa que precise manter a contabilidade enquanto preserva a privacidade
-- Pessoas preparando registros para um contador ou para impostos
+- Uma carteira que mostre seu histórico completo de transações e os memos. Consulte [diretório de carteiras](/wallets).
+- Uma planilha ou ferramenta contábil para manter seu livro-razão.
+- O hábito de adicionar um [memorando](/using-zcash/memos) claro aos pagamentos que você pode identificar.
 
-<br/>
+## Como manter seus registros
 
-## O desafio
+### Etapa 1: Combine um formato para os memos
 
-Privacidade e manutenção de registros podem parecer opostas. Se as suas transações são blindadas, os valores e endereços ficam ocultos do público, então como você mantém uma contabilidade adequada ou mostra sua renda a um contador?
+Uma transação protegida pode incluir um memo criptografado. Use-o como um item no seu livro-razão: um número de fatura, um código de projeto ou uma nota curta, como aluguel de março. Combine o formato com seus clientes — por exemplo, usar apenas o número da fatura — para que seja fácil associar os pagamentos às faturas mais tarde. Não inclua detalhes confidenciais nos memos, pois qualquer pessoa com acesso à carteira ou a uma chave de visualização pode lê-los.
 
-Com o Zcash, isso é um falso dilema. Transações blindadas ocultam sua atividade de todos por padrão, mas o Zcash também oferece ferramentas para divulgar seus próprios registros às pessoas que precisam deles, nos seus termos. Você permanece privado para o mundo e aberto para o seu contador ao mesmo tempo.
+### Etapa 2: Separe os clientes e as finalidades
 
-<br/>
+Use um endereço diferente para cada cliente ou finalidade. Assim, cada fluxo de pagamentos fica separado no seu histórico, e você não precisa desembaraçá-los no fim do ano.
 
-## Memorandos são o seu livro-razão
+### Etapa 3: Revise seu histórico regularmente
 
-Toda transação blindada (z para z) pode carregar um [memorando](/using-zcash/memos) criptografado. Para fins de registro, o memorando é onde você escreve a finalidade do pagamento: um número de fatura, o nome de um cliente, um código de projeto ou uma note curta como "aluguel de março".
+Sua carteira guarda as chaves que descriptografam suas transações protegidas, então pode mostrar cada pagamento com sua data, valor, direção e memo. Revise o histórico todo mês, não apenas no fim do ano, para identificar erros enquanto você ainda se lembra do contexto.
 
-Como o memorando viaja com a transação e só pode ser lido pelas partes envolvidas, ele se torna um item de linha privado na sua contabilidade. Quando você ou seu cliente incluem um memorando claro em cada pagamento, seu histórico de transações se transforma em um livro-razão utilizável em vez de uma lista de valores sem contexto.
+### Etapa 4: Registre cada pagamento nos seus livros
 
-Um hábito simples: combine com os clientes de sempre incluir o número da fatura no memorando. Depois, relacionar pagamentos a faturas se torna direto.
+Para cada pagamento, anote:
 
-<br/>
+- A data e a hora
+- O valor em ZEC
+- O valor na sua própria moeda naquele momento e a fonte de preços que você usou
+- O memo ou a referência da fatura
+- O ID da transação
 
-## Revisando seu próprio histórico
+### Etapa 5: Faça o total por período
 
-Para manter a contabilidade, você precisa ver sua própria atividade. Sua carteira mantém as chaves que descriptografam suas transações blindadas, então sua carteira pode mostrar o quadro completo: datas, valores, quais foram recebidas, quais foram enviadas e os memorandos anexados.
+Some o que recebeu e enviou em qualquer período de que precisar: um mês, um trimestre ou um ano. Memos consistentes permitem agrupar pagamentos por finalidade, e não apenas por data e valor.
 
-Esta é a parte que o público não pode ver, mas você pode, porque os dados são seus. Revisar seu histórico regularmente, em vez de apenas no fim do ano, mantém seus registros precisos e torna os erros mais fáceis de detectar.
+### Etapa 6: Compartilhe com seu contador usando uma chave de visualização
 
-<br/>
-
-## Compartilhando registros com um contador
-
-Quando você precisa que outra pessoa veja sua atividade blindada, como um contador ou auditor, você não precisa entregar suas chaves de gastos nem tornar nada público. Você compartilha uma [chave de visualização](/zcash-tech/viewing-keys).
-
-Uma chave de visualização completa é somente leitura. Ela permite que o portador veja transações de entrada e saída de um endereço, incluindo valores e memorandos, mas nunca permite mover seus fundos. Isso a torna segura para fornecer a um contador. Ele obtém exatamente a visibilidade de que precisa, seu dinheiro permanece sob seu controle e o resto do mundo continua sem ver nada.
-
-Isso se chama divulgação seletiva, e é uma das razões práticas pelas quais o Zcash blindado funciona a favor de uma contabilidade honesta, e não contra ela.
-
-<br/>
-
-## Totalizando um período
-
-Para a maioria dos relatórios, você precisa de totais ao longo de um intervalo de tempo: quanto recebeu neste trimestre, quanto enviou, sua posição líquida. Como você pode revisar todo o seu próprio histórico, pode somar isso para qualquer período que escolher: um mês, um trimestre ou um ano.
-
-Manter os memorandos consistentes torna isso mais fácil, porque você pode agrupar pagamentos pela finalidade deles, e não apenas por data e valor.
-
-<br/>
+Quando outra pessoa precisar ver sua atividade, compartilhe uma [chave de visualização](/zcash-tech/viewing-keys). Uma chave de visualização completa é somente para leitura: ela mostra as transações recebidas e enviadas da conta, com valores e memos, mas não permite movimentar seus fundos. Isso é chamado de divulgação seletiva. Seu contador vê o que precisa, seu dinheiro continua sob seu controle e o público continua sem ver nada. Nunca compartilhe sua chave de gasto nem sua frase de recuperação.
 
 ## Uma observação sobre impostos
 
-As regras tributárias diferem por país e mudam com o tempo, então esta é uma informação geral e não uma orientação tributária. Em muitos lugares, receber ou se desfazer de criptomoeda pode ter consequências fiscais, e pode ser esperado que você mantenha registros do que recebeu, quando e qual era seu valor naquele momento.
-
-A boa notícia é que o Zcash blindado não impede você de cumprir essas obrigações. Você pode manter registros privados completos, totalizá-los para o período exigido pela sua autoridade fiscal e divulgá-los a um contador ou autoridade tributária usando uma chave de visualização, sem tornar sua atividade pública. Se você não tiver certeza de quais são suas obrigações, fale com um profissional qualificado no seu país.
-
-<br/>
+As regras fiscais variam de país para país e mudam com o tempo, então estas são informações gerais, não aconselhamento fiscal. Em muitos lugares, receber ou alienar criptoativos pode ter consequências fiscais, e talvez seja necessário manter um registro do que você recebeu, quando recebeu e quanto valia naquele momento. Zcash protegido não impede que você cumpra essas obrigações: você pode manter registros privados completos, calcular os totais do período exigido pela autoridade fiscal e divulgá-los com uma chave de visualização. Se não tiver certeza do que se aplica ao seu caso, converse com um profissional qualificado no seu país.
 
 ## Erros comuns a evitar
 
-- Pular memorandos, o que deixa você com valores e sem contexto no fim do ano
-- Reutilizar um único endereço para tudo, o que dificulta separar clientes ou finalidades
-- Esperar até a temporada de impostos para revisar um ano de histórico em vez de manter registros continuamente
-- Compartilhar uma chave de gastos quando uma chave de visualização somente leitura é tudo de que um contador precisa
+- **Não incluir memos.** No fim do ano, você fica com valores sem contexto.
+- **Reutilizar um único endereço para tudo.** Isso dificulta separar os clientes e as finalidades.
+- **Esperar até a época de declarar impostos.** Revisar um ano inteiro de uma vez é demorado e propenso a erros.
+- **Compartilhar uma chave de gasto.** Uma chave de visualização somente para leitura é tudo de que um contador precisa.
 
-<br/>
+## Relacionado
 
-## Páginas relacionadas
-
-- [Memorandos](/using-zcash/memos) - como funcionam os memorandos criptografados
-- [Chaves de visualização](/zcash-tech/viewing-keys) - como exportar e compartilhar acesso somente leitura
-- [Configuração de privacidade para freelancers](/zcash-use-cases/freelance-privacy-setup) - receber renda de forma privada, a etapa anterior à manutenção de registros
+- [Memorandos](/using-zcash/memos): como funcionam os memos criptografados
+- [Chaves de visualização](/zcash-tech/viewing-keys): como exportar e compartilhar acesso somente para leitura
+- [Configuração de privacidade para freelancers](/zcash-use-cases/freelance-privacy-setup): receber renda com privacidade, a etapa anterior a manter registros

@@ -1,76 +1,55 @@
-[![Sayfayı Düzenle](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Shade_Protocol.md)
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Shade_Protocol.md)
 
 # Shade Protocol
 
-![Shade Protocol Logo](/content-images/Af8EzlNiwGr4FTFX7oqdBuE-71316827d0.webp)
+Shade Protocol, Secret Network üzerinde kurulmuş, gizlilik (privacy) sağlayan bir DeFi ekosistemiydi. Bir yönetişim ve hazine tokenı, gizlilik odaklı bir stablecoin, borç verme ve takas hizmetleri sunuyordu; bakiyeler ve işlemler şifrelenmiş halde tutuluyordu.
 
-## Shade Protocol nedir?
+> **Durum: faaliyetler sonlandırılıyor.** Haziran 2026'da Shade ekibi, protokolün bakım moduna geçtiğini duyurdu: ShadeX, SILK basımı, bond'lar, analizler ve SHD staking faaliyetleri sonlandırılıyor; ekip, ayrı bir borç verme ürünü olan Feather'a odaklanıyor ([The Road to Feather](https://forum.shadeprotocol.io/t/the-road-to-feather/593)). SHD sahipleri, garanti edilmiş bir miktar olmaksızın gelecekteki Feather tahsisatı için kayıt yaptırmak üzere tokenlarını yakabilirdi; bu süre daha sonra öne çekildi ve sona erdi ([CryptoSlate, 21 August 2026](https://cryptoslate.com/holders-face-permanent-token-destruction-with-no-guarantee-of-value-as-immediate-deadline-looms-for-shades-privacy-protocol/)). Ayrıca SCRT Labs, Secret L1'in geliştirilmesini kendi bünyesinde 1 Eylül 2026'da sonlandıracağını söyledi. Bu sayfa, Shade'in ne olduğuna dair bir kayıt olarak tutulmaktadır. Bu sayfayı etkin bir gizlilik aracının kılavuzu olarak kullanmayın.
 
-Shade Protocol, kullanıcı gizliliğini ve güvenliğini sağlarken çeşitli finansal ürünler sunmayı amaçlayan, gizliliği koruyan bir DeFi (Merkeziyetsiz Finans) ekosistemidir. Secret Network üzerinde inşa edilen Shade Protocol, gizlilik odaklı bir finansal ortam oluşturmaya odaklanır ve kullanıcılara stablecoin’ler, sentetik varlıklar, borç verme platformları ve daha fazlası gibi araçlar sağlar. Shade Protocol’ün amiral gemisi ürünü, gizlilik özelliklerini fiyat istikrarıyla birleştiren Silk Stablecoin’dir.
+## Shade neydi?
 
-## Kullanılan Teknoloji 
-
-**Secret Network**
-
-Shade Protocol, gizliliği koruyan akıllı sözleşmeler sunan bir katman 1 blokzinciri olan Secret Network üzerine kuruludur. Secret Network, işlem gizliliğini sağlamak için şifrelenmiş girdiler, çıktılar ve durum kullanır; böylece kullanıcı verilerinin kamuya açık defterde görünmesini engeller.
+Shade, şifrelenmiş akıllı sözleşmelere (smart contracts) sahip, Cosmos tabanlı bir 1. katman olan Secret Network üzerinde çalışıyordu. Sözleşme girdileri, çıktıları ve durumu şifrelenir; böylece veriler herkese açık defterin dışında kalır. Geliştiriciler, Secret üzerinde şifrelenmiş veriler kullanan uygulamalar ve zincirler arası mesajlaşma aracılığıyla diğer blokzincirlerde de uygulamalar geliştirebilirdi.
 
 ![Secret Network Diagram](/content-images/1-yyZ5hFOw6z8zXX_rgJn5iw-9091067aa1.webp)
 
-Secret Network, geliştiricilerin şifrelenmiş verilerle merkeziyetsiz uygulamalar oluşturmasını sağlar; hem Secret üzerinde yerel olarak hem de zincirler arası iletişim yoluyla diğer blokzincirlerde, Web3 için güçlü yeni kullanım senaryolarının önünü açar.
+Ayrıca iki standart Cosmos bileşenini kullanıyordu:
 
-**Cosmos SDK ve Tendermint Core**
-
-Cosmos, Tendermint ve Cosmos SDK gibi yeni araçları kullanarak bu blokzincirleri inşa etmek için daha iyi ve daha modern yöntemler tanımlayarak heterojen blokzincirleri birbirine bağlamak amacıyla oluşturuldu.  
-Protokol, ölçeklenebilir ve birlikte çalışabilir blokzincir uygulamaları geliştirmek için modüler bir çerçeve olan Cosmos SDK’yı kullanır. Bu, Shade Protocol’ün Cosmos ekosisteminin sağlamlığından ve birlikte çalışabilirliğinden yararlanmasını sağlar.
+- **Cosmos SDK**, birlikte çalışabilir blokzincirler oluşturmak için modüler bir çerçeve.
+- **Tendermint Core**, hızlı kesinleşme sağlayan Bizans Hata Toleranslı (BFT) konsensüs (consensus) mekanizması sunar.
 
 ![Cosmos SDK and Tendermint Core Diagram](/content-images/83dfbb311bfd6ce22d1c9468160d8e33b4c5ce8e-ed16bb7658.webp)
 
-Uzlaşma ve ağ güvenliği için Shade Protocol, yüksek güvenlik ve hızlı kesinlik sağlayan Byzantine Fault Tolerant (BFT) uzlaşmasını sunan Tendermint Core kullanır.
+Bunlar bir araya gelerek Shade'in şifrelenmiş işlemler, gizli varlık yönetimi ve seçici açıklama (selective disclosure) sunmasını ve daha geniş Cosmos ekosisteminin bir parçası olmayı sürdürmesini sağlıyordu.
 
-**Gizliliği Koruyan Merkeziyetsiz Finans**
+## İki token
 
-Gizliliği koruyan DeFi, blokzincir ağlarında kullanıcı gizliliğini ve veri mahremiyetini sürdürmek için şifrelenmiş işlemler, zero knowledge proofs ve özel akıllı sözleşmeler gibi gelişmiş kriptografik tekniklerden yararlanır. Secret Network’ün secret contracts yapısı ve birlikte çalışabilirlik için Cosmos SDK gibi teknolojileri kullanan bu çözümler; gizli işlemler, özel varlık yönetimi ve seçici açıklama imkânı sağlayarak finansal faaliyetlerin güvenli kalmasını ve gizlilik düzenlemelerine uyumlu olmasını sağlar. Bu yaklaşım, kullanıcıları takip ve dolandırıcılığa karşı korur; gizlilik standartlarına bağlı kalırken merkeziyetsiz finansal özgürlük sunar.
+| Token | Rolü |
+| --- | --- |
+| **Shade (SHD)** | Hazine, yönetişim ve gelir paylaşımı tokenı. Staking, yönetişim teklifleri, likidite sağlama ve bond'lar için kullanılır. |
+| **Silk (SILK)** | Gizlilik odaklı bir stablecoin. Tek bir para birimini takip etmek yerine, tek bir sabit değere bağımlı olmamak için ağırlıklı bir sepete (USD, CAD, EUR, JPY'nin yanı sıra altın ve Bitcoin) sabitlenmişti. |
 
-## Uygulamalar
-
-**Shade ve Silk Token’ları**
-
-Shade Protocol, iki ana token’ı için viewing keys kullanır: Shade ($SHD) ve Silk ($SILK). Shade ($SHD), ekosistem içinde hazine, yönetişim ve gelir paylaşımı token’ı olarak birden fazla rol üstlenir. Staking, yönetişim teklifleri, likidite sağlama, işlemler ve tahvillerde kullanılır. Silk ($SILK) ise protokolün gizlilik odaklı stablecoin’idir ve altın, Bitcoin, USD, Euro ve Yen gibi çeşitli küresel para birimleri ve emtialardan oluşan bir sepete endekslidir.
+Her ikisinde de **görüntüleme anahtarları (viewing keys)** kullanılıyordu; bu nedenle sahipleri paylaşmayı seçmediği sürece bakiyeler gizli kalıyordu.
 
 ![Shade and Silk Tokens - Part 1](/content-images/9wTrxCdx8AoRcCwsGub13QXuY-807ed3b400.webp)
 
 ![Shade and Silk Tokens - Part 2](/content-images/IUC9YWfErTebCBsMkdbCnjSWGEY-4ed6d5cedf.webp)
 
-### Gizlilik
+## Sunduğu özellikler
 
-Kullanıcıların Shade Protocol’ü tercih edebileceği başlıca nedenlerden biri sunduğu gizliliktir. Shade üzerindeki işlemler kamuoyunun görüşünden korunur ve finansal verilerin gizli kalmasını sağlar. İşlem ayrıntılarının herkes tarafından görülebildiği geleneksel halka açık blokzincirlerin aksine, Shade Protocol token’ları şifrelenmiş girdiler, çıktılar ve durumlar kullanır; bu da hassas bilgilerin meraklı gözlerden gizli kalması anlamına gelir. Bu durum kullanıcı gizliliğini ve güvenliğini artırır, bireylerin kişisel bilgilerini veya işlem geçmişlerini ifşa etmeden finansal faaliyetlerde bulunmasına olanak tanır; böylece olası tehditlere karşı koruma sağlar ve finansal mahremiyeti muhafaza eder.
-
-### İstikrarlı Değer
-
-Silk Stablecoin, kripto para birimleriyle sıklıkla ilişkilendirilen oynaklıktan kaçınmak isteyen kullanıcılar için kritik öneme sahip fiyat istikrarı sağlar. Silk, zaman içinde değerini korumaya yardımcı olan bir varlık sepetine endekslidir. Her stablecoin değerini belirli bir kaynaktan alır ve genellikle ABD dolarına sabitlenir. Ancak bu yaklaşım, çoğu zaman fark edilmeyen önemli riskler taşır. Silk, ABD doları gibi tek bir değer çıpasına dayanmak yerine küresel oynaklık ortamında istikrarını koruyarak bu riskleri azaltır. Bunun yerine Silk’in değeri, Silk Currency Basket olarak bilinen ağırlıklı bir endekse dayanır. Bu sepet, küresel para birimlerinden (USD, CAD, EUR, JPY) ve Bitcoin ile altın gibi emtialardan oluşan bir seçki içerir. Birden fazla para birimi ve varlığı bünyesine katarak Silk, tekil para birimlerine kıyasla daha yüksek çıpa istikrarı elde eder. Kapsamlı araştırma ve testler, güvenilir değer saklama araçları olarak altın ve Bitcoin’in geleneksel para birimlerinden daha iyi performans gösterdiğini ortaya koymuş ve bunların sepete dâhil edilmesini haklı çıkarmıştır.
-
-### Merkeziyetsizlik
-
-Bir DeFi platformu olarak Shade Protocol, merkezi kontrol olmadan çalışır ve kullanıcılara finansal özerklik sağlar. Shade Protocol’ün merkeziyetsiz yönetişimi, token sahiplerinden oluşan topluluğunun karar alma sürecine doğrudan katılmasına olanak tanır. Token sahipleri değişiklik önerebilir, girişimler için oy kullanabilir ve protokolün gelişimine ve yönüne katkıda bulunabilir. Bu, kontrolün merkezi bir otoritenin elinde tutulmak yerine çeşitli paydaş gruplarına dağıtılmasını sağlar. Blokzincir teknolojisinden yararlanılarak yönetişim süreci şeffaf, güvenli ve değiştirilemez hale gelir; bu da daha kapsayıcı ve dayanıklı bir ekosistemi teşvik eder.
-
-### Birlikte Çalışabilirlik
-
-Cosmos ekosisteminin bir parçası olması, Shade Protocol’ün diğer blokzincirlerle kolayca etkileşime girebilmesi anlamına gelir; bu da likiditeyi artırır ve kullanıcılara varlıklarını farklı ağlar arasında değerlendirmeleri için daha fazla fırsat sunar. Secret Network’ten gelen gizliliği koruyan teknolojileri kullanan Shade Protocol, bu zincirler arası faaliyetlerin gizliliğini ve bütünlüğünü korumasını sağlar. Bu birlikte çalışabilirlik yalnızca merkeziyetsiz uygulamaların esnekliğini ve işlevselliğini artırmakla kalmaz, aynı zamanda daha bağlantılı ve daha güçlü bir blokzincir ekosistemini teşvik eder; izole ağlara bağımlılığı azaltır ve merkeziyetsiz finans çözümlerinin daha geniş benimsenmesini destekler.
+- **Gizlilik.** Şifrelenmiş girdiler, çıktılar ve durum; bakiyelerin ve işlem geçmişinin herkese açık defterin dışında kalmasını sağlıyordu.
+- **Değer istikrarı.** Silk, ABD dolarına bağlı kalmadan değerini korumayı, Silk Currency Basket'i kullanarak hedefliyordu. Ekip, altın ve Bitcoin'in değerini geleneksel para birimlerinden daha iyi koruduğunu savunuyordu.
+- **Merkeziyetsiz yönetişim.** Token sahipleri değişiklik önerilerinde bulunabilir ve protokolün yönü hakkında oy kullanabilirdi.
+- **Birlikte çalışabilirlik.** Cosmos ekosisteminde yer alması, Shade'in bu transferleri gizli tutarken diğer Zincirlerle etkileşim kurmasını sağlıyordu.
 
 ![Interoperability Diagram](/content-images/3zIwSJHEwP9tkn4aI0do0lhgFTE-2aed930de0.webp)
 
-## Sonuç
+## Burada yer almasının nedeni
 
-Shade Protocol, DeFi alanında öncü bir projedir ve güçlü teknoloji üzerine inşa edilmiş gizlilik odaklı finansal çözümler sunar. Gizlilik özelliklerine sahip bir stablecoin sağlayarak ve kapsamlı bir finansal araç seti geliştirerek, Shade Protocol güvenlik, istikrar ve merkeziyetsizliğe önem veren kullanıcılara hitap etmeyi amaçlar.
+Shade, Zcash'ten ayrı bir projedir. Benzer fikirleri, şifrelenmiş durumu ve seçici açıklamayı DeFi'ye uyguladığı için diğer gizlilik araçlarıyla birlikte listelenmiştir. Bugün takas yapmak veya değer saklamak için gizli yöntemler arıyorsanız, kullanmadan önce her projenin güncel durumunu kontrol edin ve doğrulayabileceğiniz araçları tercih edin.
 
-Shade Protocol’ün bütünlük ve değer yakalama ilkeleri, istikrar ve sorunsuz bir kullanıcı deneyimi için sağlam bir temel sunar ve onu geleceğin DeFi protokolleri arasında lider konumuna taşır. Uyarlanabilir, ölçeklenebilir yönetişim yapısı ve yeni Shade Protocol primitives’lerini kullanıma sunmak için iyi tanımlanmış bir yol haritasıyla, hızlı büyüme potansiyelinin son derece büyük olduğu açıktır.
+## Bağlantılar
 
-#### Referans Bağlantıları
- 
-[Shade Protocol web sitesi](https://shadeprotocol.io/)
-
-[Medium (Shade Protocol) ](https://medium.com/@shadeprotocoldevs/what-is-shade-protocol-efc1ef7aeabf)
-
-[Altcoin Buzz.io](https://web.archive.org/web/20250319054025/https://www.altcoinbuzz.io/reviews/what-is-shade-protocol/)
-
-[Messari.io](https://messari.io/project/shade/profile)
+- [Shade Protocol web sitesi](https://shadeprotocol.io/)
+- [The Road to Feather](https://forum.shadeprotocol.io/t/the-road-to-feather/593)
+- [Shade Protocol nedir? (Medium)](https://medium.com/@shadeprotocoldevs/what-is-shade-protocol-efc1ef7aeabf)
+- [Messari profili](https://messari.io/project/shade/profile)

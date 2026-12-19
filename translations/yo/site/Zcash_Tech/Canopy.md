@@ -1,112 +1,166 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Canopy.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ìwé"/>
 </a>
 
 # Canopy
 
-> Canopy lọ si igbesi aye lori Zcash mainnet ni bulọọki 1,046,400 (November 18, 2020 UTC).
+Canopy bẹ̀rẹ̀ sí í ṣiṣẹ́ lórí Nẹ́tíwọ́ọ̀kì àkọ́kọ́ (mainnet) ti Zcash ní Búlọ́ọ̀kù (block) 1,046,400 (November 18, 2020 UTC).
 
-Ohun tí ẹ óo mú lọ: bí Zcash ṣe ń bá ìdàgbàsókè rẹ̀ nìṣó lẹ́yìn èrè àwọn olùdásílẹ̀ ti parí, àti bí Canopy ṣe dá ìpín owó sílẹ̀ èyí táwọn àtúnṣe tó tẹ̀ lé e ṣì gbé kalẹ̀.
+> **Àkọsílẹ̀ ìtàn.** Ojú-ìwé yìí ṣàlàyé Canopy bí ó ti rí nígbà tí ó bẹ̀rẹ̀ sí í ṣiṣẹ́ ní November 18, 2020. Àwọn ìmúdójúìwọ̀n nẹ́tíwọ́ọ̀kì tó wá lẹ́yìn náà lè ti yí àwọn òfin wọ̀nyí padà. Fún ipò tó wà lọ́wọ́lọ́wọ́, wo [Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades).
 
-Canopy jẹ igbesoke nẹtiwọọki karun ti Zcash, tun ṣe aami Network Upgrade 4 (NU4). O wa ni igbasilẹ nipasẹ [ZIP 251](https://zips.z.cash/zip-0251), and it activated at mainnet block 1,046,400 on November 18, 2020 (UTC), the same moment as Zcash's first block reward halving. Canopy was mainly a governance and monetary upgrade. It ended the original founders reward and started the new Zcash Development Fund, which pays the Electric Coin Company, the Zcash Foundation, and independent grant recipients. The policy behind that fund came out of an extended community governance process in 2019.
+Canopy ni ìmúdójúìwọ̀n nẹ́tíwọ́ọ̀kì karùn-ún ti Zcash, tí wọ́n tún pè ní Network Upgrade 4 (NU4). [ZIP 251](https://zips.z.cash/zip-0251) ló gbé e kalẹ̀, ó sì bẹ̀rẹ̀ sí í ṣiṣẹ́ ní Búlọ́ọ̀kù 1,046,400 lórí mainnet ní November 18, 2020 (UTC), ní àkókò kan náà tí ìdínkù àkọ́kọ́ sí ìdajì èrè Búlọ́ọ̀kù ti Zcash ṣẹlẹ̀. Canopy jẹ́ ìmúdójúìwọ̀n tó dá lórí Ìṣàkóso àti ètò owó ní pàtàkì. Ó fòpin sí èrè àwọn olùdásílẹ̀ àkọ́kọ́, ó sì bẹ̀rẹ̀ Owó Ìtìlẹ́yìn Ìdàgbàsókè tuntun ti Zcash, èyí tó ń san owó fún Electric Coin Company, Zcash Foundation, àti àwọn tó gba owó ìtìlẹ́yìn olómìnira. Ètò tó wà lẹ́yìn owó ìtìlẹ́yìn yẹn jáde láti inú ìlànà Ìṣàkóso àwùjọ tó gùn ní 2019.
 
-Why this matters. Zcash funds its own development from block rewards, because it has no company behind it. The founders reward that paid for its early years was set to end at the first halving. Canopy was the replacement: it routed a fixed share of each block reward into a Development Fund and set who receives it. That model was refined by later upgrades, up to [NU6.1](../zcash-tech/nu6-1).
+## Ní ṣókí
+
+| | |
+|---|---|
+| **Ó bẹ̀rẹ̀ sí í ṣiṣẹ́** | Búlọ́ọ̀kù mainnet 1,046,400, November 18, 2020 (UTC) |
+| **Orúkọ mìíràn** | Network Upgrade 4 (NU4), ìmúdójúìwọ̀n nẹ́tíwọ́ọ̀kì karùn-ún ti Zcash |
+| **Ẹni tó gbé e kalẹ̀** | [ZIP 251](https://zips.z.cash/zip-0251) |
+| **Àyípadà pàtàkì** | A fi Owó Ìtìlẹ́yìn Ìdàgbàsókè rọ́pò èrè àwọn olùdásílẹ̀ |
+| **Ìpín owó ìtìlẹ́yìn** | 20% ti èrè Búlọ́ọ̀kù kọ̀ọ̀kan; àwọn miner ń pa 80% mọ́ |
+| **Pípin owó ìtìlẹ́yìn** | 35% Bootstrap (ECC), 25% Zcash Foundation, 40% Major Grants |
+| **Púùlù (pool) Sprout** | Kò sí iye tuntun tí a lè fi kún un láti Búlọ́ọ̀kù yìí lọ síwájú. Láti ìgbà NU7 (November 6, 2026), ZEC tó ṣì wà nínú rẹ̀ kò ṣeé ná mọ́ |
+
+## Ìdí tí ó fi ṣe pàtàkì
+
+Zcash ń ná owó láti inú èrè Búlọ́ọ̀kù láti ṣe ìdàgbàsókè ara rẹ̀, nítorí kò sí ilé-iṣẹ́ tó wà lẹ́yìn rẹ̀. A ṣètò pé èrè àwọn olùdásílẹ̀ tó sanwó fún àwọn ọdún ìbẹ̀rẹ̀ rẹ̀ yóò dópin nígbà ìdínkù àkọ́kọ́ sí ìdajì. Canopy ni ohun tó rọ́pò rẹ̀: ó darí ìpín tí a ti pinnu tẹ́lẹ̀ ti èrè Búlọ́ọ̀kù kọ̀ọ̀kan sí Owó Ìtìlẹ́yìn Ìdàgbàsókè, ó sì pinnu àwọn tó máa gba owó náà. Àwọn ìmúdójúìwọ̀n tó tẹ̀ lé e tún mú àwòṣe yìí sunwọ̀n sí i, títí dé [NU6.1](/zcash-tech/nu6-1).
 
 ![Before Canopy the founders reward funded development and was set to end at the first halving. After Canopy the Development Fund takes 20 percent of each block reward and runs to the second halving in 2024](/content-images/canopy-founders-to-devfund-010676e799.webp)
 
-## Ìpèsè fún ìdàgbàsókè
+## Owó ìtìlẹ́yìn ìdàgbàsókè
 
-Canopy pari ẹbun awọn oludasile atilẹba ati rọpo rẹ pẹlu Owo Idagbasoke Zcash. Iyipada naa de ni bulọọki kanna bi idaji akọkọ ti Zcash, nigbati ere fun bulọọgi ṣubu lati 6.25 ZEC si 3.125 ZEC. Nitorinaa awọn oniwakiri ri pe a ge owo-ori wọn ni idaji ni ọjọ kanna apakan tuntun ti o kere ju bẹrẹ ṣiṣan si idagbasoke.
+Canopy fòpin sí èrè àwọn olùdásílẹ̀ àkọ́kọ́, ó sì fi Owó Ìtìlẹ́yìn Ìdàgbàsókè ti Zcash rọ́pò rẹ̀. Àyípadà náà ṣẹlẹ̀ ní Búlọ́ọ̀kù kan náà pẹ̀lú ìdínkù àkọ́kọ́ sí ìdajì ti Zcash, nígbà tí èrè Búlọ́ọ̀kù dín kù láti 6.25 ZEC sí 3.125 ZEC. Nítorí náà, èrè àwọn miner dín sí ìdajì ní ọjọ́ kan náà tí ìpín tuntun kan nínú èrè tó ti dín kù bẹ̀rẹ̀ sí í lọ sí ìdàgbàsókè.
 
-Owó náà ni wọ́n dá sílẹ̀ láti máa lò fún ọdún mẹrin, látìgbà tí wọn ti kọkọ fi ìdajì owó yìí ṣòfò ní oṣù Kọkànlá Ọdún 2020 títí dìgbà tí a ó tún ṣe é lẹ́ẹ̀kejì lọ́dún 2024. [ZIP 1014 Àwọn ojúewé wọ̀nyí jápọ̀:](https://zips.z.cash/zip-1014)Ẹrọ ifọkanbalẹ ti o n gbe owo naa ni ọna iṣan-owo: [ZIP 207 - Àwọn èèyàn tó ń gbé ibẹ̀.](https://zips.z.cash/zip-0207) ó ṣètò ọ̀nà tí yóò gbà darí apá kan lára owó ìrànwọ́ náà fún àwọn olùkópa tó ti ṣe pàtó, àti pé [ZIP 214](https://zips.z.cash/zip-0214) ó ṣètò àwọn ìlànà pàtó àti àdírẹ́sì ẹni tó máa gba owó náà fún Ìpèsè Àkànṣe.
+A ṣètò pé owó ìtìlẹ́yìn náà yóò ṣiṣẹ́ fún ọdún mẹ́rin, láti ìdínkù àkọ́kọ́ sí ìdajì yìí ní November 2020 títí dé ìdínkù kejì sí ìdajì ní 2024. A kọ ètò tí a fohùn ṣọ̀kan lé lórí sínú [ZIP 1014](https://zips.z.cash/zip-1014). Ọ̀nà ìfohùnṣọ̀kan tó ń gbé owó náà lọ gan-an ni ètò ìṣàn owó ìtìlẹ́yìn: [ZIP 207](https://zips.z.cash/zip-0207) ló ṣe àgbékalẹ̀ ọ̀nà gbogbogbòò láti darí apá kan nínú owó ìrànwọ́ Búlọ́ọ̀kù sí àwọn olùgbà tí a ti sọ tẹ́lẹ̀, [ZIP 214](https://zips.z.cash/zip-0214) sì ṣètò àwọn òfin pàtó àti àwọn Àdírẹ́sì Kírípítógíràfì tí Owó Ìtìlẹ́yìn Ìdàgbàsókè ń lọ sí.
 
-## Bí wọ́n ṣe pín owó náà sí méjì
+## Bí a ṣe pín owó náà
 
-The Development Fund takes 20 percent of each block reward. Miners keep the other 80 percent. That 20 percent is then split three ways, following ZIP 1014.
+Owó Ìtìlẹ́yìn Ìdàgbàsókè gba 20% ti èrè Búlọ́ọ̀kù kọ̀ọ̀kan. Àwọn miner ń pa 80% tó kù mọ́. Lẹ́yìn náà, a pín 20% náà sí ọ̀nà mẹ́ta, gẹ́gẹ́ bí ZIP 1014 ṣe sọ.
 
-1. 35 percent to the Bootstrap Project, the parent organization of the Electric Coin Company.
-2. 25 percent to the Zcash Foundation.
-3. 40 percent to Major Grants, which funds independent work and is administered by the Zcash Foundation. Major Grants later became Zcash Community Grants (ZCG).
+1. 35% fún Bootstrap Project, àjọ òbí ti Electric Coin Company.
+2. 25% fún Zcash Foundation.
+3. 40% fún Major Grants, tó ń ṣètìlẹ́yìn fún iṣẹ́ olómìnira tí Zcash Foundation ń ṣàkóso. Major Grants wá di Zcash Community Grants (ZCG) lẹ́yìn náà.
 
-Ti a ba fi iye ti gbogbo owó náà dípò tí yóò fi jẹ́ ìsúná, ìpín yẹn á tó ìdá méje nínú ọgọ́rùn-ún fún ilé iṣẹ́ Electric Coin Company, ìdá márùn ún sí Zcash Foundation àti ìdá mẹjọ sí Major Grants. àwọn ọnà méjèèjì yìí bára mu gan an ni.
+Tí a bá fi wé gbogbo èrè Búlọ́ọ̀kù dípò owó ìtìlẹ́yìn nìkan, àwọn ìpín náà jẹ́ 7% fún Electric Coin Company, 5% fún Zcash Foundation, àti 8% fún Major Grants. Àwọn ọ̀nà méjèèjì tí a fi ṣàpèjúwe rẹ̀ ní nọ́mbà kan náà.
 
 ![The Development Fund is 20 percent of each block reward, split 35 percent to Bootstrap and the Electric Coin Company, 25 percent to the Zcash Foundation, and 40 percent to Major Grants](/content-images/canopy-dev-fund-split-005bf6f2dd.webp)
 
-## Ìyípadà nínú pápá ìgbafẹ́ Sprout
+## Àyípadà Púùlù Sprout
 
-Canopy tun bẹrẹ lati yọ kuro ninu adagun ti o ni aabo julọ. Sprout jẹ adagun ideri akọkọ Zcash, ati pe Canopy bẹrẹ si fi i silẹ nipasẹ awọn ohun elo iṣakoso rẹ pẹlu lilo owo-ori kan (Odin) fun gbogbo iṣowo wọn. [ZIP 211 (ìyẹn ilé ìfowópamọ́)](https://zips.z.cash/zip-0211).
+Canopy tún bẹ̀rẹ̀ sí í yọ Púùlù àtijọ́ jù lọ tí a dáàbò bò kúrò ní lílò. Sprout ni Púùlù àkọ́kọ́ tí a dáàbò bò fún Zcash, Canopy sì bẹ̀rẹ̀ sí í fòpin sí lílò rẹ̀ nípasẹ̀ [ZIP 211](https://zips.z.cash/zip-0211).
 
-From the moment Canopy activated, no new value can be added into the Sprout pool. In technical terms, the vpub_old field of every JoinSplit must be zero. Funds already in Sprout can still be withdrawn, so nobody is locked out, but the pool can only shrink from here. This is a first step toward eventually deprecating the legacy Sprout pool in favor of newer shielded pools.
+Láti ìgbà tí Canopy ti bẹ̀rẹ̀ sí í ṣiṣẹ́, kò sí iye tuntun tí a lè fi kún Púùlù Sprout. Ní ti ọ̀rọ̀ ìmọ̀-ẹ̀rọ, pápá vpub_old ti gbogbo JoinSplit gbọ́dọ̀ jẹ́ òdo. A ṣì lè yọ owó tó wà tẹ́lẹ̀ nínú Sprout jáde, nítorí náà kò sí ẹni tí a ti dí mọ́ inú rẹ̀, ṣùgbọ́n Púùlù náà lè dín kù nìkan láti ìsinsìnyí lọ. Èyí jẹ́ ìgbésẹ̀ àkọ́kọ́ sí fífi Púùlù Sprout àtijọ́ sílẹ̀, kí a lè lò àwọn Púùlù tuntun tí a dáàbò bò dípò rẹ̀. NU7 wá mú kí ZEC tó ṣì wà nínú Sprout má ṣeé ná mọ́; wo [Sprout](/zcash-tech/sprout).
 
 ![Before Canopy, value could both enter and leave the Sprout pool. After Canopy, no new value can enter but withdrawals are still allowed](/content-images/canopy-sprout-pool-f5166aa049.webp)
 
-## Àwọn àfikún ẹ̀rọ-ìmọ́ra
+## Àwọn àfikún ìmọ̀-ẹ̀rọ
 
-Ni pẹkipẹki pẹlu awọn ayipada owo, Canopy gbe meji kere imọ ZIPs. [ZIP 212](https://zips.z.cash/zip-0212) yí bí ẹni tó ń gbà á ṣe máa rí àṣírí Sapling tí kì í pẹ́ lọ títí padà, nípa fífi ohun tó wà nínú ìwé náà hàn án. [ZIP 215](https://zips.z.cash/zip-0215) kọ àwọn ìlànà tó ṣe kedere sílẹ̀ fún gbígbé ìmúṣẹ Ed25519 síi, nítorí náà gbogbo nóòdù gbà pé irú ìwé tí wọ́n fi ń fọwọ́ sí ni ó yẹ.
+Ní àfikún sí àwọn àyípadà owó ìtìlẹ́yìn, Canopy gbé ZIP ìmọ̀-ẹ̀rọ kékeré méjì wá. [ZIP 212](https://zips.z.cash/zip-0212) yí ọ̀nà tí olùgbà fi ń rí àṣírí ephemeral Sapling padà, ó sì ń rí i láti inú ọ̀rọ̀ àkọsílẹ̀ náà. [ZIP 215](https://zips.z.cash/zip-0215) kọ àwọn òfin kedere fún ìmúdájú àwọn ìfọwọ́sí Ed25519, kí gbogbo nódù lè fohùn ṣọ̀kan lórí àwọn ìfọwọ́sí pàtó tí ó wúlò.
 
-## Àkójọ àwọn ọ̀rọ̀
+## Àlàyé Pàtàkì
 
-| Àkókò ìgba | Ìtumọ̀ Gẹ̀ẹ́sì lásán |
+Zcash ń ná owó láti inú èrè Búlọ́ọ̀kù láti ṣe ìdàgbàsókè ara rẹ̀, nítorí kò sí ilé-iṣẹ́ tó wà lẹ́yìn rẹ̀. Èrè àwọn olùdásílẹ̀ bo àwọn ọdún ìbẹ̀rẹ̀, a sì ṣètò pé yóò dópin nígbà ìdínkù àkọ́kọ́ sí ìdajì, nítorí náà ó pọn dandan kí àropò rẹ̀ wà ṣáájú àkókò yẹn. Canopy ni àropò náà: ZIP 207 ṣe àgbékalẹ̀ ètò ìṣàn owó ìtìlẹ́yìn gbogbogbòò tó ń darí apá kan nínú owó ìrànwọ́ Búlọ́ọ̀kù sí àwọn Àdírẹ́sì Kírípítógíràfì olùgbà tí a ti sọ tẹ́lẹ̀, ZIP 214 sì ṣètò àwọn òfin pàtó àti àwọn Àdírẹ́sì fún Owó Ìtìlẹ́yìn Ìdàgbàsókè. Tí a bá fi wé gbogbo èrè dípò owó ìtìlẹ́yìn nìkan, àwọn ìpín náà jẹ́ 7% ECC, 5% Zcash Foundation, àti 8% fún Major Grants — nọ́mbà kan náà ni, bí ó tilẹ̀ jẹ́ pé a ṣàpèjúwe wọn ní ọ̀nà méjì.
+
+Canopy tún bẹ̀rẹ̀ sí í fòpin sí lílò Sprout, Púùlù àtijọ́ jù lọ tí a dáàbò bò ti Zcash: láti ìgbà tí ó bẹ̀rẹ̀ sí í ṣiṣẹ́, pápá vpub_old ti gbogbo JoinSplit gbọ́dọ̀ jẹ́ òdo, nítorí náà iye lè jáde kúrò ní Sprout ṣùgbọ́n kò lè tún wọlé.
+
+## Àfiwé Àwòrán
+
+Canopy dà bí àkókò tí ìpele owó-oṣù olùdásílẹ̀ ilé-iṣẹ́ tuntun kan dópin, tí ìlànà ìṣàkóso sì gba ipò rẹ̀: láti Búlọ́ọ̀kù yẹn lọ síwájú, 20 cents nínú gbogbo dollar tí nẹ́tíwọ́ọ̀kì náà dá jáde ni a yà sọ́tọ̀ fún ìtọ́jú, a sì pín in ní 35/25/40 sí àwọn ẹ̀ka mẹ́ta. Ní àkókò kan náà, a ti dí ilé ìkópamọ́ àtijọ́ (Sprout) mọ́ fún fífi nǹkan tuntun sínú rẹ̀ — ẹnikẹ́ni ṣì lè gba àwọn nǹkan rẹ̀, ṣùgbọ́n kò sí ohun tuntun tó lè wọlé.
+
+## Ìwádìí Jíjinlẹ̀
+
+Ìfohùnṣọ̀kan ló ń mú kí ètò ìṣàn owó ìtìlẹ́yìn ṣiṣẹ́, kì í ṣe ìgbẹ́kẹ̀lé: àwọn nódù kọ àwọn Búlọ́ọ̀kù tí coinbase wọn kò bá san àwọn olùgbà tí a sọ tẹ́lẹ̀ ní ìpín owó tí a sọ tẹ́lẹ̀. Canopy mọ̀ọ́mọ̀ bẹ̀rẹ̀ ní Búlọ́ọ̀kù ìdínkù sí ìdajì, kí àwọn miner lè rí èrè wọn dín sí ìdajì ní àkókò kan náà tí ìpín tuntun kan nínú èrè tó ti dín kù bẹ̀rẹ̀ sí í lọ sí ìdàgbàsókè. ZIP 212 yí ọ̀nà tí a gbà ń rí àṣírí ephemeral ti Sapling padà (láti inú ọ̀rọ̀ àkọsílẹ̀ náà), ZIP 215 sì kọ àwọn òfin kedere fún gbígba Ed25519, kí gbogbo nódù lè fọwọ́sí àwọn ìfọwọ́sí lọ́nà kan náà — àwọn àyípadà kéékèèké tí ó mú àwọn àìdájú ìfohùnṣọ̀kan onírúurú kúrò pátápátá.
+
+## Àṣìṣe Àrà Ọ̀tọ̀
+
+- **Ríro pé Canopy ni ìdínkù sí ìdajì fúnra rẹ̀.** Wọ́n bẹ̀rẹ̀ sí í ṣiṣẹ́ ní Búlọ́ọ̀kù kan náà, ṣùgbọ́n àwọn àyípadà ọ̀tọ̀ọ̀tọ̀ ni wọ́n: ZIP 251 (Canopy) àti ètò ìtẹ̀jáde owó.
+- **Ríro pé a mú 20% kúrò nínú ìpín tuntun àwọn miner.** Àwọn miner pa 80% mọ́; owó ìtìlẹ́yìn gba 20% ti èrè Búlọ́ọ̀kù.
+- **Ríro pé a dì owó Sprout mọ́ tàbí pé a pa á run.** Ṣì ṣeé yọ owó jáde — ohun kan ṣoṣo tí ó dáwọ́ dúró ni fífi owó tuntun sínú rẹ̀.
+- **Ríro pé “35/25/40 nínú owó ìtìlẹ́yìn” àti “7/5/8 nínú èrè” jẹ́ ìpín ọ̀tọ̀ọ̀tọ̀.** Nọ́mbà kan náà ni wọ́n, bí ó tilẹ̀ jẹ́ pé a fi ìwọ̀n oríṣiríṣi wé wọn.
+- **Pípè Canopy ní ìmúdójúìwọ̀n cryptography.** Ó dá lórí Ìṣàkóso àti ètò owó ní pàtàkì; àwọn ZIP ìmọ̀-ẹ̀rọ náà jẹ́ àtúnṣe kéékèèké.
+
+
+## Ìtumọ̀ Àwọn Ọ̀rọ̀
+
+| Ọ̀rọ̀ | Ìtumọ̀ Lásán |
 |---|---|
-| Founders reward | Àwòṣe ìnáwó àtilẹ̀wá tí ó sanwó fún ìdàgbàsókè Zcash ní ìbẹ̀rẹ̀, tí a ṣètò láti parí ní ìdajì àkọ́kọ́ |
-| Development Fund | Ìpín ogún nínú ọgọ́rùn-ún nínú èrè bulọ́ọ̀kì kọ̀ọ̀kan tí Canopy gbé lọ sí ìdàgbàsókè, ó sáré sí ìdajì kejì |
-| Block reward (subsidy) | ZEC tuntun naa ṣẹda ati sanwo jade bi a ṣe n wa gbogbo bulọọki kọọkan |
-| Halving | Ìṣẹ̀lẹ̀ tí a ti ṣètò níbi tí a ti gé èrè bulọọki náà sí méjì |
-| Funding stream | Ìlànà ìfohùnṣọ̀kan (ZIP 207) tí ó darí apá kan ti ìrànlọ́wọ́ bulọọki sí àwọn àdírẹ́sì olùgbà tí a ti sọ |
-| Sprout pool | Adagun adágún ààbò Zcash's àtilẹ̀wá, èyí tí Canopy dẹ́kun gbígbà iye tuntun sínú rẹ̀ |
+| Èrè àwọn olùdásílẹ̀ | Àwòṣe owó ìtìlẹ́yìn àkọ́kọ́ tó sanwó fún ìdàgbàsókè ìbẹ̀rẹ̀ Zcash, tí a ṣètò pé yóò dópin nígbà ìdínkù àkọ́kọ́ sí ìdajì |
+| Owó Ìtìlẹ́yìn Ìdàgbàsókè | Ìpín 20% ti èrè Búlọ́ọ̀kù kọ̀ọ̀kan tí Canopy darí sí ìdàgbàsókè, tí ó ń ṣiṣẹ́ títí dé ìdínkù kejì sí ìdajì |
+| Èrè Búlọ́ọ̀kù (owó ìrànwọ́) | ZEC tuntun tí a dá tí a sì san jáde nígbà tí a bá ṣe mining Búlọ́ọ̀kù kọ̀ọ̀kan |
+| Ìdínkù sí ìdajì | Ìṣẹ̀lẹ̀ tí a ti ṣètò tẹ́lẹ̀ níbi tí èrè Búlọ́ọ̀kù ti dín sí ìdajì |
+| Ètò ìṣàn owó ìtìlẹ́yìn | Ọ̀nà Ìfohùnṣọ̀kan (ZIP 207) tó ń darí apá kan nínú owó ìrànwọ́ Búlọ́ọ̀kù sí àwọn Àdírẹ́sì Kírípítógíràfì olùgbà tí a ti sọ tẹ́lẹ̀ |
+| Púùlù Sprout | Púùlù àkọ́kọ́ tí a dáàbò bò ti Zcash, èyí tí Canopy dáwọ́ fífi iye tuntun sínú rẹ̀ dúró |
 
-## Àwọn ìbéèrè tí a sábà máa ń béèrè
+## Àwọn Ìbéèrè Tí A Máa Ń Béèrè
 
-Does Canopy change my ZEC or my privacy? No. Canopy is about how development is funded, plus a few technical rules. Your balances and your shielded transactions are unaffected.
+<FaqItem q="Ṣé Canopy yí ZEC mi tàbí àṣírí mi padà?">
 
-Ṣe Canopy ge ẹbun bulọọki?Canopy ṣiṣẹ ni bulọọgi kanna bi idaji akọkọ ti Zcash, eyiti o dinku ere lati 6.25 ZEC si 3.125 ZEC.Idiwọn naa jẹ apakan ti eto imulo owo-owo Zcash.Aṣiṣe kanopi ni lati pinnu bii ipin ti ẹsan kekere yẹn ṣe lo.Ni akoko yii a le sọ pe awọn idiyele fun iye to kere julọ ninu gbogbo nkan wa ati pe wọn ko ṣee lo nipasẹ eyikeyi ọna miiran ju lilo Bitcoin lọ.
+Rárá. Canopy dá lórí bí a ṣe ń ná owó fún ìdàgbàsókè, pẹ̀lú àwọn òfin ìmọ̀-ẹ̀rọ díẹ̀. Kò ní ipa lórí ìwọ̀ntúnwọ̀nsì owó rẹ tàbí àwọn ìṣípò owó rẹ tí a dáàbò bò.
 
-What is the Development Fund for? It funds the people building Zcash. The money goes to the Electric Coin Company (through the Bootstrap Project), the Zcash Foundation, and Major Grants, which supports independent work.
+</FaqItem>
 
-ṣé mo ṣì lè lo owó ní agbègbè Sprout? bẹ́ẹ̀ ni. o le máa yọ àwọn owó tí ó ti wà nínú Sprout sílẹ̀, kò sí bí a ṣe lè fi iye tuntun kún un lẹ́yìn Canopy.
+<FaqItem q="Ṣé Canopy dín èrè Búlọ́ọ̀kù kù?">
 
-Ṣé owó ìdàgbàsókè náà wà títí lọ? Rárá o. Ó ti ṣètò láti ṣiṣẹ fún ọdún mẹ́rin, látìgbà tí wọ́n bá kọ̀ọ̀kan pín in ní ìdá méjì nínú oṣù Kọkànlá Oṣù 2020 sí ìgbà kejì tó máa wáyé lọ́dún 2024, èyí á jẹ kí àwùjọ lè rí bí ó ṣe ń ṣiṣẹ́ kó to di pé wọn tún un wò lẹ́ẹ̀kejì.
+Canopy bẹ̀rẹ̀ sí í ṣiṣẹ́ ní Búlọ́ọ̀kù kan náà pẹ̀lú ìdínkù àkọ́kọ́ sí ìdajì ti Zcash, èyí tó dín èrè náà kù láti 6.25 ZEC sí 3.125 ZEC. Ìdínkù sí ìdajì jẹ́ apá kan nínú ètò owó ti Zcash. Iṣẹ́ Canopy ni láti pinnu bí a ṣe máa lo ìpín kan nínú èrè tó ti dín kù náà.
 
-Bawo ni Canopy ṣe jẹmọ si NU6 ati NU6.1?Canopy ṣeto pinpin owo-ọna mẹta ati ẹrọ ṣiṣan inawo. Awọn igbesoke nigbamii, pẹlu NU6 àti NU6.1, tun ṣayẹwo ki o tún kọ Ẹrọ Idagbasoke ti a kọ lori oke ipilẹ yẹn.
+</FaqItem>
 
-## Wádìí òye rẹ wò
+<FaqItem q="Kí ni Owó Ìtìlẹ́yìn Ìdàgbàsókè ń lò fún?">
 
-Canopy ti ṣiṣẹ ni bulọọki kanna gangan bi idaji akọkọ Zcash. Kí nìdí tí a fi yan àkókò yẹn, kí ló sì máa ṣẹlẹ̀ sí ìdàgbàsókè owó láìsí Canopy?
+Ó ń sanwó fún àwọn tó ń kọ́ Zcash. Owó náà ń lọ sí Electric Coin Company (nípasẹ̀ Bootstrap Project), Zcash Foundation, àti Major Grants, tó ń ṣètìlẹ́yìn fún iṣẹ́ olómìnira.
 
-<details>
-<summary>Answer</summary>
+</FaqItem>
 
-Àkójọ àwọn olùdásílẹ̀ tí wọ́n ń sanwó fún ní ìpilẹ̀ṣẹ̀ ni a ṣètò láti parí nígbà ìdádì àkọkọ. Láìsí Canopy, gbogbo owó-òdiwọ̀n kékeré lẹ́yìn dídá ìpín náà yóò ti lọ sí ọwọ́ àwọn oníṣé àgbékalẹ̀, kò sì fi ètò kankan sílẹ̀ fún ìtèsíwájú. Canopy rọpò èrè oludasile pẹlú Ìpèsè Ètò Atunṣe níbi idà yẹn gan an, nítorí náà ìṣúnná owó tẹsiwaju láìní òkùnkùn kan.
-</details>
+<FaqItem q="Ṣé mo ṣì lè lo owó tó wà nínú Púùlù Sprout?">
 
-### Àwọn Owó-ìṣúnná owó
+Kò ṣeé ṣe mọ́. Lẹ́yìn Canopy, o ṣì lè yọ owó tó ti wà tẹ́lẹ̀ nínú Sprout jáde, ṣùgbọ́n o kò lè fi iye tuntun kún un. NU7 bẹ̀rẹ̀ sí í ṣiṣẹ́ ní November 6, 2026, ó sì kọ àwọn ìṣípò Owó ẹ̀yà 4, èyí tó jẹ́ ọ̀nà kan ṣoṣo tí a lè fi ná Sprout, nítorí náà ZEC tó ṣì wà nínú Púùlù náà kò ṣeé ná mọ́. Wo [Sprout](/zcash-tech/sprout).
 
-[ZIP 251: Ifilọlẹ ti Àtúnṣe Nẹtiwọki Canopy](https://zips.z.cash/zip-0251)
+</FaqItem>
 
-[ZIP 1014: Ṣiṣẹda Owo Idagbasoke fun ECC, ZF ati Awọn Ifunni pataki](https://zips.z.cash/zip-1014)
+<FaqItem q="Ṣé Owó Ìtìlẹ́yìn Ìdàgbàsókè máa wà títí láé?">
 
-[ZIP 207: Àwọn Ìṣàn Owó-ìpamọ́](https://zips.z.cash/zip-0207)
+Rárá. A ṣètò pé yóò ṣiṣẹ́ fún ọdún mẹ́rin, láti ìdínkù àkọ́kọ́ sí ìdajì ní November 2020 títí dé ìdínkù kejì sí ìdajì ní 2024, kí àwùjọ lè ní àkókò láti rí bí ó ṣe ń ṣiṣẹ́ kí wọ́n tó tún gbé ọ̀rọ̀ náà yẹ̀ wò.
 
-[ZIP 214: Àwọn ìlànà ìfọwọ́sowọ́pọ̀ fún Ìpèsè Àkànṣe ti Zcash](https://zips.z.cash/zip-0214)
+</FaqItem>
 
-[ZIP 211: Dídínà Àfikún Iye Tuntun sí Adagun Iye Ẹwọn Sprout](https://zips.z.cash/zip-0211)
+<FaqItem q="Báwo ni Canopy ṣe ní í ṣe pẹ̀lú NU6 àti NU6.1?">
 
-[Àtúnṣe sípínlẹ̀-ìmọ́ra Canopy Network Upgrade](https://z.cash/upgrade/canopy/)
+Canopy ló gbé ìpín owó ìtìlẹ́yìn onípele mẹ́ta àti ètò ìṣàn owó ìtìlẹ́yìn kalẹ̀. Àwọn ìmúdójúìwọ̀n tó wá lẹ́yìn náà, títí kan NU6 àti NU6.1, tún ṣàyẹ̀wò, wọ́n sì tún ṣe Owó Ìtìlẹ́yìn Ìdàgbàsókè tí a gbé ka orí ìpìlẹ̀ yẹn.
 
-### Ẹ tún wo:
+</FaqItem>
 
-[Àwọn Àtúnṣe sí Ìpínlẹ̀ Zcash](../start-here/network-upgrades)
+## Ṣàyẹ̀wò Oye Rẹ
 
-[Ìpèsè fún Àjọṣe](../start-here/development-fund)
+**Canopy bẹ̀rẹ̀ sí í ṣiṣẹ́ ní Búlọ́ọ̀kù kan náà gan-an pẹ̀lú ìdínkù àkọ́kọ́ sí ìdajì ti Zcash. Kí nìdí tí wọ́n fi yan àkókò yẹn, kí sì ni ì bá ṣẹlẹ̀ sí owó ìtìlẹ́yìn ìdàgbàsókè tí Canopy kò bá sí?**
 
-[Ìṣèlú owó Zcash](../start-here/zcash-monetary-policy)
+A ṣètò pé èrè àwọn olùdásílẹ̀ àkọ́kọ́ yóò dópin nígbà ìdínkù àkọ́kọ́ sí ìdajì. Láìsí Canopy, gbogbo èrè Búlọ́ọ̀kù tó dín kù lẹ́yìn ìdínkù náà ì bá lọ fún àwọn miner, kò sì ní sí owó ìtìlẹ́yìn kankan fún ìdàgbàsókè ní ìpele ìlànà. Canopy fi Owó Ìtìlẹ́yìn Ìdàgbàsókè rọ́pò èrè àwọn olùdásílẹ̀ ní Búlọ́ọ̀kù yẹn gan-an, nítorí náà owó ìtìlẹ́yìn tẹ̀síwájú láìsí àlàfo.
 
-[Àwọn Erékùṣù Tó Ń Wà Níbi Ààbò](../using-zcash/shielded-pools)
+## Àwọn Ohun Èlò
 
-[NU6.1](../zcash-tech/nu6-1)
+- [ZIP 251: Gbigbé Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì Canopy kalẹ̀](https://zips.z.cash/zip-0251)
+- [ZIP 1014: Ṣíṣe Ìdásílẹ̀ Owó Ìtìlẹ́yìn Ìdàgbàsókè fún ECC, ZF, àti Major Grants](https://zips.z.cash/zip-1014)
+- [ZIP 207: Àwọn Ètò Ìṣàn Owó Ìtìlẹ́yìn](https://zips.z.cash/zip-0207)
+- [ZIP 214: Àwọn òfin ìfohùnṣọ̀kan fún Owó Ìtìlẹ́yìn Ìdàgbàsókè ti Zcash](https://zips.z.cash/zip-0214)
+- [ZIP 211: Dídáwọ́ fífi Iye Tuntun Kún Púùlù Iye Chain Sprout dúró](https://zips.z.cash/zip-0211)
+- [Canopy Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](https://z.cash/upgrade/canopy/)
 
-[Ìdarí Zcash](../zcash-community/zcash-governance)
+## Wo Èyí Pẹ̀lú
+
+- [Zcash Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades)
+- [Owó Ìtìlẹ́yìn Ìdàgbàsókè](/start-here/development-fund)
+- [Zcash Ètò Owó](/start-here/zcash-monetary-policy)
+- [Àwọn Púùlù Tí A Dáàbò Bò](/using-zcash/shielded-pools)
+- [NU6.1](/zcash-tech/nu6-1)
+- [Zcash Ìṣàkóso](/zcash-community/zcash-governance)
+
+## Àwọn Ojú-ìwé Tó Jọmọ́
+
+- [Sprout](./Sprout.md) — Púùlù tí Canopy ti pa mọ́ fún àwọn owó ìfipamọ́ tuntun
+- [Heartwood](./Heartwood.md) — ìmúdójúìwọ̀n tó ṣáájú nínú ọ̀wọ́ náà
+- [NU5](./NU5.md) — ìmúdójúìwọ̀n tó tẹ̀ lé e, tó ṣe ìfilọ́lẹ̀ Orchard
+- [NU6.1](./NU6_1.md) — àtúnṣe tó ṣẹ̀ṣẹ̀ dé jù lọ sí owó ìtìlẹ́yìn ìdàgbàsókè
 
 ---
 
-Àtòjọ: [Atọka Awọn igbesoke Nẹtiwọki](../start-here/network-upgrades) · Àwọn tó ṣáájú: [Heartwood](../zcash-tech/heartwood) · Àtúnṣe: [NU5](../zcash-tech/nu5)
+Ọ̀wọ́: [Ìtọ́kasí Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì](/start-here/network-upgrades) · Ẹni tó ṣáájú: [Heartwood](/zcash-tech/heartwood) · Ẹni tó tẹ̀ lé e: [NU5](/zcash-tech/nu5)

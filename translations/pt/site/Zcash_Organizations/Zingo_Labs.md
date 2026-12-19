@@ -1,39 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[Site oficial](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs** é uma equipe de código aberto que desenvolve software Zcash para carteiras e infraestrutura. Ela cria a carteira **Zingo** para dispositivos móveis e desktop, a biblioteca de carteiras **Zingolib** e **Zaino**, um indexador que atende carteiras e exploradores de blocos a partir de um nó Zebra.
 
-ZingoLabs é uma equipe de visionários dedicada a melhorar a experiência humana. Acreditamos que a tecnologia deve beneficiar a humanidade e que prosperamos por meio de interações consensuais. Estamos identificando os padrões que tornam isso possível.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan funciona como uma DAO blindada. Guardamos nossos fundos em um tesouro onde cada membro tem uma chave de visualização. Os fundos são gastos do tesouro quando os membros votam a favor de uma proposta.
+## Visão geral
 
-## Projetos
+| | |
+|---|---|
+| **Produtos** | carteira Zingo (dispositivos móveis e desktop), Zingolib, Zaino, zingo-cli |
+| **Outros projetos** | Trabalho na pilha Z3, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **Financiamento** | Zcash Community Grants e outros financiamentos do ecossistema |
+| **Trabalha com** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Zingo! Wallet ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Zingo Wallet é uma carteira Zcash completa, projetada para ser fácil de usar, embora inclua alguns recursos avançados para usuários mais experientes. Suporta pools transparentes, Sapling e Ironwood, possui um catálogo de endereços para pagamentos recorrentes e está disponível em vários idiomas. Foi a primeira carteira a oferecer suporte ao Orchard e a implementar formatos NU5.
+## Carteira Zingo
 
-Uma das principais funcionalidades do Zingo! é sua capacidade de usar o campo de memorando para oferecer informações valiosas sobre suas transações.
+Zingo é uma carteira Zcash para Android, iOS e desktop. Ela é desenvolvida com Zingolib e conta com um catálogo de endereços, notas protegidas e vários idiomas. Os downloads estão disponíveis em [zingolabs.org](https://zingolabs.org/).
 
-Zingo! está disponível para dispositivos móveis e PCs. Você encontrará todos os downloads [aqui](https://zingolabs.org/)
+- **Ironwood.** Zingo lançou o suporte a Ironwood quando a atualização da rede foi ativada em 28 July 2026. Os fundos que você envia vão para Ironwood, e o troco fica em Orchard. O lançamento para iOS foi atrasado pela análise da Apple. Zingo afirmou que essa versão ainda não incluía a privacidade de mixnet Nym.
+- **Zingo 3.0 (31 October).** O aplicativo para dispositivos móveis adicionou suporte a NU7 e uma aba Swap com cotações, depósitos, acompanhamento em tempo real e histórico, vinculada ao Explorador SwapKit. As telas principais também foram reformuladas.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-Uma API e um aplicativo de teste que expõe funcionalidades do Zcash para consumo por aplicativos. Zingolib disponibiliza tanto uma biblioteca para zingo-mobile quanto um aplicativo cli incluído chamado zingo-cli, uma carteira leve de linha de comando que se comunica com um indexador de chain como [Zaino](/zcash-tech/zaino).
+Para saber como ela se compara a outras carteiras, consulte [lista de carteiras](/wallets). Sempre baixe o aplicativo do site oficial ou das páginas oficiais da loja e leia as notas da versão antes de atualizá-lo.
 
-### Indexador Zaino ([GitHub](https://github.com/zingolabs/zaino))
-Zaino é um indexador em Rust para a blockchain do Zcash, desenvolvido pela equipe Zingo. É o indexador na stack [Z3](/zcash-tech/z3-stack): indexa dados da chain de um validador [Zebra](/zcash-tech/zebra-full-node) e atende carteiras, exploradores e outros clientes. É o caminho sucessor do lightwalletd.
+## Zingolib e zingo-cli
 
-Zaino oferece funcionalidades essenciais tanto para light clients, como carteiras e aplicativos que não exigem o histórico completo da blockchain, quanto para clientes ou carteiras completos. Também oferece suporte a exploradores de blocos, concedendo acesso tanto à blockchain finalizada quanto à melhor chain não finalizada e ao mempool gerenciado por um validador integral Zebra.
+**Zingolib** é a biblioteca Rust por trás de Zingo. Ela disponibiliza funções de carteira para outros aplicativos, e **zingo-cli** é uma carteira leve de linha de comando que se comunica com um indexador como Zaino. Consulte [Tutorial do Zingolib e do Zaino](/guides/zingolib-and-zaino-tutorial).
 
-`zcashd` atingiu sua interrupção de fim do suporte em 18 de julho de 2026, no bloco 3.417.100, e não oferece suporte ao Ironwood (NU6.3). Zaino lê dados de um validador Zebra.
+## Zaino
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+**Zaino** é um indexador Rust para a blockchain Zcash. Ele lê dados da cadeia de um validador [Zebra](/zcash-tech/zebra-full-node) e atende carteiras, exploradores e outros clientes, incluindo a cadeia finalizada e a mempool. Faz parte de [Pilha Z3](/zcash-tech/z3-stack) e é o caminho de substituição de lightwalletd, já que zcashd chegou ao fim do suporte em 18 July 2026. Consulte [Zaino](/zcash-tech/zaino).
 
-Um conjunto de utilitários que inicia e gerencia processos do Zcash. Isso é usado para testes de integração no desenvolvimento de:
-- clientes leves
-- indexadores
-- validadores
+Zaino recebeu financiamento por meio de Zcash Community Grants. Uma concessão de manutenção de um ano, proposta em May 2026, foi adiada em June 2026 até que Zaino esteja pronto para uso em produção. Consulte as notas de versão do projeto para verificar seu estado atual.
 
-Seu objetivo é oferecer um ambiente de testes altamente adaptável e robusto para nós principais (validadores), como Zebra, indexadores como Zaino e carteiras de light clients como zingo-cli.
+## Outros projetos
 
-A stack padrão que ele inicia é Zebrad, zainod e zcash-devtool. Os processos legados `zcashd` e lightwalletd ficam atrás de um recurso `legacy-stack` sem suporte e estão programados para remoção.
+| Projeto Pro | O que é |
+|---|---|
+| Z3 | O esforço para substituir zcashd por Zebra, Zaino e Zallet. A equipe Zingo afirma que dedica a maior parte do seu tempo de desenvolvimento Rust a esse trabalho |
+| ZeWIF | Um formato de intercâmbio de carteiras, desenvolvido com a Blockchain Commons |
+| ZExCavator | Um projeto de recuperação de arquivos antigos de carteira, iniciado por James Katz com a comunidade Zcash Brasil. O trabalho está em andamento. Para recuperação, consulte [Recuperando fundos](/using-zcash/recovering-funds) |
+| Chasqui | Um projeto que compila e refina estatísticas de Zcash |
+| zcash-local-net | Ferramentas para iniciar e gerenciar nós Zcash, indexadores e clientes leves para testes de integração |
 
-Além de disponibilizar ferramentas para iniciar, armazenar em cache e carregar dados da chain do Zcash (para mainnet, testnet e regtest), zcash-local-net é usado pela suíte de testes do Zaino para avaliar os serviços Lightwallet RPC hospedados no Zaino (consulte a [documentação de testes do Zaino](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md)).
+## Hackfest em Roma
+
+Um prêmio Zcash Community Grants aprovado em February 2026 financiou um hackfest Zingo Labs de duas semanas em Roma, em May. De acordo com a publicação de acompanhamento, os participantes integraram a mixnet Nym ao Zingolib, permitindo que carteiras baseadas em Zingolib enviem transações à rede por meio de Nym, e participaram do Zcash Dev Summit, ZKProof e Eurocrypt.
+
+## Páginas relacionadas
+
+- [Zaino](/zcash-tech/zaino): o indexador em detalhes
+- [Pilha Z3](/zcash-tech/z3-stack): Zebra, Zaino e Zallet
+- [Fundação Zcash](/zcash-organizations/zcash-foundation): mantém Zebra e trabalha com Zingo Labs em Zaino
+- [Subsídios da Comunidade Zcash](/zcash-organizations/zcash-community-grants): financia projetos Zingo Labs
+- [Recuperação de fundos](/using-zcash/recovering-funds): ferramentas para carteiras antigas
+
+## Fontes
+
+- [Ironwood no Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833), Zcash Fórum da Comunidade, 28 July 2026
+- [Lançamento do Zingo 3.0.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: Zcash por qualquer pessoa, para todos](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Zcash Fórum da Comunidade
+- [Hackfest da Zingo Labs, Proposta de Subsídio](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602) e [Zaino Desacorrentado](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Zcash Fórum da Comunidade

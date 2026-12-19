@@ -1,250 +1,247 @@
 # Zcash लाइब्रेरी
 
-Zcash से संबंधित प्रमुख शब्दों, अवधारणाओं और संसाधनों की एक व्यापक शब्दावली। यह रिलीज़ नोट्स, फ़ोरम थ्रेड्स या wallet चेंजलॉग्स के शब्दों को खोजने के लिए एकमात्र संदर्भ-संग्रह है।
+Zcash से जुड़े मुख्य शब्दों, अवधारणाओं और संसाधनों की विस्तृत शब्दावली। रिलीज़ नोट्स, फ़ोरम थ्रेड या वॉलेट चेंजलॉग के शब्द देखने के लिए यह एकमात्र लाइब्रेरी है।
 
-### त्वरित नेविगेशन
-[A](#a) | [B](#b) | [C](#c) | [D](#d) | [E](#e) | [F](#f) | [G](#g) | [H](#h) | [I](#i) | [J](#j) | [K](#k) | [L](#l) | [M](#m) | [N](#n) | [O](#o) | [P](#p) | [Q](#q) | [R](#r) | [S](#s) | [T](#t) | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z)
+<LibraryTools letters="A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z" />
 
----
 
 ## A
 
 | शब्द | परिभाषा |
 |------|-----------|
-| Actions | प्रत्येक Spend और Output के लिए कई अलग-अलग proofs बनाने के बजाय, Orchard प्रोटोकॉल उन्हें एक ही Action में मिला देता है। |
-| Addresses | Zcash में Shielded (zaddr) और Transparent (taddr) addresses होते हैं। Unified addresses (UA) कई receiver types को एक साथ रखते हैं, ताकि भेजने वाला wallet दोनों पक्षों द्वारा समर्थित सर्वोत्तम प्रकार चुन सके। [ZIP 316](https://zips.z.cash/zip-0316) में निर्दिष्ट। [Unified addresses](/zcash-tech/unified-addresses) |
-| Arborist Call | Zcash प्रोटोकॉल और research development updates को कवर करने वाली द्वि-साप्ताहिक call। Zcash Community Forum और Discord पर होस्ट की जाती है। [बैठक नोट्स](https://github.com/ZcashCommunityGrants/arboretum-notes) / [फ़ोरम घोषणाएँ](https://forum.zcashcommunity.com) |
-| Auto-shielding | उपयोगकर्ताओं (विशेष रूप से उनके wallets) को transparent address से नवीनतम shielded ZEC pool में funds अपने-आप स्थानांतरित करने में सक्षम बनाता है। |
+| एक्शन | हर स्पेंड और आउटपुट के लिए अलग-अलग प्रूफ बनाने के बजाय, Orchard प्रोटोकॉल उन्हें मिलाकर एक एक्शन बनाता है। |
+| एड्रेस | Zcash में शील्डेड (zaddr) और ट्रांसपेरेंट (taddr) एड्रेस होते हैं। यूनिफ़ाइड एड्रेस (UA) कई रिसीवर प्रकारों को एक साथ रखते हैं, ताकि भेजने वाला वॉलेट वह विकल्प चुन सके जिसे दोनों पक्ष सपोर्ट करते हैं। यह [ZIP 316](https://zips.z.cash/zip-0316) में निर्दिष्ट है। [यूनिफ़ाइड एड्रेस](/zcash-tech/unified-addresses) |
+| आर्बरिस्ट कॉल | Zcash प्रोटोकॉल और रिसर्च डेवलपमेंट अपडेट पर हर दो सप्ताह में होने वाली कॉल। इसकी मेज़बानी Zcash कम्युनिटी फ़ोरम और Discord पर की जाती है। [बैठक के नोट्स](https://github.com/ZcashCommunityGrants/arboretum-notes) / [फ़ोरम घोषणाएँ](https://forum.zcashcommunity.com) |
+| ऑटो-शील्डिंग | यह उपयोगकर्ताओं (विशेष रूप से उनके वॉलेट) को ट्रांसपेरेंट एड्रेस से फ़ंड को अपने आप नवीनतम शील्डेड ZEC पूल में ले जाने की सुविधा देता है। |
 
 ## B
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Benchmarking | Miners, Zcash mining के लिए उपयोग किए जाने वाले विभिन्न hardware की efficiency पर metrics जमा कर सकते हैं। [यहाँ देखें](https://zcashbenchmarks.info) |
-| Block | Block, Zcash blockchain में एक record होता है जिसमें network पर भेजे गए transactions का एक set शामिल होता है। औसतन लगभग हर 75 सेकंड में blockchain में एक नया block जोड़ा जाता है। |
-| Block Explorer | blockchain पर पिछले और वर्तमान सभी transactions को देखने के लिए एक online tool। [Zcash Block Explorer](https://zcashexplorer.app/) |
-| Blogs | [ZODL Blog (पूर्व में Electric Coin Co)](https://zodl.com/blog/) / [Zcash Foundation Blog](https://zfnd.org/blog/) / [ZecHub न्यूज़लेटर](https://zechub.substack.com/) |
-| Blossom | Zcash के लिए तीसरा Major Network Upgrade। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#blossom) |
+| बेंचमार्किंग | माइनर Zcash की माइनिंग के लिए इस्तेमाल किए जाने वाले विभिन्न हार्डवेयर की दक्षता के मेट्रिक्स जमा कर सकते हैं। [यहाँ देखें](https://zcashbenchmarks.info) |
+| ब्लॉक | ब्लॉक Zcash ब्लॉकचेन का एक रिकॉर्ड है, जिसमें नेटवर्क पर भेजे गए लेनदेन का एक समूह होता है। औसतन लगभग हर 25 सेकंड में ब्लॉकचेन में एक नया ब्लॉक जोड़ा जाता है (नवंबर 2026 में NU7 सक्रिय होने से पहले यह अवधि 75 सेकंड थी)। |
+| ब्लॉक एक्सप्लोरर | ब्लॉकचेन पर सभी मौजूदा और पुराने लेनदेन देखने का एक ऑनलाइन उपकरण। [Zcash ब्लॉक एक्सप्लोरर](https://zcashexplorer.app/) |
+| ब्लॉग | [ZODL ब्लॉग (पहले Electric Coin Co)](https://zodl.com/blog/) / [Zcash Foundation ब्लॉग](https://zfnd.org/blog/) / [ZecHub न्यूज़लेटर](https://zechub.substack.com/) |
+| Blossom | Zcash के लिए तीसरा प्रमुख नेटवर्क अपग्रेड। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#blossom) |
 
 ## C
 
 | शब्द | परिभाषा |
 |------|-----------|
 | Canopy | Zcash के लिए पाँचवाँ प्रमुख नेटवर्क अपग्रेड। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html?highlight=orchard#canopy) |
-| Commitment Scheme | किसी committer को एक छोटी string के साथ polynomial के प्रति commit करने की अनुमति देता है, जिसका उपयोग verifier committed polynomial के claimed evaluations की पुष्टि करने के लिए कर सकता है। Zcash प्रोटोकॉल में communication costs को कम करने के लिए उपयोगी। |
-| Community | [आधिकारिक Zcash Community Forum](https://forum.zcashcommunity.com) / [Zcash Community Discord](https://discord.com/channels/669694001464737815/669694001921654794) / [Zcash R&D Discord](https://discord.com/invite/6AK7keWFaK) / [Reddit](https://www.reddit.com/r/zec/) / [Telegram](https://t.me/Zcash_Community) / [Twitter](https://x.com/zcash) |
-| Crosslink | एक प्रस्तावित hybrid consensus design, जो Zcash के मौजूदा proof of work के साथ-साथ proof of stake चलाएगा। Shielded Labs इस कार्य का नेतृत्व करता है और `zebra-crosslink` repository में एक prototype रखता है। Crosslink आज Zcash का हिस्सा नहीं है। [Crosslink प्रोटोकॉल](/zcash-tech/crosslink-protocol) |
-| CrossPay | ZODL wallet में एक feature, जो आपको shielded ZEC खर्च करने देता है, जबकि प्राप्तकर्ता को उनकी पसंद के asset और chain में भुगतान मिलता है, जिसे centralized exchange के बजाय NEAR Intents के माध्यम से route किया जाता है। |
-| Cypherpunk Zero | ECC, illustrator Stranger Wolf, Mighty Jaxx और चुनिंदा ecosystem partners के बीच एक Creative Universe और collaborative effort। [Cypherpunk Zero सोशल](https://x.com/cypherpunkZero) / [OpenSea कलेक्शन](https://opensea.io/collection/cypherpunk-zero) |
+| कमिटमेंट स्कीम | यह कमिटर को एक छोटे स्ट्रिंग के साथ किसी बहुपद के प्रति कमिट करने की सुविधा देती है, जिसका इस्तेमाल वेरिफ़ायर उस बहुपद के दावाकृत मूल्यांकनों की पुष्टि करने के लिए कर सकता है। Zcash प्रोटोकॉल में संचार लागत घटाने के लिए उपयोगी। |
+| कम्युनिटी | [आधिकारिक Zcash कम्युनिटी फ़ोरम](https://forum.zcashcommunity.com) / [Zcash कम्युनिटी Discord](https://discord.com/channels/669694001464737815/669694001921654794) / [Zcash R&D Discord](https://discord.com/invite/6AK7keWFaK) / [Reddit](https://www.reddit.com/r/zec/) / [Telegram](https://t.me/Zcash_Community) / [X](https://x.com/zcash) |
+| Crosslink | एक प्रस्तावित हाइब्रिड कंसेंसस डिज़ाइन, जो प्रूफ ऑफ़ स्टेक को Zcash के मौजूदा प्रूफ ऑफ़ वर्क के साथ चलाएगा। Shielded Labs इस काम का नेतृत्व करता है और `crosslink_monolith` रिपॉज़िटरी से Feature Net टेस्ट नेटवर्क चलाता है। पहले की `zebra-crosslink` प्रोटोटाइप रिपॉज़िटरी नवंबर 2026 में बंद कर दी गई थी। आज Crosslink, Zcash का हिस्सा नहीं है। [Crosslink प्रोटोकॉल](/zcash-tech/crosslink-protocol) |
+| CrossPay | ZODL वॉलेट का एक फ़ीचर, जिससे आप शील्डेड ZEC खर्च कर सकते हैं और प्राप्तकर्ता को उसकी पसंद की एसेट और चेन में भुगतान मिलता है। भुगतान को किसी केंद्रीकृत एक्सचेंज के बजाय NEAR Intents के ज़रिए भेजा जाता है। |
+| Cypherpunk ज़ीरो | ECC, इलस्ट्रेटर Stranger Wolf, Mighty Jaxx और चुनिंदा इकोसिस्टम भागीदारों के बीच एक क्रिएटिव यूनिवर्स और सहयोगात्मक प्रयास। [Cypherpunk ज़ीरो सोशल](https://x.com/cypherpunkZero) / [OpenSea कलेक्शन](https://opensea.io/collection/cypherpunk-zero) |
 
 ## D
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| DeFi | ZEC को DeFi के साथ integrate करने वाले projects: [Maya Protocol](https://www.mayaprotocol.com/ecosystem#user-interfaces/) / [NEAR Intents](https://near-intents.org/) / [ZenRock](https://app.zenrocklabs.io/) / [ShapeShift](https://app.shapeshift.com/) / [LeoDex](https://leodex.io/) / [THORSwap](https://app.thorswap.finance/) |
-| Deshielding | उस transaction को संदर्भित करता है जो zaddr (shielded address) से taddr (transparent address) पर भेजी जाती है। transaction की origin दिखाई नहीं देती, लेकिन funds एक सार्वजनिक रूप से दिखाई देने वाले value pool में प्रवेश करते हैं। |
-| Developer Resources | [डेवलपर संसाधन](https://www.zcashcommunity.com/developers/) |
-| Documentation | [आधिकारिक दस्तावेज़](https://zcash.readthedocs.io/en/latest/) |
+| DeFi | ZEC को DeFi के साथ जोड़ने वाले प्रोजेक्ट: [Maya Protocol](https://www.mayaprotocol.com/ecosystem#user-interfaces/) / [NEAR Intents](https://near-intents.org/) / [ZenRock](https://app.zenrocklabs.io/) / [ShapeShift](https://app.shapeshift.com/) / [LeoDex](https://leodex.io/) / [THORSwap](https://app.thorswap.finance/) |
+| डीशील्डिंग | यह उस लेनदेन को कहते हैं जो zaddr (शील्डेड एड्रेस) से taddr (ट्रांसपेरेंट एड्रेस) पर भेजा जाता है। लेनदेन का स्रोत दिखाई नहीं देता, लेकिन फ़ंड एक सार्वजनिक रूप से दिखने वाले वैल्यू पूल में प्रवेश करते हैं। |
+| डेवलपर संसाधन | [डेवलपर संसाधन](https://www.zcashcommunity.com/developers/) |
+| दस्तावेज़ | [आधिकारिक दस्तावेज़](https://zcash.readthedocs.io/en/latest/) |
 
 ## E
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| ECC | Electric Coin Company, वह team जिसने Zcash protocol को launch किया था; पहले इसे Zcash Company के नाम से जाना जाता था। जनवरी 2026 में Bootstrap board के साथ governance dispute के बाद इसकी पूरी engineering team ने इस्तीफा दे दिया, और आगे चलकर ZODL का गठन किया। |
-| ECDSA | Elliptic Curve Digital Signature Algorithm एक cryptographically secure digital signature scheme है। ECDSA sign/verify algorithm elliptic curve point multiplication पर निर्भर करता है। |
-| Education | Zcash को समझाने वाले learning-oriented videos [यहाँ](https://www.zcashcommunity.com/zcash-education/) |
-| Encrypted Memos | shielded addresses पर भेजे गए transactions के लिए एक अतिरिक्त field, जो भुगतान प्राप्त करने वाले recipient को दिखाई देती है। encrypted memo केवल sender और recipient को दिखाई देता है। |
-| Equihash | memory-oriented proof-of-work mining algorithm, जिसका उपयोग Zcash पर किया जाता है। |
-| Events | Zcash से संबंधित events का calendar [Luma](https://luma.com/zcash) और [Zcash Foundation](https://zfnd.org/zf-events/) पर देखा जा सकता है |
-| Exchanges | [Zcash को support करने वाले exchanges की सूची](https://z.cash/exchanges/) |
+| ECC | Electric Coin Company वह टीम है जिसने Zcash प्रोटोकॉल लॉन्च किया था। इसे पहले Zcash Company के नाम से जाना जाता था। Bootstrap बोर्ड के साथ गवर्नेंस विवाद के बाद इसकी पूरी इंजीनियरिंग टीम ने जनवरी 2026 में इस्तीफ़ा दे दिया और आगे चलकर ZODL की स्थापना की। |
+| ECDSA | एलिप्टिक कर्व डिजिटल सिग्नेचर एल्गोरिदम एक क्रिप्टोग्राफ़िक रूप से सुरक्षित डिजिटल सिग्नेचर स्कीम है। ECDSA साइन/वेरिफ़ाई एल्गोरिदम एलिप्टिक कर्व पॉइंट मल्टिप्लिकेशन पर निर्भर करता है। |
+| शिक्षा | [Zcash के बारे में सीखने के लिए बनाए गए वीडियो](https://www.zcashcommunity.com/zcash-education/) |
+| एन्क्रिप्टेड मेमो | शील्डेड एड्रेस पर भेजे जाने वाले लेनदेन के लिए एक अतिरिक्त फ़ील्ड, जो भुगतान पाने वाले को दिखाई देता है। एन्क्रिप्टेड मेमो केवल भेजने वाले और प्राप्तकर्ता को दिखाई देता है। |
+| Equihash | मेमोरी पर केंद्रित प्रूफ-ऑफ़-वर्क माइनिंग एल्गोरिदम, जिसका इस्तेमाल Zcash पर किया जाता है। |
+| इवेंट | Zcash से जुड़े इवेंट का कैलेंडर [Luma](https://luma.com/zcash) और [Zcash Foundation](https://zfnd.org/zf-events/) पर देखा जा सकता है। |
+| एक्सचेंज | [Zcash को सपोर्ट करने वाले एक्सचेंज की सूची](https://z.cash/exchanges/) |
 
 ## F
 
 | शब्द | परिभाषा |
 |------|-----------|
-| Fiat-Shamir | interactive proof of knowledge को लेकर उसके आधार पर digital signature बनाने की एक तकनीक। इस तरह, किसी तथ्य (जैसे किसी secret का ज्ञान) को underlying information प्रकट किए बिना सार्वजनिक रूप से सिद्ध किया जा सकता है। |
-| Formal Verification | गणितीय रूप से यह सिद्ध करना कि कोई system ठीक उसी तरह व्यवहार करता है जैसा निर्दिष्ट किया गया है, केवल testing पर निर्भर रहने के बजाय। soundness bugs की अनुपस्थिति प्रदर्शित करने के लिए Ironwood Action circuit को zkSecurity और ZODL के contributors ने Lean theorem prover का उपयोग करके इसी तरीके से verify किया था। |
-| Founders Reward | Founder reward कुल block reward का 20 प्रतिशत दर्शाता है और इसे प्रत्येक block के value से काटकर protocol development और growth को आगे बढ़ाने के लिए पारदर्शी रूप से वितरित किया जाता है। |
-| Free2Z | Zcash द्वारा संचालित anonymous content और private donations के लिए एक tool। [Free2Z](https://free2z.com) |
-| FROST | Flexible Round-Optimized Schnorr Threshold signature scheme। [Research Paper](https://eprint.iacr.org/2020/852) |
+| Fiat-Shamir | इंटरैक्टिव नॉलेज प्रूफ को डिजिटल सिग्नेचर में बदलने की तकनीक। इससे किसी तथ्य (जैसे किसी रहस्य का ज्ञान) को अंतर्निहित जानकारी उजागर किए बिना सार्वजनिक रूप से साबित किया जा सकता है। |
+| फ़ॉर्मल वेरिफ़िकेशन | केवल परीक्षण पर निर्भर रहने के बजाय गणितीय रूप से साबित करना कि कोई सिस्टम ठीक वैसा ही व्यवहार करता है जैसा निर्दिष्ट किया गया है। Ironwood एक्शन सर्किट को zkSecurity और ZODL के योगदानकर्ताओं ने Lean theorem prover का उपयोग करके इसी तरह वेरिफ़ाई किया, ताकि साउंडनेस बग न होने का प्रदर्शन किया जा सके। |
+| फ़ाउंडर्स रिवॉर्ड | हर ब्लॉक रिवॉर्ड का मूल 20 प्रतिशत हिस्सा, जो संस्थापकों, ECC और Zcash Foundation को मिलता था। यह नवंबर 2020 में पहले हॉल्विंग पर समाप्त हुआ और इसकी जगह Dev Fund ने ली। आज इसमें Zcash Community Grants हिस्सा और Deferred Dev Fund Lockbox शामिल हैं (NU6 देखें)। |
+| Free2Z | Zcash से संचालित गुमनाम सामग्री और निजी दान के लिए एक उपकरण। [Free2Z](https://free2z.com) |
+| FROST | फ़्लेक्सिबल राउंड-ऑप्टिमाइज़्ड Schnorr थ्रेशोल्ड सिग्नेचर स्कीम। [रिसर्च पेपर](https://eprint.iacr.org/2020/852) |
 
 ## G
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Governance | ZIP process से आने वाले निर्णय Zcash specification में लिखे जाते हैं, साथ ही उस software में भी जो network चलाता है। जब network का अधिकांश हिस्सा upgrade अपना लेता है और consensus नहीं टूटता, तब changes on-chain ratify हो जाते हैं। [पूरा प्रोटोकॉल इतिहास](https://zfnd.org/protocol-agreements-and-major-decisions/) |
+| गवर्नेंस | ZIP प्रक्रिया के निर्णय Zcash स्पेसिफ़िकेशन और नेटवर्क चलाने वाले सॉफ़्टवेयर में लिखे जाते हैं। जब नेटवर्क का बहुमत अपग्रेड अपनाता है और इससे कंसेंसस नहीं टूटता, तब बदलाव ऑन-चेन अनुमोदित होते हैं। [पूरा प्रोटोकॉल इतिहास](https://zfnd.org/protocol-agreements-and-major-decisions/) |
 
 ## H
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Halo | trusted setups की आवश्यकता के बिना circuit upgrades को सक्षम बनाता है, जिससे Zcash shielded protocol भविष्य के improvements और extensions के लिए अधिक agile बनता है। [तकनीकी व्याख्या](https://z.cash/learn/what-is-halo-for-zcash/) |
-| HD Wallet | Hierarchical deterministic wallets एक seed से key pairs की एक श्रृंखला उत्पन्न करते हैं, जिससे सुविधा, manageability और उच्च-स्तरीय security मिलती है। |
-| Heartwood | Zcash का चौथा Major Network Upgrade। [अधिक जानकारी](https://z.cash/upgrade/heartwood/) |
+| Halo | यह ट्रस्टेड सेटअप के बिना सर्किट अपग्रेड की सुविधा देता है, जिससे Zcash शील्डेड प्रोटोकॉल में भविष्य के सुधार और विस्तार अधिक आसानी से किए जा सकते हैं। [तकनीकी व्याख्या](https://z.cash/learn/what-is-halo-for-zcash/) |
+| HD वॉलेट | हायरार्किकल डिटरमिनिस्टिक वॉलेट एक सीड से की-पेयर की शृंखला बनाते हैं। इससे सुविधा और प्रबंधन में आसानी के साथ-साथ उच्च स्तर की सुरक्षा मिलती है। |
+| Heartwood | Zcash का चौथा प्रमुख नेटवर्क अपग्रेड। [अधिक जानकारी](https://z.cash/upgrade/heartwood/) |
 
 ## I
 
 | शब्द | परिभाषा |
 |------|-----------|
-| Index | CoinDesk का ZCX Index, Zcash के लिए real-time, USD-equivalent spot rate दर्शाता है। [प्राइस इंडेक्स](https://www.coindesk.com/indices/zcx/) |
-| Integrations | आप कई 3rd party providers के माध्यम से Zcash payments स्वीकार कर सकते हैं। [Payment Processors](https://z.cash/zcash-for-business/) |
-| Interactive Proof System | एक abstract machine जो computation को दो पक्षों: एक Prover और एक Verifier के बीच messages के आदान-प्रदान के रूप में मॉडल करती है। |
-| Investment | संस्थागत investors या family offices, जो Zcash में exposure लेना चाहते हैं, उनके लिए कई financial options उपलब्ध हैं। [पूरी सूची](https://z.cash/investors/) |
-| Ironwood | Network upgrade NU6.3, जो 28 जुलाई 2026 से block 3,428,143 पर mainnet पर लाइव है। Ironwood, सुधारे गए Orchard circuit पर निर्मित एक नया shielded pool जोड़ता है और मूल Orchard pool को सील करता है, ताकि कोई भी जांच सके कि circulating supply ईमानदार है। इसके consensus rules [ZIP 258](https://zips.z.cash/zip-0258) में निर्दिष्ट हैं। [Ironwood](/zcash-tech/ironwood) |
+| इंडेक्स | CoinDesk का ZCX इंडेक्स Zcash के लिए रियल-टाइम, USD-समतुल्य स्पॉट रेट दिखाता है। [प्राइस इंडेक्स](https://www.coindesk.com/indices/zcx/) |
+| इंटीग्रेशन | आप कई थर्ड-पार्टी प्रदाताओं के ज़रिए Zcash payments स्वीकार कर सकते हैं। [भुगतान प्रोसेसर](/using-zcash/payment-processors) |
+| इंटरैक्टिव प्रूफ सिस्टम | एक अमूर्त मशीन, जो गणना को दो पक्षों—एक प्रूवर और एक वेरिफ़ायर—के बीच संदेशों के आदान-प्रदान के रूप में दर्शाती है। |
+| निवेश | Zcash में निवेश का अवसर पाने के इच्छुक संस्थागत निवेशकों या फ़ैमिली ऑफ़िस के लिए कई वित्तीय विकल्प उपलब्ध हैं। [पूरी सूची](https://z.cash/investors/) |
+| Ironwood | नेटवर्क अपग्रेड NU6.3, जो 28 जुलाई 2026 को ब्लॉक 3,428,143 से मेननेट पर सक्रिय है। Ironwood सुधारे गए Orchard सर्किट पर बना एक नया शील्डेड पूल जोड़ता है और मूल Orchard पूल को सील करता है, ताकि कोई भी जाँच सके कि प्रचलन में मौजूद सप्लाई सही है। इसके कंसेंसस नियम [ZIP 258](https://zips.z.cash/zip-0258) में निर्दिष्ट हैं। [Ironwood](/zcash-tech/ironwood) |
 
 ## J
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| JubJub | एक elliptic curve जिसे zk-SNARK circuits में कुशलतापूर्वक लागू करने के लिए डिज़ाइन किया गया है। |
+| JubJub | एक एलिप्टिक कर्व, जिसे zk-SNARK सर्किट में कुशलतापूर्वक लागू करने के लिए डिज़ाइन किया गया है। |
 
 ## K
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Keystone Wallet | एक air-gapped hardware wallet जिसमें native Zcash (Orchard shielded) support है, और cold signing के लिए ZODL के साथ compatible है। [Keystone](https://keyst.one) |
+| Keystone वॉलेट | एक एयर-गैप्ड हार्डवेयर वॉलेट, जिसमें नेटिव Zcash (Orchard शील्डेड) सपोर्ट है और जो कोल्ड साइनिंग के लिए ZODL के साथ काम करता है। [Keystone](https://keyst.one) |
 
 ## L
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Layer-1 | एक आधार नेटवर्क और उसके अंतर्निहित बुनियादी ढाँचे को संदर्भित करता है। Layer-1 ब्लॉकचेन किसी अन्य नेटवर्क की आवश्यकता के बिना लेनदेन को सत्यापित और अंतिम रूप दे सकते हैं। Zcash एक L1 ब्लॉकचेन है। |
-| librustzcash | Zcash के साथ काम करने के लिए सभी crates और dependencies वाला एक Rust workspace। [repo](https://github.com/zcash/librustzcash) |
-| lightwalletd | एक stateless सर्वर जो light clients को ब्लॉकचेन जानकारी प्रदान करता है। [lightwalletd](https://zcash.readthedocs.io/en/latest/rtd_pages/lightclient_support.html) |
+| लेयर-1 | यह बेस नेटवर्क और उसके अंतर्निहित इंफ़्रास्ट्रक्चर को संदर्भित करता है। लेयर-1 ब्लॉकचेन किसी दूसरे नेटवर्क की ज़रूरत के बिना लेनदेन को वैलिडेट और फ़ाइनलाइज़ कर सकते हैं। Zcash एक L1 ब्लॉकचेन है। |
+| librustzcash | Zcash के साथ काम करने के लिए सभी क्रेट और डिपेंडेंसी वाला Rust वर्कस्पेस। [रेपो](https://github.com/zcash/librustzcash) |
+| lightwalletd | एक स्टेटलेस सर्वर, जो लाइट क्लाइंट को ब्लॉकचेन की जानकारी देता है। [lightwalletd](https://zcash.readthedocs.io/en/latest/rtd_pages/lightclient_support.html) |
 
 ## M
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Metrics | नेटवर्क मेट्रिक्स [यहाँ](https://tokenterminal.com/explorer/projects/zcash/metrics/all) उपलब्ध हैं |
-| Metadata | वह डेटा जो उपयोगकर्ता के Zcash लेन-देन के साथ उत्पन्न होता है। इसमें ब्लॉक ऊँचाई, लेन-देन संस्करण या समाप्ति ऊँचाई आदि शामिल हो सकते हैं। |
-| Mobile SDK | एक हल्का SDK जो Android को Zcash से जोड़ता है, जिससे third-party Android ऐप्स shielded लेन-देन भेज और प्राप्त कर सकते हैं। [GitHub](https://github.com/zcash/zcash-android-wallet-sdk) |
-| Mining | वह प्रक्रिया जिसमें प्रत्येक ब्लॉक के लिए, Zcash नेटवर्क के नोड जटिल गणितीय गणनाएँ करके स्वयं-समायोजित कठिनाई के आधार पर समाधान खोजने के लिए प्रतिस्पर्धा करते हैं। [मार्गदर्शिका](https://z.cash/mining-zcash/) |
-| Multisignature | एक ऐसा पता जिसे धनराशि खर्च करने के लिए कई निजी कुंजी हस्ताक्षरों की आवश्यकता होती है। वर्तमान में multisig कार्यक्षमता केवल transparent पतों द्वारा समर्थित है। |
+| मेट्रिक्स | नेटवर्क मेट्रिक्स [यहाँ](https://tokenterminal.com/explorer/projects/zcash/metrics/all) उपलब्ध हैं। |
+| मेटाडेटा | उपयोगकर्ता के Zcash लेनदेन के साथ बनाया गया डेटा। इसमें ब्लॉक हाइट, लेनदेन वर्शन या एक्सपायरी हाइट आदि शामिल हो सकते हैं। |
+| मोबाइल SDK | एक हल्का SDK, जो Android को Zcash से जोड़ता है और थर्ड-पार्टी Android ऐप को शील्डेड लेनदेन भेजने और प्राप्त करने की सुविधा देता है। [GitHub](https://github.com/zcash/zcash-android-wallet-sdk) |
+| माइनिंग | वह प्रक्रिया जिसमें हर ब्लॉक के लिए Zcash नेटवर्क के नोड, अपने-आप समायोजित होने वाली कठिनाई पर आधारित समाधान खोजने के लिए जटिल गणितीय गणनाएँ करके प्रतिस्पर्धा करते हैं। [गाइड](https://z.cash/mining-zcash/) |
+| मल्टीसिग्नेचर | ऐसा एड्रेस, जिसमें फ़ंड खर्च करने के लिए कई निजी की के सिग्नेचर ज़रूरी होते हैं। नेटिव मल्टीसिग स्क्रिप्ट केवल ट्रांसपेरेंट एड्रेस के साथ काम करती हैं। शील्डेड थ्रेशोल्ड साइनिंग FROST के साथ बनाई जा रही है। |
 
 ## N
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Network Sustainability Mechanism (NSM) | Shielded Labs का एक प्रस्ताव, जिसमें transaction fees के एक हिस्से को burn करने की बात है ताकि protocol का दीर्घकालिक security budget पूरी तरह issuance पर निर्भर न रहे। यह ZIP 234 में निर्दिष्ट है और 2026 में समीक्षा के अधीन है। |
-| Nighthawk | Zcash के लिए एक mobile wallet। [वेबसाइट](https://nighthawkwallet.com) |
-| Noir Wallet | Zcash के लिए एक browser extension wallet, जिसे Zcash Community Grants का समर्थन प्राप्त है। इसे shielded ZEC को QR codes और manual transfers पर निर्भर रहने के बजाय सीधे browser applications से जोड़ने के लिए बनाया गया है। [zknoir.com](https://www.zknoir.com/) |
-| NU5 | Zcash के लिए छठा Major Network Upgrade, जिसने Orchard shielded pool और Unified Addresses को पेश किया। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#nu5) |
-| NU6 | Zcash के लिए सातवाँ Major Network Upgrade, जिसने Zcash Community Grants program और Deferred Dev Fund Lockbox को fund करने के लिए block subsidy को समायोजित किया। 2024 के अंत में सक्रिय हुआ। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#nu6) |
-| NU7 | Ironwood के बाद का network upgrade, जिसका mainnet के लिए लक्ष्य 5 नवंबर 2026 है। [ZIP 259](https://zips.z.cash/zip-0259) के अनुसार, यह 25-सेकंड के blocks (ZIP 218), fee recycling के साथ Network Sustainability Mechanism (ZIPs 235 और 237), और version 4 transactions का अंत लाता है, जिससे Sprout funds खर्च न किए जा सकेंगे (ZIP 2003)। इसमें कोई नया transaction format नहीं जोड़ा गया है; Tachyon और Zcash Shielded Assets इसका हिस्सा नहीं हैं। |
+| नेटवर्क सस्टेनेबिलिटी मैकेनिज़्म (NSM) | Shielded Labs का एक प्रस्ताव, जिसके तहत लेनदेन शुल्क का एक हिस्सा बर्न किया जाएगा, ताकि प्रोटोकॉल का दीर्घकालिक सुरक्षा बजट पूरी तरह इश्यूअन्स पर निर्भर न रहे। इसे ZIP 234 में निर्दिष्ट किया गया है और 2026 में इसकी समीक्षा चल रही है। |
+| नाइटहॉक | Nighthawk Apps का एक पुराना Zcash मोबाइल वॉलेट। इसके Zcash वॉलेट का रखरखाव अब नहीं होता और Nighthawk Wallet 3.0 इसके बजाय DarkFi के लिए बनाया गया है। पुराने Nighthawk सीड से फ़ंड ले जाने के लिए [फ़ंड वापस पाने का तरीका](/using-zcash/recovering-funds) देखें। |
+| Noir वॉलेट | Zcash Community Grants द्वारा समर्थित एक Zcash ब्राउज़र एक्सटेंशन वॉलेट, जिसे QR कोड और मैन्युअल ट्रांसफ़र पर निर्भर रहने के बजाय शील्डेड ZEC को सीधे ब्राउज़र ऐप्लिकेशन से जोड़ने के लिए बनाया गया है। [zknoir.com](https://www.zknoir.com/) |
+| NU5 | Zcash के लिए छठा प्रमुख नेटवर्क अपग्रेड, जिसमें Orchard शील्डेड पूल और यूनिफ़ाइड एड्रेस शामिल हैं। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#nu5) |
+| NU6 | Zcash के लिए सातवाँ प्रमुख नेटवर्क अपग्रेड, जिसमें Zcash Community Grants प्रोग्राम और Deferred Dev Fund Lockbox को फ़ंड देने के लिए ब्लॉक सब्सिडी में बदलाव किया गया। यह 2024 के अंत में सक्रिय हुआ। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#nu6) |
+| NU7 | Ironwood के बाद का नेटवर्क अपग्रेड, जो 6 नवंबर 2026 (UTC) को मेननेट पर हाइट 3,543,405 पर सक्रिय हुआ। [ZIP 259](https://zips.z.cash/zip-0259) के अनुसार, इसमें 25-सेकंड के ब्लॉक (ZIP 218), शुल्क रीसाइक्लिंग वाला Network Sustainability Mechanism (ZIP 235 और 237), और वर्शन 4 लेनदेन की समाप्ति शामिल है, जिससे Sprout फ़ंड खर्च नहीं किए जा सकते (ZIP 2003)। यह कोई नया लेनदेन फ़ॉर्मैट नहीं जोड़ता; Tachyon और Zcash शील्डेड एसेट इसका हिस्सा नहीं हैं। |
 
 ## O
 
 | शब्द | परिभाषा |
 |------|-----------|
-| Oblivious Synchronization | Project Tachyon में विकासाधीन एक विधि, जो एक wallet को किसी अविश्वसनीय server से अपनी आवश्यक डेटा इस तरह अनुरोध करने देती है कि यह प्रकट न हो कि वह किन notes के बारे में पूछ रहा है। server आपके nullifiers कभी नहीं सीखता, क्योंकि protocol उन्हें ऐसे तरीके से विकसित करता है जिसे आपस में जोड़ा नहीं जा सकता। [विवरण](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) |
-| Orchard | NU5 में प्रस्तुत किया गया shielded pool। एक soundness bug मिलने के बाद Ironwood ने इसे sealed कर दिया, इसलिए अब आप Orchard के भीतर भेज या प्राप्त नहीं कर सकते। धन केवल turnstile के माध्यम से बाहर निकलता है। [Shielded pools](/using-zcash/shielded-pools) |
-| Overwinter | Zcash के लिए पहला Network Upgrade। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#overwinter) |
+| ऑब्लिवियस सिंक्रोनाइज़ेशन | Project Tachyon में विकसित की जा रही एक विधि, जिससे वॉलेट किसी अविश्वसनीय सर्वर से अपनी ज़रूरत का डेटा माँग सकता है और यह उजागर नहीं होता कि वह किन नोट को खोज रहा है। सर्वर को आपके नलिफ़ायर का कभी पता नहीं चलता, क्योंकि प्रोटोकॉल उन्हें अनलिंकेबल तरीके से बदलता है। [लेख](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) |
+| Orchard | NU5 में शुरू किया गया शील्डेड पूल। साउंडनेस बग मिलने के बाद Ironwood ने इसे सील कर दिया, इसलिए अब आप Orchard के भीतर फ़ंड भेज या प्राप्त नहीं कर सकते। फ़ंड केवल टर्नस्टाइल से बाहर जा सकते हैं। [शील्डेड पूल](/using-zcash/shielded-pools) |
+| Overwinter | Zcash के लिए पहला नेटवर्क अपग्रेड। [अधिक जानकारी](https://zcash.readthedocs.io/en/latest/rtd_pages/nu_dev_guide.html#overwinter) |
 
 ## P
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Payments | कई अलग-अलग payment providers के माध्यम से रोज़मर्रा की खरीदारी के लिए Zcash का उपयोग करना संभव है। [Payment Apps](https://z.cash/pay-with-zcash/) |
-| PCD (Proof-Carrying Data) | यह एक primitive है जिसमें data अपनी शुद्धता के proof के साथ चलता है, ताकि data को संयोजित करने पर proofs भी संयोजित हो जाएँ। Project Tachyon shielded protocol को PCD के आधार पर फिर से बनाता है, जिससे हर wallet chain को दोबारा scan करने के बजाय यह recursive proof साथ रख सकता है कि उसका अपना balance सही है। Zcash implementation [Ragu](https://github.com/tachyon-zcash/ragu) है, जो Halo का अनुसरण करता है और किसी trusted setup की आवश्यकता नहीं होती। |
-| Peer-to-Peer Network | P2P networks decentralization की अवधारणा पर आधारित होते हैं। यह blockchain technology की foundational architecture है। |
-| PIR (Private Information Retrieval) | ऐसी तकनीकें जो आपको server से कोई record इस तरह प्राप्त करने देती हैं कि server यह न जान सके कि आपने कौन-सा record माँगा। Zcash के लिए इस पर सक्रिय शोध चल रहा है, ताकि light wallets अपनी ज़रूरी जानकारी बिना यह उजागर किए प्राप्त कर सकें कि वे क्या खोज रहे हैं। |
-| Podcast | [Radiolab (Zcash Ceremony)](https://archive.org/details/radiolab_podcast17crypto_zcash_ceremony) / [RealVisionFinance](https://www.youtube.com/watch?v=ibA_4kwd_YI) / [EthDenver](https://www.youtube.com/watch?v=t62isi58XcQ) / [UpOnlyPodcast](https://www.youtube.com/watch?v=AjC9T938o3Q) / [Zcast en Español](https://www.youtube.com/@ZcastEsp) |
+| भुगतान | कई भुगतान प्रदाताओं के ज़रिए रोज़मर्रा की खरीदारी के लिए Zcash का उपयोग किया जा सकता है। [भुगतान ऐप](https://z.cash/pay-with-zcash/) |
+| PCD (प्रूफ-कैरिंग डेटा) | एक प्रिमिटिव, जिसमें डेटा अपनी शुद्धता के प्रूफ के साथ चलता है, इसलिए डेटा को मिलाने पर प्रूफ भी साथ जुड़ जाते हैं। Project Tachyon PCD के इर्द-गिर्द शील्डेड प्रोटोकॉल को दोबारा बनाता है। इससे हर वॉलेट को चेन को फिर से स्कैन करने के बजाय रिकर्सिव प्रूफ साथ रखने की सुविधा मिलती है, जो उसके बैलेंस की शुद्धता साबित करता है। Zcash का इम्प्लीमेंटेशन [Ragu](https://github.com/tachyon-zcash/ragu) है। यह Halo का पालन करता है और इसमें ट्रस्टेड सेटअप की ज़रूरत नहीं होती। |
+| पीयर-टू-पीयर नेटवर्क | P2P नेटवर्क डिसेंट्रलाइज़ेशन की अवधारणा पर आधारित होते हैं। यह ब्लॉकचेन टेक्नोलॉजी का आधारभूत आर्किटेक्चर है। |
+| PIR (प्राइवेट इन्फ़ॉर्मेशन रिट्रीवल) | ऐसी तकनीकें, जिनसे आप सर्वर से कोई रिकॉर्ड प्राप्त कर सकते हैं और सर्वर को यह पता नहीं चलता कि आपने कौन-सा रिकॉर्ड माँगा था। Zcash के लिए इस पर सक्रिय रिसर्च चल रही है, ताकि लाइट वॉलेट अपनी ज़रूरत की जानकारी उस चीज़ का खुलासा किए बिना प्राप्त कर सकें जिसे वे खोज रहे हैं। |
+| पॉडकास्ट | [Radiolab (Zcash Ceremony)](https://archive.org/details/radiolab_podcast17crypto_zcash_ceremony) / [RealVisionFinance](https://www.youtube.com/watch?v=ibA_4kwd_YI) / [EthDenver](https://www.youtube.com/watch?v=t62isi58XcQ) / [UpOnlyPodcast](https://www.youtube.com/watch?v=AjC9T938o3Q) / [Zcast en Español](https://www.youtube.com/@ZcastEsp) |
 
 ## Q
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| QR Code | एक machine-readable code जिसका उपयोग आसान scanning के लिए Zcash addresses को encode करने में किया जाता है। आधुनिक Zcash wallets में Unified Addresses (UAs) आमतौर पर QR codes के माध्यम से साझा किए जाते हैं। |
-| Quantum Recoverability | [ZIP 2005](https://zips.z.cash/zip-2005) में निर्दिष्ट Ironwood notes का एक गुण, जो यह सुनिश्चित करता है कि यदि भविष्य में कोई quantum computer आज उसकी सुरक्षा करने वाली cryptography को तोड़ दे, तब भी coin का on-chain record पुनर्प्राप्त करने योग्य रहे। यह quantum resistance के बजाय एक recovery path है, और यह Ironwood notes पर लागू होता है, मौजूदा Sprout, Sapling या Orchard funds पर नहीं। |
+| QR Code | मशीन द्वारा पढ़ा जा सकने वाला कोड, जिसका उपयोग Zcash एड्रेस को आसानी से स्कैन करने के लिए एन्कोड करने में होता है। आधुनिक Zcash वॉलेट में आम तौर पर यूनिफ़ाइड एड्रेस (UA) QR कोड के ज़रिए साझा किए जाते हैं। |
+| क्वांटम रिकवरबिलिटी (Quantum Recoverability) | Ironwood नोट की एक विशेषता, जो [ZIP 2005](https://zips.z.cash/zip-2005) में निर्दिष्ट है। यह सुनिश्चित करती है कि भविष्य का कोई क्वांटम कंप्यूटर आज उसकी सुरक्षा करने वाली क्रिप्टोग्राफ़ी को तोड़ दे, तब भी कॉइन का ऑन-चेन रिकॉर्ड रिकवर किया जा सके। यह क्वांटम प्रतिरोध के बजाय रिकवरी का एक तरीका है, और यह Ironwood नोट पर लागू होती है, मौजूदा Sprout, Sapling या Orchard फ़ंड पर नहीं। |
 
 ## R
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Recovery Phrase | wallet का backup लेने और restore करने के लिए उपयोग किए जाने वाले 12 या 24 letters और numbers का एक क्रम। Zcash में, यह phrase spending और viewing keys को पुनर्जीवित करता है, जिससे fund recovery और security के लिए यह अत्यंत महत्वपूर्ण बन जाता है। |
+| रिकवरी फ़्रेज़ (Recovery Phrase) | 12 या 24 शब्दों का क्रम, जिसका उपयोग वॉलेट का बैकअप लेने और उसे रीस्टोर करने के लिए किया जाता है। Zcash में यह फ़्रेज़ स्पेंडिंग और व्यूइंग की को फिर से जनरेट करता है, इसलिए फ़ंड रिकवरी और सुरक्षा के लिए यह बेहद अहम है। |
 
 ## S
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Sapling | एक प्रमुख network upgrade जिसने shielded transactions के लिए महत्वपूर्ण efficiency improvements पेश किए और mobile adoption का मार्ग प्रशस्त किया। block 419200 पर सक्रिय हुआ। |
-| Selective Disclosure | shielded address के owner को viewing keys या payment disclosures चुनिंदा रूप से third parties के साथ साझा करने की अनुमति देता है, जबकि बाकी सभी से data को private रखा जाता है। |
-| Shielded Address | इसे zaddr भी कहा जाता है। z से शुरू होता है। sender, receiver, amount, और memo को zk-SNARKs का उपयोग करके छुपाता है। |
-| Shielded Labs | Zcash protocol economics और consensus पर काम करने वाला एक स्वतंत्र organization। वर्तमान में Crosslink और Network Sustainability Mechanism का नेतृत्व करता है। [GitHub](https://github.com/ShieldedLabs) |
-| Shielded Transaction | shielded addresses के बीच विशेष रूप से होने वाला transaction। blockchain पर पूरी तरह private। |
-| Sol/s | प्रति सेकंड solutions - Equihash mining performance को मापता है। |
-| Spending Key | वह private key जो shielded address से spending की अनुमति देती है (और balance तथा history देखने भी देती है)। |
-| Sprout | Zcash का मूल shielded protocol version (2016 में launch हुआ)। |
+| Sapling | एक बड़ा नेटवर्क अपग्रेड, जिसने शील्डेड लेनदेन के लिए दक्षता में उल्लेखनीय सुधार किए और मोबाइल अपनाने का रास्ता बनाया। यह ब्लॉक 419200 पर सक्रिय हुआ। |
+| सिलेक्टिव डिस्क्लोज़र (Selective Disclosure) | इससे शील्डेड एड्रेस का मालिक दूसरों से डेटा निजी रखते हुए, चुने हुए तृतीय पक्षों के साथ व्यूइंग की या भुगतान के खुलासे साझा कर सकता है। |
+| शील्डेड एड्रेस (Shielded Address) | इसे zaddr भी कहा जाता है। इसकी शुरुआत z से होती है। यह zk-SNARKs का उपयोग करके भेजने वाले, पाने वाले, राशि और मेमो को छिपाता है। |
+| Shielded Labs | Zcash प्रोटोकॉल की अर्थव्यवस्था और कंसेंसस पर काम करने वाला एक स्वतंत्र संगठन। यह फिलहाल Crosslink और नेटवर्क सस्टेनेबिलिटी मेकैनिज़्म का नेतृत्व करता है। [GitHub](https://github.com/ShieldedLabs) |
+| शील्डेड लेनदेन (Shielded Transaction) | केवल शील्डेड एड्रेस के बीच होने वाला लेनदेन। ब्लॉकचेन पर पूरी तरह निजी। |
+| Sol/s | प्रति सेकंड सॉल्यूशन — Equihash माइनिंग के प्रदर्शन को मापता है। |
+| स्पेंडिंग की (Spending Key) | वह निजी की जो आपको शील्डेड एड्रेस से खर्च करने देती है (और बैलेंस व इतिहास देखने भी देती है)। |
+| Sprout | Zcash का मूल शील्डेड प्रोटोकॉल संस्करण (2016 में लॉन्च हुआ)। |
 
 ## T
 
 | शब्द | परिभाषा |
 |------|-----------|
-| Tachyon | Zcash का scaling programme। यह NU7 का हिस्सा नहीं है ([ZIP 259](https://zips.z.cash/zip-0259)) और इसकी कोई activation date नहीं है। यह wallets को हर block को scan करने से हटाकर proof-carrying wallet state, oblivious synchronization और prunable नोड state की ओर ले जाता है, जिसका उद्देश्य shielded throughput को प्रति सेकंड हज़ारों transactions तक पहुँचाना है। [प्रोजेक्ट साइट](https://tachyon.z.cash/overview/) |
-| TAZ | Testnet Zcash (बिना मूल्य की test currency)। |
-| Testnet | mainnet से पहले upgrades और features की testing के लिए एक अलग blockchain। |
-| Trailing Finality Layer (TFL) | Zcash की proof-of-work chain के पीछे एक finality layer जोड़ने पर शोध, ताकि mining को बदले बिना हाल के blocks को final किया जा सके। Crosslink इसी से निकला design है। |
-| Transaction | उपयोगकर्ताओं के बीच एक payment, जिसे network पर submit किया जाता है और अंततः किसी block में confirm किया जाता है। |
-| Transaction Expiry | यदि transactions unconfirmed रहें, तो लगभग 25 मिनट (20 blocks) बाद expire हो जाती हैं; funds अपने-आप वापस लौट आते हैं। |
-| Transaction Fee | default fee 0.0001 ZEC है। अधिक fees को प्राथमिकता मिलती है; बहुत कम fees देरी या expiry का कारण बन सकती हैं। |
-| Transparent Address | इसे taddr भी कहा जाता है। t से शुरू होता है। पूरी तरह public (Bitcoin की तरह)। |
-| Transparent Transaction | transparent addresses के बीच विशेष रूप से होने वाला transaction - सब कुछ सार्वजनिक रूप से दिखाई देता है। |
-| Turnstile | यह accounting rule इस बात का हिसाब रखता है कि हर shielded pool में कितनी value प्रवेश करती है और उससे कितनी बाहर जाती है, ताकि कोई भी pool उसमें गई मात्रा से अधिक जारी न कर सके। Zcash के इतिहास में हर pool transition पर इसका उपयोग हुआ है, और वर्तमान में यह Orchard से Ironwood में migration की निगरानी कर रहा है। [अधिक जानकारी](/zcash-tech/the-turnstile) |
+| Tachyon | Zcash का स्केलिंग प्रोग्राम। यह NU7 ([ZIP 259](https://zips.z.cash/zip-0259)) का हिस्सा नहीं है और इसकी कोई सक्रियण तारीख़ नहीं है। इसका लक्ष्य वॉलेट को हर ब्लॉक स्कैन करने से हटाकर प्रूफ़-कैरी करने वाली वॉलेट स्टेट, ऑब्लिवियस सिंक्रोनाइज़ेशन और प्रून किए जा सकने वाले नोड स्टेट की ओर ले जाना है, ताकि प्रति सेकंड हज़ारों लेनदेन का शील्डेड थ्रूपुट हासिल हो सके। [प्रोजेक्ट साइट](https://tachyon.z.cash/overview/) |
+| TAZ | टेस्टनेट Zcash (बिना मूल्य की परीक्षण मुद्रा)। |
+| टेस्टनेट (Testnet) | मेननेट पर लाने से पहले अपग्रेड और सुविधाओं का परीक्षण करने के लिए अलग ब्लॉकचेन। |
+| ट्रेलिंग फ़ाइनैलिटी लेयर (TFL) | Zcash की प्रूफ़-ऑफ़-वर्क चेन के पीछे फ़ाइनैलिटी लेयर जोड़ने पर शोध, ताकि माइनिंग को बदले बिना हाल के ब्लॉक फ़ाइनल किए जा सकें। इससे निकला डिज़ाइन Crosslink है। |
+| लेनदेन (Transaction) | उपयोगकर्ताओं के बीच भुगतान, जिसे नेटवर्क पर सबमिट किया जाता है और अंततः किसी ब्लॉक में कन्फ़र्म किया जाता है। |
+| लेनदेन की समय-सीमा (Transaction Expiry) | ब्लॉक की ऊँचाई की वह सीमा, जिसके भीतर बिना माइन हुआ भुगतान शामिल किया जा सकता है। शून्य से अलग एक्सपायरी ऊँचाई N वाला सामान्य भुगतान ब्लॉक N या उससे पहले माइन किया जा सकता है, लेकिन N+1 में नहीं। 0 की ऊँचाई एक्सपायरी को बंद कर देती है। यह अपने आप रिफ़ंड करने वाला टाइमर नहीं है। [ZIP 203](https://zips.z.cash/zip-0203) |
+| लेनदेन शुल्क (Transaction Fee) | वॉलेट इसे लेनदेन की लॉजिकल कार्रवाइयों ([ZIP 317](https://zips.z.cash/zip-0317)) के आधार पर तय करता है। मेननेट ब्लॉक 3,590,000 (19 नवंबर 2026) से यह प्रति कार्रवाई 1,000 ज़ैटोशी है, यानी कम से कम 0.00002 ZEC ([ZIP 2009](https://zips.z.cash/zip-2009)); इससे पहले यह प्रति कार्रवाई 5,000 और कम से कम 0.0001 ZEC था। नोड इससे कम शुल्क देने वाले लेनदेन को रिले करने से मना कर सकते हैं। [अधिक जानकारी](/using-zcash/transactions#zcash-fees) |
+| ट्रांसपेरेंट एड्रेस (Transparent Address) | इसे taddr भी कहा जाता है। इसकी शुरुआत t से होती है। यह पूरी तरह सार्वजनिक है (Bitcoin जैसा)। |
+| ट्रांसपेरेंट लेनदेन (Transparent Transaction) | केवल ट्रांसपेरेंट एड्रेस के बीच होने वाला लेनदेन — सब कुछ सार्वजनिक रूप से दिखाई देता है। |
+| टर्नस्टाइल (Turnstile) | हिसाब रखने का नियम, जो हर शील्डेड पूल में आने और उससे बाहर जाने वाले मूल्य को ट्रैक करता है, ताकि कोई पूल उसमें आए मूल्य से अधिक जारी न कर सके। Zcash के इतिहास में पूल के हर बदलाव पर इसका उपयोग हुआ है, और फिलहाल यह Orchard से Ironwood में माइग्रेशन की निगरानी कर रहा है। [अधिक जानकारी](/zcash-tech/the-turnstile) |
 
 ## U
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Unified Address | आधुनिक address format (NU5 में प्रस्तुत) जो एक ही string में transparent और shielded दोनों payments के लिए काम करता है। |
-| Upgrade Activation | वह विशिष्ट block height जहाँ कोई network upgrade (जैसे NU5, NU6) अपने-आप सक्रिय हो जाता है। |
+| यूनिफ़ाइड एड्रेस (Unified Address) | आधुनिक एड्रेस फ़ॉर्मैट (NU5 में पेश किया गया), जो एक ही स्ट्रिंग में ट्रांसपेरेंट और शील्डेड भुगतानों के लिए काम करता है। |
+| अपग्रेड सक्रियण (Upgrade Activation) | ब्लॉक की वह विशिष्ट ऊँचाई जहाँ नेटवर्क अपग्रेड (जैसे NU5, NU6) अपने आप सक्रिय होता है। |
 
 ## V
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| Viewing Key | एक private key जो आपको shielded address का balance और transaction history देखने देती है, बिना funds खर्च करने में सक्षम हुए। |
+| Viewing Key | एक निजी की, जो आपको शील्डेड एड्रेस का बैलेंस और लेनदेन इतिहास देखने देती है, लेकिन फ़ंड खर्च करने नहीं देती। |
 
 ## W
 
 | शब्द | परिभाषा |
 |------|-----------|
-| Wallet | ऐसा सॉफ़्टवेयर या हार्डवेयर जो private keys संग्रहीत करता है और आपको ZEC भेजने/प्राप्त करने देता है। सक्रिय wallets में ZODL (iOS/Android), Zingo! (mobile/desktop), Nighthawk (Android), Zkool (mobile/desktop), Zallet (आगामी), और Keystone (hardware) शामिल हैं। पूरी सूची के लिए, [Zcash Ecosystem Wallets](https://z.cash/ecosystem/?wallets=#tag-wallets) देखें |
-| WebZjs | Zcash के लिए पहला JavaScript SDK, जिसे browser environments के लिए ChainSafe ने बनाया है। यही Zcash Shielded Wallet snap की आधारशिला है, जिसने MetaMask में shielded ZEC उपलब्ध कराया। |
+| वॉलेट (Wallet) | ऐसा सॉफ़्टवेयर या हार्डवेयर जो निजी की को स्टोर करता है और आपको ZEC भेजने और पाने देता है। सक्रिय वॉलेट में ZODL (iOS/Android), Zingo! (मोबाइल/डेस्कटॉप), Zkool (मोबाइल/डेस्कटॉप), Zallet (फुल-नोड वॉलेट, बीटा में) और Keystone (हार्डवेयर) शामिल हैं। पूरी सूची के लिए [Zcash इकोसिस्टम वॉलेट](https://z.cash/ecosystem/?wallets=#tag-wallets) देखें। |
+| WebZjs | Zcash के लिए पहला JavaScript SDK, जिसे ब्राउज़र परिवेशों के लिए ChainSafe ने बनाया। यह Zcash शील्डेड वॉलेट स्नैप का आधार है, जिसने MetaMask में शील्डेड ZEC की सुविधा दी। |
 
 ## X
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| XZC | Zcash के लिए एक पुराना ticker symbol, जिसका उपयोग कुछ legacy exchanges पर किया जाता था। आधिकारिक ticker ZEC है। |
 
 ## Y
 
-| Term | Definition |
+| शब्द | परिभाषा |
 |------|-----------|
-| YWallet | एक privacy-focused Zcash wallet जो Orchard, Sapling और transparent addresses को support करता है, और तेज sync के लिए जाना जाता है। अब इसका रखरखाव नहीं किया जाता: इसके developer ने पुष्टि की है कि इसे Ironwood के लिए update नहीं किया जाएगा, इसलिए यह अब नेटवर्क का अनुसरण नहीं कर सकता। उसी developer द्वारा बनाया गया Zkool इसका maintained successor है। |
+| YWallet | गोपनीयता पर केंद्रित Zcash वॉलेट, जो Orchard, Sapling और ट्रांसपेरेंट एड्रेस को सपोर्ट करता है और तेज़ सिंक के लिए जाना जाता है। अब इसका रखरखाव नहीं होता: इसके डेवलपर ने पुष्टि की है कि इसे Ironwood के लिए अपडेट नहीं किया जाएगा, इसलिए अब यह नेटवर्क के साथ तालमेल नहीं रख सकता। उसी डेवलपर का बनाया Zkool इसका रखरखाव किया जाने वाला उत्तराधिकारी है। |
 
 ## Z
 
 | शब्द | परिभाषा |
 |------|-----------|
-| Zcash | zk-SNARKs का उपयोग करने वाली गोपनीयता-केंद्रित cryptocurrency। यह पारदर्शी (Bitcoin-शैली) और पूर्णतः shielded भुगतानों के बीच सेतु का काम करती है। |
-| Zcash Foundation | स्वतंत्र गैर-लाभकारी संस्था जो Zcash ecosystem का समर्थन करती है, development को fund करती है और गोपनीयता को बढ़ावा देती है। |
-| Zcash Network | नोडों का peer-to-peer नेटवर्क जो transactions को validate करता है और blockchain को बनाए रखता है। |
-| ZEC | Zcash के लिए आधिकारिक मुद्रा कोड (कुछ exchanges अभी भी XZC दिखाते हैं)। |
-| Z3 stack | वे तीन programs जो मिलकर zcashd का स्थान लेते हैं: नोड के लिए Zebra, indexing के लिए Zaino, और wallet के लिए Zallet। [Z3 स्टैक](/zcash-tech/z3-stack) |
-| Zerocash | वह शैक्षणिक protocol (2014) जिस पर Zcash आधारित है। |
-| Zaino | एक indexer जो Zebra नोड से wallet data प्रदान करता है, जिसे Zingo Labs ने Rust में लिखा है। यह वह indexing कार्य संभालता है जो zcashd पहले light wallets के लिए करता था। [Zaino](/zcash-tech/zaino) |
-| Zakura | scale के लिए बनाया गया एक अलग Zcash पूर्ण नोड, जिसका नेतृत्व Sean Bowe और Dev Ojha कर रहे हैं। यह अधिक तेज़ी से sync करता है, मूल रूप से blocks को prune करता है, और उस software के लिए अपने ऊपर zcashd चला सकता है जो अभी भी उस पर निर्भर है। [Zakura नोड](/zcash-tech/zakura-node) |
-| Zallet | वह wallet जो zcashd wallet का स्थान लेता है। नए सिरे से शुरू करने के बजाय मौजूदा `wallet.dat` को इसमें स्थानांतरित करें। [Zallet](/zcash-tech/zallet) और [Zallet त्वरित संदर्भ](/using-zcash/zallet-quick-reference-guide) |
-| Zebra | वह पूर्ण नोड जो zcashd का स्थान लेता है और जिसका रखरखाव Zcash Foundation करता है। यदि आपको validating नोड चाहिए, तो इसे चलाएँ। [Zebra पूर्ण नोड](/zcash-tech/zebra-full-node) |
-| zcashd | मूल Zcash पूर्ण नोड और wallet, जो अब retire हो चुका है। Version 6.20.0 ने 18 जुलाई 2026 को block 3417100 पर स्वयं को बंद कर लिया था और उसने कभी NU6.3 का समर्थन नहीं किया। इसके बजाय Z3 स्टैक या Zakura चलाएँ। [माइग्रेशन गाइड](/guides/migration-guide-zcashd-to-zebrad-zallet) |
-| ZIP | Zcash Improvement Proposal - protocol changes प्रस्तावित करने और ratify करने के लिए प्रयुक्त community governance process। [ZIP रिपॉज़िटरी](https://github.com/zcash/zips) |
-| ZODL | Zcash Open Development Lab। यह स्वतंत्र organization है, जिसकी स्थापना 2026 की शुरुआत में Josh Swihart और पूर्व Electric Coin Company engineering team ने Bootstrap के साथ governance dispute के कारण इस्तीफा देने के बाद की थी। इसने मार्च 2026 में seed funding में $25 million से अधिक जुटाए और ZODL wallet का रखरखाव करता है, जिसका नाम फरवरी 2026 में Zashi से बदल दिया गया था। [zodl.com](https://zodl.com) |
-| zk-SNARKs | Zero-Knowledge Succinct Non-Interactive Arguments of Knowledge — वह cryptography जो Zcash shielded transactions को शक्ति देती है। यह किसी कथन (जैसे, वैध spend) को कोई secret information प्रकट किए बिना सिद्ध करने की अनुमति देती है। |
-| ZSA (Zcash Shielded Assets) | उपयोगकर्ता द्वारा जारी किए गए tokens जो Zcash की shielded privacy को inherit करते हैं, जिससे ZEC के अलावा अन्य assets भी नेटवर्क पर निजी रूप से move कर सकते हैं। इसका specification [ZIP 226](https://zips.z.cash/zip-0226) में दिया गया है। यह NU7 का हिस्सा नहीं है ([ZIP 259](https://zips.z.cash/zip-0259)) और इसकी कोई activation date नहीं है। |
+| Zcash | zk-SNARKs का उपयोग करने वाली गोपनीयता-केंद्रित क्रिप्टोकरेंसी। ट्रांसपेरेंट (Bitcoin-शैली) और पूरी तरह शील्डेड भुगतानों के बीच ब्रिज बनाती है। |
+| Zcash Foundation | स्वतंत्र गैर-लाभकारी संगठन, जो Zcash इकोसिस्टम को समर्थन देता है, डेवलपमेंट के लिए फ़ंड देता है और गोपनीयता को बढ़ावा देता है। |
+| Zcash नेटवर्क | नोड का पीयर-टू-पीयर नेटवर्क, जो लेनदेन को वैलिडेट करता है और ब्लॉकचेन का रखरखाव करता है। |
+| ZEC | Zcash का आधिकारिक मुद्रा कोड। |
+| Z3 स्टैक | वे तीन प्रोग्राम जो मिलकर zcashd की जगह लेते हैं: नोड के लिए Zebra, इंडेक्सिंग के लिए Zaino और वॉलेट के लिए Zallet। [Z3 स्टैक](/zcash-tech/z3-stack) |
+| Zerocash | अकादमिक प्रोटोकॉल (2014), जिस पर Zcash आधारित है। |
+| Zaino | एक इंडेक्सर, जो Zebra नोड से वॉलेट डेटा उपलब्ध कराता है। इसे Zingo Labs ने Rust में लिखा है। यह लाइट वॉलेट के लिए पहले zcashd द्वारा किए जाने वाले इंडेक्सिंग के काम को संभालता है। [Zaino](/zcash-tech/zaino) |
+| Zakura | स्केल के लिए बनाया गया एक अलग Zcash फुल नोड, जिसका नेतृत्व Sean Bowe और Dev Ojha करते हैं। यह तेज़ी से सिंक होता है, ब्लॉक को मूल रूप से प्रून करता है और ऐसे सॉफ़्टवेयर के लिए अपने ऊपर zcashd चला सकता है जो अब भी उस पर निर्भर है। [Zakura नोड](/zcash-tech/zakura-node) |
+| Zallet | वह वॉलेट जो zcashd वॉलेट की जगह लेता है। नए सिरे से शुरू करने के बजाय अपना मौजूदा `wallet.dat` इसमें ले जाएँ। [Zallet](/zcash-tech/zallet) और [Zallet क्विक रेफ़रेंस](/using-zcash/zallet-quick-reference-guide) |
+| Zebra | वह फुल नोड जो zcashd की जगह लेता है और जिसका रखरखाव Zcash Foundation करता है। अगर आपको वैलिडेटिंग नोड चाहिए, तो इसे चलाएँ। [Zebra फुल नोड](/zcash-tech/zebra-full-node) |
+| zcashd | मूल Zcash फुल नोड और वॉलेट, जिसे अब बंद कर दिया गया है। संस्करण 6.20.0 ने 18 जुलाई 2026 को ब्लॉक 3417100 पर खुद को बंद कर लिया और इसने कभी NU6.3 को सपोर्ट नहीं किया। इसके बजाय Z3 स्टैक या Zakura चलाएँ। [माइग्रेशन गाइड](/guides/migration-guide-zcashd-to-zebrad-zallet) |
+| ZIP | Zcash इम्प्रूवमेंट प्रपोज़ल — प्रोटोकॉल में बदलाव प्रस्तावित करने और उन्हें मंज़ूरी देने के लिए इस्तेमाल होने वाली कम्युनिटी गवर्नेंस प्रक्रिया। [ZIP रिपॉज़िटरी](https://github.com/zcash/zips) |
+| ZODL | Zcash ओपन डेवलपमेंट लैब। 2026 की शुरुआत में Josh Swihart और पूर्व Electric Coin Company इंजीनियरिंग टीम ने Bootstrap के साथ गवर्नेंस विवाद पर इस्तीफ़ा देने के बाद इस स्वतंत्र संगठन की स्थापना की। इसने मार्च 2026 में सीड फ़ंडिंग के रूप में $25 मिलियन से अधिक जुटाए और Zashi से नाम बदलकर रखे गए ZODL वॉलेट का रखरखाव करता है। [zodl.com](https://zodl.com) |
+| zk-SNARKs | ज़ीरो-नॉलेज सक्सिंक्ट नॉन-इंटरैक्टिव आर्ग्युमेंट्स ऑफ़ नॉलेज — वह क्रिप्टोग्राफ़ी जो Zcash के शील्डेड लेनदेन को शक्ति देती है। इससे कोई कथन (जैसे वैध खर्च) बिना किसी गुप्त जानकारी का खुलासा किए साबित किया जा सकता है। |
+| ZSA (Zcash शील्डेड एसेट्स) | उपयोगकर्ताओं द्वारा जारी किए गए टोकन, जिन्हें Zcash की शील्डेड गोपनीयता मिलती है। इससे ZEC के अलावा अन्य एसेट भी नेटवर्क पर निजी रूप से भेजे जा सकते हैं। यह [ZIP 226](https://zips.z.cash/zip-0226) में निर्दिष्ट है। यह NU7 ([ZIP 259](https://zips.z.cash/zip-0259)) का हिस्सा नहीं है और इसकी कोई सक्रियण तारीख़ नहीं है। |
 
 ---
 
-**अंतिम अद्यतन:** अक्टूबर 2026
-**योगदान करना चाहते हैं?** [GitHub पर इस पेज को संपादित करें](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/Zcash_Library.md)
+**अंतिम अपडेट:** अक्टूबर 2026
+**योगदान देना चाहते हैं?** [इस पेज को GitHub](https://github.com/ZecHub/zechub/edit/main/site/Glossary_and_FAQs/Zcash_Library.md) पर संपादित करें

@@ -2,72 +2,86 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Improvement Proposals
+# Zcash सुधार प्रस्ताव
 
 <img width="672" height="378" alt="1" src="/content-images/fbce4a28-585b-4caa-b306-4cf06bcb5977-0b61791008.webp" />
 
 
 
 # ZIP क्या है
-Zcash Improvement Proposal (ZIP) एक डिज़ाइन दस्तावेज़ है जो Zcash समुदाय को जानकारी प्रदान करता है, या Zcash अथवा उसकी प्रक्रियाओं या परिवेश के लिए किसी नई सुविधा का वर्णन करता है। ZIP में उस सुविधा का संक्षिप्त तकनीकी विनिर्देशन और उसके लिए तर्क होना चाहिए।
+Zcash सुधार प्रस्ताव (Improvement Proposal) (ZIP) एक डिज़ाइन दस्तावेज़ है, जो Zcash समुदाय को जानकारी देता है या Zcash के लिए किसी नई सुविधा, इसकी प्रक्रियाओं या परिवेश का वर्णन करता है। ZIP में सुविधा का संक्षिप्त तकनीकी विनिर्देश और उसके औचित्य का विवरण होना चाहिए।
 
-हमारा उद्देश्य है कि ZIPs नई सुविधाओं का प्रस्ताव रखने, किसी मुद्दे पर समुदाय की राय एकत्र करने, और Zcash में शामिल किए गए डिज़ाइन निर्णयों का दस्तावेज़ीकरण करने का प्राथमिक माध्यम बनें। ZIP के Owner(s) (आमतौर पर author(s)) समुदाय के भीतर सहमति बनाने और असहमति वाले विचारों का दस्तावेज़ीकरण करने के लिए ज़िम्मेदार होते हैं।
+हमारा इरादा है कि ZIP, नई सुविधाओं के प्रस्ताव रखने, किसी मुद्दे पर समुदाय की राय जुटाने और Zcash में लिए गए डिज़ाइन संबंधी निर्णयों का दस्तावेज़ीकरण करने का प्राथमिक माध्यम हो। ZIP के स्वामी (आमतौर पर लेखक) समुदाय के भीतर कंसेंसस बनाने और असहमति वाली राय का दस्तावेज़ीकरण करने के लिए ज़िम्मेदार हैं।
 
-क्योंकि ZIPs को एक versioned repository में text files के रूप में संधारित किया जाता है, उनका revision history फीचर प्रस्ताव का ऐतिहासिक अभिलेख होता है।
+चूँकि ZIP को संस्करण-नियंत्रित रिपॉज़िटरी में टेक्स्ट फ़ाइलों के रूप में रखा जाता है, इसलिए उनका संशोधन इतिहास प्रस्ताव की ऐतिहासिक जानकारी दर्ज करता है।
 
 -> [zips.z.cash](https://zips.z.cash)
 
 
 ## ZIP संपादक
 
-हर आने वाले ZIP को समीक्षा प्रक्रिया से गुजरना होता है। ZIP संपादकों का कार्य यह सुनिश्चित करना है कि किसी भी ZIP का प्रारूप और सामग्री उसमें किए गए terms, rationale और technical changes का पर्याप्त रूप से वर्णन करे। 
+आने वाले हर ZIP की समीक्षा प्रक्रिया से गुज़रना आवश्यक है। ZIP संपादकों का काम यह सुनिश्चित करना है कि हर ZIP में शर्तों, औचित्य और किए गए तकनीकी बदलावों का पर्याप्त वर्णन हो।
 
-```markdown
-* Jack Grigg, Kris Nuttycombe and Daira-Emma Hopwood associated with the ECC.
-* Conrado, and Arya, associated with the ZF.
-* Sam and Mark, associated with SL.
-```
+ZIP संपादकों की मौजूदा सूची [zips.z.cash](https://zips.z.cash) पर प्रकाशित है।
 
-## उल्लेखनीय वर्तमान ZIPs
+## उल्लेखनीय मौजूदा ZIP
 
-नीचे दी गई स्थितियाँ और शीर्षक 18 अगस्त 2026 को [zips.z.cash](https://zips.z.cash/#index-of-zips) पर ZIP index के आधार पर जाँचे गए थे। किसी ZIP की स्थिति समय के साथ बदलती रहती है, इसलिए index को ही सत्य का स्रोत मानें।
+ZIP की स्थिति समय के साथ बदलती रहती है, इसलिए सूची को प्रामाणिक स्रोत मानें।
 
-> Draft: [Transparent Zcash Extensions](https://zips.z.cash/zip-0222)
+> मसौदा: [ट्रांसपेरेंट (transparent) Zcash एक्सटेंशन](https://zips.z.cash/zip-0222)
 
-> Draft: [Zcash Shielded Assets का Transfer और Burn](https://zips.z.cash/zip-0226)
+> मसौदा: [Zcash शील्डेड (shielded) एसेट का हस्तांतरण और बर्न](https://zips.z.cash/zip-0226)
 
-> Draft: [Zcash Shielded Assets का Issuance](https://zips.z.cash/zip-0227)
+> मसौदा: [Zcash शील्डेड एसेट जारी करना](https://zips.z.cash/zip-0227)
 
-> Withdrawn: [Withdrawn Version 6 Transaction Format](https://zips.z.cash/zip-0230) — इसे ZIP 229 ने अप्रचलित कर दिया है, जो अब transaction version 6 को परिभाषित करता है। नीचे दी गई NU6.3 सूची देखें।
+> वापस लिया गया: [वर्ज़न 6 लेनदेन (transaction) प्रारूप वापस लिया गया](https://zips.z.cash/zip-0230) — ZIP 229 ने इसे अप्रचलित कर दिया है, जो अब लेनदेन के वर्ज़न 6 को परिभाषित करता है। नीचे दी गई NU6.3 सूची देखें।
 
-> Draft: [Transparent Zcash Extensions के लिए Transaction Identifier Digests और Signature Validation](https://zips.z.cash/zip-0245)
+> मसौदा: [ट्रांसपेरेंट Zcash एक्सटेंशन के लिए लेनदेन आइडेंटिफ़ायर डाइजेस्ट और सिग्नेचर (signature) वैलिडेशन](https://zips.z.cash/zip-0245)
 
-> Draft: [Standardized Memo Field Format](https://zips.z.cash/zip-0302)
+> मसौदा: [मानकीकृत मेमो फ़ील्ड प्रारूप](https://zips.z.cash/zip-0302)
 
-> Draft: [Sapling Address Signatures](https://zips.z.cash/zip-0304)
+> मसौदा: [Sapling एड्रेस (address) सिग्नेचर](https://zips.z.cash/zip-0304)
 
-> Draft: [Payment Detection के लिए Light Client Protocol](https://zips.z.cash/zip-0307)
+> मसौदा: [भुगतान का पता लगाने के लिए लाइट क्लाइंट (light client) प्रोटोकॉल](https://zips.z.cash/zip-0307)
 
-> Draft: [Sapling Viewing Keys के Security Properties](https://zips.z.cash/zip-0310)
+> मसौदा: [Sapling व्यूइंग की (viewing key) के सुरक्षा गुण](https://zips.z.cash/zip-0310)
 
-> Active: [ऐसे Address Type को परिभाषित करना जिसमें funds केवल Transparent Addresses से ही भेजे जा सकते हैं](https://zips.z.cash/zip-0320)
+> सक्रिय: [ऐसा एड्रेस प्रकार परिभाषित करना, जिस पर केवल ट्रांसपेरेंट एड्रेस से ही फ़ंड भेजे जा सकते हैं](https://zips.z.cash/zip-0320)
 
-> Draft: [Wallet.dat format](https://zips.z.cash/zip-0400)
+> मसौदा: [वॉलेट.dat प्रारूप](https://zips.z.cash/zip-0400)
 
-## NU6.3 (Ironwood) ZIPs
+## NU6.3 (Ironwood) ZIP
 
-NU6.3 का वर्णन ZIP 258 में किया गया है, साथ ही यहाँ सूचीबद्ध अतिरिक्त ZIPs के साथ। पूर्ण candidate set [ZIP index](https://zips.z.cash/#nu6-3-candidate-zips) पर प्रकाशित है।
+NU6.3 का वर्णन ZIP 258 में किया गया है, साथ ही यहाँ सूचीबद्ध अतिरिक्त ZIP का भी। सभी उम्मीदवार ZIP की सूची [ZIP इंडेक्स](https://zips.z.cash/#nu6-3-candidate-zips) पर प्रकाशित है।
 
-> Draft: [NU6.3 Network Upgrade का Deployment](https://zips.z.cash/zip-0258)
+> अंतिम: [NU6.3 नेटवर्क अपग्रेड (network upgrade) का परिनियोजन](https://zips.z.cash/zip-0258)
 
-> Draft: [Version 6 Transaction Format](https://zips.z.cash/zip-0229)
+> मसौदा: [वर्ज़न 6 लेनदेन प्रारूप](https://zips.z.cash/zip-0229)
 
-> Draft: [Orchard से Ironwood Migration](https://zips.z.cash/zip-0318)
+> मसौदा: [Orchard से Ironwood में माइग्रेशन](https://zips.z.cash/zip-0318)
 
-> Draft: [Wallets के लिए NU6.3 के Consequences](https://zips.z.cash/zip-0326)
+> मसौदा: [NU6.3 के वॉलेट पर प्रभाव](https://zips.z.cash/zip-0326)
 
-> Proposed: [Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005)
+> प्रस्तावित: [Ironwood क्वांटम रिकवरबिलिटी](https://zips.z.cash/zip-2005)
 
-> Reserved: [Orchard Pool में Transfers को सीमित करना](https://zips.z.cash/zip-2006)
+> आरक्षित: [Orchard पूल (pool) में ट्रांसफ़र सीमित करना](https://zips.z.cash/zip-2006)
 
-तीन पहले के ZIPs भी NU6.3 के लिए अद्यतन किए गए हैं: [ZIP 209](https://zips.z.cash/zip-0209), [ZIP 213](https://zips.z.cash/zip-0213) और [ZIP 317](https://zips.z.cash/zip-0317)।
+NU6.3 के लिए पहले के तीन ZIP भी अपडेट किए गए हैं: [ZIP 209](https://zips.z.cash/zip-0209), [ZIP 213](https://zips.z.cash/zip-0213) और [ZIP 317](https://zips.z.cash/zip-0317)।
+
+## ZIP रीडर
+
+[zipreader](https://zipreader.org/), Zcash सुधार प्रस्तावों के लिए एक अनौपचारिक एक्सप्लोरर है। इसमें प्रस्तुत ZIP, खुले पुल रिक्वेस्ट, कार्यान्वयन संदर्भ और नेटवर्क अपग्रेड की समय-सीमाएँ उपलब्ध हैं।
+
+## NU7 ZIP
+
+NU7 को [ZIP 259](https://zips.z.cash/zip-0259) के ज़रिए परिनियोजित किया गया है। इसमें ये ZIP सूचीबद्ध हैं:
+
+- [ZIP 207](https://zips.z.cash/zip-0207) संशोधन 2: फ़ंडिंग स्ट्रीम
+- [ZIP 214](https://zips.z.cash/zip-0214) संशोधन 3: Zcash डेवलपमेंट फ़ंड के लिए कंसेंसस (consensus) नियम
+- [ZIP 218](https://zips.z.cash/zip-0218): ब्लॉक (block) टार्गेट स्पेसिंग 25 सेकंड
+- [ZIP 235](https://zips.z.cash/zip-0235): लेनदेन शुल्क (fee) का 60% प्रचलन से हटाता है
+- [ZIP 237](https://zips.z.cash/zip-0237): नेटवर्क सस्टेनेबिलिटी मैकेनिज़्म
+- [ZIP 2003](https://zips.z.cash/zip-2003): वर्ज़न 4 के लेनदेन की अनुमति नहीं देता
+- [ZIP 2008](https://zips.z.cash/zip-2008): Zcash Community Grants फ़ंडिंग स्ट्रीम की एड्रेस सूची अपडेट करता है
+
+ZIP 259 में कहा गया है कि NU7, ZIP 233 या ZIP 234 को परिनियोजित नहीं करता और ZIP 226 या ZIP 227 को सूचीबद्ध नहीं करता, इसलिए [Zcash शील्डेड एसेट](/zcash-tech/zcash-shielded-assets) इसमें शामिल नहीं हैं। सक्रियण ब्लॉक के लिए [नेटवर्क अपग्रेड](/start-here/network-upgrades) देखें।

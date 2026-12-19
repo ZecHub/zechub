@@ -38,11 +38,12 @@
 // is an error, never a silent skip.
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import { join, relative } from "node:path";
+import { join, relative, sep } from "node:path";
+import { fileURLToPath } from "node:url";
 
 import { buildEquivalence, formsFor } from "../translation/lib/term-forms.mjs";
 
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const config = JSON.parse(
   readFileSync(join(root, "translation/protected-terms.json"), "utf8"),
 );
@@ -148,7 +149,8 @@ for (const translatedAbs of walk(translationsDir)) {
 
   const source = readFileSync(sourceAbs, "utf8");
   const translated = readFileSync(translatedAbs, "utf8");
-  const translatedRel = relative(root, translatedAbs);
+  // Git paths use forward slashes even when filesystem paths are native Windows paths.
+  const translatedRel = relative(root, translatedAbs).split(sep).join("/");
   checked += 1;
 
   for (const term of terms) {
@@ -307,8 +309,24 @@ function classify(v) {
   return changedTranslations.has(v.translatedRel) ? "introduced" : "stale-source";
 }
 
+// Pages whose served English is a frontend editorial rewrite
+// (translation/override-pages.txt) condense the raw source, so a protected
+// term absent from the rewrite is expected drift, not a defect: file it as
+// stale-source (notice), not introduced (blocking).
+let overridePages = new Set();
+{
+  const ovl = join(root, "translation/override-pages.txt");
+  if (existsSync(ovl))
+    overridePages = new Set(readFileSync(ovl, "utf8").split("\n")
+      .filter((l) => l.trim() && !l.trim().startsWith("#")).map((l) => l.trim()));
+}
 const buckets = { introduced: [], "stale-source": [], "pre-existing": [] };
-for (const v of violations) buckets[classify(v)].push(v);
+for (const v of violations) {
+  let cls = classify(v);
+  if (cls === "introduced" && overridePages.has(v.translatedRel.replace(/^translations\/[a-z]{2,3}\/site\//, "")))
+    cls = "stale-source";
+  buckets[cls].push(v);
+}
 
 for (const v of buckets.introduced) {
   console.error(`${v.translatedRel}: missing protected term "${v.term}"`);

@@ -1,105 +1,63 @@
 # Zero to Zero Knowledge：助记词 [Mnemonic Seed Phrases]
 
-**系列：** Zero to Zero Knowledge
+**系列：** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-助记词支撑着加密货币最重要的方面之一——**自托管 [self-custody]**。  
-今天我们将了解助记词如何生成并在钱包中使用。
+助记词 [mnemonic seed phrase]，也称为恢复短语 [recovery phrase]，是一组对秘密进行编码的单词，钱包 [wallet] 根据该秘密派生出所有密钥。任何持有这组单词的人都能控制资金，因此它是自我托管的基础。本页将介绍助记词如何生成、如何转换为密钥和地址，以及如何安全地保管。
 
----
+## 什么是助记词
 
-## 什么是助记词？
+大多数钱包遵循 **BIP-39** 标准。助记词从称为熵 [entropy] 的随机数据开始。熵越多，助记词就越安全：
 
-恢复短语 [Recovery Phrases] 由 **BIP-39** 规范定义，这是如今最常用的恢复短语类型。
+| 熵 | 校验和 | 单词数 |
+|---|---|---|
+| 128 位 | 4 位 | 12 |
+| 256 位 | 8 位 | 24 |
 
-恢复短语的创建始于生成**随机性 [randomness]**。熵 [entropy] 越多，安全性越高。对于大多数用户而言，**128 位**熵被认为已经足够。
+BIP-39 还定义了介于两者之间的长度。许多 Zcash 钱包使用 24 个单词；请查看你的钱包，确认它生成的助记词长度。
 
-![Seed phrase concept](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## 如何生成 12 个单词的助记词
 
-根据初始熵的长度，恢复短语将由 **12 至 24 个单词**组成。
+1. **生成熵。** 钱包从安全的随机源生成 128 位数据。
+2. **添加校验和。** 钱包使用 SHA-256 对熵进行哈希，并附加哈希值的前 4 位。校验和可帮助钱包在恢复时检测出大多数输入错误。
+3. **拆分为 11 位分组。** 132 位数据（128 + 4）被拆分为 12 组，每组 11 位。
+4. **映射为单词。** 每组对应一个 0 到 2047 之间的数字，该数字用于从恰好包含 2,048 个单词的 BIP-39 词表中选出一个单词。词表有多种语言版本。
 
----
+最终得到一组可读的单词，可以将其抄写下来，并在需要时重新输入。
 
-## 分步说明：12 词助记词如何生成
+## 从助记词到种子，再到地址
 
-### 1. 生成熵
-我们首先生成 **128 位**熵。
+1. **助记词转换为种子。** BIP-39 使用 PBKDF2（HMAC-SHA512，迭代 2,048 轮）将助记词扩展为 64 字节（512 位）的种子。还可以混入可选的密码短语；不同的密码短语会生成完全不同的钱包。
+2. **种子转换为主密钥。** 对于 Zcash，ZIP 32 使用 BLAKE2b 从种子派生出主密钥和链码。链码使钱包能够按层级派生子密钥。
+3. **密钥转换为地址。** 钱包根据每个花费密钥 [spending key] 派生出相应的 viewing keys，以及所需数量的支付地址 [payment addresses]。
 
-### 2. 添加校验和 [Checksum]
-我们使用 **SHA256** 对熵进行哈希。该哈希值的前几位将成为校验和。  
-这为我们的熵提供了唯一的指纹。
+密钥生成是确定性的：相同的助记词始终会以相同顺序生成相同的密钥。这使得用户可以在任何兼容的钱包中恢复钱包。
 
-![Entropy + Checksum diagram](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Zcash 专属功能
 
-### 3. 拆分为 11 位块
-总共 132 位（128 位熵 + 4 位校验和）被拆分为每个 11 位的块。
+ZIP 32 为 Zcash 的屏蔽池定义了分层密钥派生方式。由于密钥是以树状结构派生的，因此可以分别委托树中部分区域的**查看**和**花费**权限，而无需暴露主种子。钱包从花费密钥派生出：
 
-### 4. 映射到词表 [Wordlist]
-每个 11 位序列都会被转换为十进制数字（0-2047）。  
-BIP-39 词表恰好包含 **2048 个单词**（英语、西班牙语、中文等）。
+- **完整 viewing key**，可查看收到和发出的交易，
+- **接收 viewing key**，只能查看收到的交易，
+- 一组用于 Sapling 和 Orchard 池的**支付地址**。
 
-这些数字用于在词表中找到对应的单词。
+钱包还会为自身操作派生*内部*地址，例如用于接收找零或自动屏蔽透明资金的地址。这些地址与提供给付款方的地址分开。
 
-![Word mapping example](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## 钱包生日
 
-**结果：** 我们现在拥有了一条安全、可供人类阅读的 12 词恢复短语！
+Zcash 钱包必须扫描 blockchain 才能找到你的 note。**生日高度**是创建钱包时所在的区块。请将其与助记词一同保存：使用正确的生日高度恢复钱包，可以避免扫描整条链；如果设置的生日高度过晚，则可能会遗漏资金。
 
----
+## 安全保管助记词
 
-## 从恢复短语 -> 种子 [Seed] -> 支付地址 [Payment Addresses]
+- **抄写在纸上或金属片上**，并离线存放在多个安全地点。
+- **绝不要分享助记词**、将其输入网站或通过消息发送。任何钱包团队或客服人员都不需要它。
+- **绝不要将助记词存储在**照片、备忘录应用或云存储中。
+- **测试备份**：在依赖备份之前，先用少量资金恢复到一个新钱包。
+- **单独保护密码短语**（如果你使用了密码短语）；一旦丢失，就会失去资金。
 
-钱包可以使用恢复短语生成密钥，以创建支付地址和不同的钱包账户。
+## 延伸阅读
 
-所生成的密钥是**确定性的 [deterministic]**——相同的输入始终产生相同的输出。
-
-### 种子生成
-钱包种子通过**密钥派生函数 [Key Derivation Function (KDF)]**从助记词派生而来：
-
-- 在 **Bitcoin** 中：PBKDF2  
-- 在 **Zcash** 中：Blake2b-256/512
-
-这会生成一个 **64 字节（512 位）**种子。
-
-![Seed to master keys](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### 主密钥 [Master Keys]
-种子被拆分为两个 32 字节序列：
-- **主花费密钥 [Master Spending Key]**
-- **主链代码 [Master Chain Code]**
-
-这些密钥用于**分层确定性 [Hierarchical Deterministic (HD)] 钱包**中的子密钥派生。
-
----
-
-## Zcash 特有功能（ZIP-32）
-
-在 Zcash 中，可以在不危及主种子的情况下，为子树独立委托**查看权限 [viewing authority]**或**花费权限 [spending authority]**。
-
-**ZIP-32** 定义了适配 Zcash 隐私功能的分层确定性密钥生成标准。
-
-我们从**扩展花费密钥 [Expanded Spending Key]**派生出：
-- Full Viewing Key
-- Incoming Viewing Key
-- 一组支付地址
-
-不同的派生机制会生成适合提供给发送者、可跨屏蔽池使用的外部地址（Sapling 和 Orchard）。
-
-![Zcash key derivation hierarchy](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash 还支持用于自动屏蔽等钱包操作的**内部地址 [internal addresses]**。
-
----
-
-## 资源
-
-- [ZIP-32：屏蔽分层确定性钱包](https://zips.z.cash/zip-0032)  
-- [Zcash 协议规范（NU5）](https://zips.z.cash/protocol/protocol.pdf)  
-- [默认屏蔽钱包概览](https://zechub.wiki)
-
----
-
-**由 ZecHub（@ZecHub）发布的原始帖子**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*本页面根据 Zero to Zero Knowledge 的原始帖子为 ZecHub wiki 编写。*
+- [ZIP 32：屏蔽分层确定性钱包](https://zips.z.cash/zip-0032)
+- [Zcash 协议规范](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39：用于生成确定性密钥的助记码](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [恢复资金](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)：完整系列

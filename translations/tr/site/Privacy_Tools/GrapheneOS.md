@@ -1,123 +1,65 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/GrapheneOS.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Graphene OS
 
-## Özet
+# GrapheneOS
 
-- **GrapheneOS**, günlük Android uygulamalarıyla tam uyumlu, gizlilik ve güvenliğe odaklanan kâr amacı gütmeyen, açık kaynaklı bir mobil işletim sistemidir
-- Temel güçlü yönleri: güçlendirilmiş uygulama sandbox’ı, bellek güvenli kod ve istismar azaltımları, donanım destekli doğrulanmış önyükleme, ayrıntılı izinler ve cihaz kilitliyken USB-C bağlantı noktası koruması
-- Kurulum, resmî **WebUSB yükleyicisi** (çoğu kullanıcı için önerilir) veya teknik kullanıcılar için **komut satırı yöntemi** aracılığıyla yapılır
-- Bir Zcash kullanıcısı için mobil kendi saklama konusunda güçlü bir temel sunar: bakımı yapılan bir shielded wallet ve standart OPSEC alışkanlıklarıyla eşleştirin
+GrapheneOS, gizlilik ve güvenliğe odaklanan, kâr amacı gütmeyen, açık kaynaklı bir mobil işletim sistemidir. Gündelik Android uygulamalarını çalıştırır, ancak saldırganların hedef aldığı bölümleri (uygulama sanal alanı, istismar önlemleri ve izin modeli) güçlendirirken telefonu kullanmayı zorlaştırmaz. Bir Zcash kullanıcısı için güçlü bir mobil öz saklama (self-custody) temelidir: Sistemi, güncel tutulan korumalı bir cüzdanla ve iyi operasyonel alışkanlıklarla birlikte kullanın.
 
-GrapheneOS, Android uygulamalarıyla uyumluluğu korurken mobil cihazlarda gizliliği ve güvenliği artırmaya adanmış, kâr amacı gütmeyen, açık kaynaklı bir projedir. Bu işletim sistemi, özellikle sandboxing, istismar azaltımları ve izin modelinin iyileştirilmesine odaklanarak gizlilik ve güvenlik teknolojilerini geliştirmeye büyük önem verir. 2014 yılında **CopperheadOS** adıyla doğan proje, o zamandan beri dijital gizliliğinizin ve güvenliğinizin güçlü koruyucusuna dönüşmüştür.
+> **Desteklenen cihazlar.** GrapheneOS yalnızca desteklenen Google Pixel telefonlara yüklenir. Motorola, MWC 2026'da GrapheneOS Foundation ile bir ortaklık duyurdu ([Android Authority](https://www.androidauthority.com/grapheneos-motorola-partnership-announced-3645710)), ancak henüz hiçbir telefonun adı açıklanmadı. Cihaz satın almadan önce güncel liste için [resmî yükleme sayfasını](https://grapheneos.org/install/web) kontrol edin.
 
-GrapheneOS’in temel amacı, kullanıcı deneyimini olumsuz etkilemeden uygulama sandbox’ı gibi güvenlik sınırlarını güçlendirmektir. 
+## Neler sunuyor?
 
-GrapheneOS, Ağ izinleri, Sensör izinleri veya cihaz kilitliyken geçerli kısıtlamalar (USB çevre birimleri, kamera erişimi ve hızlı ayarlar kutucukları gibi unsurları kapsayan) gibi belirli özellikler için çeşitli anahtarlar sunabilir. Buna ek olarak, kullanıcıya yönelik daha gelişmiş gizlilik ve güvenlik özellikleri, kullanıcı dostu bir deneyimi koruyacak şekilde özenle tasarlanmıştır; her biri kendi kullanıcı arayüzü iyileştirmeleriyle gelir.
+- **Güçlendirilmiş uygulama sanal alanı.** Uygulamalar, stok Android sürümüne kıyasla birbirinden daha sıkı biçimde yalıtılır; bu da güvenliği ihlal edilmiş bir uygulamanın erişebileceklerini sınırlar.
+- **İstismar önlemleri.** Bellek güvenliğini güçlendiren ve derleyici tabanlı korumalar, yaygın güvenlik açıkları sınıflarının riskini azaltır.
+- **Doğrulanmış önyükleme (verified boot).** Donanım destekli anahtarlar, telefonun işletim sisteminde oynama yapılmadığını denetlemesini sağlar.
+- **Ayrıntılı izinler.** Her uygulamanın nereye erişebileceğini kontrol edebilirsiniz. Buna uygulama başına Ağ ve Sensörler izinleri de dahildir; gizlilik gösterge paneli ise uygulamaların hangi izinleri kullandığını gösterir.
+- **USB bağlantı noktası koruması.** Telefon kilitliyken USB bağlantı noktasına erişim kısıtlanır; böylece adli bilişim incelemeleri ve kablo üzerinden yapılan saldırılarda sık kullanılan bir yol engellenir.
+- **Varsayılan olarak Şifreleme.** Cihaz depolama alanı kutudan çıktığı hâliyle şifrelenmiştir.
+- **Hızlı güvenlik güncellemeleri.** Yamalar düzenli olarak yayımlanır; böylece en yeni korumalara yakın kalırsınız.
+- **Güçlendirilmiş tarayıcı ve önceden yüklenmiş az sayıda uygulama.** Varsayılan tarayıcı Vanadium, güvenlik ve izleme karşıtı koruma için tasarlanmıştır. Saldırı yüzeyini küçük tutmak amacıyla sisteme çok az yazılım yüklenmiş olarak gelir.
 
-## **GrapheneOS’in Özellikleri**
+## GrapheneOS uygulamasını yükleyin
 
-**Güvenlik Güçlendirmesi** GrapheneOS, yaygın güvenlik açıklarını azaltmak için bellek güvenli programlama dilleri ve derleyici tabanlı güvenlik özellikleri gibi kapsamlı güvenlik geliştirmeleri içerir.
+Yalnızca resmî yükleme kılavuzlarını kullanın. Desteklenen 2 yöntem vardır:
 
-**Sandboxing** Uygulamaları birbirinden izole etmek için uygulama sandboxing’ini güçlendirir ve olası saldırı vektörlerini sınırlar.
+| Yöntem | Kimler için uygun? | Kılavuz |
+| --- | --- | --- |
+| WebUSB yükleyicisi | Çoğu kişi; desteklenen bir tarayıcıda çalışır | [Web üzerinden yükleme kılavuzu](https://grapheneos.org/install/web) |
+| Komut satırı | Tam kontrol isteyen teknik kullanıcılar | [Komut satırı yükleme kılavuzu](https://grapheneos.org/install/cli) |
 
-**Verified Boot** GrapheneOS, işletim sisteminin bütünlüğünü sağlamak için donanım destekli anahtarlar ve doğrulanabilir bir açılış süreci kullanır.
+Her iki yöntem için de desteklenen bir Pixel, bir USB kablosu (A veya C) ve bilgisayarda yeterli boş depolama alanı gerekir. Desteklenen işletim sistemleri ve tarayıcıların listesi her sürümde değişir; bu nedenle buradaki bir kopyaya güvenmek yerine resmî sayfadaki ön koşulları okuyun ([Web](https://grapheneos.org/install/web#prerequisites), [komut satırı](https://grapheneos.org/install/cli#prerequisites)). Komut satırı yöntemi, bu konuda rahat değilseniz önerilmez.
 
-**Geliştirilmiş İzinler** Kullanıcılara uygulama izinleri üzerinde daha iyi kontrol sağlar ve uygulamaların hangi verilere erişebileceğini ayrıntılı biçimde yönetmelerine olanak tanır.
+## İyi alışkanlıklar
 
-**Gizlilik Paneli** Kullanıcılar, uygulama davranışını bir gizlilik paneli üzerinden izleyip kontrol edebilir; bu da veri kullanımı konusunda şeffaflık sağlar.
+**Cihaz**
 
-**Yerleşik Güvenlik Güncellemeleri** GrapheneOS, zamanında güvenlik güncellemeleri sunarak kullanıcıların güvenlik açıklarına karşı en güncel korumaya sahip olmasını sağlar.
+- İşletim sistemini güncel tutun ve güçlü, benzersiz bir PIN veya parola belirleyin.
+- Telefonu kilitsiz bırakmak yerine güvenli bir kilit ekranı kullanın.
+- Telefonun kaybolması veya hasar görmesi ihtimaline karşı düzenli yedek alın.
+- Yükleyicinin gerektirdiğinin ötesinde telefonu rootlamayın veya önyükleyici kilidini açmayın; bunlar yukarıdaki korumaları zayıflatır.
 
-**Güçlü Şifreleme** Varsayılan olarak tam disk şifrelemesi kullanır ve cihazda depolanan verileri korur.
+**Uygulamalar ve hesaplar**
 
-**Geliştirilmiş Tarayıcı Güvenliği** Varsayılan tarayıcı, izlemeye karşı koruma da dahil olmak üzere artırılmış güvenlik için yapılandırılmıştır.
+- Her uygulamaya yalnızca ihtiyaç duyduğu izinleri verin ve izinleri zaman zaman gözden geçirin.
+- Uygulamaları doğrulayabileceğiniz kaynaklardan yükleyin; artık kullanmadıklarınızı veya güvenmediklerinizi kaldırın.
+- Çevrimiçi hesaplarınızda iki faktörlü kimlik doğrulamayı etkinleştirin; en güçlü seçenek [donanım güvenlik anahtarı](/privacy-tools/2fa-hardware-devices) kullanmaktır.
+- Varsayılan ayarları gözden geçirin ve gizlilik tercihlerinize uyacak şekilde düzenleyin.
 
-**Minimum Ön Yüklü Uygulama** GrapheneOS, minimum sayıda ön yüklü uygulamayla gelir; bu da olası güvenlik ve gizlilik risklerini azaltır.
+**Ağ ve konum**
 
-**USB Düşmanca Port Koruması** Cihaz kilitliyken USB bağlantı noktaları üzerinden cihaza yetkisiz erişime karşı koruma sunar.
+- Halka açık Wi-Fi kullanırken dikkatli olun ve gerektiğinde VPN kullanın.
+- Konum erişimini uygulama bazında sınırlandırın.
+- İstenmeyen bağlantıları ve ekleri olası oltalama girişimleri olarak değerlendirin.
 
-**Kötü Amaçlı Yazılım Karşıtı Korumalar** GrapheneOS, bilinen kötü amaçlı yazılımları tespit etmeye ve önlemeye yönelik özellikler içerir.
+**Topluluk**
 
-**Gizlilik Odaklıdır** İşletim sistemi, veri toplama ve veri açığa çıkmasını en aza indirecek şekilde kullanıcı gizliliğine güçlü bir vurgu yapılarak tasarlanmıştır.
-
-**Açık Kaynak** Güvenliği geliştirmek için şeffaflığa ve topluluk katkılarına imkân tanıyan açık kaynaklı bir projedir.
-
-**Özelleştirilebilir Güvenlik Politikaları** Kullanıcılar, çeşitli güvenlik politikalarını kendi tercihlerine göre özelleştirebilir.
-
-**Uyumluluk** GrapheneOS, Android uygulamalarıyla uyumluluğu korumaya çalışır; böylece kullanıcılar gelişmiş güvenlik ve gizlilik özelliklerinden faydalanırken favori uygulamalarını kullanmaya devam edebilir.
-
-## **GrapheneOS Kurulumu**
-
-En iyi uygulamalar bölümünde belirtildiği gibi, önerilen resmî kurulum kılavuzunun kullanılması tavsiye edilir. GrapheneOS’i kurmanın iki yöntemi vardır: ya [WebUSB tabanlı yükleyiciyi](https://grapheneos.org/install/web) kullanmak ya da [komut satırı kurulum kılavuzunu](https://grapheneos.org/install/cli) takip etmek.
-
-**Web USB Tabanlı Kurulum** GrapheneOS’i Web yükleyici yöntemiyle kurmak için genellikle aşağıdaki materyal ve kaynaklara ihtiyacınız olacaktır:
-
-- 2 GB boş bellek ve 32 GB boş depolama alanı.
-- USB Kablosu (A veya C)
-- Desteklenen İşletim Sistemleri : Windows 10, Windows 11, macOS Big Sur (11 - 13), Arch Linux, Debian (10 - 12), Ubuntu (22.04, 22.10 ve 23.04), ChromeOS, GrapheneOS, Google Android (stok Pixel OS)
-- Desteklenen Tarayıcılar: Chromium (Ubuntu ile desteklenmez), Vanadium (GrapheneOS), Google Chrome, Microsoft Edge, Brave Browser.
-
-Aşağıdaki bağlantıdan kurulum kılavuzuna göz atın ve kurulum sürecini takip edin
-
-[GrapheneOS Web Kurulum Kılavuzu](https://grapheneos.org/install/web#prerequisites)
-
-**Komut Satırı kurulumu** Komut satırı kurulumu, teknik açıdan yatkın olmayan kullanıcılar için önerilmez ve aşağıdaki araçlar ile kaynaklar Komut Satırı Kurulumu için gereklidir;
-
-- En az 2 GB boş belleğiniz ve 32 GB boş depolama alanınız olmalıdır
-- USB Kablosu (A veya C)
-- Desteklenen İşletim Sistemleri Windows 10 Windows 11 macOS Big Sur (11) macOS Monterey (12) macOS Ventura (13) Arch Linux Debian 10 (buster) Debian 11 (bullseye) Debian 12 (bookworm) Ubuntu 20.04 LTS Ubuntu 22.04 LTS Ubuntu 22.10 Ubuntu 23.04
-- Android, ChromeOS veya GrapheneOS üzerinden Web Installer
-
-Aşağıdaki bağlantıdan kurulum kılavuzuna göz atın ve kurulum sürecini takip edin 
-
-[Komut Satırı Kurulumu](https://grapheneos.org/install/cli#prerequisites)
-
-## **En İyi Uygulamalar**
-
-**İşletim Sistemini Güncel Tutun** En son güvenlik yamalarına ve geliştirmelere sahip olduğunuzdan emin olmak için GrapheneOS’i düzenli olarak güncelleyin.
-
-**Güçlü Parolalar Kullanın** Yetkisiz erişimi önlemek için cihaz şifrelemesi ve uygulama girişleri için güçlü, benzersiz parolalar belirleyin.
-
-**Uygulama İzinleri** Uygulama izinlerini dikkatle gözden geçirin ve yönetin; her uygulamanın çalışması için yalnızca gerekli olan izinleri verin.
-
-**Düzenli Yedeklemeler** Cihaz kaybı veya veri bozulması durumunda verilerinizi korumak için düzenli yedeklemeler yapın.
-
-**Depolamayı Şifreleyin** Varsayılan olarak etkin değilse, cihaz kaybolur veya çalınırsa verilerinizi korumak için cihaz depolamanızı şifreleyin.
-
-**Güvenli Kilit Ekranı** Yetkisiz erişimi önlemek için PIN, parola veya biyometrik kimlik doğrulama gibi güvenli bir kilit ekranı kullanın.
-
-**Android Cihazınızı Root Etmekten Kaçının** Root işlemi yapmaktan veya bootloader kilidini açmaktan kaçının; çünkü bu, cihaz güvenliğini zayıflatabilir.
-
-**Uygulama Kaynaklarını Doğrulayın** Kötü amaçlı yazılım yüklemekten kaçınmak için uygulamaların ve kaynaklarının gerçekliğini doğrulayın.
-
-**Gizlilik Odaklı Bir Tarayıcı Kurun** Güvenli gezinme için Brave browser, Firefox veya Bromite gibi gizlilik odaklı bir tarayıcı kullanmayı değerlendirin.
-
-**Uygulamaları Düzenli Olarak Denetleyin** Saldırı yüzeyini azaltmak için artık kullanmadığınız veya güvenmediğiniz uygulamaları periyodik olarak gözden geçirin ve kaldırın.
-
-**İki Faktörlü Kimlik Doğrulamayı (2FA) Etkinleştirin** Ekstra bir güvenlik katmanı eklemek için çevrimiçi hesaplarınızda 2FA’yı etkinleştirin.
-
-**Halka Açık Wi-Fi’dan Kaçının** Herkese açık Wi-Fi ağlarına bağlanırken dikkatli olun; çünkü bunlar daha az güvenli olabilir. Gerektiğinde bir VPN kullanın.
-
-**Konum Verileri Konusunda Dikkatli Olun** Uygulamalar için konum takibini sınırlayın ve gizliliğe önem veriyorsanız bir konum yanıltma aracı kullanmayı değerlendirin.
-
-**Bilinmeyen Bağlantı ve Eklerden Kaçının** İstenmeyen bağlantılara ve e-posta eklerine karşı dikkatli olun; bunlar phishing girişimleri veya kötü amaçlı yazılım olabilir.
-
-**Varsayılan Ayarları Gözden Geçirin** Varsayılan ayarları dikkatlice inceleyin ve gizlilik tercihlerinize uyacak şekilde düzenleyin.
-
-**Topluluk Desteği** İpuçları, güncellemeler ve güvenlik tavsiyeleri için GrapheneOS topluluğu ve forumlarıyla etkileşim kurun. Ek iletişim yollarını keşfetmek için [buraya](https://grapheneos.org/contact) tıklayarak ekiple iletişime geçebilir ve güncel kalabilirsiniz.
-
-**Resmî Kurulum Yöntemini Kullanın** GrapheneOS, resmî olarak desteklenen iki kurulum yöntemi sunar. Kullanıcılar, çoğu kişi için önerilen WebUSB tabanlı yükleyiciyi tercih edebilir ya da teknik açıdan daha yetkin kullanıcılara uygun olan komut satırı kurulum kılavuzunu takip edebilir.
-
-## **Sonuç**
-
-Özünde GrapheneOS, kullanıcı gizliliğini ve güvenliğini önceliklendiren alternatif bir mobil işletim sistemi sunmayı amaçlar; böylece kullanıcılarına dijital yaşamları üzerinde daha fazla kontrol sağlarken güvendikleri uygulamalarla uyumluluk da sunar. Gizlilik ve güvenlik kaygılarının son derece önemli olduğu bir çağda, mobil cihaz güvenliği ve gizliliği için yüksek bir standart belirlemeyi hedefleyen bir projedir.
+- Güncellemeler ve güvenlik önerileri için en iyi kaynak GrapheneOS ekibi ve forumudur: [ekiple iletişime geçin](https://grapheneos.org/contact).
 
 ## İlgili sayfalar
 
-- [Güvenli Mesajlaşma Uygulamaları](Secure_Messengers.md) — güçlendirilmiş bir cihazda özel iletişim
-- [PGP Şifreleme](PGP_Encryption.md) — şifrelenmiş e-posta ve dosya alışverişi
-- [VPN ve DVPN](VPN_and_DVPN.md) — mobilde ağ katmanı gizliliği
-- [Web Tarayıcıları](Web_Browsers.md) — mobil tarayıcı seçimi ve güçlendirilmesi
+- [Güvenli Mesajlaşma](/privacy-tools/secure-messengers): Güçlendirilmiş bir cihazda özel iletişim
+- [PGP ile Şifreleme](/privacy-tools/pgp-encryption): Şifrelenmiş e-posta ve dosya alışverişi
+- [VPN ve DVPN](/privacy-tools/vpn-and-dvpn): Mobil cihazlarda ağ katmanı gizliliği
+- [Web Tarayıcıları](/privacy-tools/web-browsers): Mobil tarayıcı seçme ve güvenli hâle getirme

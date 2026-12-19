@@ -1,99 +1,122 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Blossom.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="ページを編集"/>
 </a>
 
 # Blossom
 
-> Blossom は、Zcash のメインネットでブロック653,600（UTC 2019年12月11日）に稼働を開始しました。
+Blossomにより、Zcashのブロックの生成間隔は約半分になりましたが、ネットワークが時間あたりに生成するZECの量は変わりませんでした。2019年12月11日（UTC）、ブロック高653,600でメインネットが稼働を開始しました。
 
-ここで学べること：Blossomが、ネットワークが時間の経過とともに生成するZECの量を変えずに、Zcashのブロックを約2倍速く到着させた仕組みです。
+> **歴史的記録。** このページでは、Blossomが2019年12月11日に有効化された時点での内容を説明しています。その後のネットワークアップグレードによって、これらのルールが変更されている場合があります。現在の状態については、[ネットワークアップグレード](/start-here/network-upgrades)をご覧ください。
 
-Blossomは、Zcashの[ネットワークアップグレード（network upgrade）](../start-here/network-upgrades)です。[ZIP 206](https://zips.z.cash/zip-0206)によって導入され、その主要なコンセンサス（consensus）の変更は[ZIP 208](https://zips.z.cash/zip-0208)で定義されています。Blossomはスケーラビリティのアップグレードでした。ブロック間の目標時間を150秒から75秒に短縮し、ブロックが約2倍の頻度で到着するようにしました。Electric Coin CompanyがBlossomを主導し、発表しました。
+## 概要
 
-これが重要である理由。ZECを送信すると、ネットワークがブロック内でそれを確認するまで待つ必要があります。ブロックが遅ければ、待ち時間も長くなります。Blossom以前は、新しいブロックは約150秒ごとに生成されることが想定されていました。Blossomはこの目標を半分の75秒にしたため、確認がより早くなり、チェーン（chain）は同じ時間内により多くのトランザクション（transaction）を処理できるようになりました。これは、より多くのZECを生成したり、将来の半減期（halving）の時期をずらしたりすることなく実現されました。
+| | Blossom以前 | Blossom以降 |
+|---|---|---|
+| **ブロック間の目標時間** | 150秒 | 75秒 |
+| **ブロック報酬** | 全額 | 半減 |
+| **半減期の間隔** | 840,000ブロック | 1,680,000ブロック |
+| **単位時間あたりに生成されるZEC** | 変更なし | 変更なし |
 
-## より高速なブロック
+BlossomはZcashの[ネットワークアップグレード](../start-here/network-upgrades)であり、[ZIP 206](https://zips.z.cash/zip-0206)によって展開されました。主なコンセンサス変更は[ZIP 208](https://zips.z.cash/zip-0208)で定義されています。Electric Coin Companyが主導し、発表しました。
 
-Blossomの中核となる変更は単純です。Zcashの目標ブロック間隔、すなわちネットワークが1つのブロックから次のブロックまでに目指す時間は、150秒から75秒へ短縮されました（[ZIP 208](https://zips.z.cash/zip-0208)）。ブロックはCorrected from 証明 per reviewer request of workによって見つかるため、実際の間隔は変動しますが、ネットワークは150秒ごとではなく約75秒ごとにブロックを生成することを目指すようになりました。
+## 重要性
 
-これにより、次の2点が生じます。
+ZECを送信すると、ブロックによって承認されるまで待つ必要があります。Blossomにより、最初の承認までの予想待ち時間は半分になり、同じ時間内にチェーンが処理できるトランザクション数が増えました。新たに生成されるZECの量を増やすことも、今後の半減期のタイミングを変えることもありませんでした。
 
-1. ブロックは約2倍の頻度で到着するため、チェーンは単位時間あたりおよそ2倍のトランザクションを処理できます。
-2. 次のブロックを待つ時間が短くなるため、トランザクションの最初の確認をより早く得られます。
+## ブロック生成の高速化
+
+目標ブロック間隔とは、ネットワークがブロックと次のブロックの間に目指す時間です。Blossomにより、これが150秒から75秒に短縮されました（[ZIP 208](https://zips.z.cash/zip-0208)）。ブロックはプルーフ・オブ・ワーク（proof of work）によって生成されるため、実際の間隔にはばらつきがありますが、現在は約75秒ごとに1ブロックを目指しています。
+
+これにより、2つの効果が得られます。
+
+1. **処理能力の向上。** ブロックの生成頻度が約2倍になり、チェーンが単位時間あたりに処理できるトランザクション数もおよそ2倍になります。
+2. **最初の承認までの時間短縮。** 次のブロックを待つ時間が短くなります。
 
 ![Before Blossom the block target was 150 seconds with slower confirmations and lower throughput. After Blossom the target is 75 seconds with faster confirmations and roughly double the throughput](/content-images/blossom-block-spacing-50b6bfbacc.webp)
 
-## 発行量を一定に保つ
+## 発行量の安定維持
 
-ブロックの高速化には疑問が生じます。Zcashによってブロック数が2倍になり、各ブロックが同じ報酬を支払い続けた場合、ネットワークはZECを2倍の速さで生成することになります。Blossomはこれを回避します。ブロックごとの報酬を半分にし、ブロック報酬の半減期間隔を840,000ブロックから1,680,000ブロックへ2倍にしました（[ZIP 208](https://zips.z.cash/zip-0208)）。ブロック数が2倍になっても、それぞれの支払い額が半分であれば、単位時間あたりに生成されるZECの量は同じになります。総供給スケジュールと、実時間で測定した将来の半減期の時期は変わりませんでした。
+ブロック生成が速くなると、次の疑問が生じます。Zcashによってブロック数が2倍になり、各ブロックの報酬が変わらなければ、ネットワークはZECを2倍の速さで生成することになります。Blossomでは、2つの方法でこれを防いでいます。
+
+1. ブロックごとの報酬を**半減**しました。
+2. 半減期の間隔を840,000ブロックから1,680,000ブロックに**倍増**しました（[ZIP 208](https://zips.z.cash/zip-0208)）。
+
+ブロック数が2倍になり、各ブロックの報酬が半分になれば、単位時間あたりのZECは変わりません。供給スケジュールと、実時間で見た今後の半減期のタイミングも変わりませんでした。
 
 ![How Blossom keeps issuance steady: 75 second blocks arrive twice as often, the per-block reward is halved, the halving interval is doubled, so total emission over time stays the same](/content-images/blossom-emission-balance-f2443e29ab.webp)
 
 ## 必須のアップグレード
 
-Blossomは双方向のコンセンサス変更であり、チェーンを追跡し続けるにはすべてのノード（node）がアップグレードする必要がありました（[ZIP 206](https://zips.z.cash/zip-0206)）。同期状態を維持したいノード運用者にとって、これは任意ではありませんでした。Blossomはメインネットのブロック653,600で有効化され、独自のコンセンサスブランチIDを持ちます。これは、ノードとトランザクションがBlossomのルールに従っていることを確認できるタグです。このアップグレードでは、Zcashの標準ネットワークアップグレード機構が使用されました（[ZIP 200](https://zips.z.cash/zip-0200)）。
+Blossomは両側のコンセンサス変更だったため、チェーンに追随し続けるにはすべてのノードがアップグレードする必要がありました（[ZIP 206](https://zips.z.cash/zip-0206)）。ブロック高653,600で有効化され、独自のコンセンサスブランチIDを備えています。これは、ノードやトランザクションがBlossomのルールに従っていることを確認するための識別子です。このアップグレードでは、Zcashの標準的なネットワークアップグレードの仕組みが使われました（[ZIP 200](https://zips.z.cash/zip-0200)）。
 
-## Blossomの位置付け
+## Blossomの位置づけ
 
-Blossomは、Zcashにとって3番目のネットワークアップグレードでした。OverwinterおよびSaplingに続き、HeartwoodおよびCanopyより前に実施されました。SaplingがZcashのシールドされた（shielded）暗号技術を再構築したのとは異なり、Blossomは規模と速度に焦点を当てていました。主な目的は、新しいプライバシー（privacy）機能ではなく、ブロックのタイミングでした。
+BlossomはZcashにとって3番目のネットワークアップグレードで、OverwinterとSaplingの後、HeartwoodとCanopyの前に実施されました。Saplingではシールドされた暗号技術が刷新されました。Blossomはスケーリングと速度に関するもので、新たなプライバシー機能は追加されませんでした。
 
 ## 用語集
 
 | 用語 | 平易な説明 |
 |---|---|
-| Block target spacing | ネットワークが1つのブロックから次のブロックまでに目指す時間 |
-| Block reward | 各ブロックがマイニング（mining）される際に、新たに生成され支払われるZEC |
-| Halving interval | ブロック報酬が半減するたびに通過するブロック数 |
-| Consensus branch id | ノードまたはトランザクションが従っているネットワークルールの組を示すタグ |
-| Bilateral consensus change | ネットワークにとどまるために、すべてのノードが採用しなければならないルール変更 |
-| Network upgrade (NU) | 所定のブロック高で有効化される、Zcashのコンセンサスルールに対する協調的な変更 |
+| ブロック目標間隔（Block target spacing） | ネットワークがブロックと次のブロックの間に目指す時間 |
+| ブロック報酬（Block reward） | ブロックのマイニング時に新たに生成され、支払われるZEC |
+| 半減期の間隔（Halving interval） | ブロック報酬が半減するまでに生成されるブロック数 |
+| コンセンサスブランチID（Consensus branch id） | ノードまたはトランザクションが従っているネットワークルールを示す識別子 |
+| 両側のコンセンサス変更（Bilateral consensus change） | ネットワークに参加し続けるため、すべてのノードが採用しなければならないルール変更 |
+| ネットワークアップグレード（NU） | 所定のブロック高で有効化される、Zcashのコンセンサスルールの協調的な変更 |
 
 ## よくある質問
 
-Blossomは、存在するZECの量や半減期が起きる時期を変えますか？ いいえ。ブロックごとの報酬は半分に、半減期間隔は同時に2倍になったため、単位時間あたりに生成されるZECの量と将来の半減期の時期は同じままでした。
+<FaqItem q="Blossomによって、ZECの総量や半減期のタイミングは変わりますか？">
 
-Blossomは私のZECやプライバシーを変えますか？ いいえ。Blossomはブロックのタイミングと報酬計算を変更しました。残高やシールドされたトランザクションには影響しませんでした。
+いいえ。ブロックごとの報酬を半減すると同時に半減期の間隔を倍にしたため、単位時間あたりに生成されるZECの量も、今後の半減期のタイミングも変わりませんでした。
 
-75秒は実際には何を意味しますか？ これは保証ではなく目標です。ブロックはCorrected from 証明 per reviewer request of workによって見つかるため、ブロック間の実際の間隔は変動します。ネットワークは150秒ごとではなく、約75秒ごとに1つのブロックを生成することを目指しています。
+</FaqItem>
 
-Blossomが有効化されたとき、何かする必要はありましたか？ フルノード（full node）を稼働させていた場合、Blossomは必須だったため、アップグレードする必要がありました。ウォレット（wallet）を使用していた場合は、新しいルールをサポートするバージョンが必要でした。
+<FaqItem q="Blossomによって、自分のZECやプライバシーは変わりますか？">
 
-なぜブロック報酬を半分にしたのですか？ ブロックが2倍の速さで到着するようになったためです。ブロックごとの報酬を半分にすることで、ネットワークがZECを2倍の速さで生成するのを防ぎます。
+いいえ。Blossomによって変わったのはブロックのタイミングと報酬の計算方法です。残高やシールドされたトランザクションには影響しませんでした。
 
-Blossomはいつ有効化されましたか？ 2019年12月11日 UTC、メインネットのブロック653,600です。
+</FaqItem>
 
-## 理解度を確認する
+<FaqItem q="75秒とは、具体的にはどういう意味ですか？">
 
-Blossomにより、Zcashのブロックは約2倍の頻度で到着するようになりました。なぜ新しいZECが生成される速度は2倍にならなかったのでしょうか？
+これは目標であり、保証ではありません。ブロックはプルーフ・オブ・ワークによって生成されるため、ブロック間の実際の時間にはばらつきがあります。ネットワークは、従来の150秒ごとではなく、約75秒ごとに1ブロックを目指しています。
 
-<details>
-<summary>回答</summary>
+</FaqItem>
 
-Blossomが、ブロックごとに支払われる報酬を半分にし、半減期間隔を840,000ブロックから1,680,000ブロックへ2倍にしたためです。ブロック数が2倍になっても、それぞれの支払い額が半分であれば、単位時間あたりのZECは同じ量になります。そのため、実時間で測定した発行スケジュールは変わりませんでした。
-</details>
+<FaqItem q="Blossomが有効化されたとき、何か対応する必要がありましたか？">
 
-### リソース
+フルノードを運用していた場合、Blossomは必須だったため、ノードをアップグレードする必要がありました。ウォレットを使っていた場合は、新しいルールに対応したバージョンが必要でした。
 
-[ZIP 208：より短い目標ブロック間隔](https://zips.z.cash/zip-0208)
+</FaqItem>
 
-[ZIP 206：Blossomネットワークアップグレードの導入](https://zips.z.cash/zip-0206)
+<FaqItem q="なぜブロック報酬を半減するのですか？">
 
-[Blossomネットワークアップグレード](https://z.cash/upgrade/blossom/)
+ブロックが従来の2倍の速さで生成されるようになったためです。ブロックごとの報酬を半減することで、ネットワークがZECを2倍の速さで生成するのを防ぎます。
 
-[Blossomアップグレードによる速度、スケーラビリティ、容量の改善（Electric Coin Company）](https://electriccoin.co/blog/blossom-upgrade-improves-speed-scalability-capacity/)
+</FaqItem>
 
-### 関連項目
+## 理解度を確認しましょう
 
-[Zcashネットワークアップグレード](../start-here/network-upgrades)
+**BlossomによってZcashのブロック生成頻度は約2倍になりました。なぜ新しいZECの生成速度は2倍にならなかったのでしょうか？**
 
-[Zcash金融政策](../start-here/zcash-monetary-policy)
+Blossomでは、ブロックごとの報酬も半減し、半減期の間隔も倍にしたためです。ブロック数が2倍になり、各ブロックの報酬が半分になれば、単位時間あたりのZECの量は変わりません。
 
-[ZECとは何か、そしてZcash](../start-here/what-is-zec-and-zcash)
+## 参考資料
 
-[フルノード](../zcash-tech/full-nodes)
+- [ZIP 208：ブロック目標間隔の短縮](https://zips.z.cash/zip-0208)
+- [ZIP 206：Blossomネットワークアップグレードの展開](https://zips.z.cash/zip-0206)
+- [Blossomネットワークアップグレード](https://z.cash/upgrade/blossom/)
+- [Blossomアップグレードで速度、スケーラビリティ、処理能力が向上（Electric Coin Company）](https://electriccoin.co/blog/blossom-upgrade-improves-speed-scalability-capacity/)
 
-[NU6.1](../zcash-tech/nu6-1)
+## 関連項目
+
+- [Zcashネットワークアップグレード](../start-here/network-upgrades)
+- [Zcash金融政策](../start-here/zcash-monetary-policy)
+- [ZECとは何か、またZcash](../start-here/what-is-zec-and-zcash)
+- [フルノード](../zcash-tech/full-nodes)
+- [NU6.1](../zcash-tech/nu6-1)
 
 ---
 
-シリーズ：[ネットワークアップグレード索引](../start-here/network-upgrades) · 前へ：[Sapling](../zcash-tech/sapling) · 次へ：[Heartwood](../zcash-tech/heartwood)
+シリーズ：[ネットワークアップグレード一覧](../start-here/network-upgrades) · 前の記事：[Sapling](../zcash-tech/sapling) · 次の記事：[Heartwood](../zcash-tech/heartwood)

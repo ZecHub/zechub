@@ -1,142 +1,66 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Creators_and_Tips.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Modifier la page"/>
 </a>
 
-# Outils Zcash pour créateurs : plateformes de pourboires et de profils
+# Zcash Outils pour les créateurs
 
-> **Un guide complet des outils de pourboires et de profils protégeant la vie privée, conçus sur Zcash pour les créateurs de contenu, les cypherpunks et la communauté soucieuse de sa vie privée.**
-
----
-
-## Table des matières
-
-1. [Zcash.me](#zcashme)
-2. [TIPZ](#tipz)
-   - [Pourquoi la vie privée est importante pour les créateurs](#why-privacy-matters-for-creators)
-3. [Visuel / Analogie](#visual--analogy)
-4. [Pages associées](#related-pages)
-
----
+Deux outils communautaires permettent aux créateurs d’être rémunérés en ZEC sans dévoiler leurs revenus. Zcash.me publie un profil avec votre adresse, et TIPZ permet à vos fans de vous envoyer des pourboires dans d’autres cryptomonnaies tandis que vous recevez des ZEC protégés. Ces deux projets sont gérés par des tiers : vérifiez donc les sites vous-même avant d’envoyer des fonds.
 
 ## En bref
 
-* Deux outils Zcash aident les créateurs à être payés en privé. Zcash.me vous offre une page de profil avec votre adresse protégée, et TIPZ permet aux fans de vous envoyer des pourboires.
-* Avec Zcash.me, vous partagez un lien, `zcash.me/[username]`, qui affiche votre adresse unifiée et vos comptes sur les réseaux sociaux.
-* Avec TIPZ, les fans peuvent donner des pourboires dans d'autres cryptomonnaies, et chaque pourboire vous parvient sous forme de ZEC protégés.
-* Les deux outils demandent votre adresse unifiée (`u1...`).
-* Les pourboires vers une adresse protégée gardent vos revenus et votre solde hors de la vue du public.
+| | Zcash.me | TIPZ |
+|---|---|---|
+| **Description** | Annuaire de profils Zcash vérifiés | Lien privé pour recevoir des pourboires |
+| **Site web** | [zcash.me](https://zcash.me/) | [tipz.cash](https://tipz.cash/) |
+| **Compte X** | [@zcashme](https://x.com/zcashme) | [@tipz_cash](https://x.com/tipz_cash) |
+| **Votre lien** | `zcash.me/[username]` | `tipz.cash/@[username]` |
+| **Qui paie** | L’expéditeur utilise son propre portefeuille et envoie ZEC | Votre fan paie en ETH, USDC, USDT ou SOL, convertis en ZEC |
+| **Frais de la plateforme** | Aucun indiqué | 0 % de frais de plateforme |
 
-## Explication principale
+## Zcash.me
 
-### Zcash.me
+Zcash.me est un annuaire de profils, un « Linktree pour Zcash ». Chaque profil affiche un nom, une courte biographie, des liens vers les réseaux sociaux et une adresse unifiée à copier, ainsi qu’un badge de vérification pour les comptes confirmés.
 
-![Zcash.me Logo](/content-images/_unavailable.svg)
+### Créer un profil
 
-#### Aperçu
+1. Ouvrez [zcash.me](https://zcash.me/) et choisissez **Rejoindre**.
+2. Choisissez un nom d’utilisateur, puis ajoutez une biographie et une photo de profil.
+3. Collez votre adresse unifiée (`u1...`). Utilisez un destinataire protégé pour préserver la confidentialité des paiements.
+4. Associez votre compte X et vos autres profils pour obtenir le badge de vérification.
+5. Partagez votre lien, `zcash.me/[yourusername]`.
 
-**Zcash.me** est un répertoire de profils et une plateforme de découverte qui permet à chacun de trouver facilement et d'envoyer des ZEC aux utilisateurs de Zcash. Il sert de « Linktree pour Zcash » : une manière simple de partager votre adresse protégée et votre présence sociale avec un seul lien.
+## TIPZ
 
-| Élément              | Détails |
-|-------------------|---------|
-| **Site web**       | [https://zcash.me/](https://zcash.me/) |
-| **Twitter**       | [@zcashme](https://x.com/zcashme) |
-| **Format du profil**| `zcash.me/[username]` |
-| **Statut**        | En ligne (avec des fonctionnalités en cours de développement) |
+TIPZ est un protocole privé de pourboires destiné aux créateurs. Vos fans ouvrent votre lien, choisissent un montant et peuvent ajouter un mémo chiffré. Ils peuvent payer en ETH, USDC, USDT ou SOL, et le paiement est acheminé et converti afin que vous receviez des ZEC protégés.
 
-#### Fonctionnalités clés
+| Moyen de paiement du fan | Réseau |
+|---|---|
+| ETH | Ethereum |
+| USDC, USDT | Plusieurs chaînes |
+| SOL | Solana |
+| ZEC | Zcash directement |
 
-##### Disponibles actuellement
-- **Pages de profil personnalisées** - Page personnalisée avec nom d'utilisateur, biographie, avatar et localisation
-- **Affichage de l'adresse protégée** - Bouton de copie en un clic pour votre adresse unifiée
-- **Intégration de liens sociaux** - X, LinkedIn, Telegram et sites web personnalisés
-- **Système de vérification** - Badge vérifié pour la confiance de la communauté
-- **Classement des parrainages** - Suivez les meilleurs parrains et les leaders de la communauté
-- **Statut d'activité** - Affiche la dernière heure d'activité.
+Voici ce que le projet annonce :
 
-##### À venir prochainement
-| Fonctionnalité            | Description |
-|--------------------|-------------|
-| Carte des localisations       | Trouvez les utilisateurs de Zcash à proximité |
-| Statistiques de la plateforme| Consultez les indicateurs de croissance |
-| Sondages communautaires    | Votez sur les sujets de l'écosystème |
-| Actualités et annonces | Mises à jour officielles |
-| Forum              | Discussion communautaire |
-| Application mobile         | Expérience mobile complète |
+- **Aucuns frais de plateforme**, et les pourboires ne sont pas dépositaires : les fonds sont envoyés vers votre propre portefeuille.
+- **Versement protégé**, pour que votre solde et vos revenus ne soient pas visibles on-chain.
+- **Mémos privés** qui accompagnent le pourboire.
+- **Aucune vérification KYC** et aucun compte susceptible d’être suspendu.
 
-#### Premiers pas
-1. Visitez [https://zcash.me/](https://zcash.me/) et cliquez sur **Join**.
-2. Choisissez un nom d'utilisateur unique, ajoutez une biographie et une photo de profil.
-3. Collez votre adresse unifiée Zcash (`u1...`)
-4. Connectez vos comptes sur les réseaux sociaux.
-5. Partagez votre lien : `zcash.me/[yourusername]`
+Selon le site, la conversion s’effectue aux taux du marché et le règlement prend quelques minutes. Des frais de réseau et de pont peuvent néanmoins s’appliquer au fan.
 
----
+## Comment les pourboires sont acheminés
 
-### TIPZ
-
-![TIPZ Logo](/content-images/BbXM8cDV_400x400-e6071ba983.webp)
-
-#### Aperçu
-
-**TIPZ** est un **protocole privé de pourboires** conçu spécifiquement pour les créateurs et les cypherpunks. Les fans donnent des pourboires dans toute cryptomonnaie importante ; ils sont automatiquement convertis et livrés sous forme de **ZEC protégés**.
-
-| Élément              | Détails |
-|-------------------|---------|
-| **Site web**       | [https://tipz.cash/](https://tipz.cash/) |
-| **Twitter**       | [@tipz_cash](https://x.com/tipz_cash) |
-| **Format du profil**| `tipz.cash/@[username]` |
-| **Statut**        | En ligne |
-
-> *« tipz.cash est un protocole privé de pourboires pour les créateurs et les cypherpunks. »*
-
-#### Pourquoi la vie privée est importante pour les créateurs
-
-##### Liberté financière
-- 0 % de frais de plateforme
-- Non dépositaire et auto-garde
-- Aucun intermédiaire
-
-##### Conception axée sur la vie privée
-- Chaque pourboire arrive sous forme de ZEC protégés.
-- Solde de wallet privé
-- Messagerie chiffrée avec les pourboires
-- Option d'anonymat total pour le créateur
-
-##### Paiements inter-chaînes
-| Devise | Réseau |
-|----------|---------|
-| ETH      | Ethereum |
-| USDC     | Plusieurs chaînes |
-| SOL      | Solana |
-| ZEC      | Zcash direct |
-
-##### Protection des créateurs
-- Aucun risque de déplateformisation
-- Résistant à la censure
-- Aucun KYC requis
-
----
-
-## Visuel / Analogie
-
-Un bocal à pourboires sur le comptoir d'un café est en verre. Tout le monde dans la pièce voit qui y dépose une pièce et à quel point le bocal est rempli.
-
-Une adresse protégée fonctionne comme une boîte aux lettres verrouillée avec une fente. Les fans y déposent une enveloppe contenant une pièce et un mot, et seul le créateur ouvre la boîte. TIPZ ajoute un bureau de change à l'entrée : un fan peut arriver avec ETH ou SOL, et ce qui atterrit dans la boîte aux lettres est ZEC.
+Un pot à pourboires posé sur le comptoir d’un café est en verre : tout le monde voit qui y a glissé une pièce et à quel point il est rempli. Une adresse protégée est une boîte aux lettres verrouillée avec une fente. Les fans y glissent une pièce et un message, et seul son propriétaire peut ouvrir la boîte. TIPZ ajoute un bureau de change à l’entrée : un fan peut donc arriver avec des ETH ou des SOL, et ce qui atterrit dans la boîte aux lettres, ce sont des ZEC.
 
 ```
-TIPZ Payment Flow
-
-Fan -> tipz.cash Protocol -> Creator's Wallet (Shielded ZEC)
-
-Fan selects amount + message -> Protocol auto-converts -> Creator receives private shielded ZEC.
+Fan (ETH / USDC / USDT / SOL)  ->  TIPZ routing and conversion  ->  Your shielded ZEC address
 ```
 
-## Pages associées
+## Pages connexes
 
-- [Adresses unifiées](/using-zcash/unified-addresses) : l'adresse `u1...` demandée par les deux outils.
-- [Wallets](/using-zcash/wallets) : choisissez un wallet pour recevoir des pourboires protégés.
-- [Mémos](/using-zcash/memos) : comment une note privée accompagne un paiement protégé.
-- [URI de demande de paiement](/using-zcash/payment-request-uris) : un lien `zcash:` ou un code QR demandant un montant défini.
-- [Processeurs de paiement](/using-zcash/payment-processors) : des outils pour vendre des biens et services contre ZEC.
-
-**Dernière mise à jour :** octobre 2026
+- [Adresses unifiées](/using-zcash/unified-addresses) : l’adresse `u1...` demandée par les deux outils.
+- [Portefeuilles](/using-zcash/wallets) : choisissez un portefeuille pour recevoir des pourboires protégés.
+- [Mémos](/using-zcash/memos) : comment un mémo privé accompagne un paiement protégé.
+- [URI de demande de paiement](/using-zcash/payment-request-uris) : un lien `zcash:` ou un code QR qui demande un montant précis.
+- [Processeurs de paiement](/using-zcash/payment-processors) : des outils pour vendre des biens et des services contre des ZEC.

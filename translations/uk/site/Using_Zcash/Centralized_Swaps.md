@@ -72,9 +72,9 @@ ___
 
 ___
 
-### Trocodor
+### Trocador
 
-<img src="/Trocodor.png" alt="Trocodor" width="200" height="100"/>
+<img src="/Trocodor.png" alt="Trocador" width="200" height="100"/>
 
 - Вебсайт: https://trocador.app/
 - Опис: Анонімно торгуйте криптовалютою. Швидко. Безпечно. Без бюрократії. Доступні передплачені дебетові картки.
@@ -90,12 +90,12 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Вебсайт: https://github.com/firoorg/FiroDEX-Desktop
-- Опис: Децентралізовані обміни без довіри з використанням атомарних свопів із FiroDEX!.
+- Опис: Настільний застосунок для атомарних свопів. Більше не підтримується: Firo заархівував репозиторій FiroDEX-Desktop, а останнім випуском є 0.8.2-beta (лютий 2025 року).
 
 ___
 
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Вебсайт: https://ff.io
 - Опис: Миттєвий, повністю автоматичний обмін криптовалют із Lightning Network.
@@ -141,3 +141,12 @@ ___
 
 - Вебсайт: https://leodex.io/
 - Опис: Кросчейн-обміни без облікового запису та без KYC. Надсилайте BTC, ETH та інші активи з будь-якого гаманця, біржі чи холодного сховища на одноразову адресу для депозиту й отримуйте ZEC — підключення гаманця не потрібне.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Вебсайт: https://ghostswap.io/zcash-exchange/
+- Опис: Обмінюйте ZEC на понад 1,600 монет, зокрема BTC, ETH, USDT і XMR. Для початку обміну не потрібні обліковий запис, електронна пошта чи завантаження документа, що посвідчує особу, а монети надходять безпосередньо на ваш власний гаманець. Доступне onion-дзеркало Tor.

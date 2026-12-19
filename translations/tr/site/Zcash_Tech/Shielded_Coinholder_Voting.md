@@ -1,154 +1,192 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Shielded_Coinholder_Voting.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Shielded Coinholder Oylaması
+# Korumalı Coin Sahiplerinin Oylaması
 
-> Ağustos 2026'da Zcash, oy pusulalarının şifreli kaldığı ve yalnızca nihai toplamların açıklandığı, Valar Group tarafından geliştirilen shielded bir oylama protokolünü kullanarak coin sahipleri arasında bir anket düzenledi.
+> Ağustos 2026’da Zcash, oyların şifreli kaldığı ve yalnızca nihai toplamların açıklandığı bir coin sahibi anketi düzenledi. Ankette, Valar Group tarafından geliştirilen korumalı (shielded) bir oylama protokolü kullanıldı.
 
-Bu sayfadan öğrenecekleriniz: Ne kadar ZEC tuttuğunuza göre ağırlıklandırılmış bir oyun nasıl gizli tutulup yine de doğru şekilde sayılabileceği; hiç kimse nasıl oy verdiğinizi veya ne kadar varlığa sahip olduğunuzu öğrenmeden.
+Bu sayfadan öğrenecekleriniz: Oyların, sahip olduğunuz ZEC miktarına göre nasıl ağırlıklandırılabileceğini, gizli tutulurken doğru biçimde sayılabileceğini ve hiç kimsenin nasıl oy kullandığınızı ya da ne kadar varlığınız olduğunu öğrenemeyeceğini.
 
-Shielded coinholder oylaması, Zcash sahiplerinin shielded ZEC kullanarak ekosistemle ilgili sorularda oy vermesini sağlar. Hiç kimse bireysel bir kişinin neye oy verdiğini veya ne kadar ZEC tuttuğunu öğrenmez; buna rağmen herkes toplamların doğru olduğunu denetleyebilir. Valar Group tarafından geliştirilen, Zcash ana ağından ayrı özel bir oylama zincirinde çalışır; böylece gerçek fonlarınız asla hareket etmez. Zcash'in daha geniş ölçekte nasıl karar aldığı için [Zcash Funding and Governance genel bakışına](../zcash-community/zcash-governance) bakın. Bu sayfa yalnızca kriptografik oylama protokolü hakkındadır.
+Korumalı coin sahibi oylaması, Zcash sahiplerinin korumalı ZEC varlıklarını kullanarak ekosistemle ilgili sorularda oy kullanmasını sağlar. Hiç kimse herhangi bir kişinin nasıl oy kullandığını veya ne kadar ZEC sahibi olduğunu öğrenemez; buna karşın herkes toplamların doğruluğunu denetleyebilir. Oylama, Valar Group tarafından geliştirilen ve Zcash ana ağından ayrı, özel bir oylama Zinciri üzerinde yürütülür; bu nedenle gerçek fonlarınız hiçbir zaman hareket etmez. Zcash kararlarını genel olarak nasıl aldığını öğrenmek için [Zcash Finansman ve Yönetişim genel bakışına](/zcash-community/zcash-governance) göz atın. Bu sayfa yalnızca kriptografik oylama protokolünü ele alır.
 
-Zcash'e yeni misiniz? Önce [ZEC nedir ve Zcash](../start-here/what-is-zec-and-zcash), [Shielded Pools](../using-zcash/shielded-pools) ve [zk-SNARKs](../zcash-tech/zk-snarks) sayfalarından başlayın; ardından buraya dönün.
+Zcash’te yeni misiniz? Önce [ZEC nedir ve Zcash](/start-here/what-is-zec-and-zcash), [Korumalı Havuzlar](/using-zcash/shielded-pools) ve [zk-SNARKs](/zcash-tech/zk-snarks) sayfalarını okuyun, ardından buraya dönün.
 
 ![Shielded voting flow: a voter proves their Ironwood balance at a snapshot, casts an encrypted ballot split into shares, which are homomorphically tallied and then threshold-decrypted into totals only](/content-images/shielded-voting-flow.webp)
 
-## Özel oylama neden zordur
+## Özet
 
-İyi bir coinholder oylaması aynı anda dört şey ister ve bunları elde etmenin bariz yolları birbiriyle çelişir.
+<FaqGlance items='[{"label":"What it is","text":"A private, stake-weighted poll of shielded ZEC holders"},{"label":"Weight","text":"One Ironwood ZEC at the snapshot block equals one vote"},{"label":"Built by","text":"Valar Group, on a separate voting chain"},{"label":"NU7 poll","text":"NU7 scope poll, results published in September 2026"}]' />
 
-1. Paya göre ağırlıklandırma; böylece daha fazla ZEC tutmak daha fazla ağırlık taşır.
-2. Tercih gizliliği; böylece hiç kimse nasıl oy verdiğinizi öğrenmez.
-3. Bakiye gizliliği; böylece hiç kimse ne kadar ZEC tuttuğunuzu öğrenmez.
-4. Herkesin kontrol edebileceği doğru ve denetlenebilir bir sayım.
+## NU7 anketinin sonuçları
 
-Paya göre ağırlıklandırmak için herkesin bakiyesine ihtiyacınız varmış gibi görünür. Oy pusulalarını saymak için de onları açmanız gerekiyormuş gibi görünür. Bunlardan herhangi birini naif biçimde yapmak, bir [shielded havuzun](../using-zcash/shielded-pools) korumak için var olduğu özel bilgileri tam olarak açığa çıkarır; önceki coin oylamaları da bu nedenle bakiye bilgilerini sızdırdı. Shielded oylama, shielded ödemelere güç veren aynı araçlarla bu gerilimi çözer: [sıfır bilgi kanıtları](../zcash-tech/zk-snarks), nullifier'lar ve şifreleme.
+NU7 anketi 14 Eylül 2026’da sona erdi. [CoinDesk](https://www.coindesk.com/tech/2026/09/16/zcash-holders-overwhelmingly-back-faster-transactions-and-bitcoin-style-halvings) verilerine göre, yaklaşık 2,4 milyon ZEC oy kullandı; bu, anlık görüntüde uygun olan 3,6 milyon ZEC tutarının yaklaşık üçte ikisine karşılık geliyor. Bu sayı, 1.000.000 ZEC yeter sayısının oldukça üzerinde.
 
-## Sezgi: Kendisini sayan bir oy sandığı
+| Soru | Sonuç |
+|---|---|
+| Blok süresi | %99,9’u sürenin 75 saniyeden 25 saniyeye düşürülmesini destekledi |
+| Yarılanmalar | %98,9’u daha yumuşak bir ihracat eğrisi yerine Bitcoin tarzı yarılanmaların korunması yönünde oy kullandı |
+| Ücretlerin yeniden ihracı (Ağ Sürdürülebilirlik Mekanizması) | %96,6’sı toplanan ücretlerin yeniden ihracının Şubat 2031’e kadar ertelenmesi yönünde oy kullandı |
+| NU7 zamanlaması | Yaklaşık %99,3’ü NU7’in mümkün olan en kısa sürede yayımlanması, 30 Eylül tarihine kadar hazır olmayan tüm özelliklerin çıkarılması yönünde oy kullandı |
+| Sprout | Seçmenler Sprout işlemlerinin devre dışı bırakılmasını destekledi (yüzde bildirilmedi) |
 
-> Bir turnike, bir banka kasasından geçenleri içeriyi görmeden saymanızı sağlar. Shielded bir oy sandığı bir adım daha ileri gider: Mühürlü oyları hiç açmadan toplar.
+[Decrypt](https://decrypt.co/378460/zcash-closes-on-1400-after-coinholders-vote-to-keep-bitcoin-style-halvings) aynı sonuçları aktarıyor ve danışma panellerinin ücretlerin yeniden ihracına daha erken başlanmasını tercih ettiğini belirtiyor. NU7, 25 saniyelik hedef blok süreleri ve yaklaşık Şubat 2031’den itibaren bir rezervi besleyen işlem ücreti paylaşımıyla 6 Kasım 2026’da etkinleştirildi ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)). Yükseltmenin kendisi için [NU7](/start-here/network-upgrades) sayfasına bakın.
 
-Üç sıra dışı güce sahip bir oy sandığı düşünün. Mühürlü bir zarfı açmadan, devam eden toplama ekleyebilir. Anahtarı tek başına hiçbirinin elinde bulunmayan bir grup görevli, daha sonra yalnızca nihai toplamları açıklar. Siz zarfınızı atmadan önce ise, hangi coin'lerin size ait olduğunu göstermeden, sabit bir geçmiş anda ZEC tuttuğunuzu ve henüz oy kullanmadığınızı gizlice kanıtlarsınız. Aşağıda, bu sandığın gerçekte nasıl inşa edildiği anlatılmaktadır.
+## Gizli oylama neden zordur?
+
+İyi bir coin sahibi oylamasında aynı anda dört özellik istenir ve bu özellikleri sağlamanın bariz yolları birbiriyle çelişir.
+
+1. Oylama, varlık miktarına göre ağırlıklandırılmalıdır; böylece daha fazla ZEC sahibi olmak daha fazla ağırlık taşır.
+2. Seçim gizli kalmalıdır; hiç kimse nasıl oy kullandığınızı öğrenmemelidir.
+3. Bakiye gizli kalmalıdır; hiç kimse ne kadar ZEC sahibi olduğunuzu öğrenmemelidir.
+4. Herkesin denetleyebileceği, doğru ve denetlenebilir bir sayım yapılmalıdır.
+
+Oyları varlık miktarına göre ağırlıklandırmak için herkesin bakiyesini bilmek gerekiyormuş gibi görünür. Oyları saymak için de oy pusulalarını açmak gerekiyormuş gibi görünür. Bu işlemlerin ikisini de en basit yöntemle yapmak, tam da [korumalı havuzun](/using-zcash/shielded-pools) korumak için tasarlandığı özel bilgileri açığa çıkarır. Daha önceki coin oylamalarında bu nedenle bakiye bilgileri sızdırılmıştı. Korumalı oylama, korumalı ödemeleri mümkün kılan araçlarla bu çelişkiyi çözer: [sıfır bilgi kanıtları](/zcash-tech/zk-snarks), nullifier’lar ve şifreleme.
+
+## Sezgi: kendi kendine sayım yapan bir oy sandığı
+
+> Turnike, bir kasa odasının içini görmeden içeri girenleri saymanızı sağlar. Korumalı oy sandığı bir adım daha ileri gider: Mühürlü oyları hiç açmadan toplar.
+
+Üç sıra dışı özelliği olan bir oy sandığı hayal edin. Mühürlü bir zarfı açmadan devam eden toplama ekleyebilir. Anahtarı tek bir kişide olmayan bir yetkili grubu, daha sonra yalnızca nihai toplamları açıklar. Bir zarfa oy pusulanızı bırakmadan önce de hangi coinlerin size ait olduğunu göstermeden, belirli bir geçmiş anda ZEC sahibi olduğunuzu ve daha önce oy kullanmadığınızı sessizce kanıtlarsınız. Aşağıda anlatılanların tümü, bu sandığın gerçekte nasıl oluşturulduğunu açıklar.
 
 ## Uygunluk ve anlık görüntü
 
-Bir oylama turu bir anlık görüntü yüksekliği, yani tek bir Zcash ana ağ bloğu belirler; oyunuzun ağırlığı, o bloktaki [Ironwood](../zcash-tech/ironwood) havuzunda harcanabilir shielded bakiyenizdir. Kural basittir: Anlık görüntüdeki bir Ironwood ZEC, bir oya eşittir. NU7 kapsam anketinde anlık görüntü, 24 Ağustos 2026 saat 19:00 UTC civarındaki 3.459.350 numaralı ana ağ bloğuydu; oylama ise 14 Eylül 2026 saat 19:00 UTC'ye kadar açıktı. Şeffaf ZEC, bu protokolle değil eski yöntemle ayrı olarak ele alınır.
+Bir oylama turu, tek bir Zcash ana ağ bloğu olan anlık görüntü yüksekliğini belirler. Oy ağırlığınız, o bloktaki [Ironwood](/zcash-tech/ironwood) havuzunda harcanabilir durumda olan korumalı bakiyenizdir. Kural basittir: Anlık görüntüdeki her Ironwood ZEC bir oya eşittir. NU7 kapsamındaki anket için anlık görüntü, 24 Ağustos 2026’da saat 19.00 UTC civarında alınan 3.459.350 numaralı ana ağ bloğuydu. Oylama 14 Eylül 2026’da saat 19.00 UTC’ye kadar açıktı. Yalnızca harcanabilir korumalı fonlar sayılır; bu nedenle şeffaf ZEC oylamaya katılmaz.
 
-1. Fonlarınız asla hareket etmez ve kilitlenmez. Uygunluk anlık görüntüde sabitlenir; bu nedenle oyunuzu etkilemeden ZEC'i hemen sonrasında harcayabilir veya taşıyabilirsiniz.
-2. Kayıt adımı yoktur. Yalnızca bir anlık görüntü yüksekliği gerekir; bu da süreci hafif tutar ve kimin oy vermeyi planladığını açığa çıkarmaz.
+1. Fonlarınız hiçbir zaman hareket etmez veya kilitlenmez. Uygunluk anlık görüntü anında belirlenir; bu nedenle oyunuzu etkilemeden hemen sonrasında ZEC harcayabilir veya taşıyabilirsiniz.
+2. Kayıt yaptırmanız gerekmez. Yalnızca anlık görüntü yüksekliği gereklidir; bu da süreci basit tutar ve kimin oy kullanmayı planladığının açığa çıkmasını önler.
 
-## Bakiyenizi açıklamadan kanıtlama
+## Bakiyenizi açığa çıkarmadan kanıtlamak
 
-Oy verdiğinizde cüzdanınız, anlık görüntüde harcanmamış bazı shielded ZEC'leri kontrol ettiğinize dair bir sıfır bilgi kanıtı üretir. Bu kanıt, özel sayım mekanizmasına geçerli bir bakiyeyi ve büyüklüğünü belirler; ancak hiçbir notu açığa çıkarmaz ve Zcash ana ağında işlem oluşturmaz.
+Oy kullandığınızda cüzdanınız, anlık görüntü anında harcanmamış korumalı ZEC varlıkları kontrol ettiğinizi kanıtlayan bir sıfır bilgi kanıtı oluşturur. Bu kanıt, geçerli bir bakiyeniz olduğunu ve miktarını özel sayım sistemine gösterir; ancak hiçbir note’u açığa çıkarmaz ve Zcash ana ağında herhangi bir işlem oluşturmaz.
 
-Bu kanıt, oylama zincirinde anlık görüntü bakiyenize eşit bir oylama kredisi basar ve bu kredi, cüzdanınızın yalnızca bu tur için ürettiği yeni bir oylama anahtarına aittir. Anahtar yeni olduğundan ve Zcash adreslerinize bağlı olmadığından, oylama zincirindeki hiçbir şey gerçek notlarınıza kadar izlenemez. Zincir üstü kimliğiniz ile oy pusulanız tasarım gereği birbirine bağlanamaz.
+Bu kanıt, oylama Zinciri üzerinde, anlık görüntüdeki bakiyenize eşit bir oylama kredisi oluşturur. Bu kredinin sahibi, cüzdanınızın yalnızca bu tur için oluşturduğu yeni bir oylama anahtarıdır. Anahtar yeni olduğu ve Zcash adreslerinizle bağlantılı olmadığı için oylama Zinciri üzerindeki hiçbir şey gerçek note’larınıza kadar izlenemez. Zincir üstündeki kimliğiniz ile oy pusulanız, tasarım gereği ilişkilendirilemez.
 
-## Çifte oylamayı özel olarak önleme
+## Çifte oylamayı gizlilik içinde önleme
 
-Kimsenin aynı coin'lerle iki kez oy vermesini engellemek için sistem, bakiyenizin arkasındaki notların anlık görüntüde harcanmamış olduğunu doğrulamalıdır. Ana ağda bu, bir notun benzersiz harcama işaretleyicisi olan nullifier'ını açığa çıkararak yapılır; tam düğümler bunun yeniden kullanımını kontrol eder. Ancak nullifier'ınızı burada açığa çıkarmak, oy pusulanızı doğrudan notlarınıza bağlardı.
+Aynı coinlerle birden fazla kez oy kullanılmasını önlemek için sistem, bakiyenizin dayandığı note’ların anlık görüntü anında harcanmamış olduğunu doğrulamalıdır. Ana ağda bu, bir note’un benzersiz harcanma işareti olan nullifier’ını açığa çıkararak yapılır; tam düğümler bu işaretin yeniden kullanılıp kullanılmadığını denetler. Ancak nullifier’ınızı burada açığa çıkarmak, oy pusulanızı doğrudan note’larınıza bağlar.
 
 ![Private double-vote prevention: instead of revealing a nullifier, the wallet uses Private Information Retrieval to fetch proof material while hiding which nullifier it asked about, then proves the note was unspent](/content-images/shielded-voting-pir.webp)
 
-Bu nedenle protokol, tersini özel olarak kanıtlar. Anlık görüntü itibarıyla kullanılmış her nullifier'ın bir listesini oluşturur ve cüzdanınız, notunuzun nullifier'ının bu listede olmadığını sıfır bilgiyle kanıtlar; böylece hangi not olduğunu açıklamadan notun harcanmamış olduğunu gösterir.
+Bu nedenle protokol, aksi yöndeki durumu gizlilik içinde kanıtlar. Anlık görüntü itibarıyla kullanılmış tüm nullifier’ların listesini oluşturur ve cüzdanınız, note’unuzun nullifier’ının bu listede bulunmadığını sıfır bilgiyle kanıtlar. Böylece hangi note olduğunu açığa çıkarmadan note’un harcanmamış olduğunu gösterir.
 
-Bir sorun daha kalır. Bu listenin gerekli bölümünü bir sunucudan almak nullifier'ınızı sunucuya açık ederdi; listenin tamamı ise büyüktür: Orchard dönemi verileri için yaklaşık 2 GB ve Zcash büyüdükçe çok daha fazlası. [Private Information Retrieval](../zcash-tech/private-information-retrieval) (PIR) her ikisini de çözer: Cüzdanınız, istediği veriyi kriptografik olarak gizlerken tam olarak ihtiyaç duyduğu veriyi alır. Sonuç, nullifier listesinin yayımlanmış bir özetiyle kontrol edilir; dolayısıyla dürüst olmayan bir sunucu sahte bir sonuç üretemez.
+Bir sorun daha vardır. Listenin gereken bölümünü bir sunucudan almak, nullifier’ınızı sunucuya açığa çıkarır ve listenin tamamı çok büyüktür. [Özel Bilgi Getirimi](/zcash-tech/private-information-retrieval) (PIR) her iki sorunu da çözer: Cüzdanınız, hangi veriyi istediğini kriptografik olarak gizlerken yalnızca ihtiyaç duyduğu veriyi alır. Sonuç, yayımlanmış nullifier listesi özetiyle karşılaştırılarak denetlenir; böylece dürüst davranmayan bir sunucu sahte bir sonuç oluşturamaz.
 
 ## Şifreli oy pusulası kullanma
 
-Cüzdanınız her soru için üç şey yapar.
+Her soru için cüzdanınız üç işlem yapar.
 
-1. Oy ağırlığınızı sayım komitesine homomorfik şifrelemeyle şifreler; bu, şifreli metinleri şifresi çözülmeden birbirine eklenebilen bir şifreleme türüdür. Bu, sandığın okuyamadığı oyları toplamasını sağlar.
-2. Oyunuzu 16 ayrı paya böler; böylece tamamen iş birliği yapan bir komitenin bile herhangi bir kişinin ne kadar oy kullandığını yeniden birleştirmesi zorlaşır.
-3. Bu payları birden fazla sunucu üzerinden rastgeleleştirilmiş zamanlarda gönderir; böylece bir gözlemci, varış zamanlarından payların aynı seçmene ait olduğunu anlayamaz.
+1. Homomorfik şifreleme kullanarak oy ağırlığınızı sayım komitesine şifreler. Homomorfik şifreleme, şifreli metinlerin şifreleri çözülmeden birbirine eklenebilmesini sağlayan bir şifreleme türüdür. Sandığın okuyamadığı oyları toplamasını sağlayan özellik budur.
+2. Oy pusulanızı 16 ayrı paya böler; böylece tümüyle iş birliği yapan bir komitenin bile herhangi bir kişinin kaç oy kullandığını yeniden bir araya getirmesi zorlaşır.
+3. Bu payları rastgele zamanlarda ve birden fazla sunucu üzerinden gönderir; böylece bir gözlemci, gönderilme zamanlarına bakarak payların aynı seçmene ait olduğunu anlayamaz.
 
-Her pay, geçerli bir oy pusulasının meşru parçası olduğuna dair kendi sıfır bilgi kanıtını taşır; dolayısıyla hiç kimse dayanağı olmayan oylar ekleyemez. Doğrulanmış paylar, seçtiğiniz yanıt için şifrelenmiş devam eden toplama homomorfik olarak eklenir.
+Her pay, geçerli bir oy pusulasının meşru bir parçası olduğunu kanıtlayan kendi sıfır bilgi kanıtını taşır; böylece hiç kimse karşılığı olmayan oylar ekleyemez. Doğrulanmış paylar, seçtiğiniz yanıtın şifreli devam eden toplamına homomorfik olarak eklenir.
 
-## Hiçbir oy pusulasını açmadan sayma
+## Hiçbir oy pusulasını açmadan sayım
 
-Sayım, dağıtılmış bir seçim otoritesi tarafından yürütülür: En az 10 oylama zinciri doğrulayıcısı; bunların hiçbiri tek başına herhangi bir şeyin şifresini çözemez. Turun başında, eşleşen çözme anahtarı hepsine bölünmüş ve tek bir yerde asla bir araya getirilmeyen bir şifreleme anahtarı üreten ortak bir anahtar oluşturma töreni düzenlerler.
+Sayımı, dağıtık bir seçim kurumu yürütür: En az 10 oylama Zinciri doğrulayıcısı bu görevi üstlenir ve hiçbiri tek başına hiçbir şeyin şifresini çözemez. Turun başında ortak bir anahtar oluşturma töreni düzenlerler. Bu tören, eşleşen şifre çözme anahtarı tüm doğrulayıcılar arasında paylaştırılan ve tek bir yerde hiçbir zaman bir araya getirilmeyen bir şifreleme anahtarı oluşturur.
 
-> Anahtar tek bir görevlinin elinde değildir. Sandık yalnızca üçte ikisi anahtarlarını birlikte kullandığında açılır ve o zaman bile yalnızca toplamları açıklar.
+> Anahtar tek bir yetkilinin elinde değildir. Sandık ancak doğrulayıcıların üçte ikisi anahtar parçalarını birlikte kullandığında açılır; o zaman bile yalnızca toplamlar ortaya çıkar.
 
-Tur kapandığında, şifrelenmiş toplamlar yukarıdaki homomorfik ekleme sayesinde zaten mevcuttur. Her doğrulayıcı kısmi bir şifre çözümünü ve doğru çözdüğüne dair bir kanıtı yayımlar. En az üçte ikisi katkıda bulunduğunda, parçaları her soru için nihai açık metin sayımında birleşir ve başka hiçbir şeyin şifresi asla çözülmez. Herhangi bir tam düğüm daha sonra birleştirilmiş doğruluk kanıtını kontrol edebilir; böylece halk, doğrulayıcılara güvenmeden sayımı doğrulayabilir.
+Tur sona erdiğinde yukarıda açıklanan homomorfik toplama sayesinde şifreli toplamlar zaten hazırdır. Her doğrulayıcı, kısmi bir şifre çözme sonucu ve işlemi doğru yaptığını kanıtlayan bir kanıt yayımlar. Doğrulayıcıların en az üçte ikisi katkıda bulunduğunda bu parçalar birleştirilerek her soru için açık nihai sayım elde edilir; bunun dışında hiçbir şeyin şifresi çözülmez. Her tam düğüm, birleştirilmiş doğruluk kanıtını denetleyebilir. Böylece kamuoyu, doğrulayıcılara güvenmek zorunda kalmadan sayımın doğruluğunu doğrulayabilir.
 
-## Sistemi kim yürütür ve ne yapamazlar
+## Kimler yürütüyor ve neleri yapamıyorlar?
 
-Tasarım, hiçbir grubun aşırı güce sahip olmaması için iki rolü ayırır.
+Tasarım, hiçbir grubun aşırı güç sahibi olmaması için iki rolü birbirinden ayırır.
 
 ![Separation of powers: a coordinator multisig sets which questions appear but cannot see votes, while a validator set counts but cannot read individual ballots or forge a tally](/content-images/shielded-voting-roles.webp)
 
-Koordinatör multisig, Project Tachyon, [Zcash Foundation](../zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](../zcash-organizations/shielded-labs) ve Valar Group temsilcilerinden oluşan 2/5'lik bir gruptur. Hangi soruların zincire ulaşacağına karar verir ve her turun şifreleme anahtarını tasdik eder; ancak bireysel oyları göremez, değiştiremez veya engelleyemez. Soruları beğenmeyen herkes, yazılım açık ve izinsiz olduğundan kendi oylama zincirini çalıştırabilir.
+Koordinatör çoklu imza grubu 2/5 yapısındadır ve Project Tachyon, [Zcash Foundation](/zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](/zcash-organizations/shielded-labs) ve Valar Group temsilcilerinden oluşur. Hangi soruların Zincir’e ekleneceğine karar verir ve her turun şifreleme anahtarını onaylar; ancak bireysel oyları göremez, değiştiremez veya engelleyemez. Yazılım açık ve izin gerektirmeyen olduğundan, sorulardan memnun olmayan herkes kendi oylama Zinciri’ni çalıştırabilir.
 
-Doğrulayıcılar, bölünmüş çözme anahtarını tutan ve eşik şifre çözümünü gerçekleştiren en az 10 düğümdür. Bireysel oy pusulalarının şifresini çözemez veya sahte bir sayım üretemezler; çünkü her şifre çözümü herkese açık bir doğruluk kanıtıyla gelir.
+Doğrulayıcılar, bölünmüş şifre çözme anahtarını elinde tutan ve eşik şifre çözme işlemini gerçekleştiren en az 10 düğümdür. Her şifre çözme işlemi, doğruluğu kanıtlayan herkese açık bir kanıtla yayımlandığından bireysel oy pusulalarının şifresini çözemez veya sahte bir sayım üretemezler.
 
 ## Yeter sayının amacı
 
-Organizatörler bir katılım eşiği belirler: Anket sonuçları, en az 1.000.000 ZEC en az bir soruya katılırsa, çekimser oylar dahil, coin sahiplerini temsil ediyor kabul edilir. Yeter sayı hiçbir soruyu karara bağlamaz ve soru başına uygulanmaz. Tüm anket için tek bir kontroldür; dolayısıyla sonuç, yalnızca önemli miktarda ZEC katıldığında ciddiye alınır. Bu seviyenin altında, sonuç anlamlı bir sinyal sayılmaz.
+Düzenleyiciler bir katılım eşiği belirler: Ankette en az bir soruda, çekimser oylar da dâhil olmak üzere, en az 1.000.000 ZEC yer alırsa sonuçlar coin sahiplerini temsil ediyor kabul edilir. Yeter sayı hiçbir soruyu karara bağlamaz ve soru başına uygulanmaz. Tüm anket için tek bir denetim ölçütüdür; böylece bir sonucun ciddiye alınması için önemli miktarda ZEC katılım göstermesi gerekir. Katılım bu düzeyin altında kalırsa sonuç anlamlı bir gösterge olarak değerlendirilmez.
 
-## Bu protokolün korumadığı şeyler
+## Bu protokol neleri korumaz?
 
-Tasarımı anlamanın bir parçası da sınırları açıkça bilmektir.
+Tasarımın sınırlarını açıkça anlamak da önemlidir.
 
-1. Bu bir sinyaldir, bağlayıcı bir karar değildir. Coinholder anketi, paya göre ağırlıklandırılmış duyarlılığı ölçer ve Zcash'in normal [yönetişim sürecini](../zcash-community/zcash-governance) değiştirmek yerine ona katkı sağlar.
-2. Coin ağırlıklıdır; dolayısıyla etki varlıkları takip eder. Daha düşük sürtünme katılımı artırabilir ancak ZEC yoğunlaşmasını değiştirmez.
-3. Gündem, hangi soruların yer alacağını seçen koordinatör multisig tarafından belirlenir. Multisig oylara dokunamaz ve herkes rakip bir zincir çalıştırabilir; ancak gündem belirleme yine de bir etki noktasıdır.
-4. Sayım için doğrulayıcıların çevrimiçi olması gerekir. Sayımın üretilmesi, bunların en az üçte ikisinin iş birliğini gerektirir; bu nedenle büyük bir kesinti veya koordineli ret sonucu geciktirebilir.
-5. Tam iş birliği altında bakiye gizliliği bir teorem değil, derinlemesine savunmadır. Komitenin tamamı anahtarı gizlice yeniden oluştursaydı, bakiyenizi koruyan şey paylara bölme ve zamanlamalı gönderim olurdu; tasarımcılar bunların iş birliği altında daha zayıf olduğunu kabul eder. Gelişmiş trafik analizi kalıcı bir risktir.
-6. Eski tasarımdan daha fazla hareketli parça vardır. PIR sunucuları, gönderim sunucuları, yeni bir oylama anahtarı ve çok aşamalı kanıtların her biri, hata veya yanlış yapılandırmanın ortaya çıkabileceği bir yerdir. Sistem açık kaynaklıdır ve parçaları bağımsız olarak denetlenmiştir; bu, riski ortadan kaldırmak yerine yönetir.
+1. Bu, bağlayıcı bir karar değil, bir göstergedir. Coin sahibi anketi, varlık miktarına göre ağırlıklandırılmış görüşleri ölçer ve Zcash’ın olağan [yönetişim sürecine](/zcash-community/zcash-governance) girdi sağlar; onun yerini almaz.
+2. Oylama coin miktarına göre ağırlıklandırılır; dolayısıyla etki, varlık miktarını takip eder. Katılım eşiğinin düşmesi katılımı artırabilir, ancak ZEC yoğunlaşmasını değiştirmez.
+3. Gündemi, hangi soruların yer alacağını seçen koordinatör çoklu imza grubu belirler. Grup oylara müdahale edemez ve herkes rakip bir Zincir çalıştırabilir; yine de gündemi belirlemek bir etki alanıdır.
+4. Sayım için doğrulayıcıların çevrimiçi olması gerekir. Sayımın üretilmesi için doğrulayıcıların en az üçte ikisinin iş birliği yapması gerekir; bu nedenle büyük çaplı bir kesinti veya koordineli ret sonucu geciktirebilir.
+5. Tam iş birliği durumunda bakiye gizliliği birden fazla savunma katmanına dayanır; matematiksel olarak kanıtlanmış bir güvence değildir. Komitenin tamamı anahtarı gizlice yeniden oluşturursa bakiyenizi koruyan şey, paylara bölme ve zamanlanmış gönderim olur. Tasarımcılar, bunların iş birliği durumunda daha zayıf kaldığını kabul eder. Gelişmiş trafik analizi de devam eden bir risktir.
+6. Önceki tasarıma kıyasla daha fazla hareketli parça vardır. PIR sunucuları, gönderim sunucuları, yeni bir oylama anahtarı ve çok aşamalı kanıtlar; her biri hata veya yanlış yapılandırma olasılığı taşır. Sistem açık kaynaklıdır ve bazı bileşenleri bağımsız olarak denetlenmiştir. Bu önlemler riski ortadan kaldırmaz, ancak azaltır.
 
-Güçlü ve doğrulanabilir biçimde koruduğu iki önemli şey şudur: Oy pusulanız kimliğinize bağlanamaz ve yalnızca nihai toplamlar açıklanır.
+Protokolün güçlü biçimde ve doğrulanabilir olarak koruduğu en önemli iki şey şunlardır: Oy pusulanız kimliğinizle ilişkilendirilemez ve yalnızca nihai toplamlar açıklanır.
 
-## Sözlük
+## Terimler sözlüğü
 
-| Terim | Sade dilde anlamı |
+| Terim | Basitçe anlamı |
 |---|---|
-| Voting chain | Valar Group tarafından geliştirilen ve oylamayı yürüten ayrı bir blok zinciri; Zcash notlarınız asla buna taşınmaz |
-| Snapshot height | Bakiyeleri oylama ağırlığını belirleyen ana ağ bloğu (NU7 anketi için 3.459.350. blok) |
-| Nullifier | Bir notun benzersiz harcama işaretleyicisi; bunu açıklamak oy pusulasını nota bağlardı, bu yüzden oylama bunun yerine listede olmadığını kanıtlar |
-| Private Information Retrieval (PIR) | Hangi veriyi istediğinizi gizlerken bir sunucudan veri alma |
-| Homomorphic encryption | Şifreli metinleri şifresi çözülmeden birbirine eklenebilen şifreleme |
-| Coordinator multisig | Soruları ve tur anahtarını yetkilendiren, ancak oyları göremeyen veya değiştiremeyen 2/5'lik grup |
-| Election authority | Bölünmüş çözme anahtarını birlikte tutan ve yalnızca nihai sayımı açıklayan 10 veya daha fazla doğrulayıcı |
-| Threshold decryption | Yalnızca yeterli sayıda anahtar payı sahibinin, burada üçte ikisinin, iş birliği yapmasıyla sonucun elde edilmesi |
-| Quorum | Anketin temsil edici sayılması için gereken 1.000.000 ZEC asgari katılım |
+| Oylama Zinciri | Oylamayı yürüten, Valar Group tarafından geliştirilmiş ayrı bir blokzincir; Zcash note’larınız bu Zincir’e taşınmaz |
+| Anlık görüntü yüksekliği | Oy ağırlığını belirleyen bakiyelerin kaydedildiği ana ağ bloğu (NU7 anketi için 3.459.350 numaralı blok) |
+| Nullifier | Bir note’un benzersiz harcanma işareti; açığa çıkarılması oy pusulasını note’a bağlayacağından, oylamada bunun yerine listede bulunmadığı kanıtlanır |
+| Özel Bilgi Getirimi (PIR) | İstediğiniz veriyi sunucuya göstermeden, sunucudan veri alma yöntemi |
+| Homomorfik şifreleme | Şifreli metinlerin şifreleri çözülmeden birbirine eklenebilmesini sağlayan şifreleme |
+| Koordinatör çoklu imza grubu | Soruları ve tur anahtarını yetkilendiren, ancak oyları göremeyen veya değiştiremeyen 2/5’lik grup |
+| Seçim kurumu | Bölünmüş şifre çözme anahtarını ortaklaşa elinde tutan ve yalnızca nihai sayımı açıklayan 10 veya daha fazla doğrulayıcı |
+| Eşik şifre çözme | Yalnızca yeterli sayıda anahtar payı sahibinin (burada üçte ikisinin) iş birliği yapmasıyla sonucun elde edilmesi |
+| Yeter sayı | Anketin temsili sayılması için gereken en az 1.000.000 ZEC katılım |
 
-## SSS
+## Sık sorulan sorular
 
-Oy verdiğimde coin'lerim hareket eder veya kilitlenir mi? Hayır. Uygunluk anlık görüntü bloğunda ölçülür; dolayısıyla ZEC yerinde ve harcanabilir kalır. Oylama, Zcash işlemi değil, ayrı bir zincir üzerinde kanıtlar üretir.
+<FaqItem q="Do my coins move or get locked when I vote?">
 
-Herhangi biri nasıl oy verdiğimi veya ne kadar tuttuğumu anlayabilir mi? Hayır. Oy pusulaları şifrelidir ve yalnızca toplam sonuçların şifresi çözülür. Oyunuz kimliğinize bağlanamaz; bakiyeniz ise iş birliği yapan bir komiteye karşı bile korunması için zamanlamalı 16 paya bölünür.
+Hayır. Uygunluk, anlık görüntü bloğundaki duruma göre belirlenir; bu nedenle ZEC yerinde kalır ve harcanabilir durumda olur. Oylama, Zcash işlemi değil, ayrı bir Zincir üzerinde kanıtlar oluşturur.
 
-Bir kişinin iki kez oy vermesini veya sahip olmadığı coin'lerle oy vermesini ne engeller? Her oy pusulası, gerçek ve harcanmamış bir anlık görüntü bakiyesiyle desteklendiğine dair sıfır bilgi kanıtları taşır; PIR tabanlı listede olmama kanıtı da hangi not olduğunu açıklamadan temel notun daha önce harcanmadığını gösterir.
+</FaqItem>
 
-Oyları kim sayar? En az 10 doğrulayıcıdan oluşan dağıtılmış bir küme; bunların hiçbiri tek başına herhangi bir şeyin şifresini çözemez. Toplamları açıklamak için üçte ikisinin iş birliği gerekir ve her şifre çözümü herkese açık bir doğruluk kanıtıyla gelir.
+<FaqItem q="Can anyone tell how I voted or how much I hold?">
 
-Sonuç bağlayıcı mı? Bu, paya göre ağırlıklandırılmış bir coinholder duyarlılık sinyalidir. Bir değişikliği otomatik olarak yürürlüğe koymak yerine Zcash'in normal yönetişimini bilgilendirir.
+Hayır. Oy pusulaları şifrelenir ve yalnızca toplam değerlerin şifresi çözülür. Oyunuz kimliğinizle ilişkilendirilemez. Bakiyenizi, iş birliği yapan bir komiteye karşı bile korumak için 16 zamanlanmış paya bölünür.
 
-Bunu kendim çalıştırabilir veya denetleyebilir miyim? Evet. Oylama zinciri yazılımı, devreler, PIR sistemi ve bir sayım denetleyicisi, herkesin incelemesi ve çalıştırması için Valar Group tarafından yayımlanmıştır.
+</FaqItem>
 
-## Bilginizi test edin
+<FaqItem q="What stops someone voting twice, or voting with coins they do not have?">
 
-Her oy pusulası şifreliyse ve her seçmen anonimse, herkes yayımlanan toplamların doğru olduğundan ve hiç kimsenin iki kez oy vermediğinden nasıl emin olabilir?
+Her oy pusulası, gerçek ve anlık görüntü anında harcanmamış bir bakiye tarafından desteklendiğini gösteren sıfır bilgi kanıtları taşır. PIR tabanlı bir listede bulunmama kanıtı, hangi note olduğunu açığa çıkarmadan dayanak oluşturan note’un daha önce harcanmadığını gösterir.
 
-<details>
-<summary>Yanıt</summary>
+</FaqItem>
 
-Üç kanıt işi yapar. Her oy pusulası, gerçek bir anlık görüntü bakiyesiyle desteklendiğine dair sıfır bilgi kanıtı taşır; böylece dayanağı olmayan oylar sayılmaz. PIR tabanlı listede olmama kanıtı, arkasındaki notun harcanmamış olduğunu gösterir ve notu açıklamadan çifte oylamayı önler. Doğrulayıcılar toplamların şifresini çözdüğünde ise her biri bir doğruluk kanıtı yayımlar; böylece herhangi bir tam düğüm, nihai sayıların şifreli oy pusulalarından dürüstçe çözüldüğünü doğrulayabilir.
-</details>
+<FaqItem q="Who counts the votes?">
+
+En az 10 doğrulayıcıdan oluşan dağıtık bir grup sayımı yapar; hiçbiri tek başına hiçbir şeyin şifresini çözemez. Toplamları açıklamak için üçte ikisinin iş birliği yapması gerekir ve her şifre çözme işlemi, doğruluğu kanıtlayan herkese açık bir kanıtla birlikte sunulur.
+
+</FaqItem>
+
+<FaqItem q="Is the result binding?">
+
+Bu, coin sahiplerinin görüşlerini varlık miktarına göre ağırlıklandırılmış biçimde gösteren bir sinyaldir. Zcash’ın olağan yönetişim sürecine bilgi sağlar; değişikliği otomatik olarak yürürlüğe koymaz.
+
+</FaqItem>
+
+<FaqItem q="Can I run or audit this myself?">
+
+Evet. Oylama Zinciri yazılımı, devreler, PIR sistemi ve sayım denetleyicisi Valar Group tarafından yayımlanmıştır; herkes inceleyip çalıştırabilir.
+
+</FaqItem>
+
+## Anlayıp anlamadığınızı kontrol edin
+
+**Her oy pusulası şifreliyse ve her seçmen anonimse, yayımlanan toplamların doğru olduğundan ve hiç kimsenin iki kez oy kullanmadığından nasıl emin olunabilir?**
+
+Bu işi üç kanıt sağlar. Her oy pusulası, gerçek bir anlık görüntü bakiyesi tarafından desteklendiğini gösteren bir sıfır bilgi kanıtı taşır; böylece karşılığı olmayan oylar sayılmaz. PIR tabanlı bir listede bulunmama kanıtı, oy pusulasının dayandığı note’un harcanmamış olduğunu gösterir ve note’u açığa çıkarmadan çifte oylamayı önler. Doğrulayıcılar toplamların şifresini çözdüğünde her biri doğruluğu kanıtlayan bir kanıt yayımlar; böylece herhangi bir tam düğüm, nihai sayıların şifreli oy pusulalarından dürüstçe elde edildiğini doğrulayabilir.
 
 ## Kaynaklar
 
-- [NU7 Coinholder Vote duyurusu (Valar Group ve Project Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - anketin kapsamını, anlık görüntü yüksekliğini ve takvimini belirleyen forum gönderisi
-- [The Coinholder Voting Chain: teknik tasarım](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - bu sayfanın dayandığı protokol açıklaması
-- [Valar Group shielded oylama belgeleri](https://valargroup.gitbook.io/shielded-vote-docs) - oylama zinciri için güncel tutulan referans
-- [Valar Group oylama kodu ve denetimleri (GitHub)](https://github.com/valargroup/vote-sdk) - açık kaynak uygulama ve denetimleri
+- [NU7 Coin Sahibi Oylaması duyurusu (Valar Group ve Project Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - anketin kapsamını, anlık görüntü yüksekliğini ve takvimini belirleyen forum gönderisi
+- [Coin Sahibi Oylama Zinciri: teknik tasarım](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - bu sayfanın dayandığı protokol açıklaması
+- [Valar Group korumalı oylama belgeleri](https://valargroup.gitbook.io/shielded-vote-docs) - oylama Zinciri için güncel başvuru kaynağı
+- [Valar Group oylama kodu ve denetimleri (GitHub)](https://github.com/valargroup/vote-sdk) - açık kaynaklı uygulama ve denetimleri
 
 ## İlgili sayfalar
 
-- [Private Information Retrieval](../zcash-tech/private-information-retrieval) - özel çifte oy önlemenin arkasındaki listede olmama kanıtlama tekniği
-- [Ironwood](../zcash-tech/ironwood) - bakiyeleri oy ağırlığını belirleyen shielded havuz
-- [zk-SNARKs](../zcash-tech/zk-snarks) - bakiye ve uygunluk kanıtlarının arkasındaki kanıt sistemi
-- [Shielded Pools](../using-zcash/shielded-pools) - shielded bakiyenin ne olduğu ve neden gizli kaldığı
-- [Zcash Funding and Governance genel bakışı](../zcash-community/zcash-governance) - bu duyarlılık sinyalinin Zcash'in daha geniş karar sürecine nasıl katkı sağladığı
-- [Shielded Labs](../zcash-organizations/shielded-labs) - koordinatör multisig'in beş üyesinden biri
+- [Özel Bilgi Getirimi](/zcash-tech/private-information-retrieval) - gizlilik içinde çifte oylamayı önlemeye yarayan listede bulunmama kanıtı tekniği
+- [Ironwood](/zcash-tech/ironwood) - bakiyeleri oy ağırlığını belirleyen korumalı havuz
+- [zk-SNARKs](/zcash-tech/zk-snarks) - bakiye ve uygunluk kanıtlarının dayandığı kanıt sistemi
+- [Korumalı Havuzlar](/using-zcash/shielded-pools) - korumalı bakiyenin ne olduğu ve neden gizli kaldığı
+- [Zcash Finansman ve Yönetişim genel bakışı](/zcash-community/zcash-governance) - bu görüş sinyalinin Zcash’ın daha geniş karar alma sürecine nasıl katkı sağladığı
+- [Shielded Labs](/zcash-organizations/shielded-labs) - koordinatör çoklu imza grubunun beş üyesinden biri

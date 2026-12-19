@@ -1,63 +1,68 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZEC_and_Zcash.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="पृष्ठ संपादित करें"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zcash की मूल बातें
 
-## संक्षेप में
-
-- **ZEC** एक privacy-first डिजिटल currency है, जो Zcash blockchain पर निर्मित है
-- Bitcoin के विपरीत, ZEC zero-knowledge proofs का उपयोग करके पूरी तरह **shielded (private) transactions** को समर्थन देता है
-- आप अपनी वित्तीय गोपनीयता को नियंत्रित करते हैं: क्या प्रकट करना है, और किसे करना है, यह आप तय करते हैं
-- Zcash open-source, permissionless, और decentralized है
-
----
-
 ## ZEC क्या है?
 
+<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameBorder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
 
-<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+ZEC, Zcash ब्लॉकचेन (blockchain) की डिजिटल मुद्रा है। Bitcoin की तरह, इसे किसी बैंक या अन्य मध्यस्थ के बिना रखा और भेजा जा सकता है। Bitcoin से अलग, भुगतान (payment) सार्वजनिक होना ज़रूरी नहीं है: नेटवर्क यह जाने बिना इसकी पुष्टि कर सकता है कि किसने किसे भुगतान किया या कितनी राशि दी।
 
----
+#### निजी मुद्रा क्यों महत्वपूर्ण है?
 
-ZEC एक डिजिटल currency है जो Zcash blockchain पर आधारित है। यह वेब पर cash के सबसे निकट का रूप है। यद्यपि इसमें Bitcoin जैसी कई समान विशेषताएँ हैं, यह users को पूरी तरह private monetary transactions करने में सक्षम बनाकर Bitcoin की सबसे बड़ी कमी को दूर करता है।
+Bitcoin जैसी सार्वजनिक ब्लॉकचेन पर हर भुगतान सभी को दिखाई देता है, और एड्रेस अक्सर असली लोगों से जोड़े जा सकते हैं। आपका एड्रेस जानने वाला कोई भी व्यक्ति आपका बैलेंस और लेनदेन का इतिहास पढ़ सकता है। ब्लॉकचेन का विश्लेषण करने वाली कंपनियाँ बड़े पैमाने पर ऐसा करती हैं।
 
-#### private currency महत्वपूर्ण क्यों है?
-
-ZEC लोगों को permissionlessly data transfer करने का अवसर देता है। peer-to-peer, permissionless money system लोगों को केंद्रीकृत संस्थाओं से स्वतंत्र होकर value store करने या दूसरों के साथ transact करने की क्षमता देता है। ZEC लोगों को यह चुनने में सक्षम बनाता है कि वे अपनी वित्तीय जानकारी दूसरों के साथ कब साझा करना चाहते हैं।
+नकद इस तरह काम नहीं करता। Zcash आपको यह चुनने देता है कि वित्तीय जानकारी कब और किसके साथ साझा करनी है।
 
 #### संसाधन
 
-[Zcash और privacy का पक्ष](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
-
-[एक संरक्षित पारिस्थितिकी तंत्र](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
-
-[Zcash privacy सिफारिशें](https://z.cash/support/security/privacy-security-recommendations/)
+- [Zcash और गोपनीयता का पक्ष](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
+- [एक शील्डेड इकोसिस्टम](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+- [Zcash गोपनीयता संबंधी सुझाव](https://z.cash/support/security/privacy-security-recommendations/)
 
 ## Zcash क्या है?
 
-Zcash "Zerocash" protocol का एक implementation है। यह एक open-source, blockchain-based ledger है, जिसमें एक उन्नत zero-knowledge proving system शामिल है। Bitcoin के code पर आधारित, यह [transaction metadata](https://nym.com/blog/what-is-metadata) की गोपनीयता बनाए रखने वाले अपने proving system के माध्यम से privacy के उच्च मानक प्रदान करने में विशेषज्ञता रखता है। अपने मूल में, Zcash private data ownership है, जिसे transactions होने पर permissionlessly transfer किया जाता है।
-
-#### यह क्यों महत्वपूर्ण है?
-
-Zcash Bitcoin की सबसे बड़ी कमी को हल करता है; data का private ownership और transfer। ऐसी दुनिया में जहाँ blockchain applications और cryptocurrencies अधिक व्यापक रूप से स्वीकार की जा रही हैं, pseudonymous transactions अब user privacy की रक्षा के लिए व्यवहार्य विकल्प नहीं रह गए हैं। blockchain transactions का विश्लेषण करने के लिए surveillance applications का उपयोग अधिक व्यापक होता जा रहा है।
-
-<a href="">
-    <img src="/content-images/Zcash-logo-1-26747e0dd3.webp" alt="" width="60" height="60"/>
-</a>
+Zcash एक ओपन-सोर्स (open-source) ब्लॉकचेन (blockchain) है, जो Zerocash प्रोटोकॉल (protocol) लागू करता है। यह ज़ीरो-नॉलेज प्रूफ (zero-knowledge proofs) (zk-SNARKs) का उपयोग करके [लेनदेन मेटाडेटा](https://nym.com/blog/what-is-metadata) की रक्षा करता है। इसका पहला नोड सॉफ़्टवेयर Bitcoin के कोडबेस से लिया गया था, और नेटवर्क अब भी प्रूफ ऑफ़ वर्क का उपयोग करता है तथा कॉइन की सीमा 21 मिलियन है। गोपनीयता मुख्य अंतर है।
 
 #### संसाधन
 
-[मूल बातें](https://z.cash/the-basics/)
+- [मूल बातें](https://z.cash/the-basics/)
+- [यह कैसे काम करता है](https://z.cash/technology/)
 
-[यह कैसे काम करता है](https://z.cash/technology/)
+## शील्डेड और ट्रांसपेरेंट
+
+Zcash में दो तरह के एड्रेस (address) होते हैं, और इनके बीच का अंतर तय करता है कि भुगतान से कितनी जानकारी उजागर होती है।
+
+| | ट्रांसपेरेंट (transparent) | शील्डेड (shielded) |
+|--|--|--|
+| भेजने वाला | सार्वजनिक | छिपा हुआ |
+| पाने वाला | सार्वजनिक | छिपा हुआ |
+| राशि | सार्वजनिक | छिपी हुई |
+| मेमो (memo) | कोई नहीं | 512 बाइट तक का एन्क्रिप्टेड नोट |
+| किसके जैसा काम करता है | Bitcoin | नकद |
+
+राशि अलग-अलग पूल (pool) में रहती है: ट्रांसपेरेंट पूल और शील्डेड पूल (Sprout, Sapling, Orchard और Ironwood)। ट्रांसपेरेंट पूल और किसी शील्डेड पूल के बीच राशि ले जाना सार्वजनिक होता है, और भेजी गई राशि भी सार्वजनिक होती है। केवल वही ट्रांसफ़र पूरी तरह निजी होते हैं जो शील्डेड पूल के भीतर ही रहते हैं। [शील्डेड पूल](/using-zcash/shielded-pools) पेज हर पूल के बारे में बताता है, और [यूनिफ़ाइड एड्रेस](/zcash-tech/unified-addresses) दिखाते हैं कि एक एड्रेस कई पूल को कैसे कवर कर सकता है।
+
+## अपनी शर्तों पर जानकारी साझा करना
+
+Zcash पर गोपनीयता का मतलब गोपनीय रखना नहीं है। अगर किसी अकाउंटेंट, ऑडिटर या दूसरे पक्ष को आपकी गतिविधि देखनी हो, तो आप [व्यूइंग की](/zcash-tech/viewing-keys) साझा कर सकते हैं। इससे एक अकाउंट का केवल-पढ़ने की सुविधा वाला एक्सेस मिलता है और इससे खर्च नहीं किया जा सकता। एक बार देने के बाद इसे वापस नहीं लिया जा सकता, इसलिए सवाल का जवाब देने वाली सबसे सीमित की साझा करें।
+
+## Zcash क्या नहीं करता
+
+- यह डिफ़ॉल्ट रूप से आपको गुमनाम नहीं बनाता। ट्रांसपेरेंट एड्रेस का उपयोग करना, या पहचानी जा सकने वाली राशियों और समय पर शील्डेड पूल से पैसे भेजना और निकालना, निशान छोड़ सकता है।
+- यह लेनदेन होने की बात नहीं छिपाता, केवल उसके भीतर की जानकारी छिपाता है।
+- यह उस डिवाइस की सुरक्षा नहीं करता जिससे छेड़छाड़ की गई हो। अपना सीड फ्रेज़ ऑफ़लाइन और निजी रखें।
 
 ---
 
-## संबंधित पृष्ठ
+## संबंधित पेज
 
-- [नया उपयोगकर्ता मार्गदर्शक](/start-here/new-user-guide) — नए ZEC धारकों के लिए चरण-दर-चरण परिचय
-- [वॉलेट](/using-zcash/wallets) — अपने ZEC को रखने के लिए एक shielded वॉलेट चुनें
-- [ZEC खरीदना](/using-zcash/buying-zec) — ZEC कहाँ और कैसे प्राप्त करें
-- [शील्डेड पूल](/using-zcash/shielded-pools) — Zcash पूल लेनदेन को निजी कैसे रखते हैं
-- [zk-SNARKs](/zcash-tech/zk-snarks) — Zcash गोपनीयता के पीछे की क्रिप्टोग्राफी
+- [नए उपयोगकर्ता गाइड](/start-here/new-user-guide) - नए ZEC धारकों के लिए चरण-दर-चरण शुरुआत
+- [वॉलेट](/using-zcash/wallets) - अपने ZEC रखने के लिए शील्डेड वॉलेट चुनें
+- [ZEC की खरीद](/using-zcash/buying-zec) - ZEC कहाँ और कैसे हासिल करें
+- [शील्डेड पूल](/using-zcash/shielded-pools) - Zcash पूल लेनदेन को निजी कैसे रखते हैं
+- [यूनिफ़ाइड एड्रेस](/zcash-tech/unified-addresses) - कई पूल के लिए एक एड्रेस
+- [व्यूइंग की](/zcash-tech/viewing-keys) - खर्च करने का नियंत्रण छोड़े बिना सीमित जानकारी साझा करना
+- [zk-SNARKs](/zcash-tech/zk-snarks) - Zcash की गोपनीयता के पीछे की क्रिप्टोग्राफ़ी

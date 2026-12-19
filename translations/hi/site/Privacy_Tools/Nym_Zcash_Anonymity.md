@@ -2,63 +2,72 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="पृष्ठ संपादित करें"/>
 </a>
 
-# Nym Mixnet द्वारा Zcash के लिए गुमनामी
 
-> अंतिम सत्यापन: 18 अक्टूबर, 2026
+# Nym Zcash के लिए मिक्सनेट (mixnet) की गुमनामी
 
-Zcash shielded pools ऑन-चेन राशियों, प्रेषकों और प्राप्तकर्ताओं को छिपाते हैं। वे wallet और lightwallet server के बीच नेटवर्क पथ को नहीं छिपाते। Nym का mixnet उस अनुपस्थित नेटवर्क-लेयर सुरक्षा को जोड़ता है। अक्टूबर 2026 तक, एकीकरण प्रोडक्शन wallets (Zingo, Zkool) में सक्रिय है।
+Zcash शील्डेड (shielded) पूल (pool) ऑन-चेन (on-chain) राशियों, भेजने वालों और पाने वालों को छिपाते हैं। वे वॉलेट (wallet) और लाइटवॉलेट सर्वर के बीच नेटवर्क पाथ को नहीं छिपाते। Nym का मिक्सनेट नेटवर्क-लेयर (network-layer) पर यह छूटी हुई सुरक्षा जोड़ता है। Nym की घोषणा के अनुसार, यह सुविधा प्रोडक्शन वॉलेट में उपलब्ध है (Zingo, Zkool)।
 
-स्रोत: [कैसे Nym Zcash wallets में गुमनामी जोड़ता है](https://nym.com/blog/zcash-mixnet-anonymity) (Nym, 13 अक्टूबर 2026)।
+> **स्रोत:** [कैसे Nym, Zcash वॉलेट में गुमनामी जोड़ता है](https://nym.com/blog/zcash-mixnet-anonymity) (Nym, 13 अक्टूबर 2026)।
 
 ## क्या सुरक्षित है
 
-Nym transaction packets (आमतौर पर spending data और ZK proofs के 7–15 KB) को Sphinx packets में विभाजित करता है और उन्हें mixnet के माध्यम से रूट करता है। यह:
+Nym लेनदेन (transaction) के पैकेट (आमतौर पर 7–15 KB के खर्च डेटा और ज़ीरो-नॉलेज प्रूफ (zero-knowledge proof)) को स्फिंक्स पैकेट में तोड़ता है और उन्हें मिक्सनेट के ज़रिए रूट करता है। इससे:
 
-- lightwallet server से प्रेषक का IP छिपाता है
-- ट्रैफ़िक को अन्य Nym ट्रैफ़िक के साथ मिलाता है
-- डिफ़ॉल्ट सेटिंग्स पर लगभग 17 बिट entropy प्रदान करता है, जिसमें उद्धृत anonymity set 100,000 उपयोगकर्ताओं से अधिक है
+- भेजने वाले का IP, लाइटवॉलेट सर्वर से छिपा रहता है
+- ट्रैफ़िक दूसरे Nym ट्रैफ़िक के साथ घुल-मिल जाता है
+- डिफ़ॉल्ट सेटिंग पर लगभग 17 बिट की एंट्रॉपी मिलती है; उद्धृत गुमनामी समूह में 100,000 से अधिक उपयोगकर्ता हैं
 
-Zingo v7 में payments और price requests डिफ़ॉल्ट रूप से इसी पथ का अनुसरण करते हैं।
+Zingo v7 में भुगतान और मूल्य अनुरोध डिफ़ॉल्ट रूप से इसी पाथ का अनुसरण करते हैं।
 
 ## क्या सुरक्षित नहीं है
 
-Chain synchronization, nullifier queries, transaction fetches और mempool traffic वर्तमान में सामान्य indexer connection का उपयोग करते हैं। मिश्रित packets के बाहर का device-level या application-level metadata भी Nym के दायरे से बाहर है।
+चेन (chain) सिंक्रोनाइज़ेशन, नलिफ़ायर (nullifier) क्वेरी, लेनदेन प्राप्त करना और मेमपूल ट्रैफ़िक फ़िलहाल सामान्य इंडेक्सर कनेक्शन का उपयोग करते हैं। मिले-जुले पैकेट के बाहर का डिवाइस-स्तरीय या एप्लिकेशन-स्तरीय मेटाडेटा भी Nym के दायरे से बाहर है।
 
-यदि आपके threat model में sync traffic छिपाना आवश्यक है, तो native-mixnet wallet को system-level NymVPN के साथ संयोजित करें। [Nym VPN](/guides/nym-vpn) देखें।
+अगर आपके थ्रेट मॉडल में सिंक ट्रैफ़िक छिपाना ज़रूरी है, तो नेटिव मिक्सनेट वाले वॉलेट को सिस्टम-स्तरीय NymVPN के साथ इस्तेमाल करें। [Nym VPN](/guides/nym-vpn) देखें।
 
-## Wallets
+## वॉलेट
 
-| Wallet | स्थिति | टिप्पणियाँ |
+| वॉलेट | स्थिति | टिप्पणियाँ |
 | --- | --- | --- |
-| Zingo v7 | सक्रिय, डिफ़ॉल्ट | `makers run-cli`, `nym-proxy` को बंडल करता है। सत्र ऑफ़लाइन शुरू होता है; `--online`, `--remember-online`, या `--server` सहमति प्रदान करता है। |
-| Zkool | सक्रिय | Native mixnet integration। |
-| अन्य | NymVPN के माध्यम से | Wallet को system-level Mixnet mode के माध्यम से रूट करें। |
+| Zingo v7 | उपलब्ध, डिफ़ॉल्ट | `makers run-cli` में `nym-proxy` शामिल है। सेशन ऑफ़लाइन शुरू होता है; `--online`, `--remember-online` या `--server` सहमति देता है। |
+| Zkool | उपलब्ध | नेटिव मिक्सनेट इंटीग्रेशन। |
+| अन्य | NymVPN के ज़रिए | वॉलेट ट्रैफ़िक को सिस्टम-स्तरीय मिक्सनेट मोड से रूट करें। |
 
-Wallet-स्तर के पथ की सेटअप जानकारी [Zcash Wallet Traffic को Nym Mixnet के माध्यम से रूट करें](/guides/nym-mixnet-wallet-setup) में है।
+वॉलेट-स्तरीय पाथ सेट करने की जानकारी [Zcash वॉलेट ट्रैफ़िक को Nym मिक्सनेट से रूट करें](/guides/nym-mixnet-wallet-setup) में है।
 
-## समझौते
+## गति के समझौते
 
-Nym-रूटेड broadcast, clearnet (~3.4 s) की तुलना में लगभग 12.5× धीमा है। Tor तेज़ है (~3.7×), लेकिन mixing के बिना FIFO streams का उपयोग करता है, इसलिए एक वैश्विक adversary फिर भी correlation कर सकता है। साझा Nym user base बढ़ाना अतिरिक्त delay जोड़ने की तुलना में गुमनामी को अधिक प्रभावी ढंग से बढ़ाता है।
+| रूट | सापेक्ष देरी | मिक्सिंग | टिप्पणी |
+| --- | --- | --- | --- |
+| क्लियरनेट (clearnet) | 1× | कोई नहीं | आधार रेखा |
+| Tor | ~3.7× | कोई नहीं (FIFO स्ट्रीम) | वैश्विक हमलावर अब भी ट्रैफ़िक का सहसंबंध जोड़ सकता है |
+| Nym मिक्सनेट | ~12.5× (प्रति ब्रॉडकास्ट ~3.4 सेकंड) | हाँ | सबसे धीमा, लेकिन सबसे मज़बूत सुरक्षा के साथ |
 
-## Application-layer स्वच्छता: nym-swizzle-zcash
+साझा Nym उपयोगकर्ता आधार बढ़ाने से अतिरिक्त देरी जोड़ने की तुलना में गुमनामी ज़्यादा प्रभावी ढंग से बढ़ती है।
 
-नेटवर्क-लेयर सुरक्षा पर्याप्त नहीं है। एक पूर्ण mixnet या VPN के साथ भी, lightwallet server application-layer patterns देखकर sessions को अब भी लिंक कर सकता है:
+## एप्लिकेशन-लेयर की स्वच्छता: nym-swizzle-zcash
 
-- Resume-point chaining: clients ठीक `previous end + 1` से sync फिर शुरू करते हैं, इसलिए server केवल block height के आधार पर sessions को श्रृंखलाबद्ध कर सकता है।
-- Sync-then-send: wallets broadcast करने से तुरंत पहले sync करते हैं, जिससे server किसी transaction को पूर्व sync session से जोड़ सकता है।
+नेटवर्क-लेयर की सुरक्षा पर्याप्त नहीं है। एकदम सही मिक्सनेट या VPN के साथ भी, लाइटवॉलेट सर्वर एप्लिकेशन-लेयर के पैटर्न देखकर सेशन को जोड़ सकता है:
 
-[`nym-swizzle-zcash`](https://nym.com/docs/developers/swizzle/zcash) crate एक Zcash-विशिष्ट स्वच्छता नीति लागू करता है जो दोनों समस्याओं का समाधान करती है। यह light clients के लिए सामान्य `nym-swizzle` primitives को chain-aware policy में पैकेज करता है।
+- रीज़्यूम-पॉइंट चेनिंग: क्लाइंट ठीक `previous end + 1` से सिंक फिर शुरू करते हैं, इसलिए सर्वर सिर्फ़ ब्लॉक ऊँचाई के आधार पर सेशन को जोड़ सकता है।
+- सिंक-फिर-भेजें: वॉलेट ब्रॉडकास्ट करने से ठीक पहले सिंक करते हैं, जिससे सर्वर लेनदेन को पिछले सिंक से जोड़ सकता है।
 
-**परिमाणित sync ranges।** अनुरोधों को दिन-आकार की cells वाली नेटवर्क-व्यापी grid तक विस्तृत किया जाता है। शुरुआत को नीचे की ओर round किया जाता है और अंत को ऊपर की ओर। Ranges नियतात्मक, आरोही और असंबद्ध होती हैं। Reorg checks विस्तृत range के भीतर रहते हैं, ताकि सटीक resume point प्रकट न हो। गुमनामी noise के बजाय collision (कई wallets द्वारा समान boundaries जारी करना) से आती है।
+[`nym-swizzle-zcash`](https://nym.com/docs/developers/swizzle/zcash) क्रेट, Zcash-विशिष्ट स्वच्छता नीति लागू करता है जो इन दोनों समस्याओं का समाधान करती है। यह सामान्य `nym-swizzle` प्रिमिटिव को लाइट क्लाइंट के लिए चेन-जागरूक नीति में पैकेज करता है।
 
-**अलग किए गए broadcasts।** Transaction sends को ZIP 318 transfer scheduling से मेल खाते exponential distribution (औसत 144 blocks ≈ 3 घंटे, सीमा 576 blocks ≈ 12 घंटे) द्वारा विलंबित किया जाता है। विलंब सामान्य process lifetimes से अधिक होते हैं, इसलिए schedules को स्थायी रूप से संग्रहीत किया जाता है। Transaction केवल fire time पर एक ताज़ा tip के विरुद्ध बनाया जाता है। Sync और broadcast को अलग servers का उपयोग करना चाहिए।
+### परिमाणित सिंक रेंज
 
-Crate `BlockSource` और `TxBroadcaster` traits प्रदान करता है, `wasm32-unknown-unknown` के लिए compile होता है, और इसका अपना कोई network stack नहीं है। पूर्ण API और उदाहरणों के लिए [Nym docs](https://nym.com/docs/developers/swizzle/zcash) देखें।
+अनुरोधों को दिन के आकार वाले सेल के नेटवर्क-व्यापी ग्रिड तक बढ़ाया जाता है। शुरुआत को नीचे की ओर और अंत को ऊपर की ओर राउंड किया जाता है। रेंज नियतात्मक, आरोही क्रम में और एक-दूसरे से अलग होती हैं। रीऑर्ग जाँच बढ़ाई गई रेंज के भीतर ही रहती है, ताकि सटीक रीज़्यूम पॉइंट उजागर न हो। गुमनामी शोर के बजाय टकराव से आती है—कई वॉलेट एक जैसी सीमाएँ भेजते हैं।
+
+### अलग-अलग ब्रॉडकास्ट
+
+लेनदेन भेजने में घातांकीय वितरण के अनुसार देरी की जाती है (औसत 144 ब्लॉक ≈ 3 घंटे, अधिकतम 576 ब्लॉक ≈ 12 घंटे), जो ZIP 318 के ट्रांसफ़र शेड्यूलिंग से मेल खाती है। देरी सामान्य प्रोसेस के जीवनकाल से ज़्यादा होती है, इसलिए शेड्यूल स्थायी रूप से सहेजे जाते हैं। लेनदेन सिर्फ़ भेजने के समय, नए टिप के आधार पर बनाया जाता है। सिंक और ब्रॉडकास्ट के लिए अलग-अलग सर्वर इस्तेमाल किए जाने चाहिए।
+
+क्रेट `BlockSource` और `TxBroadcaster` ट्रेट उजागर करता है, `wasm32-unknown-unknown` के लिए कंपाइल होता है, और इसका अपना कोई नेटवर्क स्टैक नहीं है। पूरे API और उदाहरणों के लिए [Nym डॉक्यूमेंटेशन](https://nym.com/docs/developers/swizzle/zcash) देखें।
 
 ## स्रोत
 
-- [कैसे Nym Zcash wallets में गुमनामी जोड़ता है](https://nym.com/blog/zcash-mixnet-anonymity) — Nym, 13 अक्टूबर 2026
-- [nym-swizzle-zcash: Zcash Light Clients के लिए Hygiene Policy](https://nym.com/docs/developers/swizzle/zcash) — Nym Docs
+- [कैसे Nym, Zcash वॉलेट में गुमनामी जोड़ता है](https://nym.com/blog/zcash-mixnet-anonymity) — Nym, 13 अक्टूबर 2026
+- [nym-swizzle-zcash: Zcash लाइट क्लाइंट के लिए स्वच्छता नीति](https://nym.com/docs/developers/swizzle/zcash) — Nym डॉक्यूमेंटेशन
 - [Zingo + Nym](https://zingolabs.org/zingo/blog/zingo-nym/) — Zingo Labs
-- [Zcash Wallet Traffic को Nym Mixnet के माध्यम से रूट करें](/guides/nym-mixnet-wallet-setup) — ZecHub
+- [Zcash वॉलेट ट्रैफ़िक को Nym मिक्सनेट से रूट करें](/guides/nym-mixnet-wallet-setup) — ZecHub
 - [Nym VPN](/guides/nym-vpn) — ZecHub

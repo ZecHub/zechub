@@ -1,126 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Zcash를 사용하여 기부금을 비공개로 수령하기
+# Zcash으로 기부금을 비공개로 받기
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  초보자 - 5분
-</span>
+<span>초급 - 5분</span>
 
-## TL;DR
+잔액, 후원자 또는 거래 내역을 공개하지 않고 기부금을 받으세요. 대부분의 블록체인에서는 주소를 아는 사람이라면 누구나 이 3가지를 모두 확인할 수 있습니다. 거래정보 보호 Zcash 주소를 사용하면 이 정보가 비공개로 유지됩니다. 이 가이드는 창작자, 오픈 소스 기여자, 커뮤니티 및 온라인에서 후원을 모으는 모든 분을 위한 것입니다.
 
-- **보호된 (z) 주소**를 사용하세요.
-- 투명한 (t) 주소를 공개적으로 공유하지 마세요.
-- 기부자가 보호된 지갑에서 보내도록 장려하세요.
-- 거래와 본인의 신분을 연결하지 않도록 하세요.
+## 거래정보 보호 기부가 필요한 이유
 
-<br/>
+공개 기부 주소를 사용하면 잔액, 송금한 사람, 지금까지 받은 모든 결제 내역이 노출됩니다. 이로 인해 후원자들이 공개적으로 드러나고 감시나 표적이 될 수 있습니다.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> 이 가이드는 누구에게 적합한가요?
-- 기부금을 받는 창작자
-- 오픈소스 기여자
-- 자금을 모집하는 커뮤니티
-- 비공개 재정 지원을 원하는 모든 사람
+거래정보 보호 Zcash 거래는 송신자, 수신자 및 금액을 숨기므로 금융 관계망을 노출하지 않고 후원금을 받을 수 있습니다.
 
-<br/>
+## 필요한 것
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 문제점
+- 거래정보 보호 주소를 지원하는 지갑. 예: Zodl 또는 Zingo!. 자세한 내용은 [지갑 디렉터리](/wallets)를 참조하세요.
 
-대부분의 암호화폐는 모든 정보를 노출합니다:
-- 지갑 잔액
-- 누가 돈을 보냈는지
-- 전체 거래 내역
+## 기부금을 받는 방법
 
-이로 인해 심각한 위험이 발생합니다:
-- 재정적 프라이버시 손실
-- 표적이 되거나 감시당할 가능성
-- 기부자의 공개 노출
+### 1단계: 거래정보 보호 주소 만들기
 
-<br/>
+지갑을 열고 거래정보 보호 수신자가 포함된 통합 주소를 만드세요. 통합 주소는 `u1`로 시작합니다. `zs`로 시작하는 기존 거래정보 보호 주소도 여전히 사용할 수 있지만, 새 지갑에서는 통합 주소를 사용합니다.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Zcash의 장점
+### 2단계: 거래정보 보호 주소만 게시하기
 
-Zcash 보호된 거래는 다음을 숨깁니다:
-- 송신자 주소
-- 수신자 주소
-- 거래 금액
+웹사이트, 소셜 프로필 및 기부 페이지에 주소를 텍스트와 QR 코드로 게시하세요. `t1` 또는 `t3`로 시작하는 투명 주소는 절대 게시하지 마세요. 투명 주소를 사용하면 받은 모든 결제 내역이 공개됩니다.
 
-이로 인해 **재정적 그래프를 노출하지 않고** 자금을 받을 수 있습니다.
+### 3단계: 기부자에게 송금 방법 안내하기
 
-<br/>
+후원자에게 거래정보 보호 지갑에서 송금하도록 요청하세요. 투명 주소에서 송금하는 기부자는 본인의 주소와 금액을 노출하게 됩니다. 이 경우에도 잔액은 비공개로 유지됩니다. 가능하다면 페이지에 간단한 안내문을 추가하세요. 일부 거래소에서는 ZEC을 투명 주소로만 출금할 수 있기 때문입니다.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 필요한 사항
+### 4단계: 메모를 선택적으로 남기도록 안내하기
 
-- 보호된 주소를 지원하는 Zcash 지갑:
-  - Zodl
-  - Zingo!
-  - 기타 지원되는 지갑
+기부자는 거래정보 보호 결제에 이름이나 메시지와 같은 암호화된 메모를 첨부할 수 있습니다. 메모 첨부는 선택 사항이며 본인만 읽을 수 있다고 안내하세요.
 
-<br/>
+### 5단계: 주소와 신원을 분리하기
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 단계별 가이드
+분리해 두고 싶은 개인 정보 옆에 주소를 게시하지 마세요. 서로 관련 없는 프로젝트나 커뮤니티에는 별도의 주소를 사용하여 한쪽 후원자들이 다른 쪽과 연결되지 않도록 하세요.
 
-### 1단계: 보호된 주소 생성
-지갑을 열고 **z주소**를 생성합니다.
-이 주소는 일반적으로 `zs...`로 시작합니다.
+## 피해야 할 흔한 실수
 
-### 2단계: 보호된 주소만 공유하세요
+- **투명 주소 공유하기.** 모든 입금 내역이 공개됩니다.
+- **개인 신원 정보 옆에 주소 게시하기.** 누구나 본인과 지갑을 연결할 수 있습니다.
+- **서로 관련 없는 모금 활동에 같은 주소 사용하기.** 각 후원자 집단이 서로 연결됩니다.
+- **투명 주소에서 보내는 경우를 간과하기.** 해당 결제의 송신자 측 정보는 공개되므로, 기부자에게 거래정보 보호 방식으로 송금하도록 안내하세요.
 
-- 다음 위치에 z주소를 게시하세요:
-  - 웹사이트
-  - 소셜 미디어
-  - 기부 페이지
+## 관련 문서
 
-**투명한 (t) 주소는 절대 공유하지 마세요.**
-
-### 3단계: 기부자에게 안내하기(선택 사항이지만 권장됨)
-
-기부자를 다음과 같이 장려하세요:
-- 보호된 거래를 지원하는 지갑 사용
-- 보호된 풀에서 보내기 (투명한 주소는 피함)
-
-### 4단계: 기본 프라이버시 관리 유지
-
-- 관련 없는 신분에 동일한 주소 재사용을 피하세요.
-- 필요하지 않으면 본인의 주소를 개인 신분과 공개적으로 연결하지 마세요.
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 피해야 할 일반적인 실수
-
-- 투명한 (t) 주소 공유
-- 개인 신분과 함께 지갑을 게시
-- 보호 없이 투명한 출처에서 자금 수령
-- 여러 상황에서 동일한 주소 재사용
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 결과
-
-이제 다음과 같이 할 수 있습니다:
-- 기부금을 비공개로 받기
-- 지지자들을 보호하기
-- 재정 활동 노출을 피하기
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 관련 자료
-
-- [블록 탐색기가 볼 수 있는 것](/zcash-tech/what-a-block-explorer-can-see)
+- [블록 탐색기에서 확인할 수 있는 정보](/zcash-tech/what-a-block-explorer-can-see)
 - [지갑](/wallets)
+- [미국 비영리 단체로서 비공개 기부금 받기](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-<br/>
+## 진행 상황
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 진행 상황
+**8단계 중 1단계**
 
-**6단계 중 1단계**
-
-비공개로 자금을 받는 방법을 배웠습니다.
-
-<br/>
+자금을 비공개로 받는 방법을 알아보았습니다.
 
 ## 다음 단계
 
-여러분의 여정을 계속해보세요:
-
-- [신분과 연결되지 않은 상태에서 돈 보내기](/zcash-use-cases/send-money-without-linking-identity)
-
-<br/>
+- [신원을 연결하지 않고 송금하기](/zcash-use-cases/send-money-without-linking-identity)

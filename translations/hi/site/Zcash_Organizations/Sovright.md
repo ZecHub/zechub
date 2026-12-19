@@ -1,40 +1,58 @@
 # Sovright
-![Sovright](/content-images/sovright-16a27c0d24.webp)
 
-**Sovright** एक अमेरिकी 501(c3) गैर-लाभकारी संस्था है, जो मानव स्वायत्तता के समर्थन के लिए समर्पित है। Zcash अवसंरचना, mining, protocol development, और ecosystem support पर प्रारंभिक ध्यान के साथ, यह परियोजना ऐसे tools और services बनाती है जिनका उद्देश्य private digital currency infrastructure को मजबूत करना और Zcash network की दीर्घकालिक resilience का समर्थन करना है।
+**Sovright** एक गैर-लाभकारी संगठन है, जो अपने मिशन को मानव स्वायत्तता का समर्थन करना बताता है। इसकी शुरुआत Zcash इंफ्रास्ट्रक्चर, माइनिंग (mining), प्रोटोकॉल विकास और इकोसिस्टम सहायता से हुई थी, और यह निजी डिजिटल मुद्रा के इंफ्रास्ट्रक्चर को अधिक लचीला बनाने के लिए उपकरण (tools) और सेवाएँ विकसित करता है।
 
-Sovright को पहले **Bootstrap** के नाम से जाना जाता था। मूल नाम संस्था के उस शुरुआती लक्ष्य को दर्शाता था, जिसमें शून्य से एक Zcash infrastructure company खड़ी करना शामिल था।
+<OrgLinks items='[{"label": "Website", "href": "https://sovright.com/"}, {"label": "Mining pool", "href": "https://mining.sovright.com/"}, {"label": "Argos", "href": "https://argos.sovright.com/"}, {"label": "GitHub", "href": "https://github.com/sovright"}]' />
 
-[साइट देखें](https://sovright.com/)
+## एक नज़र में
 
-## नाम
+| | |
+|---|---|
+| **प्रकार** | गैर-लाभकारी संगठन, जिसे पुराने ECC ढाँचे के गैर-लाभकारी पक्ष का उत्तराधिकारी बताया गया है |
+| **नेतृत्व** | The Block के अनुसार, मिशेल लाई (कार्यकारी अध्यक्ष) और क्रिस्टी पोल्डसम (उत्पाद विकास)। Bootstrap के पूर्व बोर्ड सदस्य ज़की मैनियन का नाम भी इसमें शामिल है |
+| **उत्पाद** | पुराने वॉलेट (wallet) से धनराशि रिकवर करने के लिए Argos, और Sovright माइनिंग पूल (mining pool) |
+| **केंद्रित क्षेत्र** | Zcash इंफ्रास्ट्रक्चर, माइनिंग और इकोसिस्टम सहायता, जिसका दायरा अब सुरक्षित संचार, लचीले नेटवर्क और निजी कंप्यूटिंग तक बढ़ रहा है |
 
-**Sovright** नाम, **sovereign** और **right** का एक संयुक्त रूप है। यह संस्था के व्यक्तिगत sovereignty, privacy, और इस अधिकार पर केंद्रित दृष्टिकोण को दर्शाता है कि personal data, money, communications, compute, और online activity को कैसे नियंत्रित किया जाए, इसका चयन व्यक्ति स्वयं कर सके।
+## पृष्ठभूमि
 
-Sovright का कार्य Zcash से शुरू हुआ, जो एक privacy-preserving cryptocurrency है और shielded transactions का समर्थन करने के लिए zero-knowledge cryptography का उपयोग करती है। समय के साथ, संस्था का ध्यान private money से आगे बढ़कर व्यापक infrastructure चिंताओं तक फैल गया, जिनमें secure communications, resilient networks, private compute, और secure AI interactions शामिल हैं।
+Sovright, 2026 में Electric Coin Company और Bootstrap के विभाजन के बाद अस्तित्व में आया। स्रोत Bootstrap से इसके संबंध का वर्णन दो तरीकों से करते हैं:
 
-## Mining Pool
+- The Block की रिपोर्ट के अनुसार, Sovright तीन पूर्व Bootstrap बोर्ड सदस्यों द्वारा गवर्नेंस विवाद के बाद बनाया गया एक गैर-लाभकारी संगठन है। इस विवाद के चलते ECC टीम ने बाहर निकलकर [ZODL](/zcash-organizations/zodl) बनाया था। रिपोर्ट Sovright को ECC का गैर-लाभकारी उत्तराधिकारी बताती है।
+- The Energy Mag इसे पहले Bootstrap Org के नाम से जाना जाने वाला संगठन बताता है। किसी अन्य स्रोत में यह नहीं कहा गया है कि Bootstrap का नाम बदला गया था, इसलिए Bootstrap से इसके संबंध को लोगों और उत्तराधिकार के रूप में समझें।
 
-Sovright एक Zcash mining pool संचालित करता है, यहाँ:
+यह वह गैर-लाभकारी संगठन है जो इस विवाद में Bootstrap के पक्ष से आगे बढ़ा। जनवरी 2026 की घटनाओं के लिए [Electric Coin Company](/zcash-organizations/electric-coin-company) देखें।
 
-[mining.sovright.com](https://mining.sovright.com/)
+यह नाम **sovereign** और **right** को मिलाकर बना है। यह व्यक्तिगत संप्रभुता, गोपनीयता (privacy) और अपने निजी डेटा, धन, संचार, कंप्यूटिंग तथा ऑनलाइन गतिविधि पर नियंत्रण चुनने के अधिकार पर संगठन के ध्यान को दर्शाता है।
 
-Sovright Mining Pool को miner sovereignty का समर्थन करने और mining pool concentration को कम करने के लिए डिज़ाइन किया गया है। Proof-of-work networks में mining pool concentration एक बार-बार उभरने वाली चिंता है, क्योंकि कुछ ही pools अंततः network hashrate के बड़े हिस्से को नियंत्रित करने लगते हैं। इससे decentralization कमजोर हो सकती है और बड़े pool operators के व्यवहार पर निर्भरता बढ़ सकती है।
+## Argos: वॉलेट रिकवरी
 
-Sovright Mining Pool solo miners, छोटे operators, और अन्य प्रतिभागियों के लिए है, जो अधिक decentralized Zcash mining ecosystem का समर्थन करना चाहते हैं। यह pool transparent payout logic, auditability, और न्यूनतम operational fees पर जोर देता है।
+Sovright ने 30 जून 2026 को **Argos** की घोषणा की। यह उन लोगों के लिए एक उपकरण है जिनकी शील्डेड (shielded) धनराशि 2022 में Zecwallet Lite वॉलेट बंद होने के बाद उसमें फँस गई थी। धनराशि रिकवर करने के लिए उपयोगकर्ताओं को अब भी अपना पुराना सीड फ्रेज़ चाहिए। Sovright ने कहा है कि वह यह नहीं बता सकता कि कितने एड्रेस प्रभावित हैं और नुकसान को काफी बड़ा बताया है।
 
-वर्तमान testnet version payouts प्रदान नहीं करता है और केवल testing के लिए है।
+चरण-दर-चरण प्रक्रिया और सुरक्षा संबंधी सलाह के लिए [धनराशि रिकवर करना](/using-zcash/recovering-funds) देखें। किसी वेबसाइट पर कभी भी अपना सीड फ्रेज़ न लिखें।
 
-## (जल्द आ रहा है)
+## माइनिंग पूल
 
-### Network Resilience
+Sovright, [mining.sovright.com](https://mining.sovright.com/) पर Zcash माइनिंग पूल चलाता है। इसका टेस्टनेट संस्करण 15 जून 2026 को शुरू हुआ। इसका उद्देश्य अलग-अलग माइनर को Zcash की केंद्रित हैशरेट को बाँटने में मदद करना है। यह डिफ़ॉल्ट रूप से शील्डेड एड्रेस पर भुगतान करता है, इसलिए रिवॉर्ड सार्वजनिक रूप से ऑन-चेन (on-chain) दिखाई नहीं देते, जैसा कि ट्रांसपेरेंट एड्रेस (transparent address) पर भुगतान करने वाले पूल में होता है। इसमें न्यूनतम हैशरेट की कोई शर्त नहीं है और यह एकल माइनर तथा छोटे ऑपरेटर के लिए बनाया गया है। Sovright का कहना है कि यह पूल ट्रांसपेरेंट भुगतान तर्क, ऑडिट करने की क्षमता और न्यूनतम शुल्क पर ज़ोर देता है।
 
-Network resilience उस infrastructure की reliability और robustness को संदर्भित करता है, जो Zcash transactions को वहन करता है। Private transactions केवल cryptography पर ही निर्भर नहीं करतीं, बल्कि उनके नीचे मौजूद network infrastructure की availability और reliability पर भी निर्भर करती हैं।
+टेस्टनेट पूल वास्तविक ZEC का भुगतान नहीं करता और केवल परीक्षण के लिए है। पूल चुनने के तरीके के लिए [Zcash माइनिंग पूल](/using-zcash/zcash-mining-pools) और [Zcash माइनिंग गाइड](/using-zcash/zcash-mining-guide) देखें।
 
-Sovright, Zcash की व्यावहारिक security और usability को बनाए रखने के लिए network resilience को कार्य का एक आधारभूत क्षेत्र मानता है।
+प्रूफ-ऑफ-वर्क नेटवर्क में माइनिंग पूल का केंद्रीकरण एक बार-बार उठने वाली चिंता है: जब कुछ पूल हैशरेट के बड़े हिस्से को नियंत्रित करते हैं, तो डिसेंट्रलाइज़्ड व्यवस्था कमज़ोर होती है और नेटवर्क उन ऑपरेटरों के व्यवहार पर निर्भर हो जाता है।
 
-### Financial Sovereignty
+## केंद्रित क्षेत्र
 
-Financial sovereignty उस क्षमता को संदर्भित करती है, जिसमें व्यक्ति intermediaries की अनुमति पर निर्भर हुए बिना अपने funds को नियंत्रित और access कर सके। Zcash के संदर्भ में, इसमें private payments, self-custody, और ऐसी infrastructure शामिल है जो users को अपनी शर्तों पर transact करने की अनुमति देती है।
+- **नेटवर्क की लचीलापन।** Zcash लेनदेन (transaction) को आगे ले जाने वाले इंफ्रास्ट्रक्चर की विश्वसनीयता। निजी लेनदेन क्रिप्टोग्राफी के साथ-साथ इसी इंफ्रास्ट्रक्चर पर भी निर्भर करते हैं।
+- **वित्तीय संप्रभुता।** मध्यस्थों की अनुमति के बिना अपने धन को नियंत्रित करने और उस तक पहुँचने की क्षमता। इसमें निजी भुगतान, स्वयं कस्टडी और ऐसा इंफ्रास्ट्रक्चर शामिल है जो लोगों को अपनी शर्तों पर लेनदेन करने देता है।
+- **सुरक्षित संचार, निजी कंप्यूटिंग और सुरक्षित AI इंटरैक्शन।** संगठन ने कहा है कि निजी धन से आगे बढ़कर उसका काम इन क्षेत्रों में भी विस्तार कर रहा है।
 
-Sovright financial access और user-controlled money को व्यक्तिगत sovereignty के मुख्य घटक मानता है।
+## संबंधित पृष्ठ
+
+- [Electric Coin Company](/zcash-organizations/electric-coin-company): 2026 के विभाजन के केंद्र में रहा संगठन
+- [ZODL](/zcash-organizations/zodl): पूर्व ECC टीम द्वारा बनाया गया संगठन
+- [धनराशि रिकवर करना](/using-zcash/recovering-funds): Argos रिकवरी की प्रक्रिया
+- [Zcash माइनिंग पूल](/using-zcash/zcash-mining-pools): पूल चुनने का तरीका
+
+## स्रोत
+
+- [नया Zcash गैर-लाभकारी संगठन Sovright वॉलेट रिकवरी उपकरण ZEC पेश करता है](https://www.theblock.co/news/ecosystems/2026-06-30-new-zcash-nonprofit-sovright-unveils-zec-wallet-recovery-tool-406731), The Block, 30 जून 2026
+- [Sovright शील्डेड भुगतान के साथ Zcash माइनिंग पूल टेस्टनेट शुरू करता है](https://theenergymag.com/news/2026-06-15/sovright-zcash-pool), The Energy Mag, 15 जून 2026
+- [Sovright](https://sovright.com/)

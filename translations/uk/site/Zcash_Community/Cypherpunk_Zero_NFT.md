@@ -7,15 +7,15 @@
 
 # Cypherpunk Zero
 
-Cypherpunk Zero — це серія оповідей, зосереджена навколо Zero, молодої хакерки-кіберпанки та борчині за свободу. Наразі Zero живе в антиутопічному кошмарі й використовує код, щоб боротися проти централізованих воротарів, які сковують суспільство. Історію було натхнено Zcash та криптографією Halo. Творча робота є спільним проєктом ECC, Stranger World, Might Jaxx і вибраних партнерів екосистеми. Творча робота найбільше зосереджувалася на серії [NFT](https://opensea.io/collection/cypherpunk-zero), а також було випущено [колекційну іграшку](https://mightyjaxx.com/products/cypherpunk-zero). Спільнота NFT, переважно активна в Twitter, навіть створила [децентралізовану організацію (DAO)](https://twitter.com/CypherpunkDAO) для організації та виконання проєктів на підтримку кампанії й ширшої спільноти Zcash.
+Cypherpunk Zero — це серія оповідей про Zero, молоду хакерку-шифропанка та борчиню за свободу. Зараз Zero живе в антиутопічному кошмарі й використовує код, щоб боротися з централізованими наглядачами, які тримають суспільство в кайданах. Історію надихнули Zcash та Halo криптографія. Ця творча робота є результатом співпраці між ECC, Stranger World, Might Jaxx та окремими партнерами екосистеми. Найбільше уваги в межах творчого проєкту приділено серії [NFT](https://opensea.io/collection/cypherpunk-zero), а також було випущено [колекційну іграшку](https://mightyjaxx.com/products/cypherpunk-zero). Спільнота NFT, активна переважно на Twitter, навіть створила [децентралізовану організацію (DAO)](https://twitter.com/CypherpunkDAO), щоб організовувати й реалізовувати проєкти на підтримку кампанії та ширшої спільноти Zcash.
 
-## Дорожня карта без дорожньої карти
+## Антидорожня карта
 
-Ми бачили надто багато проєктів, які надмірно обіцяють і недостатньо виконують свої NFT-дорожні карти. Тому формальної дорожньої карти немає. Будьте певні: для власників NFT ми готуємо неймовірні ексклюзивні переваги — деякі очікувані, деякі неочікувані. Пристебніть паски та приєднуйтеся до нас у цій подорожі.
+Ми бачили надто багато проєктів, які обіцяють більше, ніж можуть виконати, у своїх дорожніх картах NFT. Тож офіційної дорожньої карти немає. Повірте, ми готуємо деякі неймовірні ексклюзивні переваги для власників NFT — як очікувані, так і несподівані. Пристебніться та вирушайте з нами в цю подорож.
 
 ## Управління
 
-[Snapshot](https://snapshot.box/#/s:cypherpunkzerodao.eth) — спеціальний портал DAO на vote.cypherpunkzero.com було закрито, і його домен більше не відповідає; це збережений простір Snapshot.
+[Snapshot](https://snapshot.box/#/s:cypherpunkzerodao.eth) — спеціальний портал DAO на vote.cypherpunkzero.com більше не працює, а його домен більше не розпізнається; це чинний простір Snapshot.
 
 [Guild](https://guild.xyz/cypherpunkzerodao)
 
@@ -35,32 +35,32 @@ Cypherpunk Zero — це серія оповідей, зосереджена н�
 </div>
 
 
-## У якому блокчейні розміщені NFT?
+## У якому ланцюзі розміщені NFT?
 
 [Ethereum](https://etherscan.io/address/0x3e86d6cf041b719c575f57050697c115f0a53758)
 
-## Який розподіл токенів?
+## Як розподіляються токени?
 
-*Загальна пропозиція*: 10 000 унікальних генеративних NFT в Ethereum Mainnet
-4% пропозиції (перші 400 NFT) було аірдропнуто раннім прихильникам проєкту, які придбали Zcash X Mighty Jaxx: Cypherpunk Zero Genesis Edition Toy 59.
+*Загальна кількість*: 10,000 унікальних генеративних NFT в основній мережі Ethereum
+4% від загальної кількості (перші 400 NFT) було роздано раннім прихильникам проєкту, які придбали Zcash X Mighty Jaxx: Cypherpunk Zero Genesis Edition Toy 59.
 
-72% пропозиції (7 200 NFT) буде випущено для публіки за допомогою нового механізму білого списку, що вимагає використання гаманця Zcash, який підтримує зашифровані мемо (докладніше нижче).
+72% від загальної кількості (7,200 NFT) буде випущено для широкої публіки за допомогою нового механізму внесення до білого списку, для якого потрібен гаманець Zcash із підтримкою зашифрованих приміток (докладніше нижче).
 
-24% пропозиції (2 400 NFT) утримуватиме ECC у Cypherpunk Reserve для використання в майбутніх ініціативах, що просувають Zcash і конфіденційність у просторі Web3.
+24% від загальної кількості (2,400 NFT) зберігатимуться в ECC у резерві Cypherpunk для майбутніх ініціатив, що сприятимуть розвитку Zcash і приватності в екосистемі Web3.
 
 
-# Білий список Cypherpunk Zero v2 
+# Cypherpunk Білий список Zero v2 
 
-Так, оригінальну колекцію зламали, майбутнє ще не написане.
+Так, оригінальну колекцію зламали, а майбутнє ще не визначене.
 
 ## Ресурси
 
 [Cypherpunk Zero Twitter](https://twitter.com/cypherpunkZero)
 
-[Колекція Cypherpunk Zero OpenSea](https://opensea.io/collection/cypherpunk-zero)
+[Cypherpunk Колекція Zero OpenSea](https://opensea.io/collection/cypherpunk-zero)
 
-[Cypherpunk Zero DAO Twitter](https://twitter.com/CypherpunkDAO)
+[Cypherpunk DAO Zero Twitter](https://twitter.com/CypherpunkDAO)
 
-[Cypherpunk Zero DAO Discord](https://discord.com/invite/sjfgXys4Jf)
+[Cypherpunk DAO Zero Discord](https://discord.com/invite/sjfgXys4Jf)
 
-[Мега-тред Cypherpunk Zero NFT](https://forum.zcashcommunity.com/t/cypherpunk-zero-nft-megathread/41502?u=dismad)
+[Cypherpunk Великий тред про NFT Zero](https://forum.zcashcommunity.com/t/cypherpunk-zero-nft-megathread/41502?u=dismad)

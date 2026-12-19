@@ -1,91 +1,184 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Who_Can_See_Your_Zcash_Payment.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Modifier la page"/>
 </a>
 
-# Qui peut voir votre paiement Zcash ?
-
-## En bref
-
-- Zcash vous offre **deux types d’adresse** : transparentes (`t`) et protégées (`z` ou `u`).
-- Ce que le public peut voir dépend du type d’adresses entre lesquelles votre paiement circule.
-- Seul un paiement **protégé vers protégé** masque l’expéditeur, le destinataire et le montant.
-- Une adresse protégée n’est pas une seule clé. C’est un petit ensemble de clés, et vous pouvez fournir un **accès en lecture seule sans donner la possibilité de dépenser**.
-- Une viewing key **ne peut pas être retirée** une fois que vous l’avez partagée.
-
----
+# Qui peut voir votre Zcash Payment ?
 
 ## La première chose à comprendre
 
-Sur la plupart des blockchains, il n’y a pas de choix à faire. Tout ce que vous envoyez est public, pour toujours, pour toute personne qui regarde.
+Sur la plupart des blockchains, vous n’avez pas le choix. Tout ce que vous envoyez est public, pour toujours, et visible par tous.
 
-Zcash vous donne au contraire le choix. Ce choix se fait deux fois : **une première fois lorsque vous choisissez à quelle adresse envoyer, et une seconde fois lorsque vous décidez qui reçoit une clé pour lire votre historique.**
+Zcash vous laisse choisir. Et ce choix se fait deux fois : **une fois lorsque vous choisissez l’adresse à laquelle envoyer vos fonds, et une fois lorsque vous décidez qui reçoit une clé pour lire votre historique.**
 
-L’illustration ci-dessous couvre les deux.
+L’image ci-dessous illustre ces deux choix.
 
-![Types de clés Zcash et ce qu’un explorateur de blocs peut voir pour chacun des quatre chemins de transaction](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
+![Zcash key types and what a block explorer can see for each of the four transaction paths](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
 
 ---
 
 ## Premier choix : quelle adresse
 
-Chaque paiement Zcash circule entre deux adresses, et chacune peut être transparente ou protégée. Cela donne quatre chemins, et chacun laisse fuiter une quantité différente d’informations.
+Chaque Zcash payment passe d’une adresse à une autre, et chacune peut être transparente ou protégée. Cela donne quatre possibilités, qui ne révèlent pas toutes la même quantité d’informations.
 
-Le principe est plus simple qu’il n’y paraît : **tout ce qui touche une adresse transparente devient public.** Un paiement qui reste entièrement dans la réserve protégée ne révèle rien, à part les frais.
+<div className="hidden md:block">
 
-C’est particulièrement important lorsque vous retirez des fonds d’un exchange. De nombreux exchanges n’envoient que vers des adresses transparentes, donc le retrait est public. Protégez vous-même les fonds dès leur arrivée, avant de les dépenser.
+| De | Vers | Expéditeur | Destinataire | Montant |
+| --- | --- | --- | --- | --- |
+| Transparente | Transparente | Public | Public | Public |
+| Transparente | Protégée | Public | Caché | Public |
+| Protégée | Transparente | Caché | Public | Public |
+| Protégée | Protégée | Caché | Caché | Caché |
 
-Pour un examen plus approfondi de ce qu’un explorateur lit exactement, consultez [Ce qu’un explorateur de blocs peut voir](/zcash-tech/what-a-block-explorer-can-see).
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**De transparente à transparente**
+
+Expéditeur : Public
+
+Destinataire : Public
+
+Montant : Public
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**De transparente à protégée**
+
+Expéditeur : Public
+
+Destinataire : Caché
+
+Montant : Public
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**De protégée à transparente**
+
+Expéditeur : Caché
+
+Destinataire : Public
+
+Montant : Public
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**De protégée à protégée**
+
+Expéditeur : Caché
+
+Destinataire : Caché
+
+Montant : Caché
+
+</div>
+
+</div>
+
+Les frais sont publics dans tous les cas.
+
+Le principe est plus simple qu’il n’y paraît : **tout ce qui touche une adresse transparente devient public.** Un paiement qui reste dans le pool protégé du début à la fin ne révèle rien d’autre que les frais.
+
+C’est particulièrement important lorsque vous retirez des fonds d’un exchange. De nombreux exchanges n’envoient des fonds qu’à des adresses transparentes : le retrait est donc public. Protégez vous-même les fonds dès leur arrivée, avant de les dépenser.
+
+Pour en savoir plus sur ce qu’un explorateur peut lire exactement, consultez [Ce qu’un explorateur de blocs peut voir](/zcash-tech/what-a-block-explorer-can-see).
 
 ---
 
 ## Deuxième choix : qui reçoit une clé
 
-Une confidentialité qu’on ne peut jamais lever n’est pas utile. Il arrive que vous ayez besoin de prouver quelque chose à un comptable, à un auditeur ou à l’administration fiscale. Zcash gère cela sans vous demander de renoncer au contrôle.
+Une confidentialité que vous ne pouvez jamais lever n’est pas utile. Vous devrez parfois prouver quelque chose à un comptable, à un auditeur ou à l’administration fiscale. Zcash vous permet de le faire sans vous demander de renoncer au contrôle de vos fonds.
 
-**Clé de dépense.** Voit tout et déplace les fonds. C’est l’argent. Elle reste avec vous et n’est jamais partagée avec qui que ce soit, pour aucune raison.
+<div className="hidden md:block">
 
-**Full Viewing Key.** Lecture seule. Elle montre l’activité entrante et sortante ainsi que les soldes, mais ne permet pas de dépenser un seul zatoshi. C’est ce que vous remettez à un auditeur ou à un comptable.
+| Clé | Ce qu’elle permet de faire | Qui la reçoit |
+| --- | --- | --- |
+| **Clé de dépense** | Permet de tout voir et de déplacer les fonds. C’est l’argent. | Personne. Elle reste avec vous et n’est jamais partagée, quelle qu’en soit la raison. |
+| **Full Viewing Key** | Lecture seule. Affiche les activités entrantes et sortantes ainsi que les soldes, mais ne permet pas de dépenser le moindre zatoshi. | Un auditeur ou un comptable. |
+| **Incoming Viewing Key** | Plus limitée encore : affiche uniquement les paiements reçus. | Un exchange ou un commerçant qui doit confirmer la réception d’un dépôt, tandis que la clé de dépense reste sur un appareil matériel qui n’est jamais connecté à Internet. |
 
-**Incoming Viewing Key.** Encore plus restreinte : elle ne montre que les paiements entrants. Un exchange ou un commerçant peut l’utiliser pour confirmer que votre dépôt est bien arrivé, tandis que la clé de dépense reste sur un matériel qui ne touche jamais Internet.
+</div>
 
-L’ordre a son importance. Donnez la clé la plus restreinte qui permet d’accomplir la tâche, pas la plus large que vous avez sous la main.
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Clé de dépense**
+
+Permet de tout voir et de déplacer les fonds. C’est l’argent.
+
+*Qui la reçoit :* Personne. Elle reste avec vous et n’est jamais partagée, quelle qu’en soit la raison.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+Lecture seule. Affiche les activités entrantes et sortantes ainsi que les soldes, mais ne permet pas de dépenser le moindre zatoshi.
+
+*Qui la reçoit :* Un auditeur ou un comptable.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+Plus limitée encore : affiche uniquement les paiements reçus.
+
+*Qui la reçoit :* Un exchange ou un commerçant qui doit confirmer la réception d’un dépôt, tandis que la clé de dépense reste sur un appareil matériel qui n’est jamais connecté à Internet.
+
+</div>
+
+</div>
+
+L’ordre compte. Donnez la clé la plus limitée qui permet d’accomplir la tâche, et non la clé la plus large dont vous disposez.
 
 ---
 
-## La partie que les débutants manquent souvent
+## Ce que les débutants ne remarquent pas
 
-**Une viewing key ne peut pas être révoquée.** Il n’existe pas de bouton « annuler le partage ». Une fois que quelqu’un l’a, cette personne peut lire cette adresse aussi longtemps qu’elle existe. Si vous devez couper l’accès, vous déplacez vos fonds vers une nouvelle adresse.
+**Une clé pour lecture seule ne peut pas être révoquée.** Il n’existe pas de bouton « Annuler le partage ». Une fois qu’une personne possède cette clé, elle peut lire cette adresse aussi longtemps qu’elle existe. Si vous devez lui couper l’accès, transférez vos fonds vers une nouvelle adresse.
 
-**Les frais sont publics même dans un paiement entièrement protégé.** Le montant est masqué ; les frais ne le sont pas.
+**Les frais sont publics, même pour un paiement entièrement protégé.** Le montant est caché, mais pas les frais.
 
-**Ce qui est public l’est de façon permanente.** Tout ce que la chaîne montre aujourd’hui, elle le montrera encore dans vingt ans. Décider de protéger un paiement *après* l’avoir envoyé n’est pas quelque chose que vous pouvez faire.
+**Une information publique le reste pour toujours.** Tout ce que la chaîne affiche aujourd’hui sera encore visible dans 20 ans. Vous ne pouvez pas décider de protéger un paiement *après* l’avoir envoyé.
 
 ---
 
 ## Passez à la pratique
 
-- Utilisez un wallet qui protège par défaut, comme [ZODL](https://zodl.com) ou [Zingo!](https://www.zingolabs.org/).
+- Utilisez un portefeuille qui protège les fonds par défaut, comme [ZODL](https://zodl.com) ou [Zingo!](https://www.zingolabs.org/).
 - Protégez les fonds dès leur arrivée depuis un exchange, avant de les dépenser.
-- Payez vers des adresses protégées chaque fois que le destinataire en prend en charge une.
-- Avant de partager une viewing key, demandez quelle est la plus petite clé qui permet de répondre à la question posée.
+- Envoyez vos paiements vers des adresses protégées chaque fois que le destinataire en accepte une.
+- Avant de partager une clé pour lecture seule, demandez-vous quelle est la clé la plus limitée qui répond à la question posée.
 
 ---
 
 ## Ressources
 
-- [Explication des viewing keys (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [Divulgation sélective et viewing keys (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ZIP 310 : Viewing keys](https://zips.z.cash/zip-0310)
-- [Comment fonctionne la technologie Zcash](https://z.cash/technology/)
+- [Explication des clés pour lecture seule (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [Divulgation sélective et clés pour lecture seule (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ZIP 310 : Clés pour lecture seule](https://zips.z.cash/zip-0310)
+- [Fonctionnement de la technologie Zcash](https://z.cash/technology/)
 
 ## Pages connexes
 
-- [Les bases de Zcash](/start-here/what-is-zec-and-zcash)
-- [Guide Zcash pour les nouveaux utilisateurs](/start-here/new-user-guide)
+- [Zcash : les bases](/start-here/what-is-zec-and-zcash)
+- [Zcash : guide pour les nouveaux utilisateurs](/start-here/new-user-guide)
 - [Ce qu’un explorateur de blocs peut voir](/zcash-tech/what-a-block-explorer-can-see)
-- [Viewing keys](/zcash-tech/viewing-keys)
+- [Clés pour lecture seule](/zcash-tech/viewing-keys)
 - [Transactions](/using-zcash/transactions)
 
 ---
 
-*Si vous souhaitez ajouter ou proposer des modifications à cette page du wiki, rendez-vous sur le [dépôt GitHub de ZecHub](https://github.com/ZecHub/zechub) et soumettez une pull request.*
+*Si vous souhaitez ajouter des modifications à cette page wiki ou en suggérer, rendez-vous sur le dépôt [ZecHub GitHub](https://github.com/ZecHub/zechub) et soumettez une pull request.*

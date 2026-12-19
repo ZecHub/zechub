@@ -2,25 +2,15 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Ni Nani Anaweza Kuona Malipo Yako ya Zcash?
-
-## Kwa Ufupi
-
-- Zcash hukupa **aina mbili za anwani [address]**: za uwazi [transparent] (`t`) na za faragha [shielded] (`z` au `u`).
-- Kiasi ambacho umma unaweza kuona hutegemea aina za anwani ambazo malipo yako hupitia.
-- Malipo ya **kutoka ya faragha hadi ya faragha** pekee huficha mtumaji, mpokeaji, na kiasi.
-- Anwani ya faragha si ufunguo mmoja. Ni mkusanyiko mdogo wa funguo, na unaweza kutoa **ufikiaji wa kusoma pekee bila kutoa uwezo wa kutumia pesa**.
-- Ufunguo wa kutazama [viewing key] **hauwezi kurejeshwa** baada ya kuushiriki.
-
----
+# Nani Anaweza Kuona Zcash Payment Yako?
 
 ## Jambo moja la kuelewa kwanza
 
-Kwenye blockchain nyingi hakuna chaguo la kufanya. Kila kitu unachotuma huwa wazi kwa umma, milele, kwa yeyote anayetazama.
+Kwenye blockchains nyingi, hakuna chaguo la kufanya. Kila kitu unachotuma huwa hadharani milele, kwa mtu yeyote anayetazama.
 
-Badala yake, Zcash hukupa chaguo. Chaguo hilo hufanywa mara mbili: **mara moja unapochagua anwani ya kutuma, na mara moja unapoamua ni nani anayepata ufunguo wa kusoma historia yako.**
+Zcash hukupa chaguo badala yake. Chaguo hilo hufanywa mara mbili: **mara moja unapochagua anwani ya kutuma pesa, na mara moja unapoamua nani atapewa ufunguo wa kusoma historia yako.**
 
-Picha iliyo hapa chini inahusu yote mawili.
+Mchoro ulio hapa chini unaonyesha mambo yote mawili.
 
 ![Zcash key types and what a block explorer can see for each of the four transaction paths](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
 
@@ -28,64 +18,167 @@ Picha iliyo hapa chini inahusu yote mawili.
 
 ## Chaguo la kwanza: anwani ipi
 
-Kila malipo ya Zcash husafiri kati ya anwani mbili, na kila moja inaweza kuwa ya uwazi au ya faragha. Hilo huleta njia nne, na kila moja hufichua kiasi tofauti.
+Kila Zcash payment huhamishwa kati ya anwani mbili, na kila anwani inaweza kuwa ya uwazi au ya faragha. Hilo hutoa njia nne, ambazo kila moja hufichua kiwango tofauti cha taarifa.
 
-Muundo wake ni rahisi kuliko unavyoonekana: **chochote kinachogusa anwani ya uwazi huwa wazi kwa umma.** Malipo yanayobaki ndani ya bwawa la faragha [shielded pool] kwa njia yote hayafichui chochote isipokuwa ada [fee].
+<div className="hidden md:block">
 
-Hili ni muhimu zaidi unapotoa fedha kutoka kwenye soko la kubadilishana sarafu [exchange]. Masoko mengi ya kubadilishana sarafu hutuma tu kwa anwani za uwazi, hivyo utoaji huo huwa wazi kwa umma. Fanya fedha ziwe za faragha mwenyewe mara tu zinapowasili, kabla hujazitumia.
+| Kutoka | Kwenda | Mtumaji | Mpokeaji | Kiasi |
+| --- | --- | --- | --- | --- |
+| Ya uwazi | Ya uwazi | Hadharani | Hadharani | Hadharani |
+| Ya uwazi | Ya faragha | Hadharani | Imefichwa | Hadharani |
+| Ya faragha | Ya uwazi | Imefichwa | Hadharani | Hadharani |
+| Ya faragha | Ya faragha | Imefichwa | Imefichwa | Imefichwa |
 
-Kwa uchambuzi wa kina wa kile ambacho kichunguzi cha block husoma hasa, tazama [Kile ambacho kichunguzi cha block kinaweza kuona](/zcash-tech/what-a-block-explorer-can-see).
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Ya uwazi kwenda ya uwazi**
+
+Mtumaji: Hadharani
+
+Mpokeaji: Hadharani
+
+Kiasi: Hadharani
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Ya uwazi kwenda ya faragha**
+
+Mtumaji: Hadharani
+
+Mpokeaji: Imefichwa
+
+Kiasi: Hadharani
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Ya faragha kwenda ya uwazi**
+
+Mtumaji: Imefichwa
+
+Mpokeaji: Hadharani
+
+Kiasi: Hadharani
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Ya faragha kwenda ya faragha**
+
+Mtumaji: Imefichwa
+
+Mpokeaji: Imefichwa
+
+Kiasi: Imefichwa
+
+</div>
+
+</div>
+
+Ada [fee] huwa hadharani katika hali zote.
+
+Mwelekeo wake ni rahisi kuliko unavyoonekana: **chochote kinachogusa anwani ya uwazi huwa hadharani.** Malipo yanayobaki ndani ya bwawa la faragha [pool] muda wote hufichua ada pekee.
+
+Jambo hili ni muhimu zaidi unapotoa pesa kutoka kwenye soko la kubadilishana sarafu [exchange]. Masoko mengi ya kubadilishana sarafu hutuma pesa kwenye anwani za uwazi pekee, kwa hiyo utoaji wa pesa huwa hadharani. Fanya pesa hizo ziwe za faragha mara tu zinapowasili, kabla hujazitumia.
+
+Ili kupata maelezo zaidi kuhusu kile hasa ambacho kichunguzi cha block [block explorer] kinaweza kusoma, tazama [Kile ambacho kichunguzi cha block kinaweza kuona](/zcash-tech/what-a-block-explorer-can-see).
 
 ---
 
 ## Chaguo la pili: nani anapata ufunguo
 
-Faragha ambayo huwezi kuiondoa kamwe haina manufaa. Wakati mwingine unahitaji kuthibitisha jambo kwa mhasibu, mkaguzi, au ofisi ya kodi. Zcash hushughulikia hili bila kukuomba uache udhibiti.
+Faragha [privacy] ambayo huwezi kuiondoa kamwe haina manufaa. Wakati mwingine unahitaji kuthibitisha jambo kwa mhasibu, mkaguzi wa hesabu au ofisi ya ushuru. Zcash hushughulikia hili bila kukuomba uachie udhibiti.
 
-**Ufunguo wa kutumia pesa [spending key].** Huona kila kitu na kuhamisha fedha. Hizi ndizo pesa. Hubaki kwako na haushirikiwi na mtu yeyote, kwa sababu yoyote.
+<div className="hidden md:block">
 
-**Full Viewing Key.** Wa kusoma pekee. Huonyesha shughuli za kuingia na kutoka pamoja na salio, lakini hauwezi kutumia zatoshi hata moja. Huu ndio unaompa mkaguzi au mhasibu.
+| Ufunguo | Unachoweza kufanya | Nani anapewa |
+| --- | --- | --- |
+| **Ufunguo wa kutumia pesa [spending key]** | Huona kila kitu na huhamisha pesa. Huu ndio ufunguo wa pesa. | Hakuna mtu. Hubaki kwako na hushirikiwi kamwe, kwa sababu yoyote ile. |
+| **Full Viewing Key** | Wa kusoma pekee. Huonyesha shughuli zinazoingia na zinazotoka pamoja na salio, lakini hauwezi kutumia hata zatoshi moja. | Mkaguzi wa hesabu au mhasibu. |
+| **Incoming Viewing Key** | Ni finyu zaidi: huonyesha malipo yanayoingia pekee. | Soko la kubadilishana sarafu au mfanyabiashara anayehitaji kuthibitisha kuwa amana imewasili, huku ufunguo wa kutumia pesa ukibaki kwenye kifaa ambacho hakigusi kamwe intaneti. |
 
-**Incoming Viewing Key.** Ni mwembamba zaidi: huonyesha malipo yanayowasili pekee. Soko la kubadilishana sarafu au mfanyabiashara anaweza kuutumia kuthibitisha kwamba amana yako imewasili, huku ufunguo wa kutumia pesa ukibaki kwenye hardware wallet ambayo haigusi mtandao kamwe.
+</div>
 
-Mpangilio huu ni muhimu. Toa ufunguo mwembamba zaidi unaotekeleza kazi hiyo, si ulio mpana zaidi ulio nao.
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Ufunguo wa kutumia pesa**
+
+Huona kila kitu na huhamisha pesa. Huu ndio ufunguo wa pesa.
+
+*Nani anapewa:* Hakuna mtu. Hubaki kwako na hushirikiwi kamwe, kwa sababu yoyote ile.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+Wa kusoma pekee. Huonyesha shughuli zinazoingia na zinazotoka pamoja na salio, lakini hauwezi kutumia hata zatoshi moja.
+
+*Nani anapewa:* Mkaguzi wa hesabu au mhasibu.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+Ni finyu zaidi: huonyesha malipo yanayoingia pekee.
+
+*Nani anapewa:* Soko la kubadilishana sarafu au mfanyabiashara anayehitaji kuthibitisha kuwa amana imewasili, huku ufunguo wa kutumia pesa ukibaki kwenye kifaa ambacho hakigusi kamwe intaneti.
+
+</div>
+
+</div>
+
+Mpangilio huu ni muhimu. Toa ufunguo mwembamba zaidi unaotimiza lengo, wala si ule mpana zaidi ulio nao.
 
 ---
 
-## Sehemu ambayo wanaoanza huikosa
+## Jambo ambalo wanaoanza hulikosa
 
-**Ufunguo wa kutazama hauwezi kufutwa.** Hakuna kitufe cha “tendua ushirikishaji”. Mtu akishaupata, anaweza kusoma anwani hiyo kwa muda wote inapoendelea kuwepo. Ikiwa unahitaji kukatisha ufikiaji, hamisha fedha zako kwenda kwenye anwani mpya.
+**Ufunguo wa kutazama [viewing key] hauwezi kubatilishwa.** Hakuna kitufe cha “batilisha kushiriki”. Mtu akiupata, anaweza kusoma anwani hiyo kwa muda wote itakaokuwepo. Iwapo unahitaji kukomesha ufikiaji, hamisha pesa zako kwenye anwani mpya.
 
-**Ada huwa wazi kwa umma hata katika malipo ya faragha kabisa.** Kiasi hufichwa; ada haifichwi.
+**Ada huwa hadharani hata katika malipo ambayo ni ya faragha kabisa.** Kiasi hufichwa; ada haifichwi.
 
-**Kuwa wazi kwa umma ni kwa kudumu.** Chochote ambacho mnyororo [chain] unaonyesha leo, utaonyesha baada ya miaka ishirini. Kuamua kufanya malipo yawe ya faragha *baada* ya kuyatuma si jambo unaloweza kufanya.
+**Taarifa za hadharani huwa za kudumu.** Chochote ambacho mnyororo [chain] unaonyesha leo, utaendelea kukionyesha hata baada ya miaka 20. Kuamua kufanya malipo yawe ya faragha *baada* ya kuyatuma si jambo unaloweza kufanya.
 
 ---
 
-## Tumia kwa vitendo
+## Tekeleza kwa vitendo
 
-- Tumia pochi [wallet] inayofanya miamala kuwa ya faragha kwa chaguo-msingi, kama vile [ZODL](https://zodl.com) au [Zingo!](https://www.zingolabs.org/).
-- Fanya fedha ziwe za faragha mara tu zinapowasili kutoka kwenye soko la kubadilishana sarafu, kabla ya kuzitumia.
-- Lipa kwa anwani za faragha wakati wowote mpokeaji anapokubali anwani hiyo.
-- Kabla ya kushiriki ufunguo wa kutazama, uliza ni ufunguo upi mdogo zaidi unaojibu swali linaloulizwa.
+- Tumia pochi [wallet] inayofanya miamala iwe ya faragha kwa chaguomsingi, kama vile [ZODL](https://zodl.com) au [Zingo!](https://www.zingolabs.org/).
+- Fanya pesa ziwe za faragha mara tu zinapowasili kutoka kwenye soko la kubadilishana sarafu, kabla ya kuzitumia.
+- Tuma malipo kwenye anwani za faragha kila mpokeaji anapoweza kupokea malipo kwenye anwani hiyo.
+- Kabla ya kushiriki ufunguo wa kutazama, uliza ni ufunguo gani mwembamba zaidi unaojibu swali linaloulizwa.
 
 ---
 
 ## Rasilimali
 
-- [Maelezo ya funguo za kutazama (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [Selective disclosure na funguo za kutazama (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [Maelezo kuhusu funguo za kutazama (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [Kufichua taarifa kwa kuchagua na funguo za kutazama (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
 - [ZIP 310: Funguo za kutazama](https://zips.z.cash/zip-0310)
 - [Jinsi teknolojia ya Zcash inavyofanya kazi](https://z.cash/technology/)
 
 ## Kurasa zinazohusiana
 
-- [Misingi ya Zcash](/start-here/what-is-zec-and-zcash)
-- [Mwongozo wa mtumiaji mpya wa Zcash](/start-here/new-user-guide)
+- [Zcash misingi](/start-here/what-is-zec-and-zcash)
+- [Mwongozo kwa watumiaji wapyaZcash](/start-here/new-user-guide)
 - [Kile ambacho kichunguzi cha block kinaweza kuona](/zcash-tech/what-a-block-explorer-can-see)
 - [Funguo za kutazama](/zcash-tech/viewing-keys)
 - [Miamala](/using-zcash/transactions)
 
 ---
 
-*Ikiwa ungependa kuongeza au kupendekeza marekebisho kwenye ukurasa huu wa wiki, tafadhali nenda kwenye repo ya [ZecHub GitHub](https://github.com/ZecHub/zechub) na utume pull request.*
+*Iwapo ungependa kuongeza au kupendekeza mabadiliko kwenye ukurasa huu wa wiki, tafadhali nenda kwenye repo ya [ZecHub GitHub](https://github.com/ZecHub/zechub) na uwasilishe ombi la mabadiliko.*

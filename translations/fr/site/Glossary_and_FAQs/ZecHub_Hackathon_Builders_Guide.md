@@ -1,84 +1,58 @@
-# Guide du bâtisseur pour le hackathon ZecHub
+# Guide des créateurs du hackathon ZecHub
 
-## TL;DR
+Un guide pratique pour créer quelque chose que les gens utiliseront. Il s’adresse aux personnes qui se lancent dans la création à l’occasion d’un hackathon ZecHub ou Zcash, aux développeurs issus d’autres écosystèmes qui découvrent Zcash, ainsi qu’à toute personne souhaitant faire d’un projet de hackathon quelque chose de durable.
 
-- Sachez pourquoi vous construisez avant d’écrire du code, l’utilité l’emporte sur la complexité
-- Restez simple, une petite idée bien réalisée vaut mieux qu’une grande idée laissée inachevée
-- Apprenez tôt la pile d’infrastructure Zcash, c’est la partie la plus raide de l’ascension
-- Si votre app déplace des fonds, elle doit fonctionner sur mainnet, développez sur testnet, puis prouvez-la sur mainnet
-- La documentation et une démo claire peuvent compter davantage que le produit lui-même
-- Gagner est une ligne de départ, cela construit votre réputation et ouvre des portes dans la communauté
+## Avant de vous lancer
 
-<br/>
+### Commencez par comprendre pourquoi
 
-## À qui s’adresse ce guide
+Avant d’ouvrir votre éditeur, déterminez le problème que vous cherchez à résoudre et pourquoi il pourrait intéresser quelqu’un. Pour le vérifier, posez-vous une question simple : si ce que vous créez n’existait pas, quelqu’un le regretterait-il ? Créez quelque chose que vous utiliseriez vous-même. La confidentialité est la raison d’être de Zcash. Comprenez donc pourquoi elle compte pour les personnes auxquelles vous vous adressez, puis laissez cela orienter l’ensemble de votre projet.
 
-- Aux bâtisseurs débutants qui participent pour la première fois à un hackathon ZecHub ou Zcash
-- Aux développeurs d’autres écosystèmes qui découvrent Zcash
-- À toute personne qui veut transformer un projet de hackathon en quelque chose de durable
+### Familiarisez-vous d’abord avec la pile technologique
 
-<br/>
+Pour les créateurs issus d’autres chaînes, la surprise la plus fréquente est la courbe d’apprentissage de l’infrastructure Zcash, et non la programmation. Prenez le temps de comprendre comment les éléments s’articulent avant de concevoir votre application. Commencez par la pile technologique de base, souvent appelée Z puissance trois : zebrad, un serveur léger et un portefeuille. Puis familiarisez-vous avec les outils de développement :
 
-## Commencez par le pourquoi
+1. Consultez la page des développeurs sur le wiki, à l’adresse [zechub.wiki/developers](https://zechub.wiki/developers) : c’est le point de départ recommandé.
+2. Explorez zingolib et zingo-cli, dont les appels couvrent la plupart des besoins d’un projet, toutes catégories confondues.
+3. Découvrez librustzcash et le portefeuille de référence ZODL, qui fournissent des composants de plus bas niveau.
+4. Pour un projet FROST, utilisez Zcash Foundation, son frostd et frost-core sur crates.io, et appuyez-vous sur l’IA pour vous aider à définir les éléments nécessaires. Toutefois, utiliser FROST en toute sécurité demande encore de réels efforts et du temps.
 
-Avant d’ouvrir votre éditeur, sachez quel problème vous résolvez et pourquoi cela intéresserait qui que ce soit. Un bon test est simple : si la chose que vous construisez n’existait pas, manquerait-elle à quelqu’un ? Construisez quelque chose que vous utiliseriez vous-même. La confidentialité est la raison d’être de Zcash, alors comprenez pourquoi elle compte pour les personnes pour lesquelles vous construisez, puis laissez cela façonner l’ensemble du projet.
+### Comprenez ce que signifie le mainnet
 
-<br/>
+Plusieurs catégories exigent que votre application interagisse avec le mainnet de Zcash. En pratique, cela signifie que votre projet, ou l’une des personnes qui l’utilisent — y compris un agent d’IA — envoie ou reçoit des fonds réels sur le mainnet, ou qu’il crée et améliore les outils qui rendent cela possible. Si votre application effectue des transactions, vous devez les montrer sur le mainnet dans votre rendu.
 
-## Apprenez d’abord la pile
+Développez sur le testnet. Les opérations sur le mainnet coûtent de vrais ZEC, et leur coût ne fera qu’augmenter avec le temps. Le testnet est donc l’environnement recommandé pour vos essais. Passez au mainnet pour la preuve finale. Gardez à l’esprit un détail lorsque vous concevez votre parcours : quand des fonds arrivent à une adresse protégée, votre portefeuille doit les analyser et les détecter avant qu’ils puissent être dépensés, et cette analyse prend un peu de temps. Prévoyez ce court délai dans votre application au lieu de supposer que les fonds reçus sont immédiatement disponibles.
 
-La surprise la plus fréquente pour les bâtisseurs venant d’autres chaînes est la courbe d’apprentissage de l’infrastructure Zcash, pas le codage. Donnez-vous le temps de comprendre comment les pièces s’assemblent avant de concevoir votre app. Commencez par la pile de base, souvent appelée Z au cube : zebrad, un serveur léger et un wallet. Puis familiarisez-vous avec les outils de développement :
+## Pendant la création
 
-1. Lisez la page développeur sur le wiki à [zechub.wiki/developers](https://zechub.wiki/developers), c’est le premier arrêt recommandé
-2. Explorez zingolib et zingo-cli, dont les appels couvrent l’essentiel de ce dont un projet a besoin dans la plupart des catégories
-3. Regardez librustzcash et le wallet de référence ZODL pour des briques de plus bas niveau
-4. Pour un projet FROST, utilisez frostd et frost-core de la Zcash Foundation depuis crates.io, et appuyez-vous sur l’IA pour vous aider avec les définitions, même si utiliser FROST de manière sûre demande toujours de vrais efforts et du temps
+### Faites simple
 
-<br/>
+Une idée simple et bien exécutée l’a emporté de nombreuses fois sur une idée complexe. Les jurys ont vu un concept élémentaire prendre le dessus sur un projet plus ambitieux sur le plan technique lors d’un même événement, parce qu’il résolvait un vrai problème et était facile à comprendre. Prenez en charge moins de choses que vous ne pensez pouvoir en terminer. Négliger les détails, viser trop grand et faire l’impasse sur les recherches sont les erreurs qui coûtent des prix aux créateurs. Faites en sorte que votre projet soit facile à comprendre et à exécuter, du concept de base à la première commande.
 
-## Comprenez ce que signifie mainnet
+### Choisissez une catégorie moins disputée
 
-Plusieurs catégories exigent que votre app interagisse avec le mainnet Zcash. En pratique, cela signifie que votre projet, ou quelqu’un qui l’utilise, y compris un agent IA, envoie ou reçoit de vrais fonds sur mainnet, ou bien qu’il construit et améliore les outils qui rendent cela possible. Si votre app effectue des transactions, vous devez les démontrer sur mainnet dans votre soumission.
+Si vous souhaitez participer à une compétition moins disputée, les catégories les plus difficiles attirent souvent moins de candidatures, tout simplement parce que moins de personnes s’y essaient. La catégorie Comptabilité est un bon choix pour les débutants qui souhaitent éviter les transactions on-chain. FROST est puissant et sous-utilisé, et constitue une base solide pour un projet. La communauté ne prescrit pas ce qu’il faut créer. Il est donc judicieux de s’appuyer sur un outil performant déjà présent dans l’écosystème, plutôt que de repartir de zéro.
 
-Construisez sur testnet pendant le développement. L’activité sur mainnet coûte de vrais ZEC et ne fera que devenir plus chère avec le temps, donc testnet est l’endroit recommandé pour itérer. Passez à mainnet pour la preuve finale. Gardez un détail en tête lorsque vous concevez votre flux : quand des fonds arrivent à une adresse blindée, votre wallet doit les scanner et les trouver avant qu’ils puissent être dépensés, et ce scan prend un peu de temps. Intégrez cette courte attente dans votre app au lieu de supposer que les fonds entrants sont immédiatement prêts à être utilisés.
+### Marquez les esprits en 30 secondes
 
-<br/>
-
-## Restez simple
-
-Une idée simple, bien exécutée, a battu une idée complexe bien des fois. Les juges ont déjà vu un concept basique l’emporter sur un projet plus ambitieux techniquement lors d’un même événement, parce qu’il résolvait un vrai problème et était facile à comprendre. Prenez en charge moins que ce que vous pensez pouvoir terminer. Négliger les détails, viser trop large et sauter l’étape de la recherche sont les erreurs qui font perdre des prix aux bâtisseurs. Faites en sorte que votre projet soit facile à comprendre et facile à exécuter, du concept central jusqu’à la première commande.
-
-<br/>
-
-## Gagnez les 30 premières secondes
-
-Les évaluateurs se font vite une impression forte, donc la présentation, le sujet et les visuels ont un vrai poids, tout comme le caractère novateur de votre solution. La documentation et une démo claire ne sont pas des ajouts de dernière minute. Communiquer votre idée est parfois plus important que l’idée elle-même, car si personne ne comprend ce que vous avez construit, cela ne peut pas réussir. L’évaluation tend à équilibrer profondeur technique, expérience utilisateur, originalité et utilité pratique, et une documentation solide renforce chacun de ces aspects.
-
-<br/>
-
-## Regardez les catégories plus difficiles et moins fréquentées
-
-Si vous voulez une concurrence moins dense, les catégories les plus difficiles ont souvent moins de participants simplement parce que moins de personnes s’y essaient. La catégorie Accounting est une bonne option pour les débutants qui veulent éviter le travail sur des transactions on-chain. FROST est puissant et sous-utilisé, et il constitue une base solide pour un projet. La communauté ne prescrit pas quoi construire, donc s’appuyer sur un outil performant que l’écosystème possède déjà, plutôt que repartir de zéro, est une démarche intelligente.
-
-<br/>
+Les évaluateurs se forgent rapidement une opinion. La présentation, le sujet et les visuels ont donc un réel poids, tout comme la nouveauté de votre solution. La documentation et une démonstration claire ne sont pas des considérations secondaires. Présenter votre idée est parfois plus important que l’idée elle-même, car si personne ne comprend ce que vous avez créé, votre projet ne peut pas réussir. L’évaluation tend à prendre en compte la profondeur technique, l’expérience utilisateur, l’originalité et l’utilité pratique, et une documentation de qualité renforce chacun de ces aspects.
 
 ## Après le hackathon
 
-Gagner n’est pas la fin du chemin. Gagner enrichit votre portfolio et votre réputation, ouvre des portes dans la communauté et peut mener à un financement via des propositions.
+Gagner n’est pas une fin en soi. Une victoire enrichit votre portfolio et votre réputation, vous ouvre des portes dans la communauté et peut vous permettre d’obtenir un financement grâce à des propositions.
 
-1. Faites aller plus loin un projet solide sous la forme d’une proposition au ZecHub DAO ou à Zcash Community Grants, avec une feuille de route, des jalons et une justification du budget
-2. Restez actif dans la communauté sur le forum, Discord et X
-3. Rejoignez les réunions Arborist R and D, publiez des idées et demandez des retours
-4. Continuez à construire même si vous ne gagnez pas, et gardez un œil sur le prochain hackathon
+1. Faites avancer un projet prometteur en présentant une proposition au DAO ZecHub ou à Zcash Community Grants, avec une feuille de route, des jalons et une justification du budget.
+2. Restez actif au sein de la communauté sur le forum, Discord et X.
+3. Participez aux réunions Arborist R and D, publiez vos idées et demandez des retours.
+4. Continuez à créer même si vous ne gagnez pas, et guettez le prochain hackathon.
 
-<br/>
+## Pages connexes
 
-## Pages liées
+- [Ressources pour les développeurs](/developers) - le premier point de départ pour les créateurs Zcash
+- [Zebra Nœud complet](/zcash-tech/zebra-full-node) - le nœud à la base de la pile technologique
+- [FROST](/zcash-tech/frost) - les signatures à seuil pour les projets avancés
 
-- [Ressources pour développeurs](https://zechub.wiki/developers) - le premier arrêt pour les bâtisseurs Zcash
-- [Nœud complet Zebra](https://zechub.wiki/zcash-tech/zebra-full-node) - le nœud à la base de la pile
-- [FROST](https://zechub.wiki/zcash-tech/frost) - signatures à seuil pour les projets avancés
 
-<br/>
+<small>Ce guide s’appuie sur les conseils des contributeurs principaux de ZecHub, squirrel, Dismad et Tron.</small>
 
-<small>Ce guide a été façonné par les perspectives des contributeurs principaux de ZecHub squirrel, Dismad et Tron.</small>
+<small>Ce guide s’appuie sur les conseils des contributeurs principaux de ZecHub, squirrel, Dismad et Tron.</small>

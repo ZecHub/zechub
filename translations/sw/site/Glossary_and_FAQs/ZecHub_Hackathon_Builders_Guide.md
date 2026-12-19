@@ -1,84 +1,58 @@
-# Mwongozo wa mjenzi wa hackathon wa ZecHub
+# Mwongozo wa wajenzi wa shindano la ujenzi wa programu (hackathon) la ZecHub
 
-## Kwa ufupi
+Mwongozo huu mfupi wa vitendo unahusu kujenga kitu ambacho watu watakitumia. Umeandikwa kwa wajenzi wanaoshiriki kwa mara ya kwanza katika shindano la ZecHub au Zcash, wasanidi programu (developers) kutoka mifumo mingine ambao ni wageni katika Zcash, na yeyote anayetaka kubadilisha mradi wa shindano la ujenzi wa programu kuwa kitu cha kudumu.
 
-- Jua kwa nini unajenga kabla ya kuandika msimbo; manufaa yanazidi utata
-- Weka mambo rahisi; wazo dogo lililotekelezwa vizuri linazidi wazo kubwa lililoachwa bila kukamilika
-- Jifunze mapema mfumo wa miundombinu wa Zcash; hii ndiyo sehemu ngumu zaidi ya safari
-- Ikiwa programu yako inahamisha fedha, lazima ifanye kazi kwenye mainnet; jenga kwenye testnet, kisha ithibitishe kwenye mainnet
-- Hati na onyesho lililo wazi vinaweza kuwa muhimu zaidi kuliko bidhaa yenyewe
-- Kushinda ni mstari wa kuanzia; kunajenga sifa yako na kufungua milango katika jumuiya
+## Kabla ya kuanza kujenga
 
-<br/>
+### Anza kwa kuelewa sababu
 
-## Mwongozo huu ni kwa ajili ya nani
+Kabla ya kufungua kihariri chako, fahamu tatizo unalotatua na sababu ya watu kulijali. Kipimo kizuri ni rahisi: Ikiwa kitu unachojenga kisingekuwepo, je, kuna mtu ambaye angekikosa? Jenga kitu ambacho ungetumia wewe mwenyewe. Faragha (privacy) ndiyo sababu Zcash ipo, kwa hiyo elewa umuhimu wa faragha kwa watu unaowajengea, kisha iache faragha iongoze mradi mzima.
 
-- Wajenzi wa mara ya kwanza wanaoingia kwenye hackathon ya ZecHub au Zcash
-- Wasanidi programu [developers] kutoka mifumo mingine ya ikolojia ambao ni wapya kwa Zcash
-- Mtu yeyote anayetaka kugeuza mradi wa hackathon kuwa kitu cha kudumu
+### Jifunze mfumo kwanza
 
-<br/>
+Jambo linalowashangaza zaidi wajenzi kutoka minyororo mingine ni muda unaohitajika kujifunza miundombinu ya Zcash, si kuandika programu. Jipe muda wa kuelewa jinsi vipengele vinavyoungana kabla ya kubuni programu yako. Anza na mfumo mkuu, ambao mara nyingi huitwa Z ya tatu: zebrad, seva nyepesi, na pochi (wallet). Kisha jijulishe na vifaa (tools) vya wasanidi programu:
 
-## Anza kwa sababu
+1. Soma ukurasa wa wasanidi programu kwenye wiki katika [zechub.wiki/developers](https://zechub.wiki/developers); ndio mahali pa kwanza panapopendekezwa
+2. Chunguza zingolib na zingo-cli; maombi yake mengi yanashughulikia mahitaji ya miradi katika maeneo mengi
+3. Tazama librustzcash na pochi ya marejeleo ya ZODL ili kupata vipengele vya msingi vya ujenzi
+4. Kwa mradi wa FROST, tumia Zcash Foundation's frostd na frost-core kutoka crates.io, na tumia AI kukusaidia kufafanua vipengele, ingawa kutumia FROST kwa usalama bado kunahitaji juhudi na muda wa kweli
 
-Kabla ya kufungua kihariri chako, jua tatizo unalotatua na kwa nini mtu yeyote angelijali. Kipimo kizuri ni rahisi: kama kitu unachojenga kisingekuwapo, je, mtu yeyote angekikosa? Jenga kitu ambacho ungetumia mwenyewe. Faragha [privacy] ndiyo sababu Zcash ipo, hivyo elewa kwa nini faragha ni muhimu kwa watu unaowajengea, kisha ruhusu hilo liunde mradi mzima.
+### Elewa maana ya mainnet
 
-<br/>
+Maeneo kadhaa yanahitaji programu yako kuwasiliana na mainnet ya Zcash. Kwa vitendo, hii inamaanisha kuwa mradi wako, au mtu anayeutumia, ikiwemo wakala wa AI, anatuma au kupokea fedha halisi kwenye mainnet, au anajenga na kuboresha vifaa vinavyowezesha hili. Ikiwa programu yako inafanya miamala, lazima uionyeshe kwenye mainnet katika wasilisho lako.
 
-## Jifunze mfumo kwanza
+Jenga kwenye testnet wakati wa kuendeleza programu yako. Shughuli kwenye mainnet hugharimu ZEC halisi na gharama hizo zitaongezeka kadiri muda unavyopita, kwa hiyo testnet ndiyo mahali panapopendekezwa pa kujaribu na kuboresha mradi. Hamia mainnet kwa ajili ya uthibitisho wa mwisho. Kumbuka jambo moja unapobuni mtiririko wa matumizi: fedha zinapowasili kwenye anwani ya faragha (shielded address), pochi yako lazima izichanganue na kuzipata kabla hazijatumika, na uchanganuzi huo huchukua muda mfupi. Panga muda huo mfupi wa kusubiri katika programu yako badala ya kudhani kuwa fedha zinazoingia ziko tayari kutumika mara moja.
 
-Jambo linalowashangaza wajenzi kutoka minyororo [chains] mingine mara nyingi ni mwinuko wa kujifunza miundombinu ya Zcash, si uandishi wa msimbo. Jipe muda wa kuelewa jinsi vipande vinavyolingana kabla ya kubuni programu yako. Anza na mfumo msingi, unaoitwa mara nyingi Z kwa nguvu ya tatu: zebrad, seva nyepesi, na pochi [wallet]. Kisha zifahamu vifaa vya msanidi programu:
+## Unapojenga
 
-1. Soma ukurasa wa wasanidi programu kwenye wiki katika [zechub.wiki/developers](https://zechub.wiki/developers); hapa ndiko kituo cha kwanza kinachopendekezwa
-2. Chunguza zingolib na zingo-cli, ambazo miito yake inashughulikia mengi ya mahitaji ya mradi katika nyanja mbalimbali
-3. Angalia librustzcash na pochi ya marejeleo ya ZODL kwa vipengele vya ujenzi vya kiwango cha chini
-4. Kwa mradi wa FROST, tumia Zcash Foundation ya frostd na frost-core kutoka crates.io, na tegemea AI kusaidia kwa ufafanuzi, ingawa kutumia FROST kwa usalama bado kunahitaji juhudi na muda halisi
+### Fanya iwe rahisi
 
-<br/>
+Wazo rahisi lililotekelezwa vizuri limeshinda wazo changamano mara nyingi. Majaji wameona dhana ya msingi ikiishinda miradi iliyokuwa na matarajio makubwa zaidi ya kiufundi katika tukio hilohilo, kwa sababu ilitatua tatizo halisi na ilikuwa rahisi kueleweka. Chukua kazi chache kuliko unavyodhani unaweza kukamilisha. Kupuuza maelezo, kuweka wigo mkubwa mno, na kuruka utafiti ni makosa yanayowagharimu wajenzi zawadi. Fanya mradi wako uwe rahisi kuelewa na kuendesha, kuanzia dhana kuu hadi amri ya kwanza.
 
-## Elewa maana ya mainnet
+### Chagua eneo lenye ushindani mdogo
 
-Nyanja kadhaa zinahitaji programu yako iingiliane na mainnet ya Zcash. Kwa vitendo, hii inamaanisha mradi wako, au mtu anayeutumia, akiwemo wakala wa AI, anatuma au kupokea fedha halisi kwenye mainnet, au unajenga na kuboresha vifaa vinavyowezesha hili. Ikiwa programu yako inafanya miamala [transactions], lazima uionyeshe kwenye mainnet katika wasilisho lako.
+Ikiwa unataka ushindani mdogo, maeneo magumu mara nyingi huwa na washiriki wachache kwa sababu tu watu wachache huyajaribu. Eneo la Uhasibu ni chaguo zuri kwa wanaoanza ambao wanataka kuepuka kazi ya miamala ya on-chain. FROST ina uwezo mkubwa lakini haitumiwi vya kutosha, na ni msingi imara wa mradi. Jumuiya haielekezi watu wajenge nini, kwa hiyo kujenga juu ya kifaa chenye uwezo ambacho tayari kipo katika mfumo wa ikolojia, badala ya kuanza kutoka sifuri, ni hatua ya busara.
 
-Jenga kwenye testnet wakati wa uundaji. Shughuli za mainnet zinagharimu ZEC halisi na zitazidi kuwa ghali kadiri muda unavyopita, hivyo testnet ndiyo mahali panapopendekezwa pa kurudia majaribio. Hamia kwenye mainnet kwa thibitisho [proof] la mwisho. Kumbuka jambo moja unapobuni mtiririko wako: fedha zinapowasili kwenye anwani ya faragha [shielded address], pochi yako lazima ichunguze na kuzipata kabla hazijatumika, na uchunguzi huo huchukua muda mfupi. Jumuisha kusubiri huku kwa muda mfupi katika programu yako badala ya kudhani kuwa fedha zinazoingia ziko tayari kutumika mara moja.
+### Shinda katika sekunde 30 za kwanza
 
-<br/>
+Wakaguzi hutengeneza maoni ya awali haraka, kwa hiyo uwasilishaji, mada na picha vina uzito mkubwa, pamoja na kiwango cha ubunifu wa suluhisho lako. Nyaraka na onyesho lililo wazi si mambo ya kufanya baadaye. Kueleza wazo lako wakati mwingine ni muhimu zaidi kuliko wazo lenyewe, kwa sababu hakuna mtu anayeweza kufanikiwa kuelewa ulichojenga ikiwa hakuna anayekielewa. Uamuzi wa majaji kwa kawaida huzingatia kwa uwiano kina cha kiufundi, uzoefu wa mtumiaji, ubunifu na manufaa ya vitendo; nyaraka bora huimarisha vipengele hivyo vyote.
 
-## Weka mambo rahisi
+## Baada ya shindano la ujenzi wa programu
 
-Wazo rahisi, lililotekelezwa vizuri, limeshinda wazo tata mara nyingi. Waamuzi wameona dhana ya msingi ikishinda mradi wenye matarajio makubwa zaidi ya kiufundi katika tukio lilelile, kwa sababu ilitatua tatizo halisi na ilikuwa rahisi kuelewa. Chukua kazi ndogo kuliko unavyodhani unaweza kumaliza. Kupuuza maelezo, kupanga wigo mkubwa sana, na kuruka utafiti ni makosa yanayowagharimu wajenzi tuzo. Fanya mradi wako uwe rahisi kuelewa na rahisi kuendesha, kuanzia dhana msingi hadi amri ya kwanza.
+Kushinda si mwisho wa safari. Ushindi huimarisha jalada lako la kazi na sifa yako, hufungua milango katika jumuiya, na unaweza kukuletea ufadhili kupitia mapendekezo ya miradi.
 
-<br/>
-
-## Shinda sekunde 30 za kwanza
-
-Wakaguzi huunda mtazamo thabiti haraka, hivyo uwasilishaji, mada, na vielelezo vina uzito wa kweli, pamoja na kiwango cha upya wa suluhisho lako. Hati na onyesho lililo wazi si mawazo ya baadaye. Kuwasilisha wazo lako wakati mwingine ni muhimu zaidi kuliko wazo lenyewe, kwa sababu ikiwa hakuna anayeelewa ulichotengeneza, haliwezi kufanikiwa. Uamuzi huwa unasawazisha kina cha kiufundi, uzoefu wa mtumiaji, uhalisia, na manufaa ya vitendo, na hati bora huinua yote hayo.
-
-<br/>
-
-## Angalia nyanja ngumu zaidi na zenye washiriki wachache
-
-Ikiwa unataka ushindani usiojaa sana, nyanja ngumu zaidi mara nyingi huwa na maingizo machache kwa sababu watu wachache huzijaribu. Nyanja ya Uhasibu ni chaguo zuri kwa wanaoanza wanaotaka kuepuka kazi ya miamala ya on-chain. FROST ina uwezo mkubwa na haitumiki vya kutosha, na hutoa msingi imara wa mradi. Jumuiya haiagizi nini cha kujenga, hivyo kujenga juu ya kifaa chenye uwezo ambacho mfumo wa ikolojia tayari unacho, badala ya kuanza kutoka sifuri, ni hatua ya busara.
-
-<br/>
-
-## Baada ya hackathon
-
-Kushinda si mwisho wa safari. Kushinda hujenga jalada lako la kazi na sifa yako, hufungua milango katika jumuiya, na kunaweza kuongoza kwenye ufadhili kupitia mapendekezo.
-
-1. Endeleza mradi imara kuwa pendekezo kwa DAO ya ZecHub au Zcash Community Grants, likiwa na ramani ya utekelezaji, hatua muhimu, na maelezo ya sababu za bajeti
-2. Endelea kushiriki katika jumuiya kwenye jukwaa, Discord, na X
-3. Jiunge na mikutano ya Arborist R and D, chapisha mawazo, na uombe maoni
-4. Endelea kujenga hata usiposhinda, na ufuatilie hackathon inayofuata
-
-<br/>
+1. Endeleza mradi mzuri kuwa pendekezo kwa DAO ya ZecHub au Zcash Community Grants, ukiwa na ramani ya maendeleo, hatua muhimu na maelezo ya msingi ya bajeti
+2. Endelea kushiriki katika jumuiya kwenye jukwaa la mijadala, Discord, na X
+3. Shiriki katika mikutano ya Utafiti na Maendeleo ya Arborist, chapisha mawazo, na uombe maoni
+4. Endelea kujenga hata usiposhinda, na ufuatilie shindano lijalo la ujenzi wa programu
 
 ## Kurasa zinazohusiana
 
-- [Rasilimali za Wasanidi Programu](https://zechub.wiki/developers) - kituo cha kwanza kwa wajenzi wa Zcash
-- [Zebra Full Node](https://zechub.wiki/zcash-tech/zebra-full-node) - node iliyo kwenye msingi wa mfumo
-- [FROST](https://zechub.wiki/zcash-tech/frost) - sahihi za kizingiti kwa miradi ya hali ya juu
+- [Rasilimali za Wasanidi Programu](/developers) - mahali pa kwanza pa kuanzia kwa wajenzi wa Zcash
+- [Zebra Full Node](/zcash-tech/zebra-full-node) - node iliyo msingi wa mfumo
+- [FROST](/zcash-tech/frost) - sahihi za kiwango cha juu kwa miradi ya hali ya juu
 
-<br/>
 
-<small>Mwongozo huu uliundwa kwa maarifa kutoka kwa wachangiaji wakuu wa ZecHub: squirrel, Dismad, na Tron.</small>
+<small>Mwongozo huu uliandaliwa kwa kuzingatia maarifa kutoka kwa wachangiaji wakuu wa ZecHub, squirrel, Dismad, na Tron.</small>
+
+<small>Mwongozo huu uliandaliwa kwa kuzingatia maarifa kutoka kwa wachangiaji wakuu wa ZecHub, squirrel, Dismad, na Tron.</small>

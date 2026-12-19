@@ -1,112 +1,166 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Canopy.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Canopy
 
-> Canopy, Zcash mainnet’inde 1.046.400. blokta (18 Kasım 2020 UTC) canlıya geçti.
+Canopy, 18 Kasım 2020 UTC tarihinde 1.046.400 numaralı blokta Zcash ana ağında (mainnet) yayına girdi.
 
-Bu bölümden çıkaracağınız ana fikir: kurucu ödülü sona erdikten sonra Zcash’in kendi geliştirmesini finanse etmeye nasıl devam ettiği ve Canopy’nin daha sonraki yükseltmelerin de üzerine inşa edildiği fonlama dağılımını nasıl kurduğu.
+> **Tarihsel kayıt.** Bu sayfa, Canopy'i 18 Kasım 2020'de etkinleştirildiği zamanki hâliyle açıklar. Daha sonraki ağ yükseltmeleri (network upgrades) bu kuralları değiştirmiş olabilir. Güncel durum için bkz. [Ağ Yükseltmeleri](/start-here/network-upgrades).
 
-Canopy, Zcash’in beşinci ağ yükseltmesidir ve Ağ Yükseltmesi 4 (NU4) olarak da adlandırılır. [ZIP 251](https://zips.z.cash/zip-0251) ile devreye alınmıştır ve 18 Kasım 2020’de (UTC), Zcash’in ilk blok ödülü yarılanmasıyla aynı anda, mainnet’in 1.046.400. bloğunda etkinleşmiştir. Canopy esas olarak bir yönetişim ve parasal yükseltmeydi. Orijinal kurucu ödülünü sona erdirdi ve Electric Coin Company, Zcash Foundation ve bağımsız hibe alıcılarına ödeme yapan yeni Zcash Development Fund’ı başlattı. Bu fonun arkasındaki politika, 2019’da uzun süren bir topluluk yönetişim sürecinden çıktı.
+Canopy, Zcash'in beşinci ağ yükseltmesidir ve Ağ Yükseltmesi 4 (NU4) olarak da adlandırılır. [ZIP 251](https://zips.z.cash/zip-0251) ile devreye alınan yükseltme, Zcash'in ilk blok ödülü yarılanmasıyla (halving) aynı anda, 18 Kasım 2020'de (UTC) ana ağın 1.046.400 numaralı bloğunda etkinleştirildi. Canopy, esas olarak bir yönetişim ve parasal politika yükseltmesiydi. İlk kurucular ödülünü sona erdirdi ve Zcash Geliştirme Fonu'nu başlattı. Bu fon, Electric Coin Company'e, Zcash Foundation'e ve bağımsız hibe alıcılarına ödeme yapar. Fonun ardındaki politika, 2019'da toplulukta yürütülen kapsamlı bir yönetişim sürecinin sonucuydu.
 
-Bu neden önemli? Zcash’in arkasında bir şirket olmadığı için kendi geliştirmesini blok ödüllerinden finanse eder. İlk yıllarını finanse eden kurucu ödülünün, ilk yarılanmada sona ermesi planlanmıştı. Canopy bunun yerine geçti: her blok ödülünün sabit bir payını bir Development Fund’a yönlendirdi ve bunu kimin alacağını belirledi. Bu model, [NU6.1](../zcash-tech/nu6-1) dahil olmak üzere sonraki yükseltmelerle daha da geliştirildi.
+## Genel bakış
 
-![Canopy’den önce kurucu ödülü geliştirmeyi finanse ediyordu ve ilk yarılanmada sona ermesi planlanmıştı. Canopy’den sonra Development Fund, her blok ödülünün yüzde 20’sini alır ve 2024’teki ikinci yarılanmaya kadar devam eder](/content-images/canopy-founders-to-devfund-010676e799.webp)
+| | |
+|---|---|
+| **Etkinleştirilme** | Ana ağın 1.046.400 numaralı bloğu, 18 Kasım 2020 (UTC) |
+| **Diğer adı** | Ağ Yükseltmesi 4 (NU4), Zcash'in beşinci ağ yükseltmesi |
+| **Devreye alan** | [ZIP 251](https://zips.z.cash/zip-0251) |
+| **Ana değişiklik** | Kurucular ödülünün yerini Geliştirme Fonu aldı |
+| **Fon payı** | Her blok ödülünün %20'si; madenciler %80'ini alır |
+| **Fonun dağılımı** | %35 Bootstrap (ECC), %25 Zcash Foundation, %40 Büyük Hibeler |
+| **Sprout havuzu** | Bu bloktan itibaren havuza yeni değer eklenemez. NU7 (6 Kasım 2026) itibarıyla, havuzda kalan ZEC harcanamaz durumdadır |
 
-## Geliştirme fonu
+## Neden önemli?
 
-Canopy, orijinal kurucu ödülünü sona erdirdi ve yerine Zcash Development Fund’ı getirdi. Bu değişiklik, blok ödülünün 6,25 ZEC’ten 3,125 ZEC’e düştüğü, Zcash’in ilk yarılanmasıyla aynı blokta gerçekleşti. Yani madenciler, ödüllerinin yarıya indiği aynı gün, bu daha küçük ödülün yeni bir diliminin geliştirmeye akmaya başladığını gördü.
+Zcash, arkasında bir şirket olmadığı için kendi gelişimini blok ödülleriyle finanse eder. İlk yıllarında ödemeleri karşılayan kurucular ödülünün, ilk yarılanmada sona ermesi planlanmıştı. Bunun yerini Canopy aldı: Her blok ödülünün sabit bir payını Geliştirme Fonu'na yönlendirdi ve fonun kimlere ödeme yapacağını belirledi. Bu model, sonraki ağ yükseltmeleriyle geliştirilerek [NU6.1](/zcash-tech/nu6-1)'ye kadar ilerledi.
 
-Fonun dört yıl boyunca, Kasım 2020’deki bu ilk yarılanmadan 2024’teki ikinci yarılanmaya kadar sürmesi planlandı. Üzerinde anlaşmaya varılan politika [ZIP 1014](https://zips.z.cash/zip-1014) olarak yazıya döküldü. Parayı fiilen hareket ettiren konsensüs mekanizması ise funding stream mekanizmasıdır: [ZIP 207](https://zips.z.cash/zip-0207), blok sübvansiyonunun bir kısmını tanımlı alıcılara yönlendirmenin genel yöntemini tanıttı; [ZIP 214](https://zips.z.cash/zip-0214) ise Development Fund için özel kuralları ve alıcı adreslerini belirledi.
+![Before Canopy the founders reward funded development and was set to end at the first halving. After Canopy the Development Fund takes 20 percent of each block reward and runs to the second halving in 2024](/content-images/canopy-founders-to-devfund-010676e799.webp)
 
-## Paranın nasıl bölündüğü
+## Geliştirme Fonu
 
-Development Fund, her blok ödülünün yüzde 20’sini alır. Madenciler diğer yüzde 80’i elinde tutar. Bu yüzde 20, ZIP 1014’e göre daha sonra üçe bölünür.
+Canopy, ilk kurucular ödülünü sona erdirdi ve yerine Zcash Geliştirme Fonu'nu getirdi. Bu değişiklik, Zcash'in ilk yarılanmasıyla aynı blokta gerçekleşti ve blok ödülü 6,25 ZEC'ten 3,125 ZEC'e düştü. Böylece madencilerin ödülü yarıya inerken, aynı gün küçülen ödülün yeni bir kısmı geliştirmeye aktarılmaya başladı.
 
-1. Bootstrap Project’e, yani Electric Coin Company’nin ana kuruluşuna yüzde 35.
-2. Zcash Foundation’a yüzde 25.
-3. Bağımsız çalışmaları finanse eden ve Zcash Foundation tarafından yönetilen Major Grants’e yüzde 40. Major Grants daha sonra Zcash Community Grants (ZCG) oldu.
+Fonun, Kasım 2020'deki bu ilk yarılanmadan 2024'teki ikinci yarılanmaya kadar dört yıl boyunca devam etmesi planlanmıştı. Üzerinde uzlaşılan politika, [ZIP 1014](https://zips.z.cash/zip-1014) olarak belgelendi. Parayı gerçekten aktaran konsensüs (consensus) mekanizması finansman akışı (funding stream) mekanizmasıdır: [ZIP 207](https://zips.z.cash/zip-0207), blok sübvansiyonunun bir bölümünü tanımlı alıcılara yönlendirmek için genel yöntemi getirdi; [ZIP 214](https://zips.z.cash/zip-0214) ise Geliştirme Fonu için özel kuralları ve alıcı adreslerini belirledi.
 
-Sadece fon yerine toplam blok ödülüne göre ölçüldüğünde, bu paylar Electric Coin Company için yüzde 7, Zcash Foundation için yüzde 5 ve Major Grants için yüzde 8 eder. Bunları anlatmanın iki yolu da aynı sayıları ifade eder.
+## Paranın dağılımı
 
-![Development Fund, her blok ödülünün yüzde 20’sidir; bunun yüzde 35’i Bootstrap ve Electric Coin Company’ye, yüzde 25’i Zcash Foundation’a ve yüzde 40’ı Major Grants’e bölünür](/content-images/canopy-dev-fund-split-005bf6f2dd.webp)
+Geliştirme Fonu, her blok ödülünün %20'sini alır. Madenciler kalan %80'i alır. Ardından bu %20, ZIP 1014 uyarınca üçe bölünür.
 
-## Sprout havuzu değişikliği
+1. %35, Electric Coin Company'nin ana kuruluşu olan Bootstrap Projesi'ne.
+2. %25, Zcash Foundation'e.
+3. %40, bağımsız çalışmaları finanse eden ve Zcash Foundation tarafından yönetilen Büyük Hibelere. Büyük Hibeler daha sonra Zcash Community Grants (ZCG) adını aldı.
 
-Canopy ayrıca en eski shielded havuzun emekliye ayrılmasını da başlattı. Sprout, Zcash’in ilk shielded havuzuydu ve Canopy, [ZIP 211](https://zips.z.cash/zip-0211) aracılığıyla onu kademeli olarak devreden çıkarmaya başladı.
+Yalnızca fona göre değil, tüm blok ödülüne göre hesaplandığında bu paylar Electric Coin Company için %7, Zcash Foundation için %5 ve Büyük Hibeler için %8 eder. Her iki ifade de aynı sayıları gösterir.
 
-Canopy etkinleştiği andan itibaren Sprout havuzuna yeni değer eklenemez. Teknik olarak, her JoinSplit’in vpub_old alanı sıfır olmak zorundadır. Sprout’ta zaten bulunan fonlar hâlâ çekilebilir, yani kimse erişim dışında kalmaz; ancak havuz artık yalnızca küçülebilir. Bu, eski Sprout havuzunun zamanla daha yeni shielded havuzlar lehine kullanımdan kaldırılmasına yönelik ilk adımdır.
+![The Development Fund is 20 percent of each block reward, split 35 percent to Bootstrap and the Electric Coin Company, 25 percent to the Zcash Foundation, and 40 percent to Major Grants](/content-images/canopy-dev-fund-split-005bf6f2dd.webp)
 
-![Canopy’den önce değer Sprout havuzuna hem girebilir hem de çıkabilirdi. Canopy’den sonra yeni değer giremez ama çekimlere hâlâ izin verilir](/content-images/canopy-sprout-pool-f5166aa049.webp)
+## Sprout havuzundaki değişiklik
 
-## Teknik ekler
+Canopy, en eski korumalı havuzun kullanımını da sona erdirmeye başladı. Sprout, Zcash'in ilk korumalı havuzuydu ve Canopy, [ZIP 211](https://zips.z.cash/zip-0211) aracılığıyla bu havuzu aşamalı olarak kullanımdan kaldırmaya başladı.
 
-Fonlama değişikliklerinin yanında Canopy, iki küçük teknik ZIP daha içeriyordu. [ZIP 212](https://zips.z.cash/zip-0212), bir alıcının Sapling ephemeral secret’ı nasıl türettiğini değiştirdi; artık bunu note plaintext’ten türetiyor. [ZIP 215](https://zips.z.cash/zip-0215) ise Ed25519 imzalarının doğrulanması için açık kuralları yazıya döktü; böylece her düğüm tam olarak hangi imzaların geçerli sayıldığı konusunda aynı sonuca varır.
+Canopy etkinleştirildiği andan itibaren Sprout havuzuna yeni değer eklenemez. Teknik olarak, her JoinSplit işleminin vpub_old alanı sıfır olmalıdır. Sprout'deki mevcut fonlar hâlâ çekilebilir; dolayısıyla kimse fonlarına erişimini kaybetmez, ancak havuz bundan böyle yalnızca küçülebilir. Bu, eski Sprout havuzunu yeni korumalı havuzlar lehine kullanımdan kaldırmanın ilk adımıydı. NU7 daha sonra Sprout'de kalan ZEC'yi harcanamaz hâle getirdi; bkz. [Sprout](/zcash-tech/sprout).
+
+![Before Canopy, value could both enter and leave the Sprout pool. After Canopy, no new value can enter but withdrawals are still allowed](/content-images/canopy-sprout-pool-f5166aa049.webp)
+
+## Ek teknik değişiklikler
+
+Finansman değişikliklerinin yanı sıra Canopy, daha küçük iki teknik ZIP'i de içeriyordu. [ZIP 212](https://zips.z.cash/zip-0212), alıcının Sapling geçici gizli anahtarını elde etme yöntemini değiştirerek bu anahtarın note düz metninden türetilmesini sağladı. [ZIP 215](https://zips.z.cash/zip-0215) ise Ed25519 imzalarını doğrulamak için açık kuralları belgeledi; böylece tüm düğümler hangi imzaların geçerli sayılacağı konusunda uzlaşır.
+
+## Temel açıklama
+
+Zcash, arkasında bir şirket olmadığı için kendi gelişimini blok ödülleriyle finanse eder. Kurucular ödülü ilk yılların masraflarını karşıladı ve ilk yarılanmada sona erecek şekilde planlandı; bu nedenle son tarihten önce yerine başka bir kaynak konması gerekiyordu. Canopy, bu ihtiyacı karşıladı: ZIP 207, blok sübvansiyonunun bir kısmını tanımlı alıcı adreslerine yönlendiren genel finansman akışı mekanizmasını getirdi; ZIP 214 ise Geliştirme Fonu'na özgü kuralları ve adresleri belirledi. Yalnızca fona göre değil, tüm ödüle göre hesaplandığında paylar ECC için %7, Zcash Foundation için %5 ve Büyük Hibeler için %8'dir — aynı sayılar, iki farklı biçimde ifade edilmiştir.
+
+Canopy, Zcash'in en eski korumalı havuzu olan Sprout'i kullanımdan kaldırmaya da başladı: Etkinleştirme anından itibaren her JoinSplit işleminin vpub_old alanı sıfır olmalıdır; böylece değer Sprout'dan çıkabilir ama bir daha havuza giremez.
+
+## Görsel benzetme
+
+Canopy, bir girişimin kurucu maaşı döneminin sona erip bir anayasayla yönetilmeye başladığı ana benzer: O bloktan itibaren ağın bastığı her 1 doların 20 senti bakım için ayrılır ve üç birim arasında 35/25/40 oranında bölüştürülür. Aynı zamanda eski depo (Sprout) yeni depolamaya kapatılır — herkes mallarını hâlâ alabilir ama depoya yeni bir şey konamaz.
+
+## Derinlemesine inceleme
+
+Finansman akışı güvene değil, konsensüse dayanır: Düğümler, coinbase işlemi tanımlı alıcılara belirlenmiş payları ödemeyen blokları reddeder. Canopy özellikle yarılanma bloğunda etkinleştirildi; böylece madencilerin ödülü yarıya inerken, küçülen ödülün yeni bir kısmı aynı anda geliştirmeye aktarılmaya başladı. ZIP 212, Sapling geçici gizli anahtarının nasıl türetildiğini değiştirdi (note düz metninden türetilmesini sağladı); ZIP 215 ise Ed25519 imzalarının kabulüne ilişkin açık kuralları belgeleyerek tüm düğümlerin imzaları aynı şekilde doğrulamasını sağladı — konsensüsteki belirsizliklerin tüm sınıflarını ortadan kaldıran küçük değişiklikler.
+
+## Sık yapılan hatalar
+
+- **Canopy'in yarılanmanın kendisi olduğunu düşünmek.** İkisi aynı blokta etkinleştirildi, ancak birbirinden ayrı değişikliklerdi: ZIP 251 (Canopy) ile ihracın takvimi.
+- **%20'lik payın madencilerin yeni payından kesildiğini düşünmek.** Madenciler %80'i aldı; fon ise blok ödülünün %20'sini alır.
+- **Sprout fonlarının dondurulduğunu veya yok edildiğini varsaymak.** Fonlar hâlâ çekilebilir; yalnızca yeni yatırımlar durduruldu.
+- **“Fonun %35/25/40'ı” ile “ödülün %7/5/8'i” ifadelerinin farklı dağılımlar olduğunu düşünmek.** Bunlar farklı tabanlara göre hesaplanmış aynı sayılardır.
+- **Canopy'i bir kriptografi yükseltmesi olarak adlandırmak.** Yükseltme esas olarak yönetişim ve parasal politikayla ilgiliydi; teknik ZIP'ler küçük düzenlemelerden ibaretti.
+
 
 ## Sözlük
 
-| Terim | Sade anlamı |
+| Terim | Sade dille anlamı |
 |---|---|
-| Founders reward | Zcash’in ilk geliştirme dönemini finanse eden, ilk yarılanmada sona ermesi planlanan orijinal finansman modeli |
-| Development Fund | Canopy’nin geliştirmeye yönlendirdiği, her blok ödülünün yüzde 20’lik payı; ikinci yarılanmaya kadar sürer |
-| Block reward (subsidy) | Her blok çıkarıldığında oluşturulan ve dağıtılan yeni ZEC |
-| Halving | Blok ödülünün yarıya indirildiği planlı olay |
-| Funding stream | Blok sübvansiyonunun bir kısmını tanımlı alıcı adreslerine yönlendiren konsensüs mekanizması (ZIP 207) |
-| Sprout pool | Canopy’nin yeni değer kabul etmeyi durdurduğu, Zcash’in orijinal shielded havuzu |
+| Kurucular ödülü | İlk yarılanmada sona ermesi planlanan ve Zcash'in ilk dönemindeki gelişimini finanse eden ilk finansman modeli |
+| Geliştirme Fonu | Canopy'in geliştirmeye yönlendirdiği ve ikinci yarılanmaya kadar devam eden, her blok ödülünün %20'lik payı |
+| Blok ödülü (sübvansiyon) | Her blok kazıldığında oluşturulan ve ödenen yeni ZEC |
+| Yarılanma | Blok ödülünün yarıya indirildiği planlı olay |
+| Finansman akışı | Blok sübvansiyonunun bir kısmını tanımlı alıcı adreslerine yönlendiren konsensüs mekanizması (ZIP 207) |
+| Sprout havuzu | Zcash'in ilk korumalı havuzu; Canopy bu havuza yeni değer kabul etmeyi durdurdu |
 
-## SSS
+## Sık sorulan sorular
 
-Canopy benim ZEC’imi veya gizliliğimi değiştiriyor mu? Hayır. Canopy, geliştirmenin nasıl finanse edildiği ve birkaç teknik kuralla ilgilidir. Bakiyeleriniz ve shielded işlemleriniz etkilenmez.
+<FaqItem q="Canopy, ZEC'imi veya gizliliğimi değiştirir mi?">
 
-Canopy blok ödülünü mü düşürdü? Canopy, Zcash’in ilk yarılanmasıyla aynı blokta etkinleşti; bu yarılanma ödülü 6,25 ZEC’ten 3,125 ZEC’e düşürdü. Yarılanma, Zcash’in parasal politikasının bir parçasıdır. Canopy’nin görevi, bu daha küçük ödülün bir payının nasıl kullanılacağını belirlemekti.
+Hayır. Canopy, geliştirme fonunun nasıl sağlandığı ve birkaç teknik kuralla ilgilidir. Bakiyeleriniz ve korumalı işlemleriniz etkilenmez.
 
-Development Fund ne için var? Zcash’i inşa eden insanları finanse eder. Para Electric Coin Company’ye (Bootstrap Project aracılığıyla), Zcash Foundation’a ve bağımsız çalışmaları destekleyen Major Grants’e gider.
+</FaqItem>
 
-Sprout havuzundaki fonları hâlâ kullanabilir miyim? Evet. Sprout’ta zaten bulunan fonları hâlâ çekebilirsiniz. Sadece Canopy’den sonra içine yeni değer ekleyemezsiniz.
+<FaqItem q="Canopy blok ödülünü düşürdü mü?">
 
-Development Fund kalıcı mı? Hayır. Bunun dört yıl boyunca, Kasım 2020’deki ilk yarılanmadan 2024’teki ikinci yarılanmaya kadar sürmesi planlandı; böylece topluluğun, yeniden değerlendirmeden önce nasıl çalıştığını görmesi için zaman tanındı.
+Canopy, Zcash'in ödülü 6,25 ZEC'ten 3,125 ZEC'e düşüren ilk yarılanmasıyla aynı blokta etkinleştirildi. Yarılanma, Zcash'in parasal politikasının bir parçasıdır. Canopy'in amacı, küçülen bu ödülün bir payının nasıl kullanılacağını belirlemekti.
 
-Canopy, NU6 ve NU6.1 ile nasıl ilişkilidir? Canopy, üçlü fonlama dağılımını ve funding stream mekanizmasını kurdu. NU6 ve NU6.1 dahil sonraki yükseltmeler, bu temel üzerine kurulu Development Fund’ı yeniden ele alıp yeniden şekillendirdi.
+</FaqItem>
 
-## Bilginizi test edin
+<FaqItem q="Geliştirme Fonu ne için kullanılır?">
 
-Canopy, Zcash’in ilk yarılanmasıyla tam olarak aynı blokta etkinleşti. Bu zamanlama neden seçildi ve Canopy olmasaydı geliştirme finansmanına ne olurdu?
+Zcash'i geliştiren kişileri finanse eder. Para, Electric Coin Company'e (Bootstrap Projesi aracılığıyla), Zcash Foundation'e ve bağımsız çalışmaları destekleyen Büyük Hibelere gider.
 
-<details>
-<summary>Cevap</summary>
+</FaqItem>
 
-Orijinal kurucu ödülünün ilk yarılanmada sona ermesi planlanmıştı. Canopy olmasaydı, yarılanma sonrası daha küçük blok ödülünün tamamı madencilere giderdi ve geliştirme için protokol düzeyinde hiçbir finansman kalmazdı. Canopy, tam o blokta kurucu ödülünün yerine Development Fund’ı getirdi; böylece finansman kesintisiz devam etti.
-</details>
+<FaqItem q="Sprout havuzundaki fonları hâlâ kullanabilir miyim?">
 
-### Kaynaklar
+Artık hayır. Canopy'den sonra Sprout'deki fonları çekmeye devam edebiliyordunuz, ancak havuza yeni değer ekleyemiyordunuz. NU7, 6 Kasım 2026'da etkinleştirildi ve Sprout'i harcayabilen tek biçim olan 4. sürüm işlemlerini reddediyor; bu nedenle havuzda kalan ZEC artık harcanamaz durumda. Bkz. [Sprout](/zcash-tech/sprout).
 
-[ZIP 251: Canopy Ağ Yükseltmesinin Devreye Alınması](https://zips.z.cash/zip-0251)
+</FaqItem>
 
-[ZIP 1014: ECC, ZF ve Major Grants için bir Dev Fund Oluşturulması](https://zips.z.cash/zip-1014)
+<FaqItem q="Geliştirme Fonu kalıcı mı?">
 
-[ZIP 207: Funding Streams](https://zips.z.cash/zip-0207)
+Hayır. Fonun, Kasım 2020'deki ilk yarılanmadan 2024'teki ikinci yarılanmaya kadar dört yıl boyunca devam etmesi planlanmıştı. Böylece topluluk, yeniden değerlendirme yapmadan önce fonun nasıl işlediğini gözlemleyebilecekti.
 
-[ZIP 214: Bir Zcash Development Fund için konsensüs kuralları](https://zips.z.cash/zip-0214)
+</FaqItem>
 
-[ZIP 211: Sprout Chain Value Pool’a Yeni Değer Eklenmesinin Devre Dışı Bırakılması](https://zips.z.cash/zip-0211)
+<FaqItem q="Canopy, NU6 ve NU6.1 ile nasıl ilişkilidir?">
 
-[Canopy Ağ Yükseltmesi](https://z.cash/upgrade/canopy/)
+Canopy, üçlü finansman dağılımını ve finansman akışı mekanizmasını oluşturdu. NU6 ve NU6.1 dahil olmak üzere sonraki ağ yükseltmeleri, bu temel üzerine kurulan Geliştirme Fonu'nu yeniden ele alıp biçimlendirdi.
 
-### Ayrıca bakınız
+</FaqItem>
 
-[Zcash Ağ Yükseltmeleri](../start-here/network-upgrades)
+## Bilginizi sınayın
 
-[Development Fund](../start-here/development-fund)
+**Canopy, Zcash'in ilk yarılanmasıyla tam olarak aynı blokta etkinleştirildi. Bu zamanlama neden seçildi ve Canopy olmasaydı geliştirme finansmanına ne olurdu?**
 
-[Zcash Para Politikası](../start-here/zcash-monetary-policy)
+İlk kurucular ödülünün ilk yarılanmada sona ermesi planlanmıştı. Canopy olmasaydı, yarılanma sonrası daha düşük blok ödülünün tamamı madencilere gidecek ve geliştirme için protokol düzeyinde herhangi bir finansman kalmayacaktı. Canopy, kurucular ödülünün yerine tam da o blokta Geliştirme Fonu'nu koydu; böylece finansman kesintisiz devam etti.
 
-[Shielded Havuzlar](../using-zcash/shielded-pools)
+## Kaynaklar
 
-[NU6.1](../zcash-tech/nu6-1)
+- [ZIP 251: Canopy Ağ Yükseltmesi'nin devreye alınması](https://zips.z.cash/zip-0251)
+- [ZIP 1014: ECC, ZF ve Büyük Hibeler için Geliştirme Fonu oluşturulması](https://zips.z.cash/zip-1014)
+- [ZIP 207: Finansman Akışları](https://zips.z.cash/zip-0207)
+- [ZIP 214: Zcash Geliştirme Fonu için konsensüs kuralları](https://zips.z.cash/zip-0214)
+- [ZIP 211: Sprout Zincir Değer Havuzuna Yeni Değer Eklenmesinin Devre Dışı Bırakılması](https://zips.z.cash/zip-0211)
+- [Canopy Ağ Yükseltmesi](https://z.cash/upgrade/canopy/)
 
-[Zcash Yönetişimi](../zcash-community/zcash-governance)
+## Ayrıca bkz.
+
+- [Zcash Ağ Yükseltmeleri](/start-here/network-upgrades)
+- [Geliştirme Fonu](/start-here/development-fund)
+- [Zcash Parasal Politika](/start-here/zcash-monetary-policy)
+- [Korumalı Havuzlar](/using-zcash/shielded-pools)
+- [NU6.1](/zcash-tech/nu6-1)
+- [Zcash Yönetişim](/zcash-community/zcash-governance)
+
+## İlgili sayfalar
+
+- [Sprout](./Sprout.md) — yeni yatırımlara kapatılan havuz Canopy
+- [Heartwood](./Heartwood.md) — serideki önceki yükseltme
+- [NU5](./NU5.md) — Orchard'i başlatan sonraki yükseltme
+- [NU6.1](./NU6_1.md) — geliştirme finansmanının en güncel iyileştirmesi
 
 ---
 
-Seri: [Ağ Yükseltmeleri dizini](../start-here/network-upgrades) · Önceki: [Heartwood](../zcash-tech/heartwood) · Sonraki: [NU5](../zcash-tech/nu5)
+Seri: [Ağ Yükseltmeleri dizini](/start-here/network-upgrades) · Önceki: [Heartwood](/zcash-tech/heartwood) · Sonraki: [NU5](/zcash-tech/nu5)

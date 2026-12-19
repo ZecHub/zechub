@@ -1,63 +1,68 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/What_is_ZEC_and_Zcash.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Modifier la page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Les bases de Zcash
-
-## TL;DR
-
-- **ZEC** est une monnaie numérique axée sur la confidentialité, construite sur la blockchain Zcash
-- Contrairement à Bitcoin, ZEC prend en charge des **transactions protégées (privées)** entièrement protégées grâce aux preuves à divulgation nulle de connaissance
-- Vous contrôlez votre confidentialité financière : choisissez ce que vous souhaitez révéler, et à qui
-- Zcash est open-source, sans permission et décentralisé
-
----
+# Zcash Notions de base
 
 ## Qu’est-ce que ZEC ?
 
+<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameBorder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowFullScreen></iframe>
 
-<iframe width="640" height="360" src="https://www.youtube.com/embed/J1Nr1VL5dGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
----
-
-ZEC est une monnaie numérique basée sur la blockchain Zcash. C’est l’approximation la plus proche de l’argent liquide sur le web. Bien qu’elle partage de nombreuses caractéristiques similaires à Bitcoin, elle résout le plus grand défaut de Bitcoin en permettant aux utilisateurs d’effectuer des transactions monétaires entièrement privées.
+ZEC est la monnaie numérique de la blockchain Zcash. Comme le Bitcoin, elle est détenue et envoyée sans banque ni autre intermédiaire. Contrairement au Bitcoin, un paiement n’a pas à être public : le réseau peut le vérifier sans savoir qui a payé qui ni quel montant a été payé.
 
 #### Pourquoi une monnaie privée est-elle importante ?
 
-ZEC donne aux gens la possibilité de transférer des données sans permission. Disposer d’un système monétaire pair à pair et sans permission permet aux individus de stocker de la valeur ou de faire des transactions avec d’autres, indépendamment d’entités centralisées. ZEC permet aux gens de choisir quand ils souhaitent divulguer à d’autres des informations sur leurs finances.
+Sur une blockchain publique comme Bitcoin, chaque paiement est visible de tous et les adresses peuvent souvent être associées à des personnes réelles. Toute personne qui connaît votre adresse peut consulter votre solde et votre historique. Les entreprises qui analysent les blockchains le font à grande échelle.
+
+L’argent liquide ne fonctionne pas ainsi. Zcash vous permet de choisir quand divulguer des informations financières, et à qui.
 
 #### Ressources
 
-[Les arguments en faveur de Zcash et de la confidentialité](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
-
-[Un écosystème protégé](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
-
-[Recommandations de confidentialité de Zcash](https://z.cash/support/security/privacy-security-recommendations/)
+- [La raison d’être de Zcash et de la confidentialité](https://www.zcashzeal.org/blog/the-case-for-zcash-amp-privacy)
+- [Un écosystème protégé](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
+- [Zcash Recommandations en matière de confidentialité](https://z.cash/support/security/privacy-security-recommendations/)
 
 ## Qu’est-ce que Zcash ?
 
-Zcash est une implémentation du protocole « Zerocash ». C’est un registre open-source basé sur la blockchain, qui intègre un système sophistiqué de preuves à divulgation nulle de connaissance. Basé sur le code de Bitcoin, il se spécialise dans l’offre d’un niveau de confidentialité plus élevé grâce à son système de preuve, qui préserve la confidentialité des [métadonnées de transaction](https://nym.com/blog/what-is-metadata). Au fond, Zcash repose sur la propriété privée des données, transférée sans permission lors des transactions. 
-
-#### Pourquoi est-ce important ?
-
-Zcash résout le plus grand défaut de Bitcoin : la propriété privée et le transfert privé des données. Dans un monde où les applications blockchain et les cryptomonnaies sont de plus en plus largement acceptées, les transactions pseudonymes ne sont plus une option viable pour protéger la vie privée des utilisateurs. Les applications de surveillance sont de plus en plus utilisées pour analyser les transactions sur la blockchain.
-
-<a href="">
-    <img src="/content-images/Zcash-logo-1-26747e0dd3.webp" alt="" width="60" height="60"/>
-</a>
+Zcash est une blockchain open source qui met en œuvre le protocole Zerocash, lequel utilise des preuves à divulgation nulle de connaissance (zk-SNARKs) pour protéger les [métadonnées des transactions](https://nym.com/blog/what-is-metadata). Son premier logiciel de nœud était dérivé du code source de Bitcoin, et le réseau utilise toujours la preuve de travail et une limite de 21 millions de pièces. La confidentialité est la principale différence.
 
 #### Ressources
 
-[Les bases](https://z.cash/the-basics/)
+- [Les notions de base](https://z.cash/the-basics/)
+- [Son fonctionnement](https://z.cash/technology/)
 
-[Comment cela fonctionne](https://z.cash/technology/)
+## Adresses protégées et transparentes
+
+Zcash comporte deux types d’adresses, et la différence détermine la quantité d’informations révélées par un paiement.
+
+| | Transparentes | Protégées |
+|--|--|--|
+| Expéditeur | Public | Caché |
+| Destinataire | Public | Caché |
+| Montant | Public | Caché |
+| Mémo | Aucun | Note chiffrée de 512 octets maximum |
+| Fonctionne comme | Bitcoin | Espèces |
+
+Les fonds sont répartis dans différents pools : le pool transparent et les pools protégés (Sprout, Sapling, Orchard et Ironwood). Le transfert de fonds entre le pool transparent et un pool protégé est public, tout comme le montant transféré. Seuls les transferts qui restent au sein des pools protégés sont entièrement confidentiels. La page [Pools protégés](/using-zcash/shielded-pools) explique chacun d’eux, et la page [Adresses unifiées](/zcash-tech/unified-addresses) montre comment une seule adresse peut couvrir plusieurs pools.
+
+## Divulguer selon vos conditions
+
+La confidentialité sur Zcash n’est pas synonyme de secret. Si un comptable, un auditeur ou une contrepartie doit consulter votre activité, vous pouvez partager une [clé pour lecture seule](/zcash-tech/viewing-keys). Elle donne un accès en lecture seule à un compte et ne permet pas de dépenser les fonds. Une fois communiquée, elle ne peut pas être révoquée : partagez donc la clé la plus limitée qui réponde à la demande.
+
+## Ce que Zcash ne fait pas
+
+- Il ne vous rend pas anonyme par défaut. L’utilisation d’une adresse transparente, ou les entrées et sorties des pools protégés de montants et à des moments reconnaissables, peuvent laisser une trace.
+- Il ne cache pas qu’une transaction a eu lieu, mais seulement ce qu’elle contient.
+- Il ne protège pas un appareil qui a été compromis. Gardez votre phrase de récupération hors ligne et confidentielle.
 
 ---
 
-## Pages associées
+## Pages connexes
 
-- [Guide des nouveaux utilisateurs](/start-here/new-user-guide) — Intégration étape par étape des nouveaux détenteurs de ZEC
-- [Portefeuilles](/using-zcash/wallets) — Choisissez un portefeuille protégé pour conserver vos ZEC
-- [Acheter des ZEC](/using-zcash/buying-zec) — Où et comment acquérir des ZEC
-- [Pools protégés](/using-zcash/shielded-pools) — Comment les pools Zcash préservent la confidentialité des transactions
-- [zk-SNARKs](/zcash-tech/zk-snarks) — La cryptographie derrière la confidentialité de Zcash
+- [Guide pour les nouveaux utilisateurs](/start-here/new-user-guide) - un accompagnement étape par étape pour les nouveaux détenteurs de ZEC
+- [Portefeuilles](/using-zcash/wallets) - choisissez un portefeuille protégé pour détenir vos ZEC
+- [Acheter des ZEC](/using-zcash/buying-zec) - où et comment acquérir des ZEC
+- [Pools protégés](/using-zcash/shielded-pools) - comment les pools Zcash protègent la confidentialité des transactions
+- [Adresses unifiées](/zcash-tech/unified-addresses) - une adresse pour plusieurs pools
+- [Clés pour lecture seule](/zcash-tech/viewing-keys) - divulgation sélective sans céder le contrôle des dépenses
+- [zk-SNARKs](/zcash-tech/zk-snarks) - la cryptographie à l’origine de la confidentialité de Zcash

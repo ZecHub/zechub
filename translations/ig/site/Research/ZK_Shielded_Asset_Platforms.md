@@ -11,28 +11,28 @@ published: 2024-01-12
 
 
 
-**[Firn Protocol](https://web.archive.org/web/20240616051603/https://app.firn.cash/)**: Firn bụ platform Nzuzo [privacy] zero-knowledge mbụ n'ụwa n'ụdị dabere na akaụntụ, ma na-eweta Nzuzo enwere ike itinye ma gbanwee agbanwe n'ime chain ndị dabere na Ethereum. Site n'iji proof zero-knowledge, Firn na-enye Nzuzo ego dị nchebe ma dị irè maka ndị ọrụ Ethereum na L2 ndị dabere na Ethereum. **KEDU KA Ọ SI ARỤ ỌRỤ?**
-Iji Firn, tinye ETH n'ime protocol ahụ. Ozugbo ị nwere nguzozi Firn, ị nwere ike ibufe ego na nzuzo nye ndị ọrụ Firn ndị ọzọ, ma ọ bụ soro protocol ndị ọzọ arụkọ ọrụ, dịka Uniswap. Ị nwekwara ike iwepụ ego laghachi na netwọk ahụ na nzuzo. Firn na-anara ugwo nta, 0.79%, na mwepụ ETH niile. A na-ekesa ugwo ndị a n'otu oke nye ndị ji Firn Token — [Whitepaper](https://web.archive.org/web/20250617111826/https://firn.cash/whitepaper.pdf) 
+**[Firn Protocol](https://web.archive.org/web/20240616051603/https://app.firn.cash/)**: Firn bụ platform Nzuzo [privacy] zero-knowledge mbụ n'ụwa n'ụdị dabere na akaụntụ, ma na-eweta Nzuzo enwere ike itinye ma gbanwee agbanwe n'ime chain ndị dabere na Ethereum. Site n'iji proof zero-knowledge [zero-knowledge proofs], Firn na-enye Nzuzo ego dị nchebe ma dị irè maka ndị ọrụ Ethereum na L2 ndị dabere na Ethereum. **KEDU KA Ọ SI ARỤ ỌRỤ?**
+Iji Firn, tinye ETH n'ime protocol ahụ. Ozugbo ị nwere nguzozi Firn, ị nwere ike ibufe ego na nzuzo nye ndị ọrụ Firn ndị ọzọ, ma ọ bụ soro protocol ndị ọzọ arụkọ ọrụ, dịka Uniswap. Ị nwekwara ike iwepụ ego laghachi na netwọk ahụ na nzuzo. Firn na-anara ugwo [fee] nta, 0.79%, na mwepụ ETH niile. A na-ekesa ugwo ndị a n'otu oke nye ndị ji Firn Token - [Whitepaper](https://web.archive.org/web/20250617111826/https://firn.cash/whitepaper.pdf)
 
 
 **[RAILGUN](https://railgun.org/):** Dịka smart contract oyi akwa-1, RAILGUN dị iji bụrụ akụrụngwa maka mbufe nkeonwe na DeFi, nke Ethereum, Polygon, Binance Smart Chain, na Arbitrum mere ka ọ dịrị.
 Hazie RAILGUN Wallet gị nke na-abụghị Onye nlekota, chebe token ERC-20 ọ bụla n'ime adreesị 0zk ị họọrọ; ozugbo e chebere echebe ya, token, nguzozi, na Azụmahia ga-adị Nzobe ederede — [Whitepaper](https://docs.railgun.org/wiki) 
 
 
-**[StarkEX](https://starkware.co/starkex/):** Igwe scaling oyi akwa-2, nke na-arụ ọrụ na Ethereum Mainnet. A na-achịkọta Azụmahia n'èzí chain wee ziga ha na ọrụ StarEX. StarEX na-akwado Azụmahia, emelitere nguzozi ndị metụtara ya; ọ na-emepụta STARK proof dabere na izizi Azụmahia ahụ. Smart contract nkwado on-chain na-anata ma na-enyocha STARK proof ahụ — [Whitepaper](https://docs.starkware.co/starkex-v4/)
+**[StarkEX](https://starkware.co/starkex/):** Igwe scaling oyi akwa-2, nke na-arụ ọrụ na Ethereum Mainnet. A na-achịkọta Azụmahia n'èzí chain wee ziga ha na ọrụ StarkEX. StarkEX na-akwado Azụmahia, emelitere nguzozi ndị metụtara ya; ọ na-emepụta STARK proof dabere na izizi Azụmahia ahụ. Smart contract nkwado on-chain na-anata ma na-enyocha STARK proof ahụ — [Whitepaper](https://docs.starkware.co/starkex-v4/)
 
 
-**[Manta Network](https://www.manta.network/):** Nzuzo On-Chain maka Web 3, DeFi na ihe ndị ọzọ. Manta Atlantic, chain ZK L1 kacha ngwa, na-eweta Nzuzo enwere ike ịhazi na web3 site na Nzuzo on-chain na njirimara na-agbaso iwu. $MANTA nwere ọnụọgụ a kapịrị ọnụ nke 1,000,000,000 na-enweghị usoro onuoriri. A ga-akpọ token $MANTA ọkụ ozugbo a gbapụtara ha — [Whitepaper](https://docs.manta.network/) 
+**[MANTA Network](https://www.manta.network/):** Nzuzo on-chain maka Web 3, DeFi na ihe ndị ọzọ.  MANTA Atlantic, chain ZK L1 kacha ngwa, na-eweta nzuzo enwere ike ịhazi na web3 site na nzuzo on-chain na njirimara na-agbaso iwu. $MANTA nwere ọnụọgụ a kapịrị ọnụ nke 1,000,000,000 na-enweghị usoro onuoriri. A ga-akpọ token $MANTA ọkụ ozugbo a gbapụtara ha - [Whitepaper](https://docs.manta.network/)
 
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/):** Boltz bụ ngwọta Layer 2. Boltz bụ exchange bitcoin na-abụghị Onye nlekota nke Nzuzo bu ụzọ, nke e wuru iji bridge oyi akwa Bitcoin dị iche iche dịka liquid na lightning network. Site na Boltz, ndị ọrụ nwere ike ime Mgbawe bitcoin ha n'etiti oyi akwa n'ụzọ dị mfe. Boltz Swaps abụghị Onye nlekota, nke pụtara na ndị ọrụ nwere ike ijide n'aka mgbe niile na ha na-achịkwa bitcoin ha kpamkpam n'oge usoro Mgbawe niile [Whitepaper](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocol bụ nchịkọta ngwa DeFi oyi akwa-2 jikọtara ọnụ, nke na-echekwa Nzuzo ma wuru na Secret Network. Ngwa ndị a bụ stablecoin, Gọọmentị, bond, ihe sitere na Mkpọchi ego dijitalụ, inshọransị, synthetics, mgbazinye, DEX, na ihe ndị ọzọ — [Whitepaper]
+**[Shade Protocol](https://shadeprotocol.io/)**: Shade Protocol bụ nchịkọta ngwa DeFi oyi akwa-2 jikọtara ọnụ, nke na-echekwa Nzuzo ma wuru na Secret Network. Ngwa ndị a bụ stablecoin, Gọọmentị, bond, ihe sitere na Mkpọchi ego dijitalụ, inshọransị, synthetics, mgbazinye, DEX, na ihe ndị ọzọ — [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**: Oyi akwa zero-knowledge, nke na-echebe data on-chain gị ma na-enye ohere DeFi na-agbaso iwu. **Kedu ka ọ si arụ ọrụ?** Tinye akụ gị n'ime Panther iji jiri akụ nke e chebere echebe akpọrọ zAssets, nke nkwekọrịta 1:1 kwadoro. Chekwaa ọtụtụ ụdị akụ n'ime Panther Pools, mgbe ị na-echebe data on-chain gị site na proof zero-knowledge. N'ihi na ọtụtụ blockchain oyi akwa-1 na 2 na-atụpụta uru, echiche, na usoro dị iche iche, Panther na-ewulite akụrụngwa iji jikọọ ha na nzuzo, kama ịtụ anya ka otu n'ime ha weghara ihe niile. — [Whitepaper](https://docs.pantherprotocol.io/) 
 
 
-**[Sienna Network](https://web.archive.org/web/20260725175130/https://sienna.network/)**: Sienna.network bụ frontend decentralized open source nke Nzuzo bu ụzọ, ebe ị nwere ike iji contract Mgbawe na mgbazinye na chain Secret Network emekọrịta. Nweta uru site n'inye token nzuzo ka ndị ọzọ gbazite, ma ọ bụ gbazite token site n'inye nkwekọrịta. Ahịa ndị na-amalite bụ sBTC, sETH, sSCRT, sXMR, sLUNA, sUST, sUSDT, sUSDC na ndị ọzọ. E mepụtara Sienna Network (protocol Layer-2). SiennaLend bụ protocol mgbazinye nkeonwe mbụ nke na-eme ka mgbazinye nkeonwe kwe omume maka ọtụtụ ecosystem blockchain, ebe ọ na-echekwa Nzuzo gị. Ọ bụ permissionless, ọ chọghị ndebanye aha, enweghị oke na ntinye ego, enweghị akụkụ etiti nwere ike ifrii akaụntụ gị, token Gọọmentị Sienna na-achịkwa ya — **Mgbawe Akụ**: Ee — [Whitepaper](https://web.archive.org/web/20251208112713/https://sienna.network/whitepaper/) — ![Sienna Logo](/content-images/1-51y4R6V7JALmXtG_ZAsdcw-76d7d91c7a.webp)
+**[Sienna Network](https://sienna.network/)**: Sienna.network bụ frontend decentralized open source nke Nzuzo [privacy] bu ụzọ, ebe ị nwere ike iji contract Mgbawe na mgbazinye na chain Secret Network emekọrịta. Nweta uru site n'inye token nzuzo ka ndị ọzọ gbazite, ma ọ bụ gbazite token site n'inye nkwekọrịta. Ahịa ndị na-amalite bụ sBTC, sETH, sSCRT, sXMR, sLUNA, sUST, sUSDT, sUSDC na ndị ọzọ. E mepụtara Sienna Network (protocol Layer-2). SiennaLend bụ protocol mgbazinye nkeonwe mbụ nke na-eme ka mgbazinye nkeonwe kwe omume maka ọtụtụ ecosystem blockchain, ebe ọ na-echekwa Nzuzo gị. Ọ bụ permissionless, ọ chọghị ndebanye aha, enweghị oke na ntinye ego, enweghị akụkụ etiti nwere ike ifrii akaụntụ gị, token Gọọmentị Sienna na-achịkwa ya — **Mgbawe Akụ**: Ee — [Whitepaper](https://web.archive.org/web/20251208112713/https://sienna.network/whitepaper/) — ![Sienna Logo](/content-images/1-51y4R6V7JALmXtG_ZAsdcw-76d7d91c7a.webp)
 ***
 
 
@@ -58,7 +58,7 @@ Dịka ọmụmaatụ, tụlee ndepụta NFT na Solana; ọnọdụ ọhaneze ya
 ***
 
 
-**[Ironfish Network](https://ironfish.network/)**: Ironfish na-etinye Nzobe ederede na Azụmahia ọ bụla, na-echebe ozi akụ gị dị nro pụọ n'anya ọhaneze. Site na viewing key naanị maka ịgụ, ị na-anọgide na-agbaso iwu ma nọkwa n'ike nchịkwa. Iron Fish bụ blockchain decentralized layer 1, dabere na proof-of-work (PoW), nke na-eguzogide mmachi, ma ndị mmadụ nwere ike ịnweta ya n'ihu ọha. E mere ya iji kwado nkwa Nzuzo siri ike na Azụmahia ọ bụla — **Mgbawe Akụ**: Ee — [Whitepaper](https://ironfish.network/learn/whitepaper) — ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+**[Iron Fish Network](https://ironfish.network/)**: Iron Fish na-etinye Nzobe ederede na Azụmahia ọ bụla, na-echebe ozi akụ gị dị nro pụọ n'anya ọhaneze. Site na viewing key naanị maka ịgụ, ị na-anọgide na-agbaso iwu ma nọkwa n'ike nchịkwa. Iron Fish bụ blockchain decentralized layer 1, dabere na proof-of-work (PoW), nke na-eguzogide mmachi, ma ndị mmadụ nwere ike ịnweta ya n'ihu ọha. E mere ya iji kwado nkwa Nzuzo siri ike na Azụmahia ọ bụla — **Mgbawe Akụ**: Ee — [Whitepaper](https://ironfish.network/learn/whitepaper) — ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
 ***
 
 
@@ -95,5 +95,5 @@ Dịka ọmụmaatụ, tụlee ndepụta NFT na Solana; ọnọdụ ọhaneze ya
 
 
 
-**[TomoChain](https://tomochain.com/ecosystem/)**: TOMO bụ blockchain ọhaneze layer 1. TomoChain bụ protocol Nzuzo e mepụtara na TomoChain ma e mere ya iji mepụta Azụmahia nchekwa na nke a na-apụghị ịchọpụta —**Mgbawe Akụ**: Ee— [Whitepaper](https://tomochain.com/files/technical-whitepaper-1.0.pdf) — ![TomoChain.png](/content-images/tomochain-7598abfbb7.webp)
+**[Viction (nke a na-akpọbu TomoChain)](https://viction.xyz/ecosystem)**: VIC (nke a na-akpọbu TOMO) bụ blockchain ọhaneze layer 1. TomoChain bụ protocol Nzuzo e mepụtara na TomoChain ma e mere ya iji mepụta Azụmahia nchekwa na nke a na-apụghị ịchọpụta —**Mgbawe Akụ**: Ee— [Whitepaper](https://docs.viction.xyz/whitepaper-and-research) — ![TomoChain.png](/content-images/tomochain-7598abfbb7.webp)
 ***

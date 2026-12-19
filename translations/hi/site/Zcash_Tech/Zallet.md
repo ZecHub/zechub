@@ -1,154 +1,174 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zallet.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="पृष्ठ संपादित करें"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Zallet
 
-Zallet, Rust में लिखा गया एक पूर्ण-नोड Zcash wallet है। यह उस wallet का प्रतिस्थापन है जो पहले `zcashd` में अंतर्निहित हुआ करता था। 18 जुलाई 2026 को ब्लॉक ऊंचाई 3417100 पर `zcashd` के समर्थन-समाप्ति ठहराव तक पहुंचने के बाद, consensus और wallet दायित्वों को विभाजित कर दिया गया: **Zebra** या **Zakura** chain को सत्यापित करते हैं, और **Zallet** कुंजियां रखता है, notes स्कैन करता है, और wallet JSON-RPC प्रदान करता है।
+Zallet एक फुल नोड Zcash वॉलेट है जो Rust में लिखा गया है। यह उस वॉलेट का प्रतिस्थापन है जो पहले `zcashd` में एम्बेडेड था। `zcashd` 18 जुलाई 2026 को ब्लॉक हाइट 3417100 पर अपने एंड-ऑफ-सपोर्ट ठहराव (End-of-Support halt) तक पहुँच गया, इसके बाद कंसेंसस और वॉलेट के कार्य अलग कर दिए गए: **Zebra** या **Zakura** चेन को वैलिडेट करते हैं, और **Zallet** कीज़ रखता है, नोट स्कैन करता है, और वॉलेट JSON-RPC एक्सपोज़ करता है।
 
-Zallet वर्तमान में **beta** में है। इसकी पूरी तरह समीक्षा नहीं की गई है। breaking changes के लिए wallet को हटाकर दोबारा बनाना पड़ सकता है। [The Zallet Book](https://zcash.github.io/zallet/) में दी गई सुरक्षा चेतावनियां पढ़े बिना, बड़ी मात्रा में ZEC के लिए इसे production custody न मानें।
+Zallet इस समय **बीटा** में है। इसकी पूरी समीक्षा नहीं हुई है। ब्रेकिंग बदलावों के कारण वॉलेट को हटाना और फिर से बनाना पड़ सकता है। [Zallet बुक](https://zcash.github.io/zallet/) में दी गई सुरक्षा चेतावनियाँ पढ़े बिना बड़ी मात्रा में ZEC के लिए इसे प्रोडक्शन कस्टडी न मानें।
 
 ---
 
 ## संक्षेप में
 
-- Zallet एक **पूर्ण-नोड RPC wallet** है, mobile light wallet या consensus नोड नहीं।
-- यह `zcashd` के wallet भाग को प्रतिस्थापित करता है। नोड भाग [Zebra](Zebra_Full_Node.md) या [Zakura](Zakura_Node.md) है।
-- **Rust** में लिखा गया, MIT / Apache-2.0 के तहत dual-licensed, और [zcash/zallet](https://github.com/zcash/zallet) में अनुरक्षित।
-- अगस्त 2026 के अंत तक का नवीनतम प्रकाशित release: **v0.1.0-beta.3**।
-- दो backends में से एक के माध्यम से chain data से बात करता है: **zebra-state** (स्थानीय `zebrad` के विरुद्ध प्रत्यक्ष `ReadStateService`) या **Zaino**।
-- **zcashd-संगत JSON-RPC** का एक subset प्रदान करता है। कुछ methods बदले गए हैं; कुछ जानबूझकर छोड़े गए हैं।
-- key material हमेशा **age** से encrypted रहता है। transaction history, addresses, और viewing keys `wallet.db` में खुले रूप में रहते हैं।
-- एक signed archive में तीन binaries आती हैं: `zallet` (launcher), `zallet-zebra`, और `zallet-zaino`।
-- आधिकारिक दस्तावेज़: [The Zallet Book](https://zcash.github.io/zallet/)।
+- Zallet एक **फुल नोड RPC वॉलेट** है, न कि मोबाइल लाइट वॉलेट और न ही कंसेंसस नोड।
+- यह `zcashd` के वॉलेट वाले हिस्से का प्रतिस्थापन है। नोड वाला हिस्सा [Zebra](/zcash-tech/zebra-full-node) या [Zakura](/zcash-tech/zakura-node) है।
+- **Rust** में लिखा गया, MIT / Apache-2.0 के तहत डुअल-लाइसेंस्ड, [zcash/zallet](https://github.com/zcash/zallet) में मेंटेन किया जाता है।
+- नवीनतम प्रकाशित रिलीज़: **v0.1.0-beta.4** (2 नवंबर 2026)। यह [NU7](NU7.md) का पालन करता है और इसके लिए `zebrad` **7.0.0 या बाद का संस्करण** चाहिए।
+- चेन डेटा एक ही बैकएंड, **zebra**, के ज़रिए पढ़ता है: उसी होस्ट पर मौजूद `zebrad` की स्टेट डायरेक्टरी के सामने `ReadStateService`, साथ ही Zebra का JSON-RPC। v0.1.0-beta.4 में Zaino बैकएंड हटा दिया गया था।
+- एक **zcashd-संगत JSON-RPC** सबसेट एक्सपोज़ करता है। कुछ मेथड बदल गए; कुछ जानबूझकर छोड़ दिए गए।
+- की मटेरियल हमेशा **age** से एन्क्रिप्ट किया जाता है। `wallet.db` में लेनदेन इतिहास, एड्रेस और व्यूइंग की बिना एन्क्रिप्शन के पड़े रहते हैं।
+- एक ही साइन किए गए आर्काइव में दो बाइनरी भेजता है: `zallet` (लॉन्चर) और `zallet-zebra`। वॉलेट सिंक करने के लिए **केवल Linux**: macOS या Windows पर अभी कोई चेन बैकएंड नहीं चलता।
+- `zallet backup` (बीटा.4 में नया) चल रहे या बंद वॉलेट का एक सुसंगत स्नैपशॉट लेता है।
+- आधिकारिक डॉक्स: [Zallet बुक](https://zcash.github.io/zallet/)।
 
 ---
 
 ## Zallet क्यों मौजूद है
 
-`zcashd` ने Bitcoin Core से व्युत्पन्न consensus नोड और wallet को एक ही process में bundled किया था। वह डिज़ाइन अब समाप्त हो गया है।
+`zcashd` ने Bitcoin Core–डेरिव्ड कंसेंसस नोड और वॉलेट को एक ही प्रोसेस में बंडल किया था। वह डिज़ाइन अब खत्म हो चुका है।
 
-| भूमिका | पुराना stack | वर्तमान stack |
+| भूमिका | पुराना स्टैक | वर्तमान स्टैक |
 |------|-----------|---------------|
-| Consensus / P2P | `zcashd` | Zebra (`zebrad`) या Zakura |
-| Wallet / कुंजियां / balances | `zcashd` `wallet.dat` | **Zallet** (`wallet.db`) |
-| Light-client indexer | `lightwalletd` | Zaino या `lightwalletd` |
+| कंसेंसस / P2P | `zcashd` | Zebra (`zebrad`) या Zakura |
+| वॉलेट / कीज़ / बैलेंस | `zcashd` `wallet.dat` | **Zallet** (`wallet.db`) |
+| लाइट-क्लाइंट इंडेक्सर | `lightwalletd` | Zaino या `lightwalletd` |
 
-Wallet को नोड से अलग करने का अर्थ है:
+वॉलेट को नोड से अलग करने का मतलब है:
 
-- कुंजियां स्थानांतरित किए बिना नोड software बदला जा सकता है (Zebra बनाम Zakura)।
-- Wallet scanning और spend authority ऐसे process में रहते हैं जिसे अलग से lock down किया जा सकता है।
-- RPC semantics, ZIP 32 accounts, Unified Addresses, और PCZTs की ओर विकसित हो सकते हैं, बजाय `zcashd` की विशेषताओं पर स्थिर रहने के।
+- नोड सॉफ़्टवेयर को बदला जा सकता है (Zebra बनाम Zakura) बिना कीज़ हटाए।
+- वॉलेट स्कैनिंग और स्पेंड अथॉरिटी ऐसी प्रोसेस में रहती हैं जिसे अलग से लॉक किया जा सकता है।
+- RPC सिमैंटिक्स `zcashd` की विचित्रताओं पर जमे रहने के बजाय ZIP 32 अकाउंट, Unified Addresses और PCZT की ओर विकसित हो सकते हैं।
 
-Zallet उन operators के लिए बनाया गया wallet है जो पहले `zcashd` को hot wallet, exchange backend, faucet, या mining payout wallet के रूप में चलाते थे।
+Zallet उन ऑपरेटरों के लिए बनाया गया वॉलेट है जो पहले `zcashd` को हॉट वॉलेट, एक्सचेंज बैकएंड, फॉसेट या माइनिंग पेआउट वॉलेट के रूप में चलाते थे।
 
 ---
 
 ## स्थिति
 
-Zallet **beta** में है।
+Zallet **बीटा** में है। Zallet v0.1.0-beta.2 (28 जुलाई 2026) को [Zcash कम्युनिटी फोरम वॉलेट ट्रैकर](https://forum.zcashcommunity.com/t/ironwood-is-here-updated-wallets-libraries-aug-20/56557) में Ironwood-सक्षम के रूप में सूचीबद्ध किया गया है। न उस ट्रैकर में और न ही Zallet बुक में NU7 का ज़िक्र है।
 
-व्यवहार में इसका अर्थ:
+व्यवहार में इसका मतलब:
 
-- किसी भी beta में breaking changes आ सकते हैं। आपको data directory हटाकर फिर से शुरू करना पड़ सकता है।
-- हर `zcashd` wallet RPC को port नहीं किया गया है।
-- कुछ port किए गए methods की semantics, `zcashd` से अलग हैं। integrations को [altered-semantics page](https://zcash.github.io/zallet/zcashd/json_rpc.html) पढ़ना चाहिए।
-- crates विकासाधीन हैं और उनकी पूरी तरह समीक्षा नहीं की गई है।
-- Zallet Rust library **नहीं** है। यदि आप इसे library के रूप में निर्भर करते हैं तो कोई guarantees नहीं हैं।
+- किसी भी बीटा में ब्रेकिंग बदलाव आ सकते हैं। आपको डेटा डायरेक्टरी हटाकर फिर से शुरू करना पड़ सकता है।
+- `zcashd` का हर वॉलेट RPC पोर्ट नहीं किया गया है।
+- कुछ पोर्ट किए गए मेथड के सिमैंटिक्स `zcashd` से अलग हैं। इंटीग्रेशन को [बदले हुए सिमैंटिक्स पेज](https://zcash.github.io/zallet/zcashd/json_rpc.html) पढ़ना चाहिए।
+- ये क्रेट विकासाधीन हैं और इनकी पूरी समीक्षा नहीं हुई है।
+- Zallet **कोई** Rust लाइब्रेरी **नहीं** है। अगर आप इसे लाइब्रेरी मानकर इस पर निर्भर करते हैं तो कोई गारंटी नहीं है।
 
-Feedback, [GitHub issues](https://github.com/zcash/zallet/issues/new) या `#wallet-dev`[Zcash R&D Discord](https://discord.gg/xpzPR53xtU) के channel पर भेजें।
+फ़ीडबैक [GitHub इश्यू](https://github.com/zcash/zallet/issues/new) या [Zcash R&D Discord](https://discord.gg/xpzPR53xtU) पर `#wallet-dev` चैनल में जाता है।
 
-इच्छित RPC surface उपलब्ध होने पर बाद के स्थिर चरण की योजना है। तब callers से अपेक्षा होगी कि वे दस्तावेज़ित semantic differences सहित Zallet के methods पर migrate करें।
+इच्छित RPC सरफ़ेस तैयार होने पर बाद में एक स्थिर चरण की योजना है। तब कॉलर्स से अपेक्षा की जाएगी कि वे दर्ज किए गए सिमैंटिक अंतरों सहित Zallet के मेथड पर माइग्रेट करें।
 
 ---
 
-## वास्तुकला
+## आर्किटेक्चर
 
-Zallet को तीन Cargo workspaces में विभाजित किया गया है ताकि दो chain backends अलग dependency graphs को track कर सकें।
+Zallet कई Cargo वर्कस्पेस में बँटा हुआ है ताकि हर चेन बैकएंड अपना डिपेंडेंसी ग्राफ़ ट्रैक कर सके। v0.1.0-beta.4 से केवल zebra बैकएंड भेजा जाता है।
 
 ```
 zallet            launcher: reads `backend` in zallet.toml (default "zebra")
-                  and execs zallet-zebra or zallet-zaino
+                  and execs zallet-zebra
 zallet-core       shared wallet: CLI, config, JSON-RPC, SQLite DB, sync
 zallet-zebra      zebra-state backend (ReadStateService + Zebra JSON-RPC)
-zallet-zaino      Zaino indexer backend
 ```
 
-तीनों binaries **एक ही** `wallet.db` खोलती हैं। launcher runtime पर backend चुनता है; बदलने के लिए आपको recompile नहीं करना पड़ता।
+दोनों बाइनरी एक ही `wallet.db` खोलते हैं। v0.1.0-beta.3 तक एक `zallet-zaino` बैकएंड भी था। अगर आपकी `zallet.toml` में `backend = "zaino"` लिखा है, तो उसे `backend = "zebra"` में बदल दें। वॉलेट डेटाबेस को किसी माइग्रेशन की ज़रूरत नहीं है, और डेटा डायरेक्टरी में मौजूद पुराना `zaino` फ़ोल्डर हटाया जा सकता है।
 
-सामान्य deployment:
+zebra बैकएंड `zebrad` की स्टेट डेटाबेस सीधे पढ़ता है, इसलिए इसके लिए `indexer` फ़ीचर के साथ बना `zebrad` चाहिए, और उसकी स्टेट डायरेक्टरी **उसी होस्ट पर** होनी चाहिए। एक कंटेनर में चल रहा Zallet जो नेटवर्क के ज़रिए दूसरे कंटेनर में चल रहे `zebrad` से बात करे, उसके लिए कोई समर्थित सेटअप नहीं है, जब तक कि नेटवर्क-ओनली बैकएंड न आ जाए ([zallet#900](https://github.com/zcash/zallet/pull/900))।
+
+सामान्य डिप्लॉयमेंट:
 
 ```
 zebrad  (or Zakura)
    │  JSON-RPC / ReadStateService
    ▼
-Zallet  (zallet-zebra or zallet-zaino)
+Zallet  (zallet-zebra)
    │  JSON-RPC on 127.0.0.1
    ▼
 Your application, exchange, faucet, or operator scripts
 ```
 
-Zallet एक **पूर्ण-नोड wallet** है: इसे स्थानीय सत्यापित करने वाले नोड की अपेक्षा होती है। यह light client नहीं है। light wallets और compact-block servers के लिए, [Zaino](Zaino.md) और [Lightwallet Nodes](Lightwallet_Nodes.md) देखें।
+Zallet एक **फुल नोड वॉलेट** है: यह स्थानीय वैलिडेटिंग नोड की अपेक्षा करता है। यह लाइट क्लाइंट नहीं है। लाइट वॉलेट और कॉम्पैक्ट-ब्लॉक सर्वर के लिए [Zaino](/zcash-tech/zaino) और [लाइटवॉलेट नोड](/zcash-tech/lightwallet-nodes) देखें।
 
-Zcash Foundation का [Z3](https://github.com/ZcashFoundation/z3) compose stack, Zebra + Zallet को साथ चलाता है, और बाहरी light clients के लिए वैकल्पिक standalone Zaino उपलब्ध है।
-
----
-
-## Accounts, addresses, और keys
-
-Zallet, ZIP 32 accounts के इर्द-गिर्द बनाया गया है, न कि `zcashd` के एकल अंतर्निहित account के इर्द-गिर्द।
-
-- एक wallet में **कई BIP 39 mnemonics** हो सकते हैं। प्रत्येक mnemonic एक स्वतंत्र spend root है, जिसे **seed fingerprint** (`zip32seedfp1…`) से पहचाना जाता है।
-- **Accounts**, seed से ZIP 32 account index के साथ derive किए जाते हैं। एक Zallet instance के भीतर उनका स्थानीय **UUID** भी होता है। account की portable identity `(seedfp, account index)` है।
-- Addresses, **ZIP 316 Unified Addresses** हैं, जो `z_getaddressforaccount` से बनाए जाते हैं। एक account में कई diversified addresses हो सकते हैं; shielded receivers on-chain linkable नहीं होते।
-- Imported spending keys (`z_importkey`) और watch-only addresses (`z_importaddress`), UUID accounts बन जाते हैं जिन्हें कोई mnemonic cover नहीं करता।
-- Viewing keys को export और import किया जा सकता है (`z_exportviewingkey`, `z_importviewingkey`), जिनमें unified full viewing keys और incoming viewing keys शामिल हैं।
-
-`getnewaddress` लागू नहीं है। `z_getnewaccount` और `z_getaddressforaccount` का उपयोग करें।
-
-यदि `keystore.require_backup` चालू है (`zcashd` के `walletrequirebackup` का migrated रूप), तो Zallet उस mnemonic से नई spend authority derive करने से मना कर देता है जिसकी backup पुष्टि नहीं की गई है।
+Zcash Foundation का [Z3](https://github.com/ZcashFoundation/z3) कंपोज़ स्टैक Zebra + Zallet को साथ चलाता है, बाहरी लाइट क्लाइंट के लिए वैकल्पिक स्टैंडअलोन Zaino के साथ। इसकी पिन की गई इमेज NU7 और Zallet बीटा.4 से पुरानी हैं: इसका उपयोग करने से पहले [Z3 Stack](Z3_Stack.md) देखें।
 
 ---
 
-## Encryption और backups
+## अकाउंट, एड्रेस और कीज़
 
-Key material **हमेशा** encrypted रहता है। कोई unencrypted mode और कोई `encryptwallet` RPC नहीं है — वह `zcashd` method कभी पूर्णतः समर्थित नहीं था।
+Zallet ZIP 32 अकाउंट के इर्द-गिर्द बनाया गया है, न कि `zcashd` के एकल इम्प्लिसिट अकाउंट के।
 
-- Setup एक **age** identity बनाता है, जिसका default path `{datadir}/encryption-identity.txt` है।
-- Mnemonics और imported spending keys, `wallet.db` में age ciphertexts के रूप में stored होते हैं।
-- Database का शेष भाग encrypted **नहीं** है। यदि किसी को file मिल जाए, तो history, addresses, और viewing keys पढ़े जा सकते हैं।
-- Identity को passphrase से wrap किया जा सकता है (`generate-encryption-identity -p`)। `walletpassphrase` RPC से unlock करें; `walletlock` से lock करें।
-- Identity file या उसका passphrase खोने पर spending keys पुनर्प्राप्त नहीं हो सकतीं। identity, प्रत्येक mnemonic, और रखी गई किसी भी `wallet.db` copy का (अलग से encrypted) backup लें।
+- एक वॉलेट **कई BIP 39 निमोनिक** रख सकता है। हर निमोनिक एक स्वतंत्र स्पेंड रूट है, जिसकी पहचान एक **सीड फ़िंगरप्रिंट** (`zip32seedfp1…`) से होती है।
+- **अकाउंट** किसी सीड से ZIP 32 अकाउंट इंडेक्स के साथ डिराइव किए जाते हैं। एक Zallet इंस्टेंस के भीतर उनका एक स्थानीय **UUID** भी होता है। किसी अकाउंट की पोर्टेबल पहचान `(seedfp, account index)` होती है।
+- एड्रेस **ZIP 316 Unified Addresses** होते हैं, जो `z_getaddressforaccount` के साथ बनाए जाते हैं। एक अकाउंट के कई डाइवर्सिफ़ाइड एड्रेस हो सकते हैं; शील्डेड रिसीवर ऑन-चेन लिंक करने योग्य नहीं होते।
+- इम्पोर्ट किए गए स्पेंडिंग की (`z_importkey`) और वॉच-ओनली एड्रेस (`z_importaddress`) ऐसे UUID अकाउंट बन जाते हैं जिन्हें कोई निमोनिक कवर नहीं करता।
+- व्यूइंग की को एक्सपोर्ट और इम्पोर्ट किया जा सकता है (`z_exportviewingkey`, `z_importviewingkey`), जिसमें unified full viewing keys और incoming viewing keys शामिल हैं।
 
-Zallet चलते समय `wallet.db` की copy बनाना सुरक्षित backup नहीं है। SQLite में tearing हो सकती है। बंद process को प्राथमिकता दें, या आधिकारिक online-backup command की प्रतीक्षा करें।
+`getnewaddress` लागू नहीं किया गया है। `z_getnewaccount` और `z_getaddressforaccount` का उपयोग करें।
+
+अगर `keystore.require_backup` चालू है (`zcashd` के `walletrequirebackup` का माइग्रेट किया गया रूप), तो Zallet ऐसे निमोनिक से नई स्पेंड अथॉरिटी डिराइव करने से इनकार कर देता है जिसका बैकअप कन्फ़र्म नहीं हुआ है।
+
+---
+
+## एन्क्रिप्शन और बैकअप
+
+की मटेरियल **हमेशा** एन्क्रिप्ट किया जाता है। कोई अनएन्क्रिप्टेड मोड नहीं है और कोई `encryptwallet` RPC नहीं है — वह `zcashd` मेथड कभी पूरी तरह समर्थित नहीं था।
+
+- सेटअप एक **age** आइडेंटिटी बनाता है, डिफ़ॉल्ट पाथ `{datadir}/encryption-identity.txt`।
+- निमोनिक और इम्पोर्ट किए गए स्पेंडिंग की `wallet.db` में age साइफ़रटेक्स्ट के रूप में संग्रहीत होते हैं।
+- डेटाबेस का बाकी हिस्सा **एन्क्रिप्टेड नहीं** है। अगर किसी को फ़ाइल मिल जाए तो इतिहास, एड्रेस और व्यूइंग की पढ़े जा सकते हैं।
+- आइडेंटिटी को पासफ़्रेज़ से रैप किया जा सकता है (`generate-encryption-identity -p`)। `walletpassphrase` RPC से अनलॉक करें; `walletlock` से लॉक करें।
+- आइडेंटिटी फ़ाइल या उसका पासफ़्रेज़ खो देने पर स्पेंडिंग की रिकवर नहीं किए जा सकते। आइडेंटिटी, हर निमोनिक, और अपनी रखी हुई कोई भी `wallet.db` कॉपी (अलग से, एन्क्रिप्टेड) का बैकअप लें।
+
+Zallet चलते समय `wallet.db` को हाथ से कॉपी करना सुरक्षित बैकअप नहीं है: SQLite टूट सकता है। v0.1.0-beta.4 से [`backup` कमांड](https://github.com/zcash/zallet/blob/main/book/src/cli/backup.md) का उपयोग करें:
+
+```bash
+zallet -d /path/to/zallet/datadir backup /path/to/backups/
+```
+
+यह चल रहे या बंद वॉलेट का लेनदेन-कंसिस्टेंट, इंटेग्रिटी-चेक किया गया स्नैपशॉट लिखता है। डायरेक्टरी देने पर यह फ़ाइल को `zallet-wallet-backup-<UTC time>.db` नाम देता है, और यह कभी मौजूदा फ़ाइल को ओवरराइट नहीं करता। अगर वॉलेट में लगातार लिखावट (जैसे शुरुआती सिंक के दौरान) कॉपी को बार-बार फिर से शुरू करती रहे, तो यह दस मिनट बाद ज़ोरदार तरीके से हार मान लेता है: बाद में फिर कोशिश करें या पहले वॉलेट बंद कर दें। बैकअप में age आइडेंटिटी फ़ाइल **शामिल नहीं** होती। उसका एक बार बैकअप लें और डेटाबेस बैकअप से अलग रखें, क्योंकि दोनों के पास मौजूद होने पर कोई भी कीज़ डिक्रिप्ट कर सकता है।
 
 ---
 
 ## JSON-RPC
 
-Zallet, HTTP पर Basic auth के साथ `zcashd` wallet RPCs का एक subset लागू करता है। इसे loopback पर bind करें। Remote उपयोग encrypted tunnel के माध्यम से होना चाहिए। `rpc.allow_insecure_remote_bind` मौजूद है और असुरक्षित है।
+Zallet, HTTP पर Basic auth के साथ `zcashd` वॉलेट RPC के एक सबसेट को लागू करता है। इसे लूपबैक पर बाइंड करें। रिमोट उपयोग एन्क्रिप्टेड टनल से होना चाहिए। `rpc.allow_insecure_remote_bind` मौजूद है और असुरक्षित है।
 
 `zcashd` से उल्लेखनीय अंतर:
 
-- `getwalletinfo` पर balance fields खाली हैं। `z_getbalances`, `z_getbalanceforaccount`, `z_gettotalbalance` का उपयोग करें।
-- Fees **ZIP 317** का अनुसरण करती हैं। कोई `settxfee` नहीं है।
-- Spend construction, **PCZTs** (Partially Created Zcash Transactions, ZIP 374) की ओर बढ़ रहा है। PCZT RPCs beta series में आए।
-- wallet catch up करते समय या reorg से recover करते समय global **sync lock**, balance और spend RPCs को रोक देता है (`ClientInInitialDownload` / `ForbiddenBySafeMode`)।
+- `getwalletinfo` पर बैलेंस फ़ील्ड खाली हैं। `z_getbalances`, `z_getbalanceforaccount`, `z_gettotalbalance` का उपयोग करें।
+- शुल्क **ZIP 317** का पालन करते हैं। कोई `settxfee` नहीं है।
+- स्पेंड कंस्ट्रक्शन **PCZT** (Partially Created Zcash Transactions, ZIP 374) पर शिफ़्ट हो रहा है। PCZT RPC बीटा सीरीज़ में आ गए।
+- एक ग्लोबल **सिंक लॉक** बैलेंस और स्पेंड RPC को ब्लॉक कर देता है, जबकि वॉलेट कैच-अप कर रहा हो या रीऑर्ग से रिकवर कर रहा हो (`ClientInInitialDownload` / `ForbiddenBySafeMode`)।
 
-जानबूझकर छोड़े गए methods में `createrawtransaction`, `fundrawtransaction`, `getnewaddress`, `getrawchangeaddress`, `keypoolrefill`, `importwallet`, और `encryptwallet` शामिल हैं। प्रतिस्थापन [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) में सूचीबद्ध हैं।
+जानबूझकर छोड़े गए मेथड में `createrawtransaction`, `fundrawtransaction`, `getnewaddress`, `getrawchangeaddress`, `keypoolrefill`, `importwallet` और `encryptwallet` शामिल हैं। विकल्प [Zallet बुक](https://zcash.github.io/zallet/zcashd/json_rpc.html) में सूचीबद्ध हैं।
 
 ---
 
-## शुरुआत करना
+## आवश्यकताएँ और ज्ञात समस्याएँ
 
-आधिकारिक install paths (Debian packages, Docker, release binaries) [installation guide](https://zcash.github.io/zallet/guide/installation/index.html) में हैं। Release archives का नाम `zallet-<version>-<arch>.tar.gz` है और उनमें तीनों binaries होती हैं।
+[Zebra बुक के Zallet](https://zebra.zfnd.org/user/zallet.html) पेज से:
 
-न्यूनतम नया-wallet flow:
+- **वर्शन मिलाएँ।** Zallet 0.1.0-beta.3 डेटाबेस फ़ॉर्मैट 28 पढ़ता है, जिसे Zebra 6.x लिखता है। Zebra 7.0.0 फ़ॉर्मैट 29 लिखता है, इसलिए बीटा.3 का `zebra` बैकएंड उसकी स्टेट नहीं पढ़ सकता (Zebra अपग्रेडिंग गाइड कहता है कि `zaino` बैकएंड प्रभावित नहीं है)। NU7 को Zebra 7.0.0 या बाद का संस्करण चाहिए, इसलिए किसी एक को अपग्रेड करने से पहले Zallet के रिलीज़ नोट्स में समर्थित Zebra संस्करण देख लें।
+- **एक ही मशीन।** Zallet सीधे zebrad की कैश डायरेक्टरी पढ़ता है, इसलिए इसे zebrad के साथ उसी मशीन पर चलना चाहिए। रिमोट बैकएंड अभी केवल एक प्रस्ताव है ([zcash/wallet issue 899](https://github.com/zcash/wallet/issues/899))।
+- **इंडेक्सर बिल्ड।** zebrad को `indexer` फ़ीचर के साथ बनाया जाना चाहिए। रिलीज़ बाइनरी और प्रकाशित Docker इमेज में यह शामिल नहीं है। इसके बिना Zallet शुरू तो होता है लेकिन खाली स्पेंडिंग-लेनदेन इंडेक्स पढ़ता है।
+- **इंडेक्सर को निजी रखें।** इंडेक्सर gRPC सर्विस में कोई ऑथेंटिकेशन नहीं है। इसे लूपबैक पर बाइंड करें (बुक 127.0.0.1:8230 का उपयोग करती है, जबकि JSON-RPC 127.0.0.1:8232 पर है)।
+- **बैकएंड।** बुक कहती है कि बीटा.3 के बाद वाली रिलीज़ से Zebra ही Zallet का एकमात्र चेन बैकएंड है। नीचे वर्णित Zaino बैकएंड बीटा.3 और उससे पहले पर लागू होता है।
+
+---
+
+## शुरुआत
+
+आधिकारिक इंस्टॉल पाथ (Debian पैकेज, Docker, रिलीज़ बाइनरी) [इंस्टॉलेशन गाइड](https://zcash.github.io/zallet/guide/installation/index.html) में हैं। रिलीज़ आर्काइव का नाम `zallet-v<version>-linux-<amd64|arm64>.tar.gz` होता है और इनमें `zallet` और `zallet-zebra` होते हैं। Docker इमेज `zodlinc/zallet` के रूप में प्रकाशित की जाती हैं।
+
+न्यूनतम नए-वॉलेट फ़्लो:
 
 ```bash
 # data directory; default is $HOME/.zallet
 zallet -d /path/to/zallet/datadir example-config > /path/to/zallet/datadir/zallet.toml
-# edit zallet.toml: network, backend, indexer / read-state, rpc.bind
+# edit zallet.toml: network, indexer.validator_address, [indexer.read_state_service], rpc.bind
 
 zallet -d /path/to/zallet/datadir generate-encryption-identity
 zallet -d /path/to/zallet/datadir init-wallet-encryption
@@ -157,15 +177,15 @@ zallet -d /path/to/zallet/datadir confirm-backup
 zallet -d /path/to/zallet/datadir start
 ```
 
-`[indexer]` को स्थानीय `zebrad` JSON-RPC endpoint पर point करें। zebra backend को `[indexer.read_state_service]` और indexer feature के साथ बना हुआ `zebrad` भी चाहिए, ताकि Zallet सीधे chain state पढ़ सके।
+`validator_address` के साथ `[indexer]` को स्थानीय `zebrad` JSON-RPC एंडपॉइंट की ओर इंगित करें। यह ज़रूरी है और डिफ़ॉल्ट रूप से localhost नहीं लेता। zebra बैकएंड को `[indexer.read_state_service]` और `zebrad` 7.0.0 या बाद के संस्करण की भी ज़रूरत होती है, जो `indexer` फ़ीचर के साथ बना हो और जिसकी स्टेट डायरेक्टरी उसी होस्ट पर हो, ताकि Zallet सीधे चेन स्टेट पढ़ सके। `indexer.db_path` केवल हटाए गए Zaino बैकएंड को कॉन्फ़िगर करता था: अब इसे चेतावनी के साथ अनदेखा कर दिया जाता है।
 
-Reproducible images, [StageX](https://codeberg.org/stagex/stagex/) से बनाई जा सकती हैं (Docker 25+, containerd image store, GNU Make)।
+रिप्रोड्यूसिबल इमेज [StageX](https://codeberg.org/stagex/stagex/) से बनाई जा सकती हैं (Docker 25+, containerd image store, GNU Make)।
 
 ---
 
-## zcashd से migrate करना
+## zcashd से माइग्रेशन
 
-Balances की पुष्टि और restore का परीक्षण करने तक पुरानी `zcashd` datadir रखें।
+बैलेंस कन्फ़र्म करने और टेस्ट किया गया रिस्टोर करने तक पुरानी `zcashd` डेटाडायरेक्टरी रखें।
 
 ```bash
 zallet init-wallet-encryption
@@ -174,45 +194,46 @@ zallet migrate-zcash-conf --zcashd-datadir /path/to/zcashd/datadir \
 zallet migrate-zcashd-wallet --zcashd-datadir /path/to/zcashd/datadir
 ```
 
-`migrate-zcashd-wallet` केवल `zcashd-import` feature वाले builds में है। `wallet.dat` पढ़ने के लिए **Berkeley DB 6.2** से `db_dump` चाहिए, जो `zcashd` द्वारा प्रयुक्त version है।
+`migrate-zcashd-wallet` केवल `zcashd-import` फ़ीचर वाले बिल्ड में होता है। `wallet.dat` पढ़ने के लिए **Berkeley DB 6.2** का `db_dump` चाहिए, वही संस्करण जिसका उपयोग `zcashd` करता था।
 
-Step-by-step operator notes: [Migration Guide: zcashd से Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)।
-
----
-
-## Zallet का अन्य software से संबंध
-
-| | Zallet | zecd | Zashi / ZODL / YWallet | Zebra / Zakura | Zaino |
-|--|--------|------|------------------------|----------------|-------|
-| यह क्या है | पूर्ण-नोड RPC wallet | Shielded-first wallet server | End-user wallets | Consensus नोड | Indexer / lightwalletd प्रतिस्थापन |
-| किसे प्रतिस्थापित करता है | `zcashd` wallet | drop-in `zcashd` clone नहीं | Mobile/desktop apps | `zcashd` नोड | `lightwalletd` |
-| स्थानीय नोड चाहिए | हाँ | हाँ (default रूप से Zebra) | नहीं (light client) | यह स्वयं नोड है | हाँ |
-| zcashd RPC संगतता | compat path के रूप में डिज़ाइन किया गया | केवल छोटा चुना हुआ subset | लागू नहीं | Partial / Zakura compat mode | अलग API |
-| Custody model | Operator, `wallet.db` में कुंजियां रखता है | Seed-recoverable server | User device keys | कोई wallet नहीं | कोई keys नहीं |
-
-Zallet और **zecd**, दोनों Zebra के सामने बैठ सकते हैं। जब आपको `z_*` wallet surface और `wallet.dat` से migration path चाहिए, तब Zallet चुनें। जब आपको ऐसा shielded-first server चाहिए जो स्पष्ट रूप से `zcashd` clone *नहीं* है, तब zecd चुनें।
-
-[zallet.io](https://www.zallet.io/) पर इसी नाम का एक अलग consumer product है। वह app यह project नहीं है।
+चरण-दर-चरण ऑपरेटर नोट्स: [माइग्रेशन गाइड: zcashd से Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)।
 
 ---
 
-## संबंधित पृष्ठ
+## Zallet का अन्य सॉफ़्टवेयर से संबंध
 
-- [Full Nodes](Full_Nodes.md) — Zebra, Zakura, और सेवानिवृत्त `zcashd` नोड
-- [Zebra Full Node](Zebra_Full_Node.md) — वह नोड जिसे Zallet का default backend पढ़ता है
-- [Zakura Node](Zakura_Node.md) — वैकल्पिक सत्यापित करने वाला नोड
-- [Zaino](Zaino.md) — indexer backend और light-client server
-- [zecd](ZECD.md) — librustzcash पर आधारित एक अन्य wallet-server डिज़ाइन
-- [Zcash Wallet Syncing](Zcash_Wallet_Syncing.md) — shielded wallets chain को कैसे स्कैन करते हैं
-- [Viewing Keys](Viewing_Keys.md)
+| | Zallet | zecd | ZODL (Zashi) / Zingo / Zkool | Zebra / Zakura | Zaino |
+|--|--------|------|------------------------------|----------------|-------|
+| यह क्या है | फुल नोड RPC वॉलेट | शील्डेड-फ़र्स्ट वॉलेट सर्वर | एंड-यूज़र वॉलेट | कंसेंसस नोड | इंडेक्सर / lightwalletd प्रतिस्थापन |
+| प्रतिस्थापित करता है | `zcashd` वॉलेट | ड्रॉप-इन `zcashd` क्लोन नहीं | मोबाइल/डेस्कटॉप ऐप | `zcashd` नोड | `lightwalletd` |
+| स्थानीय नोड चाहिए | हाँ | हाँ (डिफ़ॉल्ट रूप से Zebra) | नहीं (लाइट क्लाइंट) | यह *स्वयं* नोड है | हाँ |
+| zcashd RPC संगतता | संगतता पथ के रूप में डिज़ाइन किया गया | केवल छोटा चुना हुआ सबसेट | लागू नहीं | आंशिक / Zakura संगतता मोड | अलग API |
+| कस्टडी मॉडल | ऑपरेटर `wallet.db` में कीज़ रखता है | सीड से रिकवर होने वाला सर्वर | उपयोगकर्ता डिवाइस कीज़ | कोई वॉलेट नहीं | कोई कीज़ नहीं |
+
+Zallet और **zecd** दोनों Zebra के सामने बैठ सकते हैं। Zallet चुनें जब आपको `z_*` वॉलेट सरफ़ेस और `wallet.dat` से माइग्रेशन पथ चाहिए। zecd चुनें जब आप ऐसा शील्डेड-फ़र्स्ट सर्वर चाहते हैं जो स्पष्ट रूप से `zcashd` क्लोन *नहीं* है।
+
+[zallet.io](https://www.zallet.io/) पर एक अलग उपभोक्ता उत्पाद है जो यही नाम दोबारा इस्तेमाल करता है। वह ऐप यह प्रोजेक्ट नहीं है।
+
+---
+
+## संबंधित पेज
+
+- [फुल नोड](/zcash-tech/full-nodes) — Zebra, Zakura, और सेवानिवृत्त `zcashd` नोड
+- [Zebra फुल नोड](/zcash-tech/zebra-full-node) — वह नोड जिसे Zallet का डिफ़ॉल्ट बैकएंड पढ़ता है
+- [Zakura नोड](/zcash-tech/zakura-node) — वैकल्पिक वैलिडेटिंग नोड
+- [Zaino](/zcash-tech/zaino) — इंडेक्सर और लाइट-क्लाइंट सर्वर (बीटा.4 से अब Zallet बैकएंड नहीं)
+- [Z3 Stack](Z3_Stack.md) — Zebra + Zallet कंपोज़ स्टैक
+- [zecd](/zcash-tech/zecd) — librustzcash पर आधारित एक और वॉलेट-सर्वर डिज़ाइन
+- [Zcash वॉलेट सिंकिंग](/zcash-tech/zcash-wallet-syncing) — शील्डेड वॉलेट चेन को कैसे स्कैन करते हैं
+- [व्यूइंग की](/zcash-tech/viewing-keys)
 
 ## संसाधन
 
-- [The Zallet Book](https://zcash.github.io/zallet/)
+- [Zallet बुक](https://zcash.github.io/zallet/)
 - [GitHub पर zcash/zallet](https://github.com/zcash/zallet)
-- [Releases](https://github.com/zcash/zallet/releases)
-- [JSON-RPC altered semantics](https://zcash.github.io/zallet/zcashd/json_rpc.html)
-- [ZecHub migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet)
-- [ZecHub Raspberry Pi guide (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
-- [Z3 (Zebra + Zallet compose stack)](https://github.com/ZcashFoundation/z3)
+- [रिलीज़](https://github.com/zcash/zallet/releases) · [v0.1.0-beta.4 चेंजलॉग](https://github.com/zcash/zallet/blob/v0.1.0-beta.4/CHANGELOG.md)
+- [JSON-RPC बदले हुए सिमैंटिक्स](https://zcash.github.io/zallet/zcashd/json_rpc.html)
+- [ZecHub माइग्रेशन गाइड](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [ZecHub Raspberry Pi गाइड (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [Z3 (Zebra + Zallet कंपोज़ स्टैक)](https://github.com/ZcashFoundation/z3)
 - [Zcash R&D Discord](https://discord.gg/xpzPR53xtU) — `#wallet-dev`

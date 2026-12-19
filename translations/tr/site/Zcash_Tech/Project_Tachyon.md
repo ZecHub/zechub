@@ -1,136 +1,131 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Project_Tachyon.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
 </a>
 
-# Project Tachyon
+# Tachyon Projesi
 
-## Kısaca
+<FaqGlance items='[{"label":"Durum","text":"Geliştirme aşamasında olan bir öneri. Etkinleştirilmedi ve NU7 kapsamında değil (6 Kasım 2026'dan beri etkin)"},{"label":"Yazar","text":"Sean Bowe, ilk kez 2 Nisan 2025'te yayımlandı","href":"https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/"},{"label":"Goal","text":"Wallet etkinliğinizi izleyen, Zincir'in boyutunu izlemeyen eşitleme"},{"label":"Uzun vadeli hedef","text":"Saniyede 50.000'den fazla özel ödeme"}]' />
 
-- Tachyon, Zcash cüzdanlarının korumalı fonları bulma ve harcama biçimine yönelik, ağın çok büyük kullanıcı sayılarına ulaşmasını sağlamayı amaçlayan önerilmiş bir yeniden tasarımdır
-- Bugün bir cüzdan, kendisine ait ödemeleri keşfetmek için blok zincirinin çok büyük bir kısmını şifresini çözmeye çalışmak zorundadır ve korumalı eşitlemenin yavaş hissettirmesinin temel nedeni budur
-- Tachyon bunu **gizli eşitleme** ile değiştirir; böylece cüzdan, her şeyi taramadan ve sunucuya hangi bölümleri istediğini söylemeden ihtiyaç duyduklarını getirir
-- Ayrıca ödeme ayrıntılarını blok zincirinden çıkarıp ödeme talebinin içine taşır; bu protokolü basitleştirir, ancak sorumluluğu cüzdanlara kaydırır
-- Bu bir öneridir; ilk kez Nisan 2025'te yayımlandı. **NU7'ün parçası değildir** ve **yayınlanmış değildir**; Sapling yükseltmesi ölçeğinde bir mühendislik çalışmasına ihtiyaç duyar
+## Özet
 
-<br/>
+- Günümüzde korumalı (shielded) bir cüzdan, kendi ödemelerini bulmak için blokzincirin büyük bir bölümünün şifresini çözmeye çalışmak zorundadır. Korumalı eşitlemenin yavaş olmasının temel nedeni budur.
+- Tachyon bunun yerine **farkındalıksız eşitleme (oblivious synchronization)** sunar: Cüzdan, her şeyi taramadan ve sunucuya hangi bölümleri istediğini bildirmeden ihtiyaç duyduğu verileri alır.
+- Ayrıca ödeme ayrıntılarını blokzincirden çıkarıp ödeme isteğinin içine taşır. Bu, protokolü basitleştirirken cüzdanlara daha fazla sorumluluk yükler.
+- Bu bir öneridir, yayımlanmış bir özellik değildir ve Sapling yükseltmesiyle benzer ölçekte bir mühendislik çalışması gerektirir.
 
-## Bu kimler için
+## Tachyon'ın çözdüğü sorun
 
-- Korumalı bir cüzdanın eşitlenmesini izleyip neden bu kadar uzun sürdüğünü merak eden herkes
-- Tachyon'un NU7 ve Zcash ölçeklenmesinin yanında anıldığını sürekli gören yeni başlayanlar
-- Önce fikri, sonra kriptografiyi isteyen okuyucular
+Zcash, ödemenin kime yapıldığını gizler. Mesele tam da budur; ancak bu durum güç bir soruna yol açar: Bir ödemenin kime ait olduğunu kimse anlayamıyorsa, kendi cüzdanınız size yapılan ödemeleri nasıl bulabilir?
 
-<br/>
+Bitcoin'de bu kolaydır. Adresler herkese açıktır, bu nedenle cüzdan bir sunucuya “Bu adrese ne gönderildi?” diye sorabilir ve yanıt alabilir. Zcash cüzdanı bu soruyu soramaz; çünkü bunu yapması, korumalı havuzun gizlemek üzere tasarlandığı bilgiyi açığa çıkarır.
 
-## Tachyon'un çözdüğü sorun
+Bu yüzden Zcash farklı bir yöntem kullanır. Gönderen, ödeme ayrıntılarını şifreler ve işlemin içine yerleştirir. Ardından cüzdanınız Zincir'deki işlemleri tek tek inceler ve her birinin şifresini çözmeye çalışır. Denemelerin neredeyse tamamı başarısız olur; başarılı olan az sayıdaki deneme ise sizin ödemelerinizdir. Buna **deneme yoluyla şifre çözme (trial decryption)** denir. Bu yöntem özeldir ve doğrudur, ancak yavaştır.
 
-Zcash, bir ödemenin kime yönelik olduğunu gizler. Asıl amaç budur ve rahatsız edici bir sorun yaratır: hiç kimse bir ödemenin kime ait olduğunu söyleyemiyorsa, kendi cüzdanınız sizinkini nasıl bulur?
+![Today a Zcash wallet downloads every shielded transaction and tries to decrypt each one, with almost every attempt failing, to find the few payments that belong to it](/content-images/tachyon-scanning-today.svg)
 
-Bitcoin'de bu kolaydır. Adresler herkese açıktır; bu nedenle bir cüzdan sunucuya "bu adrese ne gönderildi?" diye sorabilir ve yanıt alabilir. Bir Zcash cüzdanı bu soruyu soramaz, çünkü bunu sormak korumalı havuzun gizlemek üzere tasarlandığı şeyi tam olarak açığa çıkarır.
+Sorun, yapılması gereken işin neye bağlı olduğudur. Cüzdanınızın harcadığı emek, aldığınız ödeme sayısına değil Zincir'in ne kadar büyük olduğuna bağlıdır. Hiç ödeme almamış biri, her gün ödeme alan biri kadar iş yapmak zorundadır. Zcash büyüdükçe bu durum herkes için kötüleşir. Önerideki ifadeyle, bu yöntem “ölçeklenebilir değildir”.
 
-Bu nedenle Zcash farklı bir şey yapar. Gönderen, ödeme ayrıntılarını şifreler ve bunları işlemin içine yerleştirir. Ardından cüzdanınız zincirdeki işlemler üzerinde çalışır ve her birinin şifresini çözmeye çalışır. Neredeyse her deneme başarısız olur. Başarılı olan az sayıdaki deneme sizin ödemelerinizdir. Buna **deneme amaçlı şifre çözme** denir; özeldir, doğrudur ve yavaştır.
+## Tachyon neleri değiştiriyor?
 
-![Bugün bir Zcash cüzdanı, kendisine ait az sayıdaki ödemeyi bulmak için her korumalı işlemi indirir ve neredeyse her deneme başarısız olurken her birinin şifresini çözmeye çalışır](/content-images/tachyon-scanning-today.svg)
+Tachyon sorunu temelden ele alır: Blokzinciri artık ödeme sırlarının iletim kanalı olarak kullanmaz.
 
-Sorun, işin neye bağlı olduğudur. Cüzdanınızın harcadığı çaba, gerçekten kaç ödeme aldığınıza değil, zincirin ne kadar büyük olduğuna göre belirlenir. Tek bir ödeme bile almamış biri, günlük ödeme alan biri kadar neredeyse aynı işi yapar. Zcash büyüdükçe bu herkes için kötüleşir. Önerinin ifadesiyle, "basitçe ölçeklenmez."
+Bunun yerine ihtiyaç duyduğunuz ayrıntılar, ödeme isteğinin kendisiyle birlikte ve bant dışı olarak iletilir. Bir ödeme isteği, URI veya QR kodu, daha önce işlem içine şifrelenerek yerleştirilen bilgileri taşır. Sean Bowe bunu, Zcash korumalı protokolünde ilk kez **bant dışı ödemeleri (out-of-band payments)** benimsemek olarak tanımlar. Zincir artık bu bilgileri taşımadığında cüzdanınızın Zincir'i taraması için bir neden kalmaz ve deneme yoluyla şifre çözme sorunu ortadan kalkar.
 
-<br/>
+Cüzdanınızın harcama yapabilmesi için hâlâ Zincir'in güncel durumunu bilmesi gerekir. Tasarımın ikinci kısmı olan **farkındalıksız eşitleme**, cüzdanın ihtiyaç duyduğu belirli verileri sunucuya hangi verileri istediğini açıklamadan almasını sağlar.
 
-## Tachyon neleri değiştiriyor
+![With Tachyon the sender passes payment details to the recipient out of band, and the wallet uses oblivious synchronization to retrieve only the data it needs instead of scanning the whole chain](/content-images/tachyon-oblivious-sync.svg)
 
-Tachyon soruna kökünden saldırır: blok zincirini ödeme sırlarının iletim kanalı olarak kullanmayı bırakır.
+## Cüzdan kullananlar için anlamı
 
-Bunun yerine, ihtiyacınız olan ayrıntılar ödeme talebinin kendisiyle birlikte, bant dışından taşınır. Bir ödeme talebi, URI veya QR kodu, eskiden işleme şifrelenmiş olan bilgiyi taşır. Sean Bowe bunu, bir Zcash korumalı protokolünde ilk kez **bant dışı ödemeleri** benimsemek olarak tanımlıyor.
+- **Eşitleme süresi artık Zincir'le birlikte uzamaz.** Cüzdanınızın güncel duruma yetişmek için harcadığı süre, Zcash boyutundan ziyade kendi etkinliğinizi izler.
+- **Ödemeler, birine hesap pusulası vermeye daha çok benzer.** Ödeme isteği, alıcının ihtiyaç duyduğu bilgileri taşır; bu nedenle gönderen ile alıcı arasındaki iletişim bugün olduğundan daha önemli hâle gelir.
+- **Cüzdanlar daha fazla sorumluluk üstlenir.** Zincir artık ödeme ayrıntılarınızın şifrelenmiş bir kopyasını tutmayacağı için cüzdan verilerinizi kaybetmeniz daha önemli sonuçlar doğurur. Yedekleme ve kurtarma, protokol özelliği olmaktan çıkar ve cüzdan yazılımının doğru biçimde ele alması gereken konular hâline gelir.
+- **Bazı tanıdık bileşenlerin yeri değişir.** Tachyon, anahtar çeşitlendirmeyi, görüntüleme anahtarlarını ve ödeme adreslerini temel protokolün dışına çıkarıp cüzdan katmanına bırakır. Bu, önerinin önemli sonuçları olabilecek yönlerinden biridir ve üzerinde hâlâ çalışılmaktadır.
 
-Zincir artık bu bilgiyi taşımadığında, cüzdanınızın onu aramak için de bir nedeni kalmaz ve deneme amaçlı şifre çözme sorunu ortadan kalkar.
+## Öneriden bu yana yaşananlar
 
-Yine de cüzdanınızın harcama yapabilmek için güncel zincir durumunu bilmesi gerekir. Bu tasarımın ikinci yarısı olan **gizli eşitleme**, bir cüzdanın ihtiyaç duyduğu belirli şeyleri, sunucuya hangi şeyleri istediğini açıklamadan getirmesini sağlayan yöntemdir.
+| Tarih | Olay |
+|---|---|
+| 2 Nisan 2025 | Sean Bowe, öneriyi yayımlar: [Tachyon: Farkındalıksız Eşitlemeyle Zcash Ölçeklendirme](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) |
+| 15 Mayıs 2025 | [Uzak Mesafede Tachyaction](https://seanbowe.com/blog/tachyaction-at-a-distance/) başlıklı devam yazısı, konsensüs ve protokol üzerindeki etkileri ele alır |
+| Temmuz 2026 | [Zakura](/zcash-tech/zakura-node), Tachyon ekibiyle Valar Group tarafından ortaklaşa geliştirilen bir tam düğüm olarak yayımlanır |
+| 17 Eylül 2026 | NU7 için üzerinde uzlaşılan kapsam, Tachyon'ı içermez ([ZIP 259](https://zips.z.cash/zip-0259)) |
+| 28 Eylül 2026 | İlk olarak Tachyon için geliştirilen Udon bileşeni, ortak bir kriptografi kütüphanesi olan Zakura Common'a eklenerek yayımlanır ([CoinDesk](https://www.coindesk.com/tech/2026/09/29/zcash-s-faster-private-payment-code-is-being-rebuilt-for-its-bigger-scaling-plan)) |
+| 6 Kasım 2026 | NU7, yeni bir işlem biçimi olmadan 25 saniyelik hedef blok süreleriyle 3.543.405 numaralı blokta etkinleşir ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)) |
 
-![Tachyon ile gönderen ödeme ayrıntılarını alıcıya bant dışından iletir ve cüzdan tüm zinciri taramak yerine yalnızca ihtiyaç duyduğu verileri almak için gizli eşitlemeyi kullanır](/content-images/tachyon-oblivious-sync.svg)
+CoinDesk'ın Udon'ın yayımlanmasına ilişkin raporu, sınırlarını dikkatle belirtir: Udon'ın Tachyon'ın hızını göstermediğini ve yükseltmenin etkinleştirme için değerlendirilebilmesi öncesinde daha fazla geliştirme ile güvenlik incelemesi gerektirdiğini söyler. Aynı raporda Sean Bowe ile Dev Ojha'nın belirlediği uzun vadeli hedefin saniyede 50.000'den fazla özel ödeme olduğu da belirtilir.
 
-<br/>
+İkincil bir kaynak olan BigGo Finance'ın Bowe ve Ojha'nın açıklamalarına ilişkin özetine göre plan üç bölümden oluşur: Bir düğümün her korumalı işlem için bir kanıt yerine her blok için bir kanıt doğrulamasını sağlayan özyinelemeli kanıtlar, nullifier kümesinin sıkıştırılması ve cüzdanların hangi ödemelerin kendilerine ait olduğunu açığa çıkarmadan bulabilmesini sağlayan özel bilgi erişimi. Bunu bir teknik özellik belgesi olarak değil, hedeflerin açıklaması olarak değerlendirin.
 
-## Bir cüzdan kullanan biri için ne anlama gelir
+## Teknik okurlar için daha yakından bakış
 
-- **Eşitleme zincirle birlikte büyümeyi bırakır.** Cüzdanınızın güncel duruma ulaşmak için harcadığı süre, Zcash'in boyutu yerine kendi etkinliğinizi takip eder.
-- **Ödemeler birine fatura vermeye daha çok benzer.** Ödeme talebi alıcının ihtiyaç duyduğu şeyi taşır; bu nedenle gönderen ile alıcı arasındaki alışveriş bugün olduğundan daha önemli hâle gelir.
-- **Cüzdanlar daha fazla sorumluluk taşır.** Zincir artık ödeme ayrıntılarınızın şifreli bir kopyasını tutmadığı için, cüzdan verilerinizi kaybetmek daha fazla önem kazanır. Yedekleme ve kurtarma, protokol özelliği olmaktan çıkar ve cüzdan yazılımının doğru yapması gereken bir şey hâline gelir.
-- **Bazı tanıdık parçalar taşınır veya ortadan kalkar.** Tachyon, anahtar çeşitlendirmeyi, görüntüleme anahtarlarını ve ödeme adreslerini çekirdek protokolden çıkararak bunları cüzdan katmanına bırakır. Bu, önerinin en sonuç doğurucu kısımlarından biridir ve üzerinde hâlâ çalışılmaktadır.
+Tachyon, Orchard protokolünde geriye dönük uyumlu bir değişiklik olarak tanımlanır. Bu değişiklik ya mevcut Orchard havuzunun yükseltilmesiyle ya da [turnike](/zcash-tech/the-turnstile) aracılığıyla erişilen ayrı bir korumalı havuzla devreye alınabilir. Zcash, Ironwood için aynı mekanizmayı kullanmıştır. Seçim, tasarımı değil devreye alma biçimini etkiler.
 
-<br/>
+Orchard'dan çeşitli özellikleri korur: RedPallas anahtarlarının yeniden rastgeleleştirilmesini, homomorfik değer taahhütlerini ve bağlayıcı imzaları, ayrıca bir cihazın harcama yetkisini devretmeden kanıt oluşturma yetkisini devretmesine imkân tanıyan bölümlenmiş anahtar yapısını.
 
-## Teknik okuyucular için daha yakından bakış
+Ölçeklendirme çalışması, **kanıt taşıyan veri (proof-carrying data)** yaklaşımından yararlanır. Bu teknikte veriler, doğruluğunu kanıtlayan bir kanıtla birlikte taşınır; başka kanıt taşıyan verilerle birleştirildiğinde ise mevcut kanıtları devralan ve genişleten yeni bir sonuç elde edilir. Bu sayede büyük miktarda doğrulanmış iş, küçük ve hızlı doğrulanabilen bir biçime sıkıştırılabilir. Halo, Zcash'ın arkasındaki ekip tarafından keşfedilmiş olup kanıt taşıyan verileri üzerine uygulama geliştirilebilecek kadar pratik hâle getirmiştir.
 
-Tachyon, Orchard protokolüne tersine uyumlu bir değişiklik olarak tanımlanır. Mevcut Orchard havuzuna yönelik bir yükseltme olarak ya da Zcash'in Ironwood için kullandığı mekanizmayla aynı olan bir [turnstile](https://zechub.wiki/zcash-tech/the-turnstile) üzerinden erişilen ayrı bir korumalı havuz olarak dağıtılabilir. Seçim, tasarımı değil dağıtımı etkiler.
+Üçüncü bileşen, korumalı durum değişikliklerinin iletilme biçimini değiştiren ve imzalama yöntemini de etkileyen **korumalı işlem toplamalarıdır (shielded transaction aggregates)**.
 
-Orchard'dan birçok şeyi korur: RedPallas anahtar yeniden rastgeleleştirme, homomorfik değer taahhütleri ve bağlama imzaları ile bir cihazın harcama yetkisini devretmeden kanıtlama işlemini devretmesini sağlayan bölümlenmiş anahtar yapısı.
+## Çalışmaların mevcut durumu
 
-Ölçekleme çalışması, **kanıt taşıyan veriye** dayanır; bu, verinin kendi doğruluğuna ilişkin bir kanıtla birlikte taşındığı bir tekniktir, böylece bunu diğer kanıt taşıyan verilerle birleştirmek, bu kanıtları devralan ve genişleten bir sonuç üretir. Büyük miktardaki doğrulanmış çalışmanın küçük ve hızlı kontrol edilebilir bir şeye sıkıştırılmasını sağlayan budur. Zcash'in arkasındaki ekip tarafından keşfedilen Halo, kanıt taşıyan veriyi üzerine inşa edilebilecek kadar pratik hâle getiren şeydir.
+Tachyon, **yayımlanmış bir özellik değil, bir öneridir**. NU7 için aday olarak belirtilmiş olsa da NU7 artık etkindir ve farklı unsurlar içerir: 25 saniyelik hedef blok süreleri, işlem ücretlerinin yeni bir dağılımı ve 4. sürüm işlemlerinin sona ermesi. Tachyon için herhangi bir etkinleştirme tarihi belirlenmemiştir. Önerinin yazarı, bunun Sapling ile kıyaslanabilir ölçekte bir mühendislik çalışması gerektiren uygulanabilir bir plan olduğunu ve bazı zor soruların bilerek sonraya bırakıldığını belirtir.
 
-Üçüncü unsur **korumalı işlem toplamlarıdır**; bu, korumalı durum değişikliklerinin nasıl iletildiğini değiştirir ve imzalamanın nasıl çalıştığı üzerinde dolaylı etkiler yaratır.
-
-<br/>
-
-## Çalışmanın durumu
-
-Tachyon, **bir öneridir, yayınlanmış bir özellik değildir**. Nisan 2025'te yayımlandı ve Mayıs 2025'te yayımlanan bir takip yazısı fikir birliği etkilerini ele aldı. Ironwood'dan sonraki yükseltme olan NU7 için aday olarak adlandırıldı, ancak 17 Eylül 2026'da üzerinde anlaşmaya varılan NU7 kapsamına dahil değildir: [ZIP 259](https://zips.z.cash/zip-0259), NU7'nin neyi devreye aldığını listeler ve [forum duyurusu](https://forum.zcashcommunity.com/t/nu7-timeline/57655), içinde yeni bir işlem formatının yer almadığını belirtir. Tachyon için henüz bir etkinleştirme tarihi belirlenmemiştir.
-
-Yazarın kendi çerçevesine göre bu, spekülatif araştırmadan ziyade uygulanabilir bir plandır; ancak Sapling ile karşılaştırılabilir bir mühendislik çabası gerektirir ve bazı daha zor sorular kasıtlı olarak sonraya bırakılmıştır.
-
-İlgili çalışmalar şimdiden görünür durumdadır. Temmuz 2026'da yayımlanan tam düğüm [Zakura](https://zechub.wiki/zcash-tech/zakura-node), Project Tachyon ile Valar Group'un ortak çalışmasıdır ve bu ağ düzeyindeki değişikliklerin bazılarını önceden gösterir. [Özel bilgi erişimi](https://zechub.wiki/zcash-tech/private-information-retrieval) araştırması, aynı tarama darboğazını farklı bir açıdan hedefler.
-
-<br/>
+İlgili çalışmaların bazıları şimdiden görülebilir. [Zakura](/zcash-tech/zakura-node), ağ düzeyindeki değişikliklerin bir kısmını önceden gösterirken [özel bilgi erişimi](/zcash-tech/private-information-retrieval) araştırması aynı tarama darboğazını farklı bir açıdan ele almayı amaçlar.
 
 ## Yaygın yanlış anlamalar
 
-- **Tachyon aktif değildir.** Bugün hiçbir cüzdan onu kullanmıyor ve hiçbir yükseltme onu etkinleştirmedi.
-- **Tachyon, Ironwood ile aynı değildir.** Ironwood Temmuz 2026'da etkinleştirildi ve Orchard havuzu ile turnstile'ı ele aldı. Tachyon, ölçekleme hakkında ayrı ve daha sonraki bir öneridir.
-- **Tachyon gizlilikte bir azalma değildir.** Amaç, gizliliği hız karşılığında takas etmek değil, ölçekleme maliyetini ortadan kaldırırken defter ayırt edilemezliğini korumaktır.
-- **zk-SNARK doğrulaması hiçbir zaman darboğaz olmadı.** Öneri, yavaş kısmın kanıtları kontrol etme maliyeti değil, cüzdanların durumu nasıl keşfedip koordine ettiği olduğunu açıkça belirtir.
-- **Tachyon, NU7'de yer almıyor.** Bir zamanlar aday olarak adlandırılmıştı, ancak Eylül 2026'da üzerinde anlaşmaya varılan kapsam 25 saniyelik blokları, ücret geri dönüşümünü ve sürüm 4 işlemlerinin sonunu kapsıyor; yeni bir işlem formatı içermiyor ([ZIP 259](https://zips.z.cash/zip-0259)).
-
-<br/>
+- **Tachyon henüz kullanıma sunulmadı.** Bugün hiçbir cüzdan bunu kullanmıyor ve hiçbir yükseltme bunu etkinleştirmedi.
+- **Tachyon, NU7 kapsamında değil.** NU7, 6 Kasım 2026'da bu özellik olmadan etkinleşti. Daha kısa blok sürelerini, ücretlerin yeniden dağıtılmasını ve 4. sürüm işlemlerinin sona ermesini kapsar.
+- **Tachyon ile Ironwood aynı şey değildir.** Ironwood, Temmuz 2026'da etkinleşerek Orchard havuzunu ve turnikeyi ele aldı. Tachyon ise ölçeklendirmeye ilişkin, daha sonra sunulmuş ayrı bir öneridir.
+- **Tachyon gizliliği azaltmaz.** Amaç, hız uğruna gizlilikten ödün vermek değil, ölçeklendirme maliyetini ortadan kaldırırken defterdeki ayırt edilemezliği korumaktır.
+- **zk-SNARK doğrulaması hiçbir zaman darboğaz olmadı.** Öneride, yavaşlığın nedeni kanıtları doğrulamanın maliyeti değil, cüzdanların durumu keşfetme ve bu durumu eşgüdümleme biçimi olarak açıkça belirtilir.
+- **Udon, Tachyon değildir.** Tachyon için geliştirilmiş ve ortak yazılımın bir parçası olarak erkenden yayımlanmış bileşenlerden biridir. Ağda herhangi bir şeyi etkinleştirmez.
 
 ## Sözlük
 
 | Terim | Anlamı |
 |---|---|
-| Trial decryption | Size adreslenen işlemleri bulmak için işlemlerin şifresini tek tek çözmeye çalışmak |
-| In-band secret distribution | Zcash'in bugün yaptığı gibi, ödeme sırrını blok zincirindeki işlemin içine yerleştirmek |
-| Out-of-band payment | Ödeme ayrıntılarını zincir üzerinden değil, doğrudan gönderen ile alıcı arasında iletmek |
-| Oblivious synchronization | Bir cüzdanın ihtiyaç duyduğu zincir verisini, hangi verinin talep edildiğini açıklamadan getirmek |
-| Proof-carrying data (PCD) | Kendi doğruluğuna ilişkin bir kanıtla birlikte taşınan, böylece kanıtların birleştirilip sıkıştırılabildiği veri |
-| Shielded transaction aggregate | Tachyon'un korumalı durum değişikliklerini paketleme yöntemi; bunların nasıl iletildiğini ve imzalandığını değiştirir |
-| ledger indistinguishability | Korumalı işlemlerin birbirinden ayırt edilememesi özelliği |
+| Deneme yoluyla şifre çözme | Size gönderilen işlemleri bulmak için işlemlerin şifresini teker teker çözmeye çalışmak |
+| Bant içi sır dağıtımı | Zcash'ın bugün yaptığı gibi ödeme sırrını blokzincirdeki işlemin içine yerleştirmek |
+| Bant dışı ödeme | Ödeme ayrıntılarını Zincir üzerinden değil, doğrudan gönderen ile alıcı arasında iletmek |
+| Farkındalıksız eşitleme | Cüzdanın ihtiyaç duyduğu Zincir verilerini, hangi verilerin istendiğini açığa çıkarmadan almak |
+| Kanıt taşıyan veri (PCD) | Kendi doğruluğuna ilişkin kanıtla birlikte taşınan ve kanıtların birleştirilip sıkıştırılmasına imkân tanıyan veri |
+| Korumalı işlem toplamaları | Tachyon'ın korumalı durum değişikliklerini gruplama yöntemi; bunların iletilme ve imzalanma biçimini değiştirir |
+| Ledger ayırt edilemezliği | Korumalı işlemlerin birbirinden ayırt edilememesi özelliği |
 
-<br/>
+## Sık sorulan sorular
 
-## SSS
+<FaqItem q="Bu, cüzdanımın eşitlemesini hızlandırır mı?">
+Amaç budur. Eşitleme süresi, Zincir'in boyutu yerine kendi etkinliğinizi izler. Henüz yayımlanmış bir şey olmadığı için paylaşılabilecek ölçülmüş bir değer yoktur.
+</FaqItem>
 
-**Bu, cüzdanımın daha hızlı eşitlenmesini sağlayacak mı?** Amaç budur. Eşitleme süresi, zincirin boyutu yerine kendi etkinliğinizi takip eder. Henüz hiçbir şey yayınlanmadı; dolayısıyla alıntılanacak ölçülmüş bir rakam yok.
+<FaqItem q="Şimdi bir şey yapmam gerekiyor mu?">
+Hayır. Tachyon bir öneridir. Kabul edilirse olağan bilgilendirmeyle birlikte bir ağ yükseltmesi aracılığıyla kullanıma sunulur.
+</FaqItem>
 
-**Şimdi bir şey yapmam gerekiyor mu?** Hayır. Tachyon bir öneridir. Benimsenirse, her zamanki bildirimle birlikte bir ağ yükseltmesi aracılığıyla gelir.
+<FaqItem q="Görüntüleme anahtarlarının kaldırılması, okuma erişimini paylaşma olanağını kaybetmek anlamına mı geliyor?">
+Öneri, bu özelliği temel protokolün dışına çıkarıp cüzdan katmanına taşır. Uygulamada bunun nasıl görüneceği, yanıtlanmayı bekleyen sorulardan biridir.
+</FaqItem>
 
-**Görüntüleme anahtarlarının kaldırılması, okuma erişimini paylaşma yeteneğinin kaybedilmesi anlamına mı geliyor?** Öneri, bu yeteneği çekirdek protokolden çıkarıp cüzdan katmanına taşır. Bunun pratikte nasıl görüneceği açık sorulardan biridir.
-
-**Tachyon yayınlanırsa param risk altında mı olur?** Dağıtım, her ikisi de değerin herkese açık muhasebe kuralları altında hareket etmesi için tasarlanmış Orchard yükseltmesi veya turnstile kullanır. Ironwood sayfası bir turnstile'ın nasıl çalıştığını açıklar.
-
-<br/>
+<FaqItem q="Tachyon yayımlanırsa paramı risk altında olur mu?">
+Devreye alma, Orchard yükseltmesi veya turnike aracılığıyla yapılır; her ikisi de değerin herkese açık muhasebe kuralları kapsamında aktarılmasını sağlayacak şekilde tasarlanmıştır. [Ironwood](/zcash-tech/ironwood) sayfasında turnikenin nasıl kullanıldığı açıklanır.
+</FaqItem>
 
 ## İlgili sayfalar
 
-- [Özel Bilgi Erişimi](https://zechub.wiki/zcash-tech/private-information-retrieval) - aynı cüzdan tarama darboğazına yönelik başka bir yaklaşım
-- [Zakura Düğümü](https://zechub.wiki/zcash-tech/zakura-node) - kısmen Tachyon'un mühendislik çalışmasıyla oluşturulmuş bir düğüm
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) - Temmuz 2026'da etkinleştirilen ve sıklıkla Tachyon ile karıştırılan yükseltme
-- [The Turnstile](https://zechub.wiki/zcash-tech/the-turnstile) - Tachyon kendi havuzu olarak dağıtılırsa kullanabileceği mekanizma
-- [Kuantum Sonrası Güvenlik](https://zechub.wiki/zcash-tech/post-quantum-security) - Tachyon'un daha uzun vadeli protokol çalışmalarıyla birlikte konumlandığı yer
-- [Zcash Nasıl Organize Edilir](https://zechub.wiki/start-here/how-zcash-is-organized) - bu çalışmayı kimin yaptığı ve ekosistemin nasıl bir araya geldiği
-
-<br/>
+- [Özel Bilgi Erişimi](/zcash-tech/private-information-retrieval) - aynı cüzdan tarama darboğazını ele alan başka bir yaklaşım
+- [Zakura Düğümü](/zcash-tech/zakura-node) - Tachyon ekibiyle Valar Group tarafından ortaklaşa geliştirilen bir düğüm
+- [Ironwood](/zcash-tech/ironwood) - Temmuz 2026'da etkinleşen ve sıklıkla Tachyon ile karıştırılan yükseltme
+- [Turnike](/zcash-tech/the-turnstile) - Tachyon kendi havuzu olarak devreye alınırsa kullanabileceği mekanizma
+- [Kuantum Sonrası Güvenlik](/zcash-tech/post-quantum-security) - protokol üzerinde uzun vadeli çalışmalar
+- [Zcash Nasıl Düzenleniyor](/start-here/how-zcash-is-organized) - bu çalışmayı kimin yürüttüğü ve ekosistemin nasıl bir araya geldiği
 
 ## Kaynaklar
 
-- [Tachyon: Gizli Eşitleme ile Zcash'i Ölçeklendirmek](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) - Sean Bowe, 2 Nisan 2025, özgün öneri
-- [Uzaktan Tachyaction](https://seanbowe.com/blog/tachyaction-at-a-distance/) - Sean Bowe, 15 Mayıs 2025, fikir birliği ve protokol etkileri; protokol geliştiricileri için yazılmıştır
-- [Sean Bowe'un blogu](https://seanbowe.com/blog/) - Tachyon serisinin yayımlandığı yer
+- [Tachyon: Farkındalıksız Eşitlemeyle Zcash Ölçeklendirme](https://seanbowe.com/blog/tachyon-scaling-zcash-oblivious-synchronization/) - Sean Bowe, 2 Nisan 2025, ilk öneri
+- [Uzak Mesafede Tachyaction](https://seanbowe.com/blog/tachyaction-at-a-distance/) - Sean Bowe, 15 Mayıs 2025, konsensüs ve protokol üzerindeki etkiler
+- [Sean Bowe'ın blogu](https://seanbowe.com/blog/) - Tachyon serisinin yayımlandığı yer
 - [tachyon.z.cash](https://tachyon.z.cash/) - proje sitesi
+- [CoinDesk, 29 Eylül 2026](https://www.coindesk.com/tech/2026/09/29/zcash-s-faster-private-payment-code-is-being-rebuilt-for-its-bigger-scaling-plan) - Udon'ın Zakura Common'a eklenerek yayımlanması
+- [CoinDesk, 6 Kasım 2026](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments) - NU7 etkinleşiyor

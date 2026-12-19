@@ -3,81 +3,61 @@
 </a>
 
 
-# VPN & dVPN
 
-À l’ère numérique, préserver sa confidentialité et sa sécurité en ligne est d’une importance capitale. Les réseaux privés virtuels (VPN) et les VPN décentralisés (dVPN) jouent un rôle crucial dans la protection de vos activités et de vos données en ligne. Cette page wiki explore les principales différences entre les VPN traditionnels et les dVPN émergents, les considérations de sécurité à prendre en compte lors du choix d’un VPN, ainsi qu’une liste de services VPN qui acceptent la cryptomonnaie axée sur la confidentialité, Zcash.
+# VPN et dVPN
 
-# Quelle est la différence ?
+Un VPN masque votre trafic à votre fournisseur d’accès à Internet et à votre réseau en le faisant passer par un serveur géré par un tiers. Un VPN décentralisé (dVPN) répartit cette tâche entre de nombreux nœuds indépendants. Cette page explique la différence, les critères à prendre en compte pour en choisir un et les services que vous pouvez payer avec Zcash.
 
-__Réseaux privés virtuels (VPN)__ : Les VPN traditionnels créent un tunnel sécurisé et chiffré entre votre appareil et un serveur distant contrôlé par le fournisseur VPN. Ce tunnel dissimule vos activités en ligne aux regards indiscrets, tels que les hackers, les FAI ou les agences gouvernementales. Les VPN sont largement utilisés pour des usages tels que la navigation anonyme, l’accès à des contenus géo-restreints et la protection contre les cybermenaces.
+> **Vérifiez avant de payer.** Plusieurs services qui figuraient autrefois ici comme acceptant Zcash ne l’acceptent plus aujourd’hui. Les options de paiement changent : vérifiez donc sur la page de paiement du fournisseur avant d’envoyer des fonds.
+
+## VPN ou dVPN ?
+
+| | VPN traditionnel | VPN décentralisé (dVPN) |
+| --- | --- | --- |
+| Fonctionnement | Un tunnel chiffré relie votre appareil à un serveur géré par le fournisseur | Le trafic passe par un réseau de nœuds indépendants, souvent avec des incitations fondées sur la blockchain |
+| Ce qu’il masque | Votre activité aux pirates informatiques, à votre FAI et aux réseaux locaux | La même chose, et il est plus difficile pour une entité unique de surveiller tout le trajet |
+| Principal risque lié à la confiance | Vous devez faire confiance au fournisseur pour qu’il n’enregistre ni ne partage votre trafic | La confiance est répartie, mais la qualité des nœuds et les incitations varient |
+| Censure | Les serveurs peuvent être bloqués ou contraints de se conformer | Plus résistant, car aucune autorité centrale ne contrôle le réseau |
+| Usages courants | Navigation privée, contenus soumis à des restrictions géographiques, protection sur les réseaux Wi-Fi publics | Les mêmes usages, avec en plus la résistance à la censure |
 
 ![image223](/content-images/image-223-399e3015e7.webp)
 
+<DvpnDiagram />
 
-__VPN décentralisés (dVPN)__ : À l’inverse, les dVPN s’appuient sur la blockchain et la technologie pair à pair pour créer un réseau décentralisé de nœuds. Le trafic des utilisateurs est acheminé à travers ces nœuds, ce qui rend difficile pour une entité unique de surveiller ou de contrôler l’ensemble du réseau. Les dVPN sont généralement plus résistants à la censure, car aucune autorité centralisée ne supervise le réseau. Ils conviennent particulièrement aux utilisateurs recherchant une confidentialité et une sécurité renforcées.
+## Critères à prendre en compte pour choisir un VPN
 
-![dvpn](/content-images/dvpn-89698d4cb9.webp)
+1. **Un chiffrement robuste.** Utilisez des protocoles modernes tels que WireGuard ou OpenVPN.
+2. **Une politique sans journaux,** idéalement vérifiée par un audit indépendant.
+3. **La juridiction.** Vérifiez où le fournisseur est établi et quelles lois sur la conservation des données s’appliquent.
+4. **Un coupe-circuit,** qui coupe votre connexion en cas de déconnexion du VPN afin d’éviter toute fuite.
+5. **La protection contre les fuites** DNS et WebRTC.
+6. **L’emplacement des serveurs,** pour accéder aux contenus d’autres régions et réduire la latence.
+7. **Le prix et les fonctionnalités,** afin que l’offre corresponde à votre usage.
 
+## Payer avec Zcash
 
-# Considérations de sécurité lors du choix d’un VPN
+### NymVPN
 
-Lors du choix d’un service VPN, il est important de prendre en compte les facteurs de sécurité suivants :
+[NymVPN](https://nym.com/) est un VPN décentralisé qui peut acheminer le trafic par un mixnet. Il ne demande aucune information personnelle et accepte les paiements protégés en ZEC au moment du paiement via BTCPay ([comment payer](https://support.nym.com/hc/en-us/articles/38626320242833-Paying-for-NymVPN-with-ZEC-Zcash)).
 
-1. __Chiffrement__ : Assurez-vous que le VPN utilise des protocoles de chiffrement robustes comme OpenVPN ou WireGuard afin de protéger vos données contre l’interception.
+- Envoyez les fonds depuis une **adresse protégée.** Un envoi depuis une adresse transparente peut également fonctionner, mais l’adresse et le montant sont alors publics sur la blockchain. Au moment de la publication du guide de Nym, les adresses unifiées n’étaient pas prises en charge.
+- Envoyez le montant exact indiqué, puis attendez une confirmation, généralement quelques minutes. Votre abonnement sera crédité et vous pourrez créer votre code d’accès.
+- N’importe qui peut exploiter un nœud et gagner des récompenses, ce qui contribue à la décentralisation du réseau.
 
-2. __Politique de non-conservation des logs__ : Recherchez des fournisseurs qui appliquent une politique stricte de non-conservation des logs, ce qui signifie qu’ils ne conservent aucune trace de vos activités en ligne.
+Pour acheminer le trafic d’un portefeuille Zcash via Nym, consultez [Acheminer le trafic du portefeuille Zcash via le mixnet Nym](/guides/nym-mixnet-wallet-setup). Pour la configuration, consultez [Nym VPN](/guides/nym-vpn).
 
-3. __Emplacements des serveurs__ : Tenez compte de la répartition géographique des serveurs afin d’accéder à des contenus de différentes régions et de minimiser la latence.
+### Private Internet Access
 
-4. __Kill switch__ : Un kill switch coupera votre connexion internet si la connexion VPN tombe, empêchant ainsi l’exposition de vos données.
+[Private Internet Access (PIA)](https://www.privateinternetaccess.com/) a annoncé la prise en charge des paiements protégés en Zcash en 2018 ([annonce](https://www.privateinternetaccess.com/blog/private-internet-access-now-accepts-anonymous-zcash-shielded-payments/)). Nous n’avons pas pu confirmer que cette option est toujours disponible : vérifiez donc la page de paiement.
 
-5. __Confidentialité et juridiction__ : Renseignez-vous sur les pratiques de confidentialité du fournisseur VPN et sur sa juridiction, car les lois sur la conservation des données varient selon les pays.
+## VPN axés sur la confidentialité qui n’acceptent pas ZEC
 
-6. __Protection contre les fuites__ : Assurez-vous que le VPN empêche les fuites DNS et WebRTC afin de préserver votre anonymat.
+Ces services sont souvent recommandés pour leur confidentialité, mais leurs pages de paiement ne mentionnent pas Zcash.
 
-7. __Prix et fonctionnalités__ : Évaluez le coût et les fonctionnalités proposés par les différents fournisseurs afin de trouver celui qui correspond à vos besoins et à votre budget.
+| Service | Moyens de paiement acceptés |
+| --- | --- |
+| [Mullvad](https://mullvad.net/en) | Monero, Bitcoin, Bitcoin Cash, Lightning et espèces. Les comptes sont identifiés par un numéro aléatoire, sans renseignements personnels. |
+| [NordVPN](https://nordvpn.com/) | Cryptomonnaies via CoinGate : Bitcoin, Ethereum, Litecoin, stablecoins et Dogecoin. |
+| [ExpressVPN](https://www.expressvpn.com/) | Bitcoin via BitPay. |
 
-# VPN qui acceptent Zcash
-
-Zcash (ZEC) est une cryptomonnaie conçue pour renforcer la confidentialité, ce qui en fait un choix privilégié pour les personnes recherchant l’anonymat dans leurs transactions financières. Bien que tous les services VPN n’acceptent pas directement Zcash, certains peuvent accepter les paiements en cryptomonnaies via des services intermédiaires. Cependant, il est essentiel de vérifier directement auprès du fournisseur VPN quelles sont les options de paiement les plus récentes. Voici quelques services VPN connus pour accepter les paiements en cryptomonnaies :
-
-1. [__Mullvad VPN__](https://mullvad.net/en)
-   
-   Mullvad VPN est un service VPN très réputé, connu pour son fort engagement envers la confidentialité et la sécurité des utilisateurs. C’est l’un des rares fournisseurs VPN qui acceptent les cryptomonnaies, y compris 
-   Zcash, comme moyen de paiement. Les principales fonctionnalités de Mullvad incluent :
-
-   __Politique de non-conservation des logs__ : Mullvad applique une politique stricte de non-conservation des logs, ce qui signifie qu’il ne stocke aucune donnée liée à vos activités en ligne.
-
-   __Chiffrement robuste__ : Le service utilise des protocoles de chiffrement robustes, y compris WireGuard, pour protéger vos données.
-
-   __VPN multi-sauts__ : Mullvad propose l’option de connexions multi-sauts, qui acheminent votre trafic via plusieurs serveurs afin de renforcer la confidentialité et la sécurité.
-
-   __Mode pont__ : Il dispose d’un mode pont qui peut aider à contourner certaines mesures de censure.
-
-   __Création de compte anonyme__ : Les utilisateurs reçoivent un numéro de compte généré aléatoirement, ce qui élimine le besoin de fournir des informations personnelles lors de l’inscription.
-
-   __Paiement en Zcash__ : Mullvad accepte Zcash comme option de paiement, permettant aux utilisateurs de régler leur abonnement avec une confidentialité renforcée.Mullvad VPN.
-
-3. [__Nym VPN (dVPN)__](https://nym.com/)
-   
-   Nym VPN est un VPN décentralisé (dVPN) qui se concentre sur l’amélioration de la confidentialité et de la sécurité des utilisateurs grâce à un réseau axé sur la confidentialité. Nym VPN fonctionne différemment des VPN traditionnels en 
-   utilisant un mixnet, où le trafic des utilisateurs est acheminé à travers un réseau de nœuds. Les principales fonctionnalités de Nym VPN incluent :
-
-   __Décentralisation__ : Nym VPN est décentralisé et open source, réduisant le risque de contrôle centralisé et de censure.
-
-   __Mixnet axé sur la confidentialité__ : Le service fait transiter le trafic des utilisateurs par un mixnet, ce qui rend difficile pour une entité unique de surveiller ou d’analyser le trafic réseau.
-
-   __Exploitation de nœuds__ : Les utilisateurs peuvent exploiter des nœuds pour contribuer au réseau et gagner des récompenses, décentralisant encore davantage l’infrastructure.
-
-   __Confidentialité renforcée__ : Nym VPN est conçu dans un souci de confidentialité et n’exige pas que les utilisateurs fournissent des informations personnelles lors de la création d’un compte.
-
-Pour le routage spécifique aux wallets Zcash, consultez [Acheminer le trafic du wallet Zcash via le mixnet Nym](./Nym_Mixnet_Wallet_Setup.md).
-
-## Autres VPN prenant en charge le paiement en zcash :-
-
-3. [__ExpressVPN__](https://www.expressvpn.com/)
-4. [__NordVPN__](https://nordvpn.com/)
-5. [__CyberGhost__](https://www.cyberghostvpn.com/)
-6. [__Private Internet Access (PIA)__](https://www.privateinternetaccess.com/)
-
-Gardez à l’esprit que la disponibilité des options de paiement en cryptomonnaies peut changer ; il est donc conseillé de consulter le site web du fournisseur VPN ou de contacter son service client pour obtenir les informations les plus à jour sur les moyens de paiement acceptés, y compris Zcash.
+Si vous utilisez l’un de ces services, vous pouvez d’abord acheter la cryptomonnaie acceptée avec ZEC via un service d’échange. Consultez [Échanges centralisés](/using-zcash/centralized-swaps) et gardez à l’esprit que cela peut relier le paiement à votre identité.

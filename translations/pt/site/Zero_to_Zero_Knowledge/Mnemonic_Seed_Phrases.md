@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge: frases semente mnemônicas
+# Zero to Zero Knowledge: Frases mnemônicas da seed
 
-**Série:** Zero to Zero Knowledge
+**Série:** [Do Zero ao Conhecimento Zero](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-As frases semente mnemônicas sustentam um dos aspectos mais importantes das criptomoedas - a **autocustódia**.  
-Hoje vamos aprender como uma frase semente é gerada e usada em carteiras.
+Uma frase-semente mnemônica, também chamada de frase de recuperação, é uma lista de palavras que codifica o segredo a partir do qual uma carteira deriva todas as suas chaves. Quem tiver a frase controla os fundos, e é por isso que ela é a base da autocustódia. Esta página explica como uma frase é gerada, como ela se transforma em chaves e endereços e como guardá-la com segurança.
 
----
+## O que é uma frase-semente
 
-## O que são frases semente mnemônicas?
+A maioria das carteiras segue o padrão **BIP-39**. Uma frase começa com dados aleatórios, chamados de entropia. Quanto maior a entropia, mais forte é a frase:
 
-As frases de recuperação são definidas pela especificação **BIP-39**, o tipo mais comum de frase de recuperação usado atualmente.
+| Entropia | Soma de verificação | Palavras |
+|---|---|---|
+| 128 bits | 4 bits | 12 |
+| 256 bits | 8 bits | 24 |
 
-A criação de frases de recuperação começa pela geração de **aleatoriedade**. Mais entropia significa maior segurança. **128 bits** de entropia são considerados suficientes para a maioria dos usuários.
+O BIP-39 também define comprimentos intermediários. Muitas carteiras Zcash usam 24 palavras; confira sua carteira para saber qual comprimento ela criou.
 
-![Conceito de frase semente](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## Como é gerada uma frase de 12 palavras
 
-Dependendo do comprimento da entropia inicial, a frase de recuperação terá de **12 a 24 palavras**.
+1. **Gerar entropia.** A carteira produz 128 bits a partir de uma fonte aleatória segura.
+2. **Adicionar uma soma de verificação.** Ela calcula o hash da entropia com SHA-256 e acrescenta os primeiros 4 bits do hash. A soma de verificação permite que uma carteira detecte a maioria dos erros de digitação ao restaurar.
+3. **Dividir em grupos de 11 bits.** Os 132 bits (128 + 4) são divididos em doze grupos de 11 bits.
+4. **Mapear para palavras.** Cada grupo é um número de 0 a 2047, que seleciona uma palavra da lista de palavras BIP-39, com exatamente 2.048 palavras. Existem listas de palavras em vários idiomas.
 
----
+O resultado é uma frase legível por humanos, que pode ser anotada e digitada novamente.
 
-## Passo a passo: como uma frase semente de 12 palavras é gerada
+## Da frase à seed e aos endereços
 
-### 1. Gerar entropia
-Começamos gerando **128 bits** de entropia.
+1. **Da frase à seed.** O BIP-39 expande a frase para uma seed de 64 bytes (512 bits) com PBKDF2 (HMAC-SHA512, 2.048 iterações). Uma frase-senha opcional pode ser combinada; uma frase-senha diferente produz uma carteira completamente diferente.
+2. **Da seed à chave mestra.** Para Zcash, ZIP 32 deriva uma chave mestra e um código de cadeia a partir da seed usando BLAKE2b. O código de cadeia permite que a carteira derive chaves-filhas em uma hierarquia.
+3. **Das chaves aos endereços.** A partir de cada chave de gasto, uma carteira deriva as chaves de visualização correspondentes e quantos endereços de pagamento forem necessários.
 
-### 2. Adicionar checksum
-Aplicamos hash à entropia usando **SHA256**. Os primeiros bits desse hash se tornam o checksum.  
-Isso nos dá uma impressão digital única para nossa entropia.
+A geração de chaves é determinística: a mesma frase sempre produz as mesmas chaves, na mesma ordem. É isso que torna possível a recuperação em qualquer carteira compatível.
 
-![Diagrama de entropia + checksum](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Recursos específicos de Zcash
 
-### 3. Dividir em blocos de 11 bits
-O total de 132 bits (128 de entropia + 4 de checksum) é separado em blocos de 11 bits.
+ZIP 32 define a derivação hierárquica de chaves para os pools protegidos de Zcash. Como as chaves são derivadas em uma árvore, a autoridade de **visualização** e de **gasto** pode ser delegada separadamente para parte da árvore sem expor a seed mestra. A partir de uma chave de gasto, a carteira deriva:
 
-### 4. Mapear para a lista de palavras
-Cada sequência de 11 bits é convertida em um número decimal (0-2047).  
-As listas de palavras BIP-39 contêm exatamente **2048 palavras** (inglês, espanhol, chinês etc.).
+- uma **chave de visualização completa**, que vê transações recebidas e enviadas,
+- uma **chave de visualização de entrada**, que vê apenas transações recebidas,
+- um conjunto de **endereços de pagamento** para os pools Sapling e Orchard.
 
-Esses números são usados para encontrar a palavra correspondente na lista de palavras.
+As carteiras também derivam endereços *internos* para suas próprias operações, como receber troco ou proteger automaticamente fundos transparentes, separados dos endereços que você fornece a quem envia pagamentos.
 
-![Exemplo de mapeamento de palavras](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## Aniversário da carteira
 
-**Resultado:** Agora temos uma frase de recuperação segura, legível por humanos, com 12 palavras!
+Uma carteira Zcash precisa examinar a blockchain para encontrar suas notas. A **altura de aniversário** é o bloco em que a carteira foi criada. Guarde essa informação junto com a frase: restaurar com o aniversário correto evita examinar toda a cadeia, e restaurar com um aniversário muito recente pode fazer com que fundos não sejam encontrados.
 
----
+## Como guardar uma frase-semente com segurança
 
-## Da frase de recuperação -> seed -> endereços de pagamento
+- **Anote-a em papel ou metal** e guarde-a offline, em mais de um lugar seguro.
+- **Nunca a compartilhe**, digite-a em um site ou envie-a em uma mensagem. Nenhuma equipe de carteira ou agente de suporte precisa dela.
+- **Nunca a guarde** em uma foto, um aplicativo de notas ou armazenamento na nuvem.
+- **Teste o backup** restaurando-o em uma nova carteira com uma pequena quantia antes de depender dele.
+- **ProProteja a frase-senha** separadamente, se você usar uma; perdê-la significa perder os fundos.
 
-Usando a frase de recuperação, uma carteira pode gerar chaves para criar endereços de pagamento e diferentes contas de carteira.
+## Leitura adicional
 
-As chaves geradas são **determinísticas** - a mesma entrada sempre produz a mesma saída.
-
-### Geração da seed
-A seed da carteira é derivada da frase mnemônica usando uma **Função de Derivação de Chaves (KDF)**:
-
-- Em **Bitcoin**: PBKDF2  
-- Em **Zcash**: Blake2b-256/512
-
-Isso produz uma seed de **64 bytes (512 bits)**.
-
-![Seed para chaves mestras](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Chaves mestras
-A seed é dividida em duas sequências de 32 bytes:
-- **Chave mestra de gastos**
-- **Código mestre da chain**
-
-Elas são usadas em **Carteiras determinísticas hierárquicas (HD)** para a derivação de chaves filhas.
-
----
-
-## Recursos específicos do Zcash (ZIP-32)
-
-No Zcash, a **autoridade de visualização** ou **autoridade de gastos** pode ser delegada independentemente para subárvores sem comprometer a seed mestra.
-
-**ZIP-32** define o padrão de geração de chaves determinísticas hierárquicas adaptado aos recursos de privacidade do Zcash.
-
-A partir de uma **Chave de gastos expandida** derivamos:
-- Full Viewing Key
-- Incoming Viewing Key
-- Conjunto de endereços de pagamento
-
-Diferentes mecanismos de derivação produzem endereços externos adequados para serem fornecidos a remetentes em pools blindados (Sapling & Orchard).
-
-![Hierarquia de derivação de chaves do Zcash](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-O Zcash também oferece suporte a **endereços internos** para operações da carteira, como Auto-Shielding.
-
----
-
-## Recursos
-
-- [ZIP-32: Carteiras determinísticas hierárquicas blindadas](https://zips.z.cash/zip-0032)  
-- [Especificação do protocolo Zcash (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Visão geral das carteiras blindadas por padrão](https://zechub.wiki)
-
----
-
-**Tópico original do ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*Esta página foi compilada a partir do tópico original Zero to Zero Knowledge para a wiki do ZecHub.*
+- [ZIP 32: Carteiras determinísticas hierárquicas blindadas](https://zips.z.cash/zip-0032)
+- [Especificação do Protocolo Zcash](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: Código mnemônico para geração de chaves determinísticas](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Recuperação de fundos](/using-zcash/recovering-funds)
+- [Do zero ao conhecimento zero](/zero-to-zero-knowledge/zero-to-zero-knowledge): a série completa

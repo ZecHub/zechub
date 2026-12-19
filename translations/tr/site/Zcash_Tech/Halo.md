@@ -1,148 +1,90 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Halo.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Halo
 
-## Özet
+Halo, bir hesaplamanın arkasındaki verileri açığa çıkarmadan ve sistemi kurmak için gizli bir törene gerek duymadan hesaplamanın doğru yapıldığını kanıtlamanın bir yoludur. Sean Bowe bunu Electric Coin Company’te keşfetti ve üretimde kullanılan uygulaması olan Halo 2, Zcash’nin Orchard korumalı havuzunun kanıt sistemidir.
 
-Halo, Electric Coin Co'te Sean Bowe tarafından keşfedilen, güven gerektirmeyen, özyinelemeli bir sıfır bilgi kanıtı (ZKP) sistemidir. Güvenilir bir kurulum ihtiyacını ortadan kaldırır ve özyinelemeli kanıt bileşimini pratik hâle getirir; bu da Zcash'in mevcut ölçeklenebilirlik ve güvenlik yol haritasının temelidir.
+## Özetle
 
-- **Nedir:** verimli özyineleme ve güvenilir kurulum töreni olmadan çalışan bir zk-SNARK yapısıdır.
-- **Neden önemlidir:** 2022'de NU5 ile etkinleştirilen Zcash'in Orchard korumalı havuzu, bu araştırmanın üretim uygulaması olan Halo 2 üzerinde çalışır.
-- **Temel özellik:** kurulum törenlerinden kaynaklanan "zehirli atık" yoktur ve pratik olarak sınırsız sayıda başka kanıtı doğrulayabilen kanıtlar sunar.
-- **Lisanslama:** Halo 2, [MIT ve Apache 2.0](https://github.com/zcash/halo2#readme) kapsamında açık kaynaklıdır; dolayısıyla ekosistemdeki herkes bunun üzerine inşa edebilir.
+- Halo, güvene dayalı kurulum gerektirmeyen ve özyinelemeyi (recursion) destekleyen bir sıfır bilgi kanıtı (zero-knowledge proof) sistemidir (zk-SNARK).
+- Sean Bowe bunu keşfetti ([Halo makalesi](https://eprint.iacr.org/2019/1021.pdf)); Halo 2 ise Rust uygulamasıdır.
+- Zcash, 31 Mayıs 2022’de NU5 ile etkinleştirilen Orchard havuzunda Halo 2’yi kullanır (Ironwood, NU6.3 sürümünden beri yalnızca harcama için kullanılabilir).
+- [MIT ve Apache 2.0](https://github.com/zcash/halo2#readme) kapsamında açık kaynaklıdır.
 
----
+## 2026’da neler yaşandı
 
-## Temel Açıklama
+Halo 2, 2026’da ilk ciddi güvenlik olayını yaşadı. 29 Mayıs’ta araştırmacılar, Orchard devresinde bir sağlamlık hatası buldu: değişken tabanlı skaler çarpımı gerçekleştiren bileşende bir kısıtlama eksikti (CVE-2026-54496). Teorik olarak bu hata, kötü niyetli bir kanıtlayıcının geçerli görünen bir kanıtı sahtesini oluşturmasına olanak tanıyordu; bu da Orchard havuzunda değer yaratılmasına veya çalınmasına yol açabilirdi. Hata, NU5’ın 2022’de etkinleştirilmesinden beri mevcuttu. Hatanın istismar edildiğine dair hiçbir kanıt yok.
 
-Halo, Electric Coin Co'te Sean Bowe tarafından keşfedilen, güven gerektirmeyen, özyinelemeli bir sıfır bilgi kanıtı sistemidir. Güvenilir kurulumu ortadan kaldırır ve Zcash blok zincirinin daha fazla ölçeklenebilmesini sağlar. Halo, hem verimli hem de özyinelemeli olan ilk sıfır bilgi kanıtı sistemiydi ve yaygın olarak bilimsel bir atılım kabul edilir.
+- **2 Haziran:** Acil bir yumuşak çatallanma, Orchard işlemlerini duraklattı.
+- **3 Haziran:** [NU6.2](/zcash-tech/nu6-2) devreyi düzeltti (`halo2_gadgets` 0.5.0 ve `orchard` 0.14.0) ve Orchard’ı yeniden etkinleştirdi.
+- **28 Temmuz:** [Ironwood (NU6.3)](/zcash-tech/ironwood) yeni bir havuz ekledi ve Orchard yalnızca harcama için kullanılabilir hâle geldi.
 
-![halo](/content-images/_unavailable.svg "halo")
+Yayımlanan güvenlik duyurusu, bir devre bileşenindeki kısıtlamanın eksik olduğunu açıklıyor. Ayrıca turnikenin, bir havuzdan çıkabilecek değer miktarını sınırlayarak zararı sınırladığına da dikkat çekiyor. Temmuz 2026’da zkSecurity, Tachyon Foundation tarafından yaptırılan, düzeltilmiş kodun [denetimini](https://reports.zksecurity.xyz/reports/zcash-orchard/) yayımladı (orchard 0.14.0 ve halo2_gadgets 0.5.0). Raporda, bulgularının kullanıma alınmış Orchard protokolünün güvenliğini etkilemediği belirtiliyor.
 
-### İki bileşen
+## Halo neden önemli?
 
-- **Özlü Polinom Taahhüt Şeması.** Bir taahhütçünün, doğrulayıcının taahhüt edilen polinomun ileri sürülen değerlendirmelerini onaylamak için kullanabileceği kısa bir dizeyle bir polinoma taahhütte bulunmasına olanak tanır.
-- **Polinom Etkileşimli Oracle Kanıtı.** Doğrulayıcı, polinom taahhüt şemasını kullanarak kanıtlayıcıdan (bir algoritma) seçtiği noktalardaki tüm taahhütleri açmasını ister ve aralarındaki özdeşliğin doğru olup olmadığını kontrol eder.
+### Güvene dayalı kurulum yok
 
-### Güvenilir kurulum yok
+Önceki Zcash havuzları, genel parametreleri oluşturmak için tek seferlik bir tören gerektiren kanıt sistemleri kullanıyordu (Sprout için BCTV14, Sapling için Groth16). Bu parametrelerin ardındaki sır, yani “zehirli atık”, saklanmış olsaydı birileri sahte kanıtlar oluşturabilirdi. Törenler dikkatle yürütüldü, ancak yine de sırrın yok edildiğine herkesin güvenmesi gerekiyordu.
 
-zk-SNARKs, kanıtlama ve doğrulama için herkese açık bir parametre olarak ortak bir referans dizesine (CRS) dayanır. Bu CRS, güvenilir bir tarafça önceden oluşturulmalıdır. Yakın zamana kadar, bu [güvenilir kurulum töreni](https://zkproof.org/2021/06/30/setup-ceremonies/amp/) sırasındaki riski azaltmak için Aztec ağı ve Zcash tarafından gerçekleştirilenler gibi ayrıntılı güvenli çok taraflı hesaplamalar (MPC) gerekliydi.
+Halo bu adımı ortadan kaldırıyor. Tören de sır da yok; dolayısıyla yok edilmesi gereken bir şey olmadığı gibi bir sonraki yükseltmede tekrarlanma riski de yok.
 
-Zcash'in önceki Sprout ve Sapling korumalı havuzları, BCTV14 ve Groth16 zk-kanıtlama sistemlerini kullanıyordu. Bunlar güvenli olsa da sınırlamaları vardı: tek bir uygulamaya bağlı oldukları için ölçeklenebilir değillerdi, "zehirli atık" (başlangıç töreni sırasında üretilen kriptografik materyalin kalıntıları) kalıcı olabilirdi ve törenin kabul edilebilir sayılmasında, çok küçük de olsa, bir güven unsuru bulunuyordu.
+### Özyineleme
 
-Halo, zor problemlerin birden çok örneğini eliptik eğri döngüleri üzerinde tekrar tekrar bir araya getirerek güvenilir kurulumu ortadan kaldırır; böylece hesaplamalı kanıtlar, kendileri hakkında verimli biçimde akıl yürütmek için kullanılabilir (iç içe amortizasyon). Bunun bir yan etkisi olarak, yapılandırılmış referans dizesi (bir törenin çıktısı) yükseltilebilir hâle gelir ve akıllı sözleşmeler gibi uygulamaları mümkün kılar.
+Özyinelemeli kanıt birleştirme, bir kanıtın başka kanıtları doğrulayabilmesini sağlar. Böylece doğrulanmış büyük miktarda işlem, kontrol edilmesi hızlı olan tek bir küçük kanıta indirgenir. Halo’ten önce bu, güvene dayalı bir kurulum veya çok fazla hesaplama gerektiriyordu.
 
-Halo, kullanıcılara büyük ölçekli bir sıfır bilgi kanıt sisteminin güvenliği hakkında iki önemli güvence sunar. İlk olarak, kullanıcıların başlangıç törenine katılan hiç kimsenin sahte işlemler yürütmek için gizli bir arka kapı oluşturmadığını kanıtlamasını sağlar. İkinci olarak, sistem güncellemelerden ve değişikliklerden geçse bile zaman içinde güvenli kaldığını göstermelerine olanak tanır.
+Halo’ın temel tekniği **iç içe amortizasyondur**: Eliptik eğri döngüleri boyunca zor problemlerin birden çok örneğini tekrar tekrar birleştirerek kanıtların kendi kendileri hakkında verimli biçimde akıl yürütebilmesini sağlar.
 
-[Sean Bowe'in Dystopia Labs'teki açıklayıcısı](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+Bunu şöyle düşünebilirsiniz: Her yeni mühür, altındaki mühür yığınını onaylar; bu nedenle tüm yığına güvenmek için sonuncusunu kontrol etmek yeterlidir.
 
----
+## Halo 2 nasıl çalışır?
 
-## Görsel / Analoji
+Halo 2, Halo fikrini üç bileşenden oluşan pratik bir Rust kitaplığına dönüştürür:
 
-### Noter zinciri
+1. **Bir polinom kriptografik taahhüt şeması** (iç çarpım argümanı). Kanıtlayıcının kısa bir değerle bir polinoma taahhüt etmesini ve daha sonra doğrulayıcının seçtiği noktalarda polinomun hangi değeri aldığını kanıtlamasını sağlar.
+2. **PLONK tarzı bir kanıt sistemi.** Tasarımcılara, bir uygulamanın ihtiyaçlarına yönelik verimli uygulamalar oluşturmak için geniş bir esneklik sunar.
+3. **Bir biriktirme şeması.** Her yeni kanıt, biriktirici adı verilen bir nesneye eklenir ve her ekleme önceki durumu hesaba katar. Ardından mevcut biriktiriciyi kontrol etmek, tümevarım yoluyla daha önceki tüm kanıtları da kontrol eder.
 
-Normal bir zk-SNARK'i noter tasdikli bir belge olarak düşünün: bir damga, bir doğrulama, tamam. Şimdi on bin belgeden oluşan bir yığının gerçek olduğunu kanıtlamanız gerektiğini hayal edin. Özyineleme olmadan, bir doğrulayıcının her damgayı kontrol etmesi gerekirdi.
+![Halo puzzle: how repeated proofs collapse into one](/content-images/Halo-puzzle-03-1024x517-e034023d10.webp)
 
-Halo, doğrulanmış her belgeyi *bir sonraki* belgenin damgasına dönüştürür; sonunda tüm yığın, tek damgalı tek bir belgede toplanır. Son belgeyi kontrol etmek, tüm zincire güvenmek için yeterlidir — ve önemlisi, Halo'in noteri (kanıtlama sistemi), mührünü kurmak için asla harici bir otoriteye ihtiyaç duymadan kendi damgalarını üretir.
+![Accumulation: each new proof folds into the accumulator that carries all earlier checks](/content-images/l4HrYgE-1ea7bc32f7.webp)
 
-### Güvenilir kurulumu kaldırmak neden önemlidir
+## Halo nerelerde kullanılıyor?
 
-Eski sistemlerde "mühür" (CRS) bir törenden gelirdi. Katılımcıların ara materyali yok etmesi gerekiyordu ve herkesin bunu yaptıklarına güvenmesi gerekiyordu. Halo'in mührü yalnızca matematik tarafından üretilir: yok edilecek, sızdırılacak veya güvenilecek bir tören yoktur.
+**Zcash.** Orchard korumalı havuzu Halo 2’yi kullanıyor. Halo’ın özyinelemesini pratik hâle getirdiği, kanıt taşıyan veri (proof-carrying data) tekniğini temel alan [Project Tachyon](/zcash-tech/project-tachyon), doğrulamayı ölçeklendirmek için geliştiriliyor.
 
----
+**Diğer projeler.** Halo 2, MIT ve Apache 2.0 kapsamında açık kaynaklıdır; dolayısıyla herkes bu teknolojiyi temel alarak geliştirme yapabilir. Electric Coin Company, 2021’de Protocol Labs, Filecoin Foundation ve Ethereum Foundation ile Halo araştırma ve geliştirmesini incelemek üzere bir anlaşma yaptığını duyurdu ([duyuru](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)). Bu sayfada bugün bu teknolojiyi kullanan projeler listelenmiyor.
 
-## Derinlemesine İnceleme
+## Yaygın yanılgılar
 
-### Özyinelemeli kanıtlar
-
-Özyinelemeli kanıt bileşimi, tek bir kanıtın pratik olarak sınırsız sayıda diğer kanıtın doğruluğunu teyit etmesine ve büyük miktarda hesaplamayı (ve bilgiyi) sıkıştırmasına olanak tanır. Bu, ölçeklenebilirlik için temel bir bileşendir; çünkü katılımcı grupları ağın geri kalanının bütünlüğüne güvenmeye devam ederken ağın yatay olarak ölçeklenmesini sağlar.
-
-Halo'den önce özyinelemeli kanıt bileşimini elde etmek, büyük hesaplama maliyeti ve güvenilir bir kurulum gerektiriyordu. Başlıca keşiflerden biri, **iç içe amortizasyon** adı verilen bir teknikti: iç çarpım argümanına dayalı bir polinom taahhüt şeması kullanan özyinelemeli bileşim, güvenilir kurulumdan kaçınırken performansı büyük ölçüde iyileştirir.
-
-[Halo makalesi](https://eprint.iacr.org/2019/1021.pdf), bu polinom taahhüt şemasını tamamen açıklar ve içinde yeni bir toplama tekniğinin bulunduğunu keşfetti. Bu teknik, bağımsız olarak oluşturulmuş çok sayıda kanıtın, tek bir kanıtın doğrulanmasına neredeyse yakın bir hızda doğrulanmasına olanak tanır. Bu bile tek başına, Zcash'te kullanılan önceki zk-SNARKs'e daha iyi bir alternatif sunuyordu.
-
-### Halo 2
-
-Halo 2, Zcash'de ölçeklenebilirliğin önünü açarken güvenilir kurulum ihtiyacını ortadan kaldıran, Rust ile yazılmış yüksek performanslı bir zk-SNARK uygulamasıdır.
-
-<a href="">
-    <img src="/content-images/Halo-puzzle-03-1024x517-e034023d10.webp" alt="" width="500" height="300"/>
-</a>
-
-**Birikim şeması** adı verilen yaklaşımın bir genellemesini içerir. Bu biçimselleştirme, iç içe amortizasyonun gerçekte nasıl çalıştığını ortaya koyar: kanıtlar, her kanıtın biriktiricinin önceki durumu hakkında akıl yürüttüğü **biriktirici** adlı bir nesneye eklenerek, önceki tüm kanıtlar yalnızca biriktiricinin mevcut durumu kontrol edilerek (tümevarımla) denetlenebilir.
-
-<a href="">
-    <img src="/content-images/l4HrYgE-1ea7bc32f7.webp" alt="" width="500" height="300"/>
-</a>
-
-Buna paralel olarak, birçok başka ekip Marlin gibi Sonic'ten (Halo 1'de kullanılan) daha verimli Polinom IOP'leri keşfediyordu. Bu protokollerin en verimlisi PLONK'dir; uygulamaya özgü ihtiyaçlara dayalı verimli uygulamalar tasarlamada muazzam esneklik sağlar ve Sonic'e kıyasla kanıtlayıcı süresini 5× iyileştirir.
-
-[PLONK'e genel bakış](https://www.youtube.com/watch?v=P1JeN30RdwQ)
-
-### Daha geniş ekosistemde Halo
-
-Electric Coin Company, teknolojinin kendi ağlarında nasıl kullanılabileceği de dâhil olmak üzere Halo Ar-Ge'sini araştırmak için Protocol Labs, Filecoin Foundation ve Ethereum Foundation ile bir anlaşma yaptı. Anlaşma, ekosistemler genelinde ve Web 3.0 için daha iyi ölçeklenebilirlik, birlikte çalışabilirlik ve gizlilik sağlamayı amaçlamaktadır.
-
-Ek olarak, Halo 2, [MIT ve Apache 2.0 açık kaynak lisansları](https://github.com/zcash/halo2#readme) kapsamındadır; bu da ekosistemdeki herkesin kanıtlama sistemiyle geliştirme yapabileceği anlamına gelir.
-
-**Filecoin.** Dağıtımından bu yana halo2 kütüphanesi zkEVM gibi projelerde benimsendi ve Halo 2'nin Filecoin Virtual Machine için kanıt sistemine potansiyel entegrasyonu bulunmaktadır. Filecoin, çok sayıda maliyetli uzay-zaman kanıtı ve çoğaltma kanıtı gerektirir; Halo 2, alan kullanımını sıkıştırmak ve ağı daha iyi ölçeklendirmek için kilit önemdedir. [Filecoin Foundation'ın Zooko ile videosu](https://www.youtube.com/watch?v=t4XOdagc9xw). Ayrıca Filecoin depolama ödemelerinin ZEC ile yapılabilmesi, Zcash korumalı transferlerde bulunan depolama satın alma gizliliğini sağlayacağı için her iki ekosisteme de fayda sağlar — buna dosyaların Filecoin depolamasında şifrelenmesi ve bir Zcash şifreli nota medya ekleyen mobil istemcilerin desteklenmesi de dâhildir. [ECC × Filecoin blog yazısı](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)
-
-**Ethereum.** Verimli bir Doğrulanabilir Gecikme Fonksiyonu (VDF) için bir Halo 2 kanıtı geliştirilmektedir. VDF; akıllı sözleşmeler için genel amaçlı rastgelelik ve Proof of Stake'te lider seçimi dâhil olmak üzere birçok potansiyel kullanım alanına sahip kriptografik bir ilkeldir. ECC, Filecoin Foundation, Protocol Labs ve Ethereum Foundation ayrıca VDF'nin potansiyel GPU ve ASIC geliştirmesi için donanım hızlandırmalı kriptografi konusunda uzmanlaşmış bir tedarikçi olan [SupraNational](https://www.supranational.net/) ile çalışmaktadır. [Privacy and Scaling Explorations grubu](https://appliedzkp.org/), Halo 2 kanıtlarının Ethereum için gizliliği ve ölçeklenebilirliği iyileştirebileceği ek yolları araştırmaktadır.
-
-### Halo kullanan diğer projeler
-
-- [Anoma](https://anoma.net/blog/hash-functions-in-plonkup) — gizliliği koruyan çok zincirli bir atomik takas protokolü
-- [Orbis](https://docs.orbisprotocol.com/orbis/technology/halo-2) — Cardano üzerinde bir L2 zkRollup
-- [DarkFi](https://dark.fi/book/arch/arch.html) — özel bir L1 zkEVM blok zinciri
-- [Scroll](https://scroll.mirror.xyz/nDAbJbSIJdQIWqp9kn8J0MVS4s6pYBwHmK7keidQs-k) — Ethereum üzerinde bir L2 zkRollup
-
----
-
-## Pratik Çıkarımlar
-
-**Zcash'in kendisi için**
-
-- NU5 ile etkinleştirilen Orchard korumalı havuzu, bu yeni kanıt sisteminin Zcash ağındaki uygulamasıdır. Eski korumalı havuzları aşamalı olarak kullanımdan kaldırma amacıyla, Sprout ve Sapling arasında kullanılan aynı turnike tasarımıyla korunur.
-- NU5'in ardından (2022 ortası), özyinelemeli kanıtların entegrasyonu mümkün hâle geldi ve bununla birlikte çeşitli gizlilik iyileştirmeleri geldi — en önemlisi, işlem meta verisi miktarını azaltan girdi/çıktıların yerine 'Actions'ın getirilmesiydi.
-- Güvenilir kurulumların kaldırılması, aksi hâlde her büyük protokol yükseltmesi için tekrarlanması gereken sistemik bir riski ortadan kaldırır.
-
-**Sahipler ve operatörler için**
-
-- Özyinelemeli kanıt bileşimi; sınırsız miktarda hesaplamayı sıkıştırma, denetlenebilir dağıtık sistemler oluşturma ve tam düğüm operatörleri için Katman 1 kapasitesini iyileştirme potansiyeline sahiptir — Zcash Shielded Assets gibi uzantılar ve Zcash'in daha uzun vadeli tasarımları için önemlidir.
-
----
-
-## Yaygın Hatalar
-
-| Yaygın inanış | Gerçekte durum nedir |
+| Yaygın inanış | Gerçekte olan |
 | --- | --- |
-| "Halo, Zcash'in beklediği gelecekteki bir yükseltmedir." | Orchard, NU5'den (2022) beri ana ağda yayındadır ve zaten Halo 2 üzerinde çalışmaktadır. |
-| "Güvenilir kurulum olmaması, hiç parametre olmadığı anlamına gelir." | Halo hâlâ yapılandırılmış parametreler kullanır; fark, bunların zehirli atık taşımaması ve katılımcıların güvenmek zorunda olduğu bir tören olmadan üretilebilmesi ve yükseltilebilmesidir. |
-| "Halo 2 ile Halo makalesi aynı şeydir." | [makale](https://eprint.iacr.org/2019/1021.pdf), polinom taahhüt şemasını ve iç içe amortizasyonu açıklar; Halo 2 ise birikim şeması ve PLONKish aritmetizasyon içeren üretim amaçlı Rust uygulamasıdır. |
-| "Özyineleme yalnızca blok doğrulamasını ölçeklendirmeye yardımcı olur." | Özyineleme ayrıca uygulama düzeyindeki hesaplamayı da sıkıştırır — Filecoin'in uzay-zaman/çoğaltma kanıtlarına ve Ethereum için VDF çalışmalarına bakın. |
+| “Halo, Zcash’ın beklediği gelecekteki bir yükseltmedir.” | Orchard, 2022’de NU5’den beri Halo 2 üzerinde çalışıyor. |
+| “2026’daki Orchard hatası, doğrudan Halo’ın kendisindeki bir kusurdu.” | Güvenlik duyurusu, Orchard devresindeki bir bileşende eksik olan kısıtlamayı açıklıyor. Hata NU6.2’de düzeltildi ve istismar edildiğine dair hiçbir kanıt yok. |
+| “Halo 2 ile Halo makalesi aynı şeydir.” | Makale, iç içe amortizasyonu açıklıyor. Halo 2, bir biriktirme şeması ve PLONK tarzı aritmetik içeren Rust uygulamasıdır. |
 
----
+## İlgili sayfalar
 
-## İlgili Sayfalar
+- [zk-SNARKs](/zcash-tech/zk-snarks): Halo’ın parçası olduğu genel teknoloji
+- [NU6.2](/zcash-tech/nu6-2) ve [Ironwood](/zcash-tech/ironwood): Orchard hatasının ardından gelen düzeltme ve yeni havuz
+- [Turnike](/zcash-tech/the-turnstile): denetim kapsamında değerlerin havuzlar arasında nasıl hareket ettiği
+- [Project Tachyon](/zcash-tech/project-tachyon): kanıt taşıyan veriyi temel alan ölçeklendirme çalışmaları
+- [Zcash Korumalı Varlıklar](/zcash-tech/zcash-shielded-assets): Orchard’ın bir uzantısı
 
-- [zk-SNARKs](/zcash-tech/zk-snarks) — Halo'in ait olduğu genel teknoloji kategorisi
-- [Halo (araştırma makalesi)](https://eprint.iacr.org/2019/1021.pdf) — orijinal yayın
-- [Ironwood](/zcash-tech/ironwood) ve [The Turnstile](/zcash-tech/the-turnstile) — eski korumalı havuzlar kullanımdan kaldırılırken korumalı havuzların nasıl taşındığı
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — özyinelemeli kanıtlardan yararlanan bir uzantı
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — zincir üzerindeki kanıtları doğrulayan düğüm uygulaması
+## Daha fazlasını öğrenin
 
-## Daha Fazla Öğrenme
+- [Teknik açıklama: Zcash](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/) hakkındaki Halo
+- [Sean Bowe’ın Dystopia Labs’teki açıklaması](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+- [ZKP ve Halo 2’ye giriş, Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
+- [Daira ve str4d ile Halo 2, ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
+- [PLONK](https://www.youtube.com/watch?v=P1JeN30RdwQ)’a genel bakış
 
-- [ZKP ve Halo 2'ye giriş — Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
-- [Halo 2, Daira ve Str4d ile — ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
-- [Teknik açıklayıcı blog](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
-- [Halo 2 Community Showcase — Ying Tong @ Zcon3](https://www.youtube.com/watch?v=JJi2TT2Ahp0)
+**Belgeler**
 
-**Dokümantasyon**
-
+- [Halo 2 kitabı](https://zcash.github.io/halo2/)
+- [Halo 2, GitHub](https://github.com/zcash/halo2)’te
 - [Halo 2 kaynakları](https://github.com/mhchia/awesome-halo2)
-- [Halo 2 belgeleri](https://zcash.github.io/halo2/)
-- [Halo 2 GitHub](https://github.com/zcash/halo2)
+- [orchard 0.14.0 sürüm notlarındaki GHSA-2x4w-pxqw-58v9 güvenlik duyurusu](https://github.com/zcash/orchard/releases/tag/0.14.0)
+- [Zcash denetimi: Orchard](https://reports.zksecurity.xyz/reports/zcash-orchard/), zkSecurity, Temmuz 2026

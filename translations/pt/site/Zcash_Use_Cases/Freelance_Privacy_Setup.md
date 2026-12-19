@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Ícone de freelancer"/> Configuração de privacidade para freelancers com Zcash
+# Configuração de privacidade para freelancers com Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Iniciante - 6 min
-</span>
+<span>Iniciante - 6 min</span>
 
-## TL;DR
+Receba pagamentos em ZEC sem divulgar sua renda, sua lista de clientes ou seu histórico de pagamentos. Em uma blockchain transparente, qualquer pessoa que descubra seu endereço pode ver essas três informações. Com pagamentos protegidos, só você e a pessoa que paga conseguem ver os detalhes.
 
-- Receba pagamentos por meio de endereços blindados
-- Separe identidades por cliente (se necessário)
-- Use memorandos para controle interno
-- Mantenha sua renda privada
+Este guia é para freelancers, prestadores de serviços e trabalhadores remotos que recebem em criptomoedas e querem manter suas finanças privadas.
 
+## Por que a privacidade importa ao emitir faturas em criptomoedas
 
-<br/>
+Um endereço público funciona como um livro-razão aberto. Um cliente, um concorrente ou um desconhecido pode ver quanto você ganha, quais clientes pagam a você e com que frequência. Isso enfraquece sua posição ao negociar tarifas e vincula sua vida profissional ao histórico da sua carteira.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de usuário"/> Para quem é isto?
+As Zcash payments protegidas ocultam o remetente, o destinatário e o valor, de modo que cada cliente vê apenas o pagamento que fez.
 
-- Freelancers e prestadores de serviços
-- Trabalhadores remotos pagos em cripto
-- Profissionais preocupados com privacidade
+## O que você precisa
 
-<br/>
+- Uma carteira compatível com Zcash protegidos e memorandos. Consulte [diretório de carteiras](/wallets).
+- Um conhecimento básico sobre endereços protegidos e unificados. [guia de endereços](/using-zcash/unified-addresses) explica o assunto.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de aviso"/> O problema
+## Como receber pagamentos
 
-Freelancers que usam criptomoedas públicas expõem:
-- Sua renda
-- Seus clientes
-- Seu histórico financeiro
+### Etapa 1: Crie um endereço protegido para receber
 
-Isso pode levar a:
-- Perda de poder de negociação
-- Riscos de privacidade
-- Visibilidade indesejada
-  
+Gere um endereço unificado que inclua um destinatário protegido. Se sua carteira puder criar vários endereços a partir da mesma conta, crie um para cada cliente.
 
-<br/>
+### Etapa 2: Compartilhe-o em particular
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de caixa de ferramentas"/> Por que o Zcash?
+Envie o endereço ao cliente na sua fatura ou em uma mensagem direta. Não o publique no seu portfólio, nos seus perfis de redes sociais ou em um chat público, pois assim ele ficaria associado ao seu nome.
 
-O Zcash permite que você:
-- Receba pagamentos de forma privada
-- Oculte seus ganhos
-- Proteja as relações com clientes
+### Etapa 3: Combine o valor
 
-<br/>
+O preço de ZEC varia, então defina o valor antes de emitir a fatura. Combine um preço na moeda que você costuma usar, informe na fatura o valor em ZEC para o qual ele será convertido na data de emissão e indique qual taxa de câmbio foi usada.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de caixa de ferramentas"/> O que você precisa
+### Etapa 4: Acompanhe os pagamentos com memorandos
 
-- Uma carteira de Zcash com suporte a memorandos
-- Entendimento básico de endereços blindados
+Peça ao cliente que inclua o número da fatura no memorando. O memorando é criptografado, então só você e o cliente podem lê-lo. Como o remetente pode optar por não incluir um memorando, também identifique os pagamentos pelo endereço do cliente e pelo valor.
 
+### Etapa 5: Mantenha os clientes separados
 
-<br/>
+Use um endereço diferente para cada cliente. Se alguns clientes não puderem ser vinculados entre si, dê a eles carteiras separadas. Isso evita que os clientes saibam uns dos outros e mantém seus registros organizados.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de etapa"/> Guia passo a passo
+### Etapa 6: Mantenha seus registros
 
-### Etapa 1: Criar um endereço de pagamento
+Os pagamentos que você recebe geralmente são renda, e você pode ter de pagar impostos sobre eles no seu país. Registre a data de cada pagamento, o valor em ZEC e o valor equivalente naquele momento. Uma chave de visualização dá ao seu contador acesso somente para leitura aos pagamentos recebidos e não permite que ele gaste seus fundos. Consulte [Mantendo registros com ZEC protegido](/zcash-use-cases/keeping-records-with-shielded-zec) para saber como configurá-la.
 
-Gere um endereço blindado (z).
+## Erros comuns a evitar
 
-Opcionalmente:
-- Use endereços diferentes para clientes diferentes
+- **Receber em um endereço transparente.** Os valores e o histórico se tornam públicos.
+- **Usar o mesmo endereço para todos os clientes.** Isso vincula seus clientes entre si e dificulta distinguir os pagamentos.
+- **Publicar seu endereço junto ao seu nome.** Qualquer pessoa poderia então associá-lo a você.
+- **Não incluir a referência da fatura.** Sem ela, é difícil associar os pagamentos ao trabalho entregue.
+- **Esquecer seus registros.** Privado não significa sem controle; você ainda precisa manter a contabilidade organizada.
 
-
-### Etapa 2: Compartilhar o endereço com o cliente
-
-Envie seu endereço z diretamente ao seu cliente.
-
-Evite:
-- Publicá-lo publicamente se não for necessário
-
-### Etapa 3: Usar memorandos para controle
-
-Ao receber pagamentos:
-- Peça aos clientes para incluir um memorando (por exemplo, ID da fatura)
-
-Isso ajuda você a:
-- Rastrear pagamentos sem expor dados publicamente
-
-
-### Etapa 4: Manter a separação de identidade
-
-Se necessário:
-- Use carteiras ou endereços separados por cliente
-- Evite vincular identidades entre si
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de cancelar"/> Erros comuns a evitar
-
-- Usar endereços transparentes para pagamentos  
-- Reutilizar o mesmo endereço para todos os clientes  
-- Vincular publicamente a carteira à identidade  
-- Não rastrear pagamentos (levando à confusão)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de concluído"/> Resultado
-
-Você pode:
-- Receber pagamentos de forma privada
-- Proteger os dados da sua renda
-- Manter flexibilidade profissional
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de links em cadeia"/> Relacionado
+## Relacionados
 
 - [Carteiras](/wallets)
+- [Mantendo registros com ZEC protegido](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [Quem pode ver seu pagamento em Zcash](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Progresso
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de progresso"/> Progresso
+**Etapa 3 de 8**
 
-**Etapa 3 de 6**
-
-Agora você entende como receber renda de forma privada.
-
-<br/>
+Agora você sabe como receber renda de forma privada.
 
 ## Próxima etapa
 
-- [Aceitar pagamentos como um comerciante](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
+- [Aceite pagamentos como comerciante](/zcash-use-cases/accept-payments-as-a-merchant)

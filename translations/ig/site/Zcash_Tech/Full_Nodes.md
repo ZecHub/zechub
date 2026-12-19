@@ -1,145 +1,131 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Full_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
 </a>
 
 # Full Nodes
 
-## TL;DR
+## Nchịkọta dị mkpirikpi
 
-- full node na-edobe otu zuru ezu nke Zcash blockchain ma na-enyocha block ọhụrụ na Azụmahia [transaction] ọ bụla megide iwu consensus.
-- Zebra (`zebrad`) bụ node a ga-etinye taa. Zakura bụ mmejuputa nke abụọ, nke e wepụtara site na Zebra.
-- zcashd alala ezumike nka. A ruru nkwụsị End-of-Support ya na 18 Julaị 2026 n'ogo block 3417100, node ndị ahụ anaghịkwa amalite.
-- node na e-akpa ego [wallet] bụzi mmemme dị iche iche. [Zallet](https://github.com/zcash/zallet) na-arụ ọrụ megide node ma na-edobe igodo.
-- Ịrụ node nke gị na-enye gị nkwenye nọọrọ onwe ya ma wepụ mkpa ịtụkwasị sava onye ọzọ obi.
+- Full node na-edobe otu blockchain zuru ezu nke Zcash, na-enyochakwa block ọhụrụ na Azụmahia niile megide iwu consensus.
+- Zebra (`zebrad`) bụ node a ga-etinye taa. Zakura bụ mmejuputa nke abụọ, nke e si na Zebra kewaa.
+- Ewezula zcashd. Oge nkwụsị ya n’ihi njedebe nkwado ruru na 18 Julaị 2026, na ịdị elu block 3417100; node ndị ahụ anaghị amalitekwa.
+- Node na e-akpa ego bụzi mmemme dị iche iche. [Zallet](https://github.com/zcash/zallet) na-arụ ọrụ n’elu node ma na-ejide igodo.
+- Ịrụ node nke gị na-enye gị nkwenye onwe gị ma wepụ mkpa ịtụkwasị sava onye ọzọ obi.
 
-## Nkọwa Isi
+## Ụdị na mmelite netwọk
 
-Full Node bụ sọftụwia na-arụ otu zuru ezu nke blockchain cryptocurrency, nke na-enye gị ohere iji atụmatụ protocol ahụ.
+Na-etinye **ụdị ọhụrụ kacha ọhụrụ** mgbe niile site na ibe mwepụta GitHub nke ọrụ ahụ. Mwepụta Zebra na Zakura na-akwụsị ịrụ ọrụ na Mainnet mgbe ha ruru ịdị elu block njedebe nkwado e tinyere n’ime ha (ọtụtụ mgbe izu ole na ole ka e wepụtara ha), ya mere nọmba ụdị e depụtaghachiri na ntuziaka na-aghọ ihe mgbe ochie.
 
-Ọ na-edobe ndekọ zuru ezu nke Azụmahia ọ bụla mere kemgbe genesis, ya mere ọ nwere ike ikwenye izi ezi nke Azụmahia na block ọhụrụ ndị a gbakwunyere na blockchain.
+- Mwepụta [Zebra](https://github.com/ZcashFoundation/zebra/releases)
+- Mwepụta [Zakura](https://github.com/zakura-core/zakura/releases)
+
+> **Mmelite NU8**  
+> NU8 ga-arụ ọrụ na Mainnet na block **3,685,000** (ihe dị ka 03:22 UTC na 17 Disemba 2026).  
+> - Zebra 8.0.0 na ụdị ndị ka ọhụrụ na-akwado ya. Node Mainnet ga na-agba ụdị na-akwado NU8 iji soro chain consensus mgbe ha gafere ịdị elu ahụ.  
+> - Zakura 1.10.0 na ụdị ndị ka ọhụrụ na-akwado ya.  
+>  
+> NU8 na-agbakwunye Azụmahia V7 na ịkwụ ụgwọ Oha na-eguzogide kọmputa quantum (Bonsai signatures). A ka nwere ike ịkpọpụ ego dị na Sapling, mana enweghị uru ọhụrụ ga-abanye na pool Sapling.  
+>  
+> **Ebe nchekwa data (Zebra):** Zebra 8.0.0 na-ebufe nchekwa data steeti site n’ụdị v29 gaa v30 na mmalite mbụ (ọ dịghị mkpa ime resync). Nbufe a bụ naanị otu ụzọ — mwepụta ndị gara aga enweghị ike ịgụ v30. Mee ndabere `state/v29` (n’èzí ndekọ cache) tupu i kwalite. Ikwalite ozugbo site na Zebra 6.x chọrọ resync zuru ezu.  
+>  
+> Lelee ibe mwepụta ndị dị n’elu maka ụdị dị ugbu a na ụbọchị njedebe nkwado ndị ọzọ ga-abịa.
+
+## Nkọwa bụ isi
+
+Full node bụ sọftụwia na-arụ otu blockchain cryptocurrency zuru ezu, na-enye gị ohere iji atụmatụ protocol.
+
+Ọ na-edobe ndekọ zuru ezu nke Azụmahia niile mere kemgbe mmalite, ya mere ọ nwere ike ịchọpụta ma Azụmahia na block ọhụrụ a na-agbakwunye na blockchain ọ dị mma.
 
 ## Mmejuputa Node
 
 ### Zebra
 
-Zebra bụ mmejuputa full node nọọrọ onwe ya, dị njikere maka mmepụta, nke protocol Zcash, nke Zcash Foundation mepụtara ma dee ya na Rust. Ebe zcashd lara ezumike nka, Zebra (`zebrad`) bụ full node akwadoro maka ntinye ọhụrụ.
+Zebra bụ mmejuputa full node kwụụrụ onwe ya, dị njikere maka mmepụta, nke protocol Zcash; Zcash Foundation mepụtara ya, e dekwara ya na Rust. Ebe e wepụla zcashd, Zebra (`zebrad`) bụ full node a tụrụ aro maka ntinye ọhụrụ.
 
-Zebra na-akwado block na Azụmahia, na-esonye na netwọk peer-to-peer, ma na-ekpughe interface RPC maka ngwa. e-akpa ego bụzi akụrụngwa dị iche: [Zallet](https://github.com/zcash/zallet) na-arụ ọrụ megide node Zebra ma na-ahụ maka igodo na nguzozi. Nke a na-edochi zcashd, nke jikọtara node na e-akpa ego n'otu usoro.
+Zebra na-enyocha block na Azụmahia, na-esonye na netwọk peer-to-peer, ma na-enye ngwa interface RPC. E-akpa ego bụ akụkụ dị iche: [Zallet](https://github.com/zcash/zallet) na-arụ ọrụ n’elu node Zebra ma na-elekọta igodo na nguzozi. Nke a nọchiri zcashd, nke jikọtara node na e-akpa ego n’otu usoro.
 
-Iji jeere e-akpa ego ọkụ nke e chebere echebe [shielded] ozi, node na-arụkọ ọrụ na indexer, ma ọ bụ [lightwalletd](https://github.com/zcash/lightwalletd) e guzobeworo ma ọ bụ [Zaino](https://zechub.wiki/zcash-tech/zaino) ọhụrụ.
+Iji nye e-akpa ego dị mfe nke nke e chebere echebe, node na-arụkọ ọrụ na indexer, ma ọ bụ nke ochie [lightwalletd](https://github.com/zcash/lightwalletd) ma ọ bụ nke ọhụrụ [Zaino](/zcash-tech/zaino).
 
-Jide n'aka na ị gụrụ akwụkwọ Zebra maka ntụziaka nhazi, ma sonye na sava R&D Discord maka nkwado.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[Akwụkwọ Zebra](https://zebra.zfnd.org)
-
-Lee [Zebra Full Node](/zcash-tech/zebra-full-node) maka usoro nrụnye, nhazi, na ihe achọrọ maka ngwaike.
+[GitHub](https://github.com/ZcashFoundation/zebra/)  
+[Akwụkwọ Zebra](https://zebra.zfnd.org)  
+[Zebra Full Node](/zcash-tech/zebra-full-node) — usoro itinye, nhazi, na ihe achọrọ maka ngwaike
 
 ### Zakura
 
-Zakura bụ full node nke abụọ dabara na consensus, nke e wepụtara site na Zebra ma Valar Group na Project Tachyon mepụtara ọnụ. Ọ na-agbaso otu iwu protocol ahụ ma tinye mmekọrịta ngwa ngwa, ihichapụ block, na oyi akwa ndakọrịta RPC zcashd. Lee [Zakura Node](/zcash-tech/zakura-node).
+Zakura bụ full node nke abụọ kwekọrọ na consensus, nke e si na Zebra kewaa, Valar Group mepụtara ya na Project Tachyon. Ọ na-agbaso otu iwu protocol ahụ ma na-agbakwunye mmekọrịta ngwa ngwa, mkpụchapụ block, na oyi akwa ndakọrịta RPC zcashd. Lee [Zakura Node](/zcash-tech/zakura-node).
 
-### zcashd (lara ezumike nka)
+### zcashd (ewepụla ya)
 
-> **Rịba ama:** zcashd alala ezumike nka. Electric Coin Company [kwuputara ịkwụsị ya](https://z.cash/support/zcashd-deprecation/), ma a ruru nkwụsị End-of-Support akpaka na 18 Julaị 2026 n'ogo block 3417100. Node zcashd 6.20.0 ọ bụla a na-agbanweghị kwụsịrị n'ogo ahụ ma jụ ịmaliteghachi, sọftụwia ahụ anaghịkwa akwado NU6.3. Jiri Zebra. Ọ bụrụ na ị nwere zcashd `wallet.dat`, soro [Ntuziaka Mbugharị: zcashd gaa zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **Rịba ama:** Ewepụla zcashd. Electric Coin Company [kwuputara iwepụ ya](https://z.cash/support/zcashd-deprecation/), nkwụsị akpaka n’ihi njedebe nkwado rụkwara na 18 Julaị 2026, na ịdị elu block 3417100. Node zcashd 6.20.0 niile a na-agbanwebeghị kwụsịrị n’ịdị elu ahụ, ha jụkwara ịmalite ọzọ. Sọftụwia ahụ anaghị akwado NU6.3. Jiri Zebra. Ọ bụrụ na ị nwere zcashd `wallet.dat`, soro [Ntuziaka Mbugharị: zcashd gaa na zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd bụ mmejuputa Full Node mbụ maka Zcash, nke Electric Coin Company mepụtara ma na-elekọta. A na-edobe ntụziaka iwu dị n'okpuru maka ntụaka na maka ndị ọrụ na-ahapụ zcashd.
+zcashd bụ mmejuputa full node mbụ maka Zcash, Electric Coin Company mepụtara ma na-elekọta ya. Enweghịzi ike iji ya na mainnet.
 
-zcashd na-ekpughe otu API site na interface RPC ya. API ndị a na-enye ọrụ na-eme ka ngwa ndị dị n'èzí nwee ike iso node na-emekọrịta.
+[Akwụkwọ zcashd](https://zcash.github.io/zcash/) (nke akụkọ ihe mere eme)  
+[Akwụkwọ RPC](https://zcash.github.io/rpc/) (nke akụkọ ihe mere eme)
 
-[lightwalletd](https://github.com/zcash/lightwalletd) bụ ọmụmaatụ ngwa na-eji full node eme ka ndị mmepụta nwee ike iwulite ma lekọta e-akpa ego ọkụ nke e chebere echebe dabara maka ekwentị na-enweghị iso zcashd na-emekọrịta ozugbo.
-
-[Ndepụta zuru ezu nke iwu RPC akwadoro](https://zcash.github.io/rpc/)
-
-[Akwụkwọ zcashd](https://zcash.github.io/zcash/)
-
-#### Malite Node (Linux)
-
-- Wụnye Ihe Ndị A Chọrọ
-
-      sudo apt update
-
-      sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- Clone mwepụta kachasị ọhụrụ, checkout, hazie ma wuo:
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- Mekọrịta Blockchain (nwere ike iwe ọtụtụ awa)
-
-    Iji malite node, gbaa:
-
-      ./src/zcashd
-
-- A na-echekwa Igodo Nzuzo na ~/.zcash/wallet.dat
-
-[Ntuziaka maka zcashd na Raspberry Pi](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## Mmetụta Bara Uru
+## Mmetụta bara uru
 
 ### Netwọk
 
-Site n'ịrụ full node, ị na-enyere aka ime ka netwọk zcash sie ike site n'ịkwado decentralized [decentralized] ya.
+Mgbe ị na-arụ full node, ị na-enyere aka ime ka netwọk Zcash sie ike site n’ịkwado nkesa ya. Nke a na-enyere aka igbochi njikwa ọjọọ ma na-eme ka netwọk nwee ike iguzogide ụfọdụ ụdị nkwụsị ọrụ.
 
-Nke a na-enyere aka igbochi njikwa ndị iro ma mee ka netwọk ahụ nwee ike iguzogide ụdị ụfọdụ nke ọgba aghara.
+Ndị na-enye DNS seed na-egosi ndepụta node ndị ọzọ a pụrụ ịtụkwasị obi. Ndị na-enye seed nke Zcash Foundation na-arụ [Zeeder](https://github.com/ZcashFoundation/zeeder), DNS seeder e dere na Rust nke nọchiri dnsseeder nke dabeere na CoreDNS. A na-ebipụta onyonyo ya dịka `zfnd/zeeder`; a na-ewepụ aha ochie `zfnd/dnsseeder`.
 
-DNS seeders na-ekpughe ndepụta node ndị ọzọ a pụrụ ịtụkwasị obi site na sava arụnyere n'ime ya. Nke a na-eme ka Azụmahia gbasaa na netwọk dum.
+### Ndekọ Netwọk
 
-### Ọnụọgụ Netwọk
+Ụfọdụ ikpo okwu na-enye ohere ịnweta data netwọk Zcash:
 
-Ndị a bụ ikpo okwu ọmụmaatụ na-enye ohere ịnweta data Netwọk Zcash:
+- Dashboard [ZecHub](https://zechub.wiki/dashboard)
+- Ndekọ Chain [ZecHub](https://zechub.wiki/chain-stats)
+- [ZEC Stats](https://zecstats.com/)
+- Data netwọk [Coin Metrics](https://docs.coinmetrics.io/network-data/network-data-overview)
 
-[Zcash Nchọgharị Block](https://mainnet.zcashexplorer.app)
+Ị nwekwara ike inye aka site n’ịrụ ule, ịtụ aro mmezi, ma ọ bụ inye metrics.
 
-[Coin Metrics](https://docs.coinmetrics.io/info/assets/zec)
+### Ịgụpụta
 
-Ị nwekwara ike itinye aka na mmepe netwọk site n'ịgba ule ma ọ bụ ịtụpụta nkwalite ọhụrụ na inye metrics.
+Ndị na-egwuputa ego chọrọ full node iji nweta RPC metụtara ịgụpụta dịka `getblocktemplate` na `getmininginfo`.
 
-### Ịgwụputa
-
-Ndị na-egwụputa [miner] chọrọ full node iji nweta RPC niile metụtara ịgwụputa [mining], dịka getblocktemplate na getmininginfo.
-
-zcashd na-emekwa ka ịgwụputa gaa na coinbase nke e chebere echebe kwe omume. Ndị na-egwụputa na pool ịgwụputa nwere nhọrọ ịgwụputa ozugbo iji chịkọta ZEC nke e chebere echebe na z-address na ndabara.
-
-Gụọ [Ntuziaka Ịgwụputa](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) ma ọ bụ sonye na ibe Community Forum maka [Zcash Ndị Na-egwụputa](https://forum.zcashcommunity.com/c/mining/13).
+Gụọ [Ntuziaka Ịgụpụta](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) ma ọ bụ sonye na ngalaba ọgbakọ [Zcash Miners](https://forum.zcashcommunity.com/c/mining/13).
 
 ### Nzuzo
 
-Ịrụ full node na-enye gị ohere ikwenye Azụmahia na block niile n'onwe gị na netwọk Zcash.
+Ịrụ full node na-enye gị ohere iji aka gị nyochaa Azụmahia na block niile dị na netwọk Zcash, ma na-ezere ụfọdụ ihe ize ndụ Nzuzo metụtara ọrụ ndị ọzọ.
 
-Ịrụ full node na-ezere ụfọdụ ihe ize ndụ Nzuzo [privacy] metụtara iji ọrụ ndị ọzọ kwado Azụmahia n'aha gị.
-
-Iji node nke gị na-enyekwa ohere ijikọ na netwọk site na [Tor](https://zcash.github.io/zcash/user/tor.html).
-Nke a nwekwara uru ọzọ nke ikwe ka ndị ọrụ ndị ọzọ jikọọ na nzuzo na adreesị .onion node gị.
+Ị nwekwara ike ijikọ na netwọk site na [Tor](https://zcash.github.io/zcash/user/tor.html), nke na-enye ndị ọrụ ndị ọzọ ohere iru node gị n’Adreesị akpa ego `.onion` ya.
 
 ## Mmejọ Ndị A Na-ahụkarị
 
-- Iwu zcashd site na ntụziaka dị n'elu ma tụọ anya node na-arụ ọrụ. Binaries ndị ahụ na-akwụsị n'ogo nkwụsị.
-- Ịrụ node ma were na e-akpa ego ekwentị gị na-eji ya ugbu a. e-akpa ego ọkụ ga-anọgide na-ekwurịta okwu na sava ọ bụla ahaziri ya ruo mgbe ị tụrụ ya aka na nke gị. Lee [Node Lightwallet](/zcash-tech/lightwallet-nodes).
-- Ịrụ naanị `zebrad` ma tụọ anya e-akpa ego ọkụ ijikọ. Node chọrọ indexer n'akụkụ ya, ma ọ bụ lightwalletd ma ọ bụ [Zaino](/zcash-tech/zaino).
-- Ịchọ RPC e-akpa ego na node. E bufere igodo na nguzozi na Zallet.
+- Iji ntuziaka ochie wuo zcashd ma tụọ anya node na-arụ ọrụ. Mmemme binary ndị ahụ na-akwụsị n’ịdị elu mwepụ.
+- Ịrụ node ma chee na e-akpa ego mkpanaka gị na-eji ya ugbu a. E-akpa ego dị mfe na-aga n’ihu ịgwa sava ọ bụla ahaziri ya ka ọ jiri okwu ruo mgbe ị duziri ya na nke gị. Lee [Node E-akpa Ego Dị Mfe](/zcash-tech/lightwallet-nodes).
+- Ịrụ naanị `zebrad` ma tụọ anya ka e-akpa ego dị mfe jikọọ. Node chọrọ indexer n’akụkụ ya, ma ọ bụ lightwalletd ma ọ bụ [Zaino](/zcash-tech/zaino).
+- Ịchọ RPC e-akpa ego na node. Ebugala igodo na nguzozi na Zallet.
 
-## Peeji Ndị Metụtara Ya
+## Ntuziaka Ndị Metụtara Ya
 
-- [Zebra Full Node](/zcash-tech/zebra-full-node) - wụnye, hazie, ma rụọ node akwadoro
-- [Zakura Node](/zcash-tech/zakura-node) - mmejuputa node nke abụọ, nke e wepụtara site na Zebra
-- [Node Lightwallet](/zcash-tech/lightwallet-nodes) - sava ndị e-akpa ego ọkụ na-ajụ ase
-- [Zaino](/zcash-tech/zaino) - indexer Rust nke na-ejere e-akpa ego ọkụ ozi
-- [Zcash Mmekọrịta e-akpa ego](/zcash-tech/zcash-wallet-syncing) - ihe mere mmekọrịta ji arụ ọrụ otu a
+**Ntọala na ụdị dị iche iche**
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — tinye, hazie, ma rụọ node a tụrụ aro
+- [Rụọ Full Node na Raspberry Pi 4 (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [Full Node Zebra e wusiri ike](/guides/hardened-zebrad) — sandboxing systemd
+- [Ngwakọta Z3](/zcash-tech/z3-stack) — Zebra + Zallet e jikọtara ọnụ (+ Zaino nhọrọ)
+- [Ịrụ Ọrụ Zcash na NixOS](/guides/zcash-nixos)
+- [Node Zakura](/zcash-tech/zakura-node)
 
-## Mmụta Ọzọ
+**Mbugharị na ọrụ**
+- [Ntuziaka Mbugharị: zcashd gaa na zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [Ntuziaka Bara Uru: RPC Node Zcash na Ndepụta Blockchain](/guides/zcash-node-rpc-and-indexing)
+- [Zcash Stack](/guides/zcash-stack) — Ntinye Kubernetes / Docker Compose
 
-Gụọ [Akwụkwọ Nkwado](https://zcash.readthedocs.io/en/latest/)
+**Akụkụ ndị metụtara ya**
+- [Node E-akpa Ego Dị Mfe](/zcash-tech/lightwallet-nodes)
+- [Zaino](/zcash-tech/zaino)
+- [Zinder](/zcash-tech/zinder)
+- [Zallet](/zcash-tech/zallet)
+- [ZcashMmekọrịta E-akpa Ego](/zcash-tech/zcash-wallet-syncing)
+- [ZcashNtuziaka Ịgụpụta](/using-zcash/zcash-mining-guide)
 
-Sonyere sava [Discord anyị](https://discord.gg/zcash) ma ọ bụ kpọtụrụ anyị na [X](https://X.com/ZecHub)
+## Ịmụtakwu
+
+- [Akwụkwọ Nkwado](https://zcash.readthedocs.io/en/latest/)
+- Sava [Discord](https://discord.gg/zcash)
+- [X](https://x.com/ZecHub)

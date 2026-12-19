@@ -1,212 +1,58 @@
 # Obscura Labs
-<img width="369" height="434" alt="obscuralabs" src="/content-images/5fda3e74-750c-487e-92e9-3cacc15f9b4b-b41e98d3e5.webp" />
 
-[Visiter le site web](https://www.obscuralabs.org/)
+**Obscura Labs** est une organisation indépendante enregistrée au Nigeria qui œuvre au développement de l’infrastructure Zcash et à son adoption en Afrique et dans d’autres marchés émergents.
 
-## Énoncé de mission
+<OrgLinks items='[{"label": "Site web", "href": "https://www.obscuralabs.org/"}, {"label": "Annonce", "href": "https://forum.zcashcommunity.com/t/obscura-labs-an-independent-non-us-organisation/56325"}, {"label": "Zcash Nigeria sur X", "href": "https://x.com/ZcashNigeria"}]' />
 
-Obscura Labs est une organisation indépendante enregistrée au Nigeria, avec un accent stratégique sur l’Afrique et d’autres marchés émergents.
+## En bref
 
-Sa mission est de construire des infrastructures, des outils et des voies d’adoption pratiques qui améliorent l’accessibilité, l’utilité, la décentralisation et la résilience à long terme de l’écosystème Zcash à travers l’Afrique.
+| | |
+|---|---|
+| **Enregistrée au** | Nigeria |
+| **Fondateur** | Chidi Olisa, qui dirige également la communauté Zcash Nigeria |
+| **Priorités** | Infrastructure et adoption concrète en Afrique et dans d’autres marchés émergents |
+| **Annonce** | 22 juin 2026, sur le forum communautaire Zcash |
+| **Étape** | Début de l’activité. Une petite équipe de contributeurs à temps partiel est prévue |
 
-L’organisation vise à soutenir l’utilisation de technologies financières préservant la vie privée en améliorant l’accès à une infrastructure fiable, en soutenant les développeurs et les entreprises, en éduquant les utilisateurs et en renforçant les communautés Zcash locales.
+## Pourquoi cette organisation existe
 
-## Contexte
+Avant de créer Obscura Labs, Chidi Olisa a travaillé au développement de la communauté Zcash, à l’éducation et à l’assistance aux utilisateurs au Nigeria. Ce travail lui a permis de constater les obstacles à l’adoption de Zcash en Afrique : une infrastructure limitée, la difficulté d’acheter ZEC avec des monnaies locales, un soutien limité aux développeurs, peu de ressources pédagogiques dans les langues locales et peu de liens avec les systèmes de paiement du quotidien. Obscura Labs a été créée pour s’attaquer à ces obstacles. Selon elle, la sensibilisation ne suffit pas : les gens ont aussi besoin d’une infrastructure fiable, de produits accessibles, d’outils, d’un accès aux services financiers et d’éducation.
 
-Obscura Labs a été fondée par Chidi Olisa, le responsable de Zcash Nigeria.
+## Services actuellement proposés
 
-Avant de créer Obscura Labs, Chidi a contribué à l’écosystème Zcash par la construction de communauté, l’éducation, le plaidoyer, la création de contenus localisés, le support aux utilisateurs et des initiatives conçues pour faire découvrir la confidentialité financière et Zcash aux populations du Nigeria et d’autres régions d’Afrique.
+| Service | Fonction |
+|---|---|
+| DNS seeder | Aide les nouveaux nœuds Zcash à trouver des pairs lorsqu’ils se connectent au réseau. Un seeder en Afrique contribue à la répartition géographique du réseau pair-à-pair. |
+| Nœuds Zebra | Nœuds complets qui exécutent [Zebra](/zcash-tech/zebra-full-node), l’implémentation Rust du consensus Zcash. Ils contribuent à la diversité et à la répartition géographique des nœuds. |
+| lightwalletd | Fournit les données de la blockchain aux portefeuilles pour clients légers, afin que leurs utilisateurs n’aient pas à exécuter un nœud complet. Consultez [Nœuds complets](/zcash-tech/full-nodes). |
 
-Les échanges avec les utilisateurs, les étudiants, les développeurs, les entreprises et les membres de la communauté ont mis en évidence plusieurs obstacles à une adoption plus large de Zcash en Afrique. Parmi eux figuraient une infrastructure limitée, la difficulté d’accéder à ZEC via les monnaies locales, un soutien insuffisant aux développeurs, une pénurie de ressources éducatives localisées et une intégration limitée avec les systèmes de paiement du quotidien.
+Obscura Labs développe également des pages publiques de surveillance et d’état, afin que les développeurs et les utilisateurs puissent vérifier la disponibilité de ses services publics.
 
-Obscura Labs a été créée en réponse à ces défis.
+## ZecFiat
 
-L’organisation repose sur l’idée que la sensibilisation seule ne suffit pas à assurer une adoption durable. Les communautés ont également besoin d’une infrastructure fiable, de produits accessibles, d’outils pour les développeurs, d’un accès financier, d’éducation et d’un soutien institutionnel à long terme.
+**ZecFiat** est une initiative Obscura Labs visant à faciliter les échanges entre ZEC et les monnaies locales africaines, et à réduire les obstacles pour les particuliers et les entreprises qui souhaitent acheter, utiliser ou échanger ZEC. Sa structure, les marchés pris en charge et son modèle opérationnel n’ont pas encore été publiés. Consultez [zecfiat.com](https://zecfiat.com).
 
-## Vision
+## Domaines prioritaires
 
-La vision d’Obscura Labs est d’aider à faire de l’Afrique l’une des régions les plus solides pour l’infrastructure, l’adoption et la croissance de l’écosystème Zcash.
+- **Infrastructure.** Réduire la dépendance à l’égard de quelques opérateurs d’infrastructure. L’organisation indique qu’elle compte étudier la mise en place de points de terminaison RPC publics pour le mainnet et le testnet, ainsi que d’API destinées aux développeurs ; ces services ne sont pas encore disponibles.
+- **Adoption et accès aux services financiers.** Accès entre ZEC et les monnaies locales, rampes d’accès et de sortie, adoption par les commerçants, paiements transfrontaliers et intégration des utilisateurs. Ces aspects sont importants sur les marchés marqués par l’instabilité monétaire, l’exclusion financière et le coût élevé des transferts transfrontaliers.
+- **Développement de la communauté.** Ateliers, actions auprès des universités, contenus et traductions adaptés aux publics locaux, formation des développeurs et soutien aux communautés régionales Zcash.
+- **Collaboration au sein de l’écosystème.** Collaborer avec les développeurs, les enseignants, les chercheurs, les entreprises et les opérateurs d’infrastructure de la communauté Zcash au sens large, tout en conservant son indépendance.
 
-L’organisation aspire à devenir un contributeur africain de premier plan à l’écosystème Zcash en :
+## Équipe et financement
 
-* Exploitant une infrastructure Zcash fiable.
-* Améliorant l’accès à ZEC et aux paiements préservant la vie privée.
-* Soutenant les utilisateurs, les développeurs, les entreprises et les organisations communautaires.
-* Construisant des outils et des services pratiques.
-* Encourageant le développement de communautés Zcash durables.
-* Augmentant la diversité géographique de l’infrastructure Zcash et de la participation à l’écosystème.
+Chidi Olisa est le fondateur et la seule personne nommée dans l’annonce. Il prévoit de constituer une petite équipe de contributeurs à temps partiel dans les domaines de l’exploitation de l’infrastructure, du développement logiciel et produit, de l’éducation, du développement communautaire, des partenariats commerciaux et de paiement, ainsi que de la communication. Il recherche également des membres pour le conseil d’administration et des conseillers.
 
-## Axes stratégiques
+L’organisation indique qu’elle démarrera principalement grâce aux dons, aux partenariats et à d’autres financements provenant de l’écosystème. L’annonce remercie Shielded Labs et une personne qui la soutient pour leur aide.
 
-Obscura Labs prévoit dans un premier temps de concentrer son travail sur quatre axes stratégiques.
+## Pages associées
 
-### Développement de l’infrastructure
+- [Nœuds complets](/zcash-tech/full-nodes) : le logiciel de nœud exploité par Obscura Labs
+- [Zcash Foundation](/zcash-organizations/zcash-foundation) : assure la maintenance de Zebra
+- [Shielded Labs](/zcash-organizations/shielded-labs) : une autre organisation indépendante financée par des dons
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants) : financement de projets communautaires
 
-Une infrastructure fiable est nécessaire pour que les wallets, les applications, les développeurs, les plateformes d’échange, les services de paiement et les utilisateurs puissent interagir avec le réseau Zcash.
+## Sources
 
-Obscura Labs exploite et développe une infrastructure Zcash en Afrique afin d’améliorer l’accessibilité du réseau, la diversité géographique, la fiabilité et la résilience. Ce travail vise à réduire la dépendance à un petit nombre d’opérateurs d’infrastructure et à fournir des services fiables aux utilisateurs et aux développeurs sur les marchés africains.
-
-Les initiatives d’infrastructure peuvent inclure :
-
-* Des endpoints RPC publics du mainnet Zcash.
-* Des endpoints RPC publics du testnet Zcash.
-* Des nœuds complets Zebra.
-* Des services lightwalletd.
-* Des seeders DNS.
-* Une supervision publique de l’infrastructure.
-* Des API destinées aux développeurs.
-* Des outils d’intégration et de la documentation.
-* Des services supplémentaires qui réduisent les barrières à la construction sur Zcash.
-
-En rendant l’infrastructure plus accessible, Obscura Labs vise à soutenir les développeurs, les wallets, les applications, les entreprises et les services qui s’intègrent à l’écosystème Zcash.
-
-### Adoption et accès financier
-
-Pour que Zcash soit utile dans les situations du quotidien, les gens doivent pouvoir acquérir, stocker, utiliser et échanger du ZEC sans frictions inutiles.
-
-Obscura Labs soutient des initiatives destinées à améliorer :
-
-* L’accès entre ZEC et les monnaies locales africaines.
-* Les rampes d’entrée et de sortie fiat.
-* L’adoption par les commerçants.
-* Les intégrations de paiement.
-* Les paiements transfrontaliers.
-* L’onboarding des utilisateurs.
-* L’accessibilité des wallets.
-* L’utilisation pratique de ZEC par les particuliers et les entreprises.
-
-Une attention particulière est accordée aux services qui répondent aux défis couramment rencontrés sur les marchés africains, notamment l’instabilité monétaire, l’exclusion financière, le coût élevé des transferts transfrontaliers, l’accès limité aux systèmes de paiement mondiaux et la surveillance financière croissante.
-
-### Croissance communautaire et sensibilisation
-
-Obscura Labs soutient le développement de communautés Zcash durables dans toute l’Afrique.
-
-Ses initiatives communautaires peuvent inclure :
-
-* Des ateliers éducatifs.
-* Des actions de sensibilisation dans les universités.
-* Des événements communautaires.
-* Du contenu localisé.
-* Des traductions.
-* Des formations pour les développeurs.
-* L’onboarding des utilisateurs.
-* Des partenariats au sein de l’écosystème.
-* Des programmes de développement des contributeurs.
-* Le soutien aux communautés Zcash régionales.
-
-L’objectif de l’organisation ne se limite pas à accroître la sensibilisation générale. Elle cherche également à aider les communautés à développer les connaissances et les ressources nécessaires pour éduquer les utilisateurs, soutenir l’adoption locale, former des développeurs et faire émerger de futurs défenseurs et contributeurs de l’écosystème.
-
-### Collaboration avec l’écosystème
-
-Obscura Labs travaille avec des organisations, des développeurs, des éducateurs, des chercheurs, des entreprises, des opérateurs d’infrastructure et des leaders communautaires dans tout l’écosystème Zcash.
-
-Cette collaboration vise à soutenir des initiatives qui :
-
-* Font progresser la confidentialité financière.
-* Renforcent le réseau Zcash.
-* Améliorent l’utilisabilité de ZEC.
-* Élargissent l’accès à l’infrastructure Zcash.
-* Encouragent le développement open source.
-* Soutiennent les communautés Zcash émergentes.
-* Augmentent la participation à l’écosystème depuis l’Afrique et d’autres marchés émergents.
-
-Obscura Labs opère de manière indépendante tout en travaillant vers des objectifs communs avec les autres participants de l’écosystème Zcash.
-
-## Initiatives actuelles
-
-Bien qu’Obscura Labs soit à un stade précoce de développement, plusieurs initiatives ont déjà commencé.
-
-### Infrastructure africaine de DNS Seeder
-
-Obscura Labs exploite une infrastructure de DNS seeder depuis l’Afrique.
-
-Les DNS seeders aident les nouveaux nœuds Zcash à découvrir des pairs lors de leur connexion au réseau. Accroître la répartition géographique des seeders contribue à la décentralisation et à la résilience du réseau pair-à-pair Zcash.
-
-### Infrastructure de nœuds Zebra
-
-L’organisation exploite des nœuds Zebra en Afrique.
-
-Zebra est une implémentation indépendante du protocole de consensus de Zcash. L’exploitation d’une infrastructure Zebra contribue à l’accessibilité du réseau, à la diversité des implémentations et à la répartition géographique des nœuds Zcash.
-
-### Services lightwalletd
-
-Obscura Labs exploite une infrastructure lightwalletd pour prendre en charge la connectivité des wallets Zcash.
-
-lightwalletd fournit des données de blockchain aux wallets light clients sans exiger que chaque utilisateur de wallet exploite un nœud Zcash complet. Des services lightwalletd fiables sont donc importants pour les wallets mobiles et autres applications Zcash légères.
-
-### Supervision de l’infrastructure
-
-Obscura Labs développe des systèmes publics de supervision et d’état pour son infrastructure.
-
-Ces systèmes visent à améliorer la transparence opérationnelle en permettant aux utilisateurs et aux développeurs de vérifier la disponibilité et l’état des services accessibles au public.
-
-### ZecFiat
-
-ZecFiat est une initiative d’Obscura Labs axée sur l’amélioration de l’accès entre ZEC et les monnaies locales africaines.
-
-Le projet vise à réduire les barrières pour les particuliers et les entreprises souhaitant acquérir, utiliser ou échanger du ZEC. Son objectif plus large est de rendre Zcash plus pratique sur des marchés où l’accès aux services de cryptomonnaie et aux systèmes financiers internationaux peut être limité.
-
-Des informations supplémentaires sur la structure de ZecFiat, les marchés pris en charge, la disponibilité et le modèle opérationnel sont attendues à mesure que l’initiative se développe.
-
-## Les équipes
-
-Obscura Labs a été fondée par Chidi Olisa, qui dirige également la communauté Zcash Nigeria, et Gentle Fox est ingénieur infrastructure et contributeur chez Obscura Labs, où il soutient le déploiement, la maintenance et la fiabilité de l’infrastructure et des services de l’organisation.
-
-L’organisation se trouve actuellement à un stade précoce de développement. À mesure qu’elle grandira, Obscura Labs prévoit de constituer une petite équipe de contributeurs à temps partiel expérimentés dans des domaines comprenant :
-
-* Les opérations d’infrastructure.
-* Le développement logiciel et produit.
-* L’éducation.
-* Le développement communautaire.
-* Les intégrations commerciales et de paiement.
-* Le soutien à l’écosystème.
-* Les communications.
-* La gouvernance et les opérations organisationnelles.
-
-Obscura Labs échange également avec des professionnels expérimentés, des experts du secteur et des contributeurs de l’écosystème Zcash qui pourraient fournir une orientation stratégique ou agir en tant que conseillers et membres du conseil.
-
-## Structure organisationnelle
-
-Obscura Labs est une organisation indépendante enregistrée au Nigeria.
-
-L’organisation est développée avec l’objectif d’établir la gouvernance, l’expertise et la capacité opérationnelle nécessaires pour soutenir une croissance durable et des contributions à long terme à l’écosystème Zcash.
-
-Sa structure organisationnelle prévue peut inclure :
-
-* Un fondateur et une direction exécutive.
-* Une petite équipe opérationnelle.
-* Des contributeurs techniques et communautaires à temps partiel.
-* Un conseil ou un organe de gouvernance équivalent.
-* Des conseillers indépendants.
-* Des partenariats avec des organisations de l’écosystème et des communautés locales.
-
-Des informations supplémentaires concernant sa structure de gouvernance, son statut juridique, la composition de son conseil et ses politiques organisationnelles pourront être publiées à mesure que l’organisation se développe.
-
-## Financement
-
-À son lancement, Obscura Labs devrait être financée principalement par :
-
-* Des dons.
-* Des partenariats stratégiques.
-* Des subventions.
-* Des opportunités de financement alignées sur l’écosystème.
-* Un soutien à des initiatives spécifiques d’infrastructure, de produit ou de communauté.
-
-Le financement initial sera utilisé pour soutenir les opérations d’infrastructure, le développement de produits, les initiatives communautaires, les dépenses organisationnelles et le recrutement de contributeurs.
-
-Avec le temps, Obscura Labs entend développer un modèle de financement durable qui lui permette d’apporter de manière constante une valeur mesurable à l’écosystème Zcash tout en maintenant son indépendance.
-
-## Rôle dans l’écosystème Zcash
-
-Obscura Labs fait partie d’un groupe croissant d’organisations indépendantes qui contribuent à Zcash par l’infrastructure, le développement logiciel, l’éducation, le soutien communautaire et les initiatives d’adoption.
-
-Son travail vise à accroître la diversité géographique et organisationnelle au sein de l’écosystème en établissant des capacités supplémentaires d’infrastructure et de développement Zcash en Afrique.
-
-Les activités de l’organisation contribuent à plusieurs objectifs plus larges de l’écosystème :
-
-* Améliorer la décentralisation de l’infrastructure Zcash.
-* Accroître l’accès aux services Zcash dans les régions mal desservies.
-* Soutenir le développement d’une expertise technique locale.
-* Augmenter le nombre de contributeurs indépendants à l’écosystème.
-* Améliorer l’accès à des technologies financières préservant la vie privée.
-* Soutenir l’adoption pratique de ZEC par les utilisateurs et les entreprises.
+- [Obscura Labs : Une organisation indépendante hors des États-Unis](https://forum.zcashcommunity.com/t/obscura-labs-an-independent-non-us-organisation/56325), forum communautaire Zcash, 22 juin 2026
+- Site web de [Obscura Labs](https://www.obscuralabs.org/)

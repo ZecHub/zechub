@@ -4,142 +4,129 @@
 
 # Nœuds complets
 
-## TL;DR
+## En bref
 
-- Un nœud complet conserve une copie complète de la blockchain Zcash et vérifie chaque nouveau bloc et chaque transaction selon les règles de consensus.
-- Zebra (`zebrad`) est le nœud à installer aujourd’hui. Zakura est une seconde implémentation, dérivée de Zebra.
-- zcashd est retiré. Son arrêt de fin de support a été atteint le 18 juillet 2026 à la hauteur de bloc 3417100, et ces nœuds ne démarrent plus.
-- Le nœud et le wallet sont désormais des programmes séparés. [Zallet](https://github.com/zcash/zallet) s’exécute avec un nœud et détient les clés.
-- Exécuter votre propre nœud vous donne une vérification indépendante et élimine le besoin de faire confiance au serveur d’une autre personne.
+- Un nœud complet conserve une copie complète de la blockchain Zcash et vérifie chaque nouveau bloc et chaque nouvelle transaction par rapport aux règles du consensus.
+- Zebra (`zebrad`) est le nœud à installer aujourd’hui. Zakura est une seconde implémentation, issue d’un fork de Zebra.
+- zcashd est abandonné. Son arrêt automatique en fin de prise en charge a été atteint le 18 juillet 2026 à la hauteur de bloc 3417100, et ces nœuds ne démarrent plus.
+- Le nœud et le portefeuille sont maintenant des programmes distincts. [Zallet](https://github.com/zcash/zallet) fonctionne avec un nœud et gère les clés.
+- L’exécution de votre propre nœud vous permet de vérifier les données de manière indépendante et vous évite de faire confiance au serveur d’une autre personne.
 
-## Explication de base
 
-Un nœud complet est un logiciel qui exécute une copie complète de la blockchain d’une cryptomonnaie, vous donnant accès aux fonctionnalités du protocole.
+## Versions et mises à niveau du réseau
 
-Il conserve un historique complet de chaque transaction ayant eu lieu depuis le genesis et peut donc vérifier la validité des nouvelles transactions et des nouveaux blocs ajoutés à la blockchain.
+Installez toujours la **version la plus récente** depuis la page des versions de GitHub. Les versions de Zebra et de Zakura cessent de fonctionner sur Mainnet à la hauteur de bloc prévue pour leur fin de prise en charge (souvent quelques semaines seulement après leur publication) ; le numéro de version recopié depuis un guide devient donc obsolète.
+
+- [Zebra versions](https://github.com/ZcashFoundation/zebra/releases)
+- [Zakura versions](https://github.com/zakura-core/zakura/releases)
+
+> **Mise à niveau NU8**  
+> NU8 s’active sur Mainnet au bloc **3,685,000** (vers 03:22 UTC le 17 décembre 2026).  
+> - Zebra 8.0.0 et les versions ultérieures sont compatibles. Les nœuds Mainnet doivent exécuter une version compatible avec NU8 pour suivre la chaîne du consensus après cette hauteur.  
+> - Zakura 1.10.0 et les versions ultérieures sont compatibles.  
+>  
+> NU8 ajoute les transactions V7 et les paiements transparents post-quantiques (signatures Bonsai). Les fonds déjà présents dans Sapling peuvent toujours être transférés, mais aucune nouvelle valeur ne peut entrer dans le pool Sapling.  
+>  
+> **Base de données (Zebra) :** Zebra 8.0.0 fait passer la base de données d’état du format v29 au format v30 au premier démarrage (aucune resynchronisation n’est nécessaire). Cette migration est à sens unique : les versions antérieures ne peuvent pas lire v30. Sauvegardez `state/v29` (en dehors du répertoire de cache) avant la mise à niveau. Une mise à niveau directe depuis Zebra 6.x nécessite une resynchronisation complète.  
+>  
+> Consultez les pages des versions ci-dessus pour connaître la version actuelle et les éventuelles dates ultérieures de fin de prise en charge.
+
+## Explication générale
+
+Un nœud complet est un logiciel qui exécute une copie intégrale de la blockchain d’une cryptomonnaie et vous donne accès aux fonctionnalités du protocole.
+
+Il conserve un registre complet de chaque transaction effectuée depuis le bloc genesis et peut donc vérifier la validité des nouvelles transactions et des nouveaux blocs ajoutés à la blockchain.
 
 ## Implémentations de nœuds
 
 ### Zebra
 
-Zebra est une implémentation indépendante et prête pour la production d’un nœud complet du protocole Zcash, créée par la Zcash Foundation et écrite en Rust. Comme zcashd est retiré, Zebra (`zebrad`) est le nœud complet recommandé pour les nouveaux déploiements.
+Zebra est une implémentation indépendante et prête pour la production d’un nœud complet du protocole Zcash, créée par Zcash Foundation et écrite en Rust. zcashd étant abandonné, Zebra (`zebrad`) est le nœud complet recommandé pour les nouveaux déploiements.
 
-Zebra valide les blocs et les transactions, participe au réseau pair-à-pair et expose une interface RPC aux applications. Le wallet est désormais un composant distinct : [Zallet](https://github.com/zcash/zallet) s’exécute avec un nœud Zebra et gère les clés et les soldes. Cela remplace zcashd, qui regroupait le nœud et le wallet dans un seul processus.
+Zebra valide les blocs et les transactions, participe au réseau pair à pair et fournit une interface RPC aux applications. Le portefeuille est un composant distinct : [Zallet](https://github.com/zcash/zallet) fonctionne avec un nœud Zebra et gère les clés et les soldes. Cela remplace zcashd, qui regroupait le nœud et le portefeuille dans un seul processus.
 
-Pour servir les wallets légers protégés, le nœud s’exécute avec un indexeur, soit le [lightwalletd](https://github.com/zcash/lightwalletd) établi, soit le plus récent [Zaino](https://zechub.wiki/zcash-tech/zaino).
+Pour servir les portefeuilles légers protégés, le nœud fonctionne avec un indexeur, soit l’indexeur établi [lightwalletd](https://github.com/zcash/lightwalletd), soit le plus récent [Zaino](/zcash-tech/zaino).
 
-Veillez à lire le livre Zebra pour les instructions d’installation et rejoignez le serveur R&D Discord pour obtenir de l’aide.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[Le livre Zebra](https://zebra.zfnd.org)
-
-Consultez [Zebra Nœud complet](/zcash-tech/zebra-full-node) pour les étapes d’installation, la configuration et les exigences matérielles.
+[GitHub](https://github.com/ZcashFoundation/zebra/)  
+[Le livre Zebra](https://zebra.zfnd.org)  
+[Nœud complet Zebra](/zcash-tech/zebra-full-node) — étapes d’installation, configuration et exigences matérielles
 
 ### Zakura
 
-Zakura est un second nœud complet compatible avec le consensus, dérivé de Zebra et développé par Valar Group avec Project Tachyon. Il suit les mêmes règles de protocole et ajoute une synchronisation plus rapide, l’élagage des blocs et une couche de compatibilité RPC zcashd. Consultez [Zakura Nœud](/zcash-tech/zakura-node).
+Zakura est un second nœud complet compatible avec le consensus, issu d’un fork de Zebra et développé par Valar Group avec le projet Tachyon. Il suit les mêmes règles de protocole et ajoute une synchronisation plus rapide, l’élagage des blocs et une couche de compatibilité RPC zcashd. Consultez [Nœud Zakura](/zcash-tech/zakura-node).
 
-### zcashd (retiré)
+### zcashd (abandonné)
 
-> **Remarque :** zcashd a été retiré. La Electric Coin Company a [annoncé la dépréciation](https://z.cash/support/zcashd-deprecation/), et l’arrêt automatique de fin de support a été atteint le 18 juillet 2026 à la hauteur de bloc 3417100. Chaque nœud zcashd 6.20.0 non modifié s’est arrêté à cette hauteur et refuse de redémarrer, et le logiciel ne prend pas en charge NU6.3. Utilisez Zebra. Si vous détenez un zcashd `wallet.dat`, suivez le [Guide de migration : zcashd vers zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **Note :** zcashd a été abandonné. Electric Coin Company [a annoncé la dépréciation](https://z.cash/support/zcashd-deprecation/), et l’arrêt automatique en fin de prise en charge a été atteint le 18 juillet 2026 à la hauteur de bloc 3417100. Tous les nœuds zcashd 6.20.0 non modifiés se sont arrêtés à cette hauteur et refusent de redémarrer. Le logiciel ne prend pas en charge NU6.3. Utilisez Zebra. Si vous détenez un zcashd `wallet.dat`, suivez le [Guide de migration : zcashd vers zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd était l’implémentation originale de nœud complet pour Zcash, développée et maintenue par la Electric Coin Company. Les instructions de compilation ci-dessous sont conservées à titre de référence et pour les opérateurs migrant depuis zcashd.
+zcashd était l’implémentation d’origine du nœud complet pour Zcash, développée et maintenue par Electric Coin Company. Elle n’est plus utilisable sur le réseau principal.
 
-zcashd expose un ensemble d’API via son interface RPC. Ces API fournissent des fonctions permettant aux applications externes d’interagir avec le nœud.
+[Le livre zcashd](https://zcash.github.io/zcash/) (historique)  
+[Documentation RPC](https://zcash.github.io/rpc/) (historique)
 
-[lightwalletd](https://github.com/zcash/lightwalletd) est un exemple d’application qui utilise un nœud complet afin de permettre aux développeurs de créer et de maintenir des portefeuilles légers protégés adaptés aux appareils mobiles sans avoir à interagir directement avec zcashd.
-
-[Liste complète des commandes RPC prises en charge](https://zcash.github.io/rpc/)
-
-[Le livre zcashd](https://zcash.github.io/zcash/)
-
-#### Démarrer un nœud (Linux)
-
-- Installer les dépendances
-
-      sudo apt update
-
-      sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- Cloner la dernière version, effectuer le checkout, configurer et compiler :
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- Synchroniser la blockchain (cela peut prendre plusieurs heures)
-
-    Pour démarrer le nœud, exécutez :
-
-      ./src/zcashd
-
-- Les clés privées sont stockées dans ~/.zcash/wallet.dat
-
-[Guide pour zcashd sur Raspberry Pi](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## Implications pratiques
+## Conséquences pratiques
 
 ### Le réseau
 
-En exécutant un nœud complet, vous contribuez à renforcer le réseau Zcash en soutenant sa décentralisation.
+En exécutant un nœud complet, vous contribuez à renforcer le réseau Zcash en favorisant sa décentralisation. Cela aide à prévenir tout contrôle hostile et permet au réseau de résister à certaines formes de perturbation.
 
-Cela aide à prévenir le contrôle hostile et à maintenir la résilience du réseau face à certaines formes de perturbation.
-
-Les seeders DNS exposent une liste d’autres nœuds fiables via un serveur intégré. Cela permet aux transactions de se propager dans l’ensemble du réseau.
+Les serveurs DNS de découverte exposent une liste d’autres nœuds fiables. Les serveurs de découverte DNS de Zcash Foundation exécutent [Zeeder](https://github.com/ZcashFoundation/zeeder), un serveur de découverte DNS écrit en Rust qui a remplacé leur ancien serveur dnsseeder basé sur CoreDNS. Ses images sont publiées sous `zfnd/zeeder` ; l’ancien nom `zfnd/dnsseeder` est en cours d’abandon.
 
 ### Statistiques du réseau
 
-Voici des plateformes d’exemple permettant d’accéder aux données du réseau Zcash :
+Exemples de plateformes qui donnent accès aux données du réseau Zcash :
 
-[Zcash Explorateur de blocs](https://mainnet.zcashexplorer.app)
+- [Tableau de bord ZecHub](https://zechub.wiki/dashboard)
+- [Statistiques de la chaîne ZecHub](https://zechub.wiki/chain-stats)
+- [ZEC Stats](https://zecstats.com/)
+- [Données du réseau Coin Metrics](https://docs.coinmetrics.io/network-data/network-data-overview)
 
-[Coin Metrics](https://docs.coinmetrics.io/info/assets/zec)
-
-Vous pouvez également contribuer au développement du réseau en exécutant des tests, en proposant de nouvelles améliorations et en fournissant des métriques.
+Vous pouvez également contribuer en exécutant des tests, en proposant des améliorations ou en fournissant des métriques.
 
 ### Minage
 
-Les mineurs ont besoin de nœuds complets pour accéder à toutes les RPC liées au minage, telles que getblocktemplate et getmininginfo.
+Les mineurs ont besoin d’un nœud complet pour accéder aux RPC liées au minage, telles que `getblocktemplate` et `getmininginfo`.
 
-zcashd permet également le minage vers des coinbases protégées. Les mineurs et les pools de minage peuvent miner directement afin d’accumuler par défaut des ZEC protégés dans une z-address.
-
-Lisez [Le guide de minage](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) ou rejoignez la page du forum communautaire consacrée aux [Zcash Mineurs](https://forum.zcashcommunity.com/c/mining/13).
+Consultez [le guide du minage](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) ou rejoignez la section du forum [Mineurs Zcash](https://forum.zcashcommunity.com/c/mining/13).
 
 ### Confidentialité
 
-Exécuter un nœud complet vous permet de vérifier indépendamment toutes les transactions et tous les blocs sur le réseau Zcash.
+L’exécution d’un nœud complet vous permet de vérifier de manière indépendante toutes les transactions et tous les blocs du réseau Zcash et d’éviter certains risques pour la confidentialité associés aux services tiers.
 
-Exécuter un nœud complet évite certains risques pour la confidentialité associés à l’utilisation de services tiers pour vérifier des transactions en votre nom.
+Vous pouvez également vous connecter au réseau via [Tor](https://zcash.github.io/zcash/user/tor.html), ce qui permet aux autres utilisateurs d’accéder à votre nœud à son adresse `.onion`.
 
-Utiliser votre propre nœud permet également de vous connecter au réseau via [Tor](https://zcash.github.io/zcash/user/tor.html).
-Cela offre l’avantage supplémentaire de permettre à d’autres utilisateurs de se connecter de manière privée à l’adresse .onion de votre nœud.
+## Erreurs fréquentes
 
-## Erreurs courantes
+- Compiler zcashd en suivant d’anciennes instructions et s’attendre à obtenir un nœud fonctionnel. Ces binaires s’arrêtent à la hauteur de dépréciation.
+- Exécuter un nœud et supposer que votre portefeuille mobile l’utilise désormais. Un portefeuille léger continue de communiquer avec le serveur auquel il est configuré jusqu’à ce que vous le dirigiez vers le vôtre. Consultez [Nœuds de portefeuilles légers](/zcash-tech/lightwallet-nodes).
+- Exécuter uniquement `zebrad` et s’attendre à ce que les portefeuilles légers se connectent. Le nœud a besoin d’un indexeur à ses côtés : lightwalletd ou [Zaino](/zcash-tech/zaino).
+- Chercher les RPC du portefeuille sur le nœud. Les clés et les soldes sont désormais gérés par Zallet.
 
-- Compiler zcashd à partir des instructions ci-dessus en espérant obtenir un nœud fonctionnel. Ces binaires s’arrêtent à la hauteur de dépréciation.
-- Exécuter un nœud en supposant que votre wallet mobile l’utilise désormais. Un wallet léger continue de communiquer avec le serveur configuré jusqu’à ce que vous le dirigiez vers le vôtre. Consultez [Nœuds Lightwallet](/zcash-tech/lightwallet-nodes).
-- Exécuter uniquement `zebrad` et s’attendre à ce que les wallets légers se connectent. Le nœud nécessite un indexeur à ses côtés, soit lightwalletd, soit [Zaino](/zcash-tech/zaino).
-- Chercher les RPC de wallet sur le nœud. Les clés et les soldes ont été déplacés vers Zallet.
+## Guides associés
 
-## Pages associées
+**Configuration et variantes**
+- [Nœud complet Zebra](/zcash-tech/zebra-full-node) — installer, configurer et exécuter le nœud recommandé
+- [Exécuter un nœud complet sur un Raspberry Pi 4 (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [Nœud complet Zebra renforcé](/guides/hardened-zebrad) — bac à sable systemd
+- [Pile Z3](/zcash-tech/z3-stack) — Zebra + Zallet groupés (+ Zaino en option)
+- [Exécuter des services Zcash sur NixOS](/guides/zcash-nixos)
+- [Nœud Zakura](/zcash-tech/zakura-node)
 
-- [Zebra Nœud complet](/zcash-tech/zebra-full-node) - installer, configurer et exécuter le nœud recommandé
-- [Zakura Nœud](/zcash-tech/zakura-node) - la seconde implémentation de nœud, dérivée de Zebra
-- [Nœuds Lightwallet](/zcash-tech/lightwallet-nodes) - les serveurs interrogés par les wallets légers
-- [Zaino](/zcash-tech/zaino) - l’indexeur Rust qui sert les wallets légers
-- [Zcash Synchronisation des wallets](/zcash-tech/zcash-wallet-syncing) - pourquoi la synchronisation fonctionne ainsi
+**Migration et exploitation**
+- [Guide de migration : zcashd vers zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [Guide pratique : RPC du nœud Zcash et indexation de la blockchain](/guides/zcash-node-rpc-and-indexing)
+- [Zcash Stack](/guides/zcash-stack) — déploiements Kubernetes / Compose Docker
+
+**Composants associés**
+- [Nœuds de portefeuilles légers](/zcash-tech/lightwallet-nodes)
+- [Zaino](/zcash-tech/zaino)
+- [Zinder](/zcash-tech/zinder)
+- [Zallet](/zcash-tech/zallet)
+- [Synchronisation des portefeuilles Zcash](/zcash-tech/zcash-wallet-syncing)
+- [Guide du minage Zcash](/using-zcash/zcash-mining-guide)
 
 ## Pour aller plus loin
 
-Lisez [Documentation d’assistance](https://zcash.readthedocs.io/en/latest/)
-
-Rejoignez notre [Discord Serveur](https://discord.gg/zcash) ou contactez-nous sur [X](https://X.com/ZecHub)
+- [Documentation d’assistance](https://zcash.readthedocs.io/en/latest/)
+- [Serveur Discord](https://discord.gg/zcash)
+- [X](https://x.com/ZecHub)

@@ -1,56 +1,58 @@
-[![Modifier la page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
 # Messageries sécurisées
 
-## Chiffrement de bout en bout
+Une messagerie sécurisée fait en sorte que le contenu d’une conversation ne soit lisible que par les personnes qui y participent. Cette page explique ce que vous apporte le chiffrement de bout en bout (E2EE), quelles sont ses limites et présente quatre façons d’échanger des messages en toute confidentialité, notamment en envoyant des messages chiffrés avec Zcash lui-même.
 
-Dans le contexte des messageries sécurisées, le chiffrement de bout en bout est une méthode de sécurité qui permet de garder une conversation protégée. Lorsque les messages transitent d’un appareil à un autre, personne — y compris l’application de communication depuis laquelle vous envoyez le message ni des tiers — ne peut lire les messages éligibles. De plus, de nombreux fournisseurs de services de messagerie novateurs et bien connus comme Facebook, Whatsapp et Zoom utilisent déjà la technologie de chiffrement de bout en bout. 
+## Fonctionnement du chiffrement de bout en bout
 
-## Pourquoi le E2EE est-il nécessaire ?
+Avec le chiffrement de bout en bout, les messages sont chiffrés sur l’appareil de l’expéditeur et déchiffrés uniquement sur celui du destinataire. Le fournisseur de l’application et toute personne qui surveille le réseau peuvent transmettre le message, mais pas le lire.
 
-Pour offrir de plus grands avantages, la technologie de chiffrement de bout en bout joue un rôle essentiel dans les situations où la sécurité des données est nécessaire, notamment, sans s’y limiter, dans les secteurs de la finance, de la communication et de la santé. Elle permet aux organisations de se conformer facilement à la confidentialité des données, aux réglementations de sécurité ainsi qu’aux lois.
+- **Confidentialité.** Seul le destinataire prévu peut lire le contenu, pas même l’entreprise qui exploite le service.
+- **Sécurité.** Les données interceptées restent illisibles pendant leur transmission et sur les serveurs du fournisseur, sauf si quelqu’un détient les clés.
+- **Contrôle.** Vous décidez qui détient vos messages, vos fichiers et vos clés.
 
-**Confidentialité des données** : Avec le chiffrement de bout en bout, on considère que seul le destinataire prévu d’un message ou de données peut y accéder et les déchiffrer. Cela signifie que même le fournisseur du service de messagerie, comme Facebook et WhatsApp, ne peut pas en lire le contenu. Ce niveau approfondi de confidentialité des données est important pour les utilisateurs et les organisations qui ne veulent pas que des informations sensibles soient divulguées, qu’il s’agisse de transactions financières, de communications professionnelles ou de conversations privées sensibles exposées à un accès non autorisé.
+> **Connaissez les limites.** Le chiffrement de bout en bout protège le contenu, mais pas tout ce qui l’entoure. Selon l’application, le fournisseur peut toujours voir qui communique avec qui, quand et depuis où. Il ne protège pas non plus un téléphone déjà compromis ni les messages enregistrés dans une sauvegarde non protégée. Choisissez une application en fonction de ce qu’elle dissimule, et pas seulement parce qu’elle se dit « chiffrée ».
 
-**Sécurité des données** : Ce niveau technologique élevé permet de protéger les données contre d’éventuelles violations, même lorsqu’elles sont encore en transit ou au repos.
-Lorsque les données transitent par des serveurs ou sur internet, elles sont exposées à de nombreux facteurs qui les rendent vulnérables à une interception par des accès non autorisés, comme des pirates informatiques. Grâce à la technologie de chiffrement de bout en bout, les données transmises peuvent être interceptées, mais restent illisibles tant que l’expéditeur ou le destinataire ne détient pas la clé de chiffrement. Cela pourrait potentiellement réduire l’ampleur des violations de données tout en garantissant la sécurité des communications des individus et des organisations.
+## Comparaison des options
 
-**Confiance et contrôle des utilisateurs** : Avec le chiffrement de bout en bout, les individus et les organisations sont libres de communiquer parce qu’ils savent que leurs messages, fichiers et autres informations sensibles sont protégés contre les accès non autorisés. De même, cette technologie aide à protéger les individus et les organisations contre l’ingérence et la surveillance gouvernementales.
+| Option | Compte nécessaire | Utilité principale | À savoir |
+| --- | --- | --- | --- |
+| Zcash mémos chiffrés | Un portefeuille Zcash | Courtes notes privées envoyées avec un paiement protégé | 512 octets par transaction, frais minimes, livraison en au moins un bloc |
+| Signal | Numéro de téléphone pour l’inscription | Conversations et appels privés au quotidien | Gratuit ; les noms d’utilisateur vous permettent d’éviter de communiquer votre numéro à vos contacts |
+| Bison Relay | Aucun | Messagerie sans compte et avec un minimum de métadonnées | Chaque message envoyé et reçu est payé individuellement sur le réseau Lightning de Decred |
+| Session | Aucun (ni téléphone ni courriel) | Conversations avec un minimum de métadonnées et routage en oignon | Problèmes de financement en 2026 ; consultez la note ci-dessous |
 
-### Quelques messageries sécurisées populaires
+## Mémos chiffrés Zcash
 
-**Mémos chiffrés Zcash**
+Les portefeuilles Zcash pour ordinateur et mobile peuvent envoyer un message chiffré avec une transaction protégée. Le mémo peut faire jusqu’à 512 octets, et les frais sont inférieurs à un centime américain. En raison du mode de détection des transactions protégées et de la fréquence de production des blocs, la réception d’un message peut prendre une minute ou plus.
 
-Les portefeuilles Zcash pour ordinateur et mobile disposent d’une fonctionnalité intégrée qui permet aux utilisateurs d’envoyer des messages chiffrés avec des transactions privées blindées. La taille du mémo/message peut aller jusqu’à 512 octets par transaction, avec des frais de transaction inférieurs à 1 centime de dollar américain. En raison de la manière respectueuse de la vie privée dont les transactions sont détectées et du temps de bloc du réseau, les messages peuvent prendre jusqu’à 1 minute ou plus avant d’être reçus. 
+![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-Essayez-les : https://z.cash/wallets 
+Obtenez un portefeuille sur [z.cash/wallets](https://z.cash/wallets).
 
-![Mémos chiffrés Zcash](/content-images/Zcash-1177103374-7bca37eb4d.webp)
+## Signal
 
-**Application Signal**
+Signal est une messagerie gratuite et facile à utiliser, avec chiffrement de bout en bout. Aucune expérience préalable n’est nécessaire : c’est un bon choix par défaut pour la plupart des personnes qui souhaitent échanger des messages et passer des appels en privé.
 
-![Application Signal](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
+![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-La messagerie privée Signal est une application de messagerie sécurisée où la confidentialité des données est portée à son plus haut niveau. L’application de messagerie privée Signal est gratuite et facile à utiliser ; les utilisateurs n’ont besoin d’aucune expérience préalable. L’application Signal utilise une technologie de chiffrement de bout en bout qui garantit que vos communications restent entièrement privées. Toute personne souhaitant envoyer des messages privés en toute sécurité devrait envisager d’utiliser la messagerie privée Signal, car elle réduira considérablement à la fois vos vulnérabilités en cybersécurité et votre empreinte de données.
+[Télécharger Signal](https://signal.org/download/)
 
-Essayez-la : [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+Bison Relay a été lancé en 2022 et ne nécessite aucun compte. Chaque message envoyé ou reçu est payé individuellement sur le réseau Lightning de Decred. L’objectif est de supprimer les comptes, de réduire au minimum les métadonnées et de rendre la censure plus difficile à appliquer.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-L’application Bison Relay a fait ses débuts en 2022. Bison Relay ne dépend pas du fait que les utilisateurs possèdent des comptes — incroyablement surprenant ! Ici, chaque message envoyé et reçu est payé individuellement via le Decred Lightning Network. L’objectif principal de cette application est d’éliminer complètement le besoin de comptes tout en minimisant les métadonnées. D’un autre côté, Bison Relay met fin à la manière dont la censure est généralement mise en œuvre. 
+[Télécharger Bison Relay](https://bisonrelay.org/download)
 
-Essayez-la : [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**Application Session**
+Session est une messagerie chiffrée de bout en bout conçue pour réduire au minimum les métadonnées sensibles. Vous créez un compte sans numéro de téléphone ni adresse courriel, et les messages transitent par un réseau à routage en oignon. Ainsi, aucun serveur central ne voit votre adresse IP associée à vos messages.
 
-![Application Session](/content-images/logo-black-9e799f2b06.webp)
+![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Si vous ne savez pas encore ce qu’est l’application Session, ne vous inquiétez pas ! En voici un aperçu : Session est l’une des messageries concurrentes chiffrées de bout en bout. L’application a été conçue pour minimiser les métadonnées sensibles. L’application Session a été pensée pour les personnes qui veulent une confidentialité absolue et être libres de toute forme de surveillance. Sur l’application Session, les utilisateurs peuvent créer un compte sans numéro de téléphone ni adresse e-mail, ce qui signifie qu’elle est complètement anonyme. Les utilisateurs peuvent envoyer des messages en toute sécurité via leur réseau sans laisser de trace ; il n’y a donc rien à divulguer.
+> **Statut.** En avril 2026, la Session Technology Foundation a annoncé que son personnel rémunéré avait cessé de travailler et que les dons ne couvriraient les services essentiels que jusqu’au 8 juillet 2026, laissant aux bénévoles le soin de maintenir l’application ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). En octobre 2026, elle a publié la spécification Protocol v2, qui ajoute la confidentialité persistante et le chiffrement post-quantique, mais la version 2 n’avait pas encore été entièrement déployée ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Vérifiez le statut actuel du projet avant de vous y fier.
 
-Essayez-la : [https://getsession.org](https://getsession.org)
-
-## Résumé
-
-Le chiffrement de bout en bout est important parce qu’il favorise une protection solide de la vie privée, renforce la sécurité des données à sa base, et permet aux utilisateurs de conserver un contrôle total sur leurs propres informations lorsqu’elles circulent sur les réseaux et les appareils, répondant ainsi à des préoccupations essentielles à l’ère numérique.
+[Obtenir Session](https://getsession.org)

@@ -101,7 +101,7 @@ EU加盟国間の多様な規制環境は、円滑な統合にとって課題と
 
 CBDCの未知の領域へ踏み出す人にとって、リソースは羅針盤となります。
 1. 国際決済銀行（[BIS](https://www.bis.org/search?keywords=cbdc)）
-2. 国際通貨基金（[IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about)）
+2. 国際通貨基金（[IMF](https://www.imf.org/en/about)）
 3. 研究論文（[paper](https://papers.ssrn.com/searchresults.cfm?term=CBDC)）
 4. 学術誌（[journal](https://www.bis.org/publ/work976.pdf)）
 5. C.E.Iの記事（[Article](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/)）

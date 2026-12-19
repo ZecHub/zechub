@@ -1,113 +1,63 @@
-# <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" alt="Journalist icon"/> Inviare denaro senza collegare la tua identità
+# Inviare denaro senza collegare la propria identità
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Intermedio - 7 min</span>
+<span>Intermedio - 7 min</span>
 
-## TL;DR
+Invia ZEC senza lasciare una traccia pubblica che colleghi il pagamento a te. Sulla maggior parte delle blockchain, un pagamento rivela il tuo wallet, la tua cronologia e le persone con cui interagisci, creando un grafo finanziario tracciabile. Le transazioni schermate Zcash payments spezzano questo collegamento. Questa guida è rivolta a chiunque invii pagamenti sensibili, comprese le persone esposte al rischio di sorveglianza.
 
-- Invia sempre da un **indirizzo schermato**
-- Evita le transazioni dirette da t a t
-- Spezza la collegabilità tra le identità
-- Presta attenzione alla tempistica e agli schemi
+## Perché l'invio schermato spezza il collegamento
 
-<br/>
+Un pagamento trasparente rende pubblici il mittente, il destinatario e l'importo, così chiunque può seguire il tuo indirizzo da un pagamento all'altro. Un pagamento schermato nasconde tutti e tre, e chi osserva la blockchain non può collegarlo alle tue altre attività.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> A chi è rivolto?
+La privacy sulla blockchain dipende comunque dal tuo comportamento. Gli orari, il riutilizzo degli indirizzi e i post pubblici possono collegarti a un pagamento anche quando questo è nascosto.
 
-- Chiunque invii pagamenti sensibili
-- Utenti attenti alla privacy
-- Persone che operano sotto rischio di sorveglianza
+## Cosa serve
 
-<br/>
+- Un wallet che supporti le transazioni schermate e gli indirizzi unificati. Consulta [Elenco dei wallet](/wallets).
+- L'indirizzo unificato del destinatario, idealmente uno con un receiver schermato.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Il problema
+## Come inviare
 
-Inviare cripto spesso rivela:
-- L'identità del tuo portafoglio
-- La tua cronologia delle transazioni
-- Con chi interagisci
+### Passaggio 1: Controlla dove si trovano i tuoi fondi
 
-Questo crea un **grafo finanziario tracciabile**.
+Apri il wallet e controlla i saldi. Se i tuoi ZEC si trovano in un indirizzo trasparente, schermali prima. Il trasferimento di fondi nel pool schermato è visibile dal lato trasparente, quindi fallo una volta sola e con un'unica transazione, non secondo uno schema che altri potrebbero riconoscere.
 
-<br/>
+### Passaggio 2: Invia da schermato a schermato
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Perché Zcash?
+Invia dal tuo saldo schermato all'indirizzo schermato del destinatario. Nessun dettaglio del pagamento è pubblico. Se il destinatario ti fornisce solo un indirizzo trasparente, l'importo e quell'indirizzo diventano pubblici, quindi chiedine uno schermato. Se i tuoi ZEC sono suddivisi tra pool diversi e il pagamento deve passare da un pool all'altro, anche l'importo può diventare pubblico, come spiega [il tornello](/zcash-tech/the-turnstile).
 
+### Passaggio 3: Non collegare la tua identità
 
-Zcash consente **trasferimenti completamente privati** usando transazioni schermate.
+- Non annunciare né confermare i pagamenti pubblicamente.
+- Non riutilizzare lo stesso indirizzo con persone o in contesti diversi.
+- Non collegare i tuoi indirizzi al tuo nome o ai tuoi account.
 
-Questo spezza:
-- La collegabilità degli indirizzi
-- Il tracciamento pubblico delle transazioni
+### Passaggio 4: Fai attenzione agli orari e agli schemi
 
-<br/>
+Chi osserva la blockchain può ricavare informazioni dai metadati anche quando gli importi sono nascosti. Evita di inviare subito dopo aver ricevuto un pagamento ingente ed evita orari regolari o importi tondi che potrebbero renderti riconoscibile.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Cosa ti serve
+### Passaggio 5: Tieni conto del livello di rete
 
-- Un portafoglio che supporti le transazioni schermate
-- Una comprensione di base degli indirizzi z
+La blockchain non mostra il tuo indirizzo IP, ma la connessione del tuo wallet al server può farlo. Se per te è importante, connettiti tramite Tor o una VPN affidabile e ricorda che un exchange sa cosa depositi e prelevi.
 
-<br/>
+## Errori comuni da evitare
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guida passo passo
+- **Inviare da un indirizzo trasparente.** Il mittente, il destinatario e l'importo diventano pubblici.
+- **Riutilizzare gli indirizzi con persone diverse.** Collega tra loro relazioni separate.
+- **Confermare i pagamenti pubblicamente.** Un singolo post può collegarti a una transazione.
+- **Ignorare i metadati.** Orari, frequenza e importi possono identificarti.
 
-### Passo 1: assicurati che i fondi siano schermati
+## Correlati
 
-Se i tuoi fondi sono in un indirizzo trasparente:
-- Spostali prima in un indirizzo schermato
+- [Cosa può vedere un esploratore di blocchi](/zcash-tech/what-a-block-explorer-can-see)
+- [Il tornello](/zcash-tech/the-turnstile)
+- [Ricevi donazioni in modo privato](/zcash-use-cases/receive-donations-privately)
 
+## Progresso
 
-### Passo 2: invia da schermato a schermato
-Preferisci sempre una transazione `z a z`
+**Passaggio 2 di 8**
 
-Questo garantisce la massima privacy.
+Ora puoi inviare fondi in privato senza esporre la tua identità.
 
+## Passaggio successivo
 
-### Passo 3: evita il collegamento dell'identità
-
-NON:
-- Annunciare pubblicamente le transazioni
-- Riutilizzare lo stesso indirizzo in contesti diversi
-- Collegare gli indirizzi a identità note
-
-### Passo 4: considera gli schemi temporali
-
-Suggerimento avanzato:
-- Evita di inviare subito dopo aver ricevuto grandi somme
-- Spezza gli schemi prevedibili quando possibile
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errori comuni da evitare
-
-- Inviare direttamente da indirizzi trasparenti  
-- Riutilizzare gli indirizzi con più persone  
-- Confermare pubblicamente le transazioni  
-- Ignorare i metadati (tempistica, frequenza)
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Risultato
-
-Puoi:
-- Inviare fondi in modo privato
-- Evitare di collegare la tua identità
-- Ridurre la tracciabilità
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Correlati
-- [Cosa può vedere un Block Explorer](/zcash-tech/what-a-block-explorer-can-see)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progresso
-
-**Passo 2 di 6**
-
-Ora puoi inviare fondi in modo privato senza esporre la tua identità.
-
-<br/>
-
-## Passo successivo
-
-- [Configurazione della privacy per freelancer](/zcash-use-cases/freelance-privacy-setup)
+- [Configurazione della privacy per freelance](/zcash-use-cases/freelance-privacy-setup)

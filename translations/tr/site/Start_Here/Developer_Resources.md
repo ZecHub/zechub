@@ -90,6 +90,8 @@ Genel olarak blok zincirlerine yeniyseniz, ortak temel kavramlar için her zaman
 
 [Arti](https://docs.rs/arti/latest/arti/), cüzdan trafiğini yönlendirmek için zcash_client_backend tarafından kullanılan Tor'un Rust uygulamasıdır. Kendi çalıştırdığınız bir düğüme bağlanmak için [Tailscale](https://github.com/tailscale/tailscale) gündeme gelir. [warp2](https://github.com/hhanh00/warp2), Hanh tarafından geliştirilmiş hızlı bir senkronizasyon uygulamasıdır; ancak 2023'ten beri güncellenmemiştir.
 
+Bir AI kodlama ajanıyla geliştiriyorsanız, [Zcash Agent Skills](/guides/zcash-agent-skills), Zcash Labs' zcash-skills'ini kapsar: ajanın kod yazmadan önce okuduğu mevcut yığına (Zakura, Ironwood, hafif istemciler (light clients), zcash.js) ilişkin notlar. Doğrulanmış tarihlerini ağ yükseltmesi (network upgrade) sayfalarıyla karşılaştırın.
+
 ## Topluluk ve etkinlikler
 
 [Zcash R&D Discord](https://discord.gg/6AK7keWFaK), protokol ve cüzdan geliştirmenin tartışıldığı yerdir; [Zcash Community Forum](https://forum.zcashcommunity.com/) ise daha uzun öneriler ve destek başlıkları içerir.

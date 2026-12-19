@@ -1,31 +1,41 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Web_Browsers.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="पेज संपादित करें"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 
-# Web Browsers
 
-1. **Brave:** आज के बाज़ार में सबसे प्रमुख और सुरक्षित ब्राउज़रों में से एक। यह गोपनीयता में दखल देने वाले विज्ञापनों और trackers को ब्लॉक करता है। यह third-party data storage को ब्लॉक करता है। 
+# वेब ब्राउज़र
 
-2. **Mulvad:** गोपनीयता-केंद्रित web browser, जिसे Mullvad VPN और Tor Project के सहयोग से विकसित किया गया है। इसे tracking और fingerprinting को न्यूनतम करने के लिए बनाया गया है
+आपका ब्राउज़र वह सब देखता है जो आप ऑनलाइन करते हैं, और यह साइटों के लिए आपको ट्रैक करने की सबसे आसान जगह भी है। यह पृष्ठ गोपनीयता-केंद्रित 3 ब्राउज़र की तुलना करता है, किसी एक को चुनते समय जाँचने योग्य बातों की सूची देता है, और बताता है कि Zcash इसमें कहाँ आता है।
 
-3. **Tor:** यह browser Flash, RealPlayer, QuickTime और अन्य जैसे plugins को ब्लॉक करता है: इन्हें इस तरह से प्रभावित किया जा सकता है कि वे आपका IP address उजागर कर दें। हम Tor Browser में अतिरिक्त add-ons या plugins इंस्टॉल करने की अनुशंसा नहीं करते
+## 3 विकल्पों की तुलना
 
+| ब्राउज़र | किसके लिए सबसे अच्छा | यह क्या करता है |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | रोज़मर्रा के उपयोग के लिए | गोपनीयता का उल्लंघन करने वाले विज्ञापनों और ट्रैकर्स, और तीसरे पक्ष के डेटा स्टोरेज को ब्लॉक करता है। इसमें Zcash सपोर्ट वाला एक अंतर्निर्मित क्रिप्टो वॉलेट शामिल है। |
+| [Mullvad ब्राउज़र](https://mullvad.net/en/browser) | ट्रैकिंग और फ़िंगरप्रिंटिंग कम करने के लिए | इसे Mullvad VPN ने Tor Project के साथ मिलकर विकसित किया है। यह Tor Browser के एंटी-फ़िंगरप्रिंटिंग डिज़ाइन का उपयोग करता है, लेकिन Tor नेटवर्क का उपयोग नहीं करता, इसलिए इसे VPN के साथ इस्तेमाल करने के लिए बनाया गया है। |
+| [Tor ब्राउज़र](https://www.torproject.org/download/) | गुमनामी के लिए | यह आपके ट्रैफ़िक को Tor नेटवर्क से भेजता है, जो आपके द्वारा देखी जाने वाली साइटों से आपका IP एड्रेस छिपाता है। |
 
-## Web Browser चुनते समय सुरक्षा संबंधी कौन-सी बातों पर विचार करना चाहिए?
+Tor Browser पर अतिरिक्त ऐड-ऑन या प्लग-इन इंस्टॉल न करें। ये किसी साइट के सामने आपके ब्राउज़र का रूप बदल सकते हैं, जिससे आपको अलग से पहचानना आसान हो जाता है, और कुछ आपके असली IP एड्रेस का खुलासा कर सकते हैं। Tor के बारे में अधिक जानकारी के लिए [Tor और I2P](/privacy-tools/tor-and-i2p) देखें। फ़ोन पर ब्राउज़र ऑपरेटिंग सिस्टम के साथ आता है; [GrapheneOS](/privacy-tools/grapheneos) देखें।
 
-Web ब्राउज़र चुनते समय कुछ बातों को ध्यान में रखना चाहिए: सुरक्षा कमजोरियाँ और exploits आमतौर पर नियमित रूप से खोजे जाते हैं। कुछ ब्राउज़र किसी न किसी रूप में trace किए जा सकते हैं, लेकिन ऐसे ब्राउज़र भी हैं जो उपयोगकर्ताओं को गुमनाम रूप से browse करने की अनुमति देते हैं - उदाहरण के लिए [Tor ब्राउज़र](https://download.torproject.org/)।
+## ब्राउज़र में क्या देखें
 
-**Fingerprinting**: यदि आप अपने device पर इंस्टॉल किए गए softwares, hardware configuration और अन्य चीज़ों को निजी रखना चाहते हैं, तो ऐसे web browser पर ध्यान दें जो fingerprinting resistance feature का समर्थन करता हो। 
+- **फ़िंगरप्रिंटिंग प्रतिरोध।** साइटें आपके सॉफ़्टवेयर, हार्डवेयर और सेटिंग से आपकी पहचान कर सकती हैं। ऐसा ब्राउज़र चुनें जो उपयोगकर्ताओं को एक-जैसा दिखाए या साइटों द्वारा पढ़ी जा सकने वाली जानकारी को सीमित करे।
+- **हर जगह HTTPS।** HTTPS कनेक्शन को एन्क्रिप्ट करता है, ताकि नेटवर्क पर मौजूद लोग सामग्री न पढ़ सकें और न ही यह देख सकें कि आप कौन-से पृष्ठ या कुकी इस्तेमाल करते हैं। ऐसा ब्राउज़र चुनें जो HTTPS को अनिवार्य कर सके और किसी साइट द्वारा इसका सपोर्ट न किए जाने पर आपको चेतावनी दे।
+- **ट्रैकर और कुकी ब्लॉक करना।** कई पृष्ठों में छिपे हुए तीसरे पक्ष के ट्रैकर होते हैं, जो साइटों पर आपका पीछा करने के लिए कुकी पढ़ते और लिखते हैं। ऐसा ब्राउज़र चुनें जो उन्हें ब्लॉक करे।
+- **साइटों के बीच ट्रैकिंग से सुरक्षा।** जब आप किसी लिंक पर क्लिक करते हैं, तो ब्राउज़र की सुविधाएँ दूसरी साइट को बता सकती हैं कि आप कहाँ से आए हैं। ऐसा ब्राउज़र चुनें जो साइटों को इस तरह ट्रैकिंग डेटा साझा करने से रोके।
+- **एक्सटेंशन सावधानी से चुनें।** एक्सटेंशन सुरक्षा में कमज़ोरियाँ पैदा कर सकते हैं। इन्हें केवल किसी भरोसेमंद स्रोत से इंस्टॉल करें और इनकी सूची छोटी रखें।
+- **अपडेट।** ब्राउज़र की कमज़ोरियाँ नियमित रूप से सामने आती हैं, इसलिए अपने ब्राउज़र को अपडेट रखें।
 
-**HTTPS Test**: Web browser चुनते समय एक और सुरक्षा संबंधी बात HTTPS Test protocol है, जो website connection को encrypt करने में मदद करता है और cookies, URLs तथा अन्य प्रकार के संवेदनशील metadata को छिपाता है। HTTPS के साथ, connection encrypt हो जाता है और network पर कोई भी third party server और आपके browser के बीच transfer हो रही सामग्री को नहीं पढ़ सकती। 
+## Brave और Zcash
 
-**Tracking Cookie Protection**: इसके अलावा, world wide web के web pages का एक बड़ा हिस्सा छिपे हुए third-party trackers रखता है; ये trackers आपके browser में cookies को पढ़ते और लिखते हैं। ये cookies हानिकारक जोखिम पैदा कर सकती हैं क्योंकि इनका उपयोग विभिन्न websites पर आपकी browsing को track करने के लिए किया जा सकता है; इस tracking को रोकने के लिए ऐसा web browser चुनें जो अज्ञात browsing cookies को ब्लॉक करता हो।
+Brave Wallet, Brave ब्राउज़र में बना वॉलेट है और यह शील्डेड Zcash को सपोर्ट करता है। Brave की [घोषणा](https://brave.com/blog/shielded-zcash/) के अनुसार, अप्रैल 2025 में संस्करण 1.77 के साथ डेस्कटॉप पर शील्डेड लेनदेन उपलब्ध हुए, और Android तथा iOS के लिए इनके बाद में आने की घोषणा की गई। Brave Wallet, NEAR Intents के ज़रिए Zcash को शामिल करने वाले क्रॉस-चेन स्वैप भी सपोर्ट करता है।
 
-**Navigation Test**: जब आप एक web page से दूसरे पर जाते हैं, तो आपको कई links मिलेंगे (कुछ internal links होते हैं जबकि कुछ किसी दूसरी website पर ले जाते हैं)। जब आप इन links पर click करते हैं, तो कुछ browser APIs पहली site को दूसरी site के साथ communicate करने की अनुमति देते हैं। इसका समाधान करने के लिए ऐसा web browser चुनें जो link पर click करने पर websites को tracking data साझा करने से रोके। जिस browser को आप अपनी ज़रूरत के लिए उपयुक्त समझते हैं, उसे चुनते समय यह सुनिश्चित करें कि वह मज़बूत privacy features और built-in ad blockers जैसी आवश्यक सुविधाएँ प्रदान करता हो। इसके अतिरिक्त, इन web browsers में से कई extensions और add-ons का समर्थन करते हैं, और कभी-कभी ये extensions सुरक्षा जोखिम पैदा कर सकते हैं; इसलिए इन extensions को हमेशा किसी सुरक्षित ecosystem या विश्वसनीय sources से ही इंस्टॉल करें।
- 
-## Brave Browser Zcash Wallet Integration
+अगस्त 2025 में Zcash कम्युनिटी फ़ोरम पर उपयोगकर्ताओं ने कुछ सीमाओं की जानकारी दी थी, और हो सकता है कि तब से उनमें बदलाव आया हो: सीड फ्रेज़ से वॉलेट बहाल करने पर केवल ट्रांसपेरेंट फ़ंड वापस मिले, केवल एक शील्डेड अकाउंट की अनुमति थी, और शील्डेड से ट्रांसपेरेंट एड्रेस पर भेजना संभव नहीं था ([फ़ोरम पोस्ट](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908))। वहाँ फ़ंड रखने से पहले [Brave Wallet गाइड](/guides/brave-wallet-guide) पढ़ें और मौजूदा स्थिति जाँचें।
 
-Brave browser web3 ecosystem के लिए मार्ग प्रशस्त कर रहा है। कैसे? अब 2 million से अधिक unstoppable domains का उपयोग decentralized websites प्रदर्शित करने के लिए किया जा सकता है। Brave Browser की मज़बूत security features के साथ, लोग track हुए बिना internet का उपयोग कर सकते हैं। Brave और Zcash मिलकर Web3 ecosystem में नए privacy tools लाने के लिए काम कर रहे हैं। और अधिक लाभ के लिए, Brave अपने built-in crypto wallet के माध्यम से Zcash protocol के साथ तेज़ी से integrate होगा ताकि crypto transactions में क्रांतिकारी बदलाव लाया जा सके - यह integration उपयोगकर्ताओं को ZEC को बहुत आसानी से सुरक्षित रूप से store, send और receive करने में सक्षम बनाएगा, साथ ही अन्य cryptocurrencies को भी। Brave web browser और Zcash के बीच यह collaboration वास्तव में परिदृश्य बदल देगा क्योंकि उपयोगकर्ताओं को अपनी Web3 activity पर अधिक नियंत्रण मिलेगा। 
+## संबंधित पृष्ठ
 
-Brave browser और Zcash integration के बारे में एक और रोचक तथ्य private और decentralized messaging feature है; Brave, ECC और Filecoin Foundation की टीम Brave browser में privacy-based feature के लिए रास्ता बना रही हैं - इस collaboration का उद्देश्य Zcash protocol के माध्यम से private messages और media transmission प्रदान करना है। यहाँ, Interplanetary File System (IPFS) encrypted content के लिए secure storage capability प्रदान करने में एक आवश्यक भूमिका निभाएगा।
+- [Tor और I2P](/privacy-tools/tor-and-i2p)
+- [VPN और dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [सुरक्षित मैसेंजर](/privacy-tools/secure-messengers)
