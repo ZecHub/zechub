@@ -15,7 +15,7 @@ The stack changed a great deal in 2026. zcashd, which ran the network for most o
 |:--|:--|:--|
 | Full node | Zebra or Zakura | [The Zebra Book](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Full node wallet | Zallet, in beta | [The Zallet Book](https://zcash.github.io/zallet/) |
-| Light wallet server | Zaino or lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Light wallet servers | Multiple options | [Lightwallet page](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Wallet libraries | The librustzcash crates | [librustzcash](https://github.com/zcash/librustzcash) |
 | Mobile | Android and iOS SDKs | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Specification | Protocol spec and ZIPs | [zips.z.cash](https://zips.z.cash) |
@@ -74,17 +74,11 @@ For the cryptography underneath, read [The halo2 Book](https://zcash.github.io/h
 
 ## Testnet
 
-Testnet is a separate chain with valueless coins, called TAZ. Both Zebra and Zakura can run against it, and the [testnet guide](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) covers node configuration.
+Testnet is a separate chain with valueless coins, called TAZ. Both Zebra and Zakura can run against it, and the [testnet guide](https://zechub.wiki/using-zcash/testnet) covers node configuration.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) is a working testnet block explorer, with a mainnet counterpart at [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) is a working testnet block explorer from ZecBlock (formerly CipherScan), with a mainnet counterpart at [zecblock.com](https://zecblock.com/). Its testnet [REST API](https://api.testnet.cipherscan.app/api/blocks) and lightwalletd endpoint (`lightwalletd.testnet.cipherscan.app:443`) are listed in the [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Getting TAZ is the awkward part, because the faucets linked from older documentation have stopped responding. [fauzec.com](https://fauzec.com/) is a shielded testnet faucet that mines its own rewards and sends 1 TAZ per address every 24 hours to a Unified Address or a Sapling address; it also documents a small claim API for scripted tests. If it is unavailable, ask in the Zcash R&D Discord, which is what the Zcash documentation itself suggests.
-
-## General documentation
-
-[Zcash Documentation](https://zcash.readthedocs.io/en/latest/) is still the broadest single source, covering protocol concepts, integration and mining. Read it with some care. It is versioned against zcashd, so parts of it describe a node that no longer runs, while the protocol and light client sections remain useful. [The Zcash Wallet App Threat Model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) that lives there is worth reading before designing anything that touches user privacy.
-
-If you are new to blockchains generally, [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) is the usual recommendation for the shared fundamentals, and is free to read in full. It does not cover shielded transactions.
+See our Faucet page for Getting TAZ: [here](https://zechub.wiki/using-zcash/faucets)
 
 ## Other tools developers have mentioned
 
@@ -106,4 +100,4 @@ Kept because older articles link to them, and because they are still the referen
 
 If you have a resource to add, or you spot something here that has gone stale, open an issue or a pull request. Teams do not always have capacity to keep everything current, and flagging what you ran into helps direct the guides.
 
-**Last updated:** August 2026
+**Last updated:** December 2026
