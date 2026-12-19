@@ -122,6 +122,8 @@ Sava ndị e depụtara na dashboard ahụ mgbe a na-ede ihe a:
 | zaino.unsafe.zec.rocks:443 | Ọ bụ ihe atụ Zaino. Rịba ama aha nnabata ahụ, were ya dịka nke a ka na-anwale |
 | testnet.zec.rocks:443 | Testnet, e depụtakwala ihe atụ testnet Zaino na zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Netwọk ztreamer ọha nke Zcash Labs na-arụ. Lelee status.fastz.cash maka ebe njedebe mpaghara na ahụike ha. |
+| zero.zec.rocks:443 | [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) na-arụ ọrụ: mekọrịta dịka ị na-emebu; Orchard Azụmahịa na-aga n'ebe etiti nke ọtụtụ mmadụ na-ekekọrịta, nke na-ebipụta ha. Ọnọdụ nkwenye dị na [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Sava zero-indexer nke Zcash Labs, nwere otu nhazi ahụ dịka zero.zec.rocks |
 
 Lelee dashboard kama ịtụkwasị ndepụta a obi. Ndị na-arụ sava na-abịa ma na-apụ, ibe dịka nke a na-adịkwa agadi.
 

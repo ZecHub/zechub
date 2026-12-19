@@ -122,6 +122,8 @@ Pẹpẹ Àfihàn [hosh.zec.rocks](https://hosh.zec.rocks/zec) ń tọ́pa àw�
 | zaino.unsafe.zec.rocks:443 | Àpẹẹrẹ Zaino kan. Ṣàkíyèsí orúkọ agbàlejò, ka a sí ohun ìdánwò |
 | testnet.zec.rocks:443 | Testnet, pẹ̀lú àpẹẹrẹ testnet Zaino kan tí a tò sí zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Nẹ́tíwọ́ọ̀kì ztreamer gbogbogbò láti ọ̀dọ̀ Zcash Labs. Ṣàyẹ̀wò status.fastz.cash fún àwọn ibi ìpẹ̀kun agbègbè àti ipò wọn. |
+| zero.zec.rocks:443 | Ó ń ṣiṣẹ́ [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): mú ìmúdójúìwọ̀n ṣiṣẹ́ bí ó ṣe máa ń rí; àwọn Ìṣípò Owó Orchard ń lọ sí ibùdó àjọpín kan tó ń tẹ̀ wọ́n jáde. Ipò ìjẹ́rìí wà lórí [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Olùpèsè zero-indexer ti Zcash Labs, ètò kan náà bí ti zero.zec.rocks |
 
 Ṣàyẹ̀wò àwọn pẹpẹ àfihàn dípò gbígbẹ́kẹ̀lé àkójọ yìí. Àwọn olùṣiṣẹ́ máa ń bẹ̀rẹ̀, wọ́n sì máa ń lọ, ojú-ewé bí èyí sì máa ń di àtijọ́.
 

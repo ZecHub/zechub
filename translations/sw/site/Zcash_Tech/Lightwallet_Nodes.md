@@ -122,6 +122,8 @@ Seva zilizoorodheshwa kwenye dashibodi hiyo wakati wa kuandika:
 | zaino.unsafe.zec.rocks:443 | Mfano wa Zaino. Zingatia jina la mwenyeji na ichukulie kuwa ya majaribio |
 | testnet.zec.rocks:443 | Testnet, yenye mfano wa testnet wa Zaino ulioorodheshwa kwenye zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Mtandao wa umma wa ztreamer wa Zcash Labs. Angalia status.fastz.cash kwa anwani za maeneo na hali ya mtandao. |
+| zero.zec.rocks:443 | Huendesha [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sawazisha kama kawaida; miamala ya Orchard huenda kwenye kitovu cha pamoja kinachochapisha miamala hiyo. Hali ya uthibitisho kwenye [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Seva ya zero-indexer ya Zcash Labs, yenye muundo sawa na zero.zec.rocks |
 
 Angalia dashibodi badala ya kutegemea orodha hii. Waendeshaji huja na kuondoka, na ukurasa kama huu hupitwa na wakati.
 

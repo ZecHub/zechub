@@ -6,7 +6,7 @@
 
 *Nuove serrature per la casa Zcash*
 
-> **Stato al 11 dicembre 2026:** NU8 è ancora una bozza. [ZIP 280](https://zips.z.cash/zip-0280) ha lo stato di bozza. Fissa l’altezza di attivazione su Testnet al blocco 4,726,000 e lascia aperta l’altezza di attivazione su Mainnet. I dettagli possono cambiare prima del rilascio dell’aggiornamento.
+> **Stato al 16 dicembre 2026:** NU8 è prevista per l’attivazione all’altezza di blocco 3.685.000. [ZIP 280](https://zips.z.cash/zip-0280) ha lo stato di bozza.
 
 ## In breve
 
