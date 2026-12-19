@@ -4,6 +4,8 @@
 
 # Zaino Indexer
 
+> **Zaino's development split in November 2026.** Zaino's lead developer moved Zaino to Umbriel Systems ([umbriel-sys/zaino](https://github.com/umbriel-sys/zaino)), which released zainod 0.11.0 with NU7 and Zebra 7 support on December 4, 2026. Zingo Labs released its own indexer, [Zingod](/zcash-tech/zingod), on November 7, 2026 as its replacement for Zaino 0.10; Zingod is a new daemon, not an upgrade, so a move means a fresh setup. The last Zingo Labs release of Zaino is 0.10.1 (September 2026), and per the Umbriel announcement 0.10.x stalled at NU7 activation on mainnet, so operators still on it should move to Zaino 0.11 or to Zingod. The Z3 stack's `indexer` profile still runs a Zaino image (`zainod` 0.6.0) as of December 4, 2026.
+
 ## TL;DR
 
 * **Zebra** validates the Zcash chain.
@@ -50,6 +52,19 @@ This makes Zaino especially relevant for wallet backends, public infrastructure 
 lightwalletd is the original light wallet server. Zaino is the Rust-based successor path for this role. Its goal is to provide compatible APIs where possible so wallets and services can migrate without being fully rewritten at once.
 
 That does not mean every lightwalletd deployment has already moved to Zaino. Operators should treat Zaino as part of the current Zebra-based stack and check the latest project documentation, releases, and service dashboards before choosing what to run.
+
+### Who Maintains Zaino
+
+Zaino was started at Zingo Labs, and its releases up to 0.10.1 (September 2026) came from the [zingolabs/zaino](https://github.com/zingolabs/zaino) repository. In November 2026 its lead developer moved development and releases to **Umbriel Systems**, at [umbriel-sys/zaino](https://github.com/umbriel-sys/zaino) ([announcement](https://forum.zcashcommunity.com/t/zaino-0-11-0-rc1-a-new-home-at-umbriel-systems-and-a-big-step-forward/59544)).
+
+The first stable release from the new home is **zainod 0.11.0** (4 December 2026). It supports NU7 and Zebra 7: zainod checks the validator's activation schedule at start-up and refuses to start on a consensus branch it does not know. Per the announcement, 0.10.x stalled at NU7 activation on mainnet, so operators still running it should upgrade. 0.11.0 also brings:
+
+* a rebuilt store with selectable index sets: `lightclient` (the default), `zcash_rpc`, `full` or `empty`, so a wallet server does not build indexes only an explorer needs
+* lightwallet-protocol v0.6.0, including `GetStandardFee`
+* serving within seconds of start-up, with Zebra answering whatever Zaino has not indexed yet
+* two experimental gRPC methods for light clients: `GetBlockHeaders` and `GetHistoryProof` (ZIP 221 history proofs)
+
+Configuration and deployment notes for 0.11 are in the repository's [Running Zaino](https://github.com/umbriel-sys/zaino/blob/HEAD/docs/running.md) guide, with example configs for the default lightwallet setup and a full setup with JSON-RPC.
 
 ## Visual / Analogy
 
@@ -101,6 +116,7 @@ Zaino exposes two kinds of network services. The gRPC service is the lightwallet
 
 ## Related Pages
 
+- [Zingod](/zcash-tech/zingod): Zingo Labs' own indexer, its replacement for Zaino 0.10, and how to migrate.
 - [Lightwallet Nodes](/zcash-tech/lightwallet-nodes): the servers light wallets connect to, lightwalletd and Zaino, and how to switch between them.
 - [Zinder](/zcash-tech/zinder), another Rust indexer, from the Zcash Foundation (alpha)
 - [Zebra Full Node](/zcash-tech/zebra-full-node): the node Zaino reads its chain data from.
@@ -112,11 +128,12 @@ Zaino exposes two kinds of network services. The gRPC service is the lightwallet
 
 ### Resources
 
-* [Zaino GitHub repository](https://github.com/zingolabs/zaino)
-* [Zaino releases](https://github.com/zingolabs/zaino/releases)
-* [Zaino generated documentation](https://zingolabs.github.io/zaino/)
+* [Zaino GitHub repository (Umbriel Systems)](https://github.com/umbriel-sys/zaino)
+* [Zaino releases](https://github.com/umbriel-sys/zaino/releases)
+* [Zaino 0.11.0-rc1 announcement: a new home at Umbriel Systems](https://forum.zcashcommunity.com/t/zaino-0-11-0-rc1-a-new-home-at-umbriel-systems-and-a-big-step-forward/59544)
+* [Earlier Zaino repository (Zingo Labs, releases up to 0.10.1)](https://github.com/zingolabs/zaino)
 * [Z3 deployment repository](https://github.com/ZcashFoundation/z3)
 * [Zebra documentation](https://zebra.zfnd.org/)
 * [Zaino grant and project discussion](https://forum.zcashcommunity.com/t/zingo-labs-accelerates-zcashd-deprecation-with-zaino/48545)
 
-**Last updated:** November 2026
+**Last updated:** December 2026
