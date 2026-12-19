@@ -129,3 +129,12 @@ ___
 
 - Website: https://unpair.xyz
 - Description: Swap any asset for another through Zcash's shielded pool. Pick who holds the ZEC between the two hops: a one-time wallet in your browser, Unpair's server, or your own Zcash wallet. No account. Open source.
+
+___
+
+### MeritSwap
+
+<img src="https://meritswap.com/brand/merit-card.png" alt="MeritSwap" width="200" height="100"/>
+
+- Website: https://meritswap.com/
+- Description: Compares live quotes from THORChain, Maya, NEAR Intents, Chainflip and other cross-chain routes for swaps into and out of ZEC, with no fee added on top. Pays ZEC to a shielded or transparent address depending on the route. No account and no KYC on MeritSwap's side. Open-source swap checks.
