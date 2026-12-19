@@ -6,7 +6,7 @@
 
 *Sabbin makullai ga gidan Zcash*
 
-> **Matsayi a ranar 11 ga Disamba, 2026:** NU8 har yanzu daftari ne. [ZIP 280](https://zips.z.cash/zip-0280) yana da matsayin daftari. Ya tsara tsayin kunna Testnet a tubalin bayanai na 4,726,000, amma bai kayyade tsayin kunna Mainnet ba. Bayanai na iya sauyawa kafin a fitar da sabuntawar.
+> **Matsayi a ranar 16 ga Disamba, 2026:** NU8 za a kunna shi a tsayin tubalin bayanai na 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) yana da matsayin daftari.
 
 ## A taƙaice
 

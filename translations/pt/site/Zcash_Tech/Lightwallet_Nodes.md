@@ -122,6 +122,8 @@ Servidores listados nesse painel no momento em que esta página foi escrita:
 | zaino.unsafe.zec.rocks:443 | Uma instância de Zaino. Observe o nome do host e considere-a experimental |
 | testnet.zec.rocks:443 | Testnet, com uma instância de testnet de Zaino listada em zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Rede pública ztreamer operada por Zcash Labs. Consulte status.fastz.cash para ver os endpoints regionais e o status. |
+| zero.zec.rocks:443 | Executa [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sincronize normalmente; as transações Orchard vão para um hub compartilhado que as publica. Status da atestação em [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Servidor zero-indexer de Zcash Labs, com o mesmo design de zero.zec.rocks |
 
 Confira os painéis em vez de confiar nesta lista. Os operadores vêm e vão, e uma página como esta fica desatualizada.
 

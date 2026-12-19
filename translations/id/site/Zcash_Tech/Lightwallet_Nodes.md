@@ -122,6 +122,8 @@ Server yang terdaftar pada dashboard tersebut pada saat penulisan ini:
 | zaino.unsafe.zec.rocks:443 | Instance Zaino. Perhatikan nama hostnya dan perlakukan sebagai eksperimental |
 | testnet.zec.rocks:443 | Testnet, dengan instance testnet Zaino yang tercantum di zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Jaringan ztreamer publik oleh Zcash Labs. Periksa status.fastz.cash untuk mengetahui endpoint regional dan kondisi layanan. |
+| zero.zec.rocks:443 | Menjalankan [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sinkronisasi berlangsung seperti biasa; transaksi Orchard dikirim ke hub bersama yang memublikasikannya. Status attestasi tersedia di [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Server zero-indexer milik Zcash Labs, dengan desain yang sama seperti zero.zec.rocks |
 
 Periksa dashboard alih-alih mengandalkan daftar ini. Operator bisa berhenti atau mulai beroperasi, dan informasi di halaman seperti ini bisa kedaluwarsa.
 

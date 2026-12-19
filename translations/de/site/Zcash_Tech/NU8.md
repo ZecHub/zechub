@@ -6,7 +6,7 @@
 
 *Neue Schlösser für das Zcash-Haus*
 
-> **Stand: 11. Dezember 2026:** NU8 ist noch ein Entwurf. [ZIP 280](https://zips.z.cash/zip-0280) hat den Status „Entwurf“. Darin ist für Testnet die Aktivierungshöhe von Block 4.726.000 festgelegt, während die Aktivierungshöhe für Mainnet noch offen ist. Einzelheiten können sich vor der Veröffentlichung des Upgrades noch ändern.
+> **Stand: 16. Dezember 2026:** NU8 soll bei Blockhöhe 3.685.000 aktiviert werden. [ZIP 280](https://zips.z.cash/zip-0280) hat den Status „Entwurf“.
 
 ## Kurzfassung
 

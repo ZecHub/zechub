@@ -22,12 +22,12 @@ Hazie RAILGUN Wallet gị nke na-abụghị Onye nlekota, chebe token ERC-20 ọ
 **[StarkEX](https://starkware.co/starkex/):** Igwe scaling oyi akwa-2, nke na-arụ ọrụ na Ethereum Mainnet. A na-achịkọta Azụmahia n'èzí chain wee ziga ha na ọrụ StarkEX. StarkEX na-akwado Azụmahia, emelitere nguzozi ndị metụtara ya; ọ na-emepụta STARK proof dabere na izizi Azụmahia ahụ. Smart contract nkwado on-chain na-anata ma na-enyocha STARK proof ahụ — [Whitepaper](https://docs.starkware.co/starkex-v4/)
 
 
-**[Manta Network](https://www.manta.network/):** Nzuzo On-Chain maka Web 3, DeFi na ihe ndị ọzọ. Manta Atlantic, chain ZK L1 kacha ngwa, na-eweta Nzuzo enwere ike ịhazi na web3 site na Nzuzo on-chain na njirimara na-agbaso iwu. $MANTA nwere ọnụọgụ a kapịrị ọnụ nke 1,000,000,000 na-enweghị usoro onuoriri. A ga-akpọ token $MANTA ọkụ ozugbo a gbapụtara ha — [Whitepaper](https://docs.manta.network/) 
+**[MANTA Network](https://www.manta.network/):** Nzuzo on-chain maka Web 3, DeFi na ihe ndị ọzọ.  MANTA Atlantic, chain ZK L1 kacha ngwa, na-eweta nzuzo enwere ike ịhazi na web3 site na nzuzo on-chain na njirimara na-agbaso iwu. $MANTA nwere ọnụọgụ a kapịrị ọnụ nke 1,000,000,000 na-enweghị usoro onuoriri. A ga-akpọ token $MANTA ọkụ ozugbo a gbapụtara ha - [Whitepaper](https://docs.manta.network/)
 
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/):** Boltz bụ ngwọta Layer 2. Boltz bụ exchange bitcoin na-abụghị Onye nlekota nke Nzuzo bu ụzọ, nke e wuru iji bridge oyi akwa Bitcoin dị iche iche dịka liquid na lightning network. Site na Boltz, ndị ọrụ nwere ike ime Mgbawe bitcoin ha n'etiti oyi akwa n'ụzọ dị mfe. Boltz Swaps abụghị Onye nlekota, nke pụtara na ndị ọrụ nwere ike ijide n'aka mgbe niile na ha na-achịkwa bitcoin ha kpamkpam n'oge usoro Mgbawe niile [Whitepaper](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocol bụ nchịkọta ngwa DeFi oyi akwa-2 jikọtara ọnụ, nke na-echekwa Nzuzo ma wuru na Secret Network. Ngwa ndị a bụ stablecoin, Gọọmentị, bond, ihe sitere na Mkpọchi ego dijitalụ, inshọransị, synthetics, mgbazinye, DEX, na ihe ndị ọzọ — [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
+**[Shade Protocol](https://shadeprotocol.io/)**: Shade Protocol bụ nchịkọta ngwa DeFi oyi akwa-2 jikọtara ọnụ, nke na-echekwa Nzuzo ma wuru na Secret Network. Ngwa ndị a bụ stablecoin, Gọọmentị, bond, ihe sitere na Mkpọchi ego dijitalụ, inshọransị, synthetics, mgbazinye, DEX, na ihe ndị ọzọ — [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**: Oyi akwa zero-knowledge, nke na-echebe data on-chain gị ma na-enye ohere DeFi na-agbaso iwu. **Kedu ka ọ si arụ ọrụ?** Tinye akụ gị n'ime Panther iji jiri akụ nke e chebere echebe akpọrọ zAssets, nke nkwekọrịta 1:1 kwadoro. Chekwaa ọtụtụ ụdị akụ n'ime Panther Pools, mgbe ị na-echebe data on-chain gị site na proof zero-knowledge. N'ihi na ọtụtụ blockchain oyi akwa-1 na 2 na-atụpụta uru, echiche, na usoro dị iche iche, Panther na-ewulite akụrụngwa iji jikọọ ha na nzuzo, kama ịtụ anya ka otu n'ime ha weghara ihe niile. — [Whitepaper](https://docs.pantherprotocol.io/) 
 
@@ -58,7 +58,7 @@ Dịka ọmụmaatụ, tụlee ndepụta NFT na Solana; ọnọdụ ọhaneze ya
 ***
 
 
-**[Ironfish Network](https://ironfish.network/)**: Ironfish na-etinye Nzobe ederede na Azụmahia ọ bụla, na-echebe ozi akụ gị dị nro pụọ n'anya ọhaneze. Site na viewing key naanị maka ịgụ, ị na-anọgide na-agbaso iwu ma nọkwa n'ike nchịkwa. Iron Fish bụ blockchain decentralized layer 1, dabere na proof-of-work (PoW), nke na-eguzogide mmachi, ma ndị mmadụ nwere ike ịnweta ya n'ihu ọha. E mere ya iji kwado nkwa Nzuzo siri ike na Azụmahia ọ bụla — **Mgbawe Akụ**: Ee — [Whitepaper](https://ironfish.network/learn/whitepaper) — ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+**[Iron Fish Network](https://ironfish.network/)**: Iron Fish na-etinye Nzobe ederede na Azụmahia ọ bụla, na-echebe ozi akụ gị dị nro pụọ n'anya ọhaneze. Site na viewing key naanị maka ịgụ, ị na-anọgide na-agbaso iwu ma nọkwa n'ike nchịkwa. Iron Fish bụ blockchain decentralized layer 1, dabere na proof-of-work (PoW), nke na-eguzogide mmachi, ma ndị mmadụ nwere ike ịnweta ya n'ihu ọha. E mere ya iji kwado nkwa Nzuzo siri ike na Azụmahia ọ bụla — **Mgbawe Akụ**: Ee — [Whitepaper](https://ironfish.network/learn/whitepaper) — ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
 ***
 
 

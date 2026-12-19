@@ -122,6 +122,8 @@ ztreamer ओपन सोर्स है और इसे स्वतंत्
 | zaino.unsafe.zec.rocks:443 | एक Zaino इंस्टेंस। होस्टनेम पर ध्यान दें और इसे प्रयोगात्मक मानें |
 | testnet.zec.rocks:443 | टेस्टनेट, जिसमें zaino.testnet.unsafe.zec.rocks पर एक Zaino टेस्टनेट इंस्टेंस सूचीबद्ध है |
 | rpc.fastz.cash | Zcash Labs द्वारा संचालित सार्वजनिक ztreamer नेटवर्क। क्षेत्रीय एंडपॉइंट और स्थिति देखने के लिए status.fastz.cash देखें। |
+| zero.zec.rocks:443 | [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) चलाता है: सामान्य रूप से सिंक करें; Orchard लेनदेन एक साझा हब पर जाते हैं जो उन्हें प्रकाशित करता है। अटेस्टेशन की स्थिति [ZecBlock](https://zecblock.com/network/attestations) पर |
+| shield.fastz.cash:443 | Zcash Labs का zero-indexer सर्वर, zero.zec.rocks जैसी ही डिज़ाइन |
 
 डैशबोर्ड देखें, इस सूची पर भरोसा न करें। ऑपरेटर आते-जाते रहते हैं, और इस तरह का पेज पुराना पड़ जाता है।
 

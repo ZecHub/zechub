@@ -122,6 +122,8 @@ ztreamer — это программное обеспечение с откры�
 | zaino.unsafe.zec.rocks:443 | Экземпляр Zaino. Обратите внимание на имя хоста; считайте его экспериментальным |
 | testnet.zec.rocks:443 | Тестовая сеть; экземпляр Zaino для тестовой сети указан по адресу zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Общедоступная сеть ztreamer от Zcash Labs. Проверьте status.fastz.cash, чтобы узнать о региональных конечных точках и их состоянии. |
+| zero.zec.rocks:443 | Работает [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): синхронизируйтесь как обычно; Orchard транзакции отправляются в общий узел, который публикует их. Статус аттестации: [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Сервер zero-indexer от Zcash Labs, с той же архитектурой, что и zero.zec.rocks |
 
 Проверяйте панели мониторинга, а не полагайтесь на этот список. Операторы приходят и уходят, и такая страница со временем устаревает.
 

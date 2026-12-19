@@ -6,7 +6,7 @@
 
 *Makufuli mapya ya nyumba ya Zcash*
 
-> **Hali kufikia Desemba 11, 2026:** NU8 bado ni rasimu. [ZIP 280](https://zips.z.cash/zip-0280) ina hali ya Rasimu. Inaweka urefu wa uanzishaji wa Testnet kuwa block 4,726,000 na kuacha wazi urefu wa uanzishaji wa Mainnet. Maelezo yanaweza kubadilika kabla ya uboreshaji kutekelezwa.
+> **Hali kufikia Desemba 16, 2026:** NU8 inatarajiwa kuwashwa katika urefu wa block 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) ina hali ya Rasimu.
 
 ## Kwa kifupi
 
@@ -103,7 +103,7 @@ Zawadi za block haziwezi tena kulipwa kwa Sapling, na kuficha sarafu mpya ndani 
 
 Kura huru ya wamiliki wa sarafu iliendeshwa kuanzia Desemba 5 hadi saa 8 asubuhi EST mnamo Desemba 8, 2026 ([tangazo](https://x.com/ZakuraZcash/status/2129364079995478024) lilitolewa na Zakura). Iliuliza maswali matatu: sahihi zinazotegemea hash kwa miamala ya uwazi, kusitisha kwa muda kwa Ironwood iwapo udhaifu utathibitishwa, na kuzima amana zinazoingia kwenye Sapling. Takriban milioni 1.63 za ZEC zilishiriki, na kila jibu lilipata zaidi ya 99.5% ya kura za “ndiyo” ([The Block](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502), [CoinMarketCap](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)).
 
-Kura hii si ya lazima. ZODL iliunga mkono malengo ya hatua zote tatu lakini haikuidhinisha kura yenyewe, na inabainisha kuwa amana za Sapling tayari zimejumuishwa katika upeo wa rasimu ya NU8 (msimamo wa [ZODL kwenye ZcashJukwaa la Jumuiya](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)). Wasanidi programu huratibu uboreshaji kupitia ZIPs. Kusitishwa kwa Ironwood kulikuwa swali la kura tu kwa ajili ya dharura, na NU8 haina swichi ya aina hiyo. Tazama [Kupiga Kura kwa Wamiliki wa Sarafu za Faragha](/zcash-tech/shielded-coinholder-voting).
+Kura hii si ya lazima. ZODL iliunga mkono malengo ya hatua zote tatu lakini haikuidhinisha kura yenyewe, na inabainisha kuwa amana za Sapling tayari zimejumuishwa katika upeo wa rasimu ya NU8 (msimamo wa [ZODL kwenye Jukwaa la Jumuiya la Zcash](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)). Wasanidi programu huratibu uboreshaji kupitia ZIPs. Kusitishwa kwa Ironwood kulikuwa swali la kura tu kwa ajili ya dharura, na NU8 haina swichi ya aina hiyo. Tazama [Kupiga Kura kwa Wamiliki wa Sarafu za Faragha](/zcash-tech/shielded-coinholder-voting).
 
 <br/>
 

@@ -9,14 +9,16 @@
 * Zcash has a fixed supply of 21 million ZEC, the same cap as Bitcoin.
 * Since NU7 activated on 6 November 2026, a new block arrives about every 25 seconds and creates 0.52083333 ZEC.
 * That adds up to about 1,800 new ZEC per day, the same daily amount as before NU7.
-* Each block reward is split 80% to the miner, 8% to Zcash Community Grants, and 12% to the lockbox.
+* Since NU8 (block 3,685,000 on 17 December 2026), each block reward is split 80% to the miner, 8% to the Future Dev and Legal Defense Fund Lockbox, and 12% to the Deferred Dev Fund Lockbox.
 * The block reward halves about every four years. The next halving is expected around late November 2028.
 
 ## Core Explanation
 
 ### What are the economics of Zcash?
 
-Zcash's monetary base is the same as Bitcoin's fixed supply of 21 million ZEC currency units. Every 25 seconds on average (75 seconds before NU7 activated on 6 November 2026), a new [block](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) is mined to the Zcash blockchain and a block reward of 0.52083333 ZEC comes into circulation. Before NU7, the reward was 1.5625 ZEC per block; [ZIP 218](https://zips.z.cash/zip-0218) divided it by three along with the block time, so the amount of new ZEC per day did not change. Since NU7, the 0.52083333 ZEC is split 80% to the miner (0.41666668 ZEC, plus transaction fees), 8% to Zcash Community Grants (0.04166666 ZEC), and 12% to the lockbox (0.06249999 ZEC), following [ZIP 1015](https://zips.z.cash/zip-1015).
+Zcash's monetary base is the same as Bitcoin's fixed supply of 21 million ZEC currency units. Every 25 seconds on average (75 seconds before NU7 activated on 6 November 2026), a new [block](https://zcash.readthedocs.io/en/latest/rtd_pages/glossary.html#:~:text=Block,mempool%20in%20an%20unconfirmed%20state.) is mined to the Zcash blockchain and a block reward of 0.52083333 ZEC comes into circulation. Before NU7, the reward was 1.5625 ZEC per block; [ZIP 218](https://zips.z.cash/zip-0218) divided it by three along with the block time, so the amount of new ZEC per day did not change.
+
+Since NU8 activated at block 3,685,000 on 17 December 2026, the 0.52083333 ZEC is split 80% to the miner (0.41666668 ZEC, plus transaction fees), 8% to the Future Dev and Legal Defense Fund Lockbox (0.04166666 ZEC), and 12% to the Deferred Dev Fund Lockbox (0.06249999 ZEC). The Zcash Community Grants 8% stream ended at NU8 ([ZIP 1018](https://zips.z.cash/zip-1018)). The 12% Deferred lockbox is unchanged.
 
 The amount of the block reward is cut in half about every four years until all 21 million ZEC are in circulation. Zcash inflation almost precisely mimics that of Bitcoin. It is important to note that as new coins are created, inflation goes down, and at each halving, the rate drops significantly.
 
@@ -24,7 +26,7 @@ The amount of the block reward is cut in half about every four years until all 2
 
 Picture a coin dispenser in front of a sealed vault. The vault holds 21 million ZEC in total, and nobody can add a single coin to it.
 
-Every 25 seconds, the dispenser drops one small handful of new coins, 0.52083333 ZEC. The miner who found the block takes 80% of the handful. Zcash Community Grants gets 8%. The last 12% goes into the lockbox.
+Every 25 seconds, the dispenser drops one small handful of new coins, 0.52083333 ZEC. The miner who found the block takes 80% of the handful. 8% goes into the Future Dev and Legal Defense Fund Lockbox. The last 12% goes into the Deferred Dev Fund Lockbox.
 
 About every four years, the handful shrinks to half its size. That is the halving.
 
@@ -47,6 +49,8 @@ Halvings cut the reward per block. Faster blocks (Blossom in 2019, NU7 in 2026) 
 
 Each daily figure is the reward per block multiplied by the number of blocks in a day (86,400 seconds divided by the block time). Real block times vary a little, so actual daily issuance moves slightly around these numbers.
 
+From NU8 the 8% share no longer goes to Zcash Community Grants. It accumulates in the Future Dev and Legal Defense Fund Lockbox until the third halving. The 12% Deferred lockbox is unchanged.
+
 ### When the next halving happens
 
 NU7 made blocks three times more frequent, so the block number of the next halving moved. The next halving is set for block 6,132,390, projected around late November 2028 ([ZIP 259](https://zips.z.cash/zip-0259)). Older articles give block 4,406,400. That number was correct before NU7.
@@ -58,10 +62,11 @@ Since NU7, 60% of the transaction fees in every block are removed from circulati
 ## Related Pages
 
 - [NU7](/zcash-tech/nu7): the upgrade that brought 25-second blocks and the current block reward.
+- [NU8](/zcash-tech/nu8): the upgrade that redirected the former ZCG 8% stream to the Future Dev and Legal Defense Fund Lockbox.
 - [Network Sustainability Mechanism](/zcash-tech/network-sustainability-mechanism): where 60% of each block's fees go and when they come back.
 - [Development Fund](/start-here/development-fund): the history of the development share of the block reward.
 - [Network Upgrades](/start-here/network-upgrades): every Zcash upgrade, with dates and block heights.
-- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): the organization that receives the 8% share.
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): the organization that received the 8% share until NU8.
 - [Zcash Mining Pools](/using-zcash/zcash-mining-pools): where most miners earn their share of the block reward.
 
 ### Resources
@@ -74,4 +79,6 @@ Since NU7, 60% of the transaction fees in every block are removed from circulati
 
 [ZIP 1015](https://zips.z.cash/zip-1015)
 
-**Last updated:** November 2026
+[ZIP 1018: Future Dev and Legal Defense Fund Lockbox](https://zips.z.cash/zip-1018)
+
+**Last updated:** December 2026

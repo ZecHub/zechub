@@ -6,7 +6,7 @@
 
 *Mkpọchi ọhụrụ maka ụlọ Zcash*
 
-> **Ọnọdụ dị ka ọ dị na Disemba 11, 2026:** NU8 ka bụ akwụkwọ atụmatụ. [ZIP 280](https://zips.z.cash/zip-0280) nọ n’ọnọdụ Draft. Ọ na-edobe ịdị elu mmalite Testnet na block 4,726,000 ma hapụ ịdị elu mmalite Mainnet ka emeghe. Nkọwa nwere ike ịgbanwe tupu ewepụta nkwalite ahụ.
+> **Ọnọdụ dị ka ọ dị na Disemba 16, 2026:** NU8 ka akwadoro ka ọ rụọ ọrụ na ịdị elu block 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) nọ n’ọnọdụ Draft.
 
 ## Nchịkọta dị mkpirikpi
 

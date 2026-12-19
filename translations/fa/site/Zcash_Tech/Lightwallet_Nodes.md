@@ -122,6 +122,8 @@ ztreamer متن‌باز است و می‌توان آن را مستقل اجرا
 | zaino.unsafe.zec.rocks:443 | یک نمونه Zaino. به نام میزبان توجه کنید و آن را آزمایشی در نظر بگیرید |
 | testnet.zec.rocks:443 | تست‌نت، با یک نمونه تست‌نت Zaino که در zaino.testnet.unsafe.zec.rocks فهرست شده است |
 | rpc.fastz.cash | شبکه عمومی ztreamer از Zcash Labs. برای نقاط پایانی منطقه‌ای و وضعیت سلامت، status.fastz.cash را بررسی کنید. |
+| zero.zec.rocks:443 | [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) اجرا می‌کند: همگام‌سازی را طبق معمول انجام دهید؛ تراکنش‌های Orchard به یک هاب مشترک می‌روند که آن‌ها را منتشر می‌کند. وضعیت گواهی در [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | سرور zero-indexer متعلق به Zcash Labs، با همان طراحی zero.zec.rocks |
 
 به‌جای اعتماد به این فهرست، داشبوردها را بررسی کنید. گردانندگان می‌آیند و می‌روند و صفحه‌ای مانند این به‌مرور کهنه می‌شود.
 

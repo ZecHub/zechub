@@ -6,7 +6,7 @@
 
 *De nouvelles serrures pour la maison Zcash*
 
-> **État au 11 décembre 2026 :** NU8 est toujours à l’état de brouillon. [ZIP 280](https://zips.z.cash/zip-0280) a le statut de brouillon. Il fixe l’activation sur Testnet au bloc 4 726 000 et laisse ouverte la hauteur d’activation sur Mainnet. Les détails peuvent changer avant le déploiement de la mise à niveau.
+> **État au 16 décembre 2026 :** NU8 doit être activé à la hauteur de bloc 3 685 000. [ZIP 280](https://zips.z.cash/zip-0280) a le statut de brouillon.
 
 ## En bref
 

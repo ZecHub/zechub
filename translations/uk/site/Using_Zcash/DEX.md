@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Вебсайт: https://github.com/firoorg/FiroDEX-Desktop
 - Опис: Настільний застосунок для атомарного обміну. Більше не підтримується: Firo архівував репозиторій FiroDEX-Desktop, а його останній випуск — 0.8.2-beta (лютий 2025 року).

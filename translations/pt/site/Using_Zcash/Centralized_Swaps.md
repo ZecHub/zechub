@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Site: https://github.com/firoorg/FiroDEX-Desktop
 - Descrição: App desktop de atomic swap. Não é mais mantido: o Firo arquivou o repositório FiroDEX-Desktop, e a última versão é a 0.8.2-beta (fev 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Site: https://ff.io
 - Descrição: Corretora de criptomoedas instantânea e totalmente automática, com Lightning Network.
