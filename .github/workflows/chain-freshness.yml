@@ -1,0 +1,115 @@
+name: Chain freshness dashboard
+
+# Finds English pages and app strings that still call an activated network
+# upgrade pending ("NU8 is due for activation", "No Mainnet date"), using
+# activation heights from Zebra and the current Mainnet height. Publishes the
+# result to a single "Chain freshness dashboard" issue, and closes it when the
+# list is empty. Reporting only: never edits content, never opens a pull
+# request. See chain-freshness/README.md.
+
+on:
+  schedule:
+    - cron: "37 7 * * *" # daily: an upgrade can activate on any day
+  workflow_dispatch: {}
+  pull_request:
+    paths:
+      - "chain-freshness/**"
+      - ".github/workflows/chain-freshness.yml"
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: chain-freshness-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node --test chain-freshness/check-freshness.test.mjs
+
+  scan:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: zechub
+      - name: Checkout wiki frontend (served English and app strings)
+        uses: actions/checkout@v4
+        with:
+          # Public repo, no token needed. Pages with an override are judged
+          # on served-en-snapshot/, which is what readers see.
+          repository: ZecHub/zechub-wiki
+          ref: main
+          fetch-depth: 1
+          path: wiki-frontend
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Scan
+        working-directory: zechub
+        run: >
+          node chain-freshness/check-freshness.mjs
+          --app-dir "${{ github.workspace }}/wiki-frontend"
+          --json chain-freshness.json --markdown chain-freshness.md
+
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: chain-freshness-report
+          path: |
+            zechub/chain-freshness.json
+            zechub/chain-freshness.md
+          retention-days: 30
+
+      - name: Publish dashboard issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('zechub/chain-freshness.md', 'utf8');
+            const report = JSON.parse(fs.readFileSync('zechub/chain-freshness.json', 'utf8'));
+            const marker = '<!-- chain-freshness-dashboard -->';
+            const title = 'Chain freshness dashboard';
+            const label = 'chain-freshness';
+            const { owner, repo } = context.repo;
+
+            try {
+              await github.rest.issues.getLabel({ owner, repo, name: label });
+            } catch (e) {
+              if (e.status !== 404) throw e;
+              await github.rest.issues.createLabel({
+                owner, repo, name: label, color: 'f4b728',
+                description: 'Pages that still call an activated network upgrade pending',
+              });
+            }
+
+            const open = await github.paginate(github.rest.issues.listForRepo, {
+              owner, repo, state: 'open', labels: label, per_page: 100,
+            });
+            const dash = open.find((i) => !i.pull_request && (i.body || '').includes(marker));
+            const count = report.findings.length;
+            core.notice(`Chain freshness: tip ${report.tip}, ${count} finding(s)`);
+
+            if (dash) {
+              await github.rest.issues.update({
+                owner, repo, issue_number: dash.number, title, body,
+                ...(count ? {} : { state: 'closed', state_reason: 'completed' }),
+              });
+              core.info(`${count ? 'Updated' : 'Closed'} dashboard issue #${dash.number}`);
+            } else if (count) {
+              const created = await github.rest.issues.create({ owner, repo, title, body, labels: [label] });
+              core.info(`Created dashboard issue #${created.data.number}`);
+            } else {
+              core.info('Nothing stale, no dashboard issue to update.');
+            }
