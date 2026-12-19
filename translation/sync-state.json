@@ -3153,11 +3153,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -5410,11 +5410,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -7667,11 +7667,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -9924,11 +9924,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -12142,11 +12142,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix+es-sync2+es-sync3",
+      "tool": "codex/gpt-5.6-terra+termfix+es-sync2+es-sync3+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -14350,11 +14350,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix+glossary-stage2",
+      "tool": "codex/gpt-5.6-terra+termfix+glossary-stage2+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -16607,11 +16607,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "5e010993383601ece835e692b9b70da52dca01a6",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -18864,11 +18864,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "2dea2e6ef9b4d05b4eb5953a2bea18d9c041438b",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna",
+      "tool": "codex/gpt-6-luna+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -21120,11 +21120,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "0c76bcf2281862c161e974b5752fdaac494f4f82",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix+hi-sync2",
+      "tool": "codex/gpt-5.6-terra+termfix+hi-sync2+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -23377,11 +23377,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -25635,11 +25635,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -27853,11 +27853,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -30062,11 +30062,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "b7f7c35803a5e003c4bc26efe2fd6edf4fd06148",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+termfix",
+      "tool": "nearai/openai/gpt-6-luna+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -32319,11 +32319,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "5e010993383601ece835e692b9b70da52dca01a6",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -34537,11 +34537,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -36745,11 +36745,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+termfix",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -39002,11 +39002,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -41259,11 +41259,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "mode": "full",
       "engine": "llm",
-      "tool": "nearai/openai/gpt-6-luna+v2fold+termfix",
+      "tool": "nearai/openai/gpt-6-luna+v2fold+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -43516,11 +43516,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "2fb3e9641c2df5cd84187491d6716544ceafe5c7",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix+ukregen",
+      "tool": "codex/gpt-5.6-terra+termfix+ukregen+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
@@ -45774,8 +45774,8 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "0e52ec13c091a4d9e0b4edd35e72c57e3e50a3d8",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-sol+handfix",
@@ -48030,11 +48030,11 @@
       "edited": false
     },
     "Zcash_Tech/Equihash.md": {
-      "src": "sha256:7f1864434d1e7ca825aa558047be9e7c646b49ce6f9d0769eda6c79a5ab1554a",
-      "src_commit": "82d0e3880c73ebb65519329af057834f29113e8f",
+      "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
+      "src_commit": "HEAD",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+termfix",
+      "tool": "codex/gpt-5.6-terra+termfix+handfix",
       "edited": false
     },
     "Zcash_Tech/FROST.md": {
