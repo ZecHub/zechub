@@ -129,3 +129,14 @@ ___
 
 - Website: https://unpair.xyz
 - Description: Swap any asset for another through Zcash's shielded pool. Pick who holds the ZEC between the two hops: a one-time wallet in your browser, Unpair's server, or your own Zcash wallet. No account. Open source.
+
+
+___
+
+
+### ZEC Route
+
+<img src="https://zecroute.com/og.svg" alt="ZEC Route" width="200" height="100"/>
+
+- Website: https://zecroute.com
+- Description: Non-custodial, ZEC-first front end for NEAR Intents 1Click. Swap BTC, ETH, SOL, USDT, USDC and other assets into and out of ZEC with no account. A flat 0.60% routing fee is shown in every quote, together with the live price and total cost, before you enter an address. ZEC is delivered to transparent t-addresses, so shield it in your wallet afterwards. Also offers a REST API and an MCP server for agents.
