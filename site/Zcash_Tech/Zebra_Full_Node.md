@@ -74,6 +74,10 @@ target/release/zebrad start
 
 Installation guide: [zebra.zfnd.org/user/install.html](https://zebra.zfnd.org/user/install.html)
 
+### Upgrade Before the End-of-Support Height
+
+Every Zebra release halts itself on Mainnet one to a few weeks after it ships, so a node needs each new release or the one after it. [Zebra 8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) (15 December 2026) is the first release that follows Mainnet through NU8 at block 3,685,000 (around 17 December) and is supported until block 3,777,123, around 12 January 2027. Every earlier release stops before NU8: [7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) and [7.2.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.2.0) after block 3,684,728, the [8.0.0 release candidates](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0-rc.1) after block 3,680,355 around 15 December, and 7.1.0 and 7.3.0 have already stopped. 8.0.0 upgrades the state database to v30 one way, so back up `state/v29` first and upgrade Zaino or Zallet together with Zebra if they read its state directly. zebrad logs a warning before the cutoff (the last 4 days for 7.2.0, the last 7 days for 8.0.0), then halts with a `Zebra refuses to run` panic shortly after every start. A supervisor that restarts it (systemd, Docker `restart: always`) won't get past the halt. The [Hardened Zebra guide](/guides/hardened-zebrad) shows how to check your node's height and upgrade in place.
+
 ## Optional Configurations & Features
 
 ### Initializing Configuration File
@@ -147,6 +151,7 @@ Zebra's test suite may take over an hour to complete depending on your machine s
 - Expecting wallet RPCs from `zebrad`. Keys and balances live in [Zallet](https://github.com/zcash/zallet), a separate program.
 - Running `zebrad` alone and expecting light wallets to connect. That path needs an indexer, either lightwalletd or [Zaino](/zcash-tech/zaino).
 - Treating an unexpected resync as a fault. A database version change triggers one by design.
+- Installing once and leaving the node alone. Each release stops at its end-of-support height (see above), so plan an upgrade every few weeks.
 
 ## Related Pages
 

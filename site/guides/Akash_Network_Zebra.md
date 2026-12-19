@@ -14,7 +14,14 @@ A full Zebra node that will:
 
 -> Use 4 vCPUs, 16GB RAM, 350GB storage (mainnet) or 2 vCPUs, 8GB RAM, 50GB (testnet)
 
-The awesome-akash template now pins **Zebra 7.0.0** (never `:latest`). It enables Prometheus (`9999`) and health (`8080`) internally, JSON-RPC internally for a colocated **lightwalletd** on gRPC **9067**, and feature flags `ENABLE_METRICS` / `ENABLE_HEALTH` / `ENABLE_RPC` / `ENABLE_LIGHTWALLETD`.
+The awesome-akash template now pins **Zebra 7.0.0** (never `:latest`). **Zebra 7.0.0 halts on Mainnet** after block 3,684,728, around December 17, 2026, just before NU8 activates at block 3,685,000, and a restarted container goes straight back into the halt. Every Zebra release has such an end-of-support height, so check [Zebra's releases](https://github.com/ZcashFoundation/zebra/releases) and bump the `zebra` image line in the SDL before yours. [Zebra 8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) (December 15) is the first release that follows Mainnet through NU8 and is supported until block 3,777,123, around January 12, 2027. It moves the state database from v29 to v30 one way, so after the update the volume can't go back to 7.x. The template's lightwalletd v0.6.1 needs an update too: v0.6.3 and earlier stop syncing at NU8, because they can't parse the V7 transactions that every block carries from then on. [lightwalletd v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0) (December 16) adds NU8 support, so upgrade it before December 17. On its first start it keeps the cached blocks below the NU8 height and fetches later ones again, so no resync from scratch is needed. Change the tag and the digest together (the digest decides which image runs):
+
+```yaml
+    image: zfnd/zebra:8.0.0@sha256:f067b780eb416e7cfd0b0e36f9c84a690e396e6c6a9959431a2f479ef4564571
+    image: electriccoinco/lightwalletd:v0.7.0@sha256:7b85f1503cccbe3f20715f13252b540fe7e411f359c590f84ee93e7047edbbfe
+```
+
+For a running deployment, use **Update** with the edited SDL rather than closing the lease, so the synced volume is kept. It enables Prometheus (`9999`) and health (`8080`) internally, JSON-RPC internally for a colocated **lightwalletd** on gRPC **9067**, and feature flags `ENABLE_METRICS` / `ENABLE_HEALTH` / `ENABLE_RPC` / `ENABLE_LIGHTWALLETD`.
 
 For a faster pruned Mainnet node, see [How to run Zakura on Akash](/guides/akash-network-zakura). For a disposable Regtest dashboard, see [Thus Spoke Zakura on Akash](/guides/thus-spoke-zakura-akash).
 
