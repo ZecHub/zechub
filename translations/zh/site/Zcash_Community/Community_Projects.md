@@ -134,6 +134,10 @@ YWallet 的后继项目。支持当前的屏蔽 pool：Ironwood。
 实时非托管打赏平台，每笔打赏都会以屏蔽的 ZEC 到账。通过 NEAR Intents 支持跨链入金。  
 [访问](https://tipz.cash/)
 
+### Zecfund
+私密募款平台，由 Zcash 土耳其团队打造。组织者为自己或项目筹集 ZEC，捐赠者可从任何屏蔽钱包捐款，可选的 incoming viewing key 可让任何人验证链上捐款。捐款直接交给组织者，Zecfund 不收取手续费，每个募款活动都经过人工审核。  
+[访问](https://zecfund.me/)
+
 ### CYZE
 协作式钱包与协调平台，让多位团队成员共同管理屏蔽的 Zcash 资金。它采用 FROST 阈值签名，让群组成员可以共同授权 Orchard 交易，而无需将钱包的完全控制权交给任何单一参与者。  
 [访问](https://github.com/JustShieldMe/Cyze)

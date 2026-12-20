@@ -134,6 +134,10 @@ Gakotoku si dɔ wɔa le ɖoɖonu geɖe dzi, open-source, eye zãla ŋutɔ kpɔa 
 Fexexe ƒe platform si le live, eye asikplɔ-dzralá mele eme o; tip sia tip vaa ɖe shielded ZEC me. Ete ŋu dɔ wɔ kple cross-chain on-ramp to NEAR Intents me.  
 [Kpɔ](https://tipz.cash/)
 
+### Zecfund
+Gatrɔƒe ɣaɣla si ŋlɔ Zcash Türkiye ha la kple. Dɔwɔlaawo ƒoa ZEC ɖe wo ŋutɔ alo dɔwɔwɔ aɖe ta, ga nanaɖelaawo naa tso gakotoku ɣaɣla sia sia me, eye nukpɔsafui si wòate ŋu azã le dɔme la na ame sia ame ate ŋu ade dzesi ga nanaɖoɖowo ɖoɖonu dzi. Ga nanaɖoɖowo yina dɔwɔla la gbɔ tẽ, Zecfund meɖea adzɔ aɖeke o, eye woɖoa dzesii dɔdeasi sia sia ŋu le asi me.  
+[Kpɔ](https://zecfund.me/)
+
 ### CYZE
 Gakotoku kple dɔwɔwɔ ƒe platform si haa dɔ kple amewo, eye wòɖea mɔ na team la ƒe amewo geɖe be woakpɔ shielded Zcash ga ƒuƒoƒo. Etsɔ FROST ƒe threshold signature zã, eye wòna haewo ate ŋu ɖo mɔ na Orchard gaɖoɖowo ƒuƒo kpe ɖe wo ŋu, evɔ ame ɖeka mekpɔ gakotoku la ƒe dziɖuɖu blibo o.  
 [Kpɔ](https://github.com/JustShieldMe/Cyze)

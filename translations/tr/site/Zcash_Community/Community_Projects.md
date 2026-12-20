@@ -134,6 +134,10 @@ ZEC gönderme, alma ve takas işlemlerini destekleyen çok zincirli, açık kayn
 Her bahşişin korumalı ZEC olarak ulaştığı, canlı ve gözetimsiz bahşiş platformu. NEAR Intents aracılığıyla zincirler arası girişleri destekler.  
 [Ziyaret](https://tipz.cash/)
 
+### Zecfund
+Zcash Türkiye ekibiyle geliştirilmiş özel bağış toplama platformu. Düzenleyiciler kendileri veya bir proje için ZEC toplar, bağışçılar istedikleri korumalı cüzdandan bağış yapabilir ve isteğe bağlı bir gelen görüntüleme anahtarı herkesin bağışları zincir üstünde doğrulamasına olanak tanır. Bağışlar doğrudan düzenleyiciye gider, Zecfund ücret almaz ve her bağış kampanyası elle incelenir.  
+[Ziyaret](https://zecfund.me/)
+
 ### CYZE
 Birden fazla ekip üyesinin korumalı Zcash fonlarını birlikte yönetmesini sağlayan ortak cüzdan ve koordinasyon platformu. FROST eşik imzalarını kullanarak grupların, tek bir katılımcıya cüzdan üzerinde tam denetim vermeden Orchard işlemlerine birlikte yetki vermesini sağlar.  
 [Ziyaret](https://github.com/JustShieldMe/Cyze)

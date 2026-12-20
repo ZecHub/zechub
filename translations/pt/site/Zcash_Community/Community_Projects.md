@@ -134,6 +134,10 @@ Carteira multi-chain, open source e de autocustódia que oferece suporte ao envi
 Plataforma de gorjetas ao vivo e não custodiante, em que cada gorjeta chega como ZEC blindado. Oferece suporte a rampas de entrada cross-chain via NEAR Intents.  
 [Visite](https://tipz.cash/)
 
+### Zecfund
+Plataforma privada de arrecadação de fundos criada com a equipe Zcash da Türkiye. Os organizadores arrecadam ZEC para si mesmos ou para um projeto, os doadores contribuem de qualquer carteira blindada, e uma chave de visualização de entrada opcional permite que qualquer pessoa verifique as doações on-chain. As doações vão direto para o organizador, Zecfund não cobra nenhuma taxa, e cada campanha de arrecadação é analisada manualmente.  
+[Visite](https://zecfund.me/)
+
 ### CYZE
 Carteira colaborativa e plataforma de coordenação que permite a vários membros da equipe gerenciar conjuntamente fundos Zcash blindados. Ela usa assinaturas de limiar FROST, permitindo que grupos autorizem coletivamente transações Orchard sem conceder a um único participante controle completo sobre a carteira.  
 [Visite](https://github.com/JustShieldMe/Cyze)

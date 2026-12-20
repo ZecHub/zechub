@@ -134,6 +134,10 @@ Pochi ya minyororo mingi, huria na inayojihifadhi yenyewe, inayosaidia kutuma, k
 Jukwaa la kutoa bakshishi la moja kwa moja lisilohifadhi fedha za watumiaji, ambapo kila bakshishi huwasili kama ZEC za faragha. Linaunga mkono njia za kuingiza fedha kutoka minyororo mingine kupitia NEAR Intents.  
 [Tembelea](https://tipz.cash/)
 
+### Zecfund
+Jukwaa la kuchangisha fedha kwa faragha lililoundwa pamoja na timu ya Zcash nchini Türkiye. Waandaaji huchangisha ZEC kwa ajili yao wenyewe au mradi, wafadhili huchangia kutoka kwenye pochi yoyote ya faragha, na ufunguo wa kutazama unaoingia wa hiari humwezesha mtu yeyote kuthibitisha michango kwenye on-chain. Michango huenda moja kwa moja kwa mwandaaji, Zecfund haitozi ada, na kila uchangishaji hukaguliwa kwa mkono.  
+[Tembelea](https://zecfund.me/)
+
 ### CYZE
 Pochi ya ushirikiano na jukwaa la uratibu linalowawezesha wanachama kadhaa wa timu kusimamia pamoja fedha za Zcash za faragha. Linatumia sahihi za kiwango cha FROST, na kuwezesha vikundi kuidhinisha miamala ya Orchard kwa pamoja bila kumpa mshiriki mmoja udhibiti kamili wa pochi.  
 [Tembelea](https://github.com/JustShieldMe/Cyze)

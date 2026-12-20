@@ -134,6 +134,10 @@ Portefeuille multi-chaînes, open source et non dépositaire prenant en charge l
 Plateforme de pourboires en direct non dépositaire où chaque pourboire arrive sous forme de ZEC protégé. Prend en charge les passerelles d’entrée inter-chaînes via NEAR Intents.  
 [Visiter](https://tipz.cash/)
 
+### Zecfund
+Plateforme de collecte de fonds privée créée avec l’équipe Zcash Türkiye. Les organisateurs collectent ZEC pour eux-mêmes ou pour un projet, les donateurs peuvent contribuer depuis n’importe quel portefeuille protégé et une clé pour lecture seule entrante facultative permet à chacun de vérifier les dons on-chain. Les dons sont envoyés directement à l’organisateur, Zecfund ne facture aucuns frais et chaque collecte de fonds est examinée manuellement.  
+[Visiter](https://zecfund.me/)
+
 ### CYZE
 Portefeuille collaboratif et plateforme de coordination permettant à plusieurs membres d’une équipe de gérer ensemble des fonds Zcash protégés. Utilise des signatures à seuil FROST, permettant aux groupes d’autoriser collectivement des transactions Orchard sans confier à un seul participant le contrôle total du portefeuille.  
 [Visiter](https://github.com/JustShieldMe/Cyze)

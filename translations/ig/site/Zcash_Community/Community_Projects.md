@@ -134,6 +134,10 @@ E-akpa ego multi-chain, mepere emepe, nke onye ji ya na-achịkwa, nke na-akwado
 Usoro inye ndụmọdụ ego dị ndụ nke na-enweghị Onye nlekota, ebe ndụmọdụ ego ọ bụla na-abata dịka ZEC e chebere echebe. Ọ na-akwado ụzọ mbata cross-chain site na NEAR Intents.  
 [Gaa na ya](https://tipz.cash/)
 
+### Zecfund
+Usoro nchịkọta ego nzuzo nke ndị otu Zcash Türkiye rụrụ. Ndị na-ahazi ya na-anakọta ZEC maka onwe ha ma ọ bụ ọrụ ngo, ndị nyere onyinye na-enye site na e-akpa ego ọ bụla nke e chebere echebe, viewing key na-abata nke nhọrọ na-enyekwa onye ọ bụla ohere inyocha onyinye ndị ahụ na on-chain. Onyinye na-aga ozugbo n’aka onye haziri ya, Zecfund anaghị akwụ ụgwọ ọ bụla, a na-enyochakwa nchịkọta ego ọ bụla n’onwe ya.  
+[Gaa na ya](https://zecfund.me/)
+
 ### CYZE
 E-akpa ego na usoro nhazi ọrụ ọnụ nke na-enye ọtụtụ ndị otu ohere ijikwa ego Zcash e chebere echebe ọnụ. Ọ na-eji mbinye aka threshold FROST, na-eme ka otu nwee ike inye ikike maka Azụmahia Orchard ọnụ n'enyeghị otu onye so na ya ikike ịchịkwa e-akpa ego ahụ kpamkpam.  
 [Gaa na ya](https://github.com/JustShieldMe/Cyze)
