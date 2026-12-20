@@ -92,9 +92,10 @@ ___
 
 - Site web : [Gemini](https://gemini.com)
 - Paires : ALL/ZEC
-- Prise en charge : Transparent | Retraits protégés et unifiés, Orchard depuis novembre 2025
+- Prise en charge : Transparent | Dépôts protégés vers une adresse unifiée émise par Gemini (depuis novembre 2026) | Retraits protégés et unifiés
 - Délai de dépôt : 10 minutes
-- Ironwood : Retraits protégés pris en charge, pool non précisé
+- Ironwood : Dépôts et retraits protégés pris en charge
+___
 
 ### [HTX](https://www.htx.com)
 
