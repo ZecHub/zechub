@@ -14,7 +14,7 @@ An kafa matsayin Jagoran Tsaron Tsarin Zcash ne ta hanyar ZCG tallafin kudi don 
 
 ## ZCG Shirin Tsaro da Bayar da Rahoton Raunukan Tsaro
 
-Shirin [ZCGZCG na Tsaro da Bayar da Rahoton Raunukan Tsaro](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) ya ƙare a ranar 26 ga Mayu, 2026, tare da shirin ba da ladan gano raunin tsaro. Rahotannin da aka aika kafin ƙarewar suna nan ƙarƙashin sharuɗɗan asali. Ana ci gaba da karɓar rahotannin raunin tsaro da aka bayar da kyakkyawar niyya ta hanyoyin sirri da suka dace. Duba sanarwar ƙarewar [ZCG don ƙarin bayani](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855).
+Shirin [ZCG Tsaro da Bayar da Rahoton Raunukan Tsaro](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) ya ƙare a ranar 26 ga Mayu, 2026, tare da shirin bayar da lada kan gano raunin tsaro. Rahotannin da aka aika kafin ƙarewar suna ƙarƙashin sharuɗɗan asali. Tsarin bayar da rahoton rauni cikin gaskiya yana nan a buɗe domin rahotannin raunin tsaro ta hanyoyin sirri da suka dace. Duba sanarwar ƙarewar [ZCG don ƙarin bayani](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855).
 
 ## Sabbin Bayanai Kan Tsaro (2026)
 
