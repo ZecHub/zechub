@@ -86,6 +86,8 @@ See our Faucet page for Getting TAZ: [here](https://zechub.wiki/using-zcash/fauc
 
 If you build with an AI coding agent, [Zcash Agent Skills](/guides/zcash-agent-skills) covers Zcash Labs' zcash-skills: notes on the current stack (Zakura, Ironwood, light clients, zcash.js) that the agent reads before it writes code. Check their verified dates against the network upgrade pages.
 
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) has ZIP 320 TEX address test vectors, including the invalid inputs that parsers get wrong, with a reference codec (MIT).
+
 ## Community and events
 
 The [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) is where protocol and wallet development is discussed, and the [Zcash Community Forum](https://forum.zcashcommunity.com/) carries longer proposals and support threads.
