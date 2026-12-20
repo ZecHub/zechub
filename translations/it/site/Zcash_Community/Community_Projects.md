@@ -95,7 +95,7 @@ Portafoglio privacy open source per Zcash e Penumbra. Estensione del browser con
 [Visita](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
 
 ### ZGo
-Registro Zcash che consente a venditori e commercianti di accettare pagamenti in Zcash.  
+Zcash Registro che consente a venditori e commercianti di accettare Zcash payments.  
 [Visita](https://zgo.cash)
 
 ### Zimppy
@@ -208,6 +208,22 @@ Sito web statico incentrato sulla privacy che riunisce notizie, statistiche e co
 Interfaccia desktop in stile retro che riunisce vari strumenti e informazioni dell'ecosistema di Zcash in un'unica applicazione. Include un blockchain explorer, un visualizzatore mempool, statistiche di rete, grafici storici, informazioni sulle pool schermate, strumenti di mining, un decoder Unified Address, calcolatrice, giochi, terminale e altre utilità.  
 [Visita](https://www.zec-os.com/)
 
+### NU7 tabella di preparazione
+Quali portafogli Zcash, librerie, bridge e scambi possono inviare dopo NU7, con prove pubbliche per ogni riga. Gratuita, senza chiavi e in sola lettura, a cura di Cryppit.  
+[Visita](https://cryppit.github.io/nu7-readiness/)
+
+### Shield Receipt
+Incolla l'ID della transazione del prelievo da ZEC e l'indirizzo che hai fornito per verificare se è stato inviato alla parte trasparente o è arrivato schermato, e in quale pool. Gratuito, senza chiavi e in sola lettura, da Cryppit.  
+[Visita](https://cryppit.github.io/shield-receipt/)
+
+### Where's My ZEC
+Incolla un ID di transazione Zcash o un indirizzo per vedere dove sono finiti i fondi ZEC: THORChain scambi e rimborsi, depositi nel bridge Omni NEAR e quali exchange e portafogli possono inviare fondi a un indirizzo. Gratuito, senza chiavi e in sola lettura, a cura di Cryppit.  
+[Visita](https://cryppit.github.io/wheres-my-zec/)
+
+### Zcash Refund Helper
+Trova un deposito in ZEC o BTC nel bridge Omni di NEAR a partire dall'hash della transazione e ottieni le istruzioni per il rimborso fornite dal bridge stesso. Gratuito, senza chiavi e in sola lettura; non firma mai nulla. Di Cryppit.  
+[Visita](https://cryppit.github.io/zec-refund-helper/)
+
 ---
 
 ## Identità, nomi ed esperienza utente
@@ -272,6 +288,15 @@ Progetto open source di test delle prestazioni che valuta diversi metodi per sin
 ### AppliedZcash
 Modelli per gli sviluppatori di Zcash per creare app da note schermate, memo e chiavi, con demo live.  
 [Visita](https://appliedzcash.com/)
+
+### RoZec
+Strumenti open source (Apache-2.0) per la custodia K-of-N resistente ai computer quantistici su Zcash Testnet: ZIP 48 portafogli a soglia Revision 1, ZIP 273 transazioni trasparenti post-quantistiche, backup a chiave divisa K-of-N con esercitazioni di ripristino e un kit di verifica che controlla i vettori di test pubblicati ZIP. Ogni transazione su Testnet viene pubblicata con un link. Solo su Testnet e non sottoposto ad audit.  
+[Visita](https://jacknrose.co.uk/rozec)  
+[Forum](https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057)
+
+### zcash-tex-vectors
+ZIP 320 vettori di test per indirizzi TEX, con input validi e non validi per Mainnet, Testnet e Regtest, un codec di riferimento e una checklist per gli integratori. Licenza MIT, di Cryppit.  
+[Visita](https://github.com/cryppit/zcash-tex-vectors)
 
 ---
 

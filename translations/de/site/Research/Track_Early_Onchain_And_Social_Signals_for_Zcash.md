@@ -102,5 +102,5 @@ Zcash kann vielleicht noch nicht mit einer so großen Community wie Monero oder 
 - Shawn; leitender Moderator des Zcash Community Forum. (2025). 
 - X Platform Sentiment Analysis. (2025, Juli). Interner Datensatz. 
 - Zcash Community Hub. (2025). Community-Updates und Engagement-Statistiken. https://z.cash
-- Zcash Foundation. (2025). Veröffentlichung der Wallet Zashi 2.0. https://zcashfoundation.org/blog/
+- Zcash Foundation. (2025). Veröffentlichung der Wallet Zashi 2.0. https://zfnd.org/blog/
 - ZecHub. (2025).  ZecHub-Dashboard-Chart.

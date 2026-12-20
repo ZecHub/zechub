@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- وب‌سایت: https://swap.shieldz.cash/swap/btc-to-zec
+- توضیحات: مبادله‌های بین‌بلاک‌چینی غیرامانی به ZEC و از آن. هر قیمت پیشنهادی با NEAR Intents و Maya Protocol رقابت می‌کند و پیش از ارسال، همه مسیرها را نشان می‌دهد. بدون حساب؛ کارمزد 0.15% در قیمت پیشنهادی نمایش داده می‌شود. ZEC به یک آدرس شفاف (t1،‏ t3 یا tex1) تحویل داده می‌شود، بنابراین پس از آن آن را در کیف‌پول خودتان محافظت کنید.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - وب‌سایت: https://unpair.xyz
 - توضیحات: هر دارایی را از طریق استخر محافظت‌شدهٔ Zcash با دارایی دیگری مبادله کنید. انتخاب کنید چه کسی ZEC را میان دو گام نگه می‌دارد: یک کیف‌پول یک‌بارمصرف در مرورگر شما، سرور Unpair‏، یا کیف‌پول Zcash خودتان. بدون حساب. متن‌باز.

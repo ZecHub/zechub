@@ -58,7 +58,11 @@ Dịka ọmụmaatụ, tụlee ndepụta NFT na Solana; ọnọdụ ọhaneze ya
 ***
 
 
+<<<<<<< Updated upstream
+**[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish na-etinye Nzobe ederede na Azụmahia ọ bụla, na-echebe ozi akụ gị dị nro pụọ n'anya ọhaneze. Site na viewing key naanị maka ịgụ, ị na-anọgide na-agbaso iwu ma nọkwa n'ike nchịkwa. Iron Fish bụ blockchain decentralized layer 1, dabere na proof-of-work (PoW), nke na-eguzogide mmachi, ma ndị mmadụ nwere ike ịnweta ya n'ihu ọha. E mere ya iji kwado nkwa Nzuzo siri ike na Azụmahia ọ bụla — **Mgbawe Akụ**: Ee — [Whitepaper](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) — ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+=======
 **[Iron Fish Network](https://ironfish.network/)**: Iron Fish na-etinye Nzobe ederede na Azụmahia ọ bụla, na-echebe ozi akụ gị dị nro pụọ n'anya ọhaneze. Site na viewing key naanị maka ịgụ, ị na-anọgide na-agbaso iwu ma nọkwa n'ike nchịkwa. Iron Fish bụ blockchain decentralized layer 1, dabere na proof-of-work (PoW), nke na-eguzogide mmachi, ma ndị mmadụ nwere ike ịnweta ya n'ihu ọha. E mere ya iji kwado nkwa Nzuzo siri ike na Azụmahia ọ bụla — **Mgbawe Akụ**: Ee — [Whitepaper](https://ironfish.network/learn/whitepaper) — ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+>>>>>>> Stashed changes
 ***
 
 

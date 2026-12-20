@@ -102,5 +102,5 @@ Zcash 的社区规模或商家基础或许尚不及 Monero，但其持续的技�
 - Shawn；Zcash Community Forum 首席版主。（2025）。 
 - X 平台情绪分析。（2025 年 7 月）。内部数据集。 
 - Zcash Community Hub。（2025）。社区更新和参与统计数据。https://z.cash
-- Zcash Foundation. （2025）。Zashi 2.0 钱包发布。https://zcashfoundation.org/blog/
+- Zcash Foundation. （2025）。Zashi 2.0 钱包发布。https://zfnd.org/blog/
 - ZecHub. （2025）。ZecHub 仪表板图表。

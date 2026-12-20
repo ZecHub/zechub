@@ -58,14 +58,14 @@ Zcash nwere ọnụnọ zuru ụwa ọnụ na-arụsi ọrụ ike na X. Akaụnt
 
 ## Ebe Etiti Obodo Mpaghara
 
-- [Zcash n'asụsụ Spanish](https://zcashesp.com) - Obodo na-asụ Spanish (dịkwa na Bluesky mgbe a kwụsịrị X)
-- [Zcash Brazil](https://x.com/zcashbrazil) - Obodo Brazil
-- [Zcash Mexico](https://x.com/ZcashMx) - Obodo Mexico
-- [Zcash Turkey](https://x.com/ZcashTR) - Obodo Turkey
-- [Zcash Arabia](https://x.com/ZcashArabia) - Obodo na-asụ Arabic
-- [Zcash Nigeria](https://x.com/ZcashNigeria) - Obodo Nigeria
-- [ruZcash](https://x.com/ruZCASH) - Obodo Zcash na-asụ Russian
-- [Zcash Korea](https://x.com/zcash_korea) - Obodo Korea
+- [Zcash n'asụsụ Spanish](https://zcashesp.com) - Obodo ndị na-asụ Spanish (dịkwa na Bluesky mgbe a kwụsịrị akaụntụ ya na X)
+- [Zcash Brazil](https://x.com/zcashbrazil) - Obodo ndị Brazil
+- [Zcash Mexico](https://x.com/ZcashMx) - Obodo ndị Mexico
+- [Zcash Turkey](https://x.com/ZcashTR) - Obodo ndị Turkey
+- [Zcash Arabia](https://x.com/ZcashArabia) - Obodo ndị na-asụ Arabic
+- [Zcash Nigeria](https://x.com/ZcashNigeria) - Obodo ndị Nigeria
+- [ruZcash](https://x.com/ruZCASH) - Obodo ndị na-asụ Russian Zcash
+- [Zcash Korea](https://x.com/zcashkorea) - Obodo ndị Korea
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - South Africa na East Africa
 - [genzcash](https://x.com/genzcash) - Obodo Zcash lekwasịrị anya n'ebe ndị ntorobịa nọ
 

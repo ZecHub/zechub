@@ -16,7 +16,7 @@ IPFS内のファイルは*コンテンツアドレッシング（content-address
 
 IPFSは、コンテンツをCIDで識別されるブロックとして保存します。ファイルを追加すると、そのファイルは自分のノードに保存されますが、他のノードに自動的にコピーされるわけではありません。他の読者がファイルを取得できるように、アクセス可能なコピーをオンラインに保つか、リモートピン留め（Remote Pinning）を手配してください。詳しくは[IPFSの永続性（Persistence）](https://docs.ipfs.tech/concepts/persistence/)をご覧ください。
 
-[IPFSの紹介](https://blog.infura.io/post/an-introduction-to-ipfs)をお読みください
+[IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)をお読みください
 
 
 
@@ -24,7 +24,7 @@ IPFSは、コンテンツをCIDで識別されるブロックとして保存し�
 
 この例では、シンプルなウェブサイトを作成します。
 
-[サンプルサイト](https://squirrel.surf)
+[サンプルサイト](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **ステップ1：** ウェブデザインに不慣れな場合は、タイトル、本文、他のページ／サイトへのリンク、フッターを含むウェブサイトの主なコンテンツを作成してください。
@@ -88,7 +88,7 @@ ipfs pin ls YOUR_FOLDER_CID
 
 ## IPNS
 
-Interplanetary Naming System（IPNS）では、ウェブサイトに関連付けられたIPFS CIDを更新しても、固定リンクを提供し続けられます。これはキーとして提供されます。
+InterPlanetaryネーミングシステム（IPNS）では、ウェブサイトに関連付けられたIPFS CIDを更新しても、固定リンクを提供し続けられます。これはキーとして提供されます。
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ DNSの反映後、`https://ipfs.io/ipns/example.com/`をお試しください。
 
 [IPNSドキュメント](https://docs.ipfs.tech/concepts/ipns/)
 
-[DNSリンクのドキュメント](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

@@ -10,7 +10,7 @@
 
 * Sejak 23 September 2026, Ledger Wallet Desktop mendukung ZEC terlindungi. Satu akun Zcash memiliki saldo transparan dan saldo privat di pool Ironwood.
 * Untuk desktop saja saat ini. Dukungan mobile diumumkan sebagai "segera hadir".
-* Kamu memerlukan Nano S Plus, Nano X, Stax, atau Flex (bukan Nano S versi asli), Ledger Wallet Desktop 4.21+ dan aplikasi Zcash terbaru.
+* Kamu memerlukan Nano S Plus, Nano X, Stax atau Flex (bukan Nano S versi asli), Ledger Wallet Desktop terbaru (minimal 4.25.0) dan aplikasi Zcash 3.12.0+. Versi yang lebih lama tidak dapat menandatangani transaksi Zcash sejak NU7 (6 November 2026), dan versi aplikasi sebelum 3.12.0 tidak menerima ID cabang NU8 (NU8 aktif pada blok 3.685.000, 17 Desember 2026).
 * Klik **Aktifkan terlindungi** sekali: Ledger kamu mengekspor viewing key agar aplikasi desktop dapat menemukan dana privat kamu. Spending key tidak pernah meninggalkan perangkat.
 * Terima ke alamat privat (u1...) saat kamu bisa. Memindahkan ZEC dari saldo transparan ke saldo privat berfungsi, tetapi menghubungkan keduanya.
 * Setiap pengiriman ditinjau dan ditandatangani di layar Ledger. Periksa alamat di sana, karakter demi karakter.
@@ -32,8 +32,8 @@ Pada 23 September 2026, Ledger menambahkan dukungan terlindungi native untuk ZEC
 ## Persiapan
 
 - Perangkat Ledger yang menjalankan aplikasi Zcash: Nano S Plus, Nano X, Stax, atau Flex. Aplikasi Zcash saat ini tidak dibuat untuk Nano S versi asli.
-- Wallet Desktop Ledger versi 4.21 atau yang lebih baru, diunduh hanya dari [ledger.com](https://www.ledger.com). Panduan ini menggunakan versi 4.24.0.
-- Aplikasi Zcash terbaru di Ledger kamu (3.9.4 saat panduan ini ditulis).
+- Ledger Wallet Desktop terbaru, minimal versi 4.25.0, diunduh hanya dari [ledger.com](https://www.ledger.com). ZEC terlindungi hadir di versi 4.21, tetapi versi 4.25.0 adalah rilis pertama yang menandatangani transaksi dengan branch ID konsensus milik NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 diaktifkan pada blok 3.543.405 tanggal 6 November 2026. Versi 4.33.0 adalah rilis pertama yang signernya Zcash ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) mendukung branch ID NU8. Ledger belum menetapkan versi minimum Desktop untuk NU8, jadi perbarui ke rilis terbaru. Tangkapan layar dalam panduan ini diambil dengan versi 4.24.0.
+- Aplikasi Zcash versi 3.12.0 atau yang lebih baru di Ledger kamu. Versi 3.10.0 adalah versi pertama yang menerima branch ID konsensus milik NU7, dan versi 3.12.0 adalah versi pertama yang menerima branch ID milik NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Panduan ini ditulis dengan versi 3.9.4.
 - Sejumlah kecil ZEC untuk pengujian. Setiap langkah di bawah dilakukan di mainnet dengan 0.001 ZEC. Setiap transaksi dikenai biaya jaringan kecil (0.00015 ZEC dalam pengujian kami).
 - Frasa pemulihan 24 kata kamu tetap tersimpan di kertas. Jangan pernah mengetiknya ke komputer atau membagikannya.
 
@@ -96,7 +96,7 @@ Pada 23 September 2026, Ledger menambahkan dukungan terlindungi native untuk ZEC
 - ZEC terlindungi di Ledger saat ini hanya tersedia untuk desktop (diperiksa pada 15 Oktober 2026).
 - Saldo privat Wallet Ledger menggunakan pool Ironwood.
 - Ledger menyatakan bahwa kamu dapat membagikan akses baca-saja ke riwayat transaksi kamu dengan penasihat pajak. Siapa pun yang memiliki viewing key kamu dapat melihat riwayat terlindungi kamu, jadi bagikan hanya dengan sengaja.
-- Layar perangkat dalam panduan ini diambil menggunakan emulator Speculos milik Ledger (Nano S Plus) yang menjalankan aplikasi Zcash versi 3.9.4, terhubung ke Wallet Desktop Ledger versi 4.24.0 di mainnet Zcash. Ledger fisik menjalankan aplikasi yang sama dan menampilkan layar yang sama.
+- Layar perangkat dalam panduan ini diambil menggunakan emulator Speculos milik Ledger (Nano S Plus) yang menjalankan aplikasi Zcash versi 3.9.4, terhubung ke Wallet Desktop Ledger versi 4.24.0 di mainnet Zcash. Ledger fisik menjalankan aplikasi yang sama dan menampilkan layar yang sama. Kedua versi tersebut lebih lama daripada NU7, jadi instal versi yang tercantum di bagian Persiapan.
 
 ## Bantuan Tambahan
 
