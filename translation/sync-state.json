@@ -4582,7 +4582,7 @@
    "src_commit": "77643fa2540176b0c4f1a64214e8b6fd911d796d",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/gpt-5.6-terra+namefix",
+   "tool": "codex/gpt-5.6-terra+namefix+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -5821,7 +5821,7 @@
    "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-6-luna+srvbase",
+   "tool": "codex/gpt-6-luna+srvbase+stampfix",
    "edited": false,
    "served_hash": "sha256:9c2a5fe6b9766605d0f1dd4362212ef99f59279e34eef267e83fd417c6798f71",
    "served_slug": "zcash-tech/zallet"
@@ -6845,7 +6845,7 @@
    "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
