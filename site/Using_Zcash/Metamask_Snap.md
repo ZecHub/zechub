@@ -10,7 +10,7 @@
 
 * The ChainSafe Zcash Snap adds shielded ZEC to MetaMask on desktop (Chrome, Edge, Firefox). No separate Zcash software is needed.
 * Your Zcash keys are derived from your MetaMask recovery phrase. That one phrase now protects both your ETH and your ZEC.
-* You manage ZEC through the WebZjs wallet at webzjs.chainsafe.dev, not in MetaMask's own asset list.
+* You manage ZEC through the WebZjs wallet at webzjs.red.dev, not in MetaMask's own asset list.
 * Your account gets a unified address, so senders pay you in the most private pool they support.
 * Fund it by swapping (for example ETH to ZEC) or by withdrawing ZEC from an exchange to your shielded address.
 * Recovery: reinstall MetaMask and the Snap, then import your existing recovery phrase.
@@ -71,34 +71,17 @@ MetaMask now supports **shielded Zcash (ZEC)** via the **ChainSafe-developed Zca
 
 ---
 
-## **2. (Optional) Add Zcash Network**
+## **2. No Network to Add**
 
-In MetaMask, choose **Add Network** and enter:
+You do not need to add a Zcash network in MetaMask. MetaMask's **Add Network** form only accepts Ethereum-style (EVM) RPC endpoints and checks each one for a chain ID. Zcash has neither, so a Zcash server is rejected with "Could not fetch chain ID. Is your RPC URL correct?". The Snap and the WebZjs wallet connect to Zcash on their own.
 
-For **BNB SmartChain**;
-```markdown
--  Name: BNB Smart Chain
--  RPC URL: https://bsc-dataseed.binance.org
--  Chain ID: 56
--  Symbol: BNB
--  Block Explorer URL: https://bscscan.com
-```
-This enables network info and explorer links.
-![Add-a-custom-Net....](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
-
-For **Zcash Mainnet**;
-```markdown
-- Name: Zcash Mainnet  
-- RPC URL: https://zjs.zec.rocks 
-- Symbol: ZEC
-```
-`https://zjs.zec.rocks` is a WebZjs-compatible (gRPC-web) lightwalletd server run by [zec.rocks](https://zec.rocks) (@emersonian). For testnet, use `https://zjs.zec.rocks/testnet`. If you run the WebZjs web wallet yourself, this is the value to set as `LIGHTWALLETD_PROXY`.
+The WebZjs wallet reaches Zcash through `https://zjs.zec.rocks/mainnet`, a WebZjs-compatible (gRPC-web) lightwalletd server run by [zec.rocks](https://zec.rocks) (@emersonian). For testnet, use `https://zjs.zec.rocks/testnet`. If you run the WebZjs web wallet yourself, this is the value to set as `LIGHTWALLETD_PROXY`.
 
 ---
 
-## **3. Connect to ChainSafe WebZjs Wallet**
+## **3. Connect to the WebZjs Wallet**
 
-1. Visit [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).  
+1. Visit [webzjs.red.dev](https://webzjs.red.dev), the wallet site listed for this Snap in the MetaMask Snaps Directory. The older webzjs.chainsafe.dev site asks for a different Snap that MetaMask refuses to install ("The snap is not on the allowlist").  
 2. Click **Connect MetaMask Snap**.  
 
 ![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
@@ -149,13 +132,13 @@ For **Zcash Mainnet**;
 > Check **WebZjs** for updated balances **(MetaMask has not listed ZEC directly)** .  
 > If issues occur:
   ```
-  - Confirm you have the official ChainSafe Snap.  
+  - Confirm you have the official Snap (Zcash WebZjs Wallet, from the MetaMask Snaps Directory).  
   - Check correct network settings.  
   - Ensure correct address format.  
   - Reconnect via **Connect Snap** if needed.
   ``` 
 
-> **Security Tip:** Only install the **audited ChainSafe Snap**; review permissions before approval.
+> **Security Tip:** Only install the **audited Zcash WebZjs Wallet Snap** from the MetaMask Snaps Directory; review permissions before approval.
 
 ---
 
