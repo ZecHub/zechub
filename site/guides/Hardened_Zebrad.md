@@ -24,9 +24,9 @@
 sudo apt update && sudo apt install -y build-essential pkg-config libclang-dev clang libssl-dev protobuf-compiler
 ```
 
-## Update Rust and install latest zebrad (7.0.0 or newer)
+## Update Rust and install latest zebrad (8.0.0 or newer)
 
-NU7 activated on Mainnet at block 3,543,405. Only [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) and later follow the chain after that height, so a 6.x or older `zebrad` is stuck on the old rules. Building it needs Rust 1.91 or newer, which `rustup update` installs. If you are upgrading an existing node from Zebra 6.x, back up `/var/lib/zebrad/state/v28` first: Zebra 7 moves it to the new v29 database format on first start, and 6.x can't read it afterwards.
+NU8 activated on Mainnet at block 3,685,000 on 17 December 2026. Only [Zebra 8.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0) and later follow the chain after that height, so a 7.x or older `zebrad` is stuck on the old rules. Building it needs Rust 1.91 or newer, which `rustup update` installs. If you are upgrading an existing node from Zebra 7.x, stop `zebrad` and anything that reads its state directly (such as Zaino or Zallet), then back up `/var/lib/zebrad/state/v29`: Zebra 8 moves it to the v30 database format on first start, and 7.x can't read it afterwards. Upgrading straight from 6.x needs a full resync.
 
 ```
 rustup update
