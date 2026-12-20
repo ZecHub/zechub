@@ -5,7 +5,7 @@
   "Glossary_and_FAQs/Zcash_Library.md": "Zcash Biblioteca",
   "Glossary_and_FAQs/ZecHub_Hackathon_Builders_Guide.md": "guía para desarrolladores de hackathons de ZecHub",
   "Privacy_Tools/2FA_Hardware_Devices.md": "Dispositivos de hardware para 2FA",
-  "Privacy_Tools/Arti_Tor.md": "Arti: el cliente Tor en Rust",
+  "Privacy_Tools/Arti_Tor.md": "Cliente Arti de Tor en Rust",
   "Privacy_Tools/GrapheneOS.md": "GrapheneOS",
   "Privacy_Tools/Namada_Protocol.md": "Protocolo Namada Pro",
   "Privacy_Tools/Nym_Zcash_Anonymity.md": "Anonimato de Mixnet para Zcash",
