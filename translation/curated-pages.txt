@@ -166,6 +166,7 @@ Zcash_Tech/Pepper_Sync.md
 Zcash_Tech/Post_Quantum_Security.md
 Zcash_Tech/Private_Information_Retrieval.md
 Zcash_Tech/Project_Tachyon.md
+Zcash_Tech/Road_To_Quantum_Safe_ZEC.md
 Zcash_Tech/Sapling.md
 Zcash_Tech/Shielded_Cold_Signing.md
 Zcash_Tech/Sprout.md
