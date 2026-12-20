@@ -18,7 +18,7 @@ Why this matters. If the birthday is too late, a restored wallet shows a balance
 - Too late: payments received before it are not found and the balance looks wrong. The funds are still there; restore or rescan with an earlier height.
 - Too early: nothing is missed, the first sync just takes longer.
 - Your recovery phrase does not include it. ZODL shows it on the recovery phrase screen, Zkool calls it "Birth Height", zingo-cli takes `--birthday`, and Zallet needs a `birthday_height` to recover accounts.
-- If you don't know it, choose a height you are sure is earlier: ZODL's month-based estimate, or the height of a network upgrade from before you started.
+- If you don't know it, choose a height you are sure is earlier: ZODL's month-based estimate, the [Wallet Birthday tool](https://zechub.wiki/tools?tool=wallet-birthday) on the wiki, or the height of a network upgrade from before you started.
 
 ## Visual analogy
 
@@ -53,12 +53,14 @@ Wallets also use the birthday to decide which pools to scan. ZIP 326, which is s
 - **zingo-cli.** The `birthday` command prints it, and `recovery_info` prints the seed phrase together with the birthday and the number of accounts ([zingo-cli commands](https://github.com/zingolabs/zingolib/blob/dev/bin/cli/src/commands.rs)).
 - **Zallet.** The backup guide asks you to record, for each account, the seed fingerprint, the ZIP 32 account index, the account name and the birthday height ([Zallet book](https://zcash.github.io/zallet/guide/backup.html)).
 - **Other wallets.** Look in the backup or settings screens for "birthday", "birth height" or a block height. If your wallet shows none, write down the date you created it.
+- **Wiki tool.** The [Wallet Birthday tool](https://zechub.wiki/tools?tool=wallet-birthday) estimates a height from a date you enter.
 
 ## If you don't know it
 
 1. Find the earliest date the wallet could have received ZEC: your first withdrawal from an exchange, an old payment, or the day you installed the app.
-2. In ZODL, use **Estimate block height** during the restore and pick the year and month you started using the wallet ([ZODL support](https://support.zodl.com/article/13-recovering-your-zodl-wallet)).
-3. Otherwise, use the height of a network upgrade that happened before that date. Any block earlier than your first transaction works, and these are easy to look up:
+2. Use the [Wallet Birthday tool](https://zechub.wiki/tools?tool=wallet-birthday) on the wiki: enter the approximate date and it returns a block height.
+3. In ZODL, use **Estimate block height** during the restore and pick the year and month you started using the wallet ([ZODL support](https://support.zodl.com/article/13-recovering-your-zodl-wallet)).
+4. Otherwise, use the height of a network upgrade that happened before that date. Any block earlier than your first transaction works, and these are easy to look up:
 
 | Upgrade | Block height | Date (UTC) |
 |---|---|---|
@@ -72,7 +74,7 @@ Wallets also use the birthday to decide which pools to scan. ZIP 326, which is s
 
 The heights come from each upgrade's ZIP, and the [Network Upgrades](../start-here/network-upgrades) page lists them all. To get closer, count back from a known height: the target spacing has been 75 seconds per block since Blossom in December 2019, about 1,152 blocks a day ([ZIP 208](https://zips.z.cash/zip-0208)), and 25 seconds since NU7, about 3,456 a day ([ZIP 218](https://zips.z.cash/zip-0218)). Real block times vary, so round generously towards earlier blocks.
 
-4. If you have no idea at all, Sapling's activation height, 419,200, is early enough for the shielded funds of any wallet restored from a recovery phrase. Shielded keys derived from a seed ([ZIP 32](https://zips.z.cash/zip-0032)) start with Sapling, because the seed derivation once specified for Sprout was never used. Scanning from there takes a long time on a phone, though. zingo-cli also accepts `--birthday 0` to scan from the start of the chain, which its README describes as slow. Transparent addresses have existed since launch, and a zcashd wallet can be older than Sapling too; the Zallet book notes this when it explains how its zcashd migration picks a birthday.
+5. If you have no idea at all, Sapling's activation height, 419,200, is early enough for the shielded funds of any wallet restored from a recovery phrase. Shielded keys derived from a seed ([ZIP 32](https://zips.z.cash/zip-0032)) start with Sapling, because the seed derivation once specified for Sprout was never used. Scanning from there takes a long time on a phone, though. zingo-cli also accepts `--birthday 0` to scan from the start of the chain, which its README describes as slow. Transparent addresses have existed since launch, and a zcashd wallet can be older than Sapling too; the Zallet book notes this when it explains how its zcashd migration picks a birthday.
 
 ## Fixing a birthday that was too late
 
@@ -143,8 +145,9 @@ NU6 activated in November 2024, after your first payments, so everything receive
 - [Zkool docs: Account Manager](https://hhanh00.github.io/zkool2/guide/accounts.html) and [Edit an Account](https://hhanh00.github.io/zkool2/recipe/account.html)
 - [zingo-cli README](https://github.com/zingolabs/zingolib/blob/dev/bin/cli/README.md)
 - [Zallet book: Backup](https://zcash.github.io/zallet/guide/backup.html) and [Migrating a zcashd wallet](https://zcash.github.io/zallet/cli/migrate-zcashd-wallet.html)
-- [`AccountBirthday` in zcash_client_backend](https://docs.rs/zcash_client_backend/latest/zcash_client_backend/data_api/struct.AccountBirthday.html)
+- [`AccountBirthday`](https://docs.rs/zcash_client_backend/latest/zcash_client_backend/data_api/struct.AccountBirthday.html) in zcash_client_backend
 - Activation heights: [ZIP 205](https://zips.z.cash/zip-0205), [ZIP 251](https://zips.z.cash/zip-0251), [ZIP 252](https://zips.z.cash/zip-0252), [ZIP 253](https://zips.z.cash/zip-0253), [ZIP 255](https://zips.z.cash/zip-0255), [ZIP 258](https://zips.z.cash/zip-0258), [ZIP 259](https://zips.z.cash/zip-0259)
+- [Wallet Birthday tool](https://zechub.wiki/tools?tool=wallet-birthday) on the ZecHub wiki
 
 ### See also
 
@@ -159,3 +162,5 @@ NU6 activated in November 2024, after your first payments, so everything receive
 [Network Upgrades](../start-here/network-upgrades)
 
 [Wallets](../using-zcash/wallets)
+
+[Wallet Birthday tool](https://zechub.wiki/tools?tool=wallet-birthday)
