@@ -8,11 +8,11 @@
 
 ## Resumen [TL;DR]
 
-* Desde el 23 de septiembre de 2026, Ledger Wallet Desktop admite ZEC blindado [shielded]. Una cuenta de Zcash tiene un saldo transparente [transparent] y un saldo privado [private] en el pool Ironwood.
+* Desde el 23 de septiembre de 2026, Ledger Wallet Desktop admite ZEC blindado. Una cuenta de Zcash tiene un saldo transparente y un saldo privado en el pool Ironwood.
 * Solo para escritorio por ahora. El soporte móvil se anuncia como «próximamente».
-* Necesitas un Nano S Plus, Nano X, Stax o Flex (no el Nano S original), Ledger Wallet Desktop 4.21+ y la aplicación Zcash más reciente.
-* Haz clic una vez en **Activar blindado** [Enable shielded]: tu Ledger exporta una clave de visualización [viewing key] para que la aplicación de escritorio pueda encontrar tus fondos privados. Las claves de gasto [spending keys] nunca salen del dispositivo.
-* Recibe en la dirección privada [private address] (u1...) cuando puedas. Mover ZEC de tu saldo transparente a privado funciona, pero vincula ambos.
+* Necesitas un Nano S Plus, Nano X, Stax o Flex (no el Nano S original), la versión más reciente de Ledger Wallet Desktop (al menos 4.25.0) y la aplicación Zcash 3.12.0 o posterior. Las versiones anteriores no pueden firmar transacciones Zcash desde NU7 (6 de noviembre de 2026), y las versiones de la aplicación anteriores a la 3.12.0 no aceptan el ID de rama NU8 (NU8 se activa en el bloque 3,685,000, el 17 de diciembre de 2026).
+* Haz clic una vez en **Activar blindado**: tu Ledger exporta una clave de visualización para que la aplicación de escritorio pueda encontrar tus fondos privados. Las claves de gasto nunca salen del dispositivo.
+* Recibe en la dirección privada (u1...) cuando puedas. Mover ZEC de tu saldo transparente al privado funciona, pero vincula ambos.
 * Cada envío se revisa y firma en la pantalla de Ledger. Verifica las direcciones allí, carácter por carácter.
 
 ## Explicación fundamental [Core Explanation]
@@ -32,9 +32,9 @@ El 23 de septiembre de 2026, Ledger añadió ZEC blindado nativo a Ledger Wallet
 ## Preparación
 
 - Un dispositivo Ledger que ejecute la aplicación Zcash: Nano S Plus, Nano X, Stax o Flex. La aplicación actual de Zcash no está diseñada para el Nano S original.
-- Ledger Wallet Desktop 4.21 o posterior, descargado únicamente desde [ledger.com](https://www.ledger.com). Esta guía utilizó la versión 4.24.0.
-- La versión más reciente de la aplicación Zcash en tu Ledger (3.9.4 cuando se escribió esta guía).
-- Una pequeña cantidad de ZEC para realizar pruebas. Todos los pasos siguientes se realizaron en mainnet con 0,001 ZEC. Cada transacción cuesta una pequeña tarifa [fee] de red (0,00015 ZEC en nuestra prueba).
+- La versión más reciente de Ledger Wallet Desktop, como mínimo la 4.25.0, descargada únicamente desde [ledger.com](https://www.ledger.com). ZEC blindado llegó en la versión 4.21, pero la 4.25.0 es la primera que firma usando el ID de rama de consenso de NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 se activó en el bloque 3.543.405 el 6 de noviembre de 2026. La versión 4.33.0 es la primera cuyo firmante Zcash ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) admite el ID de rama de NU8. Ledger no ha publicado una versión mínima de Desktop para NU8, así que actualiza a la versión más reciente. Las capturas de pantalla de esta guía se hicieron con la versión 4.24.0.
+- La aplicación Zcash 3.12.0 o posterior en tu Ledger. La versión 3.10.0 fue la primera que aceptó el ID de rama de consenso de NU7, y la 3.12.0 es la primera que acepta el de NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Esta guía se escribió con la versión 3.9.4.
+- Una pequeña cantidad de ZEC para hacer pruebas. Todos los pasos siguientes se realizaron en mainnet con 0,001 ZEC. Cada transacción cuesta una pequeña tarifa de red (0,00015 ZEC en nuestra prueba).
 - Tu frase de recuperación de 24 palabras debe permanecer en papel. Nunca la escribas en una computadora ni la compartas.
 
 ## Guía paso a paso (Ledger Wallet Desktop)
@@ -95,8 +95,8 @@ El 23 de septiembre de 2026, Ledger añadió ZEC blindado nativo a Ledger Wallet
 
 - ZEC blindado en Ledger solo está disponible para escritorio por ahora (verificado el 15 de octubre de 2026).
 - El saldo privado de Ledger Wallet utiliza el pool de Ironwood.
-- Ledger indica que puedes compartir acceso de solo lectura a tu historial de transacciones con un asesor fiscal. Cualquier persona con tu clave de visualización puede ver tu historial blindado, así que compártela solo de forma intencionada.
-- Las pantallas del dispositivo de esta guía se capturaron con el emulador Speculos de Ledger (Nano S Plus), ejecutando la aplicación Zcash 3.9.4, conectada a Ledger Wallet Desktop 4.24.0 en la mainnet de Zcash. Un Ledger físico ejecuta la misma aplicación y muestra las mismas pantallas.
+- Ledger indica que puedes compartir acceso de solo lectura a tu historial de transacciones con un asesor fiscal. Cualquier persona con tus claves de visualización puede ver tu historial blindado, así que compártelo solo de forma intencionada.
+- Las pantallas del dispositivo de esta guía se capturaron con el emulador Speculos de Ledger (Nano S Plus), ejecutando la aplicación Zcash 3.9.4, conectada a Ledger Wallet Desktop 4.24.0 en la mainnet de Zcash. Un Ledger físico ejecuta la misma aplicación y muestra las mismas pantallas. Ambas versiones son anteriores a NU7, así que instala las versiones indicadas en «Preparación».
 
 ## Ayuda adicional
 

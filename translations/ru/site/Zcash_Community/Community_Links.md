@@ -65,7 +65,7 @@ Zcash имеет активное глобальное присутствие в
 - [Zcash Arabia](https://x.com/ZcashArabia) - Арабоязычное сообщество
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Нигерийское сообщество
 - [ruZcash](https://x.com/ruZCASH) - Русскоязычное сообщество Zcash
-- [Zcash Korea](https://x.com/zcash_korea) - Корейское сообщество
+- [Zcash Korea](https://x.com/zcashkorea) - Корейское сообщество
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Южная Африка и Восточная Африка
 - [genzcash](https://x.com/genzcash) - Молодёжное сообщество Zcash
 

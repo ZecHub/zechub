@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Sito web: https://swap.shieldz.cash/swap/btc-to-zec
+- Descrizione: Scambi cross-chain non-custodial (senza custodia di terzi) in entrata e in uscita da ZEC. Ogni preventivo mette in competizione NEAR Intents e Maya Protocol e mostra tutti i percorsi prima dell'invio. Nessun account; la commissione dello 0,15% è indicata nel preventivo. ZEC viene inviato a un indirizzo trasparente (t1, t3 o tex1), quindi schermalo nel tuo portafoglio in seguito.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Sito web: https://unpair.xyz
 - Descrizione: Scambia qualsiasi asset con un altro attraverso la pool schermata di Zcash. Scegli chi detiene ZEC tra i due passaggi: un portafoglio monouso nel tuo browser, il server di Unpair oppure il tuo portafoglio Zcash. Nessun account. Open source.

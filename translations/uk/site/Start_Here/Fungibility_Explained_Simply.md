@@ -81,7 +81,7 @@ ZEC, придбаний на біржі, часто надходить на пр
 
 ## Ресурси
 
-- [Miller проти Рейса (1758) 1 Burr 452, виклад справи](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller проти Рейса (1758) 1 Burr 452, судове рішення](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Хтось тролить знаменитостей, надсилаючи ETH із Tornado Cash (серпень 2022 року)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave каже, що цензура ончейн-адрес гаманців вимагала б консенсусу DAO (серпень 2022 року)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [Міністерство фінансів США: Tornado вилучення ](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc) Cash зі списку санкцій (березень 2025 року)

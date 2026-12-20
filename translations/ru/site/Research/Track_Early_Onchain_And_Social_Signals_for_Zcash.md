@@ -94,13 +94,13 @@ Zcash, возможно, пока не может похвастаться со�
 
 
 # Ссылки
-- Blockchair. (2025). Данные о защищённых транзакциях Zcash. https://blockchair.com/zcash/charts/shielded-supply
-- Coin Metrics. (2025). Метрики сетевых данных Zcash. https://coinmetrics.io/
-- Cointelegraph. (2024). Dash больше не является privacy coin в условиях меняющегося регулирования. https://cointelegraph.com/news/dash-no-longer-privacy-coin
-- Electric Coin Company. (2025). Примечания к релизу Zcash 6.2.0. https://electriccoin.co/blog/
-- Messari. (2025). Панель Messari ZEC. https://messari.io/asset/zcash
+- Blockchair. (2025). Zcash данные о защищённых транзакциях. https://blockchair.com/zcash/charts/shielded-supply
+- Coin Metrics. (2025). Zcash метрики сетевых данных. https://coinmetrics.io/
+- Cointelegraph. (2024). Dash больше не является монетой, обеспечивающей приватность, в условиях меняющегося регулирования. https://cointelegraph.com/news/dash-no-longer-privacy-coin
+- Electric Coin Company. (2025). Примечания к выпуску Zcash 6.2.0. https://electriccoin.co/blog/
+- Messari. (2025). Messari ZEC панель статистики. https://messari.io/asset/zcash
 - Shawn; ведущий модератор Zcash Community Forum. (2025). 
 - Анализ настроений на платформе X. (2025, июль). Внутренний набор данных. 
 - Zcash Community Hub. (2025). Обновления сообщества и статистика вовлечённости. https://z.cash
-- Zcash Foundation. (2025). Выпуск кошелька Zashi 2.0. https://zcashfoundation.org/blog/
-- ZecHub. (2025).  График панели ZecHub.
+- Zcash Foundation. (2025). Zashi выпуск кошелька 2.0. https://zfnd.org/blog/
+- ZecHub. (2025).  ZecHub график панели статистики.
