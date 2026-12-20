@@ -424,3 +424,8 @@ ZecHub's
 # full-ha window (2026-12-05): lowercase variant of protected "Zcash Payment"
 Zcash payment
 Zcash payments
+
+# Antonio: not a brand - it rides in from "San Antonio de los Altos"
+# (Venezuela), the location of a ZEC-accepting merchant on Top_10_Places.
+# City name, not a product. Left unprotected by decision on 2026-12-20.
+Antonio
