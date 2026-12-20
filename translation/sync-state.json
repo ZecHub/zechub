@@ -29709,7 +29709,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Using_Zcash/Testnet.md": {

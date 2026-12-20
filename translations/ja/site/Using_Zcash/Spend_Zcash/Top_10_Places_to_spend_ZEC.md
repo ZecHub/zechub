@@ -174,6 +174,10 @@ u154h5wxyqf5lr4hdraqzc2n8x8398x6u95km2z7ryx8k5tdpjym59xqvlz54kq6pd96q5xrsxrmtcpl
 
 ---
 
+**[コンピューターサービス]**
+
+---
+
 1. **Meile dVPN** | Sentinelネットワーク上の分散型VPN
 
 Meileは、Sentinelネットワーク上で動作するMathNodesチームのdVPNクライアントです。このネットワークでは、単一企業ではなくコミュニティメンバーがノードを運営しています。サブスクリプションプランはアプリ内で支払われ、シールドされたZECの支払いはBTCPayを通じて処理されます。モバイルクライアントに加え、Windows、macOS、Linux向けのビルドも利用できます。
