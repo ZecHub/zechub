@@ -134,6 +134,10 @@ Multi-chain, open-source, self-custodial wallet that supports sending, receiving
 Live non-custodial tipping platform where every tip arrives as shielded ZEC. Supports cross-chain on-ramps via NEAR Intents.  
 [Visit](https://tipz.cash/)
 
+### Zecfund
+Private fundraising platform built with the Zcash Türkiye team. Organizers raise ZEC for themselves or a project, donors give from any shielded wallet, and an optional incoming viewing key lets anyone verify the donations on-chain. Donations go straight to the organizer, Zecfund charges no fee, and every fundraiser is reviewed by hand.  
+[Visit](https://zecfund.me/)
+
 ### CYZE
 A collaborative wallet and coordination platform that allows multiple team members to manage shielded Zcash funds together. It uses FROST threshold signatures, enabling groups to authorize Orchard transactions collectively without giving a single participant complete control over the wallet.  
 [Visit](https://github.com/JustShieldMe/Cyze)
