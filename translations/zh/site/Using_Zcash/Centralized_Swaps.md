@@ -150,3 +150,12 @@ ___
 
 - 网站：https://ghostswap.io/zcash-exchange/
 - 描述：使用 ZEC 兑换 1,600+ 种币，包括 BTC、ETH、USDT 和 XMR。发起兑换无需账户、邮箱或上传身份证件，币会直接转入你自己的钱包。一种 Tor onion 镜像可用。
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- 网站：https://zcashswap.app/
+- 描述：在 60 多个网络上兑换 600 多种代币，例如 BTC、ETH、SOL、USDT、USDC 和 XMR，兑换成 ZEC 或从 ZEC 兑换，免 KYC 且无需账户。从任意钱包发送到一次性存款地址；ZEC 通常会在 1 到 20 分钟内到达你自己的透明（t1）地址。AI 代理可以通过其 MCP 服务器执行相同的兑换。

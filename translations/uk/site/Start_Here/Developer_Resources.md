@@ -15,7 +15,7 @@
 |:--|:--|:--|
 | Повний вузол | Zebra або Zakura | [Книга Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Гаманець для повного вузла | Zallet, у бета-версії | [Книга Zallet](https://zcash.github.io/zallet/) |
-| Сервер легких гаманців | Zaino або lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Сервери легких гаманців | Кілька варіантів | [Сторінка Lightwallet](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Бібліотеки гаманців | Крейт librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
 | Мобільні пристрої | Android та SDK для iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Специфікація | Специфікація протоколу та ZIP | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ zcashd постачалася разом із вузлом і мала вбуд�
 
 ## Тестова мережа
 
-Тестова мережа — це окремий ланцюг із монетами, які не мають вартості й називаються TAZ. І Zebra, і Zakura можуть працювати в ній, а в [посібнику з тестової мережі](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) описано конфігурацію вузла.
+Тестова мережа — це окремий ланцюг із монетами, які не мають вартості й називаються TAZ. І Zebra, і Zakura можуть працювати в ній, а в [посібнику з тестової мережі](https://zechub.wiki/using-zcash/testnet) описано конфігурацію вузла.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) — робочий оглядач блоків тестової мережі; відповідник для основної мережі доступний за адресою [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) — робочий оглядач блоків тестової мережі від ZecBlock (раніше CipherScan), з відповідником для основної мережі за адресою [zecblock.com](https://zecblock.com/). Його [REST API](https://api.testnet.cipherscan.app/api/blocks) тестової мережі та lightwalletd кінцева точка`lightwalletd.testnet.cipherscan.app:443` ([ZecBlock файл README](https://github.com/Kenbak/zecblock#testnet)) наведені.
 
-Отримати TAZ — найскладніше, оскільки криптокрани, на які посилалися старіші документи, перестали відповідати. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) — криптокран, яким керує спільнота. Він працює на "власному вузлі, гаманці та майнері", надає "захищені крапельні виплати z2z" і обмежує запити за допомогою "доказу роботи в браузері замість сервісу CAPTCHA". Його код відкритий за ліцензією MIT. Якщо він недоступний, запитайте в Zcash R&D Discord — саме це пропонує документація Zcash.
-
-## Загальна документація
-
-Документація [Zcash](https://zcash.readthedocs.io/en/latest/) досі є найширшим окремим джерелом інформації про концепції протоколу, інтеграцію та майнінг. Читайте її уважно. Її версії прив’язані до zcashd, тому деякі її розділи описують вузол, який більше не працює, тоді як розділи про протокол і легкі клієнти залишаються корисними. [Модель загроз для застосунків-гаманців Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html), яку наведено там, варто прочитати, перш ніж розробляти будь-що, що взаємодіє з приватними даними користувачів.
-
-Якщо ви лише знайомитеся з блокчейнами загалом, зазвичай рекомендують [Освоєння Bitcoin](https://github.com/bitcoinbook/bitcoinbook) для вивчення спільних основ; книжку можна безкоштовно прочитати повністю. У ній не розглянуто захищені транзакції.
+Дивіться нашу сторінку "Криптокран", щоб отримати TAZ: [тут](https://zechub.wiki/using-zcash/faucets)
 
 ## Інші інструменти, про які згадували розробники
 
 [Arti](https://docs.rs/arti/latest/arti/) — це реалізація Rust для Tor, яку zcash_client_backend використовує для маршрутизації трафіку гаманця. [Tailscale](https://github.com/tailscale/tailscale) згадують у контексті підключення до вузла, який ви запускаєте самостійно. [warp2](https://github.com/hhanh00/warp2) — реалізація швидкої синхронізації від Hanh, хоча її не оновлювали з 2023 року.
 
 Якщо ви пишете код за допомогою AI-агента для програмування, [Zcash Навички агентів](/guides/zcash-agent-skills) містять Zcash Labs' zcash-skills: нотатки про поточний стек (Zakura, Ironwood, легкі клієнти, zcash.js), які агент читає перед написанням коду. Звіряйте дати перевірки з датами на сторінках оновлень мережі.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) містить ZIP 320 тестових векторів адрес TEX, зокрема некоректні вхідні дані, які парсери обробляють неправильно, з еталонним кодеком (MIT).
 
 ## Спільнота та події
 
@@ -106,4 +102,4 @@ zcashd постачалася разом із вузлом і мала вбуд�
 
 Якщо хочете додати ресурс або помітите, що щось тут застаріло, створіть issue або pull request. Команди не завжди мають змогу підтримувати все в актуальному стані, тож повідомлення про виявлені вами проблеми допомагає спрямувати роботу над посібниками.
 
-**Оновлено востаннє:** серпень 2026
+**Останнє оновлення:** грудень 2026 року

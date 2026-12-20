@@ -14,7 +14,7 @@ An kafa matsayin Jagoran Tsaron Tsarin Zcash ne ta hanyar ZCG tallafin kudi don 
 
 ## ZCG Shirin Tsaro da Bayar da Rahoton Raunukan Tsaro
 
-Shirin [ZCGShirin Tsaro da Bayar da Rahoton Raunukan Tsaro](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) yana samar da tsari don sanar da juna cikin tsari game da raunin tsaro a faɗin tsarin Zcash.
+Shirin [ZCG na Tsaro da Bayar da Rahoton Raunukan Tsaro](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) ya rufe a ranar 26 ga Mayu, 2026, tare da shirin bayar da lada kan gano raunin tsaro. Rahotannin da aka aika kafin rufewar suna ƙarƙashin sharuɗɗan asali. Tsarin bayar da rahoton rauni cikin gaskiya yana nan a buɗe domin rahotannin raunin tsaro cikin kyakkyawar niyya ta hanyoyin sirri da suka dace. Duba sanarwar rufewar [ZCG](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) don ƙarin bayani.
 
 ## Sabbin Bayanai Kan Tsaro (2026)
 
@@ -31,7 +31,7 @@ Electric Coin Company da Zcash Foundation duka suna bin wannan [ma'aunin](https:
 
 ## Albarkatun Tsaro
 
-- [ZcashShawarwarin Tsaro](https://github.com/zcash/zcash/security/advisories)
-- [ZebraShawarwarin Tsaro](https://github.com/ZcashFoundation/zebra/security/advisories)
+- [Zcash Shawarwarin Tsaro](https://github.com/zcash/zcash/security/advisories)
+- [Zebra Shawarwarin Tsaro](https://github.com/ZcashFoundation/zebra/security/advisories)
 - [Bayar da Rahoton Raunin Tsaro a zcash/zcash](https://github.com/zcash/zcash/security/policy)
 - [Bayar da Rahoton Raunin Tsaro ga ZF](https://github.com/ZcashFoundation/zebra/security/policy)

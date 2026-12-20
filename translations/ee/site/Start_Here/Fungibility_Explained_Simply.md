@@ -81,7 +81,7 @@ ZEC si wòɖle le gatrɔƒe la me tsɔna vaa gaɖoƒe ƒe dzesi si nuwo ƒe ʋu�
 
 ## Nunya ƒe akɔnta
 
-- [Miller v Race (1758) 1 Burr 452, nyatakakadzraɖo le nyatakaka la ŋu](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller v Race (1758) 1 Burr 452, ʋɔnudrɔ̃ŋ](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Ame aɖe le nu wɔm na amedzrogbɔgblɔlawo be yema ETH tso Tornado Cash me (Aug 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave gblɔ be ɖoɖonu dzi gakotoku ƒe gaɖoƒe ƒe dzesi ƒe ŋuɖoɖo biae be DAO na gbegbɔgblɔ ɖi (Aug 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [U.S. Treasury: Tornado Cash ƒe ŋkɔɖeɖe ɖa tso list me (Mar 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)

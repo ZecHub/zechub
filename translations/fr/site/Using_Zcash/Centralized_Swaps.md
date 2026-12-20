@@ -150,3 +150,12 @@ ___
 
 - Site web : https://ghostswap.io/zcash-exchange/
 - Description : Échangez ZEC contre plus de 1,600 jetons, notamment BTC, ETH, USDT et XMR. Aucun compte, aucune adresse e-mail ni pièce d’identité à fournir pour commencer un échange, et les jetons sont envoyés directement vers votre propre portefeuille. Un miroir onion Tor est disponible.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Site Web : https://zcashswap.app/
+- Description : Échangez plus de 600 pièces sur plus de 60 réseaux, comme BTC, ETH, SOL, USDT, USDC et XMR, vers ZEC ou depuis ZEC, sans KYC ni compte. Envoyez des fonds depuis n’importe quel portefeuille vers une adresse de dépôt à usage unique ; ZEC arrive à votre propre adresse transparente (t1), généralement en 1 à 20 minutes. Les agents IA peuvent effectuer les mêmes échanges via son serveur MCP.

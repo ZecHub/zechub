@@ -30,6 +30,10 @@ const OUT_MD = arg("markdown", "link-health.md");
 const ROOT = arg("root", "site");
 const OFFLINE = argv.includes("--offline");
 const CONCURRENCY = Number(arg("concurrency", "8"));
+if (!Number.isSafeInteger(CONCURRENCY) || CONCURRENCY <= 0) {
+  console.error("Error: --concurrency must be a positive safe integer.");
+  process.exit(1);
+}
 const TIMEOUT_MS = 15000;
 const ALLOWLIST_PATH = "link-health/allowlist.txt";
 
@@ -308,8 +312,9 @@ async function checkExternal(url) {
 
   try {
     let r = await attempt("HEAD");
-    // Plenty of hosts refuse HEAD; confirm with GET before calling it broken.
-    if (r.status === 405 || r.status === 403 || r.status === 501) r = await attempt("GET");
+    // Some hosts (including Bluesky profile pages) return 404 to HEAD but serve the page on GET.
+    // Confirm those and explicit HEAD refusals before classifying the link.
+    if ([403, 404, 405, 501].includes(r.status)) r = await attempt("GET");
 
     if (r.status >= 200 && r.status < 300) return { state: "ok", status: r.status };
     if (r.status >= 300 && r.status < 400) {

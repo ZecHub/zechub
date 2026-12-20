@@ -16,7 +16,7 @@ Dateien in IPFS werden mittels *content-addressing* adressiert, was bedeutet, da
 
 IPFS speichert Inhalte als Blöcke, die durch CIDs identifiziert werden. Wenn du eine Datei hinzufügst, wird sie auf deinem Knoten gespeichert; sie wird nicht automatisch auf andere Knoten kopiert. Halte eine erreichbare Kopie online oder richte Remote-Pinning ein, damit andere Leser sie abrufen können. Siehe [IPFS-Persistenz](https://docs.ipfs.tech/concepts/persistence/).
 
-Lies [Eine Einführung in IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Lies [Eine Einführung in IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Lies [Eine Einführung in IPFS](https://blog.infura.io/post/an-introduction-to-i
 
 Für dieses Beispiel erstellen wir eine einfache Website.
 
-[Beispiel-Website](https://squirrel.surf)
+[Beispiel-Website](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Schritt 1:** Wenn du mit Webdesign nicht vertraut bist, schreibe den Hauptinhalt für deine Website, einschließlich Titel, Haupttext, mit Links zu anderen Seiten/der Website und Fußzeilen.
@@ -88,7 +88,7 @@ In unserem Fall ist die CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS
 
-Interplanetary Naming System (IPNS) ermöglicht es dir, die mit deiner Website verknüpften IPFS-CIDs zu aktualisieren und dennoch einen statischen Link bereitzustellen. Es wird als Schlüssel bereitgestellt.
+InterPlanetary Naming System (IPNS) ermöglicht es dir, die mit deiner Website verknüpften IPFS-CIDs zu aktualisieren und dennoch einen statischen Link bereitzustellen. Es wird als Schlüssel bereitgestellt.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ Glückwunsch! Du hast eine zensurresistente Website eingerichtet.
 
 [IPNS-Dokumentation](https://docs.ipfs.tech/concepts/ipns/)
 
-[DNS-Link-Dokumentation](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

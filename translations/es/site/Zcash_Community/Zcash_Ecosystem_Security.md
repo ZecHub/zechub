@@ -14,7 +14,7 @@ El cargo de Responsable de Seguridad del Ecosistema de Zcash se estableció medi
 
 ## Iniciativa de Seguridad y Divulgación de Vulnerabilidades de ZCG
 
-La [ZCG Iniciativa de Seguridad y Divulgación de Vulnerabilidades](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) proporciona un marco para la divulgación coordinada de vulnerabilidades de seguridad en todo el ecosistema de Zcash.
+La [ZCG Iniciativa de Seguridad y Divulgación de Vulnerabilidades](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) cerró el 26 de mayo de 2026, junto con su programa de recompensas por vulnerabilidades. Los informes enviados antes del cierre siguen sujetos a las condiciones originales. El proceso de divulgación responsable sigue abierto para recibir informes de vulnerabilidades de buena fe a través de los canales privados adecuados. Consulta el [ZCGanuncio de cierre de](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) para obtener más información.
 
 ## Actualizaciones recientes de seguridad (2026)
 

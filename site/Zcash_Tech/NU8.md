@@ -90,7 +90,7 @@ Old coins stay spendable, so there is no need to rush.
 
 ### If you build a wallet
 
-Stage one: add the NU8 branch ID, and learn the activation height from several independent sources, for example two out of three. Stage two, after the final specs: receiving on the new addresses, balances, signing, Ledger and Keystone firmware, migration tools and protection against reusing one-time keys.
+NU8 is active on Mainnet, so the branch ID and the activation height are fixed. Add support for receiving on the new addresses, balances, signing, Ledger and Keystone firmware, migration tools and protection against reusing one-time keys.
 
 ### If you run a node
 
@@ -102,7 +102,7 @@ NU8 has been active since block 3,685,000. Node releases without NU8 Mainnet sup
 
 ### If you run an exchange or a mining pool
 
-Block rewards can no longer be paid to Sapling, and shielding new coins into Sapling stops working. Plan for Ironwood or transparent payout addresses and for the new address type once the specs are final.
+Block rewards can no longer be paid to Sapling, and shielding new coins into Sapling stops working. Plan for Ironwood or transparent payout addresses and for the new address type.
 
 <br/>
 

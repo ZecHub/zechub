@@ -91,9 +91,9 @@ ___
 
 - Web sitesi: [Gemini](https://gemini.com)
 - İşlem çiftleri: ALL/ZEC
-- Desteklenenler: Şeffaf | Korumalı ve birleşik çekimler, Kasım 2025'ten beri Orchard
+- Desteklenenler: Şeffaf | Gemini tarafından verilen bir Birleşik Adrese (Unified Address) korumalı yatırma (Kasım 2026'dan beri) | Korumalı ve birleşik çekimler
 - Yatırma süresi: 10 dakika
-- Ironwood: Korumalı çekimler destekleniyor, havuz belirtilmemiş
+- Ironwood: Korumalı yatırma ve çekimler destekleniyor
 
 ### [HTX](https://www.htx.com)
 

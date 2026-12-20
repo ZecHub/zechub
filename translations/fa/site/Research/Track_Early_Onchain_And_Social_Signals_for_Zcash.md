@@ -101,6 +101,6 @@ Zcash شاید هنوز نتواند به کامیونیتی‌ای به بزر�
 - Messari. (2025). داشبورد Messari ZEC. https://messari.io/asset/zcash
 - Shawn؛ مدیر ارشد انجمن کامیونیتی Zcash. (2025). 
 - تحلیل احساسات پلتفرم X. (2025‏، جولای). مجموعه‌داده‌ی داخلی. 
-- Community Hub Zcash. (2025). به‌روزرسانی‌های کامیونیتی و آمار تعامل. https://z.cash
-- Zcash Foundation. (2025). انتشار کیف‌پول Zashi 2.0. https://zcashfoundation.org/blog/
+- Zcash Community Hub. (2025). به‌روزرسانی‌های کامیونیتی و آمار تعامل. https://z.cash
+- Zcash Foundation. (2025). انتشار کیف‌پول Zashi 2.0. https://zfnd.org/blog/
 - ZecHub. (2025).  نمودار داشبورد ZecHub.

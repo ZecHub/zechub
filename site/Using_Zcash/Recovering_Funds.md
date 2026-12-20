@@ -138,7 +138,7 @@ Least Authority [audited](https://argos.sovright.com/assets/least-authority-argo
 
 1. Open Argos and choose **I have my 24-word seed phrase**. A seed recovery does not need a wallet file.
 2. Paste the phrase and click **Validate seed**. If it says the seed is valid, continue.
-3. Enter a **birthday block height**, or the closest estimate of when the wallet was created. An earlier height is slower but safer than guessing too late.
+3. Enter a [**birthday block height**](../using-zcash/wallet-birthday-height), or the closest estimate of when the wallet was created. An earlier height is slower but safer than guessing too late.
 4. Under the server controls, use the current-server preset, or enter lightwalletd URLs. Comma-separated URLs are tried in order. Public examples:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
@@ -208,3 +208,5 @@ If you already have Zcash recovery material from YWallet, restore it in Zkool us
 - [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - public lightwalletd endpoints Argos can use
 - [Argos user guide](https://argos.sovright.com/guide.html) - official walkthrough from Sovright
 - [Naomi Brockwell on recovery tools](https://x.com/naomibrockwell/status/2079146521405333526) - Argos walkthrough and a note on professional recovery
+- [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) - trace a ZEC transaction through a THORChain swap or the NEAR Omni bridge (free, keyless, read-only)
+- [Zcash Refund Helper](https://cryppit.github.io/zec-refund-helper/) - the NEAR Omni bridge's own refund steps for a ZEC deposit it never credited (free, keyless, read-only)

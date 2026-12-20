@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- 웹사이트: https://swap.shieldz.cash/swap/btc-to-zec
+- 설명: 커스터디 없이 ZEC을 오가며 크로스체인 스왑을 할 수 있습니다. 각 견적은 NEAR Intents 및 Maya Protocol과 경쟁하며, 전송하기 전에 모든 경로를 보여 줍니다. 계정이 필요 없으며, 견적에 0.15% 수수료가 표시됩니다. ZEC은 투명 주소(t1, t3 또는 tex1)로 전달되므로, 이후 자신의 지갑에서 거래정보를 보호하세요.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - 웹사이트: https://unpair.xyz
 - 설명: Zcash의 거래정보 보호 구역을 통해 어떤 자산(asset)이든 다른 자산으로 스왑(swap)하세요. 두 홉(hop) 사이에서 ZEC을 보관할 주체를 선택하세요: 브라우저의 일회용 지갑, Unpair의 서버 또는 자신의 Zcash 지갑입니다. 계정(account)이 필요 없습니다. 오픈 소스(open source)입니다.

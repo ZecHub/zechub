@@ -94,10 +94,9 @@ ___
 
 - Gidan yanar gizo: [Gemini](https://gemini.com)
 - Ma'aurata: ALL/ZEC
-- Yana goyon bayan: Bayyane ga jama'a | Cire kuɗi zuwa masu kariya ta sirri da haɗaɗɗun adireshoshi, Orchard tun Nuwamba 2025
+- Yana goyon bayan: Bayyane ga jama'a | Ajiya zuwa adireshin karbar kudi Mai kariya ta sirri (shielded) na bai ɗaya da Gemini ya bayar (tun Nuwamba 2026) | Cire kuɗi zuwa adireshoshin Mai kariya ta sirri da na bai ɗaya
 - Lokacin ajiya: Mintuna 10
-- Ironwood: Ana goyon bayan cire kuɗi zuwa masu kariya ta sirri, ba a bayyana pool ba
-___
+- Ironwood: Ana goyon bayan ajiya da cire kuɗi zuwa adireshoshin Mai kariya ta sirri
 
 ### [HTX](https://www.htx.com)
 

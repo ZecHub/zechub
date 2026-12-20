@@ -93,9 +93,10 @@ ___
 
 - Tovuti: [Gemini](https://gemini.com)
 - Jozi: ZOTE/ZEC
-- Inaauni: Ya uwazi | Kutoa kwa anwani za faragha na anwani zilizounganishwa, Orchard tangu Novemba 2025
-- Muda wa kuweka amana: 10 dakika
-- Ironwood: Kutoa kwa anwani za faragha kunaungwa mkono, bwawa halijabainishwa
+- Inaauni: Ya uwazi | Amana za faragha kwenye Anwani Iliyounganishwa iliyotolewa na Gemini (tangu Novemba 2026) | Kutoa kwa anwani za faragha na anwani zilizounganishwa
+- Muda wa kuweka amana: dakika 10
+- Ironwood: Inaungwa mkono kwa amana na utoaji wa fedha za faragha
+___
 
 ### [HTX](https://www.htx.com)
 

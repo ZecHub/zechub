@@ -16,7 +16,7 @@ IPFS’deki dosyalar *içerik adresleme* (content-addressing) yöntemiyle adresl
 
 IPFS, içeriği CID'lerle tanımlanan bloklar halinde depolar. Bir dosya eklemek onu düğümünüzde depolar; diğer düğümlere otomatik olarak kopyalamaz. Diğer okuyucuların dosyayı alabilmesi için erişilebilir bir kopyayı çevrimiçi tutun veya uzaktan sabitleme ayarlayın. Bkz. [IPFS kalıcılığı](https://docs.ipfs.tech/concepts/persistence/).
 
-[IPFS’ye Giriş](https://blog.infura.io/post/an-introduction-to-ipfs)
+[IPFS’ye Giriş](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ IPFS, içeriği CID'lerle tanımlanan bloklar halinde depolar. Bir dosya eklemek
 
 Bu örnekte basit bir web sitesi oluşturuyoruz.
 
-[Örnek Site](https://squirrel.surf)
+[Örnek Site](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Adım 1:** Web tasarımına aşina değilseniz web sitenizin ana içeriğini yazın; başlık, ana metin gövdesi, diğer sayfalara/sitelere bağlantılar ve alt bilgiler ekleyin.
@@ -91,7 +91,7 @@ Bizim örneğimizde CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS
 
-Gezegenler Arası Adlandırma Sistemi (IPNS), sitenizle ilişkilendirilmiş IPFS CID'lerini güncellemenize ve yine de statik bir bağlantı sunmanıza olanak tanır. Bir anahtar olarak sağlanır.
+InterPlanetary Adlandırma Sistemi (IPNS), sitenizle ilişkilendirilmiş IPFS CID'lerini güncellemenize ve yine de statik bir bağlantı sunmanıza olanak tanır. Bir anahtar olarak sağlanır.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -129,4 +129,4 @@ Tebrikler! Sansüre dayanıklı bir web sitesi kurdunuz.
 
 [IPNS Belgeleri](https://docs.ipfs.tech/concepts/ipns/)
 
-[DNS bağlantısı belgeleri](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

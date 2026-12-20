@@ -8,10 +8,10 @@
 
 ## Nu si le eme kpuie
 
-* Ɣe 23 September 2026 dzi, Ledger Wallet Desktop doa alɔ ɣaɣla [shielded] ZEC. Zcash account ɖeka si ƒe nuwo ƒe ʋuʋuɖi [transparent] balance kple asitsotso ƒe balance le Ironwood gaƒuƒoƒo me.
-* Desktop ko wozã fifia. Woɖe gbe be mobile ƒe kpekpeɖeŋu "va kpɔe tso ɣeyiɣi kpui me".
-* Ele be wòanye kple Nano S Plus, Nano X, Stax alo Flex (menye Nano S gbedoxɔtɔ la o), Ledger Wallet Desktop 4.21+ kple Zcash app yeyetɔ.
-* Zi **Ɖo ɣaɣla dzi** [Enable shielded] zi ɖeka: wò Ledger doa nukpɔsafui [viewing key] ɖe go ale be desktop app la nakpɔ wò asitsotsowo. Gazazãsafui [spending key]wo medoa mɔkeke la dzi kpɔ o.
+* Ɣe 23 September 2026 dzi, Ledger Wallet Desktop doa alɔ ɣaɣla [shielded] ZEC. Zcash account ɖeka si ƒe nuwo ƒe ʋuʋuɖi balance kple asitsotso ƒe balance le Ironwood gaƒuƒoƒo me.
+* Desktop ko wozã fifia. Wogblɔ be mobile ƒe kpekpeɖeŋu "ava enumake".
+* Ele be wòanye kple Nano S Plus, Nano X, Stax alo Flex (menye Nano S gbãtɔ la o), Ledger Wallet Desktop si nye yeyetɔ (4.25.0 alo si wu), kple Zcash app 3.12.0 alo si wu. Version siwo xoxo mate ŋu aɖe asi ɖe Zcash gaɖoɖowo ŋu tso NU7 (Ɣe 6 November 2026) va yi, eye app ƒe version siwo de ŋgɔ na 3.12.0 mexɔa NU8 branch ID la o (NU8 adɔ gbe le gaɖoɖowo ƒuƒoƒe 3,685,000 dzi, Ɣe 17 December 2026).
+* Zi **Ɖo ɣaɣla dzi** [Enable shielded] zi ɖeka: wò Ledger doa nukpɔsafui ɖe go ale be desktop app la nakpɔ wò asitsotsowo. Gazazãsafuiwo medoa mɔkeke la dzi kpɔ o.
 * Xɔe ɖe asitsotso ƒe gaɖoƒe ƒe dzesi (u1...) dzi ne wòate ŋu. Ɖe ZEC tso wò nuwo ƒe ʋuʋuɖi balance me yi asitsotso me la ate ŋu awɔ dɔ, gake ekɔ ɖe eveawo.
 * Woate ŋu akpɔ gaɖoɖo ɖe sia ɖe dzi eye woaɖe asi ɖe eŋu le Ledger screen dzi. Kpɔ gaɖoƒe ƒe dzesiwo ɖe afi ma, agbalẽ ƒe dzesi ɖe sia ɖe.
 
@@ -32,9 +32,9 @@ Le September 23, 2026 la, Ledger tsɔ ɣaɣla ZEC si wòle eŋutɔ me kpe ɖe Le
 ## Dzadzraɖo
 
 - Ledger mɔkeke si wɔa Zcash app la: Nano S Plus, Nano X, Stax alo Flex. Zcash app yeyetɔ la womede ɖe Nano S gbedoxɔtɔ la ta o.
-- Ledger Wallet Desktop 4.21 alo esia wu, si wòkplɔ tso [ledger.com](https://www.ledger.com) ko. Mɔfia sia zã version 4.24.0.
-- Zcash app yeyetɔ le wò Ledger dzi (3.9.4 le ɣeyiɣi si woŋlɔ mɔfia sia).
-- ZEC sue aɖe si wòatsɔ ado akpɔe. Woɖe afɔ siwo katã le ete la wɔ le mainnet dzi kple 0.001 ZEC. Gaɖoɖo ɖe sia ɖe xɔ network ƒe adzɔ [fee] sue aɖe (0.00015 ZEC le míaƒe dodokpɔ me).
+- Ledger Wallet Desktop yeyetɔ, 4.25.0 alo esia wu, si wòkplɔ tso [ledger.com](https://www.ledger.com) ko. ZEC ɣaɣla va le 4.21 me, ke 4.25.0 nye ɖoɖo si gbãtɔ si wòde asi te kple NU7 ƒe gbegbɔgblɔ ɖi ƒe branch ID ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 dze egɔme le gaɖoɖowo ƒuƒoƒe 3,543,405 le 2026 ƒe November 6. 4.33.0 nye ɖoɖo si gbãtɔ si ƒe Zcash signer ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) xɔ NU8 ƒe branch ID ƒe kpekpeɖeŋu. Ledger meɖe Desktop ƒe minimum ɖe go na NU8 o, eya ta wòɖo ɖoɖo yeyetɔ wu la. Wokpɔ mɔfia sia ƒe screenshotwo le 4.24.0 me.
+- Zcash app 3.12.0 alo esia wu le wò Ledger dzi. 3.10.0 nye version si gbãtɔ si xɔ NU7 ƒe gbegbɔgblɔ ɖi ƒe branch ID, eye 3.12.0 nye version si gbãtɔ si xɔ NU8 tɔ ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Woŋlɔ mɔfia sia le 3.9.4 me.
+- ZEC sue aɖe si wòatsɔ ado akpɔe. Woɖe afɔ siwo katã le ete la wɔ le mainnet dzi kple 0.001 ZEC. Gaɖoɖo ɖe sia ɖe xɔ network ƒe adzɔ ZEC sue aɖe (0.00015 le míaƒe dodokpɔ me).
 - Wò nya 24 si tsɔa ŋkuɖoɖo gbɔ la nɔ anyi le agbalẽ dzi. Mègblɔe na komputer alo mẹmae na ame aɖeke o.
 
 ## Afɔ le Afɔ ƒe Mɔfia (Ledger Wallet Desktop)
@@ -96,7 +96,7 @@ Le September 23, 2026 la, Ledger tsɔ ɣaɣla ZEC si wòle eŋutɔ me kpe ɖe Le
 - Ɣaɣla ƒe ZEC le Ledger dzi le desktop koe fifia (woɖe kpɔ le October 15, 2026).
 - Ledger Wallet ƒe ame ŋutɔ ƒe balance zãa Ironwood gaƒuƒoƒo.
 - Ledger gblɔ be àte ŋu ama wò gaɖoɖo ƒe xexlẽme ƒe nukpɔ ko ƒe mɔ na tax advisor. Ame sia ame si si wò nukpɔsafui le la ate ŋu akpɔ wò ɣaɣla ƒe xexlẽme, eya ta màe na ame aɖeke negbe ko o.
-- Woɖe mɔkeke ƒe screens siwo le mɔfia sia me la kple Ledger ƒe Speculos emulator (Nano S Plus), si wɔa Zcash app 3.9.4 eye wokpe ɖe Ledger Wallet Desktop 4.24.0 ŋu le Zcash mainnet dzi. Ledger si nye mɔkeke ŋutɔ hã wɔa app ma eye efia screens mawo.
+- Woɖe mɔkeke ƒe screens siwo le mɔfia sia me la kple Ledger ƒe Speculos emulator (Nano S Plus), si wɔa Zcash app 3.9.4 eye wokpe ɖe Ledger Wallet Desktop 4.24.0 ŋu le Zcash mainnet dzi. Ledger si nye mɔkeke ŋutɔ hã wɔa app ma eye efia screens mawo. Version eveawo tso ŋkeke siwo va ɖo ŋgɔ na NU7, eya ta ɖo version siwo woŋlɔ ɖe Preparation te.
 
 ## Kpekpeɖeŋu Bubu
 

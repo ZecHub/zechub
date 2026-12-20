@@ -13,11 +13,11 @@
 
 | الطبقة | ما الذي تستخدمه | نقطة البداية |
 |:--|:--|:--|
-| عقدة كاملة (full node) | Zebra أو Zakura | [كتاب Zebra](https://zebra.zfnd.org/)، [zakura.com](https://zakura.com/) |
-| محفظة (wallet) العقدة الكاملة | Zallet، في مرحلة تجريبية | [كتاب Zallet](https://zcash.github.io/zallet/) |
-| خادم المحفظة الخفيفة | Zaino أو lightwalletd | [Zaino](https://github.com/zingolabs/zaino)، [lightwalletd](https://github.com/zcash/lightwalletd) |
-| مكتبات المحافظ | حزم (crates) librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
-| الأجهزة المحمولة | حزم SDK لـ Android وـ iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk)، [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
+| عقدة كاملة | Zebra أو Zakura | [كتاب Zebra](https://zebra.zfnd.org/)، [zakura.com](https://zakura.com/) |
+| محفظة العقدة الكاملة | Zallet، في مرحلة تجريبية | [كتاب Zallet](https://zcash.github.io/zallet/) |
+| خوادم المحفظة الخفيفة | خيارات متعددة | [صفحة المحافظ الخفيفة](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
+| مكتبات المحافظ | حزم librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
+| الأجهزة المحمولة | حزم SDK لـ Android وiOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk)، [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | المواصفات | مواصفات البروتوكول ومقترحات ZIP | [zips.z.cash](https://zips.z.cash) |
 
 ## العقد
@@ -74,23 +74,19 @@
 
 ## شبكة الاختبار
 
-شبكة الاختبار (Testnet) سلسلة منفصلة ذات عملات بلا قيمة تُسمّى TAZ. يمكن تشغيل كلٍّ من Zebra وـ Zakura عليها، ويتناول [دليل شبكة الاختبار](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) إعداد العقدة.
+شبكة الاختبار (Testnet) سلسلة منفصلة ذات عملات بلا قيمة تُسمّى TAZ. يمكن تشغيل كلٍّ من Zebra وـ Zakura عليها، ويتناول [دليل شبكة الاختبار](https://zechub.wiki/using-zcash/testnet) إعداد العقدة.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) مستكشف كتل عامل لشبكة الاختبار، وله نظير للشبكة الرئيسية على [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) مستكشف كتل عامل لشبكة الاختبار من ZecBlock (سابقًا CipherScan)، وله نظير للشبكة الرئيسية على [zecblock.com](https://zecblock.com/). واجهة [REST API](https://api.testnet.cipherscan.app/api/blocks) لشبكة الاختبار ونقطة النهاية lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) مدرجتان في ملف README الخاص بـ [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-الحصول على TAZ هو الجزء الصعب، لأن خدمات صنبور المرتبطة في الوثائق الأقدم توقفت عن الاستجابة. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) هو صنبور يديره المجتمع ويشغّل «عقدته ومحفظته ومعدّنه (miner) الخاصة»، ويدفع «قطرات محمية من نوع z2z»، ويضبط المطالبات بـ «إثبات (proof) عمل في المتصفح بدلًا من مزوّد captcha». وهو مفتوح المصدر بموجب ترخيص MIT. إذا لم يكن متاحًا، فاسأل في Zcash R&D Discord، وهو ما تقترحه وثائق Zcash نفسها.
-
-## الوثائق العامة
-
-[وثائق Zcash](https://zcash.readthedocs.io/en/latest/) لا تزال المصدر الواحد الأشمل، إذ تغطي مفاهيم البروتوكول والتكامل والتعدين (mining). اقرأها ببعض الحذر. فإصداراتها مرتبطة بـ zcashd، لذا يصف بعض أجزائها عقدة لم تعد تعمل، بينما تبقى أقسام البروتوكول والعميل الخفيف مفيدة. ويستحق [نموذج التهديدات لتطبيق محفظة Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) الموجود هناك أن تقرأه قبل تصميم أي شيء يمس خصوصية (privacy) المستخدم.
-
-إذا كنت جديدًا على سلاسل الكتل عمومًا، فإن [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) هو التوصية المعتادة للأساسيات المشتركة، ويمكنك قراءته مجانًا بالكامل. لكنه لا يغطي المعاملات المحمية.
+راجع صفحة الصنبور لدينا للحصول على TAZ: [هنا](https://zechub.wiki/using-zcash/faucets)
 
 ## أدوات أخرى ذكرها المطورون
 
 [Arti](https://docs.rs/arti/latest/arti/) هو تطبيق Tor بلغة Rust، ويستخدمه zcash_client_backend لتوجيه حركة مرور المحفظة. ويُذكر [Tailscale](https://github.com/tailscale/tailscale) للاتصال بعقدة تشغّلها بنفسك. أما [warp2](https://github.com/hhanh00/warp2) فهو تطبيق للمزامنة السريعة من تطوير Hanh، رغم أنه لم يُحدَّث منذ 2023.
 
 إذا كنت تبني باستخدام وكيل برمجة بالذكاء الاصطناعي، فإن [Zcash مهارات الوكيل](/guides/zcash-agent-skills) تغطي Zcash Labs' zcash-skills: ملاحظات حول المكدس الحالي (Zakura، Ironwood، العملاء الخفيفون، zcash.js) التي يقرأها الوكيل قبل أن يكتب التعليمات البرمجية. تحقّق من تواريخها المُتحقَّق منها مقابل صفحات ترقية الشبكة.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) لديه ZIP 320 متجه اختبار لعناوين TEX، بما في ذلك المدخلات غير الصالحة التي تخطئ المحللات في التعامل معها، مع مرمّز مرجعي (MIT).
 
 ## المجتمع والفعاليات
 
@@ -106,4 +102,4 @@
 
 إذا كان لديك مورد تريد إضافته، أو لاحظت شيئًا هنا أصبح قديمًا، فافتح مشكلة (issue) أو طلب سحب (pull request). لا تملك الفرق دائمًا القدرة على إبقاء كل شيء محدثًا، والإشارة إلى ما واجهته تساعد في توجيه الأدلة.
 
-**آخر تحديث:** أغسطس 2026
+**آخر تحديث:** ديسمبر 2026

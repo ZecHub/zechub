@@ -92,9 +92,9 @@ ___
 
 - Website: [Gemini](https://gemini.com)
 - Pasangan: ALL/ZEC
-- Mendukung: Transparan | Penarikan terlindungi dan terpadu, Orchard sejak November 2025
+- Mendukung: Transparan | Deposit terlindungi ke Unified Address yang diterbitkan oleh Gemini (sejak November 2026) | Penarikan terlindungi dan terpadu
 - Waktu Deposit: 10 menit
-- Ironwood: Penarikan terlindungi didukung, pool tidak disebutkan
+- Ironwood: Mendukung deposit dan penarikan terlindungi
 
 ### [HTX](https://www.htx.com)
 

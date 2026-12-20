@@ -93,9 +93,10 @@ ___
 
 - 网站：[Gemini](https://gemini.com)
 - 交易对：ALL/ZEC
-- 支持：透明 | 屏蔽和统一地址提现，自 2025 年 11 月起支持 Orchard
+- 支持：透明 | 屏蔽存款至由 Gemini 签发的统一地址（自 2026 年 11 月起支持）| 屏蔽和统一地址提现
 - 充值时间：10 分钟
-- Ironwood：支持屏蔽提现，未说明 pool
+- Ironwood：支持屏蔽存款和提现
+___
 
 ### [HTX](https://www.htx.com)
 
