@@ -45958,7 +45958,7 @@
     },
     "Zcash_Tech/Equihash.md": {
       "src": "sha256:228316a4a1be68eae037764999e2fa5f7279337eb379e37d37f91bb13b25eb2d",
-      "src_commit": "HEAD",
+      "src_commit": "022b8a064e71d3f22fd3714f4b09275555e843ff",
       "engine": "llm",
       "mode": "full",
       "tool": "codex/gpt-5.6-sol+handfix",
