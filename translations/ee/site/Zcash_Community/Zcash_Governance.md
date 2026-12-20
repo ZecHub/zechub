@@ -1,136 +1,135 @@
-# Zcash Gaɖoɖo kple dziɖuɖu [Governance] ƒe nyatakaka
+# Zcash Ga ƒe kpekpeɖeŋu kple dziɖuɖu ƒe ŋuɖoɖo
 
-Zcash ƒe ɖoɖonu dzi [on-chain] gaɖoɖo ƒe mɔnu, gaɖoɖowo ƒuƒoƒe [block] ƒe fetuɖoɖo ƒe mɔnuwo, kple habɔbɔwo ƒe gãtɔwo ƒe dɔwɔwɔ
+Zcash ƒe ga ƒe kpekpeɖeŋu ɖoɖo ɖoɖonu dzi, gaɖoɖowo ƒe fetu ƒe mɔnu, kple gome si xɔxɔ ƒe habɔbɔ gãwo wɔna
 
-## 1. Ale si Zcash ƒe gaɖoɖowo ƒuƒoƒe ƒe fetuwo wɔa dɔe
+## 1. Aleke Zcash gaɖoɖowo ƒe fetu wɔna
 
-Zcash nye dɔwɔwɔ ƒe ɖaseɖigbalɛ [Proof-of-Work] crypto ga. Gaɖoɖowo ƒuƒoƒe sia sia si woku la maa wɔna be woama **gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu** (ZEC si wo wɔ yeyee) kple gaɖoɖo [transaction] ƒe adzɔ [fee]wo le mɔ̃ ƒe sewo trɔtrɔ [network upgrade] ƒe se si wode ɖo la nu.
+Zcash nye cryptocurrency si zãa nukuku. Gaɖoɖo ɖesiaɖe si wo ku la, ma **gaɖoɖowo ƒe fetu ƒe kpekpeɖeŋu** (ZEC yeye si wo wɔ) kple gaɖoɖo ƒe adzɔwo ɖe mɔ si gbegbɔgblɔ ɖi ƒe sewo ɖo, si mɔ̃ ƒe sewo trɔtrɔ ɖo.
 
-- **Mɔnu si le azɔ (NU6.1 / tso November 24, 2025 yi ɖe edzi)**  
-  Mamae nye:
+### Mɔnu si wozãna fifia (to NU8, 17 December 2026, gaɖoɖowo ƒuƒoƒe 3,685,000 dzi)
 
-| Nusi xɔa | Fetuƒe | Nusi wònaa ga na / eƒe nɔnɔme |
-|--------------------------------|------------|-------------------------------------------------------------|
-| Nukulawo [miners] | 80% | Gaɖoɖowo ƒuƒoƒe ƒe fetu si wòɖo ɖe nukulawo tẽe |
-| Zcash Community Grants (ZCG) | 8% | Hame ƒe ga ƒe kpekpeɖeŋu [grant]wo (eyi edzi va se ɖe ~2028) |
-| Ga si ga ŋutɔwo kpɔa eŋu (Coinholder-Controlled Fund) | 12% | Lockbox xoxo la ƒe gawoe wotsɔ dze egɔme; ga ŋutɔwo tiaa ga ƒe kpekpeɖeŋuwo ([ZIP 1016](https://zips.z.cash/zip-1016)) |
+Gaɖoɖo ɖesiaɖe ƒe ZEC yeye ma ɖe ale si le ete:
 
-- **NU6 megbeɖeɖe ƒe dev fund xoxo (2020-Nov 2024)**  
-  Gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu sia sia ƒe 20% yi ɖe mɔ̃ ƒe ɖoɖoŋlɔla [developer] habɔbɔwo gbɔ tẽe:
+| Xɔla | Gome | Nu si wòlea ga ɖe |
+|--|--|--|
+| Nukula | 80% | Gaɖoɖowo ƒuƒoƒe ƒe fetu si wotsɔna na nukula |
+| Futur Development kple Legal Defense Fund Lockbox | 8% | Kpea ga ɖe development kple legal defense siwo le etsɔ. Womeɖo ga ma ɖe afii ƒe mɔnu ɖi haɖe o ([ZIP 1018](https://zips.z.cash/zip-1018)). |
+| Gaƒoƒoƒe ƒe amewo ƒe Fund | 12% | Ecosystem ƒe ga ƒe kpekpeɖeŋuwo to ZIP 1016 ƒe sewo nu. Eya le edzi va se ɖe fetu ƒe afãmama etɔ̃a dzi. |
 
-  - 7% -> Electric Coin Company (ECC) / Bootstrap Project  
-  - 5% -> Zcash Foundation (ZF)  
-  - 8% -> Zcash Community Grants (ZCG)
+**Hafi NU6 (2020 va se ɖe November 2024):** Gaɖoɖo ƒe fetu ƒe kpekpeɖeŋu ɖesiaɖe ƒe 20% yina development habɔbɔwo.
 
-Woɖe "dev fund" 20% sia ɖa eye wotsɔ ZCG 8% + lockbox 12% ƒe ɖoɖo ɖo eteƒe to [ZIP 1015](https://zips.z.cash/zip-1015) (NU6, November 2024) me. Tso November 2024 va se ɖe November 2025 la, 12% la nɔ ƒoƒom ɖe Deferred Dev Fund Lockbox me, eye mɔnu aɖeke menɔ anyi be woazãe o.
+- 7% → Electric Coin Company (ECC) / Bootstrap Project
+- 5% → Zcash Foundation (ZF)
+- 8% → Major Grants (fifia Zcash Community Grants)
 
-### Mɔnu si le zazã me fifia: ZIP 1016 - Hame kple Coinholder ƒe gaɖoɖo ƒe mɔnu
-Wowɔ ZIP 1016 (le February 2025 me) wòdze dɔwɔwɔ gɔme le mainnet dzi to [NU6.1](/zcash-tech/nu6-1) dzi le gaɖoɖowo ƒuƒoƒe 3,146,400 dzi le November 24, 2025 ([ZIP 255](https://zips.z.cash/zip-0255)). Eya:
-- Yi edzi le 8% ƒe mama wɔm na ZCG.
-- Trɔ lockbox 12% la wòzu "Coinholder-Controlled Fund" (si wotu tso lockbox ƒe ga si le xoxo kple gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu 12% si yi edzi la me).
-- Awɔ dɔ va se ɖe fetu ƒe afãmama (halving) etɔ̃lia dzi (ZIP la ɖe mɔ be ŋkeke ma natrɔ ne NU7 trɔ gaɖoɖowo ƒuƒoƒewo ƒe ɣeyiɣi).
-- Ɖe mɔ na ZEC coin ƒe nɔlawo be woatia nu le ga ƒe kpekpeɖeŋuwo ŋu (ame geɖe ƒe akɔntaɖeɖe bɔbɔe, ZEC 420,000 ya teti ƒe nutiatia).
-- Bia tso Key-Holder Organizations (si woƒo ZF kple Shielded Labs ɖe eme fifia, eye woƒo Bootstrap/ECC ƒe ŋkɔ le ga ƒe kpekpeɖeŋu ƒe nɔnɔmewo me) si be woakpɔ ga ƒe mama dzi to multisig me, si se ƒe nubabla kple coin ƒe nɔlawo ƒe nyametsotsowo de asi le.
-- Léa ZIP 1015 ƒe hiãhiãwo katã siwo ku ɖe lockbox ƒe zazã ŋu la me ɖe asi (ecosystem ƒe ga ƒe kpekpeɖeŋuwo ƒe gaɖoɖo).
+### Aleke ga ƒe kpekpeɖeŋu mɔnu la trɔ
 
-Kpɔɖeŋu sia trɔ tso habɔbɔ si kpɔa nu dzi yi ɖe coin ƒe nɔlawo ƒe dziɖuɖu tẽe, le mama 12% la ŋu. Metrɔa ZIP ƒe mɔnu alo trademark ƒe sewo o.
+- **NU6 (November 2024, [ZIP 1015](https://zips.z.cash/zip-1015)):** Wòwu ga ƒe kpekpeɖeŋu ƒe ɖoɖo xoxo eye wòwɔ ZCG ƒe 8% nɔnɔme kple 12% si woɖe ɖe megbe ɖo lockbox me.
+- **NU6.1 (November 2025, [ZIP 1016](https://zips.z.cash/zip-1016)):** Wòtrɔ 12% nɔnɔme la zu Gaƒoƒoƒe ƒe amewo ƒe Fund, eye wòtsɔ lockbox ƒe nuwo doe gɔme.
+- **NU7 (November 2026, [ZIP 214](https://zips.z.cash/zip-0214) rev 3):** Wòtrɔ gaɖoɖowo ƒuƒoƒe ƒe nɔƒe etɔ̃awo ɖe gaɖoɖowo ƒuƒoƒe 6,132,390 dzi le gaɖoɖo ƒe sekund 25 ta, eye wòdze ZCG gaɖoƒe ƒe dzesiwo ƒe ŋɔŋlɔ ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- **NU8 (17 December 2026, gaɖoɖowo ƒuƒoƒe 3,685,000, [ZIP 1018](https://zips.z.cash/zip-1018)):** Wòwu ZCG ƒe 8% nɔnɔme. Le gaɖoɖowo ƒuƒoƒe sia dzi va se ɖe fetu ƒe afãmama etɔ̃a dzi la, 8% ma akpea ga ɖe Futur Development kple Legal Defense Fund Lockbox me. Eya hã ɖo ɖe gaɖoɖo ɖeka ɖe 50,000 ZEC ƒe ɖeɖe tso ZCG me yi Network Sustainability Mechanism me.
 
-## 2. Habɔbɔ gãtɔwo kple woƒe gaɖoɖo ƒe teƒewo
+12% si le Gaƒoƒoƒe ƒe amewo ƒe Fund me la anɔ edzi le ZIP 1016 nu va se ɖe gaɖoɖowo ƒuƒoƒe 6,132,390. Womeɖo mɔnu si woatsɔ ana lockbox yeye la ɖi haɖe o; kpɔ [zips.z.cash](https://zips.z.cash) be nànya ZIP 1018 ƒe nɔnɔme si le fifia.
+
+## 2. Habɔbɔ Ŋutɔwo kple Woƒe Ga ƒe Kpekpeɖeŋuwo
 
 **Electric Coin Company (ECC) / Bootstrap Project**  
-- Wo nye Zcash ƒe wɔlawo gbãtɔ (2016).  
-- Le ɣeyiɣi si va yi me la, wonɔ dev fund la ƒe ~7% xɔm va se ɖe November 2024.  
-- Le January 2026 me la, engineering kple product team gãtɔ la dze le Bootstrap/ECC ŋu ɖe dziɖuɖu ƒe kpekpeɖeŋuwo ta eye woƒo Zcash Open Development Lab (ZODL).  
-- ECC/Bootstrap megaxɔ protocol ƒe gaɖoɖo tẽe o eye megale mɔ̃ ƒe ɖoɖoŋlɔla team gãtɔ la ƒe dɔwɔƒe o. Etsɔ donationwo, sponsorshipwo, kple eya ŋutɔ ƒe gadzraɖoƒe [treasury] doa eɖokui.  
-- Esi eteƒe gã le ŋutinya me, gake menye protocol ƒe mɔ̃ ƒe ɖoɖoŋlɔla habɔbɔ si wɔa dɔ fifia o.  
--> Kpɔ eƒe nyatakaka bliboa: [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
+![ECC](/content-images/image-2024-02-03-164918723-f59419848a.webp)  
+- Wo nye Zcash (2016) ƒe ŋgɔgbe-wɔla.  
+- Le ŋkeke siwo va yi me la, woxɔa development fund ƒe ~7% va se ɖe November 2024.  
+- Le January 2026 me la, team gã la dze le eme eye wòwɔ ZODL. ECC/Bootstrap mexɔa protocol ƒe ga o eye meɖea development team gã la o.  
+-> [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
 
 **Zcash Open Development Lab (ZODL)**  
-- Woƒoe le January 2026 me tso Zcash protocol ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo (ECC engineering kple product team gãtɔ la) gbɔ le esi wodze le Bootstrap/ECC ŋu megbe.  
-- Woxɔ seed funding si wu dollar million 25 tso investorlawo gbɔ, eye a16z Crypto kple Coinbase Ventures le wo dome.  
-- Team la, si me Zcash protocol ƒe wɔlawo kple mɔ̃ ƒe ɖoɖoŋlɔlawo gbãtɔwo le, yi edzi le protocol gãtɔ ƒe mɔ̃ ƒe ɖoɖo, ZIP ƒe kpekpeɖeŋuwo, kple ɣaɣla [privacy] dɔwɔnuwo me, eye Zodl mobile gakotoku [wallet] le wo dome (woɖe eƒe ŋkɔ tso Zashi).  
-- Protocol ƒe gaɖoɖo tẽe mele o; ewɔa dɔ abe lab si VC doa ga me kple eɖokui ene, eye wòtsɔa ŋku dea Zcash ƒe ɣaɣla ƒe teƒeƒe siwo ŋgɔna dzi.  
--> Kpɔ eƒe nyatakaka bliboa: [ZODL](https://zechub.wiki/zcash-organizations/ZODL)  
--> Official site: [zodl.com](https://zodl.com/)
-  
+![ZODL](/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp)  
+- Woɖo habɔbɔ sia le January 2026 me to ECC ƒe engineering kple product team xoxoawo.  
+- Wòkpɔ ga si wu $25 million tso investors gbɔ, siwo dome a16z Crypto kple Coinbase Ventures le.  
+- Eya le protocol gã la ƒe development me edzi, eye wòlé Zodl gakotoku la (ŋkɔ xoxo Zashi). Mexɔa ga tso protocol ɖoɖo ɖoɖonu dzi o.  
+-> [ZODL](https://zechub.wiki/zcash-organizations/zodl) · [zodl.com](https://zodl.com/)
+
 **Zcash Foundation (ZF)**  
-- 501(c)(3) nonprofit si tso eɖokui gbɔ, si tsɔa ŋku ɖe infrastructure, ɣaɣla dzesi ŋɔŋlɔ (node) ƒe software, numekuku (research), kple ecosystem ƒe nɔnɔme nyui dzi.  
-- Le ɣeyiɣi si va yi me la, exɔa dev fund la ƒe 5%.  
-- Mexɔa ga tẽ tso protocol la me o le NU6 megbe. Edzea donationwo kple ga ƒe kpekpeɖeŋuwo ŋu.  
-- Etsɔ Zcash ƒe trademark (ECC tsɔe nae le 2019 me) eye dɔ vevi aɖe le esi le dziɖuɖu me.  
-- Ewɔa Zcash Community Advisory Panel (ZCAP) ƒe dɔ eye ekpena ɖe hame ƒe gbeɖeɖewo ƒe dɔwɔwɔ ŋu.  
-- Ewɔa dɔ abe Key-Holder Organization ene le ZIP 1016 te.  
--> Kpɔ eƒe nyatakaka bliboa: [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation)  
--> Nyatakakadzraɖoƒe si le se nu: [zfnd.org](https://zfnd.org/)
+![ZF](/content-images/image-2024-02-03-165803028-2532c6c3ac.webp)  
+- Nonprofit si ɖo 501(c)(3) nu eye wònye ɖeka. Ele Zebra kple edzea ZCAP dzi.  
+- Le ŋkeke siwo va yi me la, wòxɔa development fund ƒe 5%. Fifia, le NU6 megbe la, mexɔa protocol ƒe ga tso wo gbɔ o.  
+- Eya wɔa gome abe Key-Holder Organization ene le ZIP 1016 nu.  
+-> [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) · [zfnd.org](https://zfnd.org/)
 
 **Zcash Community Grants (ZCG)**  
-- Zcash Community Grants ƒe ɖoɖo naa team siwo tso wo ŋutɔ gbɔ kple projectwo ga be woawɔ mɔ̃ ƒe ɖoɖo gã si ayi edzi kple dɔ bubuwo na Zcash ecosystem ƒe nyui.  
-- Hame si woɖe to akɔntaɖeɖe me lae tsɔa nyametsotso wɔa le ga ƒe kpekpeɖeŋuwo ŋu.  
-- Eyi edzi xɔa gaɖoɖowo ƒuƒoƒe ƒe fetuwo ƒe 8% blibo (le NU6 megbe), eye Financial Privacy Foundation kpɔa edzi.  
-- Wonana ga ƒe kpekpeɖeŋuwo to application kple akɔntaɖeɖe ƒe mɔnu si le nu ƒe ʋuʋuɖi [transparent] me, si hame la katã ate ŋu adze eme.  
--> Kpɔ eƒe nyatakaka bliboa: [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)  
--> Official site: [zcashcommunitygrants.org/](https://zcashcommunitygrants.org/)
+- Committee si ecosystem ƒe amewo tia, si naa ga na team kple project siwo nye ɖeka.  
+- Wòxɔa gaɖoɖowo ƒuƒoƒe ƒe 8% nɔnɔme va se ɖe NU8 (17 December 2026). Le NU8 megbe la, nɔnɔme ma nuwɔwɔe; 8% ma kpea ga ɖe Futur Development kple Legal Defense Fund Lockbox me le ZIP 1018 nu.  
+-> [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)
 
 **Financial Privacy Foundation (FPF)**  
-- Non-profit habɔbɔ si woŋlɔ ɖe Cayman Islands me.  
-- Exɔa gaɖoɖowo ƒuƒoƒe ƒe kpekpeɖeŋu ƒe mama 8% tẽe tso protocol la gbɔ (le ZIP 1015 nu) eye wòwɔa se, ga, kple dɔwɔwɔ ƒe kpɔɖeŋuwo katã na Zcash Community Grants ƒe ɖoɖo.  
-- Ena hame gã ƒe nɔnɔme kple administrative kpekpeɖeŋu na ZCG ƒe dɔwɔwɔwo, eye ga ƒe mama, contractwo, kple se ƒe ɖoɖowɔwɔ le wo dome.  
-- ZCG wɔa dɔ abe hame si woɖe to akɔntaɖeɖe me, si le FPF ƒe hame gã la te ene.  
--> Kpɔ eƒe nyatakaka bliboa: [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)  
--> Official site: [financialprivacyfoundation.org/](https://www.financialprivacyfoundation.org/)
+- Cayman Islands non-profit si ɖo ZCG ƒe 8% nɔnɔme ɖe.  
+- Le NU8 megbe la, mexɔa protocol ƒe ga ma tso wo gbɔ o.  
+-> [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)
 
 **Shielded Labs**  
-- Zcash ƒe kpekpeɖeŋu habɔbɔ si tso eɖokui gbɔ, si donationwoe doa ga le, eye le Switzerland.  
-- Nye habɔbɔ gbãtɔ le Zcash ecosystem me si mexɔ Development Fund alo gaɖoɖowo ƒuƒoƒe ƒe fetuwo ƒe ga tẽe alo le mɔ aɖe nu o.  
-- Ewɔa dɔ le dɔwɔwɔwo siwo naa ZEC ƒe nɔlawo ƒe nyui ŋu, eye wòtsɔa holderwo ƒe gbe nana woɖo Zcash ƒe mɔ si wòato la dzi.  
-- Ewɔa dɔ abe Key-Holder Organization ene le ZIP 1016 te, na Coinholder-Controlled Fund ƒe kpɔɖeŋu.  
-- Ekpena ɖe protocol ƒe mɔ̃ ƒe ɖoɖo, ZIP ƒe mɔnu, kple dziɖuɖu (ZIP editor ƒe nɔƒe) ŋu.  
--> Kpɔ eƒe nyatakaka bliboa: [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs)  
--> Official site: [shieldedlabs.net](https://shieldedlabs.net/)
+- Habɔbɔ si nye ɖeka eye wòxɔa nunana, le Switzerland. Megaxɔ Development Fund alo gaɖoɖowo ƒe fetu ƒe ga o.  
+- Eya wɔa gome abe Key-Holder Organization ene le ZIP 1016 nu.  
+-> [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) · [shieldedlabs.net](https://shieldedlabs.net/)
 
-## 3. Dziɖuɖu - Ale si woɖoa nyametsotsowo
+**Valar Group**  
+![Valar Group](/content-images/valar-group.webp)  
+- Engineering ƒe ha si nye ɖeka, Dev Ojha le edzi.  
+- Ŋutinya: gaƒoƒoƒe ƒe amewo ƒe dziɖuɖu si le ɣaɣla me (Shielded Vote), full-node software (Zakura, si wɔa gome kple Project Tachyon), PIR, kple protocol ƒe nu ƒe dziyiyi.  
+- Wòtsɔ asi ge ɖe Ironwood ƒe architecture kple formal verification me. Mexɔa Development Fund ƒe ga le wo gbɔ o.  
+-> [Valar Group](https://zechub.wiki/zcash-organizations/valar-group)
 
-Zcash ƒe dziɖuɖu nye "protocol ƒe sewo si le ɖoɖonu dzi" kple "hame ƒe gbegbɔgblɔ ɖi [consensus] si le ɖoɖonu ŋu o" ƒe akpaƒoƒo:
+**Project Tachyon**  
+![Project Tachyon](/content-images/project-tachyon.webp)  
+- Nu ƒe dziyiyi kple cryptography ƒe dɔwɔwɔ si Sean Bowe le edzi.  
+- Wòtsɔ ɣaɣla ƒe synchronization kple protocol ɣaɣla yeye si woɖo ɖe asi, be wòana mɔ̃ wɔwɔ bɔbɔe eye wòŋlɔ mɔ ɖe privacy si quantum mekpɔ o la dzi. Wòwɔa Zakura kple Valar Group.  
+- Menye nu si woɖo ɖe dɔ me o; mele NU7 ƒe akpa me o. Mexɔa Development Fund ƒe ga le wo gbɔ o.  
+-> [Project Tachyon](https://zechub.wiki/zcash-tech/project-tachyon) · [tachyon.z.cash](https://tachyon.z.cash/)
 
-1. **ZIP ƒe Mɔnu (Zcash Improvement Proposals)**  
-   - Ame sia ame ate ŋu aɖo ZIP ɖa.  
-   - Dzeɖoɖo le dutoƒo le forumwo, Discord, GitHub dzi.  
-   - ZIP ƒe Editors siwo li fifia la woe nye Jack Grigg, Daira-Emma Hopwood, kple Kris Nuttycombe (le wo ŋutɔ ƒe nɔnɔme me); Arya kple Marek (Zcash Foundation); Mark Henderson kple Sam H. Smith (Shielded Labs); Sean Bowe kple Tal Derei (Project Tachyon); kple Dev Ojha (Valar Group).
-   - Ne ZIP xɔ ZIP aɖe la, mefia be woaɖoe ɖe mɔ̃ ƒe sewo trɔtrɔ si kplɔe ɖo me le eɖokui si o. Gbegbɔgblɔ ɖi (consensus) ƒe ZIPs hiã ɖoɖo si ŋu woatsɔ wo ade dɔ me kple wo dzi wɔwɔ, eye woƒe sewo dzea dɔwɔwɔ gɔme le mɔ̃ ƒe sewo trɔtrɔ ƒe kɔkɔme si woɖo la dzi.
+## 3. Dziɖuɖu - Aleke Woɖoa Nyawo ɖi
 
-2. **Trademark ƒe Nubabla (2019-2024)**  
-   - ECC naa Zcash ƒe trademark ZF le 2019.  
-   - Nubabla la hia be ECC kple ZF ƒe akɔntaɖeɖe nana le mɔ̃ ƒe sewo trɔtrɔ siwo adze gbegbɔgblɔ ɖi protocol yeye aɖe ŋu la katã ŋu.  
-   - Le April 2024 me la, ECC gblɔ be yedi be wòadzudzɔe; wona dzidzi ƒe nyagblɔɖi le August 2024.  
-   - Tso 2025 me la, ZF koe nye Zcash ƒe trademark ƒe kpɔla eye wòxɔ trademark ƒe ɖoɖo yeye si na mɔ geɖe, si fia be ecosystem la zu ha nuɖo agni. Trademark la megawɔa dɔ abe dziɖuɖu ƒe veto mɔnu o.
+Zcash ƒe dziɖuɖu nye "protocol ƒe sewo ɖoɖonu dzi" kple "gbegbɔgblɔ ɖi si nye ha me" ƒe ɖoɖo:
+
+1. **ZIP Ƒe Mɔnu (Zcash ƒe Nyagbeɖeɖe)**  
+   - Ame sia ame ate ŋu aɖo ZIP ɖe eme.  
+   - Nyagbeɖeɖe si le amewo katã ƒe ŋkume wɔna le forum, Discord, GitHub.  
+   - ZIP Editors siwo le fifia nye Jack Grigg, Daira-Emma Hopwood, kple Kris Nuttycombe (woƒe ŋutɔwo ƒe dɔwɔwɔ me); Arya kple Marek (Zcash Foundation); Mark Henderson kple Sam H. Smith (Shielded Labs); Sean Bowe kple Tal Derei (Project Tachyon); kple Dev Ojha (Valar Group).  
+   - ZIP ƒe lɔlɔ̃gɔmeɖeɖe meɖoa mɔ be woatsɔe ɖe mɔ̃ ƒe sewo trɔtrɔ si gbɔna me le eɖokui si o. Consensus ZIPs hiã deployment plan kple implementation, eye woɖoa woƒe sewo dɔ le mɔ̃ ƒe sewo trɔtrɔ ƒe gaɖoɖo ƒuƒoƒe si woɖo ɖi la dzi.
+
+2. **Trademark Agreement (2019-2024)**  
+   - ECC tsɔ Zcash trademark na ZF abe nunana ene le 2019.  
+   - Agreement la xɔgbɔ me la bia lɔlɔ̃gɔmeɖeɖe le ECC kple ZF siaa gbɔ tso mɔ̃ ƒe sewo trɔtrɔ ɖesiaɖe si wɔ consensus protocol yeye ŋu.  
+   - Le April 2024 me la, ECC ɖe nya fia be wòadi agreement la nuwu; woɖo nuwu ƒe nyagblɔɖi si le se nu le August 2024.  
+   - Le 2025 ƒe nɔnɔme nu la, ZF koe nye Zcash trademark la ƒe kpɔla, eye wòwɔ trademark ƒe mɔnu si ɖea mɔ ge na dɔwɔwɔwo, eye wòfia ecosystem ƒe ha nuɖo agni. Trademark la menye mɔnu si wotsɔna tsia dziɖuɖu ƒe veto o fifia.
 
 3. **Zcash Community Advisory Panel (ZCAP)**  
-   - Ecosystem ƒe nunyalawo ƒe volunteer group.  
-   - Wozae na hame ƒe akɔntaɖeɖe si mawoa ame dzi o le nyametsotso gãwo ŋu.
+   - Ecosystem ƒe nunya nyɔnuwo kple ŋutsuwo ƒe volunteer ha.  
+   - Wozãnae na community ƒe abialaɖoɖo si meɖoa nu se o, le nyawo gãwo ŋu.
 
-4. **Ɖoɖonu dzi ƒe xɔseɖeɖe**  
-   - Mɔ̃ ƒe sewo trɔtrɔwo dzea dɔwɔwɔ gɔme le gaɖoɖowo ƒuƒoƒe ƒe kɔkɔme si woɖo ɖi do ŋgɔ (block height) dzi. Ɣaɣla dzesi ŋɔŋlɔ siwo zãa software si sɔ kpe ɖe eŋu la zãa gbegbɔgblɔ ɖi ƒe se yeyeawo tso kɔkɔme ma dzi. Ɣaɣla dzesi ŋɔŋlɔ siwo metrɔ wo ɖe yeye o la ate ŋu ayi edzi azɔ gbegbɔgblɔ ɖi ƒe alɔ si nɔ anyi do ŋgɔ na trɔtrɔa yome, eye esia ate ŋu ana ɖoɖonu la nama ɖe akpa eve (chain split).
+4. **Gaɖoɖonu dzi ƒe Lɔlɔ̃gɔmeɖeɖe**  
+   - Mɔ̃ ƒe sewo trɔtrɔwo dzea dɔ le gaɖoɖowo ƒuƒoƒe ƒe nɔƒe si woɖo ɖi dzi. Ŋɔŋlɔ siwo zã software si wɔa dɔ kple se yeyeawo la, wòwɔa se yeyeawo dɔ tso nɔƒe ma dzi. Ŋɔŋlɔ siwo metrɔ softwarea o ate ŋu anɔ edzi zãa consensus ƒe akpa si le nɔƒe xoxo la me, eye esia ate ŋu awɔ ɖoɖonu ƒe mahe ɖe akpa eve.
 
-5. **Lockbox kple ZIP 1016**  
-   - Lockbox ƒe ga 12% la ƒo ƒu ɖe protocol la me tso November 2024 va se ɖe November 2025.  
-   - NU6.1 trɔ wo wozu Coinholder-Controlled Fund, eye coin ƒe nɔlawo akpɔ vote dzi, eye Key-Holder Organizations (ZF kple Shielded Labs si woŋlɔ tso fifia) akpɔe dzi to multisig me.
+### Gaƒoƒoƒe ƒe amewo ƒe Fund kple lockbox yeye
 
-## 4. Kakaɖedzi ƒe Table - Gaɖoɖo ƒe tɔtrɔwo
+- Gaɖoɖo ɖesiaɖe ƒe ZEC yeye ƒe 12% le edzi yina Gaƒoƒoƒe ƒe amewo ƒe Fund me le [ZIP 1016](https://zips.z.cash/zip-1016) nu. Wotsɔ lockbox si woɖe ɖe megbe xoxo la do fund sia gɔme, eye wòawɔ dɔ va se ɖe fetu ƒe afãmama etɔ̃a dzi (gaɖoɖowo ƒuƒoƒe 6,132,390).
+- Tso NU8 (gaɖoɖowo ƒuƒoƒe 3,685,000) dzi la, ZCG ƒe 8% nɔnɔme xoxo la kpea ga ɖe Futur Development kple Legal Defense Fund Lockbox me ([ZIP 1018](https://zips.z.cash/zip-1018)). Womeɖo mɔnu si woatsɔ ana lockbox sia ɖi haɖe o.
+- ZIP ƒe nyagbe le zips.z.cash dzi nye nyaɖoɖo ŋutɔ si wòfia se siwo le dɔ me fifia.
 
-| Ɣeyiɣi | Nukulawo | ECC/Bootstrap | ZF | ZCG | Lockbox | Nyaŋlɔɖiwo |
-|------------------|--------|---------------|------|------|---------|--------------------------------------------|
-| 2020 - Nov 2024 | 80% | 7% | 5% | 8% | - | Dev fund xoxo |
-| Nov 2024 - Nov 2025 | 80% | 0% | 0% | 8% | 12% | NU6 ƒe mɔnu + ZCG ƒe tsitsi |
-| Nov 2025 - azɔ (ZIP 1016) | 80% | 0% | 0% | 8% | 12% (Coinholder-Controlled) | NU6.1; va se ɖe fetu ƒe afãmama etɔ̃lia; coinholder ƒe vote |
+### Ga ƒe Kpekpeɖeŋu ƒe Trɔtrɔwo - Ŋuɖoɖo ƒe Tafel
 
-## 5. Nusiwo kplɔe ɖo
+| Ɣeyiɣi | Nukula | ECC/Bootstrap | ZF | ZCG / Lockbox | Gaƒoƒoƒe ƒe amewo ƒe fund | Nyawo |
+|--|--|--|--|--|--|--|
+| 2020 – Nov 2024 | 80% | 7% | 5% | 8% (Major Grants) | - | Development fund xoxo (ZIP 1014) |
+| Nov 2024 – Nov 2025 | 80% | 0% | 0% | 8% (ZCG) | 12% (lockbox si woɖe ɖe megbe) | NU6, ZIP 1015 |
+| Nov 2025 – 17 Dec 2026 | 80% | 0% | 0% | 8% (ZCG) | 12% (Gaƒoƒoƒe ƒe amewo ƒe Fund) | NU6.1, ZIP 1016. Woɖe gaɖoɖo ƒe nɔƒe la ɖe 6,132,390 dzi to NU7 me. |
+| 17 Dec 2026 – fetu ƒe afãmama etɔ̃a | 80% | 0% | 0% | 8% (Futur Development kple Legal Defense Fund Lockbox) | 12% (Gaƒoƒoƒe ƒe amewo ƒe Fund) | NU8, ZIP 1018. ZCG ƒe nɔnɔme nuwɔwɔe; 8% la yina lockbox yeye me. |
 
-- Gaɖoɖo ƒe nyatakaka si nye official -> [z.cash/network funding section](https://z.cash/network/?funding=#funding)  
-- ZIP 1015 (NU6 ƒe gaɖoɖo ƒe tɔtrɔ) -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)  
-- ZIP 1016 (coinholder ƒe mɔnu, si le dɔ wɔm tso NU6.1 me) -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)  
-- Zcash Improvement Proposals -> [zips.z.cash](https://zips.z.cash)  
-- Zcash Community Grants ƒe portal -> [zcashcommunitygrants.org](https://zcashcommunitygrants.org)
+## 5. Nuwo siwo kpee
 
-## 6. Lockbox ƒe ɖoɖowo ƒuƒopé [dashboard]
+- Ga ƒe kpekpeɖeŋu ƒe ŋgɔgbeɖeɖe oficial -> [Zcash NU6.1 ƒe ga ƒe kpekpeɖeŋu mɔnu](https://z.cash/upgrade/nu6-1/)
+- ZIP 1015 (NU6 ga ƒe kpekpeɖeŋu ƒe trɔtrɔ) -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)
+- ZIP 1016 (gaƒoƒoƒe ƒe amewo ƒe mɔnu, si le dɔ me tso NU6.1) -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)
+- ZIP 1018 (NU8 ga ƒe kpekpeɖeŋu ƒe trɔtrɔ) -> [zips.z.cash/zip-1018](https://zips.z.cash/zip-1018)
+- Zcash Improvement Proposals -> [zips.z.cash](https://zips.z.cash)
+- Zcash Community Grants ƒe mɔ̃ -> [zcashcommunitygrants.org](https://zcashcommunitygrants.org)
 
-ZecHub ƒe Dashboard fia ZEC si le Lockbox kple Coinholders fund me fifia ƒe home [here](https://zechub.wiki/dashboard?tab=lockbox).
+## 6. Lockbox Dashboard
+
+ZecHub Dashboard la ɖea ga si le Lockbox kple Coinholders fund me fifia ƒe la ƒe nɔnɔme fia ZEC[here](https://zechub.wiki/dashboard?tab=lockbox).

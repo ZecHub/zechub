@@ -134,6 +134,10 @@ Multichain-, Open-Source-Wallet ohne Verwahrung, die das Senden, Empfangen und T
 Live-Trinkgeldplattform ohne Verwahrung, bei der jedes Trinkgeld als abgeschirmtes ZEC eingeht. Unterstützt kettenübergreifende On-Ramps über NEAR Intents.  
 [Besuchen](https://tipz.cash/)
 
+### Zecfund
+Private Fundraising-Plattform, entwickelt mit dem Team von Zcash. Organisatoren sammeln ZEC für sich selbst oder ein Projekt, Spender können von jeder abgeschirmten Wallet aus spenden, und mit einem optionalen Incoming Viewing Key kann jeder die Spenden on-chain überprüfen. Die Spenden gehen direkt an den Organisator, Zecfund erhebt keine Gebühr, und jede Spendenaktion wird von Hand geprüft.  
+[Besuchen](https://zecfund.me/)
+
 ### CYZE
 Gemeinschaftliche Wallet- und Koordinationsplattform, auf der mehrere Teammitglieder gemeinsam abgeschirmte Zcash-Gelder verwalten können. Sie nutzt FROST-Schwellensignaturen, sodass Gruppen Orchard-Transaktionen gemeinsam autorisieren können, ohne einer einzelnen Person die vollständige Kontrolle über die Wallet zu geben.  
 [Besuchen](https://github.com/JustShieldMe/Cyze)

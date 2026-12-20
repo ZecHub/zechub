@@ -134,6 +134,10 @@ Portafoglio multi-chain, open source e self-custodial che supporta l'invio, la r
 Piattaforma di mance non-custodial in tempo reale, dove ogni mancia arriva come ZEC schermati. Supporta on-ramp cross-chain tramite NEAR Intents.  
 [Visita](https://tipz.cash/)
 
+### Zecfund
+Piattaforma privata di raccolta fondi realizzata con il team di Zcash Türkiye. Chi organizza raccoglie ZEC per sé o per un progetto, i donatori contribuiscono da qualsiasi portafoglio schermato e una chiave di visualizzazione in entrata opzionale permette a chiunque di verificare le donazioni on-chain. Le donazioni arrivano direttamente a chi organizza, Zecfund non applica commissioni e ogni raccolta fondi viene esaminata a mano.  
+[Visita](https://zecfund.me/)
+
 ### CYZE
 Portafoglio collaborativo e piattaforma di coordinamento che consente a più membri del team di gestire insieme fondi Zcash schermati. Utilizza firme a soglia FROST, consentendo ai gruppi di autorizzare collettivamente le transazioni di Orchard senza dare a un singolo partecipante il controllo completo sul portafoglio.  
 [Visita](https://github.com/JustShieldMe/Cyze)

@@ -134,6 +134,10 @@ Dompet multi-chain, open-source, kustodi mandiri yang mendukung pengiriman, pene
 Platform tipping non-kustodial langsung tempat setiap tip tiba sebagai ZEC terlindungi. Mendukung on-ramp lintas-chain melalui NEAR Intents.  
 [Kunjungi](https://tipz.cash/)
 
+### Zecfund
+Platform penggalangan dana privat yang dibuat bersama tim Zcash Türkiye. Penyelenggara menggalang ZEC untuk diri sendiri atau sebuah proyek, donor dapat berdonasi dari dompet terlindungi mana pun, dan incoming viewing key opsional memungkinkan siapa pun memverifikasi donasi secara on-chain. Donasi langsung masuk ke penyelenggara, Zecfund tidak mengenakan biaya, dan setiap penggalangan dana ditinjau secara manual.  
+[Kunjungi](https://zecfund.me/)
+
 ### CYZE
 Platform dompet kolaboratif dan koordinasi yang memungkinkan beberapa anggota tim mengelola dana Zcash terlindungi bersama-sama. Platform ini menggunakan tanda tangan ambang batas FROST, yang memungkinkan kelompok mengotorisasi transaksi Orchard secara kolektif tanpa memberikan satu peserta kendali penuh atas dompet.  
 [Kunjungi](https://github.com/JustShieldMe/Cyze)
@@ -295,7 +299,7 @@ Alat open-source (Apache-2.0) untuk kustodi K-of-N yang tahan terhadap komputasi
 [Forum](https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057)
 
 ### zcash-tex-vectors
-ZIPvektor pengujian alamat TEX berjumlah 320, dengan input valid dan tidak valid untuk Mainnet, Testnet, dan Regtest, codec referensi, serta daftar periksa integrasi. Lisensi MIT, oleh Cryppit.  
+ZIP 320 vektor pengujian alamat TEX, dengan input valid dan tidak valid untuk Mainnet, Testnet, dan Regtest, codec referensi, serta daftar periksa integrator. MIT lisensi, oleh Cryppit.  
 [Kunjungi](https://github.com/cryppit/zcash-tex-vectors)
 
 ---

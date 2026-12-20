@@ -134,6 +134,10 @@ Wallet mai buɗaɗɗen tushe da mai amfani ke kula da ajiyarsa, mai aiki tsakani
 Dandali na bayar da tukwici kai tsaye wanda ba ya riƙe ajiyar kuɗi, inda kowace tukwici ke zuwa a matsayin ZEC mai kariya ta sirri. Yana tallafa wa hanyoyin shigar da kuɗi tsakanin blockchain daban-daban ta NEAR Intents.  
 [Ziyarci](https://tipz.cash/)
 
+### Zecfund
+Dandalin tara kuɗi na sirri da aka gina tare da ƙungiyar Zcash Türkiye. Masu shirya tara kuɗi suna tara ZEC don kansu ko wani aiki, masu bayar da gudummawa kuma suna bayarwa daga kowane wallet mai kariya ta sirri, kuma viewing key mai shigowa na zaɓi yana ba kowa damar tabbatar da gudummawar a kan blockchain. Gudummawar tana tafiya kai tsaye ga mai shirya tara kuɗin, Zecfund ba ya cajin kuɗin sarrafa mu'amalar, kuma ana duba kowace hanyar tara kuɗi da hannu.  
+[Ziyarci](https://zecfund.me/)
+
 ### CYZE
 Wallet na haɗin gwiwa da dandali na daidaita ayyuka da ke bai wa mambobin ƙungiya da yawa damar sarrafa kuɗaɗen Zcash masu kariya ta sirri tare. Yana amfani da sa hannun threshold na FROST, yana ba ƙungiyoyi damar amincewa da mu'amalar kudi ta Orchard tare, ba tare da bai wa mutum guda cikakken iko a kan wallet ɗin ba.  
 [Ziyarci](https://github.com/JustShieldMe/Cyze)
