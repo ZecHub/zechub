@@ -95,7 +95,7 @@ Zaino 개발자들도 위협 모델을 직접 인용하며 같은 주장을 합�
 
 | 서버 | 상태 (2026년 12월) | 백엔드 | 비고 |
 |:--|:--|:--|:--|
-| **lightwalletd** | 프로덕션 | JSON-RPC → Zebra / Zakura | 기존 Go 구현입니다. v0.7.0(2026년 12월)은 NU8 지원(PQ 투명 주소, ZIP v7 파싱)을 추가합니다. 기본 포트는 `:9067`입니다. |
+| **lightwalletd** | 프로덕션 | JSON-RPC → Zebra / Zakura | 기존 Go 구현입니다. v0.7.0(2026년 12월)은 NU8 지원(PQ 투명 주소, ZIP 248 v7 파싱)을 추가합니다. 기본 포트는 `:9067`입니다. |
 | **Zaino** (`zainod`) | 프로덕션 수준 | JSON-RPC 또는 동일 호스트의 Zebra 상태 | Zingo 팀의 Rust 인덱서입니다. 최근 버전은 0.11.0 전후입니다. `feat/nu7` 브랜치에서 NU7을 지원합니다. 기본적으로 TLS를 적용합니다. lightwalletd을 그대로 대체할 수 있습니다. |
 | **ztreamer** | 프로덕션 (fastz.cash) | 내장 또는 원격 Zakura | Zcash Labs의 고성능 Rust 인덱서입니다. v0.2 이상은 원격 모드(스냅샷, 피어 또는 원격 Zakura에서 동기화)와 P2P CompactTxStreamer을 추가합니다. 지역 [fastz.cash](https://fastz.cash) 네트워크를 구동합니다. |
 | **zingod** | 프로덕션 | 검증자 + 로컬 인덱스 | Zingo Labs 인덱서입니다. 처리량이 높고 NU7을 지원합니다. 공개 엔드포인트는 `zec.global`입니다. lightwalletd와 동일한 프로토콜을 사용합니다. |
