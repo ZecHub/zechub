@@ -5821,7 +5821,7 @@
       "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-6-luna+srvbase",
+      "tool": "codex/gpt-6-luna+srvbase+stampfix",
       "edited": false,
       "served_hash": "sha256:9c2a5fe6b9766605d0f1dd4362212ef99f59279e34eef267e83fd417c6798f71",
       "served_slug": "zcash-tech/zallet"
@@ -41811,7 +41811,7 @@
       "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna+handfix+srvbase",
+      "tool": "openai/gpt-6-luna+handfix+srvbase+stampfix",
       "edited": false,
       "served_hash": "sha256:9c2a5fe6b9766605d0f1dd4362212ef99f59279e34eef267e83fd417c6798f71",
       "served_slug": "zcash-tech/zallet"
