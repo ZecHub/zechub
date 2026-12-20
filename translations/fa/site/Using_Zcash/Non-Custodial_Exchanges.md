@@ -94,6 +94,7 @@ NEAR Intents همچنین [جریان‌های قیمت‌دهی یکپارچه 
 - **از اپلیکیشنی که استفاده می‌کنید شروع کنید.** این اپلیکیشن نقطه تماس اصلی شماست. شرایط API 1Click می‌گوید Intents Technology هیچ رابطه مستقیمی با کاربران اپلیکیشن‌هایی که بر پایه آن ساخته شده‌اند ندارد.
 - **NEAR Intents:** شرایط و سیاست حریم خصوصی در near.com/terms و near.com/privacy‏، به‌علاوه [شرایط API 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) و [ریسک و انطباق](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **پیگیری و پشتیبانی:** یک مبادله را در [NEAR Intents Explorer](https://explorer.near-intents.org) جست‌وجو کنید یا در [NEAR Intents Telegram](https://t.me/near_intents) بپرسید.
+- **THORChain مبادله‌ها و واریزهای پل Omni:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) یک Zcash شناسه تراکنش یا آدرس را می‌گیرد و نشان می‌دهد چه اتفاقی برای آن افتاده است. استفاده از آن رایگان است، به کلید نیاز ندارد و فقط خواندنی است.
 - **بازپرداخت‌ها:** یک مبادله ناموفق ممکن است به آدرس بازپرداختی که ارائه کرده‌اید بازگردانده شود، اما شرایط near.com می‌گوید بازپرداخت تضمین‌شده نیست. شرایط 1Click همچنین می‌گوید درخواست‌های بازیابی برای خطاهای کاربر زیر 300 USD بررسی نمی‌شوند.
 
 اکنون، بیایید چند مورد از صرافی‌های غیرامانی در دسترس را که معاملات Zcash را ممکن می‌کنند بررسی کنیم. استفاده از این پلتفرم‌ها راهی آسان برای تهیه کوین‌های Zcash بیشتر در اختیار شما قرار می‌دهد.
@@ -119,9 +120,9 @@ NEAR Intents همچنین [جریان‌های قیمت‌دهی یکپارچه 
 - [مبادله‌های متمرکز](/using-zcash/centralized-swaps): سرویس‌های مبادله فوری که بدون حساب صرافی کار می‌کنند.
 - [صرافی‌های امانی](/using-zcash/custodial-exchanges): صرافی‌هایی که وجوه شما را در یک حساب نگه می‌دارند.
 - [استخرهای محافظت‌شده](/using-zcash/shielded-pools): جایی که ZEC شما پس از یک مبادله خصوصی می‌شود.
-- [آدرس‌های یکپارچه](/using-zcash/unified-addresses): آدرس `u1` که بیشتر کیف‌های پول برای دریافت ZEC به شما می‌دهند.
+- [آدرس‌های یکپارچه](/using-zcash/unified-addresses): آدرس `u1` که بیشتر کیف‌پول‌ها برای دریافت ZEC به شما می‌دهند.
 - [Solana ZEC به محافظت‌شده](/using-zcash/solana-zec-to-shielded): انتقال ZEC از Solana به یک آدرس محافظت‌شده.
-- [استفاده خصوصی از ZEC](/guides/using-zec-privately): کارهایی که پس از رسیدن ZEC باید انجام دهید.
-- [چه کسی می‌تواند پرداخت Zcash شما را ببیند](/start-here/who-can-see-your-zcash-payment): آنچه در هر سمت یک پرداخت قابل مشاهده باقی می‌ماند.
+- [استفاده خصوصی از ZEC](/guides/using-zec-privately): چه کاری با ZEC خود انجام دهید، وقتی رسید.
+- [چه کسی می‌تواند Zcash Payment شما را ببیند](/start-here/who-can-see-your-zcash-payment): آنچه در هر سمت یک پرداخت قابل مشاهده باقی می‌ماند.
 
 **آخرین به‌روزرسانی:** اکتبر 2026
