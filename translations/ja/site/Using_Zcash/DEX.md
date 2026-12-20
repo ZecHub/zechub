@@ -6,15 +6,15 @@
 
 ZecHubはいずれの分散型取引所サービスも推奨していません。ご自身で調査してください。
 
-以下の各`###`見出しは、https://zechub.wiki/dex.上の1つのカードです。
-ここでブロックを追加、編集、削除すると、ウィキに反映されます。
+以下の各`###`見出しは、https://zechub.wiki/dex.上の1枚のカードです。
+ここでブロックを追加、編集、削除すると、Wikiに反映されます。
 
 ### NEAR Intents
 
 <img src="/nearintents.png" alt="NEAR Intents" width="200" height="100"/>
 
 - ウェブサイト: https://near.com/
-- 説明: NEARに対応した高速な取引所です。入金、売却、人気のTRUMP、MELANIA、BERAなどのミームトークンを含むスワップができます。
+- 説明: NEARのサポートによる高速な取引所です。入金、売却、人気のTRUMP、MELANIA、BERAなどのミームを含むスワップができます。
 
 ___
 
@@ -23,7 +23,7 @@ ___
 <img src="/nativeswap.png" alt="Nativeswap" width="200" height="100"/>
 
 - ウェブサイト: https://nativeswap.io/
-- 説明: Maya Protocolを介した、障壁のないネイティブなクロスチェーン取引です。ブリッジやラップドトークンを使わず、オンチェーンで直接取引できます。業界でも低水準の手数料と、資産の完全な管理を実現します。
+- 説明: Maya Protocolを通じた、障壁のないネイティブなクロスチェーン取引です。ブリッジやラップトークンを使わず、オンチェーンで直接取引できます。業界でも低水準の手数料と、完全な資産管理を実現します。
 
 ___
 
@@ -32,7 +32,7 @@ ___
 <img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - ウェブサイト: https://github.com/firoorg/FiroDEX-Desktop
-- 説明: アトミックスワップ用のデスクトップアプリです。現在はメンテナンスされていません。FiroがFiroDEX-Desktopリポジトリをアーカイブしており、最終リリースは0.8.2-beta（2025年2月）です。
+- 説明: アトミックスワップ対応のデスクトップアプリです。現在はメンテナンスされていません。FiroがFiroDEX-Desktopリポジトリをアーカイブしており、最終リリースは0.8.2-beta（2025年2月）です。
 
 ___
 
@@ -41,7 +41,7 @@ ___
 <img src="/leodex-logo.png" alt="LeoDex" width="200" height="100"/>
 
 - ウェブサイト: https://leodex.io
-- 説明: ZECとの間のクロスチェーンスワップに対応し、THORChain、Maya Protocol、Chainflip、NEAR Intents、Relay、Rangoを経由します。対応ルートではアカウント、KYC、ウォレット接続は不要です。
+- 説明: ZECとの間のクロスチェーンスワップに対応し、THORChain、Maya Protocol、Chainflip、NEAR Intents、Relay、Rangoを経由します。対応ルートでは、アカウント、KYC、ウォレット接続は不要です。
 
 ___
 
@@ -50,7 +50,7 @@ ___
 <img src="/bisonwallet-logo.png" alt="Bison Wallet" width="200" height="100"/>
 
 - ウェブサイト: https://dex.decred.org/
-- 説明: 暗号資産をピアツーピアで取引できます。取引手数料は不要です。KYCも不要です。
+- 説明: 暗号資産をピアツーピアで取引できます。取引手数料はありません。KYCも不要です。
 
 ___
 
@@ -59,7 +59,7 @@ ___
 <img src="/thorswapLogo.png" alt="THORSwap" width="200" height="100"/>
 
 - ウェブサイト: https://app.thorswap.finance/
-- 説明: THORChainを基盤とするクロスチェーンDEXです。ラップドトークンを使わずに、Bitcoin、Ethereum、その他の主要な資産間でネイティブスワップできます。
+- 説明: THORChainを利用したクロスチェーンDEXです。ラップトークンを使わずに、Bitcoin、Ethereum、その他の主要な資産間でネイティブスワップができます。
 
 ___
 
@@ -68,7 +68,7 @@ ___
 <img src="/routerProtocolLogo.png" alt="Router Protocol" width="200" height="100"/>
 
 - ウェブサイト: https://www.routerprotocol.com/
-- 説明: 複数のブロックチェーン間で、資産やデータをシームレスに移転できるクロスチェーン流動性トランスポートレイヤーです。
+- 説明: 複数のブロックチェーン間で、資産とデータをシームレスに転送できるクロスチェーン流動性トランスポート層です。
 
 ___
 
@@ -77,7 +77,7 @@ ___
 <img src="/peer-logo.jpg" alt="Peer" width="200" height="100"/>
 
 - ウェブサイト: https://peer.xyz/
-- 説明: プライバシーとユーザー管理を強化した、暗号資産を直接トランザクションできる分散型ピアツーピア取引所です。
+- 説明: プライバシーとユーザーによる管理を強化し、暗号資産を直接取引できる分散型ピアツーピア取引所です。
 
 ___
 
@@ -86,7 +86,7 @@ ___
 <img src="/rocketx-logo.jpg" alt="RocketX" width="200" height="100"/>
 
 - ウェブサイト: https://rocketx.exchange/
-- 説明: 複数のブロックチェーンにまたがるクロスチェーンスワップに対応し、最適なルーティングと競争力のあるレートを提供するハイブリッドDEXアグリゲーターです。
+- 説明: 最適なルーティングと競争力のあるレートで、複数のブロックチェーン間のクロスチェーンスワップを実現するハイブリッド型DEXアグリゲーターです。
 
 ___
 
@@ -95,7 +95,7 @@ ___
 <img src="/thorchain-logo.jpg" alt="THORChain" width="200" height="100"/>
 
 - ウェブサイト: https://swap.thorchain.org/
-- 説明: 分散型レイヤー1のクロスチェーン取引所です。ZEC、BTC、ETHなどのネイティブ資産を、ブリッジ、ラップドトークン、仲介者を使わずに直接スワップできます。
+- 説明: 分散型レイヤー1のクロスチェーン取引所です。ZEC、BTC、ETHなどのネイティブ資産を、ブリッジ、ラップトークン、中介者を使わずに直接スワップできます。
 
 ___
 
@@ -104,7 +104,7 @@ ___
 <img src="/loofta-logo.svg" alt="Loofta" width="200" height="100"/>
 
 - ウェブサイト: https://loofta.xyz/
-- 説明: カストディアルではない、プライベートな支払いとスワップのプラットフォームです。Zcashを決済レイヤーとして、チェーンをまたいで暗号資産をプライベートに送受信し、金融プライバシーを強化します。
+- 説明: カストディアルではない、プライベートな支払いとスワップのプラットフォームです。チェーンをまたいで暗号資産をプライベートに送受信でき、Zcashを決済レイヤーとして利用して金融プライバシーを強化します。
 
 
 ___
@@ -117,7 +117,7 @@ ___
 
 
 - ウェブサイト: https://zcashto.cash/
-- 説明: Peerを介して、カストディアルではないZECから法定通貨への換金ができます。シールドされたZECを送ると、Venmo、Cash App、Revolut、Zelle、Chime、Monzoなどの日常的な支払いアプリで、100以上の地域に出金できます。CEXアカウントは不要です。法定通貨での支払いの証明が確認されると、エスクローが完了します。
+- 説明: Peerを通じた、カストディアルではないZECから法定通貨への換金です。シールドされたZECを送ると、Venmo、Cash App、Revolut、Zelle、Chime、Monzoなどの日常的な支払いアプリで、100以上の地域に出金できます。CEXアカウントは不要です。法定通貨の支払い証明後にエスクローが完了します。
 
 ___
 
@@ -126,7 +126,7 @@ ___
 <img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
 
 - ウェブサイト: https://swap.shieldz.cash/swap/btc-to-zec
-- 説明: ZECとの間のカストディアルではないクロスチェーンスワップに対応しています。各見積もりではNEAR IntentsとMaya Protocolが競合し、送信前にすべてのルートが表示されます。アカウントは不要です。見積もりには0.15%の手数料が表示されます。ZECは公開型（t1、t3、またはtex1）のアドレスに送られるため、その後、ご自身のウォレットでシールドしてください。
+- 説明: ZECとの間で、カストディアルではないクロスチェーンスワップができます。見積もりごとにNEAR IntentsとMaya Protocolを競わせ、送信前にすべてのルートを表示します。アカウントは不要です。見積もりには0.15%の手数料が表示されます。ZECは公開型（t1、t3、またはtex1）アドレスに送られるため、その後、ご自身のウォレットでシールドしてください。
 
 ___
 
@@ -136,4 +136,4 @@ ___
 <img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - ウェブサイト: https://unpair.xyz
-- 説明: Zcashのシールドされたプールを通じて、任意の資産を別の資産にスワップできます。2つのホップの間でZECを保持する人を選べます。ブラウザー内で使い切りのウォレットを使うか、Unpairのサーバーを使うか、ご自身のZcashウォレットを使えます。アカウントは不要です。オープンソースです。
+- 説明: Zcashのシールドされたプールを通じて、任意の資産を別の資産にスワップできます。2つのホップ間でZECを保持する主体を選べます。ブラウザー内の使い捨てウォレット、Unpairのサーバー、またはご自身のZcashウォレットです。アカウントは不要です。オープンソースです。

@@ -1,22 +1,22 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Masu sarrafa Zcash Payment
+# Zcash Payment Masu sarrafa biyan kuɗi
 
-Hanyoyi 8 na karɓar ZEC a matsayin ɗan kasuwa, an kwatanta su gefe da gefe. An tantance kowannensu ta amfani da shafin mai samar da sabis da API nasa a **29 ga Yuli, 2026**. Tallafin kuɗaɗen sirrin kudi yana canzawa akai-akai, don haka ku tabbatar a shafin mai samar da sabis kafin ku haɗa shi.
+Hanyoyi 8 na karɓar ZEC a matsayin ɗan kasuwa, an kwatanta su gefe da gefe. An bincika kowannensu ta amfani da shafin mai samar da sabis ɗin da API ɗinsa a **29 Yuli 2026**. Tallafin kuɗaɗen sirri yana canzawa akai-akai, don haka ku tabbatar da bayanin a shafin mai samar da sabis ɗin kafin ku haɗa shi da tsarin ku.
 
 ## Wanne za ku zaɓa
 
-Don samun mafi yawan sirrin kudi da iko, ku yi amfani da **BTCPay Server**, **CipherPay** da kuke gudanarwa da kanku, ko **Zcash Payment Service** idan za ku iya ƙara ɗan lamba zuwa shafinku. Dukkansu suna amfani da kariya ta sirri, buɗaɗɗen tushe ne, kuma ba sa riƙe kuɗi a madadinku.
+Don samun mafi yawan sirri da iko, ku yi amfani da **BTCPay Server**, **CipherPay** da kuke sarrafawa da kanku, ko **Zcash Payment Service** idan za ku iya ƙara ɗan lamba zuwa shafinku. Dukkansu masu kariya ta sirri ne, buɗaɗɗen tushe ne, kuma ba sa riƙe muku kuɗi.
 
 Don karɓar biyan kuɗi a shago maimakon a intanet, ku yi amfani da **Flexa**.
 
-Don hanyar karɓar biyan kuɗi ta yanar gizo da kuke sarrafawa, inda biyan kuɗin bayyane ga jama'a zai yi, ku yi amfani da **NOWPayments**. **Plisio** ya dakatar da karɓar biyan kuɗi (ku duba sanarwar da ke ɗauke da kwanan wata a bayaninsa a ƙasa), don haka kada ku zaɓe shi a yanzu.
+Don wata hanyar karɓar biyan kuɗi ta intanet da ake karɓar biyan kuɗi na bayyane ga jama'a, ku yi amfani da **NOWPayments**. **Plisio** ta dakatar da karɓar biyan kuɗi (duba sanarwar mai kwanan wata a bayanin da ke ƙasa), don haka kada ku zaɓe ta a yanzu.
 
-Ga muhimmin bayani da ya dace a maimaita: na'urar sarrafa biyan kuɗi da ke amfani da adireshoshin bayyane kawai tana wallafa kowane adadin biyan kuɗi da adireshi a sarkar tubalan (blockchain). Haka kuma, idan kuna amfani da kowace na'urar sarrafa biyan kuɗi da ba ta riƙe kuɗi kuma kuke sarrafawa ta yanar gizo, kuna ba ta viewing key (viewing key) ɗinku, don haka kamfanin zai iya ganin biyan kuɗinku duk da cewa ba zai iya kashe su ba. Gudanarwa da kanku ce kaɗai hanyar guje wa hakan.
+Ga wani muhimmin abin tunawa: duk wata manhajar karɓar biyan kuɗi da take goyon bayan bayyane ga jama'a kawai tana wallafa kowace adadin kuɗi da adireshi a sarkar tubalan. Kuma idan kuna amfani da kowace manhajar karɓar biyan kuɗi marar ajiyar kuɗi da kamfani ke kula da ita, kuna miƙa mata viewing key, don haka kamfanin zai iya ganin biyan kuɗinku duk da cewa ba zai iya kashe su ba. Gudanarwa da kanku ita ce hanya ɗaya tilo ta kauce wa hakan.
 
-**Gargadin aiki na ZGo, 29 ga Yuli, 2026.** Backend na ZGo a api.zgo.cash ya mayar da HTTP 503 a dukkan wuraren API yayin da ake duba wannan shafi. Ba a yi watsi da aikin ba, kuma mai kula da shi ya kasance mai aiki a cikin al'umma a wannan watan, amma ku tabbatar sabis ɗin yana aiki kafin ku dogara da shi.
+**Gargadin sabis na ZGo, 29 Yuli 2026.** Backend na ZGo a api.zgo.cash ya mayar da HTTP 503 a kowace hanyar sadarwa yayin da ake binciken wannan shafi. Ba a yi watsi da aikin ba kuma mai kula da shi ya kasance mai aiki a cikin al'umma a wannan wata, amma ku tabbatar sabis ɗin yana aiki kafin ku dogara da shi.
 
 ## Kwatanta zaɓuɓɓukan
 
@@ -24,155 +24,155 @@ Ga muhimmin bayani da ya dace a maimaita: na'urar sarrafa biyan kuɗi da ke amfa
 
 ### Yadda ake karanta katunan
 
-- **Riƙe kuɗi** yana nuna ko mai sarrafa biyan kuɗin yana riƙe da ZEC ɗinku. Rashin riƙe kuɗi yana nufin ana tura su zuwa wallet ɗin da kuke sarrafawa.
-- **ZEC masu kariya ta sirri** yana nuna ko za a iya biyan kuɗi zuwa pool mai kariya ta sirri. Bayyane kawai yana nufin adadin kuɗin da adireshoshin suna bayyane ga jama'a a sarkar tubalan.
-- **Gudanarwa da kanku** yana nuna ko za ku iya sarrafa manhajar da kanku, ba tare da wani kamfani a tsakaninku ba.
-- **Kudin sarrafa mu'amalar ɗan kasuwa** ba ya haɗa da kudin sarrafa mu'amalar Zcash na cibiyar sadarwa, waɗanda wani ke biya a kowane hali.
+- **Riƙe kuɗi** na nufin ko manhajar karɓar biyan kuɗin tana riƙe da ZEC ɗinku. Marar riƙe kuɗi na nufin ana aika su zuwa wallet da kuke sarrafawa.
+- **ZEC mai kariya ta sirri** na nufin ko za a iya biya ku cikin rukunin ZEC masu kariya ta sirri. Bayyane ga jama'a kawai na nufin adadin kuɗi da adireshoshin suna bayyane ga jama'a a sarkar tubalan.
+- **Gudanarwa da kanku** na nufin ko kuna iya sarrafa manhajar da kanku, ba tare da wani kamfani a tsakiya ba.
+- **Kudin sarrafa mu'amalar ɗan kasuwa** ba ya haɗa da Zcash kuɗaɗen sarrafa mu'amalar hanyar sadarwa, waɗanda wani ke biya a kowane hali.
 
-Idan mai samar da sabis bai wallafa wani bayani ba, bayaninsa zai ce …ba a bayyana ba… ko …ba a rubuta ba… maimakon yin zato. Wannan ba daidai yake da …babu… ba.
+Idan mai samar da sabis bai wallafa wani bayani ba, bayanin zai ce …ba a bayyana ba… ko …ba a rubuce ba… maimakon a yi zato. Wannan ba ya nufin …babu….
 
 ## [CipherPay](https://www.cipherpay.app)
 
-*Karɓi Zcash cikin mintuna, Ba ya riƙe kuɗi, Babu bayanan mai siye, Babu mai shiga tsakani.*
+*Karɓi Zcash cikin mintuna, ba tare da mai riƙe kuɗi ba, babu bayanan mai saye, babu mai shiga tsakani.*
 
-Kuna ba CipherPay maɓallin kallo kawai, don haka biyan kuɗi yana zuwa kai tsaye zuwa wallet ɗinku kuma ba ya riƙe kuɗi ko kaɗan. Yana amfani da sabon adireshi ga kowane daftarin biyan kuɗi.
+Kuna ba CipherPay maɓallin duba kawai, don haka biyan kuɗi yana tafiya kai tsaye zuwa wallet ɗinku kuma ba ya riƙe kuɗi. Yana amfani da sabon adireshi ga kowace takardar neman biyan kuɗi.
 
-Orchard kawai. Babu tallafin Sapling ko na bayyane ga jama'a, duk da cewa README na ma'ajiyar lamba ya ambaci Sapling.
+Orchard kaɗai. Babu tallafin Sapling ko na bayyane ga jama'a, duk da cewa README na ma'ajiyar lambar yana ambaton Sapling.
 
-Kudinsa 1% ne ga kowane biyan kuɗi, kuma babu kuɗi ko kaɗan idan kuna gudanar da shi da kanku. Dukkan manhajar buɗaɗɗen tushe ce, a matsayin fayil ɗin Rust binary mai SQLite ko kuma hoton Docker. Babu buƙatar KYC, kuma masu siye ba sa buƙatar asusu.
+Kudin sa 1% ne ga kowane biyan kuɗi, kuma babu komai idan kun sarrafa shi da kanku. Dukkan manhajar buɗaɗɗen tushe ce, a matsayin fayil ɗin binary na Rust tare da SQLite ko kuma hoton Docker. Babu KYC, kuma masu saye ba sa buƙatar asusu.
 
-Haɗin manhajar ya haɗa da Shopify, WooCommerce, REST API, shafin karɓar biyan kuɗi, hanyoyin haɗin biyan kuɗi, da QR na biyan kuɗi kai tsaye.
+Haɗin tsarin ya haɗa da Shopify, WooCommerce, REST API, shafin biyan kuɗi da aka shirya, hanyoyin biyan kuɗi da QR na biyan kuɗi da mutum yake yi a wurin.
 
-Akwai abubuwa biyu da za ku yi la'akari da su. An ƙaddamar da shi a Fabrairu 2026, kuma ba a wallafa wani binciken tsaron sa ba. A matakin sabis ɗin da ake sarrafawa ta yanar gizo, mai gudanarwa yana riƙe da viewing key ɗinku, don haka yana iya ganin biyan kuɗinku. Gudanar da shi da kanku yana kawar da hakan. Biyan kuɗi mai kariya ta sirri ba ya juyawa, don haka don mayar da kuɗi sai mai siye ya ba ku adireshi.
+Akwai abubuwa 2 da ya kamata ku yi la'akari da su. An ƙaddamar da shi a Fabrairu 2026 kuma ba a wallafa wani binciken tsaro ba. A matakin sabis ɗin da aka shirya, mai sarrafa sabis ɗin yana riƙe da viewing key ɗinku, don haka yana iya ganin biyan kuɗinku. Sarrafa shi da kanku yana kawar da hakan. Biyan kuɗi masu kariya ta sirri sukan zama na ƙarshe, don haka don mayar da kuɗi mai saye zai buƙaci ya ba ku adireshi.
 
-**An tantance ta ƙarshe:** 2026-07-29
+**An tabbatar da ƙarshe:** 2026-07-29
 
 ## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 
-*BTCPay Server na'urar sarrafa biyan kuɗi ce ta kuɗaɗen intanet mai buɗaɗɗen tushe da ake sarrafawa da kanku.*
+*BTCPay Server manhajar karɓar biyan kuɗin kuɗaɗen intanet ce mai buɗaɗɗen tushe da kuke sarrafawa da kanku.*
 
-Mafi kyawun zaɓi wajen riƙe kuɗi. Backend ɗin wallet ɗinta na kallo kawai ne kuma ba ya riƙe seed ko maɓallin sirri, don haka ko da an kutsa cikin uwar garken ba za a iya kashe kuɗinku ba.
+Ita ce zaɓi mafi ƙarfi wajen hana wani riƙe kuɗinku. Backend na wallet ɗinta yana iya kallo kawai kuma ba ya riƙe seed ko maɓallin sirri, don haka ko da an kutsa uwar garken, ba za a iya kashe kuɗinku ba.
 
-Kariya ta sirri kawai, tana tallafa wa Sapling, Orchard da Unified Addresses. Babu madadin adireshi bayyane ga jama'a, don haka kada ku shirya amfani da shi.
+Tana tallafa wa kariya ta sirri kawai, ciki har da Sapling, Orchard da Unified Addresses. Babu madadin bayyane ga jama'a, don haka kada ku tsara aiki bisa zaton akwai shi.
 
-Don girka shi kuna buƙatar cokali mai yatsu na btcpay-zcash Docker a reshen feat/zec, da viewing key da aka fitar daga wallet kamar Zkool ko Zingo. Ta tsohuwa yana haɗuwa da lightwalletd na nesa, ko kuma kuna iya gudanar da Zebra da lightwalletd da kanku.
+Don girka ta kuna buƙatar fork ɗin btcpay-zcash Docker a reshen feat/zec, da viewing key da aka fitar daga wallet kamar Zkool ko Zingo. A yadda aka saba tana magana da lightwalletd na nesa, ko kuma kuna iya sarrafa Zebra da lightwalletd da kanku.
 
-Akwai iyaka guda da ya kamata ku sani: plugin ɗin yana amfani da wallet guda ɗaya na Zcash ga duk shagunan da ke kan misali ɗaya, don haka kada ku gudanar da shi a uwar garken da aka raba. Ana aiki kan ƙara wallet na kowane shago.
+Akwai iyaka ɗaya da ya kamata ku sani: plugin ɗin yana amfani da wallet Zcash guda ɗaya ga kowane shago a kan wani instans, don haka kada ku sarrafa shi a kan uwar garken da wasu ke rabawa. Ana aiki kan wallet na kowane shago.
 
-Babu kuɗin amfani da manhajar kanta. Kuna biyan kudin sarrafa mu'amalar Zcash na cibiyar sadarwa da kuɗin masaukin yanar gizo.
+Babu kudin amfani da manhajar kanta. Kuna biyan Zcash kuɗaɗen sarrafa mu'amalar hanyar sadarwa da kuɗin masaukin yanar gizonku.
 
-**An tantance ta ƙarshe:** 2026-07-29
+**An tabbatar da ƙarshe:** 2026-07-29
 
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-*Na'urar sarrafa Zcash payment kyauta ce da ake sarrafawa da kanku ga 'yan kasuwar intanet, ana gudanar da ita a matsayin akwati na Docker ko a saka ta a cikin manhaja a matsayin kunshin Rust.*
+*Manhajar karɓar biyan kuɗi ta Zcash payment kyauta ce, mai sarrafa kanta, ga ’yan kasuwar intanet. Ana iya sarrafa ta a matsayin akwati na Docker ko saka ta cikin manhaja a matsayin crate na Rust.*
 
-Na'urar sarrafa biyan kuɗi ce kyauta kuma mai buɗaɗɗen tushe (MIT), Andrew Arnott ne ya gina ta, kuma yana amfani da ita don karɓar biyan kuɗi na gaske a manhajarsa.
+Manhaja ce ta karɓar biyan kuɗi kyauta kuma buɗaɗɗiyar tushe (MIT), wadda Andrew Arnott ya gina, kuma tuni yake amfani da ita wajen karɓar biyan kuɗi na gaske a manhajarsa.
 
-Tana riƙe da maɓallin kallon kuɗin shigowa kawai (UIVK). Tana iya ganin biyan kuɗi suna shigowa amma ba za ta iya kashe su ba, don haka ko da an kutsa cikin uwar garken ba za a iya tura kuɗinku ba. Maɓallin yana nan a uwar garkenku, don haka babu kamfani da zai ga biyan kuɗinku.
+Abin da take riƙewa kawai shi ne maɓallin duba kuɗi masu shigowa (UIVK). Tana iya ganin biyan kuɗi sun iso amma ba za ta iya kashe su ba, don haka ko da an kutsa uwar garken, ba za a iya motsa kuɗinku ba. Maɓallin yana nan a kan uwar garkenku, don haka babu wani kamfani da zai ga biyan kuɗinku.
 
-Kowane lokacin biyan kuɗi yana samun sabon unified address mai karɓa ta Sapling da Orchard, ba tare da adireshi bayyane ga jama'a ba. Biyan kuɗi yana zuwa kai tsaye zuwa wallet ɗinku.
+Kowane shafin biyan kuɗi yana samun sabon unified address mai masu karɓar Sapling da Orchard, amma ba shi da na bayyane ga jama'a. Biyan kuɗi yana tafiya kai tsaye zuwa wallet ɗinku.
 
-Babu kuɗin amfani, asusu ko ma'aunin yawan amfani. Kuna biyan kudin sarrafa mu'amalar Zcash na cibiyar sadarwa da na masaukin yanar gizo.
+Babu kudin amfani, babu asusu, kuma babu ma'aunin amfani. Kuna biyan Zcash kuɗaɗen sarrafa mu'amalar hanyar sadarwa da kuɗin masaukin yanar gizonku.
 
-Ana sarrafa ta da kanku kawai: akwati ɗaya na Docker, ko kunshin Rust a cikin manhajar da kuke gudanarwa. Tana karanta chain daga uwar garken lightwalletd da kuka zaɓa, don haka ba kwa buƙatar full node.
+Dole ne ku sarrafa ta da kanku: akwati ɗaya na Docker, ko crate na Rust a cikin manhajar da kuke sarrafawa tuni. Tana karanta chain daga uwar garken lightwalletd da kuka zaɓa, don haka ba kwa buƙatar full node.
 
-Saita ta yana buƙatar lamba, ba plugin ba. Shafinku yana neman adireshin biyan kuɗi da lambar QR daga sabis ɗin lokacin biyan kuɗi, kuma sabis ɗin yana sanar da shafinku lokacin da kuɗi suka shigo ta amfani da saƙonnin webhook da aka sa hannu. Akwai npm client don backend na JavaScript da TypeScript, da shagon misali na [demo store](https://github.com/nerdcash/zcash-payment-demo-store) mai buɗaɗɗen tushe da za ku iya kwaikwaya. Babu plugin na Shopify ko WooCommerce, don haka kuna buƙatar ikon sarrafa lambar shafinku, ko mai habbaka manhaja da ke da shi.
+Saita ta yana buƙatar rubuta lamba, ba plugin ba. Shafinku yana neman adireshin biyan kuɗi da QR daga sabis ɗin a lokacin biyan kuɗi, sannan sabis ɗin yana sanar da shafinku lokacin da kuɗin suka iso ta amfani da saƙonnin webhooks da aka sa hannu. Akwai npm client na backend ɗin JavaScript da TypeScript, da wani shagon gwaji mai buɗaɗɗen tushe na [demo store](https://github.com/nerdcash/zcash-payment-demo-store) wanda za ku iya kwafi. Babu plugin na Shopify ko WooCommerce, don haka kuna buƙatar ikon gyara lambar shafinku, ko kuma mai habbaka manhaja da yake da wannan ikon.
 
-Abubuwan da za ku yi la'akari da su. Sabon aiki ne: an fara ma'ajiyar lambar a Yuni 2026, npm client yana kan sigar 0.1, har yanzu babu wani sabon sakin sigar da aka yi wa alama, kuma ba a wallafa wani binciken tsaro ba. API ɗinsa ba shi da nasa tsarin shiga, don haka ku ajiye shi a kan hanyar sadarwa mai zaman kanta kuma kada ku buɗe shi ga intanet. Kuma kamar kowane biyan kuɗi mai kariya ta sirri, don mayar da kuɗi sai mai siye ya ba ku adireshi.
+Abubuwan da ya kamata ku yi la'akari da su. Sabuwar manhaja ce: an fara ma'ajiyar lambar a Yuni 2026, npm client yana sigar 0.1, har yanzu babu sigogin da aka fitar, kuma ba a wallafa wani binciken tsaro ba. API ɗinta ba ta da nata hanyar shiga, don haka ku ajiye ta a cibiyar sadarwa mai zaman kanta kuma kada ku taɓa buɗe ta ga intanet. Kuma kamar kowace biyan kuɗi mai kariya ta sirri, don mayar da kuɗi mai saye zai buƙaci ya ba ku adireshi.
 
-**An tantance ta ƙarshe:** 2026-11-01
+**An tabbatar da ƙarshe:** 2026-11-01
 
 ## [ZGo](https://zgo.cash/)
 
-*ZGo dandali ne na biyan kuɗi ta na'ura mai amfani da lantarki wanda ke tura kuɗi kai tsaye daga abokin cinikinku zuwa gare ku, ba tare da wasu kamfanoni ba.*
+*ZGo dandali ne na biyan kuɗi ta lantarki wanda ke aika kuɗi kai tsaye daga abokin cinikinku zuwa gare ku, ba tare da wani ɓangare na uku ba.*
 
-Na'urar karɓar biyan kuɗi ce da kuke gudanarwa a burauza, don haka kwamfutar tafi-da-gidanka, kwamfutar hannu ko waya ta zama wurin karɓar biyan kuɗi. Akwai kuma plugin na WooCommerce da REST API. Vergara Technologies ne ya gina ta, kuma Zcash Community Grants ne ya ba da kuɗin, har da sauyawa daga zcashd zuwa Zebra.
+Na'urar karɓar kuɗi ce da kuke sarrafawa a cikin burauza, don haka kwamfutar tafi-da-gidanka, kwamfutar hannu ko waya ta zama wurin biyan kuɗi. Akwai kuma plugin na WooCommerce da REST API. Vergara Technologies ne ya gina ta, kuma Zcash Community Grants ne ya ba da tallafin kuɗi, ciki har da sauyawa daga zcashd zuwa Zebra.
 
-Kuɗi suna tafiya daga abokin ciniki kai tsaye zuwa wallet ɗinku, ba tare da kowa a tsakaninku ba.
+Kuɗi suna tafiya daga abokin ciniki kai tsaye zuwa wallet ɗinku, ba tare da wani a tsakani ba.
 
-Tana amfani da kariya ta sirri, tana tallafa wa Sapling da Orchard ta Unified Addresses, kuma tana bin ZIP 321. Babu wata majiya ta yanzu da ta ce tana sarrafa adireshoshin bayyane ga jama'a, don haka wannan shafi ba ya ƙara da'awar haka.
+Tana da kariya ta sirri, tana tallafa wa Sapling da Orchard ta hanyar Unified Addresses, kuma tana bin ZIP 321. Babu wani tushe na yanzu da ya ce tana sarrafa adireshoshin bayyane ga jama'a, don haka wannan shafi ba ya ƙara cewa tana yin hakan.
 
-Ba za ku iya sarrafa ta da kanku da gaske ba. ZGo ne ke gudanar da ababen more rayuwa na Zcash a madadinku, kuma ba a wallafa jagorar turawa zuwa aiki ba. Lambar tana ga jama'a a Git server na mai kula da ita, duk da cewa kwafin GitLab da mutane kan samu yawanci madubi ne na 2022 da ya tsufa.
+Ba za ku iya sarrafa ta da kanku da gaske ba. ZGo ne ke tafiyar da tsarin Zcash a madadinku kuma bai wallafa jagorar girkawa ba. Ana samun lambar a bainar jama'a a uwar garken Git ta mai kula da manhajar, ko da yake kwafin GitLab da mutane suka fi samu tsohon madubi ne na 2022.
 
-Ba kyauta ba ce ma. ZGo na sayar da zaman amfani da aka biya tun farko, kuma ana buƙatar zaman Pro don WooCommerce, amma a halin yanzu ba a iya shiga shafin farashi, don haka ba a kawo adadi a nan ba.
+Ba kyauta ba ce kuma. ZGo na sayar da zaman amfani da aka biya tun da farko, kuma ana buƙatar zaman Pro don WooCommerce, amma a yanzu ba a iya shiga shafin farashi, don haka ba a bayar da adadi a nan ba.
 
-**An tantance ta ƙarshe:** 2026-07-29
+**An tabbatar da ƙarshe:** 2026-07-29
 
 ## [Flexa](https://flexa.co/)
 
-*Flexa cibiyar sadarwa ce ta biyan kuɗi da ke ba abokan ciniki damar kashe kadarorin dijital, ciki har da Zcash, a shagunan sayarwa ta amfani da wallet ɗin da suke riƙe da kansu.*
+*Flexa cibiyar sadarwar biyan kuɗi ce da ke ba abokan ciniki damar kashe kadarorin dijital, ciki har da Zcash, a shagunan sayar da kayayyaki ta amfani da wallet na ajiyar da suke sarrafawa da kansu.*
 
-Flexa ba hanyar karɓar biyan kuɗi ta yanar gizo ba ce, don haka ba za ta maye gurbin sauran da ke nan ba. Abokin ciniki yana buɗe wallet mai tallafin Flexa kamar Zodl, ya nuna lambar amfani sau ɗaya, sai shagon ya duba ta. Babu daftarin biyan kuɗi na ZEC ko plugin na kasuwancin intanet.
+Flexa ba hanyar karɓar biyan kuɗi ba ce, don haka ba ta maye gurbin sauran zaɓuɓɓukan nan ba. Abokin ciniki yana buɗe wallet mai tallafin Flexa kamar Zodl, ya nuna lambar amfani sau ɗaya, sannan shago ya duba ta. Babu takardar neman biyan kuɗin ZEC kuma babu plugin na kasuwancin intanet.
 
-Abokin ciniki yana riƙe da kuɗaɗensa har zuwa lokacin biya. Ku a matsayinku na ɗan kasuwa ba ku taɓa karɓar ZEC ba. Flexa yana biyan ku a kuɗin da kuka zaɓa, don haka su ne ke kula da ɓangaren kuɗin intanet.
+Abokin ciniki yana riƙe da kuɗinsa har zuwa lokacin biyan kuɗi. Ku a matsayin ɗan kasuwa ba ku taɓa karɓar ZEC ba. Flexa yana biyan ku a kuɗin da kuka zaɓa, don haka su ne ke kula da ɓangaren kuɗin intanet.
 
-Sanarwar Flexa da kansa ta bayyana haɗin Zcash a matsayin biyan kuɗi da ZEC masu kariya ta sirri. Ba a wallafa irin adireshin da Flexa ke biya zuwa gare shi a ko'ina ba.
+Sanarwar Flexa da kansa ta bayyana cewa haɗin Zcash yana ba da damar biyan kuɗi da ZEC masu kariya ta sirri. Ba a wallafa ko'ina irin adireshin da Flexa ke karɓar kuɗi zuwa gare shi ba.
 
-Kudin sarrafa mu'amalar 1% ne ga kowane biyan kuɗi, tare da canza kuɗi da riƙe kadarori ba tare da ƙarin kuɗi ba.
+Kudin sarrafa mu'amalar shi ne 1% a kowane biyan kuɗi, kuma an haɗa musanya da riƙe kuɗi ba tare da ƙarin kuɗi ba.
 
-Yana aiki a Amurka, kuma tun daga Yuli 2026 a ƙasashe da yankuna 37 na SEPA. Ba a bayyana ko ana iya kashe ZEC musamman a Turai ba.
+Yana aiki a Amurka, kuma tun daga Yuli 2026 a ƙasashe da yankuna 37 na SEPA. Ba a bayyana ko za a iya kashe ZEC musamman a Turai ba.
 
-**An tantance ta ƙarshe:** 2026-07-29
+**An tabbatar da ƙarshe:** 2026-07-29
 
 ## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 
-*NOWPayments hanyar karɓar biyan kuɗin kuɗaɗen intanet ce da ke ba 'yan kasuwa damar karɓar Zcash payments da gudummawa cikin sauƙi.*
+*NOWPayments wata manhajar karɓar biyan kuɗin kuɗaɗen intanet ce da ke ba ’yan kasuwa damar karɓar Zcash payments da gudummawa cikin sauƙi.*
 
-Babu tallafin kariya ta sirri. Takardunsu na koyarwa sun ce a saita adireshi bayyane ga jama'a don Zcash, kuma ZEC ne kaɗai kuɗin da suka ware ta wannan hanyar. Kowane biyan kuɗin da kuka karɓa bayyane yake ga jama'a a sarkar tubalan.
+Ba ta tallafa wa kariya ta sirri. Takardunta suna gaya muku ku saita adireshin bayyane ga jama'a don Zcash, kuma ZEC ita ce kuɗin intanet kaɗai da ta ware ta wannan hanya. Kowace biyan kuɗi da kuka karɓa tana bayyane ga jama'a a sarkar tubalan.
 
-Ba sa riƙe kuɗi ta tsohuwa. FAQ ɗinsu ya ce ba sa adana kuɗi kuma ba sa riƙe maɓallan sirri. Akwai zaɓin ma'aunin kuɗi na ajiya, don haka ku duba saitunan asusunku idan kuna son tabbatarwa.
+A yadda aka saba ba ta riƙe kuɗi. FAQ ɗinta ya ce ba sa adana kuɗi kuma ba sa taɓa riƙe maɓallan sirri. Akwai zaɓin ma'aunin kuɗin da ake riƙewa, don haka ku duba saitunan asusunku idan kuna son tabbatarwa.
 
-Kudin sarrafa mu'amalar 0.5% ne idan an biya kai tsaye, ko 1% idan an biya kuɗaɗe da yawa, ƙayyadadden farashi, ko …mai amfani ya biya kuɗin sarrafa mu'amalar…, ban da kudin sarrafa mu'amalar cibiyar sadarwa.
+Kudin sarrafa mu'amala shi ne 0.5% idan kuɗin na kuɗin intanet ɗaya ne, ko 1% idan ana amfani da kuɗaɗe da dama, ƙima tabbatacciya, ko zaɓin …mai amfani ne zai biya kuɗin sarrafa mu'amalar…, ban da kuɗaɗen sarrafa mu'amalar hanyar sadarwa.
 
-Ana samunsa a duniya sai dai inda doka ta hana. Ba kwa buƙatar KYC don fara karɓar kuɗin intanet; ana buƙatarsa ne kawai don cire kuɗin gargajiya.
+Ana samunsa a faɗin duniya sai dai wuraren da doka ta hana. Ba kwa buƙatar KYC don fara karɓar kuɗin intanet, amma kuna buƙatarsa don cire kuɗin fiat kawai.
 
-**An tantance ta ƙarshe:** 2026-07-29
+**An tabbatar da ƙarshe:** 2026-07-29
 
 ## [Plisio](https://plisio.net/)
 
-*Plisio hanyar karɓar biyan kuɗin kuɗaɗen intanet ce da ta lissafa tallafin Zcash. An dakatar da sarrafa biyan kuɗi a halin yanzu; ku duba sanarwar da ke ɗauke da kwanan wata a sama.*
+*Plisio manhajar karɓar biyan kuɗi ta kuɗaɗen intanet ce wadda ta lissafa tallafin Zcash. A halin yanzu an dakatar da sarrafa biyan kuɗi; duba sanarwar mai kwanan wata a sama.*
 
-> **An dakatar da biyan kuɗi — an duba 12 ga Nuwamba, 2026.** Shafin Plisio na [homepage](https://plisio.net/) ya ce an dakatar da biyan kuɗin shigowa da fita na ɗan lokaci yayin da ake aikin dawo da sabis. Ku tuntubi mai samar da sabis kafin aika kuɗi. Shafinsa na musamman kan Zcash a halin yanzu yana mayar da 404; wannan ba ya tabbatar da cewa an cire ZEC daga jerin kuɗaɗen da ake tallafawa. An sake duba bayanan kuɗi, riƙe kuɗi da tallafin adireshi da ke ƙasa a ƙarshe a 29 ga Yuli, 2026, kuma ba a sake tantance su ba.
+> **An dakatar da biyan kuɗi — an duba 12 Nuwamba 2026.** Shafin Plisio na [homepage](https://plisio.net/) ya ce an dakatar da biyan kuɗi masu shigowa da masu fita na ɗan lokaci yayin da ake aikin maido da sabis. Ku tuntuɓi mai samar da sabis ɗin kafin aika kuɗi. Shafinsa na musamman game da Zcash a halin yanzu yana mayar da 404; wannan ba ya tabbatar da cewa an cire ZEC daga jerin. An sake duba bayanan kuɗin sarrafa mu'amala, riƙe kuɗi da tallafin adireshi da ke ƙasa a ƙarshe a 29 Yuli 2026 kuma ba a sake tabbatar da su ba.
 
-Ku ɗauke shi a matsayin mai riƙe kuɗi. Tallan Plisio ya kira shi mai zaman kansa wajen riƙe kuɗi, amma shafukan taimakonsa sun bayyana ma'aunin kuɗi da ake riƙewa a dandali, ajiya mai tsaro da tsarin cire kuɗi. Ba a iya tabbatar da ikirarin cewa ba ya riƙe kuɗi ba.
+Ku ɗauke shi a matsayin sabis mai riƙe kuɗi. Tallan Plisio ya kira shi marar riƙe kuɗi, amma shafukan taimakonsa da kansa suna bayyana ma'aunin kuɗin da ake riƙewa a dandali, ajiyar sanyi da tsarin cire kuɗi. Ba a iya tabbatar da ikirarin cewa ba ya riƙe kuɗi ba.
 
-Plisio bai taɓa bayyana irin adireshin Zcash da yake amfani da shi ba, don haka ku ɗauka cewa adireshi bayyane ga jama'a ne har sai an tabbatar da akasin haka.
+Plisio bai taɓa bayyana irin adireshoshin Zcash da yake amfani da su ba, don haka ku ɗauka cewa bayyane ga jama'a ne har sai an tabbatar da akasin haka.
 
-Wallet ɗin kyauta ne, hanyar karɓar biyan kuɗi da API suna cin 0.5%, White Label kuma 1.5%. White Label sake sanya suna ne ga sabis ɗinsu da suke sarrafawa, ba gudanarwa da kanku ba.
+Wallet ɗin kyauta ne, manhajar karɓar biyan kuɗi da API suna da kuɗin 0.5%, White Label kuma 1.5%. White Label sake sanya wa sabis ɗinsu na intanet suna ne, ba sarrafa shi da kanku ba.
 
-Ba kwa buƙatar KYC don karɓar biyan kuɗi, kuma ba a wallafa jerin ƙasashen da aka hana ba.
+Ba kwa buƙatar KYC don karɓar biyan kuɗi, kuma ba a wallafa jerin ƙasashen da aka ƙuntata ba.
 
-**An tantance ta ƙarshe:** 2026-07-29
+**An tabbatar da ƙarshe:** 2026-07-29
 
 ## [Binance Pay](https://pay.binance.com/en)
 
-*Binance Pay dandali ne na biyan kuɗin kuɗaɗen intanet wanda ke tallafa wa Zcash payments.*
+*Binance Pay dandali ne na biyan kuɗin kuɗaɗen intanet da ke tallafa wa Zcash payments.*
 
-Binance yana ƙin karɓar ZEC da aka aika daga adireshoshin masu kariya ta sirri. Wannan ƙin karɓar ne ya sa aka ƙirƙiri adireshoshin TEX.
+Binance yana ƙin karɓar ZEC da aka aika daga adireshoshin da ke da kariya ta sirri. Wannan ƙin karɓar ne ya sa aka ƙirƙiri adireshoshin TEX.
 
-Yana riƙe da kuɗi gaba ɗaya. Ana tura biyan kuɗi tsakanin wallet ɗin Binance Pay a wajen blockchain, kuma kuna buƙatar asusun Binance da aka tantance.
+Yana riƙe da kuɗi gaba ɗaya. Ana motsa biyan kuɗi tsakanin wallet ɗin Binance Pay a waje da blockchain, kuma kuna buƙatar asusun Binance da aka tabbatar.
 
-Canja kuɗi daga wallet zuwa wallet kyauta ne, biyan kuɗi daga ɗan kasuwa yana cin 0.8% har zuwa iyakar 5 USD, kuma 'yan kasuwar Mini Program suna biyan 1%.
+Canja kuɗi daga wallet zuwa wallet kyauta ne, biyan kuɗin ɗan kasuwa yana da kuɗin 0.8% wanda bai wuce 5 USD ba, ’yan kasuwar Mini Program kuma suna biyan 1%.
 
-Ku duba samuwarsa a inda kuke kafin ku dogara da shi. Ba a bayar da Binance Pay a wasu ƙasashe da masana'antu ba, an cire ZEC daga jerin da masu amfani a Faransa, Spain, Italiya da Poland za su iya amfani da shi tun 2023, kuma an samu tangarda ga sabis a EEA ƙarƙashin MiCA.
+Ku bincika samuwarsa a inda kuke kafin ku dogara da shi. Ba a bayar da Binance Pay a wasu ƙasashe da masana'antu, an cire ZEC daga jerin ga masu amfani a Faransa, Spain, Italiya da Poland tun 2023, kuma sabis a yankin EEA ya samu matsala bisa ƙa'idar MiCA.
 
-**An tantance ta ƙarshe:** 2026-07-29
+**An tabbatar da ƙarshe:** 2026-07-29
 
 ## Ba a ƙara karɓar ZEC
 
-An taɓa saka waɗannan biyun a nan. An duba jerin kuɗaɗen da kowane mai samar da sabis ya wallafa a shafinsa kai tsaye a 29 ga Yuli, 2026, kuma Zcash ba ya cikin jerin duka biyun.
+An jera waɗannan biyun a nan a da. An duba jerin kuɗaɗe na kai tsaye na kowane mai samar da sabis a 29 Yuli 2026, kuma Zcash ba ya cikin ko wanne.
 
-**CoinPayments** bai saka ZEC a jerin kuɗaɗen v2, tsohon jerin ko API ɗin kuɗaɗen da ake tallafawa a yanzu ba, kuma labarinsa na Zcash yanzu yana tura mutane zuwa shafin farko.
+**CoinPayments** ba ya jera ZEC a jerin kuɗaɗen v2, jerin tsofaffi ko API ɗin kuɗaɗensa na yanzu, kuma labarin Zcash yanzu yana tura masu ziyara zuwa babban shafin.
 
-**CoinGate** bai saka ZEC a shafinsa na kuɗaɗen da ake tallafawa ko API na jama'a ba. Ba a sanar da cire shi daga jerin ba, saboda haka ba a san dalili ko kwanan watan ba.
+**CoinGate** ba ya jera ZEC a shafin kuɗaɗen da yake tallafawa ko a API ɗinsa na jama'a. Ba a sanar da cirewar ba, don haka ba a san dalili ko kwanan watan ba.
 
-Idan ɗayansu ya sake ƙara Zcash, ku sake saka shi tare da sabon kwanan wata da aka tantance.
+Idan ɗayansu ya sake dawo da Zcash, ku ƙara shi kuma tare da sabon ranar tabbatarwa.
 
-## Kula da daidaiton wannan shafi
+## Tsare daidaiton wannan shafi
 
-Tallafin kuɗaɗen sirrin kudi yana canzawa, don haka daidaiton wannan shafi ya danganta da lokacin da aka duba shi na ƙarshe. Idan kuna sake duba shi:
+Tallafin kuɗaɗen sirri yana canzawa, don haka ingancin wannan shafi ya danganta da lokacin da aka duba shi na ƙarshe. Idan kuna sake dubawa:
 
-1. Ku duba jerin kuɗaɗe ko API na mai samar da sabis ɗin kai tsaye. Jerin wasu kamfanoni ya tsufa ga duka na'urorin sarrafa biyan kuɗi da aka cire a sama.
-2. Ku duba irin adireshin Zcash da ake tallafawa. …Yana tallafa wa Zcash… yawanci yana nufin adireshoshin bayyane ga jama'a kawai.
-3. Ku sabunta ranar tantancewa a teburin da kuma a sashen mai samar da sabis ɗin.
+1. Ku duba jerin kuɗaɗen mai samar da sabis ɗin ko API ɗinsa. Jerin wasu kamfanoni ya tsufa ga duka manhajojin karɓar biyan kuɗi da aka cire a sama.
+2. Ku duba irin adireshoshin Zcash da ake tallafawa. …Yana tallafa wa Zcash… yawanci yana nufin adireshoshin bayyane ga jama'a kawai.
+3. Ku sabunta ranar tabbatarwa a teburin da kuma a sashen mai samar da sabis ɗin.

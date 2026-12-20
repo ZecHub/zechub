@@ -94,6 +94,7 @@ Koşullar değişebilir; bu nedenle büyük bir takas yapmadan önce güncel sü
 - **Kullandığınız uygulamayla başlayın.** İlk başvuracağınız yer burasıdır. 1Click API koşullarında, Intents Technology’nin bu altyapı üzerine kurulu uygulamaların kullanıcılarıyla doğrudan bir ilişkisi olmadığı belirtilir.
 - **NEAR Intents:** near.com/terms ve near.com/privacy adreslerindeki koşullar ve gizlilik politikası ile [1Click API koşulları](https://docs.near-intents.org/security-compliance/terms-of-service) ve [risk ve uyum](https://docs.near-intents.org/security-compliance/risk-and-compliance) bilgileri.
 - **Takip ve destek:** Bir takası [NEAR Intents Explorer](https://explorer.near-intents.org) üzerinden arayın veya [NEAR Intents Telegram](https://t.me/near_intents) üzerinden yardım isteyin.
+- **THORChain takaslar ve Omni köprü yatırımları:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) bir Zcash işlem kimliği veya adres alır ve işlemde ne olduğunu gösterir. Ücretsizdir, anahtar gerektirmez ve salt okunurdur.
 - **İadeler:** Başarısız bir takas, verdiğiniz iade adresine geri gönderilebilir; ancak near.com koşullarında iadenin garanti edilmediği belirtilir. 1Click koşullarında da kullanıcı hataları nedeniyle 300 USD altındaki kurtarma taleplerinin dikkate alınmadığı belirtilir.
 
 Şimdi, Zcash alım satımını kolaylaştıran erişilebilir gözetimsiz borsalardan birkaçını inceleyelim. Bu platformları kullanarak daha fazla Zcash coin’i kolayca edinebilirsiniz.
@@ -115,13 +116,13 @@ Her finansal kararda olduğu gibi, gözetimsiz ve gözetimli borsa seçenekleri 
 
 ## İlgili Sayfalar
 
-- [DEX](/using-zcash/dex): ZEC desteği sunan gözetimsiz borsalar.
+- [DEX](/using-zcash/dex): ZEC desteğini sunan gözetimsiz borsalar.
 - [Merkezi Takaslar](/using-zcash/centralized-swaps): borsa hesabı olmadan çalışan anlık takas hizmetleri.
 - [Gözetimli Borsalar](/using-zcash/custodial-exchanges): varlıklarınızı bir hesapta tutan borsalar.
 - [Korumalı Havuzlar](/using-zcash/shielded-pools): takas sonrasında ZEC varlığınızın gizli hâle geldiği yer.
 - [Birleşik Adresler](/using-zcash/unified-addresses): çoğu cüzdanın ZEC almak için size verdiği `u1` adres.
 - [Solana ZEC Varlıklarını Korumalı Hâle Getirme](/using-zcash/solana-zec-to-shielded): ZEC varlıklarını Solana üzerinden korumalı bir adrese taşıma.
 - [ZEC’ı Gizli Kullanma](/guides/using-zec-privately): ZEC varlığınız ulaştıktan sonra ne yapmanız gerektiği.
-- [Zcash Ödemenizi Kimler Görebilir](/start-here/who-can-see-your-zcash-payment): bir ödemenin her iki tarafında da görünür kalanlar.
+- [Zcash Ödemenizi Kimler Görebilir Zcash Payment](/start-here/who-can-see-your-zcash-payment): bir ödemenin her iki tarafında da görünür kalanlar.
 
 **Son güncelleme:** Ekim 2026
