@@ -5534,7 +5534,7 @@
       "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
@@ -10062,7 +10062,7 @@
       "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
@@ -25262,7 +25262,7 @@
       "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Using_Zcash/Testnet.md": {
@@ -32544,7 +32544,7 @@
       "src_commit": "c4d303da4fd1c5c1f650d043edef4d12c5fb3f57",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+handfix",
+      "tool": "codex/openai/gpt-6-luna+handfix+stampfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
@@ -45065,7 +45065,7 @@
       "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Research/What_25_Second_Blocks_Actually_Change.md": {
