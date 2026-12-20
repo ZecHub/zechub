@@ -44,13 +44,15 @@ Swihart 认为，自 Sapling 升级以来，交易所没有技术理由不支持
 
 Divij Pandya 正在推动这场对话的另一端。他是 Zcash 的 Pretty Good Policy 执行董事；该华盛顿政策组织于 6 月成立，是早期由 ECC 主导的一项倡议的延续。他表示，其组织的项目是让 viewing key 披露在合规官可引用的文件中被认可为可接受的合规机制。据他所知，尚无监管机构将 viewing key 作为一种工具进行接触。PGPZ 的范围自然是获得认可，而不是为构建者提供指导。在具备权威的一方就该工具作出裁定之前，工具无法依据要求被指定，因此获得认可属于上游步骤。该组织的备案由 Paul Brigner 以 PGPZ 创始人及 ZODL 首席政策与监管官的身份签署，因此政策和工程工作不仅共享一个论点，也共享一名负责人。
 
-一份于 7 月 21 日提交给众议院 FinCEN 监督小组委员会的记录声明称，Zcash 具有"选择性披露能力，允许用户通过使用 viewing key 自愿与审计人员、税务机关或合规官分享交易详情"，并提及用于证明特定事实的、"与选择性 viewing key 配对"的零知识 [zero-knowledge] 证明。向 FinCEN 案卷提交的评论信 [FINCEN-2026-0101-0050](https://www.regulations.gov/comment/FINCEN-2026-0101-0050)，据 Pandya 所述，主张 viewing key 和选择性披露应被接受为合规机制。他们向监管方提出的开放问题是粒度问题：以账户为范围、披露全部历史，是否足以构成"有针对性的交易信息"，还是答案要等到 ZIP 231。
+一份于 7 月 21 日提交给众议院 FinCEN 监督小组委员会的记录声明称，Zcash 具有"选择性披露能力，允许用户通过使用 viewing key 自愿与审计人员、税务机关或合规官分享交易详情"，并提及用于证明特定事实的、"与选择性 viewing key 配对"的零知识证明。向 FinCEN 案卷提交的评论信，[`FINCEN-2026-0101-0050`](https://www.regulations.gov/comment/FINCEN-2026-0101-0050)，据 Pandya 所述，主张 viewing key 和选择性披露应被接受为合规机制。他们向监管方提出的开放问题是粒度问题：以账户为范围、披露全部历史，是否足以构成"有针对性的交易信息"，还是答案要等到 ZIP 231。
 
 在此问题解决之前，合规团队面临着一项由匿名论坛发帖者 strahncryptography 在 Olaboye 提案讨论中 [描述](https://forum.zcashcommunity.com/t/grant-application-shielded-compliance-bridge/56862) 的约束：他们严格遵循规则，若没有监管机构或律师事务所的证明，就不会采用未经认可的路径，无论密码学多么可靠。任何将参考信息附加到交易的披露设计，只能证明最后一跳，而最后一跳可能就是存款人本人。viewing key 也有同样的限制。它揭示账户持有人的交易，而非对手方资金的来源；后者才是制裁筛查所询问的问题。
 
 只要要求是由数据主体证明所发生之事，viewing key 就能满足门槛，例如存款人选择说明的存款来源、自愿审计、税务申报，或证明某笔特定支付已经完成。这些是用户发起、可追溯的一次性披露。若要求是自开户起持续监测、对账户持有人无法控制的对手方进行制裁筛查、限定于一段期间或一种关系，或在离场时撤销，则它们无法满足门槛。
 
 Gemini 自 [2020 年 9 月](https://www.gemini.com/blog/gemini-adds-support-for-shielded-zcash-transactions) 起便接受向屏蔽地址提款，当时一名发言人将此归功于与监管机构的持续对话；该交易所于 2025 年 11 月将此扩展至 Orchard pool，并于 2026 年 7 月激活两天后扩展至 Ironwood 之后的 pool。它接受从屏蔽地址发送至透明托管的存款。Kraken 的 [提款地址列表](https://support.kraken.com/articles/360001474826-supported-address-formats-for-cryptocurrency-withdrawal) 仅支持透明 ZEC 地址，Coinbase 同样仅支持透明地址，而 Binance 要求使用 TEX。尚无任何大型受监管交易所提供屏蔽托管、屏蔽存款地址，或可接收客户 viewing key 的工作流程。
+
+*更新于 2026 年 12 月：2026 年 11 月 24 日，Gemini [开始接受ZEC存入屏蔽统一地址](https://www.gemini.com/blog/shielded-zcash-deposits-are-now-available-on-gemini)，默认使用屏蔽地址，同时仍可使用透明地址。因此，一家大型受监管交易所现在提供屏蔽存款地址。公告没有说明屏蔽托管或 viewing key 工作流程。*
 
 数据摄取正在下一层构建。在 [本年 9 月审议中](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885) 的 coinholder 指导型追溯拨款轮次提案中，包括 ZecBooks：一款导入仅查看密钥、对 note 分类，并为会计师导出限定行范围的数据包而不授予钱包持续访问权限的 Mac 记账工具；ZecLedger：一款围绕统一完整 viewing key 构建、已针对主网钱包测试的只读成本基础与对账工具；以及 seer-sync：一个链同步引擎，它接收 viewing key，使支付处理方或会计系统能在不持有花费密钥的情况下观察屏蔽活动。它们都不是交易所工作流程，也都没有获得监管机构关注。每一个都是同一问题面向会计师的一半，由一两个人在没有合作伙伴提出需求的情况下构建；而 ZecBooks 的限定导出是在最常首先需要的界面上运行的选择性披露：屏蔽用户与为其记账的人之间。
 

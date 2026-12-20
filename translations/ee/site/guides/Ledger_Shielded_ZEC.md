@@ -8,11 +8,10 @@
 
 ## Nu si le eme kpuie
 
-* Ɣe 23 September 2026 dzi, Ledger Wallet Desktop doa alɔ ɣaɣla [shielded] ZEC. Zcash account ɖeka si ƒe nuwo ƒe ʋuʋuɖi [transparent] balance kple asitsotso ƒe balance le Ironwood gaƒuƒoƒo me.
-* Desktop ko wozã fifia. Woɖe gbe be mobile ƒe kpekpeɖeŋu "va kpɔe tso ɣeyiɣi kpui me".
-* Ele be wòanye kple Nano S Plus, Nano X, Stax alo Flex (menye Nano S gbedoxɔtɔ la o), Ledger Wallet Desktop ƒe yeyetɔ (4.25.0 alo si tso esia me), kple Zcash app 3.12.0+.
-* Ɣeyiɣi siwo va do ŋgɔ me la mate ŋu aɖe asi le Zcash gaɖoɖowo ŋu tso NU7 (Ɣe 6 November 2026) va yi, eye app ƒe version siwo de ŋgɔ na 3.12.0 meaxɔ NU8 branch ID la o (NU8 adɔ gbe le gaɖoɖowo ƒuƒoƒe 3,685,000 dzi, Ɣe 17 December 2026).
-* Zi **Ɖo ɣaɣla dzi** [Enable shielded] zi ɖeka: wò Ledger doa nukpɔsafui [viewing key] ɖe go ale be desktop app la nakpɔ wò asitsotsowo. Gazazãsafui [spending key]wo medoa mɔkeke la dzi kpɔ o.
+* Ɣe 23 September 2026 dzi, Ledger Wallet Desktop doa alɔ ɣaɣla [shielded] ZEC. Zcash account ɖeka si ƒe nuwo ƒe ʋuʋuɖi balance kple asitsotso ƒe balance le Ironwood gaƒuƒoƒo me.
+* Desktop ko wozã fifia. Wogblɔ be mobile ƒe kpekpeɖeŋu "ava enumake".
+* Ele be wòanye kple Nano S Plus, Nano X, Stax alo Flex (menye Nano S gbãtɔ la o), Ledger Wallet Desktop si nye yeyetɔ (4.25.0 alo si wu), kple Zcash app 3.12.0 alo si wu. Version siwo xoxo mate ŋu aɖe asi ɖe Zcash gaɖoɖowo ŋu tso NU7 (Ɣe 6 November 2026) va yi, eye app ƒe version siwo de ŋgɔ na 3.12.0 mexɔa NU8 branch ID la o (NU8 adɔ gbe le gaɖoɖowo ƒuƒoƒe 3,685,000 dzi, Ɣe 17 December 2026).
+* Zi **Ɖo ɣaɣla dzi** [Enable shielded] zi ɖeka: wò Ledger doa nukpɔsafui ɖe go ale be desktop app la nakpɔ wò asitsotsowo. Gazazãsafuiwo medoa mɔkeke la dzi kpɔ o.
 * Xɔe ɖe asitsotso ƒe gaɖoƒe ƒe dzesi (u1...) dzi ne wòate ŋu. Ɖe ZEC tso wò nuwo ƒe ʋuʋuɖi balance me yi asitsotso me la ate ŋu awɔ dɔ, gake ekɔ ɖe eveawo.
 * Woate ŋu akpɔ gaɖoɖo ɖe sia ɖe dzi eye woaɖe asi ɖe eŋu le Ledger screen dzi. Kpɔ gaɖoƒe ƒe dzesiwo ɖe afi ma, agbalẽ ƒe dzesi ɖe sia ɖe.
 
@@ -97,7 +96,7 @@ Le September 23, 2026 la, Ledger tsɔ ɣaɣla ZEC si wòle eŋutɔ me kpe ɖe Le
 - Ɣaɣla ƒe ZEC le Ledger dzi le desktop koe fifia (woɖe kpɔ le October 15, 2026).
 - Ledger Wallet ƒe ame ŋutɔ ƒe balance zãa Ironwood gaƒuƒoƒo.
 - Ledger gblɔ be àte ŋu ama wò gaɖoɖo ƒe xexlẽme ƒe nukpɔ ko ƒe mɔ na tax advisor. Ame sia ame si si wò nukpɔsafui le la ate ŋu akpɔ wò ɣaɣla ƒe xexlẽme, eya ta màe na ame aɖeke negbe ko o.
-- Woɖe mɔkeke ƒe screens siwo le mɔfia sia me la kple Ledger ƒe Speculos emulator (Nano S Plus), si wɔa Zcash app 3.9.4 eye wokpe ɖe Ledger Wallet Desktop 4.24.0 ŋu le Zcash mainnet dzi. Ledger si nye mɔkeke ŋutɔ hã wɔa app ma eye efia screens mawo. Version eveawo xɔ ɣeyiɣi le NU7 ŋgɔ, eya ta ɖo version siwo woŋlɔ ɖe Preparation te.
+- Woɖe mɔkeke ƒe screens siwo le mɔfia sia me la kple Ledger ƒe Speculos emulator (Nano S Plus), si wɔa Zcash app 3.9.4 eye wokpe ɖe Ledger Wallet Desktop 4.24.0 ŋu le Zcash mainnet dzi. Ledger si nye mɔkeke ŋutɔ hã wɔa app ma eye efia screens mawo. Version eveawo tso ŋkeke siwo va ɖo ŋgɔ na NU7, eya ta ɖo version siwo woŋlɔ ɖe Preparation te.
 
 ## Kpekpeɖeŋu Bubu
 

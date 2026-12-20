@@ -94,10 +94,9 @@ ___
 
 - Website: [Gemini](https://gemini.com)
 - Pairwo: ALL/ZEC
-- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi | ɣaɣla kple unified withdrawals, Orchard tso November 2025
+- Esi wɔa dɔa: Nuwo ƒe ʋuʋuɖi | ɣaɣla ƒe gaɖoɖo ɖe Gemini-issued Unified gaɖoƒe ƒe dzesi me (tso November 2026) | ɣaɣla kple unified withdrawals
 - Gaɖoɖo ƒe ɣeyiɣi: Ŋkekeƒe 10
-- Ironwood: Wɔnɛa ɣaɣla withdrawals, gaƒuƒoƒo ŋkɔ meŋɔ o
-___
+- Ironwood: Wɔnɛa ɣaɣla ƒe gaɖoɖo kple withdrawals###
 
 ### [HTX](https://www.htx.com)
 
