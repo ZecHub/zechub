@@ -11362,7 +11362,7 @@
    "src_commit": "b93280ad2cd1f16f760f35e63397484b1f6dbad2",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/gpt-5.6-terra+handfix",
+   "tool": "codex/gpt-5.6-terra+handfix+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -13555,7 +13555,7 @@
    "src_commit": "6096e7fe57a6da9fc1d4ddf784839c51bdf879cb",
    "engine": "llm",
    "mode": "full",
-   "tool": "claude-opus-5-5+glossary-stage2",
+   "tool": "claude-opus-5-5+glossary-stage2+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -15820,7 +15820,7 @@
    "src_commit": "b749e7edbc0f76dc6ff3bfb060c7772c9a0cba98",
    "engine": "llm",
    "mode": "full",
-   "tool": "claude-opus-5-5",
+   "tool": "claude-opus-5-5+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -18085,7 +18085,7 @@
    "src_commit": "2dea2e6ef9b4d05b4eb5953a2bea18d9c041438b",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/gpt-6-luna",
+   "tool": "codex/gpt-6-luna+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -22614,7 +22614,7 @@
    "src_commit": "14819768dcda6b8ee344a5e09341c2d1a884cb31",
    "engine": "llm",
    "mode": "full",
-   "tool": "google/gemma-4-26b-a4b",
+   "tool": "google/gemma-4-26b-a4b+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
