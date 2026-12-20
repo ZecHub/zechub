@@ -173,6 +173,20 @@ u10jd0tcj24p9rcju047lymtp9nx38h90j09rnr4ru6e8476822saywgn6phe373q78myrf2ew2j6kst
 ```
 
 
+1. **Corona de Brillitos。** | **Gissell B** による。
+
+Zcashの素晴らしいところをご存知ですか？手作りのかわいいアクセサリーを作るのが大好きな16歳の少女、Gissellのように、彼女はその年齢ながら、順調に成長する事業でZcashを使っているのです。
+
+スクランチー用の素敵で上品なプレゼンテーション | Corona de brillitos
+
+**ソーシャルメディア**
+
+[Instagram](https://instagram.com/coronadebrillitos)
+
+**Zcash Unified Address**
+
+---
+
 ## サードパーティ経由でのAIクレジットとギフトカードの支払い
 
 OpenRouterまたは [Venice AI](https://checkout.rozo.ai/services/venice) にクレジットを追加するには、アカウントで暗号通貨の支払いリンクを作成し、それを [ROZO Checkout](https://checkout.rozo.ai/zec) に貼り付けて、ZECを選択します。ROZOはZECで金額を提示し、サービスにはUSDCで支払います。[OpenRouterへのZECチャージの様子](https://youtu.be/jcuecUCiOBs) をご覧ください。
