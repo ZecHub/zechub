@@ -8,16 +8,18 @@ Awọn ** Z3 Stack** ni awọn Zcash Foundation ká ti a fi sori ẹrọ node Sy
 
 Awọn itọkasi imuse ni awọn Docker Kọ ise agbese ni [github.com/ZcashFoundation/z3](https://github.com/ZcashFoundation/z3).
 
+> **Ipò, 14 Oṣù kọkànlá 2026: àwọn pin àìyípadà aiyipada ti wà tipẹ́ ṣáájú NU7.** Ìyípadà tó kẹ́yìn sí `docker-compose.yml` Z3 ṣẹlẹ̀ ní 10 Oṣù kẹjọ 2026. Ó ṣì ń pin `zfnd/zebra:6.2.3` àti `zodlinc/zallet:v0.1.0-beta.1`, ó sì bẹ̀rẹ̀ gẹ́gẹ́ bí fáìlì alágbékalẹ̀ `zallet-zaino`. [NU7](NU7.md) ṣiṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù 3,543,405 ní 6 Oṣù kọkànlá 2026, àti pé Zebra 7.0.0 tàbí èyí tó tẹ̀ lé e nìkan ló ń tẹ̀ lé e: 6.x Zebra ṣì ń lo àwọn òfin àtijọ́, yóò sì já kúrò nínú chain gidi. Zallet v0.1.0-beta.4, ìtújáde àkọ́kọ́ tó ń tẹ̀ lé NU7, kò tún ní `zallet-zaino` rárá. Ṣàyẹ̀wò ibi ìpamọ́ kóòdù fún àwọn pin tuntun sí i kí o tó ṣe ìfihàn. Tí o bá yí àwọn àwòrán náà padà fúnra rẹ, ṣàkíyèsí pé ẹ̀yìn iṣẹ́ `zebra` tó ṣì kù ti Zallet ń ka àkójọ-ipò Zebra ní tààrà, nítorí náà Zallet gbọ́dọ̀ ṣiṣẹ́ lórí kọ̀ǹpútà agbalejò kan náà, kí ó sì lè wọlé sí àkójọ yẹn ([Zallet](Zallet.md)).
+
 ---
 
 ## TL;DR
 
-* Z3 kì í ṣe àlejò tuntun tí a gbà pé ó wà. Ó jẹ́ bí o ti ń darí ìkànnì náà-`zcashd` ṣajọ pọ: Zebra ṣe idanimọ ẹwọn naa, Zallet ni awọn bọtini ati ṣiṣẹ apamọwọ RPC, ati Zaino (oṣiṣẹ) sọ ilana lightwalletd gRPC.
-* `zcashd` ìsopọ̀ node + wallet. Z3 ** pín àwọn ipa wọnyìí**. Àwọn ilé-ìtajà, àwùjọ tí ó ń ṣe èlò ìdáná àti gbogbo oníṣẹ́ àpò owó ti o ní ojúlówó nóòdí máa n ṣí lọ sí àjọpọ yìí dípò Zebra nìkan.
-* Awọn iṣẹ akanṣe ti o ya sọtọ mẹta le ṣiṣẹ lori alejo kan: ** mainnet**, ** testnet** ati ** regtest**.
-* Mainnet akọkọ isọdọkan ni lori awọn aṣẹ ti ** 24  72 wakati** ati nipa ** 300 GB. Regtest de soke ninu aaya ki o si jẹ ọtun ibi lati ko eko awọn akopọ.
-* Zallet ń fi àwọn ìwé ìkówèésí àdàkọ Zaino's sínú àti kí ó bá Zebra sọ̀rọ̀ lórí JSON-RPC. Iṣẹ́ tí a dá dúró ti Zaino nìkan ni o nílò bí ẹ bá fẹ́ ní òpin tó jẹ́ alágbàwí lightwalletd fún owó ìdókòwò láti òkèèrè.
-* Zallet wà ní **beta**. Àtúnṣe ìdìbò lè béèrè kí o pa àpòòwé náà àti láti tún un dá sílẹ̀. Má ṣe kà á sí sọfitiwia ìṣójútó tí ó ti parí fún owó ńláńlá.
+* Z3 **kì í ṣe oníbàárà Ìfohùnṣọ̀kan tuntun**. Ó jẹ́ ọ̀nà tí o fi ń ṣiṣẹ́ pẹ̀lú àkójọpọ̀ lẹ́yìn-`zcashd` papọ̀: Zebra ń fìdí chain múlẹ̀, Zallet ń tọ́jú àwọn kọ́kọ́rọ́, ó sì ń pèsè wallet RPC, àti Zaino (àṣàyàn) ń lo ìlànà gRPC ti lightwalletd.
+* `zcashd` so nódù àti Àpò Owó pọ̀. Z3 **ń pín àwọn ojúṣe wọ̀nyí**. Àwọn Ilé paṣípààrọ̀, àwọn Púùlù mining àti àwọn olùṣiṣẹ́ Àpò Owó nódù kíkún mìíràn ń lọ sí àpapọ̀ yìí dípò sí Zebra nìkan.
+* Àwọn iṣẹ́ Compose mẹ́ta tí a yà sọ́tọ̀ lè ṣiṣẹ́ lórí kọ̀ǹpútà agbàlejò kan: **mainnet**, **testnet**, àti **regtest**.
+* Ìṣiṣẹ́ ìbẹ̀rẹ̀ mainnet máa ń gba nǹkan bí **24–72 wákàtí** àti nǹkan bí **300 GB**. Regtest máa ń bẹ̀rẹ̀ láàárín ìṣẹ́jú-àáyá díẹ̀, ó sì yẹ fún kíkẹ́kọ̀ọ́ bí àkójọpọ̀ náà ṣe ń ṣiṣẹ́.
+* Nínú àwòrán Z3 tí a dì mọ́ ẹ̀yà kan, Zallet ń lo ẹ̀yìn-ètò `zallet-zaino` rẹ̀ (àwọn ilé ìkàwé atọ́ka ti Zaino), ó sì ń bá Zebra sọ̀rọ̀ lórí JSON-RPC. Zallet yọ ẹ̀yìn-ètò yẹn kúrò ní v0.1.0-beta.4; Zallet lọ́wọ́lọ́wọ́ ń ka ipò Zebra ní tààrà. Iṣẹ́ Zaino tí ó dá dúró ni a nílò nìkan bí o bá fẹ́ ibi ìparí tó bá lightwalletd mu fún àwọn Àpò Owó òde.
+* Zallet ṣì wà ní **beta**. Àwọn àyípadà tó lè ba ìbámu jẹ́ lè béèrè pé kí o pa Àpò Owó rẹ́, kí o sì tún dá a sílẹ̀. Má ṣe kà á sí sọ́fítíwè ìtọ́jú owó tí ó ti pé fún àwọn àpapọ̀ owó ńlá.
 
 ---
 
@@ -51,11 +53,11 @@ Orukọ naa jẹ ọna-ọna ti o ni imọran  Zebra, Zaino, Zallet  biotilejepe
                         light wallets / explorers
 ```
 
-| Ẹ̀yà ara | Ipa ninu Z3 | A nilo? |
+| Ẹ̀ka | Ipa rẹ̀ nínú Z3 | Ṣé ó pọndandan? |
 | --- | --- | --- |
-| **Zebra** | Ṣe àmúṣiṣẹ́pọ̀ àti ìfọwọ́sowọ́pọ̀ pq, ọ̀rọ̀ àfojúsùn, JSON-RPC, àti ìparí ìlera | Bẹ́ẹ̀ni |
-| **Zallet** | Àpò ìpamọ́ gbogbo-nọ́ńbà. Ó fi àwọn ilé ìkàwé Zaino sí i. Ó so mọ́ Zebra JSON-RPC tààrà. Kò pe àpótí Zaino tí ó dúró ṣinṣin ní ìdúró tààrà | Bẹ́ẹ̀ni |
-| **Zaino** | Atọka ti o da duro nikan. gRPC lightwalletd-compatible fun awọn alabara ina ita, pẹlu aṣoju JSON-RPC fun awọn oluwakiri ati awọn faucets | No — `--profile indexer` |
+| **Zebra** | Ó ń mú chain bá ìgbà mu, ó ń fìdí rẹ̀ múlẹ̀, ó ń pín ìròyìn ká, ó ń pèsè JSON-RPC àti ojú-ọ̀nà àyẹ̀wò ìlera | Bẹ́ẹ̀ni |
+| **Zallet** | Àpò Owó fún Nódù Kíkún. Àwòrán beta tí a ti dì mọ́.1 ń lo ẹ̀yìn ìṣiṣẹ́ ilé-ìkàwé Zaino (`zallet-zaino`, tí a yọ kúrò nínú beta Zallet.4) ó sì ń sopọ̀ tààrà mọ́ JSON-RPC Zebra. Kò **pe** àpótí Zaino olómìnira | Bẹ́ẹ̀ni |
+| **Zaino** | Atọ́kasí olómìnira. gRPC tó bá lightwalletd mu fún àwọn light client òde, àti aṣojú JSON-RPC fún àwọn olùwò àti àwọn faucet | Rárá — `--profile indexer` |
 
 Awọn ẹya aworan Z3 pin ni: `docker-compose.yml`. Ṣàtúnṣe pẹlú `Z3_ZEBRA_IMAGE`, `Z3_ZAINO_IMAGE`, or `Z3_ZALLET_IMAGE` tó o bá nílò àmì mìíràn.
 
@@ -65,13 +67,13 @@ Awọn ẹya aworan Z3 pin ni: `docker-compose.yml`. Ṣàtúnṣe pẹlú `Z3_Z
 
 | | zcashd | Z3 |
 | --- | --- | --- |
-| Èdè | C++ (Fọ́kì Bitcoin) | Àwọn iṣẹ́ ipata, tí a ṣètò pẹ̀lú Docker Compose |
-| Àwòṣe ilana | Oníná méjì kan: nódù + àpò owó | Awọn apoti ati awọn apoti apamọwọ lọtọ |
-| Ìfohùnṣọ̀kan | Fẹ̀yìntì (EOS 18 Keje 2026) | Zebra (tàbí nódù mìíràn tó báramu) |
-| Àpò owó | Inu-inu `wallet.dat` | Zallet, datadir ti a fi ọjọ-ori pamọ |
-| Awọn alabara ina | Nigbagbogbo a lightwalletd lọtọ | Ìfilọ́lẹ̀ Zaino tí a lè yàn |
-| Ṣètò | `zcash.conf` | Àwọn fáìlì fún nẹ́tíwọ́ọ̀kì kọ̀ọ̀kan lábẹ́ `config/<network>/` pẹlu Ṣakojọ awọn faili env |
-| Awọn nẹtiwọọki lori olupin kan | Àwọn ìjàkadì ojú omi tó ń roni lára | Kilasi akọkọ: `z3-mainnet`, `z3-testnet`, `z3-regtest` |
+| Èdè | C++ (Bitcoin fork) | Rust services, tí a ṣètò pẹ̀lú Docker Compose |
+| Àwòṣe ìṣiṣẹ́ | Bínárì kan: nódù + Àpò Owó | Àwọn àpótí nódù àti Àpò Owó ọ̀tọ̀ọ̀tọ̀ |
+| Ìfohùnṣọ̀kan | Ti fẹ̀yìntì (EOS 18 July 2026) | Zebra (tàbí nódù mìíràn tó bá mu) |
+| Àpò Owó | `wallet.dat` tó wà nínú rẹ̀ | Zallet, datadir tí a fi age ṣe ìṣàmìpamọ́ |
+| Àwọn oníbàárà fẹ́ẹ̀rẹ́ | lightwalletd ọ̀tọ̀ọ̀tọ̀ ni wọ́n sábà máa ń jẹ́ | Àṣàyàn profaili Zaino |
+| Ìṣètò | `zcash.conf` | Àwọn fáìlì fún nẹ́tíwọ́ọ̀kì kọ̀ọ̀kan lábẹ́ `config/<network>/` pẹ̀lú àwọn fáìlì env Compose |
+| Àwọn nẹ́tíwọ́ọ̀kì lórí kọ̀ǹpútà agbàlejò kan | Ìkọlù àwọn èbúté tó ń fa ìṣòro | Ó wà gẹ́gẹ́ bí ohun pàtàkì: `z3-mainnet`, `z3-testnet`, `z3-regtest` |
 
 Tó o bá ṣì ní àpò kan tó ń gba omi ara rẹ, `zcashd` wallet, use ZecHub’s [ìwé tó ń darí ìrìn àjò-àjò.](/guides/migration-guide-zcashd-to-zebrad-zallet) and Zallet’s `migrate-zcashd-wallet` pàṣẹ dípò kó o ṣe àdàkọ rẹ̀ `wallet.dat` sinu iwọn didun Z3.
 
@@ -180,12 +182,12 @@ Awọn ibudo Grafana aiyipada jẹ 3000 (mainnet), 13000 (testnet), 23000 (regte
 
 ## Àwọn àlàyé fún oníṣe-òwò náà
 
-* ** Awọn aworan ti a fi sii.** Z3 ko ni rọra ṣan lori `:latest`. Bump kan pin ni a ti ṣe atunyẹwo ayipada, tabi ṣeto `Z3_<SERVICE>_IMAGE`.
-* **Àwọn àpòòwò tí kì í ṣe orísun.** Àwọn agbára Linux ti di ìparí. Ìwádìí ìlera mú kí pọ́ńbélé náà dúró títí Zebra fi máa ṣetán. Àṣèlú ṣíṣíṣẹ́ padà wà nílẹ̀ láìsọ tẹ́lẹ̀ rí.
-* **Logs.** Z3 kò fi pin oníṣe ìkọsílẹ̀. Ṣeto àlàfo iwọn nínú ìṣètò daemon Docker tàbí àwọn àkọọ́lé máa ń dàgbà láìní ìdákẹ́ ní orí-ìpín 24/7 kan.
-* **P2P.** Mainnet ati testnet ṣe atẹjade ibudo P2P Zebra. Lẹyin NAT, ṣeto `ZEBRA_NETWORK__EXTERNAL_ADDR` Regtest kò ní àwọn ẹlẹgbẹ́.
-* ** Zaino on ARM.** Àwòrán tí ó wà ní ìsàlẹ̀ odò ni: `linux/amd64` O ti wa ni o kan fun Apple Silicon, eyi nṣiṣẹ labẹ emulation ayafi ti o ba kọ lati orisun. Zebra ati Zallet jẹ ọpọ-apakan.
-* ** Àwọn onílé tí a pín.** Kò sí ààlà CPU tàbí ìrántí ti ó wà ní ìpilẹ̀ṣẹ̀. Add `deploy.resources.limits` nínú fáìlì àtúnṣe tí kò bá sí àpótí tó wà fún nóòdù náà.
+* **Àwòrán tí a dì mọ́.** Z3 kì í yí lọ sí `:latest` láìsọ̀rọ̀. Ṣe àtúnṣe pin kan nínú ìyípadà tí a ti ṣe àyẹ̀wò, tàbí ṣètò `Z3_<SERVICE>_IMAGE`. Àwọn pin náà kò tíì yí padà láti oṣù Kẹjọ 2026, nítorí náà wọ́n ti wà ṣáájú NU7 (wo àkọsílẹ̀ ipò tó wà ní òkè).
+* **Àwọn àpótí tí kì í lo root.** A ti yọ àwọn agbára Linux kúrò. Àwọn àyẹ̀wò ìlera dá Àpò Owó dúró títí Zebra yóò fi múra tán. Ìlànà ìbẹ̀rẹ̀ àtúnṣe wà ní títì láìyí ohunkóhun padà.
+* **Àkọsílẹ̀ iṣẹ́.** Z3 kì í dì awakọ́ àkọsílẹ̀ mọ́. Ṣètò ààlà ìwọ̀n nínú ìṣètò daemon Docker, bí bẹ́ẹ̀ kọ́ àwọn àkọsílẹ̀ yóò máa pọ̀ sí i láìlópin lórí nódù 24/7.
+* **P2P.** Mainnet àti testnet ń tẹ̀jáde pọ́ọ̀tù P2P ti Zebra. Tí o bá wà lẹ́yìn NAT, ṣètò `ZEBRA_NETWORK__EXTERNAL_ADDR` sí Àdírẹ́sì Kírípítò tí àwọn ẹlẹgbẹ́ yẹ kí wọ́n pe. Regtest kò ní ẹlẹgbẹ́.
+* **Zaino lórí ARM.** Àwòrán Zaino òkè-ṣàn jẹ́ ti `linux/amd64` nìkan. Lórí Apple Silicon, ó ń ṣiṣẹ́ lábẹ́ àfarawé àyàfi tí o bá kọ́ ọ láti orísun. Zebra àti Zallet jẹ́ ti ọ̀pọ̀ faaji.
+* **Àwọn olùgbàlejò tí a pín.** A kò ṣètò ààlà CPU tàbí ìrántí ní àìyípadà. Fi `deploy.resources.limits` kún fáìlì àfikún bí ẹ̀rọ náà kò bá jẹ́ ti nódù nìkan.
 
 Àtòjọ àyẹ̀wò tí ó ní ìrísí ìṣẹ́ àti FAQ: [àwọn ìwé/ìwé-ẹ̀rí.md](https://github.com/ZcashFoundation/z3/blob/main/docs/faq.md), [docs/docker-architecture.md](https://github.com/ZcashFoundation/z3/blob/main/docs/docker-architecture.md).
 
@@ -202,9 +204,9 @@ Awọn ibudo Grafana aiyipada jẹ 3000 (mainnet), 13000 (testnet), 23000 (regte
 
 **Gbogbo ìgbà ni irinṣẹ́ tí kò tọ̀nà**
 
-* Awọn olumulo ipari ti o nilo nikan lati firanṣẹ ati gba ZEC  lo apamọwọ ina bi ZODL / Zashi, Zingo, tabi YWallet
-* Àwọn ènìyàn tí wọ́n fẹ́ láti ṣètẹríba fún ẹ̀ka-ìpínlẹ̀ nìkan  máa ń ṣe Zebra (tàbí Zakura) ní àdáni.
-* Awọn eniyan ti o fẹ lati sin awọn bulọọki iwapọ nikan  ṣiṣe Zebra + Zaino, tabi Zebra+ lightwalletd, laisi Zallet
+* Àwọn olùlò ìkẹyìn tí wọ́n kàn nílò láti fi ZEC ránṣẹ́ àti láti gbà á — lo àpò ìmọ́lẹ̀ bíi ZODL / Zashi, Zingo, tàbí Zkool (ẹni tí a ń tọ́jú, tó rọ́pò YWallet)
+* Àwọn ènìyàn tí wọ́n kàn fẹ́ fìdí chain múlẹ̀ — ṣiṣẹ́ Zebra (tàbí Zakura) nìkan
+* Àwọn ènìyàn tí wọ́n kàn fẹ́ pèsè àwọn búlọ́ọ̀kù kéékèèké — ṣiṣẹ́ Zebra + Zaino, tàbí Zebra + lightwalletd, láìsí Zallet
 
 ---
 

@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Sito web: https://github.com/firoorg/FiroDEX-Desktop
 - Descrizione: App desktop per atomic swap. Non è più mantenuta: Firo ha archiviato il repository FiroDEX-Desktop e l'ultima versione è la 0.8.2-beta (febbraio 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Sito web: https://ff.io
 - Descrizione: Exchange di criptovalute istantaneo e completamente automatico con Lightning Network.
@@ -150,3 +150,12 @@ ___
 
 - Sito web: https://ghostswap.io/zcash-exchange/
 - Descrizione: Scambia ZEC con 1,600+ monete, tra cui BTC, ETH, USDT e XMR. Per avviare uno scambio non servono un account, un indirizzo email né caricare un documento d'identità, e le monete arrivano direttamente nel tuo portafoglio. È disponibile un mirror onion di Tor.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Sito web: https://zcashswap.app/
+- Descrizione: Scambia oltre 600 monete su più di 60 reti, come BTC, ETH, SOL, USDT, USDC e XMR, in ZEC o da ZEC, senza KYC né account. Invia da qualsiasi portafoglio a un indirizzo di deposito monouso; ZEC arriva al tuo indirizzo trasparente (t1), di solito in 1-20 minuti. Gli agenti AI possono eseguire gli stessi scambi tramite il suo server MCP.

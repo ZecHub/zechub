@@ -81,7 +81,7 @@ ZEC zinazonunuliwa kwenye soko la kubadilishana sarafu mara nyingi hufika kwenye
 
 ## Rasilimali
 
-- [Miller dhidi ya Race (1758) 1 Burr 452, muhtasari wa kesi](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller dhidi ya Race (1758) 1 Burr 452, hukumu](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Mtu Anamchezea Mzaha Mtu Maarufu kwa Kutuma ETH Kutoka Tornado Cash (Agosti 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave yasema kuwa kudhibiti anwani za pochi za on-chain kungehitaji makubaliano ya DAO (Agosti 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [Hazina ya Marekani: Tornado Kuondolewa kwa Vikwazo vya Cash (Machi 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
@@ -90,7 +90,7 @@ ZEC zinazonunuliwa kwenye soko la kubadilishana sarafu mara nyingi hufika kwenye
 
 ## Kurasa zinazohusiana
 
-- [Nani anaweza kuona malipo yako ya Zcash?](/start-here/who-can-see-your-zcash-payment)
+- [Nani anaweza kuona malipo yako ya Zcash? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Mabwawa ya faragha](/using-zcash/shielded-pools)
 - [Funguo za kutazama](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

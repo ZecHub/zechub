@@ -1,189 +1,57 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Valar_Group.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
-</a>
-
 # Valar Group
 
-[Tembelea tovuti](https://valargroup.dev/)
+**Valar Group** ni kikundi huru cha uhandisi kinachofanya kazi ya kupanua uwezo wa Zcash na kuwezesha utawala wa faragha kwa wamiliki wa ZEC. Miradi yake mikuu ni Shielded Vote, mfumo wa upigaji kura wa faragha kwa wamiliki wa sarafu, na [Zakura](/zcash-tech/zakura-node), full node ya Zcash ambayo inaisaidia kuongoza pamoja na Project Tachyon.
 
-<img width="200" height="200" alt="254678133" src="/content-images/0dc8c697-bcad-492a-b024-89b502d27af4-4c0d4552c2.webp" />
+<OrgLinks items='[{"label": "Tovuti", "href": "https://valargroup.dev/"}, {"label": "GitHub", "href": "https://github.com/valargroup"}]' />
 
+## Muhtasari
 
-## Taarifa ya Dhamira
+| | |
+|---|---|
+| **Inaongozwa na** | Dev Ojha, mwanzilishi mwenza wa Osmosis |
+| **Lengo** | Utawala wa faragha wa wamiliki wa sarafu, programu ya full node, usawazishaji wa pochi na upanuzi wa uwezo wa mtandao |
+| **Miradi mikuu** | Shielded Vote, Zakura, Urejeshaji wa Taarifa za Faragha (PIR) |
+| **Hushirikiana na** | Project Tachyon, ZODL, Zcash Foundation na Shielded Labs |
 
-Valar Group ni shirika huru la uhandisi linalolenga kupanua uwezo [scaling] wa Zcash, kuimarisha utawala [governance] wa wamiliki wa tokeni, na kuboresha faragha [privacy], utendaji, na uimara wa muda mrefu wa itifaki.
+Valar Group hushiriki kama mchangiaji huru na haumiliki itifaki. Mabadiliko ya itifaki bado hupitia ZIPs, utekelezaji, mapitio na ishara za jumuiya. Jukumu lake ni kubuni, kujenga na kuchapisha mifumo inayowezesha michakato hiyo kutekelezeka kwa vitendo.
 
-Kazi yake imejikita katika miundombinu ya kiwango cha itifaki: upigaji kura wa faragha wa wamiliki wa tokeni, programu ya full node yenye utendaji wa juu, teknolojia ya ulandanishaji wa pochi [wallet], na maboresho ya mtandao [network upgrades] yanayofanya Zcash ya faragha itumike kwa urahisi zaidi katika kiwango kikubwa.
+## Shielded Vote
 
-Shirika linalenga kuwapa wamiliki wa ZEC njia ya kuwasilisha mapendeleo kwa faragha, kuwapa waendeshaji wa node programu ya haraka na yenye uwezo zaidi, na kuwapa pochi vifaa [tools] vinavyohifadhi faragha ya mtumiaji huku vikipunguza gharama ya kushiriki katika mtandao.
+Zcash haina utawala wa kiotomatiki wa on-chain. Kura za maoni za wamiliki wa sarafu ni ishara za ushauri zinazochangia mchakato mpana wa makubaliano ya jumla. Valar Group ilijenga **Shielded Vote** ili wamiliki waweze kupiga kura kwa kutumia salio la faragha bila kufichua utambulisho wao au kiasi wanachomiliki.
 
-## Historia
+Kwa muhtasari, hivi ndivyo inavyofanya kazi:
 
-Valar Group linaongozwa na Dev Ojha (ValarDragon), mwanzilishi mwenza wa Osmosis na mwanachama wa timu iliyozindua Cosmos. Katika muongo uliopita, amefanya kazi katika zk-SNARKs, makubaliano ya BFT, na mifumo ya DeFi inayotumika katika uzalishaji.
+- **ZEC moja, kura moja.** Kila Ironwood ZEC iliyokuwa inashikiliwa katika urefu wa picha ya hali huhesabiwa kama kura moja. Wapiga kura huthibitisha kuwa walikuwa na salio ambalo halikuwa limetumika katika urefu huo na huunda dokezo la kupigia kura linalodhibitiwa na ufunguo tofauti wa utawala.
+- **Kiasi kilichosimbwa kwa njia fiche.** Kila kura hugawanywa katika sehemu 16 zilizosimbwa kwa njia fiche na kutumwa kwa seva za uwasilishaji kwa nyakati za nasibu, ili kura isiweze kuhusishwa na madokezo yaliyoiunga mkono. Jumla ya kiasi huhesabiwa kwa kutumia usimbaji fiche wa kihomomofia.
+- **Mathibitisho ya faragha.** Urejeshaji wa Taarifa za Faragha hutumiwa kuthibitisha kuwa dokezo lilikuwa halijatumika bila kufichua nullifier yake. Chapisho la jukwaani linasema kuwa kipengele cha PIR kilikaguliwa na Zellic.
+- **Udhibiti wa pamoja.** Katika muundo unaopendekezwa, multisig ya waratibu yenye uwakilishi wa watu 2 kati ya 5 kutoka Project Tachyon, Zcash Foundation, ZODL, Shielded Labs na Valar Group huunda duru za upigaji kura na kuidhinisha wathibitishaji. Angalau wathibitishaji 10 huendesha mnyororo na kushikilia sehemu za ufunguo wa usimbuaji, na ili kusimbua jumla ya mwisho, theluthi mbili ya wathibitishaji hao lazima ikubaliane; hivyo hakuna mhusika mmoja anayeweza kusoma kura za watu binafsi.
 
-Kazi ya umma ya kundi hili katika Zcash ilijulikana zaidi mfumo wa ikolojia ulipoelekea kwenye timu huru za itifaki baada ya upangaji upya wa 2026 wa maendeleo ya msingi. Valar Group iliibuka kama mojawapo ya mashirika yanayojenga kizazi kijacho cha miundombinu ya Zcash pamoja na Project Tachyon, Shielded Labs, ZODL, na Zcash Foundation.
+### Kura ya maoni ya NU7
 
-Mada inayojirudia katika kazi yake ni kwamba sifa za faragha za Zcash zinapaswa kuenea zaidi ya malipo [payments]. Wamiliki wanapoombwa kupiga kura kuhusu utoaji, nyakati za block, au upeo wa uboreshaji wa mtandao, wanapaswa kuweza kufanya hivyo kutoka salio za faragha bila kufichua utambulisho, salio, au kura binafsi. Sharti hilo lilipelekea Valar Group kubuni na kutoa mnyororo [chain] mahsusi wa kupiga kura wa wamiliki wa tokeni.
+Mfumo wa Valar Group uliendesha kura ya maoni ya wamiliki wa sarafu ya NU7 mwaka wa 2026. Ni ZEC pekee zilizoweza kutumika katika Ironwood wakati wa picha ya hali ya tarehe 24 Agosti ndizo zingeweza kupiga kura, na upigaji kura ulifanyika kuanzia tarehe 25 Agosti hadi 14 Septemba. Takriban milioni 2.4 kati ya ZEC zinazostahiki zipatazo milioni 3.6 zilishiriki, idadi iliyozidi kizingiti cha ushiriki cha milioni 1 cha ZEC. Tazama [Upigaji Kura wa Wamiliki wa Sarafu za Faragha](/zcash-tech/shielded-coinholder-voting) ili kujua uamuzi wa kura hiyo na jinsi ya kushiriki.
 
-Historia hiyo hiyo ya kupanua uwezo na kriptografia pia iliunda kazi yake ya node na ulandanishaji. Block za haraka zaidi, ulandanishaji mwepesi wa pochi, na full node yenye uwezo zaidi huchukuliwa kuwa masharti ya lazima kwa pesa za faragha zinazoweza kutumika katika kiwango cha mtandao wa malipo badala ya kuwa tu hifadhi ya thamani.
+## Zakura
 
-## Maono
+**Zakura** ni full node ya Zcash iliyojengwa kwa kutumia msingi wa msimbo wa Zebra na inayooana na kanuni zake za makubaliano. Valar Group na Project Tachyon wanaiongoza kwa pamoja. Toleo la 1.0.0 lilitolewa tarehe 15 Julai 2026, kabla ya mwisho wa muda wa matumizi wa zcashd tarehe 18 Julai. Inatumia Ironwood, inatoa hali ya uoanifu inayofuata kiolesura cha zcashd na inaweza kuanza kutoka kwenye picha ya hali. Tazama [Zakura Node](/zcash-tech/zakura-node) ili kujua vipengele na jinsi ya kuisanidi, na [Full Nodes](/zcash-tech/full-nodes) ili kujua jinsi inavyolinganishwa na Zebra.
 
-Nyenzo za umma na kazi za mradi za Valar Group zinaelekeza kwenye mtandao wa Zcash unaoweza:
+## Urejeshaji wa Taarifa za Faragha
 
-- Kusaidia upigaji kura wa faragha, unaoweza kukaguliwa wa wamiliki wa tokeni kama mchakato wa utawala unaojirudia.
-- Kupanua malipo ya proof-of-work bila kuathiri faragha ya miamala ya faragha.
-- Kupunguza vikwazo vya pochi na node kupitia PIR, pruning, na uenezaji wa haraka wa block.
-- Kuongeza utofauti wa utekelezaji kwa kutoa mfumo huru wa full node.
-- Kuchangia utayari wa baada ya quantum na maboresho ya itifaki yaliyopitiwa rasmi.
+Pochi za faragha hulazimika kuchanganua data nyingi za mnyororo. Valar Group huunda huduma na maktaba za PIR ili pochi iweze kupata mathibitisho inayohitaji bila kupakua seti nzima za nullifier na bila kufichua madokezo inayoangalia. PIR ni sehemu muhimu ya Shielded Vote na inalenga kuharakisha kwa ujumla usawazishaji wa pochi za faragha.
 
-Shirika hufanya kazi kama mchangiaji huru, si mmiliki wa itifaki. Mabadiliko ya itifaki bado hupitia ZIP, utekelezaji, mapitio, na uashiriaji wa jamii. Jukumu la Valar Group ni kubuni, kutekeleza, kuendesha, na kuweka wazi chanzo cha mifumo inayofanya michakato hiyo iwe ya vitendo.
+## Ironwood
 
-## Maeneo ya Kimkakati
+Baada ya udhaifu wa Orchard, Project Tachyon, Valar Group na ZODL zilisaidia kufafanua usanifu wa [Ironwood](/zcash-tech/ironwood), zikaandika kanuni zake za makubaliano na kufanya kazi ya uthibitishaji rasmi. Shielded Labs na Zcash Foundation pia zilishiriki, na Foundation ilitekeleza Ironwood katika Zebra.
 
-Kazi ya Valar Group imejikita katika maeneo manne.
+## Kurasa zinazohusiana
 
-### Utawala wa Faragha wa Wamiliki wa Tokeni
+- [Zakura Node](/zcash-tech/zakura-node): full node ambayo Valar Group inasaidia kuiongoza
+- [Upigaji Kura wa Wamiliki wa Sarafu za Faragha](/zcash-tech/shielded-coinholder-voting): jinsi kura za maoni zinavyofanya kazi na jinsi ya kupiga kura
+- [Project Tachyon](/zcash-tech/project-tachyon): juhudi za kupanua uwezo ambazo Valar Group hushirikiana nazo
+- [Shielded Labs](/zcash-organizations/shielded-labs): mojawapo ya mashirika matano katika multisig ya Shielded Vote
+- [ZODL](/zcash-organizations/zodl): shirika jingine katika multisig ya Shielded Vote
 
-Zcash haitumii udhibiti wa itifaki wa on-chain wa kiotomatiki. Kura za maoni za wamiliki wa tokeni ni ishara za ushauri zinazochangia mchakato mpana wa makubaliano yasiyo rasmi. Valar Group ilijenga Tokenholder Voting Chain ili ishara hizo ziweze kukusanywa kutoka salio za faragha bila kufichua utambulisho wa mpiga kura au ukubwa wa kura binafsi.
+## Vyanzo
 
-Muundo wa sasa hutumia:
-
-- Mnyororo wa programu mahususi wa SDK ya Cosmos kuratibu duru za upigaji kura.
-- Mathibitisho [proofs] ya snapshot dhidi ya madokezo [notes] ya Ironwood yanayoweza kutumika.
-- Usimbaji fiche [encryption] wa homomorphic wa kiasi cha kura.
-- Urejeshaji wa Taarifa Binafsi kwa mathibitisho ya kutokuwa mwanachama wa nullifier.
-- Multisig ya mratibu na mamlaka ya uchaguzi iliyosambazwa.
-
-Lengo ni kubadilisha michakato ya awali ya upigaji kura wa wamiliki wa tokeni kwa mfumo unaoweza kutumika tena, kukaguliwa, na kuunganishwa na pochi ambao mashirika mengine yanaweza kuendesha na kuhesabu kwa kujitegemea.
-
-### Programu ya Node na Kupanua Uwezo wa Mtandao
-
-Valar Group inashirikiana na Project Tachyon kuhusu Zakura, full node ya Zcash iliyojengwa kutoka kwenye msimbo wa Zebra. Zakura imewekwa kama node yenye utendaji wa juu kwa waendeshaji wanaohitaji ulandanishaji wa awali wa haraka, pruning, uanzishaji kwa snapshot, na njia ya uoanifu kwa watumiaji wa zamani wa `zcashd`.
-
-Kazi zinazohusiana za kupanua uwezo zinajumuisha:
-
-- Nyakati za block lengwa zilizo haraka zaidi, ikijumuisha majaribio ya block za sekunde 25 kwenye testnet za NU7.
-- Uenezaji ulioboreshwa wa block kati ya washirika.
-- Vipengele vya full node vilivyokusudiwa kudumisha matumizi ya Zcash kadiri shughuli za faragha zinavyoongezeka.
-
-### Miundombinu ya Pochi na Ulandanishaji
-
-Pochi za faragha kihistoria hulazimika kuchanganua kiasi kikubwa cha data ya mnyororo. Valar Group hutengeneza mifumo ya PIR ili pochi ziweze kuchukua mathibitisho yanayohitaji bila kupakua seti kamili za nullifier au kufichua madokezo wanayoyajali.
-
-Kazi hii huonekana katika mfumo wa upigaji kura na katika utafiti mpana wa ulandanishaji wa pochi. Kundi pia limechangia kazi ya kutegemewa upande wa pochi, ikijumuisha uwasilishaji wa miamala kupitia seva nyingi na maboresho ya uteuzi wa seva yanayotumika katika mfumo wa simu wa ZODL.
-
-### Maboresho ya Itifaki na Uratibu wa Mfumo wa Ikolojia
-
-Valar Group lilikuwa mojawapo ya mashirika yaliyojitolea hadharani kwa jibu la Ironwood baada ya udhaifu wa circuit ya Orchard. Ironwood ilianzisha bwawa [pool] jipya la faragha, ikafunga bwawa asili la Orchard nyuma ya turnstile, na kurejesha njia ya kuthibitisha kwa kujitegemea usambazaji unaozunguka. Valar Group ilifanya kazi na Project Tachyon, Shielded Labs, ZODL, na Zcash Foundation kuhusu usanifu, utekelezaji wa kanuni za makubaliano, na uratibu wa mfumo wa ikolojia.
-
-Kundi pia hushiriki katika kubainisha upeo wa NU7, uendeshaji wa testnet, na uhariri wa ZIP. Dev Ojha ameorodheshwa kama mhariri wa ZIP.
-
-## Mipango ya Sasa
-
-### Tokenholder Voting Chain / Shielded Vote
-
-Shielded Vote ni itifaki ya utawala wa faragha ya Valar Group kwa ajili ya Zcash. Wamiliki hupiga kura kwa salio za faragha bila kufichua kiasi binafsi au kuhusisha kura na utambulisho.
-
-Sifa kuu zinajumuisha:
-
-- Kikao kimoja cha mtandaoni cha kupiga kura, badala ya mchakato wa commit/reveal wa siku nyingi.
-- Sahihi [signature] ya snapshot inayoafikiana na Keystone ambayo hukabidhi haki za kupiga kura kwa hotkey bila kuweka fedha hatarini.
-- Kiasi cha kura kilichosimbwa kwa ElGamal ya homomorphic.
-- Hoji za PIR ili nullifier zisivujishwe wakati wa mathibitisho ya snapshot.
-- Ugawaji wa kura na uwasilishaji wa relay uliocheleweshwa ili kupunguza uhusiano wa muda.
-- Jumla zinazoweza kukaguliwa hadharani.
-
-Mnamo Agosti 2026, Valar Group na Project Tachyon zilitumia mfumo huu kwa kura ya wamiliki wa tokeni ya NU7. Ustahiki ulihitaji ZEC za faragha zinazoweza kutumika katika Ironwood kwenye urefu wa mainnet wa 3,459,350. Upigaji kura uliendelea kuanzia Agosti 25 hadi Septemba 14, 2026, huku kukiwa na kizingiti cha ushiriki cha ZEC 1,000,000 ili matokeo yachukuliwe kuwa wakilishi. Maswali yalihusu ulainishaji wa utoaji wa NSM, muda wa utoaji upya, kuondolewa kwa Sprout/v4, nyakati za block za sekunde 25, na upeo/utayari wa NU7.
-
-Uratibu wa mnyororo chaguomsingi hutumia multisig ya 2-kati-ya-5 miongoni mwa Project Tachyon, Valar Group, Zcash Foundation, ZODL, na Shielded Labs. Seti tofauti ya validator hushikilia sehemu za funguo za usimbuaji fiche kwa kila duru. Hakuna validator mmoja anayeweza kurejesha kura binafsi; kizingiti cha validator kinahitajika ili kutoa jumla ya mwisho.
-
-Nyanja za umma kwa waendeshaji na wakaguzi zinajumuisha:
-
-- [Usanidi wa mnyororo wa upigaji kura](https://setup.valargroup.org)
-- [Mkaguzi wa jumla](https://tally.valargroup.org)
-- [Kiolesura cha mratibu](https://svote.valargroup.org/)
-- [Usanidi wa seva ya PIR](https://setup-pir.valargroup.org)
-- [Nyaraka za Shielded Vote](https://valargroup.gitbook.io/shielded-vote-docs)
-
-### Zakura
-
-Zakura ni full node ya Zcash iliyotengenezwa kupitia ushirikiano kati ya Valar Group na Project Tachyon. Imetokana na Zebra na inaongeza ulandanishaji wa haraka, pruning asilia, uanzishaji kwa snapshot, njia za uoanifu za `zcashd`, na kazi ya majaribio ya P2P yenye utendaji wa juu.
-
-Zcash Foundation ilikaribisha mradi huo hadharani, ikibainisha kuwa Zebra ilitolewa chini ya leseni huria ili timu huru ziweze kuifanyia fork na kuiboresha, na kwamba wachangiaji kadhaa wa Zakura tayari walikuwa wamechangia upstream kwa Zebra.
-
-### Urejeshaji wa Taarifa Binafsi
-
-Valar Group hudumisha huduma na maktaba za PIR kwa matatizo mawili yanayohusiana:
-
-- Kuthibitisha kwamba dokezo halikutumika kwenye urefu wa snapshot bila kufichua nullifier yake.
-- Kupunguza data ambayo pochi lazima zipakue ili zilandanishe au zipige kura.
-
-Hiki ni kitegemezi cha msingi cha Shielded Vote na kijenzi cha ujenzi kwa UX ya pochi ya faragha iliyo haraka zaidi.
-
-### Uhandisi wa Ironwood na NU7
-
-Valar Group ilikuwa sehemu ya ahadi ya pamoja ya Juni 2026 kwa Ironwood na ilichangia utekelezaji wa kanuni za makubaliano na kazi ya client kuhusiana na bwawa jipya. Pia iliendesha miundombinu ya testnet ya NU7, ikijumuisha script za kujiunga na node za umma zilizopangishwa chini ya `nu7.valargroup.dev`.
-
-### Maktaba za Itifaki za Chanzo Huria
-
-Shirika la `valargroup` GitHub huchapisha mfumo wa upigaji kura na node kama hazina za umma, ikijumuisha:
-
-- [`vote-sdk`](https://github.com/valargroup/vote-sdk) — mnyororo mahususi wa programu kwa upigaji kura wa faragha wa on-chain
-- [`zcash_voting`](https://github.com/valargroup/zcash_voting) — maktaba ya upande wa client ya upigaji kura wa faragha, mathibitisho, hifadhi, na FFI
-- [`voting-circuits`](https://github.com/valargroup/voting-circuits) — circuit za Halo2 za ukabidhi na kura
-- [`vote-nullifier-pir`](https://github.com/valargroup/vote-nullifier-pir) — PIR kwa mathibitisho ya kutokuwa mwanachama wa nullifier
-- [`token-holder-voting-config`](https://github.com/valargroup/token-holder-voting-config) — usanidi wa ugunduzi wa huduma za pochi
-- [`zebra`](https://github.com/valargroup/zebra) — fork ya maendeleo ya Valar Group ya Zebra/Zakura
-
-## Timu
-
-Valar Group linaongozwa na **Dev Ojha** (ValarDragon). Kurasa za umma za timu zinazohusishwa na Zakura zinaorodhesha wahandisi wafuatao wanaohusishwa na Valar:
-
-- **Dev Ojha** — Msimamizi; anaongoza Valar Group. Maeneo ya mkazo yanajumuisha upigaji kura wa wamiliki wa tokeni, kazi ya baada ya quantum, Zakura, na PIR.
-- **Roman Akhtariev** — Mhandisi mkuu. Hapo awali alikuwa mhandisi mkuu katika Osmosis; kazi yake inajumuisha ulandanishaji wa pochi wa PIR, upigaji kura wa wamiliki wa tokeni, na utendaji wa ulandanishaji wa Zakura.
-- **Evan Forbes** — Mhandisi mkuu. Kiongozi wa zamani wa makubaliano ya Celestia na mhandisi mwanzilishi; kazi yake inajumuisha utayari wa nyakati za block za haraka zaidi na mfumo wa QUIC P2P.
-- **Adam Tucker** — Mhandisi mkuu. Mhandisi wa zamani wa Osmosis; kazi yake inajumuisha upigaji kura wa wamiliki wa tokeni pamoja na Roman Akhtariev, utegemewaji wa pochi, na ujumuishaji wa Ironwood katika mfumo wote.
-
-Zakura yenyewe inadumishwa kwa pamoja na Project Tachyon, inayoongozwa na Sean Bowe. Mashirika haya mawili yanashirikiana kwa karibu lakini yanabaki tofauti.
-
-## Muundo wa Shirika
-
-Valar Group hufanya kazi kama shirika huru la uhandisi. Si sehemu ya Zcash Foundation, ZODL, Shielded Labs, au Zcash Community Grants.
-
-Katika muundo wa mnyororo wa upigaji kura, Valar Group ni mojawapo ya mashirika matano ya waratibu. Jukumu hilo ni kigezo cha mfumo wa upigaji kura, si dai la udhibiti wa kipekee wa utawala wa Zcash. Timu nyingine zinaweza kuendesha validator, kuanzisha minyororo mbadala ya upigaji kura, au kukagua jumla zilizochapishwa kwa kutumia vifaa vya umma.
-
-Taarifa za ziada kuhusu aina ya huluki ya kisheria, muundo wa bodi, na utawala wa ndani hazijachapishwa kwa undani sawa na mashirika ya zamani ya Zcash.
-
-## Ufadhili
-
-Taarifa za umma za jukwaa kutoka katikati ya 2026 zinaeleza Valar Group na Project Tachyon kuwa zinafadhiliwa kupitia michango ya kibinafsi. Tofauti na awamu ya uwekezaji wa ZODL iliyofichuliwa au matangazo ya umma ya michango ya Shielded Labs, Valar Group haijachapisha orodha ya kina ya wafadhili au ratiba ya ruzuku [grant].
-
-Muundo huo wa ufadhili huifanya timu ibaki huru kutoka kwenye njia ya kihistoria ya Development Fund / zawadi ya block, lakini pia humaanisha uwazi mdogo wa umma kuhusu ukubwa wa bajeti na vyanzo vya ufadhili.
-
-## Jukumu katika Mfumo wa Ikolojia wa Zcash
-
-Valar Group ni mojawapo ya mashirika huru ya itifaki yaliyoundwa katika mazingira ya maendeleo ya 2026 ya Zcash. Katika mazingira hayo:
-
-- **Zcash Foundation** huendelea na usimamizi wa jamii na Zebra.
-- **ZODL** hujikita katika bidhaa ya pochi na mwendelezo wa itifaki baada ya mgawanyiko wa ECC.
-- **Shielded Labs** hujikita katika uimara, usalama, na utafiti wa makubaliano.
-- **Project Tachyon** hujikita katika recursion, uthibitishaji rasmi, na kupanua uwezo kwa muda mrefu.
-- **Valar Group** hujikita katika upigaji kura wa faragha wa wamiliki wa tokeni, utendaji wa node, PIR, na uhandisi unaohitajika kuendesha mifumo hiyo katika uzalishaji.
-
-Mchango wake mahususi ni kufanya utawala wa faragha uwe wa kiutendaji. Kura ya NU7 ni matumizi makubwa ya kwanza ya mfumo huo: wamiliki huthibitisha salio za Ironwood, pochi kama ZODL na Vizor zinaweza kujumuisha mtiririko huo, na mtu yeyote anaweza kukagua jumla bila kujifunza jinsi mmiliki fulani alivyopiga kura.
-
-Kazi ya node na ulandanishaji ya timu hiyo hiyo imekusudiwa kuunga mkono nusu nyingine ya picha hii. Upigaji kura wa faragha hauna manufaa makubwa ikiwa pochi haziwezi kulandanishwa, node haziwezi kuendana, au maboresho hayawezi kutekelezwa haraka. Valar Group huchukulia utawala, programu ya node, na miundombinu ya pochi kama tatizo moja: kufanya Zcash ya faragha itumike kwa kiwango kikubwa bila kuweka mamlaka ya kiutendaji katika shirika moja.
-
-## Rasilimali
-
-- [Tovuti ya Valar Group](https://valargroup.dev/)
-- [Valar Group GitHub](https://github.com/valargroup)
-- [Nyaraka za Shielded Vote](https://valargroup.gitbook.io/shielded-vote-docs)
-- [Usanidi wa mnyororo wa upigaji kura](https://setup.valargroup.org)
-- [Mkaguzi wa jumla](https://tally.valargroup.org)
-- [Kiolesura cha mratibu](https://svote.valargroup.org/)
-- [Zakura](https://zakura.com/)
-- [Zakura kuhusu / timu](https://zakura.com/about/)
-- [Mjadala wa jukwaa wa kura ya wamiliki wa tokeni wa NU7](https://forum.zcashcommunity.com/t/nu7-token-holder-vote/56912)
-- [Mjadala wa jukwaa wa Coinholder Voting Chain](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925)
+- [Mnyororo wa Upigaji Kura wa Wamiliki wa Sarafu](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925), Zcash Community Forum, Agosti 2026
+- [Zcash Ripoti ya Robo ya 3: Zakura Yaanza, Ugavi wa Mabwawa ya Faragha Warudi Kwenye 29%](https://www.techflowpost.com/en-US/article/34628), TechFlow
+- [Ironwood](https://shieldedlabs.net/ironwood/), Shielded Labs

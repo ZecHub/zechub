@@ -1,103 +1,77 @@
-# Subvenciones Retroactivas Dirigidas por los Titulares de Monedas
+# Subvenciones retroactivas dirigidas por los titulares de monedas
 
-El **Programa de Subvenciones Retroactivas Dirigidas por los Titulares de Monedas [Coinholder-Directed Retroactive Grants Program]** financia trabajo completado que ha aportado valor verificable al ecosistema Zcash.
+El **programa de subvenciones retroactivas dirigidas por los titulares de monedas Programa** paga por el trabajo que ya se ha realizado. Quienes tienen ZEC votan cada solicitud, y el dinero proviene del Fondo Controlado por los Titulares de Monedas, uno de los dos flujos de financiación creados por [ZIP 1016](https://zips.z.cash/zip-1016).
 
-Se nutre del **Fondo Controlado por los Titulares de Monedas [Coinholder-Controlled Fund]** (12% de las recompensas de bloque + semilla de la Caja de Seguridad del Fondo de Desarrollo Diferido), establecido por ZIP 1016 y activado en NU6.1 (noviembre de 2025). 
+## Cómo se financia el programa
 
-El programa se ejecuta trimestralmente hasta el 3.er halving (~2028). Los fondos son mantenidos en multifirma por Organizaciones Titulares de Claves (p. ej., Shielded Labs, FPF).
+ZIP 1016 entró en vigor con [NU6.1](/zcash-tech/nu6-1) en noviembre de 2025. Divide la financiación del desarrollo proveniente del subsidio por bloque en dos flujos, y ambos se mantienen hasta el tercer halving de Zcash en 2028.
 
----
+| Flujo | Porcentaje del subsidio por bloque | Quién decide | Para qué se destina |
+|---|---|---|---|
+| [Subvenciones de la comunidad de Zcash](/zcash-organizations/zcash-community-grants) | 8% | El comité ZCG | Trabajo Propuesto, pagado contra hitos |
+| Fondo Controlado por los Titulares de Monedas | 12% | Titulares de ZEC, mediante votación | Trabajo que ya está terminado |
 
-Las subvenciones son **únicamente retroactivas**: recompensan contribuciones pasadas (p. ej., desarrollo, integraciones, creación de comunidad). El trabajo prospectivo debe solicitarse a Zcash Community Grants (ZCG, 8% de las recompensas).
+El Fondo Controlado por los Titulares de Monedas comenzó con las monedas que se habían acumulado en la caja de bloqueo del Fondo de Desarrollo Diferido (véase [Fondo de Desarrollo](/start-here/development-fund)). El dinero se guarda en una cartera multifirma, a cargo de las **Organizaciones Titulares de Claves**, que están legalmente obligadas a ejecutar lo que aprueben los titulares de monedas. ZIP 1016 no las nombra, así que los anuncios del programa de cada ronda son el lugar donde consultar quiénes están a cargo en ese momento. [Fundación para la Privacidad Financiera](/zcash-organizations/financial-privacy-foundation) gestiona el proceso de solicitud: se ocupa de las solicitudes y los informes, publica un resumen antes de cada votación y realiza los controles KYC.
 
----
+## Qué cumple los requisitos
 
-## Solicitudes Elegibles
+- **Solo trabajo terminado.** El programa no financia trabajo propuesto ni en curso. El trabajo debe estar terminado y ser verificable públicamente cuando se presente la solicitud.
+- **Cualquiera puede solicitar una subvención.** Puedes solicitarla para tu propio trabajo o nominar a otra persona, empresa o proyecto.
+- **No hay un límite máximo fijo.** El programa no establece un importe máximo para las solicitudes.
+- **No hay criterios de puntuación.** Cada titular de monedas decide si el trabajo merecía recibir un pago. Los enlaces al código, los informes, las cifras de uso u otras pruebas públicas facilitan esa decisión.
+- **¿Buscas financiación para trabajo futuro?** Solicítala a [Subvenciones comunitarias de Zcash](/zcash-organizations/zcash-community-grants). Una propuesta que los titulares de monedas rechacen también puede seguir el modelo de ZCG, basado en hitos.
 
-**Enfoque**:
+## Cómo solicitar una subvención
 
-Trabajo completado y verificable públicamente que beneficie a Zcash (privacidad, adopción, herramientas, seguridad).
+1. **Completa la plantilla de propuesta en GitHub.** Es la plantilla de solicitud de subvención del repositorio de subvenciones para titulares de monedas de la Financial Privacy Foundation.
+2. **Publica la propuesta en el foro comunitario de Zcash.** Cópiala en un nuevo hilo de la categoría Community Grants, en la sección Retroactive Grants, para que la comunidad pueda comentarla.
+3. **Preséntala antes de la fecha límite de la ronda.** Cada ronda anuncia su propia convocatoria de propuestas y fecha límite en el foro.
+4. **Responde a las preguntas durante el período de revisión.**
 
-**Criterios** (evaluados por los titulares de monedas):
+Dos aspectos prácticos:
 
-  - Impacto demostrado y valor aportado.
-  - Alineación con los valores de Zcash (privacidad, descentralización).
-  - Evidencia transparente (código, informes, métricas).
+- Las solicitudes se expresan en USD, pero se pagan en ZEC protegido, así que el importe que recibas puede variar con el tipo de cambio.
+- Las subvenciones superiores a USD 50,000 requieren una verificación KYC de la Financial Privacy Foundation antes del pago.
 
+## Cronograma de una ronda
 
-**Sin restricciones**: 
+| Etapa | Qué ocurre |
+|---|---|
+| Convocatoria de propuestas | El foro anuncia la ronda y su fecha límite de presentación. |
+| Revisión | Las solicitudes quedan abiertas a revisión de la comunidad durante al menos 30 días, y se publica un resumen antes de que comience la votación. |
+| Votación | Los titulares de ZEC votan cada propuesta. En rondas recientes, la votación ha permanecido abierta unas dos semanas. |
+| Pago | Las Organizaciones Titulares de Claves firman los pagos de las subvenciones aprobadas, salvo que se aplique un veto. |
 
-Cualquier persona (individuos, equipos, organizaciones) puede solicitar o ser nominada.
+## Cómo funciona la votación
 
-**Propuestas competidoras**: 
+- Cada propuesta tiene su propia votación de Sí/No.
+- Un voto solo cuenta si participan al menos **420,000 ZEC**, aproximadamente el 2% del suministro total final.
+- Una **mayoría simple** aprueba una propuesta.
+- Los votos son independientes, así que se pueden usar las mismas monedas en todas las votaciones.
+- Si las propuestas compiten por la misma financiación, cada una tiene una votación independiente y gana la propuesta aprobada que tenga más ZEC comprometidos.
+- Los titulares de monedas no tienen la obligación de financiar nada. Pueden dejar el dinero sin gastar.
 
-Se votan por separado; gana la que reciba mayor apoyo de ZEC.
+Para saber cómo funcionan las votaciones privadas de ZEC protegido y ponderadas por participación, consulta [Votación de poseedores de monedas protegidas](/zcash-tech/shielded-coinholder-voting).
 
-**Posible veto**: 
+## Veto de los titulares de claves
 
-Por parte de los Titulares de Claves por cuestiones legales o daños a usuarios/comunidad (raro, con justificación).
+Las Organizaciones Titulares de Claves pueden bloquear una subvención que los titulares de monedas hayan aprobado en dos casos:
 
-## Cómo Presentar una Solicitud
+- si cualquiera de ellas declara que financiarla incumpliría sus obligaciones legales o de presentación de informes, o
+- si dos o más de ellas declaran una objeción de principio.
 
-**Preparar la Propuesta**:
+No pueden revocar un rechazo: una propuesta que los titulares de monedas rechacen mediante votación seguirá rechazada.
 
-- Describa el trabajo completado, el impacto y la evidencia (enlaces, entregables).
-- Especifique el importe solicitado (equivalente en ZEC/USD) y la justificación.
-- Incluya la dirección de pago y el contacto.
+## Páginas relacionadas
 
+- [Subvenciones comunitarias de Zcash](/zcash-organizations/zcash-community-grants): financiación para trabajo propuesto
+- [Fundación para la Privacidad Financiera](/zcash-organizations/financial-privacy-foundation): gestiona el proceso de solicitud
+- [Laboratorios de Zcash](/zcash-organizations/zcash-labs): busca un reembolso a través de este programa por el trabajo que financia directamente
+- [Fondo de desarrollo](/start-here/development-fund): de dónde provienen los flujos de financiación
 
-**Enviar**:
+## Fuentes
 
-
-- Publique en el Foro Comunitario de Zcash (forum.zcashcommunity.com), en la sección de Subvenciones.
-- Título: "[Subvención Retroactiva] - [Nombre del Proyecto]".
-- Use un formato markdown claro.
-
-
-**Fecha límite**:
-
-
-- Trimestral; anunciada en el foro/X (p. ej., T4 de 2025: 12 de octubre de 2025, 11:59 PM UTC).
-- Envíos tardíos: Vuelva a enviarlos en la siguiente ronda o solicite a ZCG.
-
-
-**Participar**:
-
-Responda a las preguntas de la comunidad durante la revisión de 30 días.
-
-#### nota: Administrado por FPF (cumplimiento, comunicación); las propuestas se recopilan en GitHub para su visibilidad.
-
-## Proceso de Votación y Calendario
-
-**Calendario Trimestral** (p. ej., T4 de 2025, T1 de 2026):
-
-**Fecha Límite de Envío**: 
-
-A mitad del trimestre (anunciada).
-
-**Revisión de 30 Días**: 
-
-Comienza después de la fecha límite; debate/comentarios en los hilos del foro (a menudo se crea un hilo de resumen).
-
-**Período de Votación**: 
-
-Sigue a la revisión (p. ej., ~1-2 semanas en noviembre para T4).
-
-**Resultados y Desembolso**: 
-
-Poco después; las subvenciones aprobadas se pagan según los términos (KYC para >$50k).
-
-**Votación**:
-
-  - Los titulares de monedas votan con sus tenencias de ZEC (sin bloqueo; pool Orchard elegible).
-  - Mecanismo: Sondeo descentralizado (p. ej., mediante autoridades de votación).
-  - **Aprobación**: Al menos 420.000 ZEC de quórum + mayoría simple de votos afirmativos.
-  - Votos independientes; las monedas pueden reutilizarse entre propuestas.
-  - Resultados públicos y transparentes.
-
-
-#### nota: **Ronda Actual (al 5 de enero de 2026)**: T4 de 2025 completado (votación de noviembre); se esperan pronto las solicitudes para T1 de 2026; supervise el foro para ver los anuncios.
-
-## Últimas Actualizaciones: 
-
-Consulte la Sección de Subvenciones del Foro Comunitario de [Zcash](https://forum.zcashcommunity.com/c/grants/32). El proceso puede evolucionar con los comentarios de la comunidad.
+- [ZIP 1016: Modelo de financiación de la comunidad y de los titulares de monedas](https://zips.z.cash/zip-1016)
+- [NU6.1: Programa de subvenciones retroactivas dirigidas por los titulares de monedas](https://forum.zcashcommunity.com/t/nu6-1-coinholder-directed-retroactive-grants-program/51713), publicación sobre el diseño del programa en el foro comunitario de Zcash
+- [Convocatoria de propuestas: Programa de subvenciones retroactivas dirigidas por los titulares de monedas, T3](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885), ejemplo de un anuncio de ronda
+- [Foro de la comunidad de Zcash](https://forum.zcashcommunity.com/), donde se anuncia cada ronda

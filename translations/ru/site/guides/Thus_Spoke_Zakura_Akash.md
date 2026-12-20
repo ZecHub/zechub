@@ -1,4 +1,4 @@
-# Так говорил Zakura на Akash (Regtest)
+# Так говорил Zakura на Akash (локальная тестовая сеть regtest)
 
 Запустите стек **Thus Spoke Zakura v0.4.1** на Akash: Zakura Regtest, lightwalletd и кошельке с **панелью управления / HTTP API**. Тестовые монеты не имеют ценности. Не отправляйте сюда ZEC основной сети.
 
@@ -52,7 +52,7 @@ SDL одинаковый. Два веб-интерфейса Akash различ�
 
 **Оплата через веб-интерфейс (Console)**
 
-[![Deploy on Akash Console](https://raw.githubusercontent.com/akash-network/console/refs/heads/main/apps/deploy-web/public/images/deploy-with-akash-btn.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-thus-spoke-zakura)
+[![Развёртывание в Akash Console](https://raw.githubusercontent.com/akash-network/console/refs/heads/main/apps/deploy-web/public/images/deploy-with-akash-btn.svg)](https://console.akash.network/new-deployment?step=edit-deployment&templateId=akash-network-awesome-akash-thus-spoke-zakura)
 
 **Нативные платежи Akash через Keplr (Air)**
 
@@ -62,6 +62,6 @@ SDL одинаковый. Два веб-интерфейса Akash различ�
 
 ### Связанные материалы
 
-- [Zakura на Akash](/guides/akash-network-zakura) — узел-валидатор Mainnet/Testnet
+- [Zakura на Akash](/guides/akash-network-zakura) — узел-валидатор основной сети/тестовой сети
 - [Zebra на Akash](/guides/akash-network-zebra)
 - Книга: [github.com/zcashlabs/thus-spoke-zakura/tree/main/book](https://github.com/zcashlabs/thus-spoke-zakura/tree/main/book)

@@ -1,103 +1,77 @@
-# Hibah Retroaktif yang Diarahkan oleh Pemegang Koin
+# Hibah Retroaktif yang Diarahkan Pemegang Koin
 
-**Program Hibah Retroaktif yang Diarahkan oleh Pemegang Koin** mendanai pekerjaan yang telah selesai dan memberikan nilai yang dapat diverifikasi bagi ekosistem Zcash.
+Program **Hibah Retroaktif yang Diarahkan Pemegang Koin** membiayai pekerjaan yang telah selesai dilakukan. Pemegang ZEC memberikan suara untuk setiap permohonan, dan dananya berasal dari Dana yang Dikendalikan Pemegang Koin, salah satu dari dua aliran pendanaan yang dibuat oleh [ZIP 1016](https://zips.z.cash/zip-1016).
 
-Dana ini berasal dari **Coinholder-Controlled Fund** (12% dari imbalan blok + seed Deferred Dev Fund Lockbox), yang dibentuk oleh ZIP 1016 dan diaktifkan pada NU6.1 (November 2025).
+## Cara program ini didanai
 
-Program ini berjalan setiap kuartal hingga halving ke-3 (~2028). Dana disimpan dalam multisig oleh Organisasi Pemegang Kunci (misalnya, Shielded Labs, FPF).
+ZIP 1016 mulai berlaku bersama [NU6.1](/zcash-tech/nu6-1) pada November 2025. Kebijakan ini membagi pendanaan pengembangan dalam subsidi blok menjadi dua aliran, dan keduanya berjalan hingga halving ketiga Zcash pada 2028.
 
----
+| Aliran | Bagian dari subsidi blok | Pihak yang memutuskan | Tujuan |
+|---|---|---|---|
+| [Zcash Community Grants](/zcash-organizations/zcash-community-grants) | 8% | Komite ZCG | Pekerjaan yang diusulkan, dibayar berdasarkan pencapaian |
+| Dana yang Dikendalikan Pemegang Koin | 12% | Pemegang ZEC, melalui pemungutan suara | Pekerjaan yang sudah selesai |
 
-Hibah bersifat **retroaktif saja** - memberikan imbalan atas kontribusi masa lalu (misalnya, pengembangan, integrasi, pembangunan komunitas). Pekerjaan prospektif harus mengajukan permohonan ke Zcash Community Grants (ZCG, 8% dari imbalan).
+Dana yang Dikendalikan Pemegang Koin dimulai dengan koin yang telah terkumpul di Deferred Dev Fund Lockbox (lihat [Dana Pengembangan](/start-here/development-fund)). Dananya disimpan dalam dompet multisig oleh **Organisasi Pemegang Kunci**, yang terikat secara hukum untuk melaksanakan keputusan yang disetujui oleh para pemegang koin. ZIP 1016 tidak menyebutkan nama organisasi tersebut, jadi pengumuman program untuk setiap putaran adalah tempat untuk memeriksa siapa yang saat ini bertugas. [Yayasan Privasi Finansial](/zcash-organizations/financial-privacy-foundation) menjalankan proses permohonan: yayasan ini menangani pengajuan dan pelaporan, menerbitkan ringkasan sebelum setiap pemungutan suara, serta melakukan pemeriksaan KYC.
 
----
+## Persyaratan
 
-## Aplikasi yang Memenuhi Syarat
+- **Hanya pekerjaan yang telah selesai.** Program ini tidak mendanai pekerjaan yang diusulkan atau sedang berlangsung. Pekerjaan harus sudah selesai dan dapat diverifikasi secara publik saat permohonan diajukan.
+- **Siapa pun dapat mengajukan permohonan.** Anda dapat mengajukan permohonan untuk pekerjaan Anda sendiri atau menominasikan orang, perusahaan, atau proyek lain.
+- **Tidak ada batas maksimum tetap.** Program ini tidak menetapkan batas maksimum permohonan.
+- **Tidak ada rubrik penilaian.** Setiap pemegang koin memutuskan apakah pekerjaan tersebut layak dibayar. Tautan ke kode, laporan, angka penggunaan, atau bukti publik lainnya dapat mempermudah pengambilan keputusan.
+- **Mencari pendanaan untuk pekerjaan mendatang?** Ajukan permohonan ke [Zcash Community Grants](/zcash-organizations/zcash-community-grants). Proposal yang ditolak oleh para pemegang koin juga dapat diajukan melalui model berbasis pencapaian milik ZCG.
 
-**Fokus**:
+## Cara mengajukan permohonan
 
-Pekerjaan yang telah selesai dan dapat diverifikasi secara publik yang memberikan manfaat bagi Zcash (privasi, adopsi, tools, keamanan).
+1. **Isi templat proposal di GitHub.** Templat ini adalah templat isu permohonan hibah di repositori hibah pemegang koin milik Yayasan Privasi Finansial.
+2. **Posting proposal di Zcash Forum Komunitas.** Salin proposal ke utas baru dalam kategori Hibah Komunitas, di bagian Hibah Retroaktif, agar komunitas dapat memberikan komentar.
+3. **Kirim sebelum tenggat putaran tersebut.** Setiap putaran mengumumkan ajakan untuk mengajukan proposal dan tenggatnya sendiri di forum.
+4. **Jawab pertanyaan selama periode peninjauan.**
 
-**Kriteria** (dievaluasi oleh pemegang koin):
+Dua hal praktis:
 
-- Menunjukkan dampak dan memberikan nilai.
-  - Keselarasan dengan nilai-nilai Zcash (privasi, desentralisasi).
-  - Bukti transparan (kode, laporan, metrik).
+- Permohonan dinyatakan dalam USD, tetapi dibayarkan dalam ZEC terlindungi, jadi jumlah yang Anda terima dapat berubah mengikuti nilai tukar.
+- Hibah di atas USD 50.000 memerlukan pemeriksaan KYC oleh Yayasan Privasi Finansial sebelum pembayaran.
 
+## Linimasa putaran
 
-**Tanpa batasan**:
+| Tahap | Yang terjadi |
+|---|---|
+| Ajakan untuk mengajukan proposal | Forum mengumumkan putaran beserta tenggat pengajuannya. |
+| Peninjauan | Permohonan terbuka untuk ditinjau komunitas selama setidaknya 30 hari, dan ringkasan diterbitkan sebelum pemungutan suara dibuka. |
+| Pemungutan suara | Pemegang ZEC memberikan suara untuk setiap proposal. Dalam putaran-putaran terbaru, pemungutan suara dibuka selama sekitar dua minggu. |
+| Pembayaran | Organisasi Pemegang Kunci menandatangani pembayaran hibah yang disetujui, kecuali jika ada veto. |
 
-Siapa pun (individu, tim, organisasi) dapat mengajukan permohonan atau dicalonkan.
+## Cara kerja pemungutan suara
 
-**Proposal yang bersaing**:
+- Setiap proposal memiliki pemungutan suara Ya/Tidak tersendiri.
+- Suara hanya dihitung jika setidaknya **420.000 ZEC**, sekitar 2% dari total pasokan pada akhirnya, ikut serta.
+- **Mayoritas sederhana** menyetujui proposal.
+- Pemungutan suara dilakukan secara independen, jadi koin yang sama dapat digunakan dalam setiap pemungutan suara.
+- Jika beberapa proposal bersaing untuk pendanaan yang sama, masing-masing mendapat pemungutan suara terpisah, dan proposal yang disetujui dengan komitmen ZEC terbanyak akan menang.
+- Pemegang koin tidak berkewajiban mendanai apa pun. Mereka dapat membiarkan dananya tidak digunakan.
 
-Dipilih secara terpisah; dukungan ZEC tertinggi yang menang.
+Untuk mengetahui cara kerja pemungutan suara privat berbobot stake untuk ZEC terlindungi, lihat [Pemungutan Suara Pemegang Koin Terlindungi](/zcash-tech/shielded-coinholder-voting).
 
-**Mungkin di-veto**:
+## Veto oleh Pemegang Kunci
 
-Oleh Pemegang Kunci untuk masalah hukum atau bahaya bagi pengguna/komunitas (jarang terjadi, dengan alasan yang jelas).
+Organisasi Pemegang Kunci dapat memblokir hibah yang telah disetujui oleh para pemegang koin dalam dua kasus:
 
-## Cara Mengajukan Permohonan
+- salah satu organisasi menyatakan bahwa pemberian dana akan melanggar kewajiban hukum atau pelaporannya, atau
+- dua organisasi atau lebih menyatakan keberatan berdasarkan prinsip.
 
-**Siapkan Proposal**:
+Mereka tidak dapat membatalkan penolakan: proposal yang ditolak melalui pemungutan suara oleh para pemegang koin akan tetap ditolak.
 
-- Deskripsikan pekerjaan yang telah selesai, dampak, dan bukti (tautan, hasil kerja).
-- Tentukan jumlah yang diminta (ZEC/setara USD) dan justifikasi.
-- Sertakan alamat pembayaran dan kontak.
+## Halaman terkait
 
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): pendanaan untuk pekerjaan yang diusulkan
+- [Yayasan Privasi Finansial](/zcash-organizations/financial-privacy-foundation): menjalankan proses permohonan
+- [Zcash Labs](/zcash-organizations/zcash-labs): mengajukan penggantian biaya melalui program ini untuk pekerjaan yang didanainya sendiri
+- [Dana Pengembangan](/start-here/development-fund): asal aliran pendanaan
 
-**Kirim**:
+## Sumber
 
-
-- Posting di Forum Komunitas Zcash (forum.zcashcommunity.com) pada bagian Grants.
-- Judul: "[[Grant Retroaktif] - [Nama Proyek]".
-- Gunakan format markdown yang jelas.
-
-
-**Tenggat waktu**:
-
-
-- Kuartalan; diumumkan di forum/X (misalnya, Q4 2025: 12 Oktober 2025, 23:59 UTC).
-- Pengajuan terlambat: Kirim ulang pada putaran berikutnya atau ajukan ke ZCG.
-
-
-**Berinteraksi**:
-
-Jawab pertanyaan komunitas selama masa peninjauan 30 hari.
-
-#### catatan: Dikelola oleh FPF (kepatuhan, komunikasi); proposal disusun di GitHub untuk visibilitas.
-
-## Proses Pemungutan Suara dan Kadensi
-
-**Kadens Kuartalan** (misalnya, Q4 2025, Q1 2026):
-
-**Batas Waktu Pengiriman**:
-
-Pertengahan kuartal (diumumkan).
-
-**Tinjauan 30 Hari**:
-
-Dimulai setelah tenggat waktu; diskusi/umpan balik dilakukan dalam thread forum (thread ringkasan sering kali dibuat).
-
-**Periode Pemungutan Suara**:
-
-Mengikuti tinjauan (misalnya, ~1-2 minggu pada bulan November untuk Q4).
-
-**Hasil & Pencairan**:
-
-Segera setelah itu; hibah yang disetujui dibayarkan sesuai ketentuan (KYC untuk >$50k).
-
-**Pemungutan Suara**:
-
-- Pemegang koin memberikan suara dengan kepemilikan ZEC (tanpa penguncian; memenuhi syarat untuk pool Orchard).
-  - Mekanisme: Pemungutan suara terdesentralisasi (misalnya, melalui otoritas pemungutan suara).
-  - **Persetujuan**: setidaknya kuorum 420.000 ZEC + mayoritas sederhana setuju.
-  - Suara bersifat independen; koin dapat digunakan kembali di berbagai proposal.
-  - Hasil publik dan transparan.
-
-
-#### catatan: **Ronde Saat Ini (per 5 Januari 2026)**: Q4 2025 telah selesai (pemungutan suara November); pengajuan Q1 2026 diharapkan segera hadir - pantau forum untuk pengumuman.
-
-## Pembaruan Terbaru:
-
-Periksa Bagian Hibah Forum Komunitas [Zcash](https://forum.zcashcommunity.com/c/grants/32). Proses dapat berkembang seiring dengan masukan dari komunitas.
+- [ZIP 1016: Model Pendanaan Komunitas dan Pemegang Koin](https://zips.z.cash/zip-1016)
+- [NU6.1: Program Hibah Retroaktif yang Diarahkan Pemegang Koin](https://forum.zcashcommunity.com/t/nu6-1-coinholder-directed-retroactive-grants-program/51713), postingan rancangan program di Zcash Forum Komunitas
+- [Ajakan untuk Mengajukan Proposal: Program Hibah Retroaktif yang Diarahkan Pemegang Koin Q3](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885), contoh pengumuman putaran
+- [Zcash Forum Komunitas](https://forum.zcashcommunity.com/), tempat setiap putaran diumumkan

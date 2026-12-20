@@ -65,7 +65,7 @@ Zcash는 X에서 활발한 글로벌 활동을 펼치고 있습니다. 팔로우
 - [Zcash 아라비아](https://x.com/ZcashArabia) - 아랍어권 커뮤니티
 - [Zcash 나이지리아](https://x.com/ZcashNigeria) - 나이지리아 커뮤니티
 - [ruZcash](https://x.com/ruZCASH) - 러시아어권 Zcash 커뮤니티
-- [Zcash 한국](https://x.com/zcash_korea) - 한국 커뮤니티
+- [Zcash 한국](https://x.com/zcashkorea) - 한국 커뮤니티
 - [Zcash 동아프리카](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - 남아프리카 및 동아프리카
 - [genzcash](https://x.com/genzcash) - 청년 중심 Zcash 커뮤니티
 
@@ -76,5 +76,5 @@ Zcash는 X에서 활발한 글로벌 활동을 펼치고 있습니다. 팔로우
 - [Zcash 커뮤니티 웹사이트](https://www.zcashcommunity.com/)
 - [ZecHub 위키](https://zechub.wiki)
 - [Zcash 개발 지원금 허브](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash 글로벌 앰배서더](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - 이 위키의 프로그램 개요(zcashambassadors.com은 오프라인 상태)
+- [Zcash 글로벌 앰배서더](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - 이 위키의 프로그램 개요
 - [ZEC Bounties](https://bounties.zechub.wiki/)

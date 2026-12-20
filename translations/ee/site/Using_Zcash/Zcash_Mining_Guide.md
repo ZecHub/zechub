@@ -2,143 +2,143 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Nukuku ƒe Ŋutinya: Tsɔ Wò Ŋutɔ ƒe Hardware Kpe ɖe Nukuku ƒe Gaƒuƒoƒo Ŋu
+# Zcash Nukuku Ƒe Mɔfiagbalẽ: Tsɔ Wò Ŋutɔ Ƒe Dɔwɔnuwo Kpɔ Nukuku Ƒe Gaƒuƒoƒo
 
-Tsɔ wò Equihash ASIC (alo GPU si wò wɔna le wò dzidzɔ ta) ɖe gaƒuƒoƒo aɖe ŋu, wɔ dɔ la kple nukula bubuwo, eye nàxɔ ZEC fetuwo ɖe ɣeyiɣi sesẽ me, esia ta mèle mɔ kpɔm ɣeƒe sia ɣeƒe be àɖe gaɖoɖowo ƒuƒoƒe ɖeka le wò ɖokui si o.
+Tsɔ wò Equihash ASIC (alo GPU si wò zãna le wò dzidzɔ ta) kɔ ɖe gaƒuƒoƒo aɖe ŋu, zã dɔ la kple nukula bubuwo, eye nàxɔ ZEC fetuwo ɖesiaɖe le ɣeyiɣi didi me hafi wò nàlɔ gaɖoɖowo ƒuƒoƒe ɖeka.
 
-> **Nuxlɔ̃ɖi bubu**  
-> Ne wòle afã bubu si le ɣaɣla dzi la ƒe kɔnu kpɔm, si le aƒeme nukuku (kple 240 V dziɖuɖu kple dzo ƒe zãzã) ŋu, gaƒuƒoƒo siwo me account alo KYC hiã o, gaɖoɖo siwo ɣaɣla, nukuku si wokɔ ɖe duƒe bubu, kple hashrate ɖoɖo, kpɔ [minezec.org](https://minezec.org/). Ɖoɖo si ha la wɔe, eye mekɔ ZecHub o.
+> **Nuxlɔ̃la bubuwo**  
+> Ne èdi nuxlɔ̃la bubu si dea ŋku ɣaɣla ŋu, eye wò ɖea nukuku le aƒeme ŋu (kplɔ 240 V ŋusẽ kple dzome ƒe zãzã), gaƒuƒoƒowo si me account alo KYC mele o, ɣaɣla fetuwo, nukuku si wòle asi me, kple hashrate ƒe kɔkɔeŋu, kpɔ [minezec.org](https://minezec.org/). Dukɔa ƒe dɔwɔnu si me le.
 
 ## TL;DR
 
-* Zcash zã [Equihash](/zcash-tech/equihash) ɖasewɔwɔ dɔ. ASICwo le mɔ̃ ƒe sewo dometɔ dzi, eye esi ta GPUwo le dzidzɔdɔwɔla kple dodokpɔwɔla siwo ko ƒe asime.
-* Ne wò sia wò dɔwɔnu sue la nuku ɖeka la, mɔnukpɔkpɔ sue aɖe koe le be nàɖe gaɖoɖowo ƒuƒoƒe ɖeka. Gaƒuƒoƒo la ƒoa hashrate ƒu, eye wòxɔ gaɖoɖowo ƒuƒoƒe siwo wòɖe ƒe akpa.
-* Nu etɔ̃ hiã wò: Zcash gakotoku ƒe gaɖoƒe ƒe dzesi si wòxɔ fetu ɖo, nukuku hardware, kple nukuku software (alo ASIC ƒe dashboard si wodo ɖe eme).
-* Ne gaƒuƒoƒo la do ŋusẽ na wò la, tia mɔ̃ɖeka (`u1…`) gaɖoƒe ƒe dzesi na gaɖoɖo siwo ɣaɣla. Ɖo gaɖoɖo siwo le nuwo ƒe ʋuʋuɖi me ɖe ɣaɣla su.
-* Gaƒuƒoƒowo to vovowo: adzɔ (ɖoɖo la 0–3%), gaɖoɖo ƒe mɔ (PPLNS, PPS+, TIDES, kple bubuwo), gaɖoɖo ƒe akpa sue, ɣaɣla ƒe kpekpeɖeŋu, kple server ƒe teƒe.
-* Tɔ profitability ŋgɔ: elektrisiti ƒe asi, hardware ƒe asi, kple ZEC ƒe asi la ɖoa nya be nukuku ana ga alo menana o.
-* Mɔ si nyɔ ŋutɔ: zã wò ŋutɔ ƒe Zebra ɣaɣla dzesi ŋɔŋlɔ eye nàku eŋu to eƒe `getblocktemplate` RPC dzi.
+* Zcash zã [Equihash](/zcash-tech/equihash) dɔwɔwɔ ƒe ɖaseɖigbalɛ. ASICs wɔ ŋusẽ ɖe gaɖoɖonu la dzi, eye ta la, GPUwo dze ame siwo wɔa nu le dzidzɔ ta kple nyatiŋuŋlɔwo ko.
+* Ame ɖeka ƒe nukuku meɖea gaɖoɖowo ƒuƒoƒe o zi geɖe le dɔwɔnu suewo me. Gaƒuƒoƒo la ƒoa hashrate ƒu, eye wòna wò ƒe akpa le gaɖoɖowo ƒuƒoƒe ɖesiaɖe si wògbugbɔ kpɔ me.
+* Nu etɔ̃ hia wò: Zcash gakotoku ƒe gaɖoƒe ƒe dzesi be nàxɔ fetuwo, nukuku dɔwɔnuwo, kple nukuku ƒe software (alo dashboard si wòɖo ɖe ASIC la me).
+* Ne gaƒuƒoƒo la de mɔ na wo la, dzraɖo gaɖoƒe ƒe dzesi si wòtsɔ ana wo (`u1…`) eye nàxɔ ɣaɣla fetuwo. Gaɖoƒe ƒe dzesi si wòɖe nuwo ŋu la, ɣaɣla wo enumake.
+* Gaƒuƒoƒowo to adzɔ (zi geɖe 0–3%), fetu ƒe mɔ (PPLNS, PPS+, TIDES, kple bubuwo), fetu ƒe fexexe, ɣaɣla kpekpeɖeŋu, kple server ƒe nɔƒe me.
+* Ŋlɔ nàkpɔ nyoɖoɖo hafi: elektrisiti ƒe asixɔxɔ, dɔwɔnu ƒe asixɔxɔ, kple ZEC ƒe asixɔxɔ la ɖoɖo be nukuku ƒe nyoɖoɖo anɔ alo menɔ o.
+* Mɔ si me nunya geɖe le: wɔ wò ŋutɔ ƒe Zebra node eye nàku nukuku ɖe eƒe `getblocktemplate` RPC ŋu.
 
-## Nyatakakawo
+## Nya veviwo ƒe gɔmeɖeɖe
 
-Nukuku nye mɔ si me wotu Zcash gaɖoɖowo ƒuƒoƒe yeye. Nukulaewo ɖoa dɔ be yewoatsɔ Equihash nyadzɔdzɔ aɖe ƒe nya vɔ̃ɖi la ɖa; ame si diɖoɖo si wòwɔ la de bliboa ŋgɔ la tsɔa gaɖoɖowo ƒuƒoƒe si kplɔe yome la kpe ɖe ɖoɖonu la ŋu, eye wòxɔa gaɖoɖowo ƒuƒoƒe ƒe fetu. Hasrate si nàtsɔ kpe ɖe eŋu la sɔ gbɔ la, mɔnukpɔkpɔ si nàɖe la sɔ gbɔ. Gake le mɔ̃ ƒe sewo ƒe ŋusẽ si le egbe la me la, aƒeme dɔwɔnu ɖeka ɖeɖe mate ŋu aɖe gaɖoɖowo ƒuƒoƒe le eya ŋutɔ si ƒe mɔnukpɔkpɔ me o.
+Nukukue wɔa be Zcash gaɖoɖowo ƒuƒoƒe yeye nawɔ. Nukulaewo doa kpe ɖe wo ɖokui ŋu be yewoana Equihash ɖoɖoŋuŋɔŋlɔ aɖe; Ame si kpɔ gɔmeɖeɖe si nyo ŋutɔ gbã la tsɔa gaɖoɖowo ƒuƒoƒe si kplɔe ɖo la kpe, eye wòxɔ gaɖoɖowo ƒuƒoƒe ƒe fetu. Hashrate si nèna la sɔ gbɔ la, eya ta wòakpɔ nudzɔdzɔ geɖe; gake le gaɖoɖonu si le fifia me la, aƒeme dɔwɔnu ɖeka meakpɔ nudzɔdzɔ o.
 
-Gaƒuƒoƒo ƒoa nya sia da. Gaƒuƒoƒo la naa nukula sia nukula dɔ ƒe akpa sue si woyɔna be shares. Share ɖesiaɖe si wode dzi la ɖe ɖasee be ètsɔ hashrate kpe ɖe dɔ la ŋu. Ne ame aɖe le gaƒuƒoƒo la me ɖe gaɖoɖowo ƒuƒoƒe, woma fetu la ɖe shares ŋuti, eye wòxɔa fetu la le eƒe balance ŋu ne wòwu gaƒuƒoƒo la ƒe minimum.
+Nukuku ƒe gaƒuƒoƒo ɖoa nya sia ɖo. Gaƒuƒoƒo la na nukula ɖesiaɖe dɔ sue si woyɔna be shares. Share ɖesiaɖe si woxɔe la ɖea fia be nèna hashrate. Ne ame aɖe le gaƒuƒoƒo la me kpɔ gaɖoɖowo ƒuƒoƒe la, woma fetu la ɖe shares ƒe ɖoɖo nu, eye wò xɔa fetu le egbɔ gbe si wò ƒe balance ɖo gaƒuƒoƒo la ƒe fexexe dzi.
 
-Dɔwɔwɔ la wɔ teƒe atɔ̃, siwo míeɖe eme ɖe afɔɖeɖe afɔɖeɖe le ete:
+Dɔwɔwɔ la wɔa akpa atɔ̃, si míakpɔ ɖe wo nu le afɔe ɖe afɔe:
 
-1. Gakotoku ƒe gaɖoƒe ƒe dzesi si wòxɔa fetuwo ɖo.
-2. Hardware: ŋutɔ eƒe dɔwɔnu nye Equihash ASIC (GPUwo le dzidzɔ/dodokpɔ koe me).
-3. Gaƒuƒoƒo (account alo account mehiã o ƒe mɔwo le).
-4. Nukuku software si le gaƒuƒoƒo la ƒe stratum server ŋu, si `YOUR_ADDRESS.WORKER_NAME` nye zãla ƒe ŋkɔ.
-5. Nɔnɔme kpɔkpɔ: shares si wode dzi, hashrate, dzo ƒe nɔnɔme, kple fetu siwo mewoxɔ haɖe o ƒe balance.
+1. Gaɖoƒe ƒe dzesi si wòaxɔ fetuwo ɖe.
+2. Dɔwɔnuwo: le nyateƒe me, Equihash ASIC (GPUwo ɖe ame siwo wɔa nu le dzidzɔ ta alo nyatiŋuŋlɔ ko).
+3. Gaƒuƒoƒo (account alo account mele o la ate ŋu anɔ).
+4. Nukuku ƒe software si ku ɖe gaƒuƒoƒo la ƒe stratum server ŋu, si me `YOUR_ADDRESS.WORKER_NAME` nye user ƒe ŋkɔ.
+5. Nukpɔkpɔ: shares si woxɔ, hashrate, tempretɛ, kple fetu si mewoxɔ haɖe o.
 
 ## Ŋgɔdonya
 
-Zcash (ZEC) nye gaƒoƒo si le ɣaɣla ŋu, si zãa Equihash dɔwɔwɔ ƒe mɔ na nukuku. Nukuku Zcash hia computational ŋusẽ be wòadi nyaŋuɖoɖo math ƒe seseawo, adze transactionwo me nyateƒe, eye wòde ɖoɖonu la se, eye wòxɔ ZEC fetuwo ɖe eŋu. Mɔ̃ ƒe sewo ƒe sesẽ ta la, nukuku le wò ɖokui si la mele eɖoɖo na zãla geɖe o. Gaƒuƒoƒo me ge ɖe nukuku me nye mɔ nyui wu be nàxɔ fetuwo ɖe mɔ si wòtsɔ wò hashrate kpe ɖe bubuwo ŋu.
+Zcash (ZEC) nye ga si ƒe ɣaɣla le ŋgɔ, eye wò zã Equihash nukuku ƒe algorithm la. Nukuku Zcash nye ŋusẽ ƒe zãzã be woana matematik ƒe dɔ sesẽwo, woada gaɖoɖowo ƒe nya me nyuie, eye woakpɔ gaɖoɖonu la ta, eye woxɔa ZEC fetuwo le eŋu. Le gaɖoɖonu la ƒe dɔ sesẽ ta la, nukuku si ame ɖeka wɔna mele mɔ nyo o na ame geɖe. Nukuku ƒe gaƒuƒoƒo me geɖe la nye mɔ nyo be nàxɔ fetu ɖesiaɖe, elabena èƒoa wò hash power kple bubuwo tɔ ƒu.
 
-Nyati sia ɖo ŋku nukuku Zcash kple wò ŋutɔ ƒe hardware dzi. ASICwo dɔa dɔ ɖe lolo wu GPUwo. Zã dɔwɔnu si le [WhatToMine](https://whattomine.com/) alo [minezec.org ƒe calculator](https://minezec.org/calculator/) si gbɔ be nàkpɔ profitability, elabena elektrisiti ƒe asi, hardware ƒe asi, kple ZEC ƒe asi la trɔa ŋuɖoɖo la. Nukuku mate ŋu ana ga na ame sia ame o; di ŋgɔdodo le wò du ƒe sewo kple energy ƒe asi ŋu.
+Nya sia ƒe mɔfiagbalẽ la dea ŋku nukuku Zcash kple wò ŋutɔ ƒe dɔwɔnuwo ŋu. ASICs le ŋusẽ kple dɔwɔwɔ me sɔ gbɔ wu GPUwo. Tsɔ dɔwɔnu aɖe abe [WhatToMine](https://whattomine.com/) alo [minezec.org calculator](https://minezec.org/calculator/) ene kpɔ nyoɖoɖo, elabena elektrisiti ƒe asixɔxɔ, dɔwɔnu ƒe asixɔxɔ, kple ZEC ƒe asixɔxɔ katã trɔa nu si wòkpɔ la. Nukuku ate ŋu menye nyoɖoɖo na ame sia ame o; di nyateƒe tso dukɔa ƒe sewo kple ŋusẽ ƒe asixɔxɔwo ŋu.
 
 ### Gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi kple fetuwo
 
-NU7 tsɔ ZIP 218 wòna dɔ, eye wòwɔ gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi si wode ta la tso seconds 75 me va seconds 25 me (gaɖoɖowo ƒuƒoƒe 3,456 le ŋkeke ɖeka me), eye wòtsɔ gaɖoɖowo ƒuƒoƒe ƒe subsidy la da ɖe 0.52083333 ZEC dzi. Subsidy ɖesiaɖe ƒe 80% yi nukula (xoxo ~0.4167 ZEC), 12% yi fund si coinholderwo ɖoa, eye 8% yi Zcash Community Grants. Ŋkeke sia ŋkeke ƒe gaɖoɖo si wodo ɖe eme la le ɖe nɔnɔme ɖeka ko ŋu abe esime NU7 la me, elabena gaɖoɖowo ƒuƒoƒewo va zi etɔ̃ sɔgbɔ. Fetu ƒe afãmama ƒe interval nye gaɖoɖowo ƒuƒoƒe 5,040,000. Kpɔ [Zcash Ga ƒe Ɖoɖo](/zcash-tech/zcash-monetary-policy) be nàkpɔ ɣeyiɣiwo katã ƒe ɖoɖo.
+NU7 ɖo ZIP 218 dzi, eye wòna gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi si wole mɔ kpɔm la tso sekonde 75 va sekonde 25 (gaɖoɖowo ƒuƒoƒe 3,456 le ŋkeke ɖeka me), eye wòɖo gaɖoɖowo ƒuƒoƒe ƒe subsidy ɖe 0.52083333 ZEC dzi. Subsidy la ƒe 80% yi nukula si ZEC (~0.4167 Zcash Community Grants), 12% yi ga ƒuƒoƒe si coinholderwo ɖoa eŋu, eye 8% yi NU7. Ga si woyea gbe ɖesiaɖe la le abe tsã ene le kekeŋu, elabena gaɖoɖowo ƒuƒoƒeawo va zi etɔ̃ wu. Fetu ƒe afãmama ƒe ɣeyiɣi nye gaɖoɖowo ƒuƒoƒe 5,040,000. Kpɔ [Zcash Fetu ƒe ɖoɖo](/zcash-tech/zcash-monetary-policy) be nàkpɔ ɣeyiɣi blibo la.
 
-Nukulae la gɔmeɖeɖe nye be gaɖoɖowo ƒuƒoƒe kple pool shares ava zi geɖe, gake fetu si le ɖeka ɖe ɖeka la asu. Wò fetu si nàxɔ le ŋkeke ɖeka me la le wò hashrate ƒe asi si wòle kple mɔ̃ ƒe sewo katã la ƒe hashrate ƒe asi ŋu.
+Nye nukulae la, esia fia be gaɖoɖowo ƒuƒoƒe kple shares va zi geɖe, eye woƒe fetuwo susu sue. Fetu si wòakpɔ le ŋkeke ɖesiaɖe me la, le wò hashrate kple gaɖoɖonu blibo la ƒe hashrate ƒe sɔsɔ me.
 
-## Nu si hiã
+## Hiahiãwo
 
-### Hardware
+### Dɔwɔnuwo
 
-**ASIC Nukuku (wodo ŋu):**
+**ASIC Nukuku (woɖo ete):**
 
-- Equihash-compatible ASICwo abe Bitmain Antminer Z15 Pro (~840 kSol/s, ~2,780 W) alo Z15-series siwo va do ŋgɔ.
-- Equihash ASICwo siwo xɔa teƒe blibo le egbe la, wòhiã 200–240 V ƒe circuit si wotsɔ na wo ɖeɖe (abe dryer ƒe outlet ene). Ɖo ɖoɖo na dɔ si wòle edzi ɣe sia ɣe, kple elektrisiti ƒe dzɔdzɔme nyui.
-- Dɔwɔnu siawo le didi (~75 dB), eye wòtsɔa dzo geɖe vɛ. Woate ŋu azã wo le teƒe si wotsɔ na wo ɖeɖe abe garage, workshop, alo anyigba dzi. Le ɣleti siwo le vɔvɔ me la, wòate ŋu atsɔ dzo la azã na aƒe ƒe ɣeɣleɣe.
-- Ƒle tso asi siwo wode bubu na. Aƒeme dɔwɔnu sue siwo le ŋusẽ me susɔ la le dzɔdzɔm; kpɔ specificationwo ŋu do ŋgɔ hafi nàƒle.
+- Equihash-compatible ASICs abe Bitmain Antminer Z15 Pro (~840 kSol/s, ~2,780 W) alo Z15-series siwo wòdɔ wɔ tsã ene.
+- Equihash ASICs siwo le ŋgɔ, eye woƒe gɔmeɖoɖo blibo le, zi geɖe hia 200–240 V ƒe mɔ̃ si woɖo ɖe wo ko (abe dzome ƒe outlet ene). Dzra ɖo be wòakpɔ ŋusẽ ƒe dɔwɔwɔ ɖe edzi kplikplikpli, eye elektrisiti ƒe dɔwɔwɔ anɔ nyuie.
+- Dɔwɔnu siawo lɔ̃a gbe (~75 dB), eye wodoa dzome geɖe. Nɔƒe si woɖo ɖe wo ko ƒe abe garage, workshop, alo anyigba dzi ene nyo na wo. Le ɣleti dzomewo me la, dzome la ate ŋu azã na aƒeme ƒe dzomeɖeɖe.
+- Ƒle le nɔƒe siwo wòka ɖe wo ŋu. Dɔwɔnu sue, siwo zãa ŋusẽ sue le aƒeme la le dɔwɔwɔ me; kpɔ woƒe nɔnɔme nyuie hafi nàƒle.
 
-**GPU Nukuku (dzidzɔ / dodokpɔ ko):**
+**GPU Nukuku (dzidzɔ / nyatiŋuŋlɔ ko):**
 
-- NVIDIA alo AMD GPUwo siwo xɔ VRAM 4 GB ƒe minimum (e.g., RTX 3060 alo esia tɔgbi).
-- Wodɔa dɔ susɔ wu ASICwo. GPU geɖe ƒe dɔwɔnuwo ate ŋu akpɔ hashrate si me kpɔkpɔ le, gake wometsɔ wo ɖe profitability ŋu o.
-- Motherboard si sɔ, PSU si sɔ gbɔ, kple cooling nyui hiã.
+- NVIDIA alo AMD GPU siwo xɔ 4 GB VRAM hafi (abe RTX 3060 alo esi sɔ kple e ene).
+- Wò dɔwɔwɔ sɔŋ wu ASICs tɔ. GPU rig siwo sɔ kple wo geɖe ate ŋu akpɔ hashrate sue, gake wo mele ŋusẽ kpɔm o le nyoɖoɖo me.
+- Motherboard si sɔ, PSU si sɔ, kple dzomeɖeɖe nyui hia.
 
-**Le gɔme:** Internet si le ɖoɖo dzi, kple computer si wòatsɔ adze dɔwɔwɔ kple nɔnɔme kpɔkpɔ. ASICwo le mɔ̃ ƒe sewo dometɔ dzi.
+**Nɔnɔme gãwo:** Internet si le ɖoɖo me ɖe edzi kple computer si wòazã atsɔ aɖo dɔwɔnuwo ɖe ɖoɖo me, eye wòakpɔ wo. ASICs wɔ ŋusẽ ɖe gaɖoɖonu la dzi.
 
 ### Software
 
-- **Operating System:** Windows 10/11 alo Linux (wodo Ubuntu ŋu be wòanɔ ɖoɖo dzi).
-- **Nukuku Software:**
-  - Na ASICwo: Zã eƒe manufacturer ƒe firmware/dashboard (e.g., Bitmain ƒe web interface).
-  - Na GPUwo: lolMiner (AMD/NVIDIA dɔa dɔ le eŋu), GMiner, alo miniZ (NVIDIA dzi ƒe nukuku). Ɖe software la ɖe official GitHub repos (e.g., github.com/Lolliedieb/lolMiner-releases) me.
-- **Gakotoku:** Zcash gakotoku si wòxɔa fetuwo ɖo. Wodo ŋu:
-  - Ɣaɣla / mɔ̃ɖeka: ZODL Wallet, Zingo (Mobile/Desktop), Zkool (mobile/desktop).
-  - Ne gaƒuƒoƒo la do ŋusẽ na wò la, zã mɔ̃ɖeka ƒe gaɖoƒe ƒe dzesi (`u1…`) na gaɖoɖo siwo ɣaɣla.
-  - Nuwo ƒe ʋuʋuɖi me (`t1…`) gaɖoƒe ƒe dzesiwo wɔa dɔ bɔbɔe, gake womeɖea ɣaɣla na wò ale o — ɣaɣla wo kaba.
-  - Ɖe ewo ɖe [wallets](/using-zcash/wallets). Ɖo wò gadzraɖoɖi nya ɖe dedie nyuie.
+- **Operating System:** Windows 10/11 alo Linux (Ubuntu nyo wu be nɔnɔme la anɔ ɖoɖo me).
+- **Nukuku ƒe Software:**
+  - Na ASICs: Zã software/dashboard si dɔwɔnu ƒe wɔla ɖo ɖe eŋu (abe Bitmain ƒe web interface ene).
+  - Na GPUwo: lolMiner (eɖoa AMD/NVIDIA ƒe dɔwɔwɔ), GMiner, alo miniZ (NVIDIA dzi wɔe). Ɖe software la tso GitHub repos siwo woka ɖe wo ŋu (abe github.com/Lolliedieb/lolMiner-releases ene).
+- **Gakotoku:** Zcash gakotoku si wòaxɔ fetuwo ɖe. Wodoa ete:
+  - ɣaɣla / gaɖoƒe ƒe dzesi si wòzãna: ZODL Wallet, Zingo (Mobile/Desktop), Zkool (mobile/desktop).
+  - Ne gaƒuƒoƒo la de mɔ na wo la, zã gaɖoƒe ƒe dzesi ɖeka (`u1…`) be nàxɔ ɣaɣla fetuwo.
+  - Gaɖoƒe ƒe dzesi si ɖe nuwo ŋu (`t1…`) bɔbɔ wu, gake wòɣaɣla sue — ɣaɣla wo enumake.
+  - Ɖe wo tso [wallets](/using-zcash/wallets). Dzra wò gadzraɖoɖi nya ɖo le nɔƒe si le dedie.
 
-### Bubu
+### Bubuwo
 
-- **Elektrisiti:** Bu ɖe eŋu nyuie. Z15 Pro xɔa ~2.8 kW ɣe sia ɣe.
-- **Antivirus:** Ɖe eŋu le setup me, elabena ate ŋu aɖo nukuku softwarewo abe nu vɔ̃ ene.
-- **ɣaɣla ŋuti nyatakakawo:** Ga si wodo ɖe nukuku me yeyea me ƒe ƒleƒle ƒe nyatakakawo mele o. Gake off-chain ƒe dzesiwo ate ŋu anɔ, abe hardware ƒe ƒleƒle ŋuti ŋɔŋlɔwo, elektrisiti ƒe billwo, kple IP address si le gaƒuƒoƒo la gbɔ ene. Ne ehiã la, tia gaƒuƒoƒo siwo me account hiã o kple gaɖoɖo siwo ɣaɣla.
+- **Elektrisiti:** Bu asixɔxɔwo nyuie. Z15 Pro zãa ~2.8 kW ɖe edzi kplikplikpli.
+- **Antivirus:** Ɖe asi le eŋu le dɔwɔwɔ ƒe ɣeyiɣi me, elabena ate ŋu aɖo nukulaewo abe fɔ̃ɖi ene.
+- **Ɣaɣla ŋuti nya:** Ga si wòwɔ le nukuku me la, ƒe nuƒoƒo ƒe ɖoɖo mele eŋu ɖe ɖoɖonu dzi o. Nya siwo mewɔ ɖe gaɖoɖonu dzi o (dɔwɔnu ƒe ƒletɔ ƒe nuŋɔŋlɔ, elektrisiti ƒe bill, IP address si nètsɔ yi gaƒuƒoƒo la) ate ŋu anɔ. Zã gaƒuƒoƒo si me account mele o, eye ne mɔ le eme la, xɔ ɣaɣla fetuwo.
 
-## Afɔɖeɖe Afɔɖeɖe Kple Gaƒuƒoƒo Ɖeka
+## Mɔfiagbalẽ si ɖe mɔ si wòatsɔ ade nukuku ƒe gaƒuƒoƒo me ŋu
 
-### Afɔ 1: Ɖo Wò Zcash Gakotoku Ɖo
+### Afɔ 1: Ɖo Wò Zcash Gakotoku ɖe ɖoɖo me
 
-1. Ɖe gakotoku aɖe eye nàde eŋu tso Zcash official website [wallets](/using-zcash/wallets).
-2. Wɔ gakotoku yeye eye nàɖo wò gadzraɖoɖi nya ɖe dedie nyuie.
-3. Wɔ gaɖoƒe ƒe dzesi si wòxɔa ga ɖo. Ne gaƒuƒoƒo la do ŋusẽ na wò la, zã mɔ̃ɖeka (`u1…`) gaɖoƒe ƒe dzesi na gaɖoɖo siwo ɣaɣla. Ŋlɔe ɖi.
-4. Ne èzã gaɖoƒe ƒe dzesi si le nuwo ƒe ʋuʋuɖi me (`t1…`) la, zãe na nukuku ko eye nàɣaɣla ga la kaba.
+1. Ɖe gakotoku aɖe eye nàɖo eŋu tso Zcash ƒe website [wallets](/using-zcash/wallets).
+2. Wɔ gakotoku yeye eye nàdzra wò gadzraɖoɖi nya ɖo le nɔƒe si le dedie.
+3. Wɔ gaɖoƒe ƒe dzesi si wòaxɔ ga ɖe. Ne gaƒuƒoƒo la de mɔ na wo la, zã gaɖoƒe ƒe dzesi ɖeka (`u1…`) be nàxɔ ɣaɣla fetuwo. Ŋlɔe ɖi.
+4. Ne èzã gaɖoƒe ƒe dzesi si ɖe nuwo ŋu (`t1…`) la, zãe ɖe nukuku ko ta eye ɣaɣla ga la enumake.
 
-### Afɔ 2: Ɖo Wò Hardware Ɖo
+### Afɔ 2: Dzra Wò Dɔwɔnuwo ɖo
 
-**Na ASICwo:**
+**Na ASICs:**
 
-1. Kpe ASIC la ɖe 200–240 V ƒe circuit si sɔ kple Ethernet ŋu.
-2. Di eƒe IP address to mɔ̃ ƒe scanner alo manufacturer ƒe dɔwɔnu dzi.
-3. Ʋu web dashboard la (default credentials nye root/root zi geɖe — trɔ wo).
+1. Ɖo ASIC la ɖe 200–240 V ƒe ŋusẽ mɔ si sɔ kple Ethernet ŋu.
+2. Di eƒe IP address kple network scanner alo dɔwɔnu ƒe wɔla ƒe dɔwɔnu.
+3. Ge ɖe web dashboard la me (password si wozãna zi gbãtɔ la zi geɖe nye root/root — trɔ wo).
 
 **Na GPUwo (dzidzɔ ko):**
 
-1. Ɖo GPUwo ɖe wò PC me eye nàtrɔ driverwo (NVIDIA: GeForce Experience; AMD: Radeon Software).
-2. Ne wònya dɔ la, do clock ɖe dzi (zã MSI Afterburner be dɔ la nànɔ ɖoɖo dzi; taɖo +100-200 core clock, -500 memory be nàɖo ŋusẽ la ɖe edzi).
+1. Ɖo GPUwo ɖe wò PC me eye nàɖo driverwo yeye (NVIDIA: GeForce Experience; AMD: Radeon Software).
+2. Ne ènya dɔwɔwɔ la, trɔ wò zãzã ƒe ɖoɖo be nàkpɔ dɔwɔwɔ ƒe ɖoɖo me (zã MSI Afterburner; ɖo +100-200 core clock, -500 memory be nàkpɔ ŋusẽ ƒe zãzã nyuie).
 
-> **Nya dɔɖɔɖo:** Kpɔ nyuie be mɔ̃ la ƒe ʋuʋu dze. Nukuku tsɔa dzo geɖe vɛ. Dze egɔme kple dɔwɔnu sue be nàkpɔe.
+> **Dzodzo:** Ɖo nyuie be ya ate ŋu aƒo. Nukuku doa dzome geɖe. Dze egɔme kple sue be nàkpɔe.
 
-### Afɔ 3: Tia Gaƒuƒoƒo aɖe eye nàge eŋu
+### Afɔ 3: Tia eye Nàde Nukuku Ƒe Gaƒuƒoƒo Me
 
-Gaƒuƒoƒowo na dɔwo eye woma fetuwo ɖe hashrate si nàtsɔ kpe ɖe eŋu ŋuti. Tia wò gaƒuƒoƒo le adzɔwo (ɖoɖo la 0–3%), fetu ƒe mɔ, fetu ƒe minimum, ɣaɣla/mɔ̃ɖeka ƒe kpekpeɖeŋu, server ƒe teƒe (latency sue), alesi wòle ɖoɖo dzi, kple account alo KYC si wòhiã ŋuti.
+Nukuku ƒe gaƒuƒoƒowo ma dɔwo, eye woma fetuwo le hashrate si nèna la nu. Tia gaƒuƒoƒo ɖe adzɔ (zi geɖe 0–3%), fetu ƒe mɔ, fetu ƒe fexexe, ɣaɣla/gaɖoƒe ƒe dzesi si wòzãna ƒe kpekpeɖeŋu, server ƒe nɔƒe (latency si le ɖiɖi me), dɔwɔwɔ ƒe ɖoɖo me, kple be account alo KYC hiaa loo.
 
-**Gaƒuƒoƒo siwo ha la zãna.** Adzɔ, fetu ƒe minimum kple sewo trɔna — kpɔ wo le gaƒuƒoƒo sia gaƒuƒoƒo ƒe site dzi:
+**Gaƒuƒoƒo si dzɔdzɔme la zãna.** Adzɔ, fetu ƒe fexexe, kple sewo trɔna — kpɔ wo ɖe gaƒuƒoƒo ɖesiaɖe ƒe website dzi:
 
-- **2Miners** (zec.2miners.com): ~1% adzɔ, PPLNS (solo mɔ le), registration hiã o.
-- **F2Pool** (zec.f2pool.com): PPS+ ƒe tɔgbui, coin geɖe ƒe kpekpeɖeŋu.
-- **ViaBTC** (zec.viabtc.com): PPS+/PPLNS mɔwo, server le xexeme katã.
-- **AntPool** (zec.antpool.com): Wòle Bitmain kple kpekpeɖeŋu, sɔ na ASICwo.
-- **Foundry Zcash Pool** (foundrydigital.com/foundry-zcash-pool/): Foundry Digital ƒe Zcash nukuku gaƒuƒoƒo si wɔa dɔ le ŋgɔ. Wòzãa PPLNS gaɖoɖo, na fetu ƒe ɖoɖo nyuie kpɔkpɔ kple enterprise ƒe kpekpeɖeŋu. Wòle nyuie na asitɔwo kple ASIC nukula siwo dɔwɔwɔ ƒe kɔkɔ ƒe lolo; account verification hiã.
-- **Luxor**: Gaƒuƒoƒo si wòle ŋgɔ, si FPPS mɔwo le.
-- **Sovright** (mining.sovright.com): Zcash gaƒuƒoƒo si wotu ɖe Stratum V2 dzi, si le public testnet me fifia. ZEC fetuwo mele o hafi, esia ta zãe be nàkpɔ wò setup, ke menye teƒe si nàxɔ ga tso o. Kpɔ eƒe afã si wodo ɖe eme le ete be nàkpɔ nyatakakawo.
-- Bubuwo: Kryptex Pool, Sluicey, kple gaƒuƒoƒo sue siwo me account hiã o.
+- **2Miners** (zec.2miners.com): ~1% adzɔ, PPLNS (ame ɖeka ƒe mɔ hã li), account mehia o.
+- **F2Pool** (zec.f2pool.com): PPS+ ƒe nɔnɔme, gaɖoƒewo bubuwo hã.
+- **ViaBTC** (zec.viabtc.com): PPS+/PPLNS ƒe mɔwo, serverwo le xexeme blibo.
+- **AntPool** (zec.antpool.com): Bitmain ƒe kpekpeɖeŋu, eye wò sɔ na ASICs.
+- **Foundry Zcash Pool** (foundrydigital.com/foundry-zcash-pool/): Zcash nukuku ƒe gaƒuƒoƒo si le ŋusẽ ŋgɔ, si Foundry Digital wɔ. Wò zã PPLNS fetuwo, eye wòna fetu ƒe ɖoɖoɖeɖe si me nu ɣaɣla mele o kple kpekpeɖeŋu si sɔ na enterprise. Eɖo ŋku ɖe institutionwo kple ASIC nukula siwo le dɔ wɔm le gɔmeɖoɖo gã me; account ƒe ɖoɖoɖeɖe hia.
+- **Luxor**: Gaƒuƒoƒo si wòwɔ nu zi didi, eye FPPS ƒe mɔwo le eŋu.
+- **Sovright** (mining.sovright.com): Zcash gaƒuƒoƒo si wòɖo ɖe Stratum V2 dzi, eye wòwɔe abe dukɔa tɔ testnet ene. ZEC fetu le eme haɖe o, eya ta zãe atsɔ akpɔ wò dɔwɔwɔ la, ke menye nu si nàxɔ ga tsoe o. Kpɔ akpa si ɖo eta la be nàkpɔ numeɖeɖe.
+- Bubuwo: Kryptex Pool, Sluicey, kple gaƒuƒoƒo sue si me account mele o.
 
-Ne èdi ɣaɣla ŋuti directory si de gaƒuƒoƒo siwo me account/KYC hiã o ŋgɔ (kple mɔ siwo me coinbase alo `u1` gaɖoɖo ɣaɣla) la, kpɔ [minezec.org/pools](https://minezec.org/pools/). Ne ehiã la, tia gaƒuƒoƒo suewo be nàkpe ɖe ha nuɖo agni ŋu. Kpɔ stratum endpoints, adzɔ kple gaɖoɖo ƒe sewo siwo le egbe la le gaƒuƒoƒo la ŋutɔ ƒe site dzi.
+Ne èdi ɣaɣla ŋu nudzraɖoƒe si ɖea gaƒuƒoƒowo si me account alo KYC mele o la ŋgɔ (kplɔ mɔ siwo xɔna ɣaɣla coinbase alo `u1` fetuwo hã), kpɔ [minezec.org/pools](https://minezec.org/pools/). Ne mɔ le eme la, tia gaƒuƒoƒo suewo be nàkpe ɖe ha nuɖo agni ŋu. Kpɔ stratum endpoints, adzɔ, kple fetu ƒe se siwo le fifia le gaƒuƒoƒo la ŋutɔ ƒe website dzi.
 
-1. Ʋu gaƒuƒoƒo la ƒe website (alo ŋlɔ stratum address si na gaƒuƒoƒo si me account hiã o).
-2. Wɔ account ne ehiã, alo zã wò gakotoku ƒe gaɖoƒe ƒe dzesi ko.
-3. Ɖo wò Zcash gakotoku ƒe gaɖoƒe ƒe dzesi na fetuwo.
-4. Ŋlɔ gaƒuƒoƒo la ƒe stratum server kple port si wòna na wò ƒe teƒe.
+1. Yi gaƒuƒoƒo la ƒe website dzi (alo ŋlɔ stratum address ɖi na gaƒuƒoƒo si me account mele o).
+2. Wɔ account ne èhiã, alo zã wò gakotoku ƒe gaɖoƒe ƒe dzesi ko.
+3. Tsɔ wò Zcash gakotoku ƒe gaɖoƒe ƒe dzesi kpe be nàxɔ fetuwo.
+4. Ŋlɔ gaƒuƒoƒo la ƒe stratum server kple port si le wò nɔƒe dzi ɖi.
 
-### Afɔ 4: Ɖe Nukuku Software Ɖo eye nàɖo eƒe Ŋuɖoɖo
+### Afɔ 4: Ɖo Nukuku Ƒe Software ɖe Eŋu, eye Nàɖo Eŋu
 
-**Na ASICwo (kpɔɖeŋu: Bitmain Antminer):**
+**Na ASICs (kpɔɖeŋu: Bitmain Antminer):**
 
-1. De account me ɖe web dashboard la.
+1. Ge ɖe web dashboard la me.
 2. Yi Miner Configuration.
-3. Tsɔ gaƒuƒoƒo la ƒe nyatakakawo kpe:
-   - URL: `stratum+tcp://zec.2miners.com:1010` (alo gaƒuƒoƒo la ƒe endpoint si wòdo ŋu)
+3. Tsɔ gaƒuƒoƒo la ƒe nɔnɔme kpe:
+   - URL: `stratum+tcp://zec.2miners.com:1010` (alo gaƒuƒoƒo la ƒe endpoint si wòɖo ete)
    - Username: `YOUR_WALLET_ADDRESS.WORKER_NAME`
-   - Password: `x` (alo abe gaƒuƒoƒo la ƒe nuŋlɔɖoɖo ene)
-4. Dzra ɖo eye nàgbugbɔ miner la de dɔ me.
+   - Password: `x` (alo abe gaƒuƒoƒo la ene)
+4. Dzra ɖo eye nàgbugbɔ nukula la ɖo.
 
 **Na GPUwo (kpɔɖeŋu: lolMiner):**
 
@@ -146,61 +146,60 @@ Ne èdi ɣaɣla ŋuti directory si de gaƒuƒoƒo siwo me account/KYC hiã o ŋg
 lolMiner.exe --coin ZEC --pool zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
 ```
 
-Trɔ `YOUR_WALLET_ADDRESS` ɖe wò ZEC gaɖoƒe ƒe dzesi me eye nàɖo worker ƒe ŋkɔ. Ne regional serverwo le, zã wo (e.g., `eu.zec.2miners.com:1010`).
+Trɔ `YOUR_WALLET_ADDRESS` wò ZEC ƒe gaɖoƒe ƒe dzesi la, eye ɖo worker ƒe ŋkɔ. Ne regional serverwo li la zã wo (abe `eu.zec.2miners.com:1010` ene).
 
-**Na software bubuwo (e.g., GMiner):**
+**Na software bubu (abe GMiner ene):**
 
 ```bash
 miner.exe --algo 125_4 --server zec.2miners.com:1010 --user YOUR_WALLET_ADDRESS.WORKER_NAME --pass x
 ```
 
-**Dodokpɔ:** Ɖe eŋu le ɣeyiɣi 10–15 minutes; kpɔ console la be nàkpɔ shares si wode dzi kple hashrate.
+**Kpɔe:** Zãe le miniti 10–15; kpɔ console la be share si woxɔ kple hashrate le eme.
 
-### Afɔ 5: Ɖe Nukuku Dɔ Me eye nàkpɔ Nɔnɔme
+### Afɔ 5: Dze Nukuku Gɔme, eye Nàkpɔ Eŋu
 
-1. Ɖe miner la dɔ me: wòakpe ɖe gaƒuƒoƒo la ŋu eye wòadze shares ɖoɖo gɔme.
-2. Kpɔ nɔnɔme to:
-   - Gaƒuƒoƒo dashboard (di wò gakotoku ƒe gaɖoƒe ƒe dzesi na gaƒuƒoƒo siwo me account hiã o): hashrate, fetu si mewoxɔ haɖe o ƒe balance, kple stats.
-   - Software console alo ASIC dashboard: errorwo, dzo ƒe nɔnɔme (le manufacturer ƒe sewo me).
-   - Dɔwɔnuwo: Zã HiveOS alo SimpleMining OS be nàkplɔ rigwo le teƒe bubu.
+1. Ɖo nukula la: wòakpe ɖe gaƒuƒoƒo la ŋu eye wòadze shares dɔ ɖoɖo gɔme.
+2. Kpɔe kple:
+   - Gaƒuƒoƒo dashboard (ne me account mele o la, di wò gakotoku ƒe gaɖoƒe ƒe dzesi): hashrate, fetu si mewoxɔ haɖe o, kple akpa bubuwo.
+   - Software console alo ASIC dashboard: vodada, tempretɛ (kpɔ be ɖe dɔwɔnu ƒe wɔla ƒe ɖoɖo nu).
+   - Dɔwɔnuwo: Zã HiveOS alo SimpleMining OS be nàkpɔ rig le mɔ didi dzi.
+3. Fetuwo: Gaƒuƒoƒowo geɖe naa wo ɖe wo ɖokui dzi ne wò ƒe fetu ɖo fexexe la dzi (abe 0.05 ZEC ene). Kpɔ gaƒuƒoƒo la ƒe sewo.
 
-3. Gaɖoɖo: Gaƒuƒoƒo geɖe ɖoa ga la ɖe automatic mɔ dzi ne wòɖo minimum dzi (e.g., 0.05 ZEC). Kpɔ gaƒuƒoƒo la ƒe sewo.
+### Nukpɔkpɔ Foundry Zcash Gaƒuƒoƒo
 
-### Foundry Zcash Pool ƒe Nɔnɔme Kpɔkpɔ
+Na Foundry Zcash Gaƒuƒoƒo ƒe zãlawo:
 
-Na Foundry Zcash Pool zãlawo:
-
-- Kpɔ miner la ƒe dɔwɔwɔ to Foundry gaƒuƒoƒo dashboard dzi.
+- Kpɔ nukula ƒe dɔwɔwɔ kple Foundry gaƒuƒoƒo dashboard.
 - Kpɔ:
-  - Workers siwo le dɔ me
-  - Hashrate si wòɖe fia
-  - Shares si wode dzi
-  - Fetu si wòbu be àxɔ
-  - Gaɖoɖo ƒe nɔnɔme
+  - Workers siwo le dɔ wɔm
+  - Hashrate si wòŋlɔ
+  - Shares si woxɔ
+  - Fetu si woɖo ŋu
+  - Fetu ƒe nɔnɔme
 
-Elabena Foundry zãa PPLNS fetu ƒe ɖoɖo, nukuku fetuwo le shares siwo nàtsɔ kpe ɖe eŋu le gaƒuƒoƒo la ƒe fetu ɣeyiɣi la me ŋu, ke menye hashrate ɣeyiɣi ma me ko ŋu o.
+Elabena Foundry zã PPLNS fetu ƒe ɖoɖo, nukuku ƒe fetuwo le shares si nèna le gaƒuƒoƒo la ƒe fetu ƒe ɣeyiɣi me, ke menye hashrate si wòle fifia ko ŋu o.
 
-Nɔnɔme kpɔkpɔ ƒe mɔ siwo wodo ŋu:
+Nukpɔkpɔ ƒe mɔ siwo wòɖo ete:
 
-- Sɔ ASIC dashboard ƒe hashrate kple hashrate si Foundry ɖe fia.
-- Di nu siwo wòna shares si wogbe, shares si me woɖe dzi o, alo connection si menɔ ɖoɖo dzi o.
-- Dzra network connection ɖe ɖoɖo dzi, elabena ɣeyiɣi si wòle megbe la ate ŋu awɔ shares si wòɖo kple fetu si nàxɔ ƒe mɔ susɔ.
+- Sɔ ASIC dashboard la ƒe hashrate kple hashrate si Foundry ŋlɔ.
+- Di nu si na shares si wogbe, shares si wòƒe ɣeyiɣi va yi, alo kpeɖeŋu ƒe nɔnɔme nyuia ƒe nyawo.
+- Dzra network ƒe kpeɖeŋu ɖe ɖoɖo me, elabena ɖeɖi gblẽa shares si wòna kple fetu si wòate ŋu axɔ.
 
-## Mɔ Bubu Siwo Wòate Ŋu Aɖo Hashrate Le
+## Mɔ Bubuwo siwo Wòatsɔ Akpɔ Hashrate
 
-- **Nukuku si wotsɔ kɔ ɖe duƒe bubu:** Wò ŋutɔ wòe hardware la, teƒe aɖe wɔa elektrisiti, cooling, kple zi geɖe la repairwo. Wòe le gaƒuƒoƒo kple gaɖoɖe ƒe dzesi si nàzã tiama. Kpɔ [minezec.org nukuku si wotsɔ kɔ ɖe duƒe bubu](https://minezec.org/hosting/).
-- **Hashrate ƒe ɖoɖo:** Ƒle Equihash hashrate le marketplace aɖe dzi eye nàtsɔe ɖe gaƒuƒoƒo aɖe ŋu. Hardware aɖeke mele wò aƒe me o, gake asi la ate ŋu asɔ wu fetu si nàxɔ, eye asiwo trɔna. Kpɔ [minezec.org hashrate ƒe ɖoɖo](https://minezec.org/rental/).
+- **Nukuku si wòle asi me:** Dɔwɔnu la nye wò tɔ; nɔƒe la ɖoa ŋusẽ, dzomeɖeɖe, eye zi geɖe wòwɔa dɔ siwo gblẽ. Wòe tia gaƒuƒoƒo kple gaɖoƒe ƒe dzesi si wòatsɔ axɔ fetu. Kpɔ [minezec.org hosted mining](https://minezec.org/hosting/).
+- **Hashrate ƒe kɔkɔeŋu:** Kɔkɔeŋu Equihash hashrate le mɔkpeɖeŋu ƒe nudzraɖoƒe aɖe dzi, eye nàtsɔe ɖe gaƒuƒoƒo aɖe ŋu. Dɔwɔnu mehiã na wò be nàdzra ɖo, gake asixɔxɔ ate ŋu asɔ wu fetu si wòkpɔ, eye asixɔxɔwo trɔna. Kpɔ [minezec.org hashrate rental](https://minezec.org/rental/).
 
-## Sovright: Testnet Gaƒuƒoƒo Kple Relay ɖoɖonu
+## Sovright: Testnet Ƒe Gaƒuƒoƒo Kple Block Ƒe Mɔ̃aɖoɖo Ƒe Network
 
-Sovright (sovright.com) ɖoa Stratum V2 nukuku gaƒuƒoƒo kple gaɖoɖowo ƒuƒoƒe relay ɖoɖonu si le eŋu ɖe bubu. Dɔ vovowo wɔa wo, esia ta wòle wo ŋu ɖe afã vovowo me le ete.
+Sovright (sovright.com) wɔ Stratum V2 nukuku ƒe gaƒuƒoƒo kple block ƒe mɔ̃aɖoɖo ƒe network si le bɔbɔe. Wo wɔa dɔ bubuwo, eya ta míakpɔ wo ɖesiaɖe le afɔsiwo kplɔe ɖo me.
 
-### Nukuku Gaƒuƒoƒo (mining.sovright.com)
+### Nukuku Ƒe Gaƒuƒoƒo (mining.sovright.com)
 
-Sovright ƒe gaƒuƒoƒo dɔa dɔ le public Zcash testnet (NU6, Stratum V2) dzi, menye mainnet dzi o. Testnet la me ɖea ZEC si le nyateƒe me o. Zãe be nàkpɔ wò miner ƒe nuŋlɔɖoɖo, menye be nàxɔ ga o.
+Sovright ƒe gaƒuƒoƒo la le public Zcash testnet (NU6, Stratum V2) dzi, ke menye mainnet o. Testnet la meɖea ZEC si nye ga vavã o. Zãe atsɔ akpɔ wò nukula ƒe nɔnɔme, ke menye be nàxɔ ga tsoe o.
 
-- Account aɖeke mehiã be nàdze egɔme o. Ɖo CPU alo ASIC Equihash miner ɖe gaƒuƒoƒo la ŋu, eye wò shares adze fia le dashboard si le dɔ me.
-- Sovright tsɔ Stratum V2 proxy si wotso eme la hã na nukula siwo di be yewòatia wo ŋutɔ ƒe block templates, ke menye be yewoanɔ gaƒuƒoƒo la ƒe dɔwo ŋu ko o:
+- Account mehia be nàdze egɔme o. Tsɔ CPU alo ASIC Equihash nukula kɔ ɖe gaƒuƒoƒo la ŋu, eye wò shares atsɔ ade dashboard si le dɔ wɔm la me.
+- Sovright hã de open source Stratum V2 proxy si nukulaewo siwo di be yewoatia wo ŋutɔ ƒe block templates la ate ŋu azã, eye womeɖoa gaƒuƒoƒo la ƒe dɔwo ɖe wo ko dzi o:
 
   ```bash
   git clone https://github.com/sovright/mining-infra
@@ -209,107 +208,107 @@ Sovright ƒe gaƒuƒoƒo dɔa dɔ le public Zcash testnet (NU6, Stratum V2) dzi,
   ./target/release/sovright-v1-stratum-proxy --listen 0.0.0.0:3334 --upstream 34.28.134.13:3333
   ```
 
-  Ɖo wò miner ɖe proxy la ŋu, ke menye be nàɖoe ɖe gaƒuƒoƒo la ŋu tẽ o:
+Tsɔ wò nukula kɔ ɖe proxy la ŋu, ke menye gaƒuƒoƒo la ŋutɔ ŋu o:
 
   ```
   stratum+tcp://<your-proxy-ip>:3334
   ```
 
-  zã worker ƒe ŋkɔ abe `yourname.rig1` ene.
+eye nàzã worker ƒe ŋkɔ abe `yourname.rig1` ene.
 
-- Sovright ƒe transparency page gblɔna be "include all" ɖoɖo le, eye wòtsɔa gaɖoɖo siwo ɣaɣla hã kpena ɖe eŋu; gaƒuƒoƒo aɖewo ɖea wo ɖa. Wòwɔa signed attestation na gaɖoɖowo ƒuƒoƒe sia gaɖoɖowo ƒuƒoƒe, esia ta ame sia ame ate ŋu akpɔ ɖoɖo la le eɖokui si.
-- Wɔ account le mining.sovright.com (de Google alo email me) be nàkpɔ wò ŋutɔ ƒe workers, ke menye sample dashboard data ko o.
+- Sovright ƒe nu ɣaɣla ƒe akpa la gblɔna be yewɔa "include all" ƒe ɖoɖo na ɣaɣla gaɖoɖowo, ke gaƒuƒoƒo bubu aɖewo ɖea wo ɖa. Wotsɔ attestation si wotsɔ signature ɖo ɖe gaɖoɖowo ƒuƒoƒe ɖesiaɖe ŋu, be woate ŋu akpɔ ɖoɖo la ŋu le wo ɖokui ŋu.
+- Wɔ account le mining.sovright.com (Google alo email ƒe sign in) be nàkpɔ wò ŋutɔ ƒe workers, ke menye dashboard ƒe kpɔɖeŋu nuŋɔŋlɔwo o.
 
-### Relay Ɖoɖonu (relay.sovright.com)
+### Block Ƒe Mɔ̃aɖoɖo Ƒe Network (relay.sovright.com)
 
-Sovright ɖoa gaɖoɖowo ƒuƒoƒe relay ɖoɖonu si le public le Zcash mainnet dzi. Ne gaƒuƒoƒo aɖe ɖe gaɖoɖowo ƒuƒoƒe, ale si gaɖoɖo sia va ɖo network la ƒe akpa bubuwo gbɔ kabakaba la ɖoa nya be wòazu orphan bea menye be yae va ɖo ŋgɔ wu eƒe bubuwo eye wòxɔ eƒe fetu o. Relay la doa gaɖoɖowo ƒuƒoƒewo ɖe teƒe ene dzi to compact block relay kple forward error correction dzi.
+Sovright hã wɔ public block relay ƒe network le Zcash mainnet dzi. Ne gaƒuƒoƒo kpɔ gaɖoɖowo ƒuƒoƒe, gaɖoɖowo ƒuƒoƒe la ɖe gaɖoɖonu la ƒe akpa bubuwo me kabakaba la ɖoa nu si wòadze: ne eƒe propagation ƒe koɖoɖo gbã le kpe la, wòakpɔ gaɖoɖowo ƒuƒoƒe la ɖa, si fia be eɖu eƒe fetu la nu. Relay la ɖoa gaɖoɖowo ƒuƒoƒeawo le region ene me kple compact block relay si zã forward error correction.
 
-Public dashboard la ɖea esia ƒe dɔwɔwɔ fia le ɣeyiɣi ma me: teƒe siwo relay kpe ɖe eŋu la kpɔa gaɖoɖowo ƒuƒoƒe yeyewo le ɣeyiɣi si sue wu afã, si plain peer to peer gossip na, eye dashboard la kpɔa network la ƒe orphan ƒe dɔwɔwɔ si le ɣeyiɣi ma me.
+Dashboard si wòle public la ɖea mɔ la ƒe nya ɖe dzesi le dɔwɔwɔ me: region siwo kpe ɖe relay la ŋu kpɔa gaɖoɖowo ƒuƒoƒe yeye le ɣeyiɣi si sɔ wu afã, ke peer to peer gossip ɖeka ko zãna; dashboard la hã kpɔa orphan ƒe nɔnɔme le network la me le ɣeyiɣi si le fifia.
 
-Esia nye infrastructure na gaƒuƒoƒo operatorwo, menye nukula ɖeka ɖeka o. Sovright ƒe open source mining-infra repository ɖe submitblock relay gateway si wòtsɔna tsɔ gaɖoɖowo ƒuƒoƒe siwo wòɖe ɖe mesh la me kabakaba wu P2P si wòle esi fifia me. Ne èdi be nàkpe ɖe eŋu la, kadzo kple Sovright ŋutɔ (support@sovright.com) be nàxɔ relay peer ƒe addresswo kple auth key.
+Esia nye dɔwɔnu si gaƒuƒoƒo ŋudɔwɔlawo zãna, ke menye nukula ɖeka ɖeka tɔ o. Sovright ƒe open source mining-infra repository ɖea submitblock relay gateway ɖe mɔ me, eye wò kpe ɖe gaɖoɖowo ƒuƒoƒe siwo wokpɔ la ŋu be woaɖo wo ɖe mesh la me kabakaba wu P2P si woɖo ɖe wo me. Be nàkpe ɖe eŋu la, ɖo nu kple Sovright le eŋu tẽ (support@sovright.com), be nàxɔ relay peer ƒe addresses kple auth key.
 
-## Nukuku kple wò ŋutɔ ƒe Zebra node
+## Nukuku le wò ŋutɔ ƒe Zebra ɣaɣla dzesi ŋɔŋlɔ
 
-Nu siawo katã ɖo wò nukula ɖe ame bubu ƒe gaƒuƒoƒo dzi. Mɔ bubu lae nye be nàwɔ node ɖe wò ŋutɔ, eye wò nukuku software nawbia dɔwɔwɔ tsoe. Esi zcashd ɖe dɔ wɔwɔ ŋu le 18 July 2026, eya ta ele be wòazã [Zebra](/zcash-tech/zebra-full-node), node si xle sia ŋuti la.
+Nu sia nu si le etsɔme la ɖoa wò nukula ɖe ame bubu ƒe gaƒuƒoƒo dzi. Mɔ bubu lae nye be nàwɔ ɣaɣla dzesi ŋɔŋlɔ ɖe wò ŋutɔ, eye wò nukuku software nàbia dɔwɔwɔ tso eŋu. Esia nye be esi zcashd ɖe dɔ ŋu le 18 July 2026 la, ele be wòazã [Zebra](/zcash-tech/zebra-full-node), ɣaɣla dzesi ŋɔŋlɔ si nuŋɔŋlɔ sia ku ɖe ŋu.
 
-Zebra ƒe dɔ le suetɔ, eye wò ŋutɔe wòɖo: Wò wɔ gaɖoɖowo ƒuƒoƒe ɖoɖo, eye wòxɔ gaɖoɖowo siwo wowɔ dɔwɔwɔ ƒe nyawo ɖo. Nukuku lae nukuku software wɔna, eye gaƒuƒoƒo softwaree ɖea fetuwo ma nukula geɖewo dome. Esi wò nukuku ƒe gɔmeɖeɖe le ha la me lae wòanɔ anyi be wòanya gaɖoɖe, le wò asixɔxɔ le mɔ la ƒe hash rate me. Xle sia meɖea asi le esia ƒe ɖoɖo ŋu o. Esiae ta gɔmeɖeɖe si le axa sia ƒe ta la meɖea asi le nukuku ɖekaɖeka na dɔwɔla geɖewo o.
+Zebra ƒe dɔwo le sue eye wodi ŋutɔ: Ewɔ gaɖoɖowo ƒe ɖoɖoŋɔŋlɔwo eye wòxɔ gaɖoɖo siwo wòɖo ɖo le eƒe RPC interface dzi. Nukuku la wɔa eƒe dɔ le nukuku software me, eye gaƒuƒoƒo software wɔa dɔ si nye be wòama fetuwo na nukula geɖewo. Nukuku le wò ɖeka me anya gaɖoɖo aɖe kpɔa ɖe wòƒe ŋu le network ƒe hash rate me, eye nuŋɔŋlɔ sia medi be woabu esia ta o. Esia tae nyagblɔɖi si le axa sia ƒe gɔmedzedze la gblɔ be solo mining nye nu si wòtsɔ na ame geɖewo o.
 
-Nyawo yi Zebra Book ƒe axa eve yome, [Nukuku Zcash kple Zebra](https://zebra.zfnd.org/user/mining.html) kpakple [Nukuku kple Zebra le Docker](https://zebra.zfnd.org/user/mining-docker.html), ale si wonɔ anyi le 8 October 2026. Nyagɔmeɖeɖe kple ɖoɖo siwo wotsɔna zãna trɔna le vɔvɔ̃wo dome, eya ta kpɔ Book la hafi nàwɔ ɖoɖo ɖe ɖeka dzi.
+Mɔɖeɖeawo zɔ kple Zebra Book ƒe axa eve: [Nukuku Zcash kple Zebra](https://zebra.zfnd.org/user/mining.html), eye [Nukuku kple Zebra le Docker](https://zebra.zfnd.org/user/mining-docker.html), abe ale si wowɔ wo le 8 October 2026 ene. Ŋkɔ siwo le dɔwɔnuwo ŋu kple woƒe default ɖɔɖɔwo trɔna le release yeyeawo me, eya ta kpɔ Book la hafi nàɖo ŋu ɖe wo ŋu.
 
-### ɖo gaɖoƒe si xɔa fetu la
+### ɖo gaɖoƒe ƒe dzesi si xɔa fetu la
 
-Wɔ config faɛl kple ɖoɖo siwo wotsɔna zãna, eye emegbe trɔe:
+Wɔ config file kple default settings, eye emegbe trɔe:
 
 ```bash
 mkdir -p ~/.config
 zebrad generate -o ~/.config/zebrad.toml
 ```
 
-Ele be nukula ƒe gaɖoƒe ƒe dzesi anɔ ([Book: Nukula ƒe gaɖoƒe ƒe dzesi](https://zebra.zfnd.org/user/mining.html#miner-address)):
+Nukula ƒe gaɖoƒe ƒe dzesi hiã ([Book: Nukula ƒe gaɖoƒe ƒe dzesi](https://zebra.zfnd.org/user/mining.html#miner-address)):
 
 ```toml
 [mining]
 miner_address = "YOUR_ADDRESS"
 ```
 
-Zebra xɔa transparent P2PKH alo P2SH gaɖoƒe ƒe dzesi, Sapling gaɖoƒe ƒe dzesi alo Unified Address. Ne Unified Address la wɔ receiver geɖe, Book la gblɔ be Zebra xɔa receiver ɖeka, "ewɔa prefer Orchard, eye emegbe Sapling, eye nuwo ƒe ʋuʋuɖi la ɖo megbe".
+Zebra xɔa nuwo ƒe ʋuʋuɖi P2PKH alo P2SH gaɖoƒe ƒe dzesi, Sapling gaɖoƒe ƒe dzesi, alo Unified Address. Ne Unified Address la xɔa receiver geɖe la, Book la gblɔ be Zebra ɖea ga na receiver ɖeka, "wòwɔa Orchard ŋgɔ, eye emegbe Sapling, eye emegbe nuwo ƒe ʋuʋuɖi".
 
-Nyawo eve siwo menye be ele be nàtsɔ aɖo config ƒe `[mining]` ƒe akpa ma ke me:
+Ga siwo mekpɔna ɖe eme eve ate ŋu adze ɖe `[mining]` section ma me:
 
-| Nyagɔmeɖeɖe | Nu si wòwɔna | Teƒe si wòɖo |
+| Key | Esiwɔna | Teƒeɖoɖo |
 |---|---|---|
-| `extra_coinbase_data` | Tsɔ dzesi si ame katã ate ŋu akpɔ, abe gaƒuƒoƒo ƒe ŋkɔ ene, kpe ɖe gaɖoɖo input me le gaɖoɖe ɖe sia ɖe me si wò nukua, le Zebra ƒe dzesi si wòtsɔna zãna megbe ([Book](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | Byte 86. Ne wòwu enu, "Zebra meɖea asi be wòadze egɔme o" |
-| `miner_memo` | Kpe ɣaɣla nya kpui ɖe fetu ƒe output ŋu. Le `extra_coinbase_data` ŋu la, ame katã mate ŋu akpɔe o: ame si si nukpɔsafui le na gaɖoƒe si woxɔe la ko ate ŋu axlẽe ([Book](https://zebra.zfnd.org/user/mining.html#miner-memo)) | Byte 512. Wòwɔa dɔ ne fetu la yi ɣaɣla receiver ko. Ne gaɖoƒe ƒe dzesi la le nuwo ƒe ʋuʋuɖi me la, "ewɔa naneke o, eye meɖea go o" |
+| `extra_coinbase_data` | Tsɔa tag si ame katã ate ŋu akpɔ, abe gaƒuƒoƒo ƒe ŋkɔ ene, kpe ɖe gaɖoɖo ƒe input si wò nukuku le ɖe block ɖesiaɖe me, le Zebra ƒe marker ŋgɔ ([Book](https://zebra.zfnd.org/user/mining.html#extra-coinbase-data)) | 86 bytes. Ne wòwuɖi ɖe edzi la, "Zebra meɖea asi le dɔwɔwɔ ŋu o" |
+| `miner_memo` | Kpea ɣaɣla nya kpui ɖe fetu ƒe output ŋu. Le `extra_coinbase_data` megbe la, ame katã mate ŋu akpɔe o: ame si si nukpɔsafui le gaɖoƒe si xɔe la koe ate ŋu axlẽe ([Book](https://zebra.zfnd.org/user/mining.html#miner-memo)) | 512 bytes. Esiwɔna ne fetu la yina ɣaɣla receiver ko. Ne wò zã nuwo ƒe ʋuʋuɖi gaɖoƒe la, "ewɔa dɔ aɖeke o, gɔmeɖeɖe manɔmee" |
 
-### Ʋu RPC port la
+### ʋu RPC port la
 
-Nukuku software ƒoa nu kple Zebra to JSON-RPC dzi, si mewɔa dɔ va se ɖe esime nàtsɔ gaɖoƒe aɖo eŋu be wòate ŋu axlẽ nu ([Book: RPC ƒe akpa](https://zebra.zfnd.org/user/mining.html#rpc-section)):
+Nukuku software ƒoa nu kple Zebra le JSON-RPC dzi, eye wòtsia ɖe ɖoɖo ŋu va se ɖe esime nàtsɔ gaɖoƒe si wòatsɔ ado ɖe mɔ la ([Book: RPC ƒe section](https://zebra.zfnd.org/user/mining.html#rpc-section)):
 
 ```toml
 [rpc]
 listen_addr = "127.0.0.1:8232"
 ```
 
-8232 nye RPC port si wotsɔna zãna le Mainnet. `127.0.0.1` ɖoa port la be woate ŋu axɔ dɔwɔwɔ tso dɔwɔnu ma dzi ko.
+8232 nye RPC port si wozãna le Mainnet. `127.0.0.1` ɖoa port la ɖe mɔ si tso dɔwɔnu ɖeka ma dzi ko.
 
-Tso Zebra 2.0.0 dzi la, cookie ƒea port RPC la xa, abe mɔ si zcashd zã la ene. Zebra ŋlɔa cookie la esi RPC endpoint dze egɔme, eye wòɖea eya ɖa le dɔwɔwɔ ƒe nuwuwu. Le ɖoɖo me la, faɛl la le Zebra ƒe cache directory me, abe `/home/user/.cache/zebra/.cookie` le Linux ene, eye nya ɖeka koe le eme:
+Tso Zebra 2.0.0 me la, cookie kpɔa RPC port la ta, esi nye mɔ si le susu me kple esi zcashd zã. Zebra ŋlɔa cookie la esi RPC endpoint la dze dɔ gɔme, eye wòtsɔe ɖea ɖe eme ne dɔ la wu. Le default me la, file la le Zebra ƒe cache directory me, abe `/home/user/.cache/zebra/.cookie` le Linux ene, eye nya ɖeka koe le eŋu:
 
 ```text
 __cookie__:PASSWORD
 ```
 
-`rpc.cookie_dir` trɔa teƒe si faɛl la le. `rpc.enable_cookie_auth = false` ɖea kpɔkpɔ la ɖa, eye esia ɖea RPC port la ƒe ŋuɖoɖo ƒe mɔ ɖeka pɛ si le asime: nu si ate ŋu axɔ port la la, ate ŋu ayɔe.
+`rpc.cookie_dir` trɔa file la teƒe. `rpc.enable_cookie_auth = false` ɖea kpɔkpɔ la ɖa, eye wòɖea RPC port la ƒe nyakpɔkpɔ ɖeka pɛ ɖa: nu sia nu si ate ŋu age ɖe port la dzi la ate ŋu atsɔ nya aɖe ɖo ɖe eme.
 
-### Dze Zebra gɔme eye ɖe asi be wòaxɔ sync
+### Dze dɔ Zebra eye na wòasynci
 
 ```bash
 zebrad
 ```
 
-Zebra xɔa config tso teƒe si wotsɔna zãna. Tsɔ `-c /path/to/zebrad.toml` zã be nàzã faɛl bubu. Lala va se ɖe sync la wu. Log la fia `sync_percent=100.000%` ne wòwu ([Book: Zebra ƒe dɔwɔwɔ](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) ɖea hardware kple disk ƒe nɔnɔme ŋu nya.
+Zebra xɔa config la tso teƒe si woɖo ɖi. Tsɔ `-c /path/to/zebrad.toml` zã ne wòadi file bubu. Lala va se ɖe esime sync la wu. Log la ɖea `sync_percent=100.000%` fia ne wòwu ([Book: Zebra ƒe dɔwɔwɔ](https://zebra.zfnd.org/user/mining.html#running-zebra)). [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) kplɔa wò le hardware kple disk space ŋu.
 
-### Kpɔ e le getblocktemplate kple
+### Kpɔe kple getblocktemplate
 
-`getblocktemplate` nye nu si nukuku software yɔna be wòaxɔ dɔ, eya ta esiae nye kpɔkpɔ bɔbɔtɔtɔ ([Book: Kpɔ ɖoɖo la](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Tsɔ cookie faɛl la me nyawo ɖo teƒe si `__cookie__:PASSWORD` le:
+`getblocktemplate` nye nu si nukuku software wɔna be wòaxɔ dɔwɔwɔ, eya ta esia nye mɔ si bɔbɔ wu be nàte kpɔe ([Book: Dɔwɔwɔ ƒe kpɔkpɔ](https://zebra.zfnd.org/user/mining.html#testing-the-setup)). Tsɔ cookie file la ƒe nya ɖo teƒe si `__cookie__:PASSWORD` le:
 
 ```bash
 curl --silent --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "getblocktemplate", "params": [] }' -H 'Content-type: application/json' http://__cookie__:PASSWORD@127.0.0.1:8232/ | jq
 ```
 
-Ne ɖoɖo la le dɔ wɔm la, wòtsɔa `result` object kple nyatakakawo si nukula hiã vɛ, siwo dometɔwoe nye `previousblockhash`, `coinbasetxn`, `target` kple `height`. Ne èɖo `extra_coinbase_data` ɖo la, Book la fia ale nàkpɔ wò dzesi le `coinbasetxn.data`.
+Ne ɖoɖo la wɔa dɔ la, wòƒe ŋuɖoɖo xɔa `result` object si si field siwo nukula di le, ame siwo dometɔwoe nye `previousblockhash`, `coinbasetxn`, `target` kple `height`. Ne wòɖo `extra_coinbase_data` la, Book la ɖe ale si nàkpɔ wò tag le `coinbasetxn.data` fia.
 
-### Ɖo wò nukuku software ɖe eŋu
+### ɖo wò nukuku software ɖe eŋu
 
-Na nukuku alo gaƒuƒoƒo software nà RPC endpoint, `127.0.0.1:8232`, kple user name kple password siwo le cookie la me. Book la gblɔ be Zebra "xɔa RPC nyawo siwo hiã be woatsɔ azã gaƒuƒoƒo software geɖe" ([Book: Wɔ nukuku gaƒuƒoƒo](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
+Na wò nukuku alo gaƒuƒoƒo software RPC endpoint, `127.0.0.1:8232`, kple user name kple password siwo le cookie la me. Book la gblɔ be Zebra "xɔa RPC methods siwo hiã na nukuku gaƒuƒoƒo software geɖe ƒe dɔwɔwɔ" ([Book: Wɔ nukuku gaƒuƒoƒo](https://zebra.zfnd.org/user/mining.html#run-a-mining-pool)).
 
-Book la ƒe nya eve si wòle be nàbu le susu me hafi nàtia software:
+Nu eve siwo le Book la me, hafi nàtia software:
 
-- **s-nomp nye kpɔkpɔ ko ƒe dɔwɔnu.** Book la yɔna s-nomp ɖoɖo la "wobua kpɔm le" eye wògblɔ be s-nomp "meɖoa nu kple NU5 o, eya ta nukuku dɔa ƒe akpa aɖewo mewɔa dɔ o". Eƒe [Testnet ƒe mɔfia](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) gblɔ kpe be s-nomp "wometsɔ officially wɔe na NU5 alo mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe o," eye wòɖo nukula siwo wɔa dɔ le production me ɖe gaƒuƒoƒo software si xɔa mɔ̃ ƒe sewo siwo dɔa le egbe.
-- **Zebra tsɔ dɔwɔnu ƒuƒoƒo si wòwɔ ɖoɖo vɛ.** Zebra repository la le Docker Compose ɖoɖo le [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining), si dzea Zebra gɔme kple nukuku gaƒuƒoƒo, eye ne èbiae la, CPU nukula hã. Gaƒuƒoƒo si le eme nye s-nomp, eye wòdze egɔme le Testnet, negbe ètrɔe. Eya ta zãe be nàsrɔ̃ dɔwɔnu ƒe akpa siwo wòwɔna.
+- **s-nomp nye dɔwɔwɔ kpɔkpɔ ko.** Book la yɔ s-nomp ƒe ɖoɖo be "wòle kpɔkpɔ me" eye wògblɔ be s-nomp "mate ŋu awɔ dɔ kple NU5 o, eya ta nukuku dɔwɔwɔ aɖewo mewɔna o". Eƒe [Testnet ƒe mɔfiafia](https://zebra.zfnd.org/user/mining-testnet-s-nomp.html) kpe ɖe edzi be s-nomp "woɖe update si wowɔe se na NU5 alo network upgrade siwo va emegbe o", eye wòɖe nukula siwo le production me ɖe gaƒuƒoƒo software si xɔa upgrade yeyewo ŋu.
+- **Zebra ɖea stack si wòwɔ xoxo ɖe eme.** Zebra repository la xɔa Docker Compose ɖoɖo le [`docker/mining/`](https://github.com/ZcashFoundation/zebra/tree/main/docker/mining) me, si doa dɔ Zebra kple nukuku gaƒuƒoƒo kple, ne wòbiae la, CPU nukula. Gaƒuƒoƒo si le eme nye s-nomp, eye wòdoa dɔ le Testnet dzi ne mètrɔe o, eya ta zãe abe mɔ si nàsu dɔwɔnuwo ƒe dɔwɔwɔ ene.
 
-### Mɔ si Docker zãna
+### Docker ƒe mɔ
 
-Book la ƒe mɔ si le kpuie wu nye `zfnd/zebra` Docker image, si wotsɔ gaɖoƒe kple RPC port da ɖe environment variables me ([Book: Nukuku kple Zebra le Docker](https://zebra.zfnd.org/user/mining-docker.html)). Aɖaŋu si le afisia nye Book ƒe aɖaŋu kple trɔtrɔ ɖeka: Eda RPC port ɖe host ƒe loopback address ko dzi, eya ta akpaɖeɖe bubuwo mate ŋu axɔe o.
+Book la ƒe mɔ si bɔbɔ wu nye `zfnd/zebra` Docker image, si nàtsɔ gaɖoƒe kple RPC port ɖo ɖe environment variables me ([Book: Nukuku kple Zebra le Docker](https://zebra.zfnd.org/user/mining-docker.html)). Command si le afisia la nye esi le Book me, gake wotrɔ nu ɖeka: wòɖea RPC port la ɖe host ƒe loopback gaɖoƒe ko, ale be dɔwɔnu bubuwo mate ŋu agade ɖe eŋu o.
 
 ```bash
 docker run -d --name zebra_local \
@@ -321,32 +320,32 @@ docker run -d --name zebra_local \
   zfnd/zebra:latest
 ```
 
-Esia dzea Mainnet node gɔme, da P2P port (8233) ɖe Docker host dzi, eye wòwɔa be wòɖe asi na host la ko be wòaxɔ RPC port (8232). Zã nu sia be nàɖe cookie la:
+Esia dɔa Mainnet ɣaɣla dzesi ŋɔŋlɔ, ɖea P2P port (8233) ɖe Docker host la dzi, eye wòna RPC port (8232) wòate ŋu akpɔe tso host la ko. Xe cookie la kple:
 
 ```bash
 docker exec -it zebra_local cat /home/zebra/.cache/zebra/.cookie
 ```
 
-- **Lé `0.0.0.0` ɖe `ZEBRA_RPC__LISTEN_ADDR` me.** Eyae nye gaɖoƒe si Zebra le gbɔna le container la me. Docker ɖoa port si woda la ɖe container ƒe network interface ŋu, eya ta ne Zebra le container la me le `127.0.0.1` dzi la, mekpɔa connection la o, xɔse hã. `127.0.0.1:` si le `-p` ŋgɔ lae ƒea port la xa be wòmagblẽ ɖe network la me o.
-- **Book ƒe aɖaŋu** da RPC port ɖe te kple `-p 8232:8232`, si ʋuae ɖe host la ƒe network interface ɖesiaɖe dzi.
-- **Ne èdi be yòakpɔ e le Testnet dzi la,** tsɔ `-e ZEBRA_NETWORK__NETWORK="Testnet"` kpe ɖe eŋu, ɖo `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232`, da `-p 18233:18233` kple `-p 127.0.0.1:18232:18232` ɖe te, eye tsɔ Testnet gaɖoƒe ƒe dzesi na. Mainnet gaɖoƒe ƒe dzesi meɖea asi na Zebra be wòadze egɔme le Testnet o, eye esia hã le afima ke.
+- **Lala `0.0.0.0` ɖe `ZEBRA_RPC__LISTEN_ADDR` me.** Eyae nye gaɖoƒe si Zebra tsɔa zã le container la me. Docker ɖea port si woɖe ɖe mɔ la ɖe container la ƒe network interface ŋu, eya ta Zebra si wòle `127.0.0.1` dzi le container la me la maxɔ connection la o, xɔ host la gɔ̃ hã. `127.0.0.1:` si le `-p` ŋgɔe lae ɖea port la ɖe network la gbɔ.
+- **Book ƒe command** ɖea RPC port la ɖe mɔ kple `-p 8232:8232`, si ʋuae le host la ƒe network interface ɖesiaɖe dzi.
+- **Be nàwɔ dɔwɔwɔ ɖe Testnet dzi**, kpe `-e ZEBRA_NETWORK__NETWORK="Testnet"`, ɖo `ZEBRA_RPC__LISTEN_ADDR=0.0.0.0:18232`, ɖe `-p 18233:18233` kple `-p 127.0.0.1:18232:18232` ɖe mɔ, eye na Testnet gaɖoƒe. Mainnet gaɖoƒe wɔna be Zebra magate ŋu adze dɔ gɔme le Testnet o, eye esia tsɔa mɔ ɖe esia ŋu.
 
-Nukula ƒe fetuwo naɖoɖo kple gakotoku kple dɔ wɔwɔ le xle sia ƒe teƒe me o. Gakotoku ƒe akpa la ta la, kpɔ [Zallet](/zcash-tech/zallet).
+Nukula ƒe fetu la ƒe ɖoɖo kple gakotoku la ƒe dɔwɔwɔ le nuŋɔŋlɔ sia ƒe akpa me o. Gakotoku ƒe akpa la ŋuti la, kpɔ [Zallet](/zcash-tech/zallet).
 
-## Nyaɖoɖo kple dɔwɔwɔ nyuitɔwo
+## Nyatakakawo kple Dɔwɔwɔ Ɖoɖo Nyuiwo
 
-- **Fetu ŋutinya:** Zã akɔntaɖoɖo dɔwɔnuwo (WhatToMine, [minezec.org ƒe akɔntaɖoɖo dɔwɔnu](https://minezec.org/calculator/)). Nɔŋlɔmeawo trɔna kple ZEC ƒe asixɔxɔ, mɔ la ƒe hashrate, kple ɖeɖe ƒe adzɔ. Z15 Pro nye asiŋutsu si wotsɔna zãna fifia le akɔntaɖoɖo ƒe nɔnɔme.
-- **ɣaɣla:** Tia unified (`u1…`) gaɖoƒe ƒe dzesiwo kple gaƒuƒoƒo si me account hiã o. Ɖe asi na nuwo ƒe ʋuʋuɖi ƒe fetuwo be woaɖo ɣaɣla enumake. Megazã gaɖoƒe ƒe dzesi ɖeka zi geɖe o.
-- **Dedienɔnɔ:** Zã password sesẽ; wɔ 2FA dɔ le gaƒuƒoƒowo/gakotokuwo me. Mègana ame aɖeke wò private keys o. Trɔ ASIC ƒe password siwo wotsɔna zãna.
-- **Nyatakakadzraɖoɖo:** Ne shares mele o la, kpɔ firewall, antivirus, alo config si mele dɔ wɔm o. Kpe ɖe forumwo abe [forum.zcashcommunity.com](https://forum.zcashcommunity.com) alo Reddit r/zec ene.
-- **Kpɔkpɔ:** Tsɔ ASIC dashboard hashrate sɔ kple gaƒuƒoƒo ƒe hashrate. Bu shares si wogbe alo siwo wòƒu la ŋu. Lé connection ƒe nɔnɔme nyuie.
-- **Nutoa ŋu:** Nukuku ƒea ŋusẽ, zã ɖeɖe tso nutoa me ne ate ŋu. Ɣe si dze la, zã ɣe si nukuku ƒea be nàɖe akpa aɖe le adzɔ me.
-- **Trɔtrɔwo:** Zcash yi edzi trɔna. Kpɔ official nyatakakadzraɖoƒewo be nànya mɔ la ƒe trɔtrɔwo.
+- **Fetu ƒe nyoɖoɖo:** Zã kalkulatorwo (WhatToMine, [minezec.org ƒe kalkulator](https://minezec.org/calculator/)). Nyaŋuŋɔŋlɔwo trɔna kple ZEC ƒe asi, network hashrate, kple electricity ƒe asi. Z15 Pro nye makina si wozãna fifia abe nu si woɖoa ŋu ɖe eŋu na estimatewo ene.
+- **ɣaɣla:** Tia unified (`u1…`) gaɖoƒe ƒe dzesiwo kple gaƒuƒoƒo siwo media account o. Ɖe gaɖoɖo siwo nɔ nuwo ƒe ʋuʋuɖi me ɖe ɣaɣla me enumake. Mègazã gaɖoƒe ƒe dzesi ɖeka zi geɖe o.
+- **Dedienɔnɔ:** Zã password siwo sesẽ; ɖo 2FA ɖe gaƒuƒowo/gakotokuwo ŋu. Mègana ame aɖeke wò privet keywo o. Trɔ default ASIC ƒe credentials.
+- **Dɔwɔwɔ ƒe nyakpɔkpɔ:** Ne share aɖeke mele o la, kpɔ firewall, antivirus, alo config si meɖo ɖo o. De asi le forumwo me abe [forum.zcashcommunity.com](https://forum.zcashcommunity.com) alo Reddit r/zec ene.
+- **Dɔwɔwɔ ƒe kpɔkpɔ:** Sɔ ASIC dashboard ƒe hashrate kple gaƒuƒoƒo ƒe hashrate si wòɖea fia la. Di nu si ta woɖe share aɖewo kpɔ o alo share siwo dze ƒe yame. Lala network ƒe connection la meɖi.
+- **Nutome:** Nukuku naɖea energy geɖe; zã renewable sourcewo ne wòate ŋu. Ɣeƒoƒo ƒe zãzã ate ŋu aɖe lɔlɔ̃ƒe ƒe lɔlɔ̃ ɖe te le nutome siwo ƒe yame nyɔna.
+- **Updatewo:** Zcash le edzi trɔm. Kpɔ official sourcewo be nàkpɔ network ƒe trɔtrɔwo.
 
 ## Axa siwo sɔ kple esia
 
-- [Zcash Gaƒuƒoƒo siwo wotsɔna zãna](/using-zcash/zcash-mining-pools) — gaƒuƒoƒowo ƒe ŋkɔwo kple sɔsɔe
-- [Zcash Gaɖoɖo ƒe nɔnɔme](/zcash-tech/zcash-monetary-policy) — gaɖoɖowo ƒe fetu kple gaɖoɖo ƒe ŋkɔɖoɖo
-- [Gakotokuwo](/using-zcash/wallets) — tia gakotoku na fetu xɔxɔ
-- [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) — wɔ node ɖe wò ŋutɔ
-- [minezec.org](https://minezec.org/) — ɣaɣla me nukuku ƒe mɔfia (aƒeme, woxɔ, dzraɖoɖo, gaƒuƒoƒowo si me account hiã o)
+- [Zcash Gaƒuƒoƒowo](/using-zcash/zcash-mining-pools) — gaƒuƒoƒo ƒe ŋkɔwo kple wo ƒe sɔsɔ
+- [Zcash Gaɖoɖo ƒe Mɔɖoɖo](/zcash-tech/zcash-monetary-policy) — gaɖoɖowo ƒe fetu kple wo ƒe ɖoɖo
+- [Gakotokuwo](/using-zcash/wallets) — tia gakotoku na fetuwo
+- [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) — wɔ ɣaɣla dzesi ŋɔŋlɔ ɖe wò ŋutɔ
+- [minezec.org](https://minezec.org/) — nukuku ƒe mɔfiafia si kpɔa ɣaɣla ta (aƒeme, host kple, rent, gaƒuƒoƒo si me account mele o)

@@ -3,27 +3,27 @@
 </a>
 
 
-# Подкаст Zcash на Digital Cash Network
+# Подкаст Zcash в сети Digital Cash Network
 ![Screenshot_2023-01-22_21-50-14](/content-images/213973803-b0629c92-08d4-459b-99f1-594854-6272d02af6.webp)
 
-Подкаст Zcash предоставляет контент, такой как обновления и углубленные разборы конкретных тем, для существующего сообщества Zcash, чтобы его можно было потреблять и делиться, а также дает возможность подписчикам канала Digital Cash Network лучше ознакомиться с Zcash.
+В подкасте Zcash публикуются новости, подробные разборы отдельных тем и другой контент для действующего сообщества Zcash, которым можно делиться. Он также помогает подписчикам каналов Digital Cash Network лучше познакомиться с Zcash.
 
-В частности, этот канал фокусируется на следующем:
+В частности, канал посвящён:
 
-* перспективе жизни без банковского обслуживания за счет криптовалюты и децентрализации всей вашей жизни.
-* формировании сообщества, которое гораздо вероятнее будет интересоваться принципами и технологией Zcash по сравнению со средним аудиторией криптовалют.
+* образу жизни без банков, основанному на криптовалюте, и децентрализации всех сфер жизни.
+* созданию сообщества, которое с большей вероятностью заинтересуется принципами и технологиями Zcash, чем среднестатистическая криптоаудитория.
 
-Кроме того, живой формат создает ощущение связи с аудиторией, которая может участвовать и задавать вопросы ведущему и гостям во время эфира, что идеально подходит для привлечения новых фанатов, при этом позволяя потреблять подробный контент позже.
+Кроме того, прямые эфиры помогают наладить связь с аудиторией: зрители могут участвовать в обсуждении и задавать вопросы ведущему и гостям. Такой формат отлично подходит для привлечения новых поклонников, а записи длинных выпусков можно посмотреть позже.
 
 
 [Текущий плейлист](https://youtube.com/playlist?list=PLBFOSRGoT80W5EAebpT9zwXu6OTS1mq8w)
 
 
-  * Подкаст Zcash 1 с Натаном Вилкокс: Эволюция Zcash от прошлого до настоящего | [YouTube](https://youtu.be/tCrFmK-5Enc) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-2:a) |
-  * Подкаст Zcash 2 с Адитьей Бхарадвадж: Приложения для конечных пользователей и принятие Zcash | [YouTube](https://youtu.be/sK13gwtTaCQ) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-1:8) |
-  * Подкаст Zcash 3 с Ианом Сагстеттер: ZecHub и растущие инициативы сообщества Zcash | [YouTube](https://www.youtube.com/watch?v=0tIK6vBM3-s) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-3:a) |
-  * Подкаст Zcash 4 с Сетом по приватности: Внешняя перспектива на Zcash и приватность | [YouTube](https://www.youtube.com/watch?v=C8ItmDFjczQ&list=PLBFOSRGoT80W5EAebpT9zwXu6OTS1mq8w&index=4) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-4:3) |
+  * Подкаст Zcash 1 с Nathan Wilcox: эволюция Zcash от прошлого к настоящему | [YouTube](https://youtu.be/tCrFmK-5Enc) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-2:a) |
+  * Подкаст Zcash 2 с Aditya Bharadwaj: приложения для конечных пользователей и внедрение Zcash | [YouTube](https://youtu.be/sK13gwtTaCQ) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-1:8) |
+  * Подкаст Zcash 3 с Ian Sagstetter: инициативы ZecHub и растущего сообщества Zcash | [YouTube](https://www.youtube.com/watch?v=0tIK6vBM3-s) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-3:a) |
+  * Подкаст Zcash 4 с Seth For Privacy: взгляд со стороны на Zcash и приватность | [YouTube](https://www.youtube.com/watch?v=C8ItmDFjczQ&list=PLBFOSRGoT80W5EAebpT9zwXu6OTS1mq8w&index=4) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-4:3) |
 
-  * Подкаст Zcash 5 с Номи Броквелл: Как жить современным образом, заботясь о приватности | [YouTube](https://www.youtube.com/watch?v=GpZAY5O2nJQ&list=PLBFOSRGoT80W5EAebpT9zwXu6OTS1mq8w&index=6) | [Odysee](https://odysee.com/@DigitalCashNetwork:c?view=content) |
-  * Подкаст Zcash 6 с Zooko Wilcox: Государственное управление и путь вперед для Zcash | [YouTube](https://www.youtube.com/watch?v=VZeM7bvWWPg&list=PLBFOSRGoT80W5EAebpT9zwXu6OTS1mq8w&index=6&pp=iAQB) | [Odysee](https://t.co/MDW7FoXgxm)|
-  * Подкаст Zcash 7 с Джейком из ZecSpends: Использование Zcash как цифровой наличности сегодня | [YouTube](https://www.youtube.com/live/yZ1Y1qMu3UE) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-7:0)|
+  * Подкаст Zcash 5 с Naomi Brockwell: как вести современный образ жизни с заботой о приватности | [YouTube](https://www.youtube.com/watch?v=GpZAY5O2nJQ&list=PLBFOSRGoT80W5EAebpT9zwXu6OTS1mq8w&index=6) | [Odysee](https://odysee.com/@DigitalCashNetwork:c?view=content) |
+  * Подкаст Zcash 6 с Zooko Wilcox: управление и дальнейший путь Zcash | [YouTube](https://www.youtube.com/watch?v=VZeM7bvWWPg&list=PLBFOSRGoT80W5EAebpT9zwXu6OTS1mq8w&index=6&pp=iAQB) | [Odysee](https://t.co/MDW7FoXgxm)|
+  * Подкаст Zcash 7 с Jake из ZecSpends: как использовать Zcash в качестве цифровых денег сегодня | [YouTube](https://www.youtube.com/live/yZ1Y1qMu3UE) | [Odysee](https://odysee.com/@DigitalCashNetwork:c/Zcash-Podcast-7:0)|

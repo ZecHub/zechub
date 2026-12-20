@@ -1,41 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[Weebụsaịtị gọọmentị](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs** bụ otu mmepe mepere emepe nke na-arụpụta sọftụwia Zcash maka e-akpa ego na akụrụngwa. Ọ na-emepụta e-akpa ego **Zingo** maka ekwentị na kọmputa desktọpụ, ọba akwụkwọ e-akpa ego **Zingolib**, na **Zaino**, ngwa na-ahazi data sitere na node Zebra ma na-ejere ya ozi nye e-akpa ego na ndị na-enyocha block.
 
-ZingoLabs bụ otu ndị ọhụụ nke raara onwe ha nye ime ka ahụmahụ mmadụ ka mma. Anyị kwenyere na teknụzụ kwesịrị ịbara mmadụ uru nakwa na anyị na-enwe ọganihu site n'emekọrịta ihe e kwenyere na ya. Anyị na-achọpụta ụkpụrụ ndị na-eme ka nke a kwe omume.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan na-arụ ọrụ dị ka DAO nke e chebere echebe [Shielded DAO]. Anyị na-echekwa ego anyị n'Ebe nchekwa ego [treasury] ebe onye ọ bụla so na ya nwere viewing key [view key]. A na-emefu ego site n'Ebe nchekwa ego mgbe ndị òtù tozuru oke kwado atụmatụ.
+## Nchịkọta ngwa ngwa
 
-## Ọrụ
+| | |
+|---|---|
+| **Ngwaahịa** | e-akpa ego Zingo (ekwentị na kọmputa), Zingolib, Zaino, zingo-cli |
+| **Ọrụ ndị ọzọ** | Ọrụ Z3 stack, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **Ego nkwado** | Zcash Community Grants na ego nkwado ndị ọzọ sitere n'ọmụmụ gburugburu ebe obibi |
+| **Ya na ndị a na-arụkọ ọrụ** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Zingo! e-akpa ego [Wallet] ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Zingo e-akpa ego bụ e-akpa ego Zcash nwere atụmatụ zuru ezu, nke e mere ka ọ dịrị ndị ọrụ mfe, ọ bụ ezie na o nwere ụfọdụ atụmatụ dị elu maka ndị ọrụ toro eto karị. Ọ na-akwado pool Oha [transparent], nke e chebere echebe [shielded], na Sapling na Ironwood, nwere akwụkwọ Adreesị akpa ego maka Kwụọ ụhwọ ugboro ugboro, ma dị n'asụsụ dị iche iche. Ọ bụ e-akpa ego mbụ kwadoro Orchard ma mejuputa usoro NU5.
+## E-akpa ego Zingo
 
-Otu n'ime atụmatụ bụ isi nke Zingo! bụ ikike ya iji mpaghara memo [Memo field] nye nghọta bara uru gbasara Azụmahia [transactions] gị.
+Zingo bụ e-akpa ego Zcash maka Android, iOS na kọmputa. E wuru ya na Zingolib, o nwekwara akwụkwọ Adreesị akpa ego [address], memo nke e chebere echebe [shielded], na ọtụtụ asụsụ. Ị nwere ike ibudata ya na [zingolabs.org](https://zingolabs.org/).
 
-Zingo 3.0 maka ngwaọrụ mkpanaka (October 31, 2026) na-akwado NU7 ma tinyekwa Mgbawe cross-chain e wuru n'ime ya site na SwapKit. Ngwa PC enweela Mgbawe SwapKit kemgbe ụdị 2.0.26 na nkwado Mainnet NU7 kemgbe 2.0.27.
+- **Ironwood.** Zingo tinyere nkwado maka Ironwood mgbe network upgrade malitere na 28 Julaị 2026. Ego ị zitere na-abanye na Ironwood, ebe ego fọdụrụ na-anọ na Orchard. Egbu oge wepụta ụdị iOS n'ihi nyocha Apple. Zingo kwuru na ụdị ahụ etinyebeghị nzuzo nke mixnet (netwọk na-agwakọta okporo ụzọ data) Nym.
+- **Zingo 3.0 (31 Ọktoba).** Ngwa ekwentị gbakwunyere nkwado maka NU7 na taabụ Mgbawe [swap] nke nwere ọnụahịa e kwuru, nkwụnye ego, nsuso ozugbo na akụkọ ihe mere eme, nke ejikọtara na SwapKit Explorer. E megharịrịkwa ihuenyo ndị bụ isi.
 
-Zingo! dị maka ngwaọrụ mkpanaka na PC. Ị ga-ahụ nbudata niile [ebe a](https://zingolabs.org/)
+Maka ịhụ otú o si dị iche na e-akpa ego ndị ọzọ, lee ndepụta [wallets](/wallets). Na-ebudata ngwa ahụ mgbe niile na saịtị gọọmentị ma ọ bụ ibe ụlọ ahịa gọọmentị, ma gụọ ihe e depụtara maka ụdị ọhụrụ tupu imelite ya.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-API na ngwa nnwale nke na-ekpughe arụmọrụ zcash maka ngwa iji. Zingolib na-enye ma ọbá akwụkwọ maka zingo-mobile, yana ngwa cli agụnyere a na-akpọ zingo-cli, e-akpa ego light sitere n'ahịrị iwu nke na-agwa chain indexer dịka [Zaino](/zcash-tech/zaino) okwu.
+## Zingolib na zingo-cli
 
-### Zaino Ndepụta ([GitHub](https://github.com/zingolabs/zaino))
-Zaino bụ indexer Rust maka blockchain Zcash, nke otu Zingo mepụtara. Ọ bụ indexer dị na [Z3 stack](/zcash-tech/z3-stack): ọ na-edepụta data chain site na validator [Zebra](/zcash-tech/zebra-full-node) ma na-enye e-akpa ego, ndị na-enyocha, na ndị ahịa ndị ọzọ ozi. Ọ bụ ụzọ ga-anọchi lightwalletd.
+**Zingolib** bụ ọba akwụkwọ Rust dị n'azụ Zingo. Ọ na-eme ka ngwa ndị ọzọ nwee ike iji ọrụ e-akpa ego, ebe **zingo-cli** bụ e-akpa ego light client nke ahịrị iwu na-ekwurịta okwu na indexer dịka Zaino. Lee [Zingolib na nkuzi Zaino](/guides/zingolib-and-zaino-tutorial).
 
-Zaino na-enye atụmatụ dị mkpa maka ma light client, dịka e-akpa ego na ngwa ndị na-adịghị achọ akụkọ ihe mere eme blockchain zuru ezu, na ndị ahịa zuru ezu ma ọ bụ e-akpa ego. Ọ na-akwado ndị na-enyocha block, na-enye ohere ịnweta ma blockchain emechara na chain kacha mma a na-emechabeghị na mempool nke validator zuru ezu Zebra na-elekọta.
+## Zaino
 
-`zcashd` ruru nkwụsị Njedebe Nkwado ya na 18 Julaị 2026 na block 3,417,100 ma ọ naghị akwado Ironwood (NU6.3). Zaino na-agụ validator Zebra.
+**Zaino** bụ indexer Rust maka blockchain Zcash. Ọ na-agụ data chain site na validator [Zebra](/zcash-tech/zebra-full-node), ma na-eje ozi nye e-akpa ego, ihe nchọgharị na ndị ahịa ndị ọzọ, gụnyere chain e mechara kwenye na mempool. Ọ bụ akụkụ nke [Z3 stack](/zcash-tech/z3-stack), bụrụkwa ụzọ nnọchi maka lightwalletd, ebe ọ bụ na zcashd kwụsịrị ịnweta nkwado na 18 Julaị 2026. Lee [Zaino](/zcash-tech/zaino).
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+Enwetala ego nkwado maka Zaino site na Zcash Community Grants. E yigharịrị ikike [grant] mmezi nke otu afọ, nke e tụrụ aro na Mee 2026, na Juu 2026 ruo mgbe Zaino dị njikere iji rụọ ọrụ n'ezie. Lelee ihe ndị e depụtara maka ụdị ọhụrụ nke ọrụ ahụ iji mara ọnọdụ ya ugbu a.
 
-Otu ngwá ọrụ na-ebido ma na-achịkwa usoro Zcash. A na-eji nke a maka nnwale njikọta n'ime mmepe nke:
-- lightclients
-- indexers
-- validators
+## Ọrụ ndị ọzọ
 
-Ebumnuche ya bụ inye gburugburu nnwale na-agbanwe agbanwe nke ukwuu ma sie ike maka core nodes (validators) dịka Zebra, indexers dịka Zaino, na e-akpa ego light client dịka zingo-cli.
+| Ọrụ | Ihe ọ bụ |
+|---|---|
+| Z3 | Mgbalị iji zcashd dochie Zebra, Zaino na Zallet. Otu Zingo kwuru na ọ na-etinye ọtụtụ oge mmepe Rust ya na ya |
+| ZeWIF | Ụdị mgbanwe e-akpa ego, nke e mepụtara na Blockchain Commons |
+| ZExCavator | Ọrụ iweghachite faịlụ e-akpa ego ochie, nke James Katz malitere ya na ndị obodo Zcash Brasil. Ọ ka na-aga n'ihu. Maka iweghachite ego, lee [Recovering funds](/using-zcash/recovering-funds) |
+| Chasqui | Ọrụ na-achịkọta ma na-emezi ọnụ ọgụgụ Zcash |
+| zcash-local-net | Ngwá ọrụ [tools] na-ebido ma na-elekọta nodes, indexers na light clients Zcash maka nnwale njikọta |
 
-Stack ndabara ọ na-ebido bụ Zebrad, zainod, na zcash-devtool. Usoro ochie `zcashd` na lightwalletd nọ n'azụ atụmatụ `legacy-stack` a naghị akwado ma ahaziri ka e wepụ ha.
+## Hackfest na Rome
 
-Na mgbakwunye n'inye ngwá ọrụ iji bido, chekwaa, na bubata data chain Zcash (maka mainnet, testnet, na regtest), a na-eji zcash-local-net site na nnwale Zaino iji nyochaa ọrụ Lightwallet RPC ndị a kwadoro na Zaino (lee [Zaino akwụkwọ nnwale](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md)).
+Ego nrite Zcash Community Grants nke a kwadoro na Febụwarị 2026 kwụrụ ụgwọ maka hackfest Zingo Labs nke izu abụọ na Rome na Mee. Dị ka ozi e bipụtara mgbe emechara ya si kwuo, ndị sonyere tinyere mixnet Nym n'ime Zingolib, ka e-akpa ego ndị dabeere na Zingolib nwee ike izipu Azụmahia [transaction] na netwọkụ site na Nym, ma gaa Zcash Dev Summit, ZKProof na Eurocrypt.
+
+## Ibe ndị metụtara ya
+
+- [Zaino](/zcash-tech/zaino): nkọwa zuru ezu banyere indexer
+- [Z3 stack](/zcash-tech/z3-stack): Zebra, Zaino na Zallet
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): na-elekọta Zebra ma na-arụkọ ọrụ na Zingo Labs na Zaino
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): na-enye ọrụ Zingo Labs ego
+- [Recovering funds](/using-zcash/recovering-funds): ngwá ọrụ maka e-akpa ego ochie
+
+## Isi mmalite
+
+- [Ironwood na Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833), Zcash Community Forum, 28 Julaị 2026
+- [Zingo mwepụta 3.0.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: Zcash nke onye ọ bụla mepụtara maka mmadụ niile](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Zcash Community Forum
+- [Zingo Labs Hackfest, Atụmatụ Ikike](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602) na [Zaino Unchained](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Zcash Community Forum

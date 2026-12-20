@@ -2,16 +2,16 @@
 
 Zingod is Zingo Labs' Zcash indexer, written in Rust. It follows the chain from one or more validators it trusts ([Zebra](/zcash-tech/zebra-full-node) or [Zakura](/zcash-tech/zakura-node)), builds its own indexes, and serves light wallets over lightwalletd's `CompactTxStreamer` gRPC service. A wallet that works with lightwalletd works with Zingod without changes.
 
-> **Zingod is Zingo Labs' replacement for Zaino.** Zingod 1.0.0 (November 7, 2026) is Zingo Labs' successor to [Zaino](/zcash-tech/zaino) 0.10. Its changelog says "Before 1.0.0 the project was Zaino". It is a new daemon, not an in-place upgrade: it reads nothing from a Zaino install, a Zaino config will not load, and Zaino's JSON-RPC server is gone. Zaino itself continues separately: its lead developer moved it to Umbriel Systems, which released Zaino 0.11.0 with NU7 support on December 4, 2026 ([announcement](https://forum.zcashcommunity.com/t/zaino-0-11-0-rc1-a-new-home-at-umbriel-systems-and-a-big-step-forward/59544)).
+> **Zingod is Zingo Labs' replacement for Zaino.** Zingod 1.0.0 (November 7, 2026) is Zingo Labs' successor to [Zaino](/zcash-tech/zaino) 0.10. Its changelog says "Before 1.0.0 the project was Zaino". It is a new daemon, not an in-place upgrade: it reads nothing from a Zaino install, a Zaino config will not load, and Zaino's JSON-RPC server is gone. Zaino itself continues separately: its lead developer moved it to Umbriel Systems, which released Zaino 0.11.0 with NU7 support on December 4, 2026 and 0.12.0 with NU8 support on December 16, 2026 ([announcement](https://forum.zcashcommunity.com/t/zaino-0-11-0-rc1-a-new-home-at-umbriel-systems-and-a-big-step-forward/59544)).
 
 ## TL;DR
 
 * **The validator validates, Zingod indexes.** The two run as separate processes, on separate hosts if you like, and a new index needs no change to the validator.
 * **Light wallets connect as they would to lightwalletd**, on one gRPC port (8137 by default). Zingod serves no JSON-RPC: send node RPC to the validator.
 * **Several validators for failover.** Up to 64 `[[trusted_validators]]`, all equal. They do not vote: each one only adds failover, so two validators survive one going down. Optional Zcash p2p peers keep the tip and mempool served through a validator outage.
-* **NU7 on Mainnet.** Validators and peers must run Zebra 7.0.0 or later.
+* **NU8 on Mainnet.** NU8 activated on Mainnet at block 3,685,000 on 17 December 2026. Run Zingod 1.3.0 or later, with validators on Zebra 8.0.0+ or Zakura 1.10.0+; older releases cannot follow the chain past the upgrade.
 * **First sync** takes about an hour on NVMe with the validator on the same host, or you can install a published index snapshot instead.
-* Current release: **1.2.0** (November 19, 2026), with Docker images at `zingodevops/zingod`.
+* Current release: **1.3.0** (December 16, 2026, NU8 and v7 transactions), with Docker images at `zingodevops/zingod`.
 
 ## Where Zingod fits
 
@@ -20,8 +20,8 @@ Light wallets never talk to a full node directly. They ask an indexer for compac
 | Indexer | Language | Maintainer | Reads from | Notes |
 |:--|:--|:--|:--|:--|
 | lightwalletd | Go | ECC / Zcash community | Zebra or zcashd | The original light wallet server |
-| [Zaino](/zcash-tech/zaino) | Rust | Umbriel Systems (Zingo Labs up to 0.10) | Zebra | 0.11.0 (December 2026) adds NU7 and Zebra 7. Zingo Labs replaced it with Zingod |
-| **Zingod** | Rust | Zingo Labs | Zebra 7.0.0+ or Zakura, optionally p2p peers | Released 1.0.0 on November 7, 2026 |
+| [Zaino](/zcash-tech/zaino) | Rust | Umbriel Systems (Zingo Labs up to 0.10) | Zebra or Zakura | 0.12.0 (December 2026) adds NU8. Zingo Labs replaced it with Zingod |
+| **Zingod** | Rust | Zingo Labs | Zebra 8.0.0+ or Zakura 1.10.0+, optionally p2p peers | Released 1.0.0 on November 7, 2026; NU8 since 1.3.0 |
 | [Zinder](/zcash-tech/zinder) | Rust | Zcash Foundation | Zebra or Zakura (archive node) | Alpha. Native API plus a lightwalletd adapter |
 | [ztreamer](https://github.com/zcashlabs/ztreamer) | Rust | Zcash Labs | Embedded Zakura node | Powers fastz.cash |
 
@@ -119,7 +119,7 @@ Wallet-facing changes: `GetBlockNullifiers`, `Ping` and Zaino's `IndexedTipServi
 
 **Loading a Zaino config.** Zingod rejects unknown keys, so a `zainod.toml` will not start it. Run `zingod generate-config` and carry the values over.
 
-**Pointing it at an old validator.** NU7 is active on Mainnet, and Zingod needs Zebra 7.0.0 or later from its validators and peers.
+**Pointing it at an old validator.** NU8 is active on Mainnet, so Zingod's validators and peers must run Zebra 8.0.0+ or Zakura 1.10.0+. A pre-NU8 validator stops at block 3,684,999.
 
 **Using `validator_client = "grpc"` with stock Zebra or with Zakura.** That mode needs a Zebra build whose indexer serves `GetBlockRange`. Stock zebrad does not, and Zakura's returns a different message type. Keep the default `legacy_rpc`.
 

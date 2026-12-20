@@ -1,5 +1,5 @@
 <a href="https://github.com/Zechub/zechub/edit/main/site/Zcash_Community/ZFAV_Club/Guides/Website_On_IPFS.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Опубликуйте веб-сайт в IPFS
@@ -16,7 +16,7 @@ IPFS (InterPlanetary File System) — это одноранговый прото
 
 IPFS хранит содержимое в виде блоков, идентифицируемых CID. При добавлении файла он сохраняется на вашем узле; он не копируется автоматически на другие узлы. Держите доступную копию в сети или настройте удалённое закрепление, чтобы другие читатели могли его получить. См. [IPFS persistence](https://docs.ipfs.tech/concepts/persistence/).
 
-Прочитайте [Введение в IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Прочитайте [Введение в IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ IPFS хранит содержимое в виде блоков, идентиф�
 
 В этом примере мы создаём простой веб-сайт.
 
-[Пример сайта](https://squirrel.surf)
+[Пример сайта](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Шаг 1:** Если вы не знакомы с веб-дизайном, напишите основной контент для вашего сайта, включая заголовок, основной текст, ссылки на другие страницы/сайты и футеры.
@@ -88,7 +88,7 @@ ipfs pin ls YOUR_FOLDER_CID
 
 ## IPNS
 
-Interplanetary Naming System (IPNS) позволяет вам обновлять CID IPFS, связанные с вашим сайтом, и при этом по-прежнему использовать статическую ссылку. Он предоставляется в виде ключа.
+InterPlanetary система именования (IPNS) позволяет вам обновлять CID IPFS, связанные с вашим сайтом, и при этом по-прежнему использовать статическую ссылку. Она предоставляется в виде ключа.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ Interplanetary Naming System (IPNS) позволяет вам обновлять
 
 [Документация IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[Документация DNS link](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

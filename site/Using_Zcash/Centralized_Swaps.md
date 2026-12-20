@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Website: https://github.com/firoorg/FiroDEX-Desktop
 - Description: Atomic-swap desktop app. No longer maintained: Firo has archived the FiroDEX-Desktop repository, and its last release is 0.8.2-beta (February 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Website: https://ff.io
 - Description: Instant, fully automatic cryptocurrency exchange with Lightning Network.
@@ -150,3 +150,12 @@ ___
 
 - Website: https://ghostswap.io/zcash-exchange/
 - Description: Swap ZEC with 1,600+ coins, including BTC, ETH, USDT and XMR. Starting a swap needs no account, email or ID upload, and the coins go straight to your own wallet. A Tor onion mirror is available.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Website: https://zcashswap.app/
+- Description: Swap 600+ coins on 60+ networks, such as BTC, ETH, SOL, USDT, USDC and XMR, to ZEC or from ZEC, with No KYC and no account. Send from any wallet to a one-time deposit address; ZEC arrives at your own transparent (t1) address, usually in 1 to 20 minutes. AI agents can run the same swaps through its MCP server.

@@ -2,64 +2,38 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Fondo di sviluppo di Zcash
+# Zcash Development Fund
 
-## TL;DR
+## Spiegazione essenziale
 
-- Zcash finanzia il proprio sviluppo con le ricompense dei blocchi, così chi lo costruisce non dipende da investitori esterni
-- Oggi l'8% di ogni ricompensa di blocco va a Zcash Community Grants e il 12% a un fondo controllato dai detentori di monete. I miner tengono il resto
-- Il finanziamento è cambiato a ogni halving: una ricompensa per i fondatori al lancio, un Development Fund dal 2020, un lockbox dal 2024 e il controllo dei detentori di monete da novembre 2025
-- I detentori di monete votano su come usare il fondo del 12%. Zcash Community Grants decide in autonomia i propri finanziamenti
-- Cerchi un finanziamento? Fai domanda a Zcash Community Grants per un lavoro nuovo, oppure ai finanziamenti retroattivi dei detentori di monete per un lavoro che hai già svolto
+Zcash è un protocollo blockchain unico perché si autofinanzia. Questo significa che i team che lavorano su Zcash non hanno bisogno di prendere denaro da investitori esterni, e possono rimanere concentrati sulla promozione dell'adozione, restando al tempo stesso fedeli all'ethos più ampio e alla missione di Zcash.
 
-## A chi è rivolto
+Il denaro arriva dal protocollo stesso. Una parte del nuovo ZEC di ogni blocco viene inviata ai flussi di finanziamento definiti in [ZIP 214](https://zips.z.cash/zip-0214), e il resto va al miner.
 
-- Ai nuovi utenti di Zcash che vogliono sapere chi paga per Zcash
-- A sviluppatori, autori e traduttori in cerca di finanziamenti
-- Ai detentori di monete che vogliono capire su cosa votano
+## Come è cambiato il fondo
 
-## Perché è importante
+| Periodo | Ripartizione della ricompensa di blocco |
+|--|--|
+| Da Canopy a novembre 2024 | 7% Bootstrap, 5% Zcash Foundation, 8% Major Grants, 80% miner |
+| NU6 (novembre 2024) | 8% Zcash Community Grants, 12% lockbox differito, 80% miner |
+| NU6.1 (novembre 2025) | 8% Zcash Community Grants, 12% Coinholder-Controlled Fund, 80% miner |
 
-Zcash non è di proprietà di nessuna azienda. Qualcuno però deve comunque pagare per portafogli, software dei nodi, ricerca e formazione. Invece di raccogliere denaro dagli investitori, Zcash riserva allo sviluppo una parte di ogni nuova ricompensa di blocco. In questo modo chi costruisce Zcash resta concentrato sui suoi utenti e sulla sua missione di privacy.
+NU7 (novembre 2026) non ha cambiato le percentuali. Ha spostato la fine di entrambi i flussi al blocco 6.132.390 per tenere conto dei blocchi da 25 secondi, e ha aggiornato l'elenco degli indirizzi del flusso Zcash Community Grants ([ZIP 2008](https://zips.z.cash/zip-2008)). Vedi [Zcash Monetary Policy](/start-here/zcash-monetary-policy) per il calendario dei blocchi.
 
-## Come è cambiato
+## Chi decide cosa
 
-| Periodo | Cosa è successo | Ripartizione di ogni ricompensa di blocco |
-|---|---|---|
-| Dal 2016 al 2020 | **Ricompensa per i fondatori.** Ha pagato i fondatori di Zcash, i primi investitori, i dipendenti e la Zcash Foundation, fino al primo halving | 20% alla ricompensa per i fondatori |
-| Da nov 2020 a nov 2024 | **Development Fund**, creato da [Canopy](/zcash-tech/canopy) ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% Major Grants (in seguito Zcash Community Grants) |
-| Da nov 2024 a nov 2025 | **Lockbox**, creato da [NU6](/zcash-tech/nu6) ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% nel Deferred Dev Fund Lockbox, custodito finché la comunità non avesse deciso come usarlo |
-| Da nov 2025 a oggi | **Controllo dei detentori di monete**, istituito da [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% al Coinholder-Controlled Fund, alimentato inizialmente con il lockbox |
+Zcash Community Grants è gestito da un comitato che esamina le domande di team indipendenti. Il Coinholder-Controlled Fund è definito in [ZIP 1016](https://zips.z.cash/zip-1016). Il quadro completo, compreso il ruolo di ciascuna organizzazione, si trova nella pagina [Zcash Governance](/zcash-community/zcash-governance).
 
-In ogni periodo i miner hanno tenuto il restante 80%.
+## Errori comuni
 
-## Come funziona oggi
+| Credenza comune | Come stanno effettivamente le cose |
+|--|--|
+| "Il fondo per lo sviluppo paga ancora ECC e la Zcash Foundation." | Quella situazione è finita a novembre 2024. Nessuno dei due riceve ora una quota della ricompensa di blocco. |
+| "Il fondo è un extra del 20% oltre l'offerta." | Fa parte della ricompensa di ogni blocco, quindi il limite di 21 milioni non cambia. |
+| "Il fondo dura per sempre." | Entrambi i flussi terminano al terzo halving, a meno che un futuro aggiornamento di rete non li proroghi. |
 
-Da quando NU6.1 è entrato in vigore il 24 novembre 2025, da ogni ricompensa di blocco escono due flussi di finanziamento:
+## Pagine correlate
 
-- **8% a [Zcash Community Grants](/zcash-organizations/zcash-community-grants)** (ZCG). Un comitato indipendente finanzia nuovi lavori per l'ecosistema di Zcash: portafogli, strumenti, ricerca, formazione ed eventi.
-- **12% al Coinholder-Controlled Fund.** È partito con le monete accumulate nel lockbox. I detentori di monete votano se erogare finanziamenti da questo fondo o lasciarlo fermo. Le Key-Holder Organizations custodiscono i fondi e sono legalmente vincolate a usarli solo come decidono i detentori di monete ([ZIP 1016](https://zips.z.cash/zip-1016)).
-
-Questo modello resta in vigore fino al terzo halving di Zcash. ZIP 1016 prevede che questa data possa spostarsi, perché NU7 modifica i tempi dei blocchi. A quel punto la comunità deciderà se mantenerlo, modificarlo o chiuderlo.
-
-## Chi decide
-
-- **Zcash Community Grants** esamina le domande e vota su ogni finanziamento.
-- **I detentori di monete** votano con i loro ZEC sulle proposte per il fondo del 12%. Per votare non devono bloccare le loro monete.
-- **Le modifiche al finanziamento stesso** richiedono un nuovo ZIP e un aggiornamento di rete, dopo una discussione della comunità sul [Zcash Community Forum](https://forum.zcashcommunity.com).
-
-Per un quadro più ampio, consulta [Zcash Governance](/zcash-community/zcash-governance) e [Come è organizzato Zcash](/start-here/how-zcash-is-organized).
-
-## Come ottenere un finanziamento
-
-- **Un nuovo lavoro che vuoi realizzare:** fai domanda a [Zcash Community Grants](/zcash-organizations/zcash-community-grants).
-- **Un lavoro che hai già completato:** fai domanda ai [Coinholder-Directed Retroactive Grants](/zcash-organizations/coinholder-directed-retroactive-grants), che si svolgono ogni trimestre.
-- **Piccoli contributi a questo wiki:** ZecHub ricompensa i collaboratori con mance in ZEC. Consulta [Aiuta a costruire ZecHub](/contribute/help-build-zechub).
-
-## Per saperne di più
-
-- [Canopy](/zcash-tech/canopy): come è nato il Development Fund
-- [NU6](/zcash-tech/nu6): il Deferred Dev Fund Lockbox
-- [NU6.1](/zcash-tech/nu6-1): il modello attuale e il controllo dei detentori di monete
-- [Zcash Monetary Policy](/start-here/zcash-monetary-policy): ricompense dei blocchi e halving
-- [ZIP 1016](https://zips.z.cash/zip-1016): le regole del modello di finanziamento attuale
+- [Zcash Governance](/zcash-community/zcash-governance) - le organizzazioni e come vengono prese le decisioni
+- [Zcash Monetary Policy](/start-here/zcash-monetary-policy) - offerta, halving e ricompense di blocco
+- [Network Upgrades](/start-here/network-upgrades) - quando è entrata in vigore ogni modifica ai finanziamenti

@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Resources.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Ресурсы Zcash
@@ -16,7 +16,7 @@ Twitter является де-факто центром общения для с
 
 **[Сообщество Zcash](https://www.zcashcommunity.com/)**
 
-Zcash Community — это сайт, управляемый сообществом, который освещает проекты, поддерживающие экосистему Zcash и создаваемые сообществом. Это отличный способ познакомиться с сообществом Zcash и различными вариантами его использования в качестве валюты.
+Zcash Community — это сайт, управляемый сообществом, который освещает проекты, поддерживающие экосистему Zcash и создаваемые сообществом. Это отличный способ познакомиться с сообществом Zcash и различными вариантами использования Zcash в качестве валюты.
 
 **[Форум Zcash](https://forum.zcashcommunity.com/)**
 
@@ -28,7 +28,7 @@ Z.cash — основной сайт Zcash. Он предоставляет ма
 
 **[GitHub Zcash](https://github.com/zcash/zcash)**
 
-Хорошо разбираетесь в программировании и хотите глубже погрузиться в техническую сторону Zcash? Репозиторий Zcash на GitHub — это репозиторий zcashd, первой реализации узла Zcash. zcashd достиг автоматического прекращения поддержки 18 июля 2026 года и больше не поддерживается, а страница загрузки, на которую раньше вела эта запись, больше недоступна. Поддерживаемый стек включает [Zebra](https://github.com/ZcashFoundation/zebra) для узла и [Zallet](https://github.com/zcash/zallet) для кошелька — см. [руководство по миграции с zcashd на Zebra и Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+Хорошо разбираетесь в программировании и хотите глубже погрузиться в техническую сторону Zcash? Репозиторий Zcash на GitHub — это репозиторий zcashd, первой реализации узла Zcash. zcashd автоматически остановился по окончании срока поддержки 18 июля 2026 года и больше не поддерживается, а страница загрузки, на которую раньше вела эта запись, больше недоступна. Поддерживаемый стек включает [Zebra](https://github.com/ZcashFoundation/zebra) для узла и [Zallet](https://github.com/zcash/zallet) для кошелька — см. [руководство по миграции с zcashd на Zebra и Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
 
 **[GitHub Zcash Foundation](https://github.com/ZcashFoundation)**
 

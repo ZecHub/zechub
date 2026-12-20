@@ -1,125 +1,125 @@
 # コミュニティプロジェクト
 
-Zcashコミュニティおよびより広範なゼロ知識（zero-knowledge）エコシステムによって構築されたツール（tools）、ウォレット（wallet）、アプリケーション、ライブラリ、エコシステムの取り組みをご覧ください。
+Zcashコミュニティと、より広いゼロ知識エコシステムによって構築されたツール、ウォレット、アプリケーション、ライブラリ、エコシステムの取り組みをご紹介します。
 
 ---
 
 ## 教育、メディア、コミュニティ
 
-### My First Zcash
+### はじめてのZcash
 Zcashのグローバルコミュニティが作成した教育用ワークブックです。  
-[アクセス](https://github.com/massadoptionorg/My-First-Zcash)
+[見る](https://github.com/massadoptionorg/My-First-Zcash)
 
 ### ZECPublish
-検閲耐性を備えた、Zcashブロックチェーン（blockchain）を活用するソーシャルメディアです。Zcashユーザーのディレクトリと匿名メッセージボードが含まれます。  
-（このサイトは2026年9月時点でオフラインです。）
+検閲に強い、Zcashブロックチェーンを基盤とするソーシャルメディアです。Zcashユーザーのディレクトリと匿名メッセージボードを備えています。  
+（2026年9月時点でサイトはオフラインです。）
 
 ### ZK Radio
-Zcashコミュニティに情報提供、教育、娯楽を届けるオンラインラジオ局です。Zcash en EspañolおよびZKAV Clubによって開発されました。  
-[アクセス](https://zcashesp.com/zk-radio/)
+Zcashコミュニティに情報を届け、教育し、楽しんでもらうためのオンラインラジオ局です。Zcash en EspañolとZKAV Clubが開発しました。  
+[見る](https://zcashesp.com/zk-radio/)
 
 ### ZShieldHer
-Zcashによる、家庭内暴力の被害者向け教育サイトです。  
-[アクセス](https://zshieldher.com/)
+家庭内暴力のサバイバー向けのZcash教育サイトです。  
+[見る](https://zshieldher.com/)
 
 ### ZecForge
-オンボーディング、クリエイター育成、コンテンツ配信に重点を置く、Zcashエコシステム向けのクリエイター・フォージです。  
-[アクセス](https://x.com/zec_forge)
+オンボーディング、クリエイター育成、コンテンツ配信に重点を置く、Zcashエコシステム向けのクリエイターフォージです。  
+[見る](https://x.com/zec_forge)
 
-### Mastering Zcash Video Series
-Zcashテクノロジー、暗号学、経済学、ガバナンス（governance）を網羅する包括的な教育シリーズです。  
-[アクセス](https://www.youtube.com/watch?v=YWUzh_VtrR8)
+### Zcashを極めるビデオシリーズ
+Zcashの技術、暗号技術、経済、ガバナンスを幅広く解説する教育シリーズです。  
+[見る](https://www.youtube.com/watch?v=YWUzh_VtrR8)
 
 ### Zcast
-最新のエコシステム情報を扱うスペイン語のZcashポッドキャストです。  
-[アクセス](https://www.youtube.com/@ZcastEsp)
+エコシステムの最新情報を届ける、スペイン語のZcashポッドキャストです。  
+[見る](https://www.youtube.com/@ZcastEsp)
 
-### Zero-knowledge Audiovisual Club (ZKAV)
-プライバシー（privacy）を最優先する視聴覚コレクティブです。オープンソースおよび分散型（decentralized）テクノロジーのコミュニティイベントに向けて、研修、共同制作、ボランティアによるAV支援を提供します。  
-[アクセス](https://zkav.club/)
+### ゼロ知識オーディオビジュアルクラブ（ZKAV）
+プライバシーを最優先するオーディオビジュアル団体です。オープンソースおよび分散型技術コミュニティのイベントに向けて、研修、共同制作、ボランティアによるAV支援を行っています。  
+[見る](https://zkav.club/)
 
-### Zcash Network School
-新規のZcashユーザーおよびdeveloper向けの体系化された教育コンテンツです。  
+### Zcashネットワークスクール
+新しいZcashユーザーと開発者向けの、体系的な教育コンテンツです。  
 [フォーラム](https://forum.zcashcommunity.com/t/zcash-network-school/55269)
 
 ### Zectastic
-Zcashをテーマにしたゲームとライブコミュニティイベントを提供するインタラクティブサイトです。  
-[アクセス](https://zectastic.com/)
+Zcashをテーマにしたゲームやライブコミュニティイベントを楽しめる、インタラクティブなサイトです。  
+[見る](https://zectastic.com/)
 
-### ZEC App
-ZECのニュース、コミュニティ活動、ネットワーク情報、ウォレット、取引所（exchange）、エコシステムのリソースを1か所に集約するモバイルアプリケーションです。  
+### ZECアプリ
+ZECのニュース、コミュニティ活動、ネットワーク情報、ウォレット、取引所、エコシステムのリソースを1か所に集約したモバイルアプリケーションです。  
 [フォーラム](https://forum.zcashcommunity.com/t/zec-app-is-coming-soon/56605)
 
-### PGPZ Community
-プライバシー保護型デジタルキャッシュ、実用的なコンプライアンス、Zcashの公益上の役割に注力するワシントンD.C.の政策イニシアチブ、Zcash（PGPZ）のPretty Good Policyのためのコミュニティハブです。  
-[アクセス](https://community.pgpz.org/)
+### PGPZコミュニティ
+プライバシーを保護するデジタル現金、実用的なコンプライアンス、公共の利益におけるZcashの役割に焦点を当てる、ワシントンD.C.の政策イニシアチブである、Pretty Good Policy for Zcash（PGPZ）のコミュニティハブです。  
+[見る](https://community.pgpz.org/)
 
 ### Gleyo
-Zcashコミュニティ、Web3プロジェクト、Web2組織向けに設計されたコミュニティ参加・報酬プラットフォームです。クエスト、チャット、報酬を通じてコミュニティがメンバーをオンボーディングし、参加を促すことを支援するとともに、ユーザーはプライベートなシールドされた（shielded）ZECを獲得・引き出しできます。  
-[アクセス](https://gleyo.app/)
+Zcashコミュニティ、Web3プロジェクト、Web2組織向けの、コミュニティ参加と報酬のプラットフォームです。クエスト、チャット、報酬を通じてメンバーのオンボーディングと参加を促し、ユーザーがプライベートなシールド済みのZECを獲得して引き出せるようにします。  
+[見る](https://gleyo.app/)
 
-### Zcash Grants Hub
-Zcash助成金（grant）の発見、追跡、レビューを簡素化するために設計されたコミュニティ重視の助成金ダッシュボード（dashboard）です。Zcash Community GrantsのGitHubリポジトリからライブデータを取得し、助成金申請、マイルストーン、予算、議論、分析を1か所に集約します。このプラットフォームは、申請者、委員会メンバー、コミュニティレビュアーに、より明確で使いやすい体験を提供することを目指しています。  
-[アクセス](https://zgrantshub.com/)
+### Zcash助成金ハブ
+コミュニティを重視した助成金ダッシュボードです。Zcashの助成金の発見、追跡、審査を簡単にします。Zcash Community Grants GitHubリポジトリからライブデータを取得し、助成金の申請、マイルストーン、予算、議論、分析を1か所にまとめています。申請者、委員会メンバー、コミュニティの審査担当者に、より明確で使いやすい体験を提供することを目指しています。  
+[見る](https://zgrantshub.com/)
 
-### ZEC Guide
-Zcashの無料で平易な英語による初心者ガイドです。ZECとは何か、ウォレット、購入、シールド化、アドレス（address）の種類を解説します。独立した非公式のガイドであり、ECCまたはZcash Foundationとは提携していません。  
-[アクセス](https://zec.guide/)
+### ZECガイド
+Zcashの初心者向け無料ガイドです。平易な英語で、ZECとは何か、ウォレット、購入方法、シールド、アドレスの種類を解説します。独立した非公式のガイドです。ECCおよびZcash Foundationとは提携していません。  
+[見る](https://zec.guide/)
 
 ---
 
 ## ウォレットと支払いツール
 
 ### CipherPay
-インターネットのためのプライベートな支払い（payment）です。ノンカストディアル（custodial）で、KYCは不要です。加盟店はZECをシールドされたアドレスで直接受け取ります。  
-[アクセス](https://www.cipherpay.app/en)
+インターネット向けのプライベートな支払いです。ノンカストディアルで、KYCは不要です。加盟店はシールドされたアドレスにZECを直接受け取ります。  
+[見る](https://www.cipherpay.app/en)
 
 ### eZcash
-自動シールド化をサポートする、使いやすくフル機能を備えたマルチプラットフォームのZcashウォレットです。  
-[アクセス](https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App)
+自動シールドに対応した、使いやすく機能が充実したマルチプラットフォーム対応のZcashウォレットです。  
+[見る](https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App)
 
-### Nozy Wallet
-zebradとlightwalletd向けに構築された、Orchard優先のZcashウォレットです。完全にシールドされた送受信、安全なローカル鍵管理、Ironwood（NU6.3）ノート（note）、およびOrchardからIronwoodへの移行をサポートします。ユーザー向け支払いフローでは公開型（transparent）アドレスは拒否されます。  
-[アクセス](https://github.com/LEONINE-DAO/Nozy-wallet)
+### Nozyウォレット
+Orchardを最優先に設計した、zebradとlightwalletd向けのZcashウォレットです。完全なシールド状態での送受信、安全なローカルキー管理、Ironwood（NU6.3）ノート、OrchardからIronwoodへの移行に対応しています。ユーザー向けの支払いフローでは公開型アドレスを拒否します。  
+[見る](https://github.com/LEONINE-DAO/Nozy-wallet)
 
 ### Overpay.com
-ユーザーがシールドされたZECを実世界の購入に使用できる決済ゲートウェイです（現在アルファ版です）。  
-[アクセス](https://overpay.com)
+ユーザーがシールドされたZECを実店舗などでの購入に使える決済ゲートウェイです（現在アルファ版です）。  
+[見る](https://overpay.com)
 
 ### ZcashToCash
-ZcashToCash（zcashto.cash）— Peerを介してCash App、Chime、Monzo、Revolut、Venmo、またはZelleへZECを送ります。ZECはUSDC（NEAR）に変換され、その後Base上のPeer注文により、テイカーが法定通貨での支払いを証明した後にUSDCがリリースされます。テイカーには決済アプリのユーザー名が表示されます。CEXではなく、ZECをエスクローに預ける仕組みでもありません。  
-[アクセス](https://zcashto.cash/)
+ZcashToCash（zcashto.cash）— Peerを介してCash App、Chime、Monzo、Revolut、Venmo、またはZelleにZECします。ZECはUSDC（NEAR）に変換され、その後、受け手が法定通貨での支払いを証明すると、Base上のPeer注文によってUSDCが解放されます。受け手に表示されるのは、決済アプリのユーザー名です。中央集権型取引所ではなく、ZECをエスクローに預ける仕組みでもありません。  
+[見る](https://zcashto.cash/)
 
-### Zafu Wallet
-ZcashおよびPenumbra向けのオープンソース・プライバシーウォレットです。クライアントサイド証明、検証済みライトクライアント（light client）アーキテクチャ、コールド署名、FROSTマルチシグを備え、ビューイングキー（viewing key）がデバイス外に出ることはありません。  
-[アクセス](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
+### Zafuウォレット
+ZcashとPenumbra向けの、オープンソースのプライバシーウォレットです。クライアント側での証明生成、検証済みのライトクライアントアーキテクチャ、コールド署名、FROSTマルチシグに対応し、ビューキーがデバイスの外に出ることはありません。  
+[見る](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
 
 ### ZGo
-ベンダーおよび加盟店がZcashの支払いを受け入れられるようにするZcashレジスターです。  
-[アクセス](https://zgo.cash)
+ベンダーや加盟店がZcash paymentsを受け付けられるようにするZcashレジスターです。  
+[見る](https://zgo.cash)
 
 ### Zimppy
-Zcash向けのマシン・ペイメント・プロトコル（MPP）です。AIエージェントおよび自動化されたマシン間ワークフロー向けに設計されています。完全にシールドされたOrchard支払いをサポートします。  
-[アクセス](https://zimppy.xyz/)
+Zcash向けのマシンペイメントプロトコル（MPP）です。AIエージェントや自動化されたマシン間のワークフロー向けに設計されています。完全なシールド状態でのOrchard支払いに対応しています。  
+[見る](https://zimppy.xyz/)
 
-### Dizzy Wallet
-Zcashトランザクション（transaction）へのシームレスかつ安全なアクセスを提供するDiscordボットです。  
-[アクセス](https://forum.zcashcommunity.com/t/dizzy-wallet-a-dedicated-zcash-wallet-for-discord/43988)
+### Dizzyウォレット
+Zcashトランザクションにシームレスかつ安全にアクセスできるDiscordボットです。  
+[見る](https://forum.zcashcommunity.com/t/dizzy-wallet-a-dedicated-zcash-wallet-for-discord/43988)
 
 ### ZODL
-ZODL（旧Zashi）による主力のZcashウォレットです。iOSおよびAndroidで利用できます。シールドされたZECとNU7コイン保有者投票をサポートします。  
-[アクセス](https://zodl.com/)
+ZODL（旧Zashi）による主力のZcashウォレットです。iOSとAndroidで利用できます。シールドされたZECとNU7のコイン保有者投票に対応しています。  
+[見る](https://zodl.com/)
 
-### Noir Wallet
-シンプルでプライベートなZECトランザクションのために設計された、プライバシー重視のZcashウォレットです。  
+### Noirウォレット
+シンプルでプライベートなZECトランザクションを実現する、プライバシー重視のZcashウォレットです。  
 [フォーラム](https://forum.zcashcommunity.com/t/first-look-at-noir-wallet/55667)
 
 ### ZecVault
-Zcashのシールドされたトランザクション上に構築された、目標ベースの貯蓄ウォレットです。  
+Zcashのシールドされたトランザクションを基盤とする、目標設定型の貯蓄ウォレットです。  
 [フォーラム](https://forum.zcashcommunity.com/t/zecvault-a-goal-based-savings-wallet-built-on-zcash-shielded-transactions/55464)
 
 ### Zkool
-YWalletの後継です。現行のシールドされたプール（pool）であるIronwoodをサポートします。  
+YWalletの後継です。現在のシールドされたプールであるIronwoodに対応しています。  
 [フォーラム](https://forum.zcashcommunity.com/t/zkool-the-successor-to-ywallet/51139)
 
 ### MonteZecret
@@ -127,24 +127,24 @@ Rustで記述された、Zcash向けの実験的な軽量デスクトップウ�
 [フォーラム](https://forum.zcashcommunity.com/t/montezecret-a-desktop-wallet-for-zcash-in-rust-instead-of-tweets/56164)
 
 ### Gem Wallet
-ZECの送信、受信、スワップ（swap）をサポートする、マルチチェーン（chain）、オープンソース、セルフカストディのウォレットです。  
-[アクセス](https://gemwallet.com/)
+ZECの送信、受信、スワップに対応した、マルチチェーンのオープンソース・セルフカストディアルウォレットです。  
+[見る](https://gemwallet.com/)
 
 ### TIPZ
-すべてのチップがシールドされたZECとして届く、ライブのノンカストディアルなチッププラットフォームです。NEAR Intentsを介したクロスチェーン（cross-chain）オンランプをサポートします。  
-[アクセス](https://tipz.cash/)
+すべてのチップがシールドされたZECとして届く、リアルタイムのノンカストディアルなチッププラットフォームです。NEAR Intentsを介したクロスチェーンのオンランプに対応しています。  
+[見る](https://tipz.cash/)
 
 ### CYZE
-複数のチームメンバーがシールドされたZcash資金を共同管理できる、コラボレーティブなウォレットおよび連携プラットフォームです。FROSTしきい値署名を使用し、単一の参加者にウォレットの完全な管理権限を与えずに、グループがOrchardトランザクションを共同で承認できるようにします。  
-[アクセス](https://github.com/JustShieldMe/Cyze)
+複数のチームメンバーが協力してシールドされたZcash資金を管理できる、共同ウォレット兼コーディネーションプラットフォームです。FROSTしきい値署名を利用し、1人の参加者にウォレットの完全な管理権を与えることなく、グループでOrchardトランザクションを承認できます。  
+[見る](https://github.com/JustShieldMe/Cyze)
 
 ### Pendrake Watch
-支出能力を持たずにシールドされた資金を監視する必要がある個人および組織向けに設計された、ウォッチオンリーのデスクトップウォレットです。トランザクションと残高の監視、OrchardおよびSaplingノート、メモ（memo）の閲覧、過去の法定通貨評価額、トランザクション通知、ウォレット暗号化（encryption）、プライバシー重視の画面共有機能をサポートします。  
-[アクセス](https://github.com/auzum197/pendrake-watch)
+資金を使う権限を持たずにシールドされた資金を監視したい個人や組織向けの、閲覧専用デスクトップウォレットです。トランザクションと残高の監視、OrchardとSaplingのノート、メモの閲覧、過去の法定通貨換算額、トランザクション通知、ウォレットの暗号化、プライバシーを重視した画面共有機能に対応しています。  
+[見る](https://github.com/auzum197/pendrake-watch)
 
 ### Konclave
-FROST上に構築された共同Zcashトレジャリー（treasury）です。グループで一緒に開く保管庫であり、鍵はメンバー間で分割された状態で生成され、組み立てられることはありません。すべての支払いには定足数による署名が必要です。外部からはプライベートで、内部では公開されています。ローカルファースト、テレメトリーなし、メインネット上の実際のZEC、オープンソースです。  
-[アクセス](https://www.konclave.xyz)
+FROSTを基盤とする、共同所有のZcashトレジャリーです。グループで共同開設する保管庫です。鍵はメンバー間で分割された状態で生成され、決して1つにまとめられません。支払いには必ず定足数分の署名が必要です。外部からはプライベートに、内部では公開型に。ローカル優先でテレメトリーはなく、メインネット上で本物のZECを利用でき、オープンソースです。  
+[見る](https://www.konclave.xyz)
 
 
 ---
@@ -152,179 +152,204 @@ FROST上に構築された共同Zcashトレジャリー（treasury）です。�
 ## エクスプローラー、データ、ネットワークダッシュボード
 
 ### ZecBlock
-プライバシー重視のZcashブロックチェーンエクスプローラー（旧CipherScan）です。Next.js 15、TypeScript、Rust/WASMで構築されています。検索によってクエリメタデータが漏洩することはありません。カスタマイズ可能なホームページ、チェーンQ&A（ベータ版）、共有可能なチャートなどを備えたインターフェースに再構築されました。  
-[アクセス](https://zecblock.com/)
+プライバシーを最優先するZcashブロックチェーンエクスプローラー（旧CipherScan）です。Next.js 15、TypeScript、Rust/WASMで構築されています。検索によってクエリのメタデータが漏れることはありません。カスタマイズ可能なホームページ、チェーンに関するQ&A（ベータ版）、共有可能なチャートなどを備えた新しいインターフェースです。  
+[見る](https://zecblock.com/)
 
 ### Exblo
-Zcash Testnet上でトランザクションをテストするために設計されたブロック（block）エクスプローラーです。  
-[アクセス](https://web.archive.org/web/20241206041317/https://testnet.exblo.app/)
+Zcashテストネット上のトランザクションをテストするためのブロックエクスプローラーです。  
+[見る](https://web.archive.org/web/20241206041317/https://testnet.exblo.app/)
 
 ### OpenZcash
-Zcash Dev Fundの公開透明性ダッシュボードです。ZCGおよびFPFの助成金会計、Lockbox、ガバナンス、支出を含みます。  
-[アクセス](https://openzcash.org/)
+Zcash開発基金の公開型透明性ダッシュボードです。ZCGとFPFの助成金会計、ロックボックス、ガバナンス、資金支出を掲載しています。  
+[見る](https://openzcash.org/)
 
-### Zcash Block Explorer
-Nighthawk Appsによる包括的なZcashブロックエクスプローラーです。  
-[アクセス](https://mainnet.zcashexplorer.app/)
+### Zcashブロックエクスプローラー
+Nighthawk Appsによる、包括的なZcashブロックエクスプローラーです。  
+[見る](https://mainnet.zcashexplorer.app/)
 
 ### Zcash.Space
-Unified Addressを調べるための、ブラウザベースのZcash Unified Addressパーサーです。  
-[アクセス](https://zcash.space/)
+統合アドレスを調べるための、ブラウザベースのZcash統合アドレスパーサーです。  
+[見る](https://zcash.space/)
 
 ### ZecMap
-Zcashを受け入れる企業および場所の世界地図です。  
-[アクセス](https://zecmap.com/)
+Zcashを受け付ける店舗や場所のグローバルマップです。  
+[見る](https://zecmap.com/)
 
 ### zecping
-Zcashのlightwalletdノード（node）のgRPC応答時間を確認するツールです。  
-[アクセス](https://github.com/zecrocks/zecping)
+ZcashのlightwalletdノードのgRPC応答時間を確認するツールです。  
+[見る](https://github.com/zecrocks/zecping)
 
 ### ZecStats
-リアルタイムのZcashネットワーク統計およびシールド化指標のためのダッシュボードです。  
-[アクセス](https://zecstats.com)
+Zcashネットワークのリアルタイム統計とシールド指標を表示するダッシュボードです。  
+[見る](https://zecstats.com)
 
 ### ZecZcash
-独立したZcashデータ、ツール、リサーチサイトです。エクスプローラー、市場および半減期（halving）ツール、ウォレットガイド、エコシステムニュースを含みます。ECCまたはZcash Foundationとは提携していません。  
-[アクセス](https://zeczcash.com/)
+独立したZcashのデータ、ツール、調査のサイトです。エクスプローラー、市場と半減期のツール、ウォレットガイド、エコシステムニュースを掲載しています。ECCおよびZcash Foundationとは提携していません。  
+[見る](https://zeczcash.com/)
 
 ### zecprice
-Zcashの市場価格パフォーマンスを追跡するデータ指標ツールです。  
-[アクセス](https://zecprice.com)
+Zcashの市場価格の推移を追跡するデータ・指標ツールです。  
+[見る](https://zecprice.com)
 
 ### Zlink
-Zcashエコシステムに関するリンク、ツール、情報を見つけるためのディレクトリです。  
-[アクセス](https://web.archive.org/web/20250309010146/https://zlink.click/)
+Zcashエコシステムに関するリンク、ツール、情報を探すためのディレクトリです。  
+[見る](https://web.archive.org/web/20250309010146/https://zlink.click/)
 
 ### Zecmarket
-Zcashエコシステムのプライバシー重視マーケットプレイスです。支払いは直接決済され、プラットフォームが資金を保有することはありません。  
-[アクセス](https://zecmarket.org/)
+Zcashエコシステムの、プライバシーを最優先するマーケットプレイスです。支払いは直接決済され、プラットフォームが資金を預かることはありません。  
+[見る](https://zecmarket.org/)
 
 ### Zecsite
-JavaScriptを使用せずに、Zcashのニュース、統計、教育コンテンツを集約するプライバシー重視の静的ウェブサイトです。  
-[アクセス](https://zecsite.org/netscape/en/index.html)  
+JavaScriptを使用せずにZcashのニュース、統計、教育コンテンツをまとめた、プライバシー重視の静的ウェブサイトです。  
+[見る](https://zecsite.org/netscape/en/index.html)  
 [フォーラム](https://free2z.cash/zCat/zpage/zecsite-static-javascript-free-website-generator-in-java-for-zcash-news)
 
 ### ZEC-OS
-さまざまなZcashエコシステムのツールと情報を1つのアプリケーションに統合した、レトロスタイルのデスクトップインターフェースです。ブロックチェーンエクスプローラー、メンプールビューア、ネットワーク統計、履歴チャート、シールドされたプール情報、マイニング（mining）ツール、Unified Addressデコーダー、計算機、ゲーム、ターミナル、その他のユーティリティを含みます。  
-[アクセス](https://www.zec-os.com/)
+さまざまなZcashエコシステムのツールと情報を1つのアプリケーションにまとめた、レトロ調のデスクトップインターフェースです。ブロックチェーンエクスプローラー、メンプールビューアー、ネットワーク統計、過去のチャート、シールドプール情報、マイニングツール、統合アドレスデコーダー、計算機、ゲーム、ターミナルなどのユーティリティを備えています。  
+[見る](https://www.zec-os.com/)
+
+### NU7対応状況ボード
+NU7後に送信できるZcashウォレット、ライブラリ、ブリッジ、スワップを、それぞれの項目に公開証拠を添えて確認できます。無料、鍵不要、読み取り専用で、Cryppitが提供しています。  
+[見る](https://cryppit.github.io/nu7-readiness/)
+
+### Shield Receipt
+ZECの出金トランザクションIDと通知されたアドレスを入力すると、公開型の領域に支払われたのか、シールドされて着金したのか、またどのプールに入ったのかを確認できます。無料、鍵不要、読み取り専用で、Cryppitが提供しています。  
+[見る](https://cryppit.github.io/shield-receipt/)
+
+### Where's My ZEC
+ZcashのトランザクションIDまたはアドレスを入力して、ZECの移動先を確認できます。THORChainのスワップと返金、NEARのOmniブリッジへの入金、アドレス宛てに送金できる取引所とウォレットを調べられます。無料、鍵不要、読み取り専用で、Cryppitが提供しています。  
+[見る](https://cryppit.github.io/wheres-my-zec/)
+
+### Zcash Refund Helper
+トランザクションハッシュから、NEARのOmniブリッジにあるZECまたはBTCの入金を検索し、ブリッジ独自の返金手順を確認できます。無料、鍵不要、読み取り専用で、署名を行うことはありません。Cryppitが提供しています。  
+[見る](https://cryppit.github.io/zec-refund-helper/)
 
 ---
 
 ## アイデンティティ、名前、ユーザー体験
 
 ### ZcashNames
-Zcashのシールドされたアドレスの人間が読める名前です（例：`alice.zec`はUnified Addressに解決されます）。  
-[アクセス](https://www.zcashnames.com/)
+Zcashのシールドされたアドレスに使える、人が読める名前です（例：`alice.zec`は統合アドレスに解決されます）。  
+[見る](https://www.zcashnames.com/)
 
 ### Zapp / JustZappIt
-ZECチャットを実世界の支払いに接続する、プライバシー重視のメッセンジャーです。  
-[アクセス](https://www.justzappit.xyz/)
+ZECのチャットを実世界の支払いにつなぐ、プライバシーを最優先するメッセンジャーです。  
+[見る](https://www.justzappit.xyz/)
 
 ### Zentat
-ウェブ閲覧中に法定通貨の価格をリアルタイムでZECに換算するブラウザ拡張機能です。  
-[アクセス](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
+ウェブを閲覧中に、法定通貨の価格をリアルタイムでZECに換算するブラウザー拡張機能です。  
+[見る](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
 
 ### Ztrash
-シールドされたZECで支払う使い捨てメール受信箱です。  
-[アクセス](https://ztrash.com/)
+シールドされたZECで支払う使い捨てメール受信ボックスです。  
+[見る](https://ztrash.com/)
 
 ### LiveZEC
-視聴者がストリーマーのセルフカストディ・ウォレットへ、シールドされたZECを直接送信できる、ストリーマー向けプライバシー重視のチッププラットフォームです。  
-[アクセス](https://zec.live/)
+視聴者がストリーマーのセルフカストディアルウォレットに、シールドされたZECを直接送れる、ストリーマー向けのプライバシー重視のチッププラットフォームです。  
+[見る](https://zec.live/)
 
 ### ZecLedger
-Zcash向けのプライバシー保護型財務追跡・会計ツールです。公開ネットワークデータのためのパブリックダッシュボードと、ビューイングキーを露出させずに使用するローカルのプライベート会計を組み合わせます。これにより、資金を安全かつプライベートに保ちながら、ユーザーは残高、トランザクション履歴、取得原価を追跡でき、将来的には予算編成および税務対応レポートも利用できるようになります。  
-[アクセス](https://zecledger-web.vercel.app/)
+Zcash向けの、プライバシーを保護する財務管理・会計ツールです。公開型ネットワークデータを表示するダッシュボードと、ビューイングキーを外部に公開せずに利用するローカルのプライベート会計機能を組み合わせています。これにより、資金の安全性とプライバシーを保ちながら、残高、トランザクション履歴、取得原価、将来的には予算管理や税務申告に使えるレポートを追跡できます。  
+[見る](https://zecledger-web.vercel.app/)
 
 ### ZcashMeによる認証
-シールドされたZcashトランザクションをログイン機構として使用する、プライバシー重視の認証システムです。ユーザーはQRコードをスキャンし、小額の認証トランザクションを送信します。リポジトリはアーカイブ済み（読み取り専用）のため、このプロジェクトは現在メンテナンスされていません。  
-[アクセス](https://github.com/zcashme/zns-login)
+シールドされたZcashトランザクションをログイン手段として利用する、プライバシー重視の認証システムです。ユーザーはQRコードをスキャンし、小額の認証トランザクションを送信します。リポジトリはアーカイブ済み（読み取り専用）のため、プロジェクトの保守は終了しています。  
+[見る](https://github.com/zcashme/zns-login)
 
 ---
 
-## Developer、テスト、インフラストラクチャ
+## 開発者、テスト、インフラ
 
 ### Ztreamer
-組み込みZakuraノードをバックエンドとする、高度に最適化されたオープンソースのZcashインデクサーおよびlightwalletプロトコル（CompactTxStreamer）実装です。1つのプロセス（ztreamerd）でノード、インデクサー、ウォレットサーバーを実行します。gRPCおよびZakura v2 P2Pをサポートします。ライトウォレット向けに高速な履歴インデックス作成と低レイテンシのサービス提供を実現します。  
-[アクセス](https://github.com/zcashlabs/ztreamer)  
+高度に最適化されたオープンソースのZcashインデクサーおよびライトウォレットプロトコル（CompactTxStreamer）実装で、組み込みのZakuraノードを基盤としています。ノード、インデクサー、ウォレットサーバーを1つのプロセス（ztreamerd）で実行し、gRPCとZakura v2 P2Pに対応します。ライトウォレット向けに、過去のデータを高速でインデックス化し、低レイテンシーで配信します。  
+[見る](https://github.com/zcashlabs/ztreamer)  
 [クレート](https://crates.io/crates/ztreamer-indexer)
 
 ### Ziggurat
-zcashdおよびZebra developer向けのネットワークテストスイートです。Zcashクローラーを含みます。  
-[アクセス](https://github.com/equilibriumco/ziggurat-zcash)
+zcashdおよびZebraの開発者向けネットワークテストスイートです。Zcashクローラーを備えています。  
+[見る](https://github.com/equilibriumco/ziggurat-zcash)
 
 ### ZecDev
-フォーセット（faucet）、Unified Addressフィクスチャ、lightwalletdまたはZainoを備えたZebra regtestネットワークを起動する、Linux優先のツールキットです。さらに、シールドされたエンドツーエンドフロー向けに再利用可能なGitHub Actionsを提供します。  
-[アクセス](https://github.com/zecdev)
+Linuxを最優先するツールキットです。フォーセット、統合アドレスのテスト用データ、lightwalletdまたはZainoを備えたZebraのregtestネットワークを起動し、シールドされたエンドツーエンドのフロー向けに再利用可能なGitHubアクションを提供します。  
+[見る](https://github.com/zecdev)
 
-### Zebra カバレッジ誘導ファジング・インフラストラクチャ
-不正な入力に対してZebraのパース、ネットワーキング、暗号コンポーネントを体系的にテストします。  
+### Zebraカバレッジガイド付きファジングインフラストラクチャ
+不正な入力を使って、Zebraの解析、ネットワーク、暗号関連のコンポーネントを体系的にテストします。  
 [フォーラム](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/234)
 
 ### FROST
-Zcashエコシステムでより広範な採用に向けて進められている、しきい値署名方式（FROST）の取り組みです。  
+Zcashエコシステムでの幅広い採用に向けて進められているしきい値署名方式（FROST）の取り組みです。  
 [論文](https://eprint.iacr.org/2020/852)
 
-### MonteZcret Benchmark
-Zcashブロックチェーンデータを同期するさまざまな方法を評価する、オープンソースのパフォーマンステストプロジェクトです。  
-[アクセス](https://github.com/openkoder/benchmarks_zcash/)
+### MonteZcretベンチマーク
+Zcashブロックチェーンデータを同期するさまざまな方法を評価する、オープンソースの性能テストプロジェクトです。  
+[見る](https://github.com/openkoder/benchmarks_zcash/)
 
 ### AppliedZcash
-シールドされたノート、メモ、鍵からアプリを構築するためのZcash developer向けパターンであり、ライブデモを備えています。  
-[アクセス](https://appliedzcash.com/)
+シールドされたノート、メモ、キーからアプリを構築するためのパターンを、ライブデモとともにZcash開発者向けに紹介します。  
+[見る](https://appliedzcash.com/)
+
+### RoZec
+Zcashテストネット上で量子耐性のK-of-Nカストディを実現する、オープンソース（Apache-2.0）のツールです。ZIP 48 Revision 1のしきい値ウォレット、ZIP 273件のポスト量子公開型支出、バックアップ訓練を含むK-of-N分割キーのバックアップ、公開されたZIPテストベクトルを検証するキットを備えています。テストネット上の支出はすべてリンク付きで公開されます。テストネット専用で、監査は受けていません。  
+[見る](https://jacknrose.co.uk/rozec)  
+[フォーラム](https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057)
+
+### zcash-tex-vectors
+ZIP 320件のTEXアドレステストベクトルです。メインネット、テストネット、regtest向けの有効・無効な入力、参照用コーデック、インテグレーター向けチェックリストを含みます。MITライセンスで、Cryppitが提供しています。  
+[見る](https://github.com/cryppit/zcash-tex-vectors)
 
 ---
 
-## Zcashを活用する広範なアプリケーション
+## Zcashを活用する幅広いアプリケーション
 
 ### aftok
-Zcash上に構築された、協同組合型のボトムアップな事業組織モデルです。  
-[アクセス](https://aftok.com)
+Zcashを基盤とする、協同組合型のボトムアップな事業組織モデルです。  
+[見る](https://aftok.com)
 
 ### ZK Global Credit
-選択的開示（selective disclosure）、決済対応、国境を越えたレピュテーション、シールドされたガバナンスのための、Zcashネイティブな信用および投票インフラストラクチャです。  
-[アクセス](https://zkglobalcredit.tech/)
+選択的開示、決済への対応、国境を越えた評判、シールドされたガバナンスを実現する、Zcashネイティブの信用・投票インフラストラクチャです。  
+[見る](https://zkglobalcredit.tech/)
 
 ### Free2Z
-Zcashによって支えられた、匿名コンテンツ作成およびプライベート寄付のためのツールです。  
-[アクセス](https://free2z.cash)
+Zcashを活用した、匿名コンテンツの作成とプライベートな寄付のためのツールです。  
+[見る](https://free2z.cash)
 
 ### Rhea Finance
-ブラウザウォレットおよびクロスチェーンDeFiアクセスを提供するZcashゲートウェイです。  
+ブラウザーウォレットとクロスチェーンDeFiへのアクセスを提供するZcashゲートウェイです。  
 [フォーラム](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073)
 
 ### BazaarSwap
-WalletConnectを通じてシールドされたZECをWeb3 DeFiにもたらす、ZcashネイティブDEXです。  
+Web3のDeFiにWalletConnectを介してシールドされたZECを取り入れる、Zcashネイティブの分散型取引所（DEX）です。  
 [フォーラム](https://forum.zcashcommunity.com/t/introducing-bazaarswap-bringing-zec-to-web3-defi/55479)
 
 ### DCRDEX
-ZcashをサポートするDecredの分散型取引所です。  
-[アクセス](https://dex.decred.org)
+Zcashに対応した、Decredの分散型取引所です。  
+[見る](https://dex.decred.org)
 
 ### Brave Wallet
-Zcashサポートを備えたブラウザウォレットです。  
-[アクセス](https://brave.com/wallet/)
+Zcashに対応したブラウザーウォレットです。  
+[見る](https://brave.com/wallet/)
 
 ### Nano-GPT
-Zcashを含む暗号資産での支払いをサポートしながら、複数の主要AIモデルへのアクセスを提供するAIプラットフォームです。  
-[アクセス](https://nano-gpt.com/conversation/new)
+Zcashを含む暗号資産での支払いに対応しながら、複数の主要なAIモデルを利用できるAIプラットフォームです。  
+[見る](https://nano-gpt.com/conversation/new)
 
 ### zk.poker
-エンドツーエンド暗号化、メンタルポーカー、Zcashプライバシーテクノロジーを組み合わせたピアツーピア・ポーカープラットフォームです。運営者がプレイヤーのカードを知る必要も、賭け金を直接保有する必要もないように設計されています。  
-[アクセス](https://zkbtc.org/)
+エンドツーエンド暗号化、メンタルポーカー、Zcashのプライバシー技術を組み合わせた、ピアツーピアのポーカープラットフォームです。運営者がプレイヤーの手札を知ったり、賭け金を直接預かったりする必要がないように設計されています。  
+[見る](https://zkbtc.org/)
 
 ### ZKöy
-同じ部屋にいるグループ向けの、人狼スタイルのパーティーゲームです。プレイヤーはスマートフォンから参加します。毎晩の選択と投票はZcash testnet上でシールドされたメモとして封印され、ゲーム終了時にはシード、ソルト、ビューイングキーが公開されるため、誰でもオンチェーン（on-chain）で結果を確認できます。  
-[アクセス](https://zkoy.fun)
+同じ部屋に集まったグループで遊ぶ、人狼スタイルのパーティーゲームです。プレイヤーはスマートフォンから参加します。毎晩の選択と投票はすべてZcashテストネット上でシールドされたメモとして封印され、ゲーム終了時にシード、ソルト、ビューイングキーが公開されるため、誰でもオンチェーンで結果を確認できます。  
+[見る](https://zkoy.fun)
 
 ---
 
-## 組織とラボ
+## 組織・ラボ
 
 ### Shielded Labs
-スイスを拠点とする、独立した寄付資金によるZcash支援組織です。Development Fundまたはブロック報酬による資金提供を一度も受けていない、エコシステム初の組織です。  
-[アクセス](https://shieldedlabs.net/)
+スイスを拠点とする、寄付で運営される独立したZcash支援組織です。開発基金やブロック報酬による資金提供を一度も受けていない、エコシステム初の組織です。  
+[見る](https://shieldedlabs.net/)
 
 ### Cypherpunk
-プライバシー、自己主権、サイファーパンクの価値観に尽力する企業です。デジタル生活を保護する必要がある個人向けのツールを構築しています。  
-[アクセス](https://cypherpunk.com/)
+プライバシー、自己主権、サイファーパンクの価値観に取り組む企業です。デジタルライフを守る必要がある個人向けのツールを構築しています。  
+[見る](https://cypherpunk.com/)

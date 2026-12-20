@@ -5,10 +5,10 @@
 
 # Fífi ojú inú wo àwọn àdírẹ́sì Zcash
 
-Tí o bá ń kọ́ nípa Zcash fún ìgbà àkọ́kọ́, o máa rí i lẹ́sẹ̀kẹsẹ̀ pé oríṣi méjì ló wà [awọn iṣowo](https://zechub.wiki/using-zcash/transactions) tí ó lè ṣẹlẹ̀: *àfihàn* àti *àbò*.
-Síwájú sí i, tí o bá ti ń tẹ̀lé àwọn ìdàgbàsókè tuntun nínú ètò-ẹ̀rọ Zcash, o lè ti kọ́ nípa rẹ̀ [Àwọn Àdírẹ́sì Ìṣọ̀kan](https://web.archive.org/web/20260823012524/https://electriccoin.co/blog/unified-addresses-in-zcash-explained/), or UA's.
-Nígbà tí àwọn ènìyàn nínú iṣẹ́ Zcash bá ń sọ̀rọ̀ nípa àwọn ìṣòwò *tí a dáàbò bò*, wọ́n túmọ̀ sí àwọn ìṣòwò tí ó ní àwọn àdírẹ́sì tí a fi àmì sí fún àwọn ìlànà igi tàbí ọgbà igi. 
-A ṣe àwọn UA láti so *èyíkéyìí* irú ìṣòwò tí a dáàbò bò tàbí tí ó hàn gbangba pọ̀ mọ́ àdírẹ́sì kan. Ìṣàpapọ̀ yìí ni kọ́kọ́rọ́ láti mú kí UX rọrùn síi ní ìlọsíwájú. Ète ìtọ́sọ́nà yìí ni láti fi àwọn àpẹẹrẹ ìrísí tó dájú kún òye UA.
+Tí o bá ń kọ́ nípa Zcash fún ìgbà àkọ́kọ́, o máa rí i lẹ́sẹ̀kẹsẹ̀ pé oríṣi méjì ló wà [Ìṣípò Owó](https://zechub.wiki/using-zcash/transactions) tí ó lè ṣẹlẹ̀: *Gbangba* àti *Tí a dáàbò bò*.
+Síwájú sí i, tí o bá ti ń tẹ̀lé àwọn ìdàgbàsókè tuntun nínú ètò-ẹ̀rọ Zcash, o lè ti kọ́ nípa rẹ̀ [Àwọn Àdírẹ́sì Ìṣọ̀kan](https://zips.z.cash/zip-0316), tàbí UA.
+Nígbà tí àwọn ènìyàn nínú iṣẹ́ Zcash bá ń sọ̀rọ̀ nípa àwọn Ìṣípò Owó *Tí a dáàbò bò*, wọ́n túmọ̀ sí àwọn Ìṣípò Owó tí ó ní àwọn Àdírẹ́sì tí a fi àmì sí fún àwọn ìlànà sapling tàbí orchard.
+A ṣe àwọn UA láti so *èyíkéyìí* irú Ìṣípò Owó Tí a dáàbò bò tàbí Gbangba pọ̀ mọ́ Àdírẹ́sì kan. Ìṣàpapọ̀ yìí ni kọ́kọ́rọ́ láti mú kí UX rọrùn síi ní ìlọsíwájú. Ète ìtọ́sọ́nà yìí ni láti fi àwọn àpẹẹrẹ ìrísí tó ṣe kedere kún òye UA.
 
 ## Awọn oriṣi awọn adirẹsi Zcash
 

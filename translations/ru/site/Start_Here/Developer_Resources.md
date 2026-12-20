@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Developer_Resources.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 
@@ -15,9 +15,9 @@
 |:--|:--|:--|
 | Полный узел | Zebra или Zakura | [The Zebra Book](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Кошелёк полного узла | Zallet, в бета-версии | [The Zallet Book](https://zcash.github.io/zallet/) |
-| Сервер лёгкого кошелька | Zaino или lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Серверы лёгкого кошелька | Несколько вариантов | [Lightwallet page](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Библиотеки кошельков | Крейты librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
-| Мобильные устройства | Android и iOS SDK | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
+| Мобильные устройства | Android и SDK для iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Спецификация | Спецификация протокола и ZIP | [zips.z.cash](https://zips.z.cash) |
 
 ## Узлы
@@ -34,7 +34,7 @@
 
 zcashd включал кошелёк вместе с узлом. Этот кошелёк больше не существует, и [Zallet](https://github.com/zcash/zallet) пришёл ему на смену. The Zallet Book описывает его как «кошелёк Zcash полного узла, написанный на Rust», который «создаётся в качестве замены кошельку zcashd».
 
-Перед тем как полагаться на него, прочитайте предупреждение о безопасности. Zallet находится в бета-версии, «не прошёл полного аудита», в нём «в любое время могут произойти обратно несовместимые изменения, требующие удалить и заново создать ваш кошелёк Zallet», и ещё не все методы zcashd RPC были перенесены.
+Перед тем как полагаться на него, прочитайте предупреждение о безопасности. Zallet находится в бета-версии, «не прошёл полной проверки», в нём «в любое время могут произойти обратно несовместимые изменения, требующие удалить и заново создать ваш кошелёк Zallet», и ещё не все методы zcashd RPC были перенесены.
 
 Если вы переносите существующую настройку, у ZecHub есть [руководство по миграции с zcashd на Zebra и Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) и [краткая справка по Zallet](/using-zcash/zallet-quick-reference-guide).
 
@@ -52,14 +52,14 @@ zcashd включал кошелёк вместе с узлом. Этот кош
 
 | Крейт | Для чего он нужен |
 |:--|:--|
-| zcash_client_backend | «API для создания экранированных лёгких клиентов Zcash», включая синхронизацию и формирование транзакций |
+| zcash_client_backend | «API для создания защищённых лёгких клиентов Zcash», включая синхронизацию и формирование транзакций |
 | zcash_client_sqlite | «Лёгкий клиент Zcash на основе SQLite», слой хранения для указанного выше |
 | zcash_keys | «Управление ключами и адресами Zcash» |
 | zcash_primitives | «Реализации примитивов Zcash на Rust» |
 | zcash_protocol | «Сетевые константы протокола Zcash и типы значений» |
-| orchard | «Протокол экранированных транзакций Orchard» |
+| orchard | «Протокол защищённых транзакций Orchard» |
 | sapling-crypto | «Криптографическая библиотека для Zcash Sapling» |
-| pczt | «Инструменты для работы с частично созданными транзакциями Zcash», используемые для аппаратного и многоплатформенного подписания |
+| pczt | «Инструменты для работы с частично созданными транзакциями Zcash», используемые для подписания на аппаратных кошельках и нескольких устройствах |
 | zip321 | URI запросов платежей, как определено в ZIP 321 |
 
 Для мобильных устройств [Android SDK](https://github.com/zcash/zcash-android-wallet-sdk) и [iOS SDK](https://github.com/zcash/zcash-swift-wallet-sdk) оборачивают эти библиотеки. Репозиторий iOS ранее назывался ZcashLightClientKit, поэтому в старых ссылках и статьях используется это имя.
@@ -74,23 +74,19 @@ zcashd включал кошелёк вместе с узлом. Этот кош
 
 ## Тестнет
 
-Тестнет — отдельная цепочка с монетами без стоимости, называемыми TAZ. И Zebra, и Zakura могут работать с ним, а [руководство по тестнету](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) описывает настройку узла.
+Тестнет — отдельная цепочка с монетами без стоимости, называемыми TAZ. И Zebra, и Zakura могут работать с ним, а [руководство по тестнету](https://zechub.wiki/using-zcash/testnet) описывает настройку узла.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) — работающий обозреватель блоков тестнета, с аналогом основной сети по адресу [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) — работающий обозреватель блоков тестнета от ZecBlock (ранее CipherScan), с аналогом основной сети по адресу [zecblock.com](https://zecblock.com/). Его [REST API](https://api.testnet.cipherscan.app/api/blocks) для тестнета и конечная точка lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) указаны в файле [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Получение TAZ — наиболее неудобная часть, поскольку краны, на которые ссылается старая документация, перестали отвечать. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) — управляемый сообществом кран, использующий «собственные узел, кошелёк и майнер», выплачивающий «экранированные z2z-капли» и защищающий получение средств «браузерным доказательством работы вместо поставщика капчи». Его исходный код доступен по лицензии MIT. Если он недоступен, спросите в Zcash R&D Discord, что рекомендует и сама документация Zcash.
-
-## Общая документация
-
-[Документация Zcash](https://zcash.readthedocs.io/en/latest/) по-прежнему остаётся наиболее полным единым источником, охватывающим концепции протокола, интеграцию и майнинг. Читайте её с осторожностью. Она привязана к версии zcashd, поэтому некоторые её части описывают узел, который больше не работает, хотя разделы о протоколе и лёгком клиенте остаются полезными. [Модель угроз приложения-кошелька Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html), размещённую там, стоит прочитать перед проектированием чего-либо, затрагивающего приватность пользователей.
-
-Если вы только знакомитесь с блокчейнами в целом, обычная рекомендация для изучения общих основ — [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook), которую можно полностью прочитать бесплатно. В ней не рассматриваются экранированные транзакции.
+См. страницу «Краны», чтобы получить TAZ: [здесь](https://zechub.wiki/using-zcash/faucets)
 
 ## Другие инструменты, упомянутые разработчиками
 
 [Arti](https://docs.rs/arti/latest/arti/) — реализация Tor на Rust, используемая zcash_client_backend для маршрутизации трафика кошелька. [Tailscale](https://github.com/tailscale/tailscale) часто упоминается для подключения к узлу, который вы запускаете самостоятельно. [warp2](https://github.com/hhanh00/warp2) — быстрая реализация синхронизации от Hanh, хотя она не обновлялась с 2023 года.
 
-Если вы разрабатываете с помощью агента для программирования на основе ИИ, [Zcash Agent Skills](/guides/zcash-agent-skills) содержит сведения о Zcash Labs' zcash-skills: заметки о текущем стеке (Zakura, Ironwood, лёгкие клиенты, zcash.js), которые агент читает перед написанием кода. Сверьте указанные в них проверенные даты со страницами обновлений сети.
+Если вы разрабатываете с помощью агента для программирования на основе ИИ, [Zcash Agent Skills](/guides/zcash-agent-skills) содержит сведения о zcash-skills от Zcash Labs: заметки о текущем стеке (Zakura, Ironwood, лёгкие клиенты, zcash.js), которые агент читает перед написанием кода. Сверьте указанные в них даты проверки со страницами обновлений сети.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) содержит ZIP 320 тестовых векторов адресов TEX, включая некорректные входные данные, которые парсеры обрабатывают неправильно, а также эталонный кодек (MIT).
 
 ## Сообщество и события
 
@@ -106,4 +102,4 @@ zcashd включал кошелёк вместе с узлом. Этот кош
 
 Если у вас есть ресурс, который стоит добавить, или вы заметили здесь устаревшую информацию, откройте issue или pull request. У команд не всегда есть возможность поддерживать всё в актуальном состоянии, и информация о том, с чем вы столкнулись, помогает направлять разработку руководств.
 
-**Последнее обновление:** август 2026
+**Последнее обновление:** декабрь 2026 года

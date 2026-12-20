@@ -1,137 +1,151 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Heartwood.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
 </a>
 
 # Heartwood
 
-> Heartwood, 16 Temmuz 2020 UTC tarihinde Zcash ana ağında 903.000 numaralı blokta devreye girdi.
+Heartwood, 16 Temmuz 2020 UTC tarihinde 903.000 numaralı blokta Zcash ana ağında etkinleştirildi.
 
-Öğrenecekleriniz: Heartwood madencilerin blok ödüllerini doğrudan korumalı adreslere almasını nasıl sağladı ve Zcash'ın iş kanıtının hafif istemciler tarafından doğrulanabilir olmasını nasıl mümkün kıldı.
+> **Tarihsel kayıt.** Bu sayfa, Heartwood'ı 16 Temmuz 2020'de etkinleştirildiği hâliyle açıklar. Daha sonraki ağ yükseltmeleri bu kuralları değiştirmiş olabilir. Güncel durum için [Ağ Yükseltmeleri](/start-here/network-upgrades) sayfasına bakın.
 
-Heartwood, bir Zcash [ağ yükseltmesi](../start-here/network-upgrades), dağıtımı [ZIP 250](https://zips.z.cash/zip-0250) ile tanımlanan bir konsensüs kuralları hard fork'udur. İki özellik değişikliğini bir araya getirdi: [ZIP 213](https://zips.z.cash/zip-0213) (Korumalı Coinbase) ve [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood, Zcash'ın dördüncü büyük ağ yükseltmesiydi ve hem [Electric Coin Company](../zcash-organizations/electric-coin-company) hem de [Zcash Foundation](../zcash-organizations/zcash-foundation) tarafından ortaklaşa desteklendi. Her Zcash yükseltmesinde olduğu gibi, yeni bir konsensüs dal kimliği belirledi. Bu etiket, iki yönlü tekrar oynatma koruması sağlar; böylece yeni kurallar altında oluşturulan bir işlem eski Zincir üzerinde tekrar oynatılamaz, bunun tersi de geçerlidir.
+Heartwood, bir Zcash [ağ yükseltmesidir](../start-here/network-upgrades); dağıtımı [ZIP 250](https://zips.z.cash/zip-0250) ile tanımlanan, konsensüs kurallarında yapılan bir hard fork'tur. İki özellik değişikliğini bir araya getirdi: [ZIP 213](https://zips.z.cash/zip-0213) (Korumalı Coinbase) ve [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood, Zcash'ın dördüncü büyük ağ yükseltmesiydi ve hem [Electric Coin Company](../zcash-organizations/electric-coin-company) hem de [Zcash Foundation](../zcash-organizations/zcash-foundation) tarafından desteklendi. Her Zcash yükseltmesi gibi, yeni bir konsensüs dalı kimliği belirledi. Bu kimlik, iki yönlü tekrar oynatma koruması sağlayan bir etikettir; böylece yeni kurallar altında oluşturulan bir işlem eski Zincir'de, eski kurallar altında oluşturulan bir işlem de yeni Zincir'de tekrar oynatılamaz.
 
-Heartwood sabit bir saat zamanında değil, belirli bir blok yüksekliğinde (903.000) etkinleşir; bu nedenle gösterge panelinde gördüğünüz tam dakika konuma göre biraz farklılık gösterebilir. Blok da an da aynıdır.
+Heartwood, sabit bir saat zamanında değil, belirli bir blok yüksekliğinde (903.000) etkinleştirildi.
 
-Bunun önemi. Madenciler, bir bloğu her kazdıklarında yeni basılmış ZEC kazanır. Heartwood öncesinde bu gelir, herkese açık olan şeffaf bir adrese gitmek zorundaydı. Herkes bir madencinin ne kadar kazandığını ve coin'lerin daha sonra nereye gittiğini takip edebilirdi. Heartwood bu ödülün doğrudan korumalı bir adrese gitmesini sağladı; böylece madencinin ödemesi gizli kalabilir. Ayrıca hafif cüzdanların ve diğer Zincirlerin tüm Zincir'i indirmeden Zcash'ın iş kanıtını doğrulamasını mümkün kıldı.
+## Özet
+
+| | |
+|---|---|
+| **Etkinleştirilme** | Ana ağda 903.000 numaralı blok, 16 Temmuz 2020 (UTC) |
+| **Dağıtım belgesi** | [ZIP 250](https://zips.z.cash/zip-0250) |
+| **Konsensüs dalı kimliği** | f5b9230b |
+| **Korumalı coinbase** | [ZIP 213](https://zips.z.cash/zip-0213): Madencilere Sapling çıktılarıyla ödeme yapılabilir. Adres ve tutar herkese açıktır. |
+| **FlyClient** | [ZIP 221](https://zips.z.cash/zip-0221): Blok başlıkları, hafif istemci kanıtlarını küçültmek için bir Merkle Dağ Silsilesi'ne kriptografik taahhütte bulunur |
+| **Destekleyenler** | Electric Coin Company ve Zcash Foundation |
+| **Şeffaf coinbase** | Hâlâ kullanılabilir; dolayısıyla korumalı ödeme isteğe bağlıdır |
+
+## Neden önemli?
+
+Madenciler, bir bloğu her kazdıklarında yeni basılmış ZEC kazanır. Heartwood öncesinde bu gelir, herkese açık olan şeffaf bir adrese gönderilmek zorundaydı. Herkes bir madencinin ne kadar kazandığını ve paraların daha sonra nereye gittiğini izleyebilirdi. Heartwood, bu ödülün bunun yerine korumalı bir Sapling adresine gönderilmesini sağladı. Ödülün kendisi gizli değildir: ZIP 213, adresin ve tutarın herkese açık olmasını gerektirir. Korumayla değişen şey, ödül daha sonra harcandığında ne zaman hareket ettiğinin açığa çıkmamasıdır. Heartwood ayrıca blok başlıklarını, hafif istemcilere çok daha küçük kanıtlarla iş kanıtını doğrulama olanağı veren FlyClient'ı destekleyecek şekilde değiştirdi.
 
 ## Korumalı coinbase
 
-Coinbase işlemi, blok ödülünü dağıtan özel işlemdir. Heartwood öncesinde çıktılarının şeffaf olması gerekiyordu; bu nedenle madencinin yeni basılmış ZEC'i her zaman halka açık bir adreste hayata başlıyordu. Heartwood, konsensüs kurallarını değiştirdi; ZIP 213'ün ifadesiyle coinbase işlemleri artık Sapling çıktıları içerebilir. Başka bir deyişle, madenciler artık ödülleri doğrudan korumalı Sapling adreslerine alabilir. Şeffaf coinbase çıktıları desteklenmeye devam eder; dolayısıyla bu, zorunlu bir değişiklik değil, yeni bir seçenektir.
+Coinbase işlemi, blok ödülünü ödeyen özel işlemdir. Heartwood öncesinde bu işlemin çıktılarının şeffaf olması gerekiyordu; dolayısıyla madencinin yeni basılmış ZEC'i her zaman herkese açık bir adreste başlıyordu. Heartwood, konsensüs kurallarını değiştirerek ZIP 213'ün ifadesiyle coinbase işlemlerinin Sapling çıktıları içermesine izin verdi. Daha açık bir ifadeyle, madenciler artık ödüllerini doğrudan korumalı Sapling adreslerine alabilir. Şeffaf coinbase çıktıları hâlâ desteklenmektedir; bu nedenle bu, zorunlu bir değişiklik değil, yeni bir seçenektir. Ancak yeni çıktılar gizli değildir: ZIP 213, bunların sabit bir giden görüntüleme anahtarıyla geri alınabilmesini gerektirir. Bu nedenle hedef adresleri ve tutarları herkese açıktır ve madenciler memo alanına kimlik belirten metinler ekleyebilir. Yalnızca ödülün daha sonra harcanması bağlantısız kalır. NU5 sonrasında Orchard adresleri coinbase işlemlerinde de kullanılabilir hâle geldi.
 
-![Heartwood'dan önce madencinin blok ödülü şeffaf bir genel adrese gitmek zorundaydı. Heartwood'dan sonra coinbase işlemleri Sapling çıktıları içerebilir; böylece ödül doğrudan korumalı bir adrese gidebilir](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
+![Before Heartwood a miner's block reward had to go to a transparent public address. After Heartwood coinbase transactions may contain Sapling outputs, so the reward can go straight to a shielded address](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
 
-## Önce neden Sapling
+## Neden önce Sapling
 
-Korumalı coinbase özellikle Sapling çıktılarını hedefler ve bunun bir nedeni vardır. ZIP 213, Sapling yükseltmesinin mimari değişiklikler ve performans iyileştirmeleri getirerek fonların doğrudan coinbase işleminde korumalı hâle getirilmesini mümkün kıldığını açıklar. İlk Sprout korumalı havuzu, coinbase içinde doğrudan korumalı hâle getirmek için fazla kaynak gerektiriyordu. Sapling'ın daha verimli kanıtlama sistemi ve note biçimi bunu uygulanabilir kıldı. Sapling, korumalı coinbase çıktılarını yasaklayan eski kuralı Sapling çıktılarını da kapsayacak şekilde genişletmişti; Heartwood ise bu çıktılara izin vermek için kuralı gevşetiyor. Bu, Zcash yükseltmelerinin birbirinin üzerine nasıl inşa edildiğine iyi bir örnektir: Bir yükseltmenin altyapısı, bir sonraki yükseltmenin temelini oluşturur.
+Korumalı coinbase özellikle Sapling çıktılarını hedefler ve bunun bir nedeni vardır. ZIP 213, Sapling yükseltmesinin mimari değişiklikler ve performans iyileştirmeleri getirerek fonların doğrudan coinbase işleminde korunmasını mümkün kıldığını açıklar. Uygulamaları basit tutmak ve korumalı işlemler yoğun kaynak gerektirdiği için coinbase'i korumak daha önce mümkün değildi. Sapling'ın performans iyileştirmeleri bunu uygulanabilir kıldı. Sapling, korumalı coinbase çıktılarını yasaklayan eski kuralı Sapling çıktılarını da kapsayacak şekilde genişletmişti; Heartwood ise bu kuralı gevşeterek söz konusu çıktılara izin veriyor. Bu, Zcash yükseltmelerinin birbirinin üzerine nasıl inşa edildiğine iyi bir örnektir: Bir yükseltmenin altyapısı, bir sonrakinin temelini oluşturur.
 
 ## FlyClient
 
-Heartwood, blok başlığının taahhüt ettiği bilgileri de değiştirdi. Daha önce hashFinalSaplingRoot olarak adlandırılan başlık alanının işlevi değiştirildi ve adı hashLightClientRoot olarak değiştirildi. Artık önceki blokların zaman damgaları, zorluk hedefleri, Sapling kökleri, birikmiş iş miktarı ve işlem sayıları gibi başlık verileri ve meta verileri üzerinden oluşturulan, sürekli güncellenen bir Merkle Dağ Silsilesi'nin (MMR) köküne taahhüt ediyor. Bu taahhüt, hafif bir istemcinin veya harici bir Zincir'in, Zincir'in uzunluğuyla yalnızca logaritmik olarak büyüyen küçük bir kanıt kullanarak Zcash'ın iş kanıtını doğrulamasını sağlar. Bunun getirisi, daha iyi hafif istemci cüzdanları ve üçüncü taraflarla zincirler arası entegrasyonun kolaylaşmasıdır; çünkü bir istemcinin artık Zincir'in arkasındaki işi doğrulamak için her bloğu indirmesi gerekmez.
+Heartwood, blok başlığının neye kriptografik taahhütte bulunduğunu da değiştirdi. Daha önce hashFinalSaplingRoot olarak adlandırılan başlık alanı yeniden amaçlandırıldı ve hashLightClientRoot olarak yeniden adlandırıldı. Bu alan artık önceki ağ yükseltmesinin etkinleştirilmesinden bu yana oluşturulan blokların başlık verileri ve meta verileri (zaman damgaları, zorluk hedefleri, Sapling kökleri, birikmiş iş ve işlem sayıları gibi) üzerine kurulu, devamlı güncellenen bir yapı olan Merkle Dağ Silsilesi'nin köküne kriptografik taahhütte bulunuyor. ZIP 221, bunun hafif bir istemcinin ihtiyaç duyduğu başlık sayısını Zincir'in uzunluğuna göre doğrusal bir düzeyden logaritmik bir düzeye indirdiğini ve doğrulamanın yüksek olasılıkla doğru olduğunu belirtir. Ayrıca daha küçük kanıtların diğer Zincir'lerde Zcash SPV kanıtlarını mümkün kılabileceğini de not eder. NU5 daha sonra bu alanı hashBlockCommitments olarak yeniden adlandırdı (ZIP 244).
 
-![FlyClient akışı: her bloğun başlık verileri bir Merkle Mountain Range köküne (hashLightClientRoot) taahhüt edilir; bu, hafif istemcinin iş kanıtını küçük, logaritmik boyutlu bir kanıtla doğrulamasını sağlar](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
+![FlyClient flow: each block's header data is committed into a Merkle Mountain Range root (hashLightClientRoot), which lets a light client verify proof-of-work with a small logarithmic-size proof](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
 
-## Heartwood nereye oturuyor
+## Heartwood nerede yer alıyor?
 
-Heartwood, Zcash yükseltmelerinden oluşan bir dizinin adımlarından biridir; her yükseltme, bir sonrakinin dayandığı bir parçayı ekler. Overwinter ve Sapling 2018'de, Blossom 2019'da, Heartwood ise 2020'de 903.000 numaralı blokta devreye girdi. Canopy, 2020'nin ilerleyen dönemlerinde 1.046.400 numaralı blokta bunları izledi. Sapling, Heartwood için bu Zincir'in kilit halkasıdır: Verimli korumalı işlem mekanizması, korumalı coinbase'i mümkün kılan teknik ön koşuldu.
+Heartwood, her biri bir sonrakinin dayandığı bir parçayı ekleyen Zcash yükseltmeleri dizisinin bir adımıdır. Overwinter ve Sapling 2018'de, Blossom 2019'da, Heartwood ise 2020'de 903.000 numaralı blokta geldi. Canopy, 2020'nin ilerleyen dönemlerinde 1.046.400 numaralı blokta etkinleştirildi. Sapling, Heartwood açısından bu Zincir'deki kilit halkadır: Performans iyileştirmeleri, ZIP 213'ün korumalı coinbase'i mümkün kıldığını belirtmesinin nedenidir.
 
-![Zcash yükseltmeleri zaman çizelgesi: 2018'de Overwinter ve Sapling, 2019'da Blossom ve 2020'de Heartwood](/content-images/heartwood-timeline-99bc79b6e9.webp)
-
-## Kısaca
-
-- Heartwood, 16 Temmuz 2020 UTC tarihinde ana ağın 903.000 numaralı bloğunda etkinleşti. ZIP 250 ile dağıtıldı ve iki yönlü tekrar oynatma koruması için yeni bir konsensüs dal kimliği belirlendi.
-- ZIP 213 (Korumalı Coinbase): Coinbase işlemleri Sapling çıktıları içerebilir; böylece madenciler blok ödüllerini doğrudan korumalı bir adrese alabilir.
-- ZIP 221 (FlyClient): Başlığın hashLightClientRoot alanı artık bir Merkle Dağ Silsilesi'ne taahhüt ediyor; böylece hafif istemciler, yalnızca logaritmik olarak büyüyen kanıtlarla iş kanıtını doğrulayabiliyor.
-- Şeffaf coinbase çıktıları tamamen desteklenmeye devam eder; korumalı coinbase bir zorunluluk değil, yeni bir seçenektir.
-- Etkinleşme belirli bir blok yüksekliğinde olur, saat zamanında değil; bu nedenle gösterge panelleri ve saat dilimleri arasındaki tam dakika farklılık gösterir.
+![Timeline of Zcash upgrades: Overwinter and Sapling in 2018, Blossom in 2019, and Heartwood in 2020](/content-images/heartwood-timeline-99bc79b6e9.webp)
 
 ## Temel Açıklama
 
-Heartwood öncesinde, madencinin yeni basılmış ZEC'i şeffaf bir adreste hayata başlamak zorundaydı; böylece herkes madencinin gelirini görebiliyor ve nereye gittiğini izleyebiliyordu. ZIP 213, konsensüs kuralını gevşeterek coinbase işleminin Sapling çıktıları ödemesine izin verdi ve madencinin ödemesini var olduğu ilk andan itibaren gizli tuttu. Özellikle Sapling'i hedefler; çünkü Sapling'ın verimli kanıtlama sistemi, coinbase içinde korumalı hâle getirmeyi uygulanabilir kıldı. Sprout'ın ağır kanıtları ise burada kullanılamıyordu.
+Heartwood öncesinde madencinin yeni basılmış ZEC'i şeffaf bir adreste başlamak zorundaydı; böylece herkes madencinin gelirini izleyebilir ve bu gelirin nereye gittiğini takip edebilirdi. ZIP 213, konsensüs kuralını gevşeterek coinbase işleminin Sapling çıktılarına ödeme yapmasına izin verdi. Böylece madencinin kazancı, var olduğu ilk andan itibaren gizli kalabiliyor. Özellikle Sapling'ı hedefliyor; çünkü Sapling'ın verimli kanıtlama yöntemi, coinbase işlemi içinde korumayı uygulanabilir kıldı. Sprout'ın ağır kanıtları ise bu noktada uygulanabilir değildi.
 
-ZIP 221, başlık alanı hashFinalSaplingRoot'un işlevini değiştirerek hashLightClientRoot adını verdi. Artık önceki blokların başlık verileri (zaman damgaları, zorluk hedefleri, Sapling kökleri, birikmiş iş miktarı ve işlem sayıları) üzerinden oluşturulan bir Merkle Dağ Silsilesi'ne taahhüt ediyor. Böylece hafif bir istemci veya başka bir Zincir, her bloğu indirmek yerine küçük bir kanıtla Zcash'ın iş kanıtını doğrulayabilir.
+ZIP 221, hashFinalSaplingRoot başlık alanını hashLightClientRoot olarak yeniden amaçlandırdı. Bu alan artık önceki blokların başlık verileri (zaman damgaları, zorluk hedefleri, Sapling kökleri, birikmiş iş ve işlem sayıları) üzerine kurulu bir Merkle Dağ Silsilesi'ne kriptografik taahhütte bulunuyor. Böylece hafif bir istemci veya başka bir Zincir, her bloğu indirmek yerine küçük bir kanıtla Zcash'ın iş kanıtını doğrulayabilir.
 
 ## Görsel benzetme
 
-Önce: Her madencinin maaş günü halka açık bir duyuru panosuna asılıyordu; tutarı ve izlediği yol herkes tarafından okunabiliyordu. Sonra: Maaş, mühürlü bir zarf içinde gelebilir. Ayrıca her yeni blok artık kendisinden önceki tüm blokları özetleyen kompakt bir mum mühür taşıyor; böylece bir yabancı, her sayfayı okumak yerine tek bakışta tüm iş Zincirini doğrulayabiliyor.
+Önce: Her madencinin maaş günü herkese açık bir ilan panosuna asılıyordu; tutarı ve izlediği yol herkes tarafından okunabiliyordu. Sonra: Maaş, mühürlü bir zarfın içinde gelebilir. Ayrıca her yeni blok artık kendisinden önceki tüm blokları özetleyen kompakt bir mum mühür taşıyor; böylece bir yabancı her sayfayı okumak yerine tüm iş Zinciri'ni bir bakışta doğrulayabiliyor.
 
-## Derinlemesine inceleme
+## Derinlemesine İnceleme
 
-Kural değişikliğinin bir geçmişi vardı: Sapling, korumalı coinbase'e yönelik ilk yasağı Sapling çıktılarını da kapsayacak şekilde genişletmişti; Heartwood ise bu çıktılara izin vermek için kısıtlamayı kaldırdı. Bu, bir yükseltmenin altyapısının bir sonrakinin temelini oluşturmasına iyi bir örnektir. MMR taahhüdü, hafif cüzdanlar ve zincirler arası entegrasyon için fayda sağlar; bu alanlarda Zcash'ın işini doğrulamak daha önce tüm Zincir'in indirilmesini gerektiriyordu. Etkinleştirme sırasında eklenen konsensüs dal kimliği, iki yönlü tekrar oynatma koruması sağlar: Yeni kurallar altında oluşturulan bir işlem eski Zincir üzerinde tekrar oynatılamaz, bunun tersi de geçerlidir.
+Kural değişikliğinin bir geçmişi vardı: Sapling, korumalı coinbase'e yönelik ilk yasağı Sapling çıktılarını da kapsayacak şekilde genişletmişti; Heartwood ise bu kısıtlamayı kaldırarak söz konusu çıktılara izin verdi. Bu, bir yükseltmenin altyapısının bir sonraki yükseltmenin temeline dönüşmesine iyi bir örnektir. MMR taahhüdü, hafif cüzdanlar ve Zincirler arası entegrasyon açısından fayda sağlar; buralarda Zcash'ın işini doğrulamak daha önce tüm Zincir'in indirilmesini gerektiriyordu. Etkinleştirme sırasında eklenen konsensüs dalı kimliği, iki yönlü tekrar oynatma koruması sağlar: Yeni kurallar altında oluşturulan bir işlem eski Zincir'de, eski kurallar altında oluşturulan bir işlem de yeni Zincir'de tekrar oynatılamaz.
 
-## Yaygın Hatalar
+## Sık Yapılan Hatalar
 
-- **Korumalı coinbase'in zorunlu hâle geldiğini düşünmek.** Şeffaf coinbase çıktıları hâlâ geçerlidir; seçimi madenciler yapar.
-- **Sprout'in korumalı coinbase alabileceğini varsaymak.** Yalnızca Sapling çıktılarına izin verilir; Sprout'ın kanıtlama sistemi çok fazla kaynak gerektiriyordu.
-- **FlyClient'in tam düğümlere olan ihtiyacı ortadan kaldırdığını sanmak.** Hafif istemcilere ve zincirler arası doğrulayıcılara hizmet eder; tam düğümler ağı sabitlemeye devam eder.
-- **Sabit bir etkinleşme saati aramak.** Etkinleşme 903.000 numaralı blokta tanımlanmıştı; bu nedenle duvar saatindeki dakika değişiklik gösterir.
-- **hashLightClientRoot'u eski hashFinalSaplingRoot ile karıştırmak.** Aynı alanın işlevi değiştirilip adı yenilendi.
+- **Korumalı coinbase'in zorunlu hâle geldiğini düşünmek.** Şeffaf coinbase çıktıları hâlâ geçerlidir; seçim madencilere aittir.
+- **Sprout'ın korumalı coinbase alabileceğini varsaymak.** Yalnızca Sapling çıktılarına izin verilir; Sprout'ın kanıtlama yöntemi çok fazla kaynak gerektiriyordu.
+- **FlyClient'ın tam düğümlere olan ihtiyacı ortadan kaldırdığını sanmak.** Hafif istemcilere ve Zincirler arası doğrulayıcılara hizmet eder; tam düğümler hâlâ ağı sabitler.
+- **Sabit bir etkinleştirme saati aramak.** Etkinleştirme 903.000 numaralı blokta tanımlanmıştı; bu nedenle saat ve dakika değişebilir.
+- **hashLightClientRoot ile eski hashFinalSaplingRoot'u karıştırmak.** Aynı alan yeniden amaçlandırılıp yeniden adlandırıldı.
+
 
 ## Sözlük
 
-| Terim | Sade dille anlamı |
+| Terim | Basit açıklama |
 |---|---|
-| Ağ yükseltmesi (NU) | Zcash'ın belirli bir blok yüksekliğinde etkinleşen konsensüs kurallarında yapılan eşgüdümlü değişiklik |
-| Coinbase işlemi | Her blokta blok ödülünü dağıtan özel işlem |
-| Korumalı Sapling adresi | Sapling yükseltmesiyle tanıtılan özel bir Zcash adres türü |
+| Ağ yükseltmesi (NU) | Zcash konsensüs kurallarında yapılan ve belirli bir blok yüksekliğinde etkinleştirilen eşgüdümlü bir değişiklik |
+| Coinbase işlemi | Her blokta blok ödülünü ödeyen özel işlem |
+| Korumalı Sapling adresi | Sapling yükseltmesiyle sunulan özel bir Zcash adres türü |
 | Korumalı coinbase | Blok ödüllerinin korumalı Sapling adreslerine ödenmesini sağlayan Heartwood değişikliği |
-| FlyClient | Hafif istemcilerin küçük kanıtlarla iş kanıtını doğrulamasını sağlayan yöntem |
-| Merkle Dağ Silsilesi (MMR) | Blok başlığının taahhüt ettiği, geçmiş blokların sürekli güncellenen özeti |
-| Konsensüs dal kimliği | Bir işlemin hangi yükseltmenin kurallarına tabi olduğunu belirten ve tekrar oynatma koruması için kullanılan etiket |
+| FlyClient | Hafif istemcilerin iş kanıtını küçük kanıtlarla doğrulamasını sağlayan yöntem |
+| Merkle Dağ Silsilesi (MMR) | Blok başlığının kriptografik taahhütte bulunduğu, geçmiş blokların devamlı güncellenen özeti |
+| Konsensüs dalı kimliği | Bir işlemin hangi yükseltmenin kurallarını izlediğini belirten ve tekrar oynatma koruması için kullanılan etiket |
 
-## SSS
+## Sık sorulan sorular
 
-Heartwood ZEC'imi veya gizliliğimi etkiler mi? Hayır. Heartwood mevcut fonlarınıza dokunmadı. Madencilerin ödülleri korumalı adreslere alabilmesi için bir seçenek ekledi ve hafif istemci desteğini iyileştirdi. Bakiyeleriniz ve korumalı işlemleriniz etkilenmez.
+<FaqItem q="Heartwood, ZEC cüzdanımı veya gizliliğimi değiştirir mi?">
 
-Korumalı coinbase nedir? Coinbase, blok ödülünü ödeyen işlemdir. Heartwood, bu ödülün şeffaf bir adres yerine korumalı bir Sapling adresine gitmesini sağlar; böylece madencinin geliri gizli kalabilir.
+Hayır. Heartwood, mevcut fonlarınıza dokunmadı. Madencilerin ödülleri korumalı adreslere alabilmesi için bir seçenek ekledi ve hafif istemcilere yönelik desteği iyileştirdi. Kendi bakiyeleriniz ve korumalı işlemleriniz etkilenmez.
 
-Madenciler artık ödülleri korumalı olarak almak zorunda mı? Hayır. Korumalı coinbase isteğe bağlıdır. Şeffaf coinbase çıktıları desteklenmeye devam eder; madenciler ikisinden birini seçebilir.
+</FaqItem>
 
-Korumalı coinbase neden eski Sprout havuzu yerine Sapling kullanıyor? Çünkü Sapling'ın daha verimli tasarımı, doğrudan coinbase içinde korumalı hâle getirmeyi uygulanabilir kıldı. Önceki Sprout havuzu bunu yapmak için çok fazla kaynak gerektiriyordu.
+<FaqItem q="Korumalı coinbase nedir?">
 
-Hafif istemciler için ne değişti? Blok başlığı artık hashLightClientRoot alanı üzerinden geçmiş bloklar hakkındaki bir Merkle Dağ Silsilesi'ne taahhüt ediyor. Bu sayede hafif istemciler ve diğer Zincirler, tüm Zincir'i indirmek yerine küçük ve boyutu logaritmik olarak büyüyen kanıtlarla Zcash'ın iş kanıtını doğrulayabilir.
+Coinbase, blok ödülünü ödeyen işlemdir. Heartwood, bu ödülün şeffaf bir adres yerine korumalı bir Sapling adresine gönderilmesini sağlar. Çıktının adresi ve tutarı herkese açıktır.
 
-## Anlayıp anlamadığınızı sınayın
+</FaqItem>
 
-Heartwood öncesinde madenciye ödenen blok ödülü neden herkese açık görünüyordu ve Heartwood neyi değiştirdi?
+<FaqItem q="Madenciler artık ödüllerini korumalı olarak mı almak zorunda?">
 
-<details>
-<summary>Yanıt</summary>
+Hayır. Korumalı coinbase isteğe bağlıdır. Şeffaf coinbase çıktıları desteklenmeye devam eder; dolayısıyla madenciler ikisinden birini seçebilir.
 
-Coinbase çıktılarının şeffaf olması gerekiyordu; bu nedenle madencinin yeni basılmış ödülü her zaman herkesin inceleyebileceği halka açık, şeffaf bir adrese gidiyordu. Heartwood, konsensüs kurallarını değiştirerek (ZIP 213) coinbase işlemlerinin Sapling çıktıları içermesine izin verdi; böylece madenciler ödüllerini doğrudan korumalı adreslere alabilir.
-</details>
+</FaqItem>
 
-### Kaynaklar
+<FaqItem q="Korumalı coinbase neden Sapling kullanıyor da eski Sprout havuzunu kullanmıyor?">
 
-[ZIP 250: Heartwood Ağ Yükseltmesinin Dağıtımı](https://zips.z.cash/zip-0250)
+Çünkü Sapling'ın performans iyileştirmeleri bunu uygulanabilir kıldı. Önceki yükseltmeyi basit tutmak için korumalı coinbase'e yönelik önceki yasak Sapling çıktılarını da kapsayacak şekilde genişletilmişti; Heartwood ise bu yasağı kaldırdı.
 
-[ZIP 213: Korumalı Coinbase](https://zips.z.cash/zip-0213)
+</FaqItem>
 
-[ZIP 221: FlyClient - Konsensüs Katmanı Değişiklikleri](https://zips.z.cash/zip-0221)
+<FaqItem q="Hafif istemciler için ne değişti?">
 
-[Heartwood ağ yükseltmesi](https://z.cash/upgrade/heartwood/)
+Blok başlığı artık hashLightClientRoot alanı üzerinden geçmiş blokların oluşturduğu bir Merkle Dağ Silsilesi'ne kriptografik taahhütte bulunuyor. Böylece hafif istemciler ve diğer Zincir'ler, her başlığı indirmek yerine logaritmik boyutlu kanıtlarla Zcash'ın iş kanıtını doğrulayabilir.
 
-### Ayrıca bkz.
+</FaqItem>
 
-[Zcash Ağ Yükseltmeleri](../start-here/network-upgrades)
+## Anladıklarınızı kontrol edin
 
-[Korumalı Havuzlar](../using-zcash/shielded-pools)
+**Heartwood öncesinde bir madenciye ödenen blok ödülü neden herkese açık görünüyordu ve Heartwood neyi değiştirdi?**
 
-[Cüzdanlar](../using-zcash/wallets)
+Coinbase çıktılarının şeffaf olması gerekiyordu; dolayısıyla madencinin yeni basılmış ödülü, herkesin inceleyebileceği herkese açık şeffaf bir adrese gönderiliyordu. Heartwood, konsensüs kurallarını (ZIP 213) değiştirerek coinbase işlemlerinin Sapling çıktıları içermesine izin verdi ve madencilerin ödüllerini doğrudan korumalı adreslere alabilmesini sağladı.
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+## Kaynaklar
 
-[Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [ZIP 250: Heartwood Ağ Yükseltmesinin](https://zips.z.cash/zip-0250) dağıtımı
+- [ZIP 213: Korumalı Coinbase](https://zips.z.cash/zip-0213)
+- [ZIP 221: FlyClient - Konsensüs Katmanı Değişiklikleri](https://zips.z.cash/zip-0221)
+- [Heartwood ağ yükseltmesi](https://z.cash/upgrade/heartwood/)
 
-[Zcash Foundation](../zcash-organizations/zcash-foundation)
+## Ayrıca bakınız
 
----
+- [Zcash Ağ Yükseltmeleri](../start-here/network-upgrades)
+- [Korumalı Havuzlar](../using-zcash/shielded-pools)
+- [Cüzdanlar](../using-zcash/wallets)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [Zcash Foundation](../zcash-organizations/zcash-foundation)
 
 ## İlgili Sayfalar
 
 - [Sapling](./Sapling.md) — korumalı coinbase'i mümkün kılan verimli mekanizma
-- [Canopy](./Canopy.md) — serideki bir sonraki yükseltme
+- [Canopy](./Canopy.md) — serideki sonraki yükseltme
 - [Tam Düğümler](./Full_Nodes.md) — tam doğrulamanın hâlâ sağladıkları
 - [Bir Blok Gezgini Neleri Görebilir](./What_a_Block_Explorer_Can_See.md) — şeffaf ve korumalı coinbase'in ortaya çıkardıkları
 
+---
 
 Seri: [Ağ Yükseltmeleri dizini](../start-here/network-upgrades) · Önceki: [Blossom](../zcash-tech/blossom) · Sonraki: [Canopy](../zcash-tech/canopy)

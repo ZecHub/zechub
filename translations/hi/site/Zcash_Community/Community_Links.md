@@ -65,7 +65,7 @@ X पर Zcash की सक्रिय वैश्विक उपस्थ�
 - [Zcash Arabia](https://x.com/ZcashArabia) - अरबी भाषी कम्युनिटी
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - नाइजीरियाई कम्युनिटी
 - [ruZcash](https://x.com/ruZCASH) - रूसी भाषी Zcash कम्युनिटी
-- [Zcash Korea](https://x.com/zcash_korea) - कोरियाई कम्युनिटी
+- [Zcash Korea](https://x.com/zcashkorea) - कोरियाई कम्युनिटी
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - दक्षिण अफ़्रीका और पूर्वी अफ़्रीका
 - [genzcash](https://x.com/genzcash) - युवाओं पर केंद्रित Zcash कम्युनिटी
 
@@ -76,5 +76,5 @@ X पर Zcash की सक्रिय वैश्विक उपस्थ�
 - [Zcash कम्युनिटी वेबसाइट](https://www.zcashcommunity.com/)
 - [ZecHub विकी](https://zechub.wiki)
 - [Zcash ग्रांट हब](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash ग्लोबल एम्बेसडर](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - इस विकी पर प्रोग्राम का अवलोकन (zcashambassadors.com ऑफ़लाइन है)
+- [Zcash ग्लोबल एम्बेसडर](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - इस विकी पर प्रोग्राम का अवलोकन
 - [ZEC Bounties](https://bounties.zechub.wiki/)

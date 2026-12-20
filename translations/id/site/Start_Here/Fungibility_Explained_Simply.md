@@ -81,7 +81,7 @@ ZEC yang dibeli di exchange sering kali tiba di alamat transparan. Terlebih dahu
 
 ## Sumber
 
-- [Miller v Race (1758) 1 Burr 452, ringkasan perkara](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller v Race (1758) 1 Burr 452, putusan](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Seseorang Mengusili Selebritas dengan Mengirim ETH dari Tornado Cash (Agustus 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave mengatakan bahwa penyensoran alamat dompet on-chain memerlukan konsensus DAO (Agustus 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [Departemen Keuangan AS: Tornado Cash Dicabut dari Daftar Sanksi (Maret 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
@@ -90,7 +90,7 @@ ZEC yang dibeli di exchange sering kali tiba di alamat transparan. Terlebih dahu
 
 ## Halaman terkait
 
-- [Siapa yang dapat melihat pembayaran Zcash milikmu?](/start-here/who-can-see-your-zcash-payment)
+- [Siapa yang dapat melihat pembayaran Zcash milikmu? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Pool terlindungi](/using-zcash/shielded-pools)
 - [Viewing key](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

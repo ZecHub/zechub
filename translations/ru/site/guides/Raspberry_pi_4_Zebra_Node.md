@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/guides/Raspberry_pi_4_Zebra_Node.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Руководство по запуску Zebra на Raspberry Pi 4
@@ -67,7 +67,7 @@
 7. __Мониторинг__
    Вы можете отслеживать прогресс и состояние вашего узла Zebra, открыв веб-браузер и перейдя по адресу __http://127.0.0.1:8233/status__.
 
-<img src="/content-images/image-2023-11-28-173024853-99540511cf.webp" alt="zebra logo" width="200" height="200"/>
+<img src="/content-images/image-2023-11-28-173024853-99540511cf.webp" alt="Логотип zebra" width="200" height="200"/>
 
 ## Устранение неполадок
 

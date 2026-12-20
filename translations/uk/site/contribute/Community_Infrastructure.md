@@ -1,29 +1,29 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/contribute/Community_Infrastructure.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редагувати сторінку"/>
 </a>
 
-# Структура інфраструктури спільноти ZecHub
+# ZecHub Структура громадської інфраструктури
 
 
-### Інфраструктура спільноти
+### Громадська інфраструктура 
 
-Програма винагород ZecHub — це оплачуваний шлях для цієї роботи: [ZEC Bounties](https://bounties.zechub.wiki/). Як обрати номер ZEC: [політика щодо сум винагород](https://bounties.zechub.wiki/docs/bounty-amounts). Робочий процес для учасників: [Участь у ZecHub](https://zechub.wiki/contribute/contributing-guide).
+Програма баунті ZecHub — це оплачуваний спосіб долучитися до цієї роботи: [ZEC Bounties](https://bounties.zechub.wiki/). Як вибрати номер ZEC: [політика щодо сум баунті](https://bounties.zechub.wiki/docs/bounty-amounts). Процес роботи учасників: [Внесок у ZecHub](https://zechub.wiki/contribute/contributing-guide). 
 
 
-## Корисні посібники
+## Корисні посібники 
 
-- [Посібник для розробників ZecHub](https://zechub.wiki/developers)
+- [ZecHub Посібник розробника](https://zechub.wiki/developers) [developer]
 
-- [Документація Zcash](https://zcash.readthedocs.io/en/latest/)
+- [Zcash Readthedocs](https://zcash.readthedocs.io/en/latest/)
 
 - [Книга Zebra](https://zebra.zfnd.org)
 
-- [Документація Akash Network](https://akash.network/docs/)
+- [Akash Документація мережі](https://akash.network/docs/)
 
-- [Налаштування Zebrad в Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
+- [Налаштування Zebrad у мережі Akash](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Пояснення запитів на платежі Zcash (відео)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Пояснення запитів (відео)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
-- [Специфікація ZIP-321](https://zips.z.cash/zip-0321)
+- [ZIP-321 Специфікація](https://zips.z.cash/zip-0321)
 
-Якщо вам потрібна ґрунтовна порада від розробників Zcash, ви можете створити допис на [Форумі спільноти](https://forum.zcashcommunity.com).
+Якщо вам потрібна докладна порада від розробників Zcash, можете написати допис на [форумі спільноти](https://forum.zcashcommunity.com).

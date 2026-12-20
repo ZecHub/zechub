@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "terms": [
     {
       "id": "wallet",
@@ -1020,6 +1020,45 @@
       ],
       "category": "protocol",
       "default_policy": "keep-english",
+      "applies_to": "both"
+    },
+    {
+      "id": "sweep",
+      "english": "sweep",
+      "pos": "noun, verb",
+      "definition": "Moving all funds of a transparent-only wallet to another wallet in one transaction.",
+      "not_to_be_confused_with": "an ordinary transfer of selected funds; a sweep takes everything at once.",
+      "match": [
+        "sweep",
+        "Sweep",
+        "sweeps",
+        "Sweeps",
+        "sweeping",
+        "Sweeping"
+      ],
+      "examples": [
+        "Sweep the funds of your transparent-only wallet to a shielded address."
+      ],
+      "category": "concept",
+      "default_policy": "translate",
+      "applies_to": "both"
+    },
+    {
+      "id": "workbook",
+      "english": "workbook",
+      "pos": "noun",
+      "definition": "Zcash's illustrated learning workbook that teaches the basics step by step (My First Zcash Workbook).",
+      "match": [
+        "workbook",
+        "Workbook",
+        "workbooks",
+        "Workbooks"
+      ],
+      "examples": [
+        "Download the My First Zcash Workbook as a PDF."
+      ],
+      "category": "concept",
+      "default_policy": "translate",
       "applies_to": "both"
     }
   ]

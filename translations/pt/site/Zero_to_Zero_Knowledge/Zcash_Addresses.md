@@ -1,121 +1,69 @@
-# Zero to Zero Knowledge: transações transparentes vs. blindadas e endereços unificados
+# Zero to Zero Knowledge: Transações transparentes vs. protegidas e endereços unificados
 
-**Série:** Zero to Zero Knowledge
+**Série:** [Do zero ao conhecimento zero](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Se você está conhecendo o Zcash pela primeira vez, vai descobrir que existem dois tipos de transações disponíveis: **transparentes** e **blindadas**.  
+Zcash tem dois tipos de transações, transparentes e protegidas, e uma maneira de combinar seus endereços: o Endereço Unificado. Esta página explica a diferença, como um Endereço Unificado é formado e o que observar em uma carteira.
 
-Hoje vamos conhecê-las e falar sobre um dos novos recursos do ecossistema #Zcash, os **endereços unificados**.
+## Transações transparentes e protegidas
 
----
+| | Transparentes | Protegidas |
+|---|---|---|
+| Endereços | endereços t (Base58Check) | Endereços de um pool protegido (Sapling, Orchard e pools posteriores) |
+| O que é público | Remetente, destinatário e valor, como no Bitcoin | Nada além da prova de que a transação é válida |
+| Como funciona a privacidade | Nenhuma | Provas de conhecimento zero |
 
-## Transações transparentes vs. blindadas
+“Transação protegida” significa qualquer transação cujos endereços pertençam a um pool protegido. Transferir valor entre pools pode revelar o montante a um observador externo, razão pela qual os saldos dos pools são acompanhados (consulte [A catraca](/zcash-tech/the-turnstile)).
 
-- **Transações transparentes** usam **t-addresses** (codificados em Base58). Tudo fica publicamente visível, assim como no Bitcoin.  
-- **Transações blindadas** usam endereços codificados para os pools **Sapling** ou **Orchard**. Elas ocultam o remetente, o destinatário e o valor usando provas de conhecimento zero.
+## Tipos de endereço
 
-**Transação blindada** se refere a qualquer transação com endereços codificados para os pools Sapling/Orchard.
+| Tipo | Codificação | Observações |
+|---|---|---|
+| Transparente | Base58Check | Público, como no Bitcoin |
+| Sapling | Bech32 | Protegido |
+| Endereço Unificado (UA) | Bech32m | Agrupa vários receptores em um único endereço |
 
-![Introdução: transparente vs blindado](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Cada tipo é mais longo que o anterior, então os códigos QR também aumentam.
 
-Os **endereços unificados (UAs)** foram criados para **unificar** transações blindadas ou transparentes em um único endereço.
+## Como funciona um Endereço Unificado
 
----
+Um UA é um endereço único que contém um receptor para cada pool compatível com o proprietário. A carteira do remetente escolhe o melhor receptor que pode usar, então o remetente não precisa escolher um pool.
 
-## Tipos de endereço no Zcash
+Nos bastidores (ZIP 316):
 
-Existem 3 tipos de endereço em uso:
+- Cada receptor é codificado como um **código de tipo**, um **comprimento** e os **dados do endereço**.
+- Os códigos de tipo são: `0x00` transparente (P2PKH), `0x01` transparente (P2SH), `0x02` Sapling, `0x03` Orchard.
+- Os receptores são unidos e, em seguida, codificados com Bech32m.
+- Um UA deve conter pelo menos um receptor protegido, para que a privacidade esteja sempre disponível. Endereços Sprout não podem fazer parte de um UA.
 
-1. **(T) Transparente** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Endereço unificado** – Bech32m  
+Especificação completa: [ZIP 316: Endereços Unificados](https://zips.z.cash/zip-0316). Veja também [Endereços unificados](/zcash-tech/unified-addresses).
 
-O número de caracteres (e, portanto, o tamanho do QR code) aumenta a cada tipo.
+## Por que os Endereços Unificados são importantes
 
-![Comparação dos tipos de endereço](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Mais simples para exchanges e comerciantes.** Um endereço pode aceitar depósitos protegidos com segurança, sem fluxos separados para cada pool.
+- **Preparados para o futuro.** Novos pools podem ser adicionados como novos receptores sem comprometer as carteiras existentes nem invalidar endereços que as pessoas já usam.
+- **Protegidos por padrão.** Como todo UA contém um receptor protegido, usar um direciona valor para os pools protegidos.
 
-![Comparação de tamanhos de QR code](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard e Ações
 
----
+O pool Orchard introduziu as **Ações**. Uma Ação combina o que Sapling tratava como um Gasto e uma Saída separados em um único compromisso de valor. Isso traz dois benefícios:
 
-## Como funcionam os endereços unificados
+- Todas as Ações de uma transação compartilham uma **única âncora**, o que reduz o vazamento de metadados.
+- A estrutura combinada permite otimizar o sistema de provas Halo 2.
 
-Endereços e chaves são codificados como uma sequência de bytes (**codificação bruta**).  
-Uma **codificação de destinatário** inclui todas as informações necessárias para transferir um ativo usando um protocolo específico.
+Daira-Emma Hopwood explica as posições das âncoras em [Explicando a segurança do Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-A codificação bruta de um endereço unificado é uma combinação das codificações (typecode, length, addr) dos destinatários:
-
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Transparente: `0x01`  
-
-**Importante**: todo UA precisa ter **pelo menos um endereço de pagamento blindado**. (Endereços Sprout não são mais aceitos desde o upgrade Canopy.)
-
-![Estrutura de codificação do UA](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
-
-Especificação completa: **[ZIP-316: Endereços unificados](https://zips.z.cash/zip-0316)**
-
----
-
-## Benefícios dos endereços unificados
-
-- **Mais fácil para as corretoras**: agora elas podem oferecer depósitos e saques blindados com mais segurança.  
-- **Preparado para o futuro**: novos pools blindados podem ser adicionados sem quebrar as carteiras.  
-- **Blindado por padrão**: todo UA contém pelo menos um endereço blindado, então a privacidade está sempre disponível.
-
-Essa é uma mudança fundamental que já está ajudando mais ZEC a migrar para o pool blindado.
-
----
-
-## Transações e Actions do Orchard
-
-O Orchard introduziu um novo conceito chamado **Actions**:
-
-- Elas reduzem o vazamento de metadados usando uma **única âncora** para todas as Actions de uma transação.  
-- Elas unem os campos de Spend + Output (V4) em um único compromisso de valor.  
-- Isso permite otimizações de desempenho no sistema de provas Halo2.
-
-Daira explica as posições de âncora (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
+Desde a atualização NU6.3, o pool Orchard está fechado para novas entradas, e as carteiras podem transferir fundos para o pool Ironwood. Para saber o estado de cada pool, consulte [Pools protegidos](/using-zcash/shielded-pools).
 
 ## Saldo de valor e privacidade
 
-Em alguns casos (por exemplo, transações entre pools), os valores podem ficar visíveis para um observador externo. No entanto, o `valueBalanceSapling` e o `valueBalanceOrchard` usam **compromissos homomórficos** para provar o total de ZEC nos pools blindados e impedir a falsificação.
+Em alguns casos, como em uma transação entre pools, o montante pode ficar visível para um observador externo. Cada pool tem um saldo de valor, formado por compromissos homomórficos, que prova o valor total no pool e impede a falsificação. Consulte [ZIP 209: Proibir saldos fora do intervalo do pool de valor da cadeia](https://zips.z.cash/zip-0209).
 
-Leia mais: [ZIP 209: Proibir saldos de pools de valor da chain fora do intervalo](https://zips.z.cash/zip-0209)
+## Escolher uma carteira
 
----
+Prefira uma carteira com manutenção ativa que mostre o que uma transação revelará antes de você enviá-la. A comparação de carteiras na página [Carteiras](/wallets) lista quais carteiras têm manutenção ativa e quais são compatíveis com os pools mais recentes. Carteiras sem manutenção não conseguem acompanhar as atualizações da rede e não devem ser usadas para fundos novos.
 
-## Visualizando o que uma transação revela
+## Leitura complementar
 
-Quando este tópico foi escrito, a então-equipe da ECC (agora ZODL, o Open Development Lab da Zcash, cuja carteira Zashi agora é Zodl) planejava novos métodos RPC do `zcashd` que permitiriam aos usuários visualizar uma transação proposta e aceitá-la ou rejeitá-la com base em suas características de privacidade. Na prática, `zcashd` ganhou um argumento `privacyPolicy` em [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), que recusa qualquer envio que revele mais do que a política permite (o padrão é `FullPrivacy`). O próprio `zcashd` chegou ao seu [fim de vida](https://zcash.github.io/zcash/user/end-of-life.html) em 18 de julho de 2026 e não é mais executado.
-
-Sua carteira substituta, [Zallet](https://github.com/zcash/zallet) (em beta), mantém os mesmos valores de política. Sua [referência de RPC](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) também descreve `pczt_create`, que cria uma transação e informa a política mínima de privacidade necessária, e `pczt_sign`, que só assina depois que quem a chama reconhece essa política. Juntas, elas fornecem o fluxo de prévia e aceitação descrito no tópico.
-
----
-
-## Recomendação
-
-Originalmente, esta thread indicava a **YWallet**, pelo plano de transação que ela mostrava antes de você clicar em enviar. A YWallet não recebe mais manutenção e não será atualizada para o Ironwood, então não consegue mais acompanhar a chain. Em vez dela, escolha uma carteira com manutenção ativa na página [Carteiras](https://zechub.wiki/wallets) e dê preferência a uma que mostre o que uma transação vai revelar antes de ser enviada.
-
-Ótimo artigo sobre privacidade de transações: https://medium.com/@hanh.huynh/
-
----
-
-**Thread original de ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Esta página foi compilada a partir da thread original do Zero to Zero Knowledge para a wiki do ZecHub.*
+- [Endereços unificados](/zcash-tech/unified-addresses)
+- [Pools protegidos](/using-zcash/shielded-pools)
+- [Do Zero ao Conhecimento Zero](/zero-to-zero-knowledge/zero-to-zero-knowledge): a série completa

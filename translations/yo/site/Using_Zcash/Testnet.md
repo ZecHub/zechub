@@ -1,188 +1,198 @@
 # Zcash Testnet
 
-## Kí ni Zcash Testnet?
+## Àkótán
 
-**Zcash Testnet** jẹ́ blockchain tó jọra sí nẹ́tíwọ́ọ̀kì àkọ́kọ́ Zcash (Mainnet) gidi tó ń ṣe àtúnṣe ìlànà, òfin, àti ìlànà ìṣòwò náà - ṣùgbọ́n pẹ̀lú ìyàtọ̀ pàtàkì méjì:
+- **Testnet** jẹ́ blockchain Zcash ọ̀tọ̀ tí ó ní àwọn òfin kan náà bí Mainnet, tí a ń lò láti dán sọ́fítíwè àti àwọn ìmúdójúìwọ̀n nẹ́tíwọ́ọ̀kì wò láìfi owó sínú ewu.
+- Àwọn owó rẹ̀ ni **TAZ**. Wọn kò ní iye kankan, a kò sì lè pàṣípààrọ̀ wọn fún ZEC.
+- A máa ń dán àwọn ìmúdójúìwọ̀n wò lórí Testnet kí wọ́n tó ṣiṣẹ́ lórí Mainnet.
+- O nílò Àpò Owó Testnet tàbí nódù àti faucet láti gba TAZ. [Zkool](/using-zcash/wallets) àti Zingo! ṣe àkójọ àtìlẹ́yìn Testnet lórí ojú-ewé Wallets.
+- Má ṣe fi ZEC gidi ránṣẹ́ sí Àdírẹ́sì Testnet. Àwọn nẹ́tíwọ́ọ̀kì méjèèjì yàtọ̀ síra.
 
-1. **Àwọn owó òṣùwọ̀n kò ní iye owó gidi** - wọ́n ń pè wọ́n ní **TAZ**, kìí ṣe ZEC, a sì ń lò wọ́n fún ìdánwò nìkan. 
-2. **A ti dán àwọn àtúnṣe nẹ́tíwọ́ọ̀kì, irinṣẹ́, àti sọ́fítíwètì wò níbí kí a tó fi wọ́n sí orí blockchain Zcash gidi. 
+## Kí Ni Testnet Zcash?
 
-Ní ọ̀rọ̀ mìíràn, Testnet dà bí **àpótí ìsanwó tàbí àyíká ìdánwò** níbi tí àwọn olùgbékalẹ̀, àwọn olùṣàyẹ̀wò, àti àwọn olùkọ́lé lè dán àwọn èrò wò láìsí ewu owó gidi.
+**Testnet Zcash** jẹ́ blockchain afárá sí nẹ́tíwọ́ọ̀kì àkọ́kọ́ gidi ti Zcash (Mainnet), ó sì ń ṣe àfarawé pípé ìlànà, òfin àti ọgbọ́n Ìṣípò Owó rẹ̀ — ṣùgbọ́n ó ní ìyàtọ̀ pàtàkì méjì:
 
+1. **Àwọn owó kò ní iye owó gidi** — a ń pè wọ́n ní **TAZ**, kì í ṣe ZEC, a sì ń lò wọ́n fún ìdánwò nìkan.  
+2. **A kọ́kọ́ dán àwọn ìmúdójúìwọ̀n nẹ́tíwọ́ọ̀kì, irinṣẹ́ àti sọ́fítíwè wò níbí** kí a tó gbé wọn kalẹ̀ lórí blockchain Zcash gidi.  
 
-## Kílódé tí Testnet fi wà?
-
-Testnet ṣe pàtàkì fún ìdàgbàsókè blockchain nítorí pé **àwọn blockchain gidi bíi Zcash kò ṣeé yípadà** - ní kete tí a bá ti fìdí àwọn ìṣòwò múlẹ̀ lórí nẹ́tíwọ́ọ̀kì àkọ́kọ́, a kò le ṣe àtúnṣe wọn. Testnet pèsè àwòkọ tó dájú** láti dánwò, dán wò, àti láti ṣàtúnṣe àwọn ẹ̀yà ara ẹ̀rọ kí a tó gbé e lọ sí Mainnet.
-
-### Àwọn lílo Testnet
-
-#### 1. Ìdàgbàsókè àti Ìṣọ̀kan Sọ́fítíwèèjì
-
-Àwọn olùgbékalẹ̀ tí wọ́n ń kọ́ àpò owó, pàṣípààrọ̀, sọ́fítíwọ́ọ̀mù ìwakùsà, tàbí àwọn irinṣẹ́ ìpamọ́ lè dán wọn wò láìléwu lórí Testnet. Àwọn agbára náà ni:
-
-- Fífiranṣẹ ati gbigba awọn iṣowo 
-- Iwakusa awọn bulọọki tuntun pẹlu awọn owó TAZ ti ko ni iye odo 
-- Kíkọ́ àwọn ojú-ọ̀nà olùlò àti àwọn API 
-- Ṣíṣe àyẹ̀wò àwọn ẹ̀yà ìpamọ́ ìṣòwò (tí ó ṣe kedere tàbí tí a dáàbò bò) 
-
-**Àpẹẹrẹ:** 
-Àwọn irinṣẹ́ bíi [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) lo Testnet lati ṣe awọn iṣowo ati idanwo awọn iṣẹ-ṣiṣe dukia ti a daabobo Zcash. 
-
-**Iṣẹlẹ aye gidi:** 
-Olùgbékalẹ̀ àpò owó kan lè so sọ́fítíwà pọ̀ mọ́ ibi ìparí Testnet RPC kan kí ó sì ṣe àfarawé gbogbo ìgbésí ayé rẹ̀ - ṣíṣẹ̀dá àdírẹ́sì, fífi àwọn ìṣòwò tí a dáàbò bò ránṣẹ́, àti fífúnni ní ìwọ́ntúnwọ̀nsì - kí ó tó bẹ̀rẹ̀ sí í lo Mainnet.
-
-#### 2. Idanwo Awọn igbesoke Nẹtiwọọki
-
-Zcash n ṣe àtúnṣe ìlànà pàtàkì rẹ̀ lẹ́ẹ̀kọ̀ọ̀kan (fún àpẹẹrẹ, NU6.1, NU6.2 àti Ironwood). Testnet ń mú àwọn àtúnṣe tuntun ṣiṣẹ́ **kí ó tó di Mainnet**, èyí tí ó ń jẹ́ kí àwọn olùgbékalẹ̀ àti àwùjọ lè dá àwọn àṣìṣe mọ̀ kí wọ́n sì tún wọn ṣe.
-
-**Àpẹẹrẹ:** 
-A kọ́kọ́ gbé òfin ìfohùnṣọ̀kan tàbí irú ìṣòwò tuntun sí Testnet. Lẹ́yìn ìdánwò àṣeyọrí, ó máa ń ṣiṣẹ́ lórí Mainnet ní gíga bulọ́ọ̀kì tí a ti pinnu tẹ́lẹ̀.
-
-#### 3. Idanwo Awọn Iṣeto Node
-
-Nọ́mbà tí Zcash ń tọ́jú ni **Zebra** (nọ́mbà tí Zcash Foundation ń tọ́jú) àti pé àpò tí a ń tọ́jú náà ni [Zallet](https://github.com/zcash/zallet). `zcashd`, ìṣe ìpilẹ̀ṣẹ̀ nódù náà, dé ìdádúró ìdúró-àtìlẹ́yìn rẹ̀ láìfọwọ́kàn ní ọjọ́ kejìdínlógún oṣù keje ọdún 2026, kò sì sí lábẹ́ àkóso mọ́ - wo [Ìtọ́sọ́nà ìrìnàjò zcashd sí Zebra àti Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet)Testnet n gba laaye lati ṣe idanwo awọn nodules ni awọn ipo gidi laisi ewu inawo.
-
-Àwọn olùgbékalẹ̀ nódù lè:
-
-- Ṣe àyẹ̀wò ìdàgbàsókè bulọọki 
-- Ṣe ìdánwò àwọn ìfọwọ́sowọ́pọ̀ RPC 
-- Ṣe akiyesi ihuwasi nodule labẹ ẹru 
-- Ṣe idanwo awọn ibaraenisepo sọfitiwia iwakusa 
-
-#### 4. Ẹ̀kọ́ àti Ẹ̀kọ́
-
-Àwọn olùbẹ̀rẹ̀ lè kọ́ àwọn ẹ̀yà Zcash bíi iwakusa, ṣíṣẹ̀dá àwọn ìṣòwò tí a dáàbò bò, àti lílo àwọn Àdírẹ́sì Ìṣọ̀kan. 
-Àwọn ìdánilẹ́kọ̀ọ́ àti ìwé àkójọpọ̀ àwùjọ ń fúnni ní àǹfààní láti lo àwọn faucets, àwọn olùṣàwárí, àti àwọn ìtọ́sọ́nà **Testnet.
+Ní ọ̀rọ̀ mìíràn, Testnet dà bí **àyíká ìdánwò** níbi tí àwọn Olùdàgbàsókè Sọ́fítíwè, àwọn olùṣàyẹ̀wò àti àwọn olùkọ́lé ti lè dán èrò wò láìfi owó gidi sínú ewu.
 
 
-## Àwọn Àpò Ìlò Testnet Tòótọ́
+## Kí Nìdí Tí Testnet Fi Wà?
 
-### 1. Ìdánwò Olùgbékalẹ̀ (Àpò owó / Àpù)
+Testnet ṣe pàtàkì fún ìdàgbàsókè blockchain nítorí pé **àwọn blockchain gidi bíi Zcash kò ṣeé yí padà** — nígbà tí a bá ti fìdí Ìṣípò Owó múlẹ̀ lórí nẹ́tíwọ́ọ̀kì àkọ́kọ́, a kò lè tún un ṣe. Testnet pèsè **àwòkọ ààbò** fún ṣíṣe àdánwò, ìdánwò àti ṣíṣe àtúnṣe sí àwọn ẹ̀yà ara ètò kí a tó gbé wọn kalẹ̀ lórí Mainnet.
 
-- Sopọ̀ mọ́ Zcash Testnet 
-- Beere fun TAZ lati inu faucet kan 
-- Fi awọn iṣowo ti a daabobo ranṣẹ 
-- Ṣe àyẹ̀wò ìpamọ́ àti ìdúróṣinṣin UI 
+### Àwọn Ìlò Testnet
 
-Ko si ZEC gidi ti o sọnu paapaa ti awọn aṣiṣe ba waye.
+#### 1. Ìdàgbàsókè Sọ́fítíwè àti Ìṣọ̀kan
 
-### 2. Idanwo Ìṣọ̀kan Paṣipaarọ
+Àwọn Olùdàgbàsókè Sọ́fítíwè tó ń kọ́ Àpò Owó, àwọn pẹpẹ pàṣípààrọ̀, sọ́fítíwè mining tàbí irinṣẹ́ Àṣírí lè dán wọn wò lórí Testnet láìsí ewu. Àwọn ohun tí wọ́n lè ṣe ni:
 
-- Ṣiṣẹ nọ́mbà Testnet kan 
-- Lo awọn opin Zebrad JSON-RPC lati ṣe ilana awọn iṣowo 
-- Ṣe ìdánwò ìlànà ìsanwó/ìyọkúrò aládàáṣe 
+- Fi Ìṣípò Owó ránṣẹ́ kí wọ́n sì gbà á  
+- Ṣe mining àwọn Búlọ́ọ̀kù tuntun pẹ̀lú àwọn owó TAZ tí kò ní iye  
+- Kọ àwọn ojú-ọ̀nà olùlò àti API  
+- Dán àwọn ẹ̀yà Àṣírí Ìṣípò Owó wò (Gbangba sí Tí a dáàbò bò)  
 
-Ó ń rí i dájú pé kòòdù ìṣelọ́pọ́ wà ní ààbò, ó sì ń dènà àdánù owó.
+**Àpẹẹrẹ:**  
+Àwọn irinṣẹ́ bíi [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) ń lo Testnet láti ṣẹ̀dá Ìṣípò Owó àti láti dán iṣẹ́ dúkìá tí a dáàbò bò Zcash wò.  
 
-### 3. Àwọn Ìdánwò Ìṣètò Ìwakùsà
+**Àpẹẹrẹ gidi:**  
+Olùdàgbàsókè Àpò Owó lè so sọ́fítíwè pọ̀ mọ́ ibi ìpèsè RPC Testnet kí ó sì ṣe àfarawé gbogbo ìgbésẹ̀ — láti ṣẹ̀dá Àdírẹ́sì, fi Ìṣípò Owó tí a dáàbò bò ránṣẹ́, títí dé ìmúdájú ìwọ̀ntúnwọ̀nsì — kí ó tó bẹ̀rẹ̀ iṣẹ́ lórí Mainnet.
 
-- Lo awọn awoṣe iwakusa 
-- Ìfọwọ́sowọ́pọ̀ àwọn bulọ́ọ̀kì ìdánwò 
-- Ṣe akiyesi awọn ere iwakusa (TAZ nikan) 
-- Ṣe àtúnṣe iṣẹ́ iwakusa 
+#### 2. Ṣíṣe Ìdánwò Àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì
 
-Ó ń dènà àkókò ìdádúró tàbí èrè tí a pàdánù nígbà tí a bá ń kó lọ sí Mainnet.
+Zcash máa ń ṣe ìmúdójúìwọ̀n sí ìlànà pàtàkì rẹ̀ ní àsìkò dé àsìkò (fún àpẹẹrẹ NU6.3, Ironwood àti NU7). Testnet máa ń mú àwọn ìmúdójúìwọ̀n tuntun ṣiṣẹ́ **kí Mainnet tó ṣe bẹ́ẹ̀**, èyí sì ń jẹ́ kí àwọn Olùdàgbàsókè Sọ́fítíwè àti àwùjọ lè rí àwọn àṣìṣe kí wọ́n sì tún wọn ṣe.
 
-### 4. Ìwádìí Ẹ̀kọ́/Ìlànà
+**Àpẹẹrẹ:**  
+A kọ́kọ́ gbé òfin ìfohùnṣọ̀kan tuntun tàbí irú Ìṣípò Owó tuntun sórí Testnet. Lẹ́yìn ìdánwò tó ṣàṣeyọrí, ó máa ṣiṣẹ́ lórí Mainnet ní gíga Búlọ́ọ̀kù tí a ti pinnu tẹ́lẹ̀.
 
-Àwọn olùwádìí lè dán àwọn àtúnṣe tuntun wò bíi **ìjẹ́rìí àìní ìpínlẹ̀**, **ìmúdájú ẹ̀rí ìmọ̀ òdo**, tàbí àwọn àdánwò ìlànà mìíràn nípa lílo Testnet. 
-Àwọn olùlò tó ti ní ìmọ̀ le ṣiṣẹ́ **Àṣà Testnets tàbí àwọn àyíká regtest** fún àwọn àdánwò pàtàkì.
+#### 3. Ṣíṣe Ìdánwò Àwọn Ìmúlò Nódù
+
+Nódù Zcash tí a ń tọ́jú ni **Zebra** (nódù tó dá lórí Rust tí Zcash Foundation ń tọ́jú), Àpò Owó tí a ń tọ́jú sì ni [Zallet](https://github.com/zcash/zallet). `zcashd`, ìmúlò nódù àtilẹ̀wá, dé ìdádúró ìtìlẹ́yìn aládàáṣiṣẹ́ rẹ̀ ní 18 July 2026, a kò sì ń tọ́jú rẹ̀ mọ́ — wo ìtọ́sọ́nà ìṣípadà láti [zcashd sí Zebra àti Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Testnet ń jẹ́ kí a dán àwọn nódù wò ní àwọn ipò gidi láìsí ewu owó.
+
+Àwọn Olùdàgbàsókè Nódù lè:
+
+- Ṣàyẹ̀wò bí Búlọ́ọ̀kù ṣe ń tàn káàkiri  
+- Dán àwọn ojú-ọ̀nà RPC wò  
+- Ṣàkíyèsí bí nódù ṣe ń hùwà nígbà ẹrù iṣẹ́  
+- Dán ìbáṣepọ̀ sọ́fítíwè mining wò  
+
+#### 4. Kíkọ́ àti Ẹ̀kọ́
+
+Àwọn olùbẹ̀rẹ̀ lè kọ́ àwọn ẹ̀yà ara Zcash bíi mining, ṣíṣẹ̀dá Ìṣípò Owó tí a dáàbò bò àti lílo Àwọn Àdírẹ́sì Àpapọ̀.  
+Àwọn ìtọ́sọ́nà àti àkọsílẹ̀ àwùjọ ń fúnni ní àǹfààní sí **àwọn faucet Testnet, àwọn olùwò àti àwọn ìtọ́sọ́nà**.
 
 
-## Awọn Iyatọ Pataki Laarin Mainnet ati Testnet
+## Àwọn Àpẹẹrẹ Ìlò Testnet Gidi
 
-| Ẹ̀yà ara | Mainnet | Testnet |
+### 1. Ìdánwò Olùdàgbàsókè (Àpò Owó / Ohun Èlò)
+
+- Sopọ̀ mọ́ Testnet Zcash  
+- Béèrè fún TAZ láti ọ̀dọ̀ faucet  
+- Fi Ìṣípò Owó tí a dáàbò bò ránṣẹ́  
+- Ṣàyẹ̀wò Àṣírí àti ìdúróṣinṣin ojú-ọ̀nà olùlò  
+
+Kò sí ZEC gidi tí yóò sọnù bí àṣìṣe bá ṣẹlẹ̀.
+
+### 2. Ìdánwò Ìṣọ̀kan Pẹpẹ Pàṣípààrọ̀
+
+- Ṣe nódù Testnet kan ṣiṣẹ́  
+- Lo àwọn ojú-ọ̀nà JSON-RPC Zebrad láti ṣe àwọn Ìṣípò Owó  
+- Dán ọgbọ́n ìfipamọ́ owó àti yíyọ owó aládàáṣiṣẹ́ wò  
+
+Èyí ń rí i dájú pé kóòdù iṣelọpọ wà láìléwu, ó sì ń dènà ìpàdánù owó.
+
+### 3. Àwọn Ìdánwò Ìṣètò Mining
+
+- Lo àwọn àdàkọ mining  
+- Dán ìmúdájú Búlọ́ọ̀kù wò  
+- Ṣàkíyèsí àwọn èrè mining (TAZ nìkan)  
+- Ṣàtúnṣe iṣẹ́ mining  
+
+Èyí ń dènà ìdádúró iṣẹ́ tàbí ìpàdánù owó tí a jèrè nígbà tí a bá ń lọ sí Mainnet.
+
+### 4. Ìwádìí Ẹ̀kọ́ / Ìlànà
+
+Àwọn olùṣèwádìí lè dán àwọn ìmọ̀ tuntun bíi **ìmúdájú láìsí ipò**, **mímú ìmúdára proof zero-knowledge**, tàbí àwọn àdánwò ìlànà mìíràn wò nípa lílo Testnet.  
+Àwọn olùlò tó ní ìmọ̀ tó jinlẹ̀ tún lè ṣiṣẹ́ **àwọn Testnet àdáni tàbí àyíká regtest** fún àwọn àdánwò pàtó.
+
+
+## Àwọn Ìyàtọ̀ Pàtàkì Láàárín Mainnet àti Testnet
+
+| Ẹ̀yà ara             | Mainnet           | Testnet                  |
 |-----------------------|-----------------|--------------------------|
-| Iye owó | ZEC gidi | TAZ (kò sí iye owó) |
-| Ewu | Ewu inawo | Ailewu fun idanwo |
-| Àwọn àtúnṣe ìlànà | Ìṣẹ̀dá | Ìmúṣiṣẹ́ ní ìbẹ̀rẹ̀ |
-| Èrè iwakusa | Ìfilọ́lẹ̀ gidi | Èrè ìdánwò nìkan |
-| Iṣẹ́ àmúlò nẹ́tíwọ́ọ̀kì | Àwọn ìṣòwò láyè | Ìdánwò àti ìdàgbàsókè |
+| Iye àwọn owó         | ZEC gidi         | TAZ (kò ní iye owó)  |
+| Ewu                   | Ewu owó         | Ààbò fún ìdánwò         |
+| Ìmúdójúìwọ̀n ìlànà     | Ìṣelọpọ          | Ìṣiṣẹ́ ṣáájú            |
+| Àwọn èrè mining        | Ìpèsè gidi       | Èrè ìdánwò nìkan         |
+| Ìwúlò nẹ́tíwọ́ọ̀kì      | Àwọn Ìṣípò Owó gidi| Ìdánwò àti ìdàgbàsókè  |
 
-## Àwọn Èrò Àṣìṣe Tó Wọ́pọ̀
+## Àìgbọ́ye Tí Ó Wọ́pọ̀
 
-- **Àwọn owó Testnet jẹ́ ohun tó níye lórí** -> Èké, TAZ kò níye lórí. 
-- **Pípàdánù owó Testnet ṣe pàtàkì** -> Èké, kò sí ìníyelórí gidi tí a pàdánù. 
-- **Testnet àti Mainnet jọra** -> Èké, Testnet máa ń tún ara rẹ̀ ṣe nígbà gbogbo, kò sì ní ààbò tó péye bíi Mainnet.
+- **Àwọn owó Testnet ní iye kan** -> Kò tọ́, TAZ kò ní iye rárá.  
+- **Pípàdánù àwọn owó Testnet ṣe pàtàkì** -> Kò tọ́, kò sí iye gidi tí ó sọnù.  
+- **Testnet àti Mainnet jọra pátápátá** -> Kò tọ́. A lè tún Testnet bẹ̀rẹ̀, a kò sì dáàbò bò ó ní ti ọrọ̀-ajé bíi Mainnet.
 
 ---
 
-## Kí ni TAZ?
+## Kí Ni TAZ?
 
-**TAZ** ni ẹya Testnet ti awọn owó Zcash: 
+**TAZ** ni ẹ̀dà Testnet ti àwọn owó Zcash:  
 
-- Kìí ṣe owó gidi; a kò le pàṣípààrọ̀ rẹ̀ fún ZEC tàbí fiat 
-- A lo fun idanwo, idagbasoke, ati ẹkọ 
-- Tẹ̀lé gbogbo òfin Zcash: a lè fi ránṣẹ́, wọ́ ọ jáde, àti lò ó nínú àwọn àdírẹ́sì ààbò 
+- Kì í ṣe owó gidi; a kò lè pàṣípààrọ̀ rẹ̀ fún ZEC tàbí owó fiat  
+- A ń lò ó fún ìdánwò, ìdàgbàsókè àti ẹ̀kọ́  
+- Ó ń tẹ̀lé gbogbo àwọn òfin Zcash: a lè fi ránṣẹ́, ṣe mining rẹ̀, àti lò ó nínú àwọn Àdírẹ́sì tí a dáàbò bò  
 
-**Àpẹẹrẹ:** 
-Olùgbékalẹ̀ kan lè fi 100 TAZ ránṣẹ́ láti àdírẹ́sì Testnet kan sí òmíràn láti dán iṣẹ́ àpò owó wò láìsí ewu ZEC gidi. 
+**Àpẹẹrẹ:**  
+Olùdàgbàsókè kan lè fi 100 TAZ ránṣẹ́ láti Àdírẹ́sì Testnet kan sí òmíràn láti dán ẹ̀yà ara Àpò Owó kan wò láìfi ZEC gidi sínú ewu.  
 
-Ronú nípa TAZ gẹ́gẹ́ bí **"ìdánwò owó" fún Zcash Testnet**.
-
-
-## Kí Ni Àwọn Fọ́ọ̀mù?
-
-Iṣẹ́ ìfọṣọ ** jẹ́ iṣẹ́ kan tí ó ń fúnni ní owó TAZ ọ̀fẹ́ fún ìdánwò:
-
-- Nigbagbogbo awọn oju opo wẹẹbu tabi awọn API 
-- Àwọn olùlò máa ń pèsè àdírẹ́sì Testnet; fáìpù náà máa ń fi ìwọ̀n TAZ díẹ̀ ránṣẹ́ 
-- Yẹra fun iwulo lati wa TAZ pẹlu ọwọ 
-
-**Àpẹẹrẹ:** 
-1. Ṣèbẹ̀wò sí páápù Testnet kan (fún àpẹẹrẹ, [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/))  
-2. Tẹ adirẹsi Testnet rẹ sii 
-3. Beere fun TAZ 
-4. Gba TAZ lẹsẹkẹsẹ lati bẹrẹ idanwo 
-
-**Kí ló dé tí ó fi ṣe pàtàkì:** 
-- Idanwo ailewu laisi ewu ZEC 
-- Wiwọle fun awọn olubere ati awọn olupilẹṣẹ 
-- Ṣíṣe àgbékalẹ̀ kíákíá fún àwọn àpò owó, pàṣípààrọ̀, àti àwọn àpù
+Rò TAZ sí **“owó eré” fún Testnet Zcash**.
 
 
+## Kí Ni Àwọn Faucet?
 
-## Àwọn àpò Zkool àti Zingo!
+**faucet** jẹ́ iṣẹ́ kan tó ń fúnni ní àwọn owó TAZ lọ́fẹ̀ẹ́ fún ìdánwò:
+
+- Ó sábà máa ń jẹ́ àwọn ojú-òpó wẹ́ẹ̀bù tàbí API  
+- Àwọn olùlò máa ń pèsè Àdírẹ́sì Testnet; faucet náà á fi iye díẹ̀ ti TAZ ránṣẹ́  
+- Kò nílò láti ṣe mining TAZ ní ọwọ́  
+
+**Àpẹẹrẹ:**  
+1. Ṣèbẹ̀wò sí faucet Testnet kan (fún àpẹẹrẹ [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/))  
+2. Tẹ Àdírẹ́sì Testnet rẹ  
+3. Béèrè fún TAZ  
+4. Gba TAZ nígbà tí Ìṣípò Owó bá ti fìdí múlẹ̀, kí o sì bẹ̀rẹ̀ ìdánwò  
+
+Àwọn faucet máa ń wà, wọ́n sì máa ń parí. Ojú-ewé [Faucets](/using-zcash/faucets) ṣe àkójọ àwọn tí wiki mọ̀ nípa wọn.
+
+**Ìdí tí ó fi ṣe pàtàkì:**  
+- Ìdánwò ààbò láìfi ZEC sínú ewu  
+- Ìrọ̀rùn wíwọlé fún àwọn olùbẹ̀rẹ̀ àti àwọn Olùdàgbàsókè Sọ́fítíwè  
+- Ṣíṣe àgbékalẹ̀ àpẹẹrẹ kíákíá fún Àpò Owó, àwọn pẹpẹ pàṣípààrọ̀ àti àwọn ohun èlò
+
+
+
+## Zkool àti Àwọn Àpò Owó Zingo!
 
 ### Zkool
 
-- Àpò àkọọ́lẹ̀ oní-pupọ fún àwọn olùlò Zcash tó ti ní ìlọsíwájú 
-- Ṣe atilẹyin awọn gbolohun irugbin, awọn bọtini wiwo, awọn adirẹsi ti o han gbangba ati aabo 
-- Le sopọ mọ Mainnet, Testnet, tabi Regtest nipasẹ awọn nodes kikun tabi awọn olupin apamọwọ ina
+- Àpò Owó oníṣirò púpọ̀ fún àwọn olùlò Zcash tó ti ní ìmọ̀ tó jinlẹ̀  
+- Ó ṣe àtìlẹ́yìn fún Ọ̀rọ̀ Ìmúpadàbọ̀, viewing key, àti àwọn Àdírẹ́sì Gbangba àti tí a dáàbò bò  
+- Ó lè sopọ̀ mọ́ Mainnet, Testnet tàbí Regtest nípasẹ̀ àwọn nódù kíkún tàbí àwọn olupin lightwallet
 
 ### Zingo!
 
-- Apamọwọ alagbeka dojukọ lori aṣiri ati irọrun 
-- Ṣe atilẹyin fun awọn adirẹsi ti a daabobo ati ti iṣọkan 
-- A ṣe àtúnṣe láti ṣe àtìlẹ́yìn fún àwọn ìlànà Testnet (pẹ̀lú NU6 Testnet)
+- Àpò Owó fóònù alágbèéká tó dá lórí Àṣírí àti rírọrùn  
+- Ó ṣe àtìlẹ́yìn fún àwọn Àdírẹ́sì tí a dáàbò bò àti àwọn Àdírẹ́sì àpapọ̀  
+- Ó ṣe àkójọ àtìlẹ́yìn Testnet lórí ojú-ewé [Wallets](/using-zcash/wallets)
 
-## Ṣiṣẹ́ Testnet nínú àwọn àpò owó
+## Ṣíṣe Testnet Lọ́wọ́ Nínú Àwọn Àpò Owó
 
-### Apamọwọ Zkool
+### Àpò Owó Zkool
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/XCGwwqLZILg"
-    title="Zkool Testnet"
+    title="Testnet Zkool"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-**Àwọn ìmọ̀ràn:** 
-- Àpò owó lè tún bẹ̀rẹ̀ nígbà tí ó bá ń yí àwọn nẹ́tíwọ́ọ̀kì padà 
-- Kò ní ipa lórí àkọọ́lẹ̀ Mainnet ZEC 
-- Lo olupin Testnet lightwallet ti o ba beere lọwọ rẹ
+**Àwọn àbá:**  
+- Àpò Owó lè tún bẹ̀rẹ̀ nígbà tí o bá yí nẹ́tíwọ́ọ̀kì padà  
+- Àwọn Àpò Owó ZEC Mainnet kò ní ipa kankan  
+- Lo olupin lightwallet Testnet bí a bá béèrè fún un
 
-### Àpò owó Zingo!
+### Àpò Owó Zingo!
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/To7WAkiBldA"
-    title="Zingo Testnet"
+    title="Testnet Zingo"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -190,19 +200,26 @@ Iṣẹ́ ìfọṣọ ** jẹ́ iṣẹ́ kan tí ó ń fúnni ní owó TAZ ọ
 </div>
 
 
-Nígbà tí a bá ti ṣiṣẹ́, àwọn àpò owó lè fi TAZ ránṣẹ́ kí wọ́n sì gbà á, kí wọ́n dán àwọn ìṣòwò tí a dáàbò bò wò, kí wọ́n sì ṣe àyẹ̀wò láìsí ewu.
+Lẹ́yìn tí o bá ti mú un ṣiṣẹ́, Àpò Owó lè fi TAZ ránṣẹ́ kí ó sì gbà á, dán Ìṣípò Owó tí a dáàbò bò wò, kí ó sì ṣe àdánwò láìsí ewu.
 
 
-## Lẹ́yìn Tí Ó Ti Mu Testnet Ṣiṣẹ́
+## Lẹ́yìn Ṣíṣe Testnet Lọ́wọ́
 
-- Àwọn ìṣòwò ń hùwà bí Mainnet ṣùgbọ́n pẹ̀lú **ìníyelórí TAZ òdo** 
-- Awọn iṣowo ti a daabobo, awọn adirẹsi pupọ, ati awọn ẹya aṣiri le ni idanwo 
-- Àwọn Olùgbékalẹ̀ lè ṣàtúnṣe àti dán àwọn ẹ̀yà ara wọn wò láìsí ewu gidi ZEC
+- Ìṣípò Owó máa ń hùwà bíi ti Mainnet ṣùgbọ́n pẹ̀lú **TAZ tí kò ní iye**  
+- A lè dán Ìṣípò Owó tí a dáàbò bò, ọ̀pọ̀ Àdírẹ́sì àti àwọn ẹ̀yà Àṣírí wò  
+- Àwọn Olùdàgbàsókè Sọ́fítíwè lè ṣàtúnṣe àṣìṣe àti dán àwọn ẹ̀yà ara wò láìfi ZEC gidi sínú ewu
 
 
 ## Àkótán Kíákíá
 
-- **Zcash Testnet** jẹ́ àyíká àpótí àpò ìyanrìn tó ní ààbò fún kíkọ́lé, ìdánwò, àti ṣíṣe àdánwò 
-- Àwọn ọ̀ràn lílo: ìdánwò olùgbékalẹ̀, ìdánwò nódù, ìṣọ̀kan pàṣípààrọ̀, ìwádìí, àti ẹ̀kọ́ 
-- Wọ́n ń lo owó TAZ** dípò ZEC, wọn kò sì ní ìníyelórí gidi kankan. 
-- Testnet ṣe pàtàkì kí a tó fi àwọn ẹ̀yà ara rẹ̀ sí orí Mainnet
+- **Testnet Zcash** jẹ́ àyíká ìdánwò ààbò fún kíkọ́, ṣíṣe ìdánwò àti ṣíṣe àdánwò  
+- Àwọn àpẹẹrẹ lílò: ìdánwò Olùdàgbàsókè Sọ́fítíwè, ìdánwò nódù, ìṣọ̀kan pẹpẹ pàṣípààrọ̀, ìwádìí àti ẹ̀kọ́  
+- A máa ń lo àwọn owó **TAZ** dípò ZEC, wọn kò sì ní iye gidi  
+- Testnet ṣe pàtàkì kí a tó gbé àwọn ẹ̀yà ara kalẹ̀ fún lílò lórí Mainnet
+
+## Àwọn Ojú-ewé Tó Jọmọ́
+
+- [Faucets](/using-zcash/faucets): ibi tí o ti lè gba TAZ
+- [Wallets](/using-zcash/wallets): Àwọn Àpò Owó tó ṣe àtìlẹ́yìn fún Testnet
+- [Zebra Full Node](/zcash-tech/zebra-full-node): nódù tí o máa ṣiṣẹ́ fún Testnet
+- [Zcash Network Upgrades](/start-here/network-upgrades): ohun tí a máa ń dán wò kí Mainnet tó ṣiṣẹ́

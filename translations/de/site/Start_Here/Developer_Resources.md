@@ -14,8 +14,8 @@ Der Stack hat sich 2026 stark verändert. zcashd, das den Großteil seiner Gesch
 | Ebene | Was verwenden | Beginne mit |
 |:--|:--|:--|
 | Vollständiger Knoten | Zebra oder Zakura | [Das Zebra Book](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
-| Wallet für vollständige Knoten | Zallet, in Beta | [Das Zallet Book](https://zcash.github.io/zallet/) |
-| Light-Wallet-Server | Zaino oder lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Wallet für vollständige Knoten | Zallet, in der Betaphase | [Das Zallet Book](https://zcash.github.io/zallet/) |
+| Light-Wallet-Server | Mehrere Optionen | [Lightwallet-Seite](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Wallet-Bibliotheken | Die librustzcash Crates | [librustzcash](https://github.com/zcash/librustzcash) |
 | Mobilgeräte | Android- und iOS-SDKs | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Spezifikation | Protokollspezifikation und ZIPs | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ Zur zugrunde liegenden Kryptografie lies [Das halo2 Book](https://zcash.github.i
 
 ## Testnet
 
-Testnet ist eine separate Chain mit wertlosen Coins namens TAZ. Sowohl Zebra als auch Zakura können damit betrieben werden, und die [Testnet-Anleitung](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) behandelt die Knotenkonfiguration.
+Testnet ist eine separate Chain mit wertlosen Coins namens TAZ. Sowohl Zebra als auch Zakura können damit betrieben werden, und die [Testnet-Anleitung](https://zechub.wiki/using-zcash/testnet) behandelt die Knotenkonfiguration.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) ist ein funktionierender Testnet-Block-Explorer mit einem Mainnet-Gegenstück unter [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) ist ein funktionierender Testnet-Block-Explorer von ZecBlock (früher CipherScan) mit einem Mainnet-Gegenstück unter [zecblock.com](https://zecblock.com/). Die [REST API](https://api.testnet.cipherscan.app/api/blocks) und der lightwalletd-Endpunkt (`lightwalletd.testnet.cipherscan.app:443`) für das Testnet sind in der [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) aufgeführt.
 
-TAZ zu erhalten, ist der umständliche Teil, da die in älterer Dokumentation verlinkten Faucets nicht mehr antworten. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) ist ein von der Community betriebener Faucet, der „einen eigenen Knoten, wallet und Miner“ betreibt, „shielded z2z drips“ auszahlt und Auszahlungen mit „Browser-Proof-of-Work statt einem Captcha-Anbieter“ absichert. Er ist unter der MIT-Lizenz Open Source. Falls er nicht verfügbar ist, frage im Zcash-R&D-Discord, was auch die Zcash-Dokumentation selbst vorschlägt.
-
-## Allgemeine Dokumentation
-
-[Zcash-Dokumentation](https://zcash.readthedocs.io/en/latest/) ist weiterhin die umfassendste einzelne Quelle und behandelt Protokollkonzepte, Integration und Mining. Lies sie mit etwas Vorsicht. Sie ist auf zcashd versioniert, sodass Teile davon einen Knoten beschreiben, der nicht mehr läuft, während die Abschnitte zum Protokoll und zu Light Clients weiterhin nützlich sind. Das dort verfügbare [Bedrohungsmodell der Zcash Wallet App](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) ist lesenswert, bevor du etwas entwickelst, das die Privatsphäre von Benutzern berührt.
-
-Wenn du bei Blockchains im Allgemeinen neu bist, ist [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) die übliche Empfehlung für die gemeinsamen Grundlagen und kann kostenlos vollständig gelesen werden. Abgeschirmte Transaktionen werden darin nicht behandelt.
+Siehe unsere Faucet-Seite, um TAZ zu erhalten: [hier](https://zechub.wiki/using-zcash/faucets)
 
 ## Andere Tools, die Entwickler erwähnt haben
 
 [Arti](https://docs.rs/arti/latest/arti/) ist die Rust-Implementierung von Tor und wird von zcash_client_backend verwendet, um Wallet-Traffic weiterzuleiten. [Tailscale](https://github.com/tailscale/tailscale) wird für die Verbindung mit einem selbst betriebenen Knoten erwähnt. [warp2](https://github.com/hhanh00/warp2) ist eine schnelle Synchronisierungsimplementierung von Hanh, wurde jedoch seit 2023 nicht aktualisiert.
 
 Wenn du mit einem KI-Coding-Agenten entwickelst, [Zcash Agent Skills](/guides/zcash-agent-skills) behandelt Zcash Labs' zcash-skills: Hinweise zum aktuellen Stack (Zakura, Ironwood, Light Clients, zcash.js), die der Agent liest, bevor er Code schreibt. Vergleiche ihre verifizierten Daten mit den Seiten zu Netzwerk-Upgrades.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) enthält ZIP 320 Testvektoren für TEX-Adressen, darunter ungültige Eingaben, die Parser falsch verarbeiten, sowie einen Referenz-Codec (MIT).
 
 ## Community und Veranstaltungen
 
@@ -106,4 +102,4 @@ Sie werden beibehalten, weil ältere Artikel auf sie verlinken und weil sie weit
 
 Wenn du eine Ressource hinzufügen möchtest oder hier etwas Veraltetes entdeckst, eröffne ein Issue oder einen Pull Request. Teams haben nicht immer die Kapazität, alles aktuell zu halten, und Hinweise darauf, worauf du gestoßen bist, helfen dabei, die Anleitungen gezielt zu verbessern.
 
-**Zuletzt aktualisiert:** August 2026
+**Zuletzt aktualisiert:** Dezember 2026

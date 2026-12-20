@@ -1,97 +1,117 @@
-# Gbígba Ìsọfúnni Àdáni padà
+# Ìwádìí Ìsọfúnni Àṣírí (Private information retrieval)
 
-## TL;DR
+## Ní Ṣókí (TL;DR)
 
-- Àtúnṣe ìsọfúnni àdáni, tàbí PIR, jẹ́ kí èlò kan mú ohunkan wá láti inú ibi-ìpamọ̀ àwọn oníṣẹ láìjẹ́ pé olùtọ́jú náà mọ èyí tí a béèrè fún.
-- Zcash nílò èyí nítorí pé àpò ìpamọ́ kan kò lè béèrè lọ́wọ́ àwọn oníṣẹ̀ tí ìdánwò wọn jẹ ti òun láì fi ara rẹ̀ hàn.
-- Loni awọn apamọwọ gba lati ayelujara ati ki o àyẹwò data siwaju sii ju ti won nilo, eyi ni a pataki idi isọdọkan jẹ lọra
-- PIR yoo jẹ ki apamọwọ kan mu data tirẹ nikan ni ikọkọ, yiyọ idena naa lakoko ti o n tọju asiri alainibajẹ.
-- O jẹ agbegbe iwadii ti nṣiṣe lọwọ fun Zcash, o lagbara ninu imọran, ati ṣiṣe ni iṣe si awọn apamọwọ gidi.
+- Ìwádìí Ìsọfúnni Àṣírí (Private information retrieval), tàbí PIR, ń jẹ́ kí ẹ̀rọ kan gbé ohun kan wá láti inú ìpamọ́ dátà (database) sẹ́fà kan láìjẹ́ kí sẹ́fà náà mọ ohun tí a béèrè fún
+- Zcash nílò èyí nítorí pé Àpò Owó àṣírí kan kò lè béèrè lọ́wọ́ sẹ́fà kan àwọn Ìṣípò Owó (transaction) wo ni tirẹ̀ láìjẹ́ kí ara rẹ̀ hàn
+- Lónìí àwọn Àpò Owó ń gba àti ń ṣàyẹ̀wò dátà tí ó pọ̀ gan-an ju èyí tí wọ́n nílò lọ, èyí sì jẹ́ ìdí pàtàkì kan tí ìṣiṣẹ́pọ̀ (syncing) fi ń lọ lọ́ra
+- PIR yóò jẹ́ kí Àpò Owó kan gba dátà tirẹ̀ nìkan ní àṣírí, yóò sì mú ìdíwọ́ yẹn kúrò nígbà tí ó ń pa àṣírí mọ́
+- Ó jẹ́ pápá ìwádìí tí ń lọ lọ́wọ́ fún Zcash, ó lágbára ní ìmọ̀-ìrònú, a sì ń ṣiṣẹ́ láti mú kí ó wúlò fún àwọn Àpò Owó gidi
+- Àfihàn alààyè ti wà tẹ́lẹ̀: [ZecBlock Private](https://private.zecblock.com) ni olùṣàwárí Búlọ́ọ̀kù (block explorer) àkọ́kọ́ tí ó kún fún Zcash tí ó dá lórí PIR (àwọn Ìṣípò Owó, àwọn Búlọ́ọ̀kù, àti àwọn Àdírẹ́sì Kírípítò)
 
-<br/>
+## Ìṣòro tí PIR ń yanjú fún Zcash
 
-## Ta ni èyí wà fún?
+Zcash ń fi ẹni tí Ìṣípò Owó kan jẹ́ fún pamọ́. Àṣírí yẹn ń dá ìbéèrè tí kò rọrùn sílẹ̀: bí Nẹ́tíwọ́ọ̀kì kò bá lè rí àwọn Ìṣípò Owó tí ó jẹ́ tìrẹ, báwo ni Àpò Owó rẹ fúnra rẹ̀ yóò ṣe rí wọn?
 
-- Ẹnikẹni ti o ba ṣe iyalẹnu bi apamọwọ ikọkọ kan ṣe le wa awọn owó tirẹ laisi didasilẹ eyi ti wọn jẹ.
-- Awọn tuntun ti o tẹsiwaju lati ri PIR mẹnuba lẹgbẹẹ iṣẹ iṣiro Zcash.
-- Àwọn olùkà tí ó fẹ́ kókó náà lákọ̀ọ́kọ́ àti ẹ̀rọ ìkọ̀wé ní abẹ́ rẹ̀ lẹ́yìn èyí.
+Lónìí, ìdáhùn náà jẹ́ èyí tí ó tààrà. Àpò Owó kan kò lè béèrè lọ́wọ́ sẹ́fà kan pé àwọn Ìṣípò Owó wo ni tèmi, nítorí pé ìbéèrè yẹn yóò fi hàn ní pàtó ohun tí Zcash ń gbìyànjú láti fi pamọ́. Nítorí náà, dípò èyí, Àpò Owó náà ń gba ọ̀pọ̀lọpọ̀ dátà wá, ó sì ń dán ohun kọ̀ọ̀kan wò ní ẹ̀rọ náà fúnra rẹ̀ láti rí èyí tí ó jẹ́ tirẹ̀. Ó ń ṣiṣẹ́, ó sì ń pa àṣírí mọ́, ṣùgbọ́n ó lọ lọ́ra, ó sì wúwo. Ìṣàyẹ̀wò yìí jẹ́ ọ̀kan nínú àwọn ìdí pàtàkì tí ìṣiṣẹ́pọ̀ Àpò Owó fi lè dàbí ẹni tí ó lọ lọ́ra.
 
-<br/>
+Ohun tí ó dára jùlọ yóò jẹ́ ọ̀nà kan tí Àpò Owó yóò fi béèrè lọ́wọ́ sẹ́fà kan fún dátà tirẹ̀ gan-an, kí ó sì gbà á, láìjẹ́ kí sẹ́fà náà mọ ohun tí a béèrè rárá. Ìyẹn gan-an ni Ìwádìí Ìsọfúnni Àṣírí ń pèsè.
 
-## Ìṣòro tí PIR yanjú fún Zcash
+## Kí ni PIR
 
-Zcash fi ẹni tí ìnáwó náà jẹ́ fún pamọ̀. Ìdáàbòbò yìí dá ìbéèrè kan tó ń dààmú sílẹ̀: bí nẹ́tàwọ̀n kò bá lè rí àwọn ìnájà ti ó wà lọ́dọ̀ rẹ, báwo ni àpòòwé tìrẹ ṣe máa wá wọn?
+Ìwádìí Ìsọfúnni Àṣírí jẹ́ ọ̀nà ìmọ̀-ìṣàmìpamọ́ (cryptographic) kan tí ó ń jẹ́ kí oníbàárà kan kà ẹ̀ka kan láti inú ìpamọ́ dátà sẹ́fà kan láìfi hàn fún sẹ́fà náà ẹ̀ka tí ó kà.
 
-Today the answer is blunt. A wallet cannot ask a server which transactions are mine, because that question would reveal exactly what Zcash is trying to hide. So instead the wallet downloads a large amount of data and tests each item locally to see what belongs to it. It works, and it preserves privacy, but it is slow and heavy. This scanning is one of the main reasons wallet syncing can feel sluggish.
+Fojú inú wò ó: ilé-ìkàwé kan níbi tí ìwọ lè gba ìwé gan-an tí ìwọ fẹ́, ṣùgbọ́n olùtọ́jú ilé-ìkàwé kò mọ ìwé tí wọ́n fún ọ rárá. Ìwọ gba ohun tí ìwọ fẹ́, ìfẹ́ rẹ sì wà ní àṣírí. PIR ni ẹ̀dà ìṣirò ti èrònǹgbà yẹn, tí a ń lò fún ìpamọ́ dátà èyíkéyìí.
 
-Ohun ti o dara julọ ni ọna fun apamọwọ lati beere olupin kan fun gangan data tirẹ, ati gba rẹ, laisi olupin naa kọ ẹkọ ohun ti a beere. Iyẹn jẹ deede kini gbigba alaye ikọkọ pese.
+A ti ń kọ́ nípa èrònǹgbà yìí nínú ìmọ̀-ìṣàmìpamọ́ fún ọ̀pọ̀lọpọ̀ ọdún. Chor, Goldreich, Kushilevitz, àti Sudan ni wọ́n kọ́kọ́ gbé e kalẹ̀ ní 1995, wọ́n sì ṣàpèjúwe ọ̀nà sẹ́fà púpọ̀, ẹ̀dà sẹ́fà kan ṣoṣo àkọ́kọ́ sì tẹ̀le ní 1997 láti ọwọ́ Kushilevitz àti Ostrovsky. Kì í ṣe nǹkan tí Zcash hùmọ̀, pápá tí ó ti fìdí múlẹ̀ ni, tí Zcash sì ń lò nísinsìnyí fún ìṣòro gidi kan tí ó ṣoro láti yanjú.
 
-<br/>
+## Báwo ni PIR ṣe ń ṣiṣẹ́, ní ìpele àkọ́kọ́
 
-## Kí ni PIR?
+Ọ̀nà gbòòrò méjì ni ó wà láti kọ́ PIR, ìyàtọ̀ náà sì ṣe pàtàkì.
 
-Ìwífún ìsọ̀rọ̀ àdáni jẹ́ ọ̀nà ìdánimọ̀ tí ó ń jé kí oníṣe ka àkọsílẹ̀ kan láti inú ibi-ìpamọ́ àwọn ohun èlò alágbàtà láìfi hàn sí olùrànlọ́wọ́ náà èyí tó kà.
+Èkínní ń lo àwọn sẹ́fà púpọ̀. Oníbàárà náà ń fi ẹ̀ka kan ti ìbéèrè ránṣẹ́ sí ọ̀kọ̀ọ̀kan àwọn sẹ́fà mélòó kan, ó sì ń so àwọn ìdáhùn wọn pọ̀ ní ẹ̀rọ rẹ̀ fúnra rẹ̀. Kò sí sẹ́fà kan ṣoṣo tí ó rí i tó láti mọ ohun tí a béèrè. Èyí gbéṣẹ́, ṣùgbọ́n ó gbára lé pé àwọn sẹ́fà kò gbìmọ̀ pọ̀ láti ṣe àdìlú, èyí tí ó ṣòro láti ṣèdíjú rẹ̀ nínú ayé gidi.
 
-fojú inú wo ilé ìkàwé kan níbi tí o ti lè rí ìwé tóo fẹ́ gbà, ṣùgbọ́n olùtọ̀nà ọ̀hún kò mọ èyí tí wọ́n fún ẹ. ìwọ ni yóò gba ohun náà, àti pé àwọn nǹkan rẹ ò ní jẹ àjèjì sí ẹnikẹ́ni. PIR jẹ́ èrò orí ìṣirò nípa irú ìmọ̀ràn bẹ́ẹ̀, a sì lò ó lórí báńkì èyíkéyìí.
+Èkejì ń lo sẹ́fà kan ṣoṣo àti ìmọ̀-ìṣàmìpamọ́ tí ó gbọ́n dípò àwọn ẹgbẹ́ púpọ̀. Níbí, oníbàárà náà gbára lé irinṣẹ́ pàtàkì kan tí a ń pè ní Ìṣàmìpamọ́ Homomorphic (homomorphic encryption), èyí sì ni ọ̀nà tí ó wúlò jùlọ fún ìgbékalẹ̀ gidi, nítorí pé kò nílò àwọn sẹ́fà púpọ̀ tí kò gbìmọ̀ pọ̀.
 
-The concept has been studied in cryptography for decades. It was first introduced in 1995 by Chor, Goldreich, Kushilevitz, and Sudan, who described the multiple server approach, and the first single server version followed in 1997 from Kushilevitz and Ostrovsky. It is not something Zcash invented, it is an established field that Zcash is now applying to a real and stubborn problem.
+## Ìlànà náà: Ìṣàmìpamọ́ Homomorphic
 
-<br/>
+Ìṣàmìpamọ́ Homomorphic jẹ́ irú ìṣàmìpamọ́ kan tí ó ń jẹ́ kí sẹ́fà kan ṣe ìṣirò lórí dátà nígbà tí ó ṣì wà ní ìṣàmìpamọ́. Sẹ́fà náà ń pèsè ìdáhùn tí a ṣàmìpamọ́ tí ó tọ́ láìrí àwọn iye tí ó wà nísàlẹ̀ rárá.
 
-## Bí PIR ṣe ń ṣiṣẹ́, ní ìpele àkọ́kọ́
+Èyí ni èrònǹgbà tí ó wà lẹ́yìn PIR sẹ́fà kan tí a kọ́ lọ́nà yìí. Oníbàárà náà fẹ́ nǹkan kẹta nínú àkọsílẹ̀ kan. Ó kọ́ ìbéèrè kan tí ó jẹ́, ní ti gidi, “bẹ́ẹ̀ ni” tí a ṣàmìpamọ́ fún ipò kẹta àti “rárá” tí a ṣàmìpamọ́ fún gbogbo ipò yòókù. Fún sẹ́fà náà, ìbéèrè yìí kàn jẹ́ ariwo tí kò ní ìtumọ̀, kò lè dámọ̀ ipò tí ó ní “bẹ́ẹ̀ ni”.
 
-Ọ̀nà méjì ló wà láti kọ́ PIR, ìyàtọ̀ sì ṣe pàtàkì.
+Sẹ́fà náà wá ń so ìpamọ́ dátà rẹ̀ pọ̀ mọ́ ìbéèrè tí a ṣàmìpamọ́ yìí nípa lílo àwọn ànímọ́ pàtàkì ti Ìṣàmìpamọ́ Homomorphic, ó ń fi ohun kọ̀ọ̀kan tí a tọ́jú pọ̀ mọ́ “bẹ́ẹ̀ ni” tàbí “rárá” tí ó bá a mu, ó sì ń so àwọn àbájáde pọ̀. Ohun tí ó jáde ni àkópọ̀ kan ṣoṣo tí a ṣàmìpamọ́ tí ó ní nǹkan gan-an tí oníbàárà náà fẹ́, kò sì sí nǹkan tí ń fi hàn èwo ni. Oníbàárà náà ń tú àkópọ̀ yẹn kúrò nínú ìṣàmìpamọ́, ó sì ń kà á nǹkan tirẹ̀. Sẹ́fà náà ti dá ìbéèrè náà lóhùn láìmọ ìbéèrè náà rárá.
 
-Àkọ́kọ́ máa ń lo ọ̀pọ̀lọpọ̀ àwọn servers. Olùgbérè náà rán gbogbo àwọn server lọ láti ṣe ìwádìí, tí yóò sì pa ìdáhùn wọn pọ̀ ní àdúgbò. Kò sí sérver kan ṣoṣo tó rí ohun tí wọ́n béèrè fún yìí mọ́. Èyí jẹ́ òótọ́ o, ṣùgbọ́n ó dá lórí wípé àwọn sérvérì kò bá ara wọn lòdì-kejì, èyí ti ó ṣòro lati ṣèlérí nínú ayé gidi.
+Ẹ̀dà tí ó lágbára jù, tí a ń pè ní symmetric PIR, ń fi ìdánilójú kejì kún un: oníbàárà náà mọ̀ nípa nǹkan tí ó béèrè nìkan, kò sì mọ nǹkan kan nípa ẹ̀ka mìíràn nínú ìpamọ́ dátà. Èyí ń dáàbò bo ìpamọ́ dátà àti oníbàárà náà.
 
-Nibi, onibara nlo ohun elo pataki ti a pe ni homomorphic encryption. Eyi jẹ itọsọna to wulo julọ fun awọn imuse gidi nitori ko nilo ọpọlọpọ awọn olupin ti kii ṣe collude .
+## Wíwo tímọ́tímọ́ fún àwọn òǹkàwé ìmọ̀-ẹ̀rọ
 
-<br/>
+Àwọn ètò sẹ́fà kan òde òní dá lórí ìmọ̀-ìṣàmìpamọ́ lattice (lattice cryptography), ní pàtàkì èròǹgbà learning with errors. Ìbéèrè oníbàárà náà jẹ́ vector àwọn ciphertext, ìṣàmìpamọ́ ẹyọ kan ní ipò àfojúsùn àti òdo ní ibòmíì, ìṣàmìpamọ́ náà sì jẹ́ additively homomorphic, nítorí náà sẹ́fà náà lè so àwọn ciphertext pọ̀, kí ó sì fi àwọn ẹ̀ka ìpamọ́ dátà tí kò ní ìṣàmìpamọ́ pọ̀ wọ́n láìtú wọn kúrò nínú ìṣàmìpamọ́.
 
-## Ọna náà: ìdìkọ̀ọ́pọ̀ homomorphic encryption
+Sẹ́fà náà ń ka ìpamọ́ dátà sí matrix, ó ń lo vector ìyàn tí a ṣàmìpamọ́, ó sì ń dá ciphertext kan ṣoṣo padà tí ó tú sí ìlà tí a fẹ́. Nítorí pé a kò lè ṣe ìyàtọ̀ ìbéèrè náà sí ariwo àrànbá, sẹ́fà náà kò rí ìsọfúnni kankan nípa àtọ́ka náà.
 
-Homomorphic encryption je iru ifasilẹ ti o jẹ ki olupin kan ṣe iṣiro lori data lakoko ti o wa ni titẹ sii. Olupese naa nmu idahun itọkasi to tọ laisi ri awọn iye ipilẹ.
+Ìdíwọ́ tí ó ti wà láti ìgbà pípẹ́ ni ìnáwó. Lọ́nà tí kò gbọ́n, sẹ́fà náà gbọ́dọ̀ fọwọ́ kan gbogbo ẹ̀ka nínú ìpamọ́ dátà fún ìbéèrè kọ̀ọ̀kan, èyí tí ó gbówó lórí ìṣirò, àwọn ciphertext sì tóbi, èyí tí ó gbówó lórí bandwidth. Ìwádìí tuntun ń koju èyí pẹ̀lú ìmúrasílẹ̀ ṣáájú (preprocessing), àwọn ètò bíi SimplePIR àti FrodoPIR ń jẹ́ kí sẹ́fà náà múra ìpamọ́ dátà sílẹ̀ ṣáájú àkókò, kí ó sì fún oníbàárà kọ̀ọ̀kan ní ìtọ́kasí kékeré, kí ó sì gbé ọ̀pọ̀ iṣẹ́ náà sí ìpele àìlórí-ikanni (offline), kí àwọn ìbéèrè alààyè lè yá kíákíá. Ànfààní ẹ̀gbẹ́ tí ó wúlò ni pé a tún ka àwọn ìkọ́lé tí ó dá lórí lattice sí èyí tí ó lè koju àwọn ìkọlù quantum, èyí tí ó bá ìgbésẹ̀ gbòòrò Zcash lọ síbi àṣírí lẹ́yìn-quantum (post-quantum).
 
-Eyi ni ero ti o wa lẹhin PIR olupin-ọkan kan ṣe ọna yii. Onibara fẹ nkan nọmba mẹta lati inu atokọ kan. O kọ ibeere kan eyiti, ni ipa, jẹ bẹẹni ti a fi pamọ fun ipo kẹta ati pe ko si ohun elo fun gbogbo awọn ipo miiran. Si olupin naa, ìbéèrè yi nikan ni ariwo alainiye, ko le sọ eyi ti ipo mu bẹẹni.
+## PIR nínú Zcash
 
-The server then combines its database with this encrypted query using the special properties of homomorphic encryption, multiplying each stored item by the matching encrypted yes or no and adding the results together. What comes out is a single encrypted package that contains exactly the item the client wanted, and nothing reveals which one it was. The client decrypts that package and reads its item. The server has answered the question without ever knowing the question.
+PIR jẹ́ apá kan ìsápá láti mú kí Zcash jẹ́ aláṣírí àti yára ní ìwọ̀n ńlá.
 
-Ẹ̀dà tó lágbára jù, tí a pè ní PIR symmetric, fi ìdánilójú kejì kún un: oníbàárà mọ ohun tó béèrè fún nìkan ni kò sì mọ nǹkankan nípa àwọn àkọsílẹ̀ mìíràn nínú ibi ìpamọ́. Èyí dáàbò bo ibùdó-ìpèsè náà àti onítọ̀hún pàápàá.
+Àfojúsùn ni ìdíwọ́ ìṣàyẹ̀wò Àpò Owó tí a ṣàpèjúwe ṣáájú. Iṣẹ́ ní Valar Group ń ṣe àgbékalẹ̀ àwọn ìlànà ìwádìí ìsọfúnni àṣírí kí Àpò Owó lè gba dátà tirẹ̀ láti ọ̀dọ̀ sẹ́fà kan láìjẹ́ kí sẹ́fà náà mọ àwọn ẹ̀ka tí a béèrè. Ìlò kan tí ó ṣe pàtó ni ṣíṣàyẹ̀wò àwọn nullifier ní àṣírí. nullifier jẹ́ àmì tí ó yàtọ̀ síra tí a ń tẹ̀jáde nígbà tí a bá lo Ẹyọ-owó (note) kan, èyí tí ó ń dènà kí a má lo owó kan náà lẹ́ẹ̀mejì. Àpò Owó sábà nílò láti ṣàyẹ̀wò bóyá nullifier kan tí a fún ti farahàn tẹ́lẹ̀, ní ọ̀rọ̀ mìíràn bóyá Ẹyọ-owó kan ṣì wà tí a kò lò, ṣíṣe èyí nípasẹ̀ sẹ́fà kan lónìí lè fi hàn ẹyọ-owó tí a ń béèrè nípa rẹ̀. Ìwádìí Ìsọfúnni Àṣírí ń jẹ́ kí Àpò Owó béèrè ìbéèrè yẹn láìfi hàn nullifier tí ó jẹ́ àníyàn rẹ̀. Apá àkọ́kọ́ tí ó ṣe gbangba ni [pir-client](https://docs.rs/crate/pir-client/0.1.0) Rust crate (ẹ̀dà 0.1.0). Ó ń gba àwọn proof àìjẹ́-ọmọ-ẹgbẹ́ nullifier nípasẹ̀ ìbéèrè YPIR onípele méjì, nítorí náà àwọn Àpò Owó tí ó ń kópa nínú ìdìbò tí a dáàbò bò kò ní láti gba gbogbo àkójọ nullifier wá. README rẹ̀ ń tọ́ka sí iṣẹ́ vote-nullifier-pir ti Valar Group. Èyí wà lẹ́gbẹ̀ẹ́ àwọn iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì mìíràn, pẹ̀lú Project Tachyon àti sọ́fítíwè nódù tuntun, tí a gbèrò láti mú àwọn ààlà iṣẹ́ tí ń dènà àwọn Àpò Owó àṣírí lónìí kúrò.
 
-<br/>
+Ó ṣe pàtàkì láti sọ òtítọ́ nípa ìpele tí a wà. Èyí jẹ́ ìwádìí àti iṣẹ́ ẹ̀rọ tí ń lọ lọ́wọ́, kì í ṣe ànímọ́ tí ó ti parí tí a ti fi ránṣẹ́. Èrònǹgbà náà ti fìdí múlẹ̀ dáadáa, a sì ti pinnu ọ̀nà, ṣùgbọ́n ṣíṣe PIR ní ètò tí ó gbéṣẹ́ tó fún àwọn Àpò Owó ojoojúmọ́ lórí àwọn ẹ̀rọ ojú-ọ̀nà ni gan-an apá tí ó ṣòro tí a ń ṣiṣẹ́ lé lórí nísinsìnyí.
 
-## Àyẹ̀wò tó jinlẹ̀ fún àwọn òǹkàwé tí wọ́n mọ̀ nípa ẹ̀rọ kòmpútà.
+## Àpẹẹrẹ alààyè: ZecBlock Private
 
-Modern single-server schemes are built on lattice cryptography, most commonly the learning with errors assumption. The client's query is a vector of ciphertexts, an encryption of one at the target index and zero elsewhere, and the encryption is additively homomorphic, so the server can add ciphertexts and multiply them by plaintext database entries without decrypting.
+Ní Oṣù Kọkànlá 2026 ZecBlock ṣe ìfilọ́lẹ̀ **ZecBlock Private** (private.zecblock.com), ẹ̀dà kan ti olùṣàwárí rẹ̀ tí ó ń lo ìwádìí ìsọfúnni àṣírí fún wíwa àwọn Ìṣípò Owó, àwọn Búlọ́ọ̀kù, àti àwọn Àdírẹ́sì Kírípítò.
 
-Olùgbéejáde náà máa ń ṣe ìwádìí nípa ibi-ìpamọ́ bí matrix, ó sì fi àdìpọ̀ àwọn ohun tí a ti kọ sínú ìwé yìí síbi tó yẹ. Nítorí pé ìbéèrè kò yàtọ̀ sí ariwo àìròtójúṣe, olúgbéeṣé kì í rí ìmọ̀ kankan lórí àmì ọ̀rọ̀ inú rẹ̀.
+Èyí ni olùṣàwárí Búlọ́ọ̀kù Zcash àkọ́kọ́ tí ó kún (tí ó ń bo àwọn Ìṣípò Owó, àwọn Búlọ́ọ̀kù, àti àwọn Àdírẹ́sì Kírípítò) tí a kọ́ lórí PIR. Àwọn àfihàn olùṣàwárí PIR ṣáájú kàn sí àwọn ìbéèrè tí ó dín jù bíi àwọn ìyọ̀kù owó àdírẹ́sì.
 
-The historic obstacle has always been cost. Naively, the server must touch every entry in the database for each query, which is expensive in computation, and the ciphertexts are large, which is expensive in bandwidth. Recent research attacks this with preprocessing, schemes such as SimplePIR and FrodoPIR let the server prepare the database ahead of time and hand each client a small hint, pushing much of the work into an offline phase so that live queries become fast. A useful side benefit is that lattice-based constructions are also considered resistant to quantum attacks, which aligns with Zcash's wider move toward post-quantum privacy.
+### Báwo ni wíwa àṣírí ṣe ń ṣiṣẹ́
 
-<br/>
+- A ṣàmìpamọ́ ìbéèrè náà (ID Ìṣípò Owó, gíga/hash Búlọ́ọ̀kù, tàbí àdírẹ́sì) pátápátá nínú aṣàwákiri (browser) náà kí a tó rán an.
+- Sẹ́fà náà ń ṣiṣẹ́ lórí gbogbo àkójọ dátà tí a tẹ̀jáde láìmọ àkọsílẹ̀ tí a béèrè.
+- Sẹ́fà náà ń dá ìdáhùn kan ṣoṣo tí a ṣàmìpamọ́ padà tí aṣàwákiri nìkan lè tú kúrò nínú ìṣàmìpamọ́.
+- A kò lè ṣe ìyàtọ̀ wíwa nǹkan tí ó wà sí wíwa nǹkan tí kò sí (ìwọ̀n àti ìrísí ìbéèrè kan náà).
 
-## PIR ni Zcash
+Lẹ́yìn wíwa kọ̀ọ̀kan, ojú-òpó náà ń fi àkópọ̀ kúkúrú hàn ní pàtó ohun tí a rán, èyí tí ó ń jẹ́ kí ó rọrùn láti ṣàyẹ̀wò ànímọ́ àṣírí náà.
 
-PIR jẹ apakan ti igbiyanju lati ṣe Zcash ni ikọkọ ati iyara lori iwọn.
+### Àwọn ìgbésẹ̀ ìṣèdíjú
 
-The wallet scanning bottleneck described earlier is the target. Work at the Valar Group is developing private information retrieval techniques so that a wallet can fetch its own data from a server without the server learning which entries were requested. One concrete application is checking nullifiers privately. A nullifier is a unique marker published when a note is spent, which stops the same funds being spent twice. A wallet often needs to check whether a given nullifier has appeared yet, in other words whether a note is still unspent, and doing that through a server today can leak which note is being asked about. Private information retrieval lets the wallet ask that question without revealing which nullifier it cares about. This sits alongside other scaling work, including Project Tachyon and new node software, aimed at removing the performance limits that hold back private wallets today.
+A ń fi Àmì-ìfọwọ́sí Kíríptógíràfì (signature) sí gbogbo ìtẹ̀jáde dátà. Aṣàwákiri náà ń ṣèdíjú Àmì-ìfọwọ́sí Kíríptógíràfì lórí gbogbo àbájáde kí ó tó fi wọ́n hàn, nítorí náà sẹ́fà tí ó ní ìwà ipá tàbí tí ó ní àṣìṣe kò lè fi dátà mìíràn rọ́pò rẹ̀.
 
-O ṣe pataki lati jẹ olóòótọ́ nípa ipele. Eyi ni iwadi ati imọ-ẹrọ ti nṣiṣe lọwọ, kii ṣe ẹya pari kan, fifunni. Erongba naa wa daradara ati itọsọna ti ṣeto, ṣugbọn ṣiṣe PIR munadoko to fun awọn apamọwọ lojoojumọ lori awọn ẹrọ lasan ni gangan apakan lile ti a ṣiṣẹ lori bayi.
+### Ìtuntun Dátà
 
-<br/>
+A ń tẹ̀jáde àwọn Búlọ́ọ̀kù tuntun ní gbogbo ìṣẹ́jú àáyá mélòó kan. Dátà lórí olùṣàwárí àṣírí sábà wà ní nǹkan bí 20 ìṣẹ́jú àáyá ní ìbámu pẹ̀lú olùṣàwárí ZecBlock déédé.
 
-## Àwọn èrò òdì tó wọ́pọ̀ nípa àwọn èèyàn
+### Ìnáwó Bandwidth
 
-- PIR pamọ ohun ti o beere, ko ṣe dandan lati farapamọ pe o kan si olupin naa rara, metadata ipele nẹtiwọki jẹ ibakcdun ọtọtọ
-- PIR kìí ṣe àrà òdì sí Zcash, ó jẹ́ ohun èlò ìkọ̀wé tí wọ́n ń lò fún gbogbo ènìyàn ti Zcash fi n ṣòfin láti dáàbò bo ẹrù owó.
-- Ṣiṣiṣẹpọ iyara lati PIR jẹ ibi-afẹde ti o wa ni ilọsiwaju, kii ṣe ẹya tẹlẹ ninu awọn apamọwọ
-- Gbigba ohun gbogbo silẹ ati lilọ kiri ni agbegbe, ọna lọwọlọwọ jẹ ikọkọ ṣugbọn o lọra. PIR ṣe ifọkansi lati tọju asiri lakoko ti n yọkuro irẹlẹ naa
+PIR gbówó ju wíwa déédé lọ nítorí pé sẹ́fà náà gbọ́dọ̀ fọwọ́ kan gbogbo àkójọ dátà:
 
-<br/>
+- Wíwa Ìṣípò Owó: nǹkan bí 1.2 MB tí a gbé sókè
+- Wíwa Àdírẹ́sì Kírípítò: nǹkan bí 0.4 MB tí a gbé sókè
 
-## Àwọn ojúewé tó ní í ṣe pẹ̀lú rẹ̀
+Èyí ni ìnáwó gidi tí sẹ́fà náà ń san nítorí pé kò mọ nǹkan kan nípa ìbéèrè náà.
 
-- [Ìṣètò Ọ̀rọ̀-ìpamọ́ Zcash Wallet](https://zechub.wiki/zcash-tech/zcash-wallet-syncing) - ìdí tí ìfọwọ́sowọ́pọ̀ fi ń ṣiṣẹ́ bó ṣe rí lónìí
-- [Àwọn Ìkànnì Lightwallet Nodes](https://zechub.wiki/zcash-tech/lightwallet-nodes) - awọn ina onibara awoṣe PIR yoo mu dara si
-- [àwọn zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) - awọn miiran pataki cryptographic ọpa sile Zcash ìpamọ
-- [Ààbò Lẹ́yìn Ìmúninímù-Ìwéko](https://zechub.wiki/zcash-tech/post-quantum-security) - ìdí tí àwọn ọ̀nà tó dá lórí lílo àgbá ṣe pàtàkì fún ọjọ́ iwájú
+### Ìmúṣe Oníbàárà
+
+Oníbàárà aṣàwákiri náà jẹ́ wrapper Rust → WebAssembly (ní báyìí ó wà nínú ibi ìpamọ́ ZecBlock lábẹ́ `prototype/pir-browser`). A kọ́ ọ lórí àwọn library PIR orísun-ṣíṣí láti Valar Group. A kò tíì tẹ̀jáde wrapper náà gẹ́gẹ́ bí npm package tí ó dúró fúnra rẹ̀, ṣùgbọ́n a gbèrò rẹ̀.
+
+### Ìyàtọ̀ sí PIR Àpò Owó
+
+ZecBlock Private ń fi PIR hàn fún dátà chain **gbangba** (wíwa Ìṣípò Owó, Búlọ́ọ̀kù, tàbí àdírẹ́sì tí a mọ̀ láìfi hàn èwo ni). **Kò** yanjú ìṣòro Àpò Owó tí ó ṣòro jù ti wíwa àwọn Ẹyọ-owó tí ó jẹ́ ti viewing key ní àṣírí tàbí ṣíṣàyẹ̀wò àwọn nullifier ní àṣírí fún àwọn ẹyọ-owó tí a kò lò. Àwọn yẹn ṣì jẹ́ pápá ìwádìí tí ń lọ lọ́wọ́.
+
+## Àwọn èrò tí kò tọ́ tí ó wọ́pọ̀
+
+- PIR ń fi ohun tí ìwọ béèrè pamọ́, kò pọn dandan pé ó fi pamọ́ pé ìwọ kàn sí sẹ́fà náà rárá, metadata ní ìpele Nẹ́tíwọ́ọ̀kì jẹ́ ọ̀ràn mìíràn
+- PIR kì í ṣe ti Zcash nìkan, ó jẹ́ irinṣẹ́ ìmọ̀-ìṣàmìpamọ́ gbogbogbò tí Zcash ń lò fún àṣírí Àpò Owó
+- Ìṣiṣẹ́pọ̀ tí ó yára látara PIR jẹ́ àfojúsùn tí ń lọ lọ́wọ́, kì í ṣe ànímọ́ tí ó ti wà nínú àwọn Àpò Owó
+- Gbígba ohun gbogbo wá àti ṣíṣàyẹ̀wò ní ẹ̀rọ fúnra rẹ̀, ọ̀nà tí a ń lò báyìí, jẹ́ aláṣírí ṣùgbọ́n ó lọ lọ́ra, PIR ń gbèrò láti pa àṣírí mọ́ nígbà tí ó ń mú ìlọra kúrò
+
+## Àwọn ojú-ìwé tí ó ní í ṣe pẹ̀lú
+
+- [Zcash Ìṣiṣẹ́pọ̀ Àpò Owó](/zcash-tech/zcash-wallet-syncing) - ìdí tí ìṣiṣẹ́pọ̀ fi ń ṣiṣẹ́ bí ó ṣe ń ṣiṣẹ́ lónìí
+- [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes) - ẹ̀dà light client tí PIR yóò mú dára sí
+- [zk-SNARKs](/zcash-tech/zk-snarks) - irinṣẹ́ ìmọ̀-ìṣàmìpamọ́ pàtàkì kejì lẹ́yìn àṣírí Zcash
+- [Ààbò Lẹ́yìn-Quantum](/zcash-tech/post-quantum-security) - ìdí tí àwọn ọ̀nà tí ó dá lórí lattice fi ṣe pàtàkì fún ọjọ́ iwájú
+- [Zingo 2.0 - Pepper Ìṣiṣẹ́pọ̀](/zcash-tech/pepper-sync) - ẹ̀rọ ìṣiṣẹ́pọ̀ kan tí ó ń ṣàyẹ̀wò ní ìtòlẹ́sẹẹsẹ pàtàkì
+- [ZecBlock](https://zecblock.com) - olùṣàwárí gbangba pàtàkì
+- [Valar Group](https://zechub.wiki/zcash-organizations/valar-group) - àwọn Olùdàgbàsókè Sọ́fítíwè ti àwọn library PIR tí àkọ́kọ́rúkọ́ olùṣàwárí àti ìwádìí Àpò Owó ń lò

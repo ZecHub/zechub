@@ -81,7 +81,7 @@
 
 ## المصادر
 
-- [Miller ضد Race (1758) 1 Burr 452، ملخص القضية](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller ضد Race (1758) 1 Burr 452، الحكم](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: شخص يستهدف المشاهير بإرسال ETH من Tornado Cash (أغسطس 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: تقول Aave إن فرض الرقابة على عناوين المحافظ على السلسلة يتطلب إجماع DAO (أغسطس 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [وزارة الخزانة الأمريكية: شطب Tornado Cash (مارس 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
@@ -90,7 +90,7 @@
 
 ## صفحات ذات صلة
 
-- [من يمكنه رؤية دفعة Zcash؟](/start-here/who-can-see-your-zcash-payment)
+- [من يمكنه رؤية دفعة Zcash؟ (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [المجمّعات المحمية](/using-zcash/shielded-pools)
 - [مفاتيح العرض](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

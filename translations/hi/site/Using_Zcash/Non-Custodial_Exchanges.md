@@ -94,6 +94,7 @@ NEAR Intents [एकीकृत कोट प्रवाहों की ज�
 - **जिस ऐप का आप उपयोग करते हैं, उससे शुरुआत करें।** वही आपका मुख्य संपर्क बिंदु है। 1Click API की शर्तों के अनुसार Intents Technology का उस पर बने ऐप के उपयोगकर्ताओं से कोई सीधा संबंध नहीं है।
 - **NEAR Intents:** near.com/terms और near.com/privacy पर शर्तें और गोपनीयता नीति, साथ ही [1Click API शर्तें](https://docs.near-intents.org/security-compliance/terms-of-service) और [जोखिम और अनुपालन](https://docs.near-intents.org/security-compliance/risk-and-compliance)।
 - **ट्रैकिंग और सहायता:** [NEAR Intents एक्सप्लोरर](https://explorer.near-intents.org) पर किसी स्वैप को खोजें या [NEAR Intents Telegram](https://t.me/near_intents) में पूछें।
+- **THORChain स्वैप और Omni ब्रिज डिपॉज़िट:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) एक Zcash लेनदेन ID या एड्रेस लेता है और दिखाता है कि उसके साथ क्या हुआ। यह मुफ़्त, कीलेस और केवल-पढ़ने के लिए है।
 - **रिफ़ंड:** विफल स्वैप आपके द्वारा दिए गए रिफ़ंड एड्रेस पर वापस भेजा जा सकता है, लेकिन near.com की शर्तों के अनुसार रिफ़ंड की गारंटी नहीं है। 1Click की शर्तों में यह भी कहा गया है कि USD 300 से कम की उपयोगकर्ता त्रुटियों के लिए रिकवरी अनुरोधों पर विचार नहीं किया जाता।
 
 अब, आइए कुछ सुलभ नॉन-कस्टोडियल एक्सचेंज देखें जो Zcash ट्रेडिंग की सुविधा देते हैं। इन प्लेटफ़ॉर्म का उपयोग करके आप आसानी से और अधिक Zcash कॉइन प्राप्त कर सकते हैं।
@@ -122,6 +123,6 @@ NEAR Intents [एकीकृत कोट प्रवाहों की ज�
 - [यूनिफ़ाइड एड्रेस](/using-zcash/unified-addresses): वह `u1` एड्रेस जो अधिकांश वॉलेट आपको ZEC प्राप्त करने के लिए देते हैं।
 - [Solana ZEC से शील्डेड तक](/using-zcash/solana-zec-to-shielded): ZEC को Solana से शील्डेड एड्रेस में ले जाना।
 - [ZEC का निजी उपयोग](/guides/using-zec-privately): आपका ZEC पहुँचने के बाद क्या करें।
-- [आपका Zcash भुगतान कौन देख सकता है](/start-here/who-can-see-your-zcash-payment): किसी भुगतान के हर पक्ष पर क्या दिखाई देता रहता है।
+- [आपका Zcash Payment कौन देख सकता है](/start-here/who-can-see-your-zcash-payment): किसी भुगतान के हर पक्ष पर क्या दिखाई देता रहता है।
 
 **अंतिम अपडेट:** अक्टूबर 2026

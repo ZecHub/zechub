@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Web sitesi: https://github.com/firoorg/FiroDEX-Desktop
 - Açıklama: Atomik takas masaüstü uygulaması. Artık bakımı yapılmıyor: Firo, FiroDEX-Desktop deposunu arşivledi ve son sürümü 0.8.2-beta (Şubat 2025) oldu.
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Web sitesi: https://ff.io
 - Açıklama: Lightning Network ile anında, tamamen otomatik kripto para borsası.
@@ -150,3 +150,12 @@ ___
 
 - Web sitesi: https://ghostswap.io/zcash-exchange/
 - Açıklama: BTC, ETH, USDT ve XMR dâhil 1,600'den fazla coin ile ZEC takas edin. Takas başlatmak için hesap, e-posta veya kimlik yüklemeniz gerekmez; coin'ler doğrudan kendi cüzdanınıza gönderilir. Tor onion yansısı mevcuttur.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Web sitesi: https://zcashswap.app/
+- Açıklama: BTC, ETH, SOL, USDT, USDC ve XMR gibi 60’tan fazla ağda 600’den fazla coini ZEC takas edin veya ZEC takas edin; KYC gerekmez ve hesap açmanız gerekmez. Herhangi bir cüzdandan tek kullanımlık bir yatırma adresine gönderin; ZEC genellikle 1 ila 20 dakika içinde kendi şeffaf (t1) adresinize ulaşır. Yapay zekâ ajanları aynı takasları MCP sunucusu üzerinden gerçekleştirebilir.

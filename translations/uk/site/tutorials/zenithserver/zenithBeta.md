@@ -1,6 +1,6 @@
-# Zenith 0.10 Beta
+# Zenith 0.10 Бета
 
-Вам знадобиться запущений `zebrad` з увімкненими RPC
+Вам знадобиться запущений zebrad з увімкненими RPC
 
 # Встановлення NIX
 
@@ -11,7 +11,7 @@ sudo chown -R <username> /nix'
 ```
 
 
-Додайте таке до ~/.config/nix/nix.conf або /etc/nix/nix.conf:
+Додайте наведене нижче до ~/.config/nix/nix.conf або /etc/nix/nix.conf:
 
 `experimental-features = nix-command flakes`
 

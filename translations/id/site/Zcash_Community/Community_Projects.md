@@ -95,7 +95,7 @@ Dompet privasi open-source untuk Zcash dan Penumbra. Ekstensi browser dengan pem
 [Kunjungi](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
 
 ### ZGo
-Register Zcash yang memungkinkan penjual dan pedagang menerima pembayaran Zcash.  
+Zcash Register yang memungkinkan penjual dan pedagang menerima Zcash payments.  
 [Kunjungi](https://zgo.cash)
 
 ### Zimppy
@@ -208,6 +208,22 @@ Situs web statis berfokus pada privasi yang menggabungkan berita, statistik, dan
 Antarmuka desktop bergaya retro yang menggabungkan berbagai alat dan informasi ekosistem Zcash ke dalam satu aplikasi. Mencakup blockchain explorer, penampil mempool, statistik jaringan, grafik historis, informasi pool terlindungi, alat penambangan, decoder Unified Address, kalkulator, game, terminal, dan utilitas lainnya.  
 [Kunjungi](https://www.zec-os.com/)
 
+### NU7 papan kesiapan
+Dompet Zcash, library, bridge, dan swap mana yang dapat mengirim setelah NU7, dengan bukti publik untuk setiap baris. Gratis, tanpa kunci, dan hanya baca, oleh Cryppit.  
+[Kunjungi](https://cryppit.github.io/nu7-readiness/)
+
+### Shield Receipt
+Tempelkan ID transaksi penarikan ZEC dan alamat yang Anda berikan untuk mengetahui apakah transaksi tersebut dibayarkan ke bagian transparan atau masuk ke pool terlindungi, dan ke pool mana. Gratis, tanpa kunci, dan hanya-baca, oleh Cryppit.  
+[Kunjungi](https://cryppit.github.io/shield-receipt/)
+
+### Where's My ZEC
+Tempelkan ID transaksi atau alamat Zcash untuk melihat ke mana ZEC dikirim: swap dan pengembalian dana THORChain, deposit ke bridge Omni NEAR, serta exchange dan dompet mana yang dapat mengirim ke suatu alamat. Gratis, tanpa kunci, dan hanya-baca, oleh Cryppit.  
+[Kunjungi](https://cryppit.github.io/wheres-my-zec/)
+
+### Zcash Refund Helper
+Temukan deposit ZEC atau BTC di bridge Omni NEAR menggunakan hash transaksinya, lalu dapatkan langkah pengembalian dana dari bridge itu sendiri. Gratis, tanpa kunci, dan hanya dapat membaca; alat ini tidak pernah menandatangani apa pun. Oleh Cryppit.  
+[Kunjungi](https://cryppit.github.io/zec-refund-helper/)
+
 ---
 
 ## Identitas, Nama, dan Pengalaman Pengguna
@@ -272,6 +288,15 @@ Proyek pengujian kinerja open-source yang mengevaluasi berbagai metode untuk men
 ### AppliedZcash
 Pola bagi developer Zcash untuk membangun aplikasi dari catatan terlindungi, memo, dan kunci dengan demo langsung.  
 [Kunjungi](https://appliedzcash.com/)
+
+### RoZec
+Alat open-source (Apache-2.0) untuk kustodi K-of-N yang tahan terhadap komputasi kuantum di Testnet Zcash: ZIP 48 dompet ambang Revision 1, ZIP 273 transaksi transparan pascakuantum, cadangan kunci terpisah K-of-N dengan latihan pemulihan, serta kit verifikasi yang memeriksa test vector ZIP yang dipublikasikan. Setiap transaksi Testnet dipublikasikan dengan tautan. Hanya untuk Testnet dan belum diaudit.  
+[Kunjungi](https://jacknrose.co.uk/rozec)  
+[Forum](https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057)
+
+### zcash-tex-vectors
+ZIPvektor pengujian alamat TEX berjumlah 320, dengan input valid dan tidak valid untuk Mainnet, Testnet, dan Regtest, codec referensi, serta daftar periksa integrasi. Lisensi MIT, oleh Cryppit.  
+[Kunjungi](https://github.com/cryppit/zcash-tex-vectors)
 
 ---
 

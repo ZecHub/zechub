@@ -2,72 +2,165 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Quem pode ver seu pagamento Zcash?
-
-## TL;DR
-
-- O Zcash oferece **dois tipos de endereço**: transparente (`t`) e blindado (`z` ou `u`).
-- O quanto o público vê depende dos tipos de endereço entre os quais o seu pagamento se move.
-- Somente um pagamento **de blindado para blindado** oculta o remetente, o destinatário e o valor.
-- Um endereço blindado não é uma única chave. É um pequeno conjunto de chaves, e você pode conceder **acesso somente leitura sem entregar a capacidade de gastar**.
-- Uma chave de visualização **não pode ser revogada** depois que você a compartilha.
-
----
+# Quem pode ver seu Zcash Payment?
 
 ## A primeira coisa a entender
 
-Na maioria das blockchains, não há escolha a fazer. Tudo o que você envia é público, para sempre, para qualquer pessoa que olhe.
+Na maioria das blockchains, não há escolha a fazer. Tudo o que você envia é público para sempre, para qualquer pessoa que olhar.
 
-O Zcash, em vez disso, dá a você uma escolha. Essa escolha é feita duas vezes: **uma quando você escolhe para qual endereço enviar, e outra quando você decide quem recebe uma chave para ler o seu histórico.**
+Zcash oferece uma escolha. Essa escolha é feita duas vezes: **uma vez quando você escolhe para qual endereço enviar e outra quando decide quem recebe uma chave para ler seu histórico.**
 
-A imagem abaixo cobre as duas.
+A imagem abaixo mostra as duas escolhas.
 
-![Tipos de chave do Zcash e o que um explorador de blocos consegue ver em cada um dos quatro caminhos de transação](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
+![Tipos de chaves do Zcash e o que um explorador de blocos pode ver em cada um dos quatro caminhos de transação](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
 
 ---
 
 ## Primeira escolha: qual endereço
 
-Todo pagamento no Zcash se move entre dois endereços, e cada um pode ser transparente ou blindado. Isso resulta em quatro caminhos, e cada um expõe uma quantidade diferente de informação.
+Cada Zcash payment é transferida entre dois endereços, e cada um pode ser transparente ou protegido. Isso gera quatro caminhos, e cada um revela uma quantidade diferente de informações.
 
-O padrão é mais simples do que parece: **tudo o que toca um endereço transparente se torna público.** Um pagamento que permanece dentro do pool blindado durante todo o percurso não revela nada além da taxa.
+<div className="hidden md:block">
 
-Isso importa principalmente quando você faz um saque de uma corretora. Muitas corretoras só enviam para endereços transparentes, então o saque é público. Blinde os fundos você mesmo assim que eles chegarem, antes de gastá-los.
+| From | To | Sender | Receiver | Amount |
+| --- | --- | --- | --- | --- |
+| Transparent | Transparent | Public | Public | Public |
+| Transparent | Shielded | Public | Hidden | Public |
+| Shielded | Transparent | Hidden | Public | Public |
+| Shielded | Shielded | Hidden | Hidden | Hidden |
 
-Para uma visão mais aprofundada do que exatamente um explorador lê, veja [O que um explorador de blocos pode ver](/zcash-tech/what-a-block-explorer-can-see).
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Transparent to Transparent**
+
+Sender: Public
+
+Receiver: Public
+
+Amount: Public
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Transparent to Shielded**
+
+Sender: Public
+
+Receiver: Hidden
+
+Amount: Public
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Shielded to Transparent**
+
+Sender: Hidden
+
+Receiver: Public
+
+Amount: Public
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Shielded to Shielded**
+
+Sender: Hidden
+
+Receiver: Hidden
+
+Amount: Hidden
+
+</div>
+
+</div>
+
+A taxa é pública em todos os casos.
+
+O padrão é mais simples do que parece: **tudo o que passa por um endereço transparente se torna público.** Um pagamento que permanece o tempo todo dentro do pool protegido não revela nada além da taxa.
+
+Isso é mais importante quando você saca de uma corretora. Muitas corretoras só enviam para endereços transparentes, então o saque é público. Proteja os fundos você mesmo assim que chegarem, antes de gastá-los.
+
+Para saber mais sobre exatamente o que um explorador lê, consulte [O que um explorador de blocos pode ver](/zcash-tech/what-a-block-explorer-can-see).
 
 ---
 
 ## Segunda escolha: quem recebe uma chave
 
-Uma privacidade que você nunca pode suspender não é útil. Às vezes você precisa provar algo a um contador, um auditor ou a uma repartição fiscal. O Zcash resolve isso sem exigir que você abra mão do controle.
+Uma privacidade que você nunca pode suspender não é útil. Às vezes, você precisa provar algo a um contador, auditor ou repartição fiscal. Zcash resolve isso sem pedir que você abra mão do controle.
 
-**Chave de gastos.** Vê tudo e movimenta fundos. Ela é o dinheiro. Fica com você e nunca é compartilhada com ninguém, por nenhum motivo.
+<div className="hidden md:block">
 
-**Full Viewing Key.** Somente leitura. Mostra a atividade de entrada e saída e os saldos, mas não pode gastar um único zatoshi. É isso que você entrega a um auditor ou contador.
+| Key | What it can do | Who gets it |
+| --- | --- | --- |
+| **Spending key** | Sees everything and moves funds. This is the money. | Nobody. It stays with you and is never shared, for any reason. |
+| **Full Viewing Key** | Read-only. Shows incoming and outgoing activity and balances, but cannot spend a single zatoshi. | An auditor or accountant. |
+| **Incoming Viewing Key** | Narrower still: shows only payments arriving. | An exchange or a merchant that needs to confirm a deposit landed, while the spending key stays on hardware that never touches the internet. |
 
-**Incoming Viewing Key.** Ainda mais restrita: mostra apenas os pagamentos recebidos. Uma corretora ou um comerciante pode usá-la para confirmar que o seu depósito chegou, enquanto a chave de gastos permanece em um hardware que nunca se conecta à internet.
+</div>
 
-A ordem importa. Entregue a chave mais restrita que cumpra a tarefa, não a mais ampla que você tiver em mãos.
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Spending key**
+
+Sees everything and moves funds. This is the money.
+
+*Who gets it:* Nobody. It stays with you and is never shared, for any reason.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+Read-only. Shows incoming and outgoing activity and balances, but cannot spend a single zatoshi.
+
+*Who gets it:* An auditor or accountant.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+Narrower still: shows only payments arriving.
+
+*Who gets it:* An exchange or a merchant that needs to confirm a deposit landed, while the spending key stays on hardware that never touches the internet.
+
+</div>
+
+</div>
+
+A ordem importa. Forneça a chave mais restrita que resolva o problema, não a mais ampla que você tiver.
 
 ---
 
-## A parte que os iniciantes não percebem
+## O que os iniciantes não percebem
 
-**Uma chave de visualização não pode ser revogada.** Não existe um botão de "desfazer compartilhamento". Depois que alguém a tem, essa pessoa pode ler aquele endereço enquanto ele existir. Se você precisar cortar o acesso, transfira seus fundos para um novo endereço.
+**Uma chave de visualização não pode ser revogada.** Não existe um botão para «desfazer compartilhamento». Depois que alguém a recebe, pode ler aquele endereço enquanto ele existir. Se você precisar cortar o acesso, transfira seus fundos para um novo endereço.
 
-**As taxas são públicas mesmo em um pagamento totalmente blindado.** O valor fica oculto; a taxa, não.
+**As taxas são públicas mesmo em um pagamento totalmente protegido.** O valor fica oculto; a taxa, não.
 
-**O que é público é permanente.** Tudo o que a chain mostra hoje, ela mostrará daqui a vinte anos. Decidir blindar um pagamento *depois* de enviá-lo não é algo que você possa fazer.
+**O que é público é permanente.** Tudo o que a blockchain mostra hoje, ela mostrará daqui a vinte anos. Não é possível decidir proteger um pagamento *depois* de enviá-lo.
 
 ---
 
 ## Coloque em prática
 
-- Use uma carteira que blinda por padrão, como [ZODL](https://zodl.com) ou [Zingo!](https://www.zingolabs.org/).
-- Blinde os fundos assim que chegarem de uma corretora, antes de gastá-los.
-- Pague para endereços blindados sempre que o destinatário tiver um.
-- Antes de compartilhar uma chave de visualização, pergunte-se qual é a menor chave que responde à pergunta que está sendo feita.
+- Use uma carteira que proteja por padrão, como [ZODL](https://zodl.com) ou [Zingo!](https://www.zingolabs.org/).
+- Proteja os fundos assim que chegarem de uma corretora, antes de gastá-los.
+- Envie pagamentos para endereços protegidos sempre que o destinatário aceitar um.
+- Antes de compartilhar uma chave de visualização, pergunte-se qual é a chave mais restrita que responde à pergunta feita.
 
 ---
 
@@ -76,16 +169,16 @@ A ordem importa. Entregue a chave mais restrita que cumpra a tarefa, não a mais
 - [Explicando as chaves de visualização (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
 - [Divulgação seletiva e chaves de visualização (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
 - [ZIP 310: Chaves de visualização](https://zips.z.cash/zip-0310)
-- [Como funciona a tecnologia Zcash](https://z.cash/technology/)
+- [Como funciona a tecnologia da Zcash](https://z.cash/technology/)
 
 ## Páginas relacionadas
 
-- [Noções básicas do Zcash](/start-here/what-is-zec-and-zcash)
-- [Guia do novo usuário do Zcash](/start-here/new-user-guide)
+- [Noções básicas sobre Zcash](/start-here/what-is-zec-and-zcash)
+- [Guia do Zcash para novos usuários](/start-here/new-user-guide)
 - [O que um explorador de blocos pode ver](/zcash-tech/what-a-block-explorer-can-see)
 - [Chaves de visualização](/zcash-tech/viewing-keys)
 - [Transações](/using-zcash/transactions)
 
 ---
 
-*Se você quiser adicionar ou sugerir edições a esta página da wiki, acesse o [repositório ZecHub GitHub](https://github.com/ZecHub/zechub) e envie um pull request.*
+*Se quiser adicionar sugestões de edição a esta página do wiki, acesse [Repositório do ZecHub no GitHub](https://github.com/ZecHub/zechub) e envie um pull request.*

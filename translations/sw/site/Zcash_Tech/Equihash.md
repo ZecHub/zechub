@@ -97,7 +97,7 @@ Kanuni nyingine muhimu kwa wachimbaji:
 
 - **Aprili 2016:** chapisho la Zcash Company [Kwa nini Equihash?](https://zodl.com/why-equihash/) lilisema kuwa lilifikiri ASIC za gharama nafuu hazingewezekana “katika siku za usoni zinazoonekana”, na kwamba lingeweza kubadilisha tena uthibitisho wa kazi iwapo lingegundua dosari katika Equihash.
 - **Novemba 2016:** uchambuzi wa [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) ulibainisha kuwa Equihash huhitaji kumbukumbu nyingi lakini hauhitaji kumbukumbu nyingi kwa mfululizo, na ulitarajia vifaa maalumu vya uchimbaji vingeibuka “iwapo/kukiwa na motisha inayotambulika kuwa ya kutosha”.
-- **Mei 2018:** Bitmain [ilitangaza](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC ya Equihash, ambayo ilitarajiwa kusafirishwa Juni. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) ilisema ingefanya utafiti kuhusu upinzani dhidi ya ASIC na kuandaa ZIP iwapo ingeona hilo linafaa. Zcash Company [ilisema](https://zodl.com/zcash-company-statement-on-asics/) haikuwa ikichukua msimamo wa kiufundi ilipokuwa ikisafirisha Overwinter na Sapling, lakini ingezingatia uboreshaji unaopitia mchakato wa ZIP.
+- **Mei 2018:** Bitmain [ilitangaza](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC ya Equihash, ambayo ilitarajiwa kusafirishwa Juni. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) ilisema ingefanya utafiti kuhusu upinzani dhidi ya ASIC na kuandaa ZIP iwapo ingeona hilo linafaa. Zcash Company [ilisema](https://zodl.com/zcash-company-statement-on-asics/) haikuwa ikichukua msimamo wa kiufundi ilipokuwa ikisafirisha Overwinter na Sapling, lakini ingezingatia uboreshaji unaopitia mchakato wa ZIP.
 - **Juni 2018:** katika Zcon0 mjini Montreal, jopo la utawala wa jamii lililoendeshwa na Zcash Foundation lilipiga kura 45 kwa 19 dhidi ya kuupa kipaumbele upinzani dhidi ya ASIC, na kura 38 kwa 26 kuunga mkono utafiti wa machaguo ya muda mrefu ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Matokeo:** hakuna mabadiliko. Vipimo vya sasa vya itifaki bado vinaweka n = 200 na k = 9. Sarafu nyingine zilizotumia tena vigezo vya Zcash zilifanya maamuzi yao wenyewe: kwa mfano, Bitcoin Gold [ilitangaza Juni 2018](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) kuwa ingebadilisha kwenda Equihash yenye n = 144 na k = 5.
 
@@ -142,7 +142,7 @@ Kanuni nyingine muhimu kwa wachimbaji:
 
 **Je, ninaweza kuchimba Zcash kwa kutumia kadi ya michoro?** Unaweza kuendesha programu ya GPU ya kutafuta suluhisho, lakini unashindana na ASIC kwenye mtandao huohuo. Soma [ZcashMwongozo wa Uchimbaji](/using-zcash/zcash-mining-guide) na uchunguze faida kwanza.
 
-**Je, Equihash huathiri faragha yangu?** Hapana. Uthibitisho wa kazi hulinda uzalishaji wa blocks. Kile ambacho muamala hufichua hutegemea mabwawa ya faragha na aina za anwani unazotumia; tazama [Nani anayeweza kuona malipo yako ya Zcash](/start-here/who-can-see-your-zcash-payment).
+**Je, Equihash huathiri faragha yangu?** Hapana. Uthibitisho wa kazi hulinda uzalishaji wa blocks. Kile ambacho muamala hufichua hutegemea mabwawa ya faragha na aina za anwani unazotumia; tazama [Nani anayeweza kuona malipo yako ya Zcash](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Jipime
 
@@ -177,7 +177,7 @@ Vipimo vya Itifaki vya [Zcash, sehemu za 7.6 na 7.7](https://zips.z.cash/protoco
 
 [ASIC Mpya Zaidi ya Sarafu Dijitali ya Bitmain Inaweza Kuchimba Zcash (CoinDesk, Mei 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Jukumu la Zcash Foundation katika Mjadala wa Upinzani dhidi ya ASIC wa Zcash (Mei 2018, limehifadhiwa kwenye kumbukumbu)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Jukumu la Zcash Foundation katika Mjadala wa Upinzani dhidi ya ASIC wa Zcash (Mei 2018, limehifadhiwa kwenye kumbukumbu)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Taarifa ya Kampuni ya Zcash kuhusu ASIC (Mei 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

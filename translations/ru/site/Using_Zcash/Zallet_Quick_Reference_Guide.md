@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Zallet_Quick_Reference_Guide.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редактировать страницу"/>
 </a>
 
 # Краткое справочное руководство по Zallet
@@ -50,7 +50,7 @@ zallet rpc decoderawtransaction '"<hexstring>"'
 
 | Параметр   | Тип    | Обязательный | Описание                  |
 |------------|--------|--------------|---------------------------|
-| hexstring  | string | yes          | Hex-строка транзакции     |
+| hexstring  | string | yes          | Шестнадцатеричная строка транзакции     |
 
 ---
 
@@ -62,7 +62,7 @@ zallet rpc decodescript '"<hexstring>"'
 
 | Параметр   | Тип    | Обязательный | Описание        |
 |------------|--------|--------------|-----------------|
-| hexstring  | string | yes          | Hex скрипта     |
+| hexstring  | string | yes          | Шестнадцатеричное представление скрипта     |
 
 ---
 
@@ -75,7 +75,7 @@ zallet rpc getrawtransaction '"<txid>"' [verbose] ['"<blockhash>"']
 | Параметр  | Тип    | Обязательный | По умолчанию | Описание                              |
 |-----------|--------|--------------|--------------|---------------------------------------|
 | txid      | string | yes          |              | ID транзакции                         |
-| verbose   | number | no           | 0            | `0` = hex, ненулевое значение = JSON-объект |
+| verbose   | number | no           | 0            | `0` = шестнадцатеричная строка, ненулевое значение = JSON-объект |
 | blockhash | string | no           |              | Ограничить поиск этим блоком          |
 
 ---
@@ -265,7 +265,7 @@ zallet rpc z_getnewaccount '"<account_name>"' ['"<seedfp>"']
 | Параметр    | Тип    | Обязательный | Описание                                 |
 |-------------|--------|--------------|------------------------------------------|
 | account_name| string | yes          | Понятное человеку имя                    |
-| seedfp      | string | no           | Обязателен, если в кошельке несколько seed |
+| seedfp      | string | no           | Обязателен, если в кошельке несколько сидов |
 
 ---
 
@@ -278,7 +278,7 @@ zallet rpc z_getnotescount [<minconf>] [<as_of_height>]
 | Параметр     | Тип    | Обязательный | По умолчанию | Описание                               |
 |--------------|--------|--------------|--------------|----------------------------------------|
 | minconf      | number | no           | 1            | Минимальное число подтверждений        |
-| as_of_height | number | no           |              | Запрос на этой высоте (`-1` = tip)     |
+| as_of_height | number | no           |              | Запрос на этой высоте (`-1` = вершина цепочки)     |
 
 ---
 
@@ -328,7 +328,7 @@ zallet rpc z_importaddress '"<account_uuid>"' '"<hex_data>"' [<rescan>]
 | Параметр | Тип     | Обязательный | По умолчанию | Описание                              |
 |----------|---------|--------------|--------------|---------------------------------------|
 | account  | string  | yes          |              | UUID аккаунта                         |
-| hex_data | string  | yes          |              | Hex открытого ключа или redeem script |
+| hex_data | string  | yes          |              | Шестнадцатеричное представление открытого ключа или скрипта погашения |
 | rescan   | boolean | no           | true         | Повторное сканирование после импорта  |
 
 ---
@@ -395,7 +395,7 @@ zallet rpc z_listunifiedreceivers '"<unified_address>"'
 
 | Параметр        | Тип    | Обязательный | Описание                          |
 |-----------------|--------|--------------|-----------------------------------|
-| unified_address | string | yes          | Unified Address для проверки      |
+| unified_address | string | yes          | Унифицированный адрес для проверки      |
 
 ---
 
@@ -454,8 +454,8 @@ zallet rpc z_shieldcoinbase '"<fromaddress_or_account_uuid>"' '"<toaddress>"' [n
 | fromaddress   | string | yes          | Прозрачный адрес или UUID аккаунта                    |
 | toaddress     | string | yes          | Защищённый адрес назначения                           |
 | fee           | null   | no           | Должен быть `null`                                    |
-| limit         | number | no           | Максимальное число coinbase UTXO для экранирования    |
-| memo          | string | no           | Memo в hex-кодировке                                  |
+| limit         | number | no           | Максимальное число UTXO из наград за блок для перевода в защищённый пул    |
+| memo          | string | no           | Мемо в шестнадцатеричной кодировке                                  |
 | privacy_policy| string | no           | `AllowRevealedSenders` или `AllowLinkingAccountAddresses` |
 
 ---

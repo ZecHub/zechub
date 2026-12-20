@@ -65,7 +65,7 @@ Zcash має активну глобальну присутність у X. Ос
 - [Zcash Аравія](https://x.com/ZcashArabia) - Арабомовна спільнота
 - [Zcash Нігерія](https://x.com/ZcashNigeria) - Нігерійська спільнота
 - [ruZcash](https://x.com/ruZCASH) - Російськомовна Zcash спільнота
-- [Zcash Корея](https://x.com/zcash_korea) - Корейська спільнота
+- [Zcash Корея](https://x.com/zcashkorea) - Корейська спільнота
 - [Zcash Східна Африка](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Південна Африка та Східна Африка
 - [genzcash](https://x.com/genzcash) - Молодіжна Zcash спільнота
 
@@ -76,5 +76,5 @@ Zcash має активну глобальну присутність у X. Ос
 - [Zcash Вебсайт спільноти](https://www.zcashcommunity.com/)
 - [ZecHub Вікі](https://zechub.wiki)
 - [Zcash Хаб грантів](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash Глобальні амбасадори](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - огляд програми в цій вікі (zcashambassadors.com не працює)
+- [Zcash Глобальні амбасадори](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - огляд програми в цій вікі
 - [ZEC Bounties](https://bounties.zechub.wiki/)

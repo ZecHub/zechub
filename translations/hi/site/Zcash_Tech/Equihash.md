@@ -89,7 +89,7 @@ Bitcoin के विपरीत, Zcash हर ब्लॉक के बाद
 
 ## व्यवहार में माइनिंग
 
-- **पूल** Stratum प्रोटोकॉल के Zcash संस्करण के ज़रिए माइनर से संवाद करते हैं, [ZIP 301](https://zips.z.cash/zip-0301)। पूल हर कनेक्शन के लिए 32-बाइट नॉन्स का शुरुआती हिस्सा तय करता है, ताकि माइनर एक-दूसरे का काम न दोहराएँ, और माइनर बाकी हिस्सा बदलता है। पूल `mining.set_target` से लक्ष्य भेजता है, और माइनर उससे मेल खाने वाला हर समाधान `mining.submit` के साथ जमा करता है। ये सबमिशन वे शेयर हैं जिन्हें पूल माइनर को भुगतान करते समय गिनता है।
+- **पूल** Stratum प्रोटोकॉल के Zcash संस्करण के ज़रिए माइनर से संवाद करते हैं, [ZIP 301](https://zips.z.cash/zip-0301)। पूल हर कनेक्शन के लिए 32-बाइट नॉन्स का शुरुआती हिस्सा तय करता है, ताकि माइनर एक-दूसरे का काम न दोहराएँ, और माइनर बाकी हिस्सा बदलता है। पूल `mining.set_target` से लक्ष्य भेजता है, और माइनर उससे मेल खाने वाला हर समाधान `mining.submit` के साथ जमा करता है। ये सबमिशन वे शेयर हैं जिन्हें पूल माइनर को भुगतान (Zcash payment) करते समय गिनता है।
 - **हैशरेट** समाधान प्रति सेकंड (Sol/s) और उसके गुणकों, जैसे kSol/s, में गिना जाता है। इसकी तुलना SHA-256 कॉइन में उपयोग किए जाने वाले प्रति सेकंड हैश से नहीं की जा सकती।
 - **हार्डवेयर:** GPU और CPU अब भी Equihash सॉल्वर चला सकते हैं, लेकिन वे उसी नेटवर्क पर Equihash ASIC के साथ प्रतिस्पर्धा करते हैं। [Zcash माइनिंग गाइड](/using-zcash/zcash-mining-guide) में हार्डवेयर, पूल और लाभप्रदता की जानकारी है।
 
@@ -97,7 +97,7 @@ Bitcoin के विपरीत, Zcash हर ब्लॉक के बाद
 
 - **अप्रैल 2016:** Zcash Company की पोस्ट [Why Equihash?](https://zodl.com/why-equihash/) में कहा गया कि उसे “”निकट भविष्य में”” लागत-प्रभावी ASIC की संभावना कम लगती है, और अगर उसे Equihash में कोई खामी मिली तो वह प्रूफ ऑफ वर्क फिर बदल सकती है।
 - **नवंबर 2016:** [Openwall विश्लेषण](https://www.openwall.com/articles/Zcash-Equihash-Analysis) ने बताया कि Equihash मेमोरी-हार्ड है लेकिन क्रमिक मेमोरी-हार्ड नहीं, और उम्मीद जताई कि कस्टम माइनिंग हार्डवेयर “”अगर/जब पर्याप्त प्रोत्साहन दिखाई देगा”” तब सामने आएगा।
-- **मई 2018:** Bitmain ने [घोषणा की](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) कि Antminer Z9 mini, Equihash के लिए एक ASIC, जून में भेजा जाएगा। [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) ने कहा कि वह ASIC प्रतिरोध पर शोध करेगा और ज़रूरी पाए जाने पर ZIP तैयार करेगा। Zcash Company ने [कहा](https://zodl.com/zcash-company-statement-on-asics/) कि Overwinter और Sapling भेजते समय वह कोई तकनीकी रुख नहीं अपना रही, लेकिन ZIP प्रक्रिया से गुज़रने वाले अपग्रेड पर विचार करेगी।
+- **मई 2018:** Bitmain ने [घोषणा की](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) कि Antminer Z9 mini, Equihash के लिए एक ASIC, जून में भेजा जाएगा। [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) ने कहा कि वह ASIC प्रतिरोध पर शोध करेगा और ज़रूरी पाए जाने पर ZIP तैयार करेगा। Zcash Company ने [कहा](https://zodl.com/zcash-company-statement-on-asics/) कि Overwinter और Sapling भेजते समय वह कोई तकनीकी रुख नहीं अपना रही, लेकिन ZIP प्रक्रिया से गुज़रने वाले अपग्रेड पर विचार करेगी।
 - **जून 2018:** Montreal में Zcon0 के दौरान, Zcash Foundation द्वारा गठित समुदाय गवर्नेंस पैनल ने ASIC प्रतिरोध को प्राथमिकता देने के विरुद्ध 45 के मुकाबले 19 वोट दिए, और दीर्घकालिक विकल्पों पर शोध करने के पक्ष में 38 के मुकाबले 26 वोट दिए ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/))।
 - **नतीजा:** कोई बदलाव नहीं। मौजूदा प्रोटोकॉल विनिर्देश अब भी n = 200 और k = 9 तय करता है। Zcash के पैरामीटर फिर से अपनाने वाले अन्य कॉइन ने अपने फैसले खुद किए: उदाहरण के लिए Bitcoin Gold ने [जून 2018 में घोषणा की](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) कि वह n = 144 और k = 5 के साथ Equihash पर जाएगा।
 
@@ -142,7 +142,7 @@ Bitcoin के विपरीत, Zcash हर ब्लॉक के बाद
 
 **क्या मैं ग्राफ़िक्स कार्ड से Zcash माइन कर सकता हूँ?** आप GPU सॉल्वर चला सकते हैं, लेकिन उसी नेटवर्क पर ASIC के साथ प्रतिस्पर्धा करेंगे। पहले [Zcash माइनिंग गाइड](/using-zcash/zcash-mining-guide) पढ़ें और लाभप्रदता जाँचें।
 
-**क्या Equihash मेरी गोपनीयता को प्रभावित करता है?** नहीं। प्रूफ ऑफ वर्क ब्लॉक बनाने को सुरक्षित करता है। लेनदेन से क्या पता चलता है, यह उसके द्वारा उपयोग किए गए शील्डेड पूल और एड्रेस के प्रकार पर निर्भर करता है; देखें [आपका Zcash भुगतान कौन देख सकता है](/start-here/who-can-see-your-zcash-payment)।
+**क्या Equihash मेरी गोपनीयता को प्रभावित करता है?** नहीं। प्रूफ ऑफ वर्क ब्लॉक बनाने को सुरक्षित करता है। लेनदेन से क्या पता चलता है, यह उसके द्वारा उपयोग किए गए शील्डेड पूल और एड्रेस के प्रकार पर निर्भर करता है; देखें [आपका Zcash भुगतान कौन देख सकता है](/start-here/who-can-see-your-zcash-payment)। (Zcash payment)
 
 ## अपनी समझ परखें
 
@@ -177,7 +177,7 @@ Bitcoin के विपरीत, Zcash हर ब्लॉक के बाद
 
 [Bitmain का नवीनतम क्रिप्टो ASIC Zcash माइन कर सकता है (CoinDesk, मई 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Zcash Foundation की Zcash ASIC प्रतिरोध बहस में भूमिका (मई 2018, संग्रहीत)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Zcash Foundation की Zcash ASIC प्रतिरोध बहस में भूमिका (मई 2018, संग्रहीत)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash कंपनी का ASIC पर बयान (मई 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

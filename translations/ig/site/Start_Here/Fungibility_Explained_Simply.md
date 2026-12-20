@@ -81,7 +81,7 @@ ZEC a zụtara na exchange na-erukarị Adreesị Oha. Buru ụzọ chebe ya, si
 
 ## Ngwa ndị ọzọ
 
-- [Miller v Race (1758) 1 Burr 452, nchịkọta ikpe](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller v Race (1758) 1 Burr 452, mkpebi ikpe](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Otu onye na-akpaghasị ndị ama ama site n’izitere ETH site na Tornado Cash (Ọgọst 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave na-ekwu na igbochi adreesị e-akpa ego na on-chain ga-achọ nkwenye DAO (Ọgọst 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [U.S. Treasury: Tornado Cash iwepụ na ndepụta (Maachị 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
@@ -90,7 +90,7 @@ ZEC a zụtara na exchange na-erukarị Adreesị Oha. Buru ụzọ chebe ya, si
 
 ## Peeji ndị metụtara ya
 
-- [Ònye pụrụ ịhụ Kwụọ ụhwọ Zcash gị?](/start-here/who-can-see-your-zcash-payment)
+- [Ònye pụrụ ịhụ Kwụọ ụhwọ Zcash gị? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Pool ndị e chebere echebe](/using-zcash/shielded-pools)
 - [Viewing keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

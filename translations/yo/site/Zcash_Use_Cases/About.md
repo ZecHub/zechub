@@ -50,6 +50,11 @@ Gba ZEC ti a daabobo gẹgẹ bi 501(c)(3) ki o si tun fun awọn olufunni ni aw
 ###  [Ibi ti a le fi owo fun ZEC](/zcash-use-cases/where-to-donate-zec)
 Wa awọn ajọ ti kii ṣe ti ko ni anfani ti o gba ZEC, ati tani ninu wọn gba awọn ẹbun aabo
 
+###  [Ṣe ZEC Ìpolongo Ìkójọ Owó](/zcash-use-cases/run-a-zec-fundraising-campaign)
+Kó ZEC jọ fún ète kan, fi ìlọsíwájú tí àwọn olùtọrẹ lè gbẹ́kẹ̀lé hàn, kí o sì pa gbogbo ẹ̀bùn mọ́ ní Àṣírí
+###  [Ṣètọrẹ ZEC kí o sì gba Àyọkúrò Owó-orí AMẸRIKA](/zcash-use-cases/donate-zec-and-claim-a-us-tax-deduction)
+Fúnni ní ZEC ní Àṣírí, kí o sì tún gba àwọn ìwé tí o nílò láti yọ ọ́ kúrò nínú owó-orí
+
 ###  [Eto Aṣiri Oniroyin](/zcash-use-cases/journalist-privacy-setup)   
 Lo àwọn àdírẹ́sì ààbò fún gbogbo ìṣòwò kí o sì dáàbò bo àwọn orísun nípa yíyẹra fún àwọn ìsanwó tí a lè tọ́pasẹ̀. Lo àwọn àkọsílẹ̀ pẹ̀lú ìṣọ́ra fún ìbánisọ̀rọ̀ tó ní ààbò
 

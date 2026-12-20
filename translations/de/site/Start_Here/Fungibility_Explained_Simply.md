@@ -54,7 +54,7 @@ Das Finanzministerium hob die Sanktionen gegen Tornado Cash im März 2025 auf, n
 
 Wenn du von einer abgeschirmten Adresse an eine andere zahlst, werden Absender, Empfänger und Betrag auf der Blockchain verschlüsselt. Das Netzwerk prüft jede Zahlung mit [zero-knowledge proofs](/zcash-tech/zk-snarks). Es bestätigt, dass die Zahlen aufgehen und keine Münzen aus dem Nichts erschienen sind. Außenstehende erfahren, dass eine gültige Zahlung stattgefunden hat. Sie sehen nie, woher die Münzen kamen.
 
-Eine schwarze Liste funktioniert, indem sie der Vergangenheit einer Münze folgt. Abgeschirmtes ZEC hat keine öffentliche Vergangenheit, der man folgen könnte. Daher kann niemand eine Münze aufgrund ihrer Historie als „sauber“ oder „schmutzig“ einstufen. Ein Dusting-Angriff wie der von 2022 läuft ins Leere, da Außenstehende nicht sehen können, was in deiner Wallet angekommen ist. Jedes abgeschirmte ZEC sieht genauso aus wie jedes andere abgeschirmte ZEC. Es ist Mansfields Regel von 1758, mit Mathematik neu umgesetzt.
+Eine schwarze Liste funktioniert, indem sie der Vergangenheit einer Münze folgt. Abgeschirmtes ZEC hat keine öffentliche Vergangenheit, der man folgen könnte. Daher kann niemand eine Münze anhand ihrer Historie als „sauber“ oder „schmutzig“ einstufen. Ein Dusting-Trick wie der von 2022 verliert seinen Zweck, da Außenstehende nicht sehen können, was in deiner Wallet angekommen ist. Jedes abgeschirmte ZEC sieht genauso aus wie jedes andere abgeschirmte ZEC. Es ist Mansfields Regel von 1758, mit Mathematik neu umgesetzt.
 
 Das schützt die Münzen. Für Personen und Unternehmen gelten weiterhin dieselben Regeln, und Börsen prüfen nach wie vor, wer ihre Kunden sind.
 
@@ -81,7 +81,7 @@ ZEC, die auf einer Börse gekauft wurden, kommen oft an einer transparenten Adre
 
 ## Ressourcen
 
-- [Miller v Race (1758) 1 Burr 452, Zusammenfassung des Falls](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller v Race (1758) 1 Burr 452, Urteil](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Jemand schickt Prominenten aus Spaß ETH von Tornado Cash (Aug. 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave sagt, eine Zensur von Wallet-Adressen auf der Blockchain würde den Konsens der DAO erfordern (Aug. 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [US-Finanzministerium: Tornado Cash von der Sanktionsliste gestrichen (März 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
@@ -90,7 +90,7 @@ ZEC, die auf einer Börse gekauft wurden, kommen oft an einer transparenten Adre
 
 ## Verwandte Seiten
 
-- [Wer kann deine Zcash-Zahlung sehen?](/start-here/who-can-see-your-zcash-payment)
+- [Wer kann deine Zcash-Zahlung sehen? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Abgeschirmte Pools](/using-zcash/shielded-pools)
 - [Viewing Keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

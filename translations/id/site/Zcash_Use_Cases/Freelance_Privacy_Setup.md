@@ -1,128 +1,68 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="Freelancer icon"/> Pengaturan Privasi Freelancer dengan Zcash
+# Menyiapkan Privasi Freelancer dengan Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Pemula - 6 min
-</span >
+<span>Pemula - 6 menit</span>
 
-## Ringkasan Singkat
+Terima pembayaran dalam ZEC tanpa mengumumkan penghasilan, daftar klien, atau riwayat pembayaranmu. Di blockchain transparan, siapa pun yang mengetahui alamatmu dapat melihat ketiganya. Dengan pembayaran terlindungi, hanya kamu dan orang yang membayar yang dapat melihat detailnya.
 
-- Terima pembayaran melalui alamat terlindungi
-- Pisahkan identitas per klien (jika diperlukan)
-- Gunakan memo untuk pelacakan internal
-- Jaga privasi pendapatan kamu
+Panduan ini ditujukan bagi freelancer, kontraktor, dan pekerja jarak jauh yang dibayar dengan kripto dan ingin menjaga privasi keuangan mereka.
 
+## Mengapa privasi penting saat kamu menagih pembayaran dalam kripto
 
-<br/>
+Alamat publik berfungsi seperti buku besar terbuka. Klien, pesaing, atau orang asing dapat membaca penghasilanmu, klien mana yang membayarmu, dan seberapa sering mereka membayar. Hal ini melemahkan posisimu saat menegosiasikan tarif dan mengaitkan kehidupan profesionalmu dengan riwayat dompetmu.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ini untuk siapa?
+Zcash payments yang terlindungi menyembunyikan pengirim, penerima, dan jumlahnya, sehingga setiap klien hanya melihat pembayaran yang mereka lakukan.
 
-- Pekerja lepas dan kontraktor
-- Pekerja jarak jauh yang dibayar dengan kripto
-- Profesional yang peduli privasi
+## Yang Kamu Butuhkan
 
-<br/>
+- Dompet yang mendukung Zcash terlindungi dan memo. Lihat [direktori dompet](/wallets).
+- Pemahaman dasar tentang alamat terlindungi dan alamat terpadu. [Panduan alamat](/using-zcash/unified-addresses) menjelaskannya.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Masalahnya
+## Cara menerima pembayaran
 
-Freelancer yang menggunakan kripto publik mengekspos:
-- Pendapatan mereka
-- Klien mereka
-- Riwayat keuangan mereka
+### Langkah 1: Buat alamat penerima terlindungi
 
-Hal ini dapat menyebabkan:
-- Hilangnya kekuatan negosiasi
-- Risiko privasi
-- Visibilitas yang tidak diinginkan
-  
+Buat alamat terpadu yang menyertakan alamat penerima terlindungi. Jika dompetmu dapat membuat beberapa alamat dari akun yang sama, buat satu alamat untuk setiap klien.
 
-<br/>
+### Langkah 2: Bagikan secara pribadi
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Mengapa Zcash?
+Kirim alamat tersebut kepada klien melalui faktur atau pesan langsung. Jangan memublikasikannya di portofolio, profil media sosial, atau obrolan publik karena alamat itu akan dikaitkan dengan namamu.
 
-Zcash memungkinkan kamu untuk:
-- Menerima pembayaran secara privat
-- Menyembunyikan penghasilanmu
-- Melindungi hubungan dengan klien
+### Langkah 3: Sepakati jumlahnya
 
-<br/>
+ZEC harganya berubah-ubah, jadi sepakati jumlahnya sebelum membuat faktur. Sepakati harga dalam mata uang yang biasa kamu gunakan, cantumkan jumlah ZEC hasil konversinya pada tanggal faktur, dan sebutkan kurs yang kamu gunakan.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Apa yang Kamu Butuhkan
+### Langkah 4: Lacak pembayaran dengan memo
 
-- Dompet Zcash dengan dukungan memo
-- Pemahaman dasar tentang alamat terlindungi
+Minta klien mencantumkan nomor faktur di memo. Memo dienkripsi, jadi hanya kamu dan klien yang dapat membacanya. Memo bersifat opsional bagi pengirim, jadi cocokkan juga pembayaran berdasarkan alamat klien dan jumlahnya.
 
+### Langkah 5: Pisahkan klien
 
-<br/>
+Gunakan alamat yang berbeda untuk setiap klien. Jika beberapa klien tidak boleh saling dikaitkan, gunakan dompet yang terpisah untuk mereka. Dengan begitu, para klien tidak mengetahui satu sama lain dan catatanmu tetap rapi.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Panduan Langkah demi Langkah
+### Langkah 6: Simpan catatanmu
 
-### Langkah 1: Buat Alamat Pembayaran
+Pembayaran yang kamu terima umumnya merupakan penghasilan, dan kamu mungkin harus membayar pajak atasnya di negara tempat tinggalmu. Catat tanggal setiap pembayaran, jumlah ZEC, dan nilainya saat itu. Viewing key memberi akuntanmu akses hanya-baca ke pembayaran masuk dan tidak dapat digunakan untuk membelanjakan danamu. Lihat [Mencatat transaksi dengan ZEC terlindungi](/zcash-use-cases/keeping-records-with-shielded-zec) untuk mengetahui cara menyiapkannya.
 
-Buat alamat (z) terlindungi.
+## Kesalahan Umum yang Perlu Dihindari
 
-Opsional:
-- Gunakan alamat yang berbeda untuk klien yang berbeda
+- **Menerima pembayaran di alamat transparan.** Jumlah dan riwayatnya akan menjadi publik.
+- **Menggunakan satu alamat untuk semua klien.** Ini mengaitkan klien-klienmu dan membuat pembayaran lebih sulit dibedakan.
+- **Memublikasikan alamatmu di samping namamu.** Siapa pun dapat mengaitkan alamat tersebut denganmu.
+- **Tidak mencantumkan referensi faktur.** Tanpanya, pembayaran akan sulit dicocokkan dengan pekerjaan yang telah kamu selesaikan.
+- **Lupa menyimpan catatan.** Privasi bukan berarti tidak perlu mencatat; pembukuanmu tetap harus rapi.
 
-
-### Langkah 2: Bagikan Alamat ke Klien
-
-Kirim alamat z kamu secara langsung ke client kamu.
-
-Hindari:
-- Mengunggahnya secara publik jika tidak diperlukan
-
-### Langkah 3: Gunakan Memo untuk Pelacakan
-
-Saat menerima pembayaran:
-- Minta klien untuk menyertakan memo (misalnya, ID faktur)
-
-Ini membantumu:
-- Melacak pembayaran tanpa mengekspos data secara publik
-
-
-### Langkah 4: Menjaga Pemisahan Identitas
-
-Jika diperlukan:
-- Gunakan dompet atau alamat terpisah untuk setiap klien
-- Hindari menghubungkan identitas satu sama lain
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kesalahan Umum yang Harus Dihindari
-
-- Menggunakan alamat transparan untuk pembayaran
-- Menggunakan kembali alamat yang sama di semua client
-- Menghubungkan dompet ke identitas secara publik
-- Tidak melacak pembayaran (yang menyebabkan kebingungan)
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Hasil
-
-Kamu bisa:
-- Menerima pembayaran secara privat
-- Melindungi data pendapatanmu
-- Menjaga fleksibilitas profesional
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Terkait
+## Bacaan Terkait
 
 - [Dompet](/wallets)
+- [Mencatat transaksi dengan ZEC terlindungi](/zcash-use-cases/keeping-records-with-shielded-zec)
+- [Siapa yang dapat melihat Zcash payment](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Progres
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progres
+**Langkah 3 dari 8**
 
-**Langkah 3 dari 6**
+Sekarang kamu tahu cara menerima penghasilan secara privat.
 
-Sekarang kamu sudah paham cara menerima pendapatan secara privat.
+## Langkah Berikutnya
 
-<br/>
-
-## Langkah Selanjutnya
-
-- [Terima Pembayaran sebagai Merchant](/zcash-use-cases/accept-payments-as-a-merchant)
-<br/>
+- [Menerima Pembayaran sebagai Merchant](/zcash-use-cases/accept-payments-as-a-merchant)

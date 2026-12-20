@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Вебсайт: https://github.com/firoorg/FiroDEX-Desktop
 - Опис: Настільний застосунок для атомарних свопів. Більше не підтримується: Firo заархівував репозиторій FiroDEX-Desktop, а останнім випуском є 0.8.2-beta (лютий 2025 року).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Вебсайт: https://ff.io
 - Опис: Миттєвий, повністю автоматичний обмін криптовалют із Lightning Network.
@@ -150,3 +150,12 @@ ___
 
 - Вебсайт: https://ghostswap.io/zcash-exchange/
 - Опис: Обмінюйте ZEC на понад 1,600 монет, зокрема BTC, ETH, USDT і XMR. Для початку обміну не потрібні обліковий запис, електронна пошта чи завантаження документа, що посвідчує особу, а монети надходять безпосередньо на ваш власний гаманець. Доступне onion-дзеркало Tor.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Вебсайт: https://zcashswap.app/
+- Опис: Обмінюйте понад 600 монет у понад 60 мережах, зокрема BTC, ETH, SOL, USDT, USDC та XMR, на ZEC або з ZEC, без KYC і реєстрації облікового запису. Надсилайте кошти з будь-якого гаманця на одноразову адресу для депозиту; ZEC надходить на вашу прозору (t1) адресу, зазвичай протягом 1–20 хвилин. AI-агенти можуть виконувати ті самі обміни через його MCP-сервер.

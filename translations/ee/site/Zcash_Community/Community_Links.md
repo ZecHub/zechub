@@ -58,14 +58,14 @@ Zcash le X dzi le xexea me katã. Account vevi siwo nàkplɔe nye:
 
 ## Nutome ƒe Hame ƒe Teƒewo
 
-- [Zcash en Espanol](https://zcashesp.com) - Hame si ƒo nu le Spanish me (le Bluesky dzi hã le X ƒe tɔtɔ megbe)
+- [Zcash en Espanol](https://zcashesp.com) - Hame si ƒo nu le Spanish me (le Bluesky dzi hã, X ƒe tɔtɔ megbe)
 - [Zcash Brazil](https://x.com/zcashbrazil) - Brazil hame
 - [Zcash Mexico](https://x.com/ZcashMx) - Mexico hame
 - [Zcash Turkey](https://x.com/ZcashTR) - Turkey hame
 - [Zcash Arabia](https://x.com/ZcashArabia) - Hame si ƒo nu le Arabic me
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Nigeria hame
 - [ruZcash](https://x.com/ruZCASH) - Zcash hame si ƒo nu le Russian me
-- [Zcash Korea](https://x.com/zcash_korea) - Korea hame
+- [Zcash Korea](https://x.com/zcashkorea) - Korea hame
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - South Africa kple East Africa
 - [genzcash](https://x.com/genzcash) - Zcash hame si wɔnɔviawo ƒe susu le ŋgɔ
 
@@ -76,5 +76,5 @@ Zcash le X dzi le xexea me katã. Account vevi siwo nàkplɔe nye:
 - [Zcash Hame ƒe Website](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Zcash Ga ƒe Kpekpeɖeŋu ƒe Teƒe](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash Xexea ƒe Amadɔlawo](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - program ƒe nyatakaka le wiki sia dzi (zcashambassadors.com mele internet dzi o)
+- [Zcash Xexea ƒe Amadɔlawo](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Program ƒe nyatakaka le wiki sia dzi
 - [ZEC Bounties](https://bounties.zechub.wiki/)

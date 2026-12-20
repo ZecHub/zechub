@@ -4,7 +4,7 @@
 
 # Zaino Indexer
 
-> **Zaino's development split in November 2026.** Zaino's lead developer moved Zaino to Umbriel Systems ([umbriel-sys/zaino](https://github.com/umbriel-sys/zaino)), which released zainod 0.11.0 with NU7 and Zebra 7 support on December 4, 2026. Zingo Labs released its own indexer, [Zingod](/zcash-tech/zingod), on November 7, 2026 as its replacement for Zaino 0.10; Zingod is a new daemon, not an upgrade, so a move means a fresh setup. The last Zingo Labs release of Zaino is 0.10.1 (September 2026), and per the Umbriel announcement 0.10.x stalled at NU7 activation on mainnet, so operators still on it should move to Zaino 0.11 or to Zingod. The Z3 stack's `indexer` profile still runs a Zaino image (`zainod` 0.6.0) as of December 4, 2026.
+> **Zaino's development split in November 2026.** Zaino's lead developer moved Zaino to Umbriel Systems ([umbriel-sys/zaino](https://github.com/umbriel-sys/zaino)), which released zainod 0.11.0 with NU7 and Zebra 7 support on December 4, 2026, and zainod 0.12.0 with NU8 support on December 16, 2026. Zingo Labs released its own indexer, [Zingod](/zcash-tech/zingod), on November 7, 2026 as its replacement for Zaino 0.10; Zingod is a new daemon, not an upgrade, so a move means a fresh setup. The last Zingo Labs release of Zaino is 0.10.1 (September 2026), and per the Umbriel announcement 0.10.x stalled at NU7 activation on mainnet, so operators still on it should move to Zaino 0.12 or to Zingod. The Z3 stack's `indexer` profile still runs a Zaino image (`zainod` 0.6.0) as of December 4, 2026.
 
 ## TL;DR
 
@@ -64,7 +64,9 @@ The first stable release from the new home is **zainod 0.11.0** (4 December 2026
 * serving within seconds of start-up, with Zebra answering whatever Zaino has not indexed yet
 * two experimental gRPC methods for light clients: `GetBlockHeaders` and `GetHistoryProof` (ZIP 221 history proofs)
 
-Configuration and deployment notes for 0.11 are in the repository's [Running Zaino](https://github.com/umbriel-sys/zaino/blob/HEAD/docs/running.md) guide, with example configs for the default lightwallet setup and a full setup with JSON-RPC.
+**zainod 0.12.0** (16 December 2026) adds NU8: v7 transactions and post-quantum transparent coins are served over JSON-RPC and gRPC, and gRPC follows lightwallet-protocol v0.7.0. 0.11 cannot read an NU8 block: it keeps running and answering, but its chain stops at the block before 3,685,000. Upgrade the validator first (zebrad 8.0.0 or Zakura 1.10.0, or later), then start the new `zainod` on the same config and store; the first start rebuilds the indexes whose format changed ([Upgrading from 0.11](https://github.com/umbriel-sys/zaino/blob/zainod-0.12.0/docs/running.md#upgrading-from-011)).
+
+Configuration and deployment notes are in the repository's [Running Zaino](https://github.com/umbriel-sys/zaino/blob/HEAD/docs/running.md) guide, with example configs for the default lightwallet setup and a full setup with JSON-RPC.
 
 ## Visual / Analogy
 

@@ -71,7 +71,7 @@ Ohun tí Ironwood kò yí padà: ìkọ̀kọ̀ tí a lò fún ìnáwó àti ìf
 
 **Fèrèsé ìfarahàn kan wà.** Láti ìgbà Ironwood's ti ń ṣiṣẹ́ títí di ìgbà tí a bá pa àwọn ìlànà àtijọ́, apànìyàn quantum ṣì lè jí, gbé owó sókè tàbí dí owó ní gbogbo adágún tí a dáàbò bò. ZIP 2005 pe èyí ní "àkókò ìfarahàn pàtàkì" ó sì kìlọ̀ pé ìkọlù nígbà tí ó bá ṣẹlẹ̀ lè ba agbára ẹni tí ó ni ín jẹ́ láti padà bọ̀ sípò nígbà tí ó bá yá. Ìdí nìyí tí ó fi sọ pé Zcash gbọ́dọ̀ pa Orchard, Sapling àti Sprout **kí ó tó di pé àwọn ìkọlù quantum di ohun tí ó ṣeé ṣe.
 
-**A kò ní ọjọ́ tí a ó pa á, àyàfi Sprout.** Kò sí ìtòlẹ́sẹẹsẹ ZIP tí a ó pa Orchard tàbí Sapling. Sprout yàtọ̀: [ZIP 259](https://zips.z.cash/zip-0259) ṣe àkójọ ZIP 2003 lára àwọn àyípadà tí NU7 ń gbé jáde, nítorí náà àwọn ìṣòwò ẹ̀yà 4 yóò di aláìlágbára nígbà tí NU7 bá ṣiṣẹ́, àti pé èyíkéyìí ZEC tí ó bá kù nínú adágún Sprout kò ní lè náwó. A ṣètò ìṣiṣẹ́ Mainnet fún block 3,543,405, tí a fojú sí fún 5 Oṣù Kọkànlá 2026 ([ZIP 259](https://zips.z.cash/zip-0259), [ìkéde àpérò](https://forum.zcashcommunity.com/t/nu7-timeline/57655)) Ìjíròrò ìyọkúrò Sapling nìkan bẹ̀rẹ̀ ní orí ìtàkùn náà ní oṣù kẹrin ọdún 2026.
+**A kò ní ọjọ́ tí a ó pa á, àyàfi Sprout.** Kò sí ìtòlẹ́sẹẹsẹ ZIP tí a ó pa Orchard tàbí Sapling. Sprout yàtọ̀: [ZIP 259](https://zips.z.cash/zip-0259) ṣe àkójọ ZIP 2003 lára àwọn àyípadà tí NU7 ń gbé jáde, nítorí pé láti ìgbà tí NU7 ti ṣiṣẹ́, àwọn ìṣòwò ẹ̀yà 4 kò bófin mu, èyíkéyìí ZEC tí ó bá kù nínú Púùlù Sprout kò sì ṣeé náwó. NU7 ṣiṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù 3,543,405 ní 6 Oṣù Kọkànlá 2026 UTC ([ZIP 259](https://zips.z.cash/zip-0259), [ìkéde àpérò](https://forum.zcashcommunity.com/t/nu7-timeline/57655)). Ìjíròrò ìyọkúrò Sapling nìkan bẹ̀rẹ̀ lórí àpérò náà ní Oṣù Kẹrin 2026.
 
 **Ìlànà Ìgbàpadà kò parí.** ZIP 2005 kàn ṣàlàyé rẹ̀ nìkan, ó sì sọ pé àwọn kúlẹ̀kúlẹ̀ náà “lè yípadà”. Kò sí ohunkóhun nípa rẹ̀.
 
@@ -97,20 +97,20 @@ Kò sí ọ̀kan lára àwọn wọ̀nyí tí ó wà láàyè.
 
 ## Tábìlì ipò
 
-Àyẹ̀wò ìkẹyìn ni a ṣe ní ọjọ́ kẹtàlá oṣù kẹsàn-án ọdún 2026, àyàfi ìlà Sprout, èyí tí a ṣe àtúnṣe ní ọjọ́ kẹsàn-án oṣù kẹwàá ọdún 2026. Ipò àkọlé ZIP's àti ipò nẹ́tíwọ́ọ̀kì rẹ̀ yàtọ̀ síra: ZIP 2005 ṣì sọ pé "A ti gbé kalẹ̀" nínú àkọlé rẹ̀ bó tilẹ̀ jẹ́ pé a ti ń lo àwọn òfin rẹ̀ lórí Mainnet láti oṣù keje ọdún 2026.
+Àyẹ̀wò ìkẹyìn ni a ṣe ní ọjọ́ 13 oṣù kẹsàn-án ọdún 2026, àyàfi ìlà Sprout, èyí tí a ṣe àtúnṣe ní ọjọ́ 13 oṣù kọkànlá ọdún 2026 lẹ́yìn tí NU7 ṣiṣẹ́. Ipò àkọlé ZIP's àti ipò nẹ́tíwọ́ọ̀kì rẹ̀ yàtọ̀ síra: ZIP 2005 ṣì sọ pé “A ti gbé kalẹ̀” nínú àkọlé rẹ̀ bó tilẹ̀ jẹ́ pé a ti ń lo àwọn òfin rẹ̀ lórí Mainnet láti oṣù keje ọdún 2026.
 
 | Ohun kan | ZIP status | Ipò nẹ́tíwọ́ọ̀kì | Déètì | Orísun |
 |---|---|---|---|---|
-| Adágún Ironwood pẹ̀lú àwọn àkọsílẹ̀ tí a lè gbà padà (NU6.3) | Àgbékalẹ̀ ZIP 2005, ZIP 229 àti ZIP 258 | **Ṣiṣẹ́** lórí Mainnet | ọjọ́ 28 oṣù Keje ọdún 2026, ìdìpọ̀ 3,428,143 | [ZIP 2005](https://zips.z.cash/zip-2005), [ZIP 258](https://zips.z.cash/zip-0258) |
-| Orchard ti pari si iye tuntun | ZIP 2006 Ti wa ni ipamọ, awọn ofin ni ZIP 258 | **Ṣiṣẹ́** lórí Mainnet | ọjọ́ 28 oṣù Keje ọdún 2026 | [ZIP 258](https://zips.z.cash/zip-0258) |
-| Àwọn àpò owó tí ń gbé owó lọ sí Ironwood | Ìtọ́sọ́nà nínú ZIP 2005, ZIP 318 àti ZIP 326 (Àkọsílẹ̀) | Ṣeduro, da lori apamọwọ rẹ | Láti ọjọ́ 28 oṣù Keje ọdún 2026 | [ZIP 318](https://zips.z.cash/zip-0318), [ZIP 326](https://zips.z.cash/zip-0326) |
-| Ìlànà Ìgbàpadà | A ṣe àkọsílẹ̀ rẹ̀ nínú ZIP 2005 nìkan | **A ko ṣe imuse** | Ko si ọjọ | [ZIP 2005](https://zips.z.cash/zip-2005) |
-| Pa Orchard ati Sapling | Ko si ZIP | **A ko ti ṣeto eto naa** | Ìjíròrò nípa Sapling láti oṣù kẹrin ọdún 2026 | [Àpérò](https://forum.zcashcommunity.com/t/sapling-withdraw-only-discussion-kickoff/55223) |
-| Dídínà ìnáwó Sprout (ZIP 2003) | A gbé kalẹ̀, NU7 ló gbé kalẹ̀ fún ZIP 259 (A gbé kalẹ̀) | **A ko mu ṣiṣẹ** | Gíga Mainnet 3,543,405, tí a fojú sí ní 5 Oṣù Kọkànlá 2026 | [ZIP 2003](https://zips.z.cash/zip-2003), [ZIP 259](https://zips.z.cash/zip-0259) |
-| Àtúnṣe tó ṣe kedere (ZIP 2007) | Ti wa ni ipamọ | **Ìdámọ̀ràn** | Àkójọ ìfìwéránṣẹ́ ZIP ti pamọ́ ní ọjọ́ karùn-ún oṣù Keje ọdún 2025, ìjíròrò náà sì bẹ̀rẹ̀ ní ọjọ́ kẹtàdínlógún oṣù kẹfà ọdún 2026 | [àwọn ìfìwéránṣẹ́ #1302](https://github.com/zcash/zips/issues/1302) |
-| Ìpamọ́ lẹ́yìn-ìwọ̀n fún àwọn àdírẹ́sì tí a mọ̀ | Àwọn ìṣòro ṣíṣí sílẹ̀, kò sí ZIP | **Ìwádìí** | #1133 ṣí ní ọjọ́ 18 oṣù kẹjọ ọdún 2022, #1307 ṣí ní ọjọ́ 23 oṣù kẹfà ọdún 2026 | [àwọn ìfìwéránṣẹ́ #1133](https://github.com/zcash/zips/issues/1133), [àwọn ìfìwéránṣẹ́ #1307](https://github.com/zcash/zips/issues/1307) |
-| Iṣẹ́ Tachyon | Ko si ZIP | **Ìdámọ̀ràn**, lábẹ́ ìdàgbàsókè | Àkọ́kọ́ tí a tẹ̀ jáde ní oṣù kẹrin ọdún 2025 | [tachyon.z.cash](https://tachyon.z.cash/roadmap/) |
-| Ilana lẹhin-kuatomu ni kikun | Ìṣòro ṣíṣí, kò sí ZIP | **Iṣẹ́ ọjọ́ iwájú** | #1134 ṣí ní ọjọ́ 28 oṣù kẹta ọdún 2016 | [àwọn ìfìwéránṣẹ́ #1134](https://github.com/zcash/zips/issues/1134) |
+| Púùlù Ironwood pẹ̀lú àwọn Ẹyọ-owó tí a lè gbà padà lẹ́yìn ìkọlù kuántọ́ọ̀mù (NU6.3) | Àgbékalẹ̀ ZIP 2005, ZIP 229 àti ZIP 258 | **Ṣíṣiṣẹ́** lórí Mainnet | 28 Jul 2026, Búlọ́ọ̀kù 3,428,143 | [ZIP 2005](https://zips.z.cash/zip-2005), [ZIP 258](https://zips.z.cash/zip-0258) |
+| Orchard tí a ti ti mọ́ fún iye tuntun | ZIP 2006 Ti pamọ́, àwọn òfin wà nínú ZIP 258 | **Ṣíṣiṣẹ́** lórí Mainnet | 28 Jul 2026 | [ZIP 258](https://zips.z.cash/zip-0258) |
+| Àwọn Àpò Owó tí ń gbé owó lọ sínú Ironwood | Ìtọ́sọ́nà nínú ZIP 2005, ZIP 318 àti ZIP 326 (Àkọsílẹ̀) | A gbani nímọ̀ràn, ó sinmi lórí Àpò Owó rẹ | Láti 28 Jul 2026 | [ZIP 318](https://zips.z.cash/zip-0318), [ZIP 326](https://zips.z.cash/zip-0326) |
+| Ìlànà Ìgbàpadà | A ṣe àlàyé rẹ̀ nínú ZIP 2005 nìkan | **A kò tíì ṣe é sí iṣẹ́** | Kò sí déètì | [ZIP 2005](https://zips.z.cash/zip-2005) |
+| Pípa Orchard àti Sapling | Kò sí ZIP | **A kò tíì ṣètò rẹ̀** | Ìjíròrò Sapling láti Apr 2026 | [Forum](https://forum.zcashcommunity.com/t/sapling-withdraw-only-discussion-kickoff/55223) |
+| Dídènà ìnáwó Sprout (ZIP 2003) | A dábàá rẹ̀, NU7 ló fi ránṣẹ́ gẹ́gẹ́ bí ZIP 259 (Àgbékalẹ̀) | **Ti ṣiṣẹ́** lórí Mainnet | 6 Nov 2026, Búlọ́ọ̀kù 3,543,405 | [ZIP 2003](https://zips.z.cash/zip-2003), [ZIP 259](https://zips.z.cash/zip-0259) |
+| Agbára láti gbà padà ní gbangba (ZIP 2007) | Ti pamọ́ | **Àbá** | ZIP ti pamọ́ ní 5 Jul 2025, ìjíròrò sì bẹ̀rẹ̀ ní 17 Jun 2026 | [zips#1302](https://github.com/zcash/zips/issues/1302) |
+| Àṣírí lẹ́yìn ìkọlù kuántọ́ọ̀mù fún àwọn Àdírẹ́sì Kírípítò tí a mọ̀ | Àwọn ọ̀ràn ṣíṣí sílẹ̀, kò sí ZIP | **Ìwádìí** | #1133 ṣí ní 18 Aug 2022, #1307 ṣí ní 23 Jun 2026 | [zips#1133](https://github.com/zcash/zips/issues/1133), [zips#1307](https://github.com/zcash/zips/issues/1307) |
+| Iṣẹ́ Tachyon | Kò sí ZIP | **Àbá**, ó ṣì ń lọ lọ́wọ́ | A tẹ̀ ẹ́ jáde fún ìgbà àkọ́kọ́ ní Apr 2025 | [tachyon.z.cash](https://tachyon.z.cash/roadmap/) |
+| Ìlànà lẹ́yìn ìkọlù kuántọ́ọ̀mù ní kíkún | Ọ̀ràn ṣíṣí sílẹ̀, kò sí ZIP | **Iṣẹ́ ọjọ́ iwájú** | #1134 ṣí ní 28 Mar 2016 | [zips#1134](https://github.com/zcash/zips/issues/1134) |
 
 Nínú ìwádìí ìròhìn ìròhìn ìròhìn NU7 Zcash Foundation's (February 2026), ìròhìn ìròhìn ìròhìn ìròhìn ní 90.5% láti ọ̀dọ̀ ZCAP àti 94.6% láti ọ̀dọ̀ àwọn oní-ìròhìn, Tachyon sì ní ìtìlẹ́yìn tó fẹ́rẹ̀ẹ́ jẹ́ ti gbogbo àgbáyé. Àwọn ìwádìí ìròhìn NU7.
 

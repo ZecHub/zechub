@@ -58,16 +58,16 @@ Zcash ní ìfarahàn kárí ayé tó ń ṣiṣẹ́ lórí X. Àwọn àkọọ
 
 ## Àwọn Ibùdó Àwùjọ Agbègbè
 
-- [Zcash in Español](https://zcashesp.com) - Àwùjọ tí wọ́n ń sọ èdè Sípéènì (bákan náà lórí Bluesky lẹ́yìn ìdádúró X)
+- [Zcash ní Español](https://zcashesp.com) - Àwùjọ àwọn tí ń sọ èdè Sípéènì (bákan náà lórí Bluesky lẹ́yìn ìdádúró X)
 - [Zcash Brazil](https://x.com/zcashbrazil) - Àwùjọ Brazil
 - [Zcash Meksiko](https://x.com/ZcashMx) - Àwùjọ Mexico
 - [Zcash Tọki](https://x.com/ZcashTR) - Àwùjọ ará Tọ́kì
 - [Zcash Arabia](https://x.com/ZcashArabia) - Àwùjọ àwọn tí ń sọ èdè Lárúbáwá
 - [Zcash Nàìjíríà](https://x.com/ZcashNigeria) - Àwùjọ àwọn ará Nàìjíríà
 - [ruZcash](https://x.com/ruZCASH) - Àwùjọ Zcash tí ó ń sọ èdè Rọ́síà
-- [Zcash Kòríà](https://x.com/zcash_korea) - Àwùjọ Korean
-- [Zcash Ìlà Oòrùn Áfíríkà](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - South Africa ati Ila-oorun Africa
-- [genzcash](https://x.com/genzcash) - Àwùjọ Zcash tí àwọn ọ̀dọ́ dojúkọ
+- [Zcash Kòríà](https://x.com/zcashkorea) - Àwùjọ àwọn ará Kòríà
+- [Zcash Ìlà Oòrùn Áfíríkà](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Gúúsù Áfíríkà àti Ìlà Oòrùn Áfíríkà
+- [genzcash](https://x.com/genzcash) - Àwùjọ Zcash tó dá lé àwọn ọ̀dọ́ lọ́wọ́
 
 ----
 

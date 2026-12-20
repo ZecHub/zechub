@@ -1,99 +1,64 @@
-# Zero to Zero Knowledge: Funções de hash
+# Zero to Zero Knowledge: Funções hash
 
-**Introdução à série**  
-Bem-vindo a uma nova série: **Zero to Zero Knowledge**!  
+**Série:** [Do Zero ao Conhecimento Zero](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Nesta série, vamos aprender os fundamentos de uma ampla gama de tecnologias que fazem parte dos nossos protocolos de preservação da privacidade.
+Esta série aborda os elementos básicos por trás dos protocolos que preservam a privacidade. A parte 1 trata da função hash, uma ferramenta básica da criptografia que as blockchains usam para vincular blocos, assumir compromissos com dados e derivar chaves. As páginas posteriores da série dependem das propriedades descritas aqui.
 
----
+## O que uma função hash faz
 
-## Parte 1: Funções de hash
+Uma função hash recebe uma entrada de qualquer tamanho e produz uma saída de tamanho fixo.
 
-Hoje começamos com as **funções de hash**, uma peça-chave da criptografia usada em blockchains. Mais adiante nesta série, abordaremos alguns tópicos que dependem das propriedades delas.
+| Termo | Significado |
+|---|---|
+| Mensagem | A entrada a ser processada pela função hash |
+| Função hash | O algoritmo que processa a entrada |
+| Valor hash (resumo) | A saída de tamanho fixo |
 
-### O que é uma função de hash?
+Altere um único caractere da entrada e a saída mudará completamente. Você pode testar isso com uma [ferramenta de hash online](https://cryptii.com/pipes/hash-function): insira qualquer texto e compare a saída de diferentes algoritmos.
 
-As funções de hash recebem uma entrada de qualquer tamanho e produzem uma saída de tamanho fixo.
+## Propriedades de uma função hash criptográfica
 
-- **Mensagem a ser processada pelo hash** = Entrada  
-- **O algoritmo usado** = Função de hash  
-- **Saída resultante** = Valor de hash  
+| Propriedade | Significado |
+|---|---|
+| Determinística | A mesma entrada sempre produz a mesma saída |
+| Resistente à pré-imagem (unidirecional) | Dado um valor hash, é inviável encontrar uma entrada que o produza |
+| Resistente à segunda pré-imagem | Dada uma entrada, é inviável encontrar outra entrada com o mesmo hash |
+| Resistente a colisões | É inviável encontrar duas entradas diferentes quaisquer com o mesmo hash |
 
+As funções hash reais são avaliadas com base nessas propriedades. Quando uma função deixa de cumprir uma delas na prática, ela não deve ser usada para segurança.
 
-![Diagrama de função hash](/content-images/Fn_NkFHXgAEtgse-474c24c373.webp)
+## Funções hash comuns
 
-### Experimente você mesmo!
+| Função | Observações |
+|---|---|
+| SHA-256 (família SHA-2) | Usada pelo Bitcoin; amplamente implementada |
+| SHA-3 (Keccak) | O padrão mais recente do NIST, desenvolvido de forma diferente do SHA-2 |
+| BLAKE2b | Rápida e segura. Zcash a usa, por exemplo, na derivação de chaves [ZIP 32](https://zips.z.cash/zip-0032) e em identificadores de transações [ZIP 244](https://zips.z.cash/zip-0244). Consulte [blake2.net](https://www.blake2.net) |
+| MD5 | **Quebrada.** Existem colisões práticas, portanto não deve ser usada para segurança. Sobrevive apenas como uma soma de verificação rápida, sem finalidade de segurança |
 
-Vamos entender na prática usando esta ferramenta!  
-Digite qualquer texto para produzir uma saída de tamanho fixo. Observe como a saída varia de acordo com os diferentes algoritmos de hash.
+## Onde as funções hash são usadas
 
-**Experimente:** https://cryptii.com/pipes/hash-function
+### Verificações de integridade
 
----
+Uma soma de verificação permite confirmar que um arquivo não foi alterado nem corrompido. Ao baixar um software de carteira, comparar o hash publicado com o hash do seu arquivo mostra se eles correspondem.
 
-### Propriedades das funções de hash criptográficas
+### Árvores Merkle
 
-As funções de hash criptográficas devem ter estas **3 propriedades**:
+Uma árvore Merkle (hash) identifica cada folha com o hash de um bloco de dados e cada ramo com o hash de seus filhos. A raiz é um compromisso curto com todos os dados: é possível provar que qualquer folha pertence a ela com um caminho curto de hashes. As árvores Merkle permitem que os participantes de uma rede verifiquem se os dados recebidos não foram alterados.
 
-1. **Unidirecional**: deve ser inviável reverter uma função de hash  
-2. **Resistente a colisões**: duas entradas diferentes não podem gerar o mesmo hash  
-3. **Determinística**: para qualquer entrada, uma função de hash deve sempre dar o mesmo resultado
+### A árvore de compromissos de notas Zcash
 
----
+Os pools protegidos mantêm os compromissos de suas notas em uma árvore Merkle. Quem gasta prova, com uma prova de conhecimento zero, que sua nota é uma folha da árvore sem revelar qual delas. A árvore é construída com hashes projetados para serem baratos de verificar dentro das provas: hashes Pedersen em Sapling e Sinsemilla em Orchard. A privacidade vem dos compromissos e da prova; a árvore é aquilo contra o qual a prova é verificada.
 
-### Funções de hash comuns
+### Hashes de blocos
 
-Existem várias classes de funções de hash. Alguns exemplos:
+Em cadeias no estilo do Bitcoin, cada cabeçalho de bloco contém o hash do bloco anterior, a raiz Merkle das transações do bloco, um registro de data e hora, o alvo de dificuldade e um nonce. O cabeçalho é processado com SHA-256 duplo. Alterar qualquer bloco anterior mudaria todos os hashes posteriores, o que torna a cadeia imutável na prática.
 
-- Secure Hashing Algorithm (**SHA-3**)  
-- Message Digest Algorithm 5 (**MD5**)  
-- **BLAKE2b**: usado na derivação de chaves do Zcash
+### Prova de trabalho: Equihash
 
-**Uma introdução ao BLAKE2**: https://www.blake2.net
+A mineração de Zcash usa Equihash, um algoritmo de prova de trabalho com uso intensivo de memória, baseado no problema generalizado do aniversário. Consulte [Equihash: Prova de Trabalho Assimétrica Baseada no Problema Generalizado do Aniversário](https://eprint.iacr.org/2015/946).
 
----
+## Leitura complementar
 
-### Usos reais das funções de hash
-
-#### 1. Hash de integridade (verificações de integridade de dados)
-As verificações de integridade de dados são um exemplo de "hash de integridade". Elas são usadas para gerar checksums de arquivos de dados e dar ao usuário a garantia de que estão corretos.
-
-![Exemplo de hashing de integridade](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
-
-#### 2. Árvores de Merkle (árvores de hash)
-Uma **árvore de hash** ou **árvore de Merkle** é composta de ramos e nós folha, rotulados com o hash criptográfico de um bloco de dados.
-
-![Diagrama de árvore de Merkle](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
-
-As árvores de Merkle são um exemplo de **esquema de compromisso criptográfico**. A raiz da árvore é vista como um compromisso, e é possível provar que os nós folha fazem parte do compromisso original.
-
-Elas verificam os dados armazenados ou transferidos em redes P2P, garantindo que os dados recebidos de outros participantes não foram alterados.
-
-#### 3. Árvore de compromissos de notes no Zcash
-Nos pools blindados **Sapling** e **Orchard** do Zcash, a **árvore de compromissos de notes** é usada para verificar se as transações são válidas perante o consenso, ocultando perfeitamente o remetente, o destinatário e os valores gastos.
-
-#### 4. Hash de assinatura (blocos no estilo do Bitcoin)
-O **SHA256** é um exemplo de "hash de assinatura" usado para garantir a imutabilidade de cada bloco na chain do Bitcoin. Para novos blocos, os mineradores usam o hash do bloco anterior + um hash de todas as transações do bloco atual (hashMerkleRoot) + o timestamp + um valor aleatório / a dificuldade da rede.
-
-![Diagrama de blocos do SHA256](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
-
-#### 5. Equihash (mineração do Zcash)
-O **Equihash** é o algoritmo de hash usado na mineração do Zcash. Ele também é usado por redes como Komodo e Horizen. Veja [Equihash](/zcash-tech/equihash) para saber como o quebra-cabeça funciona e como Zcash o usa.
-
-**Equihash: Asymmetric Proof-of-Work Based on the Generalized Birthday Problem** (Biryukov e Khovratovich): https://eprint.iacr.org/2015/946
-
----
-
-### Leitura complementar
-
-Para entender melhor os diferentes tipos de funções de hash e seus usos, este é um excelente recurso:  
-https://en.wikipedia.org/wiki/Hash_function
-
----
-
-**Thread de ZecHub (@ZecHub)**  
-Thread original no X: https://x.com/ZecHub/status/1621240109663227906  
-
----
-
-*Esta página foi compilada a partir da thread original do Zero to Zero Knowledge para a wiki do ZecHub.*
+- [Função hash (Wikipédia)](https://en.wikipedia.org/wiki/Hash_function)
+- [Do zero ao conhecimento zero](/zero-to-zero-knowledge/zero-to-zero-knowledge): a série completa

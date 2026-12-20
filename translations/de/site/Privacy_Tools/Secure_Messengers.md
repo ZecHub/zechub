@@ -1,56 +1,99 @@
-[![Seite bearbeiten](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
 # Sichere Messenger
 
-## Ende-zu-Ende-Verschlüsselung
+## Kurzfassung
 
-Im Zusammenhang mit sicheren Messengern ist die Ende-zu-Ende-Verschlüsselung eine Sicherheitsmethode, die eine Unterhaltung geschützt hält. Während Nachrichten von einem Gerät zum anderen übertragen werden, kann niemand — auch nicht die Kommunikationsanwendung, von der aus du die Nachricht sendest, und auch keine Dritten — berechtigte Nachrichten lesen. Darüber hinaus nutzen viele bahnbrechende und bekannte Messaging-Dienstanbieter wie Facebook, Whatsapp und Zoom bereits die Technologie der Ende-zu-Ende-Verschlüsselung. 
+* Ende-zu-Ende-Verschlüsselung (E2EE) bedeutet, dass nur Absender und Empfänger eine Nachricht lesen können. Der App-Anbieter kann sie nicht lesen.
+* E2EE schützt die Privatsphäre, sichert Daten bei der Übertragung und im Ruhezustand und gibt Nutzern die Kontrolle über ihre eigenen Informationen.
+* Diese Seite behandelt Zcash verschlüsselte Memos, Signal, BisonRelay und Session. Sie alle verbergen unterschiedlich viele Metadaten.
+* Signal und iMessage haben einen postquantenresistenten Schlüsselaustausch ergänzt, um sich gegen „Jetzt sammeln, später entschlüsseln“-Angriffe zu schützen.
+* Ein Zcash Memo wird in einer abgeschirmten Zahlung übertragen: bis zu 512 Byte pro abgeschirmtem Output, zugestellt, sobald die Transaktion bestätigt wurde und das Wallet des Empfängers synchronisiert ist.
 
-## Warum ist E2EE notwendig?
+## Grundlegende Erklärung
 
-Für größere Vorteile spielt die Ende-zu-Ende-Verschlüsselungstechnologie eine zentrale Rolle in Situationen, in denen Datensicherheit erforderlich ist, einschließlich, aber nicht beschränkt auf die Finanz-, Kommunikations- und Gesundheitsbranche. Sie ermöglicht es Organisationen, Datenschutz-, Sicherheitsvorschriften sowie Gesetze nahtlos einzuhalten.
+### Ende-zu-Ende-Verschlüsselung
 
-**Datenschutz**: Bei der Ende-zu-Ende-Verschlüsselung heißt es, dass nur der beabsichtigte Empfänger einer Nachricht oder von Daten darauf zugreifen und sie entschlüsseln kann. Das bedeutet, dass selbst Messaging-Dienstanbieter wie Facebook und WhatsApp den Inhalt nicht lesen können. Dieses hohe Maß an Datenschutz ist wichtig für Nutzer und Organisationen, die nicht möchten, dass sensible Informationen offengelegt werden — sei es bei Finanztransaktionen, Geschäftskommunikation oder privaten Chats — und die vor unbefugtem Zugriff geschützt bleiben sollen.
+Bei sicheren Messengern dient die Ende-zu-Ende-Verschlüsselung als Sicherheitsmethode, die eine Unterhaltung schützt. Während Nachrichten von einem Gerät zum anderen übertragen werden, kann niemand – auch nicht die Kommunikations-App, über die du die Nachricht sendest, oder Dritte – geeignete Nachrichten lesen. Außerdem setzen viele wegweisende und bekannte Messaging-Dienste wie Facebook, WhatsApp und Zoom bereits Ende-zu-Ende-Verschlüsselung ein.
 
-**Datensicherheit**: Dieses starke technologische Niveau ermöglicht es, Daten vor potenziellen Sicherheitsverletzungen zu schützen, selbst während sie noch übertragen werden oder im Ruhezustand sind.
-Während Daten über Server oder das Internet übertragen werden, sind sie vielen Faktoren ausgesetzt, die sie anfällig für das Abfangen durch unbefugten Zugriff machen, etwa durch Hacker. Mit der Ende-zu-Ende-Verschlüsselungstechnologie können die übertragenen Daten zwar abgefangen werden, bleiben jedoch unlesbar, solange der Sender oder Empfänger nicht über den Verschlüsselungsschlüssel verfügt. Dies würde potenziell das Ausmaß von Datenpannen verringern und gleichzeitig sicherstellen, dass die Kommunikation von Einzelpersonen und Organisationen geschützt bleibt.
+### Warum ist E2EE notwendig?
 
-**Vertrauen und Nutzerkontrolle**: Mit Ende-zu-Ende-Verschlüsselung können Einzelpersonen und Organisationen frei kommunizieren, weil sie wissen, dass ihre Nachrichten, Dateien und anderen sensiblen Informationen vor unbefugtem Zugriff geschützt sind. Ebenso hilft die Technologie dabei, Einzelpersonen und Organisationen vor staatlichen Eingriffen und Überwachung zu schützen.
+Ende-zu-Ende-Verschlüsselung bietet große Vorteile in Situationen, in denen Datensicherheit notwendig ist, unter anderem in der Finanz-, Kommunikations- und Gesundheitsbranche. Sie ermöglicht es Organisationen, Datenschutz- und Sicherheitsvorschriften sowie Gesetze nahtlos einzuhalten.
+
+**Datenschutz**: Bei der Ende-zu-Ende-Verschlüsselung kann nur der vorgesehene Empfänger einer Nachricht oder von Daten darauf zugreifen und sie entschlüsseln. Das bedeutet, dass selbst der Messaging-Dienstleister, etwa Facebook und WhatsApp, den Inhalt nicht lesen kann. Dieses hohe Maß an Datenschutz ist für Nutzer und Organisationen wichtig, die verhindern möchten, dass sensible Informationen offengelegt werden. Dazu können Finanztransaktionen, geschäftliche Kommunikation oder private Chats gehören, die vor unbefugtem Zugriff geschützt werden müssen.
+
+**Datensicherheit**: Diese leistungsstarke Technologie schützt Daten vor möglichen Sicherheitsverletzungen, sowohl während der Übertragung als auch im Ruhezustand.
+Während Daten über Server oder das Internet übertragen werden, sind sie vielen Faktoren ausgesetzt, die sie anfällig für das Abfangen durch Unbefugte, etwa Hacker, machen. Mit Ende-zu-Ende-Verschlüsselung können übertragene Daten zwar abgefangen werden, bleiben aber unlesbar, solange Absender oder Empfänger nicht über den Entschlüsselungsschlüssel verfügen. Dadurch lässt sich das Ausmaß von Datenschutzverletzungen potenziell verringern und zugleich die Kommunikation von Einzelpersonen und Organisationen schützen.
+
+**Vertrauen und Kontrolle durch Nutzer**: Dank Ende-zu-Ende-Verschlüsselung können Einzelpersonen und Organisationen unbesorgt kommunizieren, weil sie wissen, dass ihre Nachrichten, Dateien und andere sensible Informationen vor unbefugtem Zugriff geschützt sind. Die Technologie hilft außerdem, Einzelpersonen und Organisationen vor staatlicher Einflussnahme und Überwachung zu schützen.
+
+### Postquantenresistenter Schutz
+
+Ein ausreichend leistungsfähiger Quantencomputer könnte den Schlüsselaustausch knacken, den die meisten Messenger heute verwenden. Angreifer können verschlüsselte Nachrichten jetzt speichern und auf diesen Tag warten. Dieses Risiko wird als „Jetzt sammeln, später entschlüsseln“ bezeichnet.
+
+Messenger-Teams ergänzen die klassischen Verfahren um Postquanten-Kryptografie. Signal führte den [PQXDH](https://signal.org/blog/pqxdh/)-Handshake in 2023 ein. Im Oktober 2025 kam das [Sparse Post Quantum Ratchet (SPQR)](https://signal.org/blog/spqr/) hinzu, das parallel zum bestehenden Double Ratchet läuft. Gemeinsam bilden sie das Triple Ratchet. So bleibt eine Nachricht geschützt, selbst wenn eine der beiden Ebenen geknackt wird. Apple ergänzte [PQ3](https://security.apple.com/blog/imessage-pq3/) in iOS 17.4 für iMessage.
+
+Zcash Memos stehen vor derselben Frage. Verschlüsselte Shielded Notes sind öffentlich auf der Blockchain. Wer auch die Empfangsadresse kennt, könnte sie jetzt speichern und später versuchen, sie zu entschlüsseln. [Ist Zcash postquantenresistent?](/zcash-tech/is-zcash-post-quantum) erklärt, was heute geschützt ist und woran noch gearbeitet wird.
 
 ### Einige beliebte sichere Messenger
 
-**Zcash Encrypted Memos**
+**Zcash Verschlüsselte Memos**
 
-Zcash-Wallets, die shielded Memos unterstützen, ermöglichen es Nutzern, verschlüsselte Nachrichten an shielded Zahlungen anzuhängen. Jeder shielded Output hat ein eigenes Memo-Feld von 512 Byte; es handelt sich also nicht um ein einziges Kontingent von 512 Byte für die gesamte Transaktion. Unter [Memos](/using-zcash/memos) findest du das Textformat und die Wallet-Unterstützung. Transaktionsgebühren werden in ZEC bezahlt, und [ZIP 317](https://zips.z.cash/zip-0317) legt eine konventionelle Gebühr fest, die von der Komplexität der Transaktion abhängt. Die Kosten in US-Dollar ändern sich zudem mit dem Wechselkurs von ZEC, daher ist eine Gebühr unter 1 US-Cent nicht garantiert. Prüfe vor dem Senden die Gebührenangabe der Wallet. Die Zustellung von Nachrichten hängt von der Verbreitung der Transaktion, den Bestätigungsregeln und der Synchronisierung der Empfänger-Wallet ab; es handelt sich nicht um einen Echtzeit-Chat.
+Zcash Wallets, die Shielded Memos unterstützen, ermöglichen es Nutzern, verschlüsselte Nachrichten an abgeschirmte Zahlungen anzuhängen. Jedes abgeschirmte Output hat ein eigenes Memo-Feld mit 512 Byte; für die gesamte Transaktion gilt also nicht ein einziges Limit von 512 Byte. Unter [Memos](/using-zcash/memos) findest du das Textformat und Informationen zur Wallet-Unterstützung. Transaktionsgebühren werden in ZEC bezahlt, und [ZIP 317](https://zips.z.cash/zip-0317) legt eine übliche Gebühr fest, die von der Komplexität der Transaktion abhängt. Die Kosten in US-Dollar ändern sich zudem mit dem Wechselkurs von ZEC. Eine Gebühr von weniger als 1 US-Cent ist daher nicht garantiert. Prüfe vor dem Senden die Gebührenangabe des Wallets. Die Zustellung einer Nachricht hängt von der Verbreitung der Transaktion, den Bestätigungsregeln und der Synchronisierung des Empfänger-Wallets ab; es handelt sich nicht um einen sofortigen Chat.
 
-Probier es aus: https://z.cash/wallets 
+Probiere es aus: https://z.cash/wallets 
 
 ![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
 **Signal-App**
 
-![Signal-App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
+![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Der private Messenger Signal ist eine sichere Messaging-App mit Datenschutz auf höchstem Niveau. Die Signal-Private-Messenger-App ist kostenlos und einfach zu nutzen; Nutzer benötigen keine Vorkenntnisse. Die Signal-App verfügt über eine Ende-zu-Ende-Verschlüsselungstechnologie, die sicherstellt, dass deine Kommunikation vollständig privat bleibt. Wer private Nachrichten sicher versenden möchte, sollte die Signal-Private-Messenger-App in Betracht ziehen, da sie sowohl Cybersicherheitsrisiken als auch den eigenen Datenfußabdruck erheblich reduziert.
+Der private Messenger Signal ist eine sichere Messaging-App mit einem Höchstmaß an Datenschutz. Die Signal-App ist kostenlos und einfach zu bedienen; Nutzer benötigen keine Vorkenntnisse. Ihre Ende-zu-Ende-Verschlüsselung sorgt dafür, dass deine Kommunikation vollständig privat bleibt. Wer private Nachrichten sicher versenden möchte, sollte den Signal-Messenger in Betracht ziehen, denn er verringert sowohl deine Cybersicherheitsrisiken als auch deinen digitalen Fußabdruck erheblich.
 
-Probier es aus: [https://signal.org/download/](https://signal.org/download/)
+Probiere es aus: [https://signal.org/download/](https://signal.org/download/)
 
 **BisonRelay**
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-Die Bison Relay-App feierte 2022 ihr Debüt. Bison Relay ist nicht davon abhängig, dass Nutzer Konten haben – unglaublich, aber wahr! Hier wird jede gesendete und empfangene Nachricht einzeln über das Decred Lightning Network bezahlt. Der einzige Zweck dieser App besteht darin, die Notwendigkeit von Konten vollständig zu beseitigen und gleichzeitig Metadaten zu minimieren. Andererseits hat Bison Relay der typischen Umsetzung von Zensur ein Ende gesetzt. 
+Die App Bison Relay kam 2022 auf den Markt. Bison Relay setzt nicht voraus, dass Nutzer Konten haben – unglaublich! Hier wird jede gesendete und empfangene Nachricht einzeln über das Decred Lightning Network bezahlt. Die App soll Konten vollständig überflüssig machen und zugleich Metadaten minimieren. Außerdem hat Bison Relay der üblichen Art der Zensur ein Ende gesetzt.
 
-Probier es aus: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+Probiere es aus: [https://bisonrelay.org/download](https://bisonrelay.org/download)
 
 **Session-App**
 
-![Session-App](/content-images/logo-black-9e799f2b06.webp)
+![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Falls du noch nicht weißt, was die Session-App ist, keine Sorge! Hier ein kurzer Einblick: Session ist einer der konkurrierenden Ende-zu-Ende-verschlüsselten Messenger. Die App wurde entwickelt, um sensible Metadaten zu minimieren. Die Session-App wurde für Personen konzipiert, die absolute Privatsphäre und Freiheit von jeder Form der Überwachung wollen. In der Session-App können Nutzer ein Konto ohne Telefonnummern oder E-Mail-Adressen erstellen, was bedeutet, dass sie vollständig anonym ist. Nutzer können über ihr Netzwerk sicher Nachrichten senden, ohne jede Spur, sodass nichts durchsickern kann.
+Falls du noch nicht weißt, was die Session-App ist, keine Sorge! Hier ein kurzer Überblick: Session ist einer der Ende-zu-Ende-verschlüsselten Messenger im Wettbewerb. Die App wurde so entwickelt, dass sensible Metadaten minimiert werden. Sie richtet sich an Menschen, die absolute Privatsphäre und Freiheit von jeder Form der Überwachung wünschen. Mit der Session-App können Nutzer ohne Telefonnummer oder E-Mail-Adresse ein Konto erstellen und bleiben dadurch vollständig anonym. Nutzer können über das Netzwerk sicher und spurlos Nachrichten versenden – es gibt also nichts, was offengelegt werden könnte.
 
-Probier es aus: [https://getsession.org](https://getsession.org)
+Probiere es aus: [https://getsession.org](https://getsession.org)
 
-## Zusammenfassung
+### Zusammenfassung
 
-Ende-zu-Ende-Verschlüsselung ist wichtig, weil sie einen robusten Schutz der Privatsphäre fördert, die Datensicherheit im Kern stärkt und es Nutzern ermöglicht, die volle Kontrolle über ihre eigenen Informationen zu behalten, während diese über Netzwerke und Geräte übertragen werden, und damit zentrale Herausforderungen des digitalen Zeitalters adressiert.
+Ende-zu-Ende-Verschlüsselung ist wichtig, weil sie den Schutz der Privatsphäre stärkt, die Datensicherheit grundlegend verbessert und Nutzern die volle Kontrolle über ihre eigenen Informationen gibt, während diese über Netzwerke und Geräte übertragen werden. So begegnet sie wichtigen Herausforderungen des digitalen Zeitalters.
+
+## Bildlicher Vergleich
+
+Ein gewöhnlicher Messenger funktioniert wie eine Postkarte. Jedes Postamt auf dem Weg kann sie lesen. Ein Ende-zu-Ende-verschlüsselter Messenger funktioniert wie eine verschlossene Box, für die nur der Empfänger den Schlüssel hat. Das Postamt transportiert die Box, kann sie aber nicht öffnen.
+
+Postquantenresistenter Schutz fügt ein zweites Schloss eines neuen Typs hinzu. Um die Box zu öffnen, muss ein Dieb beide Schlösser knacken.
+
+Ein Zcash Memo ist eine Notiz in der verschlossenen Box einer abgeschirmten Zahlung.
+
+## Häufige Fehler
+
+- **E2EE mit vollständiger Anonymität gleichsetzen.** E2EE verbirgt den Inhalt einer Nachricht. Je nach App können Metadaten wie Gesprächspartner und Zeitpunkt sichtbar bleiben. Session und BisonRelay wurden entwickelt, um diese zu reduzieren.
+- **Zcash Memos als Sofort-Chat verwenden.** Ein Memo kommt an, nachdem die Transaktion verbreitet und bestätigt wurde und das Empfänger-Wallet synchronisiert ist.
+- **Von einem Memo pro Transaktion ausgehen.** Jedes abgeschirmte Output hat ein eigenes Memo-Feld mit 512 Byte.
+- **Ein Memo bei einer transparenten Zahlung erwarten.** Memos werden mit abgeschirmten Outputs übertragen. Sende an eine abgeschirmte oder einheitliche Adresse.
+- **„Postquantenresistent“ mit „fertig“ gleichsetzen.** Signals Postquanten-Ebenen schützen Nachrichtenschlüssel. Zcash verschlüsselte Shielded-Daten auf der Blockchain sind noch nicht postquantenresistent. Siehe [Ist Zcash postquantenresistent?](/zcash-tech/is-zcash-post-quantum).
+
+## Verwandte Seiten
+
+- [Memos](/using-zcash/memos): Textformat und Wallet-Unterstützung für Zcash Memos.
+- [Ist Zcash postquantenresistent?](/zcash-tech/is-zcash-post-quantum): wovor Zcash heute bei Quantenangriffen schützt.
+- [Postquanten-Sicherheit](/zcash-tech/post-quantum-security): wie das Quantenrisiko entsteht und wie Zcash sich darauf vorbereitet.
+- [PGP-Verschlüsselung](/privacy-tools/pgp-encryption): verschlüsselte E-Mails mit deinen eigenen Schlüsseln.
+- [Tor und I2P](/privacy-tools/tor-and-i2p): verbergen deine IP-Adresse und Netzwerkmetadaten.
+- [Webbrowser](/privacy-tools/web-browsers): datenschutzorientierte Browser und postquantenresistentes HTTPS.

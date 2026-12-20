@@ -1,109 +1,66 @@
-# Zero to Zero Knowledge: CryptoNote ƒe Protocol
+# Zero to Zero Knowledge: CryptoNote Ƒe Mɔ̃
 
-**Series:** Zero to Zero Knowledge
+**Series:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Eya nye nu dzadzɛ aɖe egbe!  
-**CryptoNote** protocol na ɣaɣla [privacy] sesẽ le ɖoɖonu dzi. Egbe míesrɔ̃ eƒe nɔnɔme veviwo katã kple ale si ɣaɣla ƒe dɔwɔwɔ xɔasi aɖewo wɔe la.
+CryptoNote nye mɔ̃ si wɔa na digital ga ɣaɣla. Eɣla ame si do fexexe, ame si xɔe, eye le vɔ̃ɣi yeye me la, ga home si wo ɖo. Eyae nye ɖoɖo si le Monero kple ɣaɣla ga aɖewo gɔme, eye eɖo mɔ bubu ɖe ɣaɣla ŋu wu Zcash. Akpa sia ɖe eƒe susu veviwo kple ale si wotsɔ ɖoa kpee gɔme.
 
-![CryptoNote intro](/content-images/FrXr5P8WIAAvx36-88db0c8250.webp)
+## Ŋgɔdonya
 
----
+Wotsɔ CryptoNote ƒe whitepaper ɖe gɔme le 2013 me, wòtsɔ ŋkɔ si nye "Nicolas van Saberhagen" le eŋu. Bytecoin nye cryptocurrency gbãtɔ si wòɖo ɖe mɔ sia dzi. Monero (XMR) nye dɔwɔƒe si ŋu ame geɖe nya le esi wòtsɔ mɔ sia wɔe; Aeon kple bubuwo hã zã mɔ sia.
 
-## Gɔmedzedze
+## Nu ka CryptoNote naa
 
-Wodo CryptoNote ƒe nyadzɔdzɔ ƒe agbalẽ gbãtɔ ɖe go le ŋkɔ bubu **"Nicolas van Saberhagen"** te.  
+| Nɔnɔme | Nu si wòwɔ |
+|---|---|
+| Gaɖoɖowo siwo me wɔm ɖe wo dzi o, eye kadodo manɔ anyi | Asidede agbalẽ te ƒe dɔwɔwɔ eɣla ame si do ga; gaɖoƒe ƒe dzesi siwo zãna ɣe ɖeka ko eɣla ame si xɔe |
+| Nukuku ƒe ɖaseɖigbalɛ si me ame sia ame ate ŋu akpe ɖe eŋu | Nukuku ƒe algorithm si bia memory geɖe, eye wòdi be CPU kple GPU nakpɔ dɔ kple ASIC |
+| Emission si trɔna | Fexexe si wòna le gaɖoɖowo ƒuƒoƒe ŋu la tsina blibo, eye wòwɔe le afãmama me o |
 
-**Bytecoin** nye crypto ga gbãtɔ si wɔ protocol la. Dɔwɔwɔ si amewo nya wu si zazãna egbe nye **Monero (XMR)**. Wozãe hã le TurtleCoin, Aeon, kple bubuawo me.
+## Ale si wòɣla ame si do ga: asidede agbalẽ te ƒe dɔwɔwɔ
 
----
+Asidede agbalẽ te ƒe dɔwɔwɔ ɖe eŋu be gaɖoɖo la, ame si le hesia ƒe asi dzi lae tsɔ eƒe asidede wɔ, gake wòɣla ame si wòle. Ne ètsɔ gaɖoɖo wɔ la, wotsɔ wò gaɖoɖo ƒe nuɖoɖo si nye nuwo kple nuɖoɖo bubu siwo woxɔ le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la me ƒo ƒu. Nulãla kpɔa hesia ƒe nuwo katã, gake mate ŋu anya ame si nye nuɖoɖo la o.
 
-## CryptoNote ƒe Nɔnɔme Veviwo
+Nu eve siawo le vevie:
 
-CryptoNote Protocol na nɔnɔme vevi etɔ:
+- **Key images.** Nuɖoɖo si wòtsɔ ga ɖo la dometɔ ɖe sia ɖe wɔa key image si de asi ɖeka ko. Ɖoɖonu la ɖea key image si wòɖo zi eve la gbe, esia wɔa be ame aɖeke mate ŋu atsɔ gaɖoɖo ɖe zi eve o, eye wòɣla ame si do ga la.
+- **Ring size.** Nuɖoɖo siwo atsɔ aɖe ame bubuwo teƒe la ƒe xexlẽnu nye mɔ̃ ƒe nyawo. Ring si lolo wu la naa ame siwo ate ŋu ado ga la ƒe xexlẽnu geɖe, gake wònaa gaɖoɖo la ƒe lolome wòzu lolo. Monero zã ring si ŋu amewo 16 le: nuɖoɖo nyateƒe la kple nuɖoɖo bubu 15.
 
-1. **Gaɖoɖowo ƒe makpɔkpɔ kple kadodo manɔ anyi [Unlinkability]**
-2. **Dɔwɔwɔ ƒe ɖaseɖigbalɛ [Proof of Work] si nye na amewo katã** (ASIC mate ŋu tsi tre na o) 
-3. **Gaɖeɖe si trɔna**
+## Ale si wòɣla ga home: Ring CT
 
----
+Mɔ̃ gbãtɔ la ɣla ame si do ga, gake wòɖe ga homewo fia, eye esia ta nuɖoɖo bubuwo hã dze be woanye ga home ɖeka. Ring Confidential Transactions (Ring CT) ɖe gɔmeɖoɖo sia ƒe gome:
 
-## 1. Makpɔkpɔ - Ring ƒe Asidede Agbalẽ Te
+- Wotsɔ ga homewo ɖea **Pedersen adzɔgbeɖeɖe** teƒe. Adzɔgbeɖeɖe ɣla ga home la gake woate ŋu atsɔ wo ƒo ƒu eye woaɖo wo kpee, ale be ɖoɖonu la ate ŋu akpɔe be ga siwo wòɖo ɖe eme sɔ kple ga siwo wòɖo tso eme.
+- **Range proof** ɖe eŋu be ga home siwo wòɖo ɖe adzɔgbeɖeɖe me la le xexlẽnu siwo woadzɔ gbɔ̃ me, ale be ame aɖeke mate ŋu awɔ ga tso xexlẽnu si le eƒe afãte o ƒe adzɔgbeɖeɖe ŋu o. Monero zã Bulletproofs+ range proofs.
+- **Gaɖoƒe ƒe dzesi siwo zãna ɣe ɖeka ko** naa ame si xɔ ga la gaɖoƒe yeye si zãna ɣe ɖeka ko le fexexe ɖe sia ɖe me, ale be womate ŋu akadodo nuɖoɖowo kple gaɖoƒe si le ame katã ƒe asi me o.
 
-Wɔna be wo mate ŋu akpɔ afɔɖeɖe o vevie to **Ring ƒe Asidede Agbalẽ Te [Ring Signatures]** zazãme.
+## Nukuku ƒe ɖaseɖigbalɛ si me ame sia ame ate ŋu akpe ɖe eŋu
 
-Ne nèle gaɖoɖo aɖe ɖom la, woɖea wò key si ame katã ate ŋu akpɔ kple key bubu siwo nye alakpadawo ("ring") — wòwo katã me ga ƒe lolome ɖeka le. Esia wɔe be ezu vevie ŋutɔ be woanya ame kae dɔ gaawo le nyateƒe me.
+CryptoNote ƒe nukuku ƒe algorithm gbãtɔ, CryptoNight, bia memory geɖe: Eɖoa scratchpad gã aɖe yɔ fũu kple pseudorandom data, ewɔa xexlẽ geɖe le eŋu eye wòŋlɔa nuwo ɖe eŋu, eye wòhasa eƒe nyawo. Eƒe taɖodzinu nye be wòtsɔ asi ƒe ASIC hardware ƒe ŋusẽ dzi. Le nyateƒe me la, ASIC siwo wɔna CryptoNight va do, eye Monero tsɔ eƒe algorithm trɔ yi bubu, RandomX (2019).
 
-**Ring ƒe lolome** wɔ tɔtrɔ gã le ame siwo dometɔ woate ŋu anya la ƒe ha me. Ring gãwo na ɣaɣla nyuie.
+## Emission si trɔna
 
-![Ring Signatures explanation](/content-images/FrXteGHXgAANE0F-f11593a0d9.webp)
+Bitcoin ɖea eƒe gaɖoɖowo ƒuƒoƒe ƒe fetu afã le ɣeyiɣi siwo ɖo ɖi me. CryptoNote gake tsia fetu la le ɣeyiɣi siwo me wòɖo la me, ale be emission la ɖoa dzesi si nye tsitsi si me afãmama ƒe dzesiwo mele o. Monero kpe tail emission ɖe eŋu emegbe, esia nye fetu sue si wòna le gaɖoɖowo ƒuƒoƒe ɖe sia ɖe ŋu, eye wòli edzi ɣe sia ɣi be nukulaawo axɔ fetu. Zcash zã ɖoɖo bubu: ZEC ƒe 21 million ƒe supply si wòɖo ɖi kple fetu ƒe afãmama.
 
-**Tsatsamama kple Zcash**:  
-Zcash ƒe ame siwo dometɔ woate ŋu anya la ƒe ha nye gaɖoɖowo katã si woɖo kpɔ *ɣe sia ɣe* le ɣaɣla gaƒuƒoƒo aɖe me (esi gã wu CryptoNote ring ƒe lolome si zɔna zi geɖe).
+## Afika Monero le yiyi: FCMP++
 
----
+Asidede agbalẽ te ƒe dɔwɔwɔ ƒe limit si amewo nya le: Eƒe nu si eɣlana la nye ring la ko, eye eŋu wòɖo ɖe ale si wotsɔa nuɖoɖo bubuwo tia ŋu. Monero ƒe mɔ si wòle zɔm la ɖo **FCMP++** (Full-Chain Membership Proofs) ɖe dɔwɔwɔ te. Etsɔ asidede agbalẽ te ƒe dɔwɔwɔ aɖe ɖe teƒe, eye wòtsɔ zero-knowledge ɖaseɖigbalɛ aɖe ɖe eƒe teƒe si ɖe eŋu be nuɖoɖo si wòtsɔ ga ɖo la nye nuɖoɖowo katã ƒe dometɔ ɖeka le ɖoɖonu la dzi. Esia tsɔa Monero ƒe ɖoɖo ɖe ɣaɣla-gaƒuƒoƒo ƒe mɔ si Zcash zã xoxo gbɔ. Kpɔ [Monero mɔ si wòle zɔm](https://www.getmonero.org/resources/roadmap/) be nànya eƒe nɔnɔme; test networkwo li, gake mele mɔ̃ si me míeƒo nu le le etsɔme o, hafi wòazɔ le mainnet dzi.
 
-## Ring CT (Gaɖoɖowo siwo Ɣaɣla)
+## Ale si wòto kpee kple Zcash
 
-**Ring CT** ƒe model na ɣaɣla ɖe CryptoNote ƒe gaawo me wu ale si wònɔ tsã.
+| | CryptoNote (Monero) | Zcash ƒe ɣaɣla-gaƒuƒoƒowo |
+|---|---|---|
+| Ame si do ga ƒe ɣaɣla | Asidede agbalẽ te ƒe dɔwɔwɔ si le nuɖoɖo bubuwo ƒe ƒuƒoƒe | Zero-knowledge ɖaseɖigbalɛ; mele nuɖoɖo bubuwo o |
+| Nu si wòɣlanaa ƒe xexlẽnu | Ring si ƒe lolome ɖo ɖi (16), eye wotiana le gaɖoɖo ɖe sia ɖe me | Didienu ɖe sia ɖe le ɣaɣla-gaƒuƒoƒo la me |
+| Ga homewo | Wotsɔ Pedersen adzɔgbeɖeɖe kple range proofs ɣla wo | Wòɣla wo ɖe ɣaɣla-didienu la me |
+| Cryptographic ƒe gɔmeɖoɖo | Asidede agbalẽ te ƒe dɔwɔwɔ, adzɔgbeɖeɖe | zk-SNARKs (Orchard zã Halo 2, eye mɔ̃ ƒe ɖoɖo xexlẽnuwo mele eŋu o) |
+| Ɣaɣla nye | Nuɖoɖo ɖe sia ɖe ƒe nɔnɔme si woɖo ɖi | Wòate ŋu atia: nuwo ƒe ʋuʋuɖi kple ɣaɣla gaɖoɖowo le |
 
-Esi wòɣla amedzɔla ko le tsã la teƒe, Ring CT hã **ɣla ga siwo le amedzɔla kple ame si xɔe la dome ƒe lolome**.
+Nusi tsɔa wo vovoa la nye nu si wòɣlanaa ƒe ƒuƒoƒe. Le ɖoɖo si wòɖo ɖe ring ŋu la me la, ɣaɣla ɖoa ɖe ale si wotiaa nuɖoɖo bubuwo kple ring ƒe lolome ŋu. Le zero-knowledge ɖoɖo me la, ame mate ŋu akpɔ mɔ si wòɣla la le didienuwo katã le gaƒuƒoƒo la me dome o. Nu siwo woɖoa le nukae me la nye be zk-SNARKs nye cryptographic stack yeye eye wòme bɔbɔ o, eye Zcash ƒe zãlawo hã ele be woatia be yeaɖo gaɖoƒe siwo ɣla nu la zã.
 
-![Ring CT diagram](/content-images/FrXuivgWYAAze7B-260071c1b3.webp)
+## Nu bubu si nàxle
 
-Ezã:
-- Elliptic Curve Cryptography
-- Pedersen ƒe Adzɔgbeɖeɖe [Commitments]
-- Homomorphic ƒe Ɣaɣlaŋlɔŋlɔ [Encryption]
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): Series la katã
+- [ɣaɣla-gaƒuƒoƒowo](/using-zcash/shielded-pools): ale si Zcash ƒe gaƒuƒoƒowo wɔa dɔ
+- [Monero technical specs](https://docs.getmonero.org/technical-specs/): Monero ƒe gome le toɖoɖo sia me
 
-Woza **ɖaseɖigbalɛwo [Proofs]** be woafia be ga ƒe lolome la gã wu 0 eye wònɔ lolome siwo nyo me **ke menye be woafia lolome vavãawo o**.
-
-**Stealth ƒe Gaɖoƒe ƒe Dzesiawo [Addresses]** hã tsɔ gaɖoƒe ƒe dzesi si zɔna ɣetrɔ ɖeka ko kpe ɖe ame si xɔe la ŋu.
-
-![Stealth Addresses + Proofs](/content-images/FrXut5aWAAMhuRb-f3ce8ea3fd.webp)
-
----
-
-## 2. Dɔwɔwɔ ƒe Ɖaseɖigbalɛ si Nye na Amewo Katã (ePoW)
-
-CryptoNote di be yeawɔ nukuku [mining] ƒe ɖoɖo si nyo na amewo katã to ASICwo ƒe tsiteƒe ŋu.
-
-Ezã **CryptoNight** algorithm (dɔwɔwɔ si bia memory geɖe). To vovototo si le Bitcoin ƒe SHA256 kple CryptoNight dome la, woɖo CryptoNight be wòatsi tre na vovototo si le CPU, GPU, kple ASIC nukulawo dome.
-
-**CryptoNight ƒe afɔwo:**
-1. Dze memory ƒe teƒe gã aɖe (scratchpad) gɔme kple nyatakakawo siwo wɔna alea ko
-2. Wɔ xexlẽ kple ŋlɔŋlɔ ƒe dɔ geɖe le scratchpad la dzi
-3. Ɖe scratchpad la katã ƒe hash be nàkpɔ tɔxɛ mamlɛtɔ
-
-![CryptoNight mining](/content-images/FrXvNs3XsAA37LG-5779657f5c.webp)
-
-(Nyaɖeɖe: Monero tsi CryptoNight ŋu yi algorithm bubuwo gbɔ tso esime ma.)
-
----
-
-## 3. Gaɖeɖe Si Trɔna
-
-Le fetu ƒe afãmama [halving] ƒe nuwɔna kpuie siwo le (abe Bitcoin ene) teƒe la, CryptoNote zã **gaɖoɖowo ƒuƒoƒe ƒe fetu si ɖea ɖe eɖokui dzi vie vie**.
-
-Esia wɔe be gaɖeɖe ƒe mɔnu la nɔ dzɔdzɔe wu le ɣeyiɣi me.
-
-![Dynamic emission curve](/content-images/FrXv8wpXoAEjUxW-e2bbaebced.webp)
-
-**Zcash ƒe Kadodo**:  
-Zcash ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo do go be yewoawɔ gaɖeɖe ƒe mɔnu si dzɔdzɔe wu le etsɔme, ate ŋu atso "Zcash Posterity Fund" aɖe dzi.
-
----
-
-## Nuƒoƒo
-
-CryptoNote ɖee fia be ye nye mɔnu sesẽ si woɖe to kpɔkpɔ me nyuie na ɣaɣla le ɖoɖonu dzi. Eƒe yenɔamedzi geɖewo kpɔ ŋusẽ le ɣaɣla coin ƒe nutome blibo la me.
-
-Dɔdɔlawo aɖewo xɔe se be CryptoNote ƒe nɔnɔmewo ate ŋu akplɔ kple zero-knowledge ɣaɣla gaƒuƒoƒowo siwo me wometsɔ ame aɖe ƒe dzidease wɔ dɔ o le etsɔme.
-
----
-
-**Thread Gbãtɔ tso ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1636473585781948416
-
----
-
-*Woxɔ axa sia ƒe nuwo tso Zero to Zero Knowledge ƒe thread gbãtɔ me na ZecHub wiki la.*
+*Wotsɔe ɖo ɖe Zero to Zero Knowledge X ƒe nyadɔdrɔ̃ si ZecHub ŋlɔ la dzi: https://x.com/ZecHub/status/1636473585781948416**

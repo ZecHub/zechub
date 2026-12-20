@@ -1,42 +1,69 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Financial_Privacy_Foundation.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
-</a>
+# Financial Privacy Foundation
 
-# Financial Privacy Foundation (FPF)
-![FPF](/content-images/FPFgrants-226bdea4bb.webp)
+**Financial Privacy Foundation (FPF)** adalah organisasi nirlaba independen yang berbasis di Kepulauan Cayman. FPF menangani urusan hukum, keuangan, dan administratif untuk tim Zcash yang tidak memiliki perusahaan sendiri, serta menerima dan menyalurkan dana untuk [Zcash Community Grants](/zcash-organizations/zcash-community-grants).
 
-## Tentang FPF
-Financial Privacy Foundation (FPF) adalah organisasi nirlaba yang didirikan di Kepulauan Cayman. Tujuan utama FPF adalah untuk mengedukasi dan memberdayakan individu serta komunitas agar dapat mengambil kendali atas privasi dan keamanan finansial mereka. FPF juga berkomitmen untuk mempromosikan sistem keuangan yang adil dan setara yang menghormati privasi pribadi. Aktivitas utama FPF terkait dengan privasi finansial adalah menyediakan informasi, sumber daya, dan dukungan bagi individu dan komunitas untuk melindungi serta mengoptimalkan privasi finansial mereka. Financial Privacy Fund (FPF) saat ini sedang membuat program hibah berjudul FPF X FPF.
+<OrgLinks items='[{"label": "Situs", "href": "https://www.financialprivacyfoundation.org"}, {"label": "Hibah", "href": "https://www.financialprivacyfoundation.org/grants"}]' />
 
-## Informasi tentang FPF X FPF
+## Yang dilakukan FPF
 
-FPF X FPF adalah tentang program hibah eksperimental pertama dari FPF, yaitu Financial Privacy Fund (FPF x FPF). Program ini akan mendanai proyek-proyek rekayasa di dalam ekosistem Zcash yang hampir selesai, atau proyek-proyek yang akan segera berkontribusi pada ekosistem dan dapat diselesaikan dalam batas waktu serta batasan pendanaan yang telah ditentukan. FPF X FPF diluncurkan dengan dana yang sangat terbatas untuk menyempurnakan proses pendanaan hibah dan berharap dapat meluncurkan putaran di masa mendatang.
+| Peran | Yang dilakukan FPF | Dasar |
+|---|---|---|
+| Zcash Community Grants | Menerima dan mengelola 8% subsidi blok yang dialokasikan untuk ZCG, serta membayar hibah dan pencapaian tonggak | [ZIP 1015](https://zips.z.cash/zip-1015) dan [ZIP 1016](https://zips.z.cash/zip-1016) |
+| Hibah retroaktif yang diarahkan oleh pemegang koin | Menjalankan proses pengajuan: pengiriman, pelaporan, ringkasan sebelum setiap pemungutan suara, dan pemeriksaan KYC | [Program hibah retroaktif](/zcash-organizations/coinholder-directed-retroactive-grants) |
+| Layanan administrasi untuk tim Zcash | Menyediakan layanan hukum, keuangan, dan administratif agar tim yang tidak berbadan hukum dapat berfokus pada pengembangan | [Laporan FPF Q1 2026](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722) |
 
+## Zcash Community Grants
 
-## [FPF x ZecHub Program Bounty - Post Blog ](https://www.financialprivacyfoundation.org/post/partnership-announcement-zechub)
+ZIP 1015 menetapkan tugas FPF terkait aliran pendanaan ZCG, sedangkan ZIP 1016 melanjutkan aliran 8% dengan aturan yang sama setelah aliran awal berakhir. FPF adalah perusahaan yang dibatasi oleh jaminan dan didirikan di Kepulauan Cayman. Berdasarkan ZIP, FPF:
 
-## Detail Program FPF X FPF
+- menerima dan mengelola dana ZCG dan hanya boleh menggunakannya untuk hibah serta biaya yang secara wajar terkait dengan operasional ZCG, bukan untuk operasionalnya sendiri;
+- mencatat dana tersebut sebagai dana terbatas dan menyimpan pembukuan terpisah untuk dana itu;
+- mengelola kompensasi anggota Komite ZCG;
+- menerbitkan dashboard ZCG, notulen rapat, laporan triwulanan dan tahunan, serta laporan keuangan tahunan;
+- harus menjajaki kemungkinan menjadikan ZCG sebagai organisasi independen jika layak secara ekonomi.
 
-Detail Program FPF X FPF FPF memiliki beberapa detail dalam programnya yaitu:
+Komite ZCG mengambil keputusan pendanaan. Keputusan tersebut bersifat final dan tidak memerlukan persetujuan dewan FPF, tetapi FPF dapat memveto keputusan yang melanggar hukum Kepulauan Cayman atau kewajiban pelaporannya. Aliran ZCG berlangsung hingga halving ketiga Zcash. Lihat [Zcash Community Grants](/zcash-organizations/zcash-community-grants) untuk mengetahui cara mengajukan permohonan.
 
-- Jumlah Dana: Hingga $50.000 USD
-- Maksimum Pengajuan: $25.000 USD
-- Persyaratan KYC: Tidak ada
-- Jenis Proyek: Hanya proyek rekayasa yang dapat memberikan manfaat langsung bagi ekosistem Zcash dan dapat diselesaikan sepenuhnya yang akan dipertimbangkan.
-- Pembayaran: Setelah penyelesaian proyek yang berhasil
-- Tanggal Peluncuran: 18 Maret 2024
+## Hibah retroaktif
 
-## Proses Pengajuan Hibah
+FPF juga mengelola [Program Hibah Retroaktif yang Diarahkan oleh Pemegang Koin](/zcash-organizations/coinholder-directed-retroactive-grants). FPF menangani pengiriman dan pelaporan, menerbitkan ringkasan setiap putaran sebelum pemegang ZEC memberikan suara, serta melakukan pemeriksaan KYC sebelum pembayaran di atas USD 50.000. Pemegang ZEC memutuskan hibah mana yang akan didanai.
 
-Proses pengajuan hibah FPF X FPF mencakup beberapa tahapan. Pertama, pemohon harus mengajukan hibah melalui formulir aman yang telah disediakan. Kemudian, FPF akan meninjau pengajuan tersebut untuk menentukan kelayakan, dan pemohon akan diberitahu mengenai status mereka dalam waktu 5 hari kalender setelah batas waktu pengajuan. Selanjutnya, komite peninjau adhoc akan meninjau dan memutuskan pemberian hibah dalam waktu 20 hari kalender setelah batas waktu pengiriman. Rincian dari hibah yang diberikan akan dipublikasikan di situs web FPF demi transparansi dan akuntabilitas.
+## Laporan
 
-## Informasi Lebih Lanjut tentang FPF X FPF
+FPF menerbitkan laporan triwulanan di Zcash Community Forum. Laporan Q1 2026 mencakup:
 
-Informasi lebih lanjut mengenai FPF X FPF dapat dilihat di situs web Financial Privacy Fun (FPF) [di sini](https://www.financialprivacyfoundation.org/grants) dan jika Anda masih penasaran dengan program FPF X FPF, Anda dapat mengunjungi dokumen FAQ di sini: [FAQ](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_16b6c85b5eb645c9847536d2fdb72434.pdf).
+- 14 hibah dan perjanjian kontraktor independen yang disetujui pada triwulan tersebut, dengan sekitar USD 650.000 hibah baru yang disetujui;
+- 68 pengajuan diterima dan 62 pencapaian tonggak dibayarkan;
+- studi kelayakan untuk menjadikan ZCG sebagai organisasi independen, sebagaimana diminta FPF untuk dijajaki oleh ZIP 1015. Studi tersebut menyimpulkan bahwa Foundation ZCG yang terpisah layak dibentuk, tetapi biaya administratif diperkirakan akan naik sebesar 50 hingga 70 persen. FPF merekomendasikan untuk mempertahankan model saat ini dan meninjaunya kembali menjelang halving 2028.
 
-Jika Anda tertarik untuk menjadi Peninjau Sukarelawan untuk putaran program FPF X FPF ini, silakan kunjungi [tautan](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_679a364148984518be3b728cf1df04d8.pdf) ini. Untuk pertanyaan lebih lanjut mengenai Program Hibah FPF X FPF, Anda dapat bertanya secara langsung dengan mengirimkan email ke [FPF](mailto:info@financialprivacyfoundation.org).
+Baca [laporan Q1 2026 dan lampirannya](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722) secara lengkap di forum.
 
-## Sumber Daya 
-[Dana Privasi Finansial](https://www.financialprivacyfoundation.org/_files/ugd/9ba471_679a364148984518be3b728cf1df04d8.pdf)
+## Program hibah FPF x FPF (2024)
 
+FPF meluncurkan program hibah eksperimental pada 18 Maret 2024 yang disebut FPF x FPF, dengan dana yang sangat terbatas agar FPF dapat menyempurnakan proses hibahnya. Program ini mendanai proyek rekayasa yang bermanfaat bagi ekosistem Zcash dan dapat diselesaikan sepenuhnya dalam batasan program.
 
+| Detail | FPF x FPF (putaran 2024) |
+|---|---|
+| Total pendanaan | Hingga USD 50.000 |
+| Permohonan maksimum | USD 25.000 |
+| KYC | Tidak ada |
+| Pembayaran | Setelah proyek berhasil diselesaikan |
+
+Pemohon diberi tahu apakah mereka memenuhi syarat dalam waktu 5 hari kalender setelah tenggat, dan komite peninjau ad hoc memutuskan penerima hibah dalam waktu 20 hari kalender. Informasi ini menjelaskan putaran 2024. Lihat [halaman hibah FPF](https://www.financialprivacyfoundation.org/grants) untuk mengetahui status program apa pun, serta [pengumuman bounty FPF danZecHub](https://www.financialprivacyfoundation.org/post/partnership-announcement-zechub) untuk mengetahui kemitraan dengan ZecHub.
+
+## Kontak
+
+Pertanyaan tentang program FPF dapat dikirim ke info@financialprivacyfoundation.org.
+
+## Halaman terkait
+
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): program hibah yang dikelola FPF
+- [Hibah Retroaktif yang Diarahkan oleh Pemegang Koin](/zcash-organizations/coinholder-directed-retroactive-grants): hibah untuk pekerjaan yang telah selesai, diputuskan oleh pemegang ZEC
+- [Dana Pengembangan](/start-here/development-fund): cara hadiah blok mendanai pengembangan Zcash
+- [Zcash Tinjauan Umum Pendanaan & Tata Kelola](/zcash-community/zcash-governance): pihak yang mendanai dan mengatur Zcash saat ini
+
+## Sumber
+
+- [ZIP 1015: Alokasi Subsidi Blok untuk Pendanaan Pengembangan Non-Langsung](https://zips.z.cash/zip-1015) dan [ZIP 1016](https://zips.z.cash/zip-1016)
+- [Laporan FPF Q1 + Lampiran](https://forum.zcashcommunity.com/t/fpf-q1-report-supplements/55722), Zcash Community Forum
+- [Ajakan Pengajuan Proposal: Program Hibah Retroaktif yang Diarahkan oleh Pemegang Koin Q3](https://forum.zcashcommunity.com/t/call-for-proposals-coinholder-directed-retroactive-grants-program-q3/56885)

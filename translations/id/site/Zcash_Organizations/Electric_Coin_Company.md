@@ -1,59 +1,68 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Electric_Coin_Company.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
-</a>
+# Electric Coin Company
 
-# <img src="/content-images/image-2024-02-03-164918723-f59419848a.webp" alt="Alt Text" width="50"/>    Electric Coin Company (Sunset)
-[Situs Web](https://electriccoin.co) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/ElectricCoinCo)
+**Electric Coin Company (ECC)** diluncurkan Zcash pada 2016 dan memimpin pengembangannya selama sebagian besar sejarah jaringan. Seluruh timnya mengundurkan diri pada Januari 2026, dan pekerjaan kini berlanjut di [ZODL](/zcash-organizations/zodl).
 
-> **Mengenai tautan GitHub tersebut.** Repositori ECC berada di `zodl-inc`. Itu adalah organisasi yang sama, yang berganti nama saat tim pindah ke [ZODL](/zcash-organizations/zodl). Nama `github.com/Electric-Coin-Company` yang lama telah didaftarkan oleh pihak lain yang tidak terkait pada Mei 2026 dan tidak memiliki hubungan apa pun dengan ECC atau ZODL, jadi jangan percaya kode yang dipublikasikan di sana.
+> **Status.** ECC tidak lagi memiliki tim pengembangan. Stafnya mengundurkan diri pada 7 Januari 2026, dan tim tersebut kemudian membentuk ZODL. Halaman ini mencatat apa yang dibangun ECC dan apa yang terjadi selanjutnya. Untuk pekerjaan terkini terkait dompet dan protokol, lihat [ZODL](/zcash-organizations/zodl).
 
-## Pernyataan Misi
+<OrgLinks items='[{"label": "Website", "href": "https://electriccoin.co"}, {"label": "X/Twitter", "href": "https://x.com/ElectricCoinCo"}, {"label": "GitHub (now ZODL)", "href": "https://github.com/zodl-inc"}]' />
 
-Misi di ECC adalah untuk memberdayakan kebebasan ekonomi. Privasi finansial adalah inti dari upaya ini, dan sangat penting untuk melindungi martabat manusia, keamanan, kedaulatan diri, dan persetujuan. Mendapatkan privasi finansial seharusnya semudah menutup tirai di rumah Anda. Namun dengan munculnya Web2, kekuasaan menjadi sangat terpusat, dan mereka yang memiliki kendali sudah berada di ruang tamu Anda. Anda tidak dapat menutup tirai tersebut. Kita harus membangun sesuatu yang baru.
+## Misi
 
-Sistem alat finansial baru ini, yang dapat diakses oleh semua orang, akan ramah pengguna, sepenuhnya privat dengan opsi untuk pengungkapan, dan infrastruktur pendukungnya akan terdistribusi serta tangguh.
+ECC menggambarkan misinya sebagai upaya memberdayakan kebebasan ekonomi, dengan privasi finansial sebagai intinya. Organisasi ini berpendapat bahwa pembayaran privat seharusnya semudah menutup tirai di rumah, dan bahwa alat untuk melakukannya harus mudah digunakan, privat secara default dengan opsi pengungkapan, serta didukung oleh infrastruktur terdistribusi.
 
-## Zodl, sebelumnya Zashi: [iOS](https://apps.apple.com/us/app/zashi-zcash-wallet/id1672392439) - [Android](https://play.google.com/store/apps/details?id=co.electriccoin.zcash) - [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
+## Linimasa
 
-Dibuat untuk Pembayaran Privat. Zashi adalah dompet ZEC terlindungi dengan sistem self-custody untuk transaksi digital terenkripsi, yang dibangun oleh ECC dan dirilis pada tahun 2024.
+| Kapan | Apa yang terjadi |
+|---|---|
+| 2016 | Zcash diluncurkan. ECC, yang saat itu bernama Zcash Company, memimpin pengembangannya. |
+| Oktober 2018 | Peningkatan jaringan Sapling diaktifkan. |
+| Februari 2019 | Zcash Company berganti nama menjadi Electric Coin Company. |
+| 2022 | NU5 diaktifkan dengan sistem pembuktian Halo 2. |
+| 2024 | ECC merilis dompet Zashi. |
+| Desember 2025 | ECC menata ulang tim rekayasanya untuk berfokus pada dompet Zashi. |
+| 7 Januari 2026 | Seluruh staf ECC mengundurkan diri. |
+| Februari 2026 | Zashi berganti nama menjadi Zodl, di bawah ZODL. |
 
-Ini dirancang untuk mengajak teman dan keluarga masuk ke dalam Zcash dan pembayaran digital yang privat, dengan antarmuka yang cukup sederhana bagi orang tanpa pengalaman kripto sebelumnya untuk menyiapkan dompet, mendapatkan ZEC, dan mulai melakukan transaksi dalam hitungan menit.
+## Apa yang dibangun ECC
 
-Dompet tersebut berganti nama menjadi **Zodl** pada Februari 2026 setelah tim pindah ke ZODL. Pengguna yang sudah ada tidak perlu melakukan apa pun, karena aplikasi tersebut melakukan rebranding pada pembaruan berikutnya, itulah sebabnya tautan toko di atas membuka Zodl. Dompet ini sekarang dikelola di sana dan bukan lagi oleh ECC, jadi silakan lihat halaman [ZODL](/zcash-organizations/zodl) untuk informasi terkini.
+### Protokol
 
-Integrasi yang dibangun selama tahun-tahun ECC:
-- [Coinbase:](https://electriccoin.co/blog/coinbase-zashi-1-2-release/) pendatang baru crypto dapat membeli ZEC secara langsung di dalam dompet tanpa perlu repot dengan pendaftaran akun, KYC, dan menarik koin dari exchange.
+- **Zcash itu sendiri.** ECC [diluncurkan Zcash](https://electriccoin.co/blog/zcash-begins/) dan mempekerjakan sebagian besar tim pengembangan inti.
+- **Sapling.** Peningkatan jaringan [Sapling](https://electriccoin.co/blog/sapling-activation-complete/) membuat transaksi terlindungi jauh lebih ringan. ECC melaporkan pengurangan waktu pembuatan transaksi sebesar 90% dan pengurangan penggunaan memori lebih dari 97%, sehingga untuk pertama kalinya transaksi terlindungi dapat digunakan secara praktis di ponsel.
+- **NU5 dan Halo 2.** [NU5](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) memperkenalkan sistem pembuktian Halo 2, yang menghilangkan trusted setup untuk pool terlindungi terbaru. Sistem ini telah aktif di mainnet sejak 2022.
+- **zcashd.** Full node Zcash yang asli, dikembangkan dan dipelihara oleh ECC. Node ini telah dihentikan dan digantikan oleh Zebra dan Zallet. Lihat [Full Nodes](/zcash-tech/full-nodes).
 
-- [Flexa:](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/) membuatnya sangat mudah untuk menggunakan ZEC, yang memungkinkan pengguna baru untuk membelanjakannya di ribuan lokasi ritel seperti Barnes & Noble, GameStop, dan Chipotle.
+### Dompet Zashi
 
-- [Keystone:](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/) merupakan terobosan besar bagi komunitas Zcash yang telah dipersiapkan selama bertahun-tahun. Integrasi ini menandai evolusi signifikan dalam kegunaan Zcash dengan memungkinkan penyimpanan dingin (cold storage) untuk ZEC terlindungi.
+Zashi adalah dompet terlindungi dengan kustodi mandiri yang dirilis pada 2024. Dompet ini dirancang agar orang tanpa pengalaman menggunakan crypto dapat menyiapkan dompet, memperoleh ZEC, dan mulai mengirim pembayaran privat dalam hitungan menit. Pada Februari 2026, namanya diubah menjadi **Zodl**, dan kini dipelihara oleh ZODL. Tautan toko untuk dompet ini membuka Zodl. Lihat halaman [ZODL](/zcash-organizations/zodl) untuk dompet terkini.
 
-## Penelitian dan Pengembangan
+Integrasi yang ditambahkan selama masa ECC:
 
-Tim telah memimpin terobosan yang diakui dalam beberapa kesempatan, yang pertama adalah peluncuran [Zcash](https://electriccoin.co/blog/zcash-begins/) sebagai penggunaan komersial pertama di dunia dari Zero-Knowledge Proofs.
+- [Coinbase](https://electriccoin.co/blog/coinbase-zashi-1-2-release/): beli ZEC langsung di dalam dompet, tanpa membuka akun exchange dan melakukan penarikan.
+- [Flexa](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/): belanjakan ZEC di peritel yang menerima pembayaran Flexa.
+- [Keystone](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/): penyimpanan dingin ZEC terlindungi di dompet perangkat keras.
 
-Beberapa peningkatan lainnya seperti peningkatan jaringan [Sapling](https://electriccoin.co/blog/sapling-activation-complete/) memungkinkan transaksi terlindungi yang lebih ringan dengan pengurangan waktu sebesar 90% untuk menyusun transaksi, dan pengurangan memori lebih dari 97%, yang memungkinkan adanya transaksi terlindungi pada perangkat seluler untuk pertama kalinya.
+## Struktur dan pendanaan
 
-Terobosan yang paling signifikan adalah yang terbaru. [Pembuatan dan penerapan](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) sistem proving trustless halo2 dalam Peningkatan Jaringan 5 untuk Zcash. Hal ini menghilangkan trusted setup dan memulai era baru bagi Zcash. Sejak 2022, hal ini telah aktif pada Mainnet Zcash dan memungkinkan pengguna untuk memanfaatkan konstruksi yang lebih aman & mudah ditingkatkan untuk protokol pembayaran mereka.
+ECC adalah perusahaan berorientasi laba yang sepenuhnya dimiliki oleh **Bootstrap Project**, organisasi nirlaba 501(c)(3) yang mengaturnya. Bootstrap dan ECC masing-masing memiliki dewan direksi, dan ECC juga memiliki Scientific Advisory Group.
 
-## Kolaborasi & Kemitraan
+Selama sebagian besar sejarah Zcash, ECC didanai dari sebagian hadiah blok yang dialokasikan untuk pengembangan. Penjelasan tentang pembagian pendanaan tersebut dan perubahannya tersedia di [Development Fund](/start-here/development-fund) dan [Zcash Funding & Governance Overview](/zcash-community/zcash-governance). ECC menerbitkan rincian keuangan dalam laporan transparansi di [blog](https://electriccoin.co/blog/).
 
-Tim ECC mendukung dan berkontribusi pada ekosistem Zcash dalam banyak cara, berkolaborasi dengan tim internal & eksternal secara rutin untuk membantu memelihara dan meningkatkan protokol Zcash.
+## Kepergian pada Januari 2026
 
-Kemitraan mencakup kerja sama dengan Gemini untuk memungkinkan transaksi terlindungi di platform mereka, Flexa untuk memungkinkan pembayaran mobile Zcash yang mudah di lokasi ritel, perusahaan dompet hardware seperti Keystone untuk memungkinkan penyimpanan dingin terlindungi dari ZEC, Brave untuk dukungan Zcash di browser, & tim lain dalam ekosistem Zcash untuk menghadirkan peningkatan pada Zcash.
+Pada 7 Januari 2026, CEO ECC, Josh Swihart, mengumumkan di X bahwa seluruh tim telah mengundurkan diri. Ia menggambarkannya sebagai pemutusan hubungan kerja konstruktif: menurut keterangannya, perubahan yang dibuat oleh mayoritas dewan Bootstrap membuat tim tidak mungkin menjalankan pekerjaannya dengan integritas. Tim tersebut mengatakan akan membentuk perusahaan baru untuk terus membangun Zcash, dan bahwa protokol itu sendiri tidak terdampak. Pemberitaan saat itu tersedia di [The Block](https://www.theblock.co/post/384737/zcash-developers-form-new-company).
 
-ECC juga merupakan sponsor bangga dari [PGPforCrypto](https://x.com/pgpforcrypto), sebuah rangkaian pertemuan yang mempertemukan para profesional, antusias, dan pakar di bidang cryptocurrency untuk membahas perkembangan, berbagi wawasan, dan mendorong keterlibatan komunitas. PGPforCrypto dipimpin oleh Anggota Dewan dan VP Strategic Alliances di Electric Coin Co, Paul Brigner.
+Pihak-pihak yang terlibat menyampaikan keterangan berbeda tentang perselisihan tersebut, dan halaman ini tidak memihak. [Funding & Governance Overview](/zcash-community/zcash-governance) memberikan latar belakang yang lebih luas. Kedua belah pihak menyatakan bahwa jaringan Zcash tetap berjalan normal, dan bahwa perangkat lunaknya bersifat open source serta tidak dimiliki oleh satu perusahaan pun.
 
-## Kebijakan & Regulasi
+## Halaman terkait
 
-Wawasan dan kepemimpinan ECC mengenai privasi on-chain serta implikasinya terhadap keamanan pribadi dan nasional sangat berharga bagi para pembuat kebijakan. Upaya konsisten untuk memandu kebijakan secara tepat di mana pun memungkinkan telah dilakukan sejak ECC didirikan.
+- [ZODL](/zcash-organizations/zodl): organisasi yang dibentuk oleh mantan tim ECC, serta dompet Zodl
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): memelihara Zebra, node yang menggantikan zcashd
+- [Development Fund](/start-here/development-fund): penjelasan tentang pendanaan pengembangan dari hadiah blok
+- [Zcash Funding & Governance Overview](/zcash-community/zcash-governance): pihak yang mendanai dan mengatur Zcash saat ini
 
-Contoh dari upaya penjangkauan meliputi dialog dengan Financial Action Task Force (FATF) serta partisipasi dalam pertemuan yang menghasilkan rekomendasi organisasi tersebut bagi sektor mata uang kripto. Sebagai hasil dari upaya ini, Zcash telah disetujui oleh New York State Department of Financial Services (NYDFS), satu-satunya mata uang kripto pelindung privasi yang berhasil melakukannya.
+## Sumber
 
-## Struktur Organisasi
-
-Electric Coin Company sepenuhnya dimiliki oleh Bootstrap Project. Bootstrap Project adalah sebuah 501(c)(3) yang didedikasikan untuk kemajuan umat manusia melalui teknologi, penemuan ilmiah, pendidikan, dan organisasi manusia. Baik Bootstrap maupun Electric Coin Company memiliki dewan direksi, dan Electric Coin Company juga memiliki Scientific Advisory Group.
-
-## Pendanaan
-
-Pendanaan, penggunaan keuangan, & informasi terkait lainnya dapat ditemukan di Laporan Transparansi pada [blog](https://electriccoin.co/blog/) mereka.
+- [Zcash Company berganti nama menjadi Electric Coin Company](https://www.theblock.co/linked/13086/zcash-company-rebrands-to-electric-coin-company), The Block
+- [Zcash developer mengundurkan diri dan membentuk perusahaan baru setelah berselisih dengan dewan](https://www.theblock.co/post/384737/zcash-developers-form-new-company), The Block
+- [ECC blog](https://electriccoin.co/blog/), untuk pengumuman tentang Sapling, NU5, dan Zashi yang ditautkan di atas

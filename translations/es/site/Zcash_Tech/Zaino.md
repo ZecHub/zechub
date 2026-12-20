@@ -1,63 +1,74 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zaino.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Indexador Zaino [Indexer]
+# Zaino Indexador
 
-## TL;DR
+## En resumen
 
-* **Zebra** valida la red Zcash.
-* **Zaino** indexa los datos de la red de Zebra y expone API orientadas al cliente.
+* **Zebra** valida la cadena de Zcash.
+* **Zaino** indexa los datos de la cadena de Zebra y ofrece API orientadas a clientes.
 * **Zallet** es el componente de billetera de la pila Z3. En la configuración predeterminada de Z3, Zallet se comunica directamente con Zebra y no requiere el servicio independiente Zaino.
 * El servicio independiente Zaino es útil cuando los operadores necesitan un endpoint gRPC compatible con lightwalletd, un proxy JSON-RPC o infraestructura para billeteras ligeras, exploradores, faucets y servicios similares.
-* Zaino es infraestructura activa, pero los operadores deben consultar la documentación oficial de Zaino y de Z3 para conocer los detalles actuales de implementación antes de ejecutarlo en producción.
+* Zaino agregó compatibilidad con Ironwood (NU6.3) en la versión 0.6.0. NU7 no se menciona en sus notas de la versión, así que consulta la versión más reciente antes de ejecutarlo.
 
 ## Explicación principal
 
-Zaino es un indexador de Rust para la blockchain de Zcash. Lee los datos de la cadena desde un nodo completo de Zebra. Proporciona los datos que necesitan las billeteras, los exploradores, los faucets y otros servicios, sin que Zebra tenga que encargarse de todos los índices que necesitan los clientes.
+Zaino es un indexador de Rust para la cadena de bloques Zcash. Lee los datos de la cadena desde un nodo completo de Zebra. Proporciona los datos que necesitan las billeteras, los exploradores, los faucets y otros servicios, sin hacer responsable a Zebra de todos los índices orientados a clientes.
 
 ### Qué hace Zaino
 
-Zaino se sitúa entre Zebra y el software cliente. Zebra es el nodo de consenso: descarga, verifica y sigue la blockchain Zcash. Zaino utiliza Zebra como fuente de datos de la red y luego prepara vistas indexadas que las aplicaciones cliente pueden consultar de manera eficiente.
+Zaino se sitúa entre Zebra y el software cliente. Zebra es el nodo de consenso: descarga, verifica y sigue la cadena de bloques Zcash. Zaino usa Zebra como fuente de datos de la cadena y prepara vistas indexadas que las aplicaciones cliente pueden consultar de forma eficiente.
 
-Esta separación mantiene claras las funciones:
+Esta separación mantiene claros los roles:
 
-| Componente | Función |
+| Componente | Rol |
 |:--|:--|
 | Zebra | Nodo completo y validador |
-| Zaino | Indexador y servicio de API orientado al cliente |
+| Zaino | Indexador y servicio de API orientado a clientes |
 | Zallet | Servicio de billetera |
-| lightwalletd | Servidor de billetera ligera más antiguo que Zaino está diseñado para reemplazar o complementar |
+| lightwalletd | Servidor de billetera ligera anterior que Zaino está diseñado para reemplazar o complementar |
 
-Zaino ofrece funciones para clientes ligeros, clientes completos o billeteras, y exploradores de bloques. Permite acceder a la cadena finalizada, a la mejor cadena no finalizada y a los datos de la mempool que mantiene Zebra.
+Zaino proporciona funcionalidad para clientes ligeros, clientes completos o billeteras, y exploradores de bloques. Permite acceder a la cadena finalizada, a la mejor cadena no finalizada y a los datos de mempool que mantiene Zebra.
 
 ### Cómo encaja en la Zcash Stack actual
 
-La pila actual de Z3 se construye en torno a Zebra, Zallet y el opcional Zaino.
+La pila Z3 actual se construye en torno a Zebra, Zallet y Zaino, que es opcional.
 
-En la implementación predeterminada de Z3, Zebra y Zallet se ejecutan juntos. Zallet accede directamente a Zebra, por lo que un operador que ejecute solo una pila de billetera local no necesita iniciar el servicio independiente Zaino.
+En el despliegue predeterminado de Z3, Zebra y Zallet se ejecutan juntos. Zallet incorpora las bibliotecas de indexación de Zaino y se conecta a JSON-RPC de Zebra, por lo que un operador que solo ejecute una pila de billetera local no necesita el servicio independiente Zaino. Consulta [Pila Z3](/zcash-tech/z3-stack) y [Zallet](/zcash-tech/zallet).
 
-Zaino se añade cuando el operador quiere atender a clientes externos. En Z3, se ejecuta detrás del perfil Compose de `indexer` y añade:
+Zaino se agrega cuando el operador quiere prestar servicio a clientes externos. En Z3, se ejecuta detrás del perfil Compose `indexer` y agrega:
 
 * un endpoint gRPC compatible con lightwalletd para clientes de billetera ligera
 * un proxy JSON-RPC para exploradores, faucets y backends de servicios
-* una base de datos de indexador independiente del estado de la red de Zebra
+* una base de datos de indexación separada del estado de la cadena de Zebra
 
-Esto hace que Zaino sea especialmente relevante para backends de billeteras, operadores de infraestructura pública, exploradores, faucets y desarrolladores que prueban servicios que necesitan datos indexados de la red Zcash.
+Esto hace que Zaino sea especialmente relevante para backends de billeteras, operadores de infraestructura pública, exploradores, faucets y desarrolladores que prueban servicios que necesitan datos de cadena indexados de Zcash.
 
-### Zaino y lightwalletd
+### Estado de las versiones
 
-lightwalletd es el servidor original de billetera ligera. Zaino es la vía sucesora basada en Rust para esta función. Su objetivo es proporcionar API compatibles cuando sea posible para que las billeteras y los servicios puedan migrar sin tener que reescribirse por completo de una vez.
+El equipo de Zaino publica anuncios de versiones en [Foro de la comunidad de Zcash](https://forum.zcashcommunity.com/t/zainod-release-announcements/55845). Estas son las versiones relevantes para las actualizaciones de red:
 
-Eso no significa que cada implementación de lightwalletd ya se haya trasladado a Zaino. Los operadores deben tratar Zaino como parte de la pila actual basada en Zebra y consultar la documentación, las versiones y los paneles de servicios más recientes del proyecto antes de elegir qué ejecutar.
+| Versión | Fecha | Cambio relevante |
+|---|---|---|
+| 0.4.0 | 18 de junio de 2026 | Compatibilidad con NU6.2, anunciada como paridad completa con lightwalletd |
+| 0.6.0 | 13 de julio de 2026 | Compatibilidad completa con Ironwood (NU6.3), basada en Zebra 6.0.0. Los operadores tuvieron que actualizar antes del bloque 3,428,143 |
+| 0.8.0 | 14 de agosto de 2026 | Actualización de mempool con mitigaciones de vulnerabilidades |
 
-## Analogía / Cómo se ve
+Ninguno de los anuncios menciona NU7. Consulta la versión más reciente en GitHub antes de ejecutar Zaino durante una actualización de red.
+## Zaino y lightwalletd
 
-Imagina que la blockchain de Zcash es un enorme archivo de páginas contables.
+[lightwalletd](/zcash-tech/lightwallet-nodes) es el servidor original para billeteras ligeras. Zaino es la ruta sucesora basada en Rust para esta función. Su objetivo es proporcionar API compatibles cuando sea posible, para que las billeteras y los servicios puedan migrar sin tener que reescribirse por completo de una sola vez.
+
+Eso no significa que todas las implementaciones de lightwalletd ya hayan migrado a Zaino. Los operadores deberían considerar Zaino como parte de la pila actual basada en Zebra y consultar la documentación más reciente del proyecto, las versiones publicadas y los paneles de servicios antes de elegir qué ejecutar.
+
+## Visual / Analogía
+
+Piensa en la cadena de bloques de Zcash como un enorme archivo de páginas del libro mayor.
 
 Zebra es el archivista. Recibe cada página nueva, comprueba que cumpla las reglas y la archiva en el lugar adecuado.
 
-Zaino es el mostrador de consulta frente al archivo. Lee lo que Zebra ha archivado, crea catálogos para encontrar información rápidamente y responde a los visitantes con agilidad. Las billeteras ligeras, los exploradores y los faucets acuden a este mostrador con preguntas como «¿qué contiene este bloque?» o «¿qué transacciones están esperando en la mempool?». El mostrador nunca decide qué páginas son auténticas. Esa tarea le corresponde al archivista.
+Zaino es el mostrador de consulta frente al archivo. Lee lo que Zebra ha archivado, crea catálogos para agilizar las consultas y responde rápidamente a los visitantes. Las billeteras ligeras, los exploradores y los faucets acuden a este mostrador con preguntas como «¿qué hay en este bloque?» o «¿qué transacciones están esperando en el mempool?». El mostrador nunca decide qué páginas son auténticas. Esa tarea le corresponde al archivista.
 
 Zallet, en la configuración predeterminada de Z3, trabaja en el mismo edificio y va directamente al archivista. No necesita el mostrador de consulta.
 
@@ -67,56 +78,55 @@ Zallet, en la configuración predeterminada de Z3, trabaja en el mismo edificio 
 
 ![Arquitectura interna de Zaino](/content-images/image-2025-01-02-190143429-3f3cc78fa5.webp)
 
-#### Arquitectura del servicio en funcionamiento de Zaino
+#### Arquitectura del servicio en vivo de Zaino
 
 ![Arquitectura del servicio en vivo de Zebra](/content-images/image-2025-01-02-190349017-892cb409ea.webp)
 
 #### Arquitectura del sistema de Zaino
 
-![Arquitectura del sistema de Zaino](/content-images/image-2025-01-02-190448037-1e4e675ccb.webp)
+![Arquitectura del sistema Zaino](/content-images/image-2025-01-02-190448037-1e4e675ccb.webp)
 
-## Análisis detallado
+## Análisis en profundidad
 
 ### Notas para operadores
 
-La vía de implementación autorizada más sencilla es el repositorio Z3. Z3 incluye Zaino como servicio opcional:
+La ruta de implementación autorizada más sencilla es el repositorio de Z3. Z3 incluye Zaino como servicio opcional:
 
 ```bash
 docker compose --env-file .env.<network> --profile indexer up -d
 ```
 
-Ejecute primero la configuración normal de Z3 y espere a que Zebra se sincronice antes de iniciar servicios dependientes en mainnet o testnet.
+Ejecuta primero la configuración normal de Z3 y espera a que Zebra se sincronice antes de iniciar los servicios dependientes en la red principal o en la red de pruebas.
 
-Zaino ofrece dos tipos de servicios de red. El servicio gRPC es la API para billeteras ligeras. El servicio JSON-RPC está pensado para conexiones loopback o redes privadas de confianza, salvo que otra capa proporcione protección. No expongas a internet un endpoint JSON-RPC sin autenticación ni cifrado.
+Zaino ofrece dos tipos de servicios de red. El servicio gRPC es la API destinada a las billeteras ligeras. El servicio JSON-RPC está pensado para loopback o redes privadas de confianza, a menos que una capa externa proporcione protección. No expongas a la Internet pública un endpoint JSON-RPC sin autenticación ni cifrado.
 
 ## Errores comunes
 
-**Tratar Zaino como un nodo completo.** Zaino no es el validador. Zebra valida la red; Zaino indexa datos de Zebra.
+**Tratar Zaino como un nodo completo.** Zaino no es el validador. Zebra valida la cadena; Zaino indexa datos de Zebra.
 
-**Suponer que toda implementación de Z3 necesita Zaino independiente.** Zallet puede acceder directamente a Zebra en la pila predeterminada de Z3. Inicie Zaino cuando necesite el servicio de indexador independiente para clientes externos.
+**Suponer que todas las implementaciones de Z3 necesitan Zaino independiente.** Zallet puede conectarse directamente a Zebra en la pila predeterminada de Z3. Inicia Zaino cuando necesites el servicio de indexador independiente para clientes externos.
 
-**Presentar funciones planificadas como si ya estuvieran implementadas.** Zaino se desarrolla activamente, así que consulte las notas de la versión y la documentación actuales antes de describir una función como disponible.
+**Presentar funciones planificadas como si ya estuvieran implementadas.** El README de Zaino describe la compatibilidad con gRPC y JSON-RPC como parte de su alcance. Consulta las notas de la versión y la documentación actuales antes de describir una función como disponible.
 
-**Exponer JSON-RPC sin cuidado.** La interfaz JSON-RPC de Zaino es para loopback o redes privadas de confianza, salvo que esté protegida por otra capa.
-
+**Exponer JSON-RPC sin cuidado.** La interfaz JSON-RPC de Zaino está pensada para loopback o redes privadas de confianza, a menos que otra capa la proteja.
 ## Páginas relacionadas
 
-- [Nodos de Lightwallet](/zcash-tech/lightwallet-nodes): los servidores a los que se conectan las billeteras ligeras, lightwalletd y Zaino, y cómo alternar entre ellos.
-- [Zinder](/zcash-tech/zinder), otro indexador de Rust, de Zcash Foundation (alfa)
-- [Nodo completo de Zebra](/zcash-tech/zebra-full-node): el nodo del que Zaino lee los datos de la cadena.
-- [Zallet](/zcash-tech/zallet): la billetera para nodos completos de la pila Z3.
-- [Pila Z3](/zcash-tech/z3-stack): Zebra, Zallet y el indexador opcional Zaino, empaquetados juntos.
-- [Pruebas de rendimiento de indexadores: Zaino frente a Ztreamer](/zcash-tech/indexer-benchmark-zaino-vs-ztreamer): una comparación reproducible de dos indexadores para lightwallet.
-- [Nodos completos](/zcash-tech/full-nodes): descripción general del software de nodo completo de Zcash.
-- [Sincronización de billeteras de Zcash](/zcash-tech/zcash-wallet-syncing): por qué las billeteras blindadas necesitan un proceso de sincronización.
+- [Nodos de billetera ligera](/zcash-tech/lightwallet-nodes): los servidores a los que se conectan las billeteras ligeras, lightwalletd y Zaino, y cómo alternar entre ellos.
+- [Zinder](/zcash-tech/zinder), otro indexador Rust, de Zcash Foundation (alfa)
+- [Nodo completo de Zebra](/zcash-tech/zebra-full-node): de dónde lee el nodo Zaino los datos de su cadena.
+- [Zallet](/zcash-tech/zallet): la billetera de nodo completo en la pila Z3.
+- [Pila Z3](/zcash-tech/z3-stack): Zebra, Zallet y el indexador opcional Zaino empaquetados conjuntamente.
+- [Prueba de rendimiento de indexadores: Zaino vs. Ztreamer](/zcash-tech/indexer-benchmark-zaino-vs-ztreamer): una comparación reproducible de dos indexadores para billeteras ligeras.
+- [Nodos completos](/zcash-tech/full-nodes): una descripción general del software de nodo completo Zcash.
+- [Sincronización de la billetera Zcash](/zcash-tech/zcash-wallet-syncing): por qué las billeteras protegidas necesitan siquiera un proceso de sincronización.
 
 ### Recursos
 
-* Repositorio de [GitHub de Zaino](https://github.com/zingolabs/zaino)
-* Versiones de [Zaino](https://github.com/zingolabs/zaino/releases)
-* Documentación generada de [Zaino](https://zingolabs.github.io/zaino/)
-* [Repositorio de implementación de Z3](https://github.com/ZcashFoundation/z3)
-* Documentación de [Zebra](https://zebra.zfnd.org/)
-* Debate sobre subvenciones y proyectos de [Zaino](https://forum.zcashcommunity.com/t/zingo-labs-accelerates-zcashd-deprecation-with-zaino/48545)
+* [Repositorio de GitHub de Zaino](https://github.com/zingolabs/zaino)
+* [Lanzamientos de Zaino](https://github.com/zingolabs/zaino/releases)
+* [Documentación generada por Zaino](https://zingolabs.github.io/zaino/)
+* [Repositorio de despliegue de Z3](https://github.com/ZcashFoundation/z3)
+* [Documentación de Zebra](https://zebra.zfnd.org/)
+* [Discusión sobre la subvención y el proyecto de Zaino](https://forum.zcashcommunity.com/t/zingo-labs-accelerates-zcashd-deprecation-with-zaino/48545)
 
 **Última actualización:** noviembre de 2026

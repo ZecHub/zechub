@@ -28,7 +28,7 @@ Esta guía abarca el **plugin Zcash 2.0.0**, publicado el **30 de noviembre de 2
 
 ## Privacidad y control de los fondos
 
-Un pago de Zcash completamente blindado oculta al remitente, al destinatario y el importe transferido de los observadores públicos de la blockchain. La transacción sigue existiendo en la blockchain, y la información como su tarifa permanece pública. Un pago que involucra una dirección transparente expone información en ese lado transparente. Consulta [Anatomía de una transacción de Zcash](https://zodl.com/anatomy-of-zcash/).
+Un pago de Zcash completamente blindado (Zcash payment) oculta al remitente, al destinatario y el importe transferido de los observadores públicos de la blockchain. La transacción sigue existiendo en la blockchain, y la información como su tarifa permanece pública. Un pago que involucra una dirección transparente expone información en ese lado transparente. Consulta [Anatomía de una transacción de Zcash](https://zodl.com/anatomy-of-zcash/).
 
 El blindaje no elimina la información que un cliente proporciona a una tienda. El comerciante sigue conociendo los detalles del pedido y del pago; el servidor de pago y los servicios que gestionan su tráfico web también tienen su propia visibilidad. Protege los registros de clientes además de los datos de pago.
 

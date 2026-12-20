@@ -1,136 +1,135 @@
-# Ìdánwò Káríayé nípa Owó àti Iṣakoso Zcash
+# Zcash Àkótán Nípa Ìnáwó àti Ìṣàkóso
 
-Àpẹẹrẹ ìfúnnilókun on-chain ti Zcash, àwọn ìlànà èrè orí ẹ̀ka àti ipa tí àwọn àjọ ńláńlá ń kó nínú rẹ̀.
+Àwòṣe ìnáwó on-chain ti Zcash, bí èrè Búlọ́ọ̀kù (block reward) ṣe ń ṣiṣẹ́, àti ipa àwọn àjọ pàtàkì
 
-## 1. Bí àwọn èrè Zcash Block ṣe ń ṣiṣẹ́.
+## 1. Bí Èrè Búlọ́ọ̀kù ti Zcash Ṣe Ń Ṣiṣẹ́
 
-Zcash jẹ Proof-of-Work cryptocurrency. Gbogbo ìdìpò mined pín rẹ ** block iranlowo** (awọn titun da ZEC) pẹlú idunadura owo ni ibamu si a titiipa ilana ofin ṣeto nipa nẹtiwọki igbesoke .
+Zcash jẹ́ owó oní-nọ́ńbà Proof-of-Work. Gbogbo Búlọ́ọ̀kù tí a bá ṣe mining pín **ìrànwọ́ Búlọ́ọ̀kù** (block subsidy) rẹ̀ (ZEC tí a ṣẹ̀ṣẹ̀ dá sílẹ̀) pẹ̀lú Owó Nẹ́tíwọ́ọ̀kì Ìṣípò Owó, gẹ́gẹ́ bí òfin ìlànà tó dúró ṣinṣin tí Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì ń gbé kalẹ̀.
 
-- **Àpẹẹrẹ tó wà nísinsìnyí (lẹ́yìn NU6 / Kọkànlá Oṣù 2024 lọ)** 
-  Lati Oṣu Kẹrin ọdun 2026 pinpin naa jẹ:
+### Àwòṣe lọ́wọ́lọ́wọ́ (láti NU8, 17 Oṣù Kejìlá 2026, Búlọ́ọ̀kù 3,685,000)
 
-| Olùgbà                      | Ogorun | Ohun ti o ṣe inawo / ipo                                      |
-|--------------------------------|------------|-------------------------------------------------------------|
-| Àwọn awakùsà                         | 80%        | Ẹ̀bùn tààrà fún àwọn awakùsà                               |
-| Àwọn Ìrànlọ́wọ́ Àwùjọ Zcash (ZCG)   | 8%         | Àwọn owó ìrànlọ́wọ́ fún àwùjọ (tí ó ń bá a lọ títí di ~ 2028)                  |
-| Àpótí ìpamọ́ (tí ìlànà ìṣàkóso rẹ̀)  | 12%        | Owó kó jọ; kò sí ètò ìnáwó kankan síbẹ̀; ìdìbò àwùjọ ọjọ́ iwájú nílò |
+A pín ZEC tuntun ti Búlọ́ọ̀kù kọ̀ọ̀kan báyìí:
 
-- **Iṣura iṣaaju-NU6 ti itan (2020 -Nov 2024)** 
-  20% ti gbogbo owó-ìtìlẹyìn lọ tààrà sí àwọn àjọ ìdàgbàsókè:
+| Olùgbà | Ìpín | Ohun tí ó ń ná owó náà fún |
+|--|--|--|
+| Miners | 80% | Èrè Búlọ́ọ̀kù tààrà fún miners |
+| Àpótí Títìpa Owó fún Ìdàgbàsókè Ọjọ́ Iwájú àti Ààbò Òfin | 8% | Ó ń kójọ fún ìdàgbàsókè ọjọ́ iwájú àti ààbò òfin. A kò tíì sọ bí a ṣe máa pín in jáde ([ZIP 1018](https://zips.z.cash/zip-1018)). |
+| Owó Tí Àwọn Olùní Owó Ń Ṣàkóso | 12% | Owó ìtìlẹ́yìn fún Ètò Àyíká lábẹ́ àwọn òfin ZIP 1016. Ó ń bá a lọ títí di halving kẹta. |
 
-  - 7% -> Electric Coin Company (ECC) / Bootstrap Project  
-  - 5% -> Zcash Foundation (ZF)  
-  - 8% -> Awọn Ifunni Agbegbe Zcash (ZCG)
+**Ṣáájú NU6 (2020 sí Oṣù kọkànlá 2024):** 20% ti ìrànwọ́ Búlọ́ọ̀kù kọ̀ọ̀kan lọ sí àwọn àjọ ìdàgbàsókè.
 
-20% "development fund" yii ni a rọpo nipasẹ 8% ZCG + 12% awoṣe lockbox nipasẹ awọn ọna asopọ ti o wa titi. [ZIP 1015 Àwọn ojúewé wọ̀nyí jápọ̀:](https://zips.z.cash/zip-1015).
+- 7% → Electric Coin Company (ECC) / Iṣẹ́ Bootstrap
+- 5% → Zcash Foundation (ZF)
+- 8% → Owó ìtìlẹ́yìn Pàtàkì (tó ti di Zcash Community Grants báyìí)
 
-### Àbá Ìdàgbàsókè: ZIP 1016 - Ẹgbẹ́ àti Ọ̀nà ìfúnnilókun fún Olùmú owó-ìṣírò (Coinholder Funding Model)
-ZIP 1016 (ti a dabaa ni Kínní 2025, ipo: Ti a dabaru) ṣafihan awoṣe inawo ti ko ṣe pataki diẹ sii. O yoo:
-- Tẹsiwaju ipin 8% si ZCG.
-- Yíyí ìdìbò tó wà ní ìdá 12 nínú ọgọ́rùn-ún padà sí "Ìdókòwò tí Olùmú owó ti ń darí" (tí a gbìn láti inú àwọn àkànlò ìṣètò ìdókòwò tó wà + ìrànwọ́ onígbèsè fún ìpín 12%).
-- Ṣiṣẹ awoṣe yii titi di idaji kẹta (o to ọdun 3).
-- Fún àwọn tó ní owó ZEC lágbára láti dìbò lóṣooṣù lórí ìfúnni-nípasẹ̀ ètò tí àwùjọ dá (ọpọ́n ènìyàn, iye ọmọdé kò dín sí 420,000).
-- Require Key-Holder Organizations (currently including ZF and Shielded Labs, with Bootstrap/ECC referenced in grant contexts) to administer disbursements via multisig, bound by legal agreements and coin-holder decisions.
-- Pa gbogbo awọn ibeere ZIP 1015 mọ lori lilo apoti titiipa (ifunni eto-aye).
+### Bí àwòṣe ìnáwó náà ṣe yí padà
 
-Àbá yìí ní láti yí padà kúrò nínú ètò tí àjọ ń darí sí ìṣàkóso tààràtà fún ẹni tó ni owó ẹyọ lórí ìpín ìdámẹ́wàá. Kò tún ṣe àyípadà sí ìlànà ZIP tàbí òfin àmì ọ̀pá àṣẹ.
+- **NU6 (Oṣù kọkànlá 2024, [ZIP 1015](https://zips.z.cash/zip-1015)):** Ó fòpin sí owó ìtìlẹ́yìn àtilẹ̀wá, ó sì dá ìṣàn ZCG 8% àti ìṣàn àpótí títìpa tí a sún síwájú 12% sílẹ̀.
+- **NU6.1 (Oṣù kọkànlá 2025, [ZIP 1016](https://zips.z.cash/zip-1016)):** Ó sọ ìṣàn 12% di Owó Tí Àwọn Olùní Owó Ń Ṣàkóso, ó sì fi ohun tó wà nínú àpótí títìpa fún un.
+- **NU7 (Oṣù kọkànlá 2026, [ZIP 214](https://zips.z.cash/zip-0214) àtúnyẹ̀wò 3):** Ó gbé gíga ìparí méjèèjì sí Búlọ́ọ̀kù 6,132,390 láti ṣe àkíyèsí Búlọ́ọ̀kù tó máa ń gba ìṣẹ́jú-àáyá 25, ó sì ṣe àtúnṣe àkójọ Àdírẹ́sì Kírípítò ZCG ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- **NU8 (17 Oṣù Kejìlá 2026, Búlọ́ọ̀kù 3,685,000, [ZIP 1018](https://zips.z.cash/zip-1018)):** Ó fòpin sí ìṣàn ZCG 8%. Láti gíga yẹn títí di halving kẹta, 8% kan náà ni yóò máa kójọ sínú Àpótí Títìpa Owó fún Ìdàgbàsókè Ọjọ́ Iwájú àti Ààbò Òfin. Ó tún pàṣẹ yíyọ 50,000 ZEC kúrò ní ZCG lẹ́ẹ̀kan ṣoṣo, kí a sì fi kún Ẹ̀rọ Ìdúróṣinṣin Nẹ́tíwọ́ọ̀kì.
 
-## 2. Àwọn Ẹgbẹ́ Alákọ̀ójútó àti Ibi Tí Wọ́n Ti Ń Rí Owó Gbà
+Owó Tí Àwọn Olùní Owó Ń Ṣàkóso 12% yóò máa bá a lọ lábẹ́ ZIP 1016 títí di Búlọ́ọ̀kù 6,132,390. A kò tíì sọ bí a ṣe máa pín owó inú àpótí títìpa tuntun náà jáde; wo [zips.z.cash](https://zips.z.cash) fún ipò ZIP 1018 lọ́wọ́lọ́wọ́.
 
-**Electric Coin Company (ECC) / Bootstrap Project**  
-- Àwọn olùdásílẹ̀ àkọ́kọ́ ti Zcash (2016). 
-- Ni itan gba ~ 7% ti owo dev titi di Kọkànlá Oṣù 2024. 
-- Ni Oṣu Kini ọdun 2026, imọ-ẹrọ ati ẹgbẹ ọja ipilẹ fi Bootstrap / ECC silẹ nitori awọn ariyanjiyan iṣakoso ati ṣe agbekalẹ Ile-iṣẹ Idagbasoke Open Zcash (ZODL). 
-- ECC/Bootstrap kò gba owó àgbékalẹ̀ kankan mọ́, bẹ́ẹ̀ ni wọn ò lo ẹgbẹ́ olùdàgbàsókè àkọkọ. Ó gbẹkẹle ọrẹ, ìfaradà àti ìṣúra tirẹ̀. 
-- O ni pataki itan ṣugbọn ko si tun jẹ agbari idagbasoke ilana ti nṣiṣe lọwọ. 
--> Wo àwòkọ́ṣe rẹ̀ ní kíkún: [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
+## 2. Àwọn Àjọ Pàtàkì àti Orísun Ìnáwó Wọn
 
-**Ilé-iṣẹ Idagbasoke Ọfẹ Zcash (ZODL)** 
-- Ti a ṣe ni Oṣu Kini ọdun 2026 nipasẹ awọn olupilẹṣẹ ilana Zcash atilẹba (ẹrọ ECC ati ẹgbẹ ọja ipilẹ) lẹhin ti wọn fi Bootstrap / ECC silẹ. 
-- O ti gba owo to ju miliọnu 25 dọla lọ lati ọdọ awọn oludokoowo pataki pẹlu a16z Crypto ati Coinbase Ventures. 
-- Ẹgbẹ́ náà, tí ó ní àwọn olùṣèwádìí àti onímọ̀-ìjìnlẹ̀ ti àkọsílè Zcash nínú, tẹsiwaju ìdàgbàsókè ìlànà àkànṣe, ọrẹ ZIP, ati awọn irinṣẹ tó dá lórí àṣírí ara ẹni títí kan apamọwọ alágbèéká Zodl (tí a tún ń pè ni láti inú orúkọ Zashi). 
-- Ko si owo-owo taara lori ilana oniruru; n ṣiṣẹ bi ile-iṣẹ ominira ti VC ṣe atilẹyin ni idojukọ ilọsiwaju awọn amayederun aṣiri Zcash. 
--> Wo àwòkọ́ṣe rẹ̀ ní kíkún: [ZODL](https://zechub.wiki/zcash-organizations/ZODL)  
--> Àwòrán ojúlé: [zodl.com (ìkànnì)](https://zodl.com/)
-  
+**Electric Coin Company (ECC) / Iṣẹ́ Bootstrap**  
+![ECC](/content-images/image-2024-02-03-164918723-f59419848a.webp)  
+- Àwọn tó dá Zcash sílẹ̀ ní ìpilẹ̀ṣẹ̀ (2016).  
+- Ní ìtàn, wọ́n gba nǹkan bí 7% ti owó ìtìlẹ́yìn ìdàgbàsókè títí di Oṣù kọkànlá 2024.  
+- Ní Oṣù Kínní 2026, àwọn olórí ẹgbẹ́ pàtàkì fi iṣẹ́ sílẹ̀, wọ́n sì dá ZODL sílẹ̀. ECC/Bootstrap kò tún gba ìnáwó láti inú ìlànà mọ́, bẹ́ẹ̀ ni kò gba ẹgbẹ́ ìdàgbàsókè pàtàkì síṣẹ́ mọ́.  
+-> [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
+
+**Zcash Open Development Lab (ZODL)**  
+![ZODL](/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp)  
+- Àwọn ẹgbẹ́ ìmọ̀-ẹ̀rọ àti ọjà àtijọ́ ti ECC ló dá a sílẹ̀ ní Oṣù Kínní 2026.  
+- Ó gba owó tó ju $25 million lọ lọ́wọ́ àwọn olùdókòwò, títí kan a16z Crypto àti Coinbase Ventures.  
+- Ó ń bá ìdàgbàsókè ìlànà pàtàkì lọ, ó sì ń bójú tó Àpò Owó Zodl (tí a mọ̀ tẹ́lẹ̀ sí Zashi). Kò sí ìnáwó tààrà láti inú ìlànà on-chain.  
+-> [ZODL](https://zechub.wiki/zcash-organizations/zodl) · [zodl.com](https://zodl.com/)
+
 **Zcash Foundation (ZF)**  
-- Independent 501 ((c) ((3) ti kii ṣe èrè dojukọ awọn amayederun, sọfitiwia node, iwadii ati ilera eto-aye. 
-- Ni igba atijọ gba 5% ti awọn dev owo. 
-- No longer receives direct protocol funding post-NU6. Relies on donations and grants.  
-- O ni aami-iṣowo Zcash (ti ECC funni ni ọdun 2019) ati pe o ṣe ipa pataki ninu iṣakoso. 
-- O nṣiṣẹ awọn Zcash Community Advisory Panel (ZCAP) ati iranlọwọ dẹrọ ibo agbegbe. 
-- Ó ń ṣiṣẹ́ gẹ́gẹ́ bí Ẹ̀ka-Ẹni tó ní Olórí Ìlànà lábẹ́ Àlàfo ZIP 1016. 
--> Wo àwòkọ́ṣe rẹ̀ ní kíkún: [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation)  
--> Àwòrán ojúlé: [ìkànnì zfnd.org](https://zfnd.org/)
+![ZF](/content-images/image-2024-02-03-165803028-2532c6c3ac.webp)  
+- Àjọ aláìlèrè olómìnira 501(c)(3). Ó ń bójú tó Zebra, ó sì ń ṣiṣẹ́ ZCAP.  
+- Ní ìtàn, ó gba 5% ti owó ìtìlẹ́yìn ìdàgbàsókè. Kò tún gba ìnáwó tààrà láti inú ìlànà lẹ́yìn NU6.  
+- Ó ń ṣiṣẹ́ gẹ́gẹ́ bí Àjọ Olùdíwọ̀n Kọ́kọ́rọ́ lábẹ́ ZIP 1016.  
+-> [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) · [zfnd.org](https://zfnd.org/)
 
-**Inuwo ti agbegbe Zcash (ZCG)** 
-- Eto Awọn Ifunni Agbegbe Zcash n ṣe inawo awọn ẹgbẹ ominira ati awọn iṣẹ akanṣe lati mu idagbasoke pataki ti o wa lọwọlọwọ ati iṣẹ miiran fun rere gbogbo eniyan ti ilolupo eda abemi Zcash. 
-- Ìgbìmọ̀ kan tí àwọn aráàlú yàn ló máa ń pinnu irú owó tó yẹ kí wọ́n fi ṣètọrẹ. 
-- Tesiwaju lati gba 8% kikun ti awọn ẹbun bulọọki (lẹhin NU6), iṣakoso nipasẹ Ile-iṣẹ Aabo Iṣowo. 
-- A máa ń fúnni ní owó ìrànwọ́ nípa lílo ètò ìdìbò àti àyè láti fi ṣe àwọn ohun tí wọ́n bá béèrè, èyí tó wà lárọ̀ọ́wọ́tó gbogbo èèyàn. 
--> Wo àwòkọ́ṣe rẹ̀ ní kíkún: [Awọn Ifunni Agbegbe Zcash](https://zechub.wiki/zcash-organizations/zcash-community-grants)  
--> Àwòrán ojúlé: [ìkànnì zcashcommunitygrants.org/](https://zcashcommunitygrants.org/)
+**Zcash Community Grants (ZCG)**  
+- Ìgbìmọ̀ tí àwùjọ yàn, tó ń pèsè owó fún àwọn ẹgbẹ́ àti iṣẹ́ olómìnira.  
+- Ó gba ìṣàn ìrànwọ́ Búlọ́ọ̀kù 8% títí di NU8 (17 Oṣù Kejìlá 2026). Lẹ́yìn NU8, ìṣàn náà yóò dópin; 8% kan náà yóò máa kójọ sínú Àpótí Títìpa Owó fún Ìdàgbàsókè Ọjọ́ Iwájú àti Ààbò Òfin lábẹ́ ZIP 1018.  
+-> [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)
 
-**Ìdílé Ìpamọ́-Iṣuna (FPF)** 
-- Àjọ tí kò ṣe èrè ni a fi orúkọ sílẹ̀ ní erékùṣù Cayman. 
-- Ó gba owó-ìtìlẹyìn 8% tí a pín fún ní tààrà láti inú ìwé àdéhùn (nípa ZIP 1015) ó sì ń bójú tó gbogbo ètò òfin, ìṣúnná àti ìdarí iṣẹ́ fún ètò Ìpínwó Ètò Àjọṣe ti Zcash. 
-- O pese eto-iṣọ ati atilẹyin iṣakoso fun awọn iṣẹ ZCG, pẹlu isanwo owo, adehun, ati ibamu. 
-- ZCG n ṣiṣẹ bi ile-iṣẹ ti ara ẹni labẹ agboorun FPF. 
--> Wo àwòkọ́ṣe rẹ̀ ní kíkún: [Ìpilẹ̀ṣẹ́ Ààbò Olówó-Iṣuna](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)  
--> Àwòrán ojúlé: [ìpamọ́ ìṣúnná owó.org/](https://www.financialprivacyfoundation.org/)
+**Financial Privacy Foundation (FPF)**  
+- Àjọ aláìlèrè ní Cayman Islands tó ń ṣàkóso ìṣàn 8% ZCG.  
+- Lẹ́yìn NU8, kò tún gba ìpín yẹn láti inú ìlànà mọ́.  
+-> [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)
 
-Àwọn Ilé Iṣẹ́ Ààbò. 
-- Ẹgbẹ́ alátìlẹyìn Zcash tí ó dá-tó, ti a fi owó ṣètọrẹ ní Switzerland. 
-- Ẹgbẹ́ àkọ́kọ́ nínú ètò ìgbé ayé Zcash tí kò rí owó gbà ní tààràtà tàbí lọ́nà àìṣe tààrà láti inú Àjọ Ìdàgbàsókè tabi èrè àpapọ̀. 
-- O dojukọ awọn ipilẹṣẹ ti o ni anfani fun awọn oniwun ZEC ati ṣe pataki si ohùn oluwa ninu ṣiṣeto itọsọna Zcash. 
-- Ó ń ṣiṣẹ́ gẹ́gẹ́ bí Ẹ̀ka-Ẹni tó ní Olórí Ìlànà lábẹ́ Àlàfo ZIP 1016 tí a dábàá fún ìṣàkóso Owó Tí Àwọn Ẹni Tó Ní Ọjà Ń Ṣójútó. 
-- O ṣe alabapin si idagbasoke ilana, ilana ZIP ati iṣakoso (ipinlẹ olootu ti ZIP). 
--> Wo àwòkọ́ṣe rẹ̀ ní kíkún: [Àwọn Ilé Iṣẹ́ Ààbò](https://zechub.wiki/zcash-organizations/shielded-labs)  
--> Àwòrán ojúlé: [ìkànnì shieldedlabs.net](https://shieldedlabs.net/)
+**Shielded Labs**  
+- Àjọ olómìnira ní Switzerland, tí owó ẹ̀bùn ń ṣètìlẹ́yìn fún. Kò gba owó láti inú Owó Ìdàgbàsókè tàbí èrè Búlọ́ọ̀kù rí.  
+- Ó ń ṣiṣẹ́ gẹ́gẹ́ bí Àjọ Olùdíwọ̀n Kọ́kọ́rọ́ lábẹ́ ZIP 1016.  
+-> [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) · [shieldedlabs.net](https://shieldedlabs.net/)
 
-## 3. Ìdarí - Bí Wọ́n Ṣe Ń Ṣiṣẹ́ Àwọn Pinnu Wọn
+**Valar Group**  
+![Valar Group](/content-images/valar-group.webp)  
+- Ẹgbẹ́ ìmọ̀-ẹ̀rọ olómìnira tí Dev Ojha ń darí.  
+- Idojúkọ: ìṣàkóso olùní owó aládàáni (Shielded Vote), sọ́fítíwẹ̀ Nódù Kíkún (Zakura, tí wọ́n jọ ń darí pẹ̀lú Project Tachyon), PIR, àti Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì.  
+- Ó ṣe àfikún pàtàkì sí ìtòlẹ́sẹẹsẹ Ironwood àti ìjẹ́rìí ìlànà. Kò sí ìnáwó tààrà láti inú Owó Ìdàgbàsókè.  
+-> [Valar Group](https://zechub.wiki/zcash-organizations/valar-group)
 
-Ìdarí Zcash jẹ àdàpòpọ̀ "àwọn ìlànà ètò orí-ìpínlẹ̀" àti "àdéhùn àjọṣepọ̀ tí kò sí ní ìpamọ́":
+**Project Tachyon**  
+![Project Tachyon](/content-images/project-tachyon.webp)  
+- Iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì àti cryptography tí Sean Bowe ń darí.  
+- Ó dábàá ìmúṣiṣẹpọ̀ àìfihàn àti ìlànà Tí a dáàbò bò tí a tún ṣe fún gbígbé ìṣípò owó púpọ̀, àti ọ̀nà sí Àṣírí tó lè kojú ìṣirò kùántọ́ọ̀mù. Ó jọ ń darí Zakura pẹ̀lú Valar Group.  
+- Kì í ṣe ẹ̀yà tí a ti tú sílẹ̀; kò sí nínú NU7. Kò sí ìnáwó tààrà láti inú Owó Ìdàgbàsókè.  
+-> [Project Tachyon](https://zechub.wiki/zcash-tech/project-tachyon) · [tachyon.z.cash](https://tachyon.z.cash/)
 
-1. **Igbesẹ ZIP (Awọn imọran Imudarasi Zcash)** 
-   - Anyone can submit a ZIP.  
-   - Àríyànjiyàn ní gbangba lórí àwọn ìkànnì, Discord, GitHub. 
-   - Àwọn Olùṣàtúnṣe ZIP (ní báyìí Jack Grigg, Daira-Emma Hopwood, Kris Nuttycombe ní ipò ẹnìkọ̀ọ̀kan wọn, Arya láti ilé iṣẹ́ ìtàgé tí a ń pè ni ZF àti àwọn aṣojú lati Shielded Labs) ṣe àyẹwò kí wọ́n sì pinnu ìdásílẹ̀. 
-   - A ó gba àwọn ZIP tí a bá gbà nínú àtúnṣe sí ẹ̀rọ tó ń bọ́.
+## 3. Ìṣàkóso - Bí A Ṣe Ń Ṣe Àwọn Ìpinnu
 
-2. **Ade Iṣowo Aami (2019-2024)** 
-   - ECC ṣe ẹbun aami-iṣowo Zcash si ZF ni ọdun 2019. 
-   - Àdéhùn náà ní ìpilẹ̀ṣẹ̀ béèrè fún ìdámọ́ra láti ọ̀dọ̀ ECC àti ZF fún àtúnṣe sí nínípín-in tí yóò dá ètò àjọ tuntun kan sílẹ̀. 
-   - Ni Oṣu Kẹrin ọdun 2024 ECC kede ero lati pari; a fi ifitonileti ipari ifowosi silẹ ni August 2024. 
-   - Lati ọdun 2025, ZF ni olutọju nikan ti aami-iṣowo Zcash ati pe o gba ilana iṣakoso iyasọtọ tuntun kan ti n ṣe afihan aifọwọyi ilolupo. Ami iṣowo ko ṣiṣẹ mọ bi ọna idari eto imulo .
+Ìṣàkóso Zcash jẹ́ àdàpọ̀ “àwọn òfin ìlànà on-chain” àti “ìfohùnṣọ̀kan àwùjọ off-chain”:
 
-3. ** Ìgbìmọ̀ Onífún-nímọ̀ràn ti Ẹgbẹ́ Zcash (ZCAP)** 
-   - Ẹgbẹ́ àwọn ògbógi nípa ètò ìgbé ayé tí wọ́n yọ̀ǹda ara wọn. 
-   - A lo fun ìdìbò àwùjọ tí kò ní èdi lórí àwọn ìpinnu pàtàkì.
+1. **Ìlànà ZIP (Àwọn Àbá Ìmúdára Zcash)**  
+   - Ẹnikẹ́ni lè fi ZIP sílẹ̀.  
+   - Àríyànjiyàn gbangba lórí àwọn fọ́ọ̀mù, Discord, GitHub.  
+   - Àwọn Olootu ZIP lọ́wọ́lọ́wọ́ ni Jack Grigg, Daira-Emma Hopwood, àti Kris Nuttycombe (gẹ́gẹ́ bí ẹnìkọ̀ọ̀kan); Arya àti Marek (Zcash Foundation); Mark Henderson àti Sam H. Smith (Shielded Labs); Sean Bowe àti Tal Derei (Project Tachyon); àti Dev Ojha (Valar Group).  
+   - Ìfọwọ́sí ZIP kò túmọ̀ sí pé a ó fi sínú Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì tó kàn láìfọwọ́sí mìíràn. ZIP ìfohùnṣọ̀kan nílò ètò ìmúṣiṣẹ́ àti ìmúlò; àwọn òfin wọn sì máa bẹ̀rẹ̀ sí í ṣiṣẹ́ ní gíga Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì tí a sọ pàtó.
 
-4. **Ifihan-ẹri lori ẹwọn** 
-   - Lọgan ti a ba gbe igbesoke nẹtiwọọki kan, ọpọlọpọ awọn oṣuwọn hash nẹriwu gbọdọ gba (ko si eewu lile-fork bi o ba de ifọkanbalẹ).
+2. **Àdéhùn Àmì Ìṣòwò (2019-2024)**  
+   - ECC fi àmì ìṣòwò Zcash ṣètọrẹ fún ZF ní 2019.  
+   - Ní ìpilẹ̀ṣẹ̀, àdéhùn náà béèrè ìfọwọ́sí àpapọ̀ láti ọ̀dọ̀ ECC àti ZF fún Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì èyíkéyìí tó dá ìlànà ìfohùnṣọ̀kan tuntun sílẹ̀.  
+   - Ní Oṣù Kẹrin 2024 ECC kéde èrò rẹ̀ láti fòpin sí i; a fi ìkéde ìfòpin sílẹ̀ ní Oṣù Kẹjọ 2024.  
+   - Ní ọdún 2025, ZF nìkan ló ń bójú tó àmì ìṣòwò Zcash, ó sì ti gba ìlànà àmì ìṣòwò tuntun tó rọrùn, tó ń fi ìṣàkóso tí a pín káàkiri nínú Ètò Àyíká hàn. Àmì ìṣòwò náà kò tún ṣiṣẹ́ gẹ́gẹ́ bí ọ̀nà láti dènà ìpinnu ìṣàkóso mọ́.
 
-5. ** Itọsọna Ọla - Awọn apoti titiipa & ZIP 1016** 
-   - Ìdájúsọ́nà tó wà nínú àpótí ìpamọ́ tí ó jẹ 12% ti ń kóra jọ sínú ìwé òfin. 
-   - ZIP 1016 n dabaa iyipada eyi si Owo-owo ti o ni iṣakoso Coin pẹlu idibo owo mẹẹdogun ati isakoso multisig nipasẹ Awọn ajo Key Holder (ZF ati Shielded Labs lọwọlọwọ ṣe akiyesi).
+3. **Ìgbìmọ̀ Ìmọ̀ràn Àwùjọ Zcash (ZCAP)**  
+   - Ẹgbẹ́ olùyọ̀ǹda ara ẹni tó ní àwọn ògbóǹtarìgì Ètò Àyíká.  
+   - A máa ń lò ó fún ìdìbò àwùjọ tí kò di dandan lórí àwọn ìpinnu pàtàkì.
 
-## 4. Àtẹ Ìsọfúnni Rápọ - Bí Owó Tó Ń Wá Ṣe Ń Yí Padà
+4. **Ìfọwọ́sí On-chain**  
+   - Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì máa bẹ̀rẹ̀ ní gíga Búlọ́ọ̀kù tí a ti pinnu tẹ́lẹ̀. Àwọn nódù tó ń lo sọ́fítíwẹ̀ tó bá mu máa fi àwọn òfin ìfohùnṣọ̀kan tuntun ṣiṣẹ́ láti gíga yẹn. Àwọn nódù tí kò ṣe ìmúdójúìwọ̀n lè máa tẹ̀ lé ẹ̀ka ìfohùnṣọ̀kan ṣáájú ìmúdójúìwọ̀n, èyí tó lè fa pínyà chain.
 
-| Àkókò           | Àwọn awakùsà | ECC/Bootstrap | ZF   | ZCG  | Àpótí Títìpa | Àwọn Àkíyèsí                                      |
-|------------------|--------|---------------|------|------|---------|--------------------------------------------|
-| 2020 - Oṣù kọkànlá 2024  | 80%    | 7%            | 5%   | 8%   | -       | Owó ìdàgbàsókè àtijọ́                           |
-| Oṣù kọkànlá ọdún 2024 - nísinsìnyí   | 80%    | 0%            | 0%   | 8%   | 12%     | Àwòṣe NU6 + ìfàgùn ZCG                  |
-| A gbé kalẹ̀ (ZIP 1016) | 80% | 0%         | 0%   | 8%   | 12% (Ẹni tí ó ní èrè owó) | Títí di ìdajì kẹta; àwọn tó ni owó dúkìá dìbò |
+### Owó Tí Àwọn Olùní Owó Ń Ṣàkóso àti àpótí títìpa tuntun
 
-## 5. Àwọn Ohun Ìní Tó Wà Níbàámu Pẹ̀lú Iṣẹ́ Náà
+- 12% ti ZEC tuntun ti Búlọ́ọ̀kù kọ̀ọ̀kan yóò máa lọ sí Owó Tí Àwọn Olùní Owó Ń Ṣàkóso lábẹ́ [ZIP 1016](https://zips.z.cash/zip-1016). A fi owó inú àpótí títìpa àtijọ́ tó ti sún síwájú fún un, yóò sì máa ṣiṣẹ́ títí di halving kẹta (Búlọ́ọ̀kù 6,132,390).
+- Láti NU8 (Búlọ́ọ̀kù 3,685,000), ìṣàn ìrànwọ́ Búlọ́ọ̀kù 8% ZCG àtijọ́ yóò máa kójọ sínú Àpótí Títìpa Owó fún Ìdàgbàsókè Ọjọ́ Iwájú àti Ààbò Òfin ([ZIP 1018](https://zips.z.cash/zip-1018)). A kò tíì sọ bí a ṣe máa pín owó inú àpótí títìpa yìí jáde.
+- Ọ̀rọ̀ ZIP lórí zips.z.cash ló jẹ́ orísun òfin fún àwọn ìlànà lọ́wọ́lọ́wọ́.
 
-- Àlàyé ìfúnnilókun ìjọba -> [z.ìpín owó-lóko/iṣilọ́wó nẹtiwọ̀n](https://z.cash/network/?funding=#funding)  
-- ZIP 1015 (NU6 ìyípadà owó) -> [àwọn ìdìpọ̀ owó.z.cash/zip-1015](https://zips.z.cash/zip-1015)  
-- ZIP 1016 (àpẹẹrẹ olùdi owó ẹyọ tí a dábàá) -> [àwọn ìdìpọ̀ owó.z.cash/zip-1016](https://zips.z.cash/zip-1016)  
-- Àwọn Àbá fún Ìmúṣiṣẹ́pọ̀ Zcash -> [ìdìpọ̀ owó. z. cash](https://zips.z.cash)  
-- Ojú-ìpóńlé Ìpèsè Ètò Àjọ Zcash -> [ìkànnì zcashcommunitygrants.org](https://zcashcommunitygrants.org)
+### Tábìlì Ìtọ́kasí Kíákíá - Ìyípadà Ìnáwó
 
-## 6. Àpótí Ìkáwọ́ tó ní àlàfo ìsọfúnni
+| Àkókò | Miners | ECC/Bootstrap | ZF | ZCG / Àpótí Títìpa | Owó Àwọn Olùní Owó | Àwọn Àlàyé |
+|--|--|--|--|--|--|--|
+| 2020 – Oṣù kọkànlá 2024 | 80% | 7% | 5% | 8% (Owó ìtìlẹ́yìn Pàtàkì) | - | Owó ìdàgbàsókè àtilẹ̀wá (ZIP 1014) |
+| Oṣù kọkànlá 2024 – Oṣù kọkànlá 2025 | 80% | 0% | 0% | 8% (ZCG) | 12% (àpótí títìpa tí a sún síwájú) | NU6, ZIP 1015 |
+| Oṣù kọkànlá 2025 – 17 Oṣù Kejìlá 2026 | 80% | 0% | 0% | 8% (ZCG) | 12% (Owó Tí Àwọn Olùní Owó Ń Ṣàkóso) | NU6.1, ZIP 1016. A gbé gíga ìparí sí 6,132,390 nípasẹ̀ NU7. |
+| 17 Oṣù Kejìlá 2026 – halving kẹta | 80% | 0% | 0% | 8% (Àpótí Títìpa Owó fún Ìdàgbàsókè Ọjọ́ Iwájú àti Ààbò Òfin) | 12% (Owó Tí Àwọn Olùní Owó Ń Ṣàkóso) | NU8, ZIP 1018. Ìṣàn ZCG dópin; 8% wọ inú àpótí títìpa tuntun. |
 
-Awọn ZecHub Dashboard bi awọn ti isiyi iye ti ZEC ni Lockbox ati Coinholders owo [níhìn-ín ni](https://zechub.wiki/dashboard?tab=lockbox).
+## 5. Àwọn Ohun Èlò Tó Jọmọ́
+
+- Àlàyé ìnáwó òṣìṣẹ́ -> [Zcash àwòṣe ìnáwó NU6.1](https://z.cash/upgrade/nu6-1/)
+- ZIP 1015 (ìyípadà ìnáwó NU6) -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)
+- ZIP 1016 (àwòṣe àwọn olùní owó, tó ti ń ṣiṣẹ́ láti NU6.1) -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)
+- ZIP 1018 (ìyípadà ìnáwó NU8) -> [zips.z.cash/zip-1018](https://zips.z.cash/zip-1018)
+- Àwọn Àbá Ìmúdára Zcash -> [zips.z.cash](https://zips.z.cash)
+- Ojú-ọ̀nà Zcash Community Grants -> [zcashcommunitygrants.org](https://zcashcommunitygrants.org)
+
+## 6. Pẹpẹ Àfihàn Àpótí Títìpa
+
+Pẹpẹ Àfihàn ZecHub fi iye ZEC tó wà nínú Àpótí Títìpa àti owó àwọn Olùní Owó hàn [níbí](https://zechub.wiki/dashboard?tab=lockbox).

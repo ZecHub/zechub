@@ -8,7 +8,7 @@
 >
 > Ojúewé yìí ni a tọ́ sí gẹ́gẹ́ bí àkọsílẹ̀ ìtàn ìmúgbòòrò zcashd.
 
-Itọsọna fun deploying a zcashd Zcash kikun node (Electric Coin Co imuse) lilo awọn oniwe-ašẹ ti o ni agbara lati ṣe itọkasi ohun elo. [Àpótí Akash](https://console.akash.network). Eyi ni fidio ẹkọ ti o wa ni isalẹ. A le rii itọsọna jinlẹ diẹ sii ni isalẹ
+Itọsọna fún fífi zcashd Zcash Nódù Kíkún kan (Ìmúṣẹ Electric Coin Co) sílẹ̀ nípa lílo [Akash Console](https://console.akash.network). Fídíò ìkọ́ni kan wà ní ìsàlẹ̀. A tún lè rí ìtọ́sọ́nà tó ṣe àlàyé jinlẹ̀ sí i ní ìsàlẹ̀.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -24,7 +24,7 @@ Itọsọna fun deploying a zcashd Zcash kikun node (Electric Coin Co imuse) lil
 
 ## Ohun Tó O Ń Fi Sílò
 
-A ni kikun zcashd node ti yoo:
+Gẹ́gẹ́ bí a ti kọ ọ́ ní ìpilẹ̀ṣẹ̀, ìtọ́sọ́nà yìí gbé nódù zcashd kan kalẹ̀ tí yóò (èyí kò ṣiṣẹ́ mọ́, wo ìkìlọ̀ tó wà ní òkè):
 
 -> Ṣiṣẹpọ gbogbo blockchain Zcash (350GB+ fun mainnet, ~ 40GB fún testnet)
 
@@ -46,7 +46,7 @@ A ni kikun zcashd node ti yoo:
 
 -> àpò owó zcashd ti di èyí tí a fi rọ́pò rẹ̀. [Zallet](/using-zcash/zallet-quick-reference-guide)
 
--> Lo zcashd ti o ba nilo iṣẹ apamọwọ tabi awọn API RPC kan pato
+-> Fún iṣẹ́ Àpò Owó, lo [Zallet](/using-zcash/zallet-quick-reference-guide), àti fún RPC nódù, lo [Zebra](/guides/akash-network-zebra). Má ṣe gbé nódù zcashd tuntun sórí ẹ̀rọ.
 
 
 ### **Ohun pataki: Ṣíṣe àwòrán àwọn èbúté ní Akash**
@@ -508,7 +508,7 @@ Nígbà tí owó rẹ bá tán, Akash yóò pa ìmúṣẹ ọ̀rọ̀ náà tì
 
 ### Àwọn Owó Àfikún
 
-Àpótí Akash: [https://console.akash.network](https://console.akash.network)
+**Akash Console**: [https://console.akash.network](https://console.akash.network)
 
 Akash Docs: Ìtàn tí ó ṣe pàtàkì jùlọ nínú ìtàn náà. [https://akash.network/docs/](https://akash.network/docs/)
 

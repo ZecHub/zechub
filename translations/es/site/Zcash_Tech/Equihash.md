@@ -97,7 +97,7 @@ Otras reglas importantes para los mineros:
 
 - **Abril de 2016:** la publicación de Zcash Company, [¿Por qué Equihash?](https://zodl.com/why-equihash/), decía que consideraba improbable que aparecieran ASIC rentables «en un futuro previsible» y que podría volver a cambiar la prueba de trabajo si encontraba un fallo en Equihash.
 - **Noviembre de 2016:** el análisis [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) observó que Equihash requiere mucha memoria, pero no la requiere de forma secuencial, y previó que aparecería hardware de minado personalizado «si/cuando hubiera suficientes incentivos percibidos».
-- **Mayo de 2018:** Bitmain [anunció](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) el Antminer Z9 mini, un ASIC para Equihash, cuya entrega estaba prevista para junio. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) dijo que investigaría la resistencia a los ASIC y prepararía una ZIP si consideraba necesario hacerlo. Zcash Company [dijo](https://zodl.com/zcash-company-statement-on-asics/) que no adoptaba una postura técnica mientras enviaba Overwinter y Sapling, pero que consideraría una actualización que siguiera el proceso de ZIP.
+- **Mayo de 2018:** Bitmain [anunció](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) el Antminer Z9 mini, un ASIC para Equihash, cuya entrega estaba prevista para junio. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) dijo que investigaría la resistencia a los ASIC y prepararía una ZIP si consideraba necesario hacerlo. Zcash Company [dijo](https://zodl.com/zcash-company-statement-on-asics/) que no adoptaba una postura técnica mientras enviaba Overwinter y Sapling, pero que consideraría una actualización que siguiera el proceso de ZIP.
 - **Junio de 2018:** en Zcon0, Montreal, un panel de gobernanza comunitaria organizado por Zcash Foundation votó 45 a 19 en contra de dar prioridad a la resistencia a los ASIC y 38 a 26 a favor de investigar opciones a más largo plazo ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **El resultado:** no hubo cambios. La especificación actual del protocolo sigue fijando n = 200 y k = 9. Otras monedas que habían reutilizado los parámetros de Zcash tomaron sus propias decisiones: Bitcoin Gold, por ejemplo, [anunció en junio de 2018](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) que pasaría a Equihash con n = 144 y k = 5.
 
@@ -142,7 +142,7 @@ Otras reglas importantes para los mineros:
 
 **¿Puedo minar Zcash con una tarjeta gráfica?** Puedes ejecutar un solucionador en GPU, pero competirás con los ASIC en la misma red. Lee primero la [Zcash guía de minado](/using-zcash/zcash-mining-guide) y comprueba la rentabilidad.
 
-**¿Equihash afecta a mi privacidad?** No. La prueba de trabajo protege la producción de bloques. Lo que revela una transacción depende de los pools blindados y los tipos de dirección que utilice; consulta [Quién puede ver tu pago Zcash](/start-here/who-can-see-your-zcash-payment).
+**¿Equihash afecta a mi privacidad?** No. La prueba de trabajo protege la producción de bloques. Lo que revela una transacción depende de los pools blindados y los tipos de dirección que utilice; consulta [Quién puede ver tu pago Zcash (Zcash payment)](/start-here/who-can-see-your-zcash-payment).
 
 ## Pon a prueba tus conocimientos
 
@@ -177,7 +177,7 @@ Respuestas: (1) 512 posiciones de 21 bits cada una, y 512 × 21 bits = 1.344 byt
 
 [Bitmain presenta su último ASIC de criptomonedas, capaz de minar Zcash (CoinDesk, mayo de 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[El papel de Zcash Foundation en el debate sobre la resistencia de Zcash a los ASIC (mayo de 2018, archivado)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[El papel de Zcash Foundation en el debate sobre la resistencia de Zcash a los ASIC (mayo de 2018, archivado)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash Declaración de la empresa sobre los ASIC (mayo de 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

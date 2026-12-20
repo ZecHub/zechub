@@ -1,121 +1,69 @@
-# Zero to Zero Knowledge: Transazioni trasparenti vs schermate e indirizzi unificati
+# Zero to Zero Knowledge: Transazioni trasparenti e schermate e indirizzi unificati
 
-**Serie:** Zero to Zero Knowledge
+**Serie:** [Da zero alla conoscenza zero](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Se stai imparando a conoscere Zcash per la prima volta, scoprirai che sono disponibili due tipi di transazioni: **trasparenti** e **schermate**.  
+Zcash ha due tipi di transazioni, trasparenti e schermate, e un modo per combinarne gli indirizzi: l’indirizzo unificato. Questa pagina spiega la differenza, come viene creato un indirizzo unificato e cosa cercare in un portafoglio.
 
-Oggi le analizziamo e parliamo di una delle nuove funzionalità dell'ecosistema #Zcash, gli **indirizzi unificati**.
+## Transazioni trasparenti e schermate
 
----
+| | Trasparente | Schermata |
+|---|---|---|
+| Indirizzi | Indirizzi t (Base58Check) | Indirizzi per un pool schermato (Sapling, Orchard e i pool successivi) |
+| Cosa è pubblico | Mittente, destinatario e importo, come in Bitcoin | Nulla oltre alla prova che la transazione è valida |
+| Come funziona la privacy | Nessuna | Prove a conoscenza zero |
 
-## Transazioni trasparenti vs schermate
+Per «transazione schermata» si intende qualsiasi transazione i cui indirizzi appartengono a un pool schermato. Il trasferimento di valore tra pool può rivelare l’importo a un osservatore esterno, motivo per cui i saldi dei pool vengono monitorati (vedi [Il tornello](/zcash-tech/the-turnstile)).
 
-- Le **transazioni trasparenti** usano **t-addresses** (codificati in Base58). Tutto è pubblicamente visibile, proprio come in Bitcoin.  
-- Le **transazioni schermate** usano indirizzi codificati per le pool **Sapling** o **Orchard**. Queste nascondono mittente, destinatario e importo usando prove a conoscenza zero.
+## Tipi di indirizzo
 
-Per **transazione schermata** si intende qualsiasi transazione con indirizzi codificati per le pool Sapling/Orchard.
+| Tipo | Codifica | Note |
+|---|---|---|
+| Trasparente | Base58Check | Pubblico, come Bitcoin |
+| Sapling | Bech32 | Schermato |
+| Indirizzo unificato (UA) | Bech32m | Raggruppa più destinatari in un unico indirizzo |
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Ogni tipo è più lungo del precedente, quindi anche i codici QR diventano più grandi.
 
-Gli **indirizzi unificati (UA)** sono progettati per **unificare** le transazioni schermate o trasparenti in un unico indirizzo.
+## Come funziona un indirizzo unificato
 
----
+Un UA è un singolo indirizzo che contiene un destinatario per ogni pool supportato dal proprietario. Il portafoglio del mittente sceglie il destinatario migliore che può usare, quindi il mittente non deve scegliere un pool.
 
-## Tipi di indirizzo in Zcash
+Dietro le quinte (ZIP 316):
 
-Sono in uso 3 tipi di indirizzo:
+- Ogni destinatario è codificato come **typecode**, **lunghezza** e **dati dell’indirizzo**.
+- I typecode sono: `0x00` trasparente (P2PKH), `0x01` trasparente (P2SH), `0x02` Sapling, `0x03` Orchard.
+- I destinatari vengono uniti e poi codificati con Bech32m.
+- Un UA deve contenere almeno un destinatario schermato, quindi la privacy è sempre disponibile. Gli indirizzi Sprout non possono far parte di un UA.
 
-1. **(T) Trasparente** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Indirizzo unificato** – Bech32m  
+Specifiche complete: [ZIP 316: Indirizzi unificati](https://zips.z.cash/zip-0316). Vedi anche [Indirizzi unificati](/zcash-tech/unified-addresses).
 
-Il numero di caratteri, e quindi la dimensione del codice QR, aumenta con ciascun tipo.
+## Perché gli indirizzi unificati sono importanti
 
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Più semplici per gli exchange e gli esercenti.** Un solo indirizzo può ricevere depositi schermati in modo sicuro, senza flussi separati per ogni pool.
+- **Pronti per il futuro.** È possibile aggiungere nuovi pool come nuovi destinatari senza compromettere i portafogli esistenti o rendere non validi gli indirizzi già in uso.
+- **Schermati per impostazione predefinita.** Poiché ogni UA contiene un destinatario schermato, usarne uno sposta il valore verso i pool schermati.
 
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard e le Actions
 
----
+Il pool Orchard ha introdotto le **Actions**. Un’Action unisce in un unico impegno di valore ciò che Sapling gestiva come uno Spend e un Output separati. Ne derivano due vantaggi:
 
-## Come funzionano gli indirizzi unificati
+- Tutte le Actions di una transazione condividono un **unico anchor**, riducendo la fuga di metadati.
+- La struttura unificata consente di ottimizzare il sistema di prove Halo 2.
 
-Gli indirizzi e le chiavi sono codificati come una sequenza di byte (**codifica raw**).  
-Una **codifica del destinatario** include tutte le informazioni necessarie per trasferire un asset usando un protocollo specifico.
+Daira-Emma Hopwood spiega le posizioni degli Anchor in [Spiegare la sicurezza di Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-La codifica raw di un indirizzo unificato è una combinazione delle codifiche (typecode, lunghezza, indirizzo) dei destinatari:
+Dall’aggiornamento NU6.3, il pool Orchard è chiuso ai nuovi flussi in entrata e i portafogli possono spostare fondi nel pool Ironwood. Per conoscere lo stato di ciascun pool, vedi [Pool schermati](/using-zcash/shielded-pools).
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Trasparente: `0x01`  
+## Bilancio di valore e privacy
 
-**Importante**: ogni UA deve contenere **almeno un indirizzo di pagamento schermato**. (Gli indirizzi Sprout non sono più supportati dopo l'aggiornamento Canopy.)
+In alcuni casi, come una transazione tra pool, l’importo può essere visibile a un osservatore esterno. Ogni pool ha un bilancio di valore, basato su impegni omomorfici, che dimostra il valore totale nel pool e impedisce la contraffazione. Vedi [ZIP 209: Vietare i saldi fuori intervallo del pool di valore della catena](https://zips.z.cash/zip-0209).
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## Scelta di un portafoglio
 
-Specifica completa: **[ZIP-316: Indirizzi unificati](https://zips.z.cash/zip-0316)**
+Preferisci un portafoglio mantenuto che mostri cosa rivelerà una transazione prima che tu la invii. Il confronto tra portafogli nella pagina [Portafogli](/wallets) indica quali portafogli sono mantenuti e quali supportano i pool più recenti. I portafogli che non sono più mantenuti non possono seguire gli aggiornamenti della rete e non dovrebbero essere usati per nuovi fondi.
 
----
+## Approfondimenti
 
-## Vantaggi degli indirizzi unificati
-
-- **Più semplici per gli exchange** - Ora possono supportare depositi e prelievi schermati in modo più sicuro.  
-- **A prova di futuro** - È possibile aggiungere nuove pool schermate senza compromettere i portafogli.  
-- **Schermati per impostazione predefinita** - Ogni UA contiene almeno un indirizzo schermato, quindi la privacy è sempre disponibile.
-
-Si tratta di un cambiamento fondamentale che sta già aiutando una maggiore quantità di ZEC a passare nella pool schermata.
-
----
-
-## Transazioni e azioni Orchard
-
-Orchard ha introdotto un nuovo concetto chiamato **azioni**:
-
-- Riducono la fuoriuscita di metadati usando un **singolo anchor** per tutte le azioni in una transazione.  
-- Uniscono i campi di Spend + Output (V4) in un singolo commitment di valore.  
-- Questo consente ottimizzazioni delle prestazioni del sistema di prove Halo2.
-
-Daira spiega le posizioni degli anchor (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-## Bilancio del valore e privacy
-
-In alcuni casi, ad esempio nelle transazioni tra pool, gli importi possono essere visibili a un osservatore esterno. Tuttavia, `valueBalanceSapling` e `valueBalanceOrchard` usano **commitment omomorfici** per dimostrare il totale di ZEC nelle pool schermate e prevenire la contraffazione.
-
-Leggi di più: [ZIP 209: Vietare i bilanci del valore della pool chain fuori intervallo](https://zips.z.cash/zip-0209)
-
----
-
-## Anteprima di ciò che rivela una transazione
-
-Quando è stato scritto questo thread, il team allora ECC (ora ZODL, l'Open Development Lab Zcash, il cui portafoglio Zashi ora è Zodl) aveva pianificato nuovi metodi RPC `zcashd` che avrebbero consentito agli utenti di visualizzare l'anteprima di una transazione proposta e accettarla o rifiutarla in base alle sue caratteristiche di privacy. In pratica, `zcashd` ha ottenuto un argomento `privacyPolicy` su [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), che rifiuta qualsiasi invio che rivelerebbe più di quanto consentito dalla policy (l'impostazione predefinita è `FullPrivacy`). `zcashd` stesso ha raggiunto la sua [fine del ciclo di vita](https://zcash.github.io/zcash/user/end-of-life.html) il 18 luglio 2026 e non è più in esecuzione.
-
-Il portafoglio che lo sostituisce, [Zallet](https://github.com/zcash/zallet) (in beta), mantiene gli stessi valori di policy. Il suo riferimento RPC [](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) descrive inoltre `pczt_create`, che crea una transazione e segnala la policy di privacy minima necessaria, e `pczt_sign`, che firma soltanto dopo che il chiamante ha riconosciuto tale policy. Insieme offrono il flusso di anteprima e successiva accettazione descritto nel thread.
-
----
-
-## Raccomandazione
-
-Questo thread indicava originariamente **YWallet**, per il piano di transazione mostrato prima dell'invio. YWallet non è più mantenuto e non verrà aggiornato per Ironwood, quindi non può più seguire la chain. Scegli invece un portafoglio mantenuto dalla pagina [Portafogli](https://zechub.wiki/wallets) e preferiscine uno che ti dica cosa rivelerà una transazione prima che venga inviata.
-
-Ottimo articolo sulla privacy delle transazioni: https://medium.com/@hanh.huynh/
-
----
-
-**Thread originale di ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Questa pagina è stata compilata dal thread originale di Zero to Zero Knowledge per il wiki di ZecHub.*
+- [Indirizzi unificati](/zcash-tech/unified-addresses)
+- [Pool schermati](/using-zcash/shielded-pools)
+- [Da zero a conoscenza zero](/zero-to-zero-knowledge/zero-to-zero-knowledge): la serie completa

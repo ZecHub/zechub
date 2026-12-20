@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://github.com/firoorg/FiroDEX-Desktop
 - الوصف: تطبيق سطح مكتب للمبادلات الذرية. لم يعد قيد الصيانة: أرشف Firo مستودع FiroDEX-Desktop، وكان آخر إصدار له 0.8.2-beta (فبراير 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - الموقع الإلكتروني: https://ff.io
 - الوصف: تبادل فوري وآلي بالكامل للعملات المشفرة باستخدام Lightning Network.
@@ -150,3 +150,12 @@ ___
 
 - الموقع الإلكتروني: https://ghostswap.io/zcash-exchange/
 - الوصف: أجرِ مبادلة ZEC بـ 1,600+ من العملات، بما فيها BTC وETH وUSDT وXMR. لا تحتاج إلى حساب أو بريد إلكتروني أو رفع هوية لبدء المبادلة، وتصل العملات مباشرةً إلى محفظتك. تتوفر مرآة onion لـ Tor.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Website: https://zcashswap.app/
+- Description: بادل أكثر من 600 عملة على أكثر من 60 شبكة، مثل BTC وETH وSOL وUSDT وUSDC وXMR، إلى ZEC أو من ZEC، من دون KYC أو حساب. أرسل من أي محفظة إلى عنوان إيداع لمرة واحدة؛ تصل ZEC إلى عنوانك الشفاف (transparent) (t1)، عادةً خلال 1 إلى 20 دقيقة. ويمكن لوكلاء الذكاء الاصطناعي إجراء المبادلات نفسها عبر خادم MCP الخاص به.

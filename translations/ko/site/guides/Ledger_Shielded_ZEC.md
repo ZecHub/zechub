@@ -10,7 +10,7 @@
 
 * 2026년 9월 23일부터 Ledger Wallet Desktop에서 거래정보 보호 ZEC를 지원합니다. Zcash 계정 하나에 투명 잔액과 Ironwood 거래정보 보호 구역의 비공개 잔액이 있습니다.
 * 현재는 데스크톱에서만 사용할 수 있습니다. 모바일 지원은 “곧 제공될 예정”이라고 안내되어 있습니다.
-* Nano S Plus, Nano X, Stax 또는 Flex(기존 Nano S 제외), Ledger Wallet Desktop 4.21 이상, 최신 Zcash 앱이 필요합니다.
+* Nano S Plus, Nano X, Stax 또는 Flex(기존 Nano S 제외), 최신 Ledger Wallet Desktop(버전 4.25.0 이상), Zcash 앱 3.12.0 이상이 필요합니다. NU7(2026년 11월 6일)부터 이전 버전은 Zcash 거래에 서명할 수 없으며, 3.12.0 이전 앱 버전은 NU8 브랜치 ID를 허용하지 않습니다(NU8은 2026년 12월 17일 블록 3,685,000에서 활성화됩니다).
 * **거래정보 보호 활성화**를 한 번 클릭하면 Ledger에서 viewing key를 내보내 데스크톱 앱이 비공개 자금을 찾을 수 있습니다. spending key는 기기 밖으로 나가지 않습니다.
 * 가능하면 비공개 주소(u1...)로 받으세요. 투명 잔액에서 비공개 잔액으로 ZEC를 옮길 수도 있지만, 이 경우 두 잔액의 연결 관계가 드러납니다.
 * 보낼 때마다 Ledger 화면에서 내용을 검토하고 서명합니다. 해당 화면에서 주소의 각 문자를 하나씩 확인하세요.
@@ -31,10 +31,10 @@ Ledger는 spending key를 하드웨어 기기에 보관합니다. 비공개 잔�
 
 ## 준비 사항
 
-- Zcash 앱을 실행할 수 있는 Ledger 기기: Nano S Plus, Nano X, Stax 또는 Flex. 현재 Zcash 앱은 기존 Nano S용으로 제작되지 않았습니다.
-- Ledger Wallet Desktop 4.21 이상. [ledger.com](https://www.ledger.com)에서만 다운로드하세요. 이 가이드에서는 버전 4.24.0을 사용했습니다.
-- Ledger에 설치된 최신 Zcash 앱(이 가이드 작성 당시 버전 3.9.4).
-- 테스트에 사용할 소량의 ZEC. 아래 단계는 모두 메인넷에서 0.001 ZEC로 진행했습니다. 각 거래에는 소액의 네트워크 수수료가 듭니다(테스트에서는 0.00015 ZEC).
+- Ledger 기기에서 Zcash 앱을 실행해야 합니다. 지원 기기는 Nano S Plus, Nano X, Stax 또는 Flex입니다. 현재 Zcash 앱은 기존 Nano S용으로 제작되지 않았습니다.
+- 최신 Ledger Wallet Desktop(4.25.0 이상)이 필요하며, [ledger.com](https://www.ledger.com)에서만 다운로드하세요. 거래정보 보호 ZEC 기능은 4.21에 추가되었지만, NU7의 합의 브랜치 ID([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671))에 따라 서명하는 첫 릴리스는 4.25.0입니다. NU7는 2026년 11월 6일 블록 3,543,405에서 활성화되었습니다. NU8 브랜치 ID를 지원하는 Zcash 서명기([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md))가 포함된 첫 릴리스는 4.33.0입니다. Ledger는 NU8용 Desktop 최소 버전을 발표하지 않았으므로 최신 릴리스로 업데이트하세요. 이 가이드의 스크린샷은 4.24.0으로 촬영했습니다.
+- Ledger에 Zcash 앱 3.12.0 이상이 필요합니다. 3.10.0은 NU7의 합의 브랜치 ID를 처음으로 지원한 버전이며, 3.12.0은 NU8의 브랜치 ID를 처음으로 지원한 버전입니다([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). 이 가이드는 3.9.4로 작성했습니다.
+- 테스트에 사용할 소량의 ZEC이 필요합니다. 아래 단계는 모두 메인넷에서 0.001 ZEC로 진행했습니다. 각 거래에는 소액의 네트워크 수수료가 듭니다(테스트에서는 0.00015 ZEC).
 - 24단어 복구 문구는 종이에 보관하세요. 컴퓨터에 입력하거나 다른 사람과 공유하지 마세요.
 
 ## 단계별 가이드(Ledger Wallet Desktop)
@@ -96,7 +96,7 @@ Ledger는 spending key를 하드웨어 기기에 보관합니다. 비공개 잔�
 - Ledger의 거래정보 보호 ZEC는 현재 데스크톱에서만 사용할 수 있습니다(2026년 10월 15일 확인).
 - Ledger Wallet의 비공개 잔액은 Ironwood 거래정보 보호 구역을 사용합니다.
 - Ledger에 따르면 세무 자문가와 거래 내역에 대한 읽기 전용 접근 권한을 공유할 수 있습니다. viewing key가 있으면 누구나 거래정보 보호 거래 내역을 볼 수 있으므로, 의도한 경우에만 공유하세요.
-- 이 가이드의 기기 화면은 Ledger의 Speculos 에뮬레이터(Nano S Plus)에서 Zcash 앱 3.9.4를 실행해 캡처했습니다. Zcash 메인넷에서 Ledger Wallet Desktop 4.24.0에 연결했습니다. 실제 Ledger에서도 같은 앱이 실행되며 화면도 동일하게 표시됩니다.
+- 이 가이드의 기기 화면은 Ledger의 Speculos 에뮬레이터(Nano S Plus)에서 Zcash 앱 3.9.4를 실행해 캡처했습니다. Zcash 메인넷에서 Ledger Wallet Desktop 4.24.0에 연결했습니다. 실제 Ledger에서도 같은 앱이 실행되며 화면도 동일하게 표시됩니다. 두 버전 모두 NU7보다 이전 버전이므로 Preparation에 나열된 버전을 설치하세요.
 
 ## 추가 도움말
 

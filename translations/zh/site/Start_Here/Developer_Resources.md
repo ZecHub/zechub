@@ -15,7 +15,7 @@
 |:--|:--|:--|
 | 全节点 | Zebra 或 Zakura | [The Zebra Book](https://zebra.zfnd.org/)、[zakura.com](https://zakura.com/) |
 | 全节点钱包 | Zallet（测试版） | [The Zallet Book](https://zcash.github.io/zallet/) |
-| 轻钱包服务器 | Zaino 或 lightwalletd | [Zaino](https://github.com/zingolabs/zaino)、[lightwalletd](https://github.com/zcash/lightwalletd) |
+| 轻钱包服务器 | 多种选择 | [轻钱包页面](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | 钱包库 | librustzcash crates | [librustzcash](https://github.com/zcash/librustzcash) |
 | 移动端 | Android 和 iOS SDK | [Android](https://github.com/zcash/zcash-android-wallet-sdk)、[iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | 规范 | 协议规范和 ZIP | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ zcashd 将钱包与节点捆绑在一起。该钱包已不复存在，[Zallet](h
 
 ## 测试网
 
-测试网是一条使用无价值代币（称为 TAZ）的独立链。Zebra 和 Zakura 都可以在其上运行，[测试网指南](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html)涵盖了节点配置。
+测试网是一条使用无价值代币（称为 TAZ）的独立链。Zebra 和 Zakura 都可以在其上运行，[测试网指南](https://zechub.wiki/using-zcash/testnet)涵盖了节点配置。
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) 是一个可用的测试网区块浏览器，主网对应版本在 [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/)。
+[testnet.zecblock.com](https://testnet.zecblock.com/) 是一个可用的测试网区块浏览器，由 ZecBlock（前身为 CipherScan）提供，主网对应版本位于 [zecblock.com](https://zecblock.com/)。其测试网 [REST API](https://api.testnet.cipherscan.app/api/blocks) 和 lightwalletd端点（`lightwalletd.testnet.cipherscan.app:443`）列在 [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) 中。
 
-获取 TAZ 是比较棘手的部分，因为旧文档中链接的水龙头已停止响应。[zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) 是一个社区运营的水龙头，运行"自己的节点、钱包和矿工"，支付"隐蔽 z2z 小额发放"，并使用"浏览器工作量证明而非验证码供应商"来限制请求。它在 MIT 许可证下开源。如果不可用，请在 Zcash R&D Discord 中询问，这也是 Zcash 文档本身建议的做法。
-
-## 通用文档
-
-[Zcash 文档](https://zcash.readthedocs.io/en/latest/)仍然是最广泛的单一来源，涵盖协议概念、集成和挖矿。请谨慎阅读。它是针对 zcashd 版本化的，因此其中部分描述的是不再运行的节点，而协议和轻客户端部分仍然有用。其中的 [Zcash 钱包应用威胁模型](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html)在设计任何涉及用户隐私的东西之前值得阅读。
-
-如果您是区块链新手，[Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) 是共享基础知识的通常推荐，可以免费完整阅读。它不涵盖隐蔽交易。
+获取 TAZ 的方法请参阅我们的水龙头页面：[此处](https://zechub.wiki/using-zcash/faucets)
 
 ## 开发者提到的其他工具
 
 [Arti](https://docs.rs/arti/latest/arti/) 是 Tor 的 Rust 实现，被 zcash_client_backend 用于路由钱包流量。[Tailscale](https://github.com/tailscale/tailscale) 用于连接您自己运行的节点。[warp2](https://github.com/hhanh00/warp2) 是 Hanh 的快速同步实现，但自 2023 年以来未更新。
 
 如果您使用 AI 编程代理 [AI coding agent] 进行开发，[Zcash Agent Skills](/guides/zcash-agent-skills)涵盖了 Zcash Labs 的 zcash-skills：代理在编写代码前会阅读有关当前技术栈 [current stack]（Zakura、Ironwood、轻客户端 [light clients]、zcash.js）的说明。请根据网络升级 [network upgrade] 页面核对其验证日期。
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) 有 ZIP 320 个 TEX 地址测试向量，包括解析器容易出错的无效输入，并附有参考编解码器（MIT）。
 
 ## 社区和活动
 
@@ -106,4 +102,4 @@ zcashd 将钱包与节点捆绑在一起。该钱包已不复存在，[Zallet](h
 
 如果您有资源要添加，或发现这里有过时的内容，请提交 issue 或 pull request。团队并不总是有能力保持所有内容最新，标记您遇到的问题有助于引导指南的更新。
 
-**最后更新：** 2026 年 8 月
+**最后更新：**2026 年 12 月

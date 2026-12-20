@@ -1,140 +1,76 @@
-# <img src="/content-images/people-community-add-svgrepo-com-3c6ac75333.svg" width="24" height="24" alt="Journalist icon"/>  Gerencie um tesouro comunitário privado com Zcash
+# Administre uma tesouraria comunitária privada com Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Intermediário - 7 min
-</span>
+<span>Intermediário - 7 min</span>
 
-## Resumo
+Guarde e gaste fundos compartilhados sem divulgar seu saldo, seu histórico de gastos ou quem faz parte da equipe. Este guia é para DAOs, programas de subsídios, equipes de código aberto e outros grupos que administram dinheiro em conjunto.
 
-- Use endereços blindados para guardar fundos compartilhados
-- Limite a visibilidade de saldos e transações
-- Separe as funções operacionais da identidade pública
-- Use memorandos para a prestação de contas interna
+## Por que uma tesouraria pública é um risco
 
-<br/>
+Em uma blockchain transparente, qualquer pessoa pode consultar o saldo de uma tesouraria, cada pagamento que ela faz e, muitas vezes, as pessoas por trás dela. Isso atrai ataques aos fundos, pressiona decisões que deveriam ser tomadas internamente e revela sua estratégia a qualquer pessoa que esteja observando.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Para quem é isto?
+Uma tesouraria protegida mantém o saldo, os pagamentos e as contrapartes privados, enquanto os membros ainda podem cobrar responsabilidade do grupo por meio de registros que vocês escolhem compartilhar.
 
-- DAOs e comunidades
-- Programas de subsídios
-- Equipes de código aberto
-- Coletivos cripto
-  
+## O que você precisa
 
-<br/>
+- Uma carteira compatível com Zcash protegido, de preferência com assinatura por limiar ou multisig, para que nenhuma pessoa controle os fundos sozinha. Consulte [diretório de carteiras](/wallets).
+- Regras internas claras sobre quem pode solicitar, aprovar e enviar pagamentos.
+- Um local compartilhado para os registros da tesouraria, como uma planilha mantida pelo grupo.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> O problema
+## Como configurar
 
-Fundos comunitários em blockchains públicas expõem:
-- O saldo total do tesouro
-- O histórico de gastos
-- As identidades dos colaboradores
+### Etapa 1: Decida quem controla os fundos
 
-Isso gera riscos:
-- Os fundos se tornam alvo
-- Conflitos internos causados pela pressão da transparência
-- Perda de privacidade estratégica
+Uma única pessoa com a única chave é um ponto único de falha, tanto em caso de perda quanto de pressão. Para fundos compartilhados, prefira uma carteira que permita que várias pessoas aprovem um pagamento, como carteiras com suporte a multisig FROST. Se começar com uma única pessoa como tesoureira, registre isso e planeje passar para o controle compartilhado.
 
-<br/>
+### Etapa 2: Crie o endereço da tesouraria
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Por que Zcash?
+Crie uma carteira dedicada e gere um endereço unificado com um receptor protegido. Armazene a frase de recuperação offline e certifique-se de que pelo menos 2 membros de confiança saibam onde ela está.
 
-O Zcash permite que as comunidades:
-- Guardem fundos de forma privada
-- Executem transações sem expor detalhes
-- Mantenham a prestação de contas interna sem exposição pública
-
-<br/>
-
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> O que você precisa
-
-- Uma carteira Zcash (ou várias carteiras para separar as funções)
-- Processos internos claros para gerenciar os fundos
-- Opcional: documentação compartilhada para acompanhamento
-
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guia passo a passo
-
-### Passo 1: Crie um endereço blindado para o tesouro
-
-- Gere um **z-address** para o tesouro
-- Ele se torna a conta principal onde os fundos ficam guardados
-
-
-### Passo 2: Defina as funções
+### Etapa 3: Defina as funções
 
 Separe as responsabilidades:
-- Tesoureiro (controla os fundos)
-- Colaboradores (solicitam gastos)
-- Revisores (aprovam internamente)
 
-Evite vincular essas funções a identidades públicas.
+- **Tesoureiro:** controla os fundos e envia os pagamentos aprovados
+- **Contribuidores:** solicitam gastos
+- **Revisores:** aprovam solicitações dentro do grupo
 
+Associe essas funções a pseudônimos ou nomes internos, não a identidades públicas.
 
+### Etapa 4: Receba fundos de forma privada
 
-### Passo 3: Receba fundos de forma privada
+Publique o endereço protegido e peça aos contribuidores que enviem fundos de carteiras protegidas. Um contribuidor que envia de um endereço transparente expõe o próprio lado do pagamento.
 
-- Aceite contribuições pelo endereço blindado
-- Incentive os colaboradores a enviar a partir de carteiras blindadas
+### Etapa 5: Registre internamente cada movimentação
 
+Use memorandos e um registro fora da cadeia em conjunto. Um memorando como Subsídio #12 - Pagamento de desenvolvedor vincula cada pagamento a uma decisão. Concilie a carteira com seu registro todo mês.
 
+### Etapa 6: Pague de forma privada
 
-### Passo 4: Acompanhe as transações internamente
+Após a aprovação de um pagamento, envie-o do saldo protegido para o endereço protegido do destinatário. Não anuncie valores nem destinatários em canais públicos.
 
-Use:
-- Memorandos da carteira
-- Registros off-chain (por exemplo, documentos compartilhados)
+### Etapa 7: Preste contas aos membros sem expor a tesouraria
 
-Exemplo de memorando: 
- - Subsídio nº 12 - Pagamento ao desenvolvedor
+Compartilhe resumos periódicos de receitas e despesas. Se os membros ou auditores precisarem verificar os valores, forneça a eles um [chave de visualização](/zcash-tech/viewing-keys), que mostra a atividade, mas não pode gastar fundos.
 
+## Erros comuns a evitar
 
+- **Usar um endereço transparente para a tesouraria.** O saldo e o histórico se tornam públicos.
+- **Publicar o saldo ou o endereço junto ao nome de um membro da equipe.** Isso vincula a tesouraria a pessoas específicas.
+- **Dar a única chave a uma pessoa.** Uma perda, pressão ou disputa pode bloquear os fundos.
+- **Não manter um registro interno.** Privado não significa sem registro.
 
-### Passo 5: Execute pagamentos de forma privada
+## Relacionado
 
-- Envie fundos por meio de transações blindadas (z → z)
-- Evite expor publicamente a identidade dos destinatários
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Erros comuns a evitar
-
-- Usar endereços transparentes para o tesouro  
-- Publicar os saldos da carteira  
-- Não acompanhar as transações internamente  
-- Vincular o endereço do tesouro a pessoas identificáveis  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Sua comunidade pode:
-- Gerenciar fundos com segurança
-- Proteger colaboradores e destinatários
-- Operar sem expor sua estratégia financeira
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Relacionados
-
-- [Quem pode ver o seu pagamento em Zcash](/start-here/who-can-see-your-zcash-payment)
+- [Quem pode ver seu pagamento em Zcash](/start-here/who-can-see-your-zcash-payment)
 - [Envie dinheiro sem vincular sua identidade](/zcash-use-cases/send-money-without-linking-identity)
- 
+- [Mantendo registros com ZEC protegido](/zcash-use-cases/keeping-records-with-shielded-zec)
 
-<br/>
+## Progresso
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progresso
+**Etapa 5 de 8**
 
-**Passo 5 de 6**
+Você entende como administrar fundos compartilhados de forma privada.
 
-Você entende como gerenciar fundos compartilhados de forma privada.
+## Próxima etapa
 
- <br/>
-
-## Próximo passo
-
-- [Configuração de privacidade para jornalistas](/zcash-use-cases/journalist-privacy-setup)
+- [Aceite doações privadas como uma organização sem fins lucrativos dos EUA](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)

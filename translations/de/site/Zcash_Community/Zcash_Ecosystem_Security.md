@@ -14,7 +14,7 @@ Die Rolle der Leitung der Zcash-Ökosystem-Sicherheit wurde durch einen ZCG-Zusc
 
 ## ZCG-Initiative für Sicherheits- und Schwachstellenoffenlegung
 
-Die [ZCG-Initiative für Sicherheits- und Schwachstellenoffenlegung](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) bietet einen Rahmen für die koordinierte Offenlegung von Sicherheitslücken im gesamten Zcash-Ökosystem.
+Die [ZCG-Initiative für Sicherheits- und Schwachstellenoffenlegung](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) wurde am 26. Mai 2026 zusammen mit ihrem Prämienprogramm für Schwachstellen geschlossen. Vor der Schließung eingereichte Meldungen unterliegen weiterhin den ursprünglichen Bedingungen. Das Verfahren zur verantwortungsvollen Offenlegung bleibt für in gutem Glauben eingereichte Meldungen zu Schwachstellen über die entsprechenden privaten Kanäle offen. Weitere Informationen finden Sie in der [ZCGSchließungsmitteilung von](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855).
 
 ## Aktuelle Sicherheitsupdates (2026)
 

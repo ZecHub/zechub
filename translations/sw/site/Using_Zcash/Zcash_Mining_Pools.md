@@ -85,13 +85,13 @@ Kila mchimbaji hutuma vipande vidogo vya kazi iliyokamilika vinavyoitwa hisa kwe
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Nembo ya Antpool" width="200" height="100"/>
 </a>
 
-- Tovuti: [Antpool](https://v3.antpool.com/home)
+- Tovuti: [AntPool](https://v3.antpool.com/home)
 - Malipo ya Faragha: Hapana
 - Aina ya Bwawa: Malipo kwa Kila Hisa
 - Ada ya bwawa: 3%
@@ -161,6 +161,16 @@ Kila mchimbaji hutuma vipande vidogo vya kazi iliyokamilika vinavyoitwa hisa kwe
 - Aina ya Bwawa: Malipo kwa Hisa N za Mwisho (PPLNS)
 - Ada ya Bwawa: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Nembo" width="200" height="100"/>
+</a>
+
+- Tovuti: [MineZec](https://minezec.org/)
+- Malipo ya Faragha: Huorodhesha mabwawa yanayounga mkono malipo ya faragha, Anwani Zilizounganishwa (Unified Addresses, u1), na zawadi za coinbase za faragha
+- Aina ya Bwawa: Orodha ya Mabwawa ya Uchimbaji / Rasilimali Huru ya Kielimu
+- Ada ya Bwawa: 0% - 3%
 
 ---
 

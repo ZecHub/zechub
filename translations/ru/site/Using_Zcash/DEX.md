@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Сайт: https://github.com/firoorg/FiroDEX-Desktop
 - Описание: Десктопное приложение для атомарных свопов. Больше не поддерживается: Firo архивировал репозиторий FiroDEX-Desktop, последняя версия — 0.8.2-beta (февраль 2025 года).
@@ -117,13 +117,22 @@ ___
 
 
 - Сайт: https://zcashto.cash/
-- Описание: Некастодиальный вывод ZEC в фиатные деньги через Peer. Отправляйте экранированные ZEC и получайте выплаты в повседневных платёжных приложениях, таких как Venmo, Cash App, Revolut, Zelle, Chime и Monzo, в более чем 100 регионах. Учётная запись на CEX не требуется; эскроу завершается после подтверждения фиатного платежа.
+- Описание: Некастодиальный вывод ZEC в фиатные деньги через Peer. Отправляйте защищённые ZEC и получайте выплаты в повседневных платёжных приложениях, таких как Venmo, Cash App, Revolut, Zelle, Chime и Monzo, в более чем 100 регионах. Учётная запись на CEX не требуется; эскроу завершается после подтверждения фиатного платежа.
+
+___
+
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Веб-сайт: https://swap.shieldz.cash/swap/btc-to-zec
+- Описание: Некастодиальные межблокчейновые свопы в ZEC и обратно. Для каждого предложения параллельно запрашиваются NEAR Intents и Maya Protocol, а все маршруты показываются до отправки. Аккаунт не нужен; комиссия 0,15% указана в предложении. ZEC поступает на прозрачный (t1, t3 или tex1) адрес, поэтому после этого защитите его в собственном кошельке.
 
 ___
 
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Веб-сайт: https://unpair.xyz
 - Описание: Обменивайте любой актив на другой через защищённый пул Zcash. Выберите, кто будет хранить ZEC между двумя переходами: одноразовый кошелёк в вашем браузере, сервер Unpair или ваш собственный кошелёк Zcash. Без аккаунта. Открытый исходный код.
