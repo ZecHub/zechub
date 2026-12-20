@@ -150,3 +150,12 @@ ___
 
 - Nudzɔdzɔƒe si le Internet dzi: https://ghostswap.io/zcash-exchange/
 - Ɖeɖeŋugbe: Ɖɔli ZEC kple ga siwo sɔ wu 1,600+, siwo dome BTC, ETH, USDT kple XMR le. Be nàte ŋu aɖɔli ɖɔli la, akawunt, email alo ID agbalẽ ɖeɖe ɖa mehia o, eye ga la doa yi wò ŋutɔ wò gakotoku me. Tor onion mirror li.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Website: https://zcashswap.app/
+- Nɔŋlɔɖi: Trɔ ɖɔli 600+ coins le ɖoɖonu 60+ dzi, abe BTC, ETH, SOL, USDT, USDC kple XMR ene, yi ZEC alo tso ZEC, kple No KYC eye account mele o. Dɔ ga tso gakotoku ɖe gaɖoƒe ƒe dzesi si wòazã zi ɖeka; ZEC ava ɖe wò ŋutɔ t1 gaɖoƒe ƒe dzesi si nuwo ƒe ʋuʋuɖi le, eye le ɣeyiɣi 1 va 20 minutes me zi geɖe. AI agents ate ŋu awɔ ɖɔli ɖɔli mawo siaa to eƒe MCP server dzi.

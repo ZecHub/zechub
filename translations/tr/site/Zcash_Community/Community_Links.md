@@ -65,7 +65,7 @@ Zcash, X'te dünya çapında aktif bir varlığa sahiptir. Takip edilecek öneml
 - [Zcash Arabia](https://x.com/ZcashArabia) - Arapça konuşan topluluk
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Nijerya topluluğu
 - [ruZcash](https://x.com/ruZCASH) - Rusça konuşan Zcash topluluğu
-- [Zcash Korea](https://x.com/zcash_korea) - Kore topluluğu
+- [Zcash Korea](https://x.com/zcashkorea) - Kore topluluğu
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Güney Afrika ve Doğu Afrika
 - [genzcash](https://x.com/genzcash) - Gençlere odaklanan Zcash topluluğu
 

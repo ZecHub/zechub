@@ -14,7 +14,7 @@ A função de Líder de segurança do ecossistema Zcash foi criada por meio de u
 
 ## Iniciativa de segurança e divulgação de vulnerabilidades do ZCG
 
-A [Iniciativa de segurança e divulgação de vulnerabilidades do ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) oferece uma estrutura para a divulgação coordenada de vulnerabilidades de segurança em todo o ecossistema Zcash.
+A [ZCG Iniciativa de segurança e divulgação de vulnerabilidades](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) foi encerrada em 26 de mai de 2026, juntamente com seu programa de recompensas por vulnerabilidades. Os relatos enviados antes do encerramento continuam sujeitos aos termos originais. O processo de divulgação responsável continua aberto para relatos de vulnerabilidades enviados de boa-fé pelos canais privados apropriados. Consulte o [ZCGanúncio de encerramento](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) para mais detalhes.
 
 ## Atualizações de segurança recentes (2026)
 

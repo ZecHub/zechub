@@ -16,7 +16,7 @@ Los archivos en IPFS se direccionan mediante el *direccionamiento por contenido 
 
 IPFS almacena el contenido como bloques [blocks] identificados mediante CID. Al añadir un archivo, este se almacena en tu nodo [node]; no se copia automáticamente a otros nodos. Mantén en línea una copia accesible, o configura un anclaje remoto [remote pinning], para que otros lectores puedan recuperarlo. Consulta [persistencia de IPFS](https://docs.ipfs.tech/concepts/persistence/).
 
-Lee [Una introducción a IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Lee [Una introducción a IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Lee [Una introducción a IPFS](https://blog.infura.io/post/an-introduction-to-ip
 
 Para este ejemplo, estamos creando un sitio web sencillo. 
 
-[Sitio de ejemplo](https://squirrel.surf)
+[Sitio de ejemplo](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Paso 1:** Si no estás familiarizado con el diseño web, escribe el contenido principal de tu sitio web, incluido el título, el cuerpo principal del texto, enlaces a otras páginas/sitios y pies de página.
@@ -88,7 +88,7 @@ En nuestro caso, el CID = «QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3»
 
 ## IPNS 
 
-Interplanetary Naming System (IPNS) te permite actualizar los CID de IPFS asociados con tu sitio web y seguir ofreciendo un enlace estático. Se proporciona como una clave. 
+InterPlanetary Naming System (IPNS) te permite actualizar los CID de IPFS asociados con tu sitio web y seguir ofreciendo un enlace estático. Se proporciona como una clave.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ Tras la propagación del DNS, prueba `https://ipfs.io/ipns/example.com/`. Servir
 
 [Documentación de IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[Documentación de enlaces DNS](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

@@ -150,3 +150,12 @@ ___
 
 - Webseite: https://ghostswap.io/zcash-exchange/
 - Beschreibung: Tausche ZEC gegen 1,600+ Coins, darunter BTC, ETH, USDT und XMR. Für den Start eines Swaps sind weder ein Konto noch eine E-Mail-Adresse oder das Hochladen eines Ausweisdokuments erforderlich, und die Coins gehen direkt an deine eigene Wallet. Ein Tor-Onion-Mirror ist verfügbar.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Website: https://zcashswap.app/
+- Beschreibung: Tausche über 600 Coins auf mehr als 60 Netzwerken, darunter BTC, ETH, SOL, USDT, USDC und XMR, zu ZEC oder von ZEC – ohne KYC und ohne Konto. Sende von einer beliebigen Wallet an eine einmalig verwendbare Einzahlungsadresse; ZEC kommt in der Regel innerhalb von 1 bis 20 Minuten an deiner eigenen transparenten (t1-)Adresse an. KI-Agenten können dieselben Swaps über den MCP-Server ausführen.

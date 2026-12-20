@@ -16,7 +16,7 @@ Ko dabi awoṣe onibara-olupese ti aṣa ti intanẹẹti, IPFS gba awọn olumu
 
 IPFS máa ń tọ́jú àkóónú gẹ́gẹ́ bí àwọn Búlọ́ọ̀kù tí àwọn CID ń dá mọ̀. Fífi fáìlì kún un máa ń tọ́jú rẹ̀ sórí nódù rẹ; kò túmọ̀ sí pé a máa ń ṣe ẹ̀dà rẹ̀ sí àwọn nódù mìíràn láìsí ìgbésẹ̀ míì. Jẹ́ kí ẹ̀dà kan wà lórí ayélujára tí a lè dé, tàbí ṣètò píńpìnnì láti ọ̀nà jíjìn, kí àwọn òǹkàwé mìíràn lè rí i gbà. Wo [IPFS ìpamọ́ pípẹ́](https://docs.ipfs.tech/concepts/persistence/).
 
-Ka [Ìfilọlẹ sí IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Ka [Ìfilọlẹ sí IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Ka [Ìfilọlẹ sí IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
 
 Fun apẹẹrẹ yii a n ṣe oju opo wẹẹbu ti o rọrun. 
 
-[Àpẹẹrẹ Ìkànnì](https://squirrel.surf)
+[Àpẹẹrẹ Ìkànnì](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Igbesẹ 1:** Ti o ko ba mọ nipa apẹrẹ oju-iwe ayelujara kọ akoonu akọkọ fun oju opo wẹẹbu rẹ pẹlu Akọle, Ara akọkọ ti ọrọ, pẹlu awọn ọna asopọ si awọn oju-ewe miiran / aaye ati awọn ẹsẹ.
@@ -88,7 +88,7 @@ Ninu ọran wa CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS ì ì 
 
-Ètò Orúkọ Àgbáyé (IPNS) jẹ́ kó o lè ṣe àtúnṣe sí IPFS CID tí ó so mọ́ ìkànnì rẹ, tí yóò sì máa ṣiṣẹ́ gẹ́gẹ́ bí ìjápọ̀ dídúró. 
+InterPlanetary Ètò Orúkọ (IPNS) jẹ́ kó o lè ṣe àtúnṣe sí IPFS CID tí ó so mọ́ ìkànnì rẹ, tí yóò sì máa ṣiṣẹ́ gẹ́gẹ́ bí ìjápọ̀ dídúró. A pèsè rẹ̀ gẹ́gẹ́ bí kọ́kọ́rọ́.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 

@@ -10,7 +10,7 @@
 
 * Depuis le 23 septembre 2026, Ledger Wallet Desktop prend en charge les ZEC protégés. Un même compte Zcash dispose d'un solde transparent et d'un solde privé dans le pool Ironwood.
 * Uniquement sur ordinateur pour l'instant. La prise en charge mobile est annoncée comme « bientôt disponible ».
-* Il vous faut un Nano S Plus, un Nano X, un Stax ou un Flex (pas le Nano S d'origine), Ledger Wallet Desktop 4.21 ou ultérieur et la dernière version de l'application Zcash.
+* Il vous faut un Nano S Plus, un Nano X, un Stax ou un Flex (pas le Nano S d'origine), la dernière version de Ledger Wallet Desktop (au moins la version 4.25.0) et l'application Zcash 3.12.0 ou ultérieure. Les anciennes versions ne peuvent pas signer de transaction Zcash depuis NU7 (le 6 novembre 2026), et les versions de l'application antérieures à 3.12.0 n'acceptent pas l'identifiant de branche NU8 (NU8 est activé au bloc 3 685 000, le 17 décembre 2026).
 * Cliquez une seule fois sur **Activer le mode protégé** : votre Ledger exporte une clé pour lecture seule afin que l'application de bureau puisse retrouver vos fonds privés. Les clés de dépense ne quittent jamais l'appareil.
 * Recevez sur l'adresse privée (u1...) chaque fois que possible. Transférer des ZEC de votre solde transparent vers votre solde privé fonctionne, mais crée un lien entre les deux.
 * Chaque envoi est vérifié et signé sur l'écran du Ledger. Vérifiez-y les adresses, caractère par caractère.
@@ -32,8 +32,8 @@ Le 23 septembre 2026, Ledger a ajouté la prise en charge native des ZEC protég
 ## Préparation
 
 - Un appareil Ledger compatible avec l'application Zcash : Nano S Plus, Nano X, Stax ou Flex. L'application Zcash actuelle n'est pas conçue pour le Nano S d'origine.
-- Ledger Wallet Desktop 4.21 ou ultérieur, téléchargé uniquement depuis [ledger.com](https://www.ledger.com). Ce guide a utilisé la version 4.24.0.
-- La dernière version de l'application Zcash sur votre Ledger (3.9.4 au moment de la rédaction de ce guide).
+- La dernière version de Ledger Wallet Desktop, au moins la version 4.25.0, téléchargée uniquement depuis [ledger.com](https://www.ledger.com). La prise en charge des ZEC protégés est arrivée avec la version 4.21, mais la version 4.25.0 est la première à signer avec l'identifiant de branche de consensus de NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 a été activé au bloc 3 543 405 le 6 novembre 2026. La version 4.33.0 est la première dont le signataire Zcash ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) prend en charge l'identifiant de branche NU8. Ledger n'a pas publié de version minimale de Desktop pour NU8 ; mettez donc l'application à jour vers la version la plus récente. Les captures d'écran de ce guide ont été réalisées avec la version 4.24.0.
+- L'application Zcash en version 3.12.0 ou ultérieure sur votre Ledger. La version 3.10.0 est la première à avoir accepté l'identifiant de branche de consensus de NU7, et la version 3.12.0 est la première à accepter celui de NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Ce guide a été rédigé avec la version 3.9.4.
 - Une petite quantité de ZEC pour faire des tests. Toutes les étapes ci-dessous ont été réalisées sur le réseau principal avec 0,001 ZEC. Chaque transaction entraîne de faibles frais de réseau (0,00015 ZEC lors de notre test).
 - Votre phrase de récupération de 24 mots reste sur papier. Ne la saisissez jamais sur un ordinateur et ne la partagez jamais.
 
@@ -96,7 +96,7 @@ Le 23 septembre 2026, Ledger a ajouté la prise en charge native des ZEC protég
 - Les ZEC protégés sur Ledger sont pour l'instant disponibles uniquement sur ordinateur (vérifié le 15 octobre 2026).
 - Le solde privé de Ledger Wallet utilise le pool Ironwood.
 - Ledger indique que vous pouvez partager un accès en lecture seule à votre historique de transactions avec un conseiller fiscal. Toute personne disposant de votre clé pour lecture seule peut voir votre historique protégé ; ne la partagez donc qu'en connaissance de cause.
-- Les écrans de l'appareil présentés dans ce guide ont été capturés avec l'émulateur Speculos de Ledger (Nano S Plus) exécutant l'application Zcash 3.9.4, connecté à Ledger Wallet Desktop 4.24.0 sur le réseau principal Zcash. Un Ledger physique exécute la même application et affiche les mêmes écrans.
+- Les écrans de l'appareil présentés dans ce guide ont été capturés avec l'émulateur Speculos de Ledger (Nano S Plus) exécutant l'application Zcash 3.9.4, connecté à Ledger Wallet Desktop 4.24.0 sur le réseau principal Zcash. Un Ledger physique exécute la même application et affiche les mêmes écrans. Les deux versions sont antérieures à NU7 ; installez donc les versions indiquées dans la section Préparation.
 
 ## Aide supplémentaire
 

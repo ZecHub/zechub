@@ -16,7 +16,7 @@ IPFS (InterPlanetary File System) یک پروتکل و شبکهٔ همتابه�
 
 IPFS محتوا را به‌صورت بلوک‌هایی ذخیره می‌کند که با CIDها شناسایی می‌شوند. افزودن یک فایل، آن را روی نود شما ذخیره می‌کند؛ اما به‌طور خودکار آن را در نودهای دیگر کپی نمی‌کند. یک نسخهٔ در دسترس را آنلاین نگه دارید یا پین‌کردن از راه دور را ترتیب دهید تا خوانندگان دیگر بتوانند آن را بازیابی کنند. به [ماندگاری IPFS](https://docs.ipfs.tech/concepts/persistence/) مراجعه کنید.
 
-مطلب [آشنایی با IPFS](https://blog.infura.io/post/an-introduction-to-ipfs) را بخوانید.
+مطلب [آشنایی با IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs) را بخوانید.
 
 
 
@@ -24,7 +24,7 @@ IPFS محتوا را به‌صورت بلوک‌هایی ذخیره می‌کن�
 
 در این مثال، ما یک وب‌سایت ساده می‌سازیم. 
 
-[سایت نمونه](https://squirrel.surf)
+[سایت نمونه](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **مرحلهٔ 1:** اگر با طراحی وب آشنا نیستید، محتوای اصلی وب‌سایت خود را بنویسید؛ شامل عنوان، متن اصلی، پیوند به صفحات/سایت‌های دیگر و پانویس‌ها.
@@ -91,7 +91,7 @@ ipfs pin ls YOUR_FOLDER_CID
 
 ## IPNS 
 
-سیستم نام‌گذاری بین‌سیاره‌ای (IPNS) به شما امکان می‌دهد CIDهای IPFS مرتبط با وب‌سایت خود را به‌روزرسانی کنید و همچنان یک پیوند ثابت ارائه دهید. این سیستم به‌صورت یک کلید ارائه می‌شود. 
+InterPlanetary سیستم نام‌گذاری (IPNS) به شما امکان می‌دهد CIDهای IPFS مرتبط با وب‌سایت خود را به‌روزرسانی کنید و همچنان یک پیوند ثابت ارائه دهید. این سیستم به‌صورت یک کلید ارائه می‌شود.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -129,4 +129,4 @@ ipfs pin ls YOUR_FOLDER_CID
 
 [مستندات IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[مستندات DNS link](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

@@ -16,7 +16,7 @@ Os arquivos no IPFS são endereçados por meio de *endereçamento por conteúdo*
 
 O IPFS armazena o conteúdo como blocos identificados por CIDs. Adicionar um arquivo o armazena no seu nó; isso não o copia automaticamente para outros nós. Mantenha uma cópia acessível online, ou providencie um pinning remoto, para que outros leitores possam recuperá-lo. Veja [Persistência no IPFS](https://docs.ipfs.tech/concepts/persistence/).
 
-Leia [Uma introdução ao IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Leia [Uma introdução ao IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Leia [Uma introdução ao IPFS](https://blog.infura.io/post/an-introduction-to-i
 
 Neste exemplo, vamos criar um site simples. 
 
-[Site de exemplo](https://squirrel.surf)
+[Site de exemplo](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Passo 1:** Se você não tem familiaridade com web design, escreva o conteúdo principal do seu site, incluindo título, corpo principal do texto, com links para outras páginas/sites e rodapés.
@@ -91,7 +91,7 @@ No nosso caso, o CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS 
 
-O Interplanetary Naming System (IPNS) permite que você atualize os CIDs do IPFS associados ao seu site e continue servindo um link estático. Ele é fornecido como uma chave. 
+Sistema de nomes InterPlanetary (IPNS) permite que você atualize os CIDs do IPFS associados ao seu site e continue servindo um link estático. Ele é fornecido como uma chave.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -129,4 +129,4 @@ Parabéns! Você configurou um site resistente à censura.
 
 [Documentação do IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[Documentação do DNS link](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)
