@@ -3315,11 +3315,11 @@
       "served_slug": "zcash-tech/nu6-2"
     },
     "Zcash_Tech/NU7.md": {
-      "src": "sha256:37d17491b7d05fd142a58a24cf3d8ca489cdc89d80517e140bd133627ef95f8b",
-      "src_commit": "242205e2de5ba0d04a5ab47632e78e91d7a5e5d4",
+      "src": "sha256:bfac6f5cab26db9c19629c6535e2de908afa01a1adaa463888bfadae4c405817",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false,
       "served_hash": "sha256:6d0eb44409bd1a7d76319a9043e68764870c826b642e25dcddf566639fa3a4f7",
       "served_slug": "zcash-tech/nu7"
@@ -5160,11 +5160,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -5534,7 +5534,7 @@
       "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
@@ -9688,11 +9688,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -10062,7 +10062,7 @@
       "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
@@ -14135,11 +14135,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -16400,11 +16400,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -18665,11 +18665,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -20929,11 +20929,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -23194,11 +23194,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -25262,7 +25262,7 @@
       "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Using_Zcash/Testnet.md": {
@@ -25458,11 +25458,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -27702,11 +27702,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -29709,7 +29709,7 @@
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Using_Zcash/Testnet.md": {
@@ -29905,11 +29905,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -32170,11 +32170,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -32544,7 +32544,7 @@
       "src_commit": "c4d303da4fd1c5c1f650d043edef4d12c5fb3f57",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+handfix",
+      "tool": "codex/openai/gpt-6-luna+handfix+stampfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
@@ -34412,11 +34412,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -36616,11 +36616,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -38881,11 +38881,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -41146,11 +41146,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -43411,11 +43411,11 @@
       "edited": false
     },
     "Zcash_Community/Community_Projects.md": {
-      "src": "sha256:ed86d983c8d90bfd4b6a50e8e694328c0ef199d1e2f54acc1df22e34496363e6",
-      "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
+      "src": "sha256:dbdce81f380ae96e30d35d3f5dc49018ad3a004548685fdbd4ed5722d263c0fb",
+      "src_commit": "4c06905dde409f8ffeffec75b6b0f00092ff71f4",
       "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix+handfix",
+      "mode": "full",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Zcash_Community/Cypherpunk_Zero_NFT.md": {
@@ -45065,7 +45065,7 @@
       "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false
     },
     "Research/What_25_Second_Blocks_Actually_Change.md": {

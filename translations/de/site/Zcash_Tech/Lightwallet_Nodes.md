@@ -95,7 +95,7 @@ Alle diese Systeme implementieren denselben gRPC-Dienst, der im Repository [ligh
 
 | Server | Status (Dez. 2026) | Backend | Hinweise |
 |:--|:--|:--|:--|
-| **lightwalletd** | Produktion | JSON-RPC → Zebra / Zakura | Ursprüngliche Go-Implementierung. v0.7.0 (Dezember 2026) ergänzt Unterstützung für NU8 (PQ-transparente Adressen, ZIP-Parsing von v7). Standardport `:9067`. |
+| **lightwalletd** | Produktion | JSON-RPC → Zebra / Zakura | Ursprüngliche Go-Implementierung. v0.7.0 (Dezember 2026) ergänzt Unterstützung für NU8 (PQ-transparente Adressen, ZIP-248-Parsing von v7). Standardport `:9067`. |
 | **Zaino** (`zainod`) | Produktionsreif | JSON-RPC oder Zebra-Zustand auf demselben Host | Rust-Indexer des Zingo-Teams. Neuere Versionen liegen bei etwa 0.11.0. NU7-Unterstützung ist im `feat/nu7`-Branch verfügbar. TLS ist standardmäßig erzwungen. Austauschbarer Ersatz für lightwalletd. |
 | **ztreamer** | Produktion (fastz.cash) | Eingebettet oder entferntes Zakura | Hochleistungsfähiger Rust-Indexer von Zcash Labs. v0.2+ ergänzt den Remote-Modus (Synchronisierung aus einem Snapshot, von einem Peer oder von einem entfernten Zakura) und P2P-CompactTxStreamer. Betreibt das regionale [fastz.cash](https://fastz.cash)-Netzwerk. |
 | **zingod** | Produktion | Validatoren + lokale Indizes | Zingo Labs-Indexer. Hoher Durchsatz, NU7-bereit. Öffentlicher Endpunkt `zec.global`. Dasselbe Protokoll wie lightwalletd. |
