@@ -42,7 +42,7 @@ Zcash **tidak**:
 - Melindungi dari korelasi dengan transaksi transparent
 - Menyembunyikan alamat IP
 
-Bacaan lanjutan: [Ekosistem Shielded](https://web.archive.org/web/20260115005352/https://electriccoin.co/blog/shielded-ecosystem/)
+Bacaan lanjutan: [Ekosistem Shielded](https://web.archive.org/web/20260903010654/https://electriccoin.co/blog/shielded-ecosystem/)
 
 </FaqItem>
 
@@ -90,8 +90,8 @@ zcashd sudah pensiun. Versi 6.20.0 mematikan dirinya sendiri di blok 3417100 pad
 Jalankan stack Z3 sebagai gantinya. Tiga program membagi tugas yang dulu dikerjakan zcashd sendirian:
 
 - **[Zebra](/zcash-tech/zebra-full-node)** memvalidasi chain
-- **[Zaino](https://github.com/zingolabs/zaino)** mengindeks chain dan menyediakan data wallet
-- **[Zallet](https://github.com/zcash/zallet)** menyimpan dana kamu
+- **[Zaino](/zcash-tech/zaino)** mengindeks chain dan menyediakan data wallet
+- **[Zallet](/zcash-tech/zallet)** menyimpan dana kamu
 
 [Zakura](/zcash-tech/zakura-node) adalah full node alternatif. Zakura juga menjalankan zcashd di atasnya, yang berguna kalau perangkat lunak lain masih mengharapkan antarmuka lama.
 
