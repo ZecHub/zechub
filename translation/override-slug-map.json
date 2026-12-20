@@ -28,7 +28,18 @@
  "Start_Here/What_is_ZecHub.md": "start-here/what-is-zechub",
  "Start_Here/Who_Can_See_Your_Zcash_Payment.md": "start-here/who-can-see-your-zcash-payment",
  "Start_Here/ZEC_Use_Cases.md": "start-here/zec-use-cases",
- "Start_Here/Zcash_Monetary_Policy.md": "start-here/zcash-monetary-policy",
+ "Start_Here/Zcash_Monetary_Policy.md": {
+  "identity": true,
+  "slug": "start-here/zcash-monetary-policy"
+ },
+ "Using_Zcash/Payment_Processors.md": {
+  "identity": true,
+  "slug": "using-zcash/payment-processors"
+ },
+ "Zcash_Tech/NU8.md": {
+  "identity": true,
+  "slug": "zcash-tech/nu8"
+ },
  "Start_Here/Zcash_Resources.md": "start-here/zcash-resources",
  "Using_Zcash/Buying_ZEC.md": "using-zcash/buying-zec",
  "Using_Zcash/Creators_and_Tips.md": "using-zcash/creators-and-tips",
