@@ -16,7 +16,7 @@ Les fichiers dans IPFS sont adressés par *adressage de contenu* : chaque fichie
 
 IPFS stocke le contenu sous forme de blocs identifiés par des CID. Ajouter un fichier le stocke sur votre nœud ; cela ne le copie pas automatiquement vers d'autres nœuds. Gardez une copie accessible en ligne, ou mettez en place un épinglage distant, afin que d'autres lecteurs puissent le récupérer. Consultez [la persistance IPFS](https://docs.ipfs.tech/concepts/persistence/).
 
-Lisez [Une introduction à IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Lisez [Une introduction à IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Lisez [Une introduction à IPFS](https://blog.infura.io/post/an-introduction-to-
 
 Pour cet exemple, nous créons un site web simple. 
 
-[Site d'exemple](https://squirrel.surf)
+[Site d’exemple](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Étape 1 :** Si vous n'êtes pas familier avec la conception web, rédigez le contenu principal de votre site web, avec le titre, le corps du texte, les liens vers d'autres pages ou sites et les pieds de page.
@@ -91,7 +91,7 @@ Dans notre cas, le CID = « QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3 »
 
 ## IPNS 
 
-L'Interplanetary Naming System (IPNS) vous permet de mettre à jour les CID IPFS associés à votre site web tout en servant un lien statique. Il se présente sous la forme d'une clé. 
+InterPlanetary Naming System (IPNS) vous permet de mettre à jour les CID IPFS associés à votre site web tout en proposant un lien statique. Il se présente sous la forme d'une clé.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -129,4 +129,4 @@ Félicitations ! Vous avez mis en place un site web résistant à la censure.
 
 [Documentation IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[Documentation DNS Link](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

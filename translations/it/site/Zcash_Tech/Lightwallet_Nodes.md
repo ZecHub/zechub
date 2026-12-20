@@ -8,18 +8,25 @@
 ## TL;DR
 
 * La maggior parte delle persone usa Zcash tramite un light client, che non scarica l'intera blockchain. Invece, comunica con un server che ha già svolto quel lavoro.
-* Oggi tre software forniscono comunemente servizi ai light client: **lightwalletd** (l'originale, in Go), **Zaino** (un indicizzatore Rust) e **ztreamer** (un indicizzatore Rust ad alte prestazioni di Zcash Labs che alimenta la rete pubblica fastz.cash).
+* Diversi server open source implementano il protocollo per light wallet (`CompactTxStreamer` / ZIP-307):
+  - **lightwalletd** (l'originale, in Go) — il progetto con la storia più lunga; la versione v0.7.0 (dicembre 2026) aggiunge il supporto per gli indirizzi trasparenti NU8 / post-quantum.
+  - **Zaino** (`zainod`, Rust) — un indicizzatore pensato per il mondo post-zcashd; sostituisce direttamente lightwalletd ed è ora mantenuto da Umbriel Systems Ltd.
+  - **ztreamer** (Rust, Zcash Labs) — un indicizzatore ad alte prestazioni che alimenta la rete pubblica [fastz.cash](https://fastz.cash); supporta Zakura integrato o remoto.
+  - **zingod** (Zingo Labs) — un indicizzatore ad alte prestazioni per ambienti di produzione; endpoint pubblico su `zec.global`.
+  - **Zinder** (Zcash Foundation, alpha) — un indicizzatore self-hosted con un adattatore compatibile con lightwalletd e una propria API più completa.
+  - **zero-indexer** (Shielded Labs) — un front-end specializzato con attestazione che raggruppa e rimescola le transazioni al confine tra pool (turnstile) per una maggiore privacy.
+  - Altri (sperimentali o nelle prime fasi): zebrad nativo di CompactTxStreamer, lightwalletd-rs.
 * Le tue chiavi non lasciano mai il tuo dispositivo e il server non può spendere i tuoi fondi né leggere gli importi e i memo nelle transazioni completamente schermate.
 * Il server può sapere facilmente il tuo indirizzo IP e quando svolgi le tue attività: le transazioni schermate proteggono ciò che avviene sulla blockchain, non la tua connessione al server.
 * Tor rimuove l'identificatore IP; è disponibile nei portafogli basati su `zcash_client_backend` e, in ZODL, si trova tra le Advanced Settings.
 * ZODL per Android (3.20.0 e versioni successive) nasconde anche il tuo IP per impostazione predefinita, grazie a una connessione privata tramite [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): un relay vede il tuo IP, ma non le tue richieste, mentre il gateway di ZODL vede le tue richieste, ma non il tuo IP.
-* Puoi cambiare il server usato dal tuo portafoglio oppure gestirne uno tuo: lightwalletd, Zaino e ztreamer sono tutti open source.
+* Puoi cambiare il server usato dal tuo portafoglio oppure gestirne uno tuo. Tutti i server elencati sopra sono open source e leggono da un full node (Zebra o Zakura).
 
 ## Spiegazione fondamentale
 
 La maggior parte delle persone usa Zcash tramite un portafoglio leggero, che non scarica l'intera blockchain. Invece, comunica con un server che ha già svolto quel lavoro. Questa pagina spiega cosa sono questi server, cosa possono e non possono vedere di te, come instradare la tua connessione tramite Tor e come cambiare il server usato dal tuo portafoglio.
 
-Oggi tre software forniscono comunemente servizi ai portafogli leggeri. **lightwalletd** è il servizio originale, scritto in Go. **Zaino** è un indicizzatore più recente, scritto in Rust e realizzato nell'ambito del lavoro per la dismissione di zcashd. **ztreamer** è un indicizzatore Rust ad alte prestazioni di Zcash Labs che alimenta la rete pubblica fastz.cash.
+Diversi software forniscono comunemente servizi ai portafogli leggeri oggi. **lightwalletd** è il servizio originale, scritto in Go. **Zaino** è un indicizzatore più recente, scritto in Rust e realizzato nell'ambito del lavoro per la dismissione di zcashd. **ztreamer** è un indicizzatore Rust ad alte prestazioni di Zcash Labs che alimenta la rete pubblica fastz.cash. **zingod** è un indicizzatore di produzione di Zingo Labs. **Zinder** è l'indicizzatore self-hosted di Zcash Foundation (alpha). **zero-indexer** è un'interfaccia privacy specializzata di Shielded Labs per le transazioni al confine della pool. Esistono anche opzioni sperimentali e in fase iniziale (zebrad CompactTxStreamer nativo, lightwalletd-rs).
 
 ### Cosa fa un server per portafoglio leggero
 
@@ -82,11 +89,28 @@ Due avvertenze. Tor nasconde il tuo IP al server, ma non cambia ciò che il serv
 
 Da 3.20.0 (novembre 2026), ZODL per Android si connette ai suoi server tramite [Oblivious HTTP](/zcash-tech/oblivious-http) per impostazione predefinita. Il portafoglio sigilla ogni richiesta per il gateway OHTTP di ZODL e la invia tramite un relay gestito da un operatore indipendente. Il relay vede il tuo indirizzo IP ma non la richiesta; il gateway e il lightwalletd dietro di esso vedono la richiesta ma solo l'indirizzo del relay. Questo ti protegge solo finché gli operatori del relay e del gateway non combinano i loro dati, e copre i server di ZODL, non un server personalizzato che scegli tu.
 
+### Server attuali per light wallet
+
+Tutti questi implementano (o mirano a implementare) lo stesso servizio gRPC definito nel repository [lightwallet-protocol](https://github.com/zcash/lightwallet-protocol), oppure si trovano davanti a uno di essi. Un portafoglio compatibile con uno in genere funziona anche con gli altri; le differenze riguardano prestazioni, funzionalità, maturità, opzioni aggiuntive per la privacy e modalità di acquisizione dei dati della chain.
+
+| Server | Stato (dicembre 2026) | Backend | Note |
+|:--|:--|:--|:--|
+| **lightwalletd** | In produzione | JSON-RPC → Zebra / Zakura | Implementazione originale in Go. v0.7.0 (dicembre 2026) aggiunge il supporto a NU8 (indirizzi trasparenti PQ, parsing di ZIP 248 v7). Porta predefinita: `:9067`. |
+| **Zaino** (`zainod`) | Pronto per la produzione | JSON-RPC o stato di Zebra sullo stesso host | Indexer Rust del team Zingo. Versioni recenti intorno alla 0.11.0. Supporto a NU7 disponibile sul branch `feat/nu7`. TLS obbligatorio per impostazione predefinita. Sostituto compatibile di lightwalletd. |
+| **ztreamer** | In produzione (fastz.cash) | Zakura incorporato o remoto | Indexer Rust ad alte prestazioni di Zcash Labs. Dalla versione v0.2 è disponibile la modalità remota (sincronizzazione da snapshot, peer o Zakura remoto) e CompactTxStreamer P2P. Alimenta la rete regionale [fastz.cash](https://fastz.cash). |
+| **zingod** | In produzione | Validator + indici locali | Indexer Zingo Labs. Elevata capacità di elaborazione, pronto per NU7. Endpoint pubblico `zec.global`. Stesso protocollo di lightwalletd. |
+| **Zinder** | In fase iniziale / alpha | Indice e adapter propri | Indexer Zcash Foundation che puoi ospitare autonomamente. Usa CompactTxStreamer tramite un adapter di compatibilità (e dispone di una propria API WalletQuery più completa). Legge da Zebra o Zakura. Sono disponibili endpoint TLS pubblici. |
+| **zero-indexer** | In produzione per usi specifici | Shim davanti a un server per light wallet esistente | Frontend attestato Shielded Labs. Raggruppa e mescola le transazioni al confine della pool (turnstile (tornello)) (migrazioni Orchard e Sapling), così l'operatore non può facilmente collegare un IP a un importo rivelato. Indirizzo del server sostitutivo per i portafogli che lo supportano. |
+| **zebrad nativo** | Sperimentale | In-process | CompactTxStreamer all'interno di Zebra stesso (integrato a metà 2026). Solo testo in chiaro, senza TLS. Adatto a loopback e sviluppo; non esporlo pubblicamente. |
+| **lightwalletd-rs** | Beta | JSON-RPC di zebrad o stato sullo stesso host | Riscrittura di Rust. TLS abilitato per impostazione predefinita. Non sottoposto ad audit; disponibilità limitata su hosting pubblici. |
+
+**NU8 nota (attivato il 17 dicembre 2026 al blocco 3.685.000):** I server e i portafogli devono essere aggiornati per gestire gli indirizzi trasparenti post-quantistici e il nuovo formato di transazione. lightwalletd 0.7.0 è l’aggiornamento di riferimento; gli altri server lo stanno seguendo.
+
 ### Zaino, l'indicizzatore Rust
 
-[Zaino](/zcash-tech/zaino) è un indicizzatore scritto in Rust dal team Zingo, realizzato per sostituire lightwalletd nell'ambito del lavoro di deprecazione di zcashd. Serve light client, client completi ed esploratori di blocchi, leggendo dati della chain detenuti da "un validatore completo Zebra o zcashd".
+[Zaino](/zcash-tech/zaino) è un indicizzatore scritto in Rust dal team Zingo, realizzato per sostituire lightwalletd nell'ambito dei lavori di dismissione di zcashd. Fornisce servizi a light client, client completi e Block Explorers, leggendo i dati della chain conservati da un Zebra o da un validatore completo Zakura.
 
-È in sviluppo attivo, con la versione 0.10.1 rilasciata a settembre 2026. Mira a rimanere retrocompatibile con lightwalletd ove possibile, così i portafogli possono puntarvi senza dover essere riscritti.
+È in fase di sviluppo attivo. Le versioni recenti (intorno alla 0.11.0) migliorano la concorrenza e aggiungono funzionalità come `GetStandardFee`. Il supporto per NU7 è disponibile nel branch `feat/nu7`. L'obiettivo è mantenere la compatibilità con le versioni precedenti di lightwalletd dove possibile, così i portafogli possono usarlo senza dover essere riscritti. TLS è attivo per impostazione predefinita, a meno che non venga disabilitato esplicitamente.
 
 Zaino ha una propria pagina con diagrammi dell'architettura, quindi questa pagina tratta solo il suo ruolo come server per portafoglio leggero.
 
@@ -100,28 +124,89 @@ Stato ed endpoint più vicino: [status.fastz.cash](https://status.fastz.cash).
 
 **Nota sulla privacy:** fastz.cash gestisce anche il servizio wallet-pir di Valar Group. Gli utenti di Vizor possono usarlo già oggi per effettuare query di sincronizzazione private che riducono i metadati che il server apprende sulle note o sugli intervalli richiesti. È un ulteriore livello di privacy che si aggiunge al consueto modello di minaccia dei portafogli leggeri descritto sopra; non sostituisce Tor né la scelta di chi gestisce il server.
 
-ztreamer è open source e può essere eseguito in modo indipendente (nodo Zakura integrato oppure modalità remota). Come lightwalletd e Zaino, fornisce il protocollo per portafogli leggeri tramite gRPC. È in fase di sviluppo attivo e si propone sia come infrastruttura di produzione sia come banco di prova per futuri miglioramenti del protocollo per portafogli leggeri.
+ztreamer è open source e può essere eseguito in modo indipendente (nodo Zakura integrato o modalità remota: sincronizzazione da uno snapshot, da un altro peer ztreamer o da un nodo Zakura remoto). Come lightwalletd e Zaino, serve il protocollo light-wallet tramite gRPC. È in fase di sviluppo attivo ed è pensato sia come infrastruttura di produzione sia come banco di prova per i futuri miglioramenti del protocollo light-wallet. La versione v0.2+ ha aggiunto la modalità remota e il supporto CompactTxStreamer P2P.
+
+### zingod
+
+[zingod](https://zingolabs.org/zingod/) è un indexer per la produzione di Zingo Labs. Segue uno o più validator fidati (Zebra o Zakura), crea i propri indici e offre il servizio gRPC standard di CompactTxStreamer. Ha un throughput elevato ed è pronto per NU7. L'endpoint pubblico è `zec.global` (stato su [status.zec.global](https://status.zec.global)).
+
+### Zinder
+
+[Zinder](/zcash-tech/zinder) è un indicizzatore Zcash self-hosted scritto in Rust e pubblicato da Zcash Foundation. Legge la chain una sola volta da un full node (nodo completo) Zebra o Zakura, ne memorizza una vista coerente (ancorata a un'"epoch") e la fornisce contemporaneamente a più portafogli, applicazioni ed explorer.
+
+Due modi per connetterti:
+
+- Un adapter compatibile con lightwalletd che usa `CompactTxStreamer`, così i light wallet esistenti possono puntarci senza modifiche al codice.
+- L’API gRPC `WalletQuery` più completa di Zinder, per i client che vogliono più funzionalità.
+
+Attualmente è in versione alpha. L'API nativa, il layout di archiviazione e la topologia di deployment sono ancora in evoluzione. La Foundation gestisce endpoint TLS pubblici sia per l'adapter sia per l'API nativa. Le chiavi e la scansione schermata restano nel portafoglio.
+
+Consulta la pagina [Zinder dedicata](/zcash-tech/zinder) per l'architettura, i requisiti (nodo archivio, versioni specifiche di Zebra/Zakura) e la configurazione.
+
+### zero-indexer
+
+[zero-indexer](https://github.com/ShieldedLabs/zero-indexer) è un front-end specializzato e attestato creato da [Shielded Labs](https://shieldedlabs.net). Non sostituisce un server per portafogli leggeri di uso generale. Si colloca davanti a un server per portafogli leggeri esistente ed è progettato per affrontare lo specifico problema di privacy delle transazioni ai confini della pool («turnstile»).
+
+Quando una nota schermata attraversa il confine di una pool (per esempio, migrando fuori da Orchard o Sapling), l'importo diventa visibile on-chain per progettazione, così il turnstile (tornello) può essere verificato. L'operatore di un normale server per light client può quindi collegare l'indirizzo IP che ha inviato la transazione all'importo rivelato. zero-indexer riduce questo collegamento:
+
+- Un piccolo **shim** (in esecuzione in un enclave con attestazione) si trova davanti a un normale server per light wallet.
+- Lo shim inoltra le transazioni che attraversano il confine tra pool a un **hub**.
+- Ogni ~60 blocchi (~25 minuti) l'hub verifica e pubblica il batch rimescolato.
+- Anche le ricerche delle transazioni passano dall'hub, così l'operatore non può osservare facilmente quando un portafoglio recupera la transazione che ha appena inviato.
+
+Uno shim zero-indexer implementa lo stesso protocollo per light client (ZIP-307), quindi per i portafogli che lo supportano la modifica consiste solo nell'usare un indirizzo del server diverso. Tra gli esempi pubblici ci sono `zero.zec.rocks:443` e `shield.fastz.cash:443`. Lo stato dell'attestazione è pubblicato su [ZecBlock](https://zecblock.com/network/attestations).
+
+È particolarmente utile se stai trasferendo fondi tra pool e vuoi una protezione aggiuntiva contro il rischio che l'operatore associ il tuo IP all'importo rivelato. Per la sincronizzazione e l'invio schermati normali è facoltativa.
 
 ### Eseguire il proprio
 
-L'opzione più solida è gestire il server da te, eliminando del tutto il problema della fiducia. Tutti e tre i server sono open source: [lightwalletd](https://github.com/zcash/lightwalletd) in Go, [Zaino](https://github.com/zingolabs/zaino) in Rust e [ztreamer](https://github.com/zcashlabs/ztreamer) in Rust. Leggono i dati da un validatore completo, quindi ti servirà anche [Zebra](/zcash-tech/zebra-full-node) oppure Zakura. I server zec.rocks vengono distribuiti con [Zcash Stack](/guides/zcash-stack), un chart Helm open source e un kit Compose Docker che esegue insieme Zebra e lightwalletd.
+L'opzione più sicura è gestire il tuo server, così elimini del tutto la questione della fiducia. I principali server open source sono:
+
+- [lightwalletd](https://github.com/zcash/lightwalletd) (Vai)
+- [Zaino](https://github.com/zingolabs/zaino) (Rust)
+- [ztreamer](https://github.com/zcashlabs/ztreamer) (Rust)
+- [zingod](https://zingolabs.org/zingod/) (Zingo Labs)
+- [Zinder](/zcash-tech/zinder) (Zcash Foundation, alpha)
+- [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) (Shielded Labs, interfaccia specializzata)
+
+Leggono da un validatore completo, quindi ti serviranno anche [Zebra](/zcash-tech/zebra-full-node) o Zakura. Stack tipici:
+
+- Zebra o Zakura + lightwalletd
+- Zebra o Zakura + Zaino
+- Zakura (integrato o remoto) + ztreamer
+- Zebra o Zakura + zingod
+- Zebra o Zakura + Zinder (con il suo adattatore lightwalletd)
+- Server light wallet esistente + shim zero-indexer (per la privacy di turnstile)
+
+I server zec.rocks vengono distribuiti con [Zcash Stack](/guides/zcash-stack), un chart Helm open source e un kit Compose Docker che esegue insieme Zebra e lightwalletd (o Zaino).
 
 ## Implicazioni pratiche
 
 ### Elenco dei server
 
-La dashboard [hosh.zec.rocks](https://hosh.zec.rocks/zec) tiene traccia dei server pubblici e del loro stato di salute; è il posto giusto per verificare quali sono effettivamente attivi. [status.zec.rocks](https://status.zec.rocks/) mostra lo stato dei servizi. Per la rete fastz.cash, consulta [status.fastz.cash](https://status.fastz.cash).
+La dashboard di [hosh.zec.rocks](https://hosh.zec.rocks/zec) monitora i server pubblici e il loro stato di salute, ed è il posto giusto per verificare quali sono effettivamente attivi. [status.zec.rocks](https://status.zec.rocks/) mostra lo stato dei servizi. Per la rete fastz.cash, consulta [status.fastz.cash](https://status.fastz.cash). Per zingod, consulta [status.zec.global](https://status.zec.global).
 
-Server elencati su quella dashboard al momento della stesura:
+Server elencati nelle dashboard pubbliche al momento della stesura:
 
 | Server | Note |
 |:--|:--|
-| zec.rocks:443 | Accanto a questo sono elencati gli endpoint regionali na.zec.rocks, eu.zec.rocks, ap.zec.rocks e sa.zec.rocks |
+| zec.rocks:443 | Gli endpoint regionali sono elencati insieme a questo all’indirizzo na.zec.rocks, eu.zec.rocks, ap.zec.rocks e sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Sul dominio di Cake Wallet |
 | zec.0xrpc.io:443 | Gestito da 0xRPC, che offre endpoint pubblici gratuiti per diverse chain e chiede donazioni per coprire i costi di capacità |
+<<<<<<< Updated upstream
+| zaino.unsafe.zec.rocks:443 | Un'istanza di Zaino. Fai attenzione al nome host, consideralo sperimentale |
+| testnet.zec.rocks:443 | Testnet, con un'istanza di testnet Zaino elencata all'indirizzo zaino.testnet.unsafe.zec.rocks |
+| rpc.fastz.cash | Rete pubblica ztreamer di Zcash Labs. Controlla status.fastz.cash per gli endpoint regionali e lo stato. |
+| zec.global | Endpoint pubblico zingod di Zingo Labs. Controlla status.zec.global. |
+| zero.zec.rocks:443 | zero-indexer (Shielded Labs). Sincronizza come al solito; le transazioni Orchard/Sapling con turnstile vanno a un hub condiviso che le pubblica raggruppate e mescolate. Lo stato dell’attestazione è su [ZecBlock](https://zecblock.com/network/attestations). |
+| shield.fastz.cash:443 | Server zero-indexer di Zcash Labs, con lo stesso design di zero.zec.rocks. |
+=======
 | zaino.unsafe.zec.rocks:443 | Un'istanza Zaino. Fai attenzione al nome host e considerala sperimentale |
 | testnet.zec.rocks:443 | Testnet, con un'istanza Zaino per testnet elencata all'indirizzo zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Rete ztreamer pubblica di Zcash Labs. Controlla status.fastz.cash per gli endpoint regionali e il loro stato. |
+| zero.zec.rocks:443 | Esegue [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sincronizzati come al solito; le transazioni Orchard vanno a un hub condiviso che le pubblica. Stato dell'attestazione su [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Server zero-indexer di Zcash Labs, con lo stesso design di zero.zec.rocks |
+>>>>>>> Stashed changes
 
 Controlla le dashboard invece di fidarti di questo elenco. Chi gestisce i server può cambiare e una pagina come questa invecchia.
 
@@ -171,13 +256,16 @@ I portafogli leggeri ti danno accesso alla pool schermata senza richiedere spazi
 
 ## Pagine correlate
 
-- [Chi può vedere il tuo Zcash Payment](/start-here/who-can-see-your-zcash-payment) — una panoramica introduttiva della stessa domanda.
+- [Chi può vedere il tuo Zcash Payment](/start-here/who-can-see-your-zcash-payment) — una panoramica per principianti della stessa domanda.
 - [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — come la connessione privata di ZODL nasconde il tuo indirizzo IP ai suoi server e come si confronta con Tor.
-- [Cosa può vedere un Block Explorer](/zcash-tech/what-a-block-explorer-can-see) — cosa è visibile on-chain, rispetto a ciò che è visibile al server.
-- [Zaino](/zcash-tech/zaino) — diagrammi dell'architettura e il ruolo più ampio dell'indicizzatore Rust.
-- [Zinder](/zcash-tech/zinder) — l'indicizzatore alpha di Zcash Foundation, che serve i portafogli leggeri tramite un adattatore compatibile con lightwalletd.
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — il validatore da cui legge un server per portafogli leggeri.
+- [Cosa può vedere un Block Explorer](/zcash-tech/what-a-block-explorer-can-see) — cosa è visibile on-chain, a differenza di ciò che è visibile sul server.
+- [Zaino](/zcash-tech/zaino) — diagrammi dell'architettura e il ruolo più ampio dell'indexer Rust.
+- [Zinder](/zcash-tech/zinder) — l'indexer alpha di Zcash Foundation, che fornisce servizio ai portafogli leggeri tramite un adapter compatibile con lightwalletd.
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — il validatore da cui legge il server del portafoglio leggero.
+- [Zakura Node](/zcash-tech/zakura-node) — un full node alternativo (derivato da Zebra, con pruning e snapshot).
 - [Zcash Sincronizzazione del portafoglio](/zcash-tech/zcash-wallet-syncing) — come il tuo portafoglio elabora i blocchi compatti inviati da un server.
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — indicizzatore Rust ad alte prestazioni usato dalla rete fastz.cash.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — un indexer Rust ad alte prestazioni usato dalla rete fastz.cash.
+- [zingod](https://zingolabs.org/zingod/) — l'indexer di produzione di Zingo Labs.
+- [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) — il front-end attestato di Shielded Labs per le migrazioni private ai confini delle pool.
 
-**Ultimo aggiornamento:** novembre 2026
+**Ultimo aggiornamento:** dicembre 2026

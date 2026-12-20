@@ -58,7 +58,11 @@ Le kpɔɖeŋu me la, bu NFT si woɖe le Solana dzi be woaɖe asi le eŋu; eƒe p
 ***
 
 
+<<<<<<< Updated upstream
+**[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish ŋlɔ gaɖoɖo sia gaɖoɖo me ɣaɣlaŋlɔŋlɔ, eye wòɣla wò asset nyatakaka si hiã tso amewo ƒe nukpɔkpɔ me. Kple nukpɔsafui siwo nye nukpɔkpɔ ko, nèle se wɔm eye nèle dzi ƒe asi. Iron Fish nye ha nuɖo agni layer 1 blockchain si le nukuku me (proof-of-work (PoW)), si wɔna be ame mate ŋu aɖe asi le eŋu o, eye ame sia ame ate ŋu azã. Wodze eɖe eme be wòakpɔ ɣaɣla sesĩe ɖe gaɖoɖo sia gaɖoɖo dzi - **Asset Swap**: Ee - [Whitepaper](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+=======
 **[Iron Fish Network](https://ironfish.network/)**: Iron Fish ŋlɔ gaɖoɖo sia gaɖoɖo me ɣaɣlaŋlɔŋlɔ, eye wòɣla wò asset nyatakaka si hiã tso amewo ƒe nukpɔkpɔ me. Kple nukpɔsafui siwo nye nukpɔkpɔ ko, nèle se wɔm eye nèle dzi ƒe asi. Iron Fish nye ha nuɖo agni layer 1 blockchain si le nukuku me (proof-of-work (PoW)), si wɔna be ame mate ŋu aɖe asi le eŋu o, eye ame sia ame ate ŋu azã. Wodze eɖe eme be wòakpɔ ɣaɣla sesĩe ɖe gaɖoɖo sia gaɖoɖo dzi - **Asset Swap**: Ee - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+>>>>>>> Stashed changes
 ***
 
 

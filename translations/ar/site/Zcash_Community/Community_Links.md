@@ -65,7 +65,7 @@
 - [Zcash Arabia](https://x.com/ZcashArabia) - المجتمع الناطق بالعربية
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - المجتمع النيجيري
 - [ruZcash](https://x.com/ruZCASH) - مجتمع Zcash الناطق بالروسية
-- [Zcash Korea](https://x.com/zcash_korea) - المجتمع الكوري
+- [Zcash Korea](https://x.com/zcashkorea) - المجتمع الكوري
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - جنوب أفريقيا وشرق أفريقيا
 - [genzcash](https://x.com/genzcash) - مجتمع Zcash موجّه للشباب
 

@@ -65,7 +65,7 @@ ZcashはXで活発なグローバルプレゼンスを持っています。フ�
 - [Zcash Arabia](https://x.com/ZcashArabia) - アラビア語話者のコミュニティ
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - ナイジェリアのコミュニティ
 - [ruZcash](https://x.com/ruZCASH) - ロシア語話者のZcashコミュニティ
-- [Zcash Korea](https://x.com/zcash_korea) - 韓国のコミュニティ
+- [Zcash Korea](https://x.com/zcashkorea) - 韓国のコミュニティ
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - 南アフリカおよび東アフリカ
 - [genzcash](https://x.com/genzcash) - 若者に焦点を当てたZcashコミュニティ
 

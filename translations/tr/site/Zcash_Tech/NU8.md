@@ -6,7 +6,7 @@
 
 *Zcash evi için yeni kilitler*
 
-> **11 Aralık 2026 itibarıyla durum:** NU8 hâlâ taslak. [ZIP 280](https://zips.z.cash/zip-0280) Taslak statüsünde. Testnet etkinleştirme yüksekliğini 4.726.000. blok olarak belirliyor ve Mainnet etkinleştirme yüksekliğini açık bırakıyor. Yükseltme devreye alınmadan önce ayrıntılar değişebilir.
+> **16 Aralık 2026 itibarıyla durum:** NU8 3.685.000. blok yüksekliğinde etkinleştirilmesi planlanıyor. [ZIP 280](https://zips.z.cash/zip-0280) Taslak statüsünde.
 
 ## Özet
 

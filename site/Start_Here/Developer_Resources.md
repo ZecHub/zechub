@@ -15,7 +15,7 @@ The stack changed a great deal in 2026. zcashd, which ran the network for most o
 |:--|:--|:--|
 | Full node | Zebra or Zakura | [The Zebra Book](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Full node wallet | Zallet, in beta | [The Zallet Book](https://zcash.github.io/zallet/) |
-| Light wallet server | Zaino or lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Light wallet servers | Multiple options | [Lightwallet page](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Wallet libraries | The librustzcash crates | [librustzcash](https://github.com/zcash/librustzcash) |
 | Mobile | Android and iOS SDKs | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Specification | Protocol spec and ZIPs | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ For the cryptography underneath, read [The halo2 Book](https://zcash.github.io/h
 
 ## Testnet
 
-Testnet is a separate chain with valueless coins, called TAZ. Both Zebra and Zakura can run against it, and the [testnet guide](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) covers node configuration.
+Testnet is a separate chain with valueless coins, called TAZ. Both Zebra and Zakura can run against it, and the [testnet guide](https://zechub.wiki/using-zcash/testnet) covers node configuration.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) is a working testnet block explorer, with a mainnet counterpart at [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) is a working testnet block explorer from ZecBlock (formerly CipherScan), with a mainnet counterpart at [zecblock.com](https://zecblock.com/). Its testnet [REST API](https://api.testnet.cipherscan.app/api/blocks) and lightwalletd endpoint (`lightwalletd.testnet.cipherscan.app:443`) are listed in the [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Getting TAZ is the awkward part, because the faucets linked from older documentation have stopped responding. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) is a community-run faucet that runs "its own node, wallet and miner", pays "shielded z2z drips", and gates claims with "browser proof of work instead of a captcha vendor". It is open source under MIT. If it is unavailable, ask in the Zcash R&D Discord, which is what the Zcash documentation itself suggests.
-
-## General documentation
-
-[Zcash Documentation](https://zcash.readthedocs.io/en/latest/) is still the broadest single source, covering protocol concepts, integration and mining. Read it with some care. It is versioned against zcashd, so parts of it describe a node that no longer runs, while the protocol and light client sections remain useful. [The Zcash Wallet App Threat Model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) that lives there is worth reading before designing anything that touches user privacy.
-
-If you are new to blockchains generally, [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) is the usual recommendation for the shared fundamentals, and is free to read in full. It does not cover shielded transactions.
+See our Faucet page for Getting TAZ: [here](https://zechub.wiki/using-zcash/faucets)
 
 ## Other tools developers have mentioned
 
 [Arti](https://docs.rs/arti/latest/arti/) is the Rust implementation of Tor, used by zcash_client_backend to route wallet traffic. [Tailscale](https://github.com/tailscale/tailscale) comes up for connecting to a node you run yourself. [warp2](https://github.com/hhanh00/warp2) is a fast sync implementation by Hanh, though it has not been updated since 2023.
 
 If you build with an AI coding agent, [Zcash Agent Skills](/guides/zcash-agent-skills) covers Zcash Labs' zcash-skills: notes on the current stack (Zakura, Ironwood, light clients, zcash.js) that the agent reads before it writes code. Check their verified dates against the network upgrade pages.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) has ZIP 320 TEX address test vectors, including the invalid inputs that parsers get wrong, with a reference codec (MIT).
 
 ## Community and events
 
@@ -106,4 +102,4 @@ Kept because older articles link to them, and because they are still the referen
 
 If you have a resource to add, or you spot something here that has gone stale, open an issue or a pull request. Teams do not always have capacity to keep everything current, and flagging what you ran into helps direct the guides.
 
-**Last updated:** August 2026
+**Last updated:** December 2026
