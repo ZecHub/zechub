@@ -8,18 +8,25 @@
 ## 简要说明
 
 * 大多数人通过轻钱包使用 Zcash，轻钱包不会下载整个 blockchain，而是连接到已经完成这项工作的服务器。
-* 如今常见的轻钱包服务软件有 3 种：**lightwalletd**（最初的版本，使用 Go 编写）、**Zaino**（Rust 索引器）和 ztreamer（由 Zcash Labs 开发的高性能 Rust 索引器，为公开的 fastz.cash 网络提供支持）。
+* 有几种开源服务器实现了轻钱包协议（`CompactTxStreamer` / ZIP-307）：
+  - **lightwalletd**（最初的版本，使用 Go 编写）——历史最悠久；v0.7.0（2026 年 12 月）新增了 NU8 / 后量子透明地址支持。
+  - **Zaino**（`zainod`、Rust）——为后 zcashd 时代打造的索引器；可直接替代 lightwalletd，目前由 Umbriel Systems Ltd. 维护。
+  - **ztreamer**（Rust、Zcash Labs）——高性能索引器，为公开的 [fastz.cash](https://fastz.cash) 网络提供支持；支持嵌入式或远程 Zakura。
+  - **zingod**（Zingo Labs）——用于生产环境的高吞吐量索引器；公开端点位于 `zec.global`。
+  - **Zinder**（Zcash Foundation，alpha）——自托管索引器，带有兼容 lightwalletd 的适配器，并提供自己的功能更丰富的 API。
+  - **zero-indexer**（Shielded Labs）——专用的经证明前端，会对跨 pool 边界（turnstile）的交易进行批处理和混淆，以增强隐私。
+  - 其他（实验性或早期项目）：zebrad 的原生 CompactTxStreamer、lightwalletd-rs。
 * 你的密钥不会离开设备，服务器无法花费你的资金，也无法读取完全屏蔽交易中的金额和备忘录。
-* 服务器很容易获知的是你的 IP 地址和活动时间。屏蔽交易保护的是 blockchain 上发生的事情，不会隐藏你与服务器之间的连接。
-* Tor 会隐藏你的 IP 标识；基于 `zcash_client_backend` 构建的钱包支持此功能，而在 ZODL 中，它是“高级设置”中的一个选项。
+* 服务器很容易获知的是你的 IP 地址和活动时间——屏蔽交易保护的是 blockchain 上发生的事情，不会隐藏你与服务器之间的连接。
+* Tor 会移除 IP 标识符；基于 `zcash_client_backend` 构建的钱包支持此功能，而在 ZODL 中，它是“高级设置”中的一个选项。
 * ZODL for Android（3.20.0 及更高版本）默认也会通过 [Oblivious HTTP（OHTTP）](/zcash-tech/oblivious-http)建立隐私连接来隐藏你的 IP：中继能看到你的 IP，但看不到你的请求；ZODL 的网关能看到你的请求，但看不到你的 IP。
-* 你可以更改钱包使用的服务器，也可以运行自己的服务器。lightwalletd、Zaino 和 ztreamer 都是开源软件。
+* 你可以更改钱包使用的服务器，也可以运行自己的服务器。以上所有服务器都是开源的，并从全节点（Zebra 或 Zakura）读取数据。
 
 ## 核心说明
 
 大多数人通过轻钱包使用 Zcash，轻钱包不会下载整个 blockchain，而是连接到已经完成这项工作的服务器。本页会介绍这些服务器是什么、它们能看到和不能看到你的哪些信息、如何通过 Tor 路由连接，以及如何更改钱包使用的服务器。
 
-如今常见的轻钱包服务软件有 3 种。**lightwalletd** 是最初的服务，使用 Go 编写。**Zaino** 是较新的索引器，使用 Rust 编写，是 zcashd 弃用工作的一部分。**ztreamer** 是由 Zcash Labs 开发的高性能 Rust 索引器，为公开的 fastz.cash 网络提供支持。
+如今有几种软件常用于为轻客户端提供服务。**lightwalletd** 是最初的服务，使用 Go 编写。**Zaino** 是较新的索引器，使用 Rust 编写，是 zcashd 弃用工作的一部分。**ztreamer** 是由 Zcash Labs 开发的高性能 Rust 索引器，为公开的 fastz.cash 网络提供支持。**zingod** 是来自 Zingo Labs 的生产级索引器。**Zinder** 是 Zcash Foundation 的自托管索引器（alpha）。**zero-indexer** 是来自 Shielded Labs、用于处理 pool 边界交易的专用隐私前端。实验性和早期选项也已出现（zebrad 原生 CompactTxStreamer、lightwalletd-rs）。
 
 ### 轻钱包服务器的作用
 
@@ -82,11 +89,28 @@ Tor 会切断你的 IP 地址与钱包流量之间的关联，从而隐藏上表
 
 从 3.20.0 版本起（2026 年 11 月），ZODL for Android 默认通过 [Oblivious HTTP](/zcash-tech/oblivious-http) 连接其服务器。钱包会为 ZODL 的 OHTTP 网关密封每个请求，并通过由独立运营者运行的中继发送。中继能看到你的 IP 地址，但看不到请求；网关及其背后的 lightwalletd 能看到请求，但只能看到中继的地址。只有在中继和网关运营者不合并各自记录的情况下，这种方式才能保护你；而且它只保护与 ZODL 自有服务器之间的连接，不保护你自行选择的自定义服务器。
 
+### 当前轻钱包服务器
+
+所有这些都实现了（或旨在实现）[lightwallet-protocol](https://github.com/zcash/lightwallet-protocol) 仓库中定义的同一 gRPC 服务，或作为其前端。适用于其中一个的钱包通常也适用于其他钱包；它们的差异在于性能、功能、成熟度、隐私增强功能以及获取链数据的方式。
+
+| 服务器 | 状态（2026 年 12 月） | 后端 | 备注 |
+|:--|:--|:--|:--|
+| **lightwalletd** | 生产环境 | JSON-RPC → Zebra / Zakura | 原始 Go 实现。v0.7.0（2026 年 12 月）新增 NU8 支持（PQ 透明地址、ZIP 248 v7 解析）。默认端口 `:9067`。 |
+| **Zaino**（`zainod`） | 可用于生产环境 | JSON-RPC 或同主机 Zebra 状态 | 来自 Zingo 团队的 Rust 索引器。近期版本约为 0.11.0。NU7 支持可在 `feat/nu7` 分支上使用。默认强制启用 TLS。可直接替换 lightwalletd。 |
+| **ztreamer** | 生产环境（fastz.cash） | 嵌入式或远程 Zakura | 来自 Zcash Labs 的高性能 Rust 索引器。v0.2+ 新增远程模式（从快照、节点或远程 Zakura 同步）和 P2P CompactTxStreamer。为区域性 [fastz.cash](https://fastz.cash) 网络提供支持。 |
+| **zingod** | 生产环境 | 验证器 + 本地索引 | Zingo Labs 索引器。高吞吐量，已为 NU7 做好准备。公共端点 `zec.global`。与 lightwalletd 使用相同协议。 |
+| **Zinder** | 早期 / alpha | 自有索引 + 适配器 | Zcash Foundation 自托管索引器。通过兼容性适配器提供 CompactTxStreamer 接口（并拥有更丰富的自有 WalletQuery API）。从 Zebra 或 Zakura 读取数据。提供公共 TLS 端点。 |
+| **zero-indexer** | 专用生产环境 | 位于现有轻钱包服务器前的垫片 | Shielded Labs 认证前端。批量处理并打乱跨 pool 边界（turnstile）的交易（Orchard 和 Sapling 迁移），使运营方难以将 IP 与公开的金额关联起来。对于支持它的钱包，可直接用作服务器地址。 |
+| **zebrad native** | 实验性 | 进程内 | CompactTxStreamer 本身内置的 Zebra（于 2026 年年中合并）。仅支持明文，不支持 TLS。适用于回环连接 / 开发；不适合公开暴露。 |
+| **lightwalletd-rs** | Beta | zebrad JSON-RPC 或同机状态 | Rust 重写版。默认启用 TLS。未经审计；有限的公共托管服务。 |
+
+**NU8 note（于 2026 年 12 月 17 日在区块 3,685,000 激活）：**服务器和钱包需要更新，以支持后量子透明地址和新的交易格式。lightwalletd 0.7.0 是参考升级版本；其他服务器正在跟进。
+
 ### Zaino：Rust 索引器
 
-[Zaino](/zcash-tech/zaino) 是 Zingo 团队使用 Rust 编写的索引器，旨在作为 zcashd 弃用工作的一部分取代 lightwalletd。它为轻客户端、全客户端和区块浏览器提供服务，并读取“由 Zebra 或 zcashd 全验证器”保存的链数据。
+[Zaino](/zcash-tech/zaino) 是由 Zingo 团队使用 Rust 编写的索引器，旨在作为 zcashd 弃用工作的一部分，取代 lightwalletd。它为轻客户端、全客户端和区块浏览器提供服务，读取由 Zebra 或 Zakura 全验证器保存的链数据。
 
-它仍在积极开发中，0.10.1 版本于 2026 年 9 月发布。在可行的情况下，它会尽量与 lightwalletd 保持向后兼容，因此钱包无需重写就能连接到它。
+该项目正处于积极开发中。近期版本（约 0.11.0）提升了并发能力，并新增了诸如 `GetStandardFee` 等功能。NU7 支持可在 `feat/nu7` 分支上使用。在可行的情况下，它力求与 lightwalletd 保持向后兼容，因此钱包无需重写即可指向它。除非明确禁用，否则默认强制使用 TLS。
 
 Zaino 有自己的页面，介绍其架构并配有示意图，因此本页只介绍它作为轻钱包服务器的作用。
 
@@ -100,28 +124,87 @@ fastz.cash 运行着多个区域边缘服务器（目前位于法兰克福、伦
 
 **隐私说明：** fastz.cash 也运行 Valar Group 的 wallet-pir 服务。Vizor 用户目前可以使用它进行隐私同步查询，减少服务器获知用户请求哪些 notes 或范围的元数据。这是在上文所述常见轻钱包威胁模型基础上增加的一层隐私保护；它不能取代 Tor，也不能取代对运营者的选择。
 
-ztreamer 是开源软件，可以独立运行（嵌入式 Zakura 节点模式或远程模式）。与 lightwalletd 和 Zaino 一样，它通过 gRPC 提供轻钱包协议服务。它仍在积极开发中，既被定位为生产基础设施，也被用作试验未来轻钱包协议改进的基础。
+ztreamer 是开源的，可以独立运行（嵌入式 Zakura 节点或远程模式——从快照、另一个 ztreamer 对等节点或远程 Zakura 节点同步）。与 lightwalletd 和 Zaino 一样，它通过 gRPC 提供轻钱包协议服务。它仍在积极开发中，既定位为生产基础设施，也作为未来轻钱包协议改进的试验场。v0.2+ 增加了远程模式和 P2P CompactTxStreamer 支持。
+
+### zingod
+
+[zingod](https://zingolabs.org/zingod/) 是来自 Zingo Labs 的生产级索引器。它会跟随一个或多个可信验证器（Zebra 或 Zakura），构建自己的索引，并提供标准的 CompactTxStreamer gRPC 服务。它具有高吞吐量，并已准备好支持 NU7。公共端点为 `zec.global`（状态见 [status.zec.global](https://status.zec.global)）。
+
+### Zinder
+
+[Zinder](/zcash-tech/zinder) 是一个自托管的 Zcash 索引器，使用 Rust 编写，由 Zcash Foundation 发布。它从 Zebra 或 Zakura 全节点读取一次链，存储一致的链视图（固定在一个“epoch”上），并同时向多个钱包、应用程序和浏览器提供该视图。
+
+连接方式有 2 种：
+
+- 与 lightwalletd 兼容、支持 `CompactTxStreamer` 的适配器，让现有轻钱包无需更改代码即可连接到它。
+- Zinder 自带功能更丰富的 `WalletQuery` gRPC API，供需要更多功能的客户端使用。
+
+目前它仍处于 alpha 阶段。原生 API、存储布局和部署拓扑仍在演进。Foundation 为 adapter 和原生 API 都运行着公共 TLS 端点。密钥和屏蔽扫描仍保留在钱包中。
+
+查看专门的[Zinder页面](/zcash-tech/zinder)，了解架构、要求（归档节点、特定的Zebra/Zakura版本）和设置。
+
+### zero-indexer
+
+[zero-indexer](https://github.com/ShieldedLabs/zero-indexer) 是由 [Shielded Labs](https://shieldedlabs.net) 构建的专用认证前端。它不能替代通用轻钱包服务器。它位于现有轻钱包服务器的前端，专为解决 pool 边界（“turnstile”）交易这一特定隐私问题而设计。
+
+当一笔屏蔽 note 跨越 pool 边界时（例如从 Orchard 或 Sapling 迁移出去），金额会按设计在链上变得可见，以便验证 turnstile。因此，普通轻钱包服务器的运营者可以将发送交易的 IP 地址与披露的金额关联起来。zero-indexer 会减少这种关联：
+
+- 一个小型 **shim**（在经过远程证明的 enclave 中运行）部署在普通轻钱包服务器前端。
+- shim 将跨越 pool 边界的交易交给 **hub**。
+- 每约 60 个区块（约 25 分钟），hub 会验证并发布打乱顺序后的批次。
+- 交易查询也会经过 hub，因此运营者无法轻易监视钱包获取刚刚发送的交易。
+
+零索引器适配层实现了相同的轻钱包协议（ZIP-307），因此对于支持该协议的钱包，只需更换服务器地址即可。公开示例包括 `zero.zec.rocks:443` 和 `shield.fastz.cash:443`。认证状态发布在 [ZecBlock](https://zecblock.com/network/attestations)。
+
+如果你要在不同 pool 之间迁移资金，并希望额外防止运营方将你的 IP 与公开的金额关联起来，这一功能就最为适用。对于常规的屏蔽同步和发送操作，它是可选的。
 
 ### 自行运行
 
-最好的选择是自己成为运营者，从而彻底消除信任问题。这 3 种服务器都是开源软件：Go 编写的 [lightwalletd](https://github.com/zcash/lightwalletd)、使用 Rust 编写的 [Zaino](https://github.com/zingolabs/zaino)，以及使用 Rust 编写的 [ztreamer](https://github.com/zcashlabs/ztreamer)。它们从全验证器读取数据，因此你还需要 [Zebra](/zcash-tech/zebra-full-node) 或 Zakura。zec.rocks 服务器通过 [Zcash Stack](/guides/zcash-stack) 部署。这是一个开源 Helm chart 和 Docker Compose 工具包，可将 Zebra 和 lightwalletd 一起运行。
+最稳妥的选择是自己运营，这样就完全消除了信任问题。主要的开源服务器包括：
+
+- [lightwalletd](https://github.com/zcash/lightwalletd)（Go）
+- [Zaino](https://github.com/zingolabs/zaino)（Rust）
+- [ztreamer](https://github.com/zcashlabs/ztreamer)（Rust）
+- [zingod](https://zingolabs.org/zingod/)（Zingo Labs）
+- [Zinder](/zcash-tech/zinder)（Zcash Foundation，alpha）
+- [zero-indexer](https://github.com/ShieldedLabs/zero-indexer)（Shielded Labs，专用前端）
+
+它们从全节点验证器读取数据，因此你也会需要 [Zebra](/zcash-tech/zebra-full-node) 或 Zakura。典型技术栈：
+
+- Zebra 或 Zakura + lightwalletd
+- Zebra 或 Zakura + Zaino
+- Zakura（嵌入式或远程）+ ztreamer
+- Zebra 或 Zakura + zingod
+- Zebra 或 Zakura + Zinder（带有其 lightwalletd 适配器）
+- 现有轻钱包服务器 + zero-indexer 垫片（用于 turnstile 隐私）
+
+服务器通过 [Zcash Stack](/guides/zcash-stack) 部署 zec.rocks，这是一套开源 Helm chart 和 Docker Compose 工具包，可将 Zebra 与 lightwalletd（或 Zaino）一同运行。
 
 ## 实际应用
 
 ### 服务器列表
 
-[hosh.zec.rocks](https://hosh.zec.rocks/zec) 仪表板会追踪公开服务器及其运行状况，可用于检查哪些服务器实际在线。[status.zec.rocks](https://status.zec.rocks/) 会显示服务状态。要查看 fastz.cash 网络，请访问 [status.fastz.cash](https://status.fastz.cash)。
+[hosh.zec.rocks](https://hosh.zec.rocks/zec) 仪表板会追踪公共服务器及其运行状况，可在此查看哪些服务实际在线。[status.zec.rocks](https://status.zec.rocks/) 显示服务状态。要查看 fastz.cash 网络，请访问 [status.fastz.cash](https://status.fastz.cash)。要查看 zingod，请访问 [status.zec.global](https://status.zec.global)。
 
-编写本页时，该仪表板上列出的服务器：
+撰写本文时，公开仪表板上列出的服务器：
 
-| 服务器 | 说明 |
+| 服务器 | 备注 |
 |:--|:--|
-| zec.rocks:443 | 旁边还列出了区域端点：na.zec.rocks、eu.zec.rocks、ap.zec.rocks 和 sa.zec.rocks |
-| zec-node.cakewallet.com:443 | 使用 Cake Wallet 的域名 |
-| zec.0xrpc.io:443 | 由 0xRPC 运行，该服务为多个链提供免费公共端点，并征求捐款以满足容量需求 |
-| zaino.unsafe.zec.rocks:443 | Zaino 实例。请留意主机名，并将其视为实验性服务 |
+| zec.rocks:443 | 区域端点也列在 na.zec.rocks、eu.zec.rocks、ap.zec.rocks 和 sa.zec.rocks |
+| zec-node.cakewallet.com:443 | 位于 Cake Wallet 的域名上 |
+| zec.0xrpc.io:443 | 由 0xRPC 运营，为多个链提供免费的公共端点，并接受捐款以维持容量 |
+| zaino.unsafe.zec.rocks:443 | 一个 Zaino 实例。请留意主机名，并将其视为实验性服务 |
 | testnet.zec.rocks:443 | 测试网；另有一个 Zaino 测试网实例，列于 zaino.testnet.unsafe.zec.rocks |
+<<<<<<< Updated upstream
+| rpc.fastz.cash | 由 Zcash Labs 提供的公共 ztreamer 网络。请查看 status.fastz.cash 获取区域端点和运行状况。 |
+| zec.global | 由 Zingo Labs 提供的 zingod 公共端点。请查看 status.zec.global。 |
+| zero.zec.rocks:443 | zero-indexer（Shielded Labs）。照常同步；Orchard/Sapling turnstile 交易会发送到一个共享中心，由该中心批量发布并打乱顺序。认证状态见 [ZecBlock](https://zecblock.com/network/attestations)。 |
+| shield.fastz.cash:443 | Zcash Labs 的 zero-indexer 服务器，设计与 zero.zec.rocks 相同。 |
+=======
 | rpc.fastz.cash | 由 Zcash Labs 提供的公开 ztreamer 网络。请查看 status.fastz.cash，了解区域端点和运行状况。 |
+| zero.zec.rocks:443 | 运行 [zero-indexer](https://github.com/ShieldedLabs/zero-indexer)：照常同步；Orchard 交易会发送到一个共享 hub，由其发布。证明状态见 [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Zcash Labs 的 zero-indexer 服务器，设计与 zero.zec.rocks 相同 |
+>>>>>>> Stashed changes
 
 请查看仪表板，而不要仅凭这份列表判断。运营者会来来去去，这样的页面也会逐渐过时。
 
@@ -171,13 +254,16 @@ ztreamer 是开源软件，可以独立运行（嵌入式 Zakura 节点模式或
 
 ## 相关页面
 
-- [谁能看到你的 Zcash Payment](/start-here/who-can-see-your-zcash-payment) — 从入门角度探讨同一个问题。
-- [Oblivious HTTP（OHTTP）](/zcash-tech/oblivious-http) — 介绍 ZODL 的隐私连接如何向其服务器隐藏你的 IP 地址，以及它与 Tor 的比较。
-- [区块浏览器能看到什么](/zcash-tech/what-a-block-explorer-can-see) — 介绍链上可见的内容，以及服务器端可见内容的区别。
-- [Zaino](/zcash-tech/zaino) — 架构图，以及 Rust 索引器的更广泛作用。
-- [Zinder](/zcash-tech/zinder) — Zcash Foundation 的 alpha 索引器，它通过兼容 lightwalletd 的适配器为轻钱包提供服务。
-- [Zebra 全节点](/zcash-tech/zebra-full-node) — 轻钱包服务器读取数据所使用的验证器。
-- [Zcash 钱包同步](/zcash-tech/zcash-wallet-syncing) — 介绍服务器发送的紧凑区块如何由钱包处理。
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — fastz.cash 网络使用的高性能 Rust 索引器。
+- [谁能看到你的Zcash Payment](/start-here/who-can-see-your-zcash-payment)——以入门级视角探讨同一个问题。
+- [Oblivious HTTP（OHTTP）](/zcash-tech/oblivious-http)——ZODL的私密连接如何向其服务器隐藏你的 IP 地址，以及它与Tor的比较。
+- [区块浏览器能看到什么](/zcash-tech/what-a-block-explorer-can-see)——链上可见的内容，与服务器端可见的内容相对。
+- [Zaino](/zcash-tech/zaino)——架构图，以及Rust索引器更广泛的作用。
+- [Zinder](/zcash-tech/zinder)——Zcash Foundation的 alpha 索引器，通过兼容lightwalletd的适配器为轻钱包提供服务。
+- [Zebra全节点](/zcash-tech/zebra-full-node)——轻钱包服务器读取数据的验证者。
+- [Zakura节点](/zcash-tech/zakura-node)——替代全节点（从Zebra分叉而来，支持修剪和快照）。
+- [Zcash钱包同步](/zcash-tech/zcash-wallet-syncing)——服务器发送的紧凑区块如何由你的钱包处理。
+- [ztreamer](https://github.com/zcashlabs/ztreamer)——fastz.cash 网络使用的高性能Rust索引器。
+- [zingod](https://zingolabs.org/zingod/)——Zingo Labs生产级索引器。
+- [zero-indexer](https://github.com/ShieldedLabs/zero-indexer)——用于私密 pool 边界迁移的Shielded Labs证明前端。
 
-**最后更新：**2026 年 11 月
+**最后更新：** 2026年12月

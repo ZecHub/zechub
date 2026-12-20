@@ -8,11 +8,11 @@
 
 ## TL;DR
 
-* Dal 23 settembre 2026, Ledger Wallet Desktop supporta gli ZEC schermati. Un account Zcash ha un saldo trasparente e un saldo privato nella pool Ironwood.
+* Dal 23 settembre 2026, Ledger Wallet Desktop supporta le ZEC schermate. Un account Zcash ha un saldo trasparente e un saldo privato nella pool Ironwood.
 * Per ora solo desktop. Il supporto mobile è annunciato come "in arrivo".
-* Ti servono un Nano S Plus, un Nano X, uno Stax o un Flex (non il Nano S originale), Ledger Wallet Desktop 4.21+ e l'ultima versione dell'app Zcash.
+* Ti servono un Nano S Plus, un Nano X, uno Stax o un Flex (non il Nano S originale), la versione più recente di Ledger Wallet Desktop (almeno la 4.25.0) e l'app Zcash 3.12.0 o successiva. Le versioni precedenti non possono firmare transazioni Zcash da NU7 (6 novembre 2026), e le versioni dell'app precedenti alla 3.12.0 non accettano l'ID di ramo NU8 (NU8 si attiva al blocco 3.685.000, il 17 dicembre 2026).
 * Clicca una volta sola su **Enable shielded**: il tuo Ledger esporta le chiavi di visualizzazione così l'app desktop può trovare i tuoi fondi privati. Le chiavi di spesa non lasciano mai il dispositivo.
-* Ricevi sull'indirizzo privato (u1...) quando puoi. Spostare ZEC dal saldo trasparente al privato funziona, ma collega i due.
+* Ricevi sull'indirizzo privato (u1...) quando puoi. Spostare ZEC dal saldo trasparente al saldo privato funziona, ma collega i due.
 * Ogni invio viene controllato e firmato sulla schermata del Ledger. Verifica lì gli indirizzi, carattere per carattere.
 
 ## Spiegazione di base
@@ -32,8 +32,8 @@ Il 23 settembre 2026 Ledger ha aggiunto il supporto nativo per gli ZEC schermati
 ## Preparazione
 
 - Un dispositivo Ledger che esegue l'app Zcash: Nano S Plus, Nano X, Stax o Flex. L'app Zcash attuale non è progettata per il Nano S originale.
-- Ledger Wallet Desktop 4.21 o successivo, da scaricare solo da [ledger.com](https://www.ledger.com). Questa guida ha usato la versione 4.24.0.
-- L'ultima versione dell'app Zcash sul tuo Ledger (3.9.4 quando questa guida è stata scritta).
+- L'ultima versione di Ledger Wallet Desktop, almeno la 4.25.0, da scaricare solo da [ledger.com](https://www.ledger.com). ZEC schermato è arrivato nella versione 4.21, ma la 4.25.0 è la prima versione che firma usando il branch ID di consenso di NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 si è attivato al blocco 3,543,405 il 6 novembre 2026. La 4.33.0 è la prima versione il cui signer di Zcash ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) supporta il branch ID di NU8. Ledger non ha pubblicato una versione minima per Desktop per NU8, quindi aggiorna all'ultima versione disponibile. Gli screenshot di questa guida sono stati fatti con la versione 4.24.0.
+- L'app Zcash versione 3.12.0 o successiva sul tuo Ledger. La versione 3.10.0 è stata la prima ad accettare il branch ID di consenso di NU7, mentre la 3.12.0 è la prima ad accettare quello di NU8 ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Questa guida è stata scritta con la versione 3.9.4.
 - Una piccola quantità di ZEC per fare le prove. Ogni passaggio qui sotto è stato eseguito sulla mainnet con 0,001 ZEC. Ogni transazione costa una piccola commissione di rete (0,00015 ZEC nel nostro test).
 - La tua frase di recupero di 24 parole resta su carta. Non digitarla mai su un computer e non condividerla.
 
@@ -95,8 +95,8 @@ Il 23 settembre 2026 Ledger ha aggiunto il supporto nativo per gli ZEC schermati
 
 - Lo ZEC schermato su Ledger per ora funziona solo su desktop (verificato il 15 ottobre 2026).
 - Il saldo privato di Ledger Wallet usa la pool Ironwood.
-- Ledger dice che puoi condividere con un consulente fiscale l'accesso in sola lettura alla cronologia delle tue transazioni. Chiunque abbia la tua chiave di visualizzazione può vedere la tua cronologia schermata, quindi condividila solo di proposito.
-- Le schermate del dispositivo in questa guida sono state catturate con l'emulatore Speculos di Ledger (Nano S Plus) che esegue l'app Zcash 3.9.4, collegato a Ledger Wallet Desktop 4.24.0 sulla mainnet di Zcash. Un Ledger fisico esegue la stessa app e mostra le stesse schermate.
+- Ledger dice che puoi condividere con un consulente fiscale l'accesso in sola lettura alla cronologia delle tue transazioni. Chiunque abbia le tue chiavi di visualizzazione può vedere la tua cronologia schermata, quindi condividila solo di proposito.
+- Le schermate del dispositivo in questa guida sono state catturate con l'emulatore Speculos di Ledger (Nano S Plus) che esegue l'app Zcash 3.9.4, collegato a Ledger Wallet Desktop 4.24.0 sulla mainnet di Zcash. Un Ledger fisico esegue la stessa app e mostra le stesse schermate. Entrambe le versioni precedono NU7, quindi installa le versioni indicate nella sezione Preparazione.
 
 ## Aiuto extra
 

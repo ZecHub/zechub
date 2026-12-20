@@ -1,183 +1,272 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Lightwallet_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Aɖe Axɔta"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 
-# Zcash Lightwallet Ƒe ɣaɣla dzesi ŋɔŋlɔwo
+# Zcash Lightwallet Nodes
 
-## Nya veviwo
+## TL;DR
 
-* Ame geɖewo zã Zcash to nyatakaka si hiã ƒe mɔ dzi, eye esia meɖea gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu blibo o. Esi wòle eme la, eƒoa nu kple server si ɖo dɔ siawo xoxo.
-* Software etɔ̃ siwo zãa nyatakaka si hiã ƒe mɔwo egbe lae nye **lightwalletd** (gbãtɔ, Go), **Zaino** (Rust indexer), kple ztreamer (Zcash Labs ƒe Rust indexer si dɔa ŋutɔ sesẽ, eye wòna fastz.cash ƒe network si le gbɔna la dɔ).
-* Wò safuiwo meɖoa wò legba la o, eye server la mate ŋu aɖu wò ga alo axlẽ ga siwo kple nya kpuiwo le gaɖoɖo ɣaɣla blibo me o.
-* Nu si server la ate ŋu anya ŋutɔe nye wò IP address kple ɣeyiɣi si wòwɔa dɔwo — gaɖoɖo ɣaɣla le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi la, ke wò kadodo kple server la mele ɣaɣla me o.
-* Tor ɖea IP identifier la ɖa; e le gakotokuwo siwo woɖo ɖe `zcash_client_backend` dzi la me, eye le ZODL me la, enye ɖoɖo le Advanced Settings me.
-* ZODL na Android (3.20.0 kple esiwo vae megbe) hã ɣaɣla wò IP le ɖoɖo me zi gbãtɔ to kadodo ɣaɣla si zãa [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http): relay la kpɔa wò IP, gake menya wò biabiawo o, eye ZODL ƒe gateway la kpɔa wò biabiawo, gake menya wò IP o.
-* Àte ŋu atrɔ server si wò gakotoku zãa, alo aɖo wò tɔ — lightwalletd, Zaino, kple ztreamer siaa nye open source.
+* Azɔla geɖe zã Zcash le nyatakaka si hiã ƒe mɔ (light wallet) me, si meɖea gaɖoɖowo ƒe ɖoɖonu blibo o. Esi wòle esia teƒe la, eƒoa nu kple server si wòwɔ dɔ sia xoxo.
+* Server siwo ƒu open-source software ƒe mɔ̃ɖoɖo la me, eye wòwɔ light-wallet protocol (`CompactTxStreamer` / ZIP-307) la zã:
+  - **lightwalletd** (gbãtɔ, Go) — esi xɔ ŋkɔɖoɖo ƒe ŋkeke geɖe wu; v0.7.0 (December 2026) tsɔ NU8 kple post-quantum nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi ƒe kpekpeɖeŋu kpe ɖe eŋu.
+  - **Zaino** (`zainod`, Rust) — indexer si wòwɔ ɖe post-zcashd ƒe ŋkekea ŋu; wòate ŋu atsɔ xɔ lightwalletd teƒe, eye Umbriel Systems Ltd. le eŋu dzikpɔm fifia.
+  - **ztreamer** (Rust, Zcash Labs) — indexer si wòle sesẽ ŋutɔ, eye wòtsɔa ŋusẽ [fastz.cash](https://fastz.cash) network si le gbɔna la; eƒo embedded alo remote Zakura ŋu.
+  - **zingod** (Zingo Labs) — indexer si wòle production me, eye wòxɔa nyatakaka geɖe; public endpoint le `zec.global`.
+  - **Zinder** (Zcash Foundation, alpha) — indexer si wòwɔ ɖe wò ŋutɔ dzi, kple adapter si le lightwalletd kple API si wòle kpekpeɖeŋu geɖe.
+  - **zero-indexer** (Shielded Labs) — front-end si wòdzɔe kple attestation, eye wòtsɔa gaɖoɖo siwo do gaƒuƒoƒo ƒe teƒe (turnstile) ƒu ɖe ƒuƒoƒo me, eye wòtsɔa wo ŋuƒo ɖe ɖoɖonu me, ale be ɣaɣla naxɔ ŋusẽ wu.
+  - Bubuwo (esiwo wòle experimental alo wòdze egɔme le ŋkekevi): zebrad ƒe native CompactTxStreamer, lightwalletd-rs.
+* Wò safuiwo meɖoa wò mɔ̃ɖeƒe o, eye server mate ŋu azã wò ga alo akpɔ gaɖoɖo kple nya kpui siwo le gaɖoɖo ɣaɣla blibo me o.
+* Esi server ate ŋu anya nyuie enye wò IP address kple ɣeyiɣi si wòwɔa dɔ — gaɖoɖo ɣaɣla doa ɣaɣla nu si wòle gaɖoɖowo ƒe ɖoɖonu dzi, ke menye wò kɔkɔe kple server la o.
+* Tor ɖea IP identifier ɖa; wòle gakotoku siwo wòwɔ ɖe `zcash_client_backend` dzi la me, eye le ZODL me la, wòle Advanced Settings me ɖoɖo.
+* ZODL na Android (3.20.0 kple esiwo va emegbe) hã ɣaɣla wò IP le mɔ̃ɖeƒe me le [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) to mɔ̃ɖeƒe ɣaɣla siwo wòzãna la dzi: relay kpɔa wò IP, ke menya wò biabiawo o, eye ZODL ƒe gateway kpɔa wò biabiawo, ke menya wò IP o.
+* Àte ŋu atrɔ server si wò gakotoku zãna, alo awɔ wò ŋutɔ. Server siwo katã le afisia la le open source, eye wòxɔa nyatakaka tso full node (Zebra alo Zakura) me.
 
-## Nyateƒe siwo le eƒe ta me
+## Core Explanation
 
-Ame geɖewo zã Zcash to nyatakaka si hiã ƒe mɔ dzi, eye esia meɖea gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu blibo o. Esi wòle eme la, eƒoa nu kple server si ɖo dɔ siawo xoxo. Page sia ɖe server siawo, nu siwo ate ŋu akpɔ kple esiwo mate ŋu akpɔ le wò ŋuti o, ale si nàte ŋu akplɔ wò kadodo to Tor dzi, kple ale si nàtrɔ server si wò gakotoku zãa la me.
+Azɔla geɖe zã Zcash le nyatakaka si hiã ƒe mɔ (light wallet) me, si meɖea gaɖoɖowo ƒe ɖoɖonu blibo o. Esi wòle esia teƒe la, eƒoa nu kple server si wòwɔ dɔ sia xoxo. Page sia ɖeɖe nu tso server siawo ŋuti, nu siwo wòate ŋu akpɔ kple esiwo mate ŋu akpɔ tso wò ŋuti, ale si nàtsɔ wò kɔkɔe aɖo Tor dzi, kple ale si nàtrɔ server si wò gakotoku zãna.
 
-Dɔwɔnu etɔ̃ siwo naa nyatakaka si hiã ƒe mɔwo dɔ le egbe la. **lightwalletd** nye dɔwɔnu gbãtɔ, woŋlɔ le Go me. **Zaino** nye indexer yeye si woŋlɔ le Rust me, si wowɔ abe zcashd ƒe ɖoɖoɖeɖe dɔ la ƒe akpa ene. **ztreamer** nye Rust indexer si dɔ wɔna ŋutɔ, si tso Zcash Labs, eye wòna fastz.cash ƒe network si le mɔa dzi la dɔ.
+Software ƒe akpa geɖe zãa wò ŋutɔ tsɔa nɔa light walletwo me le egbea. **lightwalletd** nye dɔwɔƒe gbãtɔ, eye woŋlɔe le Go me. **Zaino** nye indexer yeye si woŋlɔ le Rust me, si wowɔ ɖe zcashd ƒe ɖeɖe ƒe dɔwɔwɔ me. **ztreamer** nye Rust indexer si wòle sesẽ ŋutɔ tso Zcash Labs, eye wòtsɔa ŋusẽ na public fastz.cash network. **zingod** nye indexer si le production me, tso Zingo Labs. **Zinder** nye Zcash Foundation ƒe indexer si wòwɔ ɖe wò ŋutɔ dzi (alpha). **zero-indexer** nye ɣaɣla front-end si le gaƒuƒoƒo ƒe teƒe ƒe gaɖoɖowo ŋu, tso Shielded Labs. Experimental kple esiwo dze egɔme le ŋkekevi hã li (zebrad ƒe native CompactTxStreamer, lightwalletd-rs).
 
-### Nu si server aɖe si se nyatakaka si hiã ƒe mɔwɔ la wɔna
+### Nu si light wallet server wɔna
 
-Server si se nyatakaka si hiã ƒe mɔwo la le wò gakotoku kple Zcash ƒe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dome, eye ena wòkpɔ ɖoɖonu la ƒe nɔnɔme si zã bandwidth sue. Ewɔ nu etɔ̃ na wò.
+Light wallet server nɔa wò gakotoku kple Zcash gaɖoɖowo ƒe ɖoɖonu dome, eye wòna wò nɔnɔme si zãa bandwidth bɔbɔe le ɖoɖonu la me. Ewɔa nu etɔ̃ na wò.
 
-Ena compact blocks. Le gaɖoɖowo ƒuƒoƒo blibo siwo teƒe la, etsɔa nɔnɔme kpui si de nu si gakotoku hiã ko la: wòanya gaɖoɖo ɖe wò gaɖoƒe ƒe dzesi ɣaɣla la, wòanya wò didienuwo ƒe zãzã, eye wòatrɔ wò witnesses.
+Eɖoa compact blocks. Esi meɖea block blibo o la, etɔa nɔnɔme kpui si ƒo nu si gakotoku hiã be wòanya be fexexe va ɖo gaɖoƒe ƒe dzesi ɣaɣla, wòanya be wòtsɔ didienuwo, eye wòatrɔ wò witnesses.
 
-Eƒoa wò gaɖoɖowo. Ne èɖo gaɖoɖo la, wò gakotoku tsɔa gaɖoɖo si wòwu la na server la, eye server la ɖea egblɔ na network la.
+Eɖoa wò gaɖoɖowo. Ne èɖo fexexe la, wò gakotoku tsɔa gaɖoɖo si wòwɔ nu eye wòtsɔ ɖo server, eye wòɖea ɖo network.
 
-Eɖoa ɖoɖonu ƒe biabiawo ŋu, abe height si li fifia kple adzɔ ƒe nyatakaka si wò gakotoku hiã ene.
+Eɖoa ɖoɖonu ƒe biabiawo ŋu, abe height si le fifia kple adzɔ ƒe nyatakaka si wò gakotoku hiã ene.
 
-Wò gakotoku la wɔa dɔ ɣaɣla la le wò ŋutɔ ƒe device me. Wòasafuiwo le esi, etsɔ trial-decrypt na gaɖoɖowo be yanya wò didienuwo, eye ewɔa gaɖoɖowo eye wòde podpisia wo le wò device dzi.
+Wò gakotoku la wɔa ɣaɣla dɔ le wò ŋutɔ mɔ̃ɖeƒe dzi. Etsɔa wò safuiwo le eme, wòtsɔ trial-decrypt ɖoa blockwo be yeakpɔ wò didienuwo, eye wòwɔa gaɖoɖowo eye wòtsɔa asi te ɖe wo ŋu le wò mɔ̃ɖeƒe dzi.
 
-### Nu si server la ate ŋu akpɔ kple esi mate ŋu akpɔ o
+### Nu si server ate ŋu akpɔ kple esi mate ŋu akpɔ
 
-Esiae nye akpa si le bɔbɔe be woase egɔme naɖe. Wò safuiwo meɖoa wò device la ɖa o, gake esia menye be server la menya naneke le wò ŋuti o lae nye o.
+Esi nye akpa si wòate ŋu awɔ vodada le ŋu. Wò safuiwo meɖoa wò mɔ̃ɖeƒe o, ke esia menye be server menya naneke tso wò ŋuti o.
 
-Afɔɖeɖe si míexɔ le [Zcash gakotoku ƒe ŋusẽɖeɖe ƒe nɔnɔme](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) me, eye ne ehiã na wò la, xe ɖe eŋu blibo. Eɖea adversary ƒomevi geɖewo fia. Adversary si vevie na page sia nye ame si ate ŋu akpɔ traffic si le wò gakotoku kple internet dome, eye le server kple internet dome hã. Ame si ɖoa server la dze le teƒe sia ƒe akpa aɖe me, elabena wò gakotoku la dɔa kadodo kple wo ŋutɔ.
+Nɔnɔme si míetsɔ le afisia nye [Zcash wallet app ƒe threat model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html), si dze be nàxle blibo ne èdi be nànya esia. Eɖea adversary ƒomevi geɖe fia. Esi wòkpɔa le page sia ŋu enye adversary si ate ŋu akpɔ dzesi le wò gakotoku kple internet dome, eye le server kple internet dome. Ame si dzikpɔa server la le nɔnɔme sia me le afã aɖe me, elabena wò gakotoku dea eƒe kɔkɔe ɖe wo ŋu.
 
-Míadzro nu siwo le ɣaɣla me la gbã. Le adversary ɖesiaɖe si le nɔnɔme la te, ame si wɔ server la nu hã, la, "mate ŋu anya user la ƒe cryptographic key material (spending keys, viewing keys, seed phrase, etc.) aɖeke o", mate ŋu aɖu wò ga o, eye mate ŋu awɔ be nàɖo gaɖoɖo si mewɔ be yèɖo o la o. Ga siwo kple nya kpuiwo le gaɖoɖo ɣaɣla blibo me la nɔa ɣaɣlaŋlɔŋlɔ me.
+Míade egɔme kple esi woɣaɣla. Against adversary ɖesiaɖe le model la me, si kpe ɖe esi si le server la ɖo kple esia ŋu hã, "mate ŋu anya user ƒe cryptographic key material (spending keys, viewing keys, seed phrase, etc.) o", mate ŋu afia wò ga o, eye mate ŋu awɔ be nàɖo ga si mèdi be nàɖo o. Gaɖoɖo ɣaɣla blibo me la, gaƒoƒo kple nya kpuiwo le ɣaɣla me.
 
-Esi megale ɣaɣla me o la hã li. Ŋusẽɖeɖe ƒe nɔnɔme la ɖea nɔnɔme siawo fia be wonye ŋuʋu siwo le traffic-kpɔla adversary kple ŋuʋu:
+Esiwo meɣaɣla o hã li. Threat model la ɖea esiawo fia abe vodada si le dzesi na adversary si le traffic kpɔm ene:
 
-| Ŋuʋu | Ale |
+| Vodada | Ale si wòwɔna |
 |:--|:--|
-| Nya wò ame si nye | "Adversary la nya user la ƒe IP address, si ate ŋu akplɔ wo yi user la ƒe ameŋutinya ŋu" |
-| Nya teƒe si wò le le susu me | Wòɖo wò IP la ɖe "geolocation database me be woaɖo susu le woƒe teƒe ŋu" |
-| Nya be wòɖo alo xɔ gaɖoɖo ɣaɣla le ɣeyiɣi aɖe me | Gaɖoɖo ɖoɖo la "zãa bandwidth bubu, si wòle si woɖe kadodo la ɣaɣla ɖo hã" Meɖoɖo la gblɔ be server la ŋutɔ kpɔa nu si wòɖoa alo xɔa la |
-| Nya gaɖoɖowo ƒe xexlẽme si wòwɔ le ɣeyiɣi didi me | Bandwidth ƒe nɔnɔme mawo, si woɖoa ŋku ɖe wo ŋu le ɣeyiɣi didi me |
-| Ɖo ŋku ɖe fexexe ƒe nɔnɔme siwo gbugbɔna ŋu | Ŋku ɖoɖo ɖe ɣeyiɣi si nuwɔna le |
-| Nya be gaɖoƒe ƒe dzesi aɖe nye tɔwò | Adversary si nya gaɖoƒe ƒe dzesi la xoxo "ate ŋu aɖo ga ɖe gaɖoƒe ma dzi, eye wòakpɔ be bandwidth ƒe nɔnɔme gãwo le" le wò gakotoku si xɔa gaɖoƒe la me |
+| Be wòanya ame si nènye | "Adversary la nya user ƒe IP address, si ate ŋu aɖo eƒe ŋkɔ ŋutɔ ŋu" |
+| Be wòanya afi si nèle | Wòkpɔa wò IP le "geolocation database me be wòakpɔ afi si nèle" |
+| Be wòanya be nèɖo gaɖoɖo ɣaɣla, kple ɣeyiɣi si nèɖoe alo xɔe | Ɖoɖo "zãa bandwidth geɖe, si wòle dzesi le connection ɣaɣla me hã". Model la ɖo ŋku edzi be ɖoɖo kple xɔxɔ ƒe akpa le dzesi na server la ŋutɔ |
+| Be wòaxlẽ gaɖoɖo si nèwɔ le ɣeyiɣi me | Bandwidth ƒe nɔnɔme siawoe, si wòkplɔ ɖe ɣeyiɣi didi ŋu |
+| Be wòakpɔ fexexe ƒe nɔnɔme siwo dzudzɔa | Wòkpɔ ɣeyiɣi si dɔwɔwɔ vaa |
+| Be wòanya be gaɖoƒe ƒe dzesi aɖe nye tɔwò | Adversary si nya gaɖoƒe ƒe dzesi aɖe xoxo "ate ŋu aɖo ga ɖe gaɖoƒe sia ŋu eye wòakpɔ be bandwidth ƒe dzesiwo tsi ɖe dzi" tso wò gakotoku si le eŋu la |
 
-Meɖoɖo la hã gblɔ be le nɔnɔme si dzɔna le ŋutɔ la me la, "trust relationship li le user kple lightwalletd server la dziŋɔlɔla dome".
+Model la hã ɖo ŋku edzi be nɔnɔme si dzɔna le dzesi me la ɖoa "trust relationship between the user and the lightwalletd server operator" ɖo.
 
-Nya si míate ŋu agblɔ le nyateƒe me le afɔɖeɖe sia ŋu lae nye esia. Server si se nyatakaka si hiã ƒe mɔwo la mate ŋu aɖu wò ga o, eye mate ŋu axlẽ ga siwo alo nya kpui siwo le wò gaɖoɖo ɣaɣla me o. Nu si ate ŋu anya ŋutɔe nye wò IP address kple ɣeyiɣi si wòwɔa dɔwo, eye nu eve siawo ɖekaɖeka ate ŋu agblɔ nu geɖe le ame ŋu. Gaɖoɖo ɣaɣla ɖea nu siwo dzɔna le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi ɣaɣla. Womeɖea wò kadodo kple server la ɣaɣla le wo ŋutɔ o.
+Esi míate ŋu agblɔ le nyateƒe me lae nye esia. Light wallet server mate ŋu azã wò ga o, eye mate ŋu axlẽ gaƒoƒo alo nya kpui siwo le wò gaɖoɖo ɣaɣla me o. Esi wòate ŋu anya nyuie nye wò IP address kple ɣeyiɣi si wòwɔa dɔ, eye nu eve siawo ƒoƒuɖeanyi ta ŋutɔ tso ame ŋu. Gaɖoɖo ɣaɣla ɣaɣla nu si wòle gaɖoɖowo ƒe ɖoɖonu dzi. Womeɣaɣla wò kɔkɔe kple server la le woawo ŋutɔ ŋu o.
 
-## Nɔnɔme / Nɔnɔme si wòte ŋu adzro
+## Visual / Analogy
 
-Bu nu abe agbalẽxɔƒe kɔkɔ si si nyagbalẽ siwo woŋlɔ xoxo katã le ene. Ɣaɣla dzesi ŋɔŋlɔ blibo nye agbalẽxlẽla si kɔ archive blibo la yi aƒe. Gakotoku si hiã ƒe mɔ nye agbalẽxlẽla si bia agbalẽxɔƒela la be wòana wo gbe sia gbe ƒe nyatakaka kpui — pepa sue si wòtsɔa nu si de vevie hã ko, be wòanya ne nu aɖe kplɔ eya ŋu.
+Ɖo ŋku be esi le gbedoxɔ si ƒe agbalẽdzraɖoƒe si de nuŋlɔɖi siwo woŋlɔ xoxo la katã la dzi. Full node nye agbalẽxɔla si kplɔ nuŋlɔɖi dzraɖoƒe la katã yi aƒe. Light wallet nye agbalẽxɔla si bia agbalẽdzraɖoƒela be wòana daily digest — ŋɔŋlɔvi kpuie si kplɔ nu bɔbɔe be wòakpɔ be naneke dzɔ le nu si do eŋu.
 
-Wotsɔ ɣaɣla ɖo nyatakaka kpui la ŋu: agbalẽxɔƒela la ŋutɔ wɔe, gake mate ŋu axlẽ nu siwo hia na wò o, eye wòʋuae le wò aƒe me kple wò ŋutɔ ƒe safui. Esiae nye compact block, eye ʋuʋu la nye trial-decryption le wò device me.
+Wodze digest la ɣaɣla: agbalẽdzraɖoƒela ƒoa nu ɖe eme, ke menya nu siwo dze wò ŋu o, eye wò ɖea ɣaɣla le wò aƒe me kple wò safui ŋutɔ. Esiae nye compact block, eye ɣaɣlaɖeɖe la nye trial-decryption le wò mɔ̃ɖeƒe dzi.
 
-Gake agbalẽxɔƒela la kpɔa agbalẽxlẽla si va, ɣeyiɣi si wòva, eye nu si wòkɔ yi la ƒe klosalawo hã. Esiae nye IP address kple ɣeyiɣi — wòkpɔna le desk la dzi, aleke envelope la ɣaɣla nenye o. Tor sɔ ɖe courier si meɖe ameŋkɔ o la dzi: agbalẽxɔƒela la tsɔa bundle ma ke na ame la, gake menya aƒe si wòayi o.
+Gake agbalẽdzraɖoƒela la kpɔa agbalẽxɔla si va, ɣeyiɣi si wòva le, kple akpa si wòkplɔ le eƒe asi. Esia nye IP address kple ɣeyiɣi — esi le dzesi tso desk la dzi, ne envelope la ɣaɣla nyuie hã. Tor nye nɔnɔme si sɔ kple anonymous courier: agbalẽdzraɖoƒela la xɔa akpa sia ɖe asi na wò, gake menya aƒe si wòle yi o.
 
-## Nyatakaka didi
+## Deep Dive
 
-### Kadodo ɖoɖo to Tor dzi
+### Kɔkɔe ɖo Tor dzi
 
-Tor ɖea wò IP address kple wò gakotoku ƒe traffic dome ƒe kadodo la ɖa, eye wòɖea identifier si ŋuʋu wu le teƒe si le ɖoɖo dzi la ɖa.
+Tor ɖea wò IP address kple wò gakotoku ƒe traffic dome, si ɖea dzesi gãtɔ le nyati si le etame la ɖa.
 
-Kadodo sia le Rust libraries siwo Zcash gakotoku geɖewo tua ɖo la me. zcash_client_backend si me module Tor le, si wowɔ to [Arti](https://tpo.pages.torproject.net/core/arti/) dzi, Rust ƒe mɔ si wɔ Tor la, ale be gakotoku ate ŋu akplɔ sync, gaɖoɖo ƒe ɖeɖe ɖe network me, kple ʋeʋẽ ƒe biabiawo to Tor dzi, si mehiã be wòakɔ Tor client bubu vɛ o.
+Kpekpeɖeŋu li le Rust libraries si Zcash wallets geɖe tu ɖo la me. zcash_client_backend ƒe Tor module si wòwɔ ɖe [Arti](https://tpo.pages.torproject.net/core/arti/) dzi la le eme, eye enye Rust ƒe Tor implementation, ale be wallet ate ŋu atsɔ sync, gaɖoɖo ƒe dzikpɔɖeɖe, kple price lookupwo aɖo Tor dzi, ne wòmeɖea Tor client bubu ɖe eme o hã.
 
-Zaino mɔ̃ ƒe ɖoɖoŋlɔlawo gblɔ nya ma ke, eye woxɔ ŋusẽɖeɖe ƒe nɔnɔme la ɖe asi: "hiã be wòazã anonymous transport protocols (abe Nym alo Tor ene) be woaɣaɣla clients' identities le Zcash's indexing servers ŋu".
+Zaino ƒe mɔ̃ɖoɖoŋlɔlawo ɖoa nya siawo ƒe dziɖuɖu ɖe mɔ̃ ŋu, eye wòtsɔa threat model la ŋu, eye wògblɔ be "wòhiã be woazã anonymous transport protocols (abe Nym alo Tor ene) be woaɖo clients' identities ɣaɣla tso Zcash's indexing servers."
 
-Le **ZODL** me la, Tor nye ɖoɖo le Advanced Settings me. Gakotoku la ƒe release notes fiaa dɔwɔlawo ɖe manual connection mode "kple Tor si woɖo ɖe Advanced Settings me" me, ne "wòdi be yeaxɔ metadata sue", eye app la na be wòate ŋu aɖo Tor ɖe eme hafi wòagbugbɔ aɖo gakotoku, si nye ɣeyiɣi si IP yeye ate ŋu ade kadodo kple gakotoku ƒe abakɔsɛm blibo.
+Le **ZODL** me la, Tor nye ɖoɖo le Advanced Settings me. Wallet ƒe release notes ɖea users afia be woazã manual connection mode "kple Tor ɖoɖo le Advanced Settings me" ne wòle "ɣaɣla nyatakaka si wòtsɔna la ɖeɖe" ŋu, eye app la tsɔa wò ŋu be wòatsɔ Tor ɖo xoxo hafi wòatrɔ wallet, esi nye ɣeyiɣi si wò IP yeye aɖe atsi ɖe wallet ƒe ŋkɔŋlɔ blibo ŋu ne wòmeɖoa ɣaɣla o.
 
-Nya eve si wòle be nàbu ŋu. Tor ɣaɣla wò IP le server la ŋu, gake metrɔa nu si server la nya le nu si wòbiawo ŋu o. Eye onion routing ɖea latency kplɔ vɛ, ale sync la wòava tsã. Ne èɖo wò server ŋutɔ la, eɖea trust ƒe biabia la ɖa to mɔ bubu dzi, elabena wòe nye operator la.
+Nu eve si nàkpɔ ŋu. Tor ɣaɣla wò IP tso server la, ke meɖea nu si server la xɔna tso biabia siwo nèwɔ ŋu o. Eye onion routing tsɔa latency kpe ɖe eŋu, ale be sync zã ɣeyiɣi didi. Wò ŋutɔ server zãɖoɖo ɖea trust ƒe biabia ɖa le mɔ bubu dzi, elabena wòe dzikpɔa eŋu.
 
-### Gaɖoƒe ɣaɣla le OHTTP dzi
+### Kɔkɔe ɣaɣla le OHTTP dzi
 
-Since 3.20.0 (November 2026), ZODL for Android le ɣeyiɣi sia me la, [Oblivious HTTP](/zcash-tech/oblivious-http) dzi wòtsɔna kpe ɖe eƒe serverwo ŋu le ɖoɖo si wòsɔ gbɔ la me. Gakotoku la tsana nya sia nya ɖe ZODL ƒe OHTTP gateway ŋu, eye wòɖo ɖe relay si operator si le ɖokuibɔbɔ me tsɔna dzi. Relay la kpɔa wò IP address gake menye nya la o; gateway la kple lightwalletd si le egbɔ la kpɔa nya la gake relay la ƒe address ko. Esia kpɔa wò ta ko ne relay la kple gateway la ƒe operators medoa woƒe recordwo ƒu o, eye wòkpɔna ZODL ƒe serverwo ko, menye custom server si wòatia le ɖokuiwò me la o.
+Tso 3.20.0 (November 2026) dzi la, ZODL na Android de eƒe serverwo gbɔ to [Oblivious HTTP](/zcash-tech/oblivious-http) dzi le default me. Wallet la ɣaɣla biabia ɖesiaɖe na ZODL ƒe OHTTP gateway, eye wòɖoa ɖe relay si operator si le eŋu ŋutɔ dzikpɔna la dzi. Relay kpɔa wò IP address, ke menya biabia la o; gateway kple lightwalletd si le eƒe megbe la kpɔa biabia la, gake wòkpɔa relay ƒe address koe. Esia kpɔa wò ŋu le ɣeyiɣi si relay kple gateway ƒe operatorwo meɖea woƒe nyatakaka ɖe ƒuƒoƒo me o; eye eɖoa ZODL ƒe serverwo ŋu koe, menye server yeye si wò ŋutɔ tia o.
 
-### Zaino, Rust indexer la
+### Light-wallet server siwo le egbea
 
-[Zaino](/zcash-tech/zaino) nye indexer si woŋlɔ le Rust me le Zingo team ƒe asixɔxɔ me, eye wowɔe be wòayi teƒe lightwalletd le zcashd ƒe ɖoɖoɖeɖe dɔ la me. Esea nyatakaka si hiã ƒe mɔwo, nyatakaka blibo ƒe mɔwo, kple block explorers, eye wòxlẽ ɖoɖonu ƒe nyatakaka siwo li le "Zebra alo zcashd full validator" me.
+Esiawo katã wɔa (alo le susu be woawɔ) gRPC service si woɖo ɖe [lightwallet-protocol](https://github.com/zcash/lightwallet-protocol) repository me, alo wòle dɔwɔƒe ɖe etame. Wallet si wɔa nu kple server ɖeka la, zi geɖe wɔa nu kple bubuwo hã; wovava le performance, ƒe nɔnɔme, ɖoɖo ƒe gbedodo, ɣaɣla kpekpeɖeŋu, kple ale si woxɔa ɖoɖonu ƒe nyatakaka me.
 
-Wole eŋu dzɔdzɔm, eye wode version 0.10.1 ɖe eme le September 2026. Edi be wòanɔ backward compatible kple lightwalletd le teƒe si wòate ŋu la, ale be gakotokuwo ate ŋu atso ɖe eŋu eye mehia be woagbugbɔ woŋlɔ wo o.
+| Server | Nɔnɔme (Dec 2026) | Backend | Ŋkuɖoɖo |
+|:--|:--|:--|:--|
+| **lightwalletd** | Production | JSON-RPC → Zebra / Zakura | Go implementation si wòva gbãtɔ. v0.7.0 (December 2026) tsɔa NU8 support kpe ɖe eŋu (PQ ɣaɣlaɖi gaɖoƒewo, ZIP 248 v7 parsing). Default port `:9067`. |
+| **Zaino** (`zainod`) | Production-capable | JSON-RPC alo same-host Zebra state | Rust indexer tso Zingo team. Release yeye 0.11.0 ƒe nɔnɔme. NU7 support le `feat/nu7` branch la dzi. TLS wòwɔna le default me. lightwalletd teƒe nɔnɔme. |
+| **ztreamer** | Production (fastz.cash) | Embedded alo remote Zakura | Rust indexer si wòle sesẽ ŋutɔ tso Zcash Labs. v0.2+ tsɔ remote mode kpe (sync tso snapshot, peer, alo remote Zakura) kple P2P CompactTxStreamer. Wòtsɔa ŋusẽ na regional [fastz.cash](https://fastz.cash) network. |
+| **zingod** | Production | Validators + local indexes | Zingo Labs indexer. Throughput gã, NU7-ready. Public endpoint `zec.global`. Protocol si sɔ kple lightwalletd. |
+| **Zinder** | Early / alpha | Own index + adapter | Zcash Foundation indexer si wòwɔ ɖe wò ŋutɔ dzi. Ƒoa nu kple CompactTxStreamer to compatibility adapter dzi (eye eƒe WalletQuery API ƒe ŋusẽ le eŋu hã). Eɖea nyatakaka tso Zebra alo Zakura. Public TLS endpoints li. |
+| **zero-indexer** | Specialized production | Shim si le light-wallet server xoxo ŋu | Shielded Labs front-end si wòwɔ kple attestation. Ƒoa gaɖoɖo siwo do gaƒuƒoƒo ƒe teƒe (turnstile) ƒu, eye wòtsɔa wo ŋuƒo ɖo (Orchard kple Sapling migrations), ale be operator mate ŋu akpɔ mɔ bɔbɔe be IP kple gaɖeɖe ƒe akpa sɔ. Server address si walletwo siwo zãnae ate ŋu azã. |
+| **zebrad native** | Experimental | In-process | CompactTxStreamer le Zebra ŋutɔ me (wotsɔe kpe ɖe eŋu le mid-2026). Plaintext koe, TLS mele eme o. Dze na loopback / development; medze na public exposure o. |
+| **lightwalletd-rs** | Beta | zebrad JSON-RPC alo state si wòle afã ma | Rust rewrite. TLS le default me. Womewɔ audit o; public hosting si le kpuie. |
 
-Zaino ƒe page si le eƒe architecture ƒe diagramwo kple, ale page sia ɖe eƒe dɔ si wòwɔna abe gakotoku si hiã ƒe mɔ server ko ene ko.
+**NU8 ŋkuɖoɖo (wodze egɔme 17 December 2026 le block 3,685,000 dzi):** Server kple walletwo hiã be woatrɔ woƒe nu be woakpɔ post-quantum ɣaɣlaɖi gaɖoƒewo kple gaɖoɖo ƒe nɔnɔme yeye. lightwalletd 0.7.0 nye reference upgrade; server bubuwo le eŋu dɔ wɔm.
+
+### Zaino, Rust indexer
+
+[Zaino](/zcash-tech/zaino) nye indexer si Rust me Zingo team ŋlɔ, si wowɔ be wòaxɔ lightwalletd teƒe abe zcashd ƒe ɖeɖe ƒe dɔwɔwɔ ene. Eɖoa light clients, full clients, kple block explorers, eye wòxɔa ɖoɖonu ƒe nyatakaka si Zebra alo Zakura full validator dzra ɖo.
+
+Wòle le active development me. Release yeye (zi geɖe 0.11.0 ƒe nɔnɔme) tsɔa concurrency ƒe nɔnɔme nyuie kpe eye wòtsɔa nɔnɔme yeye abe `GetStandardFee` ene kpe. NU7 support le `feat/nu7` branch la dzi. Edi be wòana backward compatible kple lightwalletd le teƒe si ate ŋu, ale be walletwo ate ŋu atrɔ woƒe nyatakaka ɖo eŋu, evɔ womeŋlɔ wo vɔ o. Wòwɔa TLS le default me, ne womeɖe ɖeɖe na o.
+
+Zaino ƒe page si wòle eŋu kple architecture ƒe diagramwo, eyata page sia ɖeɖe nu tso eƒe dɔ abe light wallet server ene.
 
 ### ztreamer kple fastz.cash
 
-[ztreamer](https://github.com/zcashlabs/ztreamer) nye Zcash Labs ƒe Rust me ŋlɔ́ Zcash indexer kple light-wallet server si wɔa dɔ kple ŋusẽ geɖe. Wɔe be wòatsɔ ɣeyiɣi sue aɖe atsɔ nuɖoɖo, eye wòawɔ dɔ geɖe le ɣeyiɣi sue me, eye wò ŋusẽna ame sia ame ƒe [fastz.cash](https://forum.zcashcommunity.com/t/announcing-fastz-cash-rpc-by-zcash-labs/59478) indexer network (ŋuti nyawo ɖeɖe le 19 November 2026).
+[ztreamer](https://github.com/zcashlabs/ztreamer) nye Zcash indexer kple light-wallet server si Rust me Zcash Labs ŋlɔ. Wotsɔe ɖo be latency nasɔ kple throughput nagã, eye wòtsɔa ŋusẽ na public [fastz.cash](https://forum.zcashcommunity.com/t/announcing-fastz-cash-rpc-by-zcash-labs/59478) indexer network (woɖe nu fia le 19 November 2026).
 
-fastz.cash zɔa anyigba ƒe edge serverwo (fifia le Frankfurt, London, Virginia, Oregon, São Paulo, Singapore kple Osaka). Region ɖesiaɖe si le eya ŋutɔ ƒe ɣaɣla dzesi ŋɔŋlɔ blibo kple ztreamer ƒe index si le afi ma. TLS nuwuwu le ɣaɣla dzesi ŋɔŋlɔ la dzi. Woɖoɖo be ŋkeke sia ŋkeke ƒe ɣeyiɣi titina si wòle be wòade ŋu axɔ ŋuɖoɖo gbãtɔ na GetLatestBlock call la nye 35 ms le xexeame katã. Woɖoɖo be gaɖoɖowo ƒe ɖoɖonu ƒe range sync zɔa va se 3× wu lightwalletd siwo do ŋgɔ la, eye index ƒe nɔnɔme le sue (~18 GB), si wɔa be edge location bubuwo zɔ̃a.
+fastz.cash zãa regional edge servers (Frankfurt, London, Virginia, Oregon, São Paulo, Singapore, kple Osaka). Region ɖesiaɖe le eƒe full node kple ztreamer index. TLS dzudzɔa le node la. Measured median time to first response na GetLatestBlock call nye 35 ms le xexeame katã. Woɖo ŋu be block-range sync yi 3× kaba wu lightwalletd yeye, eye index la xɔa teƒe sue (~18 GB), si na be edge location yeyewo ate ŋu anɔ anyi.
 
-Status kple endpoint si le didiɖe: [status.fastz.cash](https://status.fastz.cash).
+Nɔnɔme kple endpoint si te ɖe wò gbɔ: [status.fastz.cash](https://status.fastz.cash).
 
-**ɣaɣlaŋlɔŋlɔ ƒe nya kpui:** fastz.cash hã ɖo Valar Group’s wallet-pir dɔwɔnu. Vizor zãlawo ate ŋu azãe egbea be woabia ɖoɖoŋkɔŋkɔ ƒe nyatakakawo le ɣaɣla me, siwo doa asi le nyatakakawo si dzɔla la se tso didienu alo didienu ƒe ƒoƒo siwo wobia tso ŋu. Esia nye ɣaɣlaŋlɔŋlɔ ƒe kpeɖeŋu bubu si kpe ɖe light-wallet ƒe nuxaxa ƒe nukɔnta si ŋu wogblɔ tso ɖoƒe si dzi la ŋu; meɖea Tor alo operator si wòatia teƒe o.
+**Ŋkuɖoɖo tso ɣaɣla ŋu:** fastz.cash hã zãa Valar Group ƒe wallet-pir service. Vizor users ate ŋu azãe fifia be woawɔ private sync queries si ɖea metadata si server la nya tso didienu alo range siwo wòbia ŋu ɖe. Esia nye ɣaɣla kpekpeɖeŋu bubu ɖe light-wallet ƒe threat model si míeƒo nu tso eŋu le etame la ŋu; meɖea Tor alo operator si wòtia teƒe o.
 
-ztreamer nye mɔxenu si woƒo nyadzɔdzɔ kɔa le eme, eye wòate ŋu azã eye wòawɔ dɔ le eɖokui si (Zakura node si wode ɖe eme alo mode si zãa remote). Abe lightwalletd kple Zaino ene la, etsoa light-wallet protocol le gRPC dzi. Wole edzi wɔm dɔ le eŋu, eye woyɔe be infrastructure si woate ŋu azã le production me, eye wòanye teƒe si woato atsɔ akpɔ light-wallet protocol ƒe ŋutinya yeye siwo le ŋgɔ.
+ztreamer le open source, eye wòate ŋu azãe le wò ŋutɔ ŋu (embedded Zakura node alo remote mode — sync tso snapshot, ztreamer peer bubu, alo remote Zakura node). Abe lightwalletd kple Zaino ene, eɖoa light-wallet protocol to gRPC dzi. Wòle active development me, eye wòle production infrastructure kple teƒe si wòle gɔmeɖoɖo me na light-wallet protocol ƒe ŋusẽ yeye. v0.2+ tsɔ remote mode kple P2P CompactTxStreamer support kpe.
 
-### Wò ŋutɔ ɖo wò server
+### zingod
 
-Nukam be ele vevi wu enye be nàzu operator wò ŋutɔ, eye esia ɖea dzixɔse ƒe biabia ɖa blibo. Server etɔ̃a katã nye open source: [lightwalletd](https://github.com/zcash/lightwalletd) le Go me, [Zaino](https://github.com/zingolabs/zaino) le Rust me, eye [ztreamer](https://github.com/zcashlabs/ztreamer) le Rust me. Wokpɔ nyatakakawo tso validator blibo aɖe me, eya ta wòahiã hã [Zebra](/zcash-tech/zebra-full-node) alo Zakura. Wotsɔ zec.rocks servers la ɖo dɔ kple [Zcash Stack](/guides/zcash-stack), si nye Helm chart kple Docker Compose kit siwo katã le open source, eye wòdɔa Zebra kple lightwalletd ɖe mɔ dzi ɖo.
+[zingod](https://zingolabs.org/zingod/) nye indexer si le production me tso Zingo Labs. Eɖoa validator siwo wòxɔ se na (Zebra alo Zakura) ɖeka alo geɖe, eye wòwɔa eƒe indexes, eye wòɖoa CompactTxStreamer gRPC service si wòle dzesi. Throughput gã, eye wòle NU7-ready. Public endpoint nye `zec.global` (nɔnɔme le [status.zec.global](https://status.zec.global)).
 
-## Nu si wòate ŋu awɔ le nuwɔna me
+### Zinder
 
-### Serverwo ƒe ŋkɔwo
+[Zinder](/zcash-tech/zinder) nye Zcash indexer si wòwɔ ɖe wò ŋutɔ dzi, eye Rust me Zcash Foundation publishe. Eɖea ɖoɖonu la zi ɖeka tso Zebra alo Zakura full node me, dzraa ɖo nɔnɔme si sɔ kple eŋu (wodoe ɖe “epoch” ŋu), eye wòɖoa nɔnɔme sia na wallet, application, kple explorer geɖe le ɣeyiɣi ma me.
 
-[hosh.zec.rocks](https://hosh.zec.rocks/zec) ƒe ɖoɖowo ƒuƒopé la dzra server siwo le dutoƒo kple woƒe ŋusẽ ta, eye wòate ŋu akpɔ afi si nusiwo le dɔ wɔm nyateƒe. [status.zec.rocks](https://status.zec.rocks/) fia dɔwɔwɔ ƒe nɔnɔme. Le fastz.cash ƒe network ŋu la, kpɔ [status.fastz.cash](https://status.fastz.cash).
+Mɔ eve siwo nàtsɔ atsɔ nu:
 
-Server siwo le dashboard ma dzi le ɣeyiɣi si woŋlɔ page sia:
+- Adapter si le lightwalletd kple wòƒoa nu kple `CompactTxStreamer`, ale be light wallet xoxo ate ŋu axɔe, wòmeɖea code trɔtrɔ hiã o.
+- Zinder ƒe `WalletQuery` gRPC API si wòle kpekpeɖeŋu geɖe na client siwo di ŋusẽ bubuwo.
 
-| Server | Notes |
+Wòle alpha me fifia. Native API, storage layout, kple ale si woɖoa deployment la le trɔtrɔm. Foundation la zãa public TLS endpointwo na adapter kple native API siawo katã. Safuiwo kple gaɖoɖo ɣaɣla ŋuti dzikpɔɖeɖe le gakotoku la me.
+
+Kpɔ [Zinder page](/zcash-tech/zinder) si wòle ŋutɔ la be nàkpɔ architecture, nu si hiã (archive node, Zebra/Zakura ƒe version siwo wòdi), kple ale si nàɖo eŋu.
+
+### zero-indexer
+
+[zero-indexer](https://github.com/ShieldedLabs/zero-indexer) nye front-end si wòwɔ kple attestation si [Shielded Labs](https://shieldedlabs.net) tu. Menye light-wallet server si wòate ŋu axɔ teƒe na nu sia nu o. Etsɔa teƒe le light-wallet server si li ŋu, eye wotsɔe wɔ ɣaɣla ƒe biabia si do gaƒuƒoƒo ƒe teƒe (“turnstile”) gaɖoɖowo ŋu.
+
+Ne shielded note ɖo gaƒuƒoƒo ƒe teƒe (abe esi wòle migrate tso Orchard alo Sapling ene) la, wò gaƒoƒo va le on-chain ɖoɖonu dzi le nudzɔdzɔ be woakpɔ turnstile la me. Eyata light-wallet server si le dzia, ate ŋu atsɔ IP address si tsɔ gaɖoɖo la ɖo kple gaɖeɖe si woɖe fia la sɔ. zero-indexer ɖea mɔ sia ƒe ŋusẽ ɖe:
+
+- **Shim** sue (si nɔa attested enclave me) nɔa light-wallet server si le dzia la ŋgɔ.
+- Shim la tsɔa gaɖoɖo siwo do gaƒuƒoƒo ƒe teƒe ɖo **hub**.
+- Zi ~60 blocks (ɖoɖo ŋkeke 25) ɖesiaɖe la, hub la kpɔa batch la, eye wòɖea fia wòƒo wo ŋu ɖo.
+- Gaɖoɖo ƒe lookupwo hã zãa hub, ale be operator mate ŋu awɔ mɔ bɔbɔe be wallet bia gaɖoɖo si wòɖo la ŋu o.
+
+Zero-indexer shim wɔa light-wallet protocol si sɔ (ZIP-307), eyata gakotoku siwo zãa eŋu la, wòatrɔ server address koe. Public examplewo kpe `zero.zec.rocks:443` kple `shield.fastz.cash:443`. Wodzea attestation nɔnɔme ɖe [ZecBlock](https://zecblock.com/network/attestations).
+
+Wòhiã ŋutɔ ne èle migrate ga tso gaƒuƒoƒo aɖe yina bubu me, eye wòdi ɣaɣla kpekpeɖeŋu be operator maɖo wò IP kple gaɖeɖe si woɖe fia la sɔ o. Na shielded sync kple sending si dzudzɔa la, ele mɔnu.
+
+### Wò ŋutɔ server zã
+
+Mɔ si le ŋusẽ gãtɔ me nye be wò ŋutɔ nàzã server, si ɖea trust ƒe biabia ɖa blibo. Open-source server siwo gãtɔe nye:
+
+- [lightwalletd](https://github.com/zcash/lightwalletd) (Go)
+- [Zaino](https://github.com/zingolabs/zaino) (Rust)
+- [ztreamer](https://github.com/zcashlabs/ztreamer) (Rust)
+- [zingod](https://zingolabs.org/zingod/) (Zingo Labs)
+- [Zinder](/zcash-tech/zinder) (Zcash Foundation, alpha)
+- [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) (Shielded Labs, ɣaɣla front-end)
+
+Woxɔa nyatakaka tso full validator me, eyata wòhiã hã be nàxɔ [Zebra](/zcash-tech/zebra-full-node) alo Zakura. Stack siwo wozãna:
+
+- Zebra alo Zakura + lightwalletd
+- Zebra alo Zakura + Zaino
+- Zakura (embedded alo remote) + ztreamer
+- Zebra alo Zakura + zingod
+- Zebra alo Zakura + Zinder (kple eƒe lightwalletd adapter)
+- Light-wallet server si li xoxo + zero-indexer shim (na turnstile ɣaɣla)
+
+zec.rocks servers la wòɖoa ɖo kple [Zcash Stack](/guides/zcash-stack), Helm chart si le open source kple Docker Compose kit si zãa Zebra kple lightwalletd (alo Zaino) ɖeka.
+
+## Nuɖoɖo siwo le dɔwɔwɔ me
+
+### Server ƒe xexlẽdzesi
+
+[hosh.zec.rocks](https://hosh.zec.rocks/zec) ɖoɖowo ƒuƒopé la kpɔa server siwo le gbɔna kple woƒe ŋutifafa, eye wò nye teƒe si dzi wòakpɔ nu siwo le dɔ me nyateƒe. [status.zec.rocks](https://status.zec.rocks/) fiaa dɔwɔwɔ ƒe nɔnɔme. Ne èle fastz.cash ɖoɖonu la dzi la, kpɔ [status.fastz.cash](https://status.fastz.cash). Ne èle zingod zãm la, kpɔ [status.zec.global](https://status.zec.global).
+
+Server siwo woŋlɔ ɖe gbɔna le dukɔa nuƒoƒo ɖoɖowo ƒuƒopéwo dzi ɣe si woŋlɔ nya sia:
+
+| Server | Nyaŋuŋula |
 |:--|:--|
-| zec.rocks:443 | Ɖoƒe siwo le ƒuƒoƒo me la le eŋu le na.zec.rocks, eu.zec.rocks, ap.zec.rocks kple sa.zec.rocks |
+| zec.rocks:443 | Wole nɔƒe siawo ƒe mɔnuwo hã ɖe eŋu: na.zec.rocks, eu.zec.rocks, ap.zec.rocks kple sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Le Cake Wallet ƒe domain dzi |
+<<<<<<< Updated upstream
+| zec.0xrpc.io:443 | 0xRPC ƒe dɔwɔƒe, si naa free public endpoint na ɖoɖonu geɖewo eye wobiaa nunana be woakpɔ agbɔsɔsɔ ƒe kɔsɔkɔ |
+| zaino.unsafe.zec.rocks:443 | Zaino ƒe instance. De ŋku hostname ŋu, bue be wole eŋu kpɔm |
+| testnet.zec.rocks:443 | Testnet, kple Zaino ƒe testnet instance si woŋlɔ ɖe zaino.testnet.unsafe.zec.rocks |
+| rpc.fastz.cash | Zcash Labs ƒe ztreamer ɖoɖonu si le gbɔna le dukɔa me. Kpɔ status.fastz.cash be nàkpɔ nɔƒe mɔnuwo kple ŋutifafa. |
+| zec.global | Zingo Labs ƒe zingod public endpoint. Kpɔ status.zec.global. |
+| zero.zec.rocks:443 | zero-indexer (Shielded Labs). Ɖoɖo nɔnɔme abe alesi wòwɔna ene; gaɖoɖowo siwo tso Orchard/Sapling ƒe gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe la yina mɔxenu ƒe hub si ƒoa wo ɖe ƒu eye wòtsɔ wo ɖo ɖe teƒe si me woƒo wo ɖe ƒu, eye wòtsɔ wo ɖo ɖe mɔxenu me. Attestation nɔnɔme le [ZecBlock](https://zecblock.com/network/attestations). |
+| shield.fastz.cash:443 | Zcash Labs’ zero-indexer server, si ƒe nɔnɔme le abe zero.zec.rocks ene. |
+=======
 | zec.0xrpc.io:443 | 0xRPC ye wɔe, eye wòna mɔxɔxɔ ƒe endpoints siwo le dutoƒo eye wòbia nunana be wòakpɔ ga si hiã na woƒe capacity |
 | zaino.unsafe.zec.rocks:443 | Zaino ƒe instance. Bu hostname ŋu, eye nàbu be wòle experiment me |
 | testnet.zec.rocks:443 | Testnet, kple Zaino testnet ƒe instance si woŋlɔ ɖe zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Ztreamer ƒe network si le dutoƒo, si Zcash Labs wɔ. Kpɔ status.fastz.cash be nànya endpoints siwo le ƒuƒoƒo me kple woƒe ŋusẽ. |
+| zero.zec.rocks:443 | Etsɔ [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) wɔe: zɔ ɖe edzi abe alesi wòwɔna ene; Orchard gaɖoɖowo yi ɖe dɔwɔƒe si wɔa wo ɖe ɖeka, eye wòɖea wo ɖe dutoƒo. Dzeɖoɖo ƒe nɔnɔme le [ZecBlock](https://zecblock.com/network/attestations) |
+| shield.fastz.cash:443 | Zcash Labs ƒe zero-indexer server, si wɔ ɖe ɖoɖo ma ke abe zero.zec.rocks ene |
+>>>>>>> Stashed changes
 
-Ŋlɔ ɖoɖowo ƒuƒopéwo me kpɔe, eye mègaɖo asi ɖe xexlẽdzesi sia dzi o. Ame siwo lé wo ŋu vaa eye woyina, eye axa abe esia ene ƒe ŋkekewo doa.
+Kpɔ ɖoɖowo ƒuƒopéwo, mègaɖo ŋu ɖe xexlẽdzesi sia ko dzi o. Dɔwɔlawo va eye woyi, eye ɖoɖoŋlɔ si le abe esia ene la ƒe ŋkeke ƒoa tsi.
 
-### Ale si nàtrɔ server le wò gakotoku me
+### Server trɔ le wò gakotoku me
 
-Wòate ŋu awɔ esia ne èdi be yèatia operator si wòlése, wòawɔ dɔ kple operator geɖe, alo nàɖo wò tɔ ŋu.
+Wòle nu sia wɔm ne èdi be nàtia dɔwɔla si wòɖoa ŋu ɖe eŋu, nàma dɔwɔwɔ ɖe dɔwɔla geɖewo dome, alo nàtsɔ wò ŋutɔ ƒe server.
 
-Mɔ siwo wòakpɔ le menu me la dze le ɣeyiɣi si woɖo page sia yeye la, gake gakotoku ƒe interfacewo trɔna, ale bu wo abe nyatakaka si kplɔa wò la ene, ke menye mɔ si dze pɛpɛɛpɛ o. Di Advanced Settings alo server ƒe ɖoɖo.
+Menu ƒe mɔnu siwo le afisia nɔ ŋutɔ ɣe si woɖo ɖoɖo sia, gake gakotoku ƒe nɔnɔmeawo trɔna, eya ta bu wo abe mɔfiaɖe ene, menye mɔ xɔasi pɛpɛɛpɛ o. Di Advanced Settings alo server ƒe nɔnɔme.
 
 #### ZODL
 
-Wokpɔe ŋkɔ be Zashi. Ɖe cog si le dzi ɖusime la dzi, eye yi Advanced Settings. Tor le screen ma ke me hã. ZODL hã na Switch server ƒe mɔ kpui ne sync ƒe ŋuʋu si server si meganye yeye o la ɖo.
+Wò ŋkɔe nye Zashi. Zi cog si le dziƒo ƒe axa dzi, eye yi Advanced Settings. Tor hã le screen ma ke. Ne sync ƒe nuwɔwɔ dzudzɔ le server ƒe ɣeyiɣi vɔ̃ ta la, ZODL hã naa Switch server ƒe mɔkpɔɖeƒe.
 
-Le Android siwo va tso 3.20.0 me la, server ƒe screen li na connection mode etɔ̃: **Private** (ZODL ƒe servers le OHTTP dzi, eye wòe nye nu si wòwɔna ɖe edzi), **Public** (public server si dze ŋgɔ wu, eye wòatrɔna ɖe eŋu le eɖokui me) kple **Manual** (server si wòtia, kpe ɖe custom server hã ŋu). Custom server si wòɖo ɖo le update la hafi la, eganɔ abe ale si wòle ene.
+Le Android dzi tso 3.20.0 me la, server screen la le connection mode etɔ̃: **Private** (ZODL ƒe serverwo le OHTTP dzi, si nye nɔnɔme si wòwɔna zi gbãtɔ), **Public** (public server si ƒe ŋusẽ kɔkɔtɔ, si trɔna le eɖokui me) kple **Manual** (server si wòatia, kple esi wòwɔ ŋutɔ hã). Ne èɖo custom server hafi update la va la, eƒe nɔnɔme mele trɔm o.
 
 #### Zkool
 
-Eyi teƒe Ywallet, tso developer ma ke (Ywallet ŋutɔ mele dɔ wɔwɔ me o, eye mate ŋu alé network la ɖe ɖoɖo me le Ironwood megbe o). Ɖe gear icon (Open Settings) si le accounts screen la ta dzi la, eye yi Light Node Server ƒe field la. List button si le eŋu la tia server siwo woɖo xoxo, eye Direct / Tor / Nym / Proxy ƒe switch si le ete la ɖo mɔ si gakotoku la zãa be wòakplɔ kadodo.
+Ywallet ƒe nɔvi si va ɖo eƒe teƒe, tso mɔ̃ ƒe ɖoɖoŋlɔla ma ke gbɔ (Ywallet ŋutɔ la wòƒe dɔwɔwɔ va yi eye womate ŋu adze ɖoɖonu la yome le Ironwood megbe o). Zi gear icon (Open Settings) si le accounts screen ƒe dzi la, eye yi Light Node Server ƒe nyatakaka. List ƒe button si le egbɔ la tia server siwo menye be wòdze, eye Direct / Tor / Nym / Proxy ƒe switch si le eƒe teƒe la ɖoa ale si gakotoku la wɔa connection.
 
 #### Zingo
 
-Hamburger menu si le dzi le ŋgɔ ɖusime la, eye yi Settings, eye srɔ̃ alɔ.
+Zi hamburger menu si le ƒuƒoƒe ƒe axa dzi, eye yi Settings, eye tsɔ asi ɖe anyi.
 
 ![Zingo server settings](/content-images/ea8f7672-e644-41a5-a422-db131740404a-2626f5fa79.webp)
 
 #### eZcash
 
-Hamburger menu si le dzi le ŋgɔ ɖusime la, eye yi Settings, eye yi Advanced.
+Zi hamburger menu si le ƒuƒoƒe ƒe axa dzi, eye yi Settings, eye yi Advanced.
 
 ![eZcash server settings](/content-images/655c0172-61a0-4322-b8cf-4eee4bb53b51-0b93df2e71.webp)
 
-Woɖe screenshot siawo le March 2025 me, eye appwo ɖe releases yeye le ema megbe, ale buttonwo ate ŋu atrɔ teƒe.
+Wota screenshot siawo le March 2025 me, eye appwo ɖe releases yeye ɖa le esia megbe, eya ta buttonwo ate ŋu atrɔ teƒe.
 
-## Nuwɔna siwo dzɔna
+## Nu siwo wovɔ̃na zi geɖe
 
-**Susua be server ate ŋu axlẽ wò gaɖoɖowo**. Mate ŋu o. Wò safuiwo nɔa wò device me, eye ga siwo kple nya kpuiwo le gaɖoɖo ɣaɣla blibo me la nɔa ɣaɣlaŋlɔŋlɔ me — ne adversary aɖe wɔ server la nu hã.
+**Bu be server la ate ŋu axlẽ wò gaɖoɖowo**. Mate ŋu awɔe o. Wò gazazãsafuiwo le wò device dzi, eye gaɖoɖowo siwo me ɣaɣla ƒe gaɖoɖowo le la ƒe ga xexlẽviwo kple nya kpuiwo ɣaɣla — ne futɔ ɖe server la dzi hã la.
 
-**Se "shielded" gɔme abe "anonymous connection" ene**. Gaɖoɖo ɣaɣla ɖea nu siwo dzɔna le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi ɣaɣla. Wò IP address kple ɣeyiɣi si wòwɔa dɔwo nye nɔnɔme bubu, eye nɔnɔme ma ke lae server la kpɔna.
+**Xlẽ "shielded" abe "connection si me woŋya ame" ene**. Gaɖoɖo siwo ɣaɣla la dea nu siwo le gaɖoɖowo ƒe ɖoɖonu dzi la ɣaɣla. Wò IP address kple ɣeyiɣi si me nàwɔ dɔwɔwɔ la nye ɖoɖo bubu, eye esia ko nye nu si server la kpɔna.
 
-**Susua be Tor ɖea mɔ ɖesiaɖe ƒe xexe la ɖa**. Tor ɣaɣla wò IP le server la ŋu, gake metrɔa nu si server la nya le nu si wòbiawo ŋu o, eye ena sync la ɖoa ɣeyiɣi didi.
+**Nɔ bu me be Tor ɖea ɖeɖe siwo katã ɖa**. Tor ɣaɣla wò IP address na server la, gake metɔa nu si server la nya tso nyabiase si nèdɔa ɖe eŋu la me o, eye wòtsɔ ɣeyiɣi bubu kpena ŋu le sync me.
 
-**Nɔ ŋu ɖe serverwo ƒe ŋkɔwo ŋu le wiki ƒe axa dzi**. Dɔwɔlawo va eye woyina. Kpɔ [hosh.zec.rocks](https://hosh.zec.rocks/zec) kple [status.fastz.cash](https://status.fastz.cash) be nànya nu si le dɔ wɔm la hafi nàtsɔ wò gakotoku de nu aɖeke me.
+**Nɔ ɖoɖu me ɖe server ƒe xexlẽdzesi si le wiki ƒe axa dzi**. Dɔwɔlawo va eye woyi. Kpɔ [hosh.zec.rocks](https://hosh.zec.rocks/zec) kple [status.fastz.cash](https://status.fastz.cash) be nàkpɔ nu siwo le dɔ me nyateƒe hafi nàtsɔ wò gakotoku akpe ɖe nu siawo ŋu.
 
-## Nya veviwo
+## Eŋuɖoɖo
 
-Gakotoku si hiã ƒe mɔwo na wò gaƒuƒoƒo si ɣaɣla la, si mehiã disk space o, eye esia nye trɔtrɔ vevi. Bu nu si wòle asitre la ŋu ko. Server la mate ŋu aɖu wò ga alo axlẽ ga siwo ɣaɣla o, gake ate ŋu akpɔ wò IP address kple ɣeyiɣi si wòwɔ gaɖoɖowo. Kplɔ kadodo to Tor dzi, tia operator wò ŋutɔ, alo ɖo wò tɔ.
+Gakotoku siwo xɔa nyatakaka le kɔkɔe la naa wò gaƒuƒoƒo si ɣaɣla, eye mèhiã disk ƒe nɔƒe o, eya nye gaɖoɖo nyui. Bu nu si nètsɔna kple nu si wòɖea asi le la me nyuie ko. Server la mate ŋu atsɔ wò ga aɖe alo axlẽ wò ga xexlẽvi siwo ɣaɣla o, gake wòte ŋu akpɔ wò IP address kple ɣeyiɣi si nèɖoa gaɖoɖo. Ɖo mɔnu tso Tor dzi, tia dɔwɔla si wòɖoa ŋu ɖe eŋu nyuie, alo wɔ wò ŋutɔ ƒe server.
 
-## Page siwo kplɔa esia
+## Axa siwo sɔ kple esia
 
-- [Ŋ ka ate ŋu akpɔ wò Zcash Payment](/start-here/who-can-see-your-zcash-payment) — nyabiase ma ƒe ŋuti nyatakakawo si wòhiã be wòasrɔ̃e.
-- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — ale si ZODL ƒe kadodo ɣaɣla la ɣlaa wò IP gaɖoƒe ƒe dzesi le eƒe serverwo gbɔ, eye ale si wòle siwo katã ƒe nu vɔ̃nɔ kple Tor.
-- [Nuka Si Gaɖoɖoŋuƒe Kpɔŋuŋlɔla Ate Ŋu Akpɔ](/zcash-tech/what-a-block-explorer-can-see) — nuka si le ɖoɖonu dzi klẽ, si nye nuka si le server gbɔ.
-- [Zaino](/zcash-tech/zaino) — ɖoɖoŋuŋlɔ ƒe afɔɖeɖewo kple Rust indexer ƒe dɔ wɔwɔ kɔkɔe.
-- [Zinder](/zcash-tech/zinder) — Zcash Foundation ƒe indexer si le alpha me, eye wòna nyatakaka si hiã ƒe mɔ ƒe gakotokuwo ŋu to lightwalletd-compatible adapter dzi.
-- [Zebra ɣaɣla dzesi ŋɔŋlɔ blibo](/zcash-tech/zebra-full-node) — validator si nyatakaka si hiã ƒe mɔ ƒe server xɔa nyatakaka tso gbɔ.
-- [Zcash Gakotoku Ƒe Nyatakaka Ɖoɖo](/zcash-tech/zcash-wallet-syncing) — ale si wò gakotoku ƒoa compact blocks si server ɖoa ɖe asi wò ŋu.
-- [ztreamer](https://github.com/zcashlabs/ztreamer) — Rust indexer si dze ŋgɔ kple ŋusẽ, si fastz.cash ƒe network zã.
+- [Ame kae ate ŋu akpɔ wò Zcash Payment](/start-here/who-can-see-your-zcash-payment) — esia nye ɖoɖo si le nu gɔmeɖeɖe ƒe dɔmevi si ŋu wòbia la ŋu.
+- [Oblivious HTTP (OHTTP)](/zcash-tech/oblivious-http) — ale si ZODL ƒe connection si ɣaɣla la ɣaɣla wò IP address na eƒe serverwo, kple alesi wòsɔ kple Tor.
+- [Nu kae Block Explorer ate ŋu akpɔ](/zcash-tech/what-a-block-explorer-can-see) — nu siwo le dɔmedzoe dzi le gaɖoɖonu dzi, esi wosɔ kple server la ŋu.
+- [Zaino](/zcash-tech/zaino) — architecture ƒe nɔnɔme siwo woɖe kpɔ, kple Rust indexer ƒe dɔ le dɔwɔwɔ gã la me.
+- [Zinder](/zcash-tech/zinder) — Zcash Foundation ƒe alpha indexer, si na gakotoku siwo xɔa nyatakaka le kɔkɔe ŋu le lightwalletd-compatible adapter dzi.
+- [Zebra Full Node](/zcash-tech/zebra-full-node) — validator si gakotoku server si xɔa nyatakaka le kɔkɔe la xɔa nyatakaka tso eŋu.
+- [Zakura Node](/zcash-tech/zakura-node) — full node bubu (wodo ɖe Zebra ŋu, kple pruning kple snapshots).
+- [Zcash Gaɖoɖowo Sync](/zcash-tech/zcash-wallet-syncing) — ale si wò gakotoku la wòwɔa compact block si server la dɔa ɖe wò gbɔ la.
+- [ztreamer](https://github.com/zcashlabs/ztreamer) — Rust ƒe indexer si wòwɔa dɔ vevie, si fastz.cash ɖoɖonu zãna.
+- [zingod](https://zingolabs.org/zingod/) — Zingo Labs ƒe indexer si wole zãm le dɔwɔwɔ me.
+- [zero-indexer](https://github.com/ShieldedLabs/zero-indexer) — Shielded Labs ƒe front-end si wokpɔ ŋu le private pool-boundary migrations ta.
 
-**Eŋu mamlɛtɔ ƒe ŋutinya:** 2026 ƒe November
+**Wotrɔ mlɔetɔ:** December 2026

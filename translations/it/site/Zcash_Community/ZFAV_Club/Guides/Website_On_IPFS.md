@@ -16,7 +16,7 @@ I file in IPFS vengono indirizzati usando il *content-addressing*, ovvero a ogni
 
 IPFS memorizza i contenuti sotto forma di blocchi identificati da CID. Aggiungere un file lo memorizza sul tuo nodo, ma non lo copia automaticamente su altri nodi. Mantieni online una copia raggiungibile, oppure organizza un pinning remoto, così che altri lettori possano recuperarlo. Consulta [IPFS persistenza](https://docs.ipfs.tech/concepts/persistence/).
 
-Leggi [An Introduction to IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Leggi [Un'introduzione a IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Leggi [An Introduction to IPFS](https://blog.infura.io/post/an-introduction-to-i
 
 Per questo esempio creiamo un semplice sito web. 
 
-[Sito di esempio](https://squirrel.surf)
+[Sito di esempio](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Passo 1:** Se non hai familiarità con il web design, scrivi il contenuto principale del tuo sito web, inclusi Titolo, Corpo principale del testo, con link ad altre pagine/siti e footer.
@@ -88,7 +88,7 @@ Nel nostro caso il CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS 
 
-Interplanetary Naming System (IPNS) ti permette di aggiornare i CID IPFS associati al tuo sito web e di servire comunque un link statico. Viene fornito come chiave. 
+InterPlanetary Naming System (IPNS) ti permette di aggiornare i CID IPFS associati al tuo sito web e di servire comunque un link statico. Viene fornito come chiave.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ Congratulazioni![Schermata di verifica in 2 passaggi]Hai configurato un sito web
 
 [Documentazione IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[Documentazione DNS link](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

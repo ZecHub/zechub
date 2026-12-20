@@ -4,7 +4,7 @@
 
 # Zcash Payment Processors
 
-Ways to accept ZEC as a merchant, compared side by side. Every entry was checked against the provider's own site and API on **29 July 2026**, apart from Zcash Payment Service, added on **1 November 2026**.
+Ways to accept ZEC as a merchant, compared side by side. Every entry was checked against the provider's own site and API on **29 July 2026**, apart from Zcash Payment Service, added on **1 November 2026**, and PetraPay, added on **9 December 2026**.
 
 Support for privacy assets changes often, so each row carries its own verified date. If you are reading this months later, check the provider's site before you integrate.
 
@@ -15,10 +15,11 @@ Support for privacy assets changes often, so each row carries its own verified d
 | [CipherPay](https://www.cipherpay.app) | Non-custodial | Yes, Orchard via Unified Addresses | Yes, open source | 1% per payment, free if self-hosted | No KYC, regions not stated | 2026-07-29 |
 | [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | Non-custodial, view key only | Yes, shielded only (Sapling, Orchard, UA) | Yes, open source | None, you pay network fees only | Global, no KYC | 2026-07-29 |
 | [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | Non-custodial, incoming view key only | Yes, shielded only (Sapling and Orchard) | Yes, self-hosted only, open source | None, you pay network fees only | No account, no KYC | 2026-11-01 |
+| [PetraPay](https://www.petrapay.xyz) | Non-custodial | Yes, Orchard only, fresh address per payment | Yes, open source (MIT) | No merchant fee, customer's quote includes swap fees | No account, no KYC | 2026-12-09 |
 | [ZGo](https://zgo.cash/) | Non-custodial | Yes, Sapling and Orchard | No, hosted service | Prepaid session, price not published | No KYC stated, regions not stated | 2026-07-29 |
 | [Flexa](https://flexa.co/) | Customer self-custody, merchant settles in fiat | Customer spends shielded, receiving side not documented | No | 1% per payment | US and 37 SEPA countries, ZEC in EU unconfirmed | 2026-07-29 |
 | [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | Non-custodial by default | No, transparent address only | No | 0.5%, or 1% with conversion | Global except where prohibited, no KYC to start | 2026-07-29 |
-| [Plisio — payments suspended](https://plisio.net/) | Custodial, despite marketing | Not documented | No | 0.5% API, 1.5% white label | No KYC to receive | 2026-07-29 |
+| Plisio — payments suspended, site unreachable | Custodial, despite marketing | Not documented | No | 0.5% API, 1.5% white label | No KYC to receive | 2026-07-29 |
 | [Binance Pay](https://pay.binance.com/en) | Custodial, off-chain | No, shielded deposits rejected | No | Free wallet to wallet, 0.8% payouts | Geo-restricted, ZEC delisted in FR, ES, IT, PL | 2026-07-29 |
 
 </div>
@@ -41,7 +42,7 @@ For the most privacy and control, use **BTCPay Server**, a self-hosted **CipherP
 
 For taking payments in a shop rather than online, use **Flexa**.
 
-For a hosted gateway where transparent payments are acceptable, use **NOWPayments**. **Plisio** has suspended payments (see the dated notice in its entry below), so don't pick it for now.
+For a hosted gateway where transparent payments are acceptable, use **NOWPayments**. **Plisio** has suspended payments and its site no longer resolves (see the dated notice in its entry below), so don't pick it.
 
 One caveat worth repeating: a transparent-only processor publishes every payment amount and address on the blockchain. And with any hosted non-custodial processor you hand over your viewing key, so the company can see your payments even though it cannot spend them. Self-hosting is the only way to avoid that.
 
@@ -116,6 +117,25 @@ Things to weigh. It is new: the repository started in June 2026, the npm client 
 
 ---
 
+## [PetraPay](https://www.petrapay.xyz)
+- **Support Type**: Shielded only (Orchard)
+- **Description**: A non-custodial payment gateway where customers pay in any of 190+ tokens and the merchant receives shielded ZEC.
+- **URL**: [PetraPay](https://www.petrapay.xyz)
+
+Customers pay with USDC, ETH, SOL, BTC or another token, and a NEAR Intents swap delivers shielded ZEC to your own wallet. Customers can also pay shielded ZEC directly with a ZIP-321 QR. PetraPay says it never holds funds or keys, and its docs and open-source (MIT) code back that up.
+
+You give it a pool of unified addresses from your wallet, and each invoice or checkout takes a fresh one. It never asks for a viewing key. It only accepts addresses with an Orchard receiver and rejects Sapling-only and transparent ones.
+
+You can sell with invoices, reusable payment links, a hosted checkout, a "Pay with PetraPay" npm button, a REST API with signed webhooks, or an Android point-of-sale app with receipt printing. Accounts are keys derived from a 12-word phrase kept in the browser, so there is no email, password or KYC. You can also run your own instance.
+
+The merchant receives the exact checkout amount. Swap and network fees are built into the quote the customer sees, and a hosted instance may add a platform fee that is shown in that quote.
+
+Things to weigh. It is new: the repository started in September 2026 and the npm package is at version 0.1.0. The swap leg is public on the payer's own chain and on the NEAR Intents explorer, but the single-use shielded recipient keeps your payments from being linked to each other. Its README says Orchard settlement was checked with live quotes but not yet with a funded end-to-end payment. There is no published security audit. And as with any shielded payment, a refund needs the buyer to give you an address.
+
+**Last verified:** 2026-12-09
+
+---
+
 ## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="ZGo logo" class="processor-logo" />
 - **Support Type**: Shielded (Sapling and Orchard)
 - **Description**: ZGo is an electronic payment platform that goes directly from your customer to you, with no third parties involved.
@@ -174,13 +194,13 @@ Available globally except where the law prohibits it. You do not need KYC to sta
 
 ---
 
-## [Plisio](https://plisio.net/) <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
+## Plisio <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
 
-> **Payments suspended — checked 12 November 2026.** Plisio's [homepage](https://plisio.net/) says incoming and outgoing payments are temporarily suspended while restoration work is underway. Check with the provider before sending funds. Its Zcash-specific page currently returns 404; this does not establish that ZEC has been delisted. The fee, custody and address-support details below were last reviewed on 29 July 2026 and have not been reverified.
+> **Site unreachable — checked 16 December 2026.** plisio.net no longer resolves in DNS, so the links to it have been removed from this page. When the site was last checked, on 12 November 2026, its homepage said incoming and outgoing payments were temporarily suspended while restoration work was underway. Do not send funds to Plisio unless the provider is reachable again and confirms that payments have resumed. The fee, custody and address-support details below were last reviewed on 29 July 2026 and have not been reverified.
 
 - **Support Type**: Transparent (not documented)
-- **Description**: Plisio is a cryptocurrency payment gateway that has listed Zcash support. Payment processing is currently suspended; see the dated notice above.
-- **URL**: [Plisio](https://plisio.net/)
+- **Description**: Plisio is a cryptocurrency payment gateway that has listed Zcash support. Payment processing was suspended and the site is currently unreachable; see the dated notice above.
+- **URL**: plisio.net (currently unreachable)
 <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" width="200" hidden />
 
 Treat it as custodial. Plisio's marketing calls it non-custodial, but its own help pages describe balances held on the platform, cold storage and a withdrawal process. The non-custodial claim could not be confirmed.

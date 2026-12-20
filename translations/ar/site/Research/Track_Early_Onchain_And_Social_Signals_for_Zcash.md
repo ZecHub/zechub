@@ -102,5 +102,5 @@ published: 2025-08-19
 - Shawn؛ كبير المشرفين في منتدى مجتمع Zcash. (2025). 
 - تحليل المشاعر على منصة X. (2025، يوليو). مجموعة بيانات داخلية. 
 - مركز مجتمع Zcash. (2025). تحديثات المجتمع وإحصاءات التفاعل. https://z.cash
-- Zcash Foundation. (2025). إصدار محفظة Zashi 2.0. https://zcashfoundation.org/blog/
+- Zcash Foundation. (2025). إصدار محفظة Zashi 2.0. https://zfnd.org/blog/
 - ZecHub. (2025).  مخطط لوحة معلومات ZecHub.

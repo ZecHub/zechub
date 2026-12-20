@@ -81,7 +81,7 @@ ZEC که از صرافی خریده‌اید، اغلب به یک آدرس شف�
 
 ## منابع
 
-- [Miller v Race (1758) 1 Burr 452‏، خلاصه پرونده](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller v Race (1758) 1 Burr 452‏، رأی دادگاه](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: کسی با فرستادن ETH از Tornado Cash برای چهره‌های مشهور مزاحمت ایجاد می‌کند (اوت 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave می‌گوید سانسور on-chain آدرس کیف‌پول به اجماع DAO نیاز دارد (اوت 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [وزارت خزانه‌داری ایالات متحده: Tornado حذف از فهرست Cash (مارس 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)

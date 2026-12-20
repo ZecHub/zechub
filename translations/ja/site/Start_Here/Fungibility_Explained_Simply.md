@@ -81,7 +81,7 @@ Zcashには2種類のアドレスがあります。公開型（`t`）アドレ�
 
 ## 参考資料
 
-- [Miller対Race（1758年）1 Burr 452、判例の概要](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller対Race（1758年）1 Burr 452、判決](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk：誰かがTornado CashからETHを送って有名人を困らせています（2022年8月）](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block：Aaveによると、オンチェーンのウォレットアドレスを検閲するにはDAOのコンセンサスが必要です（2022年8月）](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [米国財務省：Tornado Cashの制裁解除（2025年3月）](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)

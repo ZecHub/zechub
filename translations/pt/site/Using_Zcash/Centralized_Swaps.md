@@ -150,3 +150,12 @@ ___
 
 - Site: https://ghostswap.io/zcash-exchange/
 - Descrição: Faça conversões de ZEC com mais de 1,600 moedas, incluindo BTC, ETH, USDT e XMR. Para iniciar uma conversão, você não precisa de conta, e-mail nem enviar um documento de identidade, e as moedas vão direto para sua própria carteira. Há um espelho onion Tor disponível.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Site: https://zcashswap.app/
+- Descrição: Converta mais de 600 moedas em mais de 60 redes, como BTC, ETH, SOL, USDT, USDC e XMR, para ZEC ou a partir de ZEC, sem KYC nem conta. Envie de qualquer carteira para um endereço de depósito de uso único; ZEC chega ao seu próprio endereço transparente (t1), geralmente em 1 a 20 minutos. Agentes de IA podem fazer as mesmas conversões pelo servidor MCP dele.
