@@ -24880,7 +24880,7 @@
    "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -27133,7 +27133,7 @@
    "src_commit": "77643fa2540176b0c4f1a64214e8b6fd911d796d",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/gpt-5.6-terra+itglossary+itreview",
+   "tool": "codex/gpt-5.6-terra+itglossary+itreview+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -29327,7 +29327,7 @@
    "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex-regen/gpt-5.6-terra",
+   "tool": "codex-regen/gpt-5.6-terra+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -31590,7 +31590,7 @@
    "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
    "engine": "llm",
    "mode": "full",
-   "tool": "nearai/openai/gpt-6-luna+glossary-v2",
+   "tool": "nearai/openai/gpt-6-luna+glossary-v2+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
@@ -33845,7 +33845,7 @@
    "src_commit": "1c6b22317f3ea07ef72122975a9584749deabacc",
    "engine": "llm",
    "mode": "full",
-   "tool": "claude-opus-5-5",
+   "tool": "claude-opus-5-5+stampfix",
    "edited": false
   },
   "Research/zcash-formal-verification-series/article-0/article-0-what-is-formal-verification.md": {
