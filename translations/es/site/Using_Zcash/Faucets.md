@@ -1,5 +1,5 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Faucets.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Editar página"/>
 </a>
 
 # Faucets
@@ -7,10 +7,17 @@
 <img width="2138" height="878" alt="Screenshot_2025-10-30_10-36-45" src="/content-images/bba0da3b-7064-4680-9535-a0dfcf50cc00-1827fccf4b.webp" />
 
 
-Los faucets son servicios que distribuyen pequeñas cantidades de criptomonedas [cryptocurrency] de forma gratuita. A menudo los utilizan los desarrolladores [developers] para experimentar con criptomonedas y los usuarios [users] para obtener pequeñas cantidades de criptomonedas sin tener que comprarlas. Normalmente limitan la cantidad de criptomonedas que un usuario puede recibir durante un periodo de tiempo determinado.
+Los faucets son servicios que entregan pequeñas cantidades de criptomonedas gratis. Suelen usarlos los desarrolladores para experimentar con criptomonedas y los usuarios para obtener pequeñas cantidades sin tener que comprarlas. Por lo general, limitan la cantidad de criptomonedas que un usuario puede recibir durante un período determinado.
 
-Red principal [Mainnet]: <a href="https://zecfaucet.com">zecfaucet</a>
+### Mainnet
 
-Red de pruebas [Testnet]: <a href="https://fauzec.com/">fauzec.com</a>
+| Nombre    | URL                                    |
+|-----------|----------------------------------------|
+| zecfaucet | [zecfaucet.com](https://zecfaucet.com) |
 
-Red de pruebas: <a href="https://zcashfaucet.jinolabs.xyz/">zcashfaucet.jinolabs.xyz</a>
+### Testnet
+
+| Nombre      | URL                                          |
+|------------|----------------------------------------------|
+| fauzec     | [fauzec.com](https://fauzec.com/)            |
+| faucet-taz | [faucet-taz](https://jacknrose.co.uk/faucet-taz) |

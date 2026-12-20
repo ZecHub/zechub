@@ -16,7 +16,7 @@ Ana gano fayiloli a cikin IPFS ta amfani da *adireshin abun ciki*, wato ana ba k
 
 IPFS yana adana abun ciki a matsayin tubalan bayanai da ake gane su ta CIDs. Ƙara fayil yana adana shi a kan node ɗinku; ba ya kwafe shi kai tsaye zuwa wasu nodes. Ku ajiye kwafi da za a iya isa gare shi a kan layi, ko ku shirya masa manna daga nesa, domin sauran masu karatu su iya samo shi. Duba dagewar [IPFS](https://docs.ipfs.tech/concepts/persistence/).
 
-Ku karanta [Gabatarwa ga IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Ku karanta [Gabatarwa ga IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Ku karanta [Gabatarwa ga IPFS](https://blog.infura.io/post/an-introduction-to-ip
 
 A wannan misalin, muna ƙirƙirar gidan yanar gizo mai sauƙi.
 
-[Misalin Gidan Yanar Gizo](https://squirrel.surf)
+[Misalin Gidan Yanar Gizo](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Mataki na 1:** Idan ba ku saba da ƙirar gidan yanar gizo ba, ku rubuta babban abun cikin gidan yanar gizonku, har da take, babban rubutu, hanyoyin haɗi zuwa wasu shafuka/shafukan yanar gizo da kuma ƙafafun shafi.
@@ -91,7 +91,7 @@ A misalinmu, CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS 
 
-Tsarin Sunayen Tsakanin Duniyoyi (IPNS) yana ba ku damar sabunta CID ɗin IPFS da ke da alaƙa da gidan yanar gizonku, alhali kuna ci gaba da amfani da tsayayyen mahaɗi. Ana samar da shi a matsayin maɓalli.
+InterPlanetary Tsarin Sunayen (IPNS) yana ba ku damar sabunta CID ɗin IPFS da ke da alaƙa da gidan yanar gizonku, alhali kuna ci gaba da amfani da tsayayyen mahaɗi. Ana samar da shi a matsayin maɓalli.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 

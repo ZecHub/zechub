@@ -4,131 +4,131 @@
 
 # Zcash Gakotoku ƒe Sync
 
-> Sync nye ale si gakotoku kpɔa eƒe ga ɣaɣla. Wòwɔa didi elabena Zcash mate ŋu na server be wòadi la o, eye ta la gakotoku ɖe sia ɖe ele be wòawɔ dɔ la ƒe akpa aɖe eya ŋutɔ.
+> Sync nye mɔ si dzi gakotoku kpɔa eƒe ga ɣaɣla. Eɖoa ƒe asi le eŋu elabena Zcash mate ŋu na server be wòawɔ nukpɔkpɔ la o, eya ta gakotoku ɖesiaɖe ele be wòawɔ dɔ la ƒe akpa aɖe ɖe eya ŋutɔ.
 
 ## TL;DR
 
-- Server mate ŋu akpɔ ga ɣaɣla ƒe agbaleɖevi abe ale si wòate ŋu awɔe na Bitcoin ene o, elabena gaɖoɖo ɣaɣla dea woƒe nyawo ɣaɣla.
-- Gakotoku siwo ƒe kpɔɖeŋu le akpa ɖeɖe me ƒoa gaɖoɖowo ƒuƒoƒe sue siwo le server dzi abe lightwalletd, eye woɖea nyatakakawo si hiã la ɖe wo ŋutɔƒe dzi kple woƒe safuiwo.
-- Gaɖoɖowo ƒuƒoƒe siawo ƒe nyatakakawo ɖeɖe kple woƒe dɔwɔwɔ ɖoa ɣeyiɣi, eye ta la gakotoku za mɔ siwo ƒe ɖiɖi kpɔa be nàte ŋu asɔ va se ɖe esime wòaxɔ ga.
-- Mɔ siawo ƒe akpa gãtɔ tsɔa ŋkɔkɔewo alo dɔwɔwɔ ƒe ŋusẽ bubu na ɖiɖi.
+- Server mate ŋu kpɔ ga ɣaɣla ƒe nudzɔdzɔ abe ale si wòate ŋu awɔe na Bitcoin ene o, elabena gaɖoɖo ɣaɣlaa ɣla woƒe nyawo.
+- Gakotoku nɔnɔmetɔwo tsoa gaɖoɖowo ƒuƒoƒe kpuiwo le server aɖe si wònye lightwalletd abe ene, eye wòwo dzra nyatakakawo siwo hiã la ɖe eme le woƒe gakpɔsafuiwo kple woawo ŋutɔ.
+- Gaɖoɖowo ƒuƒoƒe siawo ƒe dzraɖoɖo kple dɔwɔwɔ ɖoa asi, eya ta gakotokuwo zãa mɔ siwo wɔa dɔ kaba be nàte ŋu axɔ fexexe va ɖe edzi.
+- Mɔ siawo dometɔ geɖewo ɖea ŋkuɖoɖo alo dɔwɔwɔ ƒe ŋusẽ bubu ɖe asi na kabaɖoɖo.
 
-## Nu ka ta sync wɔa sesẽ
+## Nu ka ta sync sesẽ
 
-Zcash zãa ɖaseɖigbalɛ zero-knowledge be wòakpɔ gaɖoɖo ƒe nyawo ɣaɣla na ame siwo le go. Bu ɖoɖonu la abe ame ƒe nu ƒuƒoƒe gã aɖe si me adaka siwo tu ɖe wo me le ene. Kple ga si le nuwo ƒe ʋuʋuɖi me la, dɔwɔla la ate ŋu axlẽ dzesiwo eye wòagblɔ na wò adaka kawoe nye tɔwò. Kple Zcash la, dzesiwo le ɣaɣla me, eye ta la wò gakotoku ele be wòatsɔ eƒe safuiwo, eye wòado adakawo ŋu zi ɖekaɖeka le ɣaɣla me.
+Zcash zãa zero-knowledge ɖaseɖigbalɛwo be wòakpɔ gaɖoɖo ƒe nyawo ɣaɣla na ame siwo le eƒe dzesi ŋu o. Bu ɖoɖonu la abe nuxɔxɔ ƒe dɔwɔƒe gã aɖe si me dɔgaɖoɖonu ɣlaɣla geɖe le ene. Ne ga nuɖuɖu nuwo ƒe ʋuʋuɖi la, dɔwɔla la ate ŋu axlẽ ŋkɔ ɖoɖeviwo dzi eye wòagblɔ na wò be dɔgaɖoɖonu kawoe nye tɔwò. Kple Zcash la, ŋkɔ ɖoɖeviwo ɣla, eya ta wò gakotoku ele be wòaxɔ gakpɔsafuiwo eye wòatsɔ ɖe dɔgaɖoɖonuwo ŋu le ɖoɖo me.
 
-Gakotoku si le akpa ɖeɖe me meɖoa blockchain blibo la ɖe eme o. Eɖoa ŋu ɖe server dzi, gake server la mate ŋu akpɔ gaɖoɖo ƒe nyawo o, eye ta la mate ŋu ɖo eŋu be "nye agbaleɖevi ƒe asiɖe le aleke?" o. Zcash wɔa esia to dɔa ma ɖe akpa siawo me:
+Gakotoku nɔnɔmetɔ mate gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu blibo la ɖe eŋu o. Eɖoa ŋu ɖe server ŋu, gake server mate ŋu kpɔ gaɖoɖo ƒe nyawo o, eya ta mate ŋu ɖo eŋu na "Nukae nye nye nudzɔdzɔ?" o. Zcash ɖoa nya sia ŋu le dɔ la maɖeɖe me:
 
-1. **Gaɖoɖowo ƒuƒoƒe kpuiwo.** Server aɖe abe lightwalletd tsɔa nyatakakawo le ɣaɣla dzesi ŋɔŋlɔ blibo aɖe si, eye wòɖea nu siwo gakotoku hiã be wòakpɔ eƒe gaɖoɖowo la ko ɖe eme. Gaɖoɖowo ƒuƒoƒe kpui siawo sue wu gaɖoɖowo ƒuƒoƒe blibowo ŋutɔ.
-2. **Nyatakakawo ɖeɖe le wò ŋutɔƒe dzi.** Gakotoku la ƒoa gaɖoɖowo ƒuƒoƒe kpuiwo, eye wòdi be wòade didienu siwo le ɣaɣla me la ɖe eme kple eƒe safuiwo. Wo siwo ɖea ɖe eme lae nye eƒe fexexe. Esia nye nyatakaka ɖeɖe tsɔ le afɔƒeƒo me.
-3. **Nuwo ŋlɔ ɖe eme le wò ŋutɔƒe dzi.** Be wòasɔ didienu aɖe la, gakotoku la hã le be wòaɖo ŋku dzesi aɖe, ɖaseɖigbalɛ si fia be didienua le adzɔgbeɖeɖe ƒuƒoƒe la me. Dzesiwo siwo wòle be wòatsɔ awɔ dɔ la ƒe nyatakakawo ɖeɖe ɖe eƒe nuŋɔŋlɔ kple sync ƒe dɔa me.
+1. **Gaɖoɖowo ƒuƒoƒe kpuiwo.** Server aɖe si wònye lightwalletd tsoa nyatakakawo le ɣaɣla dzesi ŋɔŋlɔ blibo aɖe si, eye wòɖea nu siwo gakotoku hiã be wòanya eƒe gaɖoɖowo ko ɖe asi. Gaɖoɖowo ƒuƒoƒe kpui siawo súsu wu gaɖoɖowo ƒuƒoƒe blibowo.
+2. **Nyatakakawo dzra le woawo ŋutɔ.** Gakotoku la ɖoa gaɖoɖowo ƒuƒoƒe kpuiwo, eye wòle agbagba be wòadzra ɣaɣla gaɖoɖo ɖesiaɖe ɖe eme kple eƒe gakpɔsafuiwo. Siwo dzra le eme nye eƒe fexexe. Esiae nye trial decryption.
+3. **Woawo ŋutɔ ƒe ŋkɔŋlɔɖeɖe.** Be wòaxɔ didienu aɖe, gakotoku la le mɔ kpɔkpɔ ƒe witness hã, si nye ɖaseɖigbalɛ be didienu la le adzɔgbeɖeɖe ƒuƒoƒe la me. Witnesswo ɖoɖoɖeɖe le nu siwo sync dɔ la wɔa me.
 
 <div className="my-5 mx-auto" style={{ maxWidth: 640 }}><img src="/content-images/wallet-sync-merkle-tree.svg" alt="A Merkle tree: eight transactions are hashed individually, then in pairs, up to a single root hash" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-Gaɖoɖowo ƒuƒoƒe kpuiwo hã le be wòatsɔ ɣeyiɣi awɔ wo ƒe dɔa, vevietɔ ne gaɖoɖowo ƒuƒoƒe la ƒo gaɖoɖo geɖewo ɖe eme. Mɔ ɖe sia ɖe si le anyi la nye mɔ bubu si kpɔa be ɣeyiɣi si wòle be nàlala la nasẽ. Kpɔ [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) be nàkpɔ server ƒe dɔwɔwɔwo.
+Gaɖoɖowo ƒuƒoƒe kpuiwo hã ƒe dɔwɔwɔ ɖoa asi, vevietɔ ne gaɖoɖowo ƒuƒoƒe la xɔ gaɖoɖo geɖe. Mɔ ɖesiaɖe si le ete nye mɔ bubu si dzi nàte ŋu aɖe asi le esia ƒe ɣeyiɣi ŋu. Kpɔ [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) be nànya nu si server ƒe akpa wɔna.
 
-## Mɔ siwo le eme le ŋku ɖeɖe me
+## Mɔ siwo le eme kpui
 
-| Mɔ | Nyateƒe si le eme | Afisi wòle | Nɔnɔme |
+| Mɔ | Nyatiŋkeke si wòle ɖoɖo | Afi si wòle eme | Nɔnɔme |
 |---|---|---|---|
-| Afɔɖoɖo si me nyo le ɖoɖo me kple sɔ xoxo hafi sync | Dze afɔɖoɖo la le teƒe siwo dzi wòle be nàkpɔ didienu siwo ŋu wòate ŋu asɔ la me | Zcash Android SDK (nɔnɔme si me wɔ dɔ o), Zingo ƒe [Pepper Sync](/zcash-tech/pepper-sync) | Pepper Sync de go; SDK ƒe nuwɔna la le README me nɔa ŋgɔ na wɔwɔ |
-| Slipstream | Gaɖoɖowo ƒuƒoƒe ƒe nyatakakawo ƒoƒo le mɔ geɖe dzi, adzɔgbeɖeɖe ƒuƒoƒe si me núwo ƒe akpa geɖe me li o, kple nuŋɔŋlɔ si yɔa ɣeyiɣi me | Znewco, dɔwɔla si le Zodl megbe lae de go (AGPL-3.0) | Ede go, agbalẽdzesiwo tso wo ŋutɔ ƒe numeɖeɖe me |
-| Warp Sync | Nyatakaka ɖeɖe tsɔ le afɔƒeƒo me, didienuwo siwo wòle be wòatsɔ awɔ dɔ la ƒe nyatakakawo dzra geɖe, kple spam ƒe dzɔdzɔkpɔkpɔ si le server dzi | Ywallet, kple Zkool ("Warp Sync 2") | Ywallet mewɔa dɔ egbea o; Zkool ƒe nyaɖeɖe nye wo ŋutɔ tɔ |
-| Blaze Sync | Dze afɔɖoɖo la le gaɖoɖo si keke vie la ƒe megbe, eye wòwɔ sync ƒe akpa siwo le eme la ɖe mɔ geɖe dzi | Zecwallet | Xoxo: eƒe dɔwɔla ƒe kpekpeɖeŋu trɔ ɖe ŋgɔ le 2022 me |
-| DAGSync | Kplɔ gaɖoɖo siwo tsoa didienu siwo wònya me la ƒe ɖoɖonu, va se ɖe didienu siwo womeɖo dɔ na o siwo le egbea la dzi | Jack Grigg (str4d) ƒe mɔɖeɖe, July 2022 | Mɔɖeɖe; womeɖe dɔa ɖe go le eme o |
-| Nu siwo wòka ɖe wò ŋutɔ tɔwo ko ŋu xɔxɔ | Xɔ nu siwo wò ŋutɔ tɔwo ko eye na wò kpɔɖeŋu ɖo ŋku nu si nèbia la ŋu o | [PIR](/zcash-tech/private-information-retrieval), [Tachyon](/zcash-tech/project-tachyon), OMR | Nyatakakagbugbɔ |
+| Scan si meɖo ɖe ɖoɖo si yome o kple spend-before-sync | Scan gaɖoƒe siwo didienu siwo nàte ŋu axɔ le eme | Zcash Android SDK (feature si mewɔ ɖoɖo o), Zingo ƒe [Pepper Sync](/zcash-tech/pepper-sync) | Pepper Sync ɖe tsawo me; SDK feature la le edzi wɔwɔ le eƒe README me |
+| Slipstream | Gaɖoɖowo ƒuƒoƒe ƒe xɔxɔ ɖe nu geɖe me, adzɔgbeɖeɖe ƒuƒoƒe si ƒe ɖoɖo meɖo ɖe blibo o kple write-behind dzraɖoɖo | Znewco si nye du si le eme le Zodl ɖoɖo me (AGPL-3.0) | Ðe tsawo me, dɔwɔwɔ ɖeɖe le woawo ŋutɔ ƒe nyatakakawo me |
+| Warp Sync | Trial decryption si wogbugbɔ wɔ, witnesswo ƒe dzraɖoɖo si gbɔdzɔ kple server ƒe spam filter | Ywallet, kple Zkool ("Warp Sync 2") | Ywallet meɖoa ŋu le edzi o; Zkool ƒe nyagblɔɖiwo nye woawo tɔ |
+| Blaze Sync | Scan tso gaɖoɖonu yeye la gbɔ, eye sync ƒe akpa siwo wɔa dɔ la wɔa dɔ le ɖekawɔwɔ me | Zecwallet | Tso kekeŋu: eƒe ɖoɖola ɖe asi le eŋu le 2022 me |
+| DAGSync | Kpɔ gaɖoɖo siwo tsoa didienu siwo nyo la yome va se ɖe didienu siwo womexɔ o fifia | Jack Grigg (str4d) ƒe susu, July 2022 | Susu; ɖe tsawo me wɔwɔ meɖeɖe o |
+| Nyatakakawo xɔxɔ le ŋkuɖeɖe me | Xɔ wò nyatakakawo ko, eye wòɣla nu si nèbia | [PIR](/zcash-tech/private-information-retrieval), [Tachyon](/zcash-tech/project-tachyon), OMR | Dɔdzikpɔkpɔ |
 
-## Sɔ xoxo hafi sync kple afɔɖoɖo si me nyo le ɖoɖo me
+## Spend-before-sync kple scan si meɖo ɖe ɖoɖo si yome o
 
-Sɔ xoxo hafi sync na wò ate ŋu asɔ ga le ɣeyiɣi kpui aɖe me le gakotoku la ʋu ɖo vɔ megbe, negbe wòle be nàlala sync blibo la hafi. Ewɔa esia to gaɖoɖowo ƒuƒoƒe ƒe afɔɖoɖo le ɖoɖo si me nyo la me. Ne womeɖoa ɖoɖonu la ƒe afɔɖoɖo tso xoxo va egbea o la, gakotoku la tsɔa afɔɖoɖo geɖe wɔa dɔa. Gake gakotoku la laa afɔɖoɖo geɖe, vevietɔ esi wòle gaɖoɖo yeye siwo wòxɔna la dim, le esime gaɖoɖowo ƒuƒoƒe xoxowo le ƒom. Ne ekpɔ didienu si womede dɔ na o si nye yeye la, nàte ŋu asɔ didienua enumake. Esia ƒe asixɔxɔe nye ŋkɔkɔe kple dɔwɔwɔ ƒe ŋusẽ kakɛ aɖe.
+Spend-before-sync na wòate ŋu axɔ ga le ɣeyiɣi kpui aɖe ko megbe ɖe wòʋu gakotoku la, ne wòxlẽ sync blibo la vie o. Ewɔa dɔ to gaɖoɖowo ƒuƒoƒe scan le ɖoɖo si meɖo ɖe ɖoɖo si yome o me. Le esia teƒe be wòazã ɖoɖonu la tso xoxo gbɔ va yeyewo gbɔ la, gakotoku la scan range geɖe, zi geɖe be wòakpɔ gaɖoɖo yeyewo esi gaɖoɖowo ƒuƒoƒe tsitsiwo le xɔxɔ ge. Ne ekpɔ didienu yeye si womexɔ o la, didienu ma nɔa fexexe la me enumake. Wòaxɔ ŋkuɖoɖo kple dɔwɔwɔ ƒe ŋusẽ bubu aɖe.
 
-Zcash Android SDK README ɖo "Spend-before-Sync" ƒe afɔɖoɖo la ɖe eƒe nuwɔna siwo me wɔ dɔ o la dome, gblɔ be eƒe gaɖoɖowo ƒuƒoƒe kpuiwo ƒe dɔwɔla la tsɔa gaɖoɖowo ƒuƒoƒe tsoa lightwalletd server la si le ɖoɖo si me nyo la me, eye wòɖe nu be nuwɔna la le wɔwɔ me. README ma ke hã ɖo dɔwɔwɔ ƒe nuɖoɖo ƒe nya aɖe ɖe eme, si ɖo version 4.0.0 abe SDK ƒe vɔvɔli siwo wòava la ene, eye ta la kpɔ SDK si wò gakotoku la zãa.
+Zcash Android SDK README la de "Spend-before-Sync" algorithm ɖe eƒe feature siwo mewɔ ɖoɖo o la dome, gblɔ be compact block processor la xɔ gaɖoɖowo ƒuƒoƒe tso lightwalletd server la le ɖoɖo si meɖo ɖe ɖoɖo si yome o me, eye gblɔ be feature la le edzi wɔwɔ. README ma hã xɔ end-of-support nyatakaka si ɖo version 4.0.0 be SDK la ƒe ɖoɖo nuwuwu, eya ta kpɔ SDK si wò gakotoku zã.
 
-Zingo ƒe [Pepper Sync](/zcash-tech/pepper-sync) nye mɔɖeɖe aɖe si de go, eye wòwɔa mɔ sia dɔ. Eƒe crate ƒoa gaɖoɖowo ƒuƒoƒe ƒe afɔɖoɖowo ɖe dzesiwo me eye wòzãa afɔɖoɖo si keke vie la gbãtɔ; wòate ŋu atsɔe aɖo ɖe megbe eye wòaɖe dɔa gɔme ake.
+Zingo ƒe [Pepper Sync](/zcash-tech/pepper-sync) nye susu la ƒe dɔwɔwɔ si ɖe tsawo me. Eƒe crate na gaɖoɖowo ƒuƒoƒe ƒe rangewo ƒe tsitsi, eye wòscan tsitsi si le etame la gbã, eye wòate ŋu atsi eye wògbugbɔ adze.
 
 ## Slipstream
 
-Slipstream nye sync engine aɖe si le mɔ ʋuʋu me na Zcash gakotoku siwo le akpa ɖeɖe me, eye wòŋlɔe kple Rust. Znewco, Inc. (Zcash Open Development Lab) lae dzra edzi, le zodl-inc organization te le GitHub. Etsɔa nuŋlɔɖi kple gakotoku ƒe ɖoɖowo ɖe librustzcash crates si wowotrɔ o la, eye wòwɔa dɔ siwo kpɔa ɖoɖo ɖe nuwo ƒe dome: gaɖoɖowo ƒuƒoƒe ƒe nyatakakawo ƒoƒo le mɔ geɖe dzi, adzɔgbeɖeɖe ƒuƒoƒe si me núwo ƒe akpa geɖe me li o, nuŋɔŋlɔ si yɔa ɣeyiɣi me, tip-following kple Tor transport ƒe ɖoɖo. Eƒe README gblɔ be wòɖea gakotoku ƒe database si sɔ kple mɔ si ƒe nyati nye mɔ̃ la.
+Slipstream nye sync engine si mewɔa ʋuʋu le Zcash gakotoku nɔnɔmetɔwo, woŋlɔe le Rust me, eye Znewco, Inc. (Zcash Open Development Lab) le edzi kpɔ le zodl-inc ƒe organization te le GitHub. Eɖea cryptography kple gakotoku ƒe ɖoɖo dɔwo ɖe unmodified librustzcash crates me, eye wòkpɔa dɔwɔwɔ ƒe ɖoɖo: gaɖoɖowo ƒuƒoƒe ƒe xɔxɔ ɖe nu geɖe me, adzɔgbeɖeɖe ƒuƒoƒe si ƒe ɖoɖo meɖo ɖe blibo o, write-behind dzraɖoɖo, tip-following kple Tor transport policy. Eƒe README gblɔ be edoa database si le gakotoku me abe si reference path la wɔa ene.
 
-README la ɖo agbalẽdzesiwo tso gakotoku ɖeka si le mɔ̃ɖeƒe etɔ̃ kple device ene dzi. Le MacBook Pro si me M4 chip le me dzi la, egblɔ be sync la wɔ dɔ le ɣeyiɣi ŋkeke 20 fefewoe, le esime SDK si nye mɔ si ƒe nyati nye mɔ̃ la na ɣeyiɣi ɣleti 22 kple miniti 30. Le iPad 2016 dzi la, egblɔ be ɣeyiɣi miniti 4 kple sekan 43, le esime nu si nye mɔ si ƒe nyati nye mɔ̃ la na ɣeyiɣi gaƒoƒo 1 kple miniti 4. Numekpɔkpɔ siawo tso project la ŋutɔ, menye numekpɔkpɔ si ame bubuwo wɔ le eƒe ŋu o; wòade asi ɖe gakotoku kple device si wòzãa la dzi. Project la le AGPL-3.0-only lisensi te, eye lisensi siwo wòate ŋu azã le anyigbaƒe ƒe dɔwɔwɔ me hã li.
+README la ɖea benchmarkwo si woxɔ tso gakotoku ɖeka dzi le mɔ̃ 4 dzi. Le MacBook Pro si ƒe M4 chip le eme la dzi la, eŋlɔ sync ɖe ɣeyiɣi 20 seconds me abe nu ene, le reference SDK ƒe ɣeyiɣi 22 minutes 30 seconds ŋu, eye le iPad si ɖo 2016 la dzi la, eŋlɔ ɣeyiɣi 4 minutes 43 seconds le 1 hour 4 minutes ŋu. Esiawo nye ɖoɖo la ƒe ŋutɔ ƒe dzikpɔkpɔ, mele dɔdzikpɔkpɔ si me ame bu wɔ o; wòɖoa ŋu ɖe gakotoku kple mɔ̃ ŋu. Dɔwɔƒe la zãa AGPL-3.0-only license, eye commercial licenses hã le esi.
 
-Le nu bubu aɖe me la, ZecHub nyadzɔdzɔgbalẽ si tso June 25, 2026 me la gblɔ be Zodl 3.6.0 ɖea gakotoku yeye ƒe sync tso ɖoɖonu la ƒe tip si le egbea la me, eye wòɖea afɔɖoɖo si hiã o la ta.
+Le eŋu bubu me, ZecHub nyadzɔdzɔgbalẽ tso June 25, 2026 ŋuti gblɔ be Zodl 3.6.0 tsɔa gaɖoɖonu ƒe tip si le fifia la dzi sync gakotoku yeye, eye wòɖea scan si mehiã o la asi.
 
 ## Warp Sync
 
-Warp nye sync engine si Ywallet ƒe developer, Hanh, wɔ. Wogblɔ eƒe nu le ŋgɔdonya me le Zcash Community Forum dzi le September 6, 2024, be wòaxɔ teƒe engine si le Ywallet me. Le nyawo siwo ame siawo ŋlɔ la nu la, ewɔe be trial decryption yeye, eye wòmegbea didienu siwo wòle be wòatsɔ awɔ dɔ la ƒe adzɔgbeɖeɖe ƒuƒoƒe siwo nye spam la ɖoɖo eye wòhash wo, ne wòele witnesswo ɖem ɖo ko ta. Ezaa hã spam ƒe dzɔdzɔkpɔkpɔ si le server dzi, si ɖea gaɖoɖo siwo ƒe nu siwo woɖe le eme wu 32 la ɖa. Ema gaɖoɖowo ƒuƒoƒe ƒe afɔɖoɖo siwo ʋu sesẽ la hã ɖe akpa suewo me.
+Warp nye sync engine si tso Ywallet ƒe mɔ̃ ƒe ɖoɖoŋlɔla, Hanh, si wogblɔ tso eŋu le early access me le Zcash Community Forum dzi le September 6, 2024 be wòagbugbɔ engine si le Ywallet me la ɖo. Le nyagblɔɖi mawo nu, ewɔ trial decryption la le mɔ yeye me, etsia spam note adzɔgbeɖeɖewo ƒe ɖoɖo kple hashing ɖe ɖe witnesswo ŋu ta ko, eye zãa server ƒe spam filter si ɖea gaɖoɖowo siwo ƒe outputs li wu 32 la ɖe asi. Ema hã ɖea gaɖoɖowo ƒuƒoƒe siwo nye kpekpe gãwo me ɖe akpa suewo me.
 
-Le nuŋlɔla la ŋutɔ ƒe numekpɔkpɔ me la, eɖo gakotoku aɖe ƒe sync tso Sapling ɖeɖeɣi la ƒe ɣeyiɣi miniti 5 fefewoe le Mac Air M1 dzi, si zãa server si le eƒe dɔwɔƒe, ne ètsɔe sɔ kple ɣeyiɣi gaƒoƒo 1 kple miniti 26 si me spam ƒe dzɔdzɔkpɔkpɔ mewɔ dɔ o. Forum ƒe zãla aɖe gblɔ be eƒe sync ɖo ɣeyiɣi miniti 8 fefewoe le Intel i7 dzi, si zãa server si le teƒe bubu. Dzɔdzɔkpɔkpɔ la hã ɖe gaɖoɖo 7 ɖa le numekpɔkpɔ ma me, si fia mɔ si me dzɔdzɔkpɔkpɔ wɔa dɔ la ƒe asixɔxɔ. Numewo siawo tso developer la kple zãla aɖe me, menye agbalẽdzesi si ame si wɔ dɔ la mekpɔ le eƒe ŋu o. Kpɔ [forum thread](https://forum.zcashcommunity.com/t/warp-the-next-engine-for-ywallet/48722) kple [Warp Sync](https://ywallet.app/warp/).
+Le nuŋlɔla la ŋutɔ ƒe test me la, ewɔ sync na gakotoku tso Sapling ƒe activation dzi le ɣeyiɣi 5 minutes me abe nu ene le Mac Air M1 kple local server ŋu, le 1 hour 26 minutes ŋu ne spam filter mele eme o. Forum ƒe zɔla aɖe gblɔ be ewɔ ɣeyiɣi 8 minutes abe nu ene le Intel i7 kple remote server ŋu. Filter la hã ɖe gaɖoɖo 7 ɖe asi le eƒe test me, si ɖee fia be filter zãzã ƒe nuxɔxɔ li. Ðoɖo siawo tsoa mɔ̃ ƒe ɖoɖoŋlɔla kple zɔla aɖe, menye benchmark si ame bubu wɔ o. Kpɔ [forum thread](https://forum.zcashcommunity.com/t/warp-the-next-engine-for-ywallet/48722) kple [Warp Sync](https://ywallet.app/warp/).
 
-> Ywallet wòmegawɔa dɔ egbea o, eye womatrɔe na Ironwood o, eye ta la menye gakotoku si wòle be nàde egbea o. Eƒe vɔvɔli nye Zkool, si gblɔ be enye Ywallet ƒe vɔvɔli, eye wògblɔ be wòwɔa sync kple "Warp Sync 2". Dɪɪdi ƒe nyagblɔɖi sia nye developerwo ŋutɔ tɔ.
+> Ywallet mekpɔa eŋu le edzi o eye womagbugbɔe adzra ɖo na Ironwood o, eya ta menye gakotoku si nàte ŋu ade ɖe eme egbe o. Eƒe ɖoɖoŋu nye Zkool, si gblɔ be enye Ywallet ƒe ɖoɖoŋu eye wòsynca kple "Warp Sync 2". Kabaɖoɖo nyagblɔɖi sia nye developerwo ŋutɔ tɔ.
 
 ## Blaze Sync
 
-Zecwallet ƒe team lae wɔ Blaze Sync, eye wòkplɔ blockchain la ƒe afɔɖoɖo ɖe megbe, dze egɔme tso gaɖoɖo si keke vie la dzi. Esia na gakotoku la kpɔ didienu siwo wosɔ xoxo hafi woaxɔ didienu siwo woxɔ, eye wòana didienu siwo womede dɔ na o la be wòava te ŋu azã wo, ne sync blibo la mewu o hã. Ema sync ƒe akpa siwo le eme la hã ɖe wo dome (gaɖoɖowo ƒuƒoƒe ƒoƒo, trial decryption kple witnesswo ƒe nyatakakawo ɖeɖe), eye wòwɔ dɔ wo ɖe mɔ geɖe dzi; esia zãa ŋkɔkɔe kple CPU bubu le ɖiɖi ta. Esia nye nu si va yi: le May 2022 me la, Zecwallet ƒe dzikpɔla gblɔ be yètsɔ eƒe kpekpeɖeŋu ɖe ŋgɔ, eye wògblɔ be woaɖe gakotoku la ɖa le ɣleti ade siwo ava me ne team yeye aɖeke meva o ([forum thread](https://forum.zcashcommunity.com/t/future-of-zecwallet/41681)). Community fork aɖe va do le zingolabs organization me le June 2022.
+Zecwallet team la wɔ Blaze Sync, si scan gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu la kpɔtsoŋu, dze egɔme tso gaɖoɖo yeyetɔ la gbɔ. Esia na gakotoku la kpɔ didienu siwo woxɔ la hafi didienu siwo wogbe, eye wòna didienu siwo womexɔ o nɔ fexexe me, ne wòxlẽ sync blibo la vie o. Ema hã ɖe sync ƒe akpa siwo wɔa dɔ la le ɖekawɔwɔ me (gaɖoɖowo ƒuƒoƒe xɔxɔ, trial decryption kple witnesswo ŋu dzraɖoɖo), eye wòwɔ dɔwo le ɖekawɔwɔ me; esia ɖea ŋkuɖoɖo kple CPU geɖe ɖe asi be wòaxɔ kabaɖoɖo. Esia nye nyatakaka tso kekeŋu: le May 2022 me, Zecwallet ƒe ɖoɖola gblɔ be eɖea asi le eŋu eye wòagblɔ be woadzudzɔ gakotoku la le ɣeyiɣi 6 siwo gbɔna me ne team yeye aɖeke mele eme o ([forum thread](https://forum.zcashcommunity.com/t/future-of-zecwallet/41681)). Community ƒe fork aɖe va do tso zingolabs organization me le June 2022.
 
 ## DAGSync
 
-DAGSync nye gakotoku ƒe sync ƒe afɔɖoɖo si Jack Grigg (str4d) de mɔɖeɖe le July 20, 2022. Gakotoku aɖe ƒe gaɖoɖowo wɔa directed acyclic graph (DAG): ga tsoa gaɖoɖo si dze egɔme, to sɔxɔxɔ me, va se ɖe didienu si womede dɔ na o la dzi. Ne wòmeɖoa ɖoɖonu la ƒe afɔɖoɖo ɖe mɔ si me nyo la me o la, DAGSync kplɔa sɔxɔxɔ sia ƒe ɖoɖonu tso didienu siwo wònya me la dzi va se ɖe gakotoku la ƒe didienu siwo womede dɔ na o siwo le egbea la dzi, eye wòzãa nyatakaka ɖeɖe si dzi wòtsoa afɔ tsɔɖoɖo. Eƒe taɖodzinu nye be wòana agbaleɖevi ƒe ɖoɖo si le te wu be wòasɔ la nava eme enumake, eye wòana agbaleɖevi blibo la nava eme le megbe. Esi wode mɔɖeɖe la ɖa la, nyagblɔɖi la gblɔ be ECC ƒe core team le dɔ wɔm be wòadɔ eŋu ɖe Zcash Rust crates me. Nyagblɔɖi la meɖo nya aɖeke be woɖe dɔa ɖe go hafi o, eye nyati sia hã mate ŋu ade edzi o. Kpɔ [original post](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/).
+DAGSync nye gakotoku sync ƒe algorithm si Jack Grigg (str4d) susu ɖe eŋu le July 20, 2022. Gakotoku ƒe gaɖoɖowo wɔa directed acyclic graph (DAG): ga tsoa dɔgɔme gaɖoɖowo me to xɔxɔwo dzi va se ɖe didienu siwo womexɔ o. Le esia teƒe be wòascan ɖoɖonu la le ɖoɖo me la, DAGSync kplɔa xɔxɔwo ƒe ɖoɖonu la tso didienu siwo nyo la yome va se ɖe gakotoku la ƒe didienu siwo womexɔ o fifia, zãa targeted decryption. Eƒe taɖodzinu nye be wòana didienu si nàte ŋu axɔ ƒe nudzɔdzɔ le ɖoɖo si meɖo ɖe blibo o me kaba, eye wòakpɔ nudzɔdzɔ blibo la le megbe. Esi wodee ɖe tsawo me la, nyagblɔɖi la gblɔ be ECC core team la le dɔ wɔm be wòawɔe ɖe Zcash Rust crates me. Nyagblɔɖi la meɖo nya be wodee ɖe tsawo me ya o, eye menyaŋuŋu nye be edze tsawo me le ɖoɖo sia dzi o. Kpɔ [original post](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/).
 
 <div className="my-5 mx-auto" style={{ maxWidth: 380 }}><img src="/content-images/wallet-sync-dag.svg" alt="A directed acyclic graph with five nodes, a to e, where arrows only point forward and never return to a node" className="h-auto w-full rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700" /></div>
 
-## Gaɖoɖo ƒe miniti 25 ƒe ɣeyiɣi ɖoa sync ƒe ɖiɖi?
+## Ɖe gaɖoɖo ƒe 25-second ƒe ɣeyiɣi ƒe sync dɔ la ɖoa asi?
 
-NU7 ɖe gaɖoɖo ƒe ɣeyiɣi si woɖo ta na la tso sekan 75 va se ɖe sekan 25, eye ta la gakotokuwo kpɔa gaɖoɖowo ƒuƒoƒe etɔ̃ sɔŋ. Community ƒe numekpɔkpɔ aɖe si wowɔ na mɔɖeɖe si ƒe ɣeyiɣi nye sekan 25 la ɖe afɔɖoɖo ƒe ɣeyiɣi si le Zodl Swift SDK (v0.18.1-beta) me, le iPhone 17 simulator dzi, eye wòzã mock lightwalletd si me mainnet ƒe gaɖoɖo ŋutɔwo le. Esi wòtsɔ Orchard ƒe dɔwɔwɔ ƒe xexlẽɖoɖo ɖeka la, gaɖoɖowo ƒuƒoƒe ƒe xexlẽɖoɖo ƒe ɖɔɖɔ ŋutɔ hã na scan ƒe ɣeyiɣi ƒe milisekan 18 fefewoe (si nye abe 2% ene), eye nuŋlɔla la gblɔ be scan ƒe asixɔxɔ tso dɔwɔwɔ ƒe xexlẽɖoɖo me, menye gaɖoɖowo ƒuƒoƒe ƒe xexlẽɖoɖo me o. Nuŋlɔla la kpe mɔɖeɖe la ŋu, èwɔ numekpɔkpɔ la le simulator dzi, menye mɔ̃ ŋutɔ dzi o, eye mèwɔ download ƒe ɣeyiɣi ƒe dzesi o, eye ta la bu enea abe numekpɔkpɔ si le teƒe didi aɖe ko ene ([HackMD](https://hackmd.io/@FK8-oLpkSJ6U-VQEemQY7A/HkqDYuy2bg)).
+NU7 ɖe gaɖoɖo ƒe ɣeyiɣi taɖodzinu la tso 75 va 25 seconds, eya ta gakotokuwo kpɔa gaɖoɖowo ɖe etɔ̃. Community ƒe benchmark aɖe si wotsɔ ɖe 25-second ƒe susu la ŋu la ɖe scan ƒe ɣeyiɣi le Zodl ƒe Swift SDK (v0.18.1-beta) me le iPhone 17 simulator dzi, zãa mock lightwalletd si me mainnet ƒe gaɖoɖowo nyateƒe le. Kple Orchard ƒe nyawo ƒe nɔƒe ɖeka la, gaɖoɖowo ƒuƒoƒe ƒe kɔkɔ ɖe eɖe ɖe scan ƒe ɣeyiɣi ŋu ɖo 18 milliseconds (2% abe nu ene), eye nuŋlɔla la ɖo eŋu be scan ƒe asi le nuwɔna ƒe xexlẽme ŋu, menye gaɖoɖowo ƒuƒoƒe ƒe xexlẽme ŋu o. Nuŋlɔla la kpe ɖe susu la ŋu, etest ɖe simulator dzi, menye mɔ̃ nyateƒe dzi o, eye meɖo ɣeyiɣi si gaɖoɖowo ƒuƒoƒe ƒe xɔxɔ ɖe o, eya ta xɔe abe esi meɖeɖe sue le ene ([HackMD](https://hackmd.io/@FK8-oLpkSJ6U-VQEemQY7A/HkqDYuy2bg)).
 
-## Wu ɖiɖi sesẽ va dzi
+## Scan kabaɖoɖo megbe
 
-Scan ƒe ɖiɖi sesẽ hã fia be gakotoku la le be wòakpɔ nyatakaka geɖe. Dɔwɔwɔ ƒe mɔ eve le eme, eye woƒe taɖodzinu nye be woaɖe esia ɖa.
+Scan kabaɖoɖo hã fia be gakotoku la le nyatakaka geɖe ŋu dɔ wɔm. Dɔ ƒe mɔ eve le agbagba me be wòakpɔ mɔ aɖe be wòagbe esia.
 
-- **Nu siwo wòka ɖe wò ŋutɔ tɔwo ko ŋu xɔxɔ.** Zcash Foundation wòwɔ numekpɔkpɔ le [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/) ŋu be wòakpɔ ne wòate ŋu aɖe gakotoku zãlawo ƒe sesẽ siwo le egbea la ɖa. [Private information retrieval](/zcash-tech/private-information-retrieval) na gakotoku la be wòaxɔ nu aɖe, ne server la menya nu si wòbia la o.
-- **Gaɖoɖo ƒe nyatakakawo tsɔ ɖe ɖoɖonu la ƒe go.** [Project Tachyon](/zcash-tech/project-tachyon) nye mɔɖeɖe aɖe be woaɖe blockchain la ɖa le fexexe ƒe ɣaɣla nyawo xexe me, ale be gakotokuwo magahiã be woatsɔ trial decryption awɔ dɔ o. Womewɔe dɔ egbea o.
+- **Nyatakakawo xɔxɔ le ŋkuɖeɖe me.** Zcash Foundation de [Oblivious Message Retrieval (OMR)](https://zfnd.org/oblivious-message-retrieval/) dzikpɔkpɔ me be wòakpɔ ɖe eŋu ate ŋu ɖo nuwɔna ƒe nya siwo va yi siwo le gakotoku zãlawo ŋu. [Private information retrieval](/zcash-tech/private-information-retrieval) na gakotoku axɔ nu aɖe esi server la menya nu si wòxɔ o.
+- **Gaɖoɖo ƒe nyawo ɖe ɖoɖonu la gbɔ.** [Project Tachyon](/zcash-tech/project-tachyon) nye susu be woadzudzɔ gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu zãzã be wòado fexexe ƒe nya ɣaɣla, eya ta gakotokuwo mahiã trial decryption o. Emeɖe tsawo me haɖe o.
 
-Zcash Security ƒe nyagblɔɖi si ku ɖe [scalable private messaging](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) ŋu ɖo nya ɖeka sia ɖe mɔ nu. Gakotoku aɖewo hã ƒoa memo ƒe nyatakakawo katã, negbe nu siwo wɔ gaɖoƒe ƒe dzesi aɖe tɔwo; esia na ɣaɣla kpɔɖi sesẽ, gake eƒo nuwɔwɔ ƒe ŋusẽ bubu.
+Zcash Security ƒe nyagblɔɖi si ku ɖe [scalable private messaging](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/) ŋu ɖea nya ma ko ƒe nuwɔna ɖe eŋu. Gakotoku aɖewo hã ɖoa memo nyatakakawo katã, siwo wotsɔ ɖe gaɖoƒe ƒe dzesi aɖe ŋu ko la womeɖoa o, si kpɔa ɣaɣla nyo, gake wòxɔa mɔ̃ ƒe ŋusẽ bubu.
 
-## Afɔku siwo dzɔna
+## Nuwɔna siwo ame vɔ̃a
 
-- **Nunya be server la nya wò agbaleɖevi.** Etsɔa gaɖoɖowo ƒuƒoƒe kpuiwo ɖe wò si. Wò gakotoku lae ɖea wo nyawo ɖe eme, eye wòde wo gɔme le wò ŋutɔƒe dzi kple wò ŋutɔ ƒe safuiwo.
-- **Eɖe sync me vɔ enumake.** Mɔ aɖewo na ga si wòate ŋu asɔ, siwo va ɖe wò si vie la, wòava eme hafi sync la nu vɔ; gake nu xoxowo kple didienuwo ate ŋu anɔ dɔ wɔm.
-- **Tsɔ Zcash sync sɔ kple ɖoɖonu si me nuwo le ʋuʋuɖi me ƒe sync.** Mɔ si ƒe ɖiɖi me sɔ o la ate ŋu anye nu si wòle be nàxɔ be ɣaɣla nava eme. Gakotoku lae wɔa dɔ si server si zãa ga si le ʋuʋu me la wɔna, to wò akɔntabubu la xlẽm le ʋuʋu me.
+- **Susua be server la nya wò nudzɔdzɔ.** Etsɔa gaɖoɖowo ƒuƒoƒe kpuiwo vɛ ko. Wò gakotoku dzraa wo ɖe eme eye wòɖoa wo gɔme le eŋu kple wò ŋutɔ ƒe gakpɔsafuiwo.
+- **Dzudzɔ sync ƒe dɔ hafi wòwu.** Mɔ aɖewo na ga si nàte ŋu axɔ le gaɖoɖo yeyewo me hafi sync la wu, gake xoxo ƒe tsatsea kple didienuwo ate ŋu anɔ dɔwɔwɔ me.
+- **Tsɔ Zcash sync sɔ kple ga ƒe ʋuʋuɖi-ɖoɖonu sync.** Mɔ si ɖoa asi wu ate ŋu anye asi si nàɖe na ɣaɣla ƒe dedieɖe. Gakotoku la wɔa dɔ si ga ƒe ʋuʋuɖi server la wɔa to wò account ƒe ʋuʋuɖi ŋu.
 
-## Biabia siwo doa dzesi
+## Nyabiase siwo ame bia zi geɖe
 
 <FaqItem q="Why does my wallet take so long to sync?">
 
-Gakotoku la le be wòade didienu siwo le ɣaɣla me la ɖe eme eya ŋutɔ, eye dɔwɔwɔ ƒe asixɔxɔ tso ɖoɖonu la ƒe kɔkɔe me, menye fexexe ƒe xexlẽɖoɖo me o. Gakotoku si wogbã le ɣeyiɣi didi aɖe me la le be wòatsɔ ɣeyiɣi awu nu siwo wòƒo ŋu la.
+Gakotoku la ele be wòawɔ agbagba be wòadzra ɣaɣla gaɖoɖowo ɖe eme, eye dɔwɔwɔ la le ɖoɖonu la ƒe kɔkɔ ŋu, menye fexexe si nèxɔ ƒe nɔƒe ŋu o. Gakotoku si wòɖe ɖi ɣeyiɣi didi aɖe la le nya geɖe si wòle be wòatsɔ ɖo.
 
 </FaqItem>
 
 <FaqItem q="Does the server learn my balance when I sync?">
 
-Ao. Server la tsɔa gaɖoɖowo ƒuƒoƒe kpuiwo ɖe wò si, eye mekpɔa didienu siwo ɖea ɖe eme na wò la o. Nu si light wallet server ate ŋu akpɔ la, woɖe eme le [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) ƒe nyati la me.
+Ao. Server la ɖoa gaɖoɖowo ƒuƒoƒe kpuiwo, eye mekpɔ outputs siwo dzra ɖe eme na wò o. Nu si gakotoku nɔnɔmetɔ server ate ŋu akpɔ hafi la ɖe eŋu wɔe le [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) page.
 
 </FaqItem>
 
 <FaqItem q="Can I spend before the sync finishes?">
 
-Le gakotoku siwo laa afɔɖoɖo le ɖoɖo si me nyo la me la, ee, le didienu siwo gakotoku la kpɔ xoxo la ŋu. Nu xoxowo ate ŋu anɔ didim.
+Le gakotoku siwo scan ɖoɖonu si meɖo ɖe ɖoɖo si yome o me la, ee, na didienu siwo gakotoku la kpɔ xoxo. Xoxo ƒe tsatsea ate ŋu anɔ loading me.
 
 </FaqItem>
 
 <FaqItem q="Will syncing get faster?">
 
-Team geɖe le dɔ wɔm le eŋu, eye wo dometɔ aɖewo ɖea agbalẽdzesiwo ɖe go, gake numewo siawo nye projectwo ŋutɔ tɔ. Mɔ siwo ɖea scanning ƒe dɔ la ɖa, abe nu si wòka ɖe wò ŋutɔ tɔwo ko ŋu xɔxɔ kple Tachyon ene, nye numekpɔkpɔ alo mɔɖeɖe, eye womewɔe dɔ egbea o.
+Team geɖe le dɔ wɔm ɖe eŋu, eye aɖewo ɖea benchmarkwo ɖe tsawo me, gake nyatakaka siawo nye ɖoɖo la ƒe ŋutɔ tɔ. Mɔ siwo ɖea scan ƒe dɔ blibo ɖe asi, siwo wònye nyatakakawo xɔxɔ le ŋkuɖeɖe me kple Tachyon, nye dɔdzikpɔkpɔ alo susuwo, eye womele tsawo me o.
 
 </FaqItem>
 
-## Nyati siwo sɔ kple esi
+## Page bubu siwo kpe ɖe eŋu
 
-- [Ŋuteteŋu gakotokuwo ƒe ɣaɣla dzesi ŋɔŋlɔwo](/zcash-tech/lightwallet-nodes) - lightwalletdŋuteteŋu si gakotoku siwo me dɔa la wɔa zã
-- [Nukpɔsafuiwo](/zcash-tech/viewing-keys) - Safui siwo gakotokuwo zãna be woade dzesi eye woaɖe woawo ŋutɔ ƒe didienuwo ƒe gɔme
-- [Pepper Ŋuteteŋu](/zcash-tech/pepper-sync) - Zingoƒe ŋuteteŋu engine, si wɔa nuwo dzesi le mɔ si me wɔɖoɖo mele o
-- [Nya ƒe kpɔkpɔ le ɣaɣla me](/zcash-tech/private-information-retrieval) - Nya xɔxɔ si me wòɖe ɖe eme nu si wòbia la o
-- [Dɔwɔƒe Tachyon](/zcash-tech/project-tachyon) - Nyagbe be woaɖe trial decryption ɖa
-- [FROST](/zcash-tech/frost) - Gaɖoɖoɖoŋu ƒe ŋusẽ ƒoƒo le dzidzime, na ZEC siwo ɣaɣla wozu.
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - lightwalletd ƒe infrastructure si gakotoku nɔnɔmetɔwo ɖoa ŋu ɖo
+- [Viewing Keys](/zcash-tech/viewing-keys) - gakotokuwo ƒe gakpɔsafui siwo zãna be wòakpɔ woawo ŋutɔ ƒe didienuwo eye wòadzra wo ɖe eme
+- [Pepper Sync](/zcash-tech/pepper-sync) - Zingo ƒe sync engine, si zãa scan si meɖo ɖe ɖoɖo si yome o
+- [Private Information Retrieval](/zcash-tech/private-information-retrieval) - nyatakaka xɔxɔ si meɖe nya si nèbia ɖe ŋgɔ o
+- [Project Tachyon](/zcash-tech/project-tachyon) - susu si ɖea trial decryption ɖe asi
+- [FROST](/zcash-tech/frost) - gakpɔsafui ƒe fexexe ɖe ɖoɖo geɖe me na ɣaɣla ZEC
 
-## Nyatakakagbugbɔ
+## Nyatakakadzɔdzɔ
 
-- [Slipstream le GitHub](https://github.com/zodl-inc/slipstream)
+- [Slipstream tso GitHub](https://github.com/zodl-inc/slipstream) ŋu
 - [DAGSync: Graph-aware Zcash wallets](https://words.str4d.xyz/dagsync-graph-aware-zcash-wallets/)
 - [Oblivious Message Retrieval](https://zfnd.org/oblivious-message-retrieval/)
 - [Scalable private money needs scalable private messaging](https://zecsec.com/posts/scalable-private-money-needs-scalable-private-messaging/)

@@ -94,6 +94,7 @@ I termini cambiano, quindi leggi le versioni aggiornate prima di uno scambio di 
 - **Parti dall'app che usi.** È il tuo punto di contatto principale. I termini delle API di 1Click dicono che Intents Technology non ha una relazione diretta con gli utenti delle app costruite su di essa.
 - **NEAR Intents:** i termini e l'informativa sulla privacy su near.com/terms e near.com/privacy, oltre ai [termini API di 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) e al [rischio e conformità](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Tracciamento e supporto:** cerca uno scambio su [NEAR Intents Explorer](https://explorer.near-intents.org) oppure chiedi su [NEAR Intents Telegram](https://t.me/near_intents).
+- **THORChain scambi e depositi tramite Omni bridge:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) accetta un ID di transazione o un indirizzo Zcash e mostra cosa è successo. È gratuito, non richiede chiavi ed è di sola lettura.
 - **Rimborsi:** uno scambio fallito può essere rispedito all'indirizzo di rimborso che hai fornito, ma i termini di near.com precisano che un rimborso non è garantito. I termini di 1Click precisano inoltre che le richieste di recupero per errori dell'utente inferiori a 300 USD non vengono prese in considerazione.
 
 Ora esploriamo alcuni degli exchange non-custodial accessibili che facilitano il trading di Zcash. Usare queste piattaforme ti offre un mezzo comodo per acquisire più Zcash.
@@ -118,10 +119,10 @@ Come per qualsiasi decisione finanziaria, i trader dovrebbero valutare attentame
 - [DEX](/using-zcash/dex): exchange non-custodial che supportano ZEC.
 - [Scambi centralizzati](/using-zcash/centralized-swaps): servizi di scambio istantaneo che funzionano senza un account dell'exchange.
 - [Exchange custodial](/using-zcash/custodial-exchanges): exchange che custodiscono i tuoi fondi in un account.
-- [Pool schermate](/using-zcash/shielded-pools): dove il tuo ZEC diventa privato dopo uno scambio.
+- [Pool schermate](/using-zcash/shielded-pools): dove la tua ZEC diventa privata dopo uno scambio.
 - [Indirizzi unificati](/using-zcash/unified-addresses): l'indirizzo `u1` che la maggior parte dei portafogli ti fornisce per ricevere ZEC.
 - [Solana ZEC a schermato](/using-zcash/solana-zec-to-shielded): spostare ZEC da Solana a un indirizzo schermato.
-- [Usare ZEC in modo privato](/guides/using-zec-privately): cosa fare con il tuo ZEC una volta che è arrivato.
-- [Chi può vedere il tuo pagamento in Zcash](/start-here/who-can-see-your-zcash-payment): cosa resta visibile su ciascun lato di un pagamento.
+- [Usare ZEC in modo privato](/guides/using-zec-privately): cosa fare con il tuo ZEC una volta arrivata.
+- [Chi può vedere il tuo Zcash Payment](/start-here/who-can-see-your-zcash-payment): cosa resta visibile su ciascun lato di un pagamento.
 
 **Ultimo aggiornamento:** ottobre 2026

@@ -1,127 +1,128 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Non-Custodial_Exchanges.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ìwé"/>
 </a>
 
-# <img src="/content-images/ZEC-USD-a2189a84b9.webp" alt="Alt Text" width="50"/>   Non-Custodial Exchanges
+# <img src="/content-images/ZEC-USD-a2189a84b9.webp" alt="Ọ̀rọ̀ Àpèjúwe" width="50"/>   Àwọn Pẹpẹ Pàṣípààrọ̀ Tí Kò Ní Olùtọ́jú
 
-## TL;DR
+## Ní Kúkúrú
 
-* Pààrọ̀ owó tí kìí ṣe ti àkóso jẹ́ kí o pààrọ̀ owó láti inú àpò owó rẹ. O máa ń pa kọ́kọ́rọ́ ìkọ̀kọ̀ rẹ mọ́, kò sì sí àkọọ́lẹ̀ pàṣípààrọ̀ tí ó lè gba owó rẹ.
-* Pípa àwọn kọ́kọ́rọ́ rẹ mọ́ ń dáàbò bò ọ́ lọ́wọ́ àwọn ìkọlù àti ìkùnà. Ìpamọ́ jẹ́ ìbéèrè ọ̀tọ̀.
-* Isanwo ti o fi ranṣẹ lati inu ẹwọn miiran, bii Solana tabi Ethereum, jẹ gbogbo eniyan lori ẹwọn yẹn. Iṣẹ iyipada naa tun rii awọn adirẹsi ati data asopọ rẹ.
-* Àwọn ọ̀nà ìyípadà kan ń fi ZEC sí àdírẹ́sì tí ó ṣe kedere, èyí tí gbogbo ènìyàn mọ̀.
-* ZEC rẹ yóò di ẹni ìkọ̀kọ̀ nígbà tí ó bá wà ní àdírẹ́sì tí a fi ààbò pamọ́. Fi pamọ́ sínú àpò owó rẹ kí o tó ná an.
+* Pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú jẹ́ kí o swap àwọn owó láti inú Àpò Owó tìrẹ. O máa ń pa àwọn kọ́kọ́rọ́ àṣírí tìrẹ mọ́, kò sì sí àkáǹtì pàṣípààrọ̀ kankan tó ń tọ́jú owó rẹ.
+* Títọ́jú àwọn kọ́kọ́rọ́ rẹ dáàbò bò ọ́ lọ́wọ́ àwọn ìkọlù sí àwọn pẹpẹ pàṣípààrọ̀ àti ìkùnà wọn. Àṣírí jẹ́ ọ̀ràn ọ̀tọ̀.
+* Owó ìdókòwò tí o bá fi ránṣẹ́ láti chain mìíràn, bíi Solana tàbí Ethereum, máa ń hàn gbangba lórí chain yẹn. Iṣẹ́ swap náà tún ń rí àwọn Àdírẹ́sì rẹ àti dátà ìsopọ̀ rẹ.
+* Àwọn ipa swap kan máa ń fi ZEC ránṣẹ́ sí Àdírẹ́sì Gbangba, èyí tó máa ń hàn gbangba.
+* ZEC rẹ máa ń di Àṣírí nígbà tó bá wà nínú Àdírẹ́sì Tí a dáàbò bò. Dáàbò bò ó nínú Àpò Owó tìrẹ kí o tó ná an.
 
 ## Àlàyé Pàtàkì
 
-[Àwọn Pàṣípààrọ̀ tí kìí ṣe ti Zcash](/dex)
+[Zcash Àwọn Pẹpẹ Pàṣípààrọ̀ Tí Kò Ní Olùtọ́jú](/dex)
 
-Nínú ayé ìṣòwò owó oní-nọ́ńbà tí ń yípadà nígbà gbogbo, àwọn pàṣípààrọ̀ tí kìí ṣe ti ìpamọ́, tí a tún mọ̀ sí Decentralized Exchanges tàbí DEXs, jẹ́ kí àwọn olùlò ṣòwò láìfi owó wọn sí àkọọ́lẹ̀ pàṣípààrọ̀ kan. O máa ń pa àwọn kọ́kọ́rọ́ tìrẹ mọ́, ṣùgbọ́n èyí kò túmọ̀ sí pé kò sí ẹlòmíràn tí ó ní ipa nínú rẹ̀. Ní ìbámu pẹ̀lú ipa ọ̀nà náà, pàṣípààrọ̀ kan lè kọjá nípasẹ̀ ojú-òpó wẹ́ẹ̀bù tàbí àpù àpò owó, iṣẹ́ ìtọ́sọ́nà, àwọn àdéhùn ọlọ́gbọ́n, àwọn olùṣètò àti àwọn afárá.
+Nínú ayé ìṣòwò cryptocurrency tó ń yí padà nígbà gbogbo, àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú, tí a tún mọ̀ sí Decentralized Exchanges tàbí DEXs, máa ń jẹ́ kí àwọn olùlò ṣòwò láìfi owó wọn sí àkáǹtì pàṣípààrọ̀ kan. O máa ń pa àwọn kọ́kọ́rọ́ tìrẹ mọ́, ṣùgbọ́n ìyẹn kò túmọ̀ sí pé kò sí ẹlòmíràn tó kópa. Ó sinmi lórí ipa tí a gbà, swap lè gba ojú-òpó wẹ́ẹ̀bù tàbí app Àpò Owó kan kọjá, iṣẹ́ ìdarí ipa, smart contracts, àwọn olùwá ojútùú àti àwọn afárá blockchain.
 
-Àwọn pàṣípààrọ̀ tí a kọ sí òkè yìí ń jẹ́ kí o gba àti pàṣípààrọ̀ Zcash láti inú àpò owó rẹ. Bí pàṣípààrọ̀ ṣe jẹ́ ti ìkọ̀kọ̀ sinmi lórí iṣẹ́ náà, nẹ́tíwọ́ọ̀kì tí o ń sanwó láti ọ̀dọ̀ rẹ̀, àti bóyá ZEC rẹ yóò dé sí àdírẹ́sì tí a dáàbò bò. Àwọn apá ìsàlẹ̀ yìí ṣàlàyé ìyàtọ̀ náà.
+Àwọn pẹpẹ pàṣípààrọ̀ tó wà lókè jẹ́ kí o rí àti ṣòwò Zcash láti inú Àpò Owó tìrẹ. Bí swap ṣe ní Àṣírí tó sinmi lórí iṣẹ́ náà, Nẹ́tíwọ́ọ̀kì tí o fi sanwó, àti bóyá ZEC rẹ parí sí Àdírẹ́sì Tí a dáàbò bò. Àwọn abala tó wà ní ìsàlẹ̀ ṣàlàyé ìyàtọ̀ náà.
 
-### **Lílóye Pàṣípààrọ̀ Tí Kì í Ṣe ti Ààbò**
+### **Lílóye Àwọn Pẹpẹ Pàṣípààrọ̀ Tí Kò Ní Olùtọ́jú**
 
-Àwọn pàṣípààrọ̀ tí kìí ṣe ti àkóso, tí a tún mọ̀ sí Decentralized Exchanges (DEXs), jẹ́ àwọn ìpìlẹ̀ tí ó mú kí ìṣòwò owó-orí-aláìsí-ètò rọrùn láìsí pé kí àwọn olùlò fi owó wọn sínú pàṣípààrọ̀ náà fúnra rẹ̀. Dípò bẹ́ẹ̀, àwọn olùlò máa ń ṣàkóso àwọn kọ́kọ́rọ́ ìkọ̀kọ̀ wọn, wọ́n sì máa ń ṣòwò láti inú àpò owó wọn. Àwọn pàṣípààrọ̀ oní-ẹ̀gbẹ́-ẹ̀gbẹ́ ṣì gbẹ́kẹ̀lé àwọn ẹgbẹ́ mìíràn láti fa ọ̀rọ̀, darí àti yanjú ìṣòwò náà (wo ìsàlẹ̀).
+Àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú, tí a tún mọ̀ sí Decentralized Exchanges (DEXs), jẹ́ àwọn pèpéle tó ń mú kí ìṣòwò cryptocurrency ṣeé ṣe láìbéèrè pé kí àwọn olùlò fi owó wọn sí inú pẹpẹ pàṣípààrọ̀ náà. Dípò bẹ́ẹ̀, àwọn olùlò máa ń ṣàkóso àwọn kọ́kọ́rọ́ àṣírí wọn, wọ́n sì máa ń ṣòwò láti inú Àpò Owó tiwọn. Àwọn swap cross-chain ṣì gbára lé àwọn ẹgbẹ́ mìíràn láti sọ iye owó, darí ipa àti parí ìṣòwò náà (wo ìsàlẹ̀).
 
-Èyí lè mú ààbò sunwọ̀n síi, nítorí pé àwọn olùlò kò gbẹ́kẹ̀lé pàṣípààrọ̀ náà láti di dúkìá wọn mú, èyí tí ó dín ewu ìkọlù tàbí àìṣàkóso rẹ̀ kù. Kò sọ pàṣípààrọ̀ náà di ìkọ̀kọ̀ fúnrarẹ̀. Àwọn ìṣòwò lórí pàṣípààrọ̀ tí kì í ṣe ti àkóso sábà máa ń lo àwọn àdéhùn ọlọ́gbọ́n, èyí tí ó jẹ́ ti gbogbo ènìyàn, iṣẹ́ tí o ń lò sì lè rí àwọn àdírẹ́sì àti àwọn àlàyé ìsopọ̀ rẹ.
+Èyí lè mú ààbò sunwọ̀n sí i, nítorí pé àwọn olùlò kò gbára lé pẹpẹ pàṣípààrọ̀ láti tọ́jú dúkìá wọn, èyí sì dín ewu ìkọlù tàbí àìtọ́jú dáradára kù. Kò mú kí swap ní Àṣírí fúnra rẹ̀. Ìṣípò Owó lórí àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú sábà máa ń lo smart contracts, èyí tó jẹ́ gbangba, iṣẹ́ tí o lò náà sì ṣì lè rí Àdírẹ́sì rẹ àti àlàyé ìsopọ̀ rẹ.
 
-Àǹfààní pàtàkì ti àwọn pàṣípààrọ̀ owó oní-nọ́ńbà tí kìí ṣe ti àkóso wà nínú agbára ìṣàkóso tí wọ́n ń fún àwọn olùlò lórí dúkìá wọn. Nítorí pé àwọn pàṣípààrọ̀ wọ̀nyí kò ní dúkìá náà mọ́, àwọn olùlò ní agbára àti àṣẹ lórí owó oní-nọ́ńbà wọn pátápátá.
+Àǹfààní pàtàkì kan ti àwọn pẹpẹ pàṣípààrọ̀ cryptocurrency tí kò ní olùtọ́jú ni ìṣàkóso tó pọ̀ sí i tí wọ́n ń fún àwọn olùlò lórí dúkìá wọn. Níwọ̀n bí àwọn pẹpẹ pàṣípààrọ̀ wọ̀nyí kò ti tọ́jú dúkìá náà, àwọn olùlò ní ìní àti àṣẹ pípé lórí àwọn owó oní-nọ́ńbà wọn.
 
-### **Paṣipaarọ Ti kii ṣe ti Ile-iṣẹ́ Ati Paṣipaarọ Abojuto**
+### **Àwọn Pẹpẹ Pàṣípààrọ̀ Tí Kò Ní Olùtọ́jú àti Àwọn Pẹpẹ Pàṣípààrọ̀ Tí Ní Olùtọ́jú**
 
-**#1 Ààbò**: Pààrọ̀ tí kì í ṣe ti ilé ìpamọ́ mú kí owó wà nínú àkọọ́lẹ̀ pàṣípààrọ̀ àárín gbùngbùn. Àwọn olùlò máa ń ṣàkóso àwọn kọ́kọ́rọ́ ìkọ̀kọ̀ wọn, èyí tí ó máa ń dín ewu àwọn ìkọlù, àwọn ìkọlù inú àti àwọn ìkùnà ìdúró tí àwọn pàṣípààrọ̀ pàṣípààrọ̀ lè ní kù. Pààrọ̀ pàṣípààrọ̀ oní-ẹ̀rọ-ìdápamọ́ ṣì lè di owó mú fún ìgbà díẹ̀ nínú àdírẹ́sì ìdókòwò tàbí afárá nígbà tí ìṣòwò náà bá parí.
+**#1 Ààbò**: Àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú mú àìní láti tọ́jú owó sínú àkáǹtì pàṣípààrọ̀ àárín gbùngbùn kúrò. Àwọn olùlò máa ń ṣàkóso àwọn kọ́kọ́rọ́ àṣírí wọn, èyí tó dín ewu ìkọlù, ìkọlù àwọn òṣìṣẹ́ inú ilé àti ìkùnà pèpéle tí àwọn pẹpẹ pàṣípààrọ̀ Olùtọ́jú lè ní kù. Àwọn swap cross-chain ṣì lè di owó mú fún ìgbà díẹ̀ sínú Àdírẹ́sì ìdókòwò tàbí afárá nígbà tí ìṣòwò náà ń parí.
 
-**#2 Ìpamọ́**: Àwọn ìyípadà tí kìí ṣe ti àkóso kìí sábà nílò àkọọ́lẹ̀ pàṣípààrọ̀, nítorí náà o sábà máa ń forúkọ sílẹ̀ pẹ̀lú ìmeeli tàbí ID. Ìyẹn kìí ṣe ohun kan náà pẹ̀lú àìdámọ̀. Owó tí o fi ránṣẹ́ sí nẹ́tíwọ́ọ̀kì orísun (fún àpẹẹrẹ, Solana tàbí Ethereum) jẹ́ ti gbogbo ènìyàn lórí ẹ̀wọ̀n yẹn, iṣẹ́ náà sì tún lè rí àwọn àdírẹ́sì àpò owó rẹ, àdírẹ́sì IP àti àwọn àlàyé ìyípadà náà. Ìpamọ́ ní apá Zcash sinmi lórí ibi tí ZEC rẹ bá dé (wo ìsàlẹ̀).
+**#2 Àṣírí**: Àwọn swap tí kò ní olùtọ́jú kì í sábà nílò àkáǹtì pàṣípààrọ̀, nítorí náà o sábà máa ń yẹra fún fífi ímeèlì tàbí káàdì ìdánimọ̀ forúkọ sílẹ̀. Ìyẹn kò túmọ̀ sí àìlórúkọ. Owó ìdókòwò tí o bá fi ránṣẹ́ lórí Nẹ́tíwọ́ọ̀kì orísun (fún àpẹẹrẹ, Solana tàbí Ethereum) máa ń hàn gbangba lórí chain yẹn, iṣẹ́ náà sì ṣì lè rí Àdírẹ́sì Àpò Owó rẹ, Àdírẹ́sì IP rẹ àti àlàyé swap. Àṣírí ní ẹ̀gbẹ́ Zcash sinmi lórí ibi tí ZEC rẹ dé sí (wo ìsàlẹ̀).
 
-**#3 Ìpínpínsípò**: Pípàṣípààrọ̀ tí kìí ṣe ti ilé ìfowópamọ́ bá ìlànà àìṣètò owó kripto mu. Àwọn olùlò ní agbára àti ìṣàkóso tó ga jù lórí ìgbòkègbodò ìṣòwò wọn, ní ìbámu pẹ̀lú àwọn ìlànà gbígbòòrò ti ìmọ̀ ẹ̀rọ blockchain.
+**#3 Ìpínkiri Ìṣàkóso**: Àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú bá ìlànà ìpínkiri ìṣàkóso àwọn cryptocurrency mu dáadáa sí i. Àwọn olùlò ní òmìnira àti ìṣàkóso tó pọ̀ sí i lórí àwọn ìgbòkègbodò ìṣòwò wọn, gẹ́gẹ́ bí àwọn ìlànà gbòòrò ti blockchain technology.
 
-Nígbà tí ó bá kan Ìpàṣípààrọ̀ Ààbò, ìpele Ìpínsípòpọ̀ kìí sábàá tóbi púpọ̀ nínú ọ̀pọ̀lọpọ̀ àwọn ìpàṣípààrọ̀ tí ó wà ní àárín gbùngbùn, èyí tí ó ń fa kí ẹgbẹ́ ìpàṣípààrọ̀ tàbí àwọn aláṣẹ máa ṣàkóso dátà tàbí ìwífún lórí ìpàṣípààrọ̀ náà.
+Ní ti Àwọn Pẹpẹ Pàṣípààrọ̀ Olùtọ́jú, ìpele ìpínkiri ìṣàkóso sábà máa ń kéré gan-an ní ọ̀pọ̀ àwọn pẹpẹ pàṣípààrọ̀ àárín gbùngbùn, èyí tó mú kí ẹgbẹ́ tàbí àwọn òṣìṣẹ́ pẹpẹ pàṣípààrọ̀ náà máa ṣàkóso dátà tàbí ìwífún àwọn olùlò.
 
-**#4 Ìyípadà sí Àwọn Òfin**: Pípàṣípààrọ̀ tí kìí ṣe ti ilé ìpamọ́ sábà máa ń yípadà sí àwọn àyíká ìlànà tí ń yípadà. Níwọ́n ìgbà tí wọn kò ní owó olùlò, wọ́n lè ní àwọn ìpèníjà ìtẹ̀léra díẹ̀ ní ìfiwéra pẹ̀lú pípàṣípààrọ̀ àwọn ilé ìpamọ́.
+**#4 Ìbámu sí Àwọn Ìlànà Tó Ń Yí Padà**: Àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú sábà máa ń bá àwọn àyíká ìlànà tó ń yí padà mu dáadáa sí i. Níwọ̀n bí wọn kò ti tọ́jú owó àwọn olùlò, wọ́n lè ní ìpèníjà ìbámu díẹ̀ sí i ní ìfiwéra pẹ̀lú àwọn pẹpẹ pàṣípààrọ̀ Olùtọ́jú.
 
-**#5 Ìṣẹ̀dá àti Ìdánwò**: Àwọn pàṣípààrọ̀ tí kìí ṣe ti ilé ìfowópamọ́ sábà máa ń mú ìṣẹ̀dá tuntun wá sí ààyè crypto. Wọ́n ń fún ìdàgbàsókè àwọn ìmọ̀ ẹ̀rọ tí kò ní ìpínkiri, bíi àwọn tí ń ṣe ọjà aládàáni (AMMs) àti àwọn ohun èlò ìnáwó tí kò ní ìpínkiri (DeFi) níṣìírí.
+**#5 Ìṣẹ̀dá tuntun àti Ìdánwò**: Àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú sábà máa ń ṣáájú ìṣẹ̀dá tuntun nínú àgbègbè crypto. Wọ́n ń gbé ìdàgbàsókè àwọn ìmọ̀-ẹ̀rọ aláìní olùṣàkóso àárín lárugẹ, bíi automated market makers (AMMs) àti àwọn ìṣàmúlò decentralized finance (DeFi).
 
-**#6 Wiwọle Kariaye**: Awọn paṣipaarọ ti kii ṣe ti ile-ifowopamọ nigbagbogbo n pese iwọle si awọn owo-owo crypto fun awọn olumulo kakiri agbaye, pẹlu awọn agbegbe nibiti awọn idiwọ ilana le ṣe idiwọ wiwa awọn iṣẹ paṣipaarọ ile-ifowopamọ.
+**#6 Ìwọlé Kárí Ayé**: Àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú sábà máa ń fún àwọn olùlò káàkiri ayé ní àǹfààní láti lo cryptocurrency, títí kan àwọn agbègbè tí àwọn ìdènà ìlànà lè dín wíwà àwọn iṣẹ́ pẹpẹ pàṣípààrọ̀ Olùtọ́jú kù.
 
-**#7 Kò sí Àwọn Ìbéèrè KYC**: Ọ̀pọ̀lọpọ̀ àwọn pàṣípààrọ̀ tí kìí ṣe ti ilé ìpamọ́ kò béèrè fún àwọn ìwé ìdánimọ̀ ní iwájú. Ọ̀pọ̀lọpọ̀ àwọn àdírẹ́sì àpò ìpamọ́ ṣì ń ṣàyẹ̀wò lòdì sí àwọn ibi ìpamọ́ ìpamọ́, àti pé ìyípadà lè pẹ́, dí tàbí kí a kọ̀ ọ́ tí a bá fi àmì sí nǹkan kan. Ṣàyẹ̀wò àwọn òfin iṣẹ́ náà kí o tó gbẹ́kẹ̀lé e.
+**#7 Kò Sí Ìbéèrè KYC**: Ọ̀pọ̀ àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú kì í béèrè fún àwọn ìwé ìdánimọ̀ láti ìbẹ̀rẹ̀. Ọ̀pọ̀ ṣì máa ń ṣàyẹ̀wò Àdírẹ́sì Àpò Owó lòdì sí àwọn àkójọ ìbámu, swap kan sì lè pẹ́, dílọ́ọ̀kì tàbí kọ̀ bí wọ́n bá sàmì sí ohun kan. Ka àwọn òfin iṣẹ́ náà kí o tó gbẹ́kẹ̀ lé e.
 
-### **Ohun tí Zcash ń dáàbò bò àti ohun tí kò ń dáàbò bò**
+### **Ohun Tí Zcash Ń Dáàbò Bò àti Ohun Tí Kò Ń Dáàbò Bò**
 
-Ìpamọ́ Zcash wá láti inú àwọn àdírẹ́sì ààbò. Nígbà tí ZEC bá ń lọ láàrín àwọn àdírẹ́sì ààbò, olùránṣẹ́, olùgbà, iye àti àkọsílẹ̀ ni a máa fi sínú ẹ̀wọ̀n Zcash [Àwọn Adágún Tí A Dáàbò Bo](/using-zcash/shielded-pools) fún bí èyí ṣe ń ṣiṣẹ́.
+Zcash Àṣírí wá láti inú Àdírẹ́sì Tí a dáàbò bò. Nígbà tí ZEC bá ń lọ láàárín Àdírẹ́sì Tí a dáàbò bò, olùránṣẹ́, olùgbà, iye owó àti Ọ̀rọ̀ Ìfiránṣẹ́ máa ń jẹ́ Ìṣàmìpamọ́ lórí chain Zcash. Wo [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools) láti mọ bí èyí ṣe ń ṣiṣẹ́.
 
-Pípààrọ̀ kan ní àwọn apá tí Zcash kò lè fi pamọ́:
+Swap ní àwọn apá kan tí Zcash kò lè fi pamọ́:
 
-- **Nẹ́tíwọ́ọ̀kì orísun.** Owó tí o fi ránṣẹ́ láti Solana, Ethereum tàbí ẹ̀wọ̀n gbogbogbò mìíràn hàn lórí ẹ̀wọ̀n náà, pẹ̀lú àdírẹ́sì rẹ àti iye owó náà.
-- **Àdírẹ́sì gbígbà.** Àwọn ipa ọ̀nà ìyípadà kan ń fi ZEC sí àdírẹ́sì tí ó ṣe kedere. Fún àpẹẹrẹ, NEAR Intents ṣe àkójọ ZEC gẹ́gẹ́ bí a ti ṣe àtìlẹ́yìn fún [awọn adirẹsi ti o han gbangba nikan](https://docs.near-intents.org/resources/chain-support). ZEC tí a bá fi ránṣẹ́ sí àdírẹ́sì tí ó ṣe kedere (t1 tàbí t3) jẹ́ ti gbogbo ènìyàn, gẹ́gẹ́ bí Bitcoin. Dídáàbòbò rẹ̀ lẹ́yìn náà ń dáàbòbò ohun tí o bá ṣe lẹ́yìn náà, ṣùgbọ́n ìgbésẹ̀ tí ń bọ̀ àti ìṣòwò ààbò náà yóò hàn gbangba.
-- **Iṣẹ́ náà.** Àpù náà àti iṣẹ́ ìtọ́sọ́nà èyíkéyìí wo àwọn àdírẹ́sì àti iye tí o fún wọn, pẹ̀lú dátà ìsopọ̀ bíi àdírẹ́sì IP rẹ.
+- **Nẹ́tíwọ́ọ̀kì orísun.** Owó tí o bá fi ránṣẹ́ láti Solana, Ethereum tàbí chain gbangba mìíràn máa ń hàn lórí chain yẹn, títí kan Àdírẹ́sì rẹ àti iye owó náà.
+- **Àdírẹ́sì ìgbàlejò.** Àwọn ipa swap kan máa ń fi ZEC ránṣẹ́ sí Àdírẹ́sì Gbangba. Fún àpẹẹrẹ, NEAR Intents ṣe àtòjọ ZEC gẹ́gẹ́ bí èyí tí a lè lò fún [Àdírẹ́sì gbangba nìkan](https://docs.near-intents.org/resources/chain-support). ZEC tí a bá fi ránṣẹ́ sí Àdírẹ́sì Gbangba (t1 tàbí t3) máa ń hàn gbangba, bíi ti Bitcoin. Dídáàbò bò ó lẹ́yìn náà ń dáàbò bo ohun tí o bá ṣe lẹ́yìn ìyẹn, ṣùgbọ́n ìṣípò owó tó wọlé àti ìṣípò owó fífi í sí ibi ààbò ṣì máa ń hàn gbangba.
+- **Iṣẹ́ náà.** App náà àti iṣẹ́ ìdarí ipa èyíkéyìí máa ń rí Àdírẹ́sì àti iye owó tí o fún wọn, pẹ̀lú dátà ìsopọ̀ bíi Àdírẹ́sì IP rẹ.
 
-Fi ZEC ranṣẹ si apamọwọ ti o ṣakoso ki o daabobo rẹ ṣaaju ki o to nawo. [Lilo ZEC ni ikọkọ](/guides/using-zec-privately) bo awọn igbesẹ ti o tẹle.
+Fi ZEC ránṣẹ́ sí Àpò Owó tí o ń ṣàkóso, kí o sì dáàbò bò ó kí o tó ná an. [Lílo ZEC pẹ̀lú Àṣírí](/guides/using-zec-privately) ṣàlàyé àwọn ìgbésẹ̀ tó kàn.
 
-### **Ta Ni O Kopa ninu Pada Awopo**
+### **Àwọn Tó Kópa Nínú Swap**
 
-Fún àpẹẹrẹ, ẹ wo ìyípadà tí a ṣe nípasẹ̀ iṣẹ́ NEAR Intents 1Click [Àwọn òfin API](https://docs.near-intents.org/security-compliance/terms-of-service) ṣe àfiyèsí àwọn wọ̀nyí gẹ́gẹ́ bí àwọn ẹ̀yà ọ̀tọ̀ọ̀tọ̀:
+Gẹ́gẹ́ bí àpẹẹrẹ, wo swap kan tí a darí nípasẹ̀ iṣẹ́ NEAR Intents 1Click. Àwọn òfin [API](https://docs.near-intents.org/security-compliance/terms-of-service) rẹ ka àwọn wọ̀nyí sí apá ọ̀tọ̀ọ̀tọ̀:
 
-- **Àwòrán ojú-òpó wẹ́ẹ̀bù tàbí àpò owó tí o ń lò. Intents Technology tàbí ẹni-kẹta tí ó ní àwọn òfin tirẹ̀ lè ṣiṣẹ́ rẹ̀.
-- **1Click**: iṣẹ́ ìtọ́sọ́nà àti ìforúkọsílẹ̀ tí Intents Technology Limited ń ṣe. O máa ń fi owó ránṣẹ́ sí àdírẹ́sì ìdókòwò tí a ṣe fún ìsanwó rẹ. Àwọn ìwé náà sọ pé 1Click kò gba ìtọ́jú, ṣùgbọ́n àwọn òfin náà sọ pé àwọn dúkìá lè wà ní ìpamọ́ tàbí kí wọ́n ti mọ́ inú àwọn ètò afárá nígbà tí ìfiránṣẹ́ bá ń lọ lọ́wọ́.
-- **Ìlànà náà**: àwọn àdéhùn ọlọ́gbọ́n NEAR Intents.
-- **Àwọn Olùdásílẹ̀**: àwọn ẹgbẹ́ kẹta tí wọ́n ń kún ìforúkọsílẹ̀ náà.
-- **Àwọn Afárá**: ZEC ìbílẹ̀ ń gbéra kọjá Afárá PoA, èyí tí Intents Technology ń ṣiṣẹ́.
+- **Ojú-ọ̀nà ìbánisọ̀rọ̀**: ojú-òpó wẹ́ẹ̀bù tàbí Àpò Owó tí o lò. Intents Technology lè ṣiṣẹ́ ẹ, tàbí ẹni kẹta tó ní àwọn òfin tirẹ̀.
+- **1Click**: iṣẹ́ ìdarí ipa àti ìparí ìṣòwò tí Intents Technology Limited ń ṣiṣẹ́. O máa ń fi owó ránṣẹ́ sí Àdírẹ́sì ìdókòwò tí a dá sílẹ̀ fún ìfilọ́ owó rẹ. Àwọn ìwé ìtọ́ni sọ pé 1Click kì í gba owó sí ìtọ́jú, ṣùgbọ́n àwọn òfin sọ pé a lè tọ́jú tàbí ti dúkìá mọ́ sínú ètò afárá blockchain nígbà tí ìṣípò owó kan ń lọ lọ́wọ́.
+- **Ìlànà ìbánisọ̀rọ̀**: àwọn smart contracts NEAR Intents.
+- **Àwọn olùwá ojútùú**: àwọn ẹni kẹta olómìnira tó ń mú ìfilọ́ owó náà ṣẹ.
+- **Àwọn afárá blockchain**: dúkìá ZEC tó jẹ́ ti ara rẹ ń gbéra lórí PoA Bridge, èyí tí Intents Technology ń ṣiṣẹ́.
 
-NEAR Intents pẹ̀lú [awọn iṣàn ìṣirò ti a ṣepọ ti awọn iboju](https://docs.near-intents.org/security-compliance/risk-and-compliance) lòdì sí ọ̀pọ̀lọpọ̀ ibi ìpamọ́ data AML, ó sì sọ pé ìbòjútó yàtọ̀ síra nípasẹ̀ ìṣàn àti ìṣọ̀kan. Lábẹ́ àwọn ìlànà rẹ̀, ìyípadà tí a fi àmì sí lè pẹ́, dí, dì í mú tàbí kí a kọ̀ ọ́ sílẹ̀.
+NEAR Intents tún máa ń [ṣàyẹ̀wò àwọn ipa ìfilọ́ owó tó wà nínú ètò](https://docs.near-intents.org/security-compliance/risk-and-compliance) lòdì sí ọ̀pọ̀ àkójọ AML, ó sì sọ pé bí àyẹ̀wò ṣe tó yàtọ̀ sí ipa àti ìṣọ̀kan ètò kọ̀ọ̀kan. Gẹ́gẹ́ bí àwọn òfin rẹ̀, swap tí a sàmì sí lè pẹ́, dílọ́ọ̀kì, di dídì tàbí kí a kọ̀ ọ́.
 
-### **Ohun tí o máa ń pín nígbà tí o bá ń pààrọ̀**
+### **Ohun Tí O Ń Pín Nígbà Swap**
 
-- Àdírẹ́sì ZEC tí ó gba ìyípadà náà, àti àdírẹ́sì àsanpadà lórí nẹ́tíwọ́ọ̀kì orísun náà.
-- Ohun ìní àti iye owó náà, àti ìṣòwò ìdókòwò tí o fi ránṣẹ́, èyí tí ó jẹ́ ti gbogbo ènìyàn lórí ẹ̀rọ orísun.
-- Dátà ìsopọ̀. Àwọn ọ̀rọ̀ 1Click sọ pé Intents Technology lè kó àwọn ìbéèrè metadata, àwọn àdírẹ́sì IP àti àdírẹ́sì àpò owó jọ, àti ìlànà ìpamọ́ lórí near.com ṣàkójọ àdírẹ́sì IP, ibi tí ó wà, ẹ̀rọ aṣàwárí àti ìwífún nípa ẹ̀rọ.
-- Ohunkóhun tí àpù náà bá fi kún un, bíi àwọn àdírẹ́sì àpò owó mìíràn tí a so pọ̀. Àwọn àpù náà tún lè ṣiṣẹ́ àpò owó rẹ nípasẹ̀ àwọn àyẹ̀wò ìtẹ̀léra wọn.
+- Àdírẹ́sì ZEC tó gba swap náà, àti Àdírẹ́sì ìdápadà lórí Nẹ́tíwọ́ọ̀kì orísun.
+- Dúkìá àti iye owó, àti Ìṣípò Owó ìdókòwò tí o fi ránṣẹ́, tó máa ń hàn gbangba lórí chain orísun.
+- Dátà ìsopọ̀. Àwọn òfin 1Click sọ pé Intents Technology lè kó dátà àlàyé ìbéèrè, Àdírẹ́sì IP àti Àdírẹ́sì Àpò Owó jọ, ìlànà Àṣírí lórí near.com sì ṣe àkójọ Àdírẹ́sì IP, ibi, ẹ̀rọ aṣàwárí àti ìwífún ẹ̀rọ.
+- Ohunkóhun tí app náà bá fi kún un, bíi àwọn Àdírẹ́sì Àpò Owó mìíràn tó sopọ̀ mọ́ ọn. Àwọn app tún lè fi Àpò Owó rẹ ṣe àyẹ̀wò ìbámu tiwọn.
 
-## Ìwòran / Àfiwé
+## Àwòrán Ọpọlọ / Àfiwé
 
-Pààrọ̀ owó ìpamọ́ ń ṣiṣẹ́ bí báńkì. O ṣí àkọ́ọ́lù, o fi owó rẹ sílẹ̀ nínú àkójọ owó rẹ̀, o sì ní kí báńkì náà ṣòwò fún ọ.
+Pẹpẹ pàṣípààrọ̀ Olùtọ́jú ń ṣiṣẹ́ bíi báńkì. O ṣí àkáǹtì, fi owó rẹ sí àpótí ìpamọ́ rẹ̀, o sì ní kí báńkì náà ṣòwò fún ọ.
 
-Pípàṣípààrọ̀ tí kì í ṣe ti àkóso ń ṣiṣẹ́ bí fèrèsé pàṣípààrọ̀ owó ní ojú pópó tí ó kún fún èrò. O máa ń fi owó ránṣẹ́ láti ojú fèrèsé, o máa ń gba owó mìíràn padà, o kò sì ní fi owó sílẹ̀ fún akọ̀wé. Àwọn ènìyàn ní ojú pópó lè rí ọ tí o bá ń rìn sókè tí o sì ń fi owó rẹ fún ọ, gẹ́gẹ́ bí ẹnikẹ́ni ṣe lè rí owó tí o fi sílẹ̀ lórí ẹ̀wọ̀n orísun. Akọ̀wé náà rí ojú rẹ àti iye owó náà.
+Swap tí kò ní olùtọ́jú ń ṣiṣẹ́ bíi fèrèsé pàṣípààrọ̀ owó ní ojú òpópónà tí ọwọ́ pọ̀. O na owó kọjá fèrèsé náà, o gba owó mìíràn padà, o kò sì fi owó sílẹ̀ lọ́wọ́ akọ̀wé náà. Àwọn ènìyàn lójú òpópónà lè rí ọ tó ń sún mọ́ ọn tí o sì ń na owó rẹ, gẹ́gẹ́ bí ẹnikẹ́ni ṣe lè rí ìdókòwò rẹ lórí chain orísun. Akọ̀wé náà rí ojú rẹ àti iye owó náà.
 
-Ohun tó máa ṣẹlẹ̀ lẹ́yìn fèrèsé náà wà ní ọwọ́ rẹ. Fi àwọn owó tuntun náà sínú àpò ìwé tí wọ́n ti dì, lo àdírẹ́sì tí wọ́n fi ààbò pamọ́ sí, ẹnikẹ́ni kò sì lè tẹ̀lé wọn láti ibẹ̀.
+Ohun tó ṣẹlẹ̀ lẹ́yìn fèrèsé náà wà lọ́wọ́ rẹ. Fi àwọn owó tuntun sínú àpò ìwé tí a dí mọ́, lo Àdírẹ́sì Tí a dáàbò bò, kò sì sí ẹni tó lè tọ̀ wọ́n láti ibẹ̀ lọ.
 
-## Àwọn Àbájáde Tó Wúlò
+## Àbájáde Ìlò Rẹ̀
 
-### **Ibi ti a le ṣayẹwo Awọn ofin ati atilẹyin**
+### **Ibi Tí O Ti Lè Ṣàyẹ̀wò Àwọn Òfin àti Ìrànlọ́wọ́**
 
-Àwọn òfin máa ń yípadà, nítorí náà ka àwọn ẹ̀yà tó wà lọ́wọ́lọ́wọ́ kí o tó ṣe àyípadà ńlá.
+Àwọn òfin máa ń yí padà, nítorí náà ka àwọn ẹ̀dà tuntun kí o tó ṣe swap ńlá.
 
-- **Bẹ̀rẹ̀ pẹ̀lú àpù tí o ń lò.** Òun ni ibi tí o ti lè kàn sí. Àwọn ọ̀rọ̀ API 1Click sọ pé Intents Technology kò ní ìbáṣepọ̀ tààrà pẹ̀lú àwọn olùlò àpù tí a kọ́ sórí rẹ̀.
-- **NEAR Intents:** àwọn òfin àti ìlànà ìpamọ́ ní near.com/terms àti near.com/privacy, pẹ̀lú [Àwọn òfin API 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) àti [ewu ati ibamu](https://docs.near-intents.org/security-compliance/risk-and-compliance).
-- **Àtẹ̀lé àti ìtìlẹ́yìn:** wá ìyípadà kan lórí [Olùṣàwárí NEAR Intents](https://explorer.near-intents.org) tàbí béèrè nínú ìbéèrè náà [NEAR Intents Telegram](https://t.me/near_intents).
-- **Àdápadà owó:** a lè fi ìyípadà tí ó kùnà padà sí àdírẹ́sì àdápadà owó tí o fúnni, ṣùgbọ́n àwọn òfin near.com sọ pé a kò ṣe ìdánilójú àdápadà owó. Àwọn òfin 1Click tún sọ pé a kò gbé àwọn ìbéèrè àdápadà owó fún àṣìṣe olùlò tí ó wà lábẹ́ USD 300 yẹ̀ wò.
+- **Bẹ̀rẹ̀ pẹ̀lú app tí o lò.** Ibẹ̀ ni ibi pàtàkì tí o ti lè kàn sí wọn. Àwọn òfin API 1Click sọ pé Intents Technology kò ní ìbáṣepọ̀ tààrà pẹ̀lú àwọn olùlò app tí a fi ìmọ̀-ẹ̀rọ rẹ̀ kọ́.
+- **NEAR Intents:** àwọn òfin àti ìlànà Àṣírí ní near.com/terms àti near.com/privacy, pẹ̀lú àwọn [òfin API 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) àti [ewu àti ìbámu](https://docs.near-intents.org/security-compliance/risk-and-compliance).
+- **Títọpinpin àti ìrànlọ́wọ́:** wá swap kan lórí [NEAR Intents Explorer](https://explorer.near-intents.org) tàbí béèrè ní [NEAR Intents Telegram](https://t.me/near_intents).
+- **THORChain swap àti àwọn ìdókòwò afárá Omni:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) gba ID Ìṣípò Owó tàbí Àdírẹ́sì Zcash, ó sì fi ohun tó ṣẹlẹ̀ sí i hàn. Ó jẹ́ ọ̀fẹ́, kò nílò kọ́kọ́rọ́, ó sì ń kà nìkan.
+- **Ìdápadà owó:** swap tó kùnà lè padà sí Àdírẹ́sì ìdápadà tí o fún wọn, ṣùgbọ́n àwọn òfin near.com sọ pé a kò ṣe ìdánilójú ìdápadà owó. Àwọn òfin 1Click tún sọ pé wọn kì í gbé àwọn ìbéèrè ìgbàpadà owó fún àṣìṣe olùlò tí iye rẹ̀ kò tó USD 300 yẹ̀ wò.
 
-Nísinsìnyí, ẹ jẹ́ kí a ṣe àwárí díẹ̀ lára àwọn pàṣípààrọ̀ tí kìí ṣe ti ilé ìfowópamọ́ tí ó rọrùn fún ìṣòwò Zcash. Lílo àwọn ìpèsè wọ̀nyí yóò fún ọ ní ọ̀nà tí ó rọrùn láti gba owó Zcash púpọ̀ sí i.
+Nísinsìnyí, ẹ jẹ́ ká ṣàyẹ̀wò díẹ̀ lára àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú tó rọrùn láti lò, tí wọ́n sì ń mú kí ìṣòwò Zcash ṣeé ṣe. Lílo àwọn pèpéle wọ̀nyí yóò fún ọ ní ọ̀nà tó rọrùn láti gba àwọn owó Zcash sí i.
 
 ### **Àkótán**
 
-Àwọn pàṣípààrọ̀ tí kìí ṣe ti àkóso, tàbí DEX, jẹ́ kí o ṣòwò láti inú àpò owó rẹ nígbàtí o ń ṣàkóso àwọn kọ́kọ́rọ́ ìkọ̀kọ̀ rẹ. Èyí ń ran ààbò lọ́wọ́, ṣùgbọ́n ìpamọ́ sinmi lórí ipa ọ̀nà náà: ẹ̀wọ̀n orísun náà jẹ́ ti gbogbo ènìyàn, iṣẹ́ náà ń rí àwọn àdírẹ́sì àti ìsopọ̀ rẹ, àti ZEC rẹ jẹ́ ti ìkọ̀kọ̀ nìkan nígbàtí ó bá wà ní àdírẹ́sì tí a dáàbò bò.
+Àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú, tàbí DEXs, jẹ́ kí o ṣòwò láti inú Àpò Owó tìrẹ, kí o sì pa ìṣàkóso àwọn kọ́kọ́rọ́ àṣírí rẹ mọ́. Èyí ń mú ààbò sunwọ̀n sí i, ṣùgbọ́n Àṣírí sinmi lórí ipa tí a gbà: chain orísun máa ń hàn gbangba, iṣẹ́ náà ń rí Àdírẹ́sì rẹ àti dátà ìsopọ̀ rẹ, ZEC rẹ̀ sì máa ń ní Àṣírí kìkì nígbà tó bá wà nínú Àdírẹ́sì Tí a dáàbò bò.
 
-Bó tilẹ̀ jẹ́ pé àwọn pàṣípààrọ̀ tí kì í ṣe ti ilé ìfowópamọ́ ní àwọn àǹfààní tó lágbára, ó ṣe pàtàkì láti mọ̀ pé wọ́n lè ní àwọn àléébù, bí ìṣòro owó tó lè ṣẹlẹ̀ àti ìṣòro ẹ̀kọ́ tó ga jù fún àwọn olùlò tí kò ní ìrírí púpọ̀.
+Bí ó tilẹ̀ jẹ́ pé àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú ní àwọn àǹfààní tó fani mọ́ra, ó ṣe pàtàkì láti mọ̀ pé wọ́n lè ní àwọn àléébù, bíi ìṣòro omi-lílo owó àti ìkọ́nilẹ́kọ̀ọ́ tó nira sí i fún àwọn olùlò tí kò ní ìrírí púpọ̀.
 
-Gẹ́gẹ́ bí ó ti rí pẹ̀lú ìpinnu ìnáwó èyíkéyìí, àwọn oníṣòwò gbọ́dọ̀ ṣe àyẹ̀wò àwọn ohun pàtàkì wọn, ìfaradà ewu, àti mímọ̀ pẹ̀lú ìmọ̀ ẹ̀rọ náà kí wọ́n tó yan láàrín àwọn àṣàyàn pàṣípààrọ̀ tí kìí ṣe ti àkóso àti ti àkóso.
+Gẹ́gẹ́ bí ìpinnu ìnáwó èyíkéyìí, ó yẹ kí àwọn oníṣòwò ṣàyẹ̀wò ohun tó ṣe pàtàkì sí wọn, iye ewu tí wọ́n lè fara dà, àti bí wọ́n ṣe mọ ìmọ̀-ẹ̀rọ náà dáadáa kí wọ́n tó yan láàárín àwọn àṣàyàn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú àti Olùtọ́jú.
 
 ## Àwọn Àṣìṣe Tó Wọ́pọ̀
 
-- **Ṣíṣe àkíyèsí "tí kì í ṣe ti àkóso" gẹ́gẹ́ bí "ìkọ̀kọ̀".** Pípa kọ́kọ́rọ́ rẹ mọ́ ń dáàbò bo owó rẹ lọ́wọ́ ìkùnà pàṣípààrọ̀. Ifipamọ́ tó wà lórí ẹ̀rọ orísun náà jẹ́ ti gbogbo ènìyàn, iṣẹ́ náà sì ń wo àwọn àdírẹ́sì àti àdírẹ́sì IP rẹ.
-- **Lílọ kúrò ní ZEC ni a yípadà sí àdírẹ́sì tí ó ṣe kedere.** Tí ọ̀nà náà bá san owó sí àdírẹ́sì t1 tàbí t3, gbé ZEC sí àdírẹ́sì tí a dáàbò bò nínú àpò owó rẹ kí o tó ná owó náà.
-- **Fífo àyẹ̀wò àdírẹ́sì àtúnpadà.** Ìyípadà tí ó kùnà lè padà sí àdírẹ́sì àtúnpadà tí o fúnni, a kò sì ní ìdánilójú àtúnpadà. Ṣàyẹ̀wò àdírẹ́sì yẹn kí o tó fi ránṣẹ́.
-- **Kíkà "kò sí KYC" gẹ́gẹ́ bí "kò sí àyẹ̀wò".** Ọ̀pọ̀lọpọ̀ iṣẹ́ ń ṣe àyẹ̀wò àpò owó lòdì sí àwọn ibi ìkópamọ́ ìpamọ́, nítorí náà, ìyípadà tí a fi àmì sí lè pẹ́ tàbí kí a dí i lọ́wọ́.
+- **Fífi “non-custodial” dọ́gba pẹ̀lú “tó ní Àṣírí”.** Títọ́jú àwọn kọ́kọ́rọ́ rẹ dáàbò bo owó rẹ lọ́wọ́ ìkùnà pẹpẹ pàṣípààrọ̀. Ìdókòwò lórí chain orísun máa ń hàn gbangba, iṣẹ́ náà sì ń rí Àdírẹ́sì rẹ àti Àdírẹ́sì IP rẹ.
+- **Fífi ZEC tí o swap sílẹ̀ lórí Àdírẹ́sì Gbangba.** Bí ipa náà bá sanwó sí Àdírẹ́sì t1 tàbí t3, gbé ZEC náà lọ sí Àdírẹ́sì Tí a dáàbò bò nínú Àpò Owó tìrẹ kí o tó ná an.
+- **Àìṣàyẹ̀wò Àdírẹ́sì ìdápadà.** Swap tó kùnà lè padà sí Àdírẹ́sì ìdápadà tí o fún wọn, a kò sì ṣe ìdánilójú ìdápadà owó. Ṣàyẹ̀wò Àdírẹ́sì náà kí o tó fi ránṣẹ́.
+- **Kíkà “no KYC” sí “kò sí àyẹ̀wò”.** Ọ̀pọ̀ iṣẹ́ máa ń ṣàyẹ̀wò Àdírẹ́sì Àpò Owó lòdì sí àwọn àkójọ ìbámu, nítorí náà swap tí a sàmì sí lè pẹ́ tàbí kí wọ́n dí i lọ́wọ́.
 
-## Àwọn ojú ìwé tó jọra
+## Àwọn Ojú-ìwé Tó Jọmọ́
 
-- [DEX](/using-zcash/dex): awọn paṣipaarọ ti kii ṣe ti ile-itọju ti o ṣe atilẹyin fun ZEC.
-- [Àwọn Ìyípadà Àárín Gbùngbùn](/using-zcash/centralized-swaps): awọn iṣẹ paṣipaarọ lẹsẹkẹsẹ ti o ṣiṣẹ laisi akọọlẹ paṣipaarọ.
-- [Àwọn Pípàṣípààrọ̀ Ààbò](/using-zcash/custodial-exchanges): awọn paṣipaarọ ti o ni awọn owo rẹ ninu akọọlẹ kan.
-- [Àwọn Adágún Tí A Dáàbò Bo](/using-zcash/shielded-pools): níbi tí ZEC rẹ ti di ìkọ̀kọ̀ lẹ́yìn ìyípadà kan.
-- [Àwọn Àdírẹ́sì Ìṣọ̀kan](/using-zcash/unified-addresses): naa `u1` adirẹsi ọpọlọpọ awọn apamọwọ fun ọ lati gba ZEC.
-- [Solana ZEC sí Ààbò](/using-zcash/solana-zec-to-shielded): gbigbe ZEC lati Solana si adirẹsi ti a daabobo.
-- [Lilo ZEC ni ikọkọ](/guides/using-zec-privately): kini lati ṣe pẹlu ZEC rẹ nigbati o ba de.
-- [Ta ló lè rí ìsanwó Zcash rẹ](/start-here/who-can-see-your-zcash-payment): ohun tí ó máa hàn ní gbogbo ẹ̀gbẹ́ ìsanwó.
+- [DEX](/using-zcash/dex): àwọn pẹpẹ pàṣípààrọ̀ tí kò ní olùtọ́jú tó ń ṣe àtìlẹ́yìn fún ZEC.
+- [Àwọn Swap Àárín Gbùngbùn](/using-zcash/centralized-swaps): àwọn iṣẹ́ swap kíákíá tó ń ṣiṣẹ́ láìní àkáǹtì pẹpẹ pàṣípààrọ̀.
+- [Àwọn Pẹpẹ Pàṣípààrọ̀ Olùtọ́jú](/using-zcash/custodial-exchanges): àwọn pẹpẹ pàṣípààrọ̀ tó ń tọ́jú owó rẹ sínú àkáǹtì kan.
+- [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools): ibi tí ZEC rẹ ti ń ní Àṣírí lẹ́yìn swap.
+- [Àwọn Àdírẹ́sì Ìṣọ̀kan](/using-zcash/unified-addresses): Àdírẹ́sì `u1` tí ọ̀pọ̀ Àpò Owó máa ń fún ọ láti gba ZEC.
+- [Solana ZEC sí Àdírẹ́sì Tí a dáàbò bò](/using-zcash/solana-zec-to-shielded): gbígbé ZEC láti inú Solana sínú Àdírẹ́sì Tí a dáàbò bò.
+- [Lílo ZEC pẹ̀lú Àṣírí](/guides/using-zec-privately): ohun tí o lè ṣe pẹ̀lú ZEC rẹ nígbà tó bá dé.
+- [Ta Ló Lè Rí Zcash Payment](/start-here/who-can-see-your-zcash-payment): ohun tó ṣì máa ń hàn gbangba ní ẹ̀gbẹ́ kọ̀ọ̀kan ti ìsanwó.
 
-**Ìmúdàgba ìkẹyìn:** Oṣù Kẹwàá 2026
+**Ìgbà àtúnṣe tó kẹ́yìn:** Oṣù Kẹwàá 2026

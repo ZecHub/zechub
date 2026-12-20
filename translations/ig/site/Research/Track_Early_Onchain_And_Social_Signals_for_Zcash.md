@@ -102,5 +102,5 @@ Zcash nwere ike ọ gaghị enwe obodo buru ibu dịka Monero ma ọ bụ nnukwu
 - Shawn; Onye nhazi isi Zcash Community Forum. (2025). 
 - Nyocha Echiche Platform X. (2025, Julaị). Dataset ime. 
 - Zcash Community Hub. (2025). Mmelite obodo na ọnụ ọgụgụ nsonye. https://z.cash
-- Zcash Foundation. (2025). Mwepụta e-akpa ego Zashi 2.0. https://zcashfoundation.org/blog/
-- ZecHub. (2025).  Eserese dashboard ZecHub.
+- Zcash Foundation. (2025). Mwepụta e-akpa ego Zashi 2.0. https://zfnd.org/blog/
+- ZecHub. (2025). Eserese dashboard ZecHub.

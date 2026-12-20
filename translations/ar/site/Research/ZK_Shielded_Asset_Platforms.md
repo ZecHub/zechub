@@ -58,7 +58,11 @@ published: 2024-01-12
 ***
 
 
+<<<<<<< Updated upstream
+**[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: يشفّر Iron Fish كل معاملة، ويحمي معلومات أصولك الحساسة من أعين العامة. باستخدام مفاتيح العرض للقراءة فقط، تبقى ملتزمًا باللوائح ومتحكمًا في أصولك. Iron Fish مشروع سلسلة الكتل من الطبقة الأولى، لامركزي، قائم على إثبات العمل (PoW)، مقاوم للرقابة، ومتاح للعامة. صُمم لدعم ضمانات قوية للخصوصية في كل معاملة - **مبادلة الأصول**: نعم - [الورقة البيضاء](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+=======
 **[Iron Fish Network](https://ironfish.network/)**: يشفّر Iron Fish كل معاملة، ويحمي معلومات أصولك الحساسة من أعين العامة. باستخدام مفاتيح العرض للقراءة فقط، تبقى ملتزمًا باللوائح ومتحكمًا في أصولك. Iron Fish مشروع سلسلة الكتل (blockchain) من الطبقة الأولى، لامركزي، قائم على إثبات العمل (PoW)، مقاوم للرقابة، ومتاح للعامة. صُمم لدعم ضمانات خصوصية قوية في كل معاملة - **مبادلة الأصول**: نعم - [الورقة البيضاء](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+>>>>>>> Stashed changes
 ***
 
 

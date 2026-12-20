@@ -10,7 +10,7 @@
 
 * 23 Eylül 2026'dan bu yana Ledger Wallet Desktop, korumalı ZEC desteği sunuyor. Bir Zcash hesabında Ironwood havuzunda şeffaf bakiye ve özel bakiye bulunur.
 * Şimdilik yalnızca masaüstünde kullanılabilir. Mobil desteğin “yakında geleceği” duyuruldu.
-* Nano S Plus, Nano X, Stax veya Flex (orijinal Nano S değil), Ledger Wallet Desktop 4.21+ ve en son Zcash uygulamasına ihtiyacınız var.
+* Nano S Plus, Nano X, Stax veya Flex (orijinal Nano S değil), en son Ledger Wallet Desktop'ı (en az 4.25.0) ve Zcash uygulaması 3.12.0+ sürümünü kullanmanız gerekir. Eski sürümler, NU7 tarihinden (6 Kasım 2026) beri Zcash işlemlerini imzalayamaz ve 3.12.0 öncesi uygulama sürümleri NU8 dal kimliğini kabul etmez (NU8, 17 Aralık 2026'da 3.685.000. blokta etkinleşir).
 * **Korumalı özelliğini etkinleştir** seçeneğine bir kez tıklayın: Masaüstü uygulamasının özel fonlarınızı bulabilmesi için Ledger görüntüleme anahtarını dışa aktarır. Harcama anahtarları cihazdan asla ayrılmaz.
 * Mümkün olduğunda özel adrese (u1...) alın. ZEC tutarlarını şeffaf bakiyenizden özel bakiyeye aktarmak mümkündür, ancak bu ikisini birbirine bağlar.
 * Her gönderim, Ledger ekranında incelenir ve imzalanır. Adresleri orada karakter karakter kontrol edin.
@@ -32,8 +32,8 @@ Aşağıdaki adımlarda Zcash uygulamasının yüklenmesi, hesap eklenmesi, öze
 ## Hazırlık
 
 - Zcash uygulamasını çalıştıran bir Ledger cihazı: Nano S Plus, Nano X, Stax veya Flex. Mevcut Zcash uygulaması orijinal Nano S için geliştirilmemiştir.
-- Yalnızca [ledger.com](https://www.ledger.com) adresinden indirilen Ledger Wallet Desktop 4.21 veya üzeri. Bu rehberde 4.24.0 sürümü kullanılmıştır.
-- Ledger cihazınızda en son Zcash uygulaması (bu rehber yazılırken 3.9.4).
+- En yeni Ledger Wallet Desktop, en az 4.25.0 sürümü; yalnızca [ledger.com](https://www.ledger.com) adresinden indirilmelidir. Korumalı ZEC desteği 4.21'de geldi, ancak NU7 konsensüs dal kimliği ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)) ile imza atan ilk sürüm 4.25.0'dır. NU7, 6 Kasım 2026'da 3.543.405 numaralı blokta etkinleştirildi. NU8 dal kimliği desteğine sahip Zcash imzalayıcısı ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) bulunan ilk sürüm 4.33.0'dır. Ledger, NU8 için minimum bir Desktop sürümü yayımlamadı; bu nedenle en yeni sürüme güncelleyin. Bu rehberdeki ekran görüntüleri 4.24.0 ile alındı.
+- Zcash uygulamasının 3.12.0 veya üzeri sürümü Ledger cihazınızda olmalıdır. NU7 konsensüs dal kimliğini kabul eden ilk sürüm 3.10.0, NU8 kimliğini kabul eden ilk sürüm ise 3.12.0'dır ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). Bu rehber 3.9.4 sürümüyle yazıldı.
 - Deneme için az miktarda ZEC. Aşağıdaki her adım ana ağda 0,001 ZEC ile gerçekleştirildi. Her işlem küçük bir ağ ücreti gerektirir (denememizde 0,00015 ZEC).
 - 24 kelimelik kurtarma ifadeniz kâğıt üzerinde kalmalıdır. Bunu asla bilgisayara yazmayın veya kimseyle paylaşmayın.
 
@@ -96,7 +96,7 @@ Aşağıdaki adımlarda Zcash uygulamasının yüklenmesi, hesap eklenmesi, öze
 - Ledger üzerindeki korumalı ZEC şimdilik yalnızca masaüstünde kullanılabilir (15 Ekim 2026'da kontrol edilmiştir).
 - Ledger Wallet'ın özel bakiyesi Ironwood havuzunu kullanır.
 - Ledger, işlem geçmişinize salt okunur erişimi bir vergi danışmanıyla paylaşabileceğinizi belirtiyor. Görüntüleme anahtarınıza sahip olan herkes korumalı geçmişinizi görebilir; bu nedenle anahtarı yalnızca bilinçli olarak paylaşın.
-- Bu rehberdeki cihaz ekranları, Zcash uygulaması 3.9.4'ü çalıştıran Ledger Speculos emülatörüyle (Nano S Plus), Zcash ana ağında Ledger Wallet Desktop 4.24.0'a bağlanarak kaydedildi. Fiziksel bir Ledger aynı uygulamayı çalıştırır ve aynı ekranları gösterir.
+- Bu rehberdeki cihaz ekranları, Zcash uygulaması 3.9.4'ü çalıştıran Ledger Speculos emülatörüyle (Nano S Plus), Zcash ana ağında Ledger Wallet Desktop 4.24.0'a bağlanarak kaydedildi. Fiziksel bir Ledger aynı uygulamayı çalıştırır ve aynı ekranları gösterir. Her iki sürüm de NU7 öncesine aittir; bu nedenle Preparation bölümünde listelenen sürümleri yükleyin.
 
 ## Ek Yardım
 
