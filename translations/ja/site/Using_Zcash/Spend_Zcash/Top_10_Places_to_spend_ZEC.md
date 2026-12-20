@@ -150,6 +150,26 @@ u1nvhfur5lruk4lzy7v5j4wqs65rvslk7tvgxvcjpe7f8u08vjs98rsg9sralpnwgzzkevtr6k2flh7g
 
 ---
 
+1. **Corona de Brillitos。** | **Gissell B** による。
+
+Zcashの素晴らしいところをご存知ですか？手作りのかわいいアクセサリーを作るのが大好きな16歳の少女、Gissellのように、彼女はその年齢ながら、順調に成長する事業でZcashを使っているのです。
+
+スクランチー用の素敵で上品なプレゼンテーション | Corona de brillitos
+
+**ソーシャルメディア**
+
+[Instagram](https://instagram.com/coronadebrillitos)
+
+**Zcash Unified Address**
+
+```
+u154h5wxyqf5lr4hdraqzc2n8x8398x6u95km2z7ryx8k5tdpjym59xqvlz54kq6pd96q5xrsxrmtcpl886s3kayxzfy4lhhdegr2a9ahghtuv9gwgc74wc6xf7p48gktq065nxzgvyvt7ka3jm0nzm8skydyjp8n2s47wu769j87f9vk84gz6mxzvrfjzm09m2zew80msv7efueeltfx
+```
+
+📍 サン・フアン・デ・ロス・モロス - ベネズエラ
+
+---
+
 ### Jossy Mendoza、ドライバー
 
 *カラカス発着の送迎サービスです。* Altosミランディノス、バジェス・デル・トゥイ、グアレナス、グアティレ、ラ・グアイラ、シモン・ボリバル国際空港などへ送迎します。Zcashなどの暗号資産を受け付けています。
