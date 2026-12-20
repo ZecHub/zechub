@@ -25258,12 +25258,14 @@
       "edited": false
     },
     "Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md": {
-      "src": "sha256:a589f9b582fc5f08f8e485136ba3ff72c7ed1a3647146f7d202fb93a75e111c5",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
+      "src": "sha256:6fd236bbf57b26e8dfef2f11ea1f7cb37c68730ff106b36b5e118d7db5e3e79f",
+      "src_commit": "3a7fe7cf6ad2debf5f34df22e1ae4cb817410bbe",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
+      "tool": "codex/openai/gpt-6-sol",
+      "edited": false,
+      "served_hash": "sha256:3dfa51f9555324140ae4cba7d5860f74e42f5abbcc74b63d6c801e363279154e",
+      "served_slug": "using-zcash/spend-zcash/top-10-places-to-spend-zec"
     },
     "Using_Zcash/Testnet.md": {
       "src": "sha256:e493c09a25550689b7b02a8eafabe6a6f5dab250dae76b0435a4c020692a64ed",
@@ -29415,7 +29417,7 @@
       "src_commit": "7baac34ff0b91c53644271ebda0c4cc28ac08366",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+handfix",
+      "tool": "codex/gpt-5.6-terra+handfix+stampfix",
       "edited": false
     },
     "Start_Here/Development_Fund.md": {
@@ -29702,14 +29704,6 @@
       "engine": "llm",
       "mode": "diff",
       "tool": "claude-opus-5-5",
-      "edited": false
-    },
-    "Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md": {
-      "src": "sha256:a589f9b582fc5f08f8e485136ba3ff72c7ed1a3647146f7d202fb93a75e111c5",
-      "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "Using_Zcash/Testnet.md": {
@@ -32544,7 +32538,7 @@
       "src_commit": "c4d303da4fd1c5c1f650d043edef4d12c5fb3f57",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+handfix",
+      "tool": "codex/openai/gpt-6-luna+handfix+stampfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
@@ -47805,7 +47799,7 @@
       "src_commit": "f3b8562ddba986c33ff0ce42aa7c292091041414",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase+handfix",
+      "tool": "codex/gpt-5.6-terra+srvbase+handfix+stampfix",
       "edited": false,
       "served_hash": "sha256:202aa29c4f0c1b7bfa25dc46515571082d1bdb7c68284d83e5a4bfda3fbb3747",
       "served_slug": "using-zcash/zcash-mining-guide"
