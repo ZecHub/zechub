@@ -1,78 +1,78 @@
+[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Zero_to_Zero_Knowledge/Zcash_Addresses.md)
+
 # Zero to Zero Knowledge: Transparent vs Shielded Transactions & Unified Addresses
 
 **Series:** Zero to Zero Knowledge
 
-If you are learning about Zcash for the first time you will find there are two types of transactions available: **Transparent** and **Shielded**.  
+## TL;DR
 
-Today we learn about them & cover one of the new features in the #Zcash ecosystem, **Unified Addresses**.
+- Zcash has two types of transactions. Transparent transactions are public, just like Bitcoin. Shielded transactions hide the sender, receiver, and amount using zero-knowledge proofs.
+- Three address formats are in use: transparent (T, Base58), Sapling (Z, Bech32) and Unified (UA, Bech32m).
+- A Unified Address bundles several receivers into a single string and must contain at least one shielded receiver ([ZIP 316](https://zips.z.cash/zip-0316)).
+- Amounts can become visible when funds move between pools, so check what a transaction reveals before sending.
+- Use a maintained wallet from the [Wallets](/using-zcash/wallets) page.
 
----
+## Core Explanation
 
-## Transparent vs Shielded Transactions
+If you're learning about Zcash for the first time, you'll come across two types of transaction: **transparent** and **shielded**.
 
-- **Transparent Transactions** use **t-addresses** (Base58 encoded). Everything is publicly visible - just like Bitcoin.  
-- **Shielded Transactions** use addresses encoded for the **Sapling** or **Orchard** pools. These hide sender, receiver, and amount using zero-knowledge proofs.
+Today we're looking at them and covering a new feature in the #Zcash ecosystem: **Unified Addresses**.
 
-**Shielded Transaction** refers to any transaction with addresses encoded for Sapling/Orchard pools.
+### Transparent vs Shielded Transactions
+
+- **Transparent transactions** use **t-addresses** (Base58 encoded). Everything is fully transparent and public, just like Bitcoin.
+- **Shielded transactions** use addresses encoded for the **Sapling** or **Orchard** pools. They use zero-knowledge proofs to hide the sender, the receiver, and the amount.
+
+**Unified Addresses (UAs)** combine shielded and transparent transactions into a single address.
 
 ![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
 
-**Unified Addresses (UAs)** are designed to **unify** shielded or transparent transactions into a single address.
-
----
-
-## Address Types in Zcash
+### Address Types in Zcash
 
 There are 3 types of address in use:
 
-1. **(T) Transparent** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Unified Address** – Bech32m  
+1. **(T) Transparent**: Base58
+2. **(Z) Sapling**: Bech32
+3. **(UA) Unified Address**: Bech32m
 
-The number of characters (and therefore QR code size) increases with each type.
+The number of characters (and hence the size of the QR code) increases with each type.
 
 ![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
 
 ![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
 
----
+### How Unified Addresses Work
 
-## How Unified Addresses Work
+Addresses and keys are encoded as a byte sequence (**raw encoding**). A **Receiver Encoding** contains all the information required to transfer an asset via a particular protocol.
 
-Addresses and keys are encoded as a byte sequence (**Raw Encoding**).  
-A **Receiver Encoding** includes all necessary information to transfer an asset using a specific protocol.
+The raw encoding of a Unified Address is a combination of encodings (typecode, length, address) of receivers:
 
-The raw encoding of a Unified Address is a combination of encodings (typecode, length, addr) of receivers:
+- Transparent P2PKH: `0x00`
+- Transparent P2SH: `0x01`
+- Sapling: `0x02`
+- Orchard: `0x03`
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Transparent: `0x01`  
-
-**Important**: There must be **at least one shielded payment address** in every UA. (Sprout addresses are no longer supported after the Canopy upgrade.)
+**Important**: Every UA must contain at least one shielded receiver ([ZIP 316](https://zips.z.cash/zip-0316)). Sprout addresses are not part of UAs.
 
 ![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
 
 Full specification: **[ZIP-316: Unified Addresses](https://zips.z.cash/zip-0316)**
 
----
+### Benefits of Unified Addresses
 
-## Benefits of Unified Addresses
+- **Easier for exchanges**: they can now support shielded deposits and withdrawals in a much safer way.
+- **Future-proof**: new shielded pools can be added without breaking wallets.
+- **Shielded by default**: every UA has at least one shielded address, so privacy is always available.
 
-- **Easier for exchanges** - They can now support shielded deposits/withdrawals more safely.  
-- **Future-proof** - New shielded pools can be added without breaking wallets.  
-- **Shielded-by-Default** - Every UA contains at least one shielded address, so privacy is always available.
-
-This is a fundamental shift that is already helping more ZEC move into the shielded pool.
-
----
-
-## Orchard Transactions & Actions
+### Orchard Transactions & Actions
 
 Orchard introduced a new concept called **Actions**:
 
-- They reduce leakage of metadata by using a **single anchor** for all Actions in a transaction.  
-- They merge the fields of (V4) Spend + Output into a single value commitment.  
-- This enables performance optimisations of the Halo2 proof system.
+- They reduce metadata leakage by using a **single anchor** for all Actions within a transaction.
+- They merge the (V4) Spend + Output fields into a single **value commitment**.
+- This allows for performance optimization of the Halo2 proof system.
+
+Ironwood (the new shielded pool) doesn't alter the address formats ([ZIP 229](https://zips.z.cash/zip-0229)). The same key material can spend and view notes in both pools, and payments between users are intended to create notes in Ironwood.
 
 Daira explains Anchor positions (zcon3):
 
@@ -87,29 +87,45 @@ Daira explains Anchor positions (zcon3):
   />
 </div>
 
----
+### Value Balance & Privacy
 
-## Value Balance & Privacy
-
-In some cases (e.g. cross-pool transactions) amounts may be visible to an outside observer. However, `valueBalanceSapling` and `valueBalanceOrchard` use **homomorphic commitments** to prove the total ZEC in shielded pools and prevent counterfeiting.
+In some cases (e.g., cross-pool transactions), the amounts can be visible to an outside observer. However, `valueBalanceSapling` and `valueBalanceOrchard` use **homomorphic commitments** to prove the total ZEC in the shielded pools and prevent counterfeiting.
 
 Read more: [ZIP 209: Prohibit Out-of-Range Chain Value Pool Balances](https://zips.z.cash/zip-0209)
 
----
+### Previewing What a Transaction Reveals
 
-## Previewing What a Transaction Reveals
+When this thread was posted, the then-ECC team (now ZODL, the Zcash Open Development Lab, whose Zashi wallet is now Zodl) was defining a set of new `zcashd` RPC methods that would let users preview a proposed transaction and then accept or reject it based on its privacy characteristics. In practice, `zcashd` added a `privacyPolicy` argument to [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html) that refuses any send that would reveal more than the policy permits (the default is `FullPrivacy`). `zcashd` itself reached its [end of life](https://zcash.github.io/zcash/user/end-of-life.html) on 18 July 2026 and no longer runs.
 
-When this thread was written, the then-ECC team (now ZODL, the Zcash Open Development Lab, whose Zashi wallet is now Zodl) planned new `zcashd` RPC methods that would let users preview a proposed transaction and accept or reject it based on its privacy characteristics. In practice `zcashd` gained a `privacyPolicy` argument on [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), which refuses any send that would reveal more than the policy allows (the default is `FullPrivacy`). `zcashd` itself reached its [end of life](https://zcash.github.io/zcash/user/end-of-life.html) on 18 July 2026 and no longer runs.
+Its replacement wallet, [Zallet](https://github.com/zcash/zallet) (in beta), follows the same policy rules. The [RPC reference](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) also includes `pczt_create`, which builds a transaction and returns the minimum policy it requires, and `pczt_sign`, which only signs once the caller has accepted that policy. Together, they enable the preview-then-accept flow the thread described.
 
-Its replacement wallet, [Zallet](https://github.com/zcash/zallet) (in beta), keeps the same policy values. Its [RPC reference](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) also describes `pczt_create`, which builds a transaction and reports the minimum privacy policy it needs, and `pczt_sign`, which only signs once the caller has acknowledged that policy. Together they give the preview-then-accept flow the thread described.
+### Recommendation
 
----
-
-## Recommendation
-
-This thread originally pointed at **YWallet**, for the transaction plan it showed before you hit send. YWallet is no longer maintained and will not be updated for Ironwood, so it can no longer follow the chain. Pick a maintained wallet from the [Wallets](https://zechub.wiki/wallets) page instead, and prefer one that tells you what a transaction will reveal before it goes out.
+This thread originally linked to **YWallet**, for the transaction plan it showed before you hit send. YWallet is no longer maintained and will not be updated for Ironwood, so it can no longer follow the chain. Pick a maintained wallet from the [Wallets](https://zechub.wiki/wallets) page instead, ideally one that lets you see what a transaction will reveal before it goes out.
 
 Great article on transaction privacy: https://medium.com/@hanh.huynh/
+
+## Visual / Analogy
+
+A transparent address is like a postcard: anyone who handles it can read it. A shielded address is like a sealed envelope. A Unified Address is like a business card with several mailboxes. The sender's wallet selects one it can use.
+
+## Common Mistakes
+
+- **Thinking every Zcash address is private.** T-addresses are public, just like Bitcoin addresses.
+- **Treating a Unified Address as a new pool.** It is a format that combines receivers. The pools stay separate.
+- **Expecting Ironwood to need new addresses.** Address formats remain the same ([ZIP 229](https://zips.z.cash/zip-0229)).
+- **Ignoring cross-pool leaks.** Moving funds between pools can make the amounts visible.
+- **Following old wallet advice.** YWallet is no longer maintained. Select a wallet from the Wallets page.
+
+## Related Pages
+
+- [Unified Addresses](/zcash-tech/unified-addresses): how UAs are built and used
+- [Wallets](/using-zcash/wallets): maintained wallets
+- [Memos](/using-zcash/memos): private notes inside shielded payments
+- [Sapling](/zcash-tech/sapling): the older shielded pool
+- [Ironwood](/zcash-tech/ironwood): the newer shielded pool
+- [Viewing Keys](/zcash-tech/viewing-keys): share view access without spend access
+- [Mnemonic Seed Phrases](/zero-to-zero-knowledge/mnemonic-seed-phrases): where your keys come from
 
 ---
 
