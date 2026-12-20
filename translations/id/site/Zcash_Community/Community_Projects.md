@@ -7,7 +7,7 @@ Temukan alat, dompet, aplikasi, pustaka, dan inisiatif ekosistem yang dibangun o
 ## Pendidikan, Media, dan Komunitas
 
 ### My First Zcash
-Buku kerja edukasi yang dibuat oleh komunitas global Zcash.  
+Buku kerja edukatif yang dibuat oleh komunitas global Zcash.  
 [Kunjungi](https://github.com/massadoptionorg/My-First-Zcash)
 
 ### ZECPublish
@@ -15,15 +15,15 @@ Media sosial tahan sensor yang didukung oleh blockchain Zcash. Mencakup direktor
 (Situs sedang offline per September 2026.)
 
 ### ZK Radio
-Stasiun radio online untuk memberi informasi, edukasi, dan hiburan bagi komunitas Zcash. Dikembangkan oleh Zcash en Español dan ZKAV Club.  
+Stasiun radio daring untuk menginformasikan, mengedukasi, dan menghibur komunitas Zcash. Dikembangkan oleh Zcash en Español dan ZKAV Club.  
 [Kunjungi](https://zcashesp.com/zk-radio/)
 
 ### ZShieldHer
-Situs edukasi Zcash bagi penyintas kekerasan dalam rumah tangga.  
+Situs pendidikan Zcash bagi penyintas kekerasan dalam rumah tangga.  
 [Kunjungi](https://zshieldher.com/)
 
 ### ZecForge
-Tempat kreasi bagi ekosistem Zcash yang berfokus pada orientasi pengguna baru, pengembangan kreator, dan distribusi konten.  
+Wahana kreator untuk ekosistem Zcash yang berfokus pada orientasi pengguna baru, pengembangan kreator, dan distribusi konten.  
 [Kunjungi](https://x.com/zec_forge)
 
 ### Seri Video Mastering Zcash
@@ -31,15 +31,15 @@ Seri edukasi komprehensif yang membahas teknologi Zcash, kriptografi, ekonomi, d
 [Kunjungi](https://www.youtube.com/watch?v=YWUzh_VtrR8)
 
 ### Zcast
-Podcast berbahasa Spanyol tentang pembaruan terbaru ekosistem Zcash.  
+Podcast Zcash berbahasa Spanyol yang menyajikan kabar terbaru ekosistem.  
 [Kunjungi](https://www.youtube.com/@ZcastEsp)
 
-### Zero-knowledge Audiovisual Club (ZKAV)
-Kolektif audiovisual yang mengutamakan privasi, melatih anggota, berkreasi bersama, dan menyediakan dukungan AV sukarela untuk acara komunitas teknologi sumber terbuka dan terdesentralisasi.  
+### Klub Audiovisual Zero-knowledge (ZKAV)
+Kolektif audiovisual yang mengutamakan privasi, memberikan pelatihan, berkreasi bersama, serta menyediakan dukungan audiovisual sukarela untuk acara komunitas teknologi sumber terbuka dan terdesentralisasi.  
 [Kunjungi](https://zkav.club/)
 
 ### Sekolah Jaringan Zcash
-Konten edukasi terstruktur bagi pengguna dan developer baru Zcash.  
+Konten edukasi terstruktur bagi pengguna dan developer Zcash baru.  
 [Forum](https://forum.zcashcommunity.com/t/zcash-network-school/55269)
 
 ### Zectastic
@@ -51,19 +51,19 @@ Aplikasi seluler yang mengumpulkan berita ZEC, aktivitas komunitas, informasi ja
 [Forum](https://forum.zcashcommunity.com/t/zec-app-is-coming-soon/56605)
 
 ### Komunitas PGPZ
-Pusat komunitas untuk Pretty Good Policy for Zcash (PGPZ), sebuah inisiatif kebijakan di Washington D.C. yang berfokus pada uang digital yang menjaga privasi, kepatuhan praktis, dan peran Zcash demi kepentingan publik.  
+Pusat komunitas untuk Pretty Good Policy for Zcash (PGPZ), inisiatif kebijakan di Washington D.C. yang berfokus pada uang digital yang menjaga privasi, kepatuhan praktis, dan peran Zcash dalam kepentingan publik.  
 [Kunjungi](https://community.pgpz.org/)
 
 ### Gleyo
-Platform keterlibatan komunitas dan reward yang dirancang untuk komunitas Zcash, proyek Web3, dan organisasi Web2. Platform ini membantu komunitas menerima dan melibatkan anggota melalui misi, chat, dan reward, sekaligus memungkinkan pengguna memperoleh dan menarik ZEC privat yang terlindungi.  
+Platform keterlibatan komunitas dan hadiah yang dirancang untuk komunitas Zcash, proyek Web3, dan organisasi Web2. Platform ini membantu komunitas mengorientasikan dan melibatkan anggota melalui misi, obrolan, dan hadiah, sekaligus memungkinkan pengguna memperoleh dan menarik ZEC privat yang terlindungi.  
 [Kunjungi](https://gleyo.app/)
 
 ### Pusat Hibah Zcash
-Dashboard hibah yang berfokus pada komunitas dan dirancang untuk mempermudah pencarian, pelacakan, dan peninjauan hibah Zcash. Platform ini menyatukan pengajuan hibah, pencapaian, anggaran, diskusi, dan analitik di satu tempat dengan mengambil data langsung dari repositori Zcash Community Grants GitHub. Platform ini bertujuan memberikan pengalaman yang lebih jelas dan mudah digunakan bagi pemohon, anggota komite, dan peninjau komunitas.  
+Dashboard hibah yang berfokus pada komunitas, dirancang untuk menyederhanakan proses menemukan, melacak, dan meninjau hibah Zcash. Platform ini menggabungkan pengajuan hibah, tonggak pencapaian, anggaran, diskusi, dan analitik di satu tempat dengan mengambil data langsung dari repositori Zcash Community Grants GitHub. Platform ini bertujuan memberikan pengalaman yang lebih jelas dan mudah digunakan bagi pemohon, anggota komite, dan peninjau komunitas.  
 [Kunjungi](https://zgrantshub.com/)
 
 ### Panduan ZEC
-Panduan pemula gratis berbahasa Inggris sederhana tentang Zcash: apa itu ZEC, dompet, cara membeli, shielding, dan jenis alamat. Independen dan tidak resmi. Tidak berafiliasi dengan ECC atau Zcash Foundation.  
+Panduan pemula gratis berbahasa Inggris sederhana tentang Zcash: apa itu ZEC, dompet, cara membeli, cara melindungi, dan jenis alamat. Independen dan tidak resmi. Tidak berafiliasi dengan ECC atau Zcash Foundation.  
 [Kunjungi](https://zec.guide/)
 
 ---
@@ -75,11 +75,11 @@ Pembayaran privat untuk internet. Nonkustodial, tanpa KYC. Merchant menerima ZEC
 [Kunjungi](https://www.cipherpay.app/en)
 
 ### eZcash
-Dompet Zcash multiplatform yang mudah digunakan dan berfitur lengkap, dengan dukungan autoshielding.  
+Dompet Zcash multiplatform berfitur lengkap yang mudah digunakan dan mendukung perlindungan otomatis.  
 [Kunjungi](https://play.google.com/store/apps/details?id=com.Nerdbank.eZcash.App)
 
 ### Dompet Nozy
-Dompet Zcash yang mengutamakan Orchard, dibuat untuk zebrad dan lightwalletd. Mendukung pengiriman/penerimaan terlindungi sepenuhnya, pengelolaan kunci lokal yang aman, serta catatan Ironwood (NU6.3) dan migrasi Orchard-ke-Ironwood. Alamat transparan ditolak untuk alur pembayaran yang ditujukan kepada pengguna.  
+Dompet Zcash yang mengutamakan Orchard, dibuat untuk zebrad dan lightwalletd. Mendukung pengiriman/penerimaan yang sepenuhnya terlindungi, pengelolaan kunci lokal yang aman, serta catatan Ironwood (NU6.3) dan migrasi Orchard-ke-Ironwood. Alamat transparan ditolak untuk alur pembayaran yang ditujukan kepada pengguna.  
 [Kunjungi](https://github.com/LEONINE-DAO/Nozy-wallet)
 
 ### Overpay.com
@@ -87,11 +87,11 @@ Gerbang pembayaran yang memungkinkan pengguna membelanjakan ZEC terlindungi untu
 [Kunjungi](https://overpay.com)
 
 ### ZcashToCash
-ZcashToCash (zcashto.cash) — ZEC ke Cash App, Chime, Monzo, Revolut, Venmo, atau Zelle melalui Peer. ZEC dikonversi menjadi USDC (NEAR), lalu pesanan Peer di Base mencairkan USDC setelah taker membuktikan pembayaran fiat. Taker melihat nama pengguna aplikasi pembayaran. Bukan CEX dan bukan ZEC-dalam-escrow.  
+ZcashToCash (zcashto.cash) — ZEC ke Cash App, Chime, Monzo, Revolut, Venmo, atau Zelle melalui Peer. ZEC dikonversi menjadi USDC (NEAR), lalu pesanan Peer di Base melepaskan USDC setelah taker membuktikan pembayaran fiat. Taker melihat nama pengguna aplikasi pembayaran. Bukan CEX, bukan ZEC dalam escrow.  
 [Kunjungi](https://zcashto.cash/)
 
 ### Dompet Zafu
-Dompet privasi sumber terbuka untuk Zcash dan Penumbra. Ekstensi browser dengan pembuktian sisi klien, arsitektur light client terverifikasi, penandatanganan offline, multisig FROST, dan tanpa viewing key yang keluar dari perangkat.  
+Dompet privasi sumber terbuka untuk Zcash dan Penumbra. Ekstensi browser dengan pembuktian sisi klien, arsitektur light client terverifikasi, penandatanganan dingin, multisig FROST, dan tanpa view key yang keluar dari perangkat.  
 [Kunjungi](https://chromewebstore.google.com/detail/zafu-wallet-beta/bhlogefpcebekhjpomlodifcelldoimn)
 
 ### ZGo
@@ -103,7 +103,7 @@ Machine Payment Protocol (MPP) untuk Zcash. Dirancang untuk agen AI dan alur ker
 [Kunjungi](https://zimppy.xyz/)
 
 ### Dompet Dizzy
-Bot Discord yang menyediakan akses lancar dan aman ke transaksi Zcash.  
+Bot Discord yang menyediakan akses mudah dan aman ke transaksi Zcash.  
 [Kunjungi](https://forum.zcashcommunity.com/t/dizzy-wallet-a-dedicated-zcash-wallet-for-discord/43988)
 
 ### ZODL
@@ -127,27 +127,27 @@ Dompet desktop ringan eksperimental untuk Zcash yang ditulis dalam Rust.
 [Forum](https://forum.zcashcommunity.com/t/montezecret-a-desktop-wallet-for-zcash-in-rust-instead-of-tweets/56164)
 
 ### Gem Wallet
-Dompet multichain sumber terbuka dan kustodial mandiri yang mendukung pengiriman, penerimaan, dan swap ZEC.  
+Dompet multipel-chain, sumber terbuka, dan kustodi mandiri yang mendukung pengiriman, penerimaan, dan swap ZEC.  
 [Kunjungi](https://gemwallet.com/)
 
 ### TIPZ
-Platform pemberian tip langsung nonkustodial yang mengirimkan setiap tip sebagai ZEC terlindungi. Mendukung jalur masuk lintas chain melalui NEAR Intents.  
+Platform pemberian tip langsung nonkustodial, tempat setiap tip tiba sebagai ZEC terlindungi. Mendukung jalur masuk lintas-chain melalui NEAR Intents.  
 [Kunjungi](https://tipz.cash/)
 
 ### Zecfund
-Platform penggalangan dana privat yang dibuat oleh tim Zcash Türkiye. Penyelenggara menggalang ZEC untuk diri sendiri atau suatu proyek, donatur memberi dari dompet terlindungi mana pun, dan incoming viewing key opsional memungkinkan siapa pun memverifikasi donasi secara on-chain. Donasi langsung masuk ke penyelenggara, Zecfund tidak mengenakan biaya, dan setiap penggalangan dana ditinjau secara manual.  
+Platform penggalangan dana privat yang dibuat oleh tim Zcash Türkiye. Penyelenggara menggalang ZEC untuk diri mereka sendiri atau suatu proyek, donor berdonasi dari dompet terlindungi mana pun, dan viewing key masuk opsional memungkinkan siapa pun memverifikasi donasi secara on-chain. Donasi langsung masuk kepada penyelenggara, Zecfund tidak mengenakan biaya, dan setiap penggalangan dana ditinjau secara manual.  
 [Kunjungi](https://zecfund.me/)
 
 ### CYZE
-Dompet kolaboratif dan platform koordinasi yang memungkinkan beberapa anggota tim mengelola dana Zcash terlindungi bersama-sama. Platform ini menggunakan tanda tangan ambang FROST, sehingga kelompok dapat mengotorisasi transaksi Orchard secara kolektif tanpa memberikan kendali penuh atas dompet kepada satu peserta.  
+Dompet kolaboratif dan platform koordinasi yang memungkinkan beberapa anggota tim mengelola dana Zcash terlindungi bersama-sama. Platform ini menggunakan tanda tangan ambang FROST, sehingga kelompok dapat mengotorisasi transaksi Orchard secara kolektif tanpa memberi satu peserta kendali penuh atas dompet.  
 [Kunjungi](https://github.com/JustShieldMe/Cyze)
 
 ### Pendrake Watch
-Dompet desktop hanya-pantau yang dirancang bagi individu dan organisasi yang perlu memantau dana terlindungi tanpa dapat membelanjakannya. Dompet ini mendukung pemantauan transaksi dan saldo, catatan Orchard dan Sapling, tampilan memo, valuasi fiat historis, notifikasi transaksi, enkripsi dompet, dan fitur berbagi layar yang berfokus pada privasi.  
+Dompet desktop hanya-pantau yang dirancang bagi individu dan organisasi yang perlu memantau dana terlindungi tanpa dapat membelanjakannya. Dompet ini mendukung pemantauan transaksi dan saldo, catatan Orchard dan Sapling, melihat memo, valuasi fiat historis, notifikasi transaksi, enkripsi dompet, dan fitur berbagi layar yang berfokus pada privasi.  
 [Kunjungi](https://github.com/auzum197/pendrake-watch)
 
 ### Konclave
-Treasury Zcash kolektif yang dibangun di atas FROST. Vault yang dibuka bersama oleh kelompok Anda — kuncinya dibuat terpisah di antara para anggota dan tidak pernah disatukan. Setiap pembayaran memerlukan tanda tangan kuorum Anda. Privat dari luar, transparan di dalam. Mengutamakan penyimpanan lokal, tanpa telemetri, ZEC nyata di mainnet, dan sumber terbuka.  
+Treasury Zcash yang dibangun di atas FROST. Vault yang dibuka kelompok Anda bersama-sama — kuncinya dibuat terpisah di antara anggota dan tidak pernah disatukan. Setiap pembayaran memerlukan tanda tangan kuorum Anda. Privat dari luar, transparan di dalam. Mengutamakan lokal, tanpa telemetri, ZEC nyata di mainnet, sumber terbuka.  
 [Kunjungi](https://www.konclave.xyz)
 
 
@@ -156,7 +156,7 @@ Treasury Zcash kolektif yang dibangun di atas FROST. Vault yang dibuka bersama o
 ## Explorer, Data, dan Dashboard Jaringan
 
 ### ZecBlock
-Blockchain explorer Zcash yang mengutamakan privasi (sebelumnya CipherScan). Dibangun dengan Next.js 15, TypeScript, dan Rust/WASM. Pencarian tidak membocorkan metadata kueri. Antarmuka yang dibangun ulang dengan beranda yang dapat disesuaikan, tanya jawab chain (beta), grafik yang dapat dibagikan, dan lainnya.  
+Explorer blockchain Zcash yang mengutamakan privasi (sebelumnya CipherScan). Dibangun dengan Next.js 15, TypeScript, dan Rust/WASM. Pencarian tidak membocorkan metadata kueri. Antarmuka yang dibangun ulang dengan beranda yang dapat disesuaikan, tanya jawab chain (beta), grafik yang dapat dibagikan, dan lainnya.  
 [Kunjungi](https://zecblock.com/)
 
 ### Exblo
@@ -164,7 +164,7 @@ Block explorer yang dirancang untuk menguji transaksi di Testnet Zcash.
 [Kunjungi](https://web.archive.org/web/20241206041317/https://testnet.exblo.app/)
 
 ### OpenZcash
-Dashboard transparansi publik untuk Dev Fund Zcash, termasuk pencatatan hibah ZCG dan FPF, Lockbox, tata kelola, serta pencairan dana.  
+Dashboard transparansi publik untuk Dev Fund Zcash, termasuk akuntansi hibah ZCG dan FPF, Lockbox, tata kelola, dan pencairan.  
 [Kunjungi](https://openzcash.org/)
 
 ### Block Explorer Zcash
@@ -184,11 +184,11 @@ Alat untuk memeriksa waktu respons gRPC dari node lightwalletd Zcash.
 [Kunjungi](https://github.com/zecrocks/zecping)
 
 ### ZecStats
-Dashboard statistik jaringan Zcash dan metrik shielding waktu nyata.  
+Dashboard statistik jaringan Zcash dan metrik perlindungan secara waktu nyata.  
 [Kunjungi](https://zecstats.com)
 
 ### ZecZcash
-Situs data, alat, dan riset Zcash yang independen. Mencakup explorer, alat pasar dan halving, panduan dompet, serta berita ekosistem. Tidak berafiliasi dengan ECC atau Zcash Foundation.  
+Situs data Zcash independen yang menyediakan alat dan riset. Mencakup explorer, alat pasar dan halving, panduan dompet, serta berita ekosistem. Tidak berafiliasi dengan ECC atau Zcash Foundation.  
 [Kunjungi](https://zeczcash.com/)
 
 ### zecprice
@@ -196,20 +196,20 @@ Alat pelacakan dan metrik data untuk kinerja harga pasar Zcash.
 [Kunjungi](https://zecprice.com)
 
 ### Zlink
-Direktori untuk mencari tautan, alat, dan informasi tentang ekosistem Zcash.  
+Direktori untuk menemukan tautan, alat, dan informasi tentang ekosistem Zcash.  
 [Kunjungi](https://web.archive.org/web/20250309010146/https://zlink.click/)
 
 ### Zecmarket
-Pasar ekosistem Zcash yang mengutamakan privasi. Pembayaran diselesaikan secara langsung dan platform tidak pernah menahan dana Anda.  
+Marketplace yang mengutamakan privasi dalam ekosistem Zcash. Pembayaran diselesaikan secara langsung dan platform tidak pernah menahan dana Anda.  
 [Kunjungi](https://zecmarket.org/)
 
 ### Zecsite
-Situs web statis yang berfokus pada privasi dan mengumpulkan berita Zcash, statistik, serta konten edukasi tanpa menggunakan JavaScript.  
+Situs web statis yang berfokus pada privasi dan mengumpulkan berita, statistik, serta konten edukasi Zcash tanpa menggunakan JavaScript.  
 [Kunjungi](https://zecsite.org/netscape/en/index.html)  
 [Forum](https://free2z.cash/zCat/zpage/zecsite-static-javascript-free-website-generator-in-java-for-zcash-news)
 
 ### ZEC-OS
-Antarmuka desktop bergaya retro yang menggabungkan berbagai alat dan informasi ekosistem Zcash ke dalam satu aplikasi. Mencakup blockchain explorer, penampil mempool, statistik jaringan, grafik historis, informasi pool terlindungi, alat penambangan, dekoder Unified Address, kalkulator, permainan, terminal, dan utilitas lainnya.  
+Antarmuka desktop bergaya retro yang menggabungkan berbagai alat dan informasi ekosistem Zcash ke dalam satu aplikasi. Mencakup explorer blockchain, penampil mempool, statistik jaringan, grafik historis, informasi pool terlindungi, alat penambangan, dekoder Unified Address, kalkulator, permainan, terminal, dan utilitas lainnya.  
 [Kunjungi](https://www.zec-os.com/)
 
 ### Papan kesiapan NU7
@@ -217,15 +217,15 @@ Dompet, pustaka, bridge, dan swap Zcash mana yang dapat mengirim setelah NU7, de
 [Kunjungi](https://cryppit.github.io/nu7-readiness/)
 
 ### Shield Receipt
-Tempelkan ID transaksi penarikan ZEC dan alamat yang Anda berikan untuk melihat apakah pembayaran dikirim ke bagian transparan atau masuk ke pool terlindungi. Gratis, tanpa kunci, dan hanya-baca, oleh Cryppit.  
+Tempel ID transaksi penarikan ZEC dan alamat yang Anda berikan untuk melihat apakah pembayaran dikirim ke bagian transparan atau masuk ke pool terlindungi, serta pool yang mana. Gratis, tanpa kunci, dan hanya-baca, oleh Cryppit.  
 [Kunjungi](https://cryppit.github.io/shield-receipt/)
 
 ### Where's My ZEC
-Tempelkan ID transaksi atau alamat Zcash untuk melihat ke mana ZEC pergi: swap dan refund THORChain, setoran ke bridge Omni NEAR, serta exchange dan dompet mana yang dapat mengirim ke suatu alamat. Gratis, tanpa kunci, dan hanya-baca, oleh Cryppit.  
+Tempel ID transaksi atau alamat Zcash untuk melihat ke mana ZEC dikirim: swap dan pengembalian dana THORChain, deposit ke bridge Omni NEAR, serta exchange dan dompet mana yang dapat mengirim ke suatu alamat. Gratis, tanpa kunci, dan hanya-baca, oleh Cryppit.  
 [Kunjungi](https://cryppit.github.io/wheres-my-zec/)
 
 ### Zcash Refund Helper
-Temukan setoran ZEC atau BTC di bridge Omni NEAR dari hash transaksinya, dan dapatkan langkah refund dari bridge itu sendiri. Gratis, tanpa kunci, dan hanya-baca; alat ini tidak pernah menandatangani apa pun. Oleh Cryppit.  
+Temukan deposit ZEC atau BTC di bridge Omni NEAR dari hash transaksinya, dan dapatkan langkah pengembalian dana dari bridge itu sendiri. Gratis, tanpa kunci, dan hanya-baca; alat ini tidak pernah menandatangani apa pun. Oleh Cryppit.  
 [Kunjungi](https://cryppit.github.io/zec-refund-helper/)
 
 ---
@@ -233,15 +233,15 @@ Temukan setoran ZEC atau BTC di bridge Omni NEAR dari hash transaksinya, dan dap
 ## Identitas, Nama, dan Pengalaman Pengguna
 
 ### ZcashNames
-Nama yang mudah dibaca manusia untuk alamat terlindungi Zcash (misalnya, `alice.zec` mengarah ke Unified Address).  
+Nama yang mudah dibaca untuk alamat terlindungi Zcash (misalnya, `alice.zec` mengarah ke Unified Address).  
 [Kunjungi](https://www.zcashnames.com/)
 
 ### Zapp / JustZappIt
-Messenger yang mengutamakan privasi dan menghubungkan chat ZEC dengan pembayaran dunia nyata.  
+Messenger yang mengutamakan privasi dan menghubungkan obrolan ZEC dengan pembayaran di dunia nyata.  
 [Kunjungi](https://www.justzappit.xyz/)
 
 ### Zentat
-Ekstensi browser yang mengonversi harga mata uang fiat ke ZEC secara real-time saat Anda menjelajahi web.  
+Ekstensi browser yang mengonversi harga mata uang fiat ke ZEC secara waktu nyata saat Anda menjelajahi web.  
 [Kunjungi](https://chromewebstore.google.com/detail/zentat/lpndbahladndclecodadoljlplfaldac)
 
 ### Ztrash
@@ -249,15 +249,15 @@ Kotak masuk email sekali pakai yang dibayar dengan ZEC terlindungi.
 [Kunjungi](https://ztrash.com/)
 
 ### LiveZEC
-Platform pemberian tip yang berfokus pada privasi untuk streamer, yang memungkinkan penonton mengirim ZEC terlindungi langsung ke dompet kustodial mandiri milik streamer.  
+Platform pemberian tip yang berfokus pada privasi untuk streamer, yang memungkinkan penonton mengirim ZEC terlindungi langsung ke dompet kustodi mandiri milik streamer.  
 [Kunjungi](https://zec.live/)
 
 ### ZecLedger
-Alat pelacakan keuangan dan akuntansi yang menjaga privasi untuk Zcash. Alat ini menggabungkan dashboard publik untuk data jaringan transparan dengan akuntansi privat lokal yang menggunakan viewing key tanpa mengeksposnya, sehingga membantu pengguna melacak saldo, riwayat transaksi, harga perolehan, dan kelak anggaran serta laporan siap pajak sambil menjaga dana mereka tetap aman dan privat.  
+Alat pelacakan keuangan dan akuntansi yang menjaga privasi untuk Zcash. Alat ini menggabungkan dashboard publik untuk data jaringan transparan dengan akuntansi privat lokal yang menggunakan viewing key tanpa mengeksposnya. Ini membantu pengguna melacak saldo, riwayat transaksi, harga perolehan, serta kelak anggaran dan laporan siap pajak, sambil menjaga dana tetap aman dan privat.  
 [Kunjungi](https://zecledger-web.vercel.app/)
 
 ### Autentikasi dengan ZcashMe
-Sistem autentikasi yang berfokus pada privasi dan menggunakan transaksi Zcash terlindungi sebagai mekanisme login. Pengguna memindai kode QR dan mengirim transaksi autentikasi kecil. Repositori ini diarsipkan (hanya-baca), sehingga proyek tidak lagi dipelihara.  
+Sistem autentikasi yang berfokus pada privasi dan menggunakan transaksi Zcash terlindungi sebagai mekanisme masuk. Pengguna memindai kode QR dan mengirim transaksi autentikasi kecil. Repositori ini diarsipkan (hanya-baca), sehingga proyek ini tidak lagi dipelihara.  
 [Kunjungi](https://github.com/zcashme/zns-login)
 
 ---
@@ -265,7 +265,7 @@ Sistem autentikasi yang berfokus pada privasi dan menggunakan transaksi Zcash te
 ## Developer, Pengujian, dan Infrastruktur
 
 ### Ztreamer
-Indexer Zcash sumber terbuka yang sangat dioptimalkan dan implementasi lightwallet-protocol (CompactTxStreamer), didukung node Zakura tertanam. Menjalankan node + indexer + server dompet dalam satu proses (ztreamerd); mendukung gRPC dan P2P Zakura v2. Pengindeksan historis cepat dan penyajian latensi rendah untuk light wallet.  
+Indexer Zcash sumber terbuka yang sangat dioptimalkan dan implementasi protokol lightwallet (CompactTxStreamer) yang didukung node Zakura tertanam. Menjalankan node + indexer + server dompet dalam satu proses (ztreamerd); mendukung gRPC dan P2P Zakura v2. Pengindeksan historis yang cepat dan penyajian berlatensi rendah untuk dompet ringan.  
 [Kunjungi](https://github.com/zcashlabs/ztreamer)  
 [Crate](https://crates.io/crates/ztreamer-indexer)
 
@@ -277,29 +277,29 @@ Rangkaian pengujian jaringan untuk developer zcashd dan Zebra. Mencakup crawler 
 Toolkit yang mengutamakan Linux untuk menjalankan jaringan regtest Zebra dengan faucet, fixture Unified Address, dan lightwalletd atau Zaino, serta Actions GitHub yang dapat digunakan kembali untuk alur end-to-end terlindungi.  
 [Kunjungi](https://github.com/zecdev)
 
-### Infrastruktur Fuzzing Terpandu Cakupan Zebra
-Pengujian sistematis terhadap komponen penguraian, jaringan, dan kriptografi Zebra menggunakan masukan yang cacat.  
+### Infrastruktur Fuzzing Berpanduan Cakupan Zebra
+Pengujian sistematis terhadap parsing, jaringan, dan komponen kriptografis Zebra menggunakan masukan yang tidak valid.  
 [Forum](https://github.com/ZcashCommunityGrants/zcashcommunitygrants/issues/234)
 
 ### FROST
 Pekerjaan skema tanda tangan ambang (FROST) yang dikembangkan untuk adopsi lebih luas di ekosistem Zcash.  
 [Makalah](https://eprint.iacr.org/2020/852)
 
-### Benchmark MonteZcret
-Proyek pengujian kinerja sumber terbuka yang mengevaluasi berbagai metode sinkronisasi data blockchain Zcash.  
+### Tolok Ukur MonteZcret
+Proyek pengujian kinerja sumber terbuka yang mengevaluasi berbagai metode untuk menyinkronkan data blockchain Zcash.  
 [Kunjungi](https://github.com/openkoder/benchmarks_zcash/)
 
 ### AppliedZcash
-Pola bagi developer Zcash untuk membangun aplikasi dari catatan, memo, dan kunci terlindungi, disertai demo langsung.  
+Pola bagi developer Zcash untuk membangun aplikasi dari catatan terlindungi, memo, dan kunci dengan demo langsung.  
 [Kunjungi](https://appliedzcash.com/)
 
 ### RoZec
-Alat sumber terbuka (Apache-2.0) untuk kustodi K-of-N yang tahan terhadap komputasi kuantum di Testnet Zcash: dompet ambang ZIP 48 Revision 1, ZIP 273 pengeluaran transparan pascakuantum, cadangan kunci terpisah K-of-N dengan latihan pemulihan cadangan, serta kit verifikasi yang memeriksa vektor pengujian ZIP yang dipublikasikan. Setiap pengeluaran Testnet dipublikasikan dengan tautan. Hanya untuk Testnet dan belum diaudit.  
+Alat sumber terbuka (Apache-2.0) untuk kustodi K-dari-N yang aman terhadap kuantum di Testnet Zcash: dompet ambang ZIP 48 Revision 1, pengeluaran transparan pascakuantum ZIP 273, cadangan kunci terpisah K-dari-N dengan simulasi pencadangan, serta kit verifikasi yang memeriksa vektor uji ZIP yang dipublikasikan. Setiap pengeluaran Testnet dipublikasikan beserta tautannya. Hanya untuk Testnet dan belum diaudit.  
 [Kunjungi](https://jacknrose.co.uk/rozec)  
 [Forum](https://forum.zcashcommunity.com/t/chlohen-pq-quantum-safe-key-backup-and-k-of-n-approval-alongside-bonsai/60057)
 
 ### zcash-tex-vectors
-Vektor pengujian alamat TEX ZIP 320, dengan masukan valid dan tidak valid untuk Mainnet, Testnet, dan Regtest, codec referensi, serta daftar periksa integrator. Lisensi MIT, oleh Cryppit.  
+Vektor uji alamat TEX ZIP 320, dengan masukan valid dan tidak valid untuk Mainnet, Testnet, dan Regtest, codec referensi, serta daftar periksa integrator. Lisensi MIT, oleh Cryppit.  
 [Kunjungi](https://github.com/cryppit/zcash-tex-vectors)
 
 ---
@@ -311,7 +311,7 @@ Model organisasi bisnis kooperatif dari bawah ke atas yang dibangun di atas Zcas
 [Kunjungi](https://aftok.com)
 
 ### ZK Global Credit
-Infrastruktur kredit dan pemungutan suara berbasis Zcash untuk pengungkapan selektif, kesiapan penyelesaian, reputasi lintas negara, dan tata kelola terlindungi.  
+Infrastruktur kredit dan pemungutan suara asli Zcash untuk pengungkapan selektif, kesiapan penyelesaian, reputasi lintas batas, dan tata kelola terlindungi.  
 [Kunjungi](https://zkglobalcredit.tech/)
 
 ### Free2Z
@@ -319,15 +319,15 @@ Alat untuk membuat konten anonim dan menerima donasi privat yang didukung oleh Z
 [Kunjungi](https://free2z.cash)
 
 ### Rhea Finance
-Gerbang Zcash yang menyediakan dompet browser dan akses DeFi lintas chain.  
+Gerbang Zcash yang menyediakan dompet browser dan akses DeFi lintas-chain.  
 [Forum](https://forum.zcashcommunity.com/t/rhea-finance-zcash-gateway-browser-wallet-cross-chain-defi/55073)
 
 ### BazaarSwap
-DEX berbasis Zcash yang menghadirkan ZEC terlindungi ke DeFi Web3 melalui WalletConnect.  
+DEX asli Zcash yang membawa ZEC terlindungi ke DeFi Web3 melalui WalletConnect.  
 [Forum](https://forum.zcashcommunity.com/t/introducing-bazaarswap-bringing-zec-to-web3-defi/55479)
 
 ### DCRDEX
-Exchange terdesentralisasi milik Decred yang mendukung Zcash.  
+Exchange terdesentralisasi Decred yang mendukung Zcash.  
 [Kunjungi](https://dex.decred.org)
 
 ### Brave Wallet
@@ -339,11 +339,11 @@ Platform AI yang menyediakan akses ke berbagai model AI terkemuka sekaligus mend
 [Kunjungi](https://nano-gpt.com/conversation/new)
 
 ### zk.poker
-Platform poker peer-to-peer yang menggabungkan enkripsi end-to-end, mental poker, dan teknologi privasi Zcash. Platform ini dirancang agar operator tidak perlu mengetahui kartu para pemain atau memegang dana taruhan secara langsung.  
+Platform poker peer-to-peer yang menggabungkan enkripsi end-to-end, mental poker, dan teknologi privasi Zcash. Platform ini dirancang agar operator tidak perlu mengetahui kartu pemain atau memegang langsung dana taruhan.  
 [Kunjungi](https://zkbtc.org/)
 
 ### ZKöy
-Permainan pesta bergaya Werewolf untuk kelompok yang berada di ruangan yang sama. Pemain bergabung melalui ponsel; setiap pilihan dan suara pada malam hari disegel sebagai memo terlindungi di testnet Zcash, dan saat permainan berakhir, seed, salt, serta viewing key diungkapkan agar siapa pun dapat memeriksa hasilnya secara on-chain.  
+Permainan pesta bergaya Werewolf untuk kelompok yang berada di ruangan yang sama. Pemain bergabung dari ponsel mereka; setiap pilihan dan suara pada malam hari disegel sebagai memo terlindungi di testnet Zcash. Saat permainan berakhir, seed, salt, dan viewing key diungkapkan agar siapa pun dapat memeriksa hasilnya secara on-chain.  
 [Kunjungi](https://zkoy.fun)
 
 ---
@@ -351,7 +351,7 @@ Permainan pesta bergaya Werewolf untuk kelompok yang berada di ruangan yang sama
 ## Organisasi & Lab
 
 ### Shielded Labs
-Organisasi pendukung Zcash independen yang didanai oleh donasi dan berbasis di Swiss. Organisasi pertama di ekosistem ini yang tidak pernah menerima pendanaan Development Fund atau block reward.  
+Organisasi pendukung Zcash independen berbasis di Swiss yang didanai oleh donasi. Organisasi pertama dalam ekosistem yang tidak pernah menerima pendanaan Development Fund atau hadiah blok.  
 [Kunjungi](https://shieldedlabs.net/)
 
 ### Cypherpunk
