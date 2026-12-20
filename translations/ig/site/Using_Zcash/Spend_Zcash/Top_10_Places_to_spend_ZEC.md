@@ -8,6 +8,10 @@ Ebe ị nwere ike iji ZEC kwụọ ụgwọ taa: ọrụ ịntanetị onye ọ b
 
 Ọrụ ị nwere ike iji site n'ebe ọ bụla ma ọ bụrụ na ị nwere e-akpa ego.
 
+## Ihe mere ị ga-eji anabata ZEC
+
+- **Mee ka nzuzo sie ike. |** N'adịghị ka ụzọ ọkwọ ụgwọ omenala a ma ama, Zcash, ekele maka zk-SNARKs, na-echebe ndị ahịa gị site n'izobe ha (a naghị ahụ anya) na blockchain, ma data ndị metụtara ndị ahịa dị mkpa (ma a na-ahụ anya) na onye na-ebunye yana onye na-anata naanị.
+
 ### ZecBuy
 
 *Ngwa ahịa dijitalụ nke nzuzo, nke a na-eji ZEC nke e chebere echebe akwụ ụgwọ.* ZecBuy na-ere atụmatụ data eSIM maka njem na nọmba akaụntụ VPN nke Mullvad. A chọghị akaụntụ ma ọ bụ adreesị ozi ịntanetị: họrọ ngwaahịa, nweta ọnụ ahịa ga-adịru nkeji 10, kwụọ ụgwọ na Adreesị akpa ego ọhụrụ nke e chebere echebe, wee nata koodu ahụ. E depụtara kaadị onyinye, Ntinye ego [top up] maka ekwentị mkpanaaka na egwuregwu dị ka ihe ndị ga-abịa n'oge na-adịghị anya.
@@ -164,3 +168,23 @@ u10jd0tcj24p9rcju047lymtp9nx38h90j09rnr4ru6e8476822saywgn6phe373q78myrf2ew2j6kst
 ## Tinye azụmahịa gị
 
 Ị na-anabata ZEC? Mepee arịrịọ mgbanwe na ebe nchekwa koodu [ZecHub](https://github.com/zechub/zechub) ma ọ bụ [dezie peeji a na GitHub](https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md). Ọ bụrụ na ịchọrọ ịmalite ịnata ZEC, gụọ [Nabata ZEC dịka onye ahịa](/zcash-use-cases/accept-payments-as-a-merchant).
+
+---
+
+## Ịkwụ ụgwọ maka nzere AI na kaadị gift site na onye nke atọ
+
+Iji tinye nzere na OpenRouter ma ọ bụ [Venice AI](https://checkout.rozo.ai/services/venice), mepa njikọ ọkwọ ụgwọ crypto na akaụntụ gị, tinye ya na [ROZO Checkout](https://checkout.rozo.ai/zec), họrọ ZEC. ROZO na-ekwu ntụziaka ahụ na ZEC ma kwụọ ọrụ ahụ ụgwọ na USDC. [Lelee nkwalite OpenRouter na ZEC](https://youtu.be/jcuecUCiOBs).
+
+**Nzuzo:** Maka ọkwọ ụgwọ doro anya, ROZO na-enye otu `t1` adreesụ oge. Ego na oge a na-ewepụta ọha ma ọ zitere site na nnweta echekwara. Mgbe [nhọrọ echekwara](https://forum.zcashcommunity.com/t/pay-openrouter-and-venice-ai-with-zec/58192/9) dị, ọ na-enye adreesụ Unified ọhụrụ. Lelee na wallet gị na-eme ọkwọ ụgwọ echekwara. Ọrụ ahụ ka nwere ike jikọta nzere na akaụntụ gị.
+
+**Kaadị gift OpenAI (naanị US).** Ị nwere ike [zụta kaadị gift OpenAI na ZEC](https://youtu.be/y-TijLXQ3G8) site na [ROZO Chat](https://rozo.ai/chat). Iji [mebie ya](https://checkout.rozo.ai/blog/pay-codex-with-crypto#who-can-redeem-an-openai-gift-card), ị ga-edin na United States ma jiri US ChatGPT akọntsụ nke a na-akwụ ụgwọ na USD.
+
+**Kaadị gift ndị ọzọ.** Kaadị gift Netflix, Steam, na Spotify nwekwara ike ịdị na mpụga US, dabara na mba ma ọ bụ mpaghara gị. Tupu ị kwụọ ụgwọ, lelee na a nwere ike mebie kaadị ahụ na mpaghara akaụntụ gị.
+
+---
+
+1. **Meile dVPN** | VPN decentralized na netwọk Sentinel
+
+Meile bụ onye ahịa dVPN sitere n'aka otu MathNodes nke na-arụ ọrụ na netwọk Sentinel, ebe ndị obodo na-arụ nodes kama otu ụlọọrụ. A na-akwụ atụmatụ ndebanye aha n'ime app, a na-elekọta kwụọ ụgwọ ZEC nke e chebere echebe site na BTCPay. Enwere ike wụnye ya na Windows, macOS na Linux tinyere onye ahịa mkpanaka.
+
+**Weebụsaịtị**: [Meile dVPN na MathNodes](https://mathnodes.com/index.php/meile-dvpn-client-linux-os-x/) (meile.app na-eduga ebe a)
