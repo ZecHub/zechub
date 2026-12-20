@@ -34,21 +34,21 @@ The 12% Coinholder-Controlled Fund continues under ZIP 1016 until block 6,132,39
 ## 2. The Core Organizations & Their Funding Sources
 
 **Electric Coin Company (ECC) / Bootstrap Project**  
-![ECC](https://zechub.wiki/content-images/image-2024-02-03-164918723-f59419848a.webp)  
+![ECC](/content-images/image-2024-02-03-164918723-f59419848a.webp)  
 - Original creators of Zcash (2016).  
 - Historically received ~7% of the dev fund until November 2024.  
 - In January 2026 the core team resigned and formed ZODL. ECC/Bootstrap no longer receives protocol funding or employs the primary development team.  
 -> [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
 
 **Zcash Open Development Lab (ZODL)**  
-![ZODL](https://zechub.wiki/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp)  
+![ZODL](/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp)  
 - Formed January 2026 by the former ECC engineering and product team.  
 - Raised over $25 million from investors including a16z Crypto and Coinbase Ventures.  
 - Continues core protocol development and maintains the Zodl wallet (formerly Zashi). No direct on-chain protocol funding.  
 -> [ZODL](https://zechub.wiki/zcash-organizations/zodl) · [zodl.com](https://zodl.com/)
 
 **Zcash Foundation (ZF)**  
-![ZF](https://zechub.wiki/content-images/image-2024-02-03-165803028-2532c6c3ac.webp)  
+![ZF](/content-images/image-2024-02-03-165803028-2532c6c3ac.webp)  
 - Independent 501(c)(3) nonprofit. Maintains Zebra and runs ZCAP.  
 - Historically received 5% of the dev fund. No longer receives direct protocol funding post-NU6.  
 - Acts as a Key-Holder Organization under ZIP 1016.  
@@ -70,14 +70,14 @@ The 12% Coinholder-Controlled Fund continues under ZIP 1016 until block 6,132,39
 -> [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) · [shieldedlabs.net](https://shieldedlabs.net/)
 
 **Valar Group**  
-![Valar Group](https://zechub.wiki/content-images/0dc8c697-bcad-492a-b024-89b502d27af4-4c0d4552c2.webp)  
+![Valar Group](/content-images/valar-group.webp)  
 - Independent engineering group led by Dev Ojha.  
 - Focus: private coinholder governance (Shielded Vote), full-node software (Zakura, co-led with Project Tachyon), PIR, and protocol scaling.  
 - Major contributor to Ironwood architecture and formal verification. No direct Development Fund funding.  
 -> [Valar Group](https://zechub.wiki/zcash-organizations/valar-group)
 
 **Project Tachyon**  
-![Project Tachyon](https://z.cash/wp-content/uploads/2026/08/project-tachyon.webp)  
+![Project Tachyon](/content-images/project-tachyon.webp)  
 - Scaling and cryptography effort led by Sean Bowe.  
 - Proposes oblivious synchronization and a redesigned shielded protocol for high throughput and a path to post-quantum privacy. Co-leads Zakura with Valar Group.  
 - Not a shipped feature; not part of NU7. No direct Development Fund funding.  
