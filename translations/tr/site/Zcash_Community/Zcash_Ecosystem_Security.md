@@ -14,7 +14,7 @@ Zcash Ekosistem Güvenliği Lideri rolü, daha geniş Zcash ekosistemine — öz
 
 ## ZCG Güvenlik ve Güvenlik Açığı Bildirim Girişimi
 
-[ZCG Güvenlik ve Güvenlik Açığı Bildirim Girişimi](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545), Zcash ekosistemindeki güvenlik açıklarının koordineli biçimde bildirilmesi için bir çerçeve sunar.
+[ZCG Güvenlik ve Güvenlik Açığı Bildirim Girişimi](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545), güvenlik açığı ödül programıyla birlikte 26 Mayıs 2026'da sona erdi. Kapanıştan önce gönderilen raporlar ilk koşullara tabi olmaya devam eder. Sorumlu bildirim süreci, güvenlik açıklarına ilişkin iyi niyetli raporlar için uygun özel kanallar üzerinden açık kalır. Ayrıntılar için [ZCG'ün kapanış duyurusuna](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) bakın.
 
 ## Son Güvenlik Güncellemeleri (2026)
 

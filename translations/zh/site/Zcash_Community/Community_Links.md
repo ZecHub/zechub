@@ -65,7 +65,7 @@ Zcash 在 X 上拥有活跃的全球影响力。值得关注的主要账号：
 - [Zcash Arabia](https://x.com/ZcashArabia) - 阿拉伯语社区
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - 尼日利亚社区
 - [ruZcash](https://x.com/ruZCASH) - 俄语 Zcash 社区
-- [Zcash Korea](https://x.com/zcash_korea) - 韩国社区
+- [Zcash Korea](https://x.com/zcashkorea) - 韩国社区
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - 南非和东非
 - [genzcash](https://x.com/genzcash) - 面向青年的 Zcash 社区
 

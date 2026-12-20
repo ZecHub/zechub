@@ -58,7 +58,11 @@ Fún àpẹẹrẹ, ronú nípa ìpolówó NFT kan lórí Solana; gbogbo ènìy�
 ***
 
 
+<<<<<<< Updated upstream
+**[Iron Fish Nẹ́tíwọ́ọ̀kì](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish ń ṣàmìpamọ́ gbogbo Ìṣípò Owó, ó sì ń dáàbò bo ìsọfúnni ohun-ìní rẹ tó ní ìfọ̀kànbalẹ̀ kúrò ní ojú gbogbo ènìyàn. Pẹ̀lú àwọn viewing key tó ń jẹ́ kí o wò nìkan, o ṣì ń ṣiṣẹ́ ní ìbámu pẹ̀lú òfin, o sì ń ṣàkóso. Iron Fish jẹ́ blockchain Aláìní Olùṣàkóso Àárín Layer 1, tó dá lórí proof-of-work (PoW), tó ń kọjú ìjà sí ìdènà, tó sì ṣí sí gbogbo ènìyàn. A ṣe é láti pèsè ìdánilójú Àṣírí tó lágbára fún gbogbo Ìṣípò Owó - **Asset Swap**: Bẹ́ẹ̀ni - [Ìwé Àlàyé](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+=======
 **[Iron Fish Nẹ́tíwọ́ọ̀kì](https://ironfish.network/)**: Iron Fish ń ṣàmìpamọ́ gbogbo Ìṣípò Owó, ó sì ń fi ìsọfúnni ohun-ìní rẹ tó ní ìfọ̀kànbalẹ̀ pamọ́ fún àwọn ènìyàn. Pẹ̀lú àwọn viewing key tó ń jẹ́ kí o wo nìkan, o ṣì ń ṣiṣẹ́ ní ìbámu pẹ̀lú òfin, o sì ń ṣàkóso. Iron Fish jẹ́ blockchain aláìní Olùṣàkóso Àárín Layer 1, tó dá lórí proof-of-work (PoW), tó ń kọjú ìjà sí ìdènà, tó sì ṣí sí gbogbo ènìyàn. A ṣe é láti pèsè ìdánilójú Àṣírí tó lágbára fún gbogbo Ìṣípò Owó - **Asset Swap**: Bẹ́ẹ̀ni - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+>>>>>>> Stashed changes
 ***
 
 

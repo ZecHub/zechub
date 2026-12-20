@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Ιστότοπος: https://swap.shieldz.cash/swap/btc-to-zec
+- Περιγραφή: Τα cross-chain swaps προς και από το ZEC είναι custodial. Κάθε προσφορά ανταγωνίζεται τα NEAR Intents και Maya Protocol και εμφανίζει κάθε διαδρομή πριν στείλεις. Χωρίς λογαριασμό· τα τέλη 0,15% εμφανίζονται στην προσφορά. Το ZEC παραδίδεται σε διαφανή διεύθυνση (t1, t3 ή tex1), οπότε θωράκισέ το μετά στο δικό σου πορτοφόλι.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Ιστότοπος: https://unpair.xyz
 - Περιγραφή: Κάνε swap οποιουδήποτε asset με άλλο μέσω του θωρακισμένου pool του Zcash. Επίλεξε ποιος κρατά το ZEC μεταξύ των δύο hops: ένα πορτοφόλι μίας χρήσης στο πρόγραμμα περιήγησής σου, ο διακομιστής του Unpair ή το δικό σου πορτοφόλι Zcash. Χωρίς λογαριασμό. Ανοιχτού κώδικα.

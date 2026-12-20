@@ -94,6 +94,7 @@
 - **Ξεκίνα με την εφαρμογή που χρησιμοποιείς.** Είναι το κύριο σημείο επικοινωνίας σου. Οι όροι API του 1Click αναφέρουν ότι η Intents Technology δεν έχει άμεση σχέση με χρήστες εφαρμογών που έχουν δημιουργηθεί σε αυτό.
 - **NEAR Intents:** οι όροι και η πολιτική ιδιωτικότητας στο near.com/terms και near.com/privacy, καθώς και οι [όροι API του 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) και ο [κίνδυνος και η συμμόρφωση](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Παρακολούθηση και υποστήριξη:** αναζήτησε ένα swap στον εξερευνητή [NEAR Intents Explorer](https://explorer.near-intents.org) ή ρώτησε στο [NEAR Intents Telegram](https://t.me/near_intents).
+- **THORChain swaps και καταθέσεις Omni bridge:** Το [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) δέχεται ένα αναγνωριστικό συναλλαγής Zcash ή μια διεύθυνση και δείχνει τι συνέβη. Είναι δωρεάν, δεν απαιτεί κλειδιά και παρέχει μόνο δυνατότητα ανάγνωσης.
 - **Επιστροφές χρημάτων:** ένα αποτυχημένο swap μπορεί να επιστραφεί στη διεύθυνση επιστροφής χρημάτων που έδωσες, όμως οι όροι του near.com αναφέρουν ότι η επιστροφή χρημάτων δεν είναι εγγυημένη. Οι όροι του 1Click αναφέρουν επίσης ότι δεν εξετάζονται αιτήματα ανάκτησης για λάθη χρηστών κάτω από USD 300.
 
 Τώρα, ας εξερευνήσουμε μερικά από τα προσβάσιμα μη custodial ανταλλακτήρια που διευκολύνουν τις συναλλαγές Zcash. Η χρήση αυτών των πλατφορμών θα σου προσφέρει έναν βολικό τρόπο να αποκτήσεις περισσότερα νομίσματα Zcash.
@@ -115,13 +116,13 @@
 
 ## Σχετικές σελίδες
 
-- [DEX](/using-zcash/dex): μη custodial ανταλλακτήρια που υποστηρίζουν το ZEC.
-- [Κεντρικοποιημένα swaps](/using-zcash/centralized-swaps): υπηρεσίες άμεσου swap που λειτουργούν χωρίς λογαριασμό ανταλλακτηρίου.
-- [Custodial ανταλλακτήρια](/using-zcash/custodial-exchanges): ανταλλακτήρια που διατηρούν τα κεφάλαιά σου σε έναν λογαριασμό.
-- [Θωρακισμένα pools](/using-zcash/shielded-pools): όπου το ZEC σου γίνεται ιδιωτικό μετά από ένα swap.
-- [Ενοποιημένες διευθύνσεις](/using-zcash/unified-addresses): η διεύθυνση `u1` που δίνουν τα περισσότερα πορτοφόλια για να λαμβάνεις ZEC.
-- [Solana ZEC σε θωρακισμένο](/using-zcash/solana-zec-to-shielded): μεταφορά ZEC από το Solana σε θωρακισμένη διεύθυνση.
-- [Χρήση του ZEC ιδιωτικά](/guides/using-zec-privately): τι να κάνεις με το ZEC σου μόλις φτάσει.
-- [Ποιος μπορεί να δει την πληρωμή Zcash σου](/start-here/who-can-see-your-zcash-payment): τι παραμένει ορατό σε κάθε πλευρά μιας πληρωμής.
+- [DEX](/using-zcash/dex): αποκεντρωμένα ανταλλακτήρια που υποστηρίζουν το ZEC.
+- [Κεντρικοποιημένα swap](/using-zcash/centralized-swaps): υπηρεσίες άμεσου swap που λειτουργούν χωρίς λογαριασμό ανταλλακτηρίου.
+- [Custodial ανταλλακτήρια](/using-zcash/custodial-exchanges): ανταλλακτήρια που κρατούν τα κεφάλαιά σου σε λογαριασμό.
+- [Θωρακισμένα pools](/using-zcash/shielded-pools): όπου το ZEC σου γίνεται ιδιωτικό μετά από swap.
+- [Ενοποιημένες διευθύνσεις](/using-zcash/unified-addresses): η `u1` διεύθυνση που σου δίνουν τα περισσότερα πορτοφόλια για να λαμβάνεις ZEC.
+- [Solana ZEC σε θωρακισμένη μορφή](/using-zcash/solana-zec-to-shielded): μεταφορά ZEC από το Solana σε θωρακισμένη διεύθυνση.
+- [Χρήση του ZEC με ιδιωτικότητα](/guides/using-zec-privately): τι να κάνεις με το ZEC σου μόλις φτάσει.
+- [Ποιος μπορεί να δει την Zcash Payment σου](/start-here/who-can-see-your-zcash-payment): τι παραμένει ορατό σε κάθε πλευρά μιας πληρωμής.
 
 **Τελευταία ενημέρωση:** Οκτώβριος 2026

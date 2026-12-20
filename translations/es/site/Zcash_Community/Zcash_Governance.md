@@ -1,136 +1,135 @@
-# Zcash Descripción general de financiación [Funding] y gobernanza [Governance]
+# Zcash Resumen de financiación y gobernanza
 
-El modelo de financiación on-chain de Zcash, la mecánica de recompensas de bloque y las funciones de las principales organizaciones
+El modelo de financiación on-chain de Zcash, la mecánica de las recompensas por bloque y las funciones de las principales organizaciones
 
-## 1. Cómo funcionan las recompensas de bloque de Zcash
+## 1. Cómo funcionan las recompensas por bloque de Zcash
 
-Zcash es una criptomoneda de prueba de trabajo [Proof-of-Work]. Cada bloque minado distribuye su **subsidio de bloque** (los ZEC recién creados) más las tarifas de transacción según un conjunto fijo de reglas de protocolo establecido por las actualizaciones de red.
+Zcash es una criptomoneda de prueba de trabajo. Cada bloque minado distribuye su **subsidio por bloque** (los ZEC recién creados) más las comisiones por transacción, de acuerdo con un conjunto fijo de reglas del protocolo establecido mediante actualizaciones de red.
 
-- **Modelo actual (NU6.1 / desde el 24 de noviembre de 2025)**  
-  La distribución es:
+### Modelo actual (desde NU8, 17 de diciembre de 2026, bloque 3.685.000)
 
-| Destinatario                    | Porcentaje | Qué financia / estado                                      |
-|--------------------------------|------------|-------------------------------------------------------------|
-| Mineros                         | 80%        | Recompensa directa de bloque para los mineros               |
-| Zcash Community Grants (ZCG)   | 8%         | Subvenciones comunitarias (continúa hasta ~2028)            |
-| Fondo controlado por los poseedores de monedas (Coinholder-Controlled Fund)     | 12%        | Financiado inicialmente con el antiguo lockbox; los poseedores de monedas votan las subvenciones ([ZIP 1016](https://zips.z.cash/zip-1016)) |
+Los nuevos ZEC de cada bloque se dividen así:
 
-- **Fondo histórico de desarrollo anterior a NU6 (2020-noviembre de 2024)**  
-  El 20% de cada subsidio de bloque iba directamente a organizaciones de desarrollo:
+| Destinatario | Porcentaje | Qué financia |
+|--|--|--|
+| Mineros | 80% | Recompensa directa del bloque para los mineros |
+| Fondo de reserva para desarrollo futuro y defensa legal | 8% | Se acumula para desarrollo futuro y defensa legal. Todavía no se ha definido un mecanismo de desembolso ([ZIP 1018](https://zips.z.cash/zip-1018)). |
+| Fondo controlado por los titulares | 12% | Subvenciones para el ecosistema, conforme a las reglas de ZIP 1016. Continúa hasta el tercer halving. |
 
-  - 7% -> Electric Coin Company (ECC) / Proyecto Bootstrap  
-  - 5% -> Zcash Foundation (ZF)  
-  - 8% -> Zcash Community Grants (ZCG)
+**Antes de NU6 (de 2020 a noviembre de 2024):** el 20% del subsidio de cada bloque se destinaba a organizaciones de desarrollo.
 
-Este «fondo de desarrollo» del 20% fue sustituido por el modelo de 8% para ZCG + 12% para Lockbox mediante [ZIP 1015](https://zips.z.cash/zip-1015) (NU6, noviembre de 2024). De noviembre de 2024 a noviembre de 2025, el 12% se acumuló en el Lockbox del Fondo de Desarrollo Diferido (Deferred Dev Fund Lockbox), sin forma de gastarlo.
+- 7% → Electric Coin Company (ECC) / Proyecto Bootstrap
+- 5% → Zcash Foundation (ZF)
+- 8% → Subvenciones principales (ahora Zcash Community Grants)
 
-### Modelo actual: ZIP 1016 - Modelo de financiación comunitaria y de titulares de monedas
-ZIP 1016 (creado en febrero de 2025) se activó en la mainnet mediante [NU6.1](/zcash-tech/nu6-1) en el bloque 3.146.400 el 24 de noviembre de 2025 ([ZIP 255](https://zips.z.cash/zip-0255)). Este:
-- Continúa la asignación del 8% a ZCG.
-- Convirtió el 12% de Lockbox en un «Fondo Controlado por Titulares de Monedas» (financiado con los fondos existentes de Lockbox + el subsidio de bloque continuo del 12%).
-- Se mantiene vigente hasta el tercer halving (el ZIP permite que esa fecha cambie si NU7 modifica la temporización de los bloques).
-- Permite a los titulares de monedas de ZEC votar sobre subvenciones (mayoría simple, mínimo de 420.000 ZEC votados).
-- Exige que las Organizaciones Titulares de Claves (que actualmente incluyen ZF y Shielded Labs, con Bootstrap/ECC referenciadas en contextos de subvenciones) administren los desembolsos mediante multifirma, sujetas a acuerdos legales y decisiones de los titulares de monedas.
-- Mantiene todos los requisitos de ZIP 1015 sobre el uso de Lockbox (financiación de subvenciones para el ecosistema).
+### Evolución del modelo de financiación
 
-Este modelo pasa del control por organizaciones a la gobernanza directa de los titulares de monedas para la asignación del 12%. No altera el proceso de ZIP ni las reglas de marcas comerciales.
+- **NU6 (noviembre de 2024, [ZIP 1015](https://zips.z.cash/zip-1015)):** puso fin al fondo original y creó el flujo del 8% de ZCG y el flujo del 12% destinado a una reserva diferida.
+- **NU6.1 (noviembre de 2025, [ZIP 1016](https://zips.z.cash/zip-1016)):** convirtió el flujo del 12% en el Fondo controlado por los titulares, financiado inicialmente con el contenido de la reserva.
+- **NU7 (noviembre de 2026, [ZIP 214](https://zips.z.cash/zip-0214) rev 3):** trasladó ambas alturas de finalización al bloque 6.132.390 para tener en cuenta los bloques de 25 segundos y actualizó la lista de direcciones de ZCG ([ZIP 2008](https://zips.z.cash/zip-2008)).
+- **NU8 (17 de diciembre de 2026, bloque 3.685.000, [ZIP 1018](https://zips.z.cash/zip-1018)):** puso fin al flujo del 8% de ZCG. Desde esa altura hasta el tercer halving, el mismo 8% se acumula en el Fondo de reserva para desarrollo futuro y defensa legal. También ordena retirar una sola vez 50.000 ZEC de ZCG y transferirlos al Mecanismo de sostenibilidad de la red.
 
-## 2. Las organizaciones principales y sus fuentes de financiación
+El Fondo controlado por los titulares, del 12%, continúa según ZIP 1016 hasta el bloque 6.132.390. Aún no se ha especificado cómo se desembolsará la nueva reserva; consulta [zips.z.cash](https://zips.z.cash) para conocer el estado actual de ZIP 1018.
+
+## 2. Las principales organizaciones y sus fuentes de financiación
 
 **Electric Coin Company (ECC) / Proyecto Bootstrap**  
+![ECC](/content-images/image-2024-02-03-164918723-f59419848a.webp)  
 - Creadores originales de Zcash (2016).  
-- Históricamente recibieron ~7% del fondo de desarrollo hasta noviembre de 2024.  
-- En enero de 2026, el equipo principal de ingeniería y producto renunció a Bootstrap/ECC debido a disputas de gobernanza y formó Zcash Open Development Lab (ZODL).  
-- ECC/Bootstrap ya no recibe financiación directa del protocolo ni emplea al equipo principal de desarrollo. Depende de donaciones, patrocinios y su propia tesorería.  
-- Tiene importancia histórica, pero ya no es la organización activa de desarrollo del protocolo.  
--> Consulte el perfil completo: [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
+- Históricamente recibió alrededor del 7% del fondo de desarrollo hasta noviembre de 2024.  
+- En enero de 2026, el equipo principal renunció y formó ZODL. ECC/Bootstrap ya no recibe financiación del protocolo ni emplea al equipo principal de desarrollo.  
+-> [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company)
 
 **Zcash Open Development Lab (ZODL)**  
-- Formado en enero de 2026 por los desarrolladores originales del protocolo de Zcash (el equipo principal de ingeniería y producto de ECC) después de dejar Bootstrap/ECC.  
-- Recaudó más de 25 millones de dólares en financiación semilla de grandes inversores, incluidos a16z Crypto y Coinbase Ventures.  
-- El equipo, compuesto por los inventores y desarrolladores originales del protocolo Zcash, continúa el desarrollo central del protocolo, las contribuciones a ZIP y las herramientas enfocadas en la privacidad, incluida la billetera móvil Zodl (renombrada desde Zashi).  
-- No recibe financiación directa del protocolo on-chain; opera como un laboratorio independiente respaldado por capital de riesgo y centrado en impulsar la infraestructura de privacidad de Zcash.  
--> Consulte el perfil completo: [ZODL](https://zechub.wiki/zcash-organizations/ZODL)  
--> Sitio oficial: [zodl.com](https://zodl.com/)
-  
+![ZODL](/content-images/198608b2-9059-4cb7-aeb8-9354971376fd-d67c2d46f5.webp)  
+- Fundado en enero de 2026 por el antiguo equipo de ingeniería y producto de ECC.  
+- Recaudó más de 25 millones de dólares de inversores, entre ellos a16z Crypto y Coinbase Ventures.  
+- Continúa el desarrollo del protocolo principal y mantiene la billetera Zodl (antes Zashi). No recibe financiación directa del protocolo on-chain.  
+-> [ZODL](https://zechub.wiki/zcash-organizations/zodl) · [zodl.com](https://zodl.com/)
+
 **Zcash Foundation (ZF)**  
-- Organización sin ánimo de lucro independiente 501(c)(3) centrada en infraestructura, software de nodos, investigación y salud del ecosistema.  
-- Históricamente recibió el 5% del fondo de desarrollo.  
-- Ya no recibe financiación directa del protocolo después de NU6. Depende de donaciones y subvenciones.  
-- Posee la marca comercial Zcash (donada por ECC en 2019) y desempeña un papel central en la gobernanza.  
-- Gestiona el Panel Asesor Comunitario de Zcash (ZCAP) y ayuda a facilitar las encuestas comunitarias.  
-- Actúa como Organización Titular de Claves según el ZIP 1016.  
--> Consulte el perfil completo: [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation)  
--> Sitio oficial: [zfnd.org](https://zfnd.org/)
+![ZF](/content-images/image-2024-02-03-165803028-2532c6c3ac.webp)  
+- Organización sin ánimo de lucro independiente 501(c)(3). Mantiene Zebra y dirige ZCAP.  
+- Históricamente recibió el 5% del fondo de desarrollo. Ya no recibe financiación directa del protocolo desde NU6.  
+- Actúa como organización depositaria de claves según ZIP 1016.  
+-> [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) · [zfnd.org](https://zfnd.org/)
 
 **Zcash Community Grants (ZCG)**  
-- El programa Zcash Community Grants financia equipos y proyectos independientes para realizar importantes desarrollos continuos y otros trabajos por el bien público del ecosistema de Zcash.  
-- Las subvenciones son decididas por un comité elegido por la comunidad.  
-- Continúa recibiendo el 8% completo de las recompensas de bloque (posterior a NU6), administrado a través de Financial Privacy Foundation.  
-- Las subvenciones se otorgan mediante un proceso transparente de solicitud y votación abierto a la comunidad.  
--> Consulte el perfil completo: [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)  
--> Sitio oficial: [zcashcommunitygrants.org/](https://zcashcommunitygrants.org/)
+- Comité elegido por la comunidad que financia equipos y proyectos independientes.  
+- Recibió el flujo del 8% del subsidio por bloque hasta NU8 (17 de diciembre de 2026). Después de NU8, ese flujo termina y el mismo 8% se acumula en el Fondo de reserva para desarrollo futuro y defensa legal, según ZIP 1018.  
+-> [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants)
 
 **Financial Privacy Foundation (FPF)**  
-- Una organización sin ánimo de lucro constituida en las Islas Caimán.  
-- Recibe directamente del protocolo la asignación del 8% del subsidio de bloque (según ZIP 1015) y gestiona toda la administración legal, financiera y operativa del programa Zcash Community Grants.  
-- Proporciona la estructura general y el apoyo administrativo para las operaciones de ZCG, incluidos los desembolsos, contratos y cumplimiento normativo.  
-- ZCG opera como una entidad autónoma elegida por la comunidad bajo el paraguas de FPF.  
--> Consulte el perfil completo: [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)  
--> Sitio oficial: [financialprivacyfoundation.org/](https://www.financialprivacyfoundation.org/)
+- Organización sin ánimo de lucro de las Islas Caimán que administraba el flujo del 8% de ZCG.  
+- Después de NU8, dejó de recibir esa asignación del protocolo.  
+-> [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation)
 
 **Shielded Labs**  
-- Organización independiente de apoyo a Zcash, financiada mediante donaciones y con sede en Suiza.  
-- La primera organización del ecosistema de Zcash que nunca ha recibido financiación directa ni indirecta del Fondo de Desarrollo o de las recompensas de bloque.  
-- Se centra en iniciativas que benefician a los titulares de ZEC y prioriza la voz de los titulares para definir la dirección de Zcash.  
-- Actúa como Organización Titular de Claves según el ZIP 1016 para la administración del Fondo Controlado por Titulares de Monedas.  
-- Contribuye al desarrollo del protocolo, al proceso de ZIP y a la gobernanza (representación como editor de ZIP).  
--> Consulte el perfil completo: [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs)  
--> Sitio oficial: [shieldedlabs.net](https://shieldedlabs.net/)
+- Organización independiente de Suiza, financiada con donaciones. Nunca recibió financiación del Fondo de Desarrollo ni de las recompensas por bloque.  
+- Actúa como organización depositaria de claves según ZIP 1016.  
+-> [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) · [shieldedlabs.net](https://shieldedlabs.net/)
 
-## 3. Gobernanza - Cómo se toman las decisiones
+**Valar Group**  
+![Valar Group](/content-images/valar-group.webp)  
+- Grupo de ingeniería independiente dirigido por Dev Ojha.  
+- Se centra en la gobernanza privada de los titulares (Shielded Vote), el software de nodo completo (Zakura, codirigido con el Proyecto Tachyon), PIR y la escalabilidad del protocolo.  
+- Contribuye de forma importante a la arquitectura de Ironwood y a la verificación formal. No recibe financiación directa del Fondo de Desarrollo.  
+-> [Valar Group](https://zechub.wiki/zcash-organizations/valar-group)
 
-La gobernanza de Zcash es una combinación de «reglas de protocolo on-chain» y «consenso social off-chain»:
+**Proyecto Tachyon**  
+![Project Tachyon](/content-images/project-tachyon.webp)  
+- Iniciativa de escalabilidad y criptografía dirigida por Sean Bowe.  
+- Propone sincronización oblivious y un protocolo blindado rediseñado para lograr un alto rendimiento y ofrecer una vía hacia la privacidad poscuántica. Codirige Zakura con Valar Group.  
+- No es una función implementada ni forma parte de NU7. No recibe financiación directa del Fondo de Desarrollo.  
+-> [Proyecto Tachyon](https://zechub.wiki/zcash-tech/project-tachyon) · [tachyon.z.cash](https://tachyon.z.cash/)
 
-1. **Proceso de ZIP (Propuestas de Mejora de Zcash)**  
+## 3. Gobernanza: cómo se toman las decisiones
+
+La gobernanza de Zcash combina «reglas del protocolo on-chain» y «consenso social off-chain»:
+
+1. **Proceso ZIP (propuestas de mejora Zcash)**  
    - Cualquiera puede presentar una ZIP.  
    - Debate público en foros, Discord, GitHub.  
-   - Los editores actuales de ZIP son Jack Grigg, Daira-Emma Hopwood y Kris Nuttycombe (a título individual); Arya y Marek (Zcash Foundation); Mark Henderson y Sam H. Smith (Shielded Labs); Sean Bowe y Tal Derei (Project Tachyon); y Dev Ojha (Valar Group).
-   - La aprobación de una ZIP no programa automáticamente su inclusión en la siguiente actualización de red. Las ZIPs de consenso requieren un plan de despliegue y una implementación, y sus reglas se activan a la altura de la actualización de red especificada.
+   - Los editores actuales de ZIP son Jack Grigg, Daira-Emma Hopwood y Kris Nuttycombe (a título personal); Arya y Marek (Zcash Foundation); Mark Henderson y Sam H. Smith (Shielded Labs); Sean Bowe y Tal Derei (Proyecto Tachyon); y Dev Ojha (Valar Group).  
+   - La aprobación de ZIP no programa automáticamente su inclusión en la próxima actualización de red. Las ZIP de consenso requieren un plan de implementación y una implementación; sus reglas se activan a la altura especificada para la actualización de red.
 
-2. **Acuerdo de marca comercial (2019-2024)**  
-   - ECC donó la marca comercial Zcash a ZF en 2019.  
-   - El acuerdo originalmente exigía el consentimiento mutuo de ECC y ZF para cualquier actualización de red que creara un nuevo protocolo de consenso.  
-   - En abril de 2024, ECC anunció su intención de terminarlo; la notificación formal de terminación se emitió en agosto de 2024.  
-   - Desde 2025, ZF es el único administrador de la marca comercial Zcash y ha adoptado una nueva política permisiva de marca comercial que refleja la descentralización del ecosistema. La marca comercial ya no funciona como un mecanismo de veto de gobernanza.
+2. **Acuerdo sobre la marca registrada (2019-2024)**  
+   - ECC donó la marca registrada Zcash a ZF en 2019.  
+   - El acuerdo exigía originalmente el consentimiento mutuo de ECC y ZF para cualquier actualización de red que creara un nuevo protocolo de consenso.  
+   - En abril de 2024, ECC anunció su intención de rescindirlo; el aviso formal de rescisión se emitió en agosto de 2024.  
+   - Desde 2025, ZF es la única responsable de la marca registrada Zcash y ha adoptado una nueva política de marcas más permisiva que refleja la descentralización del ecosistema. La marca ya no funciona como mecanismo de veto de gobernanza.
 
-3. **Panel Asesor Comunitario de Zcash (ZCAP)**  
+3. **Panel asesor de la comunidad de Zcash (ZCAP)**  
    - Grupo voluntario de expertos del ecosistema.  
-   - Se utiliza para encuestas comunitarias no vinculantes sobre decisiones importantes.
+   - Se utiliza para sondeos comunitarios no vinculantes sobre decisiones importantes.
 
 4. **Ratificación on-chain**  
-   - Las actualizaciones de red se activan a una altura de bloque predeterminada. Los nodos que ejecutan software compatible aplican las nuevas reglas de consenso a partir de esa altura. Los nodos que no se actualizan pueden seguir una rama de consenso anterior a la actualización, lo que podría provocar una división de la red (chain split).
+   - Las actualizaciones de red se activan a una altura de bloque predeterminada. Los nodos que ejecutan software compatible aplican las nuevas reglas de consenso a partir de esa altura. Los nodos que no se actualizan pueden continuar siguiendo una rama de consenso anterior a la actualización, lo que podría provocar una división de la red.
 
-5. **Lockbox y ZIP 1016**  
-   - Los fondos del 12% de Lockbox se acumularon en el protocolo desde noviembre de 2024 hasta noviembre de 2025.  
-   - NU6.1 los convirtió en el Fondo Controlado por Titulares de Monedas (Coinholder-Controlled Fund), con votación de titulares de monedas y administración multifirma por Organizaciones Titulares de Claves (actualmente se señalan ZF y Shielded Labs).
+### El Fondo controlado por los titulares y la nueva reserva
 
-## 4. Tabla de referencia rápida - Evolución de la financiación
+- El 12% de los nuevos ZEC de cada bloque sigue destinándose al Fondo controlado por los titulares según [ZIP 1016](https://zips.z.cash/zip-1016). Se financió inicialmente con la antigua reserva diferida y estará vigente hasta el tercer halving (bloque 6.132.390).
+- Desde NU8 (bloque 3.685.000), el antiguo flujo del 8% de ZCG se acumula en el Fondo de reserva para desarrollo futuro y defensa legal ([ZIP 1018](https://zips.z.cash/zip-1018)). Todavía no se ha definido un mecanismo de desembolso para esta reserva.
+- El texto de ZIP en zips.z.cash es la fuente de referencia para las reglas actuales.
 
-| Período           | Mineros | ECC/Bootstrap | ZF   | ZCG  | Lockbox | Notas                                      |
-|------------------|--------|---------------|------|------|---------|--------------------------------------------|
-| 2020 - nov. de 2024  | 80%    | 7%            | 5%   | 8%   | -       | Fondo de desarrollo clásico                |
-| Nov. de 2024 - nov. de 2025 | 80% | 0%            | 0%   | 8%   | 12%     | Modelo NU6 + extensión de ZCG                  |
-| Nov. de 2025 - ahora (ZIP 1016) | 80% | 0%   | 0%   | 8%   | 12% (Controlado por titulares de monedas) | NU6.1; hasta el tercer halving; votación de titulares de monedas |
+### Tabla de referencia rápida: evolución de la financiación
+
+| Período | Mineros | ECC/Bootstrap | ZF | ZCG / Reserva | Fondo de titulares | Notas |
+|--|--|--|--|--|--|--|
+| 2020 – nov. 2024 | 80% | 7% | 5% | 8% (Subvenciones principales) | - | Fondo de desarrollo original (ZIP 1014) |
+| Nov. 2024 – nov. 2025 | 80% | 0% | 0% | 8% (ZCG) | 12% (reserva diferida) | NU6, ZIP 1015 |
+| Nov. 2025 – 17 dic. 2026 | 80% | 0% | 0% | 8% (ZCG) | 12% (Fondo controlado por los titulares) | NU6.1, ZIP 1016. NU7 trasladó la altura de finalización a 6.132.390. |
+| 17 dic. 2026 – tercer halving | 80% | 0% | 0% | 8% (Fondo de reserva para desarrollo futuro y defensa legal) | 12% (Fondo controlado por los titulares) | NU8, ZIP 1018. El flujo de ZCG termina; el 8% entra en la nueva reserva. |
 
 ## 5. Recursos relacionados
 
-- Explicación oficial de financiación -> sección de financiación de la red de [z.cash](https://z.cash/network/?funding=#funding)  
-- ZIP 1015 (cambio de financiación de NU6) -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)  
-- ZIP 1016 (modelo de titulares de monedas, activo desde NU6.1) -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)  
-- Propuestas de Mejora de Zcash -> [zips.z.cash](https://zips.z.cash)  
+- Explicación oficial de la financiación -> [Zcash modelo de financiación de NU6.1](https://z.cash/upgrade/nu6-1/)
+- ZIP 1015 (cambio en la financiación de NU6) -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)
+- ZIP 1016 (modelo de titulares, vigente desde NU6.1) -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)
+- ZIP 1018 (cambio en la financiación de NU8) -> [zips.z.cash/zip-1018](https://zips.z.cash/zip-1018)
+- Propuestas de mejora Zcash -> [zips.z.cash](https://zips.z.cash)
 - Portal de Zcash Community Grants -> [zcashcommunitygrants.org](https://zcashcommunitygrants.org)
 
-## 6. Panel de Lockbox
+## 6. Panel de la reserva
 
-El panel de ZecHub muestra la cantidad actual de ZEC en el fondo Lockbox y de titulares de monedas [aquí](https://zechub.wiki/dashboard?tab=lockbox).
+Consulta en ZecHub Dashboard el importe actual de ZEC en la reserva y el fondo de los titulares [aquí](https://zechub.wiki/dashboard?tab=lockbox).

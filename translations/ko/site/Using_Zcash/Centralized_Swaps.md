@@ -150,3 +150,12 @@ ___
 
 - 웹사이트: https://ghostswap.io/zcash-exchange/
 - 설명: BTC, ETH, USDT, XMR을 비롯한 1,600개 이상의 코인으로 ZEC를 스왑하세요. 계정, 이메일 또는 신분증 업로드 없이 스왑을 시작할 수 있으며, 코인은 바로 본인 지갑으로 전송됩니다. Tor onion 미러도 이용할 수 있습니다.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- 웹사이트: https://zcashswap.app/
+- 설명: BTC, ETH, SOL, USDT, USDC, XMR 등 60개 이상의 네트워크에서 600개 이상의 코인을 스왑하여 ZEC로 전환하거나 ZEC에서 전환할 수 있습니다. KYC와 계정이 필요하지 않습니다. 아무 지갑에서나 일회용 입금 주소로 보내면 ZEC가 본인의 투명 주소(t1)로 도착하며, 보통 1~20분이 걸립니다. AI 에이전트는 MCP 서버를 통해 같은 스왑을 실행할 수 있습니다.

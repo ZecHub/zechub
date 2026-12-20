@@ -56,7 +56,7 @@ Curiosamente, el volumen de transacciones blindadas aumentó un 8 % respecto al 
 
 Durante julio de 2025, el volumen medio de tuits que mencionaban a ZEC fue de alrededor de 450 publicaciones al día, con un pico de 1.200 el 22 de julio, la fecha de la mayor transacción de ballena. Las mejoras técnicas y las funcionalidades de privacidad de ZEC generaron un sentimiento positivo, como expresaron cuentas de influencers como @MarcoPoloMaps. Estos datos evidencian que la actividad de las ballenas podría estimular la interacción de la comunidad en línea. 
 
-Las funcionalidades de privacidad y las recientes mejoras técnicas, concretamente la actualización del protocolo Zcash 6.2.0 y el lanzamiento de la billetera Zashi 2.0 (Blog de Zcash Foundation, notas de lanzamiento de Electric Coin Co), generaron un sentimiento positivo en el 55 % de los 13.500 tuits analizados. El 30 % de los tuits fueron neutrales, centrados en noticias o análisis técnico, mientras que el 15 % fueron negativos, vinculados en gran medida al clima regulatorio especulativo, como la propuesta de prohibición de monedas de privacidad de la UE para 2027. 
+Las funcionalidades de privacidad y las recientes mejoras técnicas, concretamente la actualización del protocolo Zcash 6.2.0 y el lanzamiento de la billetera Zashi 2.0 (Blog de Zcash Foundation, notas de lanzamiento de Electric Coin Co.), generaron un sentimiento positivo en el 55 % de los 13.500 tuits analizados. El 30 % de los tuits fueron neutrales, centrados en noticias o análisis técnico, mientras que el 15 % fueron negativos, vinculados en gran medida al clima regulatorio especulativo, como la propuesta de prohibición de monedas de privacidad de la UE para 2027.
 
 Con más de 10.000 seguidores, cuentas como @MarcoPoloMaps contribuyeron con una cuarta parte del volumen total de tuits y, por tanto, fueron importantes para la tendencia. A medida que la actualización 6.2.0 de Zcash y el lanzamiento 2.0 de Zashi atrajeron atención, la discusión sobre estos eventos amplificó la positividad de la comunidad. Los datos on-chain respaldaron el aumento observado en la actividad de los usuarios, con el número de direcciones activas diarias alcanzando un máximo de 3.200; un incremento del 15 % que se alineó estrechamente con los períodos de mayores transacciones de ballenas.
 
@@ -101,6 +101,6 @@ Zcash puede que aún no presuma de una comunidad tan grande como Monero ni de un
 - Messari. (2025). Panel de Messari ZEC. https://messari.io/asset/zcash
 - Shawn; moderador principal del foro comunitario de Zcash. (2025). 
 - Análisis de sentimiento de la plataforma X. (2025, julio). Conjunto de datos interno. 
-- Community Hub de Zcash. (2025). Actualizaciones de la comunidad y estadísticas de participación. https://z.cash
-- Zcash Foundation. (2025). Lanzamiento de la billetera Zashi 2.0. https://zcashfoundation.org/blog/
+- Zcash Community Hub. (2025). Actualizaciones de la comunidad y estadísticas de participación. https://z.cash
+- Zcash Foundation. (2025). Lanzamiento de la billetera Zashi 2.0. https://zfnd.org/blog/
 - ZecHub. (2025).  Gráfico del panel de ZecHub.

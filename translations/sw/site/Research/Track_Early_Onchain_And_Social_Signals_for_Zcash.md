@@ -102,5 +102,5 @@ Zcash huenda haijivunii jumuiya kubwa kama Monero au msingi mpana wa wafanyabias
 - Shawn; Msimamizi mkuu wa Jukwaa la Jumuiya ya Zcash. (2025). 
 - Uchanganuzi wa Hisia wa Jukwaa la X. (2025, Julai). Seti ya data ya ndani. 
 - Kitovu cha Jumuiya ya Zcash. (2025). Taarifa za jumuiya na takwimu za ushiriki. https://z.cash
-- Zcash Foundation. (2025). Kutolewa kwa pochi ya Zashi 2.0. https://zcashfoundation.org/blog/
+- Zcash Foundation. (2025). Kutolewa kwa pochi ya Zashi 2.0. https://zfnd.org/blog/
 - ZecHub. (2025). Chati ya dashibodi ya ZecHub.

@@ -15,7 +15,7 @@ Zcash를 기반으로 개발하는 데 필요한 리소스를 용도별로 모�
 |:--|:--|:--|
 | 풀 노드 | Zebra 또는 Zakura | [The Zebra Book](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | 풀 노드 지갑 | 베타 버전인 Zallet | [The Zallet Book](https://zcash.github.io/zallet/) |
-| 라이트 지갑 서버 | Zaino 또는 lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| 라이트 지갑 서버 | 여러 옵션 | [라이트 지갑 페이지](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | 지갑 라이브러리 | librustzcash 크레이트 | [librustzcash](https://github.com/zcash/librustzcash) |
 | 모바일 | Android 및 iOS SDK | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | 사양 | 프로토콜 사양 및 ZIP | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ zcashd는 노드와 함께 지갑을 제공했습니다. 해당 지갑은 더 �
 
 ## 테스트넷
 
-테스트넷은 TAZ라고 불리는 가치 없는 코인을 사용하는 별도의 체인입니다. Zebra와 Zakura 모두 테스트넷에 연결해 실행할 수 있으며, [테스트넷 가이드](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html)에서 노드 설정 방법을 확인할 수 있습니다.
+테스트넷은 TAZ라고 불리는 가치 없는 코인을 사용하는 별도의 체인입니다. Zebra와 Zakura 모두 테스트넷에 연결해 실행할 수 있으며, [테스트넷 가이드](https://zechub.wiki/using-zcash/testnet)에서 노드 설정 방법을 확인할 수 있습니다.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/)은 정상적으로 작동하는 테스트넷 블록 탐색기이며, 메인넷 대응 서비스는 [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/)입니다.
+[testnet.zecblock.com](https://testnet.zecblock.com/)은 ZecBlock(이전 이름은 CipherScan)에서 제공하는 정상 작동하는 테스트넷 블록 탐색기이며, 메인넷 대응 서비스는 [zecblock.com](https://zecblock.com/)입니다. 테스트넷 [REST API](https://api.testnet.cipherscan.app/api/blocks)와 lightwalletd 엔드포인트(`lightwalletd.testnet.cipherscan.app:443`)는 [ZecBlock README](https://github.com/Kenbak/zecblock#testnet)에 나와 있습니다.
 
-TAZ를 얻는 일은 까다롭습니다. 이전 문서에 링크된 파우셋이 더 이상 응답하지 않기 때문입니다. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz)는 커뮤니티가 운영하는 파우셋으로, “자체 노드, 지갑, 채굴자를 운영”하고 “거래정보 보호 z2z 소액 지급”을 제공하며, “캡차 서비스 업체 대신 브라우저 작업 증명으로 요청을 제한”합니다. MIT 라이선스에 따라 오픈 소스로 제공됩니다. 사용할 수 없다면 Zcash R&D Discord에서 문의하세요. Zcash 문서에서도 그렇게 안내합니다.
-
-## 일반 문서
-
-[Zcash 문서](https://zcash.readthedocs.io/en/latest/)는 여전히 프로토콜 개념, 통합, 채굴을 아우르는 가장 폭넓은 단일 자료입니다. 다만 주의해서 읽어야 합니다. zcashd를 기준으로 버전이 관리되므로, 일부 내용은 더 이상 실행되지 않는 노드를 설명하는 반면 프로토콜과 라이트 클라이언트 관련 부분은 여전히 유용합니다. 그 안에 있는 [The Zcash Wallet App Threat Model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html)은 사용자 프라이버시와 관련된 것을 설계하기 전에 읽어 볼 만합니다.
-
-블록체인 전반을 처음 접한다면, 공통 기반 지식을 익히기 위해 보통 [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook)을 권합니다. 전체 내용을 무료로 읽을 수 있습니다. 다만 거래정보 보호 거래는 다루지 않습니다.
+TAZ를 얻는 방법은 파우셋 페이지를 참조하세요. [여기](https://zechub.wiki/using-zcash/faucets)
 
 ## 개발자들이 언급한 기타 도구
 
 [Arti](https://docs.rs/arti/latest/arti/)는 Tor의 Rust 구현으로, zcash_client_backend가 지갑 트래픽을 라우팅하는 데 사용합니다. 직접 실행하는 노드에 연결할 때는 [Tailscale](https://github.com/tailscale/tailscale)도 언급됩니다. [warp2](https://github.com/hhanh00/warp2)는 Hanh가 만든 빠른 동기화 구현이지만, 2023년 이후 업데이트되지 않았습니다.
 
 AI 코딩 에이전트로 구축한다면, [Zcash 에이전트 스킬(Agent Skills)](/guides/zcash-agent-skills)에는 Zcash Labs' zcash-skills가 포함되어 있습니다: 에이전트가 코드를 작성하기 전에 읽는 현재 스택(Zakura, Ironwood, 라이트 클라이언트(light clients), zcash.js)에 관한 노트입니다. 검증된 날짜를 네트워크 업그레이드 페이지와 대조해 확인하십시오.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors)에는 파서가 잘못 처리하는 유효하지 않은 입력을 포함해 320개의 TEX 주소 테스트 벡터와 참조 코덱(MIT)이 ZIP 있습니다.
 
 ## 커뮤니티 및 행사
 
@@ -106,4 +102,4 @@ AI 코딩 에이전트로 구축한다면, [Zcash 에이전트 스킬(Agent Skil
 
 추가할 리소스가 있거나 이 페이지의 정보가 오래되었다면 이슈 또는 풀 리퀘스트를 열어 주세요. 팀에 항상 모든 내용을 최신 상태로 유지할 여력이 있는 것은 아니므로, 겪으신 문제를 알려 주시면 가이드의 개선 방향을 정하는 데 도움이 됩니다.
 
-**마지막 업데이트:** 2026년 8월
+**마지막 업데이트:** 2026년 12월

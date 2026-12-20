@@ -94,6 +94,7 @@ Os termos mudam, então leia as versões atuais antes de uma conversão de valor
 - **Comece pelo aplicativo que você usa.** Ele é o seu principal ponto de contato. Os termos da API do 1Click dizem que a Intents Technology não tem relação direta com os usuários dos aplicativos construídos sobre ela.
 - **NEAR Intents:** os termos e a política de privacidade em near.com/terms e near.com/privacy, além dos [termos da API do 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) e de [risco e conformidade](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Rastreamento e suporte:** consulte uma conversão no [NEAR Intents Explorer](https://explorer.near-intents.org) ou pergunte no [NEAR Intents Telegram](https://t.me/near_intents).
+- **THORChain conversões e depósitos na ponte Omni:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) recebe um ID de transação Zcash ou endereço e mostra o que aconteceu com ele. É gratuito, não exige chave e permite apenas leitura.
 - **Reembolsos:** uma conversão que falhar pode ser devolvida ao endereço de reembolso que você informou, mas os termos de near.com dizem que o reembolso não é garantido. Os termos do 1Click também dizem que pedidos de recuperação por erros do usuário abaixo de USD 300 não são considerados.
 
 Agora, vamos explorar algumas das corretoras não custodiantes acessíveis que facilitam a negociação de Zcash. Usar essas plataformas oferece a você uma forma prática de adquirir mais moedas Zcash.
@@ -120,8 +121,8 @@ Como em qualquer decisão financeira, os traders devem avaliar com cuidado suas 
 - [Corretoras custodiantes](/using-zcash/custodial-exchanges): corretoras que guardam seus fundos em uma conta.
 - [Pools blindados](/using-zcash/shielded-pools): onde o seu ZEC se torna privado após uma conversão.
 - [Endereços unificados](/using-zcash/unified-addresses): o endereço `u1` que a maioria das carteiras fornece para você receber ZEC.
-- [Solana ZEC para blindado](/using-zcash/solana-zec-to-shielded): como mover ZEC de Solana para um endereço blindado.
-- [Usando o ZEC de forma privada](/guides/using-zec-privately): o que fazer com o seu ZEC quando ele chegar.
-- [Quem pode ver o seu pagamento em Zcash](/start-here/who-can-see-your-zcash-payment): o que continua visível em cada lado de um pagamento.
+- [Solana ZEC para blindado](/using-zcash/solana-zec-to-shielded): mover ZEC de Solana para um endereço blindado.
+- [Usando ZEC de forma privada](/guides/using-zec-privately): o que fazer com o seu ZEC quando ele chegar.
+- [Quem pode ver seu Zcash Payment](/start-here/who-can-see-your-zcash-payment): o que continua visível em cada lado de um pagamento.
 
 **Última atualização:** outubro de 2026
