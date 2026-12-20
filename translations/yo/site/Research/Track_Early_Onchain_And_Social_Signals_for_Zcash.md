@@ -58,7 +58,7 @@ During July 2025, the average Tweet Volume mentioning ZEC was around 450 posts a
 
 The privacy features and recent technical upgrades, namely the Zcash 6.2.0 protocol upgrade and Zashi 2.0 wallet release (Zcash Foundation Blog, Electric Coin Co. Release Notes), brought a positive sentiment to 55% of the 13,500 tweets analyzed. 30% of the tweets were neutral, focusing on either news or tech analysis, while 15% were negative, tethered largely to the speculative regulatory climate like the proposed privacy coin ban by the EU for 2027. 
 
-Pẹlu diẹ ẹ sii ju awọn ọmọlẹyin 10,000, awọn iroyin bii @MarcoPoloMaps ṣe alabapin mẹẹdogun ti iwọn didun tweet lapapọ, ati nitorinaa, ṣe pataki si aṣa naa. Bi igbesoke 6.2.0 ti Zcash ati igbasilẹ Zashi 2.0 ṣe ifojusi, ijiroro wọn ni ayika awọn iṣẹlẹ wọnyi pọ si ipo rere ti agbegbe.
+Pẹlu diẹ ẹ sii ju awọn ọmọlẹyin 10,000, awọn iroyin bii @MarcoPoloMaps ṣe alabapin mẹẹdogun ti iwọn didun tweet lapapọ, ati nitorinaa, ṣe pataki si aṣa naa. Bi igbesoke 6.2.0 ti Zcash ati igbasilẹ Zashi 2.0 ṣe ifojusi, ijiroro wọn ni ayika awọn iṣẹlẹ wọnyi pọ si ipo rere ti agbegbe. On-chain dàtà fihàn ìfòpóso pọ̀: iye àdírẹ́sì tí ó ń lo ojoojúmọ́ góòkè dé 3,200; ìdíwọ̀n 15% tí ó bá a mu pẹ̀lú àwọn ìgbà tí owó ẹ̀rọ ja ànjẹ.
 
 Other platforms like Discord, Reddit, and the Zcash Community Hub were observed to get a sense of user sentiment and how active people were. How merchants are adopting ZEC were checked out , especially with its use in payment solutions like Brave Wallet and Zashi. On top of that, the project's development progress through GitHub contributions and the recent upgrades to the network, including the Zcash v6.2.0 release was monitored. 
 
