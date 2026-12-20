@@ -94,9 +94,9 @@ ___
 
 - Website: [Gemini](https://gemini.com)
 - Pairs: ALL/ZEC
-- Supports: Transparent | Shielded and unified withdrawals, Orchard since November 2025
+- Supports: Transparent | Shielded deposits to a Gemini-issued Unified Address (since November 2026) | Shielded and unified withdrawals
 - Deposit Time: 10 minutes
-- Ironwood: Shielded withdrawals supported, pool not stated
+- Ironwood: Supported for shielded deposits and withdrawals
 ___
 
 ### [HTX](https://www.htx.com)
