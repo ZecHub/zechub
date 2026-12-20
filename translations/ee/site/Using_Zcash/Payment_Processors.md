@@ -2,177 +2,177 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Payment Ɖɔɖoɖoŋlɔwo
+# Zcash Payment Ɖɔɖoɖoŋlɔlaawo
 
-Mɔ 8 siwo dzi wòate ŋu axɔ ZEC abe asitsala ene, woƒo wo ɖe ɖokuiwo ŋu. Míekpɔ wo ɖe sia ɖe le wɔnɔla la ƒe ɖɔɖɔwo kple API ŋu le **2026 ƒe Dzove 29**. Nudzɔdzɔ ƒe ɣaɣla ƒe kpekpeɖeŋu trɔna zi geɖe, eyata kpɔe le wɔnɔla la ƒe ɖɔɖɔwo dzi hafi nàtsɔe akpe ɖe wò dɔ ŋu.
+Mɔ 8 siwo dzi amedzraláwo ate ŋu axɔ ZEC, woato wo dome. Womlé eme ɖe ame siwo na wo la ƒe ŋɔŋlɔdzɔgbawo kple API me le **2026 ƒe Dzove 29**. Gakɔwo ƒe ɣaɣla kpekpeɖeŋu trɔna zi geɖe, eye nàkpɔe ɖa le amedzralá la ƒe ŋɔŋlɔdzɔgbawo dzi hafi nàkpe ɖe eŋu.
 
-## Nukae wòana wò tia
+## Afikae nàtia
 
-Ne wòdi ɣaɣla kple ɖuɖuɖoƒe si sɔ gbɔ wu la, zã **BTCPay Server**, **CipherPay** si wòŋlɔ ɖe wò ŋutɔ ƒe server dzi, alo **Zcash Payment Service** ne wòate ŋu atsɔ kɔd aɖe akpe ɖe wò websaet ŋu. Wo katã ƒe nuwo ɣaɣla, wo ƒe kɔd le dɔme, eye womeɖoa ga ɖe wò ŋu o.
+Ne ɣaɣla kple ŋusẽ le asi na wò la, zã **BTCPay Server**, **CipherPay** si wò ŋutɔ ɖo ɖe wò asime, alo **Zcash Payment Service** ne àte ŋu atsɔ kɔda sue akpe ɖe wò wɛbsaitia ŋu. Wo katã ɣaɣla, womɔ ɖe asi na ameawo, eye womlé ga ɖe wò ta o.
 
-Ne wòdi be nàxɔ fexexe le asitsatsaƒe me, ke menye online o la, zã **Flexa**.
+Ne wòle fexexe le atikeƒe me, ke menye online o la, zã **Flexa**.
 
-Ne wòdi gateway si wòƒo ɖe anyigba dzi, eye transparent fexexe sɔ na wò la, zã **NOWPayments**. **Plisio** ɖe fexexe nu (kpɔ ɣeyiɣi kple nyawo le eƒe nyatakakadzraɖoƒe si le ete la), eye ma ke meɖo eƒe ŋkɔ o fifia.
+Ne gateway si wotsɔ ɖo ɖe ame bubu ƒe teƒe, eye fexexe siwo nuwo ƒe ʋuʋuɖi mewɔa vi o la, zã **NOWPayments**. **Plisio** ɖe fexexe nu ɖa (kpɔ ŋkɔɖoɖo si le eƒe nyatakaka me le esi dzi), eye ta la, mètsia eŋu azã fifia o.
 
-Nyateƒe aɖe si wòle be nàɖo ŋku edzi: ɖɔɖoŋlɔ siwo wɔa transparent fexexe ko la, wotsɔa fexexe ƒe ga dometɔwo kple gaɖoƒewo ɖe gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi. Eye ne gateway si wòƒo ɖe anyigba dzi la menye asikplɔ-dzralá o la, wòna wò nukpɔsafui, eya ta dɔwɔƒe la kpɔa wò fexexewo, gake mate ŋu azã wo o. Wò ŋutɔ nàɖo dɔwɔƒe la ɖe wò ŋutɔ ƒe server dzi koe ate ŋu ade asi le esia ŋu.
+Nyateƒe ɖeka si wòle be nàgblɔ ake: fexexe ƒe ɖoɖoɖo siwo ɖea nuwo ƒe ʋuʋuɖi ko la, wogblɔ fexexe ɖesiaɖe ƒe ga xexlẽme kple gaɖoƒe ƒe dzesi ɖe ga ƒuƒoƒo ƒe ɖoɖonu dzi. Eye ne wòzã gateway si ɖo ɖe ame bubu ƒe teƒe, ke menye asikplɔ-dzralá o la, èna wò nukpɔsafui na ame si le edzi ŋu, ale be dɔwɔla la ate ŋu akpɔ wò fexexe gɔ̃ hã ne mate ŋu atsɔe awɔ dɔ o. Wò ŋutɔ ɖoɖo ɖe asi me koe ate ŋu aɖe wò ɖa le esia me.
 
-**ZGo ƒe dɔwɔwɔ ŋuti nyatakakadzraɖo, 2026 ƒe Dzove 29.** ZGo backend si le api.zgo.cash la trɔ HTTP 503 le endpoint ɖe sia ɖe dzi esi míekpɔ nyatakakawo le gbe sia me. Womeɖe dɔwɔƒe la ɖi o, eye eƒe amedɔwɔla wɔ dɔ le dukɔa me le ɣleti sia me, gake kpɔe be dɔwɔƒe la le dɔ wɔm hafi nàɖo ŋu.
+**ZGo ƒe dɔwɔwɔ ŋkuɖoɖo, 2026 ƒe Dzove 29.** ZGo backend si le api.zgo.cash la ɖo HTTP 503 ɖe endpoint ɖesiaɖe dzi esi wole axa sia me ŋku ɖom. Dɔa medzɔ ɖe eme o, eye eƒe dɔwɔla kpɔa dɔ wɔwɔ le ha me le ɣleti sia me, gake kpɔe ɖa be dɔa le edzi hafi nàɖo ŋu ɖe eŋu.
 
-## Tsɔ tiaɖoɖoawo ƒo ɖe ɖokuiwo ŋu
+## Tsɔ Ɖoɖoawo Sɔ
 
-[[processors:W3sibmFtZSI6IkNpcGhlclBheSIsImhyZWYiOiJodHRwczovL3d3dy5jaXBoZXJwYXkuYXBwIiwiYW5jaG9yIjoiY2lwaGVycGF5Iiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0HVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBPcmNoYXJkIHZpYSBVbmlmaWVkIEFkZHJlc3NlcyJdLFsiU2VsZi1ob3N0IiwiWWVzLCBvcGVuIHNvdXJjZSJdLFsiTWVyY2hhbnQgZmVlIiwiMSUgcGVyIHBheW1lbnQsIGZyZWUgaWYgc2VsZi1ob3N0ZWQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBLWUMsIHJlZ2lvbnMgbm90IHN0YXRlZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9jaXBoZXJwYXktbWFyay5wbmciLCJpbml0aWFsIjoiQyJ9LHsibmFtZSI6IkJUQ1BheSBTZXJ2ZXIiLCJocmVmIjoiaHR0cHM6Ly9naXRodWIuY29tL2J0Y3BheS16Y2FzaC9idGNwYXlzZXJ2ZXItemNhc2gtcGx1Z2luIiwiYW5jaG9yIjoiYnRjcGF5LXNlcnZlciIsInN0YXR1cyI6InNoaWVsZGVkIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCwgdmlldyBrZXkgb25seSJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBzaGllbGRlZCBvbmx5IChTYXBsaW5nLCBPcmNoYXJkLCBVQSkiXSxbIlNlbGYtaG9zdCIsIlllcywgb3BlbiBzb3VyY2UiXSxbIk1lcmNoYW50IGZlZSIsIk5vbmUsIHlvdSBwYXkgbmV0d29yayBmZWVzIG9ubHkiXSxbIlJlZ2lvbnMgLyBLWUMiLCJHbG9iYWwsIG5vIEtZQyJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9idGNwYXktbWFyay5wbmciLCJpbml0aWFsIjoiQiJ9LHsibmFtZSI6IlpjYXNoIFBheW1lbnQgU2VydmljZSIsImhyZWYiOiJodHRwczovL2dpdGh1Yi5jb20vbmVyZGNhc2gvemNhc2gtcGF5bWVudC1zZXJ2aWNlIiwiYW5jaG9yIjoiemNhc2gtcGF5bWVudC1zZXJ2aWNlIiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsLCBpbmNvbWluZyB2aWV3IGtleSBvbmx5Il0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIHNoaWVsZGVkIG9ubHkgKFNhcGxpbmcgYW5kIE9yY2hhcmQpIl0sWyJTZWxmLWhvc3QiLCJZZXMsIHNlbGYtaG9zdGVkIG9ubHksIG9wZW4gc291cmNlIl0sWyJNZXJjaGFudCBmZWUiLCJOb25lLCB5b3UgcGF5IG5ldHdvcmsgZmVlcyBvbmx5Il0sWyJSZWdpb25zIC8gS1lDIiwiTm8gYWNjb3VudCwgbm8gS1lDIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMTEtMDEiLCJsb2dvIjoiIiwiaW5pdGlhbCI6Iloi fSx7Im5hbWUiOiJaR28iLCJocmVmIjoiaHR0cHM6Ly96Z28uY2FzaC8iLCJhbmNob3IiOiJ6Z28iLCJzdGF0dXMiOiJzaGllbGRlZCIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgWkVDIiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwiXSxbIlNoaWVsZGVkIFpFQyIsIlllcywgU2FwbGluZyBhbmQgT3JjaGFyZCJdLFsiU2VsZi1ob3N0IiwiTm8sIGhvc3RlZCBzZXJ2aWNlIl0sWyJNZXJjaGFudCBmZWUiLCJQcmVwYWlkIHNlc3Npb24sIHByaWNlIG5vdCBwdWJsaXNoZWQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBLWUMgc3RhdGVkLCByZWdpb25zIG5vdCBzdGF0ZWQiXV0sInZlcmlmaWVkIjoiMjAyNi0wNy0yOSIsImxvZ28iOiIvY29udGVudC1pbWFnZXMvemdvLXBycDItNDk3Njc5MDM5Yi53ZWJwIiwiaW5pdGlhbCI6IloifSx7Im5hbWUiOiJG bGV4YSIsImhyZWYiOiJodHRwczovL2ZsZXhhLmNvLyIsImFuY2hvciI6ImZsZXhhIiwic3RhdHVzIjoidW5jbGVhciIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgdW5jbGVhciIsInJvd3MiOltbIkN1c3RvZHkiLCJDdXN0b21lciBzZWxmLWN1c3RvZHksIG1lcmNoYW50IHNldHRsZXMgaW4gZmlhdCJdLFsiU2hpZWxkZWQgWkVDIiwiQ3VzdG9tZXIgc3BlbmRzIHNoaWVsZGVkLCByZWNlaXZpbmcgc2lkZSBub3QgZG9jdW1lbnRlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjElIHBlciBwYXltZW50Il0sWyJSZWdpb25zIC8gS1lDIiwiVVMgYW5kIDM3IFNFUEEgY291bnRyaWVzLCBaRUMgaW4gRVUgdW5jb25maXJtZWQiXV0sInZlcmlmaWVkIjoiMjAyNi0wNy0yOSIsImxvZ28iOiIvY29udGVudC1pbWFnZXMvZmxleGE tbWFyay5wbmciLCJpbml0aWFsIjoiRiJ9LHsibmFtZSI6Ik5PV1BheW1lbnRzIiwiaHJlZiI6Imh0dHBzOi8v bm93cGF5bWVudHMuaW8vc3VwcG9ydGVkLWNvaW5zL3pjYXNoLXBheW1lbnRzIiwiYW5jaG9yIjoibm93cGF5bWVudHMiLCJzdGF0dXMiOiJ0cmFuc3BhcmVudCIsInN0YXR1c0xhYmVsIjoiVHJhbnNwYXJlbnQgb25seSIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsIGJ5IGRlZmF1bHQiXSxbIlNoaWVsZGVkIFpFQyIsIk5vLCB0cmFuc3BhcmVudCBhZGRyZXNzIG9ubHkiXSxbIlNlbGYtaG9zdCIsIk5vIl0sWyJNZXJjaGFudCBmZWUiLCIwLjUlLCBvciAxJSB3aXRoIGNvbnZlcnNpb24iXSxbIlJlZ2lvbnMgLyBLWUMiLCJHbG9iYWwgZXhjZXB0IHdoZXJlIHByb2hpYml0ZWQsIG5vIEtZQyB0byBzdGFydCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6IiIsImluaXRpYWwiOiJOIn0seyJuYW1lIjoiUGxpc2lvIOKAlCBwYXltZW50cyBzdXNwZW5kZWQiLCJocmVmIjoiaHR0cHM6Ly9wbGlzaW8ubmV0LyIsImFuY2hvciI6InBsaXNpbyIsInN0YXR1cyI6InVuY2xlYXIiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIHVuY2xlYXIiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBkZXNwaXRlIG1hcmtldGluZyJdLFsiU2hpZWxkZWQgWkVDIiwiTm90IGRvY3VtZW50ZWQiXSxbIlNlbGYtaG9zdCIsIk5vIl0sWyJNZXJjaGFudCBmZWUiLCIwLjUlIEFQSSwgMS41JSB3aGl0ZSBsYWJlbCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyB0byByZWNlaXZlIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6IlAifSx7Im5hbWUiOiJCaW5hbmNlIFBheSIsImhyZWYiOiJodHRwczovL3BheS5iaW5hbmNlLmNvbS9lbiIsImFuY2hvciI6ImJpbmFuY2UtcGF5Iiwic3RhdHVzIjoidHJhbnNwYXJlbnQiLCJzdGF0dXNMYWJlbCI6IlRyYW5zcGFyZW50IG9ubHkiLCJyb3dzIjpbWyJDdXN0b2R5IiwiQ3VzdG9kaWFsLCBvZmYtY2hhaW4iXSxbIlNoaWVsZGVkIFpFQyIsIk5vLCBzaGllbGRlZCBkZXBvc2l0cyByZWplY3RlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIkZyZWUgd2FsbGV0IHRvIHdhbGxldCwgMC44JSBwYXlvdXRzIl0sWyJSZWdpb25zIC8gS1lDIiwiR2VvLXJlc3RyaWN0ZWQsIFpFQyBkZWxpc3RlZCBpbiBGUiwgRVMsIElULCBQTCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9iaW5hbmNlcGF5LW1hcmsucG5nIiwiaW5pdGlhbCI6IkIifV0=]]
+[[
 
-### Ale si wòaxɔ nɔnɔme dzi
+### Ale si nàxɔ nya le nudzɔdzɔwo ŋu
 
-- **Asikplɔ** nye be ɖɔɖoŋlɔ la le wò ZEC kpɔm loo. Ne menye asikplɔ-dzralá o la, ga la yina gakotoku si wò ŋutɔ le asikplɔm me.
-- **ZEC ɣaɣla** nye be woate ŋu aɖo fexexe ɖe ɣaɣla pool me loo. Ne transparent ko la, ga dometɔ kple gaɖoƒewo le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi.
-- **Wò ŋutɔ nàɖo dɔwɔƒe la ɖe server dzi** nye be wòate ŋu azã software la ŋutɔ, menye dɔwɔƒe aɖe nanye teƒe la o.
-- **Asitsala ƒe adzɔ** meɖea Zcash ƒe network adzɔ si ame aɖe ɖoa le nɔnɔme ɖe sia ɖe me o.
+- **Asikplɔ** nye be dɔwɔla la lé wò ZEC alo mele eƒe asi me o. Ne asikplɔ-dzralá mele eŋu o la, ekema ga la yina gakotoku si wò ŋutɔ ɖuɖua.
+- **ZEC** nye be wò ate ŋu axɔ ga ɖe ɣaɣla gaƒuƒoƒo me. Ne nuwo ƒe ʋuʋuɖi ko la, ekema ga xexlẽme kple gaɖoƒe ƒe dzesiwo le ga ƒuƒoƒo ƒe ɖoɖonu dzi xaa.
+- **Wò ŋutɔ ɖo ɖe asi me** nye be wò ate ŋu aɖo software la ɖe wò ŋutɔ ƒe teƒe, ame aɖeke mele dɔwɔwɔ me le wo dome o.
+- **Amedzralá ƒe adzɔ** meɖea Zcash ƒe adzɔ si ame aɖe ƒoa na ga ƒuƒoƒo ƒe ɖoɖonu me le esia me o.
 
-Ne wɔnɔla aɖe meŋlɔ nu aɖe ɖe nyatakakadzraɖo me o la, ŋkɔa gblɔna be "womeŋlɔe o" alo "womeŋlɔe ɖe dɔme o", eye menye be míebu nɔnɔme aɖe o. Esia menye "ao" gɔme o.
+Ne dɔwɔla la megblɔ nu aɖeke ɖe dzesi aɖe ŋu o la, woŋlɔ be "megblɔ o" alo "meŋlɔ ŋu o" eye womede dzɔdzɔme o. Esia menye "ao" ene o.
 
 ## [CipherPay](https://www.cipherpay.app)
 
-*Xɔ Zcash le miniti ʋɛ aɖewo me, menye asikplɔ-dzralá o, meɖoa nu tso wò tɔxɛawo ŋu o, ame aɖeke mele teƒe la o.*
+*Xɔ Zcash le ɣeyiɣi kpui aɖe me, asikplɔ-dzralá o, ga xɔlawo ƒe nyatakaka aɖeke mele o, ame aɖeke mele wo dome o.*
 
-Nàna CipherPay nukpɔsafui si wòate ŋu akpɔ nu ko, eya ta fexexe yi ɖe wò ŋutɔ ƒe gakotoku me, eye wòmeɖoa ga aɖeke ɖe asi o. Etsɔa gaɖoƒe yeye zã le invoice ɖe sia ɖe me.
+Èna CipherPay nukpɔsafui si wòate ŋu akpɔ nu ko, ale be fexexeawo yina ɖe wò ŋutɔ ƒe gakotoku me eye egaméa ga ɖe asi o. Etsɔ gaɖoƒe ƒe dzesi yeye zãna invoisi ɖesiaɖe.
 
-Orchard ko. Sapling kple transparent kpekpeɖeŋu mele eme o, togbɔ be repository README la yɔna Sapling.
+Orchard ko. Sapling alo nuwo ƒe ʋuʋuɖi ƒe kpekpeɖeŋu mele eme o, togbɔ be repository ƒe README ŋɔŋlɔ la yɔ Sapling hã.
 
-Fexexe ɖe sia ɖe ƒe adzɔe nye 1%, eye wòmeɖoa ga aɖeke o ne wò ŋutɔ nàɖo dɔwɔƒe la ɖe server dzi. Nu blibo la le dɔme, abe Rust binary kple SQLite alo abe Docker image ene. KYC mele eme o, eye asitsalaawo mele be woaxɔ account o.
+Eƒe adzɔ nye 1% le fexexe ɖesiaɖe ŋu, eye ne wò ŋutɔ ɖo ɖe asi me la, adzɔ aɖeke mele o. Woɖo eƒe nuwo katã ɖe asi na ameawo, eye wòate ŋu azãe abe Rust binary kple SQLite ene alo abe Docker dzesi ene. KYC mele o, eye ga xɔlawo mehiã account o.
 
-Kpekpeɖeŋuawo wɔ ɖe Shopify, WooCommerce, REST API, checkout si woɖo ɖe server dzi, fexexe ƒe linkwo, kple QR si woate ŋu azã le nudzraɖoƒe me.
+Wòate ŋu akpe ɖe wo ŋu kple Shopify, WooCommerce, REST API, checkout si wotsɔ ɖo ɖe ame bubu ƒe teƒe, fexexe ƒe kadodo, kple QR si azã le teƒe dzi.
 
-Nu eve si wòle be nàbu. Dɔwɔƒe la dze egɔme le 2026 ƒe Dzome, eye womeɖe eƒe security audit aɖe ɖe go o. Eye ne èzã hosted tier la, wɔnɔla la le wò nukpɔsafui si asime, eya ta ekpɔa wò fexexe. Ne èɖo dɔwɔƒe la ɖe wò ŋutɔ ƒe server dzi la, esia vɔ̃a. Fexexe ɣaɣlaawo meɖoa nu wu o, eya ta ne wòdi be nàɖe ga la nu, asitsala la ana wò gaɖoƒe.
+Nudzɔdzɔ eve si wòle be nàbu ŋu. Wodze egɔme le 2026 ƒe Dzove me, eye wometsɔ ŋɔŋlɔdzɔgbawo ƒe nyatakaka aɖeke ɖe mɔ̃ nyawo ɖoɖo me o. Eye ne wòzã dɔwɔwɔ ƒe teƒe si wotsɔ ɖo ɖe ame bubu ƒe teƒe la, dɔwɔla la lé wò nukpɔsafui, ale be wòate ŋu akpɔ wò fexexeawo. Ne wò ŋutɔ ɖo ɖe asi me la, èɖea esia ɖa. Fexexe ɣaɣla hã megatrɔa o, eye esi be wòlé gakɔxɔla ƒe gaɖoƒe ƒe dzesi atsɔ ado ga la.
 
-**Wokpɔe mlɔetɔ:** 2026-07-29
+**Wokpɔe mlɔ̃:** 2026-07-29
 
 ## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 
-*BTCPay Server nye fexexe processor si le dɔme, eye wò ŋutɔ nàɖo e ɖe server dzi.*
+*BTCPay Server nye gaƒuƒoƒo ƒe fexexe ɖoɖoŋlɔ software si wotsɔ ɖo ɖe asi me, eye wò ŋutɔ ate ŋu adɔe.*
 
-Ewɔ dɔ geɖe le ga asikplɔ ŋu. Eƒe gakotoku backend la kpɔa nu ko, eye seed alo secret key aɖeke mele asime o, eya ta server la mekpɔ gɔme o hã la, mate ŋu atsɔ wò ga ade asi o.
+Esia nye nu si wòate ŋu axɔ ɖe asikplɔ ŋu la ƒe ŋusẽtɔ. Eƒe gakotoku backend nye si wòate ŋu akpɔ nu ko, eye meɖea seed alo secret key ɖe asi o, ale be server si wotu nu le eme hã mate ŋu atsɔ wò ga awɔ dɔ o.
 
-ɣaɣla ko, si lé Sapling, Orchard kple Unified Addresses. Transparent nɔnɔme aɖeke mele eme o, eya ta mègaɖo ŋu o.
+Sapling, Orchard kple Unified Addresses katã kpe ɖe ɣaɣla me. Nuwo ƒe ʋuʋuɖi ƒe mɔ aɖeke mele o, eye mèɖoa wo ŋu be woaɖo ɖe esi ŋu o.
 
-Ne wòdi be nàɖo e ɖe eme la, hiã be wòaxɔ btcpay-zcash Docker fork si le feat/zec branch la, kple nukpɔsafui si wòtsɔ do le gakotoku aɖe me abe Zkool alo Zingo ene. Le nɔɖeɖe me la, ekpɔa remote lightwalletd, alo wò ŋutɔ àte ŋu aɖo Zebra kple lightwalletd ɖe server dzi.
+Be nàɖo eŋu la, wòhiã btcpay-zcash Docker fork le feat/zec branch dzi, kple nukpɔsafui si woɖe ɖa tso gakotoku aɖe me abe Zkool alo Zingo ene. Le teƒe si woɖo ɖe eme la, etsoa nya kple lightwalletd si le teƒe bubu, alo wò ŋutɔ ate ŋu aɖo Zebra kple lightwalletd.
 
-Nu aɖe si wòle be nànya: plugin la zãa Zcash gakotoku ɖeka na nudzraɖoƒe ɖe sia ɖe le instance ɖeka me, eya ta mègaɖoe ɖe server si asitsala bubuwo hã zãna dzi o. Wole dɔ wɔm be nudzraɖoƒe ɖe sia ɖe na wo gakotoku ŋutɔ.
+Mɔxɔxɔ ɖeka si wòle be nànya ŋu: plugin la zã Zcash gakotoku ɖeka na atikeƒe ɖesiaɖe le instance ɖeka me, ale be mèzãe le server si ame bubuwo hã zã o. Wole dɔ wɔm be woawɔ gakotoku na atikeƒe ɖesiaɖe.
 
-Software la ŋutɔ mehiã adzɔ o. Wò ɖoa Zcash ƒe network adzɔ kple host ƒe ga si wòɖoa.
+Software la ƒe adzɔ mele o. Wòɖea Zcash ƒe adzɔ na ga ƒuƒoƒo ƒe ɖoɖonu kple wò nu si woxɔ na hosting.
 
-**Wokpɔe mlɔetɔ:** 2026-07-29
+**Wokpɔe mlɔ̃:** 2026-07-29
 
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-*Zcash payment processor si wò ŋutɔ nàɖo ɖe server dzi, eye wòate ŋu azãe abe Docker container ene alo atsɔe ade eme abe Rust crate ene, na asitsala siwo wɔa dɔ online.*
+*Zcash payment ƒe dɔwɔwɔ ɖoɖo si wotsɔ ɖo ɖe asi me na online amedzraláwo, eye wozãe abe Docker container ene alo woɖe eme abe Rust crate ene.*
 
-Processor si le dɔme, le kɔd me (MIT), si Andrew Arnott wɔ. Eya ŋutɔ zãe le fexexe ŋutɔ wɔwɔ me le eƒe app.
+Dɔwɔwɔ ɖoɖo si woɖo ɖe asi na ameawo (MIT), Andrew Arnott wɔe, ame si zãnae hã le eƒe app me na fexexe nyateƒetɔwo.
 
-Ekpɔa Incoming Viewing Key (UIVK) ko. Ete ŋu kpɔa fexexe esiwo va, gake mate ŋu atsɔ wo ade asi o, eya ta server la mekpɔ gɔme o hã la, mate ŋu atsɔ wò ga aɖe afii o. Key la le wò ŋutɔ ƒe server dzi, eya ta dɔwɔƒe aɖeke mekpɔa wò fexexe o.
+Elé incoming viewing key ko (UIVK) ɖe asi. Ete ŋu akpɔ fexexeawo wòva, gake mate ŋu atsɔ wo awɔ dɔ o, ale be server si wotu nu le eme hã mate ŋu atsɔ wò ga aɖo teƒe bubu o. Fui la le wò ŋutɔ ƒe server dzi, ale be dɔwɔla aɖeke mekpɔa wò fexexeawo o.
 
-Checkout ɖe sia ɖe xɔa unified address yeye si le Sapling kple Orchard receivers, eye transparent receiver aɖeke mele eme o. Fexexe yina ɖe wò ŋutɔ ƒe gakotoku me.
+Checkout ɖesiaɖe ŋu gaɖoƒe ƒe dzesi yeyea si wɔ Unified Address kple Sapling kple Orchard receivers eye menye nu si ʋu ɖe ameawo ŋkume o. Fexexeawo yina ɖe wò ŋutɔ ƒe gakotoku me.
 
-Adzɔ, account kple usage meter mele eme o. Wò ɖoa Zcash ƒe network adzɔ kple host ƒe ga.
+Adzɔ aɖeke, account aɖeke, alo zãzã ƒe xexlẽme aɖeke mele o. Wòɖea Zcash ƒe adzɔ na ga ƒuƒoƒo ƒe ɖoɖonu kple wò hosting.
 
-Wò ŋutɔ nàɖo e ɖe server dzi ko: container Docker ɖeka alo crate Rust le app si wòle zãm xoxo me. Etsɔa ɖoɖonu la le lightwalletd server si wò tia me, eya ta mehiã be wòaxɔ full node o.
+Wò ŋutɔ ɖo ɖe asi me ko: Docker container ɖeka alo Rust crate si le app si wòzãna xoxo me. Etsɔ nya le ɖoɖonu la me tso lightwalletd server si wòtia, ale be mèhiã ɣaɣla dzesi ŋɔŋlɔ blibo o.
 
-Nɔnɔme la ɖoɖo hiã kɔd, menye plugin o. Wò websaet bi service la fexexe ƒe gaɖoƒe kple QR code le checkout me, eye service la gblɔna na wò websaet esi ga la va to webhook si woɖo asi te me. Npm client li na JavaScript kple TypeScript backendwo, eye [demo store](https://github.com/nerdcash/zcash-payment-demo-store) le kɔd me si wòate ŋu atsɔ asrɔ̃. Shopify alo WooCommerce plugin aɖeke mele eme o, eya ta hiã be wò ŋutɔ nàkpɔ wò websaet ƒe kɔd dzi, alo mɔ̃ ƒe ɖoɖoŋlɔla aɖe si le asi.
+Be nàɖoe ɖe eme la, kɔda wɔwɔe wòhiã, menye plugin o. Wò wɛbsaiti bi dɔwɔwɔa be wòana fexexe ƒe gaɖoƒe ƒe dzesi kple QR code le checkout, eye dɔwɔwɔa gblɔna na wò wɛbsaiti le webhook siwo wotsɔ ŋɔŋlɔ ƒe asixɔxɔe dzi be ga la va. Npm client li na JavaScript kple TypeScript backends, kple [demo atikeƒe](https://github.com/nerdcash/zcash-payment-demo-store) si wòate ŋu atsɔ akpe ɖe eŋu. Shopify alo WooCommerce plugin mele o, ale be wòhiã be wòli wò wɛbsaiti ƒe kɔda dzi, alo mɔ̃ ƒe ɖoɖoŋlɔla si li eŋu.
 
-Nu si wòle be nàbu. Eya nye yeyea: repository la dze egɔme le 2026 ƒe Dzasi me, npm client la le version 0.1, womeɖe release aɖeke ɖe go haɖe o, eye security audit aɖeke meɖe go o. Eƒe API me login aɖeke le eme o, eya ta ɖo e ɖe network si wòkpɔa eŋu ko me, eye mègaɖe e ɖe internet dzi o. Eye abe fexexe ɣaɣla bubuawo ene la, refund hiã be asitsala la ana wò gaɖoƒe.
+Nudzɔdzɔ si wòle be nàbu ŋu. Eya nye yeye: repository la dze egɔme le 2026 ƒe Dzama me, npm client la le version 0.1, woŋlɔ release aɖeke ɖe teƒe o, eye ŋɔŋlɔdzɔgbawo ƒe nyatakaka aɖeke meɖo mɔ̃ nyawo ɖoɖo ŋu o. Eƒe API mele login aɖeke si ye ŋutɔe o, ale be nàlé eɖe internet ŋu o, eye mètsɔe ɖo internet dzi gbeɖe o. Eye abe fexexe ɣaɣla bubu ɖesiaɖe ene la, wòhiã be gakɔxɔla la ana wò gaɖoƒe ƒe dzesi be nàɖe ga la ɖa.
 
-**Wokpɔe mlɔetɔ:** 2026-11-01
+**Wokpɔe mlɔ̃:** 2026-11-01
 
 ## [ZGo](https://zgo.cash/)
 
-*ZGo nye electronic fexexe platform si tsɔa ga tso wò asitsala gbɔ va wò gbɔ, ame bubu aɖeke mele teƒe la o.*
+*ZGo nye elektronik fexexe ƒe platform si wɔa dɔ tso wò ga xɔla dzi va ɖe wò gbɔ, ame bubu aɖeke mewɔa dɔ le wo dome o.*
 
-Nudzraɖoƒe si wòzãna le browser me, eya ta laptop, tablet alo telefon ate ŋu azu checkout. WooCommerce plugin kple REST API hã li. Vergara Technologies wɔe, eye Zcash Community Grants na ga ƒe kpekpeɖeŋu, si ƒo kpe ɖe tsɔtsɔ zcashd va Zebra ŋu.
+Nye ga xɔxɔƒe si wòzãna le browser me, ale be laptop, tablet alo telefon ate ŋu azu checkout. WooCommerce plugin kple REST API hã li. Vergara Technologies wɔe, eye Zcash Community Grants na ga ɖe eŋu, kpe ɖe esi wosi tso zcashd yi Zebra hã.
 
-Ga tso asitsala la gbɔ va wò gakotoku me tẽ, ame aɖeke mele teƒe la o.
+Ga la tsoa ga xɔla la gbɔ va ɖe wò gakotoku me, ame aɖeke mele wo dome o.
 
-Ɖoɖo la ɣaɣla, eye lé Sapling kple Orchard to Unified Addresses dzi, eye ewɔa dɔ kple ZIP 321. Nyatakakadzraɖo siwo le dɔme fifia megbɔe na be exɔa transparent gaɖoƒe o, eya ta menye esi wòle agblɔm fifia o.
+Ɣaɣla, Sapling kple Orchard kpe ɖe eŋu to Unified Addresses me, eye edea ZIP 321 dzi. Nyatakaka si le teƒe si wòate ŋu aka ɖe eŋu fifia la megblɔ be wòwɔ nuwo ƒe ʋuʋuɖi ƒe gaɖoƒe ƒe dzesiwo o, ale be axa sia megblɔe azɔ o.
 
-Mate ŋu aɖo e ɖe wò ŋutɔ ƒe server dzi nyateƒe o. ZGo zãa Zcash infrastructure na wò, eye meɖe deployment guide aɖe ɖe go o. Kɔd la le dɔme le amedɔwɔla la ŋutɔ ƒe Git server dzi, gake GitLab version si ameawo kpɔa zi geɖe nye mirror si meɖe vɔ le 2022 me.
+Mèate ŋu aɖoe ɖe asi me nyateƒee o. ZGo ɖoa Zcash infrastructure na wò, eye meɖea mɔfiame aɖeke ɖe dɔwɔwɔ ŋu o. Woɖo eƒe source public le dɔwɔla la ŋutɔ ƒe Git server dzi, gake GitLab si ame geɖewo kpɔna la nye 2022 mirror si dzɔƒo.
 
-Mele free hã o. ZGo dzrana session siwo wodo ga ɖe ŋgɔ, eye hiã be nàxɔ Pro session na WooCommerce, gake fexexe ƒe ɖoɖoƒe la mebu o fifia, eya ta míegblɔ ga ƒe nɔnɔme aɖeke le afisia o.
+Eƒe ŋusẽ mele free hã o. ZGo ʋla prepaid sessions, eye ehiã be nàxɔ Pro session na WooCommerce, gake woŋlɔ be adzɔ ƒe axa la mekpɔa dzɔ o fifia, ale be womeŋlɔ ga xexlẽme aɖeke le afisia o.
 
-**Wokpɔe mlɔetɔ:** 2026-07-29
+**Wokpɔe mlɔ̃:** 2026-07-29
 
 ## [Flexa](https://flexa.co/)
 
-*Flexa nye fexexe network si na asitsalaawo ate ŋu azã digital nuwo, si me Zcash hã le, le nudzraɖoƒewo me, tso gakotoku si wo ŋutɔ le asikplɔm me.*
+*Flexa nye fexexe ƒe ɖoɖonu si ɖea mɔ na ga xɔlawo be woazã dɔwɔnuwo le digital me, kpe ɖe Zcash hã, le atikeƒe me, tsoa gakotoku si ameawo ŋutɔ ɖuɖua.*
 
-Flexa menye checkout gateway o, eya ta menye ɖɔli ɖɔli na esiwo le afisia o. Asitsala la ʋua Flexa gakotoku si le dɔ wɔm, abe Zodl ene, eye etsɔ code si zãna zi ɖeka fia, eye nudzraɖola la tsɔa scanner kpe. ZEC invoice alo e-commerce plugin aɖeke mele eme o.
+Flexa menye checkout gateway o, ale be menye ɖɔli ɖɔli na nudzɔdzɔ bubuwo o. Ga xɔla la ʋua Flexa-enabled gakotoku abe Zodl ene, ɖea kɔda si wozãna ɖe ɣeyiɣi kpui aɖe me fia, eye atikeƒe la ʋɔnae. ZEC invoisi alo e-commerce plugin mele o.
 
-Asitsala la le eƒe ga ŋutɔ asime va se ɖe ɣeyiɣi si wòɖoa fexexe. Wò abe asitsala ene la mèxɔa ZEC o. Flexa ɖoa ga na wò le ga si wò tia me, eya ta woawo wɔa crypto ƒe dɔa.
+Ga xɔla la lé eƒe ga ŋutɔwo ɖe asi va se ɖe ɣeyiɣi si wòƒoa fexexe la. Wò abe amedzralá ene mèxɔa ZEC o. Flexa na wò ga le gaɖoɖo si wòtia me, ale be woawo koe kpɔa ga ƒe ƒoƒo la.
 
-Flexa ŋutɔ ƒe nyatakakadzraɖo la gblɔ be Zcash kpekpeɖeŋu la nye fexexe wɔwɔ kple ZEC siwo ɣaɣla. Woŋlɔe ɖe teƒe aɖeke o be address ƒomevi ka Flexa xɔna fexexe ɖo.
+Flexa ŋutɔ ƒe ŋɔŋlɔdzɔgblɔ la gblɔ be Zcash kpekpeɖeŋu la nye fexexe kple ZEC ɣaɣla. Gaɖoƒe ƒe dzesi siwo Flexa xɔna la, woŋlɔ wo ɖe teƒe aɖeke o.
 
-Fexexe ɖe sia ɖe ƒe adzɔe nye 1%, eye wogblɔe kple asikplɔ ƒe adzɔ si meɖoa ga bubu ɖe ŋu o.
+Adzɔ nye 1% le fexexe ɖesiaɖe ŋu, eye etsa ga ƒe trɔtrɔ kple asikplɔ kpe ɖe eŋu le adzɔ bubu aɖeke manɔ eme o.
 
-Ewɔa dɔ le United States, eye tso 2026 ƒe Dzove me la, le SEPA dukɔ kple anyigbaƒewo 37 me. Womeŋlɔe ɖe dɔme o be ZEC ŋutɔ ate ŋu azãe le Europe.
+Ewɔa dɔ le United States, eye tso 2026 ƒe Dzove me la, le SEPA ƒe nuto kple nutoawo 37 me hã. Woŋlɔ be wòate ŋu azã ZEC le Europe o.
 
-**Wokpɔe mlɔetɔ:** 2026-07-29
+**Wokpɔe mlɔ̃:** 2026-07-29
 
 ## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 
-*NOWPayments nye crypto fexexe gateway si na asitsalaawo ate ŋu axɔ Zcash payments kple ga ƒe kpekpeɖeŋu ʋɛ ko.*
+*NOWPayments nye gaƒuƒoƒo ƒe fexexe gateway si ɖea mɔ na amedzraláwo be woaxɔ Zcash payments kple nunana bɔbɔe.*
 
-ɣaɣla kpekpeɖeŋu mele eme o. Wɔnɔla la ƒe nyatakakadzraɖo gblɔ be nàŋlɔ transparent gaɖoƒe ɖe Zcash, eye ZEC nye ga ɖeka si woyɔna le teƒe ma. Fexexe ɖe sia ɖe si wòxɔ la le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi ame katã kpɔna.
+Ɣaɣla ƒe kpekpeɖeŋu aɖeke mele o. Woƒe mɔfiame gblɔ na wò be nàɖo gaɖoƒe ƒe dzesi si ʋu ɖe ameawo ŋkume na Zcash, eye ZEC koe woyɔ le mɔ sia nu. Fexexe ɖesiaɖe si wòxɔ la le ameawo ƒe ŋkume le ga ƒuƒoƒo ƒe ɖoɖonu dzi.
 
-Le nɔɖeɖe me la, menye asikplɔ-dzralá o. FAQ la gblɔ be womeɖoa ga ɖe eme o eye womeléa private key aɖeke ɖe asi o. Asikplɔ ƒe gaʋu aɖe li, eya ta kpɔ wò account ƒe ɖoɖowo ne wòdi be nàka ɖe eŋu.
+Le teƒe si woɖo ɖe eme la, asikplɔ-dzralá o. Woƒe FAQ gblɔ be womeɖea ga ɖe asi o, eye womeɖea private keys ɖe asi gbeɖe o. Asikplɔ ga ƒe balance hã li, ale be kpɔ wò account ƒe settings ne èdi be nàkpɔe ɖa.
 
-Fexexe si wòɖoa tẽ ƒe adzɔe nye 0.5%, alo 1% ne wòzã multi-currency, fixed-rate alo "fee paid by user" fexexe, eye network adzɔ ɖoa ɖe edzi.
+Adzɔ nye 0.5% na fexexe si wòɖo tẽ, alo 1% na fexexe si wotsɔ gaƒuƒoƒo yeye, adzɔ si megbɔna o, alo "adzɔ si ga xɔla ƒoa" zã, kpe ɖe ga ƒuƒoƒo ƒe adzɔwo ŋu.
 
-Eli le xexeme bliboa me, negbe teƒe si kplɔa eƒe dzi o. Mehiã KYC o be nàxɔ crypto fexexe, ke nàɖe fiat ga ko.
+Ewɔa dɔ le xexeme katã, negbe afi si se meganae o. KYC mehiã na wò be nàdze gaƒuƒoƒo xɔxɔ me o, ke boŋ wòhiã ne wòle fiat ƒe dɔ wɔm.
 
-**Wokpɔe mlɔetɔ:** 2026-07-29
+**Wokpɔe mlɔ̃:** 2026-07-29
 
 ## [Plisio](https://plisio.net/)
 
-*Plisio nye cryptocurrency fexexe gateway si ŋlɔ Zcash kpekpeɖeŋu. Fexexe dɔwɔwɔ ɖo ɖe teƒe fifia; kpɔ nyatakakadzraɖo si le ŋgɔ.*
+*Plisio nye gaƒuƒoƒo ƒe fexexe gateway siŋlɔ be ekpe ɖe Zcash ŋu. Wole fexexe dɔwɔwɔ ɖe asi fifia; kpɔ nyatakaka si wotsɔ ɣeyiɣi ŋu le etsɔme.*
 
-> **Wodze fexexe ŋu — wokpɔe le 2026 ƒe Nov 12.** Plisio's [homepage](https://plisio.net/) gblɔ be fexexe siwo gbɔna kple esiwo yina ɖe anyi ɣeyiɣi kpui aɖe me esi wole dɔ wɔm be woagbugbɔ dɔwɔwɔ adze. Kpɔ wɔnɔla la gbɔ hafi nàɖo ga ɖe eme. Eƒe Zcash-ŋuti nyatakakaƒe la trɔ 404 fifia; esia mefia be woɖe ZEC ɖa o. Adzɔ, asikplɔ kple gaɖoƒe ƒe nyatakakawo si le ete la, wokpɔ wo mlɔetɔ le 2026 ƒe Dzove 29, eye womékpɔ wo ake o.
+> **Fexexe ɖe asi — womlé eme 2026 ƒe Dzove 12.** Plisio ƒe [homepage](https://plisio.net/) gblɔ be wole fexexe siwo woxɔna kple siwo wotsɔna ɖe asi le ɣeyiɣi kpui aɖe me, esi wole dɔ wɔm be woagbugbɔe ɖo dɔwɔwɔ me. Bia amedzralá la hafi nàɖo ga ɖe wo gbɔ. Eƒe Zcash-ŋutɔ ƒe axa ɖo 404 fifia; esia megblɔ be woɖe ZEC ɖa o. Woɖo ŋku ɖe adzɔ, asikplɔ kple gaɖoƒe ƒe dzesi ƒe nyatakaka si le etsɔme la ŋu mlɔ̃ le 2026 ƒe Dzove 29, eye woméɖe eme kpɔ o.
 
-Bu be eya nye asikplɔ-dzralá. Plisio ƒe nyatakakadzraɖo gblɔ be menye asikplɔ-dzralá o, gake eƒe kpekpeɖeŋu ƒe nyatakakadzraɖowo gblɔ be gaʋuwo le platform la me, woɖoa ga ɖe cold storage me, eye wole ɖeɖe ƒe nɔnɔme aɖe. Womeka ɖe asikplɔ-dzralá mele eme o la ŋu o.
+Bu eŋu abe asikplɔ-dzralá ene. Plisio ƒe ŋɔŋlɔwo gblɔ be asikplɔ-dzralá mele eŋu o, gake eƒe mɔfiame ŋɔŋlɔwo gblɔ be wobua ga le platform dzi, wotsɔe ɖoa ɖe cold storage me, eye wole mɔfiame aɖe dzi ɖeɖe ga. Womekpɔe be asikplɔ-dzralá mele eŋu o la dzi kpɔɖeŋu aɖeke o.
 
-Plisio meŋlɔe ɖe teƒe aɖeke o be address ƒomevi ka Zcash zãna, eya ta bu be eya nye transparent va se ɖe esia si ame aɖe ka ɖe eŋu la.
+Plisio megblɔa gaɖoƒe ƒe dzesi ƒe mɔ siwo wozãna le Zcash me o, ale be nàbu be nuwo ƒe ʋuʋuɖi wonazã, ne ame aɖeke mefia nu bubu o.
 
-Gakotoku la le free, gateway kple API ƒe adzɔe nye 0.5%, eye White Label ƒe adzɔe nye 1.5%. White Label nye hosted dɔwɔƒe la ƒe ŋkɔ trɔtrɔ, menye be wò ŋutɔ nàɖo e ɖe server dzi o.
+Gakotoku la nye free, gateway kple API ƒe adzɔ nye 0.5%, eye White Label nye 1.5%. White Label nye wòƒe ŋkɔ yeye ɖe dɔwɔwɔ si wotsɔ ɖo ɖe ame bubu ƒe teƒe ŋu, menye wò ŋutɔ ɖo ɖe asi me o.
 
-Mehiã KYC o be nàxɔ fexexe, eye dukɔ siwo wòmeɖe ŋu o ƒe ŋkɔwo meɖe go o.
+KYC mehiã be nàxɔ fexexe o, eye wometsɔ nuto siwo wogbe ƒe ŋkɔwo ɖe teƒe o.
 
-**Wokpɔe mlɔetɔ:** 2026-07-29
+**Wokpɔe mlɔ̃:** 2026-07-29
 
 ## [Binance Pay](https://pay.binance.com/en)
 
-*Binance Pay nye cryptocurrency fexexe platform si xɔ Zcash payments.*
+*Binance Pay nye gaƒuƒoƒo ƒe fexexe platform si kpe ɖe Zcash payments ŋu.*
 
-Binance ɖoa ZEC siwo tso gaɖoƒe ɣaɣla me ɖe anyi. Ɖoɖoɖe mae wòna be wòwɔ TEX gaɖoƒewo.
+Binance gbea ZEC siwo tsoa gaɖoƒe si ɣaɣla la gbɔ la. Gbeɖe maŋlɔɖo la tae wòwɔ TEX addresswo.
 
-Asikplɔ bliboe wòle. Fexexe yia off-chain le Binance Pay gakotokuwo dome, eye hiã be wòaxɔ Binance account si woɖo eƒe nyawo dzi.
+Esi asikplɔ la le eme ɖe blibo. Fexexeawo yina ɖe off-chain tso Binance Pay gakotoku ɖeka me ayi bubu me, eye wòhiã be wòxɔ Binance account si woɖo ŋku ɖe eŋu.
 
-Gakotoku va gakotoku ƒe gaɖoɖoawo le free, asitsala ƒe gaɖoƒe ƒe adzɔe nye 0.8% si meɖea USD 5 wu o, eye Mini Program asitsalaawo ɖoa 1%.
+Gakotoku ɖeka me tɔ bubu ƒe gaɖoɖoawo nye free, amedzralá ƒe gaɖoɖo adzɔ nye 0.8%, eye 5 USD koe wòate ŋu azɔ, eya ta maɖo 5 USD ɖe dzi o. Mini Program amedzraláwo ɖea 1%.
 
-Kpɔe be dɔwɔwɔ la le teƒe si nèle me hafi nàɖo ŋu. Binance Pay mewɔa dɔ le dukɔ kple dɔwɔƒe aɖewo me o, ZEC wode eŋu le France, Spain, Italy kple Poland ƒe zãlawo dome tso 2023 me, eye dɔwɔwɔ le EEA me dzudzɔ le MiCA te.
+Kpɔe ɖa be woate ŋu azãe le wò nuto me hafi nàɖo ŋu ɖe eŋu. Wometsɔ Binance Pay ɖo le nuto kple dɔwɔwɔ aɖewo me o, ZEC ɖe wo le ame siwo le France, Spain, Italy kple Poland la ƒe zãzã me tso 2023, eye MiCA ta dɔwɔwɔ la drɔ le EEA.
 
-**Wokpɔe mlɔetɔ:** 2026-07-29
+**Wokpɔe mlɔ̃:** 2026-07-29
 
-## Womegaxɔa ZEC o fifia
+## Mewoxɔa azɔ ZEC o
 
-Wode wo eve siawo ɖe afisia xoxo. Wokpɔ wɔnɔla ɖe sia ɖe ŋutɔ ƒe live currency list le 2026 ƒe Dzove 29, eye Zcash mele wo evea me o fifia.
+Woŋlɔ amedzralá eve siawo ɖe axa sia dzi tsã. Wokpɔ amedzralá ɖesiaɖe ƒe ga ƒe ŋkɔwo ƒe ŋkɔŋlɔ ɖe online me le 2026 ƒe Dzove 29, eye Zcash mele wo eve siawo ƒe ŋkɔwo dome azɔ o.
 
-**CoinPayments** meŋlɔ ZEC le eƒe v2 coin list, eƒe legacy list alo live currencies API me o, eye eƒe Zcash nyatakakadzraɖo la trɔa amewo yi homepage dzi fifia.
+**CoinPayments** meŋlɔ ZEC le eƒe v2 gaƒuƒoƒo ƒe ŋkɔwo me, eƒe ŋkɔwo ƒe xoxoa me, alo eƒe online currencies API me o, eye eƒe Zcash ŋɔŋlɔ la yi homepage dzi fifia.
 
-**CoinGate** meŋlɔ ZEC le eƒe supported currencies nyatakakadzraɖoƒe alo eƒe public API me o. Womeɖe be yewoɖe e ɖa gɔme la ɖe go o, eya ta si ta kple ɣeyiɣi la menya o.
+**CoinGate** meŋlɔ ZEC le eƒe gaƒuƒoƒo siwo woxɔ ƒe axa dzi alo eƒe public API me o. Womeɖe nya aɖe tso woɖeɖe ɖa ŋu o, ale be mɔxɔxɔ kple ɣeyiɣi la menya wo o.
 
-Ne woɖe Zcash gbugbɔe ɖe eme, kpe e ɖe ŋu ake kple ɣeyiɣi yeye si wòkpɔe.
+Ne woawo dometɔ aɖe gbugbɔ Zcash la, tsɔe kpe ɖe axa la ŋu ake kple ŋkɔdzesi si woɖo ŋku ɖe eŋu yeye.
 
-## Be nàɖo ŋku edzi be nyatakaka sia nye nyateƒe
+## Be wòaxɔ nya nyuitɔ ɖe axa sia ŋu
 
-Crypto ƒe ɣaɣla kpekpeɖeŋu trɔna, eya ta nyatakaka sia sɔ gbɔ va se ɖe ɣeyiɣi si wokpɔe mlɔetɔ. Ne èkpɔe:
+Gakɔwo ƒe kpekpeɖeŋu trɔna, ale be axa sia nye nu si wotsɔ ŋkuɖoɖo mlɔ̃ xoxo ƒe dzɔdzɔme. Ne èle eŋu kpɔm la:
 
-1. Kpɔ wɔnɔla la ŋutɔ ƒe currency list alo API. Ame bubuwo ƒe listwo meɖo ŋgɔ o na processor eve si míeɖe ɖa le etsɔ.
-2. Kpɔ address ƒomevi siwo xɔna le Zcash me. "Xɔ Zcash" gɔme nye be transparent gaɖoƒe ko.
-3. Trɔ ɣeyiɣi si wokpɔe le table la kple wɔnɔla ɖe sia ɖe ƒe ɖoɖoƒe me.
+1. Kpɔ amedzralá la ŋutɔ ƒe ga ƒe ŋkɔwo ƒe axa alo API. Ŋkɔwo ƒe tsɔtsɔ ɖe ame bubuwo ƒe nyatakaka me la tso ɣeyiɣi xoxo, na amedzralá eve si woɖe ɖa le etsɔme la.
+2. Kpɔ gaɖoƒe ƒe dzesi ƒe mɔ siwo wozãna Zcash. "Kpe ɖe Zcash ŋu" la, le ɣeyiɣi geɖe me, gblɔna be gaɖoƒe ƒe dzesi siwo ʋu ɖe ameawo ŋkume ko wozãna.
+3. Trɔ ŋkɔdzesi si wokpɔ mlɔ̃ le table la kple amedzralá la ƒe akpa.
