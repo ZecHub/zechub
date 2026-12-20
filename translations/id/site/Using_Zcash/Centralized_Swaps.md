@@ -72,9 +72,9 @@ ___
 
 ___
 
-### Trocodor
+### Trocador
 
-<img src="/Trocodor.png" alt="Trocodor" width="200" height="100"/>
+<img src="/Trocodor.png" alt="Trocador" width="200" height="100"/>
 
 - Website: https://trocador.app/
 - Deskripsi: Tukarkan Cryptocurrency Secara Anonim. Cepat. Aman. Tanpa Birokrasi. Tersedia Kartu Debit Prabayar.
@@ -90,12 +90,12 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Website: https://github.com/firoorg/FiroDEX-Desktop
-- Deskripsi: Swap terdesentralisasi tanpa kepercayaan menggunakan atomic swap dengan FiroDEX!.
+- Deskripsi: Aplikasi desktop atomic swap. Tidak lagi dipelihara: Firo telah mengarsipkan repositori FiroDEX-Desktop, dan rilis terakhirnya adalah 0.8.2-beta (Februari 2025).
 
 ___
 
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Website: https://ff.io
 - Deskripsi: Exchange cryptocurrency instan dan sepenuhnya otomatis dengan Lightning Network.
@@ -141,4 +141,14 @@ ___
 
 - Website: https://leodex.io/
 - Deskripsi: Swap crosschain tanpa akun dan tanpa KYC. Kirim BTC, ETH, dan lainnya dari dompet, exchange, atau cold storage mana pun ke alamat deposit satu kali pakai dan terima ZEC — tidak memerlukan koneksi dompet.
+
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Situs web: https://ghostswap.io/zcash-exchange/
+- Deskripsi: Swap ZEC dengan lebih dari 1,600 koin, termasuk BTC, ETH, USDT dan XMR. Untuk memulai swap, kamu tidak perlu membuat akun, memberikan email, atau mengunggah identitas, dan koinnya langsung masuk ke dompetmu sendiri. Tersedia mirror onion Tor.
 

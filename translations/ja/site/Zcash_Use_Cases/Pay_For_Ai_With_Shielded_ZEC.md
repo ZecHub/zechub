@@ -1,185 +1,144 @@
-# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> シールドされたZECでAIサービスにプライベートに支払う
+# <img src="/content-images/programmer-software-engineer-coder-softw-bce5a0cb5b.svg" width="24" height="24" alt="developer icon"/> シールドされたZECでAIサービスをプライベートに利用する
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  初心者向け - 10分
+  初心者 - 10分
 </span>
 
 
-## 要約
+NanoGPTはシールドされたZECを直接受け付け、アカウントもメールアドレスも必要ありません。また、CrossPayを使えば、ZECをまったく受け付けないサービスにも支払えます。このガイドでは、2つの方法と、それぞれでオンチェーンに何が見えるかを説明します。
 
-- **NanoGPT**は、アカウントもメールアドレスも不要で、シールドされたZECを直接受け取れます
-- 最低チャージ額は**$0.10**なので、少額で試せます
-- 最初の承認時に、約**30秒**でクレジットが反映されます
-- ZECを受け取らないサービスでは、**CrossPay**を使ってシールドされたZECを支払い、相手にはUSDCで支払えます
-- チェーン上に記録される内容は、**ZECがどのプール（pool）にあるか**によって決まりますが、画面上では分かりません
+カードでAIサービスの料金を支払うと、入力したすべてのプロンプトが法的な身元と結び付けられ、決済処理業者にも情報が見えます。シールドされたZECから支払えば、それを避けられます。AIのサブスクリプションを自分の名前と結び付けたくない人、法人カードを使わずに推論の料金を支払うdeveloper、AIサービスへのカード払いが利用できない国に住む人に向いています。
 
-<br/>
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> なぜZcashを使うのですか？
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> これは誰のためのものですか？
+シールドされた支払いでは、送信者、受取人、金額が隠されます。サービスには支払いが届きますが、チェーンを見ている人には、誰がいくら支払ったのか分かりません。
 
-- 氏名に紐づくAIサブスクリプションを望まない人
-- 法人カードなしで推論に支払うdeveloper
-- AIサービスへのカード支払いが失敗する国にいる人
-- モデルを試すためにメールアドレスを渡したくない人
-
-<br/>
-
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 問題点
-
-通常、AIへの支払いにはカード、メールアドレス、アカウントが必要です。これにより、入力するすべてのプロンプトが法的身元に紐づき、決済代行業者にもそれが見えてしまいます。
-
-暗号資産はこれを解決するはずですが、多くのガイドは古くなっています。サービスが受け付けるものは変わるため、1年前に書かれた手順では、もはや使えない方法に誘導される可能性があります。
-
-<br/>
-
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> なぜZcashなのですか？
-
-シールドされた支払い（payment）は、送信者、受信者、金額を隠します。サービスには支払いが届き、チェーンを監視する人にも、誰がいくら支払ったかは分かりません。
-
-ただし、これはシールドされた資金**から**支払う場合に限られます。このページでは、それが成り立つ場合と成り立たない場合を具体的に説明します。
+これが成り立つのは、シールドされた資金**から**支払う場合だけです。このページでは、どのような場合にプライバシーが保たれ、どのような場合に保たれないのかを具体的に説明します。
 
 <br/>
 
 ## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 必要なもの
 
-- **シールドされた**残高のZEC
-- 統合アドレスに送信できるウォレット（Wallet）。この手順ではブラウザー拡張機能の**Noir Wallet**を使用するため、すべての操作を1つのウィンドウ内で完結できます。ZkoolとZodlも同様に使えます
-- 手順を進めるための約$1
+- シールドされた残高にあるZEC
+- ユニファイドアドレスに送金できるウォレット。この手順ではブラウザー拡張機能の**Noir Wallet**を使うため、すべての操作を1つのウィンドウ内で完了できます。ZkoolとZodlでも同じように操作できます
+- 手順を試すための約$1
 
-> **取引所から送金しますか？** Binanceを含むほとんどの取引所（exchange）は、ZECを**公開型**アドレスにしか出金できず、送付先として`u1...`アドレスを受け付けません。まず自分の公開型アドレスへ出金し、ウォレットでシールドしてから、シールドされた残高から支払ってください。
+> **取引所から始めますか？** Binanceを含むほとんどの取引所は、ZECを**公開型**アドレスにしか出金できず、出金先として`u1...`アドレスを受け付けません。まず自分の公開型アドレスに出金し、ウォレットでシールドしてから、シールドされた残高から支払ってください。
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 方法1：NanoGPTに直接支払う
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> 方法1：NanoGPTで直接支払う
 
-[NanoGPT](https://nano-gpt.com/)では、GPT、Claude、Gemini、画像モデルを含む200以上のモデルを利用でき、ZECをネイティブに受け付けます。
+[NanoGPT](https://nano-gpt.com/)では、GPT、Claude、Gemini、画像モデルなど200以上のモデルを利用でき、ZECを標準で受け付けています。
 
-### ステップ1：開くだけです。登録は不要です
+### ステップ1：開く（登録不要）
 
-nano-gpt.comにアクセスして使い始めてください。すべてのセッションはデフォルトで匿名であり、アプリ自体も「すでにNanoGPTをプライベートに利用しています」と示しています。作成するアカウントも、渡すメールアドレスもありません。
+nano-gpt.comにアクセスして、すぐに使い始められます。すべてのセッションはデフォルトで匿名で、アプリにも「すでにNanoGPTをプライベートに利用しています」と表示されます。アカウントを作成する必要も、メールアドレスを渡す必要もありません。
 
 ### ステップ2：先にサインイントークンを保存する
 
-入金前に**Settings**を開き、サインイントークンを作成して安全な場所に保管してください。
+入金する前に、**Settings**を開いてサインイントークンを作成し、安全な場所に保管してください。
 
-> **この手順は資金を保護します。** 匿名の残高はブラウザーのローカルデータ内に保存されます。保存済みトークンなしでCookieを削除すると、残高は失われ、復旧に使えるアカウントもありません。入金後ではなく、入金前に行ってください。
+> **この手順で資金を守れます。** 匿名の残高はブラウザーのローカルデータに保存されます。トークンを保存せずにCookieを消去すると、残高は失われ、復元できるアカウントもありません。入金後ではなく、入金前に行ってください。
 
 ### ステップ3：残高を追加する
 
-**Balance**を開き、**Custom**を選択して金額を入力します。最低額は**$0.10**、最高額は$5,000です。NanoGPTは、$1でGPT 5.5のプロンプト約12回、または画像18枚を利用できると案内します。
+**Balance**を開き、**Custom**を選んで金額を入力します。最低額は**$0.10**、上限は$5,000です。NanoGPTで購入できる量が表示されます。$1でGPT 5.5のプロンプト約12回分、または画像18枚分です。
 
 ![NanoGPT add balance screen showing the custom amount and the ten cent minimum](/content-images/nanogpt-add-balance-acc74a4e6d.webp)
 
 ### ステップ4：Zcashを選ぶ
 
-**Digital currencies**を選択し、一覧から**Zcash**を選びます。
+**Digital currencies**を選び、一覧から**Zcash**を選びます。
 
-選択した金額に対するQRコード、支払いアドレス、ZEC建ての**送金最低額**が表示されます。この金額はページ読み込み時点の価格に基づいています。
+選んだ金額に応じたQRコード、支払いアドレス、ZECでの**送金最低額**が表示されます。この金額はページを読み込んだ時点の価格です。
 
 ![NanoGPT Zcash deposit screen with the QR code, unified address and transfer minimum](/content-images/nanogpt-zec-deposit-bd1980d2f7.webp)
 
-### ステップ5：ウォレットから送信する
+### ステップ5：ウォレットから送金する
 
-アドレスをウォレットにコピーし、金額を入力して送信します。ネットワーク手数料（fee）は約**0.00015 ZEC**です。
+アドレスをウォレットにコピーし、金額を入力して送金します。テスト時のネットワーク手数料は**0.00015 ZEC**でした（以前の1論理アクションあたり5,000 zatoshiで、3つの論理アクション）。[ZIP 2009](https://zips.z.cash/zip-2009)に従うウォレットでは、ブロック3,590,000から有効になったルールにより、同じ支払いの手数料は0.00003 ZECです。
 
-> **最低額より少し多めに送ってください。** 見積もりはページ読み込み時に価格設定され、トランザクションが承認される前にZECの価格が変動します。テストでは、最低額ちょうどを送ると$1.00ではなく**$0.99**が反映されました。実際に送った額がNanoGPTにより反映されるため、少し多めに送ると、同じ名目$1に対して$1.17が反映されました。
+> **最低額より少し多めに送金してください。** 見積額はページの読み込み時に計算され、その後、トランザクションが確定する前にZECの価格が変わることがあります。テストでは最低額ちょうどを送ると、$1.00ではなく**$0.99**が反映されました。少し多めに送ると、名目額は同じ$1でも$1.17が反映されました。NanoGPTでは実際に送った額が残高に加算されるためです。
 
 ![Noir Wallet send screen with the NanoGPT address pasted in and the network fee shown](/content-images/noir-send-6380a5f4ef.webp)
 
 ### ステップ6：約30秒待つ
 
-ウォレットにはトランザクションが保留中と表示され、その後承認されます。NanoGPTは**最初の承認**で残高を反映するため、3回すべての承認を待つ必要はありません。
+ウォレットでは、まずトランザクションが保留中と表示され、その後、承認中に変わります。NanoGPTでは**最初の承認**で残高に加算されるため、3回すべての承認を待つ必要はありません。
 
 ![Wallet confirmation showing the amount sent and the transaction hash](/content-images/noir-sent-2d476e94b9.webp)
 
-残高が表示され、すぐに使えます。
+残高が表示されたら、すぐに使えます。
 
 ![NanoGPT balance page showing the credited amount and deposit history](/content-images/nanogpt-balance-0b0c0c86ba.webp)
 
 <br/>
 
-## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> 方法2：ZECを受け取らないサービス
+## <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="send icon"/> 方法2：ZECを受け付けないサービス
 
-ほとんどのAIサービスはZECを受け付けません。**Venice.ai**と**OpenRouter**はいずれも代わりにUSDCを受け付け、OpenRouterではチェックアウトをどのチェーンで決済するか選択できます。
+ほとんどのAIサービスはZECを受け付けません。**Venice.ai**と**OpenRouter**はいずれも代わりにUSDCを受け付け、OpenRouterでは決済をどのチェーンで確定するか選べます。
 
-このような場合は、[Zodl](/zcash-organizations/zodl)内の**CrossPay**を使用します。シールドされたZECを支払い、中央集権型取引所やKYCを介さずにNEAR Intents経由でルーティングされ、受取人には要求した資産で支払われます。
+そのようなサービスには、[Zodl](/zcash-organizations/zodl)で**CrossPay**を使ってください。シールドされたZECを使い、中央集権型の取引所やKYCを介さず、NEAR Intents経由で受取人が指定した資産を支払います。
 
-1. サービスの支払いアドレスと、求められる資産およびチェーンを取得します。例：USDCのBase
-2. Zodlを開き、**CrossPay**を選択します
-3. そのアドレスを入力し、サービスが求める資産を選択して、金額を入力します
-4. シールドされた残高から送信します
+1. サービスの支払いアドレスと、指定されている資産およびチェーンを確認します。例：Base上のUSDC
+2. Zodlを開き、**CrossPay**を選びます
+3. そのアドレスを入力し、サービスが指定する資産を選んで金額を入力します
+4. シールドされた残高から送金します
 
-ZECはシールドされた状態で出ていきます。サービスには通常のUSDC支払いが届き、それがZECから始まったことは分かりません。
+ZECはシールドされた状態で出ていきます。サービスには通常のUSDC支払いとして届き、最初はZECだったことは分かりません。
 
-> スワップ（swap）の区間は送付先チェーン上で可視化されるため、USDCの支払い自体は、他のUSDC支払いと同じように公開されます。プライベートに保たれるのはZcash側と、両者のつながりです。
+> スワップの処理は送金先のチェーンで見えるため、USDCでの支払いは、ほかのUSDC支払いと同じく公開されます。プライベートに保たれるのはZcash側と、2つの支払いのつながりです。
 
 <br/>
 
-## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 各段階で明らかになること
+## <img src="/content-images/triangle-exclamation-7a4c4150be.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 各ステップで公開される情報
 
-ここは多くのガイドが省略している部分です。
+多くのガイドが省略しているのは、この点です。
 
-| 起こること | サービスが知ること | チェーン上に記録されること |
+| 起きること | サービスに分かること | オンチェーンに記録されること |
 |---|---|---|
-| 閲覧とプロンプト入力 | 何もありません。アカウントもメールアドレスも不要です | 何もありません |
+| 閲覧とプロンプトの入力 | 何もありません。アカウントもメールアドレスも不要です | 何もありません |
 | 入金アドレスが発行される | 何もありません | 何もありません |
-| **Saplingから**支払う | 使用した入金アドレス | 何もありません。シールドされた状態からシールドされた状態への送金です |
-| **Ironwoodから**支払う | 同じです | **金額とブロック高** |
-| 公開型アドレスから支払う | 同じです | 金額とtアドレス |
-| 上記のいずれの場合も | TorまたはVPNを使用しない限り、IPアドレス | 該当しません |
+| **Saplingから支払う** | 使用した入金アドレス | 何もありません。シールドされたアドレス間の送金です |
+| **Ironwoodから支払う** | 同上 | **金額とブロック高** |
+| **公開型アドレスから支払う** | 同上 | 金額とtアドレス |
+| 上記のいずれか | TorまたはVPNを使わない場合はIPアドレス | 該当なし |
 
 ### プールが重要な理由
 
-NanoGPTの入金アドレスは統合アドレスです。2026年8月に発行されたアドレスをデコードすると、受信者は**Sapling**と**Orchard**のちょうど2つであることが分かります。
+NanoGPTの入金アドレスはユニファイドアドレスです。2026年8月に発行されたアドレスをデコードすると、受信先は**Sapling**と**Orchard**の2つだけです。
 
-[Ironwood](/zcash-tech/ironwood)アップグレードが2026年7月28日に有効化されて以降、Orchardは送信専用となり、新しい価値を受け入れられません。したがって、実際に支払いを受け取れる受信者は**Saplingだけ**です。
+[Ironwood](/zcash-tech/ironwood)アップグレードが2026年7月28日に有効になって以降、Orchardは支出専用となり、新しい資金を入れることはできません。そのため、支払いが実際に届く受信先は**Saplingだけです**。
 
-つまり、ZECがすでにSaplingにある場合、支払いはSaplingからSaplingへの送金となり、公開される情報はありません。しかし、Ironwoodへ移行済みの場合、支払いによって価値がプール境界を越えて移動し、[ターンスタイル（turnstile）](/zcash-tech/the-turnstile)により、送信者と受信者が隠されたままでも金額とブロック高が公開されます。
+つまり、ZECがすでにSaplingにあれば、支払いはSaplingへのSaplingとなり、何も公開されません。一方、Ironwoodに移行済みの場合、支払いによってプール間で資金が移動し、送信者と受取人は隠されたままでも、[ターンスタイル](/zcash-tech/the-turnstile)によって金額とブロック高が公開されます。
 
-どちらの場合でも画面表示は同じです。支払い用に少額のSapling残高を維持することが最も簡単な対策です。
+どちらの場合も画面の表示は同じです。支払い用に少額のSapling残高を保有しておくのが、最も簡単な対策です。
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 避けるべきよくある間違い
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> よくある間違い
 
-- サインイントークンを保存する前に入金し、その後Cookieを削除する
-- 送金最低額ちょうどを送って、1セント足りなくなる
+- サインイントークンを保存する前に入金し、その後Cookieを消去する
+- 送金最低額ちょうどを送り、1セント足りなくなる
 - 取引所から`u1...`アドレスへ直接出金しようとする
-- どのプールから支払ったかを確認せず、支払いがプライベートだと考える
-- 特定されないことが目的なのに、通常の接続で支払う
+- どのプールから支出したか確認せず、支払いがプライベートだと思い込む
+- 身元を知られないことが目的なのに、通常の接続で支払う
 
 <br/>
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 結果
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 関連記事
 
-次のことができます。
-
-- アカウント、メールアドレス、カードなしで最先端のAIモデルを利用する
-- シールドされたZECで支払い、それによって何が隠れ、何が隠れないかを正確に理解する
-- CrossPayを通じて、Zcashを一度も聞いたことがないサービスにもアクセスする
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 関連項目
-
-- [Ironwood](/zcash-tech/ironwood) - 資金が置かれているプールが変わった理由
-- [ターンスタイル](/zcash-tech/the-turnstile) - 価値がプールを越える際に公開されるもの
-- [ウォレット](/using-zcash/wallets) - 維持管理されているウォレット
-- [ZODL](/zcash-organizations/zodl) - CrossPayの背後にあるウォレット
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 進捗
-
-**ステップ1/1**
-
-シールドされたZECでAIサービスに支払い、それによって何が明らかになったかを理解しました。
+- [Ironwood](/zcash-tech/ironwood) - 資金が入っているプールが変わった理由
+- [ターンスタイル](/zcash-tech/the-turnstile) - プール間で資金が移動すると何が公開されるか
+- [ウォレット](/using-zcash/wallets) - メンテナンスされているウォレット
+- [ZODL](/zcash-organizations/zodl) - CrossPayを支えるウォレット
 
 <br/>
 
 ## 次のステップ
 
-- [身元を紐づけずに送金する](/zcash-use-cases/send-money-without-linking-identity)
+- [本人と結び付けずに送金する](/zcash-use-cases/send-money-without-linking-identity)
 
 <br/>

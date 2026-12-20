@@ -75,7 +75,7 @@ zallet rpc getrawtransaction '"<txid>"' [verbose] ['"<blockhash>"']
 | پارامتر  | نوع   | الزامی | پیش‌فرض | توضیح                          |
 |------------|--------|----------|---------|--------------------------------------|
 | txid       | string | بله      |         | شناسهٔ تراکنش                       |
-| verbose    | number | خیر       | 0       | `0` = hex، غیرصفر = شیء JSON    |
+| verbose    | number | خیر       | 0       | `0` = hex‏، غیرصفر = شیء JSON    |
 | blockhash  | string | خیر       |         | محدود کردن جست‌وجو به این بلوک        |
 
 ---
@@ -342,7 +342,7 @@ zallet rpc z_importkey '"<key>"' ['"<rescan>"'] [<start_height>]
 | پارامتر     | نوع   | الزامی | پیش‌فرض        | توضیح                              |
 |---------------|--------|----------|----------------|------------------------------------------|
 | key           | string | بله      |                | کلید خرج‌کنندهٔ توسعه‌یافتهٔ Sapling            |
-| rescan        | string | خیر       | `"whenkeyisnew"` | `"yes"`، `"no"` یا `"whenkeyisnew"`   |
+| rescan        | string | خیر       | `"whenkeyisnew"` | `"yes"`‏، `"no"` یا `"whenkeyisnew"`   |
 | start_height  | number | خیر       | 0              | ارتفاع شروع اسکن مجدد                      |
 
 ---
@@ -423,7 +423,7 @@ zallet rpc z_recoveraccounts '[{"name":"...","seedfp":"...","zip32_account_index
 
 | پارامتر | نوع  | الزامی | توضیح                                                                 |
 |-----------|-------|----------|-----------------------------------------------------------------------------|
-| accounts  | array | بله      | آرایه‌ای از اشیاء: `name`، `seedfp`، `zip32_account_index`، `birthday_height` |
+| accounts  | array | بله      | آرایه‌ای از اشیاء: `name`‏، `seedfp`‏، `zip32_account_index`‏، `birthday_height` |
 
 ---
 
@@ -436,7 +436,7 @@ zallet rpc z_sendmany '"<fromaddress>"' '[{"address":"...","amount":1.23,"memo":
 | پارامتر        | نوع            | الزامی | پیش‌فرض         | توضیح                                      |
 |------------------|-----------------|----------|-----------------|--------------------------------------------------|
 | fromaddress      | string          | بله      |                 | آدرس مبدأ یا `"ANY_TADDR"`                  |
-| amounts          | array of object | بله      |                 | گیرندگان (`address`، `amount`، `memo` اختیاری)|
+| amounts          | array of object | بله      |                 | گیرندگان (`address`‏، `amount`‏، `memo` اختیاری)|
 | minconf          | number          | خیر       |                 | حداقل تأییدها                            |
 | fee              | null            | خیر       |                 | باید `null` باشد (فقط ZIP-317)                    |
 | privacy_policy   | string          | خیر       | `"FullPrivacy"` | رشتهٔ سیاست حریم خصوصی                            |
@@ -477,5 +477,5 @@ zallet rpc z_viewtransaction '"<txid>"'
 - [راهنمای مهاجرت: از zcashd به Zebrad و Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet) — انتقال گام‌به‌گام از یک راه‌اندازی موجود zcashd
 - [فول‌نود Zebra](/zcash-tech/zebra-full-node) — پیاده‌سازی نودی که Zallet در کنار آن کار می‌کند
 - [فول‌نودها](/zcash-tech/full-nodes) — اجرای یک فول‌نود شامل چه چیزهایی است و چرا ممکن است به آن نیاز داشته باشید
-- [کیف‌پول‌ها](/using-zcash/wallets) — گزینه‌های کیف‌پول سبک‌تر، اگر فول‌نود بیش از نیاز شما است
+- [کیف‌های پول](/using-zcash/wallets) — گزینه‌های کیف‌پول سبک‌تر، اگر فول‌نود بیش از نیاز شما است
 - [تراکنش‌ها](/using-zcash/transactions) — تفاوت تراکنش‌های محافظت‌شده و شفاف

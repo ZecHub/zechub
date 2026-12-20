@@ -1,32 +1,15 @@
-# ZAP1 Ɖaseɖigbalɛ ƒe Ɖoɖo
+# ZAP1 Protocol Ɖaseɖefia
 
-ZAP1 nye open-source attestation protocol na Zcash. Eŋlɔ agbenɔnɔ ƒe nudzɔdzɔwo siwo woɖo ɖe ɖoɖo me ɖe BLAKE2b Merkle ti me, eye wòde ti la ƒe ke ɖe ɖoɖonu dzi [on-chain] to Orchard ɣaɣla [shielded] nya kpui [memo]wo me. Ame sia ame ate ŋu akpɔ ɖaseɖigbalɛ [proof]wo ƒe nyateƒe. Nudzɔdzɔ ƒe datawo nɔ ɣaɣla me.
+ZAP1 naa dɔwɔƒe la ŋuŋlɔɖe be nu aɖe dzɔ, abe dɔwɔwɔ ƒe ɖoɖo, fexexe [payment] alo tsɔtsɔe yi teƒe bubu ene, eye wòŋlɔ nuŋɔŋlɔwo ƒe detanyawo ɖe anyi o. Wotsɔ nu dzɔdzɔawo ƒe hashwo wɔ Merkle tree, eye tree la ƒe akaɖedzi koe woyɔ ɖe Zcash dzi, le nya kpui [memo] ɣaɣla [shielded] me. Ame sia ame si le ɖaseɖigbalɛ [proof] la si ate ŋu akpɔe le ɖoɖonu [chain] la nu. Nu dzɔdzɔawo ƒe nyatakaka le ɣaɣla [privacy] me.
 
-## Ale si wòwɔa dɔe
+> **Status:** ZAP1 nye dɔwɔƒe si woyɔa ɖe mɔ̃nu le, eye ame bubuwoe wɔe, menye Zcash ŋuti ɖoɖo si wotsɔe se o. Eƒe ZIP ŋɔŋlɔɖe, [PR #1243](https://github.com/zcash/zips/pull/1243), le afi ma hã, wolee kpɔm le November 2026.
 
-Dzikpɔlawo ŋlɔ nudzɔdzɔ ƒomeviwo (deploymentwo, fexexewo [payments], transferwo, kple bubuawo) eye woɖo wo ɖe ZAP1 instance aɖe me. Nudzɔdzɔ sia sia wɔa leaf hash aɖe kple domain-separated BLAKE2b-256. Leafwo ƒoa nu ɖe Merkle ti me. Ne woɖo teƒe si woɖo ɖa la, woɖe ti la ƒe ke ɖe ZAP1:09 nya kpui me eye woɖe eƒe teƒe ɖe Zcash me le ɣaɣla gaɖoɖo [transaction] aɖe me.
+## Ale si wòwɔna
 
-Ame sia ame si le leaf hash aɖe asi la ate ŋu aɖo kpekpeɖeŋu blibo tso leaf la dzi yi ti la ƒe ke gbɔ, eye tso afima yi ɖo ɖoɖonu [chain] dzi ƒe anchor gbɔ, evɔ mekpɔ dzikpɔla la dzi o.
-
-## Nɔnɔme veviwo
-
-- **Application-agnostic**: Zcash dzikpɔla sia sia ate ŋu aɖo eya ŋutɔ ƒe nudzɔdzɔ ƒomeviwo kple personalization stringwo
-- **ɣaɣla-wɔwɔ**: Woha nudzɔdzɔ ƒe payloadwo hafi woade wo ƒe teƒe ɖe ɖoɖonu dzi. Hashwo koe yina ɖe ɖoɖonu dzi.
-- **Ame bubuwo hã ate ŋu akpɔe ƒe nyateƒe**: Ɖasekpe la kple ɖoɖonu ƒe mɔɖoƒe koe hiã na verification. Dzikpɔla ƒe dzikpɔkpɔ mele mkpa o.
-- **ZIP 302 compatible**: ZAP1 le ɖoɖo ɖe ZIP 302 partType aɖe ŋu na attestation payload la
-
-## Nu siwo le eme
-
-- Reference implementation (Rust, MIT licensed)
-- Verification SDK le crates.io (Rust + 83KB WASM)
-- JavaScript SDK le npm
-- Universal memo decoder (eɖea ZAP1, ZIP 302 TVLV, text, binary, kple nya kpui si me nu aɖeke mele o)
-- Conformance kit kple API check 29 kple protocol check 14
-- FROST 2-of-3 threshold signing design na amehawo ƒe anchor broadcasting
-- ZIP draft PR #1243 le review me
-- Mainnet anchor 4 kple leaf 14 le March 2026 me
-
-## Architecture
+1. **Ŋlɔ nuŋlɔɖi ƒomeviwo.** Dɔwɔla la tia nuŋlɔɖi siwo le eƒe susu me (deployments, fexexe [payment]wo, transferwo), eye wòɖo wo ɖe eya ŋutɔ ƒe ZAP1 instance me.
+2. **Wòha nuŋlɔɖi ɖesiaɖe ƒe hash.** Nuŋlɔɖi ɖesiaɖe zu leaf, wohae kple domain-separated BLAKE2b-256, eye wotsɔ leafwo kɔ ɖe Merkle tree me.
+3. **Wòɖo xexlẽdzesi la ƒe gbɔ.** Ne threshold va se ɖo la, woɖo xexlẽdzesi la ɖe `ZAP1:09` nya kpui [memo] me, eye woɖo-e le ɣaɣla [shielded] Orchard gaɖoɖo [transaction] me.
+4. **Wòkpɔe nyuie.** Ame sia ame si le leaf hash la ŋu ate ŋu akplɔ mɔ tso leaf la gbɔ yi xexlẽdzesi la gbɔ, eye wòava ɖo ɖoɖonu dzi [on-chain] xexlẽdzesi la ŋu, evɔ meɖoa dzi se operator la o.
 
 ```
 Your app  -->  ZAP1 API  -->  Merkle tree  -->  Zcash anchor
@@ -35,14 +18,33 @@ Your app  -->  ZAP1 API  -->  Merkle tree  -->  Zcash anchor
           (DEPLOYMENT, etc)                    (ZAP1:09:{root})
 ```
 
-Dzikpɔla sia sia wɔa eya ŋutɔ ƒe ZAP1 instance kple eya ŋutɔ ƒe keywo, Merkle ti, kple anchorwo. State aɖeke mele dzikpɔlawo dome o.
+Dɔwɔla ɖesiaɖe wɔa eya ŋutɔ ƒe instance, kple eya ŋutɔ ƒe kpeawo, tree kple akaɖedziwo. Nu aɖeke mele dɔwɔlaawo dome ɖiɖim o.
 
-## Afi si nàsrɔ nu ge ɖe eme akpɔ
+## Nɔnɔme veviwo
 
-- Source: [github.com/Frontier-Compute/zap1](https://github.com/Frontier-Compute/zap1)
-- Verification SDK: [crates.io/crates/zap1-verify](https://crates.io/crates/zap1-verify)
-- Memo decoder: [crates.io/crates/zcash-memo-decode](https://crates.io/crates/zcash-memo-decode)
-- Protocol spec: [ONCHAIN_PROTOCOL.md](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
-- ZIP draft: [PR #1243](https://github.com/zcash/zips/pull/1243)
-- Live API: [pay.frontiercompute.io/protocol/info](https://pay.frontiercompute.io/protocol/info)
-- Operator guide: [OPERATOR_GUIDE.md](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
+- **Wome tsɔa dɔwɔƒe ɖeka pɛ o:** Zcash dɔwɔla sia dɔwɔla ate ŋu aɖo eya ŋutɔ ƒe nu dzɔdzɔ ƒomeviwo kple personalisation strings.
+- **Ɖea ɣaɣla ta:** Wɔa hash na nu dzɔdzɔwo ƒe nyatakaka vevie la gbã, ale be hashwo ko wòtoa ɖoɖonu la dzi.
+- **Ate ŋu akpɔ ɖase le eya ŋutɔ ƒe ŋusẽnu dzi:** Be wòakpɔ ɖase aɖe la, proof bundle la kple ɖoɖonu la gbɔkpɔ ko wòhiã, menye nu aɖeke tso dɔwɔla la gbɔ o.
+- **Eyi ta be wòakpɔ ZIP 302:** `ZAP1:09` nya kpui si wòle fifia nye ɖoɖo si wòtsɔna le ɣeyiɣi si le tsatre me. Ta si wòɖo ɖe anyi lae nye be woaŋlɔ attestation la abe [ZIP 302](https://zips.z.cash/zip-0302) payload ƒomevi ene ne ZIP la va ɖo nu.
+
+## Nu siwo li
+
+| Ɖoɖo ƒe akpa | Detanyawo |
+|---|---|
+| Nɔnɔmetata ƒe dɔwɔwɔ | Rust, wòɖo MIT ƒe lɔlɔ̃nu |
+| Ɖasekpɔ SDK | Rust crate le crates.io dzi, kple WASM build |
+| JavaScript SDK | Wotsɔe ɖe npm dzi |
+| Nya kpui ƒe decoder | Ena be wòanya ZAP1, ZIP 302 TVLV, nuŋɔŋlɔ, binary kple nya kpui si me nu mele o |
+| Conformance kit | API kpɔɖeŋu 29 kple protocol kpɔɖeŋu 14 |
+| Ame geɖe ƒe akaɖedzi ɖoɖo | FROST 2-of-3 threshold signing ɖoɖo si woatsɔ akaɖedziwo aɖo ɖe broadcast dzi |
+
+Le March 2026 me la, dɔwɔƒe la ɖe mainnet akaɖedzi 4 siwo kpɔ agba 14 ta. Nɔnɔme siawo tso ɣeyiɣi ma me. Kpɔ dɔwɔƒe la ƒe repository be nànya xexlẽdzesi siwo li fifia.
+
+## Nɔnɔmetatawo
+
+- [Dɔwɔwɔ ƒe kɔd](https://github.com/Frontier-Compute/zap1)
+- [Protocol ƒe ŋɔŋlɔɖe](https://github.com/Frontier-Compute/zap1/blob/main/ONCHAIN_PROTOCOL.md)
+- [Dɔwɔla ƒe mɔfiame](https://github.com/Frontier-Compute/zap1/blob/main/OPERATOR_GUIDE.md)
+- [Ɖasekpɔ SDK (`zap1-verify`)](https://crates.io/crates/zap1-verify)
+- [Nya kpui decoder (`zcash-memo-decode`)](https://crates.io/crates/zcash-memo-decode)
+- [ZIP ŋɔŋlɔɖe, PR #1243](https://github.com/zcash/zips/pull/1243)

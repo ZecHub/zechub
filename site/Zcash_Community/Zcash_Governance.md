@@ -125,7 +125,7 @@ Zcash governance is a mix of "on-chain protocol rules" and "off-chain social con
 
 ## 5. Related Resources
 
-- Official funding explainer -> [z.cash/network funding section](https://z.cash/network/?funding=#funding)  
+- Official funding explainer -> [Zcash NU6.1 funding model](https://z.cash/upgrade/nu6-1/)
 - ZIP 1015 (NU6 funding change) -> [zips.z.cash/zip-1015](https://zips.z.cash/zip-1015)  
 - ZIP 1016 (coinholder model, live since NU6.1) -> [zips.z.cash/zip-1016](https://zips.z.cash/zip-1016)  
 - Zcash Improvement Proposals -> [zips.z.cash](https://zips.z.cash)  

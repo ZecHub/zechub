@@ -1,58 +1,68 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Electric_Coin_Company.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Ibe"/>
-</a>
+# Electric Coin Company
 
-# <img src="/content-images/image-2024-02-03-164918723-f59419848a.webp" alt="Ederede ọzọ" width="50"/>    Electric Coin Company (Ọdịda Anyanwụ)
-[Weebụsaịtị](https://electriccoin.co) - [GitHub](https://github.com/zodl-inc) - [X/Twitter](https://x.com/ElectricCoinCo)
+**Electric Coin Company (ECC)** malitere Zcash na 2016 ma duzie mmepe ya n’ọtụtụ oge akụkọ ihe mere eme netwọkụ ahụ. Ndị otu ya niile gbara arụkwaghịm na Jenụwarị 2026, ọrụ ahụ na-aga n’ihu ugbu a na [ZODL](/zcash-organizations/zodl).
 
-> **Banyere njikọ GitHub ahụ.** Ebe nchekwa ECC dị na `zodl-inc`. Nke ahụ bụ otu nzukọ ahụ, nke a gbanwere aha ya mgbe ndị otu ahụ kwagara [ZODL](/zcash-organizations/zodl). Ndị ọzọ na-enweghị njikọ debara aha ochie `github.com/Electric-Coin-Company` na Mee 2026, ọ nweghịkwa ihe jikọrọ ya na ECC ma ọ bụ ZODL, ya mere atụkwasịla koodu e bipụtara ebe ahụ obi.
+> **Ọnọdụ.** ECC enwekwaghị ndị otu mmepe. Ndị ọrụ ya gbara arụkwaghịm na 7 Jenụwarị 2026, ndị otu mbụ ahụ wee gaa guzobe ZODL. Ibe a na-edekọ ihe ECC rụrụ na ihe mere mechaa. Maka ọrụ e-akpa ego (wallet) na protocol dị ugbu a, lee [ZODL](/zcash-organizations/zodl).
 
-## Nkwupụta Ebumnuche
+<OrgLinks items='[{"label": "Website", "href": "https://electriccoin.co"}, {"label": "X/Twitter", "href": "https://x.com/ElectricCoinCo"}, {"label": "GitHub (now ZODL)", "href": "https://github.com/zodl-inc"}]' />
 
-Ebumnuche na ECC bụ ime ka nnwere onwe akụ na ụba sie ike. Nzuzo ego [financial privacy] bụ isi nke mbọ a, ma dị mkpa iji chebe ùgwù mmadụ, nchekwa, ikike mmadụ ịchị onwe ya, na nkwenye. Inweta Nzuzo ego kwesịkwara ịdị mfe dịka imechi ákwà mgbochi n'ụlọ gị. Ma mgbe Web2 pụtara, ike aghọọla nke etinyere n'aka mmadụ ole na ole, ndị na-achịkwa ya abanyeworị n'ime ime ụlọ gị. Ị nweghị ike imechi ákwà mgbochi ahụ. Anyị ga-ewu ihe ọhụrụ.
-Usoro ọhụrụ a nke ngwá ọrụ ego, nke mmadụ niile nwere ike iji, ga-adị mfe maka ndị ọrụ, nwee Nzuzo zuru ezu ma nwee nhọrọ maka ikpughe ozi, akụrụngwa na-akwado ya ga-agbasakwa ma sie ike.
+## Ebumnuche
 
-## Zodl, nke a na-akpọbu Zashi:  [iOS](https://apps.apple.com/us/app/zashi-zcash-wallet/id1672392439) - [Android](https://play.google.com/store/apps/details?id=co.electriccoin.zcash) - [F-Droid](https://f-droid.org/en/packages/co.electriccoin.zcash.foss/)
+ECC kọwara ebumnuche ya dị ka inyere ndị mmadụ aka inwe nnwere onwe akụ na ụba, ebe Nzuzo (privacy) bụ isi ya. O kwuru na ịkwụ ụgwọ na nzuzo kwesịrị ịdị mfe dịka imechi ákwà mgbochi n’ụlọ, nakwa na ngwá ọrụ maka ya kwesịrị ịdị mfe iji, bụrụ nke na-echekwa nzuzo na ndabara ma nwee nhọrọ ikpughe ozi, ma dabere n’ihe owuwu kesara.
 
-E wuru maka Kwụọ ụhwọ Nzuzo [Private Payments]. Zashi bụ e-akpa ego [wallet] ZEC nke e chebere echebe [shielded] maka Azụmahia dijitalụ nwere Nzobe ederede [encrypted digital transactions], nke ECC wuru ma wepụta na 2024.
+## Usoro oge
 
-E mere ya iji kpọbata ndị enyi na ezinụlọ n'ime Zcash na ịkwụ ụgwọ dijitalụ nke Nzuzo, site na njirimara dị mfe nke ga-eme ka ndị na-enwebughị ahụmịhe crypto nwee ike ịhazi e-akpa ego, nweta ZEC, ma malite Azụmahia n'ime nkeji ole na ole.
+| Mgbe | Ihe mere |
+|---|---|
+| 2016 | Zcash malitere. ECC, nke a na-akpọzi Zcash Company, duziri mmepe ya. |
+| Ọktoba 2018 | Network upgrade nke Sapling malitere ịrụ ọrụ. |
+| Febụwarị 2019 | A gbanwere aha Zcash Company ka ọ bụrụ Electric Coin Company. |
+| 2022 | NU5 malitere ịrụ ọrụ ya na sistemụ nkwenye Halo 2. |
+| 2024 | ECC wepụtara e-akpa ego Zashi. |
+| Disemba 2025 | ECC hazigharịrị otu injinia ya gburugburu e-akpa ego Zashi. |
+| 7 Jenụwarị 2026 | Ndị ọrụ ECC niile gbara arụkwaghịm. |
+| Febụwarị 2026 | A gbanwere aha Zashi ka ọ bụrụ Zodl, n’okpuru ZODL. |
 
-A gbanwere aha e-akpa ego ahụ ka ọ bụrụ **Zodl** na Febrụwarị 2026 mgbe ndị otu ahụ kwagara ZODL. Ndị ọrụ dịbu adịghị mkpa ime ihe ọ bụla, ebe ngwa ahụ gbanwere aha ya n'oge mmelite ya ọzọ, nke mere njikọ ụlọ ahịa ndị dị n'elu ji emeghe Zodl. A na-elekọta ya ugbu a n'ebe ahụ kama ịbụ ECC, ya mere lee ibe [ZODL ahụ](/zcash-organizations/zodl) maka ozi ugbu a.
+## Ihe ECC wuru
 
-Njikọta e wuru n'oge afọ ECC:
-- [Coinbase:](https://electriccoin.co/blog/coinbase-zashi-1-2-release/) ndị ọhụrụ na crypto nwere ike ịzụta ZEC ozugbo n'ime e-akpa ego ahụ, na-enweghị nsogbu nke ịdebanye aha akaụntụ, KYC, na iwepụ mkpụrụ ego na exchange.
+### Protocol
 
-- [Flexa:](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/) na-eme ka iji ZEC n'ezie dị mfe, na-enye ndị ọrụ ọhụrụ ohere imefu ya n'ọtụtụ puku ebe azụmaahịa dịka Barnes & Noble, GameStop, na Chipotle.
+- **Zcash n’onwe ya.** ECC [malitere Zcash](https://electriccoin.co/blog/zcash-begins/) ma were ọtụtụ n’ime ndị otu mmepe bụ isi n’ọrụ.
+- **Sapling.** Network upgrade [Sapling](https://electriccoin.co/blog/sapling-activation-complete/) mere ka Azụmahia (transaction) nke e chebere echebe (shielded) dị mfe ma dị fechaa nke ukwuu. ECC kọrọ na oge a na-eji arụ Azụmahia belatara 90%, ebe ebe nchekwa e ji arụ ọrụ belatara ihe karịrị 97%. Nke a mere ka Azụmahia e chebere echebe nwee ike ịrụ ọrụ na ekwentị na nke mbụ.
+- **NU5 na Halo 2.** [NU5](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) webatara sistemụ nkwenye Halo 2, nke wepụrụ trusted setup maka pool e chebere echebe kachasị ọhụrụ. Ọ na-arụ ọrụ na mainnet kemgbe 2022.
+- **zcashd.** Full node Zcash mbụ, nke ECC mepụtara ma na-elekọta. Ewepụla ya n’ọrụ, Zebra na Zallet nọchikwara ya. Lee [Full Nodes](/zcash-tech/full-nodes).
 
-- [Keystone:](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/) bụ nnukwu ọganihu maka obodo Zcash nke e jirila ọtụtụ afọ wulite. Njikọta a na-egosi nnukwu mmalite ọhụrụ n'ịdị mfe iji Zcash, site n'ikwe ka e debe ZEC nke e chebere echebe n'ebe nchekwa oyi.
+### E-akpa ego Zashi
 
-## Nnyocha na Mmepe
+Zashi bụ e-akpa ego e chebere echebe nke onye ji ya na-achịkwa, e wepụtara na 2024. E mere ya ka ndị na-amaghị ihe gbasara crypto nwee ike ịtọ e-akpa ego, nweta ZEC ma malite izipu Kwụọ ụhwọ na nzuzo n’ime nkeji ole na ole. Na Febụwarị 2026, a gbanwere aha ya ka ọ bụrụ **Zodl**, ZODL na-elekọtakwa ya ugbu a. Njikọ ụlọ ahịa maka e-akpa ego ahụ na-eduga na Zodl. Lee ibe [ZODL](/zcash-organizations/zodl) maka e-akpa ego dị ugbu a.
 
-Ndị otu ahụ edugola ọganihu ndị a ma ama n'ọtụtụ oge, nke mbụ bụ [mwepụta Zcash](https://electriccoin.co/blog/zcash-begins/) dịka ojiji azụmahịa mbụ n'ụwa nke Zero-Knowledge Proofs.
+Ihe agbakwunyere n’ime ya n’oge afọ ECC:
 
-Ọtụtụ ndị ọzọ sochiri, dịka [Sapling network upgrade](https://electriccoin.co/blog/sapling-activation-complete/) nke na-enye Azụmahia dị mfe karị, nke e chebere echebe, yana mbelata oge nke 90% maka iwulite Azụmahia, na mbelata ebe nchekwa karịrị 97%, nke mere ka Azụmahia nke e chebere echebe kwe omume na ngwaọrụ mkpanaaka maka oge mbụ.
+- [Coinbase](https://electriccoin.co/blog/coinbase-zashi-1-2-release/): zụta ZEC n’ime e-akpa ego, n’ejighị mepee akaụntụ na exchange ma wepụ ego.
+- [Flexa](https://electriccoin.co/blog/zashi-flexa-integration-is-here-spend-zec-at-thousands-of-retailers/): jiri ZEC kwụọ ụgwọ n’ụlọ ahịa ndị na-anabata Kwụọ ụhwọ Flexa.
+- [Keystone](https://electriccoin.co/blog/drumroll-please-introducing-zashi-keystone-hardware-wallet-integration-for-shielded-zec/): idobe ZEC e chebere echebe n’ebe oyi dị na hardware wallet.
 
-Ọganihu kachasị mkpa bụ nke kachasị ọhụrụ. [Ịmepụta na itinye n'ọrụ](https://electriccoin.co/blog/nu5-activates-on-mainnet-eliminating-trusted-setup-and-launching-a-new-era-for-zcash/) usoro proof halo2 na-enweghị ntụkwasị obi na Network Upgrade 5 maka Zcash. Nke a wepụrụ trusted setup ma malite oge ọhụrụ maka Zcash. Kemgbe 2022, nke a na-arụ ọrụ na Mainnet Zcash ma na-enye ndị ọrụ ohere iji usoro dị nchebe karịa ma dị mfe imelite maka protocol Kwụọ ụhwọ ha. 
+## Nhazi na ego
 
-## Mmekọrịta & Mmekorita 
+ECC bụ ụlọ ọrụ azụmahịa e guzobere iji nweta uru, nke Bootstrap Project nwere kpamkpam; ọ bụ otu anaghị akwụ ụgwọ 501(c)(3) nke na-achịkwa ya. Bootstrap na ECC nwere nke ọ bụla kọmitii ndị nduzi, ECC nwekwara otu ndị ndụmọdụ sayensị.
 
-Ndị otu ECC na-akwado ma na-atụnye aka n'usoro ndụ Zcash n'ọtụtụ ụzọ, na-esokwa ndị otu dị n'ime na ndị dị n'èzí arụkọ ọrụ mgbe niile iji nyere aka lekọta ma melite protocol Zcash. 
+N’ọtụtụ oge akụkọ ihe mere eme Zcash, ECC na-enweta ego site n’òkè ụgwọ block e debere maka mmepe. A kọwara etu e si ekewa ego ahụ na mgbanwe ndị e mere na ya na [Ego Mmepe](/start-here/development-fund) na [Zcash Nchịkọta Ego na Gọọmentị](/zcash-community/zcash-governance). ECC bipụtara nkọwa gbasara ego n’akụkọ nghọta doro anya dị na [blọọgụ](https://electriccoin.co/blog/) ya.
 
-Mmekọrịta gụnyere iso Gemini arụ ọrụ iji mee Azụmahia nke e chebere echebe n'elu ikpo okwu ha, Flexa iji mee ka ịkwụ ụgwọ mkpanaaka Zcash dị mfe n'ebe azụmaahịa, ụlọ ọrụ hardware wallet dịka Keystone iji mee nchekwa oyi nke ZEC nke e chebere echebe, Brave maka nkwado Zcash na ihe nchọgharị, na ndị otu ndị ọzọ n'usoro ndụ Zcash iji wetara Zcash nkwalite. 
+## Ọpụpụ nke Jenụwarị 2026
 
-ECC bụkwa onye nkwado mpako nke [PGPforCrypto](https://x.com/pgpforcrypto), usoro nzukọ na-achịkọta ndị ọkachamara, ndị nwere mmasị, na ndị ọzụzụ na mpaghara cryptocurrency iji kparịta mmepe, kesaa nghọta, ma kwalite ntinye aka obodo. Onye otu Board na VP of Strategic Alliances na Electric Coin Co, Paul Brigner, na-eduga PGPforCrypto.
+Na 7 Jenụwarị 2026, onye isi ECC, Josh Swihart, kwupụtara na X na ndị otu ahụ niile agbaala arụkwaghịm. Ọ kọwara ya dị ka ịchụpụ na-enweghị nkwupụta doro anya: n’akụkọ ya, mgbanwe ndị ọtụtụ n’ime ndị otu bọọdụ Bootstrap mere mere ka ọ ghara ikwe omume iji iguzosi ike n’ezi ihe rụọ ọrụ ahụ. Ndị otu ahụ kwuru na ha ga-eguzobe ụlọ ọrụ ọhụrụ ka ha gaa n’ihu na-arụpụta Zcash, nakwa na ihe ọ bụla emetụtaghị protocol ahụ n’onwe ya. Ịkọ akụkọ e mere n’oge ahụ dị na [The Block](https://www.theblock.co/post/384737/zcash-developers-form-new-company).
 
-## Iwu & Usoro Nchịkwa
+Ndị sonyere nyere nkọwa dị iche iche banyere esemokwu ahụ, ibe a anaghị akwado otu akụkụ. [Nchịkọta Ego na Gọọmentị](/zcash-community/zcash-governance) na-enye nkọwa sara mbara banyere ihe ndị butere ya. Ihe akụkụ abụọ ahụ kwuru bụ na netwọkụ Zcash gara n’ihu na-arụ ọrụ dịka ọ na-adị, nakwa na ngwanrọ ya bụ nke isi mmalite ya ghe oghe, ọ bụghịkwa otu ụlọ ọrụ nwe ya.
 
-Nghọta na nduzi ECC gbasara Nzuzo on-chain na ihe ọ pụtara maka nchekwa onwe onye na nke mba bara uru nke ukwuu nye ndị na-eme iwu. E meela mbọ mgbe niile iji duzie iwu n'ụzọ kwesịrị ekwesị ebe o kwere omume kemgbe e hiwere ECC. 
+## Ibe ndị metụtara ya
 
-Ihe atụ nke iru ndị ọzọ gụnyere mkparịta ụka na Financial Action Task Force (FATF), na isonye n'nzukọ ndị butere aro nzukọ ahụ maka ngalaba cryptocurrency. N'ihi mbọ ndị a, Zcash ghọrọ nke New York State Department of Financial Services (NYDFS) kwadoro, cryptocurrency naanị ya na-echebe Nzuzo nke mere otú ahụ. 
+- [ZODL](/zcash-organizations/zodl): òtù ndị otu mbụ ECC guzobere, na e-akpa ego Zodl
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): na-elekọta Zebra, node nọchiri zcashd
+- [Ego Mmepe](/start-here/development-fund): etu ụgwọ block si nye mmepe ego
+- [Zcash Nchịkọta Ego na Gọọmentị](/zcash-community/zcash-governance): ndị na-enye Zcash ego na ndị na-achịkwa ya taa
 
-## Nhazi Nzukọ
+## Ebe e si nweta ozi
 
-Electric Coin Company bụ nke Bootstrap Project nwe kpamkpam. Bootstrap Project bụ 501(c)(3) raara nye ime ka mmadụ niile ka mma site na teknụzụ, nchọpụta sayensị, agụmakwụkwọ na nhazi mmadụ. Ma Bootstrap na Electric Coin Company nwere board of directors, ma Electric Coin Company nwekwara Scientific Advisory Group.
-
-## Nkwado Ego
-
-Enwere ike ịhụ ozi gbasara nkwado ego, otu esi eji ego, na ozi ndị ọzọ metụtara ya na Transparency Reports na [blọgụ](https://electriccoin.co/blog/) ha.
+- [Zcash Company gbanwere aha ka ọ bụrụ Electric Coin Company](https://www.theblock.co/linked/13086/zcash-company-rebrands-to-electric-coin-company), The Block
+- [Zcash ndị mmepe hapụrụ ọrụ, guzobe ụlọ ọrụ ọhụrụ mgbe ha na bọọdụ sere okwu](https://www.theblock.co/post/384737/zcash-developers-form-new-company), The Block
+- [ECC blọọgụ](https://electriccoin.co/blog/), maka ọkwa gbasara Sapling, NU5 na Zashi ndị e jikọtara n’elu

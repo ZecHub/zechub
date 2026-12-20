@@ -1,171 +1,143 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Aceite doações privadas em ZEC como organização sem fins lucrativos dos EUA
+# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="ícone de finanças"/> Aceite doações privadas em ZEC como uma organização sem fins lucrativos dos EUA
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
   Intermediário - 10 min
 </span>
 
-> Esta página traz informações gerais, não aconselhamento jurídico ou tributário. As regras fiscais dos EUA mudam, então confira cada etapa com seu contador ou consultor tributário. Cada regra abaixo tem link para a fonte da IRS, verificada em outubro de 2026 com base na Publication 526 (para as declarações de 2025) e no Form 8283 (revisão de dezembro de 2025). O FAQ da IRS sobre moedas virtuais foi escrito para transações anteriores a 2025, então confira-o com as orientações atuais.
+> Esta página contém informações gerais, não aconselhamento jurídico ou fiscal. As regras tributárias dos EUA mudam, então confirme cada etapa com seu contador ou consultor fiscal. Cada regra abaixo tem um link para sua IRS fonte, verificada em outubro de 2026 com base na Publicação 526 (para declarações de 2025) e no Formulário 8283 (revisão de dezembro de 2025). A IRS FAQ sobre moeda virtual foi elaborada para transações anteriores a 2025, então confira-a com as orientações atuais.
 
-## Resumo
+Organizações beneficentes dos EUA podem aceitar ZEC mantendo privados os doadores e os saldos. Mantenha as doações em uma carteira protegida controlada pela organização, forneça aos doadores os comprovantes e os formulários IRS de que precisam e mantenha registros que seu contador possa verificar.
 
-- Mantenha as doações em uma carteira blindada controlada pela sua organização, não na carteira pessoal de um funcionário
-- O IRS trata o ZEC como propriedade, então uma doação em ZEC é uma contribuição não monetária
-- Para uma doação de US$ 250 ou mais, envie ao doador um reconhecimento por escrito que descreva o ZEC mas não atribua a ele um valor em dólares
-- Para doações acima de US$ 5.000, o doador precisa de uma avaliação qualificada, e você assina o Form 8283 dele
-- Se você vender o ZEC dentro de três anos após recebê-lo e tiver assinado a Section B do Form 8283 do doador, apresente o Form 8282
-- Um doador que permanece anônimo para você geralmente não pode deduzir uma doação de US$ 250 ou mais
+Este guia é para tesoureiros, responsáveis pela contabilidade e membros do conselho de organizações beneficentes 501(c)(3), igrejas e grupos comunitários, e para doadores que querem saber o que uma organização sem fins lucrativos precisa deles. Para pessoas físicas e criadores, consulte [Receba doações com privacidade](/zcash-use-cases/receive-donations-privately).
 
-<br/>
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de aviso"/> O problema
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Para quem é este guia?
+A maioria dos serviços de doação de criptomoedas para organizações beneficentes dos EUA fornece um endereço transparente ou converte a doação para você por meio de um. Em um endereço transparente, qualquer pessoa pode ver cada doação, seu valor e seu saldo. Um doador que doa de forma privada intencionalmente perde essa privacidade no momento em que a doação chega.
 
-- Instituições de caridade 501(c)(3), igrejas e grupos comunitários dos EUA que querem aceitar ZEC
-- Tesoureiros, contadores e membros do conselho que estão configurando doações em cripto
-- Doadores que querem saber o que uma organização sem fins lucrativos precisa deles
-
-Para pessoas físicas e criadores de conteúdo, veja [Receba doações de forma privada](/zcash-use-cases/receive-donations-privately).
+Uma organização sem fins lucrativos também tem documentação que uma pessoa física não tem: comprovantes de doação, formulários IRS para doações maiores e uma declaração anual. Privacidade e essa documentação podem coexistir, desde que você se organize antes de receber a primeira doação.
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> O problema
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de cadeado"/> O que permanece privado e o que não
 
-A maioria dos serviços de doação em cripto para instituições de caridade dos EUA fornece um endereço transparente ou converte a doação para você por meio de um. Em um endereço transparente, qualquer pessoa pode ver cada doação, o valor dela e o seu saldo. Um doador que doa de forma privada de propósito perde essa privacidade no momento em que a doação chega.
-
-Uma organização sem fins lucrativos também tem uma papelada que uma pessoa física não tem: recibos para doadores, formulários da IRS para doações maiores e uma declaração anual. A privacidade e essa papelada podem funcionar juntas, desde que você as planeje antes da chegada da primeira doação.
-
-<br/>
-
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> O que permanece privado e o que não permanece
-
-| | Doação blindada para o seu endereço blindado |
+| | Doação protegida para seu endereço protegido |
 |---|---|
-| O público | Não consegue ver o doador, o seu endereço nem o valor |
-| Sua organização | Vê o valor e qualquer memorando; vê o doador apenas se ele contar a você |
-| Seu contador | Vê o que você compartilhar, por exemplo, com uma [chave de visualização](/zcash-tech/viewing-keys) |
-| Quando você vende | Se a sua corretora aceita apenas depósitos transparentes, o valor que você retira da pool blindada se torna público (veja [a catraca](/zcash-tech/the-turnstile)) |
+| O público | Não consegue ver o doador, seu endereço ou o valor |
+| Sua organização | Vê o valor e qualquer memorando; só vê o doador se ele se identificar |
+| Seu contador | Vê o que você compartilhar, por exemplo, com um [chave de visualização](/zcash-tech/viewing-keys) |
+| Quando você vende | Se sua corretora aceitar apenas depósitos transparentes, o valor que você retirar do pool protegido se tornará público (veja [a catraca](/zcash-tech/the-turnstile)) |
 
 <br/>
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de caixa de ferramentas"/> O que você precisa
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> O que você precisa
-
-- Uma política de aceitação de doações, aprovada pelo seu conselho, que inclua criptomoedas
-- Uma [carteira](/using-zcash/wallets) com endereços blindados, controlada pela organização
+- Uma política de aceitação de doações, aprovada pelo seu conselho, que abranja criptomoedas
+- Um [carteira](/using-zcash/wallets) com endereços protegidos, controlado pela organização
 - Uma conta em uma corretora em nome da organização, se você planeja converter ZEC em dólares
 - Um contador que já tenha lidado com doações não monetárias
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guia passo a passo
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de etapa"/> Guia passo a passo
 
-### Passo 1: Defina sua política
+### Etapa 1: Defina sua política
 
-Registre por escrito, e peça ao seu conselho que aprove:
+Registre por escrito e obtenha a aprovação do seu conselho para:
 - Quem pode movimentar fundos e se duas pessoas precisam aprovar cada movimentação
-- Se você vende cada doação imediatamente ou mantém parte em ZEC
-- Se você aceita doações anônimas e até qual valor
+- Se você vende cada doação assim que a recebe ou mantém parte dos ZEC
+- Se você aceita doações anônimas e até que valor
 
-### Passo 2: Configure uma carteira controlada pela organização
+### Etapa 2: Configure uma carteira controlada pela organização
 
 - Crie a carteira em um dispositivo da organização, não em um celular pessoal
-- Guarde a frase semente offline, com dois diretores que possam acessá-la individualmente
-- Para controle compartilhado, veja [Administre um tesouro comunitário privado](/zcash-use-cases/private-community-treasury)
+- Armazene a frase-semente offline, com dois responsáveis que possam acessá-la
+- Para controle compartilhado, consulte [Gerenciar um Tesouro Comunitário Privado](/zcash-use-cases/private-community-treasury)
 
-### Passo 3: Publique um endereço blindado
+### Etapa 3: Publique um endereço protegido
 
-- Compartilhe um endereço somente blindado na sua página de doações. Um [endereço unificado](/using-zcash/unified-addresses) começa com `u1`, mas também pode conter um receptor transparente, e então uma doação vinda de uma carteira somente transparente chega de forma pública. Use o endereço somente blindado da sua carteira, se ela oferecer um.
+- Compartilhe um endereço que aceite apenas pagamentos protegidos na sua página de doações. Um [endereço unificado](/using-zcash/unified-addresses) começa com `u1`, mas também pode conter um receptor transparente; nesse caso, uma doação enviada por uma carteira que aceita apenas pagamentos transparentes será recebida publicamente. Use o endereço que aceita apenas pagamentos protegidos da sua carteira, se ela oferecer um.
 - Não publique um endereço transparente (ele começa com `t1` ou `t3`)
-- Peça aos doadores que querem um recibo que coloquem o e-mail no [memorando](/using-zcash/memos). O memorando é criptografado, então somente a sua organização pode lê-lo.
+- Peça aos doadores que queiram um recibo para informar o e-mail no [memorando](/using-zcash/memos). O memo é criptografado, então somente a sua organização pode lê-lo.
 
-### Passo 4: Registre cada doação
+### Etapa 4: Registre cada doação
 
 Para cada doação, registre:
 - Data e hora do recebimento
 - Valor em ZEC
-- Valor em dólares americanos naquele momento e a fonte de preço que você usou
-- ID da transação e memorando
+- Valor em dólares americanos naquele momento e a fonte de preço usada
+- ID da transação e memo
 
-O IRS trata o ZEC como propriedade ([Notice 2014-21](https://www.irs.gov/pub/irs-drop/n-14-21.pdf)), então isso é uma contribuição não monetária na sua contabilidade. Para dar ao seu contador acesso somente leitura, veja [Mantendo registros com ZEC blindado](/zcash-use-cases/keeping-records-with-shielded-zec).
+O IRS considera ZEC uma propriedade ([Aviso 2014-21](https://www.irs.gov/pub/irs-drop/n-14-21.pdf)), então, nos seus livros contábeis, isso é uma contribuição não monetária. Para conceder ao seu contador acesso somente para leitura, consulte [Mantendo registros com ZEC protegido](/zcash-use-cases/keeping-records-with-shielded-zec).
 
-### Passo 5: Emita reconhecimento para doações de US$ 250 ou mais
+### Etapa 5: Confirme o recebimento de doações de $250 ou mais
 
-Um doador não pode deduzir uma doação única de US$ 250 ou mais sem um reconhecimento por escrito seu ([Publication 1771](https://www.irs.gov/pub/irs-pdf/p1771.pdf)). Para uma doação em ZEC, inclua:
+Um doador não pode deduzir uma única doação de $250 ou mais sem uma confirmação por escrito sua ([Publicação 1771](https://www.irs.gov/pub/irs-pdf/p1771.pdf)). Para uma doação de ZEC, inclua:
 - O nome da sua organização
 - A data em que você a recebeu
-- Uma descrição da doação, por exemplo "1,5 ZEC". Não atribua um valor em dólares: avaliar a doação é tarefa do doador.
-- Se você deu algo em troca, por exemplo "Nenhum bem ou serviço foi fornecido em troca desta contribuição."
+- Uma descrição da doação, por exemplo, "1.5 ZEC". Não informe um valor em dólares: cabe ao doador avaliar a doação.
+- Se você deu algo em troca, por exemplo, "Nenhum bem ou serviço foi fornecido em troca desta contribuição."
 
-O doador precisa tê-lo antes de apresentar a declaração de imposto de renda ([Publication 526](https://www.irs.gov/pub/irs-pdf/p526.pdf)). As organizações costumam enviá-lo até 31 de janeiro do ano seguinte; enviá-lo imediatamente é o mais simples.
+O doador precisa receber a confirmação antes de entregar a declaração de imposto de renda ([Publicação 526](https://www.irs.gov/pub/irs-pdf/p526.pdf)). As organizações costumam enviá-la até January 31 do ano seguinte; enviá-la imediatamente é o mais simples.
 
-### Passo 6: Assine o Form 8283 para doações acima de US$ 5.000
+### Etapa 6: Assine o Form 8283 para doações acima de $5,000
 
-Se um doador declarar mais de US$ 5.000, ele precisa de uma avaliação qualificada. Cripto não conta como valor mobiliário negociado publicamente, então a exigência de avaliação se aplica a ela ([Publication 526](https://www.irs.gov/pub/irs-pdf/p526.pdf), [CCA 202302012](https://www.irs.gov/pub/irs-wd/202302012.pdf)). O doador traz a você o [Form 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf), e você assina a parte do donatário na Section B. Sua assinatura confirma que você recebeu o ZEC naquela data; ela não confirma o valor declarado pelo doador ([FAQ da IRS, Q36](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
+Se um doador declarar mais de $5,000, ele precisará de uma avaliação qualificada. Criptomoedas não são consideradas valores mobiliários negociados publicamente, portanto a avaliação se aplica a elas ([Publicação 526](https://www.irs.gov/pub/irs-pdf/p526.pdf), [CCA 202302012](https://www.irs.gov/pub/irs-wd/202302012.pdf)). O doador apresenta a você o [Formulário 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf), e você assina a parte do donatário da Seção B. Sua assinatura confirma que você recebeu o ZEC naquela data; ela não confirma o valor declarado pelo doador ([Perguntas frequentes do IRS, Q36](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
 
-### Passo 7: Converta em dólares, se precisar
+### Etapa 7: Converta em dólares, se precisar
 
-- Verifique quais corretoras aceitam depósitos blindados em [Corretoras custodiantes](/using-zcash/custodial-exchanges). Muitas aceitam apenas depósitos transparentes.
-- Se a sua aceita apenas depósitos transparentes, mova o ZEC da sua carteira blindada para a corretora em uma única etapa, no momento da venda. Esse valor se torna público, mas suas outras doações e o seu saldo permanecem privados.
-- Se você vender o ZEC dentro de três anos após recebê-lo e tiver assinado a Section B do Form 8283 do doador, apresente o [Form 8282](https://www.irs.gov/pub/irs-pdf/f8282.pdf) em até 125 dias após a venda e envie uma cópia ao doador ([FAQ da IRS, Q37](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
+- Confira quais corretoras aceitam depósitos protegidos em [Exchanges custodiais](/using-zcash/custodial-exchanges). Muitas aceitam apenas depósitos transparentes.
+- Se a sua aceitar apenas depósitos transparentes, transfira o ZEC da sua carteira protegida para a corretora em uma única etapa, no momento da venda. Esse valor se tornará público, mas as outras doações e o saldo permanecerão privados.
+- Se você vender ZEC em até três anos após recebê-lo e tiver assinado a Seção B do Form 8283 do doador, entregue o [Formulário 8282](https://www.irs.gov/pub/irs-pdf/f8282.pdf) em até 125 dias após a venda e envie uma cópia ao doador ([Perguntas frequentes do IRS, Q37](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
 
-### Passo 8: Informe na sua declaração anual
+### Etapa 8: Informe na sua declaração anual
 
-Informe as doações em ZEC como contribuições não monetárias na sua declaração da série Form 990, com o [Schedule M](https://www.irs.gov/forms-pubs/about-schedule-m-form-990), se ele se aplicar a você. Pergunte ao seu contador como listar doações anônimas.
+Informe as doações de ZEC como contribuições não monetárias na sua declaração da série Form 990, com [Anexo M](https://www.irs.gov/forms-pubs/about-schedule-m-form-990), se isso se aplicar a você. Pergunte ao seu contador como informar doações anônimas.
+
+<br/>
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de usuário"/> Doadores anônimos: o que podem e não podem deduzir
+
+- Ter privacidade perante o público não é o mesmo que ser anônimo para você. Um doador pode doar de forma privada e ainda compartilhar o e-mail no memorando para receber um comprovante.
+- Um doador que permanece anônimo para você não pode receber uma confirmação, então não pode deduzir uma única doação de $250 ou mais.
+- Acima de $5,000, o doador também precisa de uma avaliação e da sua assinatura no Formulário 8283, o que significa informar quem é.
+- Para o doador, uma doação em ZEC mantida por mais de um ano geralmente pode ser deduzida pelo valor justo de mercado, sem imposto sobre ganhos de capital sobre a doação ([FAQ do IRS, Q34–Q35](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
+
+Inclua isso na sua página de doações para que os doadores possam escolher antes de doar.
 
 <br/>
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Doadores anônimos: o que eles podem e não podem deduzir
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de cancelamento"/> Erros comuns a evitar
 
-- Privacidade em relação ao público não é o mesmo que anonimato em relação a você. Um doador pode doar de forma privada e ainda assim compartilhar o e-mail no memorando para receber um recibo.
-- Um doador que permanece anônimo para você não pode receber um reconhecimento, então não pode deduzir uma doação única de US$ 250 ou mais.
-- Acima de US$ 5.000, o doador também precisa de uma avaliação e da sua assinatura no Form 8283, o que significa revelar a você quem ele é.
-- Para o doador, uma doação em ZEC mantido por mais de um ano geralmente é dedutível pelo valor justo de mercado, sem imposto sobre ganho de capital sobre a doação ([FAQ da IRS, Q34–Q35](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
-
-Informe isso na sua página de doações, para que os doadores possam escolher antes de doar.
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Erros comuns a evitar
-
-- Manter doações na carteira pessoal de um funcionário
-- Publicar um endereço transparente, ou um endereço de depósito de corretora, como seu endereço de doação
-- Colocar um valor em dólares no reconhecimento
-- Vender dentro de três anos e esquecer o Form 8282
-- Prometer dedução fiscal a doadores anônimos
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Você pode:
-- Aceitar ZEC sem expor seus doadores ou o seu saldo
-- Fornecer aos doadores a documentação de que precisam para deduzir a doação
-- Manter registros que o seu contador e o seu auditor podem verificar
+- Manter as doações na carteira pessoal de um membro da equipe
+- Publicar um endereço transparente ou um endereço de depósito de uma corretora como endereço para doações
+- Informar um valor em dólares no comprovante
+- Vender em até três anos e esquecer o Formulário 8282
+- ProPrometer aos doadores anônimos uma dedução fiscal
 
 <br/>
 
 ## Fontes
 
-- [IRS: Perguntas frequentes sobre transações com moedas virtuais](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions) (Q34–Q37 tratam de instituições de caridade)
-- [IRS Notice 2014-21](https://www.irs.gov/pub/irs-drop/n-14-21.pdf)
-- [IRS Publication 1771: Contribuições beneficentes, comprovação e divulgação](https://www.irs.gov/pub/irs-pdf/p1771.pdf)
-- [IRS Publication 526: Contribuições beneficentes](https://www.irs.gov/pub/irs-pdf/p526.pdf)
-- [IRS Publication 561: Determinação do valor de bens doados](https://www.irs.gov/pub/irs-pdf/p561.pdf)
-- [IRS Chief Counsel Advice 202302012: avaliações para doações em cripto](https://www.irs.gov/pub/irs-wd/202302012.pdf)
-- [Form 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf) e [Form 8282](https://www.irs.gov/pub/irs-pdf/f8282.pdf)
+- [IRS: Perguntas frequentes sobre transações com moeda virtual](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions) (Q34–Q37 tratam de instituições de caridade)
+- [Aviso do IRS 2014-21](https://www.irs.gov/pub/irs-drop/n-14-21.pdf)
+- [Publicação 1771 do IRS: contribuições beneficentes, comprovação e divulgação](https://www.irs.gov/pub/irs-pdf/p1771.pdf)
+- [Publicação 526 do IRS: Contribuições beneficentes](https://www.irs.gov/pub/irs-pdf/p526.pdf)
+- [Publicação 561 do IRS: Determinação do valor de bens doados](https://www.irs.gov/pub/irs-pdf/p561.pdf)
+- [Parecer do Conselheiro Jurídico-Chefe do IRS 202302012: avaliações de doações de criptomoedas](https://www.irs.gov/pub/irs-wd/202302012.pdf)
+- [Formulário 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf) e [Formulário 8282](https://www.irs.gov/pub/irs-pdf/f8282.pdf)
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Relacionados
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="ícone de elos de corrente"/> Relacionados
 
-- [Receba doações de forma privada](/zcash-use-cases/receive-donations-privately) - a mesma ideia para pessoas físicas
-- [Mantendo registros com ZEC blindado](/zcash-use-cases/keeping-records-with-shielded-zec) - memorandos e chaves de visualização para a sua contabilidade
-- [Viewing Keys](/zcash-tech/viewing-keys) - acesso somente leitura para um contador ou auditor
-- [A catraca](/zcash-tech/the-turnstile) - o que se torna público quando o ZEC sai de uma pool blindada
+- [Receba doações com privacidade](/zcash-use-cases/receive-donations-privately) - a mesma ideia para pessoas físicas
+- [Mantendo registros com ZEC protegido](/zcash-use-cases/keeping-records-with-shielded-zec) - memorandos e chaves de visualização para seus registros contábeis
+- [Chaves de visualização](/zcash-tech/viewing-keys) - acesso somente para leitura para um contador ou auditor
+- [A Catraca](/zcash-tech/the-turnstile) - o que se torna público quando ZEC sai de um pool protegido
 
 <br/>
 
-## Próximo passo
+## Próxima etapa
 
-- [Administre um tesouro comunitário privado](/zcash-use-cases/private-community-treasury)
+- [Onde doar ZEC](/zcash-use-cases/where-to-donate-zec)
 
 <br/>

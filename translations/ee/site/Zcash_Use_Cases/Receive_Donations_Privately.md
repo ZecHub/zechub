@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Xɔ nunanawo kple ɣaɣla le Zcash dzi
+# Xɔ nunana le ɣaɣla me kple Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Ametɔxɛ̃ — dakika 5
-</span>
+<span>Beginner - 5 min</span>
 
+Xɔ nunana, eye nàɖe wò ga si le wò gakotoku me, wò kpekpeɖeŋutɔwo alo wò ŋutinya fia ameawo o. Le gaɖoɖowo ƒe ɖoɖonu geɖewo dzi la, ame sia ame si kpɔ wò gaɖoƒe ƒe dzesi la ate ŋu axlẽ nu etɔ̃ siawo katã. Gaɖoƒe ƒe dzesi si le ɣaɣla me [shielded] Zcash na wo katã me. Nya sia ƒe akpa sia nye nuŋlɔɖi na nuŋlɔla, ame siwo kpe ɖe dɔ si le mɔ̃ dzi ƒe ƒuƒoƒo ŋu, habɔbɔwo kple ame sia ame si le kpekpeɖeŋu ƒom le internet dzi.
 
-## Nyatakaka kpuie
+## Nukata nunana siwo le ɣaɣla me
 
-- Zã **ɣaɣla [shielded] (z) gaɖoƒe ƒe dzesi**
-- Mègamaɖe nuwo ƒe ʋuʋuɖi [transparent] (t) gaɖoƒe ƒe dzesi fia amewo katã o
-- De dzi ɖe nunanaƒolaawo ŋu be woaɖo ga tso gakotoku ɣaɣlawɔlawo me
-- Nàtsi woaɖe wò ameƒomevi ƒe dzesi kple gaɖoɖowo [transactions] ƒoƒo teƒe
+Nunana gaɖoƒe si le ame sia ame ƒe nyateƒe me la ɖe wò ga si le wò gakotoku me, ame siwo ɖo ga na wò kple fexexe sia fexexe si nèxɔ va se ɖe fifia. Esia na wò kpekpeɖeŋutɔwo nɔ ameawo ƒe ŋku me, eye wò ɖe mɔ na ame siwo le ŋku dzɔm alo di be yewoatsɔ wò awɔ nu vɔ̃.
 
-<br/>
+Gaɖoɖowo siwo le ɣaɣla me [shielded] Zcash ɣa sender, xɔla kple ga si wodo la, ale be nàte ŋu axɔ kpekpeɖeŋu si me nàɖe wò ga ƒe ŋgɔgbeŋkɔ fia ameawo o.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Ame kawoe wòwɔe na?
-- Nuŋlɔla siwo xɔa nunanawo
-- Open-source ƒe amedzrowɔlawo
-- Hame siwo ƒoa ga nu
-- Ame sia ame si di be wòaxɔ gaƒe kpekpeɖeŋu le ɣaɣla me
+## Nu Siwo Hia Wò
 
-<br/>
+- Gakotoku si naa gaɖeƒe siwo le ɣaɣla me zã, abe Zodl alo Zingo! ene. Kpɔ [gakotoku ƒe nyatakakawo](/wallets) be nàkpɔ bubu geɖe.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Kuxi la
+## Ale si nàxɔ nunana
 
-Crypto ga geɖe ɖee nu sia nu fia:
-- Wò gakotoku [wallet] ƒe ga home
-- Ame si ɖo ga ɖa na wò
-- Wò gaɖoɖowo katã ƒe ŋutinya
+### Ɖoɖo 1: Wɔ gaɖoƒe si le ɣaɣla me
 
-Esia doa afɔku gãwo:
-- Ga ƒe ɣaɣla [privacy] ƒe bu
-- Ame ƒe dzadzraɖo alo kpɔkpɔ
-- Nunanaƒolaawo ƒe nuɖeɖefia le amewo ƒe ŋkume
+Ɖe wò gakotoku ŋu, eye wɔ gaɖoƒe ɖeka si ƒo gaɖeƒe geɖewo ƒu, si xɔla si le ɣaɣla me le eme. Gaɖeƒe siawo ƒe dzesiwoa dze egɔme kple `u1`. Gaɖeƒe siwo le ɣaɣla me xoxowo, siwo dze egɔme kple `zs`, zãa hã, gake gakotoku yeyeawo zãa gaɖeƒe ɖeka si ƒo gaɖeƒe geɖewo ƒu.
 
-<br/>
+### Ɖoɖo 2: Ɖe gaɖeƒe si le ɣaɣla me ko ɖe ameawo ŋkume
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Nu ka ta Zcash?
+Dee wò website, wò social profilewo kple wò nunana xɔƒe dzi, abe ŋɔŋlɔɖi ene kple QR code hã. Mèɖe gaɖeƒe si le nuwo ƒe ʋuʋuɖi me la ɖe ameawo ŋkume gbeɖe o, si dzea egɔme kple `t1` alo `t3`. Gaɖeƒe siwo le nuwo ƒe ʋuʋuɖi me la fia fexexe sia fexexe si nèxɔ.
 
-Zcash ƒe gaɖoɖo ɣaɣlawɔlawo ɣlaa:
-- Amedzidɔla ƒe gaɖoƒe ƒe dzesi
-- Amesi xɔ ga ƒe gaɖoƒe ƒe dzesi
-- Gaɖoɖo la ƒe ga home
+### Ɖoɖo 3: Gblɔ na nunanaɖela ale si wòawɔe
 
-Esia na wò ŋu nàxɔ ga **eye mèfia wò ga ƒe kadodo le amewo ŋkume o**.
+Bia wò kpekpeɖeŋutɔwo be woaɖo ga tso gakotoku si le ɣaɣla me. Nunanaɖela si ɖo ga tso gaɖeƒe si le nuwo ƒe ʋuʋuɖi me la ɖe eya ŋutɔ ƒe gaɖeƒe kple ga si wodo fia, togbɔ be wò ga si le wò gakotoku me la li ɣaɣla me hã. Ne ète ŋu la, tsɔ nya kpui ɖeka kpe ɖe wò axa ŋu, elabena gatrɔƒe aɖewo ɖea ZEC ko ɖe gaɖeƒe siwo le nuwo ƒe ʋuʋuɖi me.
 
-<br/>
+### Ɖoɖo 4: Ƒo nya kpui si me wòate ŋu akɔ ɖe edzi
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Nu si wòahiã
+Nunanaɖela ate ŋu atsɔ nya kpui si wòkɔ ɖe edzi kpe ɖe fexexe si le ɣaɣla me ŋu, abe ŋkɔ alo gbeɖeɖe ene. Gblɔ na wo be esia nye nu si woate ŋu awɔ alo mawɔ, eye wò ɖeka koe ate ŋu axlẽe.
 
-- Zcash gakotoku si wɔa dɔ kple gaɖoƒe ƒe dzesi ɣaɣlawɔlawo:
-  - Zodl
-  - Zingo!
-  - Gakotoku bubu siwo wɔa dɔ
+### Ɖoɖo 5: Wɔ wò gaɖeƒe si woana wò ŋkɔ do ɖa
 
-<br/>
+Mèŋlɔ gaɖeƒe la ɖe ŋkɔ kple nyatakaka siwo ku ɖe wò ŋutɔ ŋu siwo nèdi be woanɔ ɖa la gbɔ o. Zã gaɖeƒe bubu na dɔwɔƒe alo habɔbɔ siwo meku ɖe wo nɔewo ŋu o, ale be nunanaɖela ƒuƒoƒo ɖeka mate ŋu akpe ɖe bubu ŋu o.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Mɔfiame kple mɔfiame ƒe kplɔɖeŋu
+## Nu Vɔ̃ Siwo Wòle Be Nàƒo Tsa
 
-### Mɔfiame 1: Wɔ Gaɖoƒe Ƒe Dzesi Ɣaɣlawɔla
-Ʋu wò gakotoku dzi eye nàwɔ **z-gaɖoƒe ƒe dzesi**.
-Esia dzia egɔme zi geɖe kple: `zs...`
+- **Ɖe gaɖeƒe si le nuwo ƒe ʋuʋuɖi me ɖe ameawo ŋkume.** Wò fexexe siwo nèxɔ la katã azu ameawo ƒe nu.
+- **Ɖe gaɖeƒe la ɖe wò ŋutɔ ƒe ŋkɔ gbɔ.** Esia na ame sia ame ate ŋu akpe wò ŋkɔ kple gakotoku la ƒu.
+- **Zã gaɖeƒe ɖeka ake na nyawo siwo meku ɖe wo nɔewo ŋu o.** Esia na wo ƒe ameawo nɔewo ƒu.
+- **Mègblẽ gaɖeɖela siwo le nuwo ƒe ʋuʋuɖi me o.** Wo ƒe akpa si wodo ga la le ameawo ƒe nu, ale be gblɔ na nunanaɖela ale si woaɖo ga le ɣaɣla me.
 
+## Ɖoɖo Siwo Kpɔtɔ Ku
 
-### Mɔfiame 2: Maɖe Wò Gaɖoƒe Ƒe Dzesi Ɣaɣlawɔla Ko Fia
-
-- De wò z-gaɖoƒe ƒe dzesi ɖe:
-  - Nyaɖeɖeƒe
-  - Hame ƒe media
-  - Nunana ƒe axa me
-
-**Mègamaɖe nuwo ƒe ʋuʋuɖi (t) gaɖoƒe ƒe dzesi fia o.**
-
-### Mɔfiame 3: Kplɔ Nunanaƒolaawo (Edi be woawɔe o, gake woaɖe dzi)
-
-De dzi ɖe nunanaƒolaawo ŋu be woa:
-- Zã gakotoku siwo wɔa dɔ kple gaɖoɖo ɣaɣlawɔlawo
-- Ɖo ga tso gaƒuƒoƒo [pool] ɣaɣlawɔlawo me (menye nuwo ƒe ʋuʋuɖi o)
-
-### Mɔfiame 4: Lé Ɣaɣla Ƒe Nɔnɔme Vevie ƒe Mɔwo Me
-
-- Nàtsi woazã gaɖoƒe ƒe dzesi ma ke le ameƒomevi siwo me kaɖe o dome o
-- Mètsɔ wò gaɖoƒe ƒe dzesi ƒo wò ameƒomevi ƒe dzesi kple amewo ŋkume negbe nɛhiãe o
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Vodada Siwo Wòle Be Nàtsi Wo
-
-- Maɖe nuwo ƒe ʋuʋuɖi (t) gaɖoƒe ƒe dzesi fia  
-- De wò gakotoku kple wò ameƒomevi ƒe dzesi ɖe teƒe ɖeka  
-- Xɔ ga tso nuwo ƒe ʋuʋuɖi ƒe teƒewo me eye mèwɔe ɣaɣlawɔla o  
-- Zã gaɖoƒe ƒe dzesi ma ke le nɔnɔme vovovowo me  
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Nɛɖo
-
-Àte ŋu:
-- Xɔ nunanawo le ɣaɣla me
-- Dze wò kpekpeɖelawo ŋu
-- Tsi woaɖe wò ga ƒe dɔwɔwɔwo fia
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Nu siwo ƒe kadodo le
-
-- [Nu si gaɖoɖowo ƒuƒoƒe [Block] ƒe didiɖeɖe te ŋu akpɔ](/zcash-tech/what-a-block-explorer-can-see)
+- [Nu Si Gaɖoɖo ƒe Kpɔŋuɖoɖo Ɖe Ŋu Kpɔ](/zcash-tech/what-a-block-explorer-can-see)
 - [Gakotokuwo](/wallets)
+- [Xɔ Nunana Le ɣaɣla Me Abe USA Ƒe Habɔbɔ Si Meɖe Asi Le Nu Ŋu Ene](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-<br/>
+## Ŋgɔyiyi
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Ŋgɔyiyi
+**Ɖoɖo 1 tso 8 me**
 
-**Mɔfiame 1 le 6 me**
+Èsɔ nu si nàwɔ be nàxɔ ga le ɣaɣla me la dze.
 
-Wòsronu ale si nàxɔ ga le ɣaɣla me.
+## Ɖoɖo Si Kplɔe
 
-<br/>
-
-## Mɔfiame Si Kplɔe ɖo
-
-Yi dzi le wò mɔzɔzɔ me:
-
-- [Ɖo Ga Eye Mèƒo Wò Ameƒomevi Ƒe Dzesi Kplee O](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Ɖo Ga, Mègakpe Wò Ŋkɔ Kplee O](/zcash-use-cases/send-money-without-linking-identity)

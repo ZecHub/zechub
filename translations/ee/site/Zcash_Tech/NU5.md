@@ -4,148 +4,175 @@
 
 # NU5
 
-> NU5 de dze egɔme le Zcash mainnet dzi le gaɖoɖowo ƒuƒoƒe 1,687,104 (May 31, 2022 UTC).
+NU5 dze agbagba le Zcash mainnet me le gaɖoɖowo ƒuƒoƒe 1,687,104 (May 31, 2022 UTC).
 
-Nu si nànya le esia me nye: ale si NU5 na Zcash gaƒuƒoƒo ɣaɣla yeye si me mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o, kple gaɖoƒe ƒe dzesi ƒomekuku ɖeka si wɔa dɔ le gaƒuƒoƒowo katã me.
+> **Ŋutinyakpɔɖeŋu tso ŋkeke siwo va yi me.** Axia la ɖe NU5 fia abe ale si wò nɔ ene le ɣeyiɣi si wò dze agbagba le May 31, 2022. Mɔ̃ ƒe sewo trɔtrɔ siwo va emegbe ate ŋu atrɔ se siawo. Ne èdi nu si li fifia la, kpɔ [Network Upgrades](/start-here/network-upgrades).
 
-NU5 (Network Upgrade 5) nye Zcash ƒe [mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades) ene, si [ZIP 252](https://zips.z.cash/zip-0252) wɔ. E nye cryptography ƒe mɔ̃trɔ gã aɖe. Etsɔ Orchard fexexe ɣaɣla ƒe protocol va, si wotu ɖe Halo 2 ɖaseɖigbalɛ wɔwɔ ƒe ɖoɖo dzi, kple Unified Addresses kple gaɖoɖo ƒe ƒome 5 ƒe nɔnɔme yeye. NU5 do go le Electric Coin Company ƒe zcashd v5.0.0 ƒe tatã me.
+NU5 (Mɔ̃ ƒe sewo trɔtrɔ 5) nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades) etɔ̃lia, eye [ZIP 252](https://zips.z.cash/zip-0252) de edzi. Eyae nye kriptografi ƒe trɔtrɔ gã aɖe. Etsɔ Orchard ɣaɣla fexexe ƒe ɖoɖo vɛ, si woɖo ɖe Halo 2 ɖaseɖigbalɛ mɔ̃ dzi, kple gaɖoƒe ƒe dzesi siwo woyi ɖe ɖoɖoɖeka me, eye eɖo gaɖoɖo ƒe nɔnɔme yeye v5 hã ɖe anyi. NU5 va ɖe Electric Coin Company's zcashd v5.0.0 release me. Woɖe zcashd ɖa le emegbe; kpɔ [Full Nodes](/zcash-tech/full-nodes).
 
-Nu ka tae esia le vevie. Gaƒuƒoƒo ɣaɣla ƒe dzideƒo le abe mɔ̃ ƒe ɖoɖo xexlẽnuwo si wɔe ene. Zcash ƒe gaƒuƒoƒo ɣaɣla gbãtɔ eve, Sprout kple Sapling, hiã mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe kɔnu ɖeka ƒe kpekpe be woawɔ wo ƒe nya siwo le ɣa me. Ne womegbã nya mawo kpɔ o eye wotsɔe ɖe asi ɖe te, ame aɖe ate ŋu awɔ ZEC ƒe atsyɔ̃tso siwo menye vavã o, eye ame aɖeke makpɔe o. NU5 ƒe Orchard gaƒuƒoƒo na ŋɔdzi ma yi le Halo 2 ɖaseɖigbalɛ wɔwɔ ƒe ɖoɖo si me kpekpe ma ƒomevi aɖeke mele o la zazã me.
+## Nudzɔdzɔ ƒe ŋutilã
+
+| | |
+|---|---|
+| **Dze agbagba** | Mainnet gaɖoɖowo ƒuƒoƒe 1,687,104, May 31, 2022 (UTC) |
+| **Woɖo ŋkɔ bubu hã na** | Mɔ̃ ƒe sewo trɔtrɔ 5, Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ etɔ̃lia |
+| **Wode edzi** | [ZIP 252](https://zips.z.cash/zip-0252), wò va ɖe zcashd 5.0.0 me |
+| **Gbegbɔgblɔ ɖi ƒe branch id** | c2d6d0b4 |
+| **Trɔtrɔ gãwo** | Orchard gaƒuƒoƒo le Halo 2 dzi ([ZIP 224](https://zips.z.cash/zip-0224)), Unified Addresses ([ZIP 316](https://zips.z.cash/zip-0316)), gaɖoɖo v5 ([ZIP 225](https://zips.z.cash/zip-0225)) |
+| **Mɔ̃ ƒe ɖoɖo xexlẽnuwo** | Menye naneke na Orchard o |
+| **Tso Ironwood** | Orchard nye nuɖeɖe ko (NU6.3, July 28, 2026) |
+
+## Nu ka ta wòle vevie
+
+Gaƒuƒoƒo si woɣaɣla la ƒe kakaɖedzi ɖe mɔ̃ ƒe ɖoɖo si wɔe la ko dzi. Zcash ƒe gaƒuƒoƒo ɣaɣla gbãtɔ eve, Sprout kple Sapling, mehiã be woawɔ mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe ɖoɖoɖeka ɣesiaɣi be woatsɔ awɔ woƒe parameter siwo le ɣaɣla me. Ne woɖe parameter siawo ɖe asi eye woɖe gbeɖe o la, ame aɖe ate ŋu aɖo ZEC siwo menye nyateƒe o, eye ame aɖeke makpɔe o. NU5 ƒe Orchard gaƒuƒoƒo la ɖe nya sia ɖa, elabena ekpɔa ɖe Halo 2 ɖaseɖigbalɛ mɔ̃ dzi, si mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe ɖoɖoɖeka o.
 
 ## Mɔ̃ ƒe ɖoɖo xexlẽnuwo
 
-Orchard nye protocol ɣaɣla si NU5 tsɔ va, si woɖe fia le [ZIP 224](https://zips.z.cash/zip-0224) me. Wotu e ɖe Halo 2 ɖaseɖigbalɛ wɔwɔ ƒe ɖoɖo dzi, si zazãa mɔ aɖe si woyɔna be PLONKish arithmetization le Pallas kple Vesta curve cycle dzi. Nu si míaate ŋu akpɔ tso eme kɔŋ nye: Halo 2 me mɔ̃ ƒe ɖoɖo xexlẽnuwo kple structured reference string mele o, ale nya ɣa aɖeke si woate ŋu azã vɔ̃ o mele o.
+[Orchard](../zcash-tech/orchard) nye ɖoɖo ɣaɣla si NU5 va, eye woɖo eƒe sewo ɖe [ZIP 224](https://zips.z.cash/zip-0224) me. Woɖo eƒe ɖoɖo ɖe Halo 2 ɖaseɖigbalɛ mɔ̃ dzi, si zãa mɔnu mɔ̃ si woyɔna be PLONKish arithmetization le Pallas kple Vesta curve cycle dzi. Nu si wòle vevie le dɔwɔwɔ me la bɔbɔe: Halo 2 mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o, eye mehiã structured reference string hã o, eya ta parameter aɖeke mele ɣaɣla me si woate ŋu azã le mɔ̃ vɔ̃ me o.
 
-Sprout kple Sapling katã ɖo asi ɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo dzi. Ameha aɖe wɔ kpekpe be woawɔ gaƒuƒoƒo siawo ƒe nya, eye womia be ame mawo dome atɔ̃ ɖeka koe gbã eƒe akpa si le ɣa. Orchard ɖe susu ma ɖa. Gaƒuƒoƒo xoxoawo gali le NU5 megbe hã, eyata mɔ̃ ƒe ɖoɖo xexlẽnuwo manɔ o ƒe laylayla la ku ɖe ga si nèle Orchard gaƒuƒoƒo me la dzi.
+Sprout kple Sapling mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo. Ameha aɖe wɔ mɔ̃ ƒe ɖoɖoɖeka be woawɔ gaƒuƒoƒo ɖesiaɖe ƒe parameterwo, eye ele be ame sia ame nakaka ɖe edzi be wo dometɔ ɖeka koe ɖe eƒe ɣaɣla ƒe akpa ɖa. Orchard ɖe nɔnɔme sia ɖa. Gaƒuƒoƒo xoxowo gale edzi le NU5 megbe, eya ta mɔ̃-ɖoɖo xexlẽnuwo mele o ƒe kakaɖedzi la ku ɖe ga si nèle Orchard gaƒuƒoƒo me ŋu.
 
 ![Before NU5, Sprout and Sapling needed a trusted setup ceremony. After NU5, the Orchard pool uses the Halo 2 system and needs no trusted setup](/content-images/nu5-trusted-setup-5447dbe3f2.webp)
 
-## Nu si NU5 trɔ
+## Nu ka NU5 trɔ
 
-NU5 na gbegbɔgblɔ ɖi ƒe tɔtrɔ geɖe va ƒoƒo, eye wo katã dze egɔme ɖeka le gaɖoɖowo ƒuƒoƒe 1,687,104.
+NU5 kpe gbegbɔgblɔ ɖi ƒe trɔtrɔ geɖe ɖe ɖeka, eye wo katã dze agbagba le gaɖoɖowo ƒuƒoƒe 1,687,104.
 
-1. Etsɔ Orchard gaƒuƒoƒo ɣaɣla (ZIP 224) va, si nye Halo 2 dzi wotu ƒe protocol si woɖe fia le afisia.
-2. Etsɔ gaɖoɖo ƒe ƒome 5 nɔnɔme (ZIP 225) va, si nye nɔnɔme si woɖo ɖe ɖoɖo yeye me, kple teƒe vovovo na nuwo ƒe ʋuʋuɖi, Sapling, kple Orchard ƒe nyawo. Woɖe Sprout ƒe ƒeƒewo ɖa, eye ƒome 4 xoxo la gaɖo dzi ɖe dɔmedzoe megbe.
-3. Etsɔ Unified Addresses kple nukpɔsafui siwo woɖo ƒoƒo va (ZIP 316), si míaadzro le akpa si kplɔe ɖo me.
-4. Etsɔ gaɖoɖo ƒe dzesi ƒe non-malleability (ZIP 244) de dɔme, si nye mɔ̃ yeye si me wowɔna gaɖoɖo ƒe id, si ma wonu si gaɖoɖo la wɔ la tso ɖaseɖigbalɛwo kple asidede agbalẽ te siwo na mɔ̃e la gbɔ.
-5. Etsɔ Jubjub point encodings siwo le standard me (ZIP 216) de dɔme be woaɖe encoding siwo menye standard o ɖa eye woana sewo siwo gblɔ nu si woxɔ abe gaɖoɖo vavã ene la nakpɔ ŋusẽ.
-6. Ena mɔ̃ be woaɖe gaɖoɖo ƒome 5 dzi le peer-to-peer network la katã (ZIP 239).
+1. Etsɔ Orchard gaƒuƒoƒo ɣaɣla la vɛ (ZIP 224), ɖoɖo si woɖo ɖe Halo 2 dzi, si ŋuti woɖo nya le etsɔ.
+2. Etsɔ gaɖoɖo ƒe nɔnɔme v5 vɛ (ZIP 225), ɖoɖo yeye si wɔa aƒe eve na transparent, Sapling, kple Orchard nyatakakawo. Woɖe Sprout fieldwo ɖa, eye nɔnɔme v4 xoxoa nɔ edzi be wòanye nu si wozãna le dze agbagba ƒe megbe.
+3. Etsɔ Unified Addresses kple unified viewing keys vɛ (ZIP 316), siwo woɖe eme le akpa si kplɔe la me.
+4. Eɖo gaɖoɖo ƒe dzesi si mate ŋu atrɔ o (ZIP 244) ɖe edzi, si nye mɔnu yeye aɖe si wozãna tsɔ wɔa gaɖoɖo ƒe dzesi; eɖe nu si gaɖoɖo wɔna ɖa tso ɖaseɖigbalɛwo kple asidede agbalẽ te siwo ɖoa eŋu la ŋu.
+5. Eɖo canonical Jubjub point encodings (ZIP 216) ɖe edzi, be woaɖe encoding siwo menye kɔkɔe o ɖa eye woaɖo se siwo ɖo nu si wogbɔna be gaɖoɖo li na la.
+6. Ena wòate ŋu aɖo gaɖoɖo v5wo ɖe peer-to-peer mɔ̃ me (ZIP 239).
 
-NU5 hã trɔ ZIP xoxowo dometɔ geɖe (32, 203, 209, 212, 213, 221, kple 401) be woabu Orchard gaƒuƒoƒo yeye la ɖe eme.
+NU5 trɔ ZIP xoxowo (32, 203, 209, 212, 213, 221, kple 401) hã, be woaɖo ŋku ɖe Orchard gaƒuƒoƒo yeye la ŋu.
 
 ## Unified Addresses
 
-Do ŋgɔ na NU5, gaƒuƒoƒo ɖe sia ɖe nɔ gaɖoƒe ƒe dzesi ƒomekuku tɔe, eye ele be ame si le ga dzom na wò la nanya ƒomekuku si nèdi. Unified Addresses, si woɖe fia le [ZIP 316](https://zips.z.cash/zip-0316) me, trɔ esia. Unified Address ɖeka ate ŋu aɖo receiverwo ƒoƒo na gaƒuƒoƒo ɖeka kple bubuwo, ale ame si le ga dzom la ƒe gakotoku ti ɖeka si wòate ŋu awɔ dɔ kpli.
+Hafi NU5, gaƒuƒoƒo ɖesiaɖe si le gaƒuƒoƒo ɖesiaɖe si me la ƒe gaɖoƒe ƒe dzesi didi, eye ele be ame si dɔ ga la nya gaɖoƒe ƒe dzesi kae nèdi. Unified Addresses, siwo woɖo ɖe [ZIP 316](https://zips.z.cash/zip-0316) me, trɔ nu sia. Unified Address ɖeka ate ŋu akpe receivers tso gaƒuƒoƒo geɖe me, eya ta gakotoku si dɔ ga la tia nu siwo wòate ŋu azã le nu siwo wò ŋu kpɔ.
 
 ![A unified address bundles receivers for several pools: a transparent receiver, a Sapling receiver, and a new Orchard receiver](/content-images/nu5-unified-address-6e2c84f66e.webp)
 
-Nukpɔsafui siwo woɖo ƒoƒo la wɔa dɔ nenema hã na nukpɔkpɔ. Wona mɔ̃ be woakpɔ nuwo le gaƒuƒoƒo siwo gaɖoƒe ƒe dzesi aɖe ɖo ƒoƒo la katã me, gake womate ŋu atrɔ naneke o. Ne nàdi nya bubu tso esia ŋu la, kpɔ [Nukpɔsafuiwo](../zcash-tech/viewing-keys) ƒe axa.
+Unified viewing keys hã wɔa dɔ abe alea ene, be woakpɔ nu. Wona wò nàkpɔ nu siwo le gaƒuƒoƒo siwo gaɖoƒe ƒe dzesi la ɖo ɖe eme la ŋu, ke wò mate ŋu atrɔ wo o. Ne èdi nya bubuwo tso esia ŋu la, kpɔ [Viewing Keys](../zcash-tech/viewing-keys) axia la.
 
-## Afisi NU5 le
+## Afika NU5 le
 
-NU5 va de Zcash ƒe mɔ̃trɔ siwo va do ŋgɔ la yome: Overwinter, Sapling, Blossom, Heartwood, kple Canopy. Ede dɔme le mainnet dzi le May 31, 2022. Wotia Orchard ƒe curve cycle elabena ekpe ɖe recursion ŋu, si nye gɔmedzedze na nu ƒe dziyiyi ƒe dɔ siwo ava emegbe. NU5 nye mɔ̃trɔ si do ŋgɔ ŋutɔ na NU6 kple NU6.x ƒe mɔ̃trɔwo, siwo tu ɖe Orchard gaƒuƒoƒo dzi eye wotrɔe emegbe.
+NU5 kplɔ Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ siwo va yi: Overwinter, Sapling, Blossom, Heartwood, kple Canopy. Eɖe agbagba le mainnet dzi le May 31, 2022. Wotia Orchard ƒe curve cycle elabena ekpɔa recursion, si nye gɔmeɖoɖo na nu ƒe dziyiyi dɔ siwo ava le emegbe. NU5 nye mɔ̃ ƒe sewo trɔtrɔ si kplɔa NU6 kple NU6.x ƒe trɔtrɔwo va, siwo ɖo woƒe dɔ ɖe Orchard gaƒuƒoƒo dzi, eye woɖo eŋu le emegbe.
 
-## Nu veviwo keke
+## Gɔmeɖeɖe vevi
 
-- NU5 dze dɔme le mainnet dzi le gaɖoɖowo ƒuƒoƒe 1,687,104 (May 31, 2022 UTC) — Zcash ƒe kriptografi [cryptographic] mɔ̃ ƒe sewo trɔtrɔ gãtɔ tso Sapling ŋu, si ZIP 252 wɔ.
-- Eɖe Orchard ƒe gaƒuƒoƒo ɣaɣla [shielded pool] gbe, si nye Zcash ƒe gaƒuƒoƒo gbãtɔ si wotu ɖe Halo 2 dzi — ɖaseɖigbalɛ wɔwɔ ƒe ɖoɖo si me mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o kura.
-- Eɖe Unified Addresses kple nukpɔsafui siwo woɖo ƒo [unified viewing keys] (ZIP 316) gbe: gaɖoƒe ƒe dzesi ƒe ka ɖeka si ate ŋu aɖo receiverwo ƒoƒo na gaƒuƒowo geɖe.
-- Etsɔ gaɖoɖowo yi version 5 ƒe nɔnɔme (ZIP 225), eye wòwɔ be gaɖoɖo ƒe idwo mate ŋu atrɔ ɖe mɔ̃ bubu nu o (ZIP 244).
-- Orchard wɔa dɔ ɖe Pallas/Vesta curve cycle dzi, si doa alɔ ɖaseɖigbalɛwo siwo wɔa woɖokui me [recursive proofs] — dzikpɔƒe na nu ƒe dziyiyi [scaling] ƒe dɔ siwo ava megbe kple NU6.x ƒe fli.
+Mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe kuxi: Sprout (2016) kple Sapling (2018) siaa mehiã ɖoɖoɖeka ɖesiaɖe be woawɔ parameter siwo le ɣaɣla me, eye kakaɖedzi la ɖo edzi be ame siwo kpe ɖe dɔa ŋu la dometɔ ɖeka ɖe eƒe akpa ɖa. Ne ame sia ame ɣla eƒe akpa ɖe woŋu, woate ŋu aɖo ZEC siwo menye nyateƒe o. Orchard ɖe nɔnɔme sia ɖa blibo: Halo 2 me zãa mɔ̃ ƒe ɖoɖo xexlẽnuwo o, eye me zãa structured reference string o, eya ta ɣaɣla aɖeke mele si woate ŋu azã le mɔ̃ vɔ̃ me o.
 
-## Nya ƒe gɔmeɖeɖe vevi
+NU5 kpe gbegbɔgblɔ ɖi ƒe trɔtrɔ geɖe ɖe ɖeka, eye wo katã dze agbagba ɖe ɣeyiɣi ɖeka me: Orchard gaƒuƒoƒo (ZIP 224), gaɖoɖo ƒe nɔnɔme v5 (ZIP 225), Unified Addresses (ZIP 316), gaɖoɖo ƒe dzesi si mate ŋu atrɔ o (ZIP 244), canonical Jubjub point encodings (ZIP 216), kple peer-to-peer gaɖoɖo v5 ƒe dzɔdzɔ (ZIP 239). Etrɔ ZIP 32, 203, 209, 212, 213, 221, kple 401 hã, be woaɖo ŋku ɖe gaƒuƒoƒo yeyea ŋu.
 
-Mɔ̃ ƒe ɖoɖo xexlẽnuwo [trusted setup] ƒe kuxi: Sprout (2016) kple Sapling (2018) sia sia hia kɔnu ɖeka be woawɔ gbedoxɔmenyawo ƒe nudzraɖoɖowo, eye dedienɔnɔ ɖo ɖe eŋu be ame si va kɔnu la dometɔ ɖeka aɖe eƒe akpa le mia. Ne amewo katã ɖe woƒe kɔpi ɖe eƒeɣi me la, ZEC si wowɔ be woalo anɔ te ŋu. Orchard ɖe susu ma katã ɖa: Halo 2 mewɔ mɔ̃ ƒe ɖoɖo xexlẽnuwo alo nudzraɖoɖo ƒe agbalẽ ƒe ƒomevi o, eyata gbedoxɔmenya aɖeke menɔ afi sia si woate ŋu azã le mɔ vɔ̃ me o.
+## Nɔnɔmetata ƒe tsitsito
 
-NU5 ƒo gbegbɔgblɔ ɖi [consensus] ƒe tɔtrɔ geɖewo ɖeka, eye wo tsɔe wɔ dɔ ɣeyiɣi ɖeka: Orchard gaƒuƒoƒo [pool] (ZIP 224), gaɖoɖo [transaction] ƒe nɔnɔme 5 ƒe ɖoɖo (ZIP 225), Unified Addresses (ZIP 316), gaɖoɖo ƒe id ƒe memegbeɖoɖo (ZIP 244), Jubjub point ƒe ɖoɖo siwo le eteƒe (ZIP 216), kple v5 gaɖoɖowo ƒe peer-to-peer relay (ZIP 239). Etrɔ ZIPs 32, 203, 209, 212, 213, 221, kple 401 hã be woaɖe gaƒuƒoƒo yeye la ƒe nyae ɖe wo me.
+Gaƒuƒoƒo xoxowo le abe safe siwo ƒe password woɖo le ameha ƒe ɖoɖoɖeka ɖeɖeka me ene — èkaka ɖe edzi be ame siwo kpe ɖe dɔa ŋu la dometɔ ɖesiaɖe ɖe eƒe copy la ɖa. Orchard nye safe si ƒe lock la gale eɖokui me kpɔm le zãɣi ɖesiaɖe: ɖoɖoɖeka mele o, master secret mele o, nu aɖeke mele o si woate ŋu aɖe ɖe asi. Unified Addresses le abe business card si ŋɔ entrance ɖesiaɖe ŋkɔ ene — transparent, Sapling, Orchard — eye ame si va la tia mɔnu si wòate ŋu ade eme.
 
-## Nukpɔkpɔ ƒe kpɔɖeŋu [Visual analogy]
+## Nya tsitotsito
 
-Gaƒuƒoƒo xoxoawo le abe gakɔdziwo ene si ƒe ʋuʋuɖi ƒe mɔ wogblɔ tso ƒome ɖeka ƒe kpekpe ɖeka me — èxɔe se be ame sia ame si va kpekpe la gbã eƒe kɔpi. Orchard le abe gakɔdzi si ƒe ʋuʋuɖi dea asi ɖe eɖokui ŋu ake le zazã ɖe sia ɖe me ene: kpekpe aɖeke mele o, ɣeɣe si ƒe gɔme nye nu sia katã ƒe ɣeɣe mele o, eye nu aɖeke mele si woate ŋu akpɔ ɖe asi. Unified Addresses nye asitsɔdzesi ƒe agbalẽ si ŋlɔ mɔ katã — nuwo ƒe ʋuʋuɖi, Sapling, Orchard — eye amedzro la tia ʋɔtru si ate ŋu wòaʋu hã.
+Halo 2 zãa PLONKish arithmetization le Pallas kple Vesta curve cycle dzi — curve eve siwo wɔa dɔ kple wo nɔvi, eye esiae na recursion, si nye ɖaseɖigbalɛ siwo ɖoa ɖaseɖigbalɛ bubuwo ŋu. Recursion siae nye gɔmeɖoɖo si ŋu Zcash ƒe nu ƒe dziyiyi dɔ siwo va emegbe la ɖo. Gaɖoɖo v5 ƒe ɖoɖo ɖe transparent, Sapling, kple Orchard akpa ŋuti, eye etsɔ Sprout fieldwo ɖa; gaɖoɖo v4 xoxoa nɔ edzi be wòanye nu si wozãna le dze agbagba ƒe megbe. ZIP 244 gawɔa gaɖoɖo ƒe dzesi tso nu si gaɖoɖo wɔna ŋu, menye tso ɖaseɖigbalɛwo kple asidede agbalẽ te siwo ɖoa eŋu la o, eye wòɖea malleability ƒe mɔnuwo ɖa.
 
-## Nunya ƒe Nɔnɔme Kpɔkpɔ
+## Nu siwo wogbɔna le vɔ̃ me
 
-Halo 2 zã PLONKish arithmetization le Pallas kple Vesta curve cycle dzi — curve eve siwo ate ŋu wɔ pairing eye wotu wo nɔewo, si na recursion wɔ dɔ: ɖaseɖigbalɛ [proof] siwo kpɔ ɖaseɖigbalɛ bubuwo ƒe nyateƒe. Recursion ma nye afɔƒe si dzi Zcash ƒe nu ƒe dziyiyi [scaling] ƒe dɔ le megbe wɔa dɔ. v5 gaɖoɖo [transaction] ƒe ɖoɖo ma ma nuwo ƒe ʋuʋuɖi [transparent], Sapling, kple Orchard ƒe nutoawo eye wòɖe Sprout ƒe fieldwo le eme; ƒome 4 ƒe nɔnɔme xoxo la nɔ anyi hã le dɔmedzoe megbe. ZIP 244 wɔ gaɖoɖo ƒe id le nu si gaɖoɖo wɔ ŋu, menye ɖaseɖigbalɛwo kple asidede agbalẽ tewo siwo na mɔe wɔe la ŋu o, eye wòtsɔ malleability ƒe mɔwo ƒe gome tsɔe.
+- **Susun be NU5 ɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo ɖa na gaƒuƒoƒo ɖesiaɖe.** Orchard ko mehiã ɖoɖoɖeka o; Sapling ƒe parameterwo gale edzi, eya ta mɔ̃-ɖoɖo xexlẽnuwo mele o ƒe kakaɖedzi la ku ɖe ga si woɖe ɖe Orchard me ŋu.
+- **Susun be gaɖoƒe ƒe dzesi xoxowo alo gakotokuwo dze dɔ wɔwɔ nu.** NU5 kpe mɔnu yeyewo ɖe edzi; gaƒuƒoƒe ɖesiaɖe ƒe gaɖoƒe ƒe dzesi kple gaɖoɖo v4 nɔnɔme nɔ edzi be wozãna.
+- **Trɔ Orchard kple Halo 2.** Orchard nye ɖoɖo/gaƒuƒoƒo ɣaɣla; Halo 2 nye ɖaseɖigbalɛ mɔ̃ si dzi wòwɔa dɔ.
+- **Bu Unified Addresses be wonye gaɖoƒe ƒe dzesi ɖeka pɛ.** Woe nye ɖoɖo bubu si nàte ŋu azã ne gakotoku wò ŋu kpɔ.
+- **Xɔe se be NU5 trɔ nudzraɖo alo ɣaɣla si li xoxo.** Etsɔ gaƒuƒoƒo kple nɔnɔme vɛ; ZEC si li xoxo kple eƒe ɣaɣla menɔ trɔtrɔ me o.
 
-## Vodada siwo dzɔna zi geɖe
+## Nu si va ɖe Orchard ŋu le emegbe
 
-- **Bu be NU5 ɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo ɖa le gaƒuƒoƒo siawo katã me.** Orchard koe menye kpekpe mehiã o; Sapling ƒe ɖoɖowo li ha, eye mɔ̃ ƒe ɖoɖo xexlẽnuwo mehiã o ƒe kafukafu la dze ga siwo le Orchard me ŋu.
-- **Bu be xoxo gaɖoƒe ƒe dzesiwo alo gakotokuwo medzi dɔ o.** NU5 tsɔ tiŋu bubuwo kpe ɖe eŋu; gaƒuƒoƒo sia me gaɖoƒe ƒe dzesi ƒe leŋlẽwo kple v4 gaɖoɖo ƒe nɔnɔme lawo nɔ anyi hekpɛ.
-- **Orchard kple Halo 2 ƒe gbagbã.** Orchard nye ɣaɣla mɔnu/gafũƒoƒo; Halo 2 nye ɖaseɖigbalɛ wɔwɔ ƒe mɔnu si wò le zãm.
-- **Bu be Unified Addresses koe nye gaɖoƒe ƒe dzesi ƒe leŋlẽ ɖeka.** Wònye nɔnɔme bubu aɖe si nàte ŋu azã ne wò gakotoku de atilẹ.
-- **Xɔse be NU5 trɔ ga ƒe tata alo ɣaɣla si li xoxo.** Etsɔ gaƒuƒoƒo kple nɔnɔmeawo kpe ɖe eŋu; ZEC si li xoxo kple eƒe ɣaɣla la menye trɔ o.
+Orchard zã le ƒe ene va se ɖe esime woɖe flɔ̃ aɖe kpɔ. Le May 2026 ƒe nuwuwu me, nuɖoɖoŋutinunyaŋkɔŋlɔla Taylor Hornby kpɔ soundness bug aɖe le Orchard circuit me: constraint aɖe si meɖo o le gadget ɖeka me (CVE-2026-54496), si li tso NU5. Mɔnu aɖeke mele si wòfia be wozã bug la ɣesiaɣi o.
 
-## Nyagɔme ƒe agbalẽ
+1. **June 2, 2026:** soft fork si dze dzi kpɔ ɖe Orchard gaɖoɖowo ŋu.
+2. **June 3, 2026:** [NU6.2](/zcash-tech/nu6-2) trɔ circuit la eye wogblẽ mɔ na Orchard.
+3. **July 28, 2026:** [Ironwood (NU6.3)](/zcash-tech/ironwood) kpe gaƒuƒoƒo ɣaɣla yeye aɖe. Orchard zu nuɖeɖe ko: wòate ŋu aɖe nudzɔdzɔ le eme, ke nudzɔdzɔ yeye mate ŋu ade eme o.
 
-| Nyagɔme | Gɔ̃me si bɔbɔe |
+Unified Addresses gale edzi wɔm dɔ, elabena Ironwood zã receiver ƒe nɔnɔme si sɔ kple Orchard. [Halo](/zcash-tech/halo) axia la ɖe bug la me tsitotsito.
+
+## Gɔmeɖeɖe ƒe nyaŋɔŋlɔ
+
+| Nya | Gɔmeɖeɖe bɔbɔe |
 |---|---|
-| Network upgrade (NU) | Tɔtrɔ si woɖo ɖe ɖoɖo ɖeka me le Zcash ƒe gbegbɔgblɔ ɖi ƒe sewo ŋu, si dzea dɔme le gaɖoɖowo ƒuƒoƒe ƒe teƒe si woɖo ɖi |
-| Orchard | Gaƒuƒoƒo ɣaɣla si NU5 tsɔ va, si wotu ɖe Halo 2 ɖaseɖigbalɛ wɔwɔ ƒe ɖoɖo dzi |
-| Halo 2 | Ɖaseɖigbalɛ wɔwɔ ƒe ɖoɖo si le Orchard megbe, si me mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o |
-| Trusted setup | Kpekpe ɖeka si wɔa gaƒuƒoƒo ƒe nya siwo le ɣa, eye ele be woaxɔe ase be wogbãe |
-| Unified Address | Gaɖoƒe ƒe dzesi ɖeka si ate ŋu aɖo receiverwo ƒoƒo na gaƒuƒoƒo ɖeka kple bubuwo (ZIP 316) |
-| Consensus branch id | Dzesi si fia se ƒe ƒoƒo si gaɖoɖo aɖe le teƒe la |
+| Mɔ̃ ƒe sewo trɔtrɔ (NU) | Zcash ƒe gbegbɔgblɔ ɖi sewo ƒe trɔtrɔ si woɖo ɖe ɖeka, eye wò dze agbagba le gaɖoɖowo ƒuƒoƒe si woɖo ɖi |
+| Orchard | Gaƒuƒoƒo ɣaɣla si NU5 va, eye woɖo ɖe Halo 2 ɖaseɖigbalɛ mɔ̃ dzi |
+| Halo 2 | ɖaseɖigbalɛ mɔ̃ si le Orchard megbe, si mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o |
+| Mɔ̃ ƒe ɖoɖo xexlẽnuwo | ɖoɖoɖeka si wokpɔna le ɣeyiɣi ɖeka me, si wɔa parameter siwo le ɣaɣla me na gaƒuƒoƒo, eye ele be woakaka ɖe edzi be woaɖe wo ɖa |
+| Unified Address | Gaɖoƒe ƒe dzesi ɖeka si ate ŋu akpe receivers tso gaƒuƒoƒo geɖe me (ZIP 316) |
+| Gbegbeɖi branch id | Dzesi si ɖee fia se ƒuƒoƒe ka ŋu gaɖoɖo aɖe ku |
 
-## Nyabiase siwo wonyaa zi geɖe
+## Biabia siwo wogbɔna
 
-Ðe NU5 trɔ nye ZEC alo nye ɣaɣla? Ao. NU5 tsɔ gaƒuƒoƒo ɣaɣla yeye kple gaɖoƒe ƒe dzesi ƒe nɔnɔme yeye va. Wò ZEC si nèxɔ ɖe asi kpɔ la metɔ o, eye wò ɣaɣla menɔ gbɔna o. Ne nàtsɔ ga ade Orchard me la, nàkpɔ gaƒuƒoƒo si me mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o.
+<FaqItem q="NU5 trɔa nye ZEC alo nye ɣaɣlaa?">
 
-Nu kae nye Orchard? Orchard nye Zcash ƒe protocol ɣaɣla si NU5 tsɔ va. Ewɔa dɔ le Halo 2 ɖaseɖigbalɛ wɔwɔ ƒe ɖoɖo dzi, eyata mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe kpekpe aɖeke mehiãe o.
+Ao. NU5 kpe gaƒuƒoƒo ɣaɣla yeye kple gaɖoƒe ƒe dzesi yeye vɛ. Wò ZEC si li xoxo menɔ trɔtrɔ me o, eye wò ɣaɣla medze aglã o. Le ɣeyiɣi ma me, ga si wòtsɔ yi Orchard me la de gaƒuƒoƒo si mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o. Orchard mexɔ nudzɔdzɔ yeye o tso Ironwood (NU6.3), eya ta ga ɣaɣla yeye yi Ironwood gaƒuƒoƒo me.
 
-Ðe ele be mawɔ nu aɖe? Ao. Gakotoku si wòde asi ɖe la wɔa NU5 na wò. Àte ŋu azã gaɖoƒe ƒe dzesi xoxowo yi edzi, eye nàte ŋu adze Unified Addresses zazã gɔme ne wò gakotoku tsɔe na wò.
+</FaqItem>
 
-Nu kae nye Unified Address? E nye gaɖoƒe ƒe dzesi ɖeka si ate ŋu axɔ receiverwo na gaƒuƒoƒo ɖeka kple bubuwo. Ame si le ga dzom la ƒe gakotoku tia gaƒuƒoƒo si wòde asi ɖe, eyata mele be nàtsɔ gaɖoƒe ƒe dzesi vovovo na ƒomekuku ɖe sia ɖe o.
+<FaqItem q="Orchard nye nu ka?">
 
-Ðe NU5 ɖe mɔ̃ ƒe ɖoɖo xexlẽnuwo ɖa le nye ga xoxowo me? Menye ɣeyiɣi si va yi la me o. Orchard me mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o, gake Sapling gaƒuƒoƒo la ƒe nya xoxoawo gali le NU5 megbe. Mɔ̃ ƒe ɖoɖo xexlẽnuwo manɔ o ƒe laylayla la ku ɖe ga si nèle Orchard gaƒuƒoƒo me la dzi.
+Orchard nye Zcash ƒe ɖoɖo ɣaɣla si NU5 va. Ewɔa dɔ le Halo 2 ɖaseɖigbalɛ mɔ̃ dzi, eya ta mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe ɖoɖoɖeka o.
 
-Ðe gaɖoɖo ƒe nɔnɔme xoxo la tɔ dɔwɔwɔ? Ao. NU5 tsɔ ƒome 5 ƒe nɔnɔme va, eye ƒome 4 ƒe nɔnɔme xoxo la gaɖo dzi ɖe dɔmedzoe megbe.
+</FaqItem>
 
-## Do wò nufiame kpɔ
+<FaqItem q="Ele be mawɔ nu aɖe?">
 
-Sprout kple Sapling katã hiã mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe kpekpe. Nu kae NU5 ƒe Orchard gaƒuƒoƒo trɔ tso esia ŋu, eye nu ka tae esia le vevie?
+Ao. Gakotoku si wò ŋu kpɔ la wɔa NU5 na wò. Àte ŋu azã gaɖoƒe ƒe dzesi xoxowo, eye àte ŋu ade Unified Addresses zã me ne gakotoku wò na wò wo.
 
-<details>
-<summary>Ðoɖo</summary>
+</FaqItem>
 
-Orchard wotu ɖe Halo 2 ɖaseɖigbalɛ wɔwɔ ƒe ɖoɖo dzi, si me mɔ̃ ƒe ɖoɖo xexlẽnuwo kple structured reference string mele o. Esia ɖea afɔku si be woate ŋu azã nya ɣa siwo woɖe ɖe asi ɖe te be woawɔ ZEC ƒe atsyɔ̃tso siwo menye vavã o la ɖa. Laylayla la ku ɖe ga si nèle Orchard gaƒuƒoƒo me la dzi. Sapling ƒe nya xoxoawo gali le NU5 megbe.
-</details>
+<FaqItem q="Unified Address nye nu ka?">
 
-### Nu siwo nàte ŋu azã
+Gaɖoƒe ƒe dzesi ɖeka si ate ŋu akpe receivers tso gaƒuƒoƒo geɖe me. Ga si dɔ la ƒe gakotoku tia gaƒuƒoƒo si wò ŋu kpɔ, eya ta mele be nàna gaɖoƒe ƒe dzesi bubu na gaƒuƒoƒo ɖesiaɖe o.
 
-[ZIP 252: NU5 Network Upgrade ƒe dɔmedzoe](https://zips.z.cash/zip-0252)
+</FaqItem>
 
-[ZIP 224: Orchard Ƒe Protocol ɣaɣla](https://zips.z.cash/zip-0224)
+<FaqItem q="NU5 ɖea mɔ̃ ƒe ɖoɖo xexlẽnuwo ɖa tso nye ga xoxowo ŋu?">
 
-[ZIP 225: Gaɖoɖo ƒome 5 ƒe nɔnɔme](https://zips.z.cash/zip-0225)
+Menye le nu si va yi me o. Orchard mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o, ke Sapling gaƒuƒoƒo ƒe parameter siwo nɔna le etsɔ me gale edzi le NU5 megbe. Mɔ̃-ɖoɖo xexlẽnuwo mele o ƒe kakaɖedzi la ku ɖe ga si woɖe ɖe Orchard gaƒuƒoƒo me ŋu.
 
-[ZIP 316: Unified Addresses kple Unified Viewing Keys](https://zips.z.cash/zip-0316)
+</FaqItem>
 
-[Network Upgrade 5](https://z.cash/upgrade/nu5/)
+<FaqItem q="Gaɖoɖo ƒe nɔnɔme xoxo dze dɔ wɔwɔ nu?">
 
-[Electric Coin Company: zcashd 5.0.0 ƒe tatã](https://electriccoin.co/blog/new-release-5-0-0/)
+Le ɣeyiɣi ma me la, menye nenema o. NU5 kpe nɔnɔme v5 vɛ, eye nɔnɔme v4 xoxoa nɔ edzi be wòanye nu si wozãna le dze agbagba ƒe megbe. NU7 wɔ gaɖoɖo v4wo be womewɔ dɔ o le ɣeyiɣi si wò dze agbagba le November 6, 2026 ([ZIP 259](https://zips.z.cash/zip-0259), si ɖo ZIP 2003 ɖe edzi).
 
-### Kpɔ hã
+</FaqItem>
 
-[Zcash Network Upgrades](../start-here/network-upgrades)
+## Kpɔe ɖa be èse nu
 
-[Gaƒuƒoƒo ɣaɣlawo](../using-zcash/shielded-pools)
+**Sprout kple Sapling siaa mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo ƒe ɖoɖoɖeka. Nu ka NU5 ƒe Orchard gaƒuƒoƒo la trɔ le esia ŋu, eye nu ka ta wòle vevie?**
 
-[Halo](../zcash-tech/halo)
+Woɖo Orchard ɖe Halo 2 ɖaseɖigbalɛ mɔ̃ dzi, si mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o, eye mehiã structured reference string hã o. Esia ɖea afɔku si le parameter siwo le ɣaɣla me siwo susɔ la ŋu, be woate ŋu azã wo aɖo ZEC siwo menye nyateƒe o. Kakaɖedzi sia ku ɖe ga si woɖe ɖe Orchard gaƒuƒoƒo me ŋu. Sapling ƒe parameter xoxowo gale edzi le NU5 megbe.
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+## Nunyaŋɔŋlɔwo
 
-[Nukpɔsafuiwo](../zcash-tech/viewing-keys)
+- [ZIP 252: De edzi na NU5 Mɔ̃ ƒe sewo trɔtrɔ](https://zips.z.cash/zip-0252)
+- [ZIP 224: Orchard ɣaɣla ɖoɖo](https://zips.z.cash/zip-0224)
+- [ZIP 225: Gaɖoɖo ƒe nɔnɔme v5](https://zips.z.cash/zip-0225)
+- [ZIP 316: Unified Addresses kple Unified Viewing Keys](https://zips.z.cash/zip-0316)
+- [Mɔ̃ ƒe sewo trɔtrɔ 5](https://z.cash/upgrade/nu5/)
+- [Electric Coin Company: zcashd release 5.0.0](https://electriccoin.co/blog/new-release-5-0-0/)
 
-[NU6.1](../zcash-tech/nu6-1)
+## Kpɔ hã
+
+- [Zcash Mɔ̃ ƒe sewo trɔtrɔ](../start-here/network-upgrades)
+- [Gaƒuƒoƒo ɣaɣlawo](../using-zcash/shielded-pools)
+- [Halo](../zcash-tech/halo)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Viewing Keys](../zcash-tech/viewing-keys)
+- [NU6.1](../zcash-tech/nu6-1)
+
+## Axia siwo sɔ kple esi
+
+- [Orchard](./Orchard.md) — ale si ɖoɖo ɣaɣla si NU5 va wɔa dɔ
+- [Halo](./Halo.md) — ɖaseɖigbalɛ mɔ̃ si mehiã mɔ̃ ƒe ɖoɖo xexlẽnuwo o, si le Orchard megbe
+- [Unified Addresses](./Unified_Addresses.md) — nya tsitotsito tso ZIP 316 ƒe addressing ŋu
+- [Sapling](./Sapling.md) — gaƒuƒoƒo ɣaɣla si va yi, si le ɖoɖoɖeka la ƒe se me fafa
+- [NU6](./NU6.md) — mɔ̃ ƒe sewo trɔtrɔ si kplɔe la, si ɖo eƒe dɔ ɖe Orchard gaƒuƒoƒo dzi
+- [zk_SNARKS](./zk_SNARKS.md) — zero-knowledge ƒe teknoloji si le egɔme
 
 ---
 
-## Axa siwo do ɖe eŋu
-
-- [Halo](./Halo.md) — ɖaseɖigbalɛ ƒe ɖoɖo si me mɔ̃ ƒe ɖoɖo xexlẽnuwo mele o, si le Orchard megbe
-- [Ɖekawɔwɔ Gaɖoƒe ƒe Dzesifo](./Unified_Addresses.md) — numekpɔkpɔ kple ZIP 316 gaɖoƒe ƒe dzesi ƒe dɔwɔwɔ
-- [Sapling](./Sapling.md) — ɣaɣla gaƒuƒoƒo si do ŋgɔ, si kaka ƒo ɖe eƒe kɔnu wɔwɔ ŋu
-- [NU6](./NU6.md) — mɔ̃ ƒe sewo trɔtrɔ si gbɔna, si woɖo tu ɖe Orchard gaƒuƒoƒo dzi
-- [zk_SNARKS](./zk_SNARKS.md) — zero-knowledge dɔwɔnu si le ete
-
-Series: [Network Upgrades ƒe index](../start-here/network-upgrades) · Si do ŋgɔ: [Canopy](../zcash-tech/canopy) · Si kplɔe ɖo: [NU6](../zcash-tech/nu6)
+Series: [Mɔ̃ ƒe sewo trɔtrɔ ƒe index](../start-here/network-upgrades) · Previous: [Canopy](../zcash-tech/canopy) · Next: [NU6](../zcash-tech/nu6)

@@ -1,93 +1,134 @@
-# Zaino Kiorodheshi
+<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Zaino.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+</a>
 
-Zaino ni kiorodheshi [indexer] cha Rust kwa blockchain ya Zcash. Husoma data za mnyororo [chain] kutoka kwa full node ya Zebra na kutoa data zinazohitajika na pochi [wallet], vichunguzi, vyanzo vya sarafu za bure [faucets], na huduma nyingine bila kuifanya Zebra yenyewe iwajibike kwa kila faharasa inayowakabili wateja.
+# Zaino Kiorodheshi (indexer)
 
-## Kwa Ufupi Sana
+## Kwa Ufupi
 
-* **Zebra** huthibitisha mnyororo wa Zcash.
-* **Zaino** huorodhesha data za mnyororo wa Zebra na kufichua API zinazowakabili wateja.
-* **Zallet** ni sehemu ya pochi katika mfumo wa Z3. Katika usanidi chaguomsingi wa Z3, Zallet huwasiliana na Zebra moja kwa moja na haihitaji huduma huru ya Zaino.
-* Huduma huru ya Zaino ni muhimu waendeshaji wanapohitaji kituo cha gRPC kinachooana na lightwalletd, proksi ya JSON-RPC, au miundombinu ya light wallet, vichunguzi, vyanzo vya sarafu za bure, na huduma zinazofanana.
-* Zaino ni miundombinu inayotumika, lakini waendeshaji wanapaswa kuangalia nyaraka rasmi za Zaino na Z3 kwa maelezo ya sasa ya usambazaji kabla ya kuiendesha katika uzalishaji.
+* **Zebra** huthibitisha Zcash mnyororo (chain).
+* **Zaino** huorodhesha data za mnyororo za Zebra na hutoa API zinazotumiwa na programu za wateja.
+* **Zallet** ni sehemu ya pochi katika mkusanyiko wa Z3. Katika usanidi chaguomsingi wa Z3, Zallet huwasiliana moja kwa moja na Zebra na haihitaji huduma ya kujitegemea ya Zaino.
+* Huduma ya kujitegemea ya Zaino hufaa waendeshaji wanapohitaji kituo cha gRPC kinachooana na lightwalletd, seva wakala ya JSON-RPC, au miundombinu ya pochi nyepesi, vichunguzi vya blockchain, vyanzo vya sarafu za bure na huduma zinazofanana.
+* Zaino iliongeza usaidizi wa Ironwood (NU6.3) katika toleo la 0.6.0. NU7 haijatajwa kwenye maelezo ya toleo lake, kwa hivyo kagua toleo jipya zaidi kabla ya kuiendesha.
 
-## Kile Zaino Hufanya
+## Maelezo ya Msingi
 
-Zaino hukaa kati ya Zebra na programu ya mteja. Zebra ni node ya makubaliano [consensus]: hupakua, huthibitisha, na hufuata blockchain ya Zcash. Zaino hutumia Zebra kama chanzo chake cha data za mnyororo, kisha hutayarisha mitazamo iliyorodheshwa ambayo programu za mteja zinaweza kuuliza kwa ufanisi.
+Zaino ni kiorodheshi cha Rust cha blockchain ya Zcash. Husoma data za mnyororo kutoka kwa full node ya Zebra. Hutoa data ambazo pochi, vichunguzi vya blockchain, vyanzo vya sarafu za bure na huduma nyingine zinahitaji, bila kuifanya Zebra kuwajibikia kila faharasa inayotumiwa na programu za wateja.
 
-Utenganishaji huu huweka majukumu wazi:
+### Kazi ya Zaino
 
-| Kijenzi | Jukumu |
+Zaino hukaa kati ya Zebra na programu za wateja. Zebra ni node ya makubaliano (consensus node): hupakua, huthibitisha na kufuata blockchain ya Zcash. Zaino hutumia Zebra kama chanzo cha data za mnyororo, kisha huandaa mitazamo iliyoorodheshwa ambayo programu za wateja zinaweza kuulizia kwa ufanisi.
+
+Mgawanyo huu huweka majukumu wazi:
+
+| Kipengele | Jukumu |
 |:--|:--|
-| Zebra | Full node na kithibitishaji |
-| Zaino | Kiorodheshi na huduma ya API inayowakabili wateja |
+| Zebra | Full node na kithibitishaji (validator) |
+| Zaino | Kiorodheshi na huduma ya API kwa programu za wateja |
 | Zallet | Huduma ya pochi |
-| lightwalletd | Seva ya zamani ya light wallet ambayo Zaino imeundwa kuibadilisha au kuikamilisha |
+| lightwalletd | Seva ya zamani ya pochi nyepesi ambayo Zaino imeundwa kuibadilisha au kuikamilisha |
 
-Zaino hutoa utendakazi kwa light client, wateja kamili au pochi, na vichunguzi vya block [block explorers]. Hutoa ufikiaji wa mnyororo uliokamilishwa, mnyororo bora ambao haujakamilishwa, na data za mempool zinazoshikiliwa na Zebra.
+Zaino hutoa utendaji kwa light clients, full clients au pochi, na vichunguzi vya block. Hutoa ufikiaji wa mnyororo uliokamilishwa, mnyororo bora ambao haujakamilishwa, na data za mempool zinazohifadhiwa na Zebra.
 
-## Jinsi Inavyoingia Katika Mfumo wa Sasa wa Zcash
+### Jinsi Inavyohusiana na Zcash Stack ya Sasa
 
-Mfumo wa sasa wa Z3 umejengwa kuzunguka Zebra, Zallet, na Zaino ya hiari.
+Mkusanyiko wa sasa wa Z3 umejengwa kuzunguka Zebra, Zallet, na Zaino ya hiari.
 
-Katika usambazaji chaguomsingi wa Z3, Zebra na Zallet huendeshwa pamoja. Zallet hufikia Zebra moja kwa moja, kwa hivyo mwendeshaji anayeendesha mfumo wa pochi wa ndani pekee hahitaji kuanzisha huduma huru ya Zaino.
+Katika usanidi chaguomsingi wa Z3, Zebra na Zallet huendeshwa pamoja. Zallet hujumuisha maktaba za kiorodheshi za Zaino na huunganisha na JSON-RPC ya Zebra, kwa hivyo mwendeshaji anayeendesha tu mkusanyiko wa pochi wa ndani hahitaji huduma ya kujitegemea ya Zaino. Tazama [Mkusanyiko wa Z3](/zcash-tech/z3-stack) na [Zallet](/zcash-tech/zallet).
 
-Zaino huongezwa mwendeshaji anapotaka kuhudumia wateja wa nje. Katika Z3, huendeshwa nyuma ya wasifu wa Compose wa `indexer` na huongeza:
+Zaino huongezwa mwendeshaji anapotaka kutoa huduma kwa wateja wa nje. Katika Z3, huendeshwa kupitia wasifu wa Compose wa `indexer` na huongeza:
 
-* kituo cha gRPC kinachooana na lightwalletd kwa wateja wa light wallet
-* proksi ya JSON-RPC kwa vichunguzi, vyanzo vya sarafu za bure, na mifumo ya nyuma ya huduma
-* hifadhidata ya kiorodheshi tofauti na hali ya mnyororo ya Zebra
+* kituo cha gRPC kinachooana na lightwalletd kwa wateja wa pochi nyepesi
+* seva wakala ya JSON-RPC kwa vichunguzi vya blockchain, vyanzo vya sarafu za bure na mifumo ya nyuma ya huduma
+* hifadhidata ya kiorodheshi iliyo tofauti na hali ya mnyororo ya Zebra
 
-Hii hufanya Zaino kuwa muhimu hasa kwa mifumo ya nyuma ya pochi, waendeshaji wa miundombinu ya umma, vichunguzi, vyanzo vya sarafu za bure, na wasanidi programu [developers] wanaojaribu huduma zinazohitaji data za mnyororo wa Zcash zilizoorodheshwa.
+Hii hufanya Zaino kuwa muhimu hasa kwa mifumo ya nyuma ya pochi, waendeshaji wa miundombinu ya umma, vichunguzi vya blockchain, vyanzo vya sarafu za bure na wasanidi wa programu wanaojaribu huduma zinazohitaji data za mnyororo za Zcash zilizoorodheshwa.
+
+### Hali ya Matoleo
+
+Timu ya Zaino huchapisha matangazo ya matoleo kwenye [Zcash Jukwaa la Jumuiya](https://forum.zcashcommunity.com/t/zainod-release-announcements/55845). Matangazo yanayohusiana na maboresho ya mtandao:
+
+| Toleo | Tarehe | Mabadiliko yanayohusika |
+|---|---|---|
+| 0.4.0 | Juni 18, 2026 | Usaidizi wa NU6.2, uliotangazwa kuwa sawa kikamilifu na lightwalletd |
+| 0.6.0 | Julai 13, 2026 | Usaidizi kamili wa Ironwood (NU6.3), uliojengwa juu ya Zebra 6.0.0. Waendeshaji walihitaji kusasisha kabla ya block 3,428,143 |
+| 0.8.0 | Agosti 14, 2026 | Uboreshaji wa mempool wenye hatua za kupunguza athari za udhaifu |
+
+Hakuna tangazo linalotaja NU7. Kagua toleo jipya zaidi kwenye GitHub kabla ya kuendesha Zaino wakati wa uboreshaji wa mtandao.
 
 ## Zaino na lightwalletd
 
-lightwalletd ni seva asili ya light wallet. Zaino ni njia mbadala inayofuata inayotegemea Rust kwa jukumu hili. Lengo lake ni kutoa API zinazooana inapowezekana ili pochi na huduma ziweze kuhamia bila kuandikwa upya kabisa kwa wakati mmoja.
+[lightwalletd](/zcash-tech/lightwallet-nodes) ndiyo seva asili ya pochi nyepesi. Zaino ndiyo njia ya mrithi inayotegemea Rust kwa jukumu hili. Lengo lake ni kutoa API zinazoendana inapowezekana ili pochi na huduma ziweze kuhamia bila kuhitaji kuandikwa upya kikamilifu mara moja.
 
-Hii haimaanishi kwamba kila usambazaji wa lightwalletd tayari umehamia kwenye Zaino. Waendeshaji wanapaswa kuchukulia Zaino kama sehemu ya mfumo wa sasa unaotegemea Zebra na kuangalia nyaraka za hivi karibuni za mradi, matoleo, na dashibodi [dashboard] za huduma kabla ya kuchagua cha kuendesha.
+Hii haimaanishi kwamba kila usanidi wa lightwalletd tayari umehamia kwenye Zaino. Waendeshaji wanapaswa kuchukulia Zaino kama sehemu ya mkusanyiko wa sasa unaotegemea Zebra na kukagua nyaraka za mradi, matoleo na dashibodi za huduma za hivi karibuni kabla ya kuchagua watakachoendesha.
 
-## Maelezo kwa Waendeshaji
+## Taswira / Mfano
 
-Njia rahisi yenye mamlaka ya usambazaji ni hazina ya Z3. Z3 inajumuisha Zaino kama huduma ya hiari:
+Fikiria blockchain ya Zcash kama hifadhi kubwa ya kurasa za leja.
+
+Zebra ndiye mtunza kumbukumbu. Hupokea kila ukurasa mpya, hukagua kama ukurasa huo unafuata kanuni, kisha huuweka mahali panapofaa.
+
+Zaino ni dawati la marejeo lililo mbele ya hifadhi. Husoma yale ambayo Zebra imehifadhi, hutengeneza katalogi za utafutaji wa haraka na huwajibu wageni upesi. Pochi nyepesi, vichunguzi vya blockchain na vyanzo vya sarafu za bure huja kwenye dawati hili na kuuliza maswali kama “kuna nini kwenye block hii?” au “ni miamala ipi inayosubiri kwenye mempool?”. Dawati la marejeo haliamui kamwe ni kurasa zipi ni halisi. Kazi hiyo ni ya mtunza kumbukumbu.
+
+Zallet, katika usanidi chaguomsingi wa Z3, hufanya kazi katika jengo hilohilo na huenda moja kwa moja kwa mtunza kumbukumbu. Haihitaji dawati la marejeo.
+
+### Baadhi ya michoro inayoonyesha jinsi Zaino inavyofanya kazi
+
+#### Usanifu wa Ndani wa Zaino
+
+![Zaino Internal Architecture](/content-images/image-2025-01-02-190143429-3f3cc78fa5.webp)
+
+#### Usanifu wa Huduma Inayoendeshwa wa Zaino
+
+![Zebra Live Service Architecture](/content-images/image-2025-01-02-190349017-892cb409ea.webp)
+
+#### Usanifu wa Mfumo wa Zaino
+
+![Zaino System Architecture](/content-images/image-2025-01-02-190448037-1e4e675ccb.webp)
+
+## Maelezo ya Kina
+
+### Vidokezo kwa Waendeshaji
+
+Njia rahisi zaidi ya usanidi iliyo na mamlaka ni hazina ya Z3. Z3 inajumuisha Zaino kama huduma ya hiari:
 
 ```bash
 docker compose --env-file .env.<network> --profile indexer up -d
 ```
 
-Endesha usanidi wa kawaida wa Z3 kwanza na usubiri Zebra isawazishe kabla ya kuanzisha huduma tegemezi kwenye mainnet au testnet.
+Anza kwa kuendesha usanidi wa kawaida wa Z3 na usubiri Zebra isawazishe kabla ya kuanzisha huduma tegemezi kwenye mainnet au testnet.
 
-Zaino hutoa aina mbili za huduma za mtandao. Huduma ya gRPC ndiyo API inayowakabili lightwallet. Huduma ya JSON-RPC imekusudiwa kwa loopback au mitandao binafsi inayoaminika isipokuwa safu ya nje itoe ulinzi. Usifiche kituo cha JSON-RPC kisicho na uthibitishaji au usimbaji fiche kwenye intaneti ya umma.
-
-## Baadhi ya michoro inayoonyesha jinsi Zaino inavyofanya kazi
-
-### Usanifu wa Ndani wa Zaino
-
-![Zaino Internal Architecture](/content-images/image-2025-01-02-190143429-3f3cc78fa5.webp)
-
-### Usanifu wa Huduma Hai wa Zaino
-
-![Zebra Live Service Architecture](/content-images/image-2025-01-02-190349017-892cb409ea.webp)
-
-### Usanifu wa Mfumo wa Zaino
-
-![Zaino System Architecture](/content-images/image-2025-01-02-190448037-1e4e675ccb.webp)
+Zaino hutoa aina 2 za huduma za mtandao. Huduma ya gRPC ndiyo API inayotumiwa na lightwallet. Huduma ya JSON-RPC imekusudiwa kwa muunganisho wa ndani au mitandao binafsi inayoaminika, isipokuwa safu ya nje itoe ulinzi. Usifichue kituo cha JSON-RPC kisicho na uthibitishaji au usimbaji fiche kwenye intaneti ya umma.
 
 ## Makosa ya Kawaida
 
 **Kuchukulia Zaino kama full node.** Zaino si kithibitishaji. Zebra huthibitisha mnyororo; Zaino huorodhesha data kutoka kwa Zebra.
 
-**Kudhani kwamba kila usambazaji wa Z3 unahitaji Zaino huru.** Zallet inaweza kufikia Zebra moja kwa moja katika mfumo chaguomsingi wa Z3. Anzisha Zaino unapohitaji huduma huru ya kiorodheshi kwa wateja wa nje.
+**Kudhani kwamba kila usanidi wa Z3 unahitaji Zaino ya kujitegemea.** Zallet inaweza kufikia Zebra moja kwa moja katika mkusanyiko chaguomsingi wa Z3. Anzisha Zaino unapohitaji huduma ya kiorodheshi ya kujitegemea kwa wateja wa nje.
 
-**Kuwasilisha vipengele vilivyopangwa kana kwamba tayari vimesambazwa.** Zaino inaendelezwa kikamilifu, kwa hivyo angalia maelezo ya sasa ya toleo na nyaraka kabla ya kueleza kipengele kuwa kinapatikana.
+**Kuwasilisha vipengele vilivyopangwa kuwa tayari vimetekelezwa.** Faili ya README ya Zaino inaeleza kwamba usaidizi wa gRPC na JSON-RPC ni sehemu ya upeo wake. Kagua maelezo ya toleo na nyaraka za sasa kabla ya kueleza kwamba kipengele kinapatikana.
 
-**Kufichua JSON-RPC bila uangalifu.** Kiolesura cha JSON-RPC cha Zaino ni kwa loopback au mitandao binafsi inayoaminika isipokuwa kinalindwa na safu nyingine.
+**Kufichua JSON-RPC bila tahadhari.** Kiolesura cha JSON-RPC cha Zaino ni cha muunganisho wa ndani au mitandao binafsi inayoaminika, isipokuwa kilindwe na safu nyingine.
 
-## Ninaweza kujifunza zaidi wapi?
+## Kurasa Zinazohusiana
 
-* [Zaino hazina ya GitHub](https://github.com/zingolabs/zaino)
-* [matoleo ya Zaino](https://github.com/zingolabs/zaino/releases)
-* [nyaraka zilizozalishwa za Zaino](https://zingolabs.github.io/zaino/)
-* [hazina ya usambazaji wa Z3](https://github.com/ZcashFoundation/z3)
-* [nyaraka za Zebra](https://zebra.zfnd.org/)
-* [majadiliano ya ruzuku [grant] na mradi wa Zaino](https://forum.zcashcommunity.com/t/zingo-labs-accelerates-zcashd-deprecation-with-zaino/48545)
+- [Node za Lightwallet](/zcash-tech/lightwallet-nodes): seva ambazo pochi nyepesi huunganishwa nazo, lightwalletd na Zaino, na jinsi ya kubadilisha kati yazo.
+- [Zinder](/zcash-tech/zinder), kiorodheshi kingine cha Rust, kutoka Zcash Foundation (alpha)
+- [Zebra Full Node](/zcash-tech/zebra-full-node): node ambayo Zaino husoma data zake za mnyororo kutoka kwayo.
+- [Zallet](/zcash-tech/zallet): pochi ya full node katika mkusanyiko wa Z3.
+- [Mkusanyiko wa Z3](/zcash-tech/z3-stack): Zebra, Zallet na kiorodheshi cha hiari cha Zaino vilivyofungashwa pamoja.
+- [Kipimo Linganishi cha Kiorodheshi: Zaino dhidi ya Ztreamer](/zcash-tech/indexer-benchmark-zaino-vs-ztreamer): ulinganisho unaoweza kurudiwa wa viorodheshi 2 vya lightwallet.
+- [Full Nodes](/zcash-tech/full-nodes): muhtasari wa programu za full node za Zcash.
+- [Zcash Usawazishaji wa Pochi](/zcash-tech/zcash-wallet-syncing): kwa nini pochi za faragha zinahitaji mchakato wa kusawazisha.
 
-**Ilisasishwa mwisho:** Agosti 2026
+### Rasilimali
+
+* Hazina ya [Zaino ya GitHub](https://github.com/zingolabs/zaino)
+* Matoleo ya [Zaino](https://github.com/zingolabs/zaino/releases)
+* Nyaraka zilizozalishwa za [Zaino](https://zingolabs.github.io/zaino/)
+* Hazina ya usanidi wa Z3[](https://github.com/ZcashFoundation/z3)
+* Nyaraka za [Zebra](https://zebra.zfnd.org/)
+* Majadiliano ya ruzuku na mradi ya [Zaino](https://forum.zcashcommunity.com/t/zingo-labs-accelerates-zcashd-deprecation-with-zaino/48545)
+
+**Ilisasishwa mara ya mwisho:** Novemba 2026

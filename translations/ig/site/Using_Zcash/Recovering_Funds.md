@@ -1,214 +1,204 @@
-<a href="https://github.com/Zechub/zechub/edit/main/site/Using_Zcash/Recovering_Funds.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Dezie Peeji"/>
-</a>
+# Zcash Mweghachi Ego E-Akpa Ego
 
-# Zcash Nweghachi Ego e-akpa ego
-
-**Gịnị mere ị ga-eji debe ihe mgbake gị?**
-
-Mkpụrụ, Igodo ego, viewing key, na faịlụ e-akpa ego anaghị edochi ibe ha. Mkpuru mgbake [seed phrase] nwere ike ịmepụta igodo e-akpa ego maka ọtụtụ e-akpa ego, mana ọ naghị edochi igodo ochie ọ bụla ma ọ bụ faịlụ e-akpa ego. Viewing key nwere ike ikpughe ọrụ nke e chebere echebe [shielded] mana ọ nweghị ike inye ikike imefu ego.
-
-Mgbake dabere n'inwe ikike mmefu ziri ezi na ụzọ a na-akwado ugbu a maka pool nke nwere ego ahụ. Debe ihe mgbake gị na nzuzo, ekesala mkpụrụ, Igodo ego, ma ọ bụ faịlụ e-akpa ego nye onye ọ bụla ị na-atụkwasịghị obi.
-
-# Nchekwa na Ọrụ Dịịrị Gị
-
-Ọ dị oke mkpa ka ndị ọrụ ghọta ihe ize ndụ dị n'ijikwa igodo nzuzo ma debe igodo ndị a ka ndị na-enweghị ikike ghara ịnweta ha. Nchekwa ego dabere n'ọrụ dịịrị onye ọrụ ichekwa igodo nzuzo ya.
-
-## Ego ochie nke e chebere echebe: Sprout, Sapling na Orchard
-
-Ọ nwere ike ịdị mkpa ịkwaga Azụmahia [transaction] nke e chebere echebe ochie ZEC dịka akụkụ nke mgbake. Ụzọ a dabere na pool nke e chebere echebe nke nwere ego ugbu a.
-
-> **A na-eme atụmatụ NU7 maka Novemba 5, 2026.** Ozugbo ọ malitere, ụzọ mbugharị ugbu a si na pool Sprout ochie ga-akwụsị ịrụ ọrụ.
+> **NU7 malitere ịrụ ọrụ na Mainnet na November 6, 2026 (UTC), na block 3,543,405.** Ọ naghị ekwe ka e jiri ụdị Azụmahia 4 mee ihe ([ZIP 2003](https://zips.z.cash/zip-2003)), ego Sprout nwekwara ike imefu naanị na Azụmahia ụdị 4, ya mere ụzọ mbufe si na pool Sprout ochie apụtaghị na ọ ka na-arụ ọrụ.
 >
-> Ọ bụrụ na ị ka nwere ZEC n'ime pool Sprout, bugharịa ya tupu nkwalite ahụ. Mgbe ọ malitere, ngwá ọrụ ndị dị ugbu a agaghịzi enwe ike ibugharị ego Sprout gaa na Sapling, Adreesị akpa ego Oha, ma ọ bụ ebe ọ bụla ọzọ.
+> **Sprout aghọọla ihe a kpọchiri akpọchi.** Ngwá ọrụ ndị dị adị enweghịzi ike ịkwaga ego Sprout na Sapling, adreesị ndị a na-ahụ anya, ma ọ bụ ebe ọzọ ọ bụla. ZIP 2003 anaghị erepịa ego Sprout ma na-ahapụ ohere ka e nwee ụzọ mweghachi n’ọdịnihu, mana ugbu a e nwebeghị atụmatụ maka ya. Ọ bụrụ na ị nwere igodo Sprout, debe ha n’ebe nchekwa.
+
+Ụzọ mweghachi ga-arụ ọrụ dabere n’ihe ị ka nwere na ebe ego ahụ dị. Mkpụrụ mgbake, igodo ego, viewing key, na faịlụ e-akpa ego abụghị otu ihe a pụrụ iji dochie ibe ya. Mkpụrụ mgbake nwere ike iwepụta igodo e-akpa ego maka ọtụtụ e-akpa ego, mana ọ naghị edochi igodo ochie ọ bụla ma ọ bụ faịlụ e-akpa ego niile. Viewing key nwere ike igosi ọrụ nke nke e chebere echebe, mana ọ nweghị ikike inye iwu ka e mefu ego.
+
+## Nchekwa na ibu ọrụ
+
+Ọ dị ezigbo mkpa ka ndị ọrụ ghọta ihe egwu dị n’iji igodo nzuzo eme ihe ma chebe igodo ndị a ka ndị na-enweghị ikike ghara ịnweta ha. Nchekwa ego dabere n’ibu ọrụ onye ọrụ ichekwa igodo ego nke ya. Mweghachi chọrọ ikike imefu ego ziri ezi na ụzọ a ka na-akwado maka pool ahụ ji ego ahụ. Debe ihe eji eweghachi ya na nzuzo, ekekọrịtala Mkpuru mgbake, igodo ego, ma ọ bụ faịlụ e-akpa ego na onye ọ bụla ị na-atụkwasịghị obi.
+
+## Malite n’ihe ị nwere
+
+> **Tupu ịmalite:** buru ụzọ chọpụta **ihe ị na-eweghachi na ihe eji eweghachi ya ka dị n’aka gị**. Mkpụrụ mgbake e-akpa ego nke oge a ma ọ bụ igodo ego na-abụghị nke Sprout nke a ka na-akwado nwere ike ịchọ naanị iweghachi ya dịka ọ na-adịkarị. Ihe ochie — dịka mkpụrụ mgbake Zecwallet Lite, `wallet.dat` ochie, ma ọ bụ igodo ego Sapling ma ọ bụ Sprout naanị ya — nwere ike ịchọ ụzọ mweghachi pụrụ iche.
 >
-> Ọ bụrụ na ị na-ele peeji a **mgbe NU7** malitechara, **Sprout anọgidesịrị n'ime akpụrụ mmiri** ruo mgbe usoro mgbake n'ọdịnihu dị, nke anaghị eme atụmatụ ya ugbu a.
-
-## Azịza ya n'otu peeji
-
-| Ego gị dị na | Ụzọ mbugharị | Ihe ị ga-eme |
-| --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** | Ọ bụrụ na ị nwere `wallet.dat` ma ọ bụ Igodo ego Sprout nọọrọ onwe ya, buru ụzọ nwalee ụzọ mgbake Argos dị ugbu a. Ọ bụrụ na Argos adịghị mma, jiri ụzọ sidecar ochie dị na ntuziaka ubi zuru ezu. Sprout ga-ebu ụzọ rute na Sapling, emesịa ebufee ya gaa na Ironwood. Ụzọ a na-adabere n'oge n'ihi NU7. |
-| **Sapling** | **Sapling → Ironwood** | Ọ dịghị gburugburu mgbake Sprout achọrọ. Jiri e-akpa ego dị ugbu a nke nwere ike ịweghachi ma ọ bụ mefuo akaụntụ Sapling gị kpọmkwem ma wuo Azụmahia Ironwood. Nkwado Ironwood naanị ya anaghị egosi nkwado mgbake Sapling ochie. |
-| **Orchard** | **Orchard → Ironwood** | Orchard bụ naanị maka ịpụ. Jiri usoro mbugharị Orchard-na-Ironwood arụnyere n'ime e-akpa ego dakọtara ugbu a. Lee [Ego eweghachiri na pool Ironwood](#recovered-funds-and-the-ironwood-pool). |
-
-### Usoro mkpebi nke ajụjụ ise
-
-1. **Ọ bụ Sprout?** Mkpuru mgbake naanị ya na-atụ aka n'ụzọ mgbake oge Sapling/Orchard mechara, ọ bụghị Sprout. Adreesị akpa ego `zc...`, ma ọ bụ e-akpa ego eweghachiri na-akọpụta nguzozi Sprout, na-atụ aka na Sprout.
-2. **Kedu ihe mgbake ị nwere?** Chọọ `wallet.dat`, kọmputa ochie ma ọ bụ datadir, ndabere `z_exportwallet`, ma ọ bụ Igodo ego Sprout ebupụtala. Adreesị akpa ego `zc...` naanị ya ezughị.
-3. **Argos ka ọ bụ sidecar ochie?** Ọ bụrụ na ị nwere `wallet.dat` ma ọ bụ Igodo ego Sprout nọọrọ onwe ya ma naanị ịchọrọ iwepụta ego ahụ, buru ụzọ nwalee [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Jiri ụzọ sidecar ochie dị na ntuziaka ubi zuru ezu ma ọ bụrụ na Argos enweghị ike ijikwa ihe ahụ ma ọ bụ ọ bụrụ na ịchọrọ ka nchịkọta mgbake zuru ezu dị n'okpuru njikwa nke gị.
-4. **Ị nweelarị datadir zcashd emekọrịtara, nke a na-egbutụghị?** Nke a dị mkpa naanị maka ụzọ sidecar ochie. Detuo data node dị ugbu a naanị mgbe emechichara ya nke ọma; ma ọ bụghị ya, ntuziaka ubi ahụ na-ekpuchi nhọrọ snapshot/site na-amalite site na mbụ.
-5. **Ebee ka ego ahụ ga-ejedebe?** **Ironwood.** Sprout na-agafe Sapling mbụ n'ihi na ọ dịghị otu Azụmahia kpọmkwem si na Sprout gaa Ironwood. Akwụsịla na Sapling.
-
-### Ntuziaka Ubi Zuru Ezu Maka Mbugharị Pool ZEC
-
-Maka ntụaka mbugharị zuru ezu, gụnyere ụzọ mgbake zuru ezu, iwu, ugwo [fee], ihe achọrọ maka hardware, echiche gbasara Nzuzo [privacy], idozi nsogbu, na ndetu isi mmalite, gụọ ntuziaka zuru ezu.
-
-**Ụdị 1.1 · Emelitere Septemba 18, 2026**
-
-[Gụọ Ntuziaka Ubi Zuru Ezu Maka Mbugharị Pool ZEC na ZecHub](/research/zec-pool-migration/view)
-
-> **Tupu ịmalite:** buru ụzọ chọpụta **ihe ị na-eweghachi na ihe mgbake ị ka nwere**. Mkpuru e-akpa ego dị ugbu a ma ọ bụ Igodo ego na-abụghị Sprout a na-akwado nwere ike ịchọ naanị iweghachi nkịtị. Ihe ochie — dịka mkpụrụ Zecwallet Lite, `wallet.dat` ochie, ma ọ bụ Igodo ego Sapling ma ọ bụ Sprout nọọrọ onwe ya — nwere ike ịchọ ụzọ mgbake pụrụ iche.
+> Ọ bụrụ na ị chere na ego ahụ dị na **Sprout**, kwenye na ị ka nwere ikike imefu ya tupu i tinye oge n’ọrụ mweghachi. Adreesị `zc...` ma ọ bụ naanị ihe e ji ele ya anaghị ezuru ịkwaga ego ahụ.
 >
-> Ọ bụrụ na i chere na ego ahụ dị na **Sprout**, gosi na ị ka nwere ikike mmefu tupu i wepụta oge maka mgbake. Adreesị akpa ego `zc...` ma ọ bụ naanị ihe nlele ezughị iji bugharịa ego ahụ.
+> **YWallet anaghịzi akwado Zcash kemgbe Ironwood.** Jiri **Zkool** maka iweghachi ihe nkịtị na-abụghị nke Sprout site na Mkpuru mgbake na igodo ndị a na-akwado. Jiri **Argos** 2.0.0 ma ọ bụ nke ọhụrụ karịa maka mweghachi Zecwallet Lite, faịlụ e-akpa ego ochie, na igodo ego Sapling naanị ha. Enweghị ike ịkwaga ego Sprout kemgbe NU7 (lee ndetu dị n’elu); Argos ka na-achọpụta ndekọ Sprout dị na faịlụ e-akpa ego, mana ọ naghị enyocha ma ọ bụ emefu ha ọzọ.
 >
-> **YWallet anaghịzi akwado Zcash mgbe Ironwood gasịrị.** Jiri **Zkool** maka nlọghachi nkịtị na-abụghị Sprout sitere na mkpụrụ na igodo a na-akwado. Jiri **Argos** maka mgbake Zecwallet Lite, faịlụ e-akpa ego ochie, na Igodo ego Sapling/Sprout nọọrọ onwe ha. Maka Sprout, Argos bụ ụzọ mbụ ị ga-anwale; ntuziaka ubi zuru ezu na-ekpuchi ụzọ sidecar ochie ọzọ.
->
-> Jiri tebụl dị n'okpuru dabere na **ihe ị nwere n'ezie**, ọ bụghị ngwá ọrụ mgbake ị chetara iji.
+> Jiri tebụl dị n’okpuru dabere na **ihe i nwere n’ezie**, ọ bụghị ngwá ọrụ mweghachi i chetara na ị jiribu.
 
-| Ị nwere | Bido ebe a |
+| Ihe ị nwere | Malite ebe a |
 | --- | --- |
-| Mkpuru mgbake ma ọ bụ **Igodo ego na-abụghị Sprout** a na-akwado sitere na e-akpa ego dị ugbu a ma ọ bụ nke e lekọtara anya n'oge na-adịbeghị anya, gụnyere ihe ochie YWallet Zcash | [Zkool](#fund-recovery-with-zkool) |
-| **Viewing key naanị** | Zkool nwere ike ibubata viewing key a na-akwado maka ohere naanị ọgụgụ, mana viewing key enweghị ike inye ikike mmefu maka mgbake. Chọta mkpụrụ ma ọ bụ Igodo ego kwekọrọ na ya. |
-| Mkpụrụ okwu 24 **Zecwallet Lite** | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| Zecwallet Lite ma ọ bụ zcashd `wallet.dat`, ma ọ bụ Igodo ego Sapling / Sprout nọọrọ onwe ya | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Site na Septemba 18, 2026, v1.3.0 bụ ụdị dị ugbu a na nke ka mma; jiri v1.2.0 ma ọ bụ nke ọhụrụ maka mgbake `wallet.dat` na Sprout. |
-| Ihe Sprout nke Argos enweghị ike ijikwa, ma ọ bụ mgbake ebe ịchọrọ ka ihe ndị ochie dị n'okpuru njikwa nke gị | Jiri ụzọ sidecar ochie dị na [ntuziaka ubi zuru ezu](/research/zec-pool-migration/view). |
-| Ọ dịghị mkpụrụ ma ọ bụ Igodo ego na-arụ ọrụ, mana ngwaọrụ akpọchiri akpọchi, okwuntughe echefuru, ma ọ bụ diski dara ada | [Mgbake ọkachamara](#professional-recovery-when-you-do-not-have-the-seed). Ezitela onye kpọtụrụ gị n'amaghị ama mkpụrụ ma ọ bụ Igodo ego na-arụ ọrụ. |
+| Mkpụrụ mgbake ma ọ bụ **igodo ego na-abụghị nke Sprout** sitere na e-akpa ego nke oge a ma ọ bụ nke e lekọtara nso nso a, tinyere ihe ochie YWallet Zcash | [Zkool](#fund-recovery-with-zkool) |
+| **Viewing key naanị ya** | Zkool nwere ike ibubata viewing key ndị a na-akwado maka ịgụ naanị, mana viewing key enweghị ikike inye iwu maka imefu ego mweghachi. Chọta Mkpụrụ mgbake ma ọ bụ igodo ego kwekọrọ na ya. |
+| Mkpụrụ **Zecwallet Lite** nwere okwu 24 | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
+| Zecwallet Lite ma ọ bụ zcashd `wallet.dat`, ma ọ bụ igodo ego Sapling naanị ya | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). Jiri [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) ma ọ bụ nke ọhụrụ karịa: ọ bụ mbipụta NU7, ndị otu Argos na-arịọ ndị ji 1.6.1 na ndị nke ochie karịa ka ha kwalite tupu ha amalite sweep ọhụrụ ọ bụla. |
+| Ihe Sprout (ego `zc...` dị na `wallet.dat`, ma ọ bụ igodo ego Sprout) | Ọ dịghị ngwá ọrụ nwere ike ịkwaga ya kemgbe NU7; lee ndetu dị n’elu ibe a. Debe ya n’ebe nchekwa. Ụzọ sidecar ochie dị na [ntuziaka zuru ezu](/research/zec-pool-migration/view) anaghịzi arụ ọrụ na Mainnet. |
+| Enweghị Mkpụrụ mgbake ma ọ bụ igodo ego na-arụ ọrụ, mana e-akpa ego akpọchiri akpọchi, paswọọdụ echefuru, ma ọ bụ diski mebiri emebi | [Mweghachi ọkachamara](#professional-recovery-when-you-do-not-have-the-seed). Ezigala Mkpụrụ mgbake ma ọ bụ igodo ego na-arụ ọrụ n’aka onye kpọtụrụ gị n’enweghị i bu ụzọ rịọ ya. |
 
-## Mgbake Ego na Zkool
+## Ego nke e chebere echebe ochie: Sprout, Sapling na Orchard
 
-[Zkool](https://github.com/hhanh00/zkool2/releases) bụ onye nọchiri Zcash nke a na-elekọta anya maka YWallet, sitere n'aka otu onye mmepụta. Ọ na-akwado ụzọ mgbake Oha na nke e chebere echebe nke oge a, gụnyere igodo Sapling ochie, mana **ọ bụghị Sprout**.
+Ego ZEC ochie nke e chebere echebe nwere ike ịchọ ka e nyefee ya dịka akụkụ nke mweghachi. Ụzọ a ga-eso dabere na pool nke e chebere echebe ji ego ahụ ugbu a.
 
-E kpuchiri ọnọdụ abụọ ebe a:
+### Ụzọ a ga-eso maka pool nke ọ bụla
 
-1. **Iweghachi akaụntụ** site na Mkpuru mgbake, igodo nzuzo, ma ọ bụ viewing key
-2. **Ikwapụ ego** n'e-akpa ego nke kwadoro naanị Adreesị akpa ego Oha
+| Ego gị dị na | Ụzọ mbufe | Ihe ị ga-eme |
+| --- | --- | --- |
+| **Sprout** | **Sprout → Sapling → Ironwood** (enweghịzi ike ime ya) | Kemgbe NU7 malitere ịrụ ọrụ (block 3,543,405), enweghị ike ịkwaga ego Sprout na Mainnet; lee ndetu dị n’elu. Debe igodo ego `wallet.dat` ma ọ bụ Sprout gị n’ebe nchekwa. Argos 2.0.0 wepụrụ nyocha na imefu Sprout, ụzọ sidecar ochie ahụ na-adaberekwa na Azụmahia ụdị 4 nke NU7 anaghị ekwe. |
+| **Sapling** | **Sapling → Ironwood** | Achọghị gburugburu mweghachi Sprout. Jiri e-akpa ego nke oge a nke nwere ike iweghachi ma ọ bụ mefu ego na akaụntụ Sapling gị kpọmkwem, ma wuo Azụmahia Ironwood. Nkwado Ironwood naanị ya apụtaghị na ọ na-akwado mweghachi Sapling ochie. |
+| **Orchard** | **Orchard → Ironwood** | Orchard bụ naanị ụzọ isi pụọ. Jiri usoro mbufe Orchard-gaa-na-Ironwood dị n’ime e-akpa ego nke oge a dakọtara. Lee [Ego e nwetaghachiri na pool Ironwood](#recovered-funds-and-the-ironwood-pool). |
+
+### Usoro mkpebi nwere ajụjụ ise
+
+1. **Ọ bụ Sprout?** Mkpụrụ mgbake naanị ya na-egosi ụzọ mweghachi Sapling/Orchard nke e ji eme ihe n’oge na-adịbeghị anya, ọ bụghị Sprout. Adreesị `zc...`, ma ọ bụ e-akpa ego e weghachiri nke na-egosi nguzozi Sprout, na-egosi Sprout.
+2. **Kedu ihe eji eweghachi ya ka ị nwere?** Chọọ `wallet.dat`, kọmputa ochie ma ọ bụ datadir, ndabere `z_exportwallet`, ma ọ bụ igodo ego Sprout e wepụtara. Adreesị `zc...` naanị ya ezughị.
+3. **Argos ka ọ bụ sidecar ochie?** Maka Sprout, ha abụọ anaghị arụ ọrụ kemgbe NU7: debe igodo ndị ahụ ma kwụsị ebe a. Maka ego Oha, Sapling ma ọ bụ Orchard dị na `wallet.dat`, Mkpụrụ mgbake ma ọ bụ faịlụ Zecwallet Lite, ma ọ bụ igodo ego Sapling naanị ya, jiri [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 ma ọ bụ nke ọhụrụ karịa.
+4. **Ị nwere datadir zcashd nke mekọrịtara nke ọma, nke a na-ebipụbeghị?** Nke a dị mkpa naanị maka ụzọ sidecar ochie. Detuo data node dị adị naanị mgbe ị mechiri ya nke ọma; ma ọ bụghị ya, ntuziaka zuru ezu na-akọwa nhọrọ snapshot ma ọ bụ ịmalite site na efu.
+5. **Ego ahụ ga-ejedebe ebee?** **Ironwood.** Sprout na-agafe na Sapling na mbụ n’ihi na e nweghị otu Azụmahia kpọmkwem nke si na Sprout gaa na Ironwood. Akwụsịla na Sapling.
+
+### Ntuziaka Zuru Ezu Maka Mbufe Pool ZEC
+
+Maka ntụaka mbufe zuru ezu, tinyere ụzọ mweghachi zuru ezu, iwu, ugwo, ihe achọrọ maka ngwaike, ihe gbasara Nzuzo, idozi nsogbu, na ndetu isi mmalite, gụọ ntuziaka zuru ezu.
+
+**Mbipụta 1.1 · Emelitere na September 18, 2026**
+
+[Gụọ Ntuziaka Zuru Ezu Maka Mbufe Pool ZEC na ZecHub](/research/zec-pool-migration/view)
+
+## Mweghachi Ego site na Zkool
+
+[Zkool](https://github.com/hhanh00/zkool2/releases) bụ Zcash nọchiri YWallet, onye mmepụta ya bụkwa otu onye. Ọ na-akwado ụzọ mweghachi Oha na nke oge a nke e chebere echebe, tinyere igodo Sapling ochie, mana **ọ naghị akwado Sprout**.
+
+A kọwara ọnọdụ abụọ ebe a:
+
+1. **Iweghachi akaụntụ** site na Mkpụrụ mgbake, igodo nzuzo, ma ọ bụ viewing key
+2. **Ime sweep ego** site na e-akpa ego nke na-akwado naanị adreesị Oha
 
 ### 1) Iweghachi Akaụntụ
 
-1. Wụnye Zkool site na [peeji releases](https://github.com/hhanh00/zkool2/releases) ma mepee ya
-2. Na **Account Manager** (peeji isi), pịa bọtịnụ **+** ka i ruo ihuenyo **New Account**
-3. Tinye **Aha Akaụntụ** iji mata akaụntụ a
-4. Gbanwuo **Restore Account?**. Nke a na-egosi oghere igodo na ogo ọmụmụ
-5. Mado igodo gị n'ime **Key (Seed Phrase, Private Key, or Viewing Key)**. Zkool na-anabata mkpuru mgbake, igodo nzuzo Sapling, igodo Oha agbatịpụrụ, na viewing key a na-akwado. Viewing key bụ naanị maka ọgụgụ ma enweghị ike inye ikike mmefu.
-6. Tinye **Ogo Ọmụmụ** maka akaụntụ ochie. Zkool anaghị enyocha block tupu ogo a, ya mere họrọ ogo tupu ọrụ mbụ e-akpa ego ma ọ bụrụ na ị maghị n'aka. Ogo ọmụmụ a tọrọ n'oge nwere ike ime ka ezigbo Azụmahia yie ka ha efuola.
+1. Wụnye Zkool site na [ibe mbipụta](https://github.com/hhanh00/zkool2/releases) ma mepee ya
+2. Na **Account Manager** (ibe mbụ), pịa bọtịnụ **+** ka i ruo na ihuenyo **New Account**
+3. Tinye **Account Name** iji mata akaụntụ a
+4. Gbanye **Restore Account?**. Nke a ga-egosi oghere igodo na elu mmalite
+5. Tapawa igodo gị n’ime **Key (Seed Phrase, Private Key, or Viewing Key)**. Zkool na-anabata Mkpụrụ mgbake, igodo nzuzo Sapling, igodo Oha gbatịrị agbatị, na viewing key ndị a na-akwado. Viewing key bụ naanị maka ịgụ ihe, ọ nweghịkwa ikike inye iwu ka e mefu ego.
+6. Tinye **Birth Height** maka akaụntụ ochie. Zkool anaghị enyocha block tupu elu a, ya mere họrọ elu dị tupu ọrụ mbụ e-akpa ego ahụ ma ọ bụrụ na ị maghị. Ọ bụrụ na e debe birth height ka oge gafere, ọ nwere ike ime ka Azụmahia dị adị yie ka ọ na-efu.
 
 ![Zkool New Account screen with Restore Account and Advanced Options both turned on](/content-images/zkool-restore-account-60b1d2777e.webp)
 
 7. Chekwaa akaụntụ ahụ, mesịa mekọrịta ya
 
-### Iweghachi mkpụrụ sitere n'e-akpa ego ọzọ
+### Iweghachi Mkpụrụ Mgbake sitere na E-Akpa Ego Ọzọ
 
-Ọ bụrụ na mkpụrụ ahụ si n'e-akpa ego na-agbaso ZIP 316 — gụnyere ZODL (nke a na-akpọbu Zashi), Zingo, ma ọ bụ zcashd — gbanye **Advanced Options** ma mee ka **Use Internal Change** rụọ ọrụ tupu ịchekwaa.
+Ọ bụrụ na mkpụrụ ahụ si n’e-akpa ego na-agbaso ZIP 316 — tinyere ZODL (nke a na-akpọbu Zashi), Zingo, ma ọ bụ zcashd — gbanye **Advanced Options** ma mee ka **Use Internal Change** rụọ ọrụ tupu ịchekwa.
 
-ZIP 316 na-eji Adreesị akpa ego nke ime/mgbanwe dị iche. Iweghachi otu n'ime akaụntụ ndị a na-enweghị **Use Internal Change** nwere ike ime ka nsonaazụ mgbanwe yie ka ha efuola n'agbanyeghị na ego ahụ ka dị.
+ZIP 316 na-eji adreesị ime/change dị iche. Iweghachi otu n’ime akaụntụ ndị a n’enweghị **Use Internal Change** nwere ike ime ka ego mgbanwe yie ka ọ na-efu, n’agbanyeghị na ego ahụ ka dị.
 
-Oghere abụọ ọzọ dị n'okpuru **Advanced Options**:
+E nwekwara oghere abụọ ọzọ n’okpuru **Advanced Options**:
 
-- **Extra Passphrase (optional)**, naanị ma ọ bụrụ na e-akpa ego mbụ jiri otu
-- **Account Index**, ma ọ bụrụ na e-akpa ego mbụ nwere ọtụtụ akaụntụ n'otu mkpụrụ. Ego ahụ nwere ike ịdị n'okpuru index ọzọ
+- **Extra Passphrase (optional)**, naanị ma ọ bụrụ na e-akpa ego mbụ ji otu
+- **Account Index**, ma ọ bụrụ na e-akpa ego mbụ nwere ọtụtụ akaụntụ n’otu mkpụrụ mgbake. Ego ahụ nwere ike ịdị n’okpuru index ọzọ
 
-> **Ndị a abụọ pụtara naanị mgbe mkpuru mgbake ziri ezi dị n'oghere Key.** Mgbe oghere ahụ tọgbọ chakoo, ma ọ bụ nwee igodo nzuzo ma ọ bụ viewing key, Zkool na-egosi naanị **Use Internal Change** na **H/W Ledger**. Buru ụzọ mado mkpụrụ ahụ, mesịa mepee Advanced Options.
+> **Ihe abụọ a na-apụta naanị mgbe e tinyere Mkpụrụ mgbake ziri ezi n’oghere Key.** Ọ bụrụ na oghere ahụ tọgbọ chakoo, ma ọ bụ nwee igodo nzuzo ma ọ bụ viewing key, Zkool na-egosi naanị **Use Internal Change** na **H/W Ledger**. Buru ụzọ tapawa Mkpụrụ mgbake, mesịa mepee Advanced Options.
 
-### 2) Ikwapụ Ego Site n'E-akpa Ego Naanị Oha
+### 2) Ime Sweep Ego Site na E-Akpa Ego Oha Naanị Ya
 
-Ọ bụrụ na e-akpa ego ma ọ bụ akaụntụ ochie nwere naanị **ZEC Oha**, buru ụzọ weghachi akaụntụ ahụ, chọta Adreesị akpa ego Oha niile ejirila, mesịa bugharịa ego ahụ gaa ebe nke e chebere echebe dị ugbu a ị na-achịkwa. Echela na Akara ngosi e-akpa ego ochie bụ naanị Oha mgbe niile; ụfọdụ ngwaahịa tinyere nkwado nke e chebere echebe n'ụdị ndị mechara.
+Ọ bụrụ na e-akpa ego ma ọ bụ akaụntụ ochie ahụ nwere naanị **ZEC Oha**, buru ụzọ weghachi akaụntụ ahụ, chọta adreesị Oha ọ bụla e jirila, mesịa bugharịa ego ahụ gaa n’ebe e chebere echebe nke oge a ị na-achịkwa. Echela na akara ngosi e-akpa ego ochie na-akwado naanị Oha mgbe niile; ụfọdụ ngwaahịa gbakwunyere nkwado e chebere echebe n’ụdị ndị e wepụtara ma emechaa.
 
-1. Weghachite akaụntụ ahụ site n'iji usoro ndị dị n'elu
-2. Mepee akaụntụ ahụ wee gaa na peeji **Receive Funds**
-3. Pịa iko na-ebuli elu dị na ogwe elu (**Find other transparent addresses**). E-akpa ego ndị na-atụgharị Adreesị akpa ego, dịka Ledger na Exodus, na-emepụta ọtụtụ Adreesị akpa ego Oha site n'otu mkpụrụ, nke a na-achọta ndị nwere ego
-4. **Tọgharịa ma mekọrịta akaụntụ ahụ emesịa.** Adreesị akpa ego ndị a chọpụtara ọhụrụ na-enweta nguzozi ha naanị n'enyocha ọzọ, ya mere ịhapụ nke a na-eme ka o yie na ikwapụ ahụ enweghị ihe ọ bụla ọ chọpụtara
-5. Gaa na peeji **Send**. N'akụkụ nguzozi, ị ga-ahụ bọtịnụ akara ngosi atọ. Ha enweghị akara ederede, ya mere debe cursor n'elu ha ma ọ bụ pịa ogologo ka ịhụ aha ha:
-   - **Shield One** (ọta akọwapụtara) na-ebufe otu Adreesị akpa ego Oha n'otu oge
-   - **Shield All** (ọta siri ike) na-ebufe ihe niile site na Adreesị akpa ego Oha ọ bụla n'otu oge
-   - **Unshield All** (mkpọchi mepere emepe) na-aga n'akụkụ ọzọ, banye n'ime Adreesị akpa ego Oha
+1. Weghachi akaụntụ ahụ site n’iji usoro ndị dị n’elu
+2. Mepee akaụntụ ahụ gaa na ibe **Receive Funds**
+3. Pịa iko nchọta dị n’elu (**Find other transparent addresses**). E-akpa ego na-agbanwe adreesị, dịka Ledger na Exodus, na-emepụta ọtụtụ adreesị Oha site n’otu Mkpụrụ mgbake, nke a na-achọtakwa ndị ji ego
+4. **Tọgharịa akaụntụ ahụ ma mekọrịta ya ọzọ.** Adreesị ndị a chọtara ọhụrụ na-enweta nguzozi ha naanị na nyocha na-esote, ya mere ma ị gafee nzọụkwụ a, ọ ga-adị ka sweep ahụ ahụghị ihe ọ bụla
+5. Gaa na ibe **Send**. N’akụkụ nguzozi, ị ga-ahụ bọtịnụ akara ngosi atọ. Ha enweghị aha e dere, ya mere tinye ntụaka n’elu ha ma ọ bụ pịa ma jide ha ka ị hụ aha ha:
+   - **Shield One** (ọta e sere naanị ahịrị ya) na-ebufe otu adreesị Oha n’otu oge
+   - **Shield All** (ọta jupụtara) na-ebufe ihe niile sitere na adreesị Oha niile otu mgbe
+   - **Unshield All** (mkpọchi mepere emepe) na-eme nke ọzọ, na-ebuga ego n’adreesị Oha
 
-> **Shield One bụ nhọrọ Nzuzo karịa.** Ichebe ọtụtụ Adreesị akpa ego n'otu Azụmahia na-ejikọta ha n'ihu ọha dị ka nke otu onye. Zkool na-adọkwa aka ná ntị maka nke a tupu ọ gbaa Shield All.
+> **Shield One bụ nhọrọ Nzuzo ka mma.** Ijikọta ọtụtụ adreesị n’otu Azụmahia na-eme ka ọha mara na ha bụ nke otu onye. Zkool n’onwe ya na-adọ aka ná ntị banyere nke a tupu ọ malite Shield All.
 
 6. Nyochaa Azụmahia ahụ ma zipụ ya
 
-Unshield All bara uru mgbe ị na-ewepụ ego gaa exchange nke na-anabata naanị Adreesị akpa ego Oha. Bọtịnụ nchebe na-apụta naanị ma ọ bụrụ na akaụntụ ahụ nwere Adreesị akpa ego nke e chebere echebe, Unshield All pụtakwa naanị ma ọ bụrụ na ọ nwere nke Oha.
+Unshield All bara uru mgbe a na-ewepụ ego gaa na exchange nke na-anabata naanị adreesị Oha. Bọtịnụ shielding na-apụta naanị ma akaụntụ ahụ nwere adreesị nke e chebere echebe; Unshield All na-apụta naanị ma o nwere adreesị Oha.
 
-## Zecwallet Lite na mgbake e-akpa ego ochie na Argos
+## Zecwallet Lite na mweghachi e-akpa ego ochie site na Argos
 
-[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) anaghịzi elekọta ya, echekwala repository ya. Mepụta mkpụrụ ya dị iche na nhazi e-akpa ego dị ugbu a na-eji, ya mere ibubata otu ahịrịokwu ahụ n'e-akpa ego nke oge a nwere ike ghara ịhụ ego e nwere na Adreesị akpa ego ndị ọzọ Zecwallet Lite mepụtara. [Argos](https://argos.sovright.com), sitere na Sovright, bụ oghere ọrụ mgbake desktop e wuru maka nke a na ọnọdụ mgbake ochie ndị ọzọ.
+[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) anaghịzi enweta mmezi, echekwakwara ebe nchekwa koodu ya dị ka ihe ochie. Ụzọ o si ewepụta mkpụrụ mgbake dị iche na nhazi e-akpa ego nke oge a na-eji, ya mere ibubata otu mkpụrụ mgbake ahụ n’e-akpa ego nke oge a nwere ike ime ka a ghara ịhụ ego dị na adreesị ndị ọzọ Zecwallet Lite wepụtara. [Argos](https://argos.sovright.com), nke sitere na Sovright, bụ ebe ọrụ mweghachi na kọmputa nke e wuru maka nke a na ọnọdụ mweghachi ochie ndị ọzọ.
 
-Argos na-agụ mkpụrụ Zecwallet Lite na faịlụ e-akpa ego, zcashd `wallet.dat`, Igodo ego agbatịpụrụ Sapling nọọrọ onwe ya, na ihe mmefu Sprout. Maka Sprout, mkpụrụ Zecwallet Lite naanị ya ezughị n'ihi na e mepụtara igodo ndị ahụ iche. Argos bụ ngwá ọrụ mgbake, ọ bụghị e-akpa ego kwa ụbọchị: nyochaa ihe mmalite n'ime ngwaọrụ gị, nyocha, mesịa kwakọba ego ahụ n'e-akpa ego a na-elekọta anya ị na-achịkwa.
+Argos na-agụ Mkpụrụ mgbake na faịlụ e-akpa ego Zecwallet Lite, zcashd `wallet.dat`, na igodo ego gbatịrị agbatị Sapling naanị ha, ma weghachite ego Oha, Sapling na Orchard sitere na ha. Kemgbe 2.0.0, ọ naghịzi enyocha ma ọ bụ emefu Sprout: mgbe faịlụ e-akpa ego nwere ndekọ Sprout, Argos na-achọpụta ha, kọwaa mmachi NU7, ma weghachite igodo ndị ọzọ. Argos bụ ngwá ọrụ mweghachi, ọ bụghị e-akpa ego a na-eji kwa ụbọchị: nyochaa ihe ndị e si nweta ya na kọmputa gị, mee nyocha, mesịa bufee ego ahụ n’e-akpa ego a ka na-elekọta nke ị na-achịkwa.
 
-Least Authority [enyochala](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) ngwá ọrụ ahụ. Mgbake n'onwe ya bụ n'efu. Onyinye nhọrọ nye Sovright nwere ike ịpụta mgbe ị na-akwakọba ego.
+Least Authority [nyochara](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf) ngwá ọrụ ahụ. Mweghachi n’onwe ya anaghị akwụ ụgwọ. Onyinye afọ ofufo nye Sovright nwere ike ịpụta mgbe a na-eme sweep.
 
-> **Etinyela mkpụrụ n'ime weebụsaịtị.** Saịtị Argos bụ naanị maka nbudata na [ntuziaka onye ọrụ](https://argos.sovright.com/guide.html). Igodo na-adị n'ime ngwa desktop e binyere aka. Nkwado na-adị n'ime ngwaọrụ megide checksum BIP-39. Oghere mkpụrụ na-ehichapụ ozugbo nyocha malitere. Onye ọ bụla zitere gị ozi na-arịọ mkpụrụ ahụ “iji nyere gị aka iweghachi ego gị” na-aghọgbu gị.
+> **Edetinyela Mkpụrụ mgbake na weebụsaịtị.** Saịtị Argos bụ naanị ebe a na-ebudata ngwá ọrụ na [ntuziaka onye ọrụ](https://argos.sovright.com/guide.html). Igodo na-anọ n’ime ngwa kọmputa nke e binyere aka na ya. A na-enyocha ya na kọmputa gị site na checksum BIP-39. Oghere Mkpụrụ mgbake na-ekpochapụ onwe ya ozugbo nyocha malitere. Onye ọ bụla zitere gị ozi na-arịọ Mkpụrụ mgbake ahụ “iji nyere gị aka iweghachi ego gị” na-anwa ịghọgbu gị.
 
-### Tupu ị mepee Argos
+### Tupu imepe Argos
 
-1. Budata ngwa desktọpụ site na saịtị gọọmentị [Argos](https://argos.sovright.com) ma ọ bụ ibe mwepụta [GitHub](https://github.com/sovright/argos/releases). Nyochaa checksums ma ọ bụ signature mgbe e bipụtara ha.
-2. Jiri mwepụta Argos dị ugbu a. Ruo Septemba 18, 2026, **v1.3.0** bụ nke dị ugbu a ma kacha akwado. Jiri **v1.2.0 ma ọ bụ nke ka ọhụrụ maka mgbake `wallet.dat` na Sprout**. Build ndị tọrọ 1.1.0 ka nwere ike ịnyocha, mana ha na-emepụta sweeps tupu Ironwood nke netwọk na-ajụ; melite ma gbalịa ọzọ.
-3. Rụọ ọrụ na kọmputa ị tụkwasịrị obi. Họrọ Nzobe ederede [encryption] nke diski dum. Ekekọrịtala ihuenyo mgbe Mkpuru mgbake [seed phrase], passphrase, ma ọ bụ Igodo ego [spending key] pụtara ìhè.
-4. Kwadebe Adreesị akpa ego Otu [Unified Address] ebe ị ga-eziga ego, sitere na e-akpa ego ị na-achịkwa nke a na-elekọta nke ọma, dịka [ZODL](https://zodl.com/). Kwenye Adreesị akpa ego ahụ n’e-akpa ego ahụ tupu ị mado ya n’ime Argos.
+1. Budata ngwa kọmputa ahụ site na saịtị [Argossaịtị](https://argos.sovright.com) ma ọ bụ ibe mbipụta [GitHub](https://github.com/sovright/argos/releases). Nyochaa checksum ma ọ bụ signature mgbe e bipụtara ha.
+2. Jiri **Argos 2.0.0 ma ọ bụ nke ọhụrụ karịa**. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (November 13, 2026) na-emelite nhazi consensus maka NU7, tinyere ịhọrọ alaka Azụmahia, oge ọ ga-agwụ na oke omume e chebere echebe, ma kewaa sweep buru ibu gaa n’otu dị iche iche. Ndị ji 1.6.1 na ndị nke ochie karịa kwesịrị ịkwalite tupu ha amalite sweep ọhụrụ ọ bụla. Ọ bụrụ na mweghachi kwụsịrị n’ụdị ochie, debe e-akpa ego mbụ na data mweghachi ochie: imelite ya anaghị eme ka Azụmahia e binyere aka na mbụ dị irè. Lelee ọnọdụ Azụmahia e chekwara, mesịa mee nyocha ọhụrụ ma nyochaa atụmatụ ahụ tupu i megharịa sweep.
+3. Rụọ ọrụ na kọmputa ị tụkwasịrị obi. Ọ ka mma iji nzobe diski dum. Ekerela ihuenyo mgbe Mkpụrụ mgbake, passphrase, ma ọ bụ igodo ego pụtara.
+4. Kwadebe Unified Address ebe ego ga-aga, site na e-akpa ego a ka na-elekọta nke ị na-achịkwa, dịka [ZODL](https://zodl.com/). Kwenye na adreesị ahụ ziri ezi n’e-akpa ego ahụ tupu ịtapawa ya na Argos.
 
-### Mgbake mkpụrụ
+### Mweghachi Mkpụrụ Mgbake
 
-1. Mepee Argos wee họrọ **I have my 24-word seed phrase**. Mgbake mkpụrụ anaghị achọ faịlụ e-akpa ego.
-2. Mado ahịrịokwu ahụ ma pịa **Validate seed**. Ọ bụrụ na ọ sị na mkpụrụ ahụ ziri ezi, gaa n'ihu.
-3. Tinye **ogo block ụbọchị ọmụmụ**, ma ọ bụ atụmatụ kacha nso nke oge e mepụtara e-akpa ego ahụ. Ogo mbụ dị nwayọ karịa mana ọ dị nchebe karịa ịkọ nkọ n'oge.
-4. N'okpuru njikwa sava, jiri preset sava dị ugbu a, ma ọ bụ tinye URL lightwalletd. A na-anwale URL ndị comma kewara n'usoro. Ọmụmaatụ ọha:
+1. Mepee Argos ma họrọ **I have my 24-word seed phrase**. Mweghachi mkpụrụ mgbake achọghị faịlụ e-akpa ego.
+2. Tapawa Mkpụrụ mgbake ahụ ma pịa **Validate seed**. Ọ bụrụ na o kwuo na mkpụrụ mgbake ahụ ziri ezi, gaa n’ihu.
+3. Tinye **birth block height**, ma ọ bụ oge kacha nso i chere e kere e-akpa ego ahụ. Ịhọrọ elu nke dịbu tupu oge ahụ na-ewe ogologo oge karịa, mana ọ ka mma karịa ịkọ elu gafere oge ahụ.
+4. N’okpuru njikwa sava, jiri nhọrọ sava dị ugbu a, ma ọ bụ tinye URL lightwalletd. A na-anwale URL ndị e ji rịkọm kewaa n’usoro ha si bịa. Ihe atụ ọha:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
-5. Mado Unified Address ebe a ga-ezigara ego.
-6. Pịa **start scan**. Nke a nwere ike iwe nkeji ma ọ bụ ụbọchị dabere n'ogo block ụbọchị ọmụmụ. Ị nwere ike ịpụ ma mepee otu oghere ọrụ ahụ ọzọ; nyocha ahụ na-aga n'ihu.
-7. Mgbe nyocha kwụsịrị, nyochaa nguzozi, atụmatụ ugwo, na ebe a ga-ezigara ego, mesịa pịa **sweep**.
+5. Tapawa Unified Address ebe ego ga-aga.
+6. Pịa **start scan**. Nke a nwere ike iwe nkeji ole na ole ma ọ bụ ụbọchị ole na ole dabere na elu ụbọchị ọmụmụ. Ị nwere ike mechie ma mepee otu ebe ọrụ ahụ ọzọ; nyocha ahụ ga-aga n’ihu.
+7. Mgbe nyocha ahụ gwụchara, nyochaa nguzozi, atụmatụ ugwo, na ebe ego ga-aga, mesịa pịa **sweep**.
 
-Ịgbasa sweep enweghị ike ịgbanwe. Debe faịlụ e-akpa ego mbụ ruo mgbe a kwakọbara pool ọ bụla dị mkpa ma e-akpa ego ebe a na-aga gosiri ego a tụrụ anya ya. Ozugbo mgbake zuru ezu, kwụsị iji ihe nzuzo ochie kama ịga n'ihu iji ha maka ọrụ ọhụrụ.
+Izipụ sweep na blockchain enweghị ike ịgbanwe ya. Debe faịlụ e-akpa ego mbụ ruo mgbe e bubatara ego sitere na pool niile dị mkpa ma e-akpa ego ebe ego na-aga gosi ego a tụrụ anya ya. Mgbe mweghachi gwụchara, hapụ iji nzuzo ochie eme ihe kama ịnọgide na-eji ha maka ọrụ ọhụrụ.
 
-### Faịlụ e-akpa ego na igodo nọọrọ onwe ha
+### Faịlụ E-Akpa Ego na Igodo Naanị Ha
 
-Na ihuenyo nnabata, **I have a wallet file** na-ekpuchi faịlụ Zecwallet Lite, zcashd `wallet.dat`, ma ọ bụ Igodo ego agbatịpụrụ Sapling nọọrọ onwe ya. A na-eji ụzọ mgbake Argos Sprout/CLI edozi mgbake Igodo ego Sprout nọọrọ onwe ya.
+Na ihuenyo nnabata, **I have a wallet file** na-agụnye faịlụ Zecwallet Lite, zcashd `wallet.dat`, ma ọ bụ igodo ego gbatịrị agbatị Sapling naanị ha. Enweghị ike ime sweep igodo ego Sprout naanị ha ọzọ (lee ndetu [Sprout](#sprout-notes)).
 
-Argos na-agụ faịlụ e-akpa ego na-enweghị ịgbanwe ha. Ọ bụrụ na e zoro ezo e-akpa ego ahụ, tinye passphrase mgbe a jụrụ; a na-eji ya n'ime ebe nchekwa ma anaghị ede ya na diski. Nyochaa ọnụ ọgụgụ igodo Oha, Sapling, na Sprout tupu ịmalite nyocha.
+Argos na-agụ faịlụ e-akpa ego n’agbanweghị ha. Ọ bụrụ na e zoro faịlụ e-akpa ego ahụ ezo, tinye passphrase mgbe a jụrụ gị; a na-eji ya n’ime ebe nchekwa kọmputa, anaghị edekwa ya na diski. Nyochaa ọnụọgụ igodo Oha, Sapling, na Sprout tupu ịmalite nyocha.
 
-A naghị anabata viewing key maka sweep n'ihi na ha enweghị ike inye ikike mmefu.
+Anaghị anabata viewing key maka sweep n’ihi na ha enweghị ikike inye iwu ka e mefu ego.
 
-### Ndụmọdụ Sprout
+### Ndetu Sprout
 
-Mkpụrụ Zecwallet Lite anaghị emepụta igodo Sprout. E mepụtara igodo ndị ahụ iche. Weghachite Sprout site na zcashd `wallet.dat`, ma ọ bụ site na Igodo ego nọọrọ onwe ya na CLI.
+Argos 1.x nwere ike ịchọ note Sprout ma mee sweep ha gaa na Sapling. NU7 anaghị ekwe Azụmahia ụdị 4, nke bụ naanị usoro nwere ike imefu ego Sprout, ya mere [Argos 2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) wepụrụ nyocha na imefu Sprout. Ibugata e-akpa ego ka na-achọpụta ndekọ Sprout ma kọwaa mmachi ahụ ka ọ na-eweghachi igodo ndị a na-akwado.
 
-Ọ bụrụ na faịlụ ahụ enweelarị data note nwere ike imefu na witness echekwara, Argos nwere ike inye **Sweep ego Sprout** na-enweghị nyocha chain. Ma ọ bụghị ya, ọ nwere ike ịgba nyocha block zuru ezu nwere ike ịga n'ihu n'elu netwọk P2P. Nnyocha ahụ buru ibu ma dị nwayọ. Checkpoint ọ na-ede nwere ike imefu ego, ya mere chebe ya dịka faịlụ e-akpa ego mbụ.
+Ọ bụrụ na ị nwere ego Sprout, debe `wallet.dat`, igodo ego Sprout na ebe nlele ọ bụla nwere ikike imefu nke Argos ochie dere. ZIP 2003 anaghị erepịa ego Sprout ma na-ahapụ ohere ka e nwee ụzọ mweghachi n’ọdịnihu, n’agbanyeghị na e nweghị atụmatụ maka ya.
 
-Uru Sprout nwere ike ịda naanị na Sapling. Mgbe ekwenyesịrị ego Sapling ma nwee ike imefu, bugharịa ya gaa **Ironwood** site n'e-akpa ego dị ugbu a na-akwado akaụntụ Sapling eweghachiri. Akwụsịla na Sapling.
+## Ego enwetaghachiri na ọdọ mmiri Ironwood
 
-## Ego eweghachiri na pool Ironwood
+Kemgbe nkwalite Ironwood (NU6.3) malitere ịrụ ọrụ na 28 Julaị 2026, ọdọ mmiri Orchard bụ naanị maka imefu ego. Enweghị uru ọhụrụ nwere ike ịbanye na ya, uru dịkwa na ya na-apụ site na turnstile banye na Ironwood.
 
-Kemgbe nkwalite Ironwood (NU6.3) malitere na 28 Julaị 2026, pool Orchard bụ naanị maka mmefu. Ọ dịghị uru ọhụrụ nwere ike ịbanye ya, uru dị ugbu a na-apụ site na turnstile gaa Ironwood.
+Ọ bụrụ na ego enwetaghachiri dị na Orchard, jiri **usoro mbugharị arụnyere n’ime e-akpa ego dị ugbu a** bugharịa ya gaa na Ironwood. Orchard bụ naanị maka ịpụ apụ mgbe NU6.3 gasịrị.
 
-Ọ bụrụ na ego ị weghachiri dị na Orchard, bugharịa ya gaa Ironwood site na **usoro mbugharị arụnyere n'ime e-akpa ego dị ugbu a**. Orchard bụ naanị maka ịpụ mgbe NU6.3 gasịrị.
+Zkool 6.37.0 bụ nke dị ugbu a dịka na 12 Nọvemba 2026 ma na-akwado Ironwood. Jiri 6.35.0 ma ọ bụ nke ka ọhụrụ: ụdị ndị bu ya ụzọ amaghị ịdị elu block nke mmalite Mainnet nke NU7 (3,543,405), ya mere ha na-arụpụta Azụmahia maka iwu ndị dị tupu NU7 ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Nhazi mbugharị ya lekwasịrị anya na Nzuzo, mana ọ bụghị otu ihe na ịzọrọ na ọ dabara na ZIP 318. E-akpa ego ndị ọzọ dị ugbu a nwere ike iji mbugharị nke e haziri n’usoro dịka ZIP 318. Soro ihuenyo mbugharị dị ugbu a na ndetu mwepụta nke e-akpa ego awụnyere, kama imepụta ego ma ọ bụ usoro oge n’onwe gị.
 
-Zkool 6.30.0 bụ ụdị dị ugbu a site na Septemba 18, 2026 ma na-akwado Ironwood. Nhazi mbugharị ya lekwasịrị anya na Nzuzo mana ọ bụghị otu ihe na ịsị na o kwekọrọ na ZIP 318. E-akpa ego ndị ọzọ dị ugbu a nwere ike iji mbugharị nkeji n'usoro ZIP 318. Soro ihuenyo mbugharị na ndetu release nke e-akpa ego arụnyere ugbu a kama ịmepụta ego ma ọ bụ usoro n'onwe gị.
+Mbugharị e mere n’usoro nwere ike iji ọtụtụ Azụmahia, ya mere ngụkọta ugwo nwere ike ịkarị nke mbufe e mere otu ugboro.
 
-Mbugharị nkeji n'usoro nwere ike iji ọtụtụ Azụmahia, ya mere ngụkọta ugwo nwere ike ịkarị nke nnyefe otu ugboro.
+> **A na-ahụ ego mbugharị n’ihu ọha.** Mgbe uru gafere turnstile, a na-ahụ ego ahụ na elu block n’agbanyeghị na adreesị onye zitere na onye natara ka bụ nke e chebere echebe. Mgbe Nzuzo dị mkpa, jiri iwu mbugharị nzuzo/nke e mere n’usoro arụnyere n’ime e-akpa ego, ma jiri Nzuzo n’ogo netwọk dịka Tor ma ọ bụ usoro Nzuzo ọzọ a tụkwasịrị obi mgbe o kwesịrị. Nzuzo netwọk nwere ike izochi njikọ adreesị IP gị; ọ naghị ezochi ego ọha gafere.
 
-> **Ọnụ ọgụgụ mbugharị bụ ọha.** Mgbe uru gafere turnstile, ego na ogo block na-apụta ìhè na chain n'agbanyeghị na onye zitere na onye natara ka bụ nke e chebere echebe. Jiri amụma mbugharị nzuzo/nkeji n'usoro arụnyere n'ime e-akpa ego mgbe Nzuzo dị mkpa, ma jiri Nzuzo ọkwa netwọk dịka Tor ma ọ bụ oyi akwa Nzuzo ọzọ ị tụkwasịrị obi mgbe o kwesịrị ekwesị. Nzuzo netwọk nwere ike izochi njikọ IP gị; ọ naghị ezobe ego ọha na-agafe.
+## Mgbake miri emi site na ZExCavator
 
-## Mgbake Miri Emi na ZExCavator
+[ZExCavator](https://github.com/zingolabs/zexcavator) bụ ọrụ mgbake Zingo Labs **nke a ka na-arụ ọrụ na ya**, nke lekwasịrị anya ugbu a na faịlụ e-akpa ego Zecwallet Lite na mbugharị n’etiti ụdị e-akpa ego. README ya na-atụzi ndị ọrụ chọrọ iweghachite ego ka ha jiri nhọrọ mbupụ **Zingolib**, ebe a ka na-arụ ọrụ iji gbasaa nkwado ZeWIF.
 
-[ZExCavator](https://github.com/zingolabs/zexcavator) bụ ọrụ mgbake Zingo Labs **ka na-aga n'ihu** nke lekwasịrị anya ugbu a na faịlụ e-akpa ego Zecwallet Lite na mbugharị usoro faịlụ e-akpa ego. README ya na-agwa ndị ọrụ mgbake ego ugbu a ka ha jiri nhọrọ mbupụ **Zingolib** ebe nkwado ZeWIF zuru ezu ka na-emepụta.
+Were ya dịka ngwá ọrụ dị elu/maka ọnọdụ pụrụ iche, kama ụzọ mgbake ndabara. Maka mkpụrụ Zecwallet Lite nkịtị, faịlụ e-akpa ego, zcashd `wallet.dat`, na igodo imefu ego kwụụrụ onwe ya ndị ọ na-akwado, buru ụzọ nwaa Argos. Nyochaa ihe ọ bụla ZExCavator weghachitere n’ime e-akpa ego a na-elekọta tupu ịdabere na ya.
 
-Were ya dịka ngwá ọrụ dị elu/maka ọnọdụ pụrụ iche kama ụzọ mgbake ndabere. Maka mkpụrụ Zecwallet Lite nkịtị, faịlụ e-akpa ego, zcashd `wallet.dat`, na Igodo ego nọọrọ onwe ya a na-akwado, buru ụzọ nwalee Argos. Nyochaa ihe ọ bụla ZExCavator weghachiri n'e-akpa ego a na-elekọta anya tupu ịdabere na ya.
+## Mgbake ọkachamara mgbe mkpụrụ adịghị gị
 
-## Mgbake ọkachamara mgbe ị nweghị mkpụrụ
+Ọ bụrụ na mkpụrụ ma ọ bụ igodo efuola, iweghachi onwe gị na sava nke gị enweghị ike ịmalite. Ụfọdụ ndị nọ n’ọnọdụ a na-eji ụlọ ọrụ mgbake ọkachamara maka okwuntughe e chefuru echefu, mmebi ngwaike, ma ọ bụ diski a na-apụghị ịgụ.
 
-Ọ bụrụ na mkpụrụ ma ọ bụ igodo efuola, nlọghachi i mere n'onwe gị enweghị ike ịmalite. Ụfọdụ ndị nọ n'ọnọdụ ahụ na-eji ụlọ ọrụ mgbake ọkachamara maka okwuntughe echefuru, ọdịda hardware, ma ọ bụ diski a na-agụghị agụ.
+Ụzọ ahụ abụghị otu na iweghachi mkpụrụ ị ka nwere. Enyela onye ọ bụla mkpụrụ na-arụ ọrụ ma ọ bụrụ na ọ na-enye …iweghachiri gị ya…. Ụdị aghụghọ nke ọrụ a juru ebe niile.
 
-Ụzọ ahụ abụghị otu na iweghachi mkpụrụ ị ka nwere. Enyela onye ọ bụla nyere gị aka nkwado mkpụrụ na-arụ ọrụ. Ụdị aghụghọ nke ọrụ a na-adịkarị.
+[Unciphered](https://unciphered.com) bụ otu ụlọ ọrụ na-arụ ọrụ a n’ime ụlọ ọrụ ha, e kwukwara maka ha n’ebe dịka Wired. Ha bụ ọrụ mgbake crypto n’ozuzu, ọ bụghị ngwá ọrụ e mere kpọmkwem maka Zcash, ha na-akwụ ụgwọ maka ọrụ ahụ. ZecHub anaghị akwado ụlọ ọrụ mgbake ọ bụla. Ọ bụrụ na ị họrọ ụzọ a, nyochaa ngalaba weebụ gọọmentị ha n’onwe gị ma were onye ọ bụla zitere gị ozi nzuzo mbụ dịka onye aghụghọ.
 
-[Unciphered](https://unciphered.com) bụ otu ụlọ ọrụ na-arụ ọrụ a n'ime ụlọ, a kọwakwala ya n'ebe dịka Wired. Ha bụ ọrụ mgbake crypto n'ozuzu, ọ bụghị ngwá ọrụ kpọmkwem maka Zcash, ha na-akwụkwa ugwo maka ọrụ ahụ. ZecHub anaghị akwado ụlọ ọrụ mgbake ọ bụla. Ọ bụrụ na ị ga-eso ụzọ a, gosi domain gọọmentị ahụ n'onwe gị ma were onye ọ bụla zitere gị DM mbụ dị ka onye aghụghọ.
+Ọ bụrụ na mkpụrụ ma ọ bụ igodo imefu ego ka na-arụ ọrụ, jiri ụzọ mgbake nke onwe gị dịka Zkool ma ọ bụ Argos n’ime kọmputa nke gị malite.
 
-Ọ bụrụ na ị ka nwere mkpụrụ ma ọ bụ Igodo ego na-arụ ọrụ, bido site n'ụzọ mgbake i mere n'onwe gị dịka Zkool ma ọ bụ Argos n'igwe nke gị kama.
+## A naghị elekọta YWalletzi
 
-## YWallet anaghịzi elekọta ya
+YWallet bụ ngwá ọrụ mgbake a tụrụ aro na ibe a ogologo oge, ọtụtụ ntuziaka ochie ka na-atụ aka na ya.
 
-YWallet bụ ngwá ọrụ mgbake akwadoro na peeji a ogologo oge, ọtụtụ ntuziaka ochie ka na-atụ aka na ya.
+Onye mmepụta ya kwuru ugbu a na YWallet anaghịzi akwado Zcash kemgbe mmelite Ironwood, ma na-atụzi ndị ọrụ Zcash gaa na **Zkool**, onye ga-anọchi ya a na-elekọta. Chekwaa mkpụrụ/igodo YWallet ochie, mana amalitela mbugharị Zcash ọhụrụ na YWallet.
 
-Onye mmepụta ya kwuru ugbu a na YWallet anaghịzi akwado Zcash kemgbe mmelite Ironwood ma na-atụzi ndị ọrụ Zcash aka na **Zkool**, onye nọchiri ya a na-elekọta anya. Debe ihe mkpụrụ/igodo YWallet ochie, mana ebidola mbugharị Zcash ọhụrụ na YWallet.
+Ọ bụrụ na ị nwere ihe mgbake Zcash sitere na YWallet, jiri ụzọ mkpụrụ/igodo a kwadoro n’elu weghachi ya na Zkool.
 
-Ọ bụrụ na i nwelarị ihe mgbake Zcash sitere na YWallet, weghachite ya na Zkool site n'iji ụzọ mkpụrụ/igodo a na-akwado dị n'elu.
+## Ibe ndị metụtara ya
 
-## Peeji metụtara
-
-- [E-akpa ego](/using-zcash/wallets) - e-akpa ego ndị a na-elekọta anya na nkwadebe Ironwood ha, gụnyere Argos
-- [Ironwood](/zcash-tech/ironwood) - ihe nkwalite ahụ gbanwere na ihe mere ego ji akwaga
-- [Memo](/using-zcash/memos) - ka memo e zoro ezo si arụ ọrụ
-- [Viewing Key](/zcash-tech/viewing-keys) - ohere naanị ọgụgụ na-enweghị ike mmefu
-- [Node Lightwallet](/zcash-tech/lightwallet-nodes) - endpoints lightwalletd ọha Argos nwere ike iji
-- [Argos ntuziaka onye ọrụ](https://argos.sovright.com/guide.html) - nduzi gọọmentị sitere na Sovright
-- [Naomi Brockwell banyere ngwá ọrụ mgbake](https://x.com/naomibrockwell/status/2079146521405333526) - nduzi Argos na ndetu gbasara mgbake ọkachamara
+- [e-akpa ego](/using-zcash/wallets) - ụdị e-akpa ego ndị a na-elekọta na njikere Ironwood ha, tinyere Argos
+- [Ironwood](/zcash-tech/ironwood) - ihe mgbanwe ahụ gbanwere na ihe kpatara ego ji agafe
+- [memo](/using-zcash/memos) - otu memo e zoro ezo si arụ ọrụ
+- [Viewing Keys](/zcash-tech/viewing-keys) - ohere ịgụ naanị na-enweghị ikike imefu ego
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - ebe njedebe ọha lightwalletd Argos nwere ike iji
+- [Argos akwụkwọ nduzi onye ọrụ](https://argos.sovright.com/guide.html) - nkuzi nzọụkwụ n'ọkwa gọọmentị sitere na Sovright
+- [Naomi Brockwell na ngwá ọrụ mgbake](https://x.com/naomibrockwell/status/2079146521405333526) - nkuzi nzọụkwụ n'ọkwa Argos na ndetu gbasara mgbake ndị ọkachamara

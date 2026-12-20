@@ -38,7 +38,7 @@ IPFS محتوا را به‌صورت بلوک‌هایی که با CIDها شن�
 
 [IPFS Desktop](https://docs.ipfs.tech/install/ipfs-desktop/) نود را برای شما مدیریت می‌کند. هنگام اشتراک‌گذاری سایت خود، آن را در حال اجرا نگه دارید.
 
-برای [مسیر خط فرمان](https://docs.ipfs.tech/how-to/command-line-quick-start/)، یک بار یک مخزن جدید را مقداردهی اولیه کنید:
+برای [مسیر خط فرمان](https://docs.ipfs.tech/how-to/command-line-quick-start/)‏، یک بار یک مخزن جدید را مقداردهی اولیه کنید:
 
 ```sh
 ipfs init
@@ -54,7 +54,7 @@ ipfs daemon
 
 ### **افزودن پوشهٔ سایت به IPFS**:
 
-در IPFS Desktop، با استفاده از گزینهٔ Add Folder، پوشهٔ حاوی فایل‌های وب‌سایت خود را انتخاب کنید.
+در IPFS Desktop‏، با استفاده از گزینهٔ Add Folder‏، پوشهٔ حاوی فایل‌های وب‌سایت خود را انتخاب کنید.
 
 
 <a href="">
@@ -63,7 +63,7 @@ ipfs daemon
 
 –
 
-برای مسیر CLI، این دستور را از پوشهٔ والد پوشهٔ سایت خود اجرا کنید:
+برای مسیر CLI‏، این دستور را از پوشهٔ والد پوشهٔ سایت خود اجرا کنید:
 
 ```sh
 ipfs add -r folder_name
@@ -99,7 +99,7 @@ ipfs pin ls YOUR_FOLDER_CID
 </a>
 
 
-در منوی تنظیمات پوشهٔ سایت خود در برنامهٔ دسکتاپ IPFS، گزینهٔ Publish to IPNS را انتخاب کنید.
+در منوی تنظیمات پوشهٔ سایت خود در برنامهٔ دسکتاپ IPFS‏، گزینهٔ Publish to IPNS را انتخاب کنید.
 
 <a href="">
     <img src="/content-images/IPNS-2fe62cc369.webp" alt="" width="400" height="200"/>
@@ -114,7 +114,7 @@ ipfs pin ls YOUR_FOLDER_CID
 
 سایت ساخته شده است، اکنون به روشی نیاز داریم تا یک URL را به محتوا هدایت کنیم.
 
-برای `example.com`، این رکورد DNS را اضافه کنید و به‌جای `YOUR_FOLDER_CID` CID پوشهٔ خود را قرار دهید:
+برای `example.com`‏، این رکورد DNS را اضافه کنید و به‌جای `YOUR_FOLDER_CID` CID پوشهٔ خود را قرار دهید:
 
 | نوع | نام | مقدار |
 |---|---|---|
@@ -128,7 +128,7 @@ ipfs pin ls YOUR_FOLDER_CID
 </a>
 
 
-پس از انتشار DNS، `https://ipfs.io/ipns/example.com/` را امتحان کنید. ارائهٔ مستقیم سایت در `https://example.com/` همچنین به یک درگاه سازگار با DNSLink و پیکربندی HTTPS نیاز دارد؛ رکورد TXT به‌تنهایی این موارد را راه‌اندازی نمی‌کند. [راهنمای دامنهٔ سفارشی](https://docs.ipfs.tech/how-to/websites-on-ipfs/custom-domains/) را دنبال کنید.
+پس از انتشار DNS‏، `https://ipfs.io/ipns/example.com/` را امتحان کنید. ارائهٔ مستقیم سایت در `https://example.com/` همچنین به یک درگاه سازگار با DNSLink و پیکربندی HTTPS نیاز دارد؛ رکورد TXT به‌تنهایی این موارد را راه‌اندازی نمی‌کند. [راهنمای دامنهٔ سفارشی](https://docs.ipfs.tech/how-to/websites-on-ipfs/custom-domains/) را دنبال کنید.
 
 *تبریک! اکنون شما یک وب‌سایت مقاوم در برابر سانسور دارید.*
 

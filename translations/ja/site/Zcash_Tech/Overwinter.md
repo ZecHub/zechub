@@ -6,39 +6,63 @@
 
 > Overwinterは、Zcashのメインネットでブロック347,500（2018年6月26日 UTC）に稼働開始しました。
 
+## 要約
+
+* Overwinterは、Zcashの最初のネットワークアップグレード（network upgrade）で、2018年6月26日（UTC）にブロック（block）347,500で有効化されました。
+* シールドされた（shielded）機能は追加されませんでした。その役割は、その後のすべてのアップグレードを安全に実施できるようにすることでした。
+* Network Upgrade Mechanism（ZIP 200）は、各アップグレードにコンセンサス（consensus）ブランチIDと有効化ブロック高を付与します。
+* 双方向リプレイ保護（ZIP 143）は、各署名（signature）を1つのブランチに紐づけるため、トランザクション（transaction）を別のブランチで再利用することはできません。
+* トランザクションの有効期限（ZIP 203）は、設定されたブロック高までにマイニング（mining）されなかったトランザクションをメモリプール（mempool）から削除します。
+
+## 基本的な説明
+
 ここで得られること：Zcashが自身のルールを安全に変更する方法を学んだ経緯と、その基盤によってSaplingから始まる以後のすべてのアップグレードが可能になった理由です。
 
-Overwinterは、ネットワーク開始後初となるZcash[ネットワークアップグレード（network upgrade）](../start-here/network-upgrades)です。これは複数のZcash改善提案によって定義されています：[ZIP 200](https://zips.z.cash/zip-0200)、[ZIP 201](https://zips.z.cash/zip-0201)、[ZIP 202](https://zips.z.cash/zip-0202)、[ZIP 203](https://zips.z.cash/zip-0203)、および[ZIP 143](https://zips.z.cash/zip-0143)です。Overwinterは新しいシールドされた機能を追加しませんでした。代わりに、将来のアップグレードを安全に実施できるようプロトコルを強化しました。このアップグレードは、公式のZcashアップグレードページにある[Electric Coin Company](../zcash-organizations/electric-coin-company)で文書化されています。
+Overwinterは、ネットワーク開始後初となるZcash [ネットワークアップグレード（network upgrade）](../start-here/network-upgrades)です。複数のZcash改善提案で定義されています：[ZIP 200](https://zips.z.cash/zip-0200)、[ZIP 201](https://zips.z.cash/zip-0201)、[ZIP 202](https://zips.z.cash/zip-0202)、[ZIP 203](https://zips.z.cash/zip-0203)、および[ZIP 143](https://zips.z.cash/zip-0143)です。Overwinterでは新たなシールドされた（shielded）機能は追加されませんでした。代わりに、将来のアップグレードを安全に提供できるよう、プロトコルを強化しました。このアップグレードは、公式Zcashアップグレードページの[Electric Coin Company](../zcash-organizations/electric-coin-company)に文書化されています。
 
-これが重要である理由です。稼働中のブロックチェーンのルールを変更することは危険です。誤ると、ネットワークの2つのバージョンで認識が一致しなくなったり、あるチェーン向けのトランザクションが別のチェーンで複製されたりする可能性があります。Overwinter以前、Zcashにはルール変更を調整するための標準的でリプレイ安全な方法がありませんでした。Overwinterがこれを解決しました。これによりZcashにはアップグレードの正式なプロセスが与えられ、同様に重要なこととして、双方向リプレイ保護も提供されました。そのため、あるルールセットで有効なトランザクションを別のルールセットでリプレイすることはできません。この基盤により、Saplingとその後のすべてのアップグレードを円滑に有効化できるようになりました。
+これが重要である理由です。稼働中のブロックチェーン（blockchain）のルール変更は危険です。誤ると、ネットワークの2つのバージョンで不一致が生じたり、あるチェーン（chain）向けのトランザクション（transaction）が別のチェーンにコピーされたりする可能性があります。Overwinter以前は、Zcashにはルール変更を調整するための標準的でリプレイ安全な方法がありませんでした。Overwinterがそれを解決しました。これにより、Zcashにはアップグレードのための正式なプロセスが提供され、同様に重要なこととして、双方向リプレイ保護（two-way replay protection）も提供されました。これにより、あるルールセットで有効なトランザクションを別のルールセットでリプレイできなくなります。この基盤により、Saplingおよびその後のすべてのアップグレードを問題なく有効化できるようになりました。
 
 ![Before and after Overwinter: before, no standard upgrade path and no replay protection. After, a network upgrade mechanism with two-way replay protection and safe future upgrades](/content-images/overwinter-before-after-acf4f5d283.webp)
 
-## アップグレードの仕組み
+### アップグレードの仕組み（The upgrade mechanism）
 
-Overwinterは、[ZIP 200](https://zips.z.cash/zip-0200)で定義されたネットワークアップグレード機構を導入しました。現在、すべてのアップグレードでは2つの事項を定義します。すなわち、現在のルールセットを識別するコンセンサスブランチIDと、新しいルールが有効になるブロックである有効化高です。これにより、Zcashソフトウェアを実行しているすべての人は、切り替え前に明確な更新期間を得られます。
+Overwinterにより、[ZIP 200](https://zips.z.cash/zip-0200)で定義されたネットワークアップグレード機構（Network Upgrade Mechanism）が導入されました。現在、すべてのアップグレードでは2つの事項が定義されています。1つは現在のルール群を示すコンセンサス・ブランチID、もう1つは新しいルールが有効になるブロック（block）であるアクティベーション高です。これにより、Zcashソフトウェアを実行しているすべての人は、切り替え前に更新するための明確な期間を得られます。
 
 Overwinter自体は、メインネットのブロック347,500で有効化されました。
 
 [ZIP 201](https://zips.z.cash/zip-0201)は、アップグレード前後にノードが互いをどのように扱うかを定めています。有効化前、ノードは同じバージョンを実行しているピアへの接続を優先します。有効化時、ノードは異なるコンセンサスブランチにあるピアとの接続を切断します。これにより、ネットワークは混乱するのではなく、新しいルールに沿って明確に分かれます。
 
-## リプレイ保護
+### リプレイ保護（Replay protection）
 
-リプレイとは、誰かがあるチェーンで有効だったトランザクションを別のチェーンで再ブロードキャストすることです。Overwinterは、[ZIP 143](https://zips.z.cash/zip-0143)で定義された新しい署名方式によって、この可能性をなくします。ウォレット（Wallet）がトランザクションに署名するとき、その署名は現在のチェーンのコンセンサスブランチIDにコミットするようになりました。あるブランチ用に署名されたトランザクションは、逆方向も含め、他のどのブランチでも有効ではありません。これが双方向リプレイ保護の意味です。
+あるチェーン（chain）で有効だったトランザクション（transaction）を誰かが別のチェーンで再ブロードキャストすることを、リプレイ（replay）といいます。Overwinterは、[ZIP 143](https://zips.z.cash/zip-0143)で定義されている新しい署名（signature）方式により、その可能性を防ぎます。ウォレット（Wallet）がトランザクションに署名すると、その署名は現在のチェーンのコンセンサス（consensus）ブランチIDにも紐付けられるようになりました。あるブランチ向けに署名されたトランザクションは、どちらの方向でも、他のどのブランチでも有効ではありません。これが双方向リプレイ保護（two-way replay protection）の意味です。
 
-これは、[ZIP 202](https://zips.z.cash/zip-0202)による新しいバージョン3トランザクション形式（Overwintered形式とも呼ばれます）と連携します。これは、トランザクションがどのコンセンサスルールセットに属するかを明確にするfOverwinteredフラグとバージョングループIDを追加します。副次的な利点として、新しい署名方式は公開型トランザクションの検証速度も改善しました。
+これは、[ZIP 202](https://zips.z.cash/zip-0202)で導入された新しいバージョン3のトランザクション（transaction）形式と連携して機能します。この形式は「Overwintered形式」と呼ばれることもあります。トランザクションがどのコンセンサス（consensus）ルール群に属するかを明確にする、fOverwinteredフラグとバージョングループIDが追加されました。副次的な利点として、新しい署名（signature）スキームにより、公開型トランザクションの検証速度も向上しました。
 
 ![How replay protection works: a wallet signs a transaction that commits to the current consensus branch id, so the transaction cannot be replayed on any other branch](/content-images/overwinter-replay-flow-754ec8578a.webp)
 
-## トランザクションの有効期限
+### トランザクション（Transaction）の有効期限
 
 [ZIP 203](https://zips.z.cash/zip-0203)はトランザクションの有効期限を追加しました。トランザクションは有効期限となるブロック高を設定できるようになりました。その高までにマイニングされなかった場合、ノードは未確認トランザクションの待機場所であるメンプールから削除します。これ以前は、トランザクションが長期間未確認のまま留まる可能性がありました。有効期限により、滞留したトランザクションは最終的に自動的に解消されます。これにより、利用者の不確実性が減り、メンプールが古い未マイニングのトランザクションで埋まることも防げます。
 
-## 位置づけ
+### 位置づけ
 
 Overwinterは、2016年10月のメインネット開始後、Zcashにおける最初のネットワークアップグレードであり、Saplingに先立って意図的に実施されました。その役割は機能ではなくインフラストラクチャでした。まずアップグレード機構とリプレイ保護の仕組みを導入することで、以後のすべてのアップグレード（Sapling、Blossom、Heartwood、Canopy、NU5、およびその後のもの）に安全な有効化経路を与えました。
 
 ![Timeline from the October 2016 Sprout launch, through the 2016 to 2018 stretch with no upgrade framework, to Overwinter in June 2018](/content-images/overwinter-timeline-689d9bcf20.webp)
+
+## 視覚的説明 / たとえ話
+
+Overwinterは、新しい時刻表に切り替わる鉄道のように機能します。全員が切り替え日（アクティベーション高（activation height））と、新しい時刻表の名称（コンセンサス・ブランチID（consensus branch ID））を事前に把握します。
+
+すべてのチケットには、購入時に適用された時刻表が刻印されています。古い時刻表用のチケットは新しい時刻表では無効であり、新しい時刻表用のチケットも古い時刻表では無効です（双方向リプレイ保護（two-way replay protection））。各チケットには最終有効日も設定されているため、未使用のチケットがいつまでも残ることはありません（トランザクションの有効期限（transaction expiry））。
+
+## よくある間違い
+
+- **OverwinterがSaplingまたはシールドされた（shielded）アドレスを追加したと考えること。** シールドされた機能は何も追加されませんでした。Saplingはその4か月後に追加されました。
+- **リプレイ保護が一方向でしか機能しないと考えること。** 署名（signature）は現在のコンセンサス（consensus）ブランチIDにコミットするため、どちらの方向でも他のブランチでは無効です。
+- **6月25日と6月26日を2つの異なるイベントとして扱うこと。** 有効化は2018年6月26日01:37 UTCに行われましたが、多くの西側のタイムゾーンでは現地時刻で6月25日でした。
+- **滞留したトランザクションがメモリプール（mempool）で永久に待機すると考えること。** 有効期限高の後、ノードはそれを削除します。
+- **今日Overwinterについて何かする必要があると考えること。** 現在のすべてのZcashウォレットとノードは、すでにそのルールに従っています。
 
 ## 用語集
 
@@ -57,13 +81,13 @@ Overwinterは私のZECやプライバシーを変更しましたか？ いいえ
 
 OverwinterはSaplingやシールドされたアドレスを追加しましたか？ いいえ。Overwinterはシールドされた機能を追加していません。後にSaplingを安全に有効化できるよう、基盤を整えました。
 
-コンセンサスブランチIDとは何ですか？ これは現在のルールセットを識別する短いラベルです。トランザクションは署名時にこれにコミットするため、Zcashにリプレイ保護がもたらされます。
+コンセンサス（consensus）ブランチIDとは何ですか？これは現在のルールセットを示す短いラベルです。トランザクションは署名される際にこれにコミットし、それによってZcashのリプレイ保護が実現されます。
 
 なぜ6月25日とする情報源と6月26日とする情報源があるのですか？ Overwinterは2018年6月26日01:37 UTCに有効化されました。これはUTCでは真夜中を過ぎた直後であるため、多くの西側の時間帯では現地時刻がまだ6月25日でした。同じブロックであり、同じ瞬間です。
 
 トランザクションの有効期限は何のためにありますか？ これは、決してマイニングされないトランザクションが永久に残らないことを意味します。有効期限高の後、ノードはそれを削除するため、滞留した支払いについて推測し続ける必要がありません。
 
-何かする必要はありますか？ いいえ。Overwinterは2018年に有効化されました。現在のZcashウォレットまたはノードは、すでにこれらのルールに従っています。
+何かする必要がありますか？いいえ。Overwinterは2018年に有効化されました。現在のZcashウォレット（wallet）またはノード（node）は、すでにこれらの規則に従っています。
 
 ## 理解度を確認しましょう
 
@@ -102,6 +126,14 @@ Overwinterは新しいシールドされた機能を追加しませんでした�
 [Electric Coin Company](../zcash-organizations/electric-coin-company)
 
 [ZECとは何か、およびZcash](../start-here/what-is-zec-and-zcash)
+
+## 関連ページ
+
+- [Sprout](/zcash-tech/sprout): Overwinter が基盤とした初回ローンチです。
+- [Sapling](/zcash-tech/sapling): Overwinter が開いた道筋を初めて活用したアップグレードです。
+- [Zcashネットワークアップグレード](/start-here/network-upgrades): 順番に並んだアップグレードの完全な一覧です。
+- [トランザクション](/using-zcash/transactions): Zcash トランザクションがユーザーにとってどのように機能するかです。
+- [フルノード](/zcash-tech/full-nodes): アップグレードのルールを適用するソフトウェアです。
 
 ---
 

@@ -101,7 +101,7 @@ EU के सदस्य देशों के बीच विविध न�
 
 CBDC के अनजाने क्षेत्र में कदम रखने वालों के लिए संसाधन ही कम्पास बन जाते हैं।
 1. बैंक फ़ॉर इंटरनेशनल सेटलमेंट्स ([BIS](https://www.bis.org/search?keywords=cbdc))
-2. अंतरराष्ट्रीय मुद्रा कोष ([IMF](https://web.archive.org/web/20260708111341/https://www.imf.org/en/about))
+2. अंतरराष्ट्रीय मुद्रा कोष ([IMF](https://www.imf.org/en/about))
 3. शोध पत्र ([पेपर](https://papers.ssrn.com/searchresults.cfm?term=CBDC))
 4. अकादमिक पत्रिकाएँ ([जर्नल](https://www.bis.org/publ/work976.pdf))
 5. C.E.I लेख  ([लेख](https://cei.org/blog/central-banks-are-watching-lets-watch-them-back/))

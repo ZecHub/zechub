@@ -1,232 +1,178 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Payment_Processors.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Pemroses Pembayaran Zcash
+# Zcash Payment Pemroses
 
-Cara menerima ZEC sebagai merchant, dibandingkan secara berdampingan. Setiap entri telah diperiksa terhadap situs dan API penyedia itu sendiri pada **29 Juli 2026**, kecuali Zcash Payment Service, yang ditambahkan pada **1 November 2026**.
+Delapan cara menerima ZEC sebagai merchant, dibandingkan secara berdampingan. Masing-masing diperiksa berdasarkan situs dan API milik penyedia pada **29 Juli 2026**. Dukungan untuk koin privasi sering berubah, jadi pastikan kembali di situs penyedia sebelum mengintegrasikannya.
 
-Dukungan untuk aset privasi sering berubah, jadi setiap baris menyertakan tanggal verifikasi masing-masing. Jika kamu membaca ini beberapa bulan kemudian, periksa kembali situs penyedia sebelum kamu melakukan integrasi.
+## Mana yang harus dipilih
 
-<div class="processor-table">
+Untuk privasi dan kendali maksimal, gunakan **BTCPay Server**, **CipherPay** yang di-host sendiri, atau **Zcash Payment Service** jika kamu bisa menambahkan sedikit kode ke situsmu. Ketiganya mendukung transaksi terlindungi, bersifat open source, dan tidak menyimpan dana untukmu.
 
-| Processor | Kustodial | ZEC Terlindungi | Self-host | Biaya merchant | Wilayah / KYC | Terverifikasi |
-|:--|:--|:--|:--|:--|:--|:--|
-| [CipherPay](https://www.cipherpay.app) | Non-kustodial | Ya, Orchard melalui Unified Addresses | Ya, open source | 1% per pembayaran, gratis jika self-hosted | Tanpa KYC, wilayah tidak disebutkan | 2026-07-29 |
-| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | Non-kustodial, hanya viewing key | Ya, hanya terlindungi (Sapling, Orchard, UA) | Ya, open source | Tidak ada, kamu hanya membayar biaya jaringan | Global, tanpa KYC | 2026-07-29 |
-| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | Non-kustodial, hanya incoming viewing key | Ya, hanya terlindungi (Sapling dan Orchard) | Ya, hanya self-hosted, open source | Tidak ada, kamu hanya membayar biaya jaringan | Tanpa akun, tanpa KYC | 2026-11-01 |
-| [ZGo](https://zgo.cash/) | Non-kustodial | Ya, Sapling dan Orchard | Tidak, layanan terhosting | Sesi prabayar, harga tidak dipublikasikan | KYC tidak disebutkan, wilayah tidak disebutkan | 2026-07-29 |
-| [Flexa](https://flexa.co/) | Self-kustodial pelanggan, merchant menyelesaikan dalam fiat | Pelanggan menggunakan transaksi terlindungi, sisi penerima tidak didokumentasikan | Tidak | 1% per pembayaran | AS dan 37 negara SEPA, ZEC di EU belum dikonfirmasi | 2026-07-29 |
-| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | Non-kustodial secara default | Tidak, hanya alamat transparan | Tidak | 0,5%, atau 1% dengan konversi | Global kecuali di tempat yang dilarang, tanpa KYC untuk memulai | 2026-07-29 |
-| [Plisio — pembayaran ditangguhkan](https://plisio.net/) | Kustodial, terlepas dari pemasarannya | Tidak didokumentasikan | Tidak | 0,5% API, 1,5% white label | Tanpa KYC untuk menerima | 2026-07-29 |
-| [Binance Pay](https://pay.binance.com/en) | Kustodial, off-chain | Tidak, deposit terlindungi ditolak | Tidak | Gratis dompet ke dompet, 0,8% pembayaran | Terbatas secara geografis, ZEC dihapus dari daftar di FR, ES, IT, PL | 2026-07-29 |
+Untuk menerima pembayaran di toko, bukan secara online, gunakan **Flexa**.
 
-</div>
+Untuk gateway yang di-host penyedia dan menerima pembayaran transparan, gunakan **NOWPayments**. **Plisio** telah menangguhkan pembayaran (lihat pemberitahuan bertanggal di entri di bawah), jadi jangan pilih layanan itu untuk saat ini.
 
-### Arti dari kolom-kolom tersebut
+Satu hal yang perlu diingat: pemroses yang hanya mendukung pembayaran transparan memublikasikan setiap jumlah pembayaran dan alamat di blockchain. Pada pemroses nonkustodial yang di-host penyedia, kamu menyerahkan viewing key, sehingga perusahaan dapat melihat pembayaranmu meskipun tidak dapat membelanjakan dananya. Hanya dengan meng-host layanan sendiri kamu dapat menghindarinya.
 
-**Kustodial** adalah apakah pemroses menyimpan ZEC milikmu. Non-kustodial berarti dana tersebut masuk ke dompet yang kamu kendalikan.
+**Peringatan layanan ZGo, 29 Juli 2026.** Backend ZGo di api.zgo.cash mengembalikan HTTP 503 pada setiap endpoint saat halaman ini diperiksa. Proyek ini tidak ditinggalkan dan pengelolanya aktif di komunitas bulan ini, tetapi pastikan layanannya berjalan sebelum kamu mengandalkannya.
 
-**ZEC terlindungi** adalah apakah kamu bisa menerima pembayaran ke dalam pool terlindungi. Transparan hanya berarti jumlah dan alamat bersifat publik di blockchain.
+## Bandingkan opsi
 
-**Self-host** adalah kemampuan kamu untuk menjalankan perangkat lunak sendiri, tanpa ada perusahaan di tengahnya.
+[[pemroses:W3sibmFtZSI6IkNpcGhlclBheSIsImhyZWYiOiJodHRwczovL3d3dy5jaXBoZXJwYXkuYXBwIiwiYW5jaG9yIjoiY2lwaGVycGF5Iiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsIl0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIE9yY2hhcmQgdmlhIFVuaWZpZWQgQWRkcmVzc2VzIl0sWyJTZWxmLWhvc3QiLCJZZXMsIG9wZW4gc291cmNlIl0sWyJNZXJjaGFudCBmZWUiLCIxJSBwZXIgcGF5bWVudCwgZnJlZSBpZiBzZWxmLWhvc3RlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQywgcmVnaW9ucyBub3Qgc3RhdGVkIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2NpcGhlcnBheS1tYXJrLnBuZyIsImluaXRpYWwiOiJDIn0seyJuYW1lIjoiQlRDUGF5IFNlcnZlciIsImhyZWYiOiJodHRwczovL2dpdGh1Yi5jb20vYnRjcGF5LXpjYXNoL2J0Y3BheXNlcnZlci16Y2FzaC1wbHVnaW4iLCJhbmNob3IiOiJidGNwYXktc2VydmVyIiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsLCB2aWV3IGtleSBvbmx5Il0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIHNoaWVsZGVkIG9ubHkgKFNhcGxpbmcsIE9yY2hhcmQsIFVBKSJdLFsiU2VsZi1ob3N0IiwiWWVzLCBvcGVuIHNvdXJjZSJdLFsiTWVyY2hhbnQgZmVlIiwiTm9uZSwgeW91IHBheSBuZXR3b3JrIGZlZXMgb25seSJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCwgbm8gS1lDIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2J0Y3BheS1tYXJrLnBuZyIsImluaXRpYWwiOiJCIn0seyJuYW1lIjoiWmNhc2ggUGF5bWVudCBTZXJ2aWNlIiwiaHJlZiI6Imh0dHBzOi8vZ2l0aHViLmNvbS9uZXJkY2FzaC96Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJhbmNob3IiOiJ6Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJzdGF0dXMiOiJzaGllbGRlZCIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgWkVDIiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwsIGluY29taW5nIHZpZXcga2V5IG9ubHkiXSxbIlNoaWVsZGVkIFpFQyIsIlllcywgc2hpZWxkZWQgb25seSAoU2FwbGluZyBhbmQgT3JjaGFyZCkiXSxbIlNlbGYtaG9zdCIsIlllcywgc2VsZi1ob3N0ZWQgb25seSwgb3BlbiBzb3VyY2UiXSxbIk1lcmNoYW50IGZlZSIsIk5vbmUsIHlvdSBwYXkgbmV0d29yayBmZWVzIG9ubHkiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBhY2NvdW50LCBubyBLWUMiXV0sInZlcmlmaWVkIjoiMjAyNi0xMS0wMSIsImxvZ28iOiIiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IlpHbyIsImhyZWYiOiJodHRwczovL3pnby5jYXNoLyIsImFuY2hvciI6InpnbyIsInN0YXR1cyI6InNoaWVsZGVkIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBTYXBsaW5nIGFuZCBPcmNoYXJkIl0sWyJTZWxmLWhvc3QiLCJObywgaG9zdGVkIHNlcnZpY2UiXSxbIk1lcmNoYW50IGZlZSIsIlByZXBhaWQgc2Vzc2lvbiwgcHJpY2Ugbm90IHB1Ymxpc2hlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyBzdGF0ZWQsIHJlZ2lvbnMgbm90IHN0YXRlZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy96Z28tcHJwMi00OTc2NzkwMzliLndlYnAiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IkZsZXhhIiwiaHJlZiI6Imh0dHBzOi8vZmxleGEuY28vIiwiYW5jaG9yIjoiZmxleGEiLCJzdGF0dXMiOiJ1bmNsZWFyIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCB1bmNsZWFyIiwicm93cyI6W1siQ3VzdG9keSIsIkN1c3RvbWVyIHNlbGYtY3VzdG9keSwgbWVyY2hhbnQgc2V0dGxlcyBpbiBmaWF0Il0sWyJTaGllbGRlZCBaRUMiLCJDdXN0b21lciBzcGVuZHMgc2hpZWxkZWQsIHJlY2VpdmluZyBzaWRlIG5vdCBkb2N1bWVudGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiMSUgcGVyIHBheW1lbnQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJVUyBhbmQgMzcgU0VQQSBjb3VudHJpZXMsIFpFQyBpbiBFVSB1bmNvbmZpcm1lZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9mbGV4YS1tYXJrLnBuZyIsImluaXRpYWwiOiJGIn0seyJuYW1lIjoiTk9XUGF5bWVudHMiLCJocmVmIjoiaHR0cHM6Ly9ub3dwYXltZW50cy5pby9zdXBwb3J0ZWQtY29pbnMvemNhc2gtcGF5bWVudHMiLCJhbmNob3IiOiJub3dwYXltZW50cyIsInN0YXR1cyI6InRyYW5zcGFyZW50Iiwic3RhdHVzTGFiZWwiOiJUcmFuc3BhcmVudCBvbmx5Iiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwgYnkgZGVmYXVsdCJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHRyYW5zcGFyZW50IGFkZHJlc3Mgb25seSJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUsIG9yIDElIHdpdGggY29udmVyc2lvbiJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCBleGNlcHQgd2hlcmUgcHJvaGliaXRlZCwgbm8gS1lDIHRvIHN0YXJ0Il1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6Ik4ifSx7Im5hbWUiOiJQbGlzaW8g4oCUIHBheW1lbnRzIHN1c3BlbmRlZCIsImhyZWYiOiJodHRwczovL3BsaXNpby5uZXQvIiwiYW5jaG9yIjoicGxpc2lvIiwic3RhdHVzIjoidW5jbGVhciIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgdW5jbGVhciIsInJvd3MiOltbIkN1c3RvZHkiLCJDdXN0b2RpYWwsIGRlc3BpdGUgbWFya2V0aW5nIl0sWyJTaGllbGRlZCBaRUMiLCJOb3QgZG9jdW1lbnRlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUgQVBJLCAxLjUlIHdoaXRlIGxhYmVsIl0sWyJSZWdpb25zIC8gS1lDIiwiTm8gS1lDIHRvIHJlY2VpdmUiXV0sInZlcmlmaWVkIjoiMjAyNi0wNy0yOSIsImxvZ28iOiIiLCJpbml0aWFsIjoiUCJ9LHsibmFtZSI6IkJpbmFuY2UgUGF5IiwiaHJlZiI6Imh0dHBzOi8vcGF5LmJpbmFuY2UuY29tL2VuIiwiYW5jaG9yIjoiYmluYW5jZS1wYXkiLCJzdGF0dXMiOiJ0cmFuc3BhcmVudCIsInN0YXR1c0xhYmVsIjoiVHJhbnNwYXJlbnQgb25seSIsInJvd3MiOltbIkN1c3RvZHkiLCJDdXN0b2RpYWwsIG9mZi1jaGFpbiJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHNoaWVsZGVkIGRlcG9zaXRzIHJlamVjdGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiRnJlZSB3YWxsZXQgdG8gd2FsbGV0LCAwLjglIHBheW91dHMiXSxbIlJlZ2lvbnMgLyBLWUMiLCJHZW8tcmVzdHJpY3RlZCwgWkVDIGRlbGlzdGVkIGluIEZSLCBFUywgSVQsIFBMIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2JpbmFuY2VwYXktbWFyay5wbmciLCJpbml0aWFsIjoiQiJ9XQ==]]
 
-**Biaya merchant** tidak termasuk biaya jaringan Zcash, yang harus dibayar seseorang dalam setiap kasus.
+### Cara membaca kartu
 
-Jika penyedia tidak memublikasikan sesuatu, entri tersebut akan bertuliskan "tidak dinyatakan" atau "tidak didokumentasikan" alih-alih menebak. Hal itu tidak sama dengan "tidak ada".
+- **Kustodi** menunjukkan apakah pemroses menyimpan ZEC milikmu. Nonkustodial berarti dana dikirim ke dompet yang kamu kendalikan.
+- **ZEC terlindungi** menunjukkan apakah pembayaran dapat diterima di pool terlindungi. Hanya transparan berarti jumlah dan alamatnya terbuka untuk umum di blockchain.
+- **Host sendiri** menunjukkan apakah kamu dapat menjalankan perangkat lunaknya sendiri tanpa perusahaan perantara.
+- **Biaya merchant** tidak termasuk biaya jaringan Zcash, yang tetap dibayar seseorang dalam setiap kasus.
 
-### Mana yang harus kamu pilih
+Jika penyedia tidak memublikasikan suatu informasi, entri akan menyebutkan "tidak disebutkan" atau "tidak terdokumentasi", bukan menebaknya. Itu tidak sama dengan "tidak ada".
 
-Untuk privasi dan kontrol maksimal, gunakan **BTCPay Server**, **CipherPay** yang di-host sendiri, atau **Zcash Payment Service** jika kamu dapat menambahkan sedikit kode ke situsmu. Ketiganya bersifat terlindungi, open source, dan tidak menyimpan dana milikmu.
+## [CipherPay](https://www.cipherpay.app)
 
-Untuk menerima pembayaran di toko alih-alih secara daring, gunakan **Flexa**.
+*Terima Zcash dalam hitungan menit, nonkustodial, tanpa data pembeli, tanpa perantara.*
 
-Untuk gateway terkelola di mana pembayaran transparan dapat diterima, gunakan **NOWPayments** atau **Plisio**.
+Kamu memberikan viewing key hanya-lihat kepada CipherPay, sehingga pembayaran langsung masuk ke dompetmu sendiri dan layanan itu tidak pernah menyimpan dana. Layanan ini menggunakan alamat baru untuk setiap faktur.
 
-Satu peringatan yang perlu diulang kembali: pemroses yang hanya mendukung transaksi transparan akan memublikasikan setiap jumlah pembayaran dan alamat ke blockchain. Dan dengan pemroses non-kustodial terkelola apa pun, kamu menyerahkan viewing key milikmu, sehingga perusahaan tersebut dapat melihat pembayaran kamu meskipun mereka tidak dapat membelanjakannya. Self-hosting adalah satu-satunya cara untuk menghindari hal tersebut.
+Hanya Orchard. Tidak ada dukungan Sapling maupun transparan, meskipun README repositori menyebutkan Sapling.
 
-<div class="processor-note">
+Biayanya 1% per pembayaran, dan gratis sepenuhnya jika kamu menjalankannya sendiri. Semuanya bersifat open source, tersedia sebagai biner Rust dengan SQLite atau sebagai image Docker. Tidak ada KYC, dan pembeli tidak memerlukan akun.
 
-**Peringatan layanan ZGo, 29 Juli 2026.** Backend ZGo di api.zgo.cash mengembalikan HTTP 503 pada setiap endpoint saat halaman ini sedang diperiksa. Proyek ini tidak ditinggalkan dan pengelolanya aktif dalam komunitas bulan ini, tetapi pastikan layanan sedang berjalan sebelum kamu mengandalkannya.
+Integrasinya mencakup Shopify, WooCommerce, REST API, checkout yang di-host, tautan pembayaran, dan QR untuk pembayaran langsung.
 
-</div>
-
----
-
-## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="logo CipherPay" class="processor-logo" />
-- **Tipe Dukungan**: Terlindungi (Orchard, melalui Unified Addresses)
-- **Deskripsi**: Terima Zcash dalam hitungan menit, Non-kustodial, Tanpa data pembeli, Tanpa perantara.
-- **URL**: [CipherPay](https://www.cipherpay.app)
-<img src="/content-images/cipherpay-mark.png" alt="logo CipherPay" width="200" hidden />
-
-Kamu memberikan CipherPay sebuah viewing key yang hanya bisa melihat, sehingga pembayaran langsung masuk ke dompet kamu sendiri dan ia tidak pernah menyimpan dana. Ia menggunakan alamat baru untuk setiap invoice.
-
-Hanya Orchard. Tidak ada dukungan Sapling atau transparan, meskipun README repositori menyebutkan Sapling.
-
-Biayanya adalah 1% per pembayaran, dan tidak ada biaya sama sekali jika kamu menjalankannya sendiri. Seluruh sistem ini bersifat open source, baik sebagai biner Rust dengan SQLite maupun sebagai image Docker. Tidak ada KYC, dan pembeli tidak memerlukan akun.
-
-Integrasi mencakup Shopify, WooCommerce, REST API, checkout yang dihosting, tautan pembayaran, dan QR tatap muka.
-
-Ada dua hal yang perlu dipertimbangkan. Layanan ini diluncurkan pada Februari 2026 dan belum memiliki audit keamanan yang dipublikasikan. Dan pada tier hosted, operator memegang viewing key kamu, sehingga mereka dapat melihat pembayaran kamu. Self-hosting menghilangkan risiko tersebut. Pembayaran terlindungi juga bersifat final, jadi pengembalian dana memerlukan pembeli untuk memberikan alamat kepada kamu.
+Ada dua hal yang perlu dipertimbangkan. Layanan ini diluncurkan pada Februari 2026 dan belum memiliki audit keamanan yang dipublikasikan. Pada paket yang di-host, operator memegang viewing key milikmu sehingga dapat melihat pembayaranmu. Meng-host layanan sendiri menghilangkan risiko itu. Pembayaran terlindungi juga bersifat final, jadi pengembalian dana mengharuskan pembeli memberikan alamat kepadamu.
 
 **Terakhir diverifikasi:** 2026-07-29
 
----
+## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 
-## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="logo BTCPay Server" class="processor-logo" />
-- **Tipe Dukungan**: Hanya terlindungi (Sapling, Orchard, Unified Address)
-- **Deskripsi**: BTCPay Server adalah pemroses pembayaran cryptocurrency open-source yang dapat di-host sendiri.
-- **URL**: [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-<img src="/content-images/btcpay-mark.png" alt="logo BTCPay Server" width="200" hidden />
+*BTCPay Server adalah pemroses pembayaran mata uang kripto open source yang di-host sendiri.*
 
-Opsi terkuat untuk kustodial. Backend dompetnya hanya dapat dilihat (view-only) dan tidak menyimpan frasa pemulihan atau secret key, sehingga bahkan jika server berhasil dikompromi, uang kamu tetap aman dari pengeluaran ilegal.
+Pilihan terbaik dalam hal kustodi. Backend dompetnya hanya-baca dan tidak menyimpan seed atau kunci rahasia, sehingga server yang diretas sekalipun tidak dapat membelanjakan uangmu.
 
-Hanya terlindungi, mencakup Sapling, Orchard dan Alamat Terpadu (Unified Addresses). Tidak ada fallback transparan, jadi jangan membuat rencana berdasarkan hal tersebut.
+Hanya terlindungi, mencakup Sapling, Orchard, dan Unified Addresses. Tidak ada opsi transparan, jadi jangan mengandalkannya.
 
-Untuk menginstalnya, kamu memerlukan fork Docker btcpay-zcash pada branch feat/zec, ditambah dengan viewing key yang diekspor dari dompet seperti Zkool atau Zingo. Secara default, ia berkomunikasi dengan lightwalletd jarak jauh, atau kamu bisa menjalankan Zebra dan lightwalletd sendiri.
+Untuk memasangnya, kamu memerlukan fork Docker btcpay-zcash pada branch feat/zec, serta viewing key yang diekspor dari dompet seperti Zkool atau Zingo. Secara default, layanan ini terhubung ke lightwalletd jarak jauh, atau kamu dapat menjalankan Zebra dan lightwalletd sendiri.
 
-Satu batasan yang perlu kamu ketahui: plugin ini menggunakan satu dompet Zcash untuk setiap toko pada sebuah instance, jadi jangan menjalankannya di server bersama. Dompet per-toko sedang dalam tahap pengerjaan.
+Satu batasan yang perlu diketahui: plugin ini menggunakan satu dompet Zcash untuk setiap toko pada satu instans, jadi jangan jalankan di server bersama. Dukungan untuk dompet per toko sedang dikerjakan.
 
-Tidak ada biaya untuk perangkat lunaknya sendiri. Kamu membayar biaya jaringan Zcash dan biaya hosting apa pun yang kamu keluarkan.
+Perangkat lunaknya sendiri tidak dikenai biaya. Kamu membayar biaya jaringan Zcash dan biaya hosting.
 
 **Terakhir diverifikasi:** 2026-07-29
-
----
 
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
-- **Tipe Dukungan**: Hanya terlindungi (Sapling dan Orchard)
-- **Deskripsi**: Sebuah pemroses pembayaran Zcash gratis yang di-host sendiri untuk pedagang online, dijalankan sebagai container Docker atau disematkan sebagai crate Rust.
-- **URL**: [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-Prosesor gratis dan open-source (MIT) yang dibangun oleh Andrew Arnott, yang sudah menggunakannya untuk pembayaran nyata di aplikasinya sendiri.
+*Pemroses Zcash payment gratis yang di-host sendiri untuk merchant online, dijalankan sebagai container Docker atau disematkan sebagai crate Rust.*
 
-Ia hanya menyimpan viewing key untuk menerima (UIVK). Ia dapat melihat pembayaran masuk, tetapi tidak dapat membelanjakannya, sehingga bahkan server yang disusupi tidak dapat memindahkan dana kamu. Key tersebut tetap berada di server kamu sendiri, sehingga tidak ada perusahaan yang juga melihat pembayaran kamu.
+Pemroses gratis dan open source (MIT) yang dibuat Andrew Arnott, yang telah menggunakannya untuk pembayaran sungguhan di aplikasinya sendiri.
 
-Setiap checkout mendapatkan alamat terpadu baru dengan receiver Sapling dan Orchard serta tanpa receiver transparan. Pembayaran langsung masuk ke dompet kamu sendiri.
+Layanan ini hanya menyimpan incoming viewing key (UIVK). Layanan dapat melihat pembayaran masuk, tetapi tidak dapat membelanjakannya, sehingga server yang diretas sekalipun tidak dapat memindahkan danamu. Kuncinya tetap berada di server milikmu, jadi tidak ada perusahaan yang dapat melihat pembayaranmu.
 
-Tidak ada biaya, akun, maupun meter penggunaan. Kamu membayar biaya jaringan Zcash serta hosting kamu.
+Setiap checkout menggunakan unified address baru dengan receiver Sapling dan Orchard, tanpa receiver transparan. Pembayaran langsung masuk ke dompetmu sendiri.
 
-Hanya dapat dihosting sendiri: satu container Docker, atau crate Rust di dalam aplikasi yang sudah kamu jalankan. Ini membaca chain dari server lightwalletd yang kamu pilih, jadi kamu tidak memerlukan full node.
+Tidak ada biaya, akun, atau batas penggunaan. Kamu membayar biaya jaringan Zcash dan hosting.
 
-Menyiapkannya memerlukan kode, bukan plugin. Situsmu meminta alamat pembayaran dan kode QR kepada layanan saat checkout, lalu layanan memberi tahu situsmu saat uang diterima melalui webhook yang ditandatangani. Tersedia klien npm untuk JavaScript dan backend TypeScript, serta [toko demo](https://github.com/nerdcash/zcash-payment-demo-store) open-source untuk dijadikan contoh. Tidak ada plugin Shopify atau WooCommerce, jadi kamu memerlukan kendali atas kode situsmu, atau developer yang memilikinya.
+Layanan ini hanya dapat di-host sendiri: satu container Docker atau crate Rust di dalam aplikasi yang sudah kamu jalankan. Layanan membaca blockchain dari server lightwalletd pilihanmu, jadi kamu tidak memerlukan full node.
 
-Hal-hal yang perlu dipertimbangkan. Proyek ini masih baru: repositorinya dimulai pada Juni 2026, klien npm berada pada versi 0.1, belum ada rilis bertag, dan belum ada audit keamanan yang dipublikasikan. API-nya tidak memiliki login sendiri, jadi gunakan di jaringan privat dan jangan pernah membukanya ke internet. Dan seperti pembayaran terlindungi lainnya, pengembalian dana mengharuskan pembeli memberikan alamat.
+Penyiapannya memerlukan kode, bukan plugin. Saat checkout, situsmu meminta alamat pembayaran dan kode QR dari layanan, lalu layanan memberi tahu situsmu saat pembayaran masuk melalui webhook bertanda tangan. Tersedia klien npm untuk backend JavaScript dan TypeScript, serta [toko demo](https://github.com/nerdcash/zcash-payment-demo-store) open source yang dapat kamu jadikan contoh. Tidak ada plugin Shopify atau WooCommerce, jadi kamu perlu mengendalikan kode situsmu sendiri atau meminta bantuan developer yang bisa mengaksesnya.
+
+Hal yang perlu dipertimbangkan. Layanan ini masih baru: repositorinya dimulai pada Juni 2026, klien npm-nya masih versi 0.1, belum ada rilis bertag, dan belum ada audit keamanan yang dipublikasikan. API-nya tidak memiliki fitur login sendiri, jadi simpan di jaringan privat dan jangan pernah membukanya ke internet. Seperti pembayaran terlindungi lainnya, pengembalian dana mengharuskan pembeli memberikan alamat kepadamu.
 
 **Terakhir diverifikasi:** 2026-11-01
 
----
+## [ZGo](https://zgo.cash/)
 
-## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="logo ZGo" class="processor-logo" />
-- **Tipe Dukungan**: Terlindungi (Sapling dan Orchard)
-- **Deskripsi**: ZGo adalah platform pembayaran elektronik yang berjalan langsung dari pelanggan kamu ke kamu, tanpa melibatkan pihak ketiga.
-- **URL**: [ZGo](https://zgo.cash/)
-<img src="/content-images/zgo-prp2-497679039b.webp" alt="logo ZGo" width="200" hidden />
+*ZGo adalah platform pembayaran elektronik yang mengirim pembayaran langsung dari pelanggan kepadamu tanpa melibatkan pihak ketiga.*
 
-Sebuah mesin kasir yang kamu jalankan di browser, sehingga laptop, tablet, atau ponsel menjadi tempat pembayaran. Tersedia juga plugin WooCommerce dan REST API. Ini dibangun oleh Vergara Technologies dan didanai oleh Zcash Community Grants, termasuk perpindahan dari zcashd ke Zebra.
+Aplikasi kasir yang kamu jalankan di browser, sehingga laptop, tablet, atau ponsel dapat digunakan untuk menerima pembayaran. Tersedia juga plugin WooCommerce dan REST API. Layanan ini dibuat oleh Vergara Technologies dan didanai oleh Zcash Community Grants, termasuk perpindahan dari zcashd ke Zebra.
 
-Dana langsung dikirim dari pelanggan ke dompet kamu, tanpa ada perantara.
+Dana berpindah langsung dari pelanggan ke dompetmu, tanpa perantara.
 
-Terlindungi, mencakup Sapling dan Orchard melalui Alamat Terpadu (Unified Addresses), dan mengikuti ZIP 321. Tidak ada sumber saat ini yang menyatakan bahwa ini menangani alamat transparan, jadi halaman ini tidak lagi mengklaim hal tersebut.
+Terlindungi, mencakup Sapling dan Orchard melalui Unified Addresses, serta mengikuti ZIP 321. Tidak ada sumber terkini yang menyebutkan bahwa layanan ini menangani alamat transparan, jadi halaman ini tidak lagi menyatakan bahwa layanan tersebut mendukungnya.
 
-Kamu tidak benar-benar bisa melakukan self-host sendiri. ZGo menjalankan infrastruktur Zcash untuk kamu dan tidak memublikasikan panduan deployment apa pun. Kode sumbernya tersedia secara publik di server Git milik pengembang, meskipun salinan GitLab yang biasanya ditemukan orang adalah mirror tahun 2022 yang sudah usang.
+Kamu tidak dapat meng-host layanan ini sendiri. ZGo menjalankan infrastruktur Zcash untukmu dan tidak menyediakan panduan deployment. Kodenya tersedia untuk umum di Git server milik pengelola, meskipun salinan GitLab yang biasanya ditemukan adalah mirror usang dari tahun 2022.
 
-Ini juga tidak gratis. ZGo menjual sesi prabayar dan membutuhkan sesi Pro untuk WooCommerce, tetapi halaman harga saat ini tidak dapat diakses, sehingga tidak ada angka yang dicantumkan di sini.
+Layanan ini juga tidak gratis. ZGo menjual sesi prabayar dan memerlukan sesi Pro untuk WooCommerce, tetapi halaman harga saat ini tidak dapat diakses, jadi tidak ada angka yang dicantumkan di sini.
 
 **Terakhir diverifikasi:** 2026-07-29
 
----
+## [Flexa](https://flexa.co/)
 
-## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="logo Flexa" class="processor-logo" />
-- **Tipe Dukungan**: Pelanggan membelanjakan aset terlindungi, sisi penerima tidak didokumentasikan
-- **Deskripsi**: Flexa adalah jaringan pembayaran yang memungkinkan pelanggan membelanjakan aset digital, termasuk Zcash, di lokasi ritel dari dompet self-custody.
-- **URL**: [Flexa](https://flexa.co/)
-<img src="/content-images/flexa-mark.png" alt="logo Flexa" width="200" hidden />
+*Flexa adalah jaringan pembayaran yang memungkinkan pelanggan membelanjakan aset digital, termasuk Zcash, di toko ritel menggunakan dompet kustodi mandiri.*
 
-Flexa bukanlah gateway checkout, jadi ini bukan sebuah swap untuk yang lainnya di sini. Pelanggan membuka dompet yang mendukung Flexa seperti Zodl, menunjukkan kode sekali pakai, dan toko memindainya. Tidak ada invoice ZEC dan tidak ada plugin e-commerce.
+Flexa bukan gateway checkout, jadi layanan ini bukan pengganti layanan lain di sini. Pelanggan membuka dompet yang mendukung Flexa seperti Zodl, menampilkan kode sekali pakai, lalu toko memindainya. Tidak ada faktur ZEC maupun plugin e-commerce.
 
-Pelanggan menyimpan koin mereka sendiri hingga saat mereka melakukan pembayaran. Kamu sebagai pedagang tidak pernah menerima ZEC. Flexa akan menyelesaikan pembayaran denganmu dalam mata uang yang kamu pilih, sehingga sisi kripto ditangani oleh mereka.
+Pelanggan menyimpan koinnya sendiri sampai saat pembayaran. Sebagai merchant, kamu tidak pernah menerima ZEC. Flexa membayar kepadamu dalam mata uang pilihanmu, sehingga mereka yang menangani sisi kripto.
 
-Pengumuman resmi dari Flexa mendeskripsikan integrasi Zcash sebagai pembayaran menggunakan ZEC terlindungi. Jenis alamat yang diterima oleh Flexa tidak dipublikasikan di mana pun.
+Pengumuman Flexa sendiri menjelaskan bahwa integrasi Zcash memungkinkan pembayaran dengan ZEC terlindungi. Jenis alamat yang digunakan Flexa untuk menerima pembayaran tidak dipublikasikan di mana pun.
 
-Biayanya adalah 1% per pembayaran, dengan konversi dan kustodial sudah termasuk tanpa biaya tambahan.
+Biayanya 1% per pembayaran, termasuk konversi dan kustodi tanpa biaya tambahan.
 
-Ini berfungsi di Amerika Serikat dan, sejak Juli 2026, di 37 negara dan wilayah SEPA. Apakah ZEC secara khusus dapat dibelanjakan di Eropa tidak dinyatakan.
+Layanan ini tersedia di Amerika Serikat dan, sejak Juli 2026, di 37 negara dan wilayah SEPA. Tidak disebutkan apakah ZEC dapat digunakan secara khusus di Eropa.
 
 **Terakhir diverifikasi:** 2026-07-29
 
----
+## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 
-## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="logo NOWPayments" class="processor-logo processor-logo-wide" />
-- **Tipe Dukungan**: Hanya transparan
-- **Deskripsi**: NOWPayments adalah gateway pembayaran crypto yang memungkinkan merchant untuk menerima pembayaran dan donasi Zcash dengan mudah.
-- **URL**: [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
-<img src="/content-images/nowpayments-wordmark.png" alt="logo NOWPayments" width="200" hidden />
+*NOWPayments adalah gateway pembayaran kripto yang memudahkan merchant menerima Zcash payments dan donasi.*
 
-Tidak ada dukungan terlindungi. Dokumentasi mereka menyuruh kamu untuk mengatur alamat transparan untuk Zcash, dan ZEC adalah satu-satunya koin yang mereka tentukan dengan cara tersebut. Setiap pembayaran yang kamu terima bersifat publik di blockchain.
+Tidak mendukung transaksi terlindungi. Dokumentasinya menyarankan untuk menetapkan alamat transparan untuk Zcash, dan ZEC adalah satu-satunya koin yang mereka soroti dengan cara tersebut. Setiap pembayaran yang kamu terima dapat dilihat publik di blockchain.
 
-Non-kustodial secara default. FAQ mereka menyatakan bahwa mereka tidak menyimpan dana dan tidak pernah memegang private key. Terdapat saldo kustodial opsional, jadi periksa pengaturan akunmu jika kamu perlu memastikannya.
+Secara default bersifat nonkustodial. FAQ mereka menyebutkan bahwa mereka tidak menyimpan dana dan tidak pernah memegang kunci privat. Ada saldo kustodi opsional, jadi periksa pengaturan akunmu jika ingin memastikan.
 
-Biaya adalah 0,5% untuk pembayaran langsung, atau 1% untuk pembayaran multi-mata uang, tarif tetap, atau "biaya dibayar oleh pengguna", dengan tambahan biaya jaringan.
+Biayanya 0,5% untuk pembayaran langsung, atau 1% untuk pembayaran multi-mata uang, kurs tetap, atau "biaya dibayar pengguna", ditambah biaya jaringan.
 
-Tersedia secara global kecuali di mana hukum melarangnya. Kamu tidak memerlukan KYC untuk mulai menerima crypto, hanya diperlukan saat menarik fiat.
+Tersedia secara global kecuali jika dilarang oleh hukum. Kamu tidak memerlukan KYC untuk mulai menerima kripto, hanya untuk menarik dana fiat.
 
 **Terakhir diverifikasi:** 2026-07-29
 
----
+## [Plisio](https://plisio.net/)
 
-## [Plisio](https://plisio.net/) <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
+*Plisio adalah gateway pembayaran mata uang kripto yang mencantumkan dukungan Zcash. Pemrosesan pembayaran saat ini ditangguhkan; lihat pemberitahuan bertanggal di atas.*
 
-> **Pembayaran dihentikan sementara — diperiksa 12 November 2026.** [Halaman beranda](https://plisio.net/) Plisio menyatakan bahwa pembayaran masuk dan keluar dihentikan sementara selama pekerjaan pemulihan berlangsung. Periksa dengan penyedia sebelum mengirim dana. Halaman khusus untuk Zcash saat ini mengembalikan 404; hal ini tidak membuktikan bahwa ZEC telah dihapus dari daftar. Detail biaya, kustodi, dan dukungan alamat di bawah terakhir ditinjau pada 29 Juli 2026 dan belum diverifikasi ulang.
+> **Pembayaran ditangguhkan — diperiksa 12 November 2026.** Halaman Plisio[beranda](https://plisio.net/) menyebutkan bahwa pembayaran masuk dan keluar ditangguhkan sementara selama pemulihan berlangsung. Periksa dengan penyedia sebelum mengirim dana. Halaman khusus Zcash saat ini mengembalikan 404; ini tidak membuktikan bahwa ZEC telah dihapus dari daftar. Rincian biaya, kustodi, dan dukungan alamat di bawah terakhir ditinjau pada 29 Juli 2026 dan belum diverifikasi ulang.
 
-- **Jenis Dukungan**: Transparan (tidak didokumentasikan)
-- **Deskripsi**: Plisio adalah gateway pembayaran cryptocurrency yang telah mencantumkan dukungan Zcash. Pemrosesan pembayaran saat ini ditangguhkan; lihat pemberitahuan bertanggal di atas.
-- **URL**: [Plisio](https://plisio.net/)
-<img src="/content-images/plisio-wordmark.png" alt="Plisio logo" width="200" hidden />
+Anggap layanan ini bersifat kustodial. Materi pemasaran Plisio menyebutnya nonkustodial, tetapi halaman bantuannya sendiri menjelaskan saldo yang disimpan di platform, penyimpanan dingin, dan proses penarikan. Klaim nonkustodial tersebut tidak dapat dikonfirmasi.
 
-Anggaplah ini sebagai kustodial. Pemasaran Plisio menyebutnya non-kustodial, tetapi halaman bantuan mereka sendiri menjelaskan tentang saldo yang disimpan di platform, cold storage, dan proses penarikan. Klaim non-kustodial tersebut tidak dapat dikonfirmasi.
+Plisio tidak pernah menjelaskan jenis alamat Zcash yang digunakannya, jadi anggap alamatnya transparan sampai ada konfirmasi sebaliknya.
 
-Plisio tidak pernah menyatakan jenis alamat Zcash mana yang digunakannya, jadi asumsikan transparan sampai seseorang mengonfirmasi sebaliknya.
-
-Dompet ini gratis, gateway dan API dikenakan biaya 0,5%, dan White Label dikenakan biaya 1,5%. White Label adalah rebranding dari layanan hosting mereka, bukan self-hosting.
+Dompetnya gratis, gateway dan API dikenai biaya 0,5%, sedangkan White Label dikenai biaya 1,5%. White Label adalah layanan mereka yang di-host dengan merek baru, bukan hosting sendiri.
 
 Kamu tidak memerlukan KYC untuk menerima pembayaran, dan tidak ada daftar negara yang dibatasi yang dipublikasikan.
 
 **Terakhir diverifikasi:** 2026-07-29
 
----
+## [Binance Pay](https://pay.binance.com/en)
 
-## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="logo Binance Pay" class="processor-logo" />
-- **Tipe Dukungan**: Hanya transparan, deposit terlindungi ditolak
-- **Deskripsi**: Binance Pay adalah platform pembayaran cryptocurrency yang mendukung pembayaran Zcash.
-- **URL**: [Binance Pay](https://pay.binance.com/en)
-<img src="/content-images/binancepay-mark.png" alt="logo Binance Pay" width="200" hidden />
+*Binance Pay adalah platform pembayaran mata uang kripto yang mendukung Zcash payments.*
 
-Binance menolak ZEC yang dikirim dari alamat terlindungi. Penolakan tersebut adalah alasan mengapa alamat TEX dibuat.
+Binance menolak ZEC yang dikirim dari alamat terlindungi. Penolakan itu menjadi alasan dibuatnya alamat TEX.
 
-Layanan ini sepenuhnya bersifat kustodial. Pembayaran berpindah secara off-chain di antara dompet Binance Pay, dan kamu memerlukan akun Binance yang telah terverifikasi.
+Layanan ini sepenuhnya kustodial. Pembayaran berpindah secara off-chain di antara dompet Binance Pay, dan kamu memerlukan akun Binance yang terverifikasi.
 
-Transfer antar dompet tidak dikenakan biaya, pembayaran merchant dikenakan biaya 0,8% dengan batas maksimal 5 USD, dan merchant Mini Program dikenakan biaya 1%.
+Transfer antardompet gratis, pencairan untuk merchant dikenai biaya 0,8% dengan batas 5 USD, dan merchant Mini Program membayar 1%.
 
-Periksa ketersediaan di tempat kamu berada sebelum bergantung padanya. Binance Pay tidak ditawarkan di beberapa negara dan industri, ZEC telah dihapus daftarnya untuk pengguna di Prancis, Spanyol, Italia, dan Polandia sejak 2023, dan layanan di EEA telah terganggu di bawah MiCA.
+Periksa ketersediaannya di wilayahmu sebelum mengandalkannya. Binance Pay tidak tersedia di beberapa negara dan industri, ZEC telah dihapus dari daftar untuk pengguna di Prancis, Spanyol, Italia, dan Polandia sejak 2023, dan layanannya di EEA terganggu akibat MiCA.
 
 **Terakhir diverifikasi:** 2026-07-29
 
----
+## Tidak lagi menerima ZEC
 
-### Tidak lagi menerima ZEC
+Keduanya pernah tercantum di sini. Daftar mata uang aktif milik masing-masing penyedia diperiksa pada 29 Juli 2026 dan Zcash sudah tidak tercantum di keduanya.
 
-Keduanya telah tercantum di sini sebelumnya. Daftar mata uang langsung milik masing-masing penyedia telah diperiksa pada 29 Juli 2026 dan Zcash sudah tidak ada lagi dari keduanya.
+**CoinPayments** tidak mencantumkan ZEC dalam daftar koin v2, daftar lama, maupun API mata uang aktifnya, dan artikel Zcash kini mengarah ke beranda.
 
-**CoinPayments** tidak mencantumkan ZEC dalam daftar koin v2, daftar legacy, atau API mata uang live miliknya, dan artikel Zcash miliknya sekarang dialihkan ke halaman beranda.
+**CoinGate** tidak mencantumkan ZEC di halaman mata uang yang didukung maupun API publiknya. Tidak ada pengumuman penghapusan, jadi alasan dan tanggalnya tidak diketahui.
 
-**CoinGate** tidak mencantumkan ZEC pada halaman mata uang yang didukung atau dalam API publiknya. Tidak ada pengumuman penghapusan daftar (delisting), sehingga alasan dan tanggalnya tidak diketahui.
+Jika salah satunya kembali menerima Zcash, tambahkan lagi dengan tanggal verifikasi terbaru.
 
-Jika salah satu membawa kembali Zcash, tambahkan lagi dengan tanggal verifikasi yang baru.
+## Menjaga keakuratan halaman ini
 
-### Menjaga agar halaman ini tetap akurat
+Dukungan untuk koin privasi sering berubah, jadi keakuratan halaman ini bergantung pada pemeriksaan terakhir. Saat meninjaunya:
 
-Dukungan koin privasi terus berubah, jadi halaman ini hanya seakurat pengecekan terakhirnya. Saat kamu meninjaunya:
-
-1. Periksa daftar mata uang milik penyedia itu sendiri atau API mereka. Daftar pihak ketiga sudah tidak diperbarui untuk kedua pemroses yang dihapus di atas.
-2. Periksa tipe alamat Zcash mana yang didukung. "Mendukung Zcash" biasanya berarti hanya alamat transparan.
-3. Perbarui tanggal verifikasi di dalam tabel dan di bagian penyedia tersebut.
+1. Periksa daftar mata uang atau API milik penyedia. Daftar pihak ketiga sudah kedaluwarsa untuk kedua pemroses yang dihapus di atas.
+2. Periksa jenis alamat Zcash yang didukung. "Mendukung Zcash" biasanya hanya berarti alamat transparan.
+3. Perbarui tanggal verifikasi di tabel dan bagian penyedia tersebut.

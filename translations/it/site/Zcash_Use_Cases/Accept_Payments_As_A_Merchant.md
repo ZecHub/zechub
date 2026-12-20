@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Accettare pagamenti come esercente con Zcash
+# Accettare pagamenti come commerciante con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Principiante - 5 min
-</span>
+<span>Principiante - 5 min</span>
 
-## In breve
+Accetta ZEC nel tuo negozio senza rendere pubblici i tuoi ricavi, gli acquisti dei tuoi clienti o la cronologia degli ordini. Su una blockchain trasparente, chiunque può leggere tutte e tre queste informazioni. Un Zcash payment schermato non rivela chi ha pagato, chi ha ricevuto il pagamento né l’importo, così la tua contabilità resta privata.
 
-- Accetta pagamenti usando un indirizzo schermato
-- Evita di esporre i dati delle transazioni dei clienti
-- Usa memo o sistemi off-chain per il tracciamento degli ordini
-- Mantieni private le entrate dell'attività
+Questa guida è rivolta ai negozi online, ai fornitori di servizi e alle piccole imprese che vogliono accettare criptovalute senza esporre la propria attività al pubblico.
 
-<br/>
+## Perché i pagamenti schermati sono adatti ai commercianti
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> A chi è rivolto?
+Le blockchain pubbliche rendono ogni vendita un’informazione pubblica. Chiunque venga a conoscenza del tuo indirizzo di pagamento può seguire i tuoi ricavi, i giorni di maggiore attività e i tuoi clienti abituali, e può collegare l’acquisto di un cliente al resto della cronologia del suo wallet.
 
-- Esercenti online
-- Fornitori di servizi
-- Piccole imprese
-- Negozi crypto-friendly
+I Zcash payments schermati cifrano il mittente, il destinatario e l’importo. I clienti mantengono privati i propri acquisti e i concorrenti non possono leggere i tuoi ricavi sulla blockchain.
 
-<br/>
+## Cosa serve
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Il problema
+- Un wallet che supporti Zcash schermati e indirizzi unificati. Consulta il [elenco dei wallet](/wallets).
+- Un modo per mostrare i dettagli del pagamento: una procedura manuale per pochi ordini oppure un processore di pagamenti per un negozio molto frequentato.
+- Un modo semplice per abbinare ogni pagamento a un ordine.
 
-I pagamenti crypto tradizionali espongono:
-- Il comportamento di acquisto dei clienti
-- Le entrate dell'esercente
-- La cronologia delle transazioni
+## Come accettare pagamenti
 
-Questo porta a:
-- Perdita della privacy dei clienti
-- Fughe di intelligence competitiva
-- Una trasparenza finanziaria che potresti non volere
+### Passaggio 1: scegli il flusso di pagamento
 
-<br/>
+Per pochi ordini a settimana, basta un wallet. Per un negozio online, usa un processore che crei la fattura e verifichi il pagamento al posto tuo. Sia il [Plugin Zcash di BTCPay Server](/guides/btcpayserver-zcash-plugin) sia il [processori di pagamento](/payment-processors) elencati nel wiki supportano i pagamenti schermati.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Perché Zcash?
+### Passaggio 2: crea un indirizzo schermato per ricevere i pagamenti
 
-Zcash consente:
-- Pagamenti privati dei clienti
-- Tracciamento confidenziale delle entrate
-- Protezione dell'attività commerciale
+Genera un indirizzo unificato che includa un ricevitore schermato e tienilo separato dagli indirizzi trasparenti. Se il tuo wallet può creare un nuovo indirizzo per ogni ordine, usa questa funzione. Ogni ordine avrà così un proprio indirizzo e potrai distinguere i pagamenti senza strumenti aggiuntivi.
 
+### Passaggio 3: fornisci istruzioni di pagamento chiare
 
-<br/>
+Per ogni ordine, fornisci al cliente:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Cosa ti serve
+- L’indirizzo, sia in formato testuale sia come codice QR
+- L’importo esatto in ZEC, indicando per quanto tempo il prezzo comunicato resta valido
+- Un riferimento dell’ordine, se vuoi che aggiunga una nota
 
-- Un portafoglio di Zcash che supporti le transazioni schermate
-- Un flusso di pagamento semplice (manuale o integrato)
-- Facoltativo: un sistema di tracciamento degli ordini
+### Passaggio 4: abbina i pagamenti agli ordini
 
+Usa uno di questi metodi, in ordine di affidabilità:
 
-<br/>
+- Un indirizzo distinto per ogni ordine
+- Un importo univoco per ogni ordine
+- Una nota che riporti l’ID dell’ordine, ad esempio Ordine #4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guida passo passo
+I mittenti non sono tenuti ad aggiungere una nota, quindi non fare affidamento soltanto sulle note.
 
-### Passo 1: configura un indirizzo di pagamento
+### Passaggio 5: conferma il pagamento
 
-- Genera un indirizzo schermato (z)
-- Usalo per ricevere i pagamenti
+Controlla il wallet o il processore per verificare l’arrivo del pagamento schermato e abbinalo all’ordine. Zcash produce un blocco circa ogni 75 secondi. Decidi quante conferme richiedere prima della spedizione e chiedine di più per gli ordini di valore più elevato.
 
+### Passaggio 6: tieni la contabilità
 
-### Passo 2: mostra le istruzioni di pagamento
+Non devi esporre il tuo registro contabile per gestire i tuoi conti. Una chiave di visualizzazione consente al commercialista di accedere in sola lettura ai pagamenti in entrata e non permette di spendere i tuoi fondi. Il [guida alla tenuta dei registri](/zcash-use-cases/keeping-records-with-shielded-zec) spiega come configurarla.
 
-Per ogni transazione:
-- Mostra il tuo z-address
-- Fornisci l'importo del pagamento
-- Includi facoltativamente un riferimento nel memo
+## Errori comuni da evitare
 
-### Passo 3: traccia gli ordini
+- **Accettare pagamenti a un indirizzo trasparente.** Gli importi e la cronologia diventano pubblici.
+- **Pubblicare ID di transazioni o prove di pagamento.** Una prova condivisa può collegare un cliente a un pagamento specifico.
+- **Collegare l’identità dei clienti ai dati on-chain.** Conserva i dettagli degli ordini nel tuo sistema, non in post pubblici.
+- **Fare affidamento soltanto sulle note.** I clienti possono dimenticarsene, quindi abbinale a indirizzi o importi specifici per ogni ordine.
+- **Inviare i ricavi schermati a indirizzi trasparenti.** L’importo viene esposto quando i fondi vengono trasferiti.
 
-Usa:
-- Memo (ad esempio, ID dell'ordine)
-- Oppure tracciamento off-chain (database, foglio di calcolo)
-
-
-Esempio:
-- Ordine #4821
-
-
-### Passo 4: conferma il pagamento
-
-- Monitora le transazioni schermate in entrata
-- Abbina il memo o l'importo all'ordine
-
-
-### Passo 5: mantieni una buona igiene della privacy
-
-- Evita di riutilizzare pubblicamente gli indirizzi se possibile
-- Non esporre la cronologia delle transazioni
-- Usa portafogli separati per diverse unità di business se necessario
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errori comuni da evitare
-
-- Usare indirizzi trasparenti per i pagamenti  
-- Pubblicare prove di transazione pubblicamente  
-- Collegare l'identità del cliente ai dati on-chain  
-- Non tracciare correttamente i pagamenti  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Risultato
-
-Puoi:
-- Accettare pagamenti in modo privato
-- Proteggere i tuoi clienti
-- Mantenere confidenziali i dati della tua attività
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Correlati
-
+## Correlati
 
 - [Portafogli](/wallets)
-- [Chi può vedere il tuo Zcashpagamento](/start-here/who-can-see-your-zcash-payment)
+- [Processori di pagamento](/payment-processors)
+- [Chi può vedere il tuo pagamento in Zcash](/start-here/who-can-see-your-zcash-payment)
 
-<br/>
+## Progresso
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Avanzamento
-
-**Passo 4 di 6**
+**Passaggio 4 di 8**
 
 Ora puoi gestire flussi di pagamento privati per la tua attività.
 
-<br/>
+## Passaggio successivo
 
-## Passo successivo
-
-- [Gestire una tesoreria di comunità privata](/zcash-use-cases/private-community-treasury)
-<br/>
+- [Gestisci una tesoreria comunitaria privata](/zcash-use-cases/private-community-treasury)

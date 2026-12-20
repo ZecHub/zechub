@@ -1,6 +1,6 @@
 {
   "locale": "fa",
-  "version": 2,
+  "version": 3,
   "meta": {
     "language_name": "Persian",
     "native_name": "فارسی",
@@ -10,7 +10,7 @@
     "language_lead": [
       "@samizdatproject"
     ],
-    "last_review": "2026-11-13"
+    "last_review": "2026-12-12"
   },
   "style": {
     "variety": "natural, fluent standard Persian, written in Persian script (right to left); keep Latin-script names, terms and URLs as-is inline",
@@ -34,7 +34,8 @@
       "etc"
     ],
     "writing_rules": [
-      "Use the half-space (ZWNJ, نیم‌فاصله) in compounds and before suffixes: کیف‌پول‌ها, استخراج‌کننده, سخت‌افزاری."
+      "Use the half-space (ZWNJ, نیم‌فاصله) in compounds and before suffixes: کیف‌پول‌ها, استخراج‌کننده, سخت‌افزاری.",
+      "Put a right-to-left mark (U+200F) immediately before every Persian comma «،» that follows a Latin letter or digit (after a closing \")\" or backtick when the Latin word ends a link or code span): in RTL text «Sprout، Sapling» otherwise displays with the two Latin words in the wrong order. It never goes inside URLs and is harmless when Persian text follows the comma, so apply it with no exceptions."
     ]
   },
   "terms": {
@@ -42,11 +43,11 @@
       "target": "کیف‌پول",
       "forms": [
         "کیف‌پول",
-        "کیف‌پول‌ها",
         "کیف‌پول‌های"
       ],
       "applies_to": "both",
       "status": "approved",
+      "notes": "Singular کیف‌پول. The plural is «کیف‌های پول» (کیف‌های پول Zcash, کیف‌های پولی که…), never «کیف‌پول‌ها». [#2663 stage-2 (2026-12-12); replaces his stage-1 row-13 answer]",
       "reviewed_by": [
         "@samizdatproject"
       ],
@@ -994,6 +995,41 @@
       ],
       "reviewed_at": "2026-11-13",
       "source": "glossary-review-fa.md#terms-41"
+    },
+    "sweep": {
+      "target": "sweep",
+      "keep_english": true,
+      "forms": [
+        "sweep",
+        "sweep کردن",
+        "sweepها",
+        "sweepهای"
+      ],
+      "context": "Moving all funds from a transparent-only wallet in one transaction: keep English «sweep», verb «sweep کردن» (like note).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Keep English, like note. Page 11 used «انتقال یک‌جا» inconsistently. [#2663 stage-2 (2026-12-12)]",
+      "reviewed_by": [
+        "@samizdatproject"
+      ],
+      "reviewed_at": "2026-12-12",
+      "source": "#2663 stage-2 comment (general rule 2)"
+    },
+    "workbook": {
+      "target": "کتابچه آموزشی",
+      "forms": [
+        "کتابچه",
+        "کتابچه آموزشی"
+      ],
+      "context": "Title and first mention «کتابچه آموزشی», afterwards short form «کتابچه». Not «دفترچه راهنما» (reads as a product manual).",
+      "applies_to": "both",
+      "status": "approved",
+      "notes": "Chosen over «دفترچه راهنما» because the page already calls itself «این راهنما». [#2663 stage-2 (2026-12-12)]",
+      "reviewed_by": [
+        "@samizdatproject"
+      ],
+      "reviewed_at": "2026-12-12",
+      "source": "#2663 stage-2 comment (general rule 3)"
     }
   },
   "phrases": {
@@ -2001,10 +2037,10 @@
       "source": "menus-review-fa.md#navigation-67"
     },
     "Wallets": {
-      "target": "کیف‌پول‌ها",
+      "target": "کیف‌های پول",
       "applies_to": "ui",
       "status": "approved",
-      "notes": "These are the better terms for Persian speakers. [#2663 follow-up]",
+      "notes": "Plural of wallet is «کیف‌های پول». [#2663 stage-2 (2026-12-12); replaces his stage-1 answer]",
       "reviewed_by": [
         "@samizdatproject"
       ],
@@ -2389,6 +2425,19 @@
         "Zkool Multisig"
       ],
       "summary": "New locale. Imported the stage-1 review by @samizdatproject (#2663, Translation Quality bounty): 62 terms, menu phrases and style answers, with his follow-up answers on #2663 (note kept English, grant = گرنت); steward: half-spaces added."
+    },
+    {
+      "version": 3,
+      "date": "2026-12-12",
+      "terms": [
+        "sweep",
+        "wallet",
+        "workbook"
+      ],
+      "phrases": [
+        "Wallets"
+      ],
+      "summary": "Stage-2 review by @samizdatproject (#2663, 2026-12-12): wallet plural = کیف‌های پول (replaces stage 1); new terms sweep (kept English) and workbook (کتابچه آموزشی); RTL-mark rule for «،» between Latin words."
     }
   ]
 }

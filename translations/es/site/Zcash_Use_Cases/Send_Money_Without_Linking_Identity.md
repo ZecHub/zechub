@@ -1,113 +1,63 @@
-# <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" alt="Journalist icon"/> Envía Dinero Sin Vincular Tu Identidad
+# Envía dinero sin vincular tu identidad
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Intermedio - 7 min</span>
+<span>Intermedio - 7 min</span>
 
-## Resumen
+Envía ZEC sin dejar un rastro público que vincule el pago contigo. En la mayoría de las cadenas de bloques, un pago revela tu billetera, tu historial y con quién haces transacciones, lo que crea un grafo financiero rastreable. Las transacciones protegidas Zcash payments rompen ese vínculo. Esta guía es para cualquiera que envíe pagos sensibles, incluidas las personas que afrontan riesgos de vigilancia.
 
-- Envía siempre desde una **dirección blindada [shielded]**
-- Evita transacciones directas de transparente [transparent] a transparente
-- Rompe la vinculabilidad entre identidades
-- Ten en cuenta los tiempos y los patrones
+## Por qué los envíos protegidos rompen el vínculo
 
-<br/>
+Un pago transparente publica quién lo envía, quién lo recibe y el monto, por lo que cualquiera puede seguir tu dirección de un pago a otro. Un pago protegido oculta los tres datos, y quien observe la cadena no puede vincularlo con el resto de tu actividad.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> ¿Para quién es esto?
+La privacidad en la cadena sigue dependiendo de tu comportamiento. Los horarios, las direcciones reutilizadas y las publicaciones públicas pueden vincularte incluso cuando el pago en sí está oculto.
 
-- Cualquier persona que envíe pagos [payments] sensibles
-- Usuarios preocupados por la privacidad [privacy]
-- Personas que operan bajo riesgo de vigilancia
+## Qué necesitas
 
-<br/>
+- Una billetera que admita transacciones protegidas y direcciones unificadas. Consulta [directorio de billeteras](/wallets).
+- La dirección unificada de quien recibe, idealmente una que incluya un receptor protegido.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> El Problema
+## Cómo enviar
 
-Enviar criptomonedas suele revelar:
-- La identidad de tu billetera [wallet]
-- Tu historial de transacciones [transaction]
-- Con quién interactúas
+### Paso 1: Comprueba dónde están tus fondos
 
-Esto crea un **grafo financiero rastreable**.
+Abre tu billetera y revisa tus saldos. Si tus ZEC están en una dirección transparente, protégelos primero. El movimiento de fondos al pool protegido es visible desde el lado transparente, así que hazlo una sola vez y en una sola transacción, no con un patrón que otros puedan reconocer.
 
-<br/>
+### Paso 2: Envía de una dirección protegida a otra
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> ¿Por qué Zcash?
+Envía desde tu saldo protegido a la dirección protegida de quien recibe. El pago no revela nada públicamente. Si solo te dan una dirección transparente, el monto y esa dirección serán públicos, así que pide una dirección protegida. Si tus ZEC están divididos entre pools y el pago tiene que pasar de uno a otro, el monto también puede hacerse público, como explica [el torniquete](/zcash-tech/the-turnstile).
 
+### Paso 3: No vincules tu identidad
 
-Zcash permite **transferencias totalmente privadas** mediante transacciones blindadas.
+- No anuncies ni confirmes pagos en público.
+- No reutilices una misma dirección con distintas personas o en distintos contextos.
+- No vincules tus direcciones con tu nombre o tus cuentas.
 
-Esto rompe:
-- La vinculabilidad de direcciones [address]
-- El rastreo público de transacciones
+### Paso 4: Presta atención a los horarios y los patrones
 
-<br/>
+Quienes observan la cadena pueden obtener información de los metadatos incluso cuando los montos están ocultos. Evita enviar justo después de recibir un pago grande, y evita los horarios regulares o los montos redondos que podrían hacerte reconocible.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Lo Que Necesitas
+### Paso 5: Ten en cuenta la capa de red
 
-- Una billetera que admita transacciones blindadas
-- Conocimientos básicos sobre direcciones z
+La cadena no muestra tu dirección IP, pero la conexión de tu billetera con el servidor sí puede hacerlo. Si esto te preocupa, conéctate a través de Tor o de una VPN de confianza, y recuerda que un exchange sabe qué depositas y qué retiras.
 
-<br/>
+## Errores comunes que debes evitar
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guía Paso a Paso
+- **Enviar desde una dirección transparente.** Quien envía, quien recibe y el monto se hacen públicos.
+- **Reutilizar direcciones con distintas personas.** Esto vincula relaciones separadas.
+- **Confirmar pagos públicamente.** Una sola publicación puede vincularte con una transacción.
+- **Ignorar los metadatos.** Los horarios, la frecuencia y los montos pueden identificarte.
 
-### Paso 1: Asegúrate de Que los Fondos Estén Blindados
+## Relacionado
 
-Si tus fondos están en una dirección transparente:
-- Muévelos primero a una dirección blindada
+- [Lo que puede ver un explorador de bloques](/zcash-tech/what-a-block-explorer-can-see)
+- [El torniquete](/zcash-tech/the-turnstile)
+- [Recibir donaciones de forma privada](/zcash-use-cases/receive-donations-privately)
 
+## Progreso
 
-### Paso 2: Envía de Blindado a Blindado
-Prefiere siempre una transacción `z to z`
+**Paso 2 de 8**
 
-Esto garantiza la máxima privacidad.
+Ahora puedes enviar fondos de forma privada sin revelar tu identidad.
 
+## Siguiente paso
 
-### Paso 3: Evita la Vinculación de Identidad
-
-NO:
-- Anuncies transacciones públicamente
-- Reutilices la misma dirección en distintos contextos
-- Vincules direcciones a identidades conocidas
-
-### Paso 4: Considera los Patrones Temporales
-
-Consejo avanzado:
-- Evita enviar inmediatamente después de recibir grandes cantidades
-- Rompe patrones predecibles cuando sea posible
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errores Comunes Que Debes Evitar
-
-- Enviar directamente desde direcciones transparentes  
-- Reutilizar direcciones entre varias personas  
-- Confirmar transacciones públicamente  
-- Ignorar los metadatos (tiempo, frecuencia)
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Puedes:
-- Enviar fondos de forma privada
-- Evitar vincular tu identidad
-- Reducir la trazabilidad
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Relacionado
-- [Qué Puede Ver un Explorador de Bloques](/zcash-tech/what-a-block-explorer-can-see)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progreso
-
-**Paso 2 de 6**
-
-Ahora puedes enviar fondos de forma privada sin exponer tu identidad.
-
-<br/>
-
-## Siguiente Paso
-
-- [Configuración de Privacidad para Freelancers](/zcash-use-cases/freelance-privacy-setup)
+- [Configuración de privacidad para trabajadores independientes](/zcash-use-cases/freelance-privacy-setup)

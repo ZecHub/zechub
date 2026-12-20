@@ -1,113 +1,63 @@
-# <img src="/content-images/send-svgrepo-com-b62f643de0.svg" width="24" height="24" alt="Journalist icon"/> Tuma Pesa Bila Kuunganisha Utambulisho Wako
+# Tuma Pesa Bila Kufichua Utambulisho Wako
 
-<span className="inline-flex items-center gap-[6px]"><span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>Kiwango cha kati - dakika 7</span>
+<span>Hatua ya kati - dakika 7</span>
 
-## Kwa ufupi
+Tuma ZEC bila kuacha rekodi ya umma inayounganisha malipo hayo na wewe. Kwenye blockchain nyingi, malipo hufichua pochi yako, historia yako na watu unaoshughulika nao, jambo linalounda mchoro wa kifedha unaoweza kufuatiliwa. Zcash payments za faragha huvunja uhusiano huo. Mwongozo huu ni kwa yeyote anayetuma malipo nyeti, wakiwemo watu wanaokabiliwa na hatari ya ufuatiliaji.
 
-- Tuma daima kutoka kwenye **anwani ya faragha [shielded address]**
-- Epuka miamala ya moja kwa moja kutoka uwazi hadi uwazi
-- Vunja uwezekano wa kuunganisha utambulisho
-- Zingatia muda na mifumo
+## Kwa nini utumaji wa faragha huvunja uhusiano
 
-<br/>
+Malipo ya uwazi huchapisha mtumaji, mpokeaji na kiasi, kwa hiyo mtu yeyote anaweza kufuatilia anwani yako kutoka malipo moja hadi jingine. Malipo ya faragha huficha mambo yote matatu, na mtu anayechunguza mnyororo hawezi kuyaunganisha na shughuli zako nyingine.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Hii ni kwa ajili ya nani?
+Faragha kwenye mnyororo bado hutegemea jinsi unavyotenda. Muda wa kutuma, kutumia tena anwani na machapisho ya umma vinaweza kukuunganisha na malipo hata yanapokuwa yamefichwa.
 
-- Mtu yeyote anayetuma malipo nyeti
-- Watumiaji wanaojali faragha
-- Watu wanaofanya kazi chini ya hatari ya ufuatiliaji
+## Unachohitaji
 
-<br/>
+- Pochi inayotumia miamala ya faragha na anwani za pamoja. Tazama [saraka ya pochi](/wallets).
+- Anwani ya pamoja ya mpokeaji, ikiwezekana iliyo na kipokezi cha faragha.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Tatizo
+## Jinsi ya kutuma
 
-Kutuma sarafu-fiche mara nyingi hufichua:
-- Utambulisho wa pochi yako
-- Historia yako ya miamala
-- Watu unaoshirikiana nao
+### Hatua ya 1: Angalia fedha zako zilipo
 
-Hii hutengeneza **grafu ya kifedha inayoweza kufuatiliwa**.
+Fungua pochi yako na uangalie salio lako. Ikiwa ZEC yako iko kwenye anwani ya uwazi, ifanye iwe ya faragha kwanza. Kuhamisha fedha hadi kwenye bwawa la faragha kunaonekana upande wa uwazi, kwa hiyo fanya hivyo mara moja na kwa muamala mmoja, badala ya kufuata mtindo ambao wengine wanaweza kuutambua.
 
-<br/>
+### Hatua ya 2: Tuma kutoka faragha kwenda faragha
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Kwa nini Zcash?
+Tuma kutoka kwenye salio lako la faragha hadi kwenye anwani ya faragha ya mpokeaji. Hakuna chochote kuhusu malipo hayo kinachokuwa cha umma. Ikiwa mpokeaji anakupa tu anwani ya uwazi, kiasi na anwani hiyo vinakuwa vya umma, kwa hiyo omba anwani ya faragha. Ikiwa ZEC yako imegawanywa kati ya mabwawa na malipo lazima yahamishe fedha kati yao, kiasi kinaweza pia kuwa cha umma, kama [turnstile](/zcash-tech/the-turnstile) inavyoeleza.
 
+### Hatua ya 3: Usihusishe utambulisho wako
 
-Zcash huwezesha **uhamisho wa faragha kabisa [fully private transfers]** kwa kutumia miamala ya faragha [shielded transactions].
+- Usitangaze au kuthibitisha malipo hadharani.
+- Usitumie tena anwani moja kwa watu au miktadha tofauti.
+- Usihusishe anwani zako na jina au akaunti zako.
 
-Hii huvunja:
-- Uwezekano wa kuunganisha anwani
-- Ufuatiliaji wa umma wa miamala
+### Hatua ya 4: Zingatia muda na mifumo
 
-<br/>
+Wanaochunguza wanaweza kujifunza kutokana na metadata hata kiasi kikiwa kimefichwa. Epuka kutuma mara tu baada ya kupokea malipo makubwa, na epuka ratiba za kawaida au kiasi cha namba kamili kinachoweza kukufanya utambulike.
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Unachohitaji
+### Hatua ya 5: Zingatia safu ya mtandao
 
-- Pochi inayotumia miamala ya faragha
-- Uelewa wa msingi wa z-addresses
+Mnyororo hauonyeshi anwani yako ya IP, lakini muunganisho wa pochi yako kwenye seva unaweza kuionyesha. Ikiwa jambo hili ni muhimu kwako, unganisha kupitia Tor au VPN unayoamini, na kumbuka kuwa soko la kubadilishana sarafu linajua unachoweka na kutoa.
 
-<br/>
+## Makosa ya Kawaida ya Kuepuka
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Mwongozo wa Hatua kwa Hatua
+- **Kutuma kutoka kwenye anwani ya uwazi.** Mtumaji, mpokeaji na kiasi vinakuwa vya umma.
+- **Kutumia tena anwani kwa watu tofauti.** Hii huunganisha mahusiano tofauti.
+- **Kuthibitisha malipo hadharani.** Chapisho moja linaweza kukuunganisha na muamala.
+- **Kupuuza metadata.** Muda, marudio na kiasi vinaweza kukutambulisha.
 
-### Hatua ya 1: Hakikisha Fedha Zina Faragha
+## Vinavyohusiana
 
-Ikiwa fedha zako ziko kwenye anwani ya uwazi:
-- Zihamishe kwanza hadi kwenye anwani ya faragha
+- [Mchunguzi wa block Anaweza Kuona Nini](/zcash-tech/what-a-block-explorer-can-see)
+- [Turnstile](/zcash-tech/the-turnstile)
+- [Pokea Michango kwa Faragha](/zcash-use-cases/receive-donations-privately)
 
+## Maendeleo
 
-### Hatua ya 2: Tuma Kutoka Faragha hadi Faragha
-Daima pendelea muamala wa `z to z`
-
-Hii huhakikisha faragha ya kiwango cha juu zaidi.
-
-
-### Hatua ya 3: Epuka Kuunganisha Utambulisho
-
-USIFANYE:
-- Kutangaza miamala hadharani
-- Kutumia tena anwani ileile katika mazingira tofauti
-- Kuunganisha anwani na utambulisho unaojulikana
-
-### Hatua ya 4: Zingatia Mifumo ya Muda
-
-Kidokezo cha kina:
-- Epuka kutuma mara moja baada ya kupokea kiasi kikubwa
-- Vunja mifumo inayotabirika inapowezekana
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Makosa ya Kawaida ya Kuepuka
-
-- Kutuma moja kwa moja kutoka kwenye anwani za uwazi  
-- Kutumia tena anwani kwa watu wengi  
-- Kuthibitisha miamala hadharani  
-- Kupuuza metadata (muda, marudio)
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Matokeo
-
-Unaweza:
-- Kutuma fedha kwa faragha
-- Kuepuka kuunganisha utambulisho wako
-- Kupunguza uwezekano wa kufuatiliwa
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Yanayohusiana
-- [Kile Kichunguzi cha Block Kinaweza Kuona](/zcash-tech/what-a-block-explorer-can-see)
-
-<br/>
-
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Maendeleo
-
-**Hatua ya 2 kati ya 6**
+**Hatua ya 2 kati ya 8**
 
 Sasa unaweza kutuma fedha kwa faragha bila kufichua utambulisho wako.
 
-<br/>
-
 ## Hatua Inayofuata
 
-- [Mpangilio wa Faragha wa Mfanyakazi wa Kujitegemea](/zcash-use-cases/freelance-privacy-setup)
+- [Mipangilio ya Faragha kwa Wafanyakazi Huru](/zcash-use-cases/freelance-privacy-setup)

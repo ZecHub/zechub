@@ -2,99 +2,100 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Nukpɔsafui [Viewing Keys]
+# Nukpɔsafuiwo
 
-Ɣaɣla gaɖoƒe ƒe dzesiwo na wò nàwɔ gaɖoɖo le Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] dzi eye nàɖe nu vi aɖe ko fia. Ke aleke wòawɔ ne èhiã be nàfia ame aɖe si tɔxɛ nu si le asiwò alo nu si nèdɔ ɖa? Nukpɔsafui [viewing key] na mɔ be ame nàxlẽ nu, gake mena mɔ be wòazã ga o. Nukpɔsafuiwo nɔ xoxo ɖe Sprout ta; Sapling kpe ŋusẽ bubuwo ɖe eŋu, abe ale si wòate ŋu anya ne wozã didienu si woɖo ɖa xɔ la ene. [ZIP 310](https://zips.z.cash/zip-0310) nye nyatakaka ƒe tata si na ɖase le Sapling nukpɔsafuiwo ƒe dedienɔnɔ ŋuti, menye mɔ̃ ƒe sewo trɔtrɔ si tsɔ nukpɔsafuiwo va la o.
+Gaɖoƒe ƒe dzesi ɣaɣla siwo le wò nawɔ gaɖoɖo, eye wòna nufiafiwo le Zcash gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu dzi le sue wu ale si wòate ŋu. Aleke nusiawo va zɔ, ne ele be nàfia nu si nèxɔ alo nu si nèɖo la afia ame aɖe? Nukpɔsafui na ame ŋutɔnu ŋuɖoɖo, gake menana be wòazã ga o. Nukpɔsafuiwo li xoxo na Sprout; Sapling tsɔ dɔwɔwɔ yeyewo kpe eŋu, abe didienu si woxɔ la ƒe zãzã kpɔkpɔ ene. [ZIP 310](https://zips.z.cash/zip-0310) nye nyatakakadzraɖoɖo si ɖe Sapling nukpɔsafuiwo ƒe dedienɔnɔwo gɔme, menye dɔwɔwɔdzraɖoɖo si wɔ nukpɔsafuiwo va su o.
 
-Nukpɔsafui nye dɔwɔnu na nyatakaka tɔxɛ ɣaɣla [selective disclosure]: wòe tia ame siakɛ nakpɔ nu si, eye mètsɔ gazazãsafui [spending key] na ame aɖeke be wòawɔe o.
+Nukpɔsafui nye dɔwɔnu si wɔa be nàɖe nyatakaka tɔxɛ ɣaɣla: àtia ame si akpɔ nu ka, eye mèna ame aɖeke gazazã ƒe ŋusẽ o.
 
-## Nu si wòle vevie
+## TL;DR
 
-Nukpɔsafui na mɔ na **nuxexlẽ ko** le ɣaɣla Zcash gaɖoƒe ƒe dzesi alo akɔunt ƒe nusiwo wɔna me: ame si le esiwɔ ate ŋu akpɔ gaɖoɖowo siwo va (eye, ne enye nukpɔsafui blibo, gaɖoɖowo siwo do go hã), gake mate ŋu azã ga le ɣeyiɣi aɖeke me o.
-
-- **Nu si wònye:** Nyatakaka tɔxɛ ɣaɣla [selective disclosure] ƒe dɔwɔnu le ɣaɣla gaƒuƒoƒowo me, eye eƒe ŋutete vovototo le gaƒuƒoƒo kple safui ƒe ƒome kple ƒome me. [ZIP 310](https://zips.z.cash/zip-0310) ɖe nu si Sapling nukpɔsafui blibo [full viewing key] aɖe fia kple nyatakaka siwo wòɖo kplikpaa, siwo wometsɔ kpɔ ɖe edzi o, siwo meɖe fia o, alo siwo womafia o.
-- **Nu si wòna mɔ na:** Ga siwo va ƒe kpɔkpɔ (`uivk…` incoming keys) alo akɔunt ƒe nukpɔkpɔ blibo si va eye si do go (`uview…` unified full viewing keys), kple xoxo Sapling `zxviews…` keys.
-- **Nu si wòmena mɔ na o:** Ga zazã ƒe mɔ. Nu aɖeke si ame si le nukpɔsafui aɖe si wɔ la mate ŋu aɖe ga yi o.
-- **Afisi wòwɔ dɔ egbe:** Dɔdɔdɔ go/dzɔdzɔ le [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2+, `z_exportviewingkey` / `z_importviewingkey`) me, kple watch-only akɔuntwo le gakotokuwo abe Zkool ene; kpɔ [Gakotokuwo](/using-zcash/wallets) ƒe axa na kpekpeɖeŋu ƒe nɔnɔme si le fifia.
-- **Nusi wòle be nàɖo ɖe susu me:** Zã safui si le eŋutɔ me wu si ate ŋu aɖo biabia si wobia la ŋu, eye nàɖo ŋku edzi be safui si nètsɔ na ame la mate ŋu agatrɔ ava ŋuwò o — ga la ko ate ŋu ado go le eŋu ne nètsɔe yi afi bubu.
+- Nukpɔsafui na ame **ŋuɖoɖo ko** be wòakpɔ ɣaɣla akawnt. Eŋu tɔ la ate ŋu akpɔ dɔwɔwɔwo, gake mate ŋu azã ga akpɔ o.
+- Safui blibo (UFVK) fia gaɖoɖowo siwo woxɔ kple siwo woɖo. Nukpɔsafui si nye xɔxɔ (UIVK) fia xɔxɔwo ko.
+- Ne nètsɔ safui de ame si, màte ŋu axɔe ake o. Ɖo safui si ƒe tɔxɛ sɔ kple biabia la ko.
+- Àte ŋu aɖe safuiwo ɖa eye nàɖe wo ɖe eme kple [Zallet](https://github.com/zcash/zallet) (v0.1.0-beta.2 alo yeye wu), eye nàwɔ akawnt si ŋu wòakpɔ nu ko le gakotokuwo me abe Zkool ene. Kpɔ [Wallets](/using-zcash/wallets) be nàkpɔ gakotoku siwo kpɔa nu fifia.
 
 ---
 
-## Nu ka ta wòazã nukpɔsafui?
+## Nukpɔsafui nu ka ta wòazã?
 
-Electric Coin Company ƒe ŋlɔŋlɔ tso nya sia ŋu ɖe nɔnɔme siwo dze ŋgɔ wu gɔme, eye woe nye nɔnɔme siwo dzea ŋgɔ wu egbe hã:
+Electric Coin Company ƒe ŋɔŋlɔ ŋutɔ nu sia ɖe teƒe siwo doa eme zi geɖe la kple nu siwo doa eme egbe hã:
 
-- **Gatrɔƒe aɖe le ga siwo va kpɔm.** Gatrɔƒe la tsɔ incoming viewing key de ɣaɣla dzesi ŋɔŋlɔ aɖe si le intanɛti ŋu be wòate ŋu akpɔ asitsɔla ƒe ga siwo va ɖe ɣaɣla gaɖoƒe ƒe dzesi aɖe, eye gazazãsafui la nɔ hardware si mekpena ɖe network la ŋu o.
-- **Ga ƒe dzɔlawo le woƒe nu siwo le asi wɔnɛ be woakpɔ.** Ga ƒe dzɔla la tsɔ nukpɔsafui blibo na auditor aɖe na ɣaɣla gaɖoƒe ƒe dzesi sia tɔxɛ wo katã. Auditor la ate ŋu akpɔ balance siawo eye wòakpɔ dɔ siwo va ɖe gaɖoƒe ƒe dzesiwo siawo dzi kple siwo do go le woŋu, gake mate ŋu awɔ nu bubu o.
-- **Nusi woakpɔ le ame si wòwɔa dɔ kplii ŋu.** Ne gatrɔƒe aɖe hiã be woakpɔ asitsɔla ƒe ɣaɣla history le due diligence si le sesẽ wu me, ate ŋu woabia nukpɔsafui la ɖe ga la ŋu teƒe.
+- **Gatrɔƒe si le depositwo kpɔm.** Gatrɔƒe la ɖea nukpɔsafui si nye xɔxɔ ɖe dɛdzia ƒe ɣaɣla dzesi ŋɔŋlɔ dzi, ale be wòanya ne asi dzraɖoɖo ƒe akawntwo ɖo ga ɖe ɣaɣla gaɖoƒe, eye gazazãsafui la nɔ asikplɔwo siwo me wòate ŋu akpɔ internet nu o.
+- **Dzramɔtɔ si ɖea eƒe asixɔxɔ fia.** Dzramɔtɔ la naa dɔdzikpɔla ɣaɣla nukpɔsafui blibo le gaɖoƒe ɣaɣla siwo katã ta. Dɔdzikpɔla la ate ŋu akpɔ asixɔxɔwo eye wòakpɔ nu siwo va dzɔ xoxo le gaɖoƒe siawo gbɔ kple wo, eye mate ŋu awɔ nu bubu aɖeke o.
+- **Dɔdzikpɔwɔwɔ ɖe asi ƒe amewo ŋu.** Ne gatrɔƒe aɖe di be yeadzro eƒe asi tɔ ƒe ɣaɣla ŋutinya me abe dɔdzikpɔwɔwɔ dzi bubu ene la, ate ŋu abia nukpɔsafui, eye menye ga la o.
 
-## Nu si nukpɔsafui fia kple nu si mefia o
+## Nu si nukpɔsafui ɖea fia kple nu si mele eƒe fia me o
 
-Safui ƒomevi tsitotsito li, eye vovototo si le wo dome lae ɖoa nusi nàtsɔ na ame gɔme.
+Safui ƒomevi geɖe li, eye wo dome tɔtrɔ la ɖoa nu si nèɖe fia kple asi.
 
-| Safui | Prefix | Nu si wòna mɔ na |
+| Safui | Ɖoɖoɣa | Nu si wòna ŋuɖoɖo |
 |---|---|---|
-| Unified full viewing key (UFVK) | `uview…` | Ekpɔ gaɖoɖo siwo va **eye** siwo do go le gaƒuƒoƒo sia tɔxɛ si le akɔunt la me |
-| Unified incoming viewing key (UIVK) | `uivk…` | Ekpɔ gaɖoɖo siwo va ko le gaƒuƒoƒo sia tɔxɛ si le akɔunt la me |
-| Sapling extended full viewing key | `zxviews…` | Ekpɔ gaɖoɖo siwo va kple siwo do go le Sapling ƒe dɔwɔwɔ me na safui la ƒe gaɖoƒe ƒe dzesiwo |
+| Ɖoɖo blibo ƒe nukpɔsafui (UFVK) | `uview…` | Eɖea gaɖoɖo xɔxɔ **kple** ɖoɖo siawo fia le akawnt la me ƒe gaƒuƒoƒo katã me |
+| Ɖoɖo xɔxɔ ƒe nukpɔsafui (UIVK) | `uivk…` | Eɖea gaɖoɖo xɔxɔwo ko fia le akawnt la me ƒe gaƒuƒoƒo katã me |
+| Sapling ƒe nukpɔsafui blibo si wòtɔtrɔ | `zxviews…` | Eɖea Sapling dɔwɔwɔ xɔxɔ kple ɖoɖo siawo fia le safui la ƒe gaɖoƒewo ta |
 
-Safui siawo katã mate ŋu azã ga o. Wo katã li ɖaa le mɔ si le vevie me: safui si nètsɔ na ame la mate ŋu agatrɔ ava ŋuwò o, ga la ko ate ŋu ado go le eŋu ne nètsɔe yi akɔunt si ƒe safuiwo ame bubu la mele asi o.
+Nukpɔsafui siawo dometɔ aɖeke mate ŋu azã ga o. Wokatã nye nu siwo megbɔna le nu si hiã la me: ne nètsɔ safui na ame la, màte ŋu axɔe ake o, ke boŋ àte ŋu alé ga la ɖe akawnt si me safuiwo le, si ame bubu la mele asime o.
 
-Nyatakaka ƒe afɔku eve li si ele be nànya hafi nàma nu aɖeke.
+Nu aɖe si te ŋu adze ame ŋu le nyatakaka ɖeɖefia me la, ele be nànya hafi nàtsɔ nu aɖe na ame.
 
-**Incoming menye be wòxɔ ƒeƒe sue o.** Unified incoming viewing key ɖe akɔunt blibo la ŋu, menye gaɖoƒe ƒe dzesi ɖeka si wobia tso asiwò la ŋu o. UIVK dɔdɔdɔ go na Sapling gaɖoƒe ƒe dzesi ɖeka hã na mɔ be woakpɔ ga siwo va le gaƒuƒoƒo sia tɔxɛ si le akɔunt la me, eyata efia nu geɖe wu gaɖoƒe ƒe dzesi si wòŋlɔ. [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) gblɔe kplikpaa.
-
-**Gaɖoƒe ƒe dzesi si woɖe fia xɔ na nukpɔsafui si va yi ƒe futɔ kpɔkpɔ xoxo.** [ZIP 326](https://zips.z.cash/zip-0326) de dzesi be futɔ si si quantum computer le ate ŋu axɔ incoming viewing key tso diversified address si woɖe fia me, elabena esia wɔ be wòate ŋu awɔe, gake gaɣaɣla ɖeɖe dzesi [nullifier] ƒe safui xɔxɔ mele ale o. Gaɖoƒe ƒe dzesi fiefia menye nukpɔsafui ƒe fiefia egbe o, gake woƒe vovototo sue le ɣeyiɣi didi aɖe megbe.
+**Xɔxɔ menye teƒe sue o.** Ɖoɖo xɔxɔ ƒe nukpɔsafui ɖo akawnt blibo la ŋu, menye gaɖoƒe ɖeka si wòbiam la ŋu o. Ne èɖe UIVK na Sapling gaɖoƒe ɖeka hã la, ekema nukpɔsafui la ana ame ŋuɖoɖo be wòakpɔ xɔxɔwo le akawnt la me ƒe gaƒuƒoƒo katã me, eye eɖea nu geɖe wu gaɖoƒe si wòle ŋu la ɖe fia. [Zallet Book](https://zcash.github.io/zallet/zcashd/json_rpc.html) gblɔ nu sia kɔtɛe.
 
 ## Nukpɔsafuiwo le Ironwood megbe
 
-NU6.3 ɖe Ironwood ɣaɣla gaƒuƒoƒo la fia eye wòwɔ Orchard gaƒuƒoƒo la be woazãe na ga zazã ko, eyata ga wɔa mɔ tso ɖeka yi bubu me le ɣeyiɣi me. Kpɔ [Ironwood](/zcash-tech/ironwood) kple [Gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe](/zcash-tech/the-turnstile) na upgrade la ŋutɔ.
+NU6.3 kplɔ Ironwood ɣaɣla gaƒuƒoƒo vɛ, eye wòwɔ Orchard gaƒuƒoƒo la si zã ga ko, ale be ga la tsoa ɖeka me yina bubu me le ɣeyiɣi me. Kpɔ [Ironwood](/zcash-tech/ironwood) kple [The turnstile](/zcash-tech/the-turnstile) be nàkpɔ ɖoɖo yeye la ŋutɔ.
 
-**Nukpɔsafui si woɖe do go hafi Ironwood agayi edzi awɔ dɔ le migration la megbe.** ZIP 326 gblɔ be receiver aɖe kple incoming viewing key si sɔ kplii ɖe Orchard *protocol* la ŋu, menye gaƒuƒoƒo aɖe ŋu o: incoming viewing key ma ke wɔa trial decryption na Orchard-pool kple Ironwood-pool didienu [note] ciphertextwo. Zallet wɔe le mɔ ma nu, eye wògblɔ Ironwood didienuwo be wonye Orchard-shaped eye woƒe trial decryption wɔa kple akɔunt la ƒe Orchard viewing keys le Ironwood note-encryption domain me.
+**Nukpɔsafui si wòɖo na ame hafi Ironwood la akpɔ dɔ le emegbe hã le ɣeyiɣi la megbe.** ZIP 326 ɖo nu si be nukpɔla, kple nukpɔsafui xɔxɔ si kplɔe la, ɖo Orchard *ɖoɖo* la ŋu, eye menye gaƒuƒoƒo aɖe ŋu o: nukpɔsafui xɔxɔ maɖe didienu ŋɔŋlɔ ƒe agbɔgblɔwɔwɔ kple Orchard-gaƒuƒoƒo kple Ironwood-gaƒuƒoƒo la me. Zallet wɔe ale, eye wòɖe ŋu be Ironwood didienuwo le Orchard-ŋutinu me, eye woƒe agbɔgblɔwɔwɔ zã akawnt la ƒe Orchard nukpɔsafuiwo le Ironwood didienu-ɣaɣlaŋlɔŋlɔ ƒe domain la me.
 
-Nu etɔ̃ siwo ana ame si le safui asi alo si na safui:
+Nukunu etɔ̃ siwo le safui la tɔ alo si ɖea safui la na:
 
-1. **Balancewo trɔa le gaƒuƒoƒowo dome, eye viewer la kpɔa esia wɔwɔ.** [ZIP 318](https://zips.z.cash/zip-0318) ɖe migration la gɔme be wonye Orchard-to-Ironwood gaɖoɖo suewo geɖe siwo ƒe nɔnɔme sɔ, siwo wotsɔa ɣeyiɣi si meto mɔ ɖeka dzi o me ɖe go, eye sia tɔxɛ zãa Orchard didienu ɖeka eye wòwɔa Ironwood output ɖeka si ƒe denomination le se nu. Auditor si kpɔa nu kple nukpɔsafui kpɔa be holdings tso gaƒuƒoƒo ɖeka yi bubu me kpuie-kpuie le kwasiɖawo me, menye ɣeyiɣi ɖeka me o. Gakotoku aɖe ate ŋu atsɔ ɖoɖonu ƒe nyatakaka kple eƒe nukpɔsafuiwo agbugbɔ awɔ eƒe migration ƒe nɔnɔme.
-2. **Migration ƒe afɔ sia tɔxɛ fiaa ga si wòtsɔe yi.** Esia le gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe dzi tɔgbui, eye wòe wɔa migration la be wòate ŋu woakpɔe. Balance la mama ɖe canonical denominations me fia be gaɖoɖo ɖeka mate ŋu afia Orchard-pool ƒe balance blibo o.
-3. **Akɔunt siwo woɖe wɔ le Ironwood megbe ate ŋu aɖe woƒe safuiwo le mɔ bubu nu.** [ZIP 2005](https://zips.z.cash/zip-2005) kpe `use_qsk` flag aɖe ɖe quantum-recoverable keys ŋu, eye wòtrɔ mɔ si woɖea incoming, outgoing kple diversifier keys nu, eyata `use_qsk = true` keys nye safuiwo vavã. ZIP 326 bia be flag la nanɔ sɔ le akɔunt ɖeka blibo me eye wòde gbe ɖa be woagawɔ `use_qsk = true` keys hafi NU6.3 na dɔwɔwɔ gɔme le Mainnet dzi. Safui si woɖe do go tso akɔunt si li hafi Ironwood la nye `use_qsk = false` key, eye wònɔ eteƒe na akɔunt ma. Mègabu be safui si woɖe do go tso akɔunt ɖeka gblɔ nu tso akɔunt bubu ŋu o.
+1. **Asixɔxɔwo trɔa teƒe le gaƒuƒoƒowo dome, eye nukpɔla la kpɔe.** [ZIP 318](https://zips.z.cash/zip-0318) ɖe migrate ƒe ɖoɖo la me abe gaɖoɖo suewo ƒe dzesi siwo wòɖo ɖe ɖeka dzi, eye wòwɔ wo ɖe Orchard-to-Ironwood gaɖoɖowo me, siwo wòdɔ ɖe ŋgɔ le ɣeyiɣi si me womanya o me. Gaɖoɖo ɖesiaɖe zã Orchard didienu ɖeka, eye wòwɔ Ironwood ɖeka si le canonical denomination me. Dɔdzikpɔla si le nukpɔsafui zãm la kpɔa asixɔxɔwo ƒe tɔtrɔ tso gaƒuƒoƒo ɖeka me yina bubu me ɖe akpa suewo me le ɣeyiɣi me, eye menye tɔtrɔ ɖeka ko o. Gakotoku ate ŋu awɔ eƒe migrate ƒe dzɔdzɔme ƒe ŋɔŋlɔ tso ɖoɖonu ƒe nyatakaka me, eye wòazã eƒe nukpɔsafuiwo.
+2. **Migrate ƒe akpa ɖesiaɖe ɖea asixɔxɔ si wòtsɔna fia.** Esia le eŋu me be wòado gaɖoɖo ɖe gaɖoɖowo ƒe xexlẽdzikpɔɖeƒe la, eye esia na migrate la te ŋu ade dɔdzikpɔwɔwɔ. Ne èma asixɔxɔ la ɖe canonical denominationwo me la, gaɖoɖo ɖeka mate ŋu aɖe Orchard-gaƒuƒoƒo ƒe asixɔxɔ blibo la fia o.
+3. **Akawnt siwo wòwɔ le Ironwood megbe ate ŋu aɖe safuiwo le mɔ bubu me.** [ZIP 2005](https://zips.z.cash/zip-2005) (Ironwood Quantum Recoverability) kpe `use_qsk` dzesi si trɔ mɔ si dzi woɖea safui xɔxɔ, ɖoɖo, kple diversifier safuiwo. Eya ta `use_qsk = true` safuiwo nye safui bubu ŋutɔ. Dzesi la mele ɖoɖo si wɔa be didienu ate ŋu axɔ quantum recoverability ŋu o: Ironwood-gaƒuƒoƒo ƒe didienuwo katã le edzi, eye Orchard-gaƒuƒoƒo ƒe didienuwo mele edzi o. Gakotoku si le eƒe seed me ŋutɔ la menya asixɔxɔ la o, eye ele be wòadzro akpa eveawo. ZIP 326 bia be dzesi la nanye ɖeka le akawnt la blibo me, eye wòlea be woawɔ `use_qsk = true` safuiwo hafi NU6.3 dze dɔ wɔm le Mainnet. Eya ta safui si wòɖe ɖa tso akawnt si nɔ xoxo hafi Ironwood la nye `use_qsk = false` safui, eye ekpɔa dɔ nyuie na akawnt ma. Mègabu be safui si wòɖe ɖa tso akawnt ɖeka me le akawnt bubu ŋuti nyatakaka ɖem.
 
-## Nukpɔsafui dɔdɔdɔ go
+## Nukpɔsafuiwo kple asikplɔwo dzra mɔ
+
+Ŋutifafa ŋuti ŋlɔŋlɔ ɖo teƒe sia tɔtrɔ ma dzi. Asikplɔwo dzra mɔ ɖea nukpɔsafui (UFVK, alo Orchard FVK le Ledger) ɖa na app si kplɔe, eye app la zãe be wòakpɔ akawnt la eye wòakplɔ gaɖoɖowo ɖo. Gazazãsafui la nɔ asikplɔ la me. App si kplɔe la ate ŋu akpɔ wò ɣaɣla dɔwɔwɔwo katã, eya ta bu eƒe dɔ abe ame bubu si le safui la asime ene. Kpɔ [Shielded Cold Signing](/zcash-tech/shielded-cold-signing).
+
+## Nukpɔsafui ɖeɖe ɖa
 
 ### Zallet
 
-[Zallet](https://github.com/zcash/zallet) nye ɣaɣla dzesi ŋɔŋlɔ blibo [full node] gakotoku si va ɖe gakotoku si nɔ zcashd me teƒe. Nukpɔsafui dɔdɔdɔ go kple dzɔdzɔ va le **v0.1.0-beta.2 (28 July 2026)** me, eyata kpɔ wòƒe version gbã; build siwo va do ŋgɔ la mewɔ method siawo o. Argument sia tɔxɛ si va method ƒe ŋkɔ megbe ele be wòanye JSON si sɔ, si fia be string values nɔa woawo ŋutɔ ƒe double quotes me. [Zallet Quick Reference Guide](/using-zcash/zallet-quick-reference-guide) ɖe command ƒe mɔ gbogblɔ la gɔme.
+[Zallet](https://github.com/zcash/zallet) nye gakotoku si zã ɣaɣla dzesi ŋɔŋlɔ blibo, eye wòɖe gakotoku si nɔ zcashd me la teƒe. Nukpɔsafui ɖeɖe ɖa kple ɖeɖe ɖe eme va le **v0.1.0-beta.2 (28 July 2026)** me, eya ta kpɔ wò version gbãtɔ; version tsitsiwo mele dɔwɔnu siawo si o. Nyatakaka ɖesiaɖe si le mɔ si wɔa dɔa ƒe ŋkɔ megbe la ele be wòanye JSON si wɔ dɔ, eya ta string valuewo ɖea woƒe double quote siwo nye wo tɔ la me. [Zallet Quick Reference Guide](/using-zcash/zallet-quick-reference-guide) ɖe command siwo le nu vovovo wɔwɔ me la gɔme.
 
-Fia nusi gakotoku la le asi:
+Kpɔ nu siwo gakotoku la le:
 
 ```bash
 zallet rpc listaddresses
 ```
 
-Tsɔ unified address aɖe dɔ akɔunt la ƒe unified full viewing key do go:
+Ɖe akawnt la ƒe unified nukpɔsafui blibo ɖa, eye nàtsɔ unified gaɖoƒe:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"'
 ```
 
-Dɔ akɔunt la ƒe unified incoming viewing key do go ɖe eteƒe, eye nàzã `ivk` argument si mele be nàzã o:
+Ɖe akawnt la ƒe unified nukpɔsafui xɔxɔ ko hã ɖa, eye nàzã `ivk` dzesi si wòate ŋu azã:
 
 ```bash
 zallet rpc z_exportviewingkey '"<unified address>"' true
 ```
 
-Ne nètsɔ Sapling address aɖe la, wòatrɔ akɔunt ma ƒe Sapling extended full viewing key (`zxviews…`) ava, si sɔ kple xoxo zcashd ƒe nɔnɔme. Mɔxexe eve si woŋlɔ ɖe eme: Woagbe Sprout addresses, eye mate ŋu woado Sapling extended full viewing key go tso akɔunt si woɖe va do le view-only me o, elabena gakotoku la mate ŋu agawɔe o. `ivk` ƒe mɔ la wɔa dɔ na view-only akɔunt siwo woɖe va do.
+Ne ètsɔ Sapling gaɖoƒe la, ekema wòxɔa akawnt la ƒe Sapling nukpɔsafui blibo si wòtɔtrɔ (`zxviews…`), si le zcashd ƒe nuwɔwɔ xoxo la nu. Nu eve siwo wòɖe kɔe: womexɔa Sprout gaɖoƒewo o, eye wòmate ŋu aɖe akawnt si woɖe ɖe eme abe akawnt si kpɔa nu ko ene la ƒe Sapling nukpɔsafui blibo si wòtɔtrɔ ɖa o, elabena gakotoku la mate ŋu agbugbɔ awɔe o. `ivk` nuwɔwɔ la wɔa dɔ na akawnt siwo woɖe ɖe eme abe akawnt si kpɔa nu ko ene.
 
-### Gakotokuwo siwo dɔa nukpɔsafuiwo go tso woawo ŋutɔ ƒe interface me
+### Gakotoku siwo ɖea nukpɔsafuiwo ɖa tso woƒe interface ŋutɔ
 
-[Gakotokuwo](/using-zcash/wallets) ƒe axa la ɖoa nukpɔsafui ƒe kpekpeɖeŋu kple Ironwood ƒe nɔnɔme ɖe gakotoku sia tɔxɛ ŋu. Le ɣeyiɣi si woŋlɔ esia me la, gakotokuwo siwo ɖe nukpɔsafui ƒe kpekpeɖeŋu kple **Ironwood: Ready** fia lae nye ZODL, Zingo!, Zkool, Cake, Zallet, zecd kple Nozy. Kpɔ axa ma ɖe axa sia teƒe hafi nàɖo ŋku gakotoku ɖeka ŋu, elabena readiness trɔa.
+[Wallets](/using-zcash/wallets) nyatakakadzraɖoɖe la le nukpɔsafui ƒe kpekpeɖeŋu kple Ironwood readiness le gakotoku ɖesiaɖe ŋu. Esia ŋlɔŋlɔ le ŋgɔgbe la, gakotoku siwo ŋlɔ nukpɔsafui ƒe kpekpeɖeŋu kple **Ironwood: Ready** la me ZODL, Zingo!, Zkool, Cake, Zallet, zecd kple Nozy. Kpɔ nyatakakadzraɖoɖe ma wu esia hafi nàxɔ gakotoku ɖeka dzi, elabena readiness la trɔna.
 
-## Nukpɔsafui dzɔdzɔ le watch-only akɔunt me
+## Nukpɔsafui ɖeɖe ɖe eme abe akawnt si kpɔa nu ko ene
 
 ### Zkool
 
-[Zkool](https://github.com/hhanh00/zkool2) nye ti si le mɔ geɖe wu le afisia, elabena exɔa unified keys kple legacy keys hã. Eƒe README ɖe view-only akɔuntwo si woɖe wɔ tso **unified viewing key** alo **Sapling extended viewing key** me, kple legacy shielded extended keys si woɖe do go tso zcashd me gɔme. Kpe akɔunt yeye ɖeka, tia view-only mɔ la, eye nàtsɔ `uview…` alo `zxviews…` key la nade; akɔunt la anɔ sync wɔm eye wòafi balancewo kple history fia, gake ga zazã ƒe mɔ manɔ asi o.
+[Zkool](https://github.com/hhanh00/zkool2) nye mɔ si le afã geɖe wu le afi sia, elabena exɔa unified safuiwo kple safui xoxoawo hã. Eƒe README ɖe akawnt siwo kpɔa nu ko la gɔme, siwo wòwɔ tso **unified nukpɔsafui** alo **Sapling nukpɔsafui si wòtɔtrɔ** me, eye wòtsɔ kpe ɣaɣla nukpɔsafui xoxo si wòtɔtrɔ si wòɖe ɖa tso zcashd. Ɖo akawnt yeye, tia mɔ si kpɔa nu ko, eye nàɖe `uview…` alo `zxviews…` safui ɖe eme; ekema akawnt la asynk, eye wòɖe asixɔxɔ kple ŋutinya fia, ke meɖo gazazã ŋusẽ o.
 
-Ironwood protocol ƒe kpekpeɖeŋu kple Orchard-to-Ironwood migration va le Zkool 6.24.0 (20 July 2026) me, eye 6.26.1 (2 August 2026) ɖe Ironwood transaction ƒe detection le mempool me ƒe vodada ɖe eteƒe. Zã 6.26.1 alo version si va do megbe.
+Ironwood ɖoɖo ƒe kpekpeɖeŋu kple Orchard-to-Ironwood migrate va le Zkool 6.24.0 (20 July 2026) me, eye 6.26.1 (2 August 2026) ɖɔ Ironwood gaɖoɖo le mempool me dzodzro ƒe nu vɔ̃. Esi NU7 dze dɔ wɔm le Mainnet (gaɖoɖowo ƒuƒoƒe 3,543,405) ta la, zã [6.35.0](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.35.0) (25 October 2026) alo siwo yeye wu: eyae nye Zkool version gbãtɔ si woɖo ɖe NU7 Mainnet dɔwɔɣeyiɣi ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)) me.
+
+6.35.0 xɔa **unified nukpɔsafui xɔxɔwo** hã. Ɖe `uivk…` safui ɖe teƒe si wòate ŋu aɖe safui aɖe ɖo, eye Zkool awɔ akawnt si xɔxɔwo ko wòkplɔ: eɖea nu si wòxɔ la fia, kple nya kpuiwo hã, eye meɖea nu si wòɖo la fia o ([zkool2#1348](https://github.com/hhanh00/zkool2/pull/1348)). Nukpɔsafui xɔxɔ mate ŋu akpɔ gazazãwo o, eya ta akawnt la ƒe asixɔxɔ nye nu si katã woxɔ, menye nu si susɔ la o, eye akawnt la mate ŋu azã ga o. Zkool ate ŋu aɖe akawnt la ƒe UIVK hã ɖa ([zkool2#1347](https://github.com/hhanh00/zkool2/pull/1347)).
 
 ### Zallet
 
@@ -102,89 +103,82 @@ Ironwood protocol ƒe kpekpeɖeŋu kple Orchard-to-Ironwood migration va le Zkoo
 zallet rpc z_importviewingkey '"<zxviews… key>"' '"whenkeyisnew"' 0
 ```
 
-Argument evelia nye rescan policy: `"whenkeyisnew"` (si nye default), `"yes"` alo `"no"`. Etɔ̃lia nye block ƒe kɔkɔƒe si wòanɔ rescan wɔa tso. Zallet dzɔa safui la ɖe eme abe view-only akɔunt ene eye wòle gaɖoɖowo siwo va kple siwo do go kpɔm na eƒe gaɖoƒe ƒe dzesiwo, gake ga zazã ƒe mɔ mele asi o.
+Nyatakaka eve lia nye rescan ɖoɖo: `"whenkeyisnew"` (si wòle eme), `"yes"` alo `"no"`. Nyatakaka etɔ̃lia nye gaɖoɖowo ƒuƒoƒe ƒe tɔxɛ si dzi nàgbugbɔ ato. Zallet ɖea safui la ɖe eme abe akawnt si kpɔa nu ko ene, eye wòkpɔa gaɖoɖo xɔxɔ kple ɖoɖo siwo le gaɖoƒewo ta, gake meɖo gazazã ŋusẽ o.
 
-**Zallet dzɔa Sapling extended full viewing keys ko.** Matzɔ `uview…` unified full viewing key aɖe ɖe eme o, togbɔ be wòate ŋu ado ɖeka go. Ne èdi be nàna nukpɔkpɔ ƒe mɔ na unified akɔunt blibo, dɔ UFVK la go tso Zallet eye nàdzɔe ɖe gakotoku si xɔa unified keys me, abe Zkool ene.
+**Zallet ɖea Sapling nukpɔsafui blibo si woŋlɔ ɖe afã ko ɖe eme.** Mexɔa `uview…` unified nukpɔsafui blibo o, togbɔ be wòate ŋu aɖe ɖeka ɖa hã. Ne èdi be nàna ame ŋuɖoɖo be wòakpɔ unified akawnt blibo la, ɖe UFVK ɖa tso Zallet eye nàɖe eme ɖe gakotoku si xɔa unified safuiwo me, abe Zkool ene.
 
-Ne èdi be nàtrɔ safui si woɖe va do la wòazu transaction history file blibo, si me txids, adzɔwo [fees] kple nya kpuiwo [memos] le, kpɔ [Gaɖoɖo History Dɔdɔdɔ Go Tso Viewing Key](/guides/viewing-key-transaction-export).
+Ne èdi be nàtrɔ safui si wòɖe ɖe eme la zu gaɖoɖo ŋutinya ƒe faɛl blibo, si me txid, adzɔ kple nya kpuiwo le la, kpɔ [Exporting Transaction History from a Viewing Key](/guides/viewing-key-transaction-export).
 
-## Nu si trɔ, kple nu si mele be nàgale dim o
+## Nu siwo trɔ, kple nu siwo megbɔ be nàdi o
 
-Ne èdze axa sia ƒe version xoxo alo eƒe gɔmeɖeɖe aɖe yome la, mɔ etɔ̃ magawɔ dɔ o.
+Ne èzã akpa tsitsi aɖe le nyatakaka sia alo eƒe gbeŋɔŋlɔ me la, mɔ etɔ̃ mele dɔ wɔm azɔ o.
 
-- **`zcash-cli z_exportviewingkey` kple `z_importviewingkey`.** zcashd va ɖo eƒe support ƒe nuwuwu ƒe tsetse le 18 July 2026 eye megawɔ dɔ o. Zallet ƒe methods siwo ƒe ŋkɔ sɔ kple wo lae nye teƒeɖem; kpɔ [migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet).
-- **Ywallet ƒe walkthrough.** Gakotokuwo ƒe axa la ɖe Ywallet fia be **Ironwood: Not Ready**, eyata menye gakotoku si nàfia amewo na Ironwood-era viewing keys o. Zkool, si tso developer ma ke gbɔ, xɔa safui ƒomevi ma ke wo eye woɖe Ready fia.
-- **zcashblockexplorer.com/vk.** Service la trɔa HTTP 503 kple certificate si mesɔ o, eye woɖe esia ɖa le teƒe si woatrɔ nu buubu la. Nukpɔsafui ƒe tsɔtsɔ de website aɖe me na ame si wɔa website ma gaɖoɖo history blibo, si nye mɔ si ɖeɖe le adɔku siwo le axa xoxo la me. Dzɔ safui la ɖe gakotoku si wòwɔa ŋutɔ me ɖe eteƒe.
+- **`zcash-cli z_exportviewingkey` kple `z_importviewingkey`.** zcashd dze eƒe dɔwɔwɔ ƒe nuwu ƒe nuɖoɖo le 18 July 2026, eye mewɔa dɔ azɔ o. Zallet ƒe mɔ siwo ŋkɔ sɔ la va ɖe ete; kpɔ [migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet).
+- **Ywallet ƒe mɔfiafia.** Ywallet mekpɔa updatewo azɔ o, eye Zkool si xɔa safui ƒomevi mawo katã va ɖe eƒe teƒe. Wallets ƒe nyatakakadzraɖoɖe la ɖea Ywallet **Ironwood: Not Ready** fia, eya ta kplɔ amewo yi Zkool.
+- **zcashblockexplorer.com/vk.** Dɔwɔnu la ɖoa HTTP 503 kple certificate si meɖo dɔ o, eye wòɖe eŋu kpɔ le mɔ bubu me o. Ne èɖe nukpɔsafui ɖe website me la, nètsɔ wò gaɖoɖo ƒe ŋutinya blibo na ame si kpɔa website la, eye esia nye mɔ si nye dɔwɔwɔ etɔ̃ la dometɔ si meɖo dedie wu le nyatakaka xoxo la me. Ɖe safui la ɖe gakotoku si wò ŋutɔ kpɔa la me.
 
-## Nuku / Ƒoɖoɖo
+## Nɔnɔme / Kpɔɖeŋu
 
-### Auditor ƒe fesre
+### Dɔdzikpɔla ƒe fesre
 
-Bu ɣaɣla akɔunt be enye safe deposit xɔ aɖe le bank aɖe me:
+Bu ɣaɣla akawnt la abe ga dzraƒe le bank me ene:
 
-- **Gazazãsafui** nye xɔ la ƒe safui. Ame si le esi ate ŋu aʋu akpaɖaawo eye wòatsɔ nusiwo le eme ado go.
-- **Nukpɔsafui** nye auditor ƒe fesre si le xɔ ma ŋu. Auditor la ate ŋu akpɔ akpaɖa sia tɔxɛ ge ɖe eme kple ge do go, axlẽ labelwo, eye wòawɔ ledger — gake asiɖeƒe mele fesre la ŋu o. Ame si kpɔa nu tso eme la mate ŋu aʋɔ nu aɖeke le xɔ la me o.
+- **Gazazãsafui** nye xɔ ƒe safui. Ame si le asime ate ŋu aʋu boxwo eye wòatsɔ nu siwo le eme la ɖa.
+- **Nukpɔsafui** nye dɔdzikpɔla ƒe fesre si le xɔ ma me. Dɔdzikpɔla la ate ŋu akpɔ box ɖesiaɖe si wòna eme alo si wòɖea eme, axlẽ ŋɔŋlɔ si woŋlɔ ɖe wo ŋu, eye wòatsɔ nyatakaka ade ledger me — ke fesre la mele afɔɖeɖe ŋu o. Ame si le kpɔm la mate ŋu atrɔ nu aɖeke si le xɔ la me o.
 
-### Nu si fesre la mate ŋu afia o
+### Nu si fesre la mate ŋu aɖe fia o
 
-Fesre la ɖe xɔ la ŋu, menye xexea blibo ŋu o. Efia akɔunt si woŋu kpɔm ƒe ɣaɣla dɔwɔwɔ; metrɔa ame si le nukpɔm la wòzu blockchain katã ƒe kpɔla o, eye mena mɔ na wòawɔ correlation le akɔunt la ƒe dɔwɔwɔ kple ame bubu ƒe history si menye ɣaɣla o dome. Eye elabena woɖo fesre la ɖe akɔunt ƒe nɔnɔme nu, peephole na deposit box ɖeka (gaɖoƒe ƒe dzesi ɖeka) hã na wo xɔ blibo la ƒe incoming nuku — esiae ta safui si le eŋutɔ me wu ƒe se la li.
+Fesre la kpɔa xɔ la, menye xɔ la ƒe goƒe la o. Eɖea akawnt si wòle kpɔm la ƒe ɣaɣla dɔwɔwɔwo fia; mewɔa be nukpɔla la nye amesi kpɔa gaɖoɖowo ƒe ɖoɖonu blibo la dzi o, eye meɖea mɔ na nukpɔla la be wòasɔ akawnt la ƒe dɔwɔwɔwo kple ame bubuwo ƒe ŋutinya si menye ɣaɣla o. Eye esi wotsɔ fesre la ɖo akawnt ƒe level ta la, ne èna ame aɖe nukpɔɖeŋu sue be wòakpɔ deposit box ɖeka (gaɖoƒe ɖeka) hã la, nènaa ame ma ŋuɖoɖo be wòakpɔ xɔ la ƒe xɔxɔwo katã — esiae nye ta si nukpɔsafui si ƒe tɔxɛ sɔ la hiã.
 
-### Nu ka ta mèate ŋu atsɔ fesre la agbugbɔ o
+## Nuwo me kɔ
 
-Nukpɔsafui nye nyatakaka, menye mɔɖeɖe ƒe entry o. Ne woɖe kopi kpɔ la, eli va se ɖe esime ga la ado go le akɔunt si wòle kpɔm la me. Atike si wɔnɛ le nyateƒe me nye rotation: tsɔ balancewo yi akɔunt yeye aɖe si ƒe safuiwo ame bubu la mexɔ kpɔ o, eye fesre xoxo la akpɔ xɔ si me nu mele o.
+### Nukpɔsafui ƒe agbɔgblɔwɔwɔ: aleke nukpɔwɔwɔ le
 
-## Nuxlẽ Kplikpaa
+Gaɖoɖo ɣaɣla sia ɣaɣlaŋlɔŋlɔ eƒe didienu nyatakaka ɖeɖeɖeawo na nuŋlɔla si wòɖo ta na. Gakotoku si le nukpɔsafui la wɔ **ɖaseɖigbalɛ ƒe ɣeɣe**: gaɖoɖo sia gaɖoɖo si wòkpɔ ɖoɖonu dzi la, etea be yeɣe didienu ƒe ciphertextawo kple safui la. Ne edze la, eɖe didienu la ƒe asixɔxɔ, nuŋlɔla ƒe diversifier kple nya kpui la fia. Ne medze o la, ehiã ga abe ne edze ene, elabena dɔwɔwɔ sesẽtɔ, safui ƒe ƒoƒo, doa ŋgɔ na esia be gakotoku la anya ne didienu la nye eya tɔ, eye ta esia meŋlɔɖoɖo ƒe vevie nɔa tsɔtsɔ kple safui ɖesiaɖe si gakotoku la le ŋku ɖem (kpɔ [ɖeɖeɖe siwo woɣaɣla la ƒe ŋuɖoɖo](Detecting_Shielded_Payments.md)). Esia ta nukpɔsafui si woxɔna la dze edzi be wòazu dɔwɔna le Orchard kple Ironwood gaƒuƒoƒoawo me — [ZIP 326](https://zips.z.cash/zip-0326) ɖo receiver ɖe Orchard *ɖoɖo* ko ŋu, eya ta Ironwood didienu ƒe ciphertextawo zɔna le Orchard-ŋutinya me, eye woxɔa account la ƒe Orchard nukpɔsafuiwo tsɔ ɖe didienu-ɣaɣlaŋlɔŋlɔ ƒe domen la me le Ironwood.
 
-### Trial decryption: ale si nukpɔkpɔ wɔa dɔ ene
+### Blibo kple xɔxɔ: nu ka dzie safui ƒe ɖoɖo ɖoa
 
-Ɣaɣla gaɖoɖo sia tɔxɛ wɔnɛ ɣaɣlaŋlɔŋlɔ [encryption] na eƒe didienu plaintextwo na ame si woadzro be woaxɔe. Gakotoku si le nukpɔsafui asi wɔa **trial decryption**: na gaɖoɖo sia tɔxɛ si wòkpɔ le ɖoɖonu [chain] dzi la, wòtea ŋu ɖe didienu ciphertextwo ɣaɣlaŋlɔŋlɔ kple safui la. Ne wòkpɔ ɖeka la, efia didienu la ƒe value, recipient diversifier kple nya kpui; ne mekpɔ o la, eƒe asixɔxɔ mele o. Esiae ta incoming viewing key ma ke yi edzi wɔa dɔ le Orchard kple Ironwood pools dome — [ZIP 326](https://zips.z.cash/zip-0326) ɖe receiver aɖe ɖe Orchard *protocol* la ŋu, eyata Ironwood note ciphertextwo nye Orchard-shaped eye woƒe trial decryption wɔa kple akɔunt la ƒe Orchard viewing keys le Ironwood note-encryption domain me.
+**Nukpɔsafui blibo** ate ŋu aɖe ɖoɖo-kpɔwɔwɔ ƒe ŋusẽ ɖa, si na dɔdzikpɔla ate ŋu agbugbɔ aɖo *depositor* ƒe akpa le transfer me, ne wògbugbɔ ɣaɣla gaɖoɖo la. **Nukpɔsafui xɔxɔ** ɖo teƒe aɖe ŋu: ekpɔa eye wòɣaɣla xɔxɔ didienuwo, gake mate ŋu agbugbɔ adzro ɖoɖo si kplɔ ame si ɖo ga la ŋu o. Safui eve siawo dome tɔtrɔ nye mɔ ɖeka ko: wòɖea nukpɔsafui xɔxɔ tso safui blibo me, ke megbugbɔ wòɖea safui blibo tso xɔxɔ me o. Esiae wɔa be "xɔxɔ ko" nye safui ƒe ŋusẽ ɖeɖe nu, menye nyaɖeɖe ko o. `use_qsk` dzesi si tso [ZIP 2005](https://zips.z.cash/zip-2005) trɔa safui ɖeɖe ɖa kɔtɛe, eya ta `use_qsk = true` safuiwo nye safui ƒomevi bubu, menye safui xoxo la ƒe nɔnɔme bubu ko o.
 
-### Blibo kple incoming: nu si derivation ɖoa gɔme
+## Nu siwo kplɔna
 
-Nukpɔsafui **blibo** ate ŋu aɖe outgoing-viewing capability, si na auditor aɖe ate ŋu agbugbɔ awɔ transfer aɖe ƒe *dɔla* ƒe akpa ne woɖe ɣaɣlaŋlɔŋlɔ le gaɖoɖo la ŋu. Nukpɔsafui **incoming** la de asi le afima ke: ekpɔa eye wòɖea ɣaɣlaŋlɔŋlɔ le didienu siwo va ŋu, gake mate ŋu agbugbɔ awɔ outgoing linkage o. Derivation si le capabilities siawo dome nye mɔ ɖeka — woɖea incoming key la *tso* full key la me, menye mɔ megbe o — si wɔa be "incoming ko" nanye nusi wòva me vavã, menye ŋugbedodo o. `use_qsk` flag si tso [ZIP 2005](https://zips.z.cash/zip-2005) me trɔa derivation la ŋutɔ, eyata quantum-recoverable keys nye safui ƒomevi bubu kpata, menye xoxo ƒe variant aɖe o.
+- **Na gatrɔƒewo kple fexexe ƒe dɔwɔla:** Ɖe akawnt la ƒe nukpɔsafui xɔxɔ (alo UFVK ne wòle be wòakpɔ nuwo katã) ɖe ɣaɣla dzesi ŋɔŋlɔ si kpɔa gaɖoɖowo dzi, eye nàkpɔ asi tɔwo ƒe depositwo le mɔ si dzi dɔdzikpɔwɔwɔ wɔa la dzi. Wɔe abe nu si nàwɔ kple gaɖoƒe si meɣaɣla o ene — ke asi tɔ la ƒe gazazãsafui megbea ɣaɣla dzraƒe o.
+- **Na dɔdzikpɔlawo kple asixɔxɔ ƒe ɖaseɖigbalɛ:** nukpɔsafui blibo trɔa "mì xɔ mí dzi" zu "miadzro esia" — akawnt siwo wòkpɔm la ƒe asixɔxɔ kple gaɖoɖo ƒe ŋutinya blibo, ke mewɔa be wòakpɔ wo o. Zã kple [Payment disclosures](/zcash-tech/payment-disclosures) be nàɖe fexexe ɖeka ŋuti ɖase tɔxɛ fia.
+- **Na dɔdzikpɔwɔwɔ:** Na asi ɖe akawnt si le dɔa ŋu la ƒe safui, menye wò gakotoku blibo la ƒe safui o. Ne kadodo la wu la, trɔ akawnt la.
+- **Na dɔwɔnu tiatia:** Zallet ɖea UFVKwo ɖa, eye wòɖea Sapling nukpɔsafui blibo si wòtɔtrɔwo ɖe eme; Zkool xɔa unified safuiwo kple safui xoxoawo abe akawnt siwo kpɔa nu ko ene. Kpɔ [Wallets](/using-zcash/wallets) ƒe nyatakakadzraɖoɖe be nàkpɔ Ironwood readiness ƒe table si le dɔ me fifia hafi nàtia gakotoku.
+- **Nyatakaka ɖeɖefia ƒe asixɔxɔ mele nuwu o:** Safui la tɔ ɖesiaɖe kpe ɣaɣla credit line si nàte ŋu aɖo o. Ɖo safuiwo na kadodo ɖesiaɖe, ɖo wo ɖe akawnt ɖeka ŋu, eye ŋlɔ ame si le safui ka si.
 
-### Nu si migration le abe ene na viewer
+## Nudzɔdzɔ siwo doa eme
 
-Elabena [ZIP 318](https://zips.z.cash/zip-0318) ƒe migration nye Orchard-to-Ironwood gaɖoɖo suewo geɖe siwo ƒe nɔnɔme sɔ eye woɖe wɔnɛ le mɔ si meto mɔ ɖeka dzi o, viewer si le safui la asi kpɔa staircase aɖe: canonical-denomination value ƒe afɔ geɖe, menye tsotso ɖeka o. Afɔ ɖeka aɖeke mefia balance blibo si wotsɔ le migration me o, gake *nɔnɔme* la ate ŋu woakpɔe — esia nye trade-off si woɖo ɖe auditor ƒe xexlẽdzikpɔɖeƒe la me.
-
-## Nusi Wòana Wòawɔ Le Nyateƒe Me
-
-- **Na gatrɔƒewo kple fexexe [payment] ƒe processors:** De akɔunt la ƒe incoming viewing key (alo UFVK na coverage blibo) ɖe detection node aɖe me eye nàwɔ customer deposits ƒe reconciliation ɖe eŋu, abe ale si nàwɔe kple nuwo ƒe ʋuʋuɖi [transparent] address ene — gake asitsɔla ƒe gazazãsafui megblẽa cold storage o.
-- **Na auditors kple proof-of-reserves:** Nukpɔsafui blibo trɔa "xɔ mía dzi" zu "kɔ esia ɖe": balances kple transaction history blibo na akɔunt siwo woŋu kpɔm, kple mɔ aɖeke si mate ŋu akpɔ wo o. Ƒo kple [Fexexe ƒe nyatakaka tɔxɛ ɣaɣla](/zcash-tech/payment-disclosures) na ɖaseɖigbalɛ [proof] ɖeka-ɖeka tso fexexe ɖeka ŋu.
-- **Na due diligence:** Na ame si wòwɔa dɔ kplii safui na akɔunt si hiã na dɔ la, menye wòƒe gakotoku blibo o. Ne relationship la wu la, trɔ akɔunt la.
-- **Na dɔwɔnu ƒe tiatia:** Zallet dɔa UFVKs go eye wòdzɔa Sapling extended full viewing keys; Zkool xɔa unified kple legacy keys abe watch-only akɔuntwo ene. Kpɔ [Gakotokuwo](/using-zcash/wallets) ƒe axa na Ironwood readiness matrix si le fifia hafi nàtsɔ gakotoku aɖe awɔ standard.
-- **Nyatakaka ƒe fiƒe lia ɖaa:** Safui aɖe ƒe dzɔla bubu sia tɔxɛ nye ɣaɣla credit line si miaate ŋu miatso o. Na safui na relationship ɖeka-ɖeka, ɖo wo ɖe akɔunt ɖeka ŋu, eye nàŋlɔ ame si le nu ka asi.
-
-## Vodadawo Siwo Dzea Ɖeŋu
-
-| Susu si dzea ɖeŋu | Nu si le nyateƒe me |
+| Nudzɔdzɔ si amewo xɔna | Nu si le eme ŋutɔ |
 | --- | --- |
-| "Nukpɔsafui ate ŋu azã ga la ne wòdo go." | Mate ŋu o. Nukpɔsafuiwo mena ga zazã ƒe mɔ o; nu vɔ̃ si safui ƒe doɖeɖe ate ŋu awɔ wu la nye history ƒe fiefia. |
-| "Mate ŋu aɖe mɔ na nukpɔsafui le megbe." | Màte ŋu o. Safui si nètsɔ na ame la awɔ dɔ va se ɖe esime ga la ado go yi akɔunt si ƒe safuiwo ame bubu la mele asi o. |
-| "UIVK dɔdɔdɔ go na gaɖoƒe ƒe dzesi ɖeka fia gaɖoƒe ƒe dzesi ma ko." | Nukpɔsafuiwo ɖe akɔunt ŋu. UIVK fiaa incoming activity na gaƒuƒoƒo sia tɔxɛ si le akɔunt la me. |
-| "`zcash-cli z_exportviewingkey` gale wɔ dɔ." | Ao. zcashd va ɖo eƒe support ƒe nuwuwu ƒe tsetse le 18 July 2026; zã Zallet ƒe `z_exportviewingkey` / `z_importviewingkey` ɖe eteƒe. |
-| "Nukpɔsafui ƒe tsɔtsɔ de web dɔwɔnu aɖe me le dedie elabena enye nuxexlẽ ko." | Nuxexlẽ ko hã fia be wòƒe akɔunt ma ƒe gaɖoɖo history blibo yi ame si wɔa site la gbɔ. Dzɔ safui la ɖe gakotoku si wòwɔa ŋutɔ me. |
-| "Zallet ate ŋu adzɔ nukpɔsafui sia tɔxɛ si Zallet ate ŋu ado go." | Ao. Zallet dzɔa Sapling extended full viewing keys ko; unified `uview…` keys ele be woayi gakotokuwo si xɔa unified keys me, abe Zkool ene. |
+| "Ne nukpɔsafui ɖe le eme la, ate ŋu azã ga la." | Mate ŋu o. Nukpɔsafuiwo mele gazazã ŋusẽ si o; nu vɔ̃ si le safui la ƒe ɖeɖe ɖa me nyo wu nye ŋutinya ɖeɖefia. |
+| "Màte ŋu axɔ nukpɔsafui la ake emegbe." | Màte ŋu o. Safui si wòtsɔ na ame la akpɔ dɔ va se ɖe esime ga la yi akawnt si me ame bubu la ƒe safuiwo mele o. |
+| "Ne mèɖe UIVK ɖa na gaɖoƒe ɖeka ko la, eɖea gaɖoƒe ma ko fia." | Nukpɔsafuiwo le akawnt la ŋu. UIVK ɖea xɔxɔ dɔwɔwɔwo fia le akawnt la me ƒe gaƒuƒoƒo katã me. |
+| "`zcash-cli z_exportviewingkey` le dɔ wɔm." | Ao. zcashd dze eƒe dɔwɔwɔ ƒe nuwu ƒe nuɖoɖo le 18 July 2026; zã Zallet ƒe `z_exportviewingkey` / `z_importviewingkey`. |
+| "Nukpɔsafui ɖe website ƒe dɔwɔnu me nyo, elabena ame akpɔ nu ko." | Ame kpɔ nu ko hã fia be nètsɔ akawnt ma ƒe gaɖoɖo ŋutinya blibo la na website la ƒe dɔwɔla. Ɖe safui la ɖe gakotoku si wò ŋutɔ kpɔa la me. |
+| "Zallet ate ŋu aɖe nukpɔsafui ɖesiaɖe si Zallet ate ŋu aɖe ɖa." | Ao. Zallet ɖea Sapling nukpɔsafui blibo si wòtɔtrɔwo ko ɖe eme; unified `uview…` safuiwo ele be woaɖe wo ɖe gakotoku siwo xɔa unified safuiwo me, abe Zkool ene. |
 
-## Axawo Si Kplɔe Ɖo
+## Nyatakaka siwo sɔ kple esia
 
-- [Fexexe ƒe Nyatakaka Tɔxɛ Ɣaɣla](/zcash-tech/payment-disclosures) — fexexe ɖeka ƒe nusiwo woatia ƒe ɖaseɖigbalɛ, ne mèna mɔ si gayi dzi o na akɔunt aɖe
-- [Unified Gaɖoƒe Ƒe Dzesiwo](/zcash-tech/unified-addresses) — gaɖoƒe ƒe dzesi ƒe layer si tsɔa viewing-key receivers
-- [Ironwood](/zcash-tech/ironwood) — NU6.3 ɣaɣla gaƒuƒoƒo si Orchard yi ɖe eme
-- [Gaɖoɖowo ƒe Xexlẽdzikpɔɖeƒe](/zcash-tech/the-turnstile) — Orchard-to-Ironwood migration ƒe mɔ si viewerwo ate ŋu akpɔ
-- [Gakotokuwo](/using-zcash/wallets) — gakotokuwo ƒe directory blibo, nukpɔsafui ƒe kpekpeɖeŋu kple Ironwood ƒe readiness
-- [Gaɖoɖo History Dɔdɔdɔ Go Tso Viewing Key](/guides/viewing-key-transaction-export) — safui si woɖe va do ƒe trɔtrɔ zu txid/adzɔ/nya kpui history file blibo
+- [Payment Disclosures](/zcash-tech/payment-disclosures) — ɖase nu tɔxɛ siwo wòtia le fexexe ɖeka ŋu, gake meɖo akawnt ŋuɖoɖo le edzi o
+- [Unified Addresses](/zcash-tech/unified-addresses) — gaɖoƒe ƒe akpa si me nukpɔsafui ƒe receivers le
+- [Ironwood](/zcash-tech/ironwood) — NU6.3 ɣaɣla gaƒuƒoƒo si Orchard le migrate yiam
+- [The Turnstile](/zcash-tech/the-turnstile) — Orchard-to-Ironwood migrate mɔ si nukpɔlawo ate ŋu akpɔ
+- [Shielded Cold Signing](/zcash-tech/shielded-cold-signing) — aleke asikplɔwo dzra mɔ na ame nukpɔsafui, eye wòlé gazazãsafui la ɖe eme
+- [Wallets](/using-zcash/wallets) — gakotoku ƒe directory blibo, nukpɔsafui ƒe kpekpeɖeŋu kple Ironwood readiness
+- [Exporting Transaction History from a Viewing Key](/guides/viewing-key-transaction-export) — safui si wòɖe ɖe eme la trɔ zu txid/adzɔ/nya kpui ƒe ŋutinya faɛl blibo
 
-## Nudzɔdzɔwo
+## Dɔwɔnuwo
 
-Zã nukpɔsafuiwo le esi wòhiã ko, eye nàtia safui si le eŋutɔ me wu si ate ŋu aɖo biabia si wobia la ŋu.
+Zã nukpɔsafuiwo ne wòhiã wo ko, eye tia safui si ƒe tɔxɛ sɔ kple biabia si wòle ŋu la.
 
-- [Fexexe ƒe nyatakaka tɔxɛ ɣaɣla](/zcash-tech/payment-disclosures) - fexexe ɖeka ƒe nusiwo woatia ƒe ɖaseɖigbalɛ, ne mèna mɔ si gayi dzi o na akɔunt aɖe
-- [ZIP 326: NU6.3 ƒe Nusiwo Ana Gakotokuwo Awɔ](https://zips.z.cash/zip-0326) — ale si nukpɔsafuiwo wɔa dɔ le Orchard kple Ironwood pools dome
-- [ZIP 229: Version 6 Transaction Format](https://zips.z.cash/zip-0229) — ɖea Orchard kple Ironwood pools gɔme
-- [ZIP 310](https://zips.z.cash/zip-0310) — nukpɔsafui ƒe specification
-- [Zallet changelog](https://github.com/zcash/zallet/blob/main/CHANGELOG.md) — release kae kpe RPC method kae ɖe eme
-- [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — akɔunt kple safui ƒomevi siwo woɖe kpekpeɖeŋu na
-- [ECC, Viewing Keys ƒe Gɔmesese](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [ECC, Nyatakaka Tɔxɛ Ɣaɣla kple Viewing Keys](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [Payment disclosures](/zcash-tech/payment-disclosures) - ɖase nu tɔxɛ siwo wòtia le fexexe ɖeka ŋu, gake meɖo akawnt ŋuɖoɖo le edzi o
+- [ZIP 326: NU6.3 Consequences for Wallets](https://zips.z.cash/zip-0326) — aleke nukpɔsafuiwo wɔa dɔ le Orchard kple Ironwood gaƒuƒoƒowo me
+- [ZIP 318: Orchard to Ironwood Migration](https://zips.z.cash/zip-0318) — aleke gakotoku migratea eŋutɔ Orchard ga, kple nu si nukpɔsafui ate ŋu anya
+- [ZIP 310](https://zips.z.cash/zip-0310) — nukpɔsafui ƒe ɖoɖo
+- [Zallet changelog](https://github.com/zcash/zallet/blob/main/CHANGELOG.md) — version ka wɔ RPC mɔ ka ŋu
+- [Zkool README](https://github.com/hhanh00/zkool2/blob/main/README.md) — akawnt kple safui ƒomevi siwo wòxɔa
+- [ECC, Explaining Viewing Keys](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [ECC, Selective Disclosure and Viewing Keys](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
 - [ECC, Zcash Viewing Key Video Presentation](https://www.youtube.com/watch?v=NXjK_Ms7D5U&t=199s)

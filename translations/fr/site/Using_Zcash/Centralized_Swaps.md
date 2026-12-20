@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Site web : https://github.com/firoorg/FiroDEX-Desktop
 - Description : Application de bureau d'échanges atomiques. N'est plus maintenue : Firo a archivé le dépôt FiroDEX-Desktop, et sa dernière version est la 0.8.2-beta (février 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Site web : https://ff.io
 - Description : Exchange de cryptomonnaies instantané et entièrement automatique avec le Lightning Network.
@@ -141,3 +141,12 @@ ___
 
 - Site web : https://leodex.io/
 - Description : Échanges inter-chaînes sans compte et sans KYC. Envoyez des BTC, des ETH et bien plus depuis n'importe quel portefeuille, exchange ou stockage à froid vers une adresse de dépôt à usage unique et recevez des ZEC, sans connexion de portefeuille requise.
+
+___
+
+### GhostSwap
+
+<img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
+
+- Site web : https://ghostswap.io/zcash-exchange/
+- Description : Échangez ZEC contre plus de 1,600 jetons, notamment BTC, ETH, USDT et XMR. Aucun compte, aucune adresse e-mail ni pièce d’identité à fournir pour commencer un échange, et les jetons sont envoyés directement vers votre propre portefeuille. Un miroir onion Tor est disponible.

@@ -2,231 +2,177 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
 </a>
 
-# Vichakataji vya malipo [Payment Processors] vya Zcash
+# Zcash Payment Wachakataji
 
-Njia za kukubali ZEC kama mfanyabiashara, zikilinganishwa bega kwa bega. Kila ingizo lilichunguzwa dhidi ya tovuti na API ya mtoa huduma mwenyewe tarehe **29 Julai 2026**, isipokuwa Zcash Payment Service, iliyoongezwa tarehe **1 Novemba 2026**.
+Njia nane za kukubali ZEC kama mfanyabiashara, zikilinganishwa moja kwa moja. Kila moja ilikaguliwa kwa kutumia tovuti na API ya mtoa huduma husika tarehe **29 Julai 2026**. Usaidizi wa sarafu za faragha hubadilika mara kwa mara, kwa hiyo thibitisha kwenye tovuti ya mtoa huduma kabla ya kuiunganisha.
 
-Usaidizi wa mali za faragha [privacy assets] hubadilika mara kwa mara, kwa hiyo kila safu ina tarehe yake ya uthibitisho. Ikiwa unasoma hili miezi kadhaa baadaye, angalia tovuti ya mtoa huduma kabla ya kuunganisha huduma hiyo.
+## Uchague ipi
 
-<div class="processor-table">
+Kwa faragha na udhibiti wa hali ya juu zaidi, tumia **BTCPay Server**, **CipherPay** unayojiendeshea, au **Zcash Payment Service** ikiwa unaweza kuongeza msimbo kidogo kwenye tovuti yako. Zote tatu ni za faragha, ni programu huria, na hazihifadhi fedha zako.
 
-| Kichakataji | Uhifadhi | Ya faragha [shielded] ZEC | Kujipangisha | Ada ya mfanyabiashara | Maeneo / KYC | Imethibitishwa |
-|:--|:--|:--|:--|:--|:--|:--|
-| [CipherPay](https://www.cipherpay.app) | Isiyohifadhiwa na mtu mwingine [non-custodial] | Ndiyo, Orchard kupitia Anwani Zilizounganishwa | Ndiyo, chanzo huria | 1% kwa kila malipo, bila malipo ikiwa imepangishwa binafsi | Hakuna KYC, maeneo hayajaelezwa | 2026-07-29 |
-| [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) | Isiyohifadhiwa na mtu mwingine, ufunguo wa kutazama [view key] pekee | Ndiyo, ya faragha pekee (Sapling, Orchard, UA) | Ndiyo, chanzo huria | Hakuna, unalipa ada za mtandao pekee | Ulimwenguni kote, hakuna KYC | 2026-07-29 |
-| [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service) | Isiyohifadhiwa na mtu mwingine, ufunguo wa kutazama wa kupokea pekee | Ndiyo, ya faragha pekee (Sapling na Orchard) | Ndiyo, imepangishwa binafsi pekee, chanzo huria | Hakuna, unalipa ada za mtandao pekee | Hakuna akaunti, hakuna KYC | 2026-11-01 |
-| [ZGo](https://zgo.cash/) | Isiyohifadhiwa na mtu mwingine | Ndiyo, Sapling na Orchard | Hapana, huduma inayopangishwa | Kipindi kinacholipiwa mapema, bei haijachapishwa | Hakuna KYC iliyoelezwa, maeneo hayajaelezwa | 2026-07-29 |
-| [Flexa](https://flexa.co/) | Mteja hujihifadhi mwenyewe, mfanyabiashara hulipwa kwa fiat | Mteja hutumia mali za faragha, upande unaopokea haujaandikwa | Hapana | 1% kwa kila malipo | Marekani na nchi 37 za SEPA, ZEC katika EU haijathibitishwa | 2026-07-29 |
-| [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) | Isiyohifadhiwa na mtu mwingine kwa chaguomsingi | Hapana, anwani ya uwazi [transparent] pekee | Hapana | 0.5%, au 1% pamoja na ubadilishaji | Ulimwenguni kote isipokuwa palipokatazwa, hakuna KYC kuanza | 2026-07-29 |
-| [Plisio — malipo yamesimamishwa](https://plisio.net/) | Inayohifadhiwa na mtu mwingine [custodial], licha ya matangazo | Haijaandikwa | Hapana | 0.5% API, 1.5% white label | Hakuna KYC ili kupokea | 2026-07-29 |
-| [Binance Pay](https://pay.binance.com/en) | Inayohifadhiwa na mtu mwingine, off-chain | Hapana, amana za faragha zinakataliwa | Hapana | Pochi hadi pochi bila malipo, malipo ya utoaji 0.8% | Ina vikwazo vya kijiografia, ZEC imeondolewa kwenye orodha nchini FR, ES, IT, PL | 2026-07-29 |
+Ili kupokea malipo dukani badala ya mtandaoni, tumia **Flexa**.
 
-</div>
+Kwa lango la malipo linalopangishwa ambako malipo ya uwazi yanakubalika, tumia **NOWPayments**. **Plisio** imesimamisha malipo (tazama taarifa yenye tarehe katika maelezo yake hapa chini), kwa hiyo usiichague kwa sasa.
 
-### Maana ya safu
+Jambo moja la kukumbuka: kichakataji kinachotumia malipo ya uwazi pekee huchapisha kila kiasi cha malipo na anwani kwenye blockchain. Na kwa kichakataji chochote kisichohifadhi fedha kinachopangishwa, unakabidhi ufunguo wako wa kutazama, kwa hiyo kampuni inaweza kuona malipo yako ingawa haiwezi kuyatumia. Kujipangishia mwenyewe ndiko kunakokuwezesha kuepuka hilo.
 
-**Uhifadhi** ni kama kichakataji kinashikilia ZEC yako. Isiyohifadhiwa na mtu mwingine inamaanisha kuwa inaingia kwenye pochi [wallet] unayodhibiti.
+**ZGo onyo kuhusu huduma, 29 Julai 2026.** Backend ya ZGo katika api.zgo.cash ilirejesha HTTP 503 kwenye endpoint zote wakati ukurasa huu ulipokuwa unakaguliwa. Mradi haujaachwa na msimamizi wake alikuwa hai katika jumuiya mwezi huu, lakini thibitisha kuwa huduma inafanya kazi kabla ya kuitegemea.
 
-**ZEC ya faragha** ni kama unaweza kulipwa kwenye bwawa la faragha [shielded pool]. Uwazi pekee inamaanisha kiasi na anwani ziko wazi kwenye blockchain.
+## Linganisha machaguo
 
-**Kujihudumia** ni kama unaweza kuendesha programu mwenyewe, bila kampuni katikati.
+[[processors:W3sibmFtZSI6IkNpcGhlclBheSIsImhyZWYiOiJodHRwczovL3d3dy5jaXBoZXJwYXkuYXBwIiwiYW5jaG9yIjoiY2lwaGVycGF5Iiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsIl0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIE9yY2hhcmQgdmlhIFVuaWZpZWQgQWRkcmVzc2VzIl0sWyJTZWxmLWhvc3QiLCJZZXMsIG9wZW4gc291cmNlIl0sWyJNZXJjaGFudCBmZWUiLCIxJSBwZXIgcGF5bWVudCwgZnJlZSBpZiBzZWxmLWhvc3RlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQywgcmVnaW9ucyBub3Qgc3RhdGVkIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2NpcGhlcnBheS1tYXJrLnBuZyIsImluaXRpYWwiOiJDIn0seyJuYW1lIjoiQlRDUGF5IFNlcnZlciIsImhyZWYiOiJodHRwczovL2dpdGh1Yi5jb20vYnRjcGF5LXpjYXNoL2J0Y3BheXNlcnZlci16Y2FzaC1wbHVnaW4iLCJhbmNob3IiOiJidGNwYXktc2VydmVyIiwic3RhdHVzIjoic2hpZWxkZWQiLCJzdGF0dXNMYWJlbCI6IlNoaWVsZGVkIFpFQyIsInJvd3MiOltbIkN1c3RvZHkiLCJOb24tY3VzdG9kaWFsLCB2aWV3IGtleSBvbmx5Il0sWyJTaGllbGRlZCBaRUMiLCJZZXMsIHNoaWVsZGVkIG9ubHkgKFNhcGxpbmcsIE9yY2hhcmQsIFVBKSJdLFsiU2VsZi1ob3N0IiwiWWVzLCBvcGVuIHNvdXJjZSJdLFsiTWVyY2hhbnQgZmVlIiwiTm9uZSwgeW91IHBheSBuZXR3b3JrIGZlZXMgb25seSJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCwgbm8gS1lDIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2J0Y3BheS1tYXJrLnBuZyIsImluaXRpYWwiOiJCIn0seyJuYW1lIjoiWmNhc2ggUGF5bWVudCBTZXJ2aWNlIiwiaHJlZiI6Imh0dHBzOi8vZ2l0aHViLmNvbS9uZXJkY2FzaC96Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJhbmNob3IiOiJ6Y2FzaC1wYXltZW50LXNlcnZpY2UiLCJzdGF0dXMiOiJzaGllbGRlZCIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgWkVDIiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwsIGluY29taW5nIHZpZXcga2V5IG9ubHkiXSxbIlNoaWVsZGVkIFpFQyIsIlllcywgc2hpZWxkZWQgb25seSAoU2FwbGluZyBhbmQgT3JjaGFyZCkiXSxbIlNlbGYtaG9zdCIsIlllcywgc2VsZi1ob3N0ZWQgb25seSwgb3BlbiBzb3VyY2UiXSxbIk1lcmNoYW50IGZlZSIsIk5vbmUsIHlvdSBwYXkgbmV0d29yayBmZWVzIG9ubHkiXSxbIlJlZ2lvbnMgLyBLWUMiLCJObyBhY2NvdW50LCBubyBLWUMiXV0sInZlcmlmaWVkIjoiMjAyNi0xMS0wMSIsImxvZ28iOiIiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IlpHbyIsImhyZWYiOiJodHRwczovL3pnby5jYXNoLyIsImFuY2hvciI6InpnbyIsInN0YXR1cyI6InNoaWVsZGVkIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCBaRUMiLCJyb3dzIjpbWyJDdXN0b2R5IiwiTm9uLWN1c3RvZGlhbCJdLFsiU2hpZWxkZWQgWkVDIiwiWWVzLCBTYXBsaW5nIGFuZCBPcmNoYXJkIl0sWyJTZWxmLWhvc3QiLCJObywgaG9zdGVkIHNlcnZpY2UiXSxbIk1lcmNoYW50IGZlZSIsIlByZXBhaWQgc2Vzc2lvbiwgcHJpY2Ugbm90IHB1Ymxpc2hlZCJdLFsiUmVnaW9ucyAvIEtZQyIsIk5vIEtZQyBzdGF0ZWQsIHJlZ2lvbnMgbm90IHN0YXRlZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy96Z28tcHJwMi00OTc2NzkwMzliLndlYnAiLCJpbml0aWFsIjoiWiJ9LHsibmFtZSI6IkZsZXhhIiwiaHJlZiI6Imh0dHBzOi8vZmxleGEuY28vIiwiYW5jaG9yIjoiZmxleGEiLCJzdGF0dXMiOiJ1bmNsZWFyIiwic3RhdHVzTGFiZWwiOiJTaGllbGRlZCB1bmNsZWFyIiwicm93cyI6W1siQ3VzdG9keSIsIkN1c3RvbWVyIHNlbGYtY3VzdG9keSwgbWVyY2hhbnQgc2V0dGxlcyBpbiBmaWF0Il0sWyJTaGllbGRlZCBaRUMiLCJDdXN0b21lciBzcGVuZHMgc2hpZWxkZWQsIHJlY2VpdmluZyBzaWRlIG5vdCBkb2N1bWVudGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiMSUgcGVyIHBheW1lbnQiXSxbIlJlZ2lvbnMgLyBLWUMiLCJVUyBhbmQgMzcgU0VQQSBjb3VudHJpZXMsIFpFQyBpbiBFVSB1bmNvbmZpcm1lZCJdXSwidmVyaWZpZWQiOiIyMDI2LTA3LTI5IiwibG9nbyI6Ii9jb250ZW50LWltYWdlcy9mbGV4YS1tYXJrLnBuZyIsImluaXRpYWwiOiJGIn0seyJuYW1lIjoiTk9XUGF5bWVudHMiLCJocmVmIjoiaHR0cHM6Ly9ub3dwYXltZW50cy5pby9zdXBwb3J0ZWQtY29pbnMvemNhc2gtcGF5bWVudHMiLCJhbmNob3IiOiJub3dwYXltZW50cyIsInN0YXR1cyI6InRyYW5zcGFyZW50Iiwic3RhdHVzTGFiZWwiOiJUcmFuc3BhcmVudCBvbmx5Iiwicm93cyI6W1siQ3VzdG9keSIsIk5vbi1jdXN0b2RpYWwgYnkgZGVmYXVsdCJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHRyYW5zcGFyZW50IGFkZHJlc3Mgb25seSJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUsIG9yIDElIHdpdGggY29udmVyc2lvbiJdLFsiUmVnaW9ucyAvIEtZQyIsIkdsb2JhbCBleGNlcHQgd2hlcmUgcHJvaGliaXRlZCwgbm8gS1lDIHRvIHN0YXJ0Il1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiIiwiaW5pdGlhbCI6Ik4ifSx7Im5hbWUiOiJQbGlzaW8g4oCUIHBheW1lbnRzIHN1c3BlbmRlZCIsImhyZWYiOiJodHRwczovL3BsaXNpby5uZXQvIiwiYW5jaG9yIjoicGxpc2lvIiwic3RhdHVzIjoidW5jbGVhciIsInN0YXR1c0xhYmVsIjoiU2hpZWxkZWQgdW5jbGVhciIsInJvd3MiOltbIkN1c3RvZHkiLCJDdXN0b2RpYWwsIGRlc3BpdGUgbWFya2V0aW5nIl0sWyJTaGllbGRlZCBaRUMiLCJOb3QgZG9jdW1lbnRlZCJdLFsiU2VsZi1ob3N0IiwiTm8iXSxbIk1lcmNoYW50IGZlZSIsIjAuNSUgQVBJLCAxLjUlIHdoaXRlIGxhYmVsIl0sWyJSZWdpb25zIC8gS1lDIiwiTm8gS1lDIHRvIHJlY2VpdmUiXV0sInZlcmlmaWVkIjoiMjAyNi0wNy0yOSIsImxvZ28iOiIiLCJpbml0aWFsIjoiUCJ9LHsibmFtZSI6IkJpbmFuY2UgUGF5IiwiaHJlZiI6Imh0dHBzOi8vcGF5LmJpbmFuY2UuY29tL2VuIiwiYW5jaG9yIjoiYmluYW5jZS1wYXkiLCJzdGF0dXMiOiJ0cmFuc3BhcmVudCIsInN0YXR1c0xhYmVsIjoiVHJhbnNwYXJlbnQgb25seSIsInJvd3MiOltbIkN1c3RvZHkiLCJDdXN0b2RpYWwsIG9mZi1jaGFpbiJdLFsiU2hpZWxkZWQgWkVDIiwiTm8sIHNoaWVsZGVkIGRlcG9zaXRzIHJlamVjdGVkIl0sWyJTZWxmLWhvc3QiLCJObyJdLFsiTWVyY2hhbnQgZmVlIiwiRnJlZSB3YWxsZXQgdG8gd2FsbGV0LCAwLjglIHBheW91dHMiXSxbIlJlZ2lvbnMgLyBLWUMiLCJHZW8tcmVzdHJpY3RlZCwgWkVDIGRlbGlzdGVkIGluIEZSLCBFUywgSVQsIFBMIl1dLCJ2ZXJpZmllZCI6IjIwMjYtMDctMjkiLCJsb2dvIjoiL2NvbnRlbnQtaW1hZ2VzL2JpbmFuY2VwYXktbWFyay5wbmciLCJpbml0aWFsIjoiQiJ9XQ==]]
 
-**Ada ya mfanyabiashara** haijumuishi ada za mtandao za Zcash, ambazo mtu hulipa katika kila hali.
+### Jinsi ya kusoma kadi
 
-Ambapo mtoa huduma hajachapisha kitu, ingizo linasema “haijaelezwa” au “haijaandikwa” badala ya kukisia. Hilo si sawa na “hapana”.
+- **Uhifadhi** ni kama kichakataji kinahifadhi ZEC zako. Kutohifadhi maana yake zinatumwa kwenye pochi unayoidhibiti.
+- **ZEC ya faragha** inaonyesha kama unaweza kulipwa kupitia bwawa la faragha. Uwazi pekee maana yake kiasi na anwani huonekana hadharani kwenye blockchain.
+- **Kujipangishia mwenyewe** ni kama unaweza kuendesha programu mwenyewe, bila kampuni yoyote katikati.
+- **Ada ya mfanyabiashara** haijumuishi Zcash ada za mtandao, ambazo hulipwa na mtu katika kila hali.
 
-### Lipi uchague
+Mtoa huduma asipochapisha taarifa fulani, maelezo yanasema “haijaelezwa” au “haijaandikwa” badala ya kukisia. Hilo halimaanishi “hapana”.
 
-Kwa faragha na udhibiti wa juu zaidi, tumia **BTCPay Server**, **CipherPay** inayojihudumia, au **Zcash Payment Service** ikiwa unaweza kuongeza msimbo kidogo kwenye tovuti yako. Vyote vitatu ni vya faragha, vya chanzo huria, na havikuhifadhii fedha.
+## [CipherPay](https://www.cipherpay.app)
 
-Kwa kupokea malipo dukani badala ya mtandaoni, tumia **Flexa**.
+*Kubali Zcash kwa dakika chache, Bila kuhifadhi fedha, Bila data za mnunuzi, Bila mtu wa kati.*
 
-Kwa lango linalopangishwa ambapo malipo ya uwazi yanakubalika, tumia **NOWPayments** au **Plisio**.
+Unaipa CipherPay ufunguo wa kutazama pekee, kwa hiyo malipo huenda moja kwa moja kwenye pochi yako mwenyewe na huduma haihifadhi fedha kamwe. Inatumia anwani mpya kwa kila ankara.
 
-Tahadhari moja inayostahili kurudiwa: kichakataji cha uwazi pekee huchapisha kila kiasi cha malipo na anwani kwenye blockchain. Na kwa kichakataji chochote kinachopangishwa kisichohifadhiwa na mtu mwingine, unakabidhi ufunguo wako wa kutazama, hivyo kampuni inaweza kuona malipo yako ingawa haiwezi kuyatumia. Kujihudumia ndiyo njia pekee ya kuepuka hilo.
+Orchard pekee. Hakuna Sapling wala usaidizi wa uwazi, ingawa README ya hazina inataja Sapling.
 
-<div class="processor-note">
+Gharama ni 1% kwa kila malipo, na hakuna gharama yoyote ukiendesha huduma mwenyewe. Kila kitu ni programu huria, iwe kama programu Rust yenye SQLite au kama picha ya Docker. Hakuna KYC inayohitajika, na wanunuzi hawahitaji akaunti.
 
-**Onyo la huduma ya ZGo, 29 Julai 2026.** Mfumo wa nyuma wa ZGo katika api.zgo.cash ulirejesha HTTP 503 kwenye kila endpoint wakati ukurasa huu ulipokuwa ukichunguzwa. Mradi haujaachwa na msimamizi wake alikuwa hai katika jumuiya mwezi huu, lakini thibitisha kuwa huduma inaendeshwa kabla ya kuitegemea.
+Miunganisho inajumuisha Shopify, WooCommerce, REST API, ukurasa wa kulipia unaopangishwa, viungo vya malipo na QR ya kulipia ana kwa ana.
 
-</div>
+Mambo mawili ya kuzingatia. Ilizinduliwa Februari 2026 na haina ukaguzi wa usalama uliochapishwa. Na kwa kiwango kinachopangishwa, mwendeshaji huhifadhi ufunguo wako wa kutazama, kwa hiyo anaweza kuona malipo yako. Kujipangishia mwenyewe huondoa hilo. Malipo ya faragha pia hayawezi kubatilishwa, kwa hiyo ili kurejesha fedha mnunuzi anahitaji kukupa anwani.
 
----
+**Ilithibitishwa mara ya mwisho:** 2026-07-29
 
-## [CipherPay](https://www.cipherpay.app) <img src="/content-images/cipherpay-mark.png" alt="Nembo ya CipherPay" class="processor-logo" />
-- **Aina ya Usaidizi**: Ya faragha (Orchard, kupitia Anwani Zilizounganishwa)
-- **Maelezo**: Kubali Zcash kwa dakika chache, isiyohifadhiwa na mtu mwingine, bila data ya mnunuzi, bila mpatanishi.
-- **URL**: [CipherPay](https://www.cipherpay.app)
-<img src="/content-images/cipherpay-mark.png" alt="Nembo ya CipherPay" width="200" hidden />
+## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
 
-Unaipa CipherPay ufunguo wa kutazama pekee, hivyo malipo huenda moja kwa moja kwenye pochi yako mwenyewe na haihifadhi kamwe fedha. Hutumia anwani mpya kwa kila ankara.
+*BTCPay Server ni kichakataji cha malipo ya sarafu za kidijitali, cha programu huria na unachojiendeshea.*
 
-Orchard pekee. Hakuna usaidizi wa Sapling au wa uwazi, ingawa README ya hifadhi inataja Sapling.
+Chaguo bora zaidi kwa upande wa udhibiti wa fedha. Backend ya pochi yake ni ya kutazama pekee na haihifadhi seed wala ufunguo wa siri, kwa hiyo hata seva ikivamiwa, fedha zako haziwezi kutumika.
 
-Inagharimu 1% kwa kila malipo, na hakuna chochote kabisa ukiendesha mwenyewe. Kila kitu ni chanzo huria, kama binary ya Rust yenye SQLite au kama picha ya Docker. Hakuna KYC, na wanunuzi hawahitaji akaunti.
+Ni ya faragha pekee, ikijumuisha Sapling, Orchard na Anwani za Muungano. Hakuna mbadala wa uwazi, kwa hiyo usipange kutumia huo.
 
-Miunganisho inajumuisha Shopify, WooCommerce, REST API, checkout inayopangishwa, viungo vya malipo, na QR ya ana kwa ana.
+Ili kuisakinisha unahitaji fork ya Docker ya btcpay-zcash kwenye tawi la feat/zec, pamoja na ufunguo wa kutazama uliotolewa kutoka kwenye pochi kama Zkool au Zingo. Kwa chaguo-msingi, huwasiliana na lightwalletd ya mbali, au unaweza kuendesha Zebra na lightwalletd mwenyewe.
 
-Mambo mawili ya kutathmini. Ilizinduliwa Februari 2026 na haina ukaguzi wa usalama uliochapishwa. Na katika kiwango kinachopangishwa, mwendeshaji anashikilia ufunguo wako wa kutazama, hivyo anaweza kuona malipo yako. Kujihudumia huondoa hilo. Malipo ya faragha pia ni ya mwisho, hivyo kurejesha fedha kunahitaji mnunuzi akupe anwani.
+Kizuizi kimoja cha kujua: programu-jalizi hutumia pochi moja ya Zcash kwa maduka yote kwenye tukio moja, kwa hiyo usiiendeshe kwenye seva inayotumiwa na watu wengine. Pochi za kila duka zinafanyiwa kazi.
 
-**Ilithibitishwa mwisho:** 2026-07-29
+Programu yenyewe haina ada. Unalipa Zcash ada za mtandao na gharama zozote za upangishaji.
 
----
-
-## [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin) <img src="/content-images/btcpay-mark.png" alt="Nembo ya BTCPay Server" class="processor-logo" />
-- **Aina ya Usaidizi**: Ya faragha pekee (Sapling, Orchard, Anwani Iliyounganishwa)
-- **Maelezo**: BTCPay Server ni kichakataji cha malipo ya sarafu-fiche chenye chanzo huria, kinachojihudumia.
-- **URL**: [BTCPay Server](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin)
-<img src="/content-images/btcpay-mark.png" alt="Nembo ya BTCPay Server" width="200" hidden />
-
-Chaguo imara zaidi kuhusu uhifadhi. Mfumo wake wa nyuma wa pochi ni wa kutazama pekee na haushikilii seed wala ufunguo wa siri, hivyo hata seva iliyoathiriwa haiwezi kutumia fedha zako.
-
-Ya faragha pekee, ikijumuisha Sapling, Orchard na Anwani Zilizounganishwa. Hakuna mbadala wa uwazi, kwa hiyo usipange ukitegemea huo.
-
-Ili kuisakinisha unahitaji fork ya Docker ya btcpay-zcash kwenye tawi la feat/zec, pamoja na ufunguo wa kutazama uliosafirishwa kutoka pochi kama Zkool au Zingo. Kwa chaguomsingi huwasiliana na lightwalletd ya mbali, au unaweza kuendesha Zebra na lightwalletd mwenyewe.
-
-Kizuizi kimoja cha kujua: programu-jalizi hutumia pochi moja ya Zcash kwa kila duka kwenye instance, kwa hiyo usiiendeshe kwenye seva inayoshirikiwa. Pochi za kila duka zinafanyiwa kazi.
-
-Hakuna ada kwa programu yenyewe. Unalipa ada za mtandao za Zcash na gharama zozote za upangishaji wako.
-
-**Ilithibitishwa mwisho:** 2026-07-29
-
----
+**Ilithibitishwa mara ya mwisho:** 2026-07-29
 
 ## [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
-- **Aina ya Usaidizi**: Ya faragha pekee [Shielded] (Sapling na Orchard)
-- **Maelezo**: Kichakataji cha malipo cha Zcash kisicholipishwa, kinachojipangisha, kwa wafanyabiashara mtandaoni, kinachoendeshwa kama kontena la Docker au kupachikwa kama crate ya Rust.
-- **URL**: [Zcash Payment Service](https://github.com/nerdcash/zcash-payment-service)
 
-Kichakataji cha malipo (processor) cha bure, chenye chanzo huria (open-source) (MIT), kilichojengwa na Andrew Arnott, ambaye tayari hukitumia kwa malipo (payments) halisi katika programu yake mwenyewe.
+*Kichakataji cha Zcash payment cha bure na unachojiendeshea kwa wafanyabiashara wa mtandaoni, kinachoendeshwa kama kontena la Docker au kuingizwa kama crate ya Rust.*
 
-Huhifadhi Incoming Viewing Key (UIVK) pekee. Inaweza kuona malipo [payments] yanapowasili lakini haiwezi kuyatumia, hivyo hata seva iliyodukuliwa haiwezi kuhamisha fedha zako. Ufunguo unabaki kwenye seva yako mwenyewe, hivyo hakuna kampuni inayoona malipo yako pia.
+Kichakataji cha bure na cha programu huria (MIT) kilichoundwa na Andrew Arnott, ambaye tayari anakitumia kwa malipo halisi kwenye programu yake mwenyewe.
 
-Kila hatua ya kulipia hupata anwani mpya iliyounganishwa [unified address] yenye vipokezi vya Sapling na Orchard na isiyo na kipokezi cha uwazi. Malipo huenda moja kwa moja kwenye pochi [wallet] yako mwenyewe.
+Huhifadhi ufunguo wa kutazama wa mapokezi pekee (UIVK). Kinaweza kuona malipo yanapowasili lakini hakiwezi kuyatumia, kwa hiyo hata seva ikivamiwa haiwezi kuhamisha fedha zako. Ufunguo unabaki kwenye seva yako mwenyewe, kwa hiyo hakuna kampuni inayoweza kuona malipo yako pia.
 
-Hakuna ada [fee], akaunti [account] wala kipimo cha matumizi [usage meter]. Unalipa ada za mtandao za Zcash na gharama yako ya upangishaji.
+Kila malipo hupata anwani mpya ya muungano yenye wapokeaji wa Sapling na Orchard, bila anwani ya uwazi. Malipo huenda moja kwa moja kwenye pochi yako mwenyewe.
 
-Inapangishwa na mtumiaji mwenyewe [self-hosted] pekee: kontena moja la Docker, au crate ya Rust ndani ya programu unayoendesha tayari. Inasoma mnyororo [chain] kutoka kwa seva ya lightwalletd unayochagua, kwa hiyo huhitaji full node.
+Hakuna ada, hakuna akaunti na hakuna kipimo cha matumizi. Unalipa Zcash ada za mtandao na gharama za upangishaji.
 
-Usanidi wake unahitaji msimbo wa programu, si programu-jalizi [plugin]. Tovuti yako huomba anwani ya malipo [payment address] na msimbo wa QR wakati wa kukamilisha ununuzi, na huduma huijulisha tovuti yako pesa zinapowasili kupitia webhook zilizotiwa saini. Kuna mteja wa npm kwa backend za JavaScript na TypeScript, pamoja na duka la majaribio la [demo store](https://github.com/nerdcash/zcash-payment-demo-store) lenye chanzo huria la kunakili. Hakuna programu-jalizi ya Shopify au WooCommerce, kwa hivyo unahitaji udhibiti wa msimbo wa tovuti yako, au msanidi programu [developer] anayeudhibiti.
+Ni ya kujipangishia mwenyewe pekee: kontena moja la Docker, au crate ya Rust ndani ya programu ambayo tayari unaendesha. Husoma mnyororo kutoka kwenye seva ya lightwalletd unayochagua, kwa hiyo huhitaji full node.
 
-Mambo ya kuzingatia. Ni mpya: hazina ilianzishwa Juni 2026, mteja wa npm uko katika toleo 0.1, bado hakuna matoleo yaliyowekwa lebo, na hakuna ukaguzi wa usalama uliochapishwa. API yake haina mfumo wake wa kuingia, kwa hivyo iache kwenye mtandao wa faragha na usiiweke wazi kamwe kwenye intaneti. Na kama ilivyo kwa malipo yoyote ya faragha [shielded payment], marejesho ya fedha yanahitaji mnunuzi akupe anwani.
+Kuisanidi kunahitaji msimbo, si programu-jalizi. Wakati wa kulipa, tovuti yako huomba anwani ya malipo na msimbo wa QR kutoka kwenye huduma, kisha huduma huijulisha tovuti yako pesa zinapowasili kupitia webhook zilizotiwa saini. Kuna kiteja cha npm kwa backend za JavaScript na TypeScript, na [duka la majaribio](https://github.com/nerdcash/zcash-payment-demo-store) la programu huria ambalo unaweza kunakili. Hakuna programu-jalizi ya Shopify wala ya WooCommerce, kwa hiyo unahitaji kudhibiti msimbo wa tovuti yako au kuwa na msanidi programu anayeudhibiti.
 
-**Mara ya mwisho ilithibitishwa:** 2026-11-01
+Mambo ya kuzingatia. Ni mpya: hazina ilianzishwa Juni 2026, kiteja cha npm kiko kwenye toleo la 0.1, bado hakuna matoleo yaliyopewa lebo, na hakuna ukaguzi wa usalama uliochapishwa. API yake haina mfumo wake wa kuingia, kwa hiyo iweke kwenye mtandao wa faragha na usiiweke wazi kwenye intaneti kamwe. Na kama ilivyo kwa malipo yoyote ya faragha, ili kurejesha fedha mnunuzi anahitaji kukupa anwani.
 
----
+**Ilithibitishwa mara ya mwisho:** 2026-11-01
 
-## [ZGo](https://zgo.cash/) <img src="/content-images/zgo-prp2-497679039b.webp" alt="Nembo ya ZGo" class="processor-logo" />
-- **Aina ya Usaidizi**: Ya faragha (Sapling na Orchard)
-- **Maelezo**: ZGo ni jukwaa la malipo ya kielektroniki linalokwenda moja kwa moja kutoka kwa mteja wako hadi kwako, bila wahusika wa tatu.
-- **URL**: [ZGo](https://zgo.cash/)
-<img src="/content-images/zgo-prp2-497679039b.webp" alt="Nembo ya ZGo" width="200" hidden />
+## [ZGo](https://zgo.cash/)
 
-Mashine ya malipo unayoendesha kwenye kivinjari, hivyo kompyuta mpakato, tableti au simu huwa checkout. Pia kuna programu-jalizi ya WooCommerce na REST API. Ilijengwa na Vergara Technologies na kufadhiliwa na Zcash Community Grants, ikijumuisha kuhama kutoka zcashd hadi Zebra.
+*ZGo ni mfumo wa malipo ya kielektroniki unaotuma malipo moja kwa moja kutoka kwa mteja wako hadi kwako, bila kuhusisha wahusika wengine.*
+
+Ni mashine ya malipo unayoendesha kwenye kivinjari, kwa hiyo kompyuta mpakato, kompyuta kibao au simu inakuwa sehemu ya malipo. Pia kuna programu-jalizi ya WooCommerce na REST API. Iliundwa na Vergara Technologies na kufadhiliwa na Zcash Community Grants, ikijumuisha uhamishaji kutoka zcashd hadi Zebra.
 
 Fedha huenda moja kwa moja kutoka kwa mteja hadi kwenye pochi yako, bila mtu katikati.
 
-Ya faragha, ikijumuisha Sapling na Orchard kupitia Anwani Zilizounganishwa, na inafuata ZIP 321. Hakuna chanzo cha sasa kinachosema inashughulikia anwani za uwazi, kwa hiyo ukurasa huu hausisitizi tena kwamba inafanya hivyo.
+Ni ya faragha, ikijumuisha Sapling na Orchard kupitia Anwani za Muungano, na inafuata ZIP 321. Hakuna chanzo cha sasa kinachosema kuwa hushughulikia anwani za uwazi, kwa hiyo ukurasa huu haudai tena hivyo.
 
-Huwezi kwa hakika kujiendeshea mwenyewe. ZGo huendesha miundombinu ya Zcash kwa ajili yako na haichapishi mwongozo wa usambazaji. Chanzo kiko wazi kwenye seva ya Git ya msimamizi mwenyewe, ingawa nakala ya GitLab ambayo watu hupata kwa kawaida ni kioo cha zamani cha 2022.
+Huwezi kujiendeshea mwenyewe kwa maana halisi. ZGo huendesha miundombinu ya Zcash kwa niaba yako na haijachapisha mwongozo wa usambazaji. Msimbo uko wazi kwenye seva ya Git ya msimamizi, ingawa nakala ya GitLab ambayo kwa kawaida watu huipata ni nakala ya zamani ya 2022.
 
-Pia si bure. ZGo huuza vipindi vinavyolipiwa mapema na huhitaji kipindi cha Pro kwa WooCommerce, lakini ukurasa wa bei haupatikani kwa sasa, kwa hiyo hakuna kiasi kinachonukuliwa hapa.
+Pia si bure. ZGo huuza vipindi vya kulipia mapema na inahitaji kipindi cha Pro kwa WooCommerce, lakini ukurasa wa bei haufikiki kwa sasa, kwa hiyo hakuna bei iliyotajwa hapa.
 
-**Ilithibitishwa mwisho:** 2026-07-29
+**Ilithibitishwa mara ya mwisho:** 2026-07-29
 
----
+## [Flexa](https://flexa.co/)
 
-## [Flexa](https://flexa.co/) <img src="/content-images/flexa-mark.png" alt="Nembo ya Flexa" class="processor-logo" />
-- **Aina ya Usaidizi**: Mteja hutumia mali za faragha, upande unaopokea haujaandikwa
-- **Maelezo**: Flexa ni mtandao wa malipo unaowaruhusu wateja kutumia mali za kidijitali, ikijumuisha Zcash, katika maeneo ya rejareja kutoka pochi ya kujihifadhi mwenyewe.
-- **URL**: [Flexa](https://flexa.co/)
-<img src="/content-images/flexa-mark.png" alt="Nembo ya Flexa" width="200" hidden />
+*Flexa ni mtandao wa malipo unaowaruhusu wateja kutumia mali za kidijitali, ikijumuisha Zcash, katika maduka ya rejareja kwa kutumia pochi inayojihifadhi.*
 
-Flexa si lango la checkout, kwa hiyo si mbadala wa nyingine zilizo hapa. Mteja hufungua pochi iliyowezeshwa na Flexa kama Zodl, huonyesha msimbo wa matumizi ya mara moja, na duka huuchanganua. Hakuna ankara ya ZEC wala programu-jalizi ya e-commerce.
+Flexa si lango la malipo, kwa hiyo si mbadala wa huduma nyingine zilizo hapa. Mteja hufungua pochi inayotumia Flexa kama vile Zodl, huonyesha msimbo wa matumizi ya mara moja, kisha duka huuchanganua. Hakuna ankara ya ZEC wala programu-jalizi ya biashara ya mtandaoni.
 
-Mteja huweka sarafu zake mwenyewe hadi wakati wa kulipa. Wewe kama mfanyabiashara hupokei kamwe ZEC. Flexa hulipa nawe kwa sarafu unayochagua, hivyo upande wa crypto hushughulikiwa nao.
+Mteja hubaki na sarafu zake mwenyewe hadi wakati wa kulipa. Wewe kama mfanyabiashara hupokei kamwe ZEC. Flexa hulipa kwako kwa sarafu unayochagua, kwa hiyo wao hushughulikia upande wa sarafu za kidijitali.
 
-Tangazo la Flexa lenyewe linaeleza muunganisho wa Zcash kama kulipa kwa ZEC ya faragha. Aina ya anwani ambayo Flexa hupokea haijachapishwa popote.
+Tangazo lenyewe la Flexa linaeleza muunganisho wa Zcash kuwa unaruhusu malipo kwa ZEC za faragha. Aina ya anwani ambayo Flexa hupokea malipo kupitia kwake haijachapishwa popote.
 
 Ada ni 1% kwa kila malipo, huku ubadilishaji na uhifadhi vikijumuishwa bila gharama ya ziada.
 
-Hufanya kazi Marekani na, tangu Julai 2026, katika nchi na maeneo 37 ya SEPA. Ikiwa ZEC hasa inaweza kutumika Ulaya haijaelezwa.
+Inafanya kazi nchini Marekani na, tangu Julai 2026, katika nchi na maeneo 37 ya SEPA. Haijaelezwa kama ZEC hasa inaweza kutumika kulipia bidhaa Ulaya.
 
-**Ilithibitishwa mwisho:** 2026-07-29
+**Ilithibitishwa mara ya mwisho:** 2026-07-29
 
----
+## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
 
-## [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments) <img src="/content-images/nowpayments-wordmark.png" alt="Nembo ya NOWPayments" class="processor-logo processor-logo-wide" />
-- **Aina ya Usaidizi**: Uwazi pekee
-- **Maelezo**: NOWPayments ni lango la malipo ya crypto linalowawezesha wafanyabiashara kukubali malipo na michango ya Zcash kwa urahisi.
-- **URL**: [NOWPayments](https://nowpayments.io/supported-coins/zcash-payments)
-<img src="/content-images/nowpayments-wordmark.png" alt="Nembo ya NOWPayments" width="200" hidden />
+*NOWPayments ni lango la malipo ya sarafu za kidijitali linalowawezesha wafanyabiashara kukubali Zcash payments na michango kwa urahisi.*
 
-Hakuna usaidizi wa faragha. Nyaraka zao zinakuambia uweke anwani ya uwazi kwa Zcash, na ZEC ndiyo sarafu pekee wanayoitenga kwa namna hiyo. Kila malipo unayopokea yako wazi kwenye blockchain.
+Hakuna usaidizi wa malipo ya faragha. Nyaraka zao zinakuagiza kuweka anwani ya uwazi kwa Zcash, na ZEC ndiyo sarafu pekee wanayoitaja mahsusi kwa njia hiyo. Kila malipo unayopokea huonekana hadharani kwenye blockchain.
 
-Isiyohifadhiwa na mtu mwingine kwa chaguomsingi. Maswali yao yanayoulizwa mara kwa mara yanasema hawahifadhi fedha na kamwe hawashikilii funguo za faragha. Kuna salio la hiari linalohifadhiwa, kwa hiyo angalia mipangilio ya akaunti yako ikiwa unahitaji kuwa na uhakika.
+Kwa chaguo-msingi, haihifadhi fedha. Maswali na majibu yao yanasema kuwa hawahifadhi fedha na hawamiliki kamwe funguo za faragha. Kuna salio la hiari linalohifadhiwa, kwa hiyo kagua mipangilio ya akaunti yako ikiwa unahitaji kuhakikisha.
 
-Ada ni 0.5% kwa malipo ya moja kwa moja, au 1% kwa malipo ya sarafu nyingi, kiwango kisichobadilika, au malipo ya “ada hulipwa na mtumiaji”, pamoja na ada za mtandao juu yake.
+Ada ni 0.5% kwa malipo ya moja kwa moja, au 1% kwa malipo ya sarafu nyingi, kiwango kisichobadilika au “ada inayolipwa na mtumiaji”, pamoja na ada za mtandao.
 
-Inapatikana ulimwenguni kote isipokuwa pale sheria inapokataza. Huhitaji KYC kuanza kukubali crypto, ila tu kutoa fiat.
+Inapatikana duniani kote isipokuwa pale ambapo sheria inakataza. Huhitaji KYC ili kuanza kupokea sarafu za kidijitali; KYC inahitajika tu ili kutoa fedha za kawaida.
 
-**Ilithibitishwa mwisho:** 2026-07-29
+**Ilithibitishwa mara ya mwisho:** 2026-07-29
 
----
+## [Plisio](https://plisio.net/)
 
-## [Plisio](https://plisio.net/) <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
+*Plisio ni lango la malipo ya sarafu za kidijitali ambalo limeorodhesha usaidizi wa Zcash. Uchakataji wa malipo umesimamishwa kwa sasa; tazama taarifa yenye tarehe hapo juu.*
 
-> **Malipo yamesitishwa — yamekaguliwa 12 Novemba 2026.** [Ukurasa mkuu](https://plisio.net/) wa Plisio unasema kuwa malipo yanayoingia na yanayotoka [incoming and outgoing payments] yamesitishwa kwa muda huku kazi za kurejesha huduma zikiendelea. Wasiliana na mtoa huduma kabla ya kutuma fedha. Ukurasa wake mahususi wa Zcash kwa sasa unarudisha 404; hili halithibitishi kuwa ZEC imeondolewa kwenye orodha. Maelezo ya ada [fee], uhifadhi [custody] na usaidizi wa anwani hapa chini yalikaguliwa mwisho tarehe 29 Julai 2026 na hayajathibitishwa tena.
+> **Malipo yamesimamishwa — ilikaguliwa 12 Novemba 2026.** Plisio's [ukurasa wa mwanzo](https://plisio.net/) unasema kuwa malipo yanayoingia na kutoka yamesimamishwa kwa muda wakati kazi ya kurejesha huduma ikiendelea. Wasiliana na mtoa huduma kabla ya kutuma fedha. Ukurasa wake mahususi wa Zcash kwa sasa unarejesha 404; hilo halithibitishi kuwa ZEC imeondolewa kwenye orodha. Maelezo ya ada, uhifadhi na usaidizi wa anwani hapa chini yalikaguliwa mara ya mwisho tarehe 29 Julai 2026 na hayajathibitishwa tena.
 
-- **Aina ya Usaidizi**: Uwazi (haijaandikwa)
-- **Maelezo**: Plisio ni lango la malipo [payment] la sarafu za kidijitali ambalo limeorodhesha usaidizi wa Zcash. Uchakataji wa malipo umesimamishwa kwa sasa; tazama taarifa yenye tarehe hapo juu.
-- **URL**: [Plisio](https://plisio.net/)
-<img src="/content-images/plisio-wordmark.png" alt="Plisio nembo" width="200" hidden />
+Ichukulie kuwa inahifadhi fedha. Matangazo ya Plisio huiita huduma isiyohifadhi fedha, lakini kurasa zake za usaidizi zinaeleza salio linalohifadhiwa kwenye mfumo, hifadhi ya cold storage na utaratibu wa kutoa fedha. Dai la kutohifadhi fedha halikuweza kuthibitishwa.
 
-Ichukulie kama inayohifadhiwa na mtu mwingine. Matangazo ya Plisio huiita isiyohifadhiwa na mtu mwingine, lakini kurasa zake za usaidizi zinaeleza salio linaloshikiliwa kwenye jukwaa, cold storage na mchakato wa kutoa fedha. Dai la kutohifadhiwa na mtu mwingine halikuweza kuthibitishwa.
+Plisio haisemi kamwe ni aina zipi za anwani za Zcash inazotumia, kwa hiyo chukulia kuwa ni za uwazi hadi mtu athibitishe vinginevyo.
 
-Plisio haisemi kamwe aina za anwani za Zcash inazotumia, kwa hiyo dhania uwazi hadi mtu athibitishe vinginevyo.
+Pochi ni bure, lango la malipo na API hugharimu 0.5%, na White Label hugharimu 1.5%. White Label ni huduma yao inayopangishwa na kupewa chapa nyingine, si huduma ya kujipangishia mwenyewe.
 
-Pochi ni bure, lango na API hugharimu 0.5%, na White Label ni 1.5%. White Label ni kubadilisha chapa kwa huduma yao inayopangishwa, si kujihudumia.
+Huhitaji KYC ili kupokea malipo, na hakuna orodha iliyochapishwa ya nchi zilizozuiwa.
 
-Huhitaji KYC kupokea malipo, na hakuna orodha ya nchi zilizozuiwa iliyochapishwa.
+**Ilithibitishwa mara ya mwisho:** 2026-07-29
 
-**Ilithibitishwa mwisho:** 2026-07-29
+## [Binance Pay](https://pay.binance.com/en)
 
----
+*Binance Pay ni mfumo wa malipo ya sarafu za kidijitali unaotumia Zcash payments.*
 
-## [Binance Pay](https://pay.binance.com/en) <img src="/content-images/binancepay-mark.png" alt="Nembo ya Binance Pay" class="processor-logo" />
-- **Aina ya Usaidizi**: Uwazi pekee, amana za faragha zinakataliwa
-- **Maelezo**: Binance Pay ni jukwaa la malipo ya sarafu-fiche linalounga mkono malipo ya Zcash.
-- **URL**: [Binance Pay](https://pay.binance.com/en)
-<img src="/content-images/binancepay-mark.png" alt="Nembo ya Binance Pay" width="200" hidden />
+Binance hukataa ZEC zinazotumwa kutoka kwenye anwani za faragha. Kukataa huko ndiko kulikosababisha kuundwa kwa anwani za TEX.
 
-Binance hukataa ZEC inayotumwa kutoka anwani za faragha. Kukataliwa huko ndiko sababu anwani za TEX ziliundwa.
+Huduma huhifadhi fedha kikamilifu. Malipo huhamishwa off-chain kati ya pochi za Binance Pay, na unahitaji akaunti ya Binance iliyothibitishwa.
 
-Inahifadhiwa na mtu mwingine kikamilifu. Malipo husogea off-chain kati ya pochi za Binance Pay, na unahitaji akaunti ya Binance iliyothibitishwa.
+Uhamisho kutoka pochi moja hadi nyingine ni bure, malipo kwa mfanyabiashara hugharimu 0.8% hadi kiwango cha juu cha 5 USD, na wafanyabiashara wa Mini Program hulipa 1%.
 
-Uhamisho wa pochi hadi pochi hauna malipo, malipo ya utoaji kwa wafanyabiashara hugharimu 0.8% yenye ukomo wa USD 5, na wafanyabiashara wa Mini Program hulipa 1%.
+Kagua upatikanaji katika eneo lako kabla ya kuitegemea. Binance Pay haipatikani katika baadhi ya nchi na sekta, ZEC imeondolewa kwa watumiaji nchini Ufaransa, Hispania, Italia na Poland tangu 2023, na huduma katika EEA imeathiriwa chini ya MiCA.
 
-Angalia upatikanaji ulipo kabla ya kuitegemea. Binance Pay haitolewi katika baadhi ya nchi na sekta, ZEC imeondolewa kwenye orodha kwa watumiaji nchini Ufaransa, Hispania, Italia na Poland tangu 2023, na huduma katika EEA imevurugika chini ya MiCA.
+**Ilithibitishwa mara ya mwisho:** 2026-07-29
 
-**Ilithibitishwa mwisho:** 2026-07-29
+## Haikubali tena ZEC
 
----
+Zote mbili ziliwahi kuorodheshwa hapa. Orodha hai ya sarafu za kila mtoa huduma ilikaguliwa tarehe 29 Julai 2026, na Zcash haipo tena kwa wote wawili.
 
-### Hazikubali tena ZEC
+**CoinPayments** haijaorodhesha ZEC kwenye orodha yake ya sarafu za v2, orodha yake ya zamani au API yake ya sarafu za sasa, na makala yake ya Zcash sasa inaelekeza kwenye ukurasa wa mwanzo.
 
-Zote hizi mbili ziliorodheshwa hapa awali. Orodha ya sarafu hai ya kila mtoa huduma ilichunguzwa tarehe 29 Julai 2026 na Zcash haipo tena kwa zote mbili.
+**CoinGate** haijaorodhesha ZEC kwenye ukurasa wake wa sarafu zinazotumika wala kwenye API yake ya umma. Hakuna tangazo la kuondolewa lililotolewa, kwa hiyo sababu na tarehe hazijulikani.
 
-**CoinPayments** haijaorodhesha ZEC katika orodha yake ya sarafu ya v2, orodha yake ya zamani, wala API yake ya sarafu hai, na makala yake ya Zcash sasa inaelekeza kwenye ukurasa mkuu.
+Ikiwa mojawapo itaanza kukubali Zcash tena, iongeze tena ikiwa na tarehe mpya ya uthibitishaji.
 
-**CoinGate** haijaorodhesha ZEC kwenye ukurasa wake wa sarafu zinazoungwa mkono wala katika API yake ya umma. Hakuna kuondolewa kwenye orodha kulikotangazwa, kwa hiyo sababu na tarehe havijulikani.
+## Kudumisha usahihi wa ukurasa huu
 
-Ikiwa mojawapo itarudisha Zcash, iongeze tena kwa tarehe mpya ya uthibitisho.
+Usaidizi wa sarafu za faragha hubadilika, kwa hiyo usahihi wa ukurasa huu hutegemea ukaguzi wake wa mwisho. Unapoukagua:
 
-### Kuweka ukurasa huu sahihi
-
-Usaidizi wa sarafu za faragha hubadilika, kwa hiyo ukurasa huu ni mzuri kadiri ya ukaguzi wake wa mwisho. Unapouhakiki:
-
-1. Angalia orodha ya sarafu au API ya mtoa huduma mwenyewe. Orodha za wahusika wengine zilikuwa zimepitwa na wakati kwa vichakataji vyote viwili vilivyoondolewa hapo juu.
-2. Angalia aina za anwani za Zcash zinazoungwa mkono. “Inaauni Zcash” kwa kawaida humaanisha anwani za uwazi pekee.
-3. Sasisha tarehe ya uthibitisho katika jedwali na katika sehemu ya mtoa huduma huyo.
+1. Kagua orodha ya sarafu au API ya mtoa huduma mwenyewe. Orodha za wahusika wengine zilikuwa zimepitwa na wakati kwa wachakataji wote wawili walioondolewa hapo juu.
+2. Kagua ni aina zipi za anwani za Zcash zinazotumika. “Inatumia Zcash” kwa kawaida humaanisha anwani za uwazi pekee.
+3. Sasisha tarehe ya uthibitishaji kwenye jedwali na katika sehemu ya mtoa huduma husika.

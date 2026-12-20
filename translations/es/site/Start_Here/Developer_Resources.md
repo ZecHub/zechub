@@ -90,6 +90,8 @@ Si eres nuevo en las blockchains en general, [Dominar Bitcoin](https://github.co
 
 [Arti](https://docs.rs/arti/latest/arti/) es la implementación de Rust de Tor, utilizada por zcash_client_backend para enrutar el tráfico de la billetera. [Tailscale](https://github.com/tailscale/tailscale) se menciona para conectarse a un nodo que ejecutes tú mismo. [warp2](https://github.com/hhanh00/warp2) es una implementación de sincronización rápida de Hanh, aunque no se ha actualizado desde 2023.
 
+Si desarrollas con un agente de programación de IA, [Zcash Habilidades para agentes](/guides/zcash-agent-skills) abarca las Zcash Labs' zcash-skills: notas sobre la pila actual (Zakura, Ironwood, clientes ligeros, zcash.js) que el agente lee antes de escribir código. Comprueba sus fechas verificadas con las páginas de actualización de red.
+
 ## Comunidad y eventos
 
 El [Zcash R&D Discord](https://discord.gg/6AK7keWFaK) es donde se discuten el desarrollo del protocolo y de billeteras, y el [ZcashForo comunitario](https://forum.zcashcommunity.com/) alberga propuestas más extensas e hilos de soporte.

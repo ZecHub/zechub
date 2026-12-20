@@ -2,90 +2,183 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Ame kae ate ŋu akpɔ wò Zcash Fexexe?
+# Ame kae ate ŋu akpɔ wò Zcash Payment?
 
-## TL;DR
+## Nu ɖeka si wòle be nàse ŋgɔ
 
-- Zcash na wò **gaɖoƒe ƒe dzesi ƒomevi eve**: nuwo ƒe ʋuʋuɖi [transparent] (`t`) kple ɣaɣla [shielded] (`z` alo `u`).
-- Nu si amewo kpɔ le dodoa me la ɖe gaɖoƒe ƒomevi siwo dome wò fexexe lia la ŋu.
-- ɣaɣla yi ɣaɣla fexexe koe ɣla dɔlila, xɔla, kple ga ƒe home.
-- Ɣaɣla gaɖoƒe ƒe dzesi menye safui ɖeka ko o. Eya nye safuiwo ƒe ƒuƒoƒo sue, eye nàte ŋu na ame aɖe nukpɔm ko ƒe mɔ ne nèle gazã ƒe ŋusẽ nam o.
-- Ne nèma nukpɔsafui na ame aɖe vɔ la, mègale ŋu ate ŋu xɔe megbe o.
+Le gaɖoɖowo ƒe ɖoɖonu (blockchain) 대부분 la, mekpɔ mɔ aɖeke be nàtia o. Nu sia nu si wòɖo la le dutoƒo, tegbee, na ame sia ame si le ŋku dem.
 
----
+Zcash na wò mɔ aɖe si nàtia. Wòatia mɔ sia zi eve: **zi ɖeka ne wòtia gaɖoƒe si dzi nàɖo, eye zi evelia ne wòɖo ta be ame kae nàna nukpɔsafui be wòakpɔ wò ŋgɔgbe ƒe gaɖoɖowo.**
 
-## Nu ɖeka si wòse egɔme gbã
-
-Le gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu geɖewo dzi la, tiaɖe mele o. Nu sia nu si nèdo ɖa la nye dukɔme nu tegbee, tegbee na ame sia ame si le kpɔm.
-
-Zcash na wò tiaɖe le ema teƒe. Wòwɔ tiaɖe sia zi eve: **zi ɖeka ne nètia gaɖoƒe ƒe dzesi si nàdo ɖa na, eye zi ɖeka ne nèɖo ta ame kae anɔ safui si ate ŋu axle wò ɖeɖeƒome.**
-
-Nɔnɔmetata si le ete la ƒo nu tso evea siaa ŋu.
+Nɔnɔmetata si le anyi la ɖe mɔ evea siawo katã fia.
 
 ![Zcash key types and what a block explorer can see for each of the four transaction paths](/content-images/who-can-see-your-zcash-payment-04d41ac960.webp)
 
 ---
 
-## Tiaɖe gbã: gaɖoƒe ƒe dzesi ka
+## Mɔtiatia ɖeka: gaɖoƒe kae
 
-Zcash fexexe sia fexexe lia le gaɖoƒe ƒe dzesi eve dome, eye ɖeka sia ɖeka ate ŋu anye nuwo ƒe ʋuʋuɖi alo ɣaɣla. Esia nana mɔ ene, eye ɖeka sia ɖeka ɖe nyatakaka ƒe akpa vovovo fia.
+Zcash payment siawo katã le tsitre ɖe gaɖoƒe eve dome, eye woawo dometɔ sia dometɔ ate ŋu anye nuwo ƒe ʋuʋuɖi [transparent] alo ɣaɣla [shielded]. Esia na mɔ ene, eye mɔ sia mɔ na nyatakaka ƒe ɖeɖe vovovowo.
 
-Nuƒoƒo la bɔbɔe wu ale si wòbu ene: **nu sia nu si de nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesi ŋu la zu dukɔme nu.** Fexexe si nɔ ɣaɣla gaƒuƒoƒo [pool] me le mɔ blibo la me la, meɖe nu bubu aɖeke fia o negbe adzɔ ko.
+<div className="hidden md:block">
 
-Esia le vevie wu ne nèle ga xɔm tso gatrɔƒe me. Gatrɔƒe geɖewo doa ga ɖa na nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo ko, ale be gaɖeɖa la nye dukɔme nu. Ɣla ga la wò ŋutɔ enumake wòva ɖo, hafi nàzãe.
+| Le afi kae | Yi afi kae | Dɔwɔla | Dɔxɔla | Nɔnɔmetata ƒe asixɔxɔ |
+| --- | --- | --- | --- | --- |
+| Nuwo ƒe ʋuʋuɖi | Nuwo ƒe ʋuʋuɖi | Dutoƒo | Dutoƒo | Dutoƒo |
+| Nuwo ƒe ʋuʋuɖi | ɣaɣla | Dutoƒo | ɣaɣla | Dutoƒo |
+| ɣaɣla | Nuwo ƒe ʋuʋuɖi | ɣaɣla | Dutoƒo | Dutoƒo |
+| ɣaɣla | ɣaɣla | ɣaɣla | ɣaɣla | ɣaɣla |
 
-Ne nàdi be nàkpɔ ale si dzadzraƒe xle nu le nyateƒe la me, kpɔ [Nu si gaɖoɖowo ƒuƒoƒe ƒe dzadzraƒe ate ŋu akpɔ](/zcash-tech/what-a-block-explorer-can-see).
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Le nuwo ƒe ʋuʋuɖi yi nuwo ƒe ʋuʋuɖi**
+
+Dɔwɔla: Dutoƒo
+
+Dɔxɔla: Dutoƒo
+
+Nɔnɔmetata ƒe asixɔxɔ: Dutoƒo
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Le nuwo ƒe ʋuʋuɖi yi ɣaɣla**
+
+Dɔwɔla: Dutoƒo
+
+Dɔxɔla: ɣaɣla
+
+Nɔnɔmetata ƒe asixɔxɔ: Dutoƒo
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Le ɣaɣla yi nuwo ƒe ʋuʋuɖi**
+
+Dɔwɔla: ɣaɣla
+
+Dɔxɔla: Dutoƒo
+
+Nɔnɔmetata ƒe asixɔxɔ: Dutoƒo
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Le ɣaɣla yi ɣaɣla**
+
+Dɔwɔla: ɣaɣla
+
+Dɔxɔla: ɣaɣla
+
+Nɔnɔmetata ƒe asixɔxɔ: ɣaɣla
+
+</div>
+
+</div>
+
+Adzɔ [fee] la le dutoƒo le nɔnɔme siawo katã me.
+
+Nɔnɔme la le bɔbɔe wu ale si wòle abe: **Nu sia nu si do ka ɖe gaɖoƒe si le nuwo ƒe ʋuʋuɖi me la, wòazu dutoƒo.** Fexexe [payment] si nɔ ɣaɣla gaƒuƒoƒo [pool] me le mɔa blibo la, meɖe naneke fia o, negbe adzɔ la ko.
+
+Esia wɔa nu vevie wu ne ètsɔ ga do tso gatrɔƒe [exchange] aɖe me. Gatrɔƒewo geɖe koe ɖoa ga ɖe gaɖoƒe si le nuwo ƒe ʋuʋuɖi me, eye ta la, wòɖoɖo la le dutoƒo. Zɔ̃ gaawo ɣaɣla ŋutɔ esi wòva ɖo, hafi nàzã wo.
+
+Ne èdi be nàkpɔ susu de ŋgɔ le nu si gaɖoɖowo ƒe kpɔla ate ŋu aƒle la ŋu la, kpɔ [Nu si gaɖoɖowo ƒe kpɔla ate ŋu akpɔ](/zcash-tech/what-a-block-explorer-can-see).
 
 ---
 
-## Tiaɖe evelia: ame kae axɔ safui
+## Mɔtiatia eve: ame kae nàna nukpɔsafui
 
-Ɣaɣla si nègate ŋu asi le gbe maɖe o la meɖe vi o. Ɣeaɖewo la, ele na wò be nàɖe nu aɖe fia na akɔntabula, kpekpeaɖela, alo tax ƒe dɔwɔƒe. Zcash wɔ esia ne wòmebia be nàɖe asi le ŋusẽ ƒe nudzɔdzɔ ŋu o.
+ɣaɣla [privacy] si wòmate ŋu aɖe ɖa o la menye nu si wòanye dɔwɔwɔ na wò o. Ɣeyiɣi aɖewo me, ele be nàɖe nu aɖe fia akauntant, taksimekpɔla alo taksikɔnta. Zcash wɔa esia, eye mebia be nàɖe ŋusẽ si le asiwò la ɖa o.
 
-**Gazazãsafui [Spending key].** Ekpɔ nu sia nu eye wòzãa ga. Eyae nye ga la. Enɔ kplii na wò, eye womama na ame aɖeke o, le ta aɖeke nu o.
+<div className="hidden md:block">
 
-**Full Viewing Key.** Nukpɔm ko. Efia ga si ge ɖe eme kple ga si doa ɖa ƒe nudzɔdzɔwo kple balansewo, gake mate ŋu azã zatoshi ɖeka pɛ o. Esiae nàma na kpekpeaɖela alo akɔntabula.
+| Fui | Nu kae wòate ŋu awɔ | Ame kae wònae |
+| --- | --- | --- |
+| **Gazazãsafui** | Ekpɔ nu sia nu, eye etsɔa ga. Esia nye ga la. | Ame aɖeke o. Etsɔa nɔ asiwò, eye wòmaɖoa gae na ame aɖeke le nu ka ta o. |
+| **Full Viewing Key** | Kpɔɖeŋu ko. Efia gaɖoɖo siwo wòxɔ kple siwo wòɖo, eye efia ga si le asiwò, gake mate ŋu azã zatoshi ɖeka hã o. | Taksimekpɔla alo akauntant. |
+| **Incoming Viewing Key** | Eŋu le sue wu: Efia fexexe siwo gbɔna ko. | Gatrɔƒe alo asitɔ si di be yeakpɔe be gaɖoɖo aɖe ɖo, esi gazazãsafui la nɔ hardware si meɖoa ka kpɔ Internet o. |
 
-**Incoming Viewing Key.** Eme keke wu esia hã: efia fexexewo siwo va ɖo ko. Gatrɔƒe alo asitsɔla ate ŋu awɔ esia be wòaɖe kpe edzi be wò gaɖoɖo va ɖo, esi gazazãsafui la ganɔ hardware si mekpena internet ŋu o.
+</div>
 
-Ɖoɖoɖo la le vevie. Na safui si me keke wu si wɔ dɔ la, menye si hã la si nèkpɔ le asiwò la o.
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Gazazãsafui**
+
+Ekpɔ nu sia nu, eye etsɔa ga. Esia nye ga la.
+
+*Ame kae wònae:* Ame aɖeke o. Etsɔa nɔ asiwò, eye wòmaɖoa gae na ame aɖeke le nu ka ta o.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+Kpɔɖeŋu ko. Efia gaɖoɖo siwo wòxɔ kple siwo wòɖo, eye efia ga si le asiwò, gake mate ŋu azã zatoshi ɖeka hã o.
+
+*Ame kae wònae:* Taksimekpɔla alo akauntant.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+Eŋu le sue wu: Efia fexexe siwo gbɔna ko.
+
+*Ame kae wònae:* Gatrɔƒe alo asitɔ si di be yeakpɔe be gaɖoɖo aɖe ɖo, esi gazazãsafui la nɔ hardware si meɖoa ka kpɔ Internet o.
+
+</div>
+
+</div>
+
+Nukɔsɔsɔ la le vevie. Na nukpɔsafui si lolo sue wu si wɔa dɔa, eye mèna nukpɔsafui si lolo wu si nɔ asiwò la o.
 
 ---
 
-## Akpa si amesiaminɔwo mekpena o
+## Nu si ɖeɖefia mewɔna ame siwo dze egɔme la
 
-**Womate ŋu aɖe nukpɔsafui ɖa o.** "Matrɔ mama la megbe" ƒe dzesi aɖeke mele o. Ne ame aɖe xɔe vɔ la, ate ŋu axle gaɖoƒe ƒe dzesi ma le esi wònɔ anyi la blibo. Ne wòhia be nàtɔ mɔ na ame ma o la, nàtsɔ wò ga yi gaɖoƒe ƒe dzesi yeye aɖe dzi.
+**Nukpɔsafui (viewing key) mate ŋu agbugbɔe ɖa o.** Meli "undo share" ƒe mɔnu aɖeke o. Ne ame aɖe xɔe vɔ la, ate ŋu akpɔ gaɖoƒe ma ƒe nuwo katã va se ɖe esime wòli. Ne èdi be nàtsɔ ŋusẽ si le asie la ɖa la, tsɔ wò ga yi gaɖoƒe yeye aɖe.
 
-**Adzɔwo nye dukɔme nu hã le ɣaɣla fexexe blibo me.** Woɣla ga ƒe home la; womɣla adzɔ la o.
+**Adzɔwo le dutoƒo hã ne fexexe la le ɣaɣla blibo me.** Asixɔxɔ la ɣaɣla; adzɔ la mele ɣaɣla o.
 
-**Dukɔme nu nye tegbee.** Nu sia nu si ɖoɖonu la fia egbe la, afia le ƒe 20 megbe hã. Ɖoɖo be nàɣla fexexe aɖe *le* wòdoe ɖa megbe la menye nu si nàte ŋu awɔ o.
-
----
-
-## Wɔe le nɔnɔme me
-
-- Zã gakotoku [wallet] si wɔa ɣaɣla le gɔmedzedze me, abe [ZODL](https://zodl.com) alo [Zingo!](https://www.zingolabs.org/) ene.
-- Ɣla ga enumake wòva tso gatrɔƒe me, hafi nàzãe.
-- Xe fexexe na ɣaɣla gaɖoƒe ƒe dzesiwo ɣe sia ɣe si xɔla la kpena eŋu.
-- Hafi nàma nukpɔsafui, bia safui kae me keke wu si ɖo biabia si wobia la ŋu.
+**Nu si le dutoƒo la, anye dutoƒo tegbee.** Nu sia nu si ɖoɖonu [chain] la ɖe fia egbe la, eɖea fia hã le ƒe 20 megbe. Meli be nàwɔ fexexe aɖe ɣaɣla *ne wòɖoe vɔ* o.
 
 ---
 
-## Nuɖoɖowo
+## Zã esia le agbagba me
 
-- [Nukpɔsafuiwo ƒe nyagblɔɖe (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
-- [Nyatakaka tɔxɛ ɣaɣla [selective disclosure] kple nukpɔsafuiwo (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ZIP 310: Nukpɔsafuiwo](https://zips.z.cash/zip-0310)
-- [Ale si Zcash teknolojia wɔa dɔ](https://z.cash/technology/)
+- Zã gakotoku si ɣaɣla nuwo le mɔ si wòɖo ta me, abe [ZODL](https://zodl.com) alo [Zingo!](https://www.zingolabs.org/) ene.
+- Ɣaɣla gaawo enumake esi woɖo tso gatrɔƒe me, hafi nàzã wo.
+- Ɖo fexexe ɖe gaɖoƒe siwo ɣaɣla le mɔ si wòɖo ta me, ne dɔxɔla la ate ŋu axɔe.
+- Hafi nàma nukpɔsafui la, biabia be nukpɔsafui kae sue wu si ate ŋu aɖo nya si wòle be wòɖo ŋu la.
 
-## Axewo si kpena eŋu
+---
 
-- [Zcash ƒe gɔmedzedze nuwo](/start-here/what-is-zec-and-zcash)
-- [Zcash ƒe mɔfia na zazãla yeye](/start-here/new-user-guide)
-- [Nu si gaɖoɖowo ƒuƒoƒe ƒe dzadzraƒe ate ŋu akpɔ](/zcash-tech/what-a-block-explorer-can-see)
-- [Nukpɔsafuiwo](/zcash-tech/viewing-keys)
+## Nyatakakawo
+
+- [Ŋuɖoɖo ɖe nukpɔsafui ŋu (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [Nyatakaka tɔxɛ ɣaɣla kple nukpɔsafui (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ZIP 310: Nukpɔsafui](https://zips.z.cash/zip-0310)
+- [Ale si Zcash teknoloji wɔa dɔ](https://z.cash/technology/)
+
+## Nyatakakawo siwo do ka kple esia
+
+- [Zcash ƒe gɔmedzedze](/start-here/what-is-zec-and-zcash)
+- [Zcash Mɔfia na amesiwo dze egɔme](/start-here/new-user-guide)
+- [Nu si gaɖoɖowo ƒe kpɔla ate ŋu akpɔ](/zcash-tech/what-a-block-explorer-can-see)
+- [Nukpɔsafui](/zcash-tech/viewing-keys)
 - [Gaɖoɖowo](/using-zcash/transactions)
 
 ---
 
-*Ne wòdi be nàtsɔ nu kpe ɖe wiki axa sia ŋu alo nàɖo asaɖaɖa aɖe ɖa la, medekuku yi [ZecHub GitHub repo](https://github.com/ZecHub/zechub) eye nàɖo pull request aɖe ɖa.*
+*Ne èdi be nàtsɔ nu aɖe akpe ɖe wiki axa sia ŋu alo nàɖo nuwo ɖo la, yi [ZecHub GitHub repo](https://github.com/ZecHub/zechub) dzi eye da pull request.*.

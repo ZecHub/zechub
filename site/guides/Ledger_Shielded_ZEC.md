@@ -10,7 +10,7 @@
 
 * Since 23 September 2026, Ledger Wallet Desktop supports shielded ZEC. One Zcash account has a transparent balance and a private balance in the Ironwood pool.
 * Desktop only for now. Mobile support is announced as "coming soon".
-* You need a Nano S Plus, Nano X, Stax or Flex (not the original Nano S), Ledger Wallet Desktop 4.21+ and the latest Zcash app.
+* You need a Nano S Plus, Nano X, Stax or Flex (not the original Nano S), the latest Ledger Wallet Desktop (at least 4.25.0) and Zcash app 3.12.0+. Older versions can't sign Zcash transactions since NU7 (6 November 2026), and app versions before 3.12.0 do not accept the NU8 branch ID (NU8 activates at block 3,685,000, 17 December 2026).
 * Click **Enable shielded** once: your Ledger exports a viewing key so the desktop app can find your private funds. Spending keys never leave the device.
 * Receive to the private address (u1...) when you can. Moving ZEC from your transparent balance to private works, but links the two.
 * Every send is reviewed and signed on the Ledger screen. Check addresses there, character by character.
@@ -32,8 +32,8 @@ On 23 September 2026 Ledger added native shielded ZEC to Ledger Wallet Desktop. 
 ## Preparation
 
 - A Ledger device that runs the Zcash app: Nano S Plus, Nano X, Stax or Flex. The current Zcash app is not built for the original Nano S.
-- Ledger Wallet Desktop 4.21 or later, downloaded only from [ledger.com](https://www.ledger.com). This guide used version 4.24.0.
-- The latest Zcash app on your Ledger (3.9.4 when this guide was written).
+- The latest Ledger Wallet Desktop, at least 4.25.0, downloaded only from [ledger.com](https://www.ledger.com). Shielded ZEC arrived in 4.21, but 4.25.0 is the first release that signs under NU7's consensus branch ID ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)). NU7 activated at block 3,543,405 on 6 November 2026. 4.33.0 is the first release whose Zcash signer ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) has NU8 branch ID support. Ledger has not published a Desktop minimum for NU8, so update to the newest release. The screenshots in this guide were taken with 4.24.0.
+- Zcash app 3.12.0 or later on your Ledger. 3.10.0 was the first version that accepted NU7's consensus branch ID, and 3.12.0 is the first that accepts NU8's ([app changelog](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). This guide was written with 3.9.4.
 - A small amount of ZEC to test with. Every step below was done on mainnet with 0.001 ZEC. Each transaction costs a small network fee (0.00015 ZEC in our test).
 - Your 24-word recovery phrase stays on paper. Never type it into a computer or share it.
 
@@ -96,7 +96,7 @@ On 23 September 2026 Ledger added native shielded ZEC to Ledger Wallet Desktop. 
 - Shielded ZEC on Ledger is desktop only for now (checked 15 October 2026).
 - Ledger Wallet's private balance uses the Ironwood pool.
 - Ledger says you can share read-only access to your transaction history with a tax advisor. Anyone with your viewing key can see your shielded history, so share it only on purpose.
-- The device screens in this guide were captured with Ledger's Speculos emulator (Nano S Plus) running Zcash app 3.9.4, connected to Ledger Wallet Desktop 4.24.0 on Zcash mainnet. A physical Ledger runs the same app and shows the same screens.
+- The device screens in this guide were captured with Ledger's Speculos emulator (Nano S Plus) running Zcash app 3.9.4, connected to Ledger Wallet Desktop 4.24.0 on Zcash mainnet. A physical Ledger runs the same app and shows the same screens. Both versions predate NU7, so install the versions listed under Preparation.
 
 ## Extra Help
 

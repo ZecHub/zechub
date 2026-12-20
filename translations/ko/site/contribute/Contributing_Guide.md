@@ -4,17 +4,14 @@
 
 # ZecHub에 기여하기
 
-ZecHub는 사람들이 Zcash에 대해 배울 수 있도록 돕습니다. 이 페이지를 읽고 계신다면, 기여를 고려하고 계시다니 정말 기쁩니다! 여러분의 모든 기여는 [zechub.wiki](https://www.zechub.wiki/) 및 기타 ZecHub 소셜 미디어에 반영됩니다.
 
-### 새로운 기여자
+## 요약
 
-ZecHub의 개요를 확인하려면 [README](https://github.com/ZecHub/zechub/blob/main/README.md)를 읽어 보세요.
-
-
-### 시작하기
-
-ZecHub는 커뮤니티 기여를 관리하기 위해 GitHub를 사용합니다. GitHub가 처음이더라도 걱정하지 마세요! ZecHub의 커뮤니티 기여자로 참여하는 방법을 자세히 설명해 드리겠습니다. 승인된 기여에 대해서는 차폐된 ZEC로 팁을 지급합니다. 보상 금액은 ZEC에서 고정되어 있지 않습니다 — [보상 책정 방법](#how-rewards-are-set)을 참고하세요. 이 가이드에서는 이슈 생성, 풀 리퀘스트(PR) 작성, 검토 및 PR 병합까지의 기여 워크플로 개요를 확인할 수 있습니다.
-
+- ZecHub는 사람들이 Zcash에 대해 배울 수 있도록 돕습니다. 기여 내용은 [zechub.wiki](https://zechub.wiki/)와 ZecHub의 소셜 채널에 게시됩니다.
+- 위키 페이지를 작성하거나 수정하고, 페이지를 번역하고, 뉴스레터를 작성하고, 동영상을 만들고, 그래픽을 디자인하거나 도구를 개발할 수 있습니다.
+- 승인된 작업에는 거래정보 보호(shielded) ZEC로 팁이 지급됩니다. 지급액은 고정된 ZEC 가격이 아니라 [바운티 금액 정책](https://bounties.zechub.wiki/docs/bounty-amounts)을 따릅니다.
+- 작업은 GitHub에서 진행됩니다. 이슈를 열거나 풀 리퀘스트(pull request, PR)를 제출하면 유지관리자가 검토합니다.
+- 시작하기 전에 [스타일 가이드](/contribute/style-guide)를 따르고 [커뮤니티 링크](/zcash-community/community-links)를 통해 커뮤니티에 참여하세요.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -27,66 +24,49 @@ ZecHub는 커뮤니티 기여를 관리하기 위해 GitHub를 사용합니다. 
   />
 </div>
 
+## 기여하는 방법
 
-### 대화에 참여하기
+1. **대화에 참여하세요.** [Discord](https://discord.gg/zcash)에 참여하고, [커뮤니티 링크](/zcash-community/community-links)에서 포럼과 다른 채널을 찾아 작업하고 싶은 내용을 알려주세요.
+2. **개요를 읽으세요.** [README](https://github.com/ZecHub/zechub/blob/main/README.md)에서 프로젝트의 구성 방식을 확인할 수 있습니다.
+3. **작업을 선택하세요.** [ZEC Bounties](https://bounties.zechub.wiki/), [ZecHub 이슈](https://github.com/ZecHub/zechub/issues) 또는 [ZecHub 위키 이슈](https://github.com/ZecHub/zechub-wiki/issues)에서 진행 중인 작업을 살펴보거나 직접 아이디어를 제안하세요.
+4. **수정한 뒤 PR을 여세요.** [스타일 가이드](/contribute/style-guide)를 따르세요. 같은 섹션에 있는 기존 페이지를 구조 참고 자료로 활용하세요.
+5. **검토 의견에 응답하세요.** PR이 준비되면 메인테이너가 병합하거나 PR에 수정 사항을 제안합니다. 검토자가 필요하면 [Discord](https://discord.gg/zcash)의 #zechub 채널에서 문의하세요.
 
-먼저 [커뮤니티 링크](https://zechub.wiki/zcash-community/community-links)에서 대화에 참여하세요.
+GitHub를 처음 사용하신다면, 위 동영상에서 이슈를 열고 PR을 병합하는 전체 작업 흐름을 확인할 수 있습니다.
 
-### 스타일 가이드
+## 기여할 수 있는 내용
 
-ZecHub에 대한 모든 기여는 [ZecHub 스타일 가이드](https://zechub.wiki/contribute/style-guide)를 따라야 합니다. 여기에는 위키, 문서 및 소셜 미디어 콘텐츠가 포함됩니다.
+| 기여 유형 | 내용 | 시작 방법 |
+| --- | --- | --- |
+| 개발 작업 | 위키, 지갑 또는 앱 등 Zcash 생태계를 만드는 데 도움이 되는 승인된 작업 | [ZEC Bounties](https://bounties.zechub.wiki/)에서 작업을 선택하거나 제안하세요 |
+| 위키: 새 페이지 | Zcash, ZEC 사용 사례 (use cases), 신규 사용자 가이드, 커뮤니티와 생태계, 프라이버시 도구 (privacy tools)에 관한 교육 자료 | 위키에서 부족한 내용을 확인한 뒤 저장소에 PR을 여세요 |
+| 위키: 번역 | 기존 페이지를 사용자의 언어로 번역 | [번역 동기화 안내](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md)를 참고하세요 |
+| 위키: 수정 또는 오류 수정 | 오래된 내용, 오타 또는 깨진 링크 수정 | 페이지 하단의 편집 링크를 사용해 PR을 제출하세요 |
+| 뉴스레터: 새 호 | 생태계 주간 뉴스레터 작성 | [Discord](https://discord.gg/zcash)의 #zecweekly 채널에서 편집자에게 메시지를 보낸 뒤 [뉴스레터 작성 안내](/contribute/zecweekly-newsletter)를 따르세요 |
+| 뉴스레터: 번역 | 뉴스레터를 사용자의 언어로 번역 | 사용할 언어와 게시할 채널을 팀에 알려주세요 |
+| 동영상 튜토리얼 | Zcash 앱 튜토리얼 | zechub/tutorials에 PR을 열거나 [Discord](https://discord.gg/zcash)의 #video-content 채널에 동영상을 보내세요 |
+| 팟캐스트 또는 쇼 | 뉴스 쇼, 팟캐스트 또는 강연 | [Discord](https://discord.gg/zcash)의 #video-content 채널에서 아이디어를 설명하세요. 더 큰 보상을 받으려면 DAO 제안이 필요합니다 |
+| 창작 게시물 | 짧은 동영상, GIF, 밈, 썸네일 | 스타일 가이드에 맞추고 [Discord](https://discord.gg/zcash)의 #design 채널에서 문의하세요 |
 
-### 기여할 수 있는 방법
+다른 아이디어가 있으신가요? [Discord](https://discord.gg/zcash)의 #general 채널에서 팀에 알려주세요. DAO가 지원 여부를 결정할 수 있습니다.
 
-ZecHub는 Zcash 사용자와 개발자에게 지원 및 리소스를 제공하는 것을 목표로 하는 커뮤니티 주도 프로젝트입니다. 주간 뉴스레터 작성, 지식 기반 기여 또는 개발 프로젝트 지원 등 ZecHub에 참여할 방법은 많습니다.
+## 위키 페이지
 
-다음은 ZecHub가 현재 허용하는 기여 유형입니다.
+위키에서는 다음 내용을 다룹니다.
 
-### 보상 책정 방법
+- Zcash와 관련 기술
+- ZEC 사용 사례
+- 신규 사용자 가이드
+- Zcash 커뮤니티와 생태계
+- 프라이버시 생태계와 도구
 
-팁은 차폐된 ZEC로 지급됩니다. 아래 제목에 이전에 표시되었던 ZEC 수치는 과거 ZEC/USD 환율 기준의 기록용 스냅샷입니다. 이를 현재 환율로 간주하지 마세요.
+페이지를 작성하거나 수정할 때는 [스타일 가이드](/contribute/style-guide)를 따르세요. 요약을 먼저 작성하고, 주장의 출처를 제시하며, 시간이 지나면 부정확해지는 “최신”이나 “마지막 업데이트” 같은 표현은 피하세요.
 
-금액 선정 방법:
+위키 페이지 번역은 소스 해시 매니페스트를 사용해 영어 원문과 대조하여 추적합니다. [번역 동기화 안내](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md)에서 오래된 번역 감지, 동기화 작업 흐름, 보호 용어 검증에 대해 확인할 수 있습니다. ZecHub 전역 번역 한도는 주당 10페이지입니다.
 
-1. 작업을 [바운티 금액 정책](https://bounties.zechub.wiki/docs/bounty-amounts)의 USD 구간에 맞춥니다.
-2. 해당 범위 내에서 목표 금액을 선택합니다 — 자동으로 최고액을 선택하지는 않습니다.
-3. 공개 ZEC/USD 현물가로 환산하고 바운티에 ZEC을 입력합니다:
+## 동영상 튜토리얼
 
-```
-zec_to_enter = usd_target / zec_usd_spot
-```
-
-소수점 넷째 자리까지 반올림하세요. 정책 파일은 유일한 기준입니다. 이 페이지와 해당 파일의 내용이 다를 경우 정책이 우선합니다.
-
-지급된 작업은 [ZEC Bounties](https://bounties.zechub.wiki/)에 목록으로 표시됩니다.
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="ZecBounties Explained | Earn ZEC by Contributing"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-서로 다른 세 가지 상태:
-
-1. **병합됨** — PR이 저장소에 수락되었습니다.
-2. **보상 승인됨** — 후원자 또는 DAO가 보상을 지급해야 한다는 점과 그 금액에 동의했습니다.
-3. **지급됨** — ZEC가 여러분의 차폐된 Unified Address에 도착했습니다.
-
-기여가 병합되었다고 해서 보상이 자동으로 승인되는 것은 아닙니다. 승인된 보상도 지급이 완료된 것은 아닙니다.
-
-#### 개발 작업
-
-Zcash 생태계 구축에 도움이 되는 모든 승인된 개발 작업입니다. 여기에는 위키, 새로운 지갑 또는 생각할 수 있는 모든 애플리케이션이 포함될 수 있습니다.
-
-#### Zcash 튜토리얼(동영상)
-
-아래는 튜토리얼 예시입니다:
-
+Zcash 앱 튜토리얼을 환영합니다. 동영상이 기준을 충족하면 ZecHub에서 게시하고 팁을 지급합니다. 다음은 예시입니다.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -99,70 +79,51 @@ Zcash 생태계 구축에 도움이 되는 모든 승인된 개발 작업입니�
   />
 </div>
 
-Zcash 앱에 관한 튜토리얼을 만들고 공유하여 보상을 받으세요. zechub/tutorials에 PR을 제출하거나 Discord의 #video-content 채널로 동영상을 보내세요. 동영상이 기준을 충족하면 게시하고 팁을 지급합니다.
+## 보상
 
-#### ZecHub 위키 - 새 위키 페이지 게시
+팁은 거래정보 보호(shielded) ZEC로 지급됩니다. 보상은 고정된 ZEC 금액이 아닙니다.
 
-위키 사이트는 이해하기 쉽고 소화하기 좋은 형식으로 Zcash 교육 자료를 제공합니다. Zcash는 활발한 커뮤니티를 갖춘 매우 발전된 기술이므로, 아직 구축해야 할 문서가 더 있습니다. 우리의 목표는 다음에 관한 문서를 구축하는 것입니다:
+1. **작업에 맞는 금액을 찾습니다** [현상금 금액 정책](https://bounties.zechub.wiki/docs/bounty-amounts)에서 USD 구간을 확인합니다.
+2. **목표 금액을 정합니다** 해당 구간 안에서 목표 금액을 선택합니다. 반드시 최고 금액일 필요는 없습니다.
+3. **환산합니다** 공개 ZEC/USD 현물 가격을 기준으로 환산하고 현상금에 ZEC 금액을 입력합니다.
 
 ```
-- Zcash and its related technologies
-- ZEC (Zcash currency) Use cases
-- New User Guides
-- Zcash Community and Ecosystem
-- Privacy Ecosystem & Tools
+zec_to_enter = usd_target / zec_usd_spot
 ```
 
-이 분야들은 상당히 광범위하므로 작업할 내용이 많습니다. 영감이 필요하다면 현재 [wiki-docs 사이트](https://zechub.wiki/)를 확인하여 무엇이 빠졌는지 살펴보세요. 작성할 내용을 정했다면 변경 작업을 시작하고 ZecHub 저장소에 PR을 제출하는 방법을 알아보세요. 모든 문서는 이 저장소에서 생성되고 관리됩니다. 위키 페이지를 작성할 때는 [ZecHub 스타일 가이드](https://zechub.wiki/contribute/style-guide)를 따르고, 같은 섹션의 기존 페이지를 구조적 참고 자료로 사용하세요. PR을 제출한 뒤 Discord의 #zechub 섹션에서 @dismad, @squirrel 또는 @vito에게 메시지를 보내주세요. 사이트에 추가할 준비가 되었다면 PR을 검토하고 병합할 것입니다. 병합되면 문서를 ZecHub 웹사이트에 추가합니다. 문서가 아직 준비되지 않았다면 PR에서 수정 제안을 드릴 것입니다.
+소수점 이하 4자리까지 반올림하세요. 정책 파일이 기준 자료입니다. 이 페이지와 정책 파일의 내용이 다르면 정책 파일을 따르세요. 보수를 지급받은 작업은 [ZEC Bounties](https://bounties.zechub.wiki/)에 나열되어 있습니다.
 
-#### ZecHub 위키 - 번역된 위키 페이지
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
+    title="ZecBounties Explained | Earn ZEC by Contributing"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
 
-ZecHub의 목표는 Zcash 커뮤니티의 누구나 기여할 수 있는 오픈 소스 교육 허브를 제공하는 것입니다. 이 허브의 가장 큰 성공 중 하나는 커뮤니티 구성원들이 ZecHub 자료를 현지 언어로 번역하는 모습을 보는 것입니다.
+다음 세 가지 상태는 서로 다릅니다.
 
-참고: ZecHub 글로벌 페이지 번역 제한은 주당 10페이지입니다.
+1. **병합됨.** PR이 저장소에 반영된 상태입니다.
+2. **보상 승인됨.** 후원자 또는 DAO가 보상을 지급하기로 하고 금액을 정한 상태입니다.
+3. **지급 완료됨.** ZEC가 거래정보 보호 통합 주소에 도달한 상태입니다.
 
-`translations/<locale>/site/` 아래의 선별된 로케일 페이지는 소스 해시 매니페스트를 통해 영어 원본과 비교 추적됩니다. 최신성 감지, 동기화 워크플로 및 보호된 용어 검증에 대해서는 [translation/README-sync.md](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md)를 참고하세요.
+기여 내용이 병합되었다고 해서 보상이 자동으로 승인되는 것은 아니며, 보상이 승인되었다고 해서 결제가 완료된 것도 아닙니다.
 
-#### ZecHub 위키 - 기존 문서 편집
+보상을 받으려면 이름과 거래정보 보호 주소 (address)를 기재해 기여자 신고 양식을 작성하세요. 양식은 [ZecHub](/contribute/help-build-zechub)에서 확인하세요.
 
-때때로 문서의 정보가 정확하지 않을 수 있습니다. 괜찮습니다. 그래서 문서를 오픈 소스로 공개한 것입니다! 위키 문서에서 변경이 필요한 내용을 발견하면 문서 하단(해당 GitHub 페이지로 연결됨)으로 이동하여 PR을 통해 변경을 제안해 주세요.
+## 자주 하는 실수
 
-#### ZecHub 위키 - 깨진 링크 수정
+- **먼저 문의하지 않고 작업을 시작하는 경우.** 두 사람이 같은 페이지를 작업하지 않도록 [Discord](https://discord.gg/zcash)에서 작성할 내용을 먼저 알려주세요.
+- **변경될 수 있는 세부 정보를 복사하는 경우.** 버전이나 금액을 복사해 붙이는 대신 공식 출처에 링크하세요.
+- **병합된 PR의 보상이 지급되었다고 생각하는 경우.** 위의 세 가지 상태를 확인하세요.
+- **스타일 가이드를 건너뛰는 경우.** 검토자가 수정을 요청할 수 있습니다.
 
-링크가 깨졌거나 중요한 내용의 철자가 잘못된 것을 발견하면 문서 하단(해당 GitHub 페이지로 연결됨)으로 이동하여 PR을 통해 변경을 제안해 주세요.
+## 관련 페이지
 
-#### 뉴스레터 - 새 호 발행
-
-우리는 생태계의 주간 뉴스레터를 제작합니다. 이는 매우 부담이 적고 쉽게 참여할 수 있는 방법입니다! 뉴스레터는 매주 금요일 또는 토요일에 발송됩니다. 뉴스레터를 작성하고 싶다면 Discord의 #zecweekly 섹션에서 @squirrel에게 메시지를 보내 알려주세요.
-
-그런 다음 [이 저장소의 뉴스레터 섹션](/newsletter/newsletterbasics.md)으로 이동하여 새 뉴스레터 호를 만드는 풀 리퀘스트를 제출할 수 있습니다. 이 [템플릿](/newsletter/newslettertemplate.md)에서 사용된 형식을 따라주세요.
-
-이 작업을 마치면 @squirrel 또는 (Discord에서) 새 뉴스레터 호가 준비된 것을 확인하고, 검토한 뒤 저장소에 병합할 것입니다. 병합된 후에는 콘텐츠를 가져와 Substack을 통해 게시합니다.
-
-#### 뉴스레터 - 번역
-
-현재 스페인어, 포르투갈어 및 러시아어 판이 있습니다. 번역본은 각자의 소셜 채널에 게시되며, ZecHub 소셜을 통해 최대한 널리 알리고 있습니다.
-
-뉴스레터를 현지 언어로 번역하고 싶다면, 어떤 채널을 통해 공유할지와 어떤 언어로 뉴스레터를 발행할지 알려주세요. 그래야 발행을 조율할 수 있습니다.
-
-#### 팟캐스트 - ZecHub 소셜에 에피소드 게시
-
-뉴스 쇼, 팟캐스트, Twitter 토크 또는 기타 동영상/오디오 콘텐츠에 대한 아이디어가 있나요? Discord의 #video-content에서 알려주시면 논의하겠습니다.
-
-이 유형의 콘텐츠에 대한 보상은 조금 더 크므로, 지출을 승인하기 전에 ZecHub의 DAO에 제안서를 제출해야 합니다.
-
-#### 창의적인 소셜 미디어 게시물
-
-소셜 미디어에 올릴 새롭고 흥미로운 콘텐츠를 원합니다. 짧은 동영상, GIF, 밈 및 기타 창의적인 게시물은 [ZecHub 스타일 가이드](https://zechub.wiki/contribute/style-guide)에 부합하는 경우 허용됩니다. 보상 규모는 [바운티 금액 정책](https://bounties.zechub.wiki/docs/bounty-amounts)을 따릅니다.
-
-뉴스레터와 팟캐스트의 썸네일도 디자인할 수 있습니다. 디자인 재능이 있다면 Discord의 #design에서 메시지를 보내주세요.
-
-#### 다른 아이디어가 있나요? 알려주세요!
-
-다른 제안이 있나요? Discord의 #general에서 알려주세요. 함께 논의하고 ZecHub의 DAO가 이를 지원할지 알아볼 수 있습니다.
-
-### 마무리
-
-업계에서 가장 존경받는 프로토콜 중 하나에 기여하는 일을 주저하지 말고 시작해 주세요. 이는 Zcash에 참여할 좋은 방법입니다. 기여에 관해 궁금한 점이 있으면 [Discord](#join-the-conversation)에서 알려주세요.
-
-감사합니다!
+- [스타일 가이드](/contribute/style-guide): ZecHub에 맞게 작성하는 방법
+- [ZecHub](/contribute/help-build-zechub): 다른 기여 방법과 기여자 양식
+- [ZecHub DAO](/contribute/zechub-dao): 자금 지원 결정을 내리는 방법
+- [커뮤니티 링크](/zcash-community/community-links): Discord, 포럼 및 다른 채널

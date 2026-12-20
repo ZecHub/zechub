@@ -90,6 +90,8 @@ Se você é novo em blockchains em geral, [Mastering Bitcoin](https://github.com
 
 O [Arti](https://docs.rs/arti/latest/arti/) é a implementação em Rust do Tor, usada pelo zcash_client_backend para rotear o tráfego da carteira. O [Tailscale](https://github.com/tailscale/tailscale) costuma ser citado para se conectar a um nó que você mesmo executa. O [warp2](https://github.com/hhanh00/warp2) é uma implementação de sincronização rápida feita por Hanh, embora não seja atualizado desde 2023.
 
+Se você desenvolve com um agente de programação de IA, [Zcash Habilidades de agente](/guides/zcash-agent-skills) abrange o zcash-skills de Zcash Labs: notas sobre a stack atual (Zakura, Ironwood, light clients, zcash.js) que o agente lê antes de escrever código. Confira as datas de verificação delas nas páginas de atualização da rede.
+
 ## Comunidade e eventos
 
 O [Zcash de P&D Discord](https://discord.gg/6AK7keWFaK) é onde o desenvolvimento do protocolo e das carteiras é discutido, e o [fórum da comunidade Zcash](https://forum.zcashcommunity.com/) reúne propostas mais longas e tópicos de suporte.

@@ -5,39 +5,99 @@
 
 # Como obter Zcash
 
-## TL;DR
 
-- Compre ZEC em uma corretora que ofereça **saques blindados** (Gemini, BitcoinVN, flyp.me) sempre que possível
-- A maioria das grandes corretoras centralizadas (Coinbase, Kraken, Binance) oferece apenas **saques transparentes**: blinde seus ZEC depois de recebê-los
-- Corretoras descentralizadas permitem conversões não custodiantes, mas normalmente fazem o saque para endereços transparentes
-- Você **não** precisa comprar um ZEC inteiro: frações funcionam muito bem
+## Em resumo
 
----
+- Você pode obter ZEC em uma **exchange** (custodial), por meio de um **serviço de swap** (não custodial) ou por **mineração**.
+- Confira para onde uma exchange envia seu saque: algumas enviam para endereços shielded, muitas apenas para endereços **transparentes**.
+- Se você receber ZEC em um endereço transparente, **blinde-o** dentro da sua carteira assim que chegar.
+- Você não precisa de um ZEC inteiro. ZEC é divisível, então você pode comprar uma fração.
+- Comece com uma pequena quantia e confirme que ela chegou antes de transferir mais.
 
-Para usar o Zcash em transações privadas (blindadas), você precisa ter ZEC. Para obter ZEC, você vai precisar comprá-lo. Você pode comprar ZEC em várias corretoras diferentes, que listamos abaixo. Recomendamos usar uma corretora que ofereça saques blindados.
+## Formas de obter ZEC
 
-_Você também pode minerar ZEC, mas isso geralmente não é viável para o consumidor comum. Saiba mais sobre isso [aqui](https://forum.zcashcommunity.com/t/mining-to-shielded-addresses-community-mining-pool/50281) e [aqui](https://zec.suprnova.cc/StartMining)_.
+<div className="hidden md:block">
 
-## Corretoras que oferecem saques blindados
+| Way | What it is | Where to look |
+| --- | --- | --- |
+| Custodial exchange | You make an account, buy ZEC and withdraw it. The exchange holds your coins until you do | 0 |
+| Non-custodial swap | You swap another coin for ZEC without making an account, and the ZEC goes to your own wallet | 1 |
+| Centralized swap service | A service that converts one coin to another for a fee | 2 |
+| Mining | Earn ZEC by running mining hardware. This is usually out of reach for most people | 3 |
 
-**[Gemini](https://www.gemini.com)**
+</div>
 
-A Gemini é uma corretora, carteira e custodiante de criptomoedas regulamentada que torna simples e seguro comprar ZEC, Ether e outras criptomoedas. Você pode comprar ZEC com moeda fiduciária ou com outras criptomoedas.
+<div className="md:hidden my-4 space-y-3">
 
-**[BitcoinVN](https://bitcoinvn.io)**
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-A BitcoinVN é uma corretora instantânea não custodiante que aceita depósitos e saques blindados (z-address) de ZEC, sendo uma das pouquíssimas corretoras no mundo com suporte completo a z-address. Em operação desde 2014, ela permite converter BTC, ETH, USDT e outras criptomoedas em ZEC diretamente para a sua carteira blindada.
+**Custodial exchange**
 
-**[flyp.me](https://flyp.me)**
+You make an account, buy ZEC and withdraw it. The exchange holds your coins until you do.
 
-A flyp.me é uma corretora de criptomoedas sem cadastro. Ela era uma das formas mais seguras e privadas de trocar mais de 30 criptomoedas diretamente para a sua carteira. Você pode comprar ZEC com outras criptomoedas.
+4
 
-## Corretoras que oferecem saques transparentes
+</div>
 
-A maioria das grandes corretoras oferece Zcash. Veja uma lista detalhada aqui: [aqui](https://zechub.wiki/using-zcash/custodial-exchanges).
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
+**Non-custodial swap**
 
-**[Coinbase](https://www.coinbase.com)**
+You swap another coin for ZEC without making an account, and the ZEC goes to your own wallet.
+
+5
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Centralized swap service**
+
+A service that converts one coin to another for a fee.
+
+6
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Mining**
+
+Earn ZEC by running mining hardware. This is usually out of reach for most people.
+
+7
+
+</div>
+
+</div>
+
+As moedas aceitas, os países, as taxas e as opções de saque variam de acordo com o serviço e mudam com o tempo. Confira o próprio site do serviço antes de comprar.
+
+## Serviços de swap e exchanges descentralizadas
+
+Esses serviços permitem trocar outra moeda por ZEC sem criar uma conta. Muitos deles enviam os fundos para um endereço transparente, então planeje blindar ZEC depois que chegar. Consulte [Exchanges sem custódia](/using-zcash/non-custodial-exchanges) para saber mais.
+
+![DEX](/content-images/bfe2e9cf-2def-4593-b790-152e14b23da3-f94f97c7e6.webp)
+
+## Escolha uma carteira
+
+Você precisa de um endereço para receber antes de poder sacar. Estas carteiras são um bom ponto de partida. A página [Carteiras](/using-zcash/wallets) compara todas elas.
+
+![móvel](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
+
+## Antes de comprar
+
+1. **Confira a carteira que você escolheu.** Prefira uma que liste Sapling ou Ironwood em Pools.
+2. **Copie um endereço shielded se o serviço aceitar.** Um endereço shielded ou unificado mantém o saque privado.
+3. **Caso contrário, use um endereço transparente** e blinde os fundos depois. Um endereço transparente é público, então o depósito fica visível na blockchain até você blindá-lo.
+
+## Depois de receber ZEC
+
+- Abra sua carteira e procure por **Blindar fundos** ou uma opção equivalente.
+- Aguarde a confirmação da transação de blindagem. A blindagem fica visível na blockchain, mas o que acontece depois dentro do pool shielded não fica.
+- Envie um pequeno pagamento shielded para testar e, em seguida, transfira quantias maiores.
+
+Estes vídeos mostram as etapas. O primeiro usa o antigo nome da carteira, Zashi, agora ZODL.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -50,19 +110,6 @@ A maioria das grandes corretoras oferece Zcash. Veja uma lista detalhada aqui: [
   />
 </div>
 
-## Corretoras descentralizadas que oferecem saques transparentes
-
-Estas corretoras oferecem saques transparentes. Isso significa que, ao sacar ZEC para a sua carteira, você precisa enviá-los para o seu endereço transparente, o seu endereço ZEC público. 
-Clique [aqui](https://zechub.wiki/using-zcash/non-custodial-exchanges) para mais detalhes.
-
-![dex](/content-images/bfe2e9cf-2def-4593-b790-152e14b23da3-f94f97c7e6.webp)
-
-
-Ao fazer isso, recomendamos usar uma das seguintes [carteiras](https://zechub.wiki/wallets). 
-
-![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
-
-
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
@@ -74,18 +121,18 @@ Ao fazer isso, recomendamos usar uma das seguintes [carteiras](https://zechub.wi
   />
 </div>
 
-## Erros comuns a evitar
+## Erros comuns
 
-- **Sacar para um endereço transparente** quando a corretora oferece saques blindados: use sempre o seu z-address, se estiver disponível
-- **Pular a etapa de blindagem** depois de receber em um endereço transparente: use imediatamente o recurso "Shield Funds" da sua carteira
-- **Comprar mais do que o necessário no início**: comece com pouco para aprender o processo antes de fazer compras maiores
-
----
+- **Sacar para um endereço transparente quando há um shielded disponível.** Use o endereço shielded ou unificado quando o serviço aceitar.
+- **Deixar ZEC em um endereço transparente.** Blinde-o assim que chegar.
+- **Deixar ZEC na exchange.** A exchange detém as chaves. Saque para sua própria carteira.
+- **Comprar uma quantia grande logo de início.** Comece com pouco e confirme que o processo funciona.
+- **Confiar em uma lista em uma página wiki.** Os serviços mudam. Confirme no próprio site do serviço se ele aceita seu país, sua moeda e seu tipo de saque.
 
 ## Páginas relacionadas
 
-- [Carteiras](/using-zcash/wallets): escolha uma carteira antes de sacar de uma corretora
-- [Corretoras não custodiantes](/using-zcash/non-custodial-exchanges): lista completa de DEXs que oferecem ZEC
-- [Corretoras custodiantes](/using-zcash/custodial-exchanges): lista completa de CEXs que oferecem ZEC
-- [Pools blindados](/using-zcash/shielded-pools): por que os saques blindados são importantes
-- [Guia para novos usuários](/start-here/new-user-guide): checklist completo de primeiros passos para novos usuários do Zcash
+- [Carteiras](/using-zcash/wallets): escolha uma carteira antes de sacar
+- [Corretoras custodiais](/using-zcash/custodial-exchanges): exchanges que listam ZEC
+- [Exchanges não custodiais](/using-zcash/non-custodial-exchanges): faça swap sem uma conta
+- [Pools protegidos](/using-zcash/shielded-pools): por que saques shielded são importantes
+- [Guia para Novos Usuários](/start-here/new-user-guide): a lista completa de verificação para começar

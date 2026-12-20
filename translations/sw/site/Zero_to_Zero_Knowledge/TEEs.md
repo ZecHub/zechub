@@ -1,126 +1,62 @@
 # Zero to Zero Knowledge: Mazingira ya Utekelezaji Yanayoaminika (Trusted Execution Environments, TEEs)
 
-**Mfululizo:** Zero to Zero Knowledge
+**Mfululizo:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zero to Zero Knowledge imerejea na mada mpya!  
-Wiki hii tunachunguza **Mazingira ya Utekelezaji Yanayoaminika (TEEs)** - jinsi yanavyotumika katika sarafu za faragha (privacy coins) na matumizi mengine ya blockchain.
+Mazingira ya Utekelezaji Yanayoaminika (Trusted Execution Environment, TEE) ni eneo lililolindwa la kichakataji ambapo msimbo unaweza kuchakata data ambayo sehemu nyingine za mashine, ikiwemo mmiliki wake na mfumo endeshi, haziwezi kuisoma. Baadhi ya blockchain hutumia TEEs ili kupata faragha. Zcash haitumii TEEs: hutegemea mathibitisho ya maarifa sifuri (zero-knowledge proofs). Ukurasa huu unaeleza jinsi TEEs zinavyofanya kazi, mahali blockchain zinapozitumia, na faida na hasara zake.
 
-![Trusted Execution Environments intro](/content-images/Fquj-h2WcAIgSnL-b80c8614cd.webp)
+## Kwa nini blockchain na TEEs hutumika pamoja
 
----
+Teknolojia hizi mbili zina uwezo tofauti:
 
-## TEEs na Blockchain: Sifa Zinazokamilishana
+| | Blockchain | TEE |
+|---|---|---|
+| Upatikanaji na udumishaji wa hali | Ndiyo | Hapana: enclave haihifadhi hali yake yenyewe |
+| Uthibitishaji wa umma wa hali nzima | Ndiyo | Hapana |
+| Ukokotoaji wa faragha na wa kina | Wenye mipaka | Ndiyo |
 
-Blockchain na TEEs zina nguvu zinazokamilishana sana:
+Muundo unaozichanganya unaweza kuendesha ukokotoaji wa faragha ndani ya enclaves huku mnyororo ukihifadhi hali na rekodi ya umma.
 
-- **Blockchain** zinahakikisha upatikanaji, uhifadhi endelevu wa hali, na kuruhusu uthibitishaji wa umma wa hali nzima - lakini zina uwezo mdogo wa ukokotoaji.  
-- **TEEs** zinaweza kutekeleza kazi nzito za ukokotoaji kwa faragha - lakini hazina uhifadhi asilia wa hali.
+## Jinsi TEE inavyofanya kazi
 
-Kwa pamoja zinaweza kuunda mifumo yenye nguvu inayohifadhi faragha.
+- **Enclave.** Msimbo na data ndani ya enclave husimbwa fiche zinapokuwa kwenye kumbukumbu na kufumbuliwa fiche ndani ya kichakataji pekee.
+- **Uthibitishaji wa mbali.** Enclave inaweza kuthibitishia mhusika wa mbali kwamba ni maunzi salama halisi, kwamba programu iliyotarajiwa inaendeshwa, na kwamba haijaingiliwa. Uthibitishaji hutegemea funguo za faragha zinazohifadhiwa na maunzi, ambazo haziwezi kusomwa kutoka nje.
+- **Kufunga data.** Kwa kuwa enclave haina hifadhi ya kudumu, husimba data fiche kwa kutumia ufunguo unaotokana na CPU kabla ya kuihifadhi nje. Mfumo huohuo pekee ndio unaoweza kuifungua tena.
 
----
+## Mifano katika blockchain
 
-## Secret Network: Faragha Inayoendeshwa na TEE
+**Secret Network** ni mnyororo wa SDK wa Cosmos ambao wathibitishaji wake huendesha enclaves za Intel SGX. Miamala huchakatwa ndani ya enclaves na data hufumbuliwa fiche humo pekee, hivyo mikataba inaweza kuchakata ingizo, matokeo na hali zilizosimbwa fiche. Mbegu ya usimbaji fiche ya makubaliano huhifadhiwa ndani ya TEE ya kila mthibitishaji, na mikataba hutumia funguo za kipekee za usimbaji fiche.
 
-**Secret Network** hutumia teknolojia ya TEE (hasa Intel SGX) kutekeleza ukokotoaji kwenye pembejeo, matokeo, na hali zilizosimbwa fiche [encrypted].
+**Oasis Network** hutoa mikataba mahiri ya siri kupitia ParaTime yake ya Sapphire. Data iliyosimbwa fiche huingia kwenye TEE pamoja na mkataba, hufumbuliwa fiche na kuchakatwa humo, kisha husimbwa fiche tena kabla ya kutoka.
 
-Kila node ya validator huendesha chipu za Intel SGX. Tabaka za makubaliano na ukokotoaji zinaunganishwa:
+## TEEs na funguo za wathibitishaji
 
-- Miamala huchakatwa ndani ya enclaves salama.  
-- Data hufumbuliwa usimbaji fiche **ndani ya TEE pekee**.
+Wathibitishaji wa uthibitisho wa hisa lazima waweke funguo zao za kusaini kuwa siri, wawe mtandaoni, na waepuke kusaini ujumbe unaokinzana, jambo linaloweza kusababisha kupunguziwa hisa (slashing). TEE inaweza kuhifadhi na kutumia funguo hizo bila kuzifichua katika umbo la maandishi wazi, na hiyo ni mojawapo ya sababu zinazofanya TEEs zitumike katika miundo ya uthibitisho wa hisa.
 
-Hii ni tofauti na Zcash, inayotumia **mathibitisho ya maarifa sifuri [zero-knowledge proofs]** kwa faragha. Katika Zcash, miamala ya faragha [shielded transactions] hutangazwa na kuthibitishwa hadharani bila data ya ziada kufichuliwa kwa mtandao. Mali za Faragha za Zcash hufuata kanuni hiyo hiyo.
+## Mipaka na hatari
 
-![Secret Network TEE diagram](/content-images/FqulPjNX0AEfjRp-c7085732a2.webp)
+Faragha inayotegemea TEE hutegemea kuamini muuzaji wa chipu na maunzi. Uaminifu huo umejaribiwa:
 
-Kwa maelezo ya kina kuhusu jinsi TEEs zinavyotekelezwa kwenye Secret Network, soma makala hii bora ya @l_woetzel:  
-https://carter-woetzel.medium.com/secret-network-tees-lets-talk-fud-vulnerability-33ca94b6df38
+- **Mashambulizi ya njia saidizi na mashambulizi ya kimwili.** Watafiti wamekuwa wakitoa siri kutoka kwenye TEEs mara kwa mara. Mnamo Oktoba 2025, shambulizi la *TEE.Fail* lilionyesha kwamba mshambuliaji mwenye ufikiaji wa kimwili, akitumia kifaa maalumu kilichowekwa kati ya kichakataji na kumbukumbu ya DDR5, angeweza kutoa funguo kutoka kwenye SGX na TDX za Intel na kutoka kwenye AMD SEV-SNP. Funguo za uthibitishaji zilizotolewa zinaweza kumwezesha mshambuliaji kujifanya kuwa maunzi salama halisi. Tazama [ripoti ya The Hacker News](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html).
+- **Msimamo wa wauzaji.** Intel na AMD wamesema kuwa mashambulizi ya kimwili yako nje ya ulinzi unaotolewa na bidhaa hizi. Watafiti hawakuripoti ushahidi wowote wa matumizi ya shambulizi hilo katika mazingira halisi.
+- **Maana yake.** TEE huwa na ulinzi imara zaidi dhidi ya washambuliaji wa mbali. Mwendeshaji wa node mwenye ufikiaji wa kimwili wa mashine ni aina tofauti ya tishio.
 
----
+## Ulinganisho na Zcash
 
-## Jinsi Secret Network Inavyolinda Funguo na Hali
+| | Faragha inayotegemea TEE | Mabwawa ya faragha ya Zcash |
+|---|---|---|
+| Faragha hutokana na nini | Utengaji wa maunzi | Mathibitisho ya maarifa sifuri |
+| Unachopaswa kuamini | Muuzaji wa chipu, uthibitishaji na usalama wa kimwili wa node | Kriptografia na utekelezaji wa itifaki |
+| Data inayoonekana kwa wathibitishaji | Hufumbuliwa fiche ndani ya enclaves | Haipatikani: wathibitishaji hukagua mathibitisho pekee |
+| Maunzi yakivunjwa | Data inaweza kufichuliwa | Haihusiki |
 
-- **Mbegu ya usimbaji fiche ya makubaliano [consensus encryption seed]** ya mtandao huhifadhiwa ndani ya TEE ya kila validator.  
-- Mikataba hutumia funguo za kipekee za usimbaji fiche zisizoweza kughushiwa.  
-- Mikataba ya Secret huendeshwa kwenye moduli ya ukokotoaji ya SDK ya Cosmos lakini inasaidia pembejeo/matokeo na hali zilizosimbwa fiche.
+Katika Zcash, miamala ya faragha hutangazwa na kukaguliwa hadharani, na thibitisho halifichui chochote zaidi ya uhalali. Zcash Vipengee vya Faragha hufuata mfumo huohuo.
 
----
+## Zcash na uthibitisho wa hisa
 
-## Uthibitishaji wa Mbali
+Utafiti wa Zcash kuhusu uthibitisho wa hisa umeibua [Crosslink](/zcash-tech/crosslink-protocol), itifaki mseto inayopendekezwa ambayo huongeza tabaka la ukamilishaji la uthibitisho wa hisa kwenye mnyororo wa uthibitisho wa kazi wa Zcash. Tazama ukurasa huo kwa maelezo ya muundo na hali yake.
 
-**Uthibitishaji wa Mbali (Remote Attestation)** ni mchakato wa kuthibitisha kwamba enclave inaendeshwa katika mazingira halisi ya maunzi salama.
+## Usomaji zaidi
 
-Humruhusu mhusika wa mbali kuthibitisha:
-- Programu sahihi inaendeshwa  
-- Programu haijaharibiwa au kubadilishwa  
-- Inatekelezwa kwa usalama ndani ya enclave ya Intel SGX
-
-![Remote Attestation explanation](/content-images/FqumRjoWwAAeT-M-6eff73af4d.webp)
-
-Enclaves pia zina funguo binafsi za kutia saini na uthibitishaji ambazo haziwezi kufikiwa kutoka nje.
-
-![Enclave key protection](/content-images/Fqumv83XoAQq-MO-47c3ab77e0.webp)
-
----
-
-## Kufunga Data
-
-Kwa kuwa enclaves hazina hali, wakati mwingine data lazima ihifadhiwe nje katika kumbukumbu isiyoaminika.  
-
-**Kufunga Data (Data Sealing)** husimba fiche data ndani ya enclave kwa kutumia ufunguo unaotokana na CPU. Block iliyosimbwa fiche inaweza kufumbuliwa usimbaji fiche kwenye **mfumo huo huo pekee**.
-
-![Data Sealing diagram](/content-images/FqunBwyWYAA-TR3-933c2b0e6f.webp)
-
----
-
-## Oasis Network
-
-**Oasis Network** pia hutumia TEEs kupitia ParaTime yake ya siri (kwa mfano Sapphire na Cipher).
-
-Data iliyosimbwa fiche huingia kwenye TEE pamoja na mkataba mahiri [smart contract]. Hufumbuliwa usimbaji fiche, huchakatwa, na kusimbwa fiche tena kabla ya kuondoka kwenye enclave.
-
-![Oasis Network TEE flow](/content-images/FqunJRDXwAMt4Ob-0e7969c7a8.webp)
-
----
-
-## TEEs katika Mitandao ya Proof-of-Stake
-
-Blockchain nyingi za Proof-of-Stake (zikiwemo Secret na Oasis) hutumia **Tendermint** kama mfumo wao wa makubaliano.
-
-Kwa validators wa PoS:
-- Funguo lazima zisimamiwe kwa usalama na zisiwe wazi kamwe katika maandishi wazi.  
-- Validators lazima waendelee kuwa mtandaoni (adhabu za kutokuwa mtandaoni hutumika).  
-- Kutia saini ujumbe unaokinzana kunaweza kusababisha slashing.
-
-**TEEs** zinafaa sana kwa kutengeneza na kutumia funguo za validator kwa usalama.
-
-![Tendermint & PoS security](/content-images/Fqun0HEX0AAooxW-7f6163ae1e.webp)
-
----
-
-## Zcash na Utafiti wa Proof-of-Stake
-
-Zcash inatafiti kwa bidii uhamaji kuelekea Proof-of-Stake.
-
-- Soma utafiti: https://electriccoin.co/blog/zcash-proof-of-stake-research/  
-- Tazama sehemu hii kutoka kwa Community Call ya Zcash Foundation inayoeleza miundo tofauti ya PoS na athari zake kwa faragha:
-  
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/22a-ROcb3AQ"
-    title="PoS designs"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-**Mjadala Asili wa ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1633579659282587651
-
----
-
-*Ukurasa huu ulikusanywa kutoka kwa mjadala asili wa Zero to Zero Knowledge kwa ajili ya wiki ya ZecHub.*
+- [Crosslink Itifaki](/zcash-tech/crosslink-protocol)
+- [The Hacker News: Shambulizi la njia saidizi la TEE.Fail](https://thehackernews.com/2025/10/new-teefail-side-channel-attack.html)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): mfululizo mzima

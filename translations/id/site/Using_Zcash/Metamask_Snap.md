@@ -1,197 +1,110 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
-</a>
+# MetaMask Zcash Snap Panduan Integrasi
 
-# Panduan Integrasi MetaMask Zcash Snap
+Gunakan ZEC pribadi dan terlindungi dari dalam MetaMask. Zcash Snap, yang dibuat oleh ChainSafe, diaudit oleh Hacken, dan tercantum di Direktori Snaps resmi MetaMask, menambahkan akun Zcash ke dompet yang sudah kamu miliki. Kamu tidak memerlukan software Zcash terpisah.
 
-> Simpan dan kirim ZEC terlindungi dari ekstensi browser MetaMask, menggunakan Zcash Snap milik ChainSafe dan dompet web WebZjs.
+<div>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Cara menggunakan ZEC di Metamask"></iframe>
+</div>
 
-## Singkatnya
+## Sebelum memulai
 
-* ChainSafe Zcash Snap menambahkan ZEC terlindungi ke MetaMask di desktop (Chrome, Edge, Firefox). Tidak diperlukan perangkat lunak Zcash terpisah.
-* Kunci Zcash kamu berasal dari frasa pemulihan MetaMask kamu. Satu frasa tersebut kini melindungi ETH kamu dan ZEC kamu.
-* Kamu mengelola ZEC melalui dompet WebZjs di webzjs.chainsafe.dev, bukan dalam daftar aset milik MetaMask sendiri.
-* Akun kamu mendapatkan alamat terpadu, sehingga pengirim membayar kamu melalui pool paling privat yang mereka dukung.
-* Danai dengan melakukan swap (misalnya ETH ke ZEC) atau dengan menarik ZEC dari exchange ke alamat terlindungi kamu.
-* Pemulihan: instal ulang MetaMask dan Snap, lalu impor frasa pemulihan kamu yang sudah ada.
+- **MetaMask di desktop.** Ekstensi untuk Chrome, Edge, atau Firefox, dengan [versi terbaru](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) agar Snaps didukung.
+- **Frasa pemulihan yang sudah dicadangkan.** Snap menurunkan kunci Zcash dari akun MetaMask kamu.
+- **Koneksi yang stabil.** Dompet perlu disinkronkan dengan jaringan Zcash.
+- **Dana.** ETH untuk ditukar dengan ZEC, atau ZEC yang ditarik dari exchange.
 
-## Penjelasan Inti
+> **Lindungi frasa pemulihanmu.** Frasa ini mengendalikan ETH dan ZEC kamu.
 
-Sebuah MetaMask Snap adalah add-on kecil yang terisolasi dalam sandbox dan mengajarkan MetaMask sebuah blockchain baru. Zcash Snap, yang dibuat oleh ChainSafe dan diaudit oleh Hacken, memungkinkan MetaMask menurunkan key Zcash dari frasa pemulihan kamu yang sudah ada dan menandatangani transaksi Zcash.
+## 1. Instal Zcash Snap
 
-MetaMask sendiri tidak menampilkan saldo ZEC. Sebagai gantinya, dompet web WebZjs terhubung ke Snap, melakukan sinkronisasi dengan jaringan Zcash melalui server lightwalletd, dan menampilkan alamat serta saldo kamu. Proof terlindungi dihitung di browser kamu dengan WebAssembly, sehingga pengiriman dapat memerlukan waktu sejenak.
+1. Buka [MetaMask Direktori Snaps](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).
+2. Cari **Zcash Dompet Terlindungi** (juga tercantum sebagai **WebZjs Zcash Snap**) yang diterbitkan oleh ChainSafe.
+3. Klik **Tambahkan ke MetaMask**.
+4. Tinjau dan setujui izin berikut: **Kelola akun Zcash** dan **Simpan data di perangkatmu**.
 
-Langkah-langkah di bawah ini mencakup pemasangan Snap, menghubungkan WebZjs, mendanai dompet, mengirim dan menerima, serta memeriksa bagian-bagian dari alamat terpadu kamu.
+![Installing the Zcash Snap from the MetaMask Snaps Directory](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
-## Panduan Lengkap
+## 2. Tambahkan jaringan (opsional)
 
-Untuk panduan lengkap dan penjelasan visual, tonton [**panduan YouTube ini**](https://www.youtube.com/watch?v=UJh9Ilkohdw): 
+Menambahkan jaringan bersifat opsional. Ini memberikan detail jaringan dan tautan penjelajah bagi MetaMask. Di MetaMask, pilih **Tambahkan jaringan** dan masukkan nilai di bawah ini.
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/UJh9Ilkohdw"
-    title="Cara menggunakan ZEC di Metamask"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div >
-     
+**BNB Smart Chain**
 
-MetaMask kini mendukung **Zcash terlindungi (ZEC)** melalui **Snap Zcash yang dikembangkan oleh ChainSafe**, memungkinkan kamu untuk mengirim, menerima, dan mengelola ZEC pribadi secara langsung di dompet browser kamu. Telah diaudit oleh **Hacken** dan terdaftar dalam **Direktori Snap MetaMask resmi**, fitur ini **tidak memerlukan software Zcash terpisah** - hanya perlu MetaMask dan Snap tersebut.
+| Kolom | Nilai |
+| --- | --- |
+| Nama | BNB Smart Chain |
+| URL RPC | `https://bsc-dataseed.binance.org` |
+| ID Chain | 56 |
+| Simbol | BNB |
+| Penjelajah blok | `https://bscscan.com` |
 
----
+![Adding a custom network in MetaMask](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
 
-## **Prasyarat**
+**Mainnet Zcash**
 
+| Kolom | Nilai |
+| --- | --- |
+| Nama | Mainnet Zcash |
+| URL RPC | `https://zjs.zec.rocks` |
+| Simbol | ZEC |
 
-> **Ekstensi MetaMask of [**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/) (hanya desktop) - Chrome, Edge, atau Firefox.
-> Akun MetaMask - Frasa pemulihan aman; Snap menurunkan key Zcash darinya.  
-> Koneksi Internet Stabil - Untuk sinkronisasi dengan jaringan Zcash.  
-> Dana - ETH untuk swap ke ZEC atau ZEC dari sebuah exchange.
+`https://zjs.zec.rocks` adalah server lightwalletd yang kompatibel dengan WebZjs (gRPC-web), yang dijalankan oleh zec.rocks (@emersonian). Untuk testnet, gunakan `https://zjs.zec.rocks/testnet`. Jika kamu meng-host dompet web WebZjs sendiri, tetapkan nilai ini sebagai `LIGHTWALLETD_PROXY`.
 
-> **Tip:** Lindungi frasa pemulihan MetaMask kamu - ini mengontrol ETH dan ZEC.
+## 3. Hubungkan ke dompet WebZjs
 
----
+1. Buka [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).
+2. Klik **Hubungkan MetaMask Snap**.
 
-## **1. Instal Zcash Snap**
+![WebZjs wallet connection screen](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
-1. Buka [**MetaMask Direktori Snaps**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).  
-2. Cari [**"Zcash Shielded Wallet"**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/) atau [**"WebZjs Zcash Snap"**](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).  
-3. Klik **Instal/Tambah ke MetaMask**.
-4. Setujui izin seperti:
-   ```
-      Manage Zcash accounts 
-      Store data on your device
-   ```
+3. Setujui koneksi di MetaMask.
+4. Tinjau ringkasan akunmu, yang menampilkan Alamat Terpadu dan alamat Transparan.
+5. Tunggu hingga sinkronisasi selesai sebelum menggunakan dompet.
 
-![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+![Account summary with Unified and Transparent addresses](/content-images/r17c_Mhdel-f4963826d5.webp)
 
+## 4. Isi saldo dompetmu
 
----
+- **Tukar ETH dengan ZEC.** Gunakan layanan seperti LeoDex dan kirim ZEC ke alamat terlindungimu.
+- **Tarik dari exchange.** Kirim ZEC yang kamu beli ke alamat terlindungi WebZjs milikmu.
 
-## **2. (Opsional) Tambahkan Jaringan Zcash**
+![Swapping ETH for ZEC with LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
-Di MetaMask, pilih **Add Network** dan masukkan:
+> **Tetap terlindungi.** Gunakan alamat terlindungimu untuk privasi penuh.
 
-Untuk **BNB SmartChain**;
-```markdown
--  Name: BNB Smart Chain
--  RPC URL: https://bsc-dataseed.binance.org
--  Chain ID: 56
--  Symbol: BNB
--  Block Explorer URL: https://bscscan.com
-```
-Ini memungkinkan informasi jaringan dan tautan explorer.
-![Add-a-custom-Net....](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
+## 5. Kirim dan terima ZEC
 
-Untuk **Mainnet Zcash**;
-```markdown
-- Name: Zcash Mainnet  
-- RPC URL: https://zjs.zec.rocks 
-- Symbol: ZEC
-```
-`https://zjs.zec.rocks` adalah server lightwalletd yang kompatibel dengan WebZjs (gRPC-web) yang dijalankan oleh [zec.rocks](https://zec.rocks) (@emersonian). Untuk testnet, gunakan `https://zjs.zec.rocks/testnet`. Jika kamu menjalankan dompet web WebZjs sendiri, ini adalah nilai yang harus diatur sebagai `LIGHTWALLETD_PROXY`.
+1. Di WebZjs, buka **Transfer Saldo**.
+2. Masukkan **alamat penerima terlindungi** dan **jumlahnya**.
 
----
+![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-## **3. Hubungkan ke Dompet ChainSafe WebZjs**
+3. Konfirmasikan transaksi dengan menandatanganinya di MetaMask.
 
-1. Kunjungi [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).  
-2. Klik **Hubungkan MetaMask Snap**.  
+Dana yang diterima akan muncul di WebZjs setelah transaksi dikonfirmasi.
 
-![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+## 6. Verifikasi dan atasi masalah
 
-3. Setujui koneksinya.  
-4. Lihat ringkasan akun Zcash kamu, termasuk:
-   - Alamat terpadu dan alamat transparan
+MetaMask tidak mencantumkan ZEC secara langsung, jadi periksa **WebZjs** untuk melihat saldo terbarumu. Jika terjadi masalah:
 
-![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
+- Pastikan kamu menginstal ChainSafe Snap resmi.
+- Periksa apakah pengaturan jaringanmu sudah benar.
+- Periksa apakah format alamatnya sudah benar.
+- Hubungkan kembali dengan **Hubungkan Snap** jika diperlukan.
 
+> **Tips keamanan.** Instal hanya ChainSafe Snap yang telah diaudit, dan tinjau izinnya sebelum menyetujuinya.
 
-5. Tunggu hingga sinkronisasi selesai.
+## 7. Periksa komponen alamatmu
 
+1. Buka bagian **Terima**. Alamat Terpadu ditampilkan secara default.
+2. Salin alamat tersebut dan tempelkan ke bilah pencarian [ZecBlock](https://zecblock.com).
+3. Penjelajah mencantumkan setiap komponen Alamat Terpadu: alamat **Orchard**, **Sapling**, dan **Transparan**.
 
+![Unified Address components in the block explorer](/content-images/SyPR2f2_gg-3907c5bf58.webp)
 
+## Hal yang perlu diketahui
 
----
-
-## **4. Isi Dompet Kamu**
-
-> **Swap ETH -> ZEC** - Gunakan layanan seperti **LeoDex** dan kirim ke alamat terlindungi kamu.  
-> **Penarikan Exchange** - Tarik ZEC yang telah dibeli ke alamat terlindungi WebZjs kamu.  
-
-![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
-
-
-> => Gunakan alamat (z) terlindungi untuk **privasi penuh**.
-
----
-
-## **5. Kirim / Terima ZEC**
-
-1. Di **WebZjs**, buka **Transfer Balance**.  
-2. Masukkan:
-```
-   - Shielded recipient address  
-   - Amount
-```
-   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
-
-4. Konfirmasi transaksi di MetaMask (tandatangani transaksi tersebut).  
-5. Dana yang diterima akan muncul di WebZjs setelah konfirmasi.
-
----
-
-## **6. Verifikasi / Pemecahan Masalah**
-
-> Periksa **WebZjs** untuk saldo terbaru **(MetaMask tidak mencantumkan ZEC secara langsung)**.  
-> Jika terjadi masalah:
-  ```
-  - Confirm you have the official ChainSafe Snap.  
-  - Check correct network settings.  
-  - Ensure correct address format.  
-  - Reconnect via **Connect Snap** if needed.
-  ``` 
-
-> **Tips Keamanan:** Hanya instal **ChainSafe Snap yang telah diaudit**; tinjau izin sebelum menyetujui.
-
----
-
-## **7. Periksa Komponen Alamat**
-
-1. Buka bagian **Terima** - Alamat Terpadumu akan ditampilkan secara default.  
-2. Salin Alamat Terpadu dan kunjungi [ZcashPenjelajah Blok](https://mainnet.zcashexplorer.app/).  
-3. Tempel Alamat Terpadumu ke dalam bilah pencarian.  
-4. Kamu sekarang akan melihat semua komponen Alamat Terpadu, yang mencakup:
-``` 
-   Orchard Address  
-   Sapling Address  
-   Transparent Address
-``` 
-
-![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
-
-
-
----
-
-## **Catatan Tambahan**
-
-> Gunakan [**versi MetaMask terbaru**](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) - rilis publik mendukung Snaps.  
-> Proof terlindungi mungkin memakan waktu, WebAssembly menangani komputasi di dalam browser.  
-> Pemulihan sangat mudah, instal MetaMask dan Snap tersebut, lalu impor frasa pemulihan kamu yang sudah ada.  
-> Snap ini secara default menggunakan **ZEC terlindungi**, alamat transparan **bukan merupakan fokus utama**.  
-> Gunakan [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app) untuk konfirmasi transaksi.
-
-
-
-
-
-
-
-
-
-
-
+- Proof terlindungi dapat memerlukan sedikit waktu. WebAssembly menjalankan komputasi di browser kamu.
+- Pemulihan mudah dilakukan: instal MetaMask dan Snap, lalu impor frasa pemulihan yang sudah kamu miliki.
+- Snap secara default menggunakan ZEC terlindungi. Alamat transparan bukan fokusnya.
+- Gunakan [zecblock.com](https://zecblock.com) untuk mengonfirmasi transaksi.

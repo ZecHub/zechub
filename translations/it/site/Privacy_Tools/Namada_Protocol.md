@@ -1,66 +1,61 @@
-[![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Namada_Protocol.md)
+[![Modifica pagina](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Namada_Protocol.md)
 
-# Protocollo Namada
+# Namada Protocol
 
-![Namada Logo](/content-images/logo-2067e2533d.webp)
+Namada è una blockchain proof-of-stake di livello 1, progettata per la privacy interchain e indipendente dagli asset. Qualsiasi asset che raggiunga Namada, fungibile o meno, può essere trasferito tramite un unico pool schermato condiviso, che utilizza una versione potenziata del design Sapling di Zcash.
 
-
-## Cos'è Namada?
+> **Stato.** La mainnet di Namada è stata lanciata a dicembre 2024. L’alleanza con Zcash descritta di seguito è nata come proposta nel 2023. L’airdrop schermato ZEC–NAM era ancora in fase di definizione nelle discussioni del Zcash Community Forum nel 2025 e nel 2026, e non è stato confermato che il bridge Zcash–Namada sia operativo. Consultate [forum](https://forum.zcashcommunity.com) e [namada.net](https://namada.net/blog) prima di fare affidamento su uno dei due.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Wg_WtPdBig0"
-    title="Spiegazione di Zcash: alleanza strategica tra Namada e Zcash"
+    title="Zcash Explained: Namada-Zcash Strategic Alliance"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-Il protocollo Namada è una piattaforma Layer 1 basata sul consenso proof-of-stake, progettata per offrire privacy interchain indipendente dagli asset. Attraverso il protocollo Inter-Blockchain Communication (IBC), Namada si integra perfettamente con chain a finalità rapida, consentendo un'interoperabilità fluida. Inoltre, Namada stabilisce un bridge bidirezionale trustless con Ethereum, facilitando una comunicazione sicura e affidabile tra le due reti.
+## Come funziona la privacy
 
-Namada dà priorità alla privacy implementando una versione migliorata del circuito Multi-Asset Shielded Pool (MASP). Questa versione aggiornata consente a tutti i tipi di asset, inclusi token fungibili e non fungibili, di utilizzare un insieme schermato condiviso proprio come quello di Zcash. Di conseguenza, il trasferimento degli asset supportati su Namada diventa difficilmente identificabile grazie all'elevato livello di privacy coinvolto. Inoltre, l'ultimo aggiornamento del circuito Multi Asset Shielded Pool abilita le ricompense dell'insieme schermato, una funzionalità o un incentivo rivoluzionario che assegna risorse per promuovere la privacy come bene pubblico.
+Namada utilizza il **Multi-Asset Shielded Pool (MASP)**, una versione potenziata del circuito Sapling di Zcash. Tutti gli asset supportati, compresi gli NFT collegati tramite bridge da Ethereum, ATOM e NAM, condividono lo stesso insieme schermato, perciò un trasferimento schermato ha lo stesso aspetto indipendentemente da ciò che trasferisce.
 
-## Bridge Ethereum + compatibile con IBC
+![Diagramma della transazione di asset schermati](/content-images/image-1-512c639d56.webp)
 
-L'integrazione del bridge Ethereum in Namada elimina la necessità di un protocollo separato, poiché diventa parte integrante dell'ecosistema di Namada. Ai validatori all'interno di Namada è affidata l'esecuzione del bridge insieme al protocollo centrale di Namada. Questi validatori fungono anche da relayer quando trasferiscono asset verso Namada, rendendo superfluo il coinvolgimento di attori aggiuntivi. D'altra parte, quando gli asset vengono trasferiti verso Ethereum, sono coinvolte parti esterne, note come relayer, sebbene non abbiano alcuna responsabilità nella convalida o nella protezione del bridge.
+- **Un unico insieme condiviso.** La privacy non è suddivisa tra gli asset. Un token con poco volume ottiene la stessa protezione di uno molto utilizzato, e un maggior numero di utenti migliora l’insieme per tutti.
+- **zk-SNARKs per tutti i token.** Namada trasferisce privatamente token nativi e non nativi, fungibili e non fungibili, con zk-SNARKs, proprio come Zcash fa per ZEC.
+- **Ricompense per l’insieme schermato.** Il circuito MASP aggiornato include un Convert Circuit che premia chi detiene asset schermati. Namada considera l’insieme schermato un bene pubblico non esclusivo e anti-rivale, e le ricompense finanziano la privacy in quanto tale.
 
-![Diagramma del bridge Ethereum](/content-images/image-0fd8f754ba.webp)
+Per saperne di più, leggete [introduzione al protocollo](https://namada.net/blog/what-is-namada) di Namada.
 
-Il protocollo Namada è inoltre in grado di connettersi perfettamente a qualsiasi chain a finalità rapida che supporti il protocollo Inter-Blockchain Communication (IBC). Per quanto riguarda l'interoperabilità con Ethereum, Namada implementa un bridge Ethereum specializzato e sicuro che opera in modo trustless. Questo bridge è progettato attentamente per dare priorità alla sicurezza, imponendo controlli di flusso per tutte le connessioni bridge e trattando qualsiasi trasferimento Ethereum difettoso come una grave infrazione che può comportare penalità di slashing.
+## Connessione ad altre chain
 
-## Ricompense dell'insieme schermato
+- **IBC.** Namada si connette a qualsiasi chain con finalità rapida che supporti il protocollo Inter-Blockchain Communication.
+- **Bridge Ethereum.** Un bridge bidirezionale trustless fa parte del protocollo stesso, anziché essere un sistema separato. I validatori di Namada lo gestiscono insieme al software principale e fungono da relayer per i trasferimenti verso Namada. Per i trasferimenti verso Ethereum si utilizzano relayer esterni, che non hanno alcuna responsabilità nella convalida o nella sicurezza del bridge.
+- **Sicurezza.** Il bridge applica controlli sui flussi a ogni connessione, e i trasferimenti Ethereum non validi sono considerati un’infrazione che può comportare lo slashing.
 
-Nell'ultimo aggiornamento del protocollo [Namada](https://namada.net/blog/what-is-namada), gli utenti che detengono asset schermati sono incentivati a partecipare attivamente all'insieme schermato condiviso. Ciò è possibile grazie all'integrazione del circuito MASP aggiornato, che ora include l'innovativo Convert Circuit. Sfruttando questa nuova funzionalità, Namada incoraggia gli utenti a contribuire all'insieme schermato condiviso detenendo asset schermati.
+![Diagramma del bridge di Ethereum](/content-images/image-0fd8f754ba.webp)
 
-In Namada, l'insieme schermato è considerato un bene pubblico non esclusivo e non rivale. Ciò significa che, man mano che più persone utilizzano trasferimenti schermati, il livello delle garanzie di privacy migliora per ciascun partecipante. Il protocollo riconosce l'importanza dell'adozione e della partecipazione collettive per migliorare la privacy di tutti gli utenti. Pertanto, incentivando gli utenti a detenere asset schermati e a contribuire all'insieme schermato condiviso, Namada favorisce un ecosistema della privacy più forte e robusto.
+## Velocità e commissioni
 
-## Transazione di asset schermati
+Namada abbina la generazione rapida delle prove al moderno consenso Byzantine Fault Tolerant (BFT). Prove meno costose rendono rapida la verifica dei trasferimenti schermati, mentre il consenso BFT garantisce la finalità: una volta confermata, una transazione è irreversibile, eliminando il rischio di doppia spesa o rollback. Il progetto afferma che questo permette commissioni basse e conferme rapide.
 
-Il MASP ([Multi-Asset Shielded Pool](https://docs.namada.net/users/shielded-accounts)) estende il circuito Sapling di Zcash per supportare trasferimenti schermati di asset nativi e non nativi. Condividere una pool non significa che la privacy sia indipendente dall'uso di un asset. La documentazione di Namada spiega che gli asset dello stesso tipo condividono un insieme di anonimato e che gli schemi pubblici di schermatura e de-schermatura possono comunque rivelare l'origine di un asset.
+## Namada e Zcash
 
-![Diagramma di transazione con asset schermati](/content-images/image-1-512c639d56.webp)
+Nella sua [RFC per un’alleanza strategica](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash), il team Namada ha proposto tre iniziative a beneficio dei due asset, delle chain e delle community:
 
-Ad esempio, se un solo account scherma BTC e in seguito li preleva verso lo stesso account, quei punti di ingresso e di uscita pubblici possono essere collegati anche se i fondi si sono spostati privatamente all'interno della MASP. Quando sono più account a schermare BTC, un prelievo successivo potrebbe invece appartenere a uno qualsiasi di quegli account. Contano la partecipazione e lo schema delle transazioni; la dimensione della pool condivisa da sola non garantisce la stessa privacy per ogni asset.
+1. **Un fondo per le sovvenzioni** destinato a finanziare progetti a vantaggio sia di Zcash sia di Namada.
+2. **Un airdrop di NAM** ai detentori di ZEC.
+3. **Un bridge con fiducia minimizzata** tra Zcash e Namada. I detentori di ZEC (Zolders) potrebbero così usare ZEC su Namada e, tramite esso, accedere agli ecosistemi più ampi di Cosmos ed Ethereum.
 
-## Meno commissioni e transazioni rapide
+![Diagramma dell’alleanza strategica Namada-Zcash](/content-images/image-2-68804c60f3.webp)
 
-Namada combina due elementi chiave per offrire velocità e finalità delle transazioni: la generazione rapida delle prove e il moderno consenso Byzantine Fault Tolerant (BFT). Queste due funzionalità consentono a Namada di raggiungere una velocità di elaborazione delle transazioni paragonabile a Visa, una nota rete di pagamento riconosciuta per le sue elevate capacità di throughput. La generazione rapida delle prove si riferisce alla produzione efficiente di prove crittografiche che convalidano la correttezza e l'integrità delle transazioni sulla blockchain. Utilizzando tecniche e ottimizzazioni avanzate, il protocollo Namada riduce al minimo il sovraccarico computazionale necessario per generare queste prove, ottenendo una verifica e una conferma rapide delle transazioni.
+La discussione continua sul [Forum della comunità Zcash](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372).
 
-Inoltre, Namada utilizza moderni algoritmi di consenso BFT, che garantiscono l'integrità e l'accordo sulle transazioni nell'intera rete. Questi meccanismi di consenso consentono a Namada di raggiungere il consenso sull'ordine e sulla validità delle transazioni, fornendo una solida garanzia di finalità. Con la finalità, le transazioni sono considerate irreversibili, riducendo il rischio di doppia spesa o annullamento delle transazioni. Namada segue un approccio simile ad Anoma, un altro protocollo noto per le sue soluzioni di scalabilità. Namada adotta istanze frattali, che consentono la creazione di chain annidate all'interno della blockchain principale. Questa struttura frattale consente la scalabilità orizzontale distribuendo il carico tra più istanze, migliorando la capacità e le prestazioni complessive della rete.
+## Link
 
-## Alleanza strategica tra Namada e Zcash
-
-Secondo una recente pubblicazione disponibile sul [blog del protocollo Namada](https://namada.net/blog/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash), il team dietro il protocollo Namada è lieto di presentare una proposta e una richiesta di commenti (RFC) per un'alleanza strategica tra gli asset, le chain e le community di Namada e Zcash.
-
-![Diagramma dell'alleanza strategica Namada-Zcash](/content-images/image-2-68804c60f3.webp)
-
-L'alleanza proposta comprende tre elementi principali. Innanzitutto, verrà creata una pool di finanziamenti per finanziare progetti che portino vantaggi sia a Zcash sia a Namada. In secondo luogo, un airdrop di token NAM verrà assegnato ai detentori di ZEC. Infine, è previsto un piano per stabilire un bridge con fiducia ridotta che colleghi Zcash e Namada. Una volta implementato, questo bridge consentirà ai detentori di ZEC, chiamati Zolders, di utilizzare i propri ZEC su Namada. Inoltre, gli Zolders avranno l'opportunità di accedere agli ecosistemi più ampi di Cosmos ed Ethereum attraverso Namada. Puoi scoprire di più sull'alleanza strategica nel [forum della community di Zcash](https://forum.zcashcommunity.com/t/rfc-proposal-for-a-strategic-alliance-between-namada-and-zcash/44372)
-
-## Link di riferimento
-
-- [Video ufficiale del protocollo Namada](https://www.youtube.com/watch?v=Wg_WtPdBig0)
-- [Sito web ufficiale del protocollo Namada](https://namada.net/)
+- [Sito web di Namada](https://namada.net/)
 - [Blog di Namada](https://namada.net/blog)
 - [Documentazione di Namada](https://docs.namada.net/)
+- [Video ufficiale: alleanza strategica Namada–Zcash](https://www.youtube.com/watch?v=Wg_WtPdBig0)

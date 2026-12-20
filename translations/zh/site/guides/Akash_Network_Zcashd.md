@@ -24,7 +24,7 @@
 
 ## 您将部署的内容
 
-一个完整的 zcashd 节点，它将：
+本指南最初编写时部署了一个 zcashd 节点，它将（现已无法运行，请参阅顶部的通知）：
 
 -> 同步整个 Zcash blockchain（主网超过 350GB，测试网约 40GB）
 
@@ -46,7 +46,7 @@
 
 -> zcashd 的钱包[wallet]已由 [Zallet](/using-zcash/zallet-quick-reference-guide) 取代
 
--> 如果您需要钱包功能或特定 RPC API，请使用 zcashd
+-> 如需钱包[wallet]功能，请使用 [Zallet](/using-zcash/zallet-quick-reference-guide)；如需节点[node] RPC，请使用 [Zebra](/guides/akash-network-zebra)。请勿部署新的 zcashd 节点
 
 
 ### **重要提示：Akash 上的端口映射**

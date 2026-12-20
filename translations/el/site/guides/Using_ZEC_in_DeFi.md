@@ -69,7 +69,7 @@
 
 Η διαλειτουργικότητα είναι κρίσιμο στοιχείο στην ανάπτυξη του DeFi, επειδή επιτρέπει σε assets από ένα συγκεκριμένο blockchain να συμμετέχουν σε μια ψηφιακή οικονομία μεταξύ δικτύων. 
 
-Μάθε περισσότερα στο: [ZenRock Bridge Μάθε](https://docs.zenrocklabs.io/)
+Μάθε περισσότερα στο: [ZenRock Bridge Μάθε](https://github.com/Zenrock-Foundation/zrchain/tree/main/docs)
 
 <div class="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe width="560" height="315" src="https://www.youtube.com/embed/GUczWBmO74M?si=fzuxS1HzshFqxNHc" title="ZR Talks Ep.10, ZenRock co-founders Aditya Dave and Jack Krevitt discuss Zcash on Solana." allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -120,11 +120,9 @@
 
 ## Protocol Templar
 
-Το [Templar Protocol](https://www.templarfi.org/) είναι ένα πρωτόκολλο DeFi που επικεντρώνεται στην ανάπτυξη χρηματοοικονομικών λύσεων που διατηρούν την ιδιωτικότητα.
+Το [Templar Protocol](https://app.templarfi.org/) είναι ένα υπερεξασφαλισμένο πρωτόκολλο δανεισμού στο NEAR. Κάθε αγορά είναι ένα απομονωμένο, αμετάβλητο έξυπνο συμβόλαιο που συνδυάζει ένα περιουσιακό στοιχείο εγγύησης με ένα περιουσιακό στοιχείο δανεισμού. Οι εγγυήσεις που διατηρούνται σε άλλες αλυσίδες φτάνουν στο NEAR μέσω [NEAR Intents](https://docs.near.org/chain-abstraction/intents/overview).
 
-Συνδυάζοντας έννοιες DeFi με τεχνολογία ιδιωτικότητας blockchain, το Protocol Templar στοχεύει να δημιουργήσει χρηματοοικονομικές εφαρμογές που παραμένουν ανοιχτές ενώ προστατεύουν τα ευαίσθητα δεδομένα των χρηστών.
-
-Για το οικοσύστημα Zcash, αυτή η προσέγγιση ευθυγραμμίζεται με το όραμα ανάπτυξης χρηματοοικονομικών υπηρεσιών που διατηρούν την ιδιωτικότητα, βασισμένων σε τεχνολογία μηδενικής γνώσης. Η ενσωμάτωση της τεχνολογίας ιδιωτικότητας με το DeFi επιτρέπει τη δημιουργία χρηματοοικονομικών υπηρεσιών που είναι πιο ασφαλείς, ιδιωτικές και προσανατολισμένες στον χρήστη.
+Για το οικοσύστημα Zcash, το Templar παραθέτει μια αγορά που δέχεται το ZEC (μέσω του NEAR Intents) ως εξασφάλιση για να δανειστείς USDC στο Stellar. Αυτό επιτρέπει στους κατόχους ZEC να δανειστούν έναντι της θέσης τους χωρίς να την πουλήσουν. Έλεγξε τις τρέχουσες αναλογίες εξασφάλισης και τις πηγές oracle στις παραμέτρους κινδύνου [Templar](https://docs.templarfi.org/guide/risk-parameters.html) πριν το χρησιμοποιήσεις και σημείωσε ότι οι θέσεις δανεισμού μπορούν να ρευστοποιηθούν αν πέσει η αξία της εξασφάλισης.
 
 Μάθε περισσότερα στο: [Templar Protocol Μάθε](https://docs.templarfi.org/guide/)
 

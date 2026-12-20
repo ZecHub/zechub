@@ -76,5 +76,5 @@ ZcashはXで活発なグローバルプレゼンスを持っています。フ�
 - [Zcash コミュニティウェブサイト](https://www.zcashcommunity.com/)
 - [ZecHub ウィキ](https://zechub.wiki)
 - [Zcash 助成金ハブ](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash グローバルアンバサダー](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - このウィキにあるプログラム概要（zcashambassadors.comはオフラインです）
+- [Zcash グローバルアンバサダー](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - このウィキにあるプログラム概要
 - [ZEC Bounties](https://bounties.zechub.wiki/)

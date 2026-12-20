@@ -24,7 +24,7 @@ Panduan untuk menerapkan zcashd Zcash full node (implementasi Electric Coin Co) 
 
 ## Apa yang Kamu Deploy
 
-Sebuah full zcashd node yang akan:
+Seperti yang awalnya ditulis, panduan ini menerapkan sebuah zcashd node yang akan (ini tidak lagi berfungsi, lihat pemberitahuan di bagian atas):
 
 -> Sinkronkan seluruh blockchain Zcash (350GB+ untuk mainnet, ~ 40GB untuk testnet)
 
@@ -46,7 +46,7 @@ Zebra, dari Zcash Foundation, adalah full node yang digunakan saat ini
 
 dompet zcashd telah digantikan oleh [Zallet](/using-zcash/zallet-quick-reference-guide)
 
--> Gunakan zcashd jika kamu membutuhkan fungsionalitas dompet atau API RPC tertentu
+-> Untuk fungsionalitas dompet, gunakan [Zallet](/using-zcash/zallet-quick-reference-guide), dan untuk RPC node gunakan [Zebra](/guides/akash-network-zebra). Jangan deploy node zcashd baru
 
 
 ### **Penting: Pemetaan Port pada Akash**

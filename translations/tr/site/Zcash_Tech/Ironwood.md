@@ -1,138 +1,164 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Ironwood.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Ironwood
 
-> Ironwood, 28 Temmuz 2026 UTC'de Zcash mainnet'inde 3,428,143. blokta etkinleşti ve o zamandan beri aktif.
+Ironwood, 28 Temmuz 2026 UTC'de Zcash ana ağında 3.428.143 numaralı blokta etkinleşti ve o zamandan beri çalışır durumda.
 
-Buradan çıkaracağınız ana fikirler: Ironwood'un neleri değiştirdiği, gizli paradaki bir hatanın neden ciddi olduğu ve turnikenin hiç ZEC üretilmediğini herkesin nasıl doğrulamasına izin verdiği.
+> **Mevcut yükseltme.** Cüzdan taşıma araçları hâlâ değişiyor, bu nedenle kendi cüzdanınızın yönergelerini izleyin.
 
-Ironwood, resmi olarak NU6.3 olan ve aynı adı taşıyan yeni bir shielded pool sunan bir Zcash [ağ yükseltmesi](../start-here/network-upgrades)'dir. Bir [shielded pool](../using-zcash/shielded-pools), miktarları ve sahipleri [sıfır bilgi kriptografisi](../zcash-tech/zk-snarks) ile gizli tutulan fonların kümesidir. Ironwood, mevcut Orchard shielded pool'unda bulunan bir soundness bug'ını sınırlamak ve denetlemek, ayrıca topluluğa ZEC'in toplam arzının dürüst olduğunu kontrol etmek için daha güçlü bir yol sunmak amacıyla vardır. Konsensüs kuralları [ZIP 258](https://zips.z.cash/zip-0258) içinde belirtilmiştir.
+Ironwood, aynı adlı yeni bir korumalı havuz sunan ve resmî adı NU6.3 olan bir Zcash [ağ yükseltmesi](../start-here/network-upgrades)dir (network upgrade). Bir [korumalı havuz](../using-zcash/shielded-pools) (shielded pool), miktarları ve sahipleri [sıfır bilgi kriptografisi](../zcash-tech/zk-snarks) (zero-knowledge cryptography) sayesinde gizli tutulan fonlar kümesidir. Ironwood, mevcut Orchard korumalı havuzunda bulunan bir sağlamlık hatasının etkisini sınırlamak ve denetlemek, ayrıca topluluğa ZEC toplam arzının doğru olduğunu denetlemek için daha güçlü bir yöntem sunmak amacıyla vardır. Konsensüs kuralları [ZIP 258](https://zips.z.cash/zip-0258) içinde tanımlanmıştır.
 
-Bunun neden önemli olduğu. Bitcoin gibi şeffaf paralarda, kamuya açık defteri okuyarak hiç coin üretilmediğini herkes kontrol edebilir. Shielded para miktarları gizler, bu yüzden yalnızca bakarak anlayamazsınız. Bunun yerine, hiç kimsenin gizlice para yaratamamasını bizzat kriptografinin garanti etmesi gerekir. Ironwood önemlidir çünkü Orchard havuzu için bu garantide bir hata bulundu. Bu yükseltme açığı kapatır ve herkese ZEC'in toplam arzının hâlâ dürüst olduğunu doğrulama imkânı verir.
+## Genel bakış
 
-Zcash'e yeni misiniz? Önce [ZEC ve Zcash nedir](../start-here/what-is-zec-and-zcash) ve [Shielded Pools](../using-zcash/shielded-pools) sayfalarını okuyun, sonra buraya geri dönün.
+| | |
+|---|---|
+| **Etkinleşme** | Ana ağın 3.428.143 numaralı bloğu, 28 Temmuz 2026 (UTC) |
+| **Resmî adı** | NU6.3; [ZIP 258](https://zips.z.cash/zip-0258)'de belirtilmiştir |
+| **Yeni havuz** | Ironwood; Orchard ile aynı alıcı yapısına sahiptir, böylece mevcut adresler fonları bu havuza yönlendirebilir |
+| **Orchard** | Yalnızca harcamaya açık: Değer havuzdan çıkabilir, ancak havuza yeni değer giremez |
+| **Note'lar** | Ironwood note'ları kuantumla kurtarılabilir bir biçim kullanır ([ZIP 2005](https://zips.z.cash/zip-2005)) |
+| **Nedeni** | Orchard devresinde 2026 Mayıs ayının sonlarında bulunan bir sağlamlık hatası (CVE-2026-54496); hata NU6.2'de giderildi |
+| **Kötüye kullanım** | Hatadan hiç yararlanıldığına dair kanıt yok ve toplam arz değişmedi |
+| **Değer taşıma** | Aşamalı. Orchard havuzundan Ironwood havuzuna geçen tutar herkese açıktır |
 
-![Ironwood değer taşıma akışı: değer Orchard havuzundan çıkar, turnike kontrol noktasından geçer ve yeni Ironwood havuzuna girer](/content-images/ironwood-flow-8af7a58b99.webp)
+## Neden önemli?
 
-## Ironwood neden gerekliydi
+Bitcoin gibi şeffaf paralarda herkes, herkese açık defteri okuyarak hiçbir coinin sahte olarak oluşturulmadığını doğrulayabilir. Korumalı paralar tutarları gizlediğinden, bunu yalnızca inceleyerek anlayamazsınız. Bunun yerine, hiç kimsenin gizlice para oluşturamayacağını kriptografinin kendisi garanti etmelidir. Ironwood önemlidir, çünkü Orchard havuzuna yönelik bu garantide bir hata bulunmuştur. Bu yükseltme açığı kapatır ve herkesin ZEC toplam arzının hâlâ dürüst olduğunu doğrulamasını sağlar.
 
-Mayıs 2026'nın sonlarında, bağımsız güvenlik araştırmacısı Taylor Hornby, [Shielded Labs](../zcash-organizations/shielded-labs) için yaptığı bir protokol denetimi sırasında Orchard shielded pool'unda bir soundness bug'ını sorumlu açıklama ilkelerine uygun biçimde bildirdi. Orchard o sırada Zcash'in en yeni shielded pool'uydu ve kusur, [Halo](../zcash-tech/halo) 2 ispat sistemini kullanan sıfır bilgi devresinin eliptik eğriyle ilgili bir bölümünde bulunuyordu.
+Zcash'te yeni misiniz? Önce [ZEC nedir ve Zcash](../start-here/what-is-zec-and-zcash) ile [Korumalı Havuzlar](../using-zcash/shielded-pools) içeriklerine göz atın, sonra buraya dönün.
 
-1. Soundness bug, bir işlemin geçerli olduğunu kanıtlayan matematiğin bunu tam olarak garanti etmediği anlamına gelir.
-2. Teorik olarak bir saldırgan, kusuru kullanarak Orchard havuzu içinde geçersiz değer üretebilir ve gerçekte kendisine ait olmayan fonları harcayabilirdi; normal bir düğümün yakalayacağı hiçbir iz bırakmazdı.
-3. Zcash'in turnikesi yine de Orchard'dan çıkabilecek toplam değere üst sınır koyuyordu, bu nedenle toplam arz şişirilemezdi; ancak havuzun kendi kriptografisi artık içindeki her gizli coin'in gerçek olduğunu garanti etmiyordu.
+![Ironwood value migration flow: value leaves the Orchard pool, passes through the turnstile checkpoint, and enters the new Ironwood pool](/content-images/ironwood-flow-8af7a58b99.webp)
 
-![Hatanın açıklaması: bir işlem 5 ZEC koyuyor, ancak kusurlu ispat 7 ZEC çıktığında da geçiyor ve yoktan 2 ZEC yaratıyor](/content-images/ironwood-bug-8f689d6f61.webp)
+## Ironwood neden gerekliydi?
 
-Yukarıdaki sayılar basitleştirilmiş bir tablodur. Gerçek kusur, devrenin matematiğindeki belirli bir parçadaydı; içeri giren ve çıkan coin'lerin birebir sayımı değildi. Buradan çıkarılması gereken tek nokta, bir soundness bug'ının havuz içinde tespit edilmeden değer yaratılmasına izin verebilmesidir.
+2026 Mayıs ayının sonlarında, bağımsız güvenlik araştırmacısı Taylor Hornby, [Shielded Labs](../zcash-organizations/shielded-labs) için gerçekleştirdiği protokol denetimi sırasında Orchard korumalı havuzunda bir sağlamlık hatası buldu ve bunu sorumlu bir şekilde bildirdi. Orchard, o sırada Zcash'in en yeni korumalı havuzuydu. Kusur, [Halo](../zcash-tech/halo) 2 kanıtlama sistemini kullanan sıfır bilgi devresinin eliptik eğriyle ilgili bir bölümündeydi.
 
-Önemle belirtmek gerekir ki hatanın hiç istismar edildiğine dair bir kanıt yoktur, kullanıcı fonlarının etkilendiğine dair bir kanıt yoktur ve ZEC'in toplam arzının değiştiğine dair bir kanıt yoktur. Güvenlik araştırması sayesinde bulundu ve bilinen herhangi bir zarar oluşmadan önce düzeltildi.
+1. Sağlamlık hatası, bir işlemin geçerli olduğunu kanıtlayan matematiğin, işlemin geçerliliğini tam olarak garanti etmemesi demektir.
+2. Teoride saldırgan, bu kusuru Orchard havuzunda geçersiz değer oluşturmak ve gerçekten kendisine ait olmayan fonları harcamak için kullanabilirdi; bu durum, normal bir düğümün yakalayabileceği hiçbir iz bırakmazdı.
+3. Zcash'in turnikesi, Orchard'den çıkabilecek toplam değeri yine sınırlıyordu. Dolayısıyla toplam arz artırılamazdı; ancak havuzun kendi kriptografisi artık içindeki her gizli coinin gerçek olduğunu garanti etmiyordu.
 
-## Yanıt
+![The bug explained: a transaction puts in 5 ZEC, but the flawed proof still passes when 7 ZEC come out, creating 2 ZEC from nothing](/content-images/ironwood-bug-8f689d6f61.webp)
 
-Zcash topluluğu tüm düzeltmeleri tek seferde yapmak yerine aşamalı olarak yayımladı.
+Yukarıdaki sayılar basitleştirilmiş bir gösterimdir. Gerçek kusur, devrenin matematiğindeki belirli bir bölümdeydi; içeri girip çıkan coinlerin gerçek sayısıyla ilgili değildi. Buradan çıkarılması gereken tek nokta, sağlamlık hatasının havuzun içinde fark edilmeden değer oluşturulmasına yol açabileceğidir.
 
-![Ironwood yanıt zaman çizelgesi: Orchard hatası Mayıs 2026'da bulunuyor, havuz Haziran 2026'da duraklatılıyor, devre NU6.2'de düzeltiliyor ve Ironwood 28 Temmuz 2026'da 3.428.143. blokta etkinleşti](/content-images/ironwood-timeline-36243f0cd7.webp)
+Önemle belirtmek gerekir ki hatadan hiç yararlanıldığına, kullanıcı fonlarının etkilendiğine veya ZEC toplam arzının değiştiğine dair hiçbir kanıt yoktur. Hata güvenlik araştırmaları sırasında bulundu ve bilinen herhangi bir zarar ortaya çıkmadan giderildi.
 
-1. Haziran 2026'nın başlarında, tam düzeltme hazırlanırken geçici bir önlem olarak Orchard havuzu devre dışı bırakıldı.
-2. NU6.2 yükseltmesi Orchard devresinin kendisini düzelterek alttaki soundness açığını kapattı.
-3. NU6.3 yükseltmesi olan Ironwood, yeni bir shielded pool ve eski Orchard havuzundan değerin tam denetim altında çıkmasını sağlayan kamusal bir kontrol noktası sunar.
+## Müdahale
 
-![NU6.2'deki düzeltme: düzeltilmiş ispat girdilerin çıktılara eşit olmasını gerektirir; böylece geçerli bir 5 ZEC çıktısı kabul edilirken 7 ZEC çıkarma girişimi reddedilir](/content-images/ironwood-fix-bb4f70ddc9.webp)
+Zcash topluluğu, düzeltmeleri tek seferde değil, aşamalar hâlinde yayımladı.
 
-## Ironwood havuzu ne yapar
+![Ironwood response timeline: the Orchard bug is found in May 2026, the pool is paused in June 2026, the circuit is fixed in NU6.2, and Ironwood activated at block 3,428,143 on July 28, 2026](/content-images/ironwood-timeline-36243f0cd7.webp)
 
-NU6.2, tüm yeni işlemler için Orchard devresini güvence altına aldı, ancak eski kurallar altında yaratılmış değer hâlâ Orchard havuzunda duruyor. Ironwood, bu değere temiz bir hedef ve hareket ederken denetlenmesini sağlayan bir yöntem sunar.
+1. 2 Haziran 2026'da, tam bir düzeltme hazırlanırken Orchard işlemlerini geçici olarak devre dışı bırakan acil bir soft fork uygulandı.
+2. 3 Haziran'da NU6.2 hard fork'u, temel sağlamlık açığını kapatarak Orchard devresinin kendisini düzeltti.
+3. NU6.3 yükseltmesi, Ironwood, yeni bir korumalı havuz ve herkese açık bir kontrol noktası sunarak değerin eski Orchard havuzundan tam denetim altında çıkmasını sağlar.
 
-Ironwood havuzu, NU6.3 tarafından 3.428.143. blokta oluşturulan shielded value pool'dur. Düzeltilmiş devre üzerine kuruludur ve kuantum kurtarılabilir bir not formatı kullanır (bugünün kriptografisi bir gün [kuantum bilgisayarlar](../zcash-tech/post-quantum-security) tarafından kırılırsa fonların kurtarılmasına izin veren bir tasarım); bu format [ZIP 2005](https://zips.z.cash/zip-2005) içinde tanımlanmıştır.
+![The fix in NU6.2: the corrected proof requires inputs to equal outputs, so a valid 5 ZEC output passes while an attempt to output 7 ZEC is rejected](/content-images/ironwood-fix-bb4f70ddc9.webp)
 
-1. Etkinleşmeden sonra eski Orchard havuzu yalnızca harcanabilir hâle gelir; dolayısıyla içine yeni değer giremez.
-2. Yeni shielded değer bunun yerine Ironwood'a akar.
-3. Ironwood içinde shielded ZEC, göndereni, alıcıyı ve miktarı gizleyen gizliliği korur. ZEC'ün Orchard'den Ironwood'ya taşınması, taşınan miktarı gösterir.
+## Ironwood havuzu ne işe yarar?
+
+NU6.2, tüm yeni işlemler için Orchard devresini güvence altına aldı; ancak eski kurallar altında oluşturulan değer hâlâ Orchard havuzunda duruyor. Ironwood, bu değere yeni bir hedef ve taşınırken denetlenmesini sağlayacak bir yol sunar.
+
+Ironwood havuzu, NU6.3 tarafından 3.428.143 numaralı blokta oluşturulan korumalı değer havuzudur. Düzeltilmiş devre üzerine kuruludur ve kuantumla kurtarılabilir bir note biçimi kullanır. Bu, ileriye dönük uyumluluk için alınmış bir önlemdir: [kuantum bilgisayarlar](../zcash-tech/post-quantum-security) bir gün günümüzdeki eliptik eğri kriptografisini kırarsa, ağın kurtarılan bir note'un sahte değil gerçek bir note ile eşleştiğini doğrulamasını sağlar. Harcamaları kuantum sonrası güvenli hâle getirmez ve kurtarma süreci henüz tanımlanmamıştır. Bu biçim [ZIP 2005](https://zips.z.cash/zip-2005)'de tanımlanmıştır.
+
+1. Etkinleştikten sonra eski Orchard havuzu yalnızca harcamaya açık hâle gelir; bu havuza yeni değer giremez.
+2. Yeni korumalı değer bunun yerine Ironwood havuzuna akar.
+3. Ironwood içinde, korumalı ZEC göndereni, alıcıyı ve tutarı gizleyerek gizliliği korur. Orchard havuzundan Ironwood havuzuna ZEC taşınırken aktarılan tutar görünür.
 
 ## Turnike
 
-Ironwood'daki temel fikir turnikedir; eski Orchard havuzundan Ironwood'a geçerken her coin'in içinden geçmesi gereken bir muhasebe kontrol noktasıdır.
+Ironwood'in temel fikri, eski Orchard havuzundan Ironwood havuzuna taşınırken her coinin geçmesi gereken bir muhasebe kontrol noktası olan turnikedir.
 
-> Turnike, gizli para için cam bir kapının banka kasası için yaptığı şeyi yapar. İçeriyi hâlâ göremezsiniz, ama neyin girip neyin çıktığını tam olarak sayabilirsiniz.
+> Turnike, gizli para için bir banka kasasının cam kapısının yaptığı işi görür. İçeriyi hâlâ göremezsiniz, ancak içeri ne kadar girdiğini ve dışarı ne kadar çıktığını tam olarak sayabilirsiniz.
 
-1. Orchard'dan çıkan fonlar, Ironwood'a girmeden önce kamusal bir doğrulama noktasında sayılır.
-2. Bu, ne kadar ZEC'in taşındığını herkesin denetlemesine imkân vererek gerçek dolaşımdaki arza olan güveni güçlendirir.
-3. Eğer önceki hata yoluyla sahte ZEC yaratılmış olsaydı, bunun ortaya çıkacağı yer bu taşıma muhasebesi olurdu.
+1. Orchard'den çıkan fonlar, Ironwood havuzuna girmeden önce herkese açık bir doğrulama noktasında sayılır.
+2. Böylece herkes ZEC'in ne kadarının taşındığını denetleyebilir ve gerçek dolaşımdaki arza duyulan güven güçlenir.
+3. Daha önceki hata yoluyla sahte ZEC oluşturulmuş olsaydı, bu taşıma muhasebesinde ortaya çıkardı.
 
-Turnikeler Zcash için yeni değildir. Ağ, Sprout, Sapling ve Orchard havuzları arasındaki sınırlarda daha önce de bunları kullandı; böylece havuzlar arasında taşınan değer denetlenebilir kalır ve hiçbir havuz, meşru olarak içine girenden daha fazlasını dışarı çıkaramaz.
+Turnikeler Zcash için yeni değildir. Ağ, havuzlar arasında taşınan değerin denetlenebilir kalması ve hiçbir havuzun meşru biçimde aldığı miktardan fazlasını serbest bırakamaması için bunları daha önce Sprout, Sapling ve Orchard havuzlarının sınırlarında kullanmıştır.
 
-Konsensüs kuralları, Ironwood dâhil her değer havuzunu, ağın azami para sınırı içinde tutar; bu yüzden havuz bakiyeleri asla negatife inemez.
+Konsensüs kuralları ayrıca Orchard havuzunun değer bakiyesinin hiçbir zaman negatif olamayacağını şart koşar; bu da havuza yeni değer girmesini önler.
 
 ## Kullanıcıların yapması gerekenler
 
-Cüzdanlar ve düğüm yazılımı bunun çoğunu otomatik olarak halleder, ancak pratik değişim basittir: zaman içinde shielded bakiyelerinizi eski Orchard havuzundan turnike üzerinden Ironwood havuzuna taşıyın. Her taşıma, miktarını blokzincirde gösterir; bu nedenle [ZIP 318](https://zips.z.cash/zip-0318)'i izleyen cüzdanlar bunları standart miktarlara böler ve zaman içinde gönderir. Cüzdan sağlayıcınızın yönlendirmelerini izleyin ve yazılımınızı desteklenen bir sürümde tutun.
+Cüzdanlar ve düğüm yazılımları bu işlemlerin çoğunu otomatik olarak yönetir, ancak pratikte yapılması gereken basittir: Zaman içinde, korumalı varlıklarınızı eski Orchard havuzundan turnike aracılığıyla Ironwood havuzuna taşıyın. Her taşıma, tutarını blokzincirde gösterir. Cake Wallet gibi bazı cüzdanlar bakiyeyi yuvarlak tutarlara böler ve hareketleri zaman içine yayarak aralarında bağlantı kurulmasını zorlaştırır. Cüzdan sağlayıcınızın yönergelerini izleyin ve yazılımınızı desteklenen bir sürümde tutun.
 
-## Sözlük
+## Terimler sözlüğü
 
-| Terim | Düz anlamı |
+| Terim | Basit anlamı |
 |---|---|
-| Shielded pool | Miktarları ve sahipleri sıfır bilgi kriptografisi ile gizlenen fon kümesi |
-| Soundness bug | Geçersiz bir işlemin, geçerliymiş gibi ispat denetiminden geçmesine izin veren kusur |
-| Turnstile | Havuzlar arasında taşınan değeri sayan kamusal kontrol noktası; böylece arz denetlenebilir kalır |
-| Spend-only | İçinden harcama yapabildiğiniz ama içine yeni değer ekleyemediğiniz havuz |
-| Network upgrade (NU) | Belirli bir blok yüksekliğinde etkinleşen, Zcash'in konsensüs kurallarındaki eşgüdümlü değişiklik |
-| Quantum-recoverable note | Kuantum bilgisayarlar bir gün bugünün kriptografisini kırarsa fonların kurtarılabilmesi için tasarlanmış not formatı |
+| Korumalı havuz | Tutarları ve sahipleri sıfır bilgi kriptografisiyle gizlenen fonların bütünü |
+| Sağlamlık hatası | Geçersiz bir işlemin kanıt denetiminden geçerliymiş gibi geçmesine yol açan kusur |
+| Turnike | Arzın denetlenebilir kalması için havuzlar arasında taşınan değeri sayan herkese açık kontrol noktası |
+| Yalnızca harcamaya açık | İçinden harcama yapabileceğiniz, ancak içine yeni değer ekleyemeyeceğiniz havuz |
+| Ağ yükseltmesi (NU) | Zcash'in belirli bir blok yüksekliğinde etkinleştirilen konsensüs kurallarında eşgüdümlü değişiklik |
+| Kuantumla kurtarılabilir note | Kuantum bilgisayarlar günümüzün kriptografisini kırarsa ağın daha sonra kurtarılan note'ları gerçek olanlarla karşılaştırıp doğrulamasını sağlayan note biçimi. Kurtarma süreci henüz tanımlanmamıştır |
 
-## SSS
+## Sık sorulan sorular
 
-ZEC'im etkilendi mi? Hayır. Hatanın hiç kullanıldığına dair kanıt yok, kullanıcı fonlarına etkisi yok ve toplam arzda bir değişiklik yok.
+<FaqItem q="ZEC ürünüm etkilendi mi?">
 
-Bir şey yapmam gerekiyor mu? Cüzdanınızı ve düğüm yazılımınızı desteklenen bir sürümde tutun. Orchard fonlarını harcamak, onları Ironwood'a taşır ve aktarılan tutar herkese açıktır. Bazı cüzdanlar, bakiyenizin ilişkilendirilmesini zorlaştırmak için zaman içinde standart tutarları gönderen bir geçiş sunar. Cüzdan sağlayıcınızın yönlendirmelerini izleyin.
+Hayır. Hatadan yararlanıldığına dair hiçbir kanıt yoktur, kullanıcı fonları etkilenmemiştir ve toplam arz değişmemiştir.
 
-Zcash hâlâ gizli mi? Evet. Ironwood içindeki ödemeler, Orchard ödemelerinin yaptığı gibi göndereni, alıcıyı ve miktarı gizler. Orchard'ten Ironwood'e olanlar gibi havuzlar arasında aktarılan miktar herkese açıktır. Bu yükseltme arz bütünlüğüyle ilgilidir.
+</FaqItem>
 
-Hata hiç istismar edildi mi? Edildiğine dair bir kanıt yok. Güvenlik araştırmasıyla bulundu, sorumlu biçimde açıklandı ve bilinen herhangi bir zarar oluşmadan önce düzeltildi.
+<FaqItem q="Bir şey yapmam gerekiyor mu?">
 
-Eski Orchard havuzuna ne olacak? Yalnızca harcanabilir hâle gelir. İçine yeni değer giremez ve mevcut değer turnike üzerinden Ironwood'a taşınır; bu taşıma kamuya açık şekilde denetlenir.
+Cüzdanınızı ve düğüm yazılımınızı desteklenen bir sürümde tutun. Orchard fonlarını harcamak onları Ironwood havuzuna taşır ve geçen tutar herkese açık olur. Bazı cüzdanlar, bakiyenizle aralarında bağlantı kurulmasını zorlaştırmak için zaman içine yayılmış standart tutarlarda taşıma seçeneği sunar. Cüzdan sağlayıcınızın yönergelerini izleyin.
 
-## Anladığınızı test edin
+</FaqItem>
 
-Shielded havuzların içindeki ZEC gizliyse, Orchard hatasının toplam arzı gizlice şişirmediğini herkes nasıl doğrulayabilir?
+<FaqItem q="ZEC varlıklarımı Orchard havuzunda bırakabilir miyim?">
 
-<details>
-<summary>Cevap</summary>
+Orchard havuzundaki fonlar sizin olmaya devam eder ve harcama yaparak havuzdan çıkabilir, ancak havuza yeni değer giremez. Bu sayfa için incelenen kaynaklarda bir taşıma son tarihi belirtilmiyor; bu nedenle cüzdanınızın yönergelerini kontrol edin.
 
-Turnike sayesinde. Eski Orchard havuzundan çıkan her coin, Ironwood'a girerken kamusal bir kontrol noktasında sayılır. Meşru olarak girenden daha fazla değer çıkmaya çalışsaydı, muhasebe dengelenmezdi; dolayısıyla hatanın yaratmış olabileceği herhangi bir sahte değer bu geçitte ortaya çıkardı.
-</details>
+</FaqItem>
 
-### Kaynaklar
+<FaqItem q="Zcash hâlâ gizli mi?">
 
-[ZIP 258: NU6.3 Ağ Yükseltmesinin Dağıtımı](https://zips.z.cash/zip-0258)
+Evet. Ironwood havuzundaki ödemeler göndereni, alıcıyı ve tutarı gizler; Orchard ödemeleri de böyle yapıyordu. Örneğin Orchard havuzundan Ironwood havuzuna taşınan tutar herkese açıktır. Bu yükseltme arzın bütünlüğüyle ilgilidir.
 
-[ZIP 257: Orchard Geçici Açık Azaltımı ve NU6.2 Ağ Yükseltmesinin Dağıtımı](https://zips.z.cash/zip-0257)
+</FaqItem>
 
-[ZIP 2005: Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005)
+<FaqItem q="Hatadan hiç yararlanıldı mı?">
 
-[ZIP 229: Sürüm 6 İşlem Biçimi](https://zips.z.cash/zip-0229)
+Buna dair hiçbir kanıt yoktur. Hata güvenlik araştırmaları sırasında bulundu, sorumlu bir şekilde bildirildi ve bilinen herhangi bir zarar ortaya çıkmadan giderildi.
 
-[ZIP 318: Orchard'den Ironwood'e Geçiş](https://zips.z.cash/zip-0318)
+</FaqItem>
 
-[Ironwood: Zcash için Yeni Bir Shielded Pool](https://zodl.com/ironwood-a-new-shielded-pool-for-zcash/)
+<FaqItem q="Eski Orchard havuzuna ne olacak?">
 
-### Ayrıca bakın
+Yalnızca harcamaya açık hâle gelir. Havuzun içine yeni değer giremez ve mevcut değer turnike aracılığıyla Ironwood havuzuna taşınır; taşıma herkese açık olarak denetlenir.
 
-[Zcash Ağ Yükseltmeleri](../start-here/network-upgrades)
+</FaqItem>
 
-[Shielded Pools](../using-zcash/shielded-pools)
+## Bilginizi sınayın
 
-[Halo](../zcash-tech/halo)
+**Korumalı havuzların içindeki ZEC gizliyse, Orchard hatasının toplam arzı gizlice artırmadığını herkes nasıl doğrulayabilir?**
 
-[zk-SNARKs](../zcash-tech/zk-snarks)
+Turnike aracılığıyla. Eski Orchard havuzundan çıkan her coin, Ironwood havuzuna girerken herkese açık bir kontrol noktasında sayılır. Meşru biçimde girmiş olandan daha fazla değer çıkmaya çalışsaydı muhasebe tutmazdı; böylece hatanın oluşturabileceği sahte değer bu kapıda ortaya çıkardı.
 
-[Kuantum Sonrası Güvenlik](../zcash-tech/post-quantum-security)
+## Kaynaklar
 
-[Shielded Labs](../zcash-organizations/shielded-labs)
+- [ZIP 258: NU6.3 Ağ Yükseltmesinin Dağıtımı](https://zips.z.cash/zip-0258)
+- [ZIP 257: Orchard Geçici Açık Azaltma Önleminin ve NU6.2 Ağ Yükseltmesinin Dağıtımı](https://zips.z.cash/zip-0257)
+- [ZIP 2005: Ironwood Kuantumla Kurtarılabilirlik](https://zips.z.cash/zip-2005)
+- [Ironwood belgeleri](https://zcash.github.io/ironwood/)
+- [ZIP 229: Sürüm 6 İşlem Biçimi](https://zips.z.cash/zip-0229)
+- [Ironwood: Zcash](https://zodl.com/ironwood-a-new-shielded-pool-for-zcash/) için Yeni Bir Korumalı Havuz
 
-[ZEC ve Zcash nedir](../start-here/what-is-zec-and-zcash)
+## Ayrıca bakınız
+
+- [Zcash Ağ Yükseltmeleri](../start-here/network-upgrades)
+- [Korumalı Havuzlar](../using-zcash/shielded-pools)
+- [Halo](../zcash-tech/halo)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Kuantum Sonrası Güvenlik](../zcash-tech/post-quantum-security)
+- [Shielded Labs](../zcash-organizations/shielded-labs)
+- [ZEC nedir ve Zcash](../start-here/what-is-zec-and-zcash)
 
 ---
 
-Seri: [Ağ Yükseltmeleri dizini](../start-here/network-upgrades) · Önceki: [NU6.2](../zcash-tech/nu6-2)
+Seri: [Ağ Yükseltmeleri dizini](../start-here/network-upgrades) · Önceki: [NU6.2](../zcash-tech/nu6-2) · Sonraki: [NU7](../zcash-tech/nu7)

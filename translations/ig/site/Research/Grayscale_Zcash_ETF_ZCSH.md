@@ -4,7 +4,7 @@
 
 Ọdịiche ahụ bụ otu ihe ndị mmadụ na-akọwahiekarị gbasara ZCSH, ọ bụkwa ebe ibe a malitere. Na 25 Ọgọọst 2026, ego nchikota ahụ malitere ịzụ ahịa na NYSE Arca dịka *The Zcash ETF*, ngwaahịa mbụ US spot Zcash a na-azụ n'exchange, ma ọ bụzi otu n'ime ndị ji ZEC kacha ukwuu dị.
 
-![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](https://raw.githubusercontent.com/ZecHub/zechub/main/assets/ZCSH_ETP_Structure.png)
+![How the Grayscale Zcash ETF works: investors buy ZCSH shares through a brokerage and receive price exposure only, while the trust holds the ZEC at Coinbase Custody in transparent wallets; Authorized Participants create and redeem shares in baskets of 10,000 for cash, and the Sponsor's Fee is paid out of the trust's ZEC, so ZEC per share declines over time](/content-images/ZCSH_ETP_Structure.png)
 
 ## Otu ego nchikota ahụ, ọkwa atọ
 
