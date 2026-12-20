@@ -31328,6 +31328,16 @@
       "mode": "full",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
+    },
+    "Using_Zcash/Spend_Zcash/Top_10_Places_to_spend_ZEC.md": {
+      "src": "sha256:6fd236bbf57b26e8dfef2f11ea1f7cb37c68730ff106b36b5e118d7db5e3e79f",
+      "src_commit": "8aac43f6e3b4986cffc4ed6621ce8befd9ee1960",
+      "engine": "llm",
+      "mode": "full",
+      "tool": "codex/openai/gpt-6-sol",
+      "edited": false,
+      "served_hash": "sha256:3dfa51f9555324140ae4cba7d5860f74e42f5abbcc74b63d6c801e363279154e",
+      "served_slug": "using-zcash/spend-zcash/top-10-places-to-spend-zec"
     }
   },
   "ko": {
