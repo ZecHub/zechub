@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - 网站：https://github.com/firoorg/FiroDEX-Desktop
 - 描述：原子兑换桌面应用。已停止维护：Firo已将FiroDEX-Desktop仓库归档，最后一个版本为 0.8.2-beta（2025 年 2 月）。
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - 网站：https://ff.io
 - 描述：支持 Lightning Network 的即时、全自动加密货币交易所。
@@ -150,3 +150,12 @@ ___
 
 - 网站：https://ghostswap.io/zcash-exchange/
 - 描述：使用 ZEC 兑换 1,600+ 种币，包括 BTC、ETH、USDT 和 XMR。发起兑换无需账户、邮箱或上传身份证件，币会直接转入你自己的钱包。一种 Tor onion 镜像可用。
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- 网站：https://zcashswap.app/
+- 描述：在 60 多个网络上兑换 600 多种代币，例如 BTC、ETH、SOL、USDT、USDC 和 XMR，兑换成 ZEC 或从 ZEC 兑换，免 KYC 且无需账户。从任意钱包发送到一次性存款地址；ZEC 通常会在 1 到 20 分钟内到达你自己的透明（t1）地址。AI 代理可以通过其 MCP 服务器执行相同的兑换。

@@ -32,6 +32,23 @@ Rò ó bí ìgò ìpamọ́ owó lẹ́gbẹ̀ẹ́ ibi ìsanwó. Ní gbogbo ìg
 - Kò sí ààyè Ìṣípò Owó kankan tó yẹ kí a ṣàfikún. Gbogbo nódù ló ń ṣe ìṣirò iye náà láti inú Owó Nẹ́tíwọ́ọ̀kì tí ó ti ń fọwọ́sí tẹ́lẹ̀, [ZIP 236](https://zips.z.cash/zip-0236) sì mú kí Ìṣípò Owó coinbase gba ohun tí a jẹ miner gan-an, nítorí náà miner kò lè mú díẹ̀ kúrò tàbí gba ju bó ṣe yẹ lọ.
 - Ìwọ̀n: ZIP 235 fojú díwọ̀n, láti inú ìṣàn NU7 tó ṣáájú, pé nǹkan bí 370 ZEC ti Owó Nẹ́tíwọ́ọ̀kì ló máa ń wà lọ́dọọdún, nítorí náà nǹkan bí 222 ZEC ni a máa ń mú kúrò lọ́dọọdún. Owó Nẹ́tíwọ́ọ̀kì kéré ní ìfiwéra pẹ̀lú ìrànwọ́ Búlọ́ọ̀kù lónìí, ìdí nìyẹn tí àwọn olùkọ̀wé fi retí pé ipa rẹ̀ lórí àwọn miner yóò kéré.
 
+### Ṣàyẹ̀wò Búlọ́ọ̀kù (block) àkọ́kọ́ NU7
+
+Ní gíga Mainnet **3,543,405**, ìrànwọ́ tí a ṣètò jẹ́ 0.52083333 ZEC. Oluwádìí náà fi 0.45953334 ZEC hàn nínú àwọn àbájáde coinbase àti ìlọsíwájú 0.51903333 ZEC nínú ìpèsè tí a ti tújáde. O lè ṣàlàyé bí gbogbo iye mẹ́tẹ̀ẹ̀ta ṣe bá ara wọn mu nípa lílo Owó Nẹ́tíwọ́ọ̀kì Búlọ́ọ̀kù àti àwọn orísun owó ìnáwó. Ọ̀kan ZEC jẹ́ 100,000,000 zatoshi. [Àkótán Búlọ́ọ̀kù](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| Ohun tó ṣẹlẹ̀ nínú búlọ́ọ̀kù yìí | Zatoshi |
+| --- | ---: |
+| Owó Nẹ́tíwọ́ọ̀kì tí àwọn Ìṣípò Owó mẹ́fà tí kì í ṣe coinbase san | 300,000 |
+| Owó Nẹ́tíwọ́ọ̀kì tí a fi kún ìwọ̀ntúnwọ̀nsì NSM (60%) | 180,000 |
+| Owó Nẹ́tíwọ́ọ̀kì tí a san fún miner (40% tó ṣẹ́ kù) | 120,000 |
+| Àbájáde coinbase àkọ́kọ́, ìpín owó ìrànlọ́wọ́ 41,666,668 ti miner pẹ̀lú Owó Nẹ́tíwọ́ọ̀kì rẹ̀ | 41,786,668 |
+| Àbájáde coinbase kejì, ìṣàn owó ìnáwó Zcash Community Grants | 4,166,666 |
+| Owó ìrànlọ́wọ́ tí a fi kún àpótí ìpamọ́ owó ìdàgbàsókè | 6,249,999 |
+
+Àbájáde méjèèjì lápapọ̀ jẹ́ **45,953,334 zatoshi**. Àpótí ìpamọ́ náà ń kójọ lọ́tọ̀ nínú ipò Ìfohùnṣọ̀kan. Búlọ́ọ̀kù náà tú 52,083,333 zatoshi tuntun jáde, ó sì yọ 180,000 zatoshi owó ìsanwó tí ó ti wà ní ìṣàn ká kúrò. Nítorí náà, ìpèsè tí a tú jáde pọ̀ sí i ní **51,903,333 zatoshi**. [Coinbase àbájáde](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) àti [àwọn òfin ìṣàn owó ìnáwó](https://zips.z.cash/zip-0214)
+
+Láti ṣàyẹ̀wò àbájáde náà, ṣí Búlọ́ọ̀kù (block) tí a tú kóòdù rẹ̀, kí o sì wá `chainSupply.valueDeltaZat`. Àkọsílẹ̀ `lockbox` nínú `valuePools` fúnni ní ìlọ́síwájú àpótí ìpamọ́ nínú `valueDeltaZat`. Fún ìfiwéra, Búlọ́ọ̀kù 3,620,000 ní Ìṣípò Owó coinbase rẹ̀ nìkan. Owó Nẹ́tíwọ́ọ̀kì rẹ̀ jẹ́ 0, ìpèsè tí a gbé jáde sì pọ̀ sí i ní gbogbo 52,083,333 zatoshi. [Búlọ́ọ̀kù ìmúṣiṣẹ́](https://api.blockchair.com/zcash/raw/block/3543405) àti [Búlọ́ọ̀kù tí Owó Nẹ́tíwọ́ọ̀kì rẹ̀ jẹ́ 0](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## Bí ìpadàpín ṣe ń ṣiṣẹ́ (ZIP 237)
 
 - **Ìwọ̀ntúnwọ̀nsì.** `NSMValueBalance` bẹ̀rẹ̀ ní 368.58445520 ZEC (36,858,445,520 zatoshi) nígbà tí NU7 ṣiṣẹ́. Búlọ́ọ̀kù kọ̀ọ̀kan máa ń fi ohun tí ZIP 235 mú kúrò kún un, ó sì máa ń yọ ohun tí a tún pín kúrò. Búlọ́ọ̀kù tó bá mú kí ìwọ̀ntúnwọ̀nsì náà lọ sí ìsàlẹ̀ odo kò bófin mu.

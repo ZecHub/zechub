@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - 网站：https://github.com/firoorg/FiroDEX-Desktop
 - 描述：原子兑换桌面应用。已停止维护：Firo 已归档 FiroDEX-Desktop 仓库，最后一个版本为 0.8.2-beta（2025 年 2 月）。
@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- 网站：https://swap.shieldz.cash/swap/btc-to-zec
+- 描述：无需托管的跨链兑换，可兑换至 ZEC 或从中兑换。每个报价都会同时竞速 NEAR Intents 和 Maya Protocol，并在您发送前显示所有路线。无需账户；报价中显示 0.15% 的手续费。ZEC 会发送到透明地址（t1、t3 或 tex1），因此之后请在自己的钱包中将其屏蔽。
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - 网站：https://unpair.xyz
 - 描述：通过Zcash的屏蔽 pool 将任何资产兑换（swap）为另一种资产。在两次跳转之间选择由谁持有ZEC：浏览器中的一次性钱包、Unpair的服务器，或您自己的Zcash钱包。无需账户。开源。

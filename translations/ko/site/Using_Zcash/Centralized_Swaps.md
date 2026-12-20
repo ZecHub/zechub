@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - 웹사이트: https://github.com/firoorg/FiroDEX-Desktop
 - 설명: 원자 스왑 데스크톱 앱입니다. 더 이상 유지 관리되지 않습니다. Firo가 FiroDEX-Desktop 저장소를 보관 처리했으며, 마지막 릴리스는 0.8.2-베타(2025년 2월)입니다.
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - 웹사이트: https://ff.io
 - 설명: Lightning Network를 지원하는 즉시 자동 암호화폐 거래소입니다.
@@ -150,3 +150,12 @@ ___
 
 - 웹사이트: https://ghostswap.io/zcash-exchange/
 - 설명: BTC, ETH, USDT, XMR을 비롯한 1,600개 이상의 코인으로 ZEC를 스왑하세요. 계정, 이메일 또는 신분증 업로드 없이 스왑을 시작할 수 있으며, 코인은 바로 본인 지갑으로 전송됩니다. Tor onion 미러도 이용할 수 있습니다.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- 웹사이트: https://zcashswap.app/
+- 설명: BTC, ETH, SOL, USDT, USDC, XMR 등 60개 이상의 네트워크에서 600개 이상의 코인을 스왑하여 ZEC로 전환하거나 ZEC에서 전환할 수 있습니다. KYC와 계정이 필요하지 않습니다. 아무 지갑에서나 일회용 입금 주소로 보내면 ZEC가 본인의 투명 주소(t1)로 도착하며, 보통 1~20분이 걸립니다. AI 에이전트는 MCP 서버를 통해 같은 스왑을 실행할 수 있습니다.

@@ -32,6 +32,23 @@
 - 无需添加交易字段。每个节点都会根据其已验证的手续费计算金额，而[ZIP 236](https://zips.z.cash/zip-0236)会确保 coinbase 交易准确申领矿工应得的金额，因此矿工既不能少移除，也不能多申领。
 - 规模：ZIP 235 根据NU7之前的交易量估算，每年手续费约为 370 ZEC，因此每年大约移除 222 ZEC。如今手续费相对于区块补贴较少，因此作者预计对矿工的影响很小。
 
+### 检查第一个 NU7 区块
+
+在主网高度 **3,543,405**，计划补贴为 0.52083333 ZEC。区块浏览器显示 coinbase 输出为 0.45953334 ZEC，已发行供应量增加了 0.51903333 ZEC。你可以通过该区块的手续费和资金流来核对这 3 个数字。一个 ZEC 等于 100,000,000 zatoshi。 [区块摘要](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| 本区块中的情况 | Zatoshi |
+| --- | ---: |
+| 6 笔非 coinbase 交易支付的手续费 | 300,000 |
+| 加入 NSM 余额的手续费（60%） | 180,000 |
+| 支付给矿工的手续费（剩余 40%） | 120,000 |
+| 第一笔 coinbase 输出，矿工获得的 41,666,668 补贴份额加上手续费 | 41,786,668 |
+| 第二笔 coinbase 输出，Zcash Community Grants 资金流 | 4,166,666 |
+| 计入开发基金锁箱的补贴 | 6,249,999 |
+
+两个输出合计为 **45,953,334 zatoshi**。锁箱在共识状态中单独累积。该区块发行了 52,083,333 个新的 zatoshi，并移除了已在流通中的 180,000 个 zatoshi 手续费。因此，已发行供应量增加了 **51,903,333 zatoshi**。[Coinbase 输出](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) 和 [拨款流规则](https://zips.z.cash/zip-0214)
+
+要检查结果，请打开已解码的区块并找到 `chainSupply.valueDeltaZat`。`valuePools` 中的 `lockbox` 条目显示 `valueDeltaZat` 中锁箱的增量。作为对比，区块 3,620,000 仅包含其 coinbase 交易。它的手续费为 0，发行量增加了完整的 52,083,333 zatoshi。[已解码的激活区块](https://api.blockchair.com/zcash/raw/block/3543405) 和 [已解码的零手续费区块](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## 重新发放机制（ZIP 237）
 
 - **余额。**`NSMValueBalance`在NU7激活时从 368.58445520 ZEC（36,858,445,520 zatoshi）开始。每个区块都会加上ZIP 235 移除的金额，并减去重新发放的金额。若某个区块会导致余额为负，则该区块无效。

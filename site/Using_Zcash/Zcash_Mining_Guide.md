@@ -41,7 +41,7 @@ This guide focuses on mining Zcash using personal hardware. ASICs are far more e
 
 ### Block time and rewards
 
-NU7 activated ZIP 218, which shortens the target block time from 75 seconds to 25 seconds (3,456 blocks per day) and sets the block subsidy to 0.52083333 ZEC. Of each subsidy, 80% goes to the miner (~0.4167 ZEC), 12% to a coinholder-controlled fund, and 8% to Zcash Community Grants. Daily issuance remains roughly the same as before NU7 because blocks arrive three times as often. The halving interval is 5,040,000 blocks. See [Zcash Monetary Policy](/zcash-tech/zcash-monetary-policy) for the full schedule.
+NU7 activated ZIP 218, which shortens the target block time from 75 seconds to 25 seconds (3,456 blocks per day) and sets the block subsidy to 0.52083333 ZEC. Of each subsidy, 80% goes to the miner (~0.4167 ZEC), 12% to a coinholder-controlled fund, and 8% to Zcash Community Grants. Daily issuance remains roughly the same as before NU7 because blocks arrive three times as often. The halving interval is 5,040,000 blocks. See [Zcash Monetary Policy](/start-here/zcash-monetary-policy) for the full schedule.
 
 For a miner this means blocks and pool shares arrive more often, with a smaller reward each. Your expected share of the daily reward still depends on your hashrate compared with the whole network.
 
@@ -345,7 +345,7 @@ Paying miners out and handling the wallet are outside this section. For the wall
 ## Related pages
 
 - [Zcash Mining Pools](/using-zcash/zcash-mining-pools) — pool listings and comparisons
-- [Zcash Monetary Policy](/zcash-tech/zcash-monetary-policy) — block rewards and issuance
+- [Zcash Monetary Policy](/start-here/zcash-monetary-policy) — block rewards and issuance
 - [Wallets](/using-zcash/wallets) — choose a wallet for payouts
 - [Zebra Full Node](/zcash-tech/zebra-full-node) — run your own node
 - [minezec.org](https://minezec.org/) — privacy-focused mining field guide (home, hosted, rental, no-account pools)

@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Вебсайт: https://github.com/firoorg/FiroDEX-Desktop
 - Опис: Настільний застосунок для атомарного обміну. Більше не підтримується: Firo архівував репозиторій FiroDEX-Desktop, а його останній випуск — 0.8.2-beta (лютий 2025 року).
@@ -123,9 +123,18 @@ ___
 ___
 
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Вебсайт: https://swap.shieldz.cash/swap/btc-to-zec
+- Опис: Кастодіальні міжланцюгові обміни до ZEC і з нього. Кожна пропозиція змагається з NEAR Intents і Maya Protocol та показує всі маршрути перед надсиланням. Без облікового запису; комісію 0,15% показано в пропозиції. ZEC надходить на прозору адресу (t1, t3 або tex1), тож згодом захистіть її у власному гаманці.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Вебсайт: https://unpair.xyz
 - Опис: Обмінюйте будь-який актив на інший через захищений пул Zcash. Виберіть, хто зберігає ZEC між двома переходами: одноразовий гаманець у вашому браузері, сервер Unpair чи ваш власний гаманець Zcash. Без облікового запису. Відкритий код.

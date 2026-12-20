@@ -94,10 +94,9 @@ ___
 
 - Sitio web: [Gemini](https://gemini.com)
 - Pares: ALL/ZEC
-- Compatibilidad: Transparent | Retiros blindados y unificados; Orchard desde noviembre de 2025
+- Compatibilidad: Transparente | Depósitos blindados a una dirección unificada emitida por Gemini (desde noviembre de 2026) | Retiros blindados y unificados
 - Tiempo de depósito: 10 minutos
-- Ironwood: Se admiten retiros blindados, pero no se especifica el pool
-___
+- Ironwood: Admitidos para depósitos y retiros blindados
 
 ### [HTX](https://www.htx.com)
 

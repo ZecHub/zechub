@@ -85,13 +85,13 @@ Zcash пулы для майнинга — это сервисы, которые
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Логотип Antpool" width="200" height="100"/>
 </a>
 
-- Сайт: [Antpool](https://v3.antpool.com/home)
+- Сайт: [AntPool](https://v3.antpool.com/home)
 - Конфиденциальные выплаты: Нет
 - Тип пула: Оплата за шару
 - Комиссия пула: 3%
@@ -161,6 +161,16 @@ Zcash пулы для майнинга — это сервисы, которые
 - Тип пула: Оплата за последние N шар (PPLNS)
 - Комиссия пула: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="Логотип MineZec" width="200" height="100"/>
+</a>
+
+- Веб-сайт: [MineZec](https://minezec.org/)
+- Приватные выплаты: перечисляет пулы, поддерживающие защищённые выплаты, унифицированные адреса (u1) и защищённые вознаграждения за coinbase
+- Тип пула: каталог майнинг-пулов / независимый образовательный ресурс
+- Комиссия пула: 0% - 3%
 
 ---
 

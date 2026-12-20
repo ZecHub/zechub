@@ -43,6 +43,8 @@ Start_Here/Fungibility_Explained_Simply.md
 Start_Here/How_Zcash_Is_Organized.md
 Start_Here/Network_Upgrades.md
 Start_Here/New_User_Guide.md
+Start_Here/Self_Custody_Explained_Simply.md
+Start_Here/Shielded_Zcash_Explained_Simply.md
 Start_Here/Using_This_Wiki.md
 Start_Here/What_is_ZEC_and_Zcash.md
 Start_Here/What_is_ZecHub.md
@@ -73,6 +75,7 @@ Using_Zcash/Testnet.md
 Using_Zcash/Transactions.md
 Using_Zcash/Transparent_Exchange_Addresses.md
 Using_Zcash/Unified_Addresses.md
+Using_Zcash/Wallet_Birthday_Height.md
 Using_Zcash/Zallet_Quick_Reference_Guide.md
 Using_Zcash/Zcash_Mining_Guide.md
 Using_Zcash/Zcash_Mining_Pools.md
@@ -152,6 +155,7 @@ Zcash_Tech/NU6.md
 Zcash_Tech/NU6_1.md
 Zcash_Tech/NU6_2.md
 Zcash_Tech/NU7.md
+Zcash_Tech/NU8.md
 Zcash_Tech/Network_Sustainability_Mechanism.md
 Zcash_Tech/Oblivious_HTTP.md
 Zcash_Tech/Orchard.md
@@ -162,6 +166,7 @@ Zcash_Tech/Pepper_Sync.md
 Zcash_Tech/Post_Quantum_Security.md
 Zcash_Tech/Private_Information_Retrieval.md
 Zcash_Tech/Project_Tachyon.md
+Zcash_Tech/Road_To_Quantum_Safe_ZEC.md
 Zcash_Tech/Sapling.md
 Zcash_Tech/Shielded_Cold_Signing.md
 Zcash_Tech/Sprout.md
@@ -251,3 +256,4 @@ tutorials/shieldedNewsletter/mynewsletter.md
 tutorials/shieldedNewsletter/readme.md
 tutorials/zenithserver/zenithBeta.md
 
+Zcash_Tech/Post_Quantum_Designs.md

@@ -85,13 +85,13 @@ Miner kọ̀ọ̀kan máa ń fi àwọn ege kéékèèké iṣẹ́ tí ó ti pa
 
 ---
 
-#### [Antpool](https://v3.antpool.com/home)
+#### [AntPool](https://v3.antpool.com/home)
 
 <a href="https://v3.antpool.com/home">
     <img src="/content-images/Antpool-9c5dac3b65.webp" alt="Antpool Logo" width="200" height="100"/>
 </a>
 
-- Ojú òpó wẹ́ẹ̀bù: [Antpool](https://v3.antpool.com/home)
+- Ojú òpó wẹ́ẹ̀bù: [AntPool](https://v3.antpool.com/home)
 - Ìsanwó Àṣírí: Rárá
 - Irú Púùlù: Pay Per Share
 - Owó Púùlù: 3%
@@ -161,6 +161,16 @@ Miner kọ̀ọ̀kan máa ń fi àwọn ege kéékèèké iṣẹ́ tí ó ti pa
 - Irú Púùlù: Pay Per Last N Shares (PPLNS)
 - Owó Púùlù: 1%
 
+
+### [MineZec](https://minezec.org/) 
+<a href="https://minezec.org/">
+    <img src="/content-images/Minezec.webp" alt="MineZec Logo" width="200" height="100"/>
+</a>
+
+- Ojú-òpó wẹ́ẹ̀bù: [MineZec](https://minezec.org/)
+- Àwọn ìsanwó Tí a dáàbò bò: Ó ṣe àkójọ àwọn Púùlù tó ṣe àtìlẹ́yìn fún àwọn ìsanwó Tí a dáàbò bò, Àwọn Àdírẹ́sì Àpapọ̀ (Unified Addresses, u1), àti àwọn èrè coinbase Tí a dáàbò bò
+- Irú Púùlù: Àkójọ Àwọn Púùlù Mining / Ohun Èlò Ẹ̀kọ́ Olómìnira
+- Owó Púùlù: 0% - 3%
 
 ---
 

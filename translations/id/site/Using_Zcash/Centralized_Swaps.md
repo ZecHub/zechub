@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Website: https://github.com/firoorg/FiroDEX-Desktop
 - Deskripsi: Aplikasi desktop atomic swap. Tidak lagi dipelihara: Firo telah mengarsipkan repositori FiroDEX-Desktop, dan rilis terakhirnya adalah 0.8.2-beta (Februari 2025).
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - Website: https://ff.io
 - Deskripsi: Exchange cryptocurrency instan dan sepenuhnya otomatis dengan Lightning Network.
@@ -151,4 +151,14 @@ ___
 
 - Situs web: https://ghostswap.io/zcash-exchange/
 - Deskripsi: Swap ZEC dengan lebih dari 1,600 koin, termasuk BTC, ETH, USDT dan XMR. Untuk memulai swap, kamu tidak perlu membuat akun, memberikan email, atau mengunggah identitas, dan koinnya langsung masuk ke dompetmu sendiri. Tersedia mirror onion Tor.
+
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- Situs: https://zcashswap.app/
+- Deskripsi: Swap lebih dari 600 koin di lebih dari 60 jaringan, seperti BTC, ETH, SOL, USDT, USDC dan XMR, ke ZEC atau dari ZEC, tanpa KYC dan tanpa akun. Kirim dari dompet mana pun ke alamat deposit sekali pakai; ZEC tiba di alamat transparan (t1) milikmu, biasanya dalam 1 hingga 20 menit. Agen AI dapat menjalankan swap yang sama melalui server MCP-nya.
 

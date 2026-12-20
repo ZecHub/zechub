@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Sitio web: https://github.com/firoorg/FiroDEX-Desktop
 - Descripción: Aplicación de escritorio para swaps atómicos. Ya no se mantiene: Firo ha archivado el repositorio FiroDEX-Desktop y su última versión es la 0.8.2-beta (febrero de 2025).
@@ -121,9 +121,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Sitio web: https://swap.shieldz.cash/swap/btc-to-zec
+- Descripción: Swaps cross-chain sin custodia hacia y desde ZEC. Cada cotización compara NEAR Intents y Maya Protocol y muestra todas las rutas antes de que envíes. Sin cuenta; la cotización muestra una comisión del 0,15 %. ZEC se envía a una dirección transparente (t1, t3 o tex1), así que protégelo en tu propia billetera después.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Sitio web: https://unpair.xyz
 - Descripción: Cambia cualquier activo por otro a través del pool blindado de Zcash. Elige quién custodia los ZEC entre los dos saltos: una billetera de un solo uso en tu navegador, el servidor de Unpair o tu propia hardware wallet Zcash. Sin cuenta. Código abierto.

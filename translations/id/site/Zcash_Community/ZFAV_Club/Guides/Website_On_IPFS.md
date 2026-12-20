@@ -16,7 +16,7 @@ File di IPFS dialamatkan menggunakan *content-addressing*, yang berarti setiap f
 
 IPFS menyimpan konten sebagai blok-blok yang diidentifikasi oleh CID. Menambahkan file akan menyimpannya di node Anda; file tersebut tidak otomatis disalin ke node lain. Pastikan ada salinan yang tetap online dan dapat dijangkau, atau atur remote pinning, agar pembaca lain dapat mengambilnya. Lihat persistensi [IPFS](https://docs.ipfs.tech/concepts/persistence/).
 
-Baca [Pengantar ke IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Baca [Pengantar ke IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Baca [Pengantar ke IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
 
 Untuk contoh ini, kita sedang membuat sebuah situs web sederhana.
 
-Situs Contoh [](https://squirrel.surf)
+[Situs Contoh](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Langkah 1:** Jika Anda tidak terbiasa dengan desain web, tuliskan konten utama untuk situs web Anda termasuk Judul, Isi Utama teks, dengan tautan ke halaman/situs lain & footer.
@@ -88,7 +88,7 @@ Dalam kasus kami CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS
 
-Interplanetary Naming System (IPNS) memungkinkan Anda untuk memperbarui CID IPFS yang terkait dengan situs web Anda dan tetap menyajikan tautan statis. Ini disediakan sebagai kunci.
+InterPlanetary Sistem Penamaan (IPNS) memungkinkan Anda memperbarui CID IPFS yang terkait dengan situs web Anda dan tetap menyajikan tautan statis. Sistem ini disediakan sebagai kunci.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ Dokumentasi [IPFS](https://docs.ipfs.tech)
 
 Dokumentasi [IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-Tautan DNS [Dokumentasi](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

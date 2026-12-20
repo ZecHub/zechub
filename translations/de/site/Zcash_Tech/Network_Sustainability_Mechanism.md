@@ -32,6 +32,23 @@ Stellen Sie sich ein Sparglas neben der Kasse vor. Jedes Mal, wenn ein Block ges
 - Es ist kein Transaktionsfeld erforderlich. Jeder Knoten berechnet den Betrag anhand der Gebühren, die er ohnehin überprüft, und [ZIP 236](https://zips.z.cash/zip-0236) sorgt dafür, dass die Coinbase-Transaktion genau den Betrag beansprucht, der dem Miner zusteht. Ein Miner kann daher weder weniger entnehmen noch mehr beanspruchen.
 - Größenordnung: ZIP 235 schätzte anhand des Datenverkehrs vor NU7 etwa 370 ZEC Gebühren pro Jahr, sodass jährlich ungefähr 222 ZEC entnommen würden. Heute sind die Gebühren im Vergleich zur Blocksubvention gering. Deshalb erwarteten die Autoren nur geringe Auswirkungen auf Miner.
 
+### Den ersten NU7-Block überprüfen
+
+Bei Mainnet-Blockhöhe **3.543.405** betrug die vorgesehene Subvention 0.52083333 ZEC. Der Explorer zeigt 0.45953334 ZEC in den Coinbase-Ausgaben und einen Anstieg der ausgegebenen Menge um 0.51903333 ZEC. Anhand der Gebühren und Finanzierungsströme des Blocks lassen sich alle drei Werte nachvollziehen. Ein ZEC entspricht 100.000.000 Zatoshi. [Blockzusammenfassung](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| Was in diesem Block geschehen ist | Zatoshi |
+| --- | ---: |
+| Gebühren der sechs Nicht-Coinbase-Transaktionen | 300,000 |
+| Zum NSM-Guthaben hinzugefügte Gebühren (60 %) | 180,000 |
+| An den Miner gezahlte Gebühren (die übrigen 40 %) | 120,000 |
+| Erster Coinbase-Output: der Subventionsanteil des Miners von 41,666,668 plus seine Gebühren | 41,786,668 |
+| Zweiter Coinbase-Output: der Zcash Community Grants-Förderstrom | 4,166,666 |
+| Dem Treuhandkonto des Entwicklungsfonds gutgeschriebene Subvention | 6,249,999 |
+
+Die beiden Outputs summieren sich auf **45.953.334 zatoshi**. Der Lockbox-Bestand wächst separat im Konsenszustand. Der Block gab 52.083.333 neue zatoshi aus und entfernte 180.000 zatoshi an Gebühren, die bereits im Umlauf waren. Die ausgegebene Menge stieg daher um **51.903.333 zatoshi**. [Coinbase Outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) und [Funding-Stream-Regeln](https://zips.z.cash/zip-0214)
+
+Um das Ergebnis zu überprüfen, öffne den dekodierten Block und suche nach `chainSupply.valueDeltaZat`. Der Eintrag `lockbox` in `valuePools` gibt die Erhöhung der Lockbox in `valueDeltaZat` an. Zum Vergleich: Block 3.620.000 enthielt nur seine Coinbase-Transaktion. Er hatte keine Gebühren, und die ausgegebene Menge stieg um die vollen 52.083.333 Zatoshi. [Dekodierter Aktivierungsblock](https://api.blockchair.com/zcash/raw/block/3543405) und [dekodierter Block ohne Gebühren](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## So funktioniert die erneute Ausgabe (ZIP 237)
 
 - **Der Bestand.** `NSMValueBalance` beginnt bei der Aktivierung von NU7 mit 368.58445520 ZEC (36.858.445.520 Zatoshi). Jeder Block addiert, was ZIP 235 entnommen hat, und zieht den erneut ausgegebenen Betrag ab. Ein Block, durch den der Bestand negativ würde, ist ungültig.

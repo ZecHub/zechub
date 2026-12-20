@@ -32,7 +32,7 @@
 
 ### انجمن کامیونیتی Zcash
 
-[انجمن کامیونیتی Zcash](https://forum.zcashcommunity.com/) مرکز گفتگوهای مفصل درباره‌ی Zcash است - حکمرانی، پیشنهادهای گرنت، مباحثات فنی و اطلاعیه‌های اکوسیستم. اکنون سرپرستی آن پس از گذار ECC به ZODL، به Zcash Foundation منتقل شده است.
+[انجمن کامیونیتی Zcash](https://forum.zcashcommunity.com/) مرکز گفتگوهای مفصل درباره‌ی Zcash است - حکمرانی، پیشنهادهای گرنت، مباحثات فنی و اطلاعیه‌های اکوسیستم. اکنون سرپرستی آن پس از گذار ECC به ZODL‏، به Zcash Foundation منتقل شده است.
 
 ### <img src="/content-images/image-2024-02-03-174240928-7a8f751301.webp" alt="Alt Text" width="50"/> <span translate="no" class="notranslate">X / Twitter</span>
 
@@ -58,14 +58,14 @@ Zcash حضور جهانی فعالی در X دارد. حساب‌های کلید
 
 ## مراکز منطقه‌ای کامیونیتی
 
-- [Zcash en Espanol](https://zcashesp.com) - کامیونیتی اسپانیایی‌زبان (پس از تعلیق در X، در Bluesky نیز حضور دارد)
+- [Zcash en Espanol](https://zcashesp.com) - کامیونیتی اسپانیایی‌زبان (پس از تعلیق در X‏، در Bluesky نیز حضور دارد)
 - [Zcash Brazil](https://x.com/zcashbrazil) - کامیونیتی برزیلی
 - [Zcash Mexico](https://x.com/ZcashMx) - کامیونیتی مکزیکی
 - [Zcash Turkey](https://x.com/ZcashTR) - کامیونیتی ترک
 - [Zcash Arabia](https://x.com/ZcashArabia) - کامیونیتی عرب‌زبان
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - کامیونیتی نیجریه‌ای
 - [ruZcash](https://x.com/ruZCASH) - کامیونیتی روسی‌زبان Zcash
-- [Zcash Korea](https://x.com/zcash_korea) - کامیونیتی کره‌ای
+- [Zcash Korea](https://x.com/zcashkorea) - کامیونیتی کره‌ای
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - آفریقای جنوبی و شرق آفریقا
 - [genzcash](https://x.com/genzcash) - کامیونیتی Zcash با تمرکز بر جوانان
 

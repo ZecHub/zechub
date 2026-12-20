@@ -16,7 +16,7 @@ IPFS में फ़ाइलों को *कंटेंट-एड्रे�
 
 IPFS कंटेंट को CID द्वारा पहचाने जाने वाले ब्लॉक के रूप में स्टोर करता है। कोई फ़ाइल जोड़ने पर वह आपके नोड पर स्टोर होती है; वह अपने-आप दूसरे नोड पर कॉपी नहीं होती। एक पहुँच योग्य कॉपी ऑनलाइन रखें, या रिमोट पिनिंग (remote pinning) की व्यवस्था करें, ताकि दूसरे पाठक उसे प्राप्त कर सकें। देखें [IPFS पर्सिस्टेंस](https://docs.ipfs.tech/concepts/persistence/)।
 
-पढ़ें [IPFS का परिचय](https://blog.infura.io/post/an-introduction-to-ipfs)
+पढ़ें [IPFS का परिचय](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ IPFS कंटेंट को CID द्वारा पहचाने जा�
 
 इस उदाहरण में हम एक सरल वेबसाइट बना रहे हैं। 
 
-[उदाहरण साइट](https://squirrel.surf)
+[उदाहरण साइट](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **चरण 1:** यदि आप वेब डिज़ाइन से परिचित नहीं हैं, तो अपनी वेबसाइट का मुख्य कंटेंट लिखें, जिसमें शीर्षक, टेक्स्ट का मुख्य भाग, अन्य पेज/साइट के लिंक और फ़ुटर (footer) शामिल हों।
@@ -91,7 +91,7 @@ ipfs pin ls YOUR_FOLDER_CID
 
 ## IPNS 
 
-Interplanetary Naming System (IPNS) आपको अपनी वेबसाइट से जुड़े IPFS CID को अपडेट करने और फिर भी एक स्थिर लिंक सर्व करने की सुविधा देता है। यह एक की (key) के रूप में दिया जाता है। 
+InterPlanetary Naming System (IPNS) आपको अपनी वेबसाइट से जुड़े IPFS CID को अपडेट करने और फिर भी एक स्थिर लिंक सर्व करने की सुविधा देता है। यह एक की (key) के रूप में दिया जाता है।
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -129,4 +129,4 @@ DNS प्रोपेगेशन (propagation) के बाद, `https://ipfs
 
 [IPNS डॉक्यूमेंटेशन](https://docs.ipfs.tech/concepts/ipns/)
 
-[DNS लिंक डॉक्यूमेंटेशन](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

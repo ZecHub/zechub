@@ -56,7 +56,7 @@ Fait intéressant, le volume des transactions protégées a augmenté de 8 % par
 
 En juillet 2025, le volume moyen de tweets mentionnant ZEC était d'environ 450 publications par jour, avec un pic de 1 200 le 22 juillet, date de la plus importante transaction de baleine. Les mises à niveau techniques et les fonctionnalités de confidentialité de ZEC ont suscité un sentiment positif, exprimé notamment par des comptes influents comme @MarcoPoloMaps. Ces données montrent que l'activité des baleines pourrait stimuler les interactions de la communauté en ligne. 
 
-Les fonctionnalités de confidentialité et les récentes mises à niveau techniques, à savoir la mise à niveau du protocole Zcash 6.2.0 et la sortie du portefeuille Zashi 2.0 (blog de Zcash Foundation, notes de version de Electric Coin Co), ont suscité un sentiment positif dans 55 % des 13 500 tweets analysés. 30 % des tweets étaient neutres, portant soit sur l'actualité, soit sur l'analyse technique, tandis que 15 % étaient négatifs, liés en grande partie au climat réglementaire incertain, comme l'interdiction des cryptomonnaies de confidentialité proposée par l'UE pour 2027. 
+Les fonctionnalités de confidentialité et les récentes mises à niveau techniques, à savoir la mise à niveau du protocole Zcash 6.2.0 et la sortie du portefeuille Zashi 2.0 (blog de Zcash Foundation, notes de version de Electric Coin Co.), ont suscité un sentiment positif chez 55 % des 13 500 tweets analysés. 30 % des tweets étaient neutres, portant soit sur l’actualité, soit sur l’analyse technique, tandis que 15 % étaient négatifs, liés en grande partie au climat réglementaire incertain, comme l’interdiction des cryptomonnaies axées sur la confidentialité proposée par l’UE pour 2027.
 
 Avec plus de 10 000 abonnés, des comptes comme @MarcoPoloMaps ont représenté un quart du volume total de tweets et ont donc joué un rôle important dans cette tendance. Alors que la mise à niveau 6.2.0 de Zcash et la sortie de Zashi 2.0 attiraient l'attention, leurs discussions autour de ces événements ont amplifié l'optimisme de la communauté. Les données on-chain ont confirmé la hausse observée de l'activité des utilisateurs, le nombre quotidien d'adresses actives atteignant un pic de 3 200, soit une augmentation de 15 % étroitement alignée sur les périodes de transactions de baleines plus intenses.
 
@@ -96,11 +96,11 @@ Zcash ne peut peut-être pas encore se targuer d'une communauté aussi vaste que
 # Références
 - Blockchair. (2025). Données sur les transactions protégées de Zcash. https://blockchair.com/zcash/charts/shielded-supply
 - Coin Metrics. (2025). Indicateurs des données du réseau Zcash. https://coinmetrics.io/
-- Cointelegraph. (2024). Dash n'est plus une cryptomonnaie de confidentialité au regard de l'évolution de la réglementation. https://cointelegraph.com/news/dash-no-longer-privacy-coin
+- Cointelegraph. (2024). Dash n'est plus une cryptomonnaie axée sur la confidentialité au regard de l'évolution de la réglementation. https://cointelegraph.com/news/dash-no-longer-privacy-coin
 - Electric Coin Company. (2025). Notes de version de Zcash 6.2.0. https://electriccoin.co/blog/
 - Messari. (2025). Tableau de bord Messari ZEC. https://messari.io/asset/zcash
-- Shawn, modérateur principal du forum communautaire Zcash. (2025). 
+- Shawn ; modérateur principal du Zcash forum communautaire. (2025). 
 - Analyse du sentiment sur la plateforme X. (2025, juillet). Jeu de données interne. 
-- Community Hub de Zcash. (2025). Actualités de la communauté et statistiques d'engagement. https://z.cash
-- Zcash Foundation. (2025). Sortie du portefeuille Zashi 2.0. https://zcashfoundation.org/blog/
-- ZecHub. (2025). Graphique du tableau de bord ZecHub.
+- Zcash Community Hub. (2025). Actualités de la communauté et statistiques d'engagement. https://z.cash
+- Zcash Foundation. (2025). Sortie du portefeuille Zashi 2.0. https://zfnd.org/blog/
+- ZecHub. (2025).  Graphique du tableau de bord ZecHub.

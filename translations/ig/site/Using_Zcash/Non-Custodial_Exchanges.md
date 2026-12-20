@@ -94,6 +94,7 @@ Usoro na-agbanwe, ya mere gụọ ụdị dị ugbu a tupu nnukwu Mgbawe.
 - **Malite na ngwa ị na-eji.** Ọ bụ isi ebe ị ga-akpọtụrụ. Usoro API 1Click na-ekwu na Intents Technology enweghị mmekọrịta kpọmkwem na ndị ọrụ ngwa e wuru na ya.
 - **NEAR Intents:** usoro na iwu Nzuzo na near.com/terms na near.com/privacy, tinyere [usoro API 1Click](https://docs.near-intents.org/security-compliance/terms-of-service) na [ihe ize ndụ na nrubeisi](https://docs.near-intents.org/security-compliance/risk-and-compliance).
 - **Nnyocha na nkwado:** chọọ Mgbawe na [NEAR Intents Explorer](https://explorer.near-intents.org) ma ọ bụ jụọ na [NEAR Intents Telegram](https://t.me/near_intents).
+- **THORChain Mgbawe na nkwụnye ego Omni bridge:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/) na-anabata ID Azụmahia Zcash ma ọ bụ Adreesị akpa ego, gosikwa ihe mere ya. Ọ bụ n'efu, anaghị achọ igodo, a na-agụ naanị ya.
 - **Nkwụghachi ego:** enwere ike izighachi Mgbawe dara ada n’Adreesị akpa ego nkwụghachi ego ị nyere, mana usoro near.com na-ekwu na akwụghị nkwa nkwụghachi ego. Usoro 1Click na-ekwukwa na a naghị atụle arịrịọ mgbake maka njehie onye ọrụ dị n’okpuru USD 300.
 
 Ugbu a, ka anyị nyochaa ụfọdụ exchange na-enweghị Onye nlekota ndị enwere ike ịnweta nke na-eme ka azụmahịa Zcash kwe omume. Iji ikpo okwu ndị a ga-enye gị ụzọ dị mfe iji nweta mkpụrụ ego Zcash karịa.
@@ -122,6 +123,6 @@ Dịka ọ dị na mkpebi ego ọ bụla, ndị na-azụ ahịa kwesịrị ịt
 - [Adreesị akpa ego Ejikọtara Ọnụ](/using-zcash/unified-addresses): Adreesị akpa ego `u1` nke ọtụtụ e-akpa ego na-enye gị iji nata ZEC.
 - [Solana ZEC gaa na Nke e chebere echebe](/using-zcash/solana-zec-to-shielded): ibugharị ZEC site na Solana banye n’Adreesị akpa ego nke e chebere echebe.
 - [Iji ZEC N’ụzọ Nzuzo](/guides/using-zec-privately): ihe ị ga-eme na ZEC gị ozugbo ọ bịarutere.
-- [Onye Pụrụ Ịhụ Kwụọ ụhwọ Zcash Gị](/start-here/who-can-see-your-zcash-payment): ihe na-anọgide na-ahụ anya n’akụkụ ọ bụla nke Kwụọ ụhwọ.
+- [Onye Pụrụ Ịhụ Zcash Payment](/start-here/who-can-see-your-zcash-payment): ihe na-anọgide na-ahụ anya n’akụkụ ọ bụla nke Kwụọ ụhwọ.
 
 **Emelitere ikpeazụ:** Ọktoba 2026

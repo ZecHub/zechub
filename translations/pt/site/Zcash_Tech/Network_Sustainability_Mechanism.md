@@ -32,6 +32,23 @@ Imagine um pote de economias ao lado do caixa. Cada vez que um bloco é minerado
 - Não é necessário nenhum campo de transação. Cada nó calcula o valor a partir das taxas que já valida, e [ZIP 236](https://zips.z.cash/zip-0236) faz com que a transação coinbase reivindique exatamente o que é devido ao minerador, impedindo-o de retirar menos ou reivindicar mais.
 - Escala: ZIP 235 estimou, com base no tráfego anterior a NU7, cerca de 370 ZEC em taxas por ano; portanto, aproximadamente 222 ZEC seriam retirados por ano. Hoje, as taxas são pequenas em comparação com o subsídio de bloco, por isso os autores esperavam pouco impacto para os mineradores.
 
+### Verifique o primeiro bloco NU7
+
+Na altura **3.543.405** da Mainnet, o subsídio programado era de 0,52083333 ZEC. O explorador mostra 0,45953334 ZEC em saídas coinbase e um aumento de 0,51903333 ZEC na oferta emitida. Você pode reconciliar os três valores usando as taxas do bloco e os fluxos de financiamento. Um ZEC equivale a 100.000.000 zatoshi. [Resumo do bloco](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| O que aconteceu neste bloco | Zatoshi |
+| --- | ---: |
+| Taxas pagas pelas seis transações que não são coinbase | 300,000 |
+| Taxas adicionadas ao saldo do NSM (60%) | 180,000 |
+| Taxas pagas ao minerador (os 40% restantes) | 120,000 |
+| Primeira saída coinbase, a parcela de subsídio do minerador de 41,666,668 mais suas taxas | 41,786,668 |
+| Segunda saída coinbase, o fluxo de financiamento Zcash Community Grants | 4,166,666 |
+| Subsídio creditado ao cofre do fundo de desenvolvimento | 6,249,999 |
+
+Os dois outputs somam **45,953,334 zatoshi**. O lockbox é acumulado separadamente no estado de consenso. O bloco emitiu 52,083,333 zatoshi novos e removeu 180,000 zatoshi em taxas que já estavam em circulação. Portanto, a oferta emitida aumentou em **51,903,333 zatoshi**. [Coinbase outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) e [regras de funding stream](https://zips.z.cash/zip-0214)
+
+Para conferir o resultado, abra o bloco decodificado e encontre `chainSupply.valueDeltaZat`. A entrada `lockbox` em `valuePools` mostra o aumento do lockbox em `valueDeltaZat`. Para comparar, o bloco 3.620.000 continha apenas sua transação coinbase. Ele não teve taxas, e sua oferta emitida aumentou em 52.083.333 zatoshi. [Bloco de ativação decodificado](https://api.blockchair.com/zcash/raw/block/3543405) e [bloco sem taxas decodificado](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## Como funciona a reemissão (ZIP 237)
 
 - **O saldo.** `NSMValueBalance` começa em 368.58445520 ZEC (36.858.445.520 zatoshi) na ativação de NU7. Cada bloco adiciona o que ZIP 235 retirou e subtrai o que foi reemitido. Um bloco que deixaria o saldo negativo é inválido.

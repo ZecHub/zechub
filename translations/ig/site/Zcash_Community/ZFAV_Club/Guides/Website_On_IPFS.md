@@ -16,7 +16,7 @@ A na-eji *ịkpọ aha dabere n’ọdịnaya [content-addressing]* achọpụta
 
 IPFS na-echekwa ọdịnaya dịka blocks a na-amata site na CIDs. Itinye faịlụ na-echekwa ya na node gị; ọ naghị eji aka ya depụta ya gaa na nodes ndị ọzọ. Debe otu mbipụta a na-enweta n’ịntanetị, ma ọ bụ hazie ntụtụ n’ebe dị anya (remote pinning), ka ndị ọzọ na-agụ ya nwee ike weghachite ya. Lee [IPFS ịdịgide (persistence)](https://docs.ipfs.tech/concepts/persistence/).
 
-Gụọ [Mmalite banyere IPFS](https://blog.infura.io/post/an-introduction-to-ipfs)
+Gụọ [Mmalite banyere IPFS](https://web.archive.org/web/20230206195124/https://blog.infura.io/post/an-introduction-to-ipfs)
 
 
 
@@ -24,7 +24,7 @@ Gụọ [Mmalite banyere IPFS](https://blog.infura.io/post/an-introduction-to-ip
 
 Maka ihe atụ a, anyị na-emepụta weebụsaịtị dị mfe. 
 
-[Saịtị Ihe Nlereanya](https://squirrel.surf)
+[Saịtị Ihe Nlereanya](https://web.archive.org/web/20250719173722/http://www.squirrel.surf/)
 
 
 **Nzọụkwụ 1:** Ọ bụrụ na ị maghị nke ọma maka imewe weebụ, dee ọdịnaya bụ isi maka weebụsaịtị gị, tinyere Aha, Akụkụ ederede bụ isi, njikọ gaa na ibe/saịtị ndị ọzọ na footer.
@@ -88,7 +88,7 @@ N’ọnọdụ anyị, CID = "QmW2UEfap1vrRRvS5H9wed8qmsx4WsvXBk3GPGVVfWx3r3"
 
 ## IPNS 
 
-Interplanetary Naming System (IPNS) na-enye gị ohere imelite CID IPFS ndị jikọtara na weebụsaịtị gị, ma ka na-enye njikọ kwụụrụ onwe ya. A na-enye ya dịka igodo. 
+InterPlanetary Usoro Ịkpọ Aha (IPNS) na-enye gị ohere imelite CID IPFS ndị jikọtara na weebụsaịtị gị, ma ka na-enye njikọ kwụụrụ onwe ya. A na-enye ya dịka igodo.
 
 ![](/content-images/dns-query.a0134a75-9ef7817f80.webp)
 
@@ -126,4 +126,4 @@ Ekele! Ịtọlitela weebụsaịtị na-eguzogide censorship.
 
 [Dokumenteshọn IPNS](https://docs.ipfs.tech/concepts/ipns/)
 
-[Docs njikọ DNS](https://dnslink.io/#introduction)
+[DNS link Docs](https://dnslink.io/#introduction)

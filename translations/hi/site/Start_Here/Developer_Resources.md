@@ -15,7 +15,7 @@ Zcash पर निर्माण के लिए आपको जिन स�
 |:--|:--|:--|
 | फुल नोड | Zebra या Zakura | [Zebra बुक](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | फुल नोड वॉलेट | Zallet, बीटा में | [Zallet बुक](https://zcash.github.io/zallet/) |
-| लाइट वॉलेट सर्वर | Zaino या lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| लाइट वॉलेट सर्वर | कई विकल्प | [लाइटवॉलेट पेज](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | वॉलेट लाइब्रेरी | librustzcash क्रेट | [librustzcash](https://github.com/zcash/librustzcash) |
 | मोबाइल | Android और iOS SDK | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | विनिर्देश | प्रोटोकॉल स्पेसिफिकेशन और ZIP | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ zcashd नोड के साथ एक वॉलेट (wallet) भी दे�
 
 ## टेस्टनेट
 
-टेस्टनेट (testnet) एक अलग चेन है जिसमें मूल्यहीन सिक्के होते हैं, जिन्हें TAZ कहा जाता है। Zebra और Zakura दोनों इस पर चल सकते हैं, और [टेस्टनेट गाइड](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) नोड कॉन्फ़िगरेशन को कवर करती है।
+टेस्टनेट (testnet) एक अलग चेन है जिसमें मूल्यहीन सिक्के होते हैं, जिन्हें TAZ कहा जाता है। Zebra और Zakura दोनों इस पर चल सकते हैं, और [टेस्टनेट गाइड](https://zechub.wiki/using-zcash/testnet) नोड कॉन्फ़िगरेशन को कवर करती है।
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) एक कार्यरत टेस्टनेट ब्लॉक एक्सप्लोरर है, जिसका मेननेट समकक्ष [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/) पर है।
+[testnet.zecblock.com](https://testnet.zecblock.com/) ZecBlock की ओर से एक कार्यरत टेस्टनेट ब्लॉक एक्सप्लोरर है (पूर्व में CipherScan), जिसका मेननेट समकक्ष [zecblock.com](https://zecblock.com/) पर है। इसके टेस्टनेट [REST API](https://api.testnet.cipherscan.app/api/blocks) और lightwalletd एंडपॉइंट (`lightwalletd.testnet.cipherscan.app:443`) [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) में सूचीबद्ध हैं।
 
-TAZ प्राप्त करना कठिन हिस्सा है, क्योंकि पुराने दस्तावेज़ीकरण में दिए गए फॉसेट (faucet) ने जवाब देना बंद कर दिया है। [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) एक समुदाय द्वारा संचालित फॉसेट है जो “अपना नोड, वॉलेट और माइनर (miner)” चलाता है, “शील्डेड (shielded) z2z ड्रिप” देता है, और “कैप्चा विक्रेता के बजाय ब्राउज़र प्रूफ (proof) ऑफ़ वर्क” से दावों को नियंत्रित करता है। यह MIT के तहत ओपन सोर्स है। यदि यह उपलब्ध नहीं है, तो Zcash R&D Discord में पूछें, जो Zcash दस्तावेज़ीकरण स्वयं सुझाता है।
-
-## सामान्य दस्तावेज़ीकरण
-
-[Zcash दस्तावेज़ीकरण](https://zcash.readthedocs.io/en/latest/) अब भी सबसे व्यापक एकल स्रोत है, जिसमें प्रोटोकॉल अवधारणाएँ, इंटीग्रेशन और माइनिंग (mining) शामिल हैं। इसे कुछ सावधानी से पढ़ें। यह zcashd के अनुसार संस्करणित है, इसलिए इसके कुछ हिस्से ऐसे नोड का वर्णन करते हैं जो अब नहीं चलता, जबकि प्रोटोकॉल और लाइट क्लाइंट (light client) वाले खंड उपयोगी बने हुए हैं। वहाँ मौजूद [Zcash वॉलेट ऐप थ्रेट मॉडल](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) को उपयोगकर्ता की गोपनीयता (privacy) से जुड़ी कोई भी चीज़ डिज़ाइन करने से पहले पढ़ना उपयोगी है।
-
-यदि आप सामान्य रूप से ब्लॉकचेन (blockchain) में नए हैं, तो साझा मूल सिद्धांतों के लिए आमतौर पर [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) की सिफ़ारिश की जाती है, और इसे पूरा मुफ़्त में पढ़ा जा सकता है। यह शील्डेड लेनदेन (transaction) को कवर नहीं करती।
+TAZ प्राप्त करने के लिए हमारा फॉसेट (faucet) पेज [यहाँ](https://zechub.wiki/using-zcash/faucets) देखें।
 
 ## डेवलपर द्वारा उल्लिखित अन्य उपकरण
 
 [Arti](https://docs.rs/arti/latest/arti/) Tor का Rust इम्प्लीमेंटेशन है, जिसका उपयोग zcash_client_backend वॉलेट ट्रैफ़िक को रूट करने के लिए करता है। स्वयं चलाए जा रहे नोड से कनेक्ट करने के लिए [Tailscale](https://github.com/tailscale/tailscale) का ज़िक्र आता है। [warp2](https://github.com/hhanh00/warp2) Hanh द्वारा बनाया गया एक तेज़ सिंक इम्प्लीमेंटेशन है, हालाँकि इसे 2023 के बाद से अपडेट नहीं किया गया है।
 
 यदि आप एआई कोडिंग एजेंट (AI coding agent) के साथ निर्माण करते हैं, [Zcash एजेंट स्किल्स](/guides/zcash-agent-skills) में Zcash Labs' zcash-skills शामिल हैं: वर्तमान स्टैक (Zakura, Ironwood, लाइट क्लाइंट (light clients), zcash.js) पर नोट, जिन्हें एजेंट कोड लिखने से पहले पढ़ता है। उनकी सत्यापित तिथियों को नेटवर्क अपग्रेड (network upgrade) पृष्ठों के विरुद्ध जाँचें।
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) में ZIP 320 TEX एड्रेस टेस्ट वेक्टर हैं, जिनमें वे अमान्य इनपुट भी शामिल हैं जिन्हें पार्सर गलत समझते हैं, साथ में एक संदर्भ कोडेक (MIT)।
 
 ## समुदाय और कार्यक्रम
 
@@ -106,4 +102,4 @@ TAZ प्राप्त करना कठिन हिस्सा है, �
 
 यदि आपके पास जोड़ने के लिए कोई संसाधन है, या आपको यहाँ कुछ पुराना हो चुका दिखता है, तो एक इश्यू या पुल रिक्वेस्ट खोलें। टीमों के पास हमेशा सब कुछ अद्यतन रखने की क्षमता नहीं होती, और आपके सामने आई समस्याओं की ओर ध्यान दिलाने से गाइड को सही दिशा देने में मदद मिलती है।
 
-**अंतिम अपडेट:** अगस्त 2026
+**अंतिम अपडेट (Last updated):** दिसंबर 2026

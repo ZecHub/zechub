@@ -32,6 +32,23 @@ Chee echiche banyere ite nchekwa ego dị n’akụkụ ebe a na-akwụ ụgwọ
 - Ọ dịghị mkpa itinye ubi pụrụ iche n’ime azụmahịa. Node ọ bụla na-agbakọ ego ahụ site n’ugwo ọ na-enyocha ugbua, [ZIP 236](https://zips.z.cash/zip-0236) na-emekwa ka azụmahịa coinbase kwuo kpọmkwem ego onye na-egwụputa kwesịrị ịnata, nke mere na onye na-egwụputa enweghị ike iwepụ ihe na-erughị nke a ma ọ bụ ịnata karịa ya.
 - Ọnụọgụ: ZIP 235 mere atụmatụ, site na okporo ụzọ azụmahịa tupu NU7, na ihe dị ka 370 ZEC nke ugwo kwa afọ; ya mere a ga-ewepụ ihe dị ka 222 ZEC kwa afọ. Ugwo dị ntakịrị ma e jiri ya tụnyere nkwado block taa, nke mere ndị dere ya ji tụọ anya na mmetụta ọ ga-enwe n’ahụ ndị na-egwụputa ga-adị ntakịrị.
 
+### Lelee block NU7 nke mbụ
+
+N’ogo Mainnet **3,543,405**, nkwado e mere atụmatụ bụ 0.52083333 ZEC. Ihe nchọgharị na-egosi 0.45953334 ZEC na mmepụta coinbase yana mmụba 0.51903333 ZEC n’ego e wepụtara. Ị nwere ike ime ka ọnụọgụ atọ ndị a kwekọọ site n’iji ugwo block ahụ na iyi ego e si enweta ego. Otu ZEC bụ zatoshi 100,000,000. [Nchịkọta block](https://api.blockchair.com/zcash/dashboards/block/3543405)
+
+| Ihe mere n'ime block a | Zatoshi |
+| --- | ---: |
+| Ugwo nke Azụmahia isii na-abụghị coinbase kwụrụ | 300,000 |
+| Ugwo agbakwunyere na nguzozi NSM (60%) | 180,000 |
+| Ugwo a kwụrụ onye na-egwụputa (40% fọdụrụnụ) | 120,000 |
+| Mmepụta coinbase nke mbụ, òkè enyemaka 41,666,668 nke onye na-egwụputa tinyere ugwo ya | 41,786,668 |
+| Mmepụta coinbase nke abụọ, Zcash Community Grants | 4,166,666 |
+| Enyemaka e tinyere na igbe ego mmepe akpọchiri | 6,249,999 |
+
+Nsonaazụ abụọ ahụ jikọtara ọnụ bụ **45,953,334 zatoshi**. Ego dị na lockbox na-abawanye iche na ọnọdụ consensus. Block ahụ wepụtara 52,083,333 zatoshi ọhụrụ ma wepụ 180,000 zatoshi nke ugwo dịbu n’ime mgbasa. Ya mere, Ego Ewepụtara mụbara site na **51,903,333 zatoshi**. [Coinbase nsonaazụ](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) na [iwu funding-stream](https://zips.z.cash/zip-0214)
+
+Iji lelee nsonaazụ ya, mepee block ahụ ekọpụgharịrị ma chọta `chainSupply.valueDeltaZat`. Ndenye `lockbox` dị na `valuePools` na-enye mmụba nke lockbox n’ime `valueDeltaZat`. Maka ntụnyere, block 3,620,000 nwere naanị Azụmahia coinbase ya. O nweghị ugwo, ọkọnọ ego e wepụtara ya wee bawanye site na zatoshi 52,083,333 zuru ezu. [Block mmeghe e depụtaghachiri](https://api.blockchair.com/zcash/raw/block/3543405) na [block enweghị ugwo e depụtaghachiri](https://api.blockchair.com/zcash/raw/block/3620000)
+
 ## Otu ịkwụghachi si arụ ọrụ (ZIP 237)
 
 - **Ngụkọta ahụ.** `NSMValueBalance` na-amalite na 368.58445520 ZEC (36,858,445,520 zatoshi) mgbe NU7 malitere ọrụ. Block ọ bụla na-agbakwunye ihe ZIP 235 wepụrụ ma wepụ ihe a kwụghachiri. Block ga-eme ka ngụkọta ahụ dị n’okpuru efu bụ ihe na-adịghị arụ ọrụ.

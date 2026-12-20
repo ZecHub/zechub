@@ -22,12 +22,12 @@ Firnを使用するには、ETHをプロトコルへ預け入れます。Firnの
 **[StarkEX](https://starkware.co/starkex/):** Ethereumメインネットで稼働するレイヤー2（Layer-2）スケーラビリティエンジンです。トランザクションはオフチェーンでバッチ処理され、StarkEXサービスへ送信されます。StarkEXはトランザクションを検証し、関連する残高を更新します。また、トランザクションの有効性に基づくSTARK proofを生成します。オンチェーンの検証用スマートコントラクトがSTARK proofを受信して検証します - [ホワイトペーパー](https://docs.starkware.co/starkex-v4/)
 
 
-**[Manta Network](https://www.manta.network/):** Web 3、DeFiなどのためのオンチェーンプライバシーです。最速のZK L1チェーンであるManta Atlanticは、準拠したオンチェーンプライバシーとアイデンティティを通じて、プログラム可能なプライバシーをweb3にもたらします。$MANTAの供給量は1,000,000,000に固定され、インフレスケジュールはありません。$MANTAトークンは、償還されると直ちに自動的にバーンされます - [ホワイトペーパー](https://docs.manta.network/) 
+**[MANTA Network](https://www.manta.network/):** Web 3、DeFiなどのためのオンチェーンプライバシーです。MANTA Atlanticは最速のZK L1チェーンであり、準拠したオンチェーンプライバシーとアイデンティティを通じて、プログラム可能なプライバシーをweb3にもたらします。$MANTAの供給量は1,000,000,000に固定され、インフレスケジュールはありません。$MANTAトークンは、償還されると直ちに自動的にバーンされます - [ホワイトペーパー](https://docs.manta.network/)
 
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/):** Boltzはレイヤー2ソリューションです。Boltzは、liquidやlightning networkなどBitcoinの異なるレイヤーをブリッジするために構築された、プライバシー優先のノンカストディアルBitcoin取引所です。Boltzにより、ユーザーはレイヤー間でBitcoinをシームレスにスワップできます。Boltzスワップはノンカストディアルであり、ユーザーはスワップの全過程を通じて常にBitcoinを完全に管理できます [ホワイトペーパー](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocolは、Secret Network上に構築された、相互接続されたプライバシー保護DeFiアプリケーション群のレイヤー2です。主なアプリケーションには、ステーブルコイン、ガバナンス、ボンド、ステーキングデリバティブ、保険、シンセティック、レンディング、DEXなどがあります - [ホワイトペーパー](https://docs.shadeprotocol.io/shade-protocol)
+**[Shade Protocol](https://shadeprotocol.io/)**: Shade Protocolは、Secret Network上に構築された、相互接続されたプライバシー保護DeFiアプリケーション群のレイヤー2です。主なアプリケーションには、ステーブルコイン、ガバナンス、ボンド、ステーキングデリバティブ、保険、シンセティック、レンディング、DEXなどがあります - [ホワイトペーパー](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**: オンチェーンデータを保護し、準拠したDeFiアクセスを可能にするゼロ知識クロスプロトコルレイヤーです。**仕組みは？** Pantherへアセットを預け入れることで、zAssetsと呼ばれる1:1担保付きシールドされたアセットを使用できます。複数のアセットタイプをPanther Poolsに保管しながら、ゼロ知識プルーフでオンチェーンデータを保護します。異なる価値、アイデア、メカニズムを提案する多くのレイヤー1および2ブロックチェーンが存在する中で、Pantherは、いずれか1つがすべてを支配することを期待するのではなく、それらをプライベートに接続するインフラストラクチャを構築しています。- [ホワイトペーパー](https://docs.pantherprotocol.io/) 
 
@@ -58,7 +58,11 @@ Firnを使用するには、ETHをプロトコルへ預け入れます。Firnの
 ***
 
 
-**[Ironfish Network](https://ironfish.network/)**: Ironfishはすべてのトランザクションを暗号化し、機密性の高いアセット情報を公開ビューからシールドします。読み取り専用ビューキーにより、準拠を維持しながら管理できます。Iron Fishは、分散型レイヤー1ブロックチェーン、プルーフ・オブ・ワーク（PoW）ベース、検閲耐性を備えた公開アクセス可能なブロックチェーンプロジェクトです。あらゆるトランザクションで強力なプライバシー保証をサポートするよう設計されています - **アセットスワップ**: はい - [ホワイトペーパー](https://ironfish.network/learn/whitepaper) - ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+<<<<<<< Updated upstream
+**[Iron Fish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fishはすべてのトランザクションを暗号化し、機密性の高いアセット情報を公開ビューからシールドします。読み取り専用のビューイングキーにより、コンプライアンスを維持しながら管理できます。Iron Fishは、分散型レイヤー1ブロックチェーンで、プルーフ・オブ・ワーク（PoW）に基づき、検閲耐性を備え、誰でもアクセスできるプロジェクトです。あらゆるトランザクションで強力なプライバシー保証を提供するよう設計されています - **アセットスワップ**: はい - [ホワイトペーパー](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+=======
+**[Iron Fish Network](https://ironfish.network/)**: Iron Fishはすべてのトランザクション（transaction）を暗号化し、機密性の高いアセット情報を公開ビューからシールドします。読み取り専用のビューイングキー（viewing key）により、コンプライアンスを維持しながら管理できます。Iron Fishは、分散型レイヤー1ブロックチェーンで、プルーフ・オブ・ワーク（PoW）に基づき、検閲耐性を備え、誰でもアクセスできるプロジェクトです。あらゆるトランザクションで強力なプライバシー（privacy）保証を提供するよう設計されています - **アセットスワップ**: はい - [ホワイトペーパー](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+>>>>>>> Stashed changes
 ***
 
 

@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Yanar gizo: https://github.com/firoorg/FiroDEX-Desktop
 - Bayani: Manhajar kwamfuta ta atomic-swap. Ba a ci gaba da kula da ita ba: Firo ya adana ma'ajiyar lambar FiroDEX-Desktop, kuma sabon sigar da aka fitar ita ce 0.8.2-beta (Fabrairu 2025).
@@ -122,9 +122,18 @@ ___
 ___
 
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Yanar gizo: https://swap.shieldz.cash/swap/btc-to-zec
+- Bayani: Swap tsakanin blockchain daban-daban ba tare da ajiyar da kamfani ke kula da ita ba, zuwa da fita daga ZEC. Kowace ƙiyasin farashi tana fafatawa da NEAR Intents da Maya Protocol, kuma tana nuna duk hanyoyin da ake bi kafin ku aika. Babu asusu; ana nuna kudin sarrafa mu'amalar na 0.15% a kan ƙiyasin farashin. Ana aika ZEC zuwa adireshin karɓar kuɗi na bayyane ga jama'a (t1, t3 ko tex1), don haka ku sanya shi cikin kariya ta sirri a wallet ɗinku daga baya.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Yanar gizo: https://unpair.xyz
 - Bayani: Ku yi swap da kowace kadara zuwa wata ta pool mai kariya ta sirri ta Zcash. Ku zaɓi wanda zai riƙe ZEC tsakanin matakan canja wuri biyu: wallet na lokaci ɗaya a burauzarku, sabar Unpair, ko wallet ɗin Zcash naku. Babu asusu. Buɗaɗɗen tushe.

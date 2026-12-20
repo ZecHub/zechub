@@ -62,6 +62,7 @@ ZODL, özel Zcash işlemleri için tasarlanmış, kendi kendine gözetimli bir m
 - **Şifrelenmiş Mesajlaşma:** İşlemlere ek olarak veya onlardan bağımsız biçimde korumalı memolar için Zcash düzeyinde gizlilik
 - **Birleşik Adresler:** Şeffaf, Sapling ve Orchard havuzları için basitleştirilmiş adres yönetimi
 - **Tor Desteği:** İşlemlerin yayınlanması için ağ düzeyinde gelişmiş gizlilik
+- **Özel Bağlantı (OHTTP):** Android 3.20.0 sürümünden bu yana, cüzdan sunucusu istekleri varsayılan olarak bir [Oblivious HTTP](/zcash-tech/oblivious-http) geçidi üzerinden yönlendirilir; böylece ZODL sunucuları IP adresinizi görmez.
 
 **Gizlilik Taahhütleri:**
 - Cüzdan etkinliği, işlem geçmişi veya kullanıcı davranışları izlenmez

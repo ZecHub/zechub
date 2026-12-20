@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - वेबसाइट: https://github.com/firoorg/FiroDEX-Desktop
 - विवरण: एटॉमिक-स्वैप डेस्कटॉप ऐप। अब इसका रखरखाव नहीं होता: Firo ने FiroDEX-Desktop रिपॉज़िटरी को आर्काइव कर दिया है और इसका आखिरी रिलीज़ 0.8.2-बीटा (फ़रवरी 2025) है।
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - वेबसाइट: https://ff.io
 - विवरण: लाइटनिंग नेटवर्क के साथ तुरंत, पूरी तरह स्वचालित क्रिप्टोकरेंसी एक्सचेंज।
@@ -150,3 +150,12 @@ ___
 
 - वेबसाइट: https://ghostswap.io/zcash-exchange/
 - विवरण: 1,600+ कॉइन के साथ ZEC स्वैप करें, जिनमें BTC, ETH, USDT और XMR शामिल हैं। स्वैप शुरू करने के लिए किसी खाते, ईमेल या पहचान-पत्र अपलोड की आवश्यकता नहीं है, और कॉइन सीधे आपके अपने वॉलेट में जाते हैं। Tor का ऑनियन मिरर उपलब्ध है।
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- वेबसाइट: https://zcashswap.app/
+- विवरण: 60+ नेटवर्क पर 600+ कॉइन स्वैप करें, जैसे BTC, ETH, SOL, USDT, USDC और XMR, ZEC में या ZEC से, बिना KYC और अकाउंट के। किसी भी वॉलेट से एक बार इस्तेमाल होने वाले डिपॉज़िट एड्रेस पर भेजें; ZEC आमतौर पर 1 से 20 मिनट में आपके अपने ट्रांसपेरेंट (transparent) (t1) एड्रेस पर आ जाता है। AI एजेंट इसके MCP सर्वर के ज़रिए यही स्वैप कर सकते हैं।
