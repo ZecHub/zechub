@@ -76,7 +76,7 @@ Don fahimtar sirrin lissafin da ke ƙasa da tsarin, ku karanta [Littafin halo2](
 
 Testnet wani chain ne dabam mai tsabar kuɗi marasa ƙima, ana kiransu TAZ. Ana iya tafiyar da Zebra da Zakura a kansa, kuma [jagorar testnet](https://zechub.wiki/using-zcash/testnet) ta yi bayani kan daidaita node.
 
-[](https://testnet.zecblock.com/) abin binciken tubalan bayanai na testnet ne mai aiki daga ZecBlock (wanda a da ake kira CipherScan), tare da takwaransa na mainnet a [](https://zecblock.com/). An jera [REST API](https://api.testnet.cipherscan.app/api/blocks) na testnet da lightwalletd endpoint `lightwalletd.testnet.cipherscan.app:443` a cikin [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
+[](https://testnet.zecblock.com/) abin binciken tubalan bayanai na testnet ne mai aiki daga ZecBlock (wanda a da ake kira CipherScan), tare da takwaransa na mainnet a [](https://zecblock.com/). An jera [REST API](https://api.testnet.zecblock.com/v1/blocks) na testnet da lightwalletd endpoint `lightwalletd.testnet.cipherscan.app:443` a cikin [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
 Duba shafinmu na Gidan rabon kudin gwaji don Samun TAZ: [nan](https://zechub.wiki/using-zcash/faucets)
 

@@ -76,7 +76,7 @@ Zur zugrunde liegenden Kryptografie lies [Das halo2 Book](https://zcash.github.i
 
 Testnet ist eine separate Chain mit wertlosen Coins namens TAZ. Sowohl Zebra als auch Zakura können damit betrieben werden, und die [Testnet-Anleitung](https://zechub.wiki/using-zcash/testnet) behandelt die Knotenkonfiguration.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) ist ein funktionierender Testnet-Block-Explorer von ZecBlock (früher CipherScan) mit einem Mainnet-Gegenstück unter [zecblock.com](https://zecblock.com/). Die [REST API](https://api.testnet.cipherscan.app/api/blocks) und der lightwalletd-Endpunkt (`lightwalletd.testnet.cipherscan.app:443`) für das Testnet sind in der [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) aufgeführt.
+[testnet.zecblock.com](https://testnet.zecblock.com/) ist ein funktionierender Testnet-Block-Explorer von ZecBlock (früher CipherScan) mit einem Mainnet-Gegenstück unter [zecblock.com](https://zecblock.com/). Die [REST API](https://api.testnet.zecblock.com/v1/blocks) und der lightwalletd-Endpunkt (`lightwalletd.testnet.cipherscan.app:443`) für das Testnet sind in der [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) aufgeführt.
 
 Siehe unsere Faucet-Seite, um TAZ zu erhalten: [hier](https://zechub.wiki/using-zcash/faucets)
 

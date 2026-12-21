@@ -76,7 +76,7 @@
 
 شبكة الاختبار (Testnet) سلسلة منفصلة ذات عملات بلا قيمة تُسمّى TAZ. يمكن تشغيل كلٍّ من Zebra وـ Zakura عليها، ويتناول [دليل شبكة الاختبار](https://zechub.wiki/using-zcash/testnet) إعداد العقدة.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) مستكشف كتل عامل لشبكة الاختبار من ZecBlock (سابقًا CipherScan)، وله نظير للشبكة الرئيسية على [zecblock.com](https://zecblock.com/). واجهة [REST API](https://api.testnet.cipherscan.app/api/blocks) لشبكة الاختبار ونقطة النهاية lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) مدرجتان في ملف README الخاص بـ [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
+[testnet.zecblock.com](https://testnet.zecblock.com/) مستكشف كتل عامل لشبكة الاختبار من ZecBlock (سابقًا CipherScan)، وله نظير للشبكة الرئيسية على [zecblock.com](https://zecblock.com/). واجهة [REST API](https://api.testnet.zecblock.com/v1/blocks) لشبكة الاختبار ونقطة النهاية lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) مدرجتان في ملف README الخاص بـ [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
 راجع صفحة الصنبور لدينا للحصول على TAZ: [هنا](https://zechub.wiki/using-zcash/faucets)
 

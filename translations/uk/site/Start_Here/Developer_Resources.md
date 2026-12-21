@@ -76,7 +76,7 @@ zcashd постачалася разом із вузлом і мала вбуд�
 
 Тестова мережа — це окремий ланцюг із монетами, які не мають вартості й називаються TAZ. І Zebra, і Zakura можуть працювати в ній, а в [посібнику з тестової мережі](https://zechub.wiki/using-zcash/testnet) описано конфігурацію вузла.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) — робочий оглядач блоків тестової мережі від ZecBlock (раніше CipherScan), з відповідником для основної мережі за адресою [zecblock.com](https://zecblock.com/). Його [REST API](https://api.testnet.cipherscan.app/api/blocks) тестової мережі та lightwalletd кінцева точка`lightwalletd.testnet.cipherscan.app:443` ([ZecBlock файл README](https://github.com/Kenbak/zecblock#testnet)) наведені.
+[testnet.zecblock.com](https://testnet.zecblock.com/) — робочий оглядач блоків тестової мережі від ZecBlock (раніше CipherScan), з відповідником для основної мережі за адресою [zecblock.com](https://zecblock.com/). Його [REST API](https://api.testnet.zecblock.com/v1/blocks) тестової мережі та lightwalletd кінцева точка`lightwalletd.testnet.cipherscan.app:443` ([ZecBlock файл README](https://github.com/Kenbak/zecblock#testnet)) наведені.
 
 Дивіться нашу сторінку "Криптокран", щоб отримати TAZ: [тут](https://zechub.wiki/using-zcash/faucets)
 

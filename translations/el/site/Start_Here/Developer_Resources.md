@@ -76,7 +76,7 @@
 
 Το Testnet είναι μια ξεχωριστή αλυσίδα με νομίσματα χωρίς αξία, που ονομάζονται TAZ. Τόσο το Zebra όσο και το Zakura μπορούν να εκτελεστούν σε αυτό, ενώ ο [οδηγός testnet](https://zechub.wiki/using-zcash/testnet) καλύπτει τη διαμόρφωση του κόμβου.
 
-Το [testnet.zecblock.com](https://testnet.zecblock.com/) είναι ένας λειτουργικός block explorer για το testnet από το ZecBlock (πρώην CipherScan), με αντίστοιχο για το mainnet στη διεύθυνση [zecblock.com](https://zecblock.com/). Το [REST API](https://api.testnet.cipherscan.app/api/blocks) και το lightwalletd endpoint (`lightwalletd.testnet.cipherscan.app:443`) του testnet παρατίθενται στο [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
+Το [testnet.zecblock.com](https://testnet.zecblock.com/) είναι ένας λειτουργικός block explorer για το testnet από το ZecBlock (πρώην CipherScan), με αντίστοιχο για το mainnet στη διεύθυνση [zecblock.com](https://zecblock.com/). Το [REST API](https://api.testnet.zecblock.com/v1/blocks) και το lightwalletd endpoint (`lightwalletd.testnet.cipherscan.app:443`) του testnet παρατίθενται στο [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
 Δες τη σελίδα μας για τα Faucet, για να αποκτήσεις TAZ: [εδώ](https://zechub.wiki/using-zcash/faucets)
 
