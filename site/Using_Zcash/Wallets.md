@@ -648,3 +648,17 @@
 - NU7: Not Verified
 - NU8: Not Verified
 - Source: Open Source
+
+---
+
+## [P.CASH Wallet](https://p.cash/)
+![logo](/content-images/wallets/pcash.webp "P.CASH Wallet")
+- Source Code: https://github.com/piratecash/pcash-wallet
+- Devices: Mobile | Desktop
+- Operating System: Android | Windows | Linux | macOS
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
+- Pools: Transparent | Sapling | Orchard | Ironwood
+- Features: Native ZEC | Multi Coin | Shielded Memo | Shielded Transactions | Swaps
+- NU7: Compatible
+- NU8: Compatible
+- Source: Open Source
