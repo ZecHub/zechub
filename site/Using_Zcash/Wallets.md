@@ -1,5 +1,7 @@
 # Wallets
 
+**[Browse with filters →](/wallets)**
+
 ## [ZODL](https://zodl.com)
 ![logo](/content-images/wallets/zodl.webp "ZODL")
 - Source Code: https://github.com/zodl-inc
