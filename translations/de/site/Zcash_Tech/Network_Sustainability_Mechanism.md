@@ -34,7 +34,7 @@ Stellen Sie sich ein Sparglas neben der Kasse vor. Jedes Mal, wenn ein Block ges
 
 ### Den ersten NU7-Block überprüfen
 
-Bei Mainnet-Blockhöhe **3.543.405** betrug die vorgesehene Subvention 0.52083333 ZEC. Der Explorer zeigt 0.45953334 ZEC in den Coinbase-Ausgaben und einen Anstieg der ausgegebenen Menge um 0.51903333 ZEC. Anhand der Gebühren und Finanzierungsströme des Blocks lassen sich alle drei Werte nachvollziehen. Ein ZEC entspricht 100.000.000 Zatoshi. [Blockzusammenfassung](https://api.blockchair.com/zcash/dashboards/block/3543405)
+Bei Mainnet-Blockhöhe **3.543.405** betrug die vorgesehene Subvention 0.52083333 ZEC. Der Explorer zeigt 0.45953334 ZEC in den Coinbase-Ausgaben und einen Anstieg der ausgegebenen Menge um 0.51903333 ZEC. Anhand der Gebühren und Finanzierungsströme des Blocks lassen sich alle drei Werte nachvollziehen. Ein ZEC entspricht 100.000.000 Zatoshi. [Blockzusammenfassung](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Was in diesem Block geschehen ist | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ Bei Mainnet-Blockhöhe **3.543.405** betrug die vorgesehene Subvention 0.5208333
 | Zweiter Coinbase-Output: der Zcash Community Grants-Förderstrom | 4,166,666 |
 | Dem Treuhandkonto des Entwicklungsfonds gutgeschriebene Subvention | 6,249,999 |
 
-Die beiden Outputs summieren sich auf **45.953.334 zatoshi**. Der Lockbox-Bestand wächst separat im Konsenszustand. Der Block gab 52.083.333 neue zatoshi aus und entfernte 180.000 zatoshi an Gebühren, die bereits im Umlauf waren. Die ausgegebene Menge stieg daher um **51.903.333 zatoshi**. [Coinbase Outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) und [Funding-Stream-Regeln](https://zips.z.cash/zip-0214)
+Die beiden Outputs summieren sich auf **45.953.334 zatoshi**. Der Lockbox-Bestand wächst separat im Konsenszustand. Der Block gab 52.083.333 neue zatoshi aus und entfernte 180.000 zatoshi an Gebühren, die bereits im Umlauf waren. Die ausgegebene Menge stieg daher um **51.903.333 zatoshi**. [Coinbase Outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) und [Funding-Stream-Regeln](https://zips.z.cash/zip-0214)
 
-Um das Ergebnis zu überprüfen, öffne den dekodierten Block und suche nach `chainSupply.valueDeltaZat`. Der Eintrag `lockbox` in `valuePools` gibt die Erhöhung der Lockbox in `valueDeltaZat` an. Zum Vergleich: Block 3.620.000 enthielt nur seine Coinbase-Transaktion. Er hatte keine Gebühren, und die ausgegebene Menge stieg um die vollen 52.083.333 Zatoshi. [Dekodierter Aktivierungsblock](https://api.blockchair.com/zcash/raw/block/3543405) und [dekodierter Block ohne Gebühren](https://api.blockchair.com/zcash/raw/block/3620000)
+Um das Ergebnis zu überprüfen, öffne den dekodierten Block und suche nach `chainSupply.valueDeltaZat`. Der Eintrag `lockbox` in `valuePools` gibt die Erhöhung der Lockbox in `valueDeltaZat` an. Zum Vergleich: Block 3.620.000 enthielt nur seine Coinbase-Transaktion. Er hatte keine Gebühren, und die ausgegebene Menge stieg um die vollen 52.083.333 Zatoshi. [Dekodierter Aktivierungsblock](https://api.blockchair.com/zcash/raw/block/3543405) und [dekodierter Block ohne Gebühren](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## So funktioniert die erneute Ausgabe (ZIP 237)
 

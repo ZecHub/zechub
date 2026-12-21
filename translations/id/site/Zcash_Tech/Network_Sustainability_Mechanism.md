@@ -34,7 +34,7 @@ Bayangkan sebuah stoples tabungan di samping mesin kasir. Setiap kali sebuah blo
 
 ### Periksa blok NU7 pertama
 
-Pada ketinggian Mainnet **3,543,405**, subsidi terjadwalnya adalah 0.52083333 ZEC. Penjelajah blok menunjukkan 0.45953334 ZEC dalam output coinbase dan kenaikan pasokan yang diterbitkan sebesar 0.51903333 ZEC. Anda dapat merekonsiliasi ketiga angka tersebut menggunakan biaya dan aliran pendanaan dari blok itu. Satu ZEC bernilai 100,000,000 zatoshi. [Ringkasan blok](https://api.blockchair.com/zcash/dashboards/block/3543405)
+Pada ketinggian Mainnet **3,543,405**, subsidi terjadwalnya adalah 0.52083333 ZEC. Penjelajah blok menunjukkan 0.45953334 ZEC dalam output coinbase dan kenaikan pasokan yang diterbitkan sebesar 0.51903333 ZEC. Anda dapat merekonsiliasi ketiga angka tersebut menggunakan biaya dan aliran pendanaan dari blok itu. Satu ZEC bernilai 100,000,000 zatoshi. [Ringkasan blok](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Hal yang terjadi di blok ini | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ Pada ketinggian Mainnet **3,543,405**, subsidi terjadwalnya adalah 0.52083333 ZE
 | Output coinbase kedua, Zcash Community Grants | 4,166,666 |
 | Subsidi yang dikreditkan ke lockbox dana pengembangan | 6,249,999 |
 
-Kedua output berjumlah **45,953,334 zatoshi**. Lockbox bertambah secara terpisah dalam state konsensus. Blok tersebut menerbitkan 52,083,333 zatoshi baru dan mengeluarkan 180,000 zatoshi biaya yang sudah beredar. Karena itu, pasokan yang diterbitkan naik sebesar **51,903,333 zatoshi**. [Coinbase output](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) dan [aturan aliran pendanaan](https://zips.z.cash/zip-0214)
+Kedua output berjumlah **45,953,334 zatoshi**. Lockbox bertambah secara terpisah dalam state konsensus. Blok tersebut menerbitkan 52,083,333 zatoshi baru dan mengeluarkan 180,000 zatoshi biaya yang sudah beredar. Karena itu, pasokan yang diterbitkan naik sebesar **51,903,333 zatoshi**. [Coinbase output](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) dan [aturan aliran pendanaan](https://zips.z.cash/zip-0214)
 
-Untuk memeriksa hasilnya, buka blok yang telah didekode dan cari `chainSupply.valueDeltaZat`. Entri `lockbox` dalam `valuePools` menunjukkan peningkatan lockbox dalam `valueDeltaZat`. Sebagai perbandingan, blok 3.620.000 hanya berisi transaksi coinbase. Biayanya nol, dan suplai yang diterbitkan meningkat sebesar 52.083.333 zatoshi. [Blok aktivasi yang telah didekode](https://api.blockchair.com/zcash/raw/block/3543405) dan [blok tanpa biaya yang telah didekode](https://api.blockchair.com/zcash/raw/block/3620000)
+Untuk memeriksa hasilnya, buka blok yang telah didekode dan cari `chainSupply.valueDeltaZat`. Entri `lockbox` dalam `valuePools` menunjukkan peningkatan lockbox dalam `valueDeltaZat`. Sebagai perbandingan, blok 3.620.000 hanya berisi transaksi coinbase. Biayanya nol, dan suplai yang diterbitkan meningkat sebesar 52.083.333 zatoshi. [Blok aktivasi yang telah didekode](https://api.blockchair.com/zcash/raw/block/3543405) dan [blok tanpa biaya yang telah didekode](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Cara kerja penerbitan kembali (ZIP 237)
 

@@ -34,7 +34,7 @@ Chee echiche banyere ite nchekwa ego dị n’akụkụ ebe a na-akwụ ụgwọ
 
 ### Lelee block NU7 nke mbụ
 
-N’ogo Mainnet **3,543,405**, nkwado e mere atụmatụ bụ 0.52083333 ZEC. Ihe nchọgharị na-egosi 0.45953334 ZEC na mmepụta coinbase yana mmụba 0.51903333 ZEC n’ego e wepụtara. Ị nwere ike ime ka ọnụọgụ atọ ndị a kwekọọ site n’iji ugwo block ahụ na iyi ego e si enweta ego. Otu ZEC bụ zatoshi 100,000,000. [Nchịkọta block](https://api.blockchair.com/zcash/dashboards/block/3543405)
+N’ogo Mainnet **3,543,405**, nkwado e mere atụmatụ bụ 0.52083333 ZEC. Ihe nchọgharị na-egosi 0.45953334 ZEC na mmepụta coinbase yana mmụba 0.51903333 ZEC n’ego e wepụtara. Ị nwere ike ime ka ọnụọgụ atọ ndị a kwekọọ site n’iji ugwo block ahụ na iyi ego e si enweta ego. Otu ZEC bụ zatoshi 100,000,000. [Nchịkọta block](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Ihe mere n'ime block a | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ N’ogo Mainnet **3,543,405**, nkwado e mere atụmatụ bụ 0.52083333 ZEC. Ih
 | Mmepụta coinbase nke abụọ, Zcash Community Grants | 4,166,666 |
 | Enyemaka e tinyere na igbe ego mmepe akpọchiri | 6,249,999 |
 
-Nsonaazụ abụọ ahụ jikọtara ọnụ bụ **45,953,334 zatoshi**. Ego dị na lockbox na-abawanye iche na ọnọdụ consensus. Block ahụ wepụtara 52,083,333 zatoshi ọhụrụ ma wepụ 180,000 zatoshi nke ugwo dịbu n’ime mgbasa. Ya mere, Ego Ewepụtara mụbara site na **51,903,333 zatoshi**. [Coinbase nsonaazụ](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) na [iwu funding-stream](https://zips.z.cash/zip-0214)
+Nsonaazụ abụọ ahụ jikọtara ọnụ bụ **45,953,334 zatoshi**. Ego dị na lockbox na-abawanye iche na ọnọdụ consensus. Block ahụ wepụtara 52,083,333 zatoshi ọhụrụ ma wepụ 180,000 zatoshi nke ugwo dịbu n’ime mgbasa. Ya mere, Ego Ewepụtara mụbara site na **51,903,333 zatoshi**. [Coinbase nsonaazụ](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) na [iwu funding-stream](https://zips.z.cash/zip-0214)
 
-Iji lelee nsonaazụ ya, mepee block ahụ ekọpụgharịrị ma chọta `chainSupply.valueDeltaZat`. Ndenye `lockbox` dị na `valuePools` na-enye mmụba nke lockbox n’ime `valueDeltaZat`. Maka ntụnyere, block 3,620,000 nwere naanị Azụmahia coinbase ya. O nweghị ugwo, ọkọnọ ego e wepụtara ya wee bawanye site na zatoshi 52,083,333 zuru ezu. [Block mmeghe e depụtaghachiri](https://api.blockchair.com/zcash/raw/block/3543405) na [block enweghị ugwo e depụtaghachiri](https://api.blockchair.com/zcash/raw/block/3620000)
+Iji lelee nsonaazụ ya, mepee block ahụ ekọpụgharịrị ma chọta `chainSupply.valueDeltaZat`. Ndenye `lockbox` dị na `valuePools` na-enye mmụba nke lockbox n’ime `valueDeltaZat`. Maka ntụnyere, block 3,620,000 nwere naanị Azụmahia coinbase ya. O nweghị ugwo, ọkọnọ ego e wepụtara ya wee bawanye site na zatoshi 52,083,333 zuru ezu. [Block mmeghe e depụtaghachiri](https://api.blockchair.com/zcash/raw/block/3543405) na [block enweghị ugwo e depụtaghachiri](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Otu ịkwụghachi si arụ ọrụ (ZIP 237)
 

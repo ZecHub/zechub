@@ -34,7 +34,7 @@ Bua nu si tsɔa ga de dzidze si le nuɖuɖu fe ƒe nutome ŋu la ŋu. Esi wotsɔ
 
 ### Ɛle gaɖoɖowo ƒe gbãtɔ NU7
 
-Le Mainnet ƒe gaɖoɖo 3,543,405 dzi la, fetu si wotsɔ ɖoɖi nye 0.52083333 ZEC. Explorer la fia 0.45953334 ZEC le coinbase outputs me, eye ga si wotsɔ ɖe dɔ me la tsɔ 0.51903333 ZEC kpe ɖe edzi. Wòate ŋu akpɔ xexlẽme etɔ̃ siawo ƒe ɖekakpui to gaɖoɖo sia ƒe adzɔ kple ga ƒe mɔ siwo nɔa eme ŋu. ZEC Ɖeka nye zatoshi 100,000,000. [Gaɖoɖo ƒe kpɔɖeŋu](https://api.blockchair.com/zcash/dashboards/block/3543405)
+Le Mainnet ƒe gaɖoɖo 3,543,405 dzi la, fetu si wotsɔ ɖoɖi nye 0.52083333 ZEC. Explorer la fia 0.45953334 ZEC le coinbase outputs me, eye ga si wotsɔ ɖe dɔ me la tsɔ 0.51903333 ZEC kpe ɖe edzi. Wòate ŋu akpɔ xexlẽme etɔ̃ siawo ƒe ɖekakpui to gaɖoɖo sia ƒe adzɔ kple ga ƒe mɔ siwo nɔa eme ŋu. ZEC Ɖeka nye zatoshi 100,000,000. [Gaɖoɖo ƒe kpɔɖeŋu](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Nu si va eme le gaɖoɖo sia me | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ Le Mainnet ƒe gaɖoɖo 3,543,405 dzi la, fetu si wotsɔ ɖoɖi nye 0.52083333 Z
 | Coinbase ƒe ɖoɖo evelia, Zcash Community Grants ƒe gaɖoɖo | 4,166,666 |
 | Fetu si woɖo ɖe ŋgɔmetɔwobua gaƒuƒoƒe si woɖo ɖe nuwɔwɔwɔta | 6,249,999 |
 
-Eƒoƒe eve la ƒuƒo kple **zatoshi 45,953,334**. Wotsɔa lockbox la ƒe akɔnta le consensus state me le eɖokui si. Gaɖoɖowo ƒuƒoƒe la ɖo zatoshi yeye 52,083,333, eye wòɖe zatoshi 180,000 ƒe adzɔ siwo le gaɖoɖo me xoxo ɖa. Esi wòva se la, Issued Supply ɖe dzi zatoshi 51,903,333. [Coinbaseoutputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) kple [funding-stream rules](https://zips.z.cash/zip-0214)
+Eƒoƒe eve la ƒuƒo kple **zatoshi 45,953,334**. Wotsɔa lockbox la ƒe akɔnta le consensus state me le eɖokui si. Gaɖoɖowo ƒuƒoƒe la ɖo zatoshi yeye 52,083,333, eye wòɖe zatoshi 180,000 ƒe adzɔ siwo le gaɖoɖo me xoxo ɖa. Esi wòva se la, Issued Supply ɖe dzi zatoshi 51,903,333. [Coinbaseoutputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) kple [funding-stream rules](https://zips.z.cash/zip-0214)
 
-Lé be nàkpɔ eƒe taɖodzinu, ʋu gaɖoɖowo ƒuƒoƒe si wò ɖe gbe me eye nàdi `chainSupply.valueDeltaZat`. `lockbox` si le `valuePools` me la fia lockbox ƒe tsɔtsɔ kɔkɔe le `valueDeltaZat`. Tsɔe kpɔe, gaɖoɖowo ƒuƒoƒe 3,620,000 la me coinbase gaɖoɖo ko nɔ. Eƒe adzɔ nɔ zero, eye eƒe supply si wò ɖeɖe la kɔ 52,083,333 zatoshi blibo. [Gaɖoɖowo ƒuƒoƒe si wò ɖe gbe me le activation](https://api.blockchair.com/zcash/raw/block/3543405) kple [gaɖoɖowo ƒuƒoƒe si wò ɖe gbe me, si adzɔ nɔ zero](https://api.blockchair.com/zcash/raw/block/3620000)
+Lé be nàkpɔ eƒe taɖodzinu, ʋu gaɖoɖowo ƒuƒoƒe si wò ɖe gbe me eye nàdi `chainSupply.valueDeltaZat`. `lockbox` si le `valuePools` me la fia lockbox ƒe tsɔtsɔ kɔkɔe le `valueDeltaZat`. Tsɔe kpɔe, gaɖoɖowo ƒuƒoƒe 3,620,000 la me coinbase gaɖoɖo ko nɔ. Eƒe adzɔ nɔ zero, eye eƒe supply si wò ɖeɖe la kɔ 52,083,333 zatoshi blibo. [Gaɖoɖowo ƒuƒoƒe si wò ɖe gbe me le activation](https://api.blockchair.com/zcash/raw/block/3543405) kple [gaɖoɖowo ƒuƒoƒe si wò ɖe gbe me, si adzɔ nɔ zero](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Ale si gaɖoɖo zɔna (ZIP 237)
 
