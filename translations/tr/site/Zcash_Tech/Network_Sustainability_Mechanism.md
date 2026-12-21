@@ -34,7 +34,7 @@ Kasadaki bir kumbarayı düşünün. Bir blok madencilikle çıkarıldığında 
 
 ### İlk NU7 bloğu kontrol edin
 
-Mainnet 3.543.405. yüksekliğinde planlanan sübvansiyon 0,52083333 ZEC idi. Blok gezgini, coinbase çıktılarında 0,45953334 ZEC ve ihraç edilen arzda 0,51903333 ZEC artış gösteriyor. Blok ücretlerini ve fonlama akışlarını kullanarak bu üç rakamı uzlaştırabilirsiniz. Bir ZEC, 100.000.000 zatoshi değerindedir. [Blok özeti](https://api.blockchair.com/zcash/dashboards/block/3543405)
+Mainnet 3.543.405. yüksekliğinde planlanan sübvansiyon 0,52083333 ZEC idi. Blok gezgini, coinbase çıktılarında 0,45953334 ZEC ve ihraç edilen arzda 0,51903333 ZEC artış gösteriyor. Blok ücretlerini ve fonlama akışlarını kullanarak bu üç rakamı uzlaştırabilirsiniz. Bir ZEC, 100.000.000 zatoshi değerindedir. [Blok özeti](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | Bu blokta gerçekleşen | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ Mainnet 3.543.405. yüksekliğinde planlanan sübvansiyon 0,52083333 ZEC idi. Bl
 | Coinbase işleminin ikinci çıktısı, Zcash Community Grants fonlama akışı | 4.166.666 |
 | Geliştirme fonu kilit kutusuna aktarılan sübvansiyon | 6.249.999 |
 
-İki çıktı toplamda **45.953.334 zatoshi** eder. Kilitli kasa, konsensüs durumunda ayrı olarak birikir. Blokta 52.083.333 yeni zatoshi ihraç edildi ve dolaşımdaki ücretlerden 180.000 zatoshi çıkarıldı. Bu nedenle ihraç edilen arz  **51.903.333 zatoshi** arttı. [Coinbase çıktıları](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ve [fonlama akışı kuralları](https://zips.z.cash/zip-0214)
+İki çıktı toplamda **45.953.334 zatoshi** eder. Kilitli kasa, konsensüs durumunda ayrı olarak birikir. Blokta 52.083.333 yeni zatoshi ihraç edildi ve dolaşımdaki ücretlerden 180.000 zatoshi çıkarıldı. Bu nedenle ihraç edilen arz  **51.903.333 zatoshi** arttı. [Coinbase çıktıları](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) ve [fonlama akışı kuralları](https://zips.z.cash/zip-0214)
 
-Sonucu kontrol etmek için çözümlenen bloğu açıp `chainSupply.valueDeltaZat` ifadesini bulun. `valuePools` içindeki `lockbox` kaydı, `valueDeltaZat` cinsinden kilitli kasa artışını gösterir. Karşılaştırma için, 3.620.000 numaralı blok yalnızca coinbase işlemini içeriyordu. Ücretleri sıfırdı ve çıkarılan arz tam 52.083.333 zatoshi arttı. [Etkinleştirme bloğunun çözümlenmiş hâli](https://api.blockchair.com/zcash/raw/block/3543405) ve [ücretleri sıfır olan bloğun çözümlenmiş hâli](https://api.blockchair.com/zcash/raw/block/3620000)
+Sonucu kontrol etmek için çözümlenen bloğu açıp `chainSupply.valueDeltaZat` ifadesini bulun. `valuePools` içindeki `lockbox` kaydı, `valueDeltaZat` cinsinden kilitli kasa artışını gösterir. Karşılaştırma için, 3.620.000 numaralı blok yalnızca coinbase işlemini içeriyordu. Ücretleri sıfırdı ve çıkarılan arz tam 52.083.333 zatoshi arttı. [Etkinleştirme bloğunun çözümlenmiş hâli](https://api.blockchair.com/zcash/raw/block/3543405) ve [ücretleri sıfır olan bloğun çözümlenmiş hâli](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Yeniden dağıtım nasıl işler (ZIP 237)
 

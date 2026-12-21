@@ -34,7 +34,7 @@ Imagine um pote de economias ao lado do caixa. Cada vez que um bloco é minerado
 
 ### Verifique o primeiro bloco NU7
 
-Na altura **3.543.405** da Mainnet, o subsídio programado era de 0,52083333 ZEC. O explorador mostra 0,45953334 ZEC em saídas coinbase e um aumento de 0,51903333 ZEC na oferta emitida. Você pode reconciliar os três valores usando as taxas do bloco e os fluxos de financiamento. Um ZEC equivale a 100.000.000 zatoshi. [Resumo do bloco](https://api.blockchair.com/zcash/dashboards/block/3543405)
+Na altura **3.543.405** da Mainnet, o subsídio programado era de 0,52083333 ZEC. O explorador mostra 0,45953334 ZEC em saídas coinbase e um aumento de 0,51903333 ZEC na oferta emitida. Você pode reconciliar os três valores usando as taxas do bloco e os fluxos de financiamento. Um ZEC equivale a 100.000.000 zatoshi. [Resumo do bloco](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | O que aconteceu neste bloco | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ Na altura **3.543.405** da Mainnet, o subsídio programado era de 0,52083333 ZEC
 | Segunda saída coinbase, o fluxo de financiamento Zcash Community Grants | 4,166,666 |
 | Subsídio creditado ao cofre do fundo de desenvolvimento | 6,249,999 |
 
-Os dois outputs somam **45,953,334 zatoshi**. O lockbox é acumulado separadamente no estado de consenso. O bloco emitiu 52,083,333 zatoshi novos e removeu 180,000 zatoshi em taxas que já estavam em circulação. Portanto, a oferta emitida aumentou em **51,903,333 zatoshi**. [Coinbase outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) e [regras de funding stream](https://zips.z.cash/zip-0214)
+Os dois outputs somam **45,953,334 zatoshi**. O lockbox é acumulado separadamente no estado de consenso. O bloco emitiu 52,083,333 zatoshi novos e removeu 180,000 zatoshi em taxas que já estavam em circulação. Portanto, a oferta emitida aumentou em **51,903,333 zatoshi**. [Coinbase outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) e [regras de funding stream](https://zips.z.cash/zip-0214)
 
-Para conferir o resultado, abra o bloco decodificado e encontre `chainSupply.valueDeltaZat`. A entrada `lockbox` em `valuePools` mostra o aumento do lockbox em `valueDeltaZat`. Para comparar, o bloco 3.620.000 continha apenas sua transação coinbase. Ele não teve taxas, e sua oferta emitida aumentou em 52.083.333 zatoshi. [Bloco de ativação decodificado](https://api.blockchair.com/zcash/raw/block/3543405) e [bloco sem taxas decodificado](https://api.blockchair.com/zcash/raw/block/3620000)
+Para conferir o resultado, abra o bloco decodificado e encontre `chainSupply.valueDeltaZat`. A entrada `lockbox` em `valuePools` mostra o aumento do lockbox em `valueDeltaZat`. Para comparar, o bloco 3.620.000 continha apenas sua transação coinbase. Ele não teve taxas, e sua oferta emitida aumentou em 52.083.333 zatoshi. [Bloco de ativação decodificado](https://api.blockchair.com/zcash/raw/block/3543405) e [bloco sem taxas decodificado](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## Como funciona a reemissão (ZIP 237)
 

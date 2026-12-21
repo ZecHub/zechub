@@ -34,7 +34,7 @@ Think of a savings jar next to the till. Every time a block is mined, 60% of the
 
 ### Check the first NU7 block
 
-At Mainnet height **3,543,405**, the scheduled subsidy was 0.52083333 ZEC. The explorer shows 0.45953334 ZEC in coinbase outputs and a 0.51903333 ZEC increase in issued supply. You can reconcile all three figures using the block's fees and funding streams. One ZEC is 100,000,000 zatoshi. [Block summary](https://api.blockchair.com/zcash/dashboards/block/3543405)
+At Mainnet height **3,543,405**, the scheduled subsidy was 0.52083333 ZEC. The explorer shows 0.45953334 ZEC in coinbase outputs and a 0.51903333 ZEC increase in issued supply. You can reconcile all three figures using the block's fees and funding streams. One ZEC is 100,000,000 zatoshi. [Block summary](https://api.blockchair.com/zcash/dashboards/block/3543405) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3543406&limit=2))
 
 | What happened in this block | Zatoshi |
 | --- | ---: |
@@ -45,9 +45,9 @@ At Mainnet height **3,543,405**, the scheduled subsidy was 0.52083333 ZEC. The e
 | Second coinbase output, the Zcash Community Grants funding stream | 4,166,666 |
 | Subsidy credited to the development-fund lockbox | 6,249,999 |
 
-The two outputs add up to **45,953,334 zatoshi**. The lockbox accrues separately in consensus state. The block issued 52,083,333 new zatoshi and removed 180,000 zatoshi of fees already in circulation. Issued supply therefore rose by **51,903,333 zatoshi**. [Coinbase outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) and [funding-stream rules](https://zips.z.cash/zip-0214)
+The two outputs add up to **45,953,334 zatoshi**. The lockbox accrues separately in consensus state. The block issued 52,083,333 new zatoshi and removed 180,000 zatoshi of fees already in circulation. Issued supply therefore rose by **51,903,333 zatoshi**. [Coinbase outputs](https://api.blockchair.com/zcash/raw/transaction/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c) ([ZecBlock](https://api.zecblock.com/v1/transactions/e3ae207bcfe28f6ed6cc7a7a9698df3632f3fd716bcd86a34fabd37c56931c8c)) and [funding-stream rules](https://zips.z.cash/zip-0214)
 
-To check the result, open the decoded block and find `chainSupply.valueDeltaZat`. The `lockbox` entry in `valuePools` gives the lockbox increase in `valueDeltaZat`. For comparison, block 3,620,000 contained only its coinbase transaction. It had zero fees, and its issued supply rose by the full 52,083,333 zatoshi. [Decoded activation block](https://api.blockchair.com/zcash/raw/block/3543405) and [decoded zero-fee block](https://api.blockchair.com/zcash/raw/block/3620000)
+To check the result, open the decoded block and find `chainSupply.valueDeltaZat`. The `lockbox` entry in `valuePools` gives the lockbox increase in `valueDeltaZat`. For comparison, block 3,620,000 contained only its coinbase transaction. It had zero fees, and its issued supply rose by the full 52,083,333 zatoshi. [Decoded activation block](https://api.blockchair.com/zcash/raw/block/3543405) and [decoded zero-fee block](https://api.blockchair.com/zcash/raw/block/3620000) ([ZecBlock](https://api.zecblock.com/v1/network/accounting/history?before=3620001&limit=2))
 
 ## How reissuance works (ZIP 237)
 

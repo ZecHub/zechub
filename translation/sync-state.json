@@ -3333,11 +3333,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -5596,11 +5596,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -7859,11 +7859,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -10124,11 +10124,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -12343,11 +12343,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -14571,11 +14571,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna+glossary-stage2",
+   "tool": "codex/openai/gpt-6-luna+glossary-stage2+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -16836,11 +16836,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -19101,11 +19101,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -21365,11 +21365,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -23630,11 +23630,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -25894,11 +25894,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -28114,11 +28114,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -30341,11 +30341,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -32606,11 +32606,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -34824,11 +34824,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -37052,11 +37052,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -39317,11 +39317,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -41582,11 +41582,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -43847,11 +43847,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -46113,11 +46113,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
@@ -48377,11 +48377,11 @@
    "edited": false
   },
   "Zcash_Tech/Network_Sustainability_Mechanism.md": {
-   "src": "sha256:47e1117354a416eaecffa5fc9cc254f0d3ee77175288b5dad7d4cf3e8e19f3b1",
+   "src": "sha256:0c4becb4a66f56827b9bd503c6276614d27b6f9a51219911316a681bcd2c15f5",
    "src_commit": "4e729f9ad0c6703958406f5ee83372d7e51d9db0",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/openai/gpt-6-luna",
+   "tool": "codex/openai/gpt-6-luna+handfix",
    "edited": false
   },
   "Zcash_Tech/Oblivious_HTTP.md": {
