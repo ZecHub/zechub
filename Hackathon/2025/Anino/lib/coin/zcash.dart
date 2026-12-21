@@ -35,6 +35,6 @@ class ZcashCoin extends CoinBase {
   List<double> weights = [0.05, 0.25, 2.50];
   List<String> blockExplorers = [
     "https://blockchair.com/zcash/transaction",
-    "https://zecblockexplorer.com/tx"
+    "https://zecblock.com/tx"
   ];
 }

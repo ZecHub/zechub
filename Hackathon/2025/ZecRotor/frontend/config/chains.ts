@@ -12,5 +12,5 @@ export const ASSETS: Record<Chain, string[]> = {
 export const EXPLORERS: Record<Chain, string> = {
   ETH: "https://etherscan.io/tx/",
   NEAR: "https://explorer.near.org/transactions/",
-  ZCASH: "https://zcashblockexplorer.com/tx/",
+  ZCASH: "https://zecblock.com/tx/",
 }
