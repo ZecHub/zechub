@@ -120,7 +120,7 @@ NEAR Intents همچنین [جریان‌های قیمت‌دهی یکپارچه 
 - [مبادله‌های متمرکز](/using-zcash/centralized-swaps): سرویس‌های مبادله فوری که بدون حساب صرافی کار می‌کنند.
 - [صرافی‌های امانی](/using-zcash/custodial-exchanges): صرافی‌هایی که وجوه شما را در یک حساب نگه می‌دارند.
 - [استخرهای محافظت‌شده](/using-zcash/shielded-pools): جایی که ZEC شما پس از یک مبادله خصوصی می‌شود.
-- [آدرس‌های یکپارچه](/using-zcash/unified-addresses): آدرس `u1` که بیشتر کیف‌پول‌ها برای دریافت ZEC به شما می‌دهند.
+- [آدرس‌های یکپارچه](/using-zcash/unified-addresses): آدرس `u1` که بیشتر کیف‌های پول برای دریافت ZEC به شما می‌دهند.
 - [Solana ZEC به محافظت‌شده](/using-zcash/solana-zec-to-shielded): انتقال ZEC از Solana به یک آدرس محافظت‌شده.
 - [استفاده خصوصی از ZEC](/guides/using-zec-privately): چه کاری با ZEC خود انجام دهید، وقتی رسید.
 - [چه کسی می‌تواند Zcash Payment شما را ببیند](/start-here/who-can-see-your-zcash-payment): آنچه در هر سمت یک پرداخت قابل مشاهده باقی می‌ماند.
