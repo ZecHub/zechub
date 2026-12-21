@@ -131,9 +131,12 @@ export function findInText(lines, active, pageUpgrade = null) {
       const named = names.map((n) => nameRegex(n).exec(line)).filter(Boolean);
       if (!named.length && pageUpgrade !== upgrade) continue;
       let offset = 0;
+      let prevStart = 0;
       for (const sentence of line.split(/(?<=[.!?])\s+/)) {
         const at = line.indexOf(sentence, offset);
         offset = at + sentence.length;
+        const scopeStart = prevStart;
+        prevStart = at;
         // Mainnet only: a Testnet sentence is about another chain.
         if (/testnet/i.test(sentence) && !/mainnet/i.test(sentence)) continue;
         for (const [pattern, tier] of PENDING) {
@@ -141,11 +144,19 @@ export function findInText(lines, active, pageUpgrade = null) {
           const re = new RegExp(pattern.source.replace("NAME", `(?:${alt})`), "i");
           const m = re.exec(sentence);
           if (!m) continue;
-          // The upgrade must be the subject: named before the phrase ends,
-          // earlier on the line, or the page is about it.
+          // The upgrade must be the subject: named in this sentence before the
+          // phrase ends, or in the sentence just before it ("...the NU8
+          // Testnet. Mainnet activation is expected shortly after."), or the
+          // page is about it. A name several sentences back is about something
+          // else (a long alt text listing steps).
           const phraseEnd = at + m.index + m[0].length;
           const subject =
-            pageUpgrade === upgrade || named.some((n) => n.index < phraseEnd);
+            pageUpgrade === upgrade ||
+            names.some((n) => {
+              const g = new RegExp(nameRegex(n).source, "gi");
+              for (let x; (x = g.exec(line)); ) if (x.index >= scopeStart && x.index < phraseEnd) return true;
+              return false;
+            });
           if (!subject) continue;
           const text = sentence.trim().replace(/^[\["'(\s]+/, "").replace(/["',\])\s]+$/, "");
           found.push({ line: i + 1, upgrade, height, tier, phrase: m[0], text });
