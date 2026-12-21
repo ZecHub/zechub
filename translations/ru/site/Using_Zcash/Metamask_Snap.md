@@ -3,7 +3,7 @@
 Используйте приватные защищённые ZEC прямо из MetaMask. Zcash Snap, созданный ChainSafe, прошедший аудит Hacken и размещённый в официальном каталоге Snaps MetaMask, добавляет Zcash-аккаунты в ваш существующий кошелёк. Отдельное программное обеспечение Zcash не требуется.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Как использовать ZEC в Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Как использовать ZEC в MetaMask"></iframe>
 </div>
 
 ## Перед началом

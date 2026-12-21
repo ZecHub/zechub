@@ -3,7 +3,7 @@
 Zã ZEC ɣaɣla siwo le MetaMask me. Zcash Snap, si wòwɔe ChainSafe, Hacken de dzesi le eŋu eye wodee ɖe MetaMask Snaps Directory si le mɔ̃ɖeɖe siwo le xɔxɔ me la ŋu, tsɔa Zcash akɔnta kpe wò gakotoku si nètsɔna xoxo la ŋu. Mèhia software Zcash bubu o.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Ale si wòazã ZEC le Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Ale si wòazã ZEC le MetaMask"></iframe>
 </div>
 
 ## Nya siwo nàwɔ hafi nàdze egɔme

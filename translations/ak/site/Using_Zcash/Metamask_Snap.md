@@ -6,7 +6,7 @@ Sɛ wopɛ nantew a edi mũ ne nkyerɛkyerɛmu a wɔde aniwa hu a, hwɛ eyi [**Yo
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/UJh9Ilkohdw"
-    title="How to use ZEC on Metamask"
+    title="How to use ZEC on MetaMask"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"

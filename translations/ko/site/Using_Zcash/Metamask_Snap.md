@@ -3,7 +3,7 @@
 MetaMask 안에서 비공개 거래정보 보호 ZEC를 사용하세요. ChainSafe에서 만들고 Hacken의 감사를 받았으며 공식 MetaMask Snaps 디렉터리에 등록된 Zcash Snap은 기존 지갑에 Zcash 계정을 추가합니다. 별도의 Zcash 소프트웨어는 필요하지 않습니다.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="ZEC을(를) Metamask에서 사용하는 방법"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="ZEC을(를) MetaMask에서 사용하는 방법"></iframe>
 </div>
 
 ## 시작하기 전에

@@ -3,7 +3,7 @@
 Ku yi amfani da ZEC masu zaman kansu, masu kariya ta sirri a cikin MetaMask. Zcash Snap, wanda ChainSafe ya gina, Hacken ya bincika, kuma aka jera shi a cikin Kundin Snaps na hukuma na MetaMask, yana ƙara asusun Zcash a cikin wallet ɗinku na yanzu. Ba kwa buƙatar wata manhajar Zcash dabam.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Yadda ake amfani da ZEC a kan Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Yadda ake amfani da ZEC a kan MetaMask"></iframe>
 </div>
 
 ## Kafin ku fara

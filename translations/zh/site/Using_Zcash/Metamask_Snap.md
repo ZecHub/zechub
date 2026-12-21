@@ -3,7 +3,7 @@
 在 MetaMask 中使用私密的、屏蔽的 ZEC。由 ChainSafe 构建、经 Hacken 审计并列入官方 MetaMask Snaps Directory 的 Zcash Snap，可将 Zcash 账户添加到现有钱包中。你无需安装单独的 Zcash 软件。
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="如何在 Metamask 中使用 ZEC"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="如何在 MetaMask 中使用 ZEC"></iframe>
 </div>
 
 ## 开始之前
