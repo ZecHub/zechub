@@ -3,7 +3,7 @@
 Gunakan ZEC pribadi yang terlindungi dari dalam MetaMask. Zcash Snap, yang dibuat oleh ChainSafe, diaudit oleh Hacken, dan tercantum di Snaps Directory resmi MetaMask, menambahkan akun Zcash ke dompet yang sudah kamu gunakan. Kamu tidak memerlukan software Zcash terpisah.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Cara menggunakan ZEC di Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Cara menggunakan ZEC di MetaMask"></iframe>
 </div>
 
 ## Sebelum memulai

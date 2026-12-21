@@ -3,7 +3,7 @@
 استخدم ZEC خاصة ومحمية من داخل MetaMask. يضيف Zcash Snap، الذي أنشأته ChainSafe وراجعته Hacken وأُدرج في دليل Snaps الرسمي MetaMask، حسابات Zcash إلى محفظتك الحالية. لست بحاجة إلى أي برنامج Zcash منفصل.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="كيفية استخدام ZEC على Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="كيفية استخدام ZEC على MetaMask"></iframe>
 </div>
 
 ## قبل أن تبدأ

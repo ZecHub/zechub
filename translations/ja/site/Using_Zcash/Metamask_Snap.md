@@ -3,7 +3,7 @@
 MetaMask内からプライベートなシールドされたZECを使用できます。ChainSafeが開発し、Hackenの監査を受け、公式のMetaMask Snaps Directoryに掲載されているZcashSnapを使うと、既存のウォレットにZcashアカウントを追加できます。別途Zcashソフトウェアを用意する必要はありません。
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="ZECをMetamaskで使う方法"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="ZECをMetaMaskで使う方法"></iframe>
 </div>
 
 ## 始める前に

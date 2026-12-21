@@ -3,7 +3,7 @@
 Jiri ZEC nke e chebere echebe na nzuzo n'ime MetaMask. Zcash Snap, nke ChainSafe rụrụ, Hacken nyochara, ma tinye na Ndepụta Snaps gọọmentị nke MetaMask, na-agbakwunye akaụntụ Zcash na e-akpa ego gị dị ugbu a. Ịchọghị sọftụwia Zcash dị iche.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Otu esi eji ZEC na Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Otu esi eji ZEC na MetaMask"></iframe>
 </div>
 
 ## Tupu ịmalite

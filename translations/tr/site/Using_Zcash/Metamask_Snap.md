@@ -3,7 +3,7 @@
 MetaMask içinden özel, korumalı ZEC kullanın. ChainSafe tarafından geliştirilen, Hacken tarafından denetlenen ve resmi MetaMask Snaps Directory'de listelenen Zcash Snap, mevcut cüzdanınıza Zcash hesapları ekler. Ayrı bir Zcash yazılımına ihtiyacınız yoktur.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="How to use ZEC on Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="How to use ZEC on MetaMask"></iframe>
 </div>
 
 ## Başlamadan önce

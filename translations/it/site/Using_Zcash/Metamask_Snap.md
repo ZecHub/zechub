@@ -3,7 +3,7 @@
 Usa ZEC private e schermate direttamente da MetaMask. Zcash Snap, realizzato da ChainSafe, sottoposto ad audit da Hacken e presente nella MetaMask Snaps Directory ufficiale, aggiunge account Zcash al portafoglio che già usi. Non ti serve un software Zcash separato.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Come usare ZEC su Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Come usare ZEC su MetaMask"></iframe>
 </div>
 
 ## Prima di iniziare

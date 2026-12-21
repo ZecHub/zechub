@@ -3,7 +3,7 @@
 Lo ZEC tí a dáàbò bò fún Àṣírí láti inú MetaMask. Zcash Snap, tí ChainSafe kọ́, tí Hacken ṣe àyẹ̀wò rẹ̀, tí a sì ṣe àkójọ rẹ̀ sínú Àkójọ Snaps òṣìṣẹ́ MetaMask, ń fi àwọn àkọọ́lẹ̀ Zcash kún Àpò Owó tó ti wà lọ́wọ́ rẹ. O kò nílò sọ́fítíwè Zcash ọ̀tọ̀.
 
 <div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Bí a ṣe ń lo ZEC lórí Metamask"></iframe>
+<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Bí a ṣe ń lo ZEC lórí MetaMask"></iframe>
 </div>
 
 ## Kí o tó bẹ̀rẹ̀
