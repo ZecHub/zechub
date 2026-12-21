@@ -372,7 +372,7 @@ We believe in being fully transparent with judges and the community about the cu
 | Feature | Verification |
 |---------|-------------|
 | Zcash mainnet connection | Live RPC via GetBlock.io — real block height, real Sapling/Orchard pool balances, real chain supply |
-| Zcash mainnet address generation | Valid `t1...` transparent address, Base58Check encoded with correct mainnet prefix — verifiable on [zcashblockexplorer.com](https://zcashblockexplorer.com) |
+| Zcash mainnet address generation | Valid `t1...` transparent address, Base58Check encoded with correct mainnet prefix — verifiable on [zecblock.com](https://zecblock.com) |
 | Live token market data | Real prices, liquidity, and volume from GeckoTerminal and DEXscreener |
 | Live ZEC/USD price | Real-time from CoinCap API |
 | Live Fear & Greed Index | Real-time from Alternative.me |
