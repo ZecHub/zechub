@@ -17,7 +17,7 @@ Point your Equihash ASIC (or hobby GPU) at a pool, share the work with other min
 * Prefer unified (`u1…`) addresses for shielded payouts where the pool supports them. Shield transparent payouts promptly.
 * Pools differ by fee (typically 0–3%), payout method (PPLNS, PPS+, TIDES, etc.), minimum payout, shielded support, and server location.
 * Check profitability first: electricity price, hardware cost, and the ZEC price decide whether mining pays at all.
-* Advanced route: run your own Zebra node and mine against its `getblocktemplate` RPC.
+* Advanced route: run your own Zebra or [Zakura](/zcash-tech/zakura-node) node and mine against its `getblocktemplate` RPC.
 
 ## Core Explanation
 
