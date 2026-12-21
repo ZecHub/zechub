@@ -76,7 +76,7 @@ Untuk kriptografi di baliknya, bacalah [The halo2 Book](https://zcash.github.io/
 
 Testnet adalah rantai terpisah dengan koin tanpa nilai, yang disebut TAZ. Baik Zebra maupun Zakura dapat dijalankan terhadapnya, dan panduan [testnet](https://zechub.wiki/using-zcash/testnet) mencakup konfigurasi node.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) adalah block explorer testnet yang berfungsi dari ZecBlock (sebelumnya CipherScan), dengan padanan mainnet di [zecblock.com](https://zecblock.com/). [REST API](https://api.testnet.cipherscan.app/api/blocks) dan endpoint testnet-nya lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) tercantum di [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
+[testnet.zecblock.com](https://testnet.zecblock.com/) adalah block explorer testnet yang berfungsi dari ZecBlock (sebelumnya CipherScan), dengan padanan mainnet di [zecblock.com](https://zecblock.com/). [REST API](https://api.testnet.zecblock.com/v1/blocks) dan endpoint testnet-nya lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) tercantum di [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
 Lihat halaman Faucet kami untuk mendapatkan TAZ: [di sini](https://zechub.wiki/using-zcash/faucets)
 

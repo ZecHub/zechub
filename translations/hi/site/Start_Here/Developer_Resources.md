@@ -76,7 +76,7 @@ zcashd नोड के साथ एक वॉलेट (wallet) भी दे�
 
 टेस्टनेट (testnet) एक अलग चेन है जिसमें मूल्यहीन सिक्के होते हैं, जिन्हें TAZ कहा जाता है। Zebra और Zakura दोनों इस पर चल सकते हैं, और [टेस्टनेट गाइड](https://zechub.wiki/using-zcash/testnet) नोड कॉन्फ़िगरेशन को कवर करती है।
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) ZecBlock की ओर से एक कार्यरत टेस्टनेट ब्लॉक एक्सप्लोरर है (पूर्व में CipherScan), जिसका मेननेट समकक्ष [zecblock.com](https://zecblock.com/) पर है। इसके टेस्टनेट [REST API](https://api.testnet.cipherscan.app/api/blocks) और lightwalletd एंडपॉइंट (`lightwalletd.testnet.cipherscan.app:443`) [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) में सूचीबद्ध हैं।
+[testnet.zecblock.com](https://testnet.zecblock.com/) ZecBlock की ओर से एक कार्यरत टेस्टनेट ब्लॉक एक्सप्लोरर है (पूर्व में CipherScan), जिसका मेननेट समकक्ष [zecblock.com](https://zecblock.com/) पर है। इसके टेस्टनेट [REST API](https://api.testnet.zecblock.com/v1/blocks) और lightwalletd एंडपॉइंट (`lightwalletd.testnet.cipherscan.app:443`) [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) में सूचीबद्ध हैं।
 
 TAZ प्राप्त करने के लिए हमारा फॉसेट (faucet) पेज [यहाँ](https://zechub.wiki/using-zcash/faucets) देखें।
 

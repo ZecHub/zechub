@@ -76,7 +76,7 @@ zcashdはノードにウォレットを同梱していました。そのウォ�
 
 テストネットは価値のないコインで構成される別個のチェーンで、TAZと呼ばれます。ZebraとZakuraはいずれもテストネット上で実行でき、[テストネットガイド](https://zechub.wiki/using-zcash/testnet)ではノードの設定を扱っています。
 
-[testnet.zecblock.com](https://testnet.zecblock.com/)は、ZecBlock（旧CipherScan）による稼働中のテストネットブロックエクスプローラーで、メインネット版は[zecblock.com](https://zecblock.com/)にあります。テストネットの[REST API](https://api.testnet.cipherscan.app/api/blocks)とlightwalletdエンドポイント（`lightwalletd.testnet.cipherscan.app:443`）は、[ZecBlock README](https://github.com/Kenbak/zecblock#testnet)に記載されています。
+[testnet.zecblock.com](https://testnet.zecblock.com/)は、ZecBlock（旧CipherScan）による稼働中のテストネットブロックエクスプローラーで、メインネット版は[zecblock.com](https://zecblock.com/)にあります。テストネットの[REST API](https://api.testnet.zecblock.com/v1/blocks)とlightwalletdエンドポイント（`lightwalletd.testnet.cipherscan.app:443`）は、[ZecBlock README](https://github.com/Kenbak/zecblock#testnet)に記載されています。
 
 TAZの入手については、フォーセットのページをご覧ください: [こちら](https://zechub.wiki/using-zcash/faucets)
 

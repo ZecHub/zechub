@@ -76,7 +76,7 @@ Maka cryptography dị n'okpuru, gụọ [Akwụkwọ halo2](https://zcash.githu
 
 Testnet bụ chain dị iche nwere mkpụrụ ego na-enweghị uru, nke a na-akpọ TAZ. Ma Zebra na Zakura nwere ike ịgba megide ya, nduzi [testnet](https://zechub.wiki/using-zcash/testnet) na-akọwakwa nhazi node.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) bụ block explorer testnet na-arụ ọrụ sitere na ZecBlock (nke bụbu CipherScan), nke nwere nke mainnet kwekọrọ na ya na [zecblock.com](https://zecblock.com/). E depụtara [REST API](https://api.testnet.cipherscan.app/api/blocks) testnet ya na njedebe lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) na [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
+[testnet.zecblock.com](https://testnet.zecblock.com/) bụ block explorer testnet na-arụ ọrụ sitere na ZecBlock (nke bụbu CipherScan), nke nwere nke mainnet kwekọrọ na ya na [zecblock.com](https://zecblock.com/). E depụtara [REST API](https://api.testnet.zecblock.com/v1/blocks) testnet ya na njedebe lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) na [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
 Lee ibe Faucet anyị maka inweta TAZ: [ebe a](https://zechub.wiki/using-zcash/faucets)
 

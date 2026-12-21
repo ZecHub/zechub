@@ -76,7 +76,7 @@ Kwa kriptografia ya msingi, soma [Kitabu cha halo2](https://zcash.github.io/halo
 
 Testnet ni mnyororo tofauti wenye sarafu zisizo na thamani, zinazoitwa TAZ. Zebra na Zakura zote zinaweza kuendeshwa dhidi yake, na [mwongozo wa testnet](https://zechub.wiki/using-zcash/testnet) unaeleza usanidi wa node.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) ni kichunguzi kinachofanya kazi cha block za testnet kutoka ZecBlock (zamani CipherScan), chenye mwenzake wa mainnet katika [zecblock.com](https://zecblock.com/). [REST API](https://api.testnet.cipherscan.app/api/blocks) ya testnet na endpoint yake ya lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) zimeorodheshwa katika [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
+[testnet.zecblock.com](https://testnet.zecblock.com/) ni kichunguzi kinachofanya kazi cha block za testnet kutoka ZecBlock (zamani CipherScan), chenye mwenzake wa mainnet katika [zecblock.com](https://zecblock.com/). [REST API](https://api.testnet.zecblock.com/v1/blocks) ya testnet na endpoint yake ya lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) zimeorodheshwa katika [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
 Tazama ukurasa wetu wa chanzo cha sarafu za bure kwa Kupata TAZ: [hapa](https://zechub.wiki/using-zcash/faucets)
 

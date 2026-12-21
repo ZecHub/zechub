@@ -76,7 +76,7 @@ zcashd 将钱包与节点捆绑在一起。该钱包已不复存在，[Zallet](h
 
 测试网是一条使用无价值代币（称为 TAZ）的独立链。Zebra 和 Zakura 都可以在其上运行，[测试网指南](https://zechub.wiki/using-zcash/testnet)涵盖了节点配置。
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) 是一个可用的测试网区块浏览器，由 ZecBlock（前身为 CipherScan）提供，主网对应版本位于 [zecblock.com](https://zecblock.com/)。其测试网 [REST API](https://api.testnet.cipherscan.app/api/blocks) 和 lightwalletd端点（`lightwalletd.testnet.cipherscan.app:443`）列在 [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) 中。
+[testnet.zecblock.com](https://testnet.zecblock.com/) 是一个可用的测试网区块浏览器，由 ZecBlock（前身为 CipherScan）提供，主网对应版本位于 [zecblock.com](https://zecblock.com/)。其测试网 [REST API](https://api.testnet.zecblock.com/v1/blocks) 和 lightwalletd端点（`lightwalletd.testnet.cipherscan.app:443`）列在 [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) 中。
 
 获取 TAZ 的方法请参阅我们的水龙头页面：[此处](https://zechub.wiki/using-zcash/faucets)
 

@@ -76,7 +76,7 @@ Na cryptography si le ete, xlẽ [The halo2 Book](https://zcash.github.io/halo2/
 
 Testnet nye ɖoɖonu bubu aɖe si me ga si me asixɔxɔ le o le, eye woyɔe be TAZ. Zebra kple Zakura ate ŋu awɔ dɔ kplee, eye [testnet guide](https://zechub.wiki/using-zcash/testnet) ƒo nu tso ɣaɣla dzesi ŋɔŋlɔ ƒe ɖoɖo ŋu.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) nye testnet ƒe gaɖoɖowo ƒuƒoƒe ƒe didimekpɔƒe si wɔa dɔ tso ZecBlock (ŋkɔ xoxo CipherScan), eye mainnet nɔvia le [zecblock.com](https://zecblock.com/). Woŋlɔ testnet ƒe [REST API](https://api.testnet.cipherscan.app/api/blocks) kple lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) le [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) me.
+[testnet.zecblock.com](https://testnet.zecblock.com/) nye testnet ƒe gaɖoɖowo ƒuƒoƒe ƒe didimekpɔƒe si wɔa dɔ tso ZecBlock (ŋkɔ xoxo CipherScan), eye mainnet nɔvia le [zecblock.com](https://zecblock.com/). Woŋlɔ testnet ƒe [REST API](https://api.testnet.zecblock.com/v1/blocks) kple lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) le [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) me.
 
 Fia mía ƒe ga suewo nanaƒe ƒe axa la be nàxɔ TAZ: [afisia](https://zechub.wiki/using-zcash/faucets)
 

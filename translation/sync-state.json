@@ -2401,11 +2401,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -4666,11 +4666,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -6929,11 +6929,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -9192,11 +9192,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -11446,11 +11446,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -13639,11 +13639,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "full",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -15904,11 +15904,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -18169,11 +18169,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -20433,11 +20433,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -22698,11 +22698,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -24964,11 +24964,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -27217,11 +27217,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -29415,7 +29415,7 @@
    "src_commit": "7baac34ff0b91c53644271ebda0c4cc28ac08366",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra+handfix",
+   "tool": "codex/gpt-5.6-terra+handfix+linkrepair",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -31674,11 +31674,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -33929,11 +33929,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -36120,11 +36120,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -38385,11 +38385,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -40650,11 +40650,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -42915,11 +42915,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -45181,11 +45181,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {
@@ -47445,11 +47445,11 @@
    "edited": false
   },
   "Start_Here/Developer_Resources.md": {
-   "src": "sha256:932d3857afcede0661b49756abe394683fe99f8e83079149d3d32698771b816f",
+   "src": "sha256:bbd42c78286bb0b4a0cce9c4efcb88ff07e7d27fd73d7a2900e0dcebf5c7a874",
    "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
    "engine": "llm",
    "mode": "diff",
-   "tool": "codex/gpt-5.6-terra",
+   "tool": "codex/gpt-5.6-terra+handfix",
    "edited": false
   },
   "Start_Here/Development_Fund.md": {

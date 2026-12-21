@@ -76,7 +76,7 @@ Para la criptografía subyacente, lee [El libro de halo2](https://zcash.github.i
 
 La red de pruebas es una cadena separada con monedas sin valor, llamadas TAZ. Tanto Zebra como Zakura pueden ejecutarse en ella, y la [guía de red de pruebas](https://zechub.wiki/using-zcash/testnet) cubre la configuración del nodo.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) es un explorador de bloques de la red de pruebas funcional de ZecBlock (antes CipherScan), con una contraparte para la red principal en [zecblock.com](https://zecblock.com/). Su [REST API](https://api.testnet.cipherscan.app/api/blocks) y el endpoint lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) de la red de pruebas aparecen en el README de [ZecBlock](https://github.com/Kenbak/zecblock#testnet).
+[testnet.zecblock.com](https://testnet.zecblock.com/) es un explorador de bloques de la red de pruebas funcional de ZecBlock (antes CipherScan), con una contraparte para la red principal en [zecblock.com](https://zecblock.com/). Su [REST API](https://api.testnet.zecblock.com/v1/blocks) y el endpoint lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) de la red de pruebas aparecen en el README de [ZecBlock](https://github.com/Kenbak/zecblock#testnet).
 
 Consulta nuestra página de faucets para obtener TAZ: [aquí](https://zechub.wiki/using-zcash/faucets)
 

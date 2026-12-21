@@ -76,7 +76,7 @@ Fun awọn cryptography labẹ, ka [Ìwé halo2 Book](https://zcash.github.io/ha
 
 Testnet jẹ chain ọ̀tọ̀ pẹ̀lú àwọn owó tí kò ní iye, tí a ń pè ní TAZ. Àwọn méjèèjì Zebra àti Zakura lè ṣiṣẹ́ lórí rẹ̀, àti pé [ìtọ́sọ́nà Testnet](https://zechub.wiki/using-zcash/testnet) ṣàlàyé bí a ṣe ń tún nódù ṣe.
 
-[](https://testnet.zecblock.com/) jẹ́ olùwárí Búlọ́ọ̀kù testnet tí ń ṣiṣẹ́ láti ọ̀dọ̀ ZecBlock (tí a mọ̀ tẹ́lẹ̀ sí CipherScan), pẹ̀lú ẹ̀dà mainnet rẹ̀ ní [](https://zecblock.com/). A ṣe àkójọ [REST API](https://api.testnet.cipherscan.app/api/blocks) testnet rẹ̀ àti ibi ìkẹyìn lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) nínú [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
+[](https://testnet.zecblock.com/) jẹ́ olùwárí Búlọ́ọ̀kù testnet tí ń ṣiṣẹ́ láti ọ̀dọ̀ ZecBlock (tí a mọ̀ tẹ́lẹ̀ sí CipherScan), pẹ̀lú ẹ̀dà mainnet rẹ̀ ní [](https://zecblock.com/). A ṣe àkójọ [REST API](https://api.testnet.zecblock.com/v1/blocks) testnet rẹ̀ àti ibi ìkẹyìn lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) nínú [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
 Wo ojúewé Faucet wa fún bí a ṣe ń Gba TAZ: [níbí](https://zechub.wiki/using-zcash/faucets)
 

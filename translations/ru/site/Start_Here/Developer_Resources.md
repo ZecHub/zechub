@@ -76,7 +76,7 @@ zcashd включал кошелёк вместе с узлом. Этот кош
 
 Тестнет — отдельная цепочка с монетами без стоимости, называемыми TAZ. И Zebra, и Zakura могут работать с ним, а [руководство по тестнету](https://zechub.wiki/using-zcash/testnet) описывает настройку узла.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) — работающий обозреватель блоков тестнета от ZecBlock (ранее CipherScan), с аналогом основной сети по адресу [zecblock.com](https://zecblock.com/). Его [REST API](https://api.testnet.cipherscan.app/api/blocks) для тестнета и конечная точка lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) указаны в файле [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
+[testnet.zecblock.com](https://testnet.zecblock.com/) — работающий обозреватель блоков тестнета от ZecBlock (ранее CipherScan), с аналогом основной сети по адресу [zecblock.com](https://zecblock.com/). Его [REST API](https://api.testnet.zecblock.com/v1/blocks) для тестнета и конечная точка lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) указаны в файле [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
 См. страницу «Краны», чтобы получить TAZ: [здесь](https://zechub.wiki/using-zcash/faucets)
 

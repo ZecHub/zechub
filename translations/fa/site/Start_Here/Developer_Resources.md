@@ -76,7 +76,7 @@ zcashd یک کیف‌پول را همراه نود ارائه می‌کرد. آ�
 
 تست‌نت زنجیره‌ای جداگانه با سکه‌های بی‌ارزش است که TAZ نام دارند. هر دو Zebra و Zakura می‌توانند به آن متصل شوند و [راهنمای تست‌نت](https://zechub.wiki/using-zcash/testnet) پیکربندی نود را توضیح می‌دهد.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/) مرورگر بلوک تست‌نتِ فعال از ZecBlock است (که پیش‌تر CipherScan نام داشت) و نسخه متناظر شبکه اصلی آن در [zecblock.com](https://zecblock.com/) قرار دارد. [REST API](https://api.testnet.cipherscan.app/api/blocks) تست‌نت و نقطه پایانی lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) آن در فایل README [ZecBlock](https://github.com/Kenbak/zecblock#testnet) آمده‌اند.
+[testnet.zecblock.com](https://testnet.zecblock.com/) مرورگر بلوک تست‌نتِ فعال از ZecBlock است (که پیش‌تر CipherScan نام داشت) و نسخه متناظر شبکه اصلی آن در [zecblock.com](https://zecblock.com/) قرار دارد. [REST API](https://api.testnet.zecblock.com/v1/blocks) تست‌نت و نقطه پایانی lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) آن در فایل README [ZecBlock](https://github.com/Kenbak/zecblock#testnet) آمده‌اند.
 
 برای دریافت TAZ، صفحه فاست ما را ببینید: [اینجا](https://zechub.wiki/using-zcash/faucets)
 

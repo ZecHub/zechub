@@ -76,7 +76,7 @@ zcashd는 노드와 함께 지갑을 제공했습니다. 해당 지갑은 더 �
 
 테스트넷은 TAZ라고 불리는 가치 없는 코인을 사용하는 별도의 체인입니다. Zebra와 Zakura 모두 테스트넷에 연결해 실행할 수 있으며, [테스트넷 가이드](https://zechub.wiki/using-zcash/testnet)에서 노드 설정 방법을 확인할 수 있습니다.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/)은 ZecBlock(이전 이름은 CipherScan)에서 제공하는 정상 작동하는 테스트넷 블록 탐색기이며, 메인넷 대응 서비스는 [zecblock.com](https://zecblock.com/)입니다. 테스트넷 [REST API](https://api.testnet.cipherscan.app/api/blocks)와 lightwalletd 엔드포인트(`lightwalletd.testnet.cipherscan.app:443`)는 [ZecBlock README](https://github.com/Kenbak/zecblock#testnet)에 나와 있습니다.
+[testnet.zecblock.com](https://testnet.zecblock.com/)은 ZecBlock(이전 이름은 CipherScan)에서 제공하는 정상 작동하는 테스트넷 블록 탐색기이며, 메인넷 대응 서비스는 [zecblock.com](https://zecblock.com/)입니다. 테스트넷 [REST API](https://api.testnet.zecblock.com/v1/blocks)와 lightwalletd 엔드포인트(`lightwalletd.testnet.cipherscan.app:443`)는 [ZecBlock README](https://github.com/Kenbak/zecblock#testnet)에 나와 있습니다.
 
 TAZ를 얻는 방법은 파우셋 페이지를 참조하세요. [여기](https://zechub.wiki/using-zcash/faucets)
 

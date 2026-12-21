@@ -76,7 +76,7 @@ Alttaki kriptografi için [The halo2 Book](https://zcash.github.io/halo2/index.h
 
 Testnet, TAZ adı verilen değersiz coin'lere sahip ayrı bir Zincir'dir. Hem Zebra hem de Zakura bunun üzerinde çalışabilir ve [testnet kılavuzu](https://zechub.wiki/using-zcash/testnet) düğüm yapılandırmasını kapsar.
 
-[testnet.zecblock.com](https://testnet.zecblock.com/), ZecBlock (eski adıyla CipherScan) tarafından sunulan çalışan bir testnet blok gezginidir; ana ağ karşılığı [zecblock.com](https://zecblock.com/) adresindedir. Testnet [REST API](https://api.testnet.cipherscan.app/api/blocks) ve lightwalletd uç noktası (`lightwalletd.testnet.cipherscan.app:443`), [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) dosyasında listelenmiştir.
+[testnet.zecblock.com](https://testnet.zecblock.com/), ZecBlock (eski adıyla CipherScan) tarafından sunulan çalışan bir testnet blok gezginidir; ana ağ karşılığı [zecblock.com](https://zecblock.com/) adresindedir. Testnet [REST API](https://api.testnet.zecblock.com/v1/blocks) ve lightwalletd uç noktası (`lightwalletd.testnet.cipherscan.app:443`), [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) dosyasında listelenmiştir.
 
 TAZ edinmek için Faucet sayfamıza bakın: [buraya](https://zechub.wiki/using-zcash/faucets)
 
