@@ -2353,7 +2353,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:441dc0e57aeaa30b59a0f1cd2b69c01a46863249c74a3d90878afc1c131323f2",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -2369,7 +2369,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:170d5e6b4044d0e824466bf18a7503ddb2f831a38c841b6b5126c3b7f2377662",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -2377,7 +2377,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:44468235ea21b1bfd775f63a6b0ca7049a78a528836889715f4b110c57036394",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -2385,7 +2385,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:02dd76e954c09e5b60b1ae403142df16c2793751f3ca1535254295cd97fe188e",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -3321,7 +3321,7 @@
       "served_slug": "zcash-tech/nu7"
     },
     "Zcash_Tech/NU8.md": {
-      "src": "sha256:a9d1045306493fa848da787f56d2c249123551b5636830d0f11fc779db23f9aa",
+      "src": "sha256:dc0f297bc3983b18f842ac9a016533636fda038b6441074cc1114fa6995f351b",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -4040,7 +4040,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:f0e4fe71a1d03961c6f717feee50d08f9ae8089fd1e66e72ac47d7e564b07f58",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -4622,7 +4622,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:1943aed81197a08136a975520b77e1a8b8cdbfc143d122e010695e2f8fe62460",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -4638,7 +4638,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:a6be232adf19966780aaf3a444809ede9abe346b1f6e667f98291814043ccbd1",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -4654,7 +4654,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:ef77b00212f89740894aaed395d02cbb166b063973e3b2cf1e7e3d20111b0af9",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -5422,11 +5422,11 @@
       "served_slug": "zcash-tech/canopy"
     },
     "Zcash_Tech/Crosslink_Protocol.md": {
-      "src": "sha256:dcf3cede6095d574fccbb00e793a81c4726a020fc58dec9ede344644d9b19565",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:725164ab20dda365ae214d8261a33685621ed149d62130828e2d09b602e5148d",
+      "src_commit": "96997b74365c698cf8321e819ae4fb113fa7a256",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "diff",
+      "tool": "codex/gpt-6-luna+srvbase",
       "edited": false,
       "served_hash": "sha256:407a0777956fbeedb59893d8720464d41fe2ea0ee3d3ea15c9cdee754c2b2211",
       "served_slug": "zcash-tech/crosslink-protocol"
@@ -6037,11 +6037,11 @@
       "served_slug": "zero-to-zero-knowledge/lelantus"
     },
     "Zero_to_Zero_Knowledge/Mnemonic_Seed_Phrases.md": {
-      "src": "sha256:68c64c49a6fb286c1d039b55a3d0b989bcc45bc5bb4aa865420d4e616b625421",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:fd6725efaa2568b252c585661c3f7ccbe4491d9f0f23c8378dfa3a4310752f94",
+      "src_commit": "fd4274d9da6248ee64200935954158b1df671b46",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "seed",
+      "tool": "gpt-5.4+termrepair+srvbase",
       "edited": false,
       "served_hash": "sha256:2e7f8d3fe33020b60344221f0640db187108861e8014b17e854dd95610e0227e",
       "served_slug": "zero-to-zero-knowledge/mnemonic-seed-phrases"
@@ -6113,11 +6113,11 @@
       "served_slug": "zero-to-zero-knowledge/tees"
     },
     "Zero_to_Zero_Knowledge/Zcash_Addresses.md": {
-      "src": "sha256:684d7e9ea9fc93774cab3500591520d552788f69e08c2f3b2af8a7c45dae5297",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:6da1f972342269eadb9c239a570a2ab8c38531a0241f2094a22560bbd6d244ab",
+      "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+srvbase",
       "edited": false,
       "served_hash": "sha256:37117e045401de207903d57b4519040ecc7de568a67721ba230c50139d3866f8",
       "served_slug": "zero-to-zero-knowledge/zcash-addresses"
@@ -6307,7 +6307,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:af8bfad1baa652e3c9e2431044a5d162220308ec1e5984fd6320e92f1a8f369a",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -6889,7 +6889,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:ffabd735716e75c1d79733081df63e7505d7316da78347c2109db5ed69cb0f45",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -6905,7 +6905,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:c8ce9c29a507ee5709a9ca18f6ef05c83dfdb944b12c07e5fb67e333e0828c36",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -6913,7 +6913,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:7fd4a20682a0a0b216c5b0b2671e5470042c2eb31fe3db07402ebc226624f396",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -7159,7 +7159,7 @@
       "edited": false
     },
     "Using_Zcash/Non-Custodial_Exchanges.md": {
-      "src": "sha256:0eeb7ecd29af535de27826ea557b3a64951a5826f7ef54f12707807f61a4766a",
+      "src": "sha256:78827c48fdccf0e9e4ca26c8638046cbc9aabd60e4ee0627883f20553555d430",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -8304,11 +8304,11 @@
       "served_slug": "zero-to-zero-knowledge/lelantus"
     },
     "Zero_to_Zero_Knowledge/Mnemonic_Seed_Phrases.md": {
-      "src": "sha256:68c64c49a6fb286c1d039b55a3d0b989bcc45bc5bb4aa865420d4e616b625421",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:fd6725efaa2568b252c585661c3f7ccbe4491d9f0f23c8378dfa3a4310752f94",
+      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+srvbase",
       "edited": false,
       "served_hash": "sha256:2e7f8d3fe33020b60344221f0640db187108861e8014b17e854dd95610e0227e",
       "served_slug": "zero-to-zero-knowledge/mnemonic-seed-phrases"
@@ -8558,7 +8558,7 @@
       "edited": false
     },
     "guides/Ledger_Shielded_ZEC.md": {
-      "src": "sha256:706b761ab7435db41230bcf7206c450056f04d72367f83fe1039c4367b9b1c95",
+      "src": "sha256:a09988745af34a35d82129b47f59bd8d585835c42a70f5ea5547235be67723bf",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -8574,7 +8574,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:d8dfcf152a8455cff805353836b7a9ed2299a7cf174950b44987b63b26c02a4a",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -9108,7 +9108,7 @@
       "edited": false
     },
     "Research/selective-disclosure-zcash.md": {
-      "src": "sha256:0f88721e9c93936c4f220e962271c8ef39f7b55d1821431758096122b97a1c2c",
+      "src": "sha256:be318f9a6e913ffea0fe7d2e4218676f09a13e8c69aa0bc6e39321415555f38b",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -9148,7 +9148,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:d45752e406b4061e93a9e3ced3db640ec8bf1b06a23815d2f90d02512fa42f8d",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -9164,7 +9164,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:23a737ade96f633f1dcb271c33af605001fc74946fb4f27bf8ccde0034736f22",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -9172,7 +9172,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:1689f539a29df96d68ecf15f85743d34d06127ac6cc148ce7c401a8c10a9441c",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -9180,7 +9180,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:f173541c8e04999b6be0bb0012f5928f3ad23424998258d5772ec15350b10c49",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -10835,7 +10835,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:ccea517568da40f7a9f29217f814d8d3929b798c028beb177442944190f0078a",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -11405,7 +11405,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:fd0c7f74ee61dc8ed8148c01f6a3cf67df9fefa9177260bb47ae9bf1bcbbaf8c",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -11421,7 +11421,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:b50b83e9cdcf67709c2f5ded56494d6f50be65bd20a86b05b92586fe3733a999",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -11429,7 +11429,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:bc2f933aa48ed3ac92ec3bbcbbf335f292f1ea21e72d254a8684c941f89dbc2d",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -11437,7 +11437,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:176631772001823bbbb53b0969efe5de2a4cb04c453c6c8464c7b1cc9d85f049",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -13026,7 +13026,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:9b5cf2bc0bc21a4f40dae751f6b19b4f42d50f0bbc71e572d158ecd54f8b914a",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -15867,7 +15867,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:5c1daad025e0da53925f350fb3d54de271d7d4e7514cdfe49f46104fb5fe2487",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -15883,7 +15883,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:3a3ab16d1bbb880836546c4b9081ef42f5a2369ceeb7abace69658699d8bb876",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -15891,7 +15891,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:09163d79ef85977288f047b06154cba603bdf67b944245caeded5ca68befce70",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -15899,7 +15899,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:e98a49e814254880e000099fe92dc42f83dd915fadb19a62c02442b2268a074c",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -16081,11 +16081,11 @@
       "served_slug": "using-zcash/creators-and-tips"
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:e808852103472c798d08e0eff3e6e20ec3f37237742b604bb02c5319dc0af7bb",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/openai/gpt-6-luna+stampfix",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -17554,7 +17554,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:bb4f2b8c497913c6ff041493b14f7967a5aa10b76d49509fe6eaa1d4d97bbd10",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -18136,7 +18136,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:69735d631ab2ffe956246c9659517bb16419ffc92d18852b48f790edddd0553d",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -18152,7 +18152,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:86a947d02004902a9e11b4ff8a3acfab555d4e12c928ca3dbff97ec1012da838",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -18160,7 +18160,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:367c1659738e64ca988c719c9643c7f56e0afaae521177f24e589a555e316c4a",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -18168,7 +18168,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:cb03e20023a5e0b18fe447a8609e21cca6892780d4a355db55293e3d81ae3cf5",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -19822,7 +19822,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:ab6db241c8ff7dd746a4b35438043ca477ace8a089151c0838cfd41587a917c0",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -20404,7 +20404,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:9d593237696df115b6a6698f73ce0eb5a6ed67c87341a0dd0bde71f8fe7b41a5",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -20420,7 +20420,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:29055c41efd1ed38c4ea9f06c86199525ea00c4822a117258ea76b51c7616e89",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -20428,7 +20428,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:7a6e640c87f1955503c7a787e0c4fcf8c17bfc6e02c800abbae5fda5f2cfaf7f",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -20436,7 +20436,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:0fd367d5fce9845f32df5f3801e5566f8c0fed97ba87175ff1a496be09e397d3",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -22091,7 +22091,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:de080229e50626f8d1460be0bafe9488e0ae7019099a9ebd9f29b57e2f946dad",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -22673,7 +22673,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:7aca01562d02f884a8c971cf07629e9502b953ca4fe9d6f4630325493158c301",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -22689,7 +22689,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:5000e447b876704162f8bd26d6768815dcd4521e050c5fc862a376105346a6aa",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -22705,7 +22705,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:923baa6fa4fbee7960b682b5526996d125d7e281993692b0269c0007bfff86e1",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -24943,7 +24943,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:b66c53b05012eac3d6b206ff032ededd06a0ab9c86cd865033ea188cc8d48682",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -24959,7 +24959,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:9cb259d16c0233ebc213cb87ca24714c0d86377f712085ddec0881466fdbf8c0",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -24967,7 +24967,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:1bb287c66f8cc483c75a9bee100d290f58aaf1ac57237713d005aa27583e3145",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -26628,7 +26628,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:83ff32c0d3f814908aa29002dbefaa94fff28315fd434d96df118674189259f8",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -27200,7 +27200,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:33b4ffe8581f1c5759ea1b1c3ede81821a2a605d89fe38cc5b609c0a895bdd05",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -27216,7 +27216,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:c60fdbbd9ad6cfb7992a1edd32833a5e69b888a4971d442c76bf875ac41f0e3a",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -27224,7 +27224,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:247dfdecac32d3a390c81a9e3a4bc6050939557e7685a7ab5f4dcd2430a82396",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -27232,7 +27232,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:2b17ea2a28cfb165b40645df7db03c1f450bfc62c39e949ca4f2ddd4f2b175c5",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -27407,11 +27407,11 @@
       "served_hash": "sha256:d43c8b51623d0b5daf3008a7e66042aeed776e7a341032de42f569cef9cdf363"
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:e808852103472c798d08e0eff3e6e20ec3f37237742b604bb02c5319dc0af7bb",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/openai/gpt-6-luna+stampfix",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -28824,7 +28824,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:24c53913a5fdeb2cd3f5f314fd5aa3e1b4e7f37c5cfab9ec702c0bc269e98db5",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -29404,7 +29404,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:c72ea0a0d387cd085336333029d33538877cbc510ccbe16ccd291c6aec4f4cd3",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -29436,7 +29436,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:f74c444fc1391c72aac6201208f9fb6239ddb606f9de6d1bbcd962a9663b608f",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -31673,7 +31673,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:77de98b69495c07b58d655a8d519737e247096fca5b99648a8166f64690e610c",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -31697,7 +31697,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:c940f0385fc20dff90960ac9dbb008933148c5e995bc71aa79c0839c10ee5d21",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -31705,7 +31705,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:53d3d75e7f4861cb76d82e2219c4d608b245088092efcb7b9038399e8d4a4f23",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -33362,7 +33362,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:f5a29b1504b2b6a9eb2bfabda4ba6d535d27762cc56b928bcabdb8bf0e3e167e",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -33934,7 +33934,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:7cd88f7270db8bb944bb5eeeadbafed22e7f493db6ca7b434b142e9925ceb907",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -33950,7 +33950,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:734f2bb606c7eb0d1bf36bfea3ea64a2f7f0d545258e37325e4ff8407830cc59",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -33958,7 +33958,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:a8d8915cbc3d5476fb858e76af7f25ae43be4b8ea4baad431dd2c9ce1fa78b7a",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -33966,7 +33966,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:665342f76367459f2b8da41f083112cc8cf00ab583f05af1253e5997b3400a66",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -35553,7 +35553,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:36e2cb0cac7c38f61f78565ba9b141a200fb2d6c6099770912c212bc954b4ed0",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -36133,7 +36133,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:4717410bc401d5d3a21513ab2ea6ab9e17aa36895e46c70cbf97faff2f2d14c3",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -36149,7 +36149,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:9d9f0feef3482508bab34b63eaa455adf3e7161e95acc44a3e11feca46abcbc9",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -36165,7 +36165,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:9b7ca85c0e0d0d4920b6976802cffb35fee86bdcc4f5a6122a707fa0a0ed6045",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -37550,11 +37550,11 @@
       "served_slug": "zero-to-zero-knowledge/lelantus"
     },
     "Zero_to_Zero_Knowledge/Mnemonic_Seed_Phrases.md": {
-      "src": "sha256:68c64c49a6fb286c1d039b55a3d0b989bcc45bc5bb4aa865420d4e616b625421",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:fd6725efaa2568b252c585661c3f7ccbe4491d9f0f23c8378dfa3a4310752f94",
+      "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "gpt-5.4+termrepair+codex-ru-editorial-2026-12-03+srvbase",
       "edited": false,
       "served_hash": "sha256:2e7f8d3fe33020b60344221f0640db187108861e8014b17e854dd95610e0227e",
       "served_slug": "zero-to-zero-knowledge/mnemonic-seed-phrases"
@@ -37626,11 +37626,11 @@
       "served_slug": "zero-to-zero-knowledge/tees"
     },
     "Zero_to_Zero_Knowledge/Zcash_Addresses.md": {
-      "src": "sha256:684d7e9ea9fc93774cab3500591520d552788f69e08c2f3b2af8a7c45dae5297",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:6da1f972342269eadb9c239a570a2ab8c38531a0241f2094a22560bbd6d244ab",
+      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+srvbase",
       "edited": false,
       "served_hash": "sha256:37117e045401de207903d57b4519040ecc7de568a67721ba230c50139d3866f8",
       "served_slug": "zero-to-zero-knowledge/zcash-addresses"
@@ -37820,7 +37820,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:b54473dda89fb9ee782479c2db8a42fe9e25dea9fb7adf19702db20ca5d68fef",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -38402,7 +38402,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:c51aa8f17dbf968ae895069a020d3f889c2f15e4147cf870a2e0e5989d105b9c",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -38418,7 +38418,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:5536ee422812c94b9a3e77502f2333389dff3df3a91bf7d4cc53310abb5bc017",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -38426,7 +38426,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:7c4f025fcd9de48e0df4205141b148d08ceb980d896065a132c56b8bc505e8b1",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -38616,11 +38616,11 @@
       "served_slug": "using-zcash/creators-and-tips"
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:e808852103472c798d08e0eff3e6e20ec3f37237742b604bb02c5319dc0af7bb",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/openai/gpt-6-luna+stampfix",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -40089,7 +40089,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:dc2de654aecc41f4e60d1324264b5cd39b0fa488c808f08b01e6fa8ccc86dcbc",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -40671,7 +40671,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:e6962c1250f06a73d1ec39596331472a721b8b3ca63ef16d2948c7beb336fb94",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -40679,11 +40679,11 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-2/article-2-elliptic-curves.md": {
-      "src": "sha256:5f2ed006b5e0e9bc41a86a0b7a05a01f2e3b565e1ac491c27bbdd66ecfa2af06",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:e459471b76f5956a02f4a4e510f1c21d40c7c705230098d72f99f81ea91f8885",
+      "src_commit": "fd4274d9da6248ee64200935954158b1df671b46",
       "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "mode": "seed",
+      "tool": "gpt-5.4+replyfix",
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
@@ -40695,7 +40695,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:a544252a5bb17f356a737cf2cb943b2040cf8928c0aa1c8c6695b5fc524fa592",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -40703,7 +40703,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:0b9c9e0df0ce640394865f5493a11f68971ec1634c2d7d79b5af23ea8b0ef20e",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -42358,7 +42358,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:4f0c6888de2d3eb43c67e6c0071c4d5497c96a2ded0d6237d17c07f17da55929",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -42940,7 +42940,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:213e030de08846bc971ea4ab22c80e6351410576ba95a83196c14a5a66f016f0",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -42956,7 +42956,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:f01c6ae3f0f6595593ee5a782ecf7e3b9c99e7014516aade7958e03edfcbcdf5",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -42964,7 +42964,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:aee5863bdc5af0c6fe84efa10d629b5b1fa2e24f3ad366421edcedd369e3755a",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -42972,7 +42972,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:91ab002e85419f3e68e113d4895a522c7bf711acaa0b30adac5cc8e4c053ab1e",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -44630,7 +44630,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:52eb9039cf9463aee25118b307a4ac35d9d84f0b593945282672bf99021fe501",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -45212,7 +45212,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:13260160bc3e0834fced94386a10c40babdb49c03e71cfa0784a8efae4bfc92a",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -45228,7 +45228,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:034d074e71ccbc088715264047dc202059eeeaab03db165d623bf208e8e9291c",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -45236,7 +45236,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": {
-      "src": "sha256:d0513826db38c5ea99d3ee6517cd069ea167845b775e31beb0149dadc2517815",
+      "src": "sha256:bb071f97b55bce75206dbd3d66a4a30adfac6e0b3e939799639a862f0616fa08",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -45244,7 +45244,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:31fae212da0a51f313668062feb2744b5526360b42f19d15241be241f3588fe2",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -46898,11 +46898,11 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:768eb569566ecc7e1332cea48b74140f21193580c2738da4e8f300c4b6b75589",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "src": "sha256:ea1c844c157c2a48ec361711ca2d80659bb333013a0839f02ac843dc5ad6e4b0",
+      "src_commit": "4278910bf8dd3f4ccc522204674bebe2839d960b",
+      "engine": "nllb",
+      "mode": "full",
+      "tool": "nllb-200-3.3B+handfix",
       "edited": false
     },
     "guides/Mining_and_Staking_Privacy.md": {
@@ -47480,7 +47480,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-1/article-1-finite-fields.md": {
-      "src": "sha256:21f752ef82be7f8dae9707f1b2a37b6e824ca8daba6788e1bfaaec1846ccd4eb",
+      "src": "sha256:b0d7a472cf7614822e3d12eac7f331030b10067e35f6b62ffdf980af314192cb",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -47496,7 +47496,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": {
-      "src": "sha256:583d437d7950e8a2ea9ec656c7fd97ee767d32238d0fd946b408f7934436af42",
+      "src": "sha256:22a7e57c86bcf771c82646227ed80111b4c68ce97e42151096c133114e899d42",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -47512,7 +47512,7 @@
       "edited": false
     },
     "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": {
-      "src": "sha256:160352b28765989b32d59762208dd8fbe1c51272a4c09eb6daf11981f83ec058",
+      "src": "sha256:f205981d0b81eea8f351bd707bbb3c575786469c5a31697e3a7f6ce0f8a41104",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",
@@ -47694,11 +47694,11 @@
       "served_slug": "using-zcash/creators-and-tips"
     },
     "Using_Zcash/Custodial_Exchanges.md": {
-      "src": "sha256:e808852103472c798d08e0eff3e6e20ec3f37237742b604bb02c5319dc0af7bb",
-      "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
+      "src": "sha256:328ba1ec48dabf0f2fae0bf9535a6b3b3cf825df88d8880e3f1147751fcffcef",
+      "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/openai/gpt-6-luna+stampfix",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -49170,7 +49170,7 @@
       "edited": false
     },
     "guides/Migration_Guide_Zcashd_To_Zebrad_Zallet.md": {
-      "src": "sha256:905af5ed3d2265ca655c4f6a444cb68bff9357caf6a2d49451b1b582eaddfea6",
+      "src": "sha256:fd41ea26b53e0522f77e1521d5401aa1a2f34731c63c9d200d74e2384ba57581",
       "src_commit": "3c836798ec003fa4e3558f34cfa426d9674c78a0",
       "engine": "llm",
       "mode": "diff",

@@ -93,7 +93,8 @@ ___
 - Coppie: ALL/ZEC
 - Supporta: Trasparenti | Depositi schermati a un indirizzo unificato emesso da Gemini (da novembre 2026) | Prelievi schermati e unificati
 - Tempo di deposito: 10 minuti
-- Ironwood: Supportato per depositi e prelievi schermati
+- Ironwood: Supportati per depositi e prelievi schermati
+___
 
 ### [HTX](https://www.htx.com)
 
