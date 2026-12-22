@@ -1,110 +1,169 @@
+<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
+</a>
+
 # MetaMask Zcash Snap Entegrasyon Rehberi
 
-MetaMask içinden özel, korumalı ZEC kullanın. ChainSafe tarafından geliştirilen, Hacken tarafından denetlenen ve resmi MetaMask Snaps Directory'de listelenen Zcash Snap, mevcut cüzdanınıza Zcash hesapları ekler. Ayrı bir Zcash yazılımına ihtiyacınız yoktur.
+> MetaMask tarayıcı uzantısından ChainSafe'ın Zcash Snap ve WebZjs web cüzdanını kullanarak korumalı ZEC varlıklarını tutun ve gönderin.
 
-<div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="How to use ZEC on MetaMask"></iframe>
+## Kısaca
+
+* ChainSafe Zcash Snap, masaüstünde (Chrome, Edge, Firefox) MetaMask için korumalı ZEC desteği ekler. Ayrı bir Zcash yazılımı gerekmez.
+* Zcash anahtarlarınız, MetaMask kurtarma ifadenizden türetilir. Bu ifade artık hem ETH varlıklarınızı hem de ZEC varlıklarınızı korur.
+* ZEC varlıklarınızı, MetaMask'ın kendi varlık listesinde değil, webzjs.red.dev adresindeki WebZjs cüzdanından yönetirsiniz.
+* Hesabınız birleşik bir adres alır; böylece gönderenler size destekledikleri en gizli havuz üzerinden ödeme yapar.
+* Takas yaparak (örneğin ETH'yi ZEC ile) veya ZEC varlıklarını bir borsadan korumalı adresinize çekerek cüzdanınıza para yatırabilirsiniz.
+* Kurtarma: MetaMask ve Snap'ı yeniden yükleyin, ardından mevcut kurtarma ifadenizi içe aktarın.
+
+## Temel Açıklama
+
+MetaMask Snap, MetaMask'a yeni bir blokzincir öğreten, küçük ve yalıtılmış bir eklentidir. ChainSafe tarafından geliştirilen ve Hacken tarafından denetlenen Zcash Snap, MetaMask'ın mevcut kurtarma ifadenizden Zcash anahtarları türetmesini ve Zcash işlemlerini imzalamasını sağlar.
+
+MetaMask kendi başına ZEC bakiyesi göstermez. Bunun yerine WebZjs web cüzdanı Snap'a bağlanır, lightwalletd sunucusu aracılığıyla Zcash ağıyla eşitlenir ve adreslerinizi ve bakiyenizi gösterir. Korumalı kanıtlar tarayıcınızda WebAssembly ile hesaplanır; bu nedenle gönderim işlemleri biraz zaman alabilir.
+
+Aşağıdaki adımlarda Snap'ı yükleme, WebZjs'ı bağlama, cüzdana para yatırma, gönderme ve alma ile birleşik adresinizin bileşenlerini kontrol etme açıklanmaktadır.
+
+## Tam Rehber
+
+Adım adım açıklama ve görsel anlatım için bu [**YouTube rehberini**](https://www.youtube.com/watch?v=UJh9Ilkohdw) izleyin:
+
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/UJh9Ilkohdw"
+    title="MetaMask üzerinde ZEC nasıl kullanılır"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
 </div>
+     
 
-## Başlamadan önce
+MetaMask artık **ChainSafe tarafından geliştirilen Zcash Snap** aracılığıyla **korumalı Zcash (ZEC)** desteği sunuyor; böylece gizli ZEC varlıklarını doğrudan tarayıcı cüzdanınızdan gönderip alabilir ve yönetebilirsiniz. **Hacken** tarafından denetlenen ve **resmî MetaMask Snaps Dizini**'nde listelenen bu çözüm için **ayrı Zcash yazılımı gerekmez**; yalnızca MetaMask ve Snap gerekir.
 
-- **Masaüstünde MetaMask.** Snaps desteği için Chrome, Edge veya Firefox uzantısının [en son sürümünü](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) kullanın.
-- **Yedeklenmiş bir kurtarma ifadesi.** Snap, MetaMask hesabınızdan Zcash anahtarlarınızı türetir.
-- **Kararlı bir bağlantı.** Cüzdanın Zcash ağıyla eşitlenmesi gerekir.
-- **Fonlar.** ZEC takas etmek için ETH veya bir borsadan çekilmiş ZEC.
+---
 
-> **Kurtarma ifadenizi koruyun.** Hem ETH'nizi hem de ZEC varlıklarınızı kontrol eder.
+## **Ön Koşullar**
 
-## 1. Zcash Snap yükleyin
 
-1. [MetaMask Snaps Directory](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/) sayfasını açın.
-2. ChainSafe tarafından yayımlanan **Zcash Shielded Wallet** (ayrıca **WebZjs Zcash Snap** adıyla da listelenir) uygulamasını bulun.
-3. **MetaMask'a ekle** seçeneğine tıklayın.
-4. İzinleri inceleyip onaylayın: **Zcash hesaplarını yönetme** ve **verileri cihazınızda saklama**.
+> [**MetaMask Uzantısı**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) (yalnızca masaüstü) - Chrome, Edge veya Firefox.
+> MetaMask hesabı - Kurtarma ifadenizi güvenli bir yerde saklayın; Snap bu ifadeden Zcash anahtarlarını türetir.  
+> Kararlı İnternet Bağlantısı - Zcash ağıyla eşitlenmek için.  
+> Fonlar - ZEC ile takas etmek için ETH veya bir borsadan alınmış ZEC.
 
-![Installing the Zcash Snap from the MetaMask Snaps Directory](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+> **İpucu:** MetaMask kurtarma ifadenizi koruyun; bu ifade hem ETH hem de ZEC varlıklarınızı kontrol eder.
 
-## 2. Ağı ekleyin (isteğe bağlı)
+---
 
-Ağ eklemek isteğe bağlıdır. MetaMask ağ ayrıntılarını ve blok gezgini bağlantılarını sağlar. MetaMask içinde **Ağ ekle** seçeneğini belirleyin ve aşağıdaki değerleri girin.
+## **1. Zcash Snap'ı yükleyin**
 
-**BNB Smart Chain**
+1. [**MetaMask Snaps Dizini**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/)'ne gidin.  
+2. [**“Zcash WebZjs Cüzdanı”**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) veya [**“WebZjs Zcash Snap”**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) ifadesini arayın.  
+3. **Yükle/MetaMask'a ekle**'ye tıklayın.
+4. Şu izinleri onaylayın:
+   ```
+      Manage Zcash accounts 
+      Store data on your device
+   ```
 
-| Field | Value |
-| --- | --- |
-| Name | BNB Smart Chain |
-| RPC URL | `https://bsc-dataseed.binance.org` |
-| Chain ID | 56 |
-| Symbol | BNB |
-| Block explorer | `https://bscscan.com` |
+![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
-![Adding a custom network in MetaMask](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
 
-**Zcash Mainnet**
+---
 
-| Field | Value |
-| --- | --- |
-| Name | Zcash Mainnet |
-| RPC URL | `https://zjs.zec.rocks` |
-| Symbol | ZEC |
+## **2. Ağ Eklemeniz Gerekmez**
 
-`https://zjs.zec.rocks`, zec.rocks (@emersonian) tarafından çalıştırılan, WebZjs uyumlu (gRPC-web) bir lightwalletd sunucusudur. Testnet için `https://zjs.zec.rocks/testnet` kullanın. WebZjs web cüzdanını kendiniz barındırıyorsanız, bu değeri `LIGHTWALLETD_PROXY` olarak ayarlayın.
+MetaMask'a Zcash ağı eklemeniz gerekmez. MetaMask'ın **Ağ Ekle** formu yalnızca Ethereum tarzı (EVM) RPC uç noktalarını kabul eder ve her biri için Zincir kimliğini kontrol eder. Zcash bu özelliklerin ikisine de sahip değildir; bu nedenle Zcash sunucusu “Could not fetch chain ID. Is your RPC URL correct?” hatasıyla reddedilir. Snap ve WebZjs cüzdanı, Zcash'a kendi başlarına bağlanır.
 
-## 3. WebZjs cüzdanına bağlanın
+WebZjs cüzdanı, [zec.rocks](https://zec.rocks) (@emersonian) tarafından işletilen, WebZjs uyumlu (gRPC-web) bir lightwalletd sunucusu olan `https://zjs.zec.rocks/mainnet` üzerinden Zcash'a ulaşır. Test ağı için `https://zjs.zec.rocks/testnet` kullanın. WebZjs web cüzdanını kendiniz çalıştırıyorsanız `LIGHTWALLETD_PROXY` olarak ayarlamanız gereken değer budur.
 
-1. [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev) adresine gidin.
-2. **MetaMask Snap ile bağlan** seçeneğine tıklayın.
+---
 
-![WebZjs wallet connection screen](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+## **3. WebZjs Cüzdanına Bağlanın**
 
-3. MetaMask içinde bağlantıyı onaylayın.
-4. Birleşik Adresinizi ve Şeffaf adresinizi gösteren hesap özetini inceleyin.
-5. Cüzdanı kullanmadan önce eşitlemenin tamamlanmasını bekleyin.
+1. [webzjs.red.dev](https://webzjs.red.dev) adresini ziyaret edin. Bu, MetaMask Snaps Dizini'nde bu Snap için listelenen cüzdan sitesidir. Eski webzjs.chainsafe.dev sitesi, MetaMask'ın yüklemeyi reddettiği farklı bir Snap istiyor (“The snap is not on the allowlist”).  
+2. **MetaMask Snap'ı bağla**'ya tıklayın.  
 
-![Account summary with Unified and Transparent addresses](/content-images/r17c_Mhdel-f4963826d5.webp)
+![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
-## 4. Cüzdanınıza fon aktarın
+3. Bağlantıyı onaylayın.  
+4. Aşağıdakiler dâhil Zcash hesap özetinizi görüntüleyin:
+   - Birleşik adresler ve şeffaf adres
 
-- **ETH'yi ZEC ile takas edin.** LeoDex gibi bir hizmet kullanın ve ZEC varlıklarını korumalı adresinize gönderin.
-- **Bir borsadan çekin.** Satın aldığınız ZEC varlıklarını WebZjs korumalı adresinize gönderin.
+![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
 
-![Swapping ETH for ZEC with LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
-> **Korumalı kalın.** Tam gizlilik için korumalı adresinizi kullanın.
+5. Eşitlemenin tamamlanmasını bekleyin.
 
-## 5. ZEC gönderin ve alın
 
-1. WebZjs içinde **Bakiyeyi aktar** seçeneğini açın.
-2. **Alıcının korumalı adresini** ve **tutarı** girin.
 
-![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-3. MetaMask içinde imzalayarak işlemi onaylayın.
+---
 
-Alınan fonlar, işlem onaylandığında WebZjs içinde görünür.
+## **4. Cüzdanınıza Para Yatırın**
 
-## 6. Doğrulama ve sorun giderme
+> **ETH -> ZEC takası** - **LeoDex** gibi hizmetleri kullanın ve korumalı adresinize gönderin.  
+> **Borsadan Çekim** - Satın aldığınız ZEC varlıklarını WebZjs korumalı adresinize çekin.  
 
-MetaMask, ZEC varlıklarını doğrudan listelemez; bu nedenle güncel bakiyenizi **WebZjs** üzerinden kontrol edin. Bir sorun çıkarsa:
+![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
-- Resmi ChainSafe Snap uygulamasını yüklediğinizi doğrulayın.
-- Ağ ayarlarınızın doğru olduğunu kontrol edin.
-- Adres biçiminin doğru olduğunu kontrol edin.
-- Gerekirse **Snap ile bağlan** seçeneğini kullanarak yeniden bağlanın.
 
-> **Güvenlik ipucu.** Yalnızca denetlenmiş ChainSafe Snap uygulamasını yükleyin ve onaylamadan önce izinlerini inceleyin.
+> => **Tam gizlilik** için korumalı (z) adresleri kullanın.
 
-## 7. Adres bileşenlerinizi kontrol edin
+---
 
-1. **Al** bölümünü açın. Birleşik Adresiniz varsayılan olarak gösterilir.
-2. Adresi kopyalayıp [ZecBlock](https://zecblock.com) arama çubuğuna yapıştırın.
-3. Blok gezgini, Birleşik Adresin tüm bileşenlerini listeler: **Orchard**, **Sapling** ve **Şeffaf** adresler.
+## **5. ZEC Gönderin / Alın**
 
-![Unified Address components in the block explorer](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+1. **WebZjs** içinde **Bakiyeyi Aktar**'a gidin.  
+2. Şunları girin:
+```
+   - Shielded recipient address  
+   - Amount
+```
+   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-## Bilinmesinde fayda var
+4. MetaMask içinde işlemi onaylayın (işlemi imzalayın).  
+5. Alınan fonlar, onaylandıktan sonra WebZjs içinde görünür.
 
-- Korumalı kanıtların oluşturulması biraz zaman alabilir. WebAssembly hesaplamayı tarayıcınızda yapar.
-- Kurtarma kolaydır: MetaMask ve Snap uygulamasını yükleyin, ardından mevcut seed phrase'inizi içe aktarın.
-- Snap varsayılan olarak korumalı ZEC kullanır. Şeffaf adreslere odaklanmaz.
-- İşlemleri doğrulamak için [zecblock.com](https://zecblock.com) adresini kullanın.
+---
+
+## **6. Doğrulama / Sorun Giderme**
+
+> Bakiyeleri güncel olarak görmek için **WebZjs**'ı kontrol edin (**MetaMask, ZEC'ı doğrudan listelemiyor**).  
+> Sorun yaşarsanız:
+  ```
+  - Confirm you have the official Snap (Zcash WebZjs Wallet, from the MetaMask Snaps Directory).  
+  - Check correct network settings.  
+  - Ensure correct address format.  
+  - Reconnect via **Connect Snap** if needed.
+  ``` 
+
+> **Güvenlik İpucu:** Yalnızca MetaMask Snaps Dizini'ndeki **denetlenmiş Zcash WebZjs Cüzdanı Snap**'ı yükleyin; onaylamadan önce izinleri gözden geçirin.
+
+---
+
+## **7. Adres Bileşenlerini Kontrol Edin**
+
+1. **Al** bölümüne gidin; Birleşik Adresiniz varsayılan olarak görüntülenir.  
+2. Birleşik Adresi kopyalayıp [Zcash Blok Gezgini](https://mainnet.zcashexplorer.app/)'ni ziyaret edin.  
+3. Birleşik Adresinizi arama çubuğuna yapıştırın.  
+4. Artık Birleşik Adresin tüm bileşenlerini görebilirsiniz. Bunlar şunları içerir:
+``` 
+   Orchard Address  
+   Sapling Address  
+   Transparent Address
+``` 
+
+![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+
+
+
+---
+
+## **Ek Notlar**
+
+> [**en son MetaMask sürümünü**](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) kullanın; herkese açık sürüm Snaps desteği sunar.  
+> Korumalı kanıtların hesaplanması zaman alabilir; WebAssembly hesaplamayı tarayıcıda yapar.  
+> Kurtarma kolaydır: MetaMask ve Snap'ı yükleyin, ardından mevcut kurtarma ifadenizi içe aktarın.  
+> Snap varsayılan olarak **korumalı ZEC** kullanır; şeffaf adresler **öncelikli değildir**.  
+> İşlem onayları için [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app) adresini kullanın.

@@ -1,33 +1,34 @@
-# Güvenliği Sıkılaştırılmış Zebra Tam Düğümü
+# Güçlendirilmiş Zebra Tam Düğüm
 
-- Ayrı bir ayrıcalıksız kullanıcı + çekirdek seviyesinde systemd sandboxing (Docker ile aynı izolasyon).  
-- RPC yalnızca localhost için, güvenli çerez kimlik doğrulama (varsayılan ve önerilen).  
-- NixOS’ta [zcash.nix](/guides/zcash-nixos), birkaç satırlık yapılandırmayla benzer şekilde sandboxed bir `zebrad` hizmeti kurar.
-
+- Ayrıcalıksız özel bir kullanıcı ve çekirdek düzeyinde systemd korumalı alanı kullanır (Docker ile aynı yalıtım).  
+- RPC yalnızca localhost üzerinden erişilebilir ve güvenli çerez kimlik doğrulaması kullanır (varsayılan ve önerilen).  
+- NixOS'ta [zcash.nix](/guides/zcash-nixos), birkaç satır yapılandırmayla benzer şekilde korumalı alana alınmış bir `zebrad` hizmeti kurar.  
 
 ---
 
-## Ön Gereksinimler
+## Ön Koşullar
 
-- Herhangi bir Ubuntu tabanlı dağıtım
-- Rust araç zinciri kurulu (`rustup` + `cargo`)
+- Ubuntu tabanlı herhangi bir dağıtım
+- Rust araç zinciri kurulu olmalı (`rustup` + `cargo`)
 - En az 300 GB boş disk alanı (`/var` bölümü)
 
 ---
 
-## Tek Seferlik Kurulum (Normal kullanıcı olarak çalıştırın)
+## Tek Seferlik Kurulum (Normal kullanıcınız olarak çalıştırın)
 
-### 1. Sistemi güncelleyin & derleme bağımlılıklarını kurun
+### 1. Sistemi güncelleyin ve derleme bağımlılıklarını kurun
 
-```
+```bash
 sudo apt update && sudo apt install -y build-essential pkg-config libclang-dev clang libssl-dev protobuf-compiler
 ```
 
-## Rust'ı güncelleyin ve en son zebrad (7.0.0 veya daha yeni) kurun
+### Rust'yi güncelleyin ve en yeni zebrad'yi kurun
 
-NU7, Mainnet'te blok 3.543.405'te etkin. Sadece [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) ve sonrası bu yükseklikten sonra zinciri takip eder, bu yüzden 6.x veya daha eski `zebrad` eski kurallarda takılı kalır. Derlemek için Rust 1.91 veya yeni sürüm gerekir, bu `rustup update` kurar. Mevcut bir düğümü Zebra 6.x'den yükseltiyorsanız önce `/var/lib/zebrad/state/v28` yedekleyin: Zebra 7, ilk başlatmada yeni v29 veritabanı formatına taşır, 6.x ise sonrasında okuyamaz.
+NU8, 17 Aralık 2026'da 3.685.000 numaralı blokta Mainnet'te etkinleştirildi. Bu blok yüksekliğinden sonra Zincir'i yalnızca Zebra 8.0.0 ve sonraki sürümler takip eder; 7.x veya daha eski bir `zebrad` eski kurallarda takılı kalır. Derleme için `rustup update` tarafından kurulan Rust 1.91 veya daha yenisi gerekir.
 
-```
+Mevcut düğümünüzü Zebra 7.x sürümünden yükseltiyorsanız, `zebrad` ve durumunu doğrudan okuyan tüm programları (örneğin Zaino veya Zallet) durdurun, ardından `/var/lib/zebrad/state/v29` yedeğini alın. Zebra 8, ilk başlatmada veritabanını v30 biçimine geçirir (yeniden eşitleme gerekmez); sonrasında 7.x bu veritabanını okuyamaz. 6.x'ten doğrudan yükseltme tam yeniden eşitleme gerektirir.
+
+```bash
 rustup update
 cargo install --locked --force zebrad
 sudo cp ~/.cargo/bin/zebrad /usr/local/bin/zebrad
@@ -36,15 +37,17 @@ sudo chmod 755 /usr/local/bin/zebrad
 zebrad --version
 ```
 
-## Ayrıcalıksız zebra kullanıcısı oluşturun
+`cargo install --locked --force zebrad`, crates.io'daki en yeni yayımlanmış sürümü her zaman yükler (sürüm sabitlemesi yoktur). Yükseltmek için aynı komutları daha sonra yeniden çalıştırın.
 
-```
+### Özel ayrıcalıksız zebra kullanıcısını oluşturun
+
+```bash
 sudo adduser --system --group --no-create-home --shell /usr/sbin/nologin zebra
 ```
 
-## Güvenli veri dizini oluşturun
+### Güvenli veri dizinini oluşturun
 
-```
+```bash
 sudo mkdir -p /var/lib/zebrad
 sudo chown zebra:zebra /var/lib/zebrad
 sudo chmod 700 /var/lib/zebrad
@@ -53,11 +56,11 @@ sudo chown zebra:zebra /var/lib/zebrad-rpc
 sudo chmod 750 /var/lib/zebrad-rpc
 ```
 
-`/var/lib/zebrad-rpc` RPC kimlik doğrulama çerezini tutar. Aşağıdaki servis yalnızca bu iki dizine yazabilir, ve systemd bunlardan biri eksikse başlatmayı reddeder.
+`/var/lib/zebrad-rpc`, RPC kimlik doğrulama çerezini barındırır. Aşağıdaki hizmet yalnızca bu iki dizine yazabilir ve ikisinden biri eksikse systemd hizmetin başlamasını engeller.
 
-## Güvenli yapılandırma (/etc/zebrad/zebrad.toml) oluşturun
+### Güvenli yapılandırmayı oluşturun (`/etc/zebrad/zebrad.toml`)
 
-```
+```bash
 sudo mkdir -p /etc/zebrad
 sudo tee /etc/zebrad/zebrad.toml > /dev/null <<EOF
 [network]
@@ -84,9 +87,9 @@ sudo chown zebra:zebra /etc/zebrad/zebrad.toml
 sudo chmod 600 /etc/zebrad/zebrad.toml
 ```
 
-## Güvenliği sıkılaştırılmış systemd servisi oluşturun
+### Güçlendirilmiş systemd hizmetini oluşturun
 
-```
+```bash
 sudo tee /etc/systemd/system/zebrad.service > /dev/null <<EOF
 [Unit]
 Description=Zebra Zcash Full Node (zebrad)
@@ -119,20 +122,23 @@ EOF
 sudo systemctl daemon-reload
 ```
 
-Zebra her başlatıldığında yeni bir çerez oluşturur, yalnızca `zebra` kullanıcısı tarafından okunabilir (mod 600), ve durduğunda siler. Aşağıdaki gibi `sudo` ile okuyun. Çerezin modunu değiştiren bir `ExecStartPost=` satırı eklemeyin: bu, zebrad çerezi yazmadan önce çalışabilir, ve başarısız bir `ExecStartPost=` komutu hizmeti durdurur.
+Zebra, her başlatıldığında yalnızca `zebra` kullanıcısının okuyabileceği (kip 600) yeni bir çerez yazar ve hizmet durduğunda çerezi siler. Aşağıda gösterildiği gibi, çerezi okumak için `sudo` kullanın. Çerezin kipini değiştiren bir `ExecStartPost=` satırı eklemeyin: bu satır, zebrad çerezi yazmadan önce çalışabilir ve başarısız bir `ExecStartPost=` komutu hizmeti durdurur.
 
-## Günlük Kullanım - Tek Komut İş Akışı
+---
 
-| Eylem                  | Komut                                      | Notlar |
-|------------------------|--------------------------------------------|--------|
-| **Başlat**             | `sudo systemctl start zebrad`                                      | Tek komut |
-| **Dur**                | `sudo systemctl stop zebrad`                                      | Tek komut |
-| **Durum**              | `sudo systemctl status zebrad`                                      | Çalışıyor mu gösterir |
-| **Canlı günlükler**    | `journalctl -u zebrad -f -o short-precise`                                      | `screen -r` yerine geçer |
-| **RPC çerezi al**      | `sudo cat /var/lib/zebrad-rpc/.cookie`                                      | Yalnızca çalışırken |
+## Günlük Kullanım - Tek Komutlu İş Akışı
 
-**Kullanışlı takma adlar** (`~/.bashrc` veya `~/.zshrc`'ye ekleyin):
-```
+| İşlem                  | Komut                                      | Notlar |
+|-------------------------|----------------------------------------------|-------|
+| **Başlat**               | `sudo systemctl start zebrad`                | Tek komut |
+| **Durdur**                | `sudo systemctl stop zebrad`                 | Tek komut |
+| **Durum**              | `sudo systemctl status zebrad`               | Çalışıp çalışmadığını gösterir |
+| **Canlı günlükler**           | `journalctl -u zebrad -f -o short-precise`  | `screen -r` yerine geçer |
+| **RPC çerezini al**      | `sudo cat /var/lib/zebrad-rpc/.cookie`       | Yalnızca çalışırken |
+
+**Kolaylık takma adları** (`~/.bashrc` veya `~/.zshrc` dosyasına ekleyin):
+
+```bash
 alias zebra-start='sudo systemctl start zebrad'
 alias zebra-stop='sudo systemctl stop zebrad'
 alias zebra-status='sudo systemctl status zebrad'

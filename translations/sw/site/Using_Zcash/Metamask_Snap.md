@@ -1,110 +1,169 @@
-# MetaMask Zcash Snap Mwongozo wa Uunganishaji
+<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
+</a>
 
-Tumia ZEC za faragha kutoka ndani ya MetaMask. Zcash Snap, iliyoundwa na ChainSafe, iliyokaguliwa na Hacken na kuorodheshwa katika Saraka rasmi ya Snaps ya MetaMask, huongeza akaunti za Zcash kwenye pochi yako iliyopo. Huhitaji programu tofauti ya Zcash.
+# MetaMask Zcash Snap Mwongozo wa Muunganisho
 
-<div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Jinsi ya kutumia ZEC kwenye MetaMask"></iframe>
+> Hifadhi na utume ZEC za faragha kutoka kwenye kiendelezi cha kivinjari cha MetaMask, ukitumia Snap Zcash ya ChainSafe na pochi ya wavuti ya WebZjs.
+
+## Muhtasari
+
+* ChainSafe Zcash Snap huongeza ZEC za faragha kwenye MetaMask kwenye kompyuta za mezani (Chrome, Edge, Firefox). Hakuna programu tofauti ya Zcash inayohitajika.
+* Funguo zako za Zcash hutokana na maneno yako ya kurejesha pochi ya MetaMask. Maneno hayo sasa hulinda ETH yako na ZEC yako.
+* Unasimamia ZEC kupitia pochi ya WebZjs kwenye webzjs.red.dev, wala si katika orodha ya mali ya MetaMask.
+* Akaunti yako hupata anwani ya pamoja, kwa hivyo wanaokutumia hulipa katika bwawa la faragha zaidi wanalounga mkono.
+* Weka fedha kwa kubadilisha (kwa mfano ETH kuwa ZEC) au kwa kutoa ZEC kutoka soko la kubadilishana sarafu kwenda kwenye anwani yako ya faragha.
+* Kurejesha: Sakinisha tena MetaMask na Snap, kisha uingize maneno yako ya awali ya kurejesha pochi.
+
+## Maelezo ya Msingi
+
+MetaMask Snap ni programu-jalizi ndogo iliyotengwa kwenye mazingira salama, inayofundisha MetaMask blockchain mpya. Zcash Snap, iliyoundwa na ChainSafe na kukaguliwa na Hacken, huwezesha MetaMask kutoa funguo za Zcash kutoka kwenye maneno yako ya awali ya kurejesha pochi na kusaini miamala ya Zcash.
+
+MetaMask yenyewe haionyeshi salio la ZEC. Badala yake, pochi ya wavuti ya WebZjs huunganishwa na Snap, husawazisha data na mtandao wa Zcash kupitia seva ya lightwalletd, na huonyesha anwani na salio lako. Mathibitisho ya faragha huhesabiwa kwenye kivinjari chako kwa kutumia WebAssembly, ndiyo maana utumaji unaweza kuchukua muda mfupi.
+
+Hatua zilizo hapa chini zinaeleza jinsi ya kusakinisha Snap, kuunganisha WebZjs, kuweka fedha kwenye pochi, kutuma na kupokea, na kukagua sehemu za anwani yako ya pamoja.
+
+## Mwongozo Kamili
+
+Kwa maelekezo kamili ya hatua kwa hatua na maelezo ya kuona, tazama mwongozo huu wa [**YouTube**](https://www.youtube.com/watch?v=UJh9Ilkohdw):
+
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/UJh9Ilkohdw"
+    title="Jinsi ya kutumia ZEC kwenye MetaMask"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
 </div>
+     
 
-## Kabla ya kuanza
+MetaMask sasa inasaidia **Zcash za faragha (ZEC)** kupitia **ChainSafe iliyotengeneza Zcash Snap**, na kukuwezesha kutuma, kupokea na kusimamia ZEC za faragha moja kwa moja kwenye pochi yako ya kivinjari. Imekaguliwa na **Hacken** na kuorodheshwa katika **Saraka rasmi ya Snaps ya MetaMask**, haihitaji **programu tofauti ya Zcash**—unahitaji tu MetaMask na Snap.
 
-- **MetaMask kwenye kompyuta ya mezani.** Kiendelezi cha Chrome, Edge au Firefox, chenye [toleo la hivi karibuni](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) ili Snaps ziweze kutumika.
-- **Maneno ya kurejesha pochi yaliyohifadhiwa kwa usalama.** Snap hutengeneza funguo zako za Zcash kutoka kwenye akaunti yako ya MetaMask.
-- **Muunganisho thabiti.** Pochi inahitaji kusawazishwa na mtandao wa Zcash.
-- **Fedha.** ETH ya kubadilisha kuwa ZEC, au ZEC zilizotolewa kutoka kwenye soko la kubadilishana sarafu.
+---
 
-> **Linda maneno yako ya kurejesha pochi.** Yana udhibiti wa ETH yako na ZEC yako.
+## **Mahitaji ya Awali**
 
-## 1. Sakinisha Zcash Snap
 
-1. Fungua Saraka ya Snaps ya [MetaMask](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).
-2. Tafuta **Pochi ya Faragha ya Zcash** (pia imeorodheshwa kama **WebZjs Zcash Snap**) iliyochapishwa na ChainSafe.
-3. Bofya **Ongeza kwenye MetaMask**.
-4. Kagua na uidhinishe ruhusa: **Dhibiti akaunti za Zcash** na **Hifadhi data kwenye kifaa chako**.
+> [**Kiendelezi cha MetaMask**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) (kompyuta za mezani pekee)—Chrome, Edge, au Firefox.
+> Akaunti ya MetaMask—maneno ya kurejesha pochi yamehifadhiwa salama; Snap hutengeneza funguo za Zcash kutokana nayo.  
+> Muunganisho thabiti wa Intaneti—kwa kusawazisha data na mtandao wa Zcash.  
+> Fedha—ETH ya kubadilisha kuwa ZEC au ZEC kutoka soko la kubadilishana sarafu.
 
-![Installing the Zcash Snap from the MetaMask Snaps Directory](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+> **Kidokezo:** Linda maneno yako ya kurejesha pochi ya MetaMask—yanadhibiti ETH na ZEC.
 
-## 2. Ongeza mtandao (si lazima)
+---
 
-Kuongeza mtandao si lazima. Kunatoa maelezo ya mtandao wa MetaMask na viungo vya vichunguzi. Katika MetaMask, chagua **Ongeza mtandao** na uweke thamani zilizo hapa chini.
+## **1. Sakinisha Zcash Snap**
 
-**BNB Smart Chain**
+1. Nenda kwenye [**Saraka ya Snaps ya MetaMask**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/).  
+2. Tafuta [**"Pochi ya Zcash WebZjs"**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) au [**"WebZjs Zcash Snap"**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/).  
+3. Bofya **Sakinisha/Ongeza kwenye MetaMask**.
+4. Idhinisha ruhusa kama vile:
+   ```
+      Manage Zcash accounts 
+      Store data on your device
+   ```
 
-| Sehemu | Thamani |
-| --- | --- |
-| Jina | BNB Smart Chain |
-| URL ya RPC | `https://bsc-dataseed.binance.org` |
-| Kitambulisho cha mnyororo | 56 |
-| Alama | BNB |
-| Kichunguzi cha block | `https://bscscan.com` |
+![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
-![Adding a custom network in MetaMask](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
 
-**Zcash Mainnet**
+---
 
-| Sehemu | Thamani |
-| --- | --- |
-| Jina | Mainnet ya Zcash |
-| URL ya RPC | `https://zjs.zec.rocks` |
-| Alama | ZEC |
+## **2. Hakuna Mtandao wa Kuongeza**
 
-`https://zjs.zec.rocks` ni seva ya lightwalletd inayooana na WebZjs (gRPC-web), inayoendeshwa na zec.rocks (@emersonian). Kwa testnet, tumia `https://zjs.zec.rocks/testnet`. Ukiendesha pochi ya wavuti ya WebZjs mwenyewe, weka thamani hii kama `LIGHTWALLETD_PROXY`.
+Huhitaji kuongeza mtandao wa Zcash kwenye MetaMask. Fomu ya **Ongeza Mtandao** ya MetaMask hukubali tu sehemu za mwisho za RPC za mtindo wa Ethereum (EVM) na hukagua kila moja ili kupata kitambulisho cha mnyororo. Zcash haina mojawapo, kwa hivyo seva ya Zcash hukataliwa kwa ujumbe "Could not fetch chain ID. Is your RPC URL correct?". Snap na pochi ya WebZjs huunganishwa na Zcash zenyewe.
 
-## 3. Unganisha kwenye pochi ya WebZjs
+Pochi ya WebZjs hufikia Zcash kupitia `https://zjs.zec.rocks/mainnet`, seva ya lightwalletd inayooana na WebZjs (gRPC-web), inayoendeshwa na [zec.rocks](https://zec.rocks) (@emersonian). Kwa testnet, tumia `https://zjs.zec.rocks/testnet`. Ukiendesha pochi ya wavuti ya WebZjs mwenyewe, weka thamani hii kama `LIGHTWALLETD_PROXY`.
 
-1. Nenda kwenye [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).
-2. Bofya **Unganisha MetaMask Snap**.
+---
 
-![WebZjs wallet connection screen](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+## **3. Unganisha kwenye Pochi ya WebZjs**
 
-3. Idhinisha muunganisho katika MetaMask.
-4. Kagua muhtasari wa akaunti yako, unaoonyesha Anwani Yako Iliyounganishwa na anwani yako ya Uwazi.
-5. Subiri usawazishaji ukamilike kabla ya kutumia pochi.
+1. Tembelea [webzjs.red.dev](https://webzjs.red.dev), tovuti ya pochi iliyoorodheshwa kwa Snap hii katika Saraka ya Snaps ya MetaMask. Tovuti ya zamani ya webzjs.chainsafe.dev inaomba Snap tofauti ambayo MetaMask inakataa kusakinisha ("The snap is not on the allowlist").  
+2. Bofya **Unganisha MetaMask Snap**.  
 
-![Account summary with Unified and Transparent addresses](/content-images/r17c_Mhdel-f4963826d5.webp)
+![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
-## 4. Weka fedha kwenye pochi yako
+3. Idhinisha muunganisho.  
+4. Tazama muhtasari wa akaunti yako ya Zcash, unaojumuisha:
+   - Anwani za pamoja na anwani ya uwazi
 
-- **Badilisha ETH kuwa ZEC.** Tumia huduma kama LeoDex na utume ZEC kwenye anwani yako ya faragha.
-- **Toa fedha kutoka kwenye soko la kubadilishana sarafu.** Tuma ZEC uliyonunua kwenye anwani yako ya faragha ya WebZjs.
+![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
 
-![Swapping ETH for ZEC with LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
-> **Dumisha faragha.** Tumia anwani yako ya faragha ili kupata faragha kamili.
+5. Subiri usawazishaji wa data ukamilike.
 
-## 5. Tuma na upokee ZEC
 
-1. Katika WebZjs, fungua **Hamisha Salio**.
-2. Weka **anwani ya mpokeaji ya faragha** na **kiasi**.
 
-![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-3. Thibitisha muamala kwa kuutia saini katika MetaMask.
+---
 
-Fedha zilizopokelewa zitaonekana katika WebZjs muamala utakapothibitishwa.
+## **4. Weka Fedha Kwenye Pochi Yako**
 
-## 6. Thibitisha na utatue matatizo
+> **Badilisha ETH kuwa ZEC**—Tumia huduma kama **LeoDex** na utume kwenye anwani yako ya faragha.  
+> **Kutoa kutoka Soko la Kubadilishana Sarafu**—Toa ZEC ulizonunua kwenda kwenye anwani yako ya faragha ya WebZjs.  
 
-MetaMask haionyeshi ZEC moja kwa moja, kwa hiyo angalia **WebZjs** ili kuona salio lako lililosasishwa. Tatizo likitokea:
+![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
-- Hakikisha umesakinisha ChainSafe Snap rasmi.
-- Hakikisha mipangilio ya mtandao wako ni sahihi.
-- Hakikisha muundo wa anwani ni sahihi.
-- Unganisha tena kwa kutumia **Unganisha Snap** ikihitajika.
 
-> **Dokezo la usalama.** Sakinisha tu ChainSafe Snap iliyokaguliwa, na ukague ruhusa zake kabla ya kuziidhinisha.
+> => Tumia anwani za faragha (z) kwa **faragha kamili**.
 
-## 7. Kagua vipengele vya anwani yako
+---
 
-1. Fungua sehemu ya **Pokea**. Anwani Yako Iliyounganishwa huonyeshwa kwa chaguomsingi.
-2. Nakili na ubandike kwenye upau wa utafutaji wa [ZecBlock](https://zecblock.com).
-3. Kichunguzi huorodhesha kila kipengele cha Anwani Iliyounganishwa: anwani za **Orchard**, **Sapling** na **Uwazi**.
+## **5. Tuma / Pokea ZEC**
 
-![Unified Address components in the block explorer](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+1. Katika **WebZjs**, nenda kwenye **Hamisha Salio**.  
+2. Weka:
+```
+   - Shielded recipient address  
+   - Amount
+```
+   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-## Mambo ya kujua
+4. Thibitisha muamala katika MetaMask (saini muamala).  
+5. Fedha zilizopokelewa zitaonekana kwenye WebZjs baada ya uthibitisho.
 
-- Mathibitisho ya faragha yanaweza kuchukua muda mfupi. WebAssembly hufanya ukokotoaji katika kivinjari chako.
-- Kurejesha pochi ni rahisi: sakinisha MetaMask na Snap, kisha uingize maneno yako ya kurejesha pochi yaliyopo.
-- Snap hutumia ZEC za faragha kwa chaguomsingi. Anwani za uwazi si lengo lake kuu.
-- Tumia [zecblock.com](https://zecblock.com) kuthibitisha miamala.
+---
+
+## **6. Thibitisha / Tatua Matatizo**
+
+> Angalia **WebZjs** ili kuona salio lililosasishwa **(MetaMask haijaorodhesha ZEC moja kwa moja)**.  
+> Matatizo yakitokea:
+  ```
+  - Confirm you have the official Snap (Zcash WebZjs Wallet, from the MetaMask Snaps Directory).  
+  - Check correct network settings.  
+  - Ensure correct address format.  
+  - Reconnect via **Connect Snap** if needed.
+  ``` 
+
+> **Dokezo la Usalama:** Sakinisha tu **Pochi ya Zcash WebZjs Snap iliyokaguliwa** kutoka kwenye Saraka ya Snaps ya MetaMask; kagua ruhusa kabla ya kuidhinisha.
+
+---
+
+## **7. Kagua Vipengele vya Anwani**
+
+1. Nenda kwenye sehemu ya **Pokea**—Anwani yako ya Pamoja itaonyeshwa kwa chaguomsingi.  
+2. Nakili Anwani ya Pamoja kisha tembelea [Zcash Kichunguzi cha Blockchain](https://mainnet.zcashexplorer.app/).  
+3. Bandika Anwani yako ya Pamoja kwenye sehemu ya kutafutia.  
+4. Sasa utaona vipengele vyote vya Anwani ya Pamoja, ambavyo ni pamoja na:
+``` 
+   Orchard Address  
+   Sapling Address  
+   Transparent Address
+``` 
+
+![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+
+
+
+---
+
+## **Maelezo ya Ziada**
+
+> Tumia [**toleo la hivi punde la MetaMask**](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en)—toleo la umma linaunga mkono Snaps.  
+> Mathibitisho ya faragha yanaweza kuchukua muda; WebAssembly hufanya hesabu ndani ya kivinjari.  
+> Kurejesha ni rahisi: Sakinisha MetaMask na Snap, kisha uingize maneno yako ya awali ya kurejesha pochi.  
+> Snap hutumia **ZEC za faragha** kwa chaguomsingi; anwani za uwazi **si lengo kuu**.  
+> Tumia [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app) kuthibitisha miamala.

@@ -1,110 +1,169 @@
-# MetaMask Zcash Snap: посібник з інтеграції
+<a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Metamask_Snap.md" target="_blank">
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Редагувати сторінку"/>
+</a>
 
-Використовуйте приватні, захищені ZEC безпосередньо в MetaMask. Zcash Snap, створений ChainSafe, перевірений Hacken і розміщений в офіційному каталозі Snaps MetaMask, додає до вашого наявного гаманця облікові записи Zcash. Окреме програмне забезпечення Zcash не потрібне.
+# MetaMask Zcash Snap Посібник з інтеграції
 
-<div>
-<iframe src="https://www.youtube.com/embed/UJh9Ilkohdw" title="Як користуватися ZEC у MetaMask"></iframe>
+> Зберігайте й надсилайте захищені ZEC із розширення браузера MetaMask, використовуючи ChainSafe Zcash Snap і вебгаманець WebZjs.
+
+## Коротко
+
+* ChainSafe Zcash Snap додає захищені ZEC до MetaMask на комп’ютері (Chrome, Edge, Firefox). Окреме програмне забезпечення Zcash не потрібне.
+* Ваші ключі Zcash походять із фрази відновлення MetaMask. Тепер ця фраза захищає і ваші ETH, і ваші ZEC.
+* Ви керуєте ZEC через гаманець WebZjs на webzjs.red.dev, а не у власному списку активів MetaMask.
+* Ваш обліковий запис отримує уніфіковану адресу, тож відправники надсилають кошти в пул із найвищим рівнем приватності, який вони підтримують.
+* Поповнити гаманець можна через обмін (наприклад, ETH на ZEC) або знявши ZEC з біржі на свою захищену адресу.
+* Відновлення: повторно встановіть MetaMask і Snap, а потім імпортуйте наявну фразу відновлення.
+
+## Основне пояснення
+
+MetaMask Snap — це невелике ізольоване доповнення, яке навчає MetaMask працювати з новим blockchain. Zcash Snap, створений ChainSafe і перевірений Hacken, дає змогу MetaMask виводити ключі Zcash з наявної фрази відновлення та підписувати транзакції Zcash.
+
+MetaMask сам по собі не показує баланс ZEC. Натомість вебгаманець WebZjs підключається до Snap, синхронізується з мережею Zcash через сервер lightwalletd і показує ваші адреси та баланс. Захищені докази обчислюються у вашому браузері за допомогою WebAssembly, тому надсилання може тривати певний час.
+
+Наведені нижче кроки охоплюють встановлення Snap, підключення WebZjs, поповнення гаманця, надсилання й отримання коштів, а також перевірку складових вашої уніфікованої адреси.
+
+## Повний посібник
+
+Щоб переглянути повний огляд із поясненнями та ілюстраціями, подивіться цей [посібник YouTube](https://www.youtube.com/watch?v=UJh9Ilkohdw): 
+
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/UJh9Ilkohdw"
+    title="Як користуватися ZEC на MetaMask"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
 </div>
+     
 
-## Перш ніж почати
+MetaMask тепер підтримує **захищені Zcash (ZEC)** через **ChainSafe-розроблений Zcash Snap**, що дає змогу надсилати, отримувати й керувати приватними ZEC безпосередньо у браузерному гаманці. Цей продукт перевірений Hacken і внесений до **офіційного каталогу MetaMask Snaps**, для роботи йому **не потрібне окреме програмне забезпечення Zcash** — лише MetaMask і Snap.
 
-- **MetaMask на комп’ютері.** Розширення для Chrome, Edge або Firefox з [останньою версією](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en), яка підтримує Snaps.
-- **Резервна seed-фраза для відновлення.** Snap виводить ваші ключі Zcash з облікового запису MetaMask.
-- **Стабільне з’єднання.** Гаманець має синхронізуватися з мережею Zcash.
-- **Кошти.** ETH для обміну на ZEC або ZEC, виведені з біржі.
+---
 
-> **Захистіть seed-фразу для відновлення.** Вона дає контроль і над вашими ETH, і над ZEC.
+## **Передумови**
 
-## 1. Встановіть Zcash Snap
 
-1. Відкрийте каталог Snaps [MetaMask](https://snaps.metamask.io/snap/npm/chainsafe/webzjs-zcash-snap/).
-2. Знайдіть **Zcash Shielded Wallet** (також зазначений як **WebZjs Zcash Snap**), опублікований ChainSafe.
-3. Натисніть **Додати до MetaMask**.
-4. Перегляньте й підтвердьте дозволи: **Керування обліковими записами Zcash** і **Зберігання даних на вашому пристрої**.
+> [**Розширення MetaMask**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) (лише для комп’ютерів) — Chrome, Edge або Firefox.
+> Обліковий запис MetaMask — seed-фразу надійно збережено; Snap виводить із неї ключі Zcash.  
+> Стабільне підключення до Інтернету — для синхронізації з мережею Zcash.  
+> Кошти — ETH для обміну на ZEC або ZEC із біржі.
 
-![Installing the Zcash Snap from the MetaMask Snaps Directory](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
+> **Порада:** Захистіть фразу відновлення MetaMask — вона контролює і ETH, і ZEC.
 
-## 2. Додайте мережу (необов’язково)
+---
 
-Додавати мережу необов’язково. Це надає MetaMask дані мережі та посилання на оглядач блоків. У MetaMask виберіть **Додати мережу** й введіть наведені нижче значення.
+## **1. Встановлення Zcash Snap**
 
-**BNB Smart Chain**
+1. Перейдіть до **каталогу MetaMask Snaps**[](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/).  
+2. Знайдіть [**"Zcash WebZjs Wallet"**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) або [**"WebZjs Zcash Snap"**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/).  
+3. Натисніть **Install/Add to MetaMask**.
+4. Надайте дозволи, наприклад:
+   ```
+      Manage Zcash accounts 
+      Store data on your device
+   ```
 
-| Поле | Значення |
-| --- | --- |
-| Назва | BNB Smart Chain |
-| URL RPC | `https://bsc-dataseed.binance.org` |
-| ID ланцюга | 56 |
-| Символ | BNB |
-| Оглядач блоків | `https://bscscan.com` |
+![Zcash-snap-install](/content-images/Hy5MSG2Oex-42d0c5b346.webp)
 
-![Adding a custom network in MetaMask](/content-images/S1hq7f2Oel-e1ca8b9044.webp)
 
-**Zcash Mainnet**
+---
 
-| Поле | Значення |
-| --- | --- |
-| Назва | Zcash Mainnet |
-| URL RPC | `https://zjs.zec.rocks` |
-| Символ | ZEC |
+## **2. Додавати мережу не потрібно**
 
-`https://zjs.zec.rocks` — це сумісний із WebZjs сервер lightwalletd (gRPC-web), який підтримує zec.rocks (@emersonian). Для тестової мережі використовуйте `https://zjs.zec.rocks/testnet`. Якщо ви самостійно розміщуєте вебгаманець WebZjs, задайте це значення як `LIGHTWALLETD_PROXY`.
+Вам не потрібно додавати мережу Zcash у MetaMask. Форма **Add Network** у MetaMask приймає лише RPC-адреси Ethereum-сумісних мереж (EVM) і перевіряє кожну з них на наявність ідентифікатора ланцюга. У Zcash немає ні того, ні іншого, тому сервер Zcash відхиляється з повідомленням "Could not fetch chain ID. Is your RPC URL correct?". Snap і гаманець WebZjs підключаються до Zcash самостійно.
 
-## 3. Під’єднайте гаманець WebZjs
+Гаманець WebZjs отримує доступ до Zcash через `https://zjs.zec.rocks/mainnet` — сумісний із WebZjs (gRPC-web) сервер lightwalletd, яким керує [zec.rocks](https://zec.rocks) (@emersonian). Для testnet використовуйте `https://zjs.zec.rocks/testnet`. Якщо ви самостійно запускаєте вебгаманець WebZjs, це значення слід задати для `LIGHTWALLETD_PROXY`.
 
-1. Перейдіть на [webzjs.chainsafe.dev](https://webzjs.chainsafe.dev).
-2. Натисніть **Під’єднати MetaMask Snap**.
+---
 
-![WebZjs wallet connection screen](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
+## **3. Підключення до гаманця WebZjs**
 
-3. Підтвердьте під’єднання в MetaMask.
-4. Перегляньте зведення облікового запису, де показано вашу уніфіковану адресу та прозору адресу.
-5. Дочекайтеся завершення синхронізації, перш ніж користуватися гаманцем.
+1. Відвідайте [webzjs.red.dev](https://webzjs.red.dev) — сайт гаманця, зазначений для цього Snap у каталозі MetaMask Snaps. Старий сайт webzjs.chainsafe.dev запитує інший Snap, який MetaMask відмовляється встановлювати ("The snap is not on the allowlist").  
+2. Натисніть **Підключити MetaMask Snap**.  
 
-![Account summary with Unified and Transparent addresses](/content-images/r17c_Mhdel-f4963826d5.webp)
+![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
 
-## 4. Поповніть гаманець
+3. Підтвердьте підключення.  
+4. Перегляньте зведення облікового запису Zcash, зокрема:
+   - Уніфіковані адреси та прозору адресу
 
-- **Обміняйте ETH на ZEC.** Скористайтеся таким сервісом, як LeoDex, і надішліть ZEC на свою захищену адресу.
-- **Виведіть кошти з біржі.** Надішліть придбані ZEC на свою захищену адресу WebZjs.
+![Account-summary-unif....](/content-images/r17c_Mhdel-f4963826d5.webp)
 
-![Swapping ETH for ZEC with LeoDex](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
-> **Зберігайте захист.** Для повної приватності використовуйте захищену адресу.
+5. Дочекайтеся завершення синхронізації.
 
-## 5. Надсилайте й отримуйте ZEC
 
-1. У WebZjs відкрийте **Transfer Balance**.
-2. Введіть **захищену адресу отримувача** та **суму**.
 
-![Transfer Balance screen in WebZjs](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-3. Підтвердьте транзакцію, підписавши її в MetaMask.
+---
 
-Отримані кошти з’являться в WebZjs після підтвердження транзакції.
+## **4. Поповнення гаманця**
 
-## 6. Перевірка та усунення несправностей
+> **Обмін ETH -> ZEC** — скористайтеся такими сервісами, як **LeoDex**, і надішліть кошти на свою захищену адресу.  
+> **Зняття з біржі** — зніміть придбані ZEC на свою захищену адресу WebZjs.  
 
-MetaMask не показує ZEC безпосередньо, тому перевірте **WebZjs**, щоб побачити оновлений баланс. Якщо щось піде не так:
+![LeoDex-SWAP](/content-images/HyLQ0G2ugg-8d82ef24f6.webp)
 
-- Переконайтеся, що встановили офіційний ChainSafe Snap.
-- Перевірте правильність налаштувань мережі.
-- Перевірте правильність формату адреси.
-- За потреби під’єднайтеся знову за допомогою **Під’єднати Snap**.
 
-> **Порада з безпеки.** Встановлюйте лише перевірений ChainSafe Snap і переглядайте його дозволи, перш ніж підтвердити їх.
+> => Для **повної приватності** використовуйте захищені адреси (z).
 
-## 7. Перевірте компоненти адреси
+---
 
-1. Відкрийте розділ **Отримати**. За замовчуванням показано вашу уніфіковану адресу.
-2. Скопіюйте її та вставте в рядок пошуку [ZecBlock](https://zecblock.com).
-3. Оглядач показує кожен компонент уніфікованої адреси: адреси **Orchard**, **Sapling** і **прозору**.
+## **5. Надсилання й отримання ZEC**
 
-![Unified Address components in the block explorer](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+1. У **WebZjs** перейдіть до розділу **Transfer Balance**.  
+2. Введіть:
+```
+   - Shielded recipient address  
+   - Amount
+```
+   ![Transfer-Balance](/content-images/rkvcFfhdex-bd55d079eb.webp)
 
-## Корисно знати
+4. Підтвердьте транзакцію в MetaMask (підпишіть транзакцію).  
+5. Отримані кошти з’являться в WebZjs після підтвердження.
 
-- Обчислення захищених доказів може тривати певний час. WebAssembly виконує обчислення у вашому браузері.
-- Відновлення просте: встановіть MetaMask і Snap, а потім імпортуйте наявну seed-фразу.
-- Snap за замовчуванням використовує захищені ZEC. Прозорі адреси не є його основним призначенням.
-- Використовуйте [zecblock.com](https://zecblock.com), щоб підтверджувати транзакції.
+---
+
+## **6. Перевірка й усунення проблем**
+
+> Перевірте **WebZjs**, щоб побачити оновлені баланси **(MetaMask не вказав ZEC безпосередньо)** .  
+> Якщо виникли проблеми:
+  ```
+  - Confirm you have the official Snap (Zcash WebZjs Wallet, from the MetaMask Snaps Directory).  
+  - Check correct network settings.  
+  - Ensure correct address format.  
+  - Reconnect via **Connect Snap** if needed.
+  ``` 
+
+> **Порада з безпеки:** Встановлюйте лише **перевірений Zcash WebZjs Wallet Snap** із каталогу MetaMask Snaps; перед підтвердженням перегляньте дозволи.
+
+---
+
+## **7. Перевірка складових адреси**
+
+1. Перейдіть до розділу **Отримати** — за замовчуванням відображатиметься ваша уніфікована адреса.  
+2. Скопіюйте уніфіковану адресу та перейдіть до [Zcash Block Explorer](https://mainnet.zcashexplorer.app/).  
+3. Вставте уніфіковану адресу в рядок пошуку.  
+4. Ви побачите всі складові уніфікованої адреси, зокрема:
+``` 
+   Orchard Address  
+   Sapling Address  
+   Transparent Address
+``` 
+
+![Address-components](/content-images/SyPR2f2_gg-3907c5bf58.webp)
+
+
+
+---
+
+## **Додаткові примітки**
+
+> Використовуйте [**найновішу версію MetaMask**](https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn?hl=en) — публічний випуск підтримує Snaps.  
+> Обчислення захищених доказів може тривати певний час; WebAssembly виконує його у браузері.  
+> Відновити гаманець просто: встановіть MetaMask і Snap, а потім імпортуйте наявну seed-фразу.  
+> У Snap за замовчуванням використовуються **захищені ZEC**; прозорі адреси **не є основним призначенням**.  
+> Використовуйте [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app) для підтвердження транзакцій.
