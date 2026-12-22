@@ -43,10 +43,10 @@ You will need to intall 3 things for this to work correctly. I also recommend sc
 ```
 git clone https://github.com/ZcashFoundation/zebra.git
 cd zebra
-cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
+cargo install --git https://github.com/ZcashFoundation/zebra --tag v8.0.1 zebrad
 ```
 
-Use Zebra 7.0.0 or newer: NU7 activated on Mainnet at block 3,543,405, and older `zebrad` versions can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)).
+Use Zebra 8.0.1 or newer: NU8 activated on Mainnet at block 3,685,000 (17 December 2026), and Zebra 7 and older can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)). Zebra 8.0.1 stops itself after block 3,777,123 (about 12 January 2027), so install a newer one before then. If you already run Zebra 7, back up `state/v29` first: Zebra 8 converts the database one way ([upgrade steps](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)).
 
  
 *optional* (create a screen session for zebrad)
@@ -66,6 +66,8 @@ cd zaino
 cargo build --release
 PATH=$PATH:~/Desktop/zaino/target/release/
 ```
+
+Zaino has to support NU8 too. NU8 needs [0.12.0](https://github.com/umbriel-sys/zaino/releases/tag/zainod-0.12.0) (16 December 2026) or newer, from Zaino's new repository at [umbriel-sys/zaino](https://github.com/umbriel-sys/zaino). The newest version in the `zingolabs/zaino` repository cloned above is 0.10.2 (October 2026), from before NU7 and NU8 support was added. The commands here were written for that older version, so follow [Zaino's own instructions](https://github.com/umbriel-sys/zaino/blob/zainod-0.12.0/docs/running.md) for the new one.
 
 
 *optional* (create a screen session for zaino)

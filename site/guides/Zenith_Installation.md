@@ -41,9 +41,9 @@
 
 > sudo apt install libclang-dev
 
-> cargo install --git https://github.com/ZcashFoundation/zebra --tag v7.0.0 zebrad
+> cargo install --git https://github.com/ZcashFoundation/zebra --tag v8.0.1 zebrad
 
-Use Zebra 7.0.0 or newer: NU7 activated on Mainnet at block 3,543,405, and older `zebrad` versions can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0)). The Zenith version below (0.7.2.0-beta) is old: the newest release at the time of writing is 0.13.0.0-beta (June 2026, NU6.2 support). Check [Zenith's releases](https://code.vergara.tech/Vergara_Tech/zenith/releases) for one that supports NU7 before using it on Mainnet.
+Use Zebra 8.0.1 or newer: NU8 activated on Mainnet at block 3,685,000 (17 December 2026), and Zebra 7 and older can't follow the chain past that height ([release notes](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)). Zebra 8.0.1 stops itself after block 3,777,123 (about 12 January 2027), so install a newer one before then. If you already run Zebra 7, back up `state/v29` first: Zebra 8 converts the database one way ([upgrade steps](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.0)). The Zenith version below (0.7.2.0-beta) is old: the newest release at the time of writing is 0.13.0.0-beta (June 2026, NU6.2 support). Check [Zenith's releases](https://code.vergara.tech/Vergara_Tech/zenith/releases) for one that supports NU8 before using it on Mainnet.
 
 > zebrad generate -o ~/.config/zebrad.toml
 
