@@ -20,7 +20,7 @@ Use **Node.js 22.23.4+, 24.22.1+ or 26.12.1+**, the first versions on each line 
 npm install @zcashlabs/zcash.js
 ```
 
-**Mainnet wallets need 2.0.1 or newer.** NU8 activated at block 3,685,000 on 17 December 2026. Older versions don't know this on Mainnet, and nodes refuse the transactions they build. A wallet created with a version before 0.1.4 does not open in 2.0.1 (`NETWORK_MISMATCH`); restore it from its mnemonic. Later wallets are updated on first open and older versions can't read them afterwards, so back up the wallet directory first. See the [changelog](https://github.com/zcashlabs/zcashjs/blob/main/CHANGELOG.md).
+**Mainnet wallets need 2.0.1 or newer.** NU8 activated at block 3,685,000 on 17 December 2026. Older versions don't know this on Mainnet, and nodes refuse the transactions they build. A wallet created with 0.1.3 or older does not open in 2.0.1 (`NETWORK_MISMATCH`); restore it from its mnemonic. Later wallets are updated on first open and older versions can't read them afterwards, so back up the wallet directory first. See the [changelog](https://github.com/zcashlabs/zcashjs/blob/main/CHANGELOG.md).
 
 - Prefer TypeScript with ESM (`"type": "module"` in `package.json`).
 - Browser applications work through a modern ESM bundler. The bundler will emit lazy WASM and worker files — these must be deployed with your application.
