@@ -127,14 +127,14 @@ cargo run --release --features crawler --bin crawler -- --help
 
 This will compile the program and ensure everything is working properly.
 
-To run the Crawler, it is required to add a '--seed-addrs' flag to the start command, containing at least one reachable Zcash node or DNS seeder. Use the Mainnet DNS seeders `mainnet.seeder.zfnd.org` and `dnsseed.z.cash`: they return a fresh list of live nodes every time, while a fixed node IP address stops working once that node goes offline. The crawler should be allowed to run for a reasonable amount of time to get an accurate result.
+To run the Crawler, it is required to add a '--seed-addrs' flag to the start command, containing at least one reachable Zcash node or DNS seeder. Use the Mainnet DNS seeders `mainnet.seeder.zfnd.org` and `seeder.zec.rocks`: they return a fresh list of live nodes every time, while a fixed node IP address stops working once that node goes offline. The crawler should be allowed to run for a reasonable amount of time to get an accurate result.
 
 To get information from the Crawler while its running, it is required to add the '--rpc-addr' flag to the start command. This isn't required to only run the crawler itself but will otherwise require stopping the crawler (ctrl+c or SIGKILL) to display any information at all.
 
 
 >  Run the command
 ```bash
-cargo run --release --features crawler --bin crawler -- --seed-addrs mainnet.seeder.zfnd.org dnsseed.z.cash --rpc-addr 127.0.0.1:54321
+cargo run --release --features crawler --bin crawler -- --seed-addrs mainnet.seeder.zfnd.org seeder.zec.rocks --rpc-addr 127.0.0.1:54321
 ```
 
 The crawler will begin communicating with the network (default every 20 secs) and gathering network data. 
@@ -246,7 +246,7 @@ The following command will start and also automatically stop the crawler after 5
 
 >  Run the command
 ```bash
-timeout --signal=2 50m cargo run --release --features crawler --bin crawler -- --seed-addrs mainnet.seeder.zfnd.org dnsseed.z.cash --rpc-addr 127.0.0.1:54321
+timeout --signal=2 50m cargo run --release --features crawler --bin crawler -- --seed-addrs mainnet.seeder.zfnd.org seeder.zec.rocks --rpc-addr 127.0.0.1:54321
 ```
 
 ----------------
