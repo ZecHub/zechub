@@ -43,6 +43,8 @@ Each nullifier is 32 bytes on chain. In an Orchard-protocol Action it is the `nf
 
 All three protocols feed a note-specific value called **ρ** (rho) and a secret key into a pseudorandom function. They differ in which key, which function, and where ρ comes from.
 
+Sprout is here as history. [NU7](../zcash-tech/nu7) made version 4 transactions invalid on 6 November 2026 ([ZIP 2003](https://zips.z.cash/zip-2003)), and Sprout notes can only be spent with version 4 transactions, so no new Sprout nullifiers can appear.
+
 | | Sprout | Sapling | Orchard protocol (Orchard and Ironwood pools) |
 |---|---|---|---|
 | Key used | Spending key `a_sk` | Nullifier deriving key `nk` | Nullifier deriving key `nk` |
