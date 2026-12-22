@@ -55,7 +55,9 @@ for (const value of [undefined, "1", "2"]) {
       assert.equal(report.totals.broken, 1);
       assert.equal(report.findings[0].url, "https://broken.zechub.dev/missing");
       assert.equal(report.findings[0].status, 404);
-      assert.equal(readFileSync(join(run.dir, "requests.log"), "utf8").split("\n").filter(u => u === "https://broken.zechub.dev/missing").length, 1);
+      // The checker probes HEAD first and, since the 404-confirm change, re-probes
+      // with GET before classifying a 404 as final. Each attempt logs the URL once.
+      assert.equal(readFileSync(join(run.dir, "requests.log"), "utf8").split("\n").filter(u => u === "https://broken.zechub.dev/missing").length, 2);
     } finally { run.cleanup(); }
   });
 }
