@@ -162,7 +162,7 @@ zallet -d /mnt/zcash-data/zallet start
 zallet -d /mnt/zcash-data/zallet migrate-zcashd-wallet --zcashd-datadir /path/to/old/zcashd/datadir \
   --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
-Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. A source build from Step 5 uses the copy in `~/zallet-build`, so you don't need zcashd installed. If Zallet says `db_dump` was not found, build it again with the Step 5 command, or point `--zcashd-install-dir` at a zcashd install that has it. If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
+Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. A source build from Step 5 uses the copy in `~/zallet-build`, so you don't need zcashd installed. If Zallet says `db_dump` was not found, run the Step 5 `zallet-zebra` command again with `--force` added, or point `--zcashd-install-dir` at a zcashd install that has it. If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
 
 ## Step 10: Verify everything works
 ```bash
