@@ -18,11 +18,13 @@ ZecHub ödül programı bu çalışma için ücretli yoldur: [ZEC Bounties](http
 
 - [Zebra Kitabı](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash Ağ Belgeleri](https://akash.network/docs/)
 
 - [Zebrad üzerinde Akash Ağı kurulumu](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash Ödeme Talepleri Açıklaması (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment İstekler Açıklanıyor (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 Spesifikasyonu](https://zips.z.cash/zip-0321)
 

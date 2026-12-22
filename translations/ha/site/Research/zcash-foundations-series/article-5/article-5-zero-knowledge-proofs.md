@@ -9,7 +9,7 @@
 > **Masu karatu:** Sababbin masu koyo. Za mu yi amfani da dukkan makalolin da suka gabata (filayen ƙarewa, masu lankwasawa, commitment, Merkle bishiyoyi), amma za mu sake tuna kowace fahimta a lokacin da muke buƙatarta.
 > **Abin da za ku koya:** Fahimta mai sauƙi kuma daidai game da ma’anar proof na sifili-sani, tabbaci uku da yake bayarwa, yadda ake tabbatar da kowace irin magana, da abin da ke ba da ƙarfi ga Zcash's Sapling da Orchard.
 
-Wannan ita ce makalar da dukkan jerin makalolin suka dosa. Tun daga [Makala ta 0](article-0-shielded-transaction.md), muna ta cewa ana tantance biyan kudi “a bayan labule,” ana tabbatar da ingancinsa ba tare da bayyana komai ba. Proof na sifili-sani shi ne wannan labulen. Shi ne abin da a ƙarshe ke warware saɓanin da muka fara da shi: *Ta yaya jama’a za su tabbatar da mu'amalar kudi da ba a yarda su gani ba?*
+Wannan ita ce makalar da dukkan jerin makalolin suka dosa. Tun daga [Makala ta 0](../article-0/article-0-shielded-transaction), muna ta cewa ana tantance biyan kudi “a bayan labule,” ana tabbatar da ingancinsa ba tare da bayyana komai ba. Proof na sifili-sani shi ne wannan labulen. Shi ne abin da a ƙarshe ke warware saɓanin da muka fara da shi: *Ta yaya jama’a za su tabbatar da mu'amalar kudi da ba a yarda su gani ba?*
 
 ---
 

@@ -5,11 +5,11 @@
 
 ### Una strada a senso unico costruita con punti su una curva
 
-> **Serie:** *Zcash dai Primi Principi* . **Articolo 2 . Curve Ellittiche**
-> **Pubblico:** principianti. Presupponiamo solo l'[Articolo 1 (campi finiti)](article-1-finite-fields.md): aritmetica che si avvolge mod un primo. Nessun altro prerequisito necessario.
-> **Cosa porterai con te:** un'immagine intuitiva e corretta delle curve ellittiche, la "trapdoor" che le rende utili ed esattamente come Zcash le trasforma in chiavi e impegni.
+> **Serie:** *Zcash dai primi principi* . **Articolo 2 . Curve ellittiche**
+> **Pubblico:** principianti. Presupponiamo solo [Articolo 1 (campi finiti)](../article-1/article-1-finite-fields): aritmetica che si avvolge mod un primo. Nessun altro prerequisito necessario.
+> **Cosa porterai con te:** un'immagine intuitiva e corretta delle curve ellittiche, la "trapdoor" che le rende utili ed esattamente come Zcash le trasforma in chiavi e commitment.
 
-L'[Articolo 1](article-1-finite-fields.md) ci ha dato un terreno di gioco perfetto per l'aritmetica: il campo finito. Ma un campo di per sé è solo numeri. Per costruire le chiavi e le "buste sigillate" dell'[Articolo 0](article-0-shielded-transaction.md), Zcash ha bisogno di un oggetto con un tipo speciale di difficoltà unidirezionale: facile da calcolare in avanti, praticamente impossibile da invertire. Quell'oggetto è una **curva ellittica**. Questo articolo la costruisce da zero, l'intuizione prima dell'algebra.
+[Articolo 1](../article-1/article-1-finite-fields) ci ha dato un terreno di gioco perfetto per l'aritmetica: il campo finito. Ma un campo di per sé è solo numeri. Per costruire le chiavi e le "buste sigillate" dell'[Articolo 0](../article-0/article-0-shielded-transaction), Zcash ha bisogno di un oggetto con un tipo speciale di difficoltà unidirezionale: facile da calcolare in avanti, praticamente impossibile da invertire. Quell'oggetto è una **curva ellittica**. Questo articolo la costruisce da zero, partendo dall'intuizione prima dell'algebra.
 
 ---
 
@@ -224,6 +224,6 @@ Usando la tabella verificata nella Sezione 3, quanto fa `9G + 10G` sulla nostra 
 
 ### Cosa viene dopo
 
-**Articolo 3 . Hashing e impegni:** apriremo per bene la "magica busta sigillata". Hai ora visto un modo per costruire un impegno a partire dai punti della curva; in seguito ci chiederemo cosa significhino davvero occultare e vincolare, incontreremo le funzioni hash e collegheremo entrambe agli impegni delle note che ancorano ogni pagamento Zcash.
+**Articolo 3 . Hashing e commitment:** apriremo per bene la "magica busta sigillata". Hai ora visto un modo per costruire un commitment a partire dai punti della curva; ora ci chiederemo cosa significhino davvero nascondere e vincolare, incontreremo le funzioni hash e collegheremo entrambe ai commitment delle note che ancorano ogni Zcash payment.
 
 *Parte della serie* Zcash dai Primi Principi *per [ZecHub](https://zechub.org). Concesso in licenza CC BY-SA 4.0.*

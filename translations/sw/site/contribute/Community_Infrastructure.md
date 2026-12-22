@@ -18,11 +18,13 @@ Mpango wa zawadi wa ZecHub ndiyo njia inayolipwa kwa kazi hii: [ZEC Bounties](ht
 
 - [Kitabu cha Zebra](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Nyaraka za Akash Network](https://akash.network/docs/)
 
 - [Kusanidi Zebrad kwenye Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Maombi ya malipo ya Zcash yamefafanuliwa (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Maelezo kuhusu Maombi (video)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 Uainishaji](https://zips.z.cash/zip-0321)
 

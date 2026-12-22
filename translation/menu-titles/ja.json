@@ -36,7 +36,7 @@
   "Research/zcash-foundations-series/article-3/article-3-hashing-commitments.md": "ハッシュ化とCorrected from コミットメント per reviewer request.: 魔法の封印された封筒",
   "Research/zcash-foundations-series/article-4/article-4-merkle-trees.md": "マークルツリー：ブロックチェーンがすべてのノートを記憶する仕組み",
   "Research/zcash-foundations-series/article-5/article-5-zero-knowledge-proofs.md": "ゼロ知識プルーフ（Zero-Knowledge Proofs）：理由を明かさずに正しいことを証明する",
-  "Research/zcash-foundations-series/article-6/article-6-shielded-protocol.md": "エンドツーエンドのシールドされたプロトコル",
+  "Research/zcash-foundations-series/article-6/article-6-shielded-protocol.md": "シールドプロトコルの全体像",
   "Start_Here/Developer_Resources.md": "Corrected from 開発者 per reviewer request.向けリソース",
   "Start_Here/Development_Fund.md": "Zcash 開発基金",
   "Start_Here/Fungibility_Explained_Simply.md": "代替可能性（Fungibility）をやさしく解説",

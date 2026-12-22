@@ -9,7 +9,7 @@
 > **Masu karatu:** sababbin masu koyo. Muna ɗauka kun san lissafin makaranta na yau da kullum kawai (ƙari, ninkawa, rabawa). Ba a buƙatar kun san ɓoyayyen rubutu ko babban lissafi a baya ba.
 > **Abin da za ku koya:** fahimta mai sauƙi kuma daidai game da filayen ƙarshe, dalilin da ya sa masana ɓoyayyen rubutu ke amfani da su, da kuma inda suke bayyana a cikin Zcash.
 
-A cikin [Maqala ta 0](article-0-shielded-transaction.md) mun haɗu da abubuwa biyar: Kimar kudi ta sirri, commitment, bishiyar commitment ta Kimar kudi ta sirri, alamar hana sake kudi, da proof na zero-knowledge. Mun bar wata tambaya a buɗe: *Daga ina makullai da girke-girken sirri suke fitowa?* Daga lambobi suke fitowa. Amma ba lambobin yau da kullum da kuka saba da su ba. Suna fitowa ne daga wani tsarin lambobi na musamman, wanda yake cikakke a kansa, mai suna **filin ƙarshe** (finite field), kuma kusan dukkan sassan ɓoyayyen rubutu na Zcash an gina su a kansa.
+A cikin [Maqala ta 0](../article-0/article-0-shielded-transaction) mun haɗu da abubuwa biyar: Kimar kudi ta sirri, commitment, bishiyar commitment ta Kimar kudi ta sirri, alamar hana sake kudi, da proof na zero-knowledge. Mun bar wata tambaya a buɗe: *Daga ina makullai da girke-girken sirri suke fitowa?* Daga lambobi suke fitowa. Amma ba lambobin yau da kullum da kuka saba da su ba. Suna fitowa ne daga wani tsarin lambobi na musamman, wanda yake cikakke a kansa, mai suna **filin ƙarshe** (finite field), kuma kusan dukkan sassan ɓoyayyen rubutu na Zcash an gina su a kansa.
 
 Wannan maqala za ta bayyana wannan ra'ayi a hankali. Kamar yadda aka yi alkawari, fahimta da farko. Ba za mu yi amfani da dabaru ba sai sun zama masu amfani.
 

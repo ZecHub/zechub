@@ -9,7 +9,7 @@
 > **Walengwa:** wanaoanza. Tunachukulia kuwa unajua tu hesabu za kawaida za shuleni (kujumlisha, kuzidisha, kugawanya). Hakuna ujuzi wa awali wa kriptografia au hisabati ya juu unaohitajika.
 > **Utachobaki nacho:** uelewa wa kiintuitivu na sahihi wa sehemu zenye kikomo, kwa nini wanakriptografia huzitumia, na mahali zinapoonekana ndani ya Zcash.
 
-Katika [Makala ya 0](article-0-shielded-transaction.md) tulikutana na wahusika watano: dokezo [note], commitment, mti wa commitment wa dokezo, nullifier, na thibitisho la maarifa sifuri [zero-knowledge proof]. Tuliacha swali lisilojibiwa: *funguo zote na mbinu za siri hutoka wapi hasa?* Hutoka kwenye namba. Lakini si namba za kawaida ulizokulia nazo. Hutoka kwenye mfumo maalumu wa namba unaojitosheleza unaoitwa **uga wenye kikomo [finite field]**, na karibu kila sehemu ya kriptografia katika Zcash imejengwa juu yake.
+Katika [Makala ya 0](../article-0/article-0-shielded-transaction) tulikutana na wahusika watano: dokezo [note], commitment, mti wa commitment wa dokezo, nullifier, na thibitisho la maarifa sifuri [zero-knowledge proof]. Tuliacha swali lisilojibiwa: *funguo zote na mbinu za siri hutoka wapi hasa?* Hutoka kwenye namba. Lakini si namba za kawaida ulizokulia nazo. Hutoka kwenye mfumo maalumu wa namba unaojitosheleza unaoitwa **uga wenye kikomo [finite field]**, na karibu kila sehemu ya kriptografia katika Zcash imejengwa juu yake.
 
 Makala hii inajenga wazo hilo polepole. Kama tulivyoahidi, kiintuisheni kwanza. Hakuna fomula hadi zitakapokuwa na manufaa.
 

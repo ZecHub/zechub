@@ -17,10 +17,11 @@ Atọ́nà yìí yóò tọ̀ ọ lọ nípasẹ̀ ìyípadà láti **zcashd** s
 
 ** Kí ni èyí túmọ̀ sí**
 
-- zcashd dé ìparí àtìlẹ́yìn rẹ̀ ní 18 July 2026. Kò tún lè ṣe ìṣọ̀kan sí òpin ẹ̀ka mọ, kò sì le fi ránṣẹ́ tàbí gba owó. Èyí ti parí, a kò gbèrò láti ṣe é.
-- zcashd's two jobs are now split: **zebrad** is the full node, and **Zallet** is the wallet.
-- Zallet wà ní **beta**. Breaking àwọn àtúnṣe le ṣẹlẹ laarin awọn idasilẹ, ati diẹ ninu awọn zcashd JSON-RPC ọna ti wa ni ko ṣe sibẹsibẹ. Ṣayẹwo awọn [matrix ipo ọna ṣiṣe](https://zcash.github.io/zallet/) kó o tó di ẹni tí ò ń retí pé kí ẹnì kan pè é.
-- Ti o ba tun ni awọn owo **Sprout**, ka ikilọ ninu igbesẹ 6 akọkọ. Zallet ko ṣe atilẹyin fun iṣupọ Sprout, ati ọna ti a lo nigbagbogbo lati gbe awọn owo wọnyẹn nilo zcashd ṣiṣe.
+- zcashd dé ìdádúró ìparí àtìlẹ́yìn rẹ̀ ní 18 July 2026. Kò ní tún ṣe ìṣọ̀kan sí ibi tí chain parí mọ́, kò sì lè fi owó ránṣẹ́ tàbí gba owó. Èyí ti parí; kì í ṣe ohun tí a ṣì ń gbèrò láti ṣe.
+- Àwọn iṣẹ́ méjì zcashd ti yapa báyìí: **zebrad** ni Nódù Kíkún, **Zallet** sì ni Àpò Owó.
+- Tí àwọn ètò rẹ bá gbẹ́kẹ̀ lé ojú-ọ̀nà RPC ti zcashd, àṣàyàn mìíràn ni [Zakura](/zcash-tech/zakura-node), Nódù Kíkún tí a yọ láti inú Zebra. Ọ̀nà ìbáramu [zcashd](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md) rẹ̀ tún ń ṣe ojú-ọ̀nà RPC àtijọ́ ti zcashd, kí Àpò Owó àti àwọn ìsopọ̀ tó ti wà tẹ́lẹ̀ lè máa ṣiṣẹ́.
+- Zallet wà ní **beta**. Àwọn àyípadà tó lè ba ìbáramu jẹ́ lè ṣẹlẹ̀ láàárín àwọn ìtújáde, àwọn ọ̀nà JSON-RPC kan ti zcashd kò tíì ṣe é síbẹ̀. Ṣàyẹ̀wò [àkójọ ipò àwọn ọ̀nà](https://zcash.github.io/zallet/) kí o tó gbẹ́kẹ̀ lé ìpè pàtó kan.
+- Tí o bá ṣì ní owó **Sprout**, kọ́kọ́ ka ìkìlọ̀ tó wà ní ìgbésẹ̀ 6. Zallet kò ṣe àtìlẹ́yìn fún Púùlù Sprout, ọ̀nà tí a sábà máa ń gbà gbé owó yẹn sì nílò zcashd tó ń ṣiṣẹ́.
 
 ** Kí Nìdí Tó Fi Yẹ Ká Ṣí Lọ sí Ọ̀pọ̀ Ètò Ìlú - Kò Ní Jẹ́ Kéèyàn Máa Kùnà Rẹ̀**
 

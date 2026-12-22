@@ -94,7 +94,7 @@ ___
 
 - Weebụsaịtị: [Gemini](https://gemini.com)
 - Nchịkọta abụọ: ALL/ZEC
-- Ihe ọ na-akwado: Oha | nkwụnye ego nke e chebere echebe n’Adreesị akpa ego jikọtara ọnụ nke Gemini nyere (kemgbe ọnwa Nọvemba 2026) | iwepụ ego nke e chebere echebe na nke jikọtara ọnụ
+- Ihe ọ na-akwado: Oha | nkwụnye ego nke e chebere echebe n’Adreesị jikọtara ọnụ nke Gemini nyere (kemgbe ọnwa Nọvemba 2026) | iwepụ ego nke e chebere echebe na nke jikọtara ọnụ
 - Oge nkwụnye ego: Nkeji 10
 - Ironwood: A na-akwado ya maka nkwụnye ego na iwepụ ego nke e chebere echebe
 

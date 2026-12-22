@@ -5,11 +5,11 @@
 
 ### Fífi àràádọ́ta ọ̀kẹ́ àwọn àdéhùn ṣe àkópọ̀ nínú àmì ìka kékeré kan
 
-> **Series:** *Zcash from First Principles* . **Article 4 . Merkle Trees** (Àdàkọ:Ojúewé ojúewé)
-> A tẹ̀lé [Àpilẹ̀kọ 3 (ìfipamọ́ àti àwọn àdéhùn) ](article-3-hashing-commitments.md)Tó o bá mọ ohun tí àmì ìka àti àdéhùn jẹ́, o ti ṣe tán.
-> **What you'll leave with:** an intuitive, correct picture of Merkle trees, how to prove membership without revealing which item you mean, and exactly how this becomes Zcash's note commitment tree.
+> **Àwọn Àpilẹ̀kọ:** *Zcash láti Ìbẹ̀rẹ̀* . **Àpilẹ̀kọ 4 . Merkle Trees**
+> **Àwọn olùgbọ́:** àwọn tuntun. A tẹ̀ lé [Àpilẹ̀kọ 3 (fífọ́jú àti àwọn commitment)](../article-3/article-3-hashing-commitments). Tó o bá mọ ohun tí àmì ìka àti commitment jẹ́, o ti múra tán.
+> **Ohun tí o máa mọ lẹ́yìn rẹ̀:** àwòrán tó rọrùn láti lóye, tó sì péye nípa Merkle trees, bí a ṣe lè fi hàn pé ohun kan wà nínú wọn láìṣí ohun tí o ní lọ́kàn payá, àti bí èyí ṣe di igi commitment Ẹyọ-owó ti Zcash.
 
-[Àpilẹ̀kọ 0](article-0-shielded-transaction.md) described a "public board" that holds every note ever created and only ever grows. By now you can guess what's pinned to it: **commitments** (Article 3), the sealed envelopes. But a real board would hold *hundreds of millions* of them. How does the network store that, verify it, and let you prove your envelope is on the board without pointing to it? The answer is one of the most elegant structures in computer science: the **Merkle tree.**
+[](../article-0/article-0-shielded-transaction) ṣe àpèjúwe “pátákó gbogbogbòò” kan tó ń gba gbogbo Ẹyọ-owó tí a ti ṣẹ̀dá rí, tó sì ń fẹ̀ sí i nígbà gbogbo. Ní báyìí, o lè mọ ohun tó wà lórí rẹ̀: **commitment** (Àpilẹ̀kọ 3), àwọn àpò ìwé tí a fi èdìdì dì. Ṣùgbọ́n pátákó gidi kan lè gba *ọgọ́rùn-ún mílíọ̀nù* wọn. Báwo ni Nẹ́tíwọ́ọ̀kì ṣe ń tọ́jú wọn, ṣàyẹ̀wò wọn, kí ó sì jẹ́ kí o fi hàn pé àpò ìwé rẹ wà lórí pátákó náà láì tọ́ka sí i? Ìdáhùn náà jẹ́ ọ̀kan lára àwọn ètò tó lẹ́wà jù lọ nínú ìmọ̀ sáyẹ́ǹsì kọ̀ǹpútà: igi **Merkle**.
 
 ---
 
@@ -29,10 +29,10 @@ A Merkle tree solves both at once. It compresses the entire list into a single f
 
 Fojú inú wo ìdíje kan tí wọ́n ti ń fi ẹ̀kúnrẹ́rẹ́ bọ́ àwọn òṣèré, àmọ́ dípò kí àwọn òṣìṣẹ́ náà máa lọ síwájú, ńṣe ni wọ́n máa ń da àwọn àmì ìka wọn pọ̀.
 
-- Ní ìsàlẹ̀, ìdìpọ̀ ìsọfúnni kọ̀ọ̀kan ní àwòkọ ìka tirẹ̀ (hash rẹ̀ láti Àpilẹ̀kọ 3).
-- Pa wọn pọ̀. Ẹ̀rí ìka méjì ti tọkọtaya kọ̀ọ̀kan ni wọ́n so pọ̀ *pa pọ̀* sínú ẹ̀rí-ẹ̀rí òbí kan.
-- Ẹ so àwọn òbí náà pọ̀, kẹ́ ẹ sì fi àwọn méjèèjì pa pọ̀, àti bẹ́ẹ̀ lọ.
-- Ẹ máa báa lọ títí tí ẹ̀rọ kan ṣoṣo yóò fi dé orí òkè.
+- Ní ìsàlẹ̀, ẹyọ ìsọfúnni kọ̀ọ̀kan ní àwòkọ ìka tirẹ̀ (hash rẹ̀ láti Àpilẹ̀kọ 3). Àwọn wọ̀nyí ni **àwọn ewé.**
+- So wọn pọ̀ ní méjìméjì. A máa hash àwòkọ ìka méjèèjì ti tọkọtaya kọ̀ọ̀kan *papọ̀* láti sọ wọ́n di àwòkọ ìka òbí kan.
+- So àwọn òbí náà pọ̀ ní méjìméjì, kí o hash tọkọtaya kọ̀ọ̀kan papọ̀, àti bẹ́ẹ̀ lọ.
+- Máa bá a lọ títí tí **àwòkọ ìka kan ṣoṣo** yóò fi wà ní orí òkè. Aṣiwájú yẹn ni gbòngbò Merkle.
 
 ![ì í ì °ë¦¬í ë ¤](/content-images/image-20-f5d57e425a.webp)
 

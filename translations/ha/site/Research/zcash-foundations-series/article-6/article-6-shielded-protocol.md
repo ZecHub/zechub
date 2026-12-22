@@ -9,7 +9,7 @@
 > **Masu karatu:** sababbin masu koyo da suka karanta Maƙaloli 0 zuwa 5. A nan ne komai ya haɗu.
 > **Abin da za ku fahimta:** cikakken ingantaccen tsarin fahimtar mu'amalar kudi ta Zcash Mai kariya ta sirri, inda kowane ra’ayi daga jerin yake a inda ya dace, kuma aka warware dukkan tambayoyin da aka buɗe a Maƙala ta 0.
 
-Mun fara ne a [Maƙala ta 0](article-0-shielded-transaction.md) da wani saɓani da labarin ambulan da aka rufe a kan allo na jama'a. Sannan muka shafe maƙaloli biyar muna gina sassan: filayen ƙididdiga masu iyaka, lanƙwasassun ellips, commitments, Merkle bishiyoyi, da proofs na zero-knowledge. Yanzu za mu haɗa su wuri guda mu ga yadda ainihin biyan kuɗi mai sirri ke aiki, tun daga farko har ƙarshe.
+Mun fara ne a [Maƙala ta 0](../article-0/article-0-shielded-transaction) da wani saɓani da labarin ambulan da aka rufe a kan allo na jama'a. Sannan muka shafe maƙaloli biyar muna gina sassan: filayen ƙididdiga masu iyaka, lanƙwasassun ellips, commitment, Merkle bishiyoyi, da proofs na zero-knowledge. Yanzu za mu haɗa su wuri guda mu ga yadda ainihin biyan kudi mai sirri ke aiki, tun daga farko har ƙarshe.
 
 ---
 

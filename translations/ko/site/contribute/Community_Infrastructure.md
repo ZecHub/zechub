@@ -18,11 +18,13 @@ ZecHub 바운티 프로그램은 이 작업에 대한 유급 참여 경로입니
 
 - [Zebra 북](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash 네트워크 문서](https://akash.network/docs/)
 
 - [Zebrad 네트워크에서 Akash 설정하기](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash 결제 요청 설명(동영상)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment 요청 설명 (동영상)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 사양](https://zips.z.cash/zip-0321)
 

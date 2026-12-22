@@ -6,10 +6,10 @@
 ### Njia ya upande mmoja iliyojengwa kwa pointi kwenye mkunjo
 
 > **Mfululizo:** *Zcash kutoka Kanuni za Msingi* . **Makala ya 2 . Mikunjo ya Elliptiki**
-> **Hadhira:** wanaoanza. Tunachukulia tu [Makala ya 1 (sehemu finiti)](article-1-finite-fields.md): hesabu inayozunguka upya mod namba ya kwanza. Hakuna maarifa mengine yanayohitajika.
+> **Hadhira:** wanaoanza. Tunachukulia tu [Makala ya 1 (sehemu finiti)](../article-1/article-1-finite-fields): hesabu inayozunguka upya mod namba ya kwanza. Hakuna maarifa mengine yanayohitajika.
 > **Utaondoka na:** picha angavu na sahihi ya mikunjo ya elliptiki, “mlango wa siri” unaoifanya iwe muhimu, na jinsi hasa Zcash inavyoigeuza kuwa funguo na commitments.
 
-[Makala ya 1](article-1-finite-fields.md) ilitupatia uwanja bora wa hesabu: sehemu finiti. Lakini sehemu yenyewe ni namba tu. Ili kujenga funguo na “bahasha zilizofungwa” kutoka [Makala ya 0](article-0-shielded-transaction.md), Zcash inahitaji kitu chenye aina maalumu ya ugumu wa upande mmoja: rahisi kukokotoa kwenda mbele, lakini kisichowezekana kiutendaji kurudisha nyuma. Kitu hicho ni **mkunjo wa elliptiki [elliptic curve]**. Makala hii inaujenga kuanzia chini, kwa utambuzi kabla ya aljebra.
+[Makala ya 1](../article-1/article-1-finite-fields) ilitupatia uwanja bora wa hesabu: sehemu finiti. Lakini sehemu yenyewe ni namba tu. Ili kujenga funguo na “bahasha zilizofungwa” kutoka [Makala ya 0](../article-0/article-0-shielded-transaction), Zcash inahitaji kitu chenye aina maalumu ya ugumu wa upande mmoja: rahisi kukokotoa kwenda mbele, lakini kisichowezekana kiutendaji kurudisha nyuma. Kitu hicho ni **mkunjo wa elliptiki [elliptic curve]**. Makala hii inaujenga kuanzia chini, kwa utambuzi kabla ya aljebra.
 
 ---
 
@@ -224,6 +224,6 @@ Kwa kutumia jedwali lililothibitishwa katika Sehemu ya 3, `9G + 10G` ni nini kwe
 
 ### Kinachofuata
 
-**Makala ya 3 . Hashing na commitments:** tutafungua vizuri “bahasha ya kichawi iliyofungwa.” Sasa umeona njia moja ya kujenga commitment kutoka pointi za mkunjo; inayofuata tunauliza maana halisi ya kuficha na kufunga, tunakutana na functions za hash, na kuunganisha vyote na commitments za dokezo zinazotia nanga kila malipo ya Zcash.
+**Makala ya 3 . Hashing na commitments:** tutafungua vizuri “bahasha ya kichawi iliyofungwa.” Sasa umeona njia moja ya kujenga commitment kutoka pointi za mkunjo; hatua inayofuata ni kuchunguza maana halisi ya kuficha na kufunga, kujifunza kuhusu functions za hash, na kuunganisha dhana zote mbili na commitments za madokezo zinazotia nanga kila Zcash payment.
 
 *Sehemu ya mfululizo wa* Zcash kutoka Kanuni za Msingi *kwa ajili ya [ZecHub](https://zechub.org). Imepewa leseni ya CC BY-SA 4.0.*

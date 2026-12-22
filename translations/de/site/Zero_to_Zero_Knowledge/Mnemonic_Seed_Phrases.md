@@ -1,105 +1,63 @@
 # Zero to Zero Knowledge: Mnemonische Seed-Phrasen
 
-**Serie:** Zero to Zero Knowledge
+**Reihe:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Mnemonische Seed-Phrasen bilden die Grundlage für einen der wichtigsten Aspekte von Kryptowährungen – **Selbstverwahrung**.  
-Heute lernen wir, wie eine Seed-Phrase erzeugt und in Wallets verwendet wird.
+Eine mnemonische Seed-Phrase, auch Wiederherstellungsphrase genannt, ist eine Wortliste, die das Geheimnis codiert, aus dem eine Wallet alle ihre Schlüssel ableitet. Wer die Phrase besitzt, kontrolliert die Guthaben. Deshalb bildet sie die Grundlage für die eigenständige Verwahrung. Diese Seite erklärt, wie eine Phrase erzeugt wird, wie daraus Schlüssel und Adressen entstehen und wie man sie sicher aufbewahrt.
 
----
+## Was eine Seed-Phrase ist
 
-## Was sind mnemonische Seed-Phrasen?
+Die meisten Wallets folgen dem Standard **BIP-39**. Eine Phrase beginnt mit zufälligen Daten, der sogenannten Entropie. Je mehr Entropie, desto sicherer die Phrase:
 
-Wiederherstellungsphrasen werden durch die **BIP-39**-Spezifikation definiert, den heute gebräuchlichsten Typ von Wiederherstellungsphrase.
+| Entropie | Prüfsumme | Wörter |
+|---|---|---|
+| 128 Bit | 4 Bit | 12 |
+| 256 Bit | 8 Bit | 24 |
 
-Die Erstellung von Wiederherstellungsphrasen beginnt mit der Erzeugung von **Zufälligkeit**. Mehr Entropie bedeutet höhere Sicherheit. **128 Bit** Entropie gelten für die meisten Nutzer als ausreichend.
+BIP-39 definiert auch Zwischenlängen. Viele Zcash Wallets verwenden 24 Wörter. Prüfe in deiner Wallet, welche Länge sie erstellt hat.
 
-![Seed-Phrasen-Konzept](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## Wie eine 12-Wort-Phrase erzeugt wird
 
-Abhängig von der Länge der anfänglichen Entropie ist die Wiederherstellungsphrase **12 bis 24 Wörter** lang.
+1. **Entropie erzeugen.** Die Wallet generiert 128 Bit aus einer sicheren Zufallsquelle.
+2. **Prüfsumme hinzufügen.** Sie hasht die Entropie mit SHA-256 und hängt die ersten 4 Bit des Hashes an. Anhand der Prüfsumme kann eine Wallet beim Wiederherstellen die meisten Tippfehler erkennen.
+3. **In 11-Bit-Gruppen aufteilen.** Die 132 Bit (128 + 4) werden in zwölf Gruppen zu je 11 Bit aufgeteilt.
+4. **Wörtern zuordnen.** Jede Gruppe ist eine Zahl zwischen 0 und 2047, die ein Wort aus der BIP-39-Wortliste mit genau 2.048 Wörtern auswählt. Wortlisten gibt es in mehreren Sprachen.
 
----
+Das Ergebnis ist eine für Menschen lesbare Phrase, die man aufschreiben und später wieder eingeben kann.
 
-## Schritt für Schritt: Wie eine 12-Wörter-Seed-Phrase erzeugt wird
+## Von der Phrase über den Seed zu den Adressen
 
-### 1. Entropie erzeugen
-Wir beginnen mit der Erzeugung von **128 Bit** Entropie.
+1. **Phrase zum Seed.** BIP-39 dehnt die Phrase mithilfe von PBKDF2 (HMAC-SHA512, 2.048 Runden) zu einem 64-Byte-Seed (512 Bit) aus. Optional kann eine Passphrase hinzugefügt werden; eine andere Passphrase erzeugt eine völlig andere Wallet.
+2. **Vom Seed zum Hauptschlüssel.** Für Zcash leitet ZIP 32 mithilfe von BLAKE2b aus dem Seed einen Hauptschlüssel und einen Chaincode ab. Mit dem Chaincode kann die Wallet hierarchisch untergeordnete Schlüssel ableiten.
+3. **Von Schlüsseln zu Adressen.** Aus jedem Ausgabeschlüssel leitet eine Wallet die zugehörigen Viewing Keys und so viele Zahlungsadressen ab, wie sie benötigt.
 
-### 2. Prüfsumme hinzufügen
-Wir hashen die Entropie mit **SHA256**. Die ersten paar Bits dieses Hashes werden zur Prüfsumme.  
-Dadurch erhalten wir einen eindeutigen Fingerabdruck für unsere Entropie.
+Die Schlüsselgenerierung ist deterministisch: Dieselbe Phrase erzeugt immer dieselben Schlüssel in derselben Reihenfolge. Dadurch ist eine Wiederherstellung mit jeder kompatiblen Wallet möglich.
 
-![Diagramm Entropie + Prüfsumme](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Zcash-spezifische Funktionen
 
-### 3. In 11-Bit-Blöcke aufteilen
-Die gesamten 132 Bit (128 Entropie + 4 Prüfsumme) werden in Blöcke von 11 Bit aufgeteilt.
+ZIP 32 definiert die hierarchische Schlüsselableitung für die abgeschirmten Pools von Zcash. Da Schlüssel in einem Baum abgeleitet werden, können **Viewing-** und **Ausgabeberechtigungen** für Teile des Baums getrennt delegiert werden, ohne den Haupt-Seed offenzulegen. Aus einem Ausgabeschlüssel leitet die Wallet Folgendes ab:
 
-### 4. Der Wortliste zuordnen
-Jede 11-Bit-Sequenz wird in eine Dezimalzahl (0-2047) umgewandelt.  
-BIP-39-Wortlisten enthalten genau **2048 Wörter** (Englisch, Spanisch, Chinesisch usw.).
+- einen **vollständigen Viewing Key**, der eingehende und ausgehende Transaktionen einsehen kann,
+- einen **eingehenden Viewing Key**, der nur eingehende Transaktionen einsehen kann,
+- mehrere **Zahlungsadressen** für die Pools Sapling und Orchard.
 
-Diese Zahlen werden verwendet, um das entsprechende Wort in der Wortliste zu finden.
+Wallets leiten außerdem *interne* Adressen für eigene Vorgänge ab, etwa um Wechselgeld zu empfangen oder transparente Guthaben automatisch abzuschirmen. Diese sind von den Adressen getrennt, die du an Absender weitergibst.
 
-![Beispiel für Wortzuordnung](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## Wallet-Geburtsdatum
 
-**Ergebnis:** Wir haben jetzt eine sichere, für Menschen lesbare Wiederherstellungsphrase mit 12 Wörtern!
+Eine Zcash Wallet muss die Blockchain durchsuchen, um deine Notes zu finden. Die **Geburtshöhe** ist der Block, zu dem die Wallet erstellt wurde. Bewahre sie zusammen mit der Phrase auf: Mit dem korrekten Geburtsdatum muss bei der Wiederherstellung nicht die gesamte Chain durchsucht werden. Ein zu spätes Geburtsdatum kann dazu führen, dass Guthaben übersehen werden.
 
----
+## Seed-Phrase sicher aufbewahren
 
-## Von der Wiederherstellungsphrase -> Seed -> Zahlungsadressen
+- **Auf Papier oder Metall notieren** und offline an mehr als einem sicheren Ort aufbewahren.
+- **Niemals weitergeben**, auf einer Website eingeben oder in einer Nachricht verschicken. Kein Wallet-Team und kein Support-Mitarbeiter benötigt sie.
+- **Niemals** als Foto, in einer Notizen-App oder im Cloud-Speicher aufbewahren.
+- **Die Sicherung testen**, indem du sie mit einem kleinen Betrag in einer neuen Wallet wiederherstellst, bevor du dich darauf verlässt.
+- **Die Passphrase separat schützen**, falls du eine verwendest. Geht sie verloren, sind auch die Guthaben verloren.
 
-Mithilfe der Wiederherstellungsphrase kann eine Wallet Schlüssel erzeugen, um Zahlungsadressen und verschiedene Wallet-Konten zu erstellen.
+## Weiterlesen
 
-Die erzeugten Schlüssel sind **deterministisch** – dieselbe Eingabe erzeugt immer dieselbe Ausgabe.
-
-### Seed-Erzeugung
-Der Wallet-Seed wird aus der mnemonischen Phrase mithilfe einer **Key Derivation Function (KDF)** abgeleitet:
-
-- In **Bitcoin**: PBKDF2  
-- In **Zcash**: Blake2b-256/512
-
-Dadurch entsteht ein **64-Byte-(512-Bit)-Seed**.
-
-![Seed zu Master-Schlüsseln](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Master-Schlüssel
-Der Seed wird in zwei 32-Byte-Sequenzen aufgeteilt:
-- **Master Spending Key**
-- **Master Chain Code**
-
-Diese werden in **Hierarchical Deterministic (HD) Wallets** zur Ableitung von Kindschlüsseln verwendet.
-
----
-
-## Zcash-spezifische Funktionen (ZIP-32)
-
-In Zcash können **Anzeigeberechtigung** oder **Ausgabeberechtigung** für Unterbäume unabhängig delegiert werden, ohne den Master-Seed zu kompromittieren.
-
-**ZIP-32** definiert den Standard für die hierarchisch-deterministische Schlüsselerzeugung, angepasst an die Datenschutzfunktionen von Zcash.
-
-Aus einem **Expanded Spending Key** leiten wir ab:
-- Full Viewing Key
-- Incoming Viewing Key
-- Satz von Zahlungsadressen
-
-Verschiedene Ableitungsmechanismen erzeugen externe Adressen, die sich dafür eignen, sie Absendern über abgeschirmte Pools hinweg zu geben (Sapling & Orchard).
-
-![Hierarchie der Zcash-Schlüsselableitung](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash unterstützt außerdem **interne Adressen** für Wallet-Vorgänge wie Auto-Shielding.
-
----
-
-## Ressourcen
-
-- [ZIP-32: Shielded Hierarchical Deterministic Wallets](https://zips.z.cash/zip-0032)  
-- [Zcash-Protokollspezifikation (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Überblick über Shielded-by-default-Wallets](https://zechub.wiki)
-
----
-
-**Original-Thread von ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*Diese Seite wurde aus dem ursprünglichen Zero to Zero Knowledge-Thread für das ZecHub-Wiki zusammengestellt.*
+- [ZIP 32: Abgeschirmte hierarchisch deterministische Wallets](https://zips.z.cash/zip-0032)
+- [Zcash Protokollspezifikation](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39: Mnemonischer Code zur Erzeugung deterministischer Schlüssel](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Guthaben wiederherstellen](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): die gesamte Reihe

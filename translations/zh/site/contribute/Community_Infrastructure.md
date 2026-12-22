@@ -18,11 +18,13 @@ ZecHub 悬赏计划是这项工作的有偿途径：[ZEC Bounties](https://bount
 
 - [Zebra 一书 The Book](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Akash Network 文档 Docs](https://akash.network/docs/)
 
 - [在 Akash Network 上设置 Zebrad](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Zcash 支付 [Payment] 请求说明（视频）](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment请求详解（视频）](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 规范 Specification](https://zips.z.cash/zip-0321)
 

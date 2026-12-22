@@ -19,6 +19,7 @@ Wannan jagora zai bi da ku ta matakan hijira daga **zcashd** zuwa **Zebrad** da 
 
 - zcashd ya kai ƙarshen tallafinsa a ranar 18 ga Yuli, 2026. Ba zai sake daidaitawa da saman chain ba, kuma ba zai iya aikawa ko karɓar kuɗi ba. An gama da shi; ba shiri ba ne na gaba.
 - Ayyukan biyu na zcashd yanzu sun rabu: **zebrad** shi ne full node, kuma **Zallet** ita ce wallet.
+- Idan tsarin ku ya dogara da mashigar RPC ta zcashd, wata mafita ita ce [Zakura](/zcash-tech/zakura-node), wani full node da aka ƙirƙira daga Zebra. Yanayin daidaitawa da [zcashd](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md) yana kwaikwayon tsohuwar mashigar RPC ta zcashd, don haka wallet da haɗe-haɗe na yanzu za su ci gaba da aiki.
 - Zallet yana cikin **beta**. Ana iya samun canje-canjen da ke karya jituwa tsakanin nau'ikan da aka fitar, kuma ba a aiwatar da wasu hanyoyin JSON-RPC na zcashd ba tukuna. Ku duba [jadawalin matsayin hanyoyin aiki](https://zcash.github.io/zallet/) kafin ku dogara da wata takamaiman hanya.
 - Idan har yanzu kuna riƙe da kuɗin **Sprout**, ku fara karanta gargaɗin da ke mataki na 6. Zallet ba ya goyon bayan pool na Sprout, kuma hanyar da aka saba bi don motsa waɗannan kuɗi tana buƙatar zcashd da ke aiki.
 

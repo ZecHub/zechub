@@ -9,7 +9,7 @@
 > **Ame siwo wò ŋlɔ na:** Ame yeyeawo. Míebu be wònya suku me xexlẽme bɔbɔe ko (tsɔkpe, zi, ma). Cryptography alo mathematics si le dzogo wu la ƒe sidzedze aɖeke mele be wòhiã o.
 > **Nu si wòatsɔ adzoe:** Agbanɔ̃ me xexlẽme ƒe gɔmesese si le bɔbɔe eye wòle ete, nu ka ta cryptographerwo zãa wo, kple afi si woɖea eƒe dzesi le Zcash me.
 
-Le [Nyati 0](article-0-shielded-transaction.md) me la, míedo go ame atɔ̃: didienu, adzɔgbeɖeɖe, didienu ƒe adzɔgbeɖeɖe ti, gaɣaɣla ɖeɖe dzesi, kple zero-knowledge ɖaseɖigbalɛ. Míede biabia aɖe ɖi be: *afi ka keywo kple ɣaɣla ƒe mɔnuwo katã tsoe vae?* Xexlẽmewo mee wotso. Ke menye xexlẽme bɔbɔe si wòtsɔ tsi tsoe o. Wotso xexlẽme ƒe ɖoɖo tɔxɛ si le eɖokui me, si woyɔna be **agbanɔ̃ me xexlẽme [finite field]**, eye cryptography ƒe akpa gbogbo le Zcash me wotu ɖe eŋu.
+Le [Nyati 0](../article-0/article-0-shielded-transaction) me la, míedo go ame atɔ̃: didienu, adzɔgbeɖeɖe, didienu ƒe adzɔgbeɖeɖe ti, gaɣaɣla ɖeɖe dzesi, kple zero-knowledge ɖaseɖigbalɛ. Míede biabia aɖe ɖi be: *afi ka keywo kple ɣaɣla ƒe mɔnuwo katã tsoe vae?* Xexlẽmewo mee wotso. Ke menye xexlẽme bɔbɔe si wòtsɔ tsi tsoe o. Wotso xexlẽme ƒe ɖoɖo tɔxɛ si le eɖokui me, si woyɔna be **agbanɔ̃ me xexlẽme [finite field]**, eye cryptography ƒe akpa gbogbo le Zcash me wotu ɖe eŋu.
 
 Nyati sia ana míaɖo eƒe gɔmesese dzidzem. Ale si mído ŋugbe ene la, gɔmesese va gbã. Formula aɖeke manava hafi wòana eɖokui ƒe asixɔxɔ.
 

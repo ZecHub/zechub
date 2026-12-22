@@ -17,10 +17,11 @@ Mwongozo huu unakuongoza katika uhamishaji kutoka **zcashd** hadi **Zebrad** na 
 
 **Maana yake**
 
-- zcashd ilifikia kusitishwa kwa usaidizi wake tarehe 18 Julai 2026. Haitasawazisha tena hadi ncha ya mnyororo [chain], na haiwezi kutuma au kupokea fedha. Hili limekamilika, si jambo lililopangwa.
-- Majukumu mawili ya zcashd sasa yamegawanywa: **zebrad** ndiyo full node, na **Zallet** ndiyo pochi [wallet].
-- Zallet iko katika **beta**. Mabadiliko yanayovunja utangamanifu yanaweza kutokea kati ya matoleo, na baadhi ya mbinu za JSON-RPC za zcashd bado hazijatekelezwa. Angalia matriki ya hali ya mbinu za [method status matrix](https://zcash.github.io/zallet/) kabla ya kutegemea mwito mahususi.
-- Ikiwa bado unashikilia fedha za **Sprout**, soma onyo katika hatua ya 6 kwanza. Zallet haitumii bwawa [pool] la Sprout, na njia ya kawaida ya kuhamisha fedha hizo ilihitaji zcashd iendelee kuendeshwa.
+- zcashd ilifikia kusimama kwa sababu ya mwisho wa usaidizi tarehe 18 Julai 2026. Haitasawazisha tena hadi ncha ya mnyororo, na haiwezi kutuma au kupokea fedha. Hili limetokea tayari, halijapangwa tu.
+- Majukumu mawili ya zcashd sasa yamegawanywa: **zebrad** ndiyo full node, na **Zallet** ndiyo pochi.
+- Ikiwa mifumo yako inategemea kiolesura cha RPC cha zcashd, chaguo jingine ni [Zakura](/zcash-tech/zakura-node), full node iliyotokana na Zebra. Hali yake ya uoanifu ya [zcashd](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md) hurudia kiolesura cha zamani cha RPC cha zcashd, kwa hiyo pochi na miunganisho iliyopo huendelea kufanya kazi.
+- Zallet iko katika **beta**. Mabadiliko yanayovunja utangamanifu yanaweza kutokea kati ya matoleo, na baadhi ya mbinu za JSON-RPC za zcashd bado hazijatekelezwa. Angalia [matriki ya hali ya mbinu](https://zcash.github.io/zallet/) kabla ya kutegemea mwito mahususi.
+- Ikiwa bado unashikilia fedha za **Sprout**, soma onyo katika hatua ya 6 kwanza. Zallet haitumii bwawa la Sprout, na njia ya kawaida ya kuhamisha fedha hizo ilihitaji zcashd iendelee kuendeshwa.
 
 **Kwa Nini Uhamie - Zaidi ya Kuondolewa kwa Usaidizi**
 

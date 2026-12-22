@@ -93,6 +93,7 @@ ___
 - Àwọn ohun tí ó ṣe àtìlẹ́yìn fún: Gbangba | Àwọn ìdókòwò Tí a dáàbò bò sí Àdírẹ́sì Ìṣọ̀kan (Unified Address) tí Gemini gbé jáde (láti oṣù kọkànlá 2026) | Àwọn ìyọkúrò Tí a dáàbò bò àti àwọn ìyọkúrò tó wà ní ìṣọ̀kan
 - Àkókò ìdókòwò: 10 ìṣẹ́jú
 - Ironwood: Ó ń ṣe àtìlẹ́yìn fún àwọn ìdókòwò àti ìyọkúrò Tí a dáàbò bò
+___
 
 ### [HTX](https://www.htx.com)
 

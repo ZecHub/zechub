@@ -1,40 +1,40 @@
-# Zero-Knowledge Proofs: Igosipụta na Ị Ziri Ezi n'Ekweghị Ihe Mere Ya
-##### Nnyocha Mbụ sitere na [Annkkitaaa](https://github.com/Annkkitaaa)
+# Ihe akaebe Zero-Knowledge: Igosipụta na I kwuru eziokwu n’Ekpugheghị Ihe Mere O Ji Dị
+##### Nnyocha mbụ sitere na [Annkkitaaa](https://github.com/Annkkitaaa)
 
 ![alt text](/content-images/image-23-71534bece9.webp)
 
-### Ákwà mgbochi nke na-eme ka ụwa nyochaa ihe ọ na-enweghị ike ịhụ
+### Ákwà mgbochi na-eme ka ụwa nyochaa ihe ọ na-agaghị ahụ anya
 
-> **Usoro:** *Zcash sitere na Ụkpụrụ Mbụ* . **Edemede 5 . Zero-Knowledge Proofs**
-> **Ndị e lekwasịrị anya:** ndị ọhụrụ. Anyị na-adabere n'edemede ọ bụla gara aga (finite fields, curves, commitments, Merkle trees), ma a na-echetara echiche ọ bụla mgbe anyị chọrọ ya.
-> **Ihe ị ga-enweta:** nghọta doro anya, ziri ezi banyere ihe zero-knowledge proof bụ, nkwa atọ ọ na-enye, otu e si egosi nkwupụta dị iche iche, na ihe na-enye Zcash's Sapling na Orchard ike.
+> **Usoro:** *Zcash sitere n’Ụkpụrụ Mbụ* . **Isiokwu 5 . Ihe akaebe Zero-Knowledge**
+> **Ndị a na-echere:** ndị ọhụrụ n’isiokwu a. Anyị na-adabere n’ihe ndị e kwuru n’isiokwu niile bu nke a ụzọ (ogige nwere ọnụ ọgụgụ nwere njedebe, akụkụ gbagọrọ agbagọ, commitments, osisi Merkle), ma anyị ga-echetara unu echiche nke ọ bụla mgbe ọ dị mkpa.
+> **Ihe unu ga-amụta:** nghọta doro anya ma zie ezi banyere ihe ihe akaebe zero-knowledge bụ, nkwa atọ ọ na-enye, otu esi egosi nkwupụta dị iche iche, na ihe na-enye Zcash Sapling na Orchard ike.
 
-Nke a bụ edemede usoro a dum nọ na-arịgo iru. Site na [Edemede 0](article-0-shielded-transaction.md) gaa n'ihu, anyị nọ na-ekwu na a na-akwado Kwụọ ụhwọ “n'azụ ákwà mgbochi,” na-egosi na ọ ziri ezi ebe ọ naghị ekpughe ihe ọ bụla. Zero-knowledge proof bụ ákwà mgbochi ahụ. Ọ bụ akụkụ nke n'ikpeazụ na-edozi mgbagwoju anya anyị malitere: *kedu ka ọhaneze ga-esi nyochaa Azụmahia a na-ekweghị ka ha hụ?*
-
----
-
-## 1. Gịnị mere ị ga-eji lekọta nke a?
-
-Cheta esemokwu dị n'obi Zcash:
-
-- Blockchain bụ nke a tụkwasịrị obi n'ihi na ọ bụ **ihe onye ọ bụla nwere ike nyochaa n'ihu ọha**.
-- Zcash Kwụọ ụhwọ bụ **nke Nzuzo kpamkpam**: ego, onye zitere ya, onye natara ya, ha niile zoro ezo.
-
-Ndị a dị ka ha enweghị ike ịdịkọ ọnụ. Nyocha yiri ka ọ *chọrọ* ile anya. Nzuzo *machibidoro* ile anya. Ọ bụrụ na ị nweghị ike ime ka ha kwekọọ, ị gaghị enwe ego Nzuzo nke onye ọ bụla tụkwasịrị obi.
-
-**Zero-knowledge proof (ZKP)** bụ ihe na-eme ka ha kwekọọ. Ọ na-eme ka **onye na-egosi [prover]** kwenye **onye na-enyocha [verifier]** na nkwupụta bụ eziokwu **n'ekpugheghị ihe ọ bụla karịrị eziokwu ahụ n'onwe ya.** Enweghị ego. Enweghị njirimara. Enweghị note. Naanị: *“ihe niile ebe a na-agbaso iwu.”* Ka anyị wuo nghọta ahụ tupu usoro mgbagwoju anya ọ bụla.
+Isiokwu a bụ ebe usoro isiokwu a dum na-eduga. Site na [Isiokwu 0](../article-0/article-0-shielded-transaction) gawa, anyị nọ na-ekwu na a na-enyocha Kwụọ ụhwọ (payment) …n’azụ ákwà mgbochi, na-egosi na ọ ziri ezi ma ghara ikpughe ihe ọ bụla. Ihe akaebe zero-knowledge bụ ákwà mgbochi ahụ. Ọ bụ ihe ga-emecha dozie mgbagwoju anya anyị jiri malite: *Olee otú ọha mmadụ ga-esi nyochaa Azụmahia nke ekweghị ka ha hụ?*
 
 ---
 
-## 2. Nghọta: proof atọ a na-ahụ kwa ụbọchị
+## 1. Gịnị mere o ji kwesị unu?
 
-**Proof na ị maara paswọọdụ, n'ekwughị ya.** Weebụsaịtị nwere ike nyochaa na ị maara paswọọdụ gị site n'ile ka ị meghee ihe naanị paswọọdụ ahụ nwere ike imeghe, n'ahụghị paswọọdụ ahụ n'onwe ya. Ị na-egosi *ihe ọmụma* n'enweghị *mkpughe*.
+Cheta ihe megidere onwe ya nke dị n’obi Zcash:
 
-**Enyi anaghị ahụ agba nke ọma na bọọlụ abụọ.** Ị ji bọọlụ uhie na bọọlụ ndụ ndụ, nke yiri ibe ha nye enyi gị na-adịghị ahụ agba nke ọma. Ị chọrọ ime ka o kwenye na ha bụ *agba dị iche* n'agwaghị ya nke bụ nke. Ọ na-ezo ha abụọ n'azụ azụ ya, ọ nwere ike gbanwee ha, wee gosi gị otu. Ị na-ekwu ma ọ gbanwere ha. Ọ bụrụ na bọọlụ ndị ahụ dị iche n'ezie, ị na-adị mma mgbe niile. Ọ bụrụ na ha yiri ibe ha, ị ga na-atụrụ anya, ma bụrụ ezi naanị ọkara oge. Mgbe agba 20 gachara, usoro mmeri gị na-adịghị akwụsị na-eme ka o kwenye na ha dị iche, ma ọ ka maghị nke bọọlụ bụ uhie. **O kwenyesiri ike banyere otu eziokwu ebe ọ naghị amụta ihe ọzọ.** Nke ahụ bụ zero knowledge n'obere ihe atụ.
+- A pụrụ ịtụkwasị blockchain obi n’ihi na **onye ọ bụla nwere ike nyochaa ya n’ihu ọha**.
+- Zcash payments bụ **nke nzuzo kpamkpam**: ego ole, onye zitere ya, onye natara ya, ha niile zoro ezo.
 
-**Ọgba ahụ.** Ọgba dị ka mgbanaka nwere ọnụ ụzọ anwansi n'azụ nke na-emeghe naanị site n'okwu nzuzo. Ị na-ekwu na ị maara okwu ahụ. Iji gosi ya n'ekpugheghị ya: onye na-enyocha na-eche n'èzí ebe ị na-abanye ma họrọ ụzọ aka ekpe ma ọ bụ aka nri na-enweghị usoro. Onye na-enyocha ahụ na-eti mkpu akụkụ ọ chọrọ ka ị *pụta* na ya. Ọ bụrụ na ị maara okwu ahụ n'eziokwu, ị nwere ike irube isi mgbe niile (ị nwere ike imepe ọnụ ụzọ ka ị gbanwee akụkụ ma ọ dị mkpa). Ọ bụrụ na ị na-agha ụgha, ị nwere ike isi n'akụkụ ziri ezi pụta naanị site n'ohere, 50/50 na agba ọ bụla. Tinyegharịa ya ugboro 20, ohere onye na-agha ụgha nwere isi lanarị dị ihe na-erughị otu n'ime nde.
+Ihe ndị a yiri ka ha enweghị ike ịdịkọ. Nnyocha yiri ka ọ *chọrọ* ile anya. Nzuzo *na-amachibido* ile anya. Ọ bụrụ na unu enweghị ike idozi esemokwu a, unu agaghị enwe ego nzuzo onye ọ bụla nwere ike ịtụkwasị obi.
 
-Akụkọ ọgba ahụ na-egosi nwayọọ nwayọọ **nkwa atọ [three guarantees]** zero-knowledge proof ọ bụla ga-enwerịrị.
+**Ihe akaebe zero-knowledge (ZKP)** na-edozi esemokwu a. Ọ na-eme ka **onye na-egosi ihe akaebe** kwenye **onye na-enyocha ya** na nkwupụta bụ eziokwu **n’ekpugheghị ihe ọ bụla gafere eziokwu ahụ n’onwe ya.** Ọnụ ego ọ bụla. Njirimara ọ bụla. Note ọ bụla. Naanị: *…ihe niile dị ebe a na-agbaso iwu.…* Ka anyị buru ụzọ ghọta echiche ya tupu anyị abanye n’ihe dị mgbagwoju anya.
+
+---
+
+## 2. Nghọta ya: ihe akaebe atọ a na-ahụ kwa ụbọchị
+
+**Ihe akaebe na ị maara okwuntughe, n’ekwughị ya.** Weebụsaịtị nwere ike ịchọpụta na unu maara okwuntughe unu site n’ikiri ka unu si kpọghee ihe okwuntughe ahụ naanị ya nwere ike ịkpọghe, n’ahụghị okwuntughe ahụ n’onwe ya. Unu na-egosi *na unu maara ya* n’*ekpugheghị* ya.
+
+**Enyi nke na-enweghị ike ịmata agba na bọọlụ abụọ.** Unu ji bọọlụ uhie na bọọlụ akwụkwọ ndụ akwụkwọ ndụ yiri otu n’anya enyi unu nke na-enweghị ike ịmata agba. Unu chọrọ ime ka o kwenye na ha bụ *agba dị iche iche* n’ekwughị ya nke bụ nke. Ọ na-ezo ha abụọ n’azụ ya, ọ nwere ike ịgbanwe ebe ha nọ, ma gosi unu otu. Unu na-ekwu ma ọ gbanwere ha. Ọ bụrụ na bọọlụ ndị ahụ dị iche n’ezie, unu na-aza nke ọma mgbe niile. Ọ bụrụ na ha bụ otu, unu ga na-eche, unu ga-azakwa nke ọma naanị ọkara oge. Mgbe agba 20 gasịrị, usoro azịza ziri ezi unu na-akwụsịghị ga-eme ka o kwenye na agba ha dị iche, ma ọ gaghị ama nke bụ bọọlụ uhie. **O kwenyere n’eziokwu ma ọ mụtaghị ihe ọzọ.** Nke ahụ bụ zero-knowledge n’ụdị dị mfe.
+
+**Ọgba ahụ.** Ọgba dị okirikiri nwere ọnụ ụzọ anwansi n’azụ ya nke na-emeghe naanị site n’okwu nzuzo. Unu na-ekwu na unu maara okwu ahụ. Iji gosi ya n’ekpugheghị ya: onye na-enyocha ihe akaebe na-eche n’èzí ka unu bata n’ime ọgba ma họrọ n’amaghị ama ụzọ aka ekpe ma ọ bụ aka nri. Onye na-enyocha ya ewee tie mkpu, gwa unu akụkụ ọ chọrọ ka unu si na ya *pụta*. Ọ bụrụ na unu maara okwu ahụ n’ezie, unu nwere ike ime ihe a rịọrọ mgbe niile (unu nwere ike imeghe ọnụ ụzọ ahụ iji gbanwee akụkụ ma ọ bụrụ na ọ dị mkpa). Ọ bụrụ na unu na-eme ka hà bụ eziokwu, unu nwere ike isi n’akụkụ ziri ezi pụta naanị ma chi dịrị unu mma, ohere 50/50 n’otu agba ọ bụla. Tinyegharịa ya ugboro 20, ohere onye na-eme ka hà bụ eziokwu ga-eji lanarị erughị otu n’ime otu nde.
+
+Akụkọ ọgba ahụ na-egosi nwayọ **nkwa atọ** ihe akaebe zero-knowledge ọ bụla ga-emezu.
 
 ---
 
@@ -42,138 +42,137 @@ Akụkọ ọgba ahụ na-egosi nwayọọ nwayọọ **nkwa atọ [three guaran
 
 ![alt text](/content-images/image-24-b559d31849.webp)
 
-| Nkwa | N'akụkọ ọgba | Na Zcash |
+| Nkwa | N’akụkọ ọgba ahụ | Na Zcash |
 |---|---|---|
-| **Izu oke [Completeness]** | Ọ bụrụ na ị maara okwu ahụ, ị na-apụta n'akụkụ ziri ezi mgbe niile | Azụmahia ziri ezi na-emepụta proof a nabatara mgbe niile |
-| **Ịdị mma [Soundness]** | A na-ejide onye na-agha ụgha n'ohere dị ukwuu | Azụmahia aghụghọ (ego e mepụtara n'aghụghọ, imefu ugboro abụọ) enweghị ike imepụta proof a nabatara |
-| **Zero-knowledge** | Onye na-enyocha anaghị anụ okwu nzuzo ahụ | Netwọk anaghị amụta ego, Adreesị akpa ego, ma ọ bụ note nke ọ bụ |
+| **Ịzuoke** | Ọ bụrụ na unu maara okwu ahụ, unu na-apụta n’akụkụ ziri ezi mgbe niile | Azụmahia ziri ezi na-ewepụta ihe akaebe a nabatara mgbe niile |
+| **Izi ezi** | A na-ejide onye na-eme ka hà bụ eziokwu n’ụzọ doro anya | Azụmahia aghụghọ (ego e mepụtara n’ụzọ adịgboroja, itinye ego ahụ ugboro abụọ) enweghị ike iwepụta ihe akaebe a nabatara |
+| **Zero-knowledge** | Onye na-enyocha ihe akaebe anaghị anụ okwu nzuzo ahụ | Netwọk anaghị amata ego ole, Adreesị akpa ego, ma ọ bụ note nke a na-ekwu maka ya |
 
-Ọ bụrụ na nke ọ bụla n'ime ndị a ada, usoro ahụ agbajiela: enweghị izu oke, a ga-ajụ ndị ọrụ ezi omume; enweghị ịdị mma, ndị aghụghọ ga-ebipụta ego; enweghị zero-knowledge, Nzuzo ga-apụ n'anya.
+Ọ bụrụ na otu n’ime ihe ndị a adịghị, usoro ahụ ga-ada: ma ọ bụrụ na enweghị ịzuoke, a ga-ajụ ndị ọrụ na-eme ihe n’eziokwu; ma ọ bụrụ na enweghị izi ezi, ndị na-emepụta ego adịgboroja ga-ebipụta ego; ma ọ bụrụ na enweghị zero-knowledge, nzuzo ga-apụ n’anya.
 
 ---
 
-## 4. Site n'ọgba ruo na *nkwupụta ọ bụla*: circuits na witnesses
+## 4. Site n’ọgba ruo *nkwupụta ọ bụla*: circuits na witnesses
 
-Ọgba ahụ na-egosi otu eziokwu mara mma. Zcash kwesịrị igosi nkwupụta bara ụba: *“Amaara m note a na-emefubeghị n'ime osisi, enyere m ikike imefu ya, a gụpụtara nullifier ya nke ọma, ihe m tinyere hà na ihe m wepụtara.”* Kedu ka anyị si esi na bọọlụ na ọgba ruo ebe ahụ?
+Ọgba ahụ na-egosi naanị otu eziokwu na-atọ ụtọ. Zcash kwesịrị igosi nkwupụta sara mbara: *…Amaara m note na-ejibeghị eme ihe dị n’ime osisi ahụ, enyere m ikike imefu ya, a gbakọtara nullifier ya nke ọma, ọnụ ọgụgụ ihe m tinyere na nke m nwetara hà nhata.…* Olee otú anyị ga-esi si n’akụkọ bọọlụ na ọgba rute ebe ahụ?
 
-Bridge bụ echiche jikọtara usoro a dum:
+Ihe jikọtara ha bụ echiche jikọtara usoro isiokwu a dum:
 
-> **Nkwupụta ọ bụla ị nwere ike nyochaa site na mgbakọ nwere ike idegharịa dịka arithmetic circuit:** netwọk nke mgbakwunye na mmụba n'elu finite field (Edemede 1).
+> **A pụrụ ideghachi nkwupụta ọ bụla a pụrụ iji ngụkọta nyochaa ka ọ bụrụ arithmetic circuit:** usoro mgbakwunye na ịmụba n’elu ogige nwere ọnụ ọgụgụ nwere njedebe (Isiokwu 1).
 
-Chee na circuit ahụ bụ ndepụta nke mgbochi mgbakọ nke *ha niile na-emezu naanị ma nkwupụta ahụ bụrụ eziokwu.* Ntinye nzuzo na-eme ka ihe niile kwekọọ, note gị, igodo gị, ụzọ Merkle, ka a na-akpọ **witness [witness].**
+Were circuit ahụ dị ka ndepụta iwu mgbakọ na mwepụ nke *ga-emezu naanị ma ọ bụrụ na nkwupụta ahụ bụ eziokwu.* Ihe nzuzo a na-etinye n’ime ya nke na-eme ka ihe niile kwekọọ—note unu, igodo unu, ụzọ Merkle—ka a na-akpọ **witness.**
 
 ![alt text](/content-images/image-25-2479377e43.webp)
 
-Nke a bụ ihe mere anyị ji tinye Edemede 1 na finite fields na Edemede 3 na hashes dabara ZK: circuit ahụ na-ekwu mgbakọ field, ya mere ọrụ ọ bụla n'ime nkwupụta ahụ (gụnyere hashing na ịrịgo Merkle nke Edemede 4) ga-egosipụta otu a. Ka ọrụ ọ bụla dị ọnụ ala n'igosipụta ya, ka proof ahụ na-adị nta ma dị ngwa.
+N’ihi ya ka anyị ji wepụta Isiokwu 1 maka ogige nwere ọnụ ọgụgụ nwere njedebe, na Isiokwu 3 maka hashes dabara na ZK: circuit na-arụ ọrụ site na mgbakọ n’ogige, ya mere a ga-egosipụta ọrụ ọ bụla dị n’ime nkwupụta ahụ (gụnyere hashing na ịrịgo n’osisi Merkle nke Isiokwu 4) n’ụdị ahụ. Ka ọrụ nke ọ bụla dịrị mfe igosipụta, otú ahụ ka ihe akaebe ga-adị obere ma dị ngwa.
 
 ---
 
-## 5. Ime ka ọ baa uru: non-interactive na succinct
+## 5. Ime ka ọ baa uru: enweghị mkparịta ụka na ịdị nkenke
 
-Ọgba ahụ chọrọ ọtụtụ agba nke ịga na ịbịa. Nke ahụ adịghị mma maka blockchain, ebe a ga-ebipụta proof otu ugboro ma onye ọ bụla nyochaa ya, ruo mgbe ebighị ebi. Nkwalite abụọ na-edozi nke a.
+Ọgba ahụ chọrọ ọtụtụ agba nke ịjụ ajụjụ na ịza. Nke a agaghị arụ ọrụ nke ọma maka blockchain, ebe a ga-ebipụta ihe akaebe otu ugboro ma onye ọ bụla nyochaa ya ruo mgbe ebighị ebi. Nkwalite abụọ na-edozi nke a.
 
-**Non-interactive (echiche Fiat-Shamir).** Kama onye na-enyocha dị ndụ na-eti ihe ịma aka na-enweghị usoro, onye na-egosi na-emepụta “ihe ịma aka na-enweghị usoro” ahụ n'onwe ya site na *hashing* proof ya ruo ebe ahụ. N'ihi na hash dị mma enweghị ike ibu amụma (Edemede 3), onye na-egosi enweghị ike ịhazi ihe ịma aka ahụ ka ọ baara ya uru. Mkparịta ụka ahụ nke nwere ọtụtụ okwu na-agbakọta ghọọ **proof otu zuru ezu n'onwe ya** onye ọ bụla nwere ike nyochaa mgbe e mesịrị, na-enweghị mmekọrịta.
+**Enweghị mkparịta ụka (echiche Fiat-Shamir).** Kama ka onye na-enyocha ihe akaebe nọrọ ebe ahụ na-eti mkpu ihe ịma aka na-enweghị isi, onye na-egosi ihe akaebe na-ewepụta …ihe ịma aka ndị na-enweghị isi… ahụ n’onwe ya site na *ịme hash* nke ihe akaebe o mepụtalarị. Ebe ọ bụ na hash dị mma enweghị ike ibu amụma (Isiokwu 3), onye na-egosi ihe akaebe enweghị ike ịhazi ihe ịma aka ndị ahụ ka ha baara ya uru. Mkparịta ụka ahụ na-aga n’ihu na-aga n’ihu na-aghọ **otu ihe akaebe zuru oke n’onwe ya** nke onye ọ bụla nwere ike nyochaa ma emechaa, na-enweghị mkparịta ụka.
 
-**Succinct [Succinct].** Usoro kachasị mma na-eme ka proof ahụ bụrụ **obere nke ukwuu ma dị ngwa inyocha, n'agbanyeghị etu nkwupụta ahụ hà.** Nke a bụ akụkụ dị ịtụnanya n'ezie.
+**Nkenke.** Usoro kacha mma na-eme ka ihe akaebe **dị obere ma dị ngwa inyocha, n’agbanyeghị otú nkwupụta ahụ hà.** Nke a bụ akụkụ na-eju anya n’ezie.
 
-> Groth16 proof (usoro Sapling ji) dị ihe dịka **192 bytes** ma na-enyocha n'ime milliseconds, *ma nkwupụta ọ na-egosi hà obere ma ọ bụ buru ibu nke ukwuu.* Ole na ole nari bytes nwere ike kwado mgbakọ gụnyere ọtụtụ puku mgbochi.
+> Ihe akaebe Groth16 (usoro Sapling na-eji) dị ihe dị ka **192 bytes**, a na-enyochakwa ya n’ime millisecond ole na ole, *ma nkwupụta ọ na-egosi ọ̀ dị obere ma ọ bụ dị nnukwu nke ukwuu.* Narị bytes ole na ole nwere ike igosi na e mere ngụkọta nwere ọtụtụ puku iwu.
 
-Tinye ndị ahụ ọnụ, ị ga-enweta acronym ị ga-ahụ ebe niile:
+Jikọta ihe ndị a, unu enwee ndebiri mkpụrụedemede unu ga-ahụ ebe niile:
 
-> **zk-SNARK** = **z**ero-**k**nowledge **S**uccinct **N**on-interactive **AR**gument of **K**nowledge. Zero-knowledge (adịghị ekpughe ihe ọ bụla), succinct (obere ma dị ngwa), non-interactive (otu oge), argument of knowledge (onye na-egosi maara witness ziri ezi n'ezie).
+> **zk-SNARK** = **z**ero-**k**nowledge **S**uccinct **N**on-interactive **AR**gument of **K**nowledge. Zero-knowledge (ọ naghị ekpughe ihe ọ bụla), succinct (dị obere ma dị ngwa), enweghị mkparịta ụka (otu oge), argument of knowledge (onye na-egosi ihe akaebe *maara n’ezie* witness ziri ezi).
 
 ---
 
-## 6. Otu nsogbu: trusted setup
+## 6. Otu nsogbu dị: trusted setup
 
-Enweghị nri efu. Ọtụtụ SNARKs chọrọ **trusted setup** otu ugboro nke na-emepụta public parameters maka circuit ahụ. Setup ahụ na-emepụta randomness nzuzo dị ka ihe so ya, a ga-**ebibikwa** nzuzo ahụ. Ọ bụrụ na onye ọ bụla debe ya, o nwere ike imepụta proofs aghụghọ, ya bụ, **imepụta ego aghụghọ** (ọ bụ ezie na, n'ụzọ dị mkpa, ọ ka gaghị enwe ike imebi Nzuzo).
+Enweghị nri ehihie efu. Ọtụtụ SNARK chọrọ **setup** a na-eme otu ugboro iji mepụta parampat ọha maka circuit ahụ. Setup na-ewepụta ọnụọgụ nzuzo na-enweghị isi dịka ihe na-esochi ya, a ghaghịkwa **ibibi ọnụọgụ nzuzo ahụ.** Ọ bụrụ na onye ọ bụla debe ya, ha nwere ike imepụta ihe akaebe adịgboroja, ya bụ, **imepụta ego adịgboroja** (ma, nke dị mkpa, ha ka *agaghị* enwe ike imebi nzuzo).
 
-A na-akpọ nzuzo fọdụrụ a **toxic waste.** Iji kpochapụ ya n'enweghị nsogbu, Zcash mere **emume ọtụtụ ndị sonyere** dị mgbagwoju anya ebe ọtụtụ ndị sonyere nọọrọ onwe ha nyere randomness; ọ bụrụ na *ọbụna otu* bibiri akụkụ ya n'ezi omume, toxic waste ahụ agaghị enwe ike iweghachite.
+A na-akpọkarị ihe nzuzo fọdụrụnụ a **ihe mkpofu na-egbu egbu (toxic waste).** Iji tụfuo ya n’ụzọ dị nchebe, Zcash haziri **emume ọtụtụ ndị sonyere** dị mgbagwoju anya ebe ọtụtụ ndị sonyere nọọrọ onwe ha tinyere ọnụọgụ na-enweghị isi nke ha; ọ bụrụhaala na *ọbụlagodi otu onye* bibiri nke ya n’eziokwu, a gaghị enwe ike nwetaghachi ihe mkpofu na-egbu egbu ahụ.
 
 ![alt text](/content-images/image-26-cdad6625cd.webp)
 
-Usoro ọhụrụ na-ewepụ ihe achọrọ a kpamkpam, nke bụ otu n'ime ihe kachasị mere Zcash ji gbanwee usoro proof ya ka oge na-aga.
+Usoro ọhụrụ ewepụla mkpa a kpamkpam, nke bụ otu n’ime nnukwu ihe mere Zcash ji gbanwee usoro ihe akaebe ya ka oge na-aga.
 
 ---
 
 ## 7. Ebe nke a dị na Zcash
 
-| Nhazi | Usoro proof | Trusted setup? | Ewubere na |
+| Nhazi | Usoro ihe akaebe | Ọ chọrọ trusted setup? | Ihe e ji wuo ya |
 |---|---|---|---|
 | **Sprout** (nke mbụ) | zk-SNARK mbụ | Ee | emume mbụ |
-| **Sapling** | **Groth16** | Ee (emume ọtụtụ ndị sonyere “Powers of Tau” + emume Sapling) | **BLS12-381** (Edemede 2) |
-| **Orchard** (nke ugbu a) | **Halo 2** | **Enweghị trusted setup** | **Pallas / Vesta** (Edemede 2) |
+| **Sapling** | **Groth16** | Ee (emume ọtụtụ ndị sonyere “Powers of Tau” + emume Sapling) | **BLS12-381** (Isiokwu 2) |
+| **Orchard** (nke ugbu a) | **Halo 2** | **Enweghị trusted setup** | **Pallas / Vesta** (Isiokwu 2) |
 
-Ije site na Sprout gaa Sapling ruo Orchard bụ n'ụzọ dị ukwuu akụkọ banyere proofs na-adị nta, na-adị ngwa, ma na-ahapụ trusted setup. **Halo 2**, nke Orchard ji, anaghị achọ emume ọ bụla ma ewuru ya iji kwado *recursion* (proofs na-enyocha proofs ndị ọzọ), nke mere Orchard ji eji **cycle** curves Pallas/Vesta sitere na Edemede 2: a haziri curve ọ bụla iji nyochaa proofs e dere n'elu nke ọzọ.
+Njem site na Sprout gaa na Sapling ruo na Orchard bụkarị akụkọ banyere ihe akaebe na-aghọwanye obere, ngwa ngwa, ma na-ewepụ trusted setup. **Halo 2**, nke Orchard na-eji, achọghị emume ọ bụla ma e wuru ya ka o nwee ike ịkwado *recursion* (ihe akaebe na-enyocha ihe akaebe ndị ọzọ). Ọ bụ ya mere Orchard ji eji **cycle** nke akụkụ gbagọrọ agbagọ Pallas/Vesta sitere na Isiokwu 2: e megharịrị akụkụ nke ọ bụla ka o nyochaa ihe akaebe e dere n’elu nke ọzọ.
 
-Nke a na-emechi nnukwu njikọ sitere na Edemede 0. Anwansi “n'azụ ákwà mgbochi” bụ **zk-SNARK**: ọ na-egosi na Azụmahia gị na-emeju arithmetic circuit nke na-etinye iwu niile, ebe ọ naghị ekpughe ihe ọ bụla ma e wezụga otu bit “ziri ezi.”
+Nke a mechiri nnukwu okirikiri anyị malitere n’Isiokwu 0. Ime anwansi …n’azụ ákwà mgbochi… bụ **zk-SNARK**: ọ na-egosi na Azụmahia unu mezuru arithmetic circuit nwere iwu niile, ma ọ naghị ekpughe ihe ọ bụla ma e wezụga ntakịrị ozi …ziri ezi.…
 
 ---
 
-## 8. Nkwupụta eziokwu
+## 8. Nkọwa eziokwu
 
-Zero-knowledge proofs bụ ngalaba miri emi, anyị kpachaara anya nọrọ n'ogo nghọta. Anyị akọwaghị oke ohere kpọmkwem na soundness, ụdị arithmetic circuit kpọmkwem (R1CS, PLONKish, na ndị ọzọ), otu polynomials na commitments si eme circuit ghọọ proof dị mkpirikpi, ma ọ bụ ihe dị n'ime Groth16 na Halo 2 n'ezie. Ọgba ahụ bụ proof *interactive*; usoro mmepụta bụ non-interactive ma dị mgbagwoju anya karịa. Ọ dịghị nke a gbanwere isi okwu ahụ: gosi na circuit mezuru site na witness nzuzo, n'ụzọ zuru oke, n'ụzọ dị mma, na-enweghị ikpughe ihe ọ bụla. Usoro ahụ n'onwe ya kwesịrị usoro edemede dum.
+Ihe akaebe zero-knowledge bụ ngalaba miri emi, anyị kpachapụrụ anya nọrọ n’ọkwa nghọta izugbe. Anyị akọwaghị oke puru omume ziri ezi dị na izi ezi, ụdị arithmetic circuit ziri ezi (R1CS, PLONKish, na ihe ndị ọzọ), otú polynomials na commitments si eme ka circuit ghọọ ihe akaebe dị mkpirikpi, ma ọ bụ ihe na-eme n’ime Groth16 na Halo 2 n’ezie. Akụkọ ọgba ahụ bụ ihe akaebe *nwere mkparịta ụka*; usoro ndị a na-eji eme ihe n’ezie enweghị mkparịta ụka, ha dịkwa mgbagwoju anya karịa nke ukwuu. Ọ dịghị nke ọ bụla n’ime ihe ndị ahụ na-agbanwe isi ihe a: igosi na circuit mezuru site na witness nzuzo, n’ụzọ zuru ezu, nke ziri ezi, na-ekpugheghị ihe ọ bụla. Ngwaọrụ dị n’ime ya bụ usoro isiokwu dum nke ya.
 
 ---
 
 ## 9. Nchịkọta
 
-- **Zero-knowledge proof** na-eme ka onye na-egosi mee ka onye na-enyocha kwenye na nkwupụta bụ eziokwu **ebe ọ naghị ekpughe ihe ọzọ**, na-edozi mgbagwoju anya n'etiti nyocha na Nzuzo.
-- Ọ ga-emezu nkwa atọ: **izu oke** (nkwupụta eziokwu na-ekwenye), **ịdị mma** (nkwupụta ụgha agaghị ekwe omume), na **zero-knowledge** (onye na-enyocha na-amụta naanị “ọ bụ eziokwu”).
-- Nkwupụta dị iche iche na-aghọ **arithmetic circuits** n'elu finite field; ntinye nzuzo na-emeju circuit ahụ bụ **witness**. Nke a bụ ihe mere finite fields na hashes dabara ZK ji dị mkpa.
-- **Fiat-Shamir** na-eme proofs ka ha bụrụ **non-interactive** (otu oge); usoro kacha mma bụkwa **succinct** (Groth16 proof dị ihe dịka **192 bytes** ma na-enyocha n'ime milliseconds n'agbanyeghị nha nkwupụta). Ọnụ: **zk-SNARK**.
-- Ụfọdụ SNARKs chọrọ **trusted setup** nke **toxic waste** fọdụrụ ga-ebibi (site n'emume ọtụtụ ndị sonyere); mmebi ya ga-eme ka e nwee ike imepụta ego aghụghọ ma **ọ bụghị** imebi Nzuzo.
-- **Sapling** ji **Groth16** (trusted setup, BLS12-381); **Orchard** ji **Halo 2** (enweghị trusted setup, Pallas/Vesta, recursion-friendly).
+- **Ihe akaebe zero-knowledge** na-eme ka onye na-egosi ihe akaebe kwenye onye na-enyocha ya na nkwupụta bụ eziokwu **ma ọ naghị ekpughe ihe ọzọ**, na-edozi esemokwu dị n’etiti nyocha na nzuzo.
+- Ọ ga-emezu nkwa atọ: **ịzuoke** (nkwupụta ndị bụ eziokwu na-eme ka ndị mmadụ kwenye), **izi ezi** (nkwupụta ụgha enweghị ike ime nke a), na **zero-knowledge** (onye na-enyocha ya na-amụta naanị na …ọ bụ eziokwu.…).
+- A na-atụgharị nkwupụta dị iche iche ka ọ bụrụ **arithmetic circuits** n’elu ogige nwere ọnụ ọgụgụ nwere njedebe; ihe nzuzo na-eme ka circuit ahụ mezuo bụ **witness**. Ọ bụ ya mere ogige nwere ọnụ ọgụgụ nwere njedebe na hashes dabara na ZK ji dị mkpa.
+- **Fiat-Shamir** na-eme ka ihe akaebe **ghara ịchọ mkparịta ụka** (otu oge); usoro kacha mma na-adịkwa **nkenke** (ihe akaebe Groth16 dị ihe dị ka **192 bytes**, a na-enyochakwa ya n’ime millisecond ole na ole n’agbanyeghị nha nkwupụta ahụ). Ha abụọ jikọtara ọnụ: **zk-SNARK**.
+- Ụfọdụ SNARK chọrọ **trusted setup**, a ga-ebibikwa **ihe mkpofu na-egbu egbu** fọdụrụnụ (site n’emume ọtụtụ ndị sonyere); imebi ya ga-eme ka o kwe omume imepụta ego adịgboroja ma **ọ gaghị** emebi nzuzo.
+- **Sapling** na-eji **Groth16** (trusted setup, BLS12-381); **Orchard** na-eji **Halo 2** (enweghị trusted setup, Pallas/Vesta, dabara maka recursion).
 
 ---
 
 ## Nkọwa okwu
 
-| Okwu | Ihe ọ pụtara n'asụsụ dị mfe |
+| Okwu | Ihe ọ pụtara n’asụsụ dị mfe |
 |---|---|
-| **Zero-knowledge proof** | Mee ka mmadụ kwenye na nkwupụta bụ eziokwu ebe ị naghị ekpughe ihe ọzọ |
-| **Onye na-egosi / Onye na-enyocha** | Onye na-eme proof / onye na-enyocha ya |
-| **Izu oke** | A na-anabata nkwupụta eziokwu mgbe niile (site n'aka onye na-egosi ezi omume) |
-| **Ịdị mma** | A na-ajụ nkwupụta ụgha (ndị aghụghọ enweghị ike imeri ma e wezụga site n'ohere) |
-| **Witness** | Ntinye nzuzo na-eme nkwupụta ahụ ka ọ bụrụ eziokwu |
-| **Arithmetic circuit** | Nkwupụta e degharịrị dịka mgbakwunye na mmụba n'elu finite field |
-| **Non-interactive (Fiat-Shamir)** | Proof otu oge nke na-adịghị achọ ịga na ịbịa dị ndụ |
-| **Succinct** | Proof ahụ dị nta ma dị ngwa inyocha n'agbanyeghị nha nkwupụta |
+| **Zero-knowledge proof** | Ime ka mmadụ kwenye na nkwupụta bụ eziokwu n’ekpugheghị ihe ọzọ |
+| **Prover / Verifier** | Onye na-enye ihe akaebe / onye na-enyocha ya |
+| **Completeness** | A na-anabata nkwupụta ndị bụ eziokwu mgbe niile (ma ọ bụrụ na onye na-egosi ihe akaebe na-eme ihe n’eziokwu) |
+| **Soundness** | A na-ajụ nkwupụta ụgha (ndị na-aghọ aghụghọ enweghị ike imeri ma e wezụga ma chi dịrị ha mma) |
+| **Witness** | Ihe nzuzo a na-etinye n’ime ya nke na-eme ka nkwupụta ahụ bụrụ eziokwu |
+| **Arithmetic circuit** | Nkwupụta e degharịrị ka ọ bụrụ mgbakwunye na ịmụba n’elu ogige nwere ọnụ ọgụgụ nwere njedebe |
+| **Non-interactive (Fiat-Shamir)** | Ihe akaebe otu oge nke na-achọghị mkparịta ụka ozugbo |
+| **Succinct** | Ihe akaebe ahụ dị obere ma dịkwa ngwa inyocha n’agbanyeghị nha nkwupụta ahụ |
 | **zk-SNARK** | Zero-knowledge Succinct Non-interactive ARgument of Knowledge |
-| **Trusted setup / toxic waste** | Ọgbọ parameters otu ugboro nke a ga-ebibi nzuzo fọdụrụ ya |
+| **Trusted setup / toxic waste** | Ịmepụta parampat otu ugboro, nke a ga-ebibikwa ihe nzuzo fọdụrụnụ |
 
 ---
 
-## FAQ
+## Ajụjụ ndị a na-ajụkarị
 
-**Ọ bụrụ na proof anaghị ekpughe ihe ọ bụla, kedu ka inyocha ya si apụta ihe ọ bụla?**
-N'ihi na a haziri mgbakọ ahụ ka naanị witness ziri ezi, nke dị adị, nwere ike imepụta proof na-agafe. Ịgafe nyocha ahụ bụ n'onwe ya ihe akaebe, na-enweghị mkpughe a chọrọ.
+**Ọ bụrụ na ihe akaebe ahụ ekpugheghị ihe ọ bụla, olee otú inyocha ya si baa uru?**
+N’ihi na e haziri mgbakọ na mwepụ ahụ ka naanị witness bụ ezie ma dị mma nwee ike iwepụta ihe akaebe gafere nyocha. Ịgafe nyocha ahụ n’onwe ya bụ ihe akaebe, ọ dịghị mkpa ikpughe ihe ọ bụla.
 
-**Mmadụ nwere ike ime proof adịgboroja?**
-Soundness na-eme ka nke a ghara ịdị irè. Otu e wezụga bụ SNARK nke e debere toxic waste trusted setup ya; nke ahụ bụ kpọmkwem ihe mere emume iji bibie ya ji dị mkpa.
+**Mmadụ nwere ike imepụta ihe akaebe adịgboroja?**
+Izi ezi na-eme ka nke a ghara ịbụ ihe a pụrụ ime n’ụzọ dị mfe. Nanị ihe pụrụ iche bụ SNARK nke e debere ihe mkpofu na-egbu egbu sitere na trusted setup ya; nke a bụ kpọmkwem ihe mere emume ibibi ya ji dị mkpa.
 
-**Trusted setup mebiri emebi ọ ga-ekpughe data Nzuzo m?**
-Mba. Ọ ga-eme ka onye mwakpo nwee ike imepụta ego *ọhụrụ*, ma ọ **gaghị** ekpughe ego, Adreesị akpa ego, ma ọ bụ notes. Nzuzo na soundness bụ nkwa dị iche.
+**Ọ bụrụ na trusted setup mebiri emebi, ọ ga-ekpughe data nzuzo m?**
+Mba. Ọ ga-ekwe ka onye mwakpo mepụta ego *ọhụrụ* n’ụzọ adịgboroja, ma ọ **gaghị** ekpughe ego ole, Adreesị akpa ego, ma ọ bụ notes. Nzuzo na izi ezi bụ nkwa dị iche iche.
 
-**Gịnị mere Zcash ji gbanwee usoro proof ka oge na-aga?**
-Iji nweta proofs dị nta, dị ngwa, na, site na Halo 2, iwepụ trusted setup kpamkpam ma kwado recursion.
+**Gịnị mere Zcash ji gbanwee usoro ihe akaebe ka oge na-aga?**
+Iji nweta ihe akaebe dị obere ma dị ngwa, nakwa, site na Halo 2, iwepụ trusted setup kpamkpam na ime ka recursion kwe omume.
 
 ---
 
-### Nwale nghọta gị
+### Nwalee nghọta unu
 
-N'ọgba ahụ, gịnị mere o ji dị mkpa na onye na-enyocha họrọ akụkụ ụzọ ọpụpụ *mgbe* onye na-egosi abanyelarị, kama ikwupụta ya tupu oge ahụ? *(Azịza dị n'okpuru.)*
+N’akụkọ ọgba ahụ, gịnị mere o ji dị mkpa na onye na-enyocha ihe akaebe na-ahọrọ akụkụ ụzọ ọ ga-esi apụta *mgbe* onye na-egosi ihe akaebe banyelarị n’ime, kama ikwupụta ya tupu oge eruo? *(Azịza dị n’okpuru.)*
 
 <details><summary>Azịza</summary>
 
-Ọ bụrụ na onye na-enyocha ekwupụta akụkụ ahụ mbụ, onye na-agha ụgha nke na-amaghị okwu ahụ nwere ike ịbanye n'akụkụ ahụ site na mmalite ma si na ya jee pụta, n'enweghị mkpa ọnụ ụzọ ahụ. Ịhọrọ *mgbe* onye na-egosi kwere nkwa n'otu ụzọ na-amanye onye na-agha ụgha ịdabere n'ohere (50/50 n'agba ọ bụla), nke bụ ihe na-eme ka ịmegharị agba ahụ kwenye. Usoro a nke “buru ụzọ kwe nkwa, mgbe ahụ nata ihe ịma aka” bụ kpọmkwem ihe Fiat-Shamir na-echekwa site n'ịmepụta ihe ịma aka site na hash nke proof onye na-egosi kwere nkwa na ya.
-
+Ọ bụrụ na onye na-enyocha ihe akaebe ekwupụta akụkụ ahụ ụzọ, onye na-eme ka hà bụ eziokwu nke na-amaghị okwu ahụ nwere ike isi ná mmalite bata n’akụkụ ahụ ma pụtakwa n’otu akụkụ ahụ, n’enweghị mkpa ọnụ ụzọ ahụ. Ịhọrọ *mgbe* onye na-egosi ihe akaebe kpebisiri ike n’ụzọ ọ ga-esi eje na-amanye onye na-eme ka hà bụ eziokwu ịdabere n’ụfọdụ chi (50/50 n’agba ọ bụla), nke bụ ihe na-eme ka agba ugboro ugboro kwenye ndị mmadụ. Usoro a nke …ibu ụzọ kpebie ụzọ, e mesịa enweta ihe ịma aka… bụ kpọmkwem ihe Fiat-Shamir na-echekwa site n’inweta ihe ịma aka ahụ site na hash nke ihe akaebe onye na-egosi ihe akaebe kpebisilarị ike.
 </details>
 
 ---
 
-### Ihe na-abịa
+### Ihe na-esote
 
-**Edemede 6 . Shielded protocol, site na mmalite ruo n'isi ngwụcha:** mmechi. Anyị na-ewere akụkụ ọ bụla, notes, commitments, osisi note commitment, nullifiers, value balance, na zero-knowledge proof, wee chịkọta Azụmahia nke e chebere echebe Zcash zuru ezu, na-emechi njikọ ọ bụla e meghere na Edemede 0.
+**Isiokwu 6 . Protocol nke e chebere echebe, site ná mmalite ruo ná ngwụcha:** isi njedebe nke usoro ahụ. Anyị ga-ewere ihe niile—notes, commitments, osisi note commitment, nullifiers, nguzozi uru, na ihe akaebe zero-knowledge—jikọta ha ọnụ ka ha bụrụ Azụmahia Zcash nke e chebere echebe zuru ezu, na-emechi okirikiri ọ bụla e meghere n’Isiokwu 0.
 
-*Akụkụ nke usoro* Zcash sitere na Ụkpụrụ Mbụ *maka [ZecHub](https://zechub.org). Ikikere CC BY-SA 4.0.*
+*Akụkụ nke usoro isiokwu* Zcash *sitere n’Ụkpụrụ Mbụ maka [ZecHub](https://zechub.org). Ikikere CC BY-SA 4.0.*

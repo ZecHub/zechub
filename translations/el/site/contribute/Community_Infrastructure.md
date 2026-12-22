@@ -18,11 +18,13 @@
 
 - [Το βιβλίο του Zebra](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Τεκμηρίωση του Akash Network](https://akash.network/docs/)
 
 - [Ρύθμιση του Zebrad στο Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
 
-- [Επεξήγηση αιτημάτων πληρωμής Zcash (βίντεο)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
+- [Zcash Payment Επεξήγηση αιτημάτων (βίντεο)](https://www.youtube.com/watch?v=l5auYQIzYsQ)
 
 - [ZIP-321 Προδιαγραφή](https://zips.z.cash/zip-0321)
 

@@ -18,6 +18,8 @@
 
 - [Книга Zebra](https://zebra.zfnd.org)
 
+- [Zakura](https://github.com/zakura-core/zakura)
+
 - [Документация Akash Network](https://akash.network/docs/)
 
 - [Настройка Zebrad в Akash Network](https://zechub.wiki/guides/akash-network-zebra#content)
