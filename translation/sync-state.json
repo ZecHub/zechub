@@ -37684,7 +37684,7 @@
       "src_commit": "e7619663d949d9ceaadd252060394b66b466fb45",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+handfix",
       "edited": false
     },
     "guides/Keystone_Zashi.md": {
