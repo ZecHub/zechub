@@ -6,10 +6,10 @@
 ### Okporo ụzọ otu ụzọ e ji isi ihe dị n'elu mgbanaka wuo
 
 > **Usoro:** *Zcash site na Ụkpụrụ Mbụ* . **Edemede 2 . Mgbanaka Elliptic**
-> **Ndị e lekwasịrị anya:** ndị ọhụrụ. Anyị na-eche naanị na ị maara [Edemede 1 (ubi nwere oke)](article-1-finite-fields.md): mgbakọ na mwepụ na-alaghachi gburugburu mod nọmba mbụ. Ọ dịghị ihe ọmụma ọzọ achọrọ.
+> **Ndị e lekwasịrị anya:** ndị ọhụrụ. Anyị na-eche naanị na ị maara [Edemede 1 (ubi nwere oke)](../article-1/article-1-finite-fields): mgbakọ na mwepụ na-alaghachi gburugburu mod nọmba mbụ. Ọ dịghị ihe ọmụma ọzọ achọrọ.
 > **Ihe ị ga-amụta:** nghọta ziri ezi ma dị mfe banyere mgbanaka elliptic, “ọnụ ụzọ nzuzo” nke na-eme ka ha baa uru, na kpọmkwem otu Zcash si atụgharị ha bụrụ igodo na commitments.
 
-[Edemede 1](article-1-finite-fields.md) nyere anyị ebe egwuregwu zuru oke maka mgbakọ na mwepụ: ubi nwere oke. Mana ubi n'onwe ya bụ naanị ọnụọgụgụ. Iji wuo igodo na “akwụkwọ ozi e mechiri emechi” sitere na [Edemede 0](article-0-shielded-transaction.md), Zcash chọrọ ihe nwere ụdị ihe isi ike pụrụ iche nke na-aga n'otu ụzọ: ọ dị mfe ịgbakọ ya n'ihu, ma ọ fọrọ nke nta ka ọ ghara ikwe omume ịtụgharị ya azụ. Ihe ahụ bụ **mgbanaka elliptic [elliptic curve]**. Edemede a na-ewu ya site na ntọala, na-ebute nghọta tupu algebra.
+[Edemede 1](../article-1/article-1-finite-fields) nyere anyị ebe egwuregwu zuru oke maka mgbakọ na mwepụ: ubi nwere oke. Mana ubi n'onwe ya bụ naanị ọnụọgụgụ. Iji wuo igodo na “akwụkwọ ozi e mechiri emechi” sitere na [Edemede 0](../article-0/article-0-shielded-transaction), Zcash chọrọ ihe nwere ụdị ihe isi ike pụrụ iche nke na-aga n'otu ụzọ: ọ dị mfe ịgbakọ ya n'ihu, ma ọ fọrọ nke nta ka ọ ghara ikwe omume ịtụgharị ya azụ. Ihe ahụ bụ **mgbanaka elliptic [elliptic curve]**. Edemede a na-ewu ya site na ntọala, na-ebute nghọta tupu algebra.
 
 ---
 
@@ -224,6 +224,6 @@ N'iji tebụl e nyochara na Ngalaba 3, gịnị bụ `9G + 10G` n'elu mgbanaka e
 
 ### Gịnị na-esote
 
-**Edemede 3 . Hashing na commitments:** anyị ga-emeghe “akwụkwọ ozi anwansi e mechiri emechi” nke ọma. Ị hụla ugbu a otu ụzọ esi eji isi ihe mgbanaka wuo commitment; nke na-esote, anyị jụrụ ihe izo na ijikọ pụtara n'ezie, mata ọrụ hash, ma jikọta ha abụọ na note commitments na-akwado Kwụọ ụhwọ Zcash ọ bụla.
+**Edemede 3 . Hashing na commitments:** anyị ga-emeghe … envelopu anwansi e mechiri emechi … nke ọma. Ị hụla ugbu a otu ụzọ esi eji isi ihe mgbanaka wuo commitment; nke na-esote, anyị jụrụ ihe izo na ijikọ pụtara n'ezie, mata ọrụ hash, ma jikọta ha abụọ na note commitments na-akwado Kwụọ ụhwọ Zcash payment.
 
 *Akụkụ nke usoro* Zcash site na Ụkpụrụ Mbụ *maka [ZecHub](https://zechub.org). Ikikere CC BY-SA 4.0.*

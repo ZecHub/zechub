@@ -9,7 +9,7 @@
 > **Audiens:** pendatang baru. Kami hanya mengasumsikan aritmetika sekolah biasa (penjumlahan, perkalian, pembagian). Tanpa pengetahuan kriptografi atau matematika tingkat tinggi sebelumnya.
 > **Apa yang akan Anda dapatkan:** pemahaman intuitif dan benar tentang field terhingga, alasan mengapa kriptografer menggunakannya, dan di mana mereka muncul di dalam Zcash.
 
-Dalam [Artikel 0](article-0-shielded-transaction.md) kita telah bertemu dengan lima karakter: note, commitment, note commitment tree, nullifier, dan zero-knowledge proof. Kita meninggalkan satu pertanyaan yang belum terjawab: *dari mana sebenarnya semua kunci dan resep rahasia tersebut berasal?* Semuanya berasal dari angka. Namun bukan angka biasa yang Anda kenal sejak kecil. Semuanya berasal dari sistem angka khusus yang mandiri yang disebut **finite field**, dan hampir setiap bagian dari kriptografi di Zcash dibangun di atasnya.
+Dalam [Artikel 0](../article-0/article-0-shielded-transaction) kita telah bertemu dengan lima karakter: note, commitment, note commitment tree, nullifier, dan zero-knowledge proof. Kita meninggalkan satu pertanyaan yang belum terjawab: *dari mana sebenarnya semua kunci dan resep rahasia tersebut berasal?* Semuanya berasal dari angka. Namun bukan angka biasa yang Anda kenal sejak kecil. Semuanya berasal dari sistem angka khusus yang mandiri yang disebut **finite field**, dan hampir setiap bagian dari kriptografi di Zcash dibangun di atasnya.
 
 Artikel ini membangun gagasan tersebut secara perlahan. Sesuai janji, intuisi didahulukan. Tidak ada formula sampai formula tersebut terbukti bermanfaat bagi Anda.
 

@@ -6,10 +6,10 @@
 ### Comment enfermer un secret en public sans jamais pouvoir mentir à son sujet
 
 > **Série :** *Zcash à partir des principes fondamentaux* . **Article 3 . Hachage et engagements**
-> **Public :** débutants. Nous nous appuyons sur l'[article 1 (corps finis)](article-1-finite-fields.md) et l'[article 2 (courbes elliptiques)](article-2-elliptic-curves.md), mais l'intuition se suffit à elle-même.
+> **Public :** débutants. Nous nous appuyons sur [l’article 1 (corps finis)](../article-1/article-1-finite-fields) et [l’article 2 (courbes elliptiques)](../article-2/article-2-elliptic-curves), mais l’intuition se suffit à elle-même.
 > **Ce que vous en retiendrez :** une compréhension claire des fonctions de hachage, de ce que signifient réellement « masquage » et « liaison », et de la manière dont Zcash construit les engagements de note qui ancrent chaque paiement privé.
 
-Dans l'[article 0](article-0-shielded-transaction.md), nous avons décrit une « enveloppe scellée magique » : un objet que vous pouvez épingler sur un tableau public, qui prouve qu'une enveloppe existe tout en masquant son contenu, et que vous ne pourrez jamais remplacer par la suite. Nous avions promis d'expliquer comment une telle chose est possible. Voici cet article. Il nous faut deux ingrédients : les **fonctions de hachage** et les **engagements**.
+Dans l'[article 0](../article-0/article-0-shielded-transaction), nous avons décrit une « enveloppe scellée magique » : un objet que vous pouvez épingler sur un tableau public, qui prouve qu'une enveloppe existe tout en masquant son contenu, et que vous ne pourrez jamais remplacer par la suite. Nous avions promis de vous expliquer comment une telle chose est possible. Voici cet article. Il nous faut deux ingrédients : **les fonctions de hachage** et **les engagements**.
 
 ---
 

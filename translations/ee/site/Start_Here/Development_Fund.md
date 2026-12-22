@@ -4,36 +4,36 @@
 
 # Zcash Development Fund
 
-## Nyatakakawo Ƒe Gɔmeɖeɖe
+## Gɔme ƒe nyatakaka kɔkɔe
 
-Zcash nye blockchain protocol si ŋutɔ ƒe ŋutinuwo le eya ŋutɔ si ta wò nye ɖe sia ɖe ƒe nɔnɔme. Esia fia be habɔbɔ siwo wɔa dɔ le Zcash ŋuti mele be woaxɔ ga tso afɔ̃ɖevi siwo le goƒoƒo la me o, eye woate ŋu azɔ yi edzi le nuwɔwɔ si hea amewo va egbɔ ŋu, eye woagaɖo ɖe Zcash ƒe mɔ̃nu kple dɔdasi siwo le eme la ŋu.
+Zcash nye blockchain ɖoɖonu si le ɖe mía ŋu, elabena eya ŋutɔe dea ga ɖe eŋu. Esia fia be habɔbɔ siwo wɔa dɔ le Zcash ŋu mehia be woaxɔ ga tso dukɔmetɔwo ŋu, eye woate ŋu asusɔ ɖe dɔ si wɔa be ame geɖewo nawɔe la ŋu, eye woakpɔe be woƒe dɔ la sɔ kple Zcash ƒe susu kple taɖodzinu bɔbɔe.
 
-Ga la tsoa protocol la ŋutɔ. Ga si tso ZEC yeye siwo le gaɖoɖowo ƒuƒoƒe ɖe sia ɖe me la ƒe akpa ɖeɖe wowɔa ɖoɖo siwo le ga ƒe kpekpeɖeŋuƒuƒoƒe siwo woɖo ɖe [ZIP 214](https://zips.z.cash/zip-0214) me, eye akpa mamlɛa yi nukula la gbɔ.
+Ga la tso ɖoɖonu la ŋutɔ me. Ga siwo tso gaɖoɖowo ƒuƒoƒe siawo ƒe ZEC yeye me la ƒe akpa ɖeɖe doa dzo ɖe gaƒoƒo ɖoɖowo siwo woɖo le [ZIP 214](https://zips.z.cash/zip-0214) me, eye esi susɔ la doa dzo na nukula la.
 
-## Ale si ga ƒe kpekpeɖeŋu ƒuƒoƒe la trɔ
+## Ale si gaƒoƒo la trɔ
 
-| Ɣeyiɣi | Gaɖoɖowo ƒuƒoƒe ƒe fetu maɖoɖo |
+| Ɣeyiɣi | Ale si gaɖoɖowo ƒuƒoƒe la ƒe fetu ma |
 |--|--|
-| Canopy va se ɖe November 2024 | 7% Bootstrap, 5% Zcash Foundation, 8% Major Grants, 80% nukulawo |
-| NU6 (November 2024) | 8% Zcash Community Grants, 12% deferred lockbox, 80% nukulawo |
-| NU6.1 (November 2025) | 8% Zcash Community Grants, 12% Coinholder-Controlled Fund, 80% nukulawo |
+| Canopy va se ɖe November 2024 | 7% Bootstrap, 5% Zcash Foundation, 8% Ga ƒe Kpekpeɖeŋu Gãwo, 80% nukulawo |
+| NU6 (November 2024) | 8% Zcash Community Grants, 12% ga si woɖe ɖe lockbox me eye womekpɔna ɖo o, 80% nukulawo |
+| NU6.1 (November 2025) | 8% Zcash Community Grants, 12% Ga Ƒe Funde Si Gaƒoƒotɔwo ɖuna dzi, 80% nukulawo |
 
-NU7 (November 2026) metrɔa ƒe afã siwo le akpa sia akpa me o. Etsɔ esi wokpɔ be gaɖoɖowo ƒuƒoƒe ɖe sia ɖe wɔa ƒe 25 nyuie la de asi, eye wòtsɔ stream eveawo ƒe nuwuwu yi gaɖoɖowo ƒuƒoƒe 6,132,390 dzi, eye wòtrɔ gaɖoƒe ƒe dzesiwo ƒe ŋkɔwo le Zcash Community Grants stream la me ([ZIP 2008](https://zips.z.cash/zip-2008)). Kpɔ [Zcash Monetary Policy](/start-here/zcash-monetary-policy) be nàkpɔ gaɖoɖowo ƒuƒoƒe ƒe ɣeyiɣi ɖoɖo.
+NU7 (November 2026) meɖo asi ɖe ƒe akpa ɖeɖewo ŋu o. Etsɔ stream eveawo ƒe nuwuwu ɖo gaɖoɖowo ƒuƒoƒe 6,132,390 dzi, be wòakpɔ 25-second gaɖoɖowo ta, eye etrɔ gaɖoƒe ƒe dzesiwo ƒe ʋɔ̃wo le Zcash Community Grants stream la me ([ZIP 2008](https://zips.z.cash/zip-2008)). Kpɔ [Zcash Monetary Policy](/start-here/zcash-monetary-policy) be nànya gaɖoɖowo ƒe ƒe ɖoɖo.
 
-## Ame siwo ɖoa nu
+## Ame siwo le ɖoɖoɖo ŋu
 
-Zcash Community Grants dzia ameŋgɔgbe siwo kpɔa biabiawo siwo habɔbɔ siwo wɔa dɔ le wo ŋutɔ me tsɔna vɛ. Coinholder-Controlled Fund la ɖeɖe le [ZIP 1016](https://zips.z.cash/zip-1016) me. Nɔnɔme blibo la, si ɖe afi si dzɔgbeawo ƒe dɔwɔwɔ le la fia, le [Zcash Governance](/zcash-community/zcash-governance) ƒe axa dzi.
+Zcash Community Grants ƒe komiti si kpɔa ŋku ɖe biabia siwo tso habɔbɔ siwo le wo ɖokui si me la ŋu la. Wotsɔ Coinholder-Controlled Fund ɖo ɖe [ZIP 1016](https://zips.z.cash/zip-1016) me. Nu siwo katã le eme, kple dɔ si habɔbɔ ɖesiaɖe wɔna, le [Zcash Governance](/zcash-community/zcash-governance) ƒe axa la dzi.
 
-## Nu siwo amewo tsɔa nublanui
+## Nudzɔdzɔ siwo ame geɖe wɔna
 
-| Nɔnɔme si amewo bu | Nu si dzɔ lae nye |
+| Nya si ame geɖe bu | Nu si le eme nyateƒe |
 |--|--|
-| "Ga ƒe kpekpeɖeŋuƒuƒoƒe la gaɖoa ECC kple Zcash Foundation nu." | Esia nu va yi le November 2024. Woɖe gaɖoɖowo ƒuƒoƒe ƒe fetu la ƒe akpa na wo ame evea ɖeke o fifia. |
-| "Ga ƒe kpekpeɖeŋuƒuƒoƒe la nye 20% bubu le supply la dzi." | Eyae nye gaɖoɖowo ƒuƒoƒe ɖe sia ɖe ƒe fetu la ƒe akpa, ale 21 million ƒe geɖevi la metrɔ o. |
-| "Ga ƒe kpekpeɖeŋuƒuƒoƒe la anɔ anyi tegbee." | Stream eveawo nuwuwu anɔ fetu ƒe afãmama etɔ̃lia me, negbe mɔ̃ ƒe sewo trɔtrɔ si ava emegbe la kɔ wo ɖe dzi. |
+| "Development Fund la gɔ̃ hã xɔa ga ɖe ECC kple Zcash Foundation." | Esia nu va yi le November 2024. Woameɖe akpa aɖeke tso gaɖoɖowo ƒuƒoƒe ƒe fetu me na wo azɔ o. |
+| "Gaƒoƒo la nye 20% bɔbɔe si kpe ɖe supply la ŋu." | Eyae nye gaɖoɖowo ƒuƒoƒe la ƒe fetu ƒe akpa, eya ta 21 million ƒe gayi meɖe asi o. |
+| "Gaƒoƒo la anɔ anyi tegbee." | Stream eveawo nu vaa wu le halving etɔ̃lia ƒe ɣeyiɣi me, negbe mɔ̃ ƒe sewo trɔtrɔ si va emegbe la ɖe asi ɖe wo ƒe ɣeyiɣi ŋu. |
 
-## Axa bubuwo siwo kplɔa eŋu
+## Axa siwo sɔ kple esia
 
-- [Zcash Governance](/zcash-community/zcash-governance) - dzɔgbeawo kple ale si womɔa ɖoɖowo
-- [Zcash Monetary Policy](/start-here/zcash-monetary-policy) - supply, fetu ƒe afãmamawo kple gaɖoɖowo ƒuƒoƒe ƒe fetuwo
-- [Network Upgrades](/start-here/network-upgrades) - ɣeyiɣi si gaƒe trɔtrɔ ɖe sia ɖe dze egɔme
+- [Zcash Governance](/zcash-community/zcash-governance) - habɔbɔwo kple ale si woɖoa nya ta
+- [Zcash Monetary Policy](/start-here/zcash-monetary-policy) - supply, halvingwo kple gaɖoɖowo ƒuƒoƒe ƒe fetu
+- [Mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades) - ɣeyiɣi si funding trɔtrɔ ɖesiaɖe wɔ dɔ le eme

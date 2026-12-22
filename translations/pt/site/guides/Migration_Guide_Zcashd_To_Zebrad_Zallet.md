@@ -18,9 +18,10 @@ Este guia mostra a você como migrar do **zcashd** para o **Zebrad** e a **Zalle
 **O que isso significa**
 
 - O zcashd atingiu sua parada de fim de suporte em 18 de julho de 2026. Ele não vai mais sincronizar até a ponta da chain e não consegue enviar nem receber fundos. Isso já aconteceu, não é algo planejado.
-- As duas funções do zcashd agora estão separadas: o **zebrad** é o nó integral, e a **Zallet** é a carteira.
-- A Zallet está em **beta**. Podem ocorrer mudanças incompatíveis entre as versões, e alguns métodos JSON-RPC do zcashd ainda não foram implementados. Confira a [matriz de status dos métodos](https://zcash.github.io/zallet/) antes de depender de uma chamada específica.
-- Se você ainda tem fundos **Sprout**, leia primeiro o aviso no passo 6. A Zallet não oferece suporte ao pool Sprout, e a forma habitual de mover esses fundos exigia um zcashd em execução.
+- As duas funções do zcashd agora estão separadas: **zebrad** é o nó integral, e **Zallet** é a carteira.
+- Se seus sistemas dependem da interface RPC do zcashd, outra opção é [Zakura](/zcash-tech/zakura-node), um nó integral derivado do Zebra. Seu modo de compatibilidade [zcashd](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md) reproduz a interface RPC legada do zcashd, então as carteiras e integrações existentes continuam funcionando.
+- Zallet está em **beta**. Podem ocorrer mudanças incompatíveis entre as versões, e alguns métodos JSON-RPC do zcashd ainda não foram implementados. Confira a [matriz de status dos métodos](https://zcash.github.io/zallet/) antes de depender de uma chamada específica.
+- Se você ainda tem fundos **Sprout**, leia primeiro o aviso no passo 6. Zallet não oferece suporte ao pool Sprout, e a forma habitual de mover esses fundos exigia um zcashd em execução.
 
 **Por que migrar: além da descontinuação**
 

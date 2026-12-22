@@ -9,7 +9,7 @@
 > **Hedef kitle:** yeni başlayanlar. Yalnızca okulda öğrendiğimiz temel aritmetiği (toplama, çarpma, bölme) varsayıyoruz. Önceden kriptografi ya da ileri matematik bilgisi gerekmiyor.
 > **Bu yazıdan kazanacağınız şey:** sonlu alanların ne olduğuna dair sezgisel ve doğru bir anlayış, kriptografların neden onları kullandığı ve Zcash’in içinde nerelerde ortaya çıktıkları.
 
-[Makale 0](article-0-shielded-transaction.md)’da beş karakterle tanıştık: note, commitment, note commitment tree, nullifier ve zero-knowledge proof. Ortada açıkta kalan bir soru bırakmıştık: *bütün bu anahtarlar ve gizli tarifler aslında nereden geliyor?* Cevap: sayılardan. Ama çocukluğunuzdan beri bildiğiniz sıradan sayılardan değil. Onlar, **sonlu alan** adı verilen özel ve kendi içine kapalı bir sayı sisteminden geliyor; Zcash’teki kriptografinin neredeyse her parçası bunun üzerine inşa ediliyor.
+[Makale 0](../article-0/article-0-shielded-transaction)’da beş karakterle tanıştık: note, kriptografik taahhüt, note commitment tree, nullifier ve sıfır bilgi kanıtı. Açıkta kalan bir sorumuz vardı: *bütün bu anahtarlar ve gizli tarifler aslında nereden geliyor?* Sayılardan geliyorlar. Ama çocukluğunuzdan beri bildiğiniz sıradan sayılardan değil. **Sonlu alan** adı verilen özel ve kendi içine kapalı bir sayı sisteminden geliyorlar; Zcash’deki kriptografinin neredeyse her parçası bunun üzerine inşa ediliyor.
 
 Bu yazı o fikri adım adım kazandırıyor. Söz verdiğimiz gibi, önce sezgi. Formüller ise ancak gerçekten işe yaradıklarında gelecek.
 

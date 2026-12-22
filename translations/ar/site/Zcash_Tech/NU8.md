@@ -6,19 +6,19 @@
 
 *أقفال جديدة لمنزل Zcash*
 
-> **الحالة في 16 ديسمبر 2026:** من المقرر تفعيل NU8 عند ارتفاع الكتلة 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) في حالة مسودة.
+> **الحالة في 19 ديسمبر 2026:** تم تفعيل NU8 على Mainnet عند الكتلة **3,685,000** في 17 ديسمبر 2026 الساعة 03:33 UTC (مساء 16 ديسمبر في المناطق الزمنية للولايات المتحدة). حدّدت [ZIP 280](https://zips.z.cash/zip-0280) هذا الارتفاع في 13 ديسمبر 2026؛ وما زالت حالته «مسودة». تم تفعيل NU8 على Testnet عند الكتلة 4,726,000.
 
 ## خلاصة سريعة
 
-- NU8 هي ترقية الشبكة التالية لـ Zcash [network upgrade](/start-here/network-upgrades). وتهدف إلى إعداد Zcash للحواسيب الكمية.
+- NU8 هي أحدث ترقية للشبكة لـ Zcash [network upgrade](/start-here/network-upgrades). وتهدف إلى إعداد Zcash للحواسيب الكمية.
 - يحصل ZEC الشفاف على نوع جديد من العناوين. لا يمكن إنفاق العملات المرسلة إليه إلا باستخدام **Bonsai**، وهو توقيع مبني على دوال التجزئة.
 - يصبح مجمّع **Sapling** مخصصًا للخروج فقط. لا يزال بإمكانك إنفاق عملات Sapling ونقلها، لكن لن تعود العملات الجديدة تدخل إليه.
 - تحصل المعاملات على تنسيق جديد هو **v7**. وتظل التنسيقات الأقدم صالحة.
-- تبقى الكتل عند 25 ثانية. ولم يُحدَّد بعد موعد للتفعيل على Mainnet.
+- تبقى الكتل عند 25 ثانية. وفُعّلت NU8 على Mainnet عند الكتلة 3,685,000 في 17 ديسمبر 2026.
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
 ## لمن هذا المحتوى
 
@@ -32,9 +32,9 @@
 
 تخيّل Zcash منزلًا له ثلاثة أبواب.
 
-- **واجهة المتجر الزجاجية** هي الجانب الشفاف. تعمل العناوين الشفافة (`t`) مثل عناوين Bitcoin، ويمكن للجميع الاطلاع على ما بداخلها. تقدّر التقارير الصحفية وجود نحو 7.45 مليون ZEC فيها، وقد انكشفت مفاتيحها العامة بالفعل ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
-- **الباب الجانبي** هو [Sapling](/zcash-tech/sapling)، مجمّع الحماية الأقدم.
-- **الخزنة** هي [Ironwood](/zcash-tech/ironwood)، مجمّع الحماية الأحدث. ويمكن نقل ملاحظاته إلى بروتوكول مستقبلي لما بعد الحوسبة الكمية.
+- **واجهة المتجر الزجاجية** هي الجانب الشفاف. تعمل العناوين الشفافة `t` مثل عناوين Bitcoin، ويمكن للجميع الاطلاع على ما بداخلها. تقدّر التقارير الصحفية وجود نحو 7.45 مليون ZEC فيها، وقد انكشفت مفاتيحها العامة بالفعل ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **الباب الجانبي** هو [Sapling](/zcash-tech/sapling)، المجمّع المحمي الأقدم.
+- **الخزنة** هي [Ironwood](/zcash-tech/ironwood)، المجمّع المحمي الأحدث. ويمكن نقل note الخاصة به إلى بروتوكول مستقبلي لما بعد الحوسبة الكمية.
 
 قد يتمكن حاسوب كمي كبير يومًا ما من كسر الأقفال القديمة، لأنها تعتمد على رياضيات المنحنيات الإهليلجية. ولا يوجد مثل هذا الحاسوب اليوم. ويفضّل مطورو Zcash تغيير الأقفال مبكرًا، قبل أن يحاول أحد فتح الباب.
 
@@ -71,9 +71,8 @@
 
 ## ما الذي لا تفعله NU8
 
-- لا تجعل مجمّعات الحماية محمية بالكامل من الحوسبة الكمية. يأتي هذا المجمّع في خطوة لاحقة، وتمهّد NU8 الطريق له.
+- لا تجعل المجمّعات المحمية محمية بالكامل من الحوسبة الكمية. يأتي هذا المجمّع في خطوة لاحقة، وتمهّد NU8 الطريق له.
 - تُبقي الكتل عند 25 ثانية، وهي السرعة التي حددتها [NU7](/zcash-tech/nu7) في 6 نوفمبر 2026. وقد أُسقطت فكرة جعل الكتل كل 20 ثانية.
-- ليس لها موعد على Mainnet. وسيُحدَّد ارتفاع التفعيل في ZIP 280 بعد اكتمال المواصفات.
 
 <br/>
 
@@ -81,7 +80,7 @@
 
 ### إذا كنت تملك ZEC
 
-لا شيء الآن. عندما يتوفر تحديث للمحفظة يدعم NU8 ويُحدَّد ارتفاع التفعيل:
+لا شيء الآن. عندما تُصدر محفظتك تحديثًا يدعم NU8:
 
 1. حدّث محفظتك.
 2. انقل العملات الشفافة إلى عنوانك الجديد المقاوم للحوسبة الكمية.
@@ -91,11 +90,19 @@
 
 ### إذا كنت تطوّر محفظة
 
-المرحلة الأولى: أضف معرّف فرع NU8، واستقِ ارتفاع التفعيل من عدة مصادر مستقلة، مثل مصدرين من أصل ثلاثة. المرحلة الثانية، بعد صدور المواصفات النهائية: دعم الاستلام على العناوين الجديدة، والأرصدة، والتوقيع، وبرامج Ledger وKeystone الثابتة، وأدوات الترحيل، والحماية من إعادة استخدام المفاتيح أحادية الاستخدام.
+المرحلة الأولى: NU8 نشط على Mainnet، لذا فإن معرّف الفرع وارتفاع التفعيل ثابتان. أضف دعم الاستلام على العناوين الجديدة، والأرصدة، والتوقيع، وبرامج Ledger وKeystone الثابتة، وأدوات الترحيل، والحماية من إعادة استخدام المفاتيح أحادية الاستخدام.
+
+### إذا كنت تدير عقدة
+
+كان NU8 نشطًا منذ الكتلة 3,685,000. توقفت إصدارات العقد التي لا تدعم NU8 للشبكة الرئيسية قبل ذلك الارتفاع، وانقطعت عن الشبكة، لذا حدّث إصدارك إن لم تكن قد فعلت ذلك بعد.
+
+- **Zebra**: يُفضّل استخدام الإصدار [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (أو 8.0.0). يتبع كلاهما NU8. يحظى الإصداران بالدعم حتى الكتلة 3,777,123 (نحو 12 يناير 2027).
+- **Zakura**: يُفضّل استخدام الإصدار [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (أو 1.10.1 / 1.10.0). تدعم جميعها Mainnet NU8. تنتهي فترة الدعم قرب الكتلة 3,728,739 (أواخر ديسمبر 2026).
+- **lightwalletd**: قم بالترقية إلى [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). لا تستطيع الإصدارات v0.6.3 وما قبلها تحليل معاملات V7، وتتوقف عن المزامنة عند الكتلة 3,685,000.
 
 ### إذا كنت تدير منصة تداول أو مجمّع تعدين
 
-لن يعود من الممكن دفع مكافآت الكتل إلى Sapling، وسيتوقف إرسال العملات الجديدة إلى Sapling للحماية. خطّط لاستخدام عناوين دفع Ironwood أو شفافة، ولنوع العناوين الجديد بعد اكتمال المواصفات.
+لم يعد من الممكن دفع مكافآت الكتل إلى Sapling، كما لم تعد حماية العملات الجديدة وإدخالها إلى Sapling تعمل. خطط لـ Ironwood أو لعناوين دفع شفافة، ولنوع العناوين الجديد.
 
 <br/>
 
@@ -122,13 +129,13 @@
 
 | المصطلح | المعنى بلغة بسيطة |
 |---|---|
-| NU8 | ترقية الشبكة التالية لـ Zcash، المحددة في ZIP 280 |
-| Post-quantum | مصمم لمقاومة هجمات حاسوب كمي كبير |
+| NU8 | أحدث ترقية لشبكة Zcash (فُعّلت على Mainnet عند الكتلة 3,685,000)، والمحددة في ZIP 280 |
+| Post-quantum | مصمم لمقاومة الهجمات التي تستخدم حاسوبًا كميًا كبيرًا |
 | Bonsai | مخطط توقيع مبني على دوال التجزئة، للعملات الشفافة (ZIP 274) |
 | Transparent address | عنوان عام يبدأ بـ `t` ويعمل مثل عنوان Bitcoin |
-| Sapling | مجمّع الحماية الأقدم، الذي سيصبح مخصصًا للخروج فقط |
-| Ironwood | مجمّع الحماية الأحدث، وموطن الملاحظات الخاصة ZEC |
-| v7 transaction | تنسيق المعاملات الجديد من ZIP 248 |
+| Sapling | المجمّع المحمي الأقدم، الذي سيصبح مخصصًا للخروج فقط |
+| Ironwood | المجمّع المحمي الأحدث، وهو موطن ZEC الخاصة |
+| v7 transaction | تنسيق المعاملة الجديد من ZIP 248 |
 | Consensus branch ID | الرقم الذي يحدد مجموعة من قواعد الشبكة |
 
 <br/>
