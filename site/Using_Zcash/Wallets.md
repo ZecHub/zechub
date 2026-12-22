@@ -7,7 +7,7 @@
 - Source Code: https://github.com/zodl-inc
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase | Viewing Keys | Hardware | Keystone | Ledger | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Keystone | Ledger | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Book | CrossPay | Flexa Payments | NEAR Intents | Offline Signing | Payment Request | Shielded Memo | Spend before Sync | TEX Address | Tor Support | Voting | OHTTP
 - NU7: Compatible
@@ -21,7 +21,7 @@
 - Status: Deprecated | Dropped Zcash support after the NU6.3 Ironwood upgrade (2026). The author's successor wallet is Zkool.
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling
 - Features: Address Book | Address Rotation | Cold Storage | Payment Request | Pool Transfer | Shielded Memo | TEX Address | WarpSync
 - Source: Open Source
@@ -32,7 +32,7 @@
 ![logo](/content-images/wallets/dizzy.webp "Dizzy")
 - Devices: Mobile | Desktop | Web
 - Operating System: Android | iOS | Windows | Linux | macOS | Browser
-- Wallet Support: Seed Phrase | Viewing Keys
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Sapling | Orchard | Ironwood
 - Features: Discord Bot
 - NU7: Not Verified
@@ -45,7 +45,7 @@
 - Source Code: https://github.com/zingolabs/zingo-mobile
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: Address Book | Financial Insights | Batch Payments (desktop only) | Payment Request | PepperSync | Shielded Memo | Swaps | TEX Address | Testnet Support
 - Nym Mixnet: Supported
@@ -59,7 +59,7 @@
 - Source Code: https://github.com/EdgeApp/edge-react-gui
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Automatic Shielding | Multi Coin | Shielded Memo | Spend before Sync | Swaps | TEX Address | ZNS Names
 - NU7: Compatible
@@ -72,7 +72,7 @@
 - Source Code: https://github.com/horizontalsystems/unstoppable-wallet-android
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: CrossPay | Multi Coin | Spend before Sync | Swaps | ZNS Names | TEX Address
 - NU7: Compatible
@@ -85,7 +85,7 @@
 - Status: Deprecated
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows
-- Wallet Support: Seed Phrase | Viewing Keys
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling | Orchard
 - Features: Address Book | Address Check | Address Rotation | Automatic Shielding | Payment Request | Shielded Memo | TEX Address | Testnet Support
 - Source: Closed Source
@@ -97,7 +97,7 @@
 - Source Code: https://github.com/hhanh00/zkool2
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Hardware | Ledger
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Rotation | Batch Payments | Encrypted Backup | Multisig - FROST | Multi Account | Offline Signing | Shielded Memo | Testnet Support | Tor Support | Voting | TEX Address
 - Nym Mixnet: Supported
@@ -112,7 +112,7 @@
 - Source Code: https://github.com/cake-tech/cake_wallet
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Address Book | Address Rotation | Automatic Shielding | Batch Payments | Multi Coin | Shielded Memo | Swaps | Tor Support
 - NU7: Compatible
@@ -125,7 +125,7 @@
 - Source Code: https://code.vergara.tech/Vergara_Tech/zenith
 - Devices: Desktop
 - Operating System: Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys | Full Node
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Full Node
 - Pools: Transparent | Sapling
 - Features: Address Book | RPC Interface | Shielded Memo | Testnet Support
 - NU7: Not Ready
@@ -138,7 +138,7 @@
 - Source Code: https://github.com/zingolabs/zingolib
 - Devices: Desktop
 - Operating System: Windows | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling | Ironwood
 - Features: Command Line Interface | PepperSync | Shielded Memo | TEX Address | Testnet Support
 - NU7: Compatible
@@ -151,7 +151,7 @@
 - Source Code: https://github.com/zcash/zallet
 - Devices: Desktop
 - Operating System: Linux | macOS
-- Wallet Support: Seed Phrase | Full Node | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address | Full Node | 24-Word Seed Phrase
 - Pools: Transparent | Sapling | Ironwood
 - Features: RPC Interface | Shielded Memo | TEX Address | Testnet Support
 - Stage: Beta
@@ -167,7 +167,7 @@
 - Status: Deprecated | End-of-life on 18 July 2026: it halts before NU6.3 and cannot follow the network. Use Zallet with a Zebra node.
 - Devices: Desktop
 - Operating System: Linux
-- Wallet Support: Seed Phrase | Viewing Keys | Full Node
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Full Node
 - Pools: Transparent | Sapling
 - Features: Address Rotation | Command Line Interface | RPC Interface | Shielded Memo | Testnet Support
 - Source: Open Source
@@ -179,7 +179,7 @@
 - Source Code: https://github.com/brave/brave-core
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase | 12-Word Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address | 12-Word Seed Phrase
 - Pools: Transparent | Ironwood
 - Features: Shielded Memo | Testnet Support
 - NU7: Not Ready
@@ -192,7 +192,7 @@
 - Source Code: https://github.com/ZcashCommunityGrants/WebZjs
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard
 - Features: Multi Coin
 - NU7: Not Verified
@@ -205,7 +205,7 @@
 - Source Code: https://github.com/zucchini-wallet/z-interface
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Swaps | ZNS Names | X Tipping
 - NU7: Compatible
@@ -218,7 +218,7 @@
 - Source Code: https://github.com/anoma/zillions
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Hardware | Keystone | Ledger
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Ironwood
 - Features: Multi Account | Payment Request | Pool Transfer | Shielded Memo
 - NU7: Compatible
@@ -280,7 +280,7 @@
 ![logo](/content-images/wallets/keystone.webp "Keystone")
 - Source Code: https://github.com/KeystoneHQ/keystone3-firmware/releases
 - Devices: Hardware
-- Wallet Support: Hardware | Keystone
+- Wallet Support: Hardware | Keystone | Unified Address
 - Pools: Transparent | Orchard | Ironwood
 - Features: Multi Coin | Voting
 - NU7: Compatible
@@ -344,7 +344,7 @@
 - Source Code: https://github.com/chainapsis/vizor-wallet
 - Devices: Mobile | Desktop
 - Operating System: Windows | macOS | Linux | Android | iOS
-- Wallet Support: Seed Phrase | Hardware | Keystone | Ledger | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | 24-Word Seed Phrase | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Gift Cards | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support | Voting | TEX Address
 - NU7: Compatible
@@ -358,7 +358,7 @@
 - Source Code: https://github.com/NoirWallet/noir-wallet
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase | Hardware | Keystone | Ledger
+- Wallet Support: Seed Phrase | Unified Address | Hardware | Keystone | Ledger | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: DApp Connections | Lending & Borrowing | Swaps | TEX Address | ZNS Names | Voting
 - NU7: Compatible
@@ -371,7 +371,7 @@
 - Source Code: https://github.com/steemleo/leodex-shielded
 - Devices: Mobile | Desktop | Web
 - Operating System: iOS | Windows | Linux | macOS | Browser
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Ironwood
 - Features: Multi Coin | NEAR Intents
 - NU7: Compatible
@@ -384,7 +384,7 @@
 - Source Code: https://github.com/ZLabcash/zapp
 - Devices: Mobile
 - Operating System: Android | iOS
-- Wallet Support: Seed Phrase | Viewing Keys
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling | Orchard | Ironwood | RAILGUN (0zkUSDC)
 - Features: Fiat Off-ramp | Messenger | NEAR Intents | P2P Payments | P2P Trading | Shielded Memo | TEX Address | Tor Support | Voting
 - NU7: Compatible
@@ -398,7 +398,7 @@
 - Source Code: https://github.com/zecrocks/zecd
 - Devices: Desktop
 - Operating System: Linux
-- Wallet Support: Seed Phrase | Viewing Keys | Spending Key | Full Node
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Encrypted Backup | RPC Interface | Shielded Memo
 - NU7: Compatible
@@ -410,7 +410,7 @@
 ![logo](/content-images/wallets/zend-zcash-wallet.webp "Zend:Zcash Wallet")
 - Devices: Mobile
 - Operating System: iOS
-- Wallet Support: Passkey
+- Wallet Support: Passkey | Unified Address
 - Pools: Transparent | Sapling
 - Features: No KYC | Shielded Memo
 - NU7: Not Ready
@@ -424,7 +424,7 @@
 - Source Code: https://github.com/LEONINE-DAO/Nozy-wallet
 - Devices: Mobile | Desktop | Web
 - Operating System: iOS | Windows | Linux | macOS | Browser
-- Wallet Support: Seed Phrase | Viewing Keys | Spending Key | Full Node | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Spending Key | Full Node | 24-Word Seed Phrase | Self-Custodial
 - Pools: Ironwood
 - Features: Address Book | I2P Support | Shielded Memo | Tor Support | Transaction Export
 - Nym Mixnet: Supported
@@ -440,7 +440,7 @@
 - Source Code: https://github.com/atmospherelabs-dev/zipher-app
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Linux | macOS
-- Wallet Support: Seed Phrase | Viewing Keys
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address
 - Pools: Transparent | Sapling
 - Features: AI Agent (MCP) | CipherPay | Command Line Interface | Multisig - FROST | NEAR Intents | Payment Request | Shielded Memo | Testnet Support
 - NU7: Not Ready
@@ -492,7 +492,7 @@
 - Source Code: https://github.com/rotkonetworks/zafu/
 - Devices: Web
 - Operating System: Windows | macOS | Linux
-- Wallet Support: Seed Phrase | Wallet Import | Viewing Keys | Cold Signing | Hardware | Keystone | 24-Word Seed Phrase | 12-Word Seed Phrase
+- Wallet Support: Seed Phrase | Wallet Import | Viewing Keys | Cold Signing | Self-Custodial | Unified Address | Hardware | Keystone | 24-Word Seed Phrase | 12-Word Seed Phrase
 - Pools: Transparent | Orchard | Ironwood | Penumbra Shielded
 - Features: Address Book | Automatic Shielding | Cross-Chain Bridge | DApp Connections | Encrypted Backup | Fiat Off-ramp | Multi Account | Multi Coin | Shielded Memo | Shielded Transactions | Shielded USDC | Swaps | Multisig - FROST | Messenger | NEAR Intents | Offline Signing | Payment Request | Pool Transfer | QR Payments | Reproducible Build | TEX Address | Testnet Support | Voting | TEX Address
 - Nym Mixnet: Supported
@@ -507,7 +507,7 @@
 - Source Code: https://github.com/laurel-cash/laurel
 - Devices: Mobile | Desktop
 - Operating System: Android | Windows | Linux
-- Wallet Support: 24-Word Seed Phrase | Wallet Import | Offline Signing | Viewing Keys
+- Wallet Support: 24-Word Seed Phrase | Wallet Import | Offline Signing | Viewing Keys | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: Shielded Transactions | QR Payments | Pool Transfers | Offline Signing | Encrypted Backup | TEX Address
 - NU7: Not Ready
@@ -521,7 +521,7 @@
 - Source Code: https://github.com/ChinmayGopal931/vizor-fork
 - Devices: Mobile | Desktop
 - Operating System: iOS | Android | Linux
-- Wallet Support: Seed Phrase | Keystone | Ledger | 24-Word Seed Phrase
+- Wallet Support: Seed Phrase | Self-Custodial | Keystone | Ledger | 24-Word Seed Phrase
 - Pools: Transparent | Sapling | Orchard | RAILGUN (0zkUSDC)
 - Features: Shielded Transactions | Shielded USDC | Atomic Swaps | Cross-Chain Bridge | Voting
 - NU7: Not Ready
@@ -535,7 +535,7 @@
 - Source Code: https://github.com/Kubudak90/Zcash-wallet
 - Devices: Web
 - Operating System: Browser
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address
 - Pools: Transparent | Sapling | Ironwood
 - Features: Address Rotation | Pool Transfer | Reproducible Build | Shielded Memo
 - NU7: Compatible
@@ -549,7 +549,7 @@
 - Source Code: https://github.com/0xOucan/leekwallet-zcash
 - Devices: Mobile | Desktop | Web | Hardware
 - Operating System: Android | Windows | Linux | macOS | Browser
-- Wallet Support: Seed Phrase | Viewing Keys | Hardware | Leek
+- Wallet Support: Seed Phrase | Viewing Keys | Unified Address | Hardware | Leek
 - Pools: Transparent | Orchard | Ironwood
 - Features: Address Check | NEAR Intents | Offline Signing | Shielded Memo | Testnet Support
 - NU7: Not Verified
@@ -591,7 +591,7 @@
  - Source Code: https://github.com/cake-tech/cupcake
 - Devices: Mobile | Hardware
  - Operating System: Android | iOS
- - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing
+ - Wallet Support: Seed Phrase | Offline Signing | QR Code Transaction Signing | Self-Custodial
  - Pools: Transparent | Sapling | Orchard | Ironwood
  - Features: Air-Gapped Signing | Shielded Transactions | On-Demand Shielding | QR Code Communication | Offline Private Key Storage
  - NU7: Ready
@@ -603,7 +603,7 @@
 ![logo](/content-images/wallets/wizard-wallet.webp "Wizard Wallet")
 - Devices: Mobile | Desktop
  - Operating System: Android | iOS | macOS
- - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Secure Key Storage
+ - Wallet Support: Seed Phrase | 24-Word Seed Phrase | Self-Custodial | Secure Key Storage
  - Pools: Transparent | Shielded (Pool Specification Not Disclosed)
  - Features: Private Payments | Shielded Transactions | Payment Requests | QR Code Payments | .zcash Names | Payment Notifications | Biometric Authentication
  - NU7: Not Verified
@@ -629,7 +629,7 @@
 ![logo](/content-images/wallets/atomic.webp "Atomic Wallet")
 - Devices: Mobile | Desktop
 - Operating System: Android | iOS | Windows | Linux | macOS
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Self-Custodial
 - Pools: Transparent
 - Features: Multi Coin | Swaps
 - NU7: Compatible
@@ -642,7 +642,7 @@
 - Source Code: https://github.com/OneKeyHQ/hardware-js-sdk
 - Devices: Mobile | Desktop | Hardware
 - Operating System: Android | iOS | macOS | Windows | Linux
-- Wallet Support: Self-Custodial | Hardware
+- Wallet Support: Self-Custodial | Hardware | Unified Address
 - Pools: Transparent | Shielded | Ironwood
 - Features: Multi-Chain | Swap | Hardware Wallet Signing | Air-Gap (QR) Signing | ZEC Support | Shielded Transactions
 - NU7: Not Verified
@@ -656,7 +656,7 @@
 - Source Code: https://github.com/piratecash/pcash-wallet
 - Devices: Mobile | Desktop
 - Operating System: Android | Windows | Linux | macOS
-- Wallet Support: Seed Phrase
+- Wallet Support: Seed Phrase | Unified Address | Self-Custodial
 - Pools: Transparent | Sapling | Orchard | Ironwood
 - Features: ZEC Support | Multi Coin | Shielded Memo | Shielded Transactions | Swaps
 - NU7: Compatible
