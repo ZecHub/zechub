@@ -68,9 +68,11 @@ The consensus rules ("JoinSplit Transfers", "Spend Transfers" and "Action Transf
 | Pool | Where the anchor is | Allowed anchor |
 |---|---|---|
 | Sprout | One per JoinSplit description | The final Sprout treestate of an earlier block, or the interstitial treestate left by an earlier JoinSplit in the same transaction |
-| Sapling | One per Spend description in v4, one shared field `anchorSapling` in v5 and v6 | The final Sapling treestate of an earlier block |
+| Sapling | One per Spend description in v4, one shared field `anchorSapling` from v5 on | The final Sapling treestate of an earlier block |
 | Orchard | One field `anchorOrchard` per transaction, present when there are Orchard Actions | The final Orchard treestate of an earlier block |
 | Ironwood | One field `anchorIronwood` per transaction, present when there are Ironwood Actions | The final Ironwood treestate of an earlier block |
+
+The Sprout and v4 entries describe the rules while those transactions were valid. [NU7](../zcash-tech/nu7) made version 4 transactions invalid ([ZIP 2003](https://zips.z.cash/zip-2003)), so Sprout notes can't be spent any more. Version 7 transactions, valid since [NU8](../zcash-tech/nu8) ([ZIP 248](https://zips.z.cash/zip-0248)), also carry one anchor for each pool they spend from.
 
 Two consequences are worth knowing:
 
@@ -89,7 +91,7 @@ A failed transaction does more harm than a delay. Its nullifiers have already be
 
 The anchor also says something about the spend: the note being spent existed by the anchor's block. With a fixed anchor depth, the anchor mostly reveals roughly when the transaction was built.
 
-[ZIP 229](https://zips.z.cash/zip-0229) changed where anchors are committed in v6 transactions. In v5 the anchors were part of the data that the transaction ID commits to. In v6 they are part of the authorizing data, alongside the proofs and signatures. ZIP 229 says this lets a transaction be re-anchored to a newer tree root "without changing the transaction ID", and lets a transaction be pre-authorized with spending keys before an anchor is chosen and the proofs are computed.
+[ZIP 229](https://zips.z.cash/zip-0229) changed where anchors are committed in v6 transactions. In v5 the anchors were part of the data that the transaction ID commits to. In v6 they are part of the authorizing data, alongside the proofs and signatures. ZIP 229 says this lets a transaction be re-anchored to a newer tree root "without changing the transaction ID", and lets a transaction be pre-authorized with spending keys before an anchor is chosen and the proofs are computed. Version 7 works the same way.
 
 ## Witnesses: what wallets have to keep
 
@@ -135,6 +137,8 @@ In Sapling and the Orchard protocol the proof only checks the Merkle path when t
 - [Zcash Protocol Specification](https://zips.z.cash/protocol/protocol.pdf): sections "Transactions and Treestates", "JoinSplit Transfers and Descriptions", "Spend Transfers, Output Transfers, and their Descriptions", "Action Transfers and their Descriptions", "Note Commitment Trees", "Merkle Path Validity", "Constants", "Merkle Tree Hash Function" and "Block Header Encoding and Consensus"
 - [ZIP 221: FlyClient - Consensus-Layer Changes](https://zips.z.cash/zip-0221)
 - [ZIP 229: Version 6 Transaction Format](https://zips.z.cash/zip-0229), "Separate state" and "Anchor commitment (version 6)"
+- [ZIP 248: Extensible Transaction Format](https://zips.z.cash/zip-0248) (version 7)
+- [ZIP 2003: Disallow version 4 transactions](https://zips.z.cash/zip-2003)
 - [ZIP 244: Transaction Identifier Non-Malleability](https://zips.z.cash/zip-0244), "Block Header Changes"
 - [ZIP 258: Deployment of the NU6.3 Network Upgrade](https://zips.z.cash/zip-0258)
 - [ZIP 315: Best Practices for Wallet Implementations](https://zips.z.cash/zip-0315) (draft), "Anchor selection"
