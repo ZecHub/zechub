@@ -41,7 +41,9 @@ sudo reboot
 ```
 
 ## Step 4: Install and run Zebra
-If you plan to run Zallet (Step 5 onward), use **Option C**. Zallet 0.1.0-beta.4 reads chain data straight from Zebra's state database through Zebra's indexer interface, which only exists in a `zebrad` built with the `indexer` feature ([Zallet Book: Reading chain state from a local zebrad](https://zcash.github.io/zallet/guide/setup.html#reading-chain-state-from-a-local-zebrad)). The Docker image and the pre-built binaries are built with Zebra's default release features only, so Options A and B give you a working node that Zallet cannot use.
+If you plan to run Zallet (Step 5 onward), use **Option C**. Zallet reads chain data straight from Zebra's state database through Zebra's indexer interface, which only exists in a `zebrad` built with the `indexer` feature ([Zallet Book: Reading chain state from a local zebrad](https://zcash.github.io/zallet/guide/setup.html#reading-chain-state-from-a-local-zebrad)). The Docker image and the pre-built binaries are built with Zebra's default release features only, so Options A and B give you a working node that Zallet cannot use.
+
+Whichever option you pick, run Zebra 8.0.0 or later. Older releases, including the 8.0.0 release candidates, cannot follow Mainnet past [NU8](/zcash-tech/nu8) (block 3,685,000, 17 December 2026). Zallet 0.1.0-beta.5 also needs Zebra 8.0.0 or later, because it reads that version's state format (v30).
 
 ### Option A — Docker (recommended)
 ```bash
@@ -86,7 +88,7 @@ Start it with `zebrad start`. Its startup log lists the compiled features; `inde
 **On sync time:** expect this to take a while — commonly-cited first-sync figures (roughly 2 hours) come from reference hardware that is more powerful than a Pi 4's CPU, so your actual sync time on real Pi 4 hardware will likely run longer.
 
 ## Step 5: Install Zallet
-Zallet is currently in **beta** (0.1.0-beta.4, released 1 November 2026) — expect breaking changes, and don't treat it as production-ready custody for significant funds yet.
+Zallet is currently in **beta** (0.1.0-beta.5, released 17 December 2026) — expect breaking changes, and don't treat it as production-ready custody for significant funds yet. Use beta.5 or later: it is the first release that follows NU8. If you already run beta.4, save a copy of the wallet with `zallet backup <file>` before you upgrade, because beta.4 cannot open the wallet database once beta.5 has opened it.
 
 ### Option A — Docker (recommended)
 ```bash
@@ -159,7 +161,7 @@ zallet -d /mnt/zcash-data/zallet start
 zallet -d /mnt/zcash-data/zallet migrate-zcashd-wallet --zcashd-datadir /path/to/old/zcashd/datadir \
   --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
-Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. Zallet 0.1.0-beta.4 uses the copy it ships with, so you don't need zcashd installed (`--zcashd-install-dir` picks the one from a zcashd install instead). If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
+Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. Zallet uses the copy it ships with, so you don't need zcashd installed (`--zcashd-install-dir` picks the one from a zcashd install instead). If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
 
 ## Step 10: Verify everything works
 ```bash
