@@ -14,54 +14,54 @@ En esta wiki hay mucha información. Esta página muestra por dónde empezar, qu
 
 <div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
 
-<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">First steps</p>
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Primeros pasos</p>
 
-**I am new to Zcash**
+**Soy nuevo en Zcash**
 
-Get up to speed on the basics before you handle any funds.
+Ponte al día con lo básico antes de manejar fondos.
 
-- 0: a first walkthrough
-- 1: where to keep learning
-- 2: what ZEC and Zcash are
+- 0: una primera guía paso a paso
+- 1: dónde seguir aprendiendo
+- 2: qué son ZEC y Zcash
 
 </div>
 
 <div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
 
-<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Hands on</p>
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">A la práctica</p>
 
 **Estoy listo para usar Zcash**
 
 Cuando hayas leído las páginas de introducción, aprende a guardar, enviar y recibir ZEC.
 
-- 3: step-by-step shielded use
-- 4: video walkthroughs of using ZEC
+- 3: uso blindado paso a paso
+- 4: vídeos paso a paso usando ZEC
 
 </div>
 
 <div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
 
-<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Community</p>
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Comunidad</p>
 
-**I am a Zcash community member**
+**Formo parte de la comunidad Zcash**
 
-The best way to stay current is to follow the newsletter and the community accounts.
+La mejor forma de estar al día es seguir el boletín y las cuentas de la comunidad.
 
-- 5: the weekly newsletter
-- 6: accounts worth following
+- 5: el boletín semanal
+- 6: cuentas que vale la pena seguir
 
 </div>
 
 <div className="flex h-full flex-col rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-3 [&_ul]:list-none [&_ul]:!pl-0 [&_li]:!my-0 [&_li]:border-t [&_li]:border-slate-200 [&_li]:py-2 dark:[&_li]:border-slate-700">
 
-<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Contribute</p>
+<p className="text-xs font-semibold uppercase tracking-wider text-brand dark:text-brand-soft">Contribuir</p>
 
-**I want to contribute to ZecHub**
+**Quiero contribuir a ZecHub**
 
-Learn what ZecHub is, then see how you can help build it.
+Descubre qué es ZecHub y luego mira cómo puedes ayudar a construirlo.
 
-- 7: the mission and the projects
-- 8: ways to help and how rewards work
+- 7: la misión y los proyectos
+- 8: formas de ayudar y cómo funcionan las recompensas
 
 </div>
 
@@ -71,14 +71,14 @@ Learn what ZecHub is, then see how you can help build it.
 
 <div className="hidden md:block">
 
-| Tab | What you will find |
+| Pestaña | Qué encontrarás |
 | --- | --- |
-| **Learn Zcash** | Concepts and background: what Zcash is, how privacy works, monetary policy, network upgrades and the research behind them |
-| **Use Zcash** | Practical use: wallets, buying ZEC, exchanges, spending, shielded pools, memos and mining |
-| **Ecosystem** | The people and projects around Zcash: organizations, community links, calls, media and events |
-| **Guides** | Step-by-step walkthroughs: running a node, wallet setup, payments, DeFi and developer tools |
-| **Network** | Live data and tools: the ecosystem dashboard, chain state explorer, protocol parameters and visualizers |
-| **DAO** | How ZecHub makes funding decisions and how to take part |
+| **Aprende Zcash** | Conceptos y contexto: qué es Zcash, cómo funciona la privacidad, política monetaria, actualizaciones de red y la investigación que hay detrás |
+| **Usa Zcash** | Uso práctico: billeteras, comprar ZEC, exchanges, gasto, pools blindados, memos y minería |
+| **Ecosistema** | Las personas y proyectos en torno a Zcash: organizaciones, enlaces comunitarios, llamadas, medios y eventos |
+| **Guías** | Guías paso a paso: ejecutar un nodo, configurar una billetera, pagos, DeFi y herramientas para desarrolladores |
+| **Red** | Datos en vivo y herramientas: el panel del ecosistema, explorador del estado de la cadena, parámetros del protocolo y visualizadores |
+| **DAO** | Cómo toma ZecHub las decisiones de financiación y cómo participar |
 
 </div>
 
@@ -86,41 +86,41 @@ Learn what ZecHub is, then see how you can help build it.
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
 
-**Learn Zcash**
+**Aprende Zcash**
 
-Concepts and background: what Zcash is, how privacy works, monetary policy, network upgrades and the research behind them.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
-
-**Use Zcash**
-
-Practical use: wallets, buying ZEC, exchanges, spending, shielded pools, memos and mining.
+Conceptos y contexto: qué es Zcash, cómo funciona la privacidad, política monetaria, actualizaciones de red y la investigación que hay detrás.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
 
-**Ecosystem**
+**Usa Zcash**
 
-The people and projects around Zcash: organizations, community links, calls, media and events.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
-
-**Guides**
-
-Step-by-step walkthroughs: running a node, wallet setup, payments, DeFi and developer tools.
+Uso práctico: billeteras, comprar ZEC, exchanges, gasto, pools blindados, memos y minería.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
 
-**Network**
+**Ecosistema**
 
-Live data and tools: the ecosystem dashboard, chain state explorer, protocol parameters and visualizers.
+Las personas y proyectos en torno a Zcash: organizaciones, enlaces comunitarios, llamadas, medios y eventos.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
+
+**Guías**
+
+Guías paso a paso: ejecutar un nodo, configurar una billetera, pagos, DeFi y herramientas para desarrolladores.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2 [&_ul]:!my-2">
+
+**Red**
+
+Datos en vivo y herramientas: el panel del ecosistema, explorador del estado de la cadena, parámetros del protocolo y visualizadores.
 
 </div>
 
@@ -128,7 +128,7 @@ Live data and tools: the ecosystem dashboard, chain state explorer, protocol par
 
 **DAO**
 
-How ZecHub makes funding decisions and how to take part.
+Cómo toma ZecHub las decisiones de financiación y cómo participar.
 
 </div>
 
