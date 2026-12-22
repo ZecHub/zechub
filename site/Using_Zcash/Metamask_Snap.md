@@ -6,6 +6,8 @@
 
 > Hold and send shielded ZEC from the MetaMask browser extension, using ChainSafe's Zcash Snap and the WebZjs web wallet.
 
+> **Don't deposit new ZEC yet (22 December 2026).** The published Snap (1.0.2) and the wallet at webzjs.red.dev support Zcash only up to the NU6.3 upgrade. Zcash has upgraded twice since: NU7 on 6 November and NU8 on 17 December. The network rejects transactions made for an older upgrade, so expect sends to fail until an update is out. ZEC you already hold there stays under your MetaMask recovery phrase, so keep that phrase safe. The red·bridge team, which now maintains the Snap, says its [NU7 update is waiting for a security audit](https://forum.zcashcommunity.com/t/zcash-elastic-subnet-bridge-on-avalanche/44220/130). Follow [NU8 support on GitHub](https://github.com/red-dev-inc/WebZjs/issues/38).
+
 ## TL;DR
 
 * The ChainSafe Zcash Snap adds shielded ZEC to MetaMask on desktop (Chrome, Edge, Firefox). No separate Zcash software is needed.
@@ -130,6 +132,7 @@ The WebZjs wallet reaches Zcash through `https://zjs.zec.rocks/mainnet`, a WebZj
 ## **6. Verify / Troubleshoot**
 
 > Check **WebZjs** for updated balances **(MetaMask has not listed ZEC directly)** .  
+> If a send fails, check the notice at the top of this page: Snap 1.0.2 doesn't support NU7 or NU8.  
 > If issues occur:
   ```
   - Confirm you have the official Snap (Zcash WebZjs Wallet, from the MetaMask Snaps Directory).  
