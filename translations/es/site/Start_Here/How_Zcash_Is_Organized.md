@@ -30,7 +30,7 @@ La Electric Coin Company lanzó Zcash en 2016 y empleó a gran parte del equipo 
 Esta estructura de dos pilares se mantuvo durante años, pero dependía de esa financiación compartida y de que las dos organizaciones se mantuvieran alineadas. A medida que evolucionó la financiación original del desarrollo y su futuro a largo plazo se volvió menos seguro, se hizo más apremiante la cuestión de cómo pagar el trabajo continuo. Esa cuestión de financiación subyace a muchos de los cambios posteriores y explica, en parte, por qué algunos equipos ahora recaudan capital externo mientras que otros dependen de subvenciones.
 ## La reorganización de 2026
 
-En enero de 2026, la estructura cambió drásticamente. El 7 de enero, Electric Coin Company, director ejecutivo, Josh Swihart anunció en X que todo el equipo de la empresa había renunciado.
+En enero de 2026, la estructura cambió drásticamente. El 7 de enero, el director ejecutivo de Electric Coin Company, Josh Swihart, anunció en X que todo el equipo de la empresa había renunciado.
 
 Bootstrap era una organización sin fines de lucro creada en 2020 para gobernar Electric Coin Company, que se había convertido en una filial de su propiedad absoluta. El desacuerdo entre el equipo de la empresa y esta junta se fue intensificando con el tiempo y abordó varios temas, entre ellos el rumbo de la organización, cómo debía financiarse el desarrollo y el futuro de la billetera Zashi, que el equipo quería trasladar a una empresa privada para captar capital externo. Swihart describió la salida como un despido constructivo, un término jurídico que significa que las condiciones se modificaron de manera tan drástica que, en la práctica, se obligó a los empleados a renunciar; también afirmó que la mayoría de la junta se había alejado de la misión de Zcash.
 
@@ -50,10 +50,10 @@ Hoy el trabajo se distribuye entre organizaciones independientes, cada una a car
 
 <div className="hidden md:block">
 
-| Organization | What it does | Read more |
+| Organización | Qué hace | Más información |
 | --- | --- | --- |
-| **ZODL** | The Zcash Open Development Lab, formed by the former Electric Coin Company team and led by Josh Swihart. It raised more than twenty five million dollars from outside investors and works on core protocol development, including the Halo 2 proving system that powers Zcash's newest shielded transactions, and on the ZODL wallet, a shielded by default mobile wallet formerly called Zashi. | 0 |
-| **Sovright** | A nonprofit formed by three former Bootstrap board members. It focuses on tools and support for the ecosystem, and built Argos, a tool to help early users recover funds stranded in an old, unmaintained wallet. | 1 |
+| **ZODL** | El Zcash Open Development Lab, formado por el antiguo equipo de Electric Coin Company y liderado por Josh Swihart. Recaudó más de veinticinco millones de dólares de inversores externos y trabaja en el desarrollo central del protocolo, incluido el sistema de pruebas Halo 2 que impulsa las transacciones blindadas más recientes de Zcash, y en la billetera ZODL, una billetera móvil blindada por defecto antes llamada Zashi. | 0 |
+| **Sovright** | Una organización sin fines de lucro formada por tres exmiembros de la junta de Bootstrap. Se centra en herramientas y apoyo para el ecosistema, y creó Argos, una herramienta para ayudar a los primeros usuarios a recuperar fondos atrapados en una billetera antigua y sin mantenimiento. | 1 |
 
 </div>
 
@@ -63,7 +63,7 @@ Hoy el trabajo se distribuye entre organizaciones independientes, cada una a car
 
 **ZODL**
 
-The Zcash Open Development Lab, formed by the former Electric Coin Company team and led by Josh Swihart. It raised more than twenty five million dollars from outside investors and works on core protocol development, including the Halo 2 proving system that powers Zcash's newest shielded transactions, and on the ZODL wallet, a shielded by default mobile wallet formerly called Zashi.
+El Zcash Open Development Lab, formado por el antiguo equipo de Electric Coin Company y liderado por Josh Swihart. Recaudó más de veinticinco millones de dólares de inversores externos y trabaja en el desarrollo central del protocolo, incluido el sistema de pruebas Halo 2 que impulsa las transacciones blindadas más recientes de Zcash, y en la billetera ZODL, una billetera móvil blindada por defecto antes llamada Zashi.
 
 2
 
@@ -73,7 +73,7 @@ The Zcash Open Development Lab, formed by the former Electric Coin Company team 
 
 **Sovright**
 
-A nonprofit formed by three former Bootstrap board members. It focuses on tools and support for the ecosystem, and built Argos, a tool to help early users recover funds stranded in an old, unmaintained wallet.
+Una organización sin fines de lucro formada por tres exmiembros de la junta de Bootstrap. Se centra en herramientas y apoyo para el ecosistema, y creó Argos, una herramienta para ayudar a los primeros usuarios a recuperar fondos atrapados en una billetera antigua y sin mantenimiento.
 
 3
 
@@ -85,11 +85,11 @@ A nonprofit formed by three former Bootstrap board members. It focuses on tools 
 
 <div className="hidden md:block">
 
-| Organization | What it does | Read more |
+| Organización | Qué hace | Más información |
 | --- | --- | --- |
-| **Zcash Foundation** | Maintains Zebra, the Rust node that becomes the network's primary node as the older zcashd client is retired. It also stewards the Zcash GitHub organization, the z.cash website, and the main Zcash account on X, and partners with ZecHub to help manage some of those assets. | 4 |
-| **Shielded Labs** | An independent, donation-funded nonprofit based in Switzerland. It focuses on research and long term sustainability, including the network sustainability mechanism that funds future development and the Crosslink work on adding proof of stake finality to Zcash, and it funded the security audit that discovered the Orchard pool vulnerability in 2026. | 5 |
-| **Electric Coin Company** | Remains part of the history as the organization that created and launched Zcash in 2016. | 6 |
+| **Zcash Foundation** | Mantiene Zebra, el nodo en Rust que se convierte en el nodo principal de la red a medida que se retira el antiguo cliente zcashd. También custodia la organización de Zcash en GitHub, el sitio web z.cash y la cuenta principal de Zcash en X, y colabora con ZecHub para ayudar a gestionar algunos de esos activos. | 4 |
+| **Shielded Labs** | Una organización independiente sin fines de lucro, financiada con donaciones y con sede en Suiza. Se centra en la investigación y la sostenibilidad a largo plazo, incluido el mecanismo de sostenibilidad de la red que financia el desarrollo futuro y el trabajo Crosslink para añadir finalidad proof of stake a Zcash, y financió la auditoría de seguridad que descubrió la vulnerabilidad del pool Orchard en 2026. | 5 |
+| **Electric Coin Company** | Sigue formando parte de la historia como la organización que creó y lanzó Zcash en 2016. | 6 |
 
 </div>
 
@@ -99,7 +99,7 @@ A nonprofit formed by three former Bootstrap board members. It focuses on tools 
 
 **Zcash Foundation**
 
-Maintains Zebra, the Rust node that becomes the network's primary node as the older zcashd client is retired. It also stewards the Zcash GitHub organization, the z.cash website, and the main Zcash account on X, and partners with ZecHub to help manage some of those assets.
+Mantiene Zebra, el nodo en Rust que se convierte en el nodo principal de la red a medida que se retira el antiguo cliente zcashd. También custodia la organización de Zcash en GitHub, el sitio web z.cash y la cuenta principal de Zcash en X, y colabora con ZecHub para ayudar a gestionar algunos de esos activos.
 
 7
 
@@ -109,7 +109,7 @@ Maintains Zebra, the Rust node that becomes the network's primary node as the ol
 
 **Shielded Labs**
 
-An independent, donation-funded nonprofit based in Switzerland. It focuses on research and long term sustainability, including the network sustainability mechanism that funds future development and the Crosslink work on adding proof of stake finality to Zcash, and it funded the security audit that discovered the Orchard pool vulnerability in 2026.
+Una organización independiente sin fines de lucro, financiada con donaciones y con sede en Suiza. Se centra en la investigación y la sostenibilidad a largo plazo, incluido el mecanismo de sostenibilidad de la red que financia el desarrollo futuro y el trabajo Crosslink para añadir finalidad proof of stake a Zcash, y financió la auditoría de seguridad que descubrió la vulnerabilidad del pool Orchard en 2026.
 
 8
 
@@ -119,7 +119,7 @@ An independent, donation-funded nonprofit based in Switzerland. It focuses on re
 
 **Electric Coin Company**
 
-Remains part of the history as the organization that created and launched Zcash in 2016.
+Sigue formando parte de la historia como la organización que creó y lanzó Zcash en 2016.
 
 9
 
@@ -131,10 +131,10 @@ Remains part of the history as the organization that created and launched Zcash 
 
 <div className="hidden md:block">
 
-| Organization | What it does | Read more |
+| Organización | Qué hace | Más información |
 | --- | --- | --- |
-| **Project Tachyon** | A scaling effort led by cryptographer Sean Bowe. It proposes a new way for wallets to sync with the blockchain, called oblivious synchronization, that shrinks transactions and, as a side effect, moves Zcash toward post-quantum privacy. | 10 |
-| **Valar Group** | A cryptography research and engineering lab working on the Zcash protocol for private, post-quantum digital cash at scale. It collaborates closely with Project Tachyon on the scaling and quantum work. | 11 |
+| **Project Tachyon** | Un esfuerzo de escalabilidad liderado por el criptógrafo Sean Bowe. Propone una nueva forma de que las billeteras se sincronicen con la blockchain, llamada sincronización ajena (oblivious synchronization), que reduce el tamaño de las transacciones y, como efecto secundario, acerca Zcash a la privacidad poscuántica. | 10 |
+| **Valar Group** | Un laboratorio de investigación e ingeniería criptográfica que trabaja en el protocolo Zcash para lograr dinero digital privado y poscuántico a gran escala. Colabora estrechamente con Project Tachyon en el trabajo de escalabilidad y computación cuántica. | 11 |
 
 </div>
 
@@ -144,7 +144,7 @@ Remains part of the history as the organization that created and launched Zcash 
 
 **Project Tachyon**
 
-A scaling effort led by cryptographer Sean Bowe. It proposes a new way for wallets to sync with the blockchain, called oblivious synchronization, that shrinks transactions and, as a side effect, moves Zcash toward post-quantum privacy.
+Un esfuerzo de escalabilidad liderado por el criptógrafo Sean Bowe. Propone una nueva forma de que las billeteras se sincronicen con la blockchain, llamada sincronización ajena (oblivious synchronization), que reduce el tamaño de las transacciones y, como efecto secundario, acerca Zcash a la privacidad poscuántica.
 
 12
 
@@ -154,7 +154,7 @@ A scaling effort led by cryptographer Sean Bowe. It proposes a new way for walle
 
 **Valar Group**
 
-A cryptography research and engineering lab working on the Zcash protocol for private, post-quantum digital cash at scale. It collaborates closely with Project Tachyon on the scaling and quantum work.
+Un laboratorio de investigación e ingeniería criptográfica que trabaja en el protocolo Zcash para lograr dinero digital privado y poscuántico a gran escala. Colabora estrechamente con Project Tachyon en el trabajo de escalabilidad y computación cuántica.
 
 13
 
@@ -166,9 +166,9 @@ A cryptography research and engineering lab working on the Zcash protocol for pr
 
 <div className="hidden md:block">
 
-| Organization | What it does | Read more |
+| Organización | Qué hace | Más información |
 | --- | --- | --- |
-| **Obscura Labs** | An independent organization registered in Nigeria, focused on Africa and emerging markets, building infrastructure and adoption pathways. | 14 |
+| **Obscura Labs** | Una organización independiente registrada en Nigeria, centrada en África y los mercados emergentes, que construye infraestructura y vías de adopción. | 14 |
 
 </div>
 
@@ -178,7 +178,7 @@ A cryptography research and engineering lab working on the Zcash protocol for pr
 
 **Obscura Labs**
 
-An independent organization registered in Nigeria, focused on Africa and emerging markets, building infrastructure and adoption pathways.
+Una organización independiente registrada en Nigeria, centrada en África y los mercados emergentes, que construye infraestructura y vías de adopción.
 
 15
 
@@ -190,9 +190,9 @@ An independent organization registered in Nigeria, focused on Africa and emergin
 
 <div className="hidden md:block">
 
-| Organization | What it does | Read more |
+| Organización | Qué hace | Más información |
 | --- | --- | --- |
-| **ZecHub** | A decentralized education hub for Zcash. Community members work together to create, validate, and promote content that helps people understand the ecosystem and learn how to participate, through tutorials, wiki documentation, a podcast, and a weekly newsletter. The wiki you are reading now is part of ZecHub, and the Zcash Foundation partners with it to help manage some community resources. | 16 |
+| **ZecHub** | Un centro educativo descentralizado para Zcash. Los miembros de la comunidad trabajan juntos para crear, validar y promover contenido que ayuda a entender el ecosistema y a aprender a participar, mediante tutoriales, documentación wiki, un podcast y un boletín semanal. La wiki que estás leyendo forma parte de ZecHub, y la Zcash Foundation colabora con ella para ayudar a gestionar algunos recursos comunitarios. | 16 |
 
 </div>
 
@@ -202,7 +202,7 @@ An independent organization registered in Nigeria, focused on Africa and emergin
 
 **ZecHub**
 
-A decentralized education hub for Zcash. Community members work together to create, validate, and promote content that helps people understand the ecosystem and learn how to participate, through tutorials, wiki documentation, a podcast, and a weekly newsletter. The wiki you are reading now is part of ZecHub, and the Zcash Foundation partners with it to help manage some community resources.
+Un centro educativo descentralizado para Zcash. Los miembros de la comunidad trabajan juntos para crear, validar y promover contenido que ayuda a entender el ecosistema y a aprender a participar, mediante tutoriales, documentación wiki, un podcast y un boletín semanal. La wiki que estás leyendo forma parte de ZecHub, y la Zcash Foundation colabora con ella para ayudar a gestionar algunos recursos comunitarios.
 
 17
 
@@ -210,14 +210,14 @@ A decentralized education hub for Zcash. Community members work together to crea
 
 </div>
 
-### Financiamiento
+### Financiación
 
 <div className="hidden md:block">
 
-| Organization | What it does | Read more |
+| Organización | Qué hace | Más información |
 | --- | --- | --- |
-| **Zcash Community Grants** | Funds independent contributors and community projects from a portion of the block reward, spreading work across many teams beyond the core organizations. | 18 |
-| **Financial Privacy Foundation** | Supports the Zcash ecosystem and community projects. | 19 |
+| **Zcash Community Grants** | Financia a contribuidores independientes y proyectos comunitarios con una parte de la recompensa de bloque, repartiendo el trabajo entre muchos equipos más allá de las organizaciones centrales. | 18 |
+| **Financial Privacy Foundation** | Apoya el ecosistema Zcash y los proyectos comunitarios. | 19 |
 
 </div>
 
@@ -227,7 +227,7 @@ A decentralized education hub for Zcash. Community members work together to crea
 
 **Zcash Community Grants**
 
-Funds independent contributors and community projects from a portion of the block reward, spreading work across many teams beyond the core organizations.
+Financia a contribuidores independientes y proyectos comunitarios con una parte de la recompensa de bloque, repartiendo el trabajo entre muchos equipos más allá de las organizaciones centrales.
 
 20
 
@@ -237,7 +237,7 @@ Funds independent contributors and community projects from a portion of the bloc
 
 **Financial Privacy Foundation**
 
-Supports the Zcash ecosystem and community projects.
+Apoya el ecosistema Zcash y los proyectos comunitarios.
 
 21
 
@@ -245,19 +245,19 @@ Supports the Zcash ecosystem and community projects.
 
 </div>
 
-Todas estas organizaciones mantienen repositorios de código abierto, por lo que cualquiera puede leer, revisar y aprovechar su trabajo. Y las organizaciones no son toda la historia. Muchas contribuciones importantes provienen de personas y empresas contratadas que reciben financiamiento mediante subvenciones, no solo de las organizaciones principales. Junto a ellas están los equipos de billeteras, las comunidades regionales, los desarrolladores independientes y los inversores que poseen y respaldan ZEC sin desarrollar el protocolo. La lista anterior es la columna vertebral, no el panorama completo.
+Todas estas organizaciones mantienen repositorios de código abierto, por lo que cualquiera puede leer, revisar y aprovechar su trabajo. Y las organizaciones no son toda la historia. Muchas contribuciones importantes provienen de personas y empresas contratadas que reciben financiación mediante subvenciones, no solo de las organizaciones principales. Junto a ellas están los equipos de billeteras, las comunidades regionales, los desarrolladores independientes y los inversores que poseen y respaldan ZEC sin desarrollar el protocolo. La lista anterior es la columna vertebral, no el panorama completo.
 ## Por dónde empezar como recién llegado
 
 La organización que te interese depende de lo que quieras hacer.
 
 <div className="hidden md:block">
 
-| If you want to… | Look to |
+| Si quieres… | Acude a |
 | --- | --- |
-| To use Zcash, you want a wallet | ZODL and its wallet are a natural starting point |
-| To run a node or understand the network software | The Zcash Foundation and its Zebra node |
-| To fund a project or contribute paid work | Zcash Community Grants |
-| To follow research and the future of the protocol | Shielded Labs, Project Tachyon, and the Valar Group |
+| Usar Zcash: quieres una billetera | ZODL y su billetera son un punto de partida natural |
+| Ejecutar un nodo o entender el software de la red | La Zcash Foundation y su nodo Zebra |
+| Financiar un proyecto o aportar trabajo remunerado | Zcash Community Grants |
+| Seguir la investigación y el futuro del protocolo | Shielded Labs, Project Tachyon y Valar Group |
 
 </div>
 
@@ -265,23 +265,23 @@ La organización que te interese depende de lo que quieras hacer.
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**To use Zcash, you want a wallet**
+**Usar Zcash: quieres una billetera**
 
-ZODL and its wallet are a natural starting point.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**To run a node or understand the network software**
-
-The Zcash Foundation and its Zebra node.
+ZODL y su billetera son un punto de partida natural.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**To fund a project or contribute paid work**
+**Ejecutar un nodo o entender el software de la red**
+
+La Zcash Foundation y su nodo Zebra.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Financiar un proyecto o aportar trabajo remunerado**
 
 Zcash Community Grants.
 
@@ -289,9 +289,9 @@ Zcash Community Grants.
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**To follow research and the future of the protocol**
+**Seguir la investigación y el futuro del protocolo**
 
-Shielded Labs, Project Tachyon, and the Valar Group.
+Shielded Labs, Project Tachyon y Valar Group.
 
 </div>
 
