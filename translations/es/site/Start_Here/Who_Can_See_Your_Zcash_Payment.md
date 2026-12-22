@@ -18,16 +18,16 @@ La imagen de abajo muestra ambas.
 
 ## Primera elección: qué dirección
 
-Cada Zcash payment se mueve entre dos direcciones, y cada una puede ser transparente o protegida. Eso da lugar a cuatro rutas, y cada una revela una cantidad distinta de información.
+Cada pago de Zcash se mueve entre dos direcciones, y cada una puede ser transparente o blindada. Eso da lugar a cuatro rutas, y cada una revela una cantidad distinta de información.
 
 <div className="hidden md:block">
 
-| From | To | Sender | Receiver | Amount |
+| De | A | Remitente | Receptor | Importe |
 | --- | --- | --- | --- | --- |
-| Transparent | Transparent | Public | Public | Public |
-| Transparent | Shielded | Public | Hidden | Public |
-| Shielded | Transparent | Hidden | Public | Public |
-| Shielded | Shielded | Hidden | Hidden | Hidden |
+| Transparente | Transparente | Público | Público | Público |
+| Transparente | Blindada | Público | Oculto | Público |
+| Blindada | Transparente | Oculto | Público | Público |
+| Blindada | Blindada | Oculto | Oculto | Oculto |
 
 </div>
 
@@ -35,49 +35,49 @@ Cada Zcash payment se mueve entre dos direcciones, y cada una puede ser transpar
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Transparent to Transparent**
+**Transparente a transparente**
 
-Sender: Public
+Remitente: público
 
-Receiver: Public
+Receptor: público
 
-Amount: Public
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**Transparent to Shielded**
-
-Sender: Public
-
-Receiver: Hidden
-
-Amount: Public
+Importe: público
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Shielded to Transparent**
+**Transparente a blindada**
 
-Sender: Hidden
+Remitente: público
 
-Receiver: Public
+Receptor: oculto
 
-Amount: Public
+Importe: público
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Shielded to Shielded**
+**Blindada a transparente**
 
-Sender: Hidden
+Remitente: oculto
 
-Receiver: Hidden
+Receptor: público
 
-Amount: Hidden
+Importe: público
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Blindada a blindada**
+
+Remitente: oculto
+
+Receptor: oculto
+
+Importe: oculto
 
 </div>
 
@@ -85,9 +85,9 @@ Amount: Hidden
 
 La comisión es pública en todos los casos.
 
-El patrón es más sencillo de lo que parece: **todo lo que toca una dirección transparente se vuelve público.** Un pago que permanece dentro del pool protegido durante todo el recorrido no revela nada, salvo la comisión.
+El patrón es más sencillo de lo que parece: **todo lo que toca una dirección transparente se vuelve público.** Un pago que permanece dentro del pool blindado durante todo el recorrido no revela nada, salvo la comisión.
 
-Esto es especialmente importante cuando retiras fondos de una plataforma de intercambio. Muchas plataformas solo envían fondos a direcciones transparentes, por lo que el retiro es público. Protege los fondos tú mismo en cuanto lleguen, antes de gastarlos.
+Esto es especialmente importante cuando retiras fondos de una plataforma de intercambio. Muchos exchanges solo envían fondos a direcciones transparentes, por lo que el retiro es público. Blinda los fondos tú mismo en cuanto lleguen, antes de gastarlos.
 
 Para ver en más detalle qué lee exactamente un explorador, consulta [Qué puede ver un explorador de bloques](/zcash-tech/what-a-block-explorer-can-see).
 
@@ -95,15 +95,15 @@ Para ver en más detalle qué lee exactamente un explorador, consulta [Qué pued
 
 ## Segunda elección: quién recibe una clave
 
-Una privacidad que nunca puedes revelar no sirve. A veces necesitas demostrar algo a un contable, un auditor o una oficina tributaria. Zcash se encarga de esto sin pedirte que renuncies al control.
+Una privacidad que nunca puedes revelar no sirve. A veces necesitas demostrar algo a un contable, un auditor o la administración tributaria. Zcash se encarga de esto sin pedirte que renuncies al control.
 
 <div className="hidden md:block">
 
-| Key | What it can do | Who gets it |
+| Clave | Qué puede hacer | Quién la recibe |
 | --- | --- | --- |
-| **Spending key** | Sees everything and moves funds. This is the money. | Nobody. It stays with you and is never shared, for any reason. |
-| **Full Viewing Key** | Read-only. Shows incoming and outgoing activity and balances, but cannot spend a single zatoshi. | An auditor or accountant. |
-| **Incoming Viewing Key** | Narrower still: shows only payments arriving. | An exchange or a merchant that needs to confirm a deposit landed, while the spending key stays on hardware that never touches the internet. |
+| **Clave de gasto** | Lo ve todo y mueve los fondos. Es el dinero en sí. | Nadie. Se queda contigo y nunca se comparte, por ningún motivo. |
+| **Clave de visualización completa** | Solo lectura. Muestra la actividad entrante y saliente y los saldos, pero no puede gastar ni un solo zatoshi. | Un auditor o un contable. |
+| **Clave de visualización entrante** | Aún más limitada: solo muestra los pagos que llegan. | Un exchange o un comercio que necesita confirmar que un depósito llegó, mientras la clave de gasto permanece en un hardware que nunca toca internet. |
 
 </div>
 
@@ -111,31 +111,31 @@ Una privacidad que nunca puedes revelar no sirve. A veces necesitas demostrar al
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Spending key**
+**Clave de gasto**
 
-Sees everything and moves funds. This is the money.
+Lo ve todo y mueve los fondos. Es el dinero en sí.
 
-*Who gets it:* Nobody. It stays with you and is never shared, for any reason.
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**Full Viewing Key**
-
-Read-only. Shows incoming and outgoing activity and balances, but cannot spend a single zatoshi.
-
-*Who gets it:* An auditor or accountant.
+*Quién la recibe:* Nadie. Se queda contigo y nunca se comparte, por ningún motivo.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Incoming Viewing Key**
+**Clave de visualización completa**
 
-Narrower still: shows only payments arriving.
+Solo lectura. Muestra la actividad entrante y saliente y los saldos, pero no puede gastar ni un solo zatoshi.
 
-*Who gets it:* An exchange or a merchant that needs to confirm a deposit landed, while the spending key stays on hardware that never touches the internet.
+*Quién la recibe:* Un auditor o un contable.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Clave de visualización entrante**
+
+Aún más limitada: solo muestra los pagos que llegan.
+
+*Quién la recibe:* Un exchange o un comercio que necesita confirmar que un depósito llegó, mientras la clave de gasto permanece en un hardware que nunca toca internet.
 
 </div>
 
