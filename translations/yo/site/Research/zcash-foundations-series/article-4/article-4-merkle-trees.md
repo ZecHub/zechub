@@ -17,7 +17,7 @@
 
 Ìṣòro méjì ló máa ń yọjú nígbà tó o bá ní àkọsílẹ̀ àwọn àdéhùn tó o fẹ́ ṣe fún gbogbo èèyàn.
 
-** Ìṣòro àkọ́kọ́: àìlábòsí ní òṣùwọ̀n.** Bí ìtòlẹ́sẹẹsẹ náà bá ní àwọn àkọsílẹ̀ mílíọ̀nù mẹ́ta, báwo ni ẹnikẹ́ni ṣe lè fìdí rẹ̀ múlẹ̀ pé *kò sí ìkankan* tí a ti yí padà ní ìkọ̀kọ̀?
+** Ìṣòro àkọ́kọ́: àìlábòsí ní òṣùwọ̀n.** Bí ìtòlẹ́sẹẹsẹ náà bá ní àwọn àkọsílẹ̀ 300 mílíọ̀nù, báwo ni ẹnikẹ́ni ṣe lè fìdí rẹ̀ múlẹ̀ pé *kò sí ìkankan* tí a ti yí padà ní ìkọ̀kọ̀?
 
 **Problem two: private membership.** To spend a note (Article 0), you must prove your commitment is genuinely on the board. But if you point at it ("it's entry number 4,201,337!"), you've just deanonymized yourself. You need to prove *"my envelope is somewhere on this board"* without revealing **which** one.
 
@@ -81,7 +81,7 @@ Tí a bá kà á sí ojúlówó: èyí ń fún wa ní `1b3faa3fcc5e...`, èyí t
 
 Ohun méjì ló mú kí èyí lágbára:
 
-- **Ó kéré.** fún ewé mẹ́rin o pèsè hash méjì. fún igi kan tí ó ní `n` àwọn ewé tí o fi ń pèsè nǹkan bí ìdìpọ̀ méjì. fún bílíọ̀nù ewé, èyí jẹ́ nǹkan bí ọ̀ọ́dúnrún ìdìpò̀, kì í ṣe bílíọ̀nù. ẹ̀rí náà kò fi bẹ́ẹ̀ pọ̀ bí igi náà ṣe ń pọ̀ sí i.
+- **Ó kéré.** fún ewé mẹ́rin o pèsè hash méjì. fún igi kan tí ó ní `n` àwọn ewé tí o fi ń pèsè nǹkan bí ìdìpọ̀ méjì. fún bílíọ̀nù ewé, èyí jẹ́ nǹkan bí 30 ìdìpò̀, kì í ṣe bílíọ̀nù. ẹ̀rí náà kò fi bẹ́ẹ̀ pọ̀ bí igi náà ṣe ń pọ̀ sí i.
 - **O jẹ irugbin ti asiri.** Ẹri naa fihan pe ewe rẹ wa * ibikan * ninu igi. Nigbati a ba ṣe ayẹwo kanna * inu ẹri-imọ-noleri* (Abala 5), paapaa ọna funrararẹ ti farapamọ, nitorinaa o fihan "akọsilẹ mi wa ninu igi" lakoko ti ko ṣe afihan akọsilẹ tabi ipo rẹ. Iyẹn yanju iṣoro ni kikun meji.
 
 ---

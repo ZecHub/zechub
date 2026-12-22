@@ -44,7 +44,7 @@ Ohun mẹ́ta ló ṣẹlẹ̀ láìpẹ́ yìí tó jẹ́ kókó pàtàkì nínú 
 
 1. ** Ayé kò lópin.** Ìpò méjìlá péré ló wà, láìka iye ìgbà tó o bá kà á sí.
 2. **O lè fi wákàtí kún un lójoojúmọ́; o máa ń dé ibi tí aago wà nígbà gbogbo.
-3. **Iwọn ti dẹkun pataki.** "Aago mẹta" ko sọ fun ọ boya o ka wakati mẹta tabi mẹẹdogun tabi mẹrindinlọgbọn.
+3. **Iwọn ti dẹkun pataki.** "Aago mẹta" ko sọ fun ọ boya o ka iye wákàtí mẹta tàbí 15 tàbí 27.
 
 Ìṣirò yìí ní orúkọ kan: "ìṣirọ̀ modulu". Wákàtí náà ń ṣiṣẹ́ "módulo 12," tí a kọ **mod 12**. Àwọn onímọ̀ ìṣirò fẹ́ràn láti ka àwọn ipò tí ó bẹ̀rẹ̀ láti 0, nítorí náà "wákàtí mod 12" ní àwọn ipò `0, 1, 2, ..., 11`. Aago mod 7 yoo ni awọn ipo `0` láti inú `6`.
 
