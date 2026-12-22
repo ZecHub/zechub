@@ -94,8 +94,7 @@ ___
 - Paires : ALL/ZEC
 - Prise en charge : Transparent | Dépôts protégés vers une adresse unifiée émise par Gemini (depuis novembre 2026) | Retraits protégés et unifiés
 - Délai de dépôt : 10 minutes
-- Ironwood : Dépôts et retraits protégés pris en charge
-___
+- Ironwood : Prise en charge des dépôts et retraits protégés
 
 ### [HTX](https://www.htx.com)
 

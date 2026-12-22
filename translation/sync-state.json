@@ -6117,7 +6117,7 @@
       "src_commit": "5b637b685189abd6c97e4e13325c5e2f79f954eb",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra+srvbase",
+      "tool": "codex/gpt-5.6-terra+srvbase+stampfix",
       "edited": false,
       "served_hash": "sha256:37117e045401de207903d57b4519040ecc7de568a67721ba230c50139d3866f8",
       "served_slug": "zero-to-zero-knowledge/zcash-addresses"
@@ -16085,7 +16085,7 @@
       "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+stampfix",
+      "tool": "codex/openai/gpt-6-luna+stampfix+linkrepair",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -27287,7 +27287,7 @@
       "src_commit": "ea0a8fa665e1f950b6821b8d9897d2e4e9d9a0b0",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+stampfix",
       "edited": false,
       "served_hash": "sha256:fea476b38d04b27447cd72b8c617ab2295a823fa88a298091578b725d02afbc9",
       "served_slug": "start-here/network-upgrades"
@@ -27411,7 +27411,7 @@
       "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+stampfix",
+      "tool": "codex/openai/gpt-6-luna+stampfix+linkrepair",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -27546,7 +27546,7 @@
       "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false,
       "served_hash": "sha256:3ff41344659ede5ac02807fd3dadfcdf8bbdb64a0d224cc7181fa4ef33dd2428",
       "served_slug": "using-zcash/testnet"
@@ -28653,11 +28653,11 @@
       "served_hash": "sha256:10211fd27c41e44bfc8c4789a91cc7f672cac8a667ef1082cb108f4684473394"
     },
     "contribute/Community_Infrastructure.md": {
-      "src": "sha256:9a12d99d3a652d834bbeb2ab51009686470173c2bbcc37171e62c48b28019c4f",
-      "src_commit": "75664e841f62f7aec7225e42dba43b63a284d576",
+      "src": "sha256:d42b4e00cf2421ec7384814d7cee00769ba6e747b3b6e95154ec18891866b545",
+      "src_commit": "cfe3d984a4b9b9b54ed89c508c258eb83a4fcdc7",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "contribute/Contributing_Guide.md": {
@@ -29622,7 +29622,7 @@
       "src_commit": "687468b504157f8bf70059753328e5bfc0c7bfb5",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna+stampfix",
+      "tool": "codex/openai/gpt-6-luna+stampfix+linkrepair",
       "edited": false
     },
     "Using_Zcash/DEX.md": {
@@ -29756,7 +29756,7 @@
       "src_commit": "95c47a8894d3f004e0e74a57485ff378de019f0b",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
+      "tool": "codex/gpt-5.6-terra+stampfix",
       "edited": false,
       "served_hash": "sha256:3ff41344659ede5ac02807fd3dadfcdf8bbdb64a0d224cc7181fa4ef33dd2428",
       "served_slug": "using-zcash/testnet"
@@ -34714,7 +34714,7 @@
       "src_commit": "504a55afedbe84a240b5c614903175c25b491d01",
       "engine": "llm",
       "mode": "full",
-      "tool": "openai/gpt-6-luna",
+      "tool": "openai/gpt-6-luna+stampfix",
       "edited": false,
       "served_hash": "sha256:407a0777956fbeedb59893d8720464d41fe2ea0ee3d3ea15c9cdee754c2b2211"
     },
@@ -35382,11 +35382,11 @@
       "served_hash": "sha256:10211fd27c41e44bfc8c4789a91cc7f672cac8a667ef1082cb108f4684473394"
     },
     "contribute/Community_Infrastructure.md": {
-      "src": "sha256:9a12d99d3a652d834bbeb2ab51009686470173c2bbcc37171e62c48b28019c4f",
-      "src_commit": "795827eec459c45e74b4dbeb93bcce67bb906e32",
+      "src": "sha256:d42b4e00cf2421ec7384814d7cee00769ba6e747b3b6e95154ec18891866b545",
+      "src_commit": "cfe3d984a4b9b9b54ed89c508c258eb83a4fcdc7",
       "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
+      "mode": "diff",
+      "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
     "contribute/Contributing_Guide.md": {
@@ -36939,7 +36939,7 @@
       "src_commit": "fa2449f9585f8ecc4efa4ea20d4a150e0928ae67",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna+codex-ru-editorial-2026-12-02+codex-ru-editorial-2026-12-03+srvbase",
+      "tool": "codex/gpt-6-luna+codex-ru-editorial-2026-12-02+codex-ru-editorial-2026-12-03+srvbase+stampfix",
       "edited": false,
       "served_hash": "sha256:407a0777956fbeedb59893d8720464d41fe2ea0ee3d3ea15c9cdee754c2b2211",
       "served_slug": "zcash-tech/crosslink-protocol"
@@ -47734,14 +47734,12 @@
       "edited": false
     },
     "Using_Zcash/Metamask_Snap.md": {
-      "src": "sha256:a7bf3063fd468e2bbc4337c42c141fbb80e39a65862a1e92ed73f140770ce102",
-      "src_commit": "9f9c9d291788bb0867d58175949e124793567a06",
+      "src": "sha256:35fdc8f204328a43dda074aa98819419869b0763876457e5bd1fbcaaecff38bc",
+      "src_commit": "cfe3d984a4b9b9b54ed89c508c258eb83a4fcdc7",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/gpt-6-luna+srvbase+stampfix+handfix",
-      "edited": false,
-      "served_hash": "sha256:033e52704d1ecfea463e4d4ebd3477276d3dc707df44453807065ac127bec607",
-      "served_slug": "using-zcash/metamask-snap"
+      "tool": "codex/gpt-5.6-terra",
+      "edited": false
     },
     "Using_Zcash/Mobile_Top_Ups.md": {
       "src": "sha256:4036be5900fcdb4438fef185cc50be40abc325107360166f2ffa49c3bbdd301f",
