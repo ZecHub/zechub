@@ -72,6 +72,7 @@ This installs a pre-built `aarch64` binary — no compiling required.
 # Rust: see Option B. Build dependencies from Zebra's README ("Manual Install"):
 sudo apt install -y clang libclang-dev protobuf-compiler
 cargo install --locked zebrad --features indexer
+mkdir -p ~/.config
 zebrad generate -o ~/.config/zebrad.toml
 ```
 This compiles Zebra on the Pi itself, which takes far longer than installing a pre-built binary. Then set these values in the existing sections of `~/.config/zebrad.toml`, which is where `zebrad` looks for its config by default:
@@ -100,10 +101,10 @@ This image supports ARM64 (via a Nix-based build) and runs from a minimal, shell
 ```bash
 # Requires Rust 1.95+ (see Step 4B for rustup install)
 sudo apt install -y clang libclang-dev protobuf-compiler
-cargo install --locked --git https://github.com/zcash/zallet.git zallet-zebra --features rpc-cli,zcashd-import
+CARGO_TARGET_DIR="$HOME/zallet-build" cargo install --locked --git https://github.com/zcash/zallet.git zallet-zebra --features rpc-cli,zcashd-import
 cargo install --locked --git https://github.com/zcash/zallet.git zallet
 ```
-Zallet is two binaries: `zallet`, a launcher, and `zallet-zebra`, the backend it runs. Install both; the launcher alone stops with "failed to run the backend binary `zallet-zebra`". The `zcashd-import` feature provides the migration commands in Steps 6 and 9 and is off by default in a source build. Zallet's crates aren't yet published to crates.io during the beta, so installing from the git repo is the supported source method. The [release page](https://github.com/zcash/zallet/releases) also has a pre-built `linux-arm64` archive with both binaries.
+Zallet is two binaries: `zallet`, a launcher, and `zallet-zebra`, the backend it runs. Install both; the launcher alone stops with "failed to run the backend binary `zallet-zebra`". The `zcashd-import` feature provides the migration commands in Steps 6 and 9 and is off by default in a source build. `CARGO_TARGET_DIR` keeps the build directory, which holds the `db_dump` tool that Step 9 needs; without it, Cargo deletes that directory after installing. If you import a zcashd wallet, keep `~/zallet-build` until the import is done. Zallet's crates aren't yet published to crates.io during the beta, so installing from the git repo is the supported source method. The [release page](https://github.com/zcash/zallet/releases) also has a pre-built `linux-arm64` archive with both binaries.
 
 ## Step 6: Configure Zallet
 Create `zallet.toml` in your chosen datadir (e.g. `/mnt/zcash-data/zallet`):
@@ -161,7 +162,7 @@ zallet -d /mnt/zcash-data/zallet start
 zallet -d /mnt/zcash-data/zallet migrate-zcashd-wallet --zcashd-datadir /path/to/old/zcashd/datadir \
   --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
-Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. Zallet uses the copy it ships with, so you don't need zcashd installed (`--zcashd-install-dir` picks the one from a zcashd install instead). If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
+Reading `wallet.dat` needs Berkeley DB 6.2's `db_dump`. A source build from Step 5 uses the copy in `~/zallet-build`, so you don't need zcashd installed. If Zallet says `db_dump` was not found, build it again with the Step 5 command, or point `--zcashd-install-dir` at a zcashd install that has it. If you are importing a zcashd wallet, skip `generate-mnemonic` in Step 8: the migration brings the wallet's own mnemonic across.
 
 ## Step 10: Verify everything works
 ```bash
