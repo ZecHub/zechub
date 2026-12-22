@@ -8,7 +8,7 @@
 
 ## خلاصه
 
-* ChainSafe Zcash Snap، ZEC محافظت‌شده را به MetaMask در رایانه رومیزی (Chrome، Edge، Firefox) اضافه می‌کند. به نرم‌افزار جداگانه Zcash نیازی نیست.
+* ChainSafe Zcash Snap‏، ZEC محافظت‌شده را به MetaMask در رایانه رومیزی (Chrome‏، Edge‏، Firefox) اضافه می‌کند. به نرم‌افزار جداگانه Zcash نیازی نیست.
 * کلیدهای Zcash شما از عبارت بازیابی MetaMask شما مشتق می‌شوند. اکنون همان عبارت از ETH و ZEC شما محافظت می‌کند.
 * ZEC را از طریق کیف‌پول WebZjs در webzjs.red.dev مدیریت می‌کنید، نه در فهرست دارایی‌های خود MetaMask.
 * حساب شما یک آدرس یکپارچه دریافت می‌کند؛ بنابراین فرستندگان در خصوصی‌ترین استخری که پشتیبانی می‌کنند، به شما پرداخت می‌کنند.
@@ -21,7 +21,7 @@ MetaMask Snap افزونه‌ای کوچک و ایزوله است که یک بل
 
 MetaMask به‌تنهایی موجودی ZEC را نشان نمی‌دهد. در عوض، کیف‌پول وب WebZjs به Snap متصل می‌شود، از طریق سرور lightwalletd با شبکه Zcash همگام‌سازی می‌کند و آدرس‌ها و موجودی شما را نشان می‌دهد. اثبات‌های محافظت‌شده با WebAssembly در مرورگرتان محاسبه می‌شوند؛ به همین دلیل ارسال ممکن است کمی زمان ببرد.
 
-مراحل زیر نصب Snap، اتصال WebZjs، شارژ کیف‌پول، ارسال و دریافت، و بررسی اجزای آدرس یکپارچه‌تان را پوشش می‌دهند.
+مراحل زیر نصب Snap‏، اتصال WebZjs‏، شارژ کیف‌پول، ارسال و دریافت، و بررسی اجزای آدرس یکپارچه‌تان را پوشش می‌دهند.
 
 ## راهنمای کامل
 
@@ -46,7 +46,7 @@ MetaMask اکنون از **Zcash محافظت‌شده (ZEC)** از طریق **C
 ## **پیش‌نیازها**
 
 
-> [**MetaMask Extension**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) (فقط رایانه رومیزی) - Chrome، Edge یا Firefox.
+> [**MetaMask Extension**](https://snaps.metamask.io/snap/npm/zcashcommunitygrants/webzjs-zcash-snap/) (فقط رایانه رومیزی) - Chrome‏، Edge یا Firefox.
 > حساب MetaMask - عبارت بازیابی ایمن شده باشد؛ Snap کلیدهای Zcash را از آن مشتق می‌کند.  
 > اتصال پایدار به اینترنت - برای همگام‌سازی با شبکه Zcash.  
 > موجودی - ETH برای مبادله با ZEC یا ZEC از صرافی.
@@ -75,13 +75,13 @@ MetaMask اکنون از **Zcash محافظت‌شده (ZEC)** از طریق **C
 
 لازم نیست شبکه Zcash را در MetaMask اضافه کنید. فرم **Add Network** در MetaMask فقط نشانی‌های RPC سازگار با اتریوم (EVM) را می‌پذیرد و برای هرکدام شناسه زنجیره را بررسی می‌کند. Zcash هیچ‌کدام را ندارد؛ بنابراین سرور Zcash با پیام «Could not fetch chain ID. Is your RPC URL correct?» رد می‌شود. Snap و کیف‌پول WebZjs خودشان به Zcash متصل می‌شوند.
 
-کیف‌پول WebZjs از طریق `https://zjs.zec.rocks/mainnet`، به Zcash دسترسی پیدا می‌کند؛ این یک سرور lightwalletd سازگار با WebZjs (gRPC-web) است که توسط [zec.rocks](https://zec.rocks) (@emersonian) راه‌اندازی شده است. برای testnet، از `https://zjs.zec.rocks/testnet` استفاده کنید. اگر خودتان کیف‌پول وب WebZjs را اجرا می‌کنید، این مقداری است که باید برای `LIGHTWALLETD_PROXY` تنظیم کنید.
+کیف‌پول WebZjs از طریق `https://zjs.zec.rocks/mainnet`‏، به Zcash دسترسی پیدا می‌کند؛ این یک سرور lightwalletd سازگار با WebZjs (gRPC-web) است که توسط [zec.rocks](https://zec.rocks) (@emersonian) راه‌اندازی شده است. برای testnet‏، از `https://zjs.zec.rocks/testnet` استفاده کنید. اگر خودتان کیف‌پول وب WebZjs را اجرا می‌کنید، این مقداری است که باید برای `LIGHTWALLETD_PROXY` تنظیم کنید.
 
 ---
 
 ## **3. اتصال به کیف‌پول WebZjs**
 
-1. به [webzjs.red.dev](https://webzjs.red.dev)، وب‌سایت کیف‌پولی که برای این Snap در فهرست Snaps MetaMask ثبت شده است، بروید. وب‌سایت قدیمی webzjs.chainsafe.dev درخواست Snap متفاوتی می‌کند که MetaMask از نصب آن خودداری می‌کند («The snap is not on the allowlist»).  
+1. به [webzjs.red.dev](https://webzjs.red.dev)‏، وب‌سایت کیف‌پولی که برای این Snap در فهرست Snaps MetaMask ثبت شده است، بروید. وب‌سایت قدیمی webzjs.chainsafe.dev درخواست Snap متفاوتی می‌کند که MetaMask از نصب آن خودداری می‌کند («The snap is not on the allowlist»).  
 2. روی **اتصال MetaMask Snap** کلیک کنید.  
 
 ![Zcash-web-wallet](/content-images/Sk8nSz3dgl-98ce36cc67.webp)
@@ -129,7 +129,7 @@ MetaMask اکنون از **Zcash محافظت‌شده (ZEC)** از طریق **C
 
 ## **6. بررسی / عیب‌یابی**
 
-> برای دیدن موجودی‌های به‌روز، **WebZjs** را بررسی کنید (**MetaMask، ZEC را مستقیماً فهرست نکرده است**).  
+> برای دیدن موجودی‌های به‌روز، **WebZjs** را بررسی کنید (**MetaMask‏، ZEC را مستقیماً فهرست نکرده است**).  
 > اگر مشکلی پیش آمد:
   ```
   - Confirm you have the official Snap (Zcash WebZjs Wallet, from the MetaMask Snaps Directory).  

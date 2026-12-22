@@ -13754,7 +13754,7 @@
       "src_commit": "e7619663d949d9ceaadd252060394b66b466fb45",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+rtlmarks",
       "edited": false,
       "served_hash": "sha256:4a3ea6b5731d303bc05461ee0e8c27b5ec34605921e6751f1a892f1d8090477b",
       "served_slug": "start-here/zcash-resources"
@@ -13832,7 +13832,7 @@
       "src_commit": "e7619663d949d9ceaadd252060394b66b466fb45",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+rtlmarks",
       "edited": false
     },
     "Using_Zcash/Mobile_Top_Ups.md": {
@@ -13856,7 +13856,7 @@
       "src_commit": "4b92f2ef7c79b7e80684bc87a67c989aac7fb915",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+rtlmarks",
       "edited": false
     },
     "Using_Zcash/Payment_Request_URIs.md": {
@@ -15233,7 +15233,7 @@
       "src_commit": "e7619663d949d9ceaadd252060394b66b466fb45",
       "engine": "llm",
       "mode": "full",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+rtlmarks",
       "edited": false
     },
     "guides/Keystone_Zashi.md": {
