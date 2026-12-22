@@ -2,17 +2,17 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# ZEC Casos de uso
+# Casos de uso de ZEC
 
-ZEC tiene tres usos principales: pagos, reserva de valor y mensajería privada. Las transacciones protegidas mantienen cifrados las direcciones, el importe y el campo del memo, aunque puedes compartirlos si así lo decides.
+ZEC tiene tres usos principales: pagos, reserva de valor y mensajería privada. Las transacciones blindadas mantienen cifradas las direcciones, el importe y el campo del memo, aunque puedes compartirlos si así lo decides.
 
 <div className="hidden md:block">
 
-| Use case | In short | Learn more |
+| Caso de uso | En resumen | Más información |
 | --- | --- | --- |
-| **Payments** | Transact efficiently and safely with low fees, with shielded transactions that stay confidential | 0 |
-| **Store of value** | Hold wealth in a hard, privacy-protecting asset with a fixed supply of 21 million ZEC | 1 |
-| **Messaging** | Send fully encrypted messages in the memo field of a shielded transaction | 2 |
+| **Pagos** | Transacciona de forma eficiente y segura con comisiones bajas, con transacciones blindadas que permanecen confidenciales | 0 |
+| **Reserva de valor** | Guarda patrimonio en un activo escaso que protege la privacidad, con una oferta fija de 21 millones de ZEC | 1 |
+| **Mensajería** | Envía mensajes totalmente cifrados en el campo memo de una transacción blindada | 2 |
 
 </div>
 
@@ -20,9 +20,9 @@ ZEC tiene tres usos principales: pagos, reserva de valor y mensajería privada. 
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Payments**
+**Pagos**
 
-Transact efficiently and safely with low fees, with shielded transactions that stay confidential.
+Transacciona de forma eficiente y segura con comisiones bajas, con transacciones blindadas que permanecen confidenciales.
 
 3
 
@@ -30,9 +30,9 @@ Transact efficiently and safely with low fees, with shielded transactions that s
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Store of value**
+**Reserva de valor**
 
-Hold wealth in a hard, privacy-protecting asset with a fixed supply of 21 million ZEC.
+Guarda patrimonio en un activo escaso que protege la privacidad, con una oferta fija de 21 millones de ZEC.
 
 4
 
@@ -40,9 +40,9 @@ Hold wealth in a hard, privacy-protecting asset with a fixed supply of 21 millio
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Messaging**
+**Mensajería**
 
-Send fully encrypted messages in the memo field of a shielded transaction.
+Envía mensajes totalmente cifrados en el campo memo de una transacción blindada.
 
 5
 
@@ -52,15 +52,15 @@ Send fully encrypted messages in the memo field of a shielded transaction.
 
 ## Pagos
 
-La gente usa ZEC para realizar transacciones de forma eficiente y segura, con comisiones bajas. Zcash protegidas garantiza que las transacciones sigan siendo confidenciales y, a la vez, ofrece la opción de compartir la dirección y la información de la transacción si así se desea. Las transacciones privadas «Z-Z» aparecen en la cadena de bloques pública, por lo que se sabe que tuvieron lugar y que se pagaron las comisiones. Sin embargo, las direcciones, el importe de la transacción y el campo del memo están cifrados y no son visibles públicamente.
+La gente usa ZEC para realizar transacciones de forma eficiente y segura, con comisiones bajas. Zcash blindado garantiza que las transacciones sigan siendo confidenciales y, a la vez, ofrece la opción de compartir la dirección y la información de la transacción si así se desea. Las transacciones privadas «Z-Z» aparecen en la blockchain pública, por lo que se sabe que tuvieron lugar y que se pagaron las comisiones. Sin embargo, las direcciones, el importe de la transacción y el campo del memo están cifrados y no son visibles públicamente.
 
 ## Reserva de valor
 
-La gente también puede usar ZEC para almacenar su patrimonio en un activo escaso que protege la privacidad. Nunca habrá más de 21 millones de unidades de ZEC, lo que significa que el activo tiene una oferta fija. Una vez que el ZEC número 21 millones se [minadas y puestas en circulación](https://z.cash/mining-zcash/), el activo se volverá antiinflacionario. Los activos antiinflacionarios son una buena cobertura contra la inflación si los guardianes centralizados aumentan la oferta monetaria nacional.
+La gente también puede usar ZEC para almacenar su patrimonio en un activo escaso que protege la privacidad. Nunca habrá más de 21 millones de unidades de ZEC, lo que significa que el activo tiene una oferta fija. Una vez que se haya [minado y puesto en circulación](https://z.cash/mining-zcash/) el ZEC número 21 millones, el activo se volverá antiinflacionario. Los activos antiinflacionarios son una buena cobertura contra la inflación si los guardianes centralizados aumentan la oferta monetaria nacional.
 
 ## Mensajería
 
-La gente puede usar el campo del memo en una transacción protegida Z-Z para enviar mensajes totalmente cifrados. Para enviar un memo, los usuarios deben realizar una transacción y pagar una comisión por transacción, que es inferior a $0.01.
+La gente puede usar el campo del memo en una transacción blindada Z-Z para enviar mensajes totalmente cifrados. Para enviar un memo, los usuarios deben realizar una transacción y pagar una comisión por transacción, que es inferior a $0.01.
 
 ## Recursos
 
