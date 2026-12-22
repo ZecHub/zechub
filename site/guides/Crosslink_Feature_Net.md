@@ -246,7 +246,7 @@ Copy an identity from a source you trust. According to the release notes, the ap
 
 After you stake, the wallet history and the RPC name the finalizer by a hex key instead of its identity. For ZecHub's finalizer that key is `2941ef23...266aae8f`.
 
-Choose a finalizer you trust. The design has no automatic slashing, but it allows "a user-coordinated hard fork that burns all stake delegated to a named finalizer" ([Crosslink book, design overview](https://shieldedlabs.github.io/crosslink_book/branches/main/crosslink-design-overview-20260914.html)).
+Choose a finalizer you trust. The design has no automatic slashing, but it allows "a user-coordinated hard fork that burns all stake delegated to a named finalizer" ([Crosslink book, social slashing](https://shieldedlabs.github.io/crosslink_book/branches/code/crosslink-design-overview-20260914/16-social-slashing.html)).
 
 The choice also decides who votes. Every active bond earns its share of the staking reward. If its finalizer is among the 12 on the roster, a tenth of that share goes to the finalizer as commission. A bond pointed at a finalizer outside the 12 keeps its whole share, but that finalizer does not vote ([source](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-state/src/service.rs#L2063-L2079)).
 
