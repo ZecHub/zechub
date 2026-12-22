@@ -10,7 +10,7 @@
 - "Post-quantum" means cryptography that runs on ordinary computers but is designed to resist attacks from future quantum computers.
 - Zcash is not fully post-quantum today.
 - Shielded Zcash reduces the amount of public transaction data that future attackers can study, but shielded usage is not the same as full quantum resistance.
-- Zcash is preparing through research, ZIPs, and upgrade proposals such as ZIP 2005, Project Tachyon, the near-term **Bonsai** signature proposal for the transparent pool, and the longer-term **Epoch** project for shielded post-quantum cryptography.
+- Zcash is preparing through deployed upgrades and active research, including ZIP 2005 (Ironwood quantum recoverability), **Bonsai** post-quantum transparent signatures (activated in [NU8](/zcash-tech/nu8)), Project Tachyon, and the longer-term **Epoch** project for shielded post-quantum cryptography.
 - A safe post-quantum migration has to protect funds, privacy, wallets, exchanges, and consensus rules at the same time.
 
 For what Ironwood changed and a dated status of each piece, see [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum).
@@ -128,9 +128,9 @@ For beginners, think of this as an emergency exit plan. It does not replace the 
 
 Ironwood (NU6.3) shipped quantum-recoverable notes as a bridge. This gives holders of the majority of shielded ZEC a recovery path if elliptic-curve assumptions become unsafe, while longer-term post-quantum designs are developed.
 
-### Bonsai: NEAR-Term Post-Quantum Signatures for the Transparent Pool
+### Bonsai: Post-Quantum Signatures for the Transparent Pool
 
-In early December 2026, Zakura (the Zcash full-node project developed by Project Tachyon and Valar Group) introduced **Bonsai**, a proposed post-quantum signature scheme specifically for Zcash’s transparent pool.
+In early December 2026, Zakura (the Zcash full-node project developed by Project Tachyon and Valar Group) introduced **Bonsai**, a post-quantum signature scheme specifically for Zcash’s transparent pool. It was specified in [ZIP 273](https://zips.z.cash/zip-0273) and [ZIP 274](https://zips.z.cash/zip-0274) and activated on Mainnet in [NU8](/zcash-tech/nu8) at block 3,685,000 on December 17, 2026 ([ZIP 280](https://zips.z.cash/zip-0280)).
 
 Bonsai is a 160-bit secure variant of the SPHINCS family of hash-based signatures (technical identifier ZPQ-SHA2-160). It is designed around the ideas in NIST’s SLH-DSA standard (FIPS 205) but with parameters tuned for blockchain use. Key properties include:
 
@@ -139,11 +139,9 @@ Bonsai is a 160-bit secure variant of the SPHINCS family of hash-based signature
 - Practical signing performance on hardware wallets and mobile devices
 - Two profiles: a regular profile suitable for everyday users and hardware wallets (supporting on the order of millions of signatures per key) and a high-volume profile for exchanges, mining pools, and similar services
 
-Zakura stated the goal of shipping Bonsai to Zcash within weeks. On the day of the announcement there was reported broad consensus among engineers and cryptographers across the ecosystem to deploy a SPHINCS-style scheme like Bonsai in December 2026.
+**Important status notes**: NU8 activated Bonsai on Mainnet at block 3,685,000 (December 17, 2026; Testnet block 4,726,000), with key and address derivation specified in [ZIP 333](https://zips.z.cash/zip-0333). Transparent holders still need to move funds to new Bonsai-secured addresses once their wallet supports NU8; the upgrade does not automatically protect existing transparent coins.
 
-**Important status notes**: Bonsai is currently a research proposal. As of early December 2026 it had no formal security proof, no independent external review, no ZIP, and no activation height. Even after deployment, transparent holders would need to move funds to new Bonsai-secured addresses themselves; the upgrade does not automatically protect existing transparent coins.
-
-Bonsai addresses the transparent-pool risk (elliptic-curve signatures) on a relatively short timeline. It does not cover shielded transactions.
+Bonsai addresses the transparent-pool risk (elliptic-curve signatures). It does not cover shielded transactions.
 
 ### Epoch: Longer-Term Post-Quantum Cryptography for Shielded Zcash
 
@@ -271,12 +269,14 @@ For Zcash, the hardest part is not only keeping coins spendable. The hard part i
 
 Quantum computers could eventually threaten some cryptography used by blockchains. Post-quantum cryptography is the long-term answer, but it has to be deployed carefully.
 
-Zcash is not fully post-quantum today. However, Zcash has useful strengths: shielded transactions reduce public exposure, the network has a history of cryptographic upgrades, and current research and proposals—including ZIP 2005 / Ironwood recoverability, the Bonsai transparent-signature proposal, Project Tachyon, and the Epoch project—are already aimed at future quantum risks.
+Zcash is not fully post-quantum today. However, Zcash has useful strengths: shielded transactions reduce public exposure, the network has a history of cryptographic upgrades, and deployed upgrades alongside ongoing research—including ZIP 2005 / Ironwood recoverability, Bonsai post-quantum transparent signatures (NU8), Project Tachyon, and the Epoch project—are already aimed at future quantum risks.
 
 For beginners, the main idea is simple: privacy today reduces future data exposure, and careful upgrades can help Zcash move toward stronger quantum-era security without sacrificing usability.
 
 ## Related Pages
 
+- [NU8](/zcash-tech/nu8) - Overview of the NU8 upgrade (Bonsai transparent signatures and Sapling closure to new value)
+- [Bonsai](/zcash-tech/bonsai) - Plain-language guide to Bonsai post-quantum transparent signatures
 - [Is Zcash Post-Quantum?](/zcash-tech/is-zcash-post-quantum) - What Ironwood changed, what is still exposed, and a dated status table
 - [Shielded Pools](/using-zcash/shielded-pools) - How Zcash shielded transactions protect transaction details
 - [Halo](/zcash-tech/halo) - Zcash's proof system without a trusted setup
@@ -289,8 +289,12 @@ For beginners, the main idea is simple: privacy today reduces future data exposu
 - [NIST: First finalized post-quantum encryption standards](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
 - [NIST Post-Quantum Cryptography Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
 - [ZIP 2005: Orchard Quantum Recoverability](https://zips.z.cash/zip-2005)
+- [ZIP 273: Post-Quantum Transparent Protocol](https://zips.z.cash/zip-0273)
+- [ZIP 274: Bonsai: A Post-Quantum Transparent Signature Scheme](https://zips.z.cash/zip-0274)
+- [ZIP 280: Deployment of the NU8 Network Upgrade](https://zips.z.cash/zip-0280)
+- [ZIP 333: Post-Quantum Transparent Key and Address Derivation](https://zips.z.cash/zip-0333)
 - [Project Tachyon](https://tachyon.z.cash/)
-- [Bonsai (Zakura proposal)](https://bonsai.zakura.com/)
+- [Bonsai (Zakura)](https://bonsai.zakura.com/)
 - [Epoch: Future-Proof Cryptography for Zcash (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
 - [Zcash Protocol Specification](https://zips.z.cash/protocol/protocol.pdf)
 - [Halo 2 Book](https://zcash.github.io/halo2/)
