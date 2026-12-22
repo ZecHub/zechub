@@ -1,11 +1,11 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Zcash_Resources.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
 </a>
 
-# Zcash Rasilimali
+# Zcash Nyenzo
 
 
-Kuna rasilimali kadhaa zinazowasaidia watumiaji kuelewa Zcash.
+Kuna nyenzo mbalimbali zinazowasaidia watumiaji kuelewa Zcash.
 
 ## Jifunze na ufuatilie jumuiya
 
@@ -13,12 +13,12 @@ Mahali pa kupata utangulizi wa Zcash na kufuatilia watu wanaoiunda na kuitumia.
 
 <div className="hidden md:block">
 
-| Rasilimali | Ni nini |
+| Nyenzo | Ni nini |
 | --- | --- |
-| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Shirika huru linalotengeneza makala za video za elimu kuhusu Zcash. Video yao ya kwanza, “Imeundwa Kurekebisha Kasoro Mbaya ya Bitcoin, Zcash (ZEC) ni Nini?”, ni utangulizi mzuri wa Zcash. |
-| **[X (zamani Twitter)](https://x.com)** | Kitovu kikuu cha mawasiliano kwa jumuiya ya Zcash, na pia kwa jumuiya pana ya sarafu za kidijitali. Ni mahali pazuri pa kufuatilia mambo yote yanayohusu Zcash na kuwafuata pia wanajumuiya mashuhuri. Hiki hapa ni [hati](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) kinachoorodhesha akaunti bora za kufuatilia. |
-| **[Zcash Community](https://www.zcashcommunity.com/)** | Tovuti inayoendeshwa na jumuiya inayoangazia miradi inayoendeshwa na jumuiya inayounga mkono mfumo ikolojia wa Zcash. Ni njia nzuri ya kupata utangulizi wa jumuiya ya Zcash na matumizi yake mbalimbali kama sarafu. |
-| **[Jukwaa la Zcash](https://forum.zcashcommunity.com/)** | Kama ilivyotajwa katika [mwongozo wa watumiaji wapya](/start-here/new-user-guide), jukwaa la Zcash ni mahali pazuri pa kufanya majadiliano ya kina kuhusu mada za Zcash na pia mawazo yanayopendekezwa. Mapendekezo huwasilishwa kwenye jukwaa ili jumuiya ipate fursa ya kuyajadili na kuyatolea hoja. |
+| **[Zcash Media](https://www.youtube.com/c/ZcashMedia)** | Shirika huru linalotengeneza makala za kielimu kuhusu Zcash. Video yao ya kwanza, “Imeundwa kurekebisha dosari kuu ya Bitcoin, Zcash (ZEC) ni nini?”, ni utangulizi mzuri wa Zcash. |
+| **[X (zamani Twitter)](https://x.com)** | Kitovu kikuu cha mawasiliano kwa jumuiya ya Zcash na pia kwa ulimwengu mpana wa sarafu za kidijitali. Ni mahali pazuri pa kufuatilia mambo yote yanayohusu Zcash na pia kuwafuata wanajumuiya mashuhuri. Hiki hapa ni [hati](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) inayoorodhesha akaunti kuu za kufuatilia. |
+| **[Zcash Community](https://www.zcashcommunity.com/)** | Tovuti inayoendeshwa na jumuiya inayoangazia miradi ya jumuiya inayounga mkono mfumo ikolojia wa Zcash. Ni njia nzuri ya kufahamiana na jumuiya ya Zcash na matumizi yake mbalimbali kama sarafu. |
+| **[Jukwaa la Zcash](https://forum.zcashcommunity.com/)** | Kama ilivyotajwa katika [mwongozo wa watumiaji wapya](/start-here/new-user-guide), jukwaa la Zcash ni mahali pazuri pa kufanya mijadala mirefu kuhusu mada za Zcash na mawazo yanayopendekezwa. Mapendekezo yote huwasilishwa kwenye jukwaa ili jumuiya ipate nafasi ya kujadili na kupima mawazo hayo. |
 
 </div>
 
@@ -28,7 +28,7 @@ Mahali pa kupata utangulizi wa Zcash na kufuatilia watu wanaoiunda na kuitumia.
 
 **[Zcash Media](https://www.youtube.com/c/ZcashMedia)**
 
-Shirika huru linalotengeneza makala za video za elimu kuhusu Zcash. Video yao ya kwanza, “Imeundwa Kurekebisha Kasoro Mbaya ya Bitcoin, Zcash (ZEC) ni Nini?”, ni utangulizi mzuri wa Zcash.
+Shirika huru linalotengeneza makala za kielimu kuhusu Zcash. Video yao ya kwanza, “Imeundwa kurekebisha dosari kuu ya Bitcoin, Zcash (ZEC) ni nini?”, ni utangulizi mzuri wa Zcash.
 
 </div>
 
@@ -36,7 +36,7 @@ Shirika huru linalotengeneza makala za video za elimu kuhusu Zcash. Video yao ya
 
 **[X (zamani Twitter)](https://x.com)**
 
-Kitovu kikuu cha mawasiliano kwa jumuiya ya Zcash, na pia kwa jumuiya pana ya sarafu za kidijitali. Ni mahali pazuri pa kufuatilia mambo yote yanayohusu Zcash na kuwafuata pia wanajumuiya mashuhuri. Hiki hapa ni [hati](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) kinachoorodhesha akaunti bora za kufuatilia.
+Kitovu kikuu cha mawasiliano kwa jumuiya ya Zcash na pia kwa ulimwengu mpana wa sarafu za kidijitali. Ni mahali pazuri pa kufuatilia mambo yote yanayohusu Zcash na pia kuwafuata wanajumuiya mashuhuri. Hiki hapa ni [hati](https://www.notion.so/zechub/Social-Media-Links-05b9df645af54de7a1989d9c4ccc4d05) inayoorodhesha akaunti kuu za kufuatilia.
 
 </div>
 
@@ -44,7 +44,7 @@ Kitovu kikuu cha mawasiliano kwa jumuiya ya Zcash, na pia kwa jumuiya pana ya sa
 
 **[Zcash Community](https://www.zcashcommunity.com/)**
 
-Tovuti inayoendeshwa na jumuiya inayoangazia miradi inayoendeshwa na jumuiya inayounga mkono mfumo ikolojia wa Zcash. Ni njia nzuri ya kupata utangulizi wa jumuiya ya Zcash na matumizi yake mbalimbali kama sarafu.
+Tovuti inayoendeshwa na jumuiya inayoangazia miradi ya jumuiya inayounga mkono mfumo ikolojia wa Zcash. Ni njia nzuri ya kufahamiana na jumuiya ya Zcash na matumizi yake mbalimbali kama sarafu.
 
 </div>
 
@@ -52,7 +52,7 @@ Tovuti inayoendeshwa na jumuiya inayoangazia miradi inayoendeshwa na jumuiya ina
 
 **[Jukwaa la Zcash](https://forum.zcashcommunity.com/)**
 
-Kama ilivyotajwa katika [mwongozo wa watumiaji wapya](/start-here/new-user-guide), jukwaa la Zcash ni mahali pazuri pa kufanya majadiliano ya kina kuhusu mada za Zcash na pia mawazo yanayopendekezwa. Mapendekezo huwasilishwa kwenye jukwaa ili jumuiya ipate fursa ya kuyajadili na kuyatolea hoja.
+Kama ilivyotajwa katika [mwongozo wa watumiaji wapya](/start-here/new-user-guide), jukwaa la Zcash ni mahali pazuri pa kufanya mijadala mirefu kuhusu mada za Zcash na mawazo yanayopendekezwa. Mapendekezo yote huwasilishwa kwenye jukwaa ili jumuiya ipate nafasi ya kujadili na kupima mawazo hayo.
 
 </div>
 
@@ -64,9 +64,9 @@ Chanzo kikuu cha maudhui na nyaraka za Zcash.
 
 <div className="hidden md:block">
 
-| Rasilimali | Ni nini |
+| Nyenzo | Ni nini |
 | --- | --- |
-| **[Z.cash](https://z.cash/)** | Tovuti kuu ya Zcash. Inatoa maudhui na nyaraka kuhusu Zcash kwa watumiaji wa aina mbalimbali na kuwawezesha watumiaji wapya kuchunguza kwa kina zaidi maelezo ya kiufundi kuhusu Zcash. |
+| **[Z.cash](https://z.cash/)** | Tovuti kuu ya Zcash. Inatoa maudhui na nyaraka za Zcash kwa watumiaji mbalimbali, na kuwawezesha watumiaji wapya kuchunguza kwa kina zaidi maelezo ya kiufundi kuhusu Zcash. |
 
 </div>
 
@@ -76,7 +76,7 @@ Chanzo kikuu cha maudhui na nyaraka za Zcash.
 
 **[Z.cash](https://z.cash/)**
 
-Tovuti kuu ya Zcash. Inatoa maudhui na nyaraka kuhusu Zcash kwa watumiaji wa aina mbalimbali na kuwawezesha watumiaji wapya kuchunguza kwa kina zaidi maelezo ya kiufundi kuhusu Zcash.
+Tovuti kuu ya Zcash. Inatoa maudhui na nyaraka za Zcash kwa watumiaji mbalimbali, na kuwawezesha watumiaji wapya kuchunguza kwa kina zaidi maelezo ya kiufundi kuhusu Zcash.
 
 </div>
 
@@ -84,16 +84,16 @@ Tovuti kuu ya Zcash. Inatoa maudhui na nyaraka kuhusu Zcash kwa watumiaji wa ain
 
 ## Msimbo na nyaraka za kiufundi
 
-Kwa wasanidi programu [developer] na mtu yeyote anayetaka kuchunguza kwa kina zaidi jinsi Zcash inavyofanya kazi.
+Kwa wasanidi programu na yeyote anayetaka kuelewa kwa kina jinsi Zcash inavyofanya kazi.
 
 <div className="hidden md:block">
 
-| Rasilimali | Ni nini |
+| Nyenzo | Ni nini |
 | --- | --- |
-| **[Zcash GitHub](https://github.com/zcash/zcash)** | Je, una ujuzi wa kuandika msimbo na unataka kuchunguza kwa kina zaidi upande wa kiufundi wa Zcash? Hazina ya Zcash GitHub ni hazina ya msimbo ya zcashd, utekelezaji wa kwanza wa node ya Zcash. zcashd ilisimamisha huduma zake kiotomatiki tarehe 18 Julai 2026 baada ya kufikia mwisho wa kipindi cha usaidizi, na haitunzwii tena. Ukurasa wa kupakua ambao kiungo cha rasilimali hii kilielekezwa hapo awali haupatikani tena. Mifumo inayodumishwa ni [Zebra](https://github.com/ZcashFoundation/zebra) kwa node na [Zallet](https://github.com/zcash/zallet) kwa pochi [wallet]. Tazama [zcashd na mwongozo wa uhamishaji wa Zebra na Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet). |
-| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Hazina nyingine ya GitHub inayohifadhi miradi ya Zcash Foundation, ikiwemo [zebra](https://github.com/ZcashFoundation/zebra), utekelezaji wa node ya Zcash katika Rust. |
-| **[Halo2](https://zcash.github.io/halo2/index.html)** | Dhana zilizo nyuma ya mifumo ya thibitisho la maarifa sifuri [zero-knowledge proof]. |
-| **[Zcash Hati za RPC](https://zcash.github.io/rpc/)** | Orodha ya amri za RPC zinazotolewa na zcashd. Kwa kiolesura cha RPC cha pochi kinachodumishwa, tazama [Zallet Kitabu](https://zcash.github.io/zallet/). |
+| **[Zcash GitHub](https://github.com/zcash/zcash)** | Una ujuzi wa kuandika msimbo na unataka kuchunguza kwa kina zaidi upande wa kiufundi wa Zcash? Hifadhi ya Zcash GitHub ni hazina ya zcashd, utekelezaji wa kwanza wa node wa Zcash. zcashd ilifikia mwisho wake wa kiotomatiki wa usaidizi tarehe 18 Julai 2026 na haitunzwe tena; ukurasa wa kupakua ambao ingizo hili lilikuwa likielekeza sasa haupatikani. Rundo linalotunzwa linajumuisha [Zebra](https://github.com/ZcashFoundation/zebra) kwa node na [Zallet](https://github.com/zcash/zallet) kwa pochi. Tazama [zcashd na Zebra pamoja na Zalletmwongozo wa uhamishaji](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), full node iliyotokana na Zebra, ni chaguo jingine la node na ina hali ya uoanifu ya zcashd. |
+| **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)** | Hazina nyingine ya GitHub inayohifadhi miradi ya Zcash Foundation, ikiwemo [zebra](https://github.com/ZcashFoundation/zebra), utekelezaji wa node wa Zcash katika Rust. |
+| **[Halo2](https://zcash.github.io/halo2/index.html)** | Dhana zinazotegemeza mifumo ya uthibitisho wa maarifa sifuri. |
+| **[Zcash Nyaraka za RPC](https://zcash.github.io/rpc/)** | Orodha ya amri za RPC zinazotolewa na zcashd. Kwa maingiliano ya RPC ya pochi inayotunzwa, tazama [Zallet Kitabu](https://zcash.github.io/zallet/). |
 
 </div>
 
@@ -103,7 +103,7 @@ Kwa wasanidi programu [developer] na mtu yeyote anayetaka kuchunguza kwa kina za
 
 **[Zcash GitHub](https://github.com/zcash/zcash)**
 
-Je, una ujuzi wa kuandika msimbo na unataka kuchunguza kwa kina zaidi upande wa kiufundi wa Zcash? Hazina ya Zcash GitHub ni hazina ya msimbo ya zcashd, utekelezaji wa kwanza wa node ya Zcash. zcashd ilisimamisha huduma zake kiotomatiki tarehe 18 Julai 2026 baada ya kufikia mwisho wa kipindi cha usaidizi, na haitunzwii tena. Ukurasa wa kupakua ambao kiungo cha rasilimali hii kilielekezwa hapo awali haupatikani tena. Mifumo inayodumishwa ni [Zebra](https://github.com/ZcashFoundation/zebra) kwa node na [Zallet](https://github.com/zcash/zallet) kwa pochi. Tazama [zcashd na mwongozo wa uhamishaji wa Zebra na Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
+Una ujuzi wa kuandika msimbo na unataka kuchunguza kwa kina zaidi upande wa kiufundi wa Zcash? Hifadhi ya Zcash GitHub ni hazina ya zcashd, utekelezaji wa kwanza wa node wa Zcash. zcashd ilifikia mwisho wake wa kiotomatiki wa usaidizi tarehe 18 Julai 2026 na haitunzwa tena; ukurasa wa kupakua ambao ingizo hili lilikuwa likielekeza sasa haupatikani. Rundo linalotunzwa linajumuisha [Zebra](https://github.com/ZcashFoundation/zebra) kwa node na [Zallet](https://github.com/zcash/zallet) kwa pochi. Tazama [zcashd na Zebra pamoja na Zalletmwongozo wa uhamishaji](/guides/migration-guide-zcashd-to-zebrad-zallet). [Zakura](https://github.com/zakura-core/zakura), full node iliyotokana na Zebra, ni chaguo jingine la node na ina hali ya uoanifu ya zcashd.
 
 </div>
 
@@ -111,7 +111,7 @@ Je, una ujuzi wa kuandika msimbo na unataka kuchunguza kwa kina zaidi upande wa 
 
 **[Zcash Foundation GitHub](https://github.com/ZcashFoundation)**
 
-Hazina nyingine ya GitHub inayohifadhi miradi ya Zcash Foundation, ikiwemo [zebra](https://github.com/ZcashFoundation/zebra), utekelezaji wa node ya Zcash katika Rust.
+Hazina nyingine ya GitHub inayohifadhi miradi ya Zcash Foundation, ikiwemo [zebra](https://github.com/ZcashFoundation/zebra), utekelezaji wa node wa Zcash katika Rust.
 
 </div>
 
@@ -119,15 +119,15 @@ Hazina nyingine ya GitHub inayohifadhi miradi ya Zcash Foundation, ikiwemo [zebr
 
 **[Halo2](https://zcash.github.io/halo2/index.html)**
 
-Dhana zilizo nyuma ya mifumo ya thibitisho la maarifa sifuri.
+Dhana zinazotegemeza mifumo ya uthibitisho wa maarifa sifuri.
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**[Zcash Hati za RPC](https://zcash.github.io/rpc/)**
+**[Zcash Nyaraka za RPC](https://zcash.github.io/rpc/)**
 
-Orodha ya amri za RPC zinazotolewa na zcashd. Kwa kiolesura cha RPC cha pochi kinachodumishwa, tazama [Zallet Kitabu](https://zcash.github.io/zallet/).
+Orodha ya amri za RPC zinazotolewa na zcashd. Kwa maingiliano ya RPC ya pochi inayotunzwa, tazama [Zallet Kitabu](https://zcash.github.io/zallet/).
 
 </div>
 

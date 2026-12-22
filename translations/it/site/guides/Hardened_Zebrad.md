@@ -1,34 +1,34 @@
-# Full node hardened Zebra
+# Full node Zebra con configurazione hardened
 
-- Usa un utente dedicato senza privilegi e una sandbox di systemd a livello kernel (lo stesso isolamento di Docker).  
-- RPC solo su localhost con autenticazione tramite cookie sicuro (impostazione predefinita e consigliata).  
-- Su NixOS, [zcash.nix](/guides/zcash-nixos) configura un servizio `zebrad` con sandbox simile a partire da poche righe di configurazione.
-
+- Usa un utente dedicato senza privilegi e il sandboxing di systemd a livello kernel (lo stesso isolamento di Docker).  
+- RPC è limitato a localhost e usa l'autenticazione con cookie sicuro (impostazione predefinita e consigliata).  
+- Su NixOS, [zcash.nix](/guides/zcash-nixos) configura un servizio `zebrad` con sandboxing simile usando poche righe di configurazione.  
 
 ---
 
 ## Prerequisiti
 
-- Qualsiasi distribuzione basata su Ubuntu
-- Toolchain Rust installata (`rustup` + `cargo`)
+- una distribuzione basata su Ubuntu
+- toolchain Rust installata (`rustup` + `cargo`)
 - Almeno 300 GB di spazio libero su disco (partizione `/var`)
-
 
 ---
 
-## Configurazione iniziale (esegui come utente normale)
+## Configurazione iniziale (esegui con il tuo utente normale)
 
-### 1. Aggiorna il sistema e installa le dipendenze di compilazione
+### 1. Aggiorna il sistema e installa le dipendenze per la compilazione
 
-```
+```bash
 sudo apt update && sudo apt install -y build-essential pkg-config libclang-dev clang libssl-dev protobuf-compiler
 ```
 
-## Aggiorna Rust e installa la versione più recente di zebrad (7.0.0 o successiva)
+### Aggiorna Rust e installa l'ultima versione di zebrad
 
-NU7 è stata attivata su Mainnet al blocco 3,543,405. Solo [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) e le versioni successive seguono la chain oltre quell'altezza, quindi un `zebrad` versione 6.x o precedente rimane bloccato sulle vecchie regole. Per compilarlo serve Rust 1.91 o successivo, che `rustup update` installa. Se stai aggiornando un nodo esistente da Zebra 6.x, fai prima un backup di `/var/lib/zebrad/state/v28`: Zebra 7 lo converte nel nuovo formato di database v29 al primo avvio e, in seguito, la versione 6.x non può più leggerlo.
+NU8 è stata attivata su Mainnet al blocco 3.685.000 il 17 dicembre 2026. Solo Zebra 8.0.0 e versioni successive seguono la chain dopo quell'altezza; una versione 7.x o precedente di `zebrad` rimane bloccata sulle vecchie regole. Per compilare serve Rust 1.91 o versioni successive, installate da `rustup update`.
 
-```
+Se stai aggiornando un nodo esistente da Zebra 7.x, arresta `zebrad` e tutto ciò che legge direttamente il suo stato (come Zaino o Zallet), poi fai un backup di `/var/lib/zebrad/state/v29`. Al primo avvio, Zebra 8 lo converte nel formato di database v30 (senza risincronizzazione); in seguito, la versione 7.x non potrà più leggerlo. Per aggiornare direttamente dalla versione 6.x è necessaria una risincronizzazione completa.
+
+```bash
 rustup update
 cargo install --locked --force zebrad
 sudo cp ~/.cargo/bin/zebrad /usr/local/bin/zebrad
@@ -37,16 +37,17 @@ sudo chmod 755 /usr/local/bin/zebrad
 zebrad --version
 ```
 
-## Crea un utente zebra dedicato senza privilegi
+`cargo install --locked --force zebrad` scarica sempre la versione più recente pubblicata su crates.io (senza fissare una versione). Riesegui gli stessi comandi in seguito per aggiornare.
 
-```
+### Crea un utente zebra dedicato senza privilegi
+
+```bash
 sudo adduser --system --group --no-create-home --shell /usr/sbin/nologin zebra
 ```
 
+### Crea una directory sicura per i dati
 
-## Crea una directory dati sicura
-
-```
+```bash
 sudo mkdir -p /var/lib/zebrad
 sudo chown zebra:zebra /var/lib/zebrad
 sudo chmod 700 /var/lib/zebrad
@@ -57,9 +58,9 @@ sudo chmod 750 /var/lib/zebrad-rpc
 
 `/var/lib/zebrad-rpc` contiene il cookie di autenticazione RPC. Il servizio qui sotto può scrivere solo in queste due directory e systemd si rifiuta di avviarlo se ne manca una.
 
-## Crea una configurazione sicura (/etc/zebrad/zebrad.toml)
+### Crea una configurazione sicura (`/etc/zebrad/zebrad.toml`)
 
-```
+```bash
 sudo mkdir -p /etc/zebrad
 sudo tee /etc/zebrad/zebrad.toml > /dev/null <<EOF
 [network]
@@ -86,9 +87,9 @@ sudo chown zebra:zebra /etc/zebrad/zebrad.toml
 sudo chmod 600 /etc/zebrad/zebrad.toml
 ```
 
-## Crea un servizio systemd con protezioni avanzate
+### Crea un servizio systemd con configurazione hardened
 
-```
+```bash
 sudo tee /etc/systemd/system/zebrad.service > /dev/null <<EOF
 [Unit]
 Description=Zebra Zcash Full Node (zebrad)
@@ -121,20 +122,23 @@ EOF
 sudo systemctl daemon-reload
 ```
 
-Zebra scrive un nuovo cookie a ogni avvio, leggibile solo dall'utente `zebra` (modalità 600), e lo elimina all'arresto. Leggilo con `sudo`, come mostrato sotto. Non aggiungere una riga `ExecStartPost=` che modifica i permessi del cookie: potrebbe essere eseguita prima che zebrad abbia scritto il cookie e, se il comando `ExecStartPost=` fallisce, il servizio si arresta.
+Zebra crea un nuovo cookie a ogni avvio, leggibile solo dall'utente `zebra` (modalità 600), e lo elimina all'arresto. Leggilo con `sudo`, come mostrato sotto. Non aggiungere una riga `ExecStartPost=` che modifica i permessi del cookie: potrebbe essere eseguita prima che zebrad abbia creato il cookie e, se il comando `ExecStartPost=` non riesce, il servizio si arresta.
 
-## Uso quotidiano: flusso di lavoro con un solo comando
+---
+
+## Uso quotidiano - flusso di lavoro con un solo comando
 
 | Azione                  | Comando                                      | Note |
 |-------------------------|----------------------------------------------|-------|
 | **Avvia**               | `sudo systemctl start zebrad`                | Un comando |
-| **Arresta**                | `sudo systemctl stop zebrad`                 | Un comando |
-| **Stato**              | `sudo systemctl status zebrad`               | Indica se è in esecuzione |
+| **Arresta**               | `sudo systemctl stop zebrad`                 | Un comando |
+| **Stato**              | `sudo systemctl status zebrad`               | Mostra se è in esecuzione |
 | **Log in tempo reale**           | `journalctl -u zebrad -f -o short-precise`  | Sostituisce `screen -r` |
-| **Ottieni il cookie RPC**      | `sudo cat /var/lib/zebrad-rpc/.cookie`           | Solo mentre è in esecuzione |
+| **Ottieni il cookie RPC**      | `sudo cat /var/lib/zebrad-rpc/.cookie`       | Solo mentre è in esecuzione |
 
-**Alias pratici** (aggiungili a `~/.bashrc` o `~/.zshrc`):
-```
+**Alias di comodità** (aggiungili a `~/.bashrc` o `~/.zshrc`):
+
+```bash
 alias zebra-start='sudo systemctl start zebrad'
 alias zebra-stop='sudo systemctl stop zebrad'
 alias zebra-status='sudo systemctl status zebrad'
