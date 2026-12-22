@@ -99,7 +99,7 @@ What is a Unified Address? A single address that can hold receivers for more tha
 
 Does NU5 remove the trusted setup from my older funds? Not retroactively. Orchard needs no trusted setup, but the Sapling pool's earlier parameters still exist after NU5. The no-setup guarantee applies to funds held in the Orchard pool.
 
-Did the old transaction format stop working? Not at NU5. NU5 added the version 5 format, and the older version 4 format stayed valid after activation. Version 4 transactions stopped working later, at [NU7](../zcash-tech/nu7) (block 3,543,405, November 2026), which made them invalid ([ZIP 2003](https://zips.z.cash/zip-2003)); wallets now build version 5 or version 6 transactions.
+Did the old transaction format stop working? Not at NU5. NU5 added the version 5 format, and the older version 4 format stayed valid after activation. Version 4 transactions stopped working later, at [NU7](../zcash-tech/nu7) (block 3,543,405, November 2026), which made them invalid ([ZIP 2003](https://zips.z.cash/zip-2003)); wallets now build version 5 or newer transactions.
 
 ## Test your understanding
 
