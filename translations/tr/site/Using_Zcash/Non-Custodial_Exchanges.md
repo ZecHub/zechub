@@ -1,127 +1,128 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Using_Zcash/Non-Custodial_Exchanges.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı Düzenle"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
 </a>
 
-# <img src="/content-images/ZEC-USD-a2189a84b9.webp" alt="Alternatif Metin" width="50"/>   Gözetimsiz Borsalar
+# <img src="/content-images/ZEC-USD-a2189a84b9.webp" alt="Alternatif metin" width="50"/>   Gözetimsiz Borsalar
 
 ## Kısaca
 
-* Gözetimsiz bir borsa, coin’leri kendi cüzdanınızdan takas etmenizi sağlar. Özel anahtarlarınız sizde kalır ve hiçbir borsa hesabında varlıklarınız tutulmaz.
-* Anahtarlarınızı kendinizde tutmak, sizi borsa saldırılarından ve arızalarından korur. Gizlilik ayrı bir konudur.
-* Solana veya Ethereum gibi başka bir Zincirden gönderdiğiniz yatırma işlemi, o Zincirde herkese açıktır. Takas hizmeti de adreslerinizi ve bağlantı verilerinizi görür.
-* Bazı takas rotaları, ZEC varlıklarını herkese açık olan şeffaf bir adrese gönderir.
-* ZEC, korumalı bir adreste tutulduğu andan itibaren gizli hâle gelir. Harcamadan önce kendi cüzdanınızda korumalı hâle getirin.
+* Gözetimsiz bir borsa, kendi cüzdanınızdaki coinleri takas etmenizi sağlar. Özel anahtarlarınız sizde kalır ve hiçbir borsa hesabı paranızı tutmaz.
+* Anahtarlarınızı saklamak sizi borsa saldırılarından ve arızalarından korur. Gizlilik ayrı bir konudur.
+* Solana veya Ethereum gibi başka bir Zincirden gönderdiğiniz yatırma işlemi, o Zincirde herkese açıktır. Takas hizmeti adreslerinizi ve bağlantı verilerinizi de görür.
+* Bazı takas rotaları ZEC varlıklarını herkese açık olan şeffaf bir adrese gönderir.
+* ZEC, korumalı bir adreste bulunduğunda gizli hale gelir. Harcamadan önce kendi cüzdanınızda korumalı hale getirin.
 
 ## Temel Açıklama
 
 [Zcash Gözetimsiz Borsalar](/dex)
 
-Kripto para alım satımının sürekli değişen dünyasında, Merkeziyetsiz Borsalar veya DEX’ler olarak da bilinen gözetimsiz borsalar, kullanıcıların varlıklarını bir borsa hesabına teslim etmeden alım satım yapmalarını sağlar. Kendi anahtarlarınız sizde kalır; ancak bu, sürece başka hiç kimsenin dâhil olmadığı anlamına gelmez. Rotaya bağlı olarak takas; bir web sitesi veya cüzdan uygulamasından, yönlendirme hizmetinden, akıllı sözleşmelerden, çözücülerden ve köprülerden geçebilir.
+Kripto para alım satımının sürekli değişen dünyasında, Merkeziyetsiz Borsalar veya DEX'ler olarak da bilinen gözetimsiz borsalar, kullanıcıların paralarını bir borsa hesabına teslim etmeden alım satım yapmalarını sağlar. Kendi anahtarlarınızı saklarsınız; ancak bu, işin içinde başka kimsenin olmadığı anlamına gelmez. Rotaya bağlı olarak takas, bir web sitesi veya cüzdan uygulaması, yönlendirme hizmeti, akıllı sözleşmeler, çözümleyiciler ve köprüler üzerinden gerçekleşebilir.
 
-Yukarıda listelenen borsalar, kendi cüzdanınızdan Zcash edinmenize ve alıp satmanıza olanak tanır. Bir takasın ne kadar gizli olduğu hizmete, ödeme yaptığınız ağa ve ZEC varlığınızın korumalı bir adrese ulaşıp ulaşmadığına bağlıdır. Aşağıdaki bölümlerde bu fark açıklanmaktadır.
+Yukarıda listelenen borsalar, kendi cüzdanınızdan Zcash edinmenizi ve alım satım yapmanızı sağlar. Bir takasın ne kadar gizli olduğu; hizmete, ödemeyi yaptığınız ağa ve ZEC varlığınızın korumalı bir adrese ulaşıp ulaşmadığına bağlıdır. Aşağıdaki bölümlerde aradaki fark açıklanmaktadır.
 
 ### **Gözetimsiz Borsaları Anlamak**
 
-Merkeziyetsiz Borsalar (DEX’ler) olarak da bilinen gözetimsiz borsalar, kullanıcıların varlıklarını borsanın kendisine yatırmasını gerektirmeden kripto para alım satımını kolaylaştıran platformlardır. Bunun yerine kullanıcılar özel anahtarları üzerindeki kontrollerini korur ve kendi cüzdanlarından alım satım yapar. Zincirler arası takaslar, işlemi fiyatlandırmak, yönlendirmek ve tamamlamak için yine de başka taraflara dayanır (aşağıya bakın).
+Merkeziyetsiz Borsalar (DEX'ler) olarak da bilinen gözetimsiz borsalar, kullanıcıların varlıklarını borsanın kendisine yatırmasını gerektirmeden kripto para alım satımını kolaylaştıran platformlardır. Bunun yerine kullanıcılar özel anahtarlarının kontrolünü ellerinde tutar ve kendi cüzdanlarından alım satım yapar. Zincirler arası takaslar, alım satımı fiyatlandırmak, yönlendirmek ve sonuçlandırmak için yine de başka taraflara dayanır (aşağıya bakın).
 
-Kullanıcılar varlıklarını tutması için borsaya güvenmediğinden bu durum güvenliği artırabilir ve saldırı ya da kötü yönetim riskini azaltabilir. Ancak bu, bir takası tek başına gizli hâle getirmez. Gözetimsiz borsalardaki işlemlerde çoğu zaman herkese açık olan akıllı sözleşmeler kullanılır; kullandığınız hizmet de adreslerinizi ve bağlantı ayrıntılarınızı görebilir.
+Bu, kullanıcıların varlıklarını borsanın elinde tutmasına güvenmesi gerekmediğinden güvenliği artırabilir ve böylece saldırı veya kötü yönetim riskini azaltabilir. Ancak tek başına takası gizli hale getirmez. Gözetimsiz borsalardaki işlemler genellikle herkese açık olan akıllı sözleşmeleri kullanır; kullandığınız hizmet de adreslerinizi ve bağlantı bilgilerinizi görebilir.
 
-Gözetimsiz kripto para borsalarının önemli bir avantajı, kullanıcılara varlıkları üzerinde daha fazla kontrol sağlamasıdır. Bu borsalar varlıkları ellerinde tutmadığından kullanıcılar dijital para birimleri üzerinde tam mülkiyet ve yetkiye sahip olur.
+Gözetimsiz kripto para borsalarının önemli bir avantajı, kullanıcılara varlıkları üzerinde daha fazla kontrol sağlamasıdır. Bu borsalar varlıkları ellerinde tutmadığından kullanıcılar dijital para birimleri üzerinde tam mülkiyet ve yetki sahibi olur.
 
 ### **Gözetimsiz Borsalar ve Gözetimli Borsalar**
 
-**#1 Güvenlik**: Gözetimsiz borsalar, varlıkların merkezi bir borsa hesabında tutulması gerekliliğini ortadan kaldırır. Kullanıcılar özel anahtarları üzerindeki kontrollerini korur; böylece gözetimli borsaların karşılaşabileceği saldırı, içeriden gelen tehdit ve platform arızası riskleri azalır. Zincirler arası takaslarda, işlem tamamlanırken varlıklar kısa süreliğine bir yatırma adresinde veya köprüde tutulabilir.
+**#1 Güvenlik**: Gözetimsiz borsalar, paranın merkezi bir borsa hesabında tutulması gerekliliğini ortadan kaldırır. Kullanıcılar özel anahtarlarının kontrolünü ellerinde tutar; bu da gözetimli borsalarda yaşanabilecek saldırı, içeriden gelen tehdit ve platform arızası risklerini azaltır. Zincirler arası takaslarda, alım satım sonuçlanırken para kısa süreliğine bir yatırma adresinde veya köprüde tutulabilir.
 
-**#2 Gizlilik**: Gözetimsiz takaslar genellikle borsa hesabı gerektirmez; bu nedenle çoğu zaman e-posta veya kimlikle kaydolmanız gerekmez. Ancak bu, anonim olmakla aynı şey değildir. Kaynak ağda gönderdiğiniz yatırma işlemi (örneğin Solana veya Ethereum) o Zincirde herkese açıktır; hizmet de cüzdan adreslerinizi, IP adresinizi ve takas ayrıntılarını görebilir. Zcash tarafındaki gizlilik, ZEC varlığınızın nereye ulaştığına bağlıdır (aşağıya bakın).
+**#2 Gizlilik**: Gözetimsiz takaslar genellikle bir borsa hesabı gerektirmez; böylece çoğunlukla e-posta veya kimlikle kaydolmanız gerekmez. Bu, anonim olmakla aynı şey değildir. Kaynak ağda (örneğin Solana veya Ethereum) gönderdiğiniz yatırma işlemi o Zincirde herkese açıktır ve hizmet cüzdan adreslerinizi, IP adresinizi ve takas ayrıntılarınızı görebilir. Zcash tarafındaki gizlilik, ZEC varlığınızın nereye ulaştığına bağlıdır (aşağıya bakın).
 
-**#3 Merkeziyetsizlik**: Gözetimsiz borsalar, kripto paraların merkeziyetsiz anlayışıyla daha fazla örtüşür. Kullanıcılar, blokzincir teknolojisinin daha geniş ilkeleri doğrultusunda alım satım faaliyetleri üzerinde daha fazla özerkliğe ve kontrole sahiptir.
+**#3 Merkeziyetsizlik**: Gözetimsiz borsalar, kripto paraların merkeziyetsiz anlayışına daha yakındır. Kullanıcılar, blokzincir teknolojisinin daha geniş ilkeleri doğrultusunda alım satım faaliyetlerinde daha fazla özerklik ve kontrole sahiptir.
 
-Gözetimli Borsalar söz konusu olduğunda, çoğu merkezi borsada merkeziyetsizlik düzeyi genellikle oldukça düşüktür; bu da borsa ekibinin veya yetkililerin borsadaki kullanıcı verilerini ya da bilgilerini yönetmesine yol açar.
+Gözetimli borsalarda ise çoğu merkezi borsanın merkeziyetsizlik düzeyi genellikle oldukça düşüktür; bu da borsa ekibinin veya yetkililerinin borsadaki kullanıcı verilerini ya da bilgilerini yönetmesine yol açar.
 
-**#4 Değişen Düzenlemelere Uyum**: Gözetimsiz borsalar, değişen düzenleyici ortamlara genellikle daha kolay uyum sağlar. Kullanıcı varlıklarını tutmadıkları için gözetimli borsalara kıyasla daha az uyum zorluğuyla karşılaşabilirler.
+**#4 Değişen Düzenlemelere Uyarlanabilirlik**: Gözetimsiz borsalar, değişen düzenleyici ortamlara genellikle daha kolay uyum sağlar. Kullanıcıların parasını tutmadıkları için gözetimli borsalara kıyasla daha az uyumluluk zorluğuyla karşılaşabilirler.
 
-**#5 Yenilik ve Deney**: Gözetimsiz borsalar, kripto alanında sıklıkla yeniliğe öncülük eder. Otomatik piyasa yapıcılar (AMM’ler) ve merkeziyetsiz finans (DeFi) uygulamaları gibi merkeziyetsiz teknolojilerin geliştirilmesini teşvik ederler.
+**#5 Yenilik ve Deney**: Gözetimsiz borsalar kripto alanında sık sık yeniliğe öncülük eder. Otomatik piyasa yapıcıları (AMM'ler) ve merkeziyetsiz finans (DeFi) uygulamaları gibi merkeziyetsiz teknolojilerin geliştirilmesini teşvik ederler.
 
-**#6 Küresel Erişilebilirlik**: Gözetimsiz borsalar, düzenleyici engellerin gözetimli borsa hizmetlerinin kullanılabilirliğini sınırlayabileceği bölgeler de dâhil olmak üzere dünyanın dört bir yanındaki kullanıcıların kripto paralara erişmesini sağlar.
+**#6 Küresel Erişilebilirlik**: Gözetimsiz borsalar, düzenleyici engellerin gözetimli borsa hizmetlerinin kullanılabilirliğini kısıtlayabileceği bölgeler de dahil olmak üzere, dünyanın dört bir yanındaki kullanıcılara kripto paralara erişim sunar.
 
-**#7 KYC Gerekliliğinin Olmaması**: Gözetimsiz borsaların çoğu, başlangıçta kimlik belgesi istemez. Ancak çoğu, cüzdan adreslerini uyum veri tabanlarına karşı tarar; şüpheli olarak işaretlenen bir takas geciktirilebilir, engellenebilir veya reddedilebilir. Hizmete güvenmeden önce koşullarını inceleyin.
+**#7 KYC Gerekliliğinin Olmaması**: Birçok gözetimsiz borsa başlangıçta kimlik belgesi istemez. Ancak çoğu, cüzdan adreslerini uyumluluk veritabanlarında tarar; şüpheli bulunan bir takas gecikebilir, engellenebilir veya reddedilebilir. Hizmete güvenmeden önce koşullarını inceleyin.
 
 ### **Zcash Neyi Korur, Neyi Koruyamaz**
 
-Zcash gizliliği korumalı adreslerden gelir. ZEC korumalı adresler arasında hareket ettiğinde, gönderen, alıcı, tutar ve memo Zcash Zincirinde şifrelenir. Bunun nasıl çalıştığını görmek için [Korumalı Havuzlar](/using-zcash/shielded-pools) sayfasına bakın.
+Zcash gizliliği korumalı adreslerden kaynaklanır. ZEC korumalı adresler arasında hareket ettiğinde gönderen, alıcı, tutar ve memo, Zcash Zincirinde şifrelenir. Bunun nasıl işlediği için [Korumalı Havuzlar](/using-zcash/shielded-pools) sayfasına bakın.
 
-Bir takasın Zcash gizleyemediği kısımları vardır:
+Bir takasın Zcash gizleyemediği bazı kısımları vardır:
 
-- **Kaynak ağ.** Solana, Ethereum veya başka bir herkese açık Zincirden gönderdiğiniz varlıklar; adresiniz ve tutar da dâhil olmak üzere, o Zincirde görünür.
-- **Alıcı adresi.** Bazı takas rotaları, ZEC varlıklarını şeffaf bir adrese gönderir. Örneğin NEAR Intents, ZEC varlığını yalnızca [şeffaf adresler](https://docs.near-intents.org/resources/chain-support) için desteklenen olarak listeler. Şeffaf (t1 veya t3) bir adrese gönderilen ZEC, Bitcoin’e benzer şekilde herkese açıktır. Sonrasında korumalı hâle getirmek, bundan sonra yapacaklarınızı korur; ancak gelen transfer ve korumalı hâle getirme işlemi görünür kalır.
-- **Hizmet.** Uygulama ve yönlendirme hizmetleri, kendilerine verdiğiniz adresleri ve tutarları, IP adresiniz gibi bağlantı verileriyle birlikte görür.
+- **Kaynak ağ.** Solana, Ethereum veya başka bir herkese açık Zincirden gönderdiğiniz paralar, adresiniz ve tutar dahil olmak üzere o Zincirde görülebilir.
+- **Alıcı adresi.** Bazı takas rotaları ZEC varlıklarını şeffaf bir adrese gönderir. Örneğin NEAR Intents, [yalnızca şeffaf adresleri](https://docs.near-intents.org/resources/chain-support) için desteklenen varlık olarak ZEC gösterir. Şeffaf (t1 veya t3) bir adrese gönderilen ZEC, Bitcoin'e benzer şekilde herkese açıktır. Sonrasında korumalı hale getirmek, bundan sonra yaptıklarınızı korur; ancak gelen transfer ve korumalı hale getirme işlemi görünür kalır.
+- **Hizmet.** Uygulama ve tüm yönlendirme hizmetleri, onlara verdiğiniz adresleri ve tutarları, ayrıca IP adresiniz gibi bağlantı verilerini görür.
 
-ZEC varlığını kontrolünüzdeki bir cüzdana gönderin ve harcamadan önce korumalı hâle getirin. Sonraki adımlar için [ZEC’ı Gizli Kullanma](/guides/using-zec-privately) sayfasına bakın.
+ZEC, kontrolünüzdeki bir cüzdana gönderin ve harcamadan önce korumalı hale getirin. Sonraki adımlar için [ZEC Kullanımı](/guides/using-zec-privately) sayfasına bakın.
 
-### **Bir Takasa Kimler Dâhil Olur**
+### **Bir Takasa Kimler Dahil Olur**
 
-Örnek olarak NEAR Intents 1Click hizmeti üzerinden yönlendirilen bir takası ele alalım. Hizmetin [API koşulları](https://docs.near-intents.org/security-compliance/terms-of-service), bu unsurları ayrı bileşenler olarak değerlendirir:
+NEAR Intents 1Click hizmeti üzerinden yönlendirilen bir takası örnek alalım. Hizmetin [API koşulları](https://docs.near-intents.org/security-compliance/terms-of-service) bunları ayrı parçalar olarak ele alır:
 
-- **Arayüz**: kullandığınız web sitesi veya cüzdan. Intents Technology ya da kendi koşulları olan bir üçüncü taraf tarafından işletilebilir.
-- **1Click**: Intents Technology Limited tarafından işletilen bir yönlendirme ve takas tamamlama hizmeti. Teklifiniz için oluşturulan bir yatırma adresine varlık gönderirsiniz. Belgelerde 1Click’in varlıkları gözetiminde tutmadığı belirtilir; ancak koşullarda, transfer devam ederken varlıkların köprü altyapısında tutulabileceği veya kilitlenebileceği de belirtilir.
+- **Arayüz**: kullandığınız web sitesi veya cüzdan. Intents Technology tarafından ya da kendi koşulları olan bir üçüncü tarafça işletilebilir.
+- **1Click**: Intents Technology Limited tarafından işletilen yönlendirme ve sonuçlandırma hizmeti. Fiyat teklifiniz için oluşturulan bir yatırma adresine para gönderirsiniz. Belgelerde 1Click'in saklama hizmeti sunmadığı belirtilir; ancak koşullara göre bir transfer sürerken varlıklar köprü altyapısında tutulabilir veya kilitlenebilir.
 - **Protokol**: NEAR Intents akıllı sözleşmeleri.
-- **Çözücüler**: teklifi yerine getiren bağımsız üçüncü taraflar.
-- **Köprüler**: Intents Technology tarafından işletilen PoA Bridge üzerinden gerçekleşen yerel ZEC transferleri.
+- **Çözümleyiciler**: fiyat teklifini gerçekleştiren bağımsız üçüncü taraflar.
+- **Köprüler**: Yerel ZEC varlıkları, Intents Technology tarafından işletilen PoA Bridge üzerinden taşınır.
 
-NEAR Intents ayrıca entegre teklif akışlarını birkaç kara para aklamayla mücadele (AML) veri tabanına karşı [tarar](https://docs.near-intents.org/security-compliance/risk-and-compliance) ve kapsamın akışa ve entegrasyona göre değiştiğini belirtir. Koşullarına göre şüpheli olarak işaretlenen bir takas geciktirilebilir, engellenebilir, dondurulabilir veya reddedilebilir.
+NEAR Intents ayrıca entegre fiyat teklifi akışlarını çeşitli AML veritabanlarında [tarar](https://docs.near-intents.org/security-compliance/risk-and-compliance) ve kapsamın akışa ve entegrasyona göre değiştiğini belirtir. Koşullarına göre şüpheli bulunan bir takas gecikebilir, engellenebilir, dondurulabilir veya reddedilebilir.
 
-### **Takas Sırasında Neleri Paylaşırsınız**
+### **Takas Sırasında Paylaştıklarınız**
 
-- Takası alan ZEC adresi ve kaynak ağdaki bir iade adresi.
-- Varlık ve tutar ile gönderdiğiniz yatırma işlemi; bu işlem kaynak Zincirde herkese açıktır.
-- Bağlantı verileri. 1Click koşullarında Intents Technology’nin istek meta verilerini, IP adreslerini ve cüzdan adreslerini toplayabileceği belirtilir; near.com üzerindeki gizlilik politikası da IP adresini, konumu, tarayıcı ve cihaz bilgilerini listeler.
-- Uygulamanın eklediği diğer bağlantılı cüzdan adresleri gibi bilgiler. Uygulamalar, cüzdanınızı kendi uyum kontrollerinden de geçirebilir.
+- Takası alan ZEC adresi ve kaynak ağdaki iade adresi.
+- Varlık ve tutar ile kaynak Zincirde herkese açık olan gönderdiğiniz yatırma işlemi.
+- Bağlantı verileri. 1Click koşullarına göre Intents Technology istek meta verilerini, IP adreslerini ve cüzdan adreslerini toplayabilir; near.com'daki gizlilik politikası da IP adresi, konum, tarayıcı ve cihaz bilgilerini listeler.
+- Uygulamanın eklediği, örneğin bağlı diğer cüzdan adresleri gibi her şey. Uygulamalar cüzdanınızı kendi uyumluluk kontrollerinden de geçirebilir.
 
 ## Görsel / Benzetme
 
-Gözetimli bir borsa banka gibidir. Bir hesap açar, paranızı kasasına bırakırsınız ve bankadan sizin için alım satım yapmasını istersiniz.
+Gözetimli bir borsa banka gibidir. Hesap açar, paranızı kasasına bırakırsınız ve sizin için alım satım yapmasını istersiniz.
 
-Gözetimsiz takas, kalabalık bir caddedeki döviz büfesine benzer. Nakit paranızı pencereden uzatır, karşılığında farklı bir para alır ve paranızı görevliye bırakmazsınız. Sokaktaki insanlar yaklaşıp paranızı verdiğinizi görebilir; tıpkı herkesin kaynak Zincirdeki yatırma işleminizi görebilmesi gibi. Görevli yüzünüzü ve tutarı görür.
+Gözetimsiz bir takas, kalabalık bir caddedeki döviz büfesi gibidir. Nakit paranızı pencereden uzatır, karşılığında başka bir para birimi alır ve paranızı görevliye bırakmazsınız. Sokaktaki insanlar yanınıza gelip paranızı uzattığınızı görebilir; tıpkı kaynak Zincirdeki yatırma işleminizi herkesin görebilmesi gibi. Görevli yüzünüzü ve tutarı görür.
 
-Büfeden sonraki adımlar size bağlıdır. Yeni coin’leri kapalı bir zarfa koyun, korumalı bir adres kullanın; bundan sonra kimse onları takip edemez.
+Pencereden sonraki adımlar size bağlıdır. Yeni coinleri mühürlü bir zarfa koyun, korumalı bir adres kullanın; sonrasında kimse onları takip edemez.
 
-## Uygulamadaki Sonuçlar
+## Pratik Sonuçlar
 
-### **Koşullar ve Destek Bilgileri Nereden Kontrol Edilir**
+### **Koşulları ve Desteği Nerede Kontrol Edebilirsiniz**
 
 Koşullar değişebilir; bu nedenle büyük bir takas yapmadan önce güncel sürümleri okuyun.
 
-- **Kullandığınız uygulamayla başlayın.** İlk başvuracağınız yer burasıdır. 1Click API koşullarında, Intents Technology’nin bu altyapı üzerine kurulu uygulamaların kullanıcılarıyla doğrudan bir ilişkisi olmadığı belirtilir.
-- **NEAR Intents:** near.com/terms ve near.com/privacy adreslerindeki koşullar ve gizlilik politikası ile [1Click API koşulları](https://docs.near-intents.org/security-compliance/terms-of-service) ve [risk ve uyum](https://docs.near-intents.org/security-compliance/risk-and-compliance) bilgileri.
-- **Takip ve destek:** Bir takası [NEAR Intents Explorer](https://explorer.near-intents.org) üzerinden arayın veya [NEAR Intents Telegram](https://t.me/near_intents) üzerinden yardım isteyin.
-- **İadeler:** Başarısız bir takas, verdiğiniz iade adresine geri gönderilebilir; ancak near.com koşullarında iadenin garanti edilmediği belirtilir. 1Click koşullarında da kullanıcı hataları nedeniyle 300 USD altındaki kurtarma taleplerinin dikkate alınmadığı belirtilir.
+- **Kullandığınız uygulamayla başlayın.** Başlıca iletişim noktanız odur. 1Click API koşullarına göre Intents Technology, kendi altyapısıyla oluşturulan uygulamaların kullanıcılarıyla doğrudan bir ilişkiye sahip değildir.
+- **NEAR Intents:** near.com/terms ve near.com/privacy adreslerindeki koşullar ve gizlilik politikası ile [1Click API koşulları](https://docs.near-intents.org/security-compliance/terms-of-service) ve [risk ve uyumluluk](https://docs.near-intents.org/security-compliance/risk-and-compliance) bilgileri.
+- **Takip ve destek:** Bir takası [NEAR Intents Gezgini](https://explorer.near-intents.org) üzerinden arayın veya [NEAR Intents Telegram](https://t.me/near_intents) içinde sorun.
+- **THORChain takasları ve Omni köprü yatırmaları:** [Where's My ZEC](https://cryppit.github.io/wheres-my-zec/), bir Zcash işlem kimliği veya adresini alıp ne olduğunu gösterir. Ücretsizdir, anahtar gerektirmez ve salt okunurdur.
+- **İadeler:** Başarısız bir takas, verdiğiniz iade adresine geri gönderilebilir; ancak near.com koşullarına göre iade garanti edilmez. 1Click koşulları ayrıca 300 USD altındaki kullanıcı hataları için kurtarma taleplerinin değerlendirilmediğini belirtir.
 
-Şimdi, Zcash alım satımını kolaylaştıran erişilebilir gözetimsiz borsalardan birkaçını inceleyelim. Bu platformları kullanarak daha fazla Zcash coin’i kolayca edinebilirsiniz.
+Şimdi, Zcash alım satımını kolaylaştıran erişilebilir birkaç gözetimsiz borsayı inceleyelim. Bu platformlar, daha fazla Zcash coini edinmeniz için uygun bir yol sunar.
 
 ### **Özet**
 
-Gözetimsiz borsalar veya DEX’ler, özel anahtarlarınız üzerindeki kontrolü korurken kendi cüzdanınızdan alım satım yapmanızı sağlar. Bu, güvenliğe katkıda bulunur; ancak gizlilik rotaya bağlıdır: kaynak Zincir herkese açıktır, hizmet adreslerinizi ve bağlantı verilerinizi görür ve ZEC yalnızca korumalı bir adreste tutulduğunda gizlidir.
+Gözetimsiz borsalar veya DEX'ler, özel anahtarlarınızın kontrolünü elinizde tutarak kendi cüzdanınızdan alım satım yapmanızı sağlar. Bu, güvenliğe yardımcı olur; ancak gizlilik rotaya bağlıdır: Kaynak Zincir herkese açıktır, hizmet adreslerinizi ve bağlantı verilerinizi görür ve ZEC varlığınız ancak korumalı bir adreste bulunduğunda gizlidir.
 
-Gözetimsiz borsalar önemli avantajlar sunsa da olası likidite sorunları ve daha az deneyimli kullanıcılar için öğrenme eğrisinin daha dik olması gibi dezavantajları olabileceğini unutmamak gerekir.
+Gözetimsiz borsalar önemli avantajlar sunsa da, daha az deneyimli kullanıcılar için olası likidite sorunları ve daha dik bir öğrenme eğrisi gibi dezavantajları olabileceğini kabul etmek önemlidir.
 
-Her finansal kararda olduğu gibi, gözetimsiz ve gözetimli borsa seçenekleri arasında tercih yapmadan önce önceliklerinizi, risk toleransınızı ve teknolojiye aşinalığınızı dikkatlice değerlendirmelisiniz.
+Her finansal kararda olduğu gibi, yatırımcılar gözetimsiz ve gözetimli borsa seçenekleri arasında seçim yapmadan önce önceliklerini, risk toleranslarını ve teknolojiye aşinalıklarını dikkatle değerlendirmelidir.
 
 ## Sık Yapılan Hatalar
 
-- **“Gözetimsiz” olmayı “gizli” olmakla bir tutmak.** Anahtarlarınızı kendinizde tutmak, varlıklarınızı borsa arızalarına karşı korur. Kaynak Zincirdeki yatırma işlemi herkese açıktır ve hizmet adreslerinizi ve IP adresinizi görür.
-- Takas edilen ZEC varlıklarını şeffaf bir adreste bırakmak. Rota, ödemeyi t1 veya t3 adresine yapıyorsa ZEC varlığını harcamadan önce kendi cüzdanınızdaki korumalı bir adrese taşıyın.
-- **İade adresini kontrol etmemek.** Başarısız bir takas verdiğiniz iade adresine geri gönderilebilir ve iadeler garanti edilmez. Göndermeden önce adresi kontrol edin.
-- **“KYC yok” ifadesini “hiç kontrol yok” diye yorumlamak.** Hizmetlerin çoğu, cüzdan adreslerini uyum veri tabanlarına karşı tarar; bu nedenle şüpheli olarak işaretlenen bir takas geciktirilebilir veya engellenebilir.
+- **“Gözetimsiz” ifadesini “gizli” olarak yorumlamak.** Anahtarlarınızı saklamak, paranızı borsanın arızalarından korur. Kaynak Zincirdeki yatırma işlemi herkese açıktır ve hizmet adreslerinizi ve IP adresinizi görür.
+- **Takas edilen ZEC varlıklarını şeffaf bir adreste bırakmak.** Rota ödemeyi t1 veya t3 adresine yapıyorsa, harcamadan önce ZEC varlığını kendi cüzdanınızdaki korumalı bir adrese taşıyın.
+- **İade adresini kontrol etmemek.** Başarısız bir takas, verdiğiniz iade adresine geri gönderilebilir ve iadeler garanti edilmez. Göndermeden önce adresi kontrol edin.
+- **“KYC yok” ifadesini “kontrol yok” diye yorumlamak.** Çoğu hizmet cüzdan adreslerini uyumluluk veritabanlarında tarar; bu nedenle şüpheli bulunan bir takas gecikebilir veya engellenebilir.
 
 ## İlgili Sayfalar
 
 - [DEX](/using-zcash/dex): ZEC desteği sunan gözetimsiz borsalar.
-- [Merkezi Takaslar](/using-zcash/centralized-swaps): borsa hesabı olmadan çalışan anlık takas hizmetleri.
-- [Gözetimli Borsalar](/using-zcash/custodial-exchanges): varlıklarınızı bir hesapta tutan borsalar.
-- [Korumalı Havuzlar](/using-zcash/shielded-pools): takas sonrasında ZEC varlığınızın gizli hâle geldiği yer.
-- [Birleşik Adresler](/using-zcash/unified-addresses): çoğu cüzdanın ZEC almak için size verdiği `u1` adres.
-- [Solana ZEC Varlıklarını Korumalı Hâle Getirme](/using-zcash/solana-zec-to-shielded): ZEC varlıklarını Solana üzerinden korumalı bir adrese taşıma.
-- [ZEC’ı Gizli Kullanma](/guides/using-zec-privately): ZEC varlığınız ulaştıktan sonra ne yapmanız gerektiği.
-- [Zcash Ödemenizi Kimler Görebilir](/start-here/who-can-see-your-zcash-payment): bir ödemenin her iki tarafında da görünür kalanlar.
+- [Merkezi Takaslar](/using-zcash/centralized-swaps): borsa hesabı gerektirmeden çalışan anlık takas hizmetleri.
+- [Gözetimli Borsalar](/using-zcash/custodial-exchanges): paranızı bir hesapta tutan borsalar.
+- [Korumalı Havuzlar](/using-zcash/shielded-pools): takas sonrasında ZEC varlığınızın gizli hale geldiği yer.
+- [Birleşik Adresler](/using-zcash/unified-addresses): çoğu cüzdanın ZEC almak için verdiği `u1` adres.
+- [Solana ZEC Korumalı Hale Getirme](/using-zcash/solana-zec-to-shielded): ZEC varlıklarını Solana üzerinden korumalı bir adrese taşıma.
+- [ZEC Kullanımı](/guides/using-zec-privately): ZEC varlığınız ulaştıktan sonra ne yapmanız gerektiği.
+- [Zcash Payment Ödemenizi Kimler Görebilir](/start-here/who-can-see-your-zcash-payment): ödemenin her iki tarafında nelerin görünür kaldığı.
 
 **Son güncelleme:** Ekim 2026

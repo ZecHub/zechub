@@ -93,7 +93,7 @@ ___
 
 - Site: [Gemini](https://gemini.com)
 - Pares: TODOS/ZEC
-- Suporta: Transparente | Depósitos blindados para um endereço unificado emitido por Gemini (desde novembro de 2026) | Saques blindados e unificados
+- Compatibilidade: Transparente | Depósitos blindados para um endereço unificado emitido por Gemini (desde novembro de 2026) | Saques blindados e unificados
 - Tempo de depósito: 10 minutos
 - Ironwood: Compatível com depósitos e saques blindados
 
