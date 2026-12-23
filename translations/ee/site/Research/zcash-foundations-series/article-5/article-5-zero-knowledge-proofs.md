@@ -9,7 +9,7 @@
 > **Amewo si woŋlɔe na:** Ame yeyeawo. Míetrɔ ɖo article siwo va do ŋgɔ katã (finite fields, curves, adzɔgbeɖeɖewo, Merkle trees), gake míeɖoa susu siawo katã ɖe edzi ne míele hia wo.
 > **Nu si nàtsɔ ado go:** Nàse gɔme nyuie, eye wòanya nyateƒe si zero-knowledge ɖaseɖigbalɛ nye, ŋugbedodo etɔ si wòwɔ, ale si woɖea nya ɖeɖe siawo katã ƒe ɖase, kple nu si doa ŋusẽ Zcash ƒe Sapling kple Orchard.
 
-Esiae nye article si me series blibo la katã le dzodzo na. Tso [Article 0](article-0-shielded-transaction.md) dzi la, míenɔa gbe be woɖea fexexe ƒe nyateƒe "le avɔ̃ megbe," eye woɖea eƒe nyateƒe fia be womefia naneke o. Zero-knowledge ɖaseɖigbalɛe nye avɔ̃ ma. Eyae va ɖɔ nya sesẽ si míedze egɔme la: *Alekee ame bubuwo ate ŋu akpɔ gaɖoɖo si womede mɔ na wo be woakpɔ o ƒe nyateƒe?*
+Esiae nye article si me series blibo la katã le dzodzo na. Tso [Article 0](../article-0/article-0-shielded-transaction) dzi la, míenɔa gbe be woɖea fexexe ƒe nyateƒe "le avɔ̃ megbe," eye woɖea eƒe nyateƒe fia be womefia naneke o. Zero-knowledge ɖaseɖigbalɛe nye avɔ̃ ma. Eyae va ɖɔ nya sesẽ si míedze egɔme la: *Alekee ame bubuwo ate ŋu akpɔ gaɖoɖo si womede mɔ na wo be woakpɔ o ƒe nyateƒe?*
 
 ---
 
@@ -18,7 +18,7 @@ Esiae nye article si me series blibo la katã le dzodzo na. Tso [Article 0](arti
 Bu ŋu ɖe nya si wɔa ŋutinya le Zcash ƒe dzi:
 
 - Gaɖoɖowo ƒuƒoƒo ƒe ɖoɖonu [blockchain] le ŋutinya elabena **ame sia ame ate ŋu akpɔ eƒe nyateƒe**.
-- Zcash ƒe fexexewo nye **ɣaɣla [privacy] blibo**: ga ƒe asasrã, ame si dɔe, ame si xɔe, wo katã woɣla.
+- Zcash payments nye **ɣaɣla [privacy] blibo**: ga ƒe asasrã, ame si dɔe, ame si xɔe, wo katã woɣla.
 
 Nya siawo ƒe kpɔɖeŋu le abe wodze tsitre ɖe wo nɔewo ŋu ene. Ɖasekpɔkpɔ abe nu si hiã be woakpɔe ene. Ɣaɣla de mɔ kpɔkpɔ ma ŋu. Ne mèkate ŋu aɖe wo ƒe kpɔɖeŋu sia ɖa o la, mèkate ŋu akpɔ ga ɣaɣla si ame sia ame ate ŋu axɔ se ɖe eŋu o.
 
