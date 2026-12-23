@@ -1,69 +1,69 @@
-# Zero to Zero Knowledge: Mu'amalar kuɗi na bayyane ga jama'a da masu kariya ta sirri da Adireshoshin Haɗe-haɗe
+# Zero to Zero Knowledge: Bayyane ga jama'a [transparent] ko Mai kariya ta sirri [shielded] Mu'amalar kudi da Adireshoshin Haɗaka
 
-**Jerin:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
+**Jeri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zcash tana da nau'ikan mu'amalar kuɗi guda biyu, na bayyane ga jama'a da masu kariya ta sirri, da kuma hanyar haɗa adireshoshinsu, wato Adireshin Haɗe-haɗe. Wannan shafi yana bayyana bambancin, yadda ake ƙirƙirar Adireshin Haɗe-haɗe, da abin da za ku duba a cikin wallet.
+Zcash tana da nau'ikan mu'amalar kudi guda biyu, masu bayyane ga jama'a da masu kariya ta sirri, da kuma hanyar haɗa adireshoshinsu, wato Adireshin Haɗaka (Unified Address). Wannan shafi yana bayyana bambancin da ke tsakaninsu, yadda ake gina Adireshin Haɗaka, da abin da ya kamata ku duba a cikin wallet.
 
-## Mu'amalar kuɗi na bayyane ga jama'a da masu kariya ta sirri
+## Mu'amalar kudi masu bayyane ga jama'a da masu kariya ta sirri
 
-| | Na bayyane ga jama'a | Mai kariya ta sirri |
+| | Bayyane ga jama'a | Mai kariya ta sirri |
 |---|---|---|
-| Adireshoshin karɓar kuɗi | t-addresses (Base58Check) | Adireshoshin karɓar kuɗi na rukunin ZEC masu kariya ta sirri (Sapling, Orchard, da rukunoni na gaba) |
-| Abin da jama'a ke iya gani | Mai aikawa, mai karɓa da adadin kuɗi, kamar a Bitcoin | Babu wani abu sai proof cewa mu'amalar kuɗin tana da inganci |
-| Yadda sirrin kuɗi ke aiki | Babu | Tabbacin zero-knowledge |
+| Adireshoshin | t-addresses (Base58Check) | Adireshoshin karbar kudi na pool mai kariya ta sirri (Sapling, Orchard, da pools na baya) |
+| Abin da ke bayyane ga jama'a | Mai aikawa, mai karɓa da adadin kuɗi, kamar yadda yake a Bitcoin | Babu wani abu sai proof na cewa mu'amalar kudin tana da inganci |
+| Yadda sirrin kudi ke aiki | Babu | Zero-knowledge proofs |
 
-“Mu'amalar kuɗi mai kariya ta sirri” na nufin kowace mu'amalar kuɗi da adireshoshinta ke cikin rukunin ZEC masu kariya ta sirri. Motsa ƙima tsakanin pools na iya bayyana adadin kuɗin ga wanda ke sa ido daga waje, shi ya sa ake bibiyar ma'aunin kuɗin pools (duba [The turnstile](/zcash-tech/the-turnstile)).
+“Mu'amalar kudi mai kariya ta sirri” na nufin kowace mu'amalar kudi wadda adireshoshinta suke cikin pool mai kariya ta sirri. Motsa ƙima tsakanin pools na iya bayyana adadin kuɗin ga mai sa ido daga waje, shi ya sa ake bin diddigin ma'aunin kuɗin pools (duba [Tsarin daidaita kudin shiga da fita](/zcash-tech/the-turnstile)).
 
-## Nau'ikan adireshin karɓar kuɗi
+## Nau'ikan adireshoshi
 
-| Nau'i | Tsarin rubutawa | Bayani |
+| Nau'i | Tsarawa | Bayani |
 |---|---|---|
-| Na bayyane ga jama'a | Base58Check | Jama'a na iya gani, kamar Bitcoin |
+| Bayyane ga jama'a | Base58Check | A bayyane yake, kamar Bitcoin |
 | Sapling | Bech32 | Mai kariya ta sirri |
-| Adireshin Haɗe-haɗe (UA) | Bech32m | Yana haɗa masu karɓa da dama a adireshin karɓar kuɗi guda |
+| Adireshin Haɗaka (UA) | Bech32m | Yana haɗa masu karɓa da dama a adireshi guda |
 
-Kowane nau'i ya fi na baya tsawo, saboda haka lambobin QR ma suna ƙaruwa.
+Kowane nau'i ya fi wanda ya gabace shi tsawo, don haka lambobin QR su ma suna ƙaruwa.
 
-## Yadda Adireshin Haɗe-haɗe ke aiki
+## Yadda Adireshin Haɗaka ke aiki
 
-UA adireshin karɓar kuɗi guda ne da ke ɗauke da mai karɓa guda ga kowane pool da mai shi ke tallafawa. Wallet na mai aikawa yana zaɓar mafi kyawun mai karɓa da zai iya amfani da shi, don haka ba sai mai aikawa ya zaɓi pool ba.
+UA adireshi guda ne wanda ke ɗauke da mai karɓa ɗaya ga kowane pool da mai adireshin ke tallafawa. Wallet na mai aikawa yana zaɓar mafi kyawun mai karɓa da zai iya amfani da shi, don haka ba sai mai aikawa ya zaɓi pool ba.
 
-A ɓoye (ZIP 316):
+A cikin tsarin (ZIP 316):
 
-- Ana rubuta kowane mai karɓa da **typecode**, **tsawo** da **bayanan adireshin karɓar kuɗi**.
-- Typecode ɗin su ne: `0x00` na bayyane ga jama'a (P2PKH), `0x01` na bayyane ga jama'a (P2SH), `0x02` Sapling, `0x03` Orchard.
-- Ana haɗa masu karɓa, sannan a rubuta su da Bech32m.
-- Dole ne UA ya ƙunshi aƙalla mai karɓa guda mai kariya ta sirri, don haka ana iya samun sirrin kuɗi a kowane lokaci. Adireshoshin Sprout ba za su iya kasancewa cikin UA ba.
+- Ana tsara kowane mai karɓa ta hanyar **typecode**, **tsawo** da **bayanan adireshi**.
+- Typecodes ɗin su ne: `0x00` bayyane ga jama'a (P2PKH), `0x01` bayyane ga jama'a (P2SH), `0x02` Sapling, `0x03` Orchard.
+- Ana haɗa masu karɓa, sannan a tsara su da Bech32m.
+- Dole ne UA ya ƙunshi aƙalla mai karɓa ɗaya mai kariya ta sirri, don haka sirrin kudi yana samuwa koyaushe. Adireshoshin Sprout ba za su iya kasancewa cikin UA ba.
 
-Cikakken bayani: [ZIP 316: Adireshoshin Haɗe-haɗe](https://zips.z.cash/zip-0316). Duba kuma [Adireshoshin Haɗe-haɗe](/zcash-tech/unified-addresses).
+Cikakken bayani: [ZIP 316: Adireshoshin Haɗaka](https://zips.z.cash/zip-0316). Duba kuma [Adireshoshin haɗaka](/zcash-tech/unified-addresses).
 
-## Muhimmancin Adireshoshin Haɗe-haɗe
+## Dalilin da ya sa Adireshoshin Haɗaka suke da muhimmanci
 
-- **Sauƙaƙa wa dandalan cinikin kuɗaɗen dijital da 'yan kasuwa.** Adireshin karɓar kuɗi guda na iya karɓar kuɗaɗen ajiya masu kariya ta sirri cikin aminci, ba tare da buƙatar hanyoyi dabam-dabam ga kowane pool ba.
-- **Shirye don nan gaba.** Ana iya ƙara sabbin pools a matsayin sababbin masu karɓa ba tare da kawo cikas ga wallet ɗin da ake da su ko sa adireshoshin karɓar kuɗi da mutane suka riga suke amfani da su su daina aiki ba.
-- **Kariya ta sirri tun daga farko.** Tun da kowane UA yana ƙunshe da mai karɓa mai kariya ta sirri, amfani da shi yana matsar da ƙima zuwa ga pools masu kariya ta sirri.
+- **Sauƙi ga dandalan musayar kuɗi da 'yan kasuwa.** Adireshi guda na iya karɓar ajiyar kuɗi masu kariya ta sirri cikin aminci ba tare da buƙatar tsarin karɓa dabam ga kowane pool ba.
+- **Shirye don nan gaba.** Ana iya ƙara sabbin pools a matsayin sababbin masu karɓa ba tare da lalata wallet ɗin da ake da su ko sa adireshoshin da mutane ke amfani da su su daina aiki ba.
+- **Kariya ta sirri ta tsohuwa.** Tun da kowane UA yana ƙunshe da mai karɓa mai kariya ta sirri, amfani da shi yana matsar da ƙima zuwa ga pools masu kariya ta sirri.
 
-## Orchard da Actions
+## Orchard da Ayyuka
 
-Pool na Orchard ya gabatar da **Actions**. Action yana haɗa abin da Sapling ke sarrafawa a matsayin Spend da Output dabam-dabam zuwa commitment guda na ƙima. Wannan yana da fa'idodi biyu:
+Pool na Orchard ya gabatar da **Ayyuka (Actions)**. Action yana haɗa abin da Sapling ke aiwatarwa a matsayin Spend da Output dabam zuwa commitment guda na ƙima. Wannan yana da fa'idodi biyu:
 
-- Dukkan Actions da ke cikin mu'amalar kuɗi suna amfani da **anchor guda**, wanda ke rage fallasa bayanan meta.
+- Dukkan Actions a cikin mu'amalar kudi suna raba **anchor guda**, wanda ke rage fitar bayanan metadata.
 - Tsarin da aka haɗa yana ba da damar inganta tsarin proof na Halo 2.
 
-Daira-Emma Hopwood ta yi bayani kan wuraren Anchor a cikin [Bayyana Tsaron Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
+Daira-Emma Hopwood ta yi bayani kan matsayin Anchor a cikin [Bayani kan Tsaron Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-Tun bayan sabuntawar NU6.3, an rufe pool na Orchard ga sabbin kuɗaɗen shigowa, kuma wallet na iya matsar da kuɗi zuwa pool na Ironwood. Don ganin matsayin kowane pool, duba [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools).
+Tun bayan sabuntawar NU6.3, an rufe pool na Orchard ga sababbin kuɗaɗen shiga, kuma wallet za su iya matsar da kuɗi zuwa pool na Ironwood. Don ganin matsayin kowane pool, duba [Pools masu kariya ta sirri](/using-zcash/shielded-pools).
 
-## Ma'aunin ƙima da sirrin kuɗi
+## Ma'aunin ƙima da sirrin kudi
 
-A wasu lokuta, kamar mu'amalar kuɗi tsakanin pools, wanda ke sa ido daga waje na iya ganin adadin kuɗin. Kowane pool yana da ma'aunin ƙima da aka gina ta amfani da commitments masu haɗa ƙima; wannan yana tabbatar da jimillar ƙimar da ke cikin pool kuma yana hana ƙirƙirar kuɗin bogi. Duba [ZIP 209: Hana Ma'aunin Ƙimar Pool na Chain da Ya Wuce Iyaka](https://zips.z.cash/zip-0209).
+A wasu yanayi, kamar mu'amalar kudi tsakanin pools, adadin kuɗin na iya bayyana ga mai sa ido daga waje. Kowane pool yana ɗauke da ma'aunin ƙima da aka gina daga commitments masu alaƙa da juna ta hanyar lissafi, wanda ke tabbatar da jimillar ƙima a cikin pool kuma yake hana yin jabun kuɗi. Duba [ZIP 209: Hana Ma'aunin Ƙimar Chain da Ya Wuce Iyaka a cikin Pool](https://zips.z.cash/zip-0209).
 
 ## Zaɓar wallet
 
-Ku fi son wallet da ake kula da shi kuma yake nuna abin da mu'amalar kuɗi za ta fallasa kafin ku aika ta. Kwatanta wallet a shafin [Wallets](/wallets) ya lissafa waɗanne wallet ake ci gaba da kula da su da waɗanda ke tallafawa sabbin pools. Wallet da ba a ci gaba da kula da su ba ba za su iya bin sabunta dokokin Zcash ba, don haka bai kamata a yi amfani da su wajen sabbin kuɗi ba.
+Ku fifita wallet da ake kula da shi, wanda ke nuna abin da mu'amalar kudi za ta bayyana kafin ku aika ta. Kwatancen wallet a shafin [Wallets](/wallets) ya lissafa wallet ɗin da ake kula da su da kuma waɗanda ke tallafawa sabbin pools. Wallet ɗin da ba a ƙara kula da su ba ba za su iya bin sabuntawar dokokin network ba, kuma bai kamata a yi amfani da su wajen sababbin kuɗi ba.
 
-## Ƙarin karatu
+## Karin karatu
 
-- [Adireshoshin Haɗe-haɗe](/zcash-tech/unified-addresses)
-- [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools)
-- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): cikakken jerin maudu'ai
+- [Adireshoshin haɗaka](/zcash-tech/unified-addresses)
+- [Pools masu kariya ta sirri](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): cikakken jerin rubuce-rubucen
