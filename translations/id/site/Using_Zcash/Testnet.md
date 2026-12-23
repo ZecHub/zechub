@@ -2,31 +2,31 @@
 
 ## Ringkasan
 
-- **Testnet** adalah Zcash blockchain terpisah dengan aturan yang sama seperti Mainnet, yang digunakan untuk mencoba perangkat lunak dan peningkatan jaringan tanpa mempertaruhkan uang.
+- **Testnet** adalah blockchain Zcash terpisah dengan aturan yang sama seperti Mainnet, digunakan untuk mencoba perangkat lunak dan peningkatan jaringan tanpa mempertaruhkan uang.
 - Koinnya adalah **TAZ**. Koin ini tidak bernilai dan tidak dapat ditukar dengan ZEC.
 - Peningkatan jaringan diuji di Testnet sebelum diaktifkan di Mainnet.
 - Kamu memerlukan dompet atau node Testnet dan faucet untuk mendapatkan TAZ. [Zkool](/using-zcash/wallets) dan Zingo! mencantumkan dukungan Testnet di halaman Wallets.
-- Jangan kirim ZEC asli ke alamat Testnet. Kedua jaringan ini terpisah.
+- Jangan kirim ZEC sungguhan ke alamat Testnet. Kedua jaringan ini terpisah.
 
 ## Apa Itu Testnet Zcash?
 
-**Testnet Zcash** adalah blockchain paralel dari jaringan utama Zcash yang sebenarnya (Mainnet), yang meniru protokol, aturan, dan logika transaksi secara persis — tetapi memiliki dua perbedaan utama:
+**Testnet Zcash** adalah blockchain paralel dari jaringan utama Zcash yang sebenarnya (Mainnet), yang mereplikasi protokol, aturan, dan logika transaksi secara persis, tetapi memiliki dua perbedaan utama:
 
-1. **Koin tidak memiliki nilai moneter nyata** — koin ini disebut **TAZ**, bukan ZEC, dan hanya digunakan untuk pengujian.  
-2. **Peningkatan jaringan, alat, dan perangkat lunak diuji di sini terlebih dahulu** sebelum diterapkan di blockchain Zcash yang sebenarnya.  
+1. **Koinnya tidak memiliki nilai uang yang sebenarnya** — koin ini disebut **TAZ**, bukan ZEC, dan hanya digunakan untuk pengujian.  
+2. **Peningkatan jaringan, alat, dan perangkat lunak diuji di sini terlebih dahulu** sebelum diterapkan pada blockchain Zcash yang sebenarnya.  
 
-Dengan kata lain, Testnet seperti **lingkungan sandbox atau eksperimen** tempat developer, auditor, dan pembuat dapat mencoba berbagai ide tanpa mempertaruhkan uang sungguhan.
+Dengan kata lain, Testnet seperti **sandbox atau lingkungan eksperimen** tempat developer, auditor, dan pembangun dapat mencoba berbagai ide tanpa mempertaruhkan uang sungguhan.
 
 
 ## Mengapa Testnet Ada?
 
-Testnet sangat penting untuk pengembangan blockchain karena **blockchain sungguhan seperti Zcash bersifat immutable** — setelah transaksi dikonfirmasi di jaringan utama, transaksi itu tidak dapat dibatalkan. Testnet menyediakan **replika yang aman** untuk bereksperimen, menguji, dan men-debug fitur sebelum menerapkannya di Mainnet.
+Testnet sangat penting untuk pengembangan blockchain karena **blockchain sungguhan seperti Zcash bersifat tidak dapat diubah** — setelah transaksi dikonfirmasi di jaringan utama, transaksi tersebut tidak dapat dibatalkan. Testnet menyediakan **replika yang aman** untuk bereksperimen, menguji, dan men-debug fitur sebelum menerapkannya di Mainnet.
 
 ### Kegunaan Testnet
 
 #### 1. Pengembangan dan Integrasi Perangkat Lunak
 
-Developer yang membuat dompet, exchange, perangkat lunak penambangan, atau alat privasi dapat mengujinya dengan aman di Testnet. Kemampuannya mencakup:
+Developer yang membuat dompet, exchange, perangkat lunak penambangan, atau alat privasi dapat mengujinya dengan aman di Testnet. Kemampuannya meliputi:
 
 - Mengirim dan menerima transaksi  
 - Menambang blok baru dengan koin TAZ bernilai nol  
@@ -37,42 +37,42 @@ Developer yang membuat dompet, exchange, perangkat lunak penambangan, atau alat 
 Alat seperti [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) menggunakan Testnet untuk membuat transaksi dan menguji fungsionalitas aset terlindungi Zcash.  
 
 **Skenario nyata:**  
-Developer dompet dapat menghubungkan perangkat lunaknya ke endpoint RPC Testnet dan menyimulasikan seluruh siklus — membuat alamat, mengirim transaksi terlindungi, dan memvalidasi saldo — sebelum meluncurkannya di Mainnet.
+Developer dompet dapat menghubungkan perangkat lunaknya ke endpoint RPC Testnet dan menyimulasikan seluruh siklus, mulai dari membuat alamat, mengirim transaksi terlindungi, hingga memvalidasi saldo, sebelum meluncurkannya di Mainnet.
 
 #### 2. Menguji Peningkatan Jaringan
 
 Zcash meningkatkan protokol intinya secara berkala (misalnya NU6.3, Ironwood, dan NU7). Testnet mengaktifkan peningkatan baru **sebelum Mainnet**, sehingga developer dan komunitas dapat menemukan dan memperbaiki bug.
 
 **Contoh:**  
-Aturan konsensus atau jenis transaksi baru pertama kali diterapkan di Testnet. Setelah berhasil diuji, fitur itu diaktifkan di Mainnet pada ketinggian blok yang telah ditentukan.
+Aturan konsensus atau jenis transaksi baru pertama kali diterapkan di Testnet. Setelah berhasil diuji, aturan atau jenis transaksi tersebut diaktifkan di Mainnet pada ketinggian blok yang telah ditentukan.
 
 #### 3. Menguji Implementasi Node
 
-Node Zcash yang dipelihara adalah **Zebra** (node berbasis Rust yang dipelihara oleh Zcash Foundation) dan dompet yang dipelihara adalah [Zallet](https://github.com/zcash/zallet). `zcashd`, implementasi node yang asli, mencapai penghentian dukungan otomatisnya pada 18 Juli 2026 dan tidak lagi dipelihara — lihat panduan migrasi [zcashd ke Zebra dan Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Testnet memungkinkan pengujian node dalam kondisi nyata tanpa risiko finansial.
+Node Zcash yang dipelihara adalah **Zebra** (node berbasis Rust yang dipelihara oleh Zcash Foundation), dan dompet yang dipelihara adalah [Zallet](https://github.com/zcash/zallet). `zcashd`, implementasi node yang asli, mencapai penghentian otomatis dukungan pada 18 Juli 2026 dan tidak lagi dipelihara — lihat panduan migrasi [zcashd ke Zebra dan Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Testnet memungkinkan pengujian node dalam kondisi nyata tanpa risiko finansial.
 
 Developer node dapat:
 
 - Memvalidasi propagasi blok  
 - Menguji antarmuka RPC  
-- Mengamati perilaku node saat beban tinggi  
+- Mengamati perilaku node saat menerima beban  
 - Menguji interaksi perangkat lunak penambangan  
 
-#### 4. Pembelajaran dan Edukasi
+#### 4. Pembelajaran dan Pendidikan
 
 Pemula dapat mempelajari fitur Zcash seperti penambangan, membuat transaksi terlindungi, dan menggunakan Unified Addresses.  
-Tutorial komunitas dan dokumentasi menyediakan akses ke **faucet, explorer, dan panduan Testnet**.
+Tutorial dan dokumentasi komunitas menyediakan akses ke **faucet, explorer, dan panduan Testnet**.
 
 
-## Use Case Testnet di Dunia Nyata
+## Use Case Nyata Testnet
 
-### 1. Pengujian Developer (Dompet / Aplikasi)
+### 1. Pengujian oleh Developer (Dompet / Aplikasi)
 
 - Hubungkan ke Testnet Zcash  
 - Minta TAZ dari faucet  
 - Kirim transaksi terlindungi  
 - Verifikasi privasi dan kestabilan UI  
 
-Tidak ada ZEC sungguhan yang hilang meskipun terjadi kesalahan.
+Kamu tidak akan kehilangan ZEC sungguhan sekalipun terjadi kesalahan.
 
 ### 2. Pengujian Integrasi Exchange
 
@@ -80,7 +80,7 @@ Tidak ada ZEC sungguhan yang hilang meskipun terjadi kesalahan.
 - Gunakan endpoint JSON-RPC Zebrad untuk memproses transaksi  
 - Uji logika deposit/penarikan otomatis  
 
-Ini memastikan kode produksi aman dan mencegah kerugian finansial.
+Ini memastikan kode siap produksi aman dan mencegah kerugian finansial.
 
 ### 3. Uji Coba Penyiapan Penambangan
 
@@ -89,11 +89,11 @@ Ini memastikan kode produksi aman dan mencegah kerugian finansial.
 - Amati imbalan penambangan (hanya TAZ)  
 - Sesuaikan kinerja penambangan  
 
-Ini mencegah waktu henti atau hilangnya pendapatan saat beralih ke Mainnet.
+Ini mencegah waktu henti atau hilangnya penghasilan saat beralih ke Mainnet.
 
 ### 4. Riset Akademis / Protokol
 
-Peneliti dapat menguji inovasi seperti **verifikasi stateless**, **optimasi proof zero-knowledge**, atau eksperimen protokol lainnya menggunakan Testnet.  
+Peneliti dapat menguji inovasi seperti **verifikasi tanpa status**, **optimasi proof zero-knowledge**, atau eksperimen protokol lainnya menggunakan Testnet.  
 Pengguna tingkat lanjut juga dapat menjalankan **Testnet khusus atau lingkungan regtest** untuk eksperimen tertentu.
 
 
@@ -101,7 +101,7 @@ Pengguna tingkat lanjut juga dapat menjalankan **Testnet khusus atau lingkungan 
 
 | Fitur               | Mainnet           | Testnet                  |
 |-----------------------|-----------------|--------------------------|
-| Nilai koin        | ZEC sungguhan         | TAZ (tidak bernilai moneter)  |
+| Nilai koin        | ZEC sungguhan         | TAZ (tidak bernilai uang)  |
 | Risiko                  | Risiko finansial   | Aman untuk pengujian         |
 | Peningkatan protokol     | Produksi       | Aktivasi lebih awal         |
 | Imbalan penambangan        | Penerbitan sungguhan    | Hanya imbalan pengujian         |
@@ -110,7 +110,7 @@ Pengguna tingkat lanjut juga dapat menjalankan **Testnet khusus atau lingkungan 
 ## Kesalahpahaman Umum
 
 - **Koin Testnet bernilai** -> Salah, TAZ tidak bernilai.  
-- **Kehilangan koin Testnet berdampak** -> Salah, tidak ada nilai sungguhan yang hilang.  
+- **Kehilangan koin Testnet itu penting** -> Salah, tidak ada nilai sungguhan yang hilang.  
 - **Testnet dan Mainnet identik** -> Salah. Testnet dapat diatur ulang dan tidak diamankan secara ekonomi seperti Mainnet.
 
 ---
@@ -126,7 +126,7 @@ Pengguna tingkat lanjut juga dapat menjalankan **Testnet khusus atau lingkungan 
 **Contoh:**  
 Developer dapat mengirim 100 TAZ dari satu alamat Testnet ke alamat lainnya untuk menguji fitur dompet tanpa mempertaruhkan ZEC sungguhan.  
 
-Anggap TAZ sebagai **"uang mainan" untuk Testnet Zcash**.
+Anggap TAZ sebagai **“uang mainan” untuk Testnet Zcash**.
 
 
 ## Apa Itu Faucet?
@@ -134,21 +134,21 @@ Anggap TAZ sebagai **"uang mainan" untuk Testnet Zcash**.
 **Faucet** adalah layanan yang memberikan koin TAZ gratis untuk pengujian:
 
 - Biasanya berupa situs web atau API  
-- Pengguna memberikan alamat Testnet; faucet mengirim sejumlah kecil TAZ  
-- Tidak perlu menambang TAZ secara manual  
+- Pengguna memberikan alamat Testnet; faucet mengirimkan sejumlah kecil TAZ  
+- Menghindari keharusan menambang TAZ secara manual  
 
 **Contoh:**  
-1. Kunjungi faucet Testnet (misalnya [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/))  
+1. Kunjungi faucet Testnet (misalnya [fauzec.com](https://fauzec.com/))  
 2. Masukkan alamat Testnet kamu  
 3. Minta TAZ  
-4. Terima TAZ setelah transaksi dikonfirmasi, lalu mulai pengujian  
+4. Terima TAZ setelah transaksi dikonfirmasi, lalu mulai menguji  
 
 Faucet bisa muncul dan menghilang. Halaman [Faucets](/using-zcash/faucets) mencantumkan faucet yang diketahui wiki.
 
 **Mengapa ini penting:**  
 - Pengujian aman tanpa mempertaruhkan ZEC  
 - Memudahkan pemula dan developer untuk mengaksesnya  
-- Pembuatan prototipe cepat untuk dompet, exchange, dan aplikasi
+- Membuat prototipe dompet, exchange, dan aplikasi dengan cepat
 
 
 
@@ -156,13 +156,13 @@ Faucet bisa muncul dan menghilang. Halaman [Faucets](/using-zcash/faucets) menca
 
 ### Zkool
 
-- Dompet multi-akun untuk pengguna Zcash tingkat lanjut  
+- Dompet multiakun untuk pengguna Zcash tingkat lanjut  
 - Mendukung frasa pemulihan, viewing key, serta alamat transparan dan terlindungi  
 - Dapat terhubung ke Mainnet, Testnet, atau Regtest melalui full node atau server lightwallet
 
 ### Zingo!
 
-- Dompet seluler yang berfokus pada privasi dan kesederhanaan  
+- Dompet seluler yang mengutamakan privasi dan kesederhanaan  
 - Mendukung alamat terlindungi dan terpadu  
 - Mencantumkan dukungan Testnet di halaman [Wallets](/using-zcash/wallets)
 
@@ -182,7 +182,7 @@ Faucet bisa muncul dan menghilang. Halaman [Faucets](/using-zcash/faucets) menca
 </div>
 
 **Tips:**  
-- Dompet mungkin dimulai ulang saat berpindah jaringan  
+- Dompet mungkin dimulai ulang saat beralih jaringan  
 - Akun ZEC Mainnet tidak terpengaruh  
 - Gunakan server lightwallet Testnet jika diminta
 
@@ -205,21 +205,21 @@ Setelah diaktifkan, dompet dapat mengirim dan menerima TAZ, menguji transaksi te
 
 ## Setelah Mengaktifkan Testnet
 
-- Transaksi berperilaku seperti di Mainnet, tetapi dengan **TAZ bernilai nol**  
-- Transaksi terlindungi, banyak alamat, dan fitur privasi dapat diuji  
+- Transaksi berperilaku seperti di Mainnet, tetapi menggunakan **TAZ bernilai nol**  
+- Transaksi terlindungi, beberapa alamat, dan fitur privasi dapat diuji  
 - Developer dapat men-debug dan menguji fitur tanpa mempertaruhkan ZEC sungguhan
 
 
 ## Ringkasan Singkat
 
-- **Testnet Zcash** adalah lingkungan sandbox yang aman untuk membuat, menguji, dan bereksperimen  
-- Use case: pengujian developer, pengujian node, integrasi exchange, riset, dan edukasi  
+- **Testnet Zcash** adalah lingkungan sandbox yang aman untuk membangun, menguji, dan bereksperimen  
+- Use case: pengujian developer, pengujian node, integrasi exchange, riset, dan pendidikan  
 - **Koin TAZ** digunakan sebagai pengganti ZEC dan tidak memiliki nilai sungguhan  
-- Testnet sangat penting sebelum fitur diterapkan secara langsung di Mainnet
+- Testnet sangat penting sebelum meluncurkan fitur di Mainnet
 
 ## Halaman terkait
 
 - [Faucets](/using-zcash/faucets): tempat mendapatkan TAZ
 - [Wallets](/using-zcash/wallets): dompet yang mendukung Testnet
-- [Zebra Full Node](/zcash-tech/zebra-full-node): node yang dijalankan untuk Testnet
-- [Zcash Network Upgrades](/start-here/network-upgrades): hal yang diuji sebelum Mainnet
+- [Zebra Full Node](/zcash-tech/zebra-full-node): node untuk dijalankan di Testnet
+- [Zcash Peningkatan Jaringan](/start-here/network-upgrades): hal yang diuji sebelum Mainnet
