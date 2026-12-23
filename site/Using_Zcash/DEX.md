@@ -137,3 +137,12 @@ ___
 
 - Website: https://unpair.xyz
 - Description: Swap any asset for another through Zcash's shielded pool. Pick who holds the ZEC between the two hops: a one-time wallet in your browser, Unpair's server, or your own Zcash wallet. No account. Open source.
+
+___
+
+### Shield Swap
+
+<img src="https://swap.shield.fi/opengraph-image" alt="Shield Swap" width="200" height="105"/>
+
+- Website: https://swap.shield.fi/
+- Description: Trade wrapped ZEC for USDCx or provide liquidity on Aleo. The bridge connects Solana and Aleo in both directions. Wallet balances stay private. Prices and trade sizes are public.
