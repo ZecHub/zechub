@@ -6,10 +6,10 @@
 ### How to lock a secret in public and never be able to lie about it
 
 > **Series:** *Zcash from First Principles* . **Article 3 . Hashing and Commitments**
-> **Audience:** newcomers. We build on [Article 1 (finite fields)](article-1-finite-fields.md) and [Article 2 (elliptic curves)](article-2-elliptic-curves.md), but the intuition stands on its own.
+> **Audience:** newcomers. We build on [Article 1 (finite fields)](../article-1/article-1-finite-fields) and [Article 2 (elliptic curves)](../article-2/article-2-elliptic-curves), but the intuition stands on its own.
 > **What you'll leave with:** a clear understanding of hash functions, what "hiding" and "binding" really mean, and how Zcash builds the note commitments that anchor every private payment.
 
-In [Article 0](article-0-shielded-transaction.md) we described a "magic sealed envelope": something you can pin to a public board that proves an envelope exists while hiding what's inside, and which you can never swap out later. We promised to explain how such a thing is possible. This is that article. We need two ingredients: **hash functions** and **commitments**.
+In [Article 0](../article-0/article-0-shielded-transaction) we described a "magic sealed envelope": something you can pin to a public board that proves an envelope exists while hiding what's inside, and which you can never swap out later. We promised to explain how such a thing is possible. This is that article. We need two ingredients: **hash functions** and **commitments**.
 
 ---
 

@@ -65,7 +65,7 @@ Zcash ina uwepo hai wa kimataifa kwenye X. Akaunti muhimu za kufuatilia:
 - [Zcash Arabia](https://x.com/ZcashArabia) - Jumuiya inayozungumza Kiarabu
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Jumuiya ya Nigeria
 - [ruZcash](https://x.com/ruZCASH) - Jumuiya ya Zcash inayozungumza Kirusi
-- [Zcash Korea](https://x.com/zcash_korea) - Jumuiya ya Korea
+- [Zcash Korea](https://x.com/zcashkorea) - Jumuiya ya Korea
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Afrika Kusini na Afrika Mashariki
 - [genzcash](https://x.com/genzcash) - Jumuiya ya Zcash inayolenga vijana
 

@@ -4,150 +4,89 @@
 
 # Crosslink Protokolü
 
-## Özet
+Crosslink, Zcash konsensüsünün bir sonraki aşaması için önerilen bir tasarımdır: İş Kanıtı (Proof-of-Work, PoW) ile Hisse Kanıtı (Proof-of-Stake, PoS) birleşimi. Madenciler blok üretmeye devam eder ve staking yapan doğrulayıcılardan oluşan bir grup, blokları kesinleştiren ikinci bir katman ekler. Tasarım, Shielded Labs tarafından geliştirilmektedir.
 
-* Crosslink protokolü, Zcash'ın hibrit İş Kanıtı/Stake Kanıtı (PoW/PoS) aşaması için önerilen bir tasarımdır. PoW'yi Bizans Hata Toleransı (BFT) protokolüyle birleştirerek, PoW veya PoS güvenli kaldığı sürece kesin kesinlik sağlar.
-* Hibrit PoS, stake edilmiş ZEC temelinde blokları doğrulayan noterleri sisteme dahil eder — başlangıçta noterler statiktir, daha sonra stake edilmiş ZEC temelinde seçilirler.
-* Crosslink iki defter sunmayı amaçlar: geri alma güvenliği sağlayan **kesinleştirilmiş defter (LOG_fin)** ve onu en fazla *L* blokla genişleten **daha düşük gecikmeli defter (LOG_ba)**.
-* Kesinleştirilmiş defter *L* bloktan fazla geride kalırsa **Güvenlik Modu** etkinleşir: PoW devam eder, ancak sorun çözülene kadar ekonomik faaliyetler duraklatılır.
-* Zamanla PoS doğrulayıcıları ödüllerin giderek artan bir payını alacak ve PoW madencilerinin kazançları azalacaktır; protokol değişiklikleri kademeli olarak devreye sokar.
-* Protokol Shielded Labs tarafından geliştirilmektedir. Crosslink 2*'yi Zcash'ın Zebra istemcisine entegre etmek için bir yol haritası bulunmaktadır.
-* Crosslink, Zcash ana ağında etkin değildir. Herkesin katılabileceği bir test ağı olan Shielded Labs' Feature Net üzerinde çalışır. Aşağıdaki “Crosslink ne durumda?” bölümüne bakın.
+> **Durum:** Crosslink bir öneridir. Zcash ana ağında etkin değildir ve önce Zcash'ın standart yönetişim sürecinden geçmesi gerekir. Bugün halka açık bir test ağı olan Shielded Labs' Feature Net üzerinde çalışmaktadır.
 
-## Temel Açıklama
+## Genel bakış
 
-### Giriş: Zcash Hibrit PoS ve Crosslink Protokolü
+| | |
+|---|---|
+| **Nedir** | İş Kanıtı'nı Bizans Hata Toleransı (Byzantine Fault Tolerance, BFT) protokolüyle birleştiren hibrit bir PoW/PoS tasarımı |
+| **Temel güvence** | PoW veya PoS'tan biri güvenli kaldığı sürece güvence altına alınan kesinlik |
+| **İki defter** | Kesinleştirilmiş bir defter (`LOG_fin`) ve daha düşük gecikmeli bir defter (`LOG_ba`) |
+| **Güvenlik önlemi** | Kesinlik çok geride kalırsa Güvenlik Modu ekonomik faaliyetleri duraklatır |
+| **Kim geliştiriyor** | Shielded Labs ve ZODL gibi ortakları |
+| **Nerede çalışıyor** | Crosslink Feature Net (test ağı) |
 
-Crosslink Protokolü, Zcash evriminde dönüm noktası niteliğinde bir gelişmedir ve onu **Hibrit Stake Kanıtı (PoS)** ile **İş Kanıtı (PoW)** modeline yönlendirir. Geleneksel PoW, ağ güvenliğini sağlamada güvenilir olsa da enerji tüketimi ve endüstriyel madencilikle ilişkili merkezileşme riskleri nedeniyle eleştirilir. Crosslink, PoW'nin kanıtlanmış sağlamlığını PoS'nin verimlilik ve yönetişim avantajlarıyla birleştiren hibrit bir sistem sunar.
+## Hibrit tasarımın nedeni
+
+- **Madencilik donanımına daha az bağımlılık.** Staking, yalnızca özel ASIC operatörlerinin değil, daha fazla coin sahibinin de ağı güvence altına almasına olanak tanır.
+- **Daha güçlü güvenlik.** Staking yapan doğrulayıcılar, Zincir yeniden düzenlemelerine ve %51 saldırılarına karşı ek koruma sağlar.
+- **Daha düşük enerji kullanımı.** Güvenliğin bir kısmı hesaplamadan stake'e kayar.
+- **Kademeli bir geçiş yolu.** Hibrit tasarım, saf PoS'a geçişte ilk adımdır. Madencilik ile staking'in birlikte var olmasını sağlar ve doğrulayıcı stake'i ile güveni artarken riski sınırlar. Ethereum da üretim ortamında benzer bir yaklaşım uygulamıştır.
 
 ![image](/content-images/a2ffb19d-e570-4723-b669-a66e14fc6b71-a727c958de.webp)
 
-Bu geçiş, projelerin çevresel açıdan sürdürülebilir ve merkeziyetsiz mekanizmalara yöneldiği blokzincir yeniliklerindeki küresel eğilimlerle uyumludur. Crosslink'in ikili konsensüs modeli, çağdaş zorluklara uyum sağlarken Zcash'ın güçlü kriptografik gizlilik güvencelerini korumasını sağlar.
+## Nasıl çalışır
 
-Hibrit Stake Kanıtı (PoS) yaklaşımı, %51 saldırıları gibi güvenlik açıklarını gidermeyi, aynı zamanda merkeziyetsizliği korumayı ve enerji tüketimini azaltmayı amaçlayarak geleneksel İş Kanıtı'nı (PoW) PoS ile birleştirir. Hibrit PoS, stake edilmiş ZEC temelinde blokları doğrulayan noterleri sisteme dahil eder. Bu mekanizma, Zincir güvenliğini ve kontrol noktası doğrulamasını iyileştirmek üzere tasarlanmıştır ve salt PoW sistemlerine kıyasla daha sağlam bir seçenek sunar.
+Crosslink, Zcash aynı Zincir için iki görünüm sunar:
 
-### İlk test olarak neden Hibrit PoS/PoW?
-
-* Salt PoS'ye doğru ilerleme sağlar.
-* Madencilik ve staking kullanım alanlarının eşzamanlı olarak yürütülmesine ve ekosistemler arası geçişe olanak tanır.
-* PoS protokolünün daha fazla doğrulayıcı stake'i ve güven kazanmasına kadar olası güvenlik sorunlarını azaltır.
-* Genel yaklaşım, Ethereum tarafından üretim ortamında gösterilmiştir.
-
-### Crosslink nedir?
-
-Crosslink protokolü, Zcash'ın hibrit İş Kanıtı/Stake Kanıtı (PoW/PoS) aşaması için önerilen bir tasarımdır. PoW'yi Bizans Hata Toleransı (BFT) protokolüyle birleştirerek, PoW veya PoS güvenli kaldığı sürece kesin kesinlik sağlar. Tasarım, madenci katılımını korurken stake edilmiş doğrulamayı dahil ederek ağ güvenliğini ve merkeziyetsizliği güçlendirmeyi amaçlar. Önerinin Crosslink 2 adı verilen temel bir özelliği, BFT teklifçilerini ve madencileri birleştirerek mimariyi basitleştirir. Bu yalın yaklaşım yapısal değişiklikleri en aza indirir ve yüksek güvenlik standartlarını korurken prototip oluşturmayı ve dağıtımı kolaylaştıran bir “kukla” BFT katmanının kullanılmasına olanak tanır.
-
-Uygulama planı, Crosslink 2*'yi Zcash'ın Zebra istemcisine entegre etmek için tahmini mühendislik maliyetlerini içeren bir yol haritası barındırır. Bu aşamalı dağıtım; paydaş teşviklerini dengelemeye, kesintileri azaltmaya ve Zcash'ın ölçeklendirme, kullanılabilirlik ve merkeziyetsizlik hedefleriyle uyum sağlamaya odaklanır. Protokolün sağlam güvenlik özelliklerine duyulan güvenin artması, Zcash evriminde önemli bir adım olma potansiyelini daha da pekiştirir. Enerji verimliliği sorunlarını ele alarak ve konsensüs mekanizmalarını iyileştirerek Crosslink, gelişen blokzincir zorluklarına yönelik ileri görüşlü bir çözüm sunar. Daha fazla bilgi için [GitHub deposuna](https://github.com/ShieldedLabs/zebra-crosslink) ve [Zcash Topluluk Forumu'na](https://forum.zcashcommunity.com) bakın.
-
-### Crosslink Amaç ve Hedefleri
-
-Crosslink Protokolü, Zcash'ın geleceği açısından kritik önem taşıyan çeşitli stratejik hedefleri ele almak üzere tasarlanmıştır:
-
-1. **Merkeziyetsizlik**:
-   * PoS'yi dahil ederek Zcash, madencilik gücünü çoğunlukla birkaç büyük operatörün elinde yoğunlaştıran özel PoW donanımlarına (ASIC'ler) olan bağımlılığı azaltır.
-   * PoS, coin sahiplerinin ağı güvenceye almak için varlıklarını stake ettiği daha geniş bir topluluğun katılımını sağlar ve daha dağıtık bir konsensüsü güvence altına alır.
-   * Stake edilmiş doğrulamayı devreye sokarak protokol, ekonomik katılımcıların konsensüste etkin rol oynamasını sağlar ve yalnızca madenciliğe olan bağımlılığı azaltır.
-2. **Gelişmiş Yönetişim**:
-   * Coin sahipleri staking yoluyla oy kullanma hakkı kazanır; bu da ağ yükseltmeleri, fon tahsisleri ve ekosistem öncelikleriyle ilgili kararları etkilemelerine olanak tanır. Bu demokratik mekanizma, protokolün evrimini topluluk çıkarlarıyla uyumlu hale getirir.
-3. **Enerji Verimliliği**:
-   * Kısmen PoS'ye geçiş, enerji gereksinimlerini önemli ölçüde düşürür ve Zcash'ı küresel sürdürülebilirlik girişimleriyle uyumlu hale getirir. PoS, yoğun hesaplama gerektiren PoW'ye kıyasla doğası gereği daha az kaynak tüketir. Hibrit sistemler, yüksek güvenliği korurken yalnızca PoW kullanan sistemlere kıyasla enerji tüketimini azaltmayı amaçlar.
-4. **Ekonomik Güvenlik ve Sürdürülebilirlik**:
-   * PoW ile PoS'nin birleştirilmesi, ağ katılımcılarına yönelik ekonomik teşvikleri çeşitlendirerek tek bir mekanizmaya aşırı bağımlı olmadan sağlam güvenlik sağlar.
-   * Staking ayrıca katılımcılar için öngörülebilir bir ödül modeli sunarak uzun vadeli yatırımcılar için cazip bir seçenek oluşturur.
-5. **Artırılmış Güvenlik**: Crosslink, PoS'yi PoW'nin yanında entegre ederek ağın Zincir yeniden düzenleme saldırılarına karşı direncini artırmayı amaçlar.
-
-## Görsel / Benzetme
-
-![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
-
-Aynı teslimat için iki farklı belge düzenleyen bir kargo hizmeti düşünün. İlki bir takip taramasıdır: Hızlıca görünür, paketin muhtemelen nerede olduğunu bildirir ve bazen düzeltilir. İkincisi imzalı bir teslimat makbuzudur: Daha geç gelir ama bir kez oluşturulduğunda kimse ona itiraz etmez.
-
-Daha düşük gecikmeli defter takip taramasına, kesinleştirilmiş defter ise imzalı makbuza karşılık gelir. İkisi de aynı olaylar Zincir'ini anlatır; aralarındaki fark, ne kadar hızlı ortaya çıktıkları ve ne kadar kesin olduklarıdır.
-
-Güvenlik Modu, taramalar birikmeye devam ederken imzalı makbuzların gelmemesi durumunda deponun uyguladığı önlemdir. Paketler binanın içinde hareket etmeye devam eder — ancak imzalar yetişene kadar ofis yalnızca taramalara dayanarak ödeme yapmayı durdurur.
-
-## Derinlemesine İnceleme
-
-### Crosslink Güvenlik ve Performans Hedefleri
-
-Crosslink protokolü, Zcash için iki tür defter sunmayı amaçlar: **kesinleştirilmiş defter (LOG_fin)** ve **daha düşük gecikmeli defter (LOG_ba)**. Kesinleştirilmiş defter, Bizans Hata Toleransı (BFT) veya blokzincir (BC) protokollerinden biriyle ilgili makul varsayımlar altında geri alma güvenliği sağlar. Ağ bölünmeleri sırasında bile çalışır ve güvenli kalacak şekilde tasarlanmıştır; eşdeğer blok onayları için gecikmesi mevcut Zcash blokzincirinin gecikmesinin iki katından biraz fazladır.
-
-Daha düşük gecikmeli defter, kesinleştirilmiş defteri en fazla *L* blokla genişletir. Yalnızca blokzincir protokolü altında geri alma güvenliği sağlar ve mevcut Zcash modelinden daha kötü olmayan gecikme ve güvenlik özelliklerini korur. Basitleştirilmiş Crosslink 2* tasarımında, daha düşük gecikmeli defter bir PoW Zinciri işlevi görerek geliştirme ve benimsemeyi kolaylaştırır.
+- **Kesinleştirilmiş defter (`LOG_fin`).** Bir blok bu deftere girdikten sonra BFT protokolü veya PoW Zinciri güvenli kaldığı sürece geriye alınmaz. Ağ bölünmeleri sırasında bile çalışmaya devam eder; eşdeğer onaylar için gecikmesi mevcut Zcash blokzincirinin iki katından biraz fazladır.
+- **Daha düşük gecikmeli defter (`LOG_ba`).** Hızlı görünüm. Kesinleştirilmiş defteri en fazla *L* blokla genişletir; güvenliği ve gecikmesi bugünkü Zcash'ninkinden kötü değildir. Basitleştirilmiş Crosslink 2* tasarımında bu bir PoW Zinciridir.
 
 ![image](/content-images/fd039664-4852-4fb0-8c88-0615f1ed116e-41459b81dc.webp)
 
-### Sınırlı Kullanılabilirlik ve Güvenlik Modu
+**Finalizer'lar.** Finalizer adı verilen doğrulayıcılar, stake edilmiş ZEC temelinde blokları onaylar. Stake edenler coinlerini bir finalizer'a devreder ve en yüksek stake'e sahip finalizer'lar blokları kesinleştirmek için oy kullanır. Eski belgelerde bunlara noter denir. İlk aşamalarda sabit bir küme kullanılır; sonraki aşamalarda ise finalizer'lar stake'e göre seçilir.
 
-Crosslink, daha düşük gecikmeli defterin kesinleştirilmiş defterin çok önüne geçmesiyle ilişkili riskleri ele almak için **Güvenlik Modu** içerir. Bu, dengesiz hesap durumları veya hizmet sağlayıcıların geçici çözümlerindeki doğrulanmamış güvenlik açıkları gibi tutarsızlıkları önler. Kesinleştirilmiş defter sabit *L* bloktan fazla geride kalırsa Güvenlik Modu etkinleşir. Bu durumda blokzincir PoW işlemlerine devam eder (temel güvenliği sağlar), ancak sorun çözülene kadar ekonomik faaliyetler duraklatılır. Bu mekanizma, yönetişim temelli geri alma politikalarını desteklerken büyük saldırılar gibi olağanüstü durumlardan kurtulmak üzere tasarlanmıştır.
+**Crosslink 2.** Bu basitleştirilmiş tasarım, BFT teklif sahiplerini madencilerle birleştirir. Böylece yapısal değişiklikler azalır ve prototip oluşturup dağıtmayı kolaylaştıran bir “kukla” BFT katmanı kullanılabilir.
 
-### Teknik Ayrıntılar ve Dağıtım
+### Güvenlik Modu
 
-Crosslink Protokolü, Shielded Labs tarafından ZODL gibi temel ekosistem ortaklarıyla işbirliği içinde etkin biçimde geliştiriliyor ve dağıtılıyor. Protokolün uygulaması şunları içerir:
+Kesinleştirilmiş defter, daha düşük gecikmeli defterin *L* bloktan fazla gerisinde kalırsa Crosslink **Güvenlik Modu**'na girer. PoW blok üretimi devam eder ve böylece temel güvenlik korunur, ancak kesinlik yetişene kadar ekonomik faaliyetler duraklatılır. Bu, hızlı defterin kesinleşmiş durumun çok önüne geçmesine karşı koruma sağlar ve büyük bir saldırı gibi olağan dışı olaylardan kurtulmayı destekler.
 
-* PoS katılımcıları için güvenli staking mekanizmaları oluşturmak.
-* Madenciler ve stake edenler arasındaki teşvikleri dengelemek için ödül yapısını değiştirmek.
-* Geçiş sırasında geriye dönük uyumluluğu ve sorunsuz bir kullanıcı deneyimini güvence altına almak.
-* Noter Sistemi: Protokol, blokları onaylayıp imzalayan noterleri içerir. Başlangıçta statik noterler kullanılır; daha sonra noterlerin stake edilmiş ZEC temelinde seçildiği dinamik bir sisteme geçilir.
-* Etkinleştirme Mantığı: Crosslink'ın devreye alınması, stake dağıtım sürecinin tanımlanması ve hibrit konsensüsü desteklemek için ağ protokolü kurallarının güncellenmesi dahil olmak üzere Zcash konsensüs kurallarında değişiklikler gerektirir.
-* Aşamalı Dağıtım: Ağın istikrarını ve topluluğun uyumunu güvence altına almak için protokol aşamalar halinde kullanıma sunulacaktır. İlk aşamalar teknik uygulamaya odaklanacak, ardından noterlerin seçimi için yönetişim entegrasyonu yapılacaktır.
+## Bir benzetme
 
-Önceki prototip ve belgeleri, 12 Kasım 2026'da kullanımdan kaldırılan [zebra-crosslink deposunda, GitHub](https://github.com/ShieldedLabs/zebra-crosslink) üzerinde ve [The zebra-crosslink Book](https://shieldedlabs.github.io/zebra-crosslink/) içinde bulunur. Mevcut çalışmalar bir sonraki bölümde açıklanmıştır.
+![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
 
-### Crosslink ne durumda?
+Bir kargo hizmeti, tek bir teslimat için iki belge düzenler. **Takip taraması** hızla görünür ve ara sıra düzeltilir. **İmzalı teslimat makbuzu** daha sonra gelir, ancak bir kez düzenlendiğinde kimse buna itiraz etmez. Daha düşük gecikmeli defter tarama, kesinleştirilmiş defter ise makbuz gibidir. İmzalı makbuzlar gelmeyi kestiğinde Güvenlik Modu, yalnızca taramalara dayanarak ödeme yapmayı reddeden dağıtım merkezi gibidir.
 
-Crosslink hâlâ bir öneridir. Shielded Labs' [Crosslink SSS](https://shieldedlabs.net/crosslink-faq/), ana ağda etkinleştirilmeden önce “standart Zcash yönetişim sürecinden geçmesi gerekeceğini” söylüyor.
+## Crosslink ne durumda
 
-Bugün mevcut olan, **Feature Net**: Shielded Labs tarafından işletilen, cTAZ adlı kendi test coin'ine sahip bir test ağıdır. Herkes burada madencilik yapabilir, staking yapabilir ve bir finalizer çalıştırabilir. 1 Ekim 2026'da yayımlanan [Sürüm 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14), basit iş kanıtı olarak başladı ve Crosslink aşamalar halinde etkinleştirildi: staking 20.736. blokta, ilk finalizer listesi 34.560. blokta ve BFT kesinliği 36.288. blokta başladı ([kaynak](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/bft.rs#L546-L555)). Sonraki sürümler aynı ağı yükseltir: PoW yüksekliği 55.296'da [sürüm 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15), 165.000 yüksekliğinde [sürüm 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 Kasım 2026) ve 189.000. blokta [sürüm 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 Kasım 2026). [sürüm 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16) ile başlayarak her sürüm yayımlandıktan iki hafta sonra çalışmayı durdurur; bu nedenle her zaman [en son sürümü](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest) çalıştırın.
+Crosslink hâlâ bir öneridir. Shielded Labs' [Crosslink FAQ](https://shieldedlabs.net/crosslink-faq/), ana ağda etkinleştirilmeden önce “standart Zcash yönetişim sürecinden geçmesi gerekeceğini” söylüyor.
 
-Bu sayfadaki iki bilgi, yazıldığı zamandan bu yana değişti:
+Bugün var olan, Shielded Labs tarafından işletilen ve herkesin madencilik yapabildiği, staking yapabildiği ve finalizer çalıştırabildiği cTAZ adlı kendi test coini bulunan bir test ağı olan **Feature Net**'dir. Ağ, [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases) temel alınarak oluşturulmuştur ve birkaç haftada bir yeni numaralı sürümler yayımlanır. 2 Kasım 2026'da 16. Sürüm en son kararlı sürümdü; 5 Kasım'da ön sürüm aşamasında olan 17. Sürüm için planlanmış bir Feature Net ağ yükseltmesi vardı.
 
-* **Burada noter olarak adlandırılan rol, Shielded Labs yazılımında ve sürüm notlarında finalizer olarak adlandırılır.** Stake edenler coin'lerini bir finalizer'a devreder ve en fazla stake'e sahip finalizer'lar blokları kesinleştirmek için oy kullanır.
-* **Kodun yeri değişti.** Yukarıda belirtilen zebra-crosslink deposu 12 Kasım 2026'da kullanımdan kaldırıldı ve README dosyası artık [Shielded Labs' Crosslink sayfasına](https://shieldedlabs.net/crosslink) yönlendiriyor. Feature Net sürümleri [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases) deposundan yayımlanıyor ve tasarım [Crosslink kitabında](https://shieldedlabs.github.io/crosslink_book/) açıklanıyor.
+Her sürüm, yalın İş Kanıtı olarak başlar ve Crosslink özelliğini aşamalı olarak etkinleştirir: önce staking, ardından ilk finalizer kadrosu, sonra BFT kesinliği. Kesin blok yükseklikleri sürümden sürüme değişir; bu nedenle ağa katılmadan önce sürüm notlarını okuyun.
 
-Kendiniz denemek için [Crosslink Feature Net](/guides/crosslink-feature-net) kılavuzunu izleyin. Hiçbir şey çalıştırmadan ağı izlemek için Crosslink sekmesini [ZecHub Araçlar](https://zechub.wiki/tools?tool=crosslink) üzerinde açın.
+Crosslink özelliğinin ana ağda etkinleştirilmesi ayrıca konsensüs değişiklikleri (stake dağılımının tanımlanması ve hibrit konsensüs için ağ kurallarının güncellenmesi), yeniden düzenlenmiş bir ödül yapısı ve aşamalı bir kullanıma sunma süreci gerektirir. Önceki prototip [zebra-crosslink repository](https://github.com/ShieldedLabs/zebra-crosslink) ve [its book](https://shieldedlabs.github.io/zebra-crosslink/) içinde yer alır. Mevcut tasarım ise [Crosslink book](https://shieldedlabs.github.io/crosslink_book/) içinde bulunur.
 
-## Uygulamadaki Etkileri
+Denemek için [Crosslink Feature Net](/guides/crosslink-feature-net) kılavuzunu izleyin. Hiçbir şey çalıştırmadan ağı izlemek için [ZecHub Tools](https://zechub.wiki/tools?tool=crosslink) üzerindeki Crosslink sekmesini açın.
 
-### PoW Madencilerinin Gelirine Etkisi
+## Madenciler için anlamı
 
-Crosslink, PoW madencilerinin Zcash'ın ilk dönemindeki temel rolünü kabul ederken kademeli bir geçişe hazırlanır:
+Zamanla blok ödülünün giderek daha büyük bir kısmı staking yapanlara gider ve PoW madencileri daha az kazanır. Tasarım bunu kademeli olarak devreye alır; böylece madencilerin staking yaparak veya ağdaki başka roller üstlenerek uyum sağlamaya zamanı olur. PoW ortadan kalkmaz: Güvenlik Modu'nda bile madencilik devam eder.
 
-* **Blok Ödüllerinin Azalması**:
-  * Zamanla PoS doğrulayıcıları ödüllerin giderek artan bir payını alacak ve PoW madencilerinin kazançları azalacaktır. Bu yeniden dağıtım, hibrit modelde PoW'nin azalan rolünü yansıtır.
-* **Adil Geçiş**:
-  * Protokol, değişiklikleri kademeli olarak uygulayarak madencilere uyum sağlamaları veya staking'e geçmek ya da diğer ağ hizmetlerine katkıda bulunmak gibi Zcash ekosistemi içindeki yeni rolleri keşfetmeleri için yeterli zaman tanır.
-* **Merkezileşme Risklerini Azaltma**:
-  * PoS staking havuzları, gücün yoğunlaşmasını önleyecek ve küçük katılımcılara eşit koşullarda katılma fırsatı sunacak şekilde tasarlanmıştır. Bu kapsayıcı yaklaşım, ASIC tabanlı madencilikte görülen mevcut yoğunlaşmayı önler.
-* PoW madencileri, blok ödülünün bir kısmı PoS doğrulayıcılarına yeniden tahsis edildiğinden gelirlerinin azalmasıyla karşılaşacaktır. Bu yeniden tahsis, ağı güvenceye almaları karşılığında hem madencileri hem de stake edenleri ödüllendirerek dengeli bir teşvik sistemi sağlar.
-* Madenciler üzerindeki ekonomik etkiyi azaltırken paydaş katılımını teşvik etmek için kademeli bir geçiş planlanmıştır.
+## Sık yapılan hatalar
 
-Bu ikili konsensüs mekanizması, Zcash'ın gizlilik, sürdürülebilirlik ve merkeziyetsizlik taahhüdünü güçlendirerek onu blokzincir alanında ileri görüşlü bir lider olarak konumlandırır.
+- **Etkin olduğunu varsaymak.** Bu, test ağı olan bir öneridir; ana ağ kuralı değildir.
+- **PoS'un madenciliğin yerini aldığını varsaymak.** Tasarım hibrittir. PoW blok üretimi, stake edilmiş doğrulamayla birlikte devam eder.
+- **Kesinliği daha hızlı onay olarak yorumlamak.** Kesinlik, geri alma güvenliği sağlar; hız sağlamaz. Daha düşük gecikmeli defter hızlı görünümdür.
+- **İki defteri karıştırmak.** `LOG_ba` ayrı bir Zincir değildir: Kesinleştirilmiş defteri en fazla *L* blokla genişletir.
 
-## Sık Yapılan Hatalar
+## İlgili sayfalar
 
-**Crosslink'ı etkin bir konsensüs kuralı olarak değerlendirmek**. Bu sayfa, aşamalı bir dağıtım planı içeren önerilen bir tasarımı açıklar. Tasarımın devreye alınması, yol haritasının ve Zebra entegrasyon çalışmalarının amacı olan Zcash konsensüs kurallarında değişiklikler gerektirir.
+- [Crosslink Feature Net](/guides/crosslink-feature-net): Masaüstü uygulamasını kurun, stake'inizi bir finalizer'a devredin ve durumunuzu kontrol edin.
+- [Zebra Tam Düğüm](/zcash-tech/zebra-full-node): Crosslink 2* istemcisinin entegre edilmesi planlanan yer.
+- [Tam Düğümler](/zcash-tech/full-nodes): Düğümlerin bugün konsensüs kurallarını nasıl doğruladığını öğrenin.
+- [Ağ Yükseltmeleri](/start-here/network-upgrades): Konsensüs kurallarındaki değişikliklerin ağa nasıl ulaştığını öğrenin.
+- [Zcash Para Politikası](/start-here/zcash-monetary-policy): Crosslink'ın yeniden dağıtacağı blok ödülü yapısı.
 
-**PoS'nin madenciliğin yerini aldığını varsaymak**. Crosslink hibrit bir tasarımdır: PoW blok üretimi, stake edilmiş doğrulamayla birlikte devam eder. Güvenlik Modu'nda bile blokzincir PoW işlemlerini sürdürürken ekonomik faaliyetler duraklatılır.
+## Kaynaklar
 
-**“Kesinliği” daha hızlı onay olarak değerlendirmek**. Kesinleştirilmiş defter, eşdeğer blok onayları için mevcut Zcash blokzincirinin gecikmesinin iki katından biraz fazla gecikmeye sahip olacak şekilde tasarlanmıştır. Sağladığı şey hız değil, geri alma güvenliğidir — hızlı görünüm, daha düşük gecikmeli defterdir.
-
-**İki defteri birbirine karıştırmak**. LOG_ba ayrı bir Zincir değildir: Kesinleştirilmiş defteri en fazla *L* blokla genişletir ve Crosslink 2* tasarımında PoW Zinciri işlevi görür.
-
-## İlgili Sayfalar
-
-- [Crosslink Feature Net](/guides/crosslink-feature-net) — Feature Net masaüstü uygulamasını yükleyin, bir finalizer'a stake devredin ve durumunuzu kontrol edin.
-- [Zebra Tam Düğüm](/zcash-tech/zebra-full-node) — Crosslink 2*'nin entegre edilmesinin planlandığı istemci.
-- [Tam Düğümler](/zcash-tech/full-nodes) — hibrit konsensüs değişikliğinden önce düğümlerin bugün konsensüs kurallarını nasıl doğruladığı.
-- [Ağ Yükseltmeleri](/start-here/network-upgrades) — konsensüs kuralı değişikliklerinin Zcash ağına nasıl ulaştığı.
-- [Zcash Para Politikası](/start-here/zcash-monetary-policy) — Crosslink'ın yeniden dağıtacağı blok ödülü yapısı.
-
-## Ek Kaynaklar
-
-- Topluluk tartışması: [Crosslink: Teşvikli Feature Net, Zcash Topluluk Forumu'nda](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
-- Resmî güncellemeler: [Crosslink, Shielded Labs](https://shieldedlabs.net/crosslink/) üzerinde ve [Feature Net sürümlerinde](https://github.com/ShieldedLabs/crosslink_monolith/releases)
-- Tasarım referansı: [Crosslink kitabı](https://shieldedlabs.github.io/crosslink_book/)
-
-  Referans:
+- [Crosslink: Teşvikli Feature Net (Zcash Topluluk Forumu)](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
+- [Crosslink, Shielded Labs](https://shieldedlabs.net/crosslink/) adresinde ve [Feature Net sürümleri](https://github.com/ShieldedLabs/crosslink_monolith/releases)
+- [Crosslink kitabı](https://shieldedlabs.github.io/crosslink_book/)
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
      <iframe

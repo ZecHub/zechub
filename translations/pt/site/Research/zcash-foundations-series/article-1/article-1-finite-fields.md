@@ -9,7 +9,7 @@
 > **Público:** iniciantes. Pressupomos apenas a aritmética comum da escola (somar, multiplicar, dividir). Nenhum conhecimento prévio de criptografia ou de matemática avançada.
 > **O que você vai levar daqui:** uma compreensão intuitiva e correta dos corpos finitos, de por que os criptógrafos os usam e de onde eles aparecem dentro do Zcash.
 
-No [Artigo 0](article-0-shielded-transaction.md) conhecemos cinco personagens: a note, o compromisso, a árvore de compromissos de notes, o nulificador e a prova de conhecimento zero. Deixamos uma ponta solta: *de onde vêm, afinal, todas as chaves e receitas secretas?* Elas vêm de números. Mas não dos números comuns com os quais você cresceu. Elas vêm de um sistema numérico especial e autocontido chamado **corpo finito**, e quase toda a criptografia do Zcash é construída sobre ele.
+No [Artigo 0](../article-0/article-0-shielded-transaction) conhecemos cinco personagens: a note, o compromisso, a árvore de compromissos de notes, o nulificador e a prova de conhecimento zero. Deixamos uma ponta solta: *de onde vêm, afinal, todas as chaves e receitas secretas?* Elas vêm de números. Mas não dos números comuns com os quais você cresceu. Elas vêm de um sistema numérico especial e autocontido chamado **corpo finito**, e quase toda a criptografia do Zcash é construída sobre ele.
 
 Este artigo constrói essa ideia devagar. Como prometido, a intuição vem primeiro. Nenhuma fórmula até que ela valha a pena.
 

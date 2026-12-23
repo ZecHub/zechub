@@ -1,138 +1,81 @@
-<a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Organizations/Zcash_Foundation.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
-</a>
+# Zcash Foundation
 
-# <img src="/content-images/image-2024-02-03-165803028-2532c6c3ac.webp" alt="Alt Text" width="50"/>  Zcash Foundation
+**Zcash Foundation (ZF)** ƙungiya ce mai zaman kanta ta Amurka mai matsayin 501(c)(3), wadda ke ginawa da tallafa wa manhajoji masu buɗaɗɗen tushe da ke kare sirrin kudi [privacy], da kayayyakin more rayuwa na al'umma. Tana kula da **Zebra**, wani node mai zaman kansa na yarjejeniyar nodes [consensus] na Zcash, da **FROST**, ɗakin karatu na tabbacin dijital [signature] na tsarin threshold, kuma tana gudanar da Kwamitin Ba da Shawara na Al'umma na Zcash (ZCAP) da tarukan al'umma kamar Zcon. Haka kuma tana aiki fiye da Zcash, misali wajen samar da kayan aikin kare sirri don agajin jin ƙai.
 
-## Bayanin Manufa
+<OrgLinks items='[{"label": "Website", "href": "https://zfnd.org/"}, {"label": "Zebra", "href": "https://zebra.zfnd.org/"}, {"label": "FROST", "href": "https://frost.zfnd.org/"}, {"label": "Transparency reports", "href": "https://zfnd.org/category/transparency-reports/"}, {"label": "Donate", "href": "https://zfnd.org/#donate"}]' />
 
-Manufarmu a ZF ita ce ƙirƙirar kayan aikin software da ke taimakawa wajen dorewar hanyoyin sadarwa na buɗe, ta yadda kowa zai iya kare sirrin kudinsa bisa sharuɗɗansa. Ma’anar sirrin kudi ita ce samun ikon zaɓar abin da za a raba ko ba za a raba da wasu ba. Sirrin kudi ya ƙunshi cin gashin kai da kuma yarda; yana da muhimmanci ga mutuncin ɗan Adam da ci gaban al’umma mai farar hula cikin koshin lafiya.
+## A taƙaice
 
-## Mutane da Ƙungiyoyi
+| | |
+|---|---|
+| **Nau'i** | Ƙungiya mai zaman kanta ta Amurka mai matsayin 501(c)(3), mai Hukumar Gudanarwa |
+| **Jagoranci** | An naɗa David Campbell a matsayin Babban Darakta a ranar 20 ga Oktoba, 2026. Alex Bornstein, wanda ya jagoranci Gidauniyar tun daga Maris 2025, zai ci gaba da kasancewa a matsayin mai taimakawa wajen miƙa mulki har zuwa ƙarshen Janairu 2027 |
+| **Manhaja** | Zebra (node), FROST (tabbacin dijital na tsarin threshold), Zaino da Zallet a cikin tsarin Z3 |
+| **Al'umma** | Zaɓen ra'ayi na ZCAP, Zcon, Zcomm, Taron Masu Haɓaka na Zcash, kiran al'umma |
+| **Sauran ayyuka** | Ƙaddamarwar Agaji Mai kariya ta sirri [shielded], wadda ke kawo kayan aikin kare sirri ga ayyukan agajin jin ƙai |
+| **Tallafin kuɗi** | Gudummawa. Ba ta karɓi kuɗin Asusun Ci gaba ba tun Nuwamba 2024 |
 
-Zcash Foundation tana da ma’aikata kusan 12 da ke zaune a sassa daban-daban na duniya. Suna mai da hankali kan haɓaka ƙa’idojin sadarwa, tsaron ƙa’idojin sadarwa, tsarin tafiyar da mulki na ƙa’idojin sadarwa, haɓaka ababen more rayuwa da kuma gudanar da tarukan al’ummar Zcash. Ba a taƙaita aikin Zcash Foundation ga Zcash kaɗai ba, don haka tana kuma shiga haɓaka fasahohin kare sirri don [taimakon jin kai](https://zfnd.org/sai/) da kuma amfanin jama’a baki ɗaya.
+## Jagoranci
 
-Zcash Foundation Tallafin kudi yana bai wa tsarin Zcash damar samar da kuɗaɗen ayyukan da ke taimakawa tsarin kare sirri, kamar [Zebra](https://zebra.zfnd.org/) (wani aiwatarwa mai zaman kanta ta node don Zcash) da kuma [FROST](https://frost.zfnd.org/), tare da [ayyuka](https://www.coindesk.com/tech/2021/06/08/tor-project-receives-670k-from-zcash-open-major-grants-for-coding-language-upgrade/) daban-daban ta hanyar [KwamitinZcash Community Grants](https://zcashcommunitygrants.org/).
+A ranar 20 ga Oktoba, 2026, Hukumar Gudanarwa ta naɗa **David Campbell** a matsayin Babban Darakta. Yana da kusan shekaru talatin na ƙwarewar ginawa da tsare-tsare: ya kafa kamfanin tsaro Electric Alchemy, ya kasance Babban Daraktan farko na JumpCloud, kuma ya yi aiki a matsayin Babban Jami'in Tsaro a SendGrid har zuwa fara sayar da hannun jarin kamfanin ga jama'a. Ya kasance cikin tsarin Zcash tun daga 2018, da farko a matsayin mai ba da shawara ga kamfanin da daga baya ya zama ECC, sannan ya yi aiki a matsayin Babban Jami'in Ayyuka na tsawon shekaru huɗu, kuma a cikin shekaru biyun da suka gabata ya kasance mai ba da shawarar fasaha ga Gidauniyar. Manyan abubuwan da ya ce zai fara mai da hankali a kansu su ne tabbatar da cewa Zebra da kayayyakin more rayuwa na Gidauniyar suna da sauri, tsaro kuma abin dogaro yayin da ƙarin ƙungiyoyi ke raba alhakin Zcash, da kuma sa mutane su iya amfani da sirrin kudi cikin sauƙi.
 
-Gidauniyar tana shirya [Zcon](https://zfnd.org/zcon/), taron shekara-shekara da ake halarta kai tsaye, wanda ya shafi tsarin Zcash, kuma tana tallafa wa shirye-shiryen al'umma na tushe, kamar [Zcon Vozes](https://zfnd.org/zcon-voices/), [taro](https://zfnd.org/zcash-dev-summits/) na musamman ga yankuna, Zcash Foundation A/V [Club](https://forum.zcashcommunity.com/t/the-zero-knowledge-audiovisual-club/43733), wanda yanzu ake kira Zero Knowledge Audio Visual [Club](https://zkav.club/), da sauran [kiraye-kirayen](https://zfnd.org/arborist-calls/) buɗaɗɗu na al'umma, [taron](https://zfnd.org/zf-events/#:~:text=Zcomm) al'umma da [taron tambayoyi da amsoshi](https://forum.zcashcommunity.com/t/community-call-with-the-zcg-candidates-december-2024/49707).
+Ya gaji **Alex Bornstein**, wanda ya shiga a 2021 a matsayin Babban Jami'in Ayyuka, sannan ya zama Babban Darakta a Maris 2025. Bornstein ya sanar da cewa zai sauka daga mukaminsa, kuma zai ci gaba da aiki har zuwa ƙarshen Janairu 2027 don taimakawa wajen miƙa ragamar aiki.
 
-Zcash Foundation tana aiwatar da manufar alamar kasuwanci ta [Zcash](https://zfnd.org/new-zcash-trademark-policy/) bisa ga sabbin sharuddan gudummawar da Electric Coin Co ta bayar. Wannan yana taimakawa wajen …Kare martabar Zcash, ƙungiyoyinta masu alaƙa da kuma al’ummar Zcash… ta hanyar …gano sahihan hanyoyin samun bayanai, rage yiwuwar bayanan bogi ko marasa inganci… da …gano manhajoji da ayyuka na hukuma, rage yiwuwar ayyukan zamba….
+Andrew Miller ne ke jagorantar Hukumar Gudanarwa, kuma mambobinta masu aikin sa kai ne waɗanda ba a biyan su. Duba [shafin ƙungiyar](https://zfnd.org/#our-team) Gidauniyar don jerin ma'aikata.
 
-## Tsarin Ƙungiya
+## Abin da take yi
 
-Zcash Foundation wata [ƙungiyar agaji ta 501(c)(3)](https://projects.propublica.org/nonprofits/organizations/820707962) ce mai zaman kanta, marar riba, kuma ba ta biyan haraji a matsayin [ƙungiyar agaji](https://zfnd.org/#:~:text=Committed%20to%20Transparency). Baya ga [Ƙungiyar](https://zfnd.org/#:~:text=Our%20Team), tana da Hukumar [Gudanarwa](https://zfnd.org/#:~:text=Board%20of%20Directors), kuma tana sauƙaƙa zaɓukan tsarin tafiyar da mulkin al’umma ta hanyar kada ƙuri’a ta ZcashKwamitin Ba da Shawara na Al’ummar [](https://zfnd.org/zcash-community-advisory-panel/).
+- **Zebra.** Gidauniyar tana kula da Zebra, wanda aka rubuta da Rust. zcashd ya kai ƙarshen lokacin amfani da shi a Yuli 2026, kuma Zebra shi ne node na Gidauniyar. Ana bayanin Zakura, node mai tushen Zebra wanda wasu ƙungiyoyi ke jagoranta, a shafinsa na kansa. Lokacin da aka gano wata matsala ta ingancin da'irar proof ta Orchard a Yuni 2026, Gidauniyar ta fitar da sabbin sigogin gaggawa na Zebra waɗanda suka dakatar da ayyukan Orchard, sannan ta kunna NU6.2, kuma ta aiwatar da [Ironwood](/zcash-tech/ironwood), sabuntawar dokokin da ta biyo baya, a cikin Zebra. Duba [ZakuraNode](/zcash-tech/zakura-node). Duba [Zebra](/zcash-tech/zebra-full-node) da [Full Nodes](/zcash-tech/full-nodes).
+- **Tsarin Z3.** Zebra, Zaino (mai tattara bayanai da uwar garken wallet masu sauƙi) da Zallet (wallet na layin umarni) an tsara su ne don maye gurbin tsohon zcashd. Duba [Zaino](/zcash-tech/zaino) don mai tattara bayanai.
+- **FROST.** Tsarin tabbacin dijital na threshold ne da ke ba ƙungiya damar sanya hannu ba tare da wani mutum guda ya riƙe cikakken maɓallin ba. An wallafa sigar 3 ta FROST a 2026. Manufofin sun haɗa da kammala [ZIP 312](https://zips.z.cash/zip-0312), haɗa FROST cikin zcash-devtool da samar da tsarin rarraba ƙirƙirar maɓalli. Duba [FROST](/zcash-tech/frost).
+- **Ƙaddamarwar Agaji Mai kariya ta sirri.** Gwaje-gwajen da aka yi a wuraren aiki da tallafin fasaha don taimaka wa ƙungiyoyin agaji su yi amfani da kayan aikin da aka tsara domin kare sirri, da kuma aiki kan mafita ta shaida ta ainihi ta zero-knowledge.
+- **ZCAP.** Kwamitin Ba da Shawara na Al'umma na Zcash shi ne hanyar Gidauniyar ta gudanar da zaɓen ra'ayi. Ana amfani da shi wajen zaɓen kwamitin [Zcash Community Grants](/zcash-organizations/zcash-community-grants). A 2025, an sauya zaɓen ZCAP daga Helios zuwa Secure Internet Voting, kuma zaɓen farko da aka yi da shi ya samu adadin masu kaɗa ƙuri'a mafi girma da aka taɓa samu. Zaɓen kwamitin na Yuni 2026 yana da 'yan takara 14, kuma waɗanda aka zaɓa biyu sun fara aiki a ranar 1 ga Yuli.
+- **Kadarorin al'umma.** A 2026, Gidauniyar ta karɓi alhakin kula da ƙungiyar Zcash GitHub, yankin z.cash da asusun @Zcash na X. ZecHub ce ke gudanar da asusun a kullum ƙarƙashin tallafin kuɗi na shekaru da dama.
+- **Alamar kasuwanci.** Gidauniyar tana aiwatar da [Zcashmanufar alamar kasuwanci](https://zfnd.org/new-zcash-trademark-policy/), wadda ta zo tare da gudummawar alamar kasuwanci da ECC ya bayar, don taimaka wa mutane su bambanta majiyoyi, manhajoji da ayyuka na hukuma da na damfara.
 
-## Kuɗaɗen Tallafi
+## Taro
 
-Zcash Foundation ba ta ƙara samun kuɗaɗe daga Zcash[asusu](https://zips.z.cash/zip-1014) na ci gaban ba tun daga Nuwamba, 2024. Yanzu ana ware kuɗaɗen Gidauniyar ta hanyar [gudummawar](https://www.jotform.com/form/251874383638065) gargajiya da ake cirewa daga haraji. Ana iya ganin yadda take amfani da kuɗaɗe a cikin [Rahotannin Bayyananniyar Kuɗaɗe](https://zfnd.org/category/transparency-reports/) na kowane zangon shekara.
+Gidauniyar tana shirya Zcon kuma tana tallafa wa tarukan al'umma. Ta sanar da waɗannan taruka na 2026:
 
-## Zcash Community Grants Shirin
+| Taro | Yaushe da ina |
+|---|---|
+| Zcomm | 24 ga Maris, 2026, ta yanar gizo, don masu gina al'umma |
+| Taron Masu Haɓaka na Zcash | 8 ga Mayu, 2026, Rome |
+| Zcon7 | 27-29 ga Oktoba, 2026, Cancún, Mexico, a makon cika shekaru goma na Zcash. Tikiti kyauta ne |
 
-<image src="https://zcashcommunitygrants.org/images/logos/yellow/ZCG%20Circle%20Logo-10.png" height="100" width="100" />
-  
-[https://zcashcommunitygrants.org/](https://zcashcommunitygrants.org/)
+An fara Taron Masu Haɓaka na Zcash a Sofia a 2025, kuma an gudanar da karo na biyu a Rome a Mayu 2026. An gudanar da Zcon VI ta yanar gizo a 2025.
 
-Wannan shirin yana ba ƙungiyoyi masu zaman kansu kuɗaɗe don gudanar da manyan ayyukan ci gaba na yau da kullum (ko wasu ayyuka) da ke amfanar da tsarin Zcash. Kwamitin mutum biyar da Kwamitin Ba da Shawara na Al’ummar Zcash ya zaɓa ne ke zaɓar ayyukan da za a tallafa wa. Ana ƙarfafa ƙungiyoyi da hukumomin da ke da sha’awar inganta sauƙin amfani, tsaro, sirrin kudi da karɓuwar Zcash su nemi Tallafin Al’umma na Zcash!
+## Arborist Calls
 
-## Fitattun Zcash Foundation Bidiyoyi
-  
-**Zebrad don Koyarwar Linux**
+Gidauniyar ce ke shirya **Arborist Calls** na Zcash, tarukan ci gaban yarjejeniya da ake yi akai-akai kan shirye-shiryen sabunta dokokin Zcash, aikin aiwatar da node, abubuwan da wallet da kayayyakin more rayuwa ke buƙata, da binciken yarjejeniya. Kowa na iya halarta. Kiran yana sauyawa tsakanin lokuta daban-daban domin masu bayar da gudummawa a yankuna daban-daban su sami damar shiga.
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=SZKFP5eAFDJ0MjJj&amp;list=PL40dyJ0UYTLI671cVldA_DhFSYxNwUJeQ"
-    title="Zebrad don Koyarwar Linux"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-    
-**Yadda ake Zcash**
+- Shafin [Arborist Calls na Gidauniyar](https://zfnd.org/arborist-calls/) yana da jadawali da hanyoyin shiga taron, waɗanda za su iya sauyawa.
+- Ajandodi da bayanan taro suna cikin ma'ajiyar [arboretum-notes](https://github.com/ZcashCommunityGrants/arboretum-notes), kuma ana samun rikodin a cikin [Zcashjerin bidiyon Arborist Call](https://www.youtube.com/playlist?list=PL40dyJ0UYTLJqD_3PE9qiJTxse-iHnn1G).
+- Wannan wiki yana adana [Arborist Callskundin bayanai da za a iya nema](/arborist-calls) da bayanin bayani a kan shafin [Arborist Calls](/zcash-community/arborist-calls).
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=fIbX-UP6HCMET0R2&amp;list=PL40dyJ0UYTLKyRbrz0sVLSWUh6bdVsQE1"
-    title="Yadda ake Zcash"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+## Tallafin kuɗi da bayyana gaskiya
 
+Har zuwa Nuwamba 2024, Gidauniyar tana karɓar wani kaso na Asusun Ci gaba a ƙarƙashin [ZIP 1014](https://zips.z.cash/zip-1014). Yanzu tana dogara ne ga gudummawa, kuma yadda take amfani da kuɗinta yana bayyana a cikin [Rahotannin Bayyana Gaskiya](https://zfnd.org/category/transparency-reports/) na kowane zangon shekara. Binciken 2025 ya nuna cewa ta wallafa rahotanni na kowane zangon shekara daga Q4 2024 zuwa Q3 2025, kuma tana da taurari 4 daga Charity Navigator. Duba rahotannin don ganin ma'aunin kuɗi da yadda aka kashe su, domin suna sauyawa a kowane zangon shekara.
 
-**Zcon Vozes: Brasil 2023**
+## Aikin tsaro
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=2h0YZZuRvayZ34Fb&amp;list=PL40dyJ0UYTLJm_hwYzpEPOOafwihL_mIu"
-    title="Zcon Vozes: Brasil 2023"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
+A 2025, Gidauniyar ta ɗauki nauyin binciken tsaron Least Authority kan sauye-sauyen Zebra NU6.1 da kuma binciken waje kan kayan aikin abokin ciniki da na uwar garken na FROST. Rahotonta na Q1 2026 ya ce Zebra 4.3.0 ta gyara manyan kurakurai biyu, wato matsalar hana sabis daga nesa da kuskuren yarjejeniya wanda zai iya sa chain ta rabu. Rahoton Q2 ya ce an fitar da sabbin sigogin Zebra guda bakwai, waɗanda suka haɗa da gyaran tsaro kan batutuwa 13 da aka ruwaito ta hanyar bayyana matsaloli bisa ƙa'ida, kuma za a iya sake samar da fayilolin sakin manhaja kuma an sanya musu tabbacin dijital. Idan kuna amfani da Zebra, ku karanta [bayanan sakin manhaja](https://github.com/ZcashFoundation/zebra/releases) koyaushe.
 
+## Shafuka masu alaƙa
 
-**Zcash Foundation Membobin Hukumar Gudanarwa: Marta Belcher & J.W. Verret**
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): kwamitin da ZCAP na Gidauniyar ke zaɓa
+- [ZODL](/zcash-organizations/zodl) da [Shielded Labs](/zcash-organizations/shielded-labs): ƙungiyoyin da Gidauniyar ke aiki tare da su
+- [Arborist Calls](/zcash-community/arborist-calls): kiran yarjejeniya na Gidauniyar da ake yi akai-akai
+- [ZK AV Club](/zcash-organizations/zkav): ƙungiyar kafofin watsa labarai ta al'umma da ta fara a matsayin A/V Club na Gidauniyar
+- [Ironwood](/zcash-tech/ironwood): sabuntawar dokokin da Gidauniyar ta aiwatar a Zebra
 
+## Majiyoyi
 
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=-WAPUBOExiYuQsVF&amp;list=PL40dyJ0UYTLI4cD6vfIZ8wt_8mUwPpXkH"
-    title="Zcash Foundation Membobin Hukumar Gudanarwa: Marta Belcher & J.W. Verret"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-**Arti: Kira ta ZF + ZCG tare da Aikin Tor**
-
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=x7WXFi3JMGrYVY4l&amp;list=PL40dyJ0UYTLLA3t2bIBqorYsbtnX-kEyq"
-    title="Arti: Kira ta ZF + ZCG tare da Aikin Tor"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-
-**Kiran Al’umma kan Ƙuri’un ZCAP**
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/videoseries?si=3_ccLKMzaNbBUxNm&amp;list=PL40dyJ0UYTLLcfeghHf_2u-2qc26k9GEA"
-    title="Kiran Al’umma kan Ƙuri’un ZCAP"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-
-**Taron tambayoyi da amsoshi tare da Jack Gavigan, Babban Daraktan ZF**
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/S3uGdNEMymI"
-    title="Taron tambayoyi da amsoshi tare da Jack Gavigan, Babban Daraktan ZF"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-## Albarkatu
-
-[Zcash ci gaba da tsarin tafiyar da mulki](https://z.cash/zcash-development-and-governance/)
+- [Zcash Foundation: Binciken Shekarar 2025](https://forum.zcashcommunity.com/t/zcash-foundation-2025-year-in-review/54401), Dandalin Al'umma na Zcash, Janairu 2026
+- [Zcash Foundation na 2026: Kula da Kadarori da Ƙirƙire-ƙirƙire](https://forum.zcashcommunity.com/t/zcash-foundation-2026-stewardship-and-innovation/54477), Dandalin Al'umma na Zcash, Janairu 2026
+- [Zcash Foundation Ya Naɗa David Campbell a Matsayin Babban Darakta](https://zfnd.org/zcash-foundation-names-david-campbell-executive-director/), Zcash Foundation, 20 ga Oktoba, 2026
+- [Sauka daga Zcash Foundation](https://forum.zcashcommunity.com/t/stepping-down-from-the-zcash-foundation/58381), Alex Bornstein, Dandalin Al'umma na Zcash
+- [Zcash Foundation Rahoton Q2 2026](https://zfnd.org/wp-content/uploads/2026/08/Zcash-Foundation-Q2-2026-Report.pdf)
+- [Zcash Foundation Ya Sanar da Sabbin Naɗe-naɗen Shugabanci](https://zfnd.org/zcash-foundation-announces-new-leadership-appointments/), Nuwamba 2025
+- [Zcash Foundation ya gyara manyan kurakuran Zebra guda 2, ya bayar da rahoton kashe $817K a Q1](https://news.bitcoin.com/zcash-foundation-patches-2-critical-zebra-flaws-reports-817k-in-q1-spending/), Bitcoin.com
+- [Zcash Foundation](https://zfnd.org/)

@@ -65,7 +65,7 @@ Zcash ha una presenza globale attiva su X. Account principali da seguire:
 - [Zcash Arabia](https://x.com/ZcashArabia) - Community di lingua araba
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Community nigeriana
 - [ruZcash](https://x.com/ruZCASH) - Community Zcash di lingua russa
-- [Zcash Korea](https://x.com/zcash_korea) - Community coreana
+- [Zcash Korea](https://x.com/zcashkorea) - Community coreana
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Sudafrica e Africa orientale
 - [genzcash](https://x.com/genzcash) - Community Zcash focalizzata sui giovani
 
@@ -76,5 +76,5 @@ Zcash ha una presenza globale attiva su X. Account principali da seguire:
 - [Sito Web della Community di Zcash](https://www.zcashcommunity.com/)
 - [Wiki di ZecHub](https://zechub.wiki)
 - [Hub dei finanziamenti di Zcash](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Ambasciatori Globali di Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - panoramica del programma su questa wiki
+- [Ambasciatori globali di Zcash](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - panoramica del programma su questa wiki
 - [ZEC Bounties](https://bounties.zechub.wiki/)

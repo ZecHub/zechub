@@ -13,9 +13,9 @@
 - برای استیکینگ، شما شناسهٔ یک نهایی‌کننده را جای‌گذاری می‌کنید و روی یک مقدار کلیک می‌کنید. این راهنما نهایی‌کنندهٔ ZecHub را به‌عنوان نمونه به کار می‌برد.
 - دو فراخوانی RPC وضعیت شما را نشان می‌دهند: `wallet_staking_positions` و `get_tfl_recency_status`.
 
-*آزمایش‌شده با Feature Net نسخهٔ 14 روی Windows 11 (نسخهٔ 10.0.26200.9550)، از 8 تا 10 اکتبر 2026. این نرم‌افزار یک نمونهٔ اولیه است و با هر انتشار تغییر می‌کند. اگر آنچه می‌بینید با این صفحه متفاوت است، به اجرای خودتان اعتماد کنید و لطفاً یک PR باز کنید.*
+*آزمایش‌شده با Feature Net نسخهٔ 14 روی Windows 11 (نسخهٔ 10.0.26200.9550)‏، از 8 تا 10 اکتبر 2026. این نرم‌افزار یک نمونهٔ اولیه است و با هر انتشار تغییر می‌کند. اگر آنچه می‌بینید با این صفحه متفاوت است، به اجرای خودتان اعتماد کنید و لطفاً یک PR باز کنید.*
 
-**به‌روزرسانی، 17 نوامبر 2026: نسخه 14 دیگر نمی‌تواند به Feature Net بپیوندد.** [نسخه 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) (13 اکتبر) در ارتفاع 55,296 از PoW یک ارتقای شبکه را اجرا کرد. از [نسخه 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16) به بعد، «هر نسخه دو هفته پس از انتشار از کار می‌افتد» و Shielded Labs هر هفته یک نسخه منتشر می‌کند. [نسخه 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 نوامبر) ارتقای دیگری را در ارتفاع 165,000 از PoW اجرا کرد. جدیدترین نسخه هنگام نگارش این یادداشت، [نسخه 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 نوامبر 2026) است: این نسخه نمی‌تواند با نودهای نسخه 17 ارتباط برقرار کند، در بلوک 189,000 یک ارتقای شبکه را اجرا می‌کند و در بلوک 212,568، حدود 30 نوامبر، از کار می‌افتد. [جدیدترین نسخه](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest) را دانلود کنید، نه نسخه 14 را. مراحل زیر روی آن دوباره اجرا نشده‌اند. دو تفاوت شناخته‌شده: نام فایل‌ها تغییر کرده‌اند و RPC استیکینگ اکنون `wallet_staking_action` است (نگاه کنید به [نام RPC که باید به آن توجه کنید](#one-rpc-name-to-watch)).
+**به‌روزرسانی، 17 نوامبر 2026: نسخه 14 دیگر نمی‌تواند به Feature Net بپیوندد.** [نسخه 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) (13 اکتبر) در ارتفاع 55,296 از PoW یک ارتقای شبکه را اجرا کرد. از [نسخه 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16) به بعد، «هر نسخه دو هفته پس از انتشار از کار می‌افتد» و Shielded Labs هر هفته یک نسخه منتشر می‌کند. [نسخه 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 نوامبر) ارتقای دیگری را در ارتفاع 165,000 از PoW اجرا کرد. جدیدترین نسخه هنگام نگارش این یادداشت، [نسخه 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 نوامبر 2026) است: این نسخه نمی‌تواند با نودهای نسخه 17 ارتباط برقرار کند، در بلوک 189,000 یک ارتقای شبکه را اجرا می‌کند و در بلوک 212,568‏، حدود 30 نوامبر، از کار می‌افتد. [جدیدترین نسخه](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest) را دانلود کنید، نه نسخه 14 را. مراحل زیر روی آن دوباره اجرا نشده‌اند. دو تفاوت شناخته‌شده: نام فایل‌ها تغییر کرده‌اند و RPC استیکینگ اکنون `wallet_staking_action` است (نگاه کنید به [نام RPC که باید به آن توجه کنید](#one-rpc-name-to-watch)).
 
 ## Feature Net چیست
 
@@ -33,7 +33,7 @@ Crosslink یک پیشنهاد است و امروز بخشی از Zcash نیست.
 
 ### نسخهٔ 14 چه چیزهایی را تغییر داد
 
-[نسخهٔ 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14) در 1 اکتبر 2026 منتشر شد. شبکهٔ آن به‌صورت اثبات کار ساده آغاز می‌شود و Crosslink را در سه مرحله فعال می‌کند ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/bft.rs#L546-L555)، که در [ctaz.cash](https://ctaz.cash/v14) نیز نشان داده شده است):
+[نسخهٔ 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14) در 1 اکتبر 2026 منتشر شد. شبکهٔ آن به‌صورت اثبات کار ساده آغاز می‌شود و Crosslink را در سه مرحله فعال می‌کند ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/bft.rs#L546-L555)‏، که در [ctaz.cash](https://ctaz.cash/v14) نیز نشان داده شده است):
 
 | بلوک | چه اتفاقی می‌افتد |
 |---|---|
@@ -52,21 +52,21 @@ cTAZ («Crosslink TAZ») کوین آزمایشی Feature Net است. شما cTAZ
 ZEC واقعی فقط در پایان وارد می‌شود. Shielded Labs برای Feature Netها [مبلغ 500 ZEC کنار گذاشته است](https://shieldedlabs.net/crosslink-incentivized-feature-nets/) و [یادداشت‌های انتشار](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14) می‌گویند که این مبلغ «به‌صورت نسبی و تنها بر اساس مقدار cTAZ که هر شرکت‌کننده از طریق استخراج یا استیکینگ به دست آورده است» پرداخت می‌شود. دو پیامد:
 
 - **کوین‌های فاست حساب نمی‌شوند.** cTAZای که به شما داده شده، چه از فاست و چه از هر کس دیگری، با ماندن در کیف‌پول شما چیزی به دست نمی‌آورد. فقط پاداش‌های بلوک از استخراج و استیکینگ حساب می‌شوند.
-- **پرداخت‌ها باید مطالبه شوند و خودکار نیستند.** Shielded Labs هر دور را در [رشتهٔ انجمن](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210) اعلام می‌کند. برای دور 2، از شرکت‌کنندگان خواست تا 4 اکتبر 2026 کلید مشاهدهٔ کیف‌پول خود و یک آدرس شبکهٔ اصلی را ارسال کنند ([پست 94](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/94)). شبکه‌ای که نسخهٔ 14 روی آن اجرا می‌شود، یعنی همان شبکه‌ای که این راهنما به آن می‌پیوندد، به‌عنوان دور 3 اعلام شد ([پست 101](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/101)).
+- **پرداخت‌ها باید مطالبه شوند و خودکار نیستند.** Shielded Labs هر دور را در [رشتهٔ انجمن](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210) اعلام می‌کند. برای دور 2‏، از شرکت‌کنندگان خواست تا 4 اکتبر 2026 کلید مشاهدهٔ کیف‌پول خود و یک آدرس شبکهٔ اصلی را ارسال کنند ([پست 94](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/94)). شبکه‌ای که نسخهٔ 14 روی آن اجرا می‌شود، یعنی همان شبکه‌ای که این راهنما به آن می‌پیوندد، به‌عنوان دور 3 اعلام شد ([پست 101](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210/101)).
 
 ## پیش از شروع
 
-- **رایانه‌ای که بتوانید روشن بگذارید.** نسخهٔ 14 برای Windows، macOS، Ubuntu و Arch Linux نسخه‌های ساخت داشت. نسخه‌های 17 و 18 برای Windows، macOS و Ubuntu نسخه‌های ساخت دارند. این راهنما روی Windows، روی رایانه‌ای با پردازندهٔ Intel Core i5-8350U اجرا شد.
+- **رایانه‌ای که بتوانید روشن بگذارید.** نسخهٔ 14 برای Windows‏، macOS‏، Ubuntu و Arch Linux نسخه‌های ساخت داشت. نسخه‌های 17 و 18 برای Windows‏، macOS و Ubuntu نسخه‌های ساخت دارند. این راهنما روی Windows‏، روی رایانه‌ای با پردازندهٔ Intel Core i5-8350U اجرا شد.
 - **یک روز استیکینگ.** پیش از برنامه‌ریزی، بررسی کنید روز بعدی چه زمانی آغاز می‌شود. [داشبورد Staker Space](https://crosslink.staker.space/) زمان باقی‌مانده تا آن را نشان می‌دهد.
-- **هیچ چیز دیگری لازم نیست.** نه ZEC، نه حساب کاربری و نه ثبت‌نام.
+- **هیچ چیز دیگری لازم نیست.** نه ZEC‏، نه حساب کاربری و نه ثبت‌نام.
 
 ## مرحلهٔ 1: اپ را دانلود کنید و فایل را بررسی کنید
 
 1. [آخرین نسخه](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest) را باز کنید و به بخش **Assets** بروید. این راهنما با [نسخه 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14) اجرا شده است؛ این نسخه دیگر نمی‌تواند به شبکه بپیوندد.
-2. فایل متناسب با سیستم خود را دانلود کنید. در Windows، نام فایل به `_win32.exe` ختم می‌شود: `zebrad_v14_win32.exe` در اجرای زیر و `zebra-crosslink_v18_win32.exe` برای نسخه 18. در دستورهای بعدی، از نام فایل و چکیدهٔ فایل خودتان استفاده کنید.
+2. فایل متناسب با سیستم خود را دانلود کنید. در Windows‏، نام فایل به `_win32.exe` ختم می‌شود: `zebrad_v14_win32.exe` در اجرای زیر و `zebra-crosslink_v18_win32.exe` برای نسخه 18. در دستورهای بعدی، از نام فایل و چکیدهٔ فایل خودتان استفاده کنید.
 3. مقدار SHA-256 فایل را با چکیده‌ای که GitHub کنار آن دارایی نشان می‌دهد مقایسه کنید.
 
-روی Windows، در PowerShell:
+روی Windows‏، در PowerShell:
 
 ```powershell
 Get-FileHash .\zebrad_v14_win32.exe -Algorithm SHA256 | Format-List
@@ -104,13 +104,13 @@ OK
 
 یادداشت‌های انتشار به یک [ویدئو از نصب Windows](https://www.youtube.com/watch?v=cO-5Oa4B1Tk) پیوند می‌دهند.
 
-طبق یادداشت‌های انتشار، اپ داده‌های خود را در یک پوشهٔ کش نگه می‌دارد: `%LOCALAPPDATA%\zebra` روی Windows، `~/.cache/zebra` روی Linux و `~/Library/Caches/zebra` روی macOS.
+طبق یادداشت‌های انتشار، اپ داده‌های خود را در یک پوشهٔ کش نگه می‌دارد: `%LOCALAPPDATA%\zebra` روی Windows‏، `~/.cache/zebra` روی Linux و `~/Library/Caches/zebra` روی macOS.
 
 **راز را پیش خودتان نگه دارید.** آن پوشه فایلی به نام `secret.seed` را در خود دارد. اپ آن را در نخستین اجرا ایجاد می‌کند ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L280-L305)) و کیف‌پول و شناسهٔ نهایی‌کنندهٔ شما را از آن مشتق می‌کند ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/commands/start.rs#L625-L626)). اپ همچنین یک دکمهٔ **Copy Seed** دارد که همان راز را در کلیپ‌بورد شما قرار می‌دهد. هر کس یکی از این دو را داشته باشد، کیف‌پول شما را کنترل می‌کند. هرگز آن‌ها را در یک گفت‌وگو، پست انجمن یا اسکرین‌شات قرار ندهید.
 
 ### چگونه بفهمید که همگام شده‌اید
 
-یادداشت‌های انتشار می‌گویند «هیچ پایش داخلی برای اینکه تا چه حد به نوک شبکه نزدیک همگام شده‌اید وجود ندارد». نسخهٔ 14 تا حدی چنین چیزی دارد: منوی کشویی **Network Info** در بالای پنجره ردیف‌هایی برای PoW Height، Wallet Sync و Blocks Behind Known PoW دارد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L4362-L4373)). ارتفاع خود را با ارتفاع نشان‌داده‌شده در [Staker Space](https://crosslink.staker.space/) یا [ctaz.cash](https://ctaz.cash/) مقایسه کنید.
+یادداشت‌های انتشار می‌گویند «هیچ پایش داخلی برای اینکه تا چه حد به نوک شبکه نزدیک همگام شده‌اید وجود ندارد». نسخهٔ 14 تا حدی چنین چیزی دارد: منوی کشویی **Network Info** در بالای پنجره ردیف‌هایی برای PoW Height‏، Wallet Sync و Blocks Behind Known PoW دارد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L4362-L4373)). ارتفاع خود را با ارتفاع نشان‌داده‌شده در [Staker Space](https://crosslink.staker.space/) یا [ctaz.cash](https://ctaz.cash/) مقایسه کنید.
 
 نود از طریق RPC نیز پاسخ می‌دهد:
 
@@ -128,7 +128,7 @@ Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'applicat
 
 پورت RPC `127.0.0.1:8232` در این build به‌طور پیش‌فرض باز است و به رمز عبور نیاز ندارد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebrad/src/config.rs#L333-L337)). این پورت فقط روی دستگاه خود شما گوش می‌دهد و هر برنامه‌ای که روی آن دستگاه اجرا شود می‌تواند آن را فراخوانی کند.
 
-در این اجرا، نخستین همگام‌سازی، از بلوک 0 تا نوک زنجیره در حدود بلوک 28,400، تقریباً 50 دقیقه طول کشید.
+در این اجرا، نخستین همگام‌سازی، از بلوک 0 تا نوک زنجیره در حدود بلوک 28,400‏، تقریباً 50 دقیقه طول کشید.
 
 **پس از راه‌اندازی مجدد، موجودی شما مدتی صفر نشان داده می‌شود.** هر بار که اپ اجرا می‌شود، کیف‌پول را از `secret.seed` بازسازی می‌کند و زنجیره را دوباره از بلوک 0 اسکن می‌کند ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3609-L3623)). تا زمانی که اسکن به تراکنش‌های شما برسد، موجودی و استیک شما 0 نشان داده می‌شوند. در این اجرا، این مقادیر حدود 15 دقیقه پس از راه‌اندازی مجدد بازگشتند. کیف‌پول فاست نیز به همین شکل دوباره اسکن می‌شود ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3588)) و در طول اسکن، زبانهٔ Faucet Wallet موجودی بسیار بزرگی نشان می‌داد. تا کامل شدن Wallet Sync هر دو را نادیده بگیرید.
 
@@ -163,9 +163,9 @@ $env:ZEBRA_MINING__INTERNAL_MINER_THREADS = "4"
 
 ### یا از فاست استفاده کنید
 
-اپ یک دکمهٔ **Receive cTAZ** در پایین سمت راست دارد. در کد منبع نسخهٔ 14، هر بار فشردن آن 0.5 cTAZ از کیف‌پول فاست به کیف‌پول شما می‌فرستد ([مقدار](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3073)، [ارسال](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L5018-L5021)). فاست یک کیف‌پول واحد است که هر نسخه از اپ آن را با خود دارد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3579-L3583)) و زبانهٔ **Faucet Wallet** موجودی آن را نشان می‌دهد.
+اپ یک دکمهٔ **Receive cTAZ** در پایین سمت راست دارد. در کد منبع نسخهٔ 14‏، هر بار فشردن آن 0.5 cTAZ از کیف‌پول فاست به کیف‌پول شما می‌فرستد ([مقدار](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3073)‏، [ارسال](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L5018-L5021)). فاست یک کیف‌پول واحد است که هر نسخه از اپ آن را با خود دارد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L3579-L3583)) و زبانهٔ **Faucet Wallet** موجودی آن را نشان می‌دهد.
 
-این دکمه غیرفعال است مگر اینکه فاست بیش از 5.01 cTAZ کوین محافظت‌شده داشته باشد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L3975-L3989)). این زبانه کوین‌های استخراج‌شدهٔ فاست را هم می‌شمارد و آن کوین‌ها فقط در دسته‌هایی دقیقاً 10 cTAZ به‌اضافهٔ یک کارمزد محافظت‌شده می‌شوند ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L4880-L4884))، بنابراین ممکن است زبانه موجودی زیادی نشان دهد در حالی که دکمه خاکستری می‌ماند. در این اجرا، دکمه در 8 و 9 اکتبر خاکستری ماند و هنگام نگه داشتن نشانگر روی آن «The faucet is mining more funds.» نمایش داده می‌شد، در حالی که زبانه 14.74695 cTAZ نشان می‌داد.
+این دکمه غیرفعال است مگر اینکه فاست بیش از 5.01 cTAZ کوین محافظت‌شده داشته باشد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-gui/src/ui.rs#L3975-L3989)). این زبانه کوین‌های استخراج‌شدهٔ فاست را هم می‌شمارد و آن کوین‌ها فقط در دسته‌هایی دقیقاً 10 cTAZ به‌اضافهٔ یک کارمزد محافظت‌شده می‌شوند ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/wallet/src/lib.rs#L4880-L4884))‏، بنابراین ممکن است زبانه موجودی زیادی نشان دهد در حالی که دکمه خاکستری می‌ماند. در این اجرا، دکمه در 8 و 9 اکتبر خاکستری ماند و هنگام نگه داشتن نشانگر روی آن «The faucet is mining more funds.» نمایش داده می‌شد، در حالی که زبانه 14.74695 cTAZ نشان می‌داد.
 
 **وقتی دکمه خاکستری است، از نود خودتان درخواست کنید.** نود یک متد درخواست فاست به نام `requestfaucetdonation` دارد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L314-L315)) که قانون 5.01 cTAZ دکمه را اعمال نمی‌کند. آدرس خودتان را به جای `YOUR_ADDRESS` قرار دهید (این همان فیلد `address` در `wallet_spendable_funds` است که در ادامه آمده):
 
@@ -228,7 +228,7 @@ Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'applicat
 block height mod 10,368 < 3,456
 ```
 
-که پنجره‌ای 3,456 بلوکی در آغاز هر 10,368 بلوک است. با زمان هدف 25 ثانیه برای هر بلوک در شبکه، این یک روز از هر سه روز است ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/transaction/mod.rs#L1540-L1547)). نخستین پنجره‌های نسخهٔ 14 در بلوک‌های 20,736، 31,104، 41,472 و 51,840 باز می‌شوند.
+که پنجره‌ای 3,456 بلوکی در آغاز هر 10,368 بلوک است. با زمان هدف 25 ثانیه برای هر بلوک در شبکه، این یک روز از هر سه روز است ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/librustzcash/zcash_primitives/src/transaction/mod.rs#L1540-L1547)). نخستین پنجره‌های نسخهٔ 14 در بلوک‌های 20,736‏، 31,104‏، 41,472 و 51,840 باز می‌شوند.
 
 طبق یادداشت‌های انتشار، اپ آغاز و پایان هر روز استیکینگ را اعلام می‌کند. در این اجرا، فهرست بلوک‌های آن یک خط قرمز «* STAKING DAY END *» میان بلوک‌های 34,559 و 34,560 نشان داد.
 
@@ -246,7 +246,7 @@ zfinv1j65qJgeSId7ssZk6a71NvQG2KjD5hfJCYxWkCSPvQSmwibffVw52UYU72wKbrEL0-cw-C4PQoO
 
 پس از اینکه استیک کردید، تاریخچهٔ کیف‌پول و RPC نهایی‌کننده را به جای شناسه‌اش با یک کلید hex نام می‌برند. برای نهایی‌کنندهٔ ZecHub آن کلید `2941ef23...266aae8f` است.
 
-نهایی‌کننده‌ای را انتخاب کنید که به آن اعتماد دارید. این طراحی slashing خودکار ندارد، اما اجازهٔ «یک هارد فورک هماهنگ‌شده توسط کاربران را می‌دهد که تمام استیک تفویض‌شده به یک نهایی‌کنندهٔ مشخص را می‌سوزاند» ([کتاب Crosslink، نمای کلی طراحی](https://shieldedlabs.github.io/crosslink_book/branches/main/crosslink-design-overview-20260914.html)).
+نهایی‌کننده‌ای را انتخاب کنید که به آن اعتماد دارید. این طراحی slashing خودکار ندارد، اما اجازهٔ «یک هارد فورک هماهنگ‌شده توسط کاربران را می‌دهد که تمام استیک تفویض‌شده به یک نهایی‌کنندهٔ مشخص را می‌سوزاند» ([کتاب Crosslink‏، نمای کلی طراحی](https://shieldedlabs.github.io/crosslink_book/branches/main/crosslink-design-overview-20260914.html)).
 
 این انتخاب همچنین تعیین می‌کند چه کسی رأی می‌دهد. هر سپردهٔ فعال سهم خود را از پاداش استیکینگ دریافت می‌کند. اگر نهایی‌کنندهٔ آن جزو 12 نهایی‌کنندهٔ فهرست باشد، یک‌دهم آن سهم به‌عنوان کمیسیون به نهایی‌کننده می‌رسد. سپرده‌ای که به نهایی‌کننده‌ای خارج از این 12 اختصاص یافته باشد کل سهم خود را نگه می‌دارد، اما آن نهایی‌کننده رأی نمی‌دهد ([منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-state/src/service.rs#L2063-L2079)).
 
@@ -255,7 +255,7 @@ zfinv1j65qJgeSId7ssZk6a71NvQG2KjD5hfJCYxWkCSPvQSmwibffVw52UYU72wKbrEL0-cw-C4PQoO
 1. شناسهٔ نهایی‌کننده را کپی کنید.
 2. در زبانهٔ **Your Wallet**، دکمهٔ **Stake** را فشار دهید.
 3. دکمهٔ **Paste Identity** را فشار دهید. خط بالای دکمه به نخستین و آخرین نویسه‌های شناسه تغییر می‌کند؛ برای نهایی‌کنندهٔ ZecHub این مقدار `[zfinv1j6..YWyzp4YN]` است. پیش از ادامه آن را بررسی کنید.
-4. روی یک مقدار کلیک کنید. مقادیر در گام‌های ثابت ارائه می‌شوند، کوچک‌ترین آن‌ها 0.01 cTAZ است و فقط مقادیری روشن هستند که موجودی شما آن‌ها را پوشش می‌دهد. با 0.5 cTAZ، گزینه‌های +0.01 cTAZ و +0.1 cTAZ روشن بودند.
+4. روی یک مقدار کلیک کنید. مقادیر در گام‌های ثابت ارائه می‌شوند، کوچک‌ترین آن‌ها 0.01 cTAZ است و فقط مقادیری روشن هستند که موجودی شما آن‌ها را پوشش می‌دهد. با 0.5 cTAZ‏، گزینه‌های +0.01 cTAZ و +0.1 cTAZ روشن بودند.
 
 **هیچ چیز از شما تأیید نمی‌خواهد و به نظر می‌رسد هیچ اتفاقی نمی‌افتد.** در این اجرا، به گفتهٔ آزمایش‌کننده: «یک بار روی آن کلیک کردم و هیچ اتفاقی نیفتاد، فقط خاکستری شد و دوباره روشن شد.» استیک انجام شده بود. تاریخچهٔ کیف‌پول «Staked @ 33334 to 2941ef23..266aae8f» را نشان داد، کارمزد 0.00015 cTAZ بود و کیف‌پول 0.010 cTAZ Staked نشان می‌داد. استیک دوم چند دقیقه بعد یک سپردهٔ دوم در بلوک 33,348 ایجاد کرد.
 
@@ -269,7 +269,7 @@ zfinv1j65qJgeSId7ssZk6a71NvQG2KjD5hfJCYxWkCSPvQSmwibffVw52UYU72wKbrEL0-cw-C4PQoO
 Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'application/json' -Body '{"jsonrpc":"2.0","method":"wallet_staking_positions","params":[],"id":1}' | ConvertTo-Json -Depth 20
 ```
 
-این پاسخ در بلوک 36,490، دو روز پس از استیکینگ، دریافت شد:
+این پاسخ در بلوک 36,490‏، دو روز پس از استیکینگ، دریافت شد:
 
 ```text
 {
@@ -301,7 +301,7 @@ Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'applicat
 }
 ```
 
-این فراخوانی هیچ پارامتری نمی‌گیرد. این فراخوانی سپرده‌های فعال شما را، دسته‌بندی‌شده زیر کلید نهایی‌کننده‌ای که هر یک از آن پشتیبانی می‌کند، به همراه سپرده‌هایی که خروج از استیکینگ آن‌ها به پایان رسیده و قابل برداشت هستند، بازمی‌گرداند. هر سپرده مقدار استیک‌شده (`initial_val`)، ارزش کنونی آن (`latest_val`) و تراکنش و ارتفاع بلوکی را که آن را ایجاد کرده است نشان می‌دهد. پاداش‌ها به خود سپرده افزوده می‌شوند: تا بلوک 36,490 هر سپرده‌ی 1,000,000 zatoshi به 1,003,451 رسیده بود.
+این فراخوانی هیچ پارامتری نمی‌گیرد. این فراخوانی سپرده‌های فعال شما را، دسته‌بندی‌شده زیر کلید نهایی‌کننده‌ای که هر یک از آن پشتیبانی می‌کند، به همراه سپرده‌هایی که خروج از استیکینگ آن‌ها به پایان رسیده و قابل برداشت هستند، بازمی‌گرداند. هر سپرده مقدار استیک‌شده (`initial_val`)‏، ارزش کنونی آن (`latest_val`) و تراکنش و ارتفاع بلوکی را که آن را ایجاد کرده است نشان می‌دهد. پاداش‌ها به خود سپرده افزوده می‌شوند: تا بلوک 36,490 هر سپرده‌ی 1,000,000 zatoshi به 1,003,451 رسیده بود.
 
 **پنجره‌ی Edit Stake هر سپرده را ده برابر بزرگ‌تر از مقدار واقعی نشان می‌دهد.** در این اجرا، هر سپرده‌ی 0.01 cTAZ در ردیف خودش 0.100 cTAZ و پس از آغاز پاداش‌ها 0.1003536 cTAZ نمایش داده می‌شد، در حالی که مجموع‌های بالای ردیف‌ها (0.020 cTAZ و بعدها 0.02007 cTAZ) با RPC مطابقت داشتند. به مجموع‌ها و RPC استناد کنید.
 
@@ -335,7 +335,7 @@ Invoke-RestMethod -Uri http://127.0.0.1:8232 -Method Post -ContentType 'applicat
 }
 ```
 
-پس از آغاز نهایی‌سازی، فهرست شامل نهایی‌کننده‌های حاضر در فهرست رسمی است. در بلوک 36,490 این فهرست 12 مورد داشت، از جمله `2941ef23...` متعلق به ZecHub، که با سقف 12 نفره‌ی فهرست رسمی مطابقت دارد. این ابتدای آن پاسخ است که پس از نخستین مورد بریده شده است:
+پس از آغاز نهایی‌سازی، فهرست شامل نهایی‌کننده‌های حاضر در فهرست رسمی است. در بلوک 36,490 این فهرست 12 مورد داشت، از جمله `2941ef23...` متعلق به ZecHub‏، که با سقف 12 نفره‌ی فهرست رسمی مطابقت دارد. این ابتدای آن پاسخ است که پس از نخستین مورد بریده شده است:
 
 ```text
 {
@@ -381,7 +381,7 @@ curl -X POST -H "Content-Type: application/json" -d \
 http://127.0.0.1:8232
 ```
 
-در Linux، طبق یادداشت‌های انتشار، احتمالاً لازم است `xclip` را نصب کنید تا کپی و پیست در برنامه کار کند.
+در Linux‏، طبق یادداشت‌های انتشار، احتمالاً لازم است `xclip` را نصب کنید تا کپی و پیست در برنامه کار کند.
 
 ### یک نام RPC که باید مراقب آن باشید
 
@@ -400,7 +400,7 @@ http://127.0.0.1:8232
 
 متد استیکینگی که نود ثبت می‌کند [`staking_command`](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-rpc/src/methods.rs#L418-L420) است که یک رشته‌ی حاوی درخواست به صورت JSON دریافت می‌کند و نهایی‌کننده در آن با شناسه‌ی `zfinv1` مشخص می‌شود ([کد منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-crosslink/src/lib.rs#L750-L760)). این متد برای این راهنما آزموده نشد.
 
-**پس از نسخه 14 تغییر کرد.** از نسخه 15 به بعد، نود `wallet_staking_action` را ثبت می‌کند و دیگر `staking_command` را ندارد ([منبع نسخه 18](https://github.com/ShieldedLabs/crosslink_monolith/blob/v18/zebra-crosslink/zebra-rpc/src/methods.rs#L620-L622)). این کار یک شیء با دقیقاً یکی از چهار شکل `CreateNewDelegationBond`، `RetargetDelegationBond`، `BeginDelegationUnbonding` یا `WithdrawDelegationBond` می‌گیرد و نهایی‌کننده با یک کلید هگزادسیمال 64 کاراکتری مشخص می‌شود ([یادداشت‌های انتشار نسخه 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15)). از بلوک 189,000، هر اقدام استیکینگ نسخه فعلی سپرده را نیز مشخص می‌کند؛ بنابراین اقدامی که بر پایه سپرده‌ای قدیمی ساخته شده باشد رد می‌شود و کیف‌پول‌ها باید نسخه 18 را اجرا کنند ([یادداشت‌های انتشار نسخه 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)). این مورد هم برای این راهنما امتحان نشد.
+**پس از نسخه 14 تغییر کرد.** از نسخه 15 به بعد، نود `wallet_staking_action` را ثبت می‌کند و دیگر `staking_command` را ندارد ([منبع نسخه 18](https://github.com/ShieldedLabs/crosslink_monolith/blob/v18/zebra-crosslink/zebra-rpc/src/methods.rs#L620-L622)). این کار یک شیء با دقیقاً یکی از چهار شکل `CreateNewDelegationBond`‏، `RetargetDelegationBond`‏، `BeginDelegationUnbonding` یا `WithdrawDelegationBond` می‌گیرد و نهایی‌کننده با یک کلید هگزادسیمال 64 کاراکتری مشخص می‌شود ([یادداشت‌های انتشار نسخه 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15)). از بلوک 189,000‏، هر اقدام استیکینگ نسخه فعلی سپرده را نیز مشخص می‌کند؛ بنابراین اقدامی که بر پایه سپرده‌ای قدیمی ساخته شده باشد رد می‌شود و کیف‌های پول باید نسخه 18 را اجرا کنند ([یادداشت‌های انتشار نسخه 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18)). این مورد هم برای این راهنما امتحان نشد.
 
 ## خروج از استیکینگ و برداشت
 
@@ -412,14 +412,14 @@ http://127.0.0.1:8232
 
 زبانه‌ی [Crosslink در ZecHubابزارها](https://zechub.wiki/tools?tool=crosslink) ابزارها را در یک جا گرد می‌آورد، زیر اطلاعیه‌ای با این متن: «استیکینگ در این شبکه ZEC را جابه‌جا نمی‌کند»:
 
-- میزبانی‌شده، بدون نیاز به نود: [Staker Space](https://crosslink.staker.space/)، یک «داشبورد زنده برای تست‌نت کنونی cTAZ» با ارتفاع، استخراج‌کننده‌ها، نرخ راه‌حل، شمارش معکوس روز استیکینگ و نهایی‌سازی، و [ctaz.cash](https://ctaz.cash/)، با تولید استخراج، فهرست رسمی نهایی‌کننده‌ها، همتایان و ادعاهای نام برای آدرس‌های استیکینگ.
-- روی دستگاه خودتان: `zcash-explorer`، که صفحه‌ی `/live/crosslink` آن فعال‌سازی، تأخیر نهایی‌سازی، فهرست رسمی و موقعیت‌های استیکینگ را نشان می‌دهد، و `crosslink_indexer`، یک ایندکس SQLite از یک نود Crosslink.
+- میزبانی‌شده، بدون نیاز به نود: [Staker Space](https://crosslink.staker.space/)‏، یک «داشبورد زنده برای تست‌نت کنونی cTAZ» با ارتفاع، استخراج‌کننده‌ها، نرخ راه‌حل، شمارش معکوس روز استیکینگ و نهایی‌سازی، و [ctaz.cash](https://ctaz.cash/)‏، با تولید استخراج، فهرست رسمی نهایی‌کننده‌ها، همتایان و ادعاهای نام برای آدرس‌های استیکینگ.
+- روی دستگاه خودتان: `zcash-explorer`‏، که صفحه‌ی `/live/crosslink` آن فعال‌سازی، تأخیر نهایی‌سازی، فهرست رسمی و موقعیت‌های استیکینگ را نشان می‌دهد، و `crosslink_indexer`‏، یک ایندکس SQLite از یک نود Crosslink.
 
 ## اشتباهات رایج
 
 **برنامه‌ریزی بر اساس ساعت به جای ارتفاع بلوک.** روزهای استیکینگ بر حسب بلوک شمرده می‌شوند. به شمارش معکوس یک داشبورد نگاه کنید، نه به تقویم.
 
-**استیکینگ در آخرین دقایق بازه.** این قاعده بر اساس بلوکی بررسی می‌شود که تراکنش شما را در بر می‌گیرد ([کد منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-consensus/src/transaction.rs#L941-L953))، بنابراین استیک شما باید پیش از بسته شدن بازه استخراج شده باشد، نه فقط ارسال شده باشد.
+**استیکینگ در آخرین دقایق بازه.** این قاعده بر اساس بلوکی بررسی می‌شود که تراکنش شما را در بر می‌گیرد ([کد منبع](https://github.com/ShieldedLabs/crosslink_monolith/blob/v14/zebra-crosslink/zebra-consensus/src/transaction.rs#L941-L953))‏، بنابراین استیک شما باید پیش از بسته شدن بازه استخراج شده باشد، نه فقط ارسال شده باشد.
 
 **انتظار اینکه مقدار لازم برای استیک را خودتان استخراج کنید.** یک استخراج‌کننده‌ی CPU چهار رشته‌ای روی یک Intel Core i5-8350U میان 8 و 9 اکتبر هیچ بلوکی پیدا نکرد. نخستین cTAZ خود را از فاست یا از شرکت‌کننده‌ای دیگر بگیرید.
 
@@ -441,12 +441,12 @@ http://127.0.0.1:8232
 
 ## منابع
 
-- [یادداشت‌های انتشار نسخه‌ی 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14)، Shielded Labs، 1 اکتبر 2026
-- [Crosslink: Feature Net‌های تشویقی](https://shieldedlabs.net/crosslink-incentivized-feature-nets/)، Shielded Labs، 2 آوریل 2026
-- [Crosslink: Feature Net تشویقی](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)، انجمن کامیونیتی Zcash
-- [پرسش‌های متداول Crosslink](https://shieldedlabs.net/crosslink-faq/)، Shielded Labs
-- [کتاب Crosslink](https://shieldedlabs.github.io/crosslink_book/)، Shielded Labs
+- [یادداشت‌های انتشار نسخه‌ی 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14)‏، Shielded Labs‏، 1 اکتبر 2026
+- [Crosslink: Feature Net‌های تشویقی](https://shieldedlabs.net/crosslink-incentivized-feature-nets/)‏، Shielded Labs‏، 2 آوریل 2026
+- [Crosslink: Feature Net تشویقی](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)‏، انجمن کامیونیتی Zcash
+- [پرسش‌های متداول Crosslink](https://shieldedlabs.net/crosslink-faq/)‏، Shielded Labs
+- [کتاب Crosslink](https://shieldedlabs.github.io/crosslink_book/)‏، Shielded Labs
 
 ---
 
-*گام‌های این صفحه با Feature Net نسخه‌ی 14 روی Windows 11 (نسخه‌ی 10.0.26200.9550)، از 8 تا 10 اکتبر 2026 اجرا شدند. هر گزاره‌ای که به یادداشت‌های انتشار یا کد منبع استناد می‌کند از همان‌ها برگرفته شده است. هر چیزی که با «اجرا نشد» مشخص شده، آزموده نشده است.*
+*گام‌های این صفحه با Feature Net نسخه‌ی 14 روی Windows 11 (نسخه‌ی 10.0.26200.9550)‏، از 8 تا 10 اکتبر 2026 اجرا شدند. هر گزاره‌ای که به یادداشت‌های انتشار یا کد منبع استناد می‌کند از همان‌ها برگرفته شده است. هر چیزی که با «اجرا نشد» مشخص شده، آزموده نشده است.*

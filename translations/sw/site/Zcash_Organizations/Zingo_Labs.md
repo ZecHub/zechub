@@ -1,41 +1,62 @@
-#  <img src="/content-images/e38b13a9-d410-426a-a1e6-2dde105d56c4-6b8154e5ae.webp" alt="Alt Text" width="50"/> ZingoLabs
+# Zingo Labs
 
-[Tovuti Rasmi](https://zingolabs.org/) - [GitHub](https://github.com/zingolabs) - [X/Twitter](https://x.com/ZingoLabs) - [Instagram](https://www.instagram.com/zingolabesp/)
+**Zingo Labs** ni timu ya programu huria inayounda programu za Zcash za pochi [wallet] na miundombinu. Inatengeneza pochi ya **Zingo** ya simu na kompyuta za mezani, maktaba ya pochi ya **Zingolib**, na **Zaino**, kiweka faharasa [indexer] kinachohudumia pochi na vivinjari vya block kutoka kwenye node ya Zebra.
 
-ZingoLabs ni timu ya wenye maono inayojitolea kuboresha uzoefu wa binadamu. Tunaamini kwamba teknolojia inapaswa kunufaisha ubinadamu na kwamba tunastawi kupitia mwingiliano wa hiari. Tunatambua mifumo inayowezesha hili.
+<OrgLinks items='[{"label": "Website", "href": "https://zingolabs.org/"}, {"label": "GitHub", "href": "https://github.com/zingolabs"}, {"label": "X", "href": "https://x.com/ZingoLabs"}]' />
 
-Zingo Lab Cyan hufanya kazi kama DAO ya Faragha [Shielded DAO]. Tunahifadhi fedha zetu katika hazina [treasury] ambako kila mwanachama ana ufunguo wa kutazama [view key]. Fedha hutolewa kutoka kwenye hazina wanachama wanapopigia kura kwa niaba ya pendekezo.
+## Kwa muhtasari
 
-## Miradi
+| | |
+|---|---|
+| **Bidhaa** | Pochi ya Zingo (simu na kompyuta za mezani), Zingolib, Zaino, zingo-cli |
+| **Miradi mingine** | Kazi ya stack ya Z3, ZeWIF, ZExCavator, Chasqui, zcash-local-net |
+| **Ufadhili** | Zcash Community Grants na ufadhili mwingine kutoka kwenye mfumo ikolojia |
+| **Hushirikiana na** | Zcash Foundation, Shielded Labs, Blockchain Commons, Nym |
 
-### Zingo! Pochi [Wallet] ([GitHub](https://github.com/zingolabs/zingo-mobile))
-Zingo Wallet ni pochi yenye vipengele kamili ya Zcash iliyoundwa kwa urahisi wa matumizi, ingawa inajumuisha vipengele vya kina kwa watumiaji wenye ujuzi zaidi. Inaauni mabwawa ya uwazi [transparent], Sapling na Ironwood, ina kitabu cha anwani kwa malipo [payments] yanayorudiwa, na inapatikana katika lugha mbalimbali. Ilikuwa pochi ya kwanza kuunga mkono Orchard na kutekeleza fomati za NU5.
+## Pochi ya Zingo
 
-Kimoja cha vipengele vikuu vya Zingo! ni uwezo wake wa kutumia sehemu ya ujumbe [Memo] kutoa maarifa muhimu kuhusu miamala [transactions] yako.
+Zingo ni pochi ya Zcash ya Android, iOS na kompyuta za mezani. Imejengwa kwa kutumia Zingolib na ina kitabu cha anwani, jumbe za faragha [shielded] na lugha kadhaa. Pakua kutoka [zingolabs.org](https://zingolabs.org/).
 
-Zingo 3.0 ya vifaa vya mkononi (Oktoba 31, 2026) inasaidia NU7 na inaongeza uwezo wa kubadilisha kati ya minyororo kupitia SwapKit uliojengewa ndani. Programu ya Kompyuta imekuwa na uwezo wa kubadilisha SwapKit tangu toleo la 2.0.26 na uwezo wa kutumia NU7 ya Mainnet tangu toleo la 2.0.27.
+- **Ironwood.** Zingo ilitoa usaidizi wa Ironwood wakati uboreshaji wa mtandao ulipoanza kutumika tarehe 28 Julai 2026. Fedha unazotuma huingia kwenye Ironwood, na chenji hubaki kwenye Orchard. Toleo la iOS lilicheleweshwa wakati wa ukaguzi wa Apple. Zingo ilisema kuwa toleo hilo bado halikujumuisha faragha ya mixnet [privacy] ya Nym.
+- **Zingo 3.0 (31 Oktoba).** Programu ya simu iliongeza usaidizi wa NU7 na kichupo cha Kubadilisha chenye bei zilizokadiriwa, amana, ufuatiliaji wa moja kwa moja na historia, kilichounganishwa na SwapKit Explorer. Pia ilibuni upya skrini kuu.
 
-Zingo! inapatikana kwa vifaa vya mkononi na Kompyuta. Utapata vipakuliwa vyote [hapa](https://zingolabs.org/)
+Ili kuona jinsi inavyolinganishwa na pochi nyingine, tazama orodha ya [pochi](/wallets). Pakua programu kila wakati kutoka kwenye tovuti rasmi au kurasa rasmi za maduka ya programu, na usome maelezo ya toleo kabla ya kulisasisha.
 
-### Zingolib ([GitHub](https://github.com/zingolabs/zingolib))
-API na programu ya majaribio inayotoa utendakazi wa zcash kwa matumizi ya programu. Zingolib hutoa maktaba ya zingo-mobile, pamoja na programu ya cli iliyojumuishwa iitwayo zingo-cli, pochi nyepesi ya mstari wa amri inayowasiliana na kiorodheshi cha mnyororo [chain indexer] kama vile [Zaino](/zcash-tech/zaino).
+## Zingolib na zingo-cli
 
-### Kiorodheshi [Indexer] cha Zaino ([GitHub](https://github.com/zingolabs/zaino))
-Zaino ni kiorodheshi cha Rust cha blockchain ya Zcash, kilichotengenezwa na timu ya Zingo. Ni kiorodheshi katika [stacki ya Z3](/zcash-tech/z3-stack): Huweka faharasa ya data ya mnyororo kutoka kwa kithibitishaji cha [Zebra](/zcash-tech/zebra-full-node) na huhudumia pochi, vivinjari, na wateja wengine. Ni njia mrithi wa lightwalletd.
+**Zingolib** ni maktaba ya Rust iliyo nyuma ya Zingo. Huwezesha programu nyingine kutumia vitendaji vya pochi, na **zingo-cli** ni pochi nyepesi ya mstari wa amri inayowasiliana na kiweka faharasa kama vile Zaino. Tazama [Zingolib na mafunzo ya Zaino](/guides/zingolib-and-zaino-tutorial).
 
-Zaino hutoa vipengele muhimu kwa light clients, kama pochi na programu ambazo hazihitaji historia kamili ya blockchain, pamoja na wateja kamili au pochi. Pia inaauni vivinjari vya block, ikitoa ufikiaji wa blockchain iliyokamilishwa na mnyororo bora [best chain] ambao haujakamilishwa pamoja na mempool inayosimamiwa na kithibitishaji kamili [full validator] cha Zebra.
+## Zaino
 
-`zcashd` ilifikia kusimamishwa kwa Mwisho wa Usaidizi [End-of-Support] tarehe 18 Julai 2026 katika block 3,417,100 na haiungi mkono Ironwood (NU6.3). Zaino husoma kithibitishaji cha Zebra.
+**Zaino** ni kiweka faharasa cha Rust cha blockchain ya Zcash. Husoma data za mnyororo kutoka kwa kithibitishaji cha [Zebra](/zcash-tech/zebra-full-node) na kuzitoa kwa pochi, vivinjari na wateja wengine, ikijumuisha mnyororo uliothibitishwa na mempool. Ni sehemu ya [stack ya Z3](/zcash-tech/z3-stack) na ndiyo njia ya kuchukua nafasi ya lightwalletd, kwa kuwa zcashd ilifikia mwisho wa kipindi cha usaidizi tarehe 18 Julai 2026. Tazama [Zaino](/zcash-tech/zaino).
 
-###  ZLN (zcash-local-net) ([GitHub](https://github.com/zingolabs/infrastructure/tree/dev/zcash_local_net))
+Zaino imefadhiliwa kupitia Zcash Community Grants. Ruzuku ya mwaka mmoja ya matengenezo iliyopendekezwa Mei 2026 iliahirishwa Juni 2026 hadi Zaino iwe tayari kutumika katika mazingira halisi. Angalia maelezo ya matoleo ya mradi ili kujua hali yake ya sasa.
 
-Seti ya vifaa vinavyoanzisha na kusimamia michakato ya Zcash. Hii hutumiwa kwa majaribio ya ujumuishaji katika maendeleo ya:
-- light clients
-- viorodheshi
-- vithibitishaji
+## Miradi mingine
 
-Lengo lake ni kutoa mazingira ya majaribio yanayoweza kubadilishwa kwa urahisi na thabiti kwa node za msingi (vithibitishaji) kama Zebra, viorodheshi kama Zaino, na pochi za light client kama zingo-cli.
+| Mradi | Maelezo |
+|---|---|
+| Z3 | Juhudi za kuchukua nafasi ya zcashd kwa kutumia Zebra, Zaino na Zallet. Timu ya Zingo inasema hutumia muda wake mwingi wa uundaji wa Rust katika mradi huu |
+| ZeWIF | Muundo wa kubadilishana taarifa za pochi, uliotengenezwa kwa kushirikiana na Blockchain Commons |
+| ZExCavator | Mradi wa kurejesha faili za zamani za pochi, ulioanzishwa na James Katz pamoja na jumuiya ya Zcash Brasil. Kazi bado inaendelea. Kwa maelezo ya urejeshaji, tazama [Kurejesha fedha](/using-zcash/recovering-funds) |
+| Chasqui | Mradi unaokusanya na kuboresha takwimu za Zcash |
+| zcash-local-net | Vifaa vya kuanzisha na kudhibiti node za Zcash, viweka faharasa na light client kwa ajili ya majaribio ya ujumuishaji |
 
-Stacki chaguomsingi inayozinduliwa ni Zebrad, zainod, na zcash-devtool. Michakato ya urithi ya `zcashd` na lightwalletd iko nyuma ya kipengele cha `legacy-stack` kisichoauniwa na imepangwa kuondolewa.
+## Hackfest ya Roma
 
-Mbali na kutoa vifaa vya kuanzisha, kuhifadhi kwenye kashe, na kupakia data ya mnyororo wa Zcash (kwa mainnet, testnet, na regtest), zcash-local-net hutumiwa kutoka kwenye mkusanyiko wa majaribio wa Zaino kutathmini huduma za Lightwallet RPC zinazopangishwa katika Zaino (tazama [Zainonyaraka za majaribio](https://github.com/zingolabs/zaino/blob/dev/docs/testing.md)).
+Tuzo ya Zcash Community Grants iliyoidhinishwa Februari 2026 ilifadhili hackfest ya Zingo Labs ya wiki 2 huko Roma mwezi Mei. Kulingana na chapisho la ufuatiliaji, washiriki waliunganisha mixnet ya Nym kwenye Zingolib, ili pochi zinazotumia Zingolib ziweze kutuma miamala [transaction] kwenye mtandao kupitia Nym, na walihudhuria Zcash Dev Summit, ZKProof na Eurocrypt.
+
+## Kurasa zinazohusiana
+
+- [Zaino](/zcash-tech/zaino): maelezo ya kina kuhusu kiweka faharasa
+- [Stack ya Z3](/zcash-tech/z3-stack): Zebra, Zaino na Zallet
+- [Zcash Foundation](/zcash-organizations/zcash-foundation): hudumisha Zebra na hushirikiana na Zingo Labs kuhusu Zaino
+- [Zcash Community Grants](/zcash-organizations/zcash-community-grants): hufadhili miradi ya Zingo Labs
+- [Kurejesha fedha](/using-zcash/recovering-funds): vifaa vya pochi za zamani
+
+## Vyanzo
+
+- [Ironwood katika Zingo](https://forum.zcashcommunity.com/t/ironwood-in-zingo/56833), Jukwaa la Jumuiya la Zcash, 28 Julai 2026
+- Toleo la [Zingo 3.0.0](https://github.com/zingolabs/zingo-mobile/releases/tag/zingo-3.0.0-324), GitHub
+- [Zingo Labs: Zcash na yeyote kwa ajili ya kila mtu](https://forum.zcashcommunity.com/t/zingo-labs-zcash-by-anyone-for-everyone/50698), Jukwaa la Jumuiya la Zcash
+- [Zingo Labs Hackfest, Pendekezo la Ruzuku](https://forum.zcashcommunity.com/t/zingo-labs-hackfest-grant-proposal/54602) na [Zaino Unchained](https://forum.zcashcommunity.com/t/zaino-unchained/55849), Jukwaa la Jumuiya la Zcash

@@ -9,7 +9,7 @@
 > **Ame siwo wòŋlɔ na:** Ame yeye siwo xlẽ Agbalẽ 0 va se 5. Afisiae nu katã doa ƒo.
 > **Nu si nàva kplɔ ayi:** Nunya ƒe nɔnɔme blibo, si le ete ŋu le ɣaɣla Zcash gaɖoɖo ŋu, eye ƒometɔƒo la me ƒe nuxexlẽwo katã le woƒe teƒe nyuitɔ me, eye Agbalẽ 0 me ƒe ɣletiviwo katã woƒo.
 
-Míedze egɔme le [Agbalẽ 0](article-0-shielded-transaction.md) me kple kpɔɖeŋu dze siwo me mɔme le, eye míeƒo nu tso agbalẽwo siwo wòtu ƒo ɖe kplɔŋlɔ dzikpɔa dzi. Emegbe míetsɔ agbalẽ atɔ̃ tu akpaawo: field siwo wòɖe kpɔ, elliptic curves, adzɔgbeɖeɖe [commitments], Merkle tiwo, kple zero-knowledge ɖaseɖigbalɛwo [proofs]. Fifia míatsɔ wo ado ƒo eye míakpɔ ale si fexexe ɣaɣla aɖe wɔe tso gɔmedzedze va se nuwuwu.
+Míedze egɔme le [Agbalẽ 0](../article-0/article-0-shielded-transaction) me kple nane si wòle nu si me ame aɖe wɔ nu si wòle be yewɔ o [paradox] kple nya tso envelops siwo wòtsɔ se ƒo ɖe ƒu kplɔŋlɔ si le amewo ƒe nukpɔkpɔ me. Emegbe míetsɔ agbalẽ atɔ̃ tu akpaawo: finite fields, elliptic curves, adzɔgbeɖeɖe [commitments], Merkle tiwo, kple zero-knowledge ɖaseɖigbalɛwo. Fifia míatsɔ wo ado ƒo eye míakpɔ ale si fexexe ɣaɣla aɖe wɔe tso gɔmedzedze va se nuwuwu.
 
 ---
 

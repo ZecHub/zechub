@@ -1,123 +1,117 @@
-# Nukaɣaɣla ƒe nyatakakawo didi
+# Nyatakaka ɣaɣla me xɔxɔ [Private information retrieval]
 
-## Nyatakakakpa
+## TL;DR
 
-- Ŋutɔ̃nu ƒe ŋuɖoɖo si le ɣaɣla me, alo PIR, na dɔwɔnu aɖe ate ŋu aƒo nu ɖeka le server ƒe database me, eye server la maganya nu si wobia la o
-- Zcash hiã esia elabena gakotoku si le ɣaɣla me mate ŋu abia server be gaɖoɖowo kae nye eƒe tɔwo, ne mele be yeƒe ɣaɣlaɖeɖe nakpɔ o
-- Egbe la, gakotokuwo tsɔa data bubu geɖe wu esi wokpɔa, eye wotsɔe doa ŋku edzi, esiae nye gɔmeɖeɖe vevi aɖe si ta syncing le kɔkɔe
-- PIR ana gakotoku aƒo eya ŋutɔ ƒe data ko le ɣaɣla me, eye wòasi nu si wòwɔna be nuwo le kɔkɔe, ne ɣaɣlaɖeɖe le dedie
-- Esiae nye nyadzɔdzɔ ƒe dɔwɔwɔ si le dɔ dzi na Zcash, eye wòli ŋutɔ le tɔtrɔ me, eye wowɔe be ne gakotoku nyateƒewo ate ŋu azãe
-- Nɔnɔme ƒe ɖoɖo si le agbe me le afi sia: [ZecBlock Private](https://private.zecblock.com) nye Zcash ƒe gaɖoɖowo ƒuƒoƒe ƒe explorer si woɖo ɖe PIR ŋu, eye wònye etɔ̃ gbãtɔ (gaɖoɖowo, gaɖoɖowo ƒuƒoƒewo kple gaɖoƒe ƒe dzesiwo)
+- Nyatakaka si wòdi le ɣaɣla me (private information retrieval), alo PIR, na mɔ̃ aɖe ŋu be wòaxɔ nuɖeka tso server ƒe nyatakaka dzraɖoƒe, evɔ server la masrɔ̃ nu kae wobia
+- Zcash hiã esia, elabena gakotoku si le ɣaɣla me mate ŋu abia server la gaɖoɖowo kae nye tɔe, ne menye be ye ɖe eɖokui fia o
+- Egbe la, gakotokuwo ɖoa nyatakaka geɖe ɖe anyi, eye wòtoa nyatakaka siawo katã me kpɔa wo, wu esi wòhiã; esia nye ɖoɖo vevi aɖe si ta nyatakaka didi ƒe ɣeyiɣi didi
+- PIR ana be gakotoku axɔ eya ŋutɔ ƒe nyatakaka ko le ɣaɣla me, eye wòatsɔ nu si le mɔ me la ɖa, evɔ ɣaɣla la anɔ teƒe
+- Esiwo le wuwu xexlẽme la nye dɔwɔwɔ ƒe nyatakaka didi si le edzi na Zcash; le susu me la, enye dɔwɔnu sesẽ, eye wole nu wɔm be woakpɔe dɔwɔwɔ me le gakotoku ŋutɔwo me
+- Fiaɖeŋu si wòate ŋu akpɔ fifia la li xoxo: [ZecBlock Private](https://private.zecblock.com) nye gaɖoɖowo ƒuƒoƒe kpɔɖeŋu blibo gbãtɔ si woɖo ɖe PIR dzi Zcash (gaɖoɖowo, gaɖoɖowo ƒuƒoƒewo, kple gaɖoƒe ƒe dzesiwo)
 
-## Ame kae wòle esia na
+## Nu si ta PIR kple Zcash ƒe xaxa
 
-- Ame sia ame si bia eɖokui be aleke gakotoku si ɣaɣla la kpɔ eƒe ga siwo nye tɔe, ne wòle nya la ɖe siawo ŋu
-- Ame yeyewo siwo le PIR ŋu kpɔm ɖe Zcash nu ƒe dziyiyi ƒe dɔwɔwɔwo gbɔ
-- Nusrɔ̃lawo siwo di be yewoadze gɔmeŋlɔ la gbã, eye le cryptography si le egbɔ la megbe
-- Ame sia ame si lɔ̃ be yeakpɔ explorer si le PIR dzi wɔwɔ
+Zcash ɣaɣlaa ame si ta gaɖoɖo aɖe wòle. Ɣaɣla sia hea biabia sesẽ aɖe vɛ: Ne network la mate ŋu akpɔ gaɖoɖo kawo nye wò tɔ o la, aleke wò ŋutɔ wò gakotoku ate ŋu akpɔ wo?
 
-## Nya siwo PIR ɖea nu le ŋu na Zcash
+Egbe la, ŋuɖoɖo la mele ɖe mɔ aɖe nu o. Gakotoku mate ŋu abia server la be gaɖoɖo kawo nye nye tɔ, elabena biabia sia ɖe nya si Zcash le didim ɣaɣla la fiana. Eya ta, gakotoku la xɔa nyatakaka geɖe eye wòdzro nu sia nu le eƒe ŋutɔ ŋkume, be yeakpɔ nu siwo nye eƒe tɔ. Esi wòwɔa dɔa, eye wòɖoa ɣaɣla ɖe asi, gake wòle ŋusẽ eye wòhea dɔ sesẽ vɛ. Dzroɖoɖo sia nye ta gã aɖe si ta gakotoku ƒe sync wɔwɔ ate ŋu anɔ abe esi wòle ŋusẽ ene.
 
-Zcash ɣaɣla amesi transaction la le na. Ɣaɣla sia wɔa nya vevie: ne network la mate ŋu kpɔ gaɖoɖo siwo nye tɔwò o la, aleke wò ŋutɔ ƒe gakotoku kpɔ wo?
+Nu si wòanye dede ŋutɔe nye mɔ si ana gakotoku aɖe abia server la ɖe eya ŋutɔ tɔ nyatakaka ko, eye wòaxɔe, ne server la nya nu si wobia la gbeɖe o. Esia ko nye nu si nyatakaka ɣaɣla me xɔxɔ wɔna.
 
-Egbe la, ŋuɖoɖo la bɔbɔe. Gakotoku mate ŋu abia server be gaɖoɖo siwo nye nye tɔe la, elabena biabia sia aɖe nyatakaka si Zcash le edzi wɔm be wòɣaɣla la. Esi wòle esia ta la, gakotoku la ɖea nyatakaka geɖe, eye wòle eƒoƒo nu ɖe sia ɖeka le eŋu be yeakpɔ esiwo nye tɔe. Wòwɔa dɔ, eye wòɣaɣla nyatakaka, gake wòɖea wò ŋkeke. Nyatakaka siawo dzroƒoƒo nye dɔ gã siwo ta gakotoku ƒe sync dzea ŋgɔ bɔbɔe o.
+## Nu ka nye PIR
 
-Nu si dze ŋgɔ be wòanɔe nye mɔ si wòana gakotoku be wòabia server eya ŋutɔ ƒe nyatakaka ko, eye wòaxɔ wo, ne server la meganya biabia la ƒe nu o. Esia tututu nye nu si nukaɣaɣla ƒe nyatakakawo didi wɔna.
+Nyatakaka ɣaɣla me xɔxɔ nye cryptography ƒe mɔ aɖe si na client ate ŋu axlẽ nyatakaka ɖeka le server ƒe nyatakaka dzraɖoƒe me, ne wòɖe nyatakaka si wòxlẽ la fia server la o.
 
-## PIR nye nu ka
+Bu library aɖe kpɔ, afi si wòate ŋu axɔ agbalẽ si wòdi la, gake agbalẽdzralala la manya agbalẽ si wòna wò la o. Wòaxɔ nu si wòdi, eye wòƒe didi anɔ ɣaɣla me. PIR nye adwenɔnɔ sia ƒe dɔdzikpɔkpɔ, eye wòzãna ɖe nyatakaka dzraɖoƒe siaa ŋu.
 
-Nukaɣaɣla ƒe nyatakakawo didi nye cryptography ƒe mɔ si na client be wòaxle database ƒe nyatakaka ɖeka, ne wòɖe server la fia nyatakaka si wòxle la o.
+Wole nyatakaka sia ƒe nya ŋu dzodzro le cryptography me ɣeyiɣi didi aɖe. Chor, Goldreich, Kushilevitz kple Sudane gbãtɔe de eŋu nya le 1995 me, eye wogblɔ server geɖe ƒe mɔ la. Emegbe, Kushilevitz kple Ostrovsky wɔ server ɖeka ƒe mɔ gbãtɔ le 1997 me. Menye nu si Zcash wòwɔ o; nyati si wode ɖo xoxo aɖe nye, eye esiwo Zcash le zãm fifia na xaxa si wòle ŋusẽ eye wòɖea asi le eŋu ŋutɔ.
 
-Bu library aɖe si me wòaxɔ agbalẽ si wòdi la ŋutɔ, gake agbalẽŋlɔla la manye agbalẽ si wòna la ŋu o. Wòaxɔ wò nu, eye wòdi la anɔ ɣaɣla me. PIR nye nya sia ƒe mathematics ƒe nɔnɔme, si wòtsɔna ɖe database sia database ŋu.
+## Aleke PIR wɔna, le xexlẽ gbãtɔ me
 
-Wole cryptography me numekuku wɔm tso nya sia ŋu ƒe dzesi geɖe. Chor, Goldreich, Kushilevitz, kple Sudan ɖe nya sia fia gbã le 1995 me, eye woɖe server geɖe ƒe mɔ gɔme, eye Kushilevitz kple Ostrovsky wɔ server ɖeka ƒe mɔ gbãtɔ le 1997 me. Menye nu si Zcash wɔ o, ke nye ɣeyiɣi tsitsi ƒe numekuku ƒe dzesi si Zcash le fifia tsɔna ɖe nya vevi si le ŋu dzidzɔm la ŋu.
+Mɔ gã eve li siwo woate ŋu azã atsɔ awɔ PIR, eye vovototo si le wo dome la le vevie.
 
-## Aleke PIR zãa dɔ le gɔmeɖeɖe gbãtɔ me
+Mɔ gbãtɔ la zãa server geɖe. Client la dɔa biabia la ƒe akpa aɖe ɖe server geɖe dometɔ ɖe sia ɖe, eye wòzua wo ŋuɖoɖowo ɖe eƒe ŋutɔ ŋkume. Server ɖeka pɛ mate ŋu akpɔ nu geɖe si ana wòanya nu si wobia la o. Mɔ sia wɔa dɔ vevie, gake wòbu ɖe serverawo ŋu be womawɔ dɔ ɖeka le ɖokuiwo dome o, eye esia sesẽ be woaɖo ɖe eme le xexeme ŋutɔ.
 
-Mɔ gã eve le siwo wòate ŋu atsɔ awɔ PIR, eye woƒe vovototoa le vevie.
+Mɔ evelia zãa server ɖeka kple cryptography si wosusu ɖe eŋu, eye menye ame geɖe ƒe dɔwɔwɔ o. Le afi sia la, client la zãa dɔwɔnu tɔxɛ si woyɔna be homomorphic encryption, eye mɔ siae wòɖea vi na dɔwɔwɔ ŋutɔ, elabena mehiã server geɖe siwo womawɔ dɔ ɖeka le ɖokuiwo dome o.
 
-Gbãtɔ zãa server geɖe. Client la ɖoa query ƒe akpa ɖeka na server sia server, eye wòtsɔ woƒe ŋuɖoɖowo ƒoƒu le eya ŋutɔ ƒe device me. Server ɖeka pɛ mate ŋu akpɔ nu si wòhiã be wòanya biabia la o. Mɔ sia wòwɔa dɔ bɔbɔe, gake eɖoa ŋu be serverwo magblẽ nu ɖe wo nɔewo ŋu o, si le sesẽ be woaɖo kpe edzi le xexeame.
+## Aleke wòwɔna: homomorphic encryption
 
-Evelia zãa server ɖeka kple cryptography ƒe nyakpɔkpɔ, eye metea nu ɖe ame geɖe ŋu o. Le esia me la, client la ɖoa ŋu ɖe dɔwɔnu tɔxɛ si woyɔna be homomorphic encryption, eye mɔ siae wòle vevie wu na dɔwɔwɔ nyateƒe, elabena mehiã server geɖe siwo magblẽ nu ɖe wo nɔewo ŋu o.
+Homomorphic encryption nye encryption ƒe akpa aɖe si na server ate ŋu awɔ dɔ ɖe nyatakaka ŋu, ne wòanɔ encryption me. Server la tsɔa ŋuɖoɖo si le encryption me eye wòle nyateƒe ŋu, ne menya nu siwo le eme la o.
 
-## Aleke wòwɔa dɔ: homomorphic encryption
+Afɔku si le server ɖeka ƒe PIR si wotu le mɔ sia nu lae nye esi: Client la di nu etɔ̃lia le nuwo ƒe ƒoƒo me. Wòwɔa biabia aɖe si le encryption me, si gɔme nye “ẽ” na teƒe etɔ̃lia, eye “ao” le teƒe bubu siawo katã. Le server la gbɔ la, biabia sia nye dzodzomenu si me gɔmesese mele o; mate ŋu akpɔ teƒe si “ẽ” le o.
 
-Homomorphic encryption nye encryption ƒe nɔnɔme si na server be wòatsɔ dɔ awɔ nyatakaka ŋu, eye nyatakaka la anɔ encryption me. Server la wɔa ŋuɖoɖo si le encryption me, si nye ŋuɖoɖo nyateƒe, ne wòkpɔ nu siwo le eme la o.
+Emegbe server la zua eƒe nyatakaka dzraɖoƒe kple biabia si le encryption me, to homomorphic encryption ƒe nɔnɔme tɔxɛwo ŋu. Wòtsɔa nu siwo le dzraɖoƒe me ɖe “ẽ” alo “ao” si le encryption me la ŋu, eye wòtsɔa nu siwo wòxɔ la ƒo ƒu. Nu si wòdoa ɖa nye package ɖeka si le encryption me, si me nu si client la di la ko le, eye naneke meɖea teƒe si wòtsɔe la fia o. Client la ɖea package sia ƒe encryption ɖa eye wòxlẽ eƒe nu. Server la ɖo biabia la ŋu, ne menya biabia la hã o.
 
-Fiaɖoɖo si le server ɖeka ƒe PIR si wòwɔ le mɔ sia dzi la le alea. Client la di item namba etɔ̃ le lisi me. Wòwɔa query si, le eme la, nye encrypted "ee" na teƒe etɔ̃, kple encrypted "ao" na teƒe bubu ɖesiaɖe. Le server la ŋkume la, query sia nye dzodzro si me nyateƒe mele o; mate ŋu akpɔ teƒe si "ee" le o.
+Mɔ si sesẽ wu, si woyɔna be symmetric PIR, tsɔa kpeɖeŋu evelia kpe ɖe eŋu: Client la xɔa nu si wòbia la ko, eye menya nu bubu aɖeke le dzraɖoƒe la me o. Esia ɖoa dzraɖoƒe la kple client la siaa ɖe asi.
 
-Esi megbe la, server la tsɔ database kple query si le encryption me la ƒoa ƒu zã homomorphic encryption ƒe nɔnɔme tɔxɛwo, eye wòwɔ item siwo wòɖo ɖe eme la ɖekaɖeka kple encrypted "ee" alo "ao" si sɔ la, eye wòtsɔ ŋuɖoɖowo ƒoƒu. Nu si wòtsɔna ɖo le eme nye encrypted package ɖeka si me item si client la di la pɛ le, eye nu aɖeke meɖea fia item si wònye la o. Client la ɖea package sia ƒe encryption, eye wòxlẽ eƒe item. Server la ɖo biabia la ŋu, ne wònya biabia la o.
+## Nu siwo míate ŋu akpɔ ɖe eŋu kɔtɛe na ame siwo le mɔ̃ ŋu
 
-Nɔnɔme si sesẽ wu la, si woyɔna be symmetric PIR, tsɔ kpeɖeŋu evea ɖe eme: Client la xɔa item si wòbia la ko, eye menya nu aɖeke tso database ƒe nyatakaka bubuwo ŋu o. Esia ɣaɣla database la hã, eye wòɣaɣla client la hã.
+Server ɖeka ƒe mɔ siwo wozãna fifia la, wotu wo ɖe lattice cryptography ŋu, eye wozãa learning with errors assumption tsɔa wɔa wo vevie. Client la ƒe biabia nye ciphertexts ƒe vector, si nye nu ɖeka si le target index la ƒe encryption, eye sifawo le teƒe bubuwo katã. Encryption la wɔa dɔ kple adition, eya ta server la ate ŋu atsɔ ciphertexts ƒo ƒu eye wòatsɔ plaintext nyatakaka dzraɖoƒe ƒe nuwo ŋu, ne wòɖe encryption la ɖa o.
 
-## Nya dɔdzɔwo la, na nusrɔ̃lawo siwo le mɔ̃ nyanyawo ŋu
+Server la bu nyatakaka dzraɖoƒe la abe matrix ene, wòtsɔa selection vector si le encryption me la zãa, eye wòtrɔa ciphertext ɖeka si wòɖe la gɔme be wòanye row si wobia la. Esi biabia la dze abe noise si tsoa random me ene la, server la menya index la ŋu naneke o.
 
-Nɔnɔme yeyewo si zãa server ɖeka la ɖo ɖe lattice cryptography dzi, eye zi geɖe la yewotsɔa learning with errors assumption. Client la ƒe query nye ciphertexts ƒe vector, si nye encryption si wòɖoa ɖeka ɖe target index la, eye wòɖoa zero le teƒe bubuwo katã, eye encryption la zãa additive homomorphism, ale server la ate ŋu atsɔ ciphertexts ƒoƒu, eye wòatsɔ wo akplɔ database ƒe plaintext items, ne wòɖe encryption me o.
+Nu si wòle sesẽ ŋutɔ enye gaƒoƒo. Le nu si me asixɔxɔ mele o me la, server la ele be wòakpɔ entry sia entry le dzraɖoƒe la me na biabia ɖe sia ɖe, si dea ga geɖe le dɔwɔwɔ me. Ciphertexts la hã lolo, si dea ga geɖe le data dɔdɔ me. Dzroɖoɖo yeye le nu siawo ŋu to preprocessing ŋu. Mɔ siwo abe SimplePIR kple FrodoPIR ene na server la ate ŋu aɖo dzraɖoƒe la ɖo ɖi le ŋgɔ, eye wòana client sia client kplɔɖeŋu sue aɖe; esia ɖea dɔ geɖe ɖe offline ŋkeke me, ale be biabia siwo wole ɖoɖom le ŋutinya me nava bɔbɔ. Viŋutɔ bubu aɖe nye be woɖoa ɖase be lattice-based mɔwo hã tsia tsitre ɖe quantum attack ŋu, si le ɖoɖo ɖeka kple Zcash ƒe didi si wòle ŋutɔ be yeatsɔ ɣaɣla ɖo ɖe post-quantum me.
 
-Server la bu database la be matrix, wòtsɔa encrypted selection vector la zãa, eye wòɖoa ciphertext ɖeka si wòɖea eƒe encryption la le row si wòdi la me. Esi query la to vovototo aɖeke me ko abe dzodzro si tso random me ene la ta, server la xɔa nyatakaka aɖeke tso index la ŋu o.
+## PIR le Zcash me
 
-Nya vevi si le eŋu la nye asiƒe ƒe kuxi. Le mɔ si me ŋuɖoɖo kple lɔlɔ̃ me mele o la, server la ate ŋu atsɔ database ƒe nu sia nu awɔ dɔ le eŋu na query ɖesiaɖe, si le dɔwɔwɔ me vevie, eye ciphertexts la lolo, si le data ƒe ɖoɖo me vevie. Numekuku yeyewo le esia ŋu wɔm dɔ kple preprocessing; mɔnu siwo le abe SimplePIR kple FrodoPIR ene na server la be wòatsɔ database la adzra ɖo xoxo, eye wòana client ɖesiaɖe hint sue aɖe, si tsɔa dɔ geɖe ɖo offline phase me, ale be live queries la na wòwɔ dɔ bɔbɔe. Kpekpeɖeŋu si le vi vevie me nye be woɖoa nɔnɔme siwo zãa lattice hã abe siwo ate ŋu atsɔ akpɔ quantum attackwo ŋu ene, si sɔ kple Zcash ƒe mɔ si wòle dzi wɔm kple post-quantum ɣaɣla.
+PIR nye dɔ si wole wɔm be Zcash nanɔ ɣaɣla me, eye wòawɔ dɔ kaba le dɔ dziyiyi me.
 
-## PIR le Zcash
+Gakotoku dzroɖoɖo si wòle ŋusẽ, si míegblɔ tsoe le etsɔme la, nye nu si woɖoa ta. Dɔ si wole wɔm le Valar Group me la le ɣaɣla me nyatakaka xɔxɔ ƒe mɔwo gbugbɔ, ale be gakotoku aɖe ate ŋu axɔ eya ŋutɔ tɔ nyatakaka le server aɖe gbɔ, ne server la menya entry siwo wobia la o. Dɔwɔwɔ ɖeka si woate ŋu awɔe nye gaɣaɣla ɖeɖe dzesi siwo le ɣaɣla me dzro. Gaɣaɣla ɖeɖe dzesi nye dzesi ɖeka si wodo ɖa ne didienu wòɖe asi le, eye wòdze ɖe asi be womagatsɔ ga siawo azã ake eve o. Gakotoku aɖe hiã be wòadzro nenye be gaɣaɣla ɖeɖe dzesi aɖe si wòkpɔ la ɖe dzesi siawo dome xoxo, si gɔme nye be didienu la tsɔ ga la xoxo alo mewɔe o. Egbe la, ne woate ŋu awɔ esia to server aɖe dzi la, wòate ŋu aɖe didienu si wobia tsoe la fia. Nyatakaka ɣaɣla me xɔxɔ na gakotoku la ate ŋu abia biabia sia ne wòɖe gaɣaɣla ɖeɖe dzesi si wòle didim la fia o. Nu si gbãtɔ woɖe fia ɖe amewo ŋkume nye [pir-client](https://docs.rs/crate/pir-client/0.1.0) Rust crate (version 0.1.0). Wòxɔa gaɣaɣla ɖeɖe dzesi siwo mele nu siwo xɔme me o la ƒe ɖaseɖigbalɛwo to YPIR ƒe query si ƒe dzidzime eve ŋu, ale be gakotoku siwo kplɔ ɣaɣla me ʋotidɔwɔwɔ la dometɔwo mehiã be woaxɔ gaɣaɣla ɖeɖe dzesi ƒe ƒoƒo blibo la o. Eƒe README ɖo ŋku ɖe Valar Group's vote-nullifier-pir project ŋu. Esia kpe ɖe dziyiyi bubu dɔwɔwɔwo ŋu, siwo dome Project Tachyon kple ɣaɣla dzesi ŋɔŋlɔ software yeyewo le, siwo woɖo ta be woaɖe mɔ siwo le gakotoku ɣaɣlaɣe siwo le egbe la ŋu la ɖa.
 
-PIR nye dɔwɔwɔ si le mɔ si wòle dzɔm be wòana Zcash anɔ ɣaɣla me, eye wòawɔ dɔ bɔbɔe le dzi ƒe dziyiyi me.
+Ehia be míagblɔ nyateƒe tso teƒe si dɔa le fifia la ŋu. Esia nye dzroɖoɖo kple mɔ̃ ƒe wɔwɔ si le edzi yim, menye dɔ si woɖo nu vɔ eye woɖe eŋu ɖe amewo si o. Adwenɔnɔ la dze ɖo xoxo, eye mɔ si wòle yim la dze kɔ, gake nu si wòle sesẽ ŋutɔ fifia enye be woawɔ PIR ŋusẽ be wòawɔ dɔ nyuie na gakotoku siwo wozãna gbe sia gbe le dɔwɔnu gɔmeɖeɖe dzi.
 
-Gakotoku ƒe nyatakaka dzroƒoƒo ƒe kuxi si wogblɔ xoxo lae nye nu si wole ŋu wɔm. Dɔ si wole wɔm le Valar Group me le nukaɣaɣla ƒe nyatakakawo didi ƒe mɔnuwo wɔm, ale be gakotoku ate ŋu axɔ eƒe nyatakaka le server aɖe si gbɔ, ne server la menya entries si wobia la o. Dɔwɔwɔ ɖeka si wòate ŋu awɔ nye gaɣaɣla ɖeɖe dzesiwo kpɔkpɔ le ɣaɣla me. Gaɣaɣla ɖeɖe dzesi nye dzesi ɖeka si woyɔna le ɖoɖo me ne didienu aɖe sã, si ɖea nu si wòate ŋu asã nudzɔdzɔ siawo ŋu eve o. Gakotoku la hiã be wòakpɔ ne gaɣaɣla ɖeɖe dzesi aɖe ɖo ha, si gɔme nye be didienu la le sã me hafi, eye egbe wòawɔ esia le server me la, wòate ŋu aɖe fia didienu si wobia la. Nukaɣaɣla ƒe nyatakakawo didi na gakotoku be wòabia biabia sia ne wòɖe gaɣaɣla ɖeɖe dzesi si wòle ŋu kpɔm la fia o. Esia nye dɔwɔwɔ si le nu ƒe dziyiyi ƒe dɔ bubuwo gbɔ, Project Tachyon kple ɣaɣla dzesi ŋɔŋlɔ ƒe software yeyeawo hã le eme, siwo le didi me be woaɖe dɔwɔwɔ ƒe lɔlɔ̃ siwo le gakotoku siwo ɣaɣla la ƒe ŋgɔe la ɖa.
+## Mɔfiafia si le dɔwɔwɔ me: ZecBlock Private
 
-Ele vevie be woagblɔ nu nyateƒe tso dɔwɔwɔ ƒe nɔnɔme ŋu. Esia nye numekuku kple engineering si le edzi, menye feature si wowɔ eye wòle zã ge o. Nya la ƒe gɔmeŋlɔ si nyo la le tsitsi, eye mɔ si dzi wole yiyi la kpe ɖe asi, gake PIR ƒe dɔwɔwɔ bɔbɔe ale be wòaxɔ mɔ na gakotoku siwo zãa dɔwɔwɔ nyateƒe le device siwo sɔ kple dziɖuɖu me lae nye nya sesẽ si wole edzi wɔm fifia.
+Le November 2026 me la, ZecBlock ɖe **ZecBlock Private** (private.zecblock.com) ɖe amewo ŋkume, eye wònye eƒe explorer ƒe version aɖe si zãa nyatakaka ɣaɣla me xɔxɔ na gaɖoɖo, gaɖoɖowo ƒuƒoƒe kple gaɖoƒe ƒe dzesi biaɖeɖe.
 
-## Dɔwɔwɔ nyateƒe: ZecBlock Private
+Esia nye ŋgɔgbe Zcash ɖoɖonu ƒe gaɖoƒe ƒe dzesi explorer si woɖo ɖe PIR dzi (si de gaɖoɖo, gaɖoɖowo ƒuƒoƒe kple gaɖoƒe ƒe dzesi me). PIR explorer ƒe mɔfiafia siwo va do ŋgɔ la, wole biabia siwo kɔte ŋu ko me, abe gaɖoƒe ƒe dzesi ƒe ga ƒe xexlẽ ene.
 
-Le 2026 ƒe November me, ZecBlock ɖe **ZecBlock Private** (private.zecblock.com) ɖe dzesi, si nye eƒe explorer ƒe nɔnɔme aɖe si zãa nukaɣaɣla ƒe nyatakakawo didi na gaɖoɖo, gaɖoɖowo ƒuƒoƒewo, kple gaɖoƒe ƒe dzesiwo didi.
+### Aleke ɣaɣla me biaɖeɖe wɔna
 
-Esia nye ŋgɔgbe blɔk si me katã Zcash ƒe blɔk ƒe nyatakakadzraɖoƒe (si kpɔa gaɖoɖowo, gaɖoɖowo ƒuƒoƒewo kple gaɖoƒe ƒe dzesiwo) si wotu ɖe PIR dzi. PIR nyatakakadzraɖoƒe ƒe demo siwo do ŋgɔ la, woɖe asi le biabia suewo ko gbɔ, abe gaɖoƒe ƒe dzesiwo ƒe gaƒomewo ene.
+- Wole biabia (transaction ID, block ƒe ɣeyiɣi/ hash, alo gaɖoƒe ƒe dzesi) la ɣaɣlaa blibo le browser la me, hafi wòade server la gbɔ.
+- Server la wɔa dɔ ɖe nyatakaka si wodo ɖa la katã ŋu, ne menya record si wobia la o.
+- Server la trɔa ŋuɖoɖo ɖeka si le encryption me, si browser la ɖeka pɛ ate ŋu aɖe eƒe encryption ɖa.
+- Nu si woɖia si li la, wòle abe nu si me li o la ŋu le mɔ si womate ŋu adze eme o (biabia ƒe lolome kple nɔnɔme le ɖeka).
 
-### Aleke gaɖoƒe ƒe dzesiwo kpɔkpɔ le ɣaɣla me
+Search ɖe sia ɖe megbe la, website la ɖea nyatakaka ƒe kpukpui si ɖe nu si woɖo la ɖe afɔe me fiana, eye esia na ɣaɣla ƒe nɔnɔme la bɔbɔe be woakpɔe.
 
-- Wole query la (gaɖoɖo ID, gaɖoɖowo ƒuƒoƒe ƒe dzi/ hash, alo gaɖoƒe ƒe dzesi) ɣaɣla blibo le browser la me hafi wòɖo ɖe mɔ dzi.
-- Server la wɔa dɔ le dataset si wogblɔ ɖe public ŋu blibo, ne wòmenya record si wobia la o.
-- Server la ɖoa encrypted response ɖeka, si browser la ɖeka pɛ ate ŋu aɖe encryption me.
-- Nya aɖe si le browser la me, ne wòwɔe, to vovototo aɖeke me o kple nya si menɔ browser la me o (request ƒe ɖoɖo kple nɔnɔme sɔ).
+### Mɔ siwo woate ŋu azã atsɔ adze eme
 
-Search ɖesiaɖe megbe la, site la ɖea summary sue aɖe fia tso nu siwo wòɖo ɖe mɔ dzi la ŋu pɛ, si na be ɣaɣla ƒe nɔnɔme la bɔbɔe be woakpɔ.
-
-### Aleke woaɖo eƒe nyateƒe ŋu
-
-Woɖoa data publication ɖesiaɖe ƒe asidede agbalẽ te. Browser la kpɔa asidede agbalẽ te la le ŋuɖoɖo ɖesiaɖe me hafi wòɖea eŋu, ale be server si dzro alo si wɔ gbegblẽ la mate ŋu atsɔ data bubu ɖo teƒe la o.
+Wotsɔ asidede agbalẽ te ɖea data publication ɖe sia ɖe dzi. Browser la kpɔa asidede agbalẽ te si le ŋuɖoɖo ɖe sia ɖe ŋu la le ŋgɔ, hafi wòafiae, ale be server si wɔa dɔ vɔ̃ alo si ƒe dɔwɔwɔ meɖo kɔ o mate ŋu atrɔ data bubu ɖe eƒe teƒe o.
 
 ### Data ƒe yeyewɔwɔ
 
-Wole gaɖoɖowo ƒuƒoƒe yeyewo ɖem ɣeyiɣi suewo ɖesiaɖe. Data si le explorer si ɣaɣla la me la zi geɖe nɔa ɣeyiɣi bubu 20 seconds ƒe gɔme le ZecBlock explorer si zãna ɖe mɔ nɔnɔme me ŋgɔ.
+Wole gaɖoɖo yeyewo ɖea ɖa le sekend ɖe sia ɖe me. Data si le private explorer la me la, ele be wòanɔ ɖe regular ZecBlock explorer ƒe data gbɔ hafi sekend 20 ko.
 
-### Bandwidth ƒe asixɔxɔ
+### Data dɔdɔ ƒe ga
 
-PIR xɔ asi wu lookup nɔkeke, elabena server la wòhiã be wòawɔ dɔ le dataset blibo la ŋu:
+PIR ƒe ga xɔxɔ lolo wu lookup si wòle ɖoɖo me, elabena server la ele be wòakpɔ data la katã:
 
-- Gaɖoɖo lookup: upload si le 1.2 MB ŋutɔ
-- Gaɖoƒe ƒe dzesi lookup: upload si le 0.4 MB ŋutɔ
+- Gaɖoɖo lookup: wòna data si wodo ɖa la ƒe lolome nɔ 1.2 MB gbɔ
+- Gaɖoƒe ƒe dzesi lookup: wòna data si wodo ɖa la ƒe lolome nɔ 0.4 MB gbɔ
 
-Esia nye asixɔxɔ si server la nɔa la, be wòaganya query la ŋu o.
+Esiae nye dɔwɔwɔ ŋutɔ ƒe ga si wotsɔna be server la manya biabia la ŋu naneke o.
 
-### Client ƒe wɔwɔ
+### Client ƒe dɔwɔwɔ
 
-Browser ƒe client nye Rust → WebAssembly wrapper (le fifia la le ZecBlock repository me, si le `prototype/pir-browser` te). Woɖo eŋu ɖe open-source PIR libraries si tso Valar Group ŋu. Wrapper la meɖe dzesi abe npm package si le eya ŋutɔ ƒe teƒe o haɖe, gake wole esia ɖo ɖe ŋgɔ.
+Browser client la nye Rust → WebAssembly wrapper (fifia le ZecBlock repository me, le `prototype/pir-browser` te). Wotu e ɖe open-source PIR libraries si tsoa Valar Group ŋu. Womeɖe wrapper la ɖe npm package si le eɖokui ŋu ɖe amewo ŋkume haɖe o, gake wole eƒe ɖoɖo wɔm.
 
-### Vovototo le gakotoku PIR kple esia dome
+### Vovototo si le eŋu kple gakotoku PIR
 
-ZecBlock Private ɖea PIR fia na gaɖoɖonu data si le public (be wòadidi gaɖoɖo, gaɖoɖowo ƒuƒoƒe, alo gaɖoƒe ƒe dzesi si wònya la ne wòɖe esi wònye la fia o). Meɖea gakotoku ƒe kuxi sesẽ wu la ɖa o, si nye be woadi didienu siwo nye nukpɔsafui aɖe tɔe le ɣaɣla me alo wòakpɔ gaɣaɣla ɖeɖe dzesiwo le ɣaɣla me na didienu siwo mese o. Woƒe numekuku le edzi fifia.
+ZecBlock Private ɖea PIR si le ɖoɖonu ƒe nyatakaka **si le amewo ŋkume** ŋu fiana (gaɖoɖo, gaɖoɖowo ƒuƒoƒe, alo gaɖoƒe ƒe dzesi si wònya xoxo la bia, ne wòɖe esi wòbia la fia o). **Meɖoa** gakotoku ƒe xaxa si sesẽ wu la ŋu o, si nye didi ɣaɣla me be yeanya didienu kawo nye nukpɔsafui aɖe tɔ, alo be yeadzro gaɣaɣla ɖeɖe dzesi ɣaɣla me siwo menye dɔwɔwɔ o. Woƒe nyatiwo le edzi yim fifia.
 
-## Nya siwo ame geɖe bu vɔ̃
+## Nunya siwo amewo tsɔa wɔa nu vɔ̃
 
-- PIR ɣaɣla item si wòbia la, menye be wòɣaɣla be wòɖo mɔ kple server la o; network-level metadata nye nya bubu
-- PIR nye dɔwɔnu si Zcash ɖeka ko zãa o; enye cryptography ƒe dɔwɔnu si Zcash zãa na gakotoku ƒe ɣaɣla
-- Sync si wòawɔ bɔbɔe le PIR ta nye dzidzɔ si wole dzi wɔm, menye feature si le gakotokuwo me fifia o
-- Data katã ƒe download kple dzro le local me, si nye mɔ si wozãna fifia, ɣaɣla, gake wòɖea ŋkeke; PIR le dzɔdzɔm be wòalĩ ɣaɣla la eye wòatsɔ ŋkeke la ɖa
+- PIR ɣaɣlaa nu si wòbia la, gake meɣlaa be ède server la gbɔ ko o; network-level metadata nye nya bubu.
+- PIR menye nu si wòwɔna na Zcash ko o; cryptography ƒe dɔwɔnu si le dɔwɔwɔ siaa me aɖe nye, si Zcash le zãm na gakotoku ƒe ɣaɣla.
+- Sync wɔwɔ kaba si tsoa PIR me nye dɔ si le edzi yim, menye dɔ si le gakotokuwo me xoxo o.
+- Nu sia nu xɔxɔ eye wòdzro le wò ŋutɔ ŋkume, si nye mɔ si wozãna egbe, ɣlaa nyatakaka gake wòle ŋusẽ; PIR le didim be wòaxɔ ɣaɣla la, eye wòɖe ŋusẽ sia ɖa.
 
-## Nyatakaka siwo sɔ kple esia
+## Agbalẽwo siwo dze kpe ɖe eŋu
 
-- [Zcash Gakotoku ƒe sync](https://zechub.wiki/zcash-tech/zcash-wallet-syncing) - nu si ta sync zãa mɔ ale si wòle egbe
-- [ɣaɣla dzesi ŋɔŋlɔwo](https://zechub.wiki/zcash-tech/lightwallet-nodes) - nyatakaka si nyatakaka suewo ƒe client ƒe nɔnɔme si PIR awɔ ŋu
-- [zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) - cryptography ƒe dɔwɔnu gã evelia si le Zcash ɣaɣla ƒe megbe
-- [Post-Quantum ƒe dedienɔnɔ](https://zechub.wiki/zcash-tech/post-quantum-security) - nu si ta lattice mɔnuwo le vevie na ŋgɔgbe
-- [ZecBlock](https://zecblock.com) - public explorer gã si wozãna
-- [Valar Group](https://zechub.wiki/zcash-organizations/valar-group) - PIR libraries si explorer ƒe prototype kple gakotoku ƒe numekukuwo zãna la ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo
+- [Zcash Gakotoku Sync Wɔwɔ](/zcash-tech/zcash-wallet-syncing) - nu si ta sync wɔwɔ le mɔ sia nu egbe
+- [Lightwallet Nodes](/zcash-tech/lightwallet-nodes) - light client ƒe mɔ si PIR ana wòawɔ dɔ nyuie wu
+- [zk-SNARKs](/zcash-tech/zk-snarks) - cryptography ƒe dɔwɔnu gã evelia si kpe ɖe Zcash ƒe ɣaɣla ŋu
+- [Post-Quantum Security](/zcash-tech/post-quantum-security) - nu si ta lattice-based mɔwo le vevie na ŋgɔgbe
+- [Zingo 2.0 - Pepper Sync](/zcash-tech/pepper-sync) - sync engine si dzroa nyatakaka le vevie nɔnɔ ƒe ɖoɖo nu
+- [ZecBlock](https://zecblock.com) - explorer gã si le amewo ŋkume
+- [Valar Group](https://zechub.wiki/zcash-organizations/valar-group) - PIR libraries si explorer prototype kple gakotoku dzroɖoɖo siaa zãla ƒe mɔ̃ ƒe ɖoɖoŋlɔlawo

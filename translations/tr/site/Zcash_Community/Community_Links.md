@@ -65,7 +65,7 @@ Zcash, X'te dünya çapında aktif bir varlığa sahiptir. Takip edilecek öneml
 - [Zcash Arabia](https://x.com/ZcashArabia) - Arapça konuşan topluluk
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - Nijerya topluluğu
 - [ruZcash](https://x.com/ruZCASH) - Rusça konuşan Zcash topluluğu
-- [Zcash Korea](https://x.com/zcash_korea) - Kore topluluğu
+- [Zcash Korea](https://x.com/zcashkorea) - Kore topluluğu
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Güney Afrika ve Doğu Afrika
 - [genzcash](https://x.com/genzcash) - Gençlere odaklanan Zcash topluluğu
 
@@ -76,5 +76,5 @@ Zcash, X'te dünya çapında aktif bir varlığa sahiptir. Takip edilecek öneml
 - [Zcash Topluluk Web Sitesi](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
 - [Zcash Hibe Merkezi](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
-- [Zcash Küresel Elçiler](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Bu wiki'deki programın genel görünümü
+- [Zcash Küresel Elçiler](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - bu wiki'deki programın genel görünümü
 - [ZEC Bounties](https://bounties.zechub.wiki/)

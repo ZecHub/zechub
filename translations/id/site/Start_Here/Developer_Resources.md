@@ -15,7 +15,7 @@ Stack ini mengalami banyak perubahan pada tahun 2026. zcashd, yang menjalankan j
 |:--|:--|:--|
 | Full node | Zebra atau Zakura | [Buku Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Dompet full node | Zallet, dalam versi beta | [Buku Zallet](https://zcash.github.io/zallet/) |
-| Server dompet light client | Zaino atau lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Server dompet light client | Beberapa opsi | [Halaman lightwallet](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Library dompet | crate librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
 | Mobile | SDK Android dan iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Spesifikasi | Spesifikasi protokol dan ZIPs | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ Untuk kriptografi di baliknya, bacalah [The halo2 Book](https://zcash.github.io/
 
 ## Testnet
 
-Testnet adalah rantai terpisah dengan koin tanpa nilai, yang disebut TAZ. Baik Zebra maupun Zakura dapat dijalankan terhadapnya, dan panduan testnet [](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) mencakup konfigurasi node.
+Testnet adalah rantai terpisah dengan koin tanpa nilai, yang disebut TAZ. Baik Zebra maupun Zakura dapat dijalankan terhadapnya, dan panduan [testnet](https://zechub.wiki/using-zcash/testnet) mencakup konfigurasi node.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) adalah block explorer testnet yang berfungsi, dengan padanan mainnet di [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) adalah block explorer testnet yang berfungsi dari ZecBlock (sebelumnya CipherScan), dengan padanan mainnet di [zecblock.com](https://zecblock.com/). [REST API](https://api.testnet.zecblock.com/v1/blocks) dan endpoint testnet-nya lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) tercantum di [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Mendapatkan TAZ adalah bagian yang sulit, karena faucet yang ditautkan dari dokumentasi lama telah berhenti merespons. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) adalah faucet yang dikelola komunitas yang menjalankan "node, dompet, dan penambang sendiri", membayar "tetesan z2z terlindungi", dan membatasi klaim dengan "browser proof of work alih-alih vendor captcha". Ini bersifat open source di bawah lisensi MIT. Jika tidak tersedia, tanyakan di Zcash R&D Discord, sebagaimana yang disarankan oleh dokumentasi Zcash itu sendiri.
-
-## Dokumentasi umum
-
-Dokumentasi [Zcash](https://zcash.readthedocs.io/en/latest/) masih merupakan sumber tunggal yang paling luas, mencakup konsep protokol, integrasi, dan penambangan. Bacalah dengan saksama. Dokumentasi ini memiliki versi yang disesuaikan dengan zcashd, sehingga beberapa bagian mendeskripsikan sebuah node yang sudah tidak berjalan lagi, sementara bagian protokol dan light client tetap berguna. [Model Ancaman Aplikasi ZcashWallet App](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) yang ada di sana layak untuk dibaca sebelum kamu merancang apa pun yang bersentuhan dengan privasi pengguna.
-
-Jika kamu baru mengenal blockchain secara umum, [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) adalah rekomendasi yang biasa diberikan untuk memahami dasar-dasar bersama, dan dapat dibaca sepenuhnya secara gratis. Buku ini tidak membahas transaksi terlindungi.
+Lihat halaman Faucet kami untuk mendapatkan TAZ: [di sini](https://zechub.wiki/using-zcash/faucets)
 
 ## Alat lain yang disebutkan oleh developer
 
 [Arti](https://docs.rs/arti/latest/arti/) adalah implementasi Rust dari Tor, yang digunakan oleh zcash_client_backend untuk mengarahkan lalu lintas dompet. [Tailscale](https://github.com/tailscale/tailscale) muncul sebagai opsi untuk terhubung ke node yang kamu jalankan sendiri. [warp2](https://github.com/hhanh00/warp2) adalah implementasi sinkronisasi cepat oleh Hanh, meskipun belum diperbarui sejak 2023.
 
 Jika kamu membangun dengan agen coding AI, [Zcash Agent Skills](/guides/zcash-agent-skills) mencakup Zcash Labs' zcash-skills: catatan tentang stack saat ini (Zakura, Ironwood, light client, zcash.js) yang dibaca agen sebelum menulis kode. Periksa tanggal verifikasinya dibandingkan dengan halaman peningkatan jaringan.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) memiliki ZIP 320 vektor pengujian alamat TEX, termasuk masukan tidak valid yang sering salah ditangani oleh parser, dengan codec referensi (MIT).
 
 ## Komunitas dan acara
 
@@ -106,4 +102,4 @@ Tetap dipertahankan karena artikel lama menautkan ke sana, dan karena ini masih 
 
 Jika kamu memiliki sumber daya untuk ditambahkan, atau kamu menemukan sesuatu di sini yang sudah tidak mutakhir, buka sebuah issue atau pull request. Tim tidak selalu memiliki kapasitas untuk menjaga semuanya tetap terbaru, dan menandai apa yang kamu temukan akan membantu mengarahkan panduan ini.
 
-**Terakhir diperbarui:** Agustus 2026
+**Terakhir diperbarui:** Desember 2026

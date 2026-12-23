@@ -9,7 +9,7 @@
 > **Public :** débutants. Nous nous appuyons sur tous les articles précédents (corps finis, courbes, engagements, arbres de Merkle), mais chaque idée est rappelée au moment où nous en avons besoin.
 > **Ce que vous en retiendrez :** une compréhension intuitive et correcte de ce qu'est une preuve à divulgation nulle de connaissance, des trois garanties qu'elle offre, de la manière dont on prouve des énoncés arbitraires, et de ce qui fait fonctionner Sapling et Orchard dans Zcash.
 
-Voici l'article vers lequel toute la série tendait. Depuis l'[Article 0](article-0-shielded-transaction.md), nous répétons qu'un paiement est validé « derrière un rideau », prouvé correct sans rien révéler. Une preuve à divulgation nulle de connaissance, c'est ce rideau. C'est la pièce qui résout enfin le paradoxe posé au départ : *comment le public peut-il vérifier une transaction qu'il n'a pas le droit de voir ?*
+Voici l'article vers lequel toute la série tendait. Depuis l'[Article 0](../article-0/article-0-shielded-transaction), nous répétons qu'un paiement est validé « derrière un rideau », prouvé correct sans rien révéler. Une preuve à divulgation nulle de connaissance, c'est ce rideau. C'est la pièce qui résout enfin le paradoxe posé au départ : *comment le public peut-il vérifier une transaction qu'il n'a pas le droit de voir ?*
 
 ---
 
@@ -18,7 +18,7 @@ Voici l'article vers lequel toute la série tendait. Depuis l'[Article 0](articl
 Rappelez-vous la contradiction au cœur de Zcash :
 
 - Une blockchain est digne de confiance parce qu'elle est **vérifiable publiquement**.
-- Les paiements Zcash sont **entièrement confidentiels** : montants, expéditeur, destinataire, tout est caché.
+- Zcash payments sont **entièrement confidentiels** : montants, expéditeur, destinataire, tout est caché.
 
 Ces deux propriétés semblent s'exclure mutuellement. Vérifier semble *exiger* de regarder. La confidentialité *interdit* de regarder. Si vous ne parvenez pas à les concilier, vous ne pouvez pas avoir une monnaie confidentielle à laquelle chacun fait confiance.
 

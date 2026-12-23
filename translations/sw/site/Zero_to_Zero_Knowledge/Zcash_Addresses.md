@@ -1,121 +1,69 @@
-# Zero to Zero Knowledge: Miamala ya uwazi [Transparent] dhidi ya Miamala ya faragha [Shielded] & Anwani Zilizounganishwa [Unified Addresses]
+# Zero to Zero Knowledge: Miamala ya Uwazi dhidi ya Miamala ya Faragha na Anwani Zilizounganishwa
 
-**Mfululizo:** Zero to Zero Knowledge
+**Mfululizo:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Ikiwa unajifunza kuhusu Zcash kwa mara ya kwanza, utagundua kuwa kuna aina mbili za miamala zinazopatikana: **Ya uwazi** na **Ya faragha**.  
+Zcash ina aina mbili za miamala: ya uwazi na ya faragha, na njia ya kuunganisha anwani zake inayoitwa Anwani Iliyounganishwa. Ukurasa huu unaeleza tofauti zake, jinsi Anwani Iliyounganishwa inavyoundwa, na mambo ya kuzingatia unapochagua pochi.
 
-Leo tunajifunza kuzihusu na kuchunguza mojawapo ya vipengele vipya katika mfumo ikolojia wa #Zcash, **Anwani Zilizounganishwa**.
+## Miamala ya uwazi na ya faragha
 
----
+| | Ya uwazi | Ya faragha |
+|---|---|---|
+| Anwani | Anwani za t (Base58Check) | Anwani za bwawa la faragha (Sapling, Orchard na mabwawa ya baadaye) |
+| Kinachoonekana kwa umma | Mtumaji, mpokeaji na kiasi, kama ilivyo kwa Bitcoin | Hakuna kinachoonekana isipokuwa thibitisho kwamba muamala ni halali |
+| Jinsi faragha inavyofanya kazi | Hakuna | Mathibitisho ya maarifa sifuri |
 
-## Miamala ya Uwazi dhidi ya Miamala ya Faragha
+“Muamala wa faragha” ni muamala wowote ambao anwani zake zinahusiana na bwawa la faragha. Kuhamisha thamani kati ya mabwawa kunaweza kufichua kiasi kwa mtazamaji wa nje; ndiyo sababu salio la mabwawa hufuatiliwa (tazama [turnstile](/zcash-tech/the-turnstile)).
 
-- **Miamala ya Uwazi** hutumia **t-addresses** (zilizosimbwa kwa Base58). Kila kitu kinaonekana hadharani — kama ilivyo katika Bitcoin.  
-- **Miamala ya Faragha** hutumia anwani zilizosimbwa kwa mabwawa [pools] ya Sapling au Orchard. Hizi huficha mtumaji, mpokeaji, na kiasi kwa kutumia mathibitisho ya maarifa sifuri [zero-knowledge proofs].
+## Aina za anwani
 
-**Muamala wa Faragha** hurejelea muamala wowote wenye anwani zilizosimbwa kwa mabwawa ya Sapling/Orchard.
+| Aina | Usimbaji | Maelezo |
+|---|---|---|
+| Ya uwazi | Base58Check | Ya umma, kama Bitcoin |
+| Sapling | Bech32 | Ya faragha |
+| Anwani Iliyounganishwa (UA) | Bech32m | Huunganisha vipokezi kadhaa katika anwani moja |
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Kila aina ni ndefu kuliko iliyotangulia, kwa hiyo misimbo ya QR nayo huwa mikubwa zaidi.
 
-**Anwani Zilizounganishwa (UAs)** zimeundwa **kuunganisha** miamala ya faragha au ya uwazi katika anwani moja.
+## Jinsi Anwani Iliyounganishwa inavyofanya kazi
 
----
+UA ni anwani moja inayobeba kipokezi kimoja kwa kila bwawa ambalo mmiliki wake anaunga mkono. Pochi ya mtumaji huchagua kipokezi bora zaidi kinachoweza kutumiwa, kwa hiyo mtumaji hahitaji kuchagua bwawa.
 
-## Aina za Anwani katika Zcash
+Kwa undani wa kiufundi (ZIP 316):
 
-Kuna aina 3 za anwani zinazotumika:
+- Kila kipokezi husimbwa kama **msimbo wa aina**, **urefu** na **data ya anwani**.
+- Misimbo ya aina ni: `0x00` ya uwazi (P2PKH), `0x01` ya uwazi (P2SH), `0x02` Sapling, `0x03` Orchard.
+- Vipokezi huunganishwa, kisha husimbwa kwa Bech32m.
+- UA lazima iwe na angalau kipokezi kimoja cha faragha, ili faragha ipatikane daima. Anwani za Sprout haziwezi kuwa sehemu ya UA.
 
-1. **(T) Ya Uwazi** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Anwani Iliyounganishwa** – Bech32m  
+Vipimo kamili: [ZIP 316: Anwani Zilizounganishwa](https://zips.z.cash/zip-0316). Tazama pia [Anwani zilizounganishwa](/zcash-tech/unified-addresses).
 
-Idadi ya herufi (na hivyo ukubwa wa msimbo wa QR) huongezeka kwa kila aina.
+## Umuhimu wa Anwani Zilizounganishwa
 
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Rahisi zaidi kwa masoko ya kubadilishana sarafu na wafanyabiashara.** Anwani moja inaweza kupokea amana za faragha kwa usalama bila kuhitaji utaratibu tofauti kwa kila bwawa.
+- **Zinazojiandaa kwa siku zijazo.** Mabwawa mapya yanaweza kuongezwa kama vipokezi vipya bila kuvuruga pochi zilizopo au kubatilisha anwani ambazo watu tayari wanatumia.
+- **Faragha kwa chaguomsingi.** Kwa kuwa kila UA ina kipokezi cha faragha, kuitumia huelekeza thamani kwenye mabwawa ya faragha.
 
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard na Vitendo
 
----
+Bwawa la Orchard lilianzisha **Vitendo**. Kitendo huunganisha kile ambacho Sapling kilishughulikia kama Matumizi na Matokeo tofauti na kukifanya commitment moja ya thamani. Hii ina faida mbili:
 
-## Jinsi Anwani Zilizounganishwa Zinavyofanya Kazi
+- Vitendo vyote katika muamala hushiriki **nanga moja**, jambo linalopunguza uvujaji wa metadata.
+- Muundo uliounganishwa huruhusu mfumo wa thibitisho wa Halo 2 kuboreshwa.
 
-Anwani na funguo husimbwa kama mfuatano wa baiti (**Usimbaji Ghafi [Raw Encoding]**).  
-**Usimbaji wa Kipokezi [Receiver Encoding]** hujumuisha taarifa zote muhimu za kuhamisha rasilimali kwa kutumia itifaki maalumu.
+Daira-Emma Hopwood anaeleza nafasi za Nanga katika [Kueleza Usalama wa Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-Usimbaji ghafi wa Anwani Iliyounganishwa ni mchanganyiko wa misimbaji (typecode, length, addr) ya vipokezi:
+Tangu uboreshaji wa NU6.3, bwawa la Orchard limefungwa kwa mapato mapya, na pochi zinaweza kuhamisha fedha kwenye bwawa la Ironwood. Kwa hali ya kila bwawa, tazama [Mabwawa ya Faragha](/using-zcash/shielded-pools).
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Ya uwazi: `0x01`  
+## Salio la thamani na faragha
 
-**Muhimu**: Lazima kuwe na **angalau anwani moja ya malipo ya faragha [shielded payment address]** katika kila UA. (Anwani za Sprout hazitumiki tena baada ya boreshaji la Canopy.)
+Katika baadhi ya hali, kama muamala kati ya mabwawa, kiasi kinaweza kuonekana kwa mtazamaji wa nje. Kila bwawa lina salio la thamani linaloundwa kutokana na commitments zenye sifa ya kihomomofia. Salio hilo huthibitisha thamani yote ndani ya bwawa na kuzuia ughushi. Tazama [ZIP 209: Kuzuia Salio la Thamani ya Mnyororo wa Bwawa Lisilo Katika Masafa](https://zips.z.cash/zip-0209).
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## Kuchagua pochi
 
-Uainishaji kamili: **[ZIP-316: Anwani Zilizounganishwa](https://zips.z.cash/zip-0316)**
+Pendelea pochi inayotunzwa na inayoonyesha taarifa zitakazofichuliwa na muamala kabla hujautuma. Ulinganisho wa pochi kwenye ukurasa wa [Pochi](/wallets) unaorodhesha pochi zinazotunzwa na zile zinazounga mkono mabwawa mapya zaidi. Pochi zisizotunzwa tena haziwezi kufuata maboresho ya mtandao, kwa hiyo hazipaswi kutumiwa kuhifadhi fedha mpya.
 
----
+## Usomaji zaidi
 
-## Faida za Anwani Zilizounganishwa
-
-- **Rahisi zaidi kwa masoko ya kubadilishana sarafu [exchanges]** - Sasa yanaweza kusaidia amana/utoaji wa faragha kwa usalama zaidi.  
-- **Tayari kwa siku zijazo** - Mabwawa mapya ya faragha yanaweza kuongezwa bila kuathiri pochi [wallets].  
-- **Ya Faragha kwa Chaguo-msingi [Shielded-by-Default]** - Kila UA ina angalau anwani moja ya faragha, kwa hiyo faragha [privacy] hupatikana daima.
-
-Huu ni mabadiliko ya msingi ambayo tayari yanasaidia ZEC zaidi kuingia katika bwawa la faragha.
-
----
-
-## Miamala ya Orchard & Vitendo [Actions]
-
-Orchard ilianzisha dhana mpya iitwayo **Vitendo**:
-
-- Hupunguza uvujaji wa data ya maelezo kwa kutumia **nanga moja [single anchor]** kwa Vitendo vyote katika muamala.  
-- Huunganisha sehemu za (V4) Matumizi + Tokeo katika commitment moja ya thamani.  
-- Hii huwezesha uboreshaji wa utendaji wa mfumo wa thibitisho wa Halo2.
-
-Daira anaeleza nafasi za Nanga (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-## Salio la Thamani & Faragha
-
-Katika baadhi ya hali (kwa mfano, miamala ya kuvuka mabwawa), kiasi kinaweza kuonekana kwa mwangalizi wa nje. Hata hivyo, `valueBalanceSapling` na `valueBalanceOrchard` hutumia commitment za homomorphic kuthibitisha jumla ya ZEC katika mabwawa ya faragha na kuzuia ughushi.
-
-Soma zaidi: [ZIP 209: Kataza Salio la Bwawa la Thamani ya Mnyororo Nje ya Masafa](https://zips.z.cash/zip-0209)
-
----
-
-## Kutazama Mapema Kile Ambacho Muamala Hufichua
-
-Wakati makala hii iliandikwa, timu ya wakati huo ya ECC (sasa ZODL, Maabara ya Maendeleo Huria ya Zcash, ambayo pochi yake ya Zashi sasa ni Zodl) ilipanga mbinu mpya za RPC za `zcashd` ambazo zingewawezesha watumiaji kuhakiki mapema muamala uliopendekezwa na kuukubali au kuukataa kulingana na sifa zake za faragha [privacy]. Kwa vitendo, `zcashd` ilipata hoja ya `privacyPolicy` kwenye [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), ambayo hukataa utumaji wowote ambao ungefichua zaidi ya sera inavyoruhusu (chaguo-msingi ni `FullPrivacy`). `zcashd` yenyewe ilifikia [mwisho wa maisha](https://zcash.github.io/zcash/user/end-of-life.html) tarehe 18 Julai 2026 na haifanyi kazi tena.
-
-Pochi [wallet] yake mbadala, [Zallet](https://github.com/zcash/zallet) (katika beta), inadumisha vigezo vilevile vya sera. Marejeleo yake ya RPC [RPC reference](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) pia yanaeleza `pczt_create`, ambayo huunda muamala [transaction] na kuripoti sera ya chini zaidi ya faragha [privacy policy] inayohitaji, na `pczt_sign`, ambayo hutia sahihi tu baada ya mpigaji kuthibitisha kuwa ametambua sera hiyo. Kwa pamoja, hutoa utiririshaji wa kazi wa kukagua kwanza kisha kukubali ambao mjadala ulieleza.
-
----
-
-## Pendekezo
-
-Mfululizo huu hapo awali ulielekeza kwenye **YWallet**, kwa mpango wa muamala uliouonyesha kabla ya kubonyeza kutuma. YWallet haidumishwi tena na haitasasishwa kwa Ironwood, kwa hiyo haiwezi tena kufuata mnyororo [chain]. Badala yake, chagua pochi inayodumishwa kutoka kwenye ukurasa wa [Pochi](https://zechub.wiki/wallets), na upendeleee ile inayokuambia muamala utafunua nini kabla haujatoka.
-
-Makala bora kuhusu faragha ya miamala: https://medium.com/@hanh.huynh/
-
----
-
-**Mfululizo wa Asili wa ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Ukurasa huu ulikusanywa kutoka kwenye mfululizo wa asili wa Zero to Zero Knowledge kwa ajili ya wiki ya ZecHub.*
+- [Anwani zilizounganishwa](/zcash-tech/unified-addresses)
+- [Mabwawa ya Faragha](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): mfululizo mzima

@@ -3,81 +3,61 @@
 </a>
 
 
-# VPN & dVPN
 
-A zamanin dijital, kiyaye sirrin kudi da tsaro a intanet yana da matuƙar muhimmanci. Cibiyoyin Sadarwa Masu zaman kansu na Kama-da-wane (Virtual Private Networks, VPNs) da Cibiyoyin Sadarwa Masu zaman kansu na Kama-da-wane masu rarraba iko (decentralized VPNs, dVPNs) suna taka muhimmiyar rawa wajen kare ayyukanku da bayananku na intanet. Wannan shafin wiki yana bayani kan manyan bambance-bambance tsakanin VPNs na gargajiya da dVPNs masu tasowa, abubuwan tsaro da za a yi la’akari da su lokacin zaɓar VPN, da jerin ayyukan VPN da ke karɓar kuɗin dijital mai mai da hankali kan sirrin kudi, Zcash.
+# VPN da dVPN
 
-# Mene Ne Bambancin?
+VPN yana ɓoye zirga-zirgar bayananka daga mai ba ka intanet da kuma hanyar sadarwarka ta hanyar tura ta ta uwar garken da wani ke sarrafawa. VPN mai rarraba iko (dVPN) yana rarraba wannan aiki tsakanin nodes masu zaman kansu da yawa. Wannan shafi yana bayyana bambancin, abubuwan da za a duba yayin zaɓen ɗaya, da kuma ayyukan da za ka iya biya da Zcash.
 
-__Cibiyoyin Sadarwa Masu zaman kansu na Kama-da-wane (VPNs)__: VPNs na gargajiya suna ƙirƙirar rami mai tsaro, mai rufaffen bayanai tsakanin na’urarku da uwar garken nesa da mai ba da VPN ke sarrafawa. Wannan rami yana ɓoye ayyukanku na intanet daga idanu masu leƙen asiri, kamar na masu kutse, masu ba da sabis na intanet (ISPs), ko hukumomin gwamnati. Ana amfani da VPNs sosai don dalilai kamar bincike a intanet ba tare da bayyana suna ba, samun damar abun ciki da aka takaita bisa yanki, da kariya daga barazanar intanet.
+> **Duba kafin ka biya.** Ayyuka da dama da a da aka lissafo a nan cewa suna karɓar Zcash ba sa karɓarsa a yau. Hanyoyin biyan kuɗi suna canzawa, don haka ka tabbatar a shafin biyan kuɗi na mai samar da sabis kafin ka aika kuɗi.
+
+## VPN ko dVPN?
+
+| | VPN na gargajiya | VPN mai rarraba iko (dVPN) |
+| --- | --- | --- |
+| Yadda yake aiki | Ramin rufaffen bayanai daga na'urarka zuwa uwar garken guda ɗaya da mai samar da sabis ke sarrafawa | Ana karkatar da zirga-zirga ta hanyar sadarwar nodes masu zaman kansu, sau da yawa tare da ƙarfafawa bisa sarkar tubalan |
+| Abin da yake ɓoyewa | Ayyukanka daga masu kutse, mai ba ka intanet da hanyoyin sadarwa na gida | Haka ma, kuma yana da wahala ga wani mahaluki guda ya sa ido kan dukkan hanyar |
+| Babban haɗarin amana | Dole ne ka amince wa mai samar da sabis cewa ba zai adana bayanan zirga-zirgarka ko ya raba su ba | An rarraba amana, amma ingancin nodes da ƙarfafawa suna bambanta |
+| Takaita bayanai | Ana iya toshe sabobin ko a umurce su da su bi ƙa'ida | Ya fi jurewa, domin babu wata hukuma ta tsakiya da ke sarrafa hanyar sadarwar |
+| Amfani na yau da kullum | Bincike na sirri, abubuwan da aka takaita bisa yanki, kariya a Wi-Fi na jama'a | Haka ma, da kuma jurewa takaita bayanai |
 
 ![image223](/content-images/image-223-399e3015e7.webp)
 
+<DvpnDiagram />
 
-__Cibiyoyin Sadarwa Masu zaman kansu na Kama-da-wane masu rarraba iko (dVPNs)__: Akasin haka, dVPNs suna amfani da sarkar tubalan da fasahar sadarwa tsakanin takwarorinsu don ƙirƙirar hanyar sadarwa ta nodes mai rarraba iko. Ana tura zirga-zirgar masu amfani ta waɗannan nodes, wanda ke sa ya yi wuya wata ƙungiya guda ta sa ido ko sarrafa dukkan hanyar sadarwar. dVPNs galibi sun fi jure takunkumi, domin babu wata hukuma guda da ke kula da hanyar sadarwar. Sun dace da masu amfani da ke neman ƙarin sirri da tsaro.
+## Abubuwan da za a duba a VPN
 
-![dvpn](/content-images/dvpn-89698d4cb9.webp)
+1. **Ƙarfin rufaffen bayanai.** Yi amfani da ƙa'idojin zamani kamar WireGuard ko OpenVPN.
+2. **Manufar rashin adana bayanai,** musamman wadda aka tantance da kanta.
+3. **Wurin ikon shari'a.** Duba inda mai samar da sabis yake da dokokin adana bayanai da ake aiwatarwa.
+4. **Maɓallin katse haɗi,** wanda ke yanke haɗinka idan VPN ya yanke domin kada wani abu ya fallasa.
+5. **Kariya daga zubewar bayanai** ta DNS da zubewar WebRTC.
+6. **Wuraren sabobin,** don samun damar abubuwan da ke wasu yankuna da rage jinkiri.
+7. **Farashi da fasaloli,** domin tsarin ya dace da yadda za ka yi amfani da shi.
 
+## Biyan kuɗi da Zcash
 
-# Abubuwan Tsaro da Za a Yi La’akari da Su Lokacin Zaɓar VPN
+### NymVPN
 
-Lokacin zaɓar sabis ɗin VPN, yana da muhimmanci ku yi la’akari da waɗannan abubuwan tsaro:
+[NymVPN](https://nym.com/) VPN ne mai rarraba iko wanda zai iya karkatar da zirga-zirga ta hanyar mixnet. Ba ya neman bayanan mutum, kuma yana karɓar ZEC masu kariya ta sirri yayin biyan kuɗi ta BTCPay ([yadda ake biya](https://support.nym.com/hc/en-us/articles/38626320242833-Paying-for-NymVPN-with-ZEC-Zcash)).
 
-1. __Rufaffen bayanai__: Ku tabbatar VPN ɗin yana amfani da ƙa’idojin rufaffen bayanai masu ƙarfi kamar OpenVPN ko WireGuard don kare bayananku daga kutse.
+- Aika daga **adireshin karbar kudi mai kariya ta sirri.** Aika daga adireshin karbar kudi bayyane ga jama'a na iya aiki, amma a wannan yanayin adireshin da adadin kuɗi za su kasance a bayyane ga jama'a a sarkar tubalan. A lokacin jagorar Nym, ba a tallafa wa adireshoshin haɗaka ba.
+- Aika da ainihin adadin da aka nuna, sannan ka jira tabbaci ɗaya, wanda yawanci yakan ɗauki 'yan mintuna. Za a saka kuɗin rajistarka a asusunka, sannan za ka iya ƙirƙirar lambar shiga.
+- Kowa na iya gudanar da node ya sami lada, wanda ke sa hanyar sadarwar ta kasance mai rarraba iko.
 
-2. __Manufar Rashin Adana Bayanai__: Ku nemi masu ba da sabis da ke da tsauraran manufofin rashin adana bayanai, ma’ana ba sa riƙe bayanan ayyukanku na intanet.
+Don karkatar da zirga-zirgar wallet na Zcash ta Nym, duba [Karkatar da Zirga-zirgar Wallet Zcash Ta Hanyar Mixnet na Nym](/guides/nym-mixnet-wallet-setup). Don saitawa, duba [Nym VPN](/guides/nym-vpn).
 
-3. __Wuraren Uwar Garke__: Ku yi la’akari da yadda wuraren uwar garke suka warwatse a ƙasashe daban-daban domin samun damar abun ciki daga yankuna daban-daban da rage jinkiri.
+### Private Internet Access
 
-4. __Maɓallin Kashe Haɗi__: Maɓallin kashe haɗi zai katse intanet ɗinku idan haɗin VPN ya yanke, don hana fallasa bayananku.
+[Private Internet Access (PIA)](https://www.privateinternetaccess.com/) ta sanar da tallafawa biyan kuɗi masu kariya ta sirri na Zcash a 2018 ([sanarwa](https://www.privateinternetaccess.com/blog/private-internet-access-now-accepts-anonymous-zcash-shielded-payments/)). Ba mu iya tabbatar da cewa har yanzu ana samun wannan zaɓi ba, don haka ka duba shafin biyan kuɗinta.
 
-5. __Sirrin Kudi da Ikon Shari’a__: Ku binciki hanyoyin kiyaye sirrin kudi na mai ba da VPN da kuma ikon shari’ar da yake ƙarƙashinsa, domin dokokin riƙe bayanai sun bambanta daga ƙasa zuwa ƙasa.
+## VPN masu kare sirri waɗanda ba sa karɓar ZEC
 
-6. __Kariya daga Zubewa__: Ku tabbatar VPN ɗin yana hana zubewar DNS da WebRTC domin kiyaye ɓoye sunanku.
+Ana yawan ba da shawarar waɗannan saboda sirrin kudi, amma shafukan biyan kuɗinsu ba su lissafa Zcash ba.
 
-7. __Farashi da Siffofi__: Ku tantance kuɗi da siffofin da masu ba da sabis daban-daban ke bayarwa domin nemo wanda ya dace da buƙatunku da kasafin kuɗinku.
+| Sabis | Abin da yake karɓa |
+| --- | --- |
+| [Mullvad](https://mullvad.net/en) | Monero, Bitcoin, Bitcoin Cash, Lightning da kuɗi tsabar hannu. Asusun lambobi ne bazuwar, ba tare da bayanan mutum ba. |
+| [NordVPN](https://nordvpn.com/) | Kuɗaɗen crypto ta CoinGate: Bitcoin, Ethereum, Litecoin, stablecoins da Dogecoin. |
+| [ExpressVPN](https://www.expressvpn.com/) | Bitcoin ta BitPay. |
 
-# Ayyukan VPN da Zcash payments
-
-Dole ne a bincika tallafin Zcash payment ga kowane mai ba da sabis. Karɓar kuɗin dijital ba lallai ya haɗa da ZEC ba, kuma biyan wani dandali na musayar kuɗi ko mai sake sayarwa ya bambanta da biyan mai ba da VPN kai tsaye. Ayyukan da ke ƙasa suna da manufofin biyan kuɗi daban-daban; ku tabbatar da kuɗaɗen da ake karɓa a halin yanzu kafin aika kuɗi.
-
-1. [__Mullvad VPN__](https://mullvad.net/en)
-   
-   Mullvad VPN sabis ne na VPN da ke mai da hankali kan sirrin kudi. [Tambayoyin da ake yawan yi kan biyan kuɗi na yanzu](https://mullvad.net/en/pricing) sun jera hanyoyin biyan kuɗin da ake karɓa.
-   Tallafin kuɗin dijital ba yana nufin ana tallafa wa kowane kuɗi kai tsaye ba. Muhimman siffofin Mullvad sun haɗa da:
-
-   __Manufar Rashin Adana Bayanai__: Mullvad yana bin tsauraran manufofin rashin adana bayanai, ma’ana ba ya adana wani bayani da ya shafi ayyukanku na intanet.
-
-   __Rufaffen Bayanai Mai Ƙarfi__: Sabis ɗin yana amfani da ƙa’idojin rufaffen bayanai masu ƙarfi, ciki har da WireGuard, domin kare bayananku.
-
-   __VPN Mai Tsallake Uwar Garke Da Dama__: Mullvad yana ba da zaɓin haɗi ta uwar garke da dama, inda ake tura zirga-zirkarku ta uwar garke da yawa domin ƙara sirri da tsaro.
-
-   __Yanayin Gada__: Yana da yanayin gada da zai iya taimakawa wajen ƙetare wasu matakan takunkumi.
-
-   __Ƙirƙirar Asusu Ba Tare da Bayyana Suna ba__: Ana ba masu amfani lambar asusu da aka samar ba bisa ka’ida ba, don haka ba a buƙatar bayanan sirri lokacin yin rajista.
-
-   __Biyan kuɗi da kuɗin dijital__: Jerin kuɗaɗen da aka wallafa ya ambaci Bitcoin, Bitcoin Cash da Monero, amma ba Zcash ba. Dandali na musayar kuɗi ko mai sake sayarwa sabis ne dabam; kada ku bayyana hakan a matsayin karɓar ZEC kai tsaye daga Mullvad.
-
-3. [__Nym VPN (dVPN)__](https://nym.com/)
-   
-   Nym VPN sabis ne na VPN mai rarraba iko (dVPN) da ke mai da hankali kan inganta sirri da tsaron mai amfani ta hanyar hanyar sadarwa mai mai da hankali kan sirrin kudi. Nym VPN yana aiki dabam da VPNs na gargajiya ta hanyar
-   amfani da mixnet, inda ake tura zirga-zirgar masu amfani ta hanyar sadarwar nodes. Muhimman siffofin Nym VPN sun haɗa da:
-
-   __Rarraba Iko__: Nym VPN yana da rarraba iko kuma buɗaɗɗen tushe ne, wanda ke rage haɗarin iko daga wuri guda da takunkumi.
-
-   __Mixnet Mai Kare Sirri__: Sabis ɗin yana tura zirga-zirgar masu amfani ta mixnet, yana sa ya yi wuya wata ƙungiya guda ta sa ido ko nazarin zirga-zirgar hanyar sadarwa.
-
-   __Gudanar da Node__: Masu amfani za su iya gudanar da nodes domin taimaka wa hanyar sadarwar da samun lada, don ƙara rarraba ikon kayayyakin more rayuwa.
-
-   __Ƙarfin Sirri__: An tsara Nym VPN tare da la’akari da sirri, kuma ba ya buƙatar masu amfani su bayar da bayanan sirri lokacin ƙirƙirar asusu.
-
-   Don hanyar tura zirga-zirga ta musamman ga wallet ɗin Zcash, duba [Hanyar Zcash Zirga-zirgar Wallet Ta Hanyar Mixnet na Nym](../guides/Nym_Mixnet_Wallet_Setup.md).
-
-## Sauran masu ba da VPN da za a bincika
-
- 3. [__ExpressVPN__](https://www.expressvpn.com/)
- 4. [__NordVPN__](https://nordvpn.com/)
- 5. [__CyberGhost__](https://www.cyberghostvpn.com/)
- 6. [__Private Internet Access (PIA)__](https://www.privateinternetaccess.com/)
-
-Ku tuna cewa zaɓuɓɓukan biyan kuɗi da kuɗin dijital na iya canzawa, don haka yana da kyau ku duba shafin yanar gizon mai ba da VPN ko ku tuntuɓi tallafin abokan cinikinsa domin samun sahihin bayani na yanzu kan hanyoyin biyan kuɗin da ake karɓa, ciki har da Zcash.
+Idan ka yi amfani da ɗaya daga cikin waɗannan, za ka iya fara sayen kuɗin da suke karɓa da ZEC ta hanyar sabis na swap. Duba [Swap na Tsakiya](/using-zcash/centralized-swaps), kuma ka tuna cewa hakan na iya haɗa biyan kuɗin da kai.

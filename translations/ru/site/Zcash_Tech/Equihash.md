@@ -97,7 +97,7 @@ Equihash — это устойчивое к памяти доказательс�
 
 - **Апрель 2016 года:** в публикации Zcash Company's [Why Equihash?](https://zodl.com/why-equihash/) говорилось, что появление экономически эффективных ASIC «в обозримом будущем» маловероятно и что компания может снова изменить доказательство выполнения работы, если обнаружит недостаток в Equihash.
 - **Ноябрь 2016 года:** в анализе [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) отмечалось, что Equihash устойчив к памяти, но не к последовательному доступу к памяти; авторы ожидали появления специализированного оборудования для майнинга, «если/когда появится достаточный предполагаемый стимул».
-- **Май 2018 года:** Bitmain [объявила](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) о выпуске Antminer Z9 mini — ASIC для Equihash, поставки которого должны были начаться в июне. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) сообщила, что будет изучать устойчивость к ASIC и подготовит ZIP, если сочтёт это необходимым. Zcash Company [заявила](https://zodl.com/zcash-company-statement-on-asics/), что не занимает техническую позицию, пока поставляет Overwinter и Sapling, но рассмотрит обновление, прошедшее процедуру ZIP.
+- **Май 2018 года:** Bitmain [объявила](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) о выпуске Antminer Z9 mini — ASIC для Equihash, поставки которого должны были начаться в июне. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) сообщила, что будет изучать устойчивость к ASIC и подготовит ZIP, если сочтёт это необходимым. Zcash Company [заявила](https://zodl.com/zcash-company-statement-on-asics/), что не занимает техническую позицию, пока поставляет Overwinter и Sapling, но рассмотрит обновление, прошедшее процедуру ZIP.
 - **Июнь 2018 года:** на Zcon0 в Монреале комиссия по управлению сообществом, организованная Zcash Foundation, проголосовала 45 голосами против 19 за то, чтобы не отдавать приоритет устойчивости к ASIC, и 38 голосами против 26 — за изучение долгосрочных вариантов ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Итог:** никаких изменений. В действующей спецификации протокола по-прежнему указаны n = 200 и k = 9. Другие монеты, повторно использовавшие параметры Zcash, приняли собственные решения: например, Bitcoin Gold [объявила в июне 2018 года](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) о переходе на Equihash с n = 144 и k = 5.
 
@@ -142,7 +142,7 @@ Equihash — это устойчивое к памяти доказательс�
 
 **Можно ли добывать Zcash на видеокарте?** Можно запустить решатель на GPU, но он будет конкурировать с ASIC в той же сети. Сначала прочитайте [Zcash руководство по майнингу](/using-zcash/zcash-mining-guide) и оцените прибыльность.
 
-**Влияет ли Equihash на мою приватность?** Нет. Доказательство выполнения работы защищает создание блоков. То, что раскрывает транзакция, зависит от используемых защищённых пулов и типов адресов; см. статью [Кто может видеть ваш платёж в Zcash](/start-here/who-can-see-your-zcash-payment).
+**Влияет ли Equihash на мою приватность?** Нет. Доказательство выполнения работы защищает создание блоков. То, что раскрывает транзакция, зависит от используемых защищённых пулов и типов адресов; см. статью [Кто может видеть ваш платёж в Zcash](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Проверьте свои знания
 
@@ -177,7 +177,7 @@ Equihash — это устойчивое к памяти доказательс�
 
 [Bitmain: новейший криптовалютный ASIC может добывать Zcash (CoinDesk, май 2018 года)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Роль Zcash Foundation в дебатах об устойчивости Zcash к ASIC (май 2018 года, архив)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Роль Zcash Foundation в дебатах об устойчивости Zcash к ASIC (май 2018 года, архив)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Заявление Zcash Company об ASIC (май 2018 года)](https://zodl.com/zcash-company-statement-on-asics/)
 

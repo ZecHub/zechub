@@ -1,99 +1,64 @@
-# Zero to Zero Knowledge: Ayyukan Hash
+# Zero to Zero Knowledge: Ayyukan hash (hash functions)
 
-**Gabatarwar Jerin**  
-Barka da zuwa sabon jerin: **Zero to Zero Knowledge**!  
+**Jeri:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-A cikin wannan jerin za mu koyi muhimman abubuwan fasahohi iri-iri da ake amfani da su wajen ƙirƙirar ƙa’idojinmu masu kare sirrin kudi.
+Wannan jeri ya ƙunshi tubalan ginin da ke bayan ƙa’idojin da ke kiyaye sirrin kudi. Kashi na 1 shi ne aikin hash, wani muhimmin kayan aiki a fannin ilimin ɓoye-ɓoye da sarkokin tubalan ke amfani da shi don haɗa tubalan, tabbatar da bayanai da samar da maɓallai. Shafukan da ke gaba a jerin sun dogara da siffofin da aka bayyana a nan.
 
----
+## Abin da aikin hash yake yi
 
-## Sashe na 1: Ayyukan Hash
+Aikin hash yana ɗaukar bayanan shigarwa masu kowane tsawo, ya samar da bayanan fitarwa masu tsayayyen tsawo.
 
-A yau za mu fara da **Ayyukan Hash** — muhimmin ɓangare na ƙirar ɓoye-ɓoye da ake amfani da shi a sarkar tubalan. Daga baya a cikin wannan jerin za mu tattauna wasu batutuwa da suka dogara da siffofinsu.
+| Kalma | Ma’ana |
+|---|---|
+| Saƙo | Bayanan shigarwa da za a yi wa hash |
+| Aikin hash | Ƙa’idar da ke sarrafa bayanan shigarwa |
+| Darajar hash (taƙaitaccen sakamako) | Bayanan fitarwa masu tsayayyen tsawo |
 
-### Menene Aikin Hash?
+Idan aka sauya harafi guda a cikin bayanan shigarwa, bayanan fitarwa suna sauyawa gaba ɗaya. Za ku iya gwada wannan da [kayan aikin hash na kan layi](https://cryptii.com/pipes/hash-function): Shigar da kowane rubutu, sannan ku kwatanta sakamakon ƙa’idoji daban-daban.
 
-Ayyukan Hash suna ɗaukar shigarwa mai tsayi ko wane iri, su samar da fitarwa mai tsayayyen tsayi.
+## Siffofin aikin hash na ɓoye-ɓoye
 
-- **Saƙon da za a yi wa hash** = Shigarwa  
-- **Algorithm ɗin da ake amfani da shi** = Aikin Hash  
-- **Fitarwar da aka samu** = Darajar Hash  
+| Sifa | Ma’ana |
+|---|---|
+| Mai bayar da sakamako iri ɗaya | Bayanan shigarwa iri ɗaya koyaushe suna bayar da sakamako iri ɗaya |
+| Mai jure wa gano asalin bayanai (mai tafiya ta hanya ɗaya) | Idan aka ba ku darajar hash, ba zai yiwu a aikace ku gano bayanan shigarwa da suka samar da ita ba |
+| Mai jure wa gano bayanan shigarwa na biyu | Idan aka ba ku bayanan shigarwa guda ɗaya, ba zai yiwu a aikace ku gano wasu bayanan shigarwa daban masu hash iri ɗaya ba |
+| Mai jure wa karo | Ba zai yiwu a aikace ku gano wasu bayanan shigarwa guda biyu daban masu hash iri ɗaya ba |
 
+Ana tantance ainihin ayyukan hash bisa waɗannan siffofi. Idan aiki ya rasa ɗaya daga cikinsu a aikace, bai kamata a yi amfani da shi wajen tsaro ba.
 
-![Hash Function diagram](/content-images/Fn_NkFHXgAEtgse-474c24c373.webp)
+## Ayyukan hash da aka fi sani
 
-### Gwada da kanku!
+| Aiki | Bayanan kula |
+|---|---|
+| SHA-256 (iyalin SHA-2) | Bitcoin ne ke amfani da shi; ana amfani da shi sosai |
+| SHA-3 (Keccak) | Sabon ma’aunin NIST ne, kuma an gina shi dabam da SHA-2 |
+| BLAKE2b | Mai sauri ne kuma amintacce. Zcash na amfani da shi, misali wajen samar da maɓallai na [ZIP 32](https://zips.z.cash/zip-0032) da masu gano mu'amalar kudi na [ZIP 244](https://zips.z.cash/zip-0244). Duba [blake2.net](https://www.blake2.net) |
+| MD5 | **Ya lalace.** Ana iya haifar da karo a aikace, don haka bai kamata a yi amfani da shi wajen tsaro ba. Ana ci gaba da amfani da shi ne kawai a matsayin saurin tantance bayanai marar alaƙa da tsaro |
 
-Mu fahimci yadda yake aiki ta hanyar amfani da wannan kayan aikin!  
-Shigar da duk wani rubutu don samar da fitarwa mai tsayayyen tsayi. Ku lura da yadda fitarwar take canzawa bisa ga algorithm ɗin hash daban-daban.
+## Inda ake amfani da ayyukan hash
 
-**Ku gwada:** https://cryptii.com/pipes/hash-function
+### Duba cikakkun bayanai
 
----
+Lambar tantancewa tana ba ku damar tabbatar da cewa ba a sauya ko lalata fayil ba. Idan kun sauke manhajar wallet, kwatanta hash ɗin da aka wallafa da hash ɗin fayil ɗinku zai nuna ko sun yi daidai.
 
-### Siffofin Ayyukan Hash na Ƙirar Ɓoye-Ɓoye
+### Merkle bishiyoyi
 
-Ayyukan Hash na ƙirar ɓoye-ɓoye dole ne su kasance da **siffofi 3**:
+Merkle (hash) bishiya tana yi wa kowane ganye lakabi da hash ɗin tubalin bayanai, kuma tana yi wa kowane reshe lakabi da hash ɗin ’ya’yansa. Tushen yana tabbatar da dukkan bayanan a taƙaice: Ana iya tabbatar da cewa kowane ganye na cikinta ne ta amfani da gajeriyar hanya ta hashes. Merkle bishiyoyi suna ba takwarorinsu a cibiyar sadarwa damar duba cewa ba a sauya bayanan da suka karɓa ba.
 
-1. **Mai hanya ɗaya** - Ya kamata a gagara juya aikin hash  
-2. **Mai jure karo** - Shigarwa biyu daban-daban kada su samar da fitarwa iri ɗaya ta hash  
-3. **Mai tabbas** - Ga kowace shigarwa, aikin hash dole ne ya bayar da sakamako iri ɗaya a kowane lokaci
+### Bishiyar tabbatar da commitment na Kimar kudi ta sirri ta Zcash
 
----
+Rukunin ZEC masu kariya ta sirri suna adana commitments na Kimar kudi ta sirri a cikin bishiyar Merkle. Mai kashewa yana tabbatar, ta amfani da proof na zero-knowledge, cewa Kimar kudi ta sirrinsa ganye ne a bishiyar, ba tare da bayyana wanne ba. An gina bishiyar daga hashes da aka tsara don a iya tantance su cikin sauƙi a cikin proofs: hashes na Pedersen a cikin Sapling da Sinsemilla a cikin Orchard. Sirrin kudi yana samuwa ne daga commitments da proof; bishiyar ce ake amfani da ita wajen tantance proof ɗin.
 
-### Shahararrun Ayyukan Hash
+### Hashes na tubalan bayanai
 
-Akwai nau’o’in Ayyukan Hash da dama. Ga wasu misalai:
+A sarkokin irin na Bitcoin, kan kowane tubalin bayanai yana ƙunshe da hash ɗin tubalin bayanan da ya gabata, tushen Merkle na mu'amalar kudin tubalin bayanan, tambarin lokaci, maƙasudin wahala da nonce. Ana yi wa kan tubalin bayanan hash ta amfani da SHA-256 sau biyu. Sauya kowane tubalin bayanai na baya zai sauya dukkan hashes ɗin da ke bayansa, kuma wannan ne ke sa chain ba ya sauyawa a aikace.
 
-- Algorithm ɗin Hashing Mai Tsaro (**SHA-3**)  
-- Algorithm ɗin Takaitaccen Saƙo 5 (**MD5**)  
-- **BLAKE2b** - Ana amfani da shi wajen samo maɓalli na Zcash
+### Proof of work: Equihash
 
-**Gabatarwa ga BLAKE2**: https://www.blake2.net
+Zcash hakar kudaden dijital tana amfani da Equihash, wani algorithm na proof-of-work mai buƙatar ƙwaƙwalwa sosai, wanda aka gina bisa matsalar ranar haihuwa ta gama-gari. Duba [Equihash: Proof-of-Work Mai Kusurwa Daban-daban Bisa Matsalar Ranar Haihuwa ta Gama-gari](https://eprint.iacr.org/2015/946).
 
----
+## Ƙarin karatu
 
-### Amfanin Ayyukan Hash a Duniyar Haƙiƙa
-
-#### 1. Hashing don Tabbatar da Mutuncin Bayanai (Binciken Mutuncin Bayanai)
-Binciken mutuncin bayanai misali ne na …hashing don tabbatar da mutunci…. Ana amfani da shi wajen samar da lambobin checksum na fayilolin bayanai da kuma tabbatar wa mai amfani cewa bayanan daidai ne.
-
-![Integrity Hashing example](/content-images/Fn_Or0MWIAI6sgx-9aab89b808.webp)
-
-#### 2. Bishiyoyin Merkle (Bishiyoyin Hash)
-**Bishiyar hash** ko **bishiyar Merkle** tana ƙunshe da rassa da ganyen node waɗanda aka yi wa lakabi da hash na ƙirar ɓoye-ɓoye na tubalin bayanai.
-
-![Merkle Tree diagram](/content-images/Fn_O7ndWIAY5PA-8e30e442ed.webp)
-
-Bishiyoyin Merkle misali ne na **tsarin commitment na ƙirar ɓoye-ɓoye**. Ana ɗaukar saiwar bishiyar a matsayin commitment, kuma ana tabbatar da cewa ganyen node ɓangare ne na ainihin commitment ɗin.
-
-Suna tabbatar da bayanan da aka adana ko aka aika a kan hanyoyin sadarwar P2P, don tabbatar da cewa bayanan da aka karɓa daga takwarorinsu ba a sauya su ba.
-
-#### 3. Bishiyar Commitment ta Kimar kudi ta sirri a Zcash
-A cikin rukunin ZEC masu kariya ta sirri na **Sapling** & **Orchard** na Zcash, ana amfani da **Bishiyar Commitment ta Kimar kudi ta sirri** don tabbatar da cewa mu'amalar kudi sun yi daidai da yarjejeniyar nodes, tare da ɓoye mai aikawa, mai karɓa da adadin kuɗin da aka kashe gaba ɗaya.
-
-#### 4. Hash na Tabbacin Dijital (Tubalan irin na Bitcoin)
-**SHA256** misali ne na …hash na tabbacin dijital… da ake amfani da shi don tabbatar da cewa ba za a iya sauya kowane tubali a cikin Bitcoin chain ba. Masu hakar ma'adinan crypto suna amfani da hash na tubalin da ya gabata + hash na dukkan mu'amalar kudi da ke cikin tubalin yanzu (hashMerkleRoot) + tambarin lokaci + ƙimar bazata / wahalar hanyar sadarwa wajen ƙirƙirar sabbin tubalan.
-
-![SHA256 block diagram](/content-images/Fn_PaVZXoAApHPf-936e479067.webp)
-
-#### 5. Equihash (Hakar kudaden dijital ta Zcash)
-**Equihash** shi ne algorithm ɗin hashing da ake amfani da shi wajen hakar kudaden dijital na Zcash. Ana kuma amfani da shi a hanyoyin sadarwa kamar Komodo da Horizen. Ku duba [Equihash](/zcash-tech/equihash) don ganin yadda ƙalubalen yake aiki da kuma yadda Zcash ke amfani da shi.
-
-**Equihash: Tabbacin Aiki Mara Daidaito Bisa Matsalar Ranar Haihuwa Gabaɗaya** (Biryukov and Khovratovich): https://eprint.iacr.org/2015/946
-
----
-
-### Karin Karatu
-
-Don ƙara fahimtar nau’o’in ayyukan hash daban-daban da amfaninsu, ga ingantaccen kayan karatu:  
-https://en.wikipedia.org/wiki/Hash_function
-
----
-
-**Zaren saƙonni na ZecHub (@ZecHub)**  
-Asalin zaren saƙonnin X: https://x.com/ZecHub/status/1621240109663227906  
-
----
-
-*An tattara wannan shafi daga asalin zaren saƙonnin Zero to Zero Knowledge don wiki na ZecHub.*
+- [Aikin hash (Wikipedia)](https://en.wikipedia.org/wiki/Hash_function)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): cikakken jerin

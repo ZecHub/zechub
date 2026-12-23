@@ -6,10 +6,10 @@
 ### Hanya ta hanya ɗaya da aka gina daga maki a kan lanƙwasa
 
 > **Jerin:** *Zcash daga Ka’idoji na Asali* . **Makala ta 2 . Lanƙwasar Elliptic**
-> **Masu sauraro:** masu farawa. Abin da muka ɗauka kun sani kawai shi ne [Makala ta 1 (filayen ƙarshe)](article-1-finite-fields.md): lissafin da ke zagayawa a ma’aunin wani adadi na farko. Ba a buƙatar wani ilimi na baya.
+> **Masu sauraro:** masu farawa. Abin da muka ɗauka kun sani kawai shi ne [Makala ta 1 (filayen ƙarshe)](../article-1/article-1-finite-fields): lissafin da ke zagayawa a ma’aunin wani adadi na farko. Ba a buƙatar wani ilimi na baya.
 > **Abin da za ku koya:** fahimta mai sauƙi amma daidai game da lanƙwasar elliptic, “ƙofar tarko” da ke sa ta amfani, da kuma yadda Zcash ke mayar da ita maɓallai da commitments.
 
-[Makala ta 1](article-1-finite-fields.md) ta ba mu ingantaccen filin gwaji na lissafi: filin ƙarshe. Amma filin shi kaɗai lambobi ne kawai. Domin gina maɓallai da “ambulan da aka rufe” na [Makala ta 0](article-0-shielded-transaction.md), Zcash na buƙatar wani abu mai irin wahalar da hanya ɗaya ke da ita: mai sauƙin lissafawa zuwa gaba, amma kusan ba zai yiwu a juya baya ba. Wannan abin shi ne **lanƙwasar elliptic**. Wannan makala za ta gina ta tun daga tushe, fahimta kafin algebra.
+[Makala ta 1](../article-1/article-1-finite-fields) ta ba mu ingantaccen filin gwaji na lissafi: filin ƙarshe. Amma filin shi kaɗai lambobi ne kawai. Domin gina maɓallai da “ambulan da aka rufe” na [Makala ta 0](../article-0/article-0-shielded-transaction), Zcash na buƙatar wani abu mai irin wahalar da hanya ɗaya ke da ita: mai sauƙin lissafawa zuwa gaba, amma kusan ba zai yiwu a juya baya ba. Wannan abin shi ne **lanƙwasar elliptic**. Wannan makala za ta gina ta tun daga tushe, fahimta kafin algebra.
 
 ---
 

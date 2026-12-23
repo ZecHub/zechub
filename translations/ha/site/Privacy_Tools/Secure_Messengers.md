@@ -1,56 +1,58 @@
 [![Edit Page](https://img.shields.io/badge/Edit-blue)](https://github.com/zechub/zechub/edit/main/site/Privacy_Tools/Secure_Messengers.md)
 
-# Manhajojin Saƙonni Masu Tsaro
+# Manhajojin Aika Saƙonni Masu Tsaro
 
-## Rufaffen bayanai daga ƙarshe zuwa ƙarshe
+Manhajar aika saƙonni mai tsaro tana tabbatar da cewa mutanen da ke cikin tattaunawa kaɗai za su iya karanta abin da aka tattauna. Wannan shafi yana bayyana abin da rufaffen bayanai daga ƙarshe zuwa ƙarshe [end-to-end encryption] (E2EE) ke ba ku, iyakar kariyarsa, da hanyoyi 4 na aika saƙonni cikin sirri, ciki har da aika saƙonnin da aka rufaffe da Zcash kanta.
 
-A fannin manhajojin saƙonni masu tsaro, ana amfani da rufaffen bayanai daga ƙarshe zuwa ƙarshe (end-to-end encryption) a matsayin hanyar tsaro da ke kare tattaunawa. Yayin da saƙonni ke tafiya daga wata na'ura zuwa wata, babu wanda zai iya karanta saƙonnin da suka cancanta, har da manhajar sadarwar da kuke amfani da ita wajen aikawa, ko wasu ɓangarori na uku. Ƙari ga haka, fitattun masu samar da ayyukan saƙonni masu tasiri, kamar Facebook, Whatsapp, da Zoom, sun riga sun yi amfani da fasahar rufaffen bayanai daga ƙarshe zuwa ƙarshe.
+## Abin da rufaffen bayanai daga ƙarshe zuwa ƙarshe ke yi
 
-## Me ya sa E2EE yake da muhimmanci?
+Da E2EE, ana rufaffen saƙonni a na'urar mai aikawa, kuma mai karɓa ne kaɗai ke iya buɗe su. Mai samar da manhajar da duk wanda ke sa-ido kan hanyar sadarwa za su iya isar da saƙon, amma ba za su iya karanta shi ba.
 
-Fasahar rufaffen bayanai daga ƙarshe zuwa ƙarshe tana da muhimmiyar rawa a yanayin da ake buƙatar tsaron bayanai, ciki har da masana'antun kuɗi, sadarwa, da kiwon lafiya. Tana taimaka wa ƙungiyoyi su bi ƙa'idoji da dokoki kan sirrin bayanai da tsaro cikin sauƙi.
+- **Sirrin kudi.** Mai karɓar da aka nufa kaɗai ne zai iya karanta saƙon, har ma kamfanin da ke tafiyar da sabis ɗin ba zai iya ba.
+- **Tsaro.** Bayanai da aka yi wa katsalandan ba za a iya karantawa ba yayin da suke kan hanya ko a sabar mai samar da sabis ɗin, sai dai idan wani yana da makullan.
+- **Ikon sarrafawa.** Ku ne kuke yanke shawarar wanda zai riƙe saƙonninku, fayilolinku da makullanku.
 
-**Sirrin Bayanai**: Ana cewa da rufaffen bayanai daga ƙarshe zuwa ƙarshe, mai karɓar saƙo ko bayanai da aka nufa da shi kaɗai zai iya samun damar buɗe su. Wannan yana nufin cewa hatta mai samar da sabis ɗin saƙonni, kamar Facebook da WhatsApp, ba zai iya karanta abin da ke ciki ba. Wannan babban matakin sirrin bayanai yana da muhimmanci ga masu amfani da ƙungiyoyin da ba sa son a fallasa bayanai masu muhimmanci. Waɗannan na iya zama mu'amalar kudi, sadarwar kasuwanci, ko tattaunawa ta sirri da ya kamata a kare daga samun damar da ba a ba da izini ba.
+> **Ku san iyakokin.** E2EE yana kare saƙonni, ba duk abin da ke kewaye da su ba. Mai samar da sabis ɗin na iya ganin wanda ke magana da wa, yaushe da kuma daga ina, dangane da manhajar. Haka kuma, ba ya kare wayar da aka riga aka yi wa kutse, ko saƙonnin da aka adana a madadin da ba a kare ba. Ku zaɓi manhaja bisa ga abin da take ɓoyewa, ba wai kawai saboda an kira ta …mai rufaffen bayanai… ba.
 
-**Tsaron Bayanai**: Wannan fasaha mai ƙarfi tana taimakawa wajen kare bayanai daga yuwuwar kutsawa, ko suna kan hanya ko ajiye a wani wuri.
-Yayin da bayanai ke wucewa ta sabar ko intanet, abubuwa da dama na iya sa su kasance cikin haɗarin tsoma baki daga waɗanda ba a ba su izini ba, kamar masu kutse. Da fasahar rufaffen bayanai daga ƙarshe zuwa ƙarshe, ana iya tsare bayanan da ake aikawa, amma ba za a iya karanta su ba matuƙar mai aikawa ko mai karɓa ba shi da makullin rufaffen bayanai. Wannan na iya rage yawan kutsawar bayanai, tare da tabbatar da cewa sadarwar mutane da ƙungiyoyi ta kasance cikin tsaro.
+## Kwatanta zaɓuɓɓuka
 
-**Amincewa da Ikon Mai Amfani**: Rufaffen bayanai daga ƙarshe zuwa ƙarshe yana ba mutane da ƙungiyoyi damar yin sadarwa cikin walwala, domin sun san ana kare saƙonninsu, fayilolinsu, da sauran bayanai masu muhimmanci daga samun damar da ba a ba da izini ba. Haka kuma, wannan fasaha tana taimaka wa mutane da ƙungiyoyi su kare kansu daga sa ido da kutsawar gwamnati.
+| Zaɓi | Ana buƙatar asusu | Abin da ya dace da shi | Abin da ya kamata ku sani |
+| --- | --- | --- | --- |
+| Zcash sakonnin sirri masu rufaffen bayanai | Wallet na Zcash | Gajerun saƙonnin sirri da ake aikawa tare da biyan kudi mai kariya ta sirri [shielded] | Haruffa 512 a kowace mu'amalar kudi, ƙaramin kudin sarrafa mu'amalar, isarwa tana ɗaukar aƙalla tubalin bayanai [block] 1 |
+| Signal | Lambar waya don yin rajista | Tattaunawar sirri da kira na yau da kullum | Kyauta ne; sunayen mai amfani suna ba ku damar guje wa raba lambar wayarku da abokan hulɗa |
+| Bison Relay | Babu | Aika saƙonni ba tare da asusu ba, tare da ƙarancin bayanan meta | Ana biyan kuɗin kowane saƙo dabam ta Decred Lightning Network |
+| Session | Babu (ba a buƙatar waya ko imel) | Tattaunawa mai ƙarancin bayanan meta da onion routing | An samu matsalar samun kuɗi a 2026; ku duba bayanin da ke ƙasa |
 
-### Wasu Shahararrun Manhajojin Saƙonni Masu Tsaro
+## Zcash sakonnin sirri masu rufaffen bayanai
 
-**Zcash Sakonnin Sirri Masu Rufaffen Bayanai**
-
-Zcash wallets da ke tallafa wa sakonnin sirri masu kariya ta sirri suna ba masu amfani damar haɗa saƙonnin da aka rufaffen bayanai da biyan kuɗi masu kariya ta sirri. Kowace fitowar kariya ta sirri tana da nata filin sakon sirri mai girman baiti 512; wannan ba keɓantaccen adadin baiti 512 ba ne ga duk mu'amalar kudi. Duba [Memos](/using-zcash/memos) don tsarin rubutu da tallafin wallet. Ana biyan kudin sarrafa mu'amalar da ZEC, kuma [ZIP 317](https://zips.z.cash/zip-0317) ya fayyace kudin sarrafa mu'amalar na yau da kullum wanda ya danganta da sarkakiyar mu'amalar kudi. Kudin da ake biya a dalar Amurka yana canzawa bisa ga farashin musaya na ZEC, don haka ba a tabbatar da cewa kudin sarrafa mu'amalar zai kasance ƙasa da cent 1 na Amurka ba. Ku duba ƙiyasin kudin sarrafa mu'amalar na wallet kafin aikawa. Isar da saƙo ya danganta da yaɗuwar mu'amalar kudi, ƙa'idar tabbatarwa, da daidaita wallet ɗin mai karɓa; ba kamar tattaunawa ta kai-tsaye ba ce.
-
-Gwada: https://z.cash/wallets
+Wallets na kwamfuta da na wayar hannu na Zcash suna iya aika saƙon da aka rufaffe tare da mu'amalar kudi mai kariya ta sirri. Sakon sirri na iya zama har zuwa haruffa 512, kuma kudin sarrafa mu'amalar bai kai cent 1 na Amurka ba. Saboda yadda ake gano mu'amalolin kudi masu kariya ta sirri da kuma yawan samar da tubalan bayanai, isar da saƙo na iya ɗaukar minti 1 ko fiye.
 
 ![Zcash Encrypted Memos](/content-images/Zcash-1177103374-7bca37eb4d.webp)
 
-**Manhajar Signal**
+Ku samo wallet a [z.cash/wallets](https://z.cash/wallets).
+
+## Signal
+
+Signal manhajar aika saƙonni ce kyauta kuma mai sauƙin amfani, wadda ke da rufaffen bayanai daga ƙarshe zuwa ƙarshe. Ba ta buƙatar gogewar da ta gabata, kuma zaɓi ne mai kyau ga yawancin mutanen da ke son yin tattaunawa da kira cikin sirri.
 
 ![Signal App](/content-images/signal-app-logo-scaled-454032876-81b24a0421.webp)
 
-Signal manhaja ce ta saƙonni masu zaman kansu kuma amintacciya, wadda ke ba da babban matakin sirrin bayanai. Manhajar Signal kyauta ce kuma mai sauƙin amfani; masu amfani ba sa buƙatar gogewa ta baya. Manhajar Signal tana da fasahar rufaffen bayanai daga ƙarshe zuwa ƙarshe da ke tabbatar da cewa sadarwarku ta kasance ta sirri gaba ɗaya. Duk wanda ke son aika saƙonnin sirri cikin tsaro ya kamata ya yi la'akari da amfani da manhajar Signal, domin za ta rage haɗarin tsaron intanet da kuma sawun bayananku sosai.
+[Ku sauke Signal](https://signal.org/download/)
 
-Gwada: [https://signal.org/download/](https://signal.org/download/)
+## Bison Relay
 
-**BisonRelay**
+An ƙaddamar da Bison Relay a 2022, kuma ba ya buƙatar asusu. Ana biyan kuɗin kowane saƙon da aka aika ko aka karɓa dabam ta Decred Lightning Network. Manufar ita ce a kawar da buƙatar asusu, a rage bayanan meta gwargwadon iko, da kuma sa yin katsalandan ya fi wahala.
 
 ![Bison Relay](/content-images/ogimg-v1-1000556235-9390372d1e.webp)
 
-Manhajar Bison Relay ta fara aiki a shekarar 2022. Bison Relay ba ya buƙatar masu amfani su mallaki asusu — abin mamaki ƙwarai! A nan, ana biyan kuɗi daban-daban kan kowane saƙon da aka aika ko aka karɓa ta hanyar Decred Lightning Network. Babban manufar wannan manhaja ita ce kawar da buƙatar asusu gaba ɗaya, tare da rage metadata. A gefe guda kuma, Bison Relay ya kawo ƙarshen hanyar da ake amfani da ita wajen aiwatar da takunkumi.
+[Ku sauke Bison Relay](https://bisonrelay.org/download)
 
-Gwada: [https://bisonrelay.org/download](https://bisonrelay.org/download)
+## Session
 
-**Manhajar Session**
+Session manhajar aika saƙonni ce mai rufaffen bayanai daga ƙarshe zuwa ƙarshe, wadda aka gina don rage bayanan meta masu muhimmanci. Kuna ƙirƙirar asusu ba tare da lambar waya ko adireshin imel ba, kuma saƙonni suna wucewa ta hanyar sadarwa mai onion routing, don haka babu sabar tsakiya da za ta ga adireshin IP ɗinku tare da saƙonninku.
 
 ![Session App](/content-images/logo-black-9e799f2b06.webp)
 
-Idan ba ku san mene ne manhajar Session ba tukuna, kada ku damu! Ga ɗan bayani: Session na ɗaya daga cikin manhajojin saƙonni masu fafatawa da ke amfani da rufaffen bayanai daga ƙarshe zuwa ƙarshe. An gina manhajar ne don rage metadata mai muhimmanci. An tsara manhajar Session don mutanen da ke son cikakken sirri da 'yanci daga kowane irin sa ido. A manhajar Session, masu amfani za su iya ƙirƙirar asusu ba tare da lambar waya ko adireshin imel ba, wanda ke nufin cewa ba a iya gane su kwata-kwata. Masu amfani za su iya aika saƙonni cikin aminci ta hanyar hanyar sadarwarsu ba tare da barin wata alama ba, don haka babu abin da zai iya zubewa.
+> **Matsayi.** A watan Afrilu 2026, Session Technology Foundation ta ce ma'aikatanta masu albashi sun daina aiki, kuma gudummawa za ta iya biyan muhimman ayyuka ne kawai har zuwa 8 ga Yuli 2026, inda aka bar masu sa kai su kula da manhajar ([It's FOSS](https://itsfoss.com/news/session-call-for-donations/)). A watan Oktoba 2026, ta wallafa ƙayyadaddun Protocol v2, wanda ya ƙara kariyar sirrin bayanai na gaba da rufaffen bayanai bayan ƙirƙirar kwamfutocin quantum, amma ba a kammala fitar da v2 ba ([CyberInsider](https://cyberinsider.com/session-implements-quantum-resistant-encryption-in-protocol-v2/)). Ku bincika halin da aikin yake ciki a yanzu kafin ku dogara da shi.
 
-Gwada: [https://getsession.org](https://getsession.org)
-
-## Taƙaice
-
-Rufaffen bayanai daga ƙarshe zuwa ƙarshe yana da muhimmanci domin yana ƙarfafa kariyar sirri, yana tabbatar da tsaron bayanai sosai, kuma yana bai wa masu amfani cikakken iko kan bayanansu yayin da suke tafiya ta hanyoyin sadarwa da na'urori. Hakan yana magance manyan matsalolin zamanin dijital.
+[Ku samu Session](https://getsession.org)

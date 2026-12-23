@@ -1,24 +1,14 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Start_Here/Who_Can_See_Your_Zcash_Payment.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Halaman"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Siapa yang Bisa Melihat Pembayaran Zcash Kamu?
+# Siapa yang Bisa Melihat Zcash Payment Kamu?
 
-## Ringkasan Singkat
+## Hal pertama yang perlu dipahami
 
-- Zcash memberi kamu **dua jenis alamat**: transparan (`t`) dan terlindungi (`z` atau `u`).
-- Seberapa banyak yang dapat dilihat publik bergantung pada jenis mana pembayaran kamu berpindah.
-- Hanya pembayaran dari **terlindungi ke terlindungi** yang menyembunyikan pengirim, penerima, dan jumlahnya.
-- Alamat terlindungi bukanlah satu kunci tunggal. Ini adalah sekumpulan kecil kunci, dan kamu dapat memberikan **akses baca-saja tanpa memberikan kemampuan untuk membelanjakan**.
-- viewing key **tidak dapat ditarik kembali** setelah kamu membagikannya.
+Di sebagian besar blockchain, kamu tidak punya pilihan. Semua yang kamu kirim bersifat publik selamanya, bagi siapa pun yang melihatnya.
 
----
-
-## Satu hal yang perlu kamu pahami terlebih dahulu
-
-Di sebagian besar blockchain, tidak ada pilihan yang bisa kamu buat. Semua yang kamu kirim bersifat publik, selamanya, bagi siapa saja yang melihatnya.
-
-Zcash justru memberimu sebuah pilihan. Pilihan tersebut dibuat dua kali: **sekali saat kamu memilih alamat mana yang akan dikirimi dana, dan sekali lagi saat kamu memutuskan siapa yang mendapatkan key untuk membaca riwayatmu.**
+Zcash memberimu pilihan. Pilihan itu dibuat dua kali: **sekali saat kamu memilih alamat tujuan pengiriman, dan sekali saat kamu memutuskan siapa yang mendapat kunci untuk membaca riwayatmu.**
 
 Gambar di bawah ini mencakup keduanya.
 
@@ -28,64 +18,167 @@ Gambar di bawah ini mencakup keduanya.
 
 ## Pilihan pertama: alamat mana
 
-Setiap pembayaran Zcash berpindah di antara dua alamat, dan masing-masing dapat bersifat transparan atau terlindungi. Hal ini menghasilkan empat jalur, dan setiap jalur membocorkan jumlah yang berbeda.
+Setiap Zcash payment berpindah antara dua alamat, dan masing-masing bisa transparan atau terlindungi. Ada empat jalur, dan masing-masing membocorkan informasi dalam jumlah yang berbeda.
 
-Polanya lebih sederhana dari kelihatannya: **apa pun yang menyentuh alamat transparan akan menjadi publik.** Pembayaran yang tetap berada di dalam pool terlindungi sepanjang prosesnya tidak mengungkapkan apa pun selain biayanya.
+<div className="hidden md:block">
 
-Hal ini paling penting saat kamu melakukan penarikan dari sebuah exchange. Banyak exchange hanya mengirim ke alamat transparan, sehingga penarikannya bersifat publik. Lindungi dana tersebut sendiri setelah tiba, sebelum kamu menggunakannya.
+| Dari | Ke | Pengirim | Penerima | Jumlah |
+| --- | --- | --- | --- | --- |
+| Transparan | Transparan | Publik | Publik | Publik |
+| Transparan | Terlindungi | Publik | Tersembunyi | Publik |
+| Terlindungi | Transparan | Tersembunyi | Publik | Publik |
+| Terlindungi | Terlindungi | Tersembunyi | Tersembunyi | Tersembunyi |
 
-Untuk melihat lebih dalam tentang apa sebenarnya yang dapat dibaca oleh sebuah explorer, lihat [Apa yang dapat dilihat oleh sebuah block explorer](/zcash-tech/what-a-block-explorer-can-see).
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Transparan ke Transparan**
+
+Pengirim: Publik
+
+Penerima: Publik
+
+Jumlah: Publik
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Transparan ke Terlindungi**
+
+Pengirim: Publik
+
+Penerima: Tersembunyi
+
+Jumlah: Publik
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Terlindungi ke Transparan**
+
+Pengirim: Tersembunyi
+
+Penerima: Publik
+
+Jumlah: Publik
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Terlindungi ke Terlindungi**
+
+Pengirim: Tersembunyi
+
+Penerima: Tersembunyi
+
+Jumlah: Tersembunyi
+
+</div>
+
+</div>
+
+Biaya selalu bersifat publik.
+
+Polanya lebih sederhana daripada kelihatannya: **apa pun yang bersentuhan dengan alamat transparan akan menjadi publik.** Pembayaran yang tetap berada di pool terlindungi dari awal hingga akhir hanya mengungkapkan biaya.
+
+Hal ini paling penting saat kamu menarik dana dari exchange. Banyak exchange hanya mengirim ke alamat transparan, sehingga penarikan tersebut bersifat publik. Lindungi dana itu sendiri begitu diterima, sebelum kamu membelanjakannya.
+
+Untuk penjelasan lebih mendalam tentang hal-hal yang dapat dibaca oleh penjelajah blok, lihat [Hal yang dapat dilihat oleh penjelajah blok](/zcash-tech/what-a-block-explorer-can-see).
 
 ---
 
-## Pilihan kedua: siapa yang mendapatkan kunci
+## Pilihan kedua: siapa yang mendapat kunci
 
-Privasi yang tidak akan pernah bisa kamu buka tidaklah berguna. Terkadang kamu perlu membuktikan sesuatu kepada akuntan, auditor, atau kantor pajak. Zcash menangani hal ini tanpa memintamu untuk melepaskan kendali.
+Privasi yang tidak bisa kamu buka bukanlah hal yang berguna. Terkadang kamu perlu membuktikan sesuatu kepada akuntan, auditor, atau kantor pajak. Zcash menangani hal ini tanpa memintamu melepaskan kendali.
 
-**spending key.** Dapat melihat segalanya dan memindahkan dana. Inilah uangnya. Ini tetap berada di tanganmu dan tidak pernah dibagikan kepada siapa pun, dengan alasan apa pun.
+<div className="hidden md:block">
 
-**Full Viewing Key.** Hanya baca. Menampilkan aktivitas masuk dan keluar serta saldo, tetapi tidak dapat membelanjakan satu zatoshi pun. Inilah yang kamu berikan kepada auditor atau akuntan.
+| Kunci | Fungsinya | Siapa yang mendapatkannya |
+| --- | --- | --- |
+| **Spending key** | Bisa melihat semuanya dan memindahkan dana. Inilah uangnya. | Tidak seorang pun. Kunci ini tetap bersamamu dan tidak pernah dibagikan, apa pun alasannya. |
+| **Full Viewing Key** | Hanya untuk membaca. Menampilkan aktivitas masuk dan keluar serta saldo, tetapi tidak bisa membelanjakan satu zatoshi pun. | Auditor atau akuntan. |
+| **Incoming Viewing Key** | Lebih terbatas lagi: hanya menampilkan pembayaran yang masuk. | Exchange atau pedagang yang perlu memastikan bahwa deposit telah diterima, sementara spending key tetap disimpan di perangkat keras yang tidak pernah terhubung ke internet. |
 
-**Incoming Viewing Key.** Lebih sempit lagi: ini hanya menunjukkan pembayaran yang masuk. Sebuah exchange atau merchant dapat menjalankan ini untuk mengonfirmasi bahwa deposit kamu telah sampai, sementara spending key tetap berada di perangkat keras yang tidak pernah terhubung ke internet.
+</div>
 
-Urutan itu penting. Berikan kunci paling sempit yang dapat menjalankan tugasnya, bukan kunci paling luas yang kebetulan kamu miliki.
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Spending key**
+
+Bisa melihat semuanya dan memindahkan dana. Inilah uangnya.
+
+*Siapa yang mendapatkannya:* Tidak seorang pun. Kunci ini tetap bersamamu dan tidak pernah dibagikan, apa pun alasannya.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Full Viewing Key**
+
+Hanya untuk membaca. Menampilkan aktivitas masuk dan keluar serta saldo, tetapi tidak bisa membelanjakan satu zatoshi pun.
+
+*Siapa yang mendapatkannya:* Auditor atau akuntan.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Incoming Viewing Key**
+
+Lebih terbatas lagi: hanya menampilkan pembayaran yang masuk.
+
+*Siapa yang mendapatkannya:* Exchange atau pedagang yang perlu memastikan bahwa deposit telah diterima, sementara spending key tetap disimpan di perangkat keras yang tidak pernah terhubung ke internet.
+
+</div>
+
+</div>
+
+Urutannya penting. Berikan kunci paling terbatas yang bisa memenuhi kebutuhan, bukan kunci paling luas yang kebetulan kamu miliki.
 
 ---
 
-## Bagian yang terlewatkan oleh pemula
+## Hal yang sering luput dari perhatian pemula
 
-**Viewing key tidak dapat dicabut.** Tidak ada tombol "batalkan berbagi". Begitu seseorang memilikinya, mereka dapat membaca alamat tersebut selama alamat itu masih ada. Jika kamu perlu memutuskan akses, kamu harus memindahkan dana kamu ke alamat baru.
+**Viewing key tidak bisa dicabut.** Tidak ada tombol “batalkan berbagi”. Setelah seseorang memilikinya, mereka bisa membaca alamat tersebut selama alamat itu masih ada. Jika kamu perlu memutus akses, pindahkan danamu ke alamat baru.
 
-**Biaya bersifat publik bahkan dalam pembayaran yang sepenuhnya terlindungi.** Jumlahnya disembunyikan; biayanya tidak.
+**Biaya tetap bersifat publik bahkan dalam pembayaran yang sepenuhnya terlindungi.** Jumlahnya tersembunyi, tetapi biayanya tidak.
 
-**Publik bersifat permanen.** Apa pun yang ditampilkan oleh chain hari ini, akan tetap ditampilkan dalam dua puluh tahun ke depan. Memutuskan untuk melakukan shielding pada pembayaran *setelah* kamu mengirimnya bukanlah sesuatu yang bisa kamu lakukan.
-
----
-
-## Mari kita praktikkan
-
-- Gunakan dompet yang melakukan shielding secara default, seperti [ZODL](https://zodl.com) atau [Zingo!](https://www.zingolabs.org/).
-- Lindungi dana ke dalam transaksi terlindungi segera setelah dana tiba dari exchange, sebelum digunakan.
-- Kirim ke alamat terlindungi kapan pun penerima mendukungnya.
-- Sebelum membagikan viewing key, tanyakan kunci mana yang paling kecil yang dapat menjawab pertanyaan yang diajukan.
+**Informasi publik bersifat permanen.** Apa pun yang ditampilkan blockchain hari ini akan tetap ditampilkan dua puluh tahun mendatang. Kamu tidak bisa memutuskan untuk melindungi pembayaran *setelah* mengirimkannya.
 
 ---
 
-## Sumber Daya
+## Terapkan dalam praktik
 
-- Menjelaskan viewing key (Electric Coin Company) dari [](https://electriccoin.co/blog/explaining-viewing-keys/)
-- Pengungkapan selektif dan viewing keys dari [ (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
-- [ZIP 310: viewing key](https://zips.z.cash/zip-0310)
-- Bagaimana cara kerja teknologi [ Zcash ](https://z.cash/technology/)
+- Gunakan dompet yang secara default melindungi dana, seperti [ZODL](https://zodl.com) atau [Zingo!](https://www.zingolabs.org/).
+- Lindungi dana segera setelah diterima dari exchange, sebelum dibelanjakan.
+- Kirim pembayaran ke alamat terlindungi kapan pun penerima mendukungnya.
+- Sebelum membagikan viewing key, tanyakan kunci mana yang paling terbatas untuk menjawab pertanyaan yang diajukan.
+
+---
+
+## Sumber
+
+- [Penjelasan tentang viewing key (Electric Coin Company)](https://electriccoin.co/blog/explaining-viewing-keys/)
+- [Pengungkapan selektif dan viewing key (Electric Coin Company)](https://electriccoin.co/blog/viewing-keys-selective-disclosure/)
+- [ZIP 310: Viewing key](https://zips.z.cash/zip-0310)
+- [Cara kerja teknologi Zcash](https://z.cash/technology/)
 
 ## Halaman terkait
 
-- Dasar-dasar [Zcash](/start-here/what-is-zec-and-zcash)
-- Panduan pengguna baru [Zcash](/start-here/new-user-guide)
-- Apa yang dapat dilihat oleh block explorer [](/zcash-tech/what-a-block-explorer-can-see)
-- viewing keys [](/zcash-tech/viewing-keys)
-- Transaksi [](/using-zcash/transactions)
+- [Dasar-dasar Zcash](/start-here/what-is-zec-and-zcash)
+- [Panduan pengguna baruZcash](/start-here/new-user-guide)
+- [Hal yang dapat dilihat oleh penjelajah blok](/zcash-tech/what-a-block-explorer-can-see)
+- [Viewing key](/zcash-tech/viewing-keys)
+- [Transaksi](/using-zcash/transactions)
 
 ---
 
-*Jika kamu ingin menambahkan atau menyarankan pengeditan pada halaman wiki ini, silakan buka repo [ZecHub GitHub](https://github.com/ZecHub/zechub) dan ajukan pull request.*
+*Jika kamu ingin menambahkan atau menyarankan suntingan untuk halaman wiki ini, kunjungi repo [ZecHub GitHub dan ajukan pull request.](https://github.com/ZecHub/zechub)*

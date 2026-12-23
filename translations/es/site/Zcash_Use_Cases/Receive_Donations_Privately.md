@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Recibe donaciones con privacidad [privacy] usando Zcash
+# Recibe donaciones de forma privada con Zcash
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Principiante - 5 min
-</span>
+<span>Principiante - 5 min</span>
 
+Acepta donaciones sin publicar tu saldo, quiénes te apoyan ni tu historial. En la mayoría de las cadenas de bloques, cualquiera que vea tu dirección puede consultar las tres cosas. Una dirección blindada de Zcash las mantiene privadas. Esta guía está dirigida a creadores, colaboradores de proyectos de código abierto, comunidades y a cualquiera que recaude apoyo en línea.
 
-## En resumen
+## Por qué recibir donaciones blindadas
 
-- Usa una **dirección blindada [shielded] (z)**
-- Nunca compartas públicamente una dirección transparente [transparent] (t)
-- Anima a los donantes a enviar desde billeteras [wallet] blindadas
-- Evita vincular tu identidad con transacciones [transactions]
+Una dirección pública para donaciones expone tu saldo, quién te envió dinero y todos los pagos que has recibido. Eso deja a tus colaboradores a la vista del público y facilita la vigilancia o que sean objeto de ataques.
 
-<br/>
+Las transacciones blindadas de Zcash ocultan al emisor, al receptor y el monto, para que puedas recibir apoyo sin exponer tu grafo financiero.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> ¿Para quién es esto?
-- Creadores que aceptan donaciones
-- Colaboradores de código abierto
-- Comunidades que recaudan fondos
-- Cualquier persona que quiera apoyo financiero privado
+## Qué necesitas
 
-<br/>
+- Una billetera que admita direcciones blindadas, como Zodl o Zingo!. Consulta [directorio de billeteras](/wallets) para obtener más información.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> El problema
-
-La mayoría de las criptomonedas exponen todo:
-- El saldo de tu billetera
-- Quién te envió dinero
-- Todo tu historial de transacciones
-
-Esto crea riesgos graves:
-- Pérdida de privacidad financiera
-- Ser objetivo o estar bajo vigilancia
-- Exposición pública de los donantes
-
-<br/>
-
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> ¿Por qué Zcash?
-
-Las transacciones blindadas de Zcash ocultan:
-- La dirección del remitente
-- La dirección del receptor
-- El importe de la transacción
-
-Esto te permite recibir fondos **sin exponer tu red financiera**.
-
-<br/>
-
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Lo que necesitas
-
-- Una billetera de Zcash que admita direcciones blindadas:
-  - Zodl
-  - Zingo!
-  - Otras billeteras compatibles
-
-<br/>
-
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Guía paso a paso
+## Cómo recibir donaciones
 
 ### Paso 1: Crea una dirección blindada
-Abre tu billetera y genera una **dirección z**.
-Normalmente comienza con: `zs...`
 
+Abre tu billetera y crea una dirección unificada con un receptor blindado. Las direcciones unificadas empiezan con `u1`. Las direcciones blindadas antiguas que empiezan con `zs` siguen funcionando, pero las billeteras nuevas usan direcciones unificadas.
 
-### Paso 2: Comparte solo tu dirección blindada
+### Paso 2: Publica solo la dirección blindada
 
-- Publica tu dirección z en:
-  - Sitio web
-  - Redes sociales
-  - Páginas de donaciones
+Inclúyela en tu sitio web, tus perfiles en redes sociales y tu página de donaciones, como texto y como código QR. Nunca publiques una dirección transparente, que empieza con `t1` o `t3`. Las direcciones transparentes muestran todos los pagos que recibes.
 
-**NO compartas una dirección transparente (t).**
+### Paso 3: Indica a los donantes cómo enviar
 
-### Paso 3: Orienta a los donantes (opcional, pero recomendado)
+Pide a tus colaboradores que envíen fondos desde una billetera blindada. Si un donante envía fondos desde una dirección transparente, expone su propia dirección y el monto, aunque tu saldo siga siendo privado. Si puedes, añade una nota breve a tu página, porque algunos exchanges solo permiten retirar ZEC a direcciones transparentes.
 
-Anima a los donantes a:
-- Usar billeteras que admitan transacciones blindadas
-- Enviar desde pools [pools] blindados (no transparentes)
+### Paso 4: Invita a incluir una nota opcional
 
-### Paso 4: Mantén una higiene básica de privacidad
+Los donantes pueden adjuntar una nota cifrada a un pago blindado, por ejemplo, un nombre o un mensaje. Indica que es opcional y que solo tú puedes leerla.
 
-- Evita reutilizar la misma dirección entre identidades no relacionadas
-- No asocies públicamente tu dirección con tu identidad personal, salvo que sea necesario
+### Paso 5: Mantén tu dirección separada de tu identidad
 
-<br/>
+No publiques la dirección junto a datos personales que quieras mantener separados. Usa una dirección distinta para proyectos o comunidades que no estén relacionados, para que no se pueda vincular a un grupo de donantes con otro.
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Errores comunes que debes evitar
+## Errores comunes que debes evitar
 
-- Compartir una dirección transparente (t)  
-- Publicar tu billetera junto a tu identidad personal  
-- Aceptar fondos de fuentes transparentes sin blindarlos  
-- Reutilizar la misma dirección en varios contextos  
+- **Compartir una dirección transparente.** Todos tus pagos entrantes se hacen públicos.
+- **Publicar la dirección junto a tu identidad personal.** Cualquiera podrá vincularte con la billetera.
+- **Reutilizar una dirección para causas que no están relacionadas.** Vincula a esos públicos entre sí.
+- **Ignorar a quienes envían fondos desde direcciones transparentes.** El lado del pago correspondiente al emisor es público, así que indica a los donantes cómo enviar fondos de forma blindada.
 
-<br/>
+## Relacionado
 
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Resultado
-
-Puedes:
-- Recibir donaciones de forma privada
-- Proteger a quienes te apoyan
-- Evitar exponer tu actividad financiera
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Contenido relacionado
-
-- [Lo que puede ver un explorador de bloques block](/zcash-tech/what-a-block-explorer-can-see)
+- [Lo que puede ver un explorador de bloques](/zcash-tech/what-a-block-explorer-can-see)
 - [Billeteras](/wallets)
+- [Aceptar donaciones privadas como organización sin fines de lucro de EE. UU.](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-<br/>
+## Progreso
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> Progreso
-
-**Paso 1 de 6**
+**Paso 1 de 8**
 
 Has aprendido a recibir fondos de forma privada.
 
-<br/>
-
 ## Siguiente paso
 
-Continúa tu recorrido:
-
-- [Envía dinero sin vincular tu identidad](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Enviar dinero sin vincular la identidad](/zcash-use-cases/send-money-without-linking-identity)

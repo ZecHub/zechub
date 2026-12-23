@@ -1,128 +1,60 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Zcash ile Bağışları Gizlilik İçinde Alın
+# Zcash ile Bağışları Gizlilik İçinde Alın
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Başlangıç - 5 dk
-</span>
+<span>Başlangıç düzeyi - 5 dk</span>
 
+Bakiyenizi, destekçilerinizi veya işlem geçmişinizi yayımlamadan bağış kabul edin. Çoğu blokzincirde adresinizi gören herkes bu 3 bilginin tamamını okuyabilir. Korumalı (shielded) Zcash adresi bunları gizli tutar. Bu kılavuz içerik üreticileri, açık kaynak katkıcıları, topluluklar ve çevrimiçi destek toplayan herkes içindir.
 
-## Kısaca
+## Korumalı bağışlar neden tercih edilmeli
 
-- **Korumalı (z) adres** kullanın
-- Şeffaf (t) adresinizi asla herkese açık şekilde paylaşmayın
-- Bağışçıları korumalı cüzdanlardan gönderim yapmaya teşvik edin
-- Kimliğinizi işlemlerle ilişkilendirmekten kaçının
+Herkese açık bir bağış adresi bakiyenizi, size kimin para gönderdiğini ve şimdiye kadar aldığınız tüm ödemeleri açığa çıkarır. Bu, destekçilerinizi herkesin görebileceği hâle getirir ve gözetlenmelerine veya hedef alınmalarına yol açabilir.
 
-<br/>
+Korumalı Zcash işlemleri göndericiyi, alıcıyı ve tutarı gizler; böylece finansal ağınızı açığa çıkarmadan destek alabilirsiniz.
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Bu kimler için?
-- Bağış kabul eden içerik üreticileri
-- Açık kaynak katkıcıları
-- Fon toplayan topluluklar
-- Özel finansal destek isteyen herkes
+## Gerekenler
 
-<br/>
+- Korumalı adresleri destekleyen Zodl veya Zingo! gibi bir cüzdan. Daha fazla seçenek için [cüzdan dizinine](/wallets) bakın.
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Sorun
+## Bağış alma
 
-Çoğu kripto para her şeyi açığa çıkarır:
-- Cüzdan bakiyeniz
-- Size kimin para gönderdiği
-- Tüm işlem geçmişiniz
+### 1. Adım: Korumalı bir adres oluşturun
 
-Bu durum ciddi riskler doğurur:
-- Finansal gizliliğin kaybı
-- Hedef alınma veya gözetim
-- Bağışçıların herkese açık şekilde ortaya çıkması
+Cüzdanınızı açın ve korumalı bir alıcı içeren birleşik bir adres (unified address) oluşturun. Birleşik adresler `u1` ile başlar. `zs` ile başlayan eski korumalı adresler hâlâ çalışır, ancak yeni cüzdanlar birleşik adresler kullanır.
 
-<br/>
+### 2. Adım: Yalnızca korumalı adresi yayımlayın
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Neden Zcash?
+Adresi web sitenize, sosyal medya profillerinize ve bağış sayfanıza hem metin hem de QR kodu olarak ekleyin. `t1` veya `t3` ile başlayan şeffaf adresleri asla yayımlamayın. Şeffaf adresler aldığınız tüm ödemeleri gösterir.
 
-Zcash korumalı işlemler şunları gizler:
-- Gönderen adresi
-- Alıcı adresi
-- İşlem tutarı
+### 3. Adım: Bağışçılara nasıl göndereceklerini söyleyin
 
-Bu sayede **finansal ağınızı açığa çıkarmadan** para alabilirsiniz.
+Destekçilerden korumalı bir cüzdandan gönderim yapmalarını isteyin. Şeffaf bir adresten gönderim yapan bağışçı, bakiyeniz gizli kalsa bile kendi adresini ve tutarı açığa çıkarır. Mümkünse sayfanıza kısa bir not ekleyin; çünkü bazı borsalar yalnızca ZEC tutarını şeffaf adreslere çeker.
 
-<br/>
+### 4. Adım: İsteğe bağlı bir memo eklemelerini söyleyin
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Gerekenler
+Bağışçılar korumalı bir ödemeye, örneğin adlarını veya mesajlarını içeren şifrelenmiş bir memo ekleyebilir. Bunun isteğe bağlı olduğunu ve yalnızca sizin okuyabileceğinizi belirtin.
 
-- Korumalı adresleri destekleyen bir Zcash cüzdan:
-  - Zodl
-  - Zingo!
-  - Desteklenen diğer cüzdanlar
+### 5. Adresinizi kimliğinizden ayrı tutun
 
-<br/>
+Birbirinden ayrı tutmak istediğiniz kişisel bilgilerinizin yanında adresinizi paylaşmayın. Farklı projeler veya topluluklar için ayrı adresler kullanın; böylece bir grup bağışçının diğerine bağlanması önlenir.
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Adım Adım Kılavuz
+## Kaçınılması Gereken Yaygın Hatalar
 
-### 1. Adım: Korumalı Bir Adres Oluşturun
-Cüzdanınızı açın ve bir **z-adres** oluşturun.
-Bu adres genellikle şu şekilde başlar: `zs...`
+- **Şeffaf bir adres paylaşmak.** Gelen tüm ödemeleriniz herkese açık hâle gelir.
+- **Adresi kişisel kimliğinizin yanında yayımlamak.** Bu, herkesin sizi cüzdanla ilişkilendirmesine olanak tanır.
+- **Birbiriyle ilgisi olmayan amaçlar için aynı adresi kullanmak.** Bu, farklı kitleleri birbiriyle ilişkilendirir.
+- **Şeffaf adreslerden gönderim yapanları dikkate almamak.** Ödemenin onların tarafı herkese açıktır; bu yüzden bağışçılara korumalı gönderim yapmalarını söyleyin.
 
-
-### 2. Adım: Yalnızca Korumalı Adresinizi Paylaşın
-
-- z-adresinizi şuralarda paylaşın:
-  - Web sitesi
-  - Sosyal medya
-  - Bağış sayfaları
-
-**Şeffaf (t) adresinizi paylaşmayın.**
-
-### 3. Adım: Bağışçılara Yol Gösterin (İsteğe Bağlı, Ancak Önerilir)
-
-Bağışçıları şunları yapmaya teşvik edin:
-- Korumalı işlemleri destekleyen cüzdanları kullanmak
-- Korumalı havuzlardan (şeffaf havuzlardan değil) göndermek
-
-### 4. Adım: Temel Gizlilik Alışkanlıklarını Sürdürün
-
-- Aynı adresi birbiriyle ilgisiz kimliklerde tekrar kullanmaktan kaçının
-- Gerekli olmadıkça adresinizi kişisel kimliğinizle herkese açık biçimde ilişkilendirmeyin
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kaçınılması Gereken Yaygın Hatalar
-
-- Şeffaf (t) bir adres paylaşmak  
-- Cüzdanınızı kişisel kimliğinizle birlikte paylaşmak  
-- Şeffaf kaynaklardan gelen fonları korumaya almadan kabul etmek  
-- Aynı adresi birden fazla bağlamda tekrar kullanmak
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Sonuç
-
-Şunları yapabilirsiniz:
-- Bağışları gizlilik içinde almak
-- Destekçilerinizi korumak
-- Finansal faaliyetlerinizi açığa çıkarmaktan kaçınmak
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> İlgili
+## İlgili
 
 - [Bir Blok Gezgini Neleri Görebilir](/zcash-tech/what-a-block-explorer-can-see)
 - [Cüzdanlar](/wallets)
+- [ABD’de Kâr Amacı Gütmeyen Bir Kuruluş Olarak Gizli Bağışları Kabul Etme](/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
 
-<br/>
+## İlerleme
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> İlerleme
-
-**6 adımın 1. adımı**
+**8 adımın 1. adımı**
 
 Fonları gizlilik içinde nasıl alacağınızı öğrendiniz.
 
-<br/>
-
 ## Sonraki Adım
 
-Yolculuğunuza devam edin:
-
-- [Kimliğinizi İlişkilendirmeden Para Gönderin](/zcash-use-cases/send-money-without-linking-identity)
-  
-<br/>
+- [Kimliği Bağlamadan Para Gönderin](/zcash-use-cases/send-money-without-linking-identity)

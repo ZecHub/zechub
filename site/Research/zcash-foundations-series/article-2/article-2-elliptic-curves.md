@@ -6,10 +6,10 @@
 ### A one-way street built from points on a curve
 
 > **Series:** *Zcash from First Principles* . **Article 2 . Elliptic Curves**
-> **Audience:** newcomers. We assume only [Article 1 (finite fields)](article-1-finite-fields.md): arithmetic that wraps around mod a prime. No other background needed.
+> **Audience:** newcomers. We assume only [Article 1 (finite fields)](../article-1/article-1-finite-fields): arithmetic that wraps around mod a prime. No other background needed.
 > **What you'll leave with:** an intuitive and correct picture of elliptic curves, the "trapdoor" that makes them useful, and exactly how Zcash turns them into keys and commitments.
 
-[Article 1](article-1-finite-fields.md) gave us a perfect playground for arithmetic: the finite field. But a field on its own is just numbers. To build keys and the "sealed envelopes" from [Article 0](article-0-shielded-transaction.md), Zcash needs an object with a special, one-directional kind of difficulty: easy to compute forwards, practically impossible to reverse. That object is an **elliptic curve**. This article builds it from the ground up, intuition before algebra.
+[Article 1](../article-1/article-1-finite-fields) gave us a perfect playground for arithmetic: the finite field. But a field on its own is just numbers. To build keys and the "sealed envelopes" from [Article 0](../article-0/article-0-shielded-transaction), Zcash needs an object with a special, one-directional kind of difficulty: easy to compute forwards, practically impossible to reverse. That object is an **elliptic curve**. This article builds it from the ground up, intuition before algebra.
 
 ---
 

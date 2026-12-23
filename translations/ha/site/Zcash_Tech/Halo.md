@@ -1,148 +1,90 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Halo.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Halo
 
-## A Taƙaice
+Halo wata hanya ce ta tabbatar da cewa an yi lissafi daidai ba tare da bayyana bayanan da ke bayansa ba, kuma ba tare da buƙatar taron sirri na kafa tsarin ba. Sean Bowe ne ya gano shi a Electric Coin Company, kuma aiwatarwarsa ta samarwa, Halo 2, ita ce tsarin proof na pool mai kariya ta sirri [shielded] na Zcash's Orchard.
 
-Halo tsari ne na proof na zero-knowledge mai maimaituwa (ZKP) wanda aka gano ba tare da buƙatar amincewa da wani ɓangare ba, daga hannun Sean Bowe a Electric Coin Co. Yana kawar da buƙatar taron kafa amintattun ma'aunai, kuma yana sa haɗa proofs masu maimaituwa ya zama mai amfani, wanda shi ne tushen tsarin haɓaka iya aiki da tsaro na yanzu na Zcash.
+## Takaitaccen bayani
 
-- **Abin da yake:** ginin zk-SNARK mai ingantaccen maimaituwa ba tare da taron kafa amintattun ma'aunai ba.
-- **Dalilin muhimmancinsa:** pool mai kariya ta sirri na Zcash ta Orchard, wanda aka kunna tare da NU5 a 2022, yana aiki da Halo 2 — aiwatarwar wannan bincike da ake amfani da ita a aikace.
-- **Muhimmin fasali:** Babu “sharar guba” da taron kafa ma'aunai ke haifarwa, kuma proofs na iya tabbatar da wasu proofs kusan marasa iyaka.
-- **Lasisi:** Halo 2 buɗaɗɗen tushe ne a ƙarƙashin lasisin [MIT da Apache 2.0](https://github.com/zcash/halo2#readme), don haka kowa a cikin tsarin halittu zai iya gina abu a kansa.
+- Halo tsarin proof ne na zero-knowledge (zk-SNARK) wanda ba ya buƙatar taron kafa amintattun ma'aunai [trusted setup], kuma yana goyon bayan recursion.
+- Sean Bowe ne ya gano shi (takardar [Halo](https://eprint.iacr.org/2019/1021.pdf)); Halo 2 ita ce aiwatarwar Rust.
+- Zcash na amfani da Halo 2 a pool na Orchard, wanda aka kunna tare da NU5 a ranar 31 ga Mayu, 2022 (ana iya kashe kuɗi kawai tun daga Ironwood, NU6.3).
+- An wallafa shi a matsayin buɗaɗɗen manhaja ƙarƙashin [MIT da Apache 2.0](https://github.com/zcash/halo2#readme).
 
----
+## Abin da ya faru a 2026
 
-## Bayani na Asali
+Halo 2 ta fuskanci babban lamari na tsaro na farko a 2026. A ranar 29 ga Mayu, masu bincike sun gano kuskuren ingancin tabbatarwa a cikin da'irar Orchard: an rasa wani sharadi a cikin na'urar da ke yin ninkawar scalar mai tushe mai canzawa (CVE-2026-54496). A ka'ida, hakan ya ba mai tabbatarwa marar gaskiya damar ƙirƙirar proof mai kama da ingantacce, wanda zai iya samar da kuɗi ko sace su a cikin pool na Orchard. Kuskuren ya kasance tun lokacin da aka kunna NU5 a 2022. Babu wata shaida da ke nuna an taɓa yin amfani da shi.
 
-Halo tsari ne na proof na zero-knowledge mai maimaituwa wanda aka gano ba tare da buƙatar amincewa da wani ɓangare ba, daga hannun Sean Bowe a Electric Coin Co. Yana kawar da buƙatar taron kafa amintattun ma'aunai, kuma yana ba da damar ƙara ƙarfin sarkar tubalan ta Zcash. Halo shi ne tsarin proof na zero-knowledge na farko da yake da inganci kuma mai maimaituwa — kuma ana ɗaukarsa a matsayin babban ci gaba na kimiyya.
+- **2 ga Yuni:** Wani rarrabuwar hanyar sadarwa mai laushi (soft fork) na gaggawa ya dakatar da mu'amalolin kudi na Orchard.
+- **3 ga Yuni:** [NU6.2](/zcash-tech/nu6-2) ta gyara da'irar (`halo2_gadgets` 0.5.0 da `orchard` 0.14.0) kuma ta sake kunna Orchard.
+- **28 ga Yuli:** [Ironwood (NU6.3)](/zcash-tech/ironwood) ta ƙara sabon pool, kuma an mayar da Orchard zuwa kashe kuɗi kawai.
 
-![halo](/content-images/_unavailable.svg "halo")
+Sanarwar tsaro da aka wallafa ta bayyana cewa an rasa wani sharadi a cikin wata na'urar da'ira. Ta kuma lura cewa tsarin daidaita kudin shiga da fita [turnstile] ya takaita illar, ta hanyar iyakance adadin kuɗin da zai iya fita daga pool. A watan Yuli na 2026, zkSecurity ta wallafa wani [binciken lambar da aka gyara](https://reports.zksecurity.xyz/reports/zcash-orchard/) (orchard 0.14.0 da halo2_gadgets 0.5.0), wanda Tachyon Foundation ta ɗauki nauyinsa, kuma rahotonsa ya bayyana cewa abubuwan da aka gano ba su shafi tsaron tsarin Orchard da aka tura ba.
 
-### Abubuwa biyu da suka ƙunsa
-
-- **Tsarin commitment na gajeren polynomial.** Yana ba mai yin commitment damar yin commitment ga polynomial da ɗan gajeren rubutu, wanda mai tabbatarwa zai iya amfani da shi wajen tabbatar da ƙimomin da aka yi ikirarin cewa polynomial ɗin da aka yi wa commitment ya bayar.
-- **Tabbacin Oracle na hulɗar polynomial.** Mai tabbatarwa yana tambayar mai tabbatar da hujja (algorithm) ya buɗe dukkan commitments a wuraren da ya zaɓa, ta amfani da tsarin commitment na polynomial, sannan ya duba cewa daidaiton ya tabbata a tsakaninsu.
+## Dalilin da ya sa Halo yake da muhimmanci
 
 ### Babu taron kafa amintattun ma'aunai
 
-Wasu gine-ginen zk-SNARK, kamar Groth16, suna buƙatar taron kafa amintattun ma'aunai don samar da sigogin jama'a, waɗanda galibi ake kira common reference string (CRS). Ana raba CRS da masu tabbatar da hujja da masu tabbatarwa; ba shi ne sirrin da dole ne a lalata ba. Dole ne a zubar da kayan sirrin tsaka-tsaki (“sharar guba”) da irin wannan taro ya samar. Ƙididdigar ɓangarori da yawa mai tsaro na iya rarraba wannan amana: taron zai kasance mai tsaro idan aƙalla mahalarci ɗaya ya bi ƙa'idar aiki kuma ya lalata gudummawar sirrinsa. Duba ECC [bayanin sigogin jama'a da sharar guba](https://zodl.com/snark-parameters/).
+Pool na Zcash na baya sun yi amfani da tsarin proof (BCTV14 don Sprout, Groth16 don Sapling) waɗanda ke buƙatar taro na lokaci ɗaya don ƙirƙirar sigogin jama'a. Idan an taɓa riƙe sirrin da ke bayan waɗannan sigogi, wato …gurbataccen sirri…, wani zai iya ƙirƙirar proofs na bogi. An gudanar da tarukan cikin kulawa, amma duk da haka sun bukaci kowa ya amince cewa an lalata sirrin.
 
-Rukunin ZEC masu kariya ta sirri na farko na Zcash, wato Sprout da na Sapling, sun yi amfani da tsarin tabbatarwa da ke buƙatar taron kafa amintattun ma'aunai, wato BCTV14 da Groth16 bi da bi. Sigogin jama'arsu har yanzu suna nan don tabbatar da hujja da tantancewa. Abin damuwa shi ne ko an riƙe kayan sirrin taron, wanda zai iya ba da damar ƙirƙirar proofs na ƙarya; wallafa CRS ɗin da kansa abu ne da ake sa ran yi, kuma hakan ba ya tona kayan sirrin.
+Halo ya kawar da wannan mataki. Babu taro kuma babu sirri, don haka babu abin da za a lalata, kuma babu haɗarin da za a sake fuskanta yayin haɓakawa na gaba.
 
-Halo yana haɗa proofs masu maimaituwa da tsarin commitment na polynomial da ya dogara da hujjar samfurin ciki. Sigogin jama'arsa ba sa buƙatar taron kafa amintattun ma'aunai ko lalata sirrin hanyar shiga ta ɓoye. Littafin [Halo 2 ya bayyana waɗannan sigogin rukuni na jama'a](https://zcash.github.io/halo2/background/pc-ipa.html#setup). Wannan ya bambanta da mayar da tsarin reference mai tsari da taro ya samar zuwa wanda za a iya ingantawa.
+### Recursion
 
-Kawar da wannan buƙata ta taron kafa amintattun ma'aunai yana nufin ba a dogara da lalata kayan sirrin taro don proofs na Halo. Wannan ba ya tabbatar da cewa ba a yi wa wani taron Sprout ko Sapling na baya kutse ba, kuma ba ya tabbatar da cewa duk sauye-sauyen ƙa'idar aiki na gaba suna da tsaro. Proofs masu maimaituwa suna tabbatar da lissafin da aka tsara a cikin da'irorinsu, bisa zato na tsarin proof ɗin. Da'irori da aiwatarwa masu inganci har yanzu suna da muhimmanci; bayanin tura tsarin ECC na [Halo 2](https://zodl.com/technical-explainer-halo-on-zcash/) ya bayyana haɗarin sabbin kurakurai ko matsalolin ƙira.
+Haɗa proofs ta hanyar recursion yana nufin proof ɗaya na iya tabbatar da wasu proofs, don haka yawan aikin da aka tabbatar zai koma ƙaramin proof guda ɗaya da ake iya tantancewa da sauri. Kafin Halo, wannan yana buƙatar taron kafa amintattun ma'aunai ko kuma yawan lissafi.
 
-[Bayanin Sean Bowe a Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+Babbar dabarar Halo ita ce **rage nauyin lissafi ta hanyar haɗawa cikin matakai**: tana ta haɗa lokuta da dama na matsaloli masu wahala a zagayen elliptic curves, don proofs su iya yin tunani a kansu yadda ya kamata.
 
----
+Ga misalin yadda za a fahimce shi: kowace sabuwar hatimi tana tabbatar da tarin hatiman da ke ƙasanta, don haka duba ta ƙarshe kaɗai ya isa a amince da dukan tarin.
 
-## Misali na Hoto / Kamantawa
+## Yadda Halo 2 ke aiki
 
-### Sarkar masu shaida
+Halo 2 tana mayar da ra'ayin Halo zuwa ɗakin karatu na Rust mai amfani, wanda aka gina da sassa uku:
 
-Ku yi tunanin proof na zk-SNARK na yau da kullum kamar takardar da aka tabbatar da hatimi: hatimi ɗaya, tantancewa ɗaya, an gama. Yanzu ku yi tunanin kuna buƙatar tabbatar da cewa tarin takardu dubu goma ingantattu ne. Idan babu maimaituwa, mai tantancewa zai duba kowane hatimi.
+1. **Tsarin commitment na polynomial** (hujjar inner product). Yana ba mai tabbatarwa damar ɗaure kansa ga polynomial da wata gajeriyar ƙima, sannan daga baya ya tabbatar da sakamakon da polynomial ɗin ke bayarwa a wuraren da mai tantancewa ya zaɓa.
+2. **Tsarin proof irin na PLONK.** Yana ba masu ƙira sassauci sosai wajen gina ingantattun aiwatarwa bisa buƙatun manhaja.
+3. **Tsarin tara proofs.** Ana ƙara kowane sabon proof a cikin wani abu da ake kira accumulator, kuma kowane ƙari yana yin la'akari da yanayin da ya gabata. Duba accumulator na yanzu yana tabbatar da kowane proof na baya ta hanyar induction.
 
-Halo yana mayar da kowace takardar da aka tantance zuwa hatimi a kan takarda ta *gaba*, har sai duk tarin ya koma takarda guda ɗaya mai hatimi guda ɗaya. Duba takarda ta ƙarshe ya isa a amince da dukan chain — kuma mafi muhimmanci, mai tabbatar da Halo (tsarin tabbatarwa) yana ƙirƙirar hatimominsa da kansa ba tare da buƙatar wata hukuma ta waje ta kafa masa hatimi ba.
+![Halo puzzle: how repeated proofs collapse into one](/content-images/Halo-puzzle-03-1024x517-e034023d10.webp)
 
-### Dalilin da ya sa kawar da taron kafa amintattun ma'aunai yake da muhimmanci
+![Accumulation: each new proof folds into the accumulator that carries all earlier checks](/content-images/l4HrYgE-1ea7bc32f7.webp)
 
-A tsofaffin tsarin da ke buƙatar taron kafa amintattun ma'aunai, “hatimi” na jama'a (CRS) yana fitowa daga wani taro. Dole ne mahalarta su lalata kayan sirrin tsaka-tsaki nasu yayin da suke barin sigogin jama'a a wurin. Halo yana kauce wa wannan taro da sirrin hanyar shiga ta ɓoyensa. Wannan ba ya kawar da buƙatar kare maballin kashe kudi na masu amfani ko duba zato da aiwatarwar tsarin proof ɗin.
+## Inda ake amfani da Halo
 
----
+**Zcash.** Pool mai kariya ta sirri na Orchard yana amfani da Halo 2. [Project Tachyon](/zcash-tech/project-tachyon) yana amfani da bayanai masu ɗauke da proofs, wata dabara da recursion na Halo ya sa ta zama mai amfani, don ƙara ƙarfin tantancewa.
 
-## Cikakken Bayani
+**Sauran ayyuka.** Halo 2 buɗaɗɗen manhaja ne ƙarƙashin MIT da Apache 2.0, don haka kowa na iya gina wani abu a kansa. A 2021, Electric Coin Company ta sanar da yarjejeniya da Protocol Labs, Filecoin Foundation da Ethereum Foundation don nazarin bincike da haɓaka Halo ([sanarwa](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)). Wannan shafi bai jera ayyukan da ke amfani da shi a yau ba.
 
-### Proofs masu maimaituwa
+## Kurakuran fahimta da aka saba yi
 
-Haɗa proofs masu maimaituwa yana ba proof guda ɗaya damar tabbatar da ingancin wasu proofs kusan marasa iyaka, tare da matse yawan lissafi (da bayanai) mai yawa. Wannan muhimmin ɓangare ne na haɓaka iya aiki, domin yana ba wa network damar faɗaɗa a kwance yayin da ƙananan rukunin mahalarta ke ci gaba da amincewa da ingancin sauran network ɗin.
-
-Kafin Halo, samun damar haɗa proofs masu maimaituwa yana buƙatar kuɗin lissafi mai yawa da taron kafa amintattun ma'aunai. Ɗaya daga cikin muhimman abubuwan da aka gano ita ce dabara mai suna **raba kuɗin lissafi a matakai**: haɗa proofs masu maimaituwa ta amfani da tsarin commitment na polynomial bisa hujjar samfurin ciki, wanda ya inganta saurin aiki sosai tare da kauce wa buƙatar taron kafa amintattun ma'aunai.
-
-Takardar [Halo](https://eprint.iacr.org/2019/1021.pdf) ta yi cikakken bayani kan wannan tsarin commitment na polynomial, kuma ta gano cewa akwai sabuwar dabara ta haɗa abubuwa a cikinsa. Wannan dabara tana ba da damar tantance proofs masu yawa da aka ƙirƙira daban-daban kusan da saurin tantance proof guda ɗaya. Ita kaɗai, wannan ta riga ta samar da madadin da ya fi na baya zk-SNARKs da aka yi amfani da shi a Zcash.
-
-### Halo 2
-
-Halo 2 aiwatarwa ce ta zk-SNARK mai saurin aiki, wadda aka rubuta da Rust, kuma ke kawar da buƙatar taron kafa amintattun ma'aunai tare da shimfiɗa tubalin haɓaka iya aiki a Zcash.
-
-<a href="">
-    <img src="/content-images/Halo-puzzle-03-1024x517-e034023d10.webp" alt="" width="500" height="300"/>
-</a>
-
-Ya ƙunshi faɗaɗa wannan hanya zuwa abin da ake kira **tsarin tara proofs**. Wannan tsarawa ya nuna yadda raba kuɗin lissafi a matakai ke aiki a zahiri: ta hanyar ƙara proofs cikin wani abu da ake kira **mai tara proofs**, inda kowane proof yake nazarin yanayin mai tara proofs na baya, za a iya duba dukkan proofs na baya (ta amfani da hujjar mataki-mataki) ta hanyar duba yanayin mai tara proofs na yanzu kawai.
-
-<a href="">
-    <img src="/content-images/l4HrYgE-1ea7bc32f7.webp" alt="" width="500" height="300"/>
-</a>
-
-A lokaci guda, wasu ƙungiyoyi da dama sun gano Polynomial IOPs da suka fi Sonic inganci (wanda aka yi amfani da shi a Halo 1), kamar Marlin. Mafi inganci a cikin waɗannan ƙa'idodin aiki shi ne PLONK, wanda ke ba da sassauci sosai wajen ƙera aiwatarwa masu inganci bisa buƙatun takamaiman aikace-aikace, kuma yake sa lokacin tabbatar da hujja ya fi na Sonic sau 5.
-
-[Bayanin PLONK](https://www.youtube.com/watch?v=P1JeN30RdwQ)
-
-### Halo a faɗin tsarin halittu
-
-Electric Coin Company ya kulla yarjejeniya da Protocol Labs, Gidauniyar Filecoin, da Gidauniyar Ethereum don bincika ayyukan bincike da ci gaban Halo, har da yadda za a iya amfani da fasahar a network ɗinsu daban-daban. Yarjejeniyar na da nufin samar da ƙarin ƙarfin sarrafawa, haɗin kai tsakanin tsarin halittu, da sirrin kudi a faɗin tsarin halittu da Web 3.0.
-
-Bugu da ƙari, Halo 2 yana ƙarƙashin lasisin buɗaɗɗen tushe na [MIT da Apache 2.0](https://github.com/zcash/halo2#readme), wanda ke nufin kowa a cikin tsarin halittu zai iya amfani da tsarin tabbatar da hujja wajen gina abubuwa.
-
-**Filecoin.** Tun lokacin da aka tura shi, an fara amfani da ɗakin karatu na halo2 a ayyuka kamar zkEVM, kuma akwai yuwuwar haɗa Halo 2 cikin tsarin proof na Injin Ƙirƙira na Filecoin. Filecoin na buƙatar proofs masu tsada da dama na sararin lokaci da kuma proofs na kwafi; Halo 2 yana da muhimmiyar rawa wajen matse amfani da sarari da kuma inganta haɓaka ƙarfin network. Bidiyon Gidauniyar [Filecoin tare da Zooko](https://www.youtube.com/watch?v=t4XOdagc9xw). Haka kuma, tsarin halittun biyu za su amfana idan za a iya biyan kuɗin ajiyar Filecoin da ZEC, domin hakan zai samar da irin sirrin kudi da ake da shi a transfer masu kariya ta sirri na Zcash — har da rufaffen fayiloli a ajiyar Filecoin da tallafa wa manhajojin wayar hannu da ke haɗa kafofin watsa labarai da sakon sirri da aka rufaffen bayanansa na Zcash. Rubutun blog na [ECC × Filecoin](https://electriccoin.co/blog/ethereum-zcash-filecoin-collab/)
-
-**Ethereum.** Ana ƙirƙirar proof na Halo 2 don ingantaccen Aikin Jinkiri da Za a Iya Tabbatarwa (VDF). VDF wata dabarar tushen sirrin lissafi ce mai amfanin aikace aikace masu yawa, ciki har da samar da bazuwar lambobi don kwangilolin dijital masu sarrafa kansu da zaɓen jagora a tsarin Proof of Stake. ECC, Gidauniyar Filecoin, Protocol Labs, da Gidauniyar Ethereum suna aiki tare da [SupraNational](https://www.supranational.net/), wani kamfani da ya ƙware kan sirrin lissafi mai amfani da hanzarin hardware, don yiwuwar haɓaka VDF ta amfani da GPU da ASIC. Ƙungiyar bincike ta [Kare Sirri da Haɓaka Iya Aiki](https://appliedzkp.org/) tana binciken ƙarin hanyoyin da proofs na Halo 2 za su inganta sirrin kudi da ƙarfin sarrafa Ethereum.
-
-### Sauran ayyukan da ke amfani da Halo
-
-- [Anoma](https://anoma.net/blog/hash-functions-in-plonkup) — ƙa'idar aiki ta swap atomatik tsakanin blockchains da dama, mai kare sirrin kudi
-- [Orbis](https://docs.orbisprotocol.com/orbis/technology/halo-2) — zkRollup na L2 a kan Cardano
-- [DarkFi](https://dark.fi/book/arch/arch.html) — sarkar tubalan ta zkEVM ta L1 mai kare sirrin kudi
-- [Scroll](https://scroll.mirror.xyz/nDAbJbSIJdQIWqp9kn8J0MVS4s6pYBwHmK7keidQs-k) — zkRollup na L2 a kan Ethereum
-
----
-
-## Abubuwan da Aiki Ya Haifar
-
-**Game da Zcash kanta**
-
-- Pool mai kariya ta sirri na Orchard, wanda aka kunna tare da NU5, shi ne aiwatar da wannan sabon tsarin proof a network na Zcash. Tsarin daidaita kudin shiga da fita ɗaya ne da aka yi amfani da shi tsakanin Sprout da Sapling, da nufin a hankali a daina amfani da tsofaffin rukunin pool masu kariya ta sirri.
-- Bayan NU5 (tsakiyar 2022), haɗa proofs masu maimaituwa ya zama mai yiwuwa, kuma an samu ingantattun abubuwa da dama na sirrin kudi tare da shi — musamman gabatar da “Actions” maimakon inputs/outputs, wanda ke rage yawan metadata na mu'amalar kudi.
-- Kawar da tarukan kafa amintattun ma'aunai yana cire haɗari na tsarin da in ba haka ba sai an maimaita shi a kowane babban sabuntawar ƙa'idar aiki.
-
-**Game da masu riƙe da kuɗi da masu gudanarwa**
-
-- Haɗa proofs masu maimaituwa na iya matse lissafi marar iyaka, ƙirƙirar tsarin rarraba bayanai da za a iya tantancewa, da inganta ƙarfin Layer 1 ga masu gudanar da full node — abin da ya dace da faɗaɗawa kamar Zcash Shielded Assets da ƙirarrakin dogon lokaci na Zcash.
-
----
-
-## Kurakuran da Aka Fi Yi
-
-| Ra'ayi na gama gari | Ainihin abin da ke faruwa |
+| Abin da aka saba ɗauka | Abin da yake a zahiri |
 | --- | --- |
-| “Halo sabuntawa ce ta gaba da Zcash ke jira.” | Orchard, wanda ke aiki a mainnet tun NU5 (2022), ya riga ya yi aiki da Halo 2. |
-| “Rashin taron kafa amintattun ma'aunai yana nufin babu sigogi ko kaɗan.” | Halo har yanzu yana amfani da sigogin jama'a. Ba sa buƙatar taron da mahalarta za su amince da su su lalata kayan sirrin kafa tsarin. |
-| “Halo 2 da takardar Halo abu ɗaya ne.” | Takardar [](https://eprint.iacr.org/2019/1021.pdf) ta bayyana tsarin commitment na polynomial da raba kuɗin lissafi a matakai; Halo 2 aiwatarwar Rust ce da ake amfani da ita a aikace, mai tsarin tara proofs da tsarin lissafi na PLONKish. |
-| “Maimaituwa tana taimakawa ne kawai wajen haɓaka tantance tubalan bayanai.” | Maimaituwa tana kuma matse lissafin matakin aikace-aikace — duba proofs na sararin lokaci/kwafi na Filecoin da aikin VDF na Ethereum. |
+| "Halo wani haɓakawa ne na gaba da Zcash ke jira." | Orchard yana aiki a kan Halo 2 tun daga NU5 a 2022. |
+| "Kuskuren Orchard na 2026 matsala ce a cikin Halo kansa." | Sanarwar ta bayyana cewa an rasa wani sharadi a cikin wata na'ura ta da'irar Orchard. An gyara shi a cikin NU6.2, kuma babu wata shaida da ke nuna an yi amfani da shi. |
+| "Halo 2 da takardar Halo abu ɗaya ne." | Takardar tana bayyana rage nauyin lissafi ta hanyar haɗawa cikin matakai. Halo 2 ita ce aiwatarwar Rust, tare da tsarin tara proofs da lissafin irin na PLONK. |
 
----
+## Shafuka masu alaƙa
 
-## Shafuka Masu Alaƙa
+- [zk-SNARKs](/zcash-tech/zk-snarks): fasahar gaba ɗaya da Halo yake ciki
+- [NU6.2](/zcash-tech/nu6-2) da [Ironwood](/zcash-tech/ironwood): gyaran da sabon pool bayan kuskuren Orchard
+- [Tsarin daidaita kudin shiga da fita](/zcash-tech/the-turnstile): yadda kuɗi ke motsawa tsakanin pools a ƙarƙashin tantancewa
+- [Project Tachyon](/zcash-tech/project-tachyon): aikin ƙara ƙarfin sarrafa mu'amaloli da aka gina bisa bayanai masu ɗauke da proofs
+- [Zcash kadarorin masu kariya ta sirri](/zcash-tech/zcash-shielded-assets): ƙarin fasali na Orchard
 
-- [zk-SNARKs](/zcash-tech/zk-snarks) — babban rukunin fasahar da Halo yake ciki
-- [Halo (takardar bincike)](https://eprint.iacr.org/2019/1021.pdf) — wallafar asali
-- [Ironwood](/zcash-tech/ironwood) da [Tsarin daidaita kudin shiga da fita](/zcash-tech/the-turnstile) — yadda ake ƙaura tsakanin rukunin pool masu kariya ta sirri yayin da ake daina amfani da tsofaffi
-- [Zcash Shielded Assets](/zcash-tech/zcash-shielded-assets) — faɗaɗawa da ke amfana daga proofs masu maimaituwa
-- [Zebra Full Node](/zcash-tech/zebra-full-node) — aiwatarwar node da ke tantance proofs a kan chain
+## Ƙarin karatu
 
-## Ƙarin Koyo
+- [Bayani na fasaha: Halo kan Zcash](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
+- [Bayanin Sean Bowe a Dystopia Labs](https://www.youtube.com/watch?v=KdkVTEHUxgo)
+- [Gabatarwa ga ZKP da Halo 2, Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
+- [Halo 2 tare da Daira da str4d, ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
+- [Bayanin gaba ɗaya kan PLONK](https://www.youtube.com/watch?v=P1JeN30RdwQ)
 
-- [Gabatarwa ga ZKP da Halo 2 — Hanh Huynh Huu](https://www.youtube.com/watch?v=jDHWJLjQ9oA)
-- [Halo 2 tare da Daira da Str4d — ZK Podcast](https://www.youtube.com/watch?v=-lZH8T5i-K4)
-- [Rubutun blog mai bayanin fasahar](https://electriccoin.co/blog/technical-explainer-halo-on-zcash/)
-- [Halo 2 Community Showcase — Ying Tong @ Zcon3](https://www.youtube.com/watch?v=JJi2TT2Ahp0)
+**Takardu**
 
-**Takardun Bayani**
-
+- [Littafin Halo 2](https://zcash.github.io/halo2/)
+- [Halo 2 a kan GitHub](https://github.com/zcash/halo2)
 - [Albarkatun Halo 2](https://github.com/mhchia/awesome-halo2)
-- [Takardun Halo 2](https://zcash.github.io/halo2/)
-- [Halo 2 GitHub](https://github.com/zcash/halo2)
+- [Sanarwar tsaro GHSA-2x4w-pxqw-58v9](https://github.com/zcash/orchard/releases/tag/0.14.0), a bayanan sakin orchard 0.14.0
+- [Binciken Zcash: Orchard](https://reports.zksecurity.xyz/reports/zcash-orchard/), zkSecurity, Yuli 2026

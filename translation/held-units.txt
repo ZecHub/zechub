@@ -1,1 +1,3 @@
 # (holds cleared 2026-12-01: numeric masking now prevents digit inventions at the source)
+
+# AK EXCLUDED AT ALL (bloxster 2026-12-20): no ak translation work until community glossary review lands

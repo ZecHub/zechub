@@ -65,9 +65,9 @@ Zcash na da gagarumar kasancewa a duniya a X. Ga muhimman asusun da za ku iya bi
 - [Zcash Larabawa](https://x.com/ZcashArabia) - Al'ummar masu magana da Larabci
 - [Zcash Najeriya](https://x.com/ZcashNigeria) - Al'ummar Najeriya
 - [ruZcash](https://x.com/ruZCASH) - Al'ummar Zcash masu magana da Rashanci
-- [Zcash Koriya](https://x.com/zcash_korea) - Al'ummar Koriya
+- [Zcash Koriya](https://x.com/zcashkorea) - Al'ummar Koriya
 - [Zcash Gabashin Afirka](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - Afirka ta Kudu da Gabashin Afirka
-- [genzcash](https://x.com/genzcash) - Al'ummar Zcash mai mayar da hankali kan matasa
+- [genzcash](https://x.com/genzcash) - Al'ummar Zcash da ke mai da hankali kan matasa
 
 ----
 
@@ -75,6 +75,6 @@ Zcash na da gagarumar kasancewa a duniya a X. Ga muhimman asusun da za ku iya bi
 
 - [Zcash Shafin yanar gizon al'umma](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
-- [Zcash Cibiyar tallafi](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
+- [Zcash Cibiyar tallafin kudi](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
 - [Zcash Jakadun Duniya](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - Bayanin shirin a wannan wiki
 - [ZEC Bounties](https://bounties.zechub.wiki/)

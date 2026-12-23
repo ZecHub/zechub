@@ -1,147 +1,132 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Full_Nodes.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Ṣàtúnṣe Ojú-ìwé"/>
 </a>
 
 # Àwọn Nódù Kíkún
 
-## TL;DR
+## Àkótán Kúkúrú
 
-- Nọ́mbà kan tó kún fún ẹ̀dà kan pa gbogbo ẹ̀dà Zcash blockchain mọ́, ó sì ń ṣàyẹ̀wò gbogbo ìdènà àti ìṣòwò tuntun lòdì sí àwọn òfin ìfohùnṣọ̀kan.
-- Zebra (`zebrad`) ni nódù tí a ó fi sori ẹrọ lónìí. Zakura jẹ́ ìṣiṣẹ́ kejì, tí a fi fork láti inú Zebra.
-- zcashd ti fẹ̀yìntì. Wọ́n dé ìdádúró End-of-Support rẹ̀ ní ọjọ́ kejìdínlógún oṣù keje ọdún 2026 ní gíga block 3417100, àwọn nodes wọ̀nyẹn kò sì bẹ̀rẹ̀ mọ́.
-- Nódù àti àpò owó ti di ètò ọ̀tọ̀ọ̀tọ̀ báyìí. [Zallet](https://github.com/zcash/zallet) ó ń sáré lòdì sí nódù kan ó sì di àwọn kọ́kọ́rọ́ náà mú.
-- Ṣíṣiṣẹ́ nódù ara rẹ fún ọ ní ìfìdíkalẹ̀ òmìnira àti pé ó mú kí o gbẹ́kẹ̀lé olupin ẹlòmíràn kúrò.
+- Nódù kíkún máa ń pa ẹ̀dà pípé kan ti blockchain Zcash mọ́, ó sì máa ń ṣàyẹ̀wò gbogbo Búlọ́ọ̀kù àti Ìṣípò Owó tuntun ní ìbámu pẹ̀lú àwọn òfin Ìfohùnṣọ̀kan.
+- Zebra (`zebrad`) ni nódù tí o yẹ kí o fi sórí ẹ̀rọ lónìí. Zakura jẹ́ ìmúṣẹ kejì, tí a dá láti inú Zebra.
+- zcashd ti jáwọ́ nínú lílò. Àkókò ìparí àtìlẹ́yìn rẹ̀ dé ní ọjọ́ 18 Oṣù Keje ọdún 2026, ní gíga Búlọ́ọ̀kù 3417100, àwọn nódù wọ̀nyẹn kò sì bẹ̀rẹ̀ mọ́.
+- Nódù àti Àpò Owó jẹ́ àwọn ètò ọ̀tọ̀ọ̀tọ̀ báyìí. [Zallet](https://github.com/zcash/zallet) ń ṣiṣẹ́ lórí nódù kan, ó sì ń tọ́jú àwọn kọ́kọ́rọ́.
+- Ṣíṣe nódù tìrẹ fúnra rẹ̀ fún ọ ní àyẹ̀wò òmìnira, ó sì mú àìní láti gbẹ́kẹ̀ lé olupèsè ẹlòmíràn kúrò.
+
+
+## Ẹ̀dà ètò àti Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì
+
+Máa fi **ẹ̀dà tuntun jù lọ** láti ojú ìwé àwọn ẹ̀dà GitHub iṣẹ́ náà sórí ẹ̀rọ rẹ. Àwọn ẹ̀dà Zebra àti Zakura máa ń dá iṣẹ́ dúró lórí Mainnet ní gíga Búlọ́ọ̀kù ìparí àtìlẹ́yìn tí a ti ṣètò sínú wọn (ó sábà máa ń jẹ́ ọ̀sẹ̀ díẹ̀ péré lẹ́yìn ìtújáde), nítorí náà nọ́ńbà ẹ̀dà tí a kọ láti inú ìtọ́sọ́nà kan máa ń di àtijọ́.
+
+- [Zebra àwọn ẹ̀dà](https://github.com/ZcashFoundation/zebra/releases)
+- [Zakura àwọn ẹ̀dà](https://github.com/zakura-core/zakura/releases)
+
+> **Ìmúdójúìwọ̀n NU8**  
+> NU8 yóò bẹ̀rẹ̀ iṣẹ́ lórí Mainnet ní Búlọ́ọ̀kù **3,685,000** (ní nǹkan bí 03:22 UTC ní ọjọ́ 17 Oṣù Kejìlá ọdún 2026).  
+> - Zebra 8.0.0 àti àwọn ẹ̀yà tó tẹ̀ lé e ṣe àtìlẹ́yìn fún un. Àwọn nódù Mainnet gbọ́dọ̀ lo ẹ̀yà tó ṣe àtìlẹ́yìn fún NU8 láti lè tẹ̀ lé chain Ìfohùnṣọ̀kan lẹ́yìn gíga yẹn.  
+> - Zakura 1.10.0 àti àwọn ẹ̀yà tó tẹ̀ lé e ṣe àtìlẹ́yìn fún un.  
+>  
+> NU8 ń fi àwọn Ìṣípò Owó V7 àti àwọn ìsanwó Gbangba tó lòdì sí ìṣirò kuántọ́mù (àwọn ìfọwọ́sí Bonsai) kún un. A ṣì lè gbé owó tó ti wà nínú Sapling jáde, ṣùgbọ́n kò sí iye tuntun tó lè wọ inú Púùlù Sapling.  
+>  
+> **Ìpamọ́ dátà (Zebra):** Zebra 8.0.0 yóò gbé dátà ipò láti fọ́ọ̀mátì v29 sí v30 ní ìgbà àkọ́kọ́ tí o bá bẹ̀rẹ̀ (kò nílò àtúnmúṣiṣẹpọ̀). Ìyípadà yìí jẹ́ ọ̀nà kan ṣoṣo — àwọn ẹ̀dà àtijọ́ kò lè ka v30. Ṣe àfìpamọ́ `state/v29` (sí ibi tó wà lóde àkójọ cache) kí o tó ṣe àtúnṣe ẹ̀dà. Ṣíṣe àtúnṣe taara láti Zebra 6.x nílò àtúnmúṣiṣẹpọ̀ pípé.  
+>  
+> Ṣàyẹ̀wò àwọn ojú ìwé ẹ̀dà tó wà lókè fún ẹ̀dà tó wà lọ́wọ́lọ́wọ́ àti àwọn àkókò ìparí àtìlẹ́yìn tó bá tẹ̀ lé e.
 
 ## Àlàyé Pàtàkì
 
-A Full Node jẹ́ sọ́fítíwọ́ọ̀dù tí ó ń ṣiṣẹ́ ní ẹ̀dà gbogbo blockchain ti owó ìsanwó, èyí tí ó fún ọ ní àǹfààní láti wo àwọn ẹ̀yà ara ìlànà náà.
+Nódù kíkún jẹ́ ètò kọ̀ǹpútà tó ń ṣiṣẹ́ pẹ̀lú ẹ̀dà pípé blockchain owó oní-nọ́ńbà kan, èyí tó ń fún ọ ní àǹfààní láti lo àwọn iṣẹ́ ìlànà rẹ̀.
 
-Ó ní àkọsílẹ̀ pípéye ti gbogbo ìṣòwò tí ó ti wáyé láti ìgbà ìṣẹ̀dá, nítorí náà ó lè fìdí múlẹ̀ pé àwọn ìṣòwò tuntun àti àwọn búlọ́ọ̀kì tí a fi kún blockchain náà jẹ́ òótọ́.
+Ó ní àkọsílẹ̀ pípé ti gbogbo Ìṣípò Owó tó ti wáyé láti ìbẹ̀rẹ̀, nítorí náà ó lè jẹ́rìí sí bóyá àwọn Ìṣípò Owó àti Búlọ́ọ̀kù tuntun tí a fi kún blockchain náà bófin mu.
 
-## Àwọn Ìmúṣe Nódù
+## Àwọn Ìmúṣẹ Nódù
 
 ### Zebra
 
-Zebra jẹ́ ìgbékalẹ̀ ìṣiṣẹ́ Zcash tí ó dá dúró, tí ó sì ti múra tán láti ṣe àgbékalẹ̀ rẹ̀, tí Zcash Foundation dá sílẹ̀ tí a sì kọ sínú Rust. Bí zcashd ti fẹ̀yìntì, Zebra (`zebrad`) ni node kikun ti a ṣeduro fun awọn imuṣiṣẹ tuntun.
+Zebra jẹ́ ìmúṣẹ nódù kíkún olómìnira, tó ti múra tán fún lílò ní iṣelọpọ, fún ìlànà Zcash. Ẹgbẹ́ Zcash Foundation ló dá a, wọ́n sì kọ ọ́ ní Rust. Níwọ̀n bí zcashd ti jáwọ́ nínú lílò, Zebra (`zebrad`) ni nódù kíkún tí a dámọ̀ràn fún àwọn ìfìdímúlẹ̀ tuntun.
 
-Zebra jẹ́rìí sí àwọn ìdènà àti ìṣòwò, ó kópa nínú nẹ́tíwọ́ọ̀kì peer-to-peer, ó sì fi ìfọwọ́sowọ́pọ̀ RPC hàn fún àwọn ohun èlò. Àpò owó náà jẹ́ apá kan tí ó yàtọ̀ báyìí: [Zallet](https://github.com/zcash/zallet) Ó ń ṣiṣẹ́ lòdì sí nódù Zebra kan, ó sì ń lo àwọn kọ́kọ́rọ́ àti ìwọ̀n. Èyí rọ́pò zcashd, èyí tí ó so nódù àti àpò owó pọ̀ nínú iṣẹ́ kan ṣoṣo.
+Zebra ń fọwọ́ sí àwọn Búlọ́ọ̀kù àti Ìṣípò Owó, ó ń kópa nínú nẹ́tíwọ́ọ̀kì ẹlẹgbẹ́-si-ẹlẹgbẹ́, ó sì ń pèsè ojú ìsopọ̀ RPC fún àwọn ohun èlò. Àpò Owó jẹ́ èròjà ọ̀tọ̀ọ̀tọ̀: [Zallet](https://github.com/zcash/zallet) ń ṣiṣẹ́ lórí nódù Zebra, ó sì ń bójú tó àwọn kọ́kọ́rọ́ àti ìwọ̀ntúnwọ̀nsì. Èyí rọ́pò zcashd, èyí tó so nódù àti Àpò Owó pọ̀ sínú ìlànà kan ṣoṣo.
 
-Láti sin àwọn àpò ìpamọ́ tí a dáàbò bo, nọ́ńbà náà ń ṣiṣẹ́ pẹ̀lú olùtọ́kasí kan, yálà èyí tí a ti dá sílẹ̀ [lightwalletd](https://github.com/zcash/lightwalletd) tabi tuntun [Zaino](https://zechub.wiki/zcash-tech/zaino).
+Láti pèsè iṣẹ́ fún àwọn Àpò Owó ìmọ́lẹ̀ Tí a dáàbò bò, nódù náà máa ń ṣiṣẹ́ lẹ́gbẹ̀ẹ́ atọ́ka dátà kan, èyí tí ó lè jẹ́ èyí tí a ti ń lò tẹ́lẹ̀ [lightwalletd](https://github.com/zcash/lightwalletd) tàbí èyí tuntun [Zaino](/zcash-tech/zaino).
 
-Rí i dájú pé o ka ìwé Zebra fún àwọn ìtọ́ni ìṣètò, kí o sì dara pọ̀ mọ́ olupin R&D Discord fún ìrànlọ́wọ́.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[Ìwé Zebra](https://zebra.zfnd.org)
-
-Wo [Kún Node Àmì Zebra](/zcash-tech/zebra-full-node) fun awọn igbesẹ fifi sori ẹrọ, iṣeto, ati awọn ibeere ohun elo.
+[GitHub](https://github.com/ZcashFoundation/zebra/)  
+[Ìwé Zebra](https://zebra.zfnd.org)  
+[Nódù Kíkún Zebra](/zcash-tech/zebra-full-node) — àwọn ìgbésẹ̀ fífi sórí ẹ̀rọ, ìṣètò, àti àwọn ohun tí ẹ̀rọ gbọ́dọ̀ ní
 
 ### Zakura
 
-Zakura jẹ́ nódù kejì tó bá ìfohùnṣọ̀kan mu, tí a fi Zebra ṣe, tí Valar Group àti Project Tachyon. Ó ń tẹ̀lé àwọn òfin ìlànà kan náà, ó sì ń fi ìṣọ̀kan tó yára, pípa block pruning, àti ìpele ìbáramu zcashd RPC kún un [Zakura Node](/zcash-tech/zakura-node).
+Zakura jẹ́ nódù kíkún kejì tó bá Ìfohùnṣọ̀kan mu, tí a dá láti inú Zebra, tí Valar Group sì ń ṣe àgbékalẹ̀ rẹ̀ papọ̀ mọ́ Project Tachyon. Ó ń tẹ̀ lé àwọn òfin ìlànà kan náà, ó sì ń fi ìmúṣiṣẹpọ̀ yára sí i, pípọ́ àwọn Búlọ́ọ̀kù kúrò, àti fẹ́lẹ̀ ìbámu RPC zcashd kún un. Wo Nódù [Zakura](/zcash-tech/zakura-node).
 
-### zcashd (fẹ̀yìntì)
+### zcashd (ti jáwọ́ nínú lílò)
 
-> **Àkíyèsí:** zcashd ti fẹ̀yìntì. Electric Coin Company [kede idinku naa](https://z.cash/support/zcashd-deprecation/), a sì dé ìdádúró End-of-Support laifọwọyi ní ọjọ́ kejìdínlógún oṣù keje ọdún 2026 ní gíga block 3417100. Gbogbo node zcashd 6.20.0 tí a kò yípadà a máa pa ní gíga yẹn a sì kọ̀ láti tún bẹ̀rẹ̀, software náà kò sì ní ìtìlẹ́yìn fún NU6.3. Lo Zebra. Tí o bá ní zcashd `wallet.dat`, tẹ̀lé [Ìtọ́sọ́nà Ìṣípòpadà: zcashd sí zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **Àkíyèsí:** zcashd ti jáwọ́ nínú lílò. Electric Coin Company [kéde ìdádúró rẹ̀](https://z.cash/support/zcashd-deprecation/), àkókò ìparí àtìlẹ́yìn aládàáṣiṣẹ́ sì dé ní ọjọ́ 18 Oṣù Keje ọdún 2026, ní gíga Búlọ́ọ̀kù 3417100. Gbogbo nódù zcashd 6.20.0 tí a kò tíì tún ṣe àtúnṣe sí ti dáwọ́ dúró ní gíga yẹn, wọn kò sì lè tún bẹ̀rẹ̀. Ètò náà kò ṣe àtìlẹ́yìn fún NU6.3. Lo Zebra. Tí o bá ní zcashd `wallet.dat`, tẹ̀ lé [Ìtọ́sọ́nà Ìṣíkiri: zcashd sí zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-zcashd ni ìṣètò Full Node àkọ́kọ́ fún Zcash, tí Electric Coin Company. Àwọn ìlànà ìkọ́lé tí ó wà ní ìsàlẹ̀ yìí wà fún ìtọ́kasí àti fún àwọn olùṣiṣẹ́ tí wọ́n ń ṣí lọ kúrò ní zcashd.
+zcashd ni ìmúṣẹ nódù kíkún àkọ́kọ́ fún Zcash, tí Electric Coin Company ṣe àgbékalẹ̀ rẹ̀, tí wọ́n sì ń bójú tó ó. Kò ṣeé lò mọ́ lórí mainnet.
 
-zcashd ń fi àwọn API hàn nípasẹ̀ ìsopọ̀ RPC rẹ̀. Àwọn API wọ̀nyí ń pese àwọn iṣẹ́ tí ó ń jẹ́ kí àwọn ohun èlò ìta lè bá nódù náà lò.
+[Ìwé zcashd](https://zcash.github.io/zcash/) (ìtàn)  
+[Àkọsílẹ̀ RPC](https://zcash.github.io/rpc/) (ìtàn)
 
-[lightwalletd](https://github.com/zcash/lightwalletd) jẹ́ àpẹẹrẹ ohun èlò kan tí ó ń lo nọ́mbà pípé láti jẹ́ kí àwọn olùgbékalẹ̀ kópa láti kọ́ àti láti tọ́jú àwọn àpò owó tí a dáàbò bo pẹ̀lú fóònù láìsí pé wọ́n ń bá zcashd.
+## Àwọn Ìtumọ̀ Lóòótọ́
 
-[Àkójọ gbogbo àwọn àṣẹ RPC tí a ti ṣe àtìlẹ́yìn](https://zcash.github.io/rpc/)
+### Nẹ́tíwọ́ọ̀kì
 
-[Ìwé zcashd](https://zcash.github.io/zcash/)
+Nípa ṣiṣiṣẹ́ nódù kíkún, o ń ṣèrànwọ́ láti mú nẹ́tíwọ́ọ̀kì Zcash lágbára sí i nípa ṣíṣe àtìlẹ́yìn fún ìṣàkóso aláìní olùṣàkóso àárín rẹ̀. Èyí ń ṣèrànwọ́ láti dènà ìṣàkóso ọ̀tá, ó sì ń jẹ́ kí nẹ́tíwọ́ọ̀kì lè fara da àwọn ìrú ìdàrúdàpọ̀ kan.
 
-#### Bẹrẹ Node kan (Linux)
-
-- Fi sori ẹrọ Awọn igbẹkẹle
-
-      imudojuiwọn sudo apt
-
-      sudo apt-gba fifi sori ẹrọ \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- Ṣe àtúnṣe ìtújáde tuntun, ibi isanwo, ètò àti ìkọ́lé:
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      ibi isanwo git v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- Ṣiṣẹpọ Blockchain (o le gba awọn wakati pupọ)
-
-    Láti bẹ̀rẹ̀ nódù náà, ṣiṣẹ́:
-
-      ./src/zcashd
-
-- Àwọn Kọ́kọ́rọ́ Àdáni ni a tọ́jú sínú ~/.zcash/wallet.dat
-
-[Ìtọ́sọ́nà fún zcashd lórí Raspberry Pi](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
-
-## Àwọn Àbájáde Tó Wúlò
-
-### Nẹ́tíwọ́ọ̀kì náà
-
-Nípa ṣíṣiṣẹ́ gbogbo nọ́mbà kan, o ń ran lọ́wọ́ láti mú kí nẹ́tíwọ́ọ̀kì zcash lágbára sí i nípa ṣíṣe àtìlẹ́yìn fún ìpínkiri rẹ̀.
-
-Èyí ń ran lọ́wọ́ láti dènà ìṣàkóso ọ̀tá àti láti jẹ́ kí nẹ́tíwọ́ọ̀kì náà le koko sí àwọn irú ìdàrúdàpọ̀ kan.
-
-Àwọn olùfúnni DNS fi àkójọ àwọn nódù mìíràn tí a lè gbẹ́kẹ̀lé hàn nípasẹ̀ olupin tí a ṣe sínú rẹ̀. Èyí ń jẹ́ kí àwọn Ìṣípò Owó tàn káàkiri Nẹ́tíwọ́ọ̀kì náà. Àwọn olùfúnni DNS ti Zcash Foundation ń ṣiṣẹ́ [Zeeder](https://github.com/ZcashFoundation/zeeder), olùfúnni DNS tí a kọ ní Rust tó rọ́pò dnsseeder tí ó dá lórí CoreDNS rẹ̀. Àwọn àwòrán rẹ̀ ni a tẹ̀ jáde gẹ́gẹ́ bí `zfnd/zeeder`; orúkọ `zfnd/dnsseeder` àtijọ́ náà ń jáde ní lílò.
+Àwọn olùpèsè DNS seed máa ń fi àkójọ àwọn nódù mìíràn tó ṣeé gbẹ́kẹ̀ lé hàn. Àwọn olùpèsè seed ti Zcash Foundation ń ṣiṣẹ́ pẹ̀lú [Zeeder](https://github.com/ZcashFoundation/zeeder), olùpèsè DNS seed tí a kọ ní Rust, tó rọ́pò dnsseeder rẹ̀ tó dá lórí CoreDNS. A ń tẹ àwọn àwòrán rẹ̀ jáde gẹ́gẹ́ bí `zfnd/zeeder`; orúkọ `zfnd/dnsseeder` àtijọ́ ń lọ sí ìparí lílò.
 
 ### Àwọn Ìṣirò Nẹ́tíwọ́ọ̀kì
 
-Àwọn àpẹẹrẹ ìtàkùn tí ó gba ààyè láti wọlé sí dátà Zcash Network nìyí:
+Àwọn àpẹẹrẹ pèpéle tó ń fúnni ní ààyè sí dátà nẹ́tíwọ́ọ̀kì Zcash:
 
-[Olùṣàwárí Àkọsílẹ̀ Zcash](https://mainnet.zcashexplorer.app)
+- Dasibọdu [ZecHub](https://zechub.wiki/dashboard)
+- Àwọn Ìṣirò Chain [ZecHub](https://zechub.wiki/chain-stats)
+- [ZEC Stats](https://zecstats.com/)
+- dátà nẹ́tíwọ́ọ̀kì [Coin Metrics](https://docs.coinmetrics.io/network-data/network-data-overview)
 
-[Coin Metrics Dátà Nẹ́tíwọ́ọ̀kì](https://docs.coinmetrics.io/network-data/network-data-overview) — Ìwé àkọsílẹ̀ métríkì àti àwọn ìjápọ̀ sí àwọn ohun-ìní tí a bo lọ́wọ́lọ́wọ́.
+O tún lè ṣèrànwọ́ nípa ṣíṣe àyẹ̀wò, dídábàá àwọn ìmúdára, tàbí pípèsè àwọn ìwọ̀n ìṣirò.
 
-O tun le ṣe alabapin si idagbasoke nẹtiwọọki naa nipa ṣiṣe awọn idanwo tabi daba awọn ilọsiwaju tuntun ati pese awọn wiwọn.
+### Mining
 
-### Iwakusa
+Àwọn miner nílò nódù kíkún láti lè lo àwọn RPC tó jẹ mọ́ mining bíi `getblocktemplate` àti `getmininginfo`.
 
-Àwọn awakùsà nílò àwọn nódù kí wọ́n tó lè wọlé sí gbogbo àwọn RPC tó ní í ṣe pẹ̀lú iwakùsà bíi getblocktemplate & getmininginfo.
+Ka [Ìtọ́sọ́nà Mining](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) tàbí dara pọ̀ mọ́ apá àpéjọ [Zcash Àwọn Miner](https://forum.zcashcommunity.com/c/mining/13).
 
-zcashd tun mu ki iwakusa naa di ibi aabo fun awọn coinbase. Awọn awakusa ati awọn adagun iwakusa ni aṣayan lati wakọ taara lati ko ZEC ti a daabobo jọ sinu adirẹsi z nipasẹ aiyipada.
+### Àṣírí
 
-Kà [Ìtọ́sọ́nà Ìwakùsà](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) tàbí kí o dara pọ̀ mọ́ ojú ìwé Àpérò Àwùjọ fún [Àwọn Olùwakùsà Zcash](https://forum.zcashcommunity.com/c/mining/13).
+Ṣíṣe nódù kíkún fún ọ láyè láti ṣàyẹ̀wò gbogbo Ìṣípò Owó àti Búlọ́ọ̀kù lórí nẹ́tíwọ́ọ̀kì Zcash fúnra rẹ, ó sì ń yẹra fún díẹ̀ lára ewu Àṣírí tó ní í ṣe pẹ̀lú àwọn iṣẹ́ ẹni kẹta.
 
-### Ìpamọ́
-
-Ṣiṣe kikun node gba ọ laaye lati ṣe idanwo fun ara rẹ gbogbo awọn iṣowo ati awọn bulọọki lori nẹtiwọọki Zcash.
-
-Ṣíṣe gbogbo nọ́ńbà yẹra fún àwọn ewu ìpamọ́ kan tí ó ní í ṣe pẹ̀lú lílo àwọn iṣẹ́ ẹni-kẹta láti ṣàyẹ̀wò àwọn ìṣòwò ní ipò rẹ.
-
-Lilo node tirẹ tun ngbanilaaye lati sopọ mọ nẹtiwọọki nipasẹ [Tor](https://zcash.github.io/zcash/user/tor.html).
-Èyí ní àǹfàní afikún ti jíjẹ́ kí àwọn olùlò mìíràn sopọ̀ mọ́ àdírẹ́sì node .onion rẹ ní ìkọ̀kọ̀.
+O tún lè so mọ́ nẹ́tíwọ́ọ̀kì nípasẹ̀ [Tor](https://zcash.github.io/zcash/user/tor.html), èyí tó ń jẹ́ kí àwọn olùlò mìíràn lè dé ọ̀dọ̀ nódù rẹ ní Àdírẹ́sì Kírípítò `.onion` rẹ̀.
 
 ## Àwọn Àṣìṣe Tó Wọ́pọ̀
 
-- Kíkọ́ zcashd láti inú àwọn ìtọ́ni tó wà lókè yìí, kí o sì máa retí ibi tí ó ń ṣiṣẹ́. Àwọn onípele méjì wọ̀nyẹn dúró ní ibi tí ó ga jù.
-- Ṣíṣiṣẹ́ nódù kan tí o sì ń rò pé àpò owó alágbèéká rẹ ti ń lò ó báyìí. Àpò owó kékeré kan ń bá olupin èyíkéyìí tí a bá fi ṣe àtúnṣe rẹ̀ sọ̀rọ̀ títí tí o fi tọ́ka sí tirẹ̀ [Àwọn Nódù Àpò Ìmọ́lẹ̀](/zcash-tech/lightwallet-nodes).
-- Nṣiṣẹ nikan `zebrad` àti pé a ń retí pé àwọn àpò owó fẹ́ẹ́rẹ́fẹ́ yóò so pọ̀. Nóódù náà nílò àkójọ àmì tí ó wà lẹ́gbẹ̀ẹ́ rẹ̀, yálà lightwalletd tàbí [Zaino](/zcash-tech/zaino).
-- N wa awọn RPCs apamọwọ lori node naa. Awọn bọtini ati awọn iwọntunwọnsi gbe lọ si Zallet.
+- Kíkó zcashd láti inú àwọn ìtọ́ni àtijọ́, kí o sì retí pé nódù náà yóò ṣiṣẹ́. Àwọn fáìlì ètò wọ̀nyẹn máa ń dá iṣẹ́ dúró ní gíga ìparí ìdádúró.
+- Ṣíṣe nódù kan, kí o sì rò pé Àpò Owó alágbèéká rẹ ń lò ó báyìí. Àpò Owó ìmọ́lẹ̀ máa ń bá olupèsè èyíkéyìí tó wà nínú ìṣètò rẹ̀ sọ̀rọ̀ títí tí o fi tọ́ka sí tirẹ. Wo [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes).
+- Ṣíṣe `zebrad` nìkan, kí o sì retí pé Àpò Owó ìmọ́lẹ̀ yóò lè so mọ́ ọn. Nódù náà nílò atọ́ka dátà lẹ́gbẹ̀ẹ́ rẹ̀, èyí tí ó lè jẹ́ lightwalletd tàbí [Zaino](/zcash-tech/zaino).
+- Wíwá àwọn RPC Àpò Owó lórí nódù. Àwọn kọ́kọ́rọ́ àti ìwọ̀ntúnwọ̀nsì ti kó lọ sí Zallet.
 
-## Àwọn ojú ìwé tó jọra
+## Àwọn Ìtọ́sọ́nà Tó Jọmọ́
 
-- [Zebra Nódù Kíkún (Full Node)](/zcash-tech/zebra-full-node) - Fi sori ẹrọ, túnto, kí o sì ṣiṣẹ́ nódù tí a dámọ̀ràn
-- [Zakura Nódù](/zcash-tech/zakura-node) - Ìmúṣe nódù kejì, tí a yà sí ẹ̀ka láti Zebra
-- [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes) - Àwọn olupin tí Àpò Owó Ìmọ́lẹ̀ ń béèrè lọ́wọ́
-- [Zaino](/zcash-tech/zaino) - Atọ́kà Rust tí ń pèsè iṣẹ́ fún Àpò Owó Ìmọ́lẹ̀
-- [Zinder](/zcash-tech/zinder) - Atọ́kà alpha ti Zcash Foundation fún Zebra àti Zakura
-- [Ṣíṣiṣẹ́ àwọn Iṣẹ́ Zcash lórí NixOS](/guides/zcash-nixos) - Zebra, Zakura àti àwọn atọ́kà gẹ́gẹ́ bí àwọn iṣẹ́ NixOS tí a ya sọ́tọ̀ nínú sandbox pẹ̀lú zcash.nix
-- [Zcash Ìmúṣiṣẹ́pọ̀ Àpò Owó (Wallet Syncing)](/zcash-tech/zcash-wallet-syncing) - Ìdí tí ìmúṣiṣẹ́pọ̀ fi ń ṣiṣẹ́ bí ó ṣe ń ṣiṣẹ́
+**Ìṣètò àti àwọn àṣàyàn**
+- [Nódù Kíkún Zebra](/zcash-tech/zebra-full-node) — fi nódù tí a dámọ̀ràn sórí ẹ̀rọ, ṣètò rẹ̀, kí o sì lò ó
+- [Ṣiṣe Nódù Kíkún lórí Raspberry Pi 4 (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [Nódù Kíkún Zebra Tí A Dáàbò Bo](/guides/hardened-zebrad) — ìdíwọ̀n sandbox ti systemd
+- [Àkójọpọ̀ Z3](/zcash-tech/z3-stack) — àkójọ Zebra + Zallet (+ Zaino àṣàyàn)
+- [Ṣíṣe Àwọn Iṣẹ́ Zcash lórí NixOS](/guides/zcash-nixos)
+- [Nódù Zakura](/zcash-tech/zakura-node)
+
+**Ìṣíkiri àti iṣẹ́ ṣíṣe**
+- [Ìtọ́sọ́nà Ìṣíkiri: zcashd sí zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [Ìtọ́sọ́nà Ṣíṣe: RPC Nódù Zcash àti Ṣíṣe Àtọ́ka Blockchain](/guides/zcash-node-rpc-and-indexing)
+- [Zcash Stack](/guides/zcash-stack) — ìfirànṣẹ́ Kubernetes / Docker Compose
+
+**Àwọn èròjà tó jọmọ́**
+- [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes)
+- [Zaino](/zcash-tech/zaino)
+- [Zinder](/zcash-tech/zinder)
+- [Zallet](/zcash-tech/zallet)
+- [Zcash Ṣíṣe Ìmúṣiṣẹpọ̀ Àpò Owó](/zcash-tech/zcash-wallet-syncing)
+- [Zcash Ìtọ́sọ́nà Mining](/using-zcash/zcash-mining-guide)
 
 ## Ẹ̀kọ́ Síwájú
 
-Kà [Àwọn Ìwé Àtìlẹ́yìn](https://zcash.readthedocs.io/en/latest/)
-
-Darapọ mọ wa [Olùpèsè Discord](https://discord.gg/zcash) tabi kan si wa lori [X](https://X.com/ZecHub)
+- [Àkọsílẹ̀ Àtìlẹ́yìn](https://zcash.readthedocs.io/en/latest/)
+- [Olùpèsè Discord](https://discord.gg/zcash)
+- [X](https://x.com/ZecHub)

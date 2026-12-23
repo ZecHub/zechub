@@ -2,64 +2,38 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Dana Pengembangan Zcash
+# Zcash Dana Pengembangan
 
-## TL;DR
+## Penjelasan Inti
 
-- Zcash membiayai pengembangannya sendiri dari block reward, sehingga para pembangunnya tidak bergantung pada investor luar
-- Saat ini, 8% dari setiap block reward diberikan kepada Zcash Community Grants dan 12% ke dana yang dikendalikan oleh para pemegang koin. Penambang menyimpan sisanya
-- Pendanaan ini berubah di setiap halving: founders' reward saat peluncuran, Dana Pengembangan sejak 2020, lockbox sejak 2024, dan kendali pemegang koin sejak November 2025
-- Pemegang koin memberikan suara tentang cara penggunaan dana 12% tersebut. Zcash Community Grants memutuskan hibahnya sendiri
-- Ingin mendapatkan pendanaan? Ajukan ke Zcash Community Grants untuk pekerjaan baru, atau ke hibah retroaktif pemegang koin untuk pekerjaan yang sudah kamu selesaikan
+Zcash adalah protokol blockchain yang unik karena mendanai dirinya sendiri. Artinya, tim yang mengerjakan Zcash tidak perlu menerima dana dari investor luar, sehingga dapat tetap berfokus pada mendorong adopsi sekaligus selaras dengan etos dan misi Zcash yang lebih luas.
 
-## Untuk siapa panduan ini
+Dananya berasal dari protokol itu sendiri. Sebagian dari ZEC baru setiap blok dikirim ke aliran pendanaan yang ditetapkan dalam [ZIP 214](https://zips.z.cash/zip-0214), dan sisanya diberikan kepada penambang.
 
-- Pengguna Zcash baru yang ingin tahu siapa yang membiayai Zcash
-- Pembangun, penulis, dan penerjemah yang mencari pendanaan
-- Pemegang koin yang ingin memahami apa yang mereka pilih
+## Perubahan dana
 
-## Mengapa ini penting
+| Periode | Pembagian imbalan blok |
+|--|--|
+| Canopy hingga November 2024 | 7% Bootstrap, 5% Zcash Foundation, 8% Hibah Utama, 80% penambang |
+| NU6 (November 2024) | 8% Zcash Community Grants, 12% kotak penyimpanan tertunda, 80% penambang |
+| NU6.1 (November 2025) | 8% Zcash Community Grants, 12% Dana yang Dikendalikan Pemegang Koin, 80% penambang |
 
-Zcash tidak dimiliki oleh perusahaan mana pun. Namun, tetap harus ada yang membiayai dompet, perangkat lunak node, riset, dan edukasi. Alih-alih menggalang dana dari investor, Zcash menyisihkan sebagian dari setiap block reward baru untuk pengembangan. Hal ini membuat orang-orang yang membangun Zcash tetap fokus pada penggunanya dan misi privasinya.
+NU7 (November 2026) tidak mengubah persentase. Peningkatan ini memindahkan akhir kedua aliran ke blok 6,132,390 untuk menyesuaikan blok 25 detik, serta memperbarui daftar alamat aliran Zcash Community Grants ([ZIP 2008](https://zips.z.cash/zip-2008)). Lihat [Zcash Kebijakan Moneter](/start-here/zcash-monetary-policy) untuk jadwal blok.
 
-## Bagaimana pendanaan ini berubah
+## Siapa yang menentukan
 
-| Periode | Apa yang terjadi | Pembagian setiap block reward |
-|---|---|---|
-| 2016 hingga 2020 | **Founders' reward.** Dibayarkan kepada para pendiri Zcash, investor awal, karyawan, dan Zcash Foundation, hingga halving pertama | 20% untuk founders' reward |
-| Nov 2020 hingga Nov 2024 | **Dana Pengembangan**, dibentuk oleh [Canopy](/zcash-tech/canopy) ([ZIP 1014](https://zips.z.cash/zip-1014)) | 7% Electric Coin Company, 5% Zcash Foundation, 8% Major Grants (kemudian Zcash Community Grants) |
-| Nov 2024 hingga Nov 2025 | **Lockbox**, dibentuk oleh [NU6](/zcash-tech/nu6) ([ZIP 1015](https://zips.z.cash/zip-1015)) | 8% Zcash Community Grants, 12% ke Deferred Dev Fund Lockbox, disimpan hingga komunitas memutuskan cara penggunaannya |
-| Nov 2025 hingga sekarang | **Kendali pemegang koin**, ditetapkan oleh [NU6.1](/zcash-tech/nu6-1) ([ZIP 1016](https://zips.z.cash/zip-1016)) | 8% Zcash Community Grants, 12% ke Coinholder-Controlled Fund, yang diisi awal dengan dana lockbox |
+Zcash Community Grants dikelola oleh komite yang meninjau pengajuan dari tim independen. Dana yang Dikendalikan Pemegang Koin ditetapkan dalam [ZIP 1016](https://zips.z.cash/zip-1016). Gambaran lengkap, termasuk peran setiap organisasi, tersedia di halaman [Zcash Tata Kelola](/zcash-community/zcash-governance).
 
-Di setiap periode, penambang menyimpan 80% sisanya.
+## Kesalahpahaman Umum
 
-## Cara kerjanya saat ini
+| Anggapan umum | Faktanya |
+|--|--|
+| "Dana pengembangan masih membayar ECC dan Zcash Foundation." | Hal itu berakhir pada November 2024. Kini, keduanya tidak lagi menerima bagian dari imbalan blok. |
+| "Dana ini adalah tambahan 20% di atas pasokan." | Dana ini merupakan bagian dari imbalan setiap blok, jadi batas 21 juta tidak berubah. |
+| "Dana ini berlaku selamanya." | Kedua aliran berakhir pada halving ketiga kecuali peningkatan jaringan di masa mendatang memperpanjangnya. |
 
-Sejak NU6.1 aktif pada 24 November 2025, ada dua aliran pendanaan yang berasal dari setiap block reward:
+## Halaman Terkait
 
-- **8% untuk [Zcash Community Grants](/zcash-organizations/zcash-community-grants)** (ZCG). Sebuah komite independen mendanai pekerjaan baru untuk ekosistem Zcash: dompet, alat, riset, edukasi, dan acara.
-- **12% untuk Coinholder-Controlled Fund.** Dana ini dimulai dengan koin yang disimpan di lockbox. Pemegang koin memberikan suara apakah akan menyalurkan hibah darinya atau membiarkannya tetap tersimpan. Key-Holder Organizations memegang dana tersebut dan terikat secara hukum untuk menggunakannya hanya sesuai keputusan pemegang koin ([ZIP 1016](https://zips.z.cash/zip-1016)).
-
-Model ini berlaku hingga halving ketiga Zcash. ZIP 1016 memungkinkan tanggal tersebut bergeser, karena NU7 mengubah waktu blok. Setelah itu, komunitas akan memutuskan apakah model ini dipertahankan, diubah, atau diakhiri.
-
-## Siapa yang memutuskan
-
-- **Zcash Community Grants** meninjau pengajuan dan memberikan suara untuk setiap hibah.
-- **Pemegang koin** memberikan suara dengan ZEC mereka atas proposal untuk dana 12%. Mereka tidak perlu mengunci koin untuk memberikan suara.
-- **Perubahan pada pendanaan itu sendiri** memerlukan ZIP baru dan peningkatan jaringan, setelah diskusi komunitas di [Zcash Community Forum](https://forum.zcashcommunity.com).
-
-Untuk gambaran yang lebih luas, lihat [Tata Kelola Zcash](/zcash-community/zcash-governance) dan [Bagaimana Zcash diorganisasi](/start-here/how-zcash-is-organized).
-
-## Cara mendapatkan pendanaan
-
-- **Pekerjaan baru yang ingin kamu lakukan:** ajukan ke [Zcash Community Grants](/zcash-organizations/zcash-community-grants).
-- **Pekerjaan yang sudah kamu selesaikan:** ajukan ke [Coinholder-Directed Retroactive Grants](/zcash-organizations/coinholder-directed-retroactive-grants), yang diadakan setiap kuartal.
-- **Kontribusi kecil untuk wiki ini:** ZecHub memberikan tip kepada kontributor dalam ZEC. Lihat [Bantu membangun ZecHub](/contribute/help-build-zechub).
-
-## Pelajari lebih lanjut
-
-- [Canopy](/zcash-tech/canopy): bagaimana Dana Pengembangan dimulai
-- [NU6](/zcash-tech/nu6): Deferred Dev Fund Lockbox
-- [NU6.1](/zcash-tech/nu6-1): model saat ini dan kendali pemegang koin
-- [Kebijakan Moneter Zcash](/start-here/zcash-monetary-policy): block reward dan halving
-- [ZIP 1016](https://zips.z.cash/zip-1016): aturan untuk model pendanaan saat ini
+- [Zcash Tata Kelola](/zcash-community/zcash-governance) - organisasi dan cara pengambilan keputusan
+- [Zcash Kebijakan Moneter](/start-here/zcash-monetary-policy) - pasokan, halving, dan imbalan blok
+- [Peningkatan Jaringan](/start-here/network-upgrades) - kapan setiap perubahan pendanaan diaktifkan

@@ -52,16 +52,17 @@ ZODL jẹ́ àpò ìpamọ́ ara-ẹni tí a ṣe fún àwọn ìṣòwò Zcash 
 
 **Awọn ẹya ara ẹrọ pataki:**
 
-- **A ti daabobo nipasẹ aiyipada:** Gbogbo awọn iṣowo lo awọn adagun aabo Zcash's, olufipamọ olupin, olugba, ati awọn iye iṣowo nipa lilo cryptography odo-imọ
-- **Ààbò Fọwọ́kan Kan:** Yi ZEC ti o han gbangba pada si awọn owo ikọkọ pẹlu titẹ kan ṣoṣo
-- **CrossPay:** Fi ZEC tí a dáàbò bo ránṣẹ́ nígbà tí àwọn olùgbà ń gba dúkìá tí wọ́n fẹ́ràn (BTC, stablecoins, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ)
-- **Àwọn Ìyípadà Àdáni:** Àwọn ìyípadà tí a ṣe sínú rẹ̀ tí NEAR Intents, tí ó ń yẹra fún àwọn ìyípadà àárín gbùngbùn
-- **Keystone:** Àtìlẹ́yìn àpò ìpamọ́ ohun èlò fún ibi ìpamọ́ tútù ti ZEC tí a dáàbò bò nípasẹ̀ ìfọwọ́sowọ́pọ̀ ìṣòwò tí afẹ́fẹ́ kò ní sí
-- **Flexa:** Na ZEC ni awọn ile itaja pataki pẹlu GameStop, Chipotle, Sheetz, ati Barnes & Noble
-- **Coinbase:** Ra ZEC taara ninu apamọwọ laisi iforukọsilẹ paṣipaarọ lọtọ
-- **Ìfiránṣẹ́ Àfọwọ́kọ:** Ìpamọ́ Zcash-level fún àwọn àkọsílẹ̀ tí a dáàbò bò lẹ́gbẹ̀ẹ́ tàbí láìsí àwọn ìṣòwò
-- **Àwọn Àdírẹ́sì Ìṣọ̀kan:** Ìṣàkóso àdírẹ́sì tí ó rọrùn ní gbogbo àwọn adágún Transparent, Sapling, àti Orchard
-- **Àtìlẹ́yìn Tor:** Ìpamọ́ ìpele nẹ́tíwọ́ọ̀kì tí a mú sunwọ̀n síi fún ìtajà ìpolówó
+- **Tí a dáàbò bò ní Àìyípadà:** Gbogbo Ìṣípò Owó ń lo àwọn Púùlù tí a dáàbò bò ti Zcash, wọ́n ń fi olùránṣẹ́, olùgbà, àti iye Ìṣípò Owó pamọ́ nípasẹ̀ ìmọ̀-ẹ̀rọ ìkọ̀kọ̀ zero-knowledge
+- **Dídáàbò Bò Ní Fífọwọ́kan Kan:** Yí ZEC Gbangba padà sí owó Àṣírí pẹ̀lú fífọwọ́kan kan ṣoṣo
+- **CrossPay:** Fi ZEC tí a dáàbò bò ránṣẹ́ nígbà tí àwọn olùgbà ń gba dúkìá tí wọ́n fẹ́ràn (BTC, stablecoins, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ)
+- **Àwọn swap Àṣírí:** Àwọn swap tí a ṣe sínú rẹ̀, tí NEAR Intents ń ṣiṣẹ́ fún, tí wọ́n ń yẹra fún àwọn Pẹpẹ Pàṣípààrọ̀ alárinà
+- **Ìsopọ̀ Keystone:** Àtìlẹ́yìn hardware wallet fún ìpamọ́ tútù ti ZEC tí a dáàbò bò nípasẹ̀ fífọwọ́sí Ìṣípò Owó láìsí ìsopọ̀ sí Íńtánẹ́ẹ̀tì
+- **Ìsanwó Flexa:** Na ZEC ní àwọn ilé ìtajà ńlá bíi GameStop, Chipotle, Sheetz, àti Barnes & Noble
+- **Ìsopọ̀ Coinbase:** Ra ZEC tààrà nínú Àpò Owó láìforúkọsílẹ̀ sí Pẹpẹ Pàṣípààrọ̀ lọ́tọ̀
+- **Ìfiránṣẹ́ Tí A Ṣàmìpamọ́:** Àṣírí ìpele Zcash fún Ọ̀rọ̀ Ìfiránṣẹ́ tí a dáàbò bò, lẹ́gbẹ̀ẹ́ Ìṣípò Owó tàbí lọ́tọ̀ sí i
+- **Àwọn Àdírẹ́sì Ìṣọ̀kan:** Ìṣàkóso Àdírẹ́sì tó rọrùn káàkiri àwọn Púùlù Gbangba, Sapling, àti Orchard
+- **Àtìlẹ́yìn Tor:** Àṣírí ìpele Nẹ́tíwọ́ọ̀kì tó túbọ̀ lágbára fún ṣíṣàgbékalẹ̀ Ìṣípò Owó
+- **Ìsopọ̀ Àṣírí (OHTTP):** Láti ìgbà Android 3.20.0, àwọn ìbéèrè sí sẹ́fà Àpò Owó máa ń gba ọ̀nà relay [Oblivious HTTP](/zcash-tech/oblivious-http) ní ìbẹ̀rẹ̀, nítorí náà àwọn sẹ́fà ZODL kì í rí Àdírẹ́sì IP rẹ.
 
 **Awọn ileri ikọkọ:**
 - Ko si ipasẹ iṣẹ apamọwọ, itan iṣowo, tabi ihuwasi olumulo
@@ -99,4 +100,4 @@ ZODL n ṣiṣẹ ipa meji ninu eto-ẹkọ Zcash:
 - [Electric Coin Company](Electric_Coin_Company.md)
 - [Zcash Foundation](Zcash_Foundation.md)
 - [Zingo Labs](Zingo_Labs.md)
-- [Àwọn Labs tí a dáàbò bò](Shielded_Labs.md)
+- [Shielded Labs](Shielded_Labs.md)

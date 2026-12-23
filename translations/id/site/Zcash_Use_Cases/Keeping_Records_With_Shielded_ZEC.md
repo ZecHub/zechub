@@ -1,86 +1,62 @@
-# Menyimpan catatan dengan ZEC terlindungi
+# Mencatat transaksi terlindungi ZEC
 
-## Ringkasan Singkat
+<span>Pemula - 6 menit</span>
 
-- Dana terlindungi bersifat pribadi, tetapi kamu tetap bisa menyimpan catatan keuangan yang bersih dan lengkap
-- Memo berfungsi sebagai item baris dalam buku besar kamu, seperti nomor faktur atau tujuan pembayaran
-- viewing key memungkinkan kamu, atau seseorang yang kamu pilih seperti akuntan, untuk meninjau riwayat kamu tanpa menjadikannya publik
-- Kamu dapat menjumlahkan pendapatan dan pengeluaran untuk periode apa pun, yang mana merupakan hal yang kamu butuhkan untuk pelaporan atau pajak
-- Semua ini tidak memperlemah privasi kamu, karena kamu yang memutuskan siapa yang boleh melihat apa
+Transaksi terlindungi ZEC bersifat privat bagi publik, bukan bagi kamu. Dompet kamu dapat menampilkan seluruh riwayat transaksi, dan viewing key memungkinkan kamu membagikannya kepada akuntan sesuai keinginanmu. Kamu dapat menyusun pembukuan yang rapi dan melaporkan penghasilan tanpa menjadikan satu transaksi pun terbuka untuk publik.
 
-<br/>
+Panduan ini ditujukan bagi pekerja lepas dan usaha kecil yang menerima pembayaran dalam ZEC, serta siapa pun yang perlu menyiapkan catatan untuk akuntan atau keperluan pajak.
 
-## Untuk siapa ini?
+## Yang Kamu Butuhkan
 
-- Pekerja lepas dan bisnis kecil yang dibayar dalam ZEC
-- Siapa pun yang perlu melakukan pembukuan sambil tetap menjaga privasi
-- Orang yang sedang menyiapkan catatan untuk akuntan atau untuk pajak
+- Dompet yang menampilkan seluruh riwayat transaksi dan memo. Lihat [direktori dompet](/wallets).
+- Spreadsheet atau alat akuntansi untuk menyimpan buku besar.
+- Kebiasaan menambahkan [memo](/using-zcash/memos) yang jelas pada pembayaran yang bisa kamu beri keterangan.
 
-<br/>
+## Cara menyimpan catatan
 
-## Tantangannya
+### Langkah 1: Sepakati format memo
 
-Privasi dan pencatatan keuangan bisa terasa seperti dua hal yang berlawanan. Jika transaksi kamu terlindungi, jumlah dan alamatnya tersembunyi dari publik, jadi bagaimana cara kamu melakukan pembukuan dengan benar atau menunjukkan pendapatanmu kepada akuntan?
+Transaksi terlindungi dapat memuat memo terenkripsi. Gunakan memo sebagai item dalam buku besar: nomor faktur, kode proyek, atau catatan singkat seperti sewa bulan Maret. Sepakati formatnya dengan klien, misalnya hanya nomor faktur, agar pembayaran mudah dicocokkan dengan faktur nanti. Jangan sertakan detail sensitif dalam memo, karena siapa pun yang memiliki akses ke dompet atau viewing key dapat membacanya.
 
-Dengan Zcash, ini adalah sebuah trade-off yang keliru. Transaksi terlindungi menyembunyikan aktivitasmu dari semua orang secara default, tetapi Zcash juga memberimu alat untuk mengungkapkan catatanmu sendiri kepada orang-orang yang membutuhkannya, sesuai dengan keinginanmu. Kamu tetap privat terhadap dunia dan terbuka bagi akuntanmu di saat yang bersamaan.
+### Langkah 2: Pisahkan klien dan tujuan
 
-<br/>
+Gunakan alamat berbeda untuk setiap klien atau tujuan. Dengan begitu, setiap aliran pembayaran terpisah dalam riwayatmu dan kamu tidak perlu memilah-milahnya pada akhir tahun.
 
-## Memo adalah buku besar kamu
+### Langkah 3: Tinjau riwayat secara berkala
 
-Setiap transaksi terlindungi (z ke z) dapat menyertakan [memo](/using-zcash/memos) terenkripsi. Untuk keperluan pencatatan, memo adalah tempat kamu menuliskan tujuan pembayaran tersebut: nomor faktur, nama klien, kode proyek, atau catatan singkat seperti "Sewa Maret".
+Dompet kamu menyimpan kunci untuk mendekripsi transaksi terlindungi, sehingga dompet dapat menampilkan setiap pembayaran beserta tanggal, jumlah, arah, dan memonya. Tinjaulah riwayat setiap bulan, bukan hanya pada akhir tahun, agar kesalahan bisa diketahui saat kamu masih mengingat konteksnya.
 
-Karena memo ikut serta dalam transaksi dan hanya dapat dibaca oleh pihak-pihak yang terlibat, memo tersebut menjadi item baris privat dalam pembukuan kamu. Saat kamu atau klien kamu menyertakan memo yang jelas pada setiap pembayaran, riwayat transaksi kamu berubah menjadi buku besar yang dapat digunakan, alih-alih sekadar daftar jumlah tanpa konteks.
+### Langkah 4: Catat setiap pembayaran dalam pembukuan
 
-Kebiasaan sederhana: sepakati dengan klien untuk selalu menyertakan nomor faktur di dalam memo. Nantinya, mencocokkan pembayaran dengan faktur akan menjadi sangat mudah.
+Untuk setiap pembayaran, catat:
 
-<br/>
+- Tanggal dan waktu
+- Jumlah dalam ZEC
+- Nilainya dalam mata uangmu saat itu, serta sumber harga yang kamu gunakan
+- Memo atau referensi faktur
+- ID transaksi
 
-## Meninjau riwayat kamu sendiri
+### Langkah 5: Hitung total per periode
 
-Untuk menjaga pembukuan, kamu perlu melihat aktivitasmu sendiri. Dompet kamu menyimpan kunci yang mendekripsi transaksi terlindungi milikmu, sehingga dompet kamu dapat menunjukkan gambaran lengkapnya: tanggal, jumlah, mana yang diterima, mana yang dikirim, dan memo yang terlampir.
+Jumlahkan penerimaan dan pengeluaran untuk rentang waktu yang kamu perlukan: sebulan, satu kuartal, atau setahun. Memo yang konsisten memungkinkanmu mengelompokkan pembayaran berdasarkan tujuan, bukan hanya tanggal dan jumlah.
 
-Ini adalah bagian yang tidak dapat dilihat oleh publik, tetapi kamu bisa melihatnya, karena data tersebut adalah milikmu. Meninjau riwayatmu secara rutin, alih-alih hanya pada akhir tahun, akan menjaga catatanmu tetap akurat dan membuat kesalahan lebih mudah ditemukan.
+### Langkah 6: Bagikan catatan kepada akuntan menggunakan viewing key
 
-<br/>
+Jika orang lain perlu melihat aktivitasmu, bagikan [viewing key](/zcash-tech/viewing-keys). Full Viewing Key hanya memberikan akses baca: key ini menampilkan transaksi masuk dan keluar untuk akun tersebut, beserta jumlah dan memo, tetapi tidak dapat memindahkan danamu. Ini disebut pengungkapan selektif. Akuntanmu dapat melihat informasi yang mereka butuhkan, uangmu tetap berada dalam kendalimu, dan publik tetap tidak melihat apa pun. Jangan pernah membagikan spending key atau frasa pemulihanmu.
 
-## Berbagi catatan dengan akuntan
+## Catatan tentang pajak
 
-Saat kamu perlu orang lain melihat aktivitas terlindungi milikmu, seperti akuntan atau auditor, kamu tidak perlu menyerahkan spending key milikmu atau mempublikasikan apa pun. Kamu cukup membagikan [viewing key](/zcash-tech/viewing-keys).
+Aturan pajak berbeda-beda di setiap negara dan berubah seiring waktu, jadi informasi ini bersifat umum, bukan nasihat pajak. Di banyak tempat, menerima atau melepas crypto dapat menimbulkan konsekuensi pajak, dan kamu mungkin diwajibkan menyimpan catatan tentang apa yang kamu terima, kapan menerimanya, dan berapa nilainya saat itu. Transaksi terlindungi Zcash tidak menghalangimu memenuhi kewajiban tersebut: kamu dapat menyimpan catatan privat yang lengkap, menghitung totalnya untuk periode yang diwajibkan oleh otoritas pajak, dan mengungkapkannya dengan viewing key. Jika kamu tidak yakin aturan apa yang berlaku untukmu, berkonsultasilah dengan profesional yang berkualifikasi di negaramu.
 
-Full viewing key bersifat read-only. Ini memungkinkan pemegangnya untuk melihat transaksi masuk dan keluar untuk sebuah alamat, termasuk jumlah dan memo, tetapi tidak akan pernah membiarkan mereka memindahkan dana kamu. Hal ini menjadikannya sesuatu yang aman untuk diberikan kepada akuntan. Mereka mendapatkan visibilitas yang tepat sesuai kebutuhan mereka, uang kamu tetap berada di bawah kendali kamu, dan seluruh dunia tetap tidak bisa melihat apa pun.
+## Kesalahan Umum yang Perlu Dihindari
 
-Ini disebut pengungkapan selektif, dan ini adalah salah satu alasan praktis mengapa Zcash terlindungi berfungsi untuk pembukuan yang jujur alih-alih melawannya.
+- **Tidak menyertakan memo.** Pada akhir tahun, kamu hanya memiliki catatan jumlah tanpa konteks.
+- **Menggunakan kembali satu alamat untuk semua hal.** Klien dan tujuan pembayaran jadi lebih sulit dipisahkan.
+- **Menunggu sampai musim pelaporan pajak.** Meninjau catatan setahun sekaligus memakan waktu dan rentan kesalahan.
+- **Membagikan spending key.** Akuntan hanya memerlukan viewing key yang hanya memberikan akses baca.
 
-<br/>
+## Bacaan Terkait
 
-## Penjumlahan untuk suatu periode
-
-Untuk sebagian besar pelaporan, kamu memerlukan total dalam rentang waktu tertentu: berapa banyak yang kamu terima kuartal ini, berapa banyak yang kamu kirim, serta posisi neto kamu. Karena kamu dapat meninjau seluruh riwayat milikmu sendiri, kamu dapat menjumlahkan angka-angka ini untuk periode apa pun yang kamu pilih, baik itu satu bulan, satu kuartal, atau satu tahun.
-
-Menjaga konsistensi memo akan membuat hal ini menjadi lebih mudah, karena kamu dapat mengelompokkan pembayaran berdasarkan tujuannya, bukan hanya berdasarkan tanggal dan jumlahnya.
-
-<br/>
-
-## Catatan mengenai pajak
-
-Aturan pajak berbeda di setiap negara dan berubah seiring waktu, jadi ini adalah informasi umum dan bukan saran pajak. Di banyak tempat, menerima atau melepas cryptocurrency dapat memiliki konsekuensi pajak, dan kamu mungkin diharapkan untuk menyimpan catatan tentang apa yang kamu terima, kapan, dan nilainya pada saat itu.
-
-Kabar baiknya adalah Zcash terlindungi tidak menghalangimu untuk memenuhi kewajiban ini. Kamu dapat menyimpan catatan pribadi yang lengkap, menjumlahkannya untuk periode yang diminta oleh otoritas pajakmu, dan mengungkapkannya kepada akuntan atau otoritas pajak menggunakan viewing key, tanpa membuat aktivitasmu menjadi publik. Jika kamu tidak yakin apa saja kewajibanmu, bicaralah dengan profesional yang berkualifikasi di negaramu.
-
-<br/>
-
-## Kesalahan umum yang harus dihindari
-
-- Melewatkan memo, yang membuat kamu hanya memiliki jumlah nominal tanpa konteks pada akhir tahun
-- Menggunakan satu alamat untuk segalanya, yang membuatmu lebih sulit untuk memisahkan klien atau tujuan
-- Menunggu hingga musim pajak untuk meninjau riwayat satu tahun penuh alih-alih menyimpan catatan saat transaksi berlangsung
-- Membagikan spending key padahal hanya viewing key yang bersifat read-only yang dibutuhkan oleh akuntan
-
-<br/>
-
-## Halaman terkait
-
-- [Memo](/using-zcash/memos) - cara kerja memo terenkripsi
-- [Viewing Keys](/zcash-tech/viewing-keys) - cara mengekspor dan membagikan akses baca saja
-- [Pengaturan Privasi Freelancer](/zcash-use-cases/freelance-privacy-setup) - menerima pendapatan secara privat, langkah sebelum menyimpan catatan
+- [Memo](/using-zcash/memos): cara kerja memo terenkripsi
+- [Viewing Key](/zcash-tech/viewing-keys): cara mengekspor dan membagikan akses baca saja
+- [Pengaturan Privasi untuk Pekerja Lepas](/zcash-use-cases/freelance-privacy-setup): menerima penghasilan secara privat, langkah sebelum menyimpan catatan

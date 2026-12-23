@@ -81,7 +81,7 @@ Borsadan alınan ZEC çoğu zaman şeffaf bir adrese gelir. Önce onu korumalı 
 
 ## Kaynaklar
 
-- [Miller v Race (1758) 1 Burr 452, dava özeti](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller v Race (1758) 1 Burr 452, karar](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Biri Tornado Cash'ten ETH göndererek ünlülere sataşıyor (Ağustos 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave, zincir üstü cüzdan adreslerini sansürlemek için DAO konsensüsü gerektiğini söylüyor (Ağustos 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [ABD Hazine Bakanlığı: Tornado Cash yaptırımlarının kaldırılması (Mart 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
@@ -90,7 +90,7 @@ Borsadan alınan ZEC çoğu zaman şeffaf bir adrese gelir. Önce onu korumalı 
 
 ## İlgili sayfalar
 
-- [Zcash ödemenizi kim görebilir?](/start-here/who-can-see-your-zcash-payment)
+- [Zcash ödemenizi kim görebilir? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Korumalı havuzlar](/using-zcash/shielded-pools)
 - [Görüntüleme anahtarları](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

@@ -1,34 +1,34 @@
-# فول‌نود Zebra مقاوم‌سازی‌شده
+# فول‌نود Zebra سخت‌سازی‌شده
 
-- از یک کاربر اختصاصی بدون دسترسی ویژه به همراه sandboxing در سطح کرنل با systemd استفاده می‌کند (همان ایزوله‌سازی Docker).  
-- RPC فقط روی localhost در دسترس است و از احراز هویت امن مبتنی بر cookie استفاده می‌کند (پیش‌فرض و توصیه‌شده).  
-- در NixOS، [zcash.nix](/guides/zcash-nixos) با چند خط پیکربندی، یک سرویس sandboxشده مشابه `zebrad` راه‌اندازی می‌کند.
-
+- از یک کاربر اختصاصی بدون دسترسی ویژه و محیط ایزوله‌سازی systemd در سطح کرنل استفاده می‌کند (همان جداسازی Docker).
+- RPC فقط روی localhost در دسترس است و از احراز هویت با کوکی امن استفاده می‌کند (تنظیم پیش‌فرض و پیشنهادی).
+- در NixOS‏، [zcash.nix](/guides/zcash-nixos) با چند خط پیکربندی، سرویس `zebrad` مشابهی را در محیط ایزوله راه‌اندازی می‌کند.
 
 ---
 
 ## پیش‌نیازها
 
 - هر توزیع مبتنی بر Ubuntu
-- مجموعه‌ابزار Rust نصب‌شده (`rustup` + `cargo`)
+- زنجیره‌ابزار Rust نصب‌شده (`rustup` + `cargo`)
 - دست‌کم 300 GB فضای خالی دیسک (پارتیشن `/var`)
-
 
 ---
 
 ## راه‌اندازی یک‌باره (با کاربر عادی خود اجرا کنید)
 
-### 1. به‌روزرسانی سیستم و نصب وابستگی‌های build
+### 1. به‌روزرسانی سیستم و نصب وابستگی‌های ساخت
 
-```
+```bash
 sudo apt update && sudo apt install -y build-essential pkg-config libclang-dev clang libssl-dev protobuf-compiler
 ```
 
-## به‌روزرسانی Rust و نصب آخرین نسخهٔ zebrad (7.0.0 یا جدیدتر)
+### به‌روزرسانی Rust و نصب جدیدترین zebrad
 
-NU7 در Mainnet در بلوک 3,543,405 فعال شد. فقط [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) و نسخه‌های بعدی، زنجیره را پس از آن ارتفاع دنبال می‌کنند، بنابراین `zebrad` نسخهٔ 6.x یا قدیمی‌تر روی قوانین قدیمی گیر می‌کند. Build کردن آن به Rust نسخهٔ 1.91 یا جدیدتر نیاز دارد که `rustup update` آن را نصب می‌کند. اگر شما یک نود موجود را از Zebra 6.x ارتقا می‌دهید، ابتدا از `/var/lib/zebrad/state/v28` نسخهٔ پشتیبان بگیرید: Zebra 7 در نخستین اجرا آن را به قالب جدید پایگاه‌دادهٔ v29 منتقل می‌کند و نسخهٔ 6.x پس از آن نمی‌تواند آن را بخواند.
+NU8 در 17 دسامبر 2026 و در بلوک 3,685,000 روی Mainnet فعال شد. پس از آن ارتفاع، فقط Zebra نسخه 8.0.0 و نسخه‌های جدیدتر از زنجیره پیروی می‌کنند؛ یک `zebrad` با نسخه 7.x یا قدیمی‌تر، روی قوانین قدیمی متوقف می‌ماند. ساخت به Rust نسخه 1.91 یا جدیدتر نیاز دارد که `rustup update` آن را نصب می‌کند.
 
-```
+اگر در حال ارتقای نود موجود از Zebra نسخه 7.x هستید، `zebrad` و هر چیزی را که مستقیماً وضعیت آن را می‌خواند (مانند Zaino یا Zallet) متوقف کنید، سپس از `/var/lib/zebrad/state/v29` نسخه پشتیبان بگیرید. Zebra نسخه 8 در نخستین راه‌اندازی، آن را به قالب پایگاه‌داده v30 منتقل می‌کند (بدون همگام‌سازی دوباره) و پس از آن نسخه 7.x دیگر نمی‌تواند آن را بخواند. ارتقای مستقیم از نسخه 6.x به همگام‌سازی کامل دوباره نیاز دارد.
+
+```bash
 rustup update
 cargo install --locked --force zebrad
 sudo cp ~/.cargo/bin/zebrad /usr/local/bin/zebrad
@@ -37,16 +37,17 @@ sudo chmod 755 /usr/local/bin/zebrad
 zebrad --version
 ```
 
-## ایجاد کاربر اختصاصی zebra بدون دسترسی ویژه
+`cargo install --locked --force zebrad` همیشه جدیدترین نسخه منتشرشده در crates.io را دریافت می‌کند (بدون قفل‌کردن نسخه). برای ارتقا، بعداً همین دستورها را دوباره اجرا کنید.
 
-```
+### ایجاد کاربر اختصاصی zebra بدون دسترسی ویژه
+
+```bash
 sudo adduser --system --group --no-create-home --shell /usr/sbin/nologin zebra
 ```
 
+### ایجاد پوشه امن داده‌ها
 
-## ایجاد دایرکتوری داده امن
-
-```
+```bash
 sudo mkdir -p /var/lib/zebrad
 sudo chown zebra:zebra /var/lib/zebrad
 sudo chmod 700 /var/lib/zebrad
@@ -55,11 +56,11 @@ sudo chown zebra:zebra /var/lib/zebrad-rpc
 sudo chmod 750 /var/lib/zebrad-rpc
 ```
 
-`/var/lib/zebrad-rpc` cookie احراز هویت RPC را نگه می‌دارد. سرویس زیر فقط می‌تواند در این دو دایرکتوری بنویسد و اگر هر یک از آن‌ها وجود نداشته باشد، systemd از اجرای آن خودداری می‌کند.
+`/var/lib/zebrad-rpc` کوکی احراز هویت RPC را نگه می‌دارد. سرویس زیر فقط می‌تواند در این دو پوشه بنویسد و systemd اگر هرکدام از آن‌ها وجود نداشته باشد، از راه‌اندازی سرویس جلوگیری می‌کند.
 
-## ایجاد پیکربندی امن (/etc/zebrad/zebrad.toml)
+### ایجاد پیکربندی امن (`/etc/zebrad/zebrad.toml`)
 
-```
+```bash
 sudo mkdir -p /etc/zebrad
 sudo tee /etc/zebrad/zebrad.toml > /dev/null <<EOF
 [network]
@@ -86,9 +87,9 @@ sudo chown zebra:zebra /etc/zebrad/zebrad.toml
 sudo chmod 600 /etc/zebrad/zebrad.toml
 ```
 
-## ایجاد سرویس systemd مقاوم‌سازی‌شده
+### ایجاد سرویس systemd سخت‌سازی‌شده
 
-```
+```bash
 sudo tee /etc/systemd/system/zebrad.service > /dev/null <<EOF
 [Unit]
 Description=Zebra Zcash Full Node (zebrad)
@@ -121,20 +122,23 @@ EOF
 sudo systemctl daemon-reload
 ```
 
-Zebra هر بار که اجرا می‌شود یک cookie جدید می‌نویسد که فقط برای کاربر `zebra` قابل خواندن است (mode 600) و هنگام توقف آن را حذف می‌کند. همان‌طور که در ادامه آمده است، آن را با `sudo` بخوانید. خط `ExecStartPost=`ای که mode مربوط به cookie را تغییر می‌دهد اضافه نکنید: ممکن است پیش از آنکه zebrad cookie را نوشته باشد اجرا شود و یک فرمان `ExecStartPost=` ناموفق، سرویس را متوقف می‌کند.
+Zebra هر بار که راه‌اندازی می‌شود، کوکی تازه‌ای می‌نویسد که فقط برای کاربر `zebra` قابل‌خواندن است (حالت 600) و هنگام توقف سرویس آن را حذف می‌کند. مطابق نمونه زیر، آن را با `sudo` بخوانید. خط `ExecStartPost=`ی اضافه نکنید که حالت کوکی را تغییر می‌دهد: ممکن است پیش از آن اجرا شود که zebrad کوکی را نوشته باشد و اگر دستور `ExecStartPost=` ناموفق شود، سرویس متوقف می‌شود.
 
-## استفادهٔ روزانه - گردش‌کار تک‌فرمانی
+---
 
-| عملیات                  | فرمان                                      | توضیحات |
+## استفاده روزانه - گردش‌کار با یک دستور
+
+| کار                  | دستور                                      | توضیحات |
 |-------------------------|----------------------------------------------|-------|
-| **شروع**               | `sudo systemctl start zebrad`                | یک فرمان |
-| **توقف**                | `sudo systemctl stop zebrad`                 | یک فرمان |
-| **وضعیت**              | `sudo systemctl status zebrad`               | نشان می‌دهد که آیا در حال اجراست |
-| **لاگ‌های زنده**           | `journalctl -u zebrad -f -o short-precise`  | جایگزین `screen -r` می‌شود |
-| **دریافت cookie مربوط به RPC**      | `sudo cat /var/lib/zebrad-rpc/.cookie`           | فقط هنگام اجرا |
+| **راه‌اندازی**               | `sudo systemctl start zebrad`                | یک دستور |
+| **توقف**                | `sudo systemctl stop zebrad`                 | یک دستور |
+| **وضعیت**              | `sudo systemctl status zebrad`               | نشان می‌دهد که اجرا می‌شود یا نه |
+| **گزارش زنده**           | `journalctl -u zebrad -f -o short-precise`  | جایگزین `screen -r` می‌شود |
+| **دریافت کوکی RPC**      | `sudo cat /var/lib/zebrad-rpc/.cookie`       | فقط هنگام اجرا |
 
-**aliasهای کاربردی** (به `~/.bashrc` یا `~/.zshrc` اضافه کنید):
-```
+**نام‌های مستعار برای سهولت** (به `~/.bashrc` یا `~/.zshrc` اضافه کنید):
+
+```bash
 alias zebra-start='sudo systemctl start zebrad'
 alias zebra-stop='sudo systemctl stop zebrad'
 alias zebra-status='sudo systemctl status zebrad'

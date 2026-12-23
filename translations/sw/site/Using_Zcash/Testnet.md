@@ -1,144 +1,154 @@
 # Zcash Testnet
 
-## Testnet ya Zcash Ni Nini?
+## Muhtasari
 
-**Zcash Testnet** ni blockchain sambamba na mtandao mkuu halisi wa Zcash (Mainnet) unaorudia itifaki, sheria na mantiki ya miamala [transactions] kwa usahihi kabisa - lakini ukiwa na tofauti mbili kuu:
+- **Testnet** ni blockchain tofauti ya Zcash yenye sheria sawa na Mainnet, inayotumiwa kujaribu programu na maboresho ya mtandao bila kuhatarisha pesa.
+- Sarafu zake ni **TAZ**. Hazina thamani na haziwezi kubadilishwa kwa ZEC.
+- Maboresho hujaribiwa kwenye Testnet kabla hayajaanzishwa kwenye Mainnet.
+- Unahitaji pochi au node ya Testnet na chanzo cha sarafu za bure ili kupata TAZ. [Zkool](/using-zcash/wallets) na Zingo! zinaorodhesha usaidizi wa Testnet kwenye ukurasa wa Wallets.
+- Usitume ZEC halisi kwenye anwani ya Testnet. Mitandao hiyo miwili ni tofauti.
 
-1. **Sarafu hazina thamani halisi ya kifedha** - zinaitwa **TAZ**, siyo ZEC, na hutumika kwa majaribio pekee.  
-2. **Maboresho ya mtandao [network upgrades], vifaa [tools], na programu hujaribiwa hapa kwanza** kabla ya kutekelezwa kwenye blockchain halisi ya Zcash.  
+## Testnet ya Zcash ni Nini?
 
-Kwa maneno mengine, Testnet ni kama **mazingira ya majaribio au ya uchunguzi** ambapo wasanidi programu [developers], wakaguzi, na wajenzi wanaweza kujaribu mawazo bila kuhatarisha fedha halisi.
+**Testnet ya Zcash** ni blockchain sambamba na mtandao mkuu halisi wa Zcash (Mainnet), inayoiga itifaki, sheria na mantiki ya miamala kwa usahihi — lakini ikiwa na tofauti mbili kuu:
+
+1. **Sarafu hazina thamani halisi ya kifedha** — zinaitwa **TAZ**, si ZEC, na hutumiwa kwa majaribio pekee.  
+2. **Maboresho ya mtandao, vifaa na programu hujaribiwa hapa kwanza** kabla ya kusambazwa kwenye blockchain halisi ya Zcash.  
+
+Kwa maneno mengine, Testnet ni kama **mazingira ya majaribio** ambamo wasanidi programu, wakaguzi na wajenzi wanaweza kujaribu mawazo bila kuhatarisha pesa halisi.
 
 
 ## Kwa Nini Testnet Ipo?
 
-Testnet ni muhimu sana kwa maendeleo ya blockchain kwa sababu **blockchain halisi kama Zcash haiwezi kubadilishwa** - mara miamala inapothibitishwa kwenye mtandao mkuu, haiwezi kutenduliwa. Testnet hutoa **nakala salama** ya kufanyia majaribio, kupima, na kutatua hitilafu za vipengele kabla ya kuvitekeleza kwenye Mainnet.
+Testnet ni muhimu sana kwa uendelezaji wa blockchain kwa sababu **blockchain halisi kama Zcash haiwezi kubadilishwa** — mara miamala inapothibitishwa kwenye mtandao mkuu, haiwezi kutenduliwa. Testnet hutoa **nakala salama** ya kufanyia majaribio, kujaribu na kutatua hitilafu kabla ya kusambaza kwenye Mainnet.
 
 ### Matumizi ya Testnet
 
-#### 1. Maendeleo na Uunganishaji wa Programu
+#### 1. Uendelezaji na Ujumuishaji wa Programu
 
-Wasanidi programu wanaojenga pochi [wallets], masoko ya kubadilishana sarafu [exchanges], programu za uchimbaji [mining], au vifaa vya faragha [privacy] wanaweza kuvijaribu kwa usalama kwenye Testnet. Uwezo unajumuisha:
+Wasanidi programu wanaojenga pochi, masoko ya kubadilishana sarafu, programu za uchimbaji au vifaa vya faragha wanaweza kuvijaribu kwa usalama kwenye Testnet. Uwezo wake ni pamoja na:
 
 - Kutuma na kupokea miamala  
-- Kuchimba block mpya kwa sarafu za TAZ zisizo na thamani  
+- Kuchimba block mpya kwa kutumia sarafu za TAZ zisizo na thamani  
 - Kujenga violesura vya watumiaji na API  
-- Kujaribu vipengele vya faragha vya miamala (uwazi [transparent] dhidi ya ya faragha [shielded])  
+- Kujaribu vipengele vya faragha vya miamala (ya uwazi dhidi ya ya faragha)  
 
 **Mfano:**  
-Vifaa kama [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) hutumia Testnet kutengeneza miamala na kujaribu utendakazi wa mali za faragha wa Zcash.  
+Vifaa kama [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) hutumia Testnet kuzalisha miamala na kujaribu utendaji wa mali za faragha za Zcash.  
 
-**Hali ya matumizi halisi:**  
-Msanidi programu wa pochi anaweza kuunganisha programu kwenye mwisho wa RPC wa Testnet na kuiga mzunguko kamili wa maisha - kuunda anwani [addresses], kutuma miamala ya faragha, na kuthibitisha salio - kabla ya kuanza kutumia Mainnet.
+**Hali halisi:**  
+Msanidi wa pochi anaweza kuunganisha programu kwenye sehemu ya mwisho ya Testnet RPC na kuiga mzunguko mzima — kuunda anwani, kutuma miamala ya faragha na kuthibitisha salio — kabla ya kuanza kutumia Mainnet.
 
 #### 2. Kujaribu Maboresho ya Mtandao
 
-Zcash huboresha itifaki yake kuu mara kwa mara (kwa mfano, NU6.1, NU6.2 na Ironwood). Testnet huwasha maboresho mapya **kabla ya Mainnet**, na kuruhusu wasanidi programu na jumuiya kutambua na kurekebisha hitilafu.
+Zcash huboresha itifaki yake kuu mara kwa mara (kwa mfano NU6.3, Ironwood na NU7). Testnet huanzisha maboresho mapya **kabla ya Mainnet**, na kuwawezesha wasanidi programu na jumuiya kutambua na kurekebisha hitilafu.
 
 **Mfano:**  
-Sheria mpya ya makubaliano [consensus] au aina mpya ya muamala husukumwa kwanza kwenye Testnet. Baada ya majaribio yenye mafanikio, huwashwa kwenye Mainnet katika urefu wa block uliopangwa mapema.
+Sheria mpya ya makubaliano au aina mpya ya muamala husambazwa kwanza kwenye Testnet. Baada ya majaribio kufanikiwa, huanzishwa kwenye Mainnet katika urefu wa block uliopangwa mapema.
 
 #### 3. Kujaribu Utekelezaji wa Node
 
-Node inayotunzwa ya Zcash ni **Zebra** (node inayotegemea Rust inayotunzwa na Zcash Foundation) na pochi inayotunzwa ni [Zallet](https://github.com/zcash/zallet). `zcashd`, utekelezaji wa awali wa node, ulifikia kusimamishwa kwake kiotomatiki kwa mwisho wa usaidizi tarehe 18 Julai 2026 na hautunzwa tena - tazama [zcashd ya kuhamia Zebra na Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Testnet huwezesha majaribio ya node katika hali halisi bila hatari ya kifedha.
+Node inayodumishwa ya Zcash ni **Zebra** (node inayotumia Rust na kudumishwa na Zcash Foundation), na pochi inayodumishwa ni [Zallet](https://github.com/zcash/zallet). `zcashd`, utekelezaji wa awali wa node, ulifikia kusimamishwa kwa usaidizi wake wa kiotomatiki tarehe 18 Julai 2026 na haidumishwi tena — tazama mwongozo wa uhamishaji kutoka [zcashd kwenda Zebra na Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Testnet huwezesha majaribio ya node katika hali halisi bila hatari ya kifedha.
 
-Wasanidi programu wa node wanaweza:
+Wasanidi wa node wanaweza:
 
-- Kuthibitisha uenezaji wa block  
+- Kuthibitisha usambazaji wa block  
 - Kujaribu violesura vya RPC  
-- Kuchunguza tabia ya node chini ya mzigo  
-- Kujaribu mwingiliano wa programu za uchimbaji  
+- Kuchunguza tabia ya node inapokabiliwa na mzigo  
+- Kujaribu mwingiliano na programu za uchimbaji  
 
 #### 4. Kujifunza na Elimu
 
-Waanzilishi wanaweza kujifunza vipengele vya Zcash kama vile uchimbaji, kuunda miamala ya faragha, na kutumia Anwani Zilizounganishwa.  
-Mafunzo na nyaraka za jumuiya hutoa ufikiaji wa **vyanzo vya sarafu za bure vya Testnet, vivinjari, na miongozo**.
+Wanaoanza wanaweza kujifunza vipengele vya Zcash kama uchimbaji, kuunda miamala ya faragha na kutumia Anwani Zilizounganishwa.  
+Mafunzo na nyaraka za jumuiya hutoa ufikiaji wa **vyanzo vya sarafu za bure vya Testnet, vivinjari na miongozo**.
 
 
 ## Matumizi Halisi ya Testnet
 
-### 1. Majaribio ya Wasanidi Programu (Pochi / Programu)
+### 1. Majaribio ya Wasanidi (Pochi / Programu)
 
 - Unganisha kwenye Testnet ya Zcash  
 - Omba TAZ kutoka kwenye chanzo cha sarafu za bure  
 - Tuma miamala ya faragha  
-- Thibitisha faragha na uthabiti wa UI  
+- Hakiki faragha na uthabiti wa kiolesura cha mtumiaji  
 
-Hakuna ZEC halisi inayopotea hata makosa yanapotokea.
+Hakuna ZEC halisi itakayopotea hata makosa yakitokea.
 
-### 2. Majaribio ya Uunganishaji wa Soko la Kubadilishana Sarafu
+### 2. Majaribio ya Ujumuishaji wa Soko la Kubadilishana Sarafu
 
 - Endesha node ya Testnet  
-- Tumia miisho ya JSON-RPC ya Zebrad kuchakata miamala  
-- Jaribu mantiki ya kiotomatiki ya amana/utoaji  
+- Tumia sehemu za mwisho za JSON-RPC za Zebrad kuchakata miamala  
+- Jaribu mantiki ya kiotomatiki ya kuweka amana na kutoa fedha  
 
-Huhakikisha msimbo salama wa uzalishaji na huzuia hasara ya kifedha.
+Hii huhakikisha msimbo salama wa uzalishaji na kuzuia hasara ya kifedha.
 
 ### 3. Majaribio ya Usanidi wa Uchimbaji
 
 - Tumia violezo vya uchimbaji  
 - Jaribu uthibitishaji wa block  
 - Chunguza zawadi za uchimbaji (TAZ pekee)  
-- Boresha utendaji wa uchimbaji  
+- Rekebisha utendaji wa uchimbaji  
 
-Huzuia muda wa kutofanya kazi au mapato yaliyopotea wakati wa kuhamia Mainnet.
+Hii huzuia kusimama kwa huduma au kupoteza mapato unapohamia Mainnet.
 
-### 4. Utafiti wa Kielimu / Itifaki
+### 4. Utafiti wa Kitaaluma / Itifaki
 
-Watafiti wanaweza kujaribu ubunifu kama **uthibitishaji usio na hali**, **uboreshaji wa thibitisho la maarifa sifuri [zero-knowledge proof]**, au majaribio mengine ya itifaki kwa kutumia Testnet.  
-Watumiaji wa hali ya juu wanaweza pia kuendesha **Testnet maalumu au mazingira ya regtest** kwa majaribio mahususi.
+Watafiti wanaweza kujaribu ubunifu kama **uthibitishaji usiohitaji hali**, **uboreshaji wa thibitisho la maarifa sifuri**, au majaribio mengine ya itifaki kwa kutumia Testnet.  
+Watumiaji wa kiwango cha juu wanaweza pia kuendesha **Testnet maalum au mazingira ya regtest** kwa majaribio maalum.
 
 
 ## Tofauti Kuu Kati ya Mainnet na Testnet
 
 | Kipengele               | Mainnet           | Testnet                  |
 |-----------------------|-----------------|--------------------------|
-| Thamani ya sarafu        | ZEC halisi         | TAZ (haina thamani ya kifedha)  |
+| Thamani ya sarafu        | ZEC halisi         | TAZ (hakuna thamani ya kifedha)  |
 | Hatari                  | Hatari ya kifedha   | Salama kwa majaribio         |
-| Maboresho ya itifaki     | Uzalishaji       | Uwashaji wa mapema         |
-| Zawadi za uchimbaji        | Utoaji halisi    | Zawadi ya majaribio pekee         |
-| Matumizi ya mtandao       | Miamala ya moja kwa moja| Majaribio na maendeleo  |
+| Maboresho ya itifaki     | Uzalishaji       | Kuanzishwa mapema         |
+| Zawadi za uchimbaji        | Utoaji halisi    | Zawadi za majaribio pekee         |
+| Matumizi ya mtandao       | Miamala ya moja kwa moja| Majaribio na uendelezaji  |
 
 ## Dhana Potofu za Kawaida
 
 - **Sarafu za Testnet zina thamani** -> Si kweli, TAZ hazina thamani.  
-- **Kupoteza sarafu za Testnet kuna athari** -> Si kweli, hakuna thamani halisi inayopotea.  
-- **Testnet na Mainnet zinafanana kabisa** -> Si kweli, Testnet huwekwa upya mara nyingi na hailindwi kiuchumi kama Mainnet.
+- **Kupoteza sarafu za Testnet kuna umuhimu** -> Si kweli, hakuna thamani halisi inayopotea.  
+- **Testnet na Mainnet zinafanana** -> Si kweli. Testnet inaweza kuwekwa upya na hailindwi kiuchumi kama Mainnet.
 
 ---
 
-## TAZ Ni Nini?
+## TAZ ni Nini?
 
 **TAZ** ni toleo la Testnet la sarafu za Zcash:  
 
-- Si fedha halisi; haziwezi kubadilishwa kwa ZEC au fedha za kawaida  
-- Hutumika kwa majaribio, maendeleo, na kujifunza  
-- Hufuata sheria zote za Zcash: zinaweza kutumwa, kuchimbwa, na kutumika katika anwani za faragha  
+- Si pesa halisi; haziwezi kubadilishwa kwa ZEC au sarafu ya kawaida  
+- Hutumiwa kwa majaribio, uendelezaji na kujifunza  
+- Hufuata sheria zote za Zcash: zinaweza kutumwa, kuchimbwa na kutumiwa kwenye anwani za faragha  
 
 **Mfano:**  
-Msanidi programu anaweza kutuma TAZ 100 kutoka anwani moja ya Testnet hadi nyingine ili kujaribu kipengele cha pochi bila kuhatarisha ZEC halisi.  
+Msanidi programu anaweza kutuma 100 TAZ kutoka anwani moja ya Testnet kwenda nyingine ili kujaribu kipengele cha pochi bila kuhatarisha ZEC halisi.  
 
-Fikiria TAZ kama **“fedha za kuchezea” kwa Testnet ya Zcash**.
+Fikiria TAZ kama **“pesa za kuchezea” za Testnet ya Zcash**.
 
 
-## Vyanzo vya Sarafu za Bure Ni Nini?
+## Vyanzo vya Sarafu za Bure ni Nini?
 
-**Chanzo cha sarafu za bure [faucet]** ni huduma inayotoa sarafu za TAZ bila malipo kwa ajili ya majaribio:
+**Chanzo cha sarafu za bure** ni huduma inayotoa sarafu za TAZ bila malipo kwa ajili ya majaribio:
 
-- Kwa kawaida ni tovuti au API  
-- Watumiaji hutoa anwani ya Testnet; chanzo cha sarafu za bure hutuma kiasi kidogo cha TAZ  
-- Huondoa hitaji la kuchimba TAZ kwa mkono  
+- Kwa kawaida huwa tovuti au API  
+- Watumiaji hutoa anwani ya Testnet; chanzo hutuma kiasi kidogo cha TAZ  
+- Huzuia hitaji la kuchimba TAZ mwenyewe  
 
 **Mfano:**  
-1. Tembelea chanzo cha sarafu za bure cha Testnet (kwa mfano, [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/))  
+1. Tembelea chanzo cha sarafu za bure cha Testnet (kwa mfano [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/))  
 2. Weka anwani yako ya Testnet  
 3. Omba TAZ  
-4. Pokea TAZ mara moja ili kuanza majaribio  
+4. Pokea TAZ mara tu muamala utakapothibitishwa, kisha anza majaribio  
 
-**Kwa Nini Ni Muhimu:**  
+Vyanzo vya sarafu za bure huja na kuondoka. Ukurasa wa [Faucets](/using-zcash/faucets) unaorodhesha vile vinavyojulikana na wiki.
+
+**Kwa nini ni muhimu:**  
 - Majaribio salama bila kuhatarisha ZEC  
-- Ufikiaji kwa waanzilishi na wasanidi programu  
-- Utengenezaji wa haraka wa pochi, masoko ya kubadilishana sarafu, na programu
+- Ufikivu kwa wanaoanza na wasanidi programu  
+- Utengenezaji wa mifano ya haraka ya pochi, masoko ya kubadilishana sarafu na programu
 
 
 
@@ -146,17 +156,17 @@ Fikiria TAZ kama **“fedha za kuchezea” kwa Testnet ya Zcash**.
 
 ### Zkool
 
-- Pochi ya akaunti nyingi kwa watumiaji wa hali ya juu wa Zcash  
-- Inasaidia maneno ya kurejesha pochi [seed phrases], funguo za kutazama [viewing keys], anwani za uwazi na za faragha  
-- Inaweza kuunganisha kwenye Mainnet, Testnet, au Regtest kupitia full node au seva za lightwallet
+- Pochi yenye akaunti nyingi kwa watumiaji wa Zcash wa kiwango cha juu  
+- Inasaidia maneno ya kurejesha pochi, funguo za kutazama, anwani za uwazi na za faragha  
+- Inaweza kuunganishwa kwenye Mainnet, Testnet au Regtest kupitia full node au seva za lightwallet
 
 ### Zingo!
 
 - Pochi ya simu inayolenga faragha na urahisi  
-- Inasaidia anwani za faragha na zilizounganishwa  
-- Imesasishwa kusaidia itifaki za Testnet (ikiwemo Testnet ya NU6)
+- Inasaidia anwani za faragha na anwani zilizounganishwa  
+- Inaorodhesha usaidizi wa Testnet kwenye ukurasa wa [Wallets](/using-zcash/wallets)
 
-## Kuwasha Testnet Katika Pochi
+## Kuwasha Testnet kwenye Pochi
 
 ### Pochi ya Zkool
 
@@ -164,7 +174,7 @@ Fikiria TAZ kama **“fedha za kuchezea” kwa Testnet ya Zcash**.
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/XCGwwqLZILg"
-    title="Zkool Testnet"
+    title="Testnet ya Zkool"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -172,8 +182,8 @@ Fikiria TAZ kama **“fedha za kuchezea” kwa Testnet ya Zcash**.
 </div>
 
 **Vidokezo:**  
-- Pochi inaweza kuanza upya wakati wa kubadilisha mitandao  
-- Akaunti za ZEC za Mainnet haziathiriki  
+- Pochi inaweza kuwashwa upya unapobadilisha mitandao  
+- Akaunti za Mainnet za ZEC haziathiriwi  
 - Tumia seva ya lightwallet ya Testnet ukiombwa
 
 ### Pochi ya Zingo!
@@ -182,7 +192,7 @@ Fikiria TAZ kama **“fedha za kuchezea” kwa Testnet ya Zcash**.
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/To7WAkiBldA"
-    title="Zingo Testnet"
+    title="Testnet ya Zingo"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -190,19 +200,26 @@ Fikiria TAZ kama **“fedha za kuchezea” kwa Testnet ya Zcash**.
 </div>
 
 
-Baada ya kuwashwa, pochi zinaweza kutuma na kupokea TAZ, kujaribu miamala ya faragha, na kufanya majaribio kwa usalama.
+Baada ya kuwashwa, pochi zinaweza kutuma na kupokea TAZ, kujaribu miamala ya faragha na kufanya majaribio kwa usalama.
 
 
 ## Baada ya Kuwasha Testnet
 
-- Miamala hufanya kazi kama Mainnet lakini kwa **TAZ zisizo na thamani**  
-- Miamala ya faragha, anwani nyingi, na vipengele vya faragha vinaweza kujaribiwa  
+- Miamala hufanya kazi kama ilivyo kwenye Mainnet, lakini kwa kutumia **TAZ zisizo na thamani**  
+- Miamala ya faragha, anwani nyingi na vipengele vya faragha vinaweza kujaribiwa  
 - Wasanidi programu wanaweza kutatua hitilafu na kujaribu vipengele bila kuhatarisha ZEC halisi
 
 
 ## Muhtasari wa Haraka
 
-- **Testnet ya Zcash** ni mazingira salama ya majaribio ya kujenga, kujaribu, na kufanya uchunguzi  
-- Matumizi: majaribio ya wasanidi programu, majaribio ya node, uunganishaji wa soko la kubadilishana sarafu, utafiti, na elimu  
+- **Testnet ya Zcash** ni mazingira salama ya majaribio kwa ajili ya kujenga, kujaribu na kufanya majaribio  
+- Matumizi: majaribio ya wasanidi, majaribio ya node, ujumuishaji wa masoko ya kubadilishana sarafu, utafiti na elimu  
 - **Sarafu za TAZ** hutumika badala ya ZEC na hazina thamani halisi  
-- Testnet ni muhimu kabla ya kutekeleza vipengele moja kwa moja kwenye Mainnet
+- Testnet ni muhimu kabla ya kusambaza vipengele kwenye Mainnet
+
+## Kurasa zinazohusiana
+
+- [Faucets](/using-zcash/faucets): mahali pa kupata TAZ
+- [Wallets](/using-zcash/wallets): pochi zenye usaidizi wa Testnet
+- [Zebra Full Node](/zcash-tech/zebra-full-node): node ya kuendesha kwa ajili ya Testnet
+- [Zcash Maboresho ya Mtandao](/start-here/network-upgrades): mambo yanayojaribiwa kabla ya Mainnet

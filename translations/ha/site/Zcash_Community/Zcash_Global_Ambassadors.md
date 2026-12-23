@@ -2,40 +2,40 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
 </a>
 
-# Zcash Jakadun Duniya
+# Zcash Jakadun Duniya [Global Ambassadors]
 
-Shirin Jakadun Duniya yana gano ’yan al’umma da ke bayar da gudummawa mai inganci ga yanayin halittar Zcash, sannan yana ƙarfafa su su zama shugabanni. Jakadu suna haɓaka al’ummar Zcash, suna ƙara yawan masu amfani da ita, kuma suna wayar da kan jama’a game da fasahar Zcash mai kare sirrin kuɗi.
+Shirin Jakadun Duniya yana gano ’yan al’umma da ke ba da gudummawa mai inganci ga yanayin Zcash, kuma yana ƙarfafa su su zama shugabanni. Jakadu suna bunƙasa al’ummar Zcash, suna ƙara yawan masu amfani, kuma suna wayar da kan jama’a game da fasahar Zcash da ke kare sirrin kudi.
 
-## Mene ne aikin Jakada?
+## Mene ne jakada yake yi?
 
-- Shirya tarukan haɗuwa na zahiri ko na yanar gizo
-- Kasancewa a kafafen sada zumunta da ƙirƙirar abun ciki na asali game da Zcash
-- Fassara kayan ilimantarwa na Zcash zuwa harsunan gida
-- Taimaka wa sabbin masu amfani da masu haɓaka manhaja su fara amfani da yanayin halittar Zcash
+- Shirya tarukan saduwa na zahiri ko na intanet
+- Kasancewa a kafofin sada zumunta a kai a kai da ƙirƙirar nasu abun ciki game da Zcash
+- Fassara kayan ilmantarwa na Zcash zuwa harsunan gida
+- Taimaka wa sababbin masu amfani da masu habbaka manhaja [developer] su fara amfani da yanayin Zcash
 - Wakiltar Zcash a tarukan kuɗaɗen intanet da abubuwan al’umma
 
-Jakadu suna da ’yancin tsara ayyukan da suke so, ta yadda za su iya daidaita wayar da kai da yanayin yankinsu.
+Jakadu suna da ’yancin ƙirƙira wajen tsara ayyukansu, wanda ke ba su damar tsara wayar da kai bisa yanayin yankinsu.
 
 ## Al’ummomin Jakadu Masu Aiki (2026)
 
 | Yanki | Al’umma | Babban Aiki |
 |--------|-----------|-------------|
-| Latin Amurka | [Zcash a cikin Sifaniyanci](https://x.com/zcashesp1) | Abun ciki na Sifaniyanci, ZK AV Club, kwasfan fayiloli na Zcast |
-| Brazil | [Zcash Brazil](https://x.com/zcashbrazil) | Bita, tarukan haɗuwa, Shielded Magazine |
-| Turkiyya | [Zcash Turkiyya](https://x.com/ZcashTR) | Abun ilimantarwa, halartar Istanbul Blockchain Week |
-| Larabawa | [Zcash Larabawa](https://x.com/ZcashArabia) | Abun ilimantarwa na Larabci, zaman tambayoyi da amsoshi kai tsaye |
-| Ukraine| [Zcask Ukraine](https://x.com/Zcash_ua) | Ukraine |
-| Najeriya | [Zcash Najeriya](https://x.com/ZcashNigeria) | Ilimantar da masu haɓaka manhaja, taimaka wa al’umma wajen fara amfani |
-| Gabashin Afirka | [Zcash Gabashin Afirka](https://x.com/ZcashEastAfrica) | Gabashin Afirka, haɓaka al’umma a Uganda |
-| Afirka ta Kudu | [Zcash Afirka ta Kudu](https://twitter.com/Zcash_SA) | Afirka ta Kudu |
+| Latin Amurka | [Zcash en Español](https://x.com/zcashesp1) | Abun ciki na Sifaniyanci, ZK AV Club, faifan sauti na Zcast |
+| Brazil | [Zcash Brazil](https://x.com/zcashbrazil) | Horaswa, tarukan saduwa, mujallar Shielded |
+| Turkiyya | [Zcash Turkey](https://x.com/ZcashTR) | Abun ilmantarwa, halartar Istanbul Blockchain Week |
+| Larabawa | [Zcash Arabia](https://x.com/ZcashArabia) | Abun ilmantarwa na Larabci, zaman tambayoyi da amsoshi |
+| Yukren| [Zcask Ukraine](https://x.com/Zcash_ua) | Yukren |
+| Najeriya | [Zcash Nigeria](https://x.com/ZcashNigeria) | Ilmantar da masu habbaka manhaja, taimaka wa al’umma su fara amfani |
+| Gabashin Afirka | [Zcash East Africa](https://x.com/ZcashEastAfrica) | Gabashin Afirka, bunƙasa al’umma a Uganda |
+| Afirka ta Kudu | [Zcash South Africa](https://twitter.com/Zcash_SA) | Afirka ta Kudu |
 | Ghana | [Zcash Ghana](https://x.com/ZcashGH) | Ghana |
-| Mexico | [Zcash Mexico](https://x.com/ZcashMx) | Wayar da kan jami’o’i da taimaka wa masu haɓaka manhaja su fara amfani |
+| Mexico | [Zcash Mexico](https://x.com/ZcashMx) | Wayar da kan jami’o’i da taimaka wa masu habbaka manhaja su fara amfani |
 | Rasha | [ruZcash](https://x.com/ruZCASH) | Abun ciki da al’umma cikin harshen Rashanci |
-| Indiya | [Zcash Indiya](https://x.com/ZcashIND) | Ilimantar da masu haɓaka manhaja da haɓaka al’umma |
-| Koriya | [Zcash Koriya](https://x.com/zcashkorea) | Abun ilimantarwa na Koriya |
+| Indiya | [Zcash India](https://x.com/ZcashIND) | Ilmantar da masu habbaka manhaja da bunƙasa al’umma |
+| Koriya | [Zcash Korea](https://x.com/zcashkorea) | Abun ilmantarwa na Koriya |
 
 ## Nemi Zama Jakada
 
-Haka kuma, za ku iya shiga ta hanyar:
+Ku ma za ku iya shiga ta hanyar:
 - Ba da gudummawa ga [ZEC Bounties](https://bounties.zechub.wiki/)
 - Shiga cikin [Zcash na Duniya Discord](https://discord.gg/zcash)

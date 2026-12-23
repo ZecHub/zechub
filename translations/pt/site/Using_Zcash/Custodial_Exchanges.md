@@ -93,9 +93,9 @@ ___
 
 - Site: [Gemini](https://gemini.com)
 - Pares: TODOS/ZEC
-- Suporta: Transparente | Saques blindados e unificados, Orchard desde novembro de 2025
+- Suporta: Transparente | Depósitos blindados para um endereço unificado emitido por Gemini (desde novembro de 2026) | Saques blindados e unificados
 - Tempo de depósito: 10 minutos
-- Ironwood: Saques blindados suportados, pool não informada
+- Ironwood: Compatível com depósitos e saques blindados
 
 ### [HTX](https://www.htx.com)
 

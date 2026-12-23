@@ -15,7 +15,7 @@
 |:--|:--|:--|
 | Πλήρης κόμβος | Zebra ή Zakura | [Το βιβλίο του Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Πορτοφόλι πλήρους κόμβου | Zallet, σε beta | [Το βιβλίο του Zallet](https://zcash.github.io/zallet/) |
-| Διακομιστής light wallet | Zaino ή lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Διακομιστές light wallet | Πολλαπλές επιλογές | [Σελίδα Lightwallet](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Βιβλιοθήκες πορτοφολιού | Τα crates του librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
 | Κινητό | SDK για Android και iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Προδιαγραφή | Προδιαγραφή πρωτοκόλλου και ZIP | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@
 
 ## Testnet
 
-Το Testnet είναι μια ξεχωριστή αλυσίδα με νομίσματα χωρίς αξία, που ονομάζονται TAZ. Τόσο το Zebra όσο και το Zakura μπορούν να εκτελεστούν σε αυτό, ενώ ο [οδηγός testnet](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) καλύπτει τη διαμόρφωση του κόμβου.
+Το Testnet είναι μια ξεχωριστή αλυσίδα με νομίσματα χωρίς αξία, που ονομάζονται TAZ. Τόσο το Zebra όσο και το Zakura μπορούν να εκτελεστούν σε αυτό, ενώ ο [οδηγός testnet](https://zechub.wiki/using-zcash/testnet) καλύπτει τη διαμόρφωση του κόμβου.
 
-Το [testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) είναι ένας λειτουργικός block explorer testnet, με αντίστοιχο mainnet στο [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+Το [testnet.zecblock.com](https://testnet.zecblock.com/) είναι ένας λειτουργικός block explorer για το testnet από το ZecBlock (πρώην CipherScan), με αντίστοιχο για το mainnet στη διεύθυνση [zecblock.com](https://zecblock.com/). Το [REST API](https://api.testnet.zecblock.com/v1/blocks) και το lightwalletd endpoint (`lightwalletd.testnet.cipherscan.app:443`) του testnet παρατίθενται στο [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Η απόκτηση TAZ είναι το δύσκολο μέρος, επειδή τα faucets που συνδέονται από παλαιότερη τεκμηρίωση έχουν σταματήσει να ανταποκρίνονται. Το [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) είναι ένα faucet που διαχειρίζεται η κοινότητα, το οποίο εκτελεί «τον δικό του κόμβο, πορτοφόλι και εξορύκτη», πληρώνει «θωρακισμένες σταγόνες z2z» και περιορίζει τα αιτήματα με «proof of work του προγράμματος περιήγησης αντί για πάροχο captcha». Είναι ανοικτού κώδικα υπό MIT. Αν δεν είναι διαθέσιμο, ρώτησε στο Zcash R&D Discord, όπως προτείνει και η ίδια η τεκμηρίωση του Zcash.
-
-## Γενική τεκμηρίωση
-
-Η [Τεκμηρίωση του Zcash](https://zcash.readthedocs.io/en/latest/) παραμένει η ευρύτερη ενιαία πηγή, καλύπτοντας έννοιες πρωτοκόλλου, ενσωμάτωση και εξόρυξη. Διάβασέ την με κάποια προσοχή. Είναι εκδομένη για το zcashd, οπότε μέρη της περιγράφουν έναν κόμβο που δεν εκτελείται πλέον, ενώ οι ενότητες πρωτοκόλλου και light client παραμένουν χρήσιμες. Το [Μοντέλο απειλών εφαρμογής πορτοφολιού του Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) που βρίσκεται εκεί αξίζει να το διαβάσεις προτού σχεδιάσεις οτιδήποτε που αγγίζει την ιδιωτικότητα των χρηστών.
-
-Αν είσαι νέος στα blockchain γενικά, το [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) είναι η συνηθισμένη πρόταση για τις κοινές βασικές αρχές και διατίθεται δωρεάν για πλήρη ανάγνωση. Δεν καλύπτει θωρακισμένες συναλλαγές.
+Δες τη σελίδα μας για τα Faucet, για να αποκτήσεις TAZ: [εδώ](https://zechub.wiki/using-zcash/faucets)
 
 ## Άλλα εργαλεία που έχουν αναφέρει προγραμματιστές
 
 Το [Arti](https://docs.rs/arti/latest/arti/) είναι η υλοποίηση Rust του Tor, που χρησιμοποιείται από το zcash_client_backend για τη δρομολόγηση της κίνησης του πορτοφολιού. Το [Tailscale](https://github.com/tailscale/tailscale) αναφέρεται για τη σύνδεση με έναν κόμβο που εκτελείς εσύ. Το [warp2](https://github.com/hhanh00/warp2) είναι μια υλοποίηση γρήγορου συγχρονισμού από τον Hanh, αν και δεν έχει ενημερωθεί από το 2023.
 
 Αν αναπτύσσεις με έναν agent προγραμματισμού AI, [Zcash Agent Skills](/guides/zcash-agent-skills) καλύπτει τις zcash-skills του Zcash Labs: σημειώσεις για την τρέχουσα στοίβα (Zakura, Ironwood, light clients, zcash.js), τις οποίες ο agent διαβάζει πριν γράψει κώδικα. Έλεγξε τις επαληθευμένες ημερομηνίες τους σε αντιπαραβολή με τις σελίδες αναβαθμίσεων δικτύου.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) έχει ZIP 320 διανύσματα δοκιμών διευθύνσεων TEX, συμπεριλαμβανομένων των μη έγκυρων εισόδων που οι αναλυτές χειρίζονται λανθασμένα, με έναν κωδικοποιητή αναφοράς (MIT).
 
 ## Κοινότητα και εκδηλώσεις
 
@@ -106,4 +102,4 @@
 
 Αν έχεις έναν πόρο να προσθέσεις ή εντοπίσεις κάτι εδώ που έχει παλιώσει, άνοιξε ένα issue ή ένα pull request. Οι ομάδες δεν έχουν πάντα τη δυνατότητα να διατηρούν τα πάντα ενημερωμένα και η επισήμανση όσων συνάντησες βοηθά να κατευθυνθούν οι οδηγοί.
 
-**Τελευταία ενημέρωση:** Αύγουστος 2026
+**Τελευταία ενημέρωση:** Δεκέμβριος 2026

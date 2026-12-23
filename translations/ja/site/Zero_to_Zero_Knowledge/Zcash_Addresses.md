@@ -1,121 +1,69 @@
-# Zero to Zero Knowledge：公開型トランザクションとシールドされたトランザクション、および統合アドレス
+# Zero to Zero Knowledge: 公開型とシールドされたトランザクション、および統一アドレス
 
-**シリーズ：** Zero to Zero Knowledge
+**シリーズ：** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Zcashについて初めて学ぶ場合、利用可能なトランザクションには、**公開型**と**シールドされた**の2種類があることが分かります。  
-
-本日はこれらについて学び、#Zcashエコシステムの新機能の1つである**統合アドレス（Unified Addresses）**を取り上げます。
-
----
+Zcashには、公開型とシールドされた2種類のトランザクションと、それらのアドレスを組み合わせる統一アドレス（Unified Address）があります。このページでは、その違い、統一アドレスの仕組み、ウォレットで確認すべき点を説明します。
 
 ## 公開型トランザクションとシールドされたトランザクション
 
-- **公開型トランザクション**は、Base58でエンコードされた**t-アドレス**を使用します。Bitcoinと同様に、すべてが公開されています。  
-- **シールドされたトランザクション**は、**Sapling**または**Orchard**プール向けにエンコードされたアドレスを使用します。これらはゼロ知識プルーフ（zero-knowledge proofs）を用いて、送信者、受信者、金額を隠します。
+| | 公開型 | シールドされた |
+|---|---|---|
+| アドレス | tアドレス（Base58Check） | シールドされたプール（Sapling、Orchard、および後続のプール）のアドレス |
+| 公開される情報 | Bitcoinと同様に、送信者、受信者、金額 | トランザクションが有効であることを示す証明以外は何もありません |
+| プライバシーの仕組み | ありません | ゼロ知識証明 |
 
-**シールドされたトランザクション**とは、Sapling/Orchardプール向けにエンコードされたアドレスを含むトランザクションを指します。
+「シールドされたトランザクション」とは、アドレスがシールドされたプールに属するトランザクションを指します。プール間で価値を移動すると、外部の観察者に金額が知られる場合があります。そのため、プールの残高が追跡されます（[ターンスタイル](/zcash-tech/the-turnstile)を参照）。
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+## アドレスの種類
 
-**統合アドレス（UAs）**は、シールドされたトランザクションまたは公開型トランザクションを単一のアドレスに**統合**するよう設計されています。
+| 種類 | エンコーディング | 説明 |
+|---|---|---|
+| 公開型 | Base58Check | Bitcoinと同様に公開されます |
+| Sapling | Bech32 | シールドされています |
+| 統一アドレス（UA） | Bech32m | 複数の受信先を1つのアドレスにまとめます |
 
----
+種類が進むにつれてアドレスは長くなるため、QRコードも大きくなります。
 
-## Zcashのアドレス種類
+## 統一アドレスの仕組み
 
-使用されているアドレスには3種類あります。
+UAは、所有者がサポートする各プールの受信先を1つずつ含む単一のアドレスです。送信者のウォレットが利用可能な最適な受信先を選ぶため、送信者がプールを選ぶ必要はありません。
 
-1. **(T) 公開型** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) 統合アドレス** – Bech32m  
+内部の仕組み（ZIP 316）：
 
-文字数（したがってQRコードのサイズ）は、種類ごとに増加します。
+- 各受信先は、**タイプコード**、**長さ**、**アドレスデータ**としてエンコードされます。
+- タイプコードは、`0x00` 公開型（P2PKH）、`0x01` 公開型（P2SH）、`0x02` Sapling、`0x03` Orchardです。
+- 受信先を連結した後、Bech32mでエンコードします。
+- UAにはシールドされた受信先が少なくとも1つ含まれている必要があるため、常にプライバシーを利用できます。SproutアドレスはUAに含められません。
 
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+完全な仕様：[ZIP 316：統一アドレス](https://zips.z.cash/zip-0316)。[統一アドレス](/zcash-tech/unified-addresses)も参照してください。
 
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## 統一アドレスが重要な理由
 
----
+- **取引所や加盟店にとって簡単です。** 1つのアドレスで、プールごとに別の手順を用意せず、安全にシールドされた入金を受け付けられます。
+- **将来にも対応できます。** 新しいプールは新たな受信先として追加できるため、既存のウォレットを壊したり、すでに使われているアドレスを無効にしたりせずに済みます。
+- **デフォルトでシールドされます。** すべてのUAにはシールドされた受信先が含まれるため、UAを使うことで価値をシールドされたプールへ移動できます。
 
-## 統合アドレスの仕組み
+## Orchardとアクション
 
-アドレスとキーは、バイト列（**Raw Encoding**）としてエンコードされます。  
-**Receiver Encoding**には、特定のプロトコルを使用して資産を転送するために必要なすべての情報が含まれます。
+Orchardプールでは、**アクション**が導入されました。アクションは、Saplingで別々のSpendとOutputとして扱われていたものを、1つの価値コミットメントにまとめます。これにより、次の2つの利点があります。
 
-統合アドレスのRaw Encodingは、受信者のエンコード（typecode、length、addr）を組み合わせたものです。
+- トランザクション内のすべてのアクションが**単一のアンカー**を共有するため、メタデータの漏えいが減ります。
+- 統合された構造によって、Halo 2の証明システムを最適化できます。
 
-- UA：`0x03`  
-- Sapling：`0x02`  
-- 公開型：`0x01`  
+Daira-Emma Hopwoodが、[Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY)のセキュリティを解説する記事（Zcon3）でアンカーの位置について説明しています。
 
-**重要**：すべてのUAには、**少なくとも1つのシールドされた支払いアドレス**が必要です。（Sproutアドレスは、Canopyアップグレード以降サポートされなくなりました。）
+NU6.3のアップグレード以降、Orchardプールへの新規流入は停止しており、ウォレットは資金をIronwoodプールへ移動できます。各プールの状況については、[シールドされたプール](/using-zcash/shielded-pools)を参照してください。
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## 価値の残高とプライバシー
 
-完全な仕様：**[ZIP-316：統合アドレス](https://zips.z.cash/zip-0316)**
+プール間のトランザクションなど、一部の場合には、外部の観察者に金額が見えることがあります。各プールには準同型コミットメントから構成される価値残高があり、プール内の総価値を証明して偽造を防ぎます。[ZIP 209：範囲外のチェーン価値プール残高の禁止](https://zips.z.cash/zip-0209)を参照してください。
 
----
+## ウォレットの選び方
 
-## 統合アドレスの利点
+送信前にトランザクションで何が公開されるかを表示する、メンテナンスが継続されているウォレットを選んでください。[ウォレット](/wallets)ページのウォレット比較では、メンテナンス状況と最新のプールへの対応状況を確認できます。メンテナンスが終了したウォレットはネットワークアップグレードに追随できないため、新しい資金には使用しないでください。
 
-- **取引所にとって容易** - より安全にシールドされた入金・出金をサポートできるようになります。  
-- **将来性** - ウォレットを壊すことなく、新しいシールドされたプールを追加できます。  
-- **デフォルトでシールド** - すべてのUAには少なくとも1つのシールドされたアドレスが含まれているため、プライバシーを常に利用できます。
+## さらに読む
 
-これは、より多くのZECがシールドされたプールへ移行する助けとなっている根本的な変化です。
-
----
-
-## Orchardトランザクションとアクション
-
-Orchardは、**アクション（Actions）**と呼ばれる新しい概念を導入しました。
-
-- トランザクション内のすべてのアクションに**単一のアンカー**を使用することで、メタデータの漏えいを減らします。  
-- （V4）のSpend + Outputのフィールドを、単一のvalue commitmentに統合します。  
-- これにより、Halo2プルーフシステムのパフォーマンス最適化が可能になります。
-
-Dairaがアンカー位置について説明します（zcon3）：
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-## Value Balanceとプライバシー
-
-一部の場合（例：プール間トランザクション）では、金額が外部の観察者に見えることがあります。しかし、`valueBalanceSapling`と`valueBalanceOrchard`は**準同型コミットメント**を使用して、シールドされたプール内のZECの合計を証明し、偽造を防止します。
-
-詳細：[ZIP 209：範囲外のチェーンValue Pool残高を禁止する](https://zips.z.cash/zip-0209)
-
----
-
-## トランザクション（Transaction）で何が明らかになるかをプレビューする
-
-このスレッドが書かれた時点では、当時のECCチーム（現在はZODLであり、Zcash Open Development Lab、そのZashiウォレットは現在Zodlです）は、ユーザーが提案されたトランザクション（transaction）をプレビューし、そのプライバシー（privacy）特性に基づいて承認または拒否できるようにする新しい`zcashd` RPCメソッドを計画していました。実際には、`zcashd`には[`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html)の`privacyPolicy`引数が追加され、ポリシー（policy）が許可する以上の情報を公開する送信を拒否します（デフォルトは`FullPrivacy`です）。`zcashd`自体は、2026年7月18日に[サポート終了](https://zcash.github.io/zcash/user/end-of-life.html)を迎え、現在は動作しません。
-
-後継ウォレット（replacement wallet）である[Zallet](https://github.com/zcash/zallet)（ベータ版）は、同じポリシー値を維持しています。[RPCリファレンス](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md)では、トランザクション（transaction）を構築し、必要となる最小限のプライバシーポリシー（privacy policy）を報告する`pczt_create`と、呼び出し元がそのポリシーを確認した後にのみ署名する`pczt_sign`についても説明しています。これらにより、そのスレッドで説明された「プレビューしてから承認する」フローが実現します。
-
----
-
-## 推奨
-
-このスレッドはもともと、送信を押す前にトランザクション計画を表示する**YWallet**を紹介していました。YWalletは現在メンテナンスされておらず、Ironwood向けに更新されることもないため、チェーンを追跡できなくなっています。代わりに[ウォレット](https://zechub.wiki/wallets)ページからメンテナンスされているウォレットを選び、送信前にトランザクションで何が明らかになるかを示してくれるものを優先してください。
-
-トランザクションのプライバシーに関する優れた記事：https://medium.com/@hanh.huynh/
-
----
-
-**ZecHub（@ZecHub）による元のスレッド**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*このページは、ZecHub wiki向けに元のZero to Zero Knowledgeスレッドから編集されました。*
+- [統一アドレス](/zcash-tech/unified-addresses)
+- [シールドされたプール](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)：シリーズ全編

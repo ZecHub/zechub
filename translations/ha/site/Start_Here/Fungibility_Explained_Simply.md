@@ -81,7 +81,7 @@ ZEC da aka saya a dandali na cinikin kuɗi yakan iso a adireshi bayyane ga jama'
 
 ## Abubuwan karantawa
 
-- [Miller v Race (1758) 1 Burr 452, taƙaitaccen bayani kan shari'a](https://swarb.co.uk/miller-v-race-1758/)
+- [Miller v Race (1758) 1 Burr 452, hukuncin kotu](https://vlex.co.uk/vid/miller-v-race-803121617)
 - [CoinDesk: Wani na yi wa fitattun mutane tsokana ta hanyar aika ETH daga Tornado Cash (Agusta 2022)](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
 - [The Block: Aave ya ce tantance adireshin wallet a kan blockchain zai buƙaci yarjejeniyar DAO (Agusta 2022)](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [Ma'aikatar Baitulmalin Amurka: Cire takunkumin Tornado Cash (Maris 2025)](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
@@ -90,7 +90,7 @@ ZEC da aka saya a dandali na cinikin kuɗi yakan iso a adireshi bayyane ga jama'
 
 ## Shafuka masu alaƙa
 
-- [Wa zai iya ganin biyan kuɗinka na Zcash?](/start-here/who-can-see-your-zcash-payment)
+- [Wa zai iya ganin biyan kuɗinka na Zcash? (Zcash payment)](/start-here/who-can-see-your-zcash-payment)
 - [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools)
 - [Viewing keys](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)

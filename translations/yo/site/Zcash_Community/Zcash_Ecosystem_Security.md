@@ -8,13 +8,13 @@
 
 Iṣẹ́ olórí Ààbò Ecsystem Zcash ni a dá sílẹ̀ nípasẹ̀ owó ìrànlọ́wọ́ ZCG láti pèsè ìmọ̀ ẹ̀rọ ààbò tó ṣe pàtàkì fún ètò ìṣẹ̀dá Zcash tó gbòòrò — pàápàá jùlọ àwọn tó ní ẹ̀bùn ZCG — lẹ́yìn ECC àti ZF.
 
-- **2022–2023:** [ìbísí ilẹ̀](https://forum.zcashcommunity.com/t/zcash-ecosystem-security-lead/42090) ṣiṣẹ́ gẹ́gẹ́ bí Aṣáájú Ààbò Ecosystem àkọ́kọ́. Kọ́ ẹ̀kọ́ síi ní [zecsec.com](https://zecsec.com).
-- **2024–2025:** A ti yan ZCG [Least Authority](https://leastauthority.com) lati tẹsiwaju ipa naa nipasẹ tuntun kan [RFP](https://forum.zcashcommunity.com/t/rfp-zcash-ecosystem-security-lead-2023/45723)A le rii awọn imudojuiwọn [Nibi](https://forum.zcashcommunity.com/t/grant-update-zcash-ecosystem-security-lead/47541).
-- **2026:** Àwọn Ilé Ìwádìí Ààbò [Taylor Hornby ti ṣe adehun igbeyawo](https://forum.zcashcommunity.com/t/shielded-labs-engages-taylor-hornby-as-security-consultant/55421) gẹ́gẹ́ bí olùdámọ̀ràn ààbò láti mú kí agbára ààbò Zcash lágbára sí i.
+- **2022–2023:** [earthrise](https://forum.zcashcommunity.com/t/zcash-ecosystem-security-lead/42090) ṣiṣẹ́ gẹ́gẹ́ bí Aṣáájú Ààbò Ecosystem àkọ́kọ́. Kọ́ síi ní [zecsec.com](https://zecsec.com).
+- **2024–2025:** ZCG yan [Least Authority](https://leastauthority.com) láti tẹ̀síwájú nínú ipa náà nípasẹ̀ [RFP](https://forum.zcashcommunity.com/t/rfp-zcash-ecosystem-security-lead-2023/45723) tuntun kan. A lè rí àwọn àtúnṣe ní [here](https://forum.zcashcommunity.com/t/grant-update-zcash-ecosystem-security-lead/47541).
+- **2026:** Shielded Labs gba [engaged Taylor Hornby](https://forum.zcashcommunity.com/t/shielded-labs-engages-taylor-hornby-as-security-consultant/55421) gẹ́gẹ́ bí olùgbani-nímọ̀ràn ààbò láti mú àwọn agbára ààbò Zcash lágbára sí i.
 
 ## Ìgbékalẹ̀ Ìṣípayá Ààbò àti Ìpalára ZCG
 
-Àwọn [Ìgbékalẹ̀ Ìṣípayá Ààbò àti Ìpalára ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) pese ilana kan fun ifihan ti a ṣe eto fun awọn ailera aabo jakejado eto-aye Zcash.
+Àwọn [Ìgbékalẹ̀ Ìṣípayá Ààbò àti Ìpalára ZCG](https://forum.zcashcommunity.com/t/zcg-security-vulnerability-disclosure-initiative/55545) ti parí ní May 26, 2026, pẹ̀lú ètò ẹ̀bùn fún ríròyìn nípa àwọn àìlera ààbò. Àwọn ìròyìn tí a fi ránṣẹ́ kí ó tó parí ṣì wà lábẹ́ àwọn ìlànà àtilẹ̀wá. Ọ̀nà ìṣípayá tó bójú mu ṣì ṣí sílẹ̀ fún àwọn ìròyìn àìlera ààbò tí a fi tọkàntọkàn ránṣẹ́ nípasẹ̀ àwọn ọ̀nà ìkọ̀kọ̀ tó yẹ. Wo [ìkéde píparí ZCG](https://forum.zcashcommunity.com/t/closing-the-zcg-vulnerability-bounty-program/55855) fún àlàyé sí i.
 
 ## Àwọn Àtúnṣe Ààbò Tó Ṣẹ̀lẹ̀ (2026)
 

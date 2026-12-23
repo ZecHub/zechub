@@ -3,29 +3,39 @@
 </a>
 
 
-# Web Tarayıcıları
 
-1. **Brave:** Günümüzde piyasadaki en tanınmış ve en güvenli tarayıcılardan biridir. Gizliliği ihlal eden reklamları ve izleyicileri engeller. Üçüncü tarafların veri depolamasını engeller.
+# Web tarayıcıları
 
-2. **Mullvad:** Mullvad VPN ile Tor Project iş birliğiyle geliştirilmiş, gizlilik odaklı bir web tarayıcısıdır. İzlemeyi ve parmak izi oluşturmayı en aza indirmek için tasarlanmıştır.
+Tarayıcınız çevrimiçi yaptığınız her şeyi görür ve sitelerin sizi izlemesi için de en kolay yerdir. Bu sayfada gizlilik odaklı üç tarayıcı karşılaştırılıyor, tarayıcı seçerken nelere dikkat etmeniz gerektiği listeleniyor ve Zcash konumu açıklanıyor.
 
-3. **Tor:** Bu tarayıcı, Flash, RealPlayer ve QuickTime gibi eklentileri engeller; bu eklentiler IP adresinizi açığa çıkaracak şekilde manipüle edilebilir. Tor Browser'a ek eklentiler yüklemenizi önermiyoruz.
+## Üç seçeneğin karşılaştırması
 
+| Tarayıcı | En uygun kullanım | Özellikleri |
+| --- | --- | --- |
+| [Brave](https://brave.com/) | Günlük kullanım | Gizliliği ihlal eden reklamları ve izleyicileri, ayrıca üçüncü taraf veri depolamayı engeller. Zcash desteği olan yerleşik bir kripto cüzdanı içerir. |
+| [Mullvad Tarayıcı](https://mullvad.net/en/browser) | İzlemeyi ve parmak izi oluşturmayı azaltma | Mullvad VPN ile Tor Project tarafından geliştirilmiştir. Tor Browser'ın parmak izi önleme tasarımını kullanır, ancak Tor ağını kullanmaz; bu nedenle bir VPN ile birlikte kullanılması amaçlanmıştır. |
+| [Tor Tarayıcı](https://www.torproject.org/download/) | Anonimlik | Trafiğinizi Tor ağı üzerinden yönlendirir; böylece ziyaret ettiğiniz sitelerden IP adresinizi gizler. |
 
-## Web Tarayıcısı Seçerken Güvenlikle İlgili Nelere Dikkat Edilmeli?
+Tor Browser'da ek eklentiler yüklemeyin. Bunlar tarayıcınızın bir siteye nasıl göründüğünü değiştirebilir ve bu da sizi daha kolay ayırt edilebilir hâle getirir; bazıları gerçek IP adresinizi sızdırabilir. Tor hakkında daha fazla bilgi için [Tor ve I2P](/privacy-tools/tor-and-i2p) sayfalarına bakın. Telefonda tarayıcı işletim sistemiyle birlikte gelir; [GrapheneOS](/privacy-tools/grapheneos) sayfasına bakın.
 
-Bir web tarayıcısı seçerken aklınızda bulundurmanız gereken birkaç nokta vardır: Güvenlik açıkları ve istismarları genellikle düzenli olarak keşfedilir. Bazı tarayıcılar bir şekilde izlenebilir; ancak kullanıcıların anonim olarak gezinmesine olanak tanıyan tarayıcılar da vardır; örneğin [Tor tarayıcısı](https://download.torproject.org/).
+## Bir tarayıcıda nelere dikkat etmeli?
 
-**Parmak izi oluşturma**: Makinenizde yüklü yazılımlar, donanım yapılandırması ve benzeri bilgileri gizli tutmak istiyorsanız, parmak izi oluşturmaya karşı koruma özelliğini destekleyen bir web tarayıcısı arayın.
+- **Parmak izi oluşturmaya karşı koruma.** Siteler sizi yazılımınızdan, donanımınızdan ve ayarlarınızdan tanıyabilir. Kullanıcıların birbirine benzer görünmesini sağlayan veya sitelerin okuyabildiği bilgileri sınırlayan bir tarayıcı tercih edin.
+- **Her yerde HTTPS.** HTTPS bağlantıyı şifreler; böylece ağdaki kişiler içeriği okuyamaz veya hangi sayfaları ya da çerezleri kullandığınızı göremez. HTTPS'yi zorunlu kılabilen ve bir site bunu desteklemediğinde sizi uyarabilen bir tarayıcı seçin.
+- **İzleyicileri ve çerezleri engelleme.** Birçok sayfada, siteler arasında sizi takip etmek için çerezleri okuyup yazan gizli üçüncü taraf izleyiciler bulunur. Bunları engelleyen bir tarayıcı seçin.
+- **Siteler arası izleme koruması.** Bir bağlantıya tıkladığınızda tarayıcı özellikleri, ikinci siteye nereden geldiğinizi bildirebilir. Sitelerin bu yolla izleme verilerini paylaşmasını engelleyen bir tarayıcı seçin.
+- **Eklentileri dikkatli kullanın.** Eklentiler güvenlik açıklarına yol açabilir. Bunları yalnızca güvenilir bir kaynaktan yükleyin ve sayısını az tutun.
+- **Güncellemeler.** Tarayıcı güvenlik açıkları düzenli olarak tespit edilir; bu nedenle tarayıcınızı güncel tutun.
 
-**HTTPS Testi**: Web tarayıcısı seçerken dikkat etmeniz gereken bir diğer güvenlik konusu, web sitesi bağlantısını şifrelemeye ve çerezleri, URL'leri ve diğer hassas meta veri türlerini gizlemeye yardımcı olan HTTPS Test protokolüdür. HTTPS ile bağlantı şifrelenir ve ağdaki üçüncü taraflar sunucu ile tarayıcınız arasında aktarılan içeriği okuyamaz.
+## Brave ve Zcash
 
-**İzleme Çerezlerine Karşı Koruma**: Ayrıca, dünya genelindeki web sayfalarının büyük bir bölümünde gizli üçüncü taraf izleyiciler bulunur; bu izleyiciler tarayıcınızdaki çerezleri okur ve yazar. Bu çerezler kötü amaçlı tehditler oluşturabilir; çünkü web sitelerinde gezinmenizi izlemek için kullanılabilirler. Bu izlemeyi önlemek için bilinmeyen gezinme çerezlerini engelleyen bir web tarayıcısı seçin.
+Brave Wallet, Brave tarayıcısında yerleşik olan cüzdandır ve korumalı Zcash işlemlerini destekler. Brave tarafından yapılan [duyuru](https://brave.com/blog/shielded-zcash/) uyarınca, korumalı işlemler Nisan 2025'te 1.77 sürümüyle masaüstüne geldi; Android ve iOS desteğinin ise daha sonra sunulacağı duyuruldu. Brave Wallet ayrıca NEAR Intents aracılığıyla Zcash içeren zincirler arası takasları da destekler.
 
-**Gezinme Testi**: Bir web sayfasından diğerine geçerken birçok bağlantıyla karşılaşırsınız (bazıları dahili bağlantılardır, diğerleri ise başka bir web sitesine yönlendirir). Bu bağlantılara tıkladığınızda, belirli tarayıcı API'leri ilk sitenin ikinci siteyle iletişim kurmasına olanak tanır. Bunu önlemek için bir bağlantıya tıkladığınızda web sitelerinin izleme verilerini paylaşmasını engelleyen bir web tarayıcısı seçin. İhtiyaçlarınıza uygun olabileceğini düşündüğünüz tarayıcıyı seçerken güçlü gizlilik özelliklerinin ve yerleşik reklam engelleyiciler gibi temel özelliklerin bulunduğundan emin olun. Ayrıca bu web tarayıcılarının çoğu uzantıları ve eklentileri destekler; bu uzantılar bazen güvenlik riski oluşturabilir. Bunları her zaman güvenli bir ekosistemden veya güvenilir kaynaklardan yüklediğinizden emin olun.
+Kullanıcılar, Ağustos 2025’te Zcash Topluluk Forumu’nda bazı kısıtlamalar bildirdi; bunlar o zamandan beri değişmiş olabilir: Bir cüzdanı (wallet) kurtarma ifadesinden (seed phrase) geri yüklemek yalnızca şeffaf (transparent) bakiyeleri kurtarıyordu, yalnızca 1 korumalı (shielded) hesaba izin veriliyordu ve korumalı bir hesaptan şeffaf bir adrese (address) gönderim yapmak mümkün değildi ([forum gönderisi](https://forum.zcashcommunity.com/t/current-limitations-of-zcash-support-in-brave-wallet/51908)). [Brave Wallet kılavuzunu](/guides/brave-wallet-guide) okuyun ve burada bakiye tutmadan önce güncel durumu kontrol edin.
 
-## Brave Tarayıcı Zcash Cüzdan Entegrasyonu
+## İlgili sayfalar
 
-Brave tarayıcısı Web3 ekosisteminin önünü açıyor. Nasıl mı? Merkeziyetsiz web sitelerini görüntülemek için artık 2 milyondan fazla Unstoppable Domains alan adından yararlanılabiliyor. Brave Browsers'ın güçlü güvenlik özellikleri sayesinde insanlar izlenmeden internette gezinebiliyor. Brave ve Zcash, Web3 ekosistemine yeni gizlilik araçları kazandırmak için güçlerini birleştiriyor. Daha fazla fayda sağlamak için Brave, Brave'in yerleşik kripto cüzdanı aracılığıyla Zcash protokolüyle hızla entegre olacak ve kripto işlemlerinde devrim yaratacak. Bu entegrasyon, kullanıcıların ZEC varlıklarını ve diğer kripto para birimlerini kolayca ve güvenli biçimde saklamasına, göndermesine ve almasına olanak tanıyacak. Brave web tarayıcısı ile Zcash arasındaki iş birliği, kullanıcıların Web3 etkinlikleri üzerinde daha fazla kontrole sahip olmasını sağlayarak oyunun kurallarını gerçekten değiştirecek.
-
-Brave tarayıcısı ile Zcash entegrasyonu hakkındaki bir diğer ilgi çekici bilgi, özel ve merkeziyetsiz mesajlaşma özelliğidir; Brave, ECC ve Filecoin Foundation ekibi, Brave tarayıcısında gizlilik odaklı bir özelliğin önünü açıyor. Bu iş birliği, Zcash protokolü aracılığıyla özel mesajlar ve medya aktarımı sunmayı amaçlıyor. Burada Gezegenler Arası Dosya Sistemi (IPFS), şifrelenmiş içerik için güvenli depolama olanağı sağlamada önemli bir rol oynayacak.
+- [Tor ve I2P](/privacy-tools/tor-and-i2p)
+- [VPN ve dVPN](/privacy-tools/vpn-and-dvpn)
+- [GrapheneOS](/privacy-tools/grapheneos)
+- [Güvenli mesajlaşma uygulamaları](/privacy-tools/secure-messengers)

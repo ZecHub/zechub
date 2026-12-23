@@ -15,7 +15,7 @@ Tsarin fasahar ya sauya sosai a 2026. zcashd, wanda ya tafiyar da network a mafi
 |:--|:--|:--|
 | Full node | Zebra ko Zakura | [Littafin Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
 | Wallet na full node | Zallet, wanda yake cikin gwaji na beta | [Littafin Zallet](https://zcash.github.io/zallet/) |
-| Sabar wallet Mai sauki | Zaino ko lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Sabar wallet Mai sauki | Zaɓuɓɓuka da dama | [Shafin Lightwallet](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Laburaren wallet | Crates na librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
 | Wayoyin hannu | Android da SDKs na iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Bayani dalla-dalla | Ƙa'idar sadarwa da ZIPs | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ Don fahimtar sirrin lissafin da ke ƙasa da tsarin, ku karanta [Littafin halo2](
 
 ## Testnet
 
-Testnet wani chain ne dabam mai tsabar kuɗi marasa ƙima, ana kiransu TAZ. Ana iya tafiyar da Zebra da Zakura a kansa, kuma [jagorar testnet](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) ta yi bayani kan daidaita node.
+Testnet wani chain ne dabam mai tsabar kuɗi marasa ƙima, ana kiransu TAZ. Ana iya tafiyar da Zebra da Zakura a kansa, kuma [jagorar testnet](https://zechub.wiki/using-zcash/testnet) ta yi bayani kan daidaita node.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) abin binciken tubalan bayanai na testnet ne mai aiki, kuma akwai takwaransa na mainnet a [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[](https://testnet.zecblock.com/) abin binciken tubalan bayanai na testnet ne mai aiki daga ZecBlock (wanda a da ake kira CipherScan), tare da takwaransa na mainnet a [](https://zecblock.com/). An jera [REST API](https://api.testnet.zecblock.com/v1/blocks) na testnet da lightwalletd endpoint `lightwalletd.testnet.cipherscan.app:443` a cikin [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Samun TAZ shi ne ɓangaren da ya fi wahala, domin gidajen rabon kudin gwaji da aka haɗa daga tsofaffin takardu sun daina amsawa. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) gidan rabon kudin gwaji ne da al'umma ke tafiyarwa; yana tafiyar da …node, wallet da Mai hakar ma'adinan crypto na kansa…, yana bayar da …ƙananan rabon z2z masu kariya ta sirri…, kuma yana sharɗanta karɓar kuɗi da …proof of work na browser maimakon kamfanin captcha…. Lambar sa a buɗe take ƙarƙashin lasisin MIT. Idan ba ya samuwa, ku yi tambaya a Zcash R&D Discord, kamar yadda takardun Zcash da kansu suka ba da shawara.
-
-## Takardun gaba ɗaya
-
-[ZcashTakardu](https://zcash.readthedocs.io/en/latest/) har yanzu su ne mafi faɗin tushen bayani guda ɗaya, sun ƙunshi batutuwan ƙa'idar sadarwa, haɗawa da hakar kudaden dijital. Ku karanta su da kulawa. An tsara su bisa sigar zcashd, saboda haka wasu sassa suna bayani kan node da ba ya aiki, yayin da sassan ƙa'idar sadarwa da wallet Mai sauki har yanzu suna da amfani. [Ƙirar Barazanar Manhajar WalletZcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) da ke cikinsu ya dace a karanta kafin tsara duk wani abu da ya shafi sirrin kudi na mai amfani.
-
-Idan kun kasance sababbi ga blockchain gaba ɗaya, [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) shi ne littafin da aka fi ba da shawara don fahimtar ginshiƙan fasahar gama gari, kuma ana iya karanta shi gaba ɗaya kyauta. Bai ƙunshi mu'amalar kudi masu kariya ta sirri ba.
+Duba shafinmu na Gidan rabon kudin gwaji don Samun TAZ: [nan](https://zechub.wiki/using-zcash/faucets)
 
 ## Wasu kayan aikin da masu habbaka manhaja suka ambata
 
 [Arti](https://docs.rs/arti/latest/arti/) shi ne nau'in aiwatarwa na Rust na Tor; zcash_client_backend yana amfani da shi wajen sarrafa zirga-zirgar wallet. Ana ambaton [Tailscale](https://github.com/tailscale/tailscale) don haɗawa da node ɗin da kuka tafiyar da kanku. [warp2](https://github.com/hhanh00/warp2) nau'in aiwatarwa ne na daidaita bayanai cikin sauri da Hanh ya yi, duk da cewa ba a sabunta shi ba tun 2023.
 
 Idan kuna ginawa ta amfani da wakilin rubuta lamba na AI, [ZcashDabarun Wakili](/guides/zcash-agent-skills) sun ƙunshi Zcash Labs na zcash-skills: bayanai kan tsarin fasahar yanzu (Zakura, Ironwood, wallet Mai sauki, zcash.js) waɗanda wakilin ke karantawa kafin ya rubuta lamba. Ku duba kwanakin da aka tabbatar da su bisa shafukan sabunta dokokin Zcash.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) yana da ZIP 320 vectors na gwajin adireshoshin TEX, ciki har da bayanan shigarwa marasa inganci da masu fassara ke kuskure a kansu, tare da codec na misali (MIT).
 
 ## Al'umma da taruka
 
@@ -106,4 +102,4 @@ An ajiye su saboda tsofaffin labarai suna da hanyoyin haɗi zuwa gare su, kuma h
 
 Idan kuna da wata albarka da za ku ƙara, ko kun lura cewa wani abu a nan ya tsufa, ku buɗe batun gyara ko buƙatar haɗa sauyi. Ƙungiyoyi ba koyaushe suke da isasshen lokaci don sabunta komai ba, kuma sanar da abin da kuka ci karo da shi yana taimakawa wajen nuna inda ya kamata a mayar da hankali kan jagororin.
 
-**Sabuntawa na ƙarshe:** Agusta 2026
+**An sabunta ta ƙarshe:** Disamba 2026

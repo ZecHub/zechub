@@ -23,7 +23,7 @@ ___
 <img src="/nearintents.png" alt="NEAR Intents" width="200" height="100"/>
 
 - وب‌سایت: https://app.near-intents.org/
-- توضیحات: صرافی سریع با پشتیبانی از NEAR. واریز کنید، بفروشید و مبادله کنید، از جمله میم‌کوین‌های محبوبی مانند TRUMP، MELANIA، BERA و سایر میم‌ها
+- توضیحات: صرافی سریع با پشتیبانی از NEAR. واریز کنید، بفروشید و مبادله کنید، از جمله میم‌کوین‌های محبوبی مانند TRUMP‏، MELANIA‏، BERA و سایر میم‌ها
 
 ___
 
@@ -32,7 +32,7 @@ ___
 <img src="/content-images/shapeshift-27053ae96b.webp" alt="ShapeShift" width="200" height="100"/>
 
 - وب‌سایت: https://private.shapeshift.com/
-- توضیحات: کیف‌پول شما. یک اپلیکیشن. فرصت‌های بی‌پایان · Bitcoin، Ethereum و موارد دیگر را با بهترین نرخ‌ها در میان DEXهای پیشرو و تجمیع‌کننده‌ها معامله کنید
+- توضیحات: کیف‌پول شما. یک اپلیکیشن. فرصت‌های بی‌پایان · Bitcoin‏، Ethereum و موارد دیگر را با بهترین نرخ‌ها در میان DEXهای پیشرو و تجمیع‌کننده‌ها معامله کنید
 
 ___
 
@@ -90,9 +90,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - وب‌سایت: https://github.com/firoorg/FiroDEX-Desktop
 - توضیحات: اپلیکیشن دسکتاپ مبادله اتمی. دیگر نگهداری نمی‌شود: Firo مخزن FiroDEX-Desktop را بایگانی کرده است و آخرین نسخه آن 0.8.2-beta (فوریه 2025) است.
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### Fixed Float
+### FixedFloat
 
-<img src="/FixedFloat.jpg" alt="Fixed Float" width="200" height="100"/>
+<img src="/FixedFloat.jpg" alt="FixedFloat" width="200" height="100"/>
 
 - وب‌سایت: https://ff.io
 - توضیحات: صرافی آنی و کاملاً خودکار ارز دیجیتال با شبکه لایتنینگ.
@@ -131,7 +131,7 @@ ___
 <img src="/Bitcoinvn.png" alt="BitcoinVN" width="200" height="100"/>
 
 - وب‌سایت: https://bitcoinvn.io/?deposit=xmr&settle=zec/
-- توضیحات: صرافی آنی Bitcoin و ارز دیجیتال در ویتنام. خرید، فروش یا مبادله میان 80 دارایی از جمله VND، BTC، XMR، USDT، ETH، BCH، SOL
+- توضیحات: صرافی آنی Bitcoin و ارز دیجیتال در ویتنام. خرید، فروش یا مبادله میان 80 دارایی از جمله VND‏، BTC‏، XMR‏، USDT‏، ETH‏، BCH‏، SOL
 
 ___
 
@@ -140,7 +140,7 @@ ___
 <img src="/leodex-logo.png" alt="LeoDex" width="200" height="100"/>
 
 - وب‌سایت: https://leodex.io/
-- توضیحات: مبادله‌های بین‌بلاک‌چینی بدون حساب کاربری و بدون KYC. BTC، ETH و موارد دیگر را از هر کیف‌پول، صرافی یا ذخیره‌ساز سرد به یک آدرس واریز یک‌بارمصرف ارسال کنید و ZEC دریافت کنید — بدون نیاز به اتصال کیف‌پول.
+- توضیحات: مبادله‌های بین‌بلاک‌چینی بدون حساب کاربری و بدون KYC. BTC‏، ETH و موارد دیگر را از هر کیف‌پول، صرافی یا ذخیره‌ساز سرد به یک آدرس واریز یک‌بارمصرف ارسال کنید و ZEC دریافت کنید — بدون نیاز به اتصال کیف‌پول.
 
 ___
 
@@ -149,4 +149,13 @@ ___
 <img src="/content-images/ghostswap.webp" alt="GhostSwap" width="200" height="100"/>
 
 - وب‌سایت: https://ghostswap.io/zcash-exchange/
-- توضیحات: ZEC را با بیش از 1,600 کوین مبادله کنید؛ از جمله BTC، ETH، USDT و XMR. برای شروع مبادله به حساب کاربری، ایمیل یا بارگذاری مدرک شناسایی نیاز ندارید و کوین‌ها مستقیماً به کیف‌پول خودتان می‌روند. آینه onion Tor در دسترس است.
+- توضیحات: ZEC را با بیش از 1,600 کوین مبادله کنید؛ از جمله BTC‏، ETH‏، USDT و XMR. برای شروع مبادله به حساب کاربری، ایمیل یا بارگذاری مدرک شناسایی نیاز ندارید و کوین‌ها مستقیماً به کیف‌پول خودتان می‌روند. آینه onion Tor در دسترس است.
+
+___
+
+### zcash swap
+
+<img src="/content-images/zcashswap.webp" alt="zcash swap" width="200" height="100"/>
+
+- وب‌سایت: https://zcashswap.app/
+- توضیحات: بیش از 600 کوین را در بیش از 60 شبکه، مانند BTC‏، ETH‏، SOL‏، USDT‏، USDC و XMR‏، به ZEC یا از ZEC مبادله کنید؛ بدون KYC و بدون حساب کاربری. از هر کیف‌پولی به یک آدرس واریز یک‌بارمصرف ارسال کنید؛ ZEC معمولاً ظرف 1 تا 20 دقیقه به آدرس شفاف (t1) خودتان می‌رسد. عامل‌های هوش مصنوعی می‌توانند همین مبادله‌ها را از طریق سرور MCP آن اجرا کنند.

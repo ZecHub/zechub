@@ -27,9 +27,9 @@ ___
 
 ___
 
-### Firo DEX
+### FiroDEX
 
-<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="Firo DEX" width="200" height="100"/>
+<img src="/content-images/firodex-beta-release-b1958c5adc.webp" alt="FiroDEX" width="200" height="100"/>
 
 - Website: https://github.com/firoorg/FiroDEX-Desktop
 - Deskripsi: Aplikasi desktop atomic swap. Tidak lagi dipelihara: Firo telah mengarsipkan repositori FiroDEX-Desktop, dan rilis terakhirnya adalah 0.8.2-beta (Februari 2025).
@@ -122,9 +122,18 @@ ___
 
 ___
 
+### Shieldz Swap
+
+<img src="/icon-512.png" alt="Shieldz Swap" width="200" height="100"/>
+
+- Situs web: https://swap.shieldz.cash/swap/btc-to-zec
+- Deskripsi: Swap lintas chain nonkustodial ke dan dari ZEC. Setiap penawaran membandingkan NEAR Intents dan Maya Protocol, lalu menampilkan semua rute sebelum kamu mengirim. Tanpa akun; biaya 0,15% ditampilkan pada penawaran. ZEC dikirim ke alamat transparan (t1, t3, atau tex1), jadi terlindungilah aset itu di dompetmu sendiri setelahnya.
+
+___
+
 ### Unpair
 
-<img src="https://raw.githubusercontent.com/unpairxyz/unpair/main/apps/web/public/og.png" alt="Unpair" width="200" height="100"/>
+<img src="/og.png" alt="Unpair" width="200" height="100"/>
 
 - Situs web: https://unpair.xyz
 - Deskripsi: Tukar aset apa pun dengan aset lain melalui pool terlindungi milik Zcash. Pilih siapa yang menyimpan ZEC di antara dua lompatan: dompet sekali pakai di browser kamu, server Unpair, atau dompet Zcash milikmu sendiri. Tanpa akun. Sumber terbuka.

@@ -1,34 +1,34 @@
-# Cikakken kariyar Zebra Full Node
+# Tsaron Zebra Full Node
 
-- Yana amfani da keɓaɓɓen mai amfani marar gata + keɓewar systemd a matakin kernel (keɓewa ɗaya da ta Docker).  
-- RPC yana aiki ne kawai a localhost, tare da ingantaccen tantancewa ta cookie (shi ne saitin tsoho kuma aka fi ba da shawara).  
-- A kan NixOS, [zcash.nix](/guides/zcash-nixos) yana saita sabis ɗin `zebrad` mai irin wannan keɓewa da layukan saituna kaɗan.  
-
-
----
-
-## Abubuwan da ake buƙata
-
-- kowace rarrabawar Linux da aka gina bisa Ubuntu
-- an shigar da kayan aikin Rust (`rustup` + `cargo`)
-- Akalla 300 GB na sararin faifai kyauta (bangaren `/var`)
-
+- Yana amfani da keɓaɓɓen mai amfani marar gata da keɓewar systemd a matakin kernel (irin keɓewar da Docker ke bayarwa).  
+- RPC yana aiki ne a localhost kaɗai, tare da ingantaccen tantancewa ta cookie (shi ne saitin tsoho kuma abin da aka ba da shawara).  
+- A NixOS, [zcash.nix](/guides/zcash-nixos) yana kafa sabis na `zebrad` mai irin wannan keɓewa, ta hanyar ƴan layukan saitawa.  
 
 ---
 
-## Saitin Sau ɗaya (Gudanarwa a matsayin mai amfani na yau da kullum)
+## Abubuwan da ake buƙata kafin farawa
 
-### 1. Sabunta tsarin kuma shigar da abubuwan dogaro na gini
+- kowace rarraba tsarin aiki da ta dogara da Ubuntu
+- An girka kayan aikin Rust (`rustup` + `cargo`)
+- Aƙalla 300 GB na sararin faifai da babu komai (bangaren `/var`)
 
-```
+---
+
+## Saitin Sau ɗaya (A gudanar a matsayin mai amfani na yau da kullum)
+
+### 1. Sabunta tsarin da girka abubuwan dogaro don gini
+
+```bash
 sudo apt update && sudo apt install -y build-essential pkg-config libclang-dev clang libssl-dev protobuf-compiler
 ```
 
-## Sabunta Rust kuma shigar da sabuwar zebrad (7.0.0 ko sabuwa)
+### Sabunta Rust da girka sabon sigar zebrad
 
-NU7 ta fara aiki a Mainnet a tubalin bayanai na 3,543,405. [Zebra 7.0.0](https://github.com/ZcashFoundation/zebra/releases/tag/v7.0.0) da waɗanda suka biyo bayanta ne kawai ke bin chain bayan wannan tsayi, don haka `zebrad` na 6.x ko tsohuwa tana makale da tsoffin ƙa'idoji. Gina shi yana buƙatar Rust 1.91 ko sabuwa, wanda `rustup update` ke girkawa. Idan kuna sabunta node da ake da shi daga Zebra 6.x, ku fara yin ajiyar wariyar `/var/lib/zebrad/state/v28`: Zebra 7 yana mayar da shi zuwa sabon tsarin bayanan v29 a farkon farawa, kuma 6.x ba zai iya karanta shi daga baya ba.
+NU8 ya fara aiki a Mainnet a tubalin bayanai 3,685,000 ranar 17 Disamba 2026. Zebra 8.0.0 da sababbin sigogi ne kawai ke bin chain bayan wannan tsayin; `zebrad` mai sigar 7.x ko tsohuwa yana makale da tsoffin ƙa'idoji. Gina shi na buƙatar Rust 1.91 ko sabuwa, wadda `rustup update` ke girkawa.
 
-```
+Idan kuna sabunta node ɗin da ke aiki daga Zebra 7.x, ku dakatar da `zebrad` da duk wani abu da ke karanta bayanan da yake amfani da su kai tsaye (kamar Zaino ko Zallet), sannan ku yi wa `/var/lib/zebrad/state/v29` ajiyar kwafi. Zebra 8 yana sauya shi zuwa tsarin bayanan v30 a farkon farawa (ba tare da sake daidaita bayanai ba), kuma 7.x ba zai iya karanta shi daga baya ba. Sabuntawa kai tsaye daga 6.x na buƙatar sake daidaita bayanai gaba ɗaya.
+
+```bash
 rustup update
 cargo install --locked --force zebrad
 sudo cp ~/.cargo/bin/zebrad /usr/local/bin/zebrad
@@ -37,16 +37,17 @@ sudo chmod 755 /usr/local/bin/zebrad
 zebrad --version
 ```
 
-## Ƙirƙiri keɓaɓɓen mai amfani zebra marar gata
+`cargo install --locked --force zebrad` kullum yana samo sabon sigar da aka fitar daga crates.io (ba a ƙayyade sigar ba). Ku sake gudanar da waɗannan umarni iri ɗaya daga baya don sabuntawa.
 
-```
+### Ƙirƙiri keɓaɓɓen mai amfani zebra marar gata
+
+```bash
 sudo adduser --system --group --no-create-home --shell /usr/sbin/nologin zebra
 ```
 
+### Ƙirƙiri amintaccen kundin bayanai
 
-## Ƙirƙiri amintaccen kundin bayanai
-
-```
+```bash
 sudo mkdir -p /var/lib/zebrad
 sudo chown zebra:zebra /var/lib/zebrad
 sudo chmod 700 /var/lib/zebrad
@@ -55,11 +56,11 @@ sudo chown zebra:zebra /var/lib/zebrad-rpc
 sudo chmod 750 /var/lib/zebrad-rpc
 ```
 
-`/var/lib/zebrad-rpc` yana adana cookie na tantancewar RPC. Sabis ɗin da ke ƙasa zai iya rubutawa a waɗannan kundin adireshi biyu kawai, kuma systemd ba zai bari ya fara ba idan ɗayansu babu.
+`/var/lib/zebrad-rpc` yana riƙe da cookie na tantancewar RPC. Sabis ɗin da ke ƙasa zai iya rubuta bayanai a cikin waɗannan kundin biyu kaɗai, kuma systemd ba zai ƙaddamar da shi ba idan ɗaya daga cikinsu babu.
 
-## Ƙirƙiri amintaccen fayil ɗin saituna (/etc/zebrad/zebrad.toml)
+### Ƙirƙiri amintaccen fayil ɗin saitawa (`/etc/zebrad/zebrad.toml`)
 
-```
+```bash
 sudo mkdir -p /etc/zebrad
 sudo tee /etc/zebrad/zebrad.toml > /dev/null <<EOF
 [network]
@@ -86,9 +87,9 @@ sudo chown zebra:zebra /etc/zebrad/zebrad.toml
 sudo chmod 600 /etc/zebrad/zebrad.toml
 ```
 
-## Ƙirƙiri ingantaccen sabis na systemd mai kariya
+### Ƙirƙiri ingantaccen sabis na systemd
 
-```
+```bash
 sudo tee /etc/systemd/system/zebrad.service > /dev/null <<EOF
 [Unit]
 Description=Zebra Zcash Full Node (zebrad)
@@ -121,20 +122,23 @@ EOF
 sudo systemctl daemon-reload
 ```
 
-Zebra yana rubuta sabon cookie duk lokacin da ya fara, mai amfani `zebra` ne kaɗai zai iya karantawa (yanayin 600), kuma yana goge shi idan ya tsaya. Ku karanta shi da `sudo`, kamar yadda aka nuna a ƙasa. Kada ku ƙara layin `ExecStartPost=` da ke sauya yanayin cookie: yana iya gudana kafin zebrad ya rubuta cookie ɗin, kuma idan umarnin `ExecStartPost=` ya gaza, sabis ɗin zai tsaya.
+Zebra yana rubuta sabon cookie duk lokacin da ya fara, kuma mai amfani `zebra` kaɗai zai iya karanta shi (yanayin 600), sannan yana share shi idan ya tsaya. Ku karanta shi da `sudo`, kamar yadda aka nuna a ƙasa. Kada ku ƙara layin `ExecStartPost=` da ke sauya yanayin cookie: yana iya gudana kafin zebrad ya rubuta cookie ɗin, kuma idan umarnin `ExecStartPost=` ya gaza, sabis ɗin zai tsaya.
 
-## Amfanin Kullum - Tsarin Umurni Ɗaya
+---
 
-| Aiki                    | Umarni                                      | Bayani |
+## Amfani na Kullum - Tsarin Umarni Ɗaya
+
+| Aiki                  | Umarni                                      | Bayani |
 |-------------------------|----------------------------------------------|-------|
-| **Fara**                | `sudo systemctl start zebrad`                | Umarni ɗaya |
-| **Tsayar**              | `sudo systemctl stop zebrad`                 | Umarni ɗaya |
-| **Matsayi**             | `sudo systemctl status zebrad`               | Yana nuna ko yana aiki |
-| **Rajistan ayyuka kai tsaye** | `journalctl -u zebrad -f -o short-precise`  | Yana maye gurbin `screen -r` |
-| **Samo cookie na RPC**   | `sudo cat /var/lib/zebrad-rpc/.cookie`           | Sai lokacin da yake aiki |
+| **Fara**               | `sudo systemctl start zebrad`                | Umarni ɗaya |
+| **Dakatar**                | `sudo systemctl stop zebrad`                 | Umarni ɗaya |
+| **Matsayi**              | `sudo systemctl status zebrad`               | Yana nuna ko yana aiki |
+| **Rajistan ayyuka kai tsaye**           | `journalctl -u zebrad -f -o short-precise`  | Yana maye gurbin `screen -r` |
+| **Samo cookie na RPC**      | `sudo cat /var/lib/zebrad-rpc/.cookie`       | Yayin da yake aiki kaɗai |
 
-**Gajerun umarnin sauƙaƙawa** (ƙara su a `~/.bashrc` ko `~/.zshrc`):
-```
+**Gajerun laƙabi masu sauƙin amfani** (a ƙara zuwa `~/.bashrc` ko `~/.zshrc`):
+
+```bash
 alias zebra-start='sudo systemctl start zebrad'
 alias zebra-stop='sudo systemctl stop zebrad'
 alias zebra-status='sudo systemctl status zebrad'

@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Zcash ile Bir Satıcı Olarak Ödeme Kabul Edin
+# Bir Tüccar Olarak Zcash ile Ödeme Kabul Edin
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  Başlangıç - 5 dakika
-</span>
+<span>Başlangıç - 5 dk</span>
 
-## Kısaca
+Gelirinizi, müşterilerinizin satın aldıklarını veya sipariş geçmişinizi açıklamadan mağazanızda ZEC kabul edin. Şeffaf bir blokzincirde bu bilgilerin üçünü de herkes okuyabilir. Korumalı bir Zcash payment, kimin ödeme yaptığını, kimin aldığını veya tutarın ne kadar olduğunu göstermez; böylece kayıtlarınız size özel kalır.
 
-- Korumalı bir adres kullanarak ödeme kabul edin
-- Müşteri işlem verilerinin açığa çıkmasını önleyin
-- Sipariş takibi için memo veya zincir dışı sistemler kullanın
-- İşletme gelirlerinizi gizli tutun
+Bu kılavuz, işletmelerini kamuya açık hâle getirmeden kripto kabul etmek isteyen çevrimiçi mağazalar, hizmet sağlayıcılar ve küçük işletmeler içindir.
 
-<br/>
+## Korumalı ödemeler (shielded payments) tüccarlara neden uygundur
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Bu kimler için?
+Kamuya açık blokzincirler her satışı kamuya açık bilgiye dönüştürür. Ödeme adresinizi öğrenen herkes gelirinizi, en yoğun günlerinizi ve tekrar gelen müşterilerinizi takip edebilir; ayrıca bir müşterinin satın aldıklarını cüzdan geçmişinin geri kalanıyla ilişkilendirebilir.
 
-- Çevrimiçi satıcılar
-- Hizmet sağlayıcılar
-- Küçük işletmeler
-- Kripto dostu mağazalar
+Korumalı Zcash payments, göndereni, alıcıyı ve tutarı şifreler. Müşteriler satın aldıklarını gizli tutar ve rakipler gelirlerinizi Zincir üzerinden göremez.
 
-<br/>
+## Gerekenler
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Sorun
+- Korumalı Zcash ve birleşik adresleri destekleyen bir cüzdan. [cüzdan dizinine](/wallets) bakın.
+- Ödeme bilgilerini gösterme yöntemi: Az sayıda sipariş için manuel bir süreç veya yoğun bir mağaza için ödeme aracısı.
+- Her ödemeyi bir siparişle eşleştirmenin basit bir yolu.
 
-Geleneksel kripto ödemeleri şunları açığa çıkarır:
-- Müşterilerin satın alma alışkanlıkları
-- Satıcı geliri
-- İşlem geçmişi
+## Ödemeleri kabul etme
 
-Bu durum şunlara yol açar:
-- Müşteri gizliliğinin kaybı
-- Rekabet istihbaratının sızması
-- İstemeyebileceğiniz finansal şeffaflık
+### Adım 1: Ödeme akışınızı seçin
 
-<br/>
+Haftada birkaç sipariş için bir cüzdan yeterlidir. Çevrimiçi bir mağaza için faturayı oluşturan ve ödemeyi sizin yerinize kontrol eden bir aracı kullanın. [BTCPay Server Zcash eklentisi](/guides/btcpayserver-zcash-plugin) ve wikide listelenen [ödeme aracıları](/payment-processors), korumalı ödemeleri destekler.
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Neden Zcash?
+### Adım 2: Korumalı bir alıcı adresi oluşturun
 
-Zcash şunları sağlar:
-- Özel müşteri ödemeleri
-- Gizli gelir takibi
-- İşletme faaliyetlerinin korunması
+Korumalı bir alıcı içeren birleşik bir adres oluşturun ve bu adresi şeffaf adreslerden ayrı tutun. Cüzdanınız her sipariş için yeni bir adres oluşturabiliyorsa bu özelliği kullanın. Böylece her siparişin kendine ait bir adresi olur ve ek araçlara gerek kalmadan ödemeleri birbirinden ayırabilirsiniz.
 
+### Adım 3: Açık ödeme talimatları gösterin
 
-<br/>
+Her sipariş için müşteriye şunları verin:
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Gerekenler
+- Adresi metin ve QR kodu olarak
+- ZEC cinsinden tam tutarı ve belirtilen fiyatın ne kadar süre geçerli olduğuna dair bir notu
+- Memo eklemelerini istiyorsanız bir sipariş referansını
 
-- Korumalı işlemleri destekleyen bir Zcash cüzdanı
-- Basit bir ödeme akışı (manuel veya entegre)
-- İsteğe bağlı: sipariş takip sistemi
+### Adım 4: Ödemeleri siparişlerle eşleştirin
 
+Güvenilirlik sırasına göre şu yöntemlerden birini kullanın:
 
-<br/>
+- Her sipariş için ayrı bir adres
+- Her sipariş için benzersiz bir tutar
+- Sipariş kimliğini içeren bir memo; örneğin Sipariş #4821
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Adım Adım Kılavuz
+Gönderenlerin memo eklemesi zorunlu değildir; bu nedenle yalnızca memolara güvenmeyin.
 
-### Adım 1: Bir Ödeme Adresi Oluşturun
+### Adım 5: Ödemeyi onaylayın
 
-- Korumalı bir (z) adres oluşturun
-- Ödemeleri almak için bunu kullanın
+Gelen korumalı ödemeyi görmek ve siparişle eşleştirmek için cüzdanınızı veya ödeme aracınızı takip edin. Zcash yaklaşık her 75 saniyede bir blok üretir. Ürünü göndermeden önce kaç onay bekleyeceğinize karar verin ve yüksek tutarlı siparişler için daha fazla onay isteyin.
 
+### Adım 6: Kayıtlarınızı tutun
 
-### Adım 2: Ödeme Talimatlarını Gösterin
+Hesaplarınızı yönetmek için defterinizi açıklamanız gerekmez. Bir görüntüleme anahtarı (viewing key), muhasebeciye gelen ödemelere salt okunur erişim sağlar ve muhasebecinin paranızı harcamasına izin vermez. [kayıt tutma kılavuzu](/zcash-use-cases/keeping-records-with-shielded-zec) bunun nasıl ayarlanacağını açıklar.
 
-Her işlem için:
-- z adresinizi gösterin
-- Ödeme tutarını belirtin
-- İsteğe bağlı olarak bir memo referansı ekleyin
+## Kaçınılması Gereken Yaygın Hatalar
 
-### Adım 3: Siparişleri Takip Edin
+- **Şeffaf bir adrese ödeme kabul etmek.** Tutarlar ve geçmiş kamuya açık hâle gelir.
+- **İşlem kimliklerini veya ödeme kanıtlarını kamuya açık yerlerde paylaşmak.** Paylaşılan bir kanıt, bir müşteriyi belirli bir ödemeyle ilişkilendirebilir.
+- **Müşteri kimliğini zincir üstü verilerle ilişkilendirmek.** Sipariş bilgilerini kamuya açık paylaşımlarda değil, kendi sisteminizde tutun.
+- **Yalnızca memolara güvenmek.** Müşteriler memoları unutabilir; bu nedenle memoları siparişe özel adreslerle veya tutarlarla birlikte kullanın.
+- **Korumalı geliri şeffaf adreslere göndermek.** Bu, para hareket ettiğinde tutarı açığa çıkarır.
 
-Şunları kullanın:
-- Memolar (ör. Sipariş Kimliği)
-- Veya zincir dışı takip (veritabanı, hesap tablosu)
-
-
-Örnek:
-- Sipariş #4821
-
-
-### Adım 4: Ödemeyi Onaylayın
-
-- Gelen korumalı işlemleri izleyin
-- Memoyu veya tutarı siparişle eşleştirin
-
-
-### Adım 5: Gizlilik Hijyenini Koruyun
-
-- Mümkünse adresleri herkese açık şekilde tekrar kullanmaktan kaçının
-- İşlem geçmişini açığa çıkarmayın
-- Gerekirse farklı iş birimleri için ayrı cüzdanlar kullanın
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Kaçınılması Gereken Yaygın Hatalar
-
-- Ödemelerde şeffaf adresler kullanmak  
-- İşlem kanıtlarını herkese açık şekilde yayımlamak  
-- Müşteri kimliğini blokzincir verilerine bağlamak  
-- Ödemeleri düzgün takip etmemek
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Sonuç
-
-Şunları yapabilirsiniz:
-- Ödemeleri gizli şekilde kabul etmek
-- Müşterilerinizi korumak
-- İşletme verilerinizi gizli tutmak
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> İlgili
-
+## İlgili
 
 - [Cüzdanlar](/wallets)
-- [Zcash ödemesini kimler görebilir](/start-here/who-can-see-your-zcash-payment)
+- [Ödeme aracıları](/payment-processors)
+- [Zcash payment](/start-here/who-can-see-your-zcash-payment) işlemlerinizi kimler görebilir?
 
-<br/>
+## İlerleme
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> İlerleme
+**8 adımdan 4. adım**
 
-**6 adımdan 4. adım**
-
-Artık işletmeniz için gizli ödeme akışları yürütebilirsiniz.
-
-<br/>
+Artık işletmeniz için gizli ödeme akışları oluşturabilirsiniz.
 
 ## Sonraki Adım
 
-- [Gizli Bir Topluluk Hazinesi İşletin](/zcash-use-cases/private-community-treasury)
-<br/>
+- [Gizli Bir Topluluk Hazinesi Oluşturun](/zcash-use-cases/private-community-treasury)

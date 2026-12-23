@@ -1,121 +1,69 @@
-# Zero to Zero Knowledge: Gbangba sí Tí a dáàbò bò Ìṣípò Owó àti Àwọn Àdírẹ́sì Ìṣọ̀kan
+# Zero to Zero Knowledge: Gbangba sí Ìṣípò Owó Tí a dáàbò bò àti Àdírẹ́sì Àjọṣepọ̀
 
-**Àkójọpọ̀:** Zero to Zero Knowledge
+**Àkójọpọ̀:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Tí o bá ń kọ́ nípa Zcash fún ìgbà àkọ́kọ́, wàá rí i pé oríṣi Ìṣípò Owó (transaction) méjì ló wà: **Gbangba** àti **Tí a dáàbò bò**.  
+Zcash ní oríṣi Ìṣípò Owó méjì, Gbangba àti Tí a dáàbò bò, ó sì ní ọ̀nà láti so Àdírẹ́sì wọn pọ̀, èyí ni Àdírẹ́sì Àjọṣepọ̀ (Unified Address). Ojú-ewé yìí ṣàlàyé ìyàtọ̀ wọn, bí a ṣe ń ṣe Àdírẹ́sì Àjọṣepọ̀, àti ohun tí o yẹ kí o kíyèsí nínú Àpò Owó rẹ.
 
-Lónìí, a ó kọ́ nípa wọn, a ó sì sọ̀rọ̀ nípa ọ̀kan lára àwọn ẹ̀yà tuntun nínú ètò àyíká #Zcash, **Àwọn Àdírẹ́sì Ìṣọ̀kan**.
+## Ìṣípò Owó Gbangba àti Tí a dáàbò bò
 
----
+| | Gbangba | Tí a dáàbò bò |
+|---|---|---|
+| Àwọn Àdírẹ́sì | Àwọn t-addresses (Base58Check) | Àwọn Àdírẹ́sì fún Púùlù Tí a dáàbò bò (Sapling, Orchard, àti àwọn Púùlù tó tẹ̀lé) |
+| Ohun tí gbogbo ènìyàn lè rí | Ẹni tó fi ránṣẹ́, ẹni tó gbà á àti iye owó, gẹ́gẹ́ bí Bitcoin | Kò sí ohun mìíràn yàtọ̀ sí proof tó fi hàn pé Ìṣípò Owó náà bófin mu |
+| Bí Àṣírí ṣe ń ṣiṣẹ́ | Kò sí | Àwọn ẹ̀rí zero-knowledge |
 
-## Ìṣípò Owó Gbangba sí Tí a dáàbò bò
+“Ìṣípò Owó Tí a dáàbò bò” túmọ̀ sí Ìṣípò Owó èyíkéyìí tí Àdírẹ́sì rẹ̀ jẹ́ ti Púùlù Tí a dáàbò bò. Gbigbe iye owó láàárín àwọn Púùlù lè fi iye náà hàn sí olùṣàkíyèsí òde, ìdí nìyẹn tí a fi ń tọ́pasẹ̀ ìwọ̀ntúnwọ̀nsì àwọn Púùlù (wo [turnstile](/zcash-tech/the-turnstile)).
 
-- **Ìṣípò Owó Gbangba** máa ń lo **t-addresses** (tí a fi Base58 ṣe àkọsílẹ̀). Gbogbo nǹkan hàn fún gbogbo ènìyàn, gẹ́gẹ́ bíi ti Bitcoin.  
-- **Ìṣípò Owó Tí a dáàbò bò** máa ń lo àwọn Àdírẹ́sì tí a ṣe àkọsílẹ̀ fún àwọn Púùlù **Sapling** tàbí **Orchard**. Àwọn wọ̀nyí máa ń fi òǹfààní olùránṣẹ́, olùgbà àti iye owó pamọ́ nípa lílo zero-knowledge proofs.
+## Àwọn oríṣi Àdírẹ́sì
 
-**Ìṣípò Owó Tí a dáàbò bò** túmọ̀ sí Ìṣípò Owó èyíkéyìí tó ní àwọn Àdírẹ́sì tí a ṣe àkọsílẹ̀ fún àwọn Púùlù Sapling/Orchard.
+| Oríṣi | Ìṣàkójọ | Àlàyé |
+|---|---|---|
+| Gbangba | Base58Check | Gbogbo ènìyàn lè rí i, bí Bitcoin |
+| Sapling | Bech32 | Tí a dáàbò bò |
+| Àdírẹ́sì Àjọṣepọ̀ (UA) | Bech32m | Ó so ọ̀pọ̀ olùgbà pọ̀ sínú Àdírẹ́sì kan |
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Oríṣi kọ̀ọ̀kan gùn ju èyí tó ṣáájú lọ, nítorí náà àwọn kóòdù QR náà ń tóbi sí i.
 
-A ṣe àwọn **Àdírẹ́sì Ìṣọ̀kan (UAs)** láti **ṣọ̀kan** Ìṣípò Owó tí a dáàbò bò tàbí èyí tó jẹ́ Gbangba sínú Àdírẹ́sì kan ṣoṣo.
+## Bí Àdírẹ́sì Àjọṣepọ̀ ṣe ń ṣiṣẹ́
 
----
+UA jẹ́ Àdírẹ́sì kan ṣoṣo tó ní olùgbà kan fún Púùlù kọ̀ọ̀kan tí olùní rẹ̀ ń lò. Àpò Owó ẹni tó ń fi ránṣẹ́ ló yan olùgbà tó dára jù tí ó lè lò, kí ẹni tó ń fi ránṣẹ́ má bàa nílò láti yan Púùlù kan.
 
-## Àwọn Oríṣi Àdírẹ́sì nínú Zcash
+Ní ìsàlẹ̀ iṣẹ́ náà (ZIP 316):
 
-Oríṣi Àdírẹ́sì 3 ló wà ní lílò:
+- A máa ń ṣàkójọ olùgbà kọ̀ọ̀kan gẹ́gẹ́ bí **typecode**, **gígùn** àti **data Àdírẹ́sì**.
+- Àwọn typecode ni: `0x00` Gbangba (P2PKH), `0x01` Gbangba (P2SH), `0x02` Sapling, `0x03` Orchard.
+- A máa ń so àwọn olùgbà pọ̀, lẹ́yìn náà a ṣàkójọ wọn pẹ̀lú Bech32m.
+- UA gbọ́dọ̀ ní olùgbà Tí a dáàbò bò ó kéré tán, kí Àṣírí lè wà ní gbogbo ìgbà. Àwọn Àdírẹ́sì Sprout kò lè jẹ́ apá UA.
 
-1. **(T) Gbangba** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Àdírẹ́sì Ìṣọ̀kan** – Bech32m  
+Àlàyé kíkún: [ZIP 316: Àwọn Àdírẹ́sì Àjọṣepọ̀](https://zips.z.cash/zip-0316). Wo [Àwọn Àdírẹ́sì Àjọṣepọ̀](/zcash-tech/unified-addresses) pẹ̀lú.
 
-Iye àwọn ààmì (àti nítorí náà, ìwọ̀n kóòdù QR) máa ń pọ̀ sí i fún oríṣi kọ̀ọ̀kan.
+## Ìdí tí Àwọn Àdírẹ́sì Àjọṣepọ̀ fi ṣe pàtàkì
 
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Ó rọrùn fún àwọn ilé pàṣípààrọ̀ àti àwọn oníṣòwò.** Àdírẹ́sì kan lè gba owó ìfipamọ́ Tí a dáàbò bò láìléwu, láìsí pé a nílò ọ̀nà ọ̀tọ̀ọ̀tọ̀ fún Púùlù kọ̀ọ̀kan.
+- **Ó ṣe tán fún ọjọ́ iwájú.** A lè fi àwọn Púùlù tuntun kún un gẹ́gẹ́ bí àwọn olùgbà tuntun láìba àwọn Àpò Owó tó wà tẹ́lẹ̀ jẹ́ tàbí sọ Àdírẹ́sì tí àwọn ènìyàn ti ń lò di aláìlò.
+- **A máa ń dáàbò bò ó láti ìbẹ̀rẹ̀.** Nítorí gbogbo UA ní olùgbà Tí a dáàbò bò, lílo rẹ̀ máa ń darí iye owó sí àwọn Púùlù Tí a dáàbò bò.
 
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard àti Àwọn Ìṣe
 
----
+Púùlù Orchard ló mú **Àwọn Ìṣe** wá. Ìṣe kan so ohun tí Sapling ti ń ṣe gẹ́gẹ́ bí Spend àti Output ọ̀tọ̀ọ̀tọ̀ pọ̀ sínú commitment iye kan. Èyí ní àǹfààní méjì:
 
-## Bí Àwọn Àdírẹ́sì Ìṣọ̀kan Ṣe Ń Ṣiṣẹ́
+- Gbogbo Ìṣe inú Ìṣípò Owó kan máa ń lo **anchor kan ṣoṣo**, èyí tó dín jíjáde dátà ìtọ́pasẹ̀ kù.
+- Ìṣètò tí a so pọ̀ náà mú kí ètò ẹ̀rí Halo 2 lè jẹ́ mímúṣe sí i.
 
-A máa ń ṣe àkọsílẹ̀ Àdírẹ́sì àti kọ́kọ́rọ́ gẹ́gẹ́ bí ìtẹ̀léra byte (**Ìṣàkọsílẹ̀ Àìlèsílẹ̀ (Raw Encoding)**).  
-**Ìṣàkọsílẹ̀ Olùgbà (Receiver Encoding)** ní gbogbo ìwífún tó pọndandan láti gbe ohun ìní kan lọ nípa lílo ètò pàtó kan.
+Daira-Emma Hopwood ṣàlàyé àwọn ipò Anchor nínú [Ṣíṣàlàyé Ààbò ti Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-Ìṣàkọsílẹ̀ àìlèsílẹ̀ ti Àdírẹ́sì Ìṣọ̀kan jẹ́ àkópọ̀ àwọn ìṣàkọsílẹ̀ (typecode, length, addr) ti àwọn olùgbà:
+Láti ìgbà ìmúdójúìwọ̀n NU6.3, a ti ti Púùlù Orchard pa fún àwọn owó tuntun tí ń wọlé, àwọn Àpò Owó sì lè gbé owó lọ sínú Púùlù Ironwood. Fún ipò Púùlù kọ̀ọ̀kan, wo [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools).
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Gbangba: `0x01`  
+## Ìwọ̀ntúnwọ̀nsì iye àti Àṣírí
 
-**Pàtàkì**: Ó gbọ́dọ̀ wà ní ó kéré tán **Àdírẹ́sì ìsanwó kan tí a dáàbò bò** nínú gbogbo UA. (A kò tún ṣe àtìlẹ́yìn fún àwọn Àdírẹ́sì Sprout lẹ́yìn ìgbéga Canopy.)
+Ní àwọn ọ̀ràn kan, bíi Ìṣípò Owó láàárín àwọn Púùlù, olùṣàkíyèsí òde lè rí iye owó náà. Púùlù kọ̀ọ̀kan ní ìwọ̀ntúnwọ̀nsì iye kan, tí a fi àwọn commitment oníhomomorphic ṣe, tó ń fi iye àpapọ̀ inú Púùlù náà hàn, tó sì ń dènà ṣíṣe owó èké. Wo [ZIP 209: Dídènà Àwọn Ìwọ̀ntúnwọ̀nsì Iye Púùlù Chain Tó Wà Lẹ́yìn Ibùdó](https://zips.z.cash/zip-0209).
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## Yíyan Àpò Owó
 
-Pàtó kíkún: **[ZIP-316: Àwọn Àdírẹ́sì Ìṣọ̀kan](https://zips.z.cash/zip-0316)**
+Yan Àpò Owó tí a ń ṣàbójútó, tó sì ń fi ohun tí Ìṣípò Owó kan yóò ṣípayá hàn kí o tó fi ránṣẹ́. Àfiwé Àpò Owó lójú-ewé [Àwọn Àpò Owó](/wallets) ṣe àkójọ àwọn Àpò Owó tí a ń ṣàbójútó àti èyí tó ń ṣe àtìlẹ́yìn fún àwọn Púùlù tuntun jù lọ. Àwọn Àpò Owó tí a kò tún ń ṣàbójútó kò lè tẹ̀lé àwọn Ìmúdójúìwọ̀n Nẹ́tíwọ́ọ̀kì, kò sì yẹ kí o lò wọ́n fún owó tuntun.
 
----
+## Kíkà síwájú
 
-## Àwọn Àǹfààní Àwọn Àdírẹ́sì Ìṣọ̀kan
-
-- **Ó rọrùn fún àwọn pẹpẹ pàṣípààrọ̀ (exchanges)** - Wọ́n lè ṣe àtìlẹ́yìn fún fífi owó tí a dáàbò bò sínú àti yíyọ ọ́ jáde láìléwu sí i.  
-- **Ó ṣe tán fún ọjọ́ iwájú** - A lè fi àwọn Púùlù tuntun tí a dáàbò bò kún un láì ba àwọn Àpò Owó jẹ́.  
-- **A máa ń dáàbò bò ó láti ìbẹ̀rẹ̀** - Gbogbo UA ní ó kéré tán Àdírẹ́sì kan tí a dáàbò bò, nítorí náà, Àṣírí máa ń wà nílẹ̀ ní gbogbo ìgbà.
-
-Èyí jẹ́ ìyípadà pàtàkì tó ti ń ran àwọn ZEC púpọ̀ sí i lọ́wọ́ láti ṣí lọ sí Púùlù tí a dáàbò bò.
-
----
-
-## Orchard Ìṣípò Owó àti Àwọn Ìgbésẹ̀
-
-Orchard ṣe àgbékalẹ̀ èrò tuntun kan tí wọ́n pè ní **Àwọn Ìgbésẹ̀**:
-
-- Wọ́n dín jíjáde àwọn metadata kù nípa lílo **anchor kan ṣoṣo** fún gbogbo Ìgbésẹ̀ nínú Ìṣípò Owó kan.  
-- Wọ́n so àwọn pápá (V4) Spend + Output pọ̀ sí commitment iye kan ṣoṣo.  
-- Èyí mú kí ó ṣeé ṣe láti mú ètò proof Halo2 ṣiṣẹ́ dáadáa sí i.
-
-Daira ṣàlàyé àwọn ipò Anchor (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-## Ìwọ̀ntúnwọ̀nsì Iye àti Àṣírí
-
-Ní àwọn ipò kan (fún àpẹẹrẹ, Ìṣípò Owó láàárín àwọn Púùlù), iye owó lè hàn sí ẹni tó ń ṣọ́nà láti òde. Síbẹ̀síbẹ̀, `valueBalanceSapling` àti `valueBalanceOrchard` máa ń lo **homomorphic commitments** láti fi hàn pé gbogbo ZEC tó wà nínú àwọn Púùlù tí a dáàbò bò tọ́, àti láti dènà ṣíṣe owó èké.
-
-Ka sí i: [ZIP 209: Dídènà Ìwọ̀ntúnwọ̀nsì Iye Owó Chain Pool Tó Kọjá Ààlà](https://zips.z.cash/zip-0209)
-
----
-
-## Ṣíṣàyẹ̀wò Ohun Tí Ìṣípò Owó Kan Ń Fihàn
-
-Nígbà tí a kọ àkọlé yìí, ẹgbẹ́ ECC ìgbà yẹn (tó ti di ZODL báyìí, Ilé-iṣẹ́ Ìdàgbàsókè Ṣíṣí ti Zcash, tí Àpò Owó Zashi rẹ̀ sì ti di Zodl) ń pète àwọn ọ̀nà RPC tuntun ti `zcashd` tó máa jẹ́ kí àwọn olùlò ṣàyẹ̀wò Ìṣípò Owó tí wọ́n dábàá, kí wọ́n sì fọwọ́ sí i tàbí kọ̀ ọ́ ní ìbámu pẹ̀lú àwọn ànímọ́ Àṣírí rẹ̀. Ní ìṣe, `zcashd` gba àríyànjiyàn `privacyPolicy` kan lórí [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), èyí tó kọ̀ fífi owó ránṣẹ́ èyíkéyìí tó bá fi ohun tó ju ohun tí ìlànà gbà lọ hàn (àṣàyàn àìyípadà jẹ́ `FullPrivacy`). `zcashd` fúnra rẹ̀ dé [ìparí àkókò iṣẹ́](https://zcash.github.io/zcash/user/end-of-life.html) rẹ̀ ní 18 Oṣù Keje 2026, kò sì ṣiṣẹ́ mọ́.
-
-Àpò Owó ìrọ́pò rẹ̀, [Zallet](https://github.com/zcash/zallet) (tí ó ṣì wà ní ìpele beta), pa àwọn iye ìlànà kan náà mọ́. Ìtọ́kasí RPC [rẹ̀](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) tún ṣàlàyé `pczt_create`, èyí tó ń kọ́ Ìṣípò Owó kan, tó sì ń ròyìn ìlànà Àṣírí tó kéré jù tí ó nílò, àti `pczt_sign`, èyí tó ń fọwọ́ sí i lẹ́yìn tí olùpè bá ti jẹ́rìí sí ìlànà náà. Ní ìpapọ̀, wọ́n ń mú kí ó ṣeé ṣe láti ṣàyẹ̀wò àkọ́kọ́, kí o sì fọwọ́ sí i lẹ́yìn náà, gẹ́gẹ́ bí àkọlé náà ti ṣàpèjúwe.
-
----
-
-## Ìmọ̀ràn
-
-Àkọlé yìí tọ́ka sí **YWallet** ní ìpilẹ̀ṣẹ̀, fún ètò Ìṣípò Owó tó fi hàn kí o tó tẹ bọ́tìnì ìránṣẹ́. A kò ṣe àbójútó YWallet mọ́, a kì yóò sì mú un bá Ironwood mu; nítorí náà, kò lè tẹ̀lé chain mọ́. Yan Àpò Owó tí a ṣì ń ṣe àbójútó rẹ̀ láti ojú ìwé [Àwọn Àpò Owó](https://zechub.wiki/wallets) dípò rẹ̀, kí o sì fẹ́ èyí tó máa ń sọ ohun tí Ìṣípò Owó kan yóò fi hàn fún ọ kí ó tó jáde.
-
-Àpilẹ̀kọ tó dára nípa Àṣírí Ìṣípò Owó: https://medium.com/@hanh.huynh/
-
----
-
-**Àkọlé Àkọ́kọ́ láti ọwọ́ ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Ojú ìwé yìí ni a kó jọ láti inú àkọlé Zero to Zero Knowledge ìpilẹ̀ṣẹ̀ fún wiki ZecHub.*
+- [Àwọn Àdírẹ́sì Àjọṣepọ̀](/zcash-tech/unified-addresses)
+- [Àwọn Púùlù Tí a dáàbò bò](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): gbogbo àkójọpọ̀ naa

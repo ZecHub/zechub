@@ -2,40 +2,40 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Hariri Ukurasa"/>
 </a>
 
-# Mabalozi wa Kimataifa wa Zcash [Global Ambassadors]
+# Zcash Mabalozi wa Kimataifa
 
-Programu ya Mabalozi wa Kimataifa hutambua wanajamii wanaotoa michango ya ubora wa juu kwa mfumo ikolojia wa Zcash na kuwawezesha kuwa viongozi. Mabalozi hukuza jamii ya Zcash, huendesha upokeaji wa watumiaji, na kuendeleza ufahamu wa teknolojia ya Zcash inayohifadhi faragha.
+Mpango wa Mabalozi wa Kimataifa hutambua wanajamii wanaotoa michango yenye ubora wa juu kwa mfumo ikolojia wa Zcash na kuwawezesha kuwa viongozi. Mabalozi hukuza jumuiya ya Zcash, huchochea matumizi yake miongoni mwa watumiaji, na kuendeleza uelewa kuhusu teknolojia ya Zcash inayolinda faragha.
 
 ## Balozi hufanya nini?
 
-- Kuandaa matukio ya mikutano ya ana kwa ana au ya mtandaoni
-- Kudumisha uwepo hai kwenye mitandao ya kijamii na kuunda maudhui asili kuhusu Zcash
-- Kutafsiri nyenzo za elimu za Zcash katika lugha za maeneo husika
-- Kuwakaribisha watumiaji wapya na wasanidi programu kwenye mfumo ikolojia wa Zcash
-- Kuwakilisha Zcash katika makongamano ya crypto na matukio ya jamii
+- Kuandaa mikutano ya ana kwa ana au ya mtandaoni
+- Kudumisha uwepo hai kwenye mitandao ya kijamii na kuunda maudhui asilia kuhusu Zcash
+- Kutafsiri nyenzo za elimu za Zcash katika lugha za wenyeji
+- Kuwakaribisha watumiaji na wasanidi programu wapya katika mfumo ikolojia wa Zcash
+- Kuiwakilisha Zcash kwenye mikutano ya crypto na hafla za jumuiya
 
-Mabalozi wana uhuru wa ubunifu kuhusu shughuli wanazopanga, unaowawezesha kurekebisha mawasiliano kulingana na muktadha wa maeneo yao.
+Mabalozi wana uhuru wa ubunifu kuhusu shughuli wanazopanga, jambo linalowawezesha kurekebisha juhudi za uhamasishaji kulingana na mazingira ya eneo lao.
 
-## Jamii za Mabalozi Zinazofanya Kazi (2026)
+## Jumuiya Hai za Mabalozi (2026)
 
-| Eneo | Jamii | Shughuli Muhimu |
+| Eneo | Jumuiya | Shughuli Kuu |
 |--------|-----------|-------------|
 | Amerika ya Kusini | [Zcash kwa Kihispania](https://x.com/zcashesp1) | Maudhui ya Kihispania, ZK AV Club, podikasti ya Zcast |
-| Brazil | [Zcash Brazil](https://x.com/zcashbrazil) | Warsha, mikutano, Shielded Magazine |
-| Uturuki | [Zcash Turkey](https://x.com/ZcashTR) | Maudhui ya elimu, ushiriki katika Istanbul Blockchain Week |
-| Uarabuni | [Zcash Arabia](https://x.com/ZcashArabia) | Maudhui ya elimu kwa Kiarabu, AMA |
-| Ukraine| [Zcask Ukraine](https://x.com/Zcash_ua) | Ukraine |
-| Nigeria | [Zcash Nigeria](https://x.com/ZcashNigeria) | Elimu kwa wasanidi programu, kuwakaribisha wanajamii |
-| Afrika Mashariki | [Zcash East Africa](https://x.com/ZcashEastAfrica) | Afrika Mashariki, ukuaji wa jamii nchini Uganda |
-| Afrika Kusini | [Zcash South Africa](https://twitter.com/Zcash_SA) | Afrika Kusini |
+| Brazili | [Zcash Brazili](https://x.com/zcashbrazil) | Warsha, mikutano, Shielded Magazine |
+| Uturuki | [Zcash Uturuki](https://x.com/ZcashTR) | Maudhui ya elimu, kushiriki katika Istanbul Blockchain Week |
+| Arabia | [Zcash Arabia](https://x.com/ZcashArabia) | Maudhui ya elimu ya Kiarabu, vipindi vya Maswali na Majibu |
+| Ukrainia| [Zcask Ukraine](https://x.com/Zcash_ua) | Ukrainia |
+| Nigeria | [Zcash Nigeria](https://x.com/ZcashNigeria) | Elimu ya wasanidi programu, kuwakaribisha wanajamii wapya |
+| Afrika Mashariki | [Zcash Afrika Mashariki](https://x.com/ZcashEastAfrica) | Afrika Mashariki, ukuaji wa jumuiya ya Uganda |
+| Afrika Kusini | [Zcash Afrika Kusini](https://twitter.com/Zcash_SA) | Afrika Kusini |
 | Ghana | [Zcash Ghana](https://x.com/ZcashGH) | Ghana |
-| Mexico | [Zcash Mexico](https://x.com/ZcashMx) | Uhamasishaji katika vyuo vikuu na kuwakaribisha wasanidi programu |
-| Urusi | [ruZcash](https://x.com/ruZCASH) | Maudhui na jamii ya lugha ya Kirusi |
-| India | [Zcash India](https://x.com/ZcashIND) | Elimu kwa wasanidi programu na ukuaji wa jamii |
-| Korea | [Zcash Korea](https://x.com/zcashkorea) | Maudhui ya elimu kwa Kikorea |
+| Meksiko | [Zcash Meksiko](https://x.com/ZcashMx) | Uhamasishaji vyuoni na kuwakaribisha wasanidi programu wapya |
+| Urusi | [ruZcash](https://x.com/ruZCASH) | Maudhui na jumuiya ya lugha ya Kirusi |
+| India | [Zcash India](https://x.com/ZcashIND) | Elimu ya wasanidi programu na ukuaji wa jumuiya |
+| Korea | [Zcash Korea](https://x.com/zcashkorea) | Maudhui ya elimu ya Kikorea |
 
 ## Omba Kuwa Balozi
 
 Unaweza pia kushiriki kwa:
-- Kuchangia [ZEC Bounties](https://bounties.zechub.wiki/)
-- Kujiunga na [Zcash Global Discord](https://discord.gg/zcash)
+- Kuchangia kwenye [ZEC Bounties](https://bounties.zechub.wiki/)
+- Kujiunga na [Zcash ya Kimataifa ya Discord](https://discord.gg/zcash)

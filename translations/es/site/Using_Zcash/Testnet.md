@@ -1,144 +1,154 @@
 # Zcash Testnet
 
-## ¿Qué Es la Testnet de Zcash?
+## En resumen
 
-La **Testnet de Zcash** es una blockchain paralela a la red principal [main network] (Mainnet) real de Zcash que replica el protocolo, las reglas y la lógica de transacciones [transactions] exactos, pero con dos diferencias clave:
+- **Testnet** es una blockchain Zcash independiente que sigue las mismas reglas que Mainnet y se usa para probar software y actualizaciones de red sin arriesgar dinero.
+- Sus monedas son **TAZ**. No tienen valor y no se pueden cambiar por ZEC.
+- Las actualizaciones se prueban en Testnet antes de activarse en Mainnet.
+- Necesitas una billetera o un nodo de Testnet y un faucet para obtener TAZ. [Zkool](/using-zcash/wallets) y Zingo! indican en la página de Wallets qué opciones son compatibles con Testnet.
+- No envíes ZEC reales a una dirección de Testnet. Las dos redes son independientes.
 
-1. **Las monedas no tienen valor monetario real**: se llaman **TAZ**, no ZEC, y se utilizan únicamente para pruebas.  
-2. **Las actualizaciones de red [network upgrades], las herramientas [tools] y el software se prueban primero aquí** antes de implementarse en la blockchain real de Zcash.  
+## ¿Qué es Testnet de Zcash?
 
-En otras palabras, la Testnet es como un **sandbox o entorno experimental** donde desarrolladores, auditores y creadores pueden probar ideas sin arriesgar dinero real.
+**Testnet de Zcash** es una blockchain paralela a la red principal real de Zcash (Mainnet), que replica exactamente el protocolo, las reglas y la lógica de las transacciones, pero tiene dos diferencias clave:
+
+1. **Las monedas no tienen valor monetario real**: se llaman **TAZ**, no ZEC, y se usan solamente para hacer pruebas.  
+2. **Las actualizaciones de red, las herramientas y el software se prueban aquí primero** antes de implementarse en la blockchain real de Zcash.  
+
+En otras palabras, Testnet es como un **entorno de pruebas o experimental** donde desarrolladores, auditores y constructores pueden probar ideas sin arriesgar dinero real.
 
 
-## ¿Por Qué Existe la Testnet?
+## ¿Por qué existe Testnet?
 
-La Testnet es crucial para el desarrollo de blockchain porque **las blockchains reales como Zcash son inmutables**: una vez que las transacciones se confirman en la red principal, no pueden deshacerse. La Testnet ofrece una **réplica segura** para experimentar, probar y depurar funcionalidades antes de implementarlas en Mainnet.
+Testnet es fundamental para el desarrollo de blockchain porque las **blockchains reales como Zcash son inmutables**: una vez que las transacciones se confirman en la red principal, no se pueden deshacer. Testnet ofrece una **réplica segura** para experimentar, probar y depurar funcionalidades antes de implementarlas en Mainnet.
 
-### Usos de la Testnet
+### Usos de Testnet
 
-#### 1. Desarrollo e Integración de Software
+#### 1. Desarrollo e integración de software
 
-Los desarrolladores que crean billeteras [wallets], exchanges, software de minado [mining] o herramientas de privacidad [privacy] pueden probarlos de forma segura en la Testnet. Las capacidades incluyen:
+Los desarrolladores que crean billeteras, exchanges, software de minado o herramientas de privacidad pueden probarlos de forma segura en Testnet. Entre sus posibilidades están:
 
 - Enviar y recibir transacciones  
-- Minar nuevos bloques [blocks] con monedas TAZ sin valor  
+- Minar nuevos bloques con monedas TAZ sin valor  
 - Crear interfaces de usuario y API  
-- Probar funcionalidades de privacidad de las transacciones (transparente [transparent] frente a blindado [shielded])  
+- Probar las funciones de privacidad de las transacciones (transparentes y blindadas)  
 
 **Ejemplo:**  
-Herramientas como [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) utilizan la Testnet para generar transacciones y probar las funcionalidades de activos blindados de Zcash.  
+Herramientas como [`zcash_tx_tool`](https://github.com/QED-it/zcash_tx_tool) usan Testnet para generar transacciones y probar las funcionalidades de activos blindados de Zcash.  
 
-**Escenario real:**  
-Un desarrollador de billeteras puede conectar el software a un endpoint RPC de Testnet y simular el ciclo de vida completo: crear direcciones [addresses], enviar transacciones blindadas y validar saldos antes de entrar en funcionamiento en Mainnet.
+**Ejemplo práctico:**  
+Un desarrollador de billeteras puede conectar el software a un endpoint RPC de Testnet y simular todo el ciclo: crear direcciones, enviar transacciones blindadas y validar saldos, antes de ponerlo en marcha en Mainnet.
 
-#### 2. Prueba de Actualizaciones de Red
+#### 2. Pruebas de actualizaciones de red
 
-Zcash actualiza periódicamente su protocolo central (p. ej., NU6.1, NU6.2 y Ironwood). La Testnet activa las nuevas actualizaciones **antes que Mainnet**, lo que permite a los desarrolladores y a la comunidad identificar y corregir errores.
+Zcash actualiza periódicamente su protocolo principal (por ejemplo, NU6.3, Ironwood y NU7). Las nuevas actualizaciones se activan en Testnet **antes que en Mainnet**, lo que permite a los desarrolladores y a la comunidad detectar y corregir errores.
 
 **Ejemplo:**  
-Una nueva regla de consenso [consensus] o tipo de transacción se implementa primero en la Testnet. Tras realizar pruebas exitosas, se activa en Mainnet a una altura de bloque predeterminada.
+Una nueva regla de consenso o un tipo de transacción se implementa primero en Testnet. Tras probarse con éxito, se activa en Mainnet al alcanzarse una altura de bloque predeterminada.
 
-#### 3. Prueba de Implementaciones de Nodos
+#### 3. Pruebas de implementaciones de nodos
 
-El nodo mantenido de Zcash es **Zebra** (el nodo basado en Rust mantenido por Zcash Foundation) y la billetera mantenida es [Zallet](https://github.com/zcash/zallet). `zcashd`, la implementación original del nodo, alcanzó su detención automática de fin de soporte el 18 de julio de 2026 y ya no recibe mantenimiento; consulta la guía de migración de [zcashd a Zebra y Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). La Testnet permite probar nodos en condiciones reales sin riesgo financiero.
+El nodo de Zcash que recibe mantenimiento es **Zebra** (el nodo basado en Rust que mantiene Zcash Foundation), y la billetera que recibe mantenimiento es [Zallet](https://github.com/zcash/zallet). `zcashd`, la implementación original del nodo, llegó al fin de su soporte automático y se detuvo el 18 de julio de 2026. Ya no recibe mantenimiento; consulta la guía de migración de [zcashd a Zebra y Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet). Testnet permite probar nodos en condiciones reales sin riesgo financiero.
 
 Los desarrolladores de nodos pueden:
 
 - Validar la propagación de bloques  
 - Probar interfaces RPC  
-- Observar el comportamiento de los nodos bajo carga  
-- Probar las interacciones del software de minado  
+- Observar el comportamiento del nodo bajo carga  
+- Probar las interacciones con el software de minado  
 
-#### 4. Aprendizaje y Educación
+#### 4. Aprendizaje y educación
 
-Los principiantes pueden aprender funcionalidades de Zcash como el minado, la creación de transacciones blindadas y el uso de direcciones unificadas.  
-Los tutoriales y la documentación de la comunidad proporcionan acceso a **faucets, exploradores y guías de Testnet**.
+Los principiantes pueden aprender funcionalidades de Zcash, como el minado, la creación de transacciones blindadas y el uso de direcciones unificadas.  
+Los tutoriales y la documentación de la comunidad ofrecen acceso a **faucets de Testnet, exploradores y guías**.
 
 
-## Casos de Uso Reales de la Testnet
+## Casos de uso reales de Testnet
 
-### 1. Pruebas de Desarrollador (Billetera / Aplicación)
+### 1. Pruebas para desarrolladores (billetera o aplicación)
 
-- Conectarse a la Testnet de Zcash  
-- Solicitar TAZ a un faucet  
+- Conectarse a Testnet de Zcash  
+- Solicitar TAZ en un faucet  
 - Enviar transacciones blindadas  
 - Verificar la privacidad y la estabilidad de la interfaz de usuario  
 
-No se pierde ningún ZEC real, incluso si se producen errores.
+No se pierde ningún ZEC real, aunque se cometan errores.
 
-### 2. Pruebas de Integración de Exchanges
+### 2. Pruebas de integración con exchanges
 
 - Ejecutar un nodo de Testnet  
-- Utilizar endpoints JSON-RPC de Zebrad para procesar transacciones  
-- Probar la lógica automatizada de depósitos/retiros  
+- Usar endpoints JSON-RPC de Zebrad para procesar transacciones  
+- Probar la lógica automatizada de depósitos y retiros  
 
-Garantiza código de producción seguro y evita pérdidas financieras.
+Esto garantiza código seguro para producción y evita pérdidas financieras.
 
-### 3. Pruebas de Configuración de Minado
+### 3. Pruebas de configuración de minado
 
-- Utilizar plantillas de minado  
+- Usar plantillas de minado  
 - Probar la validación de bloques  
 - Observar las recompensas de minado (solo TAZ)  
 - Ajustar el rendimiento del minado  
 
-Evita tiempos de inactividad o pérdidas de ganancias al pasar a Mainnet.
+Así se evitan interrupciones o pérdidas de ganancias al pasar a Mainnet.
 
-### 4. Investigación Académica / de Protocolo
+### 4. Investigación académica y de protocolos
 
-Los investigadores pueden probar innovaciones como la **verificación sin estado**, la **optimización de pruebas zero-knowledge** u otros experimentos de protocolo mediante la Testnet.  
+Los investigadores pueden probar innovaciones como la **verificación sin estado**, la **optimización de pruebas zero-knowledge** y otros experimentos de protocolo en Testnet.  
 Los usuarios avanzados también pueden ejecutar **Testnets personalizadas o entornos regtest** para experimentos especializados.
 
 
-## Diferencias Clave Entre Mainnet y Testnet
+## Diferencias clave entre Mainnet y Testnet
 
-| Funcionalidad               | Mainnet           | Testnet                  |
-|-----------------------------|-----------------|--------------------------|
-| Valor de las monedas        | ZEC real         | TAZ (sin valor monetario)  |
-| Riesgo                      | Riesgo financiero | Seguro para pruebas         |
-| Actualizaciones de protocolo| Producción       | Activación temprana         |
-| Recompensas de minado       | Emisión real     | Solo recompensa de prueba   |
-| Utilidad de la red          | Transacciones activas| Pruebas y desarrollo  |
+| Característica        | Mainnet           | Testnet                    |
+|-----------------------|-------------------|----------------------------|
+| Valor de las monedas  | ZEC real        | TAZ (sin valor monetario) |
+| Riesgo                | Riesgo financiero | Segura para hacer pruebas  |
+| Actualizaciones de protocolo | Producción   | Activación anticipada      |
+| Recompensas de minado | Emisión real      | Solo recompensas de prueba |
+| Utilidad de la red    | Transacciones activas | Pruebas y desarrollo    |
 
-## Ideas Erróneas Comunes
+## Ideas erróneas frecuentes
 
-- **Las monedas de Testnet valen algo** -> Falso, los TAZ tienen valor cero.  
-- **Importa perder monedas de Testnet** -> Falso, no se pierde ningún valor real.  
-- **La Testnet y Mainnet son idénticas** -> Falso, la Testnet se reinicia con frecuencia y no está protegida económicamente como Mainnet.
+- **Las monedas de Testnet valen algo** -> Falso: TAZ no tienen ningún valor.  
+- **Perder monedas de Testnet tiene consecuencias** -> Falso: no se pierde ningún valor real.  
+- **Testnet y Mainnet son idénticas** -> Falso. Testnet se puede reiniciar y no cuenta con la misma seguridad económica que Mainnet.
 
 ---
 
-## ¿Qué Es TAZ?
+## ¿Qué es TAZ?
 
-**TAZ** es la versión de Testnet de las monedas de Zcash:  
+**TAZ** es la versión de Testnet de las monedas Zcash:  
 
-- No es dinero real; no puede intercambiarse por ZEC ni moneda fiat  
-- Se utiliza para pruebas, desarrollo y aprendizaje  
-- Sigue todas las reglas de Zcash: puede enviarse, minarse y utilizarse en direcciones blindadas  
-
-**Ejemplo:**  
-Un desarrollador puede enviar 100 TAZ desde una dirección de Testnet a otra para probar una función de billetera sin arriesgar ZEC reales.  
-
-Considera TAZ como **«dinero de juego» para la Testnet de Zcash**.
-
-
-## ¿Qué Son los Faucets?
-
-Un **faucet** es un servicio que entrega monedas TAZ gratuitas para realizar pruebas:
-
-- Normalmente son sitios web o API  
-- Los usuarios proporcionan una dirección de Testnet; el faucet envía una pequeña cantidad de TAZ  
-- Evita la necesidad de minar TAZ manualmente  
+- No es dinero real y no se puede cambiar por ZEC ni por moneda fiat  
+- Se usa para hacer pruebas, desarrollar y aprender  
+- Sigue todas las reglas de Zcash: se puede enviar, minar y usar en direcciones blindadas  
 
 **Ejemplo:**  
-1. Visita un faucet de Testnet (p. ej., [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/))  
+Un desarrollador puede enviar 100 TAZ de una dirección de Testnet a otra para probar una función de una billetera sin arriesgar ZEC real.  
+
+Piensa en TAZ como **«dinero de juguete» para Testnet de Zcash**.
+
+
+## ¿Qué son los faucets?
+
+Un **faucet** es un servicio que entrega monedas TAZ gratuitas para hacer pruebas:
+
+- Por lo general, son sitios web o API  
+- Los usuarios proporcionan una dirección de Testnet y el faucet envía una pequeña cantidad de TAZ  
+- Evita tener que minar TAZ manualmente  
+
+**Ejemplo:**  
+1. Visita un faucet de Testnet (por ejemplo, [fauzec.com](https://fauzec.com/) | [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz/))  
 2. Introduce tu dirección de Testnet  
 3. Solicita TAZ  
-4. Recibe TAZ al instante para comenzar las pruebas  
+4. Recibe TAZ cuando se confirme la transacción y empieza a hacer pruebas  
 
-**Por qué importa:**  
-- Pruebas seguras sin arriesgar ZEC  
-- Accesibilidad para principiantes y desarrolladores  
-- Creación rápida de prototipos para billeteras, exchanges y aplicaciones
+Los faucets aparecen y desaparecen. La página de [Faucets](/using-zcash/faucets) enumera los que conoce la wiki.
+
+**Por qué es importante:**  
+- Permite hacer pruebas seguras sin arriesgar ZEC  
+- Facilita el acceso a principiantes y desarrolladores  
+- Permite crear prototipos rápidamente para billeteras, exchanges y aplicaciones
 
 
 
@@ -146,17 +156,17 @@ Un **faucet** es un servicio que entrega monedas TAZ gratuitas para realizar pru
 
 ### Zkool
 
-- Billetera multicuenta para usuarios avanzados de Zcash  
-- Admite frases semilla [seed phrases], claves de visualización [viewing keys] y direcciones transparentes y blindadas  
+- Billetera con múltiples cuentas para usuarios avanzados de Zcash  
+- Admite frases semilla, claves de visualización y direcciones transparentes y blindadas  
 - Puede conectarse a Mainnet, Testnet o Regtest mediante nodos completos o servidores lightwallet
 
 ### Zingo!
 
-- Billetera móvil centrada en la privacidad y la simplicidad  
+- Billetera móvil centrada en la privacidad y la sencillez  
 - Admite direcciones blindadas y unificadas  
-- Actualizada para admitir protocolos de Testnet (incluida la Testnet de NU6)
+- Indica en la página de [Wallets](/using-zcash/wallets) que es compatible con Testnet
 
-## Habilitar la Testnet en las Billeteras
+## Cómo habilitar Testnet en billeteras
 
 ### Billetera Zkool
 
@@ -164,7 +174,7 @@ Un **faucet** es un servicio que entrega monedas TAZ gratuitas para realizar pru
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/XCGwwqLZILg"
-    title="Zkool Testnet"
+    title="Testnet de Zkool"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -173,8 +183,8 @@ Un **faucet** es un servicio que entrega monedas TAZ gratuitas para realizar pru
 
 **Consejos:**  
 - La billetera puede reiniciarse al cambiar de red  
-- Las cuentas de ZEC de Mainnet no se ven afectadas  
-- Utiliza un servidor lightwallet de Testnet si se te solicita
+- Las cuentas de Mainnet ZEC no se ven afectadas  
+- Si se te solicita, usa un servidor lightwallet de Testnet
 
 ### Billetera Zingo!
 
@@ -182,7 +192,7 @@ Un **faucet** es un servicio que entrega monedas TAZ gratuitas para realizar pru
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/To7WAkiBldA"
-    title="Zingo Testnet"
+    title="Testnet de Zingo"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
@@ -190,19 +200,26 @@ Un **faucet** es un servicio que entrega monedas TAZ gratuitas para realizar pru
 </div>
 
 
-Una vez habilitada, las billeteras pueden enviar y recibir TAZ, probar transacciones blindadas y experimentar de forma segura.
+Una vez habilitada, la billetera puede enviar y recibir TAZ, probar transacciones blindadas y experimentar de forma segura.
 
 
-## Después de Habilitar la Testnet
+## Después de habilitar Testnet
 
-- Las transacciones se comportan como en Mainnet, pero con **TAZ sin valor**  
-- Se pueden probar transacciones blindadas, múltiples direcciones y funcionalidades de privacidad  
-- Los desarrolladores pueden depurar y probar funcionalidades sin arriesgar ZEC reales
+- Las transacciones funcionan como en Mainnet, pero con **TAZ sin valor**  
+- Se pueden probar las transacciones blindadas, las direcciones múltiples y las funciones de privacidad  
+- Los desarrolladores pueden depurar y probar funcionalidades sin arriesgar ZEC real
 
 
-## Resumen Rápido
+## Resumen rápido
 
-- La **Testnet de Zcash** es un entorno sandbox seguro para crear, probar y experimentar  
-- Casos de uso: pruebas de desarrollador, pruebas de nodos, integración de exchanges, investigación y educación  
-- Se utilizan monedas **TAZ** en lugar de ZEC y no tienen valor real  
-- La Testnet es esencial antes de implementar funcionalidades en Mainnet
+- **Testnet de Zcash** es un entorno de pruebas seguro para crear, probar y experimentar  
+- Casos de uso: pruebas para desarrolladores, pruebas de nodos, integración con exchanges, investigación y educación  
+- Se usan **monedas TAZ** en lugar de ZEC y no tienen valor real  
+- Testnet es fundamental antes de implementar funcionalidades en Mainnet
+
+## Páginas relacionadas
+
+- [Faucets](/using-zcash/faucets): dónde obtener TAZ
+- [Wallets](/using-zcash/wallets): billeteras compatibles con Testnet
+- [Zebra Full Node](/zcash-tech/zebra-full-node): el nodo que debes ejecutar para Testnet
+- [Zcash Network Upgrades](/start-here/network-upgrades): qué se prueba antes de Mainnet

@@ -1,139 +1,79 @@
-# <img src="/content-images/shopping-cart-free-15-svgrepo-com-991c5b52e9.svg" width="24" height="24" alt="finance icon"/> Zcashで加盟店として支払いを受け付ける
+# Zcashで加盟店として支払いを受け付ける
 
-<span className="inline-flex items-center gap-[6px]">
-  <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
-  初級 - 5分
-</span>
+<span>初級 - 5分</span>
 
-## 要約
+店舗でZECを受け付けても、売上や顧客の購入内容、注文履歴を公開せずに済みます。公開型（transparent）ブロックチェーン（blockchain）では、誰でもこの3つすべてを読むことができます。シールドされた（shielded）Zcash paymentでは、誰が支払ったか、誰が受け取ったか、金額がいくらかは何も明らかにならないため、帳簿は自分だけのものです。
 
-- シールドされたアドレス（shielded address）を使って支払いを受け付けます
-- 顧客のトランザクション（transaction）データの公開を避けます
-- 注文追跡にはメモ（memo）またはオフチェーンシステムを使用します
-- ビジネス収益を非公開に保ちます
+このガイドは、事業内容を一般に公開せずに暗号資産を受け付けたいオンラインショップ、サービス提供者、小規模事業者向けです。
 
-<br/>
+## シールドされた支払い（payment）が加盟店に適している理由
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> これは誰のためのものですか？
+公開型ブロックチェーンでは、すべての販売が公開情報になります。支払いアドレスを知った人は誰でも、売上や最も忙しい日、リピーターの顧客を追跡でき、顧客の購入内容をその人のウォレット履歴の他の情報と結び付けることもできます。
 
-- オンライン加盟店
-- サービス提供者
-- 中小企業
-- 暗号資産に対応した店舗
+シールドされた（shielded）Zcash paymentsでは、送信者、受信者、金額が暗号化されます。顧客は購入内容を非公開にでき、競合他社がチェーンからあなたの収入を読み取ることもできません。
 
-<br/>
+## 必要なもの
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> 問題点
+- シールドされた（shielded）Zcashと統合アドレス（unified addresses）に対応するウォレット（Wallet）です。[ウォレット一覧](/wallets)をご覧ください。
+- 支払いの詳細を提示する方法です。少数の注文なら手作業で、多忙な店舗なら決済処理業者を利用します。
+- 支払いごとに注文を対応付ける簡単な方法です。
 
-従来の暗号資産による支払いでは、以下が公開されます。
-- 顧客の購入行動
-- 加盟店の収益
-- トランザクション履歴
+## 支払いを受け付ける方法
 
-これは以下につながります。
-- 顧客のプライバシー（privacy）の喪失
-- 競合情報の漏洩
-- 望まない財務情報の公開
+### ステップ1：支払いの流れを選ぶ
 
-<br/>
+週に数件の注文なら、ウォレットがあれば十分です。オンラインショップでは、請求書を作成し、支払いを確認してくれる処理業者を利用しましょう。[BTCPay Server Zcashプラグイン](/guides/btcpayserver-zcash-plugin)と、ウィキに掲載されている[支払い処理業者](/payment-processors)は、どちらもシールドされた支払いに対応しています。
 
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Zcashを使う理由
+### ステップ2：シールドされた受取アドレスを作成する
 
-Zcashにより、以下が可能になります。
-- 非公開の顧客支払い
-- 機密性の高い収益追跡
-- ビジネス活動の保護
+シールドされた受取先を含む統一アドレスを生成し、公開型アドレスとは分けて管理します。ウォレットで注文ごとに新しいアドレスを作成できる場合は、その機能を使いましょう。注文ごとに専用のアドレスを使えば、追加のツール（tools）を使わずに支払いを区別できます。
 
+### ステップ3：わかりやすい支払い手順を提示する
 
-<br/>
+注文ごとに、顧客に以下を伝えます。
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> 必要なもの
+- アドレス（address）。テキストとQRコードの両方で提示します
+- ZECでの正確な金額と、提示価格が有効な期間についての説明
+- メモ（memo）の追加を依頼する場合は、注文番号
 
-- シールドされたトランザクションに対応するZcashウォレット（wallet）
-- シンプルな支払いフロー（手動または統合型）
-- 任意：注文追跡システム
+### ステップ4：支払いを注文に紐付ける
 
+信頼性の高い順に、以下のいずれかの方法を使います。
 
-<br/>
+- 注文ごとに個別のアドレスを用意する
+- 注文ごとに固有の金額を設定する
+- 注文IDを記載したメモを使う（例：注文番号 #4821）
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> ステップバイステップガイド
+送信者にメモの追加は義務付けられていないため、メモだけに頼らないでください。
 
-### ステップ1：支払い用アドレスを設定する
+### ステップ5：支払いを確認する
 
-- シールドされた（z）アドレス（address）を生成します
-- 支払いの受取にはこのアドレスを使用します
+ウォレットまたは処理業者で、届いたシールドされた支払いを確認し、注文と照合します。Zcashでは約75秒ごとにブロック（block）が生成されます。発送前に必要な承認数を決め、高額な注文ではより多くの承認を求めましょう。
 
+### ステップ6：帳簿を管理する
 
-### ステップ2：支払い手順を表示する
+会計管理のために、帳簿を公開する必要はありません。ビューイングキー（viewing key）を使うと、会計担当者に入金の読み取り専用アクセスを付与でき、資金を使うことはできません。[記帳ガイド](/zcash-use-cases/keeping-records-with-shielded-zec)では、設定方法を説明しています。
 
-各トランザクションについて、以下を行います。
-- zアドレスを表示します
-- 支払い金額を提示します
-- 任意でメモの参照情報を含めます
+## 避けるべきよくある間違い
 
-### ステップ3：注文を追跡する
+- **公開型アドレスで支払いを受け付ける。** 金額と履歴が公開されます。
+- **トランザクションIDや支払いプルーフ（proof）を公開する。** プルーフを共有すると、顧客を特定の支払いに結び付けられることがあります。
+- **顧客の身元をオンチェーン（on-chain）データに結び付ける。** 注文の詳細は公開投稿ではなく、自社のシステムで管理しましょう。
+- **メモだけに頼る。** 顧客がメモを忘れることがあるため、注文ごとのアドレスまたは金額と組み合わせましょう。
+- **シールドされた売上を公開型アドレスに送る。** 資金を移動するときに金額が公開されます。
 
-以下を使用します。
-- メモ（例：注文ID）
-- またはオフチェーン追跡（データベース、スプレッドシート）
-
-
-例：
-- 注文 #4821
-
-
-### ステップ4：支払いを確認する
-
-- 受信したシールドされたトランザクションを監視します
-- メモまたは金額を注文と照合します
-
-
-### ステップ5：プライバシー保護を維持する
-
-- 可能であれば、アドレスを公開の場で再利用しないでください
-- トランザクション履歴を公開しないでください
-- 必要に応じて、異なる事業部門ごとにウォレットを分けてください
-
-
-<br/>
-
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> 避けるべきよくある間違い
-
-- 支払いに公開型（transparent）アドレスを使用する  
-- トランザクションのプルーフ（proof）を公開する  
-- 顧客の身元をブロックチェーン（blockchain）データに結び付ける  
-- 支払いを適切に追跡しない  
-
-
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> 結果
-
-以下が可能になります。
-- 非公開で支払いを受け付ける
-- 顧客を保護する
-- ビジネスデータの機密性を保つ
-
-
-<br/>
-
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> 関連
-
+## 関連項目
 
 - [ウォレット](/wallets)
-- [あなたのZcash支払いを閲覧できる人](/start-here/who-can-see-your-zcash-payment)
+- [支払い処理業者](/payment-processors)
+- [あなたのZcash payment](/start-here/who-can-see-your-zcash-payment)を見られるのは誰ですか
 
-<br/>
+## 進捗
 
-## <img src="/content-images/progress-arrows-svgrepo-com-aad76739e5.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="progress icon"/> 進捗
+**ステップ4 / 8**
 
-**6ステップ中のステップ4**
-
-これで、ビジネス向けの非公開支払いフローを実行できます。
-
-<br/>
+これで、ビジネス向けにプライベートな支払いの流れを運用できます。
 
 ## 次のステップ
 
-- [非公開のコミュニティトレジャリーを運営する](/zcash-use-cases/private-community-treasury)
-<br/>
+- [プライベートなコミュニティトレジャリーを運営する](/zcash-use-cases/private-community-treasury)

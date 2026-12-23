@@ -2,146 +2,131 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# العقد الكاملة
+# العقد الكاملة (Full Nodes)
 
-## الخلاصة
+## خلاصة
 
-- تحتفظ العقدة الكاملة بنسخة كاملة من سلسلة الكتل الخاصة بـ Zcash وتتحقق من كل كتلة ومعاملة جديدتين وفقاً لقواعد الإجماع.
-- Zebra (`zebrad`) هي العقدة التي ينبغي تثبيتها اليوم. Zakura هو تطبيق ثانٍ متفرع من Zebra.
-- تم إيقاف zcashd. وقد وصل توقفه عند نهاية الدعم في 18 يوليو 2026 عند ارتفاع الكتلة 3417100، ولم تعد تلك العقد تبدأ التشغيل.
-- أصبحت العقدة والمحفظة الآن برنامجين منفصلين. يعمل [Zallet](https://github.com/zcash/zallet) مع عقدة ويحتفظ بالمفاتيح.
-- يمنحك تشغيل عقدتك الخاصة تحققاً مستقلاً ويلغي الحاجة إلى الثقة بخادم شخص آخر.
+- تحتفظ العقدة الكاملة بنسخة كاملة من سلسلة كتل Zcash، وتتحقق من كل كتلة ومعاملة جديدة وفق قواعد الإجماع.
+- Zebra (`zebrad`) هي العقدة التي ينبغي تثبيتها اليوم. Zakura تنفيذ ثانٍ متفرّع من Zebra.
+- أُحيلت zcashd إلى التقاعد. وقد بلغ برنامجها حد الإيقاف عند انتهاء الدعم في 18 July 2026 عند ارتفاع الكتلة 3417100، ولم تعد تلك العقد تبدأ التشغيل.
+- أصبحت العقدة والمحفظة برنامجين منفصلين. تعمل [Zallet](https://github.com/zcash/zallet) على عقدة، وتحتفظ بالمفاتيح.
+- يمنحك تشغيل عقدتك الخاصة تحققًا مستقلًا ويزيل الحاجة إلى الوثوق بخادم شخص آخر.
 
-## الشرح الأساسي
 
-العقدة الكاملة هي برنامج يشغّل نسخة كاملة من سلسلة كتل عملة مشفرة، مما يتيح لك الوصول إلى ميزات البروتوكول.
+## الإصدارات وترقيات الشبكة
 
-وهي تحتفظ بسجل كامل لكل معاملة حدثت منذ التكوين، ولذلك تستطيع التحقق من صحة المعاملات والكتل الجديدة التي تُضاف إلى سلسلة الكتل.
+ثبّت دائمًا **أحدث إصدار** من صفحة الإصدارات الخاصة بالمشروع GitHub. تتوقف إصدارات Zebra وZakura عن العمل على Mainnet عند ارتفاع كتلة مدمج لانتهاء الدعم (غالبًا بعد بضعة أسابيع فقط من الإصدار)، لذا يصبح رقم الإصدار المنقول من دليل قديمًا.
+
+- إصدارات [Zebra](https://github.com/ZcashFoundation/zebra/releases)
+- إصدارات [Zakura](https://github.com/zakura-core/zakura/releases)
+
+> **ترقية NU8**  
+> تُفعَّل NU8 على Mainnet عند الكتلة **3,685,000** (حوالي 03:22 UTC في 17 December 2026).  
+> - تدعمها Zebra 8.0.0 والإصدارات الأحدث. يجب أن تشغّل عقد Mainnet إصدارًا يدعم NU8 لمتابعة سلسلة الإجماع بعد ذلك الارتفاع.  
+> - تدعمها Zakura 1.10.0 والإصدارات الأحدث.  
+>  
+> تضيف NU8 معاملات V7 ومدفوعات شفافة ما بعد الكم (تواقيع Bonsai). لا يزال بالإمكان نقل الأموال الموجودة بالفعل في Sapling إلى الخارج، لكن لا يمكن إدخال قيمة جديدة إلى المجمّع Sapling.  
+>  
+> **قاعدة البيانات (Zebra):** تنقل Zebra 8.0.0 قاعدة بيانات الحالة من التنسيق v29 إلى v30 عند التشغيل الأول (ولا يلزم إعادة المزامنة). النقل باتجاه واحد — لا تستطيع الإصدارات الأقدم قراءة v30. أنشئ نسخة احتياطية من `state/v29` (خارج مجلد ذاكرة التخزين المؤقت) قبل الترقية. تتطلب الترقية مباشرة من Zebra 6.x إعادة مزامنة كاملة.  
+>  
+> راجع صفحات الإصدارات أعلاه لمعرفة الإصدار الحالي وأي مواعيد لاحقة لانتهاء الدعم.
+
+## شرح أساسي
+
+العقدة الكاملة برنامج يشغّل نسخة كاملة من سلسلة كتل عملة مشفرة، ما يتيح لك الوصول إلى مزايا البروتوكول.
+
+وتحتفظ بسجل كامل لكل معاملة حدثت منذ التكوين، ولذلك تستطيع التحقق من صحة المعاملات والكتل الجديدة التي تُضاف إلى سلسلة الكتل.
 
 ## تطبيقات العقد
 
 ### Zebra
 
-Zebra هو تطبيق مستقل وجاهز للإنتاج لعقدة كاملة من بروتوكول Zcash، أنشأته Zcash Foundation وكُتب بلغة Rust. وبما أن zcashd قد تم إيقافه، فإن Zebra (`zebrad`) هي العقدة الكاملة الموصى بها للنشرات الجديدة.
+Zebra تطبيق مستقل وجاهز للإنتاج لعقدة كاملة لبروتوكول Zcash، أنشأته Zcash Foundation وكُتب بلغة Rust. وبما أن zcashd أُحيلت إلى التقاعد، فإن Zebra (`zebrad`) هي العقدة الكاملة الموصى بها لعمليات النشر الجديدة.
 
-يتحقق Zebra من الكتل والمعاملات، ويشارك في شبكة الند للند، ويوفر واجهة RPC للتطبيقات. أصبحت المحفظة مكوناً منفصلاً الآن: يعمل [Zallet](https://github.com/zcash/zallet) مع عقدة Zebra ويتعامل مع المفاتيح والأرصدة. وهذا يحل محل zcashd، الذي كان يجمع العقدة والمحفظة في عملية واحدة.
+تتحقق Zebra من الكتل والمعاملات، وتشارك في شبكة الند للند، وتوفر واجهة RPC للتطبيقات. والمحفظة مكوّن منفصل: تعمل [Zallet](https://github.com/zcash/zallet) على عقدة Zebra وتتولى المفاتيح والأرصدة. وهذا يحل محل zcashd، الذي كان يجمع العقدة والمحفظة في عملية واحدة.
 
-ولخدمة المحافظ الخفيفة المحمية، تعمل العقدة إلى جانب مفهرس، إما [lightwalletd](https://github.com/zcash/lightwalletd) الراسخ أو [Zaino](https://zechub.wiki/zcash-tech/zaino) الأحدث.
+لتقديم الخدمة للمحافظ الخفيفة المحمية، تعمل العقدة إلى جانب مفهرس، إما [lightwalletd](https://github.com/zcash/lightwalletd) الراسخ أو [Zaino](/zcash-tech/zaino) الأحدث.
 
-احرص على قراءة كتاب Zebra للحصول على تعليمات الإعداد، وانضم إلى خادم البحث والتطوير Discord للحصول على الدعم.
-
-[GitHub](https://github.com/ZcashFoundation/zebra/)
-
-[كتاب Zebra](https://zebra.zfnd.org)
-
-اطّلع على [Zebra العقدة الكاملة](/zcash-tech/zebra-full-node) لمعرفة خطوات التثبيت والإعداد ومتطلبات الأجهزة.
+[GitHub](https://github.com/ZcashFoundation/zebra/)  
+[كتاب Zebra](https://zebra.zfnd.org)  
+[Zebra العقدة الكاملة](/zcash-tech/zebra-full-node) — خطوات التثبيت والإعداد ومتطلبات الأجهزة
 
 ### Zakura
 
-Zakura هو عقدة كاملة ثانية متوافقة مع الإجماع، متفرعة من Zebra وطورتها Valar Group بالتعاون مع Project Tachyon. وهي تتبع قواعد البروتوكول نفسها وتضيف مزامنة أسرع وتقليماً للكتل وطبقة توافق RPC لـ zcashd. راجع [Zakura العقدة](/zcash-tech/zakura-node).
+Zakura عقدة كاملة ثانية متوافقة مع الإجماع، متفرعة من Zebra وطورتها Valar Group بالتعاون مع Project Tachyon. وهي تتبع قواعد البروتوكول نفسها، وتضيف مزامنة أسرع وتشذيب الكتل وطبقة توافق RPC لـ zcashd. راجع عقدة [Zakura](/zcash-tech/zakura-node).
 
-### zcashd (مُوقَف)
+### zcashd (متقاعدة)
 
-> **ملاحظة:** تم إيقاف zcashd. أعلنت Electric Coin Company [إيقاف الدعم](https://z.cash/support/zcashd-deprecation/)، ووصل التوقف التلقائي عند نهاية الدعم في 18 يوليو 2026 عند ارتفاع الكتلة 3417100. توقفت كل عقدة zcashd 6.20.0 غير معدلة عند ذلك الارتفاع وترفض إعادة التشغيل، ولا يدعم البرنامج NU6.3. استخدم Zebra. إذا كنت تحتفظ بـ zcashd `wallet.dat`، فاتبع [دليل الترحيل: zcashd إلى zebrad/Zallet](https://zechub.wiki/guides/migration-guide-zcashd-to-zebrad-zallet).
+> **ملاحظة:** أُحيلت zcashd إلى التقاعد. وقد Electric Coin Company [أعلنتا الإهمال](https://z.cash/support/zcashd-deprecation/)، وبلغ الإيقاف التلقائي عند انتهاء الدعم حدّه في 18 July 2026 عند ارتفاع الكتلة 3417100. أُغلقت كل عقدة zcashd 6.20.0 غير معدّلة عند ذلك الارتفاع وترفض إعادة التشغيل. لا يدعم البرنامج NU6.3. استخدم Zebra. إذا كنت تملك zcashd `wallet.dat`، فاتبع [دليل الترحيل: zcashd إلى zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
-كانت zcashd هي تطبيق العقدة الكاملة الأصلي لـ Zcash، وقد طورتها وصانتها Electric Coin Company. يُحتفظ بتعليمات البناء أدناه كمرجع ولمشغلي العقد الذين ينتقلون بعيداً عن zcashd.
+كانت zcashd التطبيق الأصلي للعقدة الكاملة الخاصة بـ Zcash، وقد طورتها وصانتها Electric Coin Company. ولم يعد استخدامها ممكنًا على الشبكة الرئيسية.
 
-توفّر zcashd مجموعة من واجهات API عبر واجهة RPC الخاصة بها. وتوفّر واجهات API هذه وظائف تسمح للتطبيقات الخارجية بالتفاعل مع العقدة.
-
-يُعد [lightwalletd](https://github.com/zcash/lightwalletd) مثالاً على تطبيق يستخدم عقدة كاملة لتمكين المطورين من بناء محافظ خفيفة محمية ومتوافقة مع الأجهزة المحمولة وصيانتها دون الحاجة إلى التفاعل مباشرةً مع zcashd.
-
-[القائمة الكاملة لأوامر RPC المدعومة](https://zcash.github.io/rpc/)
-
-[كتاب zcashd](https://zcash.github.io/zcash/)
-
-#### تشغيل عقدة (Linux)
-
-- تثبيت التبعيات
-
-      sudo apt update
-
-      sudo apt-get install \
-      build-essential pkg-config libc6-dev m4 g++-multilib \
-      autoconf libtool ncurses-dev unzip git python3 python3-zmq \
-      zlib1g-dev curl bsdmainutils automake libtinfo5
-
-- استنسخ أحدث إصدار، ثم نفّذ checkout والإعداد والبناء:
-
-      git clone https://github.com/zcash/zcash.git
-
-      cd zcash/
-
-      git checkout v5.4.1
-      ./zcutil/fetch-params.sh
-      ./zcutil/clean.sh
-      ./zcutil/build.sh -j$(nproc)
-
-- مزامنة سلسلة الكتل (قد تستغرق عدة ساعات)
-
-    لبدء العقدة، شغّل:
-
-      ./src/zcashd
-
-- تُخزَّن المفاتيح الخاصة في ~/.zcash/wallet.dat
-
-[دليل zcashd على Raspberry Pi](https://zechub.notion.site/Raspberry-Pi-4-a-zcashd-full-node-guide-6db67f686e8d4b0db6047e169eed51d1)
+[كتاب zcashd](https://zcash.github.io/zcash/) (تاريخي)  
+[توثيق RPC](https://zcash.github.io/rpc/) (تاريخي)
 
 ## الآثار العملية
 
 ### الشبكة
 
-من خلال تشغيل عقدة كاملة، تساعد في تعزيز شبكة zcash عبر دعم لامركزيتها.
+من خلال تشغيل عقدة كاملة، تساعد على تقوية شبكة Zcash بدعم لامركزيتها. ويساعد ذلك على منع السيطرة العدائية ويحافظ على قدرة الشبكة على الصمود أمام بعض أشكال التعطيل.
 
-يساعد ذلك في منع السيطرة العدائية والحفاظ على مرونة الشبكة في مواجهة بعض أشكال التعطيل.
-
-تكشف موزعات DNS قائمة بعقد موثوقة أخرى عبر خادم مدمج. وهذا يسمح للمعاملات بالانتشار في جميع أنحاء الشبكة. تعمل موزعات Zcash Foundation باستخدام [Zeeder](https://github.com/ZcashFoundation/zeeder)، وهو موزّع DNS مكتوب بلغة Rust حلّ محل موزّع dnsseeder المعتمد على CoreDNS. تُنشر صوره باسم `zfnd/zeeder`؛ ويجري إيقاف الاسم الأقدم `zfnd/dnsseeder`.
+تتيح خوادم DNS seeders قائمة بعقد أخرى موثوقة. وتشغّل خوادم seeders التابعة لـ Zcash Foundation برنامج [Zeeder](https://github.com/ZcashFoundation/zeeder)، وهو خادم DNS seeder مكتوب بلغة Rust حل محل dnsseeder المستند إلى CoreDNS. تُنشر صوره باسم `zfnd/zeeder`، ويجري إيقاف الاسم الأقدم `zfnd/dnsseeder`.
 
 ### إحصاءات الشبكة
 
-هذه منصات نموذجية تتيح الوصول إلى بيانات شبكة Zcash:
+أمثلة على منصات تتيح الوصول إلى بيانات شبكة Zcash:
 
-[Zcash مستكشف الكتل](https://mainnet.zcashexplorer.app)
+- لوحة معلومات [ZecHub](https://zechub.wiki/dashboard)
+- إحصاءات سلسلة [ZecHub](https://zechub.wiki/chain-stats)
+- [ZEC Stats](https://zecstats.com/)
+- بيانات شبكة [Coin Metrics](https://docs.coinmetrics.io/network-data/network-data-overview)
 
-[Coin Metrics بيانات الشبكة](https://docs.coinmetrics.io/network-data/network-data-overview) — توثيق المقاييس وروابط إلى التغطية الحالية للأصول.
-
-يمكنك أيضاً المساهمة في تطوير الشبكة عبر إجراء الاختبارات أو اقتراح تحسينات جديدة وتقديم المقاييس.
+يمكنك أيضًا المساهمة بتشغيل الاختبارات أو اقتراح التحسينات أو توفير المقاييس.
 
 ### التعدين
 
-يحتاج المعدنون إلى عقد كاملة للوصول إلى جميع أوامر RPC المتعلقة بالتعدين، مثل getblocktemplate وgetmininginfo.
+يحتاج المعدّنون إلى عقدة كاملة للوصول إلى واجهات RPC المرتبطة بالتعدين، مثل `getblocktemplate` و`getmininginfo`.
 
-يتيح zcashd أيضاً التعدين إلى coinbase محمي. ولدى المعدنين ومجمعات التعدين خيار التعدين مباشرةً لتجميع ZEC محمية في عنوان z افتراضياً.
-
-اقرأ [دليل التعدين](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) أو انضم إلى صفحة منتدى المجتمع الخاصة بـ [Zcash المعدنين](https://forum.zcashcommunity.com/c/mining/13).
+اقرأ [دليل التعدين](https://zcash.readthedocs.io/en/latest/rtd_pages/zcash_mining_guide.html) أو انضم إلى قسم منتدى المعدّنين [Zcash](https://forum.zcashcommunity.com/c/mining/13).
 
 ### الخصوصية
 
-يتيح لك تشغيل عقدة كاملة التحقق بشكل مستقل من جميع المعاملات والكتل على شبكة Zcash.
+يتيح لك تشغيل عقدة كاملة التحقق بشكل مستقل من جميع المعاملات والكتل على شبكة Zcash، ويجنبك بعض مخاطر الخصوصية المرتبطة بخدمات الجهات الخارجية.
 
-يجنبك تشغيل عقدة كاملة بعض مخاطر الخصوصية المرتبطة باستخدام خدمات طرف ثالث للتحقق من المعاملات نيابةً عنك.
+يمكنك أيضًا الاتصال بالشبكة عبر [Tor](https://zcash.github.io/zcash/user/tor.html)، ما يتيح لمستخدمين آخرين الوصول إلى عقدتك عبر عنوان `.onion`.
 
-كما يتيح استخدام عقدتك الخاصة الاتصال بالشبكة عبر [Tor](https://zcash.github.io/zcash/user/tor.html).
-ولهذا ميزة إضافية تتمثل في السماح لمستخدمين آخرين بالاتصال بعقدتك بشكل خاص عبر عنوان .onion الخاص بها.
+## أخطاء شائعة
 
-## الأخطاء الشائعة
+- بناء zcashd باتباع تعليمات قديمة وتوقع تشغيل عقدة صالحة. تتوقف تلك الملفات التنفيذية عند ارتفاع الإهمال.
+- تشغيل عقدة وافتراض أن محفظتك على الهاتف المحمول تستخدمها الآن. تواصل المحفظة الخفيفة مع الخادم الذي أُعدت عليه إلى أن توجهها إلى عقدتك الخاصة. راجع [عقد المحافظ الخفيفة](/zcash-tech/lightwallet-nodes).
+- تشغيل `zebrad` وحدها وتوقع اتصال المحافظ الخفيفة. تحتاج العقدة إلى مفهرس بجانبها، إما lightwalletd أو [Zaino](/zcash-tech/zaino).
+- البحث عن واجهات RPC الخاصة بالمحفظة على العقدة. انتقلت المفاتيح والأرصدة إلى Zallet.
 
-- بناء zcashd باستخدام التعليمات أعلاه وتوقع عقدة تعمل. تتوقف تلك الملفات التنفيذية عند ارتفاع الإيقاف.
-- تشغيل عقدة وافتراض أن محفظتك المحمولة تستخدمها الآن. تستمر المحفظة الخفيفة في الاتصال بأي خادم مُعَدّة لاستخدامه حتى توجّهها إلى خادمك الخاص. راجع [عقد Lightwallet](/zcash-tech/lightwallet-nodes).
-- تشغيل `zebrad` فقط وتوقع اتصال المحافظ الخفيفة. تحتاج العقدة إلى مفهرس بجانبها، إما lightwalletd أو [Zaino](/zcash-tech/zaino).
-- البحث عن واجهات RPC للمحفظة في العقدة. انتقلت المفاتيح والأرصدة إلى Zallet.
+## أدلة ذات صلة
 
-## صفحات ذات صلة
+**الإعداد والخيارات**
+- [Zebra العقدة الكاملة](/zcash-tech/zebra-full-node) — تثبيت العقدة الموصى بها وإعدادها وتشغيلها
+- [تشغيل عقدة كاملة على Raspberry Pi 4 (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
+- [عقدة كاملة محصّنة Zebra](/guides/hardened-zebrad) — عزل systemd
+- [مجموعة Z3](/zcash-tech/z3-stack) — حزمة Zebra + Zallet (+ Zaino اختياري)
+- [تشغيل خدمات Zcash على NixOS](/guides/zcash-nixos)
+- [عقدة Zakura](/zcash-tech/zakura-node)
 
-- [Zebra العقدة الكاملة](/zcash-tech/zebra-full-node) - تثبيت العقدة الموصى بها وإعدادها وتشغيلها
-- [Zakura العقدة](/zcash-tech/zakura-node) - تطبيق العقدة الثاني، المتفرع من Zebra
-- [عقد المحافظ الخفيفة](/zcash-tech/lightwallet-nodes) - الخوادم التي تستعلم منها المحافظ الخفيفة
-- [Zaino](/zcash-tech/zaino) - المفهرس Rust الذي يخدم المحافظ الخفيفة
-- [Zinder](/zcash-tech/zinder) - المفهرس التجريبي لـ Zcash Foundation الخاص بـ Zebra وZakura
-- [تشغيل خدمات Zcash على NixOS](/guides/zcash-nixos) - Zebra وZakura والمفهرسات بوصفها خدمات NixOS معزولة باستخدام zcash.nix
-- [Zcash مزامنة المحفظة](/zcash-tech/zcash-wallet-syncing) - سبب عمل المزامنة بهذه الطريقة
+**الترحيل والتشغيل**
+- [دليل الترحيل: zcashd إلى zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet)
+- [دليل عملي: RPC لعقدة Zcash وفهرسة سلسلة الكتل](/guides/zcash-node-rpc-and-indexing)
+- [Zcash Stack](/guides/zcash-stack) — عمليات النشر باستخدام Kubernetes / Docker Compose
 
-## تعلّم المزيد
+**مكونات ذات صلة**
+- [عقد المحافظ الخفيفة](/zcash-tech/lightwallet-nodes)
+- [Zaino](/zcash-tech/zaino)
+- [Zinder](/zcash-tech/zinder)
+- [Zallet](/zcash-tech/zallet)
+- [Zcash مزامنة المحافظ](/zcash-tech/zcash-wallet-syncing)
+- [Zcash دليل التعدين](/using-zcash/zcash-mining-guide)
 
-اقرأ [وثائق الدعم](https://zcash.readthedocs.io/en/latest/)
+## مزيد من التعلّم
 
-انضم إلى [Discord الخادم](https://discord.gg/zcash) أو تواصل معنا على [X](https://X.com/ZecHub)
+- [وثائق الدعم](https://zcash.readthedocs.io/en/latest/)
+- خادم [Discord](https://discord.gg/zcash)
+- [X](https://x.com/ZecHub)

@@ -1,123 +1,117 @@
-# Ìmúwádìí Aládàáni fún Ìwífún
+# Ìwádìí Ìsọfúnni Àṣírí (Private information retrieval)
 
-## Ní ṣókí
+## Ní Ṣókí (TL;DR)
 
-- Ìbéèrè Aládàáni fún Gbigba Ìwífún (Private information retrieval), tàbí PIR, máa ń jẹ́ kí ẹ̀rọ gba ohun kan ṣoṣo láti inú àkójọ dátà olupin kan láìjẹ́ kí olupin mọ ohun tí a béèrè fún
-- Zcash nílò èyí nítorí pé Àpò Owó aládàáni kò lè béèrè lọ́wọ́ olupin pé àwọn Ìṣípò Owó wo ni tirẹ̀ láìfi ara rẹ̀ hàn
-- Lónìí, àwọn Àpò Owó máa ń gba dátà púpọ̀ sí i wọlé, wọ́n sì máa ń ṣàyẹ̀wò rẹ̀ ju bí wọ́n ṣe nílò lọ, èyí sì jẹ́ ìdí pàtàkì tí ìmúṣiṣẹpọ̀ fi ń lọ lọ́ra
-- PIR yóò jẹ́ kí Àpò Owó gba dátà tirẹ̀ nìkan ní ọ̀nà aládàáni, kí ó sì mú ìdènà yẹn kúrò nígbà tí ó ń pa Àṣírí mọ́
-- Ó jẹ́ agbègbè ìwádìí tó ń lọ lọ́wọ́ fún Zcash, ó lágbára nínú èrò, wọ́n sì ń mú un ṣeé lò fún àwọn Àpò Owó gidi
-- Ìfihàn tó ń ṣiṣẹ́ ti wà tẹ́lẹ̀: [ZecBlock Private](https://private.zecblock.com) ni olùṣàwárí Búlọ́ọ̀kù Zcash àkọ́kọ́ tó dá lórí PIR ní kíkún (Àwọn Ìṣípò Owó, àwọn Búlọ́ọ̀kù, àti Àwọn Àdírẹ́sì Zcash)
-
-## Ta ni èyí wúlò fún
-
-- Ẹnikẹ́ni tó ti ṣe kàyéfì nípa bí Àpò Owó aládàáni ṣe ń rí àwọn owó tirẹ̀ láìsọ èyí tí wọ́n jẹ́ di mímọ̀
-- Àwọn ẹni tuntun tó ń rí PIR lẹ́gbẹ̀ẹ́ iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì Zcash léraléra
-- Àwọn olùkà tó fẹ́ kọ́kọ́ lóye èrò náà, lẹ́yìn náà kí wọ́n wo cryptography tó wà lẹ́yìn rẹ̀
-- Ẹnikẹ́ni tó nífẹ̀ẹ́ sí aṣàwárí Búlọ́ọ̀kù tó dá lórí PIR tó ń ṣiṣẹ́
+- Ìwádìí Ìsọfúnni Àṣírí (Private information retrieval), tàbí PIR, ń jẹ́ kí ẹ̀rọ kan gbé ohun kan wá láti inú ìpamọ́ dátà (database) sẹ́fà kan láìjẹ́ kí sẹ́fà náà mọ ohun tí a béèrè fún
+- Zcash nílò èyí nítorí pé Àpò Owó àṣírí kan kò lè béèrè lọ́wọ́ sẹ́fà kan àwọn Ìṣípò Owó (transaction) wo ni tirẹ̀ láìjẹ́ kí ara rẹ̀ hàn
+- Lónìí àwọn Àpò Owó ń gba àti ń ṣàyẹ̀wò dátà tí ó pọ̀ gan-an ju èyí tí wọ́n nílò lọ, èyí sì jẹ́ ìdí pàtàkì kan tí ìṣiṣẹ́pọ̀ (syncing) fi ń lọ lọ́ra
+- PIR yóò jẹ́ kí Àpò Owó kan gba dátà tirẹ̀ nìkan ní àṣírí, yóò sì mú ìdíwọ́ yẹn kúrò nígbà tí ó ń pa àṣírí mọ́
+- Ó jẹ́ pápá ìwádìí tí ń lọ lọ́wọ́ fún Zcash, ó lágbára ní ìmọ̀-ìrònú, a sì ń ṣiṣẹ́ láti mú kí ó wúlò fún àwọn Àpò Owó gidi
+- Àfihàn alààyè ti wà tẹ́lẹ̀: [ZecBlock Private](https://private.zecblock.com) ni olùṣàwárí Búlọ́ọ̀kù (block explorer) àkọ́kọ́ tí ó kún fún Zcash tí ó dá lórí PIR (àwọn Ìṣípò Owó, àwọn Búlọ́ọ̀kù, àti àwọn Àdírẹ́sì Kírípítò)
 
 ## Ìṣòro tí PIR ń yanjú fún Zcash
 
-Zcash ń fi ẹni tí ìṣípò owó kan jẹ́ pamọ́. Àṣírí yìí dá ìbéèrè tó ṣòro díẹ̀ sílẹ̀: Bí Nẹ́tíwọ́ọ̀kì kò bá lè rí àwọn ìṣípò owó tó jẹ́ tìrẹ, báwo ni Àpò Owó tìrẹ ṣe máa rí wọn?
+Zcash ń fi ẹni tí Ìṣípò Owó kan jẹ́ fún pamọ́. Àṣírí yẹn ń dá ìbéèrè tí kò rọrùn sílẹ̀: bí Nẹ́tíwọ́ọ̀kì kò bá lè rí àwọn Ìṣípò Owó tí ó jẹ́ tìrẹ, báwo ni Àpò Owó rẹ fúnra rẹ̀ yóò ṣe rí wọn?
 
-Lónìí, ìdáhùn náà rọrùn ṣùgbọ́n ó le. Àpò Owó kò lè béèrè lọ́wọ́ sẹ́fà pé àwọn ìṣípò owó wo ni tèmi, nítorí ìbéèrè yẹn yóò ṣí ohun tí Zcash ń gbìyànjú láti fi pamọ́ payá. Nítorí náà, Àpò Owó máa ń gba dátà púpọ̀, ó sì máa ń dán ohun kọ̀ọ̀kan wò lórí ẹ̀rọ fúnra rẹ̀ láti mọ ohun tó jẹ́ tirẹ̀. Ó ń ṣiṣẹ́, ó sì ń pa Àṣírí mọ́, ṣùgbọ́n ó lọ díẹ̀díẹ̀, ó sì gba agbára ẹ̀rọ púpọ̀. Ṣíṣàyẹ̀wò yìí jẹ́ ọ̀kan lára àwọn ìdí pàtàkì tí mímúṣiṣẹpọ̀ Àpò Owó fi lè lọ díẹ̀díẹ̀.
+Lónìí, ìdáhùn náà jẹ́ èyí tí ó tààrà. Àpò Owó kan kò lè béèrè lọ́wọ́ sẹ́fà kan pé àwọn Ìṣípò Owó wo ni tèmi, nítorí pé ìbéèrè yẹn yóò fi hàn ní pàtó ohun tí Zcash ń gbìyànjú láti fi pamọ́. Nítorí náà, dípò èyí, Àpò Owó náà ń gba ọ̀pọ̀lọpọ̀ dátà wá, ó sì ń dán ohun kọ̀ọ̀kan wò ní ẹ̀rọ náà fúnra rẹ̀ láti rí èyí tí ó jẹ́ tirẹ̀. Ó ń ṣiṣẹ́, ó sì ń pa àṣírí mọ́, ṣùgbọ́n ó lọ lọ́ra, ó sì wúwo. Ìṣàyẹ̀wò yìí jẹ́ ọ̀kan nínú àwọn ìdí pàtàkì tí ìṣiṣẹ́pọ̀ Àpò Owó fi lè dàbí ẹni tí ó lọ lọ́ra.
 
-Ọ̀nà tó dára jù lọ ni kí Àpò Owó lè béèrè lọ́wọ́ sẹ́fà fún dátà tirẹ̀ gan-an, kí ó sì gbà á láìjẹ́ kí sẹ́fà mọ ohun tí a béèrè fún. Ìyẹn gan-an ni ìmúwádìí aládàáni fún ìwífún ń pèsè.
+Ohun tí ó dára jùlọ yóò jẹ́ ọ̀nà kan tí Àpò Owó yóò fi béèrè lọ́wọ́ sẹ́fà kan fún dátà tirẹ̀ gan-an, kí ó sì gbà á, láìjẹ́ kí sẹ́fà náà mọ ohun tí a béèrè rárá. Ìyẹn gan-an ni Ìwádìí Ìsọfúnni Àṣírí ń pèsè.
 
 ## Kí ni PIR
 
-Ìmúwádìí aládàáni fún ìwífún jẹ́ ọ̀nà cryptographic tó ń jẹ́ kí oníbàárà ka àkọsílẹ̀ kan láti inú ibi ìpamọ́ data sẹ́fà láìsọ fún sẹ́fà àkọsílẹ̀ tí ó kà.
+Ìwádìí Ìsọfúnni Àṣírí jẹ́ ọ̀nà ìmọ̀-ìṣàmìpamọ́ (cryptographic) kan tí ó ń jẹ́ kí oníbàárà kan kà ẹ̀ka kan láti inú ìpamọ́ dátà sẹ́fà kan láìfi hàn fún sẹ́fà náà ẹ̀ka tí ó kà.
 
-Fojú inú wo ibi ìkàwé kan tí o ti lè gba ìwé pàtó tí o fẹ́, ṣùgbọ́n ẹni tó ń bójú tó ibi ìkàwé náà kò mọ ìwé tí ó fún ọ. O gba ohun tí o béèrè, ìfẹ́ rẹ sì wà ní ìkọ̀kọ̀. PIR ni ẹ̀dà ìṣirò ti èrò yìí, tí a lè lò fún ibi ìpamọ́ data èyíkéyìí.
+Fojú inú wò ó: ilé-ìkàwé kan níbi tí ìwọ lè gba ìwé gan-an tí ìwọ fẹ́, ṣùgbọ́n olùtọ́jú ilé-ìkàwé kò mọ ìwé tí wọ́n fún ọ rárá. Ìwọ gba ohun tí ìwọ fẹ́, ìfẹ́ rẹ sì wà ní àṣírí. PIR ni ẹ̀dà ìṣirò ti èrònǹgbà yẹn, tí a ń lò fún ìpamọ́ dátà èyíkéyìí.
 
-A ti ń kẹ́kọ̀ọ́ èrò yìí nínú cryptography fún ọ̀pọ̀lọpọ̀ ọdún. Chor, Goldreich, Kushilevitz, àti Sudan ni wọ́n kọ́kọ́ gbé e kalẹ̀ ní 1995, níbi tí wọ́n ti ṣàpèjúwe ọ̀nà tó ń lo ọ̀pọ̀ sẹ́fà; ẹ̀dà àkọ́kọ́ tó ń lo sẹ́fà kan sì tẹ̀lé ní 1997 láti ọ̀dọ̀ Kushilevitz àti Ostrovsky. Kì í ṣe ohun tí Zcash dá sílẹ̀; ó jẹ́ ẹ̀ka ìmọ̀ tó ti fìdí múlẹ̀, tí Zcash ń lò báyìí láti yanjú ìṣòro gidi kan tó sì le yanjú.
+A ti ń kọ́ nípa èrònǹgbà yìí nínú ìmọ̀-ìṣàmìpamọ́ fún ọ̀pọ̀lọpọ̀ ọdún. Chor, Goldreich, Kushilevitz, àti Sudan ni wọ́n kọ́kọ́ gbé e kalẹ̀ ní 1995, wọ́n sì ṣàpèjúwe ọ̀nà sẹ́fà púpọ̀, ẹ̀dà sẹ́fà kan ṣoṣo àkọ́kọ́ sì tẹ̀le ní 1997 láti ọwọ́ Kushilevitz àti Ostrovsky. Kì í ṣe nǹkan tí Zcash hùmọ̀, pápá tí ó ti fìdí múlẹ̀ ni, tí Zcash sì ń lò nísinsìnyí fún ìṣòro gidi kan tí ó ṣoro láti yanjú.
 
-## Bí PIR ṣe ń ṣiṣẹ́ ní ìpele àkọ́kọ́
+## Báwo ni PIR ṣe ń ṣiṣẹ́, ní ìpele àkọ́kọ́
 
-Ọ̀nà pàtàkì méjì ló wà láti kọ́ PIR, ìyàtọ̀ wọn sì ṣe pàtàkì.
+Ọ̀nà gbòòrò méjì ni ó wà láti kọ́ PIR, ìyàtọ̀ náà sì ṣe pàtàkì.
 
-Ọ̀nà àkọ́kọ́ ń lo ọ̀pọ̀ sẹ́fà. Oníbàárà ń fi apá kan ìbéèrè ránṣẹ́ sí ọ̀kọ̀ọ̀kan lára àwọn sẹ́fà, ó sì ń so àwọn ìdáhùn wọn pọ̀ lórí ẹ̀rọ tirẹ̀. Kò sí sẹ́fà kan ṣoṣo tó rí tó láti mọ ohun tí a béèrè fún. Ọ̀nà yìí ṣiṣẹ́ dáadáa, ṣùgbọ́n ó gbẹ́kẹ̀ lé pé àwọn sẹ́fà kò ní bá ara wọn ṣiṣẹ́, èyí sì ṣòro láti ṣe ìdánilójú ní ayé gidi.
+Èkínní ń lo àwọn sẹ́fà púpọ̀. Oníbàárà náà ń fi ẹ̀ka kan ti ìbéèrè ránṣẹ́ sí ọ̀kọ̀ọ̀kan àwọn sẹ́fà mélòó kan, ó sì ń so àwọn ìdáhùn wọn pọ̀ ní ẹ̀rọ rẹ̀ fúnra rẹ̀. Kò sí sẹ́fà kan ṣoṣo tí ó rí i tó láti mọ ohun tí a béèrè. Èyí gbéṣẹ́, ṣùgbọ́n ó gbára lé pé àwọn sẹ́fà kò gbìmọ̀ pọ̀ láti ṣe àdìlú, èyí tí ó ṣòro láti ṣèdíjú rẹ̀ nínú ayé gidi.
 
-Ọ̀nà kejì ń lo sẹ́fà kan àti cryptography ọlọ́gbọ́n dípò ọ̀pọ̀ ẹni. Níhìn-ín, oníbàárà ń lo irinṣẹ́ àrà ọ̀tọ̀ kan tí a ń pè ní ìṣàmìpamọ́ homomorphic (homomorphic encryption), èyí sì ni ọ̀nà tó wúlò jù lọ fún lílò ní ayé gidi, nítorí pé kò nílò ọ̀pọ̀ sẹ́fà tí kò bá ara wọn ṣiṣẹ́.
+Èkejì ń lo sẹ́fà kan ṣoṣo àti ìmọ̀-ìṣàmìpamọ́ tí ó gbọ́n dípò àwọn ẹgbẹ́ púpọ̀. Níbí, oníbàárà náà gbára lé irinṣẹ́ pàtàkì kan tí a ń pè ní Ìṣàmìpamọ́ Homomorphic (homomorphic encryption), èyí sì ni ọ̀nà tí ó wúlò jùlọ fún ìgbékalẹ̀ gidi, nítorí pé kò nílò àwọn sẹ́fà púpọ̀ tí kò gbìmọ̀ pọ̀.
 
-## Ọ̀nà iṣẹ́ náà: ìṣàmìpamọ́ homomorphic
+## Ìlànà náà: Ìṣàmìpamọ́ Homomorphic
 
-Ìṣàmìpamọ́ homomorphic jẹ́ irú ìṣàmìpamọ́ tó ń jẹ́ kí sẹ́fà ṣe ìṣirò lórí dátà nígbà tí ó ṣì jẹ́ mímì. Sẹ́fà náà ń ṣe ìdáhùn mímì tó péye láìrí àwọn iye tó wà ní abẹ́ rẹ̀ rí.
+Ìṣàmìpamọ́ Homomorphic jẹ́ irú ìṣàmìpamọ́ kan tí ó ń jẹ́ kí sẹ́fà kan ṣe ìṣirò lórí dátà nígbà tí ó ṣì wà ní ìṣàmìpamọ́. Sẹ́fà náà ń pèsè ìdáhùn tí a ṣàmìpamọ́ tí ó tọ́ láìrí àwọn iye tí ó wà nísàlẹ̀ rárá.
 
-Èyí ni èrò tó wà lẹ́yìn PIR sẹ́fà-kan tí a kọ́ lọ́nà yìí. Oníbàárà fẹ́ ohun nọ́ńbà mẹ́ta nínú àkójọ kan. Ó kọ ìbéèrè kan tó dà bí “bẹ́ẹ̀ ni” mímì fún ipò kẹta àti “rárá” mímì fún gbogbo ipò yòókù. Fún sẹ́fà náà, ìbéèrè yìí jẹ́ ariwo tí kò ní ìtumọ̀; kò lè mọ ipò tó ní “bẹ́ẹ̀ ni”.
+Èyí ni èrònǹgbà tí ó wà lẹ́yìn PIR sẹ́fà kan tí a kọ́ lọ́nà yìí. Oníbàárà náà fẹ́ nǹkan kẹta nínú àkọsílẹ̀ kan. Ó kọ́ ìbéèrè kan tí ó jẹ́, ní ti gidi, “bẹ́ẹ̀ ni” tí a ṣàmìpamọ́ fún ipò kẹta àti “rárá” tí a ṣàmìpamọ́ fún gbogbo ipò yòókù. Fún sẹ́fà náà, ìbéèrè yìí kàn jẹ́ ariwo tí kò ní ìtumọ̀, kò lè dámọ̀ ipò tí ó ní “bẹ́ẹ̀ ni”.
 
-Sẹ́fà náà wá so ibi ìpamọ́ data rẹ̀ pọ̀ mọ́ ìbéèrè mímì yìí nípa lílo àwọn ànímọ́ àrà ọ̀tọ̀ ti ìṣàmìpamọ́ homomorphic: ó sọ ohun kọ̀ọ̀kan tí a tọ́jú di ìlọ́po “bẹ́ẹ̀ ni” tàbí “rárá” mímì tó bá a mu, ó sì ń kó àwọn èsì náà jọ. Ohun tó jáde jẹ́ àpò mímì kan ṣoṣo tó ní ohun tí oníbàárà fẹ́ gan-an, kò sì sí ohun tó fi èyí tí ó jẹ́ hàn. Oníbàárà tú àpò náà, ó sì ka ohun náà. Sẹ́fà náà ti dáhùn ìbéèrè náà láìmọ ìbéèrè náà rí.
+Sẹ́fà náà wá ń so ìpamọ́ dátà rẹ̀ pọ̀ mọ́ ìbéèrè tí a ṣàmìpamọ́ yìí nípa lílo àwọn ànímọ́ pàtàkì ti Ìṣàmìpamọ́ Homomorphic, ó ń fi ohun kọ̀ọ̀kan tí a tọ́jú pọ̀ mọ́ “bẹ́ẹ̀ ni” tàbí “rárá” tí ó bá a mu, ó sì ń so àwọn àbájáde pọ̀. Ohun tí ó jáde ni àkópọ̀ kan ṣoṣo tí a ṣàmìpamọ́ tí ó ní nǹkan gan-an tí oníbàárà náà fẹ́, kò sì sí nǹkan tí ń fi hàn èwo ni. Oníbàárà náà ń tú àkópọ̀ yẹn kúrò nínú ìṣàmìpamọ́, ó sì ń kà á nǹkan tirẹ̀. Sẹ́fà náà ti dá ìbéèrè náà lóhùn láìmọ ìbéèrè náà rárá.
 
-Ẹ̀dà tó lágbára sí i, tí a ń pè ní symmetric PIR, fi ìdánilójú kejì kún un: Oníbàárà ń kọ́ ohun tí ó béèrè fún nìkan, kò sì mọ ohunkóhun nípa àwọn àkọsílẹ̀ yòókù nínú ibi ìpamọ́ data náà. Èyí ń dáàbò bo ibi ìpamọ́ data àti oníbàárà.
+Ẹ̀dà tí ó lágbára jù, tí a ń pè ní symmetric PIR, ń fi ìdánilójú kejì kún un: oníbàárà náà mọ̀ nípa nǹkan tí ó béèrè nìkan, kò sì mọ nǹkan kan nípa ẹ̀ka mìíràn nínú ìpamọ́ dátà. Èyí ń dáàbò bo ìpamọ́ dátà àti oníbàárà náà.
 
-## Àlàyé sí i fún àwọn olùkà tó ní ìmọ̀ ẹ̀rọ
+## Wíwo tímọ́tímọ́ fún àwọn òǹkàwé ìmọ̀-ẹ̀rọ
 
-Àwọn ètò sẹ́fà-kan òde òní dá lórí lattice cryptography, èyí tó sábà máa ń lo àròsọ learning with errors. Ìbéèrè oníbàárà jẹ́ vector àwọn ciphertext: ìṣàmìpamọ́ kan fún atọ́ka tí a fẹ́ àti òdo fún àwọn yòókù. Ìṣàmìpamọ́ náà ní ànímọ́ homomorphic àfikún, nítorí náà sẹ́fà lè so àwọn ciphertext pọ̀ kí ó sì sọ wọ́n di ìlọ́po àwọn àkọsílẹ̀ dátà tó hàn gbangba láìtú wọn.
+Àwọn ètò sẹ́fà kan òde òní dá lórí ìmọ̀-ìṣàmìpamọ́ lattice (lattice cryptography), ní pàtàkì èròǹgbà learning with errors. Ìbéèrè oníbàárà náà jẹ́ vector àwọn ciphertext, ìṣàmìpamọ́ ẹyọ kan ní ipò àfojúsùn àti òdo ní ibòmíì, ìṣàmìpamọ́ náà sì jẹ́ additively homomorphic, nítorí náà sẹ́fà náà lè so àwọn ciphertext pọ̀, kí ó sì fi àwọn ẹ̀ka ìpamọ́ dátà tí kò ní ìṣàmìpamọ́ pọ̀ wọ́n láìtú wọn kúrò nínú ìṣàmìpamọ́.
 
-Sẹ́fà náà ń ka ibi ìpamọ́ data náà sí matrix, ó ń lo vector àṣàyàn mímì, ó sì ń dá ciphertext kan ṣoṣo padà tí yóò tú sí ìlà tí a fẹ́. Nítorí pé ìbéèrè náà kò ṣeé yà sọ́tọ̀ kúrò nínú ariwo àìlétò, sẹ́fà kò rí ìwífún kankan nípa atọ́ka náà.
+Sẹ́fà náà ń ka ìpamọ́ dátà sí matrix, ó ń lo vector ìyàn tí a ṣàmìpamọ́, ó sì ń dá ciphertext kan ṣoṣo padà tí ó tú sí ìlà tí a fẹ́. Nítorí pé a kò lè ṣe ìyàtọ̀ ìbéèrè náà sí ariwo àrànbá, sẹ́fà náà kò rí ìsọfúnni kankan nípa àtọ́ka náà.
 
-Ìdènà tó ti wà láti ìgbà pípẹ́ ni iye ìṣirò àti owó iṣẹ́. Bí a bá ṣe é lọ́nà àìronú jinlẹ̀, sẹ́fà gbọ́dọ̀ kan gbogbo àkọsílẹ̀ inú ibi ìpamọ́ data fún ìbéèrè kọ̀ọ̀kan, èyí sì gba agbára ìṣirò púpọ̀; ciphertext náà sì tóbi, èyí sì gba ààyè púpọ̀ lórí Nẹ́tíwọ́ọ̀kì. Ìwádìí tuntun ń kojú èyí pẹ̀lú ìmúrasílẹ̀ ṣáájú: àwọn ètò bí SimplePIR àti FrodoPIR jẹ́ kí sẹ́fà múra ibi ìpamọ́ data sílẹ̀ ṣáájú, kí ó sì fún oníbàárà kọ̀ọ̀kan ní ìtọ́kasí kékeré kan; èyí ń gbé ọ̀pọ̀ iṣẹ́ lọ sí ìpele àìsopọ̀, kí àwọn ìbéèrè nígbà gidi lè yára. Àǹfààní mìíràn ni pé àwọn ìkọ́lé tó dá lórí lattice ni a tún kà sí èyí tó lè kojú ìkọlù quantum, èyí tó bá ìgbésẹ̀ gbòòrò Zcash sí Àṣírí lẹ́yìn quantum mu.
+Ìdíwọ́ tí ó ti wà láti ìgbà pípẹ́ ni ìnáwó. Lọ́nà tí kò gbọ́n, sẹ́fà náà gbọ́dọ̀ fọwọ́ kan gbogbo ẹ̀ka nínú ìpamọ́ dátà fún ìbéèrè kọ̀ọ̀kan, èyí tí ó gbówó lórí ìṣirò, àwọn ciphertext sì tóbi, èyí tí ó gbówó lórí bandwidth. Ìwádìí tuntun ń koju èyí pẹ̀lú ìmúrasílẹ̀ ṣáájú (preprocessing), àwọn ètò bíi SimplePIR àti FrodoPIR ń jẹ́ kí sẹ́fà náà múra ìpamọ́ dátà sílẹ̀ ṣáájú àkókò, kí ó sì fún oníbàárà kọ̀ọ̀kan ní ìtọ́kasí kékeré, kí ó sì gbé ọ̀pọ̀ iṣẹ́ náà sí ìpele àìlórí-ikanni (offline), kí àwọn ìbéèrè alààyè lè yá kíákíá. Ànfààní ẹ̀gbẹ́ tí ó wúlò ni pé a tún ka àwọn ìkọ́lé tí ó dá lórí lattice sí èyí tí ó lè koju àwọn ìkọlù quantum, èyí tí ó bá ìgbésẹ̀ gbòòrò Zcash lọ síbi àṣírí lẹ́yìn-quantum (post-quantum).
 
 ## PIR nínú Zcash
 
-PIR jẹ́ apá kan nínú ìsapá láti jẹ́ kí Zcash jẹ́ aládàáni, kí ó sì yára nígbà tí a bá fẹ́ mú un gbòòrò.
+PIR jẹ́ apá kan ìsápá láti mú kí Zcash jẹ́ aláṣírí àti yára ní ìwọ̀n ńlá.
 
-Ìdènà ṣíṣàyẹ̀wò dátà ti Àpò Owó tí a ṣàlàyé ṣáájú ni a fẹ́ yanjú. Iṣẹ́ tó wà ní Valar Group ń mú àwọn ọ̀nà ìmúwádìí aládàáni fún ìwífún dàgbà kí Àpò Owó lè gba dátà tirẹ̀ láti ọ̀dọ̀ sẹ́fà láìjẹ́ kí sẹ́fà mọ àwọn àkọsílẹ̀ tí a béèrè fún. Àpẹẹrẹ pàtó kan ni ṣíṣàyẹ̀wò nullifier ní ọ̀nà aládàáni. Nullifier jẹ́ àmì àrà ọ̀tọ̀ tí a ń tẹ̀ jáde nígbà tí a bá ná Ẹyọ-owó kan, ó sì ń dí lílo owó kan náà lẹ́ẹ̀mejì lọ́wọ́. Àpò Owó sábà nílò láti ṣàyẹ̀wò bóyá nullifier kan ti farahàn, ìyẹn ni pé bóyá Ẹyọ-owó kan kò tíì ná; ṣíṣe èyí nípasẹ̀ sẹ́fà lónìí lè fi Ẹyọ-owó tí a ń béèrè nípa rẹ̀ hàn. Ìmúwádìí aládàáni fún ìwífún jẹ́ kí Àpò Owó béèrè ìbéèrè yẹn láìsọ nullifier tí ó ń wá di mímọ̀. Èyí wà lẹ́gbẹ̀ẹ́ àwọn iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì mìíràn, títí kan Project Tachyon àti sọ́fítíwè nódù tuntun, tí wọ́n ń lépa láti mú àwọn ààlà iṣẹ́ tó ń dí àwọn Àpò Owó aládàáni lọ́wọ́ lónìí kúrò.
+Àfojúsùn ni ìdíwọ́ ìṣàyẹ̀wò Àpò Owó tí a ṣàpèjúwe ṣáájú. Iṣẹ́ ní Valar Group ń ṣe àgbékalẹ̀ àwọn ìlànà ìwádìí ìsọfúnni àṣírí kí Àpò Owó lè gba dátà tirẹ̀ láti ọ̀dọ̀ sẹ́fà kan láìjẹ́ kí sẹ́fà náà mọ àwọn ẹ̀ka tí a béèrè. Ìlò kan tí ó ṣe pàtó ni ṣíṣàyẹ̀wò àwọn nullifier ní àṣírí. nullifier jẹ́ àmì tí ó yàtọ̀ síra tí a ń tẹ̀jáde nígbà tí a bá lo Ẹyọ-owó (note) kan, èyí tí ó ń dènà kí a má lo owó kan náà lẹ́ẹ̀mejì. Àpò Owó sábà nílò láti ṣàyẹ̀wò bóyá nullifier kan tí a fún ti farahàn tẹ́lẹ̀, ní ọ̀rọ̀ mìíràn bóyá Ẹyọ-owó kan ṣì wà tí a kò lò, ṣíṣe èyí nípasẹ̀ sẹ́fà kan lónìí lè fi hàn ẹyọ-owó tí a ń béèrè nípa rẹ̀. Ìwádìí Ìsọfúnni Àṣírí ń jẹ́ kí Àpò Owó béèrè ìbéèrè yẹn láìfi hàn nullifier tí ó jẹ́ àníyàn rẹ̀. Apá àkọ́kọ́ tí ó ṣe gbangba ni [pir-client](https://docs.rs/crate/pir-client/0.1.0) Rust crate (ẹ̀dà 0.1.0). Ó ń gba àwọn proof àìjẹ́-ọmọ-ẹgbẹ́ nullifier nípasẹ̀ ìbéèrè YPIR onípele méjì, nítorí náà àwọn Àpò Owó tí ó ń kópa nínú ìdìbò tí a dáàbò bò kò ní láti gba gbogbo àkójọ nullifier wá. README rẹ̀ ń tọ́ka sí iṣẹ́ vote-nullifier-pir ti Valar Group. Èyí wà lẹ́gbẹ̀ẹ́ àwọn iṣẹ́ Ìmúgbòòrò Agbára Nẹ́tíwọ́ọ̀kì mìíràn, pẹ̀lú Project Tachyon àti sọ́fítíwè nódù tuntun, tí a gbèrò láti mú àwọn ààlà iṣẹ́ tí ń dènà àwọn Àpò Owó àṣírí lónìí kúrò.
 
-Ó ṣe pàtàkì láti sọ òtítọ́ nípa ìpele tí iṣẹ́ náà dé. Ìwádìí àti iṣẹ́ ẹ̀rọ tó ń lọ lọ́wọ́ ni, kì í ṣe ẹ̀yà iṣẹ́ tó ti parí tí a sì ti tú sílẹ̀. Èrò náà ti fìdí múlẹ̀, ọ̀nà náà sì ti hàn gbangba; ṣùgbọ́n mímú PIR ṣiṣẹ́ dáadáa tó fún lílò ojoojúmọ́ lórí àwọn ẹ̀rọ lasán ni iṣẹ́ tó nira tí wọ́n ń ṣe báyìí.
+Ó ṣe pàtàkì láti sọ òtítọ́ nípa ìpele tí a wà. Èyí jẹ́ ìwádìí àti iṣẹ́ ẹ̀rọ tí ń lọ lọ́wọ́, kì í ṣe ànímọ́ tí ó ti parí tí a ti fi ránṣẹ́. Èrònǹgbà náà ti fìdí múlẹ̀ dáadáa, a sì ti pinnu ọ̀nà, ṣùgbọ́n ṣíṣe PIR ní ètò tí ó gbéṣẹ́ tó fún àwọn Àpò Owó ojoojúmọ́ lórí àwọn ẹ̀rọ ojú-ọ̀nà ni gan-an apá tí ó ṣòro tí a ń ṣiṣẹ́ lé lórí nísinsìnyí.
 
-## Àpẹẹrẹ tó ń ṣiṣẹ́: ZecBlock Private
+## Àpẹẹrẹ alààyè: ZecBlock Private
 
-Ní oṣù kọkànlá 2026, ZecBlock ṣe ìfilọ́lẹ̀ **ZecBlock Private** (private.zecblock.com), ẹ̀dà aṣàwárí rẹ̀ tó ń lo ìmúwádìí aládàáni fún ìwífún láti wá ìṣípò owó, Búlọ́ọ̀kù, àti Àdírẹ́sì.
+Ní Oṣù Kọkànlá 2026 ZecBlock ṣe ìfilọ́lẹ̀ **ZecBlock Private** (private.zecblock.com), ẹ̀dà kan ti olùṣàwárí rẹ̀ tí ó ń lo ìwádìí ìsọfúnni àṣírí fún wíwa àwọn Ìṣípò Owó, àwọn Búlọ́ọ̀kù, àti àwọn Àdírẹ́sì Kírípítò.
 
-Èyí ni aṣàwárí Búlọ́ọ̀kù Zcash àkọ́kọ́ tó pé pátápátá (tó bo ìṣípò owó, Búlọ́ọ̀kù, àti Àdírẹ́sì) tí a kọ́ lórí PIR. Àwọn àfihàn aṣàwárí PIR tó wà ṣáájú yìí kò ju ìbéèrè tó kéré sí i lọ, bíi wíwá ìwọ̀ntúnwọ̀nsì Àdírẹ́sì.
+Èyí ni olùṣàwárí Búlọ́ọ̀kù Zcash àkọ́kọ́ tí ó kún (tí ó ń bo àwọn Ìṣípò Owó, àwọn Búlọ́ọ̀kù, àti àwọn Àdírẹ́sì Kírípítò) tí a kọ́ lórí PIR. Àwọn àfihàn olùṣàwárí PIR ṣáájú kàn sí àwọn ìbéèrè tí ó dín jù bíi àwọn ìyọ̀kù owó àdírẹ́sì.
 
-### Bí ìwádìí aládàáni ṣe ń ṣiṣẹ́
+### Báwo ni wíwa àṣírí ṣe ń ṣiṣẹ́
 
-- A máa ń ṣàmìpamọ́ ìbéèrè náà (ID ìṣípò owó, gíga/hash Búlọ́ọ̀kù, tàbí Àdírẹ́sì) pátápátá nínú ẹ̀rọ aṣàwákiri kí a tó fi ránṣẹ́.
-- Sẹ́fà náà ń ṣiṣẹ́ lórí gbogbo dátà tí a tẹ̀ jáde láìmọ àkọsílẹ̀ tí a béèrè fún.
-- Sẹ́fà náà ń dá ìdáhùn mímì kan ṣoṣo padà, ẹ̀rọ aṣàwákiri nìkan ló sì lè tú u.
-- A kò lè mọ ìyàtọ̀ láàárín ìwádìí ohun tó wà àti ìwádìí ohun tí kò sí (ìwọ̀n àti ìrísí ìbéèrè náà jẹ́ kannáà).
+- A ṣàmìpamọ́ ìbéèrè náà (ID Ìṣípò Owó, gíga/hash Búlọ́ọ̀kù, tàbí àdírẹ́sì) pátápátá nínú aṣàwákiri (browser) náà kí a tó rán an.
+- Sẹ́fà náà ń ṣiṣẹ́ lórí gbogbo àkójọ dátà tí a tẹ̀jáde láìmọ àkọsílẹ̀ tí a béèrè.
+- Sẹ́fà náà ń dá ìdáhùn kan ṣoṣo tí a ṣàmìpamọ́ padà tí aṣàwákiri nìkan lè tú kúrò nínú ìṣàmìpamọ́.
+- A kò lè ṣe ìyàtọ̀ wíwa nǹkan tí ó wà sí wíwa nǹkan tí kò sí (ìwọ̀n àti ìrísí ìbéèrè kan náà).
 
-Lẹ́yìn ìwádìí kọ̀ọ̀kan, ojú-òpó náà máa ń fi àkótán kúkúrú hàn nípa ohun tí a fi ránṣẹ́ gan-an, èyí sì mú kí ó rọrùn láti ṣàyẹ̀wò bí Àṣírí ṣe ń ṣiṣẹ́.
+Lẹ́yìn wíwa kọ̀ọ̀kan, ojú-òpó náà ń fi àkópọ̀ kúkúrú hàn ní pàtó ohun tí a rán, èyí tí ó ń jẹ́ kí ó rọrùn láti ṣàyẹ̀wò ànímọ́ àṣírí náà.
 
-### Àwọn ìgbésẹ̀ ìjẹ́rìí
+### Àwọn ìgbésẹ̀ ìṣèdíjú
 
-A máa ń fi àmì sí gbogbo ìtẹ̀jáde dátà. Ẹ̀rọ aṣàwákiri máa ń ṣàyẹ̀wò àmì lórí èsì kọ̀ọ̀kan kí ó tó ṣàfihàn rẹ̀, nítorí náà sẹ́fà tó burú tàbí tó ní àṣìṣe kò lè fi dátà mìíràn rọ́pò rẹ̀.
+A ń fi Àmì-ìfọwọ́sí Kíríptógíràfì (signature) sí gbogbo ìtẹ̀jáde dátà. Aṣàwákiri náà ń ṣèdíjú Àmì-ìfọwọ́sí Kíríptógíràfì lórí gbogbo àbájáde kí ó tó fi wọ́n hàn, nítorí náà sẹ́fà tí ó ní ìwà ipá tàbí tí ó ní àṣìṣe kò lè fi dátà mìíràn rọ́pò rẹ̀.
 
-### Bí dátà ṣe tuntun tó
+### Ìtuntun Dátà
 
-A máa ń tẹ àwọn Búlọ́ọ̀kù tuntun jáde ní gbogbo ìṣẹ́jú-àáyá díẹ̀. Dátà tó wà lórí aṣàwárí aládàáni sábà máa ń pẹ́ ní nǹkan bí ìṣẹ́jú-àáyá 20 lẹ́yìn aṣàwárí ZecBlock déédéé.
+A ń tẹ̀jáde àwọn Búlọ́ọ̀kù tuntun ní gbogbo ìṣẹ́jú àáyá mélòó kan. Dátà lórí olùṣàwárí àṣírí sábà wà ní nǹkan bí 20 ìṣẹ́jú àáyá ní ìbámu pẹ̀lú olùṣàwárí ZecBlock déédé.
 
-### Iye dátà lórí Nẹ́tíwọ́ọ̀kì
+### Ìnáwó Bandwidth
 
-PIR ná ju ìwádìí déédéé lọ nítorí pé sẹ́fà gbọ́dọ̀ kan gbogbo ibi ìpamọ́ data náà:
+PIR gbówó ju wíwa déédé lọ nítorí pé sẹ́fà náà gbọ́dọ̀ fọwọ́ kan gbogbo àkójọ dátà:
 
-- Ìwádìí ìṣípò owó: ó fẹ́rẹ̀ẹ́ jẹ́ 1.2 MB tí a gbé sókè
-- Ìwádìí Àdírẹ́sì: ó fẹ́rẹ̀ẹ́ jẹ́ 0.4 MB tí a gbé sókè
+- Wíwa Ìṣípò Owó: nǹkan bí 1.2 MB tí a gbé sókè
+- Wíwa Àdírẹ́sì Kírípítò: nǹkan bí 0.4 MB tí a gbé sókè
 
-Èyí ni iye tí a san kí sẹ́fà má mọ ohunkóhun nípa ìbéèrè náà.
+Èyí ni ìnáwó gidi tí sẹ́fà náà ń san nítorí pé kò mọ nǹkan kan nípa ìbéèrè náà.
 
-### Ìmúlò ẹ̀rọ aṣàwákiri
+### Ìmúṣe Oníbàárà
 
-Oníbàárà ẹ̀rọ aṣàwákiri náà jẹ́ ìdìpọ̀ Rust → WebAssembly (tí ó wà nínú ibi ìpamọ́ ZecBlock lọ́wọ́lọ́wọ́ lábẹ́ `prototype/pir-browser`). A kọ́ ọ lórí àwọn ibi ìkówèésí PIR orísun-ṣíṣí láti ọ̀dọ̀ Valar Group. A kò tíì tẹ ìdìpọ̀ náà jáde gẹ́gẹ́ bí package npm ọ̀tọ̀, ṣùgbọ́n ètò ni láti ṣe bẹ́ẹ̀.
+Oníbàárà aṣàwákiri náà jẹ́ wrapper Rust → WebAssembly (ní báyìí ó wà nínú ibi ìpamọ́ ZecBlock lábẹ́ `prototype/pir-browser`). A kọ́ ọ lórí àwọn library PIR orísun-ṣíṣí láti Valar Group. A kò tíì tẹ̀jáde wrapper náà gẹ́gẹ́ bí npm package tí ó dúró fúnra rẹ̀, ṣùgbọ́n a gbèrò rẹ̀.
 
 ### Ìyàtọ̀ sí PIR Àpò Owó
 
-ZecBlock Private ń ṣàfihàn PIR fún dátà chain **tí gbogbo ènìyàn lè rí** (wíwá ìṣípò owó, Búlọ́ọ̀kù, tàbí Àdírẹ́sì tí a ti mọ̀ tẹ́lẹ̀ láìsọ èyí tí a ń wá di mímọ̀). Kò yanjú ìṣòro tó le jù ti Àpò Owó, ìyẹn ṣíṣe àwárí aládàáni láti mọ àwọn Ẹyọ-owó tó jẹ́ ti viewing key kan tàbí ṣíṣàyẹ̀wò nullifier ní ọ̀nà aládàáni fún àwọn Ẹyọ-owó tí a kò tíì ná. Ìwọ̀nyí ṣì jẹ́ àwọn agbègbè ìwádìí tó ń lọ lọ́wọ́.
+ZecBlock Private ń fi PIR hàn fún dátà chain **gbangba** (wíwa Ìṣípò Owó, Búlọ́ọ̀kù, tàbí àdírẹ́sì tí a mọ̀ láìfi hàn èwo ni). **Kò** yanjú ìṣòro Àpò Owó tí ó ṣòro jù ti wíwa àwọn Ẹyọ-owó tí ó jẹ́ ti viewing key ní àṣírí tàbí ṣíṣàyẹ̀wò àwọn nullifier ní àṣírí fún àwọn ẹyọ-owó tí a kò lò. Àwọn yẹn ṣì jẹ́ pápá ìwádìí tí ń lọ lọ́wọ́.
 
-## Àwọn èrò tí kò tọ́ tí a sábà máa ń gbà
+## Àwọn èrò tí kò tọ́ tí ó wọ́pọ̀
 
-- PIR ń fi ohun tí o béèrè pamọ́; kò túmọ̀ sí pé ó fi òtítọ́ pé o kàn sí sẹ́fà pamọ́ dandan; metadata ìpele Nẹ́tíwọ́ọ̀kì jẹ́ ọ̀ràn ọ̀tọ̀
-- PIR kì í ṣe ti Zcash nìkan; ó jẹ́ irinṣẹ́ cryptographic gbogbogbò tí Zcash ń lò fún Àṣírí Àpò Owó
-- Mímúṣiṣẹpọ̀ yára sí i nípasẹ̀ PIR jẹ́ ète tí iṣẹ́ rẹ̀ ṣì ń lọ, kì í ṣe ẹ̀yà iṣẹ́ tó ti wà nínú Àpò Owó
-- Gbigba ohun gbogbo àti ṣíṣàyẹ̀wò rẹ̀ lórí ẹ̀rọ fúnra rẹ̀, èyí tó jẹ́ ọ̀nà lọ́wọ́lọ́wọ́, ń pa Àṣírí mọ́ ṣùgbọ́n ó lọ díẹ̀díẹ̀; PIR ń lépa láti pa Àṣírí mọ́ nígbà tí ó bá ń mú ìlọ́ra náà kúrò
+- PIR ń fi ohun tí ìwọ béèrè pamọ́, kò pọn dandan pé ó fi pamọ́ pé ìwọ kàn sí sẹ́fà náà rárá, metadata ní ìpele Nẹ́tíwọ́ọ̀kì jẹ́ ọ̀ràn mìíràn
+- PIR kì í ṣe ti Zcash nìkan, ó jẹ́ irinṣẹ́ ìmọ̀-ìṣàmìpamọ́ gbogbogbò tí Zcash ń lò fún àṣírí Àpò Owó
+- Ìṣiṣẹ́pọ̀ tí ó yára látara PIR jẹ́ àfojúsùn tí ń lọ lọ́wọ́, kì í ṣe ànímọ́ tí ó ti wà nínú àwọn Àpò Owó
+- Gbígba ohun gbogbo wá àti ṣíṣàyẹ̀wò ní ẹ̀rọ fúnra rẹ̀, ọ̀nà tí a ń lò báyìí, jẹ́ aláṣírí ṣùgbọ́n ó lọ lọ́ra, PIR ń gbèrò láti pa àṣírí mọ́ nígbà tí ó ń mú ìlọra kúrò
 
-## Àwọn ojú-ewé tó jọ mọ́ ọn
+## Àwọn ojú-ìwé tí ó ní í ṣe pẹ̀lú
 
-- [Zcash Mímúṣiṣẹpọ̀ Àpò Owó](https://zechub.wiki/zcash-tech/zcash-wallet-syncing) - ìdí tí mímúṣiṣẹpọ̀ fi ń ṣiṣẹ́ báyìí
-- [Àwọn Nódù Lightwallet](https://zechub.wiki/zcash-tech/lightwallet-nodes) - àwòṣe light client tí PIR lè mú sunwọ̀n sí i
-- [zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) - irinṣẹ́ cryptographic pàtàkì mìíràn tó wà lẹ́yìn Àṣírí Zcash
-- [Ààbò Lẹ́yìn Quantum](https://zechub.wiki/zcash-tech/post-quantum-security) - ìdí tí àwọn ọ̀nà tó dá lórí lattice fi ṣe pàtàkì fún ọjọ́ iwájú
-- [ZecBlock](https://zecblock.com) - aṣàwárí gbogbo ènìyàn pàtàkì
-- [Valar Group](https://zechub.wiki/zcash-organizations/valar-group) - àwọn olùgbékalẹ̀ àwọn ibi ìkówèésí PIR tí àpẹẹrẹ aṣàwárí àti ìwádìí Àpò Owó ń lò
+- [Zcash Ìṣiṣẹ́pọ̀ Àpò Owó](/zcash-tech/zcash-wallet-syncing) - ìdí tí ìṣiṣẹ́pọ̀ fi ń ṣiṣẹ́ bí ó ṣe ń ṣiṣẹ́ lónìí
+- [Àwọn Nódù Lightwallet](/zcash-tech/lightwallet-nodes) - ẹ̀dà light client tí PIR yóò mú dára sí
+- [zk-SNARKs](/zcash-tech/zk-snarks) - irinṣẹ́ ìmọ̀-ìṣàmìpamọ́ pàtàkì kejì lẹ́yìn àṣírí Zcash
+- [Ààbò Lẹ́yìn-Quantum](/zcash-tech/post-quantum-security) - ìdí tí àwọn ọ̀nà tí ó dá lórí lattice fi ṣe pàtàkì fún ọjọ́ iwájú
+- [Zingo 2.0 - Pepper Ìṣiṣẹ́pọ̀](/zcash-tech/pepper-sync) - ẹ̀rọ ìṣiṣẹ́pọ̀ kan tí ó ń ṣàyẹ̀wò ní ìtòlẹ́sẹẹsẹ pàtàkì
+- [ZecBlock](https://zecblock.com) - olùṣàwárí gbangba pàtàkì
+- [Valar Group](https://zechub.wiki/zcash-organizations/valar-group) - àwọn Olùdàgbàsókè Sọ́fítíwè ti àwọn library PIR tí àkọ́kọ́rúkọ́ olùṣàwárí àti ìwádìí Àpò Owó ń lò

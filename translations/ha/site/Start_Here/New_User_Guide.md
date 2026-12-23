@@ -2,114 +2,206 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
 </a>
 
-# Zcash Jagorar Sabbin Masu Amfani
+# Zcash Jagorar Sabon Mai Amfani
 
-## A Taƙaice
 
-- **Sayi ZEC** a dandali na cinikin kudaden dijital da aka amince da shi (Gemini, BitcoinVN, da sauransu)
-- **Kafa wallet mai kariya ta sirri (shielded)** (ana ba da shawarar Zodl, Zingo, ko Zkool)
-- **Cire** ZEC ɗinku daga dandali na cinikin kudaden dijital zuwa wallet ɗinku mai kariya ta sirri
-- **Aika mu'amalar kudi mai kariya ta sirri** — biyan kuɗi na farko na sirri a kan Zcash
-- **Ku shiga al'umma** a dandalin tattaunawa ko Discord
+Sabon shiga Zcash ne? Wannan jagora zai kai ku daga matakin farko har zuwa biyan kuɗi na farko cikin sirri. An rubuta shi ne ga wanda bai taɓa mallakar ZEC ba, kuma kowane mataki yana da hanyar haɗi zuwa ƙarin bayani idan kuna son ƙarin dalla-dalla.
 
----
+## Taƙaitaccen bayani kan tafiyar
 
-Sabon shiga Zcash? Wannan jagorar za ta bi da ku ta yadda za ku fara amfani da shi a matsayin mai amfani da Zcash kuma mai riƙe da *ZEC*.
+<div className="hidden md:block">
 
----
+| Mataki | Abin da za ku yi | Dalilin muhimmancinsa |
+| --- | --- | --- |
+| 1. Sayi ZEC | Samu ZEC daga dandali na cinikin kudaden dijital ko sabis na swap | Kuna buƙatar kuɗin domin amfani da cibiyar sadarwar |
+| 2. Kafa wallet | Shigar da wallet Mai kariya ta sirri kuma adana jumlolin dawowa da wallet | Ku ne kuke riƙe da maɓallan, ba dandali na cinikin kudaden dijital ba |
+| 3. Cire kuɗi | Aika ZEC ɗinku daga dandali na cinikin kudaden dijital zuwa wallet ɗinku | Yanzu kuɗaɗen sun kasance ƙarƙashin ikonku |
+| 4. Aika biyan kuɗi | Yi ƙaramin mu'amalar kudi Mai kariya ta sirri | Za ku tabbatar da cewa komai yana aiki |
+| 5. Shiga cikin al'umma | Yi tambayoyi a dandalin tattaunawa ko Discord | Za ku sami taimako daga sauran masu amfani |
 
-**Sayi ZEC**
+</div>
 
-Don amfani da hanyar sadarwar Zcash, kuna buƙatar sayen kuɗinta, *ZEC*.
+<div className="md:hidden my-4 space-y-3">
 
-Hanya mafi sauƙi ta samun ZEC ita ce ku [saye shi a Gemini](https://www.gemini.com/prices/zcash) ko [ɗaya daga cikin waɗannan dandalan musayar kuɗi](https://zechub.wiki/using-zcash/custodial-exchanges).
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Abu ɗaya mai muhimmanci da ya kamata ku sani shi ne cewa ba sai kun sayi cikakken *ZEC* guda 1 ba.
+**1. Sayi ZEC**
 
-Ana iya raba *ZEC*, kuma za ku iya farawa da sayen ɗan ƙaramin kaso na kuɗin.
+Samu ZEC daga dandali na cinikin kudaden dijital ko sabis na swap
 
----
+*Dalilin muhimmancinsa:* Kuna buƙatar kuɗin domin amfani da cibiyar sadarwar
 
-**Kafa wallet**
+</div>
 
-Bayan kun sayi ɗan *ZEC*, kuna iya son matsar da shi zuwa wallet ɗin Zcash. 
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-Wannan [labari ya bayyana](https://www.ledger.com/academy/not-your-keys-not-your-coins-why-it-matters) dalilin da ya sa yake da muhimmanci a ajiye *ZEC* a cikin wallet. 
+**2. Kafa wallet**
 
-Muna ba da shawarar amfani da [wallet mai kariya ta sirri (shielded)](https://zechub.wiki/wallets) domin waɗannan wallet suna samar da siffofin sirrin kudi da ke bambanta *ZEC*. 
+Shigar da wallet Mai kariya ta sirri kuma adana jumlolin dawowa da wallet
 
-Ga bidiyo da ke duba wallet masu kariya ta sirri na zamani:
+*Dalilin muhimmancinsa:* Ku ne kuke riƙe da maɓallan, ba dandali na cinikin kudaden dijital ba
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**3. Cire kuɗi**
+
+Aika ZEC ɗinku daga dandali na cinikin kudaden dijital zuwa wallet ɗinku
+
+*Dalilin muhimmancinsa:* Yanzu kuɗaɗen sun kasance ƙarƙashin ikonku
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**4. Aika biyan kuɗi**
+
+Yi ƙaramin mu'amalar kudi Mai kariya ta sirri
+
+*Dalilin muhimmancinsa:* Za ku tabbatar da cewa komai yana aiki
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**5. Shiga cikin al'umma**
+
+Yi tambayoyi a dandalin tattaunawa ko Discord
+
+*Dalilin muhimmancinsa:* Za ku sami taimako daga sauran masu amfani
+
+</div>
+
+</div>
+
+Ba kwa buƙatar siyan cikakken ZEC. ZEC ana iya raba shi gida-gida, don haka za ku iya farawa da ɗan ƙaramin kaso.
+
+## 1. Sayi ZEC
+
+Domin amfani da cibiyar sadarwar Zcash, kuna buƙatar kuɗinta, wato ZEC. Zaɓi dandali na cinikin kudaden dijital daga cikin [jerin dandalan ciniki](/using-zcash/custodial-exchanges), ko duba [Siyan ZEC](/using-zcash/buying-zec) domin samun sabis na swap da sauran hanyoyin samunsa.
+
+Ƙasashen da ake tallafawa, kudin sarrafa mu'amalar da hanyoyin cire kuɗi sun bambanta daga sabis zuwa sabis kuma suna sauyawa a tsawon lokaci, don haka ku duba shafin sabis ɗin kafin ku saya. Ku fara da ƙaramin adadi.
+
+## 2. Kafa wallet
+
+Dandali na cinikin kudaden dijital yana riƙe muku da kuɗaɗenku. Wallet da kuke sarrafawa yana riƙe muku da su da kanku, shi ya sa mutane ke cewa …ba maɓallan ku ba ne, kuɗaɗen ba naku ba ne…. Wannan [labari daga Ledger](https://www.ledger.com/academy/not-your-keys-not-your-coins-why-it-matters) ya bayyana wannan ra'ayi.
+
+Ku zaɓi **wallet Mai kariya ta sirri**, domin wallet masu kariya ta sirri suna ba ku sirrin kudi da ya bambanta ZEC. Shafin [Wallets](/using-zcash/wallets) yana kwatanta su duka bisa na'ura, fasaloli da matsayinsu. Waɗannan zaɓuɓɓuka ne masu kyau don farawa:
+
+![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
+
+Wannan bidiyo yana bitar wallet masu kariya ta sirri:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/6IIRRZ17Q74"
-    title="Zcash Wallet Masu Kariya Ta Sirri An Yi Bayani A Kansu"
+    title="Zcash Shielded Wallets Explained"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
+### Ajiye jumlolin dawowa da wallet
 
+Idan wallet ya nemi ku ajiye **jumlolin dawowa da wallet**, ku rubuta su a takarda kuma ku adana su ba tare da haɗa su da intanet ba.
 
----
+- Duk wanda ya mallaki jumlolin zai iya kwashe kuɗaɗenku, kuma babu wanda zai iya dawo da su a madadinku.
+- Kada ku taɓa raba su da kowa, kuma kada ku adana su a matsayin hoton allo ko a rubutun da aka ajiye a girgije.
+- Ku tabbatar jumlolin da kuka rubuta daidai ne kafin ku saka kuɗi a wallet.
 
-**Cire ZEC**
+## 3. Cire ZEC zuwa wallet ɗinku
 
-Bayan kun ƙirƙiri wallet ɗinku, za ku so ku cire ZEC ku saka a cikin wallet ɗin. 
+Ku buɗe wallet ɗinku, ku kwafi adireshin karɓar kuɗi, sannan ku liƙa shi a fom ɗin cire kuɗi na dandali na cinikin kudaden dijital. Ku duba haruffa na farko da na ƙarshe na adireshin kafin ku tabbatar.
 
-Ga koyarwa kan yadda ake yin hakan.
+Adireshin da kuka yi amfani da shi ne ke ƙayyade sirrin cire kuɗin:
+
+<div className="hidden md:block">
+
+| Adireshi | Ma'anarsa | Abin da za ku yi |
+| --- | --- | --- |
+| Mai kariya ta sirri ko haɗe | Yana ɓoye mai karɓa da adadin kuɗi a kan blockchain | Ku yi amfani da shi duk lokacin da dandali na cinikin kudaden dijital ya karɓe shi |
+| Bayyane ga jama'a | A bayyane yake, kamar adireshin Bitcoin | Ku yi amfani da shi ne kawai idan dandali na cinikin kudaden dijital ya buƙace shi, sannan ku kare kuɗaɗen daga cikin wallet ɗinku bayan sun iso |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Mai kariya ta sirri ko haɗe**
+
+Yana ɓoye mai karɓa da adadin kuɗi a kan blockchain
+
+*Abin da za ku yi:* Ku yi amfani da shi duk lokacin da dandali na cinikin kudaden dijital ya karɓe shi
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Bayyane ga jama'a**
+
+A bayyane yake, kamar adireshin Bitcoin
+
+*Abin da za ku yi:* Ku yi amfani da shi ne kawai idan dandali na cinikin kudaden dijital ya buƙace shi, sannan ku kare kuɗaɗen daga cikin wallet ɗinku bayan sun iso
+
+</div>
+
+</div>
+
+Ku fara da ƙaramin cire kuɗi, ku jira ya iso, sannan ku aika sauran kuɗin.
+
+Wannan bidiyo yana nuna matakan. Yana amfani da tsohon sunan wallet ɗin, Zashi, wanda yanzu ake kira ZODL.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Avweu5V9QRc"
-    title="Coinbase + Zashi: Sayi Zcash Kuma Kaɗa Kariya Nan Take"
+    title="Coinbase + Zashi: Buy Zcash & Shield Instantly"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
+## 4. Aika mu'amalar kudi Mai kariya ta sirri
 
----
-
-**Aika mu'amalar kudi mai kariya ta sirri**
-
-Bayan kun saka wasu ZEC a cikin wallet ɗinku, kun shirya aika mu'amalar kudi mai cikakkiyar kariya ta sirri. Mu'amalar kudi mai kariya ta sirri musayar ZEC ce da ke ba da cikakkiyar kariya ga sirrin kudi na kowane mai shiga. Ga wasu shawarwari masu amfani game da amfani da ZEC masu kariya ta sirri.
+Da zarar ZEC ya shiga wallet ɗinku, za ku iya aika biyan kuɗi Mai kariya ta sirri. Mu'amalar kudi Mai kariya ta sirri tana ɓoye wanda ya aika, mai karɓa da adadin kuɗi. Ku fara da ƙaramin kuɗin gwaji, ku tabbatar ya iso, sannan ku aika manyan kuɗaɗe. Shafin [Transactions](/using-zcash/transactions) ya bayyana yadda aikawa da karɓa ke aiki.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/tEfQaYPV0UE"
-    title="Shawarwari Masu Amfani Kan Amfani Da Zcash 🔒"
+    title="Useful Tips when using Zcash"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
----
+## 5. Shiga cikin al'umma
 
-**Ku shiga dandalin tattaunawa**
+[Zcash Dandalin Tattaunawar Al'umma](https://forum.zcashcommunity.com/) shi ne wurin da al'umma ke tattauna komai game da Zcash, kuma akwai kuma sabar [Discord](https://discord.gg/zcash). Tattaunawa kan iya shiga fannin fasaha, amma ana maraba da sababbin masu amfani kuma ku na iya yin tambayoyi.
 
-Dandalin Tattaunawar Al'ummar Zcash wuri ne da mambobin al'ummar Zcash ke tattauna dukkan batutuwan da suka shafi Zcash. Muna da uwar garken discord kuma.
+## Kurakuran da ake yawan yi
 
-[Zcash Dandalin Tattaunawar Al'umma](https://forum.zcashcommunity.com/) | [Zcash Na Duniya](https://discord.gg/zcash).
+- **Barin ZEC a dandali na cinikin kudaden dijital.** Dandali na cinikin kudaden dijital yana riƙe da maɓallan. Ku cire kuɗi zuwa wallet ɗinku.
+- **Rasa jumlolin dawowa da wallet.** Ba za a iya dawo da wallet ba tare da su ba. Kada ku taɓa raba su ko adana su a matsayin hoton allo.
+- **Aika babban biyan kuɗi a karon farko.** Ku fara da ƙaramin adadi kuma ku tabbatar ya iso.
+- **Aika zuwa adireshi bayyane ga jama'a bisa kuskure.** Biyan kuɗi bayyane ga jama'a yana bayyana wa kowa. Ku yi amfani da adireshi Mai kariya ta sirri ko haɗe idan kuna son sirrin kudi.
+- **Barin kuɗaɗe a adireshi bayyane ga jama'a.** Ku kare su da zarar sun iso.
 
-Al'umma tana da ƙwazo kuma tana maraba sosai da sababbin mambobi. Wani lokaci tattaunawar kan ƙunshi batutuwan fasaha, amma kada ku damu! Idan kuna da tambaya, kuna iya tambaya.
+## Abin da za ku koya a gaba
 
-<a href="">
-    <img width="auto" height="200" alt="zcash-logo-horizontal-transparent" src="/content-images/c1d40441-4336-4754-b3bf-5a746b19a9d5-6d2eca6cbf.webp" />
-</a>
+- [Zcash Muhimman abubuwa](/start-here/what-is-zec-and-zcash): Menene ZEC da Zcash, kafin ku fara
+- [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools): Dalilin da ya sa mu'amalolin kudi masu kariya ta sirri suke da muhimmanci
+- [Adireshoshin haɗe](/zcash-tech/unified-addresses): Adireshi guda don nau'ikan masu karɓa da dama
+- [Viewing Keys](/zcash-tech/viewing-keys): Raba tarihin mu'amalar kudi ba tare da barin ikon kashe kuɗi ba
 
----
+## Shafuka masu alaƙa
 
-## Shafuka Masu Alaƙa
-
-- [Menene ZEC da Zcash](/start-here/what-is-zec-and-zcash) — Ku fahimci muhimman abubuwa kafin ku fara
-- [Siyan ZEC](/using-zcash/buying-zec) — Cikakken jerin dandalan cinikin kuɗi da ke goyon bayan cirewa zuwa wallet mai kariya ta sirri
-- [Wallet](/using-zcash/wallets) — Kwatanta dukkan wallet na Zcash bisa fasaloli da dandamali
-- [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools) — Ku koyi dalilin da ya sa mu'amalolin kudi masu kariya ta sirri suke da muhimmanci
-- [Mu'amalolin kudi](/using-zcash/transactions) — Yadda ake aikawa da karɓar ZEC a asirce
+- [Siyan ZEC](/using-zcash/buying-zec): Hanyoyin samun ZEC
+- [Wallets](/using-zcash/wallets): Kwatanta dukkan wallet na Zcash bisa fasaloli da dandali
+- [Transactions](/using-zcash/transactions): Yadda ake aikawa da karɓar ZEC cikin sirri

@@ -1,171 +1,145 @@
-# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Accept private ZEC donations as a US nonprofit
+# <img src="/content-images/money-business-and-finance-svgrepo-com-eac0e054bd.svg" width="24" height="24" alt="finance icon"/> Gba àwọn ẹ̀bùn ZEC aládàáni gẹ́gẹ́ bí àjọ aláìjèrè ní US
 
 <span className="inline-flex items-center gap-[6px]">
   <span className="inline-block w-[12px] h-[12px] bg-green-500 rounded-full"></span>
   Àárín - ìṣẹ́jú 10
 </span>
 
-> Ojú ìwé yìí jẹ́ ìwífún gbogbogbò, kìí ṣe ìmọ̀ràn òfin tàbí ti owó orí. Àwọn òfin owó orí Amẹ́ríkà yípadà, nítorí náà ṣàyẹ̀wò ìgbésẹ̀ kọ̀ọ̀kan pẹ̀lú akọ̀wé tàbí olùdámọ̀ràn owó orí rẹ. Gbogbo òfin tó wà ní ìsàlẹ̀ yìí so mọ́ orísun IRS rẹ̀, tí a ṣàyẹ̀wò ní Oṣù Kẹwàá 2026 lòdì sí Ìtẹ̀jáde 526 (fún àwọn ìpadàbọ̀ 2025) àti Fọ́ọ̀mù 8283 (àtúnṣe Oṣù Kejìlá 2025). A kọ àwọn ìbéèrè lórí owó ojú òpó IRS fún àwọn ìṣòwò ṣáájú ọdún 2025, nítorí náà ṣàyẹ̀wò rẹ̀ pẹ̀lú ìtọ́sọ́nà lọ́wọ́lọ́wọ́.
+> Ojúewé yìí ní ìwífún gbogbogbòò, kì í ṣe ìmọ̀ràn òfin tàbí owó orí. Àwọn òfin owó orí US máa ń yí padà, nítorí náà ṣàyẹ̀wò gbogbo ìgbésẹ̀ pẹ̀lú akọ̀wé owó tàbí olùdámọ̀ràn owó orí rẹ. Gbogbo òfin tó wà ní ìsàlẹ̀ ní ọ̀nà asopọ̀ sí orísun IRS rẹ̀, tí a ṣàyẹ̀wò ní October 2026 lòdì sí Publication 526 (fún àwọn ìpadà owó orí ọdún 2025) àti Form 8283 (àtúnṣe December 2025). A kọ FAQ owó oní-nọ́ńbà IRS fún àwọn Ìṣípò Owó tó wáyé ṣáájú ọdún 2025, nítorí náà ṣàyẹ̀wò rẹ̀ pẹ̀lú ìtọ́sọ́nà tó wà lọ́wọ́lọ́wọ́.
 
-## TL;DR
+Àwọn àjọ aláàánú ní US lè gba ZEC láìjẹ́ kí àwọn olùfúnni àti ìwọ̀ntúnwọ̀nsì owó wọn hàn gbangba. Pa àwọn ẹ̀bùn mọ́ sínú Àpò Owó Tí a dáàbò bò tí àjọ náà ń ṣàkóso, fún àwọn olùfúnni ní ìjẹ́rìí àti àwọn fọ́ọ̀mù IRS tí wọ́n nílò, kí o sì tọ́jú àkọsílẹ̀ tí akọ̀wé owó rẹ lè ṣàyẹ̀wò.
 
-- Di àwọn ẹ̀bùn mú sínú àpò tí a fi ààbò pamọ́ tí àjọ rẹ ń ṣàkóso, kìí ṣe àpò ara ẹni ti òṣìṣẹ́
-- IRS n wo ZEC gẹ́gẹ́ bí ohun ìní, nítorí náà ẹ̀bùn ZEC jẹ́ àfikún tí kìí ṣe owó
-- Fún ẹ̀bùn $250 tàbí jù bẹ́ẹ̀ lọ, fi ìwé ẹ̀rí ìfọwọ́sowọ́pọ̀ ránṣẹ́ sí olùfúnni náà tí ó ṣàpèjúwe ZEC ṣùgbọ́n tí kò fi iye owó kan sí i lórí rẹ̀
-- Fún àwọn ẹ̀bùn tí ó ju $5,000 lọ, olùfúnni náà nílò àyẹ̀wò tó péye, o sì fọwọ́ sí Fọ́ọ̀mù 8283 wọn
-- Tí o bá ta ZEC láàárín ọdún mẹ́ta tí o gbà á, tí o sì fọwọ́ sí Apá B ti Fọ́ọ̀mù 8283 ti olùfúnni, fi Fọ́ọ̀mù 8282 sílẹ̀
-- Olùfúnni tí kò bá jẹ́ ẹni tí a kò mọ̀ sí ní gbogbogbòò kò lè béèrè fún ìdínkù owó $250 tàbí jù bẹ́ẹ̀ lọ
+Ìtọ́sọ́nà yìí jẹ́ fún àwọn olùtọ́jú owó, akọ̀wé ìṣúná àti ọmọ ẹgbẹ́ ìgbìmọ̀ àjọ àwọn àjọ aláàánú 501(c)(3), àwọn ṣọ́ọ̀ṣì àti ẹgbẹ́ àwùjọ, àti fún àwọn olùfúnni tó fẹ́ mọ ohun tí àjọ aláìjèrè nílò lọ́wọ́ wọn. Fún ẹnì kọ̀ọ̀kan àti àwọn olùṣẹ̀dá, wo [Gba Àwọn Ẹ̀bùn Lọ́nà Àdáni](/zcash-use-cases/receive-donations-privately).
 
-<br/>
+## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> Ìṣòro náà
 
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Who is this for?
+Ọ̀pọ̀lọpọ̀ iṣẹ́ ẹ̀bùn kírípítò fún àwọn àjọ aláàánú ní US máa ń fún ọ ní Àdírẹ́sì Gbangba, tàbí wọ́n á pààrọ̀ ẹ̀bùn náà fún ọ nípasẹ̀ ọ̀kan. Ní Àdírẹ́sì Gbangba, ẹnikẹ́ni lè rí gbogbo ẹ̀bùn, iye wọn àti ìwọ̀ntúnwọ̀nsì owó rẹ. Olùfúnni tó mọ̀ọ́mọ̀ fi ẹ̀bùn ránṣẹ́ ní ìkọ̀kọ̀ pàdánù Àṣírí yẹn ní kété tí ẹ̀bùn náà bá dé.
 
-- Àwọn àjọ ìrànlọ́wọ́, àwọn ìjọ àti àwọn ẹgbẹ́ àwùjọ ti US 501(c)(3) tí wọ́n fẹ́ gba ZEC
-- Àwọn olùtọ́jú owó, àwọn olùtọ́jú owó àti àwọn ọmọ ẹgbẹ́ ìgbìmọ̀ ń ṣètò ìfúnni owó crypto
-- Àwọn olùrànlọ́wọ́ tí wọ́n fẹ́ mọ ohun tí àjọ àìrí-èrè nílò lọ́wọ́ wọn
-
-Fun awọn ẹni-kọọkan ati awọn olupilẹṣẹ, wo [Gba Awọn ẹbun ni ikọkọ](/zcash-use-cases/receive-donations-privately).
+Àjọ aláìjèrè tún ní ìwé iṣẹ́ púpọ̀ ju ti ẹnì kọ̀ọ̀kan lọ: àwọn ìwé ẹ̀rí fún àwọn olùfúnni, àwọn fọ́ọ̀mù IRS fún àwọn ẹ̀bùn ńlá, àti ìpadà ọdọọdún. Àṣírí àti ìwé iṣẹ́ yẹn lè ṣiṣẹ́ pọ̀, bí o bá ti ṣètò wọn ṣáájú kí ẹ̀bùn àkọ́kọ́ tó dé.
 
 <br/>
 
-## <img src="/content-images/warning-error-svgrepo-com-b7ea8a50da.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="warning icon"/> The problem
+## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> Ohun tí yóò wà ní ìkọ̀kọ̀ àti ohun tí kò ní wà
 
-Pupọ julọ awọn iṣẹ itọrẹ crypto fun awọn ajọ iranlọwọ ni AMẸRIKA fun ọ ni adirẹsi ti o han gbangba, tabi yi ẹbun naa pada fun ọ nipasẹ ọkan. Lori adirẹsi ti o han gbangba, ẹnikẹni le rii gbogbo ẹbun, iye rẹ ati iwọntunwọnsi rẹ. Olufunni ti o funni ni ikọkọ ni ikọkọ padanu aṣiri yẹn ni kete ti ẹbun naa ba de.
-
-Ẹgbẹ́ tí kìí ṣe ti èrè tún ní àwọn ìwé tí ẹnìkan kò ní: ìwé ẹ̀rí ìfúnni, fọ́ọ̀mù IRS fún àwọn ẹ̀bùn ńláńlá, àti owó tí a ń gbà lọ́dọọdún. Ìpamọ́ àti ìwé náà lè ṣiṣẹ́, níwọ̀n ìgbà tí o bá ti ṣètò fún wọn kí ẹ̀bùn àkọ́kọ́ tó dé.
-
-<br/>
-
-## <img src="/content-images/icons8-lock-2f8e221321.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="lock icon"/> What stays private, and what doesn't
-
-| | Ẹ̀bùn tí a fi ààbò pamọ́ sí àdírẹ́sì ààbò rẹ |
+| | Ẹ̀bùn Tí a dáàbò bò sí Àdírẹ́sì Tí a dáàbò bò rẹ |
 |---|---|
-| Gbogbo ènìyàn | Mi ò rí olùfúnni náà, àdírẹ́sì rẹ tàbí iye owó náà |
-| Ètò àjọ rẹ | Ó rí iye àti àkọsílẹ̀ èyíkéyìí; ó rí olùfúnni náà kìkì tí wọ́n bá sọ fún ọ |
-| Akọṣirò rẹ | Ó rí ohun tí o pín, fún àpẹẹrẹ pẹ̀lú [bọtini wiwo](/zcash-tech/viewing-keys) |
-| Nígbà tí o bá tà á | Tí owó tí o kó láti inú pàṣípààrọ̀ rẹ bá jẹ́ owó tí ó hàn gbangba nìkan, iye tí o kó kúrò nínú adágún ààbò náà yóò di ti gbogbo ènìyàn (wo ojú ìwé yìí) [tile iyipo](/zcash-tech/the-turnstile)) |
+| Gbogbo ènìyàn | Kò lè rí olùfúnni, Àdírẹ́sì rẹ tàbí iye owó náà |
+| Àjọ rẹ | Ó rí iye owó náà àti Ọ̀rọ̀ Ìfiránṣẹ́ èyíkéyìí; ó rí olùfúnni kìkì bí wọ́n bá sọ fún ọ |
+| Akọ̀wé owó rẹ | Ó rí ohun tí o bá pín, fún àpẹẹrẹ pẹ̀lú [viewing key](/zcash-tech/viewing-keys) |
+| Nígbà tí o bá tà á | Bí Pẹpẹ Pàṣípààrọ̀ rẹ bá gba àwọn ìfìdíwọlé Gbangba nìkan, iye tí o bá gbé jáde kúrò nínú Púùlù Tí a dáàbò bò á di ohun gbogbo ènìyàn lè rí (wo [turnstile](/zcash-tech/the-turnstile)) |
 
 <br/>
 
-## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> What you need
+## <img src="/content-images/icons8-toolbox-9bebbb1619.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="toolbox icon"/> Ohun tí o nílò
 
-- Ètò ìgba ẹ̀bùn, tí ìgbìmọ̀ rẹ fọwọ́ sí, tí ó bo owó cryptocurrency
-- A [àpò owó](/using-zcash/wallets) pẹlu awọn adirẹsi aabo, ti agbari n ṣakoso
-- Àkọọ́lẹ̀ pàṣípààrọ̀ ní orúkọ àjọ náà, tí o bá gbèrò láti yí ZEC padà sí dọ́là
-- Akáǹtìwọ́ọ̀kì kan tí ó ti ṣe àwọn ẹ̀bùn tí kì í ṣe owó lọ́wọ́
+- Ìlànà gbígba ẹ̀bùn, tí ìgbìmọ̀ àjọ rẹ fọwọ́ sí, tó kan owó kírípítò
+- [Àpò Owó](/using-zcash/wallets) tó ní àwọn Àdírẹ́sì Tí a dáàbò bò, tí àjọ náà ń ṣàkóso
+- Àkántì Pẹpẹ Pàṣípààrọ̀ tó wà lórúkọ àjọ náà, bí o bá fẹ́ pààrọ̀ ZEC sí dọ́là
+- Akọ̀wé owó tó ti ṣiṣẹ́ pẹ̀lú àwọn ẹ̀bùn tí kì í ṣe owó
 
 <br/>
 
-## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Step-by-step guide
+## <img src="/content-images/ladder-svgrepo-com-7232bf46ed.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="step icon"/> Ìtọ́sọ́nà ìgbésẹ̀-ní-ìgbésẹ̀
 
-### Igbese 1: Pinnu eto imulo rẹ
+### Ìgbésẹ̀ 1: Pinnu ìlànà rẹ
 
-Kọ sílẹ̀, kí o sì jẹ́ kí ìgbìmọ̀ rẹ fọwọ́ sí i:
-- Ta ló lè gbé owó lọ, àti bóyá ènìyàn méjì gbọ́dọ̀ fọwọ́ sí ìgbésẹ̀ kọ̀ọ̀kan
-- Yálà o ta gbogbo ẹ̀bùn lẹ́sẹ̀kẹsẹ̀ tàbí o ní díẹ̀ ZEC
-- Boya o gba awọn ẹbun ti a ko mọ, ati titi de iye wo ni o gba
+ kọ ọ́ sílẹ̀, kí ìgbìmọ̀ àjọ rẹ sì fọwọ́ sí i:
+- Ta ló lè gbé owó, àti bóyá ènìyàn méjì gbọ́dọ̀ fọwọ́ sí gbogbo ìgbékalẹ̀ owó
+- Bóyá o máa ń tà gbogbo ẹ̀bùn lẹ́sẹ̀kẹsẹ̀ tàbí kí o pa díẹ̀ lára ZEC mọ́
+- Bóyá o gba àwọn ẹ̀bùn aláìlórúkọ, àti iye tí o pọ̀ jù tí o lè gbà
 
-### Igbesẹ 2: Ṣeto apamọwọ kan ti awọn iṣakoso agbari
+### Ìgbésẹ̀ 2: Ṣètò Àpò Owó tí àjọ rẹ ń ṣàkóso
 
-- Ṣẹ̀dá àpò owó lórí ẹ̀rọ àjọ kan, kìí ṣe fóònù ara ẹni
-- Tọju gbolohun irugbin naa laisi ayelujara, pẹlu awọn ọlọpa meji ti ọkọọkan le de ọdọ rẹ
-- Fun iṣakoso ti a pin, wo [Ṣíṣe Ìṣúra Àwùjọ Àdáni kan](/zcash-use-cases/private-community-treasury)
+- Ṣẹ̀dá Àpò Owó náà lórí ẹ̀rọ àjọ, kì í ṣe fóònù ara ẹni
+- Pa Ọ̀rọ̀ Ìmúpadàbọ̀ mọ́ síta wíwọlé síta lórí ẹ̀rọ, pẹ̀lú àwọn òṣìṣẹ́ méjì tí ọ̀kọ̀ọ̀kan lè dé ọ̀dọ̀ rẹ̀
+- Fún ìṣàkóso pínpín, wo [Ṣàkóso Ìṣúra Àwùjọ Lọ́nà Àdáni](/zcash-use-cases/private-community-treasury)
 
-### Igbesẹ 3: Ṣe atẹjade adirẹsi ti a daabobo
+### Ìgbésẹ̀ 3: Ṣe àtẹ̀jáde Àdírẹ́sì Tí a dáàbò bò
 
-- Pin adirẹsi ti a fi aabo pamọ nikan lori oju-iwe ẹbun rẹ [adirẹsi iṣọkan](/using-zcash/unified-addresses) bẹ̀rẹ̀ pẹ̀lú `u1`, ṣùgbọ́n ó tún lè ní olugba tí ó hàn gbangba, ẹ̀bùn láti inú àpò tí ó hàn gbangba nìkan sì máa ń dé sí gbangba. Lo àdírẹ́sì àpamọ́ àpò rẹ tí ó bá ní ọ̀kan.
-- Má ṣe tẹ àdírẹ́sì tí ó ṣe kedere jáde (ó bẹ̀rẹ̀ pẹ̀lú `t1` or `t3`)
-- Beere lọwọ awọn olufunni ti wọn fẹ iwe-ẹri isanwo lati fi imeeli wọn sinu [àkọsílẹ̀](/using-zcash/memos). Àkọsílẹ̀ náà jẹ́ ti ìkọ̀kọ̀, nítorí náà àjọ rẹ nìkan ló lè kà á.
+- Pín Àdírẹ́sì Tí a dáàbò bò-nìkan sí ojúewé ẹ̀bùn rẹ. [Àdírẹ́sì Ìṣọ̀kan](/using-zcash/unified-addresses) máa ń bẹ̀rẹ̀ pẹ̀lú `u1`, ṣùgbọ́n ó tún lè ní olùgbà Gbangba, nígbà náà ẹ̀bùn láti inú Àpò Owó Gbangba-nìkan yóò dé ní gbangba. Lo Àdírẹ́sì Tí a dáàbò bò-nìkan ti Àpò Owó rẹ bí ó bá ní ọ̀kan.
+- Má ṣe ṣe àtẹ̀jáde Àdírẹ́sì Gbangba (ó máa ń bẹ̀rẹ̀ pẹ̀lú `t1` tàbí `t3`)
+- Bẹ̀rẹ̀ sí í béèrè lọ́wọ́ àwọn olùfúnni tó fẹ́ ìwé ẹ̀rí pé kí wọ́n fi ímeèlì wọn sínú [Ọ̀rọ̀ Ìfiránṣẹ́](/using-zcash/memos). Ọ̀rọ̀ Ìfiránṣẹ́ náà jẹ́ Ìṣàmìpamọ́, nítorí náà àjọ rẹ nìkan ló lè kà á.
 
-### Igbesẹ 4: Gba gbogbo ẹbun silẹ
+### Ìgbésẹ̀ 4: Ṣàkọsílẹ̀ gbogbo ẹ̀bùn
 
-Fún ẹ̀bùn kọ̀ọ̀kan, kọ sílẹ̀:
-- Ọjọ́ àti àkókò tí a gbà
-- Iye ni ZEC
-- Iye owo ni awọn dọla AMẸRIKA ni akoko yẹn, ati orisun idiyele ti o lo
-- ID iṣowo ati akọsilẹ
+Fún gbogbo ẹ̀bùn, kọ àwọn wọ̀nyí sílẹ̀:
+- Ọjọ́ àti àkókò tí o gbà á
+- Iye rẹ̀ ní ZEC
+- Iye rẹ̀ ní dọ́là US ní àkókò yẹn, àti orísun iye owó tí o lò
+- ID Ìṣípò Owó àti Ọ̀rọ̀ Ìfiránṣẹ́
 
-IRS ṣe itọju ZEC gẹgẹbi ohun-ini ([Àkíyèsí 2014-21](https://www.irs.gov/pub/irs-drop/n-14-21.pdf)), nítorí náà èyí jẹ́ àfikún tí kìí ṣe owó nínú àwọn ìwé rẹ. Láti fún akọ̀wé rẹ ní àǹfààní láti kà ìwé nìkan, wo [Ntọju awọn igbasilẹ pẹlu ZEC ti a daabobo](/zcash-use-cases/keeping-records-with-shielded-zec).
+IRS ka ZEC sí ohun ìní ([Notice 2014-21](https://www.irs.gov/pub/irs-drop/n-14-21.pdf)), nítorí náà èyí jẹ́ àfikún tí kì í ṣe owó nínú ìwé ìṣúná rẹ. Láti fún akọ̀wé owó rẹ ní àǹfààní kíkà-nìkan, wo [Ṣíṣe àkọsílẹ̀ pẹ̀lú ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) Tí a dáàbò bò.
 
-### Igbese 5: Gba ẹbun ti $250 tabi diẹ sii
+### Ìgbésẹ̀ 5: Jẹ́rìí sí àwọn ẹ̀bùn $250 tàbí jù bẹ́ẹ̀ lọ
 
-Olùfúnni kò le yọ owó ẹ̀bùn kan ṣoṣo ti $250 tàbí jù bẹ́ẹ̀ lọ kúrò láìsí ìfọwọ́sowọ́pọ̀ ìkọ̀wé láti ọ̀dọ̀ rẹ ([Àtẹ̀jáde 1771](https://www.irs.gov/pub/irs-pdf/p1771.pdf)). Fún ẹ̀bùn ZEC kan, fi kún un:
+Olùfúnni kò lè yọ ẹ̀bùn kan ṣoṣo tó jẹ́ $250 tàbí jù bẹ́ẹ̀ lọ kúrò nínú owó orí láìsí ìjẹ́rìí àkọsílẹ̀ láti ọ̀dọ̀ rẹ ([Publication 1771](https://www.irs.gov/pub/irs-pdf/p1771.pdf)). Fún ẹ̀bùn ZEC, fi àwọn wọ̀nyí kún un:
 - Orúkọ àjọ rẹ
 - Ọjọ́ tí o gbà á
-- Àpèjúwe ẹ̀bùn náà, fún àpẹẹrẹ "1.5 ZEC". Má ṣe fi iye owó dọ́là kan sí i: iṣẹ́ olùfúnni ni ṣíṣe iye owó ẹ̀bùn náà.
-- Yálà o fún ni ohunkóhun ní pàṣípààrọ̀, fún àpẹẹrẹ "A kò pèsè ọjà tàbí iṣẹ́ kankan ní pàṣípààrọ̀ fún owó yìí."
+- Àpèjúwe ẹ̀bùn náà, fún àpẹẹrẹ “1.5 ZEC”. Má ṣe kọ iye owó dọ́là sí i: iṣẹ́ olùfúnni ni láti mọ iye ẹ̀bùn náà.
+- Bóyá o fún olùfúnni ní ohunkóhun padà, fún àpẹẹrẹ “A kò pèsè ọjà tàbí iṣẹ́ kankan ní pàṣípààrọ̀ fún àfikún yìí.”
 
-Olùfúnni náà gbọ́dọ̀ ní i kí ó tó fi àkọsílẹ̀ owó orí rẹ̀ sílẹ̀ ([Ìtẹ̀jáde 526](https://www.irs.gov/pub/irs-pdf/p526.pdf)). Àwọn àjọ sábà máa ń fi ránṣẹ́ kí ó tó di ọjọ́ 31 oṣù kìíní ọdún tó ń bọ̀; fífi ránṣẹ́ lẹ́sẹ̀kẹsẹ̀ ló rọrùn jù.
+Olùfúnni gbọ́dọ̀ ní ìwé náà kí wọ́n tó fi ìpadà owó orí wọn sílẹ̀ ([Publication 526](https://www.irs.gov/pub/irs-pdf/p526.pdf)). Àwọn àjọ sábà máa ń fi ránṣẹ́ ní January 31 ti ọdún tó tẹ̀ lé e; fífi ránṣẹ́ lẹ́sẹ̀kẹsẹ̀ ló rọrùn jù.
 
-### Igbesẹ 6: Fi ọwọ si Fọọmu 8283 fun awọn ẹbun ti o ju $5,000 lọ
+### Ìgbésẹ̀ 6: Fọwọ́ sí Form 8283 fún àwọn ẹ̀bùn tó ju $5,000 lọ
 
-Tí olùfúnni bá béèrè fún ohun tó ju $5,000 lọ, ó nílò àyẹ̀wò tó péye. Crypto kò kà sí ààbò tí gbogbo ènìyàn ń tà, nítorí náà àyẹ̀wò náà kan rẹ̀ ([Ìtẹ̀jáde 526](https://www.irs.gov/pub/irs-pdf/p526.pdf), [CCA 202302012](https://www.irs.gov/pub/irs-wd/202302012.pdf)). Olùfúnni mú ọ wá [Fọ́ọ̀mù 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf), o sì fọwọ́ sí apá tí a ti parí ní Apá B. Ìfọwọ́sowọ́pọ̀ rẹ jẹ́rìí sí i pé o gba ZEC ní ọjọ́ náà; kò jẹ́rìí sí iye olùfúnni náà ([Awọn ibeere IRS beere, Q36](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
+Bí olùfúnni bá béèrè láti yọ iye tó ju $5,000 lọ kúrò nínú owó orí, wọ́n nílò ìṣirò iye ohun ìní láti ọ̀dọ̀ amọ̀ja tó tóótun. Kírípítò kì í kà sí ààbò tí a ń ṣòwò ní ọjà gbogbogbòò, nítorí náà ìṣirò iye náà kan án ([Publication 526](https://www.irs.gov/pub/irs-pdf/p526.pdf), [CCA 202302012](https://www.irs.gov/pub/irs-wd/202302012.pdf)). Olùfúnni yóò mú [Form 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf) wá fún ọ, ìwọ yóò sì fọwọ́ sí apá olùgbà ẹ̀bùn ti Section B. Ìfọwọ́sí rẹ jẹ́rìí pé o gba ZEC ní ọjọ́ yẹn; kò jẹ́rìí sí iye tí olùfúnni sọ ([IRS FAQ, Q36](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
 
-### Igbese 7: Yipada si awọn dọla, ti o ba nilo lati
+### Ìgbésẹ̀ 7: Pààrọ̀ sí dọ́là, bí o bá nílò rẹ̀
 
-- Ṣàyẹ̀wò àwọn pàṣípààrọ̀ tí ó gba àwọn ìdókòwò ààbò lórí [Àwọn Pípàṣípààrọ̀ Ààbò](/using-zcash/custodial-exchanges). Ọpọlọpọ gba awọn idogo ti o han gbangba nikan.
-- Tí tìrẹ bá jẹ́ ohun tí ó ṣe kedere nìkan, gbé ZEC láti inú àpò ìpamọ́ rẹ sí ibi ìtajà náà ní ìgbésẹ̀ kan, ní àkókò tí o bá tà á. Iye yẹn yóò di ti gbogbo ènìyàn, ṣùgbọ́n àwọn ẹ̀bùn mìíràn àti owó rẹ yóò wà ní ìkọ̀kọ̀.
-- Tí o bá ta ZEC láàrín ọdún mẹ́ta lẹ́yìn tí o gbà á, tí o sì fọwọ́ sí Apá B ti Fọ́ọ̀mù 8283 ti olùfúnni, fi fáìlì náà sílẹ̀ [Fọ́ọ̀mù 8282](https://www.irs.gov/pub/irs-pdf/f8282.pdf) láàrín ọjọ́ 125 lẹ́yìn títà náà, kí o sì fi ẹ̀dà kan ránṣẹ́ sí olùfúnni náà ([Awọn ibeere IRS beere, Q37](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
+- Ṣàyẹ̀wò àwọn Pẹpẹ Pàṣípààrọ̀ tó gba àwọn ìfìdíwọlé Tí a dáàbò bò ní [Àwọn Pẹpẹ Pàṣípààrọ̀ Olùtọ́jú](/using-zcash/custodial-exchanges). Ọ̀pọ̀ gba àwọn ìfìdíwọlé Gbangba nìkan.
+- Bí Pẹpẹ Pàṣípààrọ̀ rẹ bá gba Gbangba nìkan, gbé ZEC kúrò nínú Àpò Owó Tí a dáàbò bò rẹ lọ sí Pẹpẹ Pàṣípààrọ̀ ní ìgbésẹ̀ kan, ní àkókò tí o bá ń tà á. Iye yẹn yóò di gbangba, ṣùgbọ́n àwọn ẹ̀bùn rẹ yòókù àti ìwọ̀ntúnwọ̀nsì owó rẹ yóò wà ní ìkọ̀kọ̀.
+- Bí o bá ta ZEC láàárín ọdún 3 láti ìgbà tí o ti gbà á, tí o sì ti fọwọ́ sí Section B ti Form 8283 olùfúnni, fi [Form 8282](https://www.irs.gov/pub/irs-pdf/f8282.pdf) sílẹ̀ láàárín ọjọ́ 125 lẹ́yìn títà náà, kí o sì fi ẹ̀dà kan ránṣẹ́ sí olùfúnni ([IRS FAQ, Q37](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
 
-### Igbesẹ 8: Ṣe ijabọ lori ipadabọ ọdọọdun rẹ
+### Ìgbésẹ̀ 8: Ròyìn rẹ̀ nínú ìpadà ọdọọdún rẹ
 
-Ṣe ìròyìn àwọn ẹ̀bùn ZEC gẹ́gẹ́ bí àwọn àfikún tí kìí ṣe owó lórí ìdápadà Fọ́ọ̀mù 990-series rẹ, pẹ̀lú [Ṣètò M](https://www.irs.gov/forms-pubs/about-schedule-m-form-990) tí ó bá kan ọ́. Béèrè lọ́wọ́ akọ̀wé rẹ bí o ṣe lè ṣe àkójọ àwọn ẹ̀bùn tí a kò mọ̀.
-
-<br/>
-
-## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Anonymous donors: what they can and can't claim
-
-- Ìpamọ́ láti ọ̀dọ̀ gbogbo ènìyàn kò jọ àìjẹ́-ẹni-mọ̀ láti ọ̀dọ̀ rẹ. Olùfúnni lè fúnni ní ìkọ̀kọ̀ kí ó sì tún pín ìmeeli rẹ̀ nínú ìwé ìrántí láti gba ìwé ẹ̀rí ìsanwó.
-- Ẹni tí ó bá jẹ́ olùfúnni tí a kò mọ̀ sí orúkọ rẹ̀ kò lè gba ìfọwọ́sowọ́pọ̀, nítorí náà wọn kò lè yọ owó ẹ̀bùn kan ṣoṣo tí ó jẹ́ $250 tàbí jù bẹ́ẹ̀ lọ kúrò.
-- Lẹ́gbẹ̀ẹ́ $5,000, olùfúnni náà tún nílò àyẹ̀wò àti ìfọwọ́sowọ́pọ̀ rẹ lórí Fọ́ọ̀mù 8283, èyí tí ó túmọ̀ sí sísọ fún ọ ẹni tí wọ́n jẹ́.
-- Fún olùfúnni, ẹ̀bùn ZEC tí a bá fún ní ohun tí ó ju ọdún kan lọ sábà máa ń yọkúrò ní iye ọjà tí ó tọ́, láìsí owó orí èrè lórí ẹ̀bùn náà ([Awọn ibeere IRS n beere nigbagbogbo, Q34–Q35](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
-
-Sọ èyí lórí ojú ìwé ẹ̀bùn rẹ, kí àwọn olùfúnni lè yan kí wọ́n tó fúnni.
+Ròyìn àwọn ẹ̀bùn ZEC gẹ́gẹ́ bí àfikún tí kì í ṣe owó nínú ìpadà owó orí Form 990-series rẹ, pẹ̀lú [Schedule M](https://www.irs.gov/forms-pubs/about-schedule-m-form-990) bí ó bá kan ọ. Béèrè lọ́wọ́ akọ̀wé owó rẹ bí o ṣe lè ṣe àkójọ àwọn ẹ̀bùn aláìlórúkọ.
 
 <br/>
 
-## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Common mistakes to avoid
+## <img src="/content-images/user-svgrepo-com-21adf62b7c.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="user icon"/> Àwọn olùfúnni aláìlórúkọ: ohun tí wọ́n lè béèrè àti ohun tí wọn kò lè béèrè
 
-- Dídá àwọn ẹ̀bùn mú nínú àpò ara ẹni ti òṣìṣẹ́ kan
-- Títẹ̀jáde àdírẹ́sì tí ó ṣe kedere, tàbí àdírẹ́sì ìdókòwò pàṣípààrọ̀, gẹ́gẹ́ bí àdírẹ́sì ẹ̀bùn rẹ
-- Fifi iye dola kan sinu itẹwọgba naa
-- Títà láàárín ọdún mẹ́ta kí o sì gbàgbé Fọ́ọ̀mù 8282
-- Ṣíṣe ìlérí ìdínkù owó-orí fún àwọn olùfúnni aláìlórúkọ
+- Àṣírí kúrò lọ́dọ̀ gbogbo ènìyàn kì í ṣe ohun kan náà pẹ̀lú jíjẹ́ aláìlórúkọ sí ọ. Olùfúnni lè fi ẹ̀bùn ránṣẹ́ ní ìkọ̀kọ̀, síbẹ̀ kí ó pín ímeèlì rẹ̀ sínú Ọ̀rọ̀ Ìfiránṣẹ́ láti gba ìwé ẹ̀rí.
+- Olùfúnni tó bá dúró aláìlórúkọ sí ọ kò lè gba ìjẹ́rìí, nítorí náà kò lè yọ ẹ̀bùn kan ṣoṣo tó jẹ́ $250 tàbí jù bẹ́ẹ̀ lọ kúrò nínú owó orí.
+- Bí ẹ̀bùn náà bá ju $5,000 lọ, olùfúnni tún nílò ìṣirò iye ohun ìní àti ìfọwọ́sí rẹ lórí Form 8283, èyí túmọ̀ sí pé ó ní láti sọ fún ọ ẹni tí òun jẹ́.
+- Fún olùfúnni, ẹ̀bùn ZEC tí wọ́n bá ti pa mọ́ fún ohun tó ju ọdún 1 lọ, ní gbogbogbòò lè jẹ́ èyí tí a yọ kúrò ní iye ọjà tó tọ́, láìsí owó orí èrè olú-owó lórí ẹ̀bùn náà ([IRS FAQ, Q34–Q35](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions)).
 
-<br/>
-
-## <img src="/content-images/checked-checkbox-svgrepo-com-7ea19022da.svg" width="28" height="28" className="inline-block align-middle mr-1 p-[2px]" alt="done icon"/> Result
-
-O le:
-- Gba ZEC laisi fi awọn olufunni rẹ tabi iwọntunwọnsi rẹ han
-- Fun awọn olufunni ni awọn iwe aṣẹ ti wọn nilo lati beere fun idinku owo kan
-- Ṣe àkọsílẹ̀ àwọn àkọsílẹ̀ tí akọ̀wé àti olùṣàyẹ̀wò rẹ lè ṣàyẹ̀wò
+Sọ èyí lórí ojúewé ẹ̀bùn rẹ, kí àwọn olùfúnni lè yan kí wọ́n tó fúnni.
 
 <br/>
 
-## Àwọn Orísun
+## <img src="/content-images/icons8-cancel-7f786be3c1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="cancel icon"/> Àṣìṣe tó wọ́pọ̀ láti yẹra fún
 
-- [IRS: Awọn ibeere ti a maa n beere nigbagbogbo lori awọn iṣowo owo foju](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions) (Àwọn àjọ ìrànwọ́ Q34–Q37)
-- [Àkíyèsí IRS 2014-21](https://www.irs.gov/pub/irs-drop/n-14-21.pdf)
-- [Ìtẹ̀jáde IRS 1771: Àwọn àfikún ìrànlọ́wọ́, ẹ̀rí àti ìfihàn](https://www.irs.gov/pub/irs-pdf/p1771.pdf)
-- [Ìtẹ̀jáde IRS 526: Àwọn àfikún ìrànlọ́wọ́](https://www.irs.gov/pub/irs-pdf/p526.pdf)
-- [Ìtẹ̀jáde IRS 561: Pípín iye ohun ìní tí a fi fúnni](https://www.irs.gov/pub/irs-pdf/p561.pdf)
-- [Ìmọ̀ràn Àgbà fún Ìgbìmọ̀ràn IRS 202302012: àwọn ìdíyelé fún àwọn ẹ̀bùn crypto](https://www.irs.gov/pub/irs-wd/202302012.pdf)
-- [Fọ́ọ̀mù 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf) àti [Fọ́ọ̀mù 8282](https://www.irs.gov/pub/irs-pdf/f8282.pdf)
+- Pípa àwọn ẹ̀bùn mọ́ sínú Àpò Owó ti ara ẹni ọmọ òṣìṣẹ́
+- Ṣíṣe àtẹ̀jáde Àdírẹ́sì Gbangba, tàbí Àdírẹ́sì ìfìdíwọlé Pẹpẹ Pàṣípààrọ̀, gẹ́gẹ́ bí Àdírẹ́sì ẹ̀bùn rẹ
+- Fífi iye dọ́là sínú ìjẹ́rìí
+- Títà láàárín ọdún 3 àti gbígbàgbé Form 8282
+- Ṣíṣe ìlérí fún àwọn olùfúnni aláìlórúkọ pé wọ́n lè yọ ẹ̀bùn náà kúrò nínú owó orí
 
 <br/>
 
-## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Related
+## Àwọn orísun
 
-- [Gba Awọn ẹbun ni ikọkọ](/zcash-use-cases/receive-donations-privately) - imọran kanna fun awọn ẹni-kọọkan
-- [Ntọju awọn igbasilẹ pẹlu ZEC ti a daabobo](/zcash-use-cases/keeping-records-with-shielded-zec) - awọn akọsilẹ ati awọn bọtini wiwo fun awọn iwe rẹ
-- [Àwọn Kọ́kọ́rọ́ Wíwo](/zcash-tech/viewing-keys) - iwọle kika-nikan fun akọọlẹ tabi oluyẹwo kan
-- [Ìyípadà náà](/zcash-tech/the-turnstile) - kini o di gbangba nigbati ZEC ba fi adagun-odo ti o ni aabo silẹ
+- [IRS: Àwọn ìbéèrè tí a sábà máa ń béèrè nípa àwọn Ìṣípò Owó owó oní-nọ́ńbà](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions) (Q34–Q37 kan àwọn àjọ aláàánú)
+- [IRS Notice 2014-21](https://www.irs.gov/pub/irs-drop/n-14-21.pdf)
+- [IRS Publication 1771: Àwọn àfikún aláàánú, ìmúdájú àti ìfihàn](https://www.irs.gov/pub/irs-pdf/p1771.pdf)
+- [IRS Publication 526: Àwọn àfikún aláàánú](https://www.irs.gov/pub/irs-pdf/p526.pdf)
+- [IRS Publication 561: Ṣíṣe ìpinnu iye ohun ìní tí a fi ṣètọrẹ](https://www.irs.gov/pub/irs-pdf/p561.pdf)
+- [IRS Chief Counsel Advice 202302012: ìṣirò iye fún àwọn ẹ̀bùn kírípítò](https://www.irs.gov/pub/irs-wd/202302012.pdf)
+- [Form 8283](https://www.irs.gov/pub/irs-pdf/f8283.pdf) àti [Form 8282](https://www.irs.gov/pub/irs-pdf/f8282.pdf)
 
 <br/>
 
-## Igbese ti o tẹle
+## <img src="/content-images/chain-for-links-svgrepo-com-117ee0dec1.svg" width="24" height="24" className="inline-block align-middle mr-1 p-[2px]" alt="chain-links icon"/> Àwọn ohun tó jọmọ́
 
-- [Ṣíṣe Ìṣúra Àwùjọ Àdáni kan](/zcash-use-cases/private-community-treasury)
+- [Gba Àwọn Ẹ̀bùn Lọ́nà Àdáni](/zcash-use-cases/receive-donations-privately) - èrò kan náà fún ẹnì kọ̀ọ̀kan
+- [Ṣíṣe àkọsílẹ̀ pẹ̀lú ZEC](/zcash-use-cases/keeping-records-with-shielded-zec) Tí a dáàbò bò - Ọ̀rọ̀ Ìfiránṣẹ́ àti viewing keys fún ìwé ìṣúná rẹ
+- [Viewing Keys](/zcash-tech/viewing-keys) - àǹfààní kíkà-nìkan fún akọ̀wé owó tàbí olùṣàyẹ̀wò ìwé ìṣúná
+- [Turnstile](/zcash-tech/the-turnstile) - ohun tí yóò di gbangba nígbà tí ZEC bá kúrò nínú Púùlù tí a dáàbò bò
+
+<br/>
+
+## Ìgbésẹ̀ tó kàn
+
+- [Ibi tí o ti lè Ṣètọrẹ ZEC](/zcash-use-cases/where-to-donate-zec)
 
 <br/>

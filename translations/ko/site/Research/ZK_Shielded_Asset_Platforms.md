@@ -22,12 +22,12 @@ Firn을 사용하려면 프로토콜에 ETH를 예치합니다. Firn 잔액이 �
 **[StarkEX](https://starkware.co/starkex/):** 이더리움 메인넷에서 운영되는 레이어 2 scaling 엔진입니다. 거래를 오프체인에서 일괄 처리한 다음 StarkEX 서비스로 전송합니다. StarkEX는 거래를 검증하고 관련 잔액을 업데이트하며, 거래의 유효성에 기반해 STARK 증명을 생성합니다. 온체인 검증자 스마트 컨트랙트가 STARK 증명을 수신하고 검증합니다 - [백서](https://docs.starkware.co/starkex-v4/)
 
 
-**[Manta Network](https://www.manta.network/):** 웹 3, 디파이 등을 위한 온체인 프라이버시입니다. 가장 빠른 ZK L1 체인인 Manta Atlantic은 규정을 준수하는 온체인 프라이버시와 신원 확인을 통해 웹3에 프로그래밍 가능한 프라이버시를 제공합니다. $MANTA의 고정 공급량은 1,000,000,000개이며 인플레이션 일정은 없습니다. $MANTA 토큰은 상환되는 즉시 자동으로 소각됩니다 - [Whitepaper](https://docs.manta.network/) 
+**[MANTA Network](https://www.manta.network/):** 웹 3, 디파이 등을 위한 온체인 프라이버시입니다. 가장 빠른 ZK L1 체인인 MANTA Atlantic은 규정을 준수하는 온체인 프라이버시와 신원 확인을 통해 웹3에 프로그래밍 가능한 프라이버시를 제공합니다. $MANTA의 고정 공급량은 1,000,000,000개이며 인플레이션 일정은 없습니다. $MANTA 토큰은 상환되는 즉시 자동으로 소각됩니다 - [Whitepaper](https://docs.manta.network/)
 
 **[Boltz](https://web.archive.org/web/20260820131421/https://boltz.exchange/):** Boltz는 레이어 2 솔루션입니다. Boltz는 프라이버시를 최우선으로 하는 비커스터디형 비트코인 거래소로, Liquid 및 Lightning Network 같은 비트코인의 여러 레이어를 연결하는 브릿지 역할을 합니다. Boltz를 사용하면 비트코인을 레이어 간에 원활하게 스왑할 수 있습니다. Boltz 스왑은 비커스터디 방식이므로, 스왑 과정 전체에서 사용자는 자신의 비트코인을 항상 직접 통제할 수 있습니다 [Whitepaper](https://web.archive.org/web/20230525142208/https://docs.boltz.exchange/en/latest/) 
 
 
-**[ShadeProtocol](https://shadeprotocol.io/)**: Shade Protocol은 Secret Network에 구축된 프라이버시 보호형 디파이 애플리케이션의 레이어 2 모음입니다. 주요 애플리케이션으로는 스테이블코인, 거버넌스, 위임 지분, 스테이킹 파생상품, 보험, 합성 자산, 대출, DEX 등이 있습니다 - [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
+**[Shade Protocol](https://shadeprotocol.io/)**: Shade Protocol은 Secret Network에 구축된 프라이버시 보호형 디파이 애플리케이션의 레이어 2 모음입니다. 주요 애플리케이션으로는 스테이블코인, 거버넌스, 위임 지분, 스테이킹 파생상품, 보험, 합성 자산, 대출, DEX 등이 있습니다 - [Whitepaper](https://docs.shadeprotocol.io/shade-protocol)
 
 **[PantherProtocol](https://www.pantherprotocol.io/)**: 온체인 데이터를 보호하고 규정을 준수하는 디파이 접근을 가능하게 하는 영지식 크로스프로토콜 레이어입니다. **작동 방식** 자산을 Panther에 예치해 zAssets라고 하는 1:1 담보형 거래정보 보호 자산을 사용하세요. 여러 종류의 자산을 Panther Pools에 보관하면서 영지식 증명으로 온체인 데이터를 보호할 수 있습니다. 서로 다른 가치와 아이디어, 메커니즘을 제시하는 레이어 1 및 2 블록체인이 많습니다. Panther는 그중 하나가 모든 것을 차지할 것으로 기대하는 대신, 블록체인들을 비공개로 연결하는 인프라를 구축합니다. - [Whitepaper](https://docs.pantherprotocol.io/) 
 
@@ -58,7 +58,11 @@ Firn을 사용하려면 프로토콜에 ETH를 예치합니다. Firn 잔액이 �
 ***
 
 
-**[Ironfish Network](https://ironfish.network/)**: Ironfish은 모든 거래를 암호화해 민감한 자산 정보를 공개되지 않도록 보호합니다. 읽기 전용 viewing key를 사용하면 규정을 준수하면서 자산을 직접 통제할 수 있습니다. Iron Fish는 작업 증명(PoW) 기반의 탈중앙화 레이어 1 블록체인이자 검열에 강하고 누구나 이용할 수 있는 공개 블록체인 프로젝트입니다. 모든 거래에 강력한 프라이버시 보장을 제공하도록 설계되었습니다 - **자산 스왑**: 가능 - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+<<<<<<< Updated upstream
+**[Iron Fish 네트워크](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish는 모든 거래를 암호화해 민감한 자산 정보가 공개되지 않도록 보호합니다. 읽기 전용 viewing key를 사용하면 규정을 준수하면서 자산을 직접 통제할 수 있습니다. Iron Fish는 작업 증명(PoW) 기반의 탈중앙화 레이어 1 블록체인이자 검열에 강하고 누구나 이용할 수 있는 공개 블록체인 프로젝트입니다. 모든 거래에 강력한 프라이버시 보장을 제공하도록 설계되었습니다 - **자산 스왑**: 가능 - [백서](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+=======
+**[Iron Fish Network](https://ironfish.network/)**: Iron Fish는 모든 거래를 암호화해 민감한 자산 정보를 공개되지 않도록 보호합니다. 읽기 전용 viewing key를 사용하면 규정을 준수하면서 자산을 직접 통제할 수 있습니다. Iron Fish는 작업 증명(PoW) 기반의 탈중앙화 레이어 1 블록체인이자 검열에 강하고 누구나 이용할 수 있는 공개 블록체인 프로젝트입니다. 모든 거래에 강력한 프라이버시 보장을 제공하도록 설계되었습니다 - **자산 스왑**: 가능 - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+>>>>>>> Stashed changes
 ***
 
 

@@ -8,9 +8,9 @@
 
 ## خلاصه
 
-* از 23 سپتامبر 2026، Ledger Wallet Desktop از ZEC محافظت‌شده پشتیبانی می‌کند. یک حساب Zcash دارای یک موجودی شفاف و یک موجودی خصوصی در استخر Ironwood است.
+* از 23 سپتامبر 2026‏، Ledger Wallet Desktop از ZEC محافظت‌شده پشتیبانی می‌کند. یک حساب Zcash دارای یک موجودی شفاف و یک موجودی خصوصی در استخر Ironwood است.
 * فعلاً فقط نسخهٔ دسکتاپ پشتیبانی می‌شود. پشتیبانی از موبایل «به‌زودی» اعلام شده است.
-* شما به یک Nano S Plus، Nano X، Stax یا Flex (نه Nano S اصلی)، Ledger Wallet Desktop نسخهٔ 4.21 یا بالاتر و آخرین نسخهٔ اپ Zcash نیاز دارید.
+* شما به یک Nano S Plus‏، Nano X‏، Stax یا Flex (نه Nano S اصلی)‏، جدیدترین Ledger Wallet Desktop (دست‌کم نسخهٔ 4.25.0) و اپ Zcash نسخهٔ 3.12.0 یا بالاتر نیاز دارید. نسخه‌های قدیمی‌تر از NU7 (6 نوامبر 2026) نمی‌توانند تراکنش‌های Zcash را امضا کنند و نسخه‌های اپ قدیمی‌تر از 3.12.0 شناسهٔ شاخهٔ NU8 را نمی‌پذیرند (NU8 در بلوک 3,685,000‏، 17 دسامبر 2026 فعال می‌شود).
 * یک بار روی **Enable shielded** کلیک کنید: Ledger شما یک کلید مشاهده صادر می‌کند تا اپ دسکتاپ بتواند وجوه خصوصی شما را پیدا کند. کلیدهای خرج‌کننده هرگز از دستگاه خارج نمی‌شوند.
 * هر زمان که می‌توانید، به آدرس خصوصی (u1...) دریافت کنید. انتقال ZEC از موجودی شفاف به موجودی خصوصی امکان‌پذیر است، اما این دو را به هم مرتبط می‌کند.
 * هر ارسال روی صفحهٔ Ledger بررسی و امضا می‌شود. آدرس‌ها را همان‌جا، کاراکتر به کاراکتر، بررسی کنید.
@@ -21,19 +21,19 @@ Zcash دو نوع موجودی دارد. ZEC شفاف (آدرس‌های t1) م�
 
 Ledger کلیدهای خرج‌کنندهٔ شما را روی دستگاه سخت‌افزاری نگه می‌دارد. برای نمایش موجودی خصوصی، Ledger Wallet Desktop به یک Full Viewing Key یکپارچه (UFVK) نیاز دارد. دستگاه آن را یک بار صادر می‌کند و اپ دسکتاپ از آن برای اسکن بلاک‌چین و یافتن noteهای محافظت‌شدهٔ شما استفاده می‌کند. کلید مشاهده می‌تواند تاریخچهٔ محافظت‌شدهٔ شما را ببیند اما نمی‌تواند خرج کند؛ بنابراین با آن مانند یک اطلاعات خصوصی رفتار کنید.
 
-مراحل زیر شامل نصب اپ Zcash، افزودن حساب، فعال‌سازی موجودی خصوصی، دریافت، محافظت‌کردن ZEC شفاف و ارسال از موجودی خصوصی است.
+مراحل زیر شامل نصب اپ Zcash‏، افزودن حساب، فعال‌سازی موجودی خصوصی، دریافت، محافظت‌کردن ZEC شفاف و ارسال از موجودی خصوصی است.
 
 ## مرور کلی
 
-در 23 سپتامبر 2026، Ledger پشتیبانی بومی از ZEC محافظت‌شده را به Ledger Wallet Desktop اضافه کرد. اکنون یک حساب Zcash یک موجودی شفاف و یک موجودی خصوصی در استخر Ironwood مربوط به Zcash نگه می‌دارد. کلیدهای خصوصی شما روی Ledger شما باقی می‌مانند و هر تراکنش روی دستگاه بررسی و امضا می‌شود.
+در 23 سپتامبر 2026‏، Ledger پشتیبانی بومی از ZEC محافظت‌شده را به Ledger Wallet Desktop اضافه کرد. اکنون یک حساب Zcash یک موجودی شفاف و یک موجودی خصوصی در استخر Ironwood مربوط به Zcash نگه می‌دارد. کلیدهای خصوصی شما روی Ledger شما باقی می‌مانند و هر تراکنش روی دستگاه بررسی و امضا می‌شود.
 
 **فقط دسکتاپ.** در اطلاعیهٔ Ledger آمده است که ZEC محافظت‌شده «فقط در Ledger Wallet Desktop در دسترس است. پشتیبانی از موبایل در حال حاضر در دسترس نیست، اما به‌زودی ارائه می‌شود.» اپ دسکتاپ نیز همین اطلاعیه را نمایش می‌دهد. بررسی‌شده در 15 اکتبر 2026.
 
 ## آماده‌سازی
 
-- یک دستگاه Ledger که اپ Zcash را اجرا کند: Nano S Plus، Nano X، Stax یا Flex. اپ فعلی Zcash برای Nano S اصلی ساخته نشده است.
-- Ledger Wallet Desktop نسخهٔ 4.21 یا بالاتر، که فقط از [ledger.com](https://www.ledger.com) دانلود شده باشد. در این راهنما از نسخهٔ 4.24.0 استفاده شده است.
-- آخرین نسخهٔ اپ Zcash روی Ledger شما (هنگام نگارش این راهنما 3.9.4).
+- یک دستگاه Ledger که اپ Zcash را اجرا کند: Nano S Plus‏، Nano X‏، Stax یا Flex. اپ فعلی Zcash برای Nano S اصلی ساخته نشده است.
+- جدیدترین Ledger Wallet Desktop‏، نسخهٔ 4.25.0 یا بالاتر، که فقط از [ledger.com](https://www.ledger.com) دانلود شده باشد. ZEC محافظت‌شده در نسخهٔ 4.21 ارائه شد، اما نسخهٔ 4.25.0 نخستین نسخه‌ای است که تراکنش‌ها را با شناسهٔ شاخهٔ اجماع NU7 ([ledger-live#23671](https://github.com/LedgerHQ/ledger-live/pull/23671)) امضا می‌کند. NU7 در بلوک 3,543,405‏، در 6 نوامبر 2026 فعال شد. نسخهٔ 4.33.0 نخستین نسخه‌ای است که امضاکنندهٔ Zcash آن ([device-signer-kit-zcash 0.12.0](https://github.com/LedgerHQ/device-sdk-ts/blob/main/packages/signer/signer-zcash/CHANGELOG.md)) از پشتیبانی شناسهٔ شاخهٔ NU8 برخوردار است. Ledger حداقل نسخهٔ Desktop موردنیاز برای NU8 را اعلام نکرده است؛ بنابراین، به جدیدترین نسخه به‌روزرسانی کنید. تصاویر صفحهٔ این راهنما با نسخهٔ 4.24.0 گرفته شده‌اند.
+- اپ Zcash نسخهٔ 3.12.0 یا بالاتر روی Ledger شما. نسخهٔ 3.10.0 نخستین نسخه‌ای بود که شناسهٔ شاخهٔ اجماع NU7 را می‌پذیرفت و نسخهٔ 3.12.0 نخستین نسخه‌ای است که شناسهٔ NU8 را می‌پذیرد ([گزارش تغییرات اپ](https://github.com/LedgerHQ/app-zcash/blob/main/CHANGELOG.md)). این راهنما با نسخهٔ 3.9.4 نوشته شده است.
 - مقدار کمی ZEC برای آزمایش. تمام مراحل زیر روی mainnet با 0.001 ZEC انجام شده است. هر تراکنش یک کارمزد کوچک شبکه دارد (در آزمایش ما 0.00015 ZEC).
 - عبارت بازیابی 24 کلمه‌ای شما روی کاغذ باقی می‌ماند. هرگز آن را در کامپیوتر تایپ نکنید و با کسی به اشتراک نگذارید.
 
@@ -45,14 +45,14 @@ Ledger کلیدهای خرج‌کنندهٔ شما را روی دستگاه سخ
 - اپ Zcash را روی Ledger خود باز کنید. روی صفحه «Zcash app is ready» نمایش داده می‌شود. برای بررسی نسخه، به سمت راست تا **App info** پیمایش کنید.
 
 **2. یک حساب Zcash اضافه کنید**
-- در Ledger Wallet، گزینهٔ **Add account** را انتخاب کنید. در **Select asset**، Zcash را جستجو کنید و **Zcash (ZEC)** را انتخاب کنید، نه یک توکن wrapped مانند Binance-Peg Zcash Token.
+- در Ledger Wallet‏، گزینهٔ **Add account** را انتخاب کنید. در **Select asset**، Zcash را جستجو کنید و **Zcash (ZEC)** را انتخاب کنید، نه یک توکن wrapped مانند Binance-Peg Zcash Token.
 - در حالی که اپ Zcash روی Ledger شما باز است، Ledger Wallet حساب شما را پیدا می‌کند. آن را زیر **Select the accounts you want to add** تیک بزنید و روی **Confirm** کلیک کنید.
 - صفحهٔ حساب **Available balance**، **Transparent balance** و **Private balance** را به‌همراه دکمهٔ **Enable shielded** نمایش می‌دهد.
 
 ![حساب Zcash در Ledger Wallet Desktop که اعلان مخصوص نسخهٔ دسکتاپ، موجودی‌های شفاف و خصوصی و دکمهٔ Enable shielded را نشان می‌دهد](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-01-account-desktop-only.png)
 
 **3. موجودی خصوصی را فعال کنید**
-- روی **Enable shielded** کلیک کنید. پنجرهٔ **Enable Zcash private balance** چهار مرحله دارد: Birthday، UFVK، Device و Confirmation.
+- روی **Enable shielded** کلیک کنید. پنجرهٔ **Enable Zcash private balance** چهار مرحله دارد: Birthday‏، UFVK‏، Device و Confirmation.
 - **Birthday:** برای یک حساب جدید، ارتفاع birthday را روی تاریخ امروز نگه دارید. فقط در صورتی گزینهٔ «This account received shielded ZEC in the past» را تیک بزنید که مطمئن هستید چنین بوده است، زیرا اسکن از بلوک 0 ممکن است زمان زیادی طول بکشد.
 - **UFVK و Device:** Ledger Wallet از Ledger شما می‌خواهد که Full Viewing Key یکپارچهٔ شما (UFVK) را صادر کند. صفحه‌های روی دستگاه را بخوانید و تأیید کنید. اگر پیام «Device connection lost» را دیدید، مطمئن شوید اپ Zcash باز است، بی‌درنگ تأیید کنید و روی **Retry** کلیک کنید.
 - وقتی **UFVK successfully imported** را دیدید، روی **Start sync** کلیک کنید. پس از پایان همگام‌سازی، دکمه به **Update balance** همراه با زمان «Last sync» تغییر می‌کند.
@@ -67,7 +67,7 @@ Ledger کلیدهای خرج‌کنندهٔ شما را روی دستگاه سخ
 
 ![پنجرهٔ Receive در Ledger Wallet که آدرس شفاف و آدرس خصوصی را برای Zcash 1 نشان می‌دهد](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-03-receive-addresses.png)
 
-![صفحه‌های دستگاه Ledger: Verify Zcash addresses، آدرس خصوصی در دو صفحه و سپس Public Address](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-04-device-verify-addresses.png)
+![صفحه‌های دستگاه Ledger: Verify Zcash addresses‏، آدرس خصوصی در دو صفحه و سپس Public Address](https://raw.githubusercontent.com/ZecHub/zechub/main/site/guides/assets/ledger-zec-04-device-verify-addresses.png)
 
 **5. ZEC شفاف را به موجودی خصوصی خود منتقل کنید**
 - روی **Send** کلیک کنید. زیر **Self transfer**، گزینهٔ **Send to private balance** را انتخاب کنید.
@@ -96,12 +96,12 @@ Ledger کلیدهای خرج‌کنندهٔ شما را روی دستگاه سخ
 - ZEC محافظت‌شده در Ledger فعلاً فقط روی دسکتاپ در دسترس است (بررسی‌شده در 15 اکتبر 2026).
 - موجودی خصوصی Ledger Wallet از استخر Ironwood استفاده می‌کند.
 - Ledger اعلام می‌کند که شما می‌توانید دسترسی فقط‌خواندنی به تاریخچهٔ تراکنش‌های خود را با مشاور مالیاتی‌تان به اشتراک بگذارید. هر کسی که کلید مشاهدهٔ شما را داشته باشد می‌تواند تاریخچهٔ محافظت‌شدهٔ شما را ببیند؛ بنابراین فقط آگاهانه آن را به اشتراک بگذارید.
-- صفحه‌های دستگاه در این راهنما با شبیه‌ساز Speculos از Ledger (Nano S Plus) که اپ Zcash نسخهٔ 3.9.4 را اجرا می‌کرد و به Ledger Wallet Desktop نسخهٔ 4.24.0 روی mainnet Zcash متصل بود، ثبت شده‌اند. یک Ledger فیزیکی همین اپ را اجرا می‌کند و همین صفحه‌ها را نمایش می‌دهد.
+- صفحه‌های دستگاه در این راهنما با شبیه‌ساز Speculos از Ledger (Nano S Plus) که اپ Zcash نسخهٔ 3.9.4 را اجرا می‌کرد و به Ledger Wallet Desktop نسخهٔ 4.24.0 روی mainnet Zcash متصل بود، ثبت شده‌اند. یک Ledger فیزیکی همین اپ را اجرا می‌کند و همین صفحه‌ها را نمایش می‌دهد. هر دو نسخه قدیمی‌تر از NU7 هستند؛ بنابراین نسخه‌های فهرست‌شده در بخش Preparation را نصب کنید.
 
 ## راهنمایی بیشتر
 
 - [جدید در Ledger Wallet: پشتیبانی بومی از Zcash محافظت‌شده](https://www.ledger.com/blog-native-shielded-zcash-support) (اطلاعیهٔ Ledger)
 - [مرکز راهنمای Ledger](https://support.ledger.com)
-- [صفحهٔ کیف‌پول‌های ZecHub](/using-zcash/wallets)
+- [صفحهٔ کیف‌های پول ZecHub](/using-zcash/wallets)
 - [استخرهای محافظت‌شده](/using-zcash/shielded-pools) و [کلیدهای مشاهده](/zcash-tech/viewing-keys) در ZecHub
 - گزینهٔ دیگر کیف‌پول سخت‌افزاری: [راهنمای کاربری Zashi در Keystone](/guides/keystone-zashi)

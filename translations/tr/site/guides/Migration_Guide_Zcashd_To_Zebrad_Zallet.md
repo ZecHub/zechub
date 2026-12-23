@@ -17,8 +17,9 @@ Bu rehber; kurulum, cüzdan içe aktarma ve yaygın geçiş sorunlarını giderm
 
 **Bu ne anlama geliyor**
 
-- zcashd, 18 Temmuz 2026 tarihinde destek sonu durdurmasına ulaştı. Artık zincir ucuyla eşzamanlanmayacak ve para gönderip alamayacak. Bu planlanan değil, tamamlanmış bir durumdur.
-- zcashd’nin iki görevi artık ayrıldı: **zebrad** tam düğümdür, **Zallet** ise cüzdandır.
+- zcashd, 18 Temmuz 2026 tarihinde destek sonu nedeniyle durdu. Artık zincirin ucuyla eşzamanlanmayacak ve para gönderip alamayacak. Bu planlanan değil, tamamlanmış bir durumdur.
+- zcashd’nin iki görevi artık ayrılmış durumda: **zebrad** tam düğüm, **Zallet** ise cüzdandır.
+- Sistemleriniz zcashd RPC arayüzüne bağlıysa, diğer bir seçenek de [Zakura](/zcash-tech/zakura-node)’tir; bu, Zebra’den çatallanmış bir tam düğümdür. [zcashd uyumluluk modu](https://github.com/zakura-core/zakura/blob/main/docs/zcashd-compat.md), eski zcashd RPC arayüzünü yeniden sunar; böylece mevcut cüzdanlar ve entegrasyonlar çalışmaya devam eder.
 - Zallet **beta** aşamasındadır. Sürümler arasında uyumluluğu bozan değişiklikler olabilir ve bazı zcashd JSON-RPC metotları henüz uygulanmamıştır. Belirli bir çağrıya güvenmeden önce [metot durum matrisini](https://zcash.github.io/zallet/) kontrol edin.
 - Hâlâ **Sprout** fonlarınız varsa önce 6. adımdaki uyarıyı okuyun. Zallet, Sprout havuzunu desteklemez ve bu fonları taşımanın olağan yolu çalışan bir zcashd gerektiriyordu.
 

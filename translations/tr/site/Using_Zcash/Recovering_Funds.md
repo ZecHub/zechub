@@ -1,212 +1,204 @@
-<a href="https://github.com/Zechub/zechub/edit/main/site/Using_Zcash/Recovering_Funds.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Sayfayı düzenle"/>
-</a>
+# Zcash Cüzdan Fonlarının Kurtarılması
 
-# Zcash Cüzdan Fonlarını Kurtarma
-
-**Kurtarma materyalinizi neden saklamalısınız?**
-
-Kurtarma ifadeleri, harcama anahtarları, görüntüleme anahtarları ve cüzdan dosyaları birbirinin yerine kullanılamaz. Bir kurtarma ifadesi, birçok cüzdan için cüzdan anahtarları türetebilir; ancak tüm eski anahtarların veya cüzdan dosyalarının yerini tutmaz. Bir görüntüleme anahtarı korumalı etkinlikleri açığa çıkarabilir, ancak harcamaya yetki veremez.
-
-Kurtarma, doğru harcama yetkisine ve fonları tutan havuz için hâlen desteklenen bir yönteme sahip olmanıza bağlıdır. Kurtarma materyallerinizi gizli tutun ve kurtarma ifadelerini, harcama anahtarlarını veya cüzdan dosyalarını güvenmediğiniz kişilerle asla paylaşmayın.
-
-# Güvenlik ve Sorumluluk
-
-Kullanıcıların özel anahtarlarla işlem yapmanın içerdiği riskleri anlaması ve bu anahtarları yetkisiz erişime karşı koruması çok önemlidir. Fonların güvenliği, kullanıcının özel anahtarlarını koruma sorumluluğuna bağlıdır.
-
-## Eski korumalı fonlar: Sprout, Sapling ve Orchard
-
-Eski korumalı ZEC, kurtarma sürecinin bir parçası olarak taşınmayı gerektirebilir. İzlenecek yol, fonların şu anda hangi korumalı havuzda bulunduğuna bağlıdır.
-
-> **NU7, Mainnet'te 6 Kasım 2026'da (UTC), 3.543.405 numaralı blokta etkinleştirildi.** Sürüm 4 işlemlerini ([ZIP 2003](https://zips.z.cash/zip-2003)) devre dışı bırakır ve Sprout fonları yalnızca sürüm 4 işlemlerinde harcanabildiğinden, eski Sprout havuzundan çıkış için kullanılan taşıma yolu artık çalışmıyor.
+> **NU7 6 Kasım 2026'da (UTC), 3.543.405 numaralı blokta Mainnet'te etkinleştirildi.** 4. sürüm işlemlerine ([ZIP 2003](https://zips.z.cash/zip-2003)) izin vermez ve Sprout fonları yalnızca 4. sürüm işlemlerinde harcanabilir; bu nedenle eski Sprout havuzundan çıkış için kullanılan geçiş yolu artık çalışmaz.
 >
-> **Sprout artık buzda donmuş durumda.** Mevcut araçlar artık Sprout fonlarını Sapling havuzuna, şeffaf adreslere veya başka bir hedefe taşıyamıyor. ZIP 2003, Sprout fonlarını yakmaz ve gelecekte bir kurtarma yönteminin geliştirilmesi olasılığını açık bırakır; ancak şu anda böyle bir yöntem planlanmıyor. Sprout anahtarlarına sahipseniz onları güvende tutun.
+> **Sprout artık buzların içinde donmuş durumda.** Mevcut araçlar, Sprout fonlarını artık Sapling, şeffaf adreslere veya başka bir hedefe taşıyamaz. ZIP 2003, Sprout fonlarını yakmaz ve gelecekte bir kurtarma yöntemi geliştirilmesi olasılığını açık bırakır; ancak şu anda böyle bir yöntem planlanmıyor. Sprout anahtarlarına sahipseniz onları güvende tutun.
 
-## Yanıt tek sayfada
+Hangi kurtarma yolunun işe yarayacağı, elinizde ne olduğuna ve fonların nerede bulunduğuna bağlıdır. Kurtarma ifadeleri, harcama anahtarları, görüntüleme anahtarları ve cüzdan dosyaları birbirinin yerine kullanılamaz. Bir kurtarma ifadesi, birçok cüzdan için cüzdan anahtarları türetebilir; ancak eski her anahtarın veya cüzdan dosyasının yerini tutmaz. Bir görüntüleme anahtarı, korumalı etkinliği gösterebilir ancak harcama yetkisi vermez.
 
-| Fonlarınızın bulunduğu yer | Taşıma yolu | Yapmanız gereken |
-| --- | --- | --- |
-| **Sprout** | **Sprout → Sapling → Ironwood** | `wallet.dat` veya bağımsız bir Sprout harcama anahtarınız varsa önce mevcut Argos kurtarma yolunu deneyin. Argos uygun değilse kapsamlı saha kılavuzundaki eski sidecar yolunu kullanın. Sprout önce Sapling havuzuna ulaşmalı, ardından Ironwood havuzuna taşınmalıdır. NU7 etkinleştirildiğinden (3.543.405 numaralı blok), Sprout fonları Mainnet'te taşınamaz; yukarıdaki nota bakın. |
-| **Sapling** | **Sapling → Ironwood** | Sprout kurtarma ortamı gerekmez. Belirli Sapling hesabınızı kurtarabilen veya harcama yapabilen ve Ironwood işlemleri oluşturabilen güncel bir cüzdan kullanın. Yalnızca Ironwood desteği, eski Sapling kurtarma desteği olduğunu kanıtlamaz. |
-| **Orchard** | **Orchard → Ironwood** | Orchard yalnızca çıkış için kullanılabilir. Güncel, uyumlu bir cüzdanın yerleşik Orchard-Ironwood taşıma akışını kullanın. [Kurtarılan fonlar ve Ironwood havuzu](#recovered-funds-and-the-ironwood-pool) bölümüne bakın. |
+## Güvenlik ve sorumluluk
 
-### Beş soruluk karar akışı
+Kullanıcıların özel anahtarlarla ilgili riskleri anlaması ve bu anahtarları yetkisiz erişime karşı koruması çok önemlidir. Fonların güvenliği, kullanıcıların özel anahtarlarını koruma sorumluluğunu yerine getirmesine bağlıdır. Kurtarma için doğru harcama yetkisine ve fonların bulunduğu havuz için hâlen desteklenen bir yola sahip olmanız gerekir. Kurtarma materyallerinizi gizli tutun; kurtarma ifadelerini, harcama anahtarlarını veya cüzdan dosyalarını güvenmediğiniz kişilerle asla paylaşmayın.
 
-1. **Sprout mı?** Yalnızca bir kurtarma ifadesine sahip olmanız, Sprout yerine daha sonraki Sapling/Orchard dönemi kurtarma yolunu işaret eder. `zc...` adresi veya geri yüklenen bir cüzdanda görünen Sprout bakiyesi, Sprout havuzunu işaret eder.
-2. **Hangi kurtarma materyaline sahipsiniz?** `wallet.dat`, eski bilgisayar veya veri dizinini, bir `z_exportwallet` yedeğini ya da dışa aktarılmış bir Sprout harcama anahtarını arayın. Tek başına bir `zc...` adresi yeterli değildir.
-3. **Argos mı, eski sidecar mı?** `wallet.dat` veya bağımsız bir Sprout harcama anahtarınız varsa ve yalnızca fonları dışarı çıkarmak istiyorsanız önce [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) yolunu deneyin. Argos materyali işleyemiyorsa veya tüm kurtarma yığınını kendi kontrolünüz altında tutmak istiyorsanız kapsamlı saha kılavuzundaki eski sidecar yolunu kullanın.
-4. **Zaten eşitlenmiş, budanmamış bir zcashd veri dizininiz var mı?** Bu yalnızca eski sidecar yolu için önemlidir. Mevcut düğüm verilerini yalnızca düzgün bir kapatmanın ardından kopyalayın; aksi hâlde saha kılavuzunda anlık görüntü ve sıfırdan kurulum seçenekleri açıklanmaktadır.
-5. **Fonlar nereye ulaşacak?** **Ironwood.** Doğrudan tek bir Sprout-Ironwood işlemi olmadığından Sprout önce Sapling havuzundan geçer. Sapling havuzunda durmayın.
+## Elinizdekilerle başlayın
 
-### Kapsamlı ZEC Havuzu Taşıma Saha Kılavuzu
-
-Ayrıntılı kurtarma yolları, komutlar, ücretler, donanım gereksinimleri, gizlilik değerlendirmeleri, sorun giderme ve kaynak notları dâhil olmak üzere eksiksiz taşıma referansı için kapsamlı kılavuzu okuyun.
-
-**Sürüm 1.1 · 18 Eylül 2026'da güncellendi**
-
-[ZEC Havuzu Taşıma Saha Kılavuzunun tamamını ZecHub](/research/zec-pool-migration/view) adresinde okuyun
-
-> **Başlamadan önce:** Önce **neyi kurtardığınızı ve elinizde hâlâ hangi kurtarma materyallerinin bulunduğunu** belirleyin. Güncel bir cüzdan kurtarma ifadesi veya desteklenen, Sprout olmayan bir harcama anahtarı için yalnızca standart bir geri yükleme gerekebilir. Zecwallet Lite kurtarma ifadesi, eski bir `wallet.dat` veya bağımsız bir Sapling ya da Sprout harcama anahtarı gibi eski materyaller için özel bir kurtarma yolu gerekebilir.
+> **Başlamadan önce:** Öncelikle **neyi kurtardığınızı ve elinizde hangi kurtarma materyallerinin kaldığını** belirleyin. Güncel bir cüzdan kurtarma ifadesi veya desteklenen, Sprout olmayan bir harcama anahtarı için normal bir geri yükleme yeterli olabilir. Eski materyaller — örneğin bir Zecwallet Lite kurtarma ifadesi, eski bir `wallet.dat` veya bağımsız bir Sapling ya da Sprout harcama anahtarı — özel bir kurtarma yolu gerektirebilir.
 >
-> Fonların **Sprout** havuzunda olduğunu düşünüyorsanız kurtarmaya zaman ayırmadan önce hâlâ harcama yetkiniz olduğunu doğrulayın. Tek başına bir `zc...` adresi veya görüntüleme materyali, fonları taşımaya yetmez.
+> Fonların **Sprout içinde** olduğunu düşünüyorsanız kurtarma için zaman ayırmadan önce hâlâ harcama yetkiniz olduğunu doğrulayın. `zc...` adresi veya yalnızca görüntüleme materyali, fonları taşımak için yeterli değildir.
 >
-> **YWallet, Ironwood sonrasında Zcash desteği sunmuyor.** Desteklenen kurtarma ifadeleri ve anahtarlarla yapılan sıradan, Sprout olmayan geri yüklemeler için **Zkool** kullanın. Zecwallet Lite kurtarma, eski cüzdan dosyaları ve bağımsız Sapling/Sprout harcama anahtarları için **Argos** kullanın. Sprout için ilk denenmesi gereken yol Argos seçeneğidir; kapsamlı saha kılavuzunda eski sidecar yedek yolu açıklanmaktadır.
+> **YWallet, Ironwood sonrasında artık Zcash desteklemiyor.** Desteklenen kurtarma ifadeleri ve anahtarlarla yapılan sıradan, Sprout olmayan geri yüklemeler için **Zkool** kullanın. Zecwallet Lite kurtarması, eski cüzdan dosyaları ve bağımsız Sapling harcama anahtarları için **Argos** 2.0.0 veya sonraki bir sürümü kullanın. Sprout fonları NU7 tarihinden beri taşınamıyor (yukarıdaki nota bakın); Argos cüzdan dosyasındaki Sprout kayıtlarını hâlâ tanımlıyor ancak artık bunları taramıyor veya harcamıyor.
 >
-> Aşağıdaki tabloda, hatırladığınız kurtarma aracını değil, **gerçekte elinizde ne olduğunu** temel alın.
+> Aşağıdaki tabloyu, **gerçekte elinizde ne olduğuna** göre kullanın; daha önce kullandığınızı hatırladığınız kurtarma aracına göre değil.
 
 | Elinizde olan | Buradan başlayın |
 | --- | --- |
-| Güncel veya yakın zamanda bakımı yapılmış bir cüzdandan kurtarma ifadesi ya da desteklenen **Sprout olmayan harcama anahtarı**; buna eski YWallet Zcash materyali de dâhildir | [Zkool](#fund-recovery-with-zkool) |
-| Yalnızca **görüntüleme anahtarı** | Zkool, salt okunur erişim için desteklenen görüntüleme anahtarlarını içe aktarabilir; ancak görüntüleme anahtarı kurtarma amacıyla harcama yetkisi veremez. İlgili kurtarma ifadesini veya harcama anahtarını bulun. |
+| Güncel veya yakın zamanda bakımı yapılmış bir cüzdandan kurtarma ifadesi ya da desteklenen **Sprout olmayan harcama anahtarı**; eski YWallet Zcash materyalleri de buna dahildir | [Zkool](#fund-recovery-with-zkool) |
+| **Yalnızca görüntüleme anahtarı** | Zkool, salt okunur erişim için desteklenen görüntüleme anahtarlarını içe aktarabilir; ancak görüntüleme anahtarı kurtarma amacıyla harcama yetkisi vermez. İlgili kurtarma ifadesini veya harcama anahtarını bulun. |
 | 24 kelimelik bir **Zecwallet Lite** kurtarma ifadesi | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) |
-| Bir Zecwallet Lite veya zcashd `wallet.dat` ya da bağımsız bir Sapling / Sprout harcama anahtarı | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). 18 Eylül 2026 itibarıyla v1.3.0 güncel ve önerilen sürümdür; `wallet.dat` ve Sprout kurtarması için v1.2.0 veya daha yenisini kullanın. |
-| Argos tarafından işlenemeyen Sprout materyali veya eski bileşenleri kendi kontrolünüz altında tutmak istediğiniz bir kurtarma işlemi | [Kapsamlı saha kılavuzundaki](/research/zec-pool-migration/view) eski sidecar yolunu kullanın. |
-| Çalışan bir kurtarma ifadesi veya harcama anahtarı yok, ancak kilitli bir cihaz, unutulmuş bir parola ya da arızalı bir disk var | [Profesyonel kurtarma](#professional-recovery-when-you-do-not-have-the-seed). Çalışan bir kurtarma ifadesini veya harcama anahtarını, sizden habersiz şekilde sizinle iletişime geçen birine asla göndermeyin. |
+| Bir Zecwallet Lite veya zcashd `wallet.dat` ya da bağımsız bir Sapling harcama anahtarı | [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos). [v2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 Kasım 2026) veya sonraki bir sürümü kullanın: bu, NU7 sürümüdür ve Argos ekibi, yeni bir süpürme işlemi yapmadan önce 1.6.1 ve önceki sürümlerin kullanıcılarından güncelleme yapmalarını istiyor. |
+| Sprout materyalleri (bir `wallet.dat` içindeki `zc...` bakiye veya bir Sprout harcama anahtarı) | NU7 tarihinden beri hiçbir araç bunları taşıyamıyor; bu sayfanın üst kısmındaki nota bakın. Güvende tutun. [full field guide](/research/zec-pool-migration/view) içindeki eski sidecar yolu Mainnet'te artık çalışmıyor. |
+| Çalışan kurtarma ifadesi veya harcama anahtarı yok; ancak kilitli bir cihaz, unutulmuş bir parola ya da arızalı bir disk var | [Profesyonel kurtarma](#professional-recovery-when-you-do-not-have-the-seed). Çalışan bir kurtarma ifadesini veya harcama anahtarını, sizden habersizce iletişime geçen birine asla göndermeyin. |
+
+## Eski korumalı fonlar: Sprout, Sapling ve Orchard
+
+Eski korumalı ZEC, kurtarma işleminin bir parçası olarak taşınmayı gerektirebilir. İzlenecek yol, fonların şu anda hangi korumalı havuzda bulunduğuna bağlıdır.
+
+### Hangi havuz için hangi yol
+
+| Fonlarınızın bulunduğu yer | Taşıma yolu | Yapılacaklar |
+| --- | --- | --- |
+| **Sprout** | **Sprout → Sapling → Ironwood** (artık mümkün değil) | NU7 etkinleştirildiğinden beri (3.543.405 numaralı blok), Sprout fonları Mainnet'te taşınamıyor; yukarıdaki nota bakın. `wallet.dat` veya Sprout harcama anahtarınızı güvende tutun. Argos 2.0.0, Sprout tarama ve harcama özelliklerini kaldırdı; eski sidecar yolu ise NU7 tarafından engellenen 4. sürüm işlemlerine bağlıdır. |
+| **Sapling** | **Sapling → Ironwood** | Sprout kurtarma ortamına gerek yoktur. Hem belirli Sapling hesabınızı kurtarabilen veya bu hesaptan harcama yapabilen hem de Ironwood işlemleri oluşturabilen güncel bir cüzdan kullanın. Yalnızca Ironwood desteğinin olması, eski Sapling kurtarma desteğini kanıtlamaz. |
+| **Orchard** | **Orchard → Ironwood** | Orchard yalnızca çıkış içindir. Uyumlu ve güncel bir cüzdanın yerleşik Orchard-Ironwood taşıma akışını kullanın. [Recovered funds and the Ironwood pool](#recovered-funds-and-the-ironwood-pool) sayfasına bakın. |
+
+### Beş soruluk karar akışı
+
+1. **Sprout mi?** Yalnızca bir kurtarma ifadesi, daha yeni Sapling/Orchard dönemi için bir kurtarma yoluna işaret eder; Sprout için değil. Bir `zc...` adresi veya geri yüklenen bir cüzdanın Sprout bakiyesi bildirmesi, Sprout durumuna işaret eder.
+2. **Elinizde hangi kurtarma materyalleri var?** `wallet.dat`, eski bilgisayarı veya veri dizinini (datadir), bir `z_exportwallet` yedeğini ya da dışa aktarılmış bir Sprout harcama anahtarını arayın. Tek başına bir `zc...` adresi yeterli değildir.
+3. **Argos mı, yoksa eski sidecar mı?** Sprout için NU7 tarihinden beri ikisi de işe yaramıyor: anahtarları saklayın ve burada durun. Şeffaf Sapling veya Orchard fonları için, bir `wallet.dat` içindeki fonlarda, bir Zecwallet Lite kurtarma ifadesi veya dosyasında ya da bağımsız bir Sapling harcama anahtarında [Argos](#zecwallet-lite-and-legacy-wallet-recovery-with-argos) 2.0.0 veya sonraki bir sürümünü kullanın.
+4. **Zaten eşitlenmiş, budanmamış bir zcashd veri dizininiz var mı?** Bu yalnızca eski sidecar yolu için önemlidir. Mevcut düğüm verilerini yalnızca düzgün bir kapatmanın ardından kopyalayın; aksi takdirde alan kılavuzu, anlık görüntü veya sıfırdan kurulum seçeneklerini açıklar.
+5. **Fonlar nereye ulaşacak?** **Ironwood.** Tek bir doğrudan Sprout-Ironwood işlemi olmadığı için Sprout önce Sapling üzerinden geçer. Sapling noktasında durmayın.
+
+### Tam ZEC Havuz Taşıma Alan Kılavuzu
+
+Ayrıntılı kurtarma yolları, komutlar, ücretler, donanım gereksinimleri, gizlilikle ilgili hususlar, sorun giderme ve kaynak notları dâhil olmak üzere eksiksiz taşıma başvuru kaynağı için tam kılavuzu okuyun.
+
+**Sürüm 1.1 · 18 Eylül 2026'da güncellendi**
+
+[Tam ZEC Havuz Taşıma Alan Kılavuzunu ZecHub](/research/zec-pool-migration/view) içinde okuyun
 
 ## Zkool ile Fon Kurtarma
 
-[Zkool](https://github.com/hhanh00/zkool2/releases), aynı geliştiricinin YWallet uygulamasının bakımı yapılan Zcash halefidir. Eski Sapling anahtarları dâhil olmak üzere şeffaf ve modern korumalı kurtarma yollarını destekler, ancak **Sprout desteği sunmaz**.
+[Zkool](https://github.com/hhanh00/zkool2/releases), aynı geliştiricinin YWallet uygulamasının bakımı sürdürülen Zcash halefidir. Eski Sapling anahtarları da dâhil olmak üzere şeffaf ve modern korumalı kurtarma yollarını destekler; ancak **Sprout desteklemez**.
 
-Burada iki durum ele alınmaktadır:
+Burada iki durum ele alınıyor:
 
-1. Bir kurtarma ifadesinden, özel anahtardan veya görüntüleme anahtarından **hesap geri yükleme**
+1. Bir kurtarma ifadesinden, özel anahtardan veya görüntüleme anahtarından **hesabı geri yükleme**
 2. Yalnızca şeffaf adresleri desteklemiş bir cüzdandaki fonları **süpürme**
 
-### 1) Hesap Geri Yükleme
+### 1) Hesabı Geri Yükleme
 
-1. Zkool uygulamasını [indirme sayfasından](https://github.com/hhanh00/zkool2/releases) yükleyin ve açın
-2. **Account Manager** (ana sayfa) ekranında **New Account** ekranına geçmek için **+** düğmesine dokunun
+1. [releases page](https://github.com/hhanh00/zkool2/releases) sayfasından Zkool uygulamasını yükleyip açın
+2. **Account Manager** (ana sayfa) ekranında **+** düğmesine dokunarak **New Account** ekranına geçin
 3. Bu hesabı tanımlamak için bir **Account Name** girin
-4. **Restore Account?** seçeneğini açın. Böylece anahtar ve doğum yüksekliği alanları görünür
-5. Anahtarınızı **Key (Seed Phrase, Private Key, or Viewing Key)** alanına yapıştırın. Zkool kurtarma ifadelerini, Sapling gizli anahtarlarını, şeffaf genişletilmiş anahtarları ve desteklenen görüntüleme anahtarlarını kabul eder. Görüntüleme anahtarı salt okunurdur ve harcamaya yetki veremez.
-6. Eski bir hesap için **Birth Height** girin. Zkool bu yükseklikten önceki blokları taramaz; bu nedenle emin değilseniz cüzdanın ilk etkinliğinden daha erken bir yükseklik seçin. Çok geç bir doğum yüksekliği, gerçek işlemlerin görünmemesine yol açabilir.
+4. **Restore Account?** seçeneğini açın. Böylece anahtar ve başlangıç blok yüksekliği alanları görünür
+5. Anahtarınızı **Key (Seed Phrase, Private Key, or Viewing Key)** alanına yapıştırın. Zkool kurtarma ifadelerini, Sapling gizli anahtarlarını, şeffaf genişletilmiş anahtarları ve desteklenen görüntüleme anahtarlarını kabul eder. Görüntüleme anahtarı salt okunurdur ve harcama yetkisi vermez.
+6. Eski bir hesap için **Birth Height** girin. Zkool bu yükseklikten önceki blokları taramaz; bu nedenle emin değilseniz cüzdanın ilk etkinlik tarihinden önceki bir yükseklik seçin. Başlangıç blok yüksekliğinin gereğinden geç ayarlanması, gerçek işlemlerin eksik görünmesine yol açabilir.
 
-![Zkool yeni hesap ekranı: “Restore Account” ve “Advanced Options” seçenekleri açık](/content-images/zkool-restore-account-60b1d2777e.webp)
+![Zkool New Account screen with Restore Account and Advanced Options both turned on](/content-images/zkool-restore-account-60b1d2777e.webp)
 
-7. Hesabı kaydedin ve eşitleyin
+7. Hesabı kaydedip eşitleyin
 
-### Farklı bir cüzdandaki kurtarma ifadesini geri yükleme
+### Başka bir cüzdandan kurtarma ifadesini geri yükleme
 
-Kurtarma ifadesi ZIP 316 standardını izleyen bir cüzdandan geldiyse — ZODL (eski adıyla Zashi), Zingo veya zcashd dâhil — kaydetmeden önce **Advanced Options** seçeneğini açın ve **Use Internal Change** seçeneğini etkinleştirin.
+Kurtarma ifadesi, ZIP 316 standardını izleyen bir cüzdandan geldiyse — ZODL (eski adıyla Zashi), Zingo veya zcashd dâhil — **Advanced Options** seçeneğini açın ve kaydetmeden önce **Use Internal Change** seçeneğini etkinleştirin.
 
-ZIP 316, ayrı bir dahili/değişiklik adresi kullanır. Bu hesaplardan birini **Use Internal Change** seçeneği olmadan geri yüklemek, fonlar hâlâ mevcut olsa bile değişiklik çıktılarının görünmemesine yol açabilir.
+ZIP 316, ayrı bir dahili/değişim adresi kullanır. Bu hesaplardan birini **Use Internal Change** seçeneği olmadan geri yüklemek, fonlar hâlâ mevcut olsa bile para üstü çıktılarının eksik görünmesine yol açabilir.
 
 **Advanced Options** altında iki alan daha bulunur:
 
 - **Extra Passphrase (optional)**, yalnızca orijinal cüzdanda kullanıldıysa
 - **Account Index**, orijinal cüzdanda tek bir kurtarma ifadesi altında birden fazla hesap varsa. Fonlar farklı bir dizinde olabilir
 
-> **Bu iki seçenek yalnızca Key alanında geçerli bir kurtarma ifadesi varsa görünür.** Alan boşsa veya özel ya da görüntüleme anahtarı içeriyorsa Zkool yalnızca **Use Internal Change** ve **H/W Ledger** seçeneklerini gösterir. Önce kurtarma ifadesini yapıştırın, ardından Advanced Options seçeneğini açın.
+> **Bu iki seçenek yalnızca Key alanında geçerli bir kurtarma ifadesi bulunduğunda görünür.** Alan boşsa veya özel ya da görüntüleme anahtarı içeriyorsa Zkool yalnızca **Use Internal Change** ve **H/W Ledger** seçeneklerini gösterir. Önce kurtarma ifadesini yapıştırın, sonra Advanced Options'ı açın.
 
-### 2) Yalnızca Şeffaf Cüzdandaki Fonları Süpürme
+### 2) Yalnızca Şeffaf Adresleri Destekleyen Bir Cüzdandaki Fonları Süpürme
 
-Eski cüzdan veya hesapta yalnızca **şeffaf ZEC** varsa önce hesabı geri yükleyin, kullanılmış tüm şeffaf adresleri bulun ve ardından fonları kontrolünüzdeki güncel bir korumalı hedefe taşıyın. Eski bir cüzdan markasının her zaman yalnızca şeffaf adresleri desteklediğini varsaymayın; bazı ürünler daha sonraki sürümlerde korumalı desteği ekledi.
+Eski cüzdan veya hesapta **yalnızca şeffaf ZEC** varsa önce hesabı geri yükleyin, kullanılan tüm şeffaf adresleri bulun ve ardından fonları kontrolünüzdeki güncel bir korumalı hedefe taşıyın. Eski bir cüzdan markasının her zaman yalnızca şeffaf adresleri desteklediğini varsaymayın; bazı ürünler sonraki sürümlerde korumalı adres desteği ekledi.
 
 1. Yukarıdaki adımları kullanarak hesabı geri yükleyin
-2. Hesabı açın ve **Receive Funds** sayfasına gidin
-3. Üst çubuktaki büyütece dokunun (**Find other transparent addresses**). Ledger ve Exodus gibi adresleri değiştiren cüzdanlar tek bir kurtarma ifadesinden birçok şeffaf adres üretir; bu seçenek fon bulunan adresleri bulur
-4. **Ardından hesabı sıfırlayın ve eşitleyin.** Yeni bulunan adresler bakiyelerini ancak sonraki taramada alır; bu adımı atlarsanız süpürme işlemi hiçbir şey bulmamış gibi görünür
-5. **Send** sayfasına gidin. Bakiyenin yanında üç simge düğmesi bulunur. Üzerlerinde metin etiketi yoktur; adlarını görmek için üzerlerine gelin veya basılı tutun:
-   - **Shield One** (çizgili kalkan), her seferinde bir şeffaf adresi taşır
-   - **Shield All** (dolu kalkan), tüm şeffaf adreslerdeki her şeyi aynı anda taşır
+2. Hesabı açıp **Receive Funds** sayfasına gidin
+3. Üst çubuktaki büyütece dokunun (**Find other transparent addresses**). Ledger ve Exodus gibi adresleri döndüren cüzdanlar, tek bir kurtarma ifadesinden birçok şeffaf adres üretir; bu özellik de fon bulunan adresleri bulur
+4. **Ardından hesabı sıfırlayıp eşitleyin.** Yeni bulunan adreslerin bakiyeleri ancak sonraki taramada görünür; bu adımı atlarsanız süpürme işlemi hiçbir şey bulmamış gibi görünür
+5. **Send** sayfasına gidin. Bakiyenin yanında üç simge düğmesi bulunur. Üzerlerinde metin etiketi yoktur; adlarını görmek için üzerlerine gelin veya uzun basın:
+   - **Shield One** (çizgili kalkan), her seferinde tek bir şeffaf adresi taşır
+   - **Shield All** (dolu kalkan), tüm şeffaf adreslerdeki her şeyi bir kerede taşır
    - **Unshield All** (açık asma kilit), ters yönde, şeffaf bir adrese taşır
 
-> **Shield One daha gizli bir seçenektir.** Birden fazla adresi tek işlemde korumalı hâle getirmek, bunların aynı kişiye ait olduğunu herkese açık şekilde ilişkilendirir. Zkool, Shield All çalıştırılmadan önce bu konuda kendisi de uyarır.
+> **Shield One daha gizli bir seçenektir.** Birden fazla adresi tek işlemde korumaya almak, bu adresleri herkese açık şekilde aynı kişiye bağlar. Zkool, Shield All çalıştırılmadan önce bu konuda kendisi uyarı verir.
 
-6. İşlemi gözden geçirin ve gönderin
+6. İşlemi gözden geçirip gönderin
 
-Unshield All, yalnızca şeffaf adres kabul eden bir borsaya para çekerken kullanışlıdır. Koruma düğmeleri yalnızca hesapta korumalı bir adres varsa, Unshield All ise yalnızca şeffaf bir adres varsa görünür.
+Unshield All, yalnızca şeffaf adresleri kabul eden bir borsaya para çekerken kullanışlıdır. Koruma düğmeleri yalnızca hesabın bir korumalı adresi varsa; Unshield All ise yalnızca şeffaf adresi varsa görünür.
 
 ## Zecwallet Lite ve Argos ile eski cüzdan kurtarma
 
-[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) artık bakımı yapılmayan bir uygulamadır ve deposu arşivlenmiştir. Kurtarma ifadesi türetme yöntemi, güncel cüzdanların kullandığı düzenden farklıdır; bu nedenle aynı ifadeyi modern bir cüzdana aktarmak, Zecwallet Lite uygulamasının türettiği ek adreslerde tutulan fonları bulamayabilir. Sovright tarafından geliştirilen [Argos](https://argos.sovright.com), bu ve diğer eski kurtarma durumları için oluşturulmuş bir masaüstü kurtarma çalışma alanıdır.
+[Zecwallet Lite](https://github.com/adityapk00/zecwallet-lite) artık bakımı yapılmıyor ve deposu arşivlendi. Kurtarma ifadesi türetme yöntemi, güncel cüzdanların kullandığı düzenden farklıdır; bu nedenle aynı ifadeyi modern bir cüzdana aktarmak, Zecwallet Lite'in türetilen ek adreslerinde tutulan fonları gözden kaçırabilir. Sovright tarafından geliştirilen [Argos](https://argos.sovright.com), bu ve diğer eski kurtarma durumları için tasarlanmış bir masaüstü kurtarma çalışma alanıdır.
 
-Argos, Zecwallet Lite kurtarma ifadelerini ve cüzdan dosyalarını, zcashd `wallet.dat` değerlerini, bağımsız Sapling genişletilmiş harcama anahtarlarını ve Sprout harcama materyallerini okur. Sprout için tek başına bir Zecwallet Lite kurtarma ifadesi yeterli değildir; bu anahtarlar ayrı olarak oluşturulmuştur. Argos günlük kullanım cüzdanı değil, bir kurtarma aracıdır: kaynak materyalleri yerel olarak inceleyin, tarayın ve ardından kontrolünüzdeki bakımı yapılan bir cüzdana süpürün.
+Argos, Zecwallet Lite kurtarma ifadelerini ve cüzdan dosyalarını, zcashd `wallet.dat` öğelerini ve bağımsız Sapling genişletilmiş harcama anahtarlarını okur; bunlardan şeffaf, Sapling ve Orchard fonlarını kurtarır. 2.0.0 sürümünden itibaren Sprout fonlarını artık taramıyor veya harcamıyor: bir cüzdan dosyasında Sprout kayıtları bulunduğunda Argos bunları tanımlar, NU7 kısıtlamasını açıklar ve diğer anahtarları kurtarır. Argos günlük kullanım için bir cüzdan değil, kurtarma aracıdır: kaynak materyali yerel olarak inceleyin, tarayın ve ardından fonları kontrolünüzdeki bakımı sürdürülen bir cüzdana süpürün.
 
-Least Authority aracı [denetledi](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf). Kurtarma işleminin kendisi ücretsizdir. Süpürme sırasında isteğe bağlı olarak Sovright kuruluşuna bağış seçeneği gösterilebilir.
+Least Authority [denetimden geçirdi](https://argos.sovright.com/assets/least-authority-argos-audit-2026-06-29.pdf). Kurtarma işleminin kendisi ücretsizdir. Süpürme sırasında Sovright için isteğe bağlı bir bağış seçeneği çıkabilir.
 
-> **Kurtarma ifadesini asla bir web sitesine yazmayın.** Argos sitesi yalnızca indirme bağlantısını ve [kullanım kılavuzunu](https://argos.sovright.com/guide.html) sağlar. Anahtarlar imzalı masaüstü uygulamasında kalır. Doğrulama, BIP-39 sağlama toplamına göre yerel olarak yapılır. Tarama başladığında kurtarma ifadesi alanı temizlenir. “Fonlarınızı kurtarmanıza yardım etmek” için bu ifadeyi isteyen herkes sizi dolandırmaya çalışıyordur.
+> **Kurtarma ifadesini asla bir web sitesine yazmayın.** Argos sitesi yalnızca indirme sayfası ve [kullanıcı kılavuzudur](https://argos.sovright.com/guide.html). Anahtarlar, imzalı masaüstü uygulamasında kalır. Doğrulama, BIP-39 sağlama toplamına göre yerel olarak yapılır. Tarama başlayınca kurtarma ifadesi alanı temizlenir. “Fonlarınızı kurtarmanıza yardım etmek” için bu ifadeyi isteyen herkes sizi dolandırmaya çalışıyordur.
 
 ### Argos uygulamasını açmadan önce
 
 1. Masaüstü uygulamasını [resmî Argos sitesinden](https://argos.sovright.com) veya [GitHub sürümler sayfasından](https://github.com/sovright/argos/releases) indirin. Yayımlandıklarında sağlama toplamlarını veya imzaları doğrulayın.
-2. Güncel Argos sürümünü kullanın. 18 Eylül 2026 itibarıyla **v1.3.0** güncel ve tercih edilen sürümdür. **`wallet.dat` ve Sprout kurtarma işlemleri için v1.2.0 veya üstünü kullanın**. 1.1.0'dan eski derlemeler yine de tarama yapabilir ancak ağın reddettiği, Ironwood öncesi taramalar oluşturur; güncelleyin ve yeniden deneyin.
-3. Güvendiğiniz bir makinede çalışın. Tam disk şifrelemesini tercih edin. Kurtarma ifadesi, parola veya harcama anahtarı görünür durumdayken ekranınızı paylaşmayın.
-4. Kontrolünüzdeki bakımı sürdürülen bir cüzdandan, örneğin [ZODL](https://zodl.com/), hedef Birleşik Adresi hazır bulundurun. Argos içine yapıştırmadan önce adresi o cüzdanda doğrulayın.
+2. **Argos 2.0.0 veya sonraki bir sürümünü** kullanın. [2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) (13 Kasım 2026), işlem dalı seçimi, sona erme ve korumalı işlem sınırları dâhil olmak üzere NU7 için konsensüs takvimini günceller ve büyük süpürme işlemlerini gruplara böler. 1.6.1 ve önceki sürümlerin kullanıcıları, yeni bir süpürme yapmadan önce güncelleme yapmalıdır. Daha eski bir sürümde kurtarma kesintiye uğradıysa orijinal cüzdanı ve eski kurtarma verilerini saklayın: güncelleme, eski imzalı işlemleri geçerli kılmaz. Kaydedilmiş işlem durumunu kontrol edin, ardından yeniden tarama yapıp tekrar süpürmeden önce öneriyi inceleyin.
+3. Güvendiğiniz bir bilgisayarda çalışın. Tam disk şifrelemesi kullanmanız önerilir. Kurtarma ifadesi, parola veya harcama anahtarı görünürken ekranınızı paylaşmayın.
+4. Kontrolünüzdeki, bakımı sürdürülen bir cüzdandan hazır bir Birleşik Adres edinin; örneğin [ZODL](https://zodl.com/). Adresi Argos içine yapıştırmadan önce o cüzdanda doğrulayın.
 
 ### Kurtarma ifadesiyle kurtarma
 
-1. Argos uygulamasını açın ve **I have my 24-word seed phrase** seçeneğini belirleyin. Kurtarma ifadesiyle kurtarma için cüzdan dosyası gerekmez.
-2. İfadeyi yapıştırın ve **Validate seed** düğmesine tıklayın. İfadenin geçerli olduğunu belirten iletiyi görürseniz devam edin.
-3. **Birthday block height** değerini veya cüzdanın oluşturulduğu zamana dair en yakın tahmini girin. Daha erken bir yükseklik daha yavaştır, ancak çok geç bir değer tahmin etmekten daha güvenlidir.
-4. Sunucu denetimlerinde güncel sunucu ön ayarını kullanın veya lightwalletd URL'lerini girin. Virgülle ayrılmış URL'ler sırayla denenir. Herkese açık örnekler:
+1. Argos uygulamasını açın ve **I have my 24-word seed phrase** seçeneğini seçin. Kurtarma ifadesiyle kurtarma için cüzdan dosyası gerekmez.
+2. İfadeyi yapıştırıp **Validate seed** düğmesine tıklayın. İfadenin geçerli olduğu belirtilirse devam edin.
+3. **Birthday block height** değerini veya cüzdanın oluşturulduğu zamana ilişkin en yakın tahmini girin. Daha önceki bir yükseklik daha yavaştır, ancak geç bir tahminde bulunmaktan daha güvenlidir.
+4. Sunucu kontrollerinde mevcut sunucu ayarını kullanın veya lightwalletd URL'lerini girin. Virgülle ayrılan URL'ler sırayla denenir. Herkese açık örnekler:
 
    `https://zec.rocks:443,https://zec-node.cakewallet.com:443,https://na.zec.rocks:443`
 
-5. Hedef Birleşik Adresi yapıştırın.
-6. **start scan** düğmesine tıklayın. Doğum yüksekliğine bağlı olarak bu işlem dakikalar veya günler sürebilir. Aynı çalışma alanını kapatıp yeniden açabilirsiniz; tarama kaldığı yerden devam eder.
-7. Tarama tamamlandığında bakiyeleri, ücret tahminini ve hedefi gözden geçirin, ardından **sweep** düğmesine tıklayın.
+5. Birleşik Adresi hedef alanına yapıştırın.
+6. **start scan** düğmesine tıklayın. Başlangıç yüksekliğine bağlı olarak tarama birkaç dakika veya birkaç gün sürebilir. Aynı çalışma alanını kapatıp yeniden açabilirsiniz; tarama kaldığı yerden devam eder.
+7. Tarama tamamlanınca bakiyeleri, ücret tahminini ve hedefi inceleyip **sweep** düğmesine tıklayın.
 
-Süpürme işlemini ağa yayınlamak geri alınamaz. İlgili tüm havuzlardaki fonlar taşınana ve hedef cüzdan beklenen fonları gösterene kadar orijinal cüzdan dosyasını saklayın. Kurtarma tamamlandığında eski gizli bilgileri yeni etkinlikler için kullanmaya devam etmek yerine kullanımdan kaldırın.
+Süpürme işlemini ağa yayınlamak geri alınamaz. İlgili tüm havuzlar süpürülüp hedef cüzdanda beklenen fonlar görünene kadar orijinal cüzdan dosyasını saklayın. Kurtarma tamamlandığında eski sırları yeni işlemlerde kullanmayı sürdürmek yerine kullanımdan kaldırın.
 
 ### Cüzdan dosyaları ve bağımsız anahtarlar
 
-Karşılama ekranındaki **I have a wallet file** seçeneği bir Zecwallet Lite dosyasını, bir zcashd `wallet.dat` dosyasını veya bağımsız Sapling genişletilmiş harcama anahtarlarını kapsar. Bağımsız Sprout harcama anahtarı kurtarma işlemi, Argos uygulamasının Sprout kurtarma yolu/CLI arayüzü üzerinden yapılır.
+Hoş geldiniz ekranında, **Bir cüzdan dosyam var** seçeneği Zecwallet Lite dosyasını, bir zcashd `wallet.dat` öğesini veya bağımsız Sapling genişletilmiş harcama anahtarlarını kapsar. Bağımsız Sprout harcama anahtarları artık içe aktarılamaz (bkz. [Sprout notları](#sprout-notes)).
 
-Argos, cüzdan dosyalarını değiştirmeden okur. Cüzdan şifrelenmişse istendiğinde parolayı girin; parola bellekte kullanılır ve diske yazılmaz. Taramayı başlatmadan önce şeffaf, Sapling ve Sprout anahtarlarının sayılarını gözden geçirin.
+Argos, cüzdan dosyalarını değiştirmeden okur. Cüzdan şifreliyse istendiğinde parolayı girin; parola bellekte kullanılır ve diske yazılmaz. Taramayı başlatmadan önce şeffaf, Sapling ve Sprout anahtar sayılarını inceleyin.
 
-Görüntüleme anahtarları harcamaya yetki veremediğinden süpürme için kabul edilmez.
+Görüntüleme anahtarları harcamaya yetki veremediği için süpürme amacıyla kabul edilmez.
 
 ### Sprout notları
 
-Bir Zecwallet Lite kurtarma ifadesi Sprout anahtarlarını türetmez. Bu anahtarlar ayrı olarak oluşturulmuştur. Sprout fonlarını bir zcashd `wallet.dat` dosyasından veya CLI içindeki bağımsız bir harcama anahtarından kurtarın.
+Argos 1.x, Sprout notlarını tarayıp bunları Sapling içine süpürebiliyordu. NU7, Sprout fonlarını harcayabilen tek biçim olan 4. sürüm işlemlerine izin vermediği için [Argos 2.0.0](https://github.com/sovright/argos/releases/tag/v2.0.0) sürümü Sprout tarama ve harcama özelliklerini kaldırdı. Cüzdan içe aktarma işlemi, desteklenen anahtarları kurtarırken Sprout kayıtlarını hâlâ tanımlar ve kısıtlamayı açıklar.
 
-Dosyada zaten harcanabilir note verileri ve önbelleğe alınmış bir tanık varsa Argos, Zincir taraması yapmadan **Sprout fonlarını süpür** seçeneğini sunabilir. Aksi hâlde P2P ağı üzerinden devam ettirilebilir, tam blok taraması yapabilir. Bu tarama büyük ve yavaştır. Yazdığı kontrol noktası harcama yetkisi içerdiğinden orijinal cüzdan gibi koruyun.
-
-Sprout değeri yalnızca Sapling havuzuna ulaşabilir. Sapling fonları onaylanıp harcanabilir hâle geldikten sonra, kurtarılan Sapling hesabını destekleyen güncel bir cüzdanla **Ironwood** havuzuna taşıyın. Sapling havuzunda durmayın.
+Sprout fonlarınız varsa `wallet.dat` öğesini, Sprout harcama anahtarını ve eski bir Argos tarafından yazılmış, harcamaya izin veren tüm kontrol noktalarını saklayın. ZIP 2003, Sprout fonlarını yakmaz ve gelecekte bir kurtarma yöntemi geliştirilmesi olasılığını açık bırakır; ancak böyle bir yöntem planlanmıyor.
 
 ## Kurtarılan fonlar ve Ironwood havuzu
 
-Ironwood (NU6.3) yükseltmesi 28 Temmuz 2026'da etkinleştirildiğinden beri Orchard havuzu yalnızca harcama amacıyla kullanılabilir. Bu havuza yeni değer giremez; mevcut değer ise turnike üzerinden Ironwood havuzuna çıkar.
+Ironwood (NU6.3) yükseltmesi 28 Temmuz 2026'da etkinleştirildiğinden beri Orchard havuzu yalnızca harcama için kullanılabilir. Havuzuna yeni değer giremez ve mevcut değer turnike üzerinden Ironwood'ya çıkar.
 
-Kurtarılan fonlarınız Orchard havuzundaysa, **güncel bir cüzdanın yerleşik taşıma akışını** kullanarak Ironwood havuzuna taşıyın. Orchard, NU6.3 sonrasında yalnızca çıkış için kullanılabilir.
+Kurtarılan fonlarınız Orchard içindeyse, onları **mevcut bir cüzdanın yerleşik taşıma akışını** kullanarak Ironwood'ya taşıyın. Orchard, NU6.3'ten sonra yalnızca çıkış için kullanılabilir.
 
-Zkool 6.37.0, 12 Kasım 2026 itibarıyla günceldir ve Ironwood desteği sunar. 6.35.0 veya daha yenisini kullanın: daha eski sürümler NU7 uygulamasının Mainnet etkinleştirme yüksekliğini (3.543.405 numaralı blok) bilmediğinden, NU7 öncesi kurallara göre ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)) işlemler oluşturur. Taşıma tasarımı gizlilik odaklıdır, ancak ZIP 318 standardına uygunluk iddiasıyla aynı şey değildir. Diğer güncel cüzdanlar ZIP 318 tarzında aşamalı taşıma kullanabilir. Elle miktar veya takvim belirlemek yerine yüklediğiniz cüzdanın güncel taşıma ekranını ve sürüm notlarını izleyin.
+Zkool 6.37.0, 12 Kasım 2026 itibarıyla günceldir ve Ironwood'ı destekler. 6.35.0 veya daha yeni bir sürüm kullanın: Daha eski sürümler NU7'ın Mainnet etkinleştirme yüksekliğini (3.543.405 numaralı blok) bilmediğinden, işlem oluştururken NU7 öncesi kuralları kullanır ([zkool2#1388](https://github.com/hhanh00/zkool2/pull/1388)). Bu taşıma tasarımı gizliliğe odaklanır, ancak ZIP 318 uyumluluğunu kanıtlamakla aynı şey değildir. Diğer güncel cüzdanlar, ZIP 318 tarzında aşamalı taşıma kullanabilir. Elle bir miktar veya takvim belirlemek yerine, yüklü cüzdanınızın güncel taşıma ekranını ve sürüm notlarını izleyin.
 
-Aşamalı taşıma birden fazla işlem gerektirebilir; bu nedenle toplam ücret tek seferlik bir aktarıma kıyasla daha yüksek olabilir.
+Aşamalı taşıma birden fazla işlem gerektirebilir; bu nedenle toplam ücret, tek seferlik bir transferin ücretinden yüksek olabilir.
 
-> **Taşıma tutarları herkese açıktır.** Değer turnikeden geçerken, gönderen ve alıcı korumalı kalmasına rağmen tutar ve blok yüksekliği Zincir üzerinde görünür. Gizlilik önemliyse cüzdanın yerleşik özel/aşamalı taşıma politikasını kullanın; uygun olduğunda Tor veya güvenilir başka bir gizlilik katmanı gibi ağ düzeyinde gizlilik önlemlerinden yararlanın. Ağ gizliliği IP bağlantınızı gizleyebilir; herkese açık geçiş tutarını gizlemez.
+> **Taşıma miktarları herkese açıktır.** Değer turnikeden geçerken, gönderen ve alıcı korumalı kalmaya devam etse de miktar ve blok yüksekliği zincir üstünde görünür. Gizlilik önemliyse cüzdanın yerleşik özel/aşamalı taşıma politikasını kullanın; uygun durumlarda Tor veya başka bir güvenilir gizlilik katmanı gibi ağ düzeyinde gizlilik önlemlerinden yararlanın. Ağ gizliliği IP bağlantınızı gizleyebilir; herkese açık geçiş miktarını gizlemez.
 
 ## ZExCavator ile Derin Kurtarma
 
-[ZExCavator](https://github.com/zingolabs/zexcavator), şu anda Zecwallet Lite cüzdan dosyalarına ve cüzdan biçimi taşımaya odaklanan, **geliştirme aşamasında** bir Zingo Labs kurtarma projesidir. README dosyası, daha kapsamlı ZeWIF desteği geliştirilmeye devam ederken fonlarını kurtarmak isteyen kullanıcılara **Zingolib** dışa aktarma seçeneğini öneriyor.
+[ZExCavator](https://github.com/zingolabs/zexcavator), şu anda Zecwallet Lite cüzdan dosyalarına ve cüzdan biçimi taşımaya odaklanan, **geliştirme aşamasındaki** bir Zingo Labs kurtarma projesidir. README dosyası, ZeWIF desteği geliştirilmeye devam ederken fon kurtarmak isteyenleri **Zingolib** dışa aktarma seçeneğine yönlendiriyor.
 
-Bunu varsayılan kurtarma yolu olarak değil, ileri düzey/özel durumlara yönelik bir araç olarak değerlendirin. Standart Zecwallet Lite kurtarma ifadeleri, cüzdan dosyaları, zcashd `wallet.dat` ve desteklenen bağımsız harcama anahtarları için önce Argos seçeneğini deneyin. ZExCavator ile kurtarılan her şeyi güvenmeden önce bakımı yapılan bir cüzdanda doğrulayın.
+Bunu varsayılan kurtarma yolu yerine ileri düzey, istisnai durumlara yönelik bir araç olarak değerlendirin. Olağan Zecwallet Lite kurtarma ifadeleri, cüzdan dosyaları, zcashd `wallet.dat` ve desteklenen bağımsız harcama anahtarları için önce Argos'ı deneyin. ZExCavator ile kurtarılan her şeyi kullanmadan önce bakımı sürdürülen bir cüzdanda doğrulayın.
 
-## Kurtarma ifadesi elinizde olmadığında profesyonel kurtarma
+## Kurtarma ifadeniz yoksa profesyonel kurtarma
 
-Kurtarma ifadesi veya anahtar kaybolduysa kendi barındırdığınız bir geri yükleme işlemini başlatamazsınız. Bu durumda bazı kişiler unutulmuş parolalar, donanım arızaları veya okunamayan diskler için profesyonel kurtarma şirketlerinden yararlanır.
+Kurtarma ifadesi veya anahtar kayıpsa, kendi barındırdığınız bir geri yükleme işlemini başlatamazsınız. Bu durumda olan bazı kişiler, unutulan parolalar, donanım arızaları veya okunamayan diskler için profesyonel kurtarma firmalarından yardım alıyor.
 
-Bu yol, hâlâ elinizde olan bir kurtarma ifadesini geri yüklemekle aynı değildir. Çalışan bir kurtarma ifadesini, sizin için “kurtaracağını” söyleyen hiç kimseye vermeyin. Bu hizmetin dolandırıcılık amaçlı olanları yaygındır.
+Bu yol, hâlâ elinizde olan bir kurtarma ifadesini geri yüklemekle aynı şey değildir. Elinizde çalışan bir kurtarma ifadesi varsa, onu sizin için “kurtarmayı” teklif eden hiç kimseye vermeyin. Bu hizmetin dolandırıcılık amaçlı olan örnekleri yaygındır.
 
-[Unciphered](https://unciphered.com) bu işi kendi bünyesinde yapan ve Wired gibi yayınlarda yer almış şirketlerden biridir. Genel bir kripto kurtarma hizmetidir, Zcash özelinde bir araç değildir ve yaptığı iş için ücret alır. ZecHub herhangi bir kurtarma şirketini desteklemez. Bu yolu seçerseniz resmî alan adını kendiniz doğrulayın ve ilk olarak size doğrudan mesaj atan herkesi dolandırıcı kabul edin.
+[Unciphered](https://unciphered.com), bu işi kendi bünyesinde yapan ve Wired gibi yayınlarda yer almış firmalardan biridir. Genel bir kripto kurtarma hizmeti sunar, Zcash'a özel bir araç değildir ve bu hizmet için ücret alır. ZecHub hiçbir kurtarma firmasını onaylamaz. Bu yolu seçerseniz, resmi alan adını kendiniz doğrulayın ve size önce doğrudan mesaj atan herkesi dolandırıcı kabul edin.
 
-Hâlâ çalışan bir kurtarma ifadeniz veya harcama anahtarınız varsa bunun yerine kendi makinenizde Zkool veya Argos gibi, kendi barındırdığınız bir kurtarma yolunu kullanmaya başlayın.
+Hâlâ çalışan bir kurtarma ifadeniz veya harcama anahtarınız varsa, bunun yerine kendi makinenizde Zkool veya Argos gibi kendi barındırdığınız bir kurtarma yolunu kullanın.
 
-## YWallet uygulamasının bakımı artık yapılmıyor
+## YWallet artık bakımı yapılmıyor
 
-YWallet uzun süre bu sayfada önerilen kurtarma aracıydı ve birçok eski kılavuz hâlâ ona yönlendiriyor.
+YWallet uzun süre bu sayfada önerilen kurtarma aracıydı ve eski kılavuzların çoğu hâlâ ona yönlendiriyor.
 
-Geliştiricisi artık YWallet güncellemesinden beri Ironwood için Zcash desteği sunmadığını belirtiyor ve Zcash kullanıcılarını bakımı yapılan halefi **Zkool** uygulamasına yönlendiriyor. Eski YWallet kurtarma ifadesi/anahtar materyallerini saklayın, ancak YWallet içinde yeni bir Zcash taşıma işlemi başlatmayın.
+Geliştiricisi artık Ironwood güncellemesinden bu yana YWallet uygulamasının Zcash desteği sunmadığını belirtiyor ve Zcash kullanıcılarını bakımı sürdürülen devam ürünü **Zkool**’a yönlendiriyor. Eski YWallet kurtarma ifadesi/anahtar materyalini koruyun, ancak YWallet içinde yeni bir Zcash geçişi başlatmayın.
 
-YWallet uygulamasından kalan Zcash kurtarma materyalleriniz varsa yukarıda açıklanan desteklenen kurtarma ifadesi/anahtar yolunu kullanarak bunları Zkool içinde geri yükleyin.
+YWallet kaynağından Zcash kurtarma verileriniz zaten varsa, yukarıda açıklanan desteklenen kurtarma ifadesi/anahtar yolunu kullanarak bunları Zkool içinde geri yükleyin.
 
 ## İlgili sayfalar
 
-- [Cüzdanlar](/using-zcash/wallets) - hangi cüzdanların sürdürüldüğü ve Ironwood hazırlık durumu, Argos dâhil
+- [Cüzdanlar](/using-zcash/wallets) - hangilerinin bakımının yapıldığı ve Ironwood hazırlık durumu; buna Argos da dahil
 - [Ironwood](/zcash-tech/ironwood) - yükseltmenin neleri değiştirdiği ve fonların neden taşındığı
 - [Memolar](/using-zcash/memos) - şifrelenmiş memoların nasıl çalıştığı
-- [Görüntüleme anahtarları](/zcash-tech/viewing-keys) - harcama yetkisi olmadan salt okunur erişim
-- [Hafif cüzdan düğümleri](/zcash-tech/lightwallet-nodes) - kullanıcıların kullanabileceği herkese açık lightwalletd uç noktaları Argos
-- [Argos kullanıcı kılavuzu](https://argos.sovright.com/guide.html) - Sovright tarafından hazırlanan resmî anlatım
-- [Naomi Brockwell’in kurtarma araçları hakkındaki yazısı](https://x.com/naomibrockwell/status/2079146521405333526) - Argos anlatımı ve profesyonel kurtarma hakkında bir not
+- [Görüntüleme Anahtarları](/zcash-tech/viewing-keys) - harcama yetkisi olmadan salt okunur erişim
+- [Hafif Cüzdan Düğümleri](/zcash-tech/lightwallet-nodes) - lightwalletd Argos'nın kullanabileceği herkese açık uç noktalar
+- [Argos kullanıcı rehberi](https://argos.sovright.com/guide.html) - Sovright'ın resmî adım adım rehberi
+- [Naomi Brockwell’in kurtarma araçları üzerine yazısı](https://x.com/naomibrockwell/status/2079146521405333526) - Argos adım adım rehberi ve profesyonel kurtarma hakkında bir not

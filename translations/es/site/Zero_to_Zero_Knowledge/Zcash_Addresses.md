@@ -1,121 +1,69 @@
-# Zero to Zero Knowledge: Transacciones transparentes [Transparent] vs blindadas [Shielded] y direcciones unificadas [Unified Addresses]
+# Zero to Zero Knowledge: Transacciones transparentes y blindadas y direcciones unificadas
 
-**Serie:** Zero to Zero Knowledge
+**Serie:** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Si estás aprendiendo sobre Zcash por primera vez, descubrirás que hay dos tipos de transacciones disponibles: **Transparentes** y **Blindadas**.  
+Zcash tiene dos tipos de transacciones, transparentes y blindadas, y una forma de combinar sus direcciones: la dirección unificada. Esta página explica en qué se diferencian, cómo se crea una dirección unificada y qué conviene tener en cuenta al elegir una billetera.
 
-Hoy aprenderemos sobre ellas y cubriremos una de las nuevas funcionalidades del ecosistema #Zcash, las **Direcciones unificadas**.
+## Transacciones transparentes y blindadas
 
----
+| | Transparentes | Blindadas |
+|---|---|---|
+| Direcciones | Direcciones t (Base58Check) | Direcciones de un pool blindado (Sapling, Orchard y los pools posteriores) |
+| Información pública | Emisor, receptor e importe, como en Bitcoin | Nada más que la prueba de que la transacción es válida |
+| Cómo funciona la privacidad | Ninguna | Pruebas zero-knowledge |
 
-## Transacciones transparentes vs blindadas
+«Transacción blindada» se refiere a cualquier transacción cuyas direcciones pertenecen a un pool blindado. Mover valor entre pools puede revelar el importe a un observador externo, por lo que se lleva un registro de los saldos de cada pool (consulta [The turnstile](/zcash-tech/the-turnstile)).
 
-- Las **Transacciones transparentes** usan **direcciones-t** (codificadas en Base58). Todo es públicamente visible, igual que en Bitcoin.  
-- Las **Transacciones blindadas** usan direcciones codificadas para los pool Sapling o Orchard. Estas ocultan al remitente, al receptor y el importe mediante pruebas zero-knowledge [zero-knowledge proofs].
+## Tipos de direcciones
 
-Una **Transacción blindada** se refiere a cualquier transacción con direcciones codificadas para los pool Sapling/Orchard.
+| Tipo | Codificación | Notas |
+|---|---|---|
+| Transparente | Base58Check | Pública, como en Bitcoin |
+| Sapling | Bech32 | Blindada |
+| Dirección unificada (UA) | Bech32m | Agrupa varios receptores en una dirección |
 
-![Transparent vs Shielded intro](/content-images/FpmW00HWIAIZpQD-a244cfd85d.webp)
+Cada tipo es más largo que el anterior, por lo que los códigos QR también aumentan de tamaño.
 
-Las **Direcciones unificadas (UA)** están diseñadas para **unificar** transacciones blindadas o transparentes en una sola dirección [address].
+## Cómo funciona una dirección unificada
 
----
+Una UA es una sola dirección que contiene un receptor por cada pool que admite su propietario. La billetera del emisor elige el mejor receptor que puede usar, así que el emisor no tiene que elegir un pool.
 
-## Tipos de dirección en Zcash
+En segundo plano (ZIP 316):
 
-Hay 3 tipos de dirección en uso:
+- Cada receptor se codifica como un **código de tipo**, una **longitud** y los **datos de la dirección**.
+- Los códigos de tipo son: `0x00` transparente (P2PKH), `0x01` transparente (P2SH), `0x02` Sapling, `0x03` Orchard.
+- Los receptores se unen y luego se codifican con Bech32m.
+- Una UA debe incluir al menos un receptor blindado, para que la privacidad siempre esté disponible. Las direcciones Sprout no pueden formar parte de una UA.
 
-1. **(T) Transparente** – Base58  
-2. **(Z) Sapling** – Bech32  
-3. **(UA) Dirección unificada** – Bech32m  
+Especificación completa: [ZIP 316: Direcciones unificadas](https://zips.z.cash/zip-0316). Consulta también [Direcciones unificadas](/zcash-tech/unified-addresses).
 
-El número de caracteres (y, por tanto, el tamaño del código QR) aumenta con cada tipo.
+## Por qué importan las direcciones unificadas
 
-![Address types comparison](/content-images/FpmXe5bXsAEFeLY-704048927f.webp)
+- **Más sencillas para exchanges y comercios.** Una dirección puede aceptar depósitos blindados de forma segura, sin procesos separados para cada pool.
+- **Preparadas para el futuro.** Se pueden añadir nuevos pools como nuevos receptores, sin afectar las billeteras existentes ni invalidar las direcciones que la gente ya usa.
+- **Blindadas de forma predeterminada.** Como todas las UA contienen un receptor blindado, usar una permite transferir valor a los pools blindados.
 
-![QR code size comparison](/content-images/FpmXmDwXoAIWxov-dfc8346ffc.webp)
+## Orchard y las acciones
 
----
+El pool Orchard introdujo las **acciones**. Una acción combina lo que Sapling gestionaba como un gasto y una salida separados en un único compromiso de valor. Esto ofrece dos ventajas:
 
-## Cómo funcionan las direcciones unificadas
+- Todas las acciones de una transacción comparten un **único ancla**, lo que reduce la filtración de metadatos.
+- La estructura combinada permite optimizar el sistema de pruebas Halo 2.
 
-Las direcciones y claves se codifican como una secuencia de bytes (**Codificación sin procesar [Raw Encoding]**).  
-Una **Codificación de receptor [Receiver Encoding]** incluye toda la información necesaria para transferir un activo mediante un protocolo específico.
+Daira-Emma Hopwood explica las posiciones de las anclas en [Cómo explicar la seguridad de Zcash](https://www.youtube.com/watch?v=f6UToqiIdeY) (Zcon3).
 
-La codificación sin procesar de una Dirección unificada es una combinación de codificaciones (código de tipo, longitud, dirección) de receptores:
+Desde la actualización NU6.3, el pool Orchard está cerrado a nuevas entradas, y las billeteras pueden transferir fondos al pool Ironwood. Consulta [Pools blindados](/using-zcash/shielded-pools) para conocer el estado de cada pool.
 
-- UA: `0x03`  
-- Sapling: `0x02`  
-- Transparente: `0x01`  
+## Saldo de valor y privacidad
 
-**Importante**: Debe haber **al menos una dirección de pago blindada [shielded payment address]** en cada UA. (Las direcciones Sprout ya no son compatibles después de la actualización Canopy.)
+En algunos casos, como en una transacción entre pools, el importe puede quedar visible para un observador externo. Cada pool tiene un saldo de valor, formado a partir de compromisos homomórficos, que demuestra el valor total del pool e impide la falsificación. Consulta [ZIP 209: Prohibir los saldos de valor de pool fuera de rango en la cadena](https://zips.z.cash/zip-0209).
 
-![UA encoding structure](/content-images/FpmYW1ZXgAAvALT-70903e29c6.webp)
+## Cómo elegir una billetera
 
-Especificación completa: **[ZIP-316: Direcciones unificadas](https://zips.z.cash/zip-0316)**
+Elige una billetera con mantenimiento activo que muestre qué información revelará una transacción antes de enviarla. La comparación de billeteras en la página [Billeteras](/wallets) indica cuáles reciben mantenimiento y cuáles admiten los pools más recientes. Las billeteras que ya no reciben mantenimiento no pueden seguir las actualizaciones de red y no deberían usarse para fondos nuevos.
 
----
+## Lecturas adicionales
 
-## Beneficios de las direcciones unificadas
-
-- **Más fácil para los exchanges**: Ahora pueden admitir depósitos/retiros blindados de forma más segura.  
-- **Preparadas para el futuro**: Se pueden añadir nuevos pool blindados sin romper las billeteras [wallets].  
-- **Blindadas por defecto [Shielded-by-Default]**: Cada UA contiene al menos una dirección blindada, por lo que la privacidad [privacy] siempre está disponible.
-
-Este es un cambio fundamental que ya está ayudando a que más ZEC se mueva al pool blindado.
-
----
-
-## Transacciones y acciones [Actions] de Orchard
-
-Orchard introdujo un nuevo concepto llamado **Acciones**:
-
-- Reducen la filtración de metadatos al usar un **único ancla [single anchor]** para todas las Acciones de una transacción.  
-- Fusionan los campos de Gasto + Salida (V4) en un único compromiso de valor [value commitment].  
-- Esto permite optimizaciones de rendimiento del sistema de pruebas Halo2.
-
-Daira explica las posiciones de las anclas (zcon3):
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/f6UToqiIdeY"
-    title="Zcon3"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
----
-
-## Balance de valor y privacidad
-
-En algunos casos (p. ej., transacciones entre pool), los importes pueden ser visibles para un observador externo. Sin embargo, `valueBalanceSapling` y `valueBalanceOrchard` usan **compromisos homomórficos [homomorphic commitments]** para demostrar el total de ZEC en los pool blindados y evitar la falsificación.
-
-Lee más: [ZIP 209: Prohibir balances de pool de valor de cadena fuera de rango](https://zips.z.cash/zip-0209)
-
----
-
-## Previsualizar qué revela una transacción
-
-Cuando se redactó este hilo, el entonces equipo de ECC (ahora ZODL, el Open Development Lab de Zcash, cuya billetera Zashi ahora es Zodl) planeaba nuevos métodos RPC de `zcashd` que permitirían a los usuarios previsualizar una transacción propuesta y aceptarla o rechazarla según sus características de privacidad. En la práctica, `zcashd` incorporó un argumento `privacyPolicy` en [`z_sendmany`](https://zcash.github.io/rpc/z_sendmany.html), que rechaza cualquier envío que revele más de lo que permite la política (el valor predeterminado es `FullPrivacy`). `zcashd` alcanzó su [fin de vida](https://zcash.github.io/zcash/user/end-of-life.html) el 18 de julio de 2026 y ya no se ejecuta.
-
-Su billetera de reemplazo, [Zallet](https://github.com/zcash/zallet) (en beta), mantiene los mismos valores de política. Su [referencia RPC](https://github.com/zcash/zallet/blob/main/book/src/rpc/methods.md) también describe `pczt_create`, que construye una transacción e informa la política mínima de privacidad que necesita, y `pczt_sign`, que solo firma una vez que quien llama ha reconocido esa política. En conjunto, ofrecen el flujo de previsualización y posterior aceptación que describía el hilo.
-
----
-
-## Recomendación
-
-Este hilo originalmente apuntaba a **YWallet**, por el plan de transacción que mostraba antes de pulsar enviar. YWallet ya no recibe mantenimiento y no se actualizará para Ironwood, por lo que ya no puede seguir la red [chain]. Elige en su lugar una billetera con mantenimiento de la página [Billeteras](https://zechub.wiki/wallets), y prefiere una que te indique qué revelará una transacción antes de enviarla.
-
-Excelente artículo sobre la privacidad de las transacciones: https://medium.com/@hanh.huynh/
-
----
-
-**Hilo original de ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1628498645627666432
-
----
-
-*Esta página fue recopilada a partir del hilo original de Zero to Zero Knowledge para la wiki de ZecHub.*
+- [Direcciones unificadas](/zcash-tech/unified-addresses)
+- [Pools blindados](/using-zcash/shielded-pools)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge): la serie completa

@@ -1,137 +1,150 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Heartwood.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
 # Heartwood
 
-> Heartwood ya fara aiki a Zcash mainnet a tubalin bayanai na 903,000 (16 ga Yuli, 2020 UTC).
+Heartwood ya fara aiki a kan mainnet na Zcash a tubalin bayanai na 903,000 (16 ga Yuli, 2020 UTC).
 
-Abin da za ku koya: yadda Heartwood ya ba masu hakar ma'adinan crypto damar karɓar ladan tubalin bayanai kai tsaye zuwa adireshoshin masu kariya ta sirri, da kuma yadda ya sa za a iya tantance proof-of-work na Zcash ta wallet masu sauƙi.
+> **Tarihin da aka adana.** Wannan shafi yana bayyana Heartwood kamar yadda yake a lokacin da aka fara amfani da shi a ranar 16 ga Yuli, 2020. Sabbin sabunta dokokin Zcash na baya na iya sauya waɗannan ƙa'idoji. Don ganin halin da ake ciki yanzu, duba [Sabunta Dokokin Zcash](/start-here/network-upgrades).
 
-Heartwood sabunta dokokin Zcash ce ta Zcash [](../start-here/network-upgrades), wato hard fork na dokokin yarjejeniyar nodes wanda aka ayyana yadda za a aiwatar da shi a [ZIP 250](https://zips.z.cash/zip-0250). Ta haɗa canje-canjen fasali guda biyu: [ZIP 213](https://zips.z.cash/zip-0213) (Coinbase masu kariya ta sirri) da [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood ita ce sabunta dokokin Zcash ta huɗu mafi girma ta Zcash, kuma [Electric Coin Company](../zcash-organizations/electric-coin-company) da [Zcash Foundation](../zcash-organizations/zcash-foundation) sun goyi bayanta tare. Kamar kowace sabunta dokokin Zcash ta Zcash, ta kafa sabon ID na reshen yarjejeniyar nodes, alama ce da ke ba da kariya daga sake amfani ta hanyoyi biyu, don kada a sake amfani da mu'amalar kudi da aka gina bisa sabbin dokoki a tsohuwar chain, kuma haka nan a akasin haka.
+Heartwood wata Zcash [sabunta dokokin Zcash](../start-here/network-upgrades) [network upgrade] ce, rarrabuwar chain mai tsauri bisa ƙa’idojin yarjejeniyar nodes [consensus], wadda aka ayyana yadda za a aiwatar da ita a cikin [ZIP 250](https://zips.z.cash/zip-0250). Ta haɗa sauye-sauyen fasali guda 2: [ZIP 213](https://zips.z.cash/zip-0213) (Mai kariya ta sirri [Shielded] Coinbase) da [ZIP 221](https://zips.z.cash/zip-0221) (FlyClient). Heartwood ita ce sabunta dokokin Zcash ta huɗu mafi girma ta Zcash, kuma [Electric Coin Company](../zcash-organizations/electric-coin-company) da [Zcash Foundation](../zcash-organizations/zcash-foundation) sun goyi bayanta tare. Kamar kowace sabuntawa ta Zcash, ta kafa sabon ID na reshen yarjejeniyar nodes, wata alama da ke ba da kariya daga sake aiwatarwa ta hanyoyi biyu, ta yadda ba za a iya sake aiwatar da mu'amalar kudi [transaction] da aka gina bisa sabbin dokoki a kan tsohuwar chain ba, kuma haka ma akasin haka.
 
-Heartwood tana kunnawa a wani tsayayyen tsayin tubalin bayanai (903,000), ba a wani ƙayyadadden lokacin agogo ba, don haka ainihin mintin da za ku gani a shafin takaitaccen bayanai na iya ɗan bambanta daga wuri zuwa wuri. Tubalin bayanan da kuma lokacin duk ɗaya ne.
+An kunna Heartwood a takamaiman tsayin tubalin bayanai (903,000), ba a wani takamaiman lokacin agogo ba.
 
-Dalilin da ya sa wannan yake da muhimmanci. Masu hakar ma'adinan crypto suna samun sabbin ZEC da aka ƙirƙira a duk lokacin da suka haƙo tubalin bayanai. Kafin Heartwood, sai an tura wannan kuɗin shiga zuwa adireshin bayyane ga jama'a. Kowa zai iya ganin yawan kuɗin da Mai hakar ma'adinan crypto ya samu da inda kuɗin suka tafi daga baya. Heartwood ta ba da damar tura wannan lada kai tsaye zuwa adireshin Mai kariya ta sirri, don haka albashin Mai hakar ma'adinan crypto zai iya kasancewa a ɓoye. Haka kuma ta ba wallet masu sauƙi da sauran blockchain damar tantance proof-of-work na Zcash ba tare da sauke dukkan chain ba.
+## A taƙaice
+
+| | |
+|---|---|
+| **An kunna** | Tubalin bayanai na Mainnet 903,000, 16 ga Yuli, 2020 (UTC) |
+| **Wanda ya tura** | [ZIP 250](https://zips.z.cash/zip-0250) |
+| **ID ɗin reshen yarjejeniyar nodes** | f5b9230b |
+| **Coinbase mai kariya ta sirri** | [ZIP 213](https://zips.z.cash/zip-0213): Ana iya biyan masu hakar ma'adinan crypto zuwa outputs na Sapling. Adireshin karbar kudi da ƙimar kuɗin bayyane suke ga jama'a. |
+| **FlyClient** | [ZIP 221](https://zips.z.cash/zip-0221): Headers na tubalin bayanai suna ɗauke da commitment ga Merkle Mountain Range domin proofs na wallet Mai sauki su kasance ƙanana |
+| **Wanda ya tallafa** | Electric Coin Company da Zcash Foundation |
+| **Coinbase bayyane ga jama'a** | Har yanzu an yarda da shi, saboda haka biyan kudi mai kariya ta sirri zaɓi ne |
+
+## Muhimmancinsa
+
+Masu hakar ma'adinan crypto suna samun sabbin ZEC da ake ƙirƙira duk lokacin da suka haƙo tubalin bayanai. Kafin Heartwood, dole ne a saka wannan kuɗin shiga a adireshin karɓar kuɗi bayyane ga jama'a. Kowa zai iya kallon adadin kuɗin da mai haƙar ma'adinan crypto ya samu da kuma inda kuɗin suka tafi daga baya. Heartwood ta ba da damar saka wannan lada a adireshin karɓar kuɗi na Sapling mai kariya ta sirri maimakon haka. Ba a ɓoye ladan kanta: ZIP 213 na buƙatar adireshin karɓar kuɗi da ƙimar kuɗin su kasance bayyane ga jama'a. Abin da kariyar sirri ke sauyawa shi ne, kashe kuɗin daga baya ba zai bayyana lokacin da aka motsa su ba. Heartwood ta kuma sauya kanun tubalin bayanai domin su tallafa wa FlyClient, wanda ke ba wallet Mai sauki damar tabbatar da proof-of-work ta amfani da ƙananan proofs sosai.
 
 ## Coinbase mai kariya ta sirri
 
-Mu'amalar kudi ta coinbase ita ce mu'amalar kudi ta musamman da ke biyan ladan tubalin bayanai. Kafin Heartwood, dole ne abubuwan da take fitarwa su kasance bayyane ga jama'a, don haka sabbin ZEC da aka ƙirƙira wa Mai hakar ma'adinan crypto suna fara kasancewa a adireshin jama'a. Heartwood ta sauya dokokin yarjejeniyar nodes ta yadda, a kalaman ZIP 213, mu'amalolin kudi na coinbase za su iya ƙunsar abubuwan fitarwa na Sapling. A taƙaice, yanzu masu hakar ma'adinan crypto za su iya karɓar lada kai tsaye zuwa adireshoshin Sapling masu kariya ta sirri. Har yanzu ana goyon bayan abubuwan fitarwa na coinbase da ke bayyane ga jama'a, don haka wannan sabon zaɓi ne, ba tilas ba.
+Mu'amalar kudi ta coinbase ita ce mu'amala ta musamman da ke biyan ladan tubalin bayanai. Kafin Heartwood, dole ne sakamakonta ya kasance bayyane ga jama'a, don haka sabbin ZEC da aka ƙirƙira wa mai haƙar ma'adinan crypto koyaushe suna fara rayuwarsu a adireshin karɓar kuɗi na jama'a. Heartwood ta sauya ƙa'idojin yarjejeniyar nodes ta yadda, kamar yadda ZIP 213 ya bayyana, mu'amalolin kudi na coinbase za su iya ƙunsar sakamakon Sapling. A sauƙaƙe, yanzu masu hakar ma'adinan crypto za su iya karɓar lada kai tsaye a adireshoshin Sapling masu kariya ta sirri. Har yanzu ana tallafa wa sakamakon coinbase bayyane ga jama'a, don haka wannan sabon zaɓi ne, ba sauyin tilas ba. Sai dai ba a ɓoye sabon sakamakon: ZIP 213 na buƙatar a iya dawo da shi ta amfani da tsayayyen viewing key na fita, don haka adireshoshin karɓar kuɗi da ƙimomin kuɗinsu a bayyane suke ga jama'a, kuma masu hakar ma'adinan crypto za su iya saka rubutun da ke gane su a filin sakon sirri. Sai kashe ladan daga baya ne ba ya da alaƙa da asalin sa. Bayan NU5, adireshoshin Orchard ma sun fara aiki da coinbase.
 
 ![Before Heartwood a miner's block reward had to go to a transparent public address. After Heartwood coinbase transactions may contain Sapling outputs, so the reward can go straight to a shielded address](/content-images/heartwood-shielded-coinbase-3bf38ae60d.webp)
 
-## Me ya sa aka fara da Sapling
+## Dalilin da ya sa aka fara da Sapling
 
-Coinbase mai kariya ta sirri ta shafi abubuwan fitarwa na Sapling ne musamman, kuma akwai dalili. ZIP 213 ya bayyana cewa sabunta dokokin Sapling ta kawo sauye-sauyen gine-gine da ingantuwar aiki waɗanda suka sa ya yiwu a kare kuɗi kai tsaye a cikin mu'amalar kudi ta coinbase. Pool mai kariya ta sirri na asali na Sprout yana buƙatar albarkatu masu yawa sosai don a kare kuɗi a cikin coinbase ɗin. Ingantaccen tsarin tabbatarwa da tsarin Kimar kudi ta sirri na Sapling sun sa hakan ya zama mai amfani. Ita kanta Sapling ta faɗaɗa tsohuwar doka da ta hana abubuwan fitarwa na coinbase masu kariya ta sirri, ta yadda dokar ta shafi abubuwan fitarwa na Sapling ma. Heartwood kuma ta sassauta dokar don a ba su dama. Wannan misali ne mai kyau na yadda sabunta dokokin Zcash ke ginuwa a kan juna: kayan aikin cikin gida na sabunta dokoki ɗaya sukan zama ginshiƙin sabuwa ta gaba.
+Coinbase mai kariya ta sirri na nufin sakamakon Sapling ne kawai, kuma akwai dalilin haka. ZIP 213 ya bayyana cewa sabunta dokokin Zcash ta Sapling ta kawo sauye-sauyen tsarin gini da ingantattun ayyuka waɗanda suka sa ya yiwu a kare kuɗi ta sirri kai tsaye a cikin mu'amalar kudi ta coinbase. An hana coinbase mai kariya ta sirri a baya, a wani ɓangare domin sauƙaƙa aiwatarwa da kuma saboda mu'amalolin kudi masu kariya ta sirri suna buƙatar albarkatu masu yawa. Ingantattun ayyukan Sapling sun sa hakan ya yiwu. Ita kanta Sapling ta faɗaɗa tsohuwar ƙa'idar da ta hana sakamakon coinbase mai kariya ta sirri, ta yadda ta shafi sakamakon Sapling ma, kuma Heartwood ta sassauta wannan ƙa'ida domin a yarda da su. Wannan kyakkyawan misali ne na yadda sabunta dokokin Zcash na Zcash ke ginuwa a kan juna: tsarin aikin sabuntawa ɗaya ya zama tubalin ginin na gaba.
 
 ## FlyClient
 
-Heartwood ta kuma sauya abin da kanun tubalin bayanai ke ɗauka a matsayin commitment. An sake amfani da filin kanun bayanai mai suna hashFinalSaplingRoot, sannan aka sake masa suna zuwa hashLightClientRoot. Yanzu yana ɗauke da tushen wani Mountain Range (MMR) na Merkle, tsari ne mai ci gaba da aka gina bisa bayanan kanun bayanai da ƙarin bayanan tubalan bayanai na baya, kamar tambarin lokaci, maƙasudan wahalar hakar kudaden dijital, tushen Sapling, jimillar aikin hakar kudaden dijital da aka tara, da adadin mu'amalolin kudi. Wannan commitment yana ba wallet mai sauƙi ko wata blockchain damar tantance proof-of-work na Zcash ta amfani da ƙaramin proof wanda girmansa ke ƙaruwa ne kawai a hankali idan tsawon chain ya ƙaru. Amfanin hakan shi ne ingantattun wallet na masu amfani da wallet masu sauƙi da kuma sauƙaƙa haɗin wasu ɓangarori da na tsakanin blockchain daban-daban, domin wallet ba sai ta sauke kowane tubalin bayanai ba kafin ta amince da aikin da ke bayan chain.
+Heartwood ta kuma sauya abin da kanun tubalin bayanai ke ɗauke da commitment. An sake amfani da filin kanun bayanai mai suna hashFinalSaplingRoot, aka kuma sauya masa suna zuwa hashLightClientRoot. Yanzu yana ɗauke da tushen Mountain Range Merkle (MMR), wani tsari mai ci gaba da aka gina bisa bayanan kanun tubalin bayanai da metadata na tubalan bayanai tun lokacin da sabunta dokokin Zcash ta baya ta fara aiki, kamar tambura na lokaci, ƙimomin wahalar hakar ma'adinai, tushen Sapling, aikin da aka tara, da ƙididdigar mu'amalolin kudi. ZIP 221 ya ce wannan yana rage yawan kanun bayanai da wallet Mai sauki ke buƙata daga adadin da ya ƙaru daidai da tsawon chain zuwa adadin da ke ƙaruwa a hankali, tare da tabbatarwa da ke da babban yiwuwar zama daidai. Ya kuma lura cewa ƙananan proofs na iya ba da damar Zcash SPV proofs a wasu chain. Daga baya NU5 ta sake sauya sunan filin zuwa hashBlockCommitments (ZIP 244).
 
 ![FlyClient flow: each block's header data is committed into a Merkle Mountain Range root (hashLightClientRoot), which lets a light client verify proof-of-work with a small logarithmic-size proof](/content-images/heartwood-flyclient-0c6b5bda0d.webp)
 
 ## Matsayin Heartwood
 
-Heartwood mataki ɗaya ne a cikin jerin sabunta dokokin Zcash, kowacce tana ƙara wani ɓangare da wadda za ta biyo baya za ta dogara da shi. Overwinter da Sapling sun zo a 2018, Blossom a 2019, sai Heartwood a 2020 a tubalin bayanai na 903,000. Daga baya Canopy ta biyo a 2020 a tubalin bayanai na 1,046,400. Sapling ita ce muhimmiyar mahada a wannan jerin ga Heartwood: Ingantattun kayan aikin mu'amalolin kudi masu kariya ta sirri da ta kawo su ne sharadin fasaha da ya ba da damar coinbase mai kariya ta sirri.
+Heartwood mataki ɗaya ne a jerin sabunta dokokin Zcash na Zcash, inda kowace ke ƙara wani ɓangare da na gaba zai dogara da shi. Overwinter da Sapling sun zo a 2018, Blossom a 2019, sannan Heartwood a 2020 a tubalin bayanai na 903,000. Canopy ta biyo baya a ƙarshen 2020 a tubalin bayanai na 1,046,400. Sapling ita ce muhimmiyar mahaɗa a cikin wannan jerin dangane da Heartwood: ingantattun ayyukanta ne ZIP 213 ya ambata a matsayin abin da ya sa coinbase mai kariya ta sirri ya yiwu.
 
 ![Timeline of Zcash upgrades: Overwinter and Sapling in 2018, Blossom in 2019, and Heartwood in 2020](/content-images/heartwood-timeline-99bc79b6e9.webp)
 
-## A taƙaice
-
-- An kunna Heartwood a tubalin bayanai na 903,000 a mainnet (16 ga Yuli, 2020 UTC), bisa ZIP 250, tare da sabon ID na reshen yarjejeniyar nodes don kariya daga sake amfani ta hanyoyi biyu.
-- ZIP 213 (Coinbase mai kariya ta sirri): Mu'amalolin kudi na coinbase za su iya ƙunsar abubuwan fitarwa na Sapling, don haka masu hakar ma'adinan crypto za su iya karɓar ladan tubalin bayanai kai tsaye zuwa adireshin Mai kariya ta sirri.
-- ZIP 221 (FlyClient): hashLightClientRoot na kanun bayanai yanzu yana ɗauke da commitment na Mountain Range na Merkle, wanda ke ba wallet masu sauƙi damar tantance proof-of-work da proof da girmansu ke ƙaruwa ne kawai a hankali.
-- Har yanzu ana goyon bayan abubuwan fitarwa na coinbase da ke bayyane ga jama'a sosai — coinbase mai kariya ta sirri sabon zaɓi ne, ba tilas ba.
-- Ana kunnawa ne a wani tsayin tubalin bayanai, ba a wani lokacin agogo ba, don haka ainihin mintin ya bambanta tsakanin shafukan takaitaccen bayanai da yankunan lokaci.
-
 ## Bayani na Asali
 
-Kafin Heartwood, sai sabbin ZEC da aka ƙirƙira wa Mai hakar ma'adinan crypto sun fara kasancewa a adireshin bayyane ga jama'a, don haka kowa zai iya lura da kuɗin shigar Mai hakar ma'adinan crypto kuma ya bi sawun inda suka tafi. ZIP 213 ta sassauta dokar yarjejeniyar nodes don mu'amalar kudi ta coinbase ta iya biyan abubuwan fitarwa na Sapling, ta yadda albashin Mai hakar ma'adinan crypto zai kasance a ɓoye tun daga farkon samuwarsa. Ta shafi Sapling ne musamman saboda ingantaccen tsarin tabbatarwa na Sapling ya sa kare kuɗi a cikin coinbase ya zama mai amfani; proof masu nauyi na Sprout ba su dace da hakan ba.
+Kafin Heartwood, sabbin ZEC da aka ƙirƙira wa mai haƙar ma'adinan crypto dole ne su fara rayuwarsu a adireshin karɓar kuɗi bayyane ga jama'a, don haka kowa zai iya kallon kuɗin shigar mai haƙar ma'adinan crypto da bin diddigin inda kuɗin suka tafi. ZIP 213 ta sassauta ƙa'idar yarjejeniyar nodes domin mu'amalar kudi ta coinbase ta iya biyan sakamakon Sapling, ta yadda kuɗin da mai haƙar ma'adinan crypto ya samu za su kasance na sirri tun daga farkon samuwarsu. Ta shafi Sapling ne kawai domin ingantaccen tsarin samar da proof na Sapling ya sa kare kuɗi ta sirri a cikin coinbase ya zama mai yiwuwa; proofs masu tsadar albarkatu na Sprout ba su dace da hakan ba.
 
-ZIP 221 ta sake amfani da filin kanun bayanai hashFinalSaplingRoot a matsayin hashLightClientRoot. Yanzu yana ɗauke da commitment na Mountain Range na Merkle da aka gina bisa bayanan kanun tubalan bayanai na baya — tambarin lokaci, maƙasudan wahalar hakar kudaden dijital, tushen Sapling, jimillar aikin da aka tara, da adadin mu'amalolin kudi. Ta haka, wallet mai sauƙi ko wata blockchain za ta iya tantance proof-of-work na Zcash da ƙaramin proof maimakon sauke kowane tubalin bayanai.
+ZIP 221 ta sake amfani da filin kanun bayanai hashFinalSaplingRoot a matsayin hashLightClientRoot. Yanzu yana ɗauke da commitment na Mountain Range Merkle da aka gina bisa bayanan kanun tubalan bayanai na baya — tambura na lokaci, ƙimomin wahalar hakar ma'adinai, tushen Sapling, aikin da aka tara, da ƙididdigar mu'amalolin kudi. Hakan yana ba wallet Mai sauki ko wata chain damar tabbatar da proof-of-work na Zcash ta amfani da ƙaramin proof maimakon sauke kowane tubalin bayanai.
 
-## Misalin kwatanci
+## Misalin gani
 
-Kafin: Ana manna ranar albashin kowane Mai hakar ma'adinan crypto a allon sanarwa na jama'a — kowa zai iya karanta adadin da kuma sawun kuɗin. Bayan: Ana iya karɓar albashin a cikin ambulan da aka rufe. Kuma kowane sabon tubalin bayanai yanzu yana ɗauke da ƙaramin hatimin kakin zuma da ke taƙaita dukkan tubalan bayanai da suka gabata, don baƙo ya iya tabbatar da dukkan jerin aikin da kallo ɗaya, maimakon karanta kowane shafi.
+Kafin: Ana liƙa ranar albashin kowane mai haƙar ma'adinan crypto a allon sanarwa na jama'a — kowa zai iya karanta adadin kuɗin da kuma sawun inda suka tafi. Bayan: Ana iya karɓar albashi a cikin ambulan da aka rufe. Kuma yanzu kowane sabon tubalin bayanai yana ɗauke da ƙaramin hatimin kakin zuma da ke taƙaita dukkan tubalan bayanan da suka gabace shi, don baƙo ya iya tabbatar da dukkan jerin aikin ta kallo ɗaya maimakon karanta kowane shafi.
 
-## Cikakken Bayani
+## Ƙarin Bincike
 
-Canjin dokar yana da tarihi: Sapling ta faɗaɗa dokar hana coinbase mai kariya ta sirri ta asali don ta shafi abubuwan fitarwa na Sapling ma, sannan Heartwood ta ɗage wannan takunkumi don a ba su dama — misali ne mai kyau na yadda kayan aikin cikin gida na sabunta dokoki ɗaya suka zama ginshiƙin sabunta dokoki ta gaba. Commitment na MMR yana kawo amfani ga wallet masu sauƙi da haɗin tsakanin blockchain daban-daban, inda a da tantance aikin Zcash ke buƙatar sauke dukkan chain. ID na reshen yarjejeniyar nodes da aka ƙara lokacin kunnawa yana ba da kariya daga sake amfani ta hanyoyi biyu: Ba za a iya sake amfani da mu'amalar kudi da aka gina bisa sabbin dokoki a tsohuwar chain ba, kuma haka nan a akasin haka.
+Wannan sauyin ƙa'ida yana da tarihi: Sapling ta faɗaɗa haramcin farko na coinbase mai kariya ta sirri, ta yadda ya shafi sakamakon Sapling ma, sannan Heartwood ta ɗage wannan takaitawar domin a yarda da su — kyakkyawan misali ne na yadda tsarin aikin sabuntawa ɗaya ke zama tubalin ginin sabuntawa na gaba. Commitment na MMR yana da amfani ga wallet masu sauƙi da haɗin kai tsakanin blockchain daban-daban, inda tabbatar da aikin Zcash a baya ke buƙatar sauke dukkan chain. Lambar reshen yarjejeniyar nodes da aka ƙara lokacin kunnawa tana ba da kariyar sake aika mu'amala ta hanyoyi biyu: ba za a iya sake aika mu'amalar kudi da aka gina bisa sabbin ƙa'idoji a kan tsohuwar chain ba, haka ma akasin haka.
 
-## Kuskuren da aka saba yi
+## Kurakurai da aka saba yi
 
-- **Zaton cewa coinbase mai kariya ta sirri ya zama tilas.** Abubuwan fitarwa na coinbase da ke bayyane ga jama'a har yanzu suna aiki; masu hakar ma'adinan crypto ne ke zaɓi.
-- **Zaton cewa Sprout na iya karɓar coinbase mai kariya ta sirri.** Abubuwan fitarwa na Sapling ne kawai aka yarda da su — tsarin tabbatarwa na Sprout yana buƙatar albarkatu masu yawa sosai.
-- **Yarda da cewa FlyClient ya kawar da buƙatar full node.** Yana yi wa wallet masu sauƙi da masu tantancewa tsakanin blockchain daban-daban hidima; full node har yanzu su ne ginshiƙin network.
-- **Neman ƙayyadadden lokacin agogo na kunnawa.** An ayyana kunnawa a tubalin bayanai na 903,000, don haka mintin da agogo ya nuna yana bambanta.
-- **Rikita hashLightClientRoot da tsohon hashFinalSaplingRoot.** An sake amfani da wannan filin kuma aka sake masa suna.
+- **Zaton cewa an wajabta coinbase mai kariya ta sirri.** Har yanzu ana iya amfani da sakamakon coinbase bayyane ga jama'a; masu hakar ma'adinan crypto ne ke zaɓa.
+- **Zaton cewa Sprout na iya karɓar coinbase mai kariya ta sirri.** Sakamakon Sapling ne kawai aka yarda da shi — samar da proof na Sprout yana buƙatar albarkatu masu yawa sosai.
+- **Zaton cewa FlyClient na kawar da buƙatar full nodes.** Yana taimaka wa wallet masu sauƙi da masu tabbatarwa tsakanin blockchain daban-daban; full nodes har yanzu su ne ginshiƙin cibiyar sadarwa.
+- **Neman takamaiman lokacin agogo na kunnawa.** An ayyana kunnawar a tubalin bayanai na 903,000, saboda haka lokacin da agogo ke nunawa ya bambanta.
+- **Rudani tsakanin hashLightClientRoot da tsohon hashFinalSaplingRoot.** An sake amfani da filin ɗaya kuma aka sauya masa suna.
 
 ## Ƙamus
 
-| Kalma | Ma'ana a sauƙaƙe |
+| Kalma | Ma'anarta a sauƙaƙe |
 |---|---|
-| Sabunta dokokin Zcash (NU) | Sauyin dokokin yarjejeniyar nodes na Zcash da aka tsara tare, wanda ake kunnawa a wani tsayayyen tsayin tubalin bayanai |
-| Mu'amalar kudi ta Coinbase | Mu'amalar kudi ta musamman a kowane tubalin bayanai da ke biyan ladan tubalin |
-| Adireshin Sapling mai kariya ta sirri | Nau'in adireshin Zcash na sirri da aka gabatar a sabunta dokokin Sapling |
-| Coinbase mai kariya ta sirri | Canjin Heartwood da ke ba da damar biyan ladan tubalin bayanai zuwa adireshoshin Sapling masu kariya ta sirri |
-| FlyClient | Hanya ce da ke ba wallet masu sauƙi damar tantance proof-of-work ta amfani da ƙananan proof |
-| Mountain Range (MMR) na Merkle | Takaitaccen bayani da ke ci gaba da wakiltar tubalan bayanai na baya, wanda kanun tubalin bayanai ke ɗauke da commitment ɗinsa |
-| ID na reshen yarjejeniyar nodes | Alama ce da ke nuna dokokin sabunta dokoki da mu'amalar kudi ke bi, kuma ana amfani da ita don kariya daga sake amfani |
+| Sabunta dokokin Zcash (NU) | Sauyin da aka tsara tare ga ƙa'idojin yarjejeniyar nodes na Zcash, wanda ake kunnawa a takamaiman tsayin tubalin bayanai |
+| Mu'amalar kudi ta Coinbase | Mu'amala ta musamman a kowane tubalin bayanai da ke biyan ladan tubalin bayanai |
+| Adireshin Sapling mai kariya ta sirri | Nau'in adireshin karɓar kuɗi mai zaman kansa na Zcash, wanda sabunta dokokin Zcash ta Sapling ta gabatar |
+| Coinbase mai kariya ta sirri | Sauyin Heartwood da ke ba da damar biyan ladan tubalin bayanai zuwa adireshoshin Sapling masu kariya ta sirri |
+| FlyClient | Hanya da ke ba wallet masu sauƙi damar tabbatar da proof-of-work ta amfani da ƙananan proofs |
+| Mountain Range Merkle (MMR) | Taƙaitaccen bayanin tubalan bayanai na baya da kanun tubalin bayanai ke ɗauke da commitment ɗinsa |
+| Lambar reshen yarjejeniyar nodes | Alamar da ke nuna ƙa'idojin sabuntawa da mu'amalar kudi ke bi, wadda ake amfani da ita don kariyar sake aika mu'amala |
 
-## Tambayoyi da Amsoshi
+## Tambayoyin da aka saba yi
 
-Shin Heartwood tana sauya ZEC nawa ko sirrin kudina? A'a. Heartwood ba ta taɓa kuɗin da kuke da su ba. Ta ƙara wa masu hakar ma'adinan crypto zaɓin karɓar lada zuwa adireshoshin masu kariya ta sirri, kuma ta inganta tallafi ga wallet masu sauƙi. Ba ta shafi ma'aunin kuɗin ku ko mu'amalolin kudi masu kariya ta sirri ba.
+<FaqItem q="Shin Heartwood zai sauya ZEC na ko sirrin kudina?">
 
-Menene coinbase mai kariya ta sirri? Coinbase ita ce mu'amalar kudi da ke biyan ladan tubalin bayanai. Heartwood tana ba da damar tura wannan lada zuwa adireshin Sapling mai kariya ta sirri maimakon adireshin bayyane ga jama'a, don haka kuɗin shigar masu hakar ma'adinan crypto zai iya kasancewa a ɓoye.
+A'a. Heartwood bai taɓa kuɗin da kuke da su ba. Ya ƙara wa masu hakar ma'adinan crypto zaɓin karɓar lada cikin adireshoshin karɓar kuɗi masu kariya ta sirri, kuma ya inganta tallafin wallet masu sauƙi. Ba a shafi ma'aunin kuɗin ku da mu'amalolin kudinku masu kariya ta sirri ba.
 
-Shin dole ne masu hakar ma'adinan crypto su karɓi lada ta hanyar kariya ta sirri yanzu? A'a. Coinbase mai kariya ta sirri zaɓi ne. Har yanzu ana goyon bayan abubuwan fitarwa na coinbase da ke bayyane ga jama'a, don haka masu hakar ma'adinan crypto za su iya zaɓar ɗaya daga cikinsu.
+</FaqItem>
 
-Me ya sa coinbase mai kariya ta sirri ke amfani da Sapling maimakon tsohon pool na Sprout? Saboda ingantaccen tsarin Sapling ya sa kare kuɗi kai tsaye a cikin coinbase ya zama mai amfani. Pool na Sprout na baya yana buƙatar albarkatu masu yawa sosai don yin hakan.
+<FaqItem q="Menene coinbase mai kariya ta sirri?">
 
-Me ya sauya ga wallet masu sauƙi? Yanzu kanun tubalin bayanai yana ɗauke da commitment na Mountain Range na Merkle bisa tubalan bayanai na baya ta hanyar filin hashLightClientRoot. Wannan yana ba wallet masu sauƙi da sauran blockchain damar tantance proof-of-work na Zcash da ƙananan proof masu girman logarithmic maimakon sauke dukkan chain.
+Coinbase ita ce mu'amalar kudi da ke biyan ladan tubalin bayanai. Heartwood ta ba da damar saka wannan lada a adireshin Sapling mai kariya ta sirri maimakon adireshin karɓar kuɗi bayyane ga jama'a. Adireshin karɓar kuɗi da ƙimar kuɗin sakamakon suna bayyane ga jama'a.
+
+</FaqItem>
+
+<FaqItem q="Shin dole ne masu hakar ma'adinan crypto su karɓi lada cikin adireshoshin masu kariya ta sirri yanzu?">
+
+A'a. Coinbase mai kariya ta sirri na zaɓi ne. Har yanzu ana tallafa wa sakamakon coinbase bayyane ga jama'a, don haka masu hakar ma'adinan crypto za su iya zaɓar ko wanne.
+
+</FaqItem>
+
+<FaqItem q="Me ya sa coinbase mai kariya ta sirri ke amfani da Sapling maimakon tsohon pool na Sprout?">
+
+Domin ingantattun ayyukan Sapling sun sa hakan ya yiwu. An kuma faɗaɗa haramcin farko na coinbase mai kariya ta sirri ya shafi sakamakon Sapling, domin sauƙaƙa sabuntawar da ta gabata, sannan Heartwood ta ɗage haramcin.
+
+</FaqItem>
+
+<FaqItem q="Me ya sauya wa wallet masu sauƙi?">
+
+Yanzu kanun tubalin bayanai yana ɗauke da commitment na Mountain Range Merkle kan tubalan bayanai na baya ta hanyar filin hashLightClientRoot. Wannan yana ba wallet masu sauƙi da wasu chain damar tabbatar da proof-of-work na Zcash ta amfani da proofs masu girman logarithmic maimakon buƙatar kowane kanun tubalin bayanai.
+
+</FaqItem>
 
 ## Gwada fahimtarku
 
-Kafin Heartwood, me ya sa ladan tubalin bayanan da ake biyan Mai hakar ma'adinan crypto yake bayyana ga jama'a, kuma me Heartwood ta sauya?
+**Kafin Heartwood, me ya sa ladan tubalin bayanai da aka biya wa mai haƙar ma'adinan crypto yake bayyana ga jama'a, kuma me Heartwood ta sauya?**
 
-<details>
-<summary>Amsa</summary>
+Dole ne sakamakon Coinbase ya kasance bayyane ga jama'a, don haka sabon ladan da aka ƙirƙira wa mai haƙar ma'adinan crypto koyaushe yana shiga adireshin karɓar kuɗi na jama'a bayyane ga jama'a wanda kowa zai iya dubawa. Heartwood ta sauya ƙa'idojin yarjejeniyar nodes (ZIP 213) ta yadda mu'amalolin kudi na coinbase za su iya ƙunsar sakamakon Sapling, wanda ke ba masu hakar ma'adinan crypto damar karɓar ladansu kai tsaye a adireshoshin karɓar kuɗi masu kariya ta sirri.
 
-Dole ne abubuwan fitarwa na Coinbase su kasance bayyane ga jama'a, don haka ladan da aka ƙirƙira wa Mai hakar ma'adinan crypto yana sauka a adireshin bayyane ga jama'a wanda kowa zai iya dubawa. Heartwood ta sauya dokokin yarjejeniyar nodes (ZIP 213) don mu'amalolin kudi na coinbase su iya ƙunsar abubuwan fitarwa na Sapling, ta ba masu hakar ma'adinan crypto damar karɓar ladansu kai tsaye zuwa adireshoshin masu kariya ta sirri.
-</details>
+## Bayanai da albarkatu
 
-### Albarkatu
+- [ZIP 250: Yadda aka aiwatar da sabunta dokokin Zcash ta Heartwood](https://zips.z.cash/zip-0250)
+- [ZIP 213: Coinbase Coinbase mai kariya ta sirri](https://zips.z.cash/zip-0213)
+- [ZIP 221: FlyClient - Sauye-sauyen matakin yarjejeniyar nodes](https://zips.z.cash/zip-0221)
+- [Heartwood sabunta dokokin Zcash](https://z.cash/upgrade/heartwood/)
 
-[ZIP 250: Aiwayar sabunta dokokin Heartwood](https://zips.z.cash/zip-0250)
+## Duba kuma
 
-[ZIP 213: Coinbase mai kariya ta sirri](https://zips.z.cash/zip-0213)
-
-[ZIP 221: FlyClient - Sauye-sauye a matakin yarjejeniyar nodes](https://zips.z.cash/zip-0221)
-
-[Heartwood sabunta dokokin Zcash](https://z.cash/upgrade/heartwood/)
-
-### Duba kuma
-
-[Zcash Sabunta dokokin Zcash](../start-here/network-upgrades)
-
-[Rukunin ZEC masu kariya ta sirri](../using-zcash/shielded-pools)
-
-[Wallet](../using-zcash/wallets)
-
-[zk-SNARKs](../zcash-tech/zk-snarks)
-
-[Electric Coin Company](../zcash-organizations/electric-coin-company)
-
-[Zcash Foundation](../zcash-organizations/zcash-foundation)
-
----
+- [Zcash Sabunta Dokokin Zcash](../start-here/network-upgrades)
+- [Rukunin ZEC masu kariya ta sirri](../using-zcash/shielded-pools)
+- [Wallet](../using-zcash/wallets)
+- [zk-SNARKs](../zcash-tech/zk-snarks)
+- [Electric Coin Company](../zcash-organizations/electric-coin-company)
+- [Zcash Foundation](../zcash-organizations/zcash-foundation)
 
 ## Shafuka Masu Alaƙa
 
-- [Sapling](./Sapling.md) — ingantattun kayan aikin da suka sa coinbase mai kariya ta sirri ta yiwu
-- [Canopy](./Canopy.md) — sabunta dokoki ta gaba a cikin jerin
-- [Full Nodes](./Full_Nodes.md) — abin da cikakken tantancewa ke ci gaba da bayarwa
-- [Abin da Mai Binciken Tubalin Bayanai Zai Iya Gani](./What_a_Block_Explorer_Can_See.md) — abin da coinbase da ke bayyane ga jama'a ko mai kariya ta sirri ke bayyanawa
+- [Sapling](./Sapling.md) — ingantaccen tsarin aikin da ya sa coinbase mai kariya ta sirri ya yiwu
+- [Canopy](./Canopy.md) — sabuntawa ta gaba a cikin jerin
+- [Full Nodes](./Full_Nodes.md) — abin da cikakkiyar tantancewa ke ci gaba da bayarwa
+- [Abin da Mai Binciken Block Zai Iya Gani](./What_a_Block_Explorer_Can_See.md) — abin da coinbase bayyane ga jama'a da coinbase mai kariya ta sirri ke bayyana
 
+---
 
-Jeri: [Fihirisar sabunta dokokin Zcash](../start-here/network-upgrades) · Na baya: [Blossom](../zcash-tech/blossom) · Na gaba: [Canopy](../zcash-tech/canopy)
+Jeri: [Fihirisar Sabunta Dokokin Zcash](../start-here/network-upgrades) · Na baya: [Blossom](../zcash-tech/blossom) · Na gaba: [Canopy](../zcash-tech/canopy)

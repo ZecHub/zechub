@@ -65,7 +65,7 @@ Zcash 在 X 上拥有活跃的全球影响力。值得关注的主要账号：
 - [Zcash Arabia](https://x.com/ZcashArabia) - 阿拉伯语社区
 - [Zcash Nigeria](https://x.com/ZcashNigeria) - 尼日利亚社区
 - [ruZcash](https://x.com/ruZCASH) - 俄语 Zcash 社区
-- [Zcash Korea](https://x.com/zcash_korea) - 韩国社区
+- [Zcash Korea](https://x.com/zcashkorea) - 韩国社区
 - [Zcash East Africa](https://forum.zcashcommunity.com/t/privacy-has-landed-in-south-africa-join-in/55706) - 南非和东非
 - [genzcash](https://x.com/genzcash) - 面向青年的 Zcash 社区
 
@@ -75,6 +75,6 @@ Zcash 在 X 上拥有活跃的全球影响力。值得关注的主要账号：
 
 - [Zcash 社区网站](https://www.zcashcommunity.com/)
 - [ZecHub Wiki](https://zechub.wiki)
-- [Zcash 资助中心](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
+- [Zcash 拨款中心](https://forum.zcashcommunity.com/t/introducing-zcash-grants-hub-browse-zcg-coinholder-grants-apply-via-betther-ui-and-explore-zechub-dao-proposals/55267)
 - [Zcash 全球大使](https://zechub.wiki/zcash-community/zcash-global-ambassadors) - 本 Wiki 上的项目概览
 - [ZEC Bounties](https://bounties.zechub.wiki/)

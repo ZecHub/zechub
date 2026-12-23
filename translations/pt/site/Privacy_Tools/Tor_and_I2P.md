@@ -3,101 +3,121 @@
 </a>
 
 
-# Por que a privacidade importa
 
-## TL;DR
+# Tor e I2P
 
-- O **Tor** encaminha seu tráfego por três relays e funciona tanto para a web comum quanto para serviços onion. Hoje ele é a opção padrão na prática para anonimizar conexões de carteiras e a navegação
-- O **I2P** é uma rede overlay peer-to-peer totalmente criptografada, projetada para seus próprios serviços internos; **nenhum nó atual do Zcash se comunica nativamente via I2P**
-- **No celular:** encaminhe uma carteira Zcash pelo Tor com poucos toques usando o Orbot ("Tor Enabled Apps")
-- **No momento, não é possível rodar um nó do Zcash via Tor:** o `zcashd` chegou ao fim do suporte em 18 de julho de 2026, e o recurso Tor do Zebra ainda está desativado upstream
-- O Tor esconde *onde você está*, não *o que você faz on-chain*. As transações transparentes continuam públicas
+Tor e I2P são duas redes que ocultam a origem do seu tráfego. Esta página explica as diferenças entre elas, como encaminhar uma carteira Zcash por Tor e o que não é possível atualmente para nós Zcash.
 
-Na era digital, proteger sua [privacidade](https://www.privacyguides.org/en/) se tornou cada vez mais essencial. Embora algumas pessoas vejam a privacidade como uma causa perdida, ela não é. Sua privacidade está em jogo e deve ser uma preocupação. A privacidade tem um valor significativo porque está ligada ao poder, e é crucial garantir que esse poder seja exercido com responsabilidade.
+> **Resposta curta.** Tor é a opção prática para anonimizar a conexão de uma carteira ou para navegar. Nenhum nó Zcash atual é compatível com I2P. No momento, não há suporte para executar um nó por meio de Tor: zcashd chegou ao fim do suporte em 18 July 2026, e o recurso Tor de Zebra continua desativado no projeto upstream. Tor oculta *onde você está*, não *o que você faz na blockchain*, então as transações transparentes continuam públicas.
 
-## Tecnologias Tor e I2P
+## Comparação entre Tor e I2P
+
+| | Tor | I2P |
+| --- | --- | --- |
+| O que é | Uma rede que encaminha seu tráfego por três retransmissores | Uma rede de sobreposição ponto a ponto totalmente criptografada |
+| Acessa a web convencional | Sim, e serviços onion | Não, foi criada para serviços dentro do I2P (e-mail, chat, torrents) |
+| Suporte a Zcash | Carteiras podem se conectar por meio dela; veja abaixo | Nenhum nó Zcash atual é compatível com ela |
+| Melhor uso | Anonimizar conexões de carteiras e navegar | Acessar sites e serviços sem revelar seu endereço |
+
+Para uma comparação detalhada, consulte [Comparação do projeto I2P com o Tor](https://geti2p.net/en/comparison/tor) e [Página do Privacy Guides sobre o Tor](https://www.privacyguides.org/en/tor/).
 
 ## Tor
 
-[Tor](https://www.privacyguides.org/en/tor/?h=tor) é uma ferramenta de proxy que usa a rede Tor para estabelecer conexões para aplicativos. O Tor faz isso encaminhando o tráfego deles pelo Tor, aumentando assim a [privacidade e o anonimato](https://www.torproject.org/) desses aplicativos.
+[Tor](https://www.torproject.org/) é uma rede de proxy. Os aplicativos se conectam por meio dela, e o tráfego é encaminhado pela rede Tor, que oculta o endereço IP do usuário dos sites e servidores com os quais ele se comunica.
 
-## Rede I2P
+### Encaminhar uma carteira móvel por Tor usando Orbot
 
-A rede I2P, também conhecida como [Invisible Internet Project](https://geti2p.net/en/about/intro), é uma rede overlay peer-to-peer totalmente criptografada. Ela garante que o conteúdo, a origem e o destino das mensagens fiquem ocultos para observadores. Em outras palavras, ninguém consegue ver a origem ou o destino do tráfego nem o conteúdo real das mensagens transmitidas. A criptografia usada no I2P garante um alto nível de privacidade e anonimato para os usuários.
+Orbot é uma rede privada virtual (VPN) gratuita, projetada para smartphones, que encaminha o tráfego de todos os aplicativos do seu dispositivo pela rede Tor.
 
-### Instalando o I2P
+Siga estas instruções para encaminhar uma carteira Zcash por Tor. Observe que YWallet, usado em versões anteriores deste guia, não é mais mantido e deixará de acompanhar a rede após Ironwood. Portanto, escolha uma carteira mantida na página [Carteiras](/using-zcash/wallets).
 
-Existem duas implementações. O [Java I2P](https://geti2p.net/en/download) original roda em Windows, macOS, Linux e Android. O [i2pd](https://i2pd.website/), escrito em C++, é mais leve e costuma ser a escolha em um servidor ou em uma máquina de baixo desempenho.
+<PointList>
 
-Depois que estiver rodando, o I2P disponibiliza um console local em `127.0.0.1:7657` e proxies em `127.0.0.1:4444` (HTTP) e `127.0.0.1:4447` (SOCKS). Espere alguns minutos na primeira inicialização: o I2P precisa construir túneis pela rede antes que qualquer coisa funcione, e ele fica mais rápido quanto mais tempo permanece online.
+<PointItem n="1" title="Install Orbot">
 
-### Usando o I2P com o Zcash
+Baixe e instale *Orbot* pela loja de aplicativos.
 
-Saiba que **nenhum nó atual do Zcash se comunica nativamente via I2P.** O Zebra não tem suporte a I2P, e o zcashd também não tinha. Se você encontrar um guia que afirma rodar um nó do Zcash via I2P, ele está descrevendo algo que o software não faz.
+</PointItem>
 
-O I2P é realmente útil aqui para tudo o que está em volta da carteira: acessar um site, um fórum ou um serviço sem revelar seu endereço. Para anonimizar a conexão da própria carteira, o Tor é a opção prática hoje, e as seções abaixo tratam disso.
+<PointItem n="2" title="Open Tor Enabled Apps">
 
-## O Tor e o I2P têm recursos em comum, mas também diferenças significativas. 
+Após a instalação, será exibida uma mensagem de boas-vindas. Acesse a página inicial de *Orbot* e clique em *'Aplicativos ativados'*.
 
-Tanto o Tor quanto o I2P são redes peer-to-peer descentralizadas e anônimas, mas o I2P oferece níveis mais altos de segurança em comparação com o Tor. No entanto, o I2P foi projetado principalmente para acessar serviços como e-mail, chat e torrent dentro da sua própria rede e não pode ser usado para acessar a internet comum. Por outro lado, o Tor permite que os usuários acessem a deep web, assim como o I2P, mas também funciona como um navegador comum para acessar sites da surface web.
+</PointItem>
 
-*Observação: para mais informações sobre as semelhanças e diferenças entre o Tor e o I2P, acesse [aqui](https://geti2p.net/en/comparison/tor)*
+<PointItem n="3" title="Select your wallet">
 
-## Encaminhando uma carteira de celular pelo Tor com o Orbot
+Uma página com os aplicativos compatíveis com Tor será exibida na tela. Encontre sua carteira Zcash na lista e verifique se ela está selecionada.
 
-O Orbot é uma rede privada virtual (VPN) gratuita, projetada para smartphones, que direciona o tráfego de todos os aplicativos do seu dispositivo pela rede Tor.
+</PointItem>
 
-Siga estas instruções para encaminhar uma carteira Zcash pelo Tor. Observe que a YWallet, usada em versões anteriores deste guia, não recebe mais manutenção e não vai acompanhar a rede após o Ironwood. Por isso, escolha uma carteira mantida na página [Carteiras](/using-zcash/wallets).
+<PointItem n="4" title="Approve the VPN request">
 
-1.  Baixe e instale o *Orbot* pela loja de aplicativos.
+Será exibida uma solicitação de conexão para configurar uma VPN, permitindo que *Orbot* monitore o tráfego de rede. *Orbot* será inicializado após a aprovação dessa permissão.
 
-2.  Após a instalação, uma mensagem de boas-vindas vai aparecer. Continue até a página inicial do *Orbot* e clique em *'Tor Enabled Apps'.*              
+</PointItem>
 
-3. Isso vai abrir uma página na tela mostrando os aplicativos compatíveis com o Tor. Encontre sua carteira Zcash na lista e verifique se ela está selecionada.
+<PointItem n="5" title="Check the connection">
 
-4. Vai aparecer uma solicitação de conexão para configurar uma VPN, que permitirá que o *Orbot* monitore o tráfego de rede. O *Orbot* será inicializado assim que essa permissão for aprovada. 
+Verifique a barra de tarefas ou a página inicial de Orbot para confirmar que Tor está em execução. Isso é confirmado quando você vê 'Conectado à rede Tor'.
 
-5. Verifique a barra de tarefas ou a página inicial do Orbot para confirmar que o Tor está rodando. Isso é confirmado quando você vê "Connected to the Tor network".
+</PointItem>
 
-*Observação: se o Tor estiver bloqueado pela sua rede móvel, você pode usar um servidor bridge como forma alternativa de conexão.*
+</PointList>
 
+*Observação: se Tor estiver bloqueado pela sua rede móvel, você poderá usar um servidor de ponte como alternativa para se conectar.*
 
-## Instalando o Tor no PC ou desktop
+### Instalar Tor em um computador
 
-* O navegador Tor pode ser baixado no site oficial. Você pode acessar o link [aqui](https://download.torproject.org/).
+* O navegador Tor pode ser baixado do site oficial. Você pode acessar o link [aqui](https://download.torproject.org/).
 
- A forma mais prática de instalar o Tor é pelo Tor Browser Bundle. Se você prefere instalações headless, pode optar por instalar o daemon do Tor separadamente. 
+ A maneira mais conveniente de instalar Tor é usando o pacote do navegador Tor. Se preferir instalações sem interface gráfica, você pode instalar separadamente o daemon Tor.
 
-*Observação: por padrão, o Tor Browser Bundle disponibiliza um listener SOCKS em tcp/9150, e o daemon do Tor disponibiliza o listener SOCKS em tcp/9050.*
+*Observação: por padrão, o pacote do navegador Tor disponibiliza um listener SOCKS em tcp/9150, e o daemon Tor disponibiliza o listener SOCKS em tcp/9050.*
 
-* Consulte as [instruções](https://support.torproject.org/little-t-tor/getting-started/installing/) de instalação específicas para o seu sistema operacional, fornecidas pelo Tor Project.
+* Consulte as instruções de instalação [instruções](https://support.torproject.org/little-t-tor/getting-started/installing/) específicas para seu sistema operacional, fornecidas pelo Tor Project.
+## I2P
 
-## Rodando um nó via Tor
+O [Projeto de Internet Invisível](https://geti2p.net/en/about/intro) oculta o conteúdo, a origem e o destino das mensagens de observadores.
 
-Esta é a parte que mais mudou, e a resposta honesta é que hoje isso está mais difícil do que antes.
+### Instalar o I2P
 
-**O zcashd acabou.** Ele chegou ao fim do suporte e parou em 18 de julho de 2026, no bloco 3.417.100. Ele não vai voltar a funcionar, sua página de download retorna 404 e o repositório apt não está mais disponível. Qualquer instrução que mande você rodar o `zcashd -proxy=127.0.0.1:9050` não se aplica mais a nada.
+Há duas implementações. A original, [Java I2P](https://geti2p.net/en/download), é executada em Windows, macOS, Linux e Android. [i2pd](https://i2pd.website/), escrita em C++, é mais leve e costuma ser a escolha em um servidor ou em uma máquina de baixo desempenho.
 
-**O Zebra também ainda não consegue fazer isso.** O Zebra é o nó mantido, e seu crate de rede contém código de conexão isolada para o Tor, mas o recurso está comentado em `zebra-network/Cargo.toml`:
+Quando está em execução, o I2P disponibiliza um console local em `127.0.0.1:7657` e proxies em `127.0.0.1:4444` (HTTP) e `127.0.0.1:4447` (SOCKS). Na primeira inicialização, espere que leve vários minutos: o I2P precisa construir túneis pela rede antes que qualquer coisa funcione, e fica mais rápido quanto mais tempo permanece online.
+
+### I2P e Zcash
+
+Esteja ciente de que **nenhum nó Zcash atual oferece suporte nativo ao I2P.** Zebra não oferece suporte ao I2P, e zcashd também não oferecia. Se encontrar um guia que afirma executar um nó Zcash sobre I2P, ele está descrevendo algo que o software não faz.
+
+O que o I2P realmente é útil para fazer aqui é tudo ao redor da carteira: acessar um site, um fórum ou um serviço sem revelar seu endereço. Para anonimizar a própria conexão da carteira, Tor é a opção prática atualmente, e as seções abaixo tratam disso.
+
+## Executar um nó sobre Tor
+
+Esta é a parte que mais mudou, e a resposta honesta é que atualmente é mais difícil do que era.
+
+**zcashd deixou de existir.** Seu suporte chegou ao fim e ele parou em 18 de julho de 2026, no bloco 3,417,100. Ele não será reiniciado, sua página de download retorna um 404 e o repositório apt não é mais disponibilizado. Qualquer instrução que diga para executar `zcashd -proxy=127.0.0.1:9050` já não se aplica a nada.
+
+**Zebra também ainda não consegue fazer isso.** Zebra é o nó mantido, e seu crate de rede contém código para conexões isoladas para Tor, mas o recurso está comentado em `zebra-network/Cargo.toml`:
 
 ```
 # tor = ["arti-client", "tor-rtcompat"]
 ```
 
-A documentação do crate diz o mesmo de forma clara: *"Tor connections are currently disabled until `arti-client`'s dependency `x25519-dalek v1.2.0` is updated."* A função `connect_isolated_tor` também está comentada. Portanto, hoje não existe uma forma suportada de rodar um nó do Zcash via Tor.
+A documentação do crate diz o mesmo claramente: *"As conexões Tor estão atualmente desativadas até que a dependência `x25519-dalek v1.2.0` de `arti-client` seja atualizada."* A função `connect_isolated_tor` também está comentada. Portanto, atualmente não há uma forma compatível de executar um nó Zcash sobre Tor.
 
-Se você precisa de anonimato no nível do nó agora, a abordagem viável é colocar a máquina inteira atrás do Tor ou de uma VPN no nível do sistema operacional, em vez de configurar o próprio nó. Isso protege sua localização na rede sem depender de recursos do nó que não foram implementados.
+Se você precisa de anonimato no nível do nó agora, a abordagem viável é colocar a máquina inteira atrás de Tor ou de uma VPN no nível do sistema operacional, em vez de configurar o próprio nó. Isso protege a localização da sua rede sem depender de recursos do nó que ainda não foram implementados.
+## O que você ainda pode fazer hoje
 
-### O que você ainda pode fazer hoje
-
-- **Encaminhe sua carteira pelo Tor** com o Orbot no celular, como descrito acima. Essa é a opção prática para a maioria das pessoas, e ela esconde seu IP do servidor lightwalletd com o qual sua carteira se comunica
-- **Use o Tor Browser** para exploradores de blocos, fóruns e qualquer outra coisa em que você prefira não ser vinculado pelo endereço
-- **Lembre-se do que o Tor não esconde.** Ele anonimiza sua localização na rede, não sua atividade on-chain. Enviar a partir de um endereço transparente continua sendo público, e valores que passam entre pools blindados ainda publicam o montante. Veja [Pools blindados](/using-zcash/shielded-pools) para saber o que continua visível
+- **Encaminhe sua carteira por Tor** com Orbot no celular, conforme descrito acima. Essa é a opção prática para a maioria das pessoas e oculta seu IP do servidor lightwalletd com o qual sua carteira se comunica
+- **Use o Navegador Tor** para exploradores de blocos, fóruns e qualquer outra coisa em que você prefira não ser associado pelo endereço
+- **Lembre-se do que Tor não oculta.** Ele anonimiza a localização da sua rede, não sua atividade na blockchain. Enviar de um endereço transparente continua sendo público, e o valor que passa entre pools protegidos continua divulgando o montante. Consulte [Pools protegidos](/using-zcash/shielded-pools) para saber o que permanece visível
 
 ## Páginas relacionadas
 
-- [VPN e DVPN](VPN_and_DVPN.md) — alternativas de VPN e como elas se comparam
-- [Navegadores web](Web_Browsers.md) — como reforçar a segurança do navegador para a privacidade no dia a dia
-- [Mensageiros seguros](Secure_Messengers.md) — ferramentas de comunicação privada
-- [O que um explorador de blocos pode ver](../Zcash_Tech/What_a_Block_Explorer_Can_See.md) — o que a privacidade no nível do nó protege e o que não protege
-- [Pools blindados](/using-zcash/shielded-pools) — o que continua visível on-chain mesmo com anonimato na camada de rede
+- [VPN e DVPN](/privacy-tools/vpn-and-dvpn): alternativas a VPNs e como elas se comparam
+- [Navegadores da Web](/privacy-tools/web-browsers): reforço da segurança do navegador para privacidade no dia a dia
+- [Arti](/privacy-tools/arti-tor): cliente do projeto Tor Projeto Rust
+- [Mensageiros seguros](/privacy-tools/secure-messengers): ferramentas de comunicação privada
+- [O que um explorador de blocos pode ver](/zcash-tech/what-a-block-explorer-can-see): o que a privacidade no nível da rede protege e o que não protege
+- [Pools blindados](/using-zcash/shielded-pools): o que permanece visível na blockchain mesmo com anonimato na camada de rede

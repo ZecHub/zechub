@@ -90,9 +90,10 @@ ___
 
 - Ojú òpó wẹ́ẹ̀bù: [Gemini](https://gemini.com)
 - Àwọn méjì-méjì: GBOGBO/ZEC
-- Àwọn ohun tí ó ṣe àtìlẹ́yìn fún: Gbangba | Tí a dáàbò bò àti àwọn ìyọkúrò tó wà ní ìṣọ̀kan, Orchard láti oṣù kọkànlá 2025
+- Àwọn ohun tí ó ṣe àtìlẹ́yìn fún: Gbangba | Àwọn ìdókòwò Tí a dáàbò bò sí Àdírẹ́sì Ìṣọ̀kan (Unified Address) tí Gemini gbé jáde (láti oṣù kọkànlá 2026) | Àwọn ìyọkúrò Tí a dáàbò bò àti àwọn ìyọkúrò tó wà ní ìṣọ̀kan
 - Àkókò ìdókòwò: 10 ìṣẹ́jú
-- Ironwood: Àwọn ìyọkúrò Tí a dáàbò bò ní àtìlẹ́yìn, a kò sọ Púùlù náà di mímọ̀
+- Ironwood: Ó ń ṣe àtìlẹ́yìn fún àwọn ìdókòwò àti ìyọkúrò Tí a dáàbò bò
+___
 
 ### [HTX](https://www.htx.com)
 

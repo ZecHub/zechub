@@ -97,7 +97,7 @@
 
 - **Απρίλιος 2016:** Η ανάρτηση της εταιρείας Zcash, [Γιατί Equihash;](https://zodl.com/why-equihash/), έλεγε ότι θεωρούσε απίθανα τα οικονομικά αποδοτικά ASIC «στο ορατό μέλλον» και ότι ίσως άλλαζε ξανά το proof of work αν εντόπιζε κάποιο ελάττωμα στο Equihash.
 - **Νοέμβριος 2016:** Η ανάλυση [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) επισήμανε ότι το Equihash απαιτεί πολλή μνήμη, αλλά όχι διαδοχική πρόσβαση στη μνήμη, και προέβλεψε ότι θα εμφανιζόταν ειδικά σχεδιασμένο υλικό εξόρυξης «αν/όταν υπήρχαν αρκετά ισχυρά αντιληπτά κίνητρα».
-- **Μάιος 2018:** Το Bitmain [ανακοίνωσε](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) το Antminer Z9 mini, ένα ASIC για το Equihash, με αποστολή προγραμματισμένη για τον Ιούνιο. Το [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) είπε ότι θα μελετούσε την ανθεκτικότητα απέναντι στα ASIC και θα ετοίμαζε ένα ZIP αν έκρινε ότι ήταν απαραίτητο. Η εταιρεία Zcash [είπε](https://zodl.com/zcash-company-statement-on-asics/) ότι δεν έπαιρνε τεχνική θέση όσο έστελνε τα Overwinter και Sapling, αλλά θα εξέταζε μια αναβάθμιση που θα περνούσε από τη διαδικασία ZIP.
+- **Μάιος 2018:** Το Bitmain [ανακοίνωσε](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) το Antminer Z9 mini, ένα ASIC για το Equihash, με αποστολή προγραμματισμένη για τον Ιούνιο. Το [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) είπε ότι θα μελετούσε την ανθεκτικότητα απέναντι στα ASIC και θα ετοίμαζε ένα ZIP αν έκρινε ότι ήταν απαραίτητο. Η εταιρεία Zcash [είπε](https://zodl.com/zcash-company-statement-on-asics/) ότι δεν έπαιρνε τεχνική θέση όσο έστελνε τα Overwinter και Sapling, αλλά θα εξέταζε μια αναβάθμιση που θα περνούσε από τη διαδικασία ZIP.
 - **Ιούνιος 2018:** Στο Zcon0 στο Μόντρεαλ, μια κοινοτική επιτροπή διακυβέρνησης που διοργάνωσε το Zcash Foundation ψήφισε 45 προς 19 κατά της προτεραιότητας στην ανθεκτικότητα απέναντι στα ASIC και 38 προς 26 υπέρ της μελέτης μακροπρόθεσμων επιλογών ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Το αποτέλεσμα:** καμία αλλαγή. Η τρέχουσα προδιαγραφή πρωτοκόλλου εξακολουθεί να ορίζει n = 200 και k = 9. Άλλα νομίσματα που είχαν υιοθετήσει τις παραμέτρους του Zcash έκαναν τις δικές τους επιλογές: το Bitcoin Gold, για παράδειγμα, [ανακοίνωσε τον Ιούνιο του 2018](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) ότι θα περνούσε στο Equihash με n = 144 και k = 5.
 
@@ -142,7 +142,7 @@
 
 **Μπορώ να κάνω εξόρυξη του Zcash με κάρτα γραφικών;** Μπορείς να εκτελέσεις έναν λύτη GPU, αλλά ανταγωνίζεσαι τα ASIC στο ίδιο δίκτυο. Διάβασε πρώτα τον [Zcash Οδηγό εξόρυξης](/using-zcash/zcash-mining-guide) και έλεγξε την κερδοφορία.
 
-**Επηρεάζει το Equihash την ιδιωτικότητά μου;** Όχι. Το proof of work ασφαλίζει την παραγωγή μπλοκ. Το τι αποκαλύπτει μια συναλλαγή εξαρτάται από τα θωρακισμένα pool και τους τύπους διευθύνσεων που χρησιμοποιεί· δες το [Ποιος μπορεί να δει την πληρωμή Zcash σου](/start-here/who-can-see-your-zcash-payment).
+**Επηρεάζει το Equihash την ιδιωτικότητά μου;** Όχι. Το proof of work ασφαλίζει την παραγωγή μπλοκ. Το τι αποκαλύπτει μια συναλλαγή εξαρτάται από τα θωρακισμένα pool και τους τύπους διευθύνσεων που χρησιμοποιεί· δες το [Ποιος μπορεί να δει την πληρωμή Zcash σου](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Έλεγξε τις γνώσεις σου
 
@@ -177,7 +177,7 @@
 
 [Bitmain: Το πιο πρόσφατο Crypto ASIC μπορεί να κάνει εξόρυξη του Zcash (CoinDesk, Μάιος 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Ο ρόλος του Zcash Foundation στη συζήτηση για την ανθεκτικότητα του Zcash απέναντι στα ASIC (Μάιος 2018, αρχειοθετημένο)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Ο ρόλος του Zcash Foundation στη συζήτηση για την ανθεκτικότητα του Zcash απέναντι στα ASIC (Μάιος 2018, αρχειοθετημένο)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Zcash: Δήλωση εταιρείας για τα ASIC (Μάιος 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

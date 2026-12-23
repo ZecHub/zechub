@@ -10,7 +10,7 @@
 - “Post-quantum” pụtara cryptography [cryptography] na-arụ ọrụ na kọmpụta nkịtị ma e mere ya iji guzogide mwakpo sitere na kọmpụta kwantum n’ọdịnihu.
 - Zcash abụghị post-quantum n’uju taa.
 - Nke e chebere echebe Zcash na-ebelata ole data Azụmahia ọha ndị mwakpo n’ọdịnihu nwere ike mụọ, mana iji nke e chebere echebe abụghị otu na nguzogide kwantum zuru ezu.
-- Zcash na-akwado site na nyocha, ZIP, na atụmatụ network upgrade dịka ZIP 2005 na Project Tachyon.
+- Zcash na-akwado site na nyocha, ZIP, na atụmatụ network upgrade dịka ZIP 2005, Project Tachyon, atụmatụ signature Bonsai nke dị nso maka pool Oha, na ọrụ Epoch nke ga-ewe ogologo oge maka cryptography kwantum nke e chebere echebe.
 - Mbugharị post-quantum dị nchebe ga-echebe ego, Nzuzo, e-akpa ego, exchange, na iwu consensus n’otu oge.
 
 Maka ihe Ironwood gbanwere na ọnọdụ nke akụkụ ọ bụla nwere ụbọchị, lee [Zcash Ọ̀ Bụ Post-Quantum?](/zcash-tech/is-zcash-post-quantum).
@@ -126,6 +126,33 @@ Ikike mgbake abụghị otu ihe na nchekwa post-quantum zuru oke. Ọ dị warar
 
 Maka ndị mbido, chee nke a dịka atụmatụ ụzọ mgbapụ mberede. Ọ naghị edochi ụlọ ahụ dum, mana ọ na-enyere ndị mmadụ aka ịhapụ ụlọ ochie ahụ n’enweghị nsogbu ma ọ bụrụ na mkpọchi ochie adịghịzi ike.
 
+Ironwood (NU6.3) wepụtara note ndị a ga-enwetaghachi site na quantum dị ka bridge. Nke a na-enye ndị ji ọtụtụ n’ime ZEC nke e chebere echebe ụzọ mgbake ma ọ bụrụ na echiche ndị elliptic-curve adịghịzi nchebe, ebe a na-emepụta atụmatụ post-quantum ga-adịte aka.
+
+### Bonsai: NEAR-Term Post-Quantum Signatures maka pool Oha
+
+Na mbido Disemba 2026, Zakura (ọrụ full-node Zcash nke Project Tachyon na Valar Group mepụtara) webatara **Bonsai**, atụmatụ signature post-quantum nke e mere kpọmkwem maka pool Oha nke Zcash.
+
+Bonsai bụ ụdị echekwara nke 160-bit nke ezinụlọ SPHINCS nke signatures dabere na hash (njirimara teknụzụ ZPQ-SHA2-160). E mere ya dabere n’echiche dị na ọkọlọtọ SLH-DSA nke NIST (FIPS 205), mana e doziri paramita ya ka o kwekọọ n’iji blockchain eme ihe. Njirimara ndị bụ isi gụnyere:
+
+- Ogo public key: 40 bytes
+- Ogo signature: 7,812 bytes (ihe dị ka ọkara ogo ụfọdụ usoro paramita ahaziri ahazi yiri ya)
+- Ọsọ mbinye aka bara uru na hardware wallet na ngwaọrụ mkpanaka
+- Profaịlụ abụọ: profaịlụ nkịtị dabara adaba maka ndị ọrụ kwa ụbọchị na hardware wallet (na-akwado ihe dị ka ọtụtụ nde mbinye aka maka igodo ọ bụla) na profaịlụ maka nnukwu olu ọrụ maka exchange, pool ịgwụputa na ọrụ ndị yiri ya
+
+Zakura kwuru na ebumnuche ya bụ ibunye Bonsai na Zcash n’ime izu ole na ole. N’ụbọchị ọkwa ahụ, e kwuru na ndị injinia na ndị ọkachamara n’ihe nzuzo zoro ezo n’ofe gburugburu ebe obibi kwekọrịtara n’ụzọ sara mbara na a ga-etinye atụmatụ ụdị SPHINCS dịka Bonsai n’ọrụ na Disemba 2026.
+
+**Ihe ndekọ ọkwa dị mkpa**: Bonsai bụ atụmatụ nyocha ugbu a. Ka ọ na-erule mbido Disemba 2026, o nweghị formal security proof, nyocha mpụga nọọrọ onwe ya, ZIP, ma ọ bụ ebe ịdị elu activation. Ọbụna mgbe e tinyere ya n'ọrụ, ndị ji ego Oha ga-achọ ịkwaga ego ha n'onwe ha gaa na Adreesị akpa ego nke Bonsai chebere echebe; network upgrade a anaghị echebe mkpụrụ ego Oha dị adị ozugbo.
+
+Bonsai na-eleba anya n'ihe ize ndụ pool Oha (elliptic-curve signatures) n'ime obere oge. Ọ naghị ekpuchi Azụmahia nke e chebere echebe.
+
+### Epoch: Nzobe ederede post-quantum nke ogologo oge maka Zcash nke e chebere echebe
+
+N’ọnwa Ọktoba 2026, Shielded Labs kwupụtara **Epoch**, ọrụ nyocha na injinia pụrụ iche iji mepụta nzuzo ederede post-quantum dị njikere maka ojiji n’ezi ọrụ ma nwee ntụkwasị obi dị elu maka Zcash.
+
+Ebumnuche Epoch bụ ime ka Zcash dịrị njikere maka ọdịnihu megide mgbakọ quantum, AI na-esiwanye ike, ndị ohi kọmputa maara nke ọma, na gọọmentị na-emegide ha. Ọrụ ahụ na-achọ ka ọ dị njikere maka mmepụta cryptographic implementation tupu ngwụcha 2027, nke na-enye opekata mpe nchekwa bits 128 maka nzuzo na izi ezi, dabere na echiche ole na ole a ghọtara nke ọma, ma gụnyekwa nyocha nkwenye n’ụzọ iwu. E bu n’obi ka ọ rụkọọ ọrụ na ọrụ ndị ọzọ (gụnyere Project Tachyon) ma mee ka amaghị mgbe quantum ga-abịa ghara imetụta nke ukwuu ego na Nzuzo ndị ọrụ Zcash.
+
+Otu ndị ọrụ cryptography nke Epoch gụnyere Ulrich Haböck (Onye isi Cryptographer), Luke Edwards, na Suyash Bagad.
+
 ### Project Tachyon Na-elekwasị Anya na Nkwalite Protocol Ka Buru Ibu
 
 Project Tachyon bụ network upgrade Zcash a tụrụ aro nke na-elekwasị anya na ọkwa, sync, na uto state. Saịtị ọhaneze ya kwuru na atụmatụ ahụ bu n’obi ibelata Azụmahia, belata uto state validator, ma nweta Nzuzo post-quantum zuru oke dịka mmetụta ọzọ.
@@ -147,6 +174,8 @@ Zcash nwere ike ịchọ n’ọdịnihu ikike mmefu na-adịghị adabere na at
 Nke a nwere ike iji signature post-quantum, signature ngwakọ, ma ọ bụ atụmatụ ọzọ. Atụmatụ ngwakọ na-eji nyocha classical na post-quantum n’oge mgbanwe, ka usoro ahụ ghara ịdabere naanị n’otu echiche.
 
 Ihe ịma aka bụ nha na ọnụ ahịa. Signature post-quantum nwere ike ibu karịa signature taa, nke na-emetụta nha Azụmahia, bandwidth, ugwo, e-akpa ego mkpanaaka, na hardware wallet.
+
+Bonsai bụ ọmụmaatụ doro anya nke dị nso n’oge a nke etinyere usoro a n’ọrụ n’ime pool Oha: atụmatụ signature nke dabere na hash, e mere maka ịbanye aka n’ụzọ bara uru na hardware wallet nakwa maka ka signature nwee nha kwesịrị ekwesị na on-chain.
 
 ### Ụdị Adreesị Na Igodo Ọhụrụ
 
@@ -181,7 +210,7 @@ Dochie signature ezughị. Nhazi nke e chebere echebe nke Zcash daberekwa na zer
 - Echiche osisi Merkle
 - Nzobe ederede note na omume viewing key
 
-Ụfọdụ akụkụ nwere ike ịdị mma ma a gbanwee parameters. Akụkụ ndị ọzọ nwere ike ịchọ atụmatụ ọhụrụ.
+Ụfọdụ akụkụ nwere ike ịdị mma ma a gbanwee paramita ha. Akụkụ ndị ọzọ nwere ike ịchọ atụmatụ ọhụrụ. Ọrụ dị ka Epoch na-elekwasị anya n’ihe ịma aka ogologo oge ndị a metụtara nke e chebere echebe.
 
 ## Ihe Nlereanya Maka Ndị Mbido
 
@@ -242,7 +271,7 @@ Maka Zcash, akụkụ kasị sie ike abụghị naanị ime ka a ka nwee ike ime
 
 Kọmputa quantum nwere ike n’ikpeazụ iyi ụfọdụ cryptography blockchain ji egwu. Post-quantum cryptography bụ azịza ogologo oge, mana a ghaghị itinye ya n’ọrụ nke ọma.
 
-Zcash abụghị nke post-quantum kpamkpam taa. Otú ọ dị, Zcash nwere uru bara uru: Azụmahia nke e chebere echebe na-ebelata mkpughe ọhaneze, network ahụ nwere akụkọ ihe mere eme nke upgrade cryptography, na nyocha ugbu a dịka ZIP 2005 na Project Tachyon elekwasịlarị anya n’ihe ize ndụ quantum nke ọdịnihu.
+Zcash ezubeghị post-quantum taa. Otú ọ dị, Zcash nwere ike bara uru: Azụmahịa ndị nke e chebere echebe na-ebelata ihe ọha na eze nwere ike ịhụ, netwọk ahụ enweela akụkọ ihe mere eme nke mmelite cryptographic, nchọpụta na atụmatụ ndị a na-eme ugbu a—gụnyere ZIP 2005 / Ironwood recoverability, atụmatụ Bonsai transparent-signature, Project Tachyon, na ọrụ Epoch—echeworị ihu n'ihe egwu quantum n'ọdịnihu.
 
 Maka ndị mbido, echiche bụ isi dị mfe: Nzuzo taa na-ebelata mkpughe data n’ọdịnihu, na upgrade e ji nlezianya mee nwere ike inyere Zcash aka ịkwaga na nchekwa siri ike nke oge quantum n’enweghị ịchụ àjà ịdị mfe iji.
 
@@ -257,9 +286,11 @@ Maka ndị mbido, echiche bụ isi dị mfe: Nzuzo taa na-ebelata mkpughe data n
 
 ## Nrụtụ Aka
 
-- [NIST: Ụkpụrụ Nzobe ederede post-quantum mbụ emechara](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
-- [Ọrụ Cryptography Post-Quantum nke NIST](https://csrc.nist.gov/projects/post-quantum-cryptography)
-- [ZIP 2005: Mgbake Quantum nke Orchard](https://zips.z.cash/zip-2005)
-- [Project Tachyon](https://tachyon.z.cash/)
-- [Nkọwapụta Protocol Zcash](https://zips.z.cash/protocol/protocol.pdf)
-- [Akwụkwọ Halo 2](https://zcash.github.io/halo2/)
+- [NIST: Ụkpụrụ nzobe ederede nke mbụ emechara maka oge quantum](https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards)
+- [Ọrụ NIST gbasara nzobe ederede nke oge quantum](https://csrc.nist.gov/projects/post-quantum-cryptography)
+- [ZIP 2005: Orchard Enweghachi Quantum](https://zips.z.cash/zip-2005)
+- [Ọrụ Tachyon](https://tachyon.z.cash/)
+- [Bonsai (Zakura atụmatụ](https://bonsai.zakura.com/))
+- [Epoch: Nzobe ederede ga-adịgide maka ọdịnihu maka Zcash (Shielded Labs)](https://shieldedlabs.net/epoch-future-proof-cryptography-for-zcash/)
+- [Zcash Nkọwapụta Protocol](https://zips.z.cash/protocol/protocol.pdf)
+- [Halo Akwụkwọ 2](https://zcash.github.io/halo2/)

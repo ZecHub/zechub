@@ -1,154 +1,192 @@
 <a href="https://github.com/zechub/zechub/edit/main/site/Zcash_Tech/Shielded_Coinholder_Voting.md" target="_blank">
-  <img src="https://img.shields.io/badge/Edit-blue" alt="Gyara Shafi"/>
+  <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zaɓen Masu Riƙe da Kuɗin Sirri
+# Zaɓen masu riƙe da kuɗin sirri (Shielded Coinholder Voting)
 
-> A watan Agusta 2026, Zcash ya gudanar da ƙuri'ar masu riƙe da kuɗi, inda ƙuri'u suka kasance a rufaffe kuma aka bayyana jimillar ƙarshe kawai, ta amfani da ƙa'idar zaɓe mai kariya ta sirri da Valar Group ya gina.
+> A watan Agusta na 2026, Zcash ta gudanar da ƙuri'ar masu riƙe da kuɗi, inda aka ɓoye ƙuri'u ta hanyar ɓoyayyen bayanai kuma aka bayyana jimillar ƙarshe kawai, ta amfani da ƙa'idar zaɓe mai kariya ta sirri da Valar Group ta gina.
 
-Abin da za ku koya: yadda za a iya auna ƙuri'a gwargwadon yawan ZEC da kuke riƙe da shi, a ɓoye ta, sannan a ƙirga ta daidai, ba tare da kowa ya san yadda kuka zaɓa ko yawan abin da kuka mallaka ba.
+Abin da za ku koya: Yadda za a iya auna nauyin ƙuri'a da yawan ZEC da kuke riƙe da shi, a ɓoye shi, amma har yanzu a ƙirga shi daidai, ba tare da kowa ya san yadda kuka yi ƙuri'a ko yawan abin da kuke mallaka ba.
 
-Zaɓen masu riƙe da kuɗi mai kariya ta sirri yana ba masu riƙe da Zcash damar zaɓe kan batutuwan tsarin muhalli ta amfani da ZEC nasu mai kariya ta sirri. Babu wanda zai san abin da kowane mutum ya zaɓa ko yawan ZEC da yake riƙe da su, amma kowa zai iya tantance cewa an ƙirga jimillar daidai. Yana gudana a kan keɓantacciyar voting chain da Valar Group ya gina, dabam da mainnet na Zcash, don haka kuɗaɗenku na gaske ba sa motsi. Don sanin yadda Zcash ke yanke shawara a faɗaɗe, duba taƙaitaccen bayani kan [Zcash Kuɗaɗe da Tsarin Tafiyar da Mulki](../zcash-community/zcash-governance). Wannan shafi ya shafi ƙa'idar zaɓe ta sirrin bayanan lissafi kawai.
+Zaɓen masu riƙe da kuɗin kariya ta sirri yana bai wa masu riƙe da Zcash damar yin zaɓe kan batutuwan muhalli ta amfani da ZEC nasu mai kariya ta sirri. Babu wanda ke sanin yadda wani mutum ya yi ƙuri'a ko yawan ZEC da yake riƙe da su, amma kowa na iya tantance cewa jimillar ƙuri'un daidai ce. Yana aiki a kan wani keɓaɓɓen chain na zaɓe da Valar Group ta gina, dabam da babban sarkar Zcash (mainnet) ta Zcash, don haka ainihin kuɗin ku ba sa motsi. Don sanin yadda Zcash ke yanke shawara gabaɗaya, duba bayyani na [Zcash Kuɗaɗe da tsarin tafiyar da mulki](/zcash-community/zcash-governance). Wannan shafi ya shafi ƙa'idar zaɓe ta sirrin lissafi kawai.
 
-Sabon shiga Zcash? Ku fara da [Menene ZEC da Zcash](../start-here/what-is-zec-and-zcash), [Rukunin ZEC masu kariya ta sirri](../using-zcash/shielded-pools), da [zk-SNARKs](../zcash-tech/zk-snarks), sannan ku dawo nan.
+Sabon zuwa Zcash? Ku fara da [Menene ZEC da Zcash](/start-here/what-is-zec-and-zcash), [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools), da [zk-SNARKs](/zcash-tech/zk-snarks), sannan ku dawo nan.
 
 ![Shielded voting flow: a voter proves their Ironwood balance at a snapshot, casts an encrypted ballot split into shares, which are homomorphically tallied and then threshold-decrypted into totals only](/content-images/shielded-voting-flow.webp)
 
+## A taƙaice
+
+<FaqGlance items='[{"label":"Menene shi","text":"Ƙuri'ar masu riƙe da ZEC masu kariya ta sirri, wadda aka auna ta hannun jari kuma aka ɓoye"},{"label":"Nauyi","text":"Ɗaya Ironwood ZEC a tubalin bayanan snapshot yana daidai da ƙuri'a ɗaya"},{"label":"Wanda ya gina shi","text":"Valar Group, a kan keɓaɓɓen chain na zaɓe"},{"label":"Ƙuri'ar NU7","text":"Ƙuri'ar batun NU7, an wallafa sakamakonta a watan Satumba na 2026"}]' />
+
+## Sakamakon ƙuri'ar NU7
+
+An rufe ƙuri'ar NU7 a ranar 14 ga Satumba, 2026. Bisa ga [CoinDesk](https://www.coindesk.com/tech/2026/09/16/zcash-holders-overwhelmingly-back-faster-transactions-and-bitcoin-style-halvings), kusan 2.4 miliyan ZEC ne suka shiga, kusan kashi biyu bisa uku na 3.6 miliyan ZEC da suka cancanta a lokacin snapshot. Wannan ya zarce ƙwarai mafi ƙarancin yawan masu shiga na 1,000,000 ZEC.
+
+| Tambaya | Sakamako |
+|---|---|
+| Lokacin tubalin bayanai | Kashi 99.9% sun goyi bayan rage shi daga sakan 75 zuwa sakan 25 |
+| Rage ladan toshe da rabi | Kashi 98.9% sun zaɓi a ci gaba da rage ladan toshe da rabi irin na Bitcoin maimakon tsarin fitar da kuɗi mai santsi |
+| Sake fitar da kudin sarrafa mu'amalar (Tsarin Dorewar Sadarwa) | Kashi 96.6% sun zaɓi a jinkirta sake fitar da kudin sarrafa mu'amalar da aka tara har zuwa Fabrairu na 2031 |
+| Lokacin NU7 | Kusan kashi 99.3% sun zaɓi a fitar da NU7 da wuri-wuri, tare da cire duk wani fasali da bai shirya zuwa ranar ƙarshe ta 30 ga Satumba ba |
+| Sprout | Masu zaɓe sun goyi bayan kashe mu'amalar kudi ta Sprout (ba a bayar da kaso ba) |
+
+[Decrypt](https://decrypt.co/378460/zcash-closes-on-1400-after-coinholders-vote-to-keep-bitcoin-style-halvings) ta ruwaito sakamako iri ɗaya, tare da lura cewa kwamitocin ba da shawara sun fi son fara sake fitar da kuɗin sarrafa mu'amalar da wuri. An kunna NU7 a ranar 6 ga Nuwamba, 2026, tare da tubalan bayanai masu lokacin manufa na sakan 25 da raba kudin sarrafa mu'amalar da ke ciyar da ajiyar kuɗi wadda za ta fara kusan Fabrairu na 2031 ([CoinDesk](https://www.coindesk.com/tech/2026/11/06/zcash-s-landmark-nu7-upgrade-goes-live-speeding-up-private-payments)). Duba [NU7](/start-here/network-upgrades) don bayani kan sabuntawar.
+
 ## Dalilin da ya sa zaɓe na sirri yake da wahala
 
-Kyakkyawar ƙuri'ar masu riƙe da kuɗi tana buƙatar abubuwa huɗu lokaci guda, kuma hanyoyin da suka fi bayyana na cimma su suna cin karo da juna.
+Zaɓen masu riƙe da kuɗi nagari yana buƙatar abubuwa huɗu a lokaci guda, kuma hanyoyin da suka fi bayyana don cimma su suna cin karo da juna.
 
-1. Auna ƙuri'a bisa yawan kuɗin da aka saka, ta yadda riƙe ƙarin ZEC zai ƙara nauyin ƙuri'a.
-2. Sirrin zaɓi, ta yadda babu wanda zai san yadda kuka zaɓa.
-3. Sirrin ma'auni, ta yadda babu wanda zai san yawan ZEC da kuke riƙe da shi.
-4. Ƙirga daidai da za a iya tantancewa, wanda kowa zai iya dubawa.
+1. Auna nauyi da yawan kuɗin da aka saka, ta yadda riƙe ƙarin ZEC zai ba da ƙarin nauyi.
+2. Sirrin zaɓi, don kada kowa ya san yadda kuka yi ƙuri'a.
+3. Sirrin ma'auni, don kada kowa ya san yawan ZEC da kuke riƙe da su.
+4. Ƙirga ƙuri'u daidai, tare da damar kowa ya tantance sakamakon.
 
-Don auna ƙuri'a bisa kuɗin da aka saka, kamar ana buƙatar sanin ma'aunin kowa. Don ƙirga ƙuri'u, kamar ana buƙatar buɗe su. Yin ɗaya daga cikin waɗannan ta hanya mafi sauƙi yana fallasa ainihin bayanan sirrin da [pool mai kariya ta sirri](../using-zcash/shielded-pools) ke karewa, kuma ƙuri'un masu riƙe da kuɗi na baya sun fallasa bayanan ma'auni saboda wannan dalili. Zaɓe mai kariya ta sirri yana warware wannan sabani da kayan aikin da ke ba da damar biyan kuɗi mai kariya ta sirri: [zero-knowledge proofs](../zcash-tech/zk-snarks), alamomin hana sake kuɗi, da rufaffen bayanai.
+Don auna nauyi da yawan kuɗin da aka saka, da alama ana buƙatar sanin ma'aunin kowa. Don ƙirga ƙuri'u kuma, da alama ana buƙatar buɗe su. Yin waɗannan ta hanya marar inganci zai fallasa ainihin bayanan sirrin da [rukunin pool mai kariya ta sirri](/using-zcash/shielded-pools) yake karewa, kuma zaɓukan masu riƙe da kuɗi na baya sun fallasa bayanan ma'auni saboda wannan dalili. Zaɓe mai kariya ta sirri yana warware wannan saɓani da kayan aikin da ake amfani da su wajen biyan kuɗi masu kariya ta sirri: [proofs na zero-knowledge](/zcash-tech/zk-snarks), alamomin hana sake amfani da kuɗi, da rufaffen bayanai.
 
-## Fahimtar tsarin: akwatin ƙuri'a mai ƙirga da kansa
+## Fahimtar yadda yake aiki: akwatin ƙuri'a da ke ƙirga da kansa
 
-> Tsarin daidaita kuɗin shiga da fita yana ba ku damar ƙirga abin da ya shiga cikin rumbun banki ba tare da ganin abin da ke ciki ba. Akwatin ƙuri'a mai kariya ta sirri ya wuce wannan mataki ɗaya: yana tara ƙuri'un da aka rufe ba tare da buɗe su ba.
+> Tsarin daidaita kudin shiga da fita yana ba ku damar ƙirga abin da ya ratsa ta cikin taskar banki ba tare da ganin abin da ke cikinta ba. Akwatin ƙuri'a mai kariya ta sirri ya wuce wannan mataki: Yana tara ƙuri'un da aka rufe ba tare da buɗe su ba.
 
-Ku yi tunanin akwatin ƙuri'a mai iko uku da ba a saba gani ba. Zai iya haɗa ambulan da aka rufe da jimillar da ake tarawa ba tare da buɗe ambulan ɗin ba. Daga baya, gungun jami'ai, waɗanda babu ɗayansu da ke riƙe da mabudin shi kaɗai, za su bayyana jimillar ƙarshe kawai. Kuma kafin ku iya saka ambulan, za ku tabbatar a ɓoye cewa kun riƙe ZEC a wani takamaiman lokaci a baya kuma ba ku riga kun zaɓa ba, ba tare da nuna tsabar kuɗin da kuka mallaka ba. Abin da ke ƙasa ya bayyana yadda aka gina wannan akwatin a zahiri.
+Ku yi tunanin akwatin ƙuri'a mai iko uku na musamman. Yana iya ƙara ambulaf ɗin da aka rufe a cikin jimillar da ake tarawa ba tare da buɗe shi ba. Daga baya, ƙungiyar jami'ai, ba tare da wani mutum guda da ke riƙe da makullin ba, suna bayyana jimillar ƙarshe kawai. Kuma kafin a bar ku ku saka ambulaf, kuna tabbatar a ɓoye cewa kuna riƙe da ZEC a wani ƙayyadadden lokaci da ya wuce, kuma ba ku riga kun yi zaɓe ba, ba tare da bayyana waɗanne kuɗin naku ba. Duk abin da ke ƙasa yana bayyana yadda aka gina wannan akwatin a zahiri.
 
-## Cancanta da lokacin ɗaukar hoto
+## Cancantar zaɓe da snapshot
 
-A kowane zagayen zaɓe, ana kayyade tsayin lokacin ɗaukar hoto, wato tubalin bayanai guda ɗaya na mainnet na Zcash, kuma nauyin ƙuri'arku shi ne ma'aunin kuɗin da za ku iya kashewa a cikin pool mai kariya ta sirri na [Ironwood](../zcash-tech/ironwood) a wannan tubalin bayanai. Ƙa'idar ita ce tsabar Ironwood ZEC ɗaya a lokacin ɗaukar hoton ta zama ƙuri'a ɗaya. A zaɓen iyakar NU7, an ɗauki hoton a tubalin bayanai na mainnet mai lamba 3,459,350, kusan 24 ga Agusta, 2026 da ƙarfe 19:00 UTC, kuma an buɗe zaɓe har zuwa 14 ga Satumba, 2026 da ƙarfe 19:00 UTC. Ana kula da ZEC na bayyane ga jama'a daban ta tsohuwar hanya, ba ta wannan ƙa'idar ba.
+Zagayen zaɓe yana ƙayyade tsayin snapshot, wato tubalin bayanai guda ɗaya na babban sarkar Zcash (mainnet) ta Zcash, kuma nauyin ƙuri'arku shi ne ma'aunin kuɗin ku masu kariya ta sirri da za ku iya kashewa a cikin pool na [Ironwood](/zcash-tech/ironwood) a wannan tubalin bayanan. Ƙa'idar ita ce: Ɗaya Ironwood ZEC a lokacin snapshot yana daidai da ƙuri'a ɗaya. A ƙuri'ar batun NU7, snapshot ɗin shi ne tubalin bayanai na 3,459,350 na babban sarkar, kusan ƙarfe 19:00 UTC na ranar 24 ga Agusta, 2026, kuma an buɗe zaɓe har zuwa ƙarfe 19:00 UTC na ranar 14 ga Satumba, 2026. Kuɗin kariya ta sirri da za a iya kashewa kawai ake ƙirga, don haka ZEC na bayyane ga jama'a ba sa shiga.
 
-1. Kuɗaɗenku ba sa motsi kuma ba a kulle su. Ana kayyade cancanta a lokacin ɗaukar hoto, don haka za ku iya kashe ko motsa ZEC nan take bayan haka ba tare da shafar ƙuri'arku ba.
-2. Babu matakin yin rajista. Ana buƙatar tsayin lokacin ɗaukar hoto kawai, wanda ke sa tsarin ya kasance mai sauƙi kuma ya hana bayyana waɗanda ke da niyyar zaɓe.
+1. Kuɗin ku ba sa motsi kuma ba a kulle su. Ana ƙayyade cancanta a lokacin snapshot, saboda haka za ku iya kashewa ko matsar da ZEC nan da nan bayan wannan ba tare da shafar ƙuri'arku ba.
+2. Babu matakin yin rajista. Tsayin snapshot kaɗai ake buƙata, abin da ke sa tsarin ya kasance mai sauƙi kuma ya hana fallasa waɗanda ke niyyar yin zaɓe.
 
-## Tabbatar da ma'aunin kuɗinku ba tare da bayyana shi ba
+## Tabbatar da ma'aunin ku ba tare da fallasa shi ba
 
-Lokacin da kuka zaɓa, wallet ɗinku yana samar da zero-knowledge proof da ke tabbatar da cewa a lokacin ɗaukar hoto kuna da ikon sarrafa wasu ZEC da ba a kashe ba, masu kariya ta sirri. Wannan yana tabbatar wa tsarin ƙirga na sirri cewa ma'aunin kuɗinku yana da inganci kuma ya kai wani adadi, amma ba ya bayyana Kimar kuɗi ta sirri ko samar da mu'amalar kudi a mainnet na Zcash.
+Lokacin da kuka yi zaɓe, wallet ɗinku yana samar da proof na zero-knowledge wanda ke tabbatar da cewa a lokacin snapshot kuna da iko kan wani ZEC mai kariya ta sirri da ba a kashe ba. Yana tabbatar wa tsarin ƙirga kuɗi na sirri cewa ma'aunin yana aiki kuma yana nuna girmansa, amma ba ya fallasa Kimar kudi ta sirri, kuma ba ya samar da mu'amalar kudi a babban sarkar Zcash (mainnet) ta Zcash.
 
-Wannan proof yana ƙirƙirar kuɗin ƙuri'a a kan voting chain wanda ya yi daidai da ma'aunin kuɗinku a lokacin ɗaukar hoto, kuma sabon mabudin zaɓe da wallet ɗinku ya ƙirƙira don wannan zagaye kawai ne ke mallakarsa. Saboda sabon mabudin ba ya da alaƙa da Zcash adireshoshinku, babu abin da ke kan voting chain da za a iya bi har zuwa Kimar kuɗi ta sirri ɗinku na gaske. An tsara tsarin ne ta yadda ba za a iya danganta ainihin ku na kan blockchain da ƙuri'arku ba.
+Wannan proof yana ƙirƙirar kuɗin zaɓe a kan voting chain da ya yi daidai da ma'aunin ku a lokacin snapshot, kuma sabon maɓallin zaɓe da wallet ɗinku ya samar musamman don wannan zagayen ne ke mallakarsa. Saboda maɓallin sabo ne kuma ba shi da alaƙa da Zcash adireshoshin ku, babu abin da ke kan voting chain da za a iya bibiyarsa har zuwa ainihin kuɗin sirrinku. An tsara tsarin ne ta yadda ba za a iya danganta ainihin ku a kan blockchain da ƙuri'arku da juna ba.
 
-## Hana zaɓe sau biyu a ɓoye
+## Hana yin ƙuri'a sau biyu a ɓoye
 
-Don hana kowa zaɓe sau biyu da tsabar kuɗi iri ɗaya, dole ne tsarin ya tabbatar cewa ba a kashe Kimar kuɗi ta sirri da ke bayan ma'aunin kuɗinku ba a lokacin ɗaukar hoto. A mainnet, ana yin haka ta hanyar bayyana alamar hana sake kuɗi ta Kimar kuɗi ta sirri, wato wata alama ta musamman da ke nuna an kashe ta, wadda full nodes ke bincika don hana sake amfani da ita. Amma bayyana alamar hana sake kuɗin ku a nan zai danganta ƙuri'arku kai tsaye da Kimar kuɗi ta sirri ɗinku.
+Don hana kowa yin ƙuri'a sau biyu da kuɗi iri ɗaya, dole ne tsarin ya tabbatar cewa ba a kashe Kimar kudi ta sirri da ke bayan ma'auninku a lokacin snapshot ba. A babban sarkar, ana yin hakan ta hanyar bayyana alamar hana sake amfani da kuɗi ta Kimar kudi ta sirri, wato alamar musamman da ke nuna an kashe kuɗin, wadda full nodes ke tantancewa don gano sake amfani da ita. Amma bayyana alamar hana sake amfani da kuɗin ku a nan zai danganta ƙuri'arku kai tsaye da Kimar kudi ta sirrinku.
 
 ![Private double-vote prevention: instead of revealing a nullifier, the wallet uses Private Information Retrieval to fetch proof material while hiding which nullifier it asked about, then proves the note was unspent](/content-images/shielded-voting-pir.webp)
 
-Saboda haka, ƙa'idar tana tabbatar da akasin haka a ɓoye. Tana gina jerin dukkan alamomin hana sake kuɗi da aka riga aka yi amfani da su kafin lokacin ɗaukar hoto, sannan wallet ɗinku ya tabbatar ta zero-knowledge proof cewa alamar hana sake kuɗin Kimar kuɗi ta sirri ɗinku ba ta cikin jerin, yana nuna cewa ba a kashe Kimar kuɗin ba tare da bayyana wace Kimar kuɗi ta sirri ce ba.
+Don haka, ƙa'idar tana tabbatar da akasin haka a ɓoye. Tana gina jerin dukkan alamomin hana sake amfani da kuɗi da aka yi amfani da su kafin lokacin snapshot, sannan wallet ɗinku yana tabbatar ta hanyar zero-knowledge cewa alamar hana sake amfani da kuɗin Kimar kudi ta sirrinku ba ta cikin jerin, yana nuna cewa ba a kashe kuɗin ba tare da bayyana wace Kimar kudi ta sirri ce ba.
 
-Har yanzu akwai matsala guda. Karɓo ɓangaren jerin da ake buƙata daga sabar zai bayyana wa sabar alamar hana sake kuɗin ku, kuma jerin duka yana da girma, kusan 2 GB na bayanan zamanin Orchard kuma ya fi haka sosai yayin da Zcash ke ƙaruwa. [Private Information Retrieval](../zcash-tech/private-information-retrieval) (PIR) yana magance duka biyun: wallet ɗinku yana karɓo ainihin bayanan da yake buƙata, yayin da yake ɓoye ta hanyar sirrin bayanan lissafi wane bayani ya nema. Ana duba sakamakon bisa ga taƙaitaccen bayanin jerin alamomin hana sake kuɗi da aka wallafa, don haka sabar marar gaskiya ba za ta iya ƙirƙirar sakamakon ƙarya ba.
+Akwai sauran matsala guda ɗaya. Neman ɓangaren da ake buƙata na jerin daga uwar garke zai fallasa alamar hana sake amfani da kuɗin ku ga uwar garken, kuma jerin gaba ɗaya yana da girma. [Neman Bayanai Masu zaman kansu (Private Information Retrieval, PIR)](/zcash-tech/private-information-retrieval) yana magance matsalolin biyu: Wallet ɗinku yana samo ainihin bayanan da yake buƙata, tare da ɓoye ta hanyar lissafi wane bayani ya nema. Ana tantance sakamakon da taƙaitaccen bayani da aka wallafa na jerin alamomin hana sake amfani da kuɗi, don haka uwar garke marar gaskiya ba za ta iya ƙirƙirar sakamakon ƙarya ba.
 
-## Jefa ƙuri'ar da aka rufaffe
+## Yin ƙuri'a mai rufaffen bayanai
 
 Ga kowace tambaya, wallet ɗinku yana yin abubuwa uku.
 
-1. Yana rufaffen nauyin ƙuri'arku ga kwamitin ƙirga ta amfani da rufaffen bayanai na homomorphic, wani nau'in rufaffen bayanai da ke ba da damar haɗa rubutattun bayanan da aka rufaffe ba tare da buɗe su ba. Wannan ne ke ba akwatin damar tara ƙuri'u waɗanda ba zai iya karantawa ba.
-2. Yana raba ƙuri'arku zuwa kaso 16 dabam-dabam, ta yadda ko da kwamitin ya haɗa kai gaba ɗaya, zai yi masa wuya ya sake haɗa yawan ƙuri'ar da mutum ɗaya ya bayar.
-3. Yana aika waɗannan kaso a lokuta da aka bazu cikin bazata ta sabarori da yawa, don kada mai sa ido ya iya gane cewa kaso na mai zaɓe ɗaya ne bisa lokacin da suka iso.
+1. Yana ɓoye nauyin ƙuri'arku ga kwamitin ƙirga ƙuri'u ta amfani da rufaffen bayanai mai haɗawa (homomorphic encryption), wato nau'in rufaffen bayanai da ke ba da damar tara ciphertexts ba tare da warware rufin bayanan ba. Wannan ne ke sa akwatin ya iya tara ƙuri'un da ba zai iya karantawa ba.
+2. Yana raba ƙuri'arku zuwa kaso 16 daban-daban, don ko da kwamitin ya haɗa baki gaba ɗaya, zai yi masa wuya ya gano nawa wani mutum ya yi ƙuri'a da shi.
+3. Yana aika waɗannan kaso a lokuta bazuwar ta uwar garke da dama, don mai sa ido ba zai iya gane cewa kaso ɗin na mai zaɓe ɗaya ne bisa lokacin isowarsu ba.
 
-Kowane kaso yana ɗauke da nasa zero-knowledge proof da ke tabbatar da cewa wani ɓangare ne na ƙuri'a mai inganci, don haka babu wanda zai iya ƙara ƙuri'un da ba su da tushe. Ana haɗa kaso da aka tantance ta hanyar homomorphic cikin jimillar ƙuri'u da aka rufaffe, don amsar da kuka zaɓa.
+Kowace kaso tana ɗauke da nata proof na zero-knowledge wanda ke tabbatar da cewa ɓangare ne na halal na ingantacciyar ƙuri'a, don kada kowa ya ƙara ƙuri'un da ba su da tushe. Ana tara kaso da aka tantance ta hanyar rufaffen bayanai mai haɗawa a cikin jimillar rufaffen bayanai da ke ci gaba da taruwa don amsar da kuka zaɓa.
 
-## Ƙirga ba tare da buɗe kowace ƙuri'a ba
+## Ƙirga ba tare da buɗe wata ƙuri'a ba
 
-Hukumar zaɓe mai rarraba ce ke gudanar da ƙirga: aƙalla masu tantance voting chain 10, waɗanda babu ɗayansu da zai iya warware wani abu shi kaɗai. A farkon zagaye, suna gudanar da bikin samar da mabudi tare, wanda ke samar da mabudin rufaffen bayanai, yayin da mabudin buɗewa mai dacewa da shi aka raba tsakanin dukkaninsu kuma ba a taɓa haɗa shi wuri guda ba.
+Wata hukumar zaɓe mai rarrabawa ce ke ƙirga ƙuri'un: Akalla validators 10 na voting chain, ba tare da wani guda ɗaya da zai iya warware rufin bayanai ba. A farkon zagaye, suna gudanar da bikin samar da maɓalli tare, wanda ke samar da maɓallin rufaffen bayanai, yayin da maɓallin da ya dace don warware rufin bayanan yake rabuwa tsakanin dukkaninsu kuma ba a taɓa haɗa shi wuri guda ba.
 
-> Babu wani jami'i guda da ke riƙe da mabudin. Akwatin yana buɗewa ne kawai idan kashi biyu bisa uku na jami'an sun haɗa mabudansu, kuma ko a lokacin ma jimillar kawai yake bayyanawa.
+> Babu wani jami'i guda da ke riƙe da maɓallin. Akwatin yana buɗewa ne kawai idan kashi biyu bisa uku na jami'an suka haɗa maɓallan nasu, kuma ko a lokacin ma jimillar ƙarshe kawai yake bayyana.
 
-Idan zagayen ya rufe, jimillar da aka rufaffe ta riga ta kasance sakamakon haɗawa ta hanyar homomorphic da aka bayyana a sama. Kowane mai tantancewa yana wallafa ɓangaren buɗewa tare da proof da ke tabbatar da cewa ya buɗe shi daidai. Da zarar aƙalla kashi biyu bisa uku sun bayar da nasu, ana haɗa ɓangarorinsu don samar da jimillar ƙarshe bayyananniya ga kowace tambaya, kuma ba a taɓa buɗe wani abu dabam ba. Daga nan kowane full node zai iya duba proof ɗin ingancin haɗin, don jama'a su tabbatar da ƙirga ba tare da dogara ga masu tantancewa ba.
+Idan an rufe zagayen, tuni akwai jimillar rufaffen bayanai da aka samar ta hanyar tara bayanan da ke sama. Kowanne validator yana wallafa ɓangaren warware rufin bayanai tare da proof cewa ya warware shi daidai. Da zarar akalla kashi biyu bisa uku sun bayar da nasu ɓangarorin, ana haɗa su don samar da jimillar bayyananniya ta ƙarshe ga kowace tambaya, kuma ba a taɓa warware wani abu ba. Daga nan, kowane full node zai iya tantance proof na haɗin da ya tabbatar da daidaito, don haka jama'a za su iya tabbatar da ƙirga ƙuri'un ba tare da dogaro da validators ba.
 
-## Wa ke gudanar da shi, da abin da ba za su iya yi ba
+## Wa ke tafiyar da shi, kuma me ba za su iya yi ba
 
-Tsarin ya raba ayyuka biyu don kada wani rukuni ya sami iko mai yawa.
+Tsarin ya raba ayyuka biyu don kada wata ƙungiya ta sami iko fiye da kima.
 
 ![Separation of powers: a coordinator multisig sets which questions appear but cannot see votes, while a validator set counts but cannot read individual ballots or forge a tally](/content-images/shielded-voting-roles.webp)
 
-Multisig na mai gudanarwa rukuni ne na 2 cikin 5, wanda ke da wakilai daga Project Tachyon, [Zcash Foundation](../zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](../zcash-organizations/shielded-labs), da Valar Group. Yana yanke shawarar tambayoyin da za su shiga cikin chain kuma yana tabbatar da mabudin rufaffen bayanai na kowane zagaye, amma ba zai iya gani, canza, ko hana ƙuri'ar kowane mutum ba. Duk wanda bai yarda da tambayoyin ba zai iya gudanar da nasa voting chain, domin manhajar a buɗe take kuma kowa na iya amfani da ita ba tare da izini ba.
+Ƙungiyar multisig mai kula da daidaita aiki tana da mutane 5, kuma ana buƙatar 2 daga cikinsu su amince; wakilai daga Project Tachyon, [Zcash Foundation](/zcash-organizations/zcash-foundation), ZODL, [Shielded Labs](/zcash-organizations/shielded-labs), da Valar Group ne suke cikinta. Tana yanke shawarar tambayoyin da za su shiga chain, kuma tana tabbatar da maɓallin rufaffen bayanai na kowane zagaye, amma ba za ta iya gani, sauya ko hana ƙuri'ar kowane mutum ba. Duk wanda bai gamsu da tambayoyin ba zai iya tafiyar da nasa voting chain, domin software ɗin buɗaɗɗe ne kuma ba ya buƙatar izini.
 
-Masu tantancewa su ne node 10 ko fiye da ke riƙe da mabudin buɗewa da aka raba, kuma suke yin buɗewar bisa ƙa'idar iyaka. Ba za su iya buɗe ƙuri'un mutum ɗaya ko ƙirƙirar ƙirga ta ƙarya ba, domin kowane buɗewa yana zuwa da proof na inganci na jama'a.
+Validators ɗin su ne nodes 10 ko fiye da ke riƙe da rababben maɓallin warware rufin bayanai kuma suke gudanar da warwarewar da ke buƙatar haɗin masu riƙe da maɓalli. Ba za su iya warware ƙuri'ar mutum ɗaya ko ƙirƙirar jimilla ta ƙarya ba, domin kowace warwarewar bayanai tana zuwa da proof na jama'a da ke tabbatar da daidaito.
 
-## Abin da quorum ke nufi
+## Dalilin da ya sa ake buƙatar mafi ƙarancin masu shiga
 
-Masu shirya zaɓen suna kayyade mafi ƙarancin adadin masu halarta: ana ɗaukar sakamakon ƙuri'ar a matsayin wakilin masu riƙe da kuɗi ne kawai idan aƙalla ZEC 1,000,000 sun shiga cikin aƙalla tambaya ɗaya, har da waɗanda suka ƙaurace wa zaɓe. Quorum ba ya yanke shawarar kowace tambaya kuma ba a tantance shi ga kowace tambaya dabam. Duba guda ɗaya ne ga ƙuri'ar gaba ɗaya, don a ɗauki sakamako da muhimmanci ne kawai idan adadi mai yawa na ZEC ya shiga. Idan adadin bai kai wannan matakin ba, ba a ɗaukar sakamakon a matsayin sahihiyar alama.
+Masu shirya zaɓen suna ƙayyade mafi ƙarancin adadin masu shiga: Ana ɗaukar sakamakon ƙuri'ar a matsayin wakilin ra'ayin masu riƙe da kuɗi ne kawai idan akalla 1,000,000 ZEC sun shiga aƙalla tambaya guda, har da waɗanda suka ƙaurace wa zaɓe. Mafi ƙarancin adadin masu shiga ba ya yanke shawarar kowace tambaya, kuma ba a yi amfani da shi ga kowace tambaya dabam ba. Tantancewa guda ɗaya ce ga ƙuri'ar gaba ɗaya, don haka ana ɗaukar sakamako da muhimmanci ne kawai idan adadi mai yawa na ZEC ya shiga. Idan adadin ya yi ƙasa da wannan, ba a ɗaukar sakamakon a matsayin muhimmin alama.
 
-## Abubuwan da wannan ƙa'ida ba ta karewa daga gare su
+## Abin da wannan ƙa'ida ba ta karewa
 
-Fahimtar iyakokin tsarin na daga cikin fahimtar yadda aka tsara shi.
+Fahimtar iyakokinta wani ɓangare ne na fahimtar yadda aka tsara ta.
 
-1. Alama ce, ba hukunci mai ɗaurewa ba. Ƙuri'ar masu riƙe da kuɗi tana auna ra'ayi bisa yawan kuɗin da aka saka, kuma tana taimaka wa tsarin Zcash na yau da kullum na [tsarin tafiyar da mulki](../zcash-community/zcash-governance) maimakon maye gurbinsa.
-2. Ana auna ƙuri'a bisa kuɗin da aka riƙe, don haka tasiri yana bin yawan abin da aka mallaka. Sauƙaƙa shiga na iya ƙara masu jefa ƙuri'a amma ba ya canza yadda ZEC suka tattaru.
-3. Multisig na mai gudanarwa ne ke tsara jerin tambayoyi, yana zaɓar waɗanda za su bayyana. Ba zai iya taɓa ƙuri'u ba, kuma kowa zai iya gudanar da chain mai fafatawa, amma tsara tambayoyin har yanzu hanyar samun tasiri ce.
-4. Don ƙirga ana buƙatar masu tantancewa su kasance a kan layi. Samar da jimillar ƙarshe yana buƙatar aƙalla kashi biyu bisa uku su haɗa kai, don haka babban katsewa ko ƙin haɗa kai bisa tsari na iya jinkirta sakamako.
-5. Sirrin ma'auni idan kowa ya haɗa kai kariya ce mai matakai da yawa, ba tabbatacciyar ka'ida ba. Idan kwamitin gaba ɗaya ya sake haɗa mabudin a ɓoye, rabon kaso da aika su a lokuta daban-daban ne ke kare ma'aunin kuɗinku, kuma masu tsara tsarin sun yarda cewa waɗannan kariyoyi sun fi rauni idan an haɗa kai. Binciken zirga-zirga na zamani yana nan a matsayin ragowar haɗari.
-6. Yana da ƙarin sassa masu motsi fiye da tsohon tsarin. Sabarorin PIR, sabarorin aika ƙuri'u, sabon mabudin zaɓe, da proofs na matakai da yawa duk wurare ne da kurakurai ko saitin da bai dace ba za su iya faruwa. Tsarin a buɗe yake, kuma an binciki wasu sassa da kansu, wanda ke sarrafa haɗarin amma ba ya kawar da shi.
+1. Alama ce, ba hukunci mai ɗaurewa ba. Ƙuri'ar masu riƙe da kuɗi tana auna ra'ayin jama'a bisa yawan kuɗin da aka saka, kuma tana taimakawa wajen tsarin tafiyar da mulki na yau da kullum na Zcash[maimakon maye gurbinsa](/zcash-community/zcash-governance).
+2. Ana auna nauyin ƙuri'a da kuɗi, don haka tasiri yana bin yawan abin da mutum ke riƙe da shi. Rage wahalar shiga na iya ƙara yawan masu jefa ƙuri'a, amma ba ya sauya yadda ZEC ya tattaru a hannun wasu.
+3. Ƙungiyar multisig mai kula da daidaita aiki ce ke tsara batutuwan da za a tattauna, kuma ita ce ke zaɓar tambayoyin da za su bayyana. Ba za ta iya taɓa ƙuri'u ba, kuma kowa zai iya tafiyar da chain mai gasa, amma tsara batutuwan da za a tattauna har yanzu wata hanya ce ta samun tasiri.
+4. Ƙirga ƙuri'u yana buƙatar validators su kasance a kan layi. Samar da jimillar ƙarshe yana buƙatar akalla kashi biyu bisa uku su yi aiki tare, don haka babban katsewar aiki ko ƙin haɗin gwiwa na bai ɗaya na iya jinkirta sakamako.
+5. Kare sirrin ma'auni idan kowa ya haɗa baki kariya ce mai matakai da dama, ba tabbacin ka'ida ba. Idan dukan kwamitin ya haɗa baki ya sake gina maɓallin a ɓoye, rarraba kaso da aika su a lokuta daban-daban su ne ke kare ma'auninku, kuma masu tsara tsarin sun yarda cewa waɗannan hanyoyin ba su da ƙarfi sosai idan aka haɗa baki. Nazarin zirga-zirga mai zurfi har yanzu haɗari ne.
+6. Ya ƙunshi ƙarin sassa masu motsi fiye da tsohon tsarin. Uwar garken PIR, uwar garken aika ƙuri'u, sabon maɓallin zaɓe, da proofs masu matakai da dama, kowannensu na iya samun kurakurai ko kuskuren saitawa. Tushen tsarin a buɗe yake kuma an tantance wasu sassa da kansu, abin da ke sarrafa wannan haɗari maimakon kawar da shi.
 
-Abubuwan da yake karewa da ƙarfi kuma za a iya tantancewa su ne muhimman abubuwa biyu: ba za a iya danganta ƙuri'arku da ainihin ku ba, kuma jimillar ƙarshe kawai ake taɓa bayyanawa.
+Abin da yake karewa da ƙarfi kuma za a iya tantancewa su ne muhimman abubuwa biyu: Ba za a iya danganta ƙuri'arku da ainihin ku ba, kuma jimillar ƙarshe kawai ake bayyanawa.
 
-## Ƙamus
+## Kamus
 
-| Kalma | Ma'anar taƙaice |
+| Kalma | Ma'anarta a sauƙaƙe |
 |---|---|
-| Voting chain | Sarkar tubalan dabam da Valar Group ya gina domin gudanar da zaɓe; Kimar kuɗi ta sirri ta Zcash ba ta taɓa shiga cikinta |
-| Snapshot height | Tubalin bayanai na mainnet wanda ma'aunansa ke kayyade nauyin ƙuri'a (tubalin bayanai mai lamba 3,459,350 ga ƙuri'ar NU7) |
-| Nullifier | Alamar musamman ta nuna an kashe Kimar kuɗi ta sirri; bayyana ta zai danganta ƙuri'a da Kimar kuɗi ta sirri, don haka zaɓe yana tabbatar da rashin kasancewa a jerin maimakon bayyana ta |
-| Private Information Retrieval (PIR) | Karɓo bayanai daga sabar yayin ɓoye irin bayanan da kuka nema |
-| Homomorphic encryption | Rufaffen bayanai waɗanda za a iya haɗa rubutattun bayanansu ba tare da buɗe su ba |
-| Coordinator multisig | Rukunin 2 cikin 5 da ke ba da izinin tambayoyi da mabudin zagaye, amma ba zai iya gani ko canza ƙuri'u ba |
-| Election authority | Masu tantancewa 10 ko fiye da ke riƙe tare da mabudin buɗewa da aka raba, kuma suke bayyana jimillar ƙarshe kawai |
-| Threshold decryption | Samun sakamako ne kawai idan isassun masu riƙe da kaso na mabudi, a nan kashi biyu bisa uku, sun haɗa kai |
-| Quorum | Mafi ƙarancin halartar ZEC 1,000,000 don a ɗauki ƙuri'ar a matsayin wakiliya |
+| Voting chain | Keɓaɓɓiyar sarkar tubalan da Valar Group ta gina, wadda ke tafiyar da zaɓen; Kimar kudi ta sirri ta Zcash ba ta taɓa shiga cikinta |
+| Tsayin snapshot | Tubalin bayanai na mainnet wanda ma'auninsa ke ƙayyade nauyin zaɓe (tubalin bayanai na 3,459,350 a ƙuri'ar NU7) |
+| Alamar hana sake amfani da kuɗi | Alama ta musamman da ke nuna an kashe Kimar kudi ta sirri; bayyana ta zai danganta ƙuri'a da Kimar kudi ta sirri, don haka zaɓe yana tabbatar da rashin kasancewarta a jerin maimakon haka |
+| Neman Bayanai Masu zaman kansu (Private Information Retrieval, PIR) | Samun bayanai daga uwar garke yayin da ake ɓoye bayanan da kuka nema |
+| Rufaffen bayanai mai haɗawa | Rufaffen bayanai wanda ciphertexts ɗinsa za a iya tarawa ba tare da warware rufin bayanan ba |
+| Ƙungiyar multisig mai kula da daidaita aiki | Ƙungiyar mutane 5, inda ake buƙatar 2 su amince, wadda ke ba da izinin tambayoyi da maɓallin zagaye, amma ba za ta iya gani ko sauya ƙuri'u ba |
+| Hukumar zaɓe | Validators 10 ko fiye da ke riƙe tare da rababben maɓallin warware rufin bayanai, kuma suke bayyana jimillar ƙarshe kawai |
+| Warware rufin bayanai bisa ƙa'idar adadi | Samun sakamako ne kawai idan isassun masu riƙe da rabon maɓalli, a nan kashi biyu bisa uku, suka yi aiki tare |
+| Mafi ƙarancin masu shiga | Mafi ƙarancin yawan masu shiga na 1,000,000 ZEC da ake buƙata don a ɗauki ƙuri'ar a matsayin wakiliya |
 
 ## Tambayoyin da ake yawan yi
 
-Shin kuɗaɗena za su motsa ko a kulle su idan na zaɓa? A'a. Ana auna cancanta a tubalin bayanai na lokacin ɗaukar hoto, don haka ZEC ɗinku yana nan a wurinsa kuma ana iya kashe shi. Zaɓe yana samar da proofs a kan wata sarkar dabam, ba mu'amalar kudi ta Zcash ba.
+<FaqItem q="Shin kuɗina za su motsa ko a kulle su idan na yi zaɓe?">
 
-Shin kowa zai iya gane yadda na zaɓa ko yawan abin da na riƙe? A'a. Ana rufaffen ƙuri'u, kuma jimillar da aka tara kawai ake buɗewa. Ba za a iya danganta ƙuri'arku da ainihin ku ba, kuma an raba ma'aunin kuɗinku zuwa kaso 16 da aka aika a lokuta daban-daban don kare shi ko da kwamitin ya haɗa kai.
+A'a. Ana auna cancanta a tubalin bayanan snapshot, don haka ZEC ɗinku na nan yadda yake, kuma za ku iya kashe shi. Zaɓe yana samar da proofs a kan keɓaɓɓiyar chain, ba mu'amalar kudi ta Zcash ba.
 
-Me ke hana wani zaɓe sau biyu, ko zaɓe da kuɗin da ba shi da shi? Kowace ƙuri'a tana ɗauke da zero-knowledge proofs da ke tabbatar da cewa tana da goyon bayan ma'aunin kuɗi na gaskiya, wanda bai motsa ba a lokacin ɗaukar hoto, kuma proof na rashin kasancewa a jerin ta hanyar PIR yana nuna cewa ba a riga an kashe Kimar kuɗi ta sirri da ke ƙasa ba, ba tare da bayyana wace Kimar kuɗi ta sirri ce ba.
+</FaqItem>
 
-Wa ke ƙirga ƙuri'u? Rukunin masu tantancewa da aka rarraba, aƙalla 10, waɗanda babu ɗayansu da zai iya buɗe wani abu shi kaɗai. Dole ne kashi biyu bisa uku su haɗa kai don bayyana jimillar, kuma kowane buɗewa yana zuwa da proof na inganci na jama'a.
+<FaqItem q="Shin wani zai iya sanin yadda na yi ƙuri'a ko yawan abin da nake riƙe da shi?">
 
-Shin sakamakon yana ɗaurewa? Alama ce ta ra'ayin masu riƙe da kuɗi, wadda aka auna bisa yawan kuɗin da aka saka. Tana taimaka wa tsarin tafiyar da mulki na yau da kullum na Zcash maimakon aiwatar da canji kai tsaye.
+A'a. Ana ɓoye ƙuri'u, kuma jimillar da aka tara kawai ake warwarewa. Ba za a iya danganta ƙuri'arku da ainihin ku ba, kuma ana raba ma'auninku zuwa kaso 16 da ake aikawa a lokuta daban-daban don kare shi ko da kwamitin ya haɗa baki.
 
-Zan iya gudanar da shi ko tantance shi da kaina? I. Valar Group ya wallafa manhajar voting chain, circuits, tsarin PIR, da kayan tantance jimillar ƙarshe domin kowa ya bincika kuma ya gudanar da su.
+</FaqItem>
+
+<FaqItem q="Me ke hana wani yin ƙuri'a sau biyu, ko yin ƙuri'a da kuɗin da ba shi da su?">
+
+Kowace ƙuri'a tana ɗauke da proofs na zero-knowledge da ke tabbatar da cewa tana da goyon bayan ma'aunin kuɗi na snapshot na gaske wanda ba a kashe ba, sannan proof na rashin kasancewa a jerin da ya dogara da PIR yana nuna cewa ba a riga an kashe Kimar kudi ta sirri da ke bayanta ba, ba tare da bayyana wace Kimar kudi ta sirri ce ba.
+
+</FaqItem>
+
+<FaqItem q="Wa ke ƙirga ƙuri'u?">
+
+Ƙungiyar validators da aka rarraba, akalla 10, waɗanda babu ɗayansu da zai iya warware rufin bayanai shi kaɗai. Dole ne kashi biyu bisa uku su yi aiki tare don bayyana jimillar, kuma kowace warwarewar bayanai tana zuwa da proof na jama'a da ke tabbatar da daidaito.
+
+</FaqItem>
+
+<FaqItem q="Shin sakamakon yana ɗaurewa?">
+
+Alama ce ta ra'ayin masu riƙe da kuɗi, wadda aka auna bisa yawan kuɗin da aka saka. Tana taimakawa tsarin tafiyar da mulki na yau da kullum na Zcash maimakon aiwatar da sauyi kai tsaye.
+
+</FaqItem>
+
+<FaqItem q="Zan iya tafiyar da wannan ko tantance shi da kaina?">
+
+I, za ku iya. Valar Group ta wallafa software ɗin voting chain, circuits, tsarin PIR, da manhajar tantance jimillar ƙuri'u domin kowa ya duba su kuma ya tafiyar da su.
+
+</FaqItem>
 
 ## Gwada fahimtarku
 
-Idan an rufaffen kowace ƙuri'a kuma kowane mai jefa ƙuri'a ba a san shi ba, ta yaya kowa zai tabbatar da cewa jimillar da aka wallafa daidai ce, kuma babu wanda ya zaɓa sau biyu?
+**Idan an ɓoye kowace ƙuri'a kuma kowane mai zaɓe ba a san ko wane ne ba, ta yaya kowa zai tabbatar cewa jimillar da aka wallafa daidai ce kuma babu wanda ya yi ƙuri'a sau biyu?**
 
-<details>
-<summary>Amsa</summary>
+Proofs uku ne ke tabbatar da hakan. Kowace ƙuri'a tana ɗauke da proof na zero-knowledge wanda ke tabbatar da cewa tana da goyon bayan ma'aunin kuɗi na snapshot na gaske, don haka ba a ƙirga ƙuri'un da ba su da tushe. Proof na rashin kasancewa a jerin da ya dogara da PIR yana nuna cewa ba a kashe Kimar kudi ta sirri da ke bayanta ba, yana hana yin ƙuri'a sau biyu ba tare da bayyana Kimar kudi ta sirri ba. Kuma idan validators suka warware jimillar rufaffen bayanai, kowannensu yana wallafa proof na daidaito, don haka kowane full node zai iya tabbatar da cewa an warware lambobin ƙarshe da gaskiya daga ƙuri'un da aka ɓoye.
 
-Proofs uku ne ke tabbatar da hakan. Kowace ƙuri'a tana ɗauke da zero-knowledge proof da ke tabbatar da cewa tana da goyon bayan ma'aunin kuɗi na gaskiya a lokacin ɗaukar hoto, don kada a ƙirga ƙuri'un da ba su da tushe. Proof na rashin kasancewa a jerin ta hanyar PIR yana nuna cewa ba a kashe Kimar kuɗi ta sirri da ke bayanta ba, yana hana zaɓe sau biyu ba tare da bayyana Kimar kuɗi ta sirri ba. Kuma idan masu tantancewa suka buɗe jimillar, kowannensu yana wallafa proof na inganci, don haka kowane full node zai iya tabbatar da cewa an buɗe lambobin ƙarshe cikin gaskiya daga ƙuri'un da aka rufaffe.
-</details>
+## Bayanai
 
-## Kayan aiki
-
-- [NU7 Sanarwar Ƙuri'ar Masu Riƙe da Kuɗi (Valar Group da Project Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - rubutun dandalin tattaunawa da ke bayyana iyakar ƙuri'ar, tsayin lokacin ɗaukar hoto, da jadawali
-- [Ƙa'idar Zaɓen Masu Riƙe da Kuɗi: Tsarin Fasaha](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - bayanin ƙa'idar da aka yi amfani da shi a matsayin tushen wannan shafi
-- [Valar Group takardun zaɓe mai kariya ta sirri](https://valargroup.gitbook.io/shielded-vote-docs) - jagorar da ake sabuntawa don voting chain
-- [Valar Group lambar zaɓe da binciken tsaro (GitHub)](https://github.com/valargroup/vote-sdk) - aiwatarwar buɗaɗɗiyar manhaja da bincikenta
+- [NU7 Sanarwar Ƙuri'ar Masu Riƙe da Kuɗi (Valar Group da Project Tachyon)](https://forum.zcashcommunity.com/t/nu7-coinholder-vote/56912) - rubutun dandalin da ya fayyace batun ƙuri'ar, tsayin snapshot, da jadawalin
+- [The Coinholder Voting Chain: technical design](https://forum.zcashcommunity.com/t/the-coinholder-voting-chain/56925) - bayanin ƙa'idar fasaha da aka gina wannan shafi a kai
+- [Valar Group takardun zaɓe mai kariya ta sirri](https://valargroup.gitbook.io/shielded-vote-docs) - jagorar da ake ci gaba da sabuntawa game da voting chain
+- [Valar Group lambar zaɓe da tantancewar tsaro (GitHub)](https://github.com/valargroup/vote-sdk) - aiwatarwar buɗaɗɗen tushe da tantancewarta
 
 ## Shafuka masu alaƙa
 
-- [Karɓo Bayanan Sirri](../zcash-tech/private-information-retrieval) - dabarar proof na rashin kasancewa a jerin da ke bayan hana zaɓe sau biyu a ɓoye
-- [Ironwood](../zcash-tech/ironwood) - pool mai kariya ta sirri wanda ma'aunansa ke kayyade nauyin ƙuri'a
-- [zk-SNARKs](../zcash-tech/zk-snarks) - tsarin proofs da ke bayan proofs na ma'auni da cancanta
-- [Rukunin ZEC masu kariya ta sirri](../using-zcash/shielded-pools) - menene ma'auni mai kariya ta sirri da dalilin da ya sa yake kasancewa a ɓoye
-- [Zcash Taƙaitaccen Bayani kan Kuɗaɗe da Tsarin Tafiyar da Mulki](../zcash-community/zcash-governance) - yadda wannan alamar ra'ayi ke shiga cikin tsarin yanke shawara na Zcash
-- [Shielded Labs](../zcash-organizations/shielded-labs) - ɗaya daga cikin mambobi biyar na multisig na mai gudanarwa
+- [Neman Bayanai Masu zaman kansu (Private Information Retrieval)](/zcash-tech/private-information-retrieval) - dabarar proof na rashin kasancewa a jerin da ke hana yin ƙuri'a sau biyu a ɓoye
+- [Ironwood](/zcash-tech/ironwood) - pool mai kariya ta sirri wanda ma'auninsa ke ƙayyade nauyin ƙuri'a
+- [zk-SNARKs](/zcash-tech/zk-snarks) - tsarin proofs da ke bayan proofs na ma'auni da cancanta
+- [Rukunin ZEC masu kariya ta sirri](/using-zcash/shielded-pools) - menene ma'aunin kuɗi mai kariya ta sirri, kuma me ya sa yake ɓoye
+- [Zcash Bayyani kan Kuɗaɗe da tsarin tafiyar da mulki](/zcash-community/zcash-governance) - yadda wannan alamar ra'ayin jama'a ke shiga cikin tsarin yanke shawara mafi faɗi na Zcash
+- [Shielded Labs](/zcash-organizations/shielded-labs) - ɗaya daga cikin mambobi biyar na ƙungiyar multisig mai kula da daidaita aiki

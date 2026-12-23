@@ -5,87 +5,134 @@
 
 # الحصول على Zcash
 
-## باختصار
 
-- اشترِ ZEC من منصة تداول (exchange) تدعم **عمليات السحب المحمية (shielded)** (Gemini، BitcoinVN، flyp.me) متى أمكن ذلك
-- تدعم معظم منصات التداول المركزية الكبرى (Coinbase، Kraken، Binance) **عمليات السحب الشفافة (transparent)** فقط — احمِ ZEC الخاصة بك بعد استلامها
-- تتيح منصات التداول اللامركزية (decentralized) إجراء مبادلات (swap) غير وصائية (custodial)، لكنها عادةً ما تسحب إلى عناوين (address) شفافة
-- **لا** تحتاج إلى شراء ZEC كاملة — فالأجزاء الكسرية تفي بالغرض تمامًا
+## خلاصة القول
 
----
+- يمكنك الحصول على ZEC من **منصة تداول (exchange)** وصائية، أو عبر **خدمة مبادلة (swap)** غير وصائية، أو عن طريق **التعدين (mining)**.
+- تحقّق من الوجهة التي ترسل إليها منصة التداول السحب: فبعضها يرسل إلى عناوين محمية (shielded)، بينما يرسل كثير منها إلى عناوين **شفافة (transparent)** فقط.
+- إذا تلقيت ZEC في عنوان شفاف، **فاحمه** من داخل محفظتك فور وصوله.
+- لا تحتاج إلى ZEC كاملة. ZEC قابل للتجزئة، لذا يمكنك شراء جزء منه.
+- ابدأ بمبلغ صغير وتأكد من وصوله قبل نقل المزيد.
 
-لاستخدام Zcash في المعاملات (transaction) الخاصة (المحمية)، تحتاج إلى امتلاك ZEC. وللحصول على ZEC، ستحتاج إلى شرائها. يمكنك شراء ZEC من عدد من منصات التداول المختلفة، والتي سنذكرها أدناه. يُنصح باستخدام منصة تداول تدعم عمليات السحب المحمية.
+## طرق الحصول على ZEC
 
-_يمكنك أيضًا تعدين (mining) ZEC، لكن ذلك غير ممكن عادةً للمستهلكين العاديين. المزيد حول ذلك [هنا](https://forum.zcashcommunity.com/t/mining-to-shielded-addresses-community-mining-pool/50281) و[هنا](https://zec.suprnova.cc/StartMining)_.
+<div className="hidden md:block">
 
-## منصات التداول التي تدعم عمليات السحب المحمية
+| الطريقة | ما هي | أين تبحث |
+| --- | --- | --- |
+| منصة تداول وصائية | تنشئ حسابًا، وتشتري ZEC وتسحبه. تحتفظ منصة التداول بعملاتك حتى تسحبها | [منصات التداول الوصائية](/using-zcash/custodial-exchanges) |
+| مبادلة غير وصائية | تستبدل عملة أخرى بـ ZEC من دون إنشاء حساب، وتصل ZEC إلى محفظتك الخاصة | [منصات التداول غير الوصائية](/using-zcash/non-custodial-exchanges) |
+| خدمة مبادلة مركزية | خدمة تحوّل عملة إلى أخرى مقابل رسوم | [المبادلات المركزية](/using-zcash/centralized-swaps) |
+| التعدين | اكسب ZEC بتشغيل أجهزة التعدين. وهذا عادةً ما يكون بعيد المنال بالنسبة إلى معظم الناس | [Zcash دليل التعدين](/using-zcash/zcash-mining-guide) |
 
-**[Gemini](https://www.gemini.com)**
+</div>
 
-Gemini هي منصة تداول عملات مشفرة خاضعة للتنظيم، ومحفظة (wallet)، وجهة حفظ وصائية، تجعل شراء ZEC والإيثر وغيرها من العملات المشفرة أمرًا بسيطًا وآمنًا. يمكنك شراء ZEC بالعملات الورقية أو بعملات مشفرة أخرى.
+<div className="md:hidden my-4 space-y-3">
 
-**[BitcoinVN](https://bitcoinvn.io)**
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-BitcoinVN هي منصة تداول فورية غير وصائية تدعم الإيداعات والسحوبات المحمية (z-address) لـ ZEC — وهي واحدة من عدد قليل جدًا من منصات التداول في العالم التي تدعم z-address بالكامل. تعمل المنصة منذ عام 2014، ويمكنك مبادلة BTC وـ ETH وـ USDT وغيرها من العملات المشفرة بـ ZEC مباشرةً إلى محفظتك المحمية.
+**منصة تداول وصائية**
 
-**[flyp.me](https://flyp.me)**
+تنشئ حسابًا، وتشتري ZEC وتسحبه. تحتفظ منصة التداول بعملاتك حتى تسحبها.
 
-flyp.me هي منصة تداول عملات مشفرة لا تتطلب التسجيل. كانت واحدة من أكثر الطرق أمانًا وخصوصية لتبادل أكثر من 30 عملة مشفرة مباشرةً إلى محفظتك. يمكنك شراء ZEC بعملات مشفرة أخرى.
+[منصات التداول الوصائية](/using-zcash/custodial-exchanges)
 
-## منصات التداول التي تدعم عمليات السحب الشفافة
+</div>
 
-تدعم معظم منصات التداول الكبرى Zcash. اطّلع على قائمة مفصلة: [هنا](https://zechub.wiki/using-zcash/custodial-exchanges).
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
+**مبادلة غير وصائية**
 
-**[Coinbase](https://www.coinbase.com)**
+تستبدل عملة أخرى بـ ZEC من دون إنشاء حساب، وتصل ZEC إلى محفظتك الخاصة.
+
+[منصات التداول غير الوصائية](/using-zcash/non-custodial-exchanges)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**خدمة مبادلة مركزية**
+
+خدمة تحوّل عملة إلى أخرى مقابل رسوم.
+
+[المبادلات المركزية](/using-zcash/centralized-swaps)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**التعدين**
+
+اكسب ZEC بتشغيل أجهزة التعدين. وهذا عادةً ما يكون بعيد المنال بالنسبة إلى معظم الناس.
+
+[Zcash دليل التعدين](/using-zcash/zcash-mining-guide)
+
+</div>
+
+</div>
+
+تختلف العملات المدعومة والبلدان والرسوم وخيارات السحب باختلاف الخدمة وتتغير بمرور الوقت. تحقّق من موقع الخدمة نفسها قبل الشراء.
+
+## خدمات المبادلة ومنصات التداول اللامركزية
+
+تتيح لك هذه الخدمات استبدال عملة أخرى بـ ZEC من دون إنشاء حساب. وتدفع كثير منها إلى عنوان شفاف، لذا خطط لحماية ZEC بعد وصوله. اطّلع على [منصات التداول غير الوصائية](/using-zcash/non-custodial-exchanges) لمعرفة المزيد.
+
+![dex](/content-images/bfe2e9cf-2def-4593-b790-152e14b23da3-f94f97c7e6.webp)
+
+## اختر محفظة
+
+تحتاج إلى عنوان استقبال قبل أن تتمكن من السحب. هذه المحافظ نقطة بداية جيدة. تقارن صفحة [المحافظ](/using-zcash/wallets) بينها جميعًا.
+
+![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
+
+## قبل الشراء
+
+1. **تحقّق من المحفظة التي اخترتها.** فضّل محفظة تدرج Sapling أو Ironwood ضمن المجمّعات (pools).
+2. **انسخ عنوانًا محميًا إذا كانت الخدمة تقبله.** يحافظ العنوان المحمي أو الموحّد على خصوصية السحب.
+3. **وإلا، فاستخدم عنوانًا شفافًا** واحمِ الأموال بعد ذلك. العنوان الشفاف علني، لذا يكون الإيداع ظاهرًا على السلسلة حتى تحميه.
+
+## بعد استلام ZEC
+
+- افتح محفظتك وابحث عن **حماية الأموال** أو ما يعادلها.
+- انتظر حتى تتأكد معاملة (transaction) الحماية. تكون عملية الحماية ظاهرة على السلسلة، لكن ما يحدث بعد ذلك داخل المجمّع المحمي غير ظاهر.
+- أرسل دفعة صغيرة محمية للاختبار، ثم انقل مبالغ أكبر.
+
+تعرض هذه الفيديوهات الخطوات. يستخدم الأول الاسم السابق للمحفظة، Zashi، الذي أصبح الآن ZODL.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/Avweu5V9QRc"
-    title="Coinbase + Zodl: Buy Zcash & Shield Instantly"
+    title="Coinbase + Zodl: شراء Zcash وحمايته فورًا"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
-
-## منصات التداول اللامركزية التي تدعم عمليات السحب الشفافة
-
-تدعم منصات التداول هذه عمليات السحب الشفافة. وهذا يعني أنه عند سحب ZEC إلى محفظتك، يجب أن ترسلها إلى عنوانك الشفاف، أي عنوان ZEC العام الخاص بك. 
-انقر [هنا](https://zechub.wiki/using-zcash/non-custodial-exchanges) لمزيد من التفاصيل.
-
-![dex](/content-images/bfe2e9cf-2def-4593-b790-152e14b23da3-f94f97c7e6.webp)
-
-
-عند القيام بذلك، نوصيك باستخدام إحدى [المحافظ](https://zechub.wiki/wallets) التالية. 
-
-![mobile](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
-
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
     className="w-full h-full"
     src="https://www.youtube.com/embed/6IIRRZ17Q74"
-    title="Reviewing all Zcash Shielded Wallets"
+    title="مراجعة جميع محافظ Zcash المحمية"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowFullScreen
     loading="lazy"
   />
 </div>
 
-## أخطاء شائعة يجب تجنبها
+## أخطاء شائعة
 
-- **السحب إلى عنوان شفاف** عندما تدعم منصة التداول عمليات السحب المحمية — استخدم دائمًا z-address الخاص بك إن كان متاحًا
-- **تخطي خطوة الحماية** بعد الاستلام على عنوان شفاف — استخدم ميزة «حماية الأموال» (Shield Funds) في محفظتك فورًا
-- **شراء أكثر من حاجتك في البداية** — ابدأ بمبلغ صغير لتتعلم الخطوات قبل إجراء عمليات شراء أكبر
-
----
+- **السحب إلى عنوان شفاف عندما يكون العنوان المحمي متاحًا.** استخدم العنوان المحمي أو الموحّد إذا كانت الخدمة تقبله.
+- **ترك ZEC في عنوان شفاف.** احمه فور وصوله.
+- **ترك ZEC لدى منصة التداول.** تحتفظ منصة التداول بالمفاتيح. اسحب إلى محفظتك الخاصة.
+- **شراء كمية كبيرة من البداية.** ابدأ بكمية صغيرة وتأكد من أن العملية تسير على ما يرام.
+- **الثقة بقائمة في صفحة ويكي.** تتغير الخدمات. تأكد من موقع الخدمة نفسها من أنها تدعم بلدك وعملتك ونوع السحب الذي تريده.
 
 ## صفحات ذات صلة
 
-- [المحافظ](/using-zcash/wallets) — اختر محفظة قبل السحب من منصة تداول
-- [منصات التداول غير الوصائية](/using-zcash/non-custodial-exchanges) — قائمة كاملة بمنصات التداول اللامركزية (DEX) التي تدعم ZEC
-- [منصات التداول الوصائية](/using-zcash/custodial-exchanges) — قائمة كاملة بمنصات التداول المركزية (CEX) التي تدعم ZEC
-- [المجمّعات المحمية](/using-zcash/shielded-pools) — لماذا تهم عمليات السحب المحمية
-- [دليل المستخدم الجديد](/start-here/new-user-guide) — قائمة تحقق كاملة لبدء الاستخدام لمستخدمي Zcash الجدد
+- [المحافظ](/using-zcash/wallets): اختر محفظة قبل السحب
+- [منصات التداول الوصائية](/using-zcash/custodial-exchanges): منصات التداول التي تدرج ZEC
+- [منصات التداول غير الوصائية](/using-zcash/non-custodial-exchanges): أجرِ مبادلة من دون حساب
+- [المجمّعات المحمية](/using-zcash/shielded-pools): لماذا تهم عمليات السحب المحمية
+- [دليل المستخدم الجديد](/start-here/new-user-guide): قائمة التحقق الكاملة للبدء

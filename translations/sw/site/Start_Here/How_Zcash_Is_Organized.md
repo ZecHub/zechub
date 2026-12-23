@@ -1,137 +1,322 @@
 # Jinsi Zcash inavyopangwa
 
+
 ## Kwa ufupi
 
-- Zcash haijengwi na kampuni moja, bali na mashirika mengi huru ambayo kila moja humiliki sehemu tofauti ya kazi
-- Kwa sehemu kubwa ya historia yake, mashirika mawili yaliongoza maendeleo, Electric Coin Company na Zcash Foundation
-- Mnamo Januari 2026 timu nzima ya Electric Coin Company ilijiuzulu baada ya mgogoro wa utawala [governance], na mfumo ikolojia ukajipanga upya katika timu kadhaa huru
-- Leo, itifaki, programu ya node, pochi [wallet], utafiti, kupanua uwezo [scaling], na ufadhili hushughulikiwa na makundi tofauti
-- Hakuna shirika moja linalodhibiti Zcash, mtandao una chanzo huria na hauna ruhusa [permissionless], na uliendelea kufanya kazi kwa kawaida katika kila mabadiliko
+- Zcash haijengwi na kampuni moja; inajengwa na mashirika mengi huru, ambayo kila moja linamiliki sehemu tofauti ya kazi
+- Kwa sehemu kubwa ya historia yake, mashirika mawili yaliongoza maendeleo: Electric Coin Company na Zcash Foundation
+- Mnamo Januari 2026, timu nzima ya Electric Coin Company ilijiuzulu baada ya mzozo wa utawala, na mfumo ikolojia ulipangwa upya katika timu kadhaa huru
+- Leo, itifaki, programu ya node, pochi, utafiti, upanuzi wa uwezo na ufadhili hushughulikiwa na makundi tofauti
+- Hakuna shirika moja linalodhibiti Zcash; mtandao ni wa chanzo huria na unafanya kazi bila ruhusa, na uliendelea kufanya kazi kawaida wakati wote wa mabadiliko
 
-<br/>
+## Hili linamhusu nani
 
-## Hii ni kwa ajili ya nani
-
-- Wanaoanza wanaojaribu kuelewa ni nani hasa hujenga na kudumisha Zcash
-- Mtu yeyote anayechanganyikiwa na majina mengi ya mashirika katika mfumo ikolojia
-- Wachangiaji wanaoamua wafanye kazi na nani au watume pendekezo wapi
-
-<br/>
+- Wanaoanza wanaojaribu kuelewa ni nani hasa anayejenga na kudumisha Zcash
+- Yeyote anayechanganyikiwa na majina mengi ya mashirika katika mfumo ikolojia
+- Wachangiaji wanaoamua watashirikiana na nani au watatuma pendekezo kwa nani
 
 ## Kwa nini hili ni muhimu
 
-Kuelewa muundo hurahisisha kila kitu kingine. Hukueleza ni nani anayodumisha msimbo unaoutegemea, wa kumwendea kwa ruzuku [grant], na ni nani anayewajibika kwa sehemu ya mtandao unayoijali. Pia hufichua mojawapo ya nguvu tulivu za Zcash: kwa sababu kazi imesambazwa katika makundi huru, hakuna sehemu moja ya kushindwa inayoweza kuiteka au kuisimamisha mradi.
+Kuelewa muundo hurahisisha mambo mengine yote. Hukujulisha ni nani anayodumisha msimbo unaoutegemea, ni nani wa kumwendea ili kupata ruzuku, na ni nani anayehusika na sehemu ya mtandao unayoijali. Pia hufichua mojawapo ya nguvu za Zcash zisizoonekana wazi: kwa kuwa kazi inasambazwa katika makundi huru, hakuna sehemu moja ya kutofaulu inayoweza kuuteka au kuusimamisha mradi.
 
 Ukurasa huu ni ramani. Kwa kila shirika ambalo tayari lina ukurasa kamili kwenye wiki hii, utapata dokezo fupi na kiungo cha kusoma zaidi, badala ya kurudia yaliyoandikwa humo.
 
-<br/>
-
 ## Jinsi ilivyokuwa ikifanya kazi
 
-Kwa sehemu kubwa ya historia ya Zcash, mashirika mawili yaliongoza njia.
+Kwa sehemu kubwa ya historia ya Zcash, mashirika mawili yaliongoza.
 
-Electric Coin Company ilizindua Zcash mwaka 2016 na kuajiri sehemu kubwa ya timu ya maendeleo ya msingi. Ilisimamiwa na Bootstrap, bodi isiyo ya faida iliyoundwa kusaidia Zcash. Zcash Foundation ilifanya kazi sambamba nayo kama shirika huru lisilo la faida, ikilenga usimamizi wa itifaki na kujenga node huru. Zote mbili zilifadhiliwa kwa kiasi kikubwa na sehemu ya zawadi ya block iliyotengwa kwa maendeleo.
+Electric Coin Company ilizindua Zcash mwaka 2016 na kuajiri sehemu kubwa ya timu kuu ya maendeleo. Ilisimamiwa na Bootstrap, bodi ya shirika lisilo la faida iliyoanzishwa ili kuisaidia Zcash. Zcash Foundation ilishirikiana nayo kama shirika huru lisilo la faida, likilenga kusimamia itifaki na kujenga node huru. Mashirika yote mawili yalifadhiliwa kwa kiasi kikubwa na sehemu ya zawadi ya block iliyotengwa kwa ajili ya maendeleo.
 
-Muundo huu wa nguzo mbili ulidumu kwa miaka, lakini ulitegemea ufadhili huo wa pamoja na mashirika hayo mawili kubaki yakiwa yameafikiana. Kadiri ufadhili wa awali wa maendeleo ulivyobadilika na mustakabali wake wa muda mrefu kuwa wa uhakika mdogo, swali la jinsi ya kulipia kazi inayoendelea lilizidi kuwa la dharura. Swali hilo la ufadhili lipo nyuma ya mengi yaliyobadilika baadaye, na ni sehemu ya sababu kwa nini baadhi ya timu sasa hukusanya mtaji wa nje ilhali nyingine hutegemea ruzuku.
-
-<br/>
+Muundo huu wa nguzo mbili uliendelea kwa miaka, lakini ulitegemea ufadhili huo wa pamoja na mashirika hayo mawili kuendelea kuwa na misimamo inayolingana. Ufadhili wa awali wa maendeleo ulipobadilika na mustakabali wake wa muda mrefu kuwa na uhakika mdogo, suala la jinsi ya kulipia kazi inayoendelea likawa la dharura zaidi. Suala hilo la ufadhili ndilo msingi wa mengi yaliyobadilika baadaye, na ni sehemu ya sababu zinazofanya baadhi ya timu sasa zitafute mtaji kutoka nje huku nyingine zikitegemea ruzuku.
 
 ## Upangaji upya wa 2026
 
-Mnamo Januari 2026 muundo ulibadilika kwa kiasi kikubwa. Tarehe 7 Januari, afisa mtendaji mkuu wa Electric Coin Company, Josh Swihart, alitangaza kwenye X kwamba timu nzima ya kampuni ilikuwa imejiuzulu.
+Mnamo Januari 2026, muundo ulibadilika kwa kiasi kikubwa. Tarehe 7 Januari, mtendaji mkuu wa Electric Coin Company, Josh Swihart, alitangaza kwenye X kwamba timu nzima ya kampuni ilikuwa imejiuzulu.
 
-Bootstrap lilikuwa shirika lisilo la faida lililoanzishwa mwaka 2020 kusimamia Electric Coin Company, ambayo ilikuwa imekuwa kampuni tanzu inayomilikiwa kikamilifu nalo. Kutokubaliana kati ya timu ya kampuni na bodi hii kulijengeka baada ya muda na kuligusa masuala kadhaa, yakiwemo mwelekeo wa shirika, jinsi maendeleo yanavyopaswa kufadhiliwa, na mustakabali wa pochi ya Zashi, ambayo timu ilitaka kuihamishia kwenye kampuni binafsi ili kukusanya mtaji wa nje. Swihart alieleza kuondoka huko kama kufukuzwa kwa mazingira, istilahi ya kisheria inayomaanisha kuwa masharti yalibadilishwa kwa ukali kiasi kwamba kujiuzulu kulilazimishwa kwa vitendo, na akasema wengi wa bodi walikuwa wameacha kuendana na dhamira ya Zcash.
+Bootstrap lilikuwa shirika lisilo la faida lililoanzishwa mwaka 2020 ili kusimamia Electric Coin Company, ambalo lilikuwa limekuwa kampuni tanzu inayomilikiwa kikamilifu na shirika hilo. Kutoelewana kati ya timu ya kampuni na bodi hii kulijengeka kwa muda na kulihusu masuala kadhaa, yakiwemo mwelekeo wa shirika, jinsi maendeleo yanavyopaswa kufadhiliwa, na mustakabali wa pochi ya Zashi, ambayo timu ilitaka kuihamishia katika kampuni binafsi ili kupata mtaji kutoka nje. Swihart ilieleza kuondoka huko kuwa kuachishwa kazi kwa njia isiyo ya moja kwa moja (constructive discharge), istilahi ya kisheria inayomaanisha kuwa masharti yalibadilishwa kwa ukali kiasi kwamba kujiuzulu kulilazimishwa kwa vitendo, na ikasema kuwa wajumbe wengi wa bodi walikuwa wameacha kuunga mkono dhamira ya Zcash.
 
-Upande mwingine wa maelezo ni muhimu kwa ajili ya usawa. Bootstrap iliwasilisha mgogoro huo kama suala la utawala na uzingatiaji wa sheria za mashirika yasiyo ya faida. Mwanzilishi wa Zcash, Zooko Wilcox, alitetea hadharani wajumbe wa bodi waliotajwa katika mgogoro huo, akisema alikuwa amefanya nao kazi kwa miaka mingi na aliwaona kuwa watu wenye uadilifu wa hali ya juu, huku akiweka wazi kwamba hakuwa akiunga mkono upande wowote katika kutokubaliana huko.
+Kwa ajili ya haki, maelezo ya upande mwingine pia ni muhimu. Bootstrap iliwasilisha mgogoro huo kama suala la utawala na uzingatiaji wa sheria zinazohusu mashirika yasiyo ya faida. Mwanzilishi wa Zcash, Zooko Wilcox, aliwatetea hadharani wajumbe wa bodi waliotajwa kwenye mzozo huo, akisema kuwa alikuwa amefanya kazi nao kwa miaka mingi na kuwaona kuwa watu wa uadilifu wa hali ya juu, huku akibainisha wazi kwamba hakuwa akiegemea upande wowote katika kutoelewana kwenyewe.
 
-Mambo mawili hayakuwa na mabishano. Hakuna upande uliodai mwenendo wowote wa uhalifu, hivyo huu ulikuwa mgogoro wa kampuni na utawala badala ya kesi ya kisheria. Na mtandao wa Zcash wenyewe haukuathirika; uliendelea kuwa wa chanzo huria, bila ruhusa, salama, na ukifanya kazi kikamilifu muda wote, jambo ambalo Swihart na Wilcox walisisitiza kwa watumiaji.
+Kulikuwa na mambo mawili ambayo hayakubishaniwa. Hakuna upande uliodai kuwa kulikuwa na mwenendo wowote wa uhalifu; kwa hiyo, huu ulikuwa mzozo wa kampuni na wa utawala, wala si kesi ya kisheria. Na mtandao wa Zcash wenyewe haukuathiriwa; uliendelea kuwa wa chanzo huria, kufanya kazi bila ruhusa, kuwa salama na kufanya kazi kikamilifu muda wote. Jambo hili lilisisitizwa kwa watumiaji na Swihart pamoja na Wilcox.
 
-Kilichofuata kilikuwa upangaji upya badala ya kuporomoka. Timu ya zamani ya kampuni iliunda ZODL baadaye mwaka 2026, na kwa upande mwingine wajumbe watatu wa zamani wa bodi ya Bootstrap waliunda Sovright. Maendeleo yalichukua muundo uliosambazwa zaidi katika timu kadhaa huru.
+Kilichofuata ni upangaji upya badala ya kusambaratika. Timu ya zamani ya kampuni iliendelea na kuunda ZODL baadaye mwaka 2026, na kwa kujitegemea, wajumbe watatu wa zamani wa bodi ya Bootstrap waliunda Sovright. Maendeleo yalipangwa katika muundo uliosambazwa zaidi miongoni mwa timu kadhaa huru.
 
-Taarifa zilizoelezwa hapa zilitolewa hadharani kwenye X tarehe 7 Januari 2026, na Josh Swihart (@jswihart) na Zooko Wilcox (@zooko), ambako machapisho ya awali yanaweza kusomwa kikamilifu.
+Taarifa zilizoelezwa hapa zilitolewa hadharani kwenye X tarehe 7 Januari 2026 na Josh Swihart (@jswihart) na Zooko Wilcox (@zooko), ambapo machapisho ya awali yanaweza kusomwa kikamilifu.
 
-<br/>
+## Nani anayejenga Zcash sasa
 
-## Nani anajenga Zcash sasa
+Leo, kazi imesambazwa miongoni mwa mashirika huru, kila moja likiwa na jukumu lake lililo wazi.
 
-Kazi ya leo imesambazwa katika mashirika huru, kila moja likimiliki sehemu iliyo wazi.
+### Mashirika mawili yaliyotokana na mgawanyiko wa 2026
 
-### Mashirika mawili kutoka mgawanyiko wa 2026
+<div className="hidden md:block">
 
-1. ZODL, Maabara ya Maendeleo Huria ya Zcash, iliundwa na timu ya zamani ya Electric Coin Company na kuongozwa na Josh Swihart. Ilikusanya zaidi ya dola milioni ishirini na tano kutoka kwa wawekezaji wa nje na inafanyia kazi maendeleo ya itifaki ya msingi, ikijumuisha mfumo wa uthibitishaji [proving system] wa Halo 2 unaowezesha miamala ya faragha [shielded transactions] ya hivi karibuni zaidi ya Zcash, na pochi ya ZODL, pochi ya simu ya faragha kwa chaguo-msingi iliyokuwa ikiitwa Zashi. Tazama [ZODL](https://zechub.wiki/zcash-organizations/zodl).
-2. Sovright ni shirika lisilo la faida lililoanzishwa na wajumbe watatu wa zamani wa bodi ya Bootstrap. Linazingatia vifaa [tools] na msaada kwa mfumo ikolojia, na lilijenga Argos, kifaa cha kuwasaidia watumiaji wa awali kurejesha fedha zilizokwama katika pochi ya zamani isiyodumishwa. Tazama [Sovright](https://zechub.wiki/zcash-organizations/sovright).
+| Shirika | Kazi yake | Soma zaidi |
+| --- | --- | --- |
+| **ZODL** | Maabara ya Maendeleo Huria ya Zcash, iliyoanzishwa na timu ya zamani ya Electric Coin Company na inayoongozwa na Josh Swihart. Ilipata zaidi ya dola milioni ishirini na tano kutoka kwa wawekezaji wa nje na inafanya kazi ya kuendeleza itifaki kuu, ikiwemo mfumo wa uthibitishaji wa Halo 2 unaowezesha miamala mipya zaidi ya faragha ya Zcash, na pochi ya ZODL, pochi ya simu ambayo chaguomsingi yake ni faragha na ambayo hapo awali iliitwa Zashi. | [ZODL](/zcash-organizations/zodl) |
+| **Sovright** | Shirika lisilo la faida lililoanzishwa na wajumbe watatu wa zamani wa bodi ya Bootstrap. Linalenga vifaa na usaidizi kwa mfumo ikolojia, na lilitengeneza Argos, kifaa cha kuwasaidia watumiaji wa awali kurejesha fedha zilizokwama katika pochi ya zamani isiyodumishwa. | [Sovright](/zcash-organizations/sovright) |
 
-### Usimamizi wa itifaki, utafiti, na programu ya node
+</div>
 
-3. Zcash Foundation hudumisha Zebra, node ya Rust ambayo inakuwa node kuu ya mtandao wakati mteja wa zamani wa zcashd unastaafishwa. Pia husimamia shirika la Zcash GitHub, tovuti ya z.cash, na akaunti kuu ya Zcash kwenye X, na hushirikiana na ZecHub kusaidia kusimamia baadhi ya mali hizo. Tazama [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation).
-4. Shielded Labs ni shirika huru lisilo la faida lenye makao Uswisi, linalofadhiliwa kwa michango. Linazingatia utafiti na uendelevu wa muda mrefu, ikijumuisha utaratibu wa uendelevu wa mtandao unaofadhili maendeleo ya baadaye na kazi ya Crosslink ya kuongeza ukamilishaji wa uthibitisho wa hisa kwenye Zcash, na lilifadhili ukaguzi wa usalama uliogundua udhaifu wa bwawa [pool] la Orchard mwaka 2026. Tazama [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs).
-5. Electric Coin Company inasalia kuwa sehemu ya historia kama shirika lililounda na kuzindua Zcash mwaka 2016. Tazama [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company).
+<div className="md:hidden my-4 space-y-3">
 
-### Kupanua uwezo na usimbaji fiche
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-6. Mradi wa Tachyon ni juhudi ya kupanua uwezo inayoongozwa na mtaalamu wa usimbaji fiche Sean Bowe. Unapendekeza njia mpya kwa pochi kusawazisha na blockchain, inayoitwa usawazishaji usiofichua, ambayo hupunguza miamala na, kama athari ya pembeni, huisogeza Zcash kuelekea faragha baada ya kompyuta za kwanta. Kazi yake imeandikwa katika [tachyon.z.cash](https://tachyon.z.cash/).
-7. Valar Group ni maabara ya utafiti na uhandisi wa usimbaji fiche inayofanyia kazi itifaki ya Zcash kwa pesa za kidijitali za faragha, baada ya kwanta, kwa kiwango kikubwa. Inashirikiana kwa karibu na Mradi wa Tachyon kuhusu kazi ya kupanua uwezo na kwanta. Zaidi kuhusu kazi yake inapatikana katika [valargroup.dev](https://valargroup.dev/).
+**ZODL**
 
-### Mashirika ya kikanda na jumuiya
+Maabara ya Maendeleo Huria ya Zcash, iliyoanzishwa na timu ya zamani ya Electric Coin Company na inayoongozwa na Josh Swihart. Ilipata zaidi ya dola milioni ishirini na tano kutoka kwa wawekezaji wa nje na inafanya kazi ya kuendeleza itifaki kuu, ikiwemo mfumo wa uthibitishaji wa Halo 2 unaowezesha miamala mipya zaidi ya faragha ya Zcash, na pochi ya ZODL, pochi ya simu ambayo chaguomsingi yake ni faragha na ambayo hapo awali iliitwa Zashi.
 
-8. Obscura Labs ni shirika huru lililosajiliwa Nigeria, linalolenga Afrika na masoko yanayoibuka, likijenga miundombinu na njia za uenezaji. Tazama [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs).
+[ZODL](/zcash-organizations/zodl)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Sovright**
+
+Shirika lisilo la faida lililoanzishwa na wajumbe watatu wa zamani wa bodi ya Bootstrap. Linalenga vifaa na usaidizi kwa mfumo ikolojia, na lilitengeneza Argos, kifaa cha kuwasaidia watumiaji wa awali kurejesha fedha zilizokwama katika pochi ya zamani isiyodumishwa.
+
+[Sovright](/zcash-organizations/sovright)
+
+</div>
+
+</div>
+
+### Usimamizi wa itifaki, utafiti na programu ya node
+
+<div className="hidden md:block">
+
+| Shirika | Kazi yake | Soma zaidi |
+| --- | --- | --- |
+| **Zcash Foundation** | Hudumisha Zebra, node ya Rust itakayokuwa node kuu ya mtandao baada ya mteja wa zamani wa zcashd kustaafishwa. Pia husimamia shirika la Zcash GitHub, tovuti ya z.cash na akaunti kuu ya Zcash kwenye X, na hushirikiana na ZecHub kusaidia kusimamia baadhi ya rasilimali hizo. | [Zcash Foundation](/zcash-organizations/zcash-foundation) |
+| **Shielded Labs** | Shirika huru lisilo la faida lililo nchini Uswisi na kufadhiliwa kwa michango. Linalenga utafiti na uendelevu wa muda mrefu, ikiwemo utaratibu wa uendelevu wa mtandao unaofadhili maendeleo ya baadaye na kazi ya Crosslink ya kuongeza ukamilishaji wa uthibitisho wa uwekaji sarafu kwenye Zcash. Pia lilifadhili ukaguzi wa usalama uliogundua uwezekano wa dosari katika bwawa la Orchard mwaka 2026. | [Shielded Labs](/zcash-organizations/shielded-labs) |
+| **Electric Coin Company** | Bado ni sehemu ya historia kama shirika lililounda na kuzindua Zcash mwaka 2016. | [Electric Coin Company](/zcash-organizations/electric-coin-company) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Zcash Foundation**
+
+Hudumisha Zebra, node ya Rust itakayokuwa node kuu ya mtandao baada ya mteja wa zamani wa zcashd kustaafishwa. Pia husimamia shirika la Zcash GitHub, tovuti ya z.cash na akaunti kuu ya Zcash kwenye X, na hushirikiana na ZecHub kusaidia kusimamia baadhi ya rasilimali hizo.
+
+[Zcash Foundation](/zcash-organizations/zcash-foundation)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Shielded Labs**
+
+Shirika huru lisilo la faida lililo nchini Uswisi na kufadhiliwa kwa michango. Linalenga utafiti na uendelevu wa muda mrefu, ikiwemo utaratibu wa uendelevu wa mtandao unaofadhili maendeleo ya baadaye na kazi ya Crosslink ya kuongeza ukamilishaji wa uthibitisho wa uwekaji sarafu kwenye Zcash. Pia lilifadhili ukaguzi wa usalama uliogundua uwezekano wa dosari katika bwawa la Orchard mwaka 2026.
+
+[Shielded Labs](/zcash-organizations/shielded-labs)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Electric Coin Company**
+
+Bado ni sehemu ya historia kama shirika lililounda na kuzindua Zcash mwaka 2016.
+
+[Electric Coin Company](/zcash-organizations/electric-coin-company)
+
+</div>
+
+</div>
+
+### Upanuzi wa uwezo na usimbaji fiche
+
+<div className="hidden md:block">
+
+| Shirika | Kazi yake | Soma zaidi |
+| --- | --- | --- |
+| **Mradi wa Tachyon** | Juhudi za kupanua uwezo zinazoongozwa na mtaalamu wa usimbaji fiche Sean Bowe. Unapendekeza njia mpya ya pochi kusawazisha data na blockchain, inayoitwa usawazishaji fiche (oblivious synchronization), ambayo hupunguza miamala na, kama matokeo ya ziada, kuielekeza Zcash kwenye faragha inayostahimili kompyuta za quantum. | [tachyon.z.cash](https://tachyon.z.cash/) |
+| **Valar Group** | Maabara ya utafiti na uhandisi wa usimbaji fiche inayofanya kazi kwenye itifaki ya Zcash ya fedha za kidijitali za faragha, zinazostahimili kompyuta za quantum na zinazoweza kutumika kwa kiwango kikubwa. Inashirikiana kwa karibu na Mradi wa Tachyon kuhusu kazi ya kupanua uwezo na ya quantum. | [valargroup.dev](https://valargroup.dev/) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Mradi wa Tachyon**
+
+Juhudi za kupanua uwezo zinazoongozwa na mtaalamu wa usimbaji fiche Sean Bowe. Unapendekeza njia mpya ya pochi kusawazisha data na blockchain, inayoitwa usawazishaji fiche (oblivious synchronization), ambayo hupunguza miamala na, kama matokeo ya ziada, kuielekeza Zcash kwenye faragha inayostahimili kompyuta za quantum.
+
+[tachyon.z.cash](https://tachyon.z.cash/)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Valar Group**
+
+Maabara ya utafiti na uhandisi wa usimbaji fiche inayofanya kazi kwenye itifaki ya Zcash ya fedha za kidijitali za faragha, zinazostahimili kompyuta za quantum na zinazoweza kutumika kwa kiwango kikubwa. Inashirikiana kwa karibu na Mradi wa Tachyon kuhusu kazi ya kupanua uwezo na ya quantum.
+
+[valargroup.dev](https://valargroup.dev/)
+
+</div>
+
+</div>
+
+### Mashirika ya kikanda na ya jamii
+
+<div className="hidden md:block">
+
+| Shirika | Kazi yake | Soma zaidi |
+| --- | --- | --- |
+| **Obscura Labs** | Shirika huru lililosajiliwa nchini Nigeria, linalolenga Afrika na masoko yanayoibukia, na kujenga miundombinu pamoja na njia za kukuza matumizi. | [Obscura Labs](/zcash-organizations/obscura-labs) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Obscura Labs**
+
+Shirika huru lililosajiliwa nchini Nigeria, linalolenga Afrika na masoko yanayoibukia, na kujenga miundombinu pamoja na njia za kukuza matumizi.
+
+[Obscura Labs](/zcash-organizations/obscura-labs)
+
+</div>
+
+</div>
 
 ### Elimu
 
-9. ZecHub ni kitovu cha elimu kilichogatuliwa [decentralized] kwa ajili ya Zcash. Wanajumuiya hufanya kazi pamoja kuunda, kuthibitisha, na kukuza maudhui yanayowasaidia watu kuelewa mfumo ikolojia na kujifunza jinsi ya kushiriki, kupitia mafunzo, nyaraka za wiki, podikasti, na jarida la habari [newsletter] la kila wiki. Wiki unayoisoma sasa ni sehemu ya ZecHub, na Zcash Foundation hushirikiana nayo kusaidia kusimamia baadhi ya rasilimali za jumuiya.
+<div className="hidden md:block">
+
+| Shirika | Kazi yake | Soma zaidi |
+| --- | --- | --- |
+| **ZecHub** | Kitovu cha elimu kilichogatuliwa kwa ajili ya Zcash. Wanajamii hushirikiana kuunda, kuthibitisha na kutangaza maudhui yanayowasaidia watu kuelewa mfumo ikolojia na kujifunza jinsi ya kushiriki, kupitia mafunzo, nyaraka za wiki, podikasti na jarida la habari la kila wiki. Wiki unayosoma sasa ni sehemu ya ZecHub, na Zcash Foundation hushirikiana nayo kusaidia kusimamia baadhi ya rasilimali za jamii. | [ZecHub ni nini](/start-here/what-is-zechub) |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**ZecHub**
+
+Kitovu cha elimu kilichogatuliwa kwa ajili ya Zcash. Wanajamii hushirikiana kuunda, kuthibitisha na kutangaza maudhui yanayowasaidia watu kuelewa mfumo ikolojia na kujifunza jinsi ya kushiriki, kupitia mafunzo, nyaraka za wiki, podikasti na jarida la habari la kila wiki. Wiki unayosoma sasa ni sehemu ya ZecHub, na Zcash Foundation hushirikiana nayo kusaidia kusimamia baadhi ya rasilimali za jamii.
+
+[ZecHub ni nini](/start-here/what-is-zechub)
+
+</div>
+
+</div>
 
 ### Ufadhili
 
-10. Zcash Community Grants hufadhili wachangiaji huru na miradi ya jumuiya kutoka sehemu ya zawadi ya block, ikisambaza kazi katika timu nyingi zaidi ya mashirika ya msingi. Tazama [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants).
-11. Financial Privacy Foundation inasaidia mfumo ikolojia wa Zcash na miradi ya jumuiya. Tazama [Financial Privacy Foundation](https://zechub.wiki/zcash-organizations/financial-privacy-foundation).
+<div className="hidden md:block">
 
-Mashirika haya yote hudumisha hazina za chanzo huria, hivyo kazi yao inaweza kusomwa, kukaguliwa, na kujengewa juu na mtu yeyote. Na mashirika si hadithi yote. Michango mingi muhimu hutoka kwa watu binafsi na kampuni zilizopewa kandarasi zinazofadhiliwa kupitia ruzuku, badala ya mashirika ya msingi pekee. Pamoja nayo kuna timu za pochi, jumuiya za kikanda, wasanidi programu huru, na wawekezaji wanaoshikilia na kuunga mkono ZEC bila kujenga itifaki. Orodha iliyo hapo juu ni uti wa mgongo, si picha kamili.
+| Shirika | Kazi yake | Soma zaidi |
+| --- | --- | --- |
+| **Zcash Community Grants** | Hufadhili wachangiaji huru na miradi ya jamii kwa kutumia sehemu ya zawadi ya block, na hivyo kusambaza kazi kwa timu nyingi zaidi ya mashirika makuu. | [Zcash Community Grants](/zcash-organizations/zcash-community-grants) |
+| **Financial Privacy Foundation** | Husaidia mfumo ikolojia wa Zcash na miradi ya jamii. | [Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation) |
 
-<br/>
+</div>
 
-## Wapi pa kuanzia kama unaanza
+<div className="md:hidden my-4 space-y-3">
 
-Shirika linalokuhusu hutegemea unachotaka kufanya.
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-1. Ili kutumia Zcash, unahitaji pochi, hivyo ZODL na pochi yake ni mwanzo wa asili.
-2. Ili kuendesha node au kuelewa programu ya mtandao, angalia Zcash Foundation na node yake ya Zebra.
-3. Ili kufadhili mradi au kuchangia kazi inayolipwa, angalia Zcash Community Grants.
-4. Ili kufuatilia utafiti na mustakabali wa itifaki, fuatilia Shielded Labs, Mradi wa Tachyon, na Valar Group.
+**Zcash Community Grants**
 
-<br/>
+Hufadhili wachangiaji huru na miradi ya jamii kwa kutumia sehemu ya zawadi ya block, na hivyo kusambaza kazi kwa timu nyingi zaidi ya mashirika makuu.
+
+[Zcash Community Grants](/zcash-organizations/zcash-community-grants)
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Financial Privacy Foundation**
+
+Husaidia mfumo ikolojia wa Zcash na miradi ya jamii.
+
+[Financial Privacy Foundation](/zcash-organizations/financial-privacy-foundation)
+
+</div>
+
+</div>
+
+Mashirika haya yote hudumisha hazina za msimbo huria, kwa hiyo kazi zao zinaweza kusomwa, kukaguliwa na kuendelezwa na yeyote. Na mashirika hayo si hadithi nzima. Michango mingi muhimu hutoka kwa watu binafsi na kampuni zilizopewa mikataba na kufadhiliwa kupitia ruzuku, badala ya kutoka kwa mashirika makuu pekee. Pamoja nayo kuna timu za pochi, jumuiya za kikanda, wasanidi programu huru na wawekezaji wanaomiliki na kuunga mkono ZEC bila kujenga itifaki. Orodha iliyo hapo juu ndiyo uti wa mgongo, si picha kamili.
+
+## Pa kuanzia kama mgeni
+
+Shirika lililo muhimu kwako linategemea unachotaka kufanya.
+
+<div className="hidden md:block">
+
+| Ikiwa unataka… | Angalia |
+| --- | --- |
+| Kutumia Zcash na unahitaji pochi | ZODL na pochi yake ni mahali pazuri pa kuanzia |
+| Kuendesha node au kuelewa programu ya mtandao | Zcash Foundation na node yake ya Zebra |
+| Kufadhili mradi au kuchangia kazi inayolipwa | Zcash Community Grants |
+| Kufuatilia utafiti na mustakabali wa itifaki | Shielded Labs, Mradi wa Tachyon na Valar Group |
+
+</div>
+
+<div className="md:hidden my-4 space-y-3">
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Kutumia Zcash na unahitaji pochi**
+
+ZODL na pochi yake ni mahali pazuri pa kuanzia.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Kuendesha node au kuelewa programu ya mtandao**
+
+Zcash Foundation na node yake ya Zebra.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Kufadhili mradi au kuchangia kazi inayolipwa**
+
+Zcash Community Grants.
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**Kufuatilia utafiti na mustakabali wa itifaki**
+
+Shielded Labs, Mradi wa Tachyon na Valar Group.
+
+</div>
+
+</div>
 
 ## Endelea kujifunza
 
-Wiki hii ipo kukusaidia kuchunguza kwa kina zaidi, hivyo hatua bora inayofuata ni kuendelea kuisoma. Mada chache nzuri za kufuatilia kwa anayeanza:
+Wiki hii ipo ili kukusaidia kujifunza kwa kina zaidi, kwa hiyo hatua bora inayofuata ni kuendelea kuisoma. Mada chache nzuri za kuendelea nazo kwa anayeanza:
 
-- [ZEC ni nini na Zcash](https://zechub.wiki/start-here/what-is-zec-and-zcash) kwa misingi ya mtandao na sarafu
-- [Mwongozo wa Mtumiaji Mpya](https://zechub.wiki/start-here/new-user-guide) kwa mwongozo wa kwanza wa kutumia Zcash
-- [Mabwawa ya Faragha](https://zechub.wiki/using-zcash/shielded-pools) kwa jinsi Zcash inavyoweka miamala kuwa ya faragha
-- [Turnstile](https://zechub.wiki/zcash-tech/the-turnstile) kwa jinsi ugavi wa sarafu unavyobaki ukithibitishika
-- [Ironwood](https://zechub.wiki/zcash-tech/ironwood) kwa bwawa la faragha ambalo mtandao unahamia
-- [Maboresho ya Mtandao](https://zechub.wiki/start-here/network-upgrades) kwa jinsi Zcash inavyobadilika baada ya muda
-- [zk-SNARKs](https://zechub.wiki/zcash-tech/zk-snarks) kwa usimbaji fiche unaoleta faragha
+- [ZEC na Zcash ni nini](/start-here/what-is-zec-and-zcash) kwa misingi ya mtandao na sarafu
+- [Mwongozo wa Mtumiaji Mpya](/start-here/new-user-guide) kwa maelekezo ya kwanza ya kutumia Zcash
+- [Mabwawa ya Faragha](/using-zcash/shielded-pools) kwa maelezo ya jinsi Zcash inavyoweka miamala kuwa ya faragha
+- [Turnstile](/zcash-tech/the-turnstile) kwa maelezo ya jinsi usambazaji wa sarafu unavyobaki kuthibitishika
+- [Ironwood](/zcash-tech/ironwood) kwa maelezo ya bwawa la faragha ambalo mtandao unahamia
+- [Maboresho ya Mtandao](/start-here/network-upgrades) kwa maelezo ya jinsi Zcash inavyobadilika kadiri muda unavyopita
+- [zk-SNARKs](/zcash-tech/zk-snarks) kwa maelezo ya usimbaji fiche unaowezesha faragha
 
-Kila ukurasa huunganisha na zaidi, hivyo unaweza kufuatilia mada hadi kadiri unavyotaka.
-
-<br/>
+Kila ukurasa una viungo vya kurasa nyingine, kwa hiyo unaweza kufuatilia mada kadiri upendavyo.
 
 ## Dhana potofu za kawaida
 
-- Zcash haimilikiwi wala kudhibitiwa na kampuni moja, hakuna shirika moja linaloweza kubadilisha au kusimamisha mtandao peke yake
-- Mgogoro wa 2026 haukuathiri mtandao, fedha, au faragha, ulikuwa kutokubaliana kwa mashirika, na itifaki iliendelea kufanya kazi kwa kawaida muda wote
-- Kuondoka kwa timu kutoka Electric Coin Company hakukumaliza Zcash, kazi ilihamia kwenye mashirika mapya huru
-- Kuwa na mashirika mengi ni nguvu, si udhaifu, huondoa sehemu moja za kushindwa na kuufanya mradi ustahimili
-- Kushikilia au kukuza ZEC si sawa na kujenga Zcash, wawekezaji na waenezaji ni sehemu ya jumuiya lakini ni tofauti na timu zinazoendeleza itifaki
-
-<br/>
-
-## Kurasa zinazohusiana
-
-- [ZODL](https://zechub.wiki/zcash-organizations/zodl) - maabara ya maendeleo iliyoundwa na timu ya zamani ya Electric Coin Company
-- [Sovright](https://zechub.wiki/zcash-organizations/sovright) - shirika lisilo la faida lililoundwa na wajumbe wa zamani wa bodi ya Bootstrap
-- [Zcash Foundation](https://zechub.wiki/zcash-organizations/zcash-foundation) - msimamizi wa itifaki na node ya Zebra
-- [Shielded Labs](https://zechub.wiki/zcash-organizations/shielded-labs) - utafiti na uendelevu wa itifaki
-- [Electric Coin Company](https://zechub.wiki/zcash-organizations/electric-coin-company) - kampuni iliyozindua Zcash mwaka 2016
-- [Obscura Labs](https://zechub.wiki/zcash-organizations/obscura-labs) - miundombinu na uenezaji katika Afrika na masoko yanayoibuka
-- [Zcash Community Grants](https://zechub.wiki/zcash-organizations/zcash-community-grants) - ufadhili kwa wachangiaji huru
+- Zcash haimilikiwi wala kudhibitiwa na kampuni yoyote moja; hakuna shirika moja linaloweza kubadilisha au kusimamisha mtandao peke yake
+- Mzozo wa 2026 haukuathiri mtandao, fedha au faragha; ulikuwa kutoelewana kwa shirika, na itifaki iliendelea kufanya kazi kawaida muda wote
+- Kuondoka kwa timu kutoka Electric Coin Company hakukumaliza Zcash; kazi ilihamia kwa mashirika mapya huru
+- Kuwa na mashirika mengi ni nguvu, si udhaifu; huondoa sehemu moja za kutofaulu na kuufanya mradi uwe imara
+- Kumiliki au kutangaza ZEC si sawa na kujenga Zcash; wawekezaji na watetezi ni sehemu ya jamii, lakini ni tofauti na timu zinazoendeleza itifaki

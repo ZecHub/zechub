@@ -6,10 +6,10 @@
 ### Jalan satu arah yang dibangun dari titik-titik pada sebuah kurva
 
 > **Seri:** *Zcash dari First Principles* . **Artikel 2 . Kurva Eliptik**
-> **Audiens:** pendatang baru. Kami hanya mengasumsikan [Artikel 1 (field terbatas)](article-1-finite-fields.md): aritmetika yang berputar di sekitar mod bilangan prima. Tidak diperlukan latar belakang lainnya.
+> **Audiens:** pendatang baru. Kami hanya mengasumsikan [Artikel 1 (field terbatas)](../article-1/article-1-finite-fields): aritmetika yang berputar di sekitar mod bilangan prima. Tidak diperlukan latar belakang lainnya.
 > **Apa yang akan Anda dapatkan:** gambaran intuitif dan benar tentang kurva eliptik, "trapdoor" yang membuatnya berguna, dan secara tepat bagaimana Zcash mengubahnya menjadi kunci dan komitmen.
 
-[Artikel 1](article-1-finite-fields.md) memberi kita arena bermain yang sempurna untuk aritmetika: field finit. Namun, sebuah field secara mandiri hanyalah sekumpulan angka. Untuk membangun kunci dan "amplop tersegel" dari [Artikel 0](article-0-shielded-transaction.md), Zcash membutuhkan sebuah objek dengan jenis kesulitan satu arah yang istimewa: mudah dihitung ke depan, namun praktis mustahil untuk dibalik. Objek tersebut adalah **kurva eliptik**. Artikel ini membangunnya dari dasar, mengutamakan intuisi sebelum aljabar.
+[Artikel 1](../article-1/article-1-finite-fields) memberi kita arena bermain yang sempurna untuk aritmetika: field finit. Namun, sebuah field secara mandiri hanyalah sekumpulan angka. Untuk membangun kunci dan "amplop tersegel" dari [Artikel 0](../article-0/article-0-shielded-transaction), Zcash membutuhkan sebuah objek dengan jenis kesulitan satu arah yang istimewa: mudah dihitung ke depan, namun praktis mustahil untuk dibalik. Objek tersebut adalah **kurva eliptik**. Artikel ini membangunnya dari dasar, mengutamakan intuisi sebelum aljabar.
 
 ---
 
@@ -225,6 +225,6 @@ Menggunakan tabel yang telah diverifikasi pada Bagian 3, berapakah `9G + 10G` pa
 
 ### Apa selanjutnya
 
-**Artikel 3 . Hashing dan komitmen:** kita akan membuka "amplop tersegel ajaib" ini dengan semestinya. Anda kini telah melihat satu cara untuk membangun sebuah komitmen dari titik-titik kurva; selanjutnya kita akan mempelajari apa arti sebenarnya dari hiding dan binding, mengenal fungsi hash, dan menghubungkan keduanya ke komitmen note yang menjadi jangkar bagi setiap pembayaran Zcash.
+**Artikel 3 . Hashing dan komitmen:** kita akan membuka "amplop tersegel ajaib" ini dengan semestinya. Anda kini telah melihat satu cara untuk membangun sebuah komitmen dari titik-titik kurva; selanjutnya kita akan mempelajari apa arti sebenarnya dari hiding dan binding, mengenal fungsi hash, dan menghubungkan keduanya ke komitmen note yang menjadi jangkar bagi setiap Zcash payment.
 
 *Bagian dari* Zcash dari seri *First Principles untuk [ZecHub](https://zechub.org). Dilisensikan CC BY-SA 4.0.*

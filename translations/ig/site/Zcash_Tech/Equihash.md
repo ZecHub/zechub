@@ -97,7 +97,7 @@ Iwu ndị ọzọ dị mkpa nye ndị na-egwụputa:
 
 - **Eprel 2016:** post [Why Equihash?](https://zodl.com/why-equihash/) nke Zcash Company kwuru na ọ chere na ASICs bara uru agaghị adị "n’ọdịnihu a pụrụ ịhụ anya", nakwa na ọ nwere ike ịgbanwe proof of work ọzọ ma ọ bụrụ na ọ chọta ntụpọ na Equihash.
 - **Nọvemba 2016:** nyocha [Openwall](https://www.openwall.com/articles/Zcash-Equihash-Analysis) kwuru na Equihash chọrọ nnukwu ebe nchekwa ma ọ bụghị usoro ebe nchekwa n’usoro, ma tụọ anya na ngwaike ịgụpụta ego dijitalụ e mere kpọmkwem ga-apụta "ma ọ bụrụ na/mgbe mkpali a na-ahụ anya zuru ezu dị".
-- **Mee 2018:** Bitmain [kwupụtara](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC maka Equihash, nke a ga-amalite izipu na Juun. [Zcash Foundation](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/) kwuru na ọ ga-enyocha iguzogide ASICs ma kwadebe ZIP ma ọ bụrụ na o kpebie na nke ahụ dị mkpa. Zcash Company [kwuru](https://zodl.com/zcash-company-statement-on-asics/) na ọ naghị akwado echiche teknụzụ ọ bụla ka ọ na-eziga Overwinter na Sapling, ma ọ ga-atụle upgrade ga-agafe usoro ZIP.
+- **Mee 2018:** Bitmain [kwupụtara](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash) Antminer Z9 mini, ASIC maka Equihash, nke a ga-amalite izipu na Juun. [Zcash Foundation](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/) kwuru na ọ ga-enyocha iguzogide ASICs ma kwadebe ZIP ma ọ bụrụ na o kpebie na nke ahụ dị mkpa. Zcash Company [kwuru](https://zodl.com/zcash-company-statement-on-asics/) na ọ naghị akwado echiche teknụzụ ọ bụla ka ọ na-eziga Overwinter na Sapling, ma ọ ga-atụle upgrade ga-agafe usoro ZIP.
 - **Juun 2018:** na Zcon0 dị na Montreal, panel governance obodo nke Zcash Foundation haziri votu 45 megide 19 megide ibute iguzogide ASICs ụzọ, 38 megide 26 kwadoro nyocha nhọrọ ga-adịte aka ([CoinDesk](https://www.coindesk.com/tech/2018/06/28/zcash-votes-against-asic-resistance-in-boon-for-big-miners/)).
 - **Nsonaazụ:** enweghị mgbanwe. Nkọwapụta protocol dị ugbu a ka na-edobe n = 200 na k = 9. Mkpụrụ ego ndị ọzọ jiri paramita Zcash mee nhọrọ nke aka ha: dịka ọmụmaatụ Bitcoin Gold [kwupụtara na Juun 2018](https://www.bitcoingold.org/equihash-btg-our-new-pow-algorithm/) na ọ ga-akwaga na Equihash na n = 144 na k = 5.
 
@@ -142,7 +142,7 @@ Iwu ndị ọzọ dị mkpa nye ndị na-egwụputa:
 
 **Enwere m ike iji kaadị eserese gụọpụta Zcash?** Ị nwere ike ịgba onye na-edozi GPU, ma ị ga-asọrịta mpi na ASICs n’otu network ahụ. Gụọ [Zcash Mining Guide](/using-zcash/zcash-mining-guide) ma buru ụzọ lelee uru a ga-enweta.
 
-**Equihash ọ na-emetụta Nzuzo m?** Mba. Proof of work na-echekwa mmepụta blocks. Ihe Azụmahia na-ekpughe dabere na pools nke e chebere echebe na ụdị Adreesị akpa ego ọ na-eji; lee [Onye nwere ike ịhụ Kwụọ Zcash](/start-here/who-can-see-your-zcash-payment).
+**Equihash ọ na-emetụta Nzuzo m?** Mba. Proof of work na-echekwa mmepụta blocks. Ihe Azụmahia na-ekpughe dabere na pools nke e chebere echebe na ụdị Adreesị akpa ego ọ na-eji; lee [Onye nwere ike ịhụ Kwụọ Zcash](/start-here/who-can-see-your-zcash-payment). (Zcash payment)
 
 ## Nwalee nghọta gị
 
@@ -177,7 +177,7 @@ Azịza: (1) ọnọdụ 512 nke nke ọ bụla nwere bit 21, na 512 × 21 bits 
 
 [Bitmain Crypto ASIC Kacha Ọhụrụ Nwere Ike Ịgụpụta Zcash (CoinDesk, Mee 2018)](https://www.coindesk.com/markets/2018/05/03/bitmains-latest-crypto-asic-can-mine-zcash)
 
-[Ọrụ Zcash Foundation na Arụmụka Iguzogide ASIC Zcash (Mee 2018, echekwara na ebe nchekwa)](https://web.archive.org/web/20180624193812/https://z.cash.foundation/blog/statement-on-asics/)
+[Ọrụ Zcash Foundation na Arụmụka Iguzogide ASIC Zcash (Mee 2018, echekwara na ebe nchekwa)](https://web.archive.org/web/20181229032543/https://z.cash.foundation/blog/statement-on-asics/)
 
 [Nkwupụta Ụlọ Ọrụ Zcash Banyere ASICs (Mee 2018)](https://zodl.com/zcash-company-statement-on-asics/)
 

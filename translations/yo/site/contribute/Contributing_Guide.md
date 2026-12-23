@@ -2,19 +2,16 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Ṣe àfikún sí ZecHub
-
-ZecHub ń ran àwọn ènìyàn lọ́wọ́ láti kọ́ nípa Zcash. Tí o bá ń ka ojú ìwé yìí, inú wa dùn gan-an pé o ń ronú láti fi kún un! Gbogbo àfikún tí o bá ṣe ni a ó fi hàn lórí rẹ̀ [zechub.wiki](https://www.zechub.wiki/) àti àwọn ìkànnì àwùjọ ZecHub mìíràn.
-
-### Àwọn olùkópa tuntun
-
-Láti gba àkópọ̀ ZecHub, ka ìwé ìròyìn yìí [KAA](https://github.com/ZecHub/zechub/blob/main/README.md).
+# Ṣíṣe Àfikún sí ZecHub
 
 
-### Bibẹrẹ
+## Ní ṣókí
 
-ZecHub lo GitHub lati ṣakoso ilowosi agbegbe. Ti o ba jẹ tuntun si GitHub, maṣe ṣe aniyan! A yoo ṣe apejuwe bi o ṣe le kopa gẹgẹbi oluṣowo agbegbe si ZecHub. A san awọn imọran ni ZEC ti a daabobo fun ilowosi ti a gba. Awọn iye ere ko wa ni ZEC — wo [Báwo ni a ṣe ṣètò àwọn ẹ̀bùn](#how-rewards-are-set)Nínú ìtọ́sọ́nà yìí, ìwọ yóò rí àkópọ̀ ìṣiṣẹ́ àfikún láti ṣí ìsọ̀rọ̀ kan, ṣíṣẹ̀dá ìbéèrè ìfàsẹ́yìn (PR), ṣíṣe àtúnyẹ̀wò, àti sísopọ̀ PR pọ̀.
-
+- ZecHub ń ran àwọn ènìyàn lọ́wọ́ láti kọ́ nípa Zcash. Àwọn àfikún máa ń hàn lórí [zechub.wiki](https://zechub.wiki/) àti lórí àwọn ikanni àwùjọ ZecHub.
+- O lè kọ tàbí ṣàtúnṣe àwọn ojúewé wiki, túmọ̀ àwọn ojúewé, kọ Ìwé ìròyìn (newsletter), ṣe fídíò, ṣe àwòrán tàbí kọ Àwọn Irinṣẹ́ (tools).
+- A máa ń fúnni ní ẹ̀bùn fún iṣẹ́ tí a gbà ní ZEC Tí a dáàbò bò (shielded). Iye náà máa ń tẹ̀lé [ìlànà iye ẹ̀bùn iṣẹ́](https://bounties.zechub.wiki/docs/bounty-amounts), kì í ṣe iye ZEC tí a ti pinnu tẹ́lẹ̀.
+- Iṣẹ́ máa ń wáyé lórí GitHub: ṣí ìṣòro kan tàbí ìbéèrè àfikún (PR), lẹ́yìn náà ni olùtọ́jú ṣe àyẹ̀wò rẹ̀.
+- Tẹ̀lé [ìtọ́nisọ́nà ara ìkọ̀wé](/contribute/style-guide), kí o sì dara pọ̀ mọ́ [àwọn ìjápọ̀ àwùjọ](/zcash-community/community-links) kí o tó bẹ̀rẹ̀.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -27,66 +24,49 @@ ZecHub lo GitHub lati ṣakoso ilowosi agbegbe. Ti o ba jẹ tuntun si GitHub, m
   />
 </div>
 
+## Bí o ṣe lè ṣe àfikún
 
-### Darapọ̀ mọ́ ìjíròrò náà
+1. **Dára pọ̀ mọ́ ìjíròrò náà.** Dára pọ̀ mọ́ [Discord](https://discord.gg/zcash), wá àpéjọ àti àwọn ikanni mìíràn nínú [àwọn ìjápọ̀ àwùjọ](/zcash-community/community-links), kí o sì sọ ohun tí o fẹ́ ṣiṣẹ́ lé lórí.
+2. **Ka àkótán náà.** [README](https://github.com/ZecHub/zechub/blob/main/README.md) ṣàlàyé bí a ṣe ṣètò iṣẹ́ náà.
+3. **Yan iṣẹ́ kan.** Ṣàyẹ̀wò àwọn iṣẹ́ tí a kò tíì parí lórí [ZEC Bounties](https://bounties.zechub.wiki/), àwọn [ZecHubìṣòro](https://github.com/ZecHub/zechub/issues) tàbí àwọn [ZecHubìṣòro Wiki](https://github.com/ZecHub/zechub-wiki/issues), tàbí dábàá èrò tirẹ.
+4. **Ṣe àyípadà rẹ, kí o sì ṣí PR kan.** Tẹ̀lé [ìtọ́nisọ́nà ara ìkọ̀wé](/contribute/style-guide). Lo ojúewé tó wà ní apá kan náà gẹ́gẹ́ bí àpẹẹrẹ ètò.
+5. **Dáhùn sí àtúnyẹ̀wò.** Olùtọ́jú máa ṣe àkópọ̀ PR náà nígbà tó bá ti ṣe tán, tàbí ó máa dábàá àwọn àtúnṣe nínú PR náà. Béèrè ní ikanni #zechub lórí [Discord](https://discord.gg/zcash) bí o bá nílò ẹni tó máa ṣe àtúnyẹ̀wò.
 
-Ni akọkọ, darapọ mọ ibaraẹnisọrọ naa ninu wa [àwọn ìjápọ̀ àwùjọ](https://zechub.wiki/zcash-community/community-links).
+Bí o bá ṣẹ̀ṣẹ̀ ń bẹ̀rẹ̀ sí í lo GitHub, fídíò tó wà lókè yìí ṣàlàyé gbogbo ìgbésẹ̀ láti ṣí ìṣòro títí dé ṣíṣe àkópọ̀ PR.
 
-### Àwọn Ìtọ́sọ́nà Àṣà
+## Ohun tí o lè ṣe àfikún sí
 
-Èyíkéyìí àfikún sí ZecHub yẹ kí ó tẹ̀lé [Itọsọna ara ZecHub](https://zechub.wiki/contribute/style-guide)Èyí ní àwọn wiki, àwọn ìwé àti àwọn akoonu ìkànnì àwùjọ nínú.
+| Àfikún | Ohun tó jẹ́ | Bí o ṣe lè bẹ̀rẹ̀ |
+| --- | --- | --- |
+| Iṣẹ́ ìdàgbàsókè | Iṣẹ́ tí a fọwọ́ sí tó ń ṣèrànwọ́ láti kọ́ ètò àyíká Zcash, bíi wiki, àwọn Àpò Owó (wallets) tàbí àwọn àpù | Yan iṣẹ́ kan lórí [ZEC Bounties](https://bounties.zechub.wiki/) tàbí dábàá ọ̀kan |
+| Wiki: ojúewé tuntun | Ohun èlò ìkọ́ni nípa Zcash, Àpẹẹrẹ Ìlò ZEC, àwọn ìtọ́sọ́nà fún àwọn olùlò tuntun, àwùjọ àti ètò àyíká, àti Àwọn Irinṣẹ́ Àṣírí (privacy) | Ṣàyẹ̀wò àwọn àlàfo tó wà nínú wiki, lẹ́yìn náà ṣí PR kan sí ibi ìpamọ́ kóòdù |
+| Wiki: ìtumọ̀ | Túmọ̀ ojúewé tó ti wà sí èdè rẹ | Wo [àwọn àkọsílẹ̀ ìmúdójúìwọ̀n ìtumọ̀](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) |
+| Wiki: àtúnṣe tàbí ìgbésọ́ | Ṣàtúnṣe gbólóhùn tí kò bá ti wà ní ìgbà, àṣìṣe ìkọ̀wé tàbí ìjápọ̀ tí kò ṣiṣẹ́ | Lo ìjápọ̀ àtúnṣe tó wà ní ìsàlẹ̀ ojúewé náà, kí o sì fi PR kan ránṣẹ́ |
+| Ìwé ìròyìn: àtẹ̀jáde tuntun | Kọ Ìwé ìròyìn ètò àyíká tó máa ń jáde lọ́sọ̀ọ̀sẹ̀ | Fi ìránṣẹ́ ránṣẹ́ sí àwọn olóòtú ní #zecweekly lórí [Discord](https://discord.gg/zcash), lẹ́yìn náà tẹ̀lé [àwọn ìtọ́ni Ìwé ìròyìn](/contribute/zecweekly-newsletter) |
+| Ìwé ìròyìn: ìtumọ̀ | Túmọ̀ Ìwé ìròyìn náà sí èdè rẹ | Sọ èdè náà àti ikanni tí o fẹ́ tẹ̀ ẹ́ jáde fún ẹgbẹ́ náà |
+| Àwọn fídíò ìtọ́sọ́nà | Àwọn ìtọ́sọ́nà lórí àwọn àpù Zcash | Ṣí PR kan sí zechub/tutorials tàbí fi fídíò náà ránṣẹ́ sí #video-content lórí [Discord](https://discord.gg/zcash) |
+| Pódíkáàsì tàbí ètò | Ètò ìròyìn, pódíkáàsì tàbí ọ̀rọ̀ àsọyé | Ṣàlàyé èrò náà ní #video-content lórí [Discord](https://discord.gg/zcash). Àwọn ẹ̀bùn tó tóbi nílò àbá DAO |
+| Àwọn àfikún iṣẹ́ ọnà | Àwọn fídíò kúkúrú, GIF, memes, àwọn àwòrán kékeré àkọlé | Tẹ̀lé ìtọ́nisọ́nà ara ìkọ̀wé, kí o sì béèrè ní #design lórí [Discord](https://discord.gg/zcash) |
 
-### Àwọn ọ̀nà tí o lè gbà ṣe àfikún
+Ṣé o ní èrò mìíràn? Sọ fún ẹgbẹ́ náà ní #general lórí [Discord](https://discord.gg/zcash), DAO sì lè pinnu bóyá yóò ṣe àtìlẹ́yìn fún un.
 
-ZecHub jẹ́ iṣẹ́ àgbékalẹ̀ àwùjọ tí ó ní èrò láti pèsè ìrànlọ́wọ́ àti àwọn ohun èlò fún àwọn olùlò àti àwọn olùgbékalẹ̀ Zcash. Ọ̀pọ̀lọpọ̀ ọ̀nà ló wà láti fi kún ZecHub, títí bí kíkọ ìwé ìròyìn ọ̀sọ̀ọ̀sẹ̀ wa, ṣíṣe àfikún sí ìpìlẹ̀ ìmọ̀ wa, tàbí ṣíṣe ìrànlọ́wọ́ pẹ̀lú àwọn iṣẹ́ ìdàgbàsókè.
+## Àwọn ojúewé Wiki
 
-Àwọn wọ̀nyí ni irú àfikún tí ZecHub ń gbà lọ́wọ́lọ́wọ́:
+Wiki náà ní:
 
-### Báwo ni a ṣe ṣètò àwọn ẹ̀bùn
+- Zcash àti àwọn ìmọ̀ ẹ̀rọ tó jẹ mọ́ ọn
+- Àpẹẹrẹ Ìlò ZEC
+- Àwọn ìtọ́sọ́nà fún àwọn olùlò tuntun
+- Àwùjọ àti ètò àyíká Zcash
+- Ètò àyíká Àṣírí àti Àwọn Irinṣẹ́
 
-A máa ń san owó ìtanràn pẹ̀lú ZEC. Àwọn nọ́mbà ZEC tí wọ́n máa ń wà ní àkọlé ìsàlẹ̀ yìí jẹ́ àwòrán ìtàn pẹ̀lú owó ZEC/USD àtijọ́. Má ṣe kà wọ́n sí owó ìtanràn lọ́wọ́lọ́wọ́.
+Nígbà tí o bá ń kọ tàbí yí ojúewé kan padà, tẹ̀lé [ìtọ́nisọ́nà ara ìkọ̀wé](/contribute/style-guide): bẹ̀rẹ̀ pẹ̀lú àkótán ṣókí, tọ́ka sí orísun àwọn ẹ̀sùn rẹ, kí o sì yẹra fún àwọn ọ̀rọ̀ bíi “tó ṣẹ̀ṣẹ̀ jáde” tàbí “tí a ṣe àtúnṣe rẹ̀ kẹ́yìn”, tí kò ní pẹ́ di àtijọ́.
 
-Bawo ni a ṣe yan iye kan:
+A máa ń tọpinpin àwọn ìtumọ̀ ojúewé wiki ní ìfiwéra pẹ̀lú orísun Gẹ̀ẹ́sì wọn nípasẹ̀ fáìlì àfihàn hash orísun. [Àwọn àkọsílẹ̀ ìmúdójúìwọ̀n ìtumọ̀](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) ṣàlàyé bí a ṣe ń ṣàwárí àwọn ìtumọ̀ tó ti di àtijọ́, ìlànà ìmúdójúìwọ̀n àti ìmúdájú àwọn ọ̀rọ̀ tí a dáàbò bò. ZecHubIye ìtumọ̀ tó pọ̀jù lọ ní àgbáyé jẹ́ ojúewé 10 lọ́sọ̀ọ̀sẹ̀.
 
-1. So iṣẹ naa pọ mọ akoko USD kan ninu [eto imulo iye ẹbun](https://bounties.zechub.wiki/docs/bounty-amounts).
-2. Yan ibi-afẹde kan ninu ẹgbẹ yẹn — kii ṣe oke laifọwọyi.
-3. Ṣe iyipada ni aaye ZEC/USD gbogbogbo ki o tẹ ZEC sii lori ẹbun naa:
+## Àwọn fídíò ìtọ́sọ́nà
 
-```
-zec_to_enter = usd_target / zec_usd_spot
-```
-
-Yípo sí àwọn ibi onípele mẹ́rin. Fáìlì ìlànà náà ni orísun òtítọ́ kan ṣoṣo. Tí ojú ìwé yìí àti fáìlì náà bá tako ara wọn, ìlànà náà ló máa borí.
-
-Iṣẹ́ tí a sanwó fún ni a kọ sí orí [ZEC Bounties](https://bounties.zechub.wiki/).
-
-<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
-  <iframe
-    className="w-full h-full"
-    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
-    title="ZecBounties Explained | Earn ZEC by Contributing"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowFullScreen
-    loading="lazy"
-  />
-</div>
-
-Awọn ipo mẹta ti ko jọra:
-
-1. **Ti dapọ** — a gba PR sinu ibi ipamọ naa.
-2. **Ẹ̀bùn tí a fọwọ́ sí** — olùgbọ̀wọ́ tàbí DAO gbà pé ó yẹ kí a san ẹ̀bùn náà, àti ìwọ̀n rẹ̀.
-3. **Sanwo** — ZEC dé Unified Address.
-
-Àfikún tí a bá ṣọ̀kan kò fọwọ́ sí èrè náà fúnra rẹ̀. Èrè tí a fọwọ́ sí kì í ṣe ìsanwó tí a ti parí.
-
-#### Iṣẹ́ Olùdàgbàsókè
-
-Iṣẹ́ ìdàgbàsókè èyíkéyìí tí a fọwọ́ sí tí ó ń ran lọ́wọ́ láti kọ́ ètò-ẹ̀rọ Zcash. Èyí lè ní wiki wa, àwọn àpò owó tuntun, tàbí èyíkéyìí ohun èlò tí o lè ronú nípa rẹ̀.
-
-#### Awọn ẹkọ Zcash (fidio)
-
-Eyi ni apẹẹrẹ ikẹkọ ni isalẹ:
-
+A gbà àwọn ìtọ́sọ́nà lórí àwọn àpù Zcash. Tí fídíò kan bá tẹ̀lé àwọn ìlànà náà, ZecHub máa tẹ̀ ẹ́ jáde, yóò sì fún ọ ní ẹ̀bùn. Èyí ni àpẹẹrẹ kan:
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -99,70 +79,51 @@ Eyi ni apẹẹrẹ ikẹkọ ni isalẹ:
   />
 </div>
 
-Ṣẹ̀dá kí o sì pín àwọn ẹ̀kọ́ lórí àwọn ohun èlò Zcash kí o sì gba ẹ̀bùn. Fi PR ránṣẹ́ sí zechub/tutorials tàbí fi fídíò ránṣẹ́ sí ikanni #video-content ní Discord. Tí fídíò bá bá àwọn ìlànà wa mu, a ó fi ránṣẹ́ sí ọ, a ó sì fún ọ ní ìmọ̀ràn.
+## Àwọn ẹ̀bùn
 
-#### ZecHub Wiki - ojú ìwé wiki tuntun tí a tẹ̀ jáde
+A máa ń san ẹ̀bùn ní ZEC Tí a dáàbò bò. Ẹ̀bùn náà kì í ṣe iye ZEC tí a ti pinnu tẹ́lẹ̀.
 
-Ojú òpó wẹ́ẹ̀bù wiki wa n pese àwọn ohun èlò ẹ̀kọ́ Zcash ní ọ̀nà tí ó rọrùn tí ó sì ṣeé jẹ. Zcash jẹ́ ìmọ̀ ẹ̀rọ tí ó ti ní ìlọsíwájú gidigidi pẹ̀lú àwùjọ tí ó ní ìtara, nítorí náà àwọn ìwé àkọsílẹ̀ míràn ṣì wà tí a nílò láti kọ́. Góńgó wa ni láti kọ́ àwọn ìwé àkọsílẹ̀ lórí:
+1. **Fi iṣẹ́ náà wé** àárín iye USD kan nínú [ìlànà iye ẹ̀bùn iṣẹ́](https://bounties.zechub.wiki/docs/bounty-amounts).
+2. **Yan iye àfojúsùn kan** láàárín àárín yẹn. Kì í ṣe iye tó ga jù lọ ní gbogbo ìgbà.
+3. **Ṣírò iye pàṣípààrọ̀** nípa lílo iye ọjà ZEC/USD tó wà fún gbogbo ènìyàn, kí o sì tẹ iye ZEC náà sínú ẹ̀bùn iṣẹ́ náà.
 
 ```
-- Zcash and its related technologies
-- ZEC (Zcash currency) Use cases
-- New User Guides
-- Zcash Community and Ecosystem
-- Privacy Ecosystem & Tools
+zec_to_enter = usd_target / zec_usd_spot
 ```
 
-Àwọn agbègbè wọ̀nyí gbòòrò gan-an, nítorí náà ọ̀pọ̀lọpọ̀ nǹkan ló wà láti ṣiṣẹ́. Tí o bá fẹ́ ìmísí, wo ìwádìí wa lórí ayélujára [ojú òpó wiki-docs](https://zechub.wiki/) kí o sì wo ohun tí ó kù. Nígbà tí o bá ti pinnu ohun tí o fẹ́ kọ, bẹ̀rẹ̀ sí í ṣe àwọn àtúnṣe rẹ kí o sì kọ́ bí a ṣe ń fi PR ránṣẹ́ sí ibi ìpamọ́ ZecHub. Gbogbo àwọn ìwé wa ni a ṣẹ̀dá tí a sì ń tọ́jú nínú ibi ìpamọ́ yìí. Tẹ̀lé [Itọsọna ara ZecHub](https://zechub.wiki/contribute/style-guide) Nígbà tí o bá ń kọ ojú ìwé wiki kan, kí o sì lo ojú ìwé kan tí ó wà ní apá kan náà gẹ́gẹ́ bí ìtọ́kasí ìṣètò. Lẹ́yìn tí o bá fi ìfìwéránṣẹ́ ránṣẹ́, jọ̀wọ́ fi ìránṣẹ́ ránṣẹ́ sí @dismad, @squirrel, tàbí @vito ní apá #zechub ti discord, wọn yóò sì ṣe àtúnyẹ̀wò ìfìwéránṣẹ́ ìfìwéránṣẹ́ rẹ àti ìdàpọ̀ rẹ tí ó bá ti ṣetán láti fi kún ojú ìwé náà. Tí a bá dapọ̀ mọ́ ọn, wọn yóò fi ìwé náà kún ojú ìwé ZecHub. Tí ìwé náà kò bá ti ṣetán, wọn yóò dábàá àtúnṣe fún ọ nínú ìfìwéránṣẹ́ ìfìwéránṣẹ́.
+Yí iye náà ká sí ibi ìdá mẹ́rin. Fáìlì ìlànà náà ni orísun òtítọ́. Bí ojúewé yìí àti fáìlì yẹn kò bá fara mọ́ra, ìlànà náà ló máa borí. A ṣe àkójọ àwọn iṣẹ́ tí a ti sanwó fún lórí [ZEC Bounties](https://bounties.zechub.wiki/).
 
-#### ZecHub Wiki - oju-iwe wiki ti a tumọ
+<div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
+  <iframe
+    className="w-full h-full"
+    src="https://www.youtube.com/embed/Lb5Bvl1GkRQ"
+    title="ZecBounties Explained | Earn ZEC by Contributing"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowFullScreen
+    loading="lazy"
+  />
+</div>
 
-Ète ZecHub's ni láti pèsè ibùdó ẹ̀kọ́ tí ó ṣí sílẹ̀ tí ẹnikẹ́ni nínú àwùjọ Zcash lè kópa sí. Ọ̀kan lára àwọn àṣeyọrí ńlá tí ibùdó náà ní ni rírí àwọn ọmọ ẹgbẹ́ àwùjọ tí wọ́n ń túmọ̀ àwọn ohun èlò ZecHub sí èdè ìbílẹ̀ wọn.
+Àwọn ipò mẹ́ta yìí kì í ṣe ohun kan náà:
 
-Àkíyèsí: Ààlà ìwọ̀n ìtumọ̀ ojú ìwé ZecHub kárí ayé jẹ́ ojú ìwé mẹ́wàá fún ọ̀sẹ̀ kan.
+1. **A ti ṣe àkópọ̀.** A ti gba PR náà sínú ibi ìpamọ́ kóòdù.
+2. **A ti fọwọ́ sí ẹ̀bùn náà.** Olùgbọ́wọ́ tàbí DAO gbà pé ẹ̀bùn yẹ kí a san, ó sì pinnu iye rẹ̀.
+3. **A ti sanwó.** ZEC dé sí àdírẹ́sì ìṣọ̀kan Tí a dáàbò bò rẹ.
 
-Àwọn ojú ìwé àdúgbò tí a ṣètò lábẹ́ `translations/<locale>/site/` Wọ́n ń tọ́pasẹ̀ wọn sí orísun Gẹ̀ẹ́sì wọn nípasẹ̀ ìwé àfọwọ́kọ orísun-ìwé [ìtúmọ̀/README-sync.md](https://github.com/ZecHub/zechub/blob/main/translation/README-sync.md) fún wíwá ìdúróṣinṣin, ìṣiṣẹ́ ìṣiṣẹ́pọ̀, àti ìfọwọ́sowọ́pọ̀ àwọn ọ̀rọ̀ ààbò.
+Àfikún tí a ṣe àkópọ̀ kò túmọ̀ sí pé a ti fọwọ́ sí ẹ̀bùn fún un, ẹ̀bùn tí a sì ti fọwọ́ sí kò túmọ̀ sí pé a ti parí Ìsanwó náà.
 
-#### ZecHub Wiki - ṣe àtúnṣe sí ìwé àkọsílẹ̀ tó wà tẹ́lẹ̀
+Láti gba owó tí a bá san jáde, kún fọ́ọ̀mù ìkéde olùkópa pẹ̀lú orúkọ rẹ àti Àdírẹ́sì Kírípítò Tí a dáàbò bò. Wo [Ràn wá lọ́wọ́ láti kọ́ ZecHub](/contribute/help-build-zechub) fún fọ́ọ̀mù náà.
 
-Nígbà míìrán, àwọn ìwífún wa nínú àwọn ìwé náà kì í péye. Ó dára. Ìdí nìyẹn tí a fi ń ṣe wọ́n ní orísun-ìmọ̀! Tí o bá rí ohun kan tí ó nílò àtúnṣe nínú ìwé ìròyìn wiki, jọ̀wọ́ lọ sí ìsàlẹ̀ ìwé ìròyìn náà (tí ó so mọ́ ojú ìwé GitHub rẹ̀) kí o sì dábàá àtúnṣe nípasẹ̀ PR.
+## Àwọn àṣìṣe tó wọ́pọ̀
 
-#### ZecHub Wiki - ìjápọ̀ tí ó ti fọ́ tí a ti ṣe àtúnṣe
+- **Bíbẹ̀rẹ̀ iṣẹ́ kí o tó béèrè.** Sọ ohun tí o fẹ́ kọ lórí [Discord](https://discord.gg/zcash) kí ènìyàn méjì má bàa ṣe ojúewé kan náà.
+- **Ṣíṣe àdàkọ àwọn àlàyé tó máa ń yí padà.** Fi ìjápọ̀ sí orísun òṣìṣẹ́ dípò kí o lẹ̀ mọ́ àwọn ẹ̀dà tàbí iye owó.
+- **Rí pé a ti sanwó fún PR tí a ṣe àkópọ̀.** Ṣàyẹ̀wò àwọn ipò mẹ́ta tó wà lókè.
+- **Fo ìtọ́nisọ́nà ara ìkọ̀wé kọjá.** Àwọn olùṣàyẹ̀wò yóò ní kí o tún un ṣe.
 
-Tí o bá rí i pé ìjápọ̀ kan ti bàjẹ́, tàbí ohun pàtàkì kan ti kọ lọ́nà tí kò tọ́, jọ̀wọ́ lọ sí ìsàlẹ̀ ìwé náà (èyí tí ó so mọ́ ojú ìwé GitHub rẹ̀) kí o sì dábàá ìyípadà náà nípasẹ̀ PR.
+## Àwọn ojúewé tó jọ mọ́ ọn
 
-#### Ìwé Ìròyìn - àtúnse tuntun
-
-A n ṣe iwe iroyin osẹ-ọsẹ ti eto-ẹda. Eyi jẹ ọna ti o rọrun lati kopa! Iwe iroyin naa n jade ni gbogbo ọjọ Jimọ tabi Satidee. Ti o ba fẹ kọ iwe iroyin kan, fi ifiranṣẹ ranṣẹ si @squirrel ni apakan #zecweekly ti Discord lati jẹ ki wọn mọ.
-
-Lẹ́yìn tí o bá ti ṣe èyí tán, o lè lọ sí [apakan iwe iroyin ti ibi ipamọ yii](/newsletter/newsletterbasics.md) kí o sì fi ìbéèrè ìfàsẹ́yìn ránṣẹ́ láti ṣẹ̀dá àtúnse tuntun ti ìwé ìròyìn náà. Jọ̀wọ́ tẹ̀lé ìlànà tí a lò nínú èyí [awoṣe](/newsletter/newslettertemplate.md).
-
-Lẹ́yìn tí o bá ṣe èyí, @squirrel tàbí (nínú Discord) yóò rí i pé àtúnṣe tuntun ìwé ìròyìn rẹ wà, wọn yóò sì ṣe àtúnyẹ̀wò rẹ̀, lẹ́yìn náà wọn yóò dapọ̀ mọ́ ibi ìkópamọ́ náà. Lẹ́yìn tí wọ́n bá ti dapọ̀ mọ́ ọn, wọn yóò gba àkóónú náà, wọn yóò sì fi ránṣẹ́ nípasẹ̀ Substack.
-
-#### Ìwé Ìròyìn - ìtumọ̀
-
-Lọ́wọ́lọ́wọ́, a ní àwọn àtúnṣe ní èdè Spanish, Portuguese àti Russian. Àwọn àtúnṣe tí a túmọ̀ ni a gbé sórí àwọn ìkànnì wọn, a sì ń ṣe gbogbo ohun tí a lè ṣe láti mú wọn pọ̀ sí i nípasẹ̀ ZecHub social.
-
-Tí o bá fẹ́ túmọ̀ ìwé ìròyìn náà sí èdè àdúgbò rẹ, jẹ́ kí a mọ ọ̀nà tí o máa pín in àti èdè tí o máa fi gbé ìwé ìròyìn náà jáde, kí a lè ṣètò ìtújáde rẹ̀.
-
-#### Podcast - ìṣẹ̀lẹ̀ tí a gbé sórí àwọn ẹgbẹ́ àwùjọ ZecHub
-
-Ṣé o ní èrò fún ètò ìròyìn, podcast, ìjíròrò Twitter, tàbí àwọn nǹkan míìrán lórí fídíò/ohùn? Sọ fún wa nínú Discord #video-content, a ó sì sọ̀rọ̀.
-
-Èrè fún irú àkóónú yìí pọ̀ díẹ̀, nítorí náà, a gbọ́dọ̀ fi àbá kan sílẹ̀ fún DAO ZecHub's kí a tó fọwọ́ sí owó tí a ná.
-
-#### Àwọn ìfìwéránṣẹ́ lórí ìkànnì àwùjọ oníṣẹ̀dá
-
-A fẹ́ àwọn àkóónú tuntun tó wúni lórí fún àwọn ìkànnì àwùjọ wa. Àwọn fídíò kúkúrú, àwọn GIF, àwọn àwòrán meme, àti àwọn ìfìwéránṣẹ́ ìṣẹ̀dá mìíràn ni a gbà nígbà tí wọ́n bá báramu [Itọsọna ara ZecHub](https://zechub.wiki/contribute/style-guide)Iwọn èrè tẹ̀lé [eto imulo iye ẹbun](https://bounties.zechub.wiki/docs/bounty-amounts).
-
-O tun le ṣe awọn aworan kekere fun iwe iroyin ati podcast wa. Ti o ba ni talenti oniru, fi ifiranṣẹ ranṣẹ si wa ni #design lori Discord.
-
-#### Àwọn èrò míìrán? Jẹ́ kí a mọ̀!
-
-Ṣé o ní àbá mìíràn? Sọ fún wa ní #gbogbogbò lórí Discord. A lè jíròrò rẹ̀ kí a sì rí i bóyá DAO ZecHub's yóò ṣètìlẹ́yìn fún un.
-
-### Láti Parí
-
-Jọ̀wọ́ má ṣe ṣiyèméjì láti bẹ̀rẹ̀ sí í kópa nínú ọ̀kan lára àwọn ìlànà tí a bọ̀wọ̀ fún jùlọ ní ilé iṣẹ́ náà. Ọ̀nà tó dára gan-an nìyí láti kópa nínú Zcash. Tí o bá ní ìbéèrè nípa ṣíṣe àfikún, jọ̀wọ́ jẹ́ kí a mọ̀ níbí [Discord](#join-the-conversation).
-
-O ṣeun!
+- [Ìtọ́nisọ́nà ara ìkọ̀wé](/contribute/style-guide): bí a ṣe ń kọ̀wé fún ZecHub
+- [Ràn wá lọ́wọ́ láti kọ́ ZecHub](/contribute/help-build-zechub): àwọn ọ̀nà mìíràn láti ṣèrànwọ́ àti fọ́ọ̀mù olùkópa
+- [ZecHub DAO](/contribute/zechub-dao): bí a ṣe ń ṣe àwọn ìpinnu ìnáwó
+- [Àwọn ìjápọ̀ àwùjọ](/zcash-community/community-links): Discord, àpéjọ àti àwọn ikanni mìíràn

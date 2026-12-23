@@ -14,8 +14,8 @@ Mfumo ulipitia mabadiliko makubwa mwaka 2026. zcashd, ambayo iliendesha mtandao 
 | Tabaka | Cha kutumia | Anza na |
 |:--|:--|:--|
 | Full node | Zebra au Zakura | [Kitabu cha Zebra](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
-| Pochi [wallet] ya full node | Zallet, katika beta | [Kitabu cha Zallet](https://zcash.github.io/zallet/) |
-| Seva ya pochi nyepesi | Zaino au lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Pochi ya full node | Zallet, katika beta | [Kitabu cha Zallet](https://zcash.github.io/zallet/) |
+| Seva za pochi nyepesi | Chaguo nyingi | [Ukurasa wa Lightwallet](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Maktaba za pochi | Crates za librustzcash | [librustzcash](https://github.com/zcash/librustzcash) |
 | Simu | SDK za Android na iOS | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Uainishaji | Uainishaji wa itifaki na ZIP | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ Kwa kriptografia ya msingi, soma [Kitabu cha halo2](https://zcash.github.io/halo
 
 ## Testnet
 
-Testnet ni mnyororo tofauti wenye sarafu zisizo na thamani, zinazoitwa TAZ. Zebra na Zakura zote zinaweza kuendeshwa dhidi yake, na [mwongozo wa testnet](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) unaeleza usanidi wa node.
+Testnet ni mnyororo tofauti wenye sarafu zisizo na thamani, zinazoitwa TAZ. Zebra na Zakura zote zinaweza kuendeshwa dhidi yake, na [mwongozo wa testnet](https://zechub.wiki/using-zcash/testnet) unaeleza usanidi wa node.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) ni kichunguzi kinachofanya kazi cha block za testnet, chenye mwenzake wa mainnet katika [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) ni kichunguzi kinachofanya kazi cha block za testnet kutoka ZecBlock (zamani CipherScan), chenye mwenzake wa mainnet katika [zecblock.com](https://zecblock.com/). [REST API](https://api.testnet.zecblock.com/v1/blocks) ya testnet na endpoint yake ya lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) zimeorodheshwa katika [ZecBlock README](https://github.com/Kenbak/zecblock#testnet).
 
-Kupata TAZ ndiyo sehemu ngumu, kwa sababu vyanzo vya sarafu za bure [faucets] vilivyounganishwa kutoka nyaraka za zamani vimeacha kujibu. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) ni chanzo cha sarafu za bure kinachoendeshwa na jamii ambacho huendesha “node, pochi na mchimbaji [miner] wake wenyewe”, hulipa “matone ya z2z ya faragha”, na huzuia madai kwa “thibitisho la kazi [proof of work] la kivinjari badala ya mtoa captcha”. Ni huria chini ya MIT. Kisipopatikana, uliza katika Zcash R&D Discord, jambo ambalo nyaraka za Zcash zenyewe zinapendekeza.
-
-## Nyaraka za jumla
-
-[Nyaraka za Zcash](https://zcash.readthedocs.io/en/latest/) bado ndicho chanzo kimoja chenye upana mkubwa zaidi, kikijumuisha dhana za itifaki, ujumuishaji na uchimbaji [mining]. Zisome kwa tahadhari. Zinawekewa matoleo kulingana na zcashd, kwa hiyo baadhi yake zinaeleza node ambayo haiendeshi tena, huku sehemu za itifaki na light client zikibaki muhimu. [Muundo wa Vitisho wa Programu ya Pochi ya Zcash](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) uliopo humo unafaa kusomwa kabla ya kubuni chochote kinachogusa faragha [privacy] ya mtumiaji.
-
-Ikiwa wewe ni mpya kwa blockchain kwa ujumla, [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) ndilo pendekezo la kawaida kwa misingi inayoshirikiwa, na linaweza kusomwa lote bila malipo. Halielezi miamala ya faragha.
+Tazama ukurasa wetu wa chanzo cha sarafu za bure kwa Kupata TAZ: [hapa](https://zechub.wiki/using-zcash/faucets)
 
 ## Vifaa vingine ambavyo wasanidi programu wametaja
 
 [Arti](https://docs.rs/arti/latest/arti/) ni utekelezaji wa Rust wa Tor, unaotumiwa na zcash_client_backend kuelekeza trafiki ya pochi. [Tailscale](https://github.com/tailscale/tailscale) hutajwa kwa kuunganisha kwenye node unayoendesha mwenyewe. [warp2](https://github.com/hhanh00/warp2) ni utekelezaji wa usawazishaji wa haraka wa Hanh, ingawa haujasasishwa tangu 2023.
 
 Ikiwa unaunda kwa kutumia wakala wa uandishi wa msimbo wa AI, [Zcash Ujuzi wa Wakala](/guides/zcash-agent-skills) unaeleza Zcash Labs' zcash-skills: madokezo kuhusu mkusanyiko wa sasa (Zakura, Ironwood, light clients, zcash.js) ambayo wakala husoma kabla ya kuandika msimbo. Linganisha tarehe zao zilizoidhinishwa na kurasa za maboresho ya mtandao.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) ina ZIP vekta 320 za majaribio ya anwani za TEX, zikiwemo ingizo batili ambazo vichanganuzi huzikosea, pamoja na kodeki ya marejeleo (MIT).
 
 ## Jamii na matukio
 
@@ -106,4 +102,4 @@ Zimehifadhiwa kwa sababu makala za zamani zinaunganisha kwazo, na kwa sababu bad
 
 Ikiwa una rasilimali ya kuongeza, au unaona kitu hapa ambacho kimepitwa na wakati, fungua issue au pull request. Timu hazina uwezo kila wakati wa kuweka kila kitu kikiwa cha sasa, na kuripoti ulichokutana nacho husaidia kuelekeza miongozo.
 
-**Ilisasishwa mwisho:** Agosti 2026
+**Ilisasishwa mwisho:** Desemba 2026

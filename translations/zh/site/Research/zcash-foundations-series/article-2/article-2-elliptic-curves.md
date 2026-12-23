@@ -6,10 +6,10 @@
 ### 由曲线上的点构成的单向通道 [one-way street]
 
 > **系列：** *Zcash 从第一性原理出发*。**文章 2：椭圆曲线**
-> **读者：** 新手。我们只假设你了解 [文章 1（有限域）](article-1-finite-fields.md)：围绕一个质数取模循环的算术。不需要其他背景知识。
+> **读者：** 新手。我们只假设你了解 [文章 1（有限域）](../article-1/article-1-finite-fields)：围绕一个质数取模循环的算术。不需要其他背景知识。
 > **你将收获：** 对椭圆曲线、使其有用的"陷门"，以及 Zcash 如何将它们转化为密钥和 commitments 的直观且正确的理解。
 
-[文章 1](article-1-finite-fields.md) 为我们提供了完美的算术游乐场：有限域 [finite field]。但域本身只是数字。为了构建 [文章 0](article-0-shielded-transaction.md) 中的密钥和"密封信封"，Zcash 需要一种具有特殊单向难度的对象：正向计算容易，逆向几乎不可能。这个对象就是**椭圆曲线 [elliptic curve]**。本文将从头开始构建它，先讲直觉，再讲代数。
+[文章 1](../article-1/article-1-finite-fields) 为我们提供了完美的算术游乐场：有限域。但域本身只是数字。为了构建 [文章 0](../article-0/article-0-shielded-transaction) 中的密钥和"密封信封"，Zcash 需要一种具有特殊单向难度的对象：正向计算容易，逆向几乎不可能。这个对象就是**椭圆曲线**。本文将从头开始构建它，先讲直觉，再讲代数。
 
 ---
 
@@ -224,6 +224,6 @@ Commitment  =  v.G  +  r.H
 
 ### 下一篇
 
-**文章 3：哈希与 commitments：**我们将正式揭开"魔法密封信封"。你现在已经看到了从曲线点构建 commitment 的一种方式；接下来我们将探讨隐藏性和绑定性真正意味着什么，认识哈希函数，并将两者与锚定每笔 Zcash 支付的 note commitments 联系起来。
+**文章 3：哈希与 commitments：**我们将正式揭开"魔法密封信封"。你现在已经看到了从曲线点构建 commitment 的一种方式；接下来我们将探讨隐藏性和绑定性真正意味着什么，认识哈希函数，并将两者与锚定每笔 Zcash payment 的 note commitments 联系起来。
 
 *属于* Zcash 从第一性原理出发 *系列，面向 [ZecHub](https://zechub.org)。采用 CC BY-SA 4.0 许可。*

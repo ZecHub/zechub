@@ -13,9 +13,9 @@ Nuwo ƒe ɖoɖo trɔ keŋkeŋ le 2026 me. zcashd, si nɔ ɣaɣla dzesi ŋɔŋlɔ
 
 | Akpa | Nu si nàtsɔ | Dze egɔme kple |
 |:--|:--|:--|
-| Ɣaɣla dzesi ŋɔŋlɔ blibo [Full node] | Zebra alo Zakura | [The Zebra Book](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
-| Ɣaɣla dzesi ŋɔŋlɔ blibo ƒe gakotoku [wallet] | Zallet, le beta me | [The Zallet Book](https://zcash.github.io/zallet/) |
-| Gakotoku ƒe nyatakaka si hiã ƒe mɔ [Light wallet server] | Zaino alo lightwalletd | [Zaino](https://github.com/zingolabs/zaino), [lightwalletd](https://github.com/zcash/lightwalletd) |
+| Ɣaɣla dzesi ŋɔŋlɔ blibo | Zebra alo Zakura | [The Zebra Book](https://zebra.zfnd.org/), [zakura.com](https://zakura.com/) |
+| Ɣaɣla dzesi ŋɔŋlɔ blibo ƒe gakotoku | Zallet, le beta me | [The Zallet Book](https://zcash.github.io/zallet/) |
+| Gakotoku ƒe nyatakaka si hiã ƒe mɔ ƒuƒoƒo | Nu geɖewo li | [Lightwallet page](https://zechub.wiki/zcash-tech/lightwallet-nodes) |
 | Gakotoku ƒe librarywo | librustzcash crates | [librustzcash](https://github.com/zcash/librustzcash) |
 | Mobile | Android kple iOS SDKs | [Android](https://github.com/zcash/zcash-android-wallet-sdk), [iOS](https://github.com/zcash/zcash-swift-wallet-sdk) |
 | Ŋlɔɖi | Protocol ƒe ŋlɔɖi kple ZIPs | [zips.z.cash](https://zips.z.cash) |
@@ -74,23 +74,19 @@ Na cryptography si le ete, xlẽ [The halo2 Book](https://zcash.github.io/halo2/
 
 ## Testnet
 
-Testnet nye ɖoɖonu bubu aɖe si me ga si me asixɔxɔ le o le, eye woyɔe be TAZ. Zebra kple Zakura ate ŋu awɔ dɔ kplee, eye [testnet guide](https://zcash.readthedocs.io/en/latest/rtd_pages/testnet_guide.html) ƒo nu tso ɣaɣla dzesi ŋɔŋlɔ ƒe ɖoɖo ŋu.
+Testnet nye ɖoɖonu bubu aɖe si me ga si me asixɔxɔ le o le, eye woyɔe be TAZ. Zebra kple Zakura ate ŋu awɔ dɔ kplee, eye [testnet guide](https://zechub.wiki/using-zcash/testnet) ƒo nu tso ɣaɣla dzesi ŋɔŋlɔ ƒe ɖoɖo ŋu.
 
-[testnet.zcashexplorer.app](https://testnet.zcashexplorer.app/) nye testnet ƒe gaɖoɖowo ƒuƒoƒe ƒe didimekpɔƒe si wɔa dɔ, eye mainnet ƒe nɔvia le [mainnet.zcashexplorer.app](https://mainnet.zcashexplorer.app/).
+[testnet.zecblock.com](https://testnet.zecblock.com/) nye testnet ƒe gaɖoɖowo ƒuƒoƒe ƒe didimekpɔƒe si wɔa dɔ tso ZecBlock (ŋkɔ xoxo CipherScan), eye mainnet nɔvia le [zecblock.com](https://zecblock.com/). Woŋlɔ testnet ƒe [REST API](https://api.testnet.zecblock.com/v1/blocks) kple lightwalletd (`lightwalletd.testnet.cipherscan.app:443`) le [ZecBlock README](https://github.com/Kenbak/zecblock#testnet) me.
 
-TAZ xɔxɔ nye akpa si sesẽ, elabena ga suewo nanaƒewo [faucet] siwo kadodo xoxowo ɖo ƒe adzɔ la megale gbɔna o. [zcashfaucet.jinolabs.xyz](https://zcashfaucet.jinolabs.xyz) nye ga suewo nanaƒe si hadɔa wɔ, si wɔa dɔ kple "eŋutɔ ƒe ɣaɣla dzesi ŋɔŋlɔ, gakotoku kple nukula [miner]", wòxena "ɣaɣla z2z drips", eye wòtsɔ "browser ƒe dɔ ƒe ɖaseɖigbalɛ [proof] ɖe teƒe be captcha vendor". Enye open source le MIT te. Ne mele asɔ o la, bia le Zcash R&D Discord me, elabena Zcash ƒe agbalẽwo ŋutɔe fia.
-
-## Agbalẽ gbogblɔ
-
-[Zcash Documentation](https://zcash.readthedocs.io/en/latest/) gale nye nyaƒoƒe ɖeka si gã wu, eye wòƒo nu tso protocol ƒe gɔmesese, integration kple nukuku [mining] ŋu. Xlẽe kple dzidzo. Woɖo eƒe version ɖe zcashd ŋu, eyata eƒe akpa aɖewo ƒo nu tso ɣaɣla dzesi ŋɔŋlɔ si megawɔ dɔ o, ke hã protocol kple nyatakaka si hiã ƒe mɔ ƒe akpawoe gale vi na. [The Zcash Wallet App Threat Model](https://zcash.readthedocs.io/en/latest/rtd_pages/wallet_threat_model.html) si le afima la le be nàxlẽ hafi nàɖo nu aɖe si kwa zãlawo ƒe ɣaɣla [privacy] ŋu.
-
-Ne wòle blockchainwo ƒe nya gbogblɔ me yeye la, [Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook) nye nu si wom tsɔa fia na ame geɖe na gɔmedzedze siwo wɔ ɖeka, eye wòle baɖa be woaxlẽe blibo. Menɔa ɣaɣla gaɖoɖowo ŋu o.
+Fia mía ƒe ga suewo nanaƒe ƒe axa la be nàxɔ TAZ: [afisia](https://zechub.wiki/using-zcash/faucets)
 
 ## Dɔwɔnu bubu siwo mɔ̃ ƒe ɖoɖoŋlɔlawo gblɔ
 
 [Arti](https://docs.rs/arti/latest/arti/) nye Rust ƒe Tor ƒe wɔwɔnu, si zcash_client_backend tsɔna tsɔa gakotoku ƒe trafik ɖe mɔ dzi. [Tailscale](https://github.com/tailscale/tailscale) va doa le ɣaɣla dzesi ŋɔŋlɔ si wò ŋutɔ nɔa dzi ƒe kadodo me. [warp2](https://github.com/hhanh00/warp2) nye Hanh ƒe sync kaba ƒe wɔwɔnu, gake wometrɔe tso 2023 o.
 
 Ne wò wɔ nusiwo kple AI code-ŋlɔla ƒe amedɔla, [ZcashAmedɔla ƒe Dɔwɔ Nunya](/guides/zcash-agent-skills) wɔ nuɖoɖo na Zcash Labs' zcash-skills: didiwo tso stack si le fifia (Zakura, Ironwood, nyatakaka si hiã ƒe mɔ [light clients], zcash.js) ŋuti, si amedɔla la xlẽ hafi wòaŋlɔ code. Kpɔ woƒe ɖeɖeƒe siwo woɖo kple mɔ̃ ƒe sewo trɔtrɔ ƒe axaawo.
+
+[zcash-tex-vectors](https://github.com/cryppit/zcash-tex-vectors) li ZIP 320 TEX ƒe gaɖoƒe ƒe dzesi test vectors, kple nyatakaka siwo menye nyateƒe o, siwo parserwo trɔna ŋu, kple reference codec (MIT).
 
 ## Hadɔ kple nudzɔdzɔwo
 
@@ -106,4 +102,4 @@ Woɖe wo ɖe afima elabena nyati xoxowo ɖo kadodo ɖe wo ŋu, eye elabena wo ga
 
 Ne ètsɔ nuɖeɖe aɖe akpe ɖe eŋu, alo nèkpɔ nu aɖe le afisia si va xoxo la, ɖe issue alo pull request aɖe. Hadɔwo menɔa ŋusẽ ɣesiaɣi be woanɔ nuwo katã yɔm fifia o, eye nu si nèdo go fiaa mɔ be fiafiɖewo nakpɔ afisi wòle be yewoatsɔ wɔnuku.
 
-**Wotrɔe mlɔeba:** August 2026
+**Etrɔtrɔ mamlɛtɔ:** December 2026

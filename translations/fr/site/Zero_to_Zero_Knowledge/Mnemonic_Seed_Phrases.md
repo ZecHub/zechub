@@ -1,105 +1,63 @@
-# Zero to Zero Knowledge : les phrases de récupération mnémoniques
+# Zero to Zero Knowledge : Phrases de récupération mnémoniques
 
-**Série :** Zero to Zero Knowledge
+**Série :** [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge)
 
-Les phrases de récupération mnémoniques sont à la base de l'un des aspects les plus importants des cryptomonnaies : l'**autoconservation**.  
-Aujourd'hui, nous allons voir comment une phrase de récupération est générée puis utilisée dans les portefeuilles.
+Une phrase de récupération mnémonique, également appelée phrase de récupération, est une liste de mots qui encode le secret à partir duquel un portefeuille dérive toutes ses clés. Quiconque détient cette phrase contrôle les fonds, c’est pourquoi elle est le fondement de l’autodétention. Cette page explique comment une phrase est générée, comment elle devient des clés et des adresses, et comment la conserver en toute sécurité.
 
----
+## Qu’est-ce qu’une phrase de récupération ?
 
-## Que sont les phrases de récupération mnémoniques ?
+La plupart des portefeuilles suivent la norme **BIP-39**. Une phrase part de données aléatoires, appelées entropie. Plus l’entropie est élevée, plus la phrase est robuste :
 
-La spécification **BIP-39** définit les phrases de récupération. C'est aujourd'hui le type de phrase de récupération le plus courant.
+| Entropie | Somme de contrôle | Mots |
+|---|---|---|
+| 128 bits | 4 bits | 12 |
+| 256 bits | 8 bits | 24 |
 
-Pour créer une phrase de récupération, on commence par générer de l'**aléa**. Plus il y a d'entropie, plus la sécurité est élevée. Une entropie de **128 bits** est jugée suffisante pour la plupart des utilisateurs.
+BIP-39 définit également des longueurs intermédiaires. De nombreux portefeuilles Zcash utilisent 24 mots ; vérifiez votre portefeuille pour connaître la longueur qu’il a créée.
 
-![Concept de phrase de récupération](/content-images/FooM3qWWACgrwzn-f222c4081f.webp)
+## Comment une phrase de 12 mots est générée
 
-Selon la longueur de l'entropie initiale, la phrase de récupération comptera **de 12 à 24 mots**.
+1. **Générez l’entropie.** Le portefeuille produit 128 bits à partir d’une source aléatoire sécurisée.
+2. **Ajoutez une somme de contrôle.** Il calcule le hachage de l’entropie avec SHA-256 et ajoute les 4 premiers bits du hachage. La somme de contrôle permet au portefeuille de détecter la plupart des erreurs de saisie lors de la restauration.
+3. **Divisez en groupes de 11 bits.** Les 132 bits (128 + 4) sont répartis en douze groupes de 11 bits.
+4. **Associez les groupes à des mots.** Chaque groupe est un nombre compris entre 0 et 2047, qui sélectionne un mot dans la liste BIP-39, qui compte exactement 2 048 mots. Il existe des listes de mots dans plusieurs langues.
 
----
+Le résultat est une phrase lisible par un humain, que vous pouvez noter et saisir à nouveau.
 
-## Étape par étape : comment est générée une phrase de récupération de 12 mots
+## De la phrase à la graine, puis aux adresses
 
-### 1. Générer l'entropie
-Nous commençons par générer **128 bits** d'entropie.
+1. **De la phrase à la graine.** BIP-39 étire la phrase pour en faire une graine de 64 octets (512 bits) avec PBKDF2 (HMAC-SHA512, 2 048 cycles). Une phrase secrète facultative peut être ajoutée ; une phrase secrète différente produit un portefeuille complètement différent.
+2. **De la graine à la clé principale.** Pour Zcash, ZIP 32 dérive une clé principale et un code de chaîne à partir de la graine en utilisant BLAKE2b. Le code de chaîne permet au portefeuille de dériver des clés enfants selon une hiérarchie.
+3. **Des clés aux adresses.** À partir de chaque clé de dépense, un portefeuille dérive les clés pour lecture seule correspondantes et autant d’adresses de paiement que nécessaire.
 
-### 2. Ajouter une somme de contrôle
-Nous hachons l'entropie avec **SHA256**. Les premiers bits de ce hachage forment la somme de contrôle.  
-Nous obtenons ainsi une empreinte unique de notre entropie.
+La génération des clés est déterministe : la même phrase produit toujours les mêmes clés, dans le même ordre. C’est ce qui permet la récupération sur tout portefeuille compatible.
 
-![Diagramme entropie + somme de contrôle](/content-images/FooNoOEXgAAu-g6-613238fa7e.webp)
+## Fonctionnalités propres à Zcash
 
-### 3. Découper en blocs de 11 bits
-Les 132 bits au total (128 bits d'entropie + 4 bits de somme de contrôle) sont découpés en blocs de 11 bits.
+ZIP 32 définit la dérivation hiérarchique des clés pour les pools protégés de Zcash. Comme les clés sont dérivées dans un arbre, les droits de **lecture seule** et de **dépense** peuvent être délégués séparément pour une partie de l’arbre sans exposer la graine principale. À partir d’une clé de dépense, le portefeuille dérive :
 
-### 4. Faire correspondre avec la liste de mots
-Chaque séquence de 11 bits est convertie en un nombre décimal (de 0 à 2047).  
-Les listes de mots BIP-39 contiennent exactement **2048 mots** (en anglais, en espagnol, en chinois, etc.).
+- une **Full Viewing Key**, qui permet de voir les transactions entrantes et sortantes,
+- une **Incoming Viewing Key**, qui permet de voir uniquement les transactions entrantes,
+- un ensemble d’**adresses de paiement** pour les pools Sapling et Orchard.
 
-Ces nombres servent à trouver le mot correspondant dans la liste de mots.
+Les portefeuilles dérivent également des adresses *internes* pour leurs propres opérations, par exemple pour recevoir la monnaie ou protéger automatiquement des fonds transparents, distinctes des adresses que vous communiquez aux expéditeurs.
 
-![Exemple de correspondance des mots](/content-images/FooN9rfXEBoQuU2-d11331fc0a.webp)
+## Date de création du portefeuille
 
-**Résultat :** nous disposons maintenant d'une phrase de récupération de 12 mots, sûre et lisible par un humain !
+Un portefeuille Zcash doit parcourir la blockchain pour trouver vos notes. La **hauteur de création** correspond au bloc auquel le portefeuille a été créé. Conservez-la avec la phrase : restaurer le portefeuille avec la bonne date de création évite de parcourir toute la chaîne, et une date trop tardive peut entraîner la perte de fonds.
 
----
+## Conserver une phrase de récupération en toute sécurité
 
-## De la phrase de récupération à la graine, puis aux adresses de paiement
+- **Notez-la sur du papier ou du métal** et conservez-la hors ligne, dans plusieurs endroits sûrs.
+- **Ne la communiquez jamais**, ne la saisissez jamais sur un site Web et ne l’envoyez jamais dans un message. Aucune équipe de portefeuille ni aucun agent d’assistance n’en a besoin.
+- **Ne la stockez jamais** dans une photo, une application de notes ou un espace de stockage dans le cloud.
+- **Testez la sauvegarde** en restaurant un nouveau portefeuille avec un petit montant avant de vous y fier.
+- **Protégez la phrase secrète** séparément si vous en utilisez une ; la perdre signifie perdre les fonds.
 
-À partir de la phrase de récupération, un portefeuille peut générer des clés qui servent à créer des adresses de paiement et différents comptes de portefeuille.
+## Pour aller plus loin
 
-Les clés générées sont **déterministes** : une même entrée produit toujours le même résultat.
-
-### Génération de la graine
-La graine du portefeuille est dérivée de la phrase mnémonique au moyen d'une **fonction de dérivation de clé (KDF)** :
-
-- Dans **Bitcoin** : PBKDF2  
-- Dans **Zcash** : Blake2b-256/512
-
-On obtient ainsi une graine de **64 octets (512 bits)**.
-
-![De la graine aux clés maîtresses](/content-images/FooOuumXEAgcBm1-dc7c66b84a.webp)
-
-### Clés maîtresses
-La graine est divisée en deux séquences de 32 octets :
-- **Clé de dépense maîtresse**
-- **Code de chaîne maître**
-
-Les **portefeuilles hiérarchiques déterministes (HD)** les utilisent pour dériver les clés enfants.
-
----
-
-## Fonctionnalités propres à Zcash (ZIP-32)
-
-Dans Zcash, l'**autorité de lecture** ou l'**autorité de dépense** peut être déléguée séparément pour des sous-arbres sans compromettre la graine maîtresse.
-
-**ZIP-32** définit la norme de génération de clés hiérarchique déterministe adaptée aux fonctionnalités de confidentialité de Zcash.
-
-À partir d'une **clé de dépense étendue**, on dérive :
-- Full Viewing Key
-- Incoming Viewing Key
-- Un ensemble d'adresses de paiement
-
-Différents mécanismes de dérivation produisent des adresses externes, que vous pouvez communiquer aux expéditeurs dans tous les pools protégés (Sapling et Orchard).
-
-![Hiérarchie de dérivation des clés Zcash](/content-images/FooPKd4XEBUQhJ6-af133c01bf.webp)
-
-Zcash prend aussi en charge des **adresses internes** pour les opérations du portefeuille, comme l'auto-protection.
-
----
-
-## Ressources
-
-- [ZIP-32 : portefeuilles hiérarchiques déterministes protégés](https://zips.z.cash/zip-0032)  
-- [Spécification du protocole Zcash (NU5)](https://zips.z.cash/protocol/protocol.pdf)  
-- [Présentation des portefeuilles protégés par défaut](https://zechub.wiki)
-
----
-
-**Fil original de ZecHub (@ZecHub)**  
-https://x.com/ZecHub/status/1624125037945946145
-
----
-
-*Cette page a été rédigée pour le wiki ZecHub à partir du fil Zero to Zero Knowledge original.*
+- [ZIP 32 : Portefeuilles déterministes hiérarchiques protégés](https://zips.z.cash/zip-0032)
+- [Zcash Spécification du protocole](https://zips.z.cash/protocol/protocol.pdf)
+- [BIP-39 : code mnémonique pour générer des clés déterministes](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [Récupérer des fonds](/using-zcash/recovering-funds)
+- [Zero to Zero Knowledge](/zero-to-zero-knowledge/zero-to-zero-knowledge) : toute la série
