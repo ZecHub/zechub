@@ -102,7 +102,7 @@ Zaino exposes two kinds of network services. The gRPC service is the lightwallet
 ## Related Pages
 
 - [Lightwallet Nodes](/zcash-tech/lightwallet-nodes): the servers light wallets connect to, lightwalletd and Zaino, and how to switch between them.
-- [Zinder](/zcash-tech/zinder), another Rust indexer, from the Zcash Foundation (alpha)
+- [Zinder](/zcash-tech/zinder), another Rust indexer, from the Zcash Foundation (beta)
 - [Zebra Full Node](/zcash-tech/zebra-full-node): the node Zaino reads its chain data from.
 - [Zallet](/zcash-tech/zallet): the full-node wallet in the Z3 stack.
 - [Z3 Stack](/zcash-tech/z3-stack): Zebra, Zallet and the optional Zaino indexer packaged together.
