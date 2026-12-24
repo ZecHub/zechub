@@ -6,19 +6,19 @@
 
 *Zcash ƒe aƒe la ƒe agba yeye*
 
-> **Le December 16, 2026 ene:** NU8 woɖo eƒe dɔwɔwɔ ɖe gaɖoɖowo ƒuƒoƒe 3,685,000 dzi. [ZIP 280](https://zips.z.cash/zip-0280) le Draft ƒe nɔnɔme me.
+> **Le December 19, 2026 ene:** NU8 dze dɔ me le Mainnet dzi le gaɖoɖowo ƒuƒoƒe **3,685,000** me le December 17, 2026 ŋdi 03:33 UTC (le December 16 fiẽ le US ƒe gaƒoƒewo ƒe ɣeyiɣi me). [ZIP 280](https://zips.z.cash/zip-0280) ɖo gaɖoɖowo ƒuƒoƒe sia ƒe teƒe le December 13, 2026; eƒe nɔnɔme nye Draft hã. NU8 dze dɔ me le Testnet dzi le gaɖoɖowo ƒuƒoƒe 4,726,000 me.
 
 ## TL;DR
 
-- NU8 nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades) si gbɔna. Eƒe dɔe nye be wòatsɔ Zcash adi ɖoɖo na quantum computerwo.
+- NU8 nye Zcash [mɔ̃ ƒe sewo trɔtrɔ](/start-here/network-upgrades) si yeyetɔ. Eƒe dɔe nye be wòatsɔ Zcash adi ɖoɖo na quantum computerwo.
 - Nuwo ƒe ʋuʋuɖi ZEC xɔa gaɖoƒe ƒe dzesi yeye aɖe. Ga si woɖo afi ma la, woate ŋu asa eŋu ko kple **Bonsai**, asidede agbalẽ te si woɖo ɖe hash functions ŋu.
 - **Sapling** gaƒuƒoƒo la zu siwo do go ko. Wòate ŋu asa nu eye nàɖo Sapling ƒe ga, eye ga yeye mate ŋu age ɖe eme o.
 - Gaɖoɖowo xɔa format yeye, **v7**. Format xoxowo akpɔ dɔ.
-- Gaɖoɖowo ƒuƒoƒewo anɔ second 25 me. Womeɖo Mainnet ƒe dɔwɔwɔ ƒe ŋkekeɖoɖo ŋu haɖe o.
+- Gaɖoɖowo ƒuƒoƒewo anɔ second 25 me. NU8 dze dɔ le Mainnet dzi le gaɖoɖowo ƒuƒoƒe 3,685,000 dzi le December 17, 2026 dzi.
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
 ## Ame kae nye esia
 
@@ -32,7 +32,7 @@
 
 Bu Zcash be enye aƒe si ƒe mɔnu etɔ̃ le.
 
-- **Fiaɖeƒe si wɔ ɖe glas me** nye nuwo ƒe ʋuʋuɖi ƒe akpa. Nuwo ƒe ʋuʋuɖi (`t`) gaɖoƒe ƒe dzesiwo wɔ dɔ abe Bitcoin ene, eye ame sia ame ate ŋu akpɔ nu si le eme. Press ƒe akontaɖeɖeawo ƒo nu ɖe ZEC 7.45 million ŋu siwo le afi ma, siwo ƒe public keywo do go xoxo ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **Fiaɖeƒe si wɔ ɖe glas me** nye nuwo ƒe ʋuʋuɖi ƒe akpa. Nuwo ƒe ʋuʋuɖi `t` gaɖoƒe ƒe dzesiwo wɔ dɔ abe Bitcoin ene, eye ame sia ame ate ŋu akpɔ nu si le eme. Press ƒe akontaɖeɖeawo ƒo nu ɖe ZEC 7.45 million ŋu siwo le afi ma, siwo ƒe public keywo do go xoxo ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
 - **Aƒeme mɔnu** nye [Sapling](/zcash-tech/sapling), gaƒuƒoƒo ɣaɣla xoxo la.
 - **Sẽkɛtɔ la** nye [Ironwood](/zcash-tech/ironwood), gaƒuƒoƒo ɣaɣla yeye la. Eƒe didienuwo ate ŋu ayi post-quantum protocol si ava emegbe me.
 
@@ -73,7 +73,6 @@ Gaɖoɖo sɔ kple adzɔyɔyɔ ƒe akpɔkplɔ si me wɔnuwo le. V7 format ([ZIP 2
 
 - Emeɖea be gaƒuƒoƒo ɣaɣla la siaa zu post-quantum o. Gaƒuƒoƒo ma ava le afɔɖeɖe si va emegbe me, eye NU8 ɖoa anyi ɖe eŋu.
 - Eɖea gaɖoɖowo ƒuƒoƒe la le seconds 25 me, abe ale si [NU7](/zcash-tech/nu7) ɖo ɖi le November 6, 2026 ene. Ɖoɖo si nye be gaɖoɖowo ƒuƒoƒe anɔ seconds 20 me la wogbe.
-- Mainnet ƒe ŋkeke aɖeke mele eŋu o. Woaɖo dzudzɔ ƒe gaɖoɖowo ƒuƒoƒe le ZIP 280 me esi specs la nya vɔ.
 
 <br/>
 
@@ -81,7 +80,7 @@ Gaɖoɖo sɔ kple adzɔyɔyɔ ƒe akpɔkplɔ si me wɔnuwo le. V7 format ([ZIP 2
 
 ### Ne wòle ZEC
 
-Fifia la, naneke o. Ne gakotoku ƒe update si kplɔ NU8 kɔkɔeɖeɖe va, eye woɖo dzudzɔ ƒe gaɖoɖowo ƒuƒoƒe:
+Fifia la, naneke o. Ne wò gakotoku ɖe update si kplɔ NU8 kpekpeɖeŋu la ɖe go:
 
 1. Ɖe wò gakotoku ƒe update.
 2. Ɖo nuwo ƒe ʋuʋuɖi ga ɖe wò post-quantum gaɖoƒe ƒe dzesi yeye me.
@@ -91,11 +90,19 @@ Ga xoxowo makpɔ mɔ atsɔ wo azɔ, eya ta ele be nàtsɔ ɣeyiɣi.
 
 ### Ne wòle gakotoku wɔm
 
-Afɔɖeɖe 1: tsɔ NU8 branch ID kpe ɖe eŋu, eye nànya dzudzɔ ƒe gaɖoɖowo ƒuƒoƒe la tso mɔ̃ŋuɖoɖo siwo me dɔwɔla aɖeke mele o la dometɔ geɖe, abe etɔ̃ dometɔ eve ene. Afɔɖeɖe 2, ne specs la nya vɔ: Xɔ ga le gaɖoƒe ƒe dzesi yeyewo me, balances, asidede, Ledger kple Keystone firmware, migration dɔwɔnuwo kple ɖoɖo si wɔe be woamagagazã one-time keys o.
+NU8 le dɔ wɔm le Mainnet, eyata branch ID kple dzudzɔ ƒe kɔkɔe la le teƒe ɖeka. Tsɔ kpekpeɖeŋu na xɔxɔ le gaɖoƒe ƒe dzesi yeyewo me, balances, asidede agbalẽ te, Ledger kple Keystone firmware, migration dɔwɔnuwo kple ɖoɖo si wɔe be woamagagazã one-time keys o.
+
+### Ne èwɔ ɣaɣla dzesi ŋɔŋlɔ
+
+NU8 le dɔ wɔm tso gaɖoɖowo ƒuƒoƒe 3,685,000 dzi. Ɣaɣla dzesi ŋɔŋlɔ [node] ƒe releases siwo me NU8 Mainnet ƒe kpekpeɖeŋu mele o tɔ dze egɔme hafi woade dzesi ma, eye woɖe wo le network [network] la me, eyata trɔ asi dzi ne wòmewɔe haɖe o.
+
+- **Zebra**: Tia [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (alo 8.0.0) ŋu. Woƒe ŋkeke ɖeka koe le NU8. Woaɖe asi le woƒe kpekpeɖeŋu ŋu le gaɖoɖowo ƒuƒoƒe [block] 3,777,123 (~12 January 2027) dzi.
+- **Zakura**: Tia [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (alo 1.10.1 / 1.10.0) ŋu. Wo katã doa Mainnet NU8 ɖe asi. Kpekpeɖeŋu ƒe ɣeyiɣi aɖo nuvɔ̃ le gaɖoɖowo ƒuƒoƒe 3,728,739 ƒe afima (December 2026 ƒe megbe).
+- **lightwalletd**: Trɔ yi [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0) dzi. v0.6.3 kple esiwo va do ŋgɔ la mate ŋu maɖe V7 gaɖoɖowo [transactions] me o, eye wotu woƒe sync le gaɖoɖowo ƒuƒoƒe 3,685,000.
 
 ### Ne èwɔ gatrɔƒe alo nukuku ƒe gaƒuƒoƒo
 
-Womate ŋu atsɔ gaɖoɖowo ƒuƒoƒe ƒe fetu aɖo ɖe Sapling me azɔ o, eye kɔkɔeɖeɖe na ga yeye ɖe Sapling me magawɔ dɔ o. Ɖo ɖoɖo ɖe Ironwood alo nuwo ƒe ʋuʋuɖi gaɖoƒe ƒe dzesiwo kple gaɖoƒe ƒe dzesi yeye la ŋu ne specs la nya vɔ.
+Gaɖoɖowo ƒuƒoƒe ƒe fetuwo mate ŋu woaxɔ wo ɖe Sapling o, eye ga yeye ƒe ɣaɣla ɖe Sapling me magawɔ dɔ o. Ɖo ɖo ɖe Ironwood alo nuwo ƒe ʋuʋuɖi fetu ƒe gaɖoƒe ƒe dzesiwo kple gaɖoƒe ƒe dzesi ƒome yeye la ŋu.
 
 <br/>
 
@@ -120,16 +127,16 @@ Nyabiase la mewɔ se o. ZODL kpe ɖe nyagbugbɔ siwo le ɖe dɔ etɔ̃ siaa ta �
 
 ## Nyagɔmeɖeɖe ƒe agbalẽ
 
-| Nya | Eƒe gɔme bɔbɔe |
+| Nunya | Gbegbe ƒe gɔmesese bɔbɔe |
 |---|---|
-| NU8 | Zcash ƒe mɔ̃ ƒe sewo trɔtrɔ si ava, si woɖe le ZIP 280 me |
-| Post-quantum | Wɔe be quantum computer gã aɖe ƒe attackwo magate ŋu awɔ nu o |
-| Bonsai | Asidede agbalẽ te ƒe ɖoɖo si woɖo ɖe hash functions ŋu, na nuwo ƒe ʋuʋuɖi ga (ZIP 274) |
-| Transparent address | Public gaɖoƒe ƒe dzesi si dze egɔme kple `t`, si wɔ dɔ abe Bitcoin ƒe gaɖoƒe ƒe dzesi ene |
-| Sapling | Gaƒuƒoƒo ɣaɣla xoxo la, si zu siwo do go ko |
-| Ironwood | Gaƒuƒoƒo ɣaɣla yeye la, afi si me wòdra ZEC siwo le ɣaɣla me |
-| v7 transaction | Gaɖoɖo ƒe format yeye tso ZIP 248 |
-| Consensus branch ID | Xexlẽ si na mɔ̃ ƒe sewo ƒe ɖoɖo aɖe ƒe dzesi |
+| NU8 | Zcash mɔ̃ ƒe sewo trɔtrɔ [network upgrade] yeye wu, si wo wɔ dɔ le Mainnet dzi le gaɖoɖowo ƒuƒoƒe [block] 3,685,000, eye wo ɖe eƒe gɔmesese le ZIP 280 me |
+| Post-quantum | Wo wɔe be wòatsi tsitre ɖe aʋa si quantum kɔmputa gã aɖe ate ŋu awɔ la ŋu |
+| Bonsai | Asidede agbalẽ te [signature] ƒe ɖoɖo si wo tu tso hash function-wo me, na nuwo ƒe ʋuʋuɖi [transparent] coins (ZIP 274) |
+| Transparent address | Dukɔme gaɖoƒe ƒe dzesi si dzea egɔme kple `t`, eye wòwɔa dɔ abe Bitcoin gaɖoƒe ƒe dzesi ene |
+| Sapling | Ɣaɣla [shielded] gaƒuƒoƒo [pool] xoxo la, si le dzodzro ɖeka ko ƒe mɔ dzi |
+| Ironwood | Ɣaɣla gaƒuƒoƒo yeye la, afi si nye ɣaɣla ƒe ZEC ƒe aƒe |
+| v7 transaction | Gaɖoɖo ƒe format yeye si tso ZIP 248 me |
+| Consensus branch ID | Xexlẽme si dzea mɔ̃ ƒe sewo ƒe ha aɖe ƒe dzesi |
 
 <br/>
 

@@ -6,19 +6,19 @@
 
 *Nuove serrature per la casa Zcash*
 
-> **Stato al 16 dicembre 2026:** NU8 è prevista per l’attivazione all’altezza di blocco 3.685.000. [ZIP 280](https://zips.z.cash/zip-0280) ha lo stato di bozza.
+> **Stato al 19 dicembre 2026:** NU8 è stato attivato su Mainnet all'altezza di blocco **3.685.000** il 17 dicembre 2026 alle 03:33 UTC (la sera del 16 dicembre nei fusi orari statunitensi). [ZIP 280](https://zips.z.cash/zip-0280) ha fissato questa altezza il 13 dicembre 2026; mantiene lo stato di bozza. NU8 è stato attivato su Testnet all'altezza di blocco 4.726.000.
 
 ## In breve
 
-- NU8 è il prossimo aggiornamento di rete Zcash [](/start-here/network-upgrades). Serve a preparare Zcash ai computer quantistici.
+- NU8 è l'ultimo aggiornamento di rete Zcash [](/start-here/network-upgrades). Serve a preparare Zcash ai computer quantistici.
 - ZEC trasparente ottiene un nuovo tipo di indirizzo. Gli ZEC inviati lì possono essere spesi solo con **Bonsai**, una firma basata su funzioni hash.
 - La pool **Sapling** diventa accessibile solo in uscita. Puoi ancora spendere e spostare gli ZEC Sapling, ma non puoi più aggiungervi nuovi ZEC.
 - Le transazioni adottano un nuovo formato, **v7**. I formati precedenti continuano a funzionare.
-- I blocchi restano di 25 secondi. Non è ancora stata fissata una data di attivazione su Mainnet.
+- I blocchi restano di 25 secondi. NU8 si è attivato su Mainnet al blocco 3.685.000 il 17 dicembre 2026.
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
 ## A chi è rivolto
 
@@ -32,7 +32,7 @@
 
 Immagina Zcash come una casa con tre porte.
 
-- **La vetrina di vetro** è il lato trasparente. Gli indirizzi trasparenti (`t`) funzionano come quelli di Bitcoin e chiunque può guardare al loro interno. Secondo le stime della stampa, lì ci sono circa 7,45 milioni di ZEC le cui chiavi pubbliche sono già esposte ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **La vetrina di vetro** è il lato trasparente. Gli indirizzi trasparenti `t` funzionano come quelli di Bitcoin e chiunque può guardare al loro interno. Secondo le stime della stampa, lì ci sono circa 7,45 milioni di ZEC le cui chiavi pubbliche sono già esposte ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
 - **La porta laterale** è [Sapling](/zcash-tech/sapling), la pool schermata più vecchia.
 - **La cassaforte** è [Ironwood](/zcash-tech/ironwood), la pool schermata più recente. Le sue note potranno trasferirsi a un futuro protocollo post-quantistico.
 
@@ -73,7 +73,6 @@ Una transazione è come una scatola per spedizioni con vari scomparti. Il format
 
 - Non rende le pool schermate completamente post-quantistiche. Questa pool arriverà in una fase successiva e NU8 prepara il terreno.
 - Mantiene i blocchi di 25 secondi, la velocità stabilita da [NU7](/zcash-tech/nu7) il 6 novembre 2026. L’idea di blocchi da 20 secondi è stata abbandonata.
-- Non ha una data per Mainnet. L’altezza di attivazione verrà fissata in ZIP 280 quando le specifiche saranno definitive.
 
 <br/>
 
@@ -81,7 +80,7 @@ Una transazione è come una scatola per spedizioni con vari scomparti. Il format
 
 ### Se detieni ZEC
 
-Per ora, nulla. Quando sarà disponibile un aggiornamento del portafoglio con il supporto per NU8 e sarà fissata l’altezza di attivazione:
+Per ora, nulla. Quando il tuo portafoglio rilascerà un aggiornamento con il supporto per NU8:
 
 1. Aggiorna il portafoglio.
 2. Sposta gli ZEC trasparenti al tuo nuovo indirizzo post-quantistico.
@@ -91,11 +90,19 @@ I vecchi ZEC restano spendibili, quindi non c’è fretta.
 
 ### Se sviluppi un portafoglio
 
-Prima fase: aggiungi l’ID del ramo NU8 e verifica l’altezza di attivazione usando varie fonti indipendenti, ad esempio due su tre. Seconda fase, dopo la pubblicazione delle specifiche definitive: ricezione sui nuovi indirizzi, saldi, firma, firmware Ledger e Keystone, strumenti di migrazione e protezione dal riutilizzo delle chiavi monouso.
+NU8 è attivo su Mainnet, quindi l’ID del ramo e l’altezza di attivazione sono fissi. Aggiungi il supporto per la ricezione sui nuovi indirizzi, i saldi, la firma, il firmware Ledger e Keystone, gli strumenti di migrazione e la protezione dal riutilizzo delle chiavi monouso.
+
+### Se gestisci un nodo
+
+NU8 è attivo dal blocco 3.685.000. Le release dei nodi prive del supporto Mainnet di NU8 si sono fermate prima di quell'altezza e sono escluse dalla rete, quindi aggiorna se non l'hai ancora fatto.
+
+- **Zebra**: Preferisci [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (o 8.0.0). Entrambi seguono NU8. Supportati fino al blocco 3,777,123 (~12 gennaio 2027).
+- **Zakura**: Preferisci [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (o 1.10.1 / 1.10.0). Tutti supportano Mainnet NU8. La finestra di supporto termina intorno al blocco 3,728,739 (fine dicembre 2026).
+- **lightwalletd**: Aggiorna a [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). La v0.6.3 e le versioni precedenti non possono analizzare le transazioni V7 e smettono di sincronizzarsi al blocco 3,685,000.
 
 ### Se gestisci un exchange o una pool di mining
 
-Non sarà più possibile pagare le ricompense di blocco a Sapling e non si potranno più schermare nuovi ZEC in Sapling. Preparati a usare Ironwood o indirizzi di pagamento trasparenti, oltre al nuovo tipo di indirizzo quando le specifiche saranno definitive.
+Le ricompense dei blocchi non possono più essere pagate a Sapling e la schermatura di nuove monete in Sapling smette di funzionare. Pianifica l'uso di Ironwood o di indirizzi di pagamento trasparenti e del nuovo tipo di indirizzo.
 
 <br/>
 
@@ -122,13 +129,13 @@ Il sondaggio non è vincolante. ZODL ha sostenuto gli obiettivi di tutte e tre l
 
 | Termine | Significato in parole semplici |
 |---|---|
-| NU8 | Il prossimo aggiornamento di rete Zcash, definito in ZIP 280 |
+| NU8 | L'ultimo aggiornamento di rete Zcash (attivato su Mainnet al blocco 3.685.000), definito in ZIP 280 |
 | Post-quantum | Progettato per resistere agli attacchi di un grande computer quantistico |
-| Bonsai | Uno schema di firma basato su funzioni hash, per gli ZEC trasparenti (ZIP 274) |
+| Bonsai | Uno schema di firma basato su funzioni hash, per monete trasparenti (ZIP 274) |
 | Transparent address | Un indirizzo pubblico, che inizia con `t` e funziona come un indirizzo Bitcoin |
-| Sapling | La pool schermata più vecchia, che diventerà accessibile solo in uscita |
-| Ironwood | La pool schermata più recente, dove si trovano le ZEC private |
-| v7 transaction | Il nuovo formato delle transazioni introdotto da ZIP 248 |
+| Sapling | La pool schermata più vecchia, che diventa utilizzabile solo per le uscite |
+| Ironwood | La pool schermata più recente, la sede degli ZEC privati |
+| v7 transaction | Il nuovo formato di transazione da ZIP 248 |
 | Consensus branch ID | Il numero che identifica un insieme di regole di rete |
 
 <br/>

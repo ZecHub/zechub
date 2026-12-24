@@ -6,19 +6,19 @@
 
 *Zcash 집의 새 자물쇠*
 
-> **2026년 12월 16일 기준 상태:** NU8은 블록 높이 3,685,000에서 활성화될 예정입니다. [ZIP 280](https://zips.z.cash/zip-0280)은 초안 상태입니다.
+> **2026년 12월 19일 기준 상태:** NU8은 2026년 12월 17일 03:33 UTC에 블록 **3,685,000**에서 메인넷(Mainnet)에 활성화되었습니다(미국 시간대에서는 12월 16일 저녁). [ZIP 280](https://zips.z.cash/zip-0280)은 2026년 12월 13일에 이 높이를 설정했으며, 여전히 초안 상태입니다. NU8은 블록 4,726,000에서 테스트넷(Testnet)에 활성화되었습니다.
 
 ## 요약
 
-- NU8은 다음 Zcash [네트워크 업그레이드](/start-here/network-upgrades)입니다. 양자 컴퓨터에 대비해 Zcash을 준비하는 것이 목표입니다.
+- NU8은 최신 Zcash [네트워크 업그레이드](/start-here/network-upgrades)입니다. 양자 컴퓨터에 대비해 Zcash을 준비하는 것이 목표입니다.
 - 투명 ZEC에 새로운 유형의 주소가 추가됩니다. 그 주소로 보낸 코인은 **Bonsai**으로만 쓸 수 있습니다. 이는 해시 함수로 만든 서명입니다.
 - **Sapling** 풀은 출금만 가능한 상태가 됩니다. Sapling 코인을 계속 사용하고 옮길 수 있지만, 새 코인은 더 이상 들어올 수 없습니다.
 - 거래에 새로운 형식인 **v7**이 추가됩니다. 이전 형식도 계속 사용할 수 있습니다.
-- 블록 시간은 25초로 유지됩니다. 메인넷 활성화 날짜는 아직 정해지지 않았습니다.
+- 블록 시간은 25초로 유지됩니다. NU8은 2026년 12월 17일 블록 3,685,000에서 메인넷에 활성화되었습니다.
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
 ## 누구를 위한 페이지인가요
 
@@ -32,7 +32,7 @@
 
 Zcash을 문이 3개인 집이라고 생각해 보세요.
 
-- **유리 상점 전면**은 투명 영역입니다. 투명(`t`) 주소는 비트코인처럼 작동하며, 누구나 내부를 들여다볼 수 있습니다. 언론 추산에 따르면 이곳에는 공개 키가 이미 노출된 ZEC이 약 745만 개 있습니다([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **유리 상점 전면**은 투명 영역입니다. 투명 `t` 주소는 비트코인처럼 작동하며, 누구나 내부를 들여다볼 수 있습니다. 언론 추산에 따르면 이곳에는 공개 키가 이미 노출된 ZEC이 약 745만 개 있습니다([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
 - **옆문**은 [Sapling](/zcash-tech/sapling)이며, 더 오래된 거래정보 보호 구역입니다.
 - **금고**는 [Ironwood](/zcash-tech/ironwood)이며, 더 새로운 거래정보 보호 구역입니다. 이곳의 노트는 미래의 양자 내성 프로토콜로 이동할 수 있습니다.
 
@@ -73,7 +73,6 @@ Sapling 노트는 양자 컴퓨터로 암호가 깨진 뒤에는 복구할 수 �
 
 - 거래정보 보호 구역을 완전히 양자 내성으로 만들지는 않습니다. 해당 풀은 이후 단계에서 도입되며, NU8은 이를 위한 기반을 마련합니다.
 - 블록 시간은 25초로 유지됩니다. 이 속도는 2026년 11월 6일 [NU7](/zcash-tech/nu7)에서 정해졌습니다. 20초 블록 아이디어는 폐기되었습니다.
-- 메인넷 날짜는 정해지지 않았습니다. 사양이 최종 확정되면 활성화 높이를 ZIP 280에 설정할 예정입니다.
 
 <br/>
 
@@ -81,7 +80,7 @@ Sapling 노트는 양자 컴퓨터로 암호가 깨진 뒤에는 복구할 수 �
 
 ### ZEC을 보유한 경우
 
-지금은 아무것도 하지 않으셔도 됩니다. NU8 지원이 포함된 지갑 업데이트가 나오고 활성화 높이가 정해지면 다음을 진행하세요.
+지금은 아무것도 하지 않으셔도 됩니다. 사용 중인 지갑에서 NU8 지원이 포함된 업데이트를 출시하면:
 
 1. 지갑을 업데이트합니다.
 2. 투명 코인을 새 양자 내성 주소로 옮깁니다.
@@ -91,11 +90,19 @@ Sapling 노트는 양자 컴퓨터로 암호가 깨진 뒤에는 복구할 수 �
 
 ### 지갑을 개발하는 경우
 
-1단계: NU8 브랜치 ID를 추가하고, 예를 들어 3개 중 2개처럼 여러 독립 출처에서 활성화 높이를 확인합니다. 2단계는 최종 사양이 나온 뒤 진행합니다. 새 주소로 받기, 잔액 확인, 서명, Ledger 및 Keystone 펌웨어, 마이그레이션 도구, 일회용 키 재사용 방지 기능을 구현합니다.
+NU8은 메인넷(Mainnet)에서 활성화되어 있으므로 브랜치 ID와 활성화 높이는 확정되었습니다. 새 주소로 받기, 잔액 확인, 서명, Ledger 및 Keystone 펌웨어, 마이그레이션 도구, 일회용 키 재사용 방지 기능을 지원합니다.
+
+### 노드를 운영하는 경우
+
+NU8는 블록 3,685,000부터 활성화되었습니다. NU8 메인넷(Mainnet) 지원이 없는 노드 릴리스는 해당 높이 이전에 중단되었으며 네트워크에서 차단되므로, 아직 업그레이드하지 않으셨다면 업그레이드하세요.
+
+- **Zebra**: [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)(또는 8.0.0)을 권장합니다. 두 버전 모두 NU8을 따릅니다. 블록 3,777,123(약 2027년 1월 12일)까지 지원됩니다.
+- **Zakura**: [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2)(또는 1.10.1 / 1.10.0)을 권장합니다. 모두 메인넷(Mainnet) NU8을 지원합니다. 지원 기간은 블록 3,728,739(2026년 12월 말경)에 종료됩니다.
+- **lightwalletd**: [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0)으로 업그레이드하십시오. v0.6.3 및 이전 버전은 V7 거래(transaction)를 파싱할 수 없으며 블록 3,685,000에서 동기화를 중단합니다.
 
 ### 거래소 또는 채굴 풀을 운영하는 경우
 
-블록 보상을 더 이상 Sapling으로 지급할 수 없으며, 새 코인을 Sapling으로 거래정보 보호 처리하는 것도 중단됩니다. 사양이 최종 확정되면 Ironwood 또는 투명 지급 주소와 새 주소 유형을 사용할 수 있도록 준비하세요.
+블록 보상은 더 이상 Sapling로 지급될 수 없으며, 새 코인을 Sapling로 거래정보 보호 처리하는 기능도 작동하지 않습니다. Ironwood 또는 투명 지급 주소를 마련하고 새 주소 유형에 대비하십시오.
 
 <br/>
 
@@ -120,16 +127,16 @@ Sapling 노트는 양자 컴퓨터로 암호가 깨진 뒤에는 복구할 수 �
 
 ## 용어집
 
-| 용어 | 쉬운 설명 |
+| 용어 | 쉬운 말로 풀이 |
 |---|---|
-| NU8 | ZIP 280에서 정의한 다음 Zcash 네트워크 업그레이드 |
-| Post-quantum | 대형 양자 컴퓨터의 공격을 견디도록 설계된 것 |
-| Bonsai | 투명 코인에 사용하는 해시 함수 기반 서명 방식(ZIP 274) |
-| Transparent address | `t`으로 시작하며 비트코인 주소처럼 작동하는 공개 주소 |
-| Sapling | 출금만 가능해지는 기존 거래정보 보호 풀 |
-| Ironwood | 비공개 ZEC을 보관하는 새로운 거래정보 보호 풀 |
-| v7 transaction | ZIP 248에서 정의한 새 거래 형식 |
-| Consensus branch ID | 네트워크 규칙 집합을 식별하는 번호 |
+| NU8 | ZIP 280에 정의된 최신 Zcash 네트워크 업그레이드(network upgrade)로, 메인넷에서 블록 3,685,000에 활성화되었습니다 |
+| Post-quantum | 대규모 양자 컴퓨터의 공격을 견디도록 설계되었습니다 |
+| Bonsai | 투명 코인을 위한 해시 함수 기반 서명 방식(signature scheme)입니다(ZIP 274) |
+| Transparent address | `t`로 시작하며 Bitcoin 주소처럼 작동하는 공개 주소입니다 |
+| Sapling | 기존 거래정보 보호 구역으로, 출금 전용이 됩니다 |
+| Ironwood | 비공개 ZEC를 위한 새로운 거래정보 보호 구역입니다 |
+| v7 transaction | ZIP 248의 새로운 거래 형식입니다 |
+| Consensus branch ID | 네트워크 규칙 집합을 식별하는 번호입니다 |
 
 <br/>
 
