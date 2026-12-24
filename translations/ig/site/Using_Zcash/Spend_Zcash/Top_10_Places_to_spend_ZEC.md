@@ -10,6 +10,8 @@ Ebe ị nwere ike iji ZEC kwụọ ụhwọ taa: ọrụ ịntanetị nke onye �
 
 Ọrụ ị nwere ike iji n'ebe ọ bụla site n'e-akpa ego.
 
+****
+
 ### ZecBuy
 
 *Ngwaahịa dijitalụ nzuzo [private], nke a na-akwụ site na ZEC nke e chebere echebe.* ZecBuy na-ere atụmatụ data eSIM njem na nọmba akaụntụ VPN Mullvad. Enweghị akaụntụ na email: họrọ ngwaahịa, nata ọnụahịa nkeji iri, kwụọ Adreesị akpa ego ọhụrụ nke e chebere echebe ụgwọ ma nata koodu ahụ. Kaadị onyinye, Mobile Top Ups na egwuregwu ka edepụtara dị ka ndị na-abịa n'oge na-adịghị anya.
