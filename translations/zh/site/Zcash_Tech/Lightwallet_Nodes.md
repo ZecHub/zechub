@@ -195,16 +195,10 @@ ztreamer 是开源的，可以独立运行（嵌入式 Zakura 节点或远程模
 | zec.0xrpc.io:443 | 由 0xRPC 运营，为多个链提供免费的公共端点，并接受捐款以维持容量 |
 | zaino.unsafe.zec.rocks:443 | 一个 Zaino 实例。请留意主机名，并将其视为实验性服务 |
 | testnet.zec.rocks:443 | 测试网；另有一个 Zaino 测试网实例，列于 zaino.testnet.unsafe.zec.rocks |
-<<<<<<< Updated upstream
 | rpc.fastz.cash | 由 Zcash Labs 提供的公共 ztreamer 网络。请查看 status.fastz.cash 获取区域端点和运行状况。 |
 | zec.global | 由 Zingo Labs 提供的 zingod 公共端点。请查看 status.zec.global。 |
 | zero.zec.rocks:443 | zero-indexer（Shielded Labs）。照常同步；Orchard/Sapling turnstile 交易会发送到一个共享中心，由该中心批量发布并打乱顺序。认证状态见 [ZecBlock](https://zecblock.com/network/attestations)。 |
 | shield.fastz.cash:443 | Zcash Labs 的 zero-indexer 服务器，设计与 zero.zec.rocks 相同。 |
-=======
-| rpc.fastz.cash | 由 Zcash Labs 提供的公开 ztreamer 网络。请查看 status.fastz.cash，了解区域端点和运行状况。 |
-| zero.zec.rocks:443 | 运行 [zero-indexer](https://github.com/ShieldedLabs/zero-indexer)：照常同步；Orchard 交易会发送到一个共享 hub，由其发布。证明状态见 [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Zcash Labs 的 zero-indexer 服务器，设计与 zero.zec.rocks 相同 |
->>>>>>> Stashed changes
 
 请查看仪表板，而不要仅凭这份列表判断。运营者会来来去去，这样的页面也会逐渐过时。
 

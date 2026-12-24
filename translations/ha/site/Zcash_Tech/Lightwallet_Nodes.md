@@ -192,7 +192,6 @@ Sabar da aka jera a shafukan takaitaccen bayanai na jama'a a lokacin rubutawa:
 |:--|:--|
 | zec.rocks:443 | An jera wuraren haɗi na yankuna tare da shi a na.zec.rocks, eu.zec.rocks, ap.zec.rocks da sa.zec.rocks |
 | zec-node.cakewallet.com:443 | A yankin Cake Wallet |
-<<<<<<< Updated upstream
 | zec.0xrpc.io:443 | 0xRPC ne ke sarrafa shi, yana bayar da wuraren haɗi na jama'a kyauta ga wasu chain, kuma yana neman gudummawa don biyan kuɗin ƙarfin aiki |
 | zaino.unsafe.zec.rocks:443 | Misalin Zaino ne. Ku lura da sunan mai masaukin, ku ɗauke shi a matsayin na gwaji |
 | testnet.zec.rocks:443 | Testnet, tare da jera misalin testnet na Zaino a zaino.testnet.unsafe.zec.rocks |
@@ -200,14 +199,6 @@ Sabar da aka jera a shafukan takaitaccen bayanai na jama'a a lokacin rubutawa:
 | zec.global | Wurin haɗi na jama'a na zingod na Zingo Labs. Ku duba status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Ku yi aiki tare kamar yadda aka saba; mu'amalar kudi ta tsarin daidaita kudin shiga da fita ta Orchard/Sapling tana zuwa ga cibiyar haɗin gwiwa, wadda ke wallafa su a dunkule tare da gauraya jerinsu. Matsayin shaidar tabbaci yana kan [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Sabar zero-indexer ta Zcash Labs, mai tsari iri ɗaya da zero.zec.rocks. |
-=======
-| zec.0xrpc.io:443 | 0xRPC ne ke tafiyar da ita. Yana bayar da adireshoshin sabar jama'a kyauta don chain daban-daban, kuma yana neman gudummawa don biyan kuɗin iya aiki |
-| zaino.unsafe.zec.rocks:443 | Sigar Zaino ce. Ku lura da sunan sabar, ku ɗauke ta a matsayin ta gwaji |
-| testnet.zec.rocks:443 | Testnet ce, kuma an jera sigar testnet ta Zaino a zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Cibiyar ztreamer ta jama'a daga Zcash Labs. Duba status.fastz.cash don ganin adireshoshin yanki da lafiyarsu. |
-| zero.zec.rocks:443 | Tana gudanar da [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): ku daidaita kamar yadda aka saba; mu'amalar kudi ta Orchard tana zuwa wani cibiya da kowa ke rabawa, wadda ke wallafa su. Matsayin shaidar tabbatarwa yana kan [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Sabar zero-indexer ta Zcash Labs ce, tana amfani da tsari iri ɗaya da zero.zec.rocks |
->>>>>>> Stashed changes
 
 Ku duba shafukan takaitaccen bayanai maimakon dogaro da wannan jeri. Masu tafiyar da sabar suna zuwa su tafi, kuma bayanai a shafi irin wannan kan tsufa.
 
