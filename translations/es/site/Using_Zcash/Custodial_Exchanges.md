@@ -96,7 +96,7 @@ ___
 - Pares: ALL/ZEC
 - Compatibilidad: Transparente | Depósitos blindados a una dirección unificada emitida por Gemini (desde noviembre de 2026) | Retiros blindados y unificados
 - Tiempo de depósito: 10 minutos
-- Ironwood: Admitidos para depósitos y retiros blindados
+- Ironwood: Admitidos los depósitos y retiros blindados
 
 ### [HTX](https://www.htx.com)
 
