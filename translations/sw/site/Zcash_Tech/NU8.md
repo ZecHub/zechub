@@ -6,7 +6,11 @@
 
 *Makufuli mapya ya nyumba ya Zcash*
 
+<<<<<<< HEAD
 > **Hali kufikia Desemba 19, 2026:** NU8 iliwashwa kwenye Mainnet katika block **3,685,000** tarehe 17 Desemba 2026 saa 03:33 UTC (jioni ya tarehe 16 Desemba katika maeneo ya saa ya Marekani). [ZIP 280](https://zips.z.cash/zip-0280) iliweka urefu huu tarehe 13 Desemba 2026; bado ina hali ya Rasimu. NU8 iliwashwa kwenye Testnet katika block 4,726,000.
+=======
+> **Hali kufikia Desemba 19, 2026:** NU8 iliwezeshwa kwenye mtandao mkuu (Mainnet) katika block **3,685,000** mnamo Desemba 17, 2026 saa 03:33 UTC (jioni ya Desemba 16 katika maeneo ya saa ya Marekani). [ZIP 280](https://zips.z.cash/zip-0280) iliweka urefu huu mnamo Desemba 13, 2026; bado ina hali ya Rasimu. NU8 iliwezeshwa kwenye mtandao wa majaribio (Testnet) katika block 4,726,000.
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 ## Kwa kifupi
 
@@ -14,7 +18,11 @@
 - ZEC ya uwazi inapata aina mpya ya anwani. Sarafu zinazotumwa huko zinaweza kutumika tu kwa **Bonsai**, sahihi inayojengwa kwa kutumia hash functions.
 - Bwawa la **Sapling** linakuwa la kutoa pekee. Bado unaweza kutumia na kuhamisha sarafu za Sapling, lakini sarafu mpya haziwezi tena kuingia.
 - Miamala inapata muundo mpya, **v7**. Miundo ya zamani itaendelea kufanya kazi.
+<<<<<<< HEAD
 - Blocks zitabaki kuwa za sekunde 25. NU8 iliwashwa kwenye Mainnet katika block 3,685,000 tarehe 17 Desemba 2026.
+=======
+- Blocks zitabaki kuwa za sekunde 25. NU8 iliwezeshwa kwenye Mainnet katika block 3,685,000 tarehe 17 Desemba 2026.
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 ---
 
@@ -32,7 +40,11 @@
 
 Fikiria Zcash kama nyumba yenye milango mitatu.
 
+<<<<<<< HEAD
 - **Duka lenye mbele ya kioo** ni upande wa uwazi. Anwani za uwazi `t` hufanya kazi kama za Bitcoin, na kila mtu anaweza kuona kilichomo. Makadirio ya vyombo vya habari yanahesabu takriban milioni 7.45 za ZEC ambazo funguo zake za umma tayari zimefichuliwa ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+=======
+- **Duka lenye mbele ya kioo** ni upande wa uwazi. Anwani za uwazi za `t` hufanya kazi kama za Bitcoin, na kila mtu anaweza kuona kilichomo. Makadirio ya vyombo vya habari yanahesabu takriban milioni 7.45 za ZEC ambazo funguo zake za umma tayari zimefichuliwa ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+>>>>>>> i18n/sync-4defef01-win6-shard1
 - **Mlango wa pembeni** ni [Sapling](/zcash-tech/sapling), bwawa la zamani la faragha.
 - **Sefu** ni [Ironwood](/zcash-tech/ironwood), bwawa jipya la faragha. Madokezo yake yanaweza kuhamishiwa kwenye itifaki ya baadaye ya baada ya quantum.
 
@@ -80,7 +92,11 @@ Muamala ni kama sanduku la usafirishaji lenye sehemu mbalimbali. Muundo wa v7 ([
 
 ### Ikiwa unamiliki ZEC
 
+<<<<<<< HEAD
 Kwa sasa, hakuna unachohitaji kufanya. Pochi yako ikitoa sasisho lenye usaidizi wa NU8:
+=======
+Kwa sasa, hakuna unachohitaji kufanya. Pochi yako itakapotoa sasisho lenye usaidizi wa NU8:
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 1. Sasisha pochi yako.
 2. Hamisha sarafu za uwazi kwenye anwani yako mpya ya baada ya quantum.
@@ -90,6 +106,7 @@ Sarafu za zamani zitaendelea kutumika, kwa hiyo hakuna haja ya kuharakisha.
 
 ### Ikiwa unatengeneza pochi
 
+<<<<<<< HEAD
 NU8 inatumika kwenye Mainnet, kwa hiyo kitambulisho cha tawi na urefu wa uanzishaji vimewekwa. Ongeza uwezo wa kupokea kwenye anwani mpya, salio, kutoa sahihi, Ledger na programu dhibiti ya Keystone, vifaa vya uhamishaji na ulinzi dhidi ya kutumia tena funguo za matumizi ya mara moja.
 
 ### Ikiwa unaendesha node
@@ -103,6 +120,21 @@ NU8 imekuwa hai tangu block 3,685,000. Matoleo ya node yasiyo na usaidizi wa Mai
 ### Ikiwa unaendesha soko la kubadilishana sarafu au bwawa la uchimbaji
 
 Zawadi za block haziwezi tena kulipwa kwa Sapling, na kuweka sarafu mpya kwenye bwawa Sapling kwa faragha hakufanyi kazi tena. Panga kutumia Ironwood au anwani za malipo za uwazi, na utumie aina mpya ya anwani.
+=======
+NU8 inatumika kwenye Mainnet, kwa hivyo kitambulisho cha tawi na urefu wa uanzishaji vimewekwa. Ongeza usaidizi wa kupokea kwenye anwani (addresses) mpya, salio, kutoa sahihi (signing), Ledger na programu dhibiti ya Keystone, vifaa (tools) vya uhamishaji na ulinzi dhidi ya kutumia tena funguo za matumizi ya mara moja.
+
+### Ikiwa unaendesha node
+
+NU8 imekuwa ikitumika tangu block 3,685,000. Matoleo ya node yasiyoauni NU8 Mainnet yalisimama kabla ya kufikia urefu huo wa mnyororo na yamekatiliwa mbali na mtandao, kwa hivyo fanya uboreshaji ikiwa bado hujafanya hivyo.
+
+- **Zebra**: Pendelea [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (au 8.0.0). Zote mbili zinafuata NU8. Zinatumika hadi block 3,777,123 (takriban 12 Januari 2027).
+- **Zakura**: Pendelea [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (au 1.10.1 / 1.10.0). Zote zinatumia mtandao mkuu (Mainnet) wa NU8. Kipindi cha usaidizi kinaisha karibu na block 3,728,739 (mwishoni mwa Desemba 2026).
+- **lightwalletd**: Boresha hadi [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). Toleo la v0.6.3 na matoleo ya awali hayawezi kuchanganua miamala (transactions) ya V7 na yanaacha kusawazisha katika block 3,685,000.
+
+### Ikiwa unaendesha soko la kubadilishana sarafu au bwawa la uchimbaji
+
+Zawadi za block haziwezi tena kulipwa kwa Sapling, na kuweka sarafu mpya katika faragha kwenye Sapling hakuwezekani tena. Panga kutumia anwani za malipo za Ironwood au za uwazi (transparent), pamoja na aina mpya ya anwani (address).
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 <br/>
 
@@ -129,6 +161,7 @@ Kura hii si ya lazima. ZODL iliunga mkono malengo ya hatua zote tatu lakini haik
 
 | Neno | Maana kwa lugha rahisi |
 |---|---|
+<<<<<<< HEAD
 | NU8 | Uboreshaji wa hivi karibuni wa mtandao wa Zcash (ulioamilishwa kwenye Mainnet katika block 3,685,000), uliofafanuliwa katika ZIP 280 |
 | Post-quantum | Iliyoundwa ili kuzuia mashambulizi ya kompyuta kubwa ya quantum |
 | Bonsai | Mpango wa sahihi ulioundwa kwa kutumia vitendaji vya hash, kwa sarafu za uwazi (ZIP 274) |
@@ -137,6 +170,16 @@ Kura hii si ya lazima. ZODL iliunga mkono malengo ya hatua zote tatu lakini haik
 | Ironwood | Bwawa jipya la faragha, mahali pa ZEC za faragha |
 | v7 transaction | Muundo mpya wa muamala kutoka ZIP 248 |
 | Consensus branch ID | Nambari inayotambulisha seti ya kanuni za mtandao |
+=======
+| NU8 | Uboreshaji wa hivi karibuni wa mtandao (network upgrade) wa Zcash (uliowashwa kwenye mtandao mkuu katika block 3,685,000), uliofafanuliwa katika ZIP 280 |
+| Post-quantum | Iliyoundwa kustahimili mashambulizi yanayofanywa na kompyuta kubwa ya quantum |
+| Bonsai | Mpango wa sahihi (signature) unaotokana na fomula za hashi, kwa sarafu za uwazi (transparent) (ZIP 274) |
+| Transparent address | Anwani ya umma inayoanza na `t` na kufanya kazi kama anwani ya Bitcoin |
+| Sapling | Bwawa la zamani la faragha (shielded pool), ambalo linabadilishwa ili kuruhusu utoaji pekee |
+| Ironwood | Bwawa jipya zaidi la faragha, mahali pa ZEC za faragha |
+| v7 transaction | Muundo mpya wa muamala kutoka ZIP 248 |
+| Consensus branch ID | Nambari inayotambulisha seti ya sheria za mtandao |
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 <br/>
 

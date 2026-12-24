@@ -6,15 +6,27 @@
 
 *Zcash evine yeni kilitler*
 
+<<<<<<< HEAD
 > **19 Aralık 2026 itibarıyla durum:** NU8, 17 Aralık 2026'da 03:33 UTC'de (ABD saat dilimlerinde 16 Aralık akşamı) 3.685.000 numaralı blokta Mainnet'te etkinleştirildi. [ZIP 280](https://zips.z.cash/zip-0280) bu yüksekliği 13 Aralık 2026'da belirledi; hâlâ Taslak durumunda. NU8, Testnet'te 4.726.000 numaralı blokta etkinleştirildi.
+=======
+> **19 Aralık 2026 itibarıyla durum:** NU8 17 Aralık 2026 saat 03:33 UTC'de (ABD saat dilimlerinde 16 Aralık akşamı) Ana Ağ'da 3.685.000. blokta etkinleştirildi. [ZIP 280](https://zips.z.cash/zip-0280) bu yüksekliği 13 Aralık 2026'da belirledi; hâlâ Taslak statüsünde. NU8 Test Ağı'nda 4.726.000. blokta etkinleştirildi.
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 ## Kısaca
 
+<<<<<<< HEAD
 - NU8, en yeni Zcash [ağ yükseltmesidir](/start-here/network-upgrades). Görevi, Zcash'ı kuantum bilgisayarlara hazırlamaktır.
 - Şeffaf ZEC yeni bir adres türü kazanıyor. Buraya gönderilen coinler yalnızca hash fonksiyonlarıyla oluşturulmuş bir imza olan **Bonsai** ile harcanabilir.
 - **Sapling** havuzu yalnızca çıkışa açık hâle geliyor. Sapling coinleri harcamaya ve taşımaya devam edebilirsiniz; artık yeni coinler bu havuza giremeyecek.
 - İşlemler yeni bir biçime, **v7**'ye geçiyor. Eski biçimler çalışmaya devam edecek.
 - Blok süresi 25 saniye olarak kalıyor. NU8, 17 Aralık 2026'da 3.685.000 numaralı blokta Mainnet'te etkinleştirildi.
+=======
+- NU8, en son Zcash [ağ yükseltmesidir](/start-here/network-upgrades). Görevi, Zcash'ı kuantum bilgisayarlara hazırlamaktır.
+- Şeffaf ZEC yeni bir adres türü kazanıyor. Bu adrese gönderilen coinler yalnızca **Bonsai** ile harcanabilir; bu, karma fonksiyonlarıyla oluşturulmuş bir imzadır.
+- **Sapling** havuzu yalnızca çıkışa açık hâle geliyor. Sapling coinlerini harcamaya ve taşımaya devam edebilirsiniz; artık havuza yeni coin giremeyecek.
+- İşlemler yeni bir biçim olan **v7**'ye geçiyor. Eski biçimler çalışmaya devam ediyor.
+- Bloklar 25 saniyede kalıyor. NU8, 17 Aralık 2026'da Mainnet'te 3.685.000 numaralı blokta etkinleştirildi.
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 ---
 
@@ -32,9 +44,15 @@
 
 Zcash'ı üç kapısı olan bir ev olarak düşünün.
 
+<<<<<<< HEAD
 - **Camlı dükkân** şeffaf taraftır. Şeffaf `t` adresleri Bitcoin gibi çalışır ve herkes içini görebilir. Basın tahminlerine göre, açık anahtarları zaten açığa çıkmış yaklaşık 7,45 milyon ZEC burada bulunuyor ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
 - **Yan kapı**, eski korumalı havuz olan [Sapling](/zcash-tech/sapling)'dir.
 - **Kasa**, yeni korumalı havuz olan [Ironwood](/zcash-tech/ironwood)'dir. Bu havuzdaki note'lar gelecekteki kuantum sonrası bir protokole taşınabilir.
+=======
+- **Cam vitrin**, şeffaf taraftır. Şeffaf `t` adresler Bitcoin gibi çalışır ve herkes içini görebilir. Basın tahminlerine göre burada, açık anahtarları zaten ifşa olmuş yaklaşık 7,45 milyon ZEC bulunuyor ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **Yan kapı**, eski korumalı havuz olan [Sapling](/zcash-tech/sapling)'dır.
+- **Kasa**, yeni korumalı havuz olan [Ironwood](/zcash-tech/ironwood)'dır. Bu havuzdaki note'lar, gelecekteki kuantum sonrası bir protokole taşınabilir.
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 Büyük bir kuantum bilgisayar, eliptik eğri matematiğine dayandıkları için bir gün eski kilitleri açabilir. Bugün böyle bir makine yok. Zcash geliştiricileri, kimse kapı kolunu denemiyorken kilitleri erkenden değiştirmeyi tercih ediyor.
 
@@ -71,8 +89,13 @@ Sapling coinleriniz dondurulmuyor.
 
 ## NU8 ne yapmıyor
 
+<<<<<<< HEAD
 - Korumalı havuzları tamamen kuantum sonrası hâle getirmiyor. Bu havuz daha sonraki bir adımda gelecek ve NU8 bunun için zemin hazırlıyor.
 - Blok süresini 25 saniyede tutuyor; bu süre [NU7](/zcash-tech/nu7) tarafından 6 Kasım 2026'da belirlendi. 20 saniyelik blok fikrinden vazgeçildi.
+=======
+- Korumalı havuzları tamamen kuantum sonrası hâle getirmiyor. Bu havuz daha sonraki bir adımda geliyor; NU8 bunun için zemin hazırlıyor.
+- Blokları 25 saniyede tutuyor; bu hız [NU7](/zcash-tech/nu7) tarafından 6 Kasım 2026'da belirlendi. 20 saniyelik blok fikrinden vazgeçildi.
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 <br/>
 
@@ -80,7 +103,11 @@ Sapling coinleriniz dondurulmuyor.
 
 ### ZEC tutuyorsanız
 
+<<<<<<< HEAD
 Şimdilik hiçbir şey. Cüzdanınız NU8 desteği içeren bir güncelleme yayımladığında:
+=======
+Şimdilik hiçbir şey yapmanız gerekmiyor. Cüzdanınız NU8 desteği olan bir güncelleme yayımladığında:
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 1. Cüzdanınızı güncelleyin.
 2. Şeffaf coinleri yeni kuantum sonrası adresinize taşıyın.
@@ -90,10 +117,23 @@ Eski coinler harcanabilir durumda kalır; bu nedenle acele etmeniz gerekmez.
 
 ### Cüzdan geliştiriyorsanız
 
+<<<<<<< HEAD
 NU8 Mainnet'te etkin olduğundan dal kimliği ve etkinleştirme yüksekliği sabittir. Yeni adreslere para alma, bakiyeler, imzalama, Ledger ve Keystone donanım yazılımı, taşıma araçları ve tek kullanımlık anahtarların yeniden kullanımına karşı koruma desteği ekleyin.
+=======
+NU8 Mainnet üzerinde etkin olduğundan dal kimliği ve etkinleştirme yüksekliği sabittir. Yeni adreslere alma, bakiyeler, imzalama, Ledger ve Keystone donanım yazılımı, taşıma araçları ve tek kullanımlık anahtarların yeniden kullanılmasına karşı koruma için destek ekleyin.
+
+### Bir düğüm işletiyorsanız
+
+NU8, 3.685.000 numaralı bloktan beri etkindir. NU8 Mainnet desteği olmayan düğüm (node) sürümleri bu blok yüksekliğine ulaşmadan durdu ve ağla bağlantıları kesildi. Bu nedenle, henüz yükseltmediyseniz sürümünüzü yükseltin.
+
+- **Zebra**: [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (veya 8.0.0) sürümünü tercih edin. Her ikisi de NU8 ile uyumludur. 3.777.123. bloka (yaklaşık 12 Ocak 2027) kadar desteklenir.
+- **Zakura**: [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (veya 1.10.1 / 1.10.0) sürümünü tercih edin. Tümü ana ağda (Mainnet) NU8 desteği sunar. Destek süresi yaklaşık 3.728.739. blokta (Aralık 2026 sonlarında) sona erer.
+- **lightwalletd**: [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0) sürümüne yükseltin. v0.6.3 ve önceki sürümler V7 işlemlerini (transactions) ayrıştıramaz ve 3.685.000. blokta eşitlenmeyi durdurur.
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 ### Bir düğüm çalıştırıyorsanız
 
+<<<<<<< HEAD
 NU8, 3.685.000 numaralı bloktan beri etkin. NU8 Mainnet desteği olmayan düğüm sürümleri bu yükseklikten önce çalışmayı durdurdu ve ağdan koptu; henüz yükseltmediyseniz güncelleyin.
 
 - **Zebra**: [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) sürümünü (veya 8.0.0'ı) tercih edin. Her ikisi de NU8'i izler. 3.777.123 numaralı bloğa kadar desteklenir (yaklaşık 12 Ocak 2027).
@@ -103,6 +143,9 @@ NU8, 3.685.000 numaralı bloktan beri etkin. NU8 Mainnet desteği olmayan düğ�
 ### Bir borsa veya madencilik havuzu işletiyorsanız
 
 Blok ödülleri artık Sapling'e ödenemez ve Sapling'e yeni coinleri korumalı hâle getirme işlemi çalışmaz. Ironwood veya şeffaf ödeme adresleri ile yeni adres türü için plan yapın.
+=======
+Blok (block) ödülleri artık Sapling adresine ödenemez ve yeni coin'lerin Sapling içine korumalı (shielded) olarak aktarılması artık çalışmaz. Ironwood veya şeffaf (transparent) ödeme adreslerini (address) ve yeni adres türünü kullanmayı planlayın.
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 <br/>
 
@@ -127,6 +170,7 @@ Anket bağlayıcı değildir. ZODL, üç önlemin de amaçlarını destekledi an
 
 ## Sözlük
 
+<<<<<<< HEAD
 | Terim | Sade dille anlamı |
 |---|---|
 | NU8 | Zcash en yeni ağ yükseltmesi (3.685.000 numaralı blokta Mainnet'te etkinleştirildi); ZIP 280'de tanımlanmıştır |
@@ -137,6 +181,18 @@ Anket bağlayıcı değildir. ZODL, üç önlemin de amaçlarını destekledi an
 | Ironwood | Özel ZEC'lerin bulunduğu yeni korumalı havuz |
 | v7 transaction | ZIP 248 ile gelen yeni işlem biçimi |
 | Consensus branch ID | Bir dizi ağ kuralını tanımlayan sayı |
+=======
+| Terim | Sade açıklama |
+|---|---|
+| NU8 | ZIP 280'de tanımlanan, en son Zcash ağ yükseltmesi (network upgrade); Mainnet'te 3.685.000 numaralı blokta etkinleştirildi |
+| Post-quantum | Büyük bir kuantum bilgisayarın saldırılarına direnmek üzere tasarlanmış |
+| Bonsai | Şeffaf coin'ler için özet fonksiyonlarından oluşturulmuş bir imza (signature) şeması (ZIP 274) |
+| Transparent address | `t` ile başlayan ve Bitcoin adresi gibi çalışan herkese açık bir adres |
+| Sapling | Eski korumalı (shielded) havuz (pool); yalnızca çıkışa açık hâle geliyor |
+| Ironwood | Daha yeni korumalı havuz; gizli ZEC için kullanılır |
+| v7 transaction | ZIP 248'deki yeni işlem (transaction) biçimi |
+| Consensus branch ID | Bir ağ kuralları kümesini tanımlayan numara |
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 <br/>
 

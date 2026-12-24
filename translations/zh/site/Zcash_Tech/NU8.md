@@ -6,7 +6,11 @@
 
 *为Zcash这栋房子换新锁*
 
+<<<<<<< HEAD
 > **截至 2026 年 12 月 19 日的状态：**NU8于 2026 年 12 月 17 日 03:33 UTC 在主网区块 **3,685,000** 激活（美国时区为 12 月 16 日晚上）。[ZIP 280](https://zips.z.cash/zip-0280)于 2026 年 12 月 13 日设定了此高度；其状态仍为草案。NU8于测试网区块 4,726,000 激活。
+=======
+> **截至 2026 年 12 月 19 日的状态：**NU8已于 2026 年 12 月 17 日 03:33 UTC（美国各时区的 12 月 16 日晚间）在主网（Mainnet）区块（block）**3,685,000** 激活。[ZIP 280](https://zips.z.cash/zip-0280)于 2026 年 12 月 13 日确定了这一高度；其状态仍为草案。NU8已在测试网（Testnet）区块 4,726,000 激活。
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 ## 简要说明
 
@@ -14,7 +18,11 @@
 - 透明ZEC将新增一种地址。发送到该地址的币只能通过**Bonsai**消费，这是一种基于哈希函数构建的签名。
 - **Sapling** pool 将变为只出不进。你仍可消费和转移Sapling币，但新币将无法再进入。
 - 交易将采用一种新格式：**v7**。旧格式仍可使用。
+<<<<<<< HEAD
 - 区块仍为 25 秒。NU8于 2026 年 12 月 17 日在 Mainnet 的区块高度 3,685,000 处激活。
+=======
+- 区块仍为 25 秒。NU8已于 2026 年 12 月 17 日在 Mainnet 的第 3,685,000 个区块激活。
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 ---
 
@@ -90,6 +98,7 @@ NU8之后，将无法再向Sapling pool（[ZIP 219](https://zips.z.cash/zip-0219
 
 ### 如果你在开发钱包
 
+<<<<<<< HEAD
 NU8已在 Mainnet 上激活，因此分支 ID 和激活高度已确定。添加对新地址收款、余额显示、签名、Ledger和Keystone固件、迁移工具，以及防止重复使用一次性密钥的保护机制的支持。
 
 ### 如果你运行节点
@@ -103,6 +112,21 @@ NU8自区块高度3,685,000起已激活。不支持NU8主网的节点版本在�
 ### 如果你运营交易所或挖矿 pool
 
 区块奖励不再能够支付到Sapling，将新币屏蔽到Sapling的功能也会停止。请规划使用Ironwood或透明的收款地址，以及新的地址类型。
+=======
+NU8已在主网（Mainnet）上激活，因此分支 ID 和激活高度已经确定。新增对新地址（addresses）收款、余额显示、签名（signing）、Ledger和Keystone固件、迁移工具（migration tools）以及防止重复使用一次性密钥的保护机制的支持。
+
+### 如果你运行节点 (node)
+
+NU8 自区块 3,685,000 起已激活。不支持 NU8 主网的节点版本已在该高度之前停止运行，并与网络断开连接，因此如果尚未升级，请立即升级。
+
+- **Zebra**：优先使用 [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1)（或 8.0.0）。两个版本均遵循 NU8。支持持续至区块（block）3,777,123（约 2027 年 1 月 12 日）。
+- **Zakura**：优先使用 [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2)（或 1.10.1 / 1.10.0）。所有版本均支持主网（Mainnet）NU8。支持期限在区块 3,728,739 附近结束（2026 年 12 月下旬）。
+- **lightwalletd**：升级至 [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0)。v0.6.3 及更早版本无法解析 V7 交易（transactions），并会在区块 3,685,000 停止同步。
+
+### 如果你运营交易所或挖矿 pool
+
+区块（Block）奖励将无法再支付到Sapling，将新币屏蔽（Shielding）并存入Sapling的功能也将停止运作。请为使用Ironwood或透明（Transparent）收款地址（Address）以及新地址类型做好准备。
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 <br/>
 
@@ -127,6 +151,7 @@ NU8自区块高度3,685,000起已激活。不支持NU8主网的节点版本在�
 
 ## 术语表
 
+<<<<<<< HEAD
 | 术语 | 通俗含义 |
 |---|---|
 | NU8 | 最新的 Zcash网络升级（在主网上于区块 3,685,000 激活），定义见 ZIP 280 |
@@ -137,6 +162,18 @@ NU8自区块高度3,685,000起已激活。不支持NU8主网的节点版本在�
 | Ironwood | 较新的屏蔽池，是私密 ZEC 的归属地 |
 | v7 transaction | 来自 ZIP 248 的新交易格式 |
 | Consensus branch ID | 用于标识一组网络规则的数字 |
+=======
+| 术语 | 通俗释义 |
+|---|---|
+| NU8 | 最新的 Zcash 网络升级（network upgrade），由 ZIP 280 定义，已在主网（Mainnet）区块（block）3,685,000 激活 |
+| Post-quantum | 旨在抵御大型量子计算机的攻击 |
+| Bonsai | 一种基于哈希函数构建的签名（signature）方案，用于透明（transparent）币（ZIP 274） |
+| Transparent address | 以 `t` 开头的公开地址，工作方式类似 Bitcoin 地址 |
+| Sapling | 较早的屏蔽池（shielded pool），将变为只允许转出 |
+| Ironwood | 较新的屏蔽池，用于存放私密的 ZEC |
+| v7 transaction | ZIP 248 引入的新交易格式 |
+| Consensus branch ID | 用于标识一组网络规则的编号 |
+>>>>>>> i18n/sync-4defef01-win6-shard1
 
 <br/>
 

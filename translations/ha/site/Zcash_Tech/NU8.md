@@ -6,152 +6,152 @@
 
 *Sabbin makullai ga gidan Zcash*
 
-> **Matsayi a ranar 19 ga Disamba, 2026:** An kunna NU8 a Mainnet [Mainnet] a tubalin bayanai na **3,685,000** ranar 17 ga Disamba, 2026 da 03:33 UTC (da yammacin ranar 16 ga Disamba a yankunan lokacin Amurka). [ZIP 280](https://zips.z.cash/zip-0280) ya saita wannan tsayi ranar 13 ga Disamba, 2026; har yanzu yana da matsayin daftari [Draft]. An kunna NU8 a Testnet [Testnet] a tubalin bayanai na 4,726,000.
+> **Matsayi a ranar 19 ga Disamba, 2026:** An kunna NU8 a babban hanyar sadarwa (Mainnet) a tubalin bayanai (block) na **3,685,000** a ranar 17 ga Disamba, 2026, da ƙarfe 03:33 UTC (da yammacin 16 ga Disamba bisa lokutan Amurka). [ZIP 280](https://zips.z.cash/zip-0280) ya ƙayyade wannan lambar tubalin bayanai a ranar 13 ga Disamba, 2026; har yanzu yana matsayin daftari (Draft). An kunna NU8 a hanyar sadarwar gwaji (Testnet) a tubalin bayanai na 4,726,000.
 
-## A taƙaice
+## A Taƙaice
 
-- NU8 shi ne sabuwar Zcash [sabunta dokokin Zcash](/start-here/network-upgrades). Manufarsa ita ce shirya Zcash don kwamfutocin quantum.
-- Bayyane ga jama'a (transparent) ZEC zai sami sabon irin adireshin karbar kudi. Ana iya kashe kuɗin da aka aika zuwa gare shi da **Bonsai** kawai, tabbacin dijital da aka gina daga ayyukan hash.
-- Pool na **Sapling** zai zama na fita kawai. Har yanzu za ku iya kashewa da motsa kuɗaɗen Sapling, amma ba za a iya ƙara sabbin kuɗi cikinsa ba.
-- Mu'amalar kudi za ta sami sabon tsari, **v7**. Tsofaffin tsare-tsaren za su ci gaba da aiki.
-- Tubalin bayanai za su ci gaba da kasancewa na daƙiƙa 25. An kunna NU8 a Mainnet a tubalin bayanai na 3,685,000 a ranar 17 ga Disamba, 2026.
+- NU8 shi ne sabon Zcash [sabunta dokokin Zcash (network upgrade)](/start-here/network-upgrades). Manufarsa ita ce shirya Zcash domin zamanin kwamfutocin kwantam (quantum computers).
+- Sashen ZEC da yake bayyane ga jama'a (transparent) ya sami sabon nau'in adireshin karbar kudi (address). Ana iya kashe kuɗin da aka aika can ne kawai da **Bonsai**, wani tabbacin dijital (signature) da aka gina daga ayyukan hash (hash functions).
+- Pool (pool) na **Sapling** zai ba da damar fitar da kuɗi kawai. Har yanzu za ku iya kashe kuɗin Sapling ko ku motsa su, amma sabbin kuɗi ba za su iya shiga ba.
+- Mu'amalar kudi (transaction) ta sami sabon tsari, **v7**. Tsofaffin tsare-tsaren za su ci gaba da aiki.
+- Ana ci gaba da samar da tubalin bayanai duk bayan daƙiƙa 25. An kunna NU8 a babban hanyar sadarwa a tubalin bayanai na 3,685,000 a ranar 17 ga Disamba, 2026.
 
 ---
 
 ![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
-## Ga wa aka tsara wannan
+## Wa Wannan Shafin Ya Shafa?
 
-- Sabbin masu sha'awar da suka ga …NU8… ko …quantum-safe Zcash… a labarai, kuma suke son taƙaitaccen bayani
-- Duk wanda yake ajiye ZEC a bayyane ga jama'a, a adireshin Sapling ko a wallet na na'urar ajiya
-- Marubuta da masu daidaita tattaunawa da ke buƙatar shafi guda da za su iya haɗawa
+- Sabbin masu karatu da suka ga “NU8” ko “Zcash mai jure barazanar kwantam” a labarai, kuma suke son taƙaitaccen bayani
+- Duk wanda yake ajiye ZEC a adireshin karbar kudi da yake bayyane ga jama'a, ko a adireshin karbar kudi na Sapling, ko a wallet na na'urar ajiya (hardware wallet)
+- Marubuta da masu kula da tattaunawa da suke buƙatar shafi guda da za su iya bayar da mahadarsa
 
 <br/>
 
 ## Gidan Zcash
 
-Ku yi tunanin Zcash a matsayin gida mai ƙofofi uku.
+Ku ɗauki Zcash a matsayin gida mai ƙofofi 3.
 
-- **Shagon da bangon gilashi** shi ne ɓangaren da yake bayyane ga jama'a. Adireshoshin `t` bayyane ga jama'a suna aiki kamar na Bitcoin, kuma kowa na iya duba abin da ke ciki. Ƙididdigar manema labarai ta nuna cewa akwai kusan 7.45 miliyan ZEC a wurin waɗanda an riga an bayyana maɓallan jama'arsu ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
-- **Ƙofar gefe** ita ce [Sapling](/zcash-tech/sapling), tsohon pool mai kariya ta sirri.
-- **Akwatin tsaro** ita ce [Ironwood](/zcash-tech/ironwood), sabon pool mai kariya ta sirri. Ana iya matsar da Kimar kudi ta sirri a cikinsa zuwa wata yarjejeniya ta gaba mai jure hare-haren quantum.
+- **Gaban shago na gilashi** shi ne sashen da yake bayyane ga jama'a. Adireshoshin `t` da suke bayyane ga jama'a suna aiki kamar na Bitcoin, kuma kowa zai iya leƙawa ciki. Bisa ƙiyasin kafafen labarai, akwai kimanin ZEC miliyan 7.45 a wurin waɗanda maɓallansu na jama'a (public keys) sun riga sun bayyana ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **Ƙofar gefe** ita ce [Sapling](/zcash-tech/sapling), tsohon pool Mai kariya ta sirri (shielded).
+- **Akwatin ƙarfe na ajiya** shi ne [Ironwood](/zcash-tech/ironwood), sabon pool Mai kariya ta sirri. Za a iya matsar da kowace Kimar kudi ta sirri (note) da ke cikinsa zuwa ƙa'idar sadarwa mai jure barazanar kwantam (post-quantum protocol) a nan gaba.
 
-Wata babbar kwamfutar quantum za ta iya buɗe tsoffin makullan wata rana, domin sun dogara da lissafin elliptic-curve. Babu irin wannan na'ura a yau. Masu habbaka manhajar Zcash sun fi son sauya makullan da wuri, tun kafin wani ya gwada buɗe ƙofar.
+Wata rana babbar kwamfutar kwantam za ta iya buɗe tsofaffin makullan ba tare da maɓallinsu ba, domin suna dogara da lissafin lanƙwasassun siffofin elliptic (elliptic-curve math). A yau babu irin wannan na'ura. Kowane mai habbaka manhaja (developer) na Zcash ya fi son a sauya makullan tun da wuri, kafin wani ya fara gwada hannun ƙofar.
 
 <br/>
 
-## Abin da NU8 ke sauyawa
+## Abin da NU8 Ya Sauya
 
-### Sabon makulli ga shagon
+### Sabon makulli ga gaban shago
 
-A yau ana kashe kuɗin bayyane ga jama'a da tabbacin dijital na ECDSA. Kwamfutar quantum za ta iya ƙirƙirar jabun tabbacin. NU8 yana ƙara sabon irin adireshin karbar kudi, inda ake kashe kuɗin cikinsa da **Bonsai** ([ZIP 274](https://zips.z.cash/zip-0274)). An gina Bonsai daga ayyukan hash kawai, kuma masu bincike ba su san wata hanya mai sauri ta kai hari kan ingantaccen hash ta amfani da quantum ba. Wallet na na'urar ajiya yana sanya hannu da shi cikin daƙiƙu. Dokokin shigar da shi cikin Zcash suna cikin [ZIP 273](https://zips.z.cash/zip-0273).
+A yau, ana kashe kuɗin da yake bayyane ga jama'a ta amfani da tabbacin dijital na ECDSA. Kwamfutar kwantam za ta iya ƙirƙirar jabu irin wannan tabbacin. NU8 ya ƙara sabon nau'in adireshin karbar kudi da ake kashe kuɗin da ke cikinsa da **Bonsai** ([ZIP 274](https://zips.z.cash/zip-0274)). An gina Bonsai daga ayyukan hash kawai, kuma masu bincike ba su san wata hanya mai sauri da kwamfutar kwantam za ta iya kai hari ga ingantaccen hash ba. Wallet na na'urar ajiya yana samar da tabbacin dijital da shi cikin 'yan daƙiƙu. Dokokin shigar da shi cikin Zcash suna cikin [ZIP 273](https://zips.z.cash/zip-0273).
 
-Tsofaffin kuɗaɗen da ake gani ga jama'a za su ci gaba da aiki, kuma za a kashe su kamar yadda ake yi a yau. Sabbin kuɗaɗen da aka aika zuwa sabon irin adireshin karbar kudi ne kawai za su sami sabon kariya, don haka mutane za su bukaci matsar da kuɗaɗensu sau ɗaya da zarar wallet sun fara tallafa wa hakan.
+Tsofaffin kuɗin da suke bayyane ga jama'a za su ci gaba da aiki, kuma za a ci gaba da kashe su kamar yadda ake yi a yau. Kuɗin da aka aika zuwa sabon nau'in adireshin karbar kudi ne kawai za su sami sabuwar kariyar, saboda haka masu kuɗi za su buƙaci su motsa kuɗinsu da zarar manhajojin wallet (wallet) sun fara tallafa masa.
 
-Har yanzu ana duba tsarin Bonsai, kuma ba a yi masa binciken tsaro mai zaman kansa ba tukuna.
+Har yanzu ana nazarin tsarin Bonsai, kuma ba a yi masa binciken tsaro mai zaman kansa ba tukuna.
 
-### Sapling zai zama na fita kawai
+### Daga Sapling ana iya fitar da kuɗi kawai
 
-Bayan NU8, ba za a iya saka wani sabon abu cikin pool na Sapling ba ([ZIP 219](https://zips.z.cash/zip-0219)). Har yanzu za ku iya kashe kuɗaɗen Sapling, aika su tsakanin adireshoshin Sapling, da fitar da su zuwa Ironwood ko wani wuri. Masu hakar ma'adinan crypto ba za su iya karɓar ladan tubalin bayanai cikin Sapling ba.
+Bayan NU8, babu sabon kuɗin da zai iya shiga pool na Sapling ([ZIP 219](https://zips.z.cash/zip-0219)). Har yanzu za ku iya kashe kuɗin Sapling, ku aika su tsakanin adireshoshin Sapling, ko ku fitar da su zuwa Ironwood ko wani wuri. Mai hakar ma'adinan crypto (miner) ba zai ƙara iya karɓar ladan tubalin bayanai a Sapling ba.
 
-Dalili shi ne ba za a iya dawo da Kimar kudi ta sirri ta Sapling bayan an samu kutse ta quantum ba. Rufe hanyar shiga zai hana pool ƙara girma, kuma ya ba masu habbaka manhaja damar mai da hankali kan Ironwood. Zcash ta taɓa yin haka a baya. An rufe Sprout ga sabbin kuɗaɗe a Canopy, sannan Orchard a NU6.3.
+Dalili kuwa shi ne, ba za a iya dawo da Kimar kudi ta sirri ta Sapling ba idan kwamfutar kwantam ta karya kariyar. Rufe hanyar shiga yana hana pool ƙara girma, kuma yana ba duk mai habbaka manhaja damar mayar da hankali kan Ironwood. Zcash ya taɓa yin haka. An hana sabbin kuɗi shiga Sprout a lokacin Canopy, haka kuma an hana su shiga Orchard a lokacin NU6.3.
 
-Ba a daskarar da kuɗaɗen Sapling ɗinku ba.
+Ba a daskarar da kuɗinku na Sapling ba.
 
 ### Sabon tsarin mu'amalar kudi, v7
 
-Mu'amalar kudi tana kama da akwatin jigilar kaya mai sassa daban-daban. Tsarin v7 ([ZIP 248](https://zips.z.cash/zip-0248)) ya zo da jerin sassan da aka amince da su, kuma masu habbaka manhaja za su iya ƙara sababbi daga baya ba tare da sake tsara akwatin ba. Tsare-tsaren v5 da v6 za su ci gaba da aiki, kuma nodes za su karɓi duka ukun.
+Mu'amalar kudi tana kama da kwalin jigilar kaya mai ɗakuna. Tsarin v7 ([ZIP 248](https://zips.z.cash/zip-0248)) ya zo da jerin ɗakunan da aka amince da su, kuma mai habbaka manhaja zai iya ƙara sababbi daga baya ba tare da sake tsara kwalin ba. Tsarin v5 da na v6 za su ci gaba da inganci, kuma kowace na'urar node (node) tana karɓar dukkan tsarin 3.
 
-### Ƙarin ƙananan abubuwa
+### Sauran ƙananan sauye-sauye
 
-- ZIP 280 kuma ya lissafa dokokin cire Network Sustainability Mechanism ([ZIP 233](https://zips.z.cash/zip-0233)), takamaiman kudin sarrafa mu'amalar ([ZIP 2002](https://zips.z.cash/zip-2002)), da sauyin tallafi ([ZIP 1018](https://zips.z.cash/zip-1018)) wanda zai ƙirƙiri sabon akwatin ajiya na wani asusun ci gaban gaba da kare hakkin doka, sannan ya matsar da 50,000 ZEC daga kuɗaɗen Zcash Community Grants zuwa Network Sustainability Mechanism.
-- Masu habbaka manhaja suna gano sabuntawar da ID na reshen yarjejeniyar nodes, `0x42E13092`.
-
-<br/>
-
-## Abin da NU8 ba ya yi
-
-- Ba ya sa Rukunin ZEC masu kariya ta sirri su zama masu jure hare-haren quantum gaba ɗaya. Wannan pool zai zo a wani mataki na gaba, kuma NU8 yana share masa fagen.
-- Yana barin tubalin bayanai a daƙiƙa 25, saurin da [NU7](/zcash-tech/nu7) suka tsara a ranar 6 ga Nuwamba, 2026. An yi watsi da ra'ayin tubalin bayanai na daƙiƙa 20.
+- ZIP 280 ya kuma lissafa dokokin cire Tsarin Dorewar Hanyar Sadarwa (Network Sustainability Mechanism) ([ZIP 233](https://zips.z.cash/zip-0233)), dokokin fayyace kudin sarrafa mu'amalar (fee) ([ZIP 2002](https://zips.z.cash/zip-2002)), da sauyin tsarin bayar da kuɗi ([ZIP 1018](https://zips.z.cash/zip-1018)) da ya kafa sabon ma'ajin kuɗi mai kullewa don asusun raya manhaja da kariya ta shari'a a nan gaba, sannan ya tura ZEC 50,000 daga kuɗin Zcash Community Grants zuwa Tsarin Dorewar Hanyar Sadarwa.
+- Mai habbaka manhaja yana gane wannan sabuntawa ta lambar gano reshen yarjejeniyar nodes (consensus branch ID) ɗinsa, `0x42E13092`.
 
 <br/>
 
-## Abin da kuke buƙatar yi
+## Abin da NU8 Bai Yi Ba
 
-### Idan kuna da ZEC
+- Bai sa Rukunin ZEC masu kariya ta sirri (shielded pools) su zama masu cikakkiyar kariya daga barazanar kwantam ba. Wannan sabon pool zai zo a wani mataki na gaba, kuma NU8 yana share masa fage.
+- Ana ci gaba da samar da tubalin bayanai duk bayan daƙiƙa 25, wato saurin da [NU7](/zcash-tech/nu7) ya ƙayyade a ranar 6 ga Nuwamba, 2026. An yi watsi da shawarar samar da tubalin bayanai duk bayan daƙiƙa 20.
 
-A yanzu, babu komai. Lokacin da wallet ɗinku ya fitar da sabuntawa mai tallafa wa NU8:
+<br/>
 
-1. Sabunta wallet ɗinku.
-2. Matsar da kuɗaɗen da ake gani ga jama'a zuwa sabon adireshin karbar kudi na ku na jure hare-haren quantum.
-3. Matsar da kuɗaɗen Sapling zuwa Ironwood ta amfani da kayan aikin ƙaura da wallet ɗinku ke bayarwa.
+## Abin da Ya Kamata Ku Yi
 
-Za a ci gaba da iya kashe tsofaffin kuɗaɗe, saboda haka babu buƙatar gaggawa.
+### Idan kuna riƙe da ZEC
+
+A yanzu, ba sai kun yi komai ba. Idan wallet ɗinku ya fitar da sabuntawa mai tallafa wa NU8:
+
+1. Ku sabunta wallet ɗinku.
+2. Ku motsa kuɗin da suke bayyane ga jama'a zuwa sabon adireshin karbar kudi na ku mai jure barazanar kwantam.
+3. Ku motsa kuɗin Sapling zuwa Ironwood ta amfani da kayan aikin software na ƙaura (migration tool) da wallet ɗinku ya tanada.
+
+Za ku ci gaba da iya kashe tsofaffin kuɗin, don haka babu buƙatar gaggawa.
 
 ### Idan kuna gina wallet
 
-NU8 yana aiki a Mainnet, don haka ID na reshe da tsayin kunnawa sun tabbata. Ku ƙara tallafi don karɓar kuɗi a sababbin adireshoshin karbar kudi [addresses], ma'aunin kuɗi [balances], sanya hannu [signing], Ledger da firmware na Keystone, kayan aikin ƙaura, da kariya daga sake amfani da maɓallan amfani sau ɗaya.
+NU8 yana aiki a babban hanyar sadarwa, don haka an riga an ƙayyade lambar reshen da lambar tubalin bayanai na kunnawa. Ku ƙara tallafi don karɓar kuɗi a sabbin adireshoshin, nuna ma'aunin kuɗi, samar da tabbacin dijital, manhajar cikin na'ura (firmware) ta Ledger da Keystone, kayan aikin software na ƙaura, da kariya daga sake amfani da maɓallan da aka tanada don amfani sau 1 kawai.
 
-### Idan kuna tafiyar da node [node]
+### Idan kuna tafiyar da node
 
-NU8 ya kasance yana aiki tun daga tubalin bayanai na 3,685,000. Fitarwar node waɗanda ba su da goyon bayan Mainnet na NU8 sun daina kafin wannan tsayin kuma an katse su daga network, don haka ku sabunta idan ba ku yi ba tukuna.
+NU8 yana aiki tun daga tubalin bayanai na 3,685,000. Sigar node da ba ta tallafa wa NU8 a babban hanyar sadarwa ba ta tsaya kafin wannan lambar tubalin bayanai, kuma ta yanke daga hanyar sadarwar. Don haka ku sabunta idan ba ku riga kun yi ba.
 
-- **Zebra**: A fi amfani da [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (ko 8.0.0). Dukansu suna bin NU8. Ana tallafa musu har zuwa tubalin bayanai [block] 3,777,123 (~12 Janairu 2027).
-- **Zakura**: A fi amfani da [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (ko 1.10.1 / 1.10.0). Dukansu suna tallafawa Mainnet NU8. Lokacin tallafi yana ƙarewa kusa da tubalin bayanai 3,728,739 (ƙarshen Disamba 2026).
-- **lightwalletd**: Sabunta zuwa [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). v0.6.3 da waɗanda suka gabace ta ba za su iya tantance mu'amalolin kudi na V7 ba kuma suna daina daidaitawa a tubalin bayanai 3,685,000.
+- **Zebra**: Ku fi son amfani da [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (ko 8.0.0). Dukansu suna bin NU8. Za a tallafa musu har zuwa tubalin bayanai na 3,777,123 (wajen 12 ga Janairu, 2027).
+- **Zakura**: Ku fi son amfani da [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (ko 1.10.1 / 1.10.0). Dukkansu suna tallafa wa NU8 a babban hanyar sadarwa. Wa'adin tallafi zai ƙare wajen tubalin bayanai na 3,728,739 (ƙarshen Disamba 2026).
+- **lightwalletd**: Ku sabunta zuwa [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). Sigar v0.6.3 da waɗanda suka gabace ta ba sa iya karanta mu'amalar kudi ta V7, kuma suna daina daidaitawa da hanyar sadarwa a tubalin bayanai na 3,685,000.
 
-### Idan kuna tafiyar da dandali na cinikin kudaden dijital ko pool na hakar ma'adinan dijital
+### Idan kuna tafiyar da dandali na cinikin kudaden dijital ko pool na hakar kudaden dijital
 
-Ba za a sake biyan ladan tubalan bayanai [Block rewards] zuwa Sapling ba, kuma saka sabbin tsabar kudi cikin Sapling cikin yanayin kariya ta sirri [shielding] zai daina aiki. Ku shirya don Ironwood ko adireshoshin karbar kuɗi na biyan kuɗi bayyane ga jama'a [transparent payout addresses], da kuma sabon nau'in adireshin karbar kudi [address type].
-
-<br/>
-
-## Ƙuri'ar masu riƙe da kuɗi
-
-An gudanar da ƙuri'ar masu riƙe da kuɗi mai zaman kanta daga 5 ga Disamba har zuwa ƙarfe 8 na safe EST a ranar 8 ga Disamba, 2026 (sanarwar [announcement](https://x.com/ZakuraZcash/status/2129364079995478024) ta fito daga Zakura). Ta yi tambayoyi uku: sa hannun da ya dogara da hash don mu'amalolin kudi na bayyane ga jama'a, dakatarwar wucin gadi ta Ironwood idan an tabbatar da wata matsalar tsaro, da kashe damar saka kuɗi cikin Sapling. Kimanin 1.63 miliyan ZEC ne suka shiga, kuma kowace amsa ta samu sama da 99.5% na ƙuri'un …eh… ([The Block](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502), [CoinMarketCap](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)).
-
-Ƙuri'ar ba ta da ikon ɗaure hukunci. ZODL ta goyi bayan manufofin dukkan matakai ukun, amma ba ta amince da ƙuri'ar kanta ba. Ta kuma bayyana cewa saka kuɗi cikin Sapling yana cikin daftarin iyakar NU8 (matsayin [ZODL a kan Zcash Community Forum](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)). Masu habbaka manhaja suna tsara sabuntawar ta hanyar ZIPs. Dakatarwar Ironwood tambaya ce kawai a ƙuri'ar, don amfani da ita idan an samu gaggawar tsaro, kuma NU8 ba ta da irin wannan makunnin kashewa. Duba [Ƙuri'ar Masu Riƙe da Kuɗi Masu Kariya ta Sirri](/zcash-tech/shielded-coinholder-voting).
+Ba za a iya biyan ladan tubalin bayanai zuwa Sapling ba, kuma ba za a ƙara iya saka sabbin kuɗi a ƙarƙashin kariya ta sirri a Sapling ba. Ku yi shirin amfani da adireshoshin biyan kuɗi na Ironwood ko waɗanda suke bayyane ga jama'a, kuma ku shirya wa sabon nau'in adireshin karbar kudi.
 
 <br/>
 
-## Kurakurai da aka saba yi
+## Ƙuri'ar jin ra'ayin masu riƙe da kuɗi
 
-- **…NU8 ya sa dukkan Zcash sun zama masu jure hare-haren quantum.…** Ya shafi ɓangaren da ake gani ga jama'a kuma ya fara rufe Sapling. Pool mai kariya ta sirri wanda zai jure hare-haren quantum gaba ɗaya zai zo a wani mataki na gaba.
-- **…Adireshin t nawa na da ya zama amintacce da kansa.…** Kuɗaɗen da aka matsar zuwa sabon adireshin karbar kudi na jure hare-haren quantum ne kawai za su sami kariyar.
-- **…Za a daskarar da kuɗaɗen Sapling nawa.…** Ana iya ci gaba da kashewa da ƙaura bayan NU8.
-- **…Ƙuri'ar ta yanke shawarar NU8.…** Ƙuri'ar ba ta da ikon ɗaure hukunci. ZIPs da masu habbaka manhaja ne ke tsara sabuntawar.
-- **…Bonsai ita ce ZIP 248.…** Bonsai ita ce ZIP 274. ZIP 248 shi ne tsarin mu'amalar kudi.
-- **…Tubalin bayanai za su ƙara sauri.…** Tubalin bayanai za su ci gaba da kasancewa na daƙiƙa 25.
+An gudanar da ƙuri'ar jin ra'ayin masu riƙe da kuɗi mai zaman kanta daga ranar 5 ga Disamba har zuwa ƙarfe 8 na safe EST a ranar 8 ga Disamba, 2026 ([sanarwar](https://x.com/ZakuraZcash/status/2129364079995478024) ta fito daga Zakura). An yi tambayoyi 3: Ko a yi amfani da tabbacin dijital da aka gina daga ayyukan hash don mu'amalar kudi da take bayyane ga jama'a, ko a dakatar da Ironwood na ɗan lokaci idan an tabbatar da wata kafa ta tsaro, da kuma ko a hana saka kuɗi a Sapling. An yi amfani da kimanin ZEC miliyan 1.63 wajen kaɗa ƙuri'ar, kuma kowace tambaya ta sami amsar “eh” fiye da 99.5% ([The Block](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502), [CoinMarketCap](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)).
+
+Sakamakon ƙuri'ar bai zama wajibi a bi ba. ZODL ya goyi bayan manufofin dukkan matakan 3, amma bai amince da ƙuri'ar kanta ba. Ya kuma nuna cewa batun saka kuɗi a Sapling ya riga ya shiga cikin abubuwan da daftarin NU8 ya ƙunsa ([Matsayin ZODL a Dandalin Al'ummar Zcash](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)). Kowane mai habbaka manhaja yana taimakawa wajen tsara sabuntawar ta hanyar ZIPs. Batun dakatar da Ironwood tambaya ce kawai a ƙuri'ar game da yanayin gaggawa, kuma NU8 ba shi da irin wannan hanyar dakatarwa. Ku duba [Zaɓen Masu Riƙe da Kuɗi Mai kariya ta sirri](/zcash-tech/shielded-coinholder-voting).
+
+<br/>
+
+## Kurakuran fahimta da aka saba yi
+
+- **“NU8 ya sa dukkan Zcash ya zama mai cikakkiyar kariya daga barazanar kwantam.”** Ya shafi sashen da yake bayyane ga jama'a, kuma ya fara rufe Sapling. Pool Mai kariya ta sirri da zai ba da cikakkiyar kariya daga barazanar kwantam zai zo ne a wani mataki na gaba.
+- **“Tsohon adireshin karbar kudi na nau'in t-address zai sami kariya da kansa.”** Kuɗin da aka motsa zuwa sabon adireshin karbar kudi mai jure barazanar kwantam ne kawai za su sami kariyar.
+- **“Za a daskarar da kuɗina na Sapling.”** Ana ci gaba da iya kashe kuɗi da yin ƙaura bayan NU8.
+- **“Ƙuri'ar ce ta yanke shawara kan NU8.”** Sakamakon ƙuri'ar bai zama wajibi a bi ba. An ƙayyade sabuntawar ta hanyar ZIPs da aikin kowane mai habbaka manhaja.
+- **“Bonsai shi ne ZIP 248.”** Bonsai shi ne ZIP 274. ZIP 248 shi ne tsarin mu'amalar kudi.
+- **“Za a sake ƙara saurin samar da tubalin bayanai.”** Ana ci gaba da samar da tubalin bayanai duk bayan daƙiƙa 25.
 
 <br/>
 
 ## Ƙamus
 
-| Kalma | Ma’ana cikin Hausa mai sauƙi |
+| Kalma | Ma'ana a sauƙaƙe |
 |---|---|
-| NU8 | Sabon sabunta dokokin Zcash [network upgrade] (an kunna shi a Mainnet a tubalin bayanai [block] na 3,685,000), wanda aka ayyana a ZIP 280 |
-| Post-quantum | An tsara shi domin ya yi tsayayya da hare-hare daga babbar kwamfutar quantum |
-| Bonsai | Tsarin tabbacin dijital [signature scheme] da aka gina daga ayyukan hash, domin tsabar kuɗi bayyane ga jama'a [transparent coins] (ZIP 274) |
-| Transparent address | Adireshin jama'a ne, wanda yake farawa da `t`, kuma yake aiki kamar adireshin Bitcoin |
-| Sapling | Tsohon pool Mai kariya ta sirri [shielded], wanda yanzu fita-kawai ne |
-| Ironwood | Sabon pool Mai kariya ta sirri, wurin adana ZEC masu zaman kansu |
+| NU8 | Sabon sabunta dokokin Zcash na Zcash (an kunna shi a babban hanyar sadarwa a tubalin bayanai na 3,685,000), kamar yadda aka bayyana a ZIP 280 |
+| Post-quantum | An ƙera shi don ya jure hare-haren babbar kwamfutar kwantam |
+| Bonsai | Tsarin tabbacin dijital da aka gina daga ayyukan hash don kuɗin da suke bayyane ga jama'a (ZIP 274) |
+| Transparent address | Adireshin karbar kudi da kowa zai iya gani, wanda yake farawa da `t` kuma yake aiki kamar adireshin karbar kudi na Bitcoin |
+| Sapling | Tsohon pool Mai kariya ta sirri, wanda za a iya fitar da kuɗi daga cikinsa kawai |
+| Ironwood | Sabon pool Mai kariya ta sirri, wurin ajiye ZEC cikin sirri |
 | v7 transaction | Sabon tsarin mu'amalar kudi daga ZIP 248 |
-| Consensus branch ID | Lambar da ke gano wani rukuni na dokokin network |
+| Consensus branch ID | Lambar da ake amfani da ita don gane wani rukuni na dokokin hanyar sadarwa |
 
 <br/>
 
-## Albarkatu
+## Majiyoyi
 
-- [ZIP 280: Ƙaddamar da NU8 Network Upgrade](https://zips.z.cash/zip-0280)
-- [ZIP 273: Yarjejeniyar bayyane ga jama'a ta bayan quantum](https://zips.z.cash/zip-0273)
-- [ZIP 274: Bonsai, tsarin sa hannun bayyane ga jama'a na bayan quantum](https://zips.z.cash/zip-0274)
-- [ZIP 219: Kashe ƙara sabon ƙima zuwa pool ɗin ƙimar Sapling Chain](https://zips.z.cash/zip-0219)
-- [ZIP 248: Tsarin mu'amalar kudi mai faɗaɗawa](https://zips.z.cash/zip-0248)
-- [Zcash Community Forum: Matsayin ZODL game da ƙuri'ar masu riƙe da kuɗi mai zaman kanta](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)
-- [Zakura: Sanarwar ƙuri'ar masu riƙe da kuɗi a X (5 ga Disamba, 2026)](https://x.com/ZakuraZcash/status/2129364079995478024)
-- [The Block: Masu riƙe da Zcash sun goyi bayan sabuntawar bayan quantum a ƙuri'ar da kusan kowa ya amince da ita (8 ga Disamba, 2026)](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502)
-- [CoinMarketCap Academy: Masu riƙe da Zcash sun goyi bayan matakan tsaro uku na quantum](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)
-- [Crypto Briefing: Masu habbaka manhajar Zcash sun bayyana Bonsai (Disamba 2026)](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)
+- [ZIP 280: Aiwatar da Sabunta dokokin Zcash na NU8](https://zips.z.cash/zip-0280)
+- [ZIP 273: Ƙa'idar Sashen da Yake Bayyane ga Jama'a Mai Jure Barazanar Kwantam](https://zips.z.cash/zip-0273)
+- [ZIP 274: Bonsai, Tsarin Tabbacin Dijital Mai Jure Barazanar Kwantam don Sashen da Yake Bayyane ga Jama'a](https://zips.z.cash/zip-0274)
+- [ZIP 219: Hana Ƙara Sabbin Kuɗi a Pool na Kuɗin da Ke Kan Chain (chain) na Sapling](https://zips.z.cash/zip-0219)
+- [ZIP 248: Tsarin Mu'amalar kudi da Za a Iya Faɗaɗawa](https://zips.z.cash/zip-0248)
+- [Dandalin Al'ummar Zcash: Matsayin ZODL Kan Ƙuri'ar Jin Ra'ayin Masu Riƙe da Kuɗi Mai Zaman Kanta](https://forum.zcashcommunity.com/t/zodls-position-on-the-independent-coinholder-poll/59952)
+- [Zakura: Sanarwar ƙuri'ar jin ra'ayin masu riƙe da kuɗi a X (5 ga Disamba, 2026)](https://x.com/ZakuraZcash/status/2129364079995478024)
+- [The Block: Masu riƙe da Zcash sun goyi bayan sabuntawa masu jure barazanar kwantam a ƙuri'ar da kusan kowa ya amince (8 ga Disamba, 2026)](https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502)
+- [CoinMarketCap Academy: Masu riƙe da Zcash sun goyi bayan matakan kariya daga barazanar kwantam guda 3](https://coinmarketcap.com/academy/article/zcash-holders-vote-quantum-security-measures)
+- [Crypto Briefing: Masu aikin mai habbaka manhaja na Zcash sun gabatar da Bonsai (Disamba 2026)](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)
 
 <br/>
 
@@ -161,9 +161,9 @@ An gudanar da ƙuri'ar masu riƙe da kuɗi mai zaman kanta daga 5 ga Disamba har
 - [Bonsai, A Sauƙaƙe](/zcash-tech/bonsai)
 - [Ironwood](/zcash-tech/ironwood)
 - [Sapling](/zcash-tech/sapling)
-- [Shin Zcash na bayan quantum ne?](/zcash-tech/is-zcash-post-quantum)
-- [Tsaron Bayan Quantum](/zcash-tech/post-quantum-security)
-- [Ƙuri'ar Masu Riƙe da Kuɗi Masu Kariya ta Sirri](/zcash-tech/shielded-coinholder-voting)
-- [Zcash Sabunta Dokokin Network](/start-here/network-upgrades)
+- [Shin Zcash Yana Jure Barazanar Kwantam?](/zcash-tech/is-zcash-post-quantum)
+- [Kariya daga Barazanar Kwantam](/zcash-tech/post-quantum-security)
+- [Zaɓen Masu Riƙe da Kuɗi Mai kariya ta sirri](/zcash-tech/shielded-coinholder-voting)
+- [Sabunta dokokin Zcash na Zcash](/start-here/network-upgrades)
 
-_[Olly Okeev](https://x.com/OllyOkeev) ne ya rubuta don ZecHub._
+_[Olly Okeev](https://x.com/OllyOkeev) ne ya rubuta wa ZecHub._
