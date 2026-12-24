@@ -4,6 +4,8 @@
 
 > **このリストについて。** サイトが閉鎖されている、または活動がない項目は削除されています。リンクが機能していても、販売者が現在もZECを受け付けているとは限りません。そのため、販売者自身のチャネルを確認し、シールドされたアドレス（address）を使用し、これまでにそのアドレスへ支払ったことがない場合は、まず少額のテスト送金を行ってください。
 
+**プライバシーの強化。|** よく知られた従来の決済手段とは異なり、Zcashは zk-SNARKs のおかげで、ブロックチェーン上でシールドされて（公に見えることなく）取引を安全に保ちます。取引に関わるデータは送信者と受信者だけが見ることができます。
+
 ## オンライン、世界中で利用可能
 
 ウォレットがあればどこからでも利用できるサービスです。
@@ -160,6 +162,28 @@ u1nvhfur5lruk4lzy7v5j4wqs65rvslk7tvgxvcjpe7f8u08vjs98rsg9sralpnwgzzkevtr6k2flh7g
 u10jd0tcj24p9rcju047lymtp9nx38h90j09rnr4ru6e8476822saywgn6phe373q78myrf2ew2j6kstdfjnwz2d34w5ahjeae7hvag73mf3t3ect7qcuxd6yycgzwu8pchhqu23m4cmkezrxtcvzdxc7a7n4xkcqqkzwrtudzsmd947dgg0am974me4cwedn0pp7xchpqwr0n6y9uc32
 ```
 
+
+---
+
+1. **Meile dVPN** | Sentinelネットワーク上の分散型VPN
+
+MeileはMathNodesチームによるdVPNクライアントで、Sentinelネットワーク上で動作します。ノードは単一の企業ではなくコミュニティのメンバーによって運営されています。サブスクリプションはアプリ内で支払い、シールドされたZECでの支払いはBTCPayで処理されます。モバイルクライアントに加えて、Windows、macOS、Linux向けのビルドが用意されています。
+
+**ウェブサイト**: [Meile dVPN on MathNodes](https://mathnodes.com/index.php/meile-dvpn-client-linux-os-x/)（meile.app が転送先）
+
+---
+
+## サードパーティ経由でのAIクレジットとギフトカードの支払い
+
+OpenRouterまたは [Venice AI](https://checkout.rozo.ai/services/venice) にクレジットを追加するには、アカウントで暗号通貨の支払いリンクを作成し、それを [ROZO Checkout](https://checkout.rozo.ai/zec) に貼り付けて、ZECを選択します。ROZOはZECで金額を提示し、サービスにはUSDCで支払います。[OpenRouterへのZECチャージの様子](https://youtu.be/jcuecUCiOBs) をご覧ください。
+
+**プライバシー:** 透過的な支払いの場合、ROZOは使い捨ての `t1` アドレスを提供します。シールドされた残高から送金しても、金額と時間は公開されます。[シールドされたオプション](https://forum.zcashcommunity.com/t/pay-openrouter-and-venice-ai-with-zec/58192/9) が利用可能な場合は、新しいUnified Addressが提供されます。ウォレットがシールドされた支払いを行っているか確認してください。それでもサービス側はクレジットをアカウントに紐付けることができます。
+
+**OpenAIギフトカード（米国のみ）。** [ROZO Chat](https://rozo.ai/chat) 経由で [OpenAIギフトカードをZECで購入](https://youtu.be/y-TijLXQ3G8) できます。[引き換え](https://checkout.rozo.ai/blog/pay-codex-with-crypto#who-can-redeem-an-openai-gift-card) には、米国に所在し、USD建てで請求される米国のChatGPTアカウントが必要です。
+
+**その他のギフトカード。** Netflix、Steam、Spotifyのギフトカードは、国や地域によっては米国外でも入手できる場合があります。支払う前に、カードがお使いのアカウントの地域で引き換え可能か確認してください。
+
+---
 
 ## あなたのビジネスを追加する
 
