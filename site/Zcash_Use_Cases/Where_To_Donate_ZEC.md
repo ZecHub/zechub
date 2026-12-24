@@ -43,7 +43,7 @@ Both still support the organization. Shielded just keeps the gift private.
 | Zcash Foundation | US nonprofit that builds Zcash infrastructure like Zebra and FROST | [Donation form](https://www.jotform.com/form/251874383638065) | Shielded (Unified) | Says it is a 501(c)(3) and that ZEC gifts are tax-deductible. The form asks for the date, amount and USD value if you want a receipt |
 | Mothers Against Cruel Sentencing | US group working against unjust prison sentences | [Donate](https://mothersagainstcruelsentencing.org/donate/) | Shielded (Unified) | Says it is a 501(c)(3) and that donations are tax-deductible |
 | ZecHub | The community education hub behind this wiki | [Donate](https://zechub.wiki/donation) | Shielded (Unified) | No tax status stated |
-| Open Privacy Research Society | Canadian nonprofit behind the Cwtch private messenger | [Donate](https://openprivacy.ca/donate/) | Shielded (Sapling) | A Canadian society; says donations are not tax-deductible. The address is Sapling, not Unified |
+| Open Privacy Research Society | Canadian nonprofit behind the Cwtch private messenger | [Donate](https://openprivacy.ca/donate/) | Shielded (Sapling) | A Canadian society; says donations are not tax-deductible. The address is Sapling, not Unified, so since NU8 it can only be paid from ZEC that is already in the Sapling pool |
 | Shielded Labs | Swiss, donation-funded organization working on the Zcash protocol | [Contact form](https://shieldedlabs.net/contact/) | Shielded | Its site has no address and asks donors to get in touch. Addresses were posted on the [forum in 2023](https://forum.zcashcommunity.com/t/shielded-labs-an-independent-non-us-organization/43855); confirm with them before sending |
 
 <br/>
@@ -86,7 +86,7 @@ Platforms accept ZEC on behalf of many charities, usually convert it to dollars,
 - Copying an address from a forum post, social media or an old screenshot instead of the organization's own page
 - Sending from an exchange, which can link the gift to your account
 - Expecting a tax receipt without checking the organization's note first
-- Sending to a Sapling address from a wallet that can't send to Sapling
+- Trying to pay a Sapling (`zs`) address from Ironwood or transparent funds. Since [NU8](/zcash-tech/nu8), only ZEC already in Sapling can go there ([ZIP 219](https://zips.z.cash/zip-0219)), so ask the organization for a unified address
 
 <br/>
 

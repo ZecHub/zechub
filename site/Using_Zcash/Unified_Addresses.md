@@ -25,7 +25,7 @@ Before unified addresses, receiving ZEC meant thinking about address types. A `z
 When someone sends to your UA, their wallet reads the receivers inside it and picks the most private pool that both wallets support:
 
 1. If both wallets support the current shielded pool, the payment arrives shielded. Nothing public touches the chain.
-2. If the sender can only send from an older pool, the wallet falls back to the best receiver you both share, such as Sapling.
+2. If the sender's wallet supports only an older pool, it falls back to the best receiver you both share. Since [NU8](/zcash-tech/nu8), a Sapling receiver can only be paid from funds that are already in Sapling ([ZIP 219](https://zips.z.cash/zip-0219)).
 3. If the sender can only send transparent funds, the payment lands in your UA's transparent receiver, and your wallet can shield it from there.
 
 You never manage this yourself. The address stays the same; the routing happens inside it.
@@ -69,7 +69,7 @@ Check which wallets support unified addresses on the [wallets](/wallets) page.
 
 ## Common Mistakes
 
-- **Sharing an old `zs` or `t` address.** A standalone address only reaches one pool and does not pick up new ones. Share your UA.
+- **Sharing an old `zs` or `t` address.** A standalone address only reaches one pool and does not pick up new ones. Since NU8, most senders can't pay a `zs` address at all, because no new value can enter Sapling. Share your UA.
 - **Giving the same UA to everyone.** Two people who pay you can compare notes and see the same address. Give each sender a fresh UA from your wallet.
 - **Expecting every payment to a UA to be private.** A sender who can only send transparent funds pays into your transparent receiver, and that payment is public. Shield it from your wallet afterwards.
 

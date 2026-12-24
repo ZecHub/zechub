@@ -66,6 +66,13 @@ For known receiver types, verify that the encoded length matches the type's spec
 
 **Preferred receiver order.** Once an address parses successfully, a wallet or payment tool should pick the best receiver in this order: Orchard, then Sapling, then transparent.
 
+**Sapling since NU8.** The Sapling pool has been closed to new value since block 3,685,000 ([ZIP 219](https://zips.z.cash/zip-0219)). Two rules follow for wallets:
+
+- Don't build a transaction that pays a Sapling receiver from anything other than Sapling funds.
+- Don't include a Sapling receiver in new Unified Addresses (a SHOULD NOT in ZIP 219). Keep parsing it, because existing addresses still carry one.
+
+A payment to an Orchard receiver is delivered into the [Ironwood](/zcash-tech/ironwood) pool since NU6.3. The address format did not change.
+
 ---
 
 ## Mandatory ZIP-316 rejection rules
