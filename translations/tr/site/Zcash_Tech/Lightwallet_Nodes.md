@@ -70,7 +70,7 @@ Ancak kütüphaneci içeri giren okurun kim olduğunu, ne zaman geldiğini ve ya
 
 Tor, IP adresiniz ile cüzdan trafiğiniz arasındaki bağlantıyı kopararak yukarıdaki tablodaki en güçlü tanımlayıcıyı ortadan kaldırır.
 
-Bu destek, birçok Zcash cüzdanının temel aldığı Rust kütüphanelerinde bulunur. zcash_client_backend, Rust Tor uygulaması olan [Arti](https://tpo.pages.torproject.net/core/arti/) üzerine kurulu bir Tor modülü içerir. Böylece bir cüzdan eşitleme, işlem yayınlama ve fiyat sorgularını ayrı bir Tor istemcisi taşımadan Tor üzerinden yönlendirebilir.
+Bu destek, birçok Zcash cüzdanının temel aldığı Rust kütüphanelerinde bulunur. zcash_client_backend, Rust Tor uygulaması olan [Arti](https://tpo.pages.torproject.net/core/arti/) üzerine kurulu bir Tor modülü içerir. Böylece bir cüzdan eşitleme, işlem yayınlama ve fiyat sorgularını ayrı bir Tor istemcisi taşımadan Tor üzerinden yönlendirebilir.
 
 Zaino geliştiricileri de tehdit modeline doğrudan atıfta bulunarak aynı gerekçeyi öne sürer: “İstemcilerin kimliklerini Zcash indeksleme sunucularından gizlemek için anonim taşıma protokollerinin (Nym veya Tor gibi) kullanılması gerekir.”
 
@@ -100,7 +100,7 @@ Durum ve en yakın uç nokta: [status.fastz.cash](https://status.fastz.cash).
 
 **Gizlilik notu:** fastz.cash ayrıca Valar Group’ın cüzdan-PIR hizmetini çalıştırır. Vizor kullanıcıları, istenen note’lar veya aralıklar hakkında sunucunun öğrendiği meta verileri azaltan özel eşitleme sorguları için bu hizmeti bugün kullanabilir. Bu, yukarıda açıklanan olağan hafif cüzdan tehdit modeline ek bir gizlilik katmanıdır; Tor’ın veya operatör seçiminin yerini almaz.
 
-ztreamer açık kaynaklıdır ve bağımsız olarak çalıştırılabilir (gömülü Zakura düğümü veya uzak modda). lightwalletd ve Zaino gibi gRPC üzerinden hafif cüzdan protokolüne hizmet verir. Aktif olarak geliştirilmektedir; hem üretim altyapısı hem de gelecekteki hafif cüzdan protokolü iyileştirmeleri için bir deneme alanı olarak konumlandırılmıştır.
+ztreamer açık kaynaklıdır ve bağımsız olarak çalıştırılabilir (gömülü Zakura düğümü veya uzak modda). lightwalletd ve Zaino gibi gRPC üzerinden hafif cüzdan protokolüne hizmet verir. Aktif olarak geliştirilmektedir; hem üretim altyapısı hem de gelecekteki hafif cüzdan protokolü iyileştirmeleri için bir deneme alanı olarak konumlandırılmıştır.
 
 ### Kendi sunucunuzu çalıştırmak
 
