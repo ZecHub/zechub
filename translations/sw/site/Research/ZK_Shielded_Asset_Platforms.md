@@ -58,11 +58,7 @@ Kwa mfano, fikiria orodha ya NFT kwenye Solana; hali yake ya umma (kwa mfano, be
 ***
 
 
-<<<<<<< Updated upstream
 **[Iron Fish Mtandao](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Iron Fish husimba fiche kila muamala, ikilinda taarifa nyeti za mali zako zisionekane hadharani. Ukiwa na funguo za kutazama za kusoma pekee, unabaki ukizingatia kanuni na mwenye udhibiti. Iron Fish ni mradi wa blockchain wa safu ya 1 iliyogatuliwa, unaotegemea uthibitisho wa kazi (PoW), unaostahimili udhibiti, na unaofikika hadharani. Umeundwa kusaidia dhamana thabiti za faragha katika kila muamala - **Kubadilisha Mali**: Ndiyo - [Waraka mweupe](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
-=======
-**[Iron Fish Mtandao](https://ironfish.network/)**: Iron Fish husimba fiche kila muamala, ikilinda taarifa nyeti za mali zako zisionekane hadharani. Ukiwa na funguo za kutazama za kusoma pekee, unabaki ukizingatia kanuni na mwenye udhibiti. Iron Fish ni mradi wa blockchain wa safu ya 1 iliyogatuliwa, unaotegemea uthibitisho wa kazi (PoW), unaostahimili udhibiti, na unaofikika hadharani. Umeundwa kusaidia dhamana thabiti za faragha katika kila muamala - **Kubadilisha Mali**: Ndiyo - [Waraka mweupe](https://ironfish.network/learn/whitepaper) - ![Iron Fish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
->>>>>>> Stashed changes
 ***
 
 

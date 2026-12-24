@@ -195,16 +195,10 @@ ztreamer имеет открытый исходный код и может ра�
 | zec.0xrpc.io:443 | Обслуживается 0xRPC, который предоставляет бесплатные общедоступные конечные точки для нескольких цепочек и просит пожертвования на покрытие затрат на мощности |
 | zaino.unsafe.zec.rocks:443 | Экземпляр Zaino. Обратите внимание на имя узла и считайте его экспериментальным |
 | testnet.zec.rocks:443 | Тестовая сеть; экземпляр Zaino для тестовой сети указан по адресу zaino.testnet.unsafe.zec.rocks |
-<<<<<<< Updated upstream
 | rpc.fastz.cash | Общедоступная сеть ztreamer от Zcash Labs. Региональные конечные точки и их состояние проверяйте на status.fastz.cash. |
 | zec.global | Общедоступная конечная точка zingod от Zingo Labs. Проверяйте состояние на status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Синхронизация работает как обычно; транзакции турникета Orchard/Sapling поступают в общий узел, где публикуются пакетами и в перемешанном порядке. Статус аттестации: [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Сервер zero-indexer от Zcash Labs, с той же архитектурой, что и zero.zec.rocks. |
-=======
-| rpc.fastz.cash | Общедоступная сеть ztreamer от Zcash Labs. Проверьте status.fastz.cash, чтобы узнать о региональных конечных точках и их состоянии. |
-| zero.zec.rocks:443 | Работает [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): синхронизируйтесь как обычно; Orchard транзакции отправляются в общий узел, который публикует их. Статус аттестации: [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Сервер zero-indexer от Zcash Labs, с той же архитектурой, что и zero.zec.rocks |
->>>>>>> Stashed changes
 
 Проверяйте панели статистики, а не полагайтесь на этот список. Операторы приходят и уходят, поэтому такие страницы со временем устаревают.
 

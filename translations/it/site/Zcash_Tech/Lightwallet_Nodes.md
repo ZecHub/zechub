@@ -193,20 +193,12 @@ Server elencati nelle dashboard pubbliche al momento della stesura:
 | zec.rocks:443 | Gli endpoint regionali sono elencati insieme a questo all’indirizzo na.zec.rocks, eu.zec.rocks, ap.zec.rocks e sa.zec.rocks |
 | zec-node.cakewallet.com:443 | Sul dominio di Cake Wallet |
 | zec.0xrpc.io:443 | Gestito da 0xRPC, che offre endpoint pubblici gratuiti per diverse chain e chiede donazioni per coprire i costi di capacità |
-<<<<<<< Updated upstream
 | zaino.unsafe.zec.rocks:443 | Un'istanza di Zaino. Fai attenzione al nome host, consideralo sperimentale |
 | testnet.zec.rocks:443 | Testnet, con un'istanza di testnet Zaino elencata all'indirizzo zaino.testnet.unsafe.zec.rocks |
 | rpc.fastz.cash | Rete pubblica ztreamer di Zcash Labs. Controlla status.fastz.cash per gli endpoint regionali e lo stato. |
 | zec.global | Endpoint pubblico zingod di Zingo Labs. Controlla status.zec.global. |
 | zero.zec.rocks:443 | zero-indexer (Shielded Labs). Sincronizza come al solito; le transazioni Orchard/Sapling con turnstile vanno a un hub condiviso che le pubblica raggruppate e mescolate. Lo stato dell’attestazione è su [ZecBlock](https://zecblock.com/network/attestations). |
 | shield.fastz.cash:443 | Server zero-indexer di Zcash Labs, con lo stesso design di zero.zec.rocks. |
-=======
-| zaino.unsafe.zec.rocks:443 | Un'istanza Zaino. Fai attenzione al nome host e considerala sperimentale |
-| testnet.zec.rocks:443 | Testnet, con un'istanza Zaino per testnet elencata all'indirizzo zaino.testnet.unsafe.zec.rocks |
-| rpc.fastz.cash | Rete ztreamer pubblica di Zcash Labs. Controlla status.fastz.cash per gli endpoint regionali e il loro stato. |
-| zero.zec.rocks:443 | Esegue [zero-indexer](https://github.com/ShieldedLabs/zero-indexer): sincronizzati come al solito; le transazioni Orchard vanno a un hub condiviso che le pubblica. Stato dell'attestazione su [ZecBlock](https://zecblock.com/network/attestations) |
-| shield.fastz.cash:443 | Server zero-indexer di Zcash Labs, con lo stesso design di zero.zec.rocks |
->>>>>>> Stashed changes
 
 Controlla le dashboard invece di fidarti di questo elenco. Chi gestisce i server può cambiare e una pagina come questa invecchia.
 
