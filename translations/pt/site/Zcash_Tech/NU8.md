@@ -6,19 +6,19 @@
 
 *Novas fechaduras para a casa do Zcash*
 
-> **Status em 16 de dezembro de 2026:** NU8 tem ativação prevista na altura de bloco 3.685.000. [ZIP 280](https://zips.z.cash/zip-0280) está com status de rascunho.
+> **Status em 19 de dezembro de 2026:** NU8 foi ativado na Mainnet no bloco **3.685.000** em 17 de dezembro de 2026 às 03:33 UTC (na noite de 16 de dezembro nos fusos horários dos EUA). [ZIP 280](https://zips.z.cash/zip-0280) definiu esta altura em 13 de dezembro de 2026; ainda tem status de rascunho. NU8 foi ativado na Testnet no bloco 4.726.000.
 
 ## Resumo
 
-- NU8 é a próxima atualização da rede Zcash [network upgrade](/start-here/network-upgrades). Seu objetivo é preparar Zcash para computadores quânticos.
+- NU8 é a mais recente Zcash [atualização da rede](/start-here/network-upgrades). Seu objetivo é preparar Zcash para computadores quânticos.
 - A ZEC transparente ganha um novo tipo de endereço. As moedas enviadas para lá só podem ser gastas com **Bonsai**, uma assinatura criada com funções hash.
 - O pool **Sapling** passa a permitir apenas saídas. Você ainda pode gastar e movimentar moedas Sapling, mas não será mais possível adicionar moedas novas.
 - As transações ganham um novo formato, **v7**. Os formatos anteriores continuam funcionando.
-- Os blocos continuam com intervalos de 25 segundos. Ainda não há uma data de ativação na Mainnet.
+- Os blocos continuam com intervalos de 25 segundos. NU8 foi ativado na Mainnet no bloco 3.685.000 em 17 de dezembro de 2026.
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
 ## Para quem é este conteúdo
 
@@ -32,7 +32,7 @@
 
 Imagine Zcash como uma casa com três portas.
 
-- **A vitrine de vidro** é o lado transparente. Os endereços transparentes (`t`) funcionam como os do Bitcoin, e qualquer pessoa pode olhar o que há dentro. Estimativas da imprensa apontam que cerca de 7,45 milhões de ZEC estão ali, com suas chaves públicas já expostas ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **A vitrine de vidro** é o lado transparente. Endereços `t` transparentes funcionam como os do Bitcoin, e qualquer pessoa pode olhar o que há dentro. Estimativas da imprensa apontam que cerca de 7,45 milhões de ZEC estão ali, com suas chaves públicas já expostas ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
 - **A porta lateral** é [Sapling](/zcash-tech/sapling), o pool blindado mais antigo.
 - **O cofre** é [Ironwood](/zcash-tech/ironwood), o pool blindado mais novo. Suas notes podem ser transferidas para um protocolo pós-quântico futuro.
 
@@ -73,7 +73,6 @@ Uma transação é como uma caixa de envio com compartimentos. O formato v7 ([ZI
 
 - Não torna os pools blindados totalmente pós-quânticos. Isso virá em uma etapa posterior, e NU8 prepara o terreno.
 - Mantém os blocos com intervalos de 25 segundos, a velocidade definida por [NU7](/zcash-tech/nu7) em 6 de novembro de 2026. A ideia de blocos de 20 segundos foi abandonada.
-- Não tem data para a Mainnet. A altura de ativação será definida em ZIP 280 quando as especificações estiverem finalizadas.
 
 <br/>
 
@@ -81,7 +80,7 @@ Uma transação é como uma caixa de envio com compartimentos. O formato v7 ([ZI
 
 ### Se você tem ZEC
 
-Por enquanto, nada. Quando houver uma atualização de carteira com suporte a NU8 e a altura de ativação estiver definida:
+Por enquanto, nada. Quando sua carteira lançar uma atualização com suporte a NU8:
 
 1. Atualize sua carteira.
 2. Transfira as moedas transparentes para seu novo endereço pós-quântico.
@@ -91,11 +90,19 @@ As moedas antigas continuam podendo ser gastas, então você não precisa se apr
 
 ### Se você desenvolve uma carteira
 
-Na primeira etapa, adicione o ID do ramo NU8 e obtenha a altura de ativação de várias fontes independentes, por exemplo, de duas entre três fontes. Na segunda etapa, depois da finalização das especificações, implemente o recebimento nos novos endereços, os saldos, a assinatura, o firmware de Ledger e Keystone, as ferramentas de migração e a proteção contra a reutilização de chaves de uso único.
+NU8 está ativo na Mainnet, portanto o ID do ramo e a altura de ativação são fixos. Adicione suporte para o recebimento nos novos endereços, saldos, assinaturas, firmware de Ledger e Keystone, ferramentas de migração e proteção contra a reutilização de chaves de uso único.
+
+### Se você administra um nó
+
+NU8 está ativo desde o bloco 3.685.000. As versões dos nós sem suporte à Mainnet NU8 foram descontinuadas antes dessa altura e estão isoladas da rede, portanto atualize se ainda não o fez.
+
+- **Zebra**: Prefira [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (ou 8.0.0). Ambos seguem NU8. Há suporte até o bloco 3.777.123 (~12 de janeiro de 2027).
+- **Zakura**: Prefira [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (ou 1.10.1 / 1.10.0). Todos oferecem suporte à Mainnet NU8. A janela de suporte termina por volta do bloco 3.728.739 (fim de dezembro de 2026).
+- **lightwalletd**: Atualize para [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). A v0.6.3 e anteriores não conseguem analisar transações V7 e param de sincronizar no bloco 3.685.000.
 
 ### Se você administra uma corretora ou um pool de mineração
 
-As recompensas de bloco não poderão mais ser pagas a Sapling, e deixará de ser possível blindar moedas novas em Sapling. Planeje usar endereços de pagamento Ironwood ou transparentes e adotar o novo tipo de endereço quando as especificações estiverem finalizadas.
+As recompensas de bloco não podem mais ser pagas a Sapling, e blindar novas moedas em Sapling deixa de funcionar. Planeje usar Ironwood ou endereços transparentes para recebimento e o novo tipo de endereço.
 
 <br/>
 
@@ -122,13 +129,13 @@ A consulta não é vinculante. ZODL apoiou os objetivos das três medidas, mas n
 
 | Termo | Significado em linguagem simples |
 |---|---|
-| NU8 | A próxima atualização da rede Zcash, definida em ZIP 280 |
+| NU8 | A mais recente atualização da rede Zcash (ativada na Mainnet no bloco 3.685.000), definida na ZIP 280 |
 | Post-quantum | Projetado para resistir a ataques de um grande computador quântico |
-| Bonsai | Um esquema de assinatura criado com funções hash, para moedas transparentes (ZIP 274) |
-| Transparent address | Um endereço público, que começa com `t` e funciona como um endereço de Bitcoin |
-| Sapling | O pool blindado mais antigo, que passará a permitir apenas saídas |
-| Ironwood | O pool blindado mais novo, onde ficam as ZEC privadas |
-| v7 transaction | O novo formato de transação de ZIP 248 |
+| Bonsai | Um esquema de assinatura construído a partir de funções hash, para moedas transparentes (ZIP 274) |
+| Transparent address | Um endereço público, que começa com `t`, e funciona como um endereço Bitcoin |
+| Sapling | O pool blindado mais antigo, tornando-se apenas de saída |
+| Ironwood | O pool blindado mais recente, lar das ZEC privadas |
+| v7 transaction | O novo formato de transação da ZIP 248 |
 | Consensus branch ID | O número que identifica um conjunto de regras da rede |
 
 <br/>

@@ -2,89 +2,97 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Crosslink Protokol
+# Protokol Crosslink
 
-Crosslink adalah rancangan yang diusulkan untuk tahap berikutnya dalam konsensus Zcash: perpaduan Proof-of-Work (PoW) dan Proof-of-Stake (PoS). Penambang terus menghasilkan blok, sementara sekelompok validator yang melakukan staking menambahkan lapisan kedua yang membuat blok menjadi final. Rancangan ini dikembangkan oleh Shielded Labs.
+Crosslink adalah rancangan yang diusulkan untuk tahap berikutnya dari konsensus Zcash: gabungan Proof-of-Work (PoW) dan Proof-of-Stake (PoS). Penambang tetap memproduksi blok, dan sekelompok validator yang melakukan staking menambahkan lapisan kedua yang membuat blok menjadi final. Rancangan ini dikembangkan oleh Shielded Labs.
 
-> **Status:** Crosslink adalah sebuah proposal. Rancangan ini belum aktif di mainnet Zcash dan harus terlebih dahulu melalui proses tata kelola standar Zcash. Saat ini, rancangan tersebut berjalan di Shielded Labs' Feature Net, sebuah jaringan uji publik.
+> **Status:** Crosslink adalah sebuah proposal. Ini belum aktif di mainnet Zcash dan harus terlebih dahulu melalui proses tata kelola standar Zcash. Saat ini, ini berjalan di Shielded Labs Feature Net, sebuah jaringan pengujian publik.
 
 ## Sekilas
 
 | | |
 |---|---|
-| **Apa itu** | Rancangan hibrida PoW/PoS yang menggabungkan PoW dengan protokol Byzantine Fault Tolerance (BFT) |
+| **Apa itu** | Rancangan PoW/PoS gabungan yang memadukan PoW dengan protokol Byzantine Fault Tolerance (BFT) |
 | **Jaminan utama** | Finalitas terjamin selama PoW atau PoS tetap aman |
-| **Dua buku besar** | Buku besar yang difinalisasi (`LOG_fin`) dan buku besar dengan latensi lebih rendah (`LOG_ba`) |
-| **Mode pengaman** | Safety Mode menghentikan aktivitas ekonomi jika finalitas tertinggal terlalu jauh |
-| **Pihak yang mengembangkannya** | Shielded Labs, bersama mitra seperti ZODL |
-| **Tempat berjalannya** | Crosslink Feature Net (jaringan uji) |
+| **Dua ledger** | Ledger yang telah final (`LOG_fin`) dan ledger dengan latensi lebih rendah (`LOG_ba`) |
+| **Fail-safe** | Safety Mode menjeda aktivitas ekonomi jika finalitas terlalu jauh tertinggal |
+| **Pembagian reward (proposal saat ini)** | 40% penambang / 40% PoS (36% staker, 4% finalizer) / 20% Dev Fund |
+| **Siapa yang membangunnya** | Shielded Labs, bersama mitra seperti ZODL |
+| **Tempat dijalankan** | Crosslink Feature Net (jaringan pengujian) |
 
-## Alasan menggunakan rancangan hibrida
+## Mengapa rancangan gabungan
 
-- **Mengurangi ketergantungan pada perangkat keras penambangan.** Staking memungkinkan lebih banyak pemilik koin membantu mengamankan jaringan, bukan hanya operator ASIC khusus.
-- **Keamanan lebih kuat.** Validator yang melakukan staking menambahkan perlindungan terhadap reorganisasi chain dan serangan 51%.
-- **Konsumsi energi lebih rendah.** Sebagian keamanan beralih dari komputasi ke stake.
-- **Jalur transisi bertahap.** Rancangan hibrida merupakan langkah pertama menuju PoS murni. Rancangan ini memungkinkan penambangan dan staking berjalan berdampingan, sekaligus membatasi risiko saat stake dan kepercayaan terhadap validator bertumbuh. Ethereum telah menerapkan pendekatan serupa dalam produksi.
+- **Ketergantungan yang lebih rendah pada perangkat keras penambangan.** Staking memungkinkan lebih banyak pemegang koin membantu mengamankan jaringan, alih-alih hanya operator ASIC khusus.
+- **Keamanan yang lebih kuat.** Validator yang melakukan staking menambahkan perlindungan terhadap reorganisasi chain dan serangan 51%.
+- **Penggunaan energi yang lebih rendah.** Sebagian keamanan berpindah dari komputasi ke stake.
+- **Jalur bertahap.** Model gabungan adalah langkah pertama menuju PoS murni. Model ini memungkinkan penambangan dan staking berjalan berdampingan, serta membatasi risiko sembari stake validator dan kepercayaan bertumbuh. Ethereum telah menjalankan pendekatan serupa dalam produksi.
 
 ![image](/content-images/a2ffb19d-e570-4723-b669-a66e14fc6b71-a727c958de.webp)
 
 ## Cara kerjanya
 
-Crosslink menyediakan Zcash dua tampilan dari chain yang sama:
+Crosslink memberikan Zcash dua pandangan terhadap chain yang sama:
 
-- **Buku besar yang difinalisasi (`LOG_fin`).** Setelah sebuah blok masuk ke dalamnya, blok tersebut tidak akan dibatalkan selama protokol BFT atau chain PoW tetap aman. Buku besar ini tetap beroperasi bahkan saat terjadi partisi jaringan, dengan latensi sedikit lebih dari dua kali lipat blockchain Zcash saat ini untuk jumlah konfirmasi yang setara.
-- **Buku besar dengan latensi lebih rendah (`LOG_ba`).** Tampilan yang cepat. Buku besar ini memperpanjang buku besar yang difinalisasi hingga tidak lebih dari *L* blok, dan keamanan serta latensinya tidak lebih buruk daripada Zcash saat ini. Dalam rancangan sederhana Crosslink 2*, buku besar ini merupakan chain PoW.
+- **Ledger yang telah final (`LOG_fin`).** Setelah sebuah blok berada di dalamnya, blok itu tidak akan dikembalikan, selama protokol BFT atau chain PoW tetap aman. Ledger ini tetap aktif bahkan saat terjadi partisi jaringan, dengan latensi yang sedikit lebih dari dua kali blockchain Zcash saat ini untuk konfirmasi yang setara.
+- **Ledger dengan latensi lebih rendah (`LOG_ba`).** Pandangan cepat. Ledger ini memperpanjang ledger yang telah final paling banyak *L* blok, dan keamanan serta latensinya tidak lebih buruk daripada Zcash saat ini. Dalam rancangan Crosslink 2* yang disederhanakan, ini adalah chain PoW.
 
 ![image](/content-images/fd039664-4852-4fb0-8c88-0615f1ed116e-41459b81dc.webp)
 
-**Finalizer.** Validator yang disebut finalizer menyetujui blok berdasarkan ZEC yang di-stake. Peserta staking mendelegasikan koin kepada finalizer, dan finalizer dengan stake terbanyak memberikan suara untuk memfinalisasi blok. Dokumen terdahulu menyebut mereka notary. Pada tahap awal, jumlahnya ditetapkan, sedangkan pada tahap berikutnya mereka dipilih berdasarkan stake.
+**Finalizer.** Validator yang disebut finalizer menandatangani blok berdasarkan ZEC yang di-stake. Staker mendelegasikan koin kepada finalizer, dan finalizer dengan stake terbanyak memberikan suara untuk memfinalkan blok. Dokumen lama menyebut mereka notary. Fase awal menggunakan kumpulan tetap, dan fase berikutnya memilih mereka berdasarkan stake.
 
-**Crosslink 2.** Rancangan sederhana ini menyatukan pengusul BFT dengan penambang. Artinya, perubahan struktural yang diperlukan lebih sedikit dan lapisan BFT “dummy” dapat digunakan, sehingga pembuatan prototipe dan penerapannya lebih mudah.
+**Crosslink 2.** Rancangan yang disederhanakan ini menyatukan pengusul BFT dengan para penambang. Ini berarti lebih sedikit perubahan struktural dan memungkinkan lapisan BFT "dummy", yang mempermudah pembuatan prototipe dan penerapan.
 
 ### Safety Mode
 
-Jika buku besar yang difinalisasi tertinggal lebih dari *L* blok dari buku besar dengan latensi lebih rendah, Crosslink memasuki **Safety Mode**. Produksi blok PoW tetap berlanjut sehingga keamanan dasar tetap terjaga, tetapi aktivitas ekonomi dihentikan hingga finalitas menyusul. Mode ini mencegah buku besar cepat melaju terlalu jauh di depan status final, sekaligus mendukung pemulihan dari kejadian luar biasa seperti serangan besar.
+Jika ledger yang telah final tertinggal dari ledger dengan latensi lebih rendah lebih dari *L* blok, Crosslink memasuki **Safety Mode**. Produksi blok PoW berlanjut, sehingga keamanan dasar tetap terjaga, tetapi aktivitas ekonomi dijeda hingga finalitas menyusul. Ini melindungi dari ledger cepat yang melaju jauh melampaui apa yang telah final, dan mendukung pemulihan dari peristiwa luar biasa seperti serangan besar.
 
 ## Analogi
 
 ![image](/content-images/b34afda4-fe33-448f-b0dd-279fd6cef1f5-73f58cdcc6.webp)
 
-Layanan pengiriman paket menerbitkan dua dokumen untuk satu pengiriman. **Pemindaian pelacakan** muncul dengan cepat dan sesekali dikoreksi. **Bukti pengiriman bertanda tangan** tiba belakangan, tetapi setelah tersedia, tidak ada yang akan membantahnya. Buku besar dengan latensi lebih rendah ibarat pemindaian, sedangkan buku besar yang difinalisasi ibarat bukti pengiriman. Safety Mode ibarat depo yang menolak melakukan pembayaran hanya berdasarkan hasil pemindaian saat bukti pengiriman bertanda tangan tidak lagi diterima.
+Sebuah layanan pengiriman menerbitkan dua dokumen untuk satu pengiriman. **Pemindaian pelacakan** muncul dengan cepat dan terkadang dikoreksi. **Tanda terima pengiriman bertanda tangan** tiba belakangan, tetapi setelah ada, tidak ada yang memperdebatkannya. Ledger dengan latensi lebih rendah adalah pemindaian tersebut dan ledger yang telah final adalah tanda terimanya. Safety Mode adalah depo yang menolak melakukan pembayaran hanya berdasarkan pemindaian ketika tanda terima bertanda tangan berhenti tiba.
 
-## Status Crosslink
+## Posisi Crosslink saat ini
 
-Crosslink masih berupa proposal. FAQ Shielded Labs' [Crosslink](https://shieldedlabs.net/crosslink-faq/) menyatakan bahwa rancangan tersebut “perlu melalui proses tata kelola standar Zcash” sebelum dapat diaktifkan di mainnet.
+Crosslink masih merupakan sebuah proposal. FAQ Shielded Labs [Crosslink](https://shieldedlabs.net/crosslink-faq/) menyatakan bahwa ini "perlu melalui proses tata kelola standar Zcash" sebelum dapat diaktifkan di mainnet.
 
-Yang tersedia saat ini adalah **Feature Net**: jaringan uji yang dijalankan oleh Shielded Labs, dengan koin uji sendiri bernama cTAZ, tempat siapa pun dapat menambang, melakukan staking, dan menjalankan finalizer. Jaringan ini dibuat dari [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases), dan rilis bernomor baru diterbitkan setiap beberapa minggu. Versi 16 adalah rilis stabil terbaru pada 2 November 2026, sedangkan Versi 17 masih dalam tahap prarilis pada 5 November dengan peningkatan jaringan Feature Net yang dijadwalkan.
+Yang ada saat ini adalah **Feature Net**: jaringan pengujian yang dijalankan oleh Shielded Labs, dengan koin pengujiannya sendiri, cTAZ, tempat siapa pun dapat menambang, melakukan staking, dan menjalankan finalizer. [Version 14](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v14), yang dirilis pada 1 Oktober 2026, dimulai sebagai proof-of-work biasa dan mengaktifkan Crosslink secara bertahap: staking mulai blok 20.736, daftar finalizer pertama diambil pada blok 34.560, dan finalitas BFT mulai blok 36.288. Rilis berikutnya meningkatkan jaringan yang sama: [version 15](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v15) pada tinggi PoW 55.296, [version 17](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v17) (5 November 2026) pada tinggi 165.000, dan [version 18](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v18) (17 November 2026) pada blok 189.000. Versi [19](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v19) (24 November), [20](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v20) (2 Desember), [21](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v21) (8 Desember), dan [22](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v22) (17 Desember 2026) menyusul pada jaringan yang sama tanpa tinggi peningkatan baru, masing-masing dapat berkomunikasi dengan node pada versi sebelumnya. Version 22 meningkatkan database node saat pertama kali dimulai, jadi buatlah cadangan sebelum memperbarui. Versi ini berhenti pada blok 342.376, sekitar 7 Januari 2027. Mulai dari [version 16](https://github.com/ShieldedLabs/crosslink_monolith/releases/tag/v16), setiap versi berhenti berjalan dua minggu setelah dirilis, jadi selalu jalankan [rilis terbaru](https://github.com/ShieldedLabs/crosslink_monolith/releases/latest).
 
-Setiap rilis dimulai sebagai proof-of-work biasa, lalu mengaktifkan Crosslink secara bertahap: pertama staking, kemudian kelompok finalizer pertama, lalu finalitas BFT. Ketinggian blok yang tepat berubah dari satu rilis ke rilis berikutnya, jadi bacalah catatan rilis sebelum bergabung.
+Beberapa hal di halaman ini telah berubah sejak ditulis:
 
-Mengaktifkan Crosslink di mainnet juga akan memerlukan perubahan konsensus (menentukan distribusi stake dan memperbarui aturan jaringan untuk konsensus hibrida), struktur reward yang dirancang ulang, dan peluncuran bertahap. Prototipe sebelumnya ada di repositori [zebra-crosslink](https://github.com/ShieldedLabs/zebra-crosslink) dan [bukunya](https://shieldedlabs.github.io/zebra-crosslink/). Rancangan saat ini ada di buku [Crosslink](https://shieldedlabs.github.io/crosslink_book/).
+- **Peran yang disebut notary di sini disebut finalizer** dalam perangkat lunak dan catatan rilis Shielded Labs. Staker mendelegasikan koin kepada finalizer, dan finalizer dengan stake terbanyak memberikan suara untuk memfinalkan blok.
+- **Kode telah berpindah.** Repositori zebra-crosslink dihentikan pada 12 November 2026. Rilis Feature Net berasal dari [crosslink_monolith](https://github.com/ShieldedLabs/crosslink_monolith/releases), dan rancangannya dijelaskan dalam buku [Crosslink](https://shieldedlabs.github.io/crosslink_book/).
+- **Staking menggunakan pool Ironwood.** FAQ [Crosslink](https://shieldedlabs.net/crosslink-faq/) masih menyatakan bahwa pemegang melakukan staking dari Orchard, tetapi Orchard hanya dapat digunakan untuk membelanjakan sejak [Ironwood](/zcash-tech/ironwood) diaktifkan, dan Shielded Labs telah mengonfirmasi bahwa staking kini dilakukan dari Ironwood. Staker hanya mengungkapkan ukuran stake mereka, yang dibulatkan ke pangkat 10.
+- **Pembagian reward ditetapkan dalam proposal saat ini,** bukan diterapkan secara bertahap seiring waktu: 40% untuk penambang, 40% untuk reward proof-of-stake (dibagi 90/10 antara staker dan finalizer, sehingga 36% dan 4%), serta 20% untuk Dev Fund. Tidak ada koin baru yang diciptakan.
+- **Waktu finalitas belum diputuskan.** Sesuatu seperti 10 blok adalah contoh yang wajar, tetapi Shielded Labs belum menetapkan angka. Crosslink terutama dibangun sebagai mekanisme keamanan; finalitas yang lebih cepat disambut baik tetapi bersifat sekunder.
+- **Finalizer yang berperilaku buruk ditangani oleh pengguna.** Rancangan ini bergantung pada slashing yang diaktifkan pengguna: pengguna dapat mengoordinasikan hard fork yang membakar seluruh stake yang didelegasikan kepada finalizer yang berperilaku buruk, sehingga staker berbagi tanggung jawab atas finalizer yang mereka pilih. Shielded Labs telah menyusun sebuah fitur dalam perangkat lunaknya untuk mempermudah koordinasi tersebut.
 
-Untuk mencobanya, ikuti panduan [Crosslink Feature Net](/guides/crosslink-feature-net). Untuk memantau jaringan tanpa menjalankan apa pun, buka tab Crosslink di [ZecHub Alat](https://zechub.wiki/tools?tool=crosslink).
+Poin-poin ini diperiksa bersama Shielded Labs pada Desember 2026 dan juga dibahas dalam [penjelasan forum yang ditinjau oleh Shielded Labs](https://forum.zcashcommunity.com/t/no-take-backs-crosslink/60102).
 
-## Dampaknya bagi penambang
+Untuk mencobanya, ikuti panduan [Crosslink Feature Net](/guides/crosslink-feature-net). Untuk memantau jaringan tanpa menjalankan apa pun, buka tab Crosslink di [ZecHub Tools](https://zechub.wiki/tools?tool=crosslink).
 
-Seiring waktu, bagian reward blok yang diberikan kepada peserta staking akan meningkat, sehingga pendapatan penambang PoW akan berkurang. Rancangan ini menerapkan perubahan tersebut secara bertahap agar penambang memiliki waktu untuk beradaptasi, misalnya dengan melakukan staking atau mengambil peran jaringan lainnya. PoW sendiri tidak dihapus: penambangan tetap berlanjut bahkan dalam Safety Mode.
+## Artinya bagi penambang
 
-## Kesalahpahaman umum
+Berdasarkan proposal saat ini, penambang akan menerima 40% dari setiap reward blok, dengan 40% lainnya diberikan kepada reward proof-of-stake (36% untuk staker, 4% untuk finalizer) dan 20% untuk Dev Fund. Reward berasal dari penerbitan yang sudah ada, sehingga batas 21 juta tidak berubah. Penambang tetap memproduksi blok. Siapa pun, termasuk penambang, juga dapat melakukan staking ZEC atau menjalankan finalizer. PoW sendiri tidak dihapus: bahkan dalam Safety Mode, penambangan berlanjut.
 
-- **Menganggapnya sudah aktif.** Ini adalah proposal dengan jaringan uji, bukan aturan mainnet.
-- **Menganggap PoS menggantikan penambangan.** Ini adalah rancangan hibrida. Produksi blok PoW terus berjalan bersama validasi berbasis stake.
-- **Mengira finalitas berarti konfirmasi lebih cepat.** Finalitas menambah perlindungan dari pembatalan, bukan kecepatan. Buku besar dengan latensi lebih rendah adalah tampilan yang cepat.
-- **Mencampuradukkan kedua buku besar.** `LOG_ba` bukan chain terpisah: buku besar ini memperpanjang buku besar yang difinalisasi hingga paling banyak *L* blok.
+## Kesalahan umum
+
+- **Menganggapnya aktif.** Ini adalah proposal dengan jaringan pengujian, bukan aturan mainnet.
+- **Menganggap PoS menggantikan penambangan.** Ini adalah gabungan. Produksi blok PoW berlanjut bersamaan dengan validasi berbasis stake.
+- **Menganggap finalitas sebagai konfirmasi yang lebih cepat.** Finalitas menambahkan keamanan terhadap pengembalian, bukan kecepatan. Ledger dengan latensi lebih rendah adalah pandangan cepat.
+- **Mencampuradukkan kedua ledger.** `LOG_ba` bukan chain terpisah: ini memperpanjang ledger yang telah final paling banyak *L* blok.
 
 ## Halaman terkait
 
 - [Crosslink Feature Net](/guides/crosslink-feature-net): instal aplikasi desktop, lakukan staking kepada finalizer, dan periksa posisi Anda.
-- [Zebra Full Node](/zcash-tech/zebra-full-node): client yang Crosslink 2* rencananya akan diintegrasikan ke dalamnya.
+- [Zebra Full Node](/zcash-tech/zebra-full-node): klien tempat Crosslink 2* direncanakan untuk diintegrasikan.
 - [Full Nodes](/zcash-tech/full-nodes): cara node memvalidasi aturan konsensus saat ini.
-- [Network Upgrades](/start-here/network-upgrades): cara perubahan aturan konsensus diterapkan di jaringan.
+- [Peningkatan Jaringan](/start-here/network-upgrades): cara perubahan aturan konsensus mencapai jaringan.
 - [Zcash Kebijakan Moneter](/start-here/zcash-monetary-policy): struktur reward blok yang akan didistribusikan ulang oleh Crosslink.
 
-## Sumber
+## Sumber daya
 
-- [Crosslink: Feature Net Berinsentif (Zcash Forum Komunitas)](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
+- [Crosslink: Feature Net yang diberi insentif (Forum Komunitas Zcash)](https://forum.zcashcommunity.com/t/crosslink-incentivized-feature-net/55210)
 - [Crosslink di Shielded Labs](https://shieldedlabs.net/crosslink/) dan rilis [Feature Net](https://github.com/ShieldedLabs/crosslink_monolith/releases)
 - [Buku Crosslink](https://shieldedlabs.github.io/crosslink_book/)
 
