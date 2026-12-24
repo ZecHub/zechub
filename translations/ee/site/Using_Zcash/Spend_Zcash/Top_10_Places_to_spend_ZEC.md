@@ -277,7 +277,7 @@ u1sa0tnr9ac7ul8ad3ftdk4pgcxuq8j9vagjwz7apf8lylryhhklu4j68745trlga62a68qtfaqllmmd
 
 **Ɖeɖe ƒe dɔwo** tso Caracas yi kple tso teƒe bubuwo abe:
 
-Altos Mirandinos, Valles. del Tuy, Guarenas, Guatire, La Guaira, Simón Bolívar International Airport.
+Altos Mirandinos, Valles del Tuy, Guarenas, Guatire, La Guaira, Simón Bolívar International Airport.
 
 Exɔa cryptocurrecies, **Zcash** hã le wo dome.
 
