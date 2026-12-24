@@ -7117,11 +7117,11 @@
       "edited": false
     },
     "Using_Zcash/DEX.md": {
-      "src": "sha256:ed707c073879935ec314ee01d765c67c75281d320372518d84353c42bf414e0f",
-      "src_commit": "ce88491d3cc2aababa466e99f2f3b3a67731803e",
+      "src": "sha256:b125656b21ad721fdc54cfc5cee847f74b401fdc94c0f93491531f22d3873cb6",
+      "src_commit": "a9142278a8d4b8e708f8774ec22e8923cac9a1e8",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "openai/gpt-6.2-sol",
       "edited": false
     },
     "Using_Zcash/Encifher_Swaps.md": {
@@ -32623,7 +32623,7 @@
       "src_commit": "c4d303da4fd1c5c1f650d043edef4d12c5fb3f57",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna+handfix+stampfix",
+      "tool": "codex/openai/gpt-6-luna+handfix+stampfix+handfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
@@ -41627,7 +41627,7 @@
       "src_commit": "c4d303da4fd1c5c1f650d043edef4d12c5fb3f57",
       "engine": "llm",
       "mode": "diff",
-      "tool": "codex/openai/gpt-6-luna",
+      "tool": "codex/openai/gpt-6-luna+handfix",
       "edited": false
     },
     "Zcash_Tech/NU5.md": {
