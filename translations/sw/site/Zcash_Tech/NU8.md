@@ -6,19 +6,19 @@
 
 *Makufuli mapya ya nyumba ya Zcash*
 
-> **Hali kufikia Desemba 16, 2026:** NU8 inatarajiwa kuwashwa katika urefu wa block 3,685,000. [ZIP 280](https://zips.z.cash/zip-0280) ina hali ya Rasimu.
+> **Hali kufikia Desemba 19, 2026:** NU8 iliwashwa kwenye Mainnet katika block **3,685,000** tarehe 17 Desemba 2026 saa 03:33 UTC (jioni ya tarehe 16 Desemba katika maeneo ya saa ya Marekani). [ZIP 280](https://zips.z.cash/zip-0280) iliweka urefu huu tarehe 13 Desemba 2026; bado ina hali ya Rasimu. NU8 iliwashwa kwenye Testnet katika block 4,726,000.
 
 ## Kwa kifupi
 
-- NU8 ni uboreshaji unaofuata wa mtandao wa Zcash [](/start-here/network-upgrades). Kazi yake ni kuitayarisha Zcash kwa kompyuta za quantum.
+- NU8 ni uboreshaji wa hivi karibuni wa mtandao wa Zcash [](/start-here/network-upgrades). Kazi yake ni kuitayarisha Zcash kwa kompyuta za quantum.
 - ZEC ya uwazi inapata aina mpya ya anwani. Sarafu zinazotumwa huko zinaweza kutumika tu kwa **Bonsai**, sahihi inayojengwa kwa kutumia hash functions.
 - Bwawa la **Sapling** linakuwa la kutoa pekee. Bado unaweza kutumia na kuhamisha sarafu za Sapling, lakini sarafu mpya haziwezi tena kuingia.
 - Miamala inapata muundo mpya, **v7**. Miundo ya zamani itaendelea kufanya kazi.
-- Blocks zitabaki kuwa za sekunde 25. Bado hakuna tarehe ya uanzishaji wa Mainnet iliyowekwa.
+- Blocks zitabaki kuwa za sekunde 25. NU8 iliwashwa kwenye Mainnet katika block 3,685,000 tarehe 17 Desemba 2026.
 
 ---
 
-![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, and draft specifications with no Mainnet date as of December 11, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
+![Infographic: a house with three doors. The glass showcase door is labeled Transparent ZEC. It shows a bonsai tree with the note Bonsai hash-based signatures and the line "Public keys are visible". The side door with an EXIT sign is the Sapling pool, which lets coins leave and stops new coins from entering. The vault safe is Ironwood, the home for private ZEC with quantum-recoverable notes. The bottom strip reads: blocks stay at 25 seconds, transaction format v7 under ZIP 248, activated on Mainnet at block 3,685,000 on December 17, 2026. The footer lists ZIP 280, ZIP 273, ZIP 274 and ZIP 219](/content-images/nu8-explained.webp)
 
 ## Hili linawahusu nani
 
@@ -32,7 +32,7 @@
 
 Fikiria Zcash kama nyumba yenye milango mitatu.
 
-- **Duka lenye mbele ya kioo** ni upande wa uwazi. Anwani za uwazi (`t`) hufanya kazi kama za Bitcoin, na kila mtu anaweza kuona kilichomo. Makadirio ya vyombo vya habari yanahesabu takriban milioni 7.45 za ZEC ambazo funguo zake za umma tayari zimefichuliwa ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
+- **Duka lenye mbele ya kioo** ni upande wa uwazi. Anwani za uwazi `t` hufanya kazi kama za Bitcoin, na kila mtu anaweza kuona kilichomo. Makadirio ya vyombo vya habari yanahesabu takriban milioni 7.45 za ZEC ambazo funguo zake za umma tayari zimefichuliwa ([Crypto Briefing](https://cryptobriefing.com/zcash-bonsai-quantum-resistant-upgrade/)).
 - **Mlango wa pembeni** ni [Sapling](/zcash-tech/sapling), bwawa la zamani la faragha.
 - **Sefu** ni [Ironwood](/zcash-tech/ironwood), bwawa jipya la faragha. Madokezo yake yanaweza kuhamishiwa kwenye itifaki ya baadaye ya baada ya quantum.
 
@@ -73,7 +73,6 @@ Muamala ni kama sanduku la usafirishaji lenye sehemu mbalimbali. Muundo wa v7 ([
 
 - Haifanyi mabwawa ya faragha kuwa salama kikamilifu dhidi ya quantum. Bwawa hilo litakuja katika hatua ya baadaye, na NU8 huandaa msingi wake.
 - Huweka blocks katika muda wa sekunde 25, kasi iliyowekwa na [NU7](/zcash-tech/nu7) mnamo Novemba 6, 2026. Wazo la blocks za sekunde 20 limeachwa.
-- Haina tarehe ya Mainnet. Urefu wa uanzishaji utawekwa katika ZIP 280 baada ya vipimo kukamilika.
 
 <br/>
 
@@ -81,7 +80,7 @@ Muamala ni kama sanduku la usafirishaji lenye sehemu mbalimbali. Muundo wa v7 ([
 
 ### Ikiwa unamiliki ZEC
 
-Kwa sasa, hakuna unachohitaji kufanya. Baada ya sasisho la pochi lenye usaidizi wa NU8 kupatikana na urefu wa uanzishaji kuwekwa:
+Kwa sasa, hakuna unachohitaji kufanya. Pochi yako ikitoa sasisho lenye usaidizi wa NU8:
 
 1. Sasisha pochi yako.
 2. Hamisha sarafu za uwazi kwenye anwani yako mpya ya baada ya quantum.
@@ -91,11 +90,19 @@ Sarafu za zamani zitaendelea kutumika, kwa hiyo hakuna haja ya kuharakisha.
 
 ### Ikiwa unatengeneza pochi
 
-Hatua ya kwanza: ongeza kitambulisho cha tawi la NU8 na ujifunze urefu wa uanzishaji kutoka vyanzo kadhaa huru, kwa mfano, angalau vyanzo viwili kati ya vitatu. Hatua ya pili, baada ya vipimo vya mwisho: kupokea kwenye anwani mpya, salio, kutoa sahihi, Ledger na programu dhibiti ya Keystone, vifaa vya uhamishaji na ulinzi dhidi ya kutumia tena funguo za matumizi ya mara moja.
+NU8 inatumika kwenye Mainnet, kwa hiyo kitambulisho cha tawi na urefu wa uanzishaji vimewekwa. Ongeza uwezo wa kupokea kwenye anwani mpya, salio, kutoa sahihi, Ledger na programu dhibiti ya Keystone, vifaa vya uhamishaji na ulinzi dhidi ya kutumia tena funguo za matumizi ya mara moja.
+
+### Ikiwa unaendesha node
+
+NU8 imekuwa hai tangu block 3,685,000. Matoleo ya node yasiyo na usaidizi wa Mainnet wa NU8 yaliacha kutolewa kabla ya urefu huo wa block na yamekatishwa kutoka kwenye mtandao, kwa hivyo boresha ikiwa bado hujafanya hivyo.
+
+- **Zebra**: Inapendekezwa [8.0.1](https://github.com/ZcashFoundation/zebra/releases/tag/v8.0.1) (au 8.0.0). Zote zinafuata NU8. Zinaungwa mkono hadi block 3,777,123 (takriban 12 Januari 2027).
+- **Zakura**: Inapendekezwa [1.10.2](https://github.com/zakura-core/zakura/releases/tag/v1.10.2) (au 1.10.1 / 1.10.0). Zote zinaunga mkono Mainnet NU8. Kipindi cha usaidizi kinaisha karibu na block 3,728,739 (mwishoni mwa Desemba 2026).
+- **lightwalletd**: Boresha hadi [v0.7.0](https://github.com/zcash/lightwalletd/releases/tag/v0.7.0). Toleo la v0.6.3 na matoleo ya awali hayawezi kuchanganua miamala ya V7 na huacha kusawazisha kwenye block 3,685,000.
 
 ### Ikiwa unaendesha soko la kubadilishana sarafu au bwawa la uchimbaji
 
-Zawadi za block haziwezi tena kulipwa kwa Sapling, na kuficha sarafu mpya ndani ya Sapling hakuwezi tena kufanyika. Panga kutumia anwani za malipo za Ironwood au za uwazi, pamoja na aina mpya ya anwani mara vipimo vya mwisho vitakapokamilika.
+Zawadi za block haziwezi tena kulipwa kwa Sapling, na kuweka sarafu mpya kwenye bwawa Sapling kwa faragha hakufanyi kazi tena. Panga kutumia Ironwood au anwani za malipo za uwazi, na utumie aina mpya ya anwani.
 
 <br/>
 
@@ -120,16 +127,16 @@ Kura hii si ya lazima. ZODL iliunga mkono malengo ya hatua zote tatu lakini haik
 
 ## Kamusi ya istilahi
 
-| Istilahi | Maana kwa lugha rahisi |
+| Neno | Maana kwa lugha rahisi |
 |---|---|
-| NU8 | Uboreshaji unaofuata wa mtandao wa Zcash, uliofafanuliwa katika ZIP 280 |
-| Post-quantum | Iliyoundwa ili kuhimili mashambulizi ya kompyuta kubwa ya quantum |
-| Bonsai | Mpango wa sahihi unaojengwa kwa kutumia hash functions, kwa ajili ya sarafu za uwazi (ZIP 274) |
+| NU8 | Uboreshaji wa hivi karibuni wa mtandao wa Zcash (ulioamilishwa kwenye Mainnet katika block 3,685,000), uliofafanuliwa katika ZIP 280 |
+| Post-quantum | Iliyoundwa ili kuzuia mashambulizi ya kompyuta kubwa ya quantum |
+| Bonsai | Mpango wa sahihi ulioundwa kwa kutumia vitendaji vya hash, kwa sarafu za uwazi (ZIP 274) |
 | Transparent address | Anwani ya umma, inayoanza na `t`, inayofanya kazi kama anwani ya Bitcoin |
-| Sapling | Bwawa la zamani la faragha, linalokuwa la kutoa pekee |
-| Ironwood | Bwawa jipya la faragha, makazi ya ZEC za faragha |
+| Sapling | Bwawa la zamani la faragha, linalobadilika na kuwa la kutoa pekee |
+| Ironwood | Bwawa jipya la faragha, mahali pa ZEC za faragha |
 | v7 transaction | Muundo mpya wa muamala kutoka ZIP 248 |
-| Consensus branch ID | Nambari inayotambua seti ya sheria za mtandao |
+| Consensus branch ID | Nambari inayotambulisha seti ya kanuni za mtandao |
 
 <br/>
 
