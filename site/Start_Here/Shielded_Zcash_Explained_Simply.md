@@ -38,7 +38,7 @@ The network still needs to know two things: the sender really has the funds, and
 | Address starts with | What it is | Private? |
 |---|---|---|
 | `u1` | Unified address. One address that can hold several receivers, including shielded ones | Yes, when paid from a shielded balance |
-| `zs` | Sapling shielded address | Yes |
+| `zs` | Sapling shielded address, from an older pool | Yes, but since NU8 only funds already in Sapling can pay it |
 | `t` | Transparent address | No. Works like Bitcoin |
 | `tex1` | Transparent exchange (TEX) address, used by some exchanges for deposits | No. Payments to it are public |
 
@@ -56,7 +56,7 @@ Zcash keeps funds in separate **value pools**. Each pool has its own cryptograph
 |---|---|---|
 | **Ironwood** | Current main shielded pool, live since 28 July 2026 (NU6.3) | Where new shielded ZEC goes. Current wallets use it automatically |
 | **Orchard** | Spend-only since Ironwood | Funds can leave but nothing new can enter. Move them to Ironwood with your wallet's migration flow |
-| **Sapling** | Still active | `zs` addresses still work and many wallets still support them |
+| **Sapling** | Exit-only since NU8 (17 December 2026) | Funds can be spent, but no new value can enter ([ZIP 219](https://zips.z.cash/zip-0219)). Move them to Ironwood when your wallet offers it |
 | **Sprout** | Retired | The original 2016 pool. Since NU7, Sprout funds can no longer be moved on Mainnet |
 | **Transparent** | Active | Public, like Bitcoin |
 
