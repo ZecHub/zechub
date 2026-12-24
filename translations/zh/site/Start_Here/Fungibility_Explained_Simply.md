@@ -2,96 +2,96 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="编辑页面"/>
 </a>
 
-# 用简单的方式解释可互换性
+# 可互换性，简单解释
 
 ## TL;DR
 
-- 当每个单位的价值都与其他单位完全相同时，货币就是**可互换的**。
-- 一张 10 美元钞票价值 10 美元，无论它在到你手里之前经历过什么。
-- 在完全公开的 blockchain 上，每枚币都带有完整的历史记录，黑名单可以沿着这条记录追踪。
-- **屏蔽 ZEC**会将这段历史加密。黑名单无迹可循，因此一枚屏蔽 ZEC与其他任何一枚都相同。
-- 透明 ZEC像 Bitcoin 一样留下公开记录。可互换性来自屏蔽池。
+- 货币具有**可互换性**，是指每一个单位的价值都和任何其他单位完全相同。
+- 一张 10 美元钞票就值 10 美元，不管它在进你口袋之前经历过什么。
+- 在完全公开的区块链上，每枚币都带着自己的全部历史，黑名单可以沿着这条轨迹追踪。
+- **屏蔽 ZEC** 把这段历史加密了。黑名单无迹可循，所以一枚屏蔽 ZEC 和任何另一枚屏蔽 ZEC 都等值。
+- 透明 ZEC 和 Bitcoin 一样留下公开轨迹。可互换性来自屏蔽池。
 
 ---
 
-![Infographic: public coins leave a trail that leads to a blocked wallet; shielded ZEC coins sit inside a shield with no trail for a magnifying glass to follow; bottom line reads 1 ZEC = 1 ZEC, shield your ZEC](/content-images/blacklist-needs-a-trail.webp)
+![信息图：公开的币留下一条轨迹，通向一个被封锁的钱包；屏蔽 ZEC 的币待在盾牌里，放大镜找不到可追踪的轨迹；图底写着 1 ZEC = 1 ZEC，请屏蔽你的 ZEC](/content-images/blacklist-needs-a-trail.webp)
 
-## 适合哪些人阅读
+## 这篇写给谁
 
-- 听到"隐私币"，想知道隐私对日常货币为何重要的新手
-- 遇到过"受污染的币"这个说法的人
-- 需要一个简短页面以便分享链接的作者和版主
-
-<br/>
-
-## 一个源自 1758 年的理念
-
-1758 年，一位名叫 Miller 的英国客栈老板收下一位客人的钞票作为付款。这张钞票是从邮寄物品中偷来的。当 Miller 把钞票拿到英格兰银行时，一位名叫 Race 的职员拒绝兑付。
-
-此案提交至王座法院，由 Lord Mansfield 审理，他判 Miller 胜诉。一个人通过诚实、公平的交易收到钱，就拥有这笔钱。原所有者不能再把钱拿回去。
-
-Mansfield的理由很实际。如果任何钞票都可能因为过去发生的事而被追回，那么没人能安心收下钞票，交易也会受影响。货币之所以能运作，是因为你不必查清它曾流转到哪里。这就是可互换性，它已成为法律的一部分超过 260 年。
+- 听过“隐私币”、想弄明白隐私为什么对日常货币重要的新手
+- 遇到过“被污染的币”（tainted coins）这个说法的人
+- 需要一个简短页面来贴链接的作者和版主
 
 <br/>
 
-## 黑名单需要追踪记录
+## 一个来自 1758 年的想法
 
-Bitcoin 和 Ethereum 会在公开账本上记录每一笔转账。任何人都能沿着一枚币的记录，追溯它曾经经过的每个钱包。交易所和分析公司会利用这些记录，根据币的过往给它们评分。一枚曾经接近过被标记地址的币可能被冻结或遭拒收，而它现在的持有人可能并没有做错任何事。
+1758 年，一位名叫 Miller 的英国旅店老板收了一位客人付的钞票。那张钞票是从邮件里偷来的。Miller 把它拿到英格兰银行时，一位名叫 Race 的职员拒绝兑付。
 
-<br/>
+案件到了王座法院的 Mansfield 勋爵那里，他判 Miller 胜诉。一个人在公平交易中诚实地收到钱，这笔钱就归他所有，原主人不能再把它要回去。
 
-## 陌生人也能污染你的钱包
-
-2022 年 8 月，美国财政部制裁了 Tornado Cash，这是一款 Ethereum 混币工具。第二天，一名匿名用户从 Tornado Cash 向 600 多个公开钱包发送了 0.1 ETH，其中包括 Jimmy Fallon、Coinbase 的 CEO Brian Armstrong 以及 TRON 创始人 Justin Sun 的钱包。没人要求收到这些币。
-
-借贷应用 Aave 在其网站上运行了钱包筛查，并标记了所有收到过来自 Tornado Cash 币款的钱包。Justin Sun 发现自己的地址在那里被屏蔽了。Aave 在几天内修正了设置。
-
-2025 年 3 月，美国上诉法院裁定美国财政部超越了职权范围，财政部随后撤销了对 Tornado Cash 的制裁。教训依然存在：在公开账本上，陌生人可以未经你许可，就给你的钱附上一段历史。
+Mansfield 的理由很实际。如果任何一张钞票都可能因为它过去的某段经历被追回，就没人敢安心收钞票，贸易也会受损。货币之所以好用，是因为你永远不用去查它去过哪里。这就是可互换性，它进入法律已经 260 多年了。
 
 <br/>
 
-## 无迹可寻，也就无从标记
+## 黑名单需要一条轨迹
 
-当你从一个屏蔽地址向另一个屏蔽地址付款时，发送方、接收方和金额都会在 blockchain 上加密。网络会用 [零知识证明](/zcash-tech/zk-snarks)验证每笔支付。它会确认数值计算无误，也没有凭空出现的币。外界只能知道发生了一笔有效支付，却永远看不到这些币来自哪里。
-
-黑名单通过追踪一枚币的过往来运作。屏蔽 ZEC没有公开的过往可供追踪，因此没人能根据历史给币盖上"干净"或"肮脏"的戳记。像 2022 年那样的 dusting 手法也失去了意义，因为外界看不到什么进了你的钱包。每枚屏蔽 ZEC看起来都和其他屏蔽 ZEC一样。这是用数学重建的 Mansfield在 1758 年确立的规则。
-
-这保护的是币。对个人和企业的规定保持不变，交易所也会继续核实客户身份。
-
-你也可以选择在需要时展示自己的历史记录。[viewing key](/zcash-tech/viewing-keys)允许会计师或税务机关查看你的支付记录，但不能动用你的币。
+Bitcoin 和 Ethereum 把每一笔转账都记在公开账本上。任何人都能顺着一枚币，追溯它经过的每一个钱包。交易所和数据分析公司用这条轨迹按过往给币打分。一枚曾经靠近过被标记地址的币，可能被冻结或拒收，而它现在的主人可能什么都没做错。
 
 <br/>
 
-## 新手容易忽略的部分
+## 陌生人也能弄脏你的钱包
 
-Zcash有两种地址。透明地址（`t`）的运作方式与 Bitcoin 相同，因此发送到该地址的每枚币都会留下公开记录。可互换性存在于 [屏蔽池](/using-zcash/shielded-pools)中。
+2022 年 8 月，美国财政部制裁了 Ethereum 混币工具 Tornado Cash。第二天，一个匿名用户从 Tornado Cash 向 600 多个公开钱包各发送了 0.1 ETH，其中包括 Jimmy Fallon、Coinbase 首席执行官 Brian Armstrong 和 TRON 创始人 Justin Sun 的钱包。没有人想要这些币。
 
-ZEC从交易所购买后，通常会到达一个透明地址。先将它转入屏蔽状态，此后它的流转就不会留下可见的历史。
+借贷应用 Aave 在自己网站上做钱包筛查，筛查标记了所有收到过 Tornado Cash 币款的钱包。Justin Sun 发现自己的地址在那里被封了。Aave 在几天内修正了设置。
+
+2025 年 3 月，在美国上诉法院裁定财政部的制裁超出了其权限之后，财政部撤销了对 Tornado Cash 的制裁。教训留了下来：在公开账本上，陌生人可以不经你同意，就给你的钱安上一段历史。
 
 <br/>
 
-## 实际操作
+## 没有轨迹，就无从标记
 
-1. 从[钱包列表](/using-zcash/wallets)中选择一个支持屏蔽地址的钱包。
-2. 将 ZEC接收到屏蔽（`z`）或统一（`u`）地址。
-3. 如果 ZEC到达透明 `t`地址，请在花费前将它转入屏蔽状态。
-4. 向他人的屏蔽地址付款，让双方都能保持隐私。
+当你从一个屏蔽地址向另一个屏蔽地址付款时，发送方、接收方和金额在区块链上都是加密的。网络用[零知识证明](/zcash-tech/zk-snarks)检查每一笔付款，确认账目对得上、没有币凭空出现。外人只知道发生了一笔有效的付款，永远看不到这些币从哪里来。
+
+黑名单靠追踪一枚币的过往来运作。屏蔽 ZEC 没有公开的过往可追踪，所以没人能按历史给一枚币盖上“干净”或“脏”的章。像 2022 年那样的粉尘攻击也失去了意义，因为外人看不到有什么落进了你的钱包。每一枚屏蔽 ZEC 看起来都和任何另一枚屏蔽 ZEC 一样。这是 Mansfield 1758 年的规则，用数学重新实现了一遍。
+
+这保护的是币本身。对人和企业的规则不变，交易所照样核查自己的客户是谁。
+
+你也保留了在需要时展示自己历史的选择。[查看密钥（viewing key）](/zcash-tech/viewing-keys)可以让会计师或税务机关读取你的付款记录，但没有花掉这些币的权力。
+
+<br/>
+
+## 新手容易漏掉的一点
+
+Zcash 有两种地址。透明（`t`）地址的运作方式和 Bitcoin 一样，发送到这种地址的每一枚币都留下公开轨迹。可互换性住在[屏蔽池](/using-zcash/shielded-pools)里。
+
+在交易所买的 ZEC 往往先到达一个透明地址。先把它屏蔽起来，从那以后，它流转时就不再带着可见的过往。
+
+<br/>
+
+## 落到实处
+
+1. 从[钱包列表](/using-zcash/wallets)里选一个支持屏蔽地址的钱包。
+2. 用屏蔽（`z`）地址或统一（`u`）地址接收 ZEC。
+3. 如果 ZEC 落到了透明 `t` 地址上，在花它之前先把它屏蔽起来。
+4. 付款时付到对方的屏蔽地址，这样双方都保持隐私。
 
 <br/>
 
 ## 资源
 
-- [Miller v Race（1758）1 Burr 452，判决](https://vlex.co.uk/vid/miller-v-race-803121617)
-- [CoinDesk：有人通过从 Tornado Cash 发送 ETH 来恶搞名人（2022 年 8 月）](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
-- [The Block：Aave称，链上钱包地址审查需要 DAO 共识（2022 年 8 月）](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
+- [Miller v Race (1758) 1 Burr 452，判决书](https://vlex.co.uk/vid/miller-v-race-803121617)
+- [CoinDesk：有人从 Tornado Cash 发送 ETH 恶搞名人（2022 年 8 月）](https://www.coindesk.com/policy/2022/08/09/someone-is-trolling-celebs-by-sending-eth-from-tornado-cash/)
+- [The Block：Aave 表示链上钱包地址审查需要 DAO 共识（2022 年 8 月）](https://www.theblock.co/post/163586/aave-says-on-chain-wallet-address-censorship-will-require-dao-consensus)
 - [美国财政部：Tornado Cash 除名（2025 年 3 月）](https://content.govdelivery.com/accounts/USTREAS/bulletins/3d80cdc)
 
 <br/>
 
 ## 相关页面
 
-- [谁能看到你的 Zcash payment？](/start-here/who-can-see-your-zcash-payment)
+- [谁能看到你的 Zcash 付款？](/start-here/who-can-see-your-zcash-payment)
 - [屏蔽池](/using-zcash/shielded-pools)
-- [Viewing keys](/zcash-tech/viewing-keys)
+- [查看密钥](/zcash-tech/viewing-keys)
 - [zk-SNARKs](/zcash-tech/zk-snarks)
 - [钱包](/using-zcash/wallets)
