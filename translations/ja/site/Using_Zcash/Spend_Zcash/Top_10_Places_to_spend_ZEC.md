@@ -167,6 +167,20 @@ u10jd0tcj24p9rcju047lymtp9nx38h90j09rnr4ru6e8476822saywgn6phe373q78myrf2ew2j6kst
 
 ---
 
+1. **Corona de Brillitos。** | **Gissell B** による。
+
+Zcashの素晴らしいところをご存知ですか？手作りのかわいいアクセサリーを作るのが大好きな16歳の少女、Gissellのように、彼女はその年齢ながら、順調に成長する事業でZcashを使っているのです。
+
+スクランチー用の素敵で上品なプレゼンテーション | Corona de brillitos
+
+**ソーシャルメディア**
+
+[Instagram](https://instagram.com/coronadebrillitos)
+
+**Zcash Unified Address**
+
+---
+
 1. **Meile dVPN** | Sentinelネットワーク上の分散型VPN
 
 MeileはMathNodesチームによるdVPNクライアントで、Sentinelネットワーク上で動作します。ノードは単一の企業ではなくコミュニティのメンバーによって運営されています。サブスクリプションはアプリ内で支払い、シールドされたZECでの支払いはBTCPayで処理されます。モバイルクライアントに加えて、Windows、macOS、Linux向けのビルドが用意されています。
