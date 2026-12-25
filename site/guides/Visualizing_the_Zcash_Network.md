@@ -38,7 +38,7 @@ npm (with nvm) -> [https://medium.com/@iam_vinojan/how-to-install-node-js-and-np
 
 
 ----------------
-Ziggurat 3.0 Repository | [https://github.com/runziggurat](https://github.com/runziggurat)
+Ziggurat 3.0 Repositories | [https://github.com/equilibriumco](https://github.com/equilibriumco)
 
 Crawler Repo | [https://github.com/equilibriumco/ziggurat-zcash](https://github.com/equilibriumco/ziggurat-zcash)
 
