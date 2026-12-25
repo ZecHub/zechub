@@ -100,7 +100,7 @@ Additional limitations:
 - Persistent Node storage is currently Linux-only
 - No managed secret vault, remote proving service, or hardware-signer integration yet
 - Node, browser (OPFS) and React Native storage can be encrypted at rest, but only if the app supplies an encryption key
-- Sapling proving parameters (about 51 MB) are downloaded on first use and checked against pinned hashes; Ironwood-only wallets never load them. For offline machines, install `@zcashlabs/zcash.js-sapling-params`
+- Sapling proving parameters (about 51 MB) are not bundled; Ironwood-only wallets never load them. Node downloads them on first use and checks them against pinned hashes. Browser apps can't use the default host: serve the two files with the app and pass `proving: downloadedProving({ baseUrl })`, or install `@zcashlabs/zcash.js-sapling-params` and pass `proving: packagedProving(saplingParams)`. The package also works offline
 - Do not open the same wallet storage from multiple processes or browser tabs concurrently
 - Always close the wallet cleanly with `await wallet.close()`
 
