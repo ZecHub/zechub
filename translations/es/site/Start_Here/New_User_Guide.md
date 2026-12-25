@@ -2,7 +2,7 @@
   <img src="https://img.shields.io/badge/Edit-blue" alt="Edit Page"/>
 </a>
 
-# Zcash Guía para nuevos usuarios
+# Guía de Zcash para nuevos usuarios
 
 
 ¿Acabas de conocer Zcash? Esta guía te lleva desde cero hasta tu primer pago privado. Está escrita para quienes nunca han tenido ZEC, y cada paso enlaza a una página más detallada para cuando quieras saber más.
@@ -11,13 +11,13 @@
 
 <div className="hidden md:block">
 
-| Step | What you do | Why it matters |
+| Paso | Qué haces | Por qué importa |
 | --- | --- | --- |
-| 1. Buy ZEC | Get ZEC from an exchange or swap service | You need the coin to use the network |
-| 2. Set up a wallet | Install a shielded wallet and back up its seed phrase | You hold the keys, not the exchange |
-| 3. Withdraw | Send your ZEC from the exchange to your wallet | Your coins are now under your control |
-| 4. Send a payment | Make a small shielded transaction | You confirm that everything works |
-| 5. Join the community | Ask questions on the forum or Discord | You get help from other users |
+| 1. Comprar ZEC | Consigue ZEC en un exchange o servicio de swap | Necesitas la moneda para usar la red |
+| 2. Configurar una billetera | Instala una billetera blindada y haz copia de seguridad de su frase semilla | Tú tienes las claves, no el exchange |
+| 3. Retirar | Envía tu ZEC del exchange a tu billetera | Tus monedas quedan bajo tu control |
+| 4. Enviar un pago | Haz una pequeña transacción blindada | Confirmas que todo funciona |
+| 5. Unirte a la comunidad | Pregunta en el foro o en Discord | Recibes ayuda de otros usuarios |
 
 </div>
 
@@ -25,51 +25,51 @@
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**1. Buy ZEC**
+**1. Comprar ZEC**
 
-Get ZEC from an exchange or swap service
+Consigue ZEC en un exchange o servicio de swap
 
-*Why it matters:* You need the coin to use the network
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**2. Set up a wallet**
-
-Install a shielded wallet and back up its seed phrase
-
-*Why it matters:* You hold the keys, not the exchange
+*Por qué importa:* Necesitas la moneda para usar la red
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**3. Withdraw**
+**2. Configurar una billetera**
 
-Send your ZEC from the exchange to your wallet
+Instala una billetera blindada y haz copia de seguridad de su frase semilla
 
-*Why it matters:* Your coins are now under your control
-
-</div>
-
-<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
-
-**4. Send a payment**
-
-Make a small shielded transaction
-
-*Why it matters:* You confirm that everything works
+*Por qué importa:* Tú tienes las claves, no el exchange
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**5. Join the community**
+**3. Retirar**
 
-Ask questions on the forum or Discord
+Envía tu ZEC del exchange a tu billetera
 
-*Why it matters:* You get help from other users
+*Por qué importa:* Tus monedas quedan bajo tu control
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**4. Enviar un pago**
+
+Haz una pequeña transacción blindada
+
+*Por qué importa:* Confirmas que todo funciona
+
+</div>
+
+<div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
+
+**5. Unirte a la comunidad**
+
+Pregunta en el foro o en Discord
+
+*Por qué importa:* Recibes ayuda de otros usuarios
 
 </div>
 
@@ -87,7 +87,7 @@ Los países admitidos, las comisiones y las opciones de retiro varían según el
 
 Un exchange guarda tus monedas por ti. Una billetera que controlas las guarda tú, por eso la gente dice: «si no tienes tus claves, no son tus monedas». [artículo de Ledger](https://www.ledger.com/academy/not-your-keys-not-your-coins-why-it-matters) explica esta idea.
 
-Elige una **billetera blindada**, porque las billeteras blindadas te dan la privacidad que hace diferente a ZEC. La página [Monederos](/using-zcash/wallets) las compara por dispositivo, funciones y estado. Estas son buenas opciones para empezar:
+Elige una **billetera blindada**, porque las billeteras blindadas te dan la privacidad que hace diferente a ZEC. La página [Billeteras](/using-zcash/wallets) las compara por dispositivo, funciones y estado. Estas son buenas opciones para empezar:
 
 ![móvil](/content-images/8b7618f5-dec6-4e6b-9804-db75be5c1e2f-14fa53d3bd.webp)
 
@@ -120,10 +120,10 @@ La dirección que uses determina la privacidad del retiro:
 
 <div className="hidden md:block">
 
-| Address | What it is | What to do |
+| Dirección | Qué es | Qué hacer |
 | --- | --- | --- |
-| Shielded or unified | Hides the receiver and the amount on-chain | Use it whenever the exchange accepts it |
-| Transparent | Public, like a Bitcoin address | Use it only if the exchange requires it, then shield the funds from inside your wallet after they arrive |
+| Blindada o unificada | Oculta el receptor y el importe on-chain | Úsala siempre que el exchange la acepte |
+| Transparente | Pública, como una dirección de Bitcoin | Úsala solo si el exchange la exige, y blinda los fondos desde tu billetera cuando lleguen |
 
 </div>
 
@@ -131,21 +131,21 @@ La dirección que uses determina la privacidad del retiro:
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Shielded or unified**
+**Blindada o unificada**
 
-Hides the receiver and the amount on-chain
+Oculta el receptor y el importe on-chain
 
-*What to do:* Use it whenever the exchange accepts it
+*Qué hacer:* Úsala siempre que el exchange la acepte
 
 </div>
 
 <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 shadow-sm dark:border-slate-700 dark:bg-white/5 [&_p]:!my-0 [&_p+p]:!mt-2">
 
-**Transparent**
+**Transparente**
 
-Public, like a Bitcoin address
+Pública, como una dirección de Bitcoin
 
-*What to do:* Use it only if the exchange requires it, then shield the funds from inside your wallet after they arrive
+*Qué hacer:* Úsala solo si el exchange la exige, y blinda los fondos desde tu billetera cuando lleguen
 
 </div>
 
@@ -168,7 +168,7 @@ Este video muestra los pasos. Usa el nombre anterior de la billetera, Zashi, que
 
 ## 4. Enviar una transacción blindada
 
-Una vez que ZEC esté en tu billetera, puedes enviar un pago blindado. Una transacción blindada oculta quién envía, quién recibe y el monto. Empieza con una cantidad pequeña de prueba, confirma que llegó y luego envía cantidades mayores. La página [Transacciones](/using-zcash/transactions) explica cómo funcionan los envíos y las recepciones.
+Una vez que ZEC esté en tu billetera, puedes enviar un pago blindado. Una transacción blindada oculta quién envía, quién recibe y el importe. Empieza con una cantidad pequeña de prueba, confirma que llegó y luego envía cantidades mayores. La página [Transacciones](/using-zcash/transactions) explica cómo funcionan los envíos y las recepciones.
 
 <div className="my-8 w-full aspect-video max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-lg bg-black">
   <iframe
@@ -196,7 +196,7 @@ En [Foro de la comunidad de Zcash](https://forum.zcashcommunity.com/), la comuni
 ## Qué aprender después
 
 - [Conceptos básicos de Zcash](/start-here/what-is-zec-and-zcash): qué son ZEC y Zcash antes de empezar
-- [Pools protegidos](/using-zcash/shielded-pools): por qué importan las transacciones blindadas
+- [Pools blindados](/using-zcash/shielded-pools): por qué importan las transacciones blindadas
 - [Direcciones unificadas](/zcash-tech/unified-addresses): una dirección para varios tipos de receptores
 - [Claves de visualización](/zcash-tech/viewing-keys): compartir el historial de transacciones sin renunciar al control de los fondos
 
